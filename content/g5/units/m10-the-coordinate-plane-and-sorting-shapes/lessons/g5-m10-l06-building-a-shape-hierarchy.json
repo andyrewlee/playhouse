@@ -1,0 +1,196 @@
+{
+  "id": "g5-m10-l06",
+  "order": 6,
+  "title": "Building a shape hierarchy",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.G.B.4", "MP7"],
+  "objective": "Your child sorts two-dimensional shapes into a hierarchy, a family tree with the biggest family at the top and smaller families inside it below: quadrilaterals, then trapezoids, then parallelograms, then rectangles and rhombuses, with squares under both. They place each shape as far down the tree as its properties allow, give every name that fits it and the most exact one, and build a second hierarchy for triangles sorted by their sides.",
+  "objectiveChild": "I can sort shapes into a family tree and give every name that fits a shape, from the biggest family to the most exact.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The family definition cards from lesson 5",
+    "The shape cards from lesson 5",
+    "A square sticky note",
+    "A hardcover book",
+    "A playing card",
+    "Masking tape or yarn",
+    "Paper or a cereal box for strips",
+    "Scissors",
+    "Index cards",
+    "An index card with square corners",
+    "A ruler",
+    "A large sheet of paper",
+    "Sticky notes",
+    "Colored pencils",
+    "A pencil",
+    "A coin"
+  ],
+  "vocabulary": [
+    {
+      "word": "hierarchy",
+      "meaning": "An arrangement in levels, from the biggest group at the top to smaller groups inside it below, like a family tree."
+    },
+    {
+      "word": "most specific name",
+      "meaning": "The name from the lowest family a shape fits. For a square, that is square."
+    },
+    {"word": "isosceles triangle", "meaning": "A triangle with at least 2 sides the same length."},
+    {"word": "equilateral triangle", "meaning": "A triangle with all 3 sides the same length."},
+    {"word": "scalene triangle", "meaning": "A triangle with no sides the same length."}
+  ],
+  "prerequisites": ["g5-m10-l05"],
+  "checks": [
+    {
+      "id": "g5-m10-l06-c1",
+      "prompt": "Give your child the six family name cards and the shape cards and objects from lesson 5. Say: 'Arrange the name cards as a family tree, then put each shape card under the lowest family it fits. Tell me where the square goes and why.'",
+      "lookFor": "Quadrilateral at the top, then trapezoid, then parallelogram, then rectangle and rhombus side by side, with square below both. The square goes at the bottom because it is both a rectangle and a rhombus; the quadrilateral with no parallel sides stays at the top.",
+      "ifNotYet": "Start each shape at the top and ask the question for the next family down ('Does it have 2 pairs of parallel sides?'). Move it down while the answer is yes. Build the tree once a day for a week, then ask again.",
+      "standards": ["5.G.B.4"],
+      "milestone": "All checks right on one day, with each shape placed by its properties."
+    },
+    {
+      "id": "g5-m10-l06-c2",
+      "prompt": "Write three triangles by their side lengths: 5, 5, 5 and 4, 4, 7 and 3, 5, 6 (in centimeters). Say: 'Place each one in the triangle family tree: scalene, isosceles or equilateral. Why can the first one go in two places?'",
+      "lookFor": "3, 5, 6 is scalene; 4, 4, 7 is isosceles; 5, 5, 5 is equilateral, and it is also isosceles, because it has at least 2 equal sides.",
+      "ifNotYet": "Draw each triangle with a ruler and mark equal sides with matching tick marks. Ask 'How many sides match?' Sort three triangles a day for a week, then ask again.",
+      "standards": ["5.G.B.4"],
+      "milestone": "All checks right on one day, with each shape placed by its properties."
+    },
+    {
+      "id": "g5-m10-l06-c3",
+      "prompt": "Say: 'A shape has 2 pairs of parallel sides and 4 right angles. Two of its sides are 6 centimeters long and two are 4 centimeters long. What is its most specific name? Give every other name that fits too.'",
+      "lookFor": "Rectangle is the most specific name. It is also a parallelogram, a trapezoid and a quadrilateral, but not a rhombus or a square, because its sides are not all equal.",
+      "ifNotYet": "Draw the shape, then walk it down the tree, answering each family's question with a yes or a no. Practice one shape description a day for a week, then ask again.",
+      "standards": ["5.G.B.4"],
+      "milestone": "All checks right on one day, with each shape placed by its properties."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m10-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Building a shape hierarchy",
+        "instructions_parent": "Your child draws the quadrilateral family tree from memory in the first space, then uses it to answer the rest. Afterward you can check their tree against the one from Day 1.",
+        "items": [
+          {"type": "problem", "text": "Draw the family tree for quadrilaterals from memory.", "answer": "space", "space": 2.0},
+          {"type": "problem", "text": "A floor tile has 2 pairs of parallel sides, 4 right angles and 4 equal sides. What is its most specific name?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "A sheet of printer paper is a rectangle that is not a square. Give every name that fits it.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A quadrilateral has 2 pairs of parallel sides and no right angles, and its sides are not all equal. What is its most specific name?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Is every rhombus a trapezoid? Use the tree to explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Is every trapezoid a rhombus? Explain.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Rafael cuts three triangle flags for a party banner. Their sides, in inches, are 7, 7, 7; 2, 5, 6; and 9, 9, 4. Sort the flags by their sides.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which flag in problem 7 is in two families of the triangle tree?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Ingrid says a square should go directly under parallelogram, next to rectangle and rhombus. What is wrong with Ingrid's tree?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Draw a shape that stays at the very top of the quadrilateral tree.", "answer": "space", "space": 1.2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {
+        "type": "show",
+        "say": "A shape hierarchy is a family tree. Quadrilaterals are at the top. Inside are trapezoids, then parallelograms, then rectangles and rhombuses. Squares sit under both, because a square is a rectangle and a rhombus.",
+        "show": [
+          {"text": "Quadrilaterals"},
+          {"text": "Trapezoids"},
+          {"text": "Parallelograms"},
+          {"text": "Rectangles and rhombuses"},
+          {"text": "Squares"}
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the shape families in order, from the biggest family to the smallest.",
+        "items": [
+          {"text": "Quadrilateral"},
+          {"text": "Trapezoid"},
+          {"text": "Parallelogram"},
+          {"text": "Rhombus"},
+          {"text": "Square"}
+        ],
+        "hints": [
+          "Which family holds every 4-sided shape? Start there.",
+          "Each family sits inside the one before it. Is every square a rhombus, or every rhombus a square?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A shape has 4 sides of equal length and 4 right angles. What is its most specific name?",
+        "options": [
+          {"text": "Rhombus"},
+          {"text": "Square"},
+          {"text": "Rectangle"},
+          {"text": "Quadrilateral"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Which families need 4 equal sides? Which need 4 right angles?",
+          "Which family is the lowest one in the tree that has both properties?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A shape has 2 pairs of parallel sides and 4 right angles, but its sides are not all the same length. What is its most specific name?",
+        "options": [{"text": "Rectangle"}, {"text": "Square"}, {"text": "Rhombus"}],
+        "answer": 0,
+        "hints": [
+          "Its sides are not all equal. Which families does that rule out?",
+          "Which family is a parallelogram with 4 right angles?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A shape is a square. Choose every name that also fits it.",
+        "options": [
+          {"text": "Rectangle"},
+          {"text": "Rhombus"},
+          {"text": "Parallelogram"},
+          {"text": "Triangle"}
+        ],
+        "answer": [0, 1, 2],
+        "hints": [
+          "A square sits at the bottom of the tree. Which families are above it?",
+          "How many sides does a square have? Can it be in a family of 3-sided shapes?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A quadrilateral has exactly one pair of parallel sides. Where does it go in the family tree?",
+        "options": [
+          {"text": "With the parallelograms"},
+          {"text": "With the rhombuses"},
+          {"text": "With the trapezoids, but not the parallelograms"}
+        ],
+        "answer": 2,
+        "hints": [
+          "How many pairs of parallel sides does a parallelogram need?",
+          "Which family needs only one pair of parallel sides?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Isosceles means at least 2 sides are the same length. Sort the triangles by their side lengths in centimeters.",
+        "bins": [{"text": "Isosceles"}, {"text": "Not isosceles"}],
+        "items": [
+          {"text": "Sides 5, 5 and 8", "bin": 0},
+          {"text": "Sides 4, 6 and 7", "bin": 1},
+          {"text": "Sides 6, 6 and 6", "bin": 0},
+          {"text": "Sides 3, 4 and 5", "bin": 1}
+        ],
+        "hints": [
+          "For each triangle, look for two side lengths that match.",
+          "If all 3 sides match, are at least 2 of them the same length?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You built a family tree of shapes and found every name a shape can have.",
+        "offscreen": "Find three flat shapes at home, like a tile, a book cover and a sign. Give each one every name from the family tree that fits."
+      }
+    ]
+  }
+}

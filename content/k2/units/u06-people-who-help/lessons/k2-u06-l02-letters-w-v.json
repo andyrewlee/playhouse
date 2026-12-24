@@ -1,0 +1,162 @@
+{
+  "id": "k2-u06-l02",
+  "order": 2,
+  "title": "Meet W and V",
+  "strand": "literacy",
+  "domain": "letters-sounds",
+  "standards": ["RF.K.1.d", "RF.K.3.a", "L.K.1.a"],
+  "skills": ["abc-letter-names-upper", "abc-letter-names-lower", "ph-consonant-sounds"],
+  "items": [
+    "abc-letter-names-upper.W",
+    "abc-letter-names-upper.V",
+    "abc-letter-names-lower.w",
+    "abc-letter-names-lower.v",
+    "ph-consonant-sounds.w",
+    "ph-consonant-sounds.v"
+  ],
+  "foundations": ["ELOF P-LIT 3", "CA PLF Reading 3.2", "CA PLF Reading 3.3"],
+  "objective": "I can name W and V, say their sounds, and find them in words.",
+  "objectiveChild": "I can name W and V, say their sounds, and find them in words.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "letter cards W w V v, plus review cards k j f m",
+    "picture cards for w and v (web, wolf, watch, window, worm, van, vase, vest, violin, volcano)",
+    "2 shoeboxes, cups or paper bags (mailboxes)",
+    "a small mirror",
+    "a shallow tray of salt, flour or sugar (or paper and a fat crayon)",
+    "an envelope",
+    "a toy car or van (Day 2)"
+  ],
+  "manipulatives": ["letter-cards", "picture-cards", "alphabet-chart"],
+  "vocabulary": [
+    "W",
+    "V",
+    "double-u",
+    "letter",
+    "sound",
+    "first sound",
+    "uppercase (big)",
+    "lowercase (little)",
+    "valley",
+    "buzz",
+    "round lips",
+    "mail carrier",
+    "van",
+    "deliver"
+  ],
+  "review": ["k2-u06-l01", "k2-u05-l03", "k2-u04-l02", "k2-u01-l02"],
+  "checks": [
+    {
+      "id": "k2-u06-l02-check",
+      "prompt": "Mix the W, w, V and v cards into a small pile of letters your child knows. Point to each and ask, \"What's this letter? What does it say?\" Then say \"web\" and \"van\" and ask which letter each starts with.",
+      "lookFor": "names all 4 cards and gives /w/ and /v/, and picks the right letter for web and van.",
+      "ifNotYet": "Almost: knows V but not W yet, or needs the picture on the card to remember. That is typical; W is a harder letter.\nNot yet: does not name either yet. Keep the W and V cards in the daily \"letter of the day\" routine and play the mail sort again in a few days.",
+      "standards": ["RF.K.1.d", "RF.K.3.a"],
+      "ifEasy": "Mix all the letters your child knows into the mail sort: 4 mailboxes (w, v, plus two review letters such as f and b).",
+      "milestone": "Names W, w, V and v and gives the sounds /w/ and /v/ when shown each card in a mixed pile, on 3 different days, in 2 formats (Mail Carrier sort and the app or the Day 2 hunt)."
+    }
+  ],
+  "printablePdfs": ["printables/u06/k2-u06-l02.pdf"],
+  "printableSpec": {
+    "page_title": "Meet W and V",
+    "instructions_for_parent": "Read each line aloud. For the letter hunts, your child circles every target letter (big or little is fine; only the size is different). Say each picture's name slowly and stretch the first sound. In the last box your child writes big V's and W's freehand, any size; wobbly is perfect.",
+    "sections": [
+      {
+        "type": "letter_find",
+        "prompt": "Circle every w. W says /w/.",
+        "target": "w",
+        "letters": "wmwvwsawmwvw"
+      },
+      {
+        "type": "letter_find",
+        "prompt": "Circle every v. V says vvv.",
+        "target": "v",
+        "letters": "vwvfvavmvkvv"
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Circle the pictures that start with /w/, like web.",
+        "pictures": ["watch", "worm", "van", "window"],
+        "answer": ["watch", "worm", "window"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Circle the pictures that start with vvv, like van.",
+        "pictures": ["vest", "wolf", "violin", "vase"],
+        "answer": ["vest", "violin", "vase"]
+      },
+      {"type": "draw_box", "prompt": "Make big V's and W's with a crayon. Down, up!", "lines": 0}
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "This is W. W says the sound w, like web. Round lips!",
+        "phoneme": "w",
+        "show": {"letter": "W w"}
+      },
+      {"type": "listen", "say": "Say it with me: w, w, web.", "phoneme": "w"},
+      {
+        "type": "choose",
+        "say": "Tap the letter that says w.",
+        "phoneme": "w",
+        "options": [{"letter": "w"}, {"letter": "m"}],
+        "answer": 0
+      },
+      {
+        "type": "show",
+        "say": "This is V. V says the sound vvv, like van. Buzzy!",
+        "phoneme": "v",
+        "show": {"letter": "V v"}
+      },
+      {
+        "type": "choose",
+        "say": "Tap the letter that says vvv.",
+        "phoneme": "v",
+        "options": [{"letter": "s"}, {"letter": "v"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Which one starts with w?",
+        "phoneme": "w",
+        "options": [{"picture": "worm"}, {"picture": "sun"}, {"picture": "van"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Which one starts with vvv?",
+        "phoneme": "v",
+        "options": [{"picture": "cat"}, {"picture": "web"}, {"picture": "vest"}],
+        "answer": 2
+      },
+      {
+        "type": "sort",
+        "say": "Mail time! Put each picture in its mailbox.",
+        "bins": [{"letter": "w"}, {"letter": "v"}],
+        "items": [
+          {"picture": "window", "bin": 0},
+          {"picture": "volcano", "bin": 1},
+          {"picture": "watch", "bin": 0},
+          {"picture": "vase", "bin": 1}
+        ]
+      },
+      {
+        "type": "trace",
+        "say": "Trace a V with your finger. Down, up!",
+        "glyph": "V",
+        "case": "upper"
+      },
+      {
+        "type": "choose",
+        "say": "Find the big W.",
+        "options": [{"letter": "M"}, {"letter": "W"}, {"letter": "V"}],
+        "answer": 1
+      },
+      {"type": "done", "say": "You met W and V! Wave like a mail carrier!"}
+    ]
+  }
+}

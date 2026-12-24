@@ -1,0 +1,182 @@
+{
+  "id": "g2-r02-l04",
+  "order": 4,
+  "title": "Figuring out science words and phrases",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.2.4", "RI.2.10"],
+  "objective": "Your child works out the meaning of science words and phrases in a text about how animals get ready for winter, such as migrate, hibernate, burrow, camouflage and make it through. They use clues the author gives: a meaning right after the word, examples, and the sentences around it. They also read part of the text aloud with a little help.",
+  "objectiveChild": "I can use clues in a text to figure out what new science words and phrases mean.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The text Animals Get Ready for Winter in this lesson",
+    "Six index cards or paper squares",
+    "A marker",
+    "A crayon",
+    "A pencil",
+    "A blanket",
+    "Paper strips",
+    "A few socks",
+    "A children's science or animal book"
+  ],
+  "vocabulary": [
+    {"word": "context clue", "meaning": "A hint in the words or sentences near a new word that helps you figure out what it means."},
+    {"word": "survive", "meaning": "To stay alive."},
+    {"word": "migrate", "meaning": "To travel a long way to a new place when the season changes."},
+    {"word": "hibernate", "meaning": "To sleep very deeply for a long part of the winter."},
+    {"word": "camouflage", "meaning": "Colors or patterns that help an animal blend in and hide."},
+    {"word": "make it through", "meaning": "To get to the end of a hard time safely."}
+  ],
+  "prerequisites": ["g2-r02-l03"],
+  "checks": [
+    {
+      "id": "g2-r02-l04-c1",
+      "prompt": "Point to the word hibernate. Ask: 'What does hibernate mean? Which clues in the text helped you figure it out?'",
+      "lookFor": "To sleep very deeply all winter, with clues such as 'falls into a deep sleep', 'its heart beats slowly' and 'lives on its body fat until spring'.",
+      "ifNotYet": "Reread the woodchuck paragraph and ask 'What does the woodchuck do all winter? How long does it last?' Then ask what hibernate means.",
+      "standards": ["RI.2.4"],
+      "milestone": "Gives the meaning of a science word and names a clue in the text."
+    },
+    {
+      "id": "g2-r02-l04-c2",
+      "prompt": "Point to the phrase make it through in the last sentence. Ask: 'What does make it through the long, cold winter mean?'",
+      "lookFor": "To stay alive and safe until winter is over, or to survive the winter; your child may connect it to the word survive in the first paragraph.",
+      "ifNotYet": "Ask 'What is the whole text about? What do the animals want to do until spring?' Then reread the first paragraph together.",
+      "standards": ["RI.2.4"],
+      "milestone": "Works out the meaning of a phrase from the text."
+    },
+    {
+      "id": "g2-r02-l04-c3",
+      "prompt": "Ask your child to read aloud the paragraph about the snowshoe hare.",
+      "lookFor": "Reads the paragraph with your help on no more than a few words, and can say what camouflage means.",
+      "ifNotYet": "Read the paragraph to your child first, then read it together, then have your child try alone on day 2.",
+      "standards": ["RI.2.10"],
+      "milestone": "Reads a grade 2 science paragraph with help on only a few words and understands it."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-r02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Figuring out science words and phrases",
+        "instructions_parent": "Your child reads the woodchuck and squirrel paragraphs of Animals Get Ready for Winter aloud. Read each task aloud. For each word, your child says the meaning and points to the clue, then writes a few words on the line.",
+        "items": [
+          {"type": "passage", "part": "Animals Get Ready for Winter"},
+          {"type": "problem", "text": "What does survive mean? What is the clue?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What does migrate mean? What is the clue?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Mei's class follows monarch butterflies that leave Ohio each fall. Where are the butterflies flying to?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What is a burrow?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What does hibernate mean? Name two clues.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What does the squirrel do with the nuts it stores?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Chidi spots a white hare on a snowy hill only when it hops. Which word from the text explains why it was hard to see? What does that word mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What does make it through mean in the last sentence?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Read this new sentence: \"A chipmunk keeps a pantry, a hidden room full of seeds, inside its tunnel.\" What is a pantry here? What is the clue?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Use migrate or hibernate in a sentence of your own.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read Animals Get Ready for Winter together before this game. Your child uses clues in the text to work out new words.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "When you meet a new word, look for clues. The author may tell the meaning, give examples, or explain it in the next sentences.",
+        "show": {"text": "migrate  hibernate  burrow  camouflage"}
+      },
+      {
+        "type": "choose",
+        "say": "Some animals migrate. They travel a long way to a warmer place. What does migrate mean?",
+        "options": [
+          {"text": "To sleep all winter"},
+          {"text": "To travel a long way to a new place"},
+          {"text": "To change color"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Read the sentence right after the word migrate. It tells you what they do.",
+          "Geese fly south and monarch butterflies fly to Mexico. Are they sleeping or traveling?"
+        ],
+        "praise": "Yes. The next sentence told you: migrate means travel a long way."
+      },
+      {
+        "type": "choose",
+        "say": "The woodchuck curls up in its burrow, a tunnel it dug under the ground. What is a burrow?",
+        "options": [
+          {"text": "A nest in a tall tree"},
+          {"text": "A pile of nuts"},
+          {"text": "A tunnel dug under the ground"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Look at the words right after the comma. The author tells you.",
+          "The author says a burrow is a tunnel. Where is the tunnel?"
+        ],
+        "praise": "Right. The author put the meaning right after the comma."
+      },
+      {
+        "type": "choose",
+        "say": "Animals have different ways to survive, or stay alive, until spring. What does survive mean?",
+        "options": [{"text": "To stay alive"}, {"text": "To find food"}, {"text": "To grow fur"}],
+        "answer": 0,
+        "hints": [
+          "Look for the word or right after survive. What comes next?",
+          "The words between the commas tell the meaning: or stay..."
+        ],
+        "praise": "Yes. The word or gave you the meaning."
+      },
+      {
+        "type": "choose",
+        "say": "The white hare is hard to see against the snow. This kind of hiding by blending in is called camouflage. What is camouflage?",
+        "options": [
+          {"text": "Running very fast"},
+          {"text": "Blending in so you are hard to see"},
+          {"text": "Digging a hole to hide in"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Why is the white hare hard to see in the snow?",
+          "The sentence says camouflage is hiding by doing what?"
+        ],
+        "praise": "Right. Camouflage is hiding by blending in."
+      },
+      {
+        "type": "sort",
+        "say": "Which animals migrate and which hibernate in the text? Sort them.",
+        "bins": [{"text": "Migrates"}, {"text": "Hibernates"}],
+        "items": [
+          {"text": "Geese", "bin": 0},
+          {"text": "Monarch butterflies", "bin": 0},
+          {"text": "Woodchucks", "bin": 1}
+        ],
+        "hints": [
+          "Migrate means travel far away. Which animals fly to warmer places?",
+          "Hibernate means a deep winter sleep. Which animal sleeps in its burrow?"
+        ],
+        "praise": "Good sorting. You used what each word means."
+      },
+      {
+        "type": "choose",
+        "say": "Each animal has its own way to make it through the long, cold winter. What does make it through mean here?",
+        "options": [
+          {"text": "Build something"},
+          {"text": "Walk through a door"},
+          {"text": "Stay safe until the hard time is over"}
+        ],
+        "answer": 2,
+        "hints": [
+          "The whole text is about animals staying alive in winter. Does that help?",
+          "In the first paragraph, which word means stay alive until spring?"
+        ],
+        "praise": "Yes. Make it through means survive the winter, all the way to spring."
+      },
+      {
+        "type": "done",
+        "say": "You used clues to figure out science words!",
+        "offscreen": "Find one new word in a book today. Look for a clue near it and tell your grown-up what you think it means."
+      }
+    ]
+  }
+}

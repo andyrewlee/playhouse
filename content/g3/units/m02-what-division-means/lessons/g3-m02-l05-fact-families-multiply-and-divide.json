@@ -1,0 +1,156 @@
+{
+  "id": "g3-m02-l05",
+  "order": 5,
+  "title": "Fact families: multiply and divide",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.OA.B.6", "MP8"],
+  "objective": "Your child learns that three numbers such as 6, 7 and 42 make a fact family of two multiplications and two divisions. They use a multiplication fact they know to find both divisions, and multiply to check whether a division is right.",
+  "objectiveChild": "I can use one times fact to find two division facts, and multiply to check a division.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A stuffed animal",
+    "An empty egg carton",
+    "42 counters, such as buttons or dried beans",
+    "A cereal box or index card to cut into triangles",
+    "Scissors",
+    "A marker",
+    "22 index cards for the Fact Family Reunion game",
+    "8 sticky notes",
+    "A kitchen timer",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "fact family", "meaning": "The two multiplication facts and two division facts made from the same three numbers, like 6 × 7 = 42, 7 × 6 = 42, 42 ÷ 6 = 7 and 42 ÷ 7 = 6."},
+    {"word": "related facts", "meaning": "Facts that use the same three numbers."},
+    {"word": "check", "meaning": "Make sure an answer is right, here by multiplying."}
+  ],
+  "prerequisites": ["g3-m02-l04"],
+  "checks": [
+    {
+      "id": "g3-m02-l05-c1",
+      "prompt": "Write 4, 9 and 36 on a triangle card. Say: 'Write all four facts in this family.'",
+      "lookFor": "4 × 9 = 36, 9 × 4 = 36, 36 ÷ 4 = 9 and 36 ÷ 9 = 4, with 36 always the total.",
+      "ifNotYet": "Build a 4 by 9 array, then turn it a quarter turn. Write one fact for each way of reading it together. Make one triangle card a day for a week and say all four facts.",
+      "standards": ["3.OA.B.6"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g3-m02-l05-c2",
+      "prompt": "Say: 'Ana says 56 ÷ 7 = 9. Check it with multiplication. Is Ana right?'",
+      "lookFor": "No: 7 × 9 = 63, not 56. Because 7 × 8 = 56, 56 ÷ 7 = 8.",
+      "ifNotYet": "Show the check on paper: write the division, then the multiplication under it with the answer and the divisor, and compare the product to the total. Check two divisions a day, one of them wrong on purpose, for a week.",
+      "standards": ["3.OA.B.6"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m02-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Fact families: multiply and divide",
+        "instructions_parent": "Your child writes each fact family on the lines and answers the checks. Read the problems aloud if that helps; a times table is fine to have nearby for checking.",
+        "items": [
+          {"type": "problem", "text": "Write the fact family for 2, 6 and 12.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write the fact family for 3, 5 and 15.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write the fact family for 4, 8 and 32.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A pack of juice boxes has 7 rows of 4, so 7 × 4 = 28. Write the two division facts it gives you.", "answer": "lines", "lines": 1},
+          {"type": "equation", "expressions": ["54 ÷ 9 = ___", "54 ÷ 6 = ___"], "text": "A muffin tray has 9 rows of 6, so 9 × 6 = 54. What is 54 ÷ 9? What is 54 ÷ 6?"},
+          {"type": "choice", "text": "Which fact is not in the family of 5, 8 and 40?", "choices": ["40 ÷ 8 = 5", "8 × 5 = 40", "40 ÷ 4 = 10"]},
+          {"type": "problem", "text": "Yuki says 63 stickers shared by 7 friends gives 9 each, so 63 ÷ 7 = 9. Check by multiplying: is Yuki right?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Felix packs 64 crayons into 8 boxes and says each box gets 7, so 64 ÷ 8 = 7. Check by multiplying. If it's wrong, fix it.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write the fact family for 6, 6 and 36. How many facts are there?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "6 × 7 = 42, so 42 ÷ 6 = 7 and 42 ÷ 7 = 6. One family of three numbers gives two times facts and two division facts.",
+        "show": [{"numeral": 6}, {"numeral": 7}, {"numeral": 42}]
+      },
+      {
+        "type": "choose",
+        "say": "5 × 9 = 45. Which division fact uses the same three numbers?",
+        "options": [{"text": "45 ÷ 5 = 8"}, {"text": "45 ÷ 9 = 5"}, {"text": "9 ÷ 5 = 45"}],
+        "answer": 1,
+        "hints": [
+          "In a division fact, the biggest number, the total, comes first.",
+          "Which one starts with 45 and uses only 45, 9 and 5?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "9 × 4 = 36. Use it: what is 36 ÷ 4?",
+        "a": 36,
+        "b": 4,
+        "op": "÷",
+        "options": [6, 8, 9],
+        "answer": 9,
+        "hints": [
+          "Which numbers in the times fact match 36 and 4?",
+          "In 9 × 4 = 36, what times 4 makes 36?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sam says 48 ÷ 6 = 9. Multiply to check. Is Sam right?",
+        "options": [{"text": "No. 6 × 9 = 54, so 48 ÷ 6 = 8."}, {"text": "Yes. 6 × 9 = 48."}],
+        "answer": 0,
+        "hints": [
+          "To check, multiply Sam's answer by 6. What is 6 × 9?",
+          "Is 6 × 9 the same as 48?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "35 ÷ 7 = ? Find it with a times fact: 7 × ? = 35.",
+        "a": 7,
+        "b": 5,
+        "op": "×",
+        "unknown": "b",
+        "options": [4, 5, 6],
+        "answer": 5,
+        "hints": [
+          "Count by 7s: 7, 14, 21... keep going until you reach 35.",
+          "How many 7s did you count to reach 35?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which facts are in the family of 3, 8 and 24? Sort them.",
+        "bins": [{"text": "In the family"}, {"text": "Not in the family"}],
+        "items": [
+          {"text": "3 × 8 = 24", "bin": 0},
+          {"text": "24 ÷ 3 = 8", "bin": 0},
+          {"text": "24 ÷ 8 = 3", "bin": 0},
+          {"text": "24 ÷ 4 = 6", "bin": 1},
+          {"text": "8 × 4 = 32", "bin": 1}
+        ],
+        "hints": [
+          "A fact is in the family only if it uses 3, 8 and 24 and nothing else.",
+          "Look at each fact. Does it have a 4 or a 6 or a 32 in it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "8 × 7 = 56. What is 56 ÷ 8?",
+        "options": [{"numeral": 6}, {"numeral": 8}, {"numeral": 7}],
+        "answer": 2,
+        "hints": [
+          "Find 56 and 8 in the times fact.",
+          "8 times what number makes 56?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You used times facts to find division facts and to check them.",
+        "offscreen": "Make a fact family triangle for a times fact you know. Say all four facts to someone at home."
+      }
+    ]
+  }
+}

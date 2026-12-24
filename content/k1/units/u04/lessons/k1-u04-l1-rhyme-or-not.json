@@ -1,0 +1,117 @@
+{
+  "id": "k1-u04-l1",
+  "order": 1,
+  "title": "Rhyme or Not?",
+  "strand": "literacy",
+  "domain": "phonological",
+  "week": 13,
+  "standards": ["RF.K.2.a"],
+  "skills": ["pa-rhyme-recognize"],
+  "foundations": ["P-LIT 1"],
+  "objective": "Says whether two spoken words rhyme with a thumbs up or down.",
+  "objectiveChild": "Today we listen for words that sound alike at the end, like cake and snake.",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "Rhyme picture cards (to print)",
+    "a sock or paper-bag puppet called Chef",
+    "a pillowcase or cloth bag",
+    "a blanket or towel",
+    "red and green paper circles",
+    "4 feeling faces (happy sad mad scared)",
+    "printable page (to print)",
+    "crayons"
+  ],
+  "manipulatives": ["rhyme-cards"],
+  "vocabulary": ["rhyme", "sound alike", "the end", "thumbs up", "thumbs down"],
+  "review": ["k1-u02-l1", "k1-u01-l2"],
+  "prerequisites": ["k1-u02-l1"],
+  "checks": [
+    {
+      "id": "k1-u04-l1-check",
+      "prompt": "On Friday or in a second sitting, or at snack, say 5 pairs with no pictures (3 rhymes, 2 not). \"Thumbs up or down? Goat, boat.\"",
+      "lookFor": "The right thumb for at least 4 of the 5 pairs, on their own.",
+      "ifNotYet": "Your child guesses or always picks thumbs up. Use the Scaffold moves and replay Picnic Gate in the next review session.",
+      "standards": ["RF.K.2.a"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u04-l1.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Rhyme or Not?",
+        "skill_ids": ["pa-rhyme-recognize"],
+        "instruction_for_parent": "Name both pictures in each row slowly. Ask: Do they sound alike at the end? Your child colors thumbs up for a rhyme or thumbs down if not.",
+        "layout": "pairs",
+        "items": [
+          {"pictures": ["cake", "snake"], "rhyme": true, "task": "color thumbs up or thumbs down"},
+          {"pictures": ["spoon", "moon"], "rhyme": true, "task": "color thumbs up or thumbs down"},
+          {"pictures": ["cake", "milk"], "rhyme": false, "task": "color thumbs up or thumbs down"},
+          {"pictures": ["pear", "bear"], "rhyme": true, "task": "color thumbs up or thumbs down"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. Today: do two words rhyme? Say each pair again after the app.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Listen. Cake, snake. They rhyme!",
+        "hints": [
+          "Listen again. Cake, snake.",
+          "Listen to the end. Cake, snake.",
+          "Cake and snake sound alike at the end!"
+        ],
+        "praise": "You listened to cake and snake. They sound alike at the end!",
+        "parentCard": "Say it with your child: cake, snake.",
+        "show": [{"picture": "cake"}, {"picture": "snake"}]
+      },
+      {
+        "type": "choose",
+        "say": "Pear, bear. Thumbs up or down?",
+        "hints": [
+          "Hmm, let's listen again. Pear, bear.",
+          "Listen to the end. Pear, bear. Same?",
+          "They sound alike. Tap thumbs up."
+        ],
+        "praise": "Thumbs up! You heard that pear and bear rhyme.",
+        "parentCard": "Ask: Does a bear eat pears? Silly!",
+        "options": [{"picture": "thumbs-up"}, {"picture": "thumbs-down"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Cake, milk. Thumbs up or down?",
+        "hints": [
+          "Hmm, let's listen again. Cake, milk.",
+          "Listen to the end. Cake, milk. Same?",
+          "Not alike. Tap thumbs down."
+        ],
+        "praise": "Thumbs down. You heard that cake and milk end differently.",
+        "parentCard": "Say both words slowly with your child.",
+        "options": [{"picture": "thumbs-up"}, {"picture": "thumbs-down"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Spoon, moon. Thumbs up or down?",
+        "hints": [
+          "Hmm, let's listen again. Spoon, moon.",
+          "Listen to the end. Spoon, moon. Same?",
+          "They sound alike. Tap thumbs up."
+        ],
+        "praise": "Thumbs up! You listened to the end. Spoon and moon rhyme.",
+        "parentCard": "Hold up a real spoon and say: spoon, moon.",
+        "options": [{"picture": "thumbs-up"}, {"picture": "thumbs-down"}],
+        "answer": 0
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's have a rhyme picnic with Chef.",
+        "offscreen": "Rhyme picnic"
+      }
+    ]
+  }
+}

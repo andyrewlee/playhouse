@@ -1,0 +1,169 @@
+{
+  "id": "g2-m05-l03",
+  "order": 3,
+  "title": "Add and make a new ten or hundred",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.NBT.B.7", "2.NBT.B.9"],
+  "objective": "Your child adds three-digit numbers when a place adds up to 10 or more, trading 10 ones for a ten and 10 tens for a hundred. They do it first with pieces, then connect each trade to the written method: the parts way (600 + 120 + 14) and the column way with a small 1 for each new ten or hundred.",
+  "objectiveChild": "I can add big numbers and make a new ten or a new hundred when I need to.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": ["The paper place-value pieces", "The place-value mat", "Index cards", "Three dice", "A grocery receipt", "A pencil and paper"],
+  "vocabulary": [
+    {
+      "word": "compose",
+      "meaning": "To put smaller pieces together to make a bigger one. 10 ones compose a ten."
+    },
+    {
+      "word": "trade",
+      "meaning": "To swap pieces for one piece worth the same: 10 tens for 1 hundred."
+    },
+    {"word": "regroup", "meaning": "To trade between places so each place has 9 or fewer."}
+  ],
+  "prerequisites": ["g2-m05-l02"],
+  "checks": [
+    {
+      "id": "g2-m05-l03-c1",
+      "prompt": "Write 247 + 135. Say: 'Add these with the pieces or a quick drawing. Show me where you made a new ten.'",
+      "lookFor": "382. Your child puts 7 and 5 ones together, sees 12 ones, trades 10 of them for a tens strip and adds it to the tens.",
+      "ifNotYet": "Play Under a Thousand (in this lesson's hands-on activities) for a week, saying 'ten ones, trade for a ten' each time.",
+      "standards": ["2.NBT.B.7"],
+      "milestone": "All checks right on one day, including one with two trades."
+    },
+    {
+      "id": "g2-m05-l03-c2",
+      "prompt": "Write 458 + 276 in columns. Say: 'Add these the written way. What do the little 1s stand for?'",
+      "lookFor": "734. The little 1 over the tens is the new ten made from 14 ones; the little 1 over the hundreds is the new hundred made from 13 tens.",
+      "ifNotYet": "Do the sum with pieces beside the written sum. Each time you trade pieces, write the little 1. Repeat with a new sum each day for a week.",
+      "standards": ["2.NBT.B.7", "2.NBT.B.9"],
+      "milestone": "All checks right on one day, including one with two trades."
+    },
+    {
+      "id": "g2-m05-l03-c3",
+      "prompt": "Say: 'Max says 365 + 172 = 4137. Is Max right? How do you know?'",
+      "lookFor": "No, it is 537. 6 tens and 7 tens make 13 tens, which is 1 hundred and 3 tens, so the 1 joins the hundreds instead of being written down.",
+      "ifNotYet": "Build 13 tens and trade 10 of them for a hundred square. Look at a few sums where the tens make 10 or more, and say the trade out loud.",
+      "standards": ["2.NBT.B.9"],
+      "milestone": "All checks right on one day, including one with two trades."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m05-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Add and make a new ten or hundred",
+        "instructions_parent": "Read the stories in the box aloud. Your child adds in columns, writing a small 1 above the next place for each new ten or new hundred. They may use the parts way in the margin instead, and check with pieces.",
+        "items": [
+          {"type": "info", "title": "Stories", "text": "**2.** Hana's class collected 416 cans one week and 327 the next. How many cans?\n**5.** Tomasz scored 287 points in one game and 145 in the next. How many points?\n**6.** A library got 569 new books in May and 274 in June. How many new books?\n**9.** A sticker book has 199 stickers. Zainab buys two of them. How many stickers?"},
+          {"type": "vertical", "numbers": ["238", "145"], "op": "+"},
+          {"type": "vertical", "numbers": ["416", "327"], "op": "+"},
+          {"type": "vertical", "numbers": ["352", "281"], "op": "+"},
+          {"type": "vertical", "numbers": ["463", "192"], "op": "+"},
+          {"type": "vertical", "numbers": ["287", "145"], "op": "+"},
+          {"type": "vertical", "numbers": ["569", "274"], "op": "+"},
+          {"type": "vertical", "numbers": ["398", "6"], "op": "+"},
+          {"type": "vertical", "numbers": ["455", "445"], "op": "+"},
+          {"type": "vertical", "numbers": ["199", "199"], "op": "+"},
+          {"type": "problem", "text": "Rohan says 365 + 172 = 4137. Is Rohan right? Fix it and say what Rohan forgot.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {
+        "type": "show",
+        "say": "10 ones make a new ten. 10 tens make a new hundred.",
+        "show": {"text": "10 ones = 1 ten      10 tens = 1 hundred"}
+      },
+      {
+        "type": "equation",
+        "say": "What is 247 plus 135?",
+        "a": 247,
+        "b": 135,
+        "op": "+",
+        "options": [372, 382, 3712],
+        "answer": 382,
+        "hints": [
+          "Add the ones: 7 and 5. Is that more than 9?",
+          "12 ones is 1 ten and 2 ones. Add that new ten to the tens."
+        ],
+        "praise": "You traded 10 ones for a new ten."
+      },
+      {
+        "type": "equation",
+        "say": "What is 365 plus 172?",
+        "a": 365,
+        "b": 172,
+        "op": "+",
+        "options": [437, 537, 4137],
+        "answer": 537,
+        "hints": [
+          "Add the tens: 6 tens and 7 tens. How many tens is that?",
+          "13 tens is 1 hundred and 3 tens. Add that new hundred to the hundreds."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the same as 13 tens?",
+        "options": [
+          {"text": "1 hundred and 3 tens"},
+          {"text": "13 hundreds"},
+          {"text": "1 ten and 3 ones"}
+        ],
+        "answer": 0,
+        "hints": [
+          "10 tens make a hundred. Can you make a hundred from 13 tens?",
+          "Bundle 10 of the 13 tens into a hundred. How many tens are left over?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 458 plus 276?",
+        "a": 458,
+        "b": 276,
+        "op": "+",
+        "options": [624, 734, 6134],
+        "answer": 734,
+        "hints": [
+          "Start with the ones: 8 and 6 make 14. What do you trade?",
+          "The tens get the new ten: 5 tens and 7 tens and 1 more. Trade again, then add the hundreds."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 690 plus 45?",
+        "a": 690,
+        "b": 45,
+        "op": "+",
+        "options": [635, 735, 7135],
+        "answer": 735,
+        "hints": [
+          "Add the tens: 9 tens and 4 tens. Is that more than 9 tens?",
+          "Trade 10 tens for a hundred. Add it to the 6 hundreds."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 199 plus 201?",
+        "a": 199,
+        "b": 201,
+        "op": "+",
+        "options": [300, 390, 400],
+        "answer": 400,
+        "hints": [
+          "9 ones and 1 one make 10 ones. Trade them for a ten. How many tens now?",
+          "Now there are 10 tens. Trade them for a hundred. How many hundreds in all?"
+        ],
+        "praise": "Two trades in one sum. You kept track of both."
+      },
+      {
+        "type": "done",
+        "say": "You made new tens and new hundreds when you added.",
+        "offscreen": "Add the numbers on two houses or two pages, and tell a grown-up each time you trade."
+      }
+    ]
+  }
+}

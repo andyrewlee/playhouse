@@ -1,0 +1,147 @@
+{
+  "id": "k2-u02-l05",
+  "order": 5,
+  "title": "Count to 30; Give Me Some",
+  "strand": "math",
+  "domain": "counting-cardinality",
+  "standards": ["K.CC.A.1", "K.CC.B.5", "K.CC.A.2"],
+  "skills": ["cc-rote-count", "cc-count-out"],
+  "foundations": [
+    "ELOF P-MATH 1",
+    "ELOF P-MATH 3",
+    "CA PLF Number Sense 1.1",
+    "CA PLF Number Sense 1.4"
+  ],
+  "objective": "I can count to 30 with you. When you ask for a number of things, I can count them out and stop.",
+  "objectiveChild": "I can count to 30 with you. When you ask for a number of things, I can count them out and stop.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "number path 1-30 (the first 3 strips of the 1-50 path)",
+    "12 small things to count out (crackers, blocks, spoons, toy cars)",
+    "a plate or bowl",
+    "a stuffed animal to be Hungry Bear",
+    "4 to 6 forks and spoons (Day 2)",
+    "paper plates for each family member (Day 2)"
+  ],
+  "manipulatives": ["number-path", "counters", "ten-frame"],
+  "vocabulary": [
+    "count",
+    "how many",
+    "give me",
+    "stop",
+    "the last number",
+    "twenty",
+    "twenty-one",
+    "thirty",
+    "next",
+    "number path"
+  ],
+  "review": ["k2-u01-l05", "k2-u01-l07"],
+  "checks": [
+    {
+      "id": "k2-u02-l05-check",
+      "prompt": "During Hungry Bear, setting the table or the app: put out a pile of 10 to 12 things and say, \"Please give me 5.\" Then try 7 or 8. Separately, ask, \"Count as high as you can.\"",
+      "lookFor": "counts out exactly the number asked (5, then 7 or 8) from a bigger pile, stops, and answers \"How many?\" with the number. Counts to 30 with at most 1 slip, or to 20 alone and past 20 with you.",
+      "ifNotYet": "Almost: counts out 3 to 5 correctly but goes past bigger numbers, or needs the ten frame; counts to 20 but stops at 29 or says \"twenty-ten.\"\nNot yet: grabs without counting, or counts out loud but gives a different number. Stay with \"Give me 2\" and \"Give me 3\" for a week, moving each object as you count.",
+      "standards": ["K.CC.A.1", "K.CC.B.5"],
+      "ifEasy": "Bigger numbers. Ask for 9, 10, then 12. Use a pile of 15 so your child has to stop.",
+      "milestone": "Counts to 30 with no more than 1 slip (to 20 on their own is on track), and counts out exactly 5 (then 6 to 10) from a bigger pile and stops, on 2 different days, in 2 formats (Hungry Bear and setting the table or the app)."
+    }
+  ],
+  "printablePdfs": ["printables/u02/k2-u02-l05.pdf"],
+  "printableSpec": {
+    "page_title": "Count to 30, Give Me Some",
+    "instructions_for_parent": "Read each line aloud. On the number path, your child touches each box and counts out loud; you can write the missing numbers while your child says them. Your child colors or draws exactly the number asked for, then stops.",
+    "sections": [
+      {
+        "type": "number_line",
+        "prompt": "Touch and count to 30. Say the missing numbers.",
+        "from": 1,
+        "to": 30,
+        "blanks": [10, 20, 21, 29, 30]
+      },
+      {
+        "type": "ten_frame",
+        "prompt": "Color 3 boxes in the first frame. Color 5 boxes in the second frame. Stop!",
+        "frames": [{"filled": 0, "size": 5}, {"filled": 0, "size": 5}]
+      },
+      {
+        "type": "count_and_circle",
+        "prompt": "Count. Circle how many.",
+        "items": [
+          {"picture": "spoon", "count": 4, "choices": [3, 4, 5]},
+          {"picture": "cookie", "count": 6, "choices": [6, 7, 5]}
+        ]
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Bear wants 4 cookies. Draw 4 cookies on Bear's plate. Count them. Stop at 4!",
+        "lines": 0
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Let's count to 30! Twenty-one is twenty and one.",
+        "show": {"numeral": "30"}
+      },
+      {"type": "listen", "say": "Count with me. 21, 22, 23, 24, 25.", "word": "21 22 23 24 25"},
+      {
+        "type": "choose",
+        "say": "What comes after 29?",
+        "hints": ["Twenty-nine is the end of the twenties. What new family comes next?"],
+        "options": [{"numeral": "30"}, {"numeral": "20"}],
+        "answer": 0
+      },
+      {
+        "type": "build",
+        "say": "Bear wants 3 cookies. Put 3 on the plate.",
+        "target": 3,
+        "container": "plate",
+        "item": "cookie"
+      },
+      {
+        "type": "build",
+        "say": "Bear wants 5 apples. Count and stop at 5.",
+        "target": 5,
+        "container": "plate",
+        "item": "apple"
+      },
+      {
+        "type": "count",
+        "say": "Tap each spoon as you count. How many?",
+        "picture": "spoon",
+        "count": 6,
+        "arrangement": "line",
+        "options": [5, 6, 7],
+        "answer": 6
+      },
+      {
+        "type": "build",
+        "say": "Bear wants 4 strawberries. Stop at 4.",
+        "target": 4,
+        "container": "plate",
+        "item": "strawberry"
+      },
+      {
+        "type": "choose",
+        "say": "What comes after 23?",
+        "hints": ["Count with me: twenty-one, twenty-two, twenty-three... what's next?"],
+        "options": [{"numeral": "22"}, {"numeral": "24"}, {"numeral": "30"}],
+        "answer": 1
+      },
+      {
+        "type": "build",
+        "say": "Bear wants 7 cookies. Count and stop at 7.",
+        "target": 7,
+        "container": "plate",
+        "item": "cookie"
+      },
+      {"type": "done", "say": "You counted each one and stopped. Now go set the table!"}
+    ]
+  }
+}

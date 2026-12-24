@@ -1,0 +1,78 @@
+{
+  "id": "g7-s05",
+  "number": 64,
+  "title": "How life changes",
+  "theme": "How do species change over time? Read cliffs like a stack of old newspapers, find your own arm in a chicken wing, hunt paper bugs, and run a fishery to see a population change with your own numbers.",
+  "lessons": ["g7-s05-l01", "g7-s05-l02", "g7-s05-l03", "g7-s05-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g7-s05-check-01",
+      "prompt": "Show two cliffs, bottom to top: jellyfish, trilobites, fish; and trilobites, fish, dinosaurs, horses. Say: 'Put it all in one order. What pattern do you see? Where would you look for the first birds, if they came from small dinosaurs?'",
+      "lookFor": "Jellyfish, trilobites, fish, dinosaurs, horses. Kinds appear and disappear in a steady order. In rocks from the time of the dinosaurs, above the first ones.",
+      "ifNotYet": "Revisit g7-s05-l01. Slide paper strips until matching layers are side by side, then read up from the bottom.",
+      "standards": ["MS-LS4-1"],
+      "lessons": ["g7-s05-l01"]
+    },
+    {
+      "id": "g7-s05-check-02",
+      "prompt": "Say: 'A mole digs with short, wide front legs. A bat flies with long ones. A mole cricket, an insect, digs with short, wide ones too. Which two are the closest family, and what would you look at to prove it?'",
+      "lookFor": "Mole and bat: both have one bone, two bones, many and digits. The cricket has no bones and matches the mole only by job.",
+      "ifNotYet": "Revisit g7-s05-l02. Sort five pairs into same plan and same job only, naming the bones.",
+      "standards": ["MS-LS4-2"],
+      "lessons": ["g7-s05-l02"]
+    },
+    {
+      "id": "g7-s05-check-03",
+      "prompt": "Show this table. Early embryo: snake, tiny leg buds; lizard, leg buds; chick, leg buds. Adult: snake, no legs; lizard, four legs; chick, two legs and two wings. Say: 'What do you notice? What do the embryos tell you that the adults don't?'",
+      "lookFor": "All three start with buds, and look more alike early on. It's a clue that snakes' ancestors had legs and that the three are related.",
+      "ifNotYet": "Revisit g7-s05-l02. Look at the dolphin embryos again, early and late, and list what's there in each.",
+      "standards": ["MS-LS4-3"],
+      "lessons": ["g7-s05-l02"]
+    },
+    {
+      "id": "g7-s05-check-04",
+      "prompt": "Say: 'Some grass near an old mine can live in soil that poisons other grass of the same kind. Explain how that could have come about. You may not say wanted, needed or tried.'",
+      "lookFor": "A few plants happened to be able to stand the poison. Others died there. The survivors set seed and passed it on, so over generations most of the grass there could.",
+      "ifNotYet": "Revisit g7-s05-l03. Play two generations of the bug hunt and tell it with vary, inherited, survive.",
+      "standards": ["MS-LS4-4"],
+      "lessons": ["g7-s05-l03"]
+    },
+    {
+      "id": "g7-s05-check-05",
+      "prompt": "Show: spring, 200 mice, 50 of them dark; next spring, 200 mice, 80 dark; the spring after, 200 mice, 120 dark. Say: 'Work out the percents. What's going on, and what might happen next?'",
+      "lookFor": "25%, 40%, 60%. Dark mice are likely surviving better and passing on the color. The share may go on rising unless the place changes.",
+      "ifNotYet": "Revisit g7-s05-l04. Turn each count into a percent, graph them, and ask who the parents were in each year.",
+      "standards": ["MS-LS4-6"],
+      "lessons": ["g7-s05-l04"]
+    },
+    {
+      "id": "g7-s05-check-06",
+      "prompt": "Say: 'You've designed a bird feeder that only small birds should be able to use. You have a cardboard one and some toy birds of different sizes. How would you use them to make the design better?'",
+      "lookFor": "Sets a goal, tests every size on the model, records which get in, changes one thing such as the hole, and tests again. Says what the model can't show.",
+      "ifNotYet": "Revisit g7-s05-l04. Run one fishing rule, change one number, run it again and compare.",
+      "standards": ["MS-ETS1-4"],
+      "lessons": ["g7-s05-l04"]
+    },
+    {
+      "id": "g7-s05-check-m1",
+      "prompt": "Say: 'Somebody claims that snakes are descended from lizards with legs. What would you hope to find in rocks, in skeletons and in embryos? What find would make you doubt it?'",
+      "lookFor": "Fossil snakes with small legs, of the right age; small hip or leg bones in some living snakes; leg buds in embryos. Doubt: snakes older than any lizard, or no bones that match.",
+      "ifNotYet": "Go back to the whales and make three columns, rocks, bones and embryos. Fill them for whales, then for snakes.",
+      "standards": ["MS-LS4-1", "MS-LS4-2", "MS-LS4-3"],
+      "lessons": ["g7-s05-l01", "g7-s05-l02"]
+    },
+    {
+      "id": "g7-s05-check-m2",
+      "prompt": "Say: 'A new spray killed 98 of every 100 weeds in a field in the first year. Ten years later it kills 40 of every 100. Explain the change with numbers. Then plan how you'd use a model to test a better way of using the spray.'",
+      "lookFor": "Survival went from 2% to 60%. The few that could stand it had the seeds, and passed it on. A model with cards or beans, one change to the rule at a time, repeated, and the share of resistant weeds counted.",
+      "ifNotYet": "Act it out with 100 beans, two of them marked. Take away the others, let the marked ones multiply, and count again.",
+      "standards": ["MS-LS4-4", "MS-LS4-6", "MS-ETS1-4"],
+      "lessons": ["g7-s05-l03", "g7-s05-l04"]
+    }
+  ]
+}

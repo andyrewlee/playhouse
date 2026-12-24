@@ -1,0 +1,166 @@
+{
+  "id": "g7-m04-l06",
+  "order": 6,
+  "title": "Solving problems with rational numbers",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.NS.A.3", "MP1", "MP4"],
+  "objective": "Your child solves real-world problems that need two or more of the four operations with positive and negative integers, fractions and decimals: depths, temperatures, bank balances, averages and rates. They follow a four-part plan (understand, estimate, solve, check), write one expression for the whole problem before working it out, and judge whether an answer is reasonable from its size and its sign.",
+  "objectiveChild": "I can solve a real problem with positive and negative numbers by making a plan, writing an expression and checking that my answer makes sense.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Index cards",
+    "A long strip of paper",
+    "Masking tape",
+    "A marker",
+    "A sticky note",
+    "A phone timer",
+    "Paper and a pencil",
+    "A calculator for checking at the end"
+  ],
+  "vocabulary": [
+    {"word": "expression", "meaning": "Numbers and operation signs that stand for one amount, such as −12.5 + 8(−0.75)."},
+    {"word": "estimate", "meaning": "A close, easy answer found by rounding, used to check that the exact answer is about the right size and sign."},
+    {"word": "reasonable", "meaning": "Makes sense in the situation: about the size of the estimate and with a sign that fits the story."},
+    {"word": "mean", "meaning": "The average: add the values and divide by how many there are. The mean of −3, 2 and −5 is −6 ÷ 3 = −2."},
+    {"word": "order of operations", "meaning": "The agreed order for working out an expression: brackets first, then multiplying and dividing, then adding and subtracting, each from left to right."}
+  ],
+  "prerequisites": ["g7-m04-l04", "g7-m04-l05"],
+  "checks": [
+    {
+      "id": "g7-m04-l06-c1",
+      "prompt": "Say: 'A diver is at −8 meters and goes down 1.5 meters each minute for 6 minutes. Write one expression for the new depth, estimate, then solve.'",
+      "lookFor": "−8 + 6(−1.5) = −8 + (−9) = −17 meters. An estimate such as 'about 8 more meters down, so about −16' and a check that the answer is deeper than −8.",
+      "ifNotYet": "Draw a vertical number line with the surface at 0, mark the start at −8, and make 6 jumps of 1.5 down. Then write what you did as an expression. Do one depth or temperature story a day for a week.",
+      "standards": ["7.NS.A.3", "MP4"],
+      "milestone": "All checks right on one day, with an estimate or a check given for at least one."
+    },
+    {
+      "id": "g7-m04-l06-c2",
+      "prompt": "Say: 'The temperature went from 2 °C to −13 °C over 5 hours at a steady rate. What was the change each hour? Then find the mean of −2.5, 4, −6 and −3.5.'",
+      "lookFor": "(−13 − 2) ÷ 5 = −15 ÷ 5 = −3 °C per hour. The mean is (−2.5 + 4 + (−6) + (−3.5)) ÷ 4 = −8 ÷ 4 = −2.",
+      "ifNotYet": "For the rate, mark both temperatures on a vertical number line and ask 'How far did it fall in all? Split that into 5 equal hours.' For the mean, add the values in two steps on the number line. Do one of each a day for a week.",
+      "standards": ["7.NS.A.3"],
+      "milestone": "All checks right on one day, with an estimate or a check given for at least one."
+    },
+    {
+      "id": "g7-m04-l06-c3",
+      "prompt": "Say: 'Sam worked out (−18.2)(4.9) and got 89.18. Without working it out, is Sam's answer reasonable? Explain.'",
+      "lookFor": "No: the size is reasonable, about 18 × 5 = 90, but the sign is wrong. One factor is negative, so the product must be negative: −89.18.",
+      "ifNotYet": "Before solving any problem this week, have your child say two things out loud: 'The answer is about ___' and 'The sign will be ___ because ___.' Then compare after solving.",
+      "standards": ["7.NS.A.3", "MP1"],
+      "milestone": "All checks right on one day, with an estimate or a check given for at least one."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m04-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Solving problems with rational numbers",
+        "instructions_parent": "For each problem, your child writes an estimate first and one expression for the whole problem in the work space, then solves it.",
+        "items": [
+          {"type": "problem", "text": "A submarine at −45 meters rises 3.5 meters each minute for 6 minutes. What is its new depth?", "answer": "box", "box_width": 1.8, "work": 0.8},
+          {"type": "problem", "text": "Overnight, the temperature went from 3.5 °C to −8.5 °C over 8 hours at a steady rate. What was the change each hour?", "answer": "box", "box_width": 1.8, "work": 0.8},
+          {"type": "problem", "text": "Aroha has 120 dollars, buys 4 games at 18.75 dollars each, then gets a 15-dollar refund. What is the balance now?", "answer": "box", "box_width": 1.8, "work": 0.8},
+          {"type": "problem", "text": "A stock's price changed by −1.20, 0.45, −0.80, 1.10 and −2.05 dollars over 5 days. What was the mean daily change?", "answer": "box", "box_width": 1.8, "work": 0.8},
+          {"type": "problem", "text": "A balloon changes height by −1 1/2 meters each second. How many seconds until it has changed height by −24 meters?", "answer": "box", "box_width": 1.8, "work": 0.8},
+          {"type": "problem", "text": "A recipe uses 3/4 cup of milk per batch. How much milk do 2 1/2 batches need?", "answer": "box", "box_width": 1.8, "work": 0.8},
+          {"type": "problem", "text": "A freezer at 5 °C cools 3.2 °C each hour. What is its temperature after 4.5 hours?", "answer": "box", "box_width": 1.8, "work": 0.8},
+          {"type": "problem", "text": "A hiker starts at 1,240 meters, goes down 85.5 meters every hour for 6 hours, then climbs 120 meters. What is the hiker's elevation now?", "answer": "box", "box_width": 1.8, "work": 0.8},
+          {"type": "problem", "text": "Yusuf says the mean of −4, −6, 3 and −1 is 2. Find and fix the mistake.", "answer": "lines", "lines": 2, "work": 0.6},
+          {"type": "problem", "text": "A water tank holds 380 liters. It loses 12.5 liters a day for 14 days, and then rain adds back 1/4 of what was lost. How much water is in the tank now?", "answer": "box", "box_width": 1.8, "work": 1.0}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Plan first, then solve. A diver at negative 12.5 meters goes down 0.75 meters a second for 8 seconds, and ends at negative 18.5 meters.", "show": [{"text": "−12.5 + 8(−0.75)"}, {"text": "= −12.5 + (−6)"}, {"text": "= −18.5"}]},
+      {
+        "type": "choose",
+        "say": "A diver at −12.5 meters goes down 0.75 meters each second for 8 seconds. Which expression gives the diver's new depth?",
+        "options": [{"text": "−12.5 + 8(−0.75)"}, {"text": "−12.5 + 8(0.75)"}, {"text": "(−12.5 + 8)(−0.75)"}],
+        "answer": 0,
+        "hints": [
+          "Going down is a negative change. What is the change each second?",
+          "The diver starts at negative 12.5 and then adds 8 equal changes. Which expression starts at negative 12.5 and adds 8 groups of negative 0.75?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is −12.5 + 8(−0.75)?",
+        "options": [{"text": "−6.5"}, {"text": "−18.5"}, {"text": "3.375"}, {"text": "18.5"}],
+        "answer": 1,
+        "hints": [
+          "Multiply before you add. What is 8 times negative 0.75?",
+          "8 times negative 0.75 is negative 6. Now add negative 12.5 and negative 6."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The temperature falls from 4 °C to −11 °C over 6 hours at a steady rate. What is the change each hour?",
+        "options": [{"text": "2.5 °C"}, {"text": "−15 °C"}, {"text": "−2.5 °C"}, {"text": "−1.25 °C"}],
+        "answer": 2,
+        "hints": [
+          "First find the whole change: from 4 down to negative 11. How far is that, and which way?",
+          "The whole change is negative 15. Split it into 6 equal hours."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Five daily low temperatures were −3, 2, −5.5, −1 and −2.5 degrees Celsius. What was the mean low temperature?",
+        "options": [{"text": "−2 °C"}, {"text": "2 °C"}, {"text": "−10 °C"}, {"text": "−2.8 °C"}],
+        "answer": 0,
+        "hints": [
+          "Add all five temperatures first. Negative 3 plus 2 is negative 1. Keep going.",
+          "The five temperatures add to negative 10. Now divide by how many days there were."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Jordan has 42.50 dollars and pays for 3 subscriptions of 8.75 dollars each. Put the steps of the plan in order.",
+        "items": [
+          {"text": "Understand: Jordan starts with 42.50 dollars and has 3 charges of 8.75 dollars."},
+          {"text": "Estimate: about 42 − 3 × 9 = 15 dollars."},
+          {"text": "Solve: 42.50 + 3(−8.75) = 42.50 − 26.25 = 16.25 dollars."},
+          {"text": "Check: 16.25 dollars is close to the estimate and is positive, so Jordan still has money."}
+        ],
+        "hints": [
+          "What do you need to know before you can do anything else?",
+          "The estimate comes before solving, and the check compares the answer with the estimate."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A pool's water level changes by −1 1/4 inches each hour. How many hours until the level has changed by −7 1/2 inches?",
+        "options": [{"text": "−6 hours"}, {"text": "9 3/8 hours"}, {"text": "6 hours"}, {"text": "8 3/4 hours"}],
+        "answer": 2,
+        "hints": [
+          "How many groups of negative 1 1/4 make negative 7 1/2? Which operation finds that?",
+          "Write both as fractions: negative 15/2 divided by negative 5/4. A count of hours can't be negative."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sam says (−18.2)(4.9) is about 9. Is that reasonable?",
+        "options": [
+          {"text": "Yes. 18 ÷ 2 is 9."},
+          {"text": "No. It is about (−18)(5), so it should be about −90."},
+          {"text": "No. It should be about 90, because both numbers are big."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Round each factor to an easy number. What is 4.9 close to?",
+          "Negative 18 times 5 is negative 90. Check both the size and the sign."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You planned, estimated, solved and checked real problems with positive and negative numbers.",
+        "offscreen": "Look at a 5-day weather forecast with some temperatures below 0, and find the mean low temperature. Estimate first."
+      }
+    ]
+  }
+}

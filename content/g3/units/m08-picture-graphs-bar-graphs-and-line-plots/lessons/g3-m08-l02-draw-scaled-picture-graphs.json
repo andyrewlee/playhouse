@@ -1,0 +1,137 @@
+{
+  "id": "g3-m08-l02",
+  "order": 2,
+  "title": "Draw scaled picture graphs",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.MD.B.3", "MP4"],
+  "objective": "Your child draws a picture graph from a table of data with several categories, choosing a key such as 2, 5 or 10 that fits all the numbers. They work out how many pictures each row needs by dividing, use half a picture where it fits, and give the graph a title, labels and a key.",
+  "objectiveChild": "I can choose a key and draw a picture graph where each picture stands for more than one.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "35 LEGO bricks, buttons or cereal pieces in four colors",
+    "A bowl",
+    "2 index cards",
+    "24 slips of paper for number and key cards",
+    "Paper and a pencil",
+    "Crayons"
+  ],
+  "vocabulary": [
+    {"word": "key", "meaning": "The note that tells how many one picture stands for."},
+    {"word": "title", "meaning": "The name at the top of a graph that tells what it is about."},
+    {"word": "label", "meaning": "A word that names each category, written beside its row."},
+    {"word": "data table", "meaning": "A table that lists each category and how many are in it."}
+  ],
+  "prerequisites": ["g3-m08-l01"],
+  "checks": [
+    {
+      "id": "g3-m08-l02-c1",
+      "prompt": "Give your child this table: Red cars 8, Blue cars 5, White cars 12. Say: 'Draw a picture graph where each picture stands for 2 cars. Give it a title, labels and a key.'",
+      "lookFor": "A title, the three labels, the key 'each picture = 2 cars', and rows of 4 pictures, 2 and a half pictures, and 6 pictures.",
+      "ifNotYet": "Skip count by 2s to each number and make a tally mark for each count; each tally is one picture. Draw one small graph a day this way for a week, then ask again.",
+      "standards": ["3.MD.B.3"],
+      "milestone": "Both checks right on one day, with a key that fits the data."
+    },
+    {
+      "id": "g3-m08-l02-c2",
+      "prompt": "Give your child this table: Monday 20 laps, Tuesday 35 laps, Wednesday 15 laps. Say: 'Which key would you use: each picture = 2, 5 or 10? Why? How many pictures go in each row?'",
+      "lookFor": "Key 5, because every number counts by 5s and the rows stay short: 4, 7 and 3 pictures. A key of 10 could work only with half pictures for 35 and 15.",
+      "ifNotYet": "Skip count by 2s, 5s and 10s to each number and see which one lands on all of them in a few counts. Try one table a day for a week, then ask again.",
+      "standards": ["3.MD.B.3"],
+      "milestone": "Both checks right on one day, with a key that fits the data."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m08-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Draw scaled picture graphs",
+        "instructions_parent": "Read the problems aloud if that helps. Your child writes the number of pictures in each box and draws the graphs for 7 and 10 in the spaces. Simple circles are fine; a half circle shows half a key.",
+        "items": [
+          {"type": "problem", "text": "The key says each picture = 2 goals. Hana's soccer team scored 10 goals. How many pictures?", "answer": "box"},
+          {"type": "problem", "text": "The key says each picture = 5. How many pictures show 35?", "answer": "box"},
+          {"type": "problem", "text": "The key says each picture = 10 pages. Diego read 70 pages this week. How many pictures go in Diego's row?", "answer": "box"},
+          {"type": "problem", "text": "The key says each picture = 2. How many pictures show 11?", "answer": "box"},
+          {"type": "problem", "text": "The key says each picture = 10. How many pictures show 45?", "answer": "box"},
+          {"type": "problem", "text": "Your data are 20, 35, 15 and 40. Which key fits best: 2, 5 or 3? How many pictures go in each row?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Draw a picture graph with a title, labels and a key for this table, with each picture = 2.", "answer": "space", "space": 1.7, "visual": {"kind": "table", "rows": [["Car color", "Cars"], ["Red", "6"], ["Blue", "9"], ["White", "12"]]}},
+          {"type": "problem", "text": "Nia wants to show 30 shells with a key of 10, and Nia drew 30 pictures. How many pictures should Nia draw?", "answer": "box"},
+          {"type": "problem", "text": "Three classes collected 50, 80 and 30 bottle caps. Why is a key of 10 better than a key of 2?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Make up a table with 4 categories that fits a key of 5. Draw the picture graph.", "answer": "space", "space": 1.4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "To draw a picture graph, first choose a key that fits all your numbers. With a key of 5 votes, 15 votes is 3 pictures, because 15 ÷ 5 = 3.",
+        "show": [{"text": "Key: each picture = 5 votes"}, {"text": "15 votes = 3 pictures"}]
+      },
+      {
+        "type": "equation",
+        "say": "The key says each picture stands for 5 votes. How many pictures do you draw to show 20 votes?",
+        "a": 20,
+        "b": 5,
+        "op": "÷",
+        "options": [4, 5, 20],
+        "answer": 4,
+        "hints": [
+          "How many 5s make 20?",
+          "Skip count by 5s to 20 and keep a finger up for each count."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The key says each picture stands for 2 apples. How should the row look to show 9 apples?",
+        "options": [{"text": "9 pictures"}, {"text": "4 pictures"}, {"text": "4 and a half pictures"}],
+        "answer": 2,
+        "hints": [
+          "How many whole pictures show 8 apples?",
+          "What part of a picture shows the 1 extra apple?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Your data are 10, 25, 40 and 15. Which key makes the graph easiest to draw?",
+        "options": [{"text": "Each picture = 5"}, {"text": "Each picture = 2"}, {"text": "Each picture = 3"}],
+        "answer": 0,
+        "hints": [
+          "Which number can you skip count by to land on all four numbers?",
+          "With a key of 2, how many pictures would 40 need? Is that a lot to draw?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Each picture stands for 10 stickers. You need to show 60 stickers. How many pictures do you draw?",
+        "a": 60,
+        "b": 10,
+        "op": "÷",
+        "options": [6, 10, 50],
+        "answer": 6,
+        "hints": [
+          "How many 10s make 60?",
+          "Count by 10s to 60 and keep track of how many counts you make."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Kai drew 3 pictures to show 15 votes, but the key says each picture stands for 10 votes. What should Kai draw?",
+        "options": [{"text": "15 pictures"}, {"text": "1 and a half pictures"}, {"text": "3 pictures is right"}],
+        "answer": 1,
+        "hints": [
+          "With this key, how many votes do Kai's 3 pictures stand for?",
+          "One whole picture is 10 votes. What part of a picture shows the other 5?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You chose keys and worked out how many pictures each row needs.",
+        "offscreen": "Count the forks, spoons and cups in your kitchen and draw a picture graph where each picture stands for 2."
+      }
+    ]
+  }
+}

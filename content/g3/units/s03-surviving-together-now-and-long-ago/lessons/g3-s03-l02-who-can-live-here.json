@@ -1,0 +1,120 @@
+{
+  "id": "g3-s03-l02",
+  "order": 2,
+  "title": "Who can live here?",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["3-LS4-3"],
+  "objective": "Your child tests which paper leaf holds its water longest, sorts nine living things by how well they would do in a desert, and changes the sort when new evidence comes in. They argue why some do well there, some get by and some can't survive.",
+  "objectiveChild": "I can use evidence to say who does well, who gets by and who can't survive in a habitat.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "3 equal pieces of paper towel",
+    "A bowl of water and a tray",
+    "Waxed paper",
+    "A sunny or airy place",
+    "25 slips of paper",
+    "A die",
+    "Paper, a pencil and crayons"
+  ],
+  "vocabulary": [
+    { "word": "habitat", "meaning": "The place where a living thing finds the water, food and shelter it needs." },
+    { "word": "adaptation", "meaning": "A body part or a habit, passed down in families, that helps a kind of living thing live where it does." },
+    { "word": "survive", "meaning": "To stay alive." },
+    { "word": "burrow", "meaning": "A hole or tunnel that an animal digs to live or hide in." }
+  ],
+  "prerequisites": ["g3-s03-l01", "g3-s02-l04"],
+  "checks": [
+    {
+      "id": "g3-s03-l02-c1",
+      "prompt": "Say: 'Think about the desert. Tell me something that does well there, something that only gets by in a few spots, and something that can't survive. Prove each one.'",
+      "lookFor": "Three fitting examples, each with a need and a feature, such as a cactus storing water, a leopard frog needing pools that last, and a fish that needs water to breathe.",
+      "ifNotYet": "Bring back the slips and do three a day, asking 'What does it need? Can it get that here?' Then ask again about a different habitat.",
+      "standards": ["3-LS4-3"],
+      "milestone": "Argues with evidence who can and can't survive in a habitat."
+    },
+    {
+      "id": "g3-s03-l02-c2",
+      "prompt": "Say: 'A duck, a mouse and a cactus are put on a lake with one small muddy island. Who does well, who gets by and who can't survive? Why?'",
+      "lookFor": "The duck does well. The mouse may get by on the island if it finds food. The cactus is likely to rot in wet ground. Each has a reason.",
+      "ifNotYet": "Play Survivor Draft, stopping after each feature to say how it helps or hurts in that place.",
+      "standards": ["3-LS4-3"],
+      "milestone": "Argues with evidence who can and can't survive in a habitat."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-s03-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Who can live here?",
+        "instructions_parent": "Put the slips, the leaves and the passage away first. Your child works from memory; read a question aloud if that helps. In 6 and 7, any answer with a reason that fits the place is right.",
+        "items": [
+          { "type": "problem", "text": "What is a habitat?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Which leaf lost its water first: flat, rolled, or rolled in waxed paper? What does that tell you about a cactus?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "How does a spadefoot toad survive in a desert when its skin dries out so easily?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Leopard frog tadpoles take a year or more to grow up. Why can these frogs live only in a few places in the desert?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name one animal that couldn't survive in the desert. Say what it needs that it couldn't get.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a plant that would do well on a cold, windy mountaintop. Label two features and say how each helps.", "answer": "space", "space": 2 },
+          { "type": "problem", "text": "A pond has clear water, a muddy bottom and a few reeds. For each one, write **does well**, **gets by** or **can't survive**, with a reason: a cactus, a duck, a squirrel.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Mia says, \"If a polar bear moved to the desert, it would get used to it and lose its fur.\" What would you tell her?", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "A habitat is the place where a living thing finds what it needs. Not everyone fits in the same place.", "show": [{ "text": "does well" }, { "text": "gets by" }, { "text": "can't survive" }] },
+      {
+        "type": "choose",
+        "say": "Three wet paper leaves sit in the sun. Which stays wet the longest?",
+        "options": [{ "text": "the flat one" }, { "text": "the one rolled in waxed paper" }, { "text": "the one that is only rolled" }],
+        "answer": 1,
+        "hints": ["Which one has the least part touching the air?", "Wax keeps water in, as a cactus's skin does."]
+      },
+      {
+        "type": "sort",
+        "say": "It is a hot, dry desert. Who does well, and who can't survive?",
+        "bins": [{ "text": "Does well" }, { "text": "Can't survive" }],
+        "items": [
+          { "text": "a cactus that stores water", "bin": 0 },
+          { "text": "a trout", "bin": 1 },
+          { "text": "a rat that gets water from seeds", "bin": 0 },
+          { "text": "a water lily", "bin": 1 }
+        ],
+        "hints": ["Where would each one get its water?", "Trout and water lilies need to be in water all the time."]
+      },
+      {
+        "type": "choose",
+        "say": "A frog's tadpoles need a whole year in water. Where in a desert could that frog live?",
+        "options": [{ "text": "anywhere it rains once" }, { "text": "nowhere at all" }, { "text": "only by a pool that never dries up" }],
+        "answer": 2,
+        "hints": ["How long does a puddle last in the desert?", "Its young need water for a year. Which spot has that?"]
+      },
+      {
+        "type": "choose",
+        "say": "A spadefoot toad spends most of the year deep underground. Why does that help it?",
+        "options": [{ "text": "It is cooler and its skin doesn't dry out" }, { "text": "There is more sunlight there" }, { "text": "It is warmer for swimming" }],
+        "answer": 0,
+        "hints": ["What does hot, dry air do to damp skin?", "Under the ground it is out of the sun and the dry air."]
+      },
+      {
+        "type": "choose",
+        "say": "A polar bear is taken to a hot desert. What would most likely happen?",
+        "options": [{ "text": "It would lose its fur and be fine" }, { "text": "It would get too hot and find no food it can hunt" }, { "text": "It would turn into a desert bear" }],
+        "answer": 1,
+        "hints": ["What is its thick fur good for?", "One bear can't change its body to fit a new place."]
+      },
+      {
+        "type": "place",
+        "say": "Put each feature in the place where it helps the most.",
+        "items": [{ "text": "gills" }, { "text": "thick fur and fat" }, { "text": "waxy skin" }],
+        "spots": [{ "text": "desert" }, { "text": "lake" }, { "text": "snow" }],
+        "answer": [1, 2, 0],
+        "hints": ["What is hard about each place?", "Breathing under water, staying warm, and keeping water in."]
+      },
+      { "type": "done", "say": "You can tell who fits a place, and why!", "offscreen": "Look at one small spot outside, such as a crack in the sidewalk. Who does well there? What would never survive?" }
+    ]
+  }
+}

@@ -1,0 +1,367 @@
+/**
+ * The engine on a page: a mount on the game's stage that turns touch, keys, buttons and the camera
+ * into what the engine understands, steps it once a frame, and moves the things the page has drawn.
+ *
+ * The page draws what is there (`Snap`, sent when it changes, a few times a minute); this moves it
+ * (sixty times a second). They meet in the elements' names: `data-thing`, `data-hero`, `data-hand`
+ * follow the engine, and `data-act`, `data-move` are pressed. The things are real buttons, so
+ * a keyboard, a switch or a screen reader plays too: pressing one gets it, wherever it is.
+ */
+import type { Move, PlaySpec } from "@playhouse/curriculum"
+import { Effect, Queue, Schema, Stream } from "effect"
+import { Mount } from "effect/ui"
+import type { Visual } from "../engine/types"
+import { Bodies } from "./bodies"
+import type { CameraTrouble, Seeing } from "./camera"
+import { HEIGHT, Play, type Hand, type Input, type PlayEvent } from "./engine"
+import type { Question } from "./questions"
+
+/** A picture for the page to draw; the engine passes it through. */
+const Drawn = Schema.Unknown as unknown as Schema.Codec<Visual>
+const Named = { key: Schema.String, label: Schema.String, visual: Drawn }
+
+/** What is on the stage, apart from where. */
+export const Snap = Schema.Struct({
+	index: Schema.Finite,
+	total: Schema.Finite,
+	say: Schema.String,
+	show: Schema.NullOr(Drawn),
+	aim: Schema.String,
+	got: Schema.Finite,
+	need: Schema.Finite,
+	things: Schema.Array(
+		Schema.Struct({
+			...Named,
+			wrong: Schema.Boolean,
+			glow: Schema.Boolean,
+			picked: Schema.Boolean,
+		}),
+	),
+	bins: Schema.Array(Schema.Struct({ ...Named, left: Schema.Finite, width: Schema.Finite })),
+	options: Schema.Array(
+		Schema.Struct({
+			...Named,
+			move: Schema.String,
+			wrong: Schema.Boolean,
+			glow: Schema.Boolean,
+		}),
+	),
+	heroes: Schema.Array(Schema.Finite),
+})
+export type Snap = typeof Snap.Type
+
+/** Something that happened, for the page to say or show. */
+export type StageReport =
+	| { readonly _tag: "Drew"; readonly snap: Snap }
+	| { readonly _tag: "Happened"; readonly event: PlayEvent }
+	/** With the camera: whether anybody is in the picture. */
+	| { readonly _tag: "Saw"; readonly anybody: boolean }
+	| { readonly _tag: "Trouble"; readonly trouble: CameraTrouble }
+
+export const snapOf = (play: Play): Snap => {
+	const { got, need } = play.progress
+	return {
+		index: play.index,
+		total: play.questions.length,
+		say: play.question?.say ?? "",
+		show: play.show ?? null,
+		aim: play.question?.aim ?? "pick",
+		got,
+		need,
+		things: play.things.map((thing) => ({
+			key: thing.key,
+			label: thing.item.label,
+			visual: thing.item.visual,
+			wrong: thing.wrong,
+			glow: thing.glow,
+			picked: thing.key === play.selected,
+		})),
+		bins: play.bins.map((bin) => ({
+			key: bin.key,
+			label: bin.item.label,
+			visual: bin.item.visual,
+			left: (bin.x - bin.w / 2) / play.width,
+			width: bin.w / play.width,
+		})),
+		options: play.options.map((option) => ({
+			key: option.key,
+			label: option.item.label,
+			visual: option.item.visual,
+			move: option.move,
+			wrong: option.wrong,
+			glow: option.glow,
+		})),
+		heroes: play.heroes.map((hero) => hero.player),
+	}
+}
+
+const ARROWS: Readonly<Record<string, readonly [number, number]>> = {
+	ArrowLeft: [-1, 0],
+	ArrowRight: [1, 0],
+	ArrowUp: [0, -1],
+	ArrowDown: [0, 1],
+}
+const KEY_MOVES: Readonly<Record<string, Move>> = {
+	ArrowLeft: "left",
+	ArrowRight: "right",
+	ArrowUp: "jump",
+	ArrowDown: "squat",
+}
+
+export const Stage = Mount.makeStream(
+	"play/Stage",
+	{
+		args: {
+			spec: Schema.Unknown as unknown as Schema.Codec<PlaySpec>,
+			questions: Schema.Unknown as unknown as Schema.Codec<readonly Question[]>,
+			seed: Schema.Finite,
+			calm: Schema.Boolean,
+			camera: Schema.Boolean,
+		},
+	},
+	(node: HTMLElement, { spec, questions, seed, calm, camera }) =>
+		Stream.callback<StageReport>(
+			Effect.fnUntraced(function* (queue) {
+				const send = (report: StageReport) => {
+					Queue.offerUnsafe(queue, report)
+				}
+				const wide = () => {
+					const box = node.getBoundingClientRect()
+					return box.height > 0 ? Math.max(420, (HEIGHT * box.width) / box.height) : 1600
+				}
+				const still = globalThis.matchMedia?.("(prefers-reduced-motion: reduce)").matches ?? false
+				const play = new Play({ spec, questions, seed, width: wide(), calm: calm || still })
+
+				// ---- touch, mouse and keys
+				type Finger = Hand & { at: number; done: boolean }
+				const fingers = new Map<number, Finger>()
+				const keys = new Set<string>()
+				let aimed: { x: number; y: number } | null = null
+				let jump = false
+				let moves: Move[] = []
+				const point = (e: PointerEvent) => {
+					const box = node.getBoundingClientRect()
+					return {
+						x: ((e.clientX - box.left) / box.width) * play.width,
+						y: ((e.clientY - box.top) / box.height) * HEIGHT,
+					}
+				}
+				const named = (e: Event, name: string) =>
+					(e.target as Element | null)?.closest?.(`[${name}]`)?.getAttribute(name) ?? null
+				const press = (e: Event): boolean => {
+					const move = named(e, "data-move")
+					if (move === null) return false
+					if (play.you === "hop") jump = true
+					else moves.push(move as Move)
+					return true
+				}
+				const down = (e: PointerEvent) => {
+					if (e.button > 0 || press(e)) return
+					const at = point(e)
+					aimed = at
+					if (play.you === "hop") jump = true
+					fingers.set(e.pointerId, {
+						id: `p${e.pointerId}`,
+						...at,
+						speed: 0,
+						by: "pointer",
+						tap: true,
+						at: e.timeStamp,
+						done: false,
+					})
+					try {
+						node.setPointerCapture?.(e.pointerId)
+					} catch {
+						// A synthetic pointer can't be captured; the game still works.
+					}
+				}
+				const move = (e: PointerEvent) => {
+					const at = point(e)
+					if (e.pointerType === "mouse" || fingers.has(e.pointerId)) aimed = at
+					const had = fingers.get(e.pointerId)
+					if (!had) return
+					const ms = Math.max(4, e.timeStamp - had.at)
+					fingers.set(e.pointerId, {
+						...had,
+						...at,
+						speed: (Math.hypot(at.x - had.x, at.y - had.y) / ms) * 1000,
+						at: e.timeStamp,
+					})
+				}
+				// kept for one more frame, so a tap shorter than a frame still counts
+				const up = (e: PointerEvent) => {
+					const had = fingers.get(e.pointerId)
+					if (had) had.done = true
+				}
+				/** Pressed without a pointer: a keyboard, a switch or a screen reader. */
+				const click = (e: MouseEvent) => {
+					if (e.detail !== 0) return
+					const key = named(e, "data-act")
+					if (key !== null) play.act(key)
+					else press(e)
+				}
+				const keydown = (e: KeyboardEvent) => {
+					const typed = (e.target as Element | null)?.closest?.("input, textarea, select")
+					if (typed || e.metaKey || e.ctrlKey || e.altKey) return
+					const onButton = (e.target as Element | null)?.closest?.("button") != null
+					const jumps = e.key === "ArrowUp" || (e.key === " " && !onButton)
+					if (play.you === "hop" && jumps) jump = true
+					else if (play.you === "body" && e.key in KEY_MOVES && !e.repeat)
+						moves.push(KEY_MOVES[e.key]!)
+					else if ((play.you === "slide" || play.you === "steer") && e.key in ARROWS)
+						keys.add(e.key)
+					else return
+					e.preventDefault()
+				}
+				const keyup = (e: KeyboardEvent) => {
+					keys.delete(e.key)
+				}
+
+				// ---- the camera
+				let seeing: Seeing | null = null
+				let seen: Input | null = null
+				let anybody: boolean | null = null
+				let over = false
+				const watch = async () => {
+					const video = node.querySelector<HTMLVideoElement>("video[data-camera]")
+					if (!video) throw new Error("none")
+					const { openCamera } = await import("./camera")
+					const opened = await openCamera(video)
+					if (over) return opened.stop()
+					seeing = opened
+					const bodies = new Bodies(play.you)
+					let alone = 0
+					while (!over) {
+						const time = performance.now() / 1000
+						const input = bodies.read(await opened.next(), time, play.width)
+						if (bodies.players > 0) alone = time
+						if (seen === null || time - alone < 1) {
+							const waiting = seen?.moves ?? []
+							const jumped = new Set(seen?.heroes.filter((h) => h.jump).map((h) => h.player))
+							// a move made since the last frame isn't lost to a newer look
+							seen = {
+								hands: input.hands,
+								moves: [...waiting, ...input.moves],
+								heroes: input.heroes.map((h) => (jumped.has(h.player) ? { ...h, jump: true } : h)),
+							}
+						} else seen = { hands: [], heroes: [], moves: [] }
+						const now = bodies.players > 0
+						if (now !== anybody) {
+							anybody = now
+							send({ _tag: "Saw", anybody: now })
+						}
+					}
+				}
+
+				// ---- the frames
+				const inputNow = (dt: number): Input => {
+					const heroes: Input["heroes"][number][] = [...(seen?.heroes ?? [])]
+					if (play.you === "hop") {
+						if (jump) heroes.push({ player: 0, jump: true })
+					} else if (keys.size > 0) {
+						const hero = play.heroes[0]
+						const from = hero ?? { x: play.width / 2, y: HEIGHT / 2 }
+						let [x, y] = [from.x, from.y]
+						for (const key of keys) {
+							x += ARROWS[key]![0] * 1000 * Math.max(dt, 0.016)
+							y += ARROWS[key]![1] * 1000 * Math.max(dt, 0.016)
+						}
+						heroes.push({ player: 0, x: x / play.width, y: y / HEIGHT })
+						aimed = null
+					} else if (aimed && (play.you === "slide" || play.you === "steer"))
+						heroes.push({ player: 0, x: aimed.x / play.width, y: aimed.y / HEIGHT })
+					const input: Input = {
+						hands: [...(seen?.hands ?? []), ...fingers.values()],
+						heroes,
+						moves: [...(seen?.moves ?? []), ...moves],
+					}
+					jump = false
+					moves = []
+					if (seen)
+						seen = { ...seen, moves: [], heroes: seen.heroes.map((h) => ({ ...h, jump: false })) }
+					for (const [id, finger] of fingers) {
+						if (finger.done) fingers.delete(id)
+						else fingers.set(id, { ...finger, tap: false, speed: finger.speed * 0.6 })
+					}
+					return input
+				}
+				let drawn = -1
+				const place = (hands: readonly Hand[]) => {
+					const scale = node.clientHeight / HEIGHT
+					const put = (el: HTMLElement, x: number, y: number) => {
+						el.style.transform = `translate(${(x * scale).toFixed(1)}px, ${(y * scale).toFixed(1)}px) translate(-50%, -50%)`
+						el.style.visibility = "visible"
+					}
+					for (const el of node.querySelectorAll<HTMLElement>("[data-thing]")) {
+						const thing = play.things.find((each) => each.key === el.dataset["thing"])
+						if (!thing) continue
+						put(el, thing.x, thing.y)
+						el.style.setProperty("--r", `${(thing.r * scale).toFixed(1)}px`)
+						el.style.setProperty("--held", thing.held.toFixed(2))
+					}
+					for (const el of node.querySelectorAll<HTMLElement>("[data-hero]")) {
+						const hero = play.heroes.find((each) => String(each.player) === el.dataset["hero"])
+						if (hero) put(el, hero.x, hero.y)
+					}
+					const showing = hands.filter((hand) => hand.by === "body")
+					node.querySelectorAll<HTMLElement>("[data-hand]").forEach((el, i) => {
+						const hand = showing[i]
+						if (hand) put(el, hand.x, hand.y)
+						else el.style.visibility = "hidden"
+					})
+				}
+				let before = performance.now()
+				let frame = 0
+				const tick = (now: number) => {
+					frame = requestAnimationFrame(tick)
+					const dt = Math.max(0, (now - before) / 1000)
+					before = now
+					// with the camera, the game waits until somebody is there to play it
+					if (camera && !anybody && fingers.size === 0) return
+					play.resize(wide())
+					const input = inputNow(dt)
+					for (const event of play.step(dt, input)) send({ _tag: "Happened", event })
+					if (play.version !== drawn) {
+						drawn = play.version
+						send({ _tag: "Drew", snap: snapOf(play) })
+					}
+					place(input.hands)
+				}
+
+				yield* Effect.acquireRelease(
+					Effect.sync(() => {
+						node.addEventListener("pointerdown", down)
+						node.addEventListener("pointermove", move)
+						node.addEventListener("pointerup", up)
+						node.addEventListener("pointercancel", up)
+						node.addEventListener("click", click)
+						window.addEventListener("keydown", keydown)
+						window.addEventListener("keyup", keyup)
+						frame = requestAnimationFrame(tick)
+						if (camera)
+							watch().catch((cause: unknown) => {
+								if (over) return
+								const word = cause instanceof Error ? cause.message : ""
+								send({
+									_tag: "Trouble",
+									trouble: word === "no" || word === "none" ? word : "slow",
+								})
+							})
+					}),
+					() =>
+						Effect.sync(() => {
+							over = true
+							cancelAnimationFrame(frame)
+							seeing?.stop()
+							node.removeEventListener("pointerdown", down)
+							node.removeEventListener("pointermove", move)
+							node.removeEventListener("pointerup", up)
+							node.removeEventListener("pointercancel", up)
+							node.removeEventListener("click", click)
+							window.removeEventListener("keydown", keydown)
+							window.removeEventListener("keyup", keyup)
+						}),
+				)
+			}),
+		),
+)

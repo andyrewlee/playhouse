@@ -1,0 +1,119 @@
+{
+  "id": "g8-s03-l03",
+  "order": 3,
+  "title": "Winds and currents",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-ESS2-6"],
+  "objective": "Your child heats a dish of water in the middle to see a loop form, then draws a straight line on a turning plate and sees it bend. They put the two ideas together to explain trade winds, westerlies and the great rings of current in the oceans.",
+  "objectiveChild": "I can model how uneven heating and Earth's spin make the world's winds and ocean currents.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A clear glass baking dish and three mugs",
+    "Hot tap water and ice",
+    "Food coloring in two colors and a dropper or straw",
+    "A paper plate and a pushpin",
+    "A ruler and two markers",
+    "A world map or globe",
+    "A die and two coins"
+  ],
+  "vocabulary": [
+    { "word": "convection", "meaning": "A loop of moving air or water, made when warm parts rise and cool parts sink." },
+    { "word": "Coriolis effect", "meaning": "The way Earth's spin makes long-distance winds and currents bend: right in the north, left in the south." },
+    { "word": "trade winds", "meaning": "Steady winds that blow from the east near the tropics." },
+    { "word": "current", "meaning": "A stream of water moving through the ocean." },
+    { "word": "gyre", "meaning": "A huge ring of ocean currents, turning clockwise in the north and the other way in the south." }
+  ],
+  "prerequisites": ["g8-s03-l02", "g8-s01-l02"],
+  "checks": [
+    {
+      "id": "g8-s03-l03-c1",
+      "prompt": "Say: 'Draw Earth and show me why there are winds at all. Then add the spin, and show me how it changes them.'",
+      "lookFor": "Warm air rises at the equator, cooler air slides in from north and south, and air loops back. With the spin, the arrows bend right in the north and left in the south.",
+      "ifNotYet": "Draw the loop without any spin until it's easy. On another day, add the plate and trace each curve outward with a finger.",
+      "standards": ["MS-ESS2-6"],
+      "milestone": "Models how uneven heating and Earth's rotation move air and oceans."
+    },
+    {
+      "id": "g8-s03-l03-c2",
+      "prompt": "Show a map of the Atlantic. Say: 'A crate falls off a ship near Florida. Where might it go, and what is carrying it?'",
+      "lookFor": "North along the US coast and across toward Europe, in a clockwise ring. Winds drag the water, the spin bends it, and land turns it aside.",
+      "ifNotYet": "Draw the Pacific ring again, push it with the trade winds and the westerlies, then do the same on the Atlantic.",
+      "standards": ["MS-ESS2-6"],
+      "milestone": "Models how uneven heating and Earth's rotation move air and oceans."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-s03-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Winds and currents",
+        "instructions_parent": "Turn the drawings over. The paper plate may stay out for testing ideas. In 8, look for both halves: what changes and what stays the same.",
+        "items": [
+          { "type": "problem", "text": "Why does the equator get more heat from the sun than the poles do?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What is wind, and what starts it?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "In the dish, where did the water rise, and where did it sink? What part of Earth does each place stand for?", "answer": "lines", "lines": 2 },
+          { "type": "choice", "text": "In the northern half of the world, which way does the spin of Earth bend a moving current?", "choices": ["to its left", "to its right"] },
+          { "type": "problem", "text": "Draw the North Pacific gyre. Show its direction, and mark where the water is warm and where it is cold.", "answer": "space", "space": 1.9 },
+          { "type": "problem", "text": "Name two ways in which heat is carried from the equator toward the poles.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Jonah says, \"My sink drains clockwise because we live north of the equator.\" Explain what's wrong with this.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Imagine that Earth stopped spinning but the sun still heated the equator most. How would the winds be different? What would stay the same? Draw or explain.", "answer": "space", "space": 1.7 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "The sun heats Earth unevenly, and Earth spins. What does that do to the wind?", "show": [{ "text": "heat" }, { "text": "spin" }] },
+      {
+        "type": "choose",
+        "say": "What gets the wind moving in the first place?",
+        "options": [{ "text": "Trees waving" }, { "text": "Some places heating up more than others" }, { "text": "Ocean waves" }],
+        "answer": 1,
+        "hints": ["In the dish, why did the water in the middle rise?", "Warm air rises, and cooler air slides in below it."]
+      },
+      {
+        "type": "choose",
+        "say": "A wind heads south from Canada for a thousand miles. Which way does Earth's spin bend it?",
+        "options": [{ "text": "to its right, toward the west" }, { "text": "to its left, toward the east" }, { "text": "it goes straight south" }],
+        "answer": 0,
+        "hints": ["In the northern half, things bend to the right of the way they are heading.", "Face south and hold out your right hand. Where does it point?"]
+      },
+      {
+        "type": "sort",
+        "say": "Does Earth's spin steer it in a way you'd notice?",
+        "bins": [{ "text": "Yes" }, { "text": "No, it's too small" }],
+        "items": [
+          { "text": "the trade winds", "bin": 0 },
+          { "text": "water in a sink", "bin": 1 },
+          { "text": "an ocean gyre", "bin": 0 },
+          { "text": "a stirred cup of tea", "bin": 1 }
+        ],
+        "hints": ["How far does each one travel?", "The effect needs hundreds of miles to show."]
+      },
+      {
+        "type": "order",
+        "say": "Put the chain in order, from the sun to the duck on the beach.",
+        "items": [{ "text": "the sun heats the equator most" }, { "text": "air rises and winds blow" }, { "text": "winds drag the sea's surface" }, { "text": "a current carries a toy to shore" }],
+        "hints": ["What starts everything?", "The wind has to blow before it can push the water."]
+      },
+      {
+        "type": "choose",
+        "say": "Which way does the great ring of current in the North Pacific turn?",
+        "options": [{ "text": "counterclockwise" }, { "text": "it changes every day" }, { "text": "clockwise" }],
+        "answer": 2,
+        "hints": ["In the north, moving water bends to the right.", "Keep turning right, and which way do you go around?"]
+      },
+      {
+        "type": "choose",
+        "say": "Why is the sea off California cold, even in summer?",
+        "options": [{ "text": "A current brings cool water from the north" }, { "text": "The sun never shines there" }, { "text": "It is deeper than other seas" }],
+        "answer": 0,
+        "hints": ["Think of the ring in the North Pacific. Which way is the water going on that side?", "It is heading back toward the equator from the cold north."]
+      },
+      { "type": "done", "say": "You followed a duck around an ocean.", "offscreen": "Hold a thread in a doorway between a warm room and a cool one. Which way does it lean?" }
+    ]
+  }
+}

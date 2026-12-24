@@ -1,0 +1,525 @@
+{
+  "level": "g8",
+  "together": [
+    {
+      "title": "Animal Farm",
+      "by": "George Orwell",
+      "year": 1945,
+      "kind": "story",
+      "why": "The animals throw out the farmer and write seven rules, and then somebody starts changing the rules at night.",
+      "easy": true,
+      "care": "A loyal horse is sent to his death, and animals are killed."
+    },
+    {
+      "title": "Fahrenheit 451",
+      "by": "Ray Bradbury",
+      "year": 1953,
+      "kind": "story",
+      "why": "Firemen burn books, everyone has a wall-sized television, and one fireman takes a book home to see why.",
+      "care": "A suicide attempt, a woman who burns, and a war."
+    },
+    {
+      "title": "To Kill a Mockingbird",
+      "by": "Harper Lee",
+      "year": 1960,
+      "kind": "story",
+      "why": "Scout's father defends a Black man in an Alabama town that has already made up its mind.",
+      "care": "Racist slurs and a rape charge. Worth asking why we hear so little from Tom Robinson himself."
+    },
+    {
+      "title": "The Diary of a Young Girl",
+      "by": "Anne Frank",
+      "year": 1947,
+      "kind": "true",
+      "why": "She is funny, cross, in love and very sharp about the people she's shut up with, and she wanted to be read.",
+      "care": "Anne died in a camp at fifteen. She writes frankly about her body."
+    },
+    {
+      "title": "The Book Thief",
+      "by": "Markus Zusak",
+      "year": 2005,
+      "kind": "story",
+      "why": "Death tells the story of a girl in Nazi Germany who steals books, and he has grown fond of her.",
+      "care": "People you love are killed by bombs."
+    },
+    {
+      "title": "Twelve Angry Men",
+      "by": "Reginald Rose",
+      "year": 1954,
+      "kind": "story",
+      "why": "Eleven jurors want to vote guilty and go home, and one isn't sure. Share out the parts and read it aloud.",
+      "easy": true,
+      "care": "A murder trial with a possible death sentence, and a juror full of prejudice."
+    },
+    {
+      "title": "A Raisin in the Sun",
+      "by": "Lorraine Hansberry",
+      "year": 1959,
+      "kind": "story",
+      "why": "A check for ten thousand dollars is coming, and everyone in a crowded Chicago apartment has a different dream for it.",
+      "care": "Racism, talk of abortion, and some strong words."
+    },
+    {
+      "title": "The House on Mango Street",
+      "by": "Sandra Cisneros",
+      "year": 1984,
+      "kind": "story",
+      "why": "Very short chapters about one street in Chicago, by a girl who is going to leave it and come back for the others.",
+      "care": "Hints of abuse, and an assault that is not described in detail."
+    },
+    {
+      "title": "Chains",
+      "by": "Laurie Halse Anderson",
+      "year": 2008,
+      "kind": "story",
+      "why": "Isabel was promised her freedom and was sold instead, so she spies for whichever side in the Revolution might give it.",
+      "easy": true,
+      "care": "She is branded, and her little sister is taken away."
+    },
+    {
+      "title": "Monster",
+      "by": "Walter Dean Myers, pictures by Christopher Myers",
+      "year": 1999,
+      "kind": "story",
+      "why": "Steve is sixteen and on trial for murder, and he writes it as a movie script. Did he do it? You'll argue.",
+      "care": "Jail violence and fear, some of it sexual."
+    },
+    {
+      "title": "Just Mercy: Adapted for Young Adults",
+      "by": "Bryan Stevenson",
+      "year": 2018,
+      "kind": "true",
+      "why": "A young lawyer takes the cases of people nobody else will help, starting with an innocent man on death row.",
+      "care": "Executions and people treated cruelly in prison."
+    },
+    {
+      "title": "An Indigenous Peoples' History of the United States for Young People",
+      "by": "Roxanne Dunbar-Ortiz, adapted by Jean Mendoza and Debbie Reese",
+      "year": 2019,
+      "kind": "true",
+      "why": "The same country, told from the side of the people who were already here, with questions to stop and argue over.",
+      "care": "Massacres and forced removal."
+    },
+    {
+      "title": "It's Trevor Noah: Born a Crime: Stories from a South African Childhood",
+      "by": "Trevor Noah",
+      "year": 2019,
+      "kind": "true",
+      "why": "His parents broke the law by having him, and his mother once threw him out of a moving car to save him.",
+      "easy": true,
+      "care": "His stepfather shoots his mother. She lives."
+    },
+    {
+      "title": "The Hitchhiker's Guide to the Galaxy",
+      "by": "Douglas Adams",
+      "year": 1979,
+      "kind": "story",
+      "why": "Earth is knocked down to make way for a road in space, and Arthur Dent is still in his bathrobe.",
+      "easy": true,
+      "care": "Everyone on Earth is blown up, as a joke, and there is some drinking."
+    },
+    {
+      "title": "The Fellowship of the Ring",
+      "by": "J. R. R. Tolkien",
+      "year": 1954,
+      "kind": "story",
+      "why": "Nine companions, one ring and a very long walk. It takes a whole winter, and it's a fine way to spend one.",
+      "care": "A dear companion falls."
+    },
+    {
+      "title": "I Must Betray You",
+      "by": "Ruta Sepetys",
+      "year": 2022,
+      "kind": "story",
+      "why": "In Romania in 1989 anyone may be an informer, and Cristian, who is seventeen, has just been made into one.",
+      "care": "Secret police, beatings and shootings."
+    }
+  ],
+  "alone": [
+    {
+      "title": "The Outsiders",
+      "by": "S. E. Hinton",
+      "year": 1967,
+      "kind": "story",
+      "why": "A sixteen-year-old wrote this about two groups of boys who hate each other, and one terrible night.",
+      "easy": true,
+      "care": "Fights, a stabbing and deaths of friends."
+    },
+    {
+      "title": "American Born Chinese",
+      "by": "Gene Luen Yang",
+      "year": 2006,
+      "kind": "comic",
+      "why": "The Monkey King, a lonely boy named Jin and a horrible cousin seem to have nothing in common, and then they do.",
+      "easy": true,
+      "care": "One character is an ugly stereotype on purpose, to make a point."
+    },
+    {
+      "title": "They Called Us Enemy",
+      "by": "George Takei, Justin Eisinger and Steven Scott, pictures by Harmony Becker",
+      "year": 2019,
+      "kind": "comic",
+      "why": "The actor from Star Trek was five when soldiers came and sent his family to live in a horse stable.",
+      "easy": true,
+      "care": "Japanese American families lose their homes and are locked up."
+    },
+    {
+      "title": "March: Book One",
+      "by": "John Lewis and Andrew Aydin, pictures by Nate Powell",
+      "year": 2013,
+      "kind": "comic",
+      "why": "A boy who preached to his chickens grows up to sit at a lunch counter and not move.",
+      "easy": true,
+      "care": "Beatings and slurs, as they happened."
+    },
+    {
+      "title": "Nimona",
+      "by": "ND Stevenson",
+      "year": 2015,
+      "kind": "comic",
+      "why": "A girl who can turn into a shark wants a job with the villain, who has more rules than she expected.",
+      "easy": true,
+      "care": "Fighting, some blood, and a sad turn."
+    },
+    {
+      "title": "Long Way Down",
+      "by": "Jason Reynolds",
+      "year": 2017,
+      "kind": "poems",
+      "why": "Will steps into the elevator with a gun, and on every floor somebody who is dead gets in.",
+      "easy": true,
+      "care": "Gun killings. The end is left open."
+    },
+    {
+      "title": "A Wreath for Emmett Till",
+      "by": "Marilyn Nelson, pictures by Philippe Lardy",
+      "year": 2005,
+      "kind": "poems",
+      "why": "Fifteen linked sonnets, where each last line starts the next one, for a boy who was murdered at fourteen.",
+      "care": "A lynching, faced directly."
+    },
+    {
+      "title": "Rez Ball",
+      "by": "Byron Graves",
+      "year": 2023,
+      "kind": "story",
+      "why": "Tre finally makes the varsity team on the Red Lake Reservation, where his older brother was the star before he died.",
+      "care": "Grief for a brother killed in an accident, drinking, and racism at games."
+    },
+    {
+      "title": "The Hunger Games",
+      "by": "Suzanne Collins",
+      "year": 2008,
+      "kind": "story",
+      "why": "Katniss takes her sister's place in a contest where children fight until one is left, on live television.",
+      "care": "Children kill children."
+    },
+    {
+      "title": "Piecing Me Together",
+      "by": "Renée Watson",
+      "year": 2017,
+      "kind": "story",
+      "why": "Jade is always being offered help, and she would like to be asked what she could give.",
+      "care": "Police violence against a Black girl, on the news."
+    },
+    {
+      "title": "Darius the Great Is Not Okay",
+      "by": "Adib Khorram",
+      "year": 2018,
+      "kind": "story",
+      "why": "Darius loves tea and hobbits, feels wrong everywhere, and makes his first real friend on a trip to Iran.",
+      "care": "He has depression, his father once had suicidal thoughts, and his grandfather is dying."
+    },
+    {
+      "title": "Elatsoe",
+      "by": "Darcie Little Badger, pictures by Rovina Cai",
+      "year": 2020,
+      "kind": "story",
+      "why": "Ellie, who is Lipan Apache, can raise the ghosts of animals, and her dead cousin has just told her who killed him.",
+      "care": "A murder, and scary scenes."
+    },
+    {
+      "title": "Between Shades of Gray",
+      "by": "Ruta Sepetys",
+      "year": 2011,
+      "kind": "story",
+      "why": "Lina is taken from her home in Lithuania to a camp in Siberia, and she draws everything to leave a trail.",
+      "care": "Starvation, cruelty and the deaths of children."
+    },
+    {
+      "title": "Murder on the Orient Express",
+      "by": "Agatha Christie",
+      "year": 1934,
+      "kind": "story",
+      "why": "The train is stuck in snow, there's a dead man in a locked compartment, and every passenger has an alibi.",
+      "care": "The crime behind the crime is a child's murder. Some dated remarks about nationalities."
+    },
+    {
+      "title": "Almost American Girl",
+      "by": "Robin Ha",
+      "year": 2020,
+      "kind": "comic",
+      "why": "Robin thinks it's a vacation, and then her mother says they are not going back to Korea.",
+      "easy": true,
+      "care": "Bullying, racism and loneliness after a sudden move."
+    },
+    {
+      "title": "The Faithful Spy",
+      "by": "John Hendrix",
+      "year": 2018,
+      "kind": "comic",
+      "why": "A gentle pastor in Germany joined a plot to kill Hitler, and had to ask himself whether that could be right.",
+      "care": "He is executed."
+    },
+    {
+      "title": "Bomb: The Race to Build and Steal the World's Most Dangerous Weapon",
+      "by": "Steve Sheinkin",
+      "year": 2012,
+      "kind": "true",
+      "why": "Scientists in the desert, spies with cake boxes and commandos on skis, and every bit of it happened.",
+      "care": "The bombing of Hiroshima."
+    },
+    {
+      "title": "The Family Romanov: Murder, Rebellion, and the Fall of Imperial Russia",
+      "by": "Candace Fleming",
+      "year": 2014,
+      "kind": "true",
+      "why": "The richest family in the world, cut off in its palaces, with letters from hungry people in between.",
+      "care": "The whole family is shot."
+    },
+    {
+      "title": "The Borden Murders: Lizzie Borden and the Trial of the Century",
+      "by": "Sarah Miller",
+      "year": 2016,
+      "kind": "true",
+      "why": "Two people were killed with a hatchet, a daughter was put on trial, and you have to be the jury.",
+      "care": "The murders are described."
+    },
+    {
+      "title": "The Radium Girls: Young Readers' Edition",
+      "by": "Kate Moore",
+      "year": 2020,
+      "kind": "true",
+      "why": "Young women painted clock faces with glowing paint, were told it was safe, and took the company to court.",
+      "care": "Terrible illness, in detail."
+    },
+    {
+      "title": "We've Got a Job: The 1963 Birmingham Children's March",
+      "by": "Cynthia Levinson",
+      "year": 2012,
+      "kind": "true",
+      "why": "Thousands of children left school and walked to jail singing, and the youngest one here was nine.",
+      "care": "Police dogs and fire hoses turned on children."
+    },
+    {
+      "title": "Packing for Mars for Kids",
+      "by": "Mary Roach",
+      "year": 2022,
+      "kind": "true",
+      "why": "How do you go to the bathroom, or throw up, where nothing falls down? Someone had to test it.",
+      "easy": true
+    },
+    {
+      "title": "What If? Serious Scientific Answers to Absurd Hypothetical Questions",
+      "by": "Randall Munroe",
+      "year": 2014,
+      "kind": "true",
+      "why": "What if you pitched a baseball at nearly the speed of light? Real math, stick figures and a lot of explosions.",
+      "easy": true
+    },
+    {
+      "title": "Some Writer! The Story of E. B. White",
+      "by": "Melissa Sweet",
+      "year": 2016,
+      "kind": "true",
+      "why": "The man who wrote about a spider and a pig kept a diary, hated speeches and rewrote everything many times."
+    },
+    {
+      "title": "Never Caught, the Story of Ona Judge: Young Readers Edition",
+      "by": "Erica Armstrong Dunbar and Kathleen Van Cleve",
+      "year": 2019,
+      "kind": "true",
+      "why": "She walked out of George Washington's house while he was at dinner, and he hunted her for the rest of his life.",
+      "care": "Slavery in the first president's own home."
+    }
+  ],
+  "units": [
+    {
+      "unit": "g8-s01",
+      "books": [
+        {
+          "title": "Eclipse Chaser: Science in the Moon's Shadow",
+          "by": "Ilima Loomis, pictures by Amanda Cowan",
+          "year": 2019,
+          "kind": "true",
+          "why": "A scientist hauls a ton of gear to Oregon for two minutes of darkness, and all she can do is hope for no clouds."
+        },
+        {
+          "title": "Astrophysics for Young People in a Hurry",
+          "by": "Neil deGrasse Tyson with Gregory Mone",
+          "year": 2019,
+          "kind": "true",
+          "why": "Gravity, dark matter and why planets are round, in short chapters by a man who thinks it's all wonderful."
+        }
+      ]
+    },
+    {
+      "unit": "g8-s02",
+      "books": [
+        {
+          "title": "Older Than Dirt: A Wild but True History of Earth",
+          "by": "Don Brown and Mike Perfit, pictures by Don Brown",
+          "year": 2017,
+          "kind": "comic",
+          "why": "A groundhog explains four and a half billion years to a worm, including the long argument about drifting continents."
+        },
+        {
+          "title": "Solving the Puzzle Under the Sea: Marie Tharp Maps the Ocean Floor",
+          "by": "Robert Burleigh, pictures by Raúl Colón",
+          "year": 2016,
+          "kind": "true",
+          "why": "She wasn't allowed on the ship, so she turned its numbers into a map and found a crack around the world."
+        }
+      ]
+    },
+    {
+      "unit": "g8-s03",
+      "books": [
+        {
+          "title": "Science Comics: Wild Weather: Storms, Meteorology, and Climate",
+          "by": "MK Reed, pictures by Jonathan Hill",
+          "year": 2019,
+          "kind": "comic",
+          "why": "A TV weatherman loses his patience and explains fronts, jet streams and why one snowy day says nothing about climate."
+        },
+        {
+          "title": "Tracking Trash: Flotsam, Jetsam, and the Science of Ocean Motion",
+          "by": "Loree Griffin Burns",
+          "year": 2007,
+          "kind": "true",
+          "why": "Thousands of sneakers and bath toys fell off ships, and a man worked out the ocean's currents by where they washed up."
+        }
+      ]
+    },
+    {
+      "unit": "g8-s04",
+      "books": [
+        {
+          "title": "Eruption! Volcanoes and the Science of Saving Lives",
+          "by": "Elizabeth Rusch, pictures by Tom Uhlman",
+          "year": 2013,
+          "kind": "true",
+          "why": "A small team flies to waking volcanoes and has to decide when to tell a hundred thousand people to run.",
+          "care": "A mudflow that killed a whole town is described."
+        },
+        {
+          "title": "Eyes Wide Open: Going Behind the Environmental Headlines",
+          "by": "Paul Fleischman",
+          "year": 2014,
+          "kind": "true",
+          "why": "How to read the news about oil, water and food, and ask who paid for it and what they left out."
+        }
+      ]
+    },
+    {
+      "unit": "g8-s05",
+      "books": [
+        {
+          "title": "The Story of More: Adapted for Young Adults",
+          "by": "Hope Jahren",
+          "year": 2021,
+          "kind": "true",
+          "why": "A scientist counts up what has changed since she was born: more people, more meat, more light, more heat."
+        },
+        {
+          "title": "How We Know What We Know About Our Changing Climate",
+          "by": "Lynne Cherry and Gary Braasch",
+          "year": 2008,
+          "kind": "true",
+          "why": "Bird counts, tree rings, mud and ice, and the scientists and children who put the clues together."
+        }
+      ]
+    },
+    {
+      "unit": "g8-h01",
+      "books": [
+        {
+          "title": "Fault Lines in the Constitution",
+          "by": "Cynthia Levinson and Sanford Levinson",
+          "year": 2017,
+          "kind": "true",
+          "why": "Two hundred years later we live with choices made in one hot summer, and here is where they still trip us."
+        },
+        {
+          "title": "In Defense of Liberty: The Story of America's Bill of Rights",
+          "by": "Russell Freedman",
+          "year": 2003,
+          "kind": "true",
+          "why": "Black armbands, locker searches and flag burning: each amendment comes with the people who fought over it."
+        }
+      ]
+    },
+    {
+      "unit": "g8-h02",
+      "books": [
+        {
+          "title": "Lincoln: A Photobiography",
+          "by": "Russell Freedman",
+          "year": 1987,
+          "kind": "true",
+          "why": "Look at his face in 1860 and then in 1865, and read about what happened to him in between.",
+          "care": "The war, and his murder."
+        },
+        {
+          "title": "Dark Sky Rising: Reconstruction and the Dawn of Jim Crow",
+          "by": "Henry Louis Gates Jr. with Tonya Bolden",
+          "year": 2019,
+          "kind": "true",
+          "why": "For a few years Black men voted and sat in Congress, and then it was all taken back, step by step.",
+          "care": "Lynching and organized terror."
+        }
+      ]
+    },
+    {
+      "unit": "g8-h03",
+      "books": [
+        {
+          "title": "Kids at Work: Lewis Hine and the Crusade Against Child Labor",
+          "by": "Russell Freedman, pictures by Lewis Hine",
+          "year": 1994,
+          "kind": "true",
+          "why": "A man talked his way into mills and mines with a hidden camera, and his photographs helped change the law.",
+          "care": "Tired and injured children in the photographs."
+        },
+        {
+          "title": "Claudette Colvin: Twice Toward Justice",
+          "by": "Phillip Hoose",
+          "year": 2009,
+          "kind": "true",
+          "why": "Nine months before Rosa Parks, a fifteen-year-old kept her seat on the bus, and hardly anybody remembered her name.",
+          "care": "Racism and arrest, and she becomes pregnant as a teenager."
+        }
+      ]
+    },
+    {
+      "unit": "g8-h04",
+      "books": [
+        {
+          "title": "You Call This Democracy? How to Fix Our Government and Deliver Power to the People",
+          "by": "Elizabeth Rusch",
+          "year": 2020,
+          "kind": "true",
+          "why": "Why do some votes count for more than others? Charts, odd facts and things a person can do before turning eighteen."
+        },
+        {
+          "title": "Economix: How Our Economy Works (and Doesn't Work), in Words and Pictures",
+          "by": "Michael Goodwin, pictures by Dan E. Burr",
+          "year": 2012,
+          "kind": "comic",
+          "why": "Three hundred years of money, trade and crashes in comic form, by a man who wanted to understand it himself.",
+          "care": "He has opinions, so argue with him."
+        }
+      ]
+    }
+  ]
+}

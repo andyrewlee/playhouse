@@ -1,0 +1,77 @@
+{
+  "id": "g2-s03-l04",
+  "order": 4,
+  "title": "Make a model map",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["2-ESS2-2"],
+  "objective": "Your child shapes land in a tray, pours in water to test where the river runs, and draws a map of the model from above with a key. They improve the map after someone else tries to use it.",
+  "objectiveChild": "I can make a model of land and water and draw a map of it with a key.",
+  "durationMin": 25,
+  "sessions": 3,
+  "materials": [
+    "A deep baking tray or plastic tub",
+    "Modeling clay, or dough made of flour, salt and water",
+    "A cup of blue water and a towel",
+    "A mug",
+    "A coin or button",
+    "Colored pencils and paper"
+  ],
+  "vocabulary": [
+    { "word": "map", "meaning": "A flat drawing of a place as seen from above." },
+    { "word": "model", "meaning": "A small copy of something that shows its shape or how it works." },
+    { "word": "key", "meaning": "The part of a map that tells what its colors and signs mean." },
+    { "word": "bird's-eye view", "meaning": "What you see when you look straight down." }
+  ],
+  "prerequisites": ["g2-s03-l03"],
+  "checks": [
+    {
+      "id": "g2-s03-l04-c1",
+      "prompt": "Put three things on the floor, such as a shoe, a bowl and a book, and lay a blue scarf between them. Say: 'The things are land and the scarf is a river. Draw me a map of it, with a key.'",
+      "lookFor": "A view from above, with the things in about the right places, and a key that matches the colors or signs.",
+      "ifNotYet": "Draw one thing from above each day, such as a cup or a shoe. Then do two things side by side, and talk about which is left, right and between.",
+      "standards": ["2-ESS2-2"],
+      "milestone": "Maps the land and water in a place."
+    },
+    {
+      "id": "g2-s03-l04-c2",
+      "prompt": "Show your child's model or a photo of it. Say: 'Name each kind of land and water. If I add a new river here, where would it go?'",
+      "lookFor": "Names at least four, such as mountain, valley, plain, river, lake and sea, and sends the new river downhill.",
+      "ifNotYet": "Pour a little water on the high part again and watch it. Then have your child trace the path with a finger before drawing it.",
+      "standards": ["2-ESS2-2"],
+      "milestone": "Maps the land and water in a place."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-s03-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Make a model map",
+        "instructions_parent": "Put the model out of sight first, and have colored pencils ready. In 8, check that every color or sign on the map is in the key, and ask where the river starts and ends.",
+        "items": [
+          { "type": "problem", "text": "What does a map show that a drawing from the side doesn't?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "What is a map key for?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Draw a cup from the side. Then draw it as a bird would see it.", "answer": "space", "space": 1.2 },
+          { "type": "problem", "text": "On a map, blue means water, green means plain and brown means mountain. There's a thin blue line that goes from brown, across green, to a big blue area. What is the thin blue line? What is the big blue area?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Theo made a model with a river that runs over the top of a mountain. What's wrong with it? How could he fix it?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Marie Tharp was told that she was wrong. What did she do?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "What is one thing that a model can show better than a flat map? What is one thing that's better about a map?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a map of an island with a mountain, a lake, a river and a plain. Make a key.", "answer": "space", "space": 2.6 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "A map shows a place from above. Let's think like a mapmaker.", "show": [{ "picture": "map" }, { "picture": "bird" }] },
+      { "type": "choose", "say": "You look straight down at a round table. What shape do you draw on your map?", "options": [{ "text": "four legs and a top" }, { "text": "a circle" }, { "text": "a triangle" }], "answer": 1, "hints": ["Can a bird above it see the legs?", "Only the top shows. What shape is it?"] },
+      { "type": "choose", "say": "Where do you look to find out what green means on a map?", "options": [{ "text": "the key" }, { "text": "the title" }, { "text": "the edge of the paper" }], "answer": 0, "hints": ["Which part explains the colors and signs?", "It's a small box with a list. It unlocks the map."] },
+      { "type": "place", "say": "On this map, what does each thing look like?", "items": [{ "text": "a river" }, { "text": "a lake" }, { "text": "an island" }], "spots": [{ "text": "green with blue all around" }, { "text": "a long, thin blue line" }, { "text": "blue with green all around" }], "answer": [1, 2, 0], "hints": ["Which one is long and goes somewhere?", "A lake has land all around it. An island has water all around it."] },
+      { "type": "order", "say": "You make a map from a model. What is a good order?", "items": [{ "text": "Stand above the model" }, { "text": "Draw the edge of the land" }, { "text": "Add rivers, lakes and mountains" }, { "text": "Ask a friend to try the map" }], "hints": ["Where do you need to be to see it as a bird would?", "A friend can only test it once it's finished."] },
+      { "type": "choose", "say": "Someone says your map is wrong. What would a good mapmaker do first?", "options": [{ "text": "Throw it away" }, { "text": "Say it can't be wrong" }, { "text": "Check it again" }], "answer": 2, "hints": ["What did Marie Tharp do?", "How can you find out who is right?"] },
+      { "type": "choose", "say": "Which river on a map can't be right?", "options": [{ "text": "one that goes from a mountain to the sea" }, { "text": "one that goes from the sea up a mountain" }, { "text": "one that goes from a hill into a lake" }], "answer": 1, "hints": ["Which way does water run?", "Which river would have to climb?"] },
+      { "type": "done", "say": "You're a mapmaker!", "offscreen": "Draw your bed from above. Would somebody know what it is?" }
+    ]
+  }
+}

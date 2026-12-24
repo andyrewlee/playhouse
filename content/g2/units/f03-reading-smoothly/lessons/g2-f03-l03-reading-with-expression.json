@@ -1,0 +1,121 @@
+{
+  "id": "g2-f03-l03",
+  "order": 3,
+  "title": "Reading with expression",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.2.4.b"],
+  "objective": "Your child learns to read aloud with expression that matches the meaning: questions that go up, strong exclamations, a short pause at three dots, and characters who sound the way they feel. Your child uses end marks, quotation marks, said-words like whispered and groaned, and words in capital letters as clues for how to read each line.",
+  "objectiveChild": "I can read with expression, so my voice shows how the characters feel.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The reading passage in this lesson, copied out in big print",
+    "A highlighter or crayon",
+    "Three index cards with a big period, question mark and exclamation mark",
+    "A pencil",
+    "Paper strips",
+    "12 index cards for said-words",
+    "One or two stuffed animals"
+  ],
+  "vocabulary": [
+    {"word": "expression", "meaning": "Using your voice to show feelings and meaning when you read: soft, loud, happy, sad, asking."},
+    {"word": "said-word", "meaning": "A word like whispered, shouted or groaned that tells how a character said something."},
+    {"word": "quotation marks", "meaning": "The marks around the words a character says out loud."}
+  ],
+  "prerequisites": ["g2-f03-l02"],
+  "checks": [
+    {
+      "id": "g2-f03-l03-c1",
+      "prompt": "Write: '\"Is the cake ready?\" asked Mom. \"Not yet,\" groaned Ben. \"Now it is done!\" cheered Ben.' 'Read these the way Mom and Ben would say them.'",
+      "lookFor": "Every word right, the voice going up at Mom's question, a groaning, unhappy voice for 'Not yet,' and a strong, happy voice for the last line.",
+      "ifNotYet": "Highlight the end marks and said-words first and ask, 'What do these clues tell your voice?' Read each line to your child, have your child echo it, then try it alone.",
+      "standards": ["RF.2.4.b"],
+      "milestone": "Secure: all three lines read accurately with fitting expression."
+    },
+    {
+      "id": "g2-f03-l03-c2",
+      "prompt": "Your child reads Pancake Morning aloud from 'Jay slid the spatula' to the end.",
+      "lookFor": "Every word right, a short waiting pause at the three dots, an excited voice for 'I did it!' and a calm storyteller voice for the last lines.",
+      "ifNotYet": "Read the part to your child with lots of expression, then together, then your child alone. Ask after each line, 'How does Jay feel here?'",
+      "standards": ["RF.2.4.b"],
+      "milestone": "Secure: accurate reading with expression that matches at least three clues."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-f03-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Reading with expression",
+        "instructions_parent": "First your child rereads Pancake Morning from the lesson, with a voice for each character. Then they read each line aloud the way it should sound and tell you which clue helped: a mark like ? or !, or a word like whispered.",
+        "items": [
+          {"type": "oral", "text": "The pan is hot.", "big": true},
+          {"type": "oral", "text": "Is the pan hot?", "big": true},
+          {"type": "oral", "text": "The pan is hot!", "big": true},
+          {"type": "oral", "text": "\"Let's make pancakes,\" said Dad.", "big": true},
+          {"type": "oral", "text": "\"Can I lick the spoon?\" asked Mei.", "big": true},
+          {"type": "oral", "text": "\"Shh, the baby is asleep,\" whispered Mom.", "big": true},
+          {"type": "oral", "text": "\"We won the game!\" cheered Kofi's team.", "big": true},
+          {"type": "oral", "text": "\"My ice cream fell on the sidewalk,\" groaned Ravi.", "big": true},
+          {"type": "oral", "text": "Inés opened the box slowly... and a puppy jumped out!", "big": true},
+          {"type": "oral", "text": "\"STOP!\" yelled Abuela. \"The paint is wet!\"", "big": true}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Read it the way the character would say it. End marks, said-words and capital letters are your clues.", "show": {"text": "\"Whoa!\" shouted June."}},
+      {
+        "type": "choose",
+        "say": "Read: Can I try again? Jay whispered. How should your voice sound?",
+        "options": [{"text": "loud and proud"}, {"text": "soft, and going up at the end"}, {"text": "flat, like a robot"}],
+        "answer": 1,
+        "hints": ["Look at the said-word. How do you say something when you whisper?", "Look at the end mark. Is it asking or telling?"]
+      },
+      {
+        "type": "choose",
+        "say": "Read: Oh no, groaned Jay. I ruined it. How does Jay feel?",
+        "options": [{"text": "upset"}, {"text": "excited"}, {"text": "sleepy"}],
+        "answer": 0,
+        "hints": ["What did Jay think happened to the pancake?", "Would you groan if something went well or if something went wrong?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which said-word tells you to read a line in a loud, happy voice?",
+        "options": [{"text": "whispered"}, {"text": "groaned"}, {"text": "cheered"}],
+        "answer": 2,
+        "hints": ["Say each word out loud. Which one is quiet?", "Which one do people do at a game when their team wins?"]
+      },
+      {
+        "type": "choose",
+        "say": "Read: He lifted it slowly... and turned it over. What do the three dots tell your voice?",
+        "options": [{"text": "Pause, like something is about to happen."}, {"text": "Read faster."}, {"text": "The story is over."}],
+        "answer": 0,
+        "hints": ["Is the sentence over at the three dots? What comes after them?", "Jay is being careful. Do you rush or wait a moment?"]
+      },
+      {
+        "type": "sort",
+        "say": "Read each line. Should your voice ask a question or sound excited?",
+        "bins": [{"text": "Asking voice"}, {"text": "Excited voice"}],
+        "items": [
+          {"text": "Can I flip the first one?", "bin": 0},
+          {"text": "I did it!", "bin": 1},
+          {"text": "Just one more time?", "bin": 0},
+          {"text": "Whoa!", "bin": 1}
+        ],
+        "hints": ["Look at the end mark of each line.", "A question mark asks. An exclamation mark is strong and excited."]
+      },
+      {
+        "type": "choose",
+        "say": "Read: That is the best pancake I have ever seen, said June. Whose voice should you use for those words?",
+        "options": [{"text": "Dad's"}, {"text": "June's"}, {"text": "Jay's"}],
+        "answer": 1,
+        "hints": ["Find the said-word. Who is right next to it?", "The words in quotation marks belong to the person who said them. Who said them?"]
+      },
+      {"type": "say-aloud", "say": "Read this the way Jay would say it: I did it! cheered Jay. That is the best flip ever!", "hints": ["How does Jay feel when the pancake lands in the pan?", "Look at the end marks and the said-word cheered. Read it again with that feeling."]},
+      {"type": "done", "say": "Your voice showed how the characters felt! Now let's read away from the screen.", "offscreen": "Read Pancake Morning to someone at home. Use a different voice for Dad, June and Jay."}
+    ]
+  }
+}

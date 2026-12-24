@@ -1,0 +1,201 @@
+{
+  "id": "k3-c01-l07",
+  "order": 7,
+  "title": "Teach the robot with examples",
+  "strand": "world",
+  "domain": "Extra: Computer Science and AI",
+  "week": 23,
+  "standards": ["PK.CS", "K.MD.B.3"],
+  "objective": "Your child learns the big idea behind AI that learns from data: a computer is shown examples that people have sorted, and it guesses where new things go by finding the example that looks most like them. Your child sorts the examples (K.MD.B.3), checks the robot's guesses, spots a silly mistake, and fixes it by teaching one more example. The robot is a machine following a rule; it does not think or know things the way people do.",
+  "objectiveChild": "I can teach a robot to sort by showing it examples, and fix its mistakes with one more example.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "A toy robot, or a cardboard box with a face drawn on it (the 'robot')",
+    "Two bowls or boxes for sorting",
+    "Paper labels for the bowls",
+    "A red apple",
+    "A red ball",
+    "A strawberry or other red fruit",
+    "A banana",
+    "A toy car",
+    "A red toy, such as a red toy car",
+    "A stuffed animal",
+    "A sticky note and a pencil",
+    "Toy animals or picture cards, including a penguin or a chicken"
+  ],
+  "manipulatives": ["k3-pr-sorting-mats"],
+  "vocabulary": [
+    {
+      "word": "example",
+      "meaning": "One thing we show to teach, like showing an apple to teach 'fruit'."
+    },
+    {"word": "guess", "meaning": "An answer when you are not sure. A guess can be wrong."},
+    {"word": "teach", "meaning": "Show someone (or a machine) how to do something."}
+  ],
+  "checks": [
+    {
+      "id": "k3-c01-l07-c1",
+      "prompt": "Show an apple, a car, a banana and a teddy. 'Sort these examples for the robot.'",
+      "lookFor": "Fruit together, toys together.",
+      "ifNotYet": "Replay the red apple and red ball game a few times, naming the robot's rule out loud each time.",
+      "standards": ["PK.CS", "K.MD.B.3"],
+      "milestone": "4 of 4, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-c01-l07-c2",
+      "prompt": "As the robot, guess that a red ball is fruit. 'Is the robot right?'",
+      "lookFor": "No, the ball is a toy.",
+      "ifNotYet": "Replay the red apple and red ball game a few times, naming the robot's rule out loud each time.",
+      "standards": ["PK.CS", "K.MD.B.3"],
+      "milestone": "4 of 4, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-c01-l07-c3",
+      "prompt": "'How can we help the robot get it right?'",
+      "lookFor": "Show it that the ball goes with the toys (one more example).",
+      "ifNotYet": "Replay the red apple and red ball game a few times, naming the robot's rule out loud each time.",
+      "standards": ["PK.CS", "K.MD.B.3"],
+      "milestone": "4 of 4, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-c01-l07-c4",
+      "prompt": "'Is a computer always right?'",
+      "lookFor": "No, it can make mistakes, so people check.",
+      "ifNotYet": "Replay the red apple and red ball game a few times, naming the robot's rule out loud each time.",
+      "standards": ["PK.CS", "K.MD.B.3"],
+      "milestone": "4 of 4, or 3 of 4 with a quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-c01-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Teach the Robot",
+        "instructions_parent": "Read each part to your child. They cut out the cards and glue them in Fruit or Toys. Then they circle the one the robot might get wrong because it looks like an apple. In the box, they draw one more example to teach the robot.",
+        "items": [
+          {
+            "type": "cut-sort",
+            "prompt": "Sort the examples for the robot: Fruit or Toys.",
+            "categories": ["Fruit", "Toys"],
+            "cards": [
+              {"picture": "apple"},
+              {"picture": "car"},
+              {"picture": "banana"},
+              {"picture": "teddy"}
+            ]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "The robot only looks at color and shape. Circle the toy it might put with the apples.",
+            "pictures": ["ball", "banana", "car"]
+          },
+          {"type": "draw-box", "prompt": "Draw one more example to teach the robot.", "lines": 1}
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-sorting-mats"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "sort",
+        "say": "First you sort. Fruit here, toys there.",
+        "bins": [{"text": "Fruit"}, {"text": "Toys"}],
+        "items": [
+          {"picture": "apple", "bin": 0},
+          {"picture": "car", "bin": 1},
+          {"picture": "banana", "bin": 0},
+          {"picture": "teddy", "bin": 1},
+          {"picture": "grapes", "bin": 0},
+          {"picture": "ball", "bin": 1}
+        ],
+        "hints": [
+          "Look at one picture. Can you eat it, or do you play with it?",
+          "A ball is round like an apple, but can you eat it?"
+        ]
+      },
+      {
+        "type": "teach-robot",
+        "say": "Teach the robot with examples. Teach the robot: fruit or toys? Sort the examples. Then check the robot's guesses.",
+        "groups": [{"picture": "basket", "text": "Fruit"}, {"picture": "box", "text": "Toys"}],
+        "examples": [
+          {"picture": "apple", "group": 0, "looks": ["red", "round", "sweet"]},
+          {"picture": "car", "group": 1, "looks": ["blue", "wheels"]},
+          {"picture": "banana", "group": 0, "looks": ["yellow", "long", "sweet"]},
+          {"picture": "teddy", "group": 1, "looks": ["brown", "soft"]}
+        ],
+        "tests": [
+          {"picture": "strawberry", "group": 0, "looks": ["red", "small", "sweet"]},
+          {"picture": "ball", "group": 1, "looks": ["red", "round", "bouncy"]},
+          {"picture": "cherry", "group": 0, "looks": ["red", "round", "small", "sweet"]}
+        ],
+        "hints": [
+          "Look at the robot's guess. Is a ball a fruit or a toy?",
+          "The robot only looks at color and shape. Show it where the ball goes."
+        ],
+        "praise": "You found the robot's mistake and taught it with one more example!"
+      },
+      {
+        "type": "teach-robot",
+        "say": "Teach the robot: can it fly or not? Sort the examples. Then check the robot's guesses.",
+        "groups": [
+          {"picture": "cloud", "text": "Can fly"},
+          {"picture": "foot", "text": "Can't fly"}
+        ],
+        "examples": [
+          {"picture": "bird", "group": 0, "looks": ["wings", "feathers", "small"]},
+          {"picture": "dog", "group": 1, "looks": ["legs", "fur"]},
+          {"picture": "bee", "group": 0, "looks": ["wings", "small", "stripes"]},
+          {"picture": "cat", "group": 1, "looks": ["legs", "fur", "whiskers"]}
+        ],
+        "tests": [
+          {"picture": "airplane", "group": 0, "looks": ["wings", "metal", "big"]},
+          {"picture": "penguin", "group": 1, "looks": ["wings", "feathers", "black and white"]},
+          {"picture": "horse", "group": 1, "looks": ["legs", "fur", "big"]}
+        ],
+        "hints": [
+          "Can a penguin fly? It has wings, but does it fly?",
+          "The robot saw wings and guessed. Show it where the penguin really goes."
+        ],
+        "praise": "You were the teacher. One more example fixed the robot's mistake."
+      },
+      {
+        "type": "choose",
+        "say": "Think about the robot. The robot put the red ball with the fruit. Was the robot right?",
+        "options": [{"picture": "thumbs-up", "text": "Yes"}, {"picture": "no-sign", "text": "No"}],
+        "answer": 1,
+        "hints": ["Can you eat a ball?", "The robot only looked at red and round. Was that enough?"]
+      },
+      {
+        "type": "choose",
+        "say": "Is a computer always right?",
+        "options": [{"picture": "thumbs-up", "text": "Yes"}, {"picture": "no-sign", "text": "No"}],
+        "answer": 1,
+        "hints": [
+          "Did our robot ever make a mistake?",
+          "Computers follow rules and examples, and people need to check them."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The robot made a mistake. What helps it?",
+        "options": [
+          {"picture": "ball", "text": "Show it one more example"},
+          {"picture": "no-sign", "text": "Shout at it"},
+          {"picture": "sleep", "text": "Go to sleep"}
+        ],
+        "answer": 0,
+        "hints": [
+          "How did we teach the robot at the start?",
+          "We showed it examples. What can we show it now?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Robot Sorting Teacher: Your child sorts 4 examples into Fruit and Toys. You play the robot: you only look at color and shape, and guess where new things go. Get the red ball wrong on purpose. Your child says 'Wrong, robot!' and teaches you with one more example. Then swap: your child is the robot."
+      }
+    ]
+  }
+}

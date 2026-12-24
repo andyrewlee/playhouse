@@ -1,0 +1,305 @@
+{
+  "id": "g8-h04-l02",
+  "order": 2,
+  "title": "From problem to policy",
+  "strand": "history",
+  "domain": "Civics",
+  "standards": [
+    "D2.Civ.13.6-8",
+    "D2.Civ.9.6-8",
+    "D2.Civ.7.6-8"
+  ],
+  "objective": "Your child traces a policy from problem to purpose, implementation and consequences, using curb ramps as the case. They compare three ways for a group to decide, and practice listening, giving reasons and keeping to the result in a real decision.",
+  "objectiveChild": "I can follow a rule from problem to result, compare ways to decide, and take part fairly.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "9 coins or counters",
+    "About 24 slips of paper",
+    "A die",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {
+      "word": "policy",
+      "meaning": "A plan that a group agrees to follow."
+    },
+    {
+      "word": "implementation",
+      "meaning": "Putting a plan into action."
+    },
+    {
+      "word": "consequence",
+      "meaning": "What happens because of an action, planned or not."
+    },
+    {
+      "word": "consensus",
+      "meaning": "An answer everyone can live with."
+    },
+    {
+      "word": "majority",
+      "meaning": "More than half."
+    },
+    {
+      "word": "deliberate",
+      "meaning": "To talk something over carefully before deciding."
+    }
+  ],
+  "prerequisites": [
+    "g8-h04-l01"
+  ],
+  "checks": [
+    {
+      "id": "g8-h04-l02-c1",
+      "prompt": "Say: 'A school bans backpacks in the halls to stop crowding. Take me through its purpose, how it would be carried out, and one result nobody planned.'",
+      "lookFor": "States the purpose, who does what, and a believable side effect, such as lost books or late students, then suggests how to repair it.",
+      "ifNotYet": "Trace one small rule a day through the four boxes.",
+      "standards": [
+        "D2.Civ.13.6-8"
+      ],
+      "milestone": "Traces a policy and takes part in a fair decision."
+    },
+    {
+      "id": "g8-h04-l02-c2",
+      "prompt": "Say: 'Your team must pick a name. Compare a vote, a ranking and talking until everyone agrees. Which would you use?'",
+      "lookFor": "Gives a strength and a weakness of at least two methods, and chooses one with a reason that fits the situation.",
+      "ifNotYet": "Decide dinner three evenings in a row by three different methods, and compare.",
+      "standards": [
+        "D2.Civ.9.6-8"
+      ],
+      "milestone": "Traces a policy and takes part in a fair decision."
+    },
+    {
+      "id": "g8-h04-l02-c3",
+      "prompt": "After a real family decision, say: 'What did you do to make that fair, even when you disagreed?'",
+      "lookFor": "Names something they did, such as listening without interrupting, giving reasons, making room for a quiet person or going along with the result.",
+      "ifNotYet": "Before the next decision, choose one habit to practice, and say afterward how it went.",
+      "standards": [
+        "D2.Civ.7.6-8"
+      ],
+      "milestone": "Traces a policy and takes part in a fair decision."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g8-h04-l02.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "From problem to policy",
+        "instructions_parent": "In 4, let your child use coins. Ask to see the points for each activity. In 5, look for every stage, in order.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "What are the four parts in the life of a policy?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "What was the purpose of curb ramps? What was one good consequence that nobody planned?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "What problem did ramps cause for some blind people, and how was it fixed?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Seven friends choose an activity. Three want soccer first, then art, then chess. Two want chess, then art, then soccer. Two want art, then chess, then soccer. Which wins if you count first choices? Which wins with 2, 1 and 0 points? Which is nobody's last choice?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Draw a comic strip or flow chart of a policy, from a problem to its consequences, with one arrow that goes back for a repair.",
+            "answer": "space",
+            "space": 1.8
+          },
+          {
+            "type": "problem",
+            "text": "Give one strength and one weakness of majority vote, and of consensus.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "A club has to choose a meeting day that everyone can manage. Which method would you use, and why? Then the building catches fire. Who decides now, and how?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "A town bans parking near a school to make crossing safer. Predict two consequences, one planned and one not. What should the town do after six months?",
+            "answer": "lines",
+            "lines": 3
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "How does a good idea become something real?",
+        "show": [
+          {
+            "text": "problem"
+          },
+          {
+            "text": "plan"
+          },
+          {
+            "text": "result"
+          }
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the life of a policy in order.",
+        "items": [
+          {
+            "text": "Someone sees a problem"
+          },
+          {
+            "text": "A group agrees on a plan"
+          },
+          {
+            "text": "People carry it out"
+          },
+          {
+            "text": "They check what happened"
+          }
+        ],
+        "hints": [
+          "What has to come before a plan?",
+          "You can't check results until it has been done."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Curb ramps were built for wheelchairs. Parents with strollers use them too. What is that?",
+        "options": [
+          {
+            "text": "The purpose"
+          },
+          {
+            "text": "An unplanned consequence"
+          },
+          {
+            "text": "The problem"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Was it part of the plan?",
+          "It happened because of the policy, but nobody set out to do it."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Four people want pizza, three want tacos and two want soup. Pizza wins by the most first choices. How many people did not choose pizza?",
+        "options": [
+          {
+            "text": "Two"
+          },
+          {
+            "text": "Four"
+          },
+          {
+            "text": "Five"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Add up the taco and soup people.",
+          "Three plus two."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is this true of a quick majority vote, or of talking until all agree?",
+        "bins": [
+          {
+            "text": "Majority vote"
+          },
+          {
+            "text": "Consensus"
+          }
+        ],
+        "items": [
+          {
+            "text": "fast",
+            "bin": 0
+          },
+          {
+            "text": "one person can hold it up",
+            "bin": 1
+          },
+          {
+            "text": "may leave almost half unhappy",
+            "bin": 0
+          },
+          {
+            "text": "everyone can live with the answer",
+            "bin": 1
+          }
+        ],
+        "hints": [
+          "Which one could you finish in a minute?",
+          "In consensus, nobody is simply outvoted."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You're losing an argument at a family meeting. What helps the group most?",
+        "options": [
+          {
+            "text": "Listen, give your reasons, and accept a fair result"
+          },
+          {
+            "text": "Talk louder"
+          },
+          {
+            "text": "Walk out"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Would you want others to do it when they lose?",
+          "A fair process needs people who stick with it."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ramps took away an edge that some blind people used. What was the repair?",
+        "options": [
+          {
+            "text": "Taking out all the ramps"
+          },
+          {
+            "text": "Raised bumps they can feel"
+          },
+          {
+            "text": "Nothing could be done"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "The ramps were still needed.",
+          "You may have felt it through your shoes."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You can follow a rule all the way to its surprises.",
+        "offscreen": "Choose one rule at home. Is it doing what it was meant to do?"
+      }
+    ]
+  }
+}

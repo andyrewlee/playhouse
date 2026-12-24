@@ -1,0 +1,165 @@
+{
+  "id": "k2-u03-l02",
+  "order": 2,
+  "title": "Meet O and D",
+  "strand": "literacy",
+  "domain": "letters-sounds",
+  "standards": ["RF.K.1.d", "RF.K.3.a", "RF.K.3.b", "L.K.1.a", "RF.K.2.d"],
+  "skills": [
+    "abc-letter-names-upper",
+    "abc-letter-names-lower",
+    "ph-consonant-sounds",
+    "ph-short-vowels"
+  ],
+  "items": [
+    "abc-letter-names-upper.O",
+    "abc-letter-names-upper.D",
+    "abc-letter-names-lower.o",
+    "abc-letter-names-lower.d",
+    "ph-short-vowels.o",
+    "ph-consonant-sounds.d"
+  ],
+  "foundations": ["ELOF P-LIT 3", "CA PLF Reading 3.2"],
+  "objective": "I can name O and D, say their sounds, and find them.",
+  "objectiveChild": "I can name O and D, say their sounds, and find them.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "letter cards O o D d plus c a",
+    "picture cards for o and d",
+    "small hand mirror",
+    "a shallow tray with salt or flour (or paper and a crayon)",
+    "a toy dog or a picture of a dog",
+    "a flashlight for Day 2"
+  ],
+  "manipulatives": ["letter-cards", "picture-cards", "handwriting-paper"],
+  "vocabulary": [
+    "letter",
+    "name",
+    "sound",
+    "uppercase (big)",
+    "lowercase (little)",
+    "curve",
+    "tall line",
+    "start at the c spot",
+    "octopus",
+    "dog"
+  ],
+  "review": ["k2-u03-l01", "k2-u02-l02", "k2-u01-l03"],
+  "checks": [
+    {
+      "id": "k2-u03-l02-check",
+      "prompt": "During the Day 2 safari or any later game, point to O, o, D and d (mixed with c and a). Say: \"What's this letter? What does it say?\"",
+      "lookFor": "Names all four and says /o/ and /d/ (an \"uh\" is fine for now). Can pick the /o/ or /d/ picture from two.",
+      "ifNotYet": "Almost: Names the letters but needs the picture on the card for the sound, or mixes up o and a.\nNot yet: Names one or neither, even with a choice of two.",
+      "standards": ["RF.K.1.d", "RF.K.3.a", "RF.K.3.b"],
+      "ifEasy": "Odd one out: \"Dog, duck, octopus. Which one starts with a different sound?\"",
+      "milestone": "Names O, o, D and d and gives /o/ and /d/ on 2 different days, in 2 formats (cards and a letter hunt), and forms o and d freehand."
+    }
+  ],
+  "printablePdfs": ["printables/u03/k2-u03-l02.pdf"],
+  "printableSpec": {
+    "page_title": "O and D",
+    "instructions_for_parent": "Read each line aloud. Say the letter name and sound before your child makes each letter: O says /o/ (open wide, ah), D says /d/ (short, no uh). Your child makes the letters freehand, as big as they like; any shape that looks like the letter is a win. Stop while it's fun.",
+    "sections": [
+      {
+        "type": "draw_box",
+        "prompt": "Make a big O and a little o all by yourself, as big as you like. Then color them in.",
+        "lines": 0
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Circle the pictures that start with /o/, like octopus.",
+        "pictures": ["octopus", "dog", "otter", "ox"],
+        "answer": ["octopus", "otter", "ox"]
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Make a big D and a little d all by yourself, as big as you like. Then color them in.",
+        "lines": 0
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Circle the pictures that start with /d/, like dog.",
+        "pictures": ["duck", "hen", "deer", "donut"],
+        "answer": ["duck", "deer", "donut"]
+      },
+      {
+        "type": "letter_find",
+        "prompt": "Find every little d and circle it. Say /d/ each time.",
+        "target": "d",
+        "letters": "dcadomdtodcasdao"
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "This is the letter O. In octopus, O says the sound o. Open your mouth wide and round.",
+        "phoneme": "o",
+        "show": {"letter": "O o"}
+      },
+      {"type": "listen", "say": "Say it with me: o, o, octopus.", "phoneme": "o"},
+      {
+        "type": "choose",
+        "say": "Which one starts with the sound o?",
+        "phoneme": "o",
+        "options": [{"picture": "octopus"}, {"picture": "pig"}],
+        "answer": 0
+      },
+      {
+        "type": "show",
+        "say": "This is the letter D. D says the sound d, like dog.",
+        "phoneme": "d",
+        "show": {"letter": "D d"}
+      },
+      {"type": "listen", "say": "Say it with me: d, d, dog.", "phoneme": "d"},
+      {
+        "type": "choose",
+        "say": "Which one starts with the sound d?",
+        "phoneme": "d",
+        "options": [{"picture": "sun"}, {"picture": "duck"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Tap the letter d.",
+        "options": [{"letter": "c"}, {"letter": "d"}, {"letter": "a"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Tap the letter that says o.",
+        "phoneme": "o",
+        "options": [{"letter": "o"}, {"letter": "d"}, {"letter": "m"}],
+        "answer": 0
+      },
+      {
+        "type": "trace",
+        "say": "Trace little o. Start like c, curve around, close it.",
+        "glyph": "o",
+        "case": "lower"
+      },
+      {
+        "type": "trace",
+        "say": "Trace little d. Start like c, close, up tall, down.",
+        "glyph": "d",
+        "case": "lower"
+      },
+      {
+        "type": "sort",
+        "say": "Feed each letter the pictures that start with its sound.",
+        "bins": [{"letter": "o"}, {"letter": "d"}],
+        "items": [
+          {"picture": "dog", "bin": 1},
+          {"picture": "ox", "bin": 0},
+          {"picture": "deer", "bin": 1},
+          {"picture": "otter", "bin": 0}
+        ]
+      },
+      {"type": "done", "say": "You know O and D! O says o and D says d."}
+    ]
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "id": "k2-u07-l08",
+  "order": 8,
+  "title": "Put Shapes Together",
+  "strand": "math",
+  "domain": "geometry",
+  "standards": ["K.G.B.6"],
+  "skills": ["geo-compose-shapes", "geo-spatial-puzzles"],
+  "foundations": ["ELOF P-MATH 9", "CA PLF Geometry 1.2"],
+  "objective": "I can put shapes together to make a new shape or a picture, like two triangles making a square.",
+  "objectiveChild": "I can put shapes together to make a new shape or a picture, like two triangles making a square.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "6 to 8 square sticky notes or paper squares about 3 inches across",
+    "safety scissors and adult scissors",
+    "square and triangle pattern tiles",
+    "a few paper rectangles",
+    "a sheet of blue paper for the \"ocean\"",
+    "glue stick",
+    "a toy crab or any small toy",
+    "a pencil for tracing outlines on Day 2"
+  ],
+  "manipulatives": ["pattern-tiles", "shape-cards"],
+  "vocabulary": [
+    "put together, make, build",
+    "side, corner, full side touching",
+    "turn, flip, slide",
+    "fits, fill"
+  ],
+  "review": ["k2-u07-l07", "k2-u05-l08", "k2-u05-l06", "k2-u02-l07"],
+  "checks": [
+    {
+      "id": "k2-u07-l08-check",
+      "prompt": "On Day 2 or 3, during play: give your child 2 triangles (cut from one square) and say \"Make a square with these.\" Then: \"Build me a sea creature with at least 3 shapes and tell me which shapes you used.\"",
+      "lookFor": "makes the square with full sides touching (turning a piece if needed), and builds a creature from 3 or more shapes, naming them.",
+      "ifNotYet": "Almost: makes the square after you show where the diagonal line goes, or builds a picture but places pieces side by side without joining full sides.\nNot yet: puts pieces down without trying to fit them. That is the earlier step; play shadow puzzles with inside lines for another week.",
+      "standards": ["K.G.B.6"],
+      "ifEasy": "Four triangles: cut 2 squares into 4 triangles. \"Can you make one big square from all 4?\" \"A big triangle?\"",
+      "milestone": "Puts two triangles together with full sides touching to make a square, and builds a picture from 3 or more shapes and names the shapes used, on 2 different days, in 2 formats (free building and outline puzzles)."
+    }
+  ],
+  "printablePdfs": ["printables/u07/k2-u07-l08.pdf"],
+  "printableSpec": {
+    "page_title": "Shape Magic",
+    "instructions_for_parent": "Read each line aloud. For the last box, fold a square sticky note corner to corner, cut it into two triangles with your child, and let your child glue them in the box so they make a square again (or a big triangle).",
+    "sections": [
+      {
+        "type": "shape_find",
+        "prompt": "Triangles are great building pieces. Color all the triangles.",
+        "target": "triangle",
+        "count": 6
+      },
+      {
+        "type": "pattern_strip",
+        "prompt": "Square, triangle, triangle. What comes next? Draw the next two shapes.",
+        "sequence": [
+          "square-blue",
+          "triangle-orange",
+          "triangle-orange",
+          "square-blue",
+          "triangle-orange",
+          "triangle-orange",
+          "square-blue",
+          "?",
+          "?"
+        ]
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Glue your two triangles here so they make a square. Count the corners of your square.",
+        "lines": 0
+      },
+      {"type": "draw_box", "prompt": "Draw a fish made of a square and a triangle.", "lines": 0}
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Shape magic! Cut a square from corner to corner and you get two triangles. Put them back together, and you have a square again!",
+        "show": {"shape": "square"}
+      },
+      {
+        "type": "choose",
+        "say": "Which shape did we cut the square into?",
+        "options": [{"shape": "triangle"}, {"shape": "circle"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Two triangles with their long sides touching make a...?",
+        "options": [{"shape": "circle"}, {"shape": "square"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Two squares side by side make which long shape?",
+        "options": [{"shape": "triangle"}, {"shape": "rectangle"}, {"shape": "circle"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Tap all the triangles. They are building pieces.",
+        "options": [
+          {"shape": "triangle"},
+          {"shape": "square"},
+          {"shape": "triangle"},
+          {"shape": "circle"}
+        ],
+        "answer": [0, 2]
+      },
+      {
+        "type": "pattern",
+        "say": "Square, triangle, triangle. What comes next?",
+        "sequence": [
+          "square-blue",
+          "triangle-orange",
+          "triangle-orange",
+          "square-blue",
+          "triangle-orange",
+          "triangle-orange"
+        ],
+        "options": ["square-blue", "triangle-orange"],
+        "answer": 0
+      },
+      {
+        "type": "show",
+        "say": "You can build pictures with shapes. This sailboat has triangle sails on top of the boat. Look for shapes in pictures!",
+        "show": {"picture": "sailboat"}
+      },
+      {
+        "type": "choose",
+        "say": "Which shape makes a good pointy fish tail?",
+        "options": [{"shape": "circle"}, {"shape": "triangle"}],
+        "answer": 1
+      },
+      {
+        "type": "done",
+        "say": "You put shapes together with their sides touching to make new shapes. Now build a fish with real paper shapes!"
+      }
+    ]
+  }
+}

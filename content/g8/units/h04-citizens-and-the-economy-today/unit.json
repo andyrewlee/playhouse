@@ -1,0 +1,189 @@
+{
+  "id": "g8-h04",
+  "number": 73,
+  "title": "Citizens and the economy today",
+  "theme": "What will you do with your power? Check a claim the way fact checkers do, decide one question three ways, shock an egg market, and give both sides of a hard argument their best case.",
+  "lessons": [
+    "g8-h04-l01",
+    "g8-h04-l02",
+    "g8-h04-l03",
+    "g8-h04-l04"
+  ],
+  "guide": [
+    {
+      "heading": "Learn it yourself first",
+      "file": "parent-guide.md",
+      "nest": true
+    },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g8-h04-check-01",
+      "prompt": "Say: 'Your town may close its only library. What can a citizen, a political party, an interest group and a newspaper each do about it? What is one responsibility each has?'",
+      "lookFor": "A power for each of the four, such as speaking up, running candidates, pressing officials and reporting, with a sensible duty for at least two.",
+      "ifNotYet": "Revisit g8-h04-l01. Redraw the power map around the library and label the arrows.",
+      "standards": [
+        "D2.Civ.1.6-8"
+      ],
+      "lessons": [
+        "g8-h04-l01"
+      ]
+    },
+    {
+      "id": "g8-h04-check-02",
+      "prompt": "Say: 'Explain what citizens do as jurors, taxpayers, petitioners and office-holders. Why does a democracy need all four, and how should people treat each other when they disagree?'",
+      "lookFor": "Explains each role correctly and gives a reason that something would break down without it. Adds a habit of fair discussion.",
+      "ifNotYet": "Revisit g8-h04-l01 and g8-h04-l02. Take one role a day and ask what would happen if nobody did it.",
+      "standards": [
+        "D2.Civ.2.6-8",
+        "D2.Civ.7.6-8"
+      ],
+      "lessons": [
+        "g8-h04-l01",
+        "g8-h04-l02"
+      ]
+    },
+    {
+      "id": "g8-h04-check-03",
+      "prompt": "Say: 'A city gives every child a free bus pass. Tell me its purpose, how it would be carried out, and one result that nobody planned. Who outside the deal might gain?'",
+      "lookFor": "Separates purpose from results, says who does what and who pays, and gives a believable surprise, good or bad. Names someone who gains without riding, such as neighbors with cleaner air.",
+      "ifNotYet": "Revisit g8-h04-l02 and g8-h04-l04. Trace a small rule at home through the four boxes.",
+      "standards": [
+        "D2.Civ.13.6-8",
+        "D2.Eco.8.6-8"
+      ],
+      "lessons": [
+        "g8-h04-l02",
+        "g8-h04-l04"
+      ]
+    },
+    {
+      "id": "g8-h04-check-04",
+      "prompt": "Say: 'Nine people choose between three ideas. Why might most first choices, a runoff and a points ranking give different winners? When is it better to talk until everyone agrees?'",
+      "lookFor": "Explains that methods count different things, such as only first choices or every ranking, and gives a situation where consensus fits.",
+      "ifNotYet": "Revisit g8-h04-l02. Set out the nine coins again, and find the three winners.",
+      "standards": [
+        "D2.Civ.9.6-8"
+      ],
+      "lessons": [
+        "g8-h04-l02"
+      ]
+    },
+    {
+      "id": "g8-h04-check-05",
+      "prompt": "Say: 'Tell me about a real decision you took part in lately. What did you or someone else do that made it fair, or unfair?'",
+      "lookFor": "Gives a real event and names a habit such as listening, giving reasons, including quieter people or accepting a loss.",
+      "ifNotYet": "Revisit g8-h04-l02. Run one family decision this week with your child in the chair.",
+      "standards": [
+        "D2.Civ.7.6-8"
+      ],
+      "lessons": [
+        "g8-h04-l02"
+      ]
+    },
+    {
+      "id": "g8-h04-check-06",
+      "prompt": "Say: 'Someone uses a bank loan to buy a van, and then hires a driver. Find the buyer and the seller in all three deals. Which deal changes most if interest rates double?'",
+      "lookFor": "Loan: borrower buys the use of money, bank sells it. Van: the person buys, the dealer sells. Driver: the employer buys time, the driver sells it. The loan gets dearer, so the person may not go ahead.",
+      "ifNotYet": "Revisit g8-h04-l03. Look at one day of your own family's spending and earning, and name the markets.",
+      "standards": [
+        "D2.Eco.3.6-8",
+        "D2.Eco.10.6-8"
+      ],
+      "lessons": [
+        "g8-h04-l03"
+      ]
+    },
+    {
+      "id": "g8-h04-check-07",
+      "prompt": "Say: 'The price of coffee rises and shops sell less of it. Another year the price rises and shops sell more. What probably happened each time? What would the second year do to the pay of people who make coffee drinks? And what would a tariff on imported coffee do?'",
+      "lookFor": "First, less supply, such as a poor harvest. Second, more demand. Uses the amount sold to tell them apart. More demand means shops compete for workers, so pay tends to rise. A tariff raises prices for drinkers and helps the few growers at home.",
+      "ifNotYet": "Revisit g8-h04-l03 and g8-h04-l04. Play Rounds 2 and 3 with the cards again and compare how many boxes sold.",
+      "standards": [
+        "D2.Eco.6.6-8",
+        "D2.Eco.4.6-8",
+        "D2.Eco.15.6-8"
+      ],
+      "lessons": [
+        "g8-h04-l03",
+        "g8-h04-l04"
+      ]
+    },
+    {
+      "id": "g8-h04-check-08",
+      "prompt": "Say: 'A baker can borrow $1,000 for a year to buy a mixer that will earn an extra $90. Should they borrow at 5 percent? At 14 percent? What happens across a country when rates rise?'",
+      "lookFor": "Compares $50 and $140 with $90 and decides correctly, then explains that higher rates mean less borrowing and investing.",
+      "ifNotYet": "Revisit g8-h04-l03. Work out the yearly cost of $1,000 at three rates, and compare each with what it would earn.",
+      "standards": [
+        "D2.Eco.10.6-8"
+      ],
+      "lessons": [
+        "g8-h04-l03"
+      ]
+    },
+    {
+      "id": "g8-h04-check-m1",
+      "prompt": "Say: 'Shops in a town can't find enough workers. Who are the buyers and sellers here, and what will happen to wages? Now the town considers a higher minimum wage. Who might gain, who might lose, and what else could it do?'",
+      "lookFor": "Names employers as buyers and workers as sellers. Uses competition for the first part, then names gains and losses for different groups and at least one alternative.",
+      "ifNotYet": "Revisit g8-h04-l03 and g8-h04-l04. Run the labor market round, then set a minimum and count who still trades.",
+      "standards": [
+        "D2.Eco.4.6-8",
+        "D2.Eco.2.6-8",
+        "D2.Eco.3.6-8"
+      ],
+      "lessons": [
+        "g8-h04-l03",
+        "g8-h04-l04"
+      ]
+    },
+    {
+      "id": "g8-h04-check-m2",
+      "prompt": "Say: 'A country puts a tariff on imported bicycles. What happens to the supply of cheap bikes and to the price? Give the best case for the tariff, and the best case against.'",
+      "lookFor": "Predicts a higher price from less cheap supply, and states both cases so that each side would accept them.",
+      "ifNotYet": "Revisit g8-h04-l03 and g8-h04-l04. Go back to the washing machine cards and weigh them with coins again.",
+      "standards": [
+        "D2.Eco.15.6-8",
+        "D2.Eco.6.6-8",
+        "D2.Eco.2.6-8"
+      ],
+      "lessons": [
+        "g8-h04-l03",
+        "g8-h04-l04"
+      ]
+    },
+    {
+      "id": "g8-h04-check-m3",
+      "prompt": "Say: 'An airport wants to allow night flights. Who carries costs or gets benefits without being part of the deal? What policy might help, and what could go wrong with it? Who should decide: the airport, the neighbors, the city or a court?'",
+      "lookFor": "Names an external cost and perhaps a benefit, proposes a policy with a clear purpose and finds a possible side effect. Chooses who should decide, and says how they would.",
+      "ifNotYet": "Revisit g8-h04-l02 and g8-h04-l04. List everyone touched by one local plan, and ring those who were asked.",
+      "standards": [
+        "D2.Eco.8.6-8",
+        "D2.Civ.13.6-8",
+        "D2.Civ.11.6-8"
+      ],
+      "lessons": [
+        "g8-h04-l02",
+        "g8-h04-l04"
+      ]
+    },
+    {
+      "id": "g8-h04-check-m4",
+      "prompt": "Say: 'Should phones be allowed at lunch in schools? Compare how a class, a school board and a state legislature would decide. Who should, and what would citizens, interest groups and the news do along the way?'",
+      "lookFor": "Describes how the procedures differ in who speaks and who votes, chooses a level with a reason, and gives the part played by at least two groups.",
+      "ifNotYet": "Revisit g8-h04-l01 and g8-h04-l02 and g8-h04-l04. Follow one local decision from the first meeting to the vote.",
+      "standards": [
+        "D2.Civ.11.6-8",
+        "D2.Civ.9.6-8",
+        "D2.Civ.1.6-8",
+        "D2.Civ.2.6-8"
+      ],
+      "lessons": [
+        "g8-h04-l01",
+        "g8-h04-l02",
+        "g8-h04-l04"
+      ]
+    }
+  ]
+}

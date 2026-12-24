@@ -1,0 +1,172 @@
+{
+  "id": "g7-r01-l04",
+  "order": 4,
+  "title": "Figurative language and the sounds of words",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.7.4", "RL.7.10"],
+  "objective": "Your child works out figurative and connotative meanings of words and phrases in a poem and a story, and analyzes how rhyme and other repeated sounds, such as alliteration, onomatopoeia and a refrain, affect a particular stanza or section. They read the poem aloud on their own so its sounds do their work.",
+  "objectiveChild": "I can explain what figurative words mean and feel like, and how rhyme and repeated sounds affect a stanza or a section of a story.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The poem Night Freight and the story section Hail, printed in large type",
+    "A pot and a wooden spoon",
+    "A bowl",
+    "A cup of dry rice or beans",
+    "A drinking glass and a metal spoon",
+    "Colored pencils in three colors",
+    "Index cards",
+    "Slips of paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "figurative language", "meaning": "Words used in a way that isn't meant literally, such as a simile, a metaphor or personification, to create a picture or feeling."},
+    {"word": "connotation", "meaning": "The feeling or idea a word carries beyond its dictionary meaning, such as the hurt in the word bruise."},
+    {"word": "alliteration", "meaning": "The same beginning sound repeated in words close together, such as hauls, hollow, hungry, horn."},
+    {"word": "onomatopoeia", "meaning": "A word that sounds like what it means, such as tick, clack or boom."},
+    {"word": "refrain", "meaning": "A line or group of lines repeated in a poem or song, usually at the end of each stanza."},
+    {"word": "rhyme scheme", "meaning": "The pattern of rhymes at the ends of lines, written with letters such as AABB."}
+  ],
+  "prerequisites": ["g7-r01-l03"],
+  "checks": [
+    {
+      "id": "g7-r01-l04-c1",
+      "prompt": "Ask: 'In Night Freight, what do the train as a river made of iron bars and the silent shops and shuttered mills mean, and what feelings do they carry?'",
+      "lookFor": "The train flows past like a river, steady and endless, but it is made of metal. \"Silent shops and shuttered mills\" means the town's businesses are closed, which carries a feeling of a quiet, struggling town and helps explain why the speaker longs to leave.",
+      "ifNotYet": "Ask 'What two things are compared? What do they share?' for the river. For the mills, swap in the word closed and ask 'Which word feels sadder, closed or shuttered? What does it tell you about the town?'",
+      "standards": ["RL.7.4"],
+      "milestone": "Determines figurative and connotative meanings of words and phrases in a poem."
+    },
+    {
+      "id": "g7-r01-l04-c2",
+      "prompt": "Ask: 'Pick stanza 2 or the last stanza of Night Freight, or the hail paragraph of Hail. What sounds repeat there, and how do they affect that part?'",
+      "lookFor": "Stanza 2: the h sounds (hauls, hollow, hungry, horn, howls, hills) sound like a long breath or a far-off horn and make it feel lonely; the paired rhymes keep a beat like wheels. Last stanza: \"rattles, rocks and roars,\" then the refrain breaks into \"clack... clack... away...\" as the train fades, and \"and I am here. I stay\" lands flat and still. Hail: \"pinging, popping, pounding\" hit hard and fast like hailstones. Your child names the sound and its effect.",
+      "ifNotYet": "Read the part aloud together slowly. Ask 'Which sound keeps coming back? Make that sound for three seconds. What does it remind you of? How does it make the part feel?'",
+      "standards": ["RL.7.4"],
+      "milestone": "Analyzes the impact of rhymes and other repeated sounds on a stanza or section."
+    },
+    {
+      "id": "g7-r01-l04-c3",
+      "prompt": "Ask your child to read Night Freight aloud.",
+      "lookFor": "Reads all four stanzas on their own with help on no more than two words, keeps a steady beat in the refrain, and slows down and quiets the voice for the broken refrain and the last line.",
+      "ifNotYet": "Echo read: you read a stanza, your child reads it back. Then your child reads the whole poem alone on another day.",
+      "standards": ["RL.7.10"],
+      "milestone": "Reads a grade 7 poem aloud accurately and with expression."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-r01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Figurative language and the sounds of words",
+        "instructions_parent": "Your child reads Night Freight aloud on their own, then reads Hail with you. Your child answers each task in writing; for 7, listen as they read the poem's last line aloud.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Your cousin Farida says the train in stanza 1 is just a train. What does it do that a person would do? What kind of figurative language is that?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What two things does \"a river made of iron bars\" compare, and what do they share?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What does \"silent shops and shuttered mills\" suggest about the speaker's town? What does that add to the speaker's wish?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Rafael wants to set the poem to music and needs the rhyme pattern of stanza 3's first four lines. Write it in letters (for example AABB).", "answer": "box"},
+          {"type": "problem", "text": "Which sound repeats in \"It hauls the coal, it hauls the corn, / it hauls a hollow, hungry horn / that howls across the sleeping hills\"? What effect does it have?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "How is the refrain in the last stanza different from the others? What does that change show?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Read the last line of the poem aloud. What is the speaker's feeling at the end? Explain how the sound of the line helps show it.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "A weather report would say the sky was gray. Hail says \"the green-gray color of an old bruise.\" What does that phrase suggest about the sky that \"gray\" doesn't?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Your class is recording Hail as a radio play. Find the alliteration in the paragraph that begins \"The hail came down.\" What effect should the reader bring out?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why does the writer repeat \"Not the corn\" three times? How does the section sound different after the hail stops?", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Night Freight and Hail aloud together before this game, so your child has heard the sounds.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Writers choose words for what they mean, for the feelings they carry and for how they sound.",
+        "show": {"text": "Meaning + feeling + sound"}
+      },
+      {
+        "type": "choose",
+        "say": "It hauls a hollow, hungry horn that howls across the sleeping hills. What does the repeated sound do in these lines?",
+        "options": [
+          {"text": "The repeated sound makes the lines feel fast and cheerful."},
+          {"text": "No sound repeats in these lines."},
+          {"text": "The repeated h sound is like a long breath or a far-off horn, so the lines feel lonely."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Read the lines aloud. Which letter starts almost every important word?",
+          "Make that sound for three seconds. Is it sharp, or soft and breathy?"
+        ],
+        "praise": "Yes. You heard the sound and named its effect."
+      },
+      {
+        "type": "choose",
+        "say": "The poem repeats the refrain clack-clack, clack-clack, away after each stanza. What does the refrain do?",
+        "options": [
+          {"text": "It copies the beat of the wheels and keeps repeating the speaker's wish to go away."},
+          {"text": "It tells the reader the train has stopped."},
+          {"text": "It shows the speaker is angry at the train."}
+        ],
+        "answer": 0,
+        "hints": [
+          "What does clack-clack sound like?",
+          "What word comes after the clacks, again and again? What does the speaker want?"
+        ],
+        "praise": "Right. The sound and the meaning work together."
+      },
+      {
+        "type": "sort",
+        "say": "Is each one mainly a sound device or a figurative comparison?",
+        "bins": [{"text": "Sound device"}, {"text": "Figurative comparison"}],
+        "items": [
+          {"text": "pinging, popping, pounding", "bin": 0},
+          {"text": "Not the corn. Not the corn. Not the corn.", "bin": 0},
+          {"text": "the green-gray color of an old bruise", "bin": 1},
+          {"text": "as if a giant hand were pressing it into the ground", "bin": 1}
+        ],
+        "hints": [
+          "Which ones work by repeating a sound or a line?",
+          "Which ones compare something to something else?"
+        ],
+        "praise": "Yes. Some lines work on the ear and some on the imagination."
+      },
+      {
+        "type": "choose",
+        "say": "In the last stanza, the refrain breaks apart and the poem ends with and I am here. I stay. What does that change show?",
+        "options": [
+          {"text": "The speaker has finally climbed on the train."},
+          {"text": "The train fades away, and the speaker is left behind, still wishing to go."},
+          {"text": "The train is getting louder and closer."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Read the broken refrain aloud slowly. Is the train coming or going?",
+          "The train goes away. Where is the speaker?"
+        ],
+        "praise": "Right. Breaking the pattern is how the poem shows the speaker staying behind."
+      },
+      {
+        "type": "choose",
+        "say": "What does the phrase silent shops and shuttered mills suggest about the speaker's town?",
+        "options": [
+          {"text": "It is busy and growing fast."},
+          {"text": "It is quiet and struggling, with businesses closed."},
+          {"text": "It is brand new."}
+        ],
+        "answer": 1,
+        "hints": [
+          "What does it mean when a shop is silent or a mill is shuttered?",
+          "How might it feel to live in a town like that?"
+        ],
+        "praise": "Yes. Those words carry the feeling of a town that is closing down."
+      },
+      {
+        "type": "done",
+        "say": "You worked out what words mean, what they feel like and how they sound!",
+        "offscreen": "Listen to a favorite song with a grown-up. Find one sound or line that repeats and say what it does to the song."
+      }
+    ]
+  }
+}

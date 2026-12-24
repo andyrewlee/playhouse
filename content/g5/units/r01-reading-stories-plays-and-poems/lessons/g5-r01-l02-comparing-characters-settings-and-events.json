@@ -1,0 +1,176 @@
+{
+  "id": "g5-r01-l02",
+  "order": 2,
+  "title": "Comparing characters, settings and events",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.5.3", "RL.5.1"],
+  "objective": "Your child compares and contrasts two characters in a story, two settings and two events, drawing on specific details, especially how the characters interact with each other. They back up each comparison with accurate quotes.",
+  "objectiveChild": "I can compare two characters, settings or events in a story and prove how they are alike and different with details.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The story Two Paddles, printed in large type",
+    "A short to-do list on paper",
+    "A watch or kitchen timer",
+    "A bag of marshmallows or another snack",
+    "Binoculars or a paper towel tube",
+    "A large sheet of paper for a comparison chart",
+    "Sticky notes",
+    "Index cards",
+    "A pencil",
+    "Paper for keeping score"
+  ],
+  "vocabulary": [
+    {"word": "compare", "meaning": "Tell how two things are alike."},
+    {"word": "contrast", "meaning": "Tell how two things are different."},
+    {"word": "interact", "meaning": "How characters talk to, treat and respond to each other."},
+    {
+      "word": "trait",
+      "meaning": "A word that describes what a character is like inside, such as careful or curious."
+    },
+    {
+      "word": "setting",
+      "meaning": "Where and when a part of a story happens, including the weather and the mood of the place."
+    }
+  ],
+  "prerequisites": ["g5-r01-l01"],
+  "checks": [
+    {
+      "id": "g5-r01-l02-c1",
+      "prompt": "Ask: 'Compare and contrast Jade and Marcus. Give me one way they are different and one way they are alike, with a detail or quote for each.'",
+      "lookFor": "Different: Jade plans and watches the clock (her list says \"NO DETOURS\"); Marcus notices everything around him (\"I'm always looking\"). Alike: they both care about each other, or both can work hard together (\"They paddled hard together, stroke for stroke\").",
+      "ifNotYet": "Make two columns, Jade and Marcus. Find one thing each one says and does on the first page, then ask 'What does that tell you about each of them? Is there anything they both do?'",
+      "standards": ["RL.5.3"],
+      "milestone": "Compares and contrasts two characters using specific details."
+    },
+    {
+      "id": "g5-r01-l02-c2",
+      "prompt": "Ask: 'How do Jade and Marcus treat each other in the morning, and how do they treat each other in the storm? What changed?'",
+      "lookFor": "In the morning they tease and argue: \"You're slowing us down.\" \"You're missing everything.\" In the storm they work as a team, Marcus doesn't laugh at Jade, he hands her the marshmallows and finds the dry spot to camp. The challenge brings them together.",
+      "ifNotYet": "Read their two short lines in the morning aloud in the voices they'd use. Then read the tarp scene. Ask 'Is Marcus teasing now? What does he do instead?'",
+      "standards": ["RL.5.3", "RL.5.1"],
+      "milestone": "Explains how characters' interactions change, with quotes."
+    },
+    {
+      "id": "g5-r01-l02-c3",
+      "prompt": "Ask: 'Compare the setting on the first morning with the setting in the afternoon. Quote one detail from each.'",
+      "lookFor": "Morning: calm and quiet, \"The morning lake was glass\" with mist and the drip of paddles. Afternoon: stormy and dangerous, clouds \"dark as bruises,\" wind, whitecaps, water slopping over the side. Each quote is word for word.",
+      "ifNotYet": "Have your child draw the two settings side by side, using only words from the story, then label each drawing with one quote.",
+      "standards": ["RL.5.3", "RL.5.1"],
+      "milestone": "Contrasts two settings with accurate quotes."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-r01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Comparing characters, settings and events",
+        "instructions_parent": "Your child reads from \"By afternoon\" to the end alone, then writes the answers, quoting the story where a task asks. Keep the comparison chart from Day 1 on the table.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Name one trait of Jade and one of Marcus at the start, with a detail for each.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Quote the two lines Jade and Marcus say to each other on the morning lake.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Tomasz says Jade and Marcus have nothing in common. Is Tomasz right? Name one thing the cousins share.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Ifeoma is drawing the morning lake for a book cover. Quote one detail she should use to show the lake is calm.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Quote one detail that shows the afternoon river is dangerous.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "How does the storm change the way Jade and Marcus treat each other? Give two details.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Compare Jade's first list with her last list. What's different, and why?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Compare Marcus stopping for the loon with Jade stopping for the moose. What does the comparison show?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Two Paddles together before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "To compare, tell how two things are alike. To contrast, tell how they are different. Prove each with details, like what characters say and how they treat each other.",
+        "show": {"text": "Alike + Different + Proof"}
+      },
+      {
+        "type": "sort",
+        "say": "Who does each thing in Two Paddles, Jade or Marcus?",
+        "bins": [{"text": "Jade"}, {"text": "Marcus"}],
+        "items": [
+          {"text": "Tapes a list to the canoe seat", "bin": 0},
+          {"text": "Points out a loon and a beaver lodge", "bin": 1},
+          {"text": "Counts strokes under her breath", "bin": 0},
+          {"text": "Finds a dry hollow under a cliff", "bin": 1}
+        ],
+        "hints": [
+          "Who says \"NO DETOURS\"? Who keeps stopping to point?",
+          "In the storm, who says \"I'm always looking\"?"
+        ],
+        "praise": "Yes. Their actions show how different they are."
+      },
+      {
+        "type": "choose",
+        "say": "Which pair of words best contrasts Jade and Marcus at the start?",
+        "options": [
+          {"text": "Jade is a planner; Marcus is a noticer."},
+          {"text": "Jade is lazy; Marcus is bossy."},
+          {"text": "Jade is scared; Marcus is angry."}
+        ],
+        "answer": 0,
+        "hints": [
+          "What does Jade bring that is taped to the seat? What does Marcus keep doing in the front of the canoe?",
+          "Which pair fits both the list and the pointing?"
+        ],
+        "praise": "Right. Each trait is backed by what they do."
+      },
+      {
+        "type": "choose",
+        "say": "In the storm, how does the way Jade and Marcus interact change?",
+        "options": [
+          {"text": "They argue more than ever."},
+          {"text": "They stop teasing and work as a team."},
+          {"text": "Marcus laughs at Jade's ruined list."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Read the line \"They paddled hard together, stroke for stroke.\"",
+          "When the list is ruined, does Marcus laugh? What does he hand her?"
+        ],
+        "praise": "Yes. The challenge changes how they treat each other."
+      },
+      {
+        "type": "choose",
+        "say": "Which quote shows the afternoon setting is very different from the morning?",
+        "options": [
+          {"text": "\"The morning lake was glass.\""},
+          {"text": "\"Clouds piled up in the west, dark as bruises.\""},
+          {"text": "\"Marcus ate four marshmallows.\""}
+        ],
+        "answer": 1,
+        "hints": [
+          "The question asks about the afternoon. Which quote is about the sky and weather later in the day?",
+          "Is a calm, glassy lake the morning or the afternoon?"
+        ],
+        "praise": "Right. The weather turns the calm lake into a danger."
+      },
+      {
+        "type": "choose",
+        "say": "Compare two events: Marcus stopping for a loon, and Jade stopping for the moose. What does Jade's stop show?",
+        "options": [
+          {"text": "Jade has learned to notice things, like Marcus."},
+          {"text": "Jade is still in a hurry to reach camp."},
+          {"text": "Jade wants Marcus to paddle faster."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Who points first at the moose?",
+          "\"Jade didn't look at her watch once.\" What does that tell you about how she has changed?"
+        ],
+        "praise": "Yes. Comparing two events shows how a character changed."
+      },
+      {
+        "type": "done",
+        "say": "You compared characters, settings and events, and proved it with details!",
+        "offscreen": "Think of two people in your family. Tell a grown-up one way they are alike and one way they are different, with an example of something each one does."
+      }
+    ]
+  }
+}

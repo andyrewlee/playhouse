@@ -1,0 +1,146 @@
+{
+  "id": "g4-w03-l05",
+  "order": 5,
+  "title": "Coming prepared, rules and roles",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["SL.4.1.a", "SL.4.1.b"],
+  "objective": "Your child comes to a discussion prepared: they read the text ahead, mark parts with sticky notes, write a question and an idea with its evidence, and use that preparation, along with what they know from experience or other reading, to explore the ideas. Your child helps agree on discussion rules, follows them, and carries out an assigned role such as discussion leader, evidence finder or summarizer.",
+  "objectiveChild": "I can get ready for a discussion, use my notes to explore ideas, follow our rules and do my job in the group.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The story Partners in this lesson, copied or printed in large type, one copy per person",
+    "Sticky notes in two colors",
+    "Index cards",
+    "A pencil for each person",
+    "A large sheet of paper and a marker for a rules poster",
+    "4 index cards for role cards, folded into tents",
+    "A timer",
+    "A third person for the discussion if possible, such as a sibling or a grandparent on a video call"
+  ],
+  "vocabulary": [
+    {"word": "discussion", "meaning": "A talk where people share and explore ideas about a question, listening to each other."},
+    {"word": "prepared", "meaning": "Ready ahead of time, having read the material and thought about it."},
+    {"word": "evidence", "meaning": "Details from the text, or facts you know, that back up your idea."},
+    {"word": "agreed-upon rules", "meaning": "Rules the group makes together and promises to follow."},
+    {"word": "role", "meaning": "A job one person does to help the group, such as leading or summing up."},
+    {"word": "explore", "meaning": "To look at an idea from different sides to understand it better."}
+  ],
+  "prerequisites": ["g4-w03-l04", "g4-w03-l03"],
+  "checks": [
+    {
+      "id": "g4-w03-l05-c1",
+      "prompt": "The day before a discussion, give your child a short story or article and say: 'We'll discuss this tomorrow. Get ready.' Don't say how. In the discussion, ask an open question about the text, such as 'Was the main character right?'",
+      "lookFor": "The text read ahead, at least two parts marked, a question and an idea with evidence written down, and the preparation used in the talk: your child points to a marked part or adds something they know from experience or other reading to explore the question.",
+      "ifNotYet": "Prepare together for the next discussion with the prep card from this lesson: one part that surprised you, one question, one idea with its evidence. Then try again with a new text.",
+      "standards": ["SL.4.1.a"],
+      "milestone": "Comes to a discussion prepared and uses the preparation and other information to explore the ideas."
+    },
+    {
+      "id": "g4-w03-l05-c2",
+      "prompt": "Hold a 6 minute discussion with the rules poster on the table and give your child the role of discussion leader. Don't remind them of the rules or the role. Afterward ask: 'What did you do as leader? Which rule was hardest to follow?'",
+      "lookFor": "Your child follows the agreed rules (one speaker at a time, gaining the floor politely, listening, staying on topic) and does the leader's job: opens with a question, invites each person to speak, steers the talk back when it drifts and closes it. They can name what they did and an honest hard spot.",
+      "ifNotYet": "Give the leader a role card with three steps written on it: 'Ask the opening question. Invite each person. Bring the talk back to the question.' Practice in a 3 minute discussion, then try the full one again.",
+      "standards": ["SL.4.1.b"],
+      "milestone": "Follows agreed-upon rules for discussions and carries out an assigned role."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-w03-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Coming prepared, rules and roles",
+        "instructions_parent": "Your child uses Partners for these items, with sticky notes for 2. Problem 8 is a 7 minute family discussion with the rules poster.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Ines has a book club discussion tomorrow. Name three things she should do tonight to come prepared.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Find one detail in Partners that shows Ben didn't care at first, and one that shows he changed. Write them on sticky notes.", "answer": "lines", "lines": 3},
+          {"type": "choice", "text": "Which comment uses preparation?", "choices": ["(a) \"I think Ben is nice.\"", "(b) \"Ben changed, because at first he said 'Sure, whatever,' but later he stayed up late making the graph and said sorry.\""]},
+          {"type": "problem", "text": "Name one thing you know from your own life or other reading that helps you think about Partners.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "At Kofi's family book club, his sister and his dad start talking at the same time. Kofi is the discussion leader. What should he do?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A summarizer's turn: sum up these two comments in one sentence. \"I think Ana was too kind to Ben.\" \"I think Ana was fair because Ben really did make the graph.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Prepare a prep card for the question \"What should Ana say to Ben on the bus?\" Include your idea and evidence.", "answer": "lines", "lines": 3},
+          {"type": "oral", "text": "Hold a 7 minute discussion of that question with the rules poster. Take a role you haven't played yet."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read Partners together before this game. Your child picks good preparation, chooses how to use it in a discussion, gains the floor politely, sorts what each role says and decides what a leader does when the talk drifts.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Great discussions start before anyone talks. Read ahead, mark the text, and bring a question and an idea with evidence.",
+        "show": {"text": "Read. Mark. Question. Idea with evidence."}
+      },
+      {
+        "type": "choose",
+        "say": "Tomorrow your group will discuss Partners. Which is the best way to get ready?",
+        "options": [{"text": "Read it, mark parts with sticky notes, and write a question and an idea with evidence."}, {"text": "Read it once quickly in the morning."}, {"text": "Don't read it, just listen to what others say."}],
+        "answer": 0,
+        "hints": [
+          "Being prepared means you have read and thought about it. Which option has thinking written down?",
+          "Which choice gives you something to bring to the discussion: marked parts, a question and an idea?"
+        ],
+        "praise": "Yes! With marked parts and notes, you have something real to add."
+      },
+      {
+        "type": "choose",
+        "say": "The question is: Was Ben a good partner? Which comment uses preparation from the text?",
+        "options": [{"text": "I don't know, maybe."}, {"text": "Not at first. The story says he tested one towel, ate four cookies and went home early."}, {"text": "Ben is a funny name."}],
+        "answer": 1,
+        "hints": [
+          "Which comment points to something that happened in the story?",
+          "Look for a comment with evidence, a detail you could mark with a sticky note."
+        ],
+        "praise": "Right. You used a marked detail to explore the question."
+      },
+      {
+        "type": "choose",
+        "say": "Someone else is talking, and you have a great idea. What should you do?",
+        "options": [{"text": "Say it loudly right now so you don't forget."}, {"text": "Keep it to yourself forever."}, {"text": "Jot it on a sticky note, wait for a pause, then say: Can I add something?"}],
+        "answer": 2,
+        "hints": [
+          "Our rules say one speaker at a time. How can you keep your idea safe while you wait?",
+          "Which choice lets you wait politely and still share your idea?"
+        ],
+        "praise": "Yes. Jotting it down lets you listen now and share it at the right moment."
+      },
+      {
+        "type": "sort",
+        "say": "Sort what each person says by their role.",
+        "bins": [{"text": "Discussion leader"}, {"text": "Evidence finder"}, {"text": "Summarizer"}],
+        "items": [
+          {"text": "Our question today is: Was what Ana told the judge fair?", "bin": 0},
+          {"text": "We haven't heard from Grandpa yet. What do you think?", "bin": 0},
+          {"text": "Near the start, the story says Ben shrugged and said, Sure, whatever.", "bin": 1},
+          {"text": "The story says Ben stayed up late making the graph.", "bin": 1},
+          {"text": "So far we agree Ben helped, but we disagree about whether it was enough.", "bin": 2},
+          {"text": "To sum up, two of us think Ana was fair and one thinks she was too kind.", "bin": 2}
+        ],
+        "hints": [
+          "Is the person asking or inviting, pointing to the text, or wrapping up what the group said?",
+          "Leaders ask questions and invite people in. Evidence finders quote the story. Summarizers start with words like so far or to sum up."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You are the discussion leader. The talk drifts to everyone's favorite soccer team. What do you say?",
+        "options": [{"text": "Fun! Who is the best team?"}, {"text": "Stop talking, everyone."}, {"text": "Let's get back to our question: Was Ben a good partner?"}],
+        "answer": 2,
+        "hints": [
+          "A leader's job is to keep the talk on the question. Which choice does that kindly?",
+          "One choice keeps going off topic, and one is rude. Which one steers back politely?"
+        ],
+        "praise": "Right. A leader brings the group back to the question in a friendly way."
+      },
+      {
+        "type": "done",
+        "say": "You came prepared, followed the rules and did your role like a real discussion member!",
+        "offscreen": "Before dinner, choose a question for the family to discuss and get ready with one idea and its evidence."
+      }
+    ]
+  }
+}

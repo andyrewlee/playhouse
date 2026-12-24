@@ -1,0 +1,162 @@
+{
+  "id": "k2-u04-l05",
+  "order": 5,
+  "title": "Count to 40; Count Lines and Piles to 15",
+  "strand": "math",
+  "domain": "counting-cardinality",
+  "standards": ["K.CC.A.1", "K.CC.B.5", "K.CC.B.4.a", "K.CC.B.4.b"],
+  "skills": ["cc-rote-count", "cc-how-many"],
+  "foundations": [
+    "ELOF P-MATH 1",
+    "ELOF P-MATH 3",
+    "CA PLF Number Sense 1.1",
+    "CA PLF Number Sense 1.4",
+    "CA PLF Number Sense 1.5"
+  ],
+  "objective": "I can count out loud to 40, and I can count a line or a pile of up to 15 things.",
+  "objectiveChild": "I can count out loud to 40, and I can count a line or a pile of up to 15 things.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "a 1-50 number path (or numbers 1-40 written on a long strip of paper)",
+    "about 25 large dried beans or uncooked pasta pieces or cereal",
+    "two plates",
+    "an egg carton or a muffin tin",
+    "a small toy to march along the path",
+    "an empty seed packet or small envelope"
+  ],
+  "manipulatives": ["number-path", "counters", "dot-cards"],
+  "vocabulary": [
+    "count",
+    "number",
+    "how many",
+    "the last number tells how many",
+    "one more",
+    "row",
+    "line",
+    "pile",
+    "move it as you count it",
+    "thirty",
+    "forty"
+  ],
+  "review": ["k2-u02-l05", "k2-u01-l07", "k2-u03-l06"],
+  "checks": [
+    {
+      "id": "k2-u04-l05-check",
+      "prompt": "During the Day 2 farm stand or a Day 3 game, ask your child to count a line of 13 things and a movable pile of 12 things, and ask \"So how many?\" after each. Then: \"Count as high as you can,\" and listen.",
+      "lookFor": "Counts both groups with one number per object and answers \"How many?\" with the last number, without recounting. Counts aloud to 30 alone and gets to 40 with you.",
+      "ifNotYet": "Almost: Counts a line correctly but skips or double-counts in the pile, or recounts when asked \"How many?\"; or rote counts to 20 to 29 alone.\nNot yet: Loses track before 10, or says numbers without matching objects, even with help.",
+      "standards": ["K.CC.A.1", "K.CC.B.5", "K.CC.B.4.a", "K.CC.B.4.b"],
+      "ifEasy": "Count to 50 on the number path (the last strip).",
+      "milestone": "Counts objects in a line and in a movable pile up to 15 and answers how many with the last number, in 4 of 5 tries on 2 different days, in 2 formats (seed counting and the app or printable). Rote counts to 30 alone and joins you to 40."
+    }
+  ],
+  "printablePdfs": ["printables/u04/k2-u04-l05.pdf"],
+  "printableSpec": {
+    "page_title": "Count the Garden",
+    "instructions_for_parent": "Read each line aloud. Your child touches each picture with a finger while counting, then circles the number. Ask 'So how many?' after each count. For the number path, point and say the numbers; your child says the missing ones (you can write them).",
+    "sections": [
+      {
+        "type": "count_and_circle",
+        "prompt": "Touch and count each group. Circle how many.",
+        "items": [
+          {"picture": "carrot", "count": 9, "choices": [6, 9, 11]},
+          {"picture": "strawberry", "count": 12, "choices": [10, 12, 15]},
+          {"picture": "peas", "count": 15, "choices": [15, 13, 5]}
+        ]
+      },
+      {
+        "type": "count_and_circle",
+        "prompt": "Count the seeds in the row. Circle how many.",
+        "items": [{"picture": "seed", "count": 13, "choices": [3, 13, 10]}]
+      },
+      {
+        "type": "number_line",
+        "prompt": "Say the numbers from 21 to 40. Point to each empty box and say its number.",
+        "from": 21,
+        "to": 40,
+        "blanks": [29, 30, 39, 40]
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Draw 15 seeds in the garden. Count out loud as you draw each one.",
+        "lines": 0
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {"type": "show", "say": "Let's count all the way to 40 together!", "show": {"numeral": "40"}},
+      {
+        "type": "listen",
+        "say": "Count with me: 26, 27, 28, 29... thirty! Say thirty.",
+        "word": "thirty"
+      },
+      {"type": "listen", "say": "Keep going: 36, 37, 38, 39... forty! Say forty.", "word": "forty"},
+      {
+        "type": "count",
+        "say": "Touch and count the carrots.",
+        "hints": ["Touch each carrot one time. What was the last number you said?"],
+        "picture": "carrot",
+        "count": 9,
+        "arrangement": "line",
+        "options": [9, 4],
+        "answer": 9
+      },
+      {
+        "type": "count",
+        "say": "Touch and count the strawberries.",
+        "hints": ["Go slowly, one number for each strawberry. Where did you stop?"],
+        "picture": "strawberry",
+        "count": 12,
+        "arrangement": "line",
+        "options": [6, 12],
+        "answer": 12
+      },
+      {
+        "type": "show",
+        "say": "A messy pile! Touch each one just once, so you don't count it twice.",
+        "show": {"picture": "seed"}
+      },
+      {
+        "type": "count",
+        "say": "Count the seeds in the pile.",
+        "hints": ["Touch each seed just once. What was the last number?"],
+        "picture": "seed",
+        "count": 8,
+        "arrangement": "scatter",
+        "options": [8, 3, 10],
+        "answer": 8
+      },
+      {
+        "type": "count",
+        "say": "Count all the peas.",
+        "hints": ["One number for each pea. What was the last number?"],
+        "picture": "peas",
+        "count": 15,
+        "arrangement": "line",
+        "options": [5, 15, 10],
+        "answer": 15
+      },
+      {
+        "type": "build",
+        "say": "Plant 11 seeds in the garden.",
+        "target": 11,
+        "container": "plate",
+        "item": "seed"
+      },
+      {
+        "type": "build",
+        "say": "Put 13 strawberries on the plate.",
+        "target": 13,
+        "container": "plate",
+        "item": "strawberry"
+      },
+      {
+        "type": "done",
+        "say": "You counted to 40, and you counted rows and piles. The last number tells how many!"
+      }
+    ]
+  }
+}

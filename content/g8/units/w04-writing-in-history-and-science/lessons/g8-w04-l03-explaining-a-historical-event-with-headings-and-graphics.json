@@ -1,0 +1,165 @@
+{
+  "id": "g8-w04-l03",
+  "order": 3,
+  "title": "Explaining a historical event with headings and graphics",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["WHST.6-8.2.a", "WHST.6-8.2.b"],
+  "objective": "Your child turns research notes into an informative explanation of a historical event, the building of the first transcontinental railroad. They introduce the topic clearly and preview what is to follow, organize the information into broader categories with headings, and add a timeline table and a plan for multimedia where they aid comprehension. They develop the topic with relevant, well-chosen facts, definitions, concrete details, a quotation and examples.",
+  "objectiveChild": "I can introduce a history topic with a preview, sort the information into categories with headings and a graphic, and develop each part with well-chosen facts, definitions, details and quotations.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The railroad research notes in this lesson, copied or printed",
+    "A second copy of the notes cut into 22 strips",
+    "Four blank index cards for headings",
+    "A sheet of paper for a timeline table",
+    "Lined paper",
+    "A pencil",
+    "Highlighters in three colors",
+    "A map of the United States, if you have one",
+    "Sticky notes and markers for the door exhibit"
+  ],
+  "vocabulary": [
+    {"word": "informative writing", "meaning": "Writing that explains a topic, such as a historical event or a process, so a reader understands it."},
+    {"word": "preview", "meaning": "A sentence near the start that tells the reader what the sections will be, in order."},
+    {"word": "broader category", "meaning": "A group of related facts a reader can hold in their head, such as The workers."},
+    {"word": "heading", "meaning": "A title over a section that tells the reader exactly what the section is about."},
+    {"word": "graphic", "meaning": "A chart, table, map or picture that shows information faster than words would."},
+    {"word": "concrete detail", "meaning": "A specific detail a reader can picture, such as snow sheds built over the track."},
+    {"word": "transcontinental", "meaning": "Crossing a continent."},
+    {"word": "trestle", "meaning": "A tall bridge made of a frame of timbers that carries a railroad track over a valley."}
+  ],
+  "prerequisites": ["g8-w04-l02", "g8-w01-l04", "g8-w01-l05"],
+  "checks": [
+    {
+      "id": "g8-w04-l03-c1",
+      "prompt": "Say: 'Write the introduction for your railroad report, with a preview. Then show me your headings and your timeline table, and tell me why the dates are in a table and the workers' story is not. If this report were on a computer, what picture, map or video would you add, and where?'",
+      "lookFor": "A clear topic sentence and a preview that names the sections in the order they come; headings that each say what their section holds and match the preview; a timeline table with the dated events (1862, 1863, 1865, 1866 to 1868, 1867, 1869) and the reason (order at a glance); and a sensible multimedia choice, such as a map of the two lines meeting, placed where it helps.",
+      "ifNotYet": "Lay the heading cards under the preview sentence and check them off one by one. Then pull only the dated strips and build the table together.",
+      "standards": ["WHST.6-8.2.a"],
+      "milestone": "Introduces a topic clearly, previews what is to follow, organizes information into broader categories, and uses headings, graphics and multimedia when useful."
+    },
+    {
+      "id": "g8-w04-l03-c2",
+      "prompt": "Say: 'Write the section of your report about the workers. Use at least two facts, a concrete detail, and a definition of any word a reader might not know. Then tell me which notes you left out and why.'",
+      "lookFor": "Relevant facts chosen for the heading (Chinese immigrants were most of the Central Pacific's workers, did much of the most dangerous work and were paid less; many Union Pacific workers were Irish immigrants and Civil War veterans), a concrete detail (blasting tunnels through granite, snow sheds), any needed word defined, and notes left out on purpose because they belong in another section or don't fit the heading.",
+      "ifNotYet": "Highlight the workers' strips in three colors (facts, definitions, details), then write one sentence for each color. Ask 'Which two notes show this heading best?'",
+      "standards": ["WHST.6-8.2.b"],
+      "milestone": "Develops the topic with relevant, well-chosen facts, definitions, concrete details, quotations or other information and examples."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-w04-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Explaining a historical event with headings and graphics",
+        "instructions_parent": "Items 1 to 5 use the railroad notes; items 6 to 8 are about making maple syrup. Your child writes each answer on the page.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Write a heading for a section that would hold these notes: the golden spike, the telegraph message, the trip taking about a week.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Wen's first try at an introduction for the library's railroad display reads: \"Trains are cool. This is about a train.\" Rewrite it so it introduces the topic clearly and previews what will follow.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Which of these belongs in a timeline table, and which needs a paragraph?\n(a) The two lines met on May 10, 1869.\n(b) Chinese immigrants did much of the most dangerous work for less pay.\n(c) The Pacific Railway Act was signed in 1862.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a sentence that defines \"trestle\" for a reader who has never seen one, using a concrete detail.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The trip across the country went from about 4 to 6 months to about a week. About how many times faster was the trip, using 4 months as about 17 weeks? Write a sentence that uses this comparison as a well-chosen fact.", "answer": "lines", "lines": 2, "work": 0.5},
+          {"type": "problem", "text": "Rashid's family taps two maple trees in the yard each March. Sort Rashid's notes into two categories and name each:\n(a) Sap flows best when nights are below freezing and days are above.\n(b) About 40 gallons of sap boil down to 1 gallon of syrup.\n(c) Farmers drill a small hole in a maple tree and tap in a spout.\n(d) The sap is boiled until most of the water is gone.\n(e) Sugar maples grow in the northeastern United States and eastern Canada.\n(f) Sap collects in a bucket or flows through tubing.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Make a small table that shows the steps of making maple syrup in order. Then explain in one sentence why a table or numbered list helps here.", "answer": "lines", "lines": 2, "visual": {"kind": "table", "rows": [["Step", "What happens"], ["1", ""], ["2", ""], ["3", ""], ["4", ""]]}},
+          {"type": "write", "text": "Write the introduction and one section of an explanation of how maple syrup is made, with a heading, a preview, a definition of \"sap\" and at least two concrete details.", "lines": 10}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read the railroad research notes together before this game. Your child sorts notes into categories, picks an introduction with a real preview, decides what belongs in a timeline table, picks the clearest heading and picks a definition with a concrete detail.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "An explanation turns notes into something easy to follow: a clear topic and a preview, categories with headings, a graphic where it helps, and well-chosen facts, definitions and details.",
+        "show": {"text": "Preview. Categories. Headings. Graphics. Well-chosen facts."}
+      },
+      {
+        "type": "sort",
+        "say": "Sort each note into a category for the railroad report.",
+        "bins": [{"text": "The workers"}, {"text": "Mountains, plains and weather"}],
+        "items": [
+          {"text": "Chinese immigrants were most of the Central Pacific's workers.", "bin": 0},
+          {"text": "Crews built snow sheds over the tracks in deep-snow winters.", "bin": 1},
+          {"text": "Many Union Pacific workers were Civil War veterans.", "bin": 0},
+          {"text": "The Sierra Nevada is a mountain range of hard granite.", "bin": 1},
+          {"text": "Chinese workers were paid less than white workers.", "bin": 0},
+          {"text": "Trestles carried the track where the ground dropped away.", "bin": 1}
+        ],
+        "hints": [
+          "Ask: is this note about people, or about the land and the weather?",
+          "Immigrants, veterans and pay are about people. Granite, snow and valleys are about the land."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which introduction states the topic clearly and previews what will follow?",
+        "options": [
+          {"text": "Trains are really cool. Let's learn about one!"},
+          {"text": "In 1869, two lines met in Utah to finish the first transcontinental railroad. This report explains the companies, the workers, the land they crossed and what changed."},
+          {"text": "The golden spike was tapped into the last tie."}
+        ],
+        "answer": 1,
+        "hints": [
+          "A preview tells the reader what the sections will be, in order.",
+          "One choice has no real topic. One is a single detail. Which one names the topic and lists what is coming?"
+        ],
+        "praise": "Yes. It names the event and promises four sections, so the reader knows where the report is going."
+      },
+      {
+        "type": "choose",
+        "say": "Which information fits best in a timeline table?",
+        "options": [
+          {"text": "Why Chinese workers were paid less and what that shows"},
+          {"text": "What the word trestle means"},
+          {"text": "1862, the Pacific Railway Act; 1863, the Central Pacific starts; 1869, the lines meet"}
+        ],
+        "answer": 2,
+        "hints": [
+          "A table helps when the reader needs to see an order or compare items at a glance.",
+          "An explanation of why, or the meaning of a word, needs sentences. Which choice is a list of dates and events?"
+        ],
+        "praise": "Right. Dates and events in order are clearer in a table than buried in a paragraph."
+      },
+      {
+        "type": "choose",
+        "say": "Which heading tells the reader most clearly what its section is about?",
+        "options": [
+          {"text": "Crossing the Sierra Nevada"},
+          {"text": "Part 2"},
+          {"text": "Stuff That Happened"}
+        ],
+        "answer": 0,
+        "hints": [
+          "A heading should let a reader find a section without reading it.",
+          "Part 2 and Stuff That Happened could be over any section. Which one names exactly what is inside?"
+        ],
+        "praise": "Exactly. A reader looking for the mountains finds that section at once."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence develops the topic with a definition and a concrete detail?",
+        "options": [
+          {"text": "Crews built lots of things."},
+          {"text": "Where the ground dropped away, crews built trestles, tall bridges made of timber frames that carried the track across valleys."},
+          {"text": "Trestles were very important and interesting."}
+        ],
+        "answer": 1,
+        "hints": [
+          "A definition explains a word, and a concrete detail is something the reader can picture.",
+          "Lots of things and very important are vague. Which choice explains trestle and lets you see one?"
+        ],
+        "praise": "Yes. It defines the word inside the sentence and gives a picture: timber frames over a valley."
+      },
+      {
+        "type": "done",
+        "say": "You turned a heap of notes into an explanation a reader can follow!",
+        "offscreen": "Find a museum sign, a textbook page or a recipe at home. Count its headings and find one graphic. What does the graphic show faster than words?"
+      }
+    ]
+  }
+}

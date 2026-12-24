@@ -1,0 +1,305 @@
+{
+  "id": "g7-r03-l06",
+  "order": 6,
+  "title": "Facts, reasoned judgment and speculation",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": [
+    "RST.6-8.8"
+  ],
+  "objective": "Your child distinguishes among facts, reasoned judgment based on research findings, and speculation in a science article about why zebras have stripes. They ask of each claim what it is based on, look past signal words to the evidence behind them, and rank four competing explanations by the research that supports each.",
+  "objectiveChild": "I can tell apart the facts, the judgments based on research and the guesses in a science text.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The article Why Do Zebras Have Stripes?, printed in large type",
+    "Highlighters or colored pencils in three colors",
+    "Index cards",
+    "Dried beans, about 20 for each player",
+    "A pencil",
+    "A short science news story chosen with a grown-up"
+  ],
+  "vocabulary": [
+    {
+      "word": "fact",
+      "meaning": "A statement that can be checked by looking, measuring or counting."
+    },
+    {
+      "word": "reasoned judgment",
+      "meaning": "A careful conclusion that scientists draw from research findings, which could change with new evidence."
+    },
+    {
+      "word": "speculation",
+      "meaning": "An idea about what might be true that hasn't been tested yet."
+    },
+    {
+      "word": "hypothesis",
+      "meaning": "A possible explanation that makes a prediction you can test."
+    },
+    {
+      "word": "finding",
+      "meaning": "What a study or experiment actually showed."
+    },
+    {
+      "word": "best-supported",
+      "meaning": "Backed by more and stronger evidence than the other explanations."
+    }
+  ],
+  "prerequisites": [
+    "g7-r03-l05",
+    "g7-r02-l06"
+  ],
+  "checks": [
+    {
+      "id": "g7-r03-l06-c1",
+      "prompt": "Point to three sentences: 'Under the fur, a zebra's skin is black.' 'Most researchers who study the question now judge that protection from biting flies is the best-supported explanation.' 'Perhaps stripes do more than one job.' Ask: 'Which is a fact, which is a reasoned judgment and which is speculation? How do you know?'",
+      "lookFor": "Fact: can be checked by looking. Reasoned judgment: a conclusion researchers draw from findings (the horse and coat experiments, the barrel test, the maps), still open to new evidence. Speculation: perhaps, with no test behind it.",
+      "ifNotYet": "Ask of each sentence 'Could you check it by looking or measuring? Does it rest on a study? Or is it a guess no one has tested?' Sort one sentence of each kind together before trying again.",
+      "standards": [
+        "RST.6-8.8"
+      ],
+      "milestone": "Distinguishes facts, reasoned judgment based on research and speculation in a text."
+    },
+    {
+      "id": "g7-r03-l06-c2",
+      "prompt": "Ask: 'Rank the four explanations for stripes from best supported to least supported, and give the evidence for your ranking.'",
+      "lookFor": "Flies first (experiments with horses and coats, filming, maps); cooling last (the striped barrels did not stay cooler); confusion and camouflage in between, since no test in the article settles them (though lions still catch plenty of zebras). Treats the fly explanation as a strong judgment, not a proven fact.",
+      "ifNotYet": "Make a two-column chart for each idea, What it predicts and What the test showed, and fill it in from Putting the ideas to the test.",
+      "standards": [
+        "RST.6-8.8"
+      ],
+      "milestone": "Weighs claims by the research behind them."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g7-r03-l06.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Facts, reasoned judgment and speculation",
+        "instructions_parent": "Your child rereads the article, reading the last two sections aloud on their own, then answers. For each label they give (fact, judgment or speculation), ask them what the statement is based on.",
+        "items": [
+          {
+            "type": "passage",
+            "numbered": true
+          },
+          {
+            "type": "problem",
+            "text": "Find two facts in the first paragraph. How could someone check each one?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "In Four ideas, the author writes that stripes \"might help a zebra blend into tall grass.\" Is this a fact, a reasoned judgment or speculation? How do you know?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "What did the barrel test find, and is that finding a fact or a judgment?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Quote the sentence that gives the author's reasoned judgment about the best explanation. What research is it based on?",
+            "answer": "lines",
+            "lines": 4
+          },
+          {
+            "type": "problem",
+            "text": "Why does the author write \"That conclusion is still open to new evidence\"? What does this tell you about reasoned judgments?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Find two sentences of speculation in Still a mystery. Which words signal them?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Kwame says, \"The article proves that zebras have stripes because of flies.\" Is Kwame right? Use the words fact, judgment and evidence in your answer.",
+            "answer": "lines",
+            "lines": 4
+          },
+          {
+            "type": "problem",
+            "text": "A website says: \"Zebra stripes keep zebras cool, which is why zebras live in hot places.\" Using the article, which part is speculation, and what evidence goes against it?",
+            "answer": "lines",
+            "lines": 4
+          },
+          {
+            "type": "write",
+            "text": "Write one fact, one reasoned judgment and one speculation about your own town's weather. Label each and say what it's based on.",
+            "lines": 6
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read Why Do Zebras Have Stripes? together first. Your child sorts the article's sentences into facts, reasoned judgments and speculation, picks what a judgment rests on and sorts the four explanations by their evidence.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Science texts mix facts, judgments from research and guesses. Ask of every sentence: what is it based on?",
+        "show": {
+          "text": "Fact, judgment, speculation"
+        }
+      },
+      {
+        "type": "sort",
+        "say": "Is each sentence a fact, a reasoned judgment or speculation?",
+        "bins": [
+          {
+            "text": "Fact"
+          },
+          {
+            "text": "Reasoned judgment"
+          },
+          {
+            "text": "Speculation"
+          }
+        ],
+        "items": [
+          {
+            "text": "Under the fur, a zebra's skin is black.",
+            "bin": 0
+          },
+          {
+            "text": "Flies landed on zebras far less often than on horses.",
+            "bin": 0
+          },
+          {
+            "text": "Most researchers now judge that protection from biting flies is the best-supported explanation.",
+            "bin": 1
+          },
+          {
+            "text": "Perhaps stripes do more than one job.",
+            "bin": 2
+          },
+          {
+            "text": "Each zebra's pattern might help the animals recognize one another.",
+            "bin": 2
+          }
+        ],
+        "hints": [
+          "Could you check it by looking or counting? Then it's a fact.",
+          "Does it draw a conclusion from studies? Is it a possibility no one has tested?"
+        ],
+        "praise": "Great sorting. You asked what each sentence was based on."
+      },
+      {
+        "type": "choose",
+        "say": "What is the judgment about biting flies based on?",
+        "options": [
+          {
+            "text": "The fact that zebras live in Africa"
+          },
+          {
+            "text": "What most people think when they see a zebra"
+          },
+          {
+            "text": "Experiments with horses and coats, filming of flies, and maps of where stripes and flies are found"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Reread Putting the ideas to the test. What did researchers do?",
+          "A reasoned judgment rests on research findings. Which choice names research?"
+        ],
+        "praise": "Yes. Several kinds of evidence stand behind that judgment."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is speculation, not a judgment?",
+        "options": [
+          {
+            "text": "Some people wonder whether striped coats could protect cattle from flies."
+          },
+          {
+            "text": "Most researchers judge flies are the best explanation."
+          },
+          {
+            "text": "The striped barrels did not stay cooler than the gray ones."
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Which one has no study behind it in the article?",
+          "Wonder whether and could are clues, but check: was it tested?"
+        ],
+        "praise": "Right. It's an interesting idea, but untested so far."
+      },
+      {
+        "type": "sort",
+        "say": "Sort the four explanations by the evidence the article gives.",
+        "bins": [
+          {
+            "text": "Best supported"
+          },
+          {
+            "text": "No test in the article settles it"
+          },
+          {
+            "text": "A test went against it"
+          }
+        ],
+        "items": [
+          {
+            "text": "Protection from biting flies",
+            "bin": 0
+          },
+          {
+            "text": "Confusing predators",
+            "bin": 1
+          },
+          {
+            "text": "Camouflage",
+            "bin": 1
+          },
+          {
+            "text": "Cooling",
+            "bin": 2
+          }
+        ],
+        "hints": [
+          "Which idea has experiments, filming and maps behind it?",
+          "Which idea did the barrel test go against? Which two have no test in the article?"
+        ],
+        "praise": "Well sorted. Flies have the most evidence, the barrel test went against cooling, and the other two are still open."
+      },
+      {
+        "type": "choose",
+        "say": "The author writes that the fly conclusion is still open to new evidence. What does that show about a reasoned judgment?",
+        "options": [
+          {
+            "text": "It's just an opinion, so it doesn't count."
+          },
+          {
+            "text": "It's the best conclusion from the evidence so far, and it could change."
+          },
+          {
+            "text": "It has been proven forever."
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Is a judgment a guess, or is it based on research?",
+          "Can new research change what scientists conclude?"
+        ],
+        "praise": "Exactly. Strong, but not final."
+      },
+      {
+        "type": "done",
+        "say": "You can tell a fact from a judgment from a guess, and say what each one rests on!",
+        "offscreen": "Watch a nature show or read a science news story with your grown-up. Pause at one may or might and decide: judgment from research, or speculation?"
+      }
+    ]
+  }
+}

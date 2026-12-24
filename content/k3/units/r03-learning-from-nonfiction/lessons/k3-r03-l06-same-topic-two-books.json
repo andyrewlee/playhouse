@@ -1,0 +1,232 @@
+{
+  "id": "k3-r03-l06",
+  "order": 6,
+  "title": "Same topic, two books",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 12,
+  "standards": ["RI.K.9", "SL.K.2"],
+  "objective": "With prompting, your child names the shared topic of two nonfiction texts, tells at least one way they are the same and one way they are different (what each book taught), and ask questions to check their understanding or ask for help ('Can you read the part about the tongue again?' 'What does gills mean?').",
+  "objectiveChild": "I can tell what is the same and what is different in two true books about one topic, and ask questions to check what I heard.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Read-aloud 1 'From Egg to Frog' and read-aloud 2 'Hop, Croak, Gulp!' (in this lesson)",
+    "Two paper plates",
+    "A strip of paper for the middle",
+    "Picture cards (egg, frog, water, bug, plant)",
+    "4 round things, such as an apple, an orange, a lemon and a ball",
+    "6 paper plates or pillows as lily pads for Pond Crossing",
+    "3 sheets of paper marked 1, 2 and Both",
+    "A toy frog or a sock for each player",
+    "4 buttons as say it again tokens",
+    "A nonfiction frog book (optional)"
+  ],
+  "manipulatives": ["k3-pr-picture-cards", "k3-pr-question-word-cards"],
+  "vocabulary": [
+    {"word": "same", "meaning": "Alike. Both have it."},
+    {"word": "different", "meaning": "Not alike. Only one has it."},
+    {
+      "word": "compare",
+      "meaning": "To look at two things to see how they are the same and different."
+    },
+    {
+      "word": "tadpole",
+      "meaning": "A baby frog. It lives in water, swims with a tail and has no legs yet."
+    }
+  ],
+  "checks": [
+    {
+      "id": "k3-r03-l06-c1",
+      "prompt": "'What topic were both of our books about?'",
+      "lookFor": "Frogs",
+      "ifNotYet": "Compare two simple real things first (two toys, two fruits) for a day, then repeat the plate sort with only three cards before the unit check.",
+      "standards": ["RI.K.9", "SL.K.2"],
+      "milestone": "3 of 4 correct, including one same or different answer."
+    },
+    {
+      "id": "k3-r03-l06-c2",
+      "prompt": "'Tell me one thing that was the same in both books.'",
+      "lookFor": "Any of: both about frogs, both said frogs start in water or as tadpoles, both said frogs live near water, both talked about frog legs.",
+      "ifNotYet": "Compare two simple real things first (two toys, two fruits) for a day, then repeat the plate sort with only three cards before the unit check.",
+      "standards": ["RI.K.9", "SL.K.2"],
+      "milestone": "3 of 4 correct, including one same or different answer."
+    },
+    {
+      "id": "k3-r03-l06-c3",
+      "prompt": "'Tell me one thing that only one book taught us.'",
+      "lookFor": "Book 1 only: eggs in jelly, gills, tail shrinks, froglet. Book 2 only: sticky tongue, drinking through skin, eyes help swallow, singing, jumping.",
+      "ifNotYet": "Compare two simple real things first (two toys, two fruits) for a day, then repeat the plate sort with only three cards before the unit check.",
+      "standards": ["RI.K.9", "SL.K.2"],
+      "milestone": "3 of 4 correct, including one same or different answer."
+    },
+    {
+      "id": "k3-r03-l06-c4",
+      "prompt": "Read: 'A frog's skin is moist.' Pause. 'Is there anything you want to ask me about that?'",
+      "lookFor": "A checking question, such as 'What does moist mean?' or 'Can you say it again?'",
+      "ifNotYet": "Compare two simple real things first (two toys, two fruits) for a day, then repeat the plate sort with only three cards before the unit check.",
+      "standards": ["RI.K.9", "SL.K.2"],
+      "milestone": "3 of 4 correct, including one same or different answer."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r03-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Two Frog Books",
+        "instructions_parent": "Read each part to your child. For the circle row, they circle the topic of both books. For the cut-and-sort, cut out the cards; read each one to them and they glue it under Book 1, Book 2 or Both. In the drawing boxes they draw, then tell you their words and you write them on the lines.",
+        "items": [
+          {
+            "type": "circle-picture",
+            "prompt": "What topic are both books about? Circle it.",
+            "pictures": ["fish", "frog", "turtle"]
+          },
+          {
+            "type": "cut-sort",
+            "prompt": "Which book told us this? Glue each card under Book 1, Book 2 or Both.",
+            "categories": ["Book 1", "Book 2", "Both"],
+            "cards": [
+              {"text": "eggs in jelly", "picture": "egg"},
+              {"text": "sticky tongue catches bugs", "picture": "bug"},
+              {"text": "frogs and water", "picture": "water"},
+              {"text": "tadpoles nibble plants", "picture": "plant"},
+              {"text": "frogs sing at night", "picture": "music"}
+            ]
+          },
+          {"type": "draw-box", "prompt": "Draw something BOTH books told you.", "lines": 1},
+          {
+            "type": "draw-box",
+            "prompt": "What do you still wonder about frogs? Draw it. Tell me your question and I will write it.",
+            "lines": 2
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-picture-cards", "k3-pr-question-word-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Book 1: how a frog grows. Book 2: what frogs can do. Which book told us that tadpoles breathe with gills?",
+        "options": [{"picture": "egg", "text": "Book 1"}, {"picture": "jump", "text": "Book 2"}],
+        "answer": 0,
+        "hints": [
+          "Book 1 told how a frog grows. Book 2 told what frogs can do. Which one is this about?",
+          "Is it about growing up, or about jumping and eating?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which book told us that frogs catch bugs with a sticky tongue?",
+        "options": [{"picture": "egg", "text": "Book 1"}, {"picture": "jump", "text": "Book 2"}],
+        "answer": 1,
+        "hints": [
+          "Book 1 told how a frog grows. Book 2 told what frogs can do. Which one is this about?",
+          "Is it about growing up, or about jumping and eating?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which book told us that the tadpole's tail gets shorter and shorter?",
+        "options": [{"picture": "egg", "text": "Book 1"}, {"picture": "jump", "text": "Book 2"}],
+        "answer": 0,
+        "hints": [
+          "Book 1 told how a frog grows. Book 2 told what frogs can do. Which one is this about?",
+          "Is it about growing up, or about jumping and eating?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which book told us that frogs sing on spring nights?",
+        "options": [{"picture": "egg", "text": "Book 1"}, {"picture": "jump", "text": "Book 2"}],
+        "answer": 1,
+        "hints": [
+          "Book 1 told how a frog grows. Book 2 told what frogs can do. Which one is this about?",
+          "Is it about growing up, or about jumping and eating?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Book 1, Book 2, or both? Sort the pictures.",
+        "bins": [{"text": "Book 1"}, {"text": "Book 2"}, {"text": "Both books"}],
+        "items": [
+          {"picture": "egg", "bin": 0},
+          {"picture": "plant", "bin": 0},
+          {"picture": "bug", "bin": 1},
+          {"picture": "eye", "bin": 1},
+          {"picture": "music", "bin": 1},
+          {"picture": "water", "bin": 2},
+          {"picture": "frog", "bin": 2}
+        ],
+        "hints": [
+          "Is that about growing up, or about what frogs do?",
+          "Did both books talk about it?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Book 1, Book 2, or both? Sort the pictures.",
+        "bins": [{"text": "Book 1"}, {"text": "Book 2"}, {"text": "Both books"}],
+        "items": [
+          {"picture": "fish", "bin": 0},
+          {"picture": "jump", "bin": 1},
+          {"picture": "balloon", "bin": 1},
+          {"picture": "cactus", "bin": 1},
+          {"picture": "water", "bin": 2}
+        ],
+        "hints": [
+          "Is that about growing up, or about what frogs do?",
+          "Did both books talk about it?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Book 1, Book 2, or both? Sort the pictures.",
+        "bins": [{"text": "Book 1"}, {"text": "Book 2"}, {"text": "Both books"}],
+        "items": [
+          {"picture": "egg", "bin": 0},
+          {"picture": "bug", "bin": 1},
+          {"picture": "frog", "bin": 2},
+          {"picture": "swim", "bin": 2}
+        ],
+        "hints": [
+          "Is that about growing up, or about what frogs do?",
+          "Did both books talk about it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to what two books are about. Tap the topic they share. One book tells how a tadpole grows. Another book tells how frogs catch bugs. What topic are both books about?",
+        "options": [{"picture": "fish"}, {"picture": "frog"}, {"picture": "bird"}],
+        "answer": 1,
+        "hints": ["What animal were both books about?", "Tadpoles grow into what?"]
+      },
+      {
+        "type": "choose",
+        "say": "One book tells how puppies grow. Another book tells how to take care of a pet that barks. What topic are both books about?",
+        "options": [{"picture": "dog"}, {"picture": "cat"}, {"picture": "horse"}],
+        "answer": 0,
+        "hints": ["What animal were both books about?", "Tadpoles grow into what?"]
+      },
+      {
+        "type": "choose",
+        "say": "One book tells how snowflakes are made. Another book tells fun things to do on a snowy day. What topic are both books about?",
+        "options": [{"picture": "sun"}, {"picture": "rain"}, {"picture": "snowflake"}],
+        "answer": 2,
+        "hints": ["What animal were both books about?", "Tadpoles grow into what?"]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Talk about the two frog books. Then listen to yourself. Tell one way the two frog books are the same."
+      },
+      {"type": "say-aloud", "say": "Tell one thing that only the second book taught you."},
+      {"type": "say-aloud", "say": "Ask a question about frogs that neither book answered."},
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Frog Hop: Mark a starting line. Your child crouches and jumps like a frog with strong back legs. Mark where they land. Then lie a toy frog (or a shoe) end to end: 'How many shoes long was your jump?' Talk about which book told us about frog jumps."
+      }
+    ]
+  }
+}

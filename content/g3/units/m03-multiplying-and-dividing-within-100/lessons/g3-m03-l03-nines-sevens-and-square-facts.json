@@ -1,0 +1,175 @@
+{
+  "id": "g3-m03-l03",
+  "order": 3,
+  "title": "Nines, sevens and square facts",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.OA.C.7", "MP8"],
+  "objective": "Your child finishes the times table: a 9s fact is the 10s fact take away one group (9 × 6 = 60 - 6 = 54), a 7s fact is a 5s fact and a 2s fact put together (7 × 8 = 40 + 16 = 56), and square facts such as 7 × 7 = 49 are learned as a set. They use every fact to divide, and make a plan to practice the few facts that are still slow.",
+  "objectiveChild": "I can find my 9s and 7s facts and the square facts, and use them to divide.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A 10-week calendar drawn on paper, 7 boxes wide and 10 rows tall",
+    "Two colored pencils",
+    "A sheet of paper to cover rows",
+    "Index cards for fact cards",
+    "The times table chart from lesson 1",
+    "32 dried beans in two colors",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "square fact", "meaning": "A number times itself, like 6 × 6 = 36. Its array is a square."},
+    {"word": "break apart", "meaning": "Split a factor into two easier numbers, find both facts and put them together. 7 × 8 is 5 × 8 and 2 × 8."},
+    {"word": "from memory", "meaning": "Knowing an answer right away, without counting or working it out."}
+  ],
+  "prerequisites": ["g3-m03-l02"],
+  "checks": [
+    {
+      "id": "g3-m03-l03-c1",
+      "prompt": "Say: 'What is 9 × 7? Show me how you could find it from 10 × 7.'",
+      "lookFor": "63. Your child says 10 × 7 is 70 and one group of 7 less is 63.",
+      "ifNotYet": "Build 10 rows of 7 with counters, take one row away and count what is left. Do one 9s fact this way each day for a week, then ask again.",
+      "standards": ["3.OA.C.7"],
+      "milestone": "All checks right on one day, most answers from memory."
+    },
+    {
+      "id": "g3-m03-l03-c2",
+      "prompt": "Say: 'What is 7 × 8? What is 7 × 7?'",
+      "lookFor": "56 and 49, from memory or from breaking the 7 into 5 and 2 (40 + 16 = 56, 35 + 14 = 49).",
+      "ifNotYet": "Play Break It Apart (in this lesson's hands-on activities) with the 7s for a week. Then ask again.",
+      "standards": ["3.OA.C.7"],
+      "milestone": "All checks right on one day, most answers from memory."
+    },
+    {
+      "id": "g3-m03-l03-c3",
+      "prompt": "Write 72 ÷ 9 and 63 ÷ 7. Say: 'Find each and tell me the times fact.'",
+      "lookFor": "8, because 9 × 8 = 72, and 9, because 7 × 9 = 63.",
+      "ifNotYet": "For a week, say a 9s or 7s fact each day and then both of its divisions (9 × 8 = 72, 72 ÷ 9 = 8, 72 ÷ 8 = 9). Then ask again.",
+      "standards": ["3.OA.C.7"],
+      "milestone": "All checks right on one day, most answers from memory."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m03-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Nines, sevens and square facts",
+        "instructions_parent": "Read the story problems aloud if that helps. Your child fills in each box, and for the divisions also fills in the times fact that gives the answer. For problem 10 they show the strategy they used.",
+        "items": [
+          {"type": "equation", "expression": "9 × 3 = ___"},
+          {"type": "equation", "text": "A sticker costs 9 cents. Ravi buys 6 stickers. How many cents?", "expression": "9 × 6 = ___"},
+          {"type": "equation", "text": "How many days are in 4 weeks?", "expression": "7 × 4 = ___"},
+          {"type": "equation", "expression": "7 × 6 = ___"},
+          {"type": "equation", "text": "A checkers board has 8 rows of 8 squares. How many squares?", "expression": "8 × 8 = ___"},
+          {"type": "equation", "expression": "9 × 9 = ___"},
+          {"type": "equation", "expression": "7 × 9 = ___"},
+          {"type": "equation", "text": "Yuki puts 45 marbles into 9 bags, the same in each. How many in each bag?", "expressions": ["45 ÷ 9 = ___", "9 × ___ = 45"]},
+          {"type": "equation", "text": "A summer camp lasts 63 days. How many weeks is that?", "expressions": ["63 ÷ 7 = ___", "7 × ___ = 63"]},
+          {"type": "problem", "text": "Ines says 7 × 8 = 54. Is Ines right? Fix it and show your strategy.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "9 groups is 10 groups take away one group. 10 × 6 is 60, so 9 × 6 is 60 take away 6, which is 54.", "show": {"text": "9 × 6 = 60 - 6 = 54"}},
+      {
+        "type": "equation",
+        "say": "What is 9 × 7?",
+        "a": 9,
+        "b": 7,
+        "op": "×",
+        "options": [56, 63, 72],
+        "answer": 63,
+        "hints": [
+          "What is 10 × 7? 9 groups is one group less than 10 groups.",
+          "10 × 7 is 70. Take away one 7 from 70."
+        ],
+        "praise": "You used a 10s fact and took away one group."
+      },
+      {
+        "type": "equation",
+        "say": "What is 9 × 4?",
+        "a": 9,
+        "b": 4,
+        "op": "×",
+        "options": [32, 36, 45],
+        "answer": 36,
+        "hints": [
+          "What is 10 × 4? Then take away one group of 4.",
+          "10 × 4 is 40. What is 40 take away 4?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 7 × 8?",
+        "a": 7,
+        "b": 8,
+        "op": "×",
+        "options": [48, 54, 56],
+        "answer": 56,
+        "hints": [
+          "Break the 7 into 5 and 2. What is 5 × 8? What is 2 × 8?",
+          "5 × 8 is 40 and 2 × 8 is 16. Put 40 and 16 together."
+        ],
+        "praise": "You broke the 7 into 5 and 2."
+      },
+      {
+        "type": "equation",
+        "say": "7 × 7 is a square fact. What is 7 × 7?",
+        "a": 7,
+        "b": 7,
+        "op": "×",
+        "options": [42, 49, 56],
+        "answer": 49,
+        "hints": [
+          "Break one 7 into 5 and 2. What is 5 × 7? What is 2 × 7?",
+          "5 × 7 is 35 and 2 × 7 is 14. Put 35 and 14 together."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Kim says 9 × 8 = 81. What is 9 × 8 really?",
+        "options": [{"numeral": 72}, {"numeral": 81}, {"numeral": 98}],
+        "answer": 0,
+        "hints": [
+          "What is 10 × 8? 9 groups is one group of 8 less.",
+          "10 × 8 is 80. What is 80 take away 8?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "63 ÷ 9 = ? Think: 9 times what makes 63?",
+        "a": 63,
+        "b": 9,
+        "op": "÷",
+        "options": [6, 7, 8],
+        "answer": 7,
+        "hints": [
+          "Start from a fact you know: 9 × 5 is 45. Count on by 9s from 45 to 63.",
+          "9 × 6 is 54. Add one more 9. Is it 63?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "81 ÷ 9 = ? Think: 9 times what makes 81?",
+        "a": 81,
+        "b": 9,
+        "op": "÷",
+        "options": [8, 9, 72],
+        "answer": 9,
+        "hints": [
+          "It is a square fact: a number times itself.",
+          "9 × 10 is 90. Take away one 9 from 90. How many 9s are left?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found the 9s, the 7s and the square facts. Your times table is full!",
+        "offscreen": "Fill in the last empty squares on your times table chart. Circle the facts you still find slow, and practice them for a few minutes tomorrow."
+      }
+    ]
+  }
+}

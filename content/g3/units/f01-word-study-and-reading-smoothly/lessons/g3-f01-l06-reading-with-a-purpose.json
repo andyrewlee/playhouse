@@ -1,0 +1,126 @@
+{
+  "id": "g3-f01-l06",
+  "order": 6,
+  "title": "Read with a purpose, check and reread",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.3.4.a", "RF.3.4.c"],
+  "objective": "Your child reads a grade-level nonfiction text with a purpose: previews the title and headings, asks a question before reading, stops after each part to say what it taught, and answers the question at the end with proof from the text. While reading, your child uses context to confirm or fix words (noticing when a sentence doesn't make sense, rereading and correcting) and to work out what a new word means, including words like record that are said two ways.",
+  "objectiveChild": "I can read to answer a question, stop to check that I understand, and reread when something doesn't make sense.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A copy of The Clever Octopus, below",
+    "Paper for the purpose question",
+    "Sticky notes, about 6",
+    "A pencil",
+    "Four coins or dried beans"
+  ],
+  "vocabulary": [
+    {"word": "purpose", "meaning": "The reason you are reading, such as a question you want to answer."},
+    {"word": "context", "meaning": "The words and sentences around a word that help you read it and understand it."},
+    {"word": "reread", "meaning": "To go back and read a part again, slowly, to fix a word or understand better."}
+  ],
+  "prerequisites": ["g3-f01-l05", "g2-f03-l06"],
+  "checks": [
+    {
+      "id": "g3-f01-l06-c1",
+      "prompt": "Give your child a short nonfiction page they haven't read (a page from a library book or a children's magazine). Say: 'Look at the title and pictures. What question will you read to answer?' After reading: 'What is the answer? Show me where it says so.'",
+      "lookFor": "Your child asks a sensible question from the preview, reads the page, answers in their own words and points to the sentence or sentences that prove it, or says the page doesn't answer it.",
+      "ifNotYet": "Before each reading for a week, write a purpose question together on a sticky note and put it at the top of the page. Stop after each paragraph and ask, 'Did that part help answer our question?'",
+      "standards": ["RF.3.4.a"],
+      "milestone": "Secure: a sensible question, a correct answer and the right proof, without a hint."
+    },
+    {
+      "id": "g3-f01-l06-c2",
+      "prompt": "Write: 'The octopus squirted a cloud of ink and swam away.' Read it aloud to your child with one word wrong: 'The octopus squared a cloud of ink and swam away.' Ask: 'Did that make sense? Read it yourself and fix it.' Then write: 'Scientists record what they see.' and ask your child to read it.",
+      "lookFor": "Your child says the first reading didn't make sense, reads squirted correctly and explains how the sentence helped. Your child reads record as re-CORD, the action word, and says why.",
+      "ifNotYet": "Each day for a week, read one sentence aloud with a word wrong on purpose. Your child catches it, rereads and fixes it, and says what clue helped.",
+      "standards": ["RF.3.4.c"],
+      "milestone": "Secure: the mistake caught and fixed with a reason, and record read correctly."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-f01-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Read with a purpose, check and reread",
+        "instructions_parent": "Your child reads The Clever Octopus aloud first, then does the tasks. Items 1 to 3 are about the purpose, 4 and 5 fix a misread word, 6 and 7 use context for meaning, and for 8 and 9 they read each pair of sentences aloud to you.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Write a new purpose question about octopuses that the article answers.", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "Find and read the answer to your question. Point to the proof."},
+          {"type": "problem", "text": "Arjun wants to know what an octopus eats. Which part of the article should Arjun read?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Read this sentence as written and fix it: \"The suckers grip rocks and hold on to fool.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Read this sentence as written and fix it: \"An octopus has no bonus.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "In the article, what does mollusks mean? Which words helped you?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "In the article, what are dens? Which words helped you?", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "\"Grandpa Femi gave me a present for my birthday.\" \"Arjun will present his volcano project to the class.\""},
+          {"type": "oral", "text": "\"Camels can live for days in the desert without water.\" \"Lucia's dog would never desert her.\""}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Good readers know why they are reading. Before you start, ask a question. Then read to find the answer.", "show": [{"picture": "octopus"}, {"text": "How does an octopus stay safe?"}]},
+      {
+        "type": "choose",
+        "say": "You want to find out how an octopus stays safe. Which part of the article should you read most carefully?",
+        "options": [{"text": "the part about its hearts"}, {"text": "the part about hiding and ink"}, {"text": "the part about what it eats"}],
+        "answer": 1,
+        "hints": ["Think about your question. Which part tells about danger?", "Hearts and food don't keep an animal away from a shark. Which part might?"]
+      },
+      {
+        "type": "choose",
+        "say": "Read: The octopus changed color to blend in with the rocks, so the shark swam right past it. What does blend in mean?",
+        "options": [{"text": "look like the things around it"}, {"text": "swim away very fast"}, {"text": "turn bright red"}],
+        "answer": 0,
+        "hints": ["What happened next? Why did the shark swim right past?", "The shark didn't see the octopus. What must the octopus have looked like?"]
+      },
+      {
+        "type": "choose",
+        "say": "Max read: The octopus squared a cloud of ink. What tells Max he read a word wrong?",
+        "options": [{"text": "There is a period at the end."}, {"text": "Octopus is a long word."}, {"text": "The sentence doesn't make sense."}],
+        "answer": 2,
+        "hints": ["Read the sentence again. Can an octopus square a cloud?", "A good reader listens to what they read. When it sounds strange, that is the clue."]
+      },
+      {
+        "type": "choose",
+        "say": "Read: Scientists record what octopuses do. How do you say record in this sentence?",
+        "options": [{"text": "re-CORD, to write down or film"}, {"text": "REC-ord, a list of facts"}],
+        "answer": 0,
+        "hints": ["Is record something the scientists do, or a thing they have?", "In this sentence, record comes right after scientists and tells what they do. Which way do you say the action word?"]
+      },
+      {
+        "type": "sort",
+        "say": "Which facts answer the question: How does an octopus stay safe?",
+        "bins": [{"text": "Helps it stay safe"}, {"text": "Doesn't answer the question"}],
+        "items": [
+          {"text": "It changes color.", "bin": 0},
+          {"text": "It squirts ink.", "bin": 0},
+          {"text": "It squeezes into small spaces.", "bin": 0},
+          {"text": "It has three hearts.", "bin": 1},
+          {"text": "It has blue blood.", "bin": 1},
+          {"text": "It eats crabs.", "bin": 1}
+        ],
+        "hints": ["For each fact, ask: would this help an octopus get away from a shark?", "Three facts are about hiding or escaping. Three are just interesting facts about its body or food."]
+      },
+      {
+        "type": "choose",
+        "say": "You finish a part of the article, but you can't say what it was about. What should you do?",
+        "options": [{"text": "read the next part faster"}, {"text": "close the book"}, {"text": "reread the part slowly"}],
+        "answer": 2,
+        "hints": ["If you missed something, will reading on help you find it?", "Good readers go back. Which choice goes back?"]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps for reading with a purpose in order.",
+        "items": [{"text": "Look at the title and headings."}, {"text": "Ask a question."}, {"text": "Read one part."}, {"text": "Say what you learned."}, {"text": "Answer the question with proof."}],
+        "hints": ["What do you do before you read a single sentence?", "The answer comes at the very end, after you have read and checked each part."]
+      },
+      {"type": "done", "say": "You can read to answer a question, and you check and reread when you need to! Now let's play away from the screen.", "offscreen": "Question first: before you read your next book, write one question on a sticky note. When you find the answer, put the sticky note on that page."}
+    ]
+  }
+}

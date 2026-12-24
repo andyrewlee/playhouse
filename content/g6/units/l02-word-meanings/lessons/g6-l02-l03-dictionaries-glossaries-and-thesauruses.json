@@ -1,0 +1,152 @@
+{
+  "id": "g6-l02-l03",
+  "order": 3,
+  "title": "Dictionaries, glossaries and thesauruses",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.6.4.c"],
+  "objective": "Your child uses print and digital references to find a word's pronunciation, its precise meaning and its part of speech. They read respellings and stress marks, use the part of speech label and the sentence to choose the one meaning that fits, compare a textbook glossary with a dictionary, and use a thesaurus to choose the most exact word, checking it in a dictionary before using it.",
+  "objectiveChild": "I can use a dictionary, glossary or thesaurus, in print or online, to find how to say a word, what it means exactly and what part of speech it is.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A student dictionary",
+    "A thesaurus, if you have one",
+    "A science or history textbook with a glossary",
+    "A tablet or computer with an online dictionary, used together with you, if you have one",
+    "Index cards",
+    "Sticky notes",
+    "A paragraph your child wrote",
+    "A timer or a phone stopwatch",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "respelling", "meaning": "The way a dictionary rewrites a word to show how to say it, such as kuhn-DUKT."},
+    {"word": "stress", "meaning": "The extra force on one syllable when you say a word; respellings often show it in capital letters."},
+    {"word": "part of speech", "meaning": "The job a word does, shown in an entry by a label such as noun (n.), verb (v.), adjective (adj.) or adverb (adv.)."},
+    {"word": "glossary", "meaning": "A short list of a book's key words and their meanings, usually at the back, giving the meaning used in that book."},
+    {"word": "thesaurus", "meaning": "A reference that lists synonyms, words with similar meanings, so you can choose the most exact one."},
+    {"word": "precise", "meaning": "Exact; just right for what you mean."}
+  ],
+  "prerequisites": ["g6-l02-l02"],
+  "checks": [
+    {
+      "id": "g6-l02-l03-c1",
+      "prompt": "Show the dictionary entry for conduct from Prep. Say: 'Our class will conduct an experiment to see how fast ice melts in salt water. How do you say conduct here? What part of speech is it, and which numbered meaning fits?'",
+      "lookFor": "kuhn-DUKT, with the stress on the second syllable. It is a verb, because it comes after will and is something the class does. Meaning 4: to carry out or do something.",
+      "ifNotYet": "Ask, 'Is conduct here a thing or an action? Which meanings are verbs?' Then read each verb meaning in the sentence and choose. Practice with minute and record this week.",
+      "standards": ["L.6.4.c"],
+      "milestone": "Secure: pronunciation, part of speech and meaning all right, with no hint."
+    },
+    {
+      "id": "g6-l02-l03-c2",
+      "prompt": "Show the thesaurus entry for important from Prep. Say: 'Choose the most exact word: Water is ___ for every living thing; nothing can stay alive without it. Then explain why the other words don't fit as well, and check your word in the dictionary.'",
+      "lookFor": "Essential, because it means absolutely needed, and nothing can live without water. Prominent means well known and major means bigger or more serious than others, so they don't say needed. Your child finds essential in the dictionary and reads its meaning.",
+      "ifNotYet": "Read the short note beside each word and ask, 'Which one means you can't do without it?' Then look the chosen word up together and read it in the sentence.",
+      "standards": ["L.6.4.c"],
+      "milestone": "Secure: the exact word chosen, explained and checked, with no hint."
+    },
+    {
+      "id": "g6-l02-l03-c3",
+      "prompt": "Show the glossary card from Prep and the dictionary. Say: 'Look up conductor in both. Why does the glossary give only one meaning when the dictionary gives several?'",
+      "lookFor": "A glossary gives only the meaning used in that one book, here a material that lets heat or electricity pass through. A dictionary gives every common meaning, including a person who leads an orchestra and a person who collects tickets on a train.",
+      "ifNotYet": "Ask, 'Where does the glossary come from? What subject is that book about?' Then read the dictionary meanings aloud and decide together which one the science book means.",
+      "standards": ["L.6.4.c"],
+      "milestone": "Secure: the difference explained in their own words, with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-l02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Dictionaries, glossaries and thesauruses",
+        "instructions_parent": "Have a student dictionary and a thesaurus at hand for items 1, 2, 4, 5 and 8. The dictionary, thesaurus and glossary cards the other items use are printed on the page.",
+        "items": [
+          {"type": "info", "text": "**con·duct**\n1. (KON-dukt) noun: the way a person behaves. *The team was praised for its good conduct.*\n2. (kuhn-DUKT) verb: to lead or direct. *She will conduct the school orchestra.*\n3. (kuhn-DUKT) verb: to let heat or electricity pass through. *Metals conduct heat well.*\n4. (kuhn-DUKT) verb: to carry out or do. *We will conduct a survey of our neighbors.*\n\n**min·ute**\n1. (MIN-it) noun: a unit of time equal to sixty seconds. *Wait one minute.*\n2. (my-NOOT) adjective: extremely small. *A minute crack let the water drip out.*", "title": "Dictionary cards"},
+          {"type": "problem", "text": "Rafael wants to record his band's new song. Look up record. How do you say it as a noun and as a verb? Which one is in \"Let's record the song\"?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Look up object. Which pronunciation goes in \"I object to that plan\"? What does it mean there?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Read: \"The cut was minute, so it healed in a day.\" How do you say minute, and what does it mean here?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "On a hike, Mei peeled a curl of white bark off a fallen birch. Look up bark. How many entries or meanings does it have? Which one fits?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "After a big bowl of noodles, Grandpa Hiroshi was content to nap on the couch. Look up content. What part of speech is it here, and how do you say it?", "answer": "lines", "lines": 2},
+          {"type": "info", "text": "**important** (adjective): significant (having a big effect or meaning), essential (absolutely needed), major (bigger or more serious than others), crucial (deciding whether something succeeds or fails), valuable (worth a lot), prominent (well known and easy to notice)", "title": "Thesaurus card"},
+          {"type": "problem", "text": "Use the thesaurus card. Which word fits best: \"Finding clean water was ___ for the settlers' survival\"? Why?", "answer": "lines", "lines": 1},
+          {"type": "info", "text": "**conductor** (kuhn-DUK-ter): a material that lets heat or electricity pass through it easily. Metals such as copper are good conductors.\n**insulator** (IN-suh-lay-ter): a material that slows the flow of heat or electricity. Wood, rubber and air are good insulators.", "title": "Glossary card from Heat on the Move"},
+          {"type": "problem", "text": "Use the glossary card. What is an insulator? Name one insulator from the glossary and say where you might find it in your home.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Use a thesaurus (or think of synonyms yourself) for the word walk. Choose the most exact word for: \"The tired soldiers ___ through the deep mud.\" Check it in the dictionary.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Choose one bold word from the glossary of your own textbook. Write the glossary meaning, then find the word in the dictionary and say whether the dictionary has other meanings.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Write one sentence of your own that uses the verb conduct with meaning 4, and one that uses the noun.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A dictionary entry tells you how to say a word, its part of speech and its meanings. Read every meaning, then choose the one that fits your sentence.", "show": {"text": "con·duct. 1. (KON-dukt) noun: the way a person behaves. 2. (kuhn-DUKT) verb: to lead or direct. 3. (kuhn-DUKT) verb: to let heat or electricity pass through. 4. (kuhn-DUKT) verb: to carry out or do."}},
+      {
+        "type": "choose",
+        "say": "Copper wires conduct electricity from the power plant to your home. Which meaning of conduct fits?",
+        "options": [{"text": "the way a person behaves"}, {"text": "to lead or direct a group"}, {"text": "to let heat or electricity pass through"}],
+        "answer": 2,
+        "hints": ["What is doing the conducting in this sentence: a person or a wire?", "The electricity goes through the wires to your home. Which meaning is about something passing through?"],
+        "praise": "Yes. You tried each meaning in the sentence and chose the one that fits."
+      },
+      {
+        "type": "choose",
+        "say": "The principal praised the class for its excellent conduct on the field trip. How do you say conduct here?",
+        "options": [{"text": "KON-dukt, a noun"}, {"text": "kuhn-DUKT, a verb"}],
+        "answer": 0,
+        "hints": ["Is conduct here something the class does, or something the class has? Look at the word its in front of it.", "Excellent describes it, so it names a thing. Which pronunciation goes with the noun?"],
+        "praise": "Right. The noun has the stress on the first syllable: KON-dukt."
+      },
+      {
+        "type": "choose",
+        "say": "The scientist used a microscope to study a minute insect egg. How do you say minute here, and what does it mean?",
+        "options": [{"text": "MIN-it: sixty seconds"}, {"text": "my-NOOT: extremely small"}],
+        "answer": 1,
+        "hints": ["Minute describes the insect egg here. Is it a length of time or a size?", "You needed a microscope to see the egg. Which meaning fits something that tiny?"],
+        "praise": "Yes. The same spelling, a different word: my-NOOT, extremely small."
+      },
+      {
+        "type": "sort",
+        "say": "Which reference would you open first? Sort each question.",
+        "bins": [{"text": "Dictionary"}, {"text": "Glossary"}, {"text": "Thesaurus"}],
+        "items": [
+          {"text": "How do you say quinoa?", "bin": 0},
+          {"text": "Is record a noun or a verb in my sentence, and how is it said?", "bin": 0},
+          {"text": "What does era mean in this one history book?", "bin": 1},
+          {"text": "What does a bold word in my science chapter mean in that chapter?", "bin": 1},
+          {"text": "What is a stronger word than happy for my story?", "bin": 2},
+          {"text": "What other words could I use instead of said?", "bin": 2}
+        ],
+        "hints": ["A thesaurus gives other words with a similar meaning. Which questions ask for a different word?", "A glossary sits in one book and gives that book's meaning. Which questions are about one book?"],
+        "praise": "Great sorting. You know which tool does which job."
+      },
+      {
+        "type": "choose",
+        "say": "Use the thesaurus notes. Sleep is ___ for your health; without it, your body cannot repair itself. Which word is most exact?",
+        "options": [{"text": "essential: absolutely needed"}, {"text": "prominent: well known"}, {"text": "major: bigger or more serious than others"}],
+        "answer": 0,
+        "hints": ["Read the part after the semicolon. What happens without sleep?", "Which word means you can't do without it?"],
+        "praise": "Right. You read the notes and chose the most exact synonym."
+      },
+      {
+        "type": "choose",
+        "say": "In a dictionary entry, what does the label adj. tell you?",
+        "options": [{"text": "The word is very old."}, {"text": "The word can be an adjective, a describing word."}, {"text": "The word has two spellings."}],
+        "answer": 1,
+        "hints": ["The short labels n., v., adj. and adv. all name parts of speech.", "Which part of speech starts with the letters adj?"],
+        "praise": "Yes. The label tells the word's job, which helps you pick the right meaning."
+      },
+      {
+        "type": "choose",
+        "say": "A dictionary respells the verb conduct as kuhn-DUKT. Which syllable do you stress?",
+        "options": [{"text": "the first syllable, kuhn"}, {"text": "the second syllable, DUKT"}],
+        "answer": 1,
+        "hints": ["Respellings show the strong syllable in a special way. Look for the letters that are different.", "Capital letters mark the stress. Which syllable is in capitals?"],
+        "praise": "Right. Capitals show the stressed syllable."
+      },
+      {"type": "done", "say": "You found how to say a word, its job and its exact meaning!", "offscreen": "Look up one word from today's reading. Read the respelling aloud, name its part of speech, and pick the meaning that fits the sentence."}
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "id": "g1-f02-l03",
+  "order": 3,
+  "title": "Every syllable has a vowel sound",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.1.3.d"],
+  "objective": "Your child uses the rule that every syllable has a vowel sound to count the syllables in a printed word. Your child finds the vowel sounds in the written word, counts them, and learns that a vowel team or a silent e word still has just one vowel sound in that part.",
+  "objectiveChild": "I can count the syllables in a written word by counting its vowel sounds.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "16 index cards for word cards",
+    "A crayon or highlighter",
+    "A small bowl of buttons or dry beans",
+    "A teddy bear or other stuffed animal",
+    "Paper",
+    "A pencil",
+    "Building blocks"
+  ],
+  "vocabulary": [
+    {"word": "syllable", "meaning": "A part of a word you say with one push of breath. Sun and set are the two syllables in sunset."},
+    {"word": "vowel sound", "meaning": "The open-mouth sound in a syllable, made by a, e, i, o or u. Every syllable has one."}
+  ],
+  "prerequisites": ["g1-f02-l02"],
+  "checks": [
+    {
+      "id": "g1-f02-l03-c1",
+      "prompt": "Write in a column: dog, picnic, cake, napkin. 'How many syllables does each word have? Show me how you know.'",
+      "lookFor": "1, 2, 1, 2. Your child points to the vowel sounds: one in dog and cake, two in picnic and napkin.",
+      "ifNotYet": "Color the vowels in each written word with a crayon, then read the word slowly and put a button down for each vowel sound you hear. Practice with four words a day.",
+      "standards": ["RF.1.3.d"],
+      "milestone": "Secure: 4 of 4 without a hint."
+    },
+    {
+      "id": "g1-f02-l03-c2",
+      "prompt": "Write: rain. 'This word has two vowel letters. How many syllables does it have? Why?'",
+      "lookFor": "One syllable, because a and i are a team that makes one vowel sound.",
+      "ifNotYet": "Read rain, feet and boat together, holding a hand under your chin. Ask, 'How many times did your chin drop?' Then point to the team: 'Two letters, one sound, one syllable.'",
+      "standards": ["RF.1.3.d"],
+      "milestone": "Secure: says one and explains with the vowel team."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-f02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Every syllable has a vowel sound",
+        "instructions_parent": "Your child reads each word aloud, circles the vowel sounds in it, and writes how many syllables it has in the box. For 6 to 10, count only the word in bold. A hand under the chin helps.",
+        "items": [
+          {"type": "problem", "text": "hat", "answer": "box", "big": true},
+          {"type": "problem", "text": "sunset", "answer": "box", "big": true},
+          {"type": "problem", "text": "feet", "answer": "box", "big": true},
+          {"type": "problem", "text": "rabbit", "answer": "box", "big": true},
+          {"type": "problem", "text": "bike", "answer": "box", "big": true},
+          {"type": "problem", "text": "In Raj's lunch box: **napkin**", "answer": "box", "big": true},
+          {"type": "problem", "text": "Nell's party treat: **cupcake**", "answer": "box", "big": true},
+          {"type": "problem", "text": "Raj's plan for Sunday: **picnic**", "answer": "box", "big": true},
+          {"type": "problem", "text": "Nell's bath toy: **boat**", "answer": "box", "big": true},
+          {"type": "problem", "text": "Raj's snack: **banana**", "answer": "box", "big": true}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {"type": "show", "say": "Every syllable has a vowel sound. Sunset has two vowel sounds, u and e. So it has two syllables: sun, set.", "show": [{"text": "sun"}, {"text": "set"}]},
+      {
+        "type": "choose",
+        "say": "Which word has two syllables? Look for two vowel sounds.",
+        "options": [{"text": "cat"}, {"text": "picnic"}, {"text": "dog"}],
+        "answer": 1,
+        "hints": ["Find the vowels in each word. Which word has more than one?", "Read each word slowly. Which one has two parts, with a vowel in each?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word has one syllable?",
+        "options": [{"text": "rabbit"}, {"text": "fish"}, {"text": "sunset"}],
+        "answer": 1,
+        "hints": ["Count the vowel sounds in each word. One vowel sound means one syllable.", "Rabbit has a and i. Sunset has u and e. What about the last one?"]
+      },
+      {
+        "type": "sort",
+        "say": "Read each word and count its vowel sounds. Is it one syllable or two?",
+        "bins": [{"text": "One syllable"}, {"text": "Two syllables"}],
+        "items": [
+          {"text": "frog", "bin": 0},
+          {"text": "muffin", "bin": 1},
+          {"text": "rain", "bin": 0},
+          {"text": "basket", "bin": 1},
+          {"text": "cake", "bin": 0},
+          {"text": "napkin", "bin": 1}
+        ],
+        "hints": ["A vowel team makes one sound. A silent e makes no sound. Count only the vowel sounds you hear.", "Read the word with your hand under your chin. How many times does your chin drop?"]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy says goat has two syllables, because it has two vowels, o and a. Is Teddy right?",
+        "options": [{"text": "No, goat has one syllable."}, {"text": "Yes, Teddy is right."}],
+        "answer": 0,
+        "hints": ["Read goat. How many vowel sounds do you hear?", "The o and a are a team. A team makes one vowel sound."]
+      },
+      {
+        "type": "choose",
+        "say": "Which word has three syllables?",
+        "options": [{"text": "sunset"}, {"text": "boat"}, {"text": "banana"}],
+        "answer": 2,
+        "hints": ["Count the vowel sounds in each word. Which word has three?", "Read each word slowly and tap the table once for each vowel sound."]
+      },
+      {
+        "type": "choose",
+        "say": "Which word has two syllables?",
+        "options": [{"text": "seat"}, {"text": "kite"}, {"text": "cupcake"}],
+        "answer": 2,
+        "hints": ["Seat has a team and kite has a silent e. How many vowel sounds do they have?", "Look for a word with a vowel sound in two parts."]
+      },
+      {"type": "done", "say": "You can count syllables by finding vowel sounds! Now let's play away from the screen.", "offscreen": "Vowel sound hunt: write five words. Your child circles each vowel sound in a word, then counts the circles to tell how many syllables it has."}
+    ]
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "id": "k3-r05-l01",
+  "order": 1,
+  "title": "Name a topic and tell about it",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 17,
+  "standards": ["W.K.2", "SL.K.4", "PK.CS"],
+  "objective": "Your child names a topic they know well (for example 'our dog', 'the park' or 'pancakes'), open with a sentence that names it ('This is all about...'), tells at least three true facts in their own words, and adds one more detail when you prompt 'Tell me more about...'. They draw one fact and dictate a sentence for you to write. You also start the shared bird project together with a Bird Wonder Chart.",
+  "objectiveChild": "I can name a topic and tell true facts about it.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "A phone or a toy phone",
+    "One object from your child's expert topic (rain boots, a stuffed animal, a helmet)",
+    "A sheet of plain paper for tracing your child's hand",
+    "Primary writing paper (picture box on top)",
+    "Crayons and a pencil",
+    "A large sheet of paper for the Bird Wonder Chart",
+    "8 to 10 small household things for Mystery Topic (a spoon, a sock, a toy car)",
+    "A pillowcase",
+    "20 dried beans or buttons",
+    "Bread",
+    "Jam or butter",
+    "A butter knife",
+    "A plate",
+    "Two bowls",
+    "Paper slips",
+    "Optional: About Birds by Cathryn Sill or Birds by Kevin Henkes (library)"
+  ],
+  "manipulatives": ["k3-pr-writing-paper", "k3-pr-writing-frames"],
+  "vocabulary": [
+    {"word": "topic", "meaning": "What the words are all about."},
+    {"word": "fact", "meaning": "Something that is true."},
+    {"word": "expert", "meaning": "Someone who knows a lot about something."}
+  ],
+  "checks": [
+    {
+      "id": "k3-r05-l01-c1",
+      "prompt": "'It barks. It wags its tail. It fetches a ball. What is my topic?'",
+      "lookFor": "A dog.",
+      "ifNotYet": "Play Mystery Topic and the expert hand once a day for 2 to 3 more days, using objects your child can hold. Move on to lesson 2 anyway if they name a topic and give 2 facts; the research lessons repeat the same shape with lots of support.",
+      "standards": ["W.K.2", "SL.K.4", "PK.CS"],
+      "milestone": "3 of 4 correct, including telling 3 on-topic facts."
+    },
+    {
+      "id": "k3-r05-l01-c2",
+      "prompt": "'Tell me all about your shoes.'",
+      "lookFor": "Names the topic, then 3 true facts (color, what they have, what your child does in them).",
+      "ifNotYet": "Play Mystery Topic and the expert hand once a day for 2 to 3 more days, using objects your child can hold. Move on to lesson 2 anyway if they name a topic and give 2 facts; the research lessons repeat the same shape with lots of support.",
+      "standards": ["W.K.2", "SL.K.4", "PK.CS"],
+      "milestone": "3 of 4 correct, including telling 3 on-topic facts."
+    },
+    {
+      "id": "k3-r05-l01-c3",
+      "prompt": "'How can you start so I know your topic?'",
+      "lookFor": "'This is all about...' or any sentence that names the topic.",
+      "ifNotYet": "Play Mystery Topic and the expert hand once a day for 2 to 3 more days, using objects your child can hold. Move on to lesson 2 anyway if they name a topic and give 2 facts; the research lessons repeat the same shape with lots of support.",
+      "standards": ["W.K.2", "SL.K.4", "PK.CS"],
+      "milestone": "3 of 4 correct, including telling 3 on-topic facts."
+    },
+    {
+      "id": "k3-r05-l01-c4",
+      "prompt": "After a fact, say: 'Tell me more about that.'",
+      "lookFor": "Adds a detail that fits (for example a color, size or place).",
+      "ifNotYet": "Play Mystery Topic and the expert hand once a day for 2 to 3 more days, using objects your child can hold. Move on to lesson 2 anyway if they name a topic and give 2 facts; the research lessons repeat the same shape with lots of support.",
+      "standards": ["W.K.2", "SL.K.4", "PK.CS"],
+      "milestone": "3 of 4 correct, including telling 3 on-topic facts."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r05-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "I Am an Expert",
+        "instructions_parent": "Read each item aloud. For the first two, read the facts slowly and let your child circle the topic. For the drawing boxes, they draw first, then tell you their sentence; write it on the lines exactly as they say it. They write the first letter of their topic word themselves.",
+        "items": [
+          {
+            "type": "circle-picture",
+            "prompt": "Listen: It has feathers. It has wings. It lays eggs. Circle the topic.",
+            "pictures": ["bird", "dog", "fish"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Listen: It is round. You kick it. You play games with it. Circle the topic.",
+            "pictures": ["apple", "ball", "sun"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw your expert topic. Write the first letter of its name.",
+            "lines": 1
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw one fact about your topic. Tell your grown-up the words to write.",
+            "lines": 2
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw a bird you have seen. What do you wonder about birds?",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-writing-paper", "k3-pr-writing-frames"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Listen to the facts. What is the topic? Tap the picture. It has a long trunk. It is big and gray. It sprays water. What is the topic?",
+        "options": [{"picture": "elephant"}, {"picture": "mouse"}, {"picture": "fish"}],
+        "answer": 0,
+        "hints": [
+          "Listen to the clues again. Which animal or thing could do all of them?",
+          "Think about the first clue. Which picture has that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "It has feathers. It has wings. It lays eggs. What is the topic?",
+        "options": [{"picture": "dog"}, {"picture": "bird"}, {"picture": "cat"}],
+        "answer": 1,
+        "hints": [
+          "Listen to the clues again. Which animal or thing could do all of them?",
+          "Think about the first clue. Which picture has that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "It is cold and white. It falls from the sky in winter. No two are the same. What is the topic?",
+        "options": [{"picture": "sun"}, {"picture": "flower"}, {"picture": "snowflake"}],
+        "answer": 2,
+        "hints": [
+          "Listen to the clues again. Which animal or thing could do all of them?",
+          "Think about the first clue. Which picture has that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "It has pages. It has words and pictures. You read it at bedtime. What is the topic?",
+        "options": [{"picture": "book"}, {"picture": "ball"}, {"picture": "bed"}],
+        "answer": 0,
+        "hints": [
+          "Listen to the clues again. Which animal or thing could do all of them?",
+          "Think about the first clue. Which picture has that?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Our topic is bugs. Does it fit? Sort each picture.",
+        "bins": [{"text": "About bugs"}, {"text": "Not about bugs"}],
+        "items": [
+          {"picture": "ant", "bin": 0},
+          {"picture": "bee", "bin": 0},
+          {"picture": "ladybug", "bin": 0},
+          {"picture": "butterfly", "bin": 0},
+          {"picture": "car", "bin": 1},
+          {"picture": "cake", "bin": 1},
+          {"picture": "shoe", "bin": 1}
+        ],
+        "hints": ["Is it a bug? Does it have six legs?", "Would you find it in a book about bugs?"]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Be the expert! Start with: This is all about... Tell all about your favorite animal. Start with: This is all about..."
+      },
+      {"type": "say-aloud", "say": "Tell three facts about your house."},
+      {
+        "type": "say-aloud",
+        "say": "Tell all about your favorite food. What does it look like and taste like?"
+      },
+      {"type": "say-aloud", "say": "Tell what you already know about birds."},
+      {
+        "type": "order",
+        "say": "A how-to tells the steps in order. Put the pancake steps in order.",
+        "items": [
+          {"picture": "bowl", "text": "Stir flour, milk and eggs in a bowl."},
+          {"picture": "pan", "text": "Pour the batter into a hot pan."},
+          {"picture": "plate", "text": "Eat your pancake!"}
+        ],
+        "hints": ["What do you need to make before you can cook it?", "What do you do last?"]
+      },
+      {
+        "type": "order",
+        "say": "A how-to tells the steps in order. Put the pancake steps in order.",
+        "items": [
+          {"picture": "egg", "text": "Get flour, milk and eggs."},
+          {"picture": "bowl", "text": "Stir them in a bowl."},
+          {"picture": "jug", "text": "Pour the batter into a hot pan."},
+          {"picture": "pan", "text": "Flip it when bubbles pop up."}
+        ],
+        "hints": [
+          "What do you need before you can stir?",
+          "Can you flip it before it is in the pan?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "Teddy wrote pancake steps for a robot cook. One step is silly. Tap it.",
+        "steps": [
+          {"picture": "bowl", "name": "Stir flour, milk and eggs."},
+          {"picture": "ice", "name": "Put the batter in the freezer."},
+          {"picture": "plate", "name": "Put the pancake on a plate."}
+        ],
+        "wrong": 1,
+        "fix": {"picture": "pan", "name": "Cook the batter in a hot pan."},
+        "hints": [
+          "Which step would not make a warm pancake?",
+          "Where does the book say the batter goes?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Expert hand: Trace your child's hand on paper. They draw their topic on the palm and one fact on each finger (you write a word or two by each drawing). They use it to 'read' their facts to someone else."
+      }
+    ]
+  }
+}

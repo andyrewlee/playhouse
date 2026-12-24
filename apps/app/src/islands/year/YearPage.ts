@@ -1,0 +1,142 @@
+/**
+ * The year: every unit of the child's level in the weeks it falls in, side by side for each subject, so a
+ * family can see the whole road and where they are on it. The weeks are a guide and nothing is ever late:
+ * Today always offers the next thing not done (packages/curriculum year.ts).
+ */
+import {
+	doneKeys,
+	LEVEL_NAMES,
+	unitWeeks,
+	weekReached,
+	YEAR_WEEKS,
+	type Track,
+	type UnitWeeks,
+} from "@playhouse/curriculum"
+import { Badge } from "@playhouse/uicontext/Badge"
+import { PageHeader } from "@playhouse/uicontext/PageHeader"
+import { Progress } from "@playhouse/uicontext/Progress"
+import { SegmentedControl } from "@playhouse/uicontext/SegmentedControl"
+import * as stylex from "@stylexjs/stylex"
+import { Schema } from "effect"
+import { UiSchema } from "effect/ui"
+import { Html } from "effect/ui/html"
+import { ps } from "../../components/parentStyles"
+import { courseUnit } from "../../course/data"
+import { fillText } from "../../course/personalize"
+import { addDays } from "../../engine/mastery"
+import { levelTracks, touchedBefore } from "../../parent/year"
+import { Attempts, Log, Played, Settings } from "../atoms"
+import { sx } from "../sx"
+
+export const YearPageMessage = UiSchema.TaggedEnum({ PickedTrack: { track: Schema.String } })
+type H = Html.H<typeof YearPageMessage.Type>
+
+const styles = stylex.create({
+	switch: { marginBlock: 16 },
+	list: { listStyle: "none", padding: 0, margin: 0, display: "grid" },
+	row: {
+		display: "grid",
+		gridTemplateColumns: { default: "112px 1fr", "@media (max-width: 480px)": "1fr" },
+		columnGap: 16,
+		rowGap: 2,
+		paddingBlock: 14,
+		borderTopWidth: 1,
+		borderTopStyle: "solid",
+		borderTopColor: "var(--border)",
+	},
+	weeks: { fontSize: 13, color: "var(--muted-foreground)", paddingTop: 2 },
+	head: { display: "flex", flexWrap: "wrap", alignItems: "center", columnGap: 10, rowGap: 4 },
+	title: { fontSize: 15, fontWeight: 600, margin: 0 },
+	theme: { marginTop: 4, marginInline: 0, marginBottom: 6, maxWidth: "62ch" },
+	learn: { fontSize: 13 },
+	bar: { maxWidth: 260, marginTop: 6 },
+})
+
+const weeksOf = (u: UnitWeeks) =>
+	u.from === u.to ? `Week ${u.from}` : `Weeks ${u.from} to ${u.to}`
+
+/** The first sentence of a unit's theme: enough to know what it is. */
+const firstSentence = (text: string) => /^.*?[.?!](?=\s|$)/.exec(text)?.[0] ?? text
+
+function UnitRow(h: H, u: UnitWeeks, name: string, here: boolean) {
+	const unit = courseUnit(u.unitId)
+	if (!unit) return null
+	const title = fillText(unit.title, name)
+	const href = `#/unit/${encodeURIComponent(u.unitId)}`
+	return sx(h.li, undefined, styles.row)
+		.key(u.unitId)
+		.attr("aria-current", here ? "step" : undefined)
+		.children(
+			sx(h.span, undefined, styles.weeks).children(weeksOf(u)),
+			h.div.children(
+				sx(h.div, undefined, styles.head).children(
+					sx(h.h3, undefined, styles.title).children(h.a.attr("href", href).children(title)),
+					u.done === u.steps
+						? Badge(h, { tone: "success", pill: true }).children("Done")
+						: here
+							? Badge(h, { tone: "info", pill: true }).children("You are here")
+							: null,
+				),
+				unit.theme &&
+					sx(h.p, undefined, ps.small, ps.muted, styles.theme).children(
+						fillText(firstSentence(unit.theme), name),
+					),
+				sx(h.a, undefined, ps.link, styles.learn)
+					.attr("href", `${href}?at=learn`)
+					.children("Learn it yourself first"),
+				u.done > 0 && u.done < u.steps
+					? sx(h.div, undefined, styles.bar).children(
+							Progress(h, {
+								key: "bar",
+								label: `${title}: ${u.done} of ${u.steps} days done`,
+								hideLabel: true,
+								value: Math.round((u.done / u.steps) * 100),
+								valueText: `${u.done} of ${u.steps} days`,
+							}),
+						)
+					: null,
+			),
+		)
+}
+
+export const YearPage = Html.component({
+	name: "YearPage",
+	props: Schema.Struct({ today: Schema.String }),
+	model: Schema.Struct({ track: Schema.NullOr(Schema.String) }),
+	message: YearPageMessage,
+	reads: { settings: Settings, attempts: Attempts, played: Played, log: Log },
+}).make({
+	init: () => ({ track: null }),
+	update: { PickedTrack: ($, { track }) => $.evolve({ track }) },
+	view: (h, model) => {
+		const { settings, attempts, played, log } = h.reads
+		const level = settings.current.level
+		const tracks = levelTracks(level, settings)
+		const track: Track | undefined = tracks.find((t) => t.id === model.track) ?? tracks[0]
+		if (!track) return sx(h.div, undefined, ps.page).children(h.h1.children("The year"))
+		const done = doneKeys(tracks, log, touchedBefore(attempts, played, addDays(h.props.today, 1)))
+		const units = unitWeeks(track, done)
+		const here = units.find((u) => u.done < u.steps)?.unitId
+		return sx(h.div, undefined, ps.page).children(
+			PageHeader(h, {
+				title: "The year",
+				description: `${LEVEL_NAMES[level]}, in ${YEAR_WEEKS} weeks of 5 days. The weeks are a guide. Nothing here is ever late: Today always has the next thing to do.`,
+			}),
+			tracks.length > 1
+				? SegmentedControl(h, {
+						label: "Subject",
+						value: track.id,
+						options: tracks.map((t) => ({ value: t.id, label: t.name })),
+						onChange: (id) => YearPageMessage.PickedTrack({ track: id }),
+						style: styles.switch,
+					})
+				: null,
+			sx(h.p, undefined, ps.muted).children(
+				`${track.name}: ${track.perWeek} ${track.perWeek === 1 ? "day" : "days"} a week${track.perWeek < 5 && track.id !== "world" && track.id !== "lessons" ? ", and practice on the others" : ""}. You are in week ${weekReached(track, done)}.`,
+			),
+			sx(h.ol, undefined, styles.list).children(
+				units.map((u) => UnitRow(h, u, settings.name, u.unitId === here)),
+			),
+		)
+	},
+})

@@ -1,0 +1,161 @@
+{
+  "id": "g7-r01-l07",
+  "order": 7,
+  "title": "Fiction and history: how authors use and change the past",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.7.9", "RL.7.2"],
+  "objective": "Your child compares a historical fiction story with a historical account of the same event, the Blizzard of 1888, to see what the author kept from history, what the author changed and what the author invented, and why. They also determine the story's theme, trace how it develops and summarize the story objectively.",
+  "objectiveChild": "I can compare a historical fiction story with a history account and explain how the author used and changed the past.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The story Snow on Grand Street and the account The Blizzard of 1888, printed in large type",
+    "A tape measure",
+    "A sticky note",
+    "Three bowls or boxes",
+    "Twelve slips of paper",
+    "Paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "historical fiction", "meaning": "A made-up story set in a real time and place in the past, often mixing real events with invented characters."},
+    {"word": "historical account", "meaning": "A factual text that tells what really happened in the past, with dates, numbers and causes."},
+    {"word": "portrayal", "meaning": "The way a writer shows or describes a person, place or time."},
+    {"word": "alter", "meaning": "To change something, such as when an author changes a historical detail for a story."},
+    {"word": "elevated train", "meaning": "A train that ran on tracks raised high above the city streets, before subways were built."}
+  ],
+  "prerequisites": ["g7-r01-l02", "g7-r01-l06"],
+  "checks": [
+    {
+      "id": "g7-r01-l07-c1",
+      "prompt": "Ask: 'Compare Snow on Grand Street with The Blizzard of 1888. What did the author keep from history, what did the author change, what did the author invent, and why?'",
+      "lookFor": "Kept: the date, Monday, March 12, 1888; the stalled elevated train with passengers stuck inside; people with ladders helping them down; the snapped wires; deep drifts. Changed: the story has the snow begin Monday morning while Nell dresses for school, but in the account Sunday's rain turned to snow overnight. Invented: Nell, Tom, the family, the kind ladder man and the rescue. Reasons: real details make the story believable; the change and inventions build suspense and show what it felt like to live through the storm.",
+      "ifNotYet": "Read the account one paragraph at a time. After each one, ask 'Is anything like this in the story? Is it the same or different?' Fill the chart together, then ask 'Why would an author make up Nell instead of using a real person?'",
+      "standards": ["RL.7.9"],
+      "milestone": "Compares a fictional portrayal of a time and place with a historical account, explaining how the author uses or alters history."
+    },
+    {
+      "id": "g7-r01-l07-c2",
+      "prompt": "Ask: 'What is the theme of Snow on Grand Street? Show how it develops from the beginning to the end, and then summarize the story in four or five sentences with no opinions.'",
+      "lookFor": "A theme such as \"Hard times can turn strangers into family,\" developed through strangers pulling Nell out of the snow, the ladder man freeing Tom for nothing while Tom helps an old woman and a baby, and Mama taking the strangers in as Nell thinks the storm \"had given them a family.\" A summary with the key events in order and no opinion words.",
+      "ifNotYet": "Ask 'Who helps whom in this story?' and list every act of help in order. Then ask 'What do all these say about people in a disaster?' and turn the answer into a sentence. Build the summary from the same list.",
+      "standards": ["RL.7.2"],
+      "milestone": "Determines a theme, traces its development and summarizes a text objectively."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-r01-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Fiction and history: how authors use and change the past",
+        "instructions_parent": "Reread both texts; your child reads the story from \"She followed the elevated tracks uptown\" to the end on their own. Your child answers each task in writing.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Name three details from the story that the historical account supports. Quote the account for each.", "answer": "lines", "lines": 5},
+          {"type": "problem", "text": "Find one detail in the story that disagrees with the account. Quote both.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Name two characters or events the author invented. How can you tell they're invented?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "A reader named Ines writes to the author: \"You got the start of the storm wrong!\" Why might the author have changed when the snow started?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Bao is making a timeline poster of the blizzard. Name two facts the account gives that the story never mentions.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What does the story give a reader that the account cannot? Explain with an example.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "The account says \"some never made it home.\" How does the story use that fact without stating it?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What is the theme of the story? Show how it develops with a detail from the beginning, the middle and the end.", "answer": "lines", "lines": 4},
+          {"type": "write", "text": "Your neighbor wants to know what Snow on Grand Street is about before borrowing it. Write an objective summary in five sentences.", "lines": 5},
+          {"type": "write", "text": "Historical novels often end with an author's note. Write one paragraph, as that note for Snow on Grand Street, explaining how the story used and changed the history of the Blizzard of 1888, and why.", "lines": 6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Snow on Grand Street and The Blizzard of 1888 together and fill the three-column chart before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Historical fiction mixes real history with invented people and moments. Put it next to a history account to see what the author kept, changed and invented.",
+        "show": {"text": "Kept from history. Changed. Invented."}
+      },
+      {
+        "type": "choose",
+        "say": "Which detail from the story does the historical account support?",
+        "options": [
+          {"text": "A girl named Nell found her brother on a stalled train."},
+          {"text": "The snow began while children were getting ready for school."},
+          {"text": "Telegraph wires snapped under the weight of ice and snow."}
+        ],
+        "answer": 2,
+        "hints": [
+          "For each one, look for it in the account. Does the account name any ordinary people?",
+          "What does the account say happened to the wires on the poles?"
+        ],
+        "praise": "Yes. That detail comes straight from history."
+      },
+      {
+        "type": "sort",
+        "say": "Did the author keep each detail from history, or change or invent it?",
+        "bins": [{"text": "Kept from history"}, {"text": "Changed or invented"}],
+        "items": [
+          {"text": "Elevated trains stopped with passengers stuck inside.", "bin": 0},
+          {"text": "People with ladders helped passengers climb down.", "bin": 0},
+          {"text": "The snow starts suddenly on Monday morning.", "bin": 1},
+          {"text": "Nine strangers sleep on the Brennans' floor.", "bin": 1}
+        ],
+        "hints": [
+          "For each one, check the account. Does it agree, disagree or say nothing?",
+          "When does the account say the rain turned to snow?"
+        ],
+        "praise": "Right. You can tell what the author borrowed from what the author made."
+      },
+      {
+        "type": "choose",
+        "say": "The account says Sunday's rain turned to snow overnight. In the story, the snow begins while Nell buttons her boots on Monday. Why might the author change this?",
+        "options": [
+          {"text": "So the storm takes the family by surprise, which builds suspense."},
+          {"text": "Because the author didn't know when the storm started."},
+          {"text": "So the story will match the account exactly."}
+        ],
+        "answer": 0,
+        "hints": [
+          "How does a sudden storm feel compared with one that started the night before?",
+          "What choice does Tom make right after the snow begins?"
+        ],
+        "praise": "Yes. Authors change history on purpose to shape the story."
+      },
+      {
+        "type": "choose",
+        "say": "What does the account give a reader that the story does not?",
+        "options": [
+          {"text": "What it felt like to search for a brother in the snow."},
+          {"text": "Numbers and results, such as how many people died and how the city changed afterward."},
+          {"text": "Conversations between a family and strangers."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Which text tells you about the wires being buried and the subway?",
+          "Which choices could only come from a story with characters?"
+        ],
+        "praise": "Right. The account gives facts; the story gives the experience."
+      },
+      {
+        "type": "choose",
+        "say": "From the strangers who pull Nell out of the snow to the nine people on the floor, which theme does the story develop?",
+        "options": [
+          {"text": "Cities are too dangerous to live in."},
+          {"text": "Snow"},
+          {"text": "Hard times can turn strangers into family."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which choice is just a topic, and which is someone's opinion?",
+          "What does Nell think the storm gave her family?"
+        ],
+        "praise": "Yes. Every act of kindness in the story builds that theme."
+      },
+      {
+        "type": "done",
+        "say": "You compared fiction with history and traced the story's theme!",
+        "offscreen": "Next time you watch something based on a true story, pick one detail and look it up with a grown-up. Was it kept, changed or invented?"
+      }
+    ]
+  }
+}

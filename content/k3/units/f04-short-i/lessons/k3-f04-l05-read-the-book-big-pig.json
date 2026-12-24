@@ -1,0 +1,260 @@
+{
+  "id": "k3-f04-l05",
+  "order": 5,
+  "title": "Read the book: Big Pig",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 12,
+  "standards": ["RF.K.4"],
+  "objective": "Your child reads the 8-page decodable book 'Big Pig' themselves, blending the short a and short i words and reading the snap words in a snap, then tells what happened in the story and answers questions about it. On day 2 they reread it more smoothly and illustrate each page.",
+  "objectiveChild": "I can read the book Big Pig and tell what happened.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Decodable mini-book 'Big Pig' (fold and staple)",
+    "Sight word cards: I, a, see, the, is, to, and, like",
+    "Word cards: pig, dig, pit, nap, fit, can, did, Pat, Nat",
+    "Letter tiles (p, i, t, g, d)",
+    "A stuffed pig or other stuffed animal",
+    "A laundry basket and a blanket",
+    "A sticky note",
+    "Crayons",
+    "10 buttons",
+    "Paper and a stapler"
+  ],
+  "manipulatives": ["k3-pr-decodable-books", "k3-pr-sight-word-cards", "k3-pr-word-cards"],
+  "vocabulary": [
+    {"word": "pit", "meaning": "A hole dug in the ground."},
+    {"word": "nap", "meaning": "A short sleep in the daytime."},
+    {"word": "fit", "meaning": "To be the right size to go in."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f04-l05-c1",
+      "prompt": "Open to page 4. 'Read this page.'",
+      "lookFor": "Big Pig sat in the pit.",
+      "ifNotYet": "Reread with echo reading for two more days, and practice the missed words on cards. Rereading is the best practice there is.",
+      "standards": ["RF.K.4"],
+      "milestone": "Both pages read with no more than 1 uncorrected error each, and both questions answered."
+    },
+    {
+      "id": "k3-f04-l05-c2",
+      "prompt": "Open to page 6. 'Read this page.'",
+      "lookFor": "Pat can fit in the pit. Pat and Big Pig nap.",
+      "ifNotYet": "Reread with echo reading for two more days, and practice the missed words on cards. Rereading is the best practice there is.",
+      "standards": ["RF.K.4"],
+      "milestone": "Both pages read with no more than 1 uncorrected error each, and both questions answered."
+    },
+    {
+      "id": "k3-f04-l05-c3",
+      "prompt": "'Who is Pat?'",
+      "lookFor": "The fat cat from The Fat Cat, who ran to the pit and napped with Big Pig.",
+      "ifNotYet": "Reread with echo reading for two more days, and practice the missed words on cards. Rereading is the best practice there is.",
+      "standards": ["RF.K.4"],
+      "milestone": "Both pages read with no more than 1 uncorrected error each, and both questions answered."
+    },
+    {
+      "id": "k3-f04-l05-c4",
+      "prompt": "'Tell me what happened in the story.'",
+      "lookFor": "Big Pig dug a pit and sat in it, Pat the cat came and they napped, and Nat the rat jumped in too.",
+      "ifNotYet": "Reread with echo reading for two more days, and practice the missed words on cards. Rereading is the best practice there is.",
+      "standards": ["RF.K.4"],
+      "milestone": "Both pages read with no more than 1 uncorrected error each, and both questions answered."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f04-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Big Pig: After Reading",
+        "instructions_parent": "Read each direction to your child. They read the sentences themselves (they are all from the book) and draw or match. The last box is for their favorite part: they draw it and, if they want, write a word or two by sound.",
+        "items": [
+          {"type": "read-sentence", "sentence": "Big Pig can dig.", "prompt": "Read it. Draw it."},
+          {
+            "type": "read-sentence",
+            "sentence": "Pat the cat ran to the pit.",
+            "prompt": "Read it. Draw it."
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Read the word. Draw a line to the picture.",
+            "left": ["pig", "cat", "nap"],
+            "right": ["pic:nap", "pic:pig", "pic:cat"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw your favorite part of Big Pig. Write a word about it.",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-decodable-books", "k3-pr-sight-word-cards", "k3-pr-word-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Warm up with your snap words. Listen. Tap the word I say. Tap the word: like.",
+        "word": "like",
+        "options": [{"text": "see"}, {"text": "like"}, {"text": "I"}],
+        "answer": 1,
+        "hints": [
+          "Look at the first letter of each word. like starts with l. Which words start with l?",
+          "Now look at the last letter. like ends with e. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: is.",
+        "word": "is",
+        "options": [{"text": "it"}, {"text": "is"}, {"text": "in"}],
+        "answer": 1,
+        "hints": [
+          "Look at the first letter of each word. is starts with i. Which words start with i?",
+          "Now look at the last letter. is ends with s. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read each word from the book. Tap its picture.",
+        "word": "pig",
+        "options": [{"picture": "pig"}, {"picture": "pin"}, {"picture": "bag"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read each word from the book. Tap its picture.",
+        "word": "dig",
+        "options": [{"picture": "dog"}, {"picture": "dig"}, {"picture": "sit"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read each word from the book. Tap its picture.",
+        "word": "nap",
+        "options": [{"picture": "map"}, {"picture": "nap"}, {"picture": "cap"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read each word from the book. Tap its picture.",
+        "word": "sit",
+        "options": [{"picture": "sit"}, {"picture": "six"}, {"picture": "sad"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read each word from the book. Tap its picture.",
+        "word": "cat",
+        "options": [{"picture": "cap"}, {"picture": "bat"}, {"picture": "cat"}],
+        "answer": 2,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "story",
+        "say": "Let's read Big Pig! Point to each word as you read. Big Pig",
+        "pages": [
+          {
+            "say": "I see a pig. It is Big Pig.",
+            "text": "I see a pig. It is Big Pig.",
+            "picture": "pig"
+          },
+          {
+            "say": "Big Pig can dig. Dig, Pig, dig!",
+            "text": "Big Pig can dig. Dig, Pig, dig!",
+            "picture": "dig"
+          },
+          {"say": "Big Pig did dig a big pit.", "text": "Big Pig did dig a big pit."},
+          {"say": "Big Pig sat in the pit.", "text": "Big Pig sat in the pit.", "picture": "sit"},
+          {
+            "say": "Pat the cat ran to the pit.",
+            "text": "Pat the cat ran to the pit.",
+            "picture": "cat"
+          },
+          {
+            "say": "Pat can fit in the pit. Pat and Big Pig nap.",
+            "text": "Pat can fit in the pit. Pat and Big Pig nap.",
+            "picture": "nap"
+          },
+          {
+            "say": "Nat ran to the pit. Is Nat in? Nat is in!",
+            "text": "Nat ran to the pit. Is Nat in? Nat is in!",
+            "picture": "rat"
+          },
+          {
+            "say": "I like Big Pig, Pat and Nat. Big Pig, Pat and Nat like the pit!",
+            "text": "I like Big Pig, Pat and Nat. Big Pig, Pat and Nat like the pit!"
+          }
+        ]
+      },
+      {
+        "type": "order",
+        "say": "What happened first, next and last? Put the pictures in order.",
+        "items": [
+          {"picture": "dig", "text": "Big Pig did dig a pit."},
+          {"picture": "cat", "text": "Pat the cat ran to the pit."},
+          {"picture": "nap", "text": "Pat and Big Pig nap."}
+        ],
+        "hints": [
+          "What happened at the very start?",
+          "What happened at the very end? Put that last, then fill in the middle."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Answer a question about the book. What did Big Pig dig?",
+        "options": [{"text": "a pit"}, {"text": "a cat"}, {"text": "a map"}],
+        "answer": 0,
+        "hints": [
+          "Think back to the book. What happened in that part?",
+          "Find that page and read it again. Which answer does it give?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Who ran to the pit?",
+        "options": [{"picture": "dog"}, {"picture": "cat"}, {"picture": "pig"}],
+        "answer": 1,
+        "hints": [
+          "Think back to the book. What happened in that part?",
+          "Find that page and read it again. What does it say?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What did they do in the pit?",
+        "options": [{"picture": "run"}, {"picture": "nap"}, {"picture": "swim"}],
+        "answer": 1,
+        "hints": [
+          "Think back to the book. What happened in that part?",
+          "Find that page and read it again. What does it say?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Read to a buddy: Your child reads the whole book to their stuffed animal. The animal 'asks' a question at the end (you do the voice): 'What did Big Pig dig?'"
+      }
+    ]
+  }
+}

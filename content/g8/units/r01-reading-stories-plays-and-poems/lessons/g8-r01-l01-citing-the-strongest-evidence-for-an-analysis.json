@@ -1,0 +1,170 @@
+{
+  "id": "g8-r01-l01",
+  "order": 1,
+  "title": "Citing the strongest evidence for an analysis",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.8.1", "RL.8.10"],
+  "objective": "Your child cites the evidence that most strongly supports an analysis of what a story says outright and of inferences drawn from it. They weigh several pieces of evidence with three tests (does it point straight at the idea, is it specific, could it be explained another way), rank them and defend the strongest. They also read a grade 8 story aloud and finish with a long passage on their own.",
+  "objectiveChild": "I can choose and defend the evidence that most strongly supports what a story says and what I infer from it.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The story Sunday Crossword, printed in large type with numbered paragraphs",
+    "A damp umbrella",
+    "A grocery receipt",
+    "A pair of shoes with dirt on them",
+    "Index cards",
+    "Masking tape",
+    "Scissors",
+    "A pencil",
+    "A timer",
+    "A cereal box or snack package"
+  ],
+  "vocabulary": [
+    {"word": "cite", "meaning": "To point to the exact words in a text that support your idea, by quoting them and saying where they are."},
+    {"word": "explicit", "meaning": "Said outright, in the words of the text."},
+    {"word": "inference", "meaning": "A conclusion you work out from clues in the text and what you already know, which the text does not say outright."},
+    {"word": "strongest evidence", "meaning": "The evidence that points most directly at an idea and is hardest to explain any other way."},
+    {"word": "alternative explanation", "meaning": "A different reason that could also explain the same piece of evidence."},
+    {"word": "retina", "meaning": "The thin layer at the back of the eye that senses light and sends pictures to the brain."}
+  ],
+  "prerequisites": ["g7-r01-l01"],
+  "checks": [
+    {
+      "id": "g8-r01-l01-c1",
+      "prompt": "Ask: 'How long has Noor done the Sunday crossword, who started it and why do they use pen? Cite what the story says outright.'",
+      "lookFor": "All three cited from paragraph 1: \"For six years, every Sunday\"; \"Grandpa had started the tradition\"; pen \"because only cowards used pencil.\"",
+      "ifNotYet": "Point to paragraph 1. Ask 'What does this paragraph tell you about the crossword?' and have your child copy each answer onto a card with the paragraph number.",
+      "standards": ["RL.8.1"],
+      "milestone": "Cites the evidence that directly supports what a text says outright."
+    },
+    {
+      "id": "g8-r01-l01-c2",
+      "prompt": "Ask: 'What is happening to Grandma Bea? Rank three pieces of evidence from weaker to stronger, and defend the strongest.'",
+      "lookFor": "She is losing her eyesight. A sensible ranking, such as \"My glasses are somewhere\" (paragraph 6) as weak because anyone loses glasses; the tape and inch-tall letters (paragraph 4) or ORBIT in the wrong row (paragraph 9) in the middle; and the Retina Department card and the brochure Living Well with Low Vision (paragraph 11) as strongest because nothing else explains them. Your child says why the strongest beats the others.",
+      "ifNotYet": "Lay out three slips: the glasses, the tape, the brochure. For each, ask 'Could this mean anything besides trouble seeing?' Put the slip with the most other explanations on the left.",
+      "standards": ["RL.8.1"],
+      "milestone": "Chooses and defends the evidence that most strongly supports an inference."
+    },
+    {
+      "id": "g8-r01-l01-c3",
+      "prompt": "Ask your child to read Sunday Crossword aloud from 'Later, drying the cups' to 'That's honest, at least.'",
+      "lookFor": "Reads the passage on their own with help on no more than three words, pauses at the ends of sentences, sets apart the italic appointment card, and gives Grandma's long speech in paragraph 14 a worried, dry voice and the pause before \"Not yet\" its weight.",
+      "ifNotYet": "Read each paragraph aloud first, then have your child read it back. Try the whole passage alone on another day.",
+      "standards": ["RL.8.10"],
+      "milestone": "Reads a grade 8 story passage aloud accurately and with expression."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-r01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Citing the strongest evidence for an analysis",
+        "instructions_parent": "Reread the story together; your child reads from \"Later, drying the cups\" to \"That's honest, at least\" alone. Then read each task aloud and let your child answer in writing, citing words and a paragraph number each time.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Quote the sentence that tells why Grandma and Noor use pen.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What two safety changes has someone made to the stove and counters? Cite the text.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Does the story say outright that Grandma wrote ORBIT in the wrong place? Cite what it says.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Here are two pieces of evidence that Grandma has trouble seeing: \"My glasses are somewhere\" (paragraph 6) and \"the letters an inch tall\" (paragraph 4). Which is stronger, and why?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "What does Noor mean by \"Not yet\" (paragraph 15)? Give an inference and the one piece of evidence that most strongly supports it.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Why does Noor close her mouth instead of telling Grandma her glasses are on her head (paragraph 7)? Give an inference and the strongest evidence from later in the story.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "What does Grandma mean by \"We'll call it a promotion\" (paragraph 18)? Give an inference and two pieces of evidence, then say which one is stronger.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "What will Noor most likely do on Thursday? Write a paragraph that states the inference, cites the strongest piece of evidence, explains why it is the strongest and answers one person who might explain it another way.", "answer": "lines", "lines": 5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Sunday Crossword together before this game, and keep it nearby so your child can find the evidence.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Some evidence fits an idea. The strongest evidence points straight at it and is hard to explain any other way.",
+        "show": {"text": "Points straight at the idea + specific + no other explanation = strongest evidence"}
+      },
+      {
+        "type": "sort",
+        "say": "Does Sunday Crossword say each one outright, or only suggest it?",
+        "bins": [{"text": "Says outright"}, {"text": "Suggests"}],
+        "items": [
+          {"text": "Grandpa started the Sunday crossword tradition.", "bin": 0},
+          {"text": "Grandma has a follow-up appointment on Thursday.", "bin": 0},
+          {"text": "Grandma is losing her eyesight.", "bin": 1},
+          {"text": "Noor will go to the eye clinic with Grandma.", "bin": 1}
+        ],
+        "hints": [
+          "For each one, can you find a sentence that says exactly that?",
+          "Does the story ever use the words losing her eyesight, or does it show clues?"
+        ],
+        "praise": "Right. You can tell what the text states from what you work out."
+      },
+      {
+        "type": "choose",
+        "say": "Which piece of evidence most strongly supports the inference that Grandma is losing her eyesight?",
+        "options": [
+          {"text": "Grandma says her glasses are somewhere."},
+          {"text": "She keeps a brochure called Living Well with Low Vision with a card from the Retina Department."},
+          {"text": "Her cardigan is buttoned one button off."}
+        ],
+        "answer": 1,
+        "hints": [
+          "For each one, ask: could this be explained some other way?",
+          "Which one could only be about her eyes?"
+        ],
+        "praise": "Yes. The brochure and the card point straight at her eyes, and nothing else explains them."
+      },
+      {
+        "type": "order",
+        "say": "Put these clues in order from weakest to strongest evidence that Grandma has trouble seeing.",
+        "items": [
+          {"text": "Grandma says her glasses are somewhere."},
+          {"text": "The calendar letters are written an inch tall."},
+          {"text": "She writes ORBIT two rows below where it belongs and doesn't notice."}
+        ],
+        "hints": [
+          "Which clue could happen to anyone, even someone with perfect eyes?",
+          "Which clue shows her missing something right in front of her?"
+        ],
+        "praise": "Yes. Each clue is harder than the last to explain any other way."
+      },
+      {
+        "type": "choose",
+        "say": "Why doesn't Grandma want Noor's mother to know? Which quote most strongly supports the answer?",
+        "options": [
+          {"text": "Your mother worries."},
+          {"text": "Next Sunday, you read and I think."},
+          {"text": "She'll have me in one of those places with the bingo and the pudding cups by Christmas."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which quote shows what Grandma is afraid will happen?",
+          "Which one tells about the mother, and which one tells about Grandma's fear?"
+        ],
+        "praise": "Right. That line shows exactly what she fears: losing her home and her independence."
+      },
+      {
+        "type": "choose",
+        "say": "A reader says Noor will go to the eye clinic on Thursday. Which piece of evidence could be explained another way?",
+        "options": [
+          {"text": "Noor watches the city slide past the bus window."},
+          {"text": "Noor looks up the bus route to the Eastside Eye Clinic."},
+          {"text": "Noor figures out she can make it if she leaves after third period."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Which of these could happen on any bus ride, for any reason?",
+          "Which ones name the clinic or the time of the appointment?"
+        ],
+        "praise": "Yes. Watching the city is true, but it doesn't point at the clinic the way the other two do."
+      },
+      {
+        "type": "done",
+        "say": "You weighed evidence and chose the strongest, not just the first quote that fit!",
+        "offscreen": "Make one claim about a character in a book you're reading. Find three quotes, rank them from weaker to stronger and explain your top pick to a grown-up."
+      }
+    ]
+  }
+}

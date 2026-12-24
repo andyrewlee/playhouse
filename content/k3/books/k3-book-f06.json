@@ -1,0 +1,22 @@
+{
+  "id": "k3-book-f06",
+  "unit": "k3-f06",
+  "title": "Bud and the Bug",
+  "decodable_patterns": ["CVC short a", "CVC short i", "CVC short o", "CVC short u (Bud, bug, mug, rug, sun, dug, fun)", "VC words (up, on, in, it)"],
+  "sight_words": ["a", "see", "the", "is", "to", "and", "look", "said", "you", "have", "can"],
+  "pages": [
+    {"text": "Bud is a kid. Bud and Dot sat in the sun.", "picture_idea": "Bud, a smiling kid in a green shirt, sitting on the step in the sun next to Dot the dog.", "picture": "kid"},
+    {"text": "Look! Bud can see a bug. It is a big bug.", "picture_idea": "A big green bug with shiny wings, the same bug that sat on the cup.", "picture": "bug"},
+    {"text": "The bug sat on a mug.", "picture_idea": "The bug sitting on the rim of a red mug.", "picture": "mug"},
+    {"text": "Bud ran to the mug. The bug hid in a rug.", "picture_idea": "Bud reaching for the mug as the bug zips into a fuzzy rug.", "picture": "rug"},
+    {"text": "\"Look in the rug,\" said Mom.", "picture_idea": "Mom pointing at the rug with a smile."},
+    {"text": "Bud dug and dug in the rug. Dot dug and dug.", "picture_idea": "Bud and Dot digging in the rug, fluff flying.", "picture": "dig"},
+    {"text": "Up, up, up! The bug is on Pat!", "picture_idea": "The bug flying up and landing on the nose of Pat the cat, who is napping.", "picture": "up"},
+    {"text": "\"Pat, you have a bug!\" said Mom. Pat and the bug had a nap.", "picture_idea": "Pat and the bug asleep together. Out the window, a little red hen peeks from behind the hen hut."}
+  ],
+  "questions": [
+    "Where did the bug hide?",
+    "Where did the bug land at the end? What did Mom say?",
+    "Look at the last picture. Who is peeking out by the hut? What do you think she is up to?"
+  ]
+}

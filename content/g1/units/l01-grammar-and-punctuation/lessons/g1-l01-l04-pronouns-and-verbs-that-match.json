@@ -1,0 +1,131 @@
+{
+  "id": "g1-l01-l04",
+  "order": 4,
+  "title": "Pronouns and verbs that match",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.1.1.c", "L.1.1.d"],
+  "objective": "Your child matches the verb to the noun in a basic sentence: one frog hops, two frogs hop; he hops, we hop. Your child uses pronouns in place of nouns: I, me and my; they, them and their; and words like anyone, everyone and everything that don't name one certain person or thing.",
+  "objectiveChild": "I can use words like I, me, they and their, and make the action word match.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A teddy bear or other stuffed animal",
+    "2 small toys of the same kind, such as 2 toy cars or 2 spoons",
+    "A sticky note",
+    "8 index cards",
+    "A marker",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "verb", "meaning": "An action word, like hop, run or eat."},
+    {"word": "singular", "meaning": "Just one: one frog, one dog."},
+    {"word": "plural", "meaning": "More than one: two frogs, three dogs. Most plurals end in s."},
+    {"word": "pronoun", "meaning": "A short word that takes the place of a noun, like I, me, he, she, we, they and them."},
+    {"word": "their", "meaning": "Belonging to them, like their house."}
+  ],
+  "prerequisites": ["g1-l01-l03"],
+  "checks": [
+    {
+      "id": "g1-l01-l04-c1",
+      "prompt": "Say: 'Finish these with the word jump. The cat ___. The cats ___. We ___.'",
+      "lookFor": "The cat jumps. The cats jump. We jump.",
+      "ifNotYet": "Play One or Lots with two toys for a few days: one toy hops and your child says 'It hops'; both toys hop and your child says 'They hop'.",
+      "standards": ["L.1.1.c"],
+      "milestone": "Secure: all three verbs match without a hint."
+    },
+    {
+      "id": "g1-l01-l04-c2",
+      "prompt": "Say: 'Fill in the gaps: Ana and Ben lost ___ ball. Can you help ___ find it?'",
+      "lookFor": "their ball; help them.",
+      "ifNotYet": "Point to two people in a picture book and practice they, them and their in turn: 'They are running. I see them. That is their dog.'",
+      "standards": ["L.1.1.d"],
+      "milestone": "Secure: their and them both right."
+    },
+    {
+      "id": "g1-l01-l04-c3",
+      "prompt": "Say: 'Tell me about yourself using I, me and my in one or two sentences.' Then: 'Finish this: Is ___ hungry? (anyone or everything)'",
+      "lookFor": "I, me and my used correctly, such as 'I like my bike. Dad helps me ride it.' Then anyone.",
+      "ifNotYet": "Practice I and me with a simple test: take the other person out. 'Mom and me went' becomes 'me went', which sounds wrong, so it is 'Mom and I went'.",
+      "standards": ["L.1.1.d"],
+      "milestone": "Secure: I, me, my and anyone used correctly."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-l01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Pronouns and verbs that match",
+        "instructions_parent": "Read each item aloud with both word choices. Your child writes the word that fits in the blank, then reads the sentence back to check that it sounds right. For 10 they write their own sentence.",
+        "items": [
+          {"type": "problem", "text": "Our neighbor's dog ___ at the mail truck. (bark, barks)", "answer": "none"},
+          {"type": "problem", "text": "At night, the two dogs ___ at the moon. (bark, barks)", "answer": "none"},
+          {"type": "problem", "text": "She ___ to the bus stop every morning. (run, runs)", "answer": "none"},
+          {"type": "problem", "text": "They ___ fast. (run, runs)", "answer": "none"},
+          {"type": "problem", "text": "Can you give the book to ___? (I, me)", "answer": "none"},
+          {"type": "problem", "text": "___ like to paint. (I, Me)", "answer": "none"},
+          {"type": "problem", "text": "Nia and Hiro washed ___ bikes. (they, their)", "answer": "none"},
+          {"type": "problem", "text": "The kids are cold. Let's give ___ a blanket. (they, them)", "answer": "none"},
+          {"type": "problem", "text": "Is there ___ in the kitchen? We heard a noise. (anyone, everything)", "answer": "none"},
+          {"type": "problem", "text": "Write a sentence about two of your toys that uses they and a matching verb.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "One frog hops. Two frogs hop. The action word changes to match.", "show": [{"text": "One frog hops."}, {"text": "Two frogs hop."}]},
+      {
+        "type": "choose",
+        "say": "Which word fits: The dogs ___ fast.",
+        "options": [{"text": "run"}, {"text": "runs"}],
+        "answer": 0,
+        "hints": ["Is it one dog or more than one dog?", "When there is more than one, does the action word have an s at the end?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word fits: The cat ___ on the bed.",
+        "options": [{"text": "sleep"}, {"text": "sleeps"}],
+        "answer": 1,
+        "hints": ["Is it one cat or more than one cat?", "For just one, like one frog hops, does the action word get an s?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word fits: We ___ in the pool.",
+        "options": [{"text": "swim"}, {"text": "swims"}],
+        "answer": 0,
+        "hints": ["Is we one person or more than one?", "Say both out loud: we swim, we swims. Which one sounds right?"]
+      },
+      {
+        "type": "sort",
+        "say": "Is the sentence about one or more than one? Sort them.",
+        "bins": [{"text": "Just one"}, {"text": "More than one"}],
+        "items": [{"text": "The bird sings.", "bin": 0}, {"text": "The birds sing.", "bin": 1}, {"text": "He jumps.", "bin": 0}, {"text": "They jump.", "bin": 1}],
+        "hints": ["Does the naming word or pronoun mean one, or lots?", "He means one person. Who does they mean?"]
+      },
+      {
+        "type": "choose",
+        "say": "Lily and Jack have a kite. Which word fits: ___ kite is red.",
+        "options": [{"text": "They"}, {"text": "Them"}, {"text": "Their"}],
+        "answer": 2,
+        "hints": ["The kite belongs to Lily and Jack. Which word shows something belongs to them?", "Which word sounds like there but means it is theirs?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word fits: Can you help ___?",
+        "options": [{"text": "I"}, {"text": "me"}, {"text": "my"}],
+        "answer": 1,
+        "hints": ["Say each one: help I, help me, help my. Which sounds right?", "Which word do we use after help, when someone does something for us?"]
+      },
+      {
+        "type": "choose",
+        "say": "Someone knocked, but we can't see who. Which word fits: Is ___ at the door?",
+        "options": [{"text": "anyone"}, {"text": "everything"}, {"text": "them"}],
+        "answer": 0,
+        "hints": ["Do we know who is at the door?", "Which word means some person, but we don't know who?"]
+      },
+      {"type": "done", "say": "Your words all match! Now let's play with toys.", "offscreen": "One or lots: move one toy and your child says what it does (It hops). Move two toys and your child says what they do (They hop)."}
+    ]
+  }
+}

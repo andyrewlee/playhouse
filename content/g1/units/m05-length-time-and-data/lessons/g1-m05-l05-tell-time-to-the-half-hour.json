@@ -1,0 +1,137 @@
+{
+  "id": "g1-m05-l05",
+  "order": 5,
+  "title": "Tell time to the half hour",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["1.MD.B.3", "MP7"],
+  "objective": "Your child reads an analog clock to the half hour: the long hand points down to 6 and the short hand sits halfway between two numbers, so the hour is the number it has just passed. They say the time as 'half past 7' or 'seven thirty' and read and write it the digital way, 7:30.",
+  "objectiveChild": "I can tell and write the time to the half hour.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The paper plate clock from the last lesson",
+    "A paper circle the size of the plate",
+    "A crayon",
+    "A real analog clock or watch, if you have one",
+    "10 dried beans",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "half past", "meaning": "Half an hour after an o'clock time. Half past 7 is 7:30."},
+    {"word": "half hour", "meaning": "Half of an hour. The long hand goes halfway around the clock, from 12 to 6."},
+    {"word": "thirty", "meaning": "What we say for half past on a digital clock: 7:30 is seven thirty."}
+  ],
+  "prerequisites": ["g1-m05-l04"],
+  "checks": [
+    {
+      "id": "g1-m05-l05-c1",
+      "prompt": "Set the paper plate clock to 4:30, with the short hand halfway between 4 and 5. Say: 'What time is it? How do you know? Write it.'",
+      "lookFor": "'Half past 4' or 'four thirty', because the long hand is on 6 and the short hand has passed 4 but not reached 5. Writes 4:30.",
+      "ifNotYet": "Play Half-Past Walk (in this lesson's hands-on activities) for a few days, saying 'the short hand has passed 4, so it's still the 4 hour' each time.",
+      "standards": ["1.MD.B.3"],
+      "milestone": "Both checks right on one day, naming the hour the short hand has passed."
+    },
+    {
+      "id": "g1-m05-l05-c2",
+      "prompt": "Write 9:30 on a card. Say: 'Show me this time on the plate clock.'",
+      "lookFor": "Long hand on 6, short hand halfway between 9 and 10.",
+      "ifNotYet": "Turn the long hand slowly from 9:00 to 9:30 together for a week, watching the short hand creep halfway to 10. Then try again.",
+      "standards": ["1.MD.B.3"],
+      "milestone": "Both checks right on one day, naming the hour the short hand has passed."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-m05-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Tell time to the half hour",
+        "instructions_parent": "Read the problems aloud and keep the paper plate clock nearby. Your child writes each time in the box or on the line, and shows 6:30 on the plate clock for problem 6.",
+        "items": [
+          {"type": "problem", "text": "Kwame's swim lesson starts when the long hand points to 12 and the short hand points to 3. What time is it?", "answer": "box", "visual": {"kind": "clock", "size": 1.3, "hour": 3, "minute": 0}},
+          {"type": "problem", "text": "The long hand points to 6 and the short hand is halfway between 3 and 4. What time is it?", "answer": "box", "visual": {"kind": "clock", "size": 1.3, "hour": 3, "minute": 30}},
+          {"type": "problem", "text": "Sofia's family leaves for the farmers market when the long hand points to 6 and the short hand is halfway between 9 and 10. What time do they leave?", "answer": "box", "visual": {"kind": "clock", "size": 1.3, "hour": 9, "minute": 30}},
+          {"type": "problem", "text": "Dinner is at half past 5. Write it the digital way.", "answer": "box"},
+          {"type": "problem", "text": "Write half past 11 the digital way.", "answer": "box"},
+          {"type": "oral", "text": "Show **6:30** on the plate clock."},
+          {"type": "problem", "text": "At 1:30, the short hand is between ___ and ___.", "answer": "none"},
+          {"type": "problem", "text": "Kwame says the clock shows 8:30. The long hand is on 6 and the short hand is between 7 and 8. Is Kwame right?", "answer": "lines", "lines": 1, "visual": {"kind": "clock", "size": 1.3, "hour": 7, "minute": 30}},
+          {"type": "problem", "text": "Sofia puts cookies in the oven at 4 o'clock. They bake for half an hour. What time do they come out?", "answer": "box"},
+          {"type": "problem", "text": "Put these times in order from earliest to latest: 3:30, 2:30, 3:00.\n_____ , _____ , _____", "answer": "none"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "The long hand points to 6. The short hand is halfway between 7 and 8. It is half past 7.", "show": {"text": "7:30"}},
+      {
+        "type": "choose",
+        "say": "At half past 2, where does the long hand point?",
+        "options": [{"text": "To 12"}, {"text": "To 2"}, {"text": "To 6"}],
+        "answer": 2,
+        "hints": [
+          "Half past means the long hand has gone halfway around the clock. Where does it start?",
+          "It starts at 12 at the top. Halfway around is at the bottom. What number is at the bottom?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The long hand points to 6. The short hand is halfway between 4 and 5. What time is it?",
+        "options": [{"text": "5:30"}, {"text": "4:30"}, {"text": "6:00"}],
+        "answer": 1,
+        "hints": [
+          "Which number has the short hand already passed?",
+          "The short hand has passed 4 but not reached 5, so it is still the 4 hour. The long hand on 6 means half past."
+        ],
+        "praise": "The short hand passed 4, so it's half past 4."
+      },
+      {
+        "type": "choose",
+        "say": "The long hand points to 6. The short hand is halfway between 10 and 11. What time is it?",
+        "options": [{"text": "10:30"}, {"text": "11:30"}, {"text": "10:06"}],
+        "answer": 0,
+        "hints": [
+          "Has the short hand reached 11 yet, or only passed 10?",
+          "The hour is the number the short hand has passed. Half past is :30 on a digital clock."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "At 8:30, where is the short hand?",
+        "options": [{"text": "Right on 8"}, {"text": "Halfway between 8 and 9"}, {"text": "Right on 6"}],
+        "answer": 1,
+        "hints": [
+          "At 8 o'clock the short hand is right on 8. In one hour it moves to 9. Where is it after half an hour?",
+          "Half an hour is halfway to the next hour. Which choice says halfway?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ava sees the long hand on 6 and the short hand between 7 and 8. Ava says it is 8:30. What time is it really?",
+        "options": [{"text": "7:30"}, {"text": "8:30"}],
+        "answer": 0,
+        "hints": [
+          "Has the short hand reached 8 yet?",
+          "The short hand has passed 7 and is on its way to 8. So which hour is it still?"
+        ],
+        "praise": "You caught Ava's mix-up. The hour is the number the short hand has passed."
+      },
+      {
+        "type": "order",
+        "say": "Put these times in order, from the earliest to the latest.",
+        "items": [{"text": "1:00"}, {"text": "1:30"}, {"text": "2:00"}, {"text": "2:30"}],
+        "hints": [
+          "Which of these is right at the start of the 1 hour?",
+          "Half past comes after o'clock in the same hour. Then the next hour starts."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You can tell time to the half hour.",
+        "offscreen": "Pick a time for a snack, like 3:30. Watch the clock and tell your grown-up when it gets there."
+      }
+    ]
+  }
+}

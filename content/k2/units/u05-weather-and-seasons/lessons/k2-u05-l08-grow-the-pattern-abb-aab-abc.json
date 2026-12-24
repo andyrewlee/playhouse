@@ -1,0 +1,190 @@
+{
+  "id": "k2-u05-l08",
+  "order": 8,
+  "title": "Grow the Pattern: ABB, AAB, ABC",
+  "strand": "math",
+  "domain": "patterns",
+  "standards": ["MP7", "MP8"],
+  "skills": ["pat-extend", "pat-identify-unit", "pat-recognize-copy"],
+  "foundations": [
+    "ELOF P-MATH 7",
+    "CA PLF Algebra and Functions 2.1",
+    "CA PLF Algebra and Functions 2.2"
+  ],
+  "objective": "I can copy and grow ABB, AAB and ABC patterns, and show the part that repeats.",
+  "objectiveChild": "I can copy and grow ABB, AAB and ABC patterns, and show the part that repeats.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "pattern tiles (circles, squares, triangles in 3 colors)",
+    "weather picture cards drawn on paper (sun, cloud, snowflake)",
+    "blocks or crayons",
+    "a strip of paper",
+    "tape",
+    "a dish towel"
+  ],
+  "manipulatives": ["pattern-tiles", "picture-cards", "shape-cards"],
+  "vocabulary": [
+    "pattern",
+    "repeat",
+    "the part that repeats",
+    "what comes next",
+    "grow",
+    "extend",
+    "copy",
+    "missing",
+    "first",
+    "next",
+    "again"
+  ],
+  "review": ["k2-u02-l08", "k2-u05-l07", "k2-u04-l08"],
+  "checks": [
+    {
+      "id": "k2-u05-l08-check",
+      "prompt": "During the weather path or the app, notice: can your child extend each pattern type by a full repeat? Can they fill a gap? Can they point to the part that repeats?",
+      "lookFor": "extends ABB, AAB and ABC by at least one full repeat, fills a missing piece, and shows or says the part that repeats in at least one pattern.",
+      "ifNotYet": "Almost: extends ABB and AAB but not ABC, or extends but can't show the repeat. That's right on track.\nNot yet: turns every pattern into AB, or adds tiles at random. Go back to copying ABB tile under tile, with chanting.",
+      "standards": ["MP7", "MP8"],
+      "ifEasy": "Same pattern, new stuff. \"Make red, blue, blue with blocks instead of tiles.\" Then with body moves. (This is \"translating\" a pattern, a Unit 8 skill.)",
+      "milestone": "Extends an ABB, an AAB and an ABC pattern by at least one full repeat, and shows or says the part that repeats for at least one of them, on 2 different days, in 2 formats (tiles and body or pictures)."
+    }
+  ],
+  "printablePdfs": ["printables/u05/k2-u05-l08.pdf"],
+  "printableSpec": {
+    "page_title": "Grow the Pattern",
+    "instructions_for_parent": "Read each pattern aloud together, pointing to each picture. Ask 'What is the part that repeats?' Your child draws what comes next in each empty box. In the last box, your child makes their own pattern.",
+    "sections": [
+      {
+        "type": "pattern_strip",
+        "prompt": "Sun, cloud, cloud... What comes next? Draw it.",
+        "sequence": ["sun", "cloud", "cloud", "sun", "cloud", "cloud", "?", "?"]
+      },
+      {
+        "type": "pattern_strip",
+        "prompt": "Red, red, blue... Keep it going.",
+        "sequence": [
+          "circle-red",
+          "circle-red",
+          "square-blue",
+          "circle-red",
+          "circle-red",
+          "square-blue",
+          "?",
+          "?"
+        ]
+      },
+      {
+        "type": "pattern_strip",
+        "prompt": "Three things repeat. What comes next?",
+        "sequence": [
+          "star-yellow",
+          "circle-blue",
+          "triangle-green",
+          "star-yellow",
+          "circle-blue",
+          "triangle-green",
+          "?",
+          "?"
+        ]
+      },
+      {
+        "type": "pattern_strip",
+        "prompt": "Snowflake, snowflake, snowman... Draw the next two.",
+        "sequence": [
+          "snowflake",
+          "snowflake",
+          "snowman",
+          "snowflake",
+          "snowflake",
+          "snowman",
+          "?",
+          "?"
+        ]
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Make your own pattern. Tell your grown-up the part that repeats.",
+        "lines": 0
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Patterns repeat. Listen: sun, cloud, cloud, sun, cloud, cloud. The part that repeats is sun, cloud, cloud.",
+        "show": {"picture": "sun"}
+      },
+      {
+        "type": "pattern",
+        "say": "Sun, cloud, cloud, sun, cloud, cloud, sun. What comes next?",
+        "sequence": ["sun", "cloud", "cloud", "sun", "cloud", "cloud", "sun"],
+        "options": ["cloud", "sun"],
+        "answer": 0
+      },
+      {
+        "type": "pattern",
+        "say": "Red, blue, blue, red, blue, blue. What comes next?",
+        "sequence": [
+          "circle-red",
+          "square-blue",
+          "square-blue",
+          "circle-red",
+          "square-blue",
+          "square-blue"
+        ],
+        "options": ["square-blue", "circle-red"],
+        "answer": 1
+      },
+      {
+        "type": "pattern",
+        "say": "Red, red, blue, red, red, blue, red. What comes next?",
+        "sequence": [
+          "circle-red",
+          "circle-red",
+          "square-blue",
+          "circle-red",
+          "circle-red",
+          "square-blue",
+          "circle-red"
+        ],
+        "options": ["circle-red", "square-blue", "triangle-yellow"],
+        "answer": 0
+      },
+      {
+        "type": "show",
+        "say": "This pattern has three different things: star, circle, triangle. Then it starts again.",
+        "show": {"shape": "star"}
+      },
+      {
+        "type": "pattern",
+        "say": "Star, circle, triangle, star, circle. What comes next?",
+        "sequence": ["star-yellow", "circle-blue", "triangle-green", "star-yellow", "circle-blue"],
+        "options": ["star-yellow", "triangle-green", "circle-blue"],
+        "answer": 1
+      },
+      {
+        "type": "pattern",
+        "say": "Snowflake, mitten, snowman, snowflake, mitten, snowman. What comes next?",
+        "sequence": ["snowflake", "mitten", "snowman", "snowflake", "mitten", "snowman"],
+        "options": ["snowman", "mitten", "snowflake"],
+        "answer": 2
+      },
+      {"type": "say-aloud", "say": "The pattern is sun, sun, cloud, sun, sun, cloud."},
+      {
+        "type": "order",
+        "say": "Build the part that repeats, in order.",
+        "items": [
+          {"picture": "sun", "text": "sun"},
+          {"picture": "sun", "text": "sun"},
+          {"picture": "cloud", "text": "cloud"}
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found the part that repeats and kept the pattern going. Now make a clap, stomp, stomp pattern with your grown-up."
+      }
+    ]
+  }
+}

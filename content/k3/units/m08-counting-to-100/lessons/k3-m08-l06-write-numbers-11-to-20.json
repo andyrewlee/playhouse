@@ -1,0 +1,214 @@
+{
+  "id": "k3-m08-l06",
+  "order": 6,
+  "title": "Write numbers 11 to 20",
+  "strand": "math",
+  "domain": "Math",
+  "week": 27,
+  "standards": ["K.CC.A.3"],
+  "objective": "Your child writes the numerals 11 to 20 with the digits in the right order (1 then 3 for 13, not 31), and writes the matching numeral for a group of 11 to 20 objects.",
+  "objectiveChild": "I can write the numbers 11 to 20 and match them to how many.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Numeral writing practice 0 to 20",
+    "Number cards 11 to 20",
+    "Double ten frame mat",
+    "20 counters or dried beans",
+    "A baking tray with a thin layer of salt or sugar",
+    "Paper and pencils",
+    "Sticky notes",
+    "Sidewalk chalk"
+  ],
+  "manipulatives": ["k3-pr-number-writing", "k3-pr-number-cards-0-20", "k3-pr-double-ten-frame"],
+  "vocabulary": [
+    {"word": "digit", "meaning": "One of the number symbols 0 to 9. 13 has two digits: 1 and 3."},
+    {"word": "teen numbers", "meaning": "The numbers 13 to 19. Their names end in 'teen'."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m08-l06-c1",
+      "prompt": "'Write 13.'",
+      "lookFor": "13 (1 first)",
+      "ifNotYet": "Spend a few extra minutes each day for a week writing 2 teen numbers in the salt tray. The next unit (teen numbers) gives lots more practice.",
+      "standards": ["K.CC.A.3"],
+      "milestone": "4 of 5 correct, with every teen number written in the right digit order."
+    },
+    {
+      "id": "k3-m08-l06-c2",
+      "prompt": "'Write 17.'",
+      "lookFor": "17",
+      "ifNotYet": "Spend a few extra minutes each day for a week writing 2 teen numbers in the salt tray. The next unit (teen numbers) gives lots more practice.",
+      "standards": ["K.CC.A.3"],
+      "milestone": "4 of 5 correct, with every teen number written in the right digit order."
+    },
+    {
+      "id": "k3-m08-l06-c3",
+      "prompt": "'Write 20.'",
+      "lookFor": "20",
+      "ifNotYet": "Spend a few extra minutes each day for a week writing 2 teen numbers in the salt tray. The next unit (teen numbers) gives lots more practice.",
+      "standards": ["K.CC.A.3"],
+      "milestone": "4 of 5 correct, with every teen number written in the right digit order."
+    },
+    {
+      "id": "k3-m08-l06-c4",
+      "prompt": "Show 16 objects in a line. 'Count them and write how many.'",
+      "lookFor": "16",
+      "ifNotYet": "Spend a few extra minutes each day for a week writing 2 teen numbers in the salt tray. The next unit (teen numbers) gives lots more practice.",
+      "standards": ["K.CC.A.3"],
+      "milestone": "4 of 5 correct, with every teen number written in the right digit order."
+    },
+    {
+      "id": "k3-m08-l06-c5",
+      "prompt": "Show the card 19. 'What number is this?'",
+      "lookFor": "nineteen",
+      "ifNotYet": "Spend a few extra minutes each day for a week writing 2 teen numbers in the salt tray. The next unit (teen numbers) gives lots more practice.",
+      "standards": ["K.CC.A.3"],
+      "milestone": "4 of 5 correct, with every teen number written in the right digit order."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m08-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Writing 11 to 20",
+        "instructions_parent": "Read each line to your child. They trace the gray numbers, then write their own. For the counting boxes, they count the pictures, touching each one, and write the number.",
+        "items": [
+          {"type": "trace-write", "glyphs": ["11", "12", "13"], "prompt": "Trace, then write."},
+          {"type": "trace-write", "glyphs": ["14", "15", "16"], "prompt": "Trace, then write."},
+          {
+            "type": "trace-write",
+            "glyphs": ["17", "18", "19", "20"],
+            "prompt": "Trace, then write."
+          },
+          {"type": "count-write", "picture": "apple", "count": 13},
+          {"type": "count-write", "picture": "star", "count": 18},
+          {
+            "type": "fill-frame",
+            "number": 15,
+            "frame": "double-ten",
+            "prompt": "Color 15 boxes. Write the number: __"
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-number-writing", "k3-pr-number-cards-0-20", "k3-pr-double-ten-frame"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "trace",
+        "say": "Trace the number. Start at the green dot. Eleven is a 1 and a 1. Trace the first 1.",
+        "glyph": "1"
+      },
+      {"type": "trace", "say": "Trace the next 1. You wrote 11.", "glyph": "1"},
+      {"type": "trace", "say": "Thirteen is a 1 and a 3. Trace the 1.", "glyph": "1"},
+      {"type": "trace", "say": "Now trace the 3. You wrote 13.", "glyph": "3"},
+      {"type": "trace", "say": "Fifteen is a 1 and a 5. Trace the 1.", "glyph": "1"},
+      {"type": "trace", "say": "Now trace the 5. You wrote 15.", "glyph": "5"},
+      {"type": "trace", "say": "Seventeen is a 1 and a 7. Trace the 1.", "glyph": "1"},
+      {"type": "trace", "say": "Now trace the 7. You wrote 17.", "glyph": "7"},
+      {"type": "trace", "say": "Nineteen is a 1 and a 9. Trace the 1.", "glyph": "1"},
+      {"type": "trace", "say": "Now trace the 9. You wrote 19.", "glyph": "9"},
+      {"type": "trace", "say": "Twenty is a 2 and a 0. Trace the 2.", "glyph": "2"},
+      {"type": "trace", "say": "Now trace the 0. You wrote 20.", "glyph": "0"},
+      {
+        "type": "count",
+        "say": "Count. Tap the number that tells how many.",
+        "picture": "star",
+        "count": 12,
+        "options": [12, 21, 10],
+        "answer": 12,
+        "arrangement": "ten-frame",
+        "hints": [
+          "Is the first frame full? A full frame is 10.",
+          "Start at ten and count on, one number for each extra. What number do you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count. Tap the number that tells how many.",
+        "picture": "apple",
+        "count": 16,
+        "options": [61, 16, 6],
+        "answer": 16,
+        "arrangement": "ten-frame",
+        "hints": [
+          "Is the first frame full? A full frame is 10.",
+          "Start at ten and count on, one number for each extra. What number do you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count. Tap the number that tells how many.",
+        "picture": "ball",
+        "count": 14,
+        "options": [14, 41, 15],
+        "answer": 14,
+        "arrangement": "line",
+        "hints": [
+          "Start at the first one on the left. Touch each one once as you count. Did you skip any?",
+          "Count again slowly and stop on the last one. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count. Tap the number that tells how many.",
+        "picture": "duck",
+        "count": 19,
+        "options": [18, 91, 19],
+        "answer": 19,
+        "arrangement": "ten-frame",
+        "hints": [
+          "Is the first frame full? A full frame is 10.",
+          "Start at ten and count on, one number for each extra. What number do you say on the last one?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to the number. Tap the one written the right way. Which one is thirteen?",
+        "options": [{"numeral": 31}, {"numeral": 13}, {"numeral": 3}],
+        "answer": 1,
+        "hints": [
+          "Does the number say teen? Then there's a ten. Which digit shows one ten?",
+          "Which digit goes first, the 1 for the ten or the extras?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is seventeen?",
+        "options": [{"numeral": 17}, {"numeral": 71}, {"numeral": 7}],
+        "answer": 0,
+        "hints": [
+          "Does the number say teen? Then there's a ten. Which digit shows one ten?",
+          "Which digit goes first, the 1 for the ten or the extras?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is twenty?",
+        "options": [{"numeral": 2}, {"numeral": 12}, {"numeral": 20}],
+        "answer": 2,
+        "hints": [
+          "Does the number say teen? Then there's a ten. Which digit shows one ten?",
+          "Which digit goes first, the 1 for the ten or the extras?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is fifteen?",
+        "options": [{"numeral": 51}, {"numeral": 15}, {"numeral": 50}],
+        "answer": 1,
+        "hints": [
+          "Does the number say teen? Then there's a ten. Which digit shows one ten?",
+          "Which digit goes first, the 1 for the ten or the extras?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Number Match: Lay out 4 cards. Your child picks one, reads it and counts that many objects next to it. Then you make a pile and they find the card that matches."
+      }
+    ]
+  }
+}

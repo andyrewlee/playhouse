@@ -1,0 +1,147 @@
+{
+  "id": "g3-l02-l01",
+  "order": 1,
+  "title": "Clues in the sentence",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.3.4.a"],
+  "objective": "Your child uses the words in a sentence to work out a word or phrase they don't know. They look for five kinds of clues (a meaning, a word that means the same, an example, an opposite, and what happens because of it), make a guess, and test it by putting the guess back in the sentence.",
+  "objectiveChild": "I can use clues in a sentence to work out what a new word or phrase means.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Index cards",
+    "A marker",
+    "Five paper cups",
+    "A highlighter",
+    "Sticky notes",
+    "A strip of paper for a bookmark",
+    "Paper and a pencil",
+    "A chapter book or nonfiction book your child is reading",
+    "A beginning dictionary"
+  ],
+  "vocabulary": [
+    {"word": "context", "meaning": "The words and sentences around a word, which can help you work out what it means."},
+    {"word": "context clue", "meaning": "A hint in the sentence that helps you work out a new word."},
+    {"word": "vacant", "meaning": "Empty, with no one in it."},
+    {"word": "scarce", "meaning": "Hard to find because there is very little of it."},
+    {"word": "reluctant", "meaning": "Not wanting to do something."},
+    {"word": "in the nick of time", "meaning": "Just in time, at the last moment."}
+  ],
+  "prerequisites": ["g3-r02-l05"],
+  "checks": [
+    {
+      "id": "g3-l02-l01-c1",
+      "prompt": "Say: 'The parking lot was vacant, with not a single car in it. What does vacant mean? Which words helped you?'",
+      "lookFor": "Empty, with the clue not a single car in it. Your child tries empty in the sentence and says it fits.",
+      "ifNotYet": "Read the sentence again and cover vacant with a finger. Ask, 'What do you know about the parking lot from the rest of the sentence?' Then do two more restatement sentences together this week.",
+      "standards": ["L.3.4.a"],
+      "milestone": "Secure: the right meaning and the clue named, with no hint."
+    },
+    {
+      "id": "g3-l02-l01-c2",
+      "prompt": "Say: 'Unlike his timid little brother, Marco talked to everyone at the party. What does timid mean? What kind of clue helped?'",
+      "lookFor": "Shy or nervous around people, with the clue unlike: the brother is the opposite of someone who talks to everyone.",
+      "ifNotYet": "Underline unlike and ask, 'Is the brother the same as Marco or different? So what is the brother like?' Practice with but, unlike and instead of sentences for a few days.",
+      "standards": ["L.3.4.a"],
+      "milestone": "Secure: the right meaning and an opposite clue named, with no hint."
+    },
+    {
+      "id": "g3-l02-l01-c3",
+      "prompt": "Say: 'We reached the bus stop in the nick of time; the doors closed right behind us. What does in the nick of time mean? How do you know?'",
+      "lookFor": "Just in time, at the last second, because the doors closed right after they got on.",
+      "ifNotYet": "Ask, 'What happened right after they got on? Were they early, late or just barely on time?' Use one phrase a day in a sentence with a strong clue.",
+      "standards": ["L.3.4.a"],
+      "milestone": "Secure: explains the phrase with a clue from the sentence."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-l02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Clues in the sentence",
+        "instructions_parent": "Read each sentence aloud if that helps. For 1 to 8, your child underlines the clue in the sentence and writes what the word means on the line. For 10 they need a book they are reading.",
+        "items": [
+          {"type": "problem", "text": "Kenji was drowsy, or sleepy, after the long car ride home from the beach. What does drowsy mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "After the storm, the soccer field was soggy, and our cleats sank into the mud. What does soggy mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Amara's soup has root vegetables, such as carrots, beets and potatoes. What are root vegetables?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The first puzzle was simple, but the 500-piece one was complex and took Grandpa Tomás all weekend. What does complex mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "At the museum, we saw ancient clay pots that people made about 3,000 years ago. What does ancient mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Aiyana was famished after swim practice. She ate two bowls of rice and asked for a third. What does famished mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Instead of rushing, Grandma crossed the icy parking lot cautiously, testing each step. What does cautiously mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Our team was on a roll; we had won five games in a row. What does on a roll mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write your own sentence for the word enormous with an example clue or an opposite clue.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Find a word you didn't know in your own book. Copy the sentence, underline the clue and write your guess.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "When you meet a word you don't know, read the whole sentence. The other words leave clues: a meaning, a word that means the same, an example, an opposite, or what happens because of it.", "show": {"text": "Read the whole sentence. Find the clue. Try your guess."}},
+      {
+        "type": "choose",
+        "say": "Nora is nimble, which means she can move quickly and easily. What does nimble mean?",
+        "options": [{"text": "slow and careful"}, {"text": "quick and light on your feet"}, {"text": "very tall"}],
+        "answer": 1,
+        "hints": ["Look right after the words which means. The author tells you.", "The sentence says she can move quickly and easily. Which choice matches?"],
+        "praise": "Yes. The words which means gave you the meaning right there."
+      },
+      {
+        "type": "choose",
+        "say": "Water was scarce in the desert, so the travelers drank only tiny sips. What does scarce mean?",
+        "options": [{"text": "there was very little of it"}, {"text": "it was very cold"}, {"text": "there was too much of it"}],
+        "answer": 0,
+        "hints": ["What did the travelers do because the water was scarce?", "Why would you drink only tiny sips? Because you have lots, or because you have very little?"],
+        "praise": "Right. What happened because of it was your clue."
+      },
+      {
+        "type": "choose",
+        "say": "Unlike his timid little brother, Marco talked to everyone at the party. What does timid mean?",
+        "options": [{"text": "loud and friendly"}, {"text": "shy and nervous"}, {"text": "hungry"}],
+        "answer": 1,
+        "hints": ["The word unlike tells you the brother is the opposite of Marco.", "Marco talked to everyone. What is the opposite of that?"],
+        "praise": "Yes. Unlike was an opposite clue."
+      },
+      {
+        "type": "choose",
+        "say": "Citrus fruits, such as oranges, lemons and limes, have a sour, juicy inside. What are citrus fruits?",
+        "options": [{"text": "fruits like oranges and lemons"}, {"text": "fruits with no juice"}, {"text": "fruits that grow under the ground"}],
+        "answer": 0,
+        "hints": ["The words such as give you examples.", "Which choice fits oranges, lemons and limes?"],
+        "praise": "Right. The examples showed you what kind of fruit it is."
+      },
+      {
+        "type": "sort",
+        "say": "Each sentence has a clue for a new word. Is it an example clue or an opposite clue? Sort them.",
+        "bins": [{"text": "Example clue"}, {"text": "Opposite clue"}],
+        "items": [
+          {"text": "Reptiles, such as snakes and lizards, have scaly skin.", "bin": 0},
+          {"text": "The soup was bland, not spicy at all.", "bin": 1},
+          {"text": "We saw rodents like mice, squirrels and beavers.", "bin": 0},
+          {"text": "Mia was frantic, but her dad stayed calm.", "bin": 1}
+        ],
+        "hints": ["Look for such as and like. They bring examples.", "Look for not and but. They show something different."],
+        "praise": "Nice sorting. You can name the kind of clue."
+      },
+      {
+        "type": "choose",
+        "say": "The kitten was reluctant to get in the bath. It dug its claws into the towel and would not move. What does reluctant mean?",
+        "options": [{"text": "excited to do something"}, {"text": "not wanting to do something"}, {"text": "too sleepy to move"}],
+        "answer": 1,
+        "hints": ["Read the second sentence. What did the kitten do with its claws?", "Does a kitten that holds on tight want to go in the bath?"],
+        "praise": "Yes. Sometimes the clue is in the next sentence."
+      },
+      {
+        "type": "choose",
+        "say": "We reached the bus stop in the nick of time. The doors closed right behind us. What does in the nick of time mean?",
+        "options": [{"text": "very early"}, {"text": "too late"}, {"text": "just in time"}],
+        "answer": 2,
+        "hints": ["Did they get on the bus or miss it?", "The doors closed right behind them. Were they early, or did they make it at the last moment?"],
+        "praise": "Right. A whole phrase can have a clue, too."
+      },
+      {"type": "done", "say": "You used clues like a word detective!", "offscreen": "In your next read-aloud, stop at one new word. Your child finds the clue, guesses the meaning and tests it in the sentence."}
+    ]
+  }
+}

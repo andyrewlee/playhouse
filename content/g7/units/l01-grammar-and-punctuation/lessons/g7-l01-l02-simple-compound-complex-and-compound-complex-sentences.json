@@ -1,0 +1,141 @@
+{
+  "id": "g7-l01-l02",
+  "order": 2,
+  "title": "Simple, compound, complex and compound-complex sentences",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.7.1.b"],
+  "objective": "Your child names simple, compound, complex and compound-complex sentences by counting independent and dependent clauses, and chooses among them to show how ideas relate. They join equal ideas with a comma and and, but, or, so or yet (or a semicolon), put one idea under another with because, although, when, if or until, and decide which idea belongs in the independent clause so the reader knows what matters most.",
+  "objectiveChild": "I can choose a simple, compound, complex or compound-complex sentence to show how my ideas connect.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "LEGO or other building bricks in two sizes",
+    "Masking tape",
+    "A marker",
+    "Index cards",
+    "Lined paper",
+    "A pencil",
+    "Highlighters in two colors",
+    "A die"
+  ],
+  "vocabulary": [
+    {"word": "simple sentence", "meaning": "A sentence with one independent clause. It can still have two subjects or two verbs: Maya and Leo built a raft and painted it."},
+    {"word": "compound sentence", "meaning": "A sentence with two or more independent clauses joined by a comma and a word such as and, but, or, so or yet, or by a semicolon."},
+    {"word": "complex sentence", "meaning": "A sentence with one independent clause and at least one dependent clause: Because the raft leaked, we bailed water."},
+    {"word": "compound-complex sentence", "meaning": "A sentence with two or more independent clauses and at least one dependent clause."},
+    {"word": "coordinating conjunction", "meaning": "A joining word that links equal ideas: for, and, nor, but, or, yet, so."},
+    {"word": "subordinating conjunction", "meaning": "A word that starts a dependent clause and shows how it connects to the main idea, such as because, although, when, if, until or since."}
+  ],
+  "prerequisites": ["g7-l01-l01"],
+  "checks": [
+    {
+      "id": "g7-l01-l02-c1",
+      "prompt": "Write these four sentences and ask your child to name each type and prove it by counting clauses: 'Ana packed the car, and Ben checked the map.' 'Before we left, Ana locked the door.' 'Ana and Ben slept in the back seat.' 'Although the drive was long, we sang songs, and the time flew by.'",
+      "lookFor": "Compound (two independent clauses joined by and). Complex (one independent clause, one dependent clause starting with before). Simple (one clause with a compound subject). Compound-complex (two independent clauses and the dependent clause starting with although).",
+      "ifNotYet": "For a few days, your child highlights the independent clauses in one color and dependent clauses in another in three sentences a day, and names the type from the count.",
+      "standards": ["L.7.1.b"],
+      "milestone": "Secure: all four named correctly with a clause count as proof."
+    },
+    {
+      "id": "g7-l01-l02-c2",
+      "prompt": "Say: 'Join these two ideas twice, once as a compound sentence and once as a complex sentence: The museum was crowded. We saw every exhibit. Then tell me how the two versions feel different.'",
+      "lookFor": "Compound: The museum was crowded, but we saw every exhibit (or yet). Complex: Although the museum was crowded, we saw every exhibit. Your child explains that the compound version gives both ideas equal weight, while the complex version makes seeing every exhibit the main point.",
+      "ifNotYet": "Play Joiner match for a few days, joining one pair of ideas a day both ways and reading each aloud.",
+      "standards": ["L.7.1.b"],
+      "milestone": "Secure: both sentences correct and punctuated, with a difference in emphasis named."
+    },
+    {
+      "id": "g7-l01-l02-c3",
+      "prompt": "Write: 'The bridge was icy, ___ the town closed it.' and '___ the bridge reopens, we will take the long way.' Ask your child to fill each blank with a joining word and say what relationship it shows.",
+      "lookFor": "so (the closing is a result of the ice). Until (time: we take the long way up to the moment it reopens) or Unless (condition: we take the long way if it doesn't reopen). Your child explains how until and unless change the meaning.",
+      "ifNotYet": "For a few days, use the joiner cards to fill one blank sentence a day, and name the relationship (result, contrast, time, cause or condition) before choosing.",
+      "standards": ["L.7.1.b"],
+      "milestone": "Secure: both blanks filled sensibly with the relationship named."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-l01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Simple, compound, complex and compound-complex sentences",
+        "instructions_parent": "Your child writes each answer on the lines; read the directions aloud if that helps. For 1 to 4, have your child count the independent and dependent clauses aloud before naming the type.",
+        "items": [
+          {"type": "info", "text": "**For 1 to 4,** name the sentence type and count the clauses that prove it."},
+          {"type": "problem", "text": "Farah's phone buzzed twice, and then it died.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Farah's phone died before Farah could call home.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Dmitri and a cousin walked the dog around the lake.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Because the dog saw a goose, it pulled hard, and Dmitri dropped the leash.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Join with a word that shows contrast, as a compound sentence: The forecast called for sun. It poured all afternoon.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Join with a word that shows cause, as a complex sentence: The library closed early. A pipe burst.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Join as a complex sentence that shows time, with the crowd cheering as the main idea: Keoni crossed the finish line. The crowd cheered.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Join into one compound-complex sentence: The rain stopped. We went outside. The puddles were deep.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Explain the difference: \"I called Grandma because she was upset.\" and \"I called Grandma, and she was upset.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Write four sentences about a weekend morning, one of each type, and label them.", "answer": "lines", "lines": 5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Count the clauses to name a sentence. The joining word shows how the ideas connect.", "show": {"text": "Simple: It rained. Compound: It rained, but we played. Complex: Although it rained, we played. Compound-complex: Although it rained, we played, and we won."}},
+      {
+        "type": "choose",
+        "say": "Which sentence is compound?",
+        "options": [{"text": "The dog barked, and the cat hid."}, {"text": "When the dog barked, the cat hid."}, {"text": "The dog and the cat hid."}],
+        "answer": 0,
+        "hints": ["A compound sentence has two clauses that could each stand alone. Test each part.", "When the dog barked can't stand alone, and the last choice has only one verb. Which one joins two complete ideas with and?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is complex?",
+        "options": [{"text": "The trail was steep, but we reached the top."}, {"text": "Although the trail was steep, we reached the top."}, {"text": "We climbed the steep trail."}],
+        "answer": 1,
+        "hints": ["A complex sentence has one clause that can't stand alone. Which choice has one?", "Look for a clause that starts with a word such as because, when or although."]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the sentences by type.",
+        "bins": [{"text": "Simple"}, {"text": "Compound"}, {"text": "Complex"}, {"text": "Compound-complex"}],
+        "items": [
+          {"text": "Maya and Leo built a raft and painted it blue.", "bin": 0},
+          {"text": "The raft floated, but it leaked.", "bin": 1},
+          {"text": "The rain stopped; the sun came out.", "bin": 1},
+          {"text": "We waited until the bus arrived.", "bin": 2},
+          {"text": "When the storm passed, we went outside, and the sky was clear.", "bin": 3}
+        ],
+        "hints": ["For each sentence, count the clauses that could stand alone and the clauses that start with a word like when or until.", "Two subjects or two verbs can still make one clause. A semicolon can join two independent clauses."]
+      },
+      {
+        "type": "choose",
+        "say": "Which joining word shows that the second idea is a result of the first? The power went out, blank, we lit candles.",
+        "options": [{"text": "so"}, {"text": "but"}, {"text": "or"}],
+        "answer": 0,
+        "hints": ["Did the candles happen because of the power going out, in spite of it, or instead of it?", "But shows contrast and or shows a choice. Which word means therefore?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence shows that the fans cheered even though their team lost?",
+        "options": [{"text": "Because the team lost, the fans cheered."}, {"text": "The team lost, and the fans cheered."}, {"text": "Although the team lost, the fans cheered."}],
+        "answer": 2,
+        "hints": ["Which choice says the losing caused the cheering? Which just lists two facts?", "You need a word that shows contrast: one thing happened in spite of the other."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is compound-complex?",
+        "options": [{"text": "After the bell rang, students left, and the halls went quiet."}, {"text": "After the bell rang, students left."}, {"text": "Students left, and the halls went quiet."}],
+        "answer": 0,
+        "hints": ["A compound-complex sentence needs two independent clauses and at least one dependent clause.", "Count the clauses that could stand alone in each choice, then look for one that starts with after."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence makes winning the game the main idea?",
+        "options": [{"text": "Although we won the game, we were exhausted."}, {"text": "Although we were exhausted, we won the game."}, {"text": "We won the game; we were exhausted."}],
+        "answer": 1,
+        "hints": ["The main idea goes in the independent clause, the part that could stand alone.", "In which sentence is we won the game the part that is not attached to although?"]
+      },
+      {"type": "done", "say": "You named sentence types and chose them to show how ideas connect.", "offscreen": "Write one fact about your day two ways: once joined with but, and once with although. Which one sounds more important?"}
+    ]
+  }
+}

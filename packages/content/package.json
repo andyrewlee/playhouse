@@ -1,0 +1,32 @@
+{
+	"name": "@playhouse/content",
+	"version": "1.0.0",
+	"private": true,
+	"type": "module",
+	"main": "src/index.ts",
+	"types": "src/index.ts",
+	"exports": {
+		".": "./src/index.ts",
+		"./course.json": "./generated/course.json",
+		"./national/*": "./national/*",
+		"./app/*": "./generated/app/*",
+		"./screens": "./src/lib/screens.ts",
+		"./coverage": "./src/coverage.ts",
+		"./library": "./src/library.ts"
+	},
+	"scripts": {
+		"build": "bun run src/build.ts",
+		"standards-map": "bun run src/standards-map.ts",
+		"test": "bun test --timeout 60000 --parallel=2",
+		"typecheck": "effect-tsgo tsc --noEmit",
+		"convert": "bun run src/convert.ts",
+		"compare": "bun run src/compare-course.ts"
+	},
+	"dependencies": {
+		"@effect/platform-bun": "4.2.1",
+		"@playhouse/art": "workspace:*",
+		"@playhouse/curriculum": "workspace:*",
+		"effect": "4.2.1",
+		"yaml": "^2.9.1"
+	}
+}

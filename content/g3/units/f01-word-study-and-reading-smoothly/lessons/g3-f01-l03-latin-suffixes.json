@@ -1,0 +1,133 @@
+{
+  "id": "g3-f01-l03",
+  "order": 3,
+  "title": "Latin suffixes: -tion, -sion, -ment, -able, -ible and -ous",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.3.3.b", "RF.3.3.a"],
+  "objective": "Your child decodes words that end in common suffixes from Latin, reading each ending as one chunk: -tion says /shun/ (action), -sion says /zhun/ after a vowel (vision) and /shun/ after l, n or s (tension, mission), -ment says /ment/ (movement), -able and -ible say /uh-bul/ (washable, visible) and -ous says /us/ (famous). Your child also learns what each suffix means: -tion, -sion and -ment name an act or its result, -able and -ible mean can be, and -ous means full of.",
+  "objectiveChild": "I can read words that end in tion, sion, ment, able, ible and ous, and tell what the ending means.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Three or four labels with a Latin suffix word, such as a clothes tag that says machine washable",
+    "Index cards for ending cards and word cards, about 30",
+    "Four cups or bowls",
+    "A scrap of card for covering words",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "Latin", "meaning": "The language people spoke in ancient Rome. Many English word parts came from it."},
+    {"word": "chunk", "meaning": "A group of letters you read together as one part, like tion."},
+    {"word": "suffix", "meaning": "A word part added to the end of a word that changes its meaning, like able in washable."}
+  ],
+  "prerequisites": ["g3-f01-l02"],
+  "checks": [
+    {
+      "id": "g3-f01-l03-c1",
+      "prompt": "Write in a column: vacation, decision, movement, comfortable, famous. 'Read these words to me.'",
+      "lookFor": "All five read correctly, with each ending read as one chunk: va-ca-tion (shun), de-ci-sion (zhun), move-ment, com-fort-a-ble, fa-mous.",
+      "ifNotYet": "Make a card for each ending with its sound written under it (tion: shun, sion: zhun or shun, ment, able: uh-bul, ous: us). Your child covers the ending, reads the start, then reads the ending card and puts them together. Do four words a day for about a week.",
+      "standards": ["RF.3.3.b"],
+      "milestone": "Secure: 5 of 5, or 4 of 5 with a quick self-correction."
+    },
+    {
+      "id": "g3-f01-l03-c2",
+      "prompt": "Write: washable, dangerous, invention. 'Read each word and tell me what it means. Which part tells you?'",
+      "lookFor": "Washable means can be washed (able), dangerous means full of danger (ous), invention means something invented, or the act of inventing (tion).",
+      "ifNotYet": "Put the meaning on the back of each suffix card (can be, full of, the act or result of). Your child reads the word, flips the card and says the meaning with the base word. Practice three words a day.",
+      "standards": ["RF.3.3.a", "RF.3.3.b"],
+      "milestone": "Secure: all three read and explained without a hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-f01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Latin suffixes: -tion, -sion, -ment, -able, -ible and -ous",
+        "instructions_parent": "Read any sentence aloud. Your child reads each word (the bold word in a sentence) aloud and underlines the Latin suffix; for 5 to 8 they also write what the word means. For 9 and 10, say \"motion\", then \"famous\"; your child writes each word.",
+        "items": [
+          {"type": "oral", "text": "Ravi opens the map app. It says: Your **location**."},
+          {"type": "oral", "text": "confusion", "big": true},
+          {"type": "oral", "text": "Olu asked for **permission** to stay up for the meteor shower."},
+          {"type": "oral", "text": "agreement", "big": true},
+          {"type": "problem", "text": "Mei's package has a sticker: Fragile, **breakable**.", "answer": "box", "box_width": 3.4},
+          {"type": "problem", "text": "flexible", "answer": "box", "big": true, "box_width": 3.4},
+          {"type": "problem", "text": "Before the spelling bee, Adaeze felt **nervous**.", "answer": "box", "box_width": 3.4},
+          {"type": "problem", "text": "collection", "answer": "box", "big": true, "box_width": 3.4},
+          {"type": "problem", "text": "Spell the word your grown-up says.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Spell the word your grown-up says.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Some suffixes came into English from Latin, the language of ancient Rome. The ending t, i, o, n is one chunk that says shun. Act, shun. Action.", "show": [{"text": "act"}, {"text": "tion"}, {"text": "action"}]},
+      {
+        "type": "choose",
+        "say": "How do you say the ending of invention?",
+        "options": [{"text": "tee-on"}, {"text": "shun"}, {"text": "tie-on"}],
+        "answer": 1,
+        "hints": ["Say action. Listen to the end of it. Invention ends with the same letters.", "The letters t, i, o, n are read together as one chunk, not one letter at a time."]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the words by their ending.",
+        "bins": [{"text": "-tion"}, {"text": "-sion"}],
+        "items": [
+          {"text": "action", "bin": 0},
+          {"text": "vacation", "bin": 0},
+          {"text": "direction", "bin": 0},
+          {"text": "vision", "bin": 1},
+          {"text": "decision", "bin": 1},
+          {"text": "mission", "bin": 1}
+        ],
+        "hints": ["Look at the letter just before i, o, n. Is it a t or an s?", "Both endings can sound alike, so you have to look, not just listen."]
+      },
+      {
+        "type": "choose",
+        "say": "What does washable mean?",
+        "options": [{"text": "can be washed"}, {"text": "full of washing"}, {"text": "a person who washes"}],
+        "answer": 0,
+        "hints": ["Cover able. What word is left? Now think about what able means.", "A washable shirt can go in the washing machine. Which meaning fits?"]
+      },
+      {
+        "type": "choose",
+        "say": "The old bridge was dangerous. What does dangerous mean?",
+        "options": [{"text": "without danger"}, {"text": "the act of danger"}, {"text": "full of danger"}],
+        "answer": 2,
+        "hints": ["Cover ous. What word is left? What does the suffix ous mean?", "Ous means the same thing as ful does in helpful. Which meaning has that in it?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word names the act of deciding?",
+        "options": [{"text": "decide"}, {"text": "decision"}, {"text": "decided"}],
+        "answer": 1,
+        "hints": ["Which suffix names an act or a result?", "Decide and decided are things you do. Which word names the thing itself, the way action names the act of acting?"]
+      },
+      {
+        "type": "choose",
+        "say": "You can see the moon in the sky tonight. Is the moon visible or invisible?",
+        "options": [{"text": "visible"}, {"text": "invisible"}],
+        "answer": 0,
+        "hints": ["Ible means can be. Vis means see. What does the word without a prefix mean?", "The prefix in means not. If you can see the moon, is it not seen?"]
+      },
+      {
+        "type": "order",
+        "say": "Put the syllables of information in order.",
+        "items": [{"text": "in"}, {"text": "for"}, {"text": "ma"}, {"text": "tion"}],
+        "hints": ["Say information slowly and clap each part. Which part do you hear first?", "The prefix goes first, and the Latin ending goes last."]
+      },
+      {
+        "type": "build-word",
+        "say": "Spell action. Spell act, then the ending that says shun.",
+        "word": "action",
+        "letters": ["a", "c", "t", "i", "o", "n", "s", "h"],
+        "hints": ["The /shun/ sound at the end of action is not spelled s, h.", "Spell act. Then the shun chunk: t, i, o, n."]
+      },
+      {"type": "done", "say": "You can read Latin suffixes as chunks and tell what they mean! Now let's play away from the screen.", "offscreen": "Chunk hunt: look on a food box or a game box for a word that ends in tion, sion, ment, able, ible or ous. Read it to a grown-up and tell them what the ending means."}
+    ]
+  }
+}

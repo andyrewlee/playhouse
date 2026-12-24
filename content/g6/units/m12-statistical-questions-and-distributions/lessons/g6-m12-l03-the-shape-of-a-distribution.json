@@ -1,0 +1,152 @@
+{
+  "id": "g6-m12-l03",
+  "order": 3,
+  "title": "The shape of a distribution",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.SP.A.2", "MP3"],
+  "objective": "Your child describes the overall shape of a distribution with precise words: symmetric, skewed left or skewed right (named by the side of the long tail), one peak or more, clusters, gaps and outliers. They connect each shape to the real situation: a picnic's ages form two clusters with a gap because children came with their parents, and scores on an easy quiz pile up near the top with a tail toward the low scores.",
+  "objectiveChild": "I can describe the shape of a dot plot with words like symmetric, skewed, cluster, gap and outlier, and explain what causes it.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Two dice and a cup",
+    "Long strips of paper for number lines",
+    "A marker",
+    "An index card",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "peak", "meaning": "The tallest stack of dots, where the data piles up most."},
+    {"word": "symmetric", "meaning": "A distribution whose left and right halves look about the same, like a mirror image."},
+    {"word": "skewed", "meaning": "A distribution with a long tail stretching out on one side. It is skewed right when the tail goes toward the bigger numbers and skewed left when the tail goes toward the smaller numbers."},
+    {"word": "cluster", "meaning": "A group of values bunched close together."},
+    {"word": "gap", "meaning": "A stretch of the number line with no data in it."},
+    {"word": "outlier", "meaning": "A value far away from the rest of the data."}
+  ],
+  "prerequisites": ["g6-m12-l02"],
+  "checks": [
+    {
+      "id": "g6-m12-l03-c1",
+      "prompt": "Show the ages of the 13 people at a family picnic: 6, 7, 8, 8, 9, 10, 12, 35, 36, 38, 40, 41, 44. Say: 'Make a dot plot from 0 to 50 and describe its shape. What might explain it?'",
+      "lookFor": "Two clusters, one from 6 to 12 and one from 35 to 44, with a big gap between 12 and 35. Your child explains it with the situation: children came with their parents, and no teenagers or young adults were there.",
+      "ifNotYet": "Point to the empty part of the number line and ask 'Why is no one here?' Then circle each group with your finger and ask 'Who could these people be?' Describe one dot plot with a gap or clusters a day for a week.",
+      "standards": ["6.SP.A.2", "MP3"],
+      "milestone": "Names the clusters and the gap and gives a reason from the situation."
+    },
+    {
+      "id": "g6-m12-l03-c2",
+      "prompt": "Show the number of pets in 20 homes on one street: 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 4, 5, 7. Say: 'Make a dot plot. Is it symmetric, skewed left or skewed right? How do you know?'",
+      "lookFor": "Skewed right. The peak is at 1 on the left side and a long tail stretches to the right, toward 7. Your child names the skew by the side of the tail, not the side of the peak.",
+      "ifNotYet": "Trace the dot plot's outline with a finger from left to right. Ask 'Where is it tall? Which way does the thin part stretch?' Remind your child that the skew is named for the tail. Plot one skewed data set a day for a week.",
+      "standards": ["6.SP.A.2"],
+      "milestone": "Says skewed right with a reason about the tail."
+    },
+    {
+      "id": "g6-m12-l03-c3",
+      "prompt": "Show the weights in pounds of 8 pumpkins from one garden: 8, 9, 9, 10, 10, 11, 12, 31. Say: 'Is there an outlier? What might explain it?'",
+      "lookFor": "31 pounds is an outlier, far from the rest (8 to 12). Possible reasons: a different kind of pumpkin, a mistake in weighing or writing it down, or one pumpkin that grew in a better spot.",
+      "ifNotYet": "Plot the weights and ask 'Is any dot far from the others? How far?' Then ask 'Could someone have made a mistake writing it down? How could we check?' Look for the outlier in one small data set a day for a week.",
+      "standards": ["6.SP.A.2", "MP3"],
+      "milestone": "Finds the outlier and gives a sensible reason, without help."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m12-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The shape of a distribution",
+        "instructions_parent": "For problems 1 to 4, your child draws the dot plot on the number line first, then describes the shape. Shape words to use: symmetric, skewed left, skewed right, peak, cluster, gap and outlier.",
+        "items": [
+          {"type": "problem", "text": "Plot 3, 4, 4, 5, 5, 5, 6, 6, 7. Describe the shape.", "answer": "lines", "lines": 1, "visual": [{"kind": "array", "rows": 3, "cols": 0}, {"kind": "line-plot", "from": 2, "to": 8, "xs": []}]},
+          {"type": "problem", "text": "Eleven people at the Pine Street bus stop wrote down how many minutes they waited: 1, 1, 2, 2, 2, 3, 3, 4, 6, 9, 15. Describe the shape.", "answer": "lines", "lines": 1, "visual": [{"kind": "array", "rows": 3, "cols": 0}, {"kind": "line-plot", "from": 0, "to": 16, "xs": []}]},
+          {"type": "problem", "text": "The ages in years of the 12 people at a swim lesson are 5, 5, 6, 6, 6, 7, 7, 30, 32, 34, 35, 38. Describe the shape and explain what might cause it.", "answer": "lines", "lines": 2, "visual": [{"kind": "array", "rows": 3, "cols": 0}, {"kind": "line-plot", "from": 0, "to": 40, "xs": [], "step": 1, "label_every": 5}]},
+          {"type": "problem", "text": "Scores out of 20 on Mr. Abara's easy spelling test: 20, 20, 19, 20, 18, 19, 20, 12, 19, 17, 20, 18. Describe the shape.", "answer": "lines", "lines": 1, "visual": [{"kind": "array", "rows": 4, "cols": 0}, {"kind": "line-plot", "from": 10, "to": 20, "xs": []}]},
+          {"type": "problem", "text": "Is there an outlier in problem 4? Which value?", "answer": "box"},
+          {"type": "problem", "text": "Predict the shape for \"How many brothers and sisters does each student in a big school have?\" Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Predict the shape for \"How tall is each adult in a big city?\" Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Sketch a dot plot with a gap, and tell a story about the data that explains the gap.", "answer": "lines", "work": 1.1, "lines": 2},
+          {"type": "problem", "text": "Noor says, \"This data is skewed left because the peak is on the left.\" What would you tell Noor?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "In the pumpkin data (8, 9, 9, 10, 10, 11, 12, 31), suppose the 31 was a mistake and should have been 13. How does the shape change?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Words for shape: symmetric, skewed, peak, cluster, gap and outlier. A skew is named for the side of its long tail.", "show": [{"text": "Symmetric: both sides match"}, {"text": "Skewed right: long tail toward bigger numbers"}, {"text": "Cluster, gap, outlier"}]},
+      {
+        "type": "choose",
+        "say": "Ages of 13 people at a family picnic: 6, 7, 8, 8, 9, 10, 12, 35, 36, 38, 40, 41, 44. Which describes the shape?",
+        "options": [{"text": "Symmetric, with one peak in the middle"}, {"text": "One cluster with no gaps"}, {"text": "Two clusters with a big gap between them"}],
+        "answer": 2,
+        "hints": [
+          "Picture the dot plot from 0 to 50. Is there a long stretch with no dots at all?",
+          "Look at the ages from 13 to 34. How many people are there? What does that make between the two groups?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why might the picnic ages make two groups with a gap?",
+        "options": [{"text": "The picnic had more people than usual."}, {"text": "Children came with their parents, and no teenagers or young adults came."}, {"text": "Someone wrote the ages down wrong."}],
+        "answer": 1,
+        "hints": [
+          "Who could the people aged 6 to 12 be? Who could the people aged 35 to 44 be?",
+          "A gap means no one of those ages was there. Which choice explains who was there and who wasn't?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Scores out of 10 on an easy quiz: 3, 5, 7, 7, 8, 8, 8, 8, 9, 9, 9, 9, 9, 9, 10, 10, 10, 10, 10. Which describes the shape?",
+        "options": [{"text": "Skewed left: the dots pile up near the top scores, with a long tail toward the low scores."}, {"text": "Skewed right: the peak is on the right, so it is skewed right."}, {"text": "Symmetric: both sides look the same."}],
+        "answer": 0,
+        "hints": [
+          "Where do the dots pile up? Which way does the thin part stretch out?",
+          "A skew is named for the side of the long tail, not the side of the peak. Which side is the tail on?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each data set by the shape you would expect.",
+        "bins": [{"text": "Symmetric"}, {"text": "Skewed right"}, {"text": "Skewed left"}],
+        "items": [
+          {"text": "Bean plant heights: most near 10 cm, about as many a little taller as a little shorter", "bin": 0},
+          {"text": "Pets per home: most homes have 0, 1 or 2, and a few have 5 or more", "bin": 1},
+          {"text": "Scores on an easy quiz: most near the top score, and a few much lower", "bin": 2},
+          {"text": "Minutes waiting for a bus: usually 1 to 3, and once in a while 15", "bin": 1},
+          {"text": "Lengths of newborn babies: most near 20 inches, about as many a bit longer as a bit shorter", "bin": 0}
+        ],
+        "hints": [
+          "For each one, where would the dots pile up? Would a few values stretch far out on one side?",
+          "If the few far values are big numbers, the tail goes right. If they are small numbers, the tail goes left. If both sides match, it's symmetric."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Pumpkin weights in pounds: 8, 9, 9, 10, 10, 11, 12, 31. Which value is an outlier?",
+        "options": [{"text": "12 pounds"}, {"text": "8 pounds"}, {"text": "31 pounds"}],
+        "answer": 2,
+        "hints": [
+          "Most of the weights are close together. Which ones are they?",
+          "An outlier is far from all the others. Which weight is a long way from its nearest neighbor?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A dot plot has its peak near the left end and a long, thin tail stretching to the right. What is its shape?",
+        "options": [{"text": "Skewed right"}, {"text": "Skewed left"}, {"text": "Symmetric"}],
+        "answer": 0,
+        "hints": [
+          "Which side is the long tail on?",
+          "The skew is named for the tail. The tail here stretches toward the bigger numbers."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You described shapes with symmetric, skewed, clusters, gaps and outliers, and explained what causes them.",
+        "offscreen": "Guess the shape of the ages of everyone at a playground on a weekday morning. Why?"
+      }
+    ]
+  }
+}

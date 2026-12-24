@@ -1,0 +1,41 @@
+# Unit check: Factors, multiples and patterns
+
+## How to run the check
+
+Do the check after lesson 6, on a day when your child is rested. It takes about 25 minutes, one-on-one, and can be split over two days.
+
+- Call it a game: "Let's see what you know about factors and patterns."
+- Have a hundred chart, 40 counters, 20 toothpicks, paper and a pencil on the table. Your child may use any of them, but not a multiplication chart.
+- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
+- Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the proof or reason the item asks for) or **Not yet**.
+- Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains their thinking.
+- Play the items in the order below. It mixes the skills on purpose.
+- **Ready to move on:** 6 or more of 8 marked Got it, and no standard with two or more of its items marked Not yet. For any standard that is not there yet, use the "if not yet" game in that item for about a week, then check just that standard again on a new day.
+
+## The check
+
+1. **Every factor pair (4.OA.B.4).** "Find all the factor pairs of 24. How do you know you have them all?" **Answer:** 1 × 24, 2 × 12, 3 × 8, 4 × 6; stop after 6 because the next number to try is as big as the last partner
+2. **A pattern from a rule (4.OA.C.5).** "Use the rule start at 3, add 7. Write the first six numbers." **Answer:** 3, 10, 17, 24, 31, 38
+3. **Multiples (4.OA.B.4).** "Is 72 a multiple of 8? Is 74 a multiple of 4? Show the fact that proves each answer." **Answer:** yes, 8 × 9 = 72; no, 4 × 18 is 72 and 4 × 19 is 76
+4. **Prime or composite (4.OA.B.4).** "Is 47 prime or composite? Is 57? Prove each one." **Answer:** 47 is prime (2, 3, 5 and 7 are not factors); 57 is composite, 3 × 19
+5. **A feature the rule doesn't say (4.OA.C.5).** "Use the rule start at 2, add 5. Write six numbers. Tell me something the rule doesn't say, and why it happens." **Answer:** 2, 7, 12, 17, 22, 27; they go even, odd, even, odd because adding an odd number switches odd and even (the ones digits also go 2, 7, 2, 7)
+6. **A shape pattern (4.OA.C.5).** Build toothpick triangles in a row that share sides: 3, 5 and 7 toothpicks for 1, 2 and 3 triangles. "What is the rule? How many toothpicks for 6 triangles?" **Answer:** start at 3, add 2; 13 toothpicks
+7. **Mixed: a pattern of multiples (4.OA.B.4, 4.OA.C.5).** "Use the rule start at 4, add 4. Write the first eight numbers. Are they all multiples of 4? Will 50 ever be in this pattern? Why or why not?" **Answer:** 4, 8, 12, 16, 20, 24, 28, 32; yes; no, because 50 is not a multiple of 4 (4 × 12 = 48, 4 × 13 = 52)
+8. **Mixed: primes in a pattern (4.OA.B.4, 4.OA.C.5).** Write 5, 11, 17, 23, 29, 35. "The rule is start at 5, add 6. Which of these numbers are prime? What else do you notice that the rule doesn't say?" **Answer:** 5, 11, 17, 23 and 29 are prime, 35 is composite (5 × 7); all the numbers are odd, because adding an even number keeps odd numbers odd
+
+## Record sheet
+
+Date: ____________
+
+| Item | Standard | Answer | Got it, Almost or Not yet | Notes |
+| --- | --- | --- | --- | --- |
+| 1 | 4.OA.B.4 | 1 × 24, 2 × 12, 3 × 8, 4 × 6 | | |
+| 2 | 4.OA.C.5 | 3, 10, 17, 24, 31, 38 | | |
+| 3 | 4.OA.B.4 | yes 8 × 9; no for 74 | | |
+| 4 | 4.OA.B.4 | 47 prime; 57 = 3 × 19 | | |
+| 5 | 4.OA.C.5 | even, odd switching, and why | | |
+| 6 | 4.OA.C.5 | start at 3, add 2; 13 | | |
+| 7 | 4.OA.B.4, 4.OA.C.5 | multiples of 4; 50 never | | |
+| 8 | 4.OA.B.4, 4.OA.C.5 | 35 composite; all odd | | |
+
+**Total Got it:** ______ of 8

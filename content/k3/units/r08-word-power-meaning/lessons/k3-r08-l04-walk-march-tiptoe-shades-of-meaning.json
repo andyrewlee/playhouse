@@ -1,0 +1,205 @@
+{
+  "id": "k3-r08-l04",
+  "order": 4,
+  "title": "Walk, march, tiptoe: shades of meaning",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 30,
+  "standards": ["L.K.5.d"],
+  "objective": "Your child acts out and explains the differences among verbs for the same general action: ways to walk (walk, march, tiptoe, stomp, strut, prance, stroll, creep, dash), and on day 2 ways to eat (nibble, munch, gobble) and to say (whisper, say, shout), and they pick the best word for a situation ('Tiptoe, so you don't wake the baby').",
+  "objectiveChild": "I can act out words that are almost the same, like walk, march, tiptoe and stomp, and tell how they are different.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Read-aloud 'The Parade of Feet' (in this lesson)",
+    "Shades-of-meaning action cards",
+    "Teddy or another stuffed animal",
+    "A doll or second stuffed animal to be the sleeping baby",
+    "A dish towel",
+    "A hallway or open floor space",
+    "A pillow",
+    "A few crackers or grapes for the eating words on day 2",
+    "Optional picture book: Hop Jump by Ellen Stoll Walsh"
+  ],
+  "manipulatives": ["k3-pr-word-meaning-cards"],
+  "vocabulary": [
+    {"word": "march", "meaning": "Walk with strong, even steps, knees up, like in a parade."},
+    {"word": "tiptoe", "meaning": "Walk very quietly on the tips of your toes."},
+    {"word": "stomp", "meaning": "Walk with loud, heavy steps."},
+    {"word": "strut", "meaning": "Walk proudly with your chest puffed out, showing off."},
+    {"word": "prance", "meaning": "Walk with happy, bouncy, high steps."},
+    {"word": "stroll", "meaning": "Walk slowly and easily, taking your time."}
+  ],
+  "checks": [
+    {
+      "id": "k3-r08-l04-c1",
+      "prompt": "'Show me march.'",
+      "lookFor": "Even, strong steps, knees up.",
+      "ifNotYet": "Play Parade again with only three words, then add one new word each day this week.",
+      "standards": ["L.K.5.d"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-r08-l04-c2",
+      "prompt": "'Show me tiptoe. How is it different from stomp?'",
+      "lookFor": "Quiet on toes; stomp is loud and heavy.",
+      "ifNotYet": "Play Parade again with only three words, then add one new word each day this week.",
+      "standards": ["L.K.5.d"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-r08-l04-c3",
+      "prompt": "'You are a king in a parade, feeling proud. How do you walk?'",
+      "lookFor": "strut (or march)",
+      "ifNotYet": "Play Parade again with only three words, then add one new word each day this week.",
+      "standards": ["L.K.5.d"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-r08-l04-c4",
+      "prompt": "'How is nibble different from gobble?'",
+      "lookFor": "Nibble is tiny, slow bites; gobble is eating fast, all at once.",
+      "ifNotYet": "Play Parade again with only three words, then add one new word each day this week.",
+      "standards": ["L.K.5.d"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r08-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Ways to Walk",
+        "instructions_parent": "Read each direction to your child and name the pictures. For the matching item, read each walking word, act it out together, then they draw a line to the animal from the story that moved that way. For the circling item, they circle every animal that would stomp. For the drawings, read the direction and let them tell you about their picture using the word.",
+        "items": [
+          {
+            "type": "match-lines",
+            "prompt": "Who moved this way in the parade?",
+            "left": ["stomped", "marched", "tiptoed", "strolled"],
+            "right": ["pic:cat", "pic:turtle", "pic:elephant", "pic:ant"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the animals that would stomp, not tiptoe.",
+            "pictures": ["big-elephant", "small-mouse", "dinosaur", "butterfly", "bear"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw yourself tiptoeing past a sleeping puppy.",
+            "lines": 0
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw a mouse nibbling and a dog gobbling. Tell me how they are different.",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-word-meaning-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Listen to the word. Tap the animal that moved that way. Who stomped with big, heavy feet? Who stomped?",
+        "options": [{"picture": "elephant"}, {"picture": "cat"}, {"picture": "ant"}],
+        "answer": 0,
+        "hints": [
+          "Act it out. Was it loud and heavy, or quiet?",
+          "Which animal is big and heavy? Which is small and quiet?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Who marched in a straight line, left, right, left, right? Who marched?",
+        "options": [{"picture": "turtle"}, {"picture": "ant"}, {"picture": "horse"}],
+        "answer": 1,
+        "hints": [
+          "Act it out. Was it loud and heavy, or quiet?",
+          "Which animal is big and heavy? Which is small and quiet?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Who strolled slowly, looking at the flowers? Who strolled?",
+        "options": [{"picture": "turtle"}, {"picture": "fox"}, {"picture": "elephant"}],
+        "answer": 0,
+        "hints": [
+          "Act it out. Was it loud and heavy, or quiet?",
+          "Which animal is big and heavy? Which is small and quiet?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Who tiptoed, quiet as a feather? Who tiptoed?",
+        "options": [{"picture": "elephant"}, {"picture": "chicken"}, {"picture": "cat"}],
+        "answer": 2,
+        "hints": [
+          "Act it out. Was it loud and heavy, or quiet?",
+          "Which animal is big and heavy? Which is small and quiet?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to the story. Tap the best word. The baby is sleeping. You walk past very quietly. You...",
+        "options": [{"text": "stomp"}, {"text": "tiptoe"}, {"text": "march"}],
+        "answer": 1,
+        "hints": ["Should it be loud or quiet?", "Should it be fast or slow?"]
+      },
+      {
+        "type": "choose",
+        "say": "You are mad because it is bedtime. You walk with loud, heavy steps. You...",
+        "options": [{"text": "stomp"}, {"text": "stroll"}, {"text": "tiptoe"}],
+        "answer": 0,
+        "hints": ["Should it be loud or quiet?", "Should it be fast or slow?"]
+      },
+      {
+        "type": "choose",
+        "say": "The mouse takes tiny little bites of cheese. The mouse...",
+        "options": [{"text": "gobbles"}, {"text": "nibbles"}, {"text": "munches"}],
+        "answer": 1,
+        "hints": ["Should it be loud or quiet?", "Should it be fast or slow?"]
+      },
+      {
+        "type": "choose",
+        "say": "You are in the library and want to tell a secret. You...",
+        "options": [{"text": "shout"}, {"text": "whisper"}, {"text": "sing"}],
+        "answer": 1,
+        "hints": ["Should it be loud or quiet?", "Should it be fast or slow?"]
+      },
+      {
+        "type": "order",
+        "say": "Put these from slowest to fastest. The app will read each word.",
+        "items": [
+          {"text": "creep"},
+          {"picture": "walk", "text": "walk"},
+          {"picture": "run", "text": "run"}
+        ],
+        "hints": ["Act each one out. Which is the slowest?", "Which is the fastest?"]
+      },
+      {
+        "type": "order",
+        "say": "Put these from slowest to fastest. The app will read each word.",
+        "items": [{"text": "stroll"}, {"text": "jog"}, {"text": "dash"}],
+        "hints": ["Act each one out. Which is the slowest?", "Which is the fastest?"]
+      },
+      {
+        "type": "order",
+        "say": "Put these from slowest to fastest. The app will read each word.",
+        "items": [{"text": "whisper"}, {"text": "say"}, {"text": "shout"}],
+        "hints": ["Act each one out. Which is the slowest?", "Which is the fastest?"]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Tell how the words are different. How is marching different from walking?"
+      },
+      {"type": "say-aloud", "say": "How is nibbling different from gobbling?"},
+      {"type": "say-aloud", "say": "Tell me a time you might tiptoe."},
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Parade: Play music. Hold up an action card and call it out: everyone moves that way across the room. When the music stops, freeze. Switch cards. Let your child be the parade leader and call the words for you."
+      }
+    ]
+  }
+}

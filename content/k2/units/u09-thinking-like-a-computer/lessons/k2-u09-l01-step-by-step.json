@@ -1,0 +1,138 @@
+{
+  "id": "k2-u09-l01",
+  "order": 1,
+  "title": "Step by Step",
+  "strand": "math",
+  "domain": "computing",
+  "standards": ["PK.CS", "K.G.A.1"],
+  "skills": ["geo-position-words", "lv-prepositions"],
+  "foundations": ["ELOF P-MATH 10", "ELOF P-ATL 6"],
+  "objective": "I can give and follow steps one at a time, in order, to get somewhere or make something.",
+  "objectiveChild": "I can give and follow steps one at a time, in order, to get somewhere or make something.",
+  "durationMin": 16,
+  "sessions": 3,
+  "materials": [
+    "bread",
+    "a spread such as jam or butter",
+    "a butter knife or spoon",
+    "a toy rabbit or any small toy",
+    "a carrot or a paper \"carrot\"",
+    "masking tape or 9 sheets of paper for a floor grid",
+    "a cushion to be a rock"
+  ],
+  "manipulatives": ["position-cards", "story-cards"],
+  "vocabulary": ["step", "plan", "first, next, last", "robot", "forward, down, up, around, next to"],
+  "review": ["k2-u03-l08", "k2-u03-l09", "k2-u04-l04"],
+  "checks": [
+    {
+      "id": "k2-u09-l01-check",
+      "prompt": "\"Give me the steps to get the rabbit to the carrot. Say them all, then I'll do them.\"",
+      "lookFor": "gives 3 or more single steps in order that reach the goal, or fixes one step after watching the plan run.",
+      "ifNotYet": "Almost: gives steps one at a time while the rabbit moves, but not a whole plan first.\nNot yet: names only the goal or a single step. Go back to 2-step paths and sandwich steps for a few days.",
+      "standards": ["PK.CS", "K.G.A.1"],
+      "ifEasy": "Longer paths: make a 4 by 4 grid with two rocks. Your child plans 5 or 6 steps.",
+      "milestone": "Gives a grown-up 3 or more spoken steps in the right order to reach a spot or make a snack, and follows a 3-step plan on the app's rabbit grid, on 2 different days, in 2 formats (floor grid and app)."
+    }
+  ],
+  "printablePdfs": ["printables/u09/k2-u09-l01.pdf"],
+  "printableSpec": {
+    "page_title": "Step by Step",
+    "instructions_for_parent": "Read each line aloud. For the sandwich, your child cuts out the cards and puts them in order, saying 'first, next, last'. For the rabbit, your child draws the path one square at a time.",
+    "sections": [
+      {"type": "text", "text": "A robot does one step at a time, in order."},
+      {
+        "type": "sequence_cards",
+        "prompt": "Put the sandwich steps in order.",
+        "steps": [
+          {"caption": "Get bread", "picture": "bread"},
+          {"caption": "Spread it", "picture": "spoon"},
+          {"caption": "Eat it", "picture": "sandwich"}
+        ]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Getting dressed: circle what goes on first.",
+        "pictures": ["sock", "shoe", "hat"],
+        "answer": ["sock"]
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Draw 3 squares in a row. Put a rabbit in the first and a carrot in the last. Draw an arrow for each hop.",
+        "lines": 0
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Robots follow steps, one at a time, in order.",
+        "show": {"picture": "robot"}
+      },
+      {
+        "type": "order",
+        "say": "Put the jam sandwich steps in order.",
+        "hints": ["What do you need before you can put on jam?"],
+        "items": [
+          {"picture": "bread", "text": "get bread"},
+          {"picture": "jam", "text": "put on jam"},
+          {"picture": "eat", "text": "eat it"}
+        ]
+      },
+      {
+        "type": "show",
+        "say": "The rabbit hops one square for each arrow.",
+        "show": {"picture": "rabbit"}
+      },
+      {
+        "type": "program",
+        "say": "Help the rabbit hop to the carrot. Tap the arrows, then Go.",
+        "hints": ["How many squares away is the carrot? Count them."],
+        "grid": {"size": 3, "start": {"row": 0, "col": 0}, "goal": {"row": 0, "col": 2}}
+      },
+      {
+        "type": "program",
+        "say": "Now the carrot is down at the bottom. Plan the hops.",
+        "hints": ["Is the carrot above the rabbit or below it?"],
+        "grid": {"size": 3, "start": {"row": 0, "col": 0}, "goal": {"row": 2, "col": 0}}
+      },
+      {
+        "type": "choose",
+        "say": "Socks go on first. What goes on next?",
+        "hints": ["What do you wear on your feet over your socks?"],
+        "options": [{"picture": "shoe"}, {"picture": "bed"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Teddy put shoes on first, then socks. Is Teddy right?",
+        "hints": ["Can socks go on over shoes?"],
+        "options": [{"picture": "thumbs-up"}, {"picture": "no-sign"}],
+        "answer": 1
+      },
+      {
+        "type": "program",
+        "say": "Rocks are in the way! Plan a path around them.",
+        "hints": ["Which way can the rabbit go without bumping a rock?"],
+        "grid": {
+          "size": 3,
+          "start": {"row": 0, "col": 0},
+          "goal": {"row": 2, "col": 2},
+          "rocks": [{"row": 0, "col": 1}, {"row": 1, "col": 1}]
+        }
+      },
+      {
+        "type": "program",
+        "say": "Help the rabbit hop up to the carrot.",
+        "hints": ["Where is the carrot: up or down? How many hops?"],
+        "grid": {"size": 4, "start": {"row": 3, "col": 0}, "goal": {"row": 0, "col": 0}}
+      },
+      {
+        "type": "say-aloud",
+        "say": "Now be a robot! Ask a grown-up for steps, and follow them one at a time."
+      },
+      {"type": "done", "say": "You planned your steps in order, one at a time."}
+    ]
+  }
+}

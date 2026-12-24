@@ -1,0 +1,175 @@
+{
+  "id": "g3-m03-l01",
+  "order": 1,
+  "title": "Fast facts with 0, 1, 2, 5 and 10",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.OA.C.7", "MP7"],
+  "objective": "Your child learns quick ways to find every fact with a factor of 0, 1, 2, 5 or 10: the 2s are doubles, the 10s are tens, the 5s are half of the 10s, times 1 keeps a number the same and times 0 makes 0. They use each fact to divide too (45 ÷ 5 = 9 because 5 × 9 = 45), aiming for an answer in about 3 seconds.",
+  "objectiveChild": "I can answer my 0, 1, 2, 5 and 10 facts fast and use them to divide.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "10 dimes",
+    "10 nickels",
+    "20 pennies",
+    "A times table chart drawn on paper, with 1 to 10 across the top and down the side",
+    "Index cards for fact cards",
+    "9 small cups",
+    "A colored pencil",
+    "Sticky notes",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "factor", "meaning": "One of the numbers you multiply. In 5 × 8 = 40, the factors are 5 and 8."},
+    {"word": "product", "meaning": "The answer to a multiplication. In 5 × 8 = 40, the product is 40."},
+    {"word": "double", "meaning": "Two of the same number. Double 7 is 7 + 7, which is 14, and it is the same as 2 × 7."},
+    {"word": "fluent", "meaning": "Quick and sure. You know the answer, or can find it in a few seconds, without counting on your fingers."}
+  ],
+  "prerequisites": ["g3-m02-l05", "g3-m01-l06"],
+  "checks": [
+    {
+      "id": "g3-m03-l01-c1",
+      "prompt": "Say: 'What is 5 × 8? How did you find it so fast?'",
+      "lookFor": "40 in about 3 seconds, with a reason such as '10 × 8 is 80, and half of 80 is 40' or 'I counted by 5s'.",
+      "ifNotYet": "Practice the 5s for a week by finding the 10s fact first and halving it, with counters for any your child is unsure of. Then ask again.",
+      "standards": ["3.OA.C.7"],
+      "milestone": "All checks right on one day, each answer in about 3 seconds."
+    },
+    {
+      "id": "g3-m03-l01-c2",
+      "prompt": "Write 18 ÷ 2, 70 ÷ 10 and 35 ÷ 5. Say: 'Find each one and tell me the times fact you thought of.'",
+      "lookFor": "9 because 2 × 9 = 18, 7 because 10 × 7 = 70, and 7 because 5 × 7 = 35.",
+      "ifNotYet": "Play Fact Card Flip (in this lesson's hands-on activities) for a week, saying the division that goes with each card. Then ask again.",
+      "standards": ["3.OA.C.7"],
+      "milestone": "All checks right on one day, each answer in about 3 seconds."
+    },
+    {
+      "id": "g3-m03-l01-c3",
+      "prompt": "Say: 'What is 9 × 1? What is 9 × 0? What is 2 × 8?'",
+      "lookFor": "9, 0 and 16, each in about 3 seconds. Your child can say why 9 × 0 is 0: 9 groups with nothing in them.",
+      "ifNotYet": "Act out times 1 and times 0 with cups and counters (9 cups with 1 in each, 9 empty cups) a few times this week, then ask again.",
+      "standards": ["3.OA.C.7"],
+      "milestone": "All checks right on one day, each answer in about 3 seconds."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m03-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Fast facts with 0, 1, 2, 5 and 10",
+        "instructions_parent": "Read the story problems aloud if that helps. Your child fills in each box, and for the divisions also fills in the times fact that gives the answer. Coins on the table are fine for any problem.",
+        "items": [
+          {"type": "equation", "text": "Kenji has 6 pairs of socks. How many socks is that?", "expression": "2 × 6 = ___"},
+          {"type": "equation", "expression": "10 × 4 = ___"},
+          {"type": "equation", "text": "Amara has 9 nickels. How many cents does she have?", "expression": "5 × 9 = ___"},
+          {"type": "equation", "expression": "8 × 1 = ___"},
+          {"type": "equation", "text": "There are 7 plates and no cookies on any of them. How many cookies?", "expression": "7 × 0 = ___"},
+          {"type": "equation", "expression": "2 × 9 = ___"},
+          {"type": "equation", "text": "How many nickels make 30 cents?", "expressions": ["30 ÷ 5 = ___", "5 × ___ = 30"]},
+          {"type": "equation", "expressions": ["18 ÷ 2 = ___", "2 × ___ = 18"]},
+          {"type": "equation", "expressions": ["60 ÷ 10 = ___", "10 × ___ = 60"]},
+          {"type": "problem", "text": "Rosa says 5 × 7 = 30 and 9 × 0 = 9. Is Rosa right? Fix each one and tell how you know.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "The 5s are half of the 10s. 10 × 6 is 60, so 5 × 6 is 30.", "show": {"text": "10 × 6 = 60, so 5 × 6 = 30"}},
+      {
+        "type": "equation",
+        "say": "What is 5 × 8?",
+        "a": 5,
+        "b": 8,
+        "op": "×",
+        "options": [13, 40, 45],
+        "answer": 40,
+        "hints": [
+          "Count by 5s, and hold up a finger for each 5. Stop at 8 fingers.",
+          "10 × 8 is 80. The 5s are half of the 10s. What is half of 80?"
+        ],
+        "praise": "You used a 10s fact to find a 5s fact."
+      },
+      {
+        "type": "equation",
+        "say": "The 2s are doubles. What is 2 × 7?",
+        "a": 2,
+        "b": 7,
+        "op": "×",
+        "options": [9, 14, 27],
+        "answer": 14,
+        "hints": [
+          "2 groups of 7 is the same as 7 and 7. What is double 7?",
+          "Start at 7 and count on 7 more: 8, 9, 10. Keep going."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 10 × 9?",
+        "a": 10,
+        "b": 9,
+        "op": "×",
+        "options": [19, 90, 109],
+        "answer": 90,
+        "hints": [
+          "10 groups of 9 is the same as 9 groups of 10. How many tens is that?",
+          "Count by tens, 9 times: 10, 20, 30. Keep going."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which fact has a product of 0?",
+        "options": [{"text": "6 × 1"}, {"text": "6 × 0"}, {"text": "6 + 0"}],
+        "answer": 1,
+        "hints": [
+          "Think of 6 groups with nothing in each group. How many things are there?",
+          "Times 1 keeps a number the same, and adding 0 keeps it the same too. Which fact is left?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "45 ÷ 5 = ? Think: 5 times what makes 45?",
+        "a": 45,
+        "b": 5,
+        "op": "÷",
+        "options": [8, 9, 40],
+        "answer": 9,
+        "hints": [
+          "Count by 5s to 45, and keep track of how many 5s you say.",
+          "5 × 10 is 50. 45 is one 5 less than 50. How many 5s is that?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "70 ÷ 10 = ? Think: 10 times what makes 70?",
+        "a": 70,
+        "b": 10,
+        "op": "÷",
+        "options": [7, 60, 80],
+        "answer": 7,
+        "hints": [
+          "70 is a number of tens. How many tens are in 70?",
+          "Count by tens to 70 and hold up a finger for each ten."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy says 5 × 6 = 35. What is 5 × 6 really?",
+        "options": [{"numeral": 11}, {"numeral": 30}, {"numeral": 35}],
+        "answer": 1,
+        "hints": [
+          "Count by 5s, and hold up a finger for each 5. Stop at 6 fingers.",
+          "10 × 6 is 60. The 5s are half of the 10s. What is half of 60?"
+        ],
+        "praise": "You checked Teddy's fact instead of trusting it."
+      },
+      {
+        "type": "done",
+        "say": "You found 0, 1, 2, 5 and 10 facts fast, and used them to divide.",
+        "offscreen": "Make a fact card for each 5s fact, with the fact on one side and the product on the other. Quiz a grown-up, then let them quiz you."
+      }
+    ]
+  }
+}

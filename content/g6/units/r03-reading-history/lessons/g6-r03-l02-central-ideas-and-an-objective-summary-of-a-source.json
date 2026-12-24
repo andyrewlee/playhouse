@@ -1,0 +1,163 @@
+{
+  "id": "g6-r03-l02",
+  "order": 2,
+  "title": "Central ideas and an objective summary of a source",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RH.6-8.2", "RH.6-8.10"],
+  "objective": "Your child determines the central ideas of a secondary source about the Silk Road and of a short primary source in the style of a merchant's letter, and writes an accurate summary of each that keeps out what they already knew and their own opinions. They also start a History reading log: reading history texts of grade 6 to 8 difficulty on their own three times a week, stopping to say each section's idea and logging what they read.",
+  "objectiveChild": "I can find the central idea of a history source, summarize it without adding my own opinions or outside facts, and keep a log of the history I read on my own.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The article Threads Across a Continent and the merchant's letter, printed in large type",
+    "A globe, a world map or an atlas page with Asia and Europe",
+    "Sticky notes",
+    "A red pencil",
+    "A notebook or sheets of paper for the History reading log",
+    "A history book of grade 6 to 8 difficulty for reading alone, from the library",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "central idea", "meaning": "The most important point a whole text makes, the one all its sections build."},
+    {"word": "objective summary", "meaning": "A short retelling of a source's main points in your own words, with no opinions and nothing from outside the source."},
+    {"word": "prior knowledge", "meaning": "What you already knew before you read. True or not, it isn't part of the source."},
+    {"word": "caravan", "meaning": "A group of traders and animals traveling together for safety."},
+    {"word": "oasis", "meaning": "A place in a desert with water, where plants grow and towns can stand."},
+    {"word": "merchant", "meaning": "A person who buys and sells goods to make a living."}
+  ],
+  "prerequisites": ["g6-r03-l01", "g6-r02-l02"],
+  "checks": [
+    {
+      "id": "g6-r03-l02-c1",
+      "prompt": "Ask: 'What is the central idea of the article? Then tell me one sentence you would leave out of a summary, and why.'",
+      "lookFor": "A central idea that covers the whole article, such as: a web of routes connected distant peoples for over a thousand years and carried ideas, inventions and disease along with goods. A sentence to leave out because it is an opinion (\"it was amazing\") or comes from outside the article (\"Marco Polo went there\").",
+      "ifNotYet": "Lay out the section headlines and ask 'Which idea fits every one?' Then read a summary aloud sentence by sentence, asking 'Can you point to it in the text?'",
+      "standards": ["RH.6-8.2"],
+      "milestone": "Determines the central idea of a source and summarizes it apart from prior knowledge and opinions."
+    },
+    {
+      "id": "g6-r03-l02-c2",
+      "prompt": "Ask your child to read Ideas on the move aloud on their own, stopping once to say what they have read so far, then to fill in a log line for it.",
+      "lookFor": "Reads with help on no more than two or three words, stops to say the idea in a sentence, and fills in a complete log line with a central idea such as: religions, the skill of making paper and letters traveled with the traders.",
+      "ifNotYet": "Read the section together first, then have your child reread it alone. Keep the log going with shorter readings, about 10 minutes, and read one section of each new book together before your child goes on alone.",
+      "standards": ["RH.6-8.10"],
+      "milestone": "Reads a grade 6 to 8 history text independently and keeps a reading log."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-r03-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Central ideas and an objective summary of a source",
+        "instructions_parent": "Your child reads Not one road and the merchant's letter aloud on their own first, stopping after each section to say its idea. Then read each question aloud; your child writes the answers. Item 10 is a log line for the history book your child is reading alone.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "In your own words, what is the section Not one road mostly about?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What is the central idea of the whole article? Write it in one sentence.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Zainab wonders why a silk robe cost a fortune in Rome. Which detail from More than silk explains it?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name two things besides goods that the article says traveled the routes.", "answer": "lines", "lines": 2},
+          {"type": "choice", "text": "Tomasz wrote these sentences for his summary of the article. Circle the ones that belong in an objective summary.", "choices": ["(a) The routes linked China with Central Asia, India, Persia and the Mediterranean.", "(b) Marco Polo traveled the Silk Road in the 1270s.", "(c) The Black Death was the worst thing that ever happened.", "(d) Ships sailing around Africa made the overland routes less important."]},
+          {"type": "problem", "text": "For each of Tomasz's sentences that doesn't belong, tell Tomasz whether it is an opinion or something from outside the article.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What is the central idea of the merchant's letter?", "answer": "lines", "lines": 2},
+          {"type": "write", "text": "Nadia's grandfather hasn't read the merchant's letter. Write an objective summary of it for him in two or three sentences.", "lines": 4},
+          {"type": "write", "text": "Write an objective summary of the article in four or five sentences.", "lines": 6},
+          {"type": "problem", "text": "Fill in today's line in your History reading log, for the book you are reading on your own.", "answer": "none", "visual": {"kind": "table", "size": 13, "min_cell": 3.2, "rows": [["History reading log", "Today"], ["Date", ""], ["What I read (title, pages)", ""], ["Minutes", ""], ["Primary or secondary?", ""], ["Central idea in one sentence", ""], ["A word I worked out", ""], ["Easy, just right or tough?", ""]]}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Threads Across a Continent and the merchant's letter together before this game. Your child picks the central idea, sorts sentences into from the text, outside knowledge and opinion, and chooses the best summary.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A central idea is what the whole source says. An objective summary tells it in your own words, with no opinions and nothing from outside the source.",
+        "show": {"text": "Text, not me"}
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence states the central idea of the whole article?",
+        "options": [
+          {"text": "The Silk Road traded silk from China to Rome."},
+          {"text": "Camels can go for days without water."},
+          {"text": "A web of routes connected distant peoples for over a thousand years, carrying ideas, inventions and disease along with goods."}
+        ],
+        "answer": 2,
+        "hints": [
+          "A central idea has to fit every section, from Not one road to The routes fade.",
+          "Which choice includes what traveled in Ideas on the move and Danger on the road?"
+        ],
+        "praise": "Yes. That sentence covers the whole article, not just one section."
+      },
+      {
+        "type": "sort",
+        "say": "Where does each sentence come from: the article, outside knowledge, or an opinion?",
+        "bins": [{"text": "In the article"}, {"text": "Outside knowledge"}, {"text": "Opinion"}],
+        "items": [
+          {"text": "Buddhism spread into China along the trade routes.", "bin": 0},
+          {"text": "Few traders traveled the whole way.", "bin": 0},
+          {"text": "Marco Polo traveled to China in the 1270s.", "bin": 1},
+          {"text": "Trading silk was a clever way to get rich.", "bin": 2}
+        ],
+        "hints": [
+          "For each sentence, ask: can I point to it in the article?",
+          "If it isn't in the article, ask: is it a fact someone could check, or what a person thinks?"
+        ],
+        "praise": "Good thinking. Only the first two belong in a summary of this source."
+      },
+      {
+        "type": "choose",
+        "say": "What is the central idea of the merchant's letter?",
+        "options": [
+          {"text": "A merchant reports a hard, costly journey and plans to wait for spring."},
+          {"text": "Camels are bad at crossing deserts."},
+          {"text": "The merchant's mother worries too much."}
+        ],
+        "answer": 0,
+        "hints": [
+          "What is the whole letter about, not just one line?",
+          "Think about the journey, the price of silk and the plan for winter."
+        ],
+        "praise": "Right. A primary source has a central idea too."
+      },
+      {
+        "type": "choose",
+        "say": "Which is the best objective summary of the section Danger on the road?",
+        "options": [
+          {"text": "The Black Death was the scariest thing in history, and the Silk Road was to blame."},
+          {"text": "In the 1340s the Black Death spread from Asia to Europe, most likely with traders, and killed perhaps a third or more of Europe's people."},
+          {"text": "Germs are everywhere, so always wash your hands."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Which choices add a feeling or advice that the section doesn't give?",
+          "The best summary keeps the section's facts and adds nothing."
+        ],
+        "praise": "Exactly. Accurate, short and only what the source says."
+      },
+      {
+        "type": "order",
+        "say": "Put the article's ideas in the order the sections give them.",
+        "items": [
+          {"text": "It was a web of routes, not one road."},
+          {"text": "Goods went both ways and grew costly along the way."},
+          {"text": "Religions and paper-making spread along the routes."},
+          {"text": "The Black Death traveled the routes."},
+          {"text": "Ships around Africa made the routes less important."}
+        ],
+        "hints": [
+          "Use the section headings: Not one road, More than silk, Ideas on the move, Danger on the road, The routes fade.",
+          "Match each idea to its heading first."
+        ],
+        "praise": "Well done. That order is the skeleton of a good summary."
+      },
+      {
+        "type": "done",
+        "say": "You found the central ideas and kept your summary honest: the text, not you!",
+        "offscreen": "Read your history book on your own for 20 minutes, then fill in a line in your History reading log."
+      }
+    ]
+  }
+}

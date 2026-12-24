@@ -1,0 +1,158 @@
+{
+  "id": "g7-m06-l01",
+  "order": 1,
+  "title": "Multi-step problems with any kind of number",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.EE.B.3", "MP1"],
+  "objective": "Your child solves real multi-step problems whose numbers come in different forms: positive and negative whole numbers, fractions, mixed numbers, decimals and percents. They choose the friendliest form for each number (10% is 1/10, 25% is 1/4, 1/8 is 0.125), convert between forms when it helps, and estimate with mental math before and after solving to judge whether an answer is reasonable.",
+  "objectiveChild": "I can solve a problem with fractions, decimals, percents and negative numbers by choosing easy forms and checking my answer with an estimate.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A door or a stretch of wall",
+    "A poster, picture frame or large flat book",
+    "A tape measure",
+    "Sticky notes",
+    "Index cards and a marker",
+    "Paper and a pencil",
+    "A calculator for checking at the end"
+  ],
+  "vocabulary": [
+    {"word": "rational number", "meaning": "Any number that can be written as a fraction of two integers, such as 3/4, −2.5, 12% or 7."},
+    {"word": "convert", "meaning": "Write the same number in a different form, such as 1/4 as 0.25 or as 25%."},
+    {"word": "estimate", "meaning": "A close, easy answer found by rounding, used to check that an exact answer is about the right size and sign."},
+    {"word": "mental math", "meaning": "Working a calculation out in your head with friendly numbers, such as finding 10% by moving the decimal point."},
+    {"word": "reasonable", "meaning": "Makes sense in the situation: close to the estimate, with a sign and size that fit the story."}
+  ],
+  "prerequisites": ["g6-m09-l05", "g7-m04-l06"],
+  "checks": [
+    {
+      "id": "g7-m06-l01-c1",
+      "prompt": "Say: 'Find 15% of $36 in your head. Then find the total for a $36 meal with a 15% tip.'",
+      "lookFor": "10% is $3.60 and 5% is half of that, $1.80, so 15% is $5.40. The total is $41.40. Your child explains the 10% and 5% steps out loud.",
+      "ifNotYet": "Practice 10% first: move the decimal point one place left ($36 becomes $3.60). Then halve it for 5%. Do one tip or discount in your head each day for a week, then ask again.",
+      "standards": ["7.EE.B.3", "MP1"],
+      "milestone": "All checks right on one day, with an estimate or a mental math step said out loud for each."
+    },
+    {
+      "id": "g7-m06-l01-c2",
+      "prompt": "Say: 'A towel bar 12 3/4 inches long goes in the center of a door 30 inches wide. Estimate how far it is from each edge, then find the exact distance.'",
+      "lookFor": "An estimate such as (30 − 13) ÷ 2, about 8 1/2 inches. Exact: 30 − 12 3/4 = 17 1/4, and half of 17 1/4 is 8 5/8 inches (8.625). Your child checks that 8 5/8 + 12 3/4 + 8 5/8 = 30.",
+      "ifNotYet": "Draw the door as a long strip of paper with the bar in the middle and label the three parts. Ask 'What is left for the two gaps together?' before halving. Do one centering problem a day for a week.",
+      "standards": ["7.EE.B.3"],
+      "milestone": "All checks right on one day, with an estimate or a mental math step said out loud for each."
+    },
+    {
+      "id": "g7-m06-l01-c3",
+      "prompt": "Say: 'A diver at −15.6 meters rises 1/4 of the way to the surface, then dives down 2.3 meters. Where is the diver now? Is your answer reasonable?'",
+      "lookFor": "1/4 of 15.6 is 3.9, so the diver rises to −11.7 meters, then goes down to −14 meters. An estimate such as −16 + 4 − 2 = −14 shows it is reasonable, and the answer is still below the surface.",
+      "ifNotYet": "Draw a vertical number line with the surface at 0. Find 1/4 of the depth first as a separate step, then mark each move. Do one depth or temperature story a day for a week.",
+      "standards": ["7.EE.B.3"],
+      "milestone": "All checks right on one day, with an estimate or a mental math step said out loud for each."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m06-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Multi-step problems with any kind of number",
+        "instructions_parent": "Before each problem, your child says an estimate out loud, then solves in the work space and writes the answer in the box. Afterward, ask whether the answer is reasonable compared with the estimate.",
+        "items": [
+          {"type": "problem", "text": "Write 3/8 as a decimal and as a percent.", "answer": "box", "work": 0.5, "box_width": 2.0},
+          {"type": "problem", "text": "A $32 shirt is on sale for 25% off. What is the sale price?", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "Diego earns $16.80 an hour at a bike shop and gets a 5% raise. What is Diego's new hourly pay?", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "Nadia cuts a board 8 1/4 feet long into 3 equal shelves. How long is each shelf?", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "At midnight the temperature was −3.5 °F. By noon it had risen 18 3/4 degrees. What was the temperature at noon?", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "A picture 14 1/2 inches wide is hung in the center of a wall 52 inches wide. How far is the picture from each edge of the wall?", "answer": "box", "work": 0.8},
+          {"type": "problem", "text": "A diver at −12.6 meters rises 2/3 of the way to the surface. What is the diver's new depth?", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "A phone plan costs $35 a month plus 8% tax. What is the total for 6 months?", "answer": "box", "work": 0.8},
+          {"type": "problem", "text": "Farah says that 1/8 of $96 plus 12.5% of $96 is $24. Is Farah right? Explain.", "answer": "lines", "lines": 2, "work": 0.5},
+          {"type": "problem", "text": "A recipe uses 2 1/4 cups of flour per batch. You have 10 cups. How many full batches can you make, and how much flour is left over?", "answer": "box", "work": 0.8, "box_width": 2.2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Pick the easiest form. A 10% raise on 25 dollars an hour is one tenth of 25, which is 2 dollars 50. The new pay is 27 dollars 50.", "show": [{"text": "10% = 1/10 = 0.1"}, {"text": "1/10 of $25 = $2.50"}, {"text": "$25 + $2.50 = $27.50"}]},
+      {
+        "type": "sort",
+        "say": "Sort each number by its value: equal to 1/4, or equal to 1/8.",
+        "bins": [{"text": "Equal to 1/4"}, {"text": "Equal to 1/8"}],
+        "items": [
+          {"text": "0.25", "bin": 0},
+          {"text": "12.5%", "bin": 1},
+          {"text": "25%", "bin": 0},
+          {"text": "0.125", "bin": 1},
+          {"text": "2/8", "bin": 0},
+          {"text": "3/24", "bin": 1}
+        ],
+        "hints": [
+          "Divide the top of each fraction by the bottom. What decimal do you get for 1/4? For 1/8?",
+          "A percent is out of 100. How many hundredths is 0.25? How many hundredths is 0.125?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A worker earns $18.40 an hour and gets a 15% raise. What is the new hourly pay?",
+        "options": [{"text": "$18.55"}, {"text": "$21.16"}, {"text": "$20.24"}, {"text": "$27.60"}],
+        "answer": 1,
+        "hints": [
+          "Split 15% into 10% and 5%. What is 10% of $18.40? What is half of that?",
+          "10% is $1.84 and 5% is $0.92. Add both to the old pay."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A towel bar 9 3/4 inches long goes in the center of a door 27 1/2 inches wide. How far is the bar from each edge of the door?",
+        "options": [{"text": "17 3/4 inches"}, {"text": "13 3/4 inches"}, {"text": "8 7/8 inches"}, {"text": "4 7/16 inches"}],
+        "answer": 2,
+        "hints": [
+          "Take the bar's length away from the door's width. How much is left for the two gaps together?",
+          "The two gaps share 17 3/4 inches equally. What is half of 17 3/4?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "At 6 p.m. it was 2.5 °C. The temperature dropped 1 1/2 degrees each hour for 5 hours. What was the temperature at 11 p.m.?",
+        "options": [{"text": "10 °C"}, {"text": "−7.5 °C"}, {"text": "1 °C"}, {"text": "−5 °C"}],
+        "answer": 3,
+        "hints": [
+          "Write 1 1/2 as a decimal. Each hour the change is negative 1.5. What is the change over 5 hours?",
+          "The whole change is negative 7.5 degrees. Start at 2.5 and add negative 7.5."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sam says a 15% tip on a $48.60 meal is $72.90. Which estimate shows whether Sam is right?",
+        "options": [
+          {"text": "No. 10% is about $4.86, so 15% is about $7.30."},
+          {"text": "Yes. $72.90 is close to $48.60, so it fits."},
+          {"text": "No. A tip should be more than the meal, about $100."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Should a tip be more or less than the meal itself?",
+          "Find 10% by moving the decimal point one place to the left. Then add half of that for 5%."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A stock was worth $42.80. It lost 1/4 of its value on Monday and gained $3.15 on Tuesday. What was it worth after Tuesday?",
+        "options": [{"text": "$32.10"}, {"text": "$28.95"}, {"text": "$35.25"}, {"text": "$45.95"}],
+        "answer": 2,
+        "hints": [
+          "First find 1/4 of $42.80. Is it easier to divide by 4 or to multiply by 0.25?",
+          "1/4 of $42.80 is $10.70, so Monday's change is negative $10.70. Then add Tuesday's change."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You chose easy forms for fractions, decimals and percents, solved problems with several steps, and checked them with estimates.",
+        "offscreen": "Next time you see a sale sign or a restaurant bill, estimate the discount or a 15% tip in your head before anyone uses a phone."
+      }
+    ]
+  }
+}

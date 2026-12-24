@@ -1,0 +1,181 @@
+{
+  "id": "g3-r01-l01",
+  "order": 1,
+  "title": "Asking and answering questions with proof",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.3.1", "RL.3.10"],
+  "objective": "Your child asks and answers questions about a chapter-length story and points to the exact sentences that prove each answer. They tell the difference between an answer that is right there in one sentence and one they build by putting clues from several sentences together, and they read part of the story aloud on their own.",
+  "objectiveChild": "I can ask and answer questions about a story and point to the words that prove my answer.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The story The Case of the Missing Library Book in this lesson",
+    "A plate with toast crumbs and a smear of peanut butter or jam",
+    "Sticky notes",
+    "A pencil",
+    "A highlighter",
+    "A piece of yarn or string",
+    "Six index cards",
+    "A cup"
+  ],
+  "vocabulary": [
+    {"word": "evidence", "meaning": "The words in the story that prove your answer."},
+    {"word": "clue", "meaning": "A small detail that helps you figure something out."},
+    {"word": "right there answer", "meaning": "An answer you can find in one sentence of the story."},
+    {"word": "put it together answer", "meaning": "An answer you build by joining clues from different parts of the story."}
+  ],
+  "prerequisites": ["g2-r01-l01"],
+  "checks": [
+    {
+      "id": "g3-r01-l01-c1",
+      "prompt": "Ask: 'Why do you think Biscuit took the book? Show me the clues that prove it.'",
+      "lookFor": "It smelled like peanut butter. Your child points to two places: Priya read it while she ate her peanut butter sandwich, and there was a smear of peanut butter on the back.",
+      "ifNotYet": "Reread the kitchen part and the laundry room part. Ask 'What was Priya eating while she read? What was stuck to the back of the book?' Then ask the why question again.",
+      "standards": ["RL.3.1"],
+      "milestone": "Answers a put it together question and points to two clues in the text."
+    },
+    {
+      "id": "g3-r01-l01-c2",
+      "prompt": "Ask your child to write one question about the story on a sticky note, then answer it and put the note beside the sentence that proves it.",
+      "lookFor": "A real question that the story answers, such as 'What did Ms. Ortiz say she would use to fix the book?', with the note on the right sentence.",
+      "ifNotYet": "Give a question starter: 'Why did...' or 'How did...'. Help your child finish it, then hunt for the proof together.",
+      "standards": ["RL.3.1"],
+      "milestone": "Asks a question the text answers and finds the proof without help."
+    },
+    {
+      "id": "g3-r01-l01-c3",
+      "prompt": "Ask your child to read the story aloud from 'Priya followed the paw prints' to 'My book! Priya cried.'",
+      "lookFor": "Reads the paragraph on their own with help on no more than two words, at a steady pace that sounds like talking.",
+      "ifNotYet": "Read the paragraph aloud first while your child follows with a finger, then have your child read it back. Reread a short passage together each day this week.",
+      "standards": ["RL.3.10"],
+      "milestone": "Reads a grade 3 story paragraph independently with understanding."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-r01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Asking and answering questions with proof",
+        "instructions_parent": "Reread the story together; this time your child reads from \"Priya followed the paw prints\" to the end on their own. Read each question aloud; your child points to the proof in the story and writes a short answer on the lines.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "What was the library book called?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Where was Priya when she read the book after school?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Where did Priya look for the book? Name three places.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Who noticed the muddy paw prints?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Where did the paw prints lead?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why did Priya and Grandpa think of Biscuit? Give two clues.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why do you think Biscuit took the book? Give two clues.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "How did Priya feel when she handed the book to Ms. Ortiz? Which words show it?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What did Priya change about how she reads at the end? Why?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write your own put it together question about the story, and answer it with two clues.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read The Case of the Missing Library Book together before this game, and keep it nearby so your child can look back for proof.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Good readers ask questions about a story. Then they prove each answer by pointing to the words. Keep the story open beside you.",
+        "show": {"text": "Question. Answer. Proof."}
+      },
+      {
+        "type": "choose",
+        "say": "On what day was Priya's library book due?",
+        "options": [{"text": "Wednesday"}, {"text": "Thursday"}, {"text": "Saturday"}],
+        "answer": 1,
+        "hints": [
+          "Look at the very first sentence of the story.",
+          "The story says it was already Wednesday night, and the book was due the next day. Which day comes after Wednesday?"
+        ],
+        "praise": "Yes. That answer is right there in the first sentence."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence proves that Priya did not take the book outside?",
+        "options": [
+          {"text": "I left it on the table. I'm sure."},
+          {"text": "I went out to the backyard to practice cartwheels."},
+          {"text": "She even checked the refrigerator, just in case."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Find the part where Grandpa asks, 'Did you take the book outside?'",
+          "Read Priya's answer to Grandpa's question. Where does she say she put the book?"
+        ],
+        "praise": "Right. Priya's own words are the proof."
+      },
+      {
+        "type": "choose",
+        "say": "Which two clues, put together, led Priya to Biscuit?",
+        "options": [
+          {"text": "A pencil and a spoon on the kitchen table."},
+          {"text": "A shiny blue cover with a whale on the front."},
+          {"text": "Muddy paw prints, and Biscuit had been out in the muddy yard."}
+        ],
+        "answer": 2,
+        "hints": [
+          "What did Leo see on the stairs?",
+          "Who in the house has paws? Where had that one been all afternoon?"
+        ],
+        "praise": "Yes. Two clues from two different places in the story, put together."
+      },
+      {
+        "type": "choose",
+        "say": "Why do you think Biscuit took the book?",
+        "options": [
+          {"text": "He wanted to read about the ocean."},
+          {"text": "It smelled like peanut butter from Priya's sandwich."},
+          {"text": "Leo told him to hide it."}
+        ],
+        "answer": 1,
+        "hints": [
+          "What was Priya eating while she read at the kitchen table?",
+          "What was stuck to the back of the book when Priya found it?"
+        ],
+        "praise": "Great thinking. The story never says why, but the clues prove it."
+      },
+      {
+        "type": "sort",
+        "say": "Is each answer right there in one sentence, or do you have to put clues together?",
+        "bins": [{"text": "Right there"}, {"text": "Put it together"}],
+        "items": [
+          {"text": "What is the library book called?", "bin": 0},
+          {"text": "Where did Priya find the book?", "bin": 0},
+          {"text": "Why did Biscuit take the book?", "bin": 1},
+          {"text": "How did Priya feel when she handed the book back?", "bin": 1},
+          {"text": "What did Ms. Ortiz say she would use to fix it?", "bin": 0}
+        ],
+        "hints": [
+          "For each question, look for one sentence that says the answer in its own words.",
+          "Does the story ever say why Biscuit took it? Does it ever use the word nervous for Priya, or do you work it out from her jumpy stomach?"
+        ],
+        "praise": "Nice sorting. Some answers are right there, and some you build from clues."
+      },
+      {
+        "type": "choose",
+        "say": "Grandpa told Priya to tell Ms. Ortiz the truth. What happened when she did?",
+        "options": [
+          {"text": "Ms. Ortiz was angry and took away her library card."},
+          {"text": "Ms. Ortiz gave her a brand new copy of the book."},
+          {"text": "Ms. Ortiz thanked her and said they had special tape to fix it."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Find the part where Priya hands the book over at the library.",
+          "Read what Ms. Ortiz says after she looks at the chewed corner."
+        ],
+        "praise": "Yes. You found the proof in Ms. Ortiz's own words."
+      },
+      {
+        "type": "done",
+        "say": "You asked, answered and proved it like a real reading detective!",
+        "offscreen": "At bedtime tonight, ask your grown-up one why question about the story you read, and find the proof together."
+      }
+    ]
+  }
+}

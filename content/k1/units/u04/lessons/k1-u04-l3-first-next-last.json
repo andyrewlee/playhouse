@@ -1,0 +1,127 @@
+{
+  "id": "k1-u04-l3",
+  "order": 3,
+  "title": "First, Next, Last",
+  "strand": "literacy",
+  "domain": "comprehension",
+  "week": 15,
+  "standards": ["RL.K.2"],
+  "skills": ["rc-retell"],
+  "foundations": ["P-LIT 4"],
+  "objective": "Puts 3 picture cards from a familiar story in order and tells what happened.",
+  "objectiveChild": "Today we put the story in order: first, next, last.",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "Goldilocks and the Three Bears book or the stick puppets (to print)",
+    "making-a-sandwich cards (to print)",
+    "printable story cards (to print)",
+    "3 bowls",
+    "a pillow or towel",
+    "an empty plate",
+    "3 dish towels or cushions",
+    "red and green paper circles",
+    "4 feeling faces",
+    "safety scissors for you"
+  ],
+  "manipulatives": ["story-props", "sequence-cards"],
+  "vocabulary": ["first", "next", "last", "porridge", "story", "scared"],
+  "review": ["k1-u03-l3", "k1-u02-l2"],
+  "prerequisites": ["k1-u03-l3"],
+  "checks": [
+    {
+      "id": "k1-u04-l3-check",
+      "prompt": "On Friday or in a second sitting, mix the 3 Goldilocks cards. Say: \"Show me the story. What happens first?\" Then ask your child to tell you about each card.",
+      "lookFor": "On their own, they put all 3 cards in order and say or act out something about each one, like \"eats,\" \"sleeps,\" \"bears.\"",
+      "ifNotYet": "Your child needs your help to order them, or names only one card. Read the book again, act it out, then try the 2-card version.",
+      "standards": ["RL.K.2"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u04-l3.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Goldilocks: First, Next, Last",
+        "skill_ids": ["rc-retell"],
+        "instruction_for_parent": "Cut the 3 story cards apart on the dashed lines. Mix them up. Your child puts them in order on the strip and tells you what happens on each card.",
+        "layout": "sequence",
+        "items": [
+          {
+            "pictures": ["girl", "bowl"],
+            "step": 1,
+            "caption_for_parent": "First: Goldilocks tastes the porridge."
+          },
+          {
+            "pictures": ["girl", "bed"],
+            "step": 2,
+            "caption_for_parent": "Next: she sleeps in the little bed."
+          },
+          {
+            "pictures": ["bear", "bed"],
+            "step": 3,
+            "caption_for_parent": "Last: the bears come home and find her."
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. Today: first, next, last in Goldilocks. Lay the 3 cards out first.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "First, next, last. Watch the story.",
+        "hints": ["Watch again.", "Watch Goldilocks.", "First porridge, next bed, last bears."],
+        "praise": "You watched the whole story in order.",
+        "parentCard": "Point to each card on the table as it plays.",
+        "show": [{"picture": "girl"}, {"picture": "bowl"}]
+      },
+      {
+        "type": "choose",
+        "say": "What happens first? Tap it.",
+        "hints": [
+          "Hmm, let's think again. What happens first?",
+          "First she is hungry. What does she eat?",
+          "First she eats porridge. Tap the bowl."
+        ],
+        "praise": "Yes! First, Goldilocks tastes the porridge.",
+        "parentCard": "Ask: Was it too hot?",
+        "options": [{"picture": "bowl"}, {"picture": "bear"}],
+        "answer": 0
+      },
+      {
+        "type": "place",
+        "say": "Next she sleeps. Drag the bed here.",
+        "hints": [
+          "Hmm, let's try again. Where does next go?",
+          "Next goes in the middle.",
+          "The bed goes here, in the middle. Drag it."
+        ],
+        "praise": "Next, Goldilocks sleeps. You put it in the middle.",
+        "parentCard": "Say: First porridge, next bed.",
+        "items": [{"picture": "bed", "name": "the bed"}],
+        "spots": [{"numeral": 2, "empty": true, "name": "spot 2"}],
+        "answer": [0]
+      },
+      {
+        "type": "choose",
+        "say": "What happens last? Tap it.",
+        "hints": [
+          "Hmm, let's think again. What happens last?",
+          "Who comes home at the end?",
+          "Last, the bears come home. Tap the bear."
+        ],
+        "praise": "Last, the bears come home! You told the end.",
+        "parentCard": "Ask: How does Goldilocks feel now?",
+        "options": [{"picture": "bowl"}, {"picture": "bear"}],
+        "answer": 1
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's act out Goldilocks with the bowls.",
+        "offscreen": "Act out Goldilocks"
+      }
+    ]
+  }
+}

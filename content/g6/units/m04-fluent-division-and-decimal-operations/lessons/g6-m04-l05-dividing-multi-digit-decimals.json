@@ -1,0 +1,159 @@
+{
+  "id": "g6-m04-l05",
+  "order": 5,
+  "title": "Dividing multi-digit decimals",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.NS.B.3", "MP7"],
+  "objective": "Your child divides multi-digit decimals with long division. They divide a decimal by a whole number with the decimal point carried straight up into the quotient (47.85 ÷ 5 = 9.57), write zeros after the last digit to keep dividing until nothing is left (23.4 ÷ 8 = 2.925), and divide by a decimal by multiplying both numbers by the same power of 10 so the divisor is whole (16.38 ÷ 0.42 becomes 1,638 ÷ 42 = 39). They check every quotient by multiplying.",
+  "objectiveChild": "I can divide decimals with long division, make a decimal divisor into a whole number, and check my answer by multiplying.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "At least 15 nickels",
+    "At least 12 dimes",
+    "Grid paper",
+    "A pencil",
+    "The sticky note of the four steps",
+    "5 envelopes or sticky notes",
+    "Index cards",
+    "A marker",
+    "Measuring cups",
+    "Rice or dry beans",
+    "A bowl"
+  ],
+  "vocabulary": [
+    {"word": "power of 10", "meaning": "10, 100, 1,000 and so on: 10 multiplied by itself. Multiplying by one moves every digit one or more places to the left."},
+    {"word": "annex a zero", "meaning": "Write a 0 after the last digit to the right of the decimal point, such as 23.4 as 23.40, so you can keep dividing. It does not change the value."},
+    {"word": "equivalent division", "meaning": "A division with the same quotient, such as 16.38 ÷ 0.42 and 1,638 ÷ 42."}
+  ],
+  "prerequisites": ["g6-m04-l04", "g6-m04-l02"],
+  "checks": [
+    {
+      "id": "g6-m04-l05-c1",
+      "prompt": "Say: 'Divide 23.4 ÷ 8 with long division. Keep going until nothing is left. Then check it by multiplying.'",
+      "lookFor": "2.925. The decimal point goes straight up, and your child writes zeros after the 4 to keep dividing (74 tenths, then 20 hundredths, then 40 thousandths). Check: 2.925 × 8 = 23.4.",
+      "ifNotYet": "Work it on grid paper with the decimal point drawn in the quotient first. When something is left at the end, ask 'Is 23.4 the same as 23.40? Can you bring down that 0?' Do one problem a day for a week, then ask again.",
+      "standards": ["6.NS.B.3"],
+      "milestone": "All checks right on one day, each checked by multiplying."
+    },
+    {
+      "id": "g6-m04-l05-c2",
+      "prompt": "Say: 'What is 16.38 ÷ 0.42? Why is it all right to multiply both numbers by 100 first?'",
+      "lookFor": "39. 1,638 ÷ 42 = 39. Multiplying both numbers by the same amount keeps the quotient the same: there are as many 42s in 1,638 as there are 0.42s in 16.38 (they are just counted in hundredths).",
+      "ifNotYet": "Start with whole numbers: compare 6 ÷ 2, 60 ÷ 20 and 600 ÷ 200. Ask 'Why are these all 3?' Then do the same with 1.2 ÷ 0.4 and 12 ÷ 4. Practice one decimal divisor a day for a week.",
+      "standards": ["6.NS.B.3", "MP7"],
+      "milestone": "All checks right on one day, each checked by multiplying."
+    },
+    {
+      "id": "g6-m04-l05-c3",
+      "prompt": "Write 7.2 ÷ 0.025 = 2.88. Say: 'Avery got this answer. Is Avery right? Convince me.'",
+      "lookFor": "No. There are 40 groups of 0.025 in every 1, so 7.2 ÷ 0.025 must be close to 7 × 40 = 280. Avery moved the decimal point 3 places in the divisor but only 1 place in the dividend. 7,200 ÷ 25 = 288. Check: 288 × 0.025 = 7.2.",
+      "ifNotYet": "Have your child write the power of 10 they are multiplying by next to both numbers, and check that it is the same one. Then check every quotient by multiplying. One problem a day for a week.",
+      "standards": ["6.NS.B.3", "MP7"],
+      "milestone": "All checks right on one day, each checked by multiplying."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m04-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Dividing multi-digit decimals",
+        "instructions_parent": "Your child estimates first, makes the divisor whole if it is a decimal (moving both decimal points), divides in the shared grid below each group of problems (one digit to a square), and checks each answer by multiplying. Problems get harder as they go.",
+        "items": [
+          {"type": "problem", "text": "8.4 ÷ 4", "answer": "box", "big": true, "box_width": 1.8},
+          {"type": "problem", "text": "Seven friends split a $36.75 restaurant bill evenly. How much does each one pay?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "9.3 ÷ 6", "answer": "box", "big": true, "box_width": 1.8, "visual": {"kind": "grid", "rows": 10, "cols": 36, "cell": 0.2, "label": "Work space for problems 1, 2 and 3"}},
+          {"type": "problem", "text": "A 27-meter rope is cut into 4 equal pieces. How long is each piece?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "5.6 ÷ 0.8", "answer": "box", "big": true, "box_width": 1.8},
+          {"type": "problem", "text": "Stickers cost $0.36 each. How many stickers can Lars buy with exactly $4.68?", "answer": "box", "box_width": 1.8, "visual": {"kind": "grid", "rows": 11, "cols": 36, "cell": 0.2, "label": "Work space for problems 4, 5 and 6"}},
+          {"type": "problem", "text": "0.552 ÷ 0.24", "answer": "box", "big": true, "box_width": 1.8},
+          {"type": "problem", "text": "89.25 ÷ 2.1", "answer": "box", "big": true, "box_width": 1.8},
+          {"type": "problem", "text": "Zainab splits a 3.75 kg bag of trail mix into bags of 0.25 kg for a hike. How many bags does it fill?", "answer": "box", "box_width": 1.8, "visual": {"kind": "grid", "rows": 11, "cols": 36, "cell": 0.2, "label": "Work space for problems 7, 8 and 9"}},
+          {"type": "problem", "text": "The Okafor family's car drove 307.8 miles on 11.4 gallons of gas. How many miles did it go per gallon?", "answer": "box", "box_width": 1.8, "visual": {"kind": "grid", "rows": 9, "cols": 18, "cell": 0.2}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "To divide by a decimal, multiply both numbers by the same power of 10 so the divisor is a whole number. The quotient stays the same.", "show": [{"text": "16.38 ÷ 0.42"}, {"text": "= 1638 ÷ 42"}]},
+      {
+        "type": "equation",
+        "say": "Now divide the whole numbers with long division.",
+        "a": 1638,
+        "b": 42,
+        "op": "÷",
+        "options": [38, 39, 309],
+        "answer": 39,
+        "hints": [
+          "How many 42s fit in 163? Round 42 to 40 to guess, then check.",
+          "Subtract, bring down the 8, and ask how many 42s fit in what you have now."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 47.85 ÷ 5?",
+        "options": [{"text": "95.7"}, {"text": "9.57"}, {"text": "0.957"}],
+        "answer": 1,
+        "hints": [
+          "Estimate: 47.85 is about 50. What is 50 ÷ 5?",
+          "In long division, the decimal point goes straight up from the dividend. How many whole ones are in the quotient?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 23.4 ÷ 8? Keep dividing until nothing is left.",
+        "options": [{"text": "2.925"}, {"text": "2.9"}, {"text": "29.25"}],
+        "answer": 0,
+        "hints": [
+          "After 74 tenths ÷ 8, something is left over. Can you write a 0 after the 4 and keep going?",
+          "Check each answer by multiplying it by 8. Which one gives exactly 23.4?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "To find 7.2 ÷ 0.025, which division has the same quotient?",
+        "options": [{"text": "72 ÷ 25"}, {"text": "7.2 ÷ 25"}, {"text": "7200 ÷ 25"}],
+        "answer": 2,
+        "hints": [
+          "What power of 10 makes 0.025 a whole number?",
+          "You must multiply both numbers by the same power of 10. What is 7.2 times that?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Divide the whole numbers.",
+        "a": 7200,
+        "b": 25,
+        "op": "÷",
+        "options": [28, 288, 2880],
+        "answer": 288,
+        "hints": [
+          "How many 25s are in 100? So how many are in 7000?",
+          "Then how many 25s are in the last 200? Add the two counts."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Will 4.68 ÷ 0.36 be more or less than 4.68?",
+        "options": [
+          {"text": "More, because 0.36 is less than 1, so many fit."},
+          {"text": "Less, because dividing always makes a number smaller."},
+          {"text": "The same, because the digits do not change."}
+        ],
+        "answer": 0,
+        "hints": [
+          "How many groups of 0.36 fit in just 1? More than one or less than one?",
+          "If several groups of 0.36 fit in every 1, how many fit in 4.68?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You divided decimals with long division, made decimal divisors whole, and checked by multiplying.",
+        "offscreen": "Look at a pack of something with a price, such as 12 bottles for $10.68. Find the price of one by long division, then check by multiplying."
+      }
+    ]
+  }
+}

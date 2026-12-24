@@ -1,0 +1,106 @@
+{
+  "id": "g8-m07",
+  "number": 7,
+  "title": "Modeling with functions",
+  "theme": "Build linear functions that model real situations from words, tables, two points and graphs, find and explain the rate of change and the initial value, use models to predict and to work backward, describe graphs in words (increasing, decreasing, constant, linear or nonlinear) and sketch graphs from stories, with bills, tanks, candles, drones, bathtubs and a stack of cups.",
+  "lessons": ["g8-m07-l01", "g8-m07-l02", "g8-m07-l03", "g8-m07-l04", "g8-m07-l05"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g8-m07-check-01",
+      "prompt": "Say: 'A taxi charges $3.50 to start plus $2 for each mile. Write a function for the cost c of a ride of m miles. What are the rate of change and the initial value, and what do they mean? What does a 12-mile ride cost?'",
+      "lookFor": "c = 2m + 3.5. The rate of change is 2 dollars per mile: each mile adds $2. The initial value is $3.50: the cost before any miles. A 12-mile ride costs 24 + 3.50 = $27.50.",
+      "ifNotYet": "Revisit g8-m07-l01. Turn the story into a table for 0, 1, 2 and 3 miles, then find both numbers in the table. Do one fee-plus-rate story a day for a week, then ask again.",
+      "standards": ["8.F.B.4"],
+      "lessons": ["g8-m07-l01"]
+    },
+    {
+      "id": "g8-m07-check-02",
+      "prompt": "On grid paper, draw a graph of the number of people in a museum (y) over hours after opening (x), joining (0, 0), (2, 60), (5, 90), (7, 90) and (9, 0) with straight pieces. Say: 'Describe the graph: where is it increasing, constant and decreasing? Where does the number of people change fastest?'",
+      "lookFor": "Increasing from 0 to 5 hours (faster from 0 to 2, 30 people an hour, than from 2 to 5, 10 an hour), constant from 5 to 7 hours at 90 people, and decreasing from 7 to 9 hours. The fastest change is the decrease, 45 people an hour, as the museum empties.",
+      "ifNotYet": "Revisit g8-m07-l04. Color each piece up, flat or down, then find the change per hour on each piece. Describe one graph a day for a week, then ask again.",
+      "standards": ["8.F.B.5"],
+      "lessons": ["g8-m07-l04"]
+    },
+    {
+      "id": "g8-m07-check-03",
+      "prompt": "Say: 'A gym charges a joining fee plus the same price each month. 3 months cost $135 and 7 months cost $255. Find the rate of change and the initial value, write the function, and check it.'",
+      "lookFor": "The rate of change is (255 − 135) ÷ (7 − 3) = 120 ÷ 4 = 30 dollars per month. The initial value is 135 − 3 × 30 = 45, a $45 joining fee. c = 30m + 45. Check: 30 × 7 + 45 = 255.",
+      "ifNotYet": "Revisit g8-m07-l02. Write the two points one above the other and subtract straight down, then step back to 0 months. Do one two-point story a day for a week, then ask again.",
+      "standards": ["8.F.B.4"],
+      "lessons": ["g8-m07-l02"]
+    },
+    {
+      "id": "g8-m07-check-04",
+      "prompt": "Say: 'A swimmer swims away from the dock at a steady pace for 4 minutes, floats in one place for 2 minutes, then swims back to the dock faster than before. Sketch the swimmer's distance from the dock over time and explain each piece.'",
+      "lookFor": "Labeled axes. A straight rising piece from (0, 0) to 4 minutes, a flat piece from 4 to 6 minutes, then a straight falling piece back to 0 that is steeper than the first piece, so it reaches the dock in less than 4 minutes.",
+      "ifNotYet": "Revisit g8-m07-l05. Plan each piece in a list (up, down or flat; steep or gentle) before drawing. Sketch one short story a day for a week, then ask again.",
+      "standards": ["8.F.B.5"],
+      "lessons": ["g8-m07-l05"]
+    },
+    {
+      "id": "g8-m07-check-05",
+      "prompt": "Say: 'The water in a tank is modeled by L = −25t + 1,000, where L is liters and t is minutes. What do −25 and 1,000 mean? How much water is left after 12 minutes? When is the tank empty?'",
+      "lookFor": "−25: the tank loses 25 liters each minute. 1,000: it holds 1,000 liters at the start. After 12 minutes: −300 + 1,000 = 700 liters. It is empty when 25t = 1,000, after 40 minutes.",
+      "ifNotYet": "Revisit g8-m07-l03. Make a short table from the model for 0, 1 and 2 minutes, then answer the forward question and the backward question in two steps each. Use one model a day for a week, then ask again.",
+      "standards": ["8.F.B.4"],
+      "lessons": ["g8-m07-l03"]
+    },
+    {
+      "id": "g8-m07-check-06",
+      "prompt": "Write a table: x 3, 7, 8 and y 26, 46, 51. Say: 'Find the rate of change and the initial value, and write the function.'",
+      "lookFor": "From x = 3 to x = 7, y goes up 20 in 4 steps, so the rate is 5 (and 46 to 51 for one step agrees). Working back 3 steps from 26 gives 26 − 15 = 11. y = 5x + 11.",
+      "ifNotYet": "Revisit g8-m07-l01. Write the change in x and the change in y beside each pair of rows and divide, then add a row for x = 0. Do one table that skips 0 a day for a week, then ask again.",
+      "standards": ["8.F.B.4", "MP4"],
+      "lessons": ["g8-m07-l01"]
+    },
+    {
+      "id": "g8-m07-check-07",
+      "prompt": "Write two tables. Table 1, a savings account: years 0, 1, 2, 3 and dollars 1,000, 1,100, 1,210, 1,331. Table 2: x 0, 1, 2, 3 and y 50, 46, 42, 38. Say: 'Describe each function: increasing or decreasing, linear or nonlinear. Convince me.'",
+      "lookFor": "Table 1 is increasing and nonlinear: it grows by 100, then 110, then 121, more each year. Table 2 is decreasing and linear: it drops by 4 every step, so y = −4x + 50.",
+      "ifNotYet": "Revisit g8-m07-l04. Write the change between each pair of rows and ask 'Is it the same every time?' Plot both tables and lay a ruler along them. Do one table a day for a week, then ask again.",
+      "standards": ["8.F.B.5", "MP7"],
+      "lessons": ["g8-m07-l04"]
+    },
+    {
+      "id": "g8-m07-check-08",
+      "prompt": "On grid paper, draw a line from (0, 300) through (5, 200), with minutes on the x-axis and liters of water left in a tank on the y-axis. Say: 'Find the rate of change and the initial value from the graph, write the function, and say when the tank will be empty.'",
+      "lookFor": "The initial value is 300 liters, where the line crosses the y-axis. The rate of change is (200 − 300) ÷ (5 − 0) = −20 liters per minute. L = −20t + 300, and the tank is empty after 300 ÷ 20 = 15 minutes.",
+      "ifNotYet": "Revisit g8-m07-l02. Put a finger on the y-axis for the initial value, then draw the across and down arrows between the two points before dividing. Do one graph a day for a week, then ask again.",
+      "standards": ["8.F.B.4", "MP2"],
+      "lessons": ["g8-m07-l02"]
+    },
+    {
+      "id": "g8-m07-check-09",
+      "prompt": "Say: 'For ages 2 to 10, a child's height in centimeters is roughly h = 6a + 50, where a is age in years. What do 6 and 50 mean? Lucas uses the model to say a 40-year-old is 290 cm tall. What would you tell Lucas?'",
+      "lookFor": "6: the child grows about 6 cm a year. 50: the model's height at age 0, about 50 cm, which is close to a newborn's length. Lucas is using the model outside the ages it fits: people stop growing in their teens, so the model only makes sense for about ages 2 to 10.",
+      "ifNotYet": "Revisit g8-m07-l03. For every model, ask 'For which values does this make sense?' and test one value that is far too big. Talk through one model a day for a week, then ask again.",
+      "standards": ["8.F.B.4", "MP4"],
+      "lessons": ["g8-m07-l03"]
+    },
+    {
+      "id": "g8-m07-check-10",
+      "prompt": "Say: 'A bowl of hot soup at 90 degrees Celsius is left on the counter in a room at 20 degrees. Mia sketches its temperature as a straight line going down to 0. What is wrong with Mia's sketch? Sketch a better one.'",
+      "lookFor": "Two things. The soup cools fastest at first and then more and more slowly, so the graph should curve and flatten, not be straight. And it stops cooling at room temperature, 20 degrees, so the graph levels off at 20, not 0.",
+      "ifNotYet": "Revisit g8-m07-l05. Ask 'Does hot soup cool at the same speed the whole time? How cold can it get in this room?' Sketch one 'faster or slower' story a day for a week, then ask again.",
+      "standards": ["8.F.B.5", "MP3"],
+      "lessons": ["g8-m07-l05"]
+    },
+    {
+      "id": "g8-m07-check-m1",
+      "prompt": "Say: 'A bathtub has 10 cm of water in it. The tap fills it 3 cm each minute for 10 minutes, then is turned off. 5 minutes later the plug is pulled, and the tub drains to empty in 8 minutes. Write a function for the depth while it fills. Then sketch the whole graph of depth over time and describe each part.'",
+      "lookFor": "While filling, d = 3t + 10 (rate 3 cm per minute, initial value 10 cm), reaching 40 cm at 10 minutes. The sketch rises in a straight line from (0, 10) to (10, 40), is flat from 10 to 15 minutes, then falls to 0 at 23 minutes. Increasing and linear, then constant, then decreasing.",
+      "ifNotYet": "Revisit g8-m07-l01 and g8-m07-l05. For a week, write one fee-plus-rate function a day and sketch the graph of a story with a flat part. Then try the item again.",
+      "standards": ["8.F.B.4", "8.F.B.5"],
+      "lessons": ["g8-m07-l01", "g8-m07-l05"]
+    },
+    {
+      "id": "g8-m07-check-m2",
+      "prompt": "On grid paper, draw a hiker's elevation in meters (y) over hours (x), joining (0, 400), (2, 1000), (3, 1000) and (6, 250) with straight pieces. Say: 'Describe the graph. Then find the rate of change of the first piece, write its function, and tell me whether the hiker climbed or came down faster.'",
+      "lookFor": "Increasing from 0 to 2 hours, constant from 2 to 3 hours (a rest at 1,000 m), decreasing from 3 to 6 hours. The first piece rises 600 m in 2 hours: 300 meters per hour, so e = 300t + 400. The descent is 750 m in 3 hours, 250 meters per hour, so the climb was faster and is the steeper piece.",
+      "ifNotYet": "Revisit g8-m07-l02 and g8-m07-l04. For a week, describe one graph a day piece by piece, then find the rate of change of one piece from its two end points. Then try the item again.",
+      "standards": ["8.F.B.4", "8.F.B.5"],
+      "lessons": ["g8-m07-l02", "g8-m07-l04"]
+    }
+  ]
+}

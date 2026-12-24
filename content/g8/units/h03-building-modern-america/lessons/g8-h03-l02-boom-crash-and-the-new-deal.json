@@ -1,0 +1,315 @@
+{
+  "id": "g8-h03-l02",
+  "order": 2,
+  "title": "Boom, crash and the New Deal",
+  "strand": "history",
+  "domain": "Economics",
+  "standards": [
+    "D2.Eco.11.6-8",
+    "D2.Eco.12.6-8"
+  ],
+  "objective": "Your child graphs unemployment and price changes from 1929 to 1941 and says what the figures show and can't show about the economy. They explain how inflation, deflation and unemployment hurt different groups, and weigh the evidence on the New Deal.",
+  "objectiveChild": "I can read jobs and price numbers from the Great Depression and explain who was hurt.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "Graph paper, a ruler and two colored pencils",
+    "About 30 coins or counters",
+    "A die",
+    "6 slips of paper",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {
+      "word": "unemployment",
+      "meaning": "The share of people who want work and can't find it."
+    },
+    {
+      "word": "inflation",
+      "meaning": "A general rise in prices."
+    },
+    {
+      "word": "deflation",
+      "meaning": "A general fall in prices."
+    },
+    {
+      "word": "production",
+      "meaning": "How much a country makes."
+    },
+    {
+      "word": "Great Depression",
+      "meaning": "The long economic collapse that began in 1929."
+    },
+    {
+      "word": "New Deal",
+      "meaning": "President Franklin Roosevelt's programs of the 1930s for relief, jobs and reform."
+    }
+  ],
+  "prerequisites": [
+    "g8-h03-l01"
+  ],
+  "checks": [
+    {
+      "id": "g8-h03-l02-c1",
+      "prompt": "Say: 'In one year, unemployment goes from 24 to 17 percent and prices stop falling. What is happening to the economy? What can't you tell from those numbers?'",
+      "lookFor": "It is recovering, though joblessness is still very high. The numbers don't show why, or who is still out of work.",
+      "ifNotYet": "Point to one year on the graph each day and tell its story in two sentences: what it shows, what it hides.",
+      "standards": [
+        "D2.Eco.11.6-8"
+      ],
+      "milestone": "Reads economic data and explains who gains and loses."
+    },
+    {
+      "id": "g8-h03-l02-c2",
+      "prompt": "Say: 'Prices double, but your aunt's pay stays the same. Her neighbor has a big house loan and pay that keeps up. How does each one do?'",
+      "lookFor": "The aunt can buy half as much. The neighbor's loan gets lighter, because the debt stays fixed while pay rises.",
+      "ifNotYet": "Use the farmer's loan with real objects, once with falling prices and once with rising prices.",
+      "standards": [
+        "D2.Eco.12.6-8"
+      ],
+      "milestone": "Reads economic data and explains who gains and loses."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g8-h03-l02.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Boom, crash and the New Deal",
+        "instructions_parent": "The big graph stays away. For 2, offer graph paper if the space is small. In 4, ask your child to check each answer by working backward.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "Explain unemployment, inflation and deflation, one short sentence each.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Draw a line graph of these unemployment figures. 1929, 3 percent. 1931, 16 percent. 1933, 25 percent. 1935, 20 percent. 1937, 14 percent. 1938, 19 percent. Label the high point.",
+            "answer": "space",
+            "space": 2.0,
+            "visual": {
+              "kind": "table",
+              "rows": [
+                [
+                  "Year",
+                  "1929",
+                  "1931",
+                  "1933",
+                  "1935",
+                  "1937",
+                  "1938"
+                ],
+                [
+                  "Unemployed (%)",
+                  "3",
+                  "16",
+                  "25",
+                  "20",
+                  "14",
+                  "19"
+                ]
+              ]
+            }
+          },
+          {
+            "type": "problem",
+            "text": "What does the graph suggest about the years 1933 to 1937, and about 1938? What can't it prove?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "A farmer owes $600. Corn sells for 60 cents a bushel. How many bushels pay the debt? What if corn falls to 30 cents?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Why did sound banks fail along with weak ones?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Who is helped and who is hurt when prices rise fast? Give one of each.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Name one thing the New Deal did that helped, and one group that its laws left out.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "In a made-up country, unemployment goes from 5 to 9 percent, prices fall by 3 percent and factories make less than last year. Describe what is happening, and say who should worry.",
+            "answer": "lines",
+            "lines": 4
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Four numbers can tell you how an economy is feeling.",
+        "show": [
+          {
+            "text": "jobs"
+          },
+          {
+            "text": "prices"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Unemployment was about 3 percent in 1929 and about 25 percent in 1933. What does 25 percent mean?",
+        "options": [
+          {
+            "text": "25 people had no job"
+          },
+          {
+            "text": "About one worker in four had no job"
+          },
+          {
+            "text": "Work was 25 percent harder"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Percent means out of a hundred.",
+          "25 out of 100 is the same as one out of four."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Prices are falling across the whole country. What is that called?",
+        "options": [
+          {
+            "text": "Inflation"
+          },
+          {
+            "text": "Growth"
+          },
+          {
+            "text": "Deflation"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Inflation blows prices up. What lets the air out?",
+          "It starts with de, as in decrease."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Who is hurt most by fast-rising prices, and who by falling prices?",
+        "bins": [
+          {
+            "text": "Rising prices"
+          },
+          {
+            "text": "Falling prices"
+          }
+        ],
+        "items": [
+          {
+            "text": "someone with cash savings in a jar",
+            "bin": 0
+          },
+          {
+            "text": "a farmer with a big loan",
+            "bin": 1
+          },
+          {
+            "text": "a worker whose pay never changes",
+            "bin": 0
+          },
+          {
+            "text": "a shop with shelves of goods bought last year",
+            "bin": 1
+          }
+        ],
+        "hints": [
+          "Ask what each person's money or goods will be worth next year.",
+          "A loan stays the same size when prices fall, but it takes more crops to pay it."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the chain in order.",
+        "items": [
+          {
+            "text": "People fear for their jobs"
+          },
+          {
+            "text": "They spend less"
+          },
+          {
+            "text": "Shops sell less"
+          },
+          {
+            "text": "Shops let workers go"
+          }
+        ],
+        "hints": [
+          "What does a worried person do first?",
+          "One person's spending is another person's pay."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A bank is healthy, but a rumor makes everyone want their money today. What happens?",
+        "options": [
+          {
+            "text": "It can't pay everyone at once"
+          },
+          {
+            "text": "It pays everyone easily"
+          },
+          {
+            "text": "The rumor has no effect"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Does a bank keep all your money in a drawer?",
+          "Most of it has been lent out."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Unemployment fell from 1933 to 1937. What is the most careful conclusion?",
+        "options": [
+          {
+            "text": "The New Deal did nothing"
+          },
+          {
+            "text": "The New Deal ended the Depression alone"
+          },
+          {
+            "text": "Things improved, but we need more evidence on why"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Can one graph show a cause?",
+          "Several things changed in the same years."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You read twelve hard years from two lines.",
+        "offscreen": "Ask someone at home: which hurts us more, rising prices or fewer hours of work?"
+      }
+    ]
+  }
+}

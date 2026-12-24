@@ -1,0 +1,131 @@
+{
+  "id": "k2-u09-l05",
+  "order": 5,
+  "title": "The Guessing Computer",
+  "strand": "literacy",
+  "domain": "computing",
+  "standards": ["PK.CS", "RF.K.2.a"],
+  "skills": ["pa-rhyme-recognize", "lv-vocabulary-growth"],
+  "foundations": ["ELOF P-LIT 1", "ELOF P-LC 7"],
+  "objective": "I can guess the next word in a rhyme, and I know a talking computer guesses too and can be wrong, so we check with a grown-up.",
+  "objectiveChild": "I can guess the next word in a rhyme, and I know a talking computer guesses too and can be wrong, so we check with a grown-up.",
+  "durationMin": 15,
+  "sessions": 3,
+  "materials": [
+    "a book of nursery rhymes or any rhyming book",
+    "a box or paper bag to be a \"guessing computer\" mask (optional)",
+    "a paper bag for the picture cards",
+    "picture cards of rhyme endings (star, sheep, hill, boat)"
+  ],
+  "manipulatives": ["rhyme-cards", "picture-cards"],
+  "vocabulary": ["guess", "next word", "rhyme", "check", "computer"],
+  "review": ["k2-u01-l01", "k2-u02-l01", "k2-u07-l04", "k2-u09-l04"],
+  "checks": [
+    {
+      "id": "k2-u09-l05-check",
+      "prompt": "\"Finish the rhyme: Baa, baa, black... Now the computer says 'ship.' Is it right? What do we do when a computer tells us something?\"",
+      "lookFor": "finishes 3 rhymes, says the computer's silly guess is wrong with a reason, and says to check with a grown-up.",
+      "ifNotYet": "Almost: finishes the rhymes but agrees with a silly guess until you ask \"Are you sure?\", or doesn't name checking.\nNot yet: can't finish familiar rhymes. Sing and read rhymes daily and go back to Rhyme Time (k2-u01-l01).",
+      "standards": ["PK.CS", "RF.K.2.a"],
+      "ifEasy": "Sentences, not rhymes: \"I brush my...\" \"We eat with a...\" Your child guesses; sometimes more than one word fits. Ask: \"Could the computer guess a different word that also makes sense?\"",
+      "milestone": "Finishes 3 familiar rhymes with the right word, says whether a silly computer guess is right or wrong with a reason (\"cake doesn't rhyme\" or \"that's not how it goes\"), and says that you check a computer's answer with a grown-up, on 2 different days, in 2 formats (guessing game and the app)."
+    }
+  ],
+  "printablePdfs": ["printables/u09/k2-u09-l05.pdf"],
+  "printableSpec": {
+    "page_title": "The Guessing Computer",
+    "instructions_for_parent": "Read each rhyme aloud and stop before the last word. Your child circles the word that comes next. Then talk about it: 'A talking computer guesses the next word too. It can be wrong, so we check.'",
+    "sections": [
+      {
+        "type": "picture_choice_row",
+        "prompt": "Twinkle, twinkle, little...",
+        "pictures": ["car", "star", "cake"],
+        "answer": ["star"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Baa, baa, black...",
+        "pictures": ["sheep", "ship", "cow"],
+        "answer": ["sheep"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Row, row, row your...",
+        "pictures": ["cake", "boat", "goat"],
+        "answer": ["boat"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "The computer guessed this. Who do you check with? Circle a grown-up.",
+        "pictures": ["robot", "teacher", "mom"],
+        "answer": ["teacher", "mom"]
+      },
+      {"type": "draw_box", "prompt": "Draw the end of your favorite rhyme.", "lines": 0}
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Some computers can talk. They guess the next word, like you do in a rhyme.",
+        "show": {"picture": "robot"}
+      },
+      {
+        "type": "next-word",
+        "say": "Baa, baa, black... what comes next?",
+        "hints": ["Which one says baa?"],
+        "words": "Baa, baa, black",
+        "options": [{"picture": "sheep"}, {"picture": "cow"}, {"picture": "ship"}],
+        "answer": 0
+      },
+      {
+        "type": "next-word",
+        "say": "The cow jumped over the... what comes next?",
+        "hints": ["What is up high in the night sky?"],
+        "words": "Hey diddle diddle, the cow jumped over the",
+        "options": [{"picture": "moon"}, {"picture": "car"}],
+        "answer": 0
+      },
+      {
+        "type": "next-word",
+        "say": "Old MacDonald had a... what comes next?",
+        "hints": ["Where do the cows and pigs live?"],
+        "words": "Old MacDonald had a",
+        "options": [{"picture": "boat"}, {"picture": "farm"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "The computer said: row, row, row your cake. Is it right?",
+        "hints": ["Can you row a cake on the water?"],
+        "options": [{"picture": "thumbs-up"}, {"picture": "no-sign"}],
+        "answer": 1
+      },
+      {
+        "type": "next-word",
+        "say": "Row, row, row your... what comes next?",
+        "hints": ["What do you row on the water?"],
+        "words": "Row, row, row your",
+        "options": [{"picture": "cake"}, {"picture": "boat"}, {"picture": "sheep"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Which one can feel happy or sad?",
+        "hints": ["Is a robot a person or a machine?"],
+        "options": [{"picture": "robot"}, {"picture": "girl"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "A computer told you something. Who can help you check?",
+        "hints": ["Which one is a grown-up you know?"],
+        "options": [{"picture": "teacher"}, {"picture": "robot"}],
+        "answer": 0
+      },
+      {"type": "say-aloud", "say": "Say a rhyme and stop. Can your grown-up guess the next word?"},
+      {"type": "done", "say": "You guessed the next words, and you checked the computer!"}
+    ]
+  }
+}

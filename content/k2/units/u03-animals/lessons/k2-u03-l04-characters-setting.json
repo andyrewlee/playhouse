@@ -1,0 +1,151 @@
+{
+  "id": "k2-u03-l04",
+  "order": 4,
+  "title": "Who and Where: Characters and Setting; Draw and Tell",
+  "strand": "literacy",
+  "domain": "books-print",
+  "standards": ["RL.K.3", "W.K.3", "RL.K.1"],
+  "skills": ["rc-story-elements", "wr-narrative"],
+  "foundations": ["ELOF P-LIT 4", "ELOF P-LIT 6", "CA PLF Reading 4.1", "CA PLF Writing 1.2"],
+  "objective": "I can tell who is in a story and where it happens, and I can draw and tell my own story.",
+  "objectiveChild": "I can tell who is in a story and where it happens, and I can draw and tell my own story.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "the story Hen's Big Hat (in this lesson)",
+    "a sheet of paper folded into a book cover",
+    "crayons or markers",
+    "paper for drawing",
+    "2 or 3 toy animals (optional)",
+    "story cards: Who, Where, Character, Setting"
+  ],
+  "manipulatives": ["story-cards", "handwriting-paper"],
+  "vocabulary": [
+    "character",
+    "setting",
+    "who",
+    "where",
+    "when",
+    "story",
+    "author",
+    "title",
+    "cover",
+    "front",
+    "words",
+    "beginning",
+    "end",
+    "feel"
+  ],
+  "review": ["k2-u03-l03", "k2-u02-l04", "k2-u01-l04"],
+  "checks": [
+    {
+      "id": "k2-u03-l04-check",
+      "prompt": "After any read-aloud this week or next (this story, the Day 2 story, or a library book), ask: \"Who was in the story?\" and \"Where did it happen?\" Later, give paper and say: \"Draw a character and where it is, and tell me about it.\"",
+      "lookFor": "Names 2 or more characters and the setting with only a \"Who?\" or \"Where?\" prompt. Draws and tells at least one sentence about a character, setting or event.",
+      "ifNotYet": "Almost: Names the main character only, or the setting only with a choice of two. Draws but needs a question to say one word or phrase.\nNot yet: Can't name a character even with yes-or-no questions; does not want to draw or tell.",
+      "standards": ["RL.K.3", "W.K.3"],
+      "ifEasy": "Main and side characters: \"Who was the most important character? Who was only in one page?\"",
+      "milestone": "Names at least 2 characters and the setting of a story just heard, on 2 different days with 2 different stories, and draws a character in a setting while telling one thing that happened."
+    }
+  ],
+  "printablePdfs": ["printables/u03/k2-u03-l04.pdf"],
+  "printableSpec": {
+    "page_title": "Who and Where",
+    "instructions_for_parent": "Read 'Hen's Big Hat' first. Then read each line aloud. Characters are WHO the story is about; the setting is WHERE it happens. For the drawing, write your child's words on the lines as they tell you about it, and let them sign it.",
+    "sections": [
+      {
+        "type": "picture_choice_row",
+        "prompt": "Circle the characters in Hen's Big Hat.",
+        "pictures": ["hen", "car", "goat", "duck", "pizza"],
+        "answer": ["hen", "goat", "duck"]
+      },
+      {
+        "type": "picture_match",
+        "prompt": "Each character has a setting. Draw a line from the animal to where it is.",
+        "left": ["bird", "bee", "frog"],
+        "right": ["nest", "flower", "log"]
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Draw a character and where it is. Tell me about it, and I'll write your words.",
+        "lines": 2
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Stories have characters. Characters are who the story is about. Listen for who is in this story.",
+        "show": {"picture": "book"}
+      },
+      {
+        "type": "story",
+        "say": "",
+        "pages": [
+          {
+            "say": "On a little farm, next to a pond, lived a hen named Hen. Hen had a tall black hat.",
+            "picture": "hen"
+          },
+          {
+            "say": "One windy morning, whoosh! The wind blew Hen's hat right off her head.",
+            "picture": "wind"
+          },
+          {
+            "say": "Hen ran to the field. Goat was munching grass. Goat, have you seen my hat? Not me, said Goat.",
+            "picture": "goat"
+          },
+          {
+            "say": "Hen ran to the pond. Duck was splashing. Duck, have you seen my hat? Not me, said Duck.",
+            "picture": "duck"
+          },
+          {"say": "Hen ran to the barn. Dog opened one eye and said, look up.", "picture": "dog"},
+          {
+            "say": "Up in the big tree was Hen's hat, and a little bird was sitting in it. The wind blew my nest away, said Bird.",
+            "picture": "bird"
+          },
+          {
+            "say": "Hen smiled. You can keep it, she said. Soon there were three little eggs in the hat. The end.",
+            "picture": "egg"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Who was the story about? Tap the character.",
+        "options": [{"picture": "hen"}, {"picture": "car"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Who was splashing in the pond?",
+        "options": [{"picture": "goat"}, {"picture": "duck"}, {"picture": "dog"}],
+        "answer": 1
+      },
+      {
+        "type": "show",
+        "say": "The setting is where a story happens. Hen's story happened on a farm.",
+        "show": {"picture": "tractor"}
+      },
+      {
+        "type": "choose",
+        "say": "Where did Hen find her hat? Tap it.",
+        "options": [{"picture": "tree"}, {"picture": "car"}, {"picture": "boat"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Which one was a character in Hen's story?",
+        "options": [{"picture": "pizza"}, {"picture": "goat"}],
+        "answer": 1
+      },
+      {
+        "type": "show",
+        "say": "Now it's your turn to be an author. Get some paper and draw a character and where it is. Then tell a grown-up all about it.",
+        "show": {"picture": "crayon"}
+      },
+      {"type": "done", "say": "You found the characters and the setting! You are a story expert."}
+    ]
+  }
+}

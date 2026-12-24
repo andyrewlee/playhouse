@@ -1,0 +1,242 @@
+{
+  "id": "g6-m07-l04",
+  "order": 4,
+  "title": "Distance between points with absolute value",
+  "strand": "math",
+  "domain": "Math",
+  "standards": [
+    "6.NS.C.8",
+    "MP7"
+  ],
+  "objective": "Your child finds the distance between two points that share their first or their second coordinate. They use absolute value as each point's distance from an axis: when the points are on opposite sides of the axis they add the distances (from (−4, 2) to (3, 2) is 4 + 3 = 7), and when they are on the same side they subtract (from (−6, −1) to (−2, −1) is 6 − 2 = 4). They check by counting squares and use the idea to find a point a given distance away.",
+  "objectiveChild": "I can use absolute value to find the distance between two points on the same horizontal or vertical line.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Masking tape",
+    "A marker",
+    "A small toy",
+    "Sticky notes",
+    "Graph paper",
+    "A ruler",
+    "A red pencil and a blue pencil",
+    "Three dice",
+    "A kitchen thermometer, if you have one",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {
+      "word": "absolute value",
+      "meaning": "How far a number is from 0, without caring which side. |−4| = 4 and |4| = 4."
+    },
+    {
+      "word": "distance",
+      "meaning": "How far apart two points are. A distance is never negative."
+    },
+    {
+      "word": "horizontal",
+      "meaning": "Going straight across, left and right. Points on a horizontal line have the same y-coordinate."
+    },
+    {
+      "word": "vertical",
+      "meaning": "Going straight up and down. Points on a vertical line have the same x-coordinate."
+    }
+  ],
+  "prerequisites": [
+    "g6-m07-l03",
+    "g6-m07-l02"
+  ],
+  "checks": [
+    {
+      "id": "g6-m07-l04-c1",
+      "prompt": "Say: 'How far apart are (−4, 2) and (3, 2)? Explain how you know using absolute value, then count squares to check.'",
+      "lookFor": "7 units. |−4| = 4 and |3| = 3; the points are on opposite sides of the y-axis, so 4 + 3 = 7.",
+      "ifNotYet": "Plot both points and color the path from each point to the y-axis in a different color. Ask 'How long is the red part? The blue part? How long is the whole path?' Do one pair a day for a week, then ask again.",
+      "standards": [
+        "6.NS.C.8"
+      ],
+      "milestone": "All checks right on one day, with a reason about which side of the axis each point is on."
+    },
+    {
+      "id": "g6-m07-l04-c2",
+      "prompt": "Say: 'How far apart are (5, −1) and (5, −9)?'",
+      "lookFor": "8 units. Both points are below the x-axis, so the distance is |−9| − |−1| = 9 − 1 = 8.",
+      "ifNotYet": "Draw a vertical number line from 0 down to −10 and mark −1 and −9. Ask 'Are they on the same side of 0? Does the path go through 0?' Do one same-side pair a day for a week.",
+      "standards": [
+        "6.NS.C.8"
+      ],
+      "milestone": "All checks right on one day, with a reason about which side of the axis each point is on."
+    },
+    {
+      "id": "g6-m07-l04-c3",
+      "prompt": "Say: 'Point A is (−2, 6). Point B is 8 units straight below A. What are the coordinates of B?'",
+      "lookFor": "(−2, −2). Moving straight down keeps the x-coordinate. From 6, going down 6 reaches the x-axis, and 2 more is −2.",
+      "ifNotYet": "Count it on the graph one square at a time, saying the y-coordinate at each square. Then ask 'How far was it to the x-axis? How much farther did you go?' Do one a day for a week.",
+      "standards": [
+        "6.NS.C.8"
+      ],
+      "milestone": "All checks right on one day, with a reason about which side of the axis each point is on."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m07-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Distance between points with absolute value",
+        "instructions_parent": "Before each problem your child writes \"same\" or \"opp\" beside it for same side or opposite sides of the axis, then finds the distance with absolute values. They can check any answer by plotting the points on the grid and counting squares.",
+        "items": [
+          {"type": "info", "text": "Use this grid to check any problem by counting squares.", "visual": {"kind": "coordinate", "min": -10, "size": 10, "label_every": 2}},
+          {"type": "problem", "text": "Amaru sets two soccer cones at (1, 4) and (6, 4) on a field map. How far apart are they?", "answer": "box"},
+          {"type": "problem", "text": "How far apart are (−3, 4) and (6, 4)?", "answer": "box"},
+          {"type": "problem", "text": "How far apart are (−7, −2) and (−1, −2)?", "answer": "box"},
+          {"type": "problem", "text": "On a graph where y is meters above sea level, a gull is at (2, 5) and a fish at (2, −3). How far apart are they?", "answer": "box"},
+          {"type": "problem", "text": "Bashir climbs straight up a cave ladder from (−4, −10) to (−4, −1). Each unit is 1 meter. How far does he climb?", "answer": "box"},
+          {"type": "problem", "text": "How far apart are (−2.5, 3) and (4, 3)?", "answer": "box"},
+          {"type": "problem", "text": "How far apart are (0, 7) and (0, −7)?", "answer": "box"},
+          {"type": "problem", "text": "Keiko stands at (−1, 3) on a street map. Name two spots on the same horizontal street that are exactly 6 blocks from her.", "answer": "box", "box_width": 1.9},
+          {"type": "problem", "text": "A point is 10 units straight above (−3, −4). What are its coordinates?", "answer": "box"},
+          {"type": "problem", "text": "Can you use today's method to find the distance between (1, 2) and (4, 6)? Explain.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "To find the distance between (−4, 2) and (3, 2), add how far each one is from the y-axis.",
+        "show": [
+          {
+            "text": "(−4, 2) to (3, 2)"
+          },
+          {
+            "text": "|−4| = 4 and |3| = 3"
+          },
+          {
+            "text": "Opposite sides: 4 + 3 = 7"
+          }
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Two points on a horizontal line are on opposite sides of the y-axis. One is 4 units from it and the other is 2 units from it. How far apart are the points?",
+        "a": 4,
+        "b": 2,
+        "op": "+",
+        "options": [
+          2,
+          6,
+          8
+        ],
+        "answer": 6,
+        "hints": [
+          "Draw the path from one point to the other. Does it pass through the y-axis?",
+          "The path has two parts, one on each side of the y-axis. Add the two parts."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Two points on a horizontal line are both left of the y-axis. One is 9 units from it and the other is 2 units from it. How far apart are the points?",
+        "a": 9,
+        "b": 2,
+        "op": "-",
+        "options": [
+          5,
+          7,
+          11
+        ],
+        "answer": 7,
+        "hints": [
+          "Both points are on the same side, so the path never reaches the y-axis. Which point is farther from it?",
+          "Take the shorter distance away from the longer one."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How far apart are (3, 6) and (3, −4)?",
+        "options": [
+          {
+            "text": "2 units"
+          },
+          {
+            "text": "10 units"
+          },
+          {
+            "text": "7 units"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "The x-coordinates match, so the path is straight up and down. Is one point above the x-axis and one below?",
+          "How far is each point from the x-axis? Opposite sides means you add."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How far apart are (−1.5, −2) and (−1.5, −8)?",
+        "options": [
+          {
+            "text": "6 units"
+          },
+          {
+            "text": "10 units"
+          },
+          {
+            "text": "6.5 units"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Both y-coordinates are negative. Are the points on the same side of the x-axis or opposite sides?",
+          "Same side means you subtract the distances from the x-axis. The −1.5 doesn't change the distance."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which point is exactly 5 units from (−2, 1)?",
+        "options": [
+          {
+            "text": "(−2, −3)"
+          },
+          {
+            "text": "(3, 6)"
+          },
+          {
+            "text": "(3, 1)"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Today's method only works for points that share a coordinate. Check each choice: how far from (−2, 1) is it?",
+          "(−2, −3) is straight below. Is that 5 units? Count from 1 down past 0."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mia says (−3, 2) and (5, 2) are 2 units apart, because 5 − 3 = 2. What is the true distance?",
+        "options": [
+          {
+            "text": "2 units"
+          },
+          {
+            "text": "5 units"
+          },
+          {
+            "text": "8 units"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Are the points on the same side of the y-axis or opposite sides?",
+          "How far is each point from the y-axis? Should you add or subtract those distances?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You used absolute value to find distances: add when the points are on opposite sides of an axis, subtract when they're on the same side.",
+        "offscreen": "Use a thermometer or a weather report: if it's −3 degrees in the morning and 5 degrees in the afternoon, how many degrees did it warm up?"
+      }
+    ]
+  }
+}

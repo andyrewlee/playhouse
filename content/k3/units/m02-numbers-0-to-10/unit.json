@@ -1,0 +1,164 @@
+{
+  "id": "k3-m02",
+  "number": 2,
+  "title": "Numbers 0 to 10",
+  "theme": "Math",
+  "weeks": [3, 4, 5, 6, 7],
+  "lessons": [
+    "k3-m02-l01",
+    "k3-m02-l02",
+    "k3-m02-l03",
+    "k3-m02-l04",
+    "k3-m02-l05",
+    "k3-m02-l06",
+    "k3-m02-l07"
+  ],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "k3-m02-check-01",
+      "prompt": "Show four number cards one at a time: 7, 2, 9, 0. 'What number is this?'",
+      "lookFor": "7, 2, 9, 0 (zero).",
+      "ifNotYet": "Revisit k3-m02-l01, k3-m02-l02, k3-m02-l03. Play: Numeral writing with a finger in salt, sand or shaving cream, then on paper (k3-pr-number-writing). Say the start dot and the stroke out loud. Count-and-label: count a handful of pasta, write the number on a sticky note, check together. Include an empty bowl for 0. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.A.3"],
+      "milestone": "Secure (mastered): 6 or more of 7 points, with no item at 0 (about 80%). Developing: 4 to 5 points, or any item at 0. Not yet: fewer than 4 points.",
+      "lessons": ["k3-m02-l01", "k3-m02-l02", "k3-m02-l03"]
+    },
+    {
+      "id": "k3-m02-check-05",
+      "prompt": "Line up 10 counters. 'Touch and count each one.'",
+      "lookFor": "10, one number per counter.",
+      "ifNotYet": "Revisit k3-m02-l03, k3-m01-l02. Play: Touch-and-say: count toys while your child moves each one from one plate to another, one number per toy. Clap counting: one clap for each number as they tap each object. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.B.4.a"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m02-l03"]
+    },
+    {
+      "id": "k3-m02-check-07",
+      "prompt": "Scatter 7 toys. Your child counts them. 'How many toys?'",
+      "lookFor": "7.",
+      "ifNotYet": "Revisit k3-m02-l04, k3-m01-l03, k3-m01-l04. Play: 'How many? Don't count again!': after your child counts a group, ask how many. Then shuffle the group and ask again. Count the same toys in a different order, starting from a different toy, and notice the answer stays the same. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.B.4.b"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m02-l04"]
+    },
+    {
+      "id": "k3-m02-check-09",
+      "prompt": "Make an array of 2 rows of 4 counters. 'How many?'",
+      "lookFor": "8.",
+      "ifNotYet": "Revisit k3-m02-l05, k3-m02-l06, k3-m01-l03, k3-m01-l04. Play: Quick looks with dot cards (k3-pr-dot-cards): flash for 2 seconds, 'How many? How did you see it?' Snack counting: 'Count out 8 crackers for your plate.' Then line them up, make a circle, and count again. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.B.5"],
+      "milestone": "Secure (mastered): 4 or more of 5 points, with no item at 0 (about 80%). Developing: 3 to 3 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-m02-l05", "k3-m02-l06"]
+    },
+    {
+      "id": "k3-m02-check-12",
+      "prompt": "Build a tower of 5 blocks; your child counts it. Add one block. 'How many now?'",
+      "lookFor": "6.",
+      "ifNotYet": "Revisit k3-m02-l07. Play: Tower game: build a tower, add one block, 'How many now?' Say the pattern: 'One more is the next number.' Staircase: build towers of 1 to 10 cubes side by side and talk about how each is one more. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.B.4.c"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m02-l07"]
+    },
+    {
+      "id": "k3-m02-check-02",
+      "prompt": "'Write the number 6.' Then 'Write the number 3.'",
+      "lookFor": "6 and 3, readable.",
+      "ifNotYet": "Revisit k3-m02-l01, k3-m02-l02, k3-m02-l03. Play: Numeral writing with a finger in salt, sand or shaving cream, then on paper (k3-pr-number-writing). Say the start dot and the stroke out loud. Count-and-label: count a handful of pasta, write the number on a sticky note, check together. Include an empty bowl for 0. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.A.3"],
+      "milestone": "Secure (mastered): 6 or more of 7 points, with no item at 0 (about 80%). Developing: 4 to 5 points, or any item at 0. Not yet: fewer than 4 points.",
+      "lessons": ["k3-m02-l01", "k3-m02-l02", "k3-m02-l03"]
+    },
+    {
+      "id": "k3-m02-check-06",
+      "prompt": "Show the empty cup. 'Count the toys in my cup.'",
+      "lookFor": "'There aren't any! Zero.'",
+      "ifNotYet": "Revisit k3-m02-l03, k3-m01-l02. Play: Touch-and-say: count toys while your child moves each one from one plate to another, one number per toy. Clap counting: one clap for each number as they tap each object. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.B.4.a"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m02-l03"]
+    },
+    {
+      "id": "k3-m02-check-08",
+      "prompt": "Point to a line of 5 counters. 'I counted these from this end and got 5. If you count from the other end, what will you get?'",
+      "lookFor": "5, the same.",
+      "ifNotYet": "Revisit k3-m02-l04, k3-m01-l03, k3-m01-l04. Play: 'How many? Don't count again!': after your child counts a group, ask how many. Then shuffle the group and ask again. Count the same toys in a different order, starting from a different toy, and notice the answer stays the same. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.B.4.b"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m02-l04"]
+    },
+    {
+      "id": "k3-m02-check-10",
+      "prompt": "Make a circle of 9 counters. 'How many in the circle? Where will you start?'",
+      "lookFor": "9.",
+      "ifNotYet": "Revisit k3-m02-l05, k3-m02-l06, k3-m01-l03, k3-m01-l04. Play: Quick looks with dot cards (k3-pr-dot-cards): flash for 2 seconds, 'How many? How did you see it?' Snack counting: 'Count out 8 crackers for your plate.' Then line them up, make a circle, and count again. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.B.5"],
+      "milestone": "Secure (mastered): 4 or more of 5 points, with no item at 0 (about 80%). Developing: 3 to 3 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-m02-l05", "k3-m02-l06"]
+    },
+    {
+      "id": "k3-m02-check-13",
+      "prompt": "'I have 8 blocks. If I put one more on, how many will I have?' (Say it; don't show it.)",
+      "lookFor": "9.",
+      "ifNotYet": "Revisit k3-m02-l07. Play: Tower game: build a tower, add one block, 'How many now?' Say the pattern: 'One more is the next number.' Staircase: build towers of 1 to 10 cubes side by side and talk about how each is one more. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.B.4.c"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m02-l07"]
+    },
+    {
+      "id": "k3-m02-check-03",
+      "prompt": "Hold up the empty plate. 'How many cookies are on this plate? Find the number card that shows it.'",
+      "lookFor": "The 0 card.",
+      "ifNotYet": "Revisit k3-m02-l01, k3-m02-l02, k3-m02-l03. Play: Numeral writing with a finger in salt, sand or shaving cream, then on paper (k3-pr-number-writing). Say the start dot and the stroke out loud. Count-and-label: count a handful of pasta, write the number on a sticky note, check together. Include an empty bowl for 0. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.A.3"],
+      "milestone": "Secure (mastered): 6 or more of 7 points, with no item at 0 (about 80%). Developing: 4 to 5 points, or any item at 0. Not yet: fewer than 4 points.",
+      "lessons": ["k3-m02-l01", "k3-m02-l02", "k3-m02-l03"]
+    },
+    {
+      "id": "k3-m02-check-11",
+      "prompt": "Put 15 counters in a pile. 'Count out 7 for me.'",
+      "lookFor": "Exactly 7.",
+      "ifNotYet": "Revisit k3-m02-l05, k3-m02-l06, k3-m01-l03, k3-m01-l04. Play: Quick looks with dot cards (k3-pr-dot-cards): flash for 2 seconds, 'How many? How did you see it?' Snack counting: 'Count out 8 crackers for your plate.' Then line them up, make a circle, and count again. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.B.5"],
+      "milestone": "Secure (mastered): 4 or more of 5 points, with no item at 0 (about 80%). Developing: 3 to 3 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-m02-l05", "k3-m02-l06"]
+    },
+    {
+      "id": "k3-m02-check-04",
+      "prompt": "Put 8 counters down. 'Count them and write how many.'",
+      "lookFor": "8.",
+      "ifNotYet": "Revisit k3-m02-l01, k3-m02-l02, k3-m02-l03. Play: Numeral writing with a finger in salt, sand or shaving cream, then on paper (k3-pr-number-writing). Say the start dot and the stroke out loud. Count-and-label: count a handful of pasta, write the number on a sticky note, check together. Include an empty bowl for 0. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.A.3"],
+      "milestone": "Secure (mastered): 6 or more of 7 points, with no item at 0 (about 80%). Developing: 4 to 5 points, or any item at 0. Not yet: fewer than 4 points.",
+      "lessons": ["k3-m02-l01", "k3-m02-l02", "k3-m02-l03"]
+    },
+    {
+      "id": "k3-m02-check-m1",
+      "prompt": "Put 15 counters in a pile. 'Count out 7 counters for the cookie plate. Then write the number on a note for the plate.'",
+      "lookFor": "Exactly 7 counters and a 7 your child can read. do they stop at 7? Note a backward 7, but score it as written.",
+      "ifNotYet": "Revisit k3-m02-l01, k3-m02-l02, k3-m02-l03, k3-m02-l05, k3-m02-l06. Play: Snack orders: your child writes a number on a slip, then counts out that many crackers. Swap jobs: you write, they fill the order. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["K.CC.B.5", "K.CC.A.3"],
+      "lessons": ["k3-m02-l01", "k3-m02-l02", "k3-m02-l03", "k3-m02-l05", "k3-m02-l06"]
+    },
+    {
+      "id": "k3-m02-check-m2",
+      "prompt": "Build a tower of 6 blocks; your child counts it. Lay out number cards 5 to 9. 'I'm adding one more block. Find the card that shows how many there will be.' Add the block and let them check.",
+      "lookFor": "The 7 card. Does your child know it's 7 before you add the block, or do they count them all again?",
+      "ifNotYet": "Revisit k3-m02-l01, k3-m02-l02, k3-m02-l03, k3-m02-l07. Play: One-more stairs: build towers of 1 to 10 side by side and put the matching number card on each step. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["K.CC.B.4.c", "K.CC.A.3"],
+      "lessons": ["k3-m02-l01", "k3-m02-l02", "k3-m02-l03", "k3-m02-l07"]
+    }
+  ],
+  "manipulativePdfs": [
+    "printables/pdf/k3-pr-number-writing.pdf",
+    "printables/pdf/k3-pr-number-cards-0-20.pdf",
+    "printables/pdf/k3-pr-ten-frame.pdf",
+    "printables/pdf/k3-pr-number-line-0-10.pdf",
+    "printables/pdf/k3-pr-double-ten-frame.pdf",
+    "printables/pdf/k3-pr-dot-cards.pdf"
+  ]
+}

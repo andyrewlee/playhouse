@@ -1,0 +1,119 @@
+{
+  "id": "g8-h02-l02",
+  "order": 2,
+  "title": "Slavery, resistance and abolition",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.His.6.6-8", "D2.Civ.14.6-8"],
+  "objective": "Your child compares an enslaver's advertisement for Harriet Jacobs with her own book and explains how each writer's position shaped what was recorded and what was left out. They compare how abolitionists worked for change with how people do it today.",
+  "objectiveChild": "I can explain why a source says what it says, what it leaves out, and how people fought to end slavery.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "Two sheets of paper for the sources",
+    "A tape measure, and tape or string for the floor",
+    "Six index cards",
+    "12 coins and a timer",
+    "Three modern texts, such as an ad, a menu and a notice",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "abolition", "meaning": "The ending of slavery." },
+    { "word": "resistance", "meaning": "Ways of refusing or fighting against power." },
+    { "word": "perspective", "meaning": "How things look from where a person stands: their place, beliefs and interests." },
+    { "word": "petition", "meaning": "A written request to people in power, signed by those who agree." },
+    { "word": "narrative", "meaning": "A story of events. Many people who escaped slavery published a narrative of their lives." }
+  ],
+  "prerequisites": ["g8-h02-l01"],
+  "checks": [
+    {
+      "id": "g8-h02-l02-c1",
+      "prompt": "Say: 'A captain's logbook says the enslaved people on his ship were quiet and well. Why might he write that? What would you look for next?'",
+      "lookFor": "He wanted to look like a good captain or to protect the business, and wasn't likely to record suffering or resistance. Looks for another kind of source, such as the words of a person who was aboard, a doctor's list or a count of deaths.",
+      "ifNotYet": "Do one row of the silence chart together: what did he want, what could he know, what would he leave out?",
+      "standards": ["D2.His.6.6-8"],
+      "milestone": "Explains how a writer's position shapes a source, and compares ways of working for change."
+    },
+    {
+      "id": "g8-h02-l02-c2",
+      "prompt": "Say: 'Abolitionists printed newspapers, signed petitions, went to court and hid people. Choose two. What do people do today that is like each one, and what is different?'",
+      "lookFor": "Two fair matches with one likeness and one difference, such as petitions on paper and online, or a narrative and a video, including what is risked.",
+      "ifNotYet": "Lay out the six cards again and talk about one a day: who was meant to change, and what did it cost the person doing it?",
+      "standards": ["D2.Civ.14.6-8"],
+      "milestone": "Explains how a writer's position shapes a source, and compares ways of working for change."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-h02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Slavery, resistance and abolition",
+        "instructions_parent": "Sources away. In 4 and 5, look for a reason that fits this writer and his readers. Stop and talk whenever your child needs to.",
+        "items": [
+          { "type": "problem", "text": "What is abolition? Name two ways people worked for it.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Give two ways enslaved people resisted besides running away.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why do we have many more papers by enslavers than by enslaved people?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Norcom wrote that Harriet left \"without any known cause\". Why would he write that in a public advertisement?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name one thing his advertisement tells us that he probably didn't mean to tell.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "How did Jean Fagan Yellin show that Jacobs's book was true? Why had people doubted it?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Choose one way abolitionists tried to change people's minds and one way people do it today. Draw a two-column chart: what is alike and what is different?", "answer": "space", "space": 1.6 },
+          { "type": "problem", "text": "A factory's records from 1900 list a girl as \"discharged, troublesome\". What would you want to know? Name two other sources you'd look for, and what each might show.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Every record was made by someone who wanted something. Think like a historian.", "show": [{ "text": "Who wrote it?" }, { "text": "What is missing?" }] },
+      {
+        "type": "choose",
+        "say": "An enslaver's ad says a woman ran away for no known reason. Why might he say so?",
+        "options": [{ "text": "He had asked her, and she said so" }, { "text": "The law made him write it" }, { "text": "The real reason would make him look bad" }],
+        "answer": 2,
+        "hints": ["Who reads a newspaper ad? His neighbors.", "He wants help finding her, not questions about himself."]
+      },
+      {
+        "type": "choose",
+        "say": "Why are there fewer writings by enslaved people than by enslavers?",
+        "options": [{ "text": "They were often kept from learning to write" }, { "text": "They had nothing to say" }, { "text": "Paper had not been invented" }],
+        "answer": 0,
+        "hints": ["Who controlled schools and books?", "In some states, teaching an enslaved person to read was a crime."]
+      },
+      {
+        "type": "sort",
+        "say": "Which source is more likely to tell us this about slavery?",
+        "bins": [{ "text": "An enslaver's account book" }, { "text": "A narrative by someone who escaped" }],
+        "items": [
+          { "text": "the price of cotton sold", "bin": 0 },
+          { "text": "how it felt to leave a child", "bin": 1 },
+          { "text": "how people planned escapes", "bin": 1 },
+          { "text": "how much was spent on shoes", "bin": 0 }
+        ],
+        "hints": ["Which facts would a business write down?", "Money goes in the account book. Feelings and secrets go in the narrative."]
+      },
+      {
+        "type": "choose",
+        "say": "A writer wants readers to end slavery. What does that tell you about her book?",
+        "options": [{ "text": "It must be false" }, { "text": "She had a purpose, and it can still be true" }, { "text": "It must be perfect" }],
+        "answer": 1,
+        "hints": ["Can someone want something and also tell the truth?", "Purpose tells you what to check. It doesn't tell you the answer."]
+      },
+      {
+        "type": "choose",
+        "say": "Thousands of people sent Congress petitions against slavery. What is most like that today?",
+        "options": [{ "text": "Buying a flag" }, { "text": "Watching the news alone" }, { "text": "Signing a public letter to lawmakers" }],
+        "answer": 2,
+        "hints": ["What was a petition for?", "It showed people in power how many others agreed."]
+      },
+      {
+        "type": "choose",
+        "say": "Scholars once said Harriet Jacobs's book was fiction. What proved them wrong?",
+        "options": [{ "text": "Letters and records that matched it" }, { "text": "A film about her" }, { "text": "The book's cover" }],
+        "answer": 0,
+        "hints": ["What would you need in order to check a true story?", "A researcher matched the people in the book to real papers."]
+      },
+      { "type": "done", "say": "You read what's there, and you notice what isn't.", "offscreen": "Read one ad today. What does it admit by accident?" }
+    ]
+  }
+}

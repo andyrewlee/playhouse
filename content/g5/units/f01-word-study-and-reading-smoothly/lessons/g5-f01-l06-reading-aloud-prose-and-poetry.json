@@ -1,0 +1,141 @@
+{
+  "id": "g5-f01-l06",
+  "order": 6,
+  "title": "Reading aloud: prose and poetry",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.5.4.b", "RF.5.4.a"],
+  "objective": "Your child reads a story and a poem aloud with accuracy, an appropriate rate and expression, and gets smoother on each new reading. Your child plans a reading before performing it: marking phrases and pauses, choosing a voice for each speaker, changing pace when the mood changes, and carrying on where a line of poetry runs into the next. Your child times three readings of the story, charts the words read correctly in a minute, rates their own expression, and tells what each text is about and how its mood changes.",
+  "objectiveChild": "I can plan and practice a reading so a story or poem sounds smooth and full of feeling, and get better each time I read it.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Copies of The Blackout and The Kite, below",
+    "A flashlight",
+    "A timer or a phone set to timer mode",
+    "A pencil",
+    "Graph paper or plain paper for a reading chart",
+    "An index card for the expression scale",
+    "Eight slips of paper",
+    "A recording app or voice recorder, if you have one"
+  ],
+  "vocabulary": [
+    {"word": "rate", "meaning": "How fast you read aloud. A good rate sounds like talking, and it can slow down or speed up to match what is happening."},
+    {"word": "expression", "meaning": "Reading with feeling, so your voice shows what the words mean and how a character feels."},
+    {"word": "mood", "meaning": "The feeling a story or poem gives you, like spooky, cozy or excited."},
+    {"word": "run-on line", "meaning": "A line of poetry where the sentence doesn't stop at the end of the line but keeps going into the next one."}
+  ],
+  "prerequisites": ["g5-f01-l05", "g4-f01-l06"],
+  "checks": [
+    {
+      "id": "g5-f01-l06-c1",
+      "prompt": "After two practice readings, your child reads The Blackout aloud to you a third time. Listen for accuracy, rate and expression, and time the first minute.",
+      "lookFor": "Almost every word right, at a talking pace, in phrases. Nico's lines sound nervous and then excited, Grandma Rosa's lines sound calm and warm, and the reading slows down in the cozy middle and speeds up when the lights come back. The words correct in one minute are higher than on the first reading.",
+      "ifNotYet": "Use I read, we read, you read: read one paragraph aloud while your child follows, read it together, then your child reads it alone. Do one paragraph a day for about a week, and record the last reading so your child can hear the change.",
+      "standards": ["RF.5.4.b"],
+      "milestone": "Secure: smooth, accurate and expressive on the third reading, without a hint."
+    },
+    {
+      "id": "g5-f01-l06-c2",
+      "prompt": "Your child reads The Kite silently once, then aloud twice. Then ask: 'How does the mood change from the first stanza to the last? How did your voice and your pace show that?'",
+      "lookFor": "Your child carries on through the run-on lines (after gust, swooped and string), reads the first stanza slow and lazy, speeds up and gets louder in the second and third, and slows down for the quiet last stanza. Your child explains the change: lazy and still, then sudden and exciting, then joyful flying, then calm and a little wistful, with words from the poem as proof.",
+      "ifNotYet": "Read one stanza a day for a week as echo reading: you read a stanza, your child copies your pace and phrasing, then reads it alone. Draw an arrow at each run-on line first. Afterward, ask how that stanza feels.",
+      "standards": ["RF.5.4.b", "RF.5.4.a"],
+      "milestone": "Secure: read with fitting pace and expression, and the change in mood explained with words from the poem."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-f01-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Reading aloud: prose and poetry",
+        "instructions_parent": "Both texts are printed above, so your child can mark slashes and arrows right on The Kite. Have a timer ready for problems 6 to 8; you time one minute, count the words read correctly and fill in the chart together.",
+        "items": [
+          {"type": "passage", "part": "The Blackout"},
+          {"type": "info", "text": "**The Kite**\nAll morning the wind was a whisper,\ntoo lazy to bother a tree,\nand my kite lay flat in the meadow,\nas still as a kite could be."},
+          {"type": "info", "text": "Then out of the west came a gust\nthat tugged at my sleeve and my hair,\nand I ran, and the string sang tight,\nand the kite leaped up in the air!"},
+          {"type": "info", "text": "Higher, and higher, and higher,\nover the barn and the trees,\nit danced with the swallows and swooped\nand rode on the back of the breeze."},
+          {"type": "info", "text": "Now the sun is low, and the string\nis wound on its stick by my bed,\nbut I still feel the pull of that kite\nand the sky wide open ahead."},
+          {"type": "oral", "text": "Read the first stanza of The Kite aloud. Draw a slash wherever you pause."},
+          {"type": "oral", "text": "Read the third stanza. Draw an arrow where the sentence runs on, and read it in one breath."},
+          {"type": "problem", "text": "Read Nico's two lines, \"Grandma? Is the whole street dark?\" and \"Hooray! We're saved!\" How are they different?", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "Read Grandma Rosa's line \"Not that day\" and the sentence after it, as she would say them."},
+          {"type": "problem", "text": "Read the paragraph that begins \"Then, with a hum and a click.\" Should it be faster or slower than the paragraph before it?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Read The Blackout aloud while a grown-up times one minute. Write the words correct and your expression score on the chart (Reading 4).", "visual": {"kind": "table", "rows": [["", "Words correct in 1 minute", "Expression score"], ["Reading 4", "", ""], ["Reading 5", "", ""], ["Reading 6", "", ""]]}},
+          {"type": "oral", "text": "Reread it, timed and scored (Reading 5)."},
+          {"type": "problem", "text": "Reread it once more, timed and scored (Reading 6). Which reading was best? Why?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What is The Blackout mostly about? Tell it in two sentences.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "How does the mood of The Kite change from the first stanza to the last? Give one word from each stanza as proof.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A smooth reader reads the words right, at a rate that fits, with feeling. Practice a text a few times, and each reading gets better.", "show": [{"text": "accuracy"}, {"text": "rate"}, {"text": "expression"}]},
+      {
+        "type": "choose",
+        "say": "In The Blackout, the lights go out and Nico whispers: Grandma? Is the whole street dark? How should you read his line?",
+        "options": [{"text": "loud and cheerful"}, {"text": "softly, a little scared, with your voice rising at the questions"}, {"text": "fast and flat, like reading a list"}],
+        "answer": 1,
+        "hints": ["Which word in the story tells how Nico says it?", "Think about how you would feel in a sudden blackout. Look at the end marks too."]
+      },
+      {
+        "type": "choose",
+        "say": "Grandma Rosa tells her story slowly, by candlelight. What rate fits her storytelling?",
+        "options": [{"text": "slow and calm, with pauses"}, {"text": "as fast as you can"}],
+        "answer": 0,
+        "hints": ["What is the mood in that part of the story: rushed, or cozy?", "The story says she speaks slowly. Which choice matches?"]
+      },
+      {
+        "type": "choose",
+        "say": "In The Kite, a line ends with the word gust, and the next line goes on: that tugged at my sleeve. What should you do at the end of the gust line?",
+        "options": [{"text": "Take a long stop, because every line needs one."}, {"text": "Keep going, because the sentence continues."}],
+        "answer": 1,
+        "hints": ["Is there a comma or period after gust?", "Read the two lines together: a gust that tugged at my sleeve. Where does the idea really end?"]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the stanzas of The Kite by the pace that fits them.",
+        "bins": [{"text": "slower"}, {"text": "faster"}],
+        "items": [
+          {"text": "the wind was a whisper, too lazy to bother a tree", "bin": 0},
+          {"text": "the sun is low, and the string is wound on its stick", "bin": 0},
+          {"text": "I ran, and the string sang tight", "bin": 1},
+          {"text": "higher, and higher, and higher", "bin": 1}
+        ],
+        "hints": ["Which lines are calm and still, and which are full of action?", "Running and climbing higher are exciting. A lazy wind and a low sun are quiet."]
+      },
+      {
+        "type": "choose",
+        "say": "Sam read the same story three times and got 118 words right in one minute, then 131, then 140. What does that show?",
+        "options": [{"text": "The reading got smoother each time."}, {"text": "The reading got slower each time."}],
+        "answer": 0,
+        "hints": ["Are the numbers getting bigger or smaller?", "More words right in the same minute means smoother, more accurate reading. Which choice says that?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which reading of The Blackout would sound best?",
+        "options": [{"text": "the fastest reading, even with mistakes"}, {"text": "a reading in the same voice from start to finish"}, {"text": "a reading that changes pace and voice as the mood changes"}],
+        "answer": 2,
+        "hints": ["Good reading aloud isn't a race. What else matters?", "The story starts scary, gets cozy and ends with a surprise. Should your voice stay the same the whole time?"]
+      },
+      {
+        "type": "choose",
+        "say": "In The Blackout, why does Ava say the blackout was the best part of the night?",
+        "options": [{"text": "Because the TV show was boring."}, {"text": "Because Grandma Rosa told a story and they spent time together."}, {"text": "Because she likes the cold."}],
+        "answer": 1,
+        "hints": ["Find what the family did while the lights were out.", "Reread the end. What does Ava wish had lasted longer?"]
+      },
+      {
+        "type": "choose",
+        "say": "How does the mood of The Kite change at the very end?",
+        "options": [{"text": "It turns calm and thoughtful, remembering the fun."}, {"text": "It turns scary and angry."}, {"text": "It stays wild and loud."}],
+        "answer": 0,
+        "hints": ["Reread the last stanza. Where is the kite now, and what time of day is it?", "The speaker still feels the pull of the kite. Is that a loud feeling or a quiet one?"]
+      },
+      {"type": "done", "say": "You can plan and practice a reading so it sounds smooth and full of feeling! Now let's play away from the screen.", "offscreen": "Encore: choose a favorite page from any book or a short poem. Practice it three times, then perform it for someone at home."}
+    ]
+  }
+}

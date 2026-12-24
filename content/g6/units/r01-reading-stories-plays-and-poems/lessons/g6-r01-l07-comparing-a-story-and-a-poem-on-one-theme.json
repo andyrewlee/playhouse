@@ -1,0 +1,165 @@
+{
+  "id": "g6-r01-l07",
+  "order": 7,
+  "title": "Comparing a story and a poem on one theme",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.6.9", "RL.6.2"],
+  "objective": "Your child compares and contrasts a historical fiction story and a poem that approach the same theme, hope as something you do and not just something you feel, and explains how each form gets the theme across in its own way. They also summarize the story objectively.",
+  "objectiveChild": "I can compare how a story and a poem approach the same theme, and summarize a story without my opinions.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The story The Coffee Can Garden and the poem What the Gardener Knows, printed in large type",
+    "A dry bean or seed",
+    "Two pieces of string about four feet long",
+    "Index cards",
+    "Two colors of highlighter",
+    "A pencil",
+    "A clean can or pot",
+    "Potting soil",
+    "Zinnia or bean seeds"
+  ],
+  "vocabulary": [
+    {"word": "genre", "meaning": "A kind of writing, such as historical fiction, fantasy, drama or poetry."},
+    {"word": "historical fiction", "meaning": "A made-up story set during real events and places in history."},
+    {"word": "form", "meaning": "The shape a text takes, such as a story in paragraphs or a poem in lines and stanzas."},
+    {"word": "stanza", "meaning": "A group of lines in a poem, set apart like a paragraph."},
+    {"word": "compare and contrast", "meaning": "To explain how two things are alike and how they are different."}
+  ],
+  "prerequisites": ["g6-r01-l02", "g6-r01-l06"],
+  "checks": [
+    {
+      "id": "g6-r01-l07-c1",
+      "prompt": "Ask: 'What theme do The Coffee Can Garden and What the Gardener Knows share? How does each one approach it differently?'",
+      "lookFor": "A shared theme such as \"Hope is something you do, even in hard times, not just a feeling.\" The story shows it through characters and events in a real time and place: the Black Sunday dust storm, the doubting father, the mother who plants the morning after (\"I can decide what I do the morning after\"). The poem uses a speaker, images like \"small hard promises\" and stanzas, and states it almost outright (\"Hope is not a feeling\").",
+      "ifNotYet": "Fill the Both section of the Venn diagram together first. Then ask 'Does the poem have characters? A storm? Does the story have stanzas? How does each one make you understand the idea?'",
+      "standards": ["RL.6.9"],
+      "milestone": "Compares and contrasts texts in different genres on how they approach a similar theme."
+    },
+    {
+      "id": "g6-r01-l07-c2",
+      "prompt": "Ask: 'Summarize The Coffee Can Garden in four or five sentences, with no opinions.'",
+      "lookFor": "Key events in order: on April 14, 1935, Nell's mother plants zinnia seeds in a coffee can on a clear day; a huge dust storm turns the afternoon dark; the family seals the house and the mother holds the can; the next morning she sets it in the sun and waters it, saying she can decide what she does after; by June a red zinnia blooms. No opinion words.",
+      "ifNotYet": "Give your child the starters On April 14, 1935, Then, During the storm, The next morning and By June. Read the summary back and circle any word that tells what they think.",
+      "standards": ["RL.6.2"],
+      "milestone": "Summarizes a story objectively."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-r01-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Comparing a story and a poem on one theme",
+        "instructions_parent": "Your child reads the poem aloud alone, then answers on the printed page.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "What makes The Coffee Can Garden historical fiction?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "State a theme that both texts share.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Find a new line in the story and a new line in the poem that fit that theme, not the two on your Step 3 card. Quote both.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "What does Nell's father say, and how does he help show the theme?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "In the poem, what are the \"small hard promises,\" and why might the poet call them that?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Ngozi's teacher asks the class how the story approaches the theme. Name two things the story uses that the poem does not.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name two things the poem uses to approach the theme that the story does not.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Both texts end with something green or blooming. How are the two endings alike, and how are they different?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Which text did you find more powerful, and why? (Your opinion belongs here, not in a summary.)", "answer": "lines", "lines": 3},
+          {"type": "write", "text": "Hiroshi is making a library display of books about the Dust Bowl. The display card has room for only two sentences. Cut your Step 5 summary down to fit, with no opinions.", "lines": 6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read The Coffee Can Garden and What the Gardener Knows together before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A story and a poem can share a theme but approach it with different tools: characters and plot, or a speaker, images and stanzas.",
+        "show": {"text": "Same theme, different forms"}
+      },
+      {
+        "type": "choose",
+        "say": "What theme do The Coffee Can Garden and What the Gardener Knows share?",
+        "options": [
+          {"text": "Dust storms were dangerous in 1935."},
+          {"text": "Hope is something you do, even when times are hard."},
+          {"text": "Gardening is a relaxing hobby."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Which one is a sentence about life that fits both texts, not a fact about one?",
+          "What does the mother do the morning after the storm? What does the gardener do every spring?"
+        ],
+        "praise": "Yes. Both texts say hope is an action, not just a feeling."
+      },
+      {
+        "type": "sort",
+        "say": "Which belongs to the story, and which to the poem?",
+        "bins": [{"text": "Story"}, {"text": "Poem"}],
+        "items": [
+          {"text": "A real date and place in history", "bin": 0},
+          {"text": "Characters who talk to each other", "bin": 0},
+          {"text": "A plot with a dangerous event", "bin": 0},
+          {"text": "Stanzas and line breaks", "bin": 1},
+          {"text": "Seeds called small hard promises", "bin": 1},
+          {"text": "A speaker who says hope is not a feeling", "bin": 1}
+        ],
+        "hints": [
+          "Which text names a day in 1935? Which text is written in groups of lines?",
+          "Which text has Nell and her parents in it?"
+        ],
+        "praise": "Right. Each form uses its own tools."
+      },
+      {
+        "type": "choose",
+        "say": "How does the story get its theme across?",
+        "options": [
+          {"text": "By listing rules about hope at the beginning."},
+          {"text": "Through a speaker talking to the reader in stanzas."},
+          {"text": "Through what the mother does after the storm and what she tells Nell."}
+        ],
+        "answer": 2,
+        "hints": [
+          "A story shows its theme through characters and events. Which character's actions carry it?",
+          "What does Nell's mother do with the coffee can the next morning, and what does she say?"
+        ],
+        "praise": "Yes. The story shows the theme through a character's choice."
+      },
+      {
+        "type": "choose",
+        "say": "In the poem, what are the small hard promises the gardener buries every spring?",
+        "options": [
+          {"text": "Seeds"},
+          {"text": "Rocks"},
+          {"text": "Letters"}
+        ],
+        "answer": 0,
+        "hints": [
+          "What do gardeners bury in the ground in spring?",
+          "What comes up green in the last stanza?"
+        ],
+        "praise": "Right. Calling seeds promises shows that planting is an act of hope."
+      },
+      {
+        "type": "choose",
+        "say": "Which line from the story says nearly the same thing as the poem's line, It is a thing you do with your hands?",
+        "options": [
+          {"text": "\"Don't get your hopes up.\""},
+          {"text": "\"Windows!\" her mother cried."},
+          {"text": "\"But I can decide what I do the morning after.\""}
+        ],
+        "answer": 2,
+        "hints": [
+          "The poem says hope is something you do. Which line is about choosing an action?",
+          "What does the mother say when Nell asks why she is watering the can?"
+        ],
+        "praise": "Yes. Both lines say hope is a choice you act on."
+      },
+      {
+        "type": "done",
+        "say": "You compared how a story and a poem approach the same theme!",
+        "offscreen": "Find a song and a book that share an idea. Tell someone at home how each one gets the idea across."
+      }
+    ]
+  }
+}

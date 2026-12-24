@@ -1,0 +1,160 @@
+{
+  "id": "g7-l02-l07",
+  "order": 7,
+  "title": "Connotations: shades of meaning",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.7.5.c"],
+  "objective": "Your child tells apart the connotations, the feelings and associations, of words with similar denotations, such as refined, respectful, polite, diplomatic and condescending. They line up word sets from negative to positive and defend the order, notice that context can change a word's connotation (an aggressive defense, an aggressive driver), choose words on purpose for a reader and a goal, and read a writer's attitude from the connotations of the words they chose.",
+  "objectiveChild": "I can tell the difference in feeling between words with similar meanings, and choose the word that says exactly what I mean.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "An old, well-used mug",
+    "Masking tape",
+    "Index cards",
+    "A marker",
+    "Sticky notes",
+    "A few ads, product labels, menus or online reviews",
+    "A student dictionary",
+    "A coin",
+    "A timer",
+    "Paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "denotation", "meaning": "A word's dictionary meaning, without any feelings attached."},
+    {"word": "connotation", "meaning": "The feelings and ideas a word brings to mind beyond its dictionary meaning; it can be positive, neutral or negative."},
+    {"word": "diplomatic", "meaning": "Handling people carefully and politely so that no one is upset or offended."},
+    {"word": "condescending", "meaning": "Acting polite but in a way that shows you think you are better than the other person."},
+    {"word": "attitude", "meaning": "What a writer or speaker thinks or feels about their subject, often shown through word choice."},
+    {"word": "context", "meaning": "The words and situation around a word, which can change the feeling it gives."}
+  ],
+  "prerequisites": ["g7-l02-l05", "g7-l02-l06"],
+  "checks": [
+    {
+      "id": "g7-l02-l07-c1",
+      "prompt": "Say: 'Refined, respectful, polite, diplomatic and condescending all describe how someone treats other people. Our class president settled an argument between two groups without upsetting either one. Which word fits best? Which word would be an insult? Why?'",
+      "lookFor": "Diplomatic fits best, because it means handling people carefully so no one is upset. Condescending would be an insult, because it means acting superior to others while seeming polite. Your child explains that the words share a basic meaning but differ in connotation.",
+      "ifNotYet": "Compare just two words: 'Would the groups feel respected, or talked down to?' Then place the five words on the word line from Day 1 again, with a reason for each.",
+      "standards": ["L.7.5.c"],
+      "milestone": "Secure: the best word and the insult named, with the difference in connotation explained, with no hint."
+    },
+    {
+      "id": "g7-l02-l07-c2",
+      "prompt": "Say: 'Is ambitious positive or negative in each sentence? Mia is ambitious; she plans to start a business someday. The plan to build a whole tree house in one weekend was far too ambitious. How did the sentence change the feeling?'",
+      "lookFor": "Positive for Mia (she has big goals); negative for the tree house plan (it was more than they could manage). The words far too and the impossible weekend push the feeling to negative. Your child explains that context can change a word's connotation.",
+      "ifNotYet": "Cover ambitious and ask, 'Is this sentence praising or criticizing?' Then put the word back. Try the aggressive pair from Day 1 next.",
+      "standards": ["L.7.5.c"],
+      "milestone": "Secure: both connotations named and the context clues explained, with no hint."
+    },
+    {
+      "id": "g7-l02-l07-c3",
+      "prompt": "Say: 'Two reviews describe the same cafe. A: The cozy, bustling cafe serves hearty, homestyle meals. B: The cramped, noisy cafe serves heavy, plain meals. Which reviewer liked the cafe? Name the words that tell you and the plain idea under each pair.'",
+      "lookFor": "Reviewer A liked it. Cozy and cramped (small), bustling and noisy (busy and loud), hearty and heavy (filling), homestyle and plain (simple). A's words are positive and B's are negative, though the facts are the same.",
+      "ifNotYet": "Highlight just cozy and cramped and ask, 'Which one would make you want to go there?' Then do the next pair together.",
+      "standards": ["L.7.5.c"],
+      "milestone": "Secure: the reviewer's attitude named with at least three word pairs explained, with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-l02-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Connotations: shades of meaning",
+        "instructions_parent": "Your child writes each answer on the page. For 10, help them find an ad, a review or a headline this week to take a word from.",
+        "items": [
+          {"type": "problem", "text": "What basic meaning do slender, thin, skinny and scrawny share? Put them in order from most positive to most negative.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "You are writing a thank-you note to a coach. Would you call your team's captain confident or cocky? Why?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "\"My aunt is eccentric.\" \"My aunt is bizarre.\" What is the difference in feeling?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Replace the word in bold with one that has a similar meaning but a positive connotation: \"Our **childish** grandpa still builds snow forts every winter.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Is ambitious positive or negative in each? (a) \"Oluwaseun is ambitious; she plans to open a bakery someday.\" (b) \"Building a whole tree house in one weekend was far too ambitious.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A store's ad calls a phone affordable. A review calls the same phone cheap. Do the words share a denotation? What does each writer want you to feel?", "answer": "lines", "lines": 3},
+          {"type": "choice", "text": "Which word suggests the questions were harsh and unfriendly: \"The officer asked / questioned / interrogated the witness for three hours\"?", "choices": ["asked", "questioned", "interrogated"]},
+          {"type": "problem", "text": "Rewrite this tactless sentence so it is diplomatic but still honest: \"Your speech was boring.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Read two sentences about the same museum. A: \"The museum is home to a unique collection of antique clocks.\" B: \"The museum is crammed with a bizarre pile of old clocks.\" Which writer recommends the museum? Name the words that tell you.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Find one word in an ad, a review or a headline this week that was chosen for its connotation. Write the word, the plain word underneath it, and the feeling it gives.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Words can share a denotation, a dictionary meaning, and still carry different connotations, or feelings. Context can change the feeling too.", "show": {"text": "Polite and condescending: both mean having manners toward others. Polite feels positive. Condescending feels negative: acting as if you are better."}},
+      {
+        "type": "choose",
+        "say": "Mr. Patel was polite to the new neighbors. Mr. Patel was condescending to the new neighbors. What is different about the second sentence?",
+        "options": [{"text": "Mr. Patel was rude and shouted at them."}, {"text": "Mr. Patel had manners but acted as if he were better than them."}, {"text": "Mr. Patel was extra kind to them."}],
+        "answer": 1,
+        "hints": ["Both sentences say he had manners. What feeling does condescending add?", "Condescending means talking down to someone. Which choice says that?"],
+        "praise": "Yes. Same manners, very different feeling."
+      },
+      {
+        "type": "choose",
+        "say": "The class president settled an argument between two groups without upsetting either one. Which word praises the president best?",
+        "options": [{"text": "condescending"}, {"text": "diplomatic"}, {"text": "cocky"}],
+        "answer": 1,
+        "hints": ["You want a positive word. Which choices feel negative?", "Which word means handling people carefully so no one is upset?"],
+        "praise": "Right. Diplomatic is exactly the skill the president showed."
+      },
+      {
+        "type": "order",
+        "say": "These words all mean having little weight. Put them in order from most positive to most negative.",
+        "items": [{"text": "slender"}, {"text": "thin"}, {"text": "skinny"}, {"text": "scrawny"}],
+        "hints": ["Which word would be a compliment? Which sounds like something is wrong?", "Thin is plain and neutral. Skinny is a little negative. Where do slender and scrawny go?"],
+        "praise": "Great. Same meaning, four different feelings."
+      },
+      {
+        "type": "sort",
+        "say": "Sort each word by its usual feeling.",
+        "bins": [{"text": "Positive"}, {"text": "Negative"}],
+        "items": [
+          {"text": "self-assured", "bin": 0},
+          {"text": "youthful", "bin": 0},
+          {"text": "candid", "bin": 0},
+          {"text": "unique", "bin": 0},
+          {"text": "arrogant", "bin": 1},
+          {"text": "childish", "bin": 1},
+          {"text": "tactless", "bin": 1},
+          {"text": "bizarre", "bin": 1}
+        ],
+        "hints": ["Ask yourself: would I like to be called this?", "Each positive word has a negative partner with a similar meaning: self-assured and arrogant, youthful and childish. Which one in each pair is the compliment?"],
+        "praise": "Nice sorting. You heard the feeling inside each word."
+      },
+      {
+        "type": "choose",
+        "say": "The team's aggressive defense forced five turnovers and won the game. Is aggressive positive or negative here?",
+        "options": [{"text": "positive: bold and forceful in a good way"}, {"text": "negative: threatening and dangerous"}],
+        "answer": 0,
+        "hints": ["Read the whole sentence. Is it praising the team or criticizing it?", "The defense forced turnovers and won. Is that good for the team?"],
+        "praise": "Yes. For a driver, aggressive would be negative. Context decides."
+      },
+      {
+        "type": "choose",
+        "say": "Writer A: A lively gathering of residents came to city hall and candidly shared their concerns. Writer B: A rowdy throng of residents descended on city hall and bluntly aired their complaints. Which writer approves of the residents?",
+        "options": [{"text": "Writer A"}, {"text": "Writer B"}, {"text": "Neither; the words mean exactly the same."}],
+        "answer": 0,
+        "hints": ["Compare the word pairs: lively gathering and rowdy throng. Which sounds friendlier?", "Candidly shared and concerns, or bluntly aired and complaints. Which writer chose the positive words?"],
+        "praise": "Right. The facts were the same; the word choices showed each writer's attitude."
+      },
+      {
+        "type": "choose",
+        "say": "A store wants you to buy its low-priced phone. Which word would the store's ad most likely use?",
+        "options": [{"text": "cheap"}, {"text": "affordable"}, {"text": "flimsy"}],
+        "answer": 1,
+        "hints": ["The store wants you to feel good about the price. Which words sound like a bad buy?", "Cheap can suggest poor quality. Which word says low price in a positive way?"],
+        "praise": "Yes. Affordable makes a low price sound like a smart choice."
+      },
+      {
+        "type": "choose",
+        "say": "Which word shows that the questioning was harsh and unfriendly? The officer ___ the witness for three hours.",
+        "options": [{"text": "asked"}, {"text": "questioned"}, {"text": "interrogated"}],
+        "answer": 2,
+        "hints": ["All three mean asked questions. Which one sounds the most intense?", "Which word makes you picture a bright light and a tough, unfriendly officer?"],
+        "praise": "Right. Interrogated carries the harshest connotation."
+      },
+      {"type": "done", "say": "You heard the feelings inside words and saw how writers use them!", "offscreen": "Read an ad or a menu together. Your child finds one word chosen for its feeling and names the plain word underneath it."}
+    ]
+  }
+}

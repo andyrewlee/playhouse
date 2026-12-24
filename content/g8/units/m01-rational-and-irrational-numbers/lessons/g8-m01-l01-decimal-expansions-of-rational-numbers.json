@@ -1,0 +1,169 @@
+{
+  "id": "g8-m01-l01",
+  "order": 1,
+  "title": "Decimal expansions of rational numbers",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.NS.A.1", "MP8"],
+  "objective": "Your child learns that a rational number is any number that can be written as a fraction of two integers, and that every number has a decimal expansion. They show that the decimal expansion of a rational number always ends or eventually repeats (11/12 = 0.91666..., 3/14 = 0.2142857142857...), explain why with the remainders of long division, write ending decimals such as 1.125 as fractions, and predict from the denominator alone whether a decimal will end.",
+  "objectiveChild": "I can show that a fraction's decimal ends or eventually repeats, explain why, and predict which will happen from the denominator.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A $1 bill or a slip of paper marked $1",
+    "10 dimes",
+    "10 pennies",
+    "A sticky note",
+    "A paper plate",
+    "A marker",
+    "Grid paper for long division",
+    "Colored pencils",
+    "A pencil with an eraser",
+    "Index cards",
+    "A calculator for checking at the end",
+    "The aces through 10s from a deck of playing cards",
+    "A grocery receipt"
+  ],
+  "vocabulary": [
+    {"word": "rational number", "meaning": "A number that can be written as a fraction a/b, where a and b are integers and b is not 0. Examples: 3/4, −5, 0.36 and 0.333...."},
+    {"word": "decimal expansion", "meaning": "The way a number is written with digits after a decimal point. The decimal expansion of 3/8 is 0.375."},
+    {"word": "terminating decimal", "meaning": "A decimal expansion that ends, such as 0.275. You could also think of it as repeating 0s forever."},
+    {"word": "eventually repeating decimal", "meaning": "A decimal expansion that may start with a few digits that don't repeat, and then settles into a block that repeats forever, such as 0.91666..., where only the 6 repeats."},
+    {"word": "repeating block", "meaning": "The group of digits that repeats over and over in a decimal expansion. In 0.2272727..., the repeating block is 27."}
+  ],
+  "prerequisites": ["g7-m04-l05"],
+  "checks": [
+    {
+      "id": "g8-m01-l01-c1",
+      "prompt": "Say: 'Use long division to write 11/40, 5/12 and 3/14 as decimals. Circle your remainders. For each one, tell me where the repeating starts, if it repeats.'",
+      "lookFor": "11/40 = 0.275, which ends. 5/12 = 0.41666..., where the 6 repeats after 0.41. 3/14 = 0.2142857142857..., where the block 142857 repeats after the 2. Your child points to the remainder that came back each time.",
+      "ifNotYet": "Divide one fraction a day on grid paper, one digit per square, and list the remainders in a row in the margin. After each step ask 'Have we seen this remainder before?' Try the item again after a week.",
+      "standards": ["8.NS.A.1"],
+      "milestone": "All checks right on one day, with the remainders shown for at least one."
+    },
+    {
+      "id": "g8-m01-l01-c2",
+      "prompt": "Say: 'Without dividing, predict whether each decimal ends or repeats: 9/24, 7/30 and 13/52. Convince me.'",
+      "lookFor": "9/24 = 3/8, and 8 = 2 × 2 × 2, so it ends (0.375). 7/30 is in lowest terms and 30 has a factor of 3, so it repeats (0.2333...). 13/52 = 1/4, so it ends (0.25). Your child simplifies first, then looks for prime factors other than 2 and 5.",
+      "ifNotYet": "Make a two-column card: 'Only 2s and 5s: ends' and 'Any other prime: repeats'. Have your child simplify, factor the denominator and then check by dividing, two fractions a day for a week.",
+      "standards": ["8.NS.A.1", "MP8"],
+      "milestone": "All checks right on one day, with the remainders shown for at least one."
+    },
+    {
+      "id": "g8-m01-l01-c3",
+      "prompt": "Say: 'Show me that 0.36, 1.125 and −4 are rational numbers by writing each one as a fraction of two integers, in lowest terms.'",
+      "lookFor": "0.36 = 36/100 = 9/25, 1.125 = 1125/1000 = 9/8, and −4 = −4/1. Your child reads the place value of the last digit to choose the denominator.",
+      "ifNotYet": "Read each decimal aloud by place value ('thirty-six hundredths') and write exactly what you said as a fraction, then simplify. Do two decimals a day for a week.",
+      "standards": ["8.NS.A.1"],
+      "milestone": "All checks right on one day, with the remainders shown for at least one."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Decimal expansions of rational numbers",
+        "instructions_parent": "Your child divides by hand in the work spaces and circles the remainders, then checks with a calculator at the end. For problem 7 they predict without dividing.",
+        "items": [
+          {"type": "problem", "text": "A bag of trail mix weighs 0.48 kilograms. Write 0.48 as a fraction in lowest terms.", "answer": "box", "box_width": 1.6, "work": 0.6},
+          {"type": "problem", "text": "The deli scale shows 2.875 pounds of turkey. Write 2.875 as a fraction in lowest terms.", "answer": "box", "box_width": 1.6, "work": 0.6},
+          {"type": "problem", "text": "Tomasz made 17 of 25 free throws. Write 17/25 as a decimal.", "answer": "box", "box_width": 1.8, "work": 0.9},
+          {"type": "problem", "text": "Yuki's carton has 7 brown eggs out of 12. Write 7/12 as a decimal and say where the repeating starts.", "answer": "lines", "lines": 1, "work": 1.2},
+          {"type": "problem", "text": "Write 4/33 as a decimal.", "answer": "box", "box_width": 1.8, "work": 1.2},
+          {"type": "problem", "text": "A soccer team won 13 of its 22 games. Write 13/22 as a decimal.", "answer": "box", "box_width": 1.8, "work": 1.2},
+          {"type": "problem", "text": "Without dividing, predict whether each ends or repeats: 18/45, 7/56, 5/36.", "answer": "none", "visual": {"kind": "table", "rows": [["Fraction", "18/45", "7/56", "5/36"], ["Ends or repeats?", "", "", ""]], "min_cell": 1.2}},
+          {"type": "problem", "text": "Amara pours 5 liters of lemonade evenly into 14 cups. Write each cup's share, 5/14 of a liter, as a decimal.", "answer": "box", "box_width": 2.2, "work": 1.3},
+          {"type": "problem", "text": "When you divide by 41, what is the longest the repeating block could possibly be? Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Make up a fraction whose decimal starts with exactly one digit that doesn't repeat, followed by a repeating block. Check it by dividing.", "answer": "lines", "lines": 1, "work": 1.0}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A rational number can be written as a fraction of two integers. Its decimal expansion either ends or eventually repeats a block of digits forever.", "show": [{"text": "11/40 = 0.275"}, {"text": "11/12 = 0.91666..."}, {"text": "5/22 = 0.2272727..."}]},
+      {
+        "type": "choose",
+        "say": "Write 0.36 as a fraction in lowest terms.",
+        "options": [{"text": "9/25"}, {"text": "4/11"}, {"text": "36/10"}, {"text": "3/6"}],
+        "answer": 0,
+        "hints": [
+          "Read it by place value: thirty-six hundredths. What fraction is that before you simplify?",
+          "36/100 can be simplified. What number divides both 36 and 100?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 5/22 as a decimal?",
+        "options": [
+          {"text": "0.227227..., with the bar over 227"},
+          {"text": "0.227, exactly"},
+          {"text": "0.4545..., with the bar over 45"},
+          {"text": "0.2272727..., with the bar over 27"}
+        ],
+        "answer": 3,
+        "hints": [
+          "Divide 5 by 22. 50 divided by 22 is 2 with 6 left over. Keep going and write down every remainder.",
+          "The remainders go 6, 16, 6, 16. Which digits come out each time the remainder is 6?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Simplify each fraction first. Does its decimal end, or does a block repeat forever?",
+        "bins": [{"text": "Ends"}, {"text": "Repeats forever"}],
+        "items": [
+          {"text": "9/24", "bin": 0},
+          {"text": "7/30", "bin": 1},
+          {"text": "13/20", "bin": 0},
+          {"text": "21/35", "bin": 0},
+          {"text": "5/22", "bin": 1},
+          {"text": "1/16", "bin": 0},
+          {"text": "4/33", "bin": 1}
+        ],
+        "hints": [
+          "Put each fraction in lowest terms. 9/24 is 3/8 and 21/35 is 3/5.",
+          "Now factor each denominator into primes. Only 2s and 5s means the decimal ends. Any other prime, such as 3 or 11, means it repeats."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which denominator, for a fraction in lowest terms, gives a decimal that ends?",
+        "options": [{"text": "30"}, {"text": "40"}, {"text": "12"}, {"text": "21"}],
+        "answer": 1,
+        "hints": [
+          "Factor each one into primes. For example, 30 is 2 × 3 × 5.",
+          "Which one has no prime factors other than 2 and 5?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "When you divide by 17, what is the longest the repeating block could possibly be?",
+        "options": [
+          {"text": "17 digits, one for each remainder from 0 to 16"},
+          {"text": "There is no limit; it could go on forever without repeating."},
+          {"text": "16 digits, one for each remainder from 1 to 16"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which remainders are possible when you divide by 17? And what happens if a remainder is 0?",
+          "If the decimal never ends, the remainder 0 never shows up. How many other remainders are there before one has to come back?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Write each number as a decimal, then put them in order from least to greatest.",
+        "items": [{"text": "0.3"}, {"text": "1/3"}, {"text": "0.34"}, {"text": "7/20"}, {"text": "4/11"}],
+        "hints": [
+          "1/3 is 0.333..., 7/20 is 0.35 and 4/11 is 0.3636....",
+          "Compare the tenths first, then the hundredths. 0.3 is the same as 0.300, so it is the least."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You showed that fractions make decimals that end or repeat, and you predicted which from the denominator.",
+        "offscreen": "Find a price that was split three ways, such as a bill shared by three friends. Predict whether each share will be a decimal that ends or repeats, then check."
+      }
+    ]
+  }
+}

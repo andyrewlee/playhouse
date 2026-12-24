@@ -1,0 +1,156 @@
+{
+  "id": "k2-u05-l03",
+  "order": 3,
+  "title": "Meet K and J",
+  "strand": "literacy",
+  "domain": "letters-sounds",
+  "standards": ["RF.K.1.d", "RF.K.3.a", "L.K.1.a"],
+  "skills": ["abc-letter-names-upper", "abc-letter-names-lower", "ph-consonant-sounds"],
+  "items": [
+    "abc-letter-names-upper.K",
+    "abc-letter-names-upper.J",
+    "abc-letter-names-lower.k",
+    "abc-letter-names-lower.j",
+    "ph-consonant-sounds.k",
+    "ph-consonant-sounds.j"
+  ],
+  "foundations": ["ELOF P-LIT 3", "CA PLF Reading 3.2", "CA PLF Reading 3.3"],
+  "objective": "I can name K and J, say their sounds, and know that K and C can make the same sound.",
+  "objectiveChild": "I can name K and J, say their sounds, and know that K and C can make the same sound.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "letter cards K k J j C c",
+    "picture cards (kite, key, king, kangaroo, jar, jeans, jet, juice, cat, cup)",
+    "a real key and a jar",
+    "a paper bag",
+    "crayons",
+    "string or yarn (Day 2)"
+  ],
+  "manipulatives": ["letter-cards", "picture-cards", "handwriting-paper"],
+  "vocabulary": [
+    "letter",
+    "sound",
+    "starts with",
+    "same sound",
+    "uppercase",
+    "lowercase",
+    "tall line",
+    "kick",
+    "hook",
+    "dot"
+  ],
+  "review": ["k2-u05-l02", "k2-u02-l03", "k2-u04-l02"],
+  "checks": [
+    {
+      "id": "k2-u05-l03-check",
+      "prompt": "During the kite tail or the app, notice: when you show K, k, J or j, does your child say the name and the sound? Can they tell which first sound a picture has?",
+      "lookFor": "names all four cards, gives /k/ and /j/, and puts 4 of 5 pictures in the right place; says \"c\" when asked which other letter says /k/.",
+      "ifNotYet": "Almost: knows one of the two letters well, or sounds but not names. Keep both in \"letter of the day.\"\nNot yet: guesses. Go back to one letter with real objects (key, jar).",
+      "standards": ["RF.K.1.d", "RF.K.3.a"],
+      "ifEasy": "Three-way sort: /b/, /k/ and /j/ pictures (ball, bear, kite, key, jar, jet).",
+      "milestone": "Names k and j (upper and lower), gives /k/ and /j/ when shown the letter, and sorts /k/ and /j/ pictures, on 2 different days, in 2 formats; can say that c and k can both say /k/."
+    }
+  ],
+  "printablePdfs": ["printables/u05/k2-u05-l03.pdf"],
+  "printableSpec": {
+    "page_title": "K and J",
+    "instructions_for_parent": "Say the name and the sound together: K says /k/, J says /j/. Keep both sounds short and crisp, with no 'uh'. Remind your child that cat starts with /k/ too, even though it is spelled with C.",
+    "sections": [
+      {
+        "type": "draw_box",
+        "prompt": "Make a big K and a little k all by yourself, as big as you like. Then color them in.",
+        "lines": 0
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Circle the pictures that start with /k/. (Cat counts! C can say /k/ too.)",
+        "pictures": ["kite", "jar", "cat", "key"],
+        "answer": ["kite", "cat", "key"]
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Make a big J and a little j all by yourself, as big as you like. Then color them in.",
+        "lines": 0
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Circle the pictures that start with /j/.",
+        "pictures": ["jet", "sun", "juice", "kite"],
+        "answer": ["jet", "juice"]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "This is the letter K. K says the sound k. Kite, key, king!",
+        "phoneme": "k",
+        "show": {"letter": "K k"}
+      },
+      {
+        "type": "choose",
+        "say": "Which one starts with the sound k?",
+        "phoneme": "k",
+        "options": [{"picture": "sun"}, {"picture": "kite"}],
+        "answer": 1
+      },
+      {
+        "type": "show",
+        "say": "This is the letter J. J says the sound j. Jar, jet, juice!",
+        "phoneme": "j",
+        "show": {"letter": "J j"}
+      },
+      {
+        "type": "choose",
+        "say": "Which one starts with the sound j?",
+        "phoneme": "j",
+        "options": [{"picture": "jar"}, {"picture": "map"}],
+        "answer": 0
+      },
+      {
+        "type": "show",
+        "say": "Here is a secret. C says the sound k in cat, and K says the sound k in kite. Two letters can make the same sound!",
+        "phoneme": "k",
+        "show": {"letter": "C K"}
+      },
+      {
+        "type": "choose",
+        "say": "Tap the letter that says the sound j.",
+        "phoneme": "j",
+        "options": [{"letter": "k"}, {"letter": "j"}, {"letter": "b"}],
+        "answer": 1
+      },
+      {
+        "type": "sort",
+        "say": "Sort by sound: k goes with kite, j with jar.",
+        "bins": [{"picture": "kite"}, {"picture": "jar"}],
+        "items": [
+          {"picture": "key", "bin": 0},
+          {"picture": "jet", "bin": 1},
+          {"picture": "king", "bin": 0},
+          {"picture": "juice", "bin": 1},
+          {"picture": "cat", "bin": 0}
+        ]
+      },
+      {
+        "type": "trace",
+        "say": "Trace little k. Tall line down, kick in, kick out.",
+        "glyph": "k",
+        "case": "lower"
+      },
+      {
+        "type": "trace",
+        "say": "Trace little j. Line down, hook back, dot on top.",
+        "glyph": "j",
+        "case": "lower"
+      },
+      {
+        "type": "done",
+        "say": "You matched K and J to their sounds. Go jump like a J and fly like a kite."
+      }
+    ]
+  }
+}

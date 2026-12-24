@@ -1,0 +1,118 @@
+{
+  "id": "g1-h03-l01",
+  "order": 1,
+  "title": "A river in the desert",
+  "strand": "history",
+  "domain": "Geography",
+  "standards": ["D2.Geo.4.K-2", "D2.His.2.K-2"],
+  "objective": "Your child floods a model of the Nile and finds the mud it leaves behind. They explain how the river let people live and farm in a desert, and compare life beside the Nile long ago with life there today.",
+  "objectiveChild": "I can tell how a river helped people live in a desert, then and now.",
+  "durationMin": 22,
+  "sessions": 3,
+  "materials": [
+    "A baking pan with sides",
+    "2 old, light-colored dish towels",
+    "2 cups of water and 3 spoonfuls of soil",
+    "A photo of Egypt at night from space, or a drawing of one",
+    "40 dry beans",
+    "A die",
+    "Paper, a pencil and crayons"
+  ],
+  "vocabulary": [
+    { "word": "Nile", "meaning": "The long river that runs through Egypt." },
+    { "word": "desert", "meaning": "A place where very little rain falls." },
+    { "word": "flood", "meaning": "Water that rises and covers land that is usually dry." },
+    { "word": "silt", "meaning": "Very fine mud that a river carries and leaves behind." },
+    { "word": "dam", "meaning": "A strong wall that holds back a river." }
+  ],
+  "prerequisites": ["g1-h02-l02", "k3-h03-l04"],
+  "checks": [
+    {
+      "id": "g1-h03-l01-c1",
+      "prompt": "Say: 'Egypt is a desert. How could so many people live there and grow food long ago? What would happen in a year with almost no flood?'",
+      "lookFor": "The Nile rose each year and left water and rich mud on the fields. With a small flood there was less food.",
+      "ifNotYet": "Make the flood in the pan again, and let your child plant a real bean in some wet soil afterward.",
+      "standards": ["D2.Geo.4.K-2"],
+      "milestone": "Explains how climate affects the way people live in a place."
+    },
+    {
+      "id": "g1-h03-l01-c2",
+      "prompt": "Say: 'Think of a child by the Nile long ago and a child there today. What is the same for them? What is different?'",
+      "lookFor": "Same: living near the river, needing its water. Different: a dam holds back the flood, and there are lights, cars or pumps.",
+      "ifNotYet": "Look at the night photo and a picture of an old Egyptian farm side by side. Find one thing that is the same each day.",
+      "standards": ["D2.His.2.K-2"],
+      "milestone": "Compares life long ago with life today."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-h03-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "A river in the desert",
+        "instructions_parent": "Read each question aloud. In 5, ask your child why they put the village there. Look for a reason that uses the river.",
+        "items": [
+          { "type": "problem", "text": "What is the name of the great river in Egypt?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "What did the river do every summer, long ago?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "What did the water leave on the fields? Why were farmers glad?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why did hardly anyone live in the Red Land?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Draw the Nile with fields and desert. Put a village in a good place.", "answer": "space", "space": 1.9 },
+          { "type": "problem", "text": "Tell one way that life by the Nile is the same today, and one way it is different.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "One year, long ago, the flood was very small. What do you think happened to the people that year? Why?", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Long ago, a great river ran through a desert. People built a whole kingdom beside it.", "show": [{ "text": "desert" }, { "text": "river" }] },
+      {
+        "type": "order",
+        "say": "What happened by the Nile each year, long ago?",
+        "items": [{ "text": "The river rises over the fields." }, { "text": "The water goes down and leaves mud." }, { "text": "Farmers plant seeds." }, { "text": "People cut the wheat." }],
+        "hints": ["You can't plant while the field is under water. What has to come first?", "What made the mud?"]
+      },
+      {
+        "type": "choose",
+        "say": "Why were farmers in Egypt glad when the river flooded?",
+        "options": [{ "text": "They could swim to work." }, { "text": "It left rich mud to grow food in." }, { "text": "It washed the sand clean." }],
+        "answer": 1,
+        "hints": ["What was on the towel after the water went home?", "What does a seed need?"]
+      },
+      {
+        "type": "choose",
+        "say": "Where would you build your house by the Nile, long ago?",
+        "options": [{ "text": "right in the river mud" }, { "text": "far out in the dry sand" }, { "text": "near the fields, on higher ground" }],
+        "answer": 2,
+        "hints": ["What happens to the low land each summer?", "You need water nearby, but not in your bed."]
+      },
+      {
+        "type": "sort",
+        "say": "By the Nile: is it only long ago, or is it true today too?",
+        "bins": [{ "text": "Only long ago" }, { "text": "Today too" }],
+        "items": [
+          { "text": "The river floods the fields each summer.", "bin": 0 },
+          { "text": "Most people live near the river.", "bin": 1 },
+          { "text": "A king called a pharaoh rules.", "bin": 0 },
+          { "text": "People need the river's water.", "bin": 1 }
+        ],
+        "hints": ["A dam holds the water back now. What did that stop?", "Think of the line of lights at night."]
+      },
+      {
+        "type": "choose",
+        "say": "One year the flood is very, very small. What will people worry about?",
+        "options": [{ "text": "not enough food" }, { "text": "too much mud" }, { "text": "wet shoes" }],
+        "answer": 0,
+        "hints": ["No flood, no mud. No mud, no what?", "What did the farmers grow?"]
+      },
+      {
+        "type": "choose",
+        "say": "It hardly rained in Egypt. Where did the flood water come from?",
+        "options": [{ "text": "from the sea" }, { "text": "from rain in hills far away" }, { "text": "from the sand" }],
+        "answer": 1,
+        "hints": ["A river can bring water from somewhere else.", "It rained in one place, and the river carried the water to another."]
+      },
+      { "type": "done", "say": "You know why a desert could have farms!", "offscreen": "Find out where the water in your tap comes from." }
+    ]
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "id": "g5-r01-l04",
+  "order": 4,
+  "title": "Metaphors, similes and words in context",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.5.4", "RL.5.10"],
+  "objective": "Your child works out what words and phrases mean as they are used in a story, including figurative language: similes, which compare with like or as, and metaphors, which say one thing is another. They explain what each comparison tells about the thing described, and read the story aloud with expression.",
+  "objectiveChild": "I can explain what similes, metaphors and new words mean in a story, using clues around them.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The story Snow Day, printed in large type",
+    "An ice cube in a small bowl",
+    "Two sugar cubes or a spoonful of sugar",
+    "A ribbon or a long strip of gray paper",
+    "A cooked noodle or a floppy sock",
+    "A flashlight or small lamp",
+    "A tray",
+    "Index cards",
+    "Paper",
+    "Colored pencils",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {
+      "word": "figurative language",
+      "meaning": "Words that mean more than their usual meaning, to paint a picture in the reader's mind."
+    },
+    {"word": "literal", "meaning": "Meaning exactly what the words say."},
+    {
+      "word": "simile",
+      "meaning": "A comparison of two different things using like or as: quiet as a library."
+    },
+    {
+      "word": "metaphor",
+      "meaning": "A comparison that says one thing is another, without like or as: she was a firework."
+    },
+    {
+      "word": "context clues",
+      "meaning": "Words and sentences around a new word that help you figure out what it means."
+    }
+  ],
+  "prerequisites": ["g5-r01-l03", "g4-r01-l04"],
+  "checks": [
+    {
+      "id": "g5-r01-l04-c1",
+      "prompt": "Ask: 'The story says Nadia was a firework. Is that a simile or a metaphor? What does it tell you about Nadia?'",
+      "lookFor": "A metaphor, because it says she was a firework with no like or as. It means she is bursting with excitement and energy: she is already in her boots, spinning in circles, and later throws a snowball.",
+      "ifNotYet": "Ask 'What does a firework do? Now what is Nadia doing in the hallway?' Highlight the details that match, then ask again.",
+      "standards": ["RL.5.4"],
+      "milestone": "Identifies a metaphor and explains what it shows."
+    },
+    {
+      "id": "g5-r01-l04-c2",
+      "prompt": "Ask: 'What does trudged mean in the story? Which words around it help you?'",
+      "lookFor": "Walked slowly and heavily, with effort. Clues: they were \"sinking to their knees with every step\" in deep snow.",
+      "ifNotYet": "Act it out: walk across the room as if the floor were knee-deep snow. Ask 'What word does the story use for walking like that?'",
+      "standards": ["RL.5.4"],
+      "milestone": "Works out a word's meaning from context clues."
+    },
+    {
+      "id": "g5-r01-l04-c3",
+      "prompt": "Ask your child to read Snow Day aloud from 'So they crossed the street' to the end.",
+      "lookFor": "Reads the part on their own with help on no more than three words, and makes the figurative lines sound vivid (wet noodles, glowing like a lamp) and the last line sound like a surprise.",
+      "ifNotYet": "Echo read: you read a sentence with expression, your child reads it back. Try the whole part alone on another day.",
+      "standards": ["RL.5.10"],
+      "milestone": "Reads a grade 5 story passage aloud accurately and with expression."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-r01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Metaphors, similes and words in context",
+        "instructions_parent": "Your child reads from \"So they crossed the street\" to the end alone, then writes the answers. Read any task aloud, and keep the tray objects from Day 1 nearby.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Is \"as quiet as a library at closing time\" a simile or a metaphor? How do you know?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Hana's dad looks at a snowy parking lot and says, \"The cars are lumps of sugar.\" Simile or metaphor? What does he mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What does \"hushed\" mean? Which clues help?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "His breath came out \"like a dragon who had forgotten how to make fire.\" What is being compared, and what does it show?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why did the author write \"The cold bit Omar's cheeks\"? Can cold really bite?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What does \"a long gray ribbon unrolling down the hill\" describe?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Bongani comes in from shoveling and says, \"My arms are wet noodles and my toes are ice cubes.\" How does Bongani feel?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Mrs. Kowalski calls them angels. What does she mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write your own simile and your own metaphor about the snowball at the end.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Snow Day together before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A simile compares two things using like or as. A metaphor says one thing is another. Both paint a picture, so ask: what is the same about the two things?",
+        "show": {"text": "Simile: quiet as a library. Metaphor: she was a firework."}
+      },
+      {
+        "type": "sort",
+        "say": "Is each line from Snow Day a simile or a metaphor?",
+        "bins": [{"text": "Simile"}, {"text": "Metaphor"}],
+        "items": [
+          {"text": "The world was as quiet as a library at closing time.", "bin": 0},
+          {"text": "The cars on Maple Street were lumps of sugar.", "bin": 1},
+          {"text": "She stood on her porch, glowing like a lamp.", "bin": 0},
+          {"text": "Omar's arms were wet noodles.", "bin": 1}
+        ],
+        "hints": [
+          "Look for the words like or as in each line.",
+          "No like or as, but it says one thing is another? That's a metaphor."
+        ],
+        "praise": "Yes. Like or as makes a simile; saying it is makes a metaphor."
+      },
+      {
+        "type": "choose",
+        "say": "Omar's arms were wet noodles. What does this metaphor mean?",
+        "options": [
+          {"text": "His arms were wet from the snow."},
+          {"text": "His arms were tired, weak and floppy."},
+          {"text": "He ate noodles for lunch."}
+        ],
+        "answer": 1,
+        "hints": [
+          "How do wet noodles move when you hold them up?",
+          "He had just shoveled two long driveways. How would his arms feel?"
+        ],
+        "praise": "Right. A metaphor compares, so think about what the two things share."
+      },
+      {
+        "type": "choose",
+        "say": "Mrs. Kowalski stood on her porch, glowing like a lamp. What does the simile show about her?",
+        "options": [
+          {"text": "She was very happy and grateful."},
+          {"text": "She was holding a flashlight."},
+          {"text": "Her porch light was on."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Is the story saying she gave off real light?",
+          "Her driveway had just been cleared for her, and she brings hot chocolate. How does she feel?"
+        ],
+        "praise": "Yes. The simile shows her warm, bright happiness."
+      },
+      {
+        "type": "choose",
+        "say": "Every branch was glinting in the sun. What does glinting mean?",
+        "options": [
+          {"text": "Bending low"},
+          {"text": "Shining with small flashes of light"},
+          {"text": "Dripping water"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Read the rest of the sentence. The street sparkled like what?",
+          "A jewelry store window is full of sparkle. What would the branches do in the sun?"
+        ],
+        "praise": "Right. The words around glinting were your context clues."
+      },
+      {
+        "type": "choose",
+        "say": "The story says Dad stared at the driveway the way a mountain climber stares at a cliff. What does that tell you?",
+        "options": [
+          {"text": "Dad wants to go climbing."},
+          {"text": "The driveway is very steep and rocky."},
+          {"text": "Shoveling all that snow looks like a huge, hard job."}
+        ],
+        "answer": 2,
+        "hints": [
+          "How does a climber feel looking up at a tall cliff?",
+          "What does Dad say right after? \"That is a lot of snow.\""
+        ],
+        "praise": "Yes. The comparison shows how big the job feels to Dad."
+      },
+      {
+        "type": "done",
+        "say": "You figured out similes, metaphors and new words from the story!",
+        "offscreen": "Look out a window and make up one simile and one metaphor about what you see. Tell them to a grown-up."
+      }
+    ]
+  }
+}

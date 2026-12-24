@@ -1,0 +1,168 @@
+{
+  "id": "k2-u05-l07",
+  "order": 7,
+  "title": "More Shapes Around Us",
+  "strand": "math",
+  "domain": "geometry",
+  "standards": ["K.G.A.1", "K.G.A.2", "K.G.B.4", "PK.CS"],
+  "skills": ["geo-shapes-2d-name", "geo-shape-attributes", "geo-shapes-in-world"],
+  "items": ["geo-shapes-2d-name.hexagon", "geo-shapes-2d-name.oval", "geo-shapes-2d-name.rhombus"],
+  "foundations": ["ELOF P-MATH 9", "ELOF P-MATH 10", "CA PLF Geometry 1.1", "CA PLF Geometry 2.1"],
+  "objective": "I can name a hexagon, an oval and a rhombus, tell how I know, and find shapes around me.",
+  "objectiveChild": "I can name a hexagon, an oval and a rhombus, tell how I know, and find shapes around me.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "shape cards (hexagon, oval, rhombus, circle, square, triangle, rectangle, and the 'not' cards)",
+    "a six-sided pencil",
+    "an egg or egg carton",
+    "a kite picture or a playing card with a diamond",
+    "a paper bag",
+    "a flashlight or a cardboard tube 'shape spyglass' (Day 2)",
+    "stickers or small paper squares (Day 2)"
+  ],
+  "manipulatives": ["shape-cards", "pattern-tiles"],
+  "vocabulary": [
+    "hexagon",
+    "oval",
+    "rhombus",
+    "circle",
+    "square",
+    "triangle",
+    "rectangle",
+    "side",
+    "corner",
+    "straight",
+    "curved",
+    "stretched",
+    "turned",
+    "same length",
+    "above",
+    "below",
+    "next to",
+    "behind"
+  ],
+  "review": ["k2-u02-l07", "k2-u03-l08", "k2-u05-l06"],
+  "checks": [
+    {
+      "id": "k2-u05-l07-check",
+      "prompt": "During the shape spy walk or the app, notice: does your child name the new shapes in different sizes and turns and give a reason? Do they describe real things with a shape and a position word?",
+      "lookFor": "names hexagon, oval and rhombus on cards in different turns, gives a reason for each, and says at least 2 sentences like \"an oval mirror above the sink.\"",
+      "ifNotYet": "Almost: names the shapes but can't say why, or mixes oval and circle. Keep playing detective.\nNot yet: names only circle, square and triangle. Go back to one new shape at a time with real objects.",
+      "standards": ["K.G.A.1", "K.G.A.2", "K.G.B.4"],
+      "ifEasy": "Build shapes. Use toothpicks or straws and play dough balls for corners: build a hexagon (6 sticks), a rhombus (4 sticks), a triangle (3 sticks).",
+      "milestone": "Names hexagon, oval and rhombus in different sizes and turns, tells one reason for each (for example '6 sides,' 'no corners, stretched,' '4 sides the same, leaning'), and points out 2 or more real shapes using a position word, on 2 different days, in 2 formats."
+    }
+  ],
+  "printablePdfs": ["printables/u05/k2-u05-l07.pdf"],
+  "printableSpec": {
+    "page_title": "Shape Detectives",
+    "instructions_for_parent": "Read each line aloud. Your child colors only the shapes named in each box. Shapes are turned and different sizes on purpose: ask 'How do you know?' and help them count sides and corners. A rhombus is sometimes called a diamond.",
+    "sections": [
+      {
+        "type": "shape_find",
+        "prompt": "Color every hexagon: 6 sides, 6 corners.",
+        "target": "hexagon",
+        "count": 4
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Draw a shape you found in your home. Tell where it was: on, under, next to or behind something.",
+        "lines": 0
+      },
+      {
+        "type": "shape_find",
+        "prompt": "Color every oval: stretched, no corners.",
+        "target": "oval",
+        "count": 4
+      },
+      {
+        "type": "shape_find",
+        "prompt": "Color every rhombus: 4 sides, all the same length.",
+        "target": "rhombus",
+        "count": 4
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "This is a hexagon. Count the sides: 1, 2, 3, 4, 5, 6. Six sides and six corners!",
+        "show": {"shape": "hexagon"}
+      },
+      {
+        "type": "choose",
+        "say": "Tap the hexagon.",
+        "options": [{"shape": "hexagon"}, {"shape": "circle"}],
+        "answer": 0
+      },
+      {
+        "type": "show",
+        "say": "This is an oval. No corners, and it is stretched, like an egg.",
+        "show": {"shape": "oval"}
+      },
+      {
+        "type": "choose",
+        "say": "Which one is the oval? It is stretched.",
+        "options": [{"shape": "circle"}, {"shape": "oval"}],
+        "answer": 1
+      },
+      {
+        "type": "show",
+        "say": "This is a rhombus. Four sides, all the same length. It looks like a square that got pushed over. Lots of kites are this shape.",
+        "show": {"shape": "rhombus"}
+      },
+      {
+        "type": "choose",
+        "say": "Tap the rhombus.",
+        "options": [{"shape": "triangle"}, {"shape": "rhombus"}, {"shape": "hexagon"}],
+        "answer": 1
+      },
+      {
+        "type": "sort",
+        "say": "Shape detective! Put each one with its shape.",
+        "bins": [{"shape": "hexagon"}, {"shape": "oval"}, {"shape": "rhombus"}],
+        "items": [
+          {"shape": "hexagon", "bin": 0},
+          {"picture": "egg", "bin": 1},
+          {"shape": "rhombus", "bin": 2},
+          {"shape": "oval", "bin": 1},
+          {"picture": "kite", "bin": 2}
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which shape has 6 sides?",
+        "options": [{"shape": "rectangle"}, {"shape": "rhombus"}, {"shape": "hexagon"}],
+        "answer": 2
+      },
+      {
+        "type": "choose",
+        "say": "Which shape has no corners?",
+        "options": [{"shape": "oval"}, {"shape": "triangle"}, {"shape": "square"}],
+        "answer": 0
+      },
+      {
+        "type": "teach-robot",
+        "say": "Teach the robot: shapes with corners, or round shapes?",
+        "groups": [{"shape": "square", "text": "Corners"}, {"shape": "circle", "text": "Round"}],
+        "examples": [
+          {"shape": "triangle", "group": 0, "looks": ["blue", "corners"]},
+          {"shape": "circle", "group": 1, "looks": ["red", "round"]},
+          {"shape": "square", "group": 0, "looks": ["blue", "corners"]}
+        ],
+        "tests": [
+          {"shape": "hexagon", "group": 0, "looks": ["red", "corners"]},
+          {"shape": "oval", "group": 1, "looks": ["blue", "round"]},
+          {"shape": "circle", "group": 1, "looks": ["blue", "round"]}
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You counted sides and corners like a shape detective. Now go spy shapes in your house."
+      }
+    ]
+  }
+}

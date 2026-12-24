@@ -1,0 +1,186 @@
+{
+  "id": "g6-w02-l02",
+  "order": 2,
+  "title": "Dialogue, pacing and description that develop characters",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.6.3.b"],
+  "objective": "Your child uses three narrative techniques on purpose: dialogue that reveals character or moves the story forward, description that shows how characters feel and respond, and pacing that speeds through unimportant time and slows down the moments that matter. They show two characters responding differently to the same event, then draft the unit story from their plan.",
+  "objectiveChild": "I can use dialogue, pacing and description to develop the events and characters in my narrative.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The model story The Bridge Test in this lesson, printed in large type",
+    "Two hardcover books",
+    "A sheet of printer paper",
+    "A cup of about 40 coins",
+    "A strip of paper about 30 centimeters long for a pacing line",
+    "Two highlighters in different colors",
+    "The string plan and arc sketch from lesson 1",
+    "Lined paper",
+    "A pencil",
+    "The writing folder"
+  ],
+  "vocabulary": [
+    {"word": "dialogue", "meaning": "The words characters say to each other, written in quotation marks. Good dialogue reveals who a character is or moves the story forward."},
+    {"word": "dialogue tag", "meaning": "The words that tell who is speaking and how, such as she whispered or Marcus said."},
+    {"word": "pacing", "meaning": "How fast or slow a story moves. Writers speed through time that doesn't matter and slow down important moments."},
+    {"word": "summary", "meaning": "Telling a lot of time quickly in a sentence or two, such as 'Nine teams went before them.'"},
+    {"word": "scene", "meaning": "A moment told slowly, close up, with actions, dialogue and details, as if the reader is standing in the room."},
+    {"word": "show, don't tell", "meaning": "Letting actions, words and details show a feeling instead of naming it, such as 'She chewed her pencil' instead of 'She was nervous.'"}
+  ],
+  "prerequisites": ["g6-w02-l01"],
+  "checks": [
+    {
+      "id": "g6-w02-l02-c1",
+      "prompt": "Read aloud: 'Eli walked to the pool for the swim test. He was scared. He jumped off the high dive. His friend Grace cheered. He was happy.' Say: 'Rewrite this so the reader experiences it. Summarize the walk in one sentence, slow down the moment on the high dive, add at least two lines of dialogue that do a job, and show Eli's fear and happiness without the words scared and happy.'",
+      "lookFor": "The walk summarized in a sentence; the high dive slowed down over several sentences with actions, a sensory detail and a thought; at least two lines of dialogue in quotation marks that reveal a character or move the moment along; fear and happiness shown through actions, body language or words, never named.",
+      "ifNotYet": "Play Freeze frame: stop at the edge of the high dive and ask 'What does Eli see? What does he hear? What do his hands do? What does Grace yell? What does Eli think?' Write each answer as a sentence, then put them in order. Try again the next day with a new event.",
+      "standards": ["W.6.3.b"],
+      "milestone": "Uses summary for unimportant time, slows down the key moment, and develops it with dialogue and description that show feelings, without help."
+    },
+    {
+      "id": "g6-w02-l02-c2",
+      "prompt": "Say: 'Two characters find out their bike was stolen from the library rack. One of them is the kind of person who jokes when nervous, and one goes very quiet. Write the moment they find out, so the reader can tell the two characters apart just from what they say and do.'",
+      "lookFor": "A slowed-down moment with two characters who respond in clearly different ways, each shown through at least one line of dialogue and one action or detail (for example one makes a joke while their voice wobbles, the other stares at the cut lock and says nothing), without the writer naming the feelings.",
+      "ifNotYet": "Reread the moment in The Bridge Test where the white line appears in the glue. Make a two-column chart: what Nadia says and does, what Marcus says and does. Then fill the same chart for the stolen bike before writing.",
+      "standards": ["W.6.3.b"],
+      "milestone": "Develops two characters' different responses to the same event through dialogue and description."
+    },
+    {
+      "id": "g6-w02-l02-c3",
+      "prompt": "Ask your child to show you the draft of the unit story and point to its most important moment. Ask: 'Where did you use summary to speed up? Where did you slow down? Show me one line of dialogue and tell me its job.'",
+      "lookFor": "Your child points to a summary of unimportant time, a slowed-down important moment, and a line of dialogue that reveals character or moves the story, and explains each choice.",
+      "ifNotYet": "Draw a pacing line for the draft together: a long line with each event as a mark, the marks close together for summary and far apart for scenes. Your child finds the important moment and adds three sentences there.",
+      "standards": ["W.6.3.b"],
+      "milestone": "Explains how pacing and dialogue work in their own draft."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-w02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Dialogue, pacing and description that develop characters",
+        "instructions_parent": "Read each item aloud with your child; they circle or write the answers. Item 10 is done on their unit story draft.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Name the three tools writers use in this lesson, and say in a few words what each one does.", "answer": "lines", "lines": 3},
+          {"type": "choice", "text": "Fast or slow? \"For the rest of the summer, Ray mowed lawns every Saturday.\"", "choices": ["fast", "slow"]},
+          {"type": "choice", "text": "Fast or slow? \"The ball rolled toward the edge of the green, wobbled, and stopped one centimeter from the hole.\"", "choices": ["fast", "slow"]},
+          {"type": "problem", "text": "Rewrite with dialogue and an action instead of the named feeling: \"Zoe was annoyed that her brother took the last pancake.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What job does this dialogue do? \"'You're new here, right?' said the girl at the lunch table. 'Sit with us. Don't eat the pizza, though. Trust me.'\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Fix the punctuation of this dialogue: I can't find my keys said Dad have you seen them", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write two lines of dialogue where a character's words and actions don't match.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Speed this up into one sentence: \"We got in the car. We drove for a while. We stopped for gas. We drove some more. We stopped for lunch. Finally we got to Grandma's.\"", "answer": "lines", "lines": 2},
+          {"type": "write", "text": "Slow down this moment into at least five sentences with dialogue and two senses: \"The power went out during the school play.\"", "lines": 6},
+          {"type": "oral", "text": "Continue drafting your unit story. Then underline one place where you summarized and put a box around the moment you slowed down."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read The Bridge Test together before this game. Your child picks dialogue that does a job, sorts summary from slowed-down scene, finds description that shows a feeling, compares how two characters respond and chooses where a writer should slow down.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Writers develop events and characters with three tools: dialogue, description and pacing. Pacing means speeding up through time that doesn't matter and slowing down when it does.",
+        "show": {"text": "Dialogue. Description. Pacing: fast for summary, slow for the big moment."}
+      },
+      {
+        "type": "choose",
+        "say": "Which line of dialogue does a job, either revealing who the character is or moving the story forward?",
+        "options": [
+          {"text": "\"Hi,\" said Marcus. \"Hi,\" said Nadia."},
+          {"text": "\"Ladies and gentlemen, the bridge that will make history,\" Marcus announced, cracking his knuckles."},
+          {"text": "\"It is Friday,\" said Ms. Okafor."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Good dialogue tells us something about a character or pushes the story ahead. Which line tells us what someone is like?",
+          "Which line shows a character who loves an audience?"
+        ],
+        "praise": "Yes! In one line we learn that Marcus is confident and loves an audience, which sets up the moment he stops grinning."
+      },
+      {
+        "type": "sort",
+        "say": "Sort each sentence from The Bridge Test: does it speed through time, or slow down a moment?",
+        "bins": [{"text": "Fast: summary"}, {"text": "Slow: scene"}],
+        "items": [
+          {"text": "The bridge had taken three weeks, two boxes of pasta and most of a bottle of glue.", "bin": 0},
+          {"text": "Nine teams went before them, and none of their bridges held more than three kilograms.", "bin": 0},
+          {"text": "Sand hissed into the bucket, and the white line in the glue grew longer.", "bin": 1},
+          {"text": "One strand of spaghetti on the left side bent outward like a bow, trembling.", "bin": 1}
+        ],
+        "hints": [
+          "A summary covers a lot of time in one sentence. A scene shows a few seconds up close.",
+          "Ask: does this sentence cover weeks or many turns, or only one second?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence shows that Nadia is nervous without naming the feeling?",
+        "options": [
+          {"text": "Nadia was very, very nervous."},
+          {"text": "Nadia felt nervous about the bridge."},
+          {"text": "She carried the bridge with both hands, like a full bowl of soup, and her fingers left damp prints on the pasta."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Showing uses actions and details. Which sentence never says the word nervous?",
+          "Which sentence lets you see Nadia's hands?"
+        ],
+        "praise": "Right. Careful hands and damp fingerprints let the reader feel the nerves without being told."
+      },
+      {
+        "type": "choose",
+        "say": "When the crack appears, Nadia whispers, \"It's cracking.\" Which detail shows that Marcus is worried too, even though he says the bridge is fine?",
+        "options": [
+          {"text": "He had stopped grinning, and he was chewing the string of his hoodie."},
+          {"text": "He bounced up from the bleachers."},
+          {"text": "He gave the crowd a thumbs-up."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Look for what Marcus does right after the crack appears, not before.",
+          "Which action is something people do when they are anxious?"
+        ],
+        "praise": "Yes. His words say 'flexing is good', but his actions say he's scared. Words and actions that don't match make a character feel real."
+      },
+      {
+        "type": "choose",
+        "say": "You are writing about a soccer game. Where should you slow down the pacing the most?",
+        "options": [
+          {"text": "The car ride to the field."},
+          {"text": "The penalty kick in the last minute that decides the game."},
+          {"text": "Putting on shin guards in the parking lot."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Writers slow down the moment that matters most to the story.",
+          "Which moment would a reader most want to see up close, second by second?"
+        ],
+        "praise": "Yes. The deciding kick is the most exciting part, so it gets the most sentences. The car ride can be one sentence."
+      },
+      {
+        "type": "order",
+        "say": "Put these sentences in order so the moment slows down: from a summary of time, to the scene, to a close-up detail.",
+        "items": [
+          {"text": "For three weeks, the bridge sat drying on Marcus's kitchen table."},
+          {"text": "On Friday, Ms. Okafor hooked the bucket onto the middle of the bridge."},
+          {"text": "She tipped the scoop, and sand hissed into the bucket."},
+          {"text": "A thin white line crept across the crooked joint."}
+        ],
+        "hints": [
+          "Start with the sentence that covers the most time.",
+          "End with the sentence that zooms in on one tiny thing in one second."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You used dialogue, description and pacing like a real writer!",
+        "offscreen": "Watch a scene of a show with a grown-up. Point out one moment the show speeds up and one moment it slows down."
+      }
+    ]
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "id": "g2-m08-l05",
+  "order": 5,
+  "title": "Halves, thirds and fourths",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.G.A.3"],
+  "objective": "Your child splits circles and rectangles into 2, 3 or 4 equal shares and describes them with the words halves, thirds and fourths, a half of, a third of and a fourth of. They say that 2 halves, 3 thirds or 4 fourths make one whole, and that more equal shares of the same whole means smaller shares.",
+  "objectiveChild": "I can split circles and rectangles into halves, thirds and fourths and name the shares.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "2 paper circles traced from a small plate",
+    "16 paper rectangles, all the same size, such as quarter sheets of paper",
+    "Scissors",
+    "Crayons",
+    "A pencil",
+    "A die",
+    "A granola bar or a slice of bread for snack time"
+  ],
+  "vocabulary": [
+    {"word": "equal shares", "meaning": "Parts of a whole that are exactly the same size."},
+    {"word": "thirds", "meaning": "3 equal shares of a whole. Each share is a third, or a third of the whole."},
+    {"word": "fourths", "meaning": "4 equal shares of a whole. Each share is a fourth. People also call it a quarter."},
+    {"word": "whole", "meaning": "The full shape, or all its equal shares put back together."}
+  ],
+  "prerequisites": ["g2-m08-l04", "g1-m06-l06"],
+  "checks": [
+    {
+      "id": "g2-m08-l05-c1",
+      "prompt": "Give your child a paper rectangle and a pencil. Say: 'Split this into thirds. What do you call one share? How many thirds make the whole rectangle?'",
+      "lookFor": "Two lines making 3 strips of the same width, each called a third (a third of the rectangle), and 3 thirds make the whole.",
+      "ifNotYet": "Measure the long side with a ruler and mark it into 3 equal lengths before drawing. Or fold the paper into 3 like a letter, checking that the 3 parts stack evenly.",
+      "standards": ["2.G.A.3"],
+      "milestone": "All checks right on one day, using halves, thirds and fourths without a prompt."
+    },
+    {
+      "id": "g2-m08-l05-c2",
+      "prompt": "Draw 2 same-size circles. Split one into halves and one into fourths. Say: 'Which is bigger, a half or a fourth of the same circle? Why?'",
+      "lookFor": "A half, because the circle is split into fewer shares, so each share is bigger.",
+      "ifNotYet": "Cut out both circles along the lines and lay a fourth on top of a half. 'Which covers more?' Then cut a half into 2: 'What did the half become?'",
+      "standards": ["2.G.A.3"],
+      "milestone": "All checks right on one day, using halves, thirds and fourths without a prompt."
+    },
+    {
+      "id": "g2-m08-l05-c3",
+      "prompt": "Draw a circle split into 3 shares: one big share and two small ones. Say: 'Is this circle split into thirds? How do you know?'",
+      "lookFor": "No. There are 3 shares, but they are not the same size, so they are not thirds.",
+      "ifNotYet": "Cut along the lines and stack the shares. 'Do they match? Thirds have to be 3 equal shares.'",
+      "standards": ["2.G.A.3"]
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m08-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Halves, thirds and fourths",
+        "instructions_parent": "Read each problem aloud if needed. Your child writes the answers and draws lines to split the blank shapes, then colors. Paper circles and rectangles to fold help with any problem.",
+        "items": [
+          {"type": "problem", "text": "A round pancake is split into 2 equal shares for two friends. What is each share called?", "answer": "box", "box_width": 2.0, "visual": {"kind": "fraction", "shape": "circle", "parts": 2, "shaded": 0}},
+          {"type": "problem", "text": "A pizza is cut into 4 equal shares. What is each share called?", "answer": "box", "box_width": 2.0, "visual": {"kind": "fraction", "shape": "circle", "parts": 4, "shaded": 0}},
+          {"type": "problem", "text": "Split this rectangle into thirds. Color a third of it.", "answer": "none", "visual": {"kind": "fraction", "shape": "bar", "parts": 1, "shaded": 0, "width": 3.0}},
+          {"type": "problem", "text": "How many thirds make one whole?", "answer": "box"},
+          {"type": "problem", "text": "How many fourths make one whole?", "answer": "box"},
+          {"type": "problem", "text": "Split this circle into fourths. Color 3 fourths.", "answer": "none", "visual": {"kind": "fraction", "shape": "circle", "parts": 1, "shaded": 0}},
+          {"type": "choice", "text": "Which is bigger, a third of a pizza or a fourth of the same pizza?", "choices": ["a third", "a fourth"]},
+          {"type": "problem", "text": "A rectangle is split into 3 shares: one big and two small. Is it split into thirds? Why?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A pie is cut into fourths. Malik eats 1 fourth. How many fourths are left?", "answer": "box", "visual": {"kind": "fraction", "shape": "circle", "parts": 4, "shaded": 1}},
+          {"type": "problem", "text": "Yara has half of a sandwich. Omar has a fourth of the same sandwich. Who has more? How much more?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "2 equal shares are halves. 3 equal shares are thirds. 4 equal shares are fourths.",
+        "show": {"text": "halves: 2, thirds: 3, fourths: 4"}
+      },
+      {
+        "type": "choose",
+        "say": "A pizza is cut into 3 equal shares. What is each share called?",
+        "options": [{"text": "a half"}, {"text": "a third"}, {"text": "a fourth"}],
+        "answer": 1,
+        "hints": [
+          "Count the shares: 3. Which word goes with 3 equal shares?",
+          "A half goes with 2 and a fourth goes with 4. Which name is left?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A sandwich is cut into 4 equal shares. What is each share called?",
+        "options": [{"text": "a third"}, {"text": "a half"}, {"text": "a fourth"}],
+        "answer": 2,
+        "hints": [
+          "How many equal shares are there? Which word sounds like that number?",
+          "Four, fourth. The words sound alike."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many thirds make one whole?",
+        "options": [{"numeral": 3}, {"numeral": 2}, {"numeral": 4}],
+        "answer": 0,
+        "hints": [
+          "Thirds come from cutting a whole into equal shares. How many shares does that make?",
+          "Put every third back together. How many pieces do you use to make the whole?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is bigger: a half of a pancake or a fourth of the same pancake?",
+        "options": [{"text": "a half"}, {"text": "a fourth"}],
+        "answer": 0,
+        "hints": [
+          "Which pancake is cut into more shares?",
+          "More shares of the same pancake means each share is smaller. Which share is from fewer shares?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is the shape split into equal shares or not?",
+        "bins": [{"text": "Equal shares"}, {"text": "Not equal shares"}],
+        "items": [
+          {"text": "a circle cut into 4 same-size shares", "bin": 0},
+          {"text": "a rectangle cut into 3 shares, one big and two small", "bin": 1},
+          {"text": "a rectangle cut into 3 same-size strips", "bin": 0},
+          {"text": "a circle cut into 2 shares, one big and one small", "bin": 1}
+        ],
+        "hints": [
+          "Equal shares are all the same size. Read each one and check.",
+          "If any share is bigger or smaller than another, the shares are not equal."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A sandwich is cut into fourths. Ana eats 2 fourths. How many fourths are left?",
+        "a": 4,
+        "b": 2,
+        "op": "-",
+        "options": [1, 2, 3],
+        "answer": 2,
+        "hints": [
+          "How many fourths make the whole sandwich?",
+          "Start with 4 fourths. Take away the ones Ana ate."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You named halves, thirds and fourths.",
+        "offscreen": "At snack time, cut bread or a tortilla into thirds or fourths. Check that the shares match before you eat."
+      }
+    ]
+  }
+}

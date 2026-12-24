@@ -1,0 +1,149 @@
+/**
+ * What the grown-up sees and presses on a check page (a week's, a unit's or a level's readiness
+ * check), through the real view with Effect UI's HtmlScene: elements found by role and accessible
+ * name. The saved check notes are given straight to the scene. No DOM.
+ */
+import { describe, expect, test } from "bun:test"
+import { Effect, type Scope } from "effect"
+import { Component } from "effect/ui"
+import { HtmlLocator, HtmlScene } from "effect/ui/html/testing"
+import { ToggleGroup as KitToggleGroup, ToggleGroupEvents } from "effect/ui/kit"
+import { Locator } from "effect/ui/testing"
+import { findLevel } from "../../data"
+import { emptyProgress, recordCheck, type Progress } from "../../engine/progress"
+import { ProgressNotes, RecordCheck } from "../atoms"
+import { CheckPage, CheckPageEvents } from "./CheckPage"
+
+const run = <A>(effect: Effect.Effect<A, never, Scope.Scope>) =>
+	Effect.runPromise(Effect.scoped(effect))
+const button = (name: string | RegExp) => HtmlLocator.role("button", { name })
+const level = findLevel("k1")!
+const unit = level.units[0]!
+const week = unit.weeks[0]!
+const place = { level: "k1" as const, unit: unit.number, week: week.inUnit }
+const [first, second] = week.checks
+
+const scene = Effect.fnUntraced(function* (
+	props: { unit: number | null; week: number | null },
+	progress: Progress = emptyProgress("k1"),
+) {
+	const s = yield* HtmlScene.make(CheckPage, { level: "k1", ...props })
+	return s.shared(ProgressNotes, progress)
+})
+
+describe("Check page view (HtmlScene)", () => {
+	test("a year-end check shows a day at a time, in the guide's numbers, with the next day open", () =>
+		run(
+			Effect.gen(function* () {
+				const s = yield* HtmlScene.make(CheckPage, { level: "g3", unit: null, week: null })
+				s.shared(ProgressNotes, emptyProgress("g3"))
+				const text = Locator.textOf(s.root)
+				expect(text).toContain("Math day 1: ")
+				expect(text).toContain("English day 4: ")
+				expect(text).toContain("Item 136")
+				expect(text).toContain("What you need, and anything to read or copy out")
+			}),
+		))
+
+	test("a week's check: a guide and an answer group per item, with the saved answer pressed", () =>
+		run(
+			Effect.gen(function* () {
+				const s = yield* scene(
+					{ unit: unit.number, week: week.inUnit },
+					recordCheck(emptyProgress("k1"), place, first!, "not-yet"),
+				)
+				s.expect(
+					HtmlLocator.role("heading", {
+						name: `Week ${week.inUnit} check: Unit ${unit.number}`,
+						level: 1,
+					}),
+				)
+					.toExist()
+					.expect(HtmlLocator.role("group", { name: `Result for: ${first!.prompt}` }))
+					.toExist()
+					.expect(HtmlLocator.role("group", { name: `Result for: ${second!.prompt}` }))
+					.toExist()
+					.expect(
+						Locator.inside(
+							HtmlLocator.role("group", { name: `Result for: ${first!.prompt}` }),
+							button("Not yet"),
+						),
+					)
+					.toHaveAttribute("aria-pressed", "true")
+					.expect(
+						Locator.inside(
+							HtmlLocator.role("group", { name: `Result for: ${second!.prompt}` }),
+							button("Not yet"),
+						),
+					)
+					.toHaveAttribute("aria-pressed", "false")
+					.expect(Locator.text("Next: "))
+					.toHaveCount(1)
+					.click(button("Back"))
+					.emitted(
+						CheckPageEvents.RequestedPage({
+							path: `practice/level/k1/unit/${unit.number}/week/${week.inUnit}`,
+						}),
+					)
+					.click(button("See progress"))
+					.emitted(CheckPageEvents.RequestedPage({ path: "progress/k1" }))
+			}),
+		))
+
+	test("an answer saves through the shared check notes; pressing the one that is on keeps it", () =>
+		run(
+			Effect.gen(function* () {
+				const s = yield* scene(
+					{ unit: unit.number, week: week.inUnit },
+					recordCheck(emptyProgress("k1"), place, first!, "emerging"),
+				)
+				// The answers are uicontext's ToggleGroup, a headless kit child: a scene stands in for its
+				// press with the event it emits.
+				const got = RecordCheck.set({ place, item: first!, status: "got-it" })
+				s.childEmit(
+					KitToggleGroup,
+					first!.id,
+					ToggleGroupEvents.Toggled({ value: ["got-it"] }),
+				).expectExact(got)
+				s.resolve(got, Component.noop)
+				const kept = RecordCheck.set({ place, item: first!, status: "emerging" })
+				s.childEmit(
+					KitToggleGroup,
+					first!.id,
+					ToggleGroupEvents.Toggled({ value: [] }),
+				).expectExact(kept)
+				s.resolve(kept, Component.noop)
+			}),
+		))
+
+	test("a unit's check and the level's readiness check", () =>
+		run(
+			Effect.gen(function* () {
+				const u = yield* scene({ unit: unit.number, week: null })
+				u.expect(
+					HtmlLocator.role("heading", {
+						name: `Unit ${unit.number} check: ${unit.title}`,
+						level: 1,
+					}),
+				).toExist()
+				const l = yield* scene({ unit: null, week: null })
+				l.expect(HtmlLocator.role("heading", { name: "Pre-K 3: the year-end check", level: 1 }))
+					.toExist()
+					.expect(HtmlLocator.role("group", { name: `Result for: ${level.readiness[0]!.prompt}` }))
+					.toExist()
+					.click(button("Back"))
+					.emitted(CheckPageEvents.RequestedPage({ path: "practice/level/k1" }))
+			}),
+		))
+
+	test("a place that isn't there shows the not-found page", () =>
+		run(
+			Effect.gen(function* () {
+				const s = yield* scene({ unit: 99, week: null })
+				s.expect(HtmlLocator.role("heading", { name: "Page not found" }))
+					.toExist()
+					.click(button("Go to Today"))
+					.emitted(CheckPageEvents.RequestedPage({ path: "" }))
+			}),
+		))
+})

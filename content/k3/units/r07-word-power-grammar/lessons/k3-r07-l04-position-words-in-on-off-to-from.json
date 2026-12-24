@@ -1,0 +1,170 @@
+{
+  "id": "k3-r07-l04",
+  "order": 4,
+  "title": "Position words: in, on, off, to, from",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 26,
+  "standards": ["L.K.1.e", "PK.CS"],
+  "objective": "Your child follows and gives directions using the most common position words (in, out, on, off, to, from, and also by, with, for and of), shows each one with a toy, and uses them in their own sentences ('The cat jumps off the bed').",
+  "objectiveChild": "I can use words like in, on, off, to and from to tell where things are and where they go.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Read-aloud 'Button the Kitten' (in this lesson)",
+    "Position word cards",
+    "A small stuffed animal or toy figure",
+    "A shoebox with a lid",
+    "A book and a pillow",
+    "Three sheets of paper and crayons",
+    "A bag",
+    "Optional picture book: Rosie's Walk by Pat Hutchins"
+  ],
+  "manipulatives": ["k3-pr-position-cards"],
+  "vocabulary": [
+    {"word": "in", "meaning": "Inside something."},
+    {"word": "on", "meaning": "Sitting on top of something."},
+    {"word": "off", "meaning": "Not on anymore; it came down."},
+    {"word": "to", "meaning": "Going toward a place or a person."},
+    {"word": "from", "meaning": "Where something started or who gave it."}
+  ],
+  "checks": [
+    {
+      "id": "k3-r07-l04-c1",
+      "prompt": "'Put the toy on the box.'",
+      "lookFor": "Toy placed on top of the box.",
+      "ifNotYet": "Play Simon Says, Where? and Where Is Button? for one more session, focusing on whichever words your child missed.",
+      "standards": ["L.K.1.e", "PK.CS"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-r07-l04-c2",
+      "prompt": "'Now take it off the box and put it in the box.'",
+      "lookFor": "Toy removed, then placed inside.",
+      "ifNotYet": "Play Simon Says, Where? and Where Is Button? for one more session, focusing on whichever words your child missed.",
+      "standards": ["L.K.1.e", "PK.CS"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-r07-l04-c3",
+      "prompt": "'Bring the toy from the box to me.'",
+      "lookFor": "Your child carries it from the box to you.",
+      "ifNotYet": "Play Simon Says, Where? and Where Is Button? for one more session, focusing on whichever words your child missed.",
+      "standards": ["L.K.1.e", "PK.CS"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-r07-l04-c4",
+      "prompt": "Put a toy on a chair. 'Where is the toy? Tell me in a sentence.'",
+      "lookFor": "The toy is on the chair.",
+      "ifNotYet": "Play Simon Says, Where? and Where Is Button? for one more session, focusing on whichever words your child missed.",
+      "standards": ["L.K.1.e", "PK.CS"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r07-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Where Is It?",
+        "instructions_parent": "The two sentences use only short-vowel words and sight words your child has learned, so let them try to read them themselves; help them sound out any word they are stuck on, then they draw a picture that shows the sentence. Point to the little position word and ask, 'Where is it?' For the drawing boxes, read the direction to them.",
+        "items": [
+          {
+            "type": "read-sentence",
+            "sentence": "The cat is in the box.",
+            "prompt": "Read it. Draw it."
+          },
+          {
+            "type": "read-sentence",
+            "sentence": "The hat is on the dog.",
+            "prompt": "Read it. Draw it."
+          },
+          {"type": "draw-box", "prompt": "Draw a bird flying from a tree to a nest.", "lines": 0},
+          {
+            "type": "draw-box",
+            "prompt": "Draw a frog jumping off a log. Tell me about it.",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-position-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Listen to the sentence. Which little word fits? The fish swims ___ the water.",
+        "options": [{"text": "in"}, {"text": "off"}, {"text": "from"}],
+        "answer": 0,
+        "hints": ["Act it out with a toy. Where does it go?", "Inside, on top, or away?"]
+      },
+      {
+        "type": "choose",
+        "say": "The hat is ___ my head.",
+        "options": [{"text": "to"}, {"text": "on"}, {"text": "from"}],
+        "answer": 1,
+        "hints": ["Act it out with a toy. Where does it go?", "Inside, on top, or away?"]
+      },
+      {
+        "type": "choose",
+        "say": "The cup fell ___ the table.",
+        "options": [{"text": "off"}, {"text": "in"}, {"text": "to"}],
+        "answer": 0,
+        "hints": ["Act it out with a toy. Where does it go?", "Inside, on top, or away?"]
+      },
+      {
+        "type": "choose",
+        "say": "I ride the bus ___ school.",
+        "options": [{"text": "off"}, {"text": "on"}, {"text": "to"}],
+        "answer": 2,
+        "hints": ["Act it out with a toy. Where does it go?", "Inside, on top, or away?"]
+      },
+      {
+        "type": "choose",
+        "say": "I got a letter ___ Grandma.",
+        "options": [{"text": "from"}, {"text": "in"}, {"text": "off"}],
+        "answer": 0,
+        "hints": ["Act it out with a toy. Where does it go?", "Inside, on top, or away?"]
+      },
+      {"type": "draw", "say": "Listen and draw. Draw a fish in a bowl."},
+      {"type": "draw", "say": "Draw a cat on a bed."},
+      {"type": "draw", "say": "Draw a ball rolling off a table."},
+      {
+        "type": "say-aloud",
+        "say": "Tell where it is. Use a whole sentence. Where are your shoes right now? Tell me in a sentence."
+      },
+      {"type": "say-aloud", "say": "Tell me something you put in a box."},
+      {"type": "say-aloud", "say": "Tell me a place you like to go to."},
+      {
+        "type": "debug",
+        "say": "Mia wrote steps for a robot. One step is silly. Tap it.",
+        "steps": [
+          {"picture": "ball", "name": "Walk to the ball."},
+          {"picture": "rug", "name": "Pick the ball up off the rug."},
+          {"picture": "moon", "name": "Throw the ball to the moon."}
+        ],
+        "wrong": 2,
+        "fix": {"picture": "box", "name": "Put the ball in the box."},
+        "hints": ["Where do we put toys when we tidy up?", "Can a robot throw a ball to the moon?"]
+      },
+      {
+        "type": "debug",
+        "say": "Now Mia's robot is going to school.",
+        "steps": [
+          {"picture": "house", "name": "Walk from the house to the bus."},
+          {"picture": "bus", "name": "Get on the bus."},
+          {"picture": "bath", "name": "Get off the bus in the bath."}
+        ],
+        "wrong": 2,
+        "fix": {"picture": "school", "name": "Get off the bus at school."},
+        "hints": ["Where is the robot going?", "Does the bus stop in a bath?"]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Hide and Tell: Your child closes their eyes while you hide the toy in, on, under or by something in the room. When they find it, they must say where it was in a sentence: 'Button was on the couch!' Then they hide it and you find it and tell."
+      }
+    ]
+  }
+}

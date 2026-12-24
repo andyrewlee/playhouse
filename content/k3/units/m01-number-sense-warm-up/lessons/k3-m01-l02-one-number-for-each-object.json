@@ -1,0 +1,253 @@
+{
+  "id": "k3-m01-l02",
+  "order": 2,
+  "title": "One number for each object",
+  "strand": "math",
+  "domain": "Math",
+  "week": 1,
+  "standards": ["K.CC.B.4.a", "PK.CS"],
+  "objective": "When your child counts objects, they say the numbers in order and pair each object with exactly one number: no skipped objects, no double touches, no extra numbers. They use a tracking strategy (moving each object to a 'counted' side or crossing off pictures) so they know which ones they have already counted.",
+  "objectiveChild": "I can touch each thing one time and say one number for it.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "A stuffed animal to be Teddy",
+    "15 small toys or blocks",
+    "A plate",
+    "A metal pot or empty tin can",
+    "24 dried beans or two-color counters",
+    "Paper",
+    "A crayon",
+    "Two empty egg cartons",
+    "A die",
+    "Ten frame mat",
+    "4 to 6 containers with their lids"
+  ],
+  "manipulatives": ["k3-pr-ten-frame", "k3-pr-counters"],
+  "vocabulary": [
+    {
+      "word": "touch and count",
+      "meaning": "Touch one thing and say one number, then move to the next."
+    },
+    {"word": "counted", "meaning": "Already got a number. We don't count it again."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m01-l02-c1",
+      "prompt": "Line up 6 blocks. 'Count these.'",
+      "lookFor": "6, touching each once",
+      "ifNotYet": "Give 2 to 3 more days of the bean plunk and Egg Cup Fill-Up with 3 to 6 objects before the next lesson. If your child was already exact and careful on day 1, skip the day 2 extras and move on.",
+      "standards": ["K.CC.B.4.a"],
+      "milestone": "Both counts exactly right, with a tracking strategy your child uses on their own."
+    },
+    {
+      "id": "k3-m01-l02-c2",
+      "prompt": "Scatter 8 small toys. 'Count these.'",
+      "lookFor": "8, moving or tracking each one so none is counted twice",
+      "ifNotYet": "Give 2 to 3 more days of the bean plunk and Egg Cup Fill-Up with 3 to 6 objects before the next lesson. If your child was already exact and careful on day 1, skip the day 2 extras and move on.",
+      "standards": ["K.CC.B.4.a"],
+      "milestone": "Both counts exactly right, with a tracking strategy your child uses on their own."
+    },
+    {
+      "id": "k3-m01-l02-c3",
+      "prompt": "Put out 5 plates. 'Put one cracker on each plate.'",
+      "lookFor": "One cracker on each plate, none left out",
+      "ifNotYet": "Give 2 to 3 more days of the bean plunk and Egg Cup Fill-Up with 3 to 6 objects before the next lesson. If your child was already exact and careful on day 1, skip the day 2 extras and move on.",
+      "standards": ["K.CC.B.4.a"],
+      "milestone": "Both counts exactly right, with a tracking strategy your child uses on their own."
+    },
+    {
+      "id": "k3-m01-l02-c4",
+      "prompt": "You count 4 blocks but touch one twice and say 5. 'Did I count right?'",
+      "lookFor": "No; you touched one twice. There are 4.",
+      "ifNotYet": "Give 2 to 3 more days of the bean plunk and Egg Cup Fill-Up with 3 to 6 objects before the next lesson. If your child was already exact and careful on day 1, skip the day 2 extras and move on.",
+      "standards": ["K.CC.B.4.a"],
+      "milestone": "Both counts exactly right, with a tracking strategy your child uses on their own."
+    },
+    {
+      "id": "k3-m01-l02-c5",
+      "prompt": "Count 4 toys like a robot: '1, 2, 4, 5.' Ask: 'Which step is wrong? Fix it.'",
+      "lookFor": "Your child points to 4 and says the robot should say 3, then counts the toys correctly.",
+      "ifNotYet": "Give 2 to 3 more days of the bean plunk and Egg Cup Fill-Up with 3 to 6 objects before the next lesson. If your child was already exact and careful on day 1, skip the day 2 extras and move on.",
+      "standards": ["PK.CS", "K.CC.B.4.a"],
+      "milestone": "Both counts exactly right, with a tracking strategy your child uses on their own."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Touch and Count",
+        "instructions_parent": "Read each line to your child. For counting rows, they touch each picture and make a small X on it as they say the number, then circle how many. For the matching row, they draw one line from each dog to one bone.",
+        "items": [
+          {"type": "count-circle", "picture": "apple", "count": 5, "choices": [4, 5, 6]},
+          {"type": "count-circle", "picture": "duck", "count": 7, "choices": [6, 7, 8]},
+          {"type": "count-circle", "picture": "star", "count": 8, "choices": [7, 8, 9]},
+          {"type": "count-circle", "picture": "balloon", "count": 10, "choices": [8, 9, 10]},
+          {
+            "type": "match-lines",
+            "prompt": "Give each dog one bone. Draw a line.",
+            "left": ["pic:dog", "pic:dog", "pic:dog", "pic:dog"],
+            "right": ["pic:bone", "pic:bone", "pic:bone", "pic:bone"]
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-ten-frame", "k3-pr-counters"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "count",
+        "say": "Tap each one as you count. How many?",
+        "picture": "duck",
+        "count": 4,
+        "options": [3, 4, 5],
+        "answer": 4,
+        "arrangement": "line",
+        "hints": [
+          "Start at the first one on the left. Touch each one once as you count. Did you skip any?",
+          "Count again slowly and stop on the last one. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Tap each one as you count. How many?",
+        "picture": "apple",
+        "count": 6,
+        "options": [5, 6, 7],
+        "answer": 6,
+        "arrangement": "line",
+        "hints": [
+          "Start at the first one on the left. Touch each one once as you count. Did you skip any?",
+          "Count again slowly and stop on the last one. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Tap each one as you count. How many?",
+        "picture": "star",
+        "count": 7,
+        "options": [6, 7, 8],
+        "answer": 7,
+        "arrangement": "line",
+        "hints": [
+          "Start at the first one on the left. Touch each one once as you count. Did you skip any?",
+          "Count again slowly and stop on the last one. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Tap each one as you count. How many?",
+        "picture": "car",
+        "count": 8,
+        "options": [7, 8, 9],
+        "answer": 8,
+        "arrangement": "line",
+        "hints": [
+          "Start at the first one on the left. Touch each one once as you count. Did you skip any?",
+          "Count again slowly and stop on the last one. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Mixed up! Tap each one once as you count. How many?",
+        "picture": "fish",
+        "count": 5,
+        "options": [4, 5, 6],
+        "answer": 5,
+        "arrangement": "scatter",
+        "hints": [
+          "Touch each one once. Count the ones on this side first. How many so far?",
+          "Now count the rest, one touch for each. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Mixed up! Tap each one once as you count. How many?",
+        "picture": "ladybug",
+        "count": 7,
+        "options": [6, 7, 8],
+        "answer": 7,
+        "arrangement": "scatter",
+        "hints": [
+          "Touch each one once. Count the ones on this side first. How many so far?",
+          "Now count the rest, one touch for each. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Mixed up! Tap each one once as you count. How many?",
+        "picture": "balloon",
+        "count": 9,
+        "options": [8, 9, 10],
+        "answer": 9,
+        "arrangement": "scatter",
+        "hints": [
+          "Touch each one once. Count the ones on this side first. How many so far?",
+          "Now count the rest, one touch for each. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "build",
+        "say": "Put one counter in each box. Stop at the number. Make 4.",
+        "target": 4,
+        "container": "ten-frame",
+        "item": "counter",
+        "hints": [
+          "Put one counter in a box and count it out loud. Then the next one. What number are you on?",
+          "Your number is 4. When you say 4, stop. How many are on the frame?"
+        ]
+      },
+      {
+        "type": "build",
+        "say": "Make 7.",
+        "target": 7,
+        "container": "ten-frame",
+        "item": "counter",
+        "hints": [
+          "Fill the top row first. How many is a full row?",
+          "Now count on from 5 in the bottom row. Stop when you say 7. Did you stop there?"
+        ]
+      },
+      {
+        "type": "build",
+        "say": "Make 10.",
+        "target": 10,
+        "container": "ten-frame",
+        "item": "counter",
+        "hints": [
+          "Fill the top row first. How many is a full row?",
+          "Now count on from 5 in the bottom row. Stop when you say 10. Did you stop there?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "The robot counted the ducks. One number is wrong. Tap it. The robot counted 3 ducks: 1, 2, 4. Which number is wrong?",
+        "steps": [{"numeral": 1}, {"numeral": 2}, {"numeral": 4}],
+        "wrong": 2,
+        "fix": {"numeral": 3},
+        "hints": [
+          "Count the ducks yourself: 1, 2... What comes next?",
+          "Say the robot's numbers out loud: 1, 2, 4. Which number did the robot jump to?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "The robot counted 4 apples: 1, 2, 3, 5. Which number is wrong?",
+        "steps": [{"numeral": 1}, {"numeral": 2}, {"numeral": 3}, {"numeral": 5}],
+        "wrong": 3,
+        "fix": {"numeral": 4},
+        "hints": [
+          "Count with me: 1, 2, 3... What do we say next?",
+          "The robot said 3, then 5. What number did it skip?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Set the Table: Put out 4 to 6 plates. Your child puts one spoon on each plate, counting as they go. Ask: 'Does every plate have one? Is any spoon left over?'"
+      }
+    ]
+  }
+}

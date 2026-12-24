@@ -1,0 +1,187 @@
+{
+  "id": "g2-r01-l01",
+  "order": 1,
+  "title": "Asking and answering questions about key details",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.2.1", "RL.2.10"],
+  "objective": "Your child asks and answers who, what, where, when, why and how questions about a story and proves each answer with the words in the text. They also read part of a grade 2 story aloud with a little help.",
+  "objectiveChild": "I can ask and answer who, what, where, when, why and how questions about a story and show the words that prove my answer.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The story The Missing Whale Book in this lesson",
+    "A paper bag or pillowcase",
+    "A sock",
+    "Two crayons",
+    "A puzzle piece",
+    "A dog treat or a cracker",
+    "Six index cards",
+    "A marker",
+    "Sticky notes",
+    "A pencil",
+    "A handful of dried beans or pennies",
+    "A small toy"
+  ],
+  "vocabulary": [
+    {"word": "key detail", "meaning": "An important piece of a story that helps you understand what happens."},
+    {"word": "evidence", "meaning": "The words in the story that prove your answer is right."},
+    {"word": "reason", "meaning": "Why something happens. A reason often starts with because."},
+    {"word": "due", "meaning": "The day something has to be given back or finished."}
+  ],
+  "prerequisites": ["g1-r01-l01"],
+  "checks": [
+    {
+      "id": "g2-r01-l01-c1",
+      "prompt": "Ask: 'Why did Priya think of looking in Biscuit's bed? Show me the words that help you know.'",
+      "lookFor": "Biscuit was the only one on the couch with the book, and Biscuit liked to carry things like socks and slippers to his bed. Your child points to the sentence about Biscuit carrying things.",
+      "ifNotYet": "Reread the paragraph that starts 'Just Biscuit,' said Priya. Ask: 'What did Biscuit like to do? Where did he take things?' Then ask the why question again.",
+      "standards": ["RL.2.1"],
+      "milestone": "Answers a why question with a reason and points to the sentence that proves it, without help."
+    },
+    {
+      "id": "g2-r01-l01-c2",
+      "prompt": "Say: 'Ask me three questions about the story, each with a different question word.' Answer them, then switch: you ask three and your child answers with evidence.",
+      "lookFor": "Three real questions with different question words (for example who, when and how), and answers that match the story, with a finger on the words that prove them.",
+      "ifNotYet": "Lay out the six question word cards and let your child pick one card at a time to start each question.",
+      "standards": ["RL.2.1"],
+      "milestone": "Asks questions with at least three different question words and answers with evidence."
+    },
+    {
+      "id": "g2-r01-l01-c3",
+      "prompt": "Ask your child to read aloud from 'Let's be detectives,' said Leo to the end.",
+      "lookFor": "Reads the part with your help on no more than a few words, and can tell you what happened in it.",
+      "ifNotYet": "Echo read: you read one paragraph, your child reads the same paragraph back. Then try the part again on day 2.",
+      "standards": ["RL.2.10"],
+      "milestone": "Reads a grade 2 story passage with help on only a few words and understands it."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-r01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Asking and answering questions about key details",
+        "instructions_parent": "Take turns reading The Missing Whale Book by paragraph. Then read each question aloud. Your child says the answer, finds the words that prove it, and writes a few words on the line.",
+        "items": [
+          {"type": "passage", "part": "The Missing Whale Book"},
+          {"type": "problem", "text": "What is the name of Priya's book?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Kenji thinks Leo is Priya's friend from school. Is Kenji right? Show the words that tell you.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Amara says the book was due on Friday. Is Amara right? When was it due?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Where did Priya look first?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What did they find under the couch cushions?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Why did Priya's chin wobble?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "How did Leo help Priya think of the answer?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Why did Priya check every page of the book?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What did Ms. Lee thank Priya for, and why?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Your cousin hasn't read this story yet. Write one How or Why question for your cousin to answer, and the answer, with the words that prove it.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read The Missing Whale Book together before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Good readers ask questions: who, what, where, when, why and how. Then they look back in the words to prove the answer.",
+        "show": {"text": "Who? What? Where? When? Why? How?"}
+      },
+      {
+        "type": "choose",
+        "say": "Who helped Priya look for the book?",
+        "options": [{"text": "Ms. Lee"}, {"text": "Her big brother, Leo"}, {"text": "Biscuit"}],
+        "answer": 1,
+        "hints": [
+          "Who said, 'Think about the last time you read it'?",
+          "Ms. Lee was at the library, and Biscuit was asleep. Who lifted the couch cushions with Priya?"
+        ],
+        "praise": "Yes, Leo helped. You found who was in the search."
+      },
+      {
+        "type": "choose",
+        "say": "When did Priya find out her book was missing?",
+        "options": [{"text": "On Saturday morning"}, {"text": "On Friday after dinner"}, {"text": "On Wednesday at school"}],
+        "answer": 1,
+        "hints": [
+          "Look at the very first sentence of the story. It tells when.",
+          "The book was due the next day, on Saturday. So what day was it when Priya looked at the calendar?"
+        ],
+        "praise": "Right, Friday after dinner. The first sentence told you when."
+      },
+      {
+        "type": "choose",
+        "say": "Why was Priya so worried?",
+        "options": [
+          {"text": "The book was due the next day, and Ms. Lee had asked her to take good care of it."},
+          {"text": "She wanted a new book about sharks."},
+          {"text": "Leo was angry with her."}
+        ],
+        "answer": 0,
+        "hints": [
+          "What did the red circle on the calendar show?",
+          "What did Ms. Lee tell Priya to do with the book?"
+        ],
+        "praise": "Yes. You gave the reason, and the story backs it up."
+      },
+      {
+        "type": "choose",
+        "say": "Where did Priya and Leo find the book?",
+        "options": [{"text": "Under Priya's bed"}, {"text": "Under the couch cushions"}, {"text": "In Biscuit's bed in the kitchen"}],
+        "answer": 2,
+        "hints": [
+          "They looked under the bed and under the cushions first. Was the book there?",
+          "Who liked to carry things to a bed in the corner of the kitchen?"
+        ],
+        "praise": "Yes! Under Biscuit's fluffy tail. You remembered where."
+      },
+      {
+        "type": "choose",
+        "say": "How did Priya and Leo figure out where the book was?",
+        "options": [
+          {"text": "They thought about the last place Priya read it and who else was there."},
+          {"text": "Ms. Lee called them on the phone."},
+          {"text": "They bought a new copy at the store."}
+        ],
+        "answer": 0,
+        "hints": [
+          "What did Leo say to do first?",
+          "Leo asked, 'Who else was on the couch?' Why did that question help?"
+        ],
+        "praise": "Right. They thought back step by step, like detectives."
+      },
+      {
+        "type": "sort",
+        "say": "Does the story tell us this? Sort each sentence.",
+        "bins": [{"text": "The story tells us"}, {"text": "The story does not tell us"}],
+        "items": [
+          {"text": "Leo is Priya's big brother.", "bin": 0},
+          {"text": "Biscuit has a fluffy tail.", "bin": 0},
+          {"text": "Priya's favorite color is purple.", "bin": 1},
+          {"text": "Leo is ten years old.", "bin": 1}
+        ],
+        "hints": [
+          "Look for each sentence in the story. Can you find the words?",
+          "Does the story ever say how old Leo is, or what color Priya likes best?"
+        ],
+        "praise": "Good detective work. You only trust what the words say."
+      },
+      {
+        "type": "choose",
+        "say": "Which question asks for a reason?",
+        "options": [{"text": "Where does Biscuit sleep?"}, {"text": "Why did Priya check every page?"}, {"text": "Who is Ms. Lee?"}],
+        "answer": 1,
+        "hints": [
+          "A reason tells why something happened.",
+          "You answer a reason question with because. Which question could you answer with because?"
+        ],
+        "praise": "Yes, a why question asks for a reason."
+      },
+      {
+        "type": "done",
+        "say": "You asked and answered questions like a reading detective!",
+        "offscreen": "After a story tonight, ask your grown-up one why question and one how question. Find the words that prove the answers."
+      }
+    ]
+  }
+}

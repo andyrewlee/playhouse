@@ -1,0 +1,155 @@
+{
+  "id": "g7-m10-l03",
+  "order": 3,
+  "title": "Experiments and long-run relative frequency",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.SP.C.6", "MP8"],
+  "objective": "Your child estimates a probability by doing a chance process many times and finding the relative frequency: the number of times the event happened divided by the number of trials. They see that the relative frequency settles down near the probability as the trials pile up, and they use a probability to predict about how often an event will happen (a number cube rolled 600 times should show a 3 or a 6 about 200 times), knowing the real count will usually be close but not exact.",
+  "objectiveChild": "I can estimate a probability from many trials and use a probability to predict about how often something will happen.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A plastic water bottle with a cap",
+    "A towel",
+    "Grid paper",
+    "A ruler",
+    "A number cube",
+    "A coin",
+    "A calculator",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "trial", "meaning": "One try of a chance process, such as one roll of a number cube or one toss of a cup."},
+    {"word": "relative frequency", "meaning": "The number of times an event happened divided by the number of trials. 12 heads in 30 flips is a relative frequency of 12/30 = 0.4."},
+    {"word": "experimental probability", "meaning": "An estimate of a probability found from the relative frequency in an experiment."},
+    {"word": "theoretical probability", "meaning": "A probability found by reasoning about equally likely outcomes, without doing the experiment. A fair coin's theoretical probability of heads is 1/2."},
+    {"word": "long run", "meaning": "Over a very large number of trials. In the long run, relative frequencies settle close to the probability."}
+  ],
+  "prerequisites": ["g7-m10-l02", "g7-m10-l01"],
+  "checks": [
+    {
+      "id": "g7-m10-l03-c1",
+      "prompt": "Say: 'A fair number cube is rolled 600 times. About how many times do you expect it to show a 3 or a 6? Would you be surprised if the count was exactly that? Would you be surprised by 194? By 350?'",
+      "lookFor": "About 200, because the probability of a 3 or a 6 is 2/6 = 1/3 and 1/3 of 600 is 200. An exact 200 is possible but not likely; 194 is close and not surprising; 350 would be very surprising and would make you suspect the cube is not fair.",
+      "ifNotYet": "Start with 6 rolls, then 60, then 600: 'If 3 or 6 is 1/3 of the outcomes, about what part of the rolls should show one?' Roll 30 times together and compare the count with 10. Do one prediction a day for a week.",
+      "standards": ["7.SP.C.6"],
+      "milestone": "All checks right on one day, with predictions given as 'about' and explained."
+    },
+    {
+      "id": "g7-m10-l03-c2",
+      "prompt": "Say: 'A paper cup was tossed 50 times and landed on its side 36 times. Estimate the probability that it lands on its side. Then predict how many side landings you'd get in 200 tosses.'",
+      "lookFor": "36/50 = 0.72. In 200 tosses, about 0.72 × 200 = 144 side landings. Your child says 'about' and explains that the estimate comes from the experiment.",
+      "ifNotYet": "Toss a cup 20 times together and tally. Ask 'Out of how many tosses? So what fraction landed on its side?' Then 'If that keeps up, how many in 100 tosses?' Do one estimate and one prediction a day for a week.",
+      "standards": ["7.SP.C.6"],
+      "milestone": "All checks right on one day, with predictions given as 'about' and explained."
+    },
+    {
+      "id": "g7-m10-l03-c3",
+      "prompt": "Say: 'Ava flipped a coin 10 times and got 7 heads. Ava says the coin must be unfair, because a fair coin would give 5 heads. Is Ava right? Convince me.'",
+      "lookFor": "No. 10 flips is too few to tell: a fair coin often gives 7 heads in 10 flips. In the long run, over hundreds of flips, a fair coin's relative frequency of heads should settle near 0.5. To test the coin, flip it many more times.",
+      "ifNotYet": "Flip a coin 10 times, four times over, and write each count of heads. Ask 'Did a fair coin give exactly 5 every time?' Then pool all 40 flips and find the relative frequency. Ask again in a few days.",
+      "standards": ["7.SP.C.6", "MP3"],
+      "milestone": "All checks right on one day, with predictions given as 'about' and explained."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m10-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Experiments and long-run relative frequency",
+        "instructions_parent": "Your child writes each relative frequency as a fraction and a decimal, and every prediction with the word \"about\". Keep a calculator nearby.",
+        "items": [
+          {"type": "problem", "text": "A coin was flipped 40 times and landed heads up 18 times. What is the relative frequency of heads?", "answer": "box", "work": 0.3, "box_width": 2.0},
+          {"type": "problem", "text": "A fair number cube is rolled 120 times. About how many times do you expect a 4?", "answer": "box", "work": 0.3, "box_width": 2.0},
+          {"type": "problem", "text": "A fair number cube is rolled 600 times. About how many times do you expect a 3 or a 6?", "answer": "box", "work": 0.3, "box_width": 2.0},
+          {"type": "problem", "text": "A carnival wheel lands on red with probability 0.25. About how many reds do you expect in 80 spins?", "answer": "box", "work": 0.3, "box_width": 2.0},
+          {"type": "problem", "text": "Rahel tossed a paper cup 50 times, and it landed on its side 36 times. Estimate the probability that it lands on its side. Predict the number of side landings in 200 tosses.", "answer": "box", "work": 0.5, "box_width": 2.2},
+          {"type": "problem", "text": "Folasade flipped a coin 10 times, got 7 heads and says the coin is unfair. What would you tell Folasade?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Which estimate of a probability would you trust more: 3 out of 5 trials, or 55 out of 100 trials? Why?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A basketball player made 45 of 60 free throws this season. Estimate the probability that they make a free throw. Predict their makes in the next 20 tries.", "answer": "box", "work": 0.5, "box_width": 2.2},
+          {"type": "problem", "text": "A number cube was rolled 60 times with these results: 1 came up 8 times, 2 came up 12 times, 3 came up 9 times, 4 came up 11 times, 5 came up 10 times and 6 came up 10 times. What is the relative frequency of rolling a 2? How does it compare with the theoretical probability?", "answer": "lines", "lines": 2, "work": 0.3, "visual": {"kind": "table", "rows": [["number", "1", "2", "3", "4", "5", "6"], ["times", "8", "12", "9", "11", "10", "10"]], "min_cell": 0.6}},
+          {"type": "problem", "text": "A fair coin is flipped 1,000 times. Do you expect exactly 500 heads? What do you expect?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Relative frequency is how many times an event happened divided by how many trials you did. With many trials, it settles close to the probability. A probability also predicts about how often an event will happen.", "show": [{"text": "12 heads in 30 flips: 12/30 = 0.4"}, {"text": "More trials: closer to 0.5"}, {"text": "600 rolls × 1/6 = about 100 of each face"}]},
+      {
+        "type": "choose",
+        "say": "A basketball player made 42 of their last 60 free throws. What is the relative frequency of a make?",
+        "options": [{"text": "0.42"}, {"text": "0.6"}, {"text": "0.7"}],
+        "answer": 2,
+        "hints": [
+          "Relative frequency is makes divided by tries. How many tries were there?",
+          "What is 42 divided by 60 as a decimal? You can simplify 42/60 first."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A fair number cube is rolled 300 times. About how many times do you expect a 5?",
+        "options": [{"text": "About 5"}, {"text": "About 50"}, {"text": "Exactly 60"}],
+        "answer": 1,
+        "hints": [
+          "What is the probability of rolling a 5 on one roll?",
+          "What is one sixth of 300? Should the answer be exact or about?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A spinner lands on blue a quarter of the time. In 200 spins, about how many blues do you expect? Divide 200 into 4 equal parts.",
+        "a": 200,
+        "b": 4,
+        "op": "÷",
+        "options": [25, 50, 150],
+        "answer": 50,
+        "hints": [
+          "One out of every 4 spins is blue, in the long run. How many groups of 4 spins are in 200 spins?",
+          "What is 20 divided by 4? Now what is 200 divided by 4?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Three friends estimate the probability that a thumbtack lands point up. Whose estimate should you trust most?",
+        "options": [{"text": "Mo: 610 point up in 1,000 drops"}, {"text": "Lu: 7 point up in 10 drops"}, {"text": "Kai: 2 point up in 2 drops"}],
+        "answer": 0,
+        "hints": [
+          "Which experiment had the most trials?",
+          "Do relative frequencies settle down with a few trials or with many?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps for estimating a probability with an experiment in order.",
+        "items": [
+          {"text": "Decide what counts as the event"},
+          {"text": "Do many trials and tally the results"},
+          {"text": "Divide the times the event happened by the number of trials"},
+          {"text": "Use the relative frequency to predict"}
+        ],
+        "hints": [
+          "Can you tally before you know what you're looking for?",
+          "Which step needs the tally to be finished? Which step needs the relative frequency?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A paper cup landed on its side 36 times in 50 tosses. About how many side landings do you predict in 200 tosses?",
+        "options": [{"text": "About 36"}, {"text": "About 72"}, {"text": "About 144"}],
+        "answer": 2,
+        "hints": [
+          "What is the relative frequency of a side landing as a decimal?",
+          "200 tosses is how many times as many as 50 tosses? So multiply the side landings by that."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found relative frequencies and used probabilities to predict about how often things happen.",
+        "offscreen": "Flip a coin 20 times and count the heads. Then do 20 more and add them in. Is the relative frequency of heads getting closer to 0.5?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "id": "g5-l02-l02",
+  "order": 2,
+  "title": "Greek and Latin affixes and roots",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.5.4.b"],
+  "objective": "Your child uses common Greek and Latin roots, prefixes and suffixes as clues to the meaning of long words, putting the meanings of the parts together: photograph is light plus write, and photosynthesis is light plus putting together. They work with words of three or more parts (interruption, chronological, microbiologist, inaudible), check that a guessed meaning fits the sentence, and catch look-alikes such as pretty, which has no prefix pre-.",
+  "objectiveChild": "I can use Greek and Latin roots, prefixes and suffixes as clues to what a long word means.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "White index cards",
+    "Colored index cards, or a colored marker to mark white cards",
+    "A marker",
+    "Three paper strips",
+    "Scissors",
+    "Paper and a pencil",
+    "A timer",
+    "A children's dictionary or student dictionary"
+  ],
+  "vocabulary": [
+    {"word": "root", "meaning": "The main part of a word that carries its meaning, often from Greek or Latin, such as graph (write) or port (carry)."},
+    {"word": "prefix", "meaning": "A word part added to the start of a word that changes its meaning, such as inter- (between) or pre- (before)."},
+    {"word": "suffix", "meaning": "A word part added to the end of a word, such as -ist (a person who) or -ible (can be)."},
+    {"word": "affix", "meaning": "A prefix or a suffix: a part added to a word."},
+    {"word": "photosynthesis", "meaning": "The way plants use light to put together their own food. Photo means light and synthesis means putting together."},
+    {"word": "look-alike", "meaning": "A word that looks as if it has a word part but doesn't, because the part's meaning doesn't fit, such as pretty."}
+  ],
+  "prerequisites": ["g5-l02-l01", "g5-f01-l02"],
+  "checks": [
+    {
+      "id": "g5-l02-l02-c1",
+      "prompt": "Say: 'Chron means time, and -logical means having to do with an order or a study. What does chronological order mean? Tell me three things you did today in chronological order.'",
+      "lookFor": "In time order, from first to last, with three things from the day told in the order they happened.",
+      "ifNotYet": "Ask, 'Chron means time. If something is in time order, what comes first?' Then build chronological from cards together and use it about breakfast, lunch and dinner.",
+      "standards": ["L.5.4.b"],
+      "milestone": "Secure: the meaning from the parts and a correct example, with no hint."
+    },
+    {
+      "id": "g5-l02-l02-c2",
+      "prompt": "Say: 'Trans means across, port means carry, and -ation means the act of. What is transportation? Name two kinds.'",
+      "lookFor": "The act of carrying people or things from one place to another, with two examples such as buses, trains, trucks or airplanes.",
+      "ifNotYet": "Lay out the three part cards and ask your child to say each meaning, then put them together in a sentence: the act of carrying across. Try transport and portable next.",
+      "standards": ["L.5.4.b"],
+      "milestone": "Secure: the meaning built from all three parts, with no hint."
+    },
+    {
+      "id": "g5-l02-l02-c3",
+      "prompt": "Say: 'Pre- means before. Which of these words really use pre-: preview, pretty, preheat, pretzel? How do you know?'",
+      "lookFor": "Preview (see before) and preheat (heat before, as an oven before baking). Pretty and pretzel only look alike, because before doesn't fit their meanings.",
+      "ifNotYet": "For each word, ask, 'Does before fit the meaning? Pretty means before...?' Then play the look-alike round from the practice set.",
+      "standards": ["L.5.4.b"],
+      "milestone": "Secure: both real pre- words chosen and the look-alikes explained, with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-l02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Greek and Latin affixes and roots",
+        "instructions_parent": "Read each item aloud with your child. They split the word into its parts and write the meaning of the whole word. For problem 9 they circle every word that really uses re-. Have the word part cards from Day 1 and a dictionary ready for problem 10.",
+        "items": [
+          {"type": "problem", "text": "Amara's aunt points a telescope at the moon every clear night. Tele means far and scope means look. What is a telescope?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Kenji's class toured a submarine at the harbor museum. Sub- means under and marine means sea. What is a submarine?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Lucia checked out a biography of a famous inventor for her report. Bio means life and graph means write. What is a biography?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "At the soccer final, 300 spectators filled the bleachers. Spect means look and -ator means a person who. What is a spectator?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Pro- means forward and ject means throw. What does a projector do?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Tract means pull. What does a tractor do? What does it mean to subtract?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "When Dev felt hot and achy, his dad reached for the thermometer. Therm means heat and meter means measure. What does a thermometer do?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Multi- means many and lingual means having to do with languages. What does it mean to be multilingual?", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Re- means again. Circle the words that really use re-.", "choices": ["rewrite", "ready", "reread", "real"]},
+          {"type": "problem", "text": "Use the cards from Day 1 to build a word that is not on this page (such as microscope, predict, portable or geology). Tell its meaning, then check it in the dictionary.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Photo means light and graph means write or draw. A photograph is a picture drawn with light. Photosynthesis is photo, light, and synthesis, putting together. Plants put together food with light.", "show": {"text": "photo + graph = photograph. photo + synthesis = photosynthesis."}},
+      {
+        "type": "choose",
+        "say": "Chron means time. Which word means in the order things happened in time?",
+        "options": [{"text": "geological"}, {"text": "chronological"}, {"text": "biological"}],
+        "answer": 1,
+        "hints": ["Look for the root chron in each word.", "Geo means earth and bio means life. Which word has the root that means time?"],
+        "praise": "Yes. Chron means time, so chronological means in time order."
+      },
+      {
+        "type": "choose",
+        "say": "Inter means between, rupt means break, and -ion means the act of. What is an interruption?",
+        "options": [{"text": "the act of building something new"}, {"text": "a loud sound from far away"}, {"text": "the act of breaking in between, like cutting into someone's talking"}],
+        "answer": 2,
+        "hints": ["Say the meaning of each part: inter, rupt, -ion.", "Between plus break plus the act of. Which choice puts those together?"],
+        "praise": "Right. You put three parts together to build the meaning."
+      },
+      {
+        "type": "sort",
+        "say": "Sort the words by the Greek root they share.",
+        "bins": [{"text": "photo: light"}, {"text": "geo: earth"}, {"text": "therm: heat"}],
+        "items": [
+          {"text": "photosynthesis", "bin": 0},
+          {"text": "photocopy", "bin": 0},
+          {"text": "geology", "bin": 1},
+          {"text": "geography", "bin": 1},
+          {"text": "thermometer", "bin": 2},
+          {"text": "thermal", "bin": 2}
+        ],
+        "hints": ["Find the root at the start of each word: photo, geo or therm.", "Which words are about light, which about the earth and which about heat?"],
+        "praise": "Great sorting. Words in a family share a root and part of their meaning."
+      },
+      {
+        "type": "choose",
+        "say": "Aud means hear, in- means not, and -ible means can be. What does inaudible mean?",
+        "options": [{"text": "too quiet to be heard"}, {"text": "easy to see"}, {"text": "very loud"}],
+        "answer": 0,
+        "hints": ["Start with the root aud. What does it mean?", "Not plus hear plus can be: something that cannot be heard. Which choice says that?"],
+        "praise": "Yes. In- flipped the meaning to not."
+      },
+      {
+        "type": "choose",
+        "say": "Micro means small, bio means life, logy means study of, and -ist means a person who. What does a microbiologist do?",
+        "options": [{"text": "studies tiny living things"}, {"text": "draws maps of the earth"}, {"text": "measures heat and cold"}],
+        "answer": 0,
+        "hints": ["A biologist is a person who studies life. What does micro add?", "Small plus life plus study of plus a person who. Which job fits?"],
+        "praise": "Right. Four parts, one clear meaning."
+      },
+      {
+        "type": "choose",
+        "say": "Pre- means before. Which word does not really use the prefix pre-?",
+        "options": [{"text": "preview"}, {"text": "prehistoric"}, {"text": "pretty"}],
+        "answer": 2,
+        "hints": ["For each word, ask: does before fit the meaning?", "Preview is to see before. Prehistoric is before written history. Does pretty mean before anything?"],
+        "praise": "Yes. Pretty is a look-alike. The meaning has to fit, not just the letters."
+      },
+      {
+        "type": "choose",
+        "say": "Contra means against and dict means say. What do you do when you contradict someone?",
+        "options": [{"text": "agree with everything they said"}, {"text": "say the opposite of what they said"}, {"text": "write them a letter"}],
+        "answer": 1,
+        "hints": ["Dict means say. You also see it in dictionary and predict.", "Against plus say. If you say something against what someone said, what are you doing?"],
+        "praise": "Right. Contradict means to say against."
+      },
+      {
+        "type": "order",
+        "say": "Put the parts of transportation in order, from the start of the word to the end.",
+        "items": [{"text": "trans: across"}, {"text": "port: carry"}, {"text": "ation: the act of"}],
+        "hints": ["Say the word slowly: trans, port, ation. Which part do you hear first?", "The prefix comes first and the suffix comes last. The root goes in the middle."],
+        "praise": "Yes. Trans plus port plus ation: the act of carrying across."
+      },
+      {"type": "done", "say": "You built big meanings out of small Greek and Latin parts!", "offscreen": "Find one long word on a cereal box, a sign or in a science book. Your child splits it into parts and tells what each part means."}
+    ]
+  }
+}

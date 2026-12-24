@@ -1,0 +1,267 @@
+{
+  "id": "k3-m04-l03",
+  "order": 3,
+  "title": "Rectangles and hexagons",
+  "strand": "math",
+  "domain": "Math",
+  "week": 11,
+  "standards": ["K.G.A.2"],
+  "objective": "Your child names rectangles (4 straight sides, 4 square corners, opposite sides the same length) and hexagons (6 straight sides, 6 corners) in any size or orientation, and tells why look-alikes such as a trapezoid or a slanted rhombus are not rectangles.",
+  "objectiveChild": "I can find rectangles and hexagons, even when they are turned, big or small.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "2D shape cards",
+    "Paper pattern blocks (the yellow hexagon, squares, trapezoids, rhombuses)",
+    "A book",
+    "An envelope",
+    "A sheet of paper",
+    "A square sticky note",
+    "An index card to test for square corners",
+    "A pencil",
+    "Crayons"
+  ],
+  "manipulatives": ["k3-pr-shape-cards", "k3-pr-pattern-blocks"],
+  "vocabulary": [
+    {
+      "word": "rectangle",
+      "meaning": "A closed shape with 4 straight sides and 4 square corners. The sides across from each other are the same length."
+    },
+    {"word": "hexagon", "meaning": "A closed shape with 6 straight sides and 6 corners."},
+    {
+      "word": "square corner",
+      "meaning": "A corner shaped like the corner of a book or a piece of paper."
+    }
+  ],
+  "checks": [
+    {
+      "id": "k3-m04-l03-c1",
+      "prompt": "Show a rectangle standing up tall. 'What shape is this?'",
+      "lookFor": "Rectangle",
+      "ifNotYet": "Spend one more day with the corner test on real objects and sorting rectangle look-alikes before the next lesson.",
+      "standards": ["K.G.A.2"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a correct reason for the trapezoid."
+    },
+    {
+      "id": "k3-m04-l03-c2",
+      "prompt": "Show a hexagon turned. 'What shape? How many sides?'",
+      "lookFor": "Hexagon, 6 sides",
+      "ifNotYet": "Spend one more day with the corner test on real objects and sorting rectangle look-alikes before the next lesson.",
+      "standards": ["K.G.A.2"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a correct reason for the trapezoid."
+    },
+    {
+      "id": "k3-m04-l03-c3",
+      "prompt": "Show a trapezoid. 'Is this a rectangle?'",
+      "lookFor": "No; its corners are not all square corners",
+      "ifNotYet": "Spend one more day with the corner test on real objects and sorting rectangle look-alikes before the next lesson.",
+      "standards": ["K.G.A.2"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a correct reason for the trapezoid."
+    },
+    {
+      "id": "k3-m04-l03-c4",
+      "prompt": "'Find me something in this room that is a rectangle.'",
+      "lookFor": "Any rectangular object: a door, a book, a window, a screen",
+      "ifNotYet": "Spend one more day with the corner test on real objects and sorting rectangle look-alikes before the next lesson.",
+      "standards": ["K.G.A.2"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a correct reason for the trapezoid."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m04-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Rectangles and Hexagons",
+        "instructions_parent": "Read each line to your child. For the rectangle rows, remind them to check for 4 square corners. For hexagons, have them put a dot on the first side and count around.",
+        "items": [
+          {
+            "type": "shapes",
+            "prompt": "Color every rectangle green.",
+            "shapes": [
+              {"shape": "rectangle", "rotation": 0, "size": "large"},
+              {"shape": "trapezoid", "rotation": 0, "size": "medium"},
+              {"shape": "rectangle", "rotation": 90, "size": "medium"},
+              {"shape": "rhombus", "rotation": 0, "size": "medium"},
+              {"shape": "rectangle", "rotation": 30, "size": "small"}
+            ]
+          },
+          {
+            "type": "shapes",
+            "prompt": "Color every hexagon yellow.",
+            "shapes": [
+              {"shape": "hexagon", "rotation": 0, "size": "medium"},
+              {"shape": "circle", "rotation": 0, "size": "medium"},
+              {"shape": "hexagon", "rotation": 30, "size": "small"},
+              {"shape": "square", "rotation": 0, "size": "medium"},
+              {"shape": "hexagon", "rotation": 0, "size": "large"}
+            ]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the things shaped like a rectangle.",
+            "pictures": ["door", "book", "ball", "phone", "orange"]
+          },
+          {
+            "type": "shapes",
+            "prompt": "Count the sides. Write the number inside each shape.",
+            "shapes": [
+              {"shape": "rectangle", "rotation": 0, "size": "medium"},
+              {"shape": "hexagon", "rotation": 0, "size": "medium"},
+              {"shape": "triangle", "rotation": 180, "size": "medium"}
+            ]
+          },
+          {"type": "draw-box", "prompt": "Draw a long, skinny rectangle and a hexagon.", "lines": 0}
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-shape-cards", "k3-pr-pattern-blocks"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Find the rectangle. It might be turned. Tap the rectangle.",
+        "options": [
+          {"shape": "trapezoid", "size": 0.75},
+          {"shape": "rectangle", "rotate": 90, "size": 1},
+          {"shape": "triangle", "size": 0.75}
+        ],
+        "answer": 1,
+        "hints": [
+          "Count the sides on each one. A rectangle has 4. Which ones have 4?",
+          "Test the corners. Are they all square corners, like the corner of a book?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the rectangle.",
+        "options": [
+          {"shape": "rhombus", "size": 1},
+          {"shape": "hexagon", "size": 0.75},
+          {"shape": "rectangle", "rotate": 30, "size": 0.5}
+        ],
+        "answer": 2,
+        "hints": [
+          "Count the sides on each one. A rectangle has 4. Which ones have 4?",
+          "Test the corners. Are they all square corners, like the corner of a book?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the rectangle.",
+        "options": [
+          {"shape": "rectangle", "size": 0.5},
+          {"shape": "trapezoid", "rotate": 180, "size": 0.5},
+          {"shape": "circle", "size": 0.5}
+        ],
+        "answer": 0,
+        "hints": [
+          "Count the sides on each one. A rectangle has 4. Which ones have 4?",
+          "Test the corners. Are they all square corners, like the corner of a book?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Three of these are rectangles. Tap the one that is not a rectangle.",
+        "options": [
+          {"shape": "rectangle", "size": 1},
+          {"shape": "rectangle", "rotate": 90, "size": 0.5},
+          {"shape": "rhombus", "size": 0.75},
+          {"shape": "rectangle", "rotate": 45, "size": 0.75}
+        ],
+        "answer": 2,
+        "hints": [
+          "Count the sides on each one. A rectangle has 4. Which ones have 4?",
+          "Test the corners. Are they all square corners, like the corner of a book?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Find the hexagon. Count 6 sides. Tap the hexagon.",
+        "options": [
+          {"shape": "circle", "size": 0.75},
+          {"shape": "hexagon", "rotate": 30, "size": 0.75},
+          {"shape": "square", "size": 0.75}
+        ],
+        "answer": 1,
+        "hints": [
+          "Count the sides on each shape with your finger. Which one has 6?",
+          "Count the corners too. Which shape has 6 corners?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the hexagon.",
+        "options": [
+          {"shape": "trapezoid", "size": 1},
+          {"shape": "rhombus", "rotate": 60, "size": 0.75},
+          {"shape": "hexagon", "size": 0.5}
+        ],
+        "answer": 2,
+        "hints": [
+          "Count the sides on each shape with your finger. Which one has 6?",
+          "Count the corners too. Which shape has 6 corners?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the hexagon.",
+        "options": [
+          {"shape": "hexagon", "rotate": 90, "size": 1},
+          {"shape": "triangle", "rotate": 180, "size": 1},
+          {"shape": "rectangle", "size": 1}
+        ],
+        "answer": 0,
+        "hints": [
+          "Count the sides on each shape with your finger. Which one has 6?",
+          "Count the corners too. Which shape has 6 corners?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen and choose. How many sides does a hexagon have?",
+        "options": [{"numeral": 4}, {"numeral": 6}, {"numeral": 3}],
+        "answer": 1,
+        "hints": [
+          "Picture the shape in your head. Trace it in the air. How many sides did you count?",
+          "Think of a real thing with that shape, like a door or a honeycomb. How many sides does it have?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many corners does a rectangle have?",
+        "options": [{"numeral": 4}, {"numeral": 3}, {"numeral": 6}],
+        "answer": 0,
+        "hints": [
+          "Picture the shape in your head. Trace it in the air. How many sides did you count?",
+          "Think of a real thing with that shape, like a door or a honeycomb. How many sides does it have?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is shaped like a rectangle?",
+        "options": [{"picture": "door"}, {"picture": "ball"}, {"picture": "pizza"}],
+        "answer": 0,
+        "hints": [
+          "Picture the shape in your head. Trace it in the air. How many sides did you count?",
+          "Think of a real thing with that shape, like a door or a honeycomb. How many sides does it have?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "I stand a rectangle up tall. Is it still a rectangle?",
+        "options": [{"text": "yes"}, {"text": "no"}],
+        "answer": 0,
+        "hints": [
+          "Picture the shape in your head. Trace it in the air. How many sides did you count?",
+          "Think of a real thing with that shape, like a door or a honeycomb. How many sides does it have?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Square corner tester: Your child carries the card around the house and tests corners: the table, a book, a pillow, a window. 'Square corner or not?' Then they tell you which things are rectangles."
+      }
+    ]
+  }
+}

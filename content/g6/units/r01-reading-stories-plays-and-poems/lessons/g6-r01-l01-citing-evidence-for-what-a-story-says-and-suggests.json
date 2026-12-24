@@ -1,0 +1,169 @@
+{
+  "id": "g6-r01-l01",
+  "order": 1,
+  "title": "Citing evidence for what a story says and suggests",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.6.1", "RL.6.10"],
+  "objective": "Your child cites evidence from a story, quoting the text and saying where it is, to support both what the story says outright and inferences it only suggests, and judges which evidence is strongest. They read a grade 6 story aloud with you and finish with a passage they read on their own.",
+  "objectiveChild": "I can cite the strongest evidence from a story to support what it says outright and what I infer from it.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The story Field Notes, printed in large type with numbered paragraphs",
+    "A grocery receipt",
+    "Shoes with a little sand or dirt on them",
+    "A wet umbrella",
+    "Sticky notes",
+    "Index cards",
+    "A staircase or a drawn ladder",
+    "A pencil",
+    "Ten buttons or coins for each player"
+  ],
+  "vocabulary": [
+    {"word": "cite", "meaning": "To point to the exact place in a text that supports your idea, by quoting it and saying where it is."},
+    {"word": "evidence", "meaning": "Words or details from the text that prove an answer."},
+    {"word": "explicit", "meaning": "Said outright, in the words of the text."},
+    {"word": "inference", "meaning": "A conclusion you work out from clues in the text and what you already know, which the text does not say outright."},
+    {"word": "analysis", "meaning": "Explaining how and why something in a text works, not just what happens."}
+  ],
+  "prerequisites": ["g5-r01-l01"],
+  "checks": [
+    {
+      "id": "g6-r01-l01-c1",
+      "prompt": "Ask: 'What does the green notebook tell Ezra about Dana's past? Cite two details the story states outright.'",
+      "lookFor": "Two cited details, quoted or closely paraphrased with where they are: the notebook was Dana's (\"It was. I was about your age\"), it is from 1998 (\"The date at the top said 1998\"), and she went to the marsh with her father (\"My father and I came here every Saturday until I was sixteen\").",
+      "ifNotYet": "Point to the paragraph where Ezra opens the notebook and the one after it. Ask 'What does this sentence tell you about Dana?' and have your child copy the words onto a card with the paragraph number.",
+      "standards": ["RL.6.1"],
+      "milestone": "Cites evidence to support what a text says outright."
+    },
+    {
+      "id": "g6-r01-l01-c2",
+      "prompt": "Ask: 'What happened to Dana's father? The story never says. Give your inference and the strongest evidence for it, and explain why it is the strongest.'",
+      "lookFor": "He died, so she kept going to the marsh without him. Strongest evidence: the entry \"First time here alone\" in handwriting that \"was shakier,\" after he appears on almost every earlier page. Your child explains that this evidence fits only one answer, while weaker details could fit others.",
+      "ifNotYet": "Read the old entries together and count how often Dad appears. Then read the last entry. Ask 'Who is missing? Why might the handwriting be shaky?' and build the inference together with that quote.",
+      "standards": ["RL.6.1"],
+      "milestone": "Draws an inference and supports it with the strongest evidence."
+    },
+    {
+      "id": "g6-r01-l01-c3",
+      "prompt": "Ask your child to read Field Notes aloud from 'At the edge of the water' to the end.",
+      "lookFor": "Reads the passage on their own with help on no more than three words, pauses at the end of sentences, and reads Dana's whisper and Ezra's notebook lines in a way that fits them.",
+      "ifNotYet": "Read each paragraph aloud first, then have your child read it back. Try the whole passage alone on another day.",
+      "standards": ["RL.6.10"],
+      "milestone": "Reads a grade 6 story passage aloud accurately and with expression."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-r01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Citing evidence for what a story says and suggests",
+        "instructions_parent": "Your child rereads from \"At the edge of the water\" to \"Didn't make a sound\" aloud, then answers on the printed page. Each answer needs a quote and a paragraph number.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Quote the sentence that tells when Dana married Ezra's dad.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What three things had Ezra already said no to? Cite the text.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What does Dana tell Ezra to write down? Quote her.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Your friend Kwame says the story tells us outright that Ezra's dad wanted him to go. Is Kwame right? Explain, with evidence.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "How does Ezra feel when he sees the heron catch the fish? Give an inference and your strongest evidence.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why does Ezra close the notebook and look out the window \"for a while\"? Give an inference and two pieces of evidence.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Ingrid is writing a book report on the claim \"Dana is patient with Ezra.\" Ingrid found three quotes: \"Dana played the radio and didn't ask him whether he'd had fun,\" \"Dana handed him a pair of binoculars,\" and \"I didn't want to the first time either.\" Rank them for Ingrid, strongest first, and explain your top choice.", "answer": "lines", "lines": 4},
+          {"type": "write", "text": "Your cousin Rashid hasn't read the story. Write Rashid a short paragraph answering \"How does Ezra change from the beginning to the end of the story?\" with a claim, two pieces of cited evidence and a sentence explaining each.", "lines": 6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Field Notes together before this game, and keep it nearby so your child can find the evidence.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Some things a story says outright. Other things it only suggests. Either way, back up your answer with the strongest evidence you can cite.",
+        "show": {"text": "Claim + strongest evidence + where it is = a supported answer"}
+      },
+      {
+        "type": "choose",
+        "say": "Which of these does Field Notes say outright?",
+        "options": [
+          {"text": "The notebook is from 1998."},
+          {"text": "Dana's father has died."},
+          {"text": "Ezra wants to go birding again."}
+        ],
+        "answer": 0,
+        "hints": [
+          "For each one, can you point to a sentence that says exactly that?",
+          "Find the sentence that ends Ezra's first look inside the notebook. What number is there?"
+        ],
+        "praise": "Yes. The story states the date outright, so you can cite it directly."
+      },
+      {
+        "type": "sort",
+        "say": "Does the story say each one outright, or only suggest it?",
+        "bins": [{"text": "Says outright"}, {"text": "Suggests"}],
+        "items": [
+          {"text": "Dana married Ezra's dad in April.", "bin": 0},
+          {"text": "Dana went to the marsh with her father until she was sixteen.", "bin": 0},
+          {"text": "Dana's father is no longer alive.", "bin": 1},
+          {"text": "Ezra is starting to warm up to Dana.", "bin": 1}
+        ],
+        "hints": [
+          "For each one, try to find a sentence that says exactly that.",
+          "Does the story ever say Ezra likes Dana, or does it show him doing something?"
+        ],
+        "praise": "Right. You can tell what the text says from what it suggests."
+      },
+      {
+        "type": "choose",
+        "say": "Which inference about Dana's father does the evidence support best?",
+        "options": [
+          {"text": "He never liked birdwatching."},
+          {"text": "He died, and Dana kept going to the marsh without him."},
+          {"text": "He still goes to the marsh with Dana every Saturday."}
+        ],
+        "answer": 1,
+        "hints": [
+          "How often does her father show up in the old notebook entries?",
+          "Read the entry where the handwriting changes. What does it say about who was there?"
+        ],
+        "praise": "Yes. The shaky entry that says she came alone is strong evidence."
+      },
+      {
+        "type": "choose",
+        "say": "Which quote is the strongest evidence that Ezra wants to go birding with Dana again?",
+        "options": [
+          {"text": "\"Ezra pulled the blanket over his head.\""},
+          {"text": "\"Ezra's feet were cold, and he was hungry.\""},
+          {"text": "\"Next Saturday?\""}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which quote is about the future, not about this morning?",
+          "What does Ezra write in the notebook on the last night?"
+        ],
+        "praise": "Right. Only that quote points to one answer: he is asking to go again."
+      },
+      {
+        "type": "choose",
+        "say": "Which quote best supports the inference that Dana gives Ezra room instead of pushing him?",
+        "options": [
+          {"text": "\"Dana handed him a pair of binoculars.\""},
+          {"text": "\"The marsh won't wait.\""},
+          {"text": "\"Dana played the radio and didn't ask him whether he'd had fun.\""}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which quote shows Dana choosing not to do something?",
+          "Think about the drive home. What could Dana have asked, but didn't?"
+        ],
+        "praise": "Yes. Not asking is the detail that shows her patience."
+      },
+      {
+        "type": "done",
+        "say": "You cited evidence for what the story says and for what it suggests, and you picked the strongest!",
+        "offscreen": "Make one claim about a character in a book you are reading. Find three pieces of evidence, then rank them strongest to weakest for a grown-up."
+      }
+    ]
+  }
+}

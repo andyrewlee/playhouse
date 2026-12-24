@@ -1,0 +1,139 @@
+{
+  "id": "g4-m01-l06",
+  "order": 6,
+  "title": "Does the answer make sense? Estimate and check",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.OA.A.3", "MP1"],
+  "objective": "Your child checks answers to multi-step problems two ways. Before solving, they estimate by rounding to the nearest ten or hundred and using mental math, so they know about what the answer should be. After solving, they check by working backward with the opposite operation, and they look again when an answer is far from the estimate.",
+  "objectiveChild": "I can estimate before I solve and check my answer after.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "15 sticky notes",
+    "9 index cards",
+    "About 30 dried beans",
+    "A clock or timer that shows seconds",
+    "A store receipt",
+    "Paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "estimate", "meaning": "A close guess made with friendly numbers, to know about what the answer should be."},
+    {"word": "round", "meaning": "Change a number to the nearest ten or hundred to make it easier to work with. 298 rounds to 300."},
+    {"word": "reasonable", "meaning": "Makes sense. A reasonable answer is close to the estimate and fits the story."},
+    {"word": "mental math", "meaning": "Working a problem out in your head with easy numbers."}
+  ],
+  "prerequisites": ["g4-m01-l05", "g3-m04-l04"],
+  "checks": [
+    {
+      "id": "g4-m01-l06-c1",
+      "prompt": "Say: 'Max says 7 × 8 + 196 = 152. Estimate: is his answer reasonable? How do you know?'",
+      "lookFor": "'No.' 7 × 8 is 56, about 60, and 196 is about 200, so the answer should be about 260. The exact answer is 252.",
+      "ifNotYet": "Round each part on the paper number line and add the rounded numbers. Ask 'Is Max's answer near our estimate?' Estimate one problem a day before solving it, for a week.",
+      "standards": ["4.OA.A.3"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g4-m01-l06-c2",
+      "prompt": "Say: 'A theater has 9 rows of 8 seats. 47 people sit down. How many seats are empty? Solve it, then check your answer a second way.'",
+      "lookFor": "9 × 8 = 72, 72 - 47 = 25 empty seats, then a check such as 25 + 47 = 72.",
+      "ifNotYet": "After each subtraction for a week, have your child add the answer back to the number taken away and see whether it makes the starting number. Then ask again.",
+      "standards": ["4.OA.A.3"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m01-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Does the answer make sense? Estimate and check",
+        "instructions_parent": "Read each problem aloud. For 1 to 3, your child writes an estimate only. For 4 to 8, they estimate, solve in the work space, and check the answer a second way.",
+        "items": [
+          {"type": "problem", "text": "Round to the nearest hundred and estimate: 512 + 289.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Round to the nearest hundred and estimate: 704 - 396.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Round to the nearest ten and estimate: 48 + 31 + 19.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A library had 650 books. It got 125 new books, then gave away 98. How many books does it have now?", "answer": "lines", "lines": 1, "work": 1.0},
+          {"type": "problem", "text": "A bakery made 6 trays of 8 rolls and then sold 29. How many rolls are left?", "answer": "lines", "lines": 1, "work": 1.0},
+          {"type": "problem", "text": "Tariq had 300 dollars. He spent 112 dollars on a bike and 45 dollars on a helmet. How much is left?", "answer": "lines", "lines": 1, "work": 1.0},
+          {"type": "problem", "text": "Siobhan says 4 × 9 + 158 = 294. Is that reasonable? If not, find the right answer.", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "Arjun says 900 - 302 - 198 = 600. Is that reasonable? Find the exact answer.", "answer": "lines", "lines": 1, "work": 0.7}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Estimate before you solve. Check after you solve. If the answer is far from your estimate, look again.", "show": [{"text": "estimate"}, {"text": "solve"}, {"text": "check"}]},
+      {
+        "type": "choose",
+        "say": "Round each number to the nearest hundred to estimate 298 + 403.",
+        "options": [{"numeral": 600}, {"numeral": 700}, {"numeral": 800}],
+        "answer": 1,
+        "hints": [
+          "Is 298 closer to 200 or 300?",
+          "Is 403 closer to 400 or 500? Add your two rounded numbers."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A farm had 512 eggs. It sold 196 eggs, then 103 more. Which answer is reasonable for the eggs left?",
+        "options": [{"numeral": 213}, {"numeral": 413}, {"numeral": 811}],
+        "answer": 0,
+        "hints": [
+          "Round to estimate: about 500 eggs, take away about 200, then about 100 more.",
+          "Which answer is close to your estimate?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ty solved 6 × 9 + 25 and got 79. Is he right?",
+        "options": [{"text": "No, it is 89"}, {"text": "No, it is 69"}, {"text": "Yes, 79 is right"}],
+        "answer": 2,
+        "hints": [
+          "What is 6 × 9?",
+          "Now add 25 to that. Does it match Ty's answer?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Zoe found 83 - 47 = 36. Check it by adding: what is 36 + 47?",
+        "a": 36,
+        "b": 47,
+        "op": "+",
+        "options": [73, 83, 93],
+        "answer": 83,
+        "hints": [
+          "Add the tens first: 30 + 40. Then add the ones.",
+          "6 + 7 makes 13. Add that to your tens."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A shelf holds 8 rows of 9 books. 28 books are checked out. How many books are still on the shelf?",
+        "options": [{"numeral": 44}, {"numeral": 54}, {"numeral": 100}],
+        "answer": 0,
+        "hints": [
+          "How many books fit on the shelf? Find 8 × 9.",
+          "Take away the 28 books that are checked out."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the best estimate for 389 - 98?",
+        "options": [{"numeral": 390}, {"numeral": 490}, {"numeral": 290}],
+        "answer": 2,
+        "hints": [
+          "98 is close to which hundred?",
+          "Take that hundred away from 389."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You estimated, solved and checked. Now you can tell when an answer makes sense.",
+        "offscreen": "Next time you shop with your grown-up, estimate the total before you pay, then compare with the real total."
+      }
+    ]
+  }
+}

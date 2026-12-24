@@ -1,0 +1,187 @@
+{
+  "id": "g3-m05-l02",
+  "order": 2,
+  "title": "Round to the nearest hundred",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.NBT.A.1", "MP7"],
+  "objective": "Your child rounds whole numbers up to 1,000 to the nearest hundred. They find the two hundreds a number sits between, use the halfway point (the 50) to decide, and look at the whole number rather than rounding twice. They compare rounding the same number to the nearest ten and the nearest hundred.",
+  "objectiveChild": "I can round a number to the nearest hundred and tell why.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "11 sticky notes",
+    "A marker",
+    "Index cards",
+    "A sheet of paper for the headline",
+    "A shoe",
+    "Digit cards 0 to 9",
+    "A crayon for each player",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {
+      "word": "nearest hundred",
+      "meaning": "The number ending in 00 that is closest to your number. The nearest hundred to 682 is 700."
+    },
+    {"word": "halfway", "meaning": "Right in the middle. Halfway between 600 and 700 is 650."},
+    {
+      "word": "benchmark",
+      "meaning": "A friendly number we use to compare, like 650 between 600 and 700."
+    }
+  ],
+  "prerequisites": ["g3-m05-l01"],
+  "checks": [
+    {
+      "id": "g3-m05-l02-c1",
+      "prompt": "Say: 'Round 563 to the nearest hundred. Now round it to the nearest ten. Why are the two answers different?'",
+      "lookFor": "600 and 560. Your child explains that to the nearest hundred, 563 sits between 500 and 600 and is past 550, and to the nearest ten it sits between 560 and 570 and is before 565.",
+      "ifNotYet": "Draw two lines for the same number, one from 500 to 600 by tens and one from 560 to 570 by ones. Place 563 on both. Do one number a day this way for a week.",
+      "standards": ["3.NBT.A.1"],
+      "milestone": "All checks right on one day, with a reason for each."
+    },
+    {
+      "id": "g3-m05-l02-c2",
+      "prompt": "Say: 'Round 750 to the nearest hundred. Now round 749.'",
+      "lookFor": "800 and 700. 750 is exactly halfway, so it rounds up; 749 is 1 short of halfway, so it rounds down.",
+      "ifNotYet": "Mark 700, 750 and 800 on a line. Place 749, 750 and 751 on it and say which side of 750 each is on.",
+      "standards": ["3.NBT.A.1"],
+      "milestone": "All checks right on one day, with a reason for each."
+    },
+    {
+      "id": "g3-m05-l02-c3",
+      "prompt": "Say: 'Lee rounds 448 to the nearest hundred like this: 448 is about 450, and 450 is about 500. Is Lee right?'",
+      "lookFor": "No, it is 400. 448 is less than 450, the halfway point, so it is closer to 400. Rounding twice moved it up by mistake.",
+      "ifNotYet": "Place 448 on a line from 400 to 500 marked every 10. Count tens to each end: about 5 tens to 400 and 6 tens to 500. Practice with 349, 649 and 849.",
+      "standards": ["3.NBT.A.1"],
+      "milestone": "All checks right on one day, with a reason for each."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m05-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Round to the nearest hundred",
+        "instructions_parent": "Your child rounds each number to the nearest hundred and writes it in the box, sketching a quick number line in the margin when it helps.",
+        "items": [
+          {"type": "equation", "expression": "230 rounds to ___"},
+          {"type": "equation", "expression": "470 rounds to ___"},
+          {"type": "equation", "expression": "619 rounds to ___", "text": "619 people came to the school play."},
+          {"type": "equation", "expression": "385 rounds to ___"},
+          {"type": "equation", "expression": "750 rounds to ___"},
+          {"type": "equation", "expression": "742 rounds to ___", "text": "Dmitri's family drove 742 miles to the lake."},
+          {"type": "equation", "expression": "954 rounds to ___", "text": "A hockey arena sold 954 tickets."},
+          {"type": "equation", "expression": "65 rounds to ___", "text": "Aiyana's library book has 65 pages."},
+          {"type": "equation", "expressions": ["Nearest ten: ___", "Nearest hundred: ___"], "text": "Round 846 to the nearest ten, then to the nearest hundred."},
+          {"type": "equation", "expressions": ["Biggest: ___", "Smallest: ___"], "text": "What is the biggest whole number that rounds to 600 when you round to the nearest hundred? The smallest?"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "To round to the nearest hundred, find the two hundreds your number sits between. Halfway between 300 and 400 is 350.",
+        "show": [{"text": "300"}, {"text": "350"}, {"text": "400"}]
+      },
+      {
+        "type": "choose",
+        "say": "682 sits between which two hundreds?",
+        "options": [{"text": "600 and 700"}, {"text": "680 and 690"}, {"text": "700 and 800"}],
+        "answer": 0,
+        "hints": [
+          "Hundreds end in 00. Look at the hundreds digit of 682. What hundred does it start at?",
+          "682 is 6 hundreds and some more. What is 6 hundreds? What is one more hundred?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Which number is halfway between 600 and 700?",
+        "from": 600,
+        "to": 700,
+        "step": 10,
+        "missing": [650],
+        "options": [640, 650, 660],
+        "hints": [
+          "Count the jumps of 10 from 600 to 700. How many jumps?",
+          "Halfway is the same number of jumps from each end. Take 5 jumps of 10 from 600."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Round 682 to the nearest hundred.",
+        "options": [{"text": "600"}, {"text": "680"}, {"text": "700"}],
+        "answer": 2,
+        "hints": [
+          "682 is between 600 and the next hundred. Is it past the halfway point, 650?",
+          "We are rounding to a hundred, so the answer ends in 00. Which hundred is closer?"
+        ],
+        "praise": "682 is past 650, so it rounds up."
+      },
+      {
+        "type": "choose",
+        "say": "Round 849 to the nearest hundred.",
+        "options": [{"text": "900"}, {"text": "800"}, {"text": "850"}],
+        "answer": 1,
+        "hints": [
+          "849 is between 800 and 900. Where is the halfway point?",
+          "Is 849 before or past 850?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Round 951 to the nearest hundred.",
+        "options": [{"text": "900"}, {"text": "1,000"}, {"text": "950"}],
+        "answer": 1,
+        "hints": [
+          "951 is between 900 and the next hundred. What comes after 9 hundreds?",
+          "Halfway between 900 and the next hundred is 950. Is 951 before or past it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ana rounded 449 to the nearest hundred and got 500. Is Ana right?",
+        "options": [{"text": "No, 449 rounds to 400"}, {"text": "Yes, Ana is right"}],
+        "answer": 0,
+        "hints": [
+          "449 is between 400 and 500. Is it more than 450 or less?",
+          "Ana rounded to 450 first and then rounded again. Look at the whole number 449 instead."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Round each number to the nearest hundred. Put it in the right box.",
+        "bins": [{"text": "Rounds to 400"}, {"text": "Rounds to 500"}],
+        "items": [
+          {"numeral": 438, "bin": 0},
+          {"numeral": 462, "bin": 1},
+          {"numeral": 449, "bin": 0},
+          {"numeral": 450, "bin": 1},
+          {"numeral": 371, "bin": 0},
+          {"numeral": 509, "bin": 1}
+        ],
+        "hints": [
+          "For each number, find its two hundreds. Is it closer to 400 or 500?",
+          "The halfway point between 400 and 500 is 450. Numbers from 450 up to 549 round to 500."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number rounds to 300 when you round to the nearest hundred?",
+        "options": [{"text": "351"}, {"text": "239"}, {"text": "349"}],
+        "answer": 2,
+        "hints": [
+          "Round each number to the nearest hundred, one at a time.",
+          "The halfway point between 300 and 400 is 350. Which number is just before it?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You rounded to the nearest hundred and looked at the whole number.",
+        "offscreen": "Ask your grown-up how far a trip or a walk is, and round it to the nearest hundred if it is big enough."
+      }
+    ]
+  }
+}

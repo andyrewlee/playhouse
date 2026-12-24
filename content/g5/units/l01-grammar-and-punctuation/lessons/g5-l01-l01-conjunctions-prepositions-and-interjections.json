@@ -1,0 +1,136 @@
+{
+  "id": "g5-l01-l01",
+  "order": 1,
+  "title": "Conjunctions, prepositions and interjections",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.5.1.a"],
+  "objective": "Your child explains what conjunctions, prepositions and interjections do, both in general and in a particular sentence. Conjunctions join words, phrases or clauses and show how the ideas relate (and adds, but contrasts, because gives a reason). Prepositions link a noun to the rest of the sentence to show place, time or direction. Interjections show a sudden feeling. Your child also works out the job of words such as after, before and since, which can be a preposition in one sentence and a conjunction in another.",
+  "objectiveChild": "I can explain what a conjunction, a preposition or an interjection is doing in a sentence.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A cookie or cracker",
+    "A small toy",
+    "A shoebox",
+    "28 index cards",
+    "Markers in three colors",
+    "Lined paper",
+    "A pencil",
+    "A chapter book your child is reading",
+    "A pillow",
+    "A blanket"
+  ],
+  "vocabulary": [
+    {"word": "conjunction", "meaning": "A joining word that links words, phrases or whole ideas and shows how they connect, such as and, but, or, so, because, although and when."},
+    {"word": "coordinating conjunction", "meaning": "A conjunction that joins two equal parts: for, and, nor, but, or, yet, so."},
+    {"word": "subordinating conjunction", "meaning": "A conjunction that starts an idea that depends on the main idea, such as because, although, when, if, unless and since."},
+    {"word": "preposition", "meaning": "A word that links a noun or pronoun to the rest of the sentence to show place, time or direction, such as in, under, during, after and toward."},
+    {"word": "object of the preposition", "meaning": "The noun or pronoun that comes at the end of a prepositional phrase: under the bridge, after lunch."},
+    {"word": "interjection", "meaning": "A word or short phrase that shows a sudden feeling or reaction, such as wow, oops, ouch or oh no."}
+  ],
+  "prerequisites": ["g4-l01-l04", "g4-l01-l01"],
+  "checks": [
+    {
+      "id": "g5-l01-l01-c1",
+      "prompt": "Write: 'Wow, the river rose during the night, but the bridge held.' Ask: 'Find the interjection, the preposition and the conjunction, and tell me what each one does in this sentence.'",
+      "lookFor": "Wow is the interjection and shows surprise; during is the preposition and links the night to rose to tell when; but is the conjunction and joins two ideas while showing a contrast.",
+      "ifNotYet": "Play Word job interview for a few days with three cards a day, asking 'Does it join, link a noun, or show a feeling?' for each one.",
+      "standards": ["L.5.1.a"],
+      "milestone": "Secure: all three found with the job of each explained."
+    },
+    {
+      "id": "g5-l01-l01-c2",
+      "prompt": "Write: 'We left before sunrise.' and 'We left before the sun came up.' Ask: 'Is before a preposition or a conjunction in each one? How do you know?'",
+      "lookFor": "A preposition in the first (it is followed by a noun, sunrise); a conjunction in the second (it is followed by a subject and a verb, the sun came up).",
+      "ifNotYet": "For a few days, write one pair of sentences with after, before or since and cover the word to see what follows it: just a noun, or a subject and a verb.",
+      "standards": ["L.5.1.a"],
+      "milestone": "Secure: both right with the reason."
+    },
+    {
+      "id": "g5-l01-l01-c3",
+      "prompt": "Say: 'Finish each sentence with a conjunction that fits, and tell me what your conjunction shows. I studied hard, ___ the test was still tricky. We stayed inside ___ it was pouring.'",
+      "lookFor": "but or yet (shows a contrast); because or since (gives a reason).",
+      "ifNotYet": "For a few days, sort conjunction cards into three piles, adds (and), contrasts (but, yet, although) and reasons (because, since, so), and use one from each pile in a sentence.",
+      "standards": ["L.5.1.a"],
+      "milestone": "Secure: both filled with a fitting word and the job named."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-l01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Conjunctions, prepositions and interjections",
+        "instructions_parent": "Your child writes each answer in the box, in the blank or on the lines.",
+        "items": [
+          {"type": "problem", "text": "Name the interjection: Hooray, Grandma's flight landed early!", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Name the preposition and its noun: Keanu's cat hid under the porch.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Name the conjunction: The pizza was ready, but Fatima was still at practice.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "What does because show in this sentence? The soccer game moved to Sunday because the field was flooded.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Preposition or conjunction? Since Monday, it has rained every day.", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "Preposition or conjunction? Since you asked so politely, you may have two.", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "Fill in a conjunction that shows a contrast: The puzzle had 500 pieces, ___ Keanu finished it in one weekend.", "answer": "none"},
+          {"type": "problem", "text": "Find all three kinds of words and explain each one's job: Oh no, the milk spilled across the table, and the cat ran away.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write one sentence where before is a preposition and one where before is a conjunction.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Change one word so the sentence means the opposite: We'll have the picnic because it rains.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Conjunctions join ideas. Prepositions link a noun to the sentence. Interjections show a feeling. Watch what each word does.", "show": {"text": "Oops, I tripped over the rug, but I didn't fall."}},
+      {
+        "type": "choose",
+        "say": "In this sentence, what job does but do? We hiked up the hill, but we never reached the top.",
+        "options": [{"text": "It joins two ideas and shows a contrast."}, {"text": "It tells where we hiked."}, {"text": "It shows a sudden feeling."}],
+        "answer": 0,
+        "hints": ["Look at the words on each side of but. Are they two whole ideas?", "Do the two ideas agree, or does the second one go against what you'd expect?"]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each word by its usual job.",
+        "bins": [{"text": "Conjunction"}, {"text": "Preposition"}, {"text": "Interjection"}],
+        "items": [{"text": "although", "bin": 0}, {"text": "beneath", "bin": 1}, {"text": "Wow", "bin": 2}, {"text": "unless", "bin": 0}, {"text": "during", "bin": 1}, {"text": "Oops", "bin": 2}],
+        "hints": ["Which words could start a whole idea, like although it rained?", "Which words come before a noun to tell where or when, like beneath the bed?"]
+      },
+      {
+        "type": "choose",
+        "say": "What is after doing in this sentence? We played outside after lunch.",
+        "options": [{"text": "conjunction"}, {"text": "interjection"}, {"text": "preposition"}],
+        "answer": 2,
+        "hints": ["What comes right after the word after: just a noun, or a subject and a verb?", "Lunch is a noun. A word that links a noun to tell when is called what?"]
+      },
+      {
+        "type": "choose",
+        "say": "What is after doing in this sentence? We played outside after we finished lunch.",
+        "options": [{"text": "conjunction"}, {"text": "preposition"}, {"text": "interjection"}],
+        "answer": 0,
+        "hints": ["What comes right after the word after this time?", "We finished is a subject and a verb. A word that starts a whole idea like that is called what?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which conjunction fits? I wanted to swim, ___ the pool was closed.",
+        "options": [{"text": "so"}, {"text": "but"}, {"text": "because"}],
+        "answer": 1,
+        "hints": ["Does the second part agree with the first, or go against it?", "Which word shows a contrast?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence has an interjection?",
+        "options": [{"text": "The bus left without us."}, {"text": "Oh no, the bus left without us!"}, {"text": "The bus left before we got there."}],
+        "answer": 1,
+        "hints": ["An interjection shows a sudden feeling. Which sentence has a word that is only a feeling?", "Which sentence starts with a burst of worry, set off by a comma?"]
+      },
+      {
+        "type": "choose",
+        "say": "What does the preposition between tell in this sentence? The cat slept between the two pillows.",
+        "options": [{"text": "where the cat slept"}, {"text": "when the cat slept"}, {"text": "why the cat slept"}],
+        "answer": 0,
+        "hints": ["Read the phrase that starts with between. What is its noun?", "Pillows are things in a place. Does the phrase tell a place, a time or a reason?"]
+      },
+      {"type": "done", "say": "You explained what joining words, linking words and feeling words do in real sentences.", "offscreen": "Find one conjunction and one preposition on a page of your book and tell someone what each one is doing."}
+    ]
+  }
+}

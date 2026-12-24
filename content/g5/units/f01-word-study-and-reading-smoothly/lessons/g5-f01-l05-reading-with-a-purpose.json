@@ -1,0 +1,137 @@
+{
+  "id": "g5-f01-l05",
+  "order": 5,
+  "title": "Reading with a purpose",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.5.4.a", "RF.5.4.c"],
+  "objective": "Your child learns to read with a purpose: to preview a text, decide why they are reading it and turn that into a question, then choose how to read, skimming to find the right part and reading closely to understand it. Reading the article The Octopus: Master of Disguise, your child sums up each section in one sentence, notices when understanding slips and fixes it by rereading and using context, and answers the purpose question with proof from the text. Your child also notices new questions the article raises.",
+  "objectiveChild": "I can set a purpose before I read, read in the way that fits it, and answer my question with proof from the text.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A copy of The Octopus: Master of Disguise, below",
+    "A timer that counts seconds",
+    "Sticky notes",
+    "A pencil",
+    "Paper for a section summary chart",
+    "Index cards",
+    "A nonfiction book or children's magazine with headings"
+  ],
+  "vocabulary": [
+    {"word": "purpose", "meaning": "The reason you are reading, such as to find an answer, to learn how something works, to follow steps or to enjoy a story."},
+    {"word": "preview", "meaning": "To look over a text before reading it: the title, headings, pictures and words in bold."},
+    {"word": "skim", "meaning": "To read quickly, looking at headings and first sentences, to find the part you need."},
+    {"word": "summary", "meaning": "A short telling of the most important idea in a part of a text, in your own words."}
+  ],
+  "prerequisites": ["g5-f01-l04", "g4-f01-l05"],
+  "checks": [
+    {
+      "id": "g5-f01-l05-c1",
+      "prompt": "Before your child reads the article, say: 'Read to find out: how does an octopus hide from animals that want to eat it?' After reading, ask for the answer and the proof.",
+      "lookFor": "Your child goes to the section Now You See It, Now You Don't, and answers that the octopus changes the color and pattern of its skin in a moment using special skin cells, and can make its skin bumpy or smooth to match rocks or coral. Your child points to the sentences that say so.",
+      "ifNotYet": "Before each nonfiction reading for a week, write a purpose question on a sticky note together. Your child skims the headings to find the part that answers it, reads that part closely and puts the sticky note on the proof.",
+      "standards": ["RF.5.4.a"],
+      "milestone": "Secure: the right section found, the answer given in your child's own words and the proof shown, without a hint."
+    },
+    {
+      "id": "g5-f01-l05-c2",
+      "prompt": "Ask: 'Tell me in one sentence what the section Escape Artist is about.' Then point to the word siphon. 'What is a siphon? How did you figure it out?'",
+      "lookFor": "A one-sentence summary such as 'When an octopus is attacked, it squirts ink and shoots away by pushing water out of a tube.' Your child explains that the sentence itself tells what a siphon is (a tube on its body), and that they reread or read on to find it.",
+      "ifNotYet": "After every section of a nonfiction text for a week, have your child say one sentence about what the section was mostly about before going on. When a new word appears, reread the sentence and the one after it to look for clues together.",
+      "standards": ["RF.5.4.a", "RF.5.4.c"],
+      "milestone": "Secure: a clear one-sentence summary and the word worked out from the text, without a hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-f01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Reading with a purpose",
+        "instructions_parent": "All the tasks use The Octopus: Master of Disguise, printed above. Have a timer ready for problem 2. Your child writes answers on the lines and may mark the article as they skim.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Your purpose: find out what an octopus eats. Skim the headings and first sentences. Which section mentions food? Read it closely and answer.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Your purpose: find out how many hearts an octopus has. Time yourself skimming for the answer. How many seconds did it take?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Kwame has three things to read: a bus schedule, a joke book and a science article about volcanoes. What is his purpose for each?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Sum up the section Eight Arms and No Bones in one sentence.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Sum up the section A Clever Animal in one sentence.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Sum up the whole article in two sentences.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Find the word invertebrate. What does it mean, and how did the article tell you?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why can an octopus squeeze through tiny gaps? Show the proof.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Which do you think helps an octopus survive more, hiding or escaping? Give one reason from the article for your choice.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Before you read, ask: why am I reading this? Your purpose tells you how to read. Preview, set a purpose, read, then sum up.", "show": [{"text": "preview"}, {"text": "purpose"}, {"text": "read"}, {"text": "sum up"}]},
+      {
+        "type": "choose",
+        "say": "You want to find out how an octopus gets away from a shark. Which section should you read closely?",
+        "options": [{"text": "Escape Artist"}, {"text": "Three Hearts and Blue Blood"}, {"text": "A Clever Animal"}],
+        "answer": 0,
+        "hints": ["Skim the headings. Which one sounds like getting away?", "An artist is someone very good at something. What kind of artist gets out of danger?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which purpose fits reading the directions for building a model?",
+        "options": [{"text": "to enjoy a funny story"}, {"text": "to find one fact quickly"}, {"text": "to follow steps in order"}],
+        "answer": 2,
+        "hints": ["What do you need to do with directions?", "If you skip a step when building a model, what happens?"]
+      },
+      {
+        "type": "sort",
+        "say": "Sort: when would you skim, and when would you read closely?",
+        "bins": [{"text": "Skim"}, {"text": "Read closely"}],
+        "items": [
+          {"text": "finding which section is about ink", "bin": 0},
+          {"text": "looking for a heading about hearts", "bin": 0},
+          {"text": "checking if a book has a chapter on sharks", "bin": 0},
+          {"text": "learning how color changing works", "bin": 1},
+          {"text": "explaining why an octopus has blue blood", "bin": 1},
+          {"text": "following the steps of an experiment", "bin": 1}
+        ],
+        "hints": ["Skimming is for finding. Reading closely is for understanding.", "For each one, ask: do I just need to find where it is, or do I need to understand every detail?"]
+      },
+      {
+        "type": "choose",
+        "say": "Why is an octopus's blood blue?",
+        "options": [{"text": "It drinks blue seawater."}, {"text": "It uses copper to carry oxygen."}, {"text": "It eats blue fish."}],
+        "answer": 1,
+        "hints": ["Find the section Three Hearts and Blue Blood.", "Our blood uses iron and looks red. What does the article say an octopus's blood uses instead?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence best sums up the section Now You See It, Now You Don't?",
+        "options": [{"text": "An octopus has eight arms."}, {"text": "An octopus can change its color and its skin in a moment to hide."}, {"text": "Octopuses live in the ocean."}],
+        "answer": 1,
+        "hints": ["A summary tells what the whole section is mostly about, not just one fact from anywhere.", "Which choice is about hiding, the main idea of that section?"]
+      },
+      {
+        "type": "choose",
+        "say": "You read: the octopus shoots away by pushing water out of its siphon. You don't know what siphon means. What should you do first?",
+        "options": [{"text": "Reread the sentence and the ones around it for clues."}, {"text": "Stop reading the article."}, {"text": "Guess and never check."}],
+        "answer": 0,
+        "hints": ["Which choice uses the text to help you?", "Often the sentence tells you what a new word means, if you go back and look."]
+      },
+      {
+        "type": "choose",
+        "say": "Your purpose question was: how does an octopus hide? Which answer uses proof from the article?",
+        "options": [{"text": "It is good at hiding because it is smart."}, {"text": "It hides because the ocean is big."}, {"text": "It changes its color and the bumps on its skin to match what is around it."}],
+        "answer": 2,
+        "hints": ["Proof means the answer matches what the article actually says.", "Which answer tells how, with details from the section about hiding?"]
+      },
+      {
+        "type": "choose",
+        "say": "What can an octopus's suckers do besides grip?",
+        "options": [{"text": "see in the dark"}, {"text": "make ink"}, {"text": "taste what they touch"}],
+        "answer": 2,
+        "hints": ["Find the section Eight Arms and No Bones.", "Reread the sentences about the suckers. What else do they sense?"]
+      },
+      {"type": "done", "say": "You can read with a purpose and prove your answer! Now let's play away from the screen.", "offscreen": "Purpose first: before you read anything new today, say why you are reading it and what you want to find out. Afterward, tell someone what you found."}
+    ]
+  }
+}

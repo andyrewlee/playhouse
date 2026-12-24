@@ -1,0 +1,156 @@
+{
+  "id": "g4-l02-l02",
+  "order": 2,
+  "title": "Greek and Latin roots and affixes",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.4.4.b"],
+  "objective": "Your child uses common Greek and Latin roots and affixes as clues to the meaning of a word: graph (write), tele (far), photo (light), auto (self), phon (sound), scope (see), micro (small), bio (life), geo (earth), therm (heat), meter (measure) and -logy (study of), with Latin port, dict, spect, aud, vis, struct and rupt and the affixes trans-, inter-, -able and -ist. They put the meanings of the parts together to explain words such as telegraph, photograph, autograph, telescope and transport, check the guess against the sentence, and watch for look-alike letters that aren't the root.",
+  "objectiveChild": "I can use Greek and Latin roots and word parts as clues to what a long word means.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "About 20 building bricks, such as LEGO, in two colors",
+    "Masking tape",
+    "A marker",
+    "A small bag",
+    "A sheet of paper",
+    "A pencil",
+    "A children's dictionary",
+    "A science book or nonfiction book"
+  ],
+  "vocabulary": [
+    {"word": "root", "meaning": "The main part of a word that carries its meaning. Many English roots come from old Greek or Latin words."},
+    {"word": "affix", "meaning": "A word part added to the front of a root (a prefix) or to the end (a suffix) that changes its meaning."},
+    {"word": "Greek and Latin", "meaning": "Languages spoken long ago in Greece and Rome. English borrowed many word parts from them."},
+    {"word": "autograph", "meaning": "A person's name written by that person: auto (self) and graph (write)."},
+    {"word": "telescope", "meaning": "A tool for seeing things far away: tele (far) and scope (see)."},
+    {"word": "transport", "meaning": "To carry from one place to another: trans (across) and port (carry)."}
+  ],
+  "prerequisites": ["g4-l02-l01", "g4-f01-l02"],
+  "checks": [
+    {
+      "id": "g4-l02-l02-c1",
+      "prompt": "Say: 'Tele means far, photo means light, auto means self and graph means write. Tell me what telegraph, photograph and autograph each mean, using the parts.'",
+      "lookFor": "Telegraph: writing or sending messages far away; photograph: a picture made with light; autograph: a name written by that person themselves. Your child names both parts for each word.",
+      "ifNotYet": "Lay out root cards for tele, photo, auto and graph. Build one word at a time and ask, 'What does the first part mean? The second? Now put them together.' Play Root match for a few days.",
+      "standards": ["L.4.4.b"],
+      "milestone": "Secure: all three meanings built from the parts, with no hint."
+    },
+    {
+      "id": "g4-l02-l02-c2",
+      "prompt": "Say: 'Geo means earth and -logy means the study of. The geologist cracked open a rock to look inside. What does a geologist study? How do you know?'",
+      "lookFor": "Rocks and the earth, with geo (earth) and -logy (study of) named, and the rock in the sentence as a check.",
+      "ifNotYet": "Write geo and logy on two cards and ask about each part separately. Then compare with biologist: 'If bio means life, what does a biologist study?'",
+      "standards": ["L.4.4.b"],
+      "milestone": "Secure: the meaning from both parts, checked against the sentence, with no hint."
+    },
+    {
+      "id": "g4-l02-l02-c3",
+      "prompt": "Say: 'Inter means between and rupt means break. Please don't interrupt your sister while she is talking. What does interrupt mean? Does autumn have the root auto in it?'",
+      "lookFor": "To break in while someone is talking, from inter and rupt. Autumn only looks like auto; it has nothing to do with self.",
+      "ifNotYet": "Act out interrupt by breaking into a sentence you are saying. For autumn, try the meaning of auto (self) in the word and ask, 'Does that make sense? So is auto really there?'",
+      "standards": ["L.4.4.b"],
+      "milestone": "Secure: the meaning built from the parts and the look-alike caught, with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-l02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Greek and Latin roots and affixes",
+        "instructions_parent": "Read each word aloud with your child. They tell you the parts and what each part means, then write the meaning of the whole word on the line. The word-part bricks from Day 1 help with problem 10.",
+        "items": [
+          {"type": "problem", "text": "phonograph (phon means sound, graph means write)", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "microscope: \"At the science fair, Fatima showed a slice of onion under her microscope.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "predict (pre means before, dict means say): \"The weather report predicts snow tomorrow.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "spectator (spect means look, -or means a person who): \"Kenji's grandma was one of 300 spectators at his swim meet.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "geography (geo means earth, graph means write or draw)", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "audible (aud means hear, -ible means can be): \"Rania's whisper in the library was barely audible.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "biography and autobiography. How are they different?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "construction (struct means build, -ion means the act of): \"The construction crew worked on the new library.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A periscope lets a person in a submarine look around above the water. Peri means around. Which part tells you it's about seeing?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Use two bricks to invent a new word, such as microphoto or teleport, and explain what it would mean.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Many long words are built from Greek and Latin parts. Know the parts, and you can work out the word. Graph means write. Tele means far, photo means light, auto means self.", "show": {"text": "tele + graph, photo + graph, auto + graph"}},
+      {
+        "type": "choose",
+        "say": "Auto means self and graph means write. The singer signed her autograph on my notebook. What is an autograph?",
+        "options": [{"text": "a person's name written by that person"}, {"text": "a map for a car trip"}, {"text": "a photo of the sky"}],
+        "answer": 0,
+        "hints": ["Auto means self. Who did the writing?", "Graph means write, and the singer signed it. What did she write?"],
+        "praise": "Yes. Self plus write: your own name in your own writing."
+      },
+      {
+        "type": "choose",
+        "say": "Tele means far and scope means see. What does a telescope help you do?",
+        "options": [{"text": "see tiny things up close"}, {"text": "see things that are far away"}, {"text": "hear sounds from far away"}],
+        "answer": 1,
+        "hints": ["What does tele mean?", "Scope means see. Put far and see together."],
+        "praise": "Right. Far plus see. A telescope lets you see faraway stars and planets."
+      },
+      {
+        "type": "choose",
+        "say": "Micro means small and scope means see. Which word names a tool for seeing very small things?",
+        "options": [{"text": "thermometer"}, {"text": "telephone"}, {"text": "microscope"}],
+        "answer": 2,
+        "hints": ["Which word has the part micro in it?", "Look for a word with both small and see in it."],
+        "praise": "Yes. Micro plus scope: small plus see."
+      },
+      {
+        "type": "sort",
+        "say": "Look at the root in each word. Does it mean see, hear or sound, or carry? Sort them.",
+        "bins": [{"text": "see or look"}, {"text": "hear or sound"}, {"text": "carry"}],
+        "items": [
+          {"text": "inspect", "bin": 0},
+          {"text": "visible", "bin": 0},
+          {"text": "audience", "bin": 1},
+          {"text": "microphone", "bin": 1},
+          {"text": "portable", "bin": 2},
+          {"text": "transport", "bin": 2}
+        ],
+        "hints": ["Find the root in each word: spect, vis, aud, phon or port.", "Spect and vis mean see, aud and phon are about hearing and sound, and port means carry."],
+        "praise": "Nice sorting. You found the root inside each long word."
+      },
+      {
+        "type": "choose",
+        "say": "Bio means life and -logy means the study of. The biologist studied frogs, ferns and fungus in the swamp. What does a biologist study?",
+        "options": [{"text": "rocks and soil"}, {"text": "living things"}, {"text": "the stars"}],
+        "answer": 1,
+        "hints": ["What does bio mean?", "Frogs, ferns and fungus. Are they alive? Which choice fits all of them?"],
+        "praise": "Right. The study of life. The sentence agreed with the word parts."
+      },
+      {
+        "type": "choose",
+        "say": "Therm means heat and meter means measure. What does a thermometer do?",
+        "options": [{"text": "measures how hot or cold something is"}, {"text": "measures how long something is"}, {"text": "keeps food warm"}],
+        "answer": 0,
+        "hints": ["What does therm mean?", "Meter means measure. So a thermometer measures what?"],
+        "praise": "Yes. It measures heat."
+      },
+      {
+        "type": "choose",
+        "say": "Trans means across and port means carry. Big trucks transport fruit from farms to stores. What does transport mean?",
+        "options": [{"text": "to grow food"}, {"text": "to keep in one place"}, {"text": "to carry from one place to another"}],
+        "answer": 2,
+        "hints": ["What does port mean?", "The trucks take fruit from the farm across to the store. What are they doing with it?"],
+        "praise": "Right. Across plus carry."
+      },
+      {
+        "type": "choose",
+        "say": "Auto means self. Which word does NOT really have the root auto in it?",
+        "options": [{"text": "autobiography"}, {"text": "autumn"}, {"text": "automatic"}],
+        "answer": 1,
+        "hints": ["Try the meaning self in each word. Which one makes no sense?", "An autobiography is a life story you write about yourself. Does a season have anything to do with self?"],
+        "praise": "Yes. Autumn only looks like auto. Always check that the meaning fits."
+      },
+      {"type": "done", "say": "You used Greek and Latin parts to unlock long words!", "offscreen": "Hunt for words with tele, graph, scope, port or spect on cereal boxes, signs and book covers, and explain one to your grown-up."}
+    ]
+  }
+}

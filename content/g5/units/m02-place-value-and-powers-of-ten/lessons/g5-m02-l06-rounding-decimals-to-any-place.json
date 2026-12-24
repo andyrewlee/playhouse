@@ -1,0 +1,157 @@
+{
+  "id": "g5-m02-l06",
+  "order": 6,
+  "title": "Rounding decimals to any place",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.NBT.A.4", "MP6"],
+  "objective": "Your child uses place value to round decimals to any place: the nearest hundredth, tenth, whole number, ten or hundred. They find the two numbers the decimal sits between at that place, decide which one it is closer to by looking at the digit one place to the right, and round up when it is exactly halfway (14.682 is 14.68 to the nearest hundredth, 14.7 to the nearest tenth and 15 to the nearest whole number).",
+  "objectiveChild": "I can round a decimal to any place and explain which number it is closer to.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Masking tape",
+    "Sticky notes",
+    "A marker",
+    "A die",
+    "A long grocery receipt",
+    "A calculator, for checking totals",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "round", "meaning": "To replace a number with a nearby, simpler number, such as the nearest tenth or the nearest whole number."},
+    {"word": "nearest tenth", "meaning": "The number with one digit after the decimal point that is closest, such as 4.3 for 4.27."},
+    {"word": "halfway", "meaning": "Exactly in the middle of two numbers. 4.25 is halfway between 4.2 and 4.3. We round a halfway number up."},
+    {"word": "estimate", "meaning": "A close answer that is good enough for the job, often found with rounded numbers."}
+  ],
+  "prerequisites": ["g5-m02-l05"],
+  "checks": [
+    {
+      "id": "g5-m02-l06-c1",
+      "prompt": "Write 14.682. Say: 'Round this to the nearest whole number, the nearest tenth and the nearest hundredth.'",
+      "lookFor": "15, 14.7 and 14.68. For each, your child names the two numbers it sits between (14 and 15, 14.6 and 14.7, 14.68 and 14.69) and the digit that decides it.",
+      "ifNotYet": "Draw a number line from 14.6 to 14.7 marked in hundredths and find 14.682 on it together. Practice one number, rounded to one place, each day for a week, then ask again.",
+      "standards": ["5.NBT.A.4"],
+      "milestone": "All three places right on the first try."
+    },
+    {
+      "id": "g5-m02-l06-c2",
+      "prompt": "Say: 'Round 3.96 to the nearest tenth. Then round 0.415 to the nearest hundredth. Explain each one.'",
+      "lookFor": "4.0, because 3.96 sits between 3.9 and 4.0 and is closer to 4.0. 0.42, because 0.415 is exactly halfway between 0.41 and 0.42, and halfway rounds up.",
+      "ifNotYet": "Mark 3.9, 3.95 and 4.0 on a number line and place 3.96. Talk through why the tenth after 3.9 is 4.0. Practice one tricky number a day for a week, then ask again.",
+      "standards": ["5.NBT.A.4"],
+      "milestone": "Handles the 9 and the halfway case."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m02-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Rounding decimals to any place",
+        "instructions_parent": "Your child writes each rounded number in the box. A quick number line sketch in the margin helps with any that feel tricky. For problem 10 they explain on the lines.",
+        "items": [
+          {"type": "problem", "text": "A puppy weighs 3.42 kilograms. Round 3.42 to the nearest tenth.", "answer": "box"},
+          {"type": "problem", "text": "Hiro's book costs $7.86. Round 7.86 to the nearest whole number.", "answer": "box"},
+          {"type": "problem", "text": "A pencil is 0.274 meters long. Round 0.274 to the nearest hundredth.", "answer": "box"},
+          {"type": "problem", "text": "Round 12.35 to the nearest tenth.", "answer": "box"},
+          {"type": "problem", "text": "Round 5.096 to the nearest hundredth.", "answer": "box"},
+          {"type": "problem", "text": "Sofia's bike ride was 8.97 kilometers. Round 8.97 to the nearest tenth.", "answer": "box"},
+          {"type": "problem", "text": "Round 63.508 to the nearest ten.", "answer": "box"},
+          {"type": "problem", "text": "Round 2.718 to the nearest whole number, the nearest tenth and the nearest hundredth.", "answer": "box", "box_width": 2.2},
+          {"type": "problem", "text": "Write a decimal with three digits after the point that rounds to 4.6 to the nearest tenth.", "answer": "box"},
+          {"type": "problem", "text": "Chidi rounds 1.449 to the nearest tenth and gets 1.5, because 9 rounds the 4 up to 5, and then 5 rounds the other 4 up. Is Chidi right? Explain.", "answer": "lines", "lines": 2, "visual": {"kind": "number-line", "from": 1.4, "to": 1.5, "step": 0.01, "labels": "all", "label_every": 5, "marks": [1.449]}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "To round 4.27 to the nearest tenth, find the two tenths it sits between, 4.2 and 4.3. The halfway point is 4.25, and 4.27 is past it, so 4.27 rounds to 4.3.",
+        "show": [{"text": "4.2"}, {"text": "4.27"}, {"text": "4.3"}]
+      },
+      {
+        "type": "choose",
+        "say": "Round 6.48 to the nearest tenth.",
+        "options": [{"text": "6.4"}, {"text": "6.0"}, {"text": "6.5"}],
+        "answer": 2,
+        "hints": [
+          "Which two tenths does 6.48 sit between?",
+          "Look at the hundredths digit. Is it 5 or more?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Round 3.762 to the nearest whole number.",
+        "options": [{"text": "3"}, {"text": "4"}, {"text": "3.8"}],
+        "answer": 1,
+        "hints": [
+          "Rounding to a whole number leaves no digits after the decimal point. Which two whole numbers is it between?",
+          "Look at the tenths digit. Is it 5 or more?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Round 0.836 to the nearest hundredth.",
+        "options": [{"text": "0.84"}, {"text": "0.83"}, {"text": "0.8"}],
+        "answer": 0,
+        "hints": [
+          "Which two hundredths does 0.836 sit between?",
+          "Look at the thousandths digit. Is it 5 or more?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Round each number to the nearest tenth. Does it round to 2.5 or to 2.6?",
+        "bins": [{"text": "Rounds to 2.5"}, {"text": "Rounds to 2.6"}],
+        "items": [
+          {"text": "2.47", "bin": 0},
+          {"text": "2.549", "bin": 0},
+          {"text": "2.55", "bin": 1},
+          {"text": "2.61", "bin": 1}
+        ],
+        "hints": [
+          "The halfway point between 2.5 and 2.6 is 2.55. Is each number before it or after it?",
+          "A number exactly halfway rounds up."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Round 9.97 to the nearest tenth.",
+        "options": [{"text": "9.9"}, {"text": "9.10"}, {"text": "10.0"}],
+        "answer": 2,
+        "hints": [
+          "9.97 sits between 9.9 and the next tenth. What is 9.9 plus one more tenth?",
+          "Ten tenths make one whole. What does 9 wholes and 10 tenths make?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Round 47.385 to the nearest ten.",
+        "options": [{"text": "40"}, {"text": "50"}, {"text": "47.4"}],
+        "answer": 1,
+        "hints": [
+          "Which two tens does 47.385 sit between?",
+          "Look at the ones digit. Is it 5 or more?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Zoe rounds 5.349 to the nearest tenth. She rounds the 9 first, then the 4, and gets 5.4. Is Zoe right?",
+        "options": [{"text": "No, it is 5.3"}, {"text": "Yes"}, {"text": "No, it is 5.35"}],
+        "answer": 0,
+        "hints": [
+          "To round to the tenths, which one digit should you look at?",
+          "The halfway point between 5.3 and 5.4 is 5.35. Is 5.349 before it or after it?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You rounded decimals to the hundredth, the tenth, the whole number and the ten.",
+        "offscreen": "Pick a price from a receipt. Round it to the nearest dollar and the nearest dime, and tell a grown-up which one is closer to the real price."
+      }
+    ]
+  }
+}

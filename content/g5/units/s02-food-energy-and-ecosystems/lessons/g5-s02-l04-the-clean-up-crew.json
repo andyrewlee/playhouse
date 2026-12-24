@@ -1,0 +1,185 @@
+{
+  "id": "g5-s02-l04",
+  "order": 4,
+  "title": "The clean-up crew",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["5-LS2-1"],
+  "objective": "Your child hunts for decomposers, compares banana slices with and without yeast in sealed bags, and completes a model that shows matter moving from dead things back to air and soil and into new life.",
+  "objectiveChild": "I can explain how decomposers send matter back to be used again.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "2 zip bags, 2 slices of banana and 1/2 teaspoon of dry yeast",
+    "Tape and a marker",
+    "An old spoon, a white plate and gloves",
+    "A spot with fallen leaves, a log or damp soil",
+    "The food web from lesson 3",
+    "A die, a coin and beans or markers",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {
+      "word": "decomposer",
+      "meaning": "A living thing, such as a fungus or bacteria, that breaks down dead things and waste."
+    },
+    {
+      "word": "fungus",
+      "meaning": "A living thing such as mold, yeast or a mushroom that feeds on other things and can't make its own food. More than one are fungi."
+    },
+    { "word": "bacteria", "meaning": "Living things too small to see without a microscope. Many are decomposers." },
+    {
+      "word": "mineral",
+      "meaning": "A substance that living things need in small amounts and that plants take from soil."
+    }
+  ],
+  "prerequisites": ["g5-s02-l03"],
+  "checks": [
+    {
+      "id": "g5-s02-l04-c1",
+      "prompt": "Show a dead leaf. Say: 'A year from now, a flower might have some of this leaf in it. Draw how that could happen.'",
+      "lookFor": "Leaf to decomposers, to air (carbon dioxide) and soil (minerals), and into the flower through its leaves and roots.",
+      "ifNotYet": "Walk a bean around the card web from dead leaf to flower, saying what happens at each stop, then have your child draw the same path.",
+      "standards": ["5-LS2-1"],
+      "milestone": "Shows how decomposers return matter to the environment."
+    },
+    {
+      "id": "g5-s02-l04-c2",
+      "prompt": "Say: 'Two slices of the same bread: one stays dry in a sealed bag, one is damp in a sealed bag. Which gets moldy first? What is the mold doing?'",
+      "lookFor": "The damp one. Mold is a living fungus that is feeding on the bread and needs water.",
+      "ifNotYet": "Set it up and check it each day without opening the bags. Ask 'What is getting eaten? Who is eating it?'",
+      "standards": ["5-LS2-1"],
+      "milestone": "Shows how decomposers return matter to the environment."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-s02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The clean-up crew",
+        "instructions_parent": "Throw the banana bags away still sealed. In question 4, ask who or what does the work at each step of the loop, and check that no step is missing.",
+        "items": [
+          { "type": "problem", "text": "What does a decomposer do? Name two.", "answer": "lines", "lines": 2 },
+          {
+            "type": "problem",
+            "text": "Worms and beetles shred dead leaves into bits. How does that help fungi and bacteria?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "A leaf rots away to almost nothing. Name two places its matter went.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Draw a loop that shows how matter from a dead tree can end up in a living flower.",
+            "answer": "space",
+            "space": 2.4
+          },
+          {
+            "type": "problem",
+            "text": "What did you change in the banana test, and what did you keep the same?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Bread left on the counter gets moldy in a week. Bread in the freezer doesn't. Why?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Pete says, \"Energy and matter both go around and around.\" Which half is right? Fix the other half.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "A family buries an apple core, a plastic spoon and a paper bag. They dig in the same place a year later. What do they find? Explain.",
+            "answer": "lines",
+            "lines": 3
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Trees drop leaves every year, but forests aren't buried in them. Who cleans up?",
+        "show": [{"text": "dead leaf"}, {"text": "clean-up crew"}]
+      },
+      {
+        "type": "choose",
+        "say": "What makes a dead leaf rot?",
+        "options": [
+          { "text": "It gets old and fades" },
+          { "text": "Rain washes it to nothing" },
+          { "text": "Fungi and bacteria eat it" }
+        ],
+        "answer": 2,
+        "hints": ["Is something alive doing it?", "Mold is one of them. It feeds on what is dead."]
+      },
+      {
+        "type": "sort",
+        "say": "Which of these can decomposers use up?",
+        "bins": [{"text": "They can eat it"}, {"text": "They can't"}],
+        "items": [
+          { "text": "a banana peel", "bin": 0 },
+          { "text": "a glass jar", "bin": 1 },
+          { "text": "a fallen branch", "bin": 0 },
+          { "text": "a plastic spoon", "bin": 1 }
+        ],
+        "hints": ["Was it ever alive?", "Things that were once living can be food. Glass and plastic can't."]
+      },
+      {
+        "type": "order",
+        "say": "Follow the matter, starting with a dead mouse.",
+        "items": [{"text": "dead mouse"}, {"text": "fungi and bacteria"}, {"text": "air and soil"}, {"text": "a new daisy"}],
+        "hints": [
+          "Who works on the mouse first?",
+          "What they leave goes into the air and the soil. Then roots and leaves take it in."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why does food last longer in the refrigerator?",
+        "options": [
+          { "text": "The cold slows down the living things that eat it" },
+          { "text": "The dark hides it" },
+          { "text": "The cold turns it to plastic" }
+        ],
+        "answer": 0,
+        "hints": ["What is rotting, really?", "Molds and bacteria grow much more slowly when it's cold."]
+      },
+      {
+        "type": "choose",
+        "say": "What if every decomposer stopped working?",
+        "options": [
+          { "text": "Plants would grow faster" },
+          { "text": "Dead things would pile up and plants would run short of minerals" },
+          { "text": "Nothing would change" }
+        ],
+        "answer": 1,
+        "hints": ["Where would all the dead leaves go?", "What plants need would stay locked up in the pile."]
+      },
+      {
+        "type": "choose",
+        "say": "Which one goes around and around in nature?",
+        "options": [{"text": "energy"}, {"text": "sunlight"}, {"text": "matter"}],
+        "answer": 2,
+        "hints": ["Which one leaves as heat and doesn't come back?", "The same stuff is used again and again."]
+      },
+      {
+        "type": "done",
+        "say": "You know the clean-up crew!",
+        "offscreen": "Find something that is rotting or moldy. Don't touch it. Who is eating it?"
+      }
+    ]
+  }
+}

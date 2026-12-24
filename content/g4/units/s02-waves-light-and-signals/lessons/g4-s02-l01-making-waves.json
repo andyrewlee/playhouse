@@ -1,0 +1,114 @@
+{
+  "id": "g4-s02-l01",
+  "order": 1,
+  "title": "Making waves",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["4-PS4-1"],
+  "objective": "Your child makes waves in water and on a rope, tracks a floating cork and a ribbon, and explains that a wave carries energy and can move things while the material mostly stays in place.",
+  "objectiveChild": "I can show that a wave carries energy, not the water.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "A bathtub, a sink or a big baking pan with water",
+    "A cork or another small thing that floats",
+    "A rope or jump rope, about 3 meters long",
+    "A ribbon or a clothespin",
+    "Sticky tape and a towel",
+    "A paper cup",
+    "6 marbles or coins",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "wave", "meaning": "A repeating motion that carries energy from place to place." },
+    { "word": "medium", "meaning": "The stuff a wave travels through, such as water, air or rope." },
+    { "word": "current", "meaning": "Water (or air) that flows from one place to another." },
+    { "word": "energy", "meaning": "What lets something make a change, such as moving a thing." }
+  ],
+  "prerequisites": ["g4-s01-l02"],
+  "checks": [
+    {
+      "id": "g4-s02-l01-c1",
+      "prompt": "Float a cork in a tub or pan. Say: 'I'm going to make ten waves from this end. Where will the cork be at the end, and what will it do on the way?'",
+      "lookFor": "It will bob up and down and end close to where it started, because the wave carries energy and not the water.",
+      "ifNotYet": "Mark the cork's place with tape, make the waves and look again. Then send a wave down a rope with a ribbon on it, and ask what is the same about the two.",
+      "standards": ["4-PS4-1"],
+      "milestone": "Shows that waves carry energy and make things move without carrying the material along."
+    },
+    {
+      "id": "g4-s02-l01-c2",
+      "prompt": "Say: 'A big truck goes by and the water in your glass ripples. Use that to explain how a wave can make something move.'",
+      "lookFor": "The truck's shaking travels as waves through the ground, table or air. The energy reaches the glass and makes the water move, though the truck never touched it.",
+      "ifNotYet": "Set a glass of water on the table and thump the far end gently. Trace the path of the energy with a finger, then ask again about a drum and a window.",
+      "standards": ["4-PS4-1"],
+      "milestone": "Shows that waves carry energy and make things move without carrying the material along."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-s02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Making waves",
+        "instructions_parent": "Your child answers from memory. In 4, check the direction of each arrow and ask your child to explain it.",
+        "items": [
+          { "type": "problem", "text": "What does a wave carry from one place to another?", "answer": "lines", "lines": 1 },
+          { "type": "choice", "text": "A leaf floats on a pond. A wave passes under it. What will the leaf do?", "choices": ["ride along with the wave to the shore", "go up and down and end near where it started", "sink"] },
+          { "type": "problem", "text": "Nia flicks one end of a rope and her brother feels a tug at the other end. Did any part of the rope travel from Nia to her brother? How do you know?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a wave in water with a toy boat on it. Draw one arrow for the way the wave travels and a different one for the way the boat mostly moves.", "answer": "space", "space": 1.6 },
+          { "type": "problem", "text": "Give two examples of a wave making something move.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What is the difference between a wave and a current?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Theo loses his ball in a lake. He says, \"I'll throw rocks behind it, and the waves will bring it back.\" Do you think it will work well? Explain.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "People in a long line pass a hand squeeze from one end to the other. How is this like a wave? What is the \"medium\"?", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 5,
+    "screens": [
+      { "type": "show", "say": "Waves travel, but what is really moving? Let's find out what you remember.", "show": [{ "text": "wave" }, { "text": "energy" }] },
+      {
+        "type": "choose",
+        "say": "A cork floats in still water. You tap the water ten times. Where is the cork at the end?",
+        "options": [{ "text": "At the far end of the tub" }, { "text": "On the bottom" }, { "text": "Close to where it began" }],
+        "answer": 2,
+        "hints": ["Which way does the cork move as each wave goes under it?", "It goes up, then down again. Has it gone anywhere?"]
+      },
+      {
+        "type": "choose",
+        "say": "You flick a rope and your friend feels a tug. What traveled along the rope?",
+        "options": [{ "text": "Energy" }, { "text": "A piece of the rope" }, { "text": "Air from your hand" }],
+        "answer": 0,
+        "hints": ["Think of a ribbon tied to the middle. Did it reach your friend?", "The rope stayed. Something else made your friend's hand move."]
+      },
+      {
+        "type": "sort",
+        "say": "Does the stuff itself travel, or only the energy?",
+        "bins": [{ "text": "Stuff travels" }, { "text": "Mostly energy travels" }],
+        "items": [
+          { "text": "a river flowing", "bin": 0 },
+          { "text": "a ripple on a pond", "bin": 1 },
+          { "text": "a thrown ball", "bin": 0 },
+          { "text": "a bump along a rope", "bin": 1 },
+          { "text": "sound from a drum", "bin": 1 }
+        ],
+        "hints": ["Would a floating leaf be carried far away, or only bob?", "In a wave, each bit moves a little and passes the energy on."]
+      },
+      {
+        "type": "choose",
+        "say": "What carries a lost toy a thousand miles across the ocean?",
+        "options": [{ "text": "Tall waves" }, { "text": "Currents and wind" }, { "text": "The toy's own energy" }],
+        "answer": 1,
+        "hints": ["What do waves do to a floating thing: carry it or bob it?", "Which one is water that really flows from place to place?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one shows a wave making something move?",
+        "options": [{ "text": "A rock sitting on a beach" }, { "text": "A leaf falling from a tree" }, { "text": "Thunder rattling a window" }],
+        "answer": 2,
+        "hints": ["Sound is a kind of wave. Which one has a sound in it?", "Look for something moving because energy came to it from far away."]
+      },
+      { "type": "done", "say": "You know what a wave really carries!", "offscreen": "Send a wave along a rope, a towel or a line of people. Tell someone what travels and what stays." }
+    ]
+  }
+}

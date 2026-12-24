@@ -1,0 +1,126 @@
+{
+  "id": "g7-m07",
+  "number": 7,
+  "title": "Scale drawings and constructing shapes",
+  "theme": "Make and test scaled copies, use the scales of floor plans, maps and models to find actual lengths and areas and to redraw a plan at a new scale, build triangles from sides and angles with straws, a ruler, a compass and a protractor and decide when the conditions give one triangle, many or none, and slice clay boxes and pyramids to see the flat shapes inside.",
+  "lessons": ["g7-m07-l01", "g7-m07-l02", "g7-m07-l03", "g7-m07-l04", "g7-m07-l05", "g7-m07-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g7-m07-check-01",
+      "prompt": "Say: 'A triangle has sides of 6 cm, 9 cm and 12 cm. In a scaled copy, the shortest side is 10 cm. What is the scale factor? What are the other two sides of the copy? What happens to the angles?'",
+      "lookFor": "The scale factor is 10 ÷ 6 = 5/3 (about 1.67). The other sides are 9 × 5/3 = 15 cm and 12 × 5/3 = 20 cm. The angles stay the same.",
+      "ifNotYet": "Revisit g7-m07-l01. Write 'copy ÷ original' for the pair you know, then multiply each other side by that factor. Find one scale factor and the missing sides a day for a week, then ask again.",
+      "standards": ["7.G.A.1", "MP2"],
+      "lessons": ["g7-m07-l01"]
+    },
+    {
+      "id": "g7-m07-check-02",
+      "prompt": "Say: 'Can you build a triangle with sides of 5 cm, 9 cm and 15 cm? With 6 cm, 9 cm and 14 cm? Construct the one that works with a ruler and compass.'",
+      "lookFor": "No for 5, 9 and 15: 5 + 9 = 14, which is less than 15. Yes for 6, 9 and 14: 6 + 9 = 15, which is more than 14. The construction has sides that measure 14, 9 and 6 cm, built from a 14 cm base and two arcs.",
+      "ifNotYet": "Revisit g7-m07-l04. Build each set with straws before deciding, writing the sum of the two shorter sides next to the longest. Test one set and construct one triangle a day for a week, then ask again.",
+      "standards": ["7.G.A.2", "MP5"],
+      "lessons": ["g7-m07-l04"]
+    },
+    {
+      "id": "g7-m07-check-03",
+      "prompt": "Say: 'A box is 12 cm long, 7 cm wide and 4 cm tall. Describe the slice parallel to the 7 cm by 4 cm end. Then describe a slice that cuts off one corner.'",
+      "lookFor": "A 7 cm by 4 cm rectangle, the same as the end. A triangle, because the corner cut passes through the three faces that meet at that corner.",
+      "ifNotYet": "Revisit g7-m07-l06. Make a clay block, predict each slice, cut with floss and trace the cut face. Do one slice a day for a week, then ask again.",
+      "standards": ["7.G.A.3"],
+      "lessons": ["g7-m07-l06"]
+    },
+    {
+      "id": "g7-m07-check-04",
+      "prompt": "Say: 'On a map, 1 inch represents 40 miles. Two cities are 2 3/4 inches apart on the map. How far apart are they really? A road is 260 miles long. How long is it on the map?'",
+      "lookFor": "110 miles (2 × 40 = 80 and 3/4 × 40 = 30). 6.5 inches (260 ÷ 40). Your child multiplies to go from the map to real life and divides to go back.",
+      "ifNotYet": "Revisit g7-m07-l02. Make a 'map' and 'real' table with 1 and 40, 2 and 80, 3 and 120 before solving. Solve one map question each way a day for a week, then ask again.",
+      "standards": ["7.G.A.1", "MP4"],
+      "lessons": ["g7-m07-l02"]
+    },
+    {
+      "id": "g7-m07-check-05",
+      "prompt": "Say: 'How many triangles have angles of 45°, 45° and 90°? How many have angles of 45°, 55° and 90°? Explain both.'",
+      "lookFor": "Many with 45°, 45° and 90°: they add to 180°, so the shape is set but any size works, and the triangles are scaled copies of each other. None with 45°, 55° and 90°: they add to 190°.",
+      "ifNotYet": "Revisit g7-m07-l05. Draw the first set on a 4 cm base and an 8 cm base and compare, then tear the corners off a paper triangle to see the 180°. Try one set of angles a day for a week, then ask again.",
+      "standards": ["7.G.A.2", "MP3"],
+      "lessons": ["g7-m07-l05"]
+    },
+    {
+      "id": "g7-m07-check-06",
+      "prompt": "Say: 'A floor plan uses the scale 1 cm represents 4 m. A playground is a rectangle 5 cm by 3.5 cm on the plan. What is the area of the real playground? Check it a second way.'",
+      "lookFor": "280 square meters: the real playground is 20 m by 14 m. Second way: the plan is 17.5 square cm, each square cm stands for 4 × 4 = 16 square m, and 17.5 × 16 = 280.",
+      "ifNotYet": "Revisit g7-m07-l03. Write the real lengths on the plan before multiplying, and label one 1 cm square '4 m by 4 m'. Find one real area a day for a week, then ask again.",
+      "standards": ["7.G.A.1", "MP6"],
+      "lessons": ["g7-m07-l03"]
+    },
+    {
+      "id": "g7-m07-check-07",
+      "prompt": "Say: 'A pyramid has a rectangle base 10 cm by 6 cm. Describe the slice parallel to the base, halfway up. Then describe a slice straight down through its top point.'",
+      "lookFor": "A rectangle 5 cm by 3 cm, a scaled copy of the base with a scale factor of 1/2. A triangle, with one side along the base and its top at the point.",
+      "ifNotYet": "Revisit g7-m07-l06. Make a clay pyramid and cut it halfway up, then lay the slice on the base to compare. Do one pyramid slice a day for a week, then ask again.",
+      "standards": ["7.G.A.3", "MP7"],
+      "lessons": ["g7-m07-l06"]
+    },
+    {
+      "id": "g7-m07-check-08",
+      "prompt": "Say: 'A plan at 1 cm represents 3 m shows a room 4 cm by 3 cm. Redraw it at 1 cm represents 2 m. What are the new lengths? Is the new drawing bigger or smaller?'",
+      "lookFor": "6 cm by 4.5 cm: the real room is 12 m by 9 m, and each is divided by 2. Bigger, because each centimeter now stands for fewer meters.",
+      "ifNotYet": "Revisit g7-m07-l03. Use a three-column table: drawn length, real length, new drawn length. Redraw one plan at a new scale a day for a week, then ask again.",
+      "standards": ["7.G.A.1"],
+      "lessons": ["g7-m07-l03"]
+    },
+    {
+      "id": "g7-m07-check-09",
+      "prompt": "Say: 'Draw a triangle with sides of 6 cm and 4 cm and a 60° angle between them. How many different triangles fit these conditions? Measure the third side.'",
+      "lookFor": "Exactly one triangle. Your child draws the 60° angle with the protractor and marks 6 cm and 4 cm along its sides. The third side is about 5.3 cm.",
+      "ifNotYet": "Revisit g7-m07-l05. Draw the angle first, then mark both lengths along it. Draw the same triangle yourself and lay one on the other. Draw one triangle like this a day for a week, then ask again.",
+      "standards": ["7.G.A.2"],
+      "lessons": ["g7-m07-l05"]
+    },
+    {
+      "id": "g7-m07-check-10",
+      "prompt": "Say: 'Is a 3 cm by 8 cm rectangle a scaled copy of a 6 cm by 12 cm rectangle? If not, what should the long side be for a scaled copy with a short side of 3 cm?'",
+      "lookFor": "No: 3 ÷ 6 = 1/2 but 8 ÷ 12 = 2/3. For a scale factor of 1/2, the long side should be 6 cm.",
+      "ifNotYet": "Revisit g7-m07-l01. Draw both rectangles on grid paper and divide matching sides. Test one pair of rectangles a day for a week, then ask again.",
+      "standards": ["7.G.A.1"],
+      "lessons": ["g7-m07-l01"]
+    },
+    {
+      "id": "g7-m07-check-11",
+      "prompt": "Say: 'Two sides of a triangle are 8 cm and 3 cm. What lengths could the third side be? If it is a whole number of centimeters, list every possibility.'",
+      "lookFor": "More than 5 cm and less than 11 cm, so 6, 7, 8, 9 or 10 cm. Your child explains that the two shorter sides must add to more than the longest.",
+      "ifNotYet": "Revisit g7-m07-l04. Lay down an 8 cm straw and swing a 3 cm straw from one end to see the closest and farthest the ends can be. Find the range for one pair of sides a day for a week, then ask again.",
+      "standards": ["7.G.A.2"],
+      "lessons": ["g7-m07-l04"]
+    },
+    {
+      "id": "g7-m07-check-12",
+      "prompt": "Say: 'Which of these can be a slice of a square pyramid: a triangle, a square, a trapezoid, a hexagon? Explain each.'",
+      "lookFor": "A triangle (slice straight down through the top point), a square (slice parallel to the base) and a trapezoid (slice straight down, not through the top point) can. A hexagon can't: each side of a slice lies on a different face, and the pyramid has only 5 faces.",
+      "ifNotYet": "Revisit g7-m07-l06. Count the pyramid's faces together, then cut clay pyramids to make each possible shape. Make one slice a day for a week, then ask again.",
+      "standards": ["7.G.A.3", "MP7"],
+      "lessons": ["g7-m07-l06"]
+    },
+    {
+      "id": "g7-m07-check-m1",
+      "prompt": "Say: 'A garden is a triangle with sides of 6 m, 8 m and 10 m. Can those sides make a triangle? Make a scale drawing at 1 cm represents 2 m with a ruler and compass. What are the sides on the drawing? Could someone else's drawing at this scale be a different triangle?'",
+      "lookFor": "Yes, 6 + 8 = 14 is more than 10. The drawing's sides are 3 cm, 4 cm and 5 cm, constructed from a 5 cm base and arcs of 3 cm and 4 cm. No other triangle fits: three sides fix one triangle, so any other drawing matches after a turn or a flip. Does your child use the scale and the triangle rule together?",
+      "ifNotYet": "Revisit g7-m07-l02 and g7-m07-l04. For a week, take one real triangle a day (a yard, a sail, a sign), divide its sides by a scale, check the triangle rule and construct it. Then try the item again.",
+      "standards": ["7.G.A.1", "7.G.A.2", "MP5"],
+      "lessons": ["g7-m07-l02", "g7-m07-l04"]
+    },
+    {
+      "id": "g7-m07-check-m2",
+      "prompt": "Say: 'A shipping box is 60 cm long, 40 cm wide and 30 cm tall. It is sliced parallel to its 60 cm by 40 cm bottom. Describe the slice. Draw it at a scale of 1:10. What are its lengths and area on your drawing, and what is the real area of the slice?'",
+      "lookFor": "A 60 cm by 40 cm rectangle. On the drawing it is 6 cm by 4 cm, with an area of 24 square cm. The real area is 2,400 square cm (60 × 40, or 24 × 10 × 10). Does your child use the slice rule and the area rule for scale drawings together?",
+      "ifNotYet": "Revisit g7-m07-l06 and g7-m07-l03. For a week, measure one real box a day, name a slice, draw it to scale and find its area both on paper and in real life. Then try the item again.",
+      "standards": ["7.G.A.3", "7.G.A.1", "MP6"],
+      "lessons": ["g7-m07-l06", "g7-m07-l03"]
+    }
+  ]
+}

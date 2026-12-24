@@ -1,0 +1,124 @@
+{
+  "id": "k2-u05-l09",
+  "order": 9,
+  "title": "What Did We See? Weather Walk Report",
+  "strand": "literacy",
+  "domain": "writing",
+  "standards": ["W.K.8", "SL.K.4", "SL.K.5", "SL.K.2"],
+  "skills": ["wr-recall-gather", "wr-dictate", "sl-describe", "sl-add-visuals"],
+  "foundations": ["ELOF P-ATL 8", "ELOF P-LC 5", "CA PLF Listening and Speaking 1.4"],
+  "objective": "I can remember what I saw and tell it to answer a question.",
+  "objectiveChild": "I can remember what I saw and tell it to answer a question.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "a short walk outside or a look out of a window",
+    "paper and a pencil for a list",
+    "crayons",
+    "the story \"Weather Bear's Year\" (unit guide)",
+    "a small bag for treasures (optional)"
+  ],
+  "manipulatives": ["handwriting-paper", "story-cards"],
+  "vocabulary": [
+    "remember / think back",
+    "question / answer",
+    "report / reporter",
+    "weather words",
+    "first, then, last"
+  ],
+  "review": ["k2-u05-l04", "k2-u04-l04", "k2-u03-l04"],
+  "checks": [
+    {
+      "id": "k2-u05-l09-check",
+      "prompt": "After any outing (the store, the park, a visit), ask one question: \"What did we see at the park?\" Write the list as your child tells it. Then point to one thing and ask, \"Tell me more about it.\"",
+      "lookFor": "Recalls at least 3 things from the outing without choices, and adds a detail to one when asked.",
+      "ifNotYet": "Almost: Recalls 1 or 2 things, or needs place cues (\"What was in the sky?\") to get to 3.\nNot yet: Can't recall anything from the outing even with cues and choices, or names things that were not there.",
+      "standards": ["W.K.8", "SL.K.4"],
+      "ifEasy": "Ask later. Ask the question after lunch or the next morning instead of right away.",
+      "milestone": "After a walk or an outing, answers a question about it (What did we see? What was the weather?) by recalling at least 3 things, adding a detail to one when asked, on 2 different days after 2 different outings."
+    }
+  ],
+  "printablePdfs": ["printables/u05/k2-u05-l09.pdf"],
+  "printableSpec": {
+    "page_title": "What Did We See?",
+    "instructions_for_parent": "After a short walk, read the question aloud. Write the list as your child tells it. Your child draws one or two things you saw and circles the weather.",
+    "sections": [
+      {"type": "text", "text": "What did we see on our walk?"},
+      {
+        "type": "picture_choice_row",
+        "prompt": "What was the weather on our walk? Circle it.",
+        "pictures": ["sun", "raindrop", "wind", "snowflake"],
+        "answer": []
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Draw something we saw on our walk. Tell me about it.",
+        "lines": 1
+      },
+      {"type": "draw_box", "prompt": "Draw something else we saw or heard.", "lines": 1}
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Let's go on a walk with Weather Bear. Remember what you see!",
+        "show": {"picture": "bear"}
+      },
+      {
+        "type": "story",
+        "say": "",
+        "pages": [
+          {"say": "The rain stopped. Weather Bear went for a walk.", "picture": "bear"},
+          {"say": "First, Bear stomped in a big puddle. Splash!", "picture": "boot"},
+          {"say": "Next, Bear saw a worm on the path. Wiggle, wiggle.", "picture": "worm"},
+          {"say": "Last, Bear saw a rainbow in the sky!", "picture": "rainbow"},
+          {"say": "At home, a friend asked, What did you see on your walk?", "picture": "house"}
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Help Bear answer. What did Bear see in the sky?",
+        "hints": ["What do you sometimes see in the sky after rain?"],
+        "options": [{"picture": "rainbow"}, {"picture": "moon"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "What did Bear see on the path?",
+        "hints": ["What wiggled on the wet path?"],
+        "options": [{"picture": "snake"}, {"picture": "worm"}, {"picture": "snail"}],
+        "answer": 1
+      },
+      {
+        "type": "order",
+        "say": "Think back. Put Bear's walk in order: puddle, worm, rainbow.",
+        "items": [
+          {"picture": "boot", "text": "a big puddle"},
+          {"picture": "worm", "text": "a worm"},
+          {"picture": "rainbow", "text": "a rainbow"}
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Think back. Before the walk, did it rain or did it snow?",
+        "hints": ["Was it wet or cold and white before the walk?"],
+        "options": [{"picture": "snowman"}, {"picture": "umbrella"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Which one did Bear NOT see?",
+        "options": [{"picture": "rainbow"}, {"picture": "snowman"}, {"picture": "worm"}],
+        "answer": 1
+      },
+      {
+        "type": "say-aloud",
+        "say": "Now think about today. What did you see outside? Tell your grown-up 3 things.",
+        "parentCard": "Write the list as your child says it, then read it back together."
+      },
+      {"type": "done", "say": "You thought back and remembered. That's how we answer a question!"}
+    ]
+  }
+}

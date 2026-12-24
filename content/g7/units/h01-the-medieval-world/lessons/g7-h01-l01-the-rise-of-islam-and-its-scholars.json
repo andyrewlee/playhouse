@@ -1,0 +1,136 @@
+{
+  "id": "g7-h01-l01",
+  "order": 1,
+  "title": "The rise of Islam and its scholars",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.Geo.6.6-8", "D2.His.1.6-8"],
+  "objective": "Your child finds the shortest direction to Mecca on a globe, then links a new religion, an empire, Chinese paper and Indian numerals into a chain that explains why Baghdad became a city of scholars.",
+  "objectiveChild": "I can explain how a faith, trade and new ideas from far away were connected, and how a place can be part of who people are.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A globe, or a large ball and masking tape",
+    "60 cm of string",
+    "A flat world map",
+    "16 slips of paper",
+    "20 coins or dry beans",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "Islam", "meaning": "The faith that Muhammad taught from about 610. A person who follows it is a Muslim." },
+    { "word": "Quran", "meaning": "The holy book of Islam. Muslims believe it holds the words of God." },
+    { "word": "caliph", "meaning": "A ruler of the early Muslim empire." },
+    { "word": "pilgrimage", "meaning": "A journey made for religious reasons, such as the hajj to Mecca." },
+    { "word": "algorithm", "meaning": "A list of steps that solves a kind of problem. The word comes from al-Khwarizmi's name." }
+  ],
+  "prerequisites": ["g6-h04-l04"],
+  "checks": [
+    {
+      "id": "g7-h01-l01-c1",
+      "prompt": "Say: 'Mecca was a dry town with a well, a shrine and caravan routes. How did that place become part of who Muslims are, even Muslims who live very far from it?'",
+      "lookFor": "Muslims believe the Kaaba there is the house of God. They face it in prayer and hope to go there on pilgrimage, so it ties together people in many lands.",
+      "ifNotYet": "Put the string on the globe from three far-apart towns to Mecca. Ask 'What do the people at the ends of these strings share?' Then ask again.",
+      "standards": ["D2.Geo.6.6-8"],
+      "milestone": "Explains how a place is connected to people's identity and beliefs."
+    },
+    {
+      "id": "g7-h01-l01-c2",
+      "prompt": "Say: 'Paper came from China and the ten digits came from India. Why did both matter so much in Baghdad, and what else was going on that made them matter?'",
+      "lookFor": "Paper made books and records cheap and the digits made reckoning easier. They mattered because a big empire needed records, traders needed sums and caliphs paid for translators and scholars.",
+      "ifNotYet": "Build the chain of cards again from memory, two cards at a time, saying one linking word for each arrow.",
+      "standards": ["D2.His.1.6-8"],
+      "milestone": "Connects events in different places to explain a development."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-h01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The rise of Islam and its scholars",
+        "instructions_parent": "Put the globe, the chain and the passage away first. Your child writes from memory. In 4, look for a linking word on every arrow. In 6, look for two facts, not one.",
+        "items": [
+          { "type": "problem", "text": "What does the Kaaba mean to Muslims, and what has it to do with the way they pray?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name three of the Five Pillars.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why does the shortest path from New York to Mecca start off toward the northeast?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a chain of at least four boxes that ends with \"Baghdad becomes a center of learning\". Write a linking word on each arrow.", "answer": "space", "space": 2.2 },
+          { "type": "problem", "text": "Give one reason that paper spread knowledge faster than animal skin.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Leo says, \"Muslim scholars just copied the Greeks.\" What would you tell him? Use two facts.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "How did having one shared direction of prayer help connect people who lived thousands of miles apart?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "An imaginary island gets its first fast internet cable. Use what happened in Baghdad to predict two changes, and say what else the island would need besides the cable.", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Baghdad, more than a thousand years ago. Think about what arrived there, and from where.", "show": [{ "text": "paper" }, { "text": "numerals" }, { "text": "books" }] },
+      {
+        "type": "place",
+        "say": "Put each thing that reached Baghdad on the place it came from.",
+        "items": [{ "text": "papermaking" }, { "text": "ten digits" }, { "text": "Galen's medical books" }],
+        "spots": [{ "text": "India" }, { "text": "the Greek world" }, { "text": "China" }],
+        "answer": [2, 0, 1],
+        "hints": ["Which of these did the Silk Road bring from the far east?", "The digits came from the land south of the Himalayas. Galen wrote in Greek."]
+      },
+      {
+        "type": "choose",
+        "say": "When Muslims pray, why do they face the Kaaba in Mecca?",
+        "options": [
+          { "text": "They worship the building" },
+          { "text": "They believe it is the house of God" },
+          { "text": "Muhammad lives there" }
+        ],
+        "answer": 1,
+        "hints": ["Whom do Muslims worship?", "The building stands for something. Muslims believe Abraham built it for God."]
+      },
+      {
+        "type": "choose",
+        "say": "A flat map says go southeast. A string on a globe says go northeast. Which is the shortest way, and why?",
+        "options": [
+          { "text": "The map, because it shows straight lines" },
+          { "text": "Neither, because distances can't be measured" },
+          { "text": "The string, because the Earth is round" }
+        ],
+        "answer": 2,
+        "hints": ["Which one has the same shape as the Earth?", "Making a ball flat stretches some parts of it."]
+      },
+      {
+        "type": "choose",
+        "say": "Why is 77 times 14 easier with our digits than with Roman numerals?",
+        "options": [
+          { "text": "A digit's place tells you its worth" },
+          { "text": "Roman numerals had no way to write 77" },
+          { "text": "Our digits are smaller" }
+        ],
+        "answer": 0,
+        "hints": ["What is each 7 in 77 worth?", "You multiply by the ones, then by the tens. Can you see tens and ones in LXXVII as easily?"]
+      },
+      {
+        "type": "order",
+        "say": "Put this chain in order, from need to result.",
+        "items": [
+          { "text": "A huge empire needs records" },
+          { "text": "Officials want something cheap to write on" },
+          { "text": "Paper mills and paper shops open" },
+          { "text": "More people can own and copy books" }
+        ],
+        "hints": ["Which one is a need, before anything is made?", "Shops open because someone wants to buy."]
+      },
+      {
+        "type": "sort",
+        "say": "Is this something Muslims believe, or something historians can check?",
+        "bins": [{ "text": "A belief" }, { "text": "Can be checked" }],
+        "items": [
+          { "text": "God spoke through Gabriel", "bin": 0 },
+          { "text": "Baghdad was founded in 762", "bin": 1 },
+          { "text": "The Quran is the word of God", "bin": 0 },
+          { "text": "Paper was sold in Baghdad", "bin": 1 }
+        ],
+        "hints": ["Could you dig it up, or find it in an old record?", "Faith is about God and meaning. Records tell about dates and shops."]
+      },
+      { "type": "done", "say": "You can explain how far-off ideas met in one city.", "offscreen": "Find three things in your home with digits on them. Tell someone the story of how those digits got there." }
+    ]
+  }
+}

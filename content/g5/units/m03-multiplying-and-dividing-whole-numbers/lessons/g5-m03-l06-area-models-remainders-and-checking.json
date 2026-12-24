@@ -1,0 +1,157 @@
+{
+  "id": "g5-m03-l06",
+  "order": 6,
+  "title": "Area models, remainders and checking",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.NBT.B.6", "MP4"],
+  "objective": "Your child shows division with area models and arrays: the divisor is one side, the dividend is the area, and the parts of the missing side add up to the quotient. They find quotients with remainders, check every answer by multiplying and adding the remainder, and decide what a remainder means in a story.",
+  "objectiveChild": "I can explain a division with an area model, find a remainder, check my answer by multiplying and decide what the remainder means.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A box of round cereal or dried pasta",
+    "A large plate or baking tray",
+    "Grid paper",
+    "Plain paper",
+    "Two colored pencils",
+    "A pencil",
+    "A deck of playing cards",
+    "Scissors",
+    "A coin or button for each player",
+    "A box or bag"
+  ],
+  "vocabulary": [
+    {"word": "area model", "meaning": "A rectangle that shows a multiplication or division. The two sides are the factors and the inside is the product."},
+    {"word": "array", "meaning": "Things set out in equal rows, like chairs in rows of 24."},
+    {"word": "remainder", "meaning": "What is left over when a number can't be shared into equal groups exactly. It is always less than the divisor."}
+  ],
+  "prerequisites": ["g5-m03-l05"],
+  "checks": [
+    {
+      "id": "g5-m03-l06-c1",
+      "prompt": "Say: 'Draw an area model for 1,512 ÷ 36 and explain how it shows the answer.'",
+      "lookFor": "A rectangle with one side 36 and area 1,512, split into 36 × 40 = 1,440 and 36 × 2 = 72, so the missing side is 40 + 2 = 42.",
+      "ifNotYet": "Draw the area model on grid paper for a smaller problem first, such as 384 ÷ 12, and label the known side, the area of each part and the missing side. Do one a day for a week, then ask again.",
+      "standards": ["5.NBT.B.6"],
+      "milestone": "All checks right on one day, without a hint, each explained."
+    },
+    {
+      "id": "g5-m03-l06-c2",
+      "prompt": "Say: 'Find 950 ÷ 23. Then check your answer by multiplying.'",
+      "lookFor": "41 R7, checked with 23 × 41 = 943 and 943 + 7 = 950. Your child says the remainder 7 is less than 23.",
+      "ifNotYet": "Play Remainder Rescue from this unit's activities for a week, checking every answer by multiplying and adding the remainder. Then ask again.",
+      "standards": ["5.NBT.B.6"],
+      "milestone": "All checks right on one day, without a hint, each explained."
+    },
+    {
+      "id": "g5-m03-l06-c3",
+      "prompt": "Say: 'A bus holds 48 people. 1,000 people need a ride. How many buses are needed?'",
+      "lookFor": "21 buses. 1,000 ÷ 48 = 20 R40, and the 40 people left over need one more bus.",
+      "ifNotYet": "For a week, solve one remainder story a day and act it out with small objects, asking 'What happens to the ones left over?' Then ask again.",
+      "standards": ["5.NBT.B.6"],
+      "milestone": "All checks right on one day, without a hint, each explained."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m03-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Area models, remainders and checking",
+        "instructions_parent": "For problems 1 to 3 your child draws an area model in the space and writes the quotient. For 4 to 7 they divide, then check by multiplying and adding the remainder. Answers with a remainder are written like 27 R11.",
+        "items": [
+          {"type": "problem", "text": "384 ÷ 12. Draw an area model.", "answer": "box", "work": 1.0},
+          {"type": "problem", "text": "1,104 ÷ 46. Draw an area model.", "answer": "box", "work": 1.0},
+          {"type": "problem", "text": "2,035 ÷ 55. Draw an area model.", "answer": "box", "work": 1.0},
+          {"type": "problem", "text": "Marisol has 400 photos, and each album page holds 15. How many pages are full, and how many photos are left? Check your answer.", "answer": "box", "work": 0.8},
+          {"type": "problem", "text": "875 ÷ 32. Check your answer.", "answer": "box", "work": 0.8},
+          {"type": "problem", "text": "3,000 ÷ 47. Check your answer.", "answer": "box", "work": 0.8},
+          {"type": "problem", "text": "Chidi puts 1,250 trading cards in binder pages that hold 18 each and says that makes 69 full pages with 8 cards left over. Is Chidi right? Check it.", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "9,000 ÷ 75", "answer": "box", "work": 0.8},
+          {"type": "problem", "text": "The Haddad farm packs 1,000 eggs in cartons of 12. How many full cartons are there, and how many eggs are left over?", "answer": "box", "box_width": 2.4, "work": 0.8},
+          {"type": "problem", "text": "350 guests come to a school dinner, and each long table seats 16. How many tables are needed?", "answer": "box", "work": 0.8}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "An area model for 1512 ÷ 36. One side is 36 and the area is 1512. 36 × 40 = 1440 and 36 × 2 = 72 fill the area, so the missing side is 40 + 2 = 42.", "show": [{"text": "Side: 36. Area: 1,512"}, {"text": "36 × 40 = 1,440"}, {"text": "36 × 2 = 72"}, {"text": "Missing side: 40 + 2 = 42"}]},
+      {
+        "type": "equation",
+        "say": "A rectangle has an area of 1512 square units and a width of 36 units. How long is it?",
+        "a": 1512,
+        "b": 36,
+        "op": "÷",
+        "options": [42, 40, 402],
+        "answer": 42,
+        "hints": [
+          "36 × 40 = 1440. How much of the area is still empty?",
+          "72 square units are left. How many 36s make 72? Add that to 40."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "1248 chairs are set out in equal rows of 24. How many rows are there?",
+        "a": 1248,
+        "b": 24,
+        "op": "÷",
+        "options": [52, 50, 502],
+        "answer": 52,
+        "hints": [
+          "24 × 50 = 1200. How many chairs are left?",
+          "48 chairs are left. How many rows of 24 is that?"
+        ],
+        "praise": "You found the rows of the array in big parts."
+      },
+      {
+        "type": "choose",
+        "say": "What is 950 ÷ 23?",
+        "options": [{"text": "41 R30"}, {"text": "41 R7"}, {"text": "40 R7"}],
+        "answer": 1,
+        "hints": [
+          "23 × 40 = 920. How much of 950 is left?",
+          "30 is left. Can you take away one more 23? What is left after that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which equation checks 950 ÷ 23 = 41 R7?",
+        "options": [{"text": "23 × 41 + 7 = 950"}, {"text": "23 × 41 = 950"}, {"text": "950 × 23 + 7 = 41"}],
+        "answer": 0,
+        "hints": [
+          "Multiply the divisor by the quotient. Is that the whole dividend?",
+          "23 × 41 = 943. What do you have to add to get back to 950?"
+        ],
+        "praise": "Multiply, then add the remainder. That is how to check."
+      },
+      {
+        "type": "choose",
+        "say": "Kai says 2,000 ÷ 34 = 58 R28, and checks that 34 × 58 = 1,972. Is Kai right?",
+        "options": [{"text": "No, the remainder is too big"}, {"text": "No, it should be 59 with no remainder"}, {"text": "Yes, 1,972 + 28 = 2,000"}],
+        "answer": 2,
+        "hints": [
+          "Add the remainder to 1,972. Do you get 2,000?",
+          "Is 28 less than 34? If it is, another 34 can't be taken away."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A bus holds 48 people, and 1,000 people need a ride. 1,000 ÷ 48 = 20 R40. How many buses are needed?",
+        "options": [{"text": "20"}, {"text": "21"}, {"text": "40"}],
+        "answer": 1,
+        "hints": [
+          "After 20 buses are full, is anyone still waiting?",
+          "The remainder is people who still need a ride. Do they need a bus too?"
+        ],
+        "praise": "You decided what the remainder means in the story."
+      },
+      {
+        "type": "done",
+        "say": "You showed division with area models and arrays, found remainders, checked by multiplying and decided what each remainder means.",
+        "offscreen": "Count something at home that comes in packs, like 12 eggs in a carton, and ask how many full packs 100 would make and how many would be left over."
+      }
+    ]
+  }
+}

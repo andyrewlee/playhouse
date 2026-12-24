@@ -1,0 +1,178 @@
+{
+  "id": "g6-r03-l03",
+  "order": 3,
+  "title": "The steps of how a bill becomes a law",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RH.6-8.3", "RH.6-8.4"],
+  "objective": "Your child identifies the key steps in an article's description of a civics process, how a bill becomes a law in Congress, including the places where a bill can die, be changed or be vetoed. They determine the meaning of words and phrases as the article uses them, including civics vocabulary such as committee, amend, veto and override, and everyday words with a government meaning, such as floor and session.",
+  "objectiveChild": "I can pick out the steps of how a bill becomes a law from a text, and work out what civics words mean in it.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The article From Idea to Law, printed in large type",
+    "12 index cards with the steps written on them",
+    "A coin to stand for a bill",
+    "A die",
+    "Game pieces",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "bill", "meaning": "A written plan for a new law, before it is passed."},
+    {"word": "chamber", "meaning": "One of the two parts of Congress: the House of Representatives or the Senate."},
+    {"word": "committee", "meaning": "A small group of members of Congress who study bills on one subject."},
+    {"word": "amend", "meaning": "To change the wording of a bill or a law."},
+    {"word": "veto", "meaning": "When the President rejects a bill and sends it back to Congress with reasons."},
+    {"word": "override", "meaning": "To make a vetoed bill a law anyway, with a two-thirds vote in both the House and the Senate."},
+    {"word": "adjourn", "meaning": "To end a meeting or a session."}
+  ],
+  "prerequisites": ["g6-r03-l02", "g6-r02-l04"],
+  "checks": [
+    {
+      "id": "g6-r03-l03-c1",
+      "prompt": "Ask: 'Tell me the key steps for a bill that starts in the House and becomes a law. Where along the way could it die?'",
+      "lookFor": "Introduced by a member (the hopper), House committee, whole House vote, Senate committee and vote, both chambers pass the same words (a conference committee if not), the President signs. It can die in committee, in a vote, by a veto that is not overridden, or by a pocket veto.",
+      "ifNotYet": "Lay out the step cards again and walk a coin along them while your child reads the sentence for each step aloud. Then remove two cards and ask which are missing.",
+      "standards": ["RH.6-8.3"],
+      "milestone": "Identifies the key steps in a text's description of a civics process."
+    },
+    {
+      "id": "g6-r03-l03-c2",
+      "prompt": "Ask: 'What do veto and floor mean in this article? Which words in the text told you?'",
+      "lookFor": "Veto: the President rejects a bill and sends it back (\"rejecting it and sending it back to Congress with reasons\"). Floor: the whole House (\"meaning the whole House\"), not the ground.",
+      "ifNotYet": "Have your child find each word, read its whole sentence aloud and look for the words right after a comma that explain it. Ask 'Does the everyday meaning make sense here?'",
+      "standards": ["RH.6-8.4"],
+      "milestone": "Determines the meaning of civics words and phrases as they are used in a text."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-r03-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The steps of how a bill becomes a law",
+        "instructions_parent": "Your child rereads the article first. Then read each question aloud; your child writes the answers. Keep the step cards nearby for checking the order.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Mei-Ling, a sixth grader, wants a law to protect her town's river. Can she introduce a bill? Who can, and who can suggest the idea for one?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What is the first thing that happens to a bill after it is introduced in the House?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Number these steps in order: ___ the Senate votes   ___ the committee holds hearings   ___ the bill goes into the hopper   ___ the President signs   ___ the whole House votes", "answer": "none"},
+          {"type": "problem", "text": "Representative Ruiz's bill to ban plastic straws has just been sent to a committee. Name two things that could happen to it there.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The House passes the river bill with a fine of $500 for dumping, and the Senate passes it with a fine of $1,000. What has to happen now, and why?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name three things the President can do with a bill, and what happens after each.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "What does override mean in the article? What does it take?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What do floor and session mean as the article uses them? Give the clue for one of them.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Senator Haddad writes a bill to raise the tax on fireworks. What must happen, according to the article?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The article says the writers of the Constitution wanted \"checks along the way.\" Using the steps, explain one way the President checks Congress and one way Congress checks the President.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read From Idea to Law together before this game. Your child puts the steps of a bill in order, decides what happens at the forks in the path, and works out civics words from the article.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A history or civics text can describe a process. Find each step, in order, and the places where the path splits.",
+        "show": {"text": "Idea, bill, committee, vote, vote, President, law"}
+      },
+      {
+        "type": "order",
+        "say": "Put the steps in order for a bill that starts in the House and becomes a law.",
+        "items": [
+          {"text": "A representative drops the bill in the hopper."},
+          {"text": "A House committee studies the bill and votes."},
+          {"text": "The whole House debates and votes."},
+          {"text": "The Senate studies the bill and votes."},
+          {"text": "The President signs the bill."}
+        ],
+        "hints": [
+          "Which chamber does this bill start in?",
+          "Every chamber sends a bill to a committee before the whole chamber votes."
+        ],
+        "praise": "Yes. Two chambers, each with a committee, then the President."
+      },
+      {
+        "type": "choose",
+        "say": "The House and the Senate pass versions of the bill that differ by one word. What happens next?",
+        "options": [
+          {"text": "Members from both chambers agree on one version, and both chambers vote again."},
+          {"text": "The President picks the version he or she likes."},
+          {"text": "The bill becomes law anyway."}
+        ],
+        "answer": 0,
+        "hints": [
+          "What does the article say both chambers must pass?",
+          "Look for the conference committee in the section The other chamber."
+        ],
+        "praise": "Right. Both chambers must pass exactly the same words."
+      },
+      {
+        "type": "choose",
+        "say": "The President vetoes a bill. The House votes 300 to 135 to override, and the Senate votes 60 to 40. What happens?",
+        "options": [
+          {"text": "The bill becomes law, because both chambers had a majority."},
+          {"text": "The bill goes back to committee."},
+          {"text": "The veto stands, because the Senate did not reach two-thirds."}
+        ],
+        "answer": 2,
+        "hints": [
+          "An override takes two-thirds of both chambers. Is 60 out of 100 two-thirds?",
+          "Two-thirds of 100 is about 67."
+        ],
+        "praise": "Exactly. A majority is not enough to override."
+      },
+      {
+        "type": "sort",
+        "say": "Does the bill become a law, or does it die?",
+        "bins": [{"text": "Becomes law"}, {"text": "Bill dies"}],
+        "items": [
+          {"text": "The committee never votes on it.", "bin": 1},
+          {"text": "The President signs it.", "bin": 0},
+          {"text": "The President does nothing for ten days while Congress is in session.", "bin": 0},
+          {"text": "The President does nothing, and Congress adjourns during the ten days.", "bin": 1}
+        ],
+        "hints": [
+          "Find each situation in the article. Most are in The President decides.",
+          "A pocket veto happens when Congress is no longer in session."
+        ],
+        "praise": "Well sorted. You followed every fork in the path."
+      },
+      {
+        "type": "choose",
+        "say": "In the article, the bill goes to the floor. What does floor mean here?",
+        "options": [
+          {"text": "The ground of the Capitol building"},
+          {"text": "The whole House"},
+          {"text": "The lowest number of votes"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Does the everyday meaning make sense in that sentence?",
+          "Read the words right after floor in the article."
+        ],
+        "praise": "Yes. The text tells you: meaning the whole House."
+      },
+      {
+        "type": "choose",
+        "say": "The article says members can amend the bill. What does amend mean?",
+        "options": [
+          {"text": "Vote against it"},
+          {"text": "Change its wording"},
+          {"text": "Throw it away"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Look at the words right after amend the bill.",
+          "The text explains the word after a comma."
+        ],
+        "praise": "Right. The author put the meaning right after the word."
+      },
+      {
+        "type": "done",
+        "say": "You traced a bill all the way from an idea to a law, and read the words of government like a pro!",
+        "offscreen": "Ask your grown-up about something they wish were a law. Tell them the first three steps it would take."
+      }
+    ]
+  }
+}

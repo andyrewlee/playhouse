@@ -1,0 +1,114 @@
+{
+  "id": "g8-m10",
+  "number": 10,
+  "title": "The Pythagorean theorem",
+  "theme": "Build squares on the sides of right triangles and prove that a² + b² = c², prove and use the converse to test for right angles, find missing sides of right triangles in real problems, find lengths inside boxes, pyramids and cones, and find the distance between any two points on the coordinate plane.",
+  "lessons": ["g8-m10-l01", "g8-m10-l02", "g8-m10-l03", "g8-m10-l04", "g8-m10-l05"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g8-m10-check-01",
+      "prompt": "Say: 'A 25 foot ladder leans against a wall with its foot 7 feet from the wall. How high up the wall does it reach? Sketch it first.'",
+      "lookFor": "The ladder is the hypotenuse. 625 − 49 = 576, so it reaches 24 feet up. Your child marks the square corner where the wall meets the ground and subtracts because the hypotenuse is known.",
+      "ifNotYet": "Revisit g8-m10-l03. Before each problem, ask only 'Do I know c?' and say 'add' or 'subtract'. Lean a ruler against a wall and predict its height each day for a week, then ask again.",
+      "standards": ["8.G.B.7"],
+      "lessons": ["g8-m10-l03"]
+    },
+    {
+      "id": "g8-m10-check-02",
+      "prompt": "Hand your child four identical cardboard right triangles and a cardboard square whose side is the two legs together. Say: 'Use these to prove that a² + b² = c² for every right triangle.'",
+      "lookFor": "One arrangement leaves a tilted square of area c² uncovered; the other leaves squares of a² and b². The big square and the four triangles are the same both times, so the uncovered areas are equal. Your child says the argument works for any legs a and b.",
+      "ifNotYet": "Revisit g8-m10-l01. Do the two arrangements together and color the uncovered parts, asking 'What stayed the same?' Rebuild the puzzle and retell the proof once a day for a week, then ask again.",
+      "standards": ["8.G.B.6", "MP3"],
+      "lessons": ["g8-m10-l01"]
+    },
+    {
+      "id": "g8-m10-check-03",
+      "prompt": "Say: 'Find the distance between (−3, −6) and (5, 9).'",
+      "lookFor": "Across 5 − (−3) = 8, up 9 − (−6) = 15. 64 + 225 = 289, so the distance is 17. Your child draws or describes the right triangle and keeps the negative signs straight.",
+      "ifNotYet": "Revisit g8-m10-l05. Plot both points, color the two legs and count them before subtracting. Do one pair of points in different quadrants a day for a week, then ask again.",
+      "standards": ["8.G.B.8"],
+      "lessons": ["g8-m10-l05"]
+    },
+    {
+      "id": "g8-m10-check-04",
+      "prompt": "Say: 'Is a triangle with sides 16, 30 and 34 a right triangle? What about one with sides 10, 11 and 15? If it isn't right, is it acute or obtuse?'",
+      "lookFor": "256 + 900 = 1,156 = 34², so the first is a right triangle. For the second, 100 + 121 = 221 but 15² = 225; 225 is more, so it is obtuse. Your child squares the longest side by itself.",
+      "ifNotYet": "Revisit g8-m10-l02. Use a three-column table: 'a² + b²', 'c²', 'right, acute or obtuse', and build one set with straws. Test one set of lengths a day for a week, then ask again.",
+      "standards": ["8.G.B.6"],
+      "lessons": ["g8-m10-l02"]
+    },
+    {
+      "id": "g8-m10-check-05",
+      "prompt": "Say: 'A box is 8 inches long, 9 inches wide and 12 inches tall. What is the longest straight line that fits inside it? Will a 16 inch rod fit lying straight? An 18 inch rod?'",
+      "lookFor": "The bottom diagonal squared is 64 + 81 = 145. Then 145 + 144 = 289, so the longest line is 17 inches. The 16 inch rod fits and the 18 inch rod does not. Your child names the two right triangles (or adds all three squares).",
+      "ifNotYet": "Revisit g8-m10-l04. Use a real box and two strings, one across the bottom and one up through the box, and point to the square corner between them. Find one box diagonal a day for a week, then ask again.",
+      "standards": ["8.G.B.7", "MP4"],
+      "lessons": ["g8-m10-l04"]
+    },
+    {
+      "id": "g8-m10-check-06",
+      "prompt": "Say: 'A triangle has corners at (−4, −2), (8, −2) and (8, 3). Find the length of each side and the perimeter.'",
+      "lookFor": "The bottom side is 12 and the upright side is 5. The slanted side is across 12, up 5, so 144 + 25 = 169 and it is 13. The perimeter is 12 + 5 + 13 = 30.",
+      "ifNotYet": "Revisit g8-m10-l05. Plot the triangle, find the sides that line up by subtracting, and then use them as legs for the slanted side. Do one triangle on the grid a day for a week, then ask again.",
+      "standards": ["8.G.B.8", "MP1"],
+      "lessons": ["g8-m10-l05"]
+    },
+    {
+      "id": "g8-m10-check-07",
+      "prompt": "Say: 'On grid paper, draw a right triangle with legs of 3 and 5 along the grid lines. Draw the square on the hypotenuse and find its area by boxing it in. Check with a² + b².'",
+      "lookFor": "The box around the tilted square is 8 by 8, which is 64. The four corner triangles are 1/2 × 3 × 5 = 7.5 each, 30 in all. 64 − 30 = 34. Check: 9 + 25 = 34, so the hypotenuse is √34, about 5.8.",
+      "ifNotYet": "Revisit g8-m10-l01. Start with legs of 1 and 2, then 2 and 3, boxing in each tilted square and comparing with a² + b². Draw one a day for a week, then ask again.",
+      "standards": ["8.G.B.6"],
+      "lessons": ["g8-m10-l01"]
+    },
+    {
+      "id": "g8-m10-check-08",
+      "prompt": "Say: 'A rectangular gate is 6 feet wide and 4 feet tall. How long is a board running diagonally from one corner to the opposite corner? Give the exact answer and the answer to the nearest tenth. Between which two whole numbers is it?'",
+      "lookFor": "36 + 16 = 52, so √52, about 7.2 feet. It is between 7 and 8, because 49 and 64.",
+      "ifNotYet": "Revisit g8-m10-l03. Keep the list of perfect squares from 1 to 400 and estimate each square root before using the calculator. Find one diagonal a day for a week, then ask again.",
+      "standards": ["8.G.B.7", "MP6"],
+      "lessons": ["g8-m10-l03"]
+    },
+    {
+      "id": "g8-m10-check-09",
+      "prompt": "Say: 'A builder marks 9 feet along one wall and 12 feet along the other from a corner. The marks are 15.5 feet apart. Is the corner square? If not, is it too narrow or too wide? How do you know?'",
+      "lookFor": "For a square corner the marks would be 15 feet apart, because 81 + 144 = 225 = 15². 15.5 is longer, so the angle is more than 90 degrees: too wide.",
+      "ifNotYet": "Revisit g8-m10-l02. Do the 30, 40, 50 cm check on real corners at home, and open and close a door hinge to feel how a wider angle pushes the ends apart. Check one corner a day for a week, then ask again.",
+      "standards": ["8.G.B.6", "MP7"],
+      "lessons": ["g8-m10-l02"]
+    },
+    {
+      "id": "g8-m10-check-10",
+      "prompt": "Say: 'A square pyramid has a base 18 cm on each side and a slant height of 15 cm. How tall is it? Sketch the right triangle you use.'",
+      "lookFor": "The right triangle goes from the apex down to the center of the base and out to the middle of a base edge. The bottom leg is half of 18, which is 9, and the hypotenuse is the slant height, 15. 225 − 81 = 144, so the pyramid is 12 cm tall.",
+      "ifNotYet": "Revisit g8-m10-l04. Trace the hidden triangle on a paper pyramid and label the height, the half base and the slant height. Do one pyramid or cone a day for a week, then ask again.",
+      "standards": ["8.G.B.7"],
+      "lessons": ["g8-m10-l04"]
+    },
+    {
+      "id": "g8-m10-check-11",
+      "prompt": "Say: 'Which point is closer to (1, 1): (7, 9) or (−5, 4)? How much closer?'",
+      "lookFor": "(7, 9) is across 6, up 8, so 10 away. (−5, 4) is across 6, up 3, so √45, about 6.7 away. (−5, 4) is closer, by about 3.3 units.",
+      "ifNotYet": "Revisit g8-m10-l05. Plot all three points and draw both right triangles in different colors. Compare two distances from one point each day for a week, then ask again.",
+      "standards": ["8.G.B.8"],
+      "lessons": ["g8-m10-l05"]
+    },
+    {
+      "id": "g8-m10-check-m1",
+      "prompt": "Say: 'A triangle has corners A(−2, 1), B(4, 3) and C(2, 9). Find the length of each side. Is it a right triangle? If so, where is the right angle? Convince me.'",
+      "lookFor": "AB: across 6, up 2, so √40. BC: across 2, up 6, so √40. AC: across 4, up 8, so √80. 40 + 40 = 80, so by the converse it is a right triangle, with the right angle at B, across from the longest side AC. Does your child use the squared lengths for the converse instead of rounding first?",
+      "ifNotYet": "Revisit g8-m10-l05 and g8-m10-l02. For a week, plot one triangle a day on grid paper, find each side squared with the distance method, and then test the three squares with the converse. Then try the item again.",
+      "standards": ["8.G.B.8", "8.G.B.6", "MP3"],
+      "lessons": ["g8-m10-l05", "g8-m10-l02"]
+    },
+    {
+      "id": "g8-m10-check-m2",
+      "prompt": "Say: 'On a map grid where 1 unit is 4 meters, a drone takes off from the ground at (−1, −2). It flies in a straight line to the top of a pole that stands at (2, 2) and is 21 meters tall. How far does it fly?'",
+      "lookFor": "On the ground, the pole's base is across 3, up 4, so 5 units, which is 20 meters away. The flight is the hypotenuse of a standing right triangle with legs 20 m and 21 m: 400 + 441 = 841, so 29 meters. Does your child change units to meters before using the height?",
+      "ifNotYet": "Revisit g8-m10-l05 and g8-m10-l04. For a week, do one two-step problem a day: a distance on a map grid, changed to real units, then a height added with a second right triangle, sketching both triangles. Then try the item again.",
+      "standards": ["8.G.B.8", "8.G.B.7", "MP4"],
+      "lessons": ["g8-m10-l05", "g8-m10-l04"]
+    }
+  ]
+}

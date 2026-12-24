@@ -1,0 +1,159 @@
+{
+  "id": "g8-m06-l02",
+  "order": 2,
+  "title": "The graph of a function",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.F.A.1", "MP2"],
+  "objective": "Your child learns that the graph of a function is the set of all its ordered pairs (input, output), with inputs along the x-axis and outputs up the y-axis. They make a table from a rule and plot it, read outputs from a graph, decide whether a point is on a graph, and use the vertical line test to tell whether a graph shows y as a function of x.",
+  "objectiveChild": "I can graph a function from its ordered pairs, read inputs and outputs from a graph, and tell whether a graph shows a function.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Grid paper",
+    "A ruler",
+    "About 10 coins",
+    "A piece of string about 40 cm long",
+    "A key or metal washer",
+    "Tape",
+    "Index cards",
+    "A marker",
+    "Paper",
+    "A pencil",
+    "A calculator for checking"
+  ],
+  "vocabulary": [
+    {"word": "graph of a function", "meaning": "All the ordered pairs (input, output) of a function, drawn as points on a coordinate plane."},
+    {"word": "x-axis", "meaning": "The number line going across. On the graph of a function, the inputs are read here."},
+    {"word": "y-axis", "meaning": "The number line going up and down. On the graph of a function, the outputs are read here."},
+    {"word": "vertical line test", "meaning": "A check for a graph: if any up-and-down line touches the graph in two or more places, the graph is not a function."}
+  ],
+  "prerequisites": ["g8-m06-l01"],
+  "checks": [
+    {
+      "id": "g8-m06-l02-c1",
+      "prompt": "Say: 'The rule is y = 2x − 1. Make a table for the inputs −1, 0, 1, 2 and 3, and plot the graph. Is the point (5, 9) on the graph? Is (4, 8)?'",
+      "lookFor": "The outputs are −3, −1, 1, 3 and 5, and the points line up. (5, 9) is on the graph, because 2 × 5 − 1 = 9. (4, 8) is not, because 2 × 4 − 1 = 7, so the point on the graph above 4 is (4, 7).",
+      "ifNotYet": "Have your child say each point as a sentence: 'the input 4 gives the output ___'. Then check a point by putting its first number into the rule. Test two points a day for a week, then ask again.",
+      "standards": ["8.F.A.1", "MP2"],
+      "milestone": "All checks right on one day, with a reason for each answer."
+    },
+    {
+      "id": "g8-m06-l02-c2",
+      "prompt": "On grid paper, draw four graphs: a circle with center (0, 0) and radius 3; a U shape through (−2, 4), (−1, 1), (0, 0), (1, 1) and (2, 4); an up-and-down line through (2, 0); and a straight line through (0, 1) and (2, 5). Say: 'Which graphs show y as a function of x? Prove it.'",
+      "lookFor": "The U shape and the slanted line are functions: no up-and-down line touches them twice. The circle is not: the input 0 has the outputs 3 and −3. The up-and-down line is not: the input 2 has every output.",
+      "ifNotYet": "Slide a ruler held straight up and down across each graph from left to right, and stop whenever it touches two points at once. Name those two points. Test one graph a day for a week, then ask again.",
+      "standards": ["8.F.A.1"],
+      "milestone": "All checks right on one day, with a reason for each answer."
+    },
+    {
+      "id": "g8-m06-l02-c3",
+      "prompt": "Plot the points (0, 5), (0.5, 17), (1, 21), (1.5, 17) and (2, 5) and join them with a smooth curve. Say: 'This shows a ball's height in feet after it is thrown, against time in seconds. What does (1, 21) mean? The ball is 5 feet up at two different times. Is the graph still a function?'",
+      "lookFor": "(1, 21) means that 1 second after the throw the ball is 21 feet up. Yes, it is a function: each time has exactly one height. Two times sharing the height 5 feet is two inputs with the same output, which is allowed.",
+      "ifNotYet": "Point to each plotted point and have your child finish the sentence 'after ___ seconds, the ball is ___ feet up'. Then ask 'Could the ball be at two heights at the same moment?' Read one story graph a day for a week, then ask again.",
+      "standards": ["8.F.A.1", "MP2"],
+      "milestone": "All checks right on one day, with a reason for each answer."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m06-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The graph of a function",
+        "instructions_parent": "Your child fills in the tables and plots on the grids with a ruler. For problem 9 they read the ball graph above it: across counts by 0.25 seconds, up by 2 feet.",
+        "items": [
+          {"type": "problem", "text": "Make a table for y = 2x − 1 for the inputs −2, −1, 0, 1, 2 and 3, and plot the graph.", "answer": "none", "visual": [{"kind": "table", "rows": [["x", "−2", "−1", "0", "1", "2", "3"], ["y", "", "", "", "", "", ""]], "min_cell": 0.55}, {"kind": "coordinate", "size": 6, "min": -6}]},
+          {"type": "problem", "text": "Is (4, 7) on the graph of y = 2x − 1? Is (7, 4)?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Is (−3, −7) on the graph of y = 2x − 1?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Plot y = x² for the inputs −2, −1, 0, 1 and 2. Is it a function?", "answer": "lines", "lines": 1, "visual": [{"kind": "table", "rows": [["x", "−2", "−1", "0", "1", "2"], ["y", "", "", "", "", ""]], "min_cell": 0.55}, {"kind": "coordinate", "size": 5, "min": -5}]},
+          {"type": "problem", "text": "A graph has the points (2, 1), (2, 3) and (4, 5). Is it a function?", "answer": "lines", "lines": 1, "visual": {"kind": "coordinate", "size": 6, "points": [{"x": 2, "y": 1}, {"x": 2, "y": 3}, {"x": 4, "y": 5}]}},
+          {"type": "problem", "text": "A circle with center (0, 0) and radius 5. Is it a function? Name two points that prove it.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Hana's day bus pass costs $3 however many rides Hana takes. Its graph is a flat line through (0, 3) and (6, 3), rides across and dollars up. Is the cost a function of the number of rides?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Rashid's savings make a straight line through (0, 2), (1, 5), (2, 8) and (3, 11), weeks across and dollars up. How much has Rashid saved after 2 weeks? After how many weeks is it $11?", "answer": "box", "box_width": 1.6, "work": 0.5},
+          {"type": "info", "title": "The ball graph", "text": "The ball's height at each time after it is thrown. Its path is a smooth curve through these points.", "visual": {"kind": "coordinate", "size": 11, "x_step": 0.25, "y_step": 2, "x_label": "Seconds", "y_label": "Height in feet", "label_every": 2, "points": [{"x": 0, "y": 5}, {"x": 0.5, "y": 17}, {"x": 1, "y": 21}, {"x": 1.5, "y": 17}, {"x": 2, "y": 5}]}},
+          {"type": "problem", "text": "On the ball graph, what is the height after 1.5 seconds? At what two times is the ball 17 feet up?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Dev draws a U shape lying on its side, through (0, 0), (1, 1), (1, −1), (4, 2) and (4, −2), and says it is a function because it is a smooth curve. Is Dev right?", "answer": "lines", "lines": 2, "visual": {"kind": "coordinate", "size": 4, "min": -4, "points": [{"x": 0, "y": 0}, {"x": 1, "y": 1}, {"x": 1, "y": -1}, {"x": 4, "y": 2}, {"x": 4, "y": -2}], "segments": [{"x1": 0, "y1": 0, "x2": 1, "y2": 1}, {"x1": 1, "y1": 1, "x2": 4, "y2": 2}, {"x1": 0, "y1": 0, "x2": 1, "y2": -1}, {"x1": 1, "y1": -1, "x2": 4, "y2": -2}]}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "The graph of a function is all of its ordered pairs. Each input is read across on the x-axis and its output is read up on the y-axis.", "show": [{"text": "y = 2x + 1"}, {"text": "(0, 1), (1, 3), (2, 5), (3, 7)"}, {"text": "Plot every pair: that is the graph."}]},
+      {
+        "type": "choose",
+        "say": "Which point is on the graph of y = 2x + 1?",
+        "options": [{"text": "(9, 4)"}, {"text": "(4, 9)"}, {"text": "(4, 10)"}],
+        "answer": 1,
+        "hints": [
+          "The first number in each pair is the input. Put it into the rule.",
+          "Does 2 times the input, plus 1, give the second number?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which graph shows y as a function of x?",
+        "options": [{"text": "A U shape that opens upward, like y = x²"}, {"text": "A circle with its center at (0, 0)"}, {"text": "A straight up-and-down line through (2, 0)"}],
+        "answer": 0,
+        "hints": [
+          "Picture sliding an up-and-down line across each graph.",
+          "Which graph does that line never touch in two places at once?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Each set of points is a graph. Sort them: function or not?",
+        "bins": [{"text": "Function"}, {"text": "Not a function"}],
+        "items": [
+          {"text": "(−2, 4), (−1, 1), (0, 0), (1, 1), (2, 4)", "bin": 0},
+          {"text": "(1, 1), (1, −1), (4, 2), (4, −2)", "bin": 1},
+          {"text": "(3, 0), (3, 1), (3, 2), (3, 3)", "bin": 1},
+          {"text": "(0, 7), (1, 7), (2, 7), (3, 7)", "bin": 0}
+        ],
+        "hints": [
+          "Points with the same first number sit on one up-and-down line.",
+          "Do any two points share a first number but have different second numbers?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The graph of a function goes through the point (6, 2). What is the output when the input is 6?",
+        "options": [{"text": "6"}, {"text": "8"}, {"text": "2"}],
+        "answer": 2,
+        "hints": [
+          "In an ordered pair, which number is the input?",
+          "The output is the other number in the pair."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "The rule is y = 3x. The outputs for the inputs 0 to 5 are marked on this line. Which outputs are missing?",
+        "from": 0,
+        "to": 15,
+        "step": 3,
+        "missing": [6, 12],
+        "options": [6, 10, 12],
+        "hints": [
+          "Find the output for the input 2. Multiply it by 3.",
+          "Now find the output for the input 4 the same way."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A graph shows a ball's height against time. The ball is 5 feet up at 0 seconds and again at 2 seconds. Is the graph a function?",
+        "options": [{"text": "No. Two times share the same height."}, {"text": "Yes. Each time has exactly one height."}, {"text": "No. The graph is curved."}],
+        "answer": 1,
+        "hints": [
+          "Here time is the input. Could the ball be at two heights at one moment?",
+          "Is it allowed for two inputs to share one output?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You plotted functions, read their points and used the vertical line test.",
+        "offscreen": "Look at a weather app or a newspaper chart of temperature over a day. Is the temperature a function of the time? How can you tell from the graph?"
+      }
+    ]
+  }
+}

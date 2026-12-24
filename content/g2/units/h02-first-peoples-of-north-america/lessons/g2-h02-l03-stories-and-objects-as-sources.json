@@ -1,0 +1,77 @@
+{
+  "id": "g2-h02-l03",
+  "order": 3,
+  "title": "Stories and objects as sources",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.His.9.K-2", "D2.His.12.K-2"],
+  "objective": "Your child wonders about a picture that stands for a whole year, sorts four kinds of family sources and draws year pictures of their own. They name different kinds of historical sources and ask useful questions about one.",
+  "objectiveChild": "I can name kinds of sources that tell about the past, and ask good questions about them.",
+  "durationMin": 25,
+  "sessions": 3,
+  "materials": [
+    "A drawing of stars falling around a tent shape",
+    "An object, a picture and something written from one family event",
+    "Someone who can tell about that event",
+    "Paper squares and crayons",
+    "A tray of sand or dry oats and 5 small things",
+    "Slips of paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "source", "meaning": "Something that tells us about the past." },
+    { "word": "oral tradition", "meaning": "History kept in stories and songs that people tell and pass on." },
+    { "word": "winter count", "meaning": "A Lakota history that keeps one picture for each year." },
+    { "word": "archaeologist", "meaning": "A scientist who studies old places and the things people left there." }
+  ],
+  "prerequisites": ["g2-h02-l02"],
+  "checks": [
+    {
+      "id": "g2-h02-l03-c1",
+      "prompt": "Say: 'You want to know what our town was like a hundred years ago. Tell me three different kinds of sources you could look for.'",
+      "lookFor": "Three different kinds, such as an old photo, a newspaper, a tool or building, and a story from an old neighbor.",
+      "ifNotYet": "Go back to the four family things. Name each one's kind, then hunt around the house for another of the same kind.",
+      "standards": ["D2.His.9.K-2"],
+      "milestone": "Names different kinds of historical sources."
+    },
+    {
+      "id": "g2-h02-l03-c2",
+      "prompt": "Say: 'This is one thing found at Ozette, the village under the mud: a wooden comb. Ask me three questions about it that could help us learn about the people there.'",
+      "lookFor": "Questions about who made or used it, how, why or when, tied to life in the village or to the slide.",
+      "ifNotYet": "Give the starters who, how and why on cards. Each day pull an object from a drawer and ask one question with each card.",
+      "standards": ["D2.His.12.K-2"],
+      "milestone": "Asks questions about a source that would help explain a past event."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-h02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Stories and objects as sources",
+        "instructions_parent": "Put the passage and year pictures away first. In 6, a good question can't be answered just by looking at the key. In 8, the missing thing matters as much as the drawing.",
+        "items": [
+          { "type": "problem", "text": "What is a source?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Name three different kinds of sources.", "answer": "lines", "lines": 2 },
+          { "type": "choice", "text": "What did a Lakota winter count use to stand for each year?", "choices": ["one picture", "a long letter", "a song"] },
+          { "type": "problem", "text": "How did the Makah know about the great slide before anyone dug at Ozette?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name two things found under the mud. What does one of them tell us?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "You find an old key in a garden. Write two good questions about it.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Your grandpa tells you that snow once covered the door of his house. What other source could help you find out more?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Draw one picture to stand for this whole year in your life. Write one thing it doesn't show.", "answer": "space", "space": 2.0 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "The past leaves clues: things, pictures, writing and stories.", "show": [{ "picture": "star" }, { "picture": "book" }, { "picture": "bowl" }] },
+      { "type": "place", "say": "What kind of source is each one?", "items": [{ "text": "a clay pot" }, { "text": "a letter" }, { "text": "a story Grandma tells" }], "spots": [{ "text": "writing" }, { "text": "spoken" }, { "text": "object" }], "answer": [2, 0, 1], "hints": ["Which one can you hold but not read?", "You hear one of them. You read another."] },
+      { "type": "choose", "say": "What did each picture on a Lakota winter count stand for?", "options": [{ "text": "one day" }, { "text": "one person" }, { "text": "one year" }], "answer": 2, "hints": ["How often does winter come?", "Each winter got one new picture."] },
+      { "type": "choose", "say": "Makah people told of a great slide long ago. Then a storm uncovered houses under the mud. What does that show?", "options": [{ "text": "The story kept a true fact" }, { "text": "The story was made up" }, { "text": "Nobody ever lived there" }], "answer": 0, "hints": ["Did the story and the objects agree?", "The story said mud covered houses. What did people find?"] },
+      { "type": "choose", "say": "You find an old shoe in a wall. Which question helps you learn about the past?", "options": [{ "text": "Do I like brown?" }, { "text": "Who wore it, and why is it here?" }, { "text": "Can I throw it?" }], "answer": 1, "hints": ["Which question is about the people?", "Good history questions ask who, when, how or why."] },
+      { "type": "choose", "say": "An old photo shows a girl on a horse. What can't the photo tell you?", "options": [{ "text": "if the horse had a saddle" }, { "text": "if the girl wore a hat" }, { "text": "what she was thinking" }], "answer": 2, "hints": ["What can you see with your eyes?", "Thoughts don't show in a picture. You'd need her words."] },
+      { "type": "sort", "say": "Could this be a source about your last birthday?", "bins": [{ "text": "Yes" }, { "text": "No" }], "items": [{ "text": "a card you got", "bin": 0 }, { "text": "a candle from the cake", "bin": 0 }, { "text": "next year's calendar", "bin": 1 }, { "text": "your cousin's story of it", "bin": 0 }], "hints": ["Does it come from that day, or from someone who was there?", "Something from next year can't tell about last year."] },
+      { "type": "done", "say": "You ask questions like a historian!", "offscreen": "Pick up an old thing at home. Ask someone three questions about it." }
+    ]
+  }
+}

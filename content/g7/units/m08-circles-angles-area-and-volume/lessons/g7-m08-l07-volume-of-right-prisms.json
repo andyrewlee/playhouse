@@ -1,0 +1,156 @@
+{
+  "id": "g7-m08-l07",
+  "order": 7,
+  "title": "Volume of right prisms",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.G.B.6", "MP4"],
+  "objective": "Your child uses V = B × h, the area of the base times the height of the prism, to find the volume of any right prism: boxes, triangular prisms, prisms with trapezoid or L-shaped bases, and prisms with fraction and decimal measurements. They work backward from a volume to a missing height, convert cubic centimeters to liters, and decide in real problems whether a job needs volume (filling) or surface area (covering), sometimes both.",
+  "objectiveChild": "I can find the volume of any right prism by multiplying the area of its base by its height, and tell when a problem needs volume or surface area.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A small box with straight sides, such as a tea box or a small food storage box",
+    "About 30 dice, sugar cubes or building blocks of the same size",
+    "A rectangular block of cheese, a stick of butter or a kitchen sponge",
+    "A knife and a cutting board",
+    "A loaf pan or food storage box with straight sides",
+    "A measuring jug marked in milliliters",
+    "A ruler marked in centimeters",
+    "Grid paper",
+    "Paper and a pencil",
+    "A calculator"
+  ],
+  "vocabulary": [
+    {"word": "volume", "meaning": "How much space a solid takes up or holds, measured in cubic units."},
+    {"word": "base area (B)", "meaning": "The area of one base of a prism, in square units."},
+    {"word": "height of a prism", "meaning": "The distance between the two bases, measured straight across. For a prism lying on its side, it is the length."},
+    {"word": "cubic unit", "meaning": "A cube with edges 1 unit long, used to measure volume, such as a cubic centimeter."},
+    {"word": "liter", "meaning": "A unit of volume for liquids. 1 liter is 1,000 cubic centimeters."}
+  ],
+  "prerequisites": ["g7-m08-l06", "g6-m11-l06"],
+  "checks": [
+    {
+      "id": "g7-m08-l07-c1",
+      "prompt": "Say: 'A tent is a triangular prism. Its triangle ends have a base of 8 feet and a height of 6 feet, and it is 10 feet long. How much space is inside?'",
+      "lookFor": "240 cubic feet. B = 1/2 × 8 × 6 = 24 square feet, and V = 24 × 10 = 240. Your child takes half for the triangle and writes cubic units.",
+      "ifNotYet": "Build a box of blocks 4 by 3 by 2, then ask 'If we cut it in half along a diagonal, how many blocks would each half hold?' Then do the same with the tent's numbers. Do one prism a day for a week, then ask again.",
+      "standards": ["7.G.B.6", "MP4"],
+      "milestone": "Both checks right on one day, with the base area found first and cubic units."
+    },
+    {
+      "id": "g7-m08-l07-c2",
+      "prompt": "Say: 'A water trough is a prism with trapezoid ends. Each end has parallel sides of 20 cm and 40 cm and a depth of 15 cm, and the trough is 120 cm long. How many liters of water does it hold when full?'",
+      "lookFor": "B = (20 + 40) ÷ 2 × 15 = 450 square cm. V = 450 × 120 = 54,000 cubic cm, which is 54 liters.",
+      "ifNotYet": "Sketch the trough and shade one end: 'This shaded shape is the base. Find its area first.' Then stack it 120 times by multiplying. Practice 1,000 cubic cm = 1 liter with a 10 by 10 by 10 sketch. Do one problem a day for a week, then ask again.",
+      "standards": ["7.G.B.6"],
+      "milestone": "Both checks right on one day, with the base area found first and cubic units."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m08-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Volume of right prisms",
+        "instructions_parent": "Your child sketches each prism in the work space, shades the base, finds the base area B first, and writes the volume in the box with cubic units.",
+        "items": [
+          {"type": "problem", "text": "A box is 8 cm long, 5 cm wide and 3 cm tall. Find its volume.", "answer": "box", "work": 0.5, "box_width": 2.0},
+          {"type": "problem", "text": "A wooden doorstop is a triangular prism. Its triangle ends are right triangles with legs of 5 cm and 8 cm, and it is 12 cm long. Find its volume.", "answer": "box", "work": 0.7, "box_width": 2.0},
+          {"type": "problem", "text": "A triangular prism has triangle bases with a base of 10 in and a height of 6 in, and it is 7 in long. Find its volume.", "answer": "box", "work": 0.7, "box_width": 2.0},
+          {"type": "problem", "text": "A prism has trapezoid bases with parallel sides of 4 m and 10 m and a height of 4 m. It is 10 m long. Find its volume.", "answer": "box", "work": 0.7, "box_width": 2.0},
+          {"type": "problem", "text": "Thandiwe's raised garden bed has an L-shaped base: a 10 ft by 8 ft rectangle with a 4 ft by 3 ft corner cut out. It is 1 1/2 ft deep. How much soil fills it?", "answer": "box", "work": 0.8, "box_width": 2.0},
+          {"type": "problem", "text": "A cube has edges of 1.5 m. Find its volume.", "answer": "box", "work": 0.5, "box_width": 2.0},
+          {"type": "problem", "text": "Rafael's planter box is 3 ft long, 1 1/2 ft wide and 1 1/3 ft deep. Soil comes in bags of 1 1/2 cubic feet. How many bags does Rafael need?", "answer": "box", "work": 0.8, "box_width": 2.0},
+          {"type": "problem", "text": "A water trough on Bao's family farm has trapezoid ends with parallel sides of 30 cm and 50 cm and a depth of 20 cm. It is 150 cm long. How many liters does it hold?", "answer": "box", "work": 0.8, "box_width": 2.0},
+          {"type": "problem", "text": "A triangular prism has a volume of 360 cubic cm and a base area of 24 square cm. How long is it?", "answer": "box", "work": 0.5, "box_width": 2.0},
+          {"type": "problem", "text": "Nadia has a box 12 in long, 10 in wide and 4 in tall. Find its volume and its surface area. Which one tells you how much tissue paper lines the inside of the bottom and sides, if the box has no lid?", "answer": "lines", "lines": 2, "work": 0.9}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Every right prism is a stack of layers the shape of its base. Its volume is the area of the base times the height.", "show": [{"text": "V = B × h"}, {"text": "B = area of the base"}]},
+      {
+        "type": "equation",
+        "say": "A prism's base has an area of 12 square centimeters, and the prism is 10 centimeters tall. What is its volume in cubic centimeters?",
+        "a": 12,
+        "b": 10,
+        "op": "×",
+        "options": [22, 120, 240],
+        "answer": 120,
+        "hints": [
+          "Each layer holds as many cubes as the base area. How many layers are there?",
+          "Multiply the base area by the height."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A triangular prism has triangle ends with a base of 8 centimeters and a height of 5 centimeters, and it is 9 centimeters long. What is its volume?",
+        "options": [{"text": "180 cubic centimeters"}, {"text": "360 cubic centimeters"}, {"text": "22 cubic centimeters"}],
+        "answer": 0,
+        "hints": [
+          "First find the area of one triangle end. Is it base times height, or half of that?",
+          "The triangle is half of 8 × 5. Multiply that area by the length of 9."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A prism has trapezoid bases with parallel sides of 4 and 10 units and a height of 4 units. The prism is 10 units long. What is its volume?",
+        "options": [{"text": "560 cubic units"}, {"text": "140 cubic units"}, {"text": "280 cubic units"}],
+        "answer": 2,
+        "hints": [
+          "Find the area of the trapezoid base first. What is the average of the parallel sides?",
+          "The base is the average of 4 and 10, times 4. Then multiply by the length."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A prism has a volume of 360 cubic inches and a base area of 24 square inches. How tall is it, in inches?",
+        "a": 24,
+        "b": 15,
+        "op": "×",
+        "unknown": "b",
+        "options": [12, 15, 336],
+        "answer": 15,
+        "hints": [
+          "V = B × h. What number times 24 makes 360?",
+          "Divide the volume by the base area."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A box is 2.5 meters long, 2 meters wide and 1.2 meters tall. What is its volume?",
+        "options": [{"text": "5.7 cubic meters"}, {"text": "6 cubic meters"}, {"text": "60 cubic meters"}],
+        "answer": 1,
+        "hints": [
+          "Volume multiplies the three measurements. Is 5.7 what you get by adding or by multiplying?",
+          "Find 2.5 × 2 first, then multiply by 1.2."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Does each job need volume or surface area?",
+        "bins": [{"text": "volume: filling the inside"}, {"text": "surface area: covering the outside"}],
+        "items": [
+          {"text": "soil to fill a planter", "bin": 0},
+          {"text": "water in a trough", "bin": 0},
+          {"text": "packing peanuts to fill a crate", "bin": 0},
+          {"text": "paint for a toy chest", "bin": 1},
+          {"text": "plastic wrap around a box", "bin": 1},
+          {"text": "cardboard to make a cereal box", "bin": 1}
+        ],
+        "hints": [
+          "Is the job about the space inside the solid or the skin around it?",
+          "Filling uses cubic units. Painting, wrapping and making the box cover faces."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found volumes of all kinds of right prisms with V = B × h, worked backward to a height, and chose between volume and surface area.",
+        "offscreen": "Find a box or a container at home. Measure it, work out its volume in cubic centimeters, and change it to liters. Then fill it with water from a measuring jug to check, if it can hold water."
+      }
+    ]
+  }
+}

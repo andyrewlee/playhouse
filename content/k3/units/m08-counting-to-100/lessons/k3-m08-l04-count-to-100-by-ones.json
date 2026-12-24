@@ -1,0 +1,242 @@
+{
+  "id": "k3-m08-l04",
+  "order": 4,
+  "title": "Count to 100 by ones",
+  "strand": "math",
+  "domain": "Math",
+  "week": 26,
+  "standards": ["K.CC.A.1"],
+  "objective": "Your child counts aloud by ones from 1 to 100, getting across every decade change (29 to 30, 39 to 40 ... 99 to 100) on their own, using counting by tens and the hundred chart as supports.",
+  "objectiveChild": "I can count by ones all the way to 100.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Hundred chart",
+    "A small toy to be the elevator",
+    "About 40 dried beans",
+    "A cup and a bowl",
+    "A kitchen timer or phone timer",
+    "A sticky note",
+    "Long piece of yarn",
+    "Cereal rings or penne pasta",
+    "9 large beads or buttons"
+  ],
+  "manipulatives": ["k3-pr-hundred-chart", "k3-pr-ten-sticks"],
+  "vocabulary": [
+    {
+      "word": "decade",
+      "meaning": "A group of ten numbers that share a ten-word, like the forties: 40 to 49."
+    },
+    {"word": "one hundred", "meaning": "The number after 99. Ten tens."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m08-l04-c1",
+      "prompt": "'Count to 100 for me.'",
+      "lookFor": "1 to 100 in order",
+      "ifNotYet": "Count to 100 a little every day: 1 to 50 one day, 50 to 100 the next. Keep going with the next lesson; counting on from any number will build the same skill.",
+      "standards": ["K.CC.A.1"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m08-l04-c2",
+      "prompt": "'What comes after 39?'",
+      "lookFor": "40",
+      "ifNotYet": "Count to 100 a little every day: 1 to 50 one day, 50 to 100 the next. Keep going with the next lesson; counting on from any number will build the same skill.",
+      "standards": ["K.CC.A.1"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m08-l04-c3",
+      "prompt": "'Start at 76 and count to 82.'",
+      "lookFor": "77, 78, 79, 80, 81, 82",
+      "ifNotYet": "Count to 100 a little every day: 1 to 50 one day, 50 to 100 the next. Keep going with the next lesson; counting on from any number will build the same skill.",
+      "standards": ["K.CC.A.1"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m08-l04-c4",
+      "prompt": "'What comes after 99?'",
+      "lookFor": "100",
+      "ifNotYet": "Count to 100 a little every day: 1 to 50 one day, 50 to 100 the next. Keep going with the next lesson; counting on from any number will build the same skill.",
+      "standards": ["K.CC.A.1"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m08-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Crossing the Tens",
+        "instructions_parent": "Read each line to your child. They count aloud from the first number and write the missing one. They may look at the hundred chart to see how to write it.",
+        "items": [
+          {
+            "type": "missing-number",
+            "sequence": [28, 29, null, 31],
+            "prompt": "Write the missing number."
+          },
+          {
+            "type": "missing-number",
+            "sequence": [48, 49, null, 51],
+            "prompt": "Write the missing number."
+          },
+          {
+            "type": "missing-number",
+            "sequence": [67, 68, 69, null],
+            "prompt": "Write the missing number."
+          },
+          {
+            "type": "missing-number",
+            "sequence": [88, null, 90, 91],
+            "prompt": "Write the missing number."
+          },
+          {
+            "type": "missing-number",
+            "sequence": [97, 98, 99, null],
+            "prompt": "The biggest one! Write the missing number."
+          },
+          {"type": "draw-box", "prompt": "Draw something you could count 100 of.", "lines": 0}
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-hundred-chart", "k3-pr-ten-sticks"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "number-line",
+        "say": "We're crossing to a new ten. Which number is missing?",
+        "from": 38,
+        "to": 41,
+        "missing": [40],
+        "options": [39, 40, 41],
+        "hints": [
+          "Point to each number and count along out loud. What do you say in the gap?",
+          "What comes just after 39? Say 39, then the next number."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "We're crossing to a new ten. Which number is missing?",
+        "from": 58,
+        "to": 61,
+        "missing": [59],
+        "options": [58, 59, 60],
+        "hints": [
+          "Point to each number and count along out loud. What do you say in the gap?",
+          "What comes just after 58? Say 58, then the next number."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "We're crossing to a new ten. Which number is missing?",
+        "from": 78,
+        "to": 81,
+        "missing": [80],
+        "options": [79, 80, 81],
+        "hints": [
+          "Point to each number and count along out loud. What do you say in the gap?",
+          "What comes just after 79? Say 79, then the next number."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "We're crossing to a new ten. Which number is missing?",
+        "from": 97,
+        "to": 100,
+        "missing": [100],
+        "options": [99, 100, 101],
+        "hints": [
+          "Point to each number and count along out loud. What do you say in the gap?",
+          "What comes just after 99? Say 99, then the next number."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "We're crossing to a new ten. Which number is missing?",
+        "from": 68,
+        "to": 71,
+        "missing": [70],
+        "options": [69, 70, 71],
+        "hints": [
+          "Point to each number and count along out loud. What do you say in the gap?",
+          "What comes just after 69? Say 69, then the next number."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Hop forward on the number line. Where do you land? Start on 47. Hop 3 forward.",
+        "from": 40,
+        "to": 50,
+        "missing": [50],
+        "options": [48, 49, 50],
+        "hints": [
+          "Put your finger on 47. Don't count 47 again. Hop forward one space at a time. How many hops will you make?",
+          "Count the hops out loud as you go: one, two... Which number are you on after 3 hops?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Start on 68. Hop 2 forward.",
+        "from": 60,
+        "to": 70,
+        "missing": [70],
+        "options": [68, 69, 70],
+        "hints": [
+          "Put your finger on 68. Don't count 68 again. Hop forward one space at a time. How many hops will you make?",
+          "Count the hops out loud as you go: one, two... Which number are you on after 2 hops?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Start on 95. Hop 5 forward.",
+        "from": 90,
+        "to": 100,
+        "missing": [100],
+        "options": [98, 99, 100],
+        "hints": [
+          "Put your finger on 95. Don't count 95 again. Hop forward one space at a time. How many hops will you make?",
+          "Count the hops out loud as you go: one, two... Which number are you on after 5 hops?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What number comes next? What comes after 49?",
+        "options": [{"numeral": 40}, {"numeral": 410}, {"numeral": 50}],
+        "answer": 2,
+        "hints": [
+          "Look at the last digit. Is it a 9? Then a new ten comes next.",
+          "Count by tens until you pass the number. Which ten-word comes right after it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What comes after 89?",
+        "options": [{"numeral": 90}, {"numeral": 80}, {"numeral": 99}],
+        "answer": 0,
+        "hints": [
+          "Look at the last digit. Is it a 9? Then a new ten comes next.",
+          "Count by tens until you pass the number. Which ten-word comes right after it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What comes after 99?",
+        "options": [{"numeral": 910}, {"numeral": 100}, {"numeral": 90}],
+        "answer": 1,
+        "hints": [
+          "Look at the last digit. Is it a 9? Then a new ten comes next.",
+          "Count by tens until you pass the number. Which ten-word comes right after it?"
+        ]
+      },
+      {"type": "say-aloud", "say": "Record your counting! Count from 1 to 50."},
+      {"type": "say-aloud", "say": "Count from 50 to 100."},
+      {"type": "say-aloud", "say": "Count from 85 to 100 as fast as a race car."},
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Hundred Steps: Walk together, counting each step out loud to 100. At every ten, do something silly (spin, clap, hop). Where did you end up after 100 steps?"
+      }
+    ]
+  }
+}

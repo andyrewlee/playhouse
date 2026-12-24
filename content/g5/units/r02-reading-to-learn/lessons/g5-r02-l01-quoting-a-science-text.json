@@ -1,0 +1,184 @@
+{
+  "id": "g5-r02-l01",
+  "order": 1,
+  "title": "Quoting a science text to explain and infer",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.5.1", "RI.5.10"],
+  "objective": "Your child quotes a science article accurately, word for word and inside quotation marks, to explain what it says outright and to support inferences it only hints at. They read a grade 5 article about monarch butterflies, taking turns with you, and read one part of it on their own.",
+  "objectiveChild": "I can quote a science text's exact words to explain what it says and to prove what I infer.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The article Monarchs: The Long Flight, printed in large type",
+    "A cereal box, cracker box or juice carton with a sentence printed on it",
+    "12 index cards",
+    "Sticky notes in two colors",
+    "A highlighter",
+    "A sheet of paper",
+    "A pencil",
+    "A timer"
+  ],
+  "vocabulary": [
+    {"word": "quote", "meaning": "To copy an author's exact words, inside quotation marks, to show where your idea comes from."},
+    {"word": "accurate", "meaning": "Exactly right, with no words changed, added or left out."},
+    {"word": "explicit", "meaning": "Said outright in the words of the text."},
+    {"word": "inference", "meaning": "An idea you work out from clues in the text and what you already know, which the text does not say outright."},
+    {"word": "migration", "meaning": "A long trip that animals make every year from one place to another and back."},
+    {"word": "generation", "meaning": "All the animals or people born at about the same time, such as parents, then children, then grandchildren."}
+  ],
+  "prerequisites": ["g5-r01-l01", "g4-r02-l01"],
+  "checks": [
+    {
+      "id": "g5-r02-l01-c1",
+      "prompt": "Ask: 'Why do birds stay away from monarchs? Answer with a quote from the article.'",
+      "lookFor": "Your child quotes word for word: \"A bird that eats a monarch usually gets sick and spits it out,\" or \"Many will not touch an orange and black butterfly again,\" and explains that the milkweed poison in the butterfly's body makes birds sick.",
+      "ifNotYet": "Look at the headings together and ask which part would tell about birds. Have your child put a finger under each word as they copy the sentence onto a card, then check the card against the page.",
+      "standards": ["RI.5.1"],
+      "milestone": "Quotes an information text accurately to explain what it says outright."
+    },
+    {
+      "id": "g5-r02-l01-c2",
+      "prompt": "Ask: 'The monarchs that fly south in the fall have never been to Mexico. How do you think they find it? Prove your inference with quotes.'",
+      "lookFor": "An inference such as: they are born knowing the way and use the sun to steer. Quotes: \"Not one of them has ever seen the forests in Mexico\" and \"monarchs use the sun as a compass.\" Both quotes are word for word.",
+      "ifNotYet": "Ask 'Could their parents show them? Find the sentence that says who has made the trip.' Then 'Which part tells how they find their way?' Put the two quotes side by side and ask the question again.",
+      "standards": ["RI.5.1"],
+      "milestone": "Quotes accurately to support an inference."
+    },
+    {
+      "id": "g5-r02-l01-c3",
+      "prompt": "Ask your child to read the part called The Great-Great-Grandchildren aloud on their own, then tell you what it says.",
+      "lookFor": "Reads with help on no more than two or three words, and explains that summer monarchs live a few weeks while the fall monarchs live months and fly south, and their great-grandchildren finish the trip north.",
+      "ifNotYet": "Take turns reading paragraphs of a science text every day this week, then try again with this part.",
+      "standards": ["RI.5.10"],
+      "milestone": "Reads a grade 5 science text proficiently on their own."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-r02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Quoting a science text to explain and infer",
+        "instructions_parent": "Reread the article together, with your child reading Finding the Way and A Winter Crowd alone. Then read each task aloud. Your child writes quotes inside quotation marks, copied word for word from the article.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Quote the sentence that tells how far some monarchs travel.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Quote the sentence that tells what a chrysalis is.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Kofi copied this quote into his science report: \"Milkweed is the main plant a monarch caterpillar eats.\" Is it accurate? Fix it.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Quote the sentence that shows scientists don't know everything about how monarchs find their way.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why do monarchs crowd onto fir trees in such big numbers? Give an inference and one quote.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Mei's family drives to a park to watch monarchs, but the day turns cloudy. Why might a cloudy day be harder for a monarch? Give an inference and a quote.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Mei's cousin says, \"The monarchs that leave Mexico in spring fly all the way to Canada.\" Is that right? Prove it with a quote.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A town plans to mow every patch of milkweed along its roads. What would happen to monarchs there? Give an inference and two quotes.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Monarchs: The Long Flight together before this game. Your child picks accurate quotes, tells what the article says outright from what they infer, and chooses quotes that support inferences.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A quote is the author's exact words inside quotation marks. You can quote to show what a text says outright, and to prove what you infer.",
+        "show": {"text": "\"Milkweed is the only plant a monarch caterpillar will eat.\""}
+      },
+      {
+        "type": "choose",
+        "say": "Which of these is an accurate quote from the article?",
+        "options": [
+          {"text": "\"Monarch caterpillars only like to eat milkweed plants.\""},
+          {"text": "\"Milkweed is the main plant a monarch caterpillar eats.\""},
+          {"text": "\"Milkweed is the only plant a monarch caterpillar will eat.\""}
+        ],
+        "answer": 2,
+        "hints": [
+          "An accurate quote has the author's exact words. Find the sentence about milkweed in A Picky Eater.",
+          "Check each choice word by word against that sentence. Which choice changes nothing?"
+        ],
+        "praise": "Yes. Every word matches the article, so the quote is accurate."
+      },
+      {
+        "type": "choose",
+        "say": "The article tells outright why birds stay away from monarchs. Which quote shows it?",
+        "options": [
+          {"text": "\"A bird that eats a monarch usually gets sick and spits it out.\""},
+          {"text": "\"Millions of orange and black monarch butterflies begin flying south.\""},
+          {"text": "\"Scientists are still studying this question.\""}
+        ],
+        "answer": 0,
+        "hints": [
+          "Which quote is about birds at all?",
+          "Look for the quote that tells what happens to a bird after it eats a monarch."
+        ],
+        "praise": "Right. That sentence says it outright, so the quote proves it."
+      },
+      {
+        "type": "choose",
+        "say": "What can you infer about how the fall monarchs find their way to Mexico?",
+        "options": [
+          {"text": "Their parents lead them there."},
+          {"text": "They are born knowing the way, and they use the sun to steer."},
+          {"text": "They follow a map they learned the summer before."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Has any of them made the trip before? Find the sentence that starts 'Not one of them'.",
+          "Now read Finding the Way. What do monarchs use as a compass?"
+        ],
+        "praise": "Yes. You put two clues together to make an inference the article never states."
+      },
+      {
+        "type": "choose",
+        "say": "Which quote best supports this inference: a monarch's bright orange color is a warning to birds?",
+        "options": [
+          {"text": "\"They do not lay eggs right away.\""},
+          {"text": "\"Thousands of butterflies can cover a single tree.\""},
+          {"text": "\"Many will not touch an orange and black butterfly again.\""}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which quote talks about the colors and about birds?",
+          "If birds remember the colors and stay away, the colors work like a warning. Which quote says that?"
+        ],
+        "praise": "Good choice. That quote holds up the inference."
+      },
+      {
+        "type": "sort",
+        "say": "Does the article say it outright, or is it an inference?",
+        "bins": [{"text": "Said outright"}, {"text": "Inference"}],
+        "items": [
+          {"text": "Monarch caterpillars eat milkweed.", "bin": 0},
+          {"text": "Most monarchs live only two to six weeks as butterflies.", "bin": 0},
+          {"text": "Without milkweed, there would be no monarchs.", "bin": 1},
+          {"text": "Cloudy days may make the trip harder for monarchs.", "bin": 1}
+        ],
+        "hints": [
+          "Can you find the exact words in the article? If yes, it is said outright.",
+          "The article never says 'there would be no monarchs.' What clues lead you there?"
+        ],
+        "praise": "Nice sorting. You checked each idea against the words on the page."
+      },
+      {
+        "type": "choose",
+        "say": "Why might the fall monarchs live so much longer than summer monarchs? Which pair of quotes helps you infer it?",
+        "options": [
+          {"text": "\"They do not lay eggs right away\" and \"they use very little energy during the long winter.\""},
+          {"text": "\"Milkweed has a bitter poison in its sap\" and \"Birds learn quickly.\""},
+          {"text": "\"A monarch's life begins as a tiny egg\" and \"a butterfly comes out.\""}
+        ],
+        "answer": 0,
+        "hints": [
+          "What do the fall monarchs do differently from summer monarchs?",
+          "Look in The Great-Great-Grandchildren and A Winter Crowd for clues about saving energy."
+        ],
+        "praise": "Yes. Two quotes pointing the same way make a strong inference."
+      },
+      {
+        "type": "done",
+        "say": "You quoted accurately to explain and to infer!",
+        "offscreen": "Find a fact on a food package or a sign at home. Quote it to your grown-up word for word, then tell one thing you can infer from it."
+      }
+    ]
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "id": "g6-h02-l02",
+  "order": 2,
+  "title": "The first written laws",
+  "strand": "history",
+  "domain": "Civics",
+  "standards": ["D2.Civ.3.6-8", "D2.His.13.6-8"],
+  "objective": "Your child reads cases from Hammurabi's laws, explains what written laws were for and whom they protected, and judges how useful a king's monument is for answering different questions.",
+  "objectiveChild": "I can explain why laws were written down, and say what an old law can and can't tell us.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "6 index cards",
+    "Three colored pencils",
+    "Paper and a pencil",
+    "A timer",
+    "Thick paper or cardboard and a marker"
+  ],
+  "vocabulary": [
+    { "word": "Hammurabi", "meaning": "King of Babylon, who had a famous set of laws carved in stone about 1750 BCE." },
+    { "word": "stele", "meaning": "A tall standing stone with writing or pictures carved on it." },
+    { "word": "creditor", "meaning": "Someone to whom a person owes money or goods." },
+    { "word": "purpose", "meaning": "What the maker of a source wanted it to do." },
+    { "word": "penalty", "meaning": "What happens to a person who breaks a rule." }
+  ],
+  "prerequisites": ["g6-h02-l01"],
+  "checks": [
+    {
+      "id": "g6-h02-l02-c1",
+      "prompt": "Say: 'Pick one of Hammurabi's laws. What problem was it meant to solve, whom did it help, and whom did it leave out or treat as worth less?'",
+      "lookFor": "Names a real law and its purpose, such as the storm law helping farmers in debt, and can point to unequal treatment, such as lower penalties for hurting enslaved people.",
+      "ifNotYet": "Take one rule from home and ask the same three questions. Then go back to the storm card and the eye card.",
+      "standards": ["D2.Civ.3.6-8"],
+      "milestone": "Explains the origin, purpose and effect of a law."
+    },
+    {
+      "id": "g6-h02-l02-c2",
+      "prompt": "Say: 'A king's stone says, I made the land peaceful. Who made this source, when and why? What is it good evidence for, and what is it poor evidence for?'",
+      "lookFor": "The king had it made to praise himself. It is good evidence of how he wanted to be seen and poor evidence of how peaceful the land was.",
+      "ifNotYet": "Use a cereal box. Ask what it is a good source for (what the company wants you to think) and a poor one for (whether it tastes nice).",
+      "standards": ["D2.His.13.6-8"],
+      "milestone": "Judges how useful a source is for a question, using its maker and purpose."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-h02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The first written laws",
+        "instructions_parent": "Put the case cards and passage away first. In 6, the marks matter less than the reasons.",
+        "items": [
+          { "type": "problem", "text": "Give two reasons why a ruler might want laws to be written down.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Finish this in your own words: Hammurabi's law about a storm says that a farmer who owes grain...", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "How does \"an eye for an eye\" set a limit on revenge?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Show with one example that Hammurabi's laws did not treat everybody equally.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A king's stone says that he protected widows. Name one other kind of source that would help you find out if it is true, and what you'd look for in it.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "You find a palace poem that calls the harvest \"the greatest ever\". Mark how useful it is, from 1 to 5, for each question.", "answer": "none", "visual": { "kind": "table", "rows": [["Question", "1 to 5", "Your reason"], ["(a) How did the king want to look?", "", ""], ["(b) How much grain was there?", "", ""]] } },
+          { "type": "problem", "text": "Two villages sign an agreement to share one well. Write two \"If..., then...\" rules for it. Beside each, say what problem it prevents.", "answer": "lines", "lines": 5 },
+          { "type": "problem", "text": "Draw the stone or write its label for a museum. Say who made it, about when, for whom and why, and include one thing we aren't sure about.", "answer": "space", "space": 2.4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "If this, then that. Some of the world's oldest laws are written in just that shape.", "show": [{ "text": "If" }, { "text": "then" }] },
+      {
+        "type": "choose",
+        "say": "A storm ruins a farmer's crop. Hammurabi's law lets him skip that year's debt. What was the law for?",
+        "options": [
+          { "text": "To punish lazy farmers" },
+          { "text": "To make lenders richer" },
+          { "text": "To protect people from bad luck" }
+        ],
+        "answer": 2,
+        "hints": ["Was the storm the farmer's fault?", "Think about who would lose everything if this law didn't exist."]
+      },
+      {
+        "type": "choose",
+        "say": "Hurting a noble cost more than hurting an enslaved person. What does this show?",
+        "options": [
+          { "text": "The law treated some people as worth less" },
+          { "text": "Everyone was equal before the law" },
+          { "text": "Nobody was ever punished" }
+        ],
+        "answer": 0,
+        "hints": ["It was the same injury. What changed?", "Compare the prices. A price for a person's eye says something about rank."]
+      },
+      {
+        "type": "order",
+        "say": "Put these in order, oldest first.",
+        "items": [{ "text": "Customs passed on by word of mouth" }, { "text": "The written laws from Ur" }, { "text": "Hammurabi's laws" }],
+        "hints": ["Which could exist before anyone could write?", "Hammurabi is famous, but the laws from Ur are about 300 years older."]
+      },
+      {
+        "type": "sort",
+        "say": "Is a king's carved stone strong or weak evidence for each of these?",
+        "bins": [{ "text": "Strong evidence" }, { "text": "Weak evidence" }],
+        "items": [
+          { "text": "how he wanted to be remembered", "bin": 0 },
+          { "text": "which god he said chose him", "bin": 0 },
+          { "text": "whether poor people were happy", "bin": 1 },
+          { "text": "how many judges followed the rules", "bin": 1 }
+        ],
+        "hints": ["Did the king choose these words himself?", "A monument tells you what its maker wanted to say. Other things need other sources."]
+      },
+      {
+        "type": "choose",
+        "say": "You want to know what really happened in Babylon's courts. Which source helps most?",
+        "options": [
+          { "text": "A statue of the king" },
+          { "text": "Clay tablets recording real cases" },
+          { "text": "A prayer to the sun god" }
+        ],
+        "answer": 1,
+        "hints": ["Which was written by someone who was there to note down a case?", "Everyday records weren't made to impress anybody."]
+      },
+      {
+        "type": "choose",
+        "say": "What can people do with a written law that they can't easily do with a spoken one?",
+        "options": [
+          { "text": "Break it" },
+          { "text": "Point to it and check the words" },
+          { "text": "Forget it" }
+        ],
+        "answer": 1,
+        "hints": ["What happens when two people remember a spoken rule differently?", "Writing stays the same, even when the ruler changes his mind."]
+      },
+      { "type": "done", "say": "You can cross-examine a law that is nearly 4,000 years old!", "offscreen": "Find a rule on a sign. Work out who wrote it, for whom, and what went wrong first." }
+    ]
+  }
+}

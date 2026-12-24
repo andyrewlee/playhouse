@@ -1,0 +1,135 @@
+{
+  "id": "g2-s02",
+  "number": 61,
+  "title": "Plants, animals and habitats",
+  "theme": "How do plants and animals depend on each other? Test what seedlings need, build a seed that hitches a ride, be the bee in a model flower, and compare who lives in two different places.",
+  "lessons": [
+    "g2-s02-l01",
+    "g2-s02-l02",
+    "g2-s02-l03",
+    "g2-s02-l04"
+  ],
+  "guide": [
+    {
+      "heading": "Learn it yourself first",
+      "file": "parent-guide.md",
+      "nest": true
+    },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g2-s02-check-01",
+      "prompt": "Say: 'My tomato plant is on a dark porch and it looks pale. I think it needs light. How could I test that with two plants?'",
+      "lookFor": "Two of the same plant with the same water. One goes in the light and one stays in the dark. Only the light is different.",
+      "ifNotYet": "Revisit g2-s02-l01. Compare two cups at a time and name the one thing that is different about each pair.",
+      "standards": [
+        "2-LS2-1"
+      ],
+      "lessons": [
+        "g2-s02-l01"
+      ]
+    },
+    {
+      "id": "g2-s02-check-02",
+      "prompt": "Give your child a bean, tape, a twist tie and the fuzzy sock. Say: 'Build a seed that can travel on an animal. Show me its whole trip.'",
+      "lookFor": "The seed has a part that grabs. It catches on the fur, rides, and drops off in a new place where it can grow.",
+      "ifNotYet": "Revisit g2-s02-l02. Act out the trip with the sock in three steps, and let your child tell it.",
+      "standards": [
+        "2-LS2-2"
+      ],
+      "lessons": [
+        "g2-s02-l02"
+      ]
+    },
+    {
+      "id": "g2-s02-check-03",
+      "prompt": "Say: 'In the pond I saw 12 frogs and 2 ducks. In the woods I saw 1 deer, 1 owl, 3 beetles and 1 fox. Which place had more kinds of animals? Name an animal that couldn't trade places, and say why.'",
+      "lookFor": "The woods, with 4 kinds against 2. Any sensible animal with a reason, such as: the frogs need water.",
+      "ifNotYet": "Revisit g2-s02-l04. Do one small string loop each day and count the kinds, not the things.",
+      "standards": [
+        "2-LS4-1"
+      ],
+      "lessons": [
+        "g2-s02-l04"
+      ]
+    },
+    {
+      "id": "g2-s02-check-04",
+      "prompt": "Put out the glove, the paper flowers and some cocoa. Say: 'Show me how a flower gets what it needs to make a seed. What does each thing stand for?'",
+      "lookFor": "The glove is the bee, and the cocoa is pollen. The bee comes for nectar, gets dusty and leaves pollen on the next flower.",
+      "ifNotYet": "Revisit g2-s02-l03. Move the bee yourself while your child tells you what is happening at each stop.",
+      "standards": [
+        "2-LS2-2"
+      ],
+      "lessons": [
+        "g2-s02-l03"
+      ]
+    },
+    {
+      "id": "g2-s02-check-05",
+      "prompt": "Show this table: Pot 1, sun, water, 10 cm, green. Pot 2, sun, no water, 4 cm, brown. Pot 3, dark, water, 14 cm, yellow. Say: 'What does this tell you about what plants need? Which pots prove it?'",
+      "lookFor": "They need water (pots 1 and 2) and light (pots 1 and 3). Pot 3 is tall, but it's yellow and not healthy.",
+      "ifNotYet": "Revisit g2-s02-l01. Look at your own diary again and cover one row at a time.",
+      "standards": [
+        "2-LS2-1"
+      ],
+      "lessons": [
+        "g2-s02-l01"
+      ]
+    },
+    {
+      "id": "g2-s02-check-06",
+      "prompt": "Say: 'Think of a beach and a forest. Tell me two living things from each. What does each place give them that the other one doesn't?'",
+      "lookFor": "Two that fit each place, with at least one true reason to do with food, water, shelter, light or salt.",
+      "ifNotYet": "Revisit g2-s02-l04. Choose an animal from a book each day and ask what it eats, where it drinks and where it hides.",
+      "standards": [
+        "2-LS4-1"
+      ],
+      "lessons": [
+        "g2-s02-l04"
+      ]
+    },
+    {
+      "id": "g2-s02-check-07",
+      "prompt": "Say: 'Why might a bush make sweet berries? It uses up a lot of sugar.'",
+      "lookFor": "Animals eat the berries, carry the seeds away inside them, and drop them in a new place.",
+      "ifNotYet": "Revisit g2-s02-l02. When you next eat fruit, find the seeds and tell the story of where a bird would have taken them.",
+      "standards": [
+        "2-LS2-2"
+      ],
+      "lessons": [
+        "g2-s02-l02"
+      ]
+    },
+    {
+      "id": "g2-s02-check-m1",
+      "prompt": "Say: 'All the bees and butterflies leave a meadow. What will happen to the flowers by next year? What will happen to the birds and mice that eat seeds?'",
+      "lookFor": "Many flowers won't get pollen, so there will be fewer seeds and fewer new plants. The animals that eat seeds will have less food, and might leave.",
+      "ifNotYet": "Revisit g2-s02-l03 and g2-s02-l04. Draw the meadow, cross out one thing each day, and ask, 'Who misses it?'",
+      "standards": [
+        "2-LS2-2",
+        "2-LS4-1"
+      ],
+      "lessons": [
+        "g2-s02-l03",
+        "g2-s02-l04"
+      ]
+    },
+    {
+      "id": "g2-s02-check-m2",
+      "prompt": "Say: 'A bird drops a seed under a thick, dark bush where it never rains in. What will happen to the seed? What sort of place would suit it better, and why?'",
+      "lookFor": "It may not sprout with no water, or it will come up pale and die with no light. An open place with sun and rain would be better.",
+      "ifNotYet": "Revisit g2-s02-l01 and g2-s02-l04. Walk around outside, choose three spots, and ask of each, 'Would a seedling do well here?'",
+      "standards": [
+        "2-LS2-1",
+        "2-LS4-1"
+      ],
+      "lessons": [
+        "g2-s02-l01",
+        "g2-s02-l04"
+      ]
+    }
+  ]
+}

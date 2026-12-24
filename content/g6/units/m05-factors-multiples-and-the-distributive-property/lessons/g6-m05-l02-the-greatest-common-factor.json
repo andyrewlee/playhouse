@@ -1,0 +1,168 @@
+{
+  "id": "g6-m05-l02",
+  "order": 2,
+  "title": "The greatest common factor",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.NS.B.4", "MP1"],
+  "objective": "Your child finds the greatest common factor of two whole numbers up to 100, both by listing factors and by finding the primes the two numbers share (60 and 84 share 2 × 2 × 3, so their GCF is 12). They use it to solve problems about splitting two amounts into identical groups with nothing left over, and about the largest square tile that covers a rectangle.",
+  "objectiveChild": "I can find the greatest common factor of two numbers and use it to make identical groups.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "About 30 dry beans",
+    "About 42 pieces of dry pasta",
+    "2 bowls",
+    "6 small cups",
+    "Grid paper or paper with a grid drawn on it",
+    "Scissors",
+    "Index cards and a marker",
+    "Colored pencils",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "common factor", "meaning": "A number that is a factor of two or more numbers. 3 is a common factor of 12 and 18."},
+    {"word": "greatest common factor (GCF)", "meaning": "The biggest number that is a factor of both numbers. The GCF of 12 and 18 is 6."},
+    {"word": "relatively prime", "meaning": "Two numbers whose only common factor is 1, such as 15 and 28. Neither number has to be prime."},
+    {"word": "identical groups", "meaning": "Groups that each have exactly the same things in them, with nothing left over."}
+  ],
+  "prerequisites": ["g6-m05-l01"],
+  "checks": [
+    {
+      "id": "g6-m05-l02-c1",
+      "prompt": "Say: 'Find the greatest common factor of 42 and 56. Then check it a second way.'",
+      "lookFor": "14. By listing: factors of 42 are 1, 2, 3, 6, 7, 14, 21, 42 and factors of 56 are 1, 2, 4, 7, 8, 14, 28, 56, and the greatest one in both lists is 14. By primes: 42 = 2 × 3 × 7 and 56 = 2 × 2 × 2 × 7 share one 2 and one 7, and 2 × 7 = 14.",
+      "ifNotYet": "Write both factor lists in two columns and circle the numbers that appear in both. Find one GCF a day for a week, always with the lists side by side, then ask again.",
+      "standards": ["6.NS.B.4"],
+      "milestone": "All checks right on one day, with the method shown for each."
+    },
+    {
+      "id": "g6-m05-l02-c2",
+      "prompt": "Say: 'A florist has 48 roses and 36 daisies. She makes identical bouquets and uses every flower. What is the greatest number of bouquets she can make? What is in each one?'",
+      "lookFor": "12 bouquets, each with 4 roses and 3 daisies. Your child explains that the number of bouquets has to divide both 48 and 36, so it is a common factor, and the greatest one is 12.",
+      "ifNotYet": "Act it out with beans for roses and pasta for daisies, starting with smaller numbers (12 and 8). Ask 'Could you make 5 bouquets? Why not?' Do one story a day for a week, then ask again.",
+      "standards": ["6.NS.B.4", "MP1"],
+      "milestone": "All checks right on one day, with the method shown for each."
+    },
+    {
+      "id": "g6-m05-l02-c3",
+      "prompt": "Say: 'What is the greatest common factor of 15 and 28? Neither number is prime. Is that a problem?'",
+      "lookFor": "1. 15 = 3 × 5 and 28 = 2 × 2 × 7 share no primes, so their only common factor is 1. Your child says numbers can share no factor but 1 even when neither is prime.",
+      "ifNotYet": "Make factor trees for both numbers and look for a prime that is in both. Sort a few pairs into 'GCF is 1' and 'GCF is more than 1' each day for a week, then ask again.",
+      "standards": ["6.NS.B.4"],
+      "milestone": "All checks right on one day, with the method shown for each."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m05-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The greatest common factor",
+        "instructions_parent": "Your child shows a factor list or the shared primes in the work space for every problem, then writes the GCF. In the story problems (2, 4, 9 and 10) the GCF is the number of bins, boxes or bags, or the tile's side.",
+        "items": [
+          {"type": "problem", "text": "List the factors of 30 and of 45. What is their GCF?", "answer": "none", "visual": {"kind": "table", "header": false, "min_cell": 1.2, "rows": [["Factors of 30", ""], ["Factors of 45", ""], ["GCF", ""]]}},
+          {"type": "problem", "text": "Ms. Haddad has 16 rulers and 24 glue sticks to split into identical table bins with none left over. What is the most bins?", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Find the GCF of 27 and 45.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "A baker has 36 blueberry muffins and 48 banana muffins to pack into identical boxes, using every muffin. What is the most boxes?", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Find the GCF of 16 and 35.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Use prime factorizations to find the GCF of 45 and 75.", "answer": "box", "work": 0.9},
+          {"type": "problem", "text": "Use prime factorizations to find the GCF of 54 and 90.", "answer": "box", "work": 0.9},
+          {"type": "problem", "text": "Find the GCF of 72 and 96.", "answer": "box", "work": 0.9},
+          {"type": "problem", "text": "Coach Lindqvist has 32 soccer balls and 40 cones and packs identical equipment bags using everything. What is the most bags? What goes in each?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "Haruto's bathroom floor is 54 inches by 90 inches. What is the largest square tile that covers it with no gaps and no cut tiles? How many tiles is that?", "answer": "lines", "lines": 1, "work": 0.7}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Factors of 12: 1, 2, 3, 4, 6, 12. Factors of 18: 1, 2, 3, 6, 9, 18. They share 1, 2, 3 and 6, so the greatest common factor is 6.", "show": [{"text": "12: 1, 2, 3, 4, 6, 12"}, {"text": "18: 1, 2, 3, 6, 9, 18"}, {"text": "GCF = 6"}]},
+      {
+        "type": "choose",
+        "say": "What is the greatest common factor of 24 and 40?",
+        "options": [{"text": "4"}, {"text": "120"}, {"text": "8"}, {"text": "2"}],
+        "answer": 2,
+        "hints": [
+          "List the factors of 24. Which of them also divide 40 with nothing left over?",
+          "24 = 2 × 2 × 2 × 3 and 40 = 2 × 2 × 2 × 5. Which primes are in both?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "56 is a multiple of 14. How many 14s make 56?",
+        "a": 56,
+        "b": 14,
+        "op": "÷",
+        "options": [3, 4, 7],
+        "answer": 4,
+        "hints": [
+          "Count by 14s until you reach 56. How many did you count?",
+          "14 + 14 = 28, and 28 + 28 = 56. How many 14s is that in all?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "60 = 2 × 2 × 3 × 5 and 84 = 2 × 2 × 3 × 7. What is their greatest common factor?",
+        "options": [{"text": "12"}, {"text": "4"}, {"text": "420"}, {"text": "6"}],
+        "answer": 0,
+        "hints": [
+          "Line up the primes. Which primes appear in both lists, and how many times in each?",
+          "Both lists have two 2s and one 3. Multiply the shared primes together."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the pairs: is their greatest common factor 1, or more than 1?",
+        "bins": [{"text": "GCF is 1"}, {"text": "GCF is more than 1"}],
+        "items": [
+          {"text": "8 and 15", "bin": 0},
+          {"text": "9 and 21", "bin": 1},
+          {"text": "14 and 25", "bin": 0},
+          {"text": "16 and 40", "bin": 1},
+          {"text": "27 and 32", "bin": 0},
+          {"text": "35 and 49", "bin": 1}
+        ],
+        "hints": [
+          "Make a quick factor tree for each number. Is there any prime in both trees?",
+          "9 and 21 both divide by 3. Look for a shared 2, 3, 5 or 7 in the other pairs."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A florist has 48 roses and 36 daisies. She makes identical bouquets and uses every flower. What is the greatest number of bouquets she can make?",
+        "options": [{"text": "6"}, {"text": "12"}, {"text": "4"}, {"text": "84"}],
+        "answer": 1,
+        "hints": [
+          "Every bouquet gets the same number of roses, so the number of bouquets must divide 48. It must divide 36 too. What kind of number is that?",
+          "List the common factors of 48 and 36. Which one is the greatest?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A rectangle is 18 cm by 48 cm. You cover it with the largest square tiles you can, with no gaps and no cut tiles. How long is each side of a tile?",
+        "options": [{"text": "3 cm"}, {"text": "9 cm"}, {"text": "6 cm"}],
+        "answer": 2,
+        "hints": [
+          "The tile's side has to fit evenly along 18 cm and along 48 cm. So it is a common factor of which two numbers?",
+          "Does 9 go into 48 evenly? Which common factor of 18 and 48 is the greatest?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "For which pair is the greatest common factor one of the two numbers?",
+        "options": [{"text": "17 and 34"}, {"text": "15 and 28"}, {"text": "20 and 30"}],
+        "answer": 0,
+        "hints": [
+          "If one number divides the other evenly, what is their greatest common factor?",
+          "Does 15 divide 28? Does 20 divide 30? Does 17 divide 34?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found greatest common factors by listing factors and by sharing primes, and you used them to make identical groups.",
+        "offscreen": "Count two kinds of snacks in the kitchen, such as crackers and grapes, and work out the most identical snack plates you could make with nothing left over."
+      }
+    ]
+  }
+}

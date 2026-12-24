@@ -1,0 +1,248 @@
+{
+  "id": "k3-r07-l01",
+  "order": 1,
+  "title": "Naming words and action words",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 24,
+  "standards": ["L.K.1.b"],
+  "objective": "Your child sorts spoken words and pictures into naming words (nouns: people, animals, places and things such as dog, mom, park, ball) and action words (verbs: things you do, such as run, eat, hop), acts out the action words, and joins the two into short sentences such as 'The dog digs.'",
+  "objectiveChild": "I can tell naming words from action words and use them to say what someone does.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Read-aloud 'Saturday at the Park' (in this lesson)",
+    "Noun and verb picture cards",
+    "Sorting mat with two groups",
+    "A spoon, a sock, a ball and a cup",
+    "A basket",
+    "Optional picture book: From Head to Toe by Eric Carle"
+  ],
+  "manipulatives": ["k3-pr-word-meaning-cards", "k3-pr-sorting-mats"],
+  "vocabulary": [
+    {
+      "word": "naming word",
+      "meaning": "A word for a person, an animal, a place or a thing. You can point to it."
+    },
+    {"word": "action word", "meaning": "A word for something you do. You can act it out."},
+    {"word": "sentence", "meaning": "Words that tell a whole idea, like 'The cat naps.'"}
+  ],
+  "checks": [
+    {
+      "id": "k3-r07-l01-c1",
+      "prompt": "'Is chair a naming word or an action word? How do you know?'",
+      "lookFor": "Naming word; you can point to a chair.",
+      "ifNotYet": "Spend one more session on Basket Hunt and 'Name It, Do It' using only real objects and real actions before moving on.",
+      "standards": ["L.K.1.b"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-r07-l01-c2",
+      "prompt": "'Is hop a naming word or an action word? Show me.'",
+      "lookFor": "Action word; your child hops.",
+      "ifNotYet": "Spend one more session on Basket Hunt and 'Name It, Do It' using only real objects and real actions before moving on.",
+      "standards": ["L.K.1.b"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-r07-l01-c3",
+      "prompt": "'Tell me something a bird does.'",
+      "lookFor": "Any action, such as flies, sings, eats, hops.",
+      "ifNotYet": "Spend one more session on Basket Hunt and 'Name It, Do It' using only real objects and real actions before moving on.",
+      "standards": ["L.K.1.b"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-r07-l01-c4",
+      "prompt": "'Tell me who or what can swim.'",
+      "lookFor": "Any naming word, such as fish, duck, me, a frog.",
+      "ifNotYet": "Spend one more session on Basket Hunt and 'Name It, Do It' using only real objects and real actions before moving on.",
+      "standards": ["L.K.1.b"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r07-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Point to It or Do It?",
+        "instructions_parent": "Read each direction to your child and name every picture first, so they are thinking about the word, not guessing what the picture is. For the sort, they cut out the cards and glue them under the pointing finger (naming words) or the running figure (action words). For the matching item, they draw a line from each thing to what it does and tell you the sentence ('The fish swims').",
+        "items": [
+          {
+            "type": "cut-sort",
+            "prompt": "Cut and glue: naming words or action words?",
+            "categories": ["Naming word", "Action word"],
+            "cards": [
+              {"picture": "cat", "text": "cat"},
+              {"picture": "hop", "text": "hop"},
+              {"picture": "shoe", "text": "shoe"},
+              {"picture": "climb", "text": "climb"},
+              {"picture": "car", "text": "car"},
+              {"picture": "laugh", "text": "laugh"}
+            ]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the pictures that show an action.",
+            "pictures": ["run", "hat", "jump", "chair", "swim"]
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Draw a line from the thing to what it does.",
+            "left": ["pic:fish", "pic:book", "pic:ball"],
+            "right": ["pic:kick", "pic:swim", "pic:read"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw yourself doing your favorite action. Tell me the action word and I will write it.",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-word-meaning-cards", "k3-pr-sorting-mats"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "sort",
+        "say": "Naming word or action word? Point to it, or do it?",
+        "bins": [{"text": "naming word"}, {"text": "action word"}],
+        "items": [
+          {"picture": "dog", "text": "dog", "bin": 0},
+          {"picture": "jump", "text": "jump", "bin": 1},
+          {"picture": "ball", "text": "ball", "bin": 0},
+          {"picture": "swim", "text": "swim", "bin": 1}
+        ],
+        "hints": ["Can you point to it, or can you do it?", "Try to do it with your body. Can you?"]
+      },
+      {
+        "type": "sort",
+        "say": "Naming word or action word? Point to it, or do it?",
+        "bins": [{"text": "naming word"}, {"text": "action word"}],
+        "items": [
+          {"picture": "house", "text": "house", "bin": 0},
+          {"picture": "eat", "text": "eat", "bin": 1},
+          {"picture": "baby", "text": "baby", "bin": 0},
+          {"picture": "sleep", "text": "sleep", "bin": 1}
+        ],
+        "hints": ["Can you point to it, or can you do it?", "Try to do it with your body. Can you?"]
+      },
+      {
+        "type": "sort",
+        "say": "Naming word or action word? Point to it, or do it?",
+        "bins": [{"text": "naming word"}, {"text": "action word"}],
+        "items": [
+          {"picture": "car", "text": "car", "bin": 0},
+          {"picture": "clap", "text": "clap", "bin": 1},
+          {"picture": "tree", "text": "tree", "bin": 0},
+          {"picture": "kick", "text": "kick", "bin": 1}
+        ],
+        "hints": ["Can you point to it, or can you do it?", "Try to do it with your body. Can you?"]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to the question. Tap the picture that shows an action word. Which one is something you do?",
+        "options": [
+          {"picture": "cup", "text": "cup"},
+          {"picture": "run", "text": "run"},
+          {"picture": "tree", "text": "tree"}
+        ],
+        "answer": 1,
+        "hints": ["Which one can you do with your body?", "Can you cup? Can you run? Can you tree?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is something you do?",
+        "options": [
+          {"picture": "clap", "text": "clap"},
+          {"picture": "hat", "text": "hat"},
+          {"picture": "car", "text": "car"}
+        ],
+        "answer": 0,
+        "hints": ["Which one can you do with your body?", "Can you cup? Can you run? Can you tree?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is a naming word?",
+        "options": [
+          {"picture": "dance", "text": "dance"},
+          {"picture": "kick", "text": "kick"},
+          {"picture": "apple", "text": "apple"}
+        ],
+        "answer": 2,
+        "hints": ["Which one can you do with your body?", "Can you cup? Can you run? Can you tree?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is a naming word?",
+        "options": [
+          {"picture": "teacher", "text": "teacher"},
+          {"picture": "read", "text": "read"},
+          {"picture": "climb", "text": "climb"}
+        ],
+        "answer": 0,
+        "hints": ["Which one can you do with your body?", "Can you cup? Can you run? Can you tree?"]
+      },
+      {
+        "type": "sort",
+        "say": "Match each thing to what it does.",
+        "bins": [
+          {"picture": "swim"},
+          {"picture": "read"},
+          {"picture": "write"},
+          {"picture": "kick"}
+        ],
+        "items": [
+          {"picture": "fish", "bin": 0},
+          {"picture": "book", "bin": 1},
+          {"picture": "pencil", "bin": 2},
+          {"picture": "ball", "bin": 3}
+        ],
+        "hints": [
+          "What does that thing do? Act it out.",
+          "Which action goes with it, like a fish and swim?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Match each thing to what it does.",
+        "bins": [{"picture": "eat"}, {"picture": "sleep"}, {"picture": "dance"}],
+        "items": [
+          {"picture": "spoon", "bin": 0},
+          {"picture": "bed", "bin": 1},
+          {"picture": "music", "bin": 2}
+        ],
+        "hints": [
+          "What does that thing do? Act it out.",
+          "Which action goes with it, like a fish and swim?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Match each thing to what it does.",
+        "bins": [{"picture": "dig"}, {"picture": "ride"}, {"picture": "cook"}],
+        "items": [
+          {"picture": "shovel", "bin": 0},
+          {"picture": "bike", "bin": 1},
+          {"picture": "pot", "bin": 2}
+        ],
+        "hints": [
+          "What does that thing do? Act it out.",
+          "Which action goes with it, like a fish and swim?"
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Tell a whole sentence. Say who and what they do. Tell me what a dog does. Start with 'The dog...'"
+      },
+      {"type": "say-aloud", "say": "Tell me what you do in the bath."},
+      {"type": "say-aloud", "say": "Pick any animal and tell me what it does."},
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Basket Hunt: Your child walks around the house and collects 5 naming things that fit in the basket. For each one they say, 'This is a naming word: spoon.' Then they take each thing out and do an action with it: 'I stir with the spoon. Stir is an action word.'"
+      }
+    ]
+  }
+}

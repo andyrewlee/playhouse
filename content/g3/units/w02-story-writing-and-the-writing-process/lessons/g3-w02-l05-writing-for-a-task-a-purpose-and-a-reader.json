@@ -1,0 +1,169 @@
+{
+  "id": "g3-w02-l05",
+  "order": 5,
+  "title": "Writing for a task, a purpose and a reader",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.3.4", "W.3.10"],
+  "objective": "With your guidance, your child thinks about TAP (task, audience and purpose) before writing and makes the development and organization fit: a bedtime story for a little cousin is short with a repeating line, a note to Grandpa has a greeting, news and a closing, and a mystery for a friend builds suspense. Your child also writes routinely: quick writes in a single sitting on most days, and longer pieces like the unit story over several days with time to revise.",
+  "objectiveChild": "I can think about my task, my reader and my purpose, and shape my writing to fit them, in quick writes and in longer pieces.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The three pieces about Biscuit the puppy in this lesson, copied or printed in large type",
+    "A grocery list",
+    "A card someone sent you",
+    "A board book or picture book for little kids",
+    "3 index cards",
+    "A marker",
+    "A stuffed animal",
+    "A notebook for quick writes",
+    "A timer",
+    "The story starter jar from lesson 1",
+    "A calendar page or a sheet of paper with the next two weeks drawn as boxes",
+    "Two pencils"
+  ],
+  "vocabulary": [
+    {"word": "task", "meaning": "The kind of writing you are doing, such as a story, a letter, a note or a list."},
+    {"word": "audience", "meaning": "The reader or readers you are writing for."},
+    {"word": "purpose", "meaning": "Why you are writing: to entertain, to share news, to thank, to teach or to convince."},
+    {"word": "quick write", "meaning": "A short piece written in one sitting, often in 5 to 15 minutes, without planning first."},
+    {"word": "writer's notebook", "meaning": "A notebook where a writer does quick writes and keeps ideas for longer pieces."}
+  ],
+  "prerequisites": ["g3-w02-l04"],
+  "checks": [
+    {
+      "id": "g3-w02-l05-c1",
+      "prompt": "Say: 'Here are two writing jobs. One: a story to read aloud to a 5-year-old at bedtime. Two: a note to our neighbor, thanking them for watering our plants while we were away. For each one, tell me the task, the audience and the purpose. Then write the first three sentences of each.'",
+      "lookFor": "Bedtime story: task a story, audience a 5-year-old, purpose to entertain and help them get sleepy; short sentences, simple words, perhaps a repeating line. Thank-you note: task a note, audience the neighbor, purpose to thank; starts with a greeting such as 'Dear Mr. Lee,' and names what they did and why it helped.",
+      "ifNotYet": "Make three TAP cards and fill them in together for the first job, then let your child fill them in for the second. Before writing, ask 'What would this reader need? What would bore or confuse them?'",
+      "standards": ["W.3.4"],
+      "milestone": "Names task, audience and purpose for both jobs and writes openings whose shape fits each one."
+    },
+    {
+      "id": "g3-w02-l05-c2",
+      "prompt": "Set a timer for 10 minutes. Say: 'Pull a starter from the jar and write a quick story in one sitting. Keep your pencil moving. Don't stop to fix spelling.'",
+      "lookFor": "Your child starts within a minute and writes steadily for the whole 10 minutes, producing a short piece with a beginning, a middle and some kind of end, even if it is rough.",
+      "ifNotYet": "Talk the story out loud for one minute first, then start the timer at 5 minutes. Build up to 10 minutes over the week, with a quick write on most days.",
+      "standards": ["W.3.10"],
+      "milestone": "Writes steadily for 10 minutes in one sitting and finishes a short piece."
+    },
+    {
+      "id": "g3-w02-l05-c3",
+      "prompt": "Open the writing folder and the quick write notebook together. Ask: 'Which pieces did you write in one sitting? Which took several days? Why did the unit story take longer? Who was each piece for?'",
+      "lookFor": "Your child sorts quick writes (one sitting) from the unit story (planned, drafted, revised and edited over many days), explains that a longer piece needs time to plan and revise, and names a reader for at least three pieces.",
+      "ifNotYet": "Lay the pieces out and make two piles together: One sitting and Many days. For each piece, ask 'How long did this take? Who would want to read it?'",
+      "standards": ["W.3.10", "W.3.4"],
+      "milestone": "Explains which pieces were quick and which were long, why, and who each was for."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-w02-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Writing for a task, a purpose and a reader",
+        "instructions_parent": "Read each item aloud if that helps. Your child writes the answers, circles in 3, 5 and 6 and writes the thank-you note on the lines. For 8 they need a timer and a starter from the jar, and a sheet of paper.",
+        "items": [
+          {"type": "problem", "text": "Name the TAP: \"A birthday card for Auntie Folake, who turns 40 on Saturday.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name the TAP: \"A scary-but-not-too-scary story to tell at a sleepover.\"", "answer": "lines", "lines": 2},
+          {"type": "choice", "text": "Which fits a 4-year-old better?", "choices": ["(a) \"The enormous, mysterious creature emerged from the shadowy forest.\"", "(b) \"A big bear came out of the woods. Stomp, stomp!\""]},
+          {"type": "problem", "text": "What does a friendly note need at the start and at the end?", "answer": "lines", "lines": 2},
+          {"type": "choice", "text": "One sitting or many days? \"A comic book with five chapters about a superhero cat.\"", "choices": ["one sitting", "many days"]},
+          {"type": "choice", "text": "One sitting or many days? \"A list of what to pack for a picnic.\"", "choices": ["one sitting", "many days"]},
+          {"type": "write", "text": "Write a thank-you note of three to five sentences to someone who helped you this month.", "lines": 5},
+          {"type": "oral", "text": "Do a 10-minute quick write from a starter in the jar. Then tell a grown-up who could read it if you turned it into a longer piece."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read the three pieces about Biscuit the puppy together before this game. Your child matches writing to its reader, sorts quick writes from long projects, names a purpose and orders a friendly note.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Before you write, ask TAP. What is my task? Who is my audience? What is my purpose?",
+        "show": {"text": "Task   Audience   Purpose"}
+      },
+      {
+        "type": "choose",
+        "say": "Sofia is writing a bedtime story for her cousin, who is 4. Which sentence fits that reader best?",
+        "options": [
+          {"text": "Biscuit was a little puppy. He liked to chew."},
+          {"text": "The puppy's constant chewing caused tremendous damage throughout the entire household."},
+          {"text": "Dear Grandpa, guess what?"}
+        ],
+        "answer": 0,
+        "hints": [
+          "A 4-year-old needs short sentences and easy words. Which one has both?",
+          "Which one is short, simple and starts a story?"
+        ],
+        "praise": "Yes! Short sentences and easy words fit a little listener."
+      },
+      {
+        "type": "sort",
+        "say": "Sort the writing jobs. Would you do each one in one sitting, or over many days?",
+        "bins": [{"text": "One sitting"}, {"text": "Many days"}],
+        "items": [
+          {"text": "A note telling Grandpa about the puppy", "bin": 0},
+          {"text": "A quick write about today", "bin": 0},
+          {"text": "A story you plan, draft, revise, edit and publish", "bin": 1},
+          {"text": "A family book with a chapter about each person", "bin": 1}
+        ],
+        "hints": [
+          "Short pieces with no revising can be done in one sitting. Big pieces need time.",
+          "Does this job need planning, drafting, revising and editing? Then it takes many days."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is the purpose of a thank-you note?",
+        "options": [
+          {"text": "To teach facts about plants"},
+          {"text": "To show someone you are grateful for what they did"},
+          {"text": "To tell a made-up adventure"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Purpose means why you are writing. Why do people write thank-you notes?",
+          "Which choice has the word grateful?"
+        ],
+        "praise": "Right. A thank-you note shows someone you are grateful."
+      },
+      {
+        "type": "order",
+        "say": "Put Sofia's note to Grandpa in order.",
+        "items": [
+          {"text": "Dear Grandpa,"},
+          {"text": "Guess what? We got a puppy named Biscuit!"},
+          {"text": "When you visit, can you teach him to sit?"},
+          {"text": "Love, Sofia"}
+        ],
+        "hints": [
+          "A note starts with a greeting. Which part says hello to Grandpa?",
+          "A note ends with a closing and the writer's name. Which part is that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Your audience is a friend who loves mystery stories. Which opening fits that reader?",
+        "options": [
+          {"text": "Biscuit was a little puppy. He liked to chew."},
+          {"text": "Dear friend, thank you for the card."},
+          {"text": "The basement light flickered twice and went out, and something at the bottom of the stairs began to scratch."}
+        ],
+        "answer": 2,
+        "hints": [
+          "A mystery reader wants to wonder what will happen. Which opening makes you wonder?",
+          "Which one has a strange sound in the dark?"
+        ],
+        "praise": "Yes. A flickering light and a strange scratch pull a mystery reader right in."
+      },
+      {
+        "type": "done",
+        "say": "You shaped your writing to fit the job and the reader!",
+        "offscreen": "Do a 5-minute quick write in your notebook about anything you noticed today."
+      }
+    ]
+  }
+}

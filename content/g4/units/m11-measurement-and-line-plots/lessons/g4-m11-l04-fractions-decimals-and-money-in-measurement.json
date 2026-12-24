@@ -1,0 +1,154 @@
+{
+  "id": "g4-m11-l04",
+  "order": 4,
+  "title": "Fractions, decimals and money in measurement",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.MD.A.2", "MP1"],
+  "objective": "Your child solves measurement word problems that use simple fractions and decimals: 3/4 of an hour is 45 minutes, 1/2 liter is 500 milliliters, and $2.40 + $4.85 = $7.25. They change a fraction of a unit into the smaller unit, work with money in dollars and cents, and show the amounts on a number line marked in fractions or in cents.",
+  "objectiveChild": "I can solve measurement and money problems with fractions and decimals.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A stuffed animal",
+    "A quarter coin",
+    "A paper plate",
+    "A long strip of paper for a number line",
+    "A measuring cup with milliliter marks",
+    "A 1-liter bottle of water",
+    "A takeout menu or a grocery receipt",
+    "Play money or real coins and bills",
+    "A die",
+    "Sticky notes",
+    "6 small household items",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "quarter hour", "meaning": "1/4 of an hour, which is 15 minutes."},
+    {"word": "half liter", "meaning": "1/2 of a liter, which is 500 milliliters."},
+    {"word": "cent", "meaning": "One hundredth of a dollar. $1.25 is 1 dollar and 25 cents, or 125 cents."},
+    {"word": "change", "meaning": "The money you get back when you pay more than something costs."}
+  ],
+  "prerequisites": ["g4-m11-l03"],
+  "checks": [
+    {
+      "id": "g4-m11-l04-c1",
+      "prompt": "Say: 'How many minutes is 3/4 of an hour? How many milliliters is 1/4 of a liter? How do you know?'",
+      "lookFor": "45 minutes, because 1/4 hour is 15 minutes and 3 × 15 = 45. 250 mL, because 1,000 ÷ 4 = 250.",
+      "ifNotYet": "Fold a paper clock face into 4 equal parts and count 15 minutes in each part. Do one fraction of an hour or a liter each day for a week, then ask again.",
+      "standards": ["4.MD.A.2"],
+      "milestone": "All checks right on one day."
+    },
+    {
+      "id": "g4-m11-l04-c2",
+      "prompt": "Say: 'A book costs $6.75 and a bookmark costs $1.50. You pay with a $10 bill. How much change do you get?'",
+      "lookFor": "$1.75: the total is $8.25, and counting up from $8.25 to $10.00 gives $1.75.",
+      "ifNotYet": "Act it out with play money: lay out the prices, pay with $10 and count up the change. Play store with one purchase a day for a week.",
+      "standards": ["4.MD.A.2"],
+      "milestone": "All checks right on one day."
+    },
+    {
+      "id": "g4-m11-l04-c3",
+      "prompt": "Say: 'Kai walks 1/2 km to the park and 1/2 km back, 3 days a week. How far is that in a week, in meters? Show it on a number line.'",
+      "lookFor": "3,000 m, because each day is 500 m + 500 m = 1,000 m, and 3 days is 3,000 m, with the jumps shown on a number line.",
+      "ifNotYet": "Draw a number line from 0 to 1 km with 1/2 km marked as 500 m. Jump half by half. Practice one fraction-of-a-unit problem a day for a week.",
+      "standards": ["4.MD.A.2"],
+      "milestone": "All checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m11-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Fractions, decimals and money in measurement",
+        "instructions_parent": "Your child writes each answer with its unit in the box. For 5 to 9 they draw a diagram or count out money in the work space. Play coins and bills help.",
+        "items": [
+          {"type": "problem", "text": "How many minutes is 1/2 of an hour?", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "How many minutes is 1/4 of an hour?", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "How many grams is 1/2 kg?", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "How many milliliters is 3 1/2 L?", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "A swim lesson starts at 3:15 and lasts 3/4 of an hour. When does it end?", "answer": "box", "work": 0.6, "box_width": 1.6},
+          {"type": "problem", "text": "Apples cost $1.25 each. How much do 4 apples cost?", "answer": "box", "work": 0.6, "box_width": 1.6},
+          {"type": "problem", "text": "Zainab buys a kite for $3.60 and a ball for $2.75. How much does Zainab spend?", "answer": "box", "work": 0.6, "box_width": 1.6},
+          {"type": "problem", "text": "Zainab pays for the kite and ball with a $10 bill. How much change does Zainab get?", "answer": "box", "work": 0.6, "box_width": 1.6},
+          {"type": "problem", "text": "Ines runs 1/4 km, rests, then runs 3/4 km. How many meters does Ines run in all?", "answer": "box", "work": 0.6, "box_width": 1.6},
+          {"type": "problem", "text": "Teddy says 2 1/2 hours is 250 minutes. Fix Teddy's work.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A fraction of a unit can be changed into a smaller unit. Half an hour is 30 minutes.", "show": [{"text": "1/2 hour = 30 min"}, {"text": "1/4 hour = 15 min"}, {"text": "1/2 L = 500 mL"}]},
+      {
+        "type": "choose",
+        "say": "How many minutes is 3/4 of an hour?",
+        "options": [{"text": "45 minutes"}, {"text": "34 minutes"}, {"text": "75 minutes"}],
+        "answer": 0,
+        "hints": [
+          "A quarter of an hour is 15 minutes. How many quarters are in 3/4?",
+          "What is 3 groups of 15 minutes?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many milliliters is 1/2 liter?",
+        "options": [{"text": "50 mL"}, {"text": "500 mL"}, {"text": "200 mL"}],
+        "answer": 1,
+        "hints": [
+          "A whole liter is 1,000 mL. What is half of that?",
+          "Split 1,000 into 2 equal parts."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A notebook costs 125 cents. How many cents do 3 notebooks cost?",
+        "a": 3,
+        "b": 125,
+        "op": "×",
+        "options": [128, 375, 3125],
+        "answer": 375,
+        "hints": [
+          "3 groups of 125. What is 3 × 100? What is 3 × 25?",
+          "Put 300 and 75 together."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Lia buys juice for $2.40 and a sandwich for $4.85. Lia pays with $10. How much change does Lia get?",
+        "options": [{"text": "$3.25"}, {"text": "$7.25"}, {"text": "$2.75"}],
+        "answer": 2,
+        "hints": [
+          "Find the total cost first. What is $2.40 + $4.85?",
+          "The total is $7.25. Count up from $7.25 to $10.00."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ben walks 1/2 km to school and 1/2 km home, every day for 5 days. How far is that in all?",
+        "options": [{"text": "5 km"}, {"text": "2 1/2 km"}, {"text": "10 km"}],
+        "answer": 0,
+        "hints": [
+          "How far does Ben walk in one day, there and back?",
+          "Two halves make 1 whole km each day. How many days?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A recipe needs 1/4 kg of butter. How many grams is that?",
+        "options": [{"text": "25 g"}, {"text": "400 g"}, {"text": "250 g"}],
+        "answer": 2,
+        "hints": [
+          "A kilogram is 1,000 g. Split it into 4 equal parts.",
+          "Half of 1,000 is 500. What is half of 500?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You used fractions and money to solve measurement problems.",
+        "offscreen": "Look at a price tag at home or in a store. How much change would you get from $10?"
+      }
+    ]
+  }
+}

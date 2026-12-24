@@ -1,0 +1,289 @@
+{
+  "id": "k3-m04-l06",
+  "order": 6,
+  "title": "Compare shapes: sides, corners and faces",
+  "strand": "math",
+  "domain": "Math",
+  "week": 12,
+  "standards": ["K.G.B.4"],
+  "objective": "Your child compares two flat or solid shapes of different sizes and turns, using their own words plus side, corner and face ('Both have 4 corners, but the rectangle's sides aren't all the same'), counts sides and corners, and sorts solids by whether they roll, stack or both.",
+  "objectiveChild": "I can tell how two shapes are the same and how they are different.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "2D shape cards",
+    "Small sticky dots or stickers for marking corners",
+    "4 straws or pencils of the same length",
+    "A hardcover book propped up as a ramp",
+    "A can",
+    "A ball",
+    "A small box",
+    "A block",
+    "A die (cube)"
+  ],
+  "manipulatives": ["k3-pr-shape-cards", "k3-pr-sorting-mats"],
+  "vocabulary": [
+    {"word": "side", "meaning": "A straight line on the edge of a flat shape."},
+    {"word": "corner", "meaning": "Where two sides meet. Grown-ups also call it a vertex."},
+    {"word": "face", "meaning": "A flat side on a solid shape."},
+    {"word": "same / different", "meaning": "Same means alike. Different means not alike."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m04-l06-c1",
+      "prompt": "Show a hexagon. 'How many corners?'",
+      "lookFor": "6",
+      "ifNotYet": "Play Shape Twins and the ramp game for another day, using the sentence frames, before the build and draw lesson.",
+      "standards": ["K.G.B.4"],
+      "milestone": "4 of 4 correct, or 3 of 4 with answers that name a shape part."
+    },
+    {
+      "id": "k3-m04-l06-c2",
+      "prompt": "Show a square and a rectangle. 'How are they the same?'",
+      "lookFor": "Both have 4 sides and 4 (square) corners.",
+      "ifNotYet": "Play Shape Twins and the ramp game for another day, using the sentence frames, before the build and draw lesson.",
+      "standards": ["K.G.B.4"],
+      "milestone": "4 of 4 correct, or 3 of 4 with answers that name a shape part."
+    },
+    {
+      "id": "k3-m04-l06-c3",
+      "prompt": "Show a triangle and a circle. 'How are they different?'",
+      "lookFor": "The triangle has 3 corners and straight sides; the circle has no corners and is round.",
+      "ifNotYet": "Play Shape Twins and the ramp game for another day, using the sentence frames, before the build and draw lesson.",
+      "standards": ["K.G.B.4"],
+      "milestone": "4 of 4 correct, or 3 of 4 with answers that name a shape part."
+    },
+    {
+      "id": "k3-m04-l06-c4",
+      "prompt": "Show a can and a ball. 'Which one can stack? Why?'",
+      "lookFor": "The can, because it has a flat face.",
+      "ifNotYet": "Play Shape Twins and the ramp game for another day, using the sentence frames, before the build and draw lesson.",
+      "standards": ["K.G.B.4"],
+      "milestone": "4 of 4 correct, or 3 of 4 with answers that name a shape part."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m04-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Same and Different",
+        "instructions_parent": "Read each line to your child. For counting rows, have them put a dot on each corner as they count, then write the number. For the last box, write down what they say if they can't write it yet.",
+        "items": [
+          {
+            "type": "shapes",
+            "prompt": "Count the corners. Write the number under each shape.",
+            "shapes": [
+              {"shape": "triangle", "rotation": 0, "size": "medium"},
+              {"shape": "square", "rotation": 45, "size": "medium"},
+              {"shape": "hexagon", "rotation": 0, "size": "medium"},
+              {"shape": "circle", "rotation": 0, "size": "medium"}
+            ]
+          },
+          {
+            "type": "shapes",
+            "prompt": "Count the sides. Write the number under each shape.",
+            "shapes": [
+              {"shape": "rectangle", "rotation": 90, "size": "large"},
+              {"shape": "triangle", "rotation": 180, "size": "small"},
+              {"shape": "hexagon", "rotation": 30, "size": "small"}
+            ]
+          },
+          {
+            "type": "shapes",
+            "prompt": "Circle the shape with more corners.",
+            "shapes": [
+              {"shape": "triangle", "rotation": 0, "size": "large"},
+              {"shape": "rectangle", "rotation": 0, "size": "small"}
+            ]
+          },
+          {
+            "type": "shapes",
+            "prompt": "These two are both triangles. Color them the same color.",
+            "shapes": [
+              {"shape": "triangle", "rotation": 0, "size": "large"},
+              {"shape": "square", "rotation": 0, "size": "medium"},
+              {"shape": "triangle", "rotation": 200, "size": "small"}
+            ]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw a shape with 4 corners. Then draw a shape with no corners.",
+            "lines": 0
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-shape-cards", "k3-pr-sorting-mats"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Count the sides and corners. Tap the right shape. Tap the shape with 3 corners.",
+        "options": [
+          {"shape": "square", "size": 0.75},
+          {"shape": "triangle", "rotate": 180, "size": 1},
+          {"shape": "hexagon", "size": 0.5}
+        ],
+        "answer": 1,
+        "hints": [
+          "Count the sides or corners on each shape with your finger. Which one has the number you heard?",
+          "If it asks about faces, think: does the solid have any flat parts?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the shape with no corners.",
+        "options": [
+          {"shape": "rectangle", "size": 0.75},
+          {"shape": "triangle", "size": 0.5},
+          {"shape": "circle", "size": 0.75}
+        ],
+        "answer": 2,
+        "hints": [
+          "Count the sides or corners on each shape with your finger. Which one has the number you heard?",
+          "If it asks about faces, think: does the solid have any flat parts?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the shape with 6 sides.",
+        "options": [
+          {"shape": "hexagon", "rotate": 30, "size": 0.75},
+          {"shape": "trapezoid", "size": 0.75},
+          {"shape": "square", "rotate": 45, "size": 0.75}
+        ],
+        "answer": 0,
+        "hints": [
+          "Count the sides or corners on each shape with your finger. Which one has the number you heard?",
+          "If it asks about faces, think: does the solid have any flat parts?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the shape with 4 sides that are all the same length.",
+        "options": [
+          {"shape": "rectangle", "size": 1},
+          {"shape": "square", "rotate": 30, "size": 0.5},
+          {"shape": "triangle", "rotate": 90, "size": 0.75}
+        ],
+        "answer": 1,
+        "hints": [
+          "Count the sides or corners on each shape with your finger. Which one has the number you heard?",
+          "If it asks about faces, think: does the solid have any flat parts?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the solid shape that has no flat faces.",
+        "options": [
+          {"shape": "cube", "size": 0.75},
+          {"shape": "cylinder", "size": 0.75},
+          {"shape": "sphere", "size": 0.75}
+        ],
+        "answer": 2,
+        "hints": [
+          "Count the sides or corners on each shape with your finger. Which one has the number you heard?",
+          "If it asks about faces, think: does the solid have any flat parts?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Does it roll, stack, or do both? Sort it.",
+        "bins": [{"text": "rolls"}, {"text": "stacks"}],
+        "items": [
+          {"picture": "ball", "bin": 0},
+          {"picture": "dice", "bin": 1},
+          {"picture": "orange", "bin": 0},
+          {"picture": "box", "bin": 1}
+        ],
+        "hints": [
+          "Does it have a round part that could roll? Does it have a flat part to stack on?",
+          "If it has both a flat part and a round part, which group is that?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Does it roll, stack, or do both? Sort it.",
+        "bins": [{"text": "rolls"}, {"text": "stacks"}, {"text": "both"}],
+        "items": [
+          {"picture": "can", "bin": 2},
+          {"picture": "globe", "bin": 0},
+          {"picture": "gift", "bin": 1},
+          {"picture": "drum", "bin": 2}
+        ],
+        "hints": [
+          "Does it have a round part that could roll? Does it have a flat part to stack on?",
+          "If it has both a flat part and a round part, which group is that?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Does it roll, stack, or do both? Sort it.",
+        "bins": [{"text": "rolls"}, {"text": "stacks"}, {"text": "both"}],
+        "items": [
+          {"picture": "candle", "bin": 2},
+          {"picture": "ball", "bin": 0},
+          {"picture": "book", "bin": 1}
+        ],
+        "hints": [
+          "Does it have a round part that could roll? Does it have a flat part to stack on?",
+          "If it has both a flat part and a round part, which group is that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen and choose. A big triangle and a tiny triangle. How are they the same?",
+        "options": [
+          {"text": "Both have 3 corners."},
+          {"text": "Both are big."},
+          {"text": "Both are round."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Picture both shapes. How many corners does each one have?",
+          "Look at the sides too. Which answer is true for both, or tells them apart?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A square and a triangle. Which has more corners?",
+        "options": [{"text": "the square"}, {"text": "the triangle"}, {"text": "the same"}],
+        "answer": 0,
+        "hints": [
+          "Picture both shapes. How many corners does each one have?",
+          "Look at the sides too. Which answer is true for both, or tells them apart?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A square and a rectangle both have 4 corners. What is different?",
+        "options": [
+          {"text": "The square's sides are all the same length."},
+          {"text": "The rectangle is round."},
+          {"text": "The square has 3 sides."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Picture both shapes. How many corners does each one have?",
+          "Look at the sides too. Which answer is true for both, or tells them apart?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A can and a ball both roll. What does the can have that the ball does not?",
+        "options": [{"text": "flat circle faces"}, {"text": "a point"}, {"text": "nothing"}],
+        "answer": 0,
+        "hints": [
+          "Picture both shapes. How many corners does each one have?",
+          "Look at the sides too. Which answer is true for both, or tells them apart?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Ramp race: Let each solid go at the top of the ramp. Which roll? Which slide or stay? Then stack them. Your child tells you which part of the shape made it roll (curved) or stack (flat face)."
+      }
+    ]
+  }
+}

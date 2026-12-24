@@ -1,0 +1,163 @@
+{
+  "id": "g8-w04-l01",
+  "order": 1,
+  "title": "Arguing a history question with claims and evidence",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["WHST.6-8.1.a", "WHST.6-8.1.b"],
+  "objective": "Your child writes an argument on a history question, whether the Erie Canal was worth its cost: they introduce a precise claim, acknowledge the opposing and alternate claims and distinguish theirs from them, and organize the reasons and evidence in a logical order. They support the claim with logical reasoning and relevant, accurate data and evidence from credible sources that show they understand the history.",
+  "objectiveChild": "I can argue a history question with a precise claim that I set apart from other claims, reasons in a logical order, and accurate data from credible sources.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The four Erie Canal sources in this lesson, copied or printed in large type",
+    "10 index cards cut in half, for evidence cards",
+    "A sheet of paper with three columns: Worth it, Not worth it, Can't use",
+    "Lined paper",
+    "A pencil",
+    "Two highlighters",
+    "A piece of string or yarn about 1 yard long",
+    "A paper clip"
+  ],
+  "vocabulary": [
+    {"word": "claim", "meaning": "The position your argument proves, said precisely: what, for whom and by what measure."},
+    {"word": "opposing claim", "meaning": "The position on the other side of the question, such as \"the canal was not worth it\"."},
+    {"word": "alternate claim", "meaning": "A different position that is neither yours nor the direct opposite, such as \"worth it at first, but not once railroads came\"."},
+    {"word": "distinguish", "meaning": "To show exactly where your claim differs from another one, not just mention that the other one exists."},
+    {"word": "logical order", "meaning": "An order in which each reason sets up the next, such as a cause before its effects."},
+    {"word": "reasoning", "meaning": "The sentences that explain why a piece of evidence supports the claim."},
+    {"word": "credible source", "meaning": "A source you can trust because of who made it, what they know, when and why they made it."},
+    {"word": "freight", "meaning": "Goods carried by wagon, boat or train for pay."}
+  ],
+  "prerequisites": ["g8-w01-l01", "g8-w01-l02"],
+  "checks": [
+    {
+      "id": "g8-w04-l01-c1",
+      "prompt": "Say: 'Write a precise claim about whether the Erie Canal was worth its cost. Then write a sentence that acknowledges the opposing claim and one that distinguishes your claim from it. Then list your reasons in the order you would use them, and tell me why that order.'",
+      "lookFor": "A claim that says worth it or not, for whom or by what measure (not just 'the canal was important'); the opposing claim stated fairly; a sentence that shows exactly where the claims part ways (for example, the critics judged before the results were in); and reasons in a logical order with a reason for it, such as cheaper freight first because it caused the growth that followed.",
+      "ifNotYet": "Lay out the evidence cards again and ask 'Worth it for whom?' until the claim names someone. For the order, put the reasons on separate cards and ask 'Which one does a reader need first to understand the others?'",
+      "standards": ["WHST.6-8.1.a"],
+      "milestone": "Introduces a claim, acknowledges and distinguishes it from alternate or opposing claims, and organizes reasons and evidence logically."
+    },
+    {
+      "id": "g8-w04-l01-c2",
+      "prompt": "Say: 'Write one body paragraph for your first reason. Use data from the most credible source, say where it comes from, and explain why it supports your claim. Then tell me why you left Source D out.'",
+      "lookFor": "A reason, accurate data (such as about $100 a ton by wagon and about $10 by canal boat) credited to Source A or its author, two or three sentences of reasoning that explain what the data changed and for whom; and Source D left out because it has no author or date and is inaccurate (the canal did not reach the Mississippi).",
+      "ifNotYet": "Point to the number in the paragraph and ask 'So what changed, and for whom?' Write the answer as the next sentence. For credibility, ask 'Who wrote it? When? Is it right?' one question at a time.",
+      "standards": ["WHST.6-8.1.b"],
+      "milestone": "Supports claims with logical reasoning and relevant, accurate data and evidence from credible sources that show an understanding of the topic."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-w04-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Arguing a history question with claims and evidence",
+        "instructions_parent": "Keep the four Erie Canal sources on the table. Your child writes each answer on the page; items 6 to 8 are about other history questions. A calculator is fine for item 4.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Rank the four sources from most to least credible, with one reason for each.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Ifeoma's poster for the library's history night says only \"The Erie Canal was important.\" Turn it into a precise claim.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write one sentence that acknowledges the opposing claim and one that distinguishes your claim from it.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "The freight cost fell from about $100 to about $10 a ton. By what percent did it fall? Write a sentence that uses this fact as evidence and says where the data comes from.", "answer": "lines", "lines": 3, "work": 0.5},
+          {"type": "problem", "text": "Your friend's argument gives these reasons in this order: (a) trade through New York City's port boomed; (b) shipping got cheap; (c) towns along the route grew. Put them in a more logical order and explain why.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Which evidence is relevant to the claim \"Railroads were better than canals for moving freight by the 1850s\"?\n(a) Railroads could run in winter, when canals froze.\n(b) The Erie Canal opened in 1825.\n(c) Railroads could be built over hills where canals needed many locks.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Tomasz's essay says: \"The Erie Canal was worth it because my teacher says so.\" What is wrong with this support, and how could Tomasz fix it?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Your town council votes next month on spending $1.2 million to turn the closed 1910 train station into a museum. Plan an argument for the public comment night. Write a claim, an opposing claim, two reasons in a logical order, the evidence you would need for each, and where you could find it.", "answer": "lines", "lines": 8}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read the four Erie Canal sources together before this game. Your child picks a precise claim, sorts evidence by side and by whether it can be used, picks a sentence that really distinguishes two claims, puts reasons in a logical order and picks reasoning that explains a number.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A history argument needs a precise claim, a fair look at the other side, reasons in a logical order, and accurate data from credible sources, explained.",
+        "show": {"text": "Claim. Other side. Order. Data. Reasoning."}
+      },
+      {
+        "type": "choose",
+        "say": "Which is the most precise claim about the Erie Canal?",
+        "options": [
+          {"text": "The Erie Canal was worth its cost because it cut shipping prices by about 90 percent and set off a boom in trade."},
+          {"text": "The Erie Canal was a canal in New York."},
+          {"text": "The Erie Canal was important."}
+        ],
+        "answer": 0,
+        "hints": [
+          "A precise claim can be argued, and it says by what measure.",
+          "One choice is just a fact, and one is too vague to prove. Which one says worth it, and why?"
+        ],
+        "praise": "Yes. It takes a side and names the measure, so a reader knows what you have to prove."
+      },
+      {
+        "type": "sort",
+        "say": "Sort each piece of evidence: can you use it for an argument, or not?",
+        "bins": [{"text": "Can use"}, {"text": "Can't use"}],
+        "items": [
+          {"text": "Freight fell from about $100 to about $10 a ton (museum historian)", "bin": 0},
+          {"text": "The canal connected New York City to the Mississippi (anonymous post)", "bin": 1},
+          {"text": "Some other states' canals lost money (history book)", "bin": 0},
+          {"text": "It made EVERYONE rich (anonymous post)", "bin": 1},
+          {"text": "Workers fell ill with fevers in marshy stretches (museum historian)", "bin": 0},
+          {"text": "My teacher says it was the best canal", "bin": 1}
+        ],
+        "hints": [
+          "Ask who said it, and whether it is accurate. Evidence for the other side can still be used.",
+          "An anonymous post that gets the route wrong, a claim about everyone and a bare opinion can't be used. Named sources with specific facts can."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence distinguishes the claim from the opposing claim, instead of just mentioning it?",
+        "options": [
+          {"text": "Some people disagree with me."},
+          {"text": "Critics were wrong and silly."},
+          {"text": "Critics feared the cost, and that was fair in 1817, but they judged before the canal opened, and the results outweighed the risk."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Distinguishing shows exactly where the two claims part ways.",
+          "One choice only says others disagree. One insults them. Which one admits what is fair and then shows the difference?"
+        ],
+        "praise": "Exactly. It treats the other side fairly and pinpoints where your claim differs."
+      },
+      {
+        "type": "order",
+        "say": "Put these reasons in a logical order, cause first.",
+        "items": [
+          {"text": "Shipping a ton of goods got about ten times cheaper."},
+          {"text": "Farmers around the Great Lakes could sell crops in eastern cities."},
+          {"text": "Towns along the route grew quickly."},
+          {"text": "Trade through the port of New York City boomed."}
+        ],
+        "hints": [
+          "What had to happen before farmers could sell crops in the east?",
+          "Start with the cause, cheaper shipping, and end with the biggest result."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "After the freight costs, which sentence is the best reasoning?",
+        "options": [
+          {"text": "That is a big difference in numbers."},
+          {"text": "At a tenth of the old price, farmers far from the coast could afford to ship wheat east, so money flowed back to the towns along the route."},
+          {"text": "The canal was 363 miles long."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Reasoning explains why the data supports the claim: what changed, and for whom.",
+          "One choice only repeats that the numbers differ. One adds an unrelated fact. Which one explains the effect on people?"
+        ],
+        "praise": "Right. You explained what the number changed and for whom, which is what makes data into evidence."
+      },
+      {
+        "type": "done",
+        "say": "You built a history argument with a precise claim, a fair look at the other side and data that you explained!",
+        "offscreen": "Pick a big project in your town, like a new bridge or library. Write one precise claim about whether it was worth it."
+      }
+    ]
+  }
+}

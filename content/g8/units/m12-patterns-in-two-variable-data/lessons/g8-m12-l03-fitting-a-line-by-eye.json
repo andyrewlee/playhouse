@@ -1,0 +1,147 @@
+{
+  "id": "g8-m12-l03",
+  "order": 3,
+  "title": "Fitting a line by eye",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.SP.A.2", "MP3"],
+  "objective": "Your child learns that straight lines are widely used to model relationships between two quantities, and that they only make sense when the scatter plot looks linear. For a plot that does, they fit a line by eye that follows the direction of the dots with about as many dots above it as below it all along its length. They judge how well a line fits by measuring each dot's vertical miss from the line and adding the sizes of the misses, and they argue which of two lines fits better.",
+  "objectiveChild": "I can fit a straight line to a scatter plot by eye and judge how close the points are to it.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Graph paper",
+    "A ruler",
+    "Uncooked spaghetti",
+    "Colored pencils",
+    "A calculator",
+    "A tape measure",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "linear model", "meaning": "A straight line used to describe and predict a pattern in two-variable data."},
+    {"word": "line of fit", "meaning": "A straight line drawn through the middle of a linear scatter plot, close to as many dots as possible."},
+    {"word": "miss", "meaning": "How far a dot is above or below the line, measured straight up or down: the actual value minus the line's value. Statisticians call it a residual."},
+    {"word": "fit", "meaning": "How well a line matches the data. A good fit has small misses, spread above and below the line all along it."}
+  ],
+  "prerequisites": ["g8-m12-l02"],
+  "checks": [
+    {
+      "id": "g8-m12-l03-c1",
+      "prompt": "Write Femur length (cm) 36, 38, 40, 42, 44, 46, 48, 50 and Height (cm) 161, 163, 172, 174, 179, 187, 189, 197. Say: 'A line of fit goes through (40, 170) and (48, 190). Find the line's height at each femur length, each dot's miss, and the total size of the misses. Is it a good fit?'",
+      "lookFor": "The line rises 20 cm over 8 cm, so 2.5 cm of height for each cm of femur: its values are 160, 165, 170, 175, 180, 185, 190, 195. The misses are +1, −2, +2, −1, −1, +2, −1, +2. The sizes add to 12 cm, an average miss of 1.5 cm, with 4 dots above and 4 below spread along the whole line: a good fit.",
+      "ifNotYet": "Make a three-row table: actual height, line's height, miss. Fill in the line's row first by adding 2.5 each time the femur grows by 1 cm (5 for every 2 cm). Then subtract down each column.",
+      "standards": ["8.SP.A.2", "MP3"],
+      "milestone": "Finds the misses from a line and uses their size and balance to judge the fit."
+    },
+    {
+      "id": "g8-m12-l03-c2",
+      "prompt": "Say: 'Two lines are drawn on the same scatter plot. Line B has all 8 dots above it, with misses from 2 to 12. Line C has dots above it at the left end and below it at the right end, with misses from 1 to 7. What is wrong with each line? How would you move each one?'",
+      "lookFor": "Line B is too low (and too flat): every dot is above it, so it should move up and tilt to follow the dots. Line C has the wrong slope: it is too steep, starting below the dots on the left and ending above them on the right, so it should be tilted to be less steep. A good line has dots above and below it all along its length.",
+      "ifNotYet": "Draw both lines on the femur plot with your child and lay spaghetti on top. Ask 'Where are the dots compared with the spaghetti at the left end? At the right end?'",
+      "standards": ["8.SP.A.2"],
+      "milestone": "Reads the pattern of misses to say how a poor line should change."
+    },
+    {
+      "id": "g8-m12-l03-c3",
+      "prompt": "Say: 'Would you fit a straight line to the braking distances: 5, 20, 45, 80, 125 and 180 feet at 10, 20, 30, 40, 50 and 60 mph? Convince me.'",
+      "lookFor": "No. The pattern is curved (the jumps 15, 25, 35, 45, 55 keep growing), so any straight line would be too high in the middle and too low at both ends, or the other way round. A straight line only makes a good model when the scatter plot looks linear.",
+      "ifNotYet": "Plot the braking data and try three spaghetti lines. Ask 'Can any one of them keep dots above and below it all along?'",
+      "standards": ["8.SP.A.2"],
+      "milestone": "Explains that a line is a good model only for a linear-looking plot."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m12-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Fitting a line by eye",
+        "instructions_parent": "The femur card, its scatter plot with Line A drawn, and the commute data are printed with the problems. Your child writes each miss in the tables (above the line is +, below is −) and plots problem 8 on the grid, which has its scales and axis titles printed.",
+        "items": [
+          {"type": "info", "title": "Femur and height card (8 adults)", "text": "Line A goes through (40, 170) and (48, 190).", "visual": [{"kind": "table", "rows": [["Femur length (cm)", "36", "38", "40", "42", "44", "46", "48", "50"], ["Height (cm)", "161", "163", "172", "174", "179", "187", "189", "197"]], "header": false, "min_cell": 0.45}, {"kind": "coordinate", "size": 10, "x_start": 34, "x_step": 2, "y_start": 150, "y_step": 5, "x_label": "Femur length (cm)", "y_label": "Height (cm)", "points": [{"x": 36, "y": 161}, {"x": 38, "y": 163}, {"x": 40, "y": 172}, {"x": 42, "y": 174}, {"x": 44, "y": 179}, {"x": 46, "y": 187}, {"x": 48, "y": 189}, {"x": 50, "y": 197}], "segments": [{"x1": 34, "y1": 155, "x2": 52, "y2": 200}]}]},
+          {"type": "problem", "text": "For Line A on the femur plot, the misses are +1, −2, +2, −1, −1, +2, −1 and +2. How many dots are above the line? What is the average size of a miss?", "answer": "box", "box_width": 1.8, "work": 0.4},
+          {"type": "problem", "text": "A line has 7 dots above it and 1 below. Is it a good line of fit? How should it change?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "On a plot, the dots are below a line at the left end and above it at the right end. Is the line too steep or not steep enough?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Kenji tracked typing practice: hours practiced 1, 2, 3, 4, 5, 6 and typing speed (words per minute) 22, 27, 30, 36, 39, 44. Line P gives 22, 26, 30, 34, 38, 42 for those hours. Line Q gives 23, 27, 31, 35, 39, 43. Find each line's misses and their total size. Which line fits better, and why?", "answer": "lines", "lines": 2, "visual": {"kind": "table", "rows": [["Hours practiced", "1", "2", "3", "4", "5", "6"], ["Typing speed (wpm)", "22", "27", "30", "36", "39", "44"], ["Line P", "22", "26", "30", "34", "38", "42"], ["Miss for Line P", "", "", "", "", ""], ["Line Q", "23", "27", "31", "35", "39", "43"], ["Miss for Line Q", "", "", "", "", ""]], "header": false, "min_cell": 0.55}},
+          {"type": "problem", "text": "Line C goes through (40, 168) and (48, 196). How much does it rise for each cm of femur?", "answer": "box", "work": 0.4},
+          {"type": "problem", "text": "Use Line A to estimate the height of a person with a femur of 44 cm, and of 47 cm.", "answer": "box", "box_width": 1.8, "work": 0.5},
+          {"type": "problem", "text": "Farida says: \"The best line always goes through the first dot and the last dot.\" What would you tell Farida?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Plot the commute data from last lesson. Fit a line by eye. Should the outlier at (2, 40) pull your line up? Explain.", "answer": "lines", "lines": 2, "visual": [{"kind": "table", "rows": [["Distance from school (miles)", "0.5", "1", "1.5", "2", "2", "3", "3.5", "4", "5", "6"], ["Commute time (minutes)", "5", "8", "10", "12", "40", "16", "18", "20", "24", "27"]], "header": false, "min_cell": 0.4}, {"kind": "coordinate", "size": 12, "x_step": 0.5, "y_step": 5, "x_label": "Distance from school (miles)", "y_label": "Commute time (minutes)", "label_every": 2}]},
+          {"type": "problem", "text": "Would you model the square tiles (sides 1, 2, 3, 4, 5 cm; areas 1, 4, 9, 16, 25 square cm) with a straight line? Why or why not?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Make up 5 points with a positive linear association, and two lines: one that fits well and one with every point above it. Find the total misses for both.", "answer": "lines", "lines": 1, "visual": {"kind": "table", "rows": [["x", "", "", "", "", ""], ["y", "", "", "", "", ""], ["Good line", "", "", "", "", ""], ["Miss", "", "", "", "", ""], ["Low line", "", "", "", "", ""], ["Miss", "", "", "", "", ""]], "header": false, "min_cell": 0.6}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A good line of fit follows the direction of the dots, with about as many above it as below it all along its length. The miss is the actual value minus the line's value. Smaller misses mean a closer fit.", "show": [{"text": "Follow the direction of the dots"}, {"text": "About half above, half below, all along"}, {"text": "Miss = actual − line's value"}, {"text": "Smaller misses: closer fit"}]},
+      {
+        "type": "choose",
+        "say": "Which line fits the femur data better? Line A has 4 dots above it and 4 below, with misses of 1 or 2 cm. Line B has all 8 dots above it, with misses up to 12 cm.",
+        "options": [{"text": "Line B"}, {"text": "They fit equally well"}, {"text": "Line A"}],
+        "answer": 2,
+        "hints": [
+          "A good line has dots on both sides of it. Which line has dots only on one side?",
+          "Compare the sizes of the misses too. Which line's dots are closer to it?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "The line predicts a height of 185 cm, but the person is 187 cm tall. How many cm above the line is the dot?",
+        "a": 187,
+        "b": 185,
+        "op": "-",
+        "options": [2, 3, 372],
+        "answer": 2,
+        "hints": [
+          "The miss is the actual height minus the line's height. Which number is the actual height?",
+          "Subtract the line's height from the actual height."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each description of a line: good fit or poor fit?",
+        "bins": [{"text": "Good fit"}, {"text": "Poor fit"}],
+        "items": [
+          {"text": "About half the dots above and half below, all with small misses", "bin": 0},
+          {"text": "Every dot is above the line", "bin": 1},
+          {"text": "Dots above the line on the left end and below it on the right end", "bin": 1},
+          {"text": "Follows the direction of the dots, with small misses on both sides", "bin": 0},
+          {"text": "The line slopes down, but the dots rise from left to right", "bin": 1},
+          {"text": "Misses of about 1 above and below, spread along the whole line", "bin": 0}
+        ],
+        "hints": [
+          "For each line, ask: are there dots on both sides, all along it, and are the misses small?",
+          "A line with all its dots on one side, or above at one end and below at the other, needs to move or tilt."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The sizes of Line A's misses add to 12 cm and the sizes of Line C's misses add to 32 cm, for the same 8 dots. What does that tell you?",
+        "options": [{"text": "Line C fits the dots more closely"}, {"text": "Line A fits the dots more closely"}, {"text": "You can't compare lines by their misses"}],
+        "answer": 1,
+        "hints": [
+          "Is a big total miss a sign that the dots are near the line or far from it?",
+          "The smaller the total of the misses, the closer the dots are to the line."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which data set should NOT be modeled with a straight line?",
+        "options": [{"text": "Braking distances 5, 20, 45, 80, 125 feet as the speed goes up by 10 mph each time"}, {"text": "Temperatures 68, 66, 62, 59, 55 °F as the elevation goes up by 1,000 feet each time"}, {"text": "Battery 100, 88, 75, 64, 51 percent as the hours go up by 1 each time"}],
+        "answer": 0,
+        "hints": [
+          "Find the jumps in each list. Which list's jumps are about the same each time, and which list's keep growing?",
+          "A straight line fits jumps that are about equal. Growing jumps make a curve."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You fit lines by eye and judged them by their misses.",
+        "offscreen": "Measure the height and the arm span of 4 or more people. Plot them, lay spaghetti for a line of fit, and count the dots above and below it."
+      }
+    ]
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "id": "g5-h03-l01",
+  "order": 1,
+  "title": "People held in slavery, and how they resisted",
+  "strand": "history",
+  "domain": "History",
+  "standards": [
+    "D2.His.6.3-5",
+    "D2.His.3.3-5"
+  ],
+  "objective": "Your child compares an enslaver's 1835 notice with Harriet Jacobs's own words about the same escape, and explains how what each writer wanted shaped what they wrote. They learn many ways that enslaved people resisted, and write questions about the people and groups who did.",
+  "objectiveChild": "I can explain why two people told the same story differently, and ask good questions about people who resisted slavery.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "Two sheets with Paper A and Paper B",
+    "A tape measure",
+    "String or tape for the floor",
+    "Paper, a pencil and two colored pencils",
+    "A library book or museum website"
+  ],
+  "vocabulary": [
+    {
+      "word": "enslaved person",
+      "meaning": "Someone who is held in slavery by others."
+    },
+    {
+      "word": "resist",
+      "meaning": "To push back, in the open or in secret."
+    },
+    {
+      "word": "perspective",
+      "meaning": "How things look from where someone stands."
+    },
+    {
+      "word": "abscond",
+      "meaning": "To run away in secret."
+    },
+    {
+      "word": "reward",
+      "meaning": "Money offered for finding someone or something."
+    }
+  ],
+  "prerequisites": [
+    "g5-h02-l04"
+  ],
+  "checks": [
+    {
+      "id": "g5-h03-l01-c1",
+      "prompt": "Say: 'A factory owner writes, \"My workers are happy.\" A worker writes, \"We are tired and afraid.\" They are writing about the same week. Why are the two so different?'",
+      "lookFor": "Explains that each writer saw different things and wanted something different from readers, and doesn't only say that one is lying.",
+      "ifNotYet": "Use two family members' accounts of one real event. Ask what each saw and what each wanted you to think.",
+      "standards": [
+        "D2.His.6.3-5"
+      ],
+      "milestone": "Explains how a person's point of view shapes the sources they make."
+    },
+    {
+      "id": "g5-h03-l01-c2",
+      "prompt": "Say: 'Think of the people in Harriet Jacobs's story. Ask me three questions about people who changed things, and one should be about a whole group.'",
+      "lookFor": "Asks three real questions, not ones with a yes or no already in the story, and one is about a group such as families, sailors or people who escaped.",
+      "ifNotYet": "Take turns making questions from one sentence of the passage. Keep the ones that make you both curious.",
+      "standards": [
+        "D2.His.3.3-5"
+      ],
+      "milestone": "Asks questions about people and groups who shaped change."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g5-h03-l01.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "People held in slavery, and how they resisted",
+        "instructions_parent": "Read the questions through together first, and stop if your child needs to. In 7, look for an explanation from the workers' side. In 8, a good question can't be answered with one word.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "Explain in your own words why we say \"enslaved person\" and not \"slave\".",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Name four different ways that people resisted slavery.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "James Norcom wrote that Harriet Jacobs left \"without any known cause\". Why might he have written that? What would she say?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "What can we learn from his advertisement that is probably true? Why do you think so?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "How did Harriet Jacobs's family and friends help her? What were they risking?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Why did some enslavers want to stop people from learning to read?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "A plantation owner writes in a record book: \"Broken hoe, third this month. They are careless.\" Give another explanation, from the point of view of the people working in that field.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Write three questions you would like to ask about people who resisted slavery. At least one should be about a group, not just one person.",
+            "answer": "lines",
+            "lines": 4
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "People held in slavery resisted in many ways. Let's think about how we know.",
+        "show": [
+          {
+            "text": "a notice"
+          },
+          {
+            "text": "a book"
+          },
+          {
+            "text": "a letter"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why do we say \"enslaved person\"?",
+        "options": [
+          {
+            "text": "It is shorter"
+          },
+          {
+            "text": "It shows that slavery was done to a person"
+          },
+          {
+            "text": "It was the word used in 1835"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Does it tell you what someone is, or what someone did to them?",
+          "Which word comes first in your mind: the person, or the thing done?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Who most likely wrote this?",
+        "bins": [
+          {
+            "text": "Someone who wants her caught"
+          },
+          {
+            "text": "Someone who escaped"
+          }
+        ],
+        "items": [
+          {
+            "text": "A reward will be paid",
+            "bin": 0
+          },
+          {
+            "text": "I longed to see my children",
+            "bin": 1
+          },
+          {
+            "text": "She left without any cause",
+            "bin": 0
+          },
+          {
+            "text": "I would have chosen this hiding place",
+            "bin": 1
+          }
+        ],
+        "hints": [
+          "What does the writer want to happen next?",
+          "Which writer talks about their own feelings?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The notice says that Harriet Jacobs spoke well and sewed well. Why is this part probably true?",
+        "options": [
+          {
+            "text": "Newspapers never made mistakes"
+          },
+          {
+            "text": "He liked her"
+          },
+          {
+            "text": "He needed people to recognize her"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "What was the notice for?",
+          "If he got her description wrong, would anyone find her?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why did some enslavers try to stop people from learning to read?",
+        "options": [
+          {
+            "text": "Reading could help people plan and get free"
+          },
+          {
+            "text": "Books were too heavy"
+          },
+          {
+            "text": "They wanted to read all the books first"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "What could you find out from a newspaper?",
+          "What could you write for yourself, if you knew how?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Harriet Jacobs had her letters mailed from New York. What was that meant to do?",
+        "options": [
+          {
+            "text": "Get her a job there"
+          },
+          {
+            "text": "Make the doctor search in the wrong place"
+          },
+          {
+            "text": "Invite him to visit"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Where was she really hiding?",
+          "Where did he look when he saw the letter?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the best question about a group of people who resisted?",
+        "options": [
+          {
+            "text": "What year was 1835?"
+          },
+          {
+            "text": "Did Harriet have an uncle?"
+          },
+          {
+            "text": "How did families share news in secret?"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Which one is about many people?",
+          "Which one couldn't be answered with just a word?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You listened to two sides, and thought about why they differ.",
+        "offscreen": "Tell someone how Harriet Jacobs tricked the doctor. Then ask what question they would ask her."
+      }
+    ]
+  }
+}

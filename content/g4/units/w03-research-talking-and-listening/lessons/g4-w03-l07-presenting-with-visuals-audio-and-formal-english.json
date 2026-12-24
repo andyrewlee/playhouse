@@ -1,0 +1,174 @@
+{
+  "id": "g4-w03-l07",
+  "order": 7,
+  "title": "Presenting with visuals, audio and formal English",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["SL.4.4", "SL.4.5", "SL.4.6"],
+  "objective": "Your child gives an organized report on their research topic and recounts an experience in order, with relevant facts and descriptive details, speaking clearly at a pace listeners can follow. They add a visual display and an audio recording only where these help develop the main ideas. They tell apart situations that call for formal English, such as presenting, from ones where informal talk is fine, such as a small-group chat, and use formal English for the presentation.",
+  "objectiveChild": "I can give an organized report clearly, add pictures or sound that help my main ideas, and use formal English when I present.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A page of scribbled notes",
+    "A picture that has nothing to do with beavers, such as a car ad",
+    "The model report Beavers: Builders of the Pond in this lesson, copied or printed in large type",
+    "Your child's sorted note cards and written report from lesson 2",
+    "Index cards for speaking notes",
+    "Poster paper or large sheets of paper",
+    "Markers and colored pencils",
+    "A phone, tablet or computer that can record sound, used with a grown-up",
+    "A timer",
+    "A small audience, such as family members or a grandparent on a video call"
+  ],
+  "vocabulary": [
+    {"word": "report", "meaning": "A talk that shares information about a topic, organized into parts."},
+    {"word": "recount", "meaning": "To tell about something that happened, in order, with details."},
+    {"word": "pace", "meaning": "How fast or slow you speak."},
+    {"word": "visual display", "meaning": "Something listeners can look at, such as a labeled drawing, a chart, a map or a photo."},
+    {"word": "audio recording", "meaning": "Sound saved on a device so it can be played back, such as a short interview."},
+    {"word": "formal English", "meaning": "Careful, complete speech for presenting, with no slang, such as 'Beavers are skilled builders.'"},
+    {"word": "informal talk", "meaning": "Relaxed, everyday speech for chatting with family and friends, such as 'Beavers are so cool!'"}
+  ],
+  "prerequisites": ["g4-w03-l06", "g4-w03-l02"],
+  "checks": [
+    {
+      "id": "g4-w03-l07-c1",
+      "prompt": "Say: 'Give us a 2 minute report on your research topic, using only your speaking cards and your visual.' Then say: 'Now tell us about a time something didn't go the way you planned.'",
+      "lookFor": "A report with an opening that names the topic, sections in a sensible order with relevant facts and descriptive details, and a conclusion; a recount told in order (beginning, middle, end) with details; both spoken clearly, loud enough and at a pace you can follow, with pauses between parts.",
+      "ifNotYet": "Practice the report one card at a time, with a pause and a breath between cards. For the recount, give three cards: First, Then, In the end.",
+      "standards": ["SL.4.4"],
+      "milestone": "Reports on a topic and recounts an experience in an organized way, with relevant facts and details, speaking clearly at an understandable pace."
+    },
+    {
+      "id": "g4-w03-l07-c2",
+      "prompt": "Ask: 'Which visual and which recording did you add to your report? How does each one help your main idea?' Then say: 'Here are two situations: chatting with your cousin while you build a fort, and presenting your report to the family. Which needs formal English? Say your report's first sentence formally, then say how you'd tell your cousin the same fact.'",
+      "lookFor": "A visual and an audio recording that each connect to a main idea, with a reason ('The diagram shows the underwater doors, which is hard to picture from words'); the presentation named as the formal situation; a formal first sentence in complete, careful words; and a relaxed informal version for the cousin.",
+      "ifNotYet": "Hold up each part of the presentation and ask 'Which main idea does this help? Would the report be harder to understand without it?' For formal English, play Formal or informal? with five situations.",
+      "standards": ["SL.4.5", "SL.4.6"],
+      "milestone": "Adds visuals and audio that develop main ideas, and uses formal English when the situation calls for it."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-w03-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Presenting with visuals, audio and formal English",
+        "instructions_parent": "Read each item aloud if it helps. Your child circles an answer or writes on the lines, as the item says. Problems 6 to 8 are said aloud; for 7 and 8, have a timer, your child's visual and their recording ready.",
+        "items": [
+          {"type": "problem", "text": "Name two situations that call for formal English and two where informal talk is fine.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Tariq's first try at his report began: \"So, um, beavers have these, like, crazy orange teeth.\" Make it formal.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Make this sentence informal, the way you'd say it to a friend: \"Beavers store branches in the mud to eat during the winter.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Sofia's main idea is \"A beaver's tail has three jobs.\" Which visual would help her most: a labeled drawing of a beaver with arrows to the tail and a note for each job, or a photo of a river? Why?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name one audio recording that could help a report on your own topic, and say how it helps a main idea.", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "Recount, out loud and in order, a time you saw or did something connected to your topic, with at least two descriptive details. Use First, Then and In the end."},
+          {"type": "oral", "text": "Rehearse your full report twice: once to yourself, once to a grown-up with the timer. Fix one place where you went too fast."},
+          {"type": "oral", "text": "Give your report to your audience in formal English, with your visual and your recording. Afterward, invite questions and answer them."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Beavers: Builders of the Pond together before this game. Your child picks an organized opening, orders the parts of a report, chooses a visual and a recording that help the main ideas, sorts formal and informal situations, makes a sentence formal and picks a good speaking pace.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A good presentation is organized, spoken clearly, uses visuals and sound that help, and uses formal English.",
+        "show": {"text": "Organized. Clear. Helpful visuals. Formal English."}
+      },
+      {
+        "type": "choose",
+        "say": "Which is the best opening for a report to the family about beavers?",
+        "options": [{"text": "Um, so, beavers I guess."}, {"text": "Have you ever seen a tree stump chewed into a point? Today I will tell you how beavers live, from their bodies to their homes."}, {"text": "Beavers eat bark."}],
+        "answer": 1,
+        "hints": [
+          "A good opening catches the listener's interest and names the topic. Which one does both?",
+          "One starts in the middle with one fact, and one sounds unsure. Which one tells what the whole report is about?"
+        ],
+        "praise": "Yes! It hooks the listener and tells them what the report will cover."
+      },
+      {
+        "type": "order",
+        "say": "Put the parts of the report in order.",
+        "items": [
+          {"text": "Hook the listener with a question or a surprising fact"},
+          {"text": "Name the topic and what you will cover"},
+          {"text": "Share facts and details, one section at a time"},
+          {"text": "Sum up the main ideas"},
+          {"text": "Thank the audience and invite questions"}
+        ],
+        "hints": [
+          "What grabs the listener's attention before anything else?",
+          "After the hook, listeners need to know the topic. The facts come in the middle. What two things come at the end?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Your main idea is that a lodge keeps beavers safe because its doors are underwater. Which visual helps most?",
+        "options": [{"text": "A sticker of a smiling cartoon beaver"}, {"text": "A photo of your favorite lunch"}, {"text": "A labeled drawing of a lodge, cut in half to show the dry room and the underwater doors"}],
+        "answer": 2,
+        "hints": [
+          "A helpful visual shows something about the main idea that is hard to picture from words alone.",
+          "Which visual shows where the doors are?"
+        ],
+        "praise": "Right. The diagram shows what words can't, so it develops your main idea."
+      },
+      {
+        "type": "choose",
+        "say": "You could add one audio recording to your beaver report. Which one would help a main idea?",
+        "options": [{"text": "A short interview with Grandpa telling what he saw when he watched beavers build a dam"}, {"text": "Your favorite song, playing the whole time"}, {"text": "A recording of you saying your full name and home address"}],
+        "answer": 0,
+        "hints": [
+          "Which recording is about beavers and adds something your talk doesn't?",
+          "A song distracts, and your address is private information that never goes in a recording. Which one helps?"
+        ],
+        "praise": "Yes. A real eyewitness adds to your main idea about building, and it keeps private information out."
+      },
+      {
+        "type": "sort",
+        "say": "Sort the situations. Does each one call for formal English, or is informal talk fine?",
+        "bins": [{"text": "Formal English"}, {"text": "Informal talk is fine"}],
+        "items": [
+          {"text": "Presenting your research report to the family", "bin": 0},
+          {"text": "Chatting with a friend while you work on a project together", "bin": 1},
+          {"text": "Giving a speech at a library story contest", "bin": 0},
+          {"text": "Joking with your brother at lunch", "bin": 1},
+          {"text": "Recording a report for Grandma to listen to", "bin": 0},
+          {"text": "Talking with your team in a small group", "bin": 1}
+        ],
+        "hints": [
+          "Are you presenting ideas to an audience, or chatting with people close to you?",
+          "Presentations, speeches and recorded reports are formal. Chats, jokes and small-group talk can be informal."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence uses formal English for a presentation?",
+        "options": [{"text": "Beavers are, like, super good at building stuff."}, {"text": "Beavers are skilled builders who make dams out of sticks, mud and stones."}, {"text": "Beavers build stuff, it's awesome."}],
+        "answer": 1,
+        "hints": [
+          "Formal English uses complete sentences and careful words, with no slang.",
+          "Which sentence leaves out words like like, super, stuff and awesome?"
+        ],
+        "praise": "Right. Careful words and a complete sentence make it formal."
+      },
+      {
+        "type": "choose",
+        "say": "Which way of speaking helps listeners follow your report?",
+        "options": [{"text": "Speak clearly at a steady pace, and pause between sections."}, {"text": "Speak as fast as you can so it is over quickly."}, {"text": "Whisper so you don't bother anyone."}],
+        "answer": 0,
+        "hints": [
+          "Listeners need to hear every word and have time to think. Which choice gives them that?",
+          "Too fast and too quiet both make it hard to follow. Which one is steady and clear?"
+        ],
+        "praise": "Yes. A steady pace and short pauses give listeners time to take in each part."
+      },
+      {
+        "type": "done",
+        "say": "You planned an organized presentation with helpful visuals and sound, in formal English!",
+        "offscreen": "Give a grown-up a 1 minute formal report on your day, then tell it again the informal way."
+      }
+    ]
+  }
+}

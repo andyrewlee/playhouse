@@ -1,0 +1,171 @@
+{
+  "id": "g4-r01-l02",
+  "order": 2,
+  "title": "Characters, settings and events in depth",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.4.3", "RL.4.1"],
+  "objective": "Your child describes a character in depth from the character's thoughts, words and actions, and describes a setting and a key event with specific details. They explain how the setting and the event shape what the character does and feels, and back every point with evidence from the text.",
+  "objectiveChild": "I can describe a character, a setting or an event in depth, using the character's thoughts, words and actions as proof.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The story Snow Fort Day, printed in large type",
+    "The story The Brass Key from lesson 1",
+    "A large sheet of paper or a flattened grocery bag",
+    "A marker",
+    "Sticky notes",
+    "6 to 8 paper cups or blocks",
+    "10 index cards",
+    "Slips of paper",
+    "A pencil with an eraser"
+  ],
+  "vocabulary": [
+    {"word": "character trait", "meaning": "What a character is like on the inside, such as proud, kind or bossy."},
+    {"word": "in depth", "meaning": "With lots of specific details, not just one word."},
+    {"word": "setting", "meaning": "Where and when a story happens, including the weather and the mood of the place."},
+    {"word": "key event", "meaning": "An important happening that changes what comes next."},
+    {"word": "narrator", "meaning": "The voice telling the story."}
+  ],
+  "prerequisites": ["g4-r01-l01", "g3-r01-l02"],
+  "checks": [
+    {
+      "id": "g4-r01-l02-c1",
+      "prompt": "Ask: 'Describe Theo in depth. Give me one trait, then prove it with something he thinks, something he says and something he does.'",
+      "lookFor": "A trait such as proud, nervous underneath, or kind. For example: wants to look cool (he planned to walk past like he'd seen a million snowstorms, says 'I guess' as if he had better things to do) but nervous inside (his heart was pounding). Or kind: he says 'That's okay' to Bea's brother because he knew how it felt to fall in front of everybody.",
+      "ifNotYet": "Fill three cards together, Thinks, Says and Does, with one quote each. Then ask 'What kind of person thinks, says and does these things?'",
+      "standards": ["RL.4.3", "RL.4.1"],
+      "milestone": "Describes a character with a trait and evidence from thoughts, words and actions."
+    },
+    {
+      "id": "g4-r01-l02-c2",
+      "prompt": "Ask: 'Describe the setting on the morning after the storm. How does it make Theo feel and act?'",
+      "lookFor": "Deep snow: the car is a white lump, the street has disappeared, every sound is muffled. Theo has never lived with snow, so he is unsure: he wears two pairs of socks and stiff new boots and slips off the porch.",
+      "ifNotYet": "Draw the street together from the words, one detail at a time. Then ask 'Would a kid from the desert know what to do here? What does Theo do?'",
+      "standards": ["RL.4.3"],
+      "milestone": "Describes a setting with specific details and explains its effect on a character."
+    },
+    {
+      "id": "g4-r01-l02-c3",
+      "prompt": "Ask: 'Nobody laughed when Theo fell. Why was that almost worse for him? What clues help you infer it?'",
+      "lookFor": "He was embarrassed and wanted to look cool; if they had laughed it would be a joke, but the silence made him feel everyone just saw him fail. Clues: his plan to walk past like a snow expert, and later he knows exactly how it feels to land flat on your back in front of everybody.",
+      "ifNotYet": "Ask 'What was Theo's plan when he walked outside? What happened to the plan?' Then reread the sentence with 'in front of everybody'.",
+      "standards": ["RL.4.1"],
+      "milestone": "Makes an inference about a character and supports it with details."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-r01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Characters, settings and events in depth",
+        "instructions_parent": "Your child rereads Snow Fort Day first, reading the second half aloud alone from \"It turned out a block was snow\". Read each question aloud; your child answers out loud, pointing to the words in the text, then writes a short answer on the lines.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Tariq tells his class, \"I don't care who wins the spelling bee,\" but he practiced his word list every night for two weeks. What do his words show? What do his actions show?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name three details that show what Larch Street is like the morning after the storm.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What was Theo's plan when he walked outside? What happened to it?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Find one thing Theo thinks that he does not say out loud.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Describe Bea with a trait and two pieces of evidence.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Ingrid's birthday picnic is in the park, and a cold rain starts just as the cake comes out. Name two ways this setting could change what the people at the party do or feel.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why does Theo say \"That's okay\" to Bea's brother? Use the story's words.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "How does Bea's attitude toward Theo change? Prove it.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "How would the story be different if it took place in the desert?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Describe Theo at the start and at the end. How has he changed, and what caused the change?", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Snow Fort Day together before this game, and keep it nearby for evidence.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "To describe a character in depth, look at three things: what they think, what they say and what they do.",
+        "show": {"text": "Thinks. Says. Does."}
+      },
+      {
+        "type": "sort",
+        "say": "Is each detail something Theo thinks, says or does?",
+        "bins": [{"text": "Thinks"}, {"text": "Says"}, {"text": "Does"}],
+        "items": [
+          {"text": "Inside, my heart was pounding.", "bin": 0},
+          {"text": "Now we know where the weak spot was.", "bin": 1},
+          {"text": "I carried the blocks to Bea.", "bin": 2},
+          {"text": "I decided snow might not be so bad after all.", "bin": 0}
+        ],
+        "hints": [
+          "Words in quotation marks are spoken out loud. Which ones did Theo say?",
+          "Carrying is an action. Pounding hearts and decisions happen inside his head."
+        ],
+        "praise": "Yes. Thoughts, words and actions all tell us about Theo."
+      },
+      {
+        "type": "choose",
+        "say": "Theo says 'I guess' as if he has better things to do, but his heart is pounding. What does this show about him?",
+        "options": [
+          {"text": "He wants to look cool, but inside he is nervous."},
+          {"text": "He does not like Bea at all."},
+          {"text": "He is sick from the cold."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Compare what he says out loud with what he feels inside. Are they the same?",
+          "What was his plan when he walked outside? What kind of kid makes that plan?"
+        ],
+        "praise": "Right. His words and his thoughts don't match, and that tells us a lot about him."
+      },
+      {
+        "type": "choose",
+        "say": "Which details best describe the setting the morning after the storm?",
+        "options": [
+          {"text": "Bea wore an orange hat."},
+          {"text": "Mom bought new boots with a price tag on one heel."},
+          {"text": "The car was a white lump, the street had disappeared and every sound was muffled."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Setting is where and when, and what the place is like. Which choice describes the place?",
+          "Look at the paragraph that begins The first big storm came."
+        ],
+        "praise": "Yes. Those details let you see and hear the snowy street."
+      },
+      {
+        "type": "choose",
+        "say": "Why is the fort caving in a key event in the story?",
+        "options": [
+          {"text": "It shows that snow is cold and wet."},
+          {"text": "It gives Theo a chance to be kind, and Bea starts to respect him."},
+          {"text": "It makes everyone go home for lunch."}
+        ],
+        "answer": 1,
+        "hints": [
+          "A key event changes what happens next. What does Theo do right after the wall falls?",
+          "How does Bea treat Theo's idea?"
+        ],
+        "praise": "Right. After that event, Theo is part of the team."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence shows that Bea's feelings about Theo change?",
+        "options": [
+          {"text": "You heard the desert kid. Thicker."},
+          {"text": "Can you carry blocks?"},
+          {"text": "So the roof holds."}
+        ],
+        "answer": 0,
+        "hints": [
+          "At first Bea is the boss. Look for a moment when she follows someone else's idea.",
+          "What does Bea say to her brother after Theo's idea?"
+        ],
+        "praise": "Yes. She repeats Theo's idea to her brother, so now she trusts him."
+      },
+      {
+        "type": "done",
+        "say": "You described a character, a setting and an event in depth, with proof!",
+        "offscreen": "Pick a character from a show you like. Tell someone one trait, and prove it with something the character said and did."
+      }
+    ]
+  }
+}

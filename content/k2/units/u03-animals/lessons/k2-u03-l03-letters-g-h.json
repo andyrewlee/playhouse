@@ -1,0 +1,156 @@
+{
+  "id": "k2-u03-l03",
+  "order": 3,
+  "title": "Meet G and H",
+  "strand": "literacy",
+  "domain": "letters-sounds",
+  "standards": ["RF.K.1.d", "RF.K.3.a", "L.K.1.a", "RF.K.2.d"],
+  "skills": ["abc-letter-names-upper", "abc-letter-names-lower", "ph-consonant-sounds"],
+  "items": [
+    "abc-letter-names-upper.G",
+    "abc-letter-names-upper.H",
+    "abc-letter-names-lower.g",
+    "abc-letter-names-lower.h",
+    "ph-consonant-sounds.g",
+    "ph-consonant-sounds.h"
+  ],
+  "foundations": ["ELOF P-LIT 3", "CA PLF Reading 3.2"],
+  "objective": "I can name G and H and say their sounds, /g/ like goat and /h/ like hen.",
+  "objectiveChild": "I can name G and H and say their sounds, /g/ like goat and /h/ like hen.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "letter cards G g H h plus o d n c",
+    "picture cards for g and h",
+    "a mirror or window to fog with your breath",
+    "a tray of salt or flour",
+    "2 paper plates or bowls"
+  ],
+  "manipulatives": ["letter-cards", "picture-cards", "handwriting-paper"],
+  "vocabulary": [
+    "letter",
+    "name",
+    "sound",
+    "uppercase",
+    "lowercase",
+    "tall line",
+    "hump",
+    "hook",
+    "below the line",
+    "breath",
+    "throat",
+    "goat",
+    "hen"
+  ],
+  "review": ["k2-u03-l02", "k2-u02-l03", "k2-u01-l01"],
+  "checks": [
+    {
+      "id": "k2-u03-l03-check",
+      "prompt": "In the Day 2 game or later play, point to G, g, H and h (mixed with o and d). Say: \"What's this letter? What does it say?\" Then show 2 pictures (goat and hen) and Say: \"Which starts with /h/?\"",
+      "lookFor": "Names all four letters and says /g/ and /h/ without the picture. Picks the right picture.",
+      "ifNotYet": "Almost: Names the letters but needs the picture cue for the sound, or gives \"aitch\" or \"jee\" first and then corrects.\nNot yet: Names one or neither, even with a choice of two.",
+      "standards": ["RF.K.1.d", "RF.K.3.a"],
+      "ifEasy": "Odd one out: \"Hen, horse, goat. Which starts with a different sound?\"",
+      "milestone": "Names G, g, H and h and gives /g/ and /h/ on 2 different days, in 2 formats (picture sort and a movement game), and forms g and h freehand."
+    }
+  ],
+  "printablePdfs": ["printables/u03/k2-u03-l03.pdf"],
+  "printableSpec": {
+    "page_title": "G and H",
+    "instructions_for_parent": "Read each line aloud. Say the name and sound before your child makes each letter freehand: G says /g/ (from the throat, no uh), H says /h/ (just a breath). The hook on g goes below the line. Cut out the sort pictures together; the cutting is part of the fun.",
+    "sections": [
+      {
+        "type": "draw_box",
+        "prompt": "Make a big G and a little g all by yourself, as big as you like. Then color them in.",
+        "lines": 0
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Make a big H and a little h all by yourself, as big as you like. Then color them in.",
+        "lines": 0
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Circle the animals that start with /h/, like hen. Then put an X on the one that starts with /g/.",
+        "pictures": ["hen", "goat", "horse", "hippo"],
+        "answer": ["hen", "horse", "hippo"]
+      },
+      {
+        "type": "sort_mat",
+        "prompt": "Cut out the pictures. Feed the goat the /g/ pictures and the hen the /h/ pictures.",
+        "categories": ["letter:g", "letter:h"],
+        "pictures": ["goose", "gorilla", "gift", "horse", "hippo", "house"]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "This is the letter G. In goat, G says the sound g. It comes from your throat.",
+        "phoneme": "g",
+        "show": {"letter": "G g"}
+      },
+      {"type": "listen", "say": "Say it with me: g, g, goat.", "phoneme": "g"},
+      {
+        "type": "choose",
+        "say": "Which one starts with the sound g?",
+        "phoneme": "g",
+        "options": [{"picture": "goat"}, {"picture": "sun"}],
+        "answer": 0
+      },
+      {
+        "type": "show",
+        "say": "This is the letter H. H says the sound h. It's just a breath, like fogging a mirror.",
+        "phoneme": "h",
+        "show": {"letter": "H h"}
+      },
+      {"type": "listen", "say": "Say it with me: h, h, hen.", "phoneme": "h"},
+      {
+        "type": "choose",
+        "say": "Which one starts with the sound h?",
+        "phoneme": "h",
+        "options": [{"picture": "pig"}, {"picture": "hen"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Hippo. Tap the letter for the first sound in hippo.",
+        "phoneme": "h",
+        "options": [{"letter": "h"}, {"letter": "g"}, {"letter": "n"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Tap the letter g.",
+        "options": [{"letter": "d"}, {"letter": "o"}, {"letter": "g"}],
+        "answer": 2
+      },
+      {
+        "type": "trace",
+        "say": "Trace little g. Like c, close it, down below, hook.",
+        "glyph": "g",
+        "case": "lower"
+      },
+      {
+        "type": "trace",
+        "say": "Trace little h. Tall line down, back up, hump.",
+        "glyph": "h",
+        "case": "lower"
+      },
+      {
+        "type": "sort",
+        "say": "Give the goat g pictures and the hen h pictures.",
+        "bins": [{"letter": "g"}, {"letter": "h"}],
+        "items": [
+          {"picture": "goose", "bin": 0},
+          {"picture": "horse", "bin": 1},
+          {"picture": "gorilla", "bin": 0},
+          {"picture": "hippo", "bin": 1}
+        ]
+      },
+      {"type": "done", "say": "Hooray! G says g and H says h. Now you know every letter in dog!"}
+    ]
+  }
+}

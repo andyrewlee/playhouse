@@ -1,0 +1,186 @@
+{
+  "id": "g4-w02-l02",
+  "order": 2,
+  "title": "Dialogue and description that show how characters respond",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.4.3.b"],
+  "objective": "Your child uses dialogue and description to develop the events of a story and to show how characters respond to what happens. Dialogue that moves the story forward or shows who a character is, actions, gestures, facial expressions and thoughts take the place of telling words like nervous or happy, and two characters can respond to the same moment in different ways. Your child drafts the unit story from the plan in lesson 1.",
+  "objectiveChild": "I can use dialogue and description to show what happens and how my characters respond.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The two versions of The Solo in this lesson, copied or printed in large type",
+    "An empty yogurt cup or snack wrapper",
+    "A spoon",
+    "Two wooden spoons or pencils for drumsticks",
+    "8 index cards",
+    "A marker",
+    "Scissors",
+    "Two highlighters",
+    "Lined paper",
+    "A pencil",
+    "Your child's story arc from lesson 1",
+    "10 pennies or buttons",
+    "A timer"
+  ],
+  "vocabulary": [
+    {"word": "dialogue", "meaning": "The words characters say out loud, written inside quotation marks."},
+    {"word": "description", "meaning": "Words that show what characters do, how they look, how they move and what they think, so the reader can picture the scene."},
+    {"word": "respond", "meaning": "How a character reacts to something that happens: what they say, do, think and feel."},
+    {"word": "gesture", "meaning": "A movement that shows a feeling or an idea, like a shrug, a wave or crossed arms."},
+    {"word": "show, don't tell", "meaning": "Letting the reader figure out a feeling from what a character says and does, instead of naming the feeling."}
+  ],
+  "prerequisites": ["g4-w02-l01"],
+  "checks": [
+    {
+      "id": "g4-w02-l02-c1",
+      "prompt": "Read aloud: 'Owen found out his best friend was moving away. He was sad. His friend said they would still talk. Owen felt a little better.' Say: 'Rewrite this so the reader can see how Owen responds. Use at least two lines of dialogue and description of actions, a gesture or a facial expression, and a thought.'",
+      "lookFor": "The same events shown with at least two lines of dialogue in quotation marks, a new paragraph for each new speaker, and description (an action, a gesture or face, a thought) that shows Owen's sadness and then his small comfort, without naming the feelings.",
+      "ifNotYet": "Play Freeze frame: act out the moment Owen hears the news and freeze. Ask 'What is your face doing? Your hands? What are you thinking? What would you say?' Write each answer down, then put them in order.",
+      "standards": ["W.4.3.b"],
+      "milestone": "Rewrites a telling paragraph with dialogue and description that show how a character responds, without help."
+    },
+    {
+      "id": "g4-w02-l02-c2",
+      "prompt": "Say: 'Two kids find a baby bird on the sidewalk. One is excited and wants to keep it. The other is worried and wants to get help. Write six to eight lines where they talk about what to do, so the reader can tell who is who without you naming the feelings.'",
+      "lookFor": "Dialogue that moves the events forward (they decide what to do), two characters who sound and act differently, at least one action or gesture beside the talking, and a new paragraph for each new speaker.",
+      "ifNotYet": "First list three things each kid might do with their body (one kneels close, one steps back and bites a nail). Then write the talk, one line at a time, adding one of those actions after each line.",
+      "standards": ["W.4.3.b"],
+      "milestone": "Shows two characters responding differently to the same situation through dialogue and description."
+    },
+    {
+      "id": "g4-w02-l02-c3",
+      "prompt": "Say: 'Draft your unit story from your plan. At the most exciting part, slow down and show how your characters respond with dialogue, actions, gestures or faces, and thoughts.'",
+      "lookFor": "A draft that follows the plan with one narrator, and at the most exciting part at least three lines of dialogue and description of actions, gestures or faces and thoughts that show how the characters respond.",
+      "ifNotYet": "Have your child tell the most exciting part aloud while you act it out. Stop after each sentence and ask 'What did they say? What did they do?' Your child writes that part first, then fills in the rest of the draft over the next day or two.",
+      "standards": ["W.4.3.b"],
+      "milestone": "Drafts a story that uses dialogue and description to develop the most important events, without help."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-w02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Dialogue and description that show how characters respond",
+        "instructions_parent": "Read each item aloud if it helps. Your child circles an answer or writes on the lines, as the item says. Problem 8 is done in your child's own unit story draft.",
+        "items": [
+          {"type": "choice", "text": "Is this telling or showing? \"Kenji was angry when his little brother knocked over his block tower.\"", "choices": ["telling", "showing"]},
+          {"type": "choice", "text": "Is this telling or showing? \"Kenji slammed his bedroom door so hard that the poster on it fell off.\"", "choices": ["telling", "showing"]},
+          {"type": "problem", "text": "Rewrite this to show the feeling: \"Grace was excited about the trip to her grandparents' farm.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Write a thought for a character who is about to jump off the high diving board at the town pool.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Put quotation marks and a comma in the right places: Wait for me yelled Sofia as the school bus pulled away.", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Which line of dialogue moves the story forward?", "choices": ["(a) \"Nice weather today.\"", "(b) \"If we don't find the key by dark, we're locked out all night.\""]},
+          {"type": "problem", "text": "Two cousins on a camping trip find a dark cave. Write a four-line conversation between the one who wants to go in and the one who doesn't. Show each one's response with at least one action.", "answer": "lines", "lines": 5},
+          {"type": "oral", "text": "Finish drafting your unit story. At the most exciting part, use at least three lines of dialogue and at least one action, gesture or face and one thought."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read both versions of The Solo together before this game. Your child picks sentences that show instead of tell, sorts dialogue from description, chooses dialogue that moves the story forward and spots correctly written dialogue.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Dialogue is what characters say. Description shows what they do, how they look and what they think. Together they show how characters respond.",
+        "show": {"text": "\"I can't do it,\" she whispered. Her hands were cold."}
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence shows that Ana is nervous, without using the word nervous?",
+        "options": [
+          {"text": "The sheet music in Ana's hands rattled like a leaf."},
+          {"text": "Ana was very nervous."},
+          {"text": "Ana felt nervous about the concert."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Showing lets the reader figure out the feeling. Which sentence doesn't name the feeling?",
+          "Which sentence gives you something you could see?"
+        ],
+        "praise": "Yes! A rattling page shows shaking hands, so the reader knows Ana is nervous."
+      },
+      {
+        "type": "sort",
+        "say": "Sort each part: dialogue or description.",
+        "bins": [{"text": "Dialogue (what a character says)"}, {"text": "Description (what they do, look like or think)"}],
+        "items": [
+          {"text": "\"You sang it perfectly at practice.\"", "bin": 0},
+          {"text": "Marcus twirled his drumsticks between his fingers.", "bin": 1},
+          {"text": "\"Pick one spot on the back wall.\"", "bin": 0},
+          {"text": "Ana pressed her lips together.", "bin": 1}
+        ],
+        "hints": [
+          "Dialogue is inside quotation marks.",
+          "If a part tells what someone does with their body, it is description."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which line of dialogue moves the story forward?",
+        "options": [
+          {"text": "\"Hi.\" \"Hi.\" \"How are you?\" \"Fine.\""},
+          {"text": "\"I like your shoes.\""},
+          {"text": "\"Pretend it's empty. Sing to the clock on the back wall.\""}
+        ],
+        "answer": 2,
+        "hints": [
+          "Dialogue that moves the story forward changes what happens next. Which line gives Ana a way to solve her problem?",
+          "Which line leads to something Ana does later in the story?"
+        ],
+        "praise": "Right. Marcus's idea about the clock is what helps Ana sing, so it moves the story forward."
+      },
+      {
+        "type": "choose",
+        "say": "Ana is scared, but Marcus is calm. Which sentence shows Marcus responding calmly?",
+        "options": [
+          {"text": "Marcus gasped and dropped his drumsticks."},
+          {"text": "Marcus didn't even look up from his drumsticks."},
+          {"text": "Marcus paced back and forth, chewing his nails."}
+        ],
+        "answer": 1,
+        "hints": [
+          "A calm person isn't rushing or shaking. Which action is slow and relaxed?",
+          "Which character in this choice isn't worried at all?"
+        ],
+        "praise": "Yes. Not even looking up shows Marcus isn't worried, so the reader sees two different responses."
+      },
+      {
+        "type": "choose",
+        "say": "Which dialogue is written correctly?",
+        "options": [
+          {"text": "\"Told you\" he said with a grin."},
+          {"text": "\"Told you,\" he said with a grin."},
+          {"text": "Told you, \"he said with a grin.\""}
+        ],
+        "answer": 1,
+        "hints": [
+          "The quotation marks go around only the words Marcus says.",
+          "A comma goes inside the closing quotation mark, before he said."
+        ],
+        "praise": "Right. The spoken words are inside the quotation marks, with the comma tucked inside too."
+      },
+      {
+        "type": "sort",
+        "say": "Is it telling or showing?",
+        "bins": [{"text": "Telling"}, {"text": "Showing"}],
+        "items": [
+          {"text": "She was happy.", "bin": 0},
+          {"text": "She laughed for the first time all night.", "bin": 1},
+          {"text": "He was surprised.", "bin": 0},
+          {"text": "His eyebrows shot up, and he nearly dropped the box.", "bin": 1}
+        ],
+        "hints": [
+          "Telling names the feeling. Showing gives clues you could see or hear.",
+          "Look for feeling words like happy or surprised. Those sentences are telling."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You showed how characters respond, like a real author!",
+        "offscreen": "Act out a feeling for a grown-up with your face and hands. Can they guess it without a word?"
+      }
+    ]
+  }
+}

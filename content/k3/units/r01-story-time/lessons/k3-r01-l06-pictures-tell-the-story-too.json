@@ -1,0 +1,201 @@
+{
+  "id": "k3-r01-l06",
+  "order": 6,
+  "title": "Pictures tell the story too",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 4,
+  "standards": ["RL.K.7"],
+  "objective": "With prompting and support, your child describes what moment of the story a picture shows (which words it goes with), and tells what a picture adds that the words do not say, such as a character's feelings or a sneaky character the words never mention.",
+  "objectiveChild": "I can tell how the pictures and the words in a story go together.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "The read-aloud story in this lesson, Poppy's Picnic",
+    "6 index cards for your sketches of the story",
+    "A pencil",
+    "A button or dry bean to mark the mouse",
+    "Primary writing paper with a picture box",
+    "Crayons",
+    "A bowl of dry beans or buttons for Picture Points",
+    "A picture book you have read together",
+    "Recommended: Rosie's Walk by Pat Hutchins (library), where the pictures tell a whole second story"
+  ],
+  "manipulatives": ["k3-pr-writing-paper"],
+  "vocabulary": [
+    {"word": "illustration", "meaning": "A picture in a book that helps tell the story."},
+    {"word": "clue", "meaning": "Something that helps you figure something out."},
+    {"word": "sneaky", "meaning": "Doing something quietly so no one notices."}
+  ],
+  "checks": [
+    {
+      "id": "k3-r01-l06-c1",
+      "prompt": "Show the page 3 sketch. 'Which words does this picture go with?'",
+      "lookFor": "Poppy opens the basket and says 'Where is my cheese?'",
+      "ifNotYet": "For two more story times, cover each picture, read the words, then uncover it and ask 'What's new in the picture?' before moving on.",
+      "standards": ["RL.K.7"],
+      "milestone": "3 of 4 correct, including what the pictures showed that the words did not."
+    },
+    {
+      "id": "k3-r01-l06-c2",
+      "prompt": "'What did the pictures show that the words never said?'",
+      "lookFor": "A mouse was taking the food (and had a family)",
+      "ifNotYet": "For two more story times, cover each picture, read the words, then uncover it and ask 'What's new in the picture?' before moving on.",
+      "standards": ["RL.K.7"],
+      "milestone": "3 of 4 correct, including what the pictures showed that the words did not."
+    },
+    {
+      "id": "k3-r01-l06-c3",
+      "prompt": "Show the last sketch. 'How do the characters feel? How can you tell?'",
+      "lookFor": "Happy; they are smiling and sharing",
+      "ifNotYet": "For two more story times, cover each picture, read the words, then uncover it and ask 'What's new in the picture?' before moving on.",
+      "standards": ["RL.K.7"],
+      "milestone": "3 of 4 correct, including what the pictures showed that the words did not."
+    },
+    {
+      "id": "k3-r01-l06-c4",
+      "prompt": "'Why does a picture book have pictures?'",
+      "lookFor": "To show what is happening and help tell the story (sometimes things the words don't say)",
+      "ifNotYet": "For two more story times, cover each picture, read the words, then uncover it and ask 'What's new in the picture?' before moving on.",
+      "standards": ["RL.K.7"],
+      "milestone": "3 of 4 correct, including what the pictures showed that the words did not."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r01-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Words and Pictures",
+        "instructions_parent": "Read each line to your child. For the matching, read each sentence on the left and they draw a line to the picture that goes with it. Then they circle or draw for the rest.",
+        "items": [
+          {
+            "type": "match-lines",
+            "prompt": "Match the words to the picture.",
+            "left": [
+              "Poppy packs a picnic basket.",
+              "Poppy walks down the path.",
+              "Poppy shares her red apple."
+            ],
+            "right": ["pic:apple", "pic:basket", "pic:path"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "The words never said it, but the pictures showed a sneaky friend. Circle him.",
+            "pictures": ["cat", "mouse", "fox"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Which picture goes with these words: It was a rainy day?",
+            "pictures": ["sun", "rain", "snowflake"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "The words say: Poppy sat under a tree. Draw it. Add one surprise the words don't say.",
+            "lines": 0
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw how Poppy felt when she shared her apple.",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-writing-paper"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Listen to the words. Tap the picture that goes with them. The words say: It was a sunny day. Which picture goes with the words?",
+        "options": [{"picture": "rain"}, {"picture": "sun"}, {"picture": "snowflake"}],
+        "answer": 1,
+        "hints": [
+          "Listen to the words again. What kind of day was it?",
+          "Which picture shows that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The words say: Poppy was very sad. Which picture goes with the words?",
+        "options": [{"picture": "happy"}, {"picture": "angry"}, {"picture": "sad"}],
+        "answer": 2,
+        "hints": [
+          "Listen to the words again. What kind of day was it?",
+          "Which picture shows that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The words say: Poppy packed her picnic. Which picture goes with the words?",
+        "options": [{"picture": "basket"}, {"picture": "bed"}, {"picture": "bus"}],
+        "answer": 0,
+        "hints": [
+          "Listen to the words again. What kind of day was it?",
+          "Which picture shows that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The words say: Benny rode his bike to the park. Which picture goes with the words?",
+        "options": [{"picture": "boat"}, {"picture": "bike"}, {"picture": "train"}],
+        "answer": 1,
+        "hints": [
+          "Listen to the words again. What kind of day was it?",
+          "Which picture shows that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The pictures showed things the words did not say. Listen. The words never said it, but the pictures showed someone riding on Poppy's basket. Who was it? Who did the pictures show?",
+        "options": [{"picture": "mouse"}, {"picture": "owl"}, {"picture": "cat"}],
+        "answer": 0,
+        "hints": [
+          "Look at the pictures again. Who is hiding?",
+          "Who wanted the cheese and the bread?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Poppy said, where is my cheese? In the picture, who had the cheese? Who had the cheese?",
+        "options": [{"picture": "dog"}, {"picture": "mouse"}, {"picture": "bird"}],
+        "answer": 1,
+        "hints": [
+          "Look at the pictures again. Who is hiding?",
+          "Who wanted the cheese and the bread?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In the picture on page 5, where were the baby mice? Where were the mice?",
+        "options": [{"picture": "tree"}, {"picture": "car"}, {"picture": "boat"}],
+        "answer": 0,
+        "hints": [
+          "Look at the pictures again. Who is hiding?",
+          "Who wanted the cheese and the bread?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In the last picture, everyone was smiling. How did they feel? How did they feel?",
+        "options": [{"picture": "angry"}, {"picture": "sad"}, {"picture": "happy"}],
+        "answer": 2,
+        "hints": [
+          "Look at the pictures again. Who is hiding?",
+          "Who wanted the cheese and the bread?"
+        ]
+      },
+      {
+        "type": "draw",
+        "say": "You are the illustrator. Draw a picture that goes with the words. Draw: Benny the bear wore a tall hat."
+      },
+      {"type": "draw", "say": "Draw: Ollie the owl flew over the moon."},
+      {"type": "draw", "say": "Draw: Poppy sat under a tree. Add a surprise the words don't say!"},
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Picture Walk: Before reading, look only at the pictures, page by page. Your child tells what they think is happening. Then read the words and talk about what the pictures got right and what the words added."
+      }
+    ]
+  }
+}

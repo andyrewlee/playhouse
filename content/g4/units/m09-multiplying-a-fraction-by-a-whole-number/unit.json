@@ -1,0 +1,126 @@
+{
+  "id": "g4-m09",
+  "number": 9,
+  "title": "Multiplying a fraction by a whole number",
+  "theme": "See every fraction as a multiple of a unit fraction, multiply a fraction by a whole number by counting equal groups of unit fractions, and solve story problems that repeat a fractional amount, with drawings and equations.",
+  "lessons": ["g4-m09-l01", "g4-m09-l02", "g4-m09-l03", "g4-m09-l04", "g4-m09-l05", "g4-m09-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g4-m09-check-01",
+      "prompt": "Write 7/8 on paper. Say: 'Write 7/8 as an addition of unit fractions, and as a whole number times a unit fraction.'",
+      "lookFor": "7/8 = 1/8 + 1/8 + 1/8 + 1/8 + 1/8 + 1/8 + 1/8 and 7/8 = 7 × 1/8.",
+      "ifNotYet": "Revisit g4-m09-l01. Play Fraction Train (in lesson 1) for a week, saying the multiplication for every train, then ask again on a new day.",
+      "standards": ["4.NF.B.4.a"],
+      "lessons": ["g4-m09-l01"]
+    },
+    {
+      "id": "g4-m09-check-02",
+      "prompt": "Say: 'Draw 3 × 2/5 as groups. How many fifths is that? Write the equation with 1/5 in it.'",
+      "lookFor": "3 groups of 2 fifths, 6 fifths in all: 3 × 2/5 = 6 × 1/5 = 6/5.",
+      "ifNotYet": "Revisit g4-m09-l03. Play Plate Groups (in lesson 3) for a week, writing the unit fraction step every time, then ask again on a new day.",
+      "standards": ["4.NF.B.4.b"],
+      "lessons": ["g4-m09-l03"]
+    },
+    {
+      "id": "g4-m09-check-03",
+      "prompt": "Say: 'One lap of the park is 3/4 of a mile. Jo walks 3 laps. Draw it, write an equation and tell me how far Jo walks.'",
+      "lookFor": "3 × 3/4 = 9/4 miles, between 2 and 3 miles, with a drawing of 3 groups of 3 fourths.",
+      "ifNotYet": "Revisit g4-m09-l05. Act out one story a day for a week with measuring cups or strips, then draw it and write the equation. Ask again on a new day.",
+      "standards": ["4.NF.B.4.c"],
+      "lessons": ["g4-m09-l05"]
+    },
+    {
+      "id": "g4-m09-check-04",
+      "prompt": "Draw a number line from 0 to 2 with every sixth marked. Say: 'Start at 0 and jump 1/6 eleven times. Where do you land? Write it as a multiplication. Which two whole numbers is it between?'",
+      "lookFor": "11/6 = 11 × 1/6, between 1 and 2 (6/6 = 1 and 12/6 = 2).",
+      "ifNotYet": "Revisit g4-m09-l02. Play Fraction Hopscotch (in lesson 2) for a week, saying each landing as a multiplication, then ask again on a new day.",
+      "standards": ["4.NF.B.4.a"],
+      "lessons": ["g4-m09-l02"]
+    },
+    {
+      "id": "g4-m09-check-05",
+      "prompt": "Write 5 × 3/10 and 4 × 3/4 on paper. Say: 'Find both products. Is either one a whole number?'",
+      "lookFor": "5 × 3/10 = 15/10, not a whole number (between 1 and 2). 4 × 3/4 = 12/4, which is the whole number 3.",
+      "ifNotYet": "Revisit g4-m09-l04. Play Roll and Multiply (in lesson 4) for a week, circling groups of pieces that make a whole, then ask again on a new day.",
+      "standards": ["4.NF.B.4.b"],
+      "lessons": ["g4-m09-l04"]
+    },
+    {
+      "id": "g4-m09-check-06",
+      "prompt": "Say: 'At a picnic, each of 5 people eats 3/8 of a pound of potato salad. How many pounds are needed? Write an equation with a letter, and tell me which two whole numbers the answer is between.'",
+      "lookFor": "5 × 3/8 = p, p = 15/8 pounds, between 1 and 2 pounds.",
+      "ifNotYet": "Revisit g4-m09-l06. Solve one Enough or Not? card (in lesson 6) a day for a week, writing the equation with a letter first, then ask again on a new day.",
+      "standards": ["4.NF.B.4.c"],
+      "lessons": ["g4-m09-l06"]
+    },
+    {
+      "id": "g4-m09-check-07",
+      "prompt": "Say: 'Teddy says 4/5 = 4 × 1/4. Is Teddy right? Fix it if you need to.'",
+      "lookFor": "No. 4/5 is 4 pieces that are each one fifth, so 4/5 = 4 × 1/5.",
+      "ifNotYet": "Revisit g4-m09-l01. Build fractions with paper pieces for a week, saying 'how many' for the numerator and 'what size' for the denominator, then ask again on a new day.",
+      "standards": ["4.NF.B.4.a"],
+      "lessons": ["g4-m09-l01"]
+    },
+    {
+      "id": "g4-m09-check-08",
+      "prompt": "Say: 'Teddy says 4 × 2/3 = 8/12. Is Teddy right? Explain.'",
+      "lookFor": "No. 4 × 2/3 = (4 × 2)/3 = 8/3. Teddy multiplied the denominator too, and 8/12 is the same amount as 2/3, so Teddy's answer is only 1 group, not 4.",
+      "ifNotYet": "Revisit g4-m09-l04. Play Test Teddy's Multiplier (in lesson 4) and build 4 groups of 2/3 with pieces. Ask again on a new day.",
+      "standards": ["4.NF.B.4.b"],
+      "lessons": ["g4-m09-l04"]
+    },
+    {
+      "id": "g4-m09-check-09",
+      "prompt": "Write 6 × 2/3 on paper. Say: 'Tell me a story that this multiplication could solve. Then solve it, with the unit.'",
+      "lookFor": "A story of 6 equal groups with 2/3 of something in each, such as 6 friends who each drink 2/3 cup of milk, solved as 12/3, which is 4, with the unit.",
+      "ifNotYet": "Revisit g4-m09-l05. Play Story Swap (in lesson 5) for a week, checking that every story has equal groups of the fraction, then ask again on a new day.",
+      "standards": ["4.NF.B.4.c"],
+      "lessons": ["g4-m09-l05"]
+    },
+    {
+      "id": "g4-m09-check-10",
+      "prompt": "Say: 'How many jumps of 1/4 does it take to get from 0 to 3? Write where you land as a fraction and as a multiplication.'",
+      "lookFor": "12 jumps: 12/4 = 12 × 1/4 = 3, because 4 fourths make each whole.",
+      "ifNotYet": "Revisit g4-m09-l02. Count quarter-inch jumps on a ruler to 1, 2 and 3 inches every day for a week, writing each whole-inch landing as a fraction. Ask again on a new day.",
+      "standards": ["4.NF.B.4.a"],
+      "lessons": ["g4-m09-l02"]
+    },
+    {
+      "id": "g4-m09-check-11",
+      "prompt": "Say: 'Write 9/10 as a whole number times a fraction in tenths, in two different ways.'",
+      "lookFor": "9 × 1/10 and 3 × 3/10 (or 1 × 9/10), with each one making 9 tenths.",
+      "ifNotYet": "Revisit g4-m09-l03. Play Two Ways to Group (in lesson 3) for a week with 9 and 12 pieces, then ask again on a new day.",
+      "standards": ["4.NF.B.4.b"],
+      "lessons": ["g4-m09-l03"]
+    },
+    {
+      "id": "g4-m09-check-12",
+      "prompt": "Say: 'A water bottle holds 3/4 of a liter. Nina fills it 6 times. Is a 5 liter jug of water enough? Write an equation and explain.'",
+      "lookFor": "6 × 3/4 = w, w = 18/4 liters. 5 liters is 20/4, so yes, the jug is enough.",
+      "ifNotYet": "Revisit g4-m09-l06. Rename one whole number in fourths, sixths or eighths each day for a week before solving an 'is it enough?' story, then ask again on a new day.",
+      "standards": ["4.NF.B.4.c"],
+      "lessons": ["g4-m09-l06"]
+    },
+    {
+      "id": "g4-m09-check-m1",
+      "prompt": "Give your child paper pieces of 1/5. Say: 'Show 4 × 3/5 with the pieces. Write it as a multiple of 1/5. How many wholes does it fill, and how much is left over?'",
+      "lookFor": "4 groups of 3 fifths: 4 × 3/5 = 12 × 1/5 = 12/5, which fills 2 wholes with 2/5 left over.",
+      "ifNotYet": "Revisit g4-m09-l01 and g4-m09-l03. Build one fraction a day from unit pieces, then one group product, for a week. Try the item again in a week.",
+      "standards": ["4.NF.B.4.a", "4.NF.B.4.b"],
+      "lessons": ["g4-m09-l01", "g4-m09-l03"]
+    },
+    {
+      "id": "g4-m09-check-m2",
+      "prompt": "Say: 'A snail crawls 5/12 of a meter each hour. Does it crawl more than 2 meters in 6 hours? Show the multiplying, and explain with the denominator.'",
+      "lookFor": "6 × 5/12 = (6 × 5)/12 = 30/12 meters. 2 meters is 24/12, so yes, it crawls more than 2 meters. Your child keeps the denominator 12, because the pieces are still twelfths.",
+      "ifNotYet": "Revisit g4-m09-l04 and g4-m09-l06. Multiply one fraction a day with the rule, then use it in an 'is it enough?' story, for a week. Try the item again in a week.",
+      "standards": ["4.NF.B.4.b", "4.NF.B.4.c"],
+      "lessons": ["g4-m09-l04", "g4-m09-l06"]
+    }
+  ]
+}

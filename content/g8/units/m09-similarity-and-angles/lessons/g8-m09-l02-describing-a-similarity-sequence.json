@@ -1,0 +1,144 @@
+{
+  "id": "g8-m09-l02",
+  "order": 2,
+  "title": "Describing a similarity sequence",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.G.A.4", "MP7"],
+  "objective": "Your child learns to describe, step by step, a sequence of transformations that turns one figure into a similar one on the coordinate plane. They match corresponding vertices, find the scale factor, dilate about the origin, finish with translations, reflections or rotations, and check every vertex. They also discover that the order of the steps can change the result.",
+  "objectiveChild": "I can describe a sequence of dilations, rotations, reflections and translations that turns one figure into a similar figure, and check it with coordinates.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Grid paper",
+    "Scissors",
+    "Colored pencils",
+    "A ruler",
+    "Index cards",
+    "A phone timer",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "similarity transformation", "meaning": "A sequence of rotations, reflections, translations and dilations that turns one figure into a similar figure."},
+    {"word": "image", "meaning": "The figure you get after a transformation. Its vertices are often named with a prime mark, like A'."},
+    {"word": "rigid motion", "meaning": "A rotation, reflection or translation: a move that keeps every length and angle the same."},
+    {"word": "corresponding vertices", "meaning": "Vertices that land on each other when one figure is moved onto the other."}
+  ],
+  "prerequisites": ["g8-m09-l01"],
+  "checks": [
+    {
+      "id": "g8-m09-l02-c1",
+      "prompt": "On grid paper, draw triangle ABC with A(2, 2), B(4, 2) and C(2, 6), and triangle A'B'C' with A'(−1, −1), B'(−2, −1) and C'(−1, −3). Say: 'Describe a sequence of transformations that turns ABC into A'B'C'. Then check every vertex.'",
+      "lookFor": "A dilation about the origin with a scale factor of 1/2, giving (1, 1), (2, 1) and (1, 3), then a rotation of 180° about the origin, giving (−1, −1), (−2, −1) and (−1, −3). Other correct sequences count too, such as a reflection across the x-axis and then across the y-axis in place of the rotation, as long as every vertex is checked.",
+      "ifNotYet": "Work in the same four steps each time: match the vertices, divide matching sides for the scale factor, dilate, then look at the signs of the coordinates to choose the rigid motion. Do one pair of triangles a day for a week, writing every vertex after every step, then ask again.",
+      "standards": ["8.G.A.4", "MP7"],
+      "milestone": "Both checks right on one day, with every vertex checked."
+    },
+    {
+      "id": "g8-m09-l02-c2",
+      "prompt": "Say: 'Start with the point (1, 0). First dilate about the origin by 2, then translate 4 to the right. Now start over: translate 4 to the right first, then dilate by 2. Does the order matter?'",
+      "lookFor": "Dilating first gives (2, 0) and then (6, 0). Translating first gives (5, 0) and then (10, 0). The answers are different, so the order matters here: the dilation also stretches the translation when it comes second.",
+      "ifNotYet": "Act it out on a number line with the point at 1: double it, then add 4; add 4, then double it. Try one pair of orders a day for a week with a new point, then ask again.",
+      "standards": ["8.G.A.4"],
+      "milestone": "Both checks right on one day, with every vertex checked."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m09-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Describing a similarity sequence",
+        "instructions_parent": "The card of commands is printed at the top of the page. Your child writes the coordinates after every step in the work space.",
+        "items": [
+          {"type": "info", "title": "Card of commands", "text": "**Dilate by k:** (x, y) → (kx, ky)\n**Reflect across the x-axis:** (x, y) → (x, −y)\n**Reflect across the y-axis:** (x, y) → (−x, y)\n**Rotate 90° counterclockwise about the origin:** (x, y) → (−y, x)\n**Rotate 90° clockwise:** (x, y) → (y, −x)\n**Rotate 180°:** (x, y) → (−x, −y)\n**Translate a right and b up:** (x, y) → (x + a, y + b)"},
+          {"type": "problem", "text": "In a video game, a coin sits at (4, −2). The level zooms in with a dilation about the origin by a scale factor of 3, then the whole map flips across the y-axis. Where does the coin end up?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Dilate (−6, 4) about the origin with a scale factor of 1/2, then translate 5 right and 1 down. Where does it end up?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Dilate (2, 3) about the origin with a scale factor of 2, then rotate 90° counterclockwise about the origin. Where does it end up?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Describe one transformation that turns triangle (1, 1), (4, 1), (1, 3) into (3, 3), (12, 3), (3, 9).", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Noor's sticker design is the triangle (1, 1), (4, 1), (1, 3). The sticker printer turns it into the triangle (−2, 2), (−8, 2), (−2, 6). Describe a sequence of moves the printer could have used.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A tablet's app icon is the square (0, 0), (1, 0), (1, 1), (0, 1). When the app opens, the icon grows into the square (2, −1), (6, −1), (6, 3), (2, 3). Describe a sequence that does this.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Describe a sequence that turns triangle (4, 0), (8, 0), (4, 4) into (0, −1), (0, −2), (1, −1). Check every vertex.", "answer": "lines", "lines": 2, "work": 0.6},
+          {"type": "problem", "text": "An embroidery machine starts a star at the point (3, 1) and has two commands to follow: dilate by 2 about the origin, and translate 1 left. Do them in that order, then start over and do them in the other order. Does the order matter?", "answer": "lines", "lines": 2, "work": 0.5},
+          {"type": "problem", "text": "Tavita says \"translate 2 up, then dilate by 3 about the origin\" turns (1, 0) into (3, 6). Is Tavita right? Find a sequence with the dilation first that does the same thing.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Figure F turns into figure G with a dilation by 2/3 about the origin followed by a reflection across the x-axis. Describe a sequence that turns G back into F.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "These coordinate rules help you describe a similarity sequence. Dilate about the origin, then use rigid motions to move the figure into place.", "show": [{"text": "dilate by k: (x, y) to (kx, ky)"}, {"text": "reflect across the x-axis: (x, y) to (x, −y)"}, {"text": "reflect across the y-axis: (x, y) to (−x, y)"}, {"text": "rotate 90° counterclockwise: (x, y) to (−y, x)"}]},
+      {
+        "type": "choose",
+        "say": "A triangle with vertices (1, 2), (3, 2) and (1, 5) turns into a triangle with vertices (2, 4), (6, 4) and (2, 10). Which one transformation does that?",
+        "options": [{"text": "a dilation about the origin, scale factor 2"}, {"text": "a translation 1 right and 2 up"}, {"text": "a dilation about the origin, scale factor 1/2"}],
+        "answer": 0,
+        "hints": [
+          "Compare (3, 2) with (6, 4). Was something added to the coordinates, or were they multiplied?",
+          "A translation adds the same amount to every point. Check whether adding 1 and 2 works for (3, 2) as well as for (1, 2)."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The point (3, −1) is dilated about the origin with a scale factor of 2, then reflected across the x-axis. Where does it end up?",
+        "options": [{"text": "(6, −2)"}, {"text": "(−6, −2)"}, {"text": "(6, 2)"}],
+        "answer": 2,
+        "hints": [
+          "Do the dilation first. Where does (3, −1) go when both coordinates are doubled?",
+          "Reflecting across the x-axis keeps x the same and changes the sign of y."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these steps in order to describe a similarity sequence between two figures.",
+        "items": [
+          {"text": "Match the corresponding vertices"},
+          {"text": "Divide a pair of matching sides to find the scale factor"},
+          {"text": "Dilate about the origin by that scale factor"},
+          {"text": "Rotate, reflect or translate the dilated figure onto the image"},
+          {"text": "Check that every vertex lands on its match"}
+        ],
+        "hints": [
+          "You can't divide matching sides until you know which sides match. What comes first?",
+          "You need the scale factor before you can dilate, and the dilated figure before you can move it. Checking is always last."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A rectangle with corners (0, 0), (2, 0), (2, 1) and (0, 1) turns into the rectangle (3, 1), (9, 1), (9, 4) and (3, 4). Which sequence works?",
+        "options": [{"text": "translate 3 right and 1 up, then dilate about the origin by 3"}, {"text": "dilate about the origin by 3, then translate 3 right and 1 up"}, {"text": "dilate about the origin by 3, then translate 1 right and 3 up"}],
+        "answer": 1,
+        "hints": [
+          "Follow the corner (0, 0) through each sequence. Where must it end up?",
+          "Dilating (0, 0) leaves it at (0, 0). Which translation then takes it to (3, 1)? Check the translate first sequence on (2, 0) too."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Triangle (2, 0), (4, 0), (2, 2) turns into triangle (0, 1), (0, 2), (−1, 1). The side from (2, 0) to (4, 0) matches the side from (0, 1) to (0, 2). What is the scale factor?",
+        "options": [{"text": "2"}, {"text": "1"}, {"text": "1/2"}],
+        "answer": 2,
+        "hints": [
+          "How long is the side from (2, 0) to (4, 0)? How long is the side from (0, 1) to (0, 2)?",
+          "The scale factor is the image length divided by the original length."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "After dilating triangle (2, 0), (4, 0), (2, 2) by 1/2, you get (1, 0), (2, 0), (1, 1). Which rotation about the origin finishes the job, landing on (0, 1), (0, 2), (−1, 1)?",
+        "options": [{"text": "90° counterclockwise"}, {"text": "90° clockwise"}, {"text": "180°"}],
+        "answer": 0,
+        "hints": [
+          "Follow the point (1, 0). It has to end up at (0, 1). Is that a quarter turn or a half turn?",
+          "Starting on the positive x-axis and ending on the positive y-axis, which way did the point turn?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You described similarity sequences step by step and checked them with coordinates.",
+        "offscreen": "Draw a small triangle on grid paper and ask someone at home to describe a sequence that turns it into a triangle you draw twice as big, flipped over. Check their sequence one vertex at a time."
+      }
+    ]
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "id": "g6-w03-l02",
+  "order": 2,
+  "title": "Judging sources and giving credit",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.6.8"],
+  "objective": "Your child gathers relevant information from several print and digital sources and judges each one's credibility with five questions: who wrote it, why, when, whether it can be checked and whether it fits the research question. They quote and paraphrase other people's data and conclusions without plagiarizing, including the hidden kind called patchwriting, and write a source list with the basic information for each source.",
+  "objectiveChild": "I can judge whether a source is credible, quote and paraphrase without plagiarizing, and give the basic information about my sources.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The four sources about the ice trade in this lesson, copied or printed and cut apart",
+    "Masking tape or a piece of string",
+    "Sticky notes",
+    "Index cards",
+    "Lined paper",
+    "A highlighter",
+    "A pencil",
+    "Your child's question log and source chart from lesson 1"
+  ],
+  "vocabulary": [
+    {"word": "credible", "meaning": "Worth trusting, because the author knows the topic, has no reason to mislead, and the facts can be checked."},
+    {"word": "relevant", "meaning": "Useful for answering your research question."},
+    {"word": "plagiarism", "meaning": "Using someone else's words, ideas or data as if they were your own, without giving credit."},
+    {"word": "patchwriting", "meaning": "Swapping a few words in someone else's sentence but keeping their sentence; it is still plagiarism."},
+    {"word": "paraphrase", "meaning": "Someone else's idea put into your own words and your own sentence, with credit."},
+    {"word": "quotation", "meaning": "Someone's exact words, inside quotation marks, with credit."},
+    {"word": "source list", "meaning": "A list at the end of a report that gives the author, title, publisher or website and date of each source."}
+  ],
+  "prerequisites": ["g6-w03-l01", "g5-w03-l02"],
+  "checks": [
+    {
+      "id": "g6-w03-l02-c1",
+      "prompt": "Show your child two sources on any topic they are researching, one strong (a museum, university or government science page, or a book by an expert) and one weak (a page selling something, or a post with no real author). Say: 'Run the five source questions on both. Which would you use in your project, and why?'",
+      "lookFor": "All five questions answered for both sources (who, why, when, can I check it, does it fit my question), the strong source chosen, and the weak one explained with at least two specific reasons, such as 'It's selling something and there's no author' or 'Nothing else I found says that.'",
+      "ifNotYet": "Play Five-question source sort with three sources. Do one question at a time across all three sources before moving to the next question.",
+      "standards": ["W.6.8"],
+      "milestone": "Judges the credibility and relevance of sources with specific reasons."
+    },
+    {
+      "id": "g6-w03-l02-c2",
+      "prompt": "Give your child this sentence: 'Historians who study the period agree that the ice trade helped change the American diet, because fresh foods could travel farther and last longer.' (Ruth Okafor, 'The Frozen Water Trade,' Millbrook History Museum website, 2024.) Say: 'Write one honest paraphrase and one honest quotation from this sentence, each with credit. Then write the source list entry.'",
+      "lookFor": "A paraphrase in new words and a new sentence (no string of four or more words copied) that names Ruth Okafor; a quotation of a short exact phrase in quotation marks with her name; and the entry: Okafor, Ruth. \"The Frozen Water Trade.\" Millbrook History Museum website, 2024.",
+      "ifNotYet": "Do the paraphrase move together: read, cover, say it aloud, write what you said, then check it against the original word by word. Play Paraphrase pass twice this week.",
+      "standards": ["W.6.8"],
+      "milestone": "Quotes and paraphrases others' data and conclusions without plagiarizing, and gives basic information about the source."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-w03-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Judging sources and giving credit",
+        "instructions_parent": "Read each item aloud; your child writes the answers. Items 7 and 8 use your child's own sources from lesson 1, so have them at hand.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Oskar wants to use Source D in a report on the ice trade. Run the five source questions on Source D. Should Oskar use it? Why or why not?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Source B says iceboxes kept food \"as cold as a modern freezer.\" Which other source shows this is wrong, and what does it say?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Leilani finds a science museum page called \"Why Ice Skates Glide\", written by a physicist and updated last year. Is it credible? Is it relevant to the ice trade question? What should Leilani do with it?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Tomasz turned in this sentence. Is it a paraphrase or patchwriting? Original: \"In a hot city summer, a family might need a fresh block every day or two.\" Tomasz's version: \"In a warm city summer, a family may need a new block every day or two.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a true paraphrase of the sentence in item 4, with credit to Helen Marsh.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Put this source list entry in the right order: 2024. / Okafor, Ruth. / Millbrook History Museum website, updated March / \"The Frozen Water Trade.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Run the five source questions on each source from your own project. Mark each one Credible, Be careful or Not relevant, with a reason.", "answer": "none", "visual": {"kind": "table", "rows": [["Source", "Who? How do they know? Why? When? Do others agree?", "Mark"], ["", "", ""], ["", "", ""], ["", "", ""]], "size": 14, "min_cell": 1.4}},
+          {"type": "write", "text": "Write two notes from your own sources, one paraphrase and one quotation, each with the author or source named. Then write a source list for your project.", "lines": 6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read the four sources about the ice trade together before this game. Your child sorts sources by credibility, explains why one page is weak, spots a credible source that isn't relevant, finds the patchwriting, picks an honest paraphrase and puts a source list entry in order.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Not every source deserves the same trust. Ask who wrote it, why, when, whether you can check it, and whether it fits your question. Then give credit every time.",
+        "show": {"text": "Who? Why? When? Can I check it? Does it fit?"}
+      },
+      {
+        "type": "sort",
+        "say": "Sort each source: credible, or be careful?",
+        "bins": [{"text": "Credible"}, {"text": "Be careful"}],
+        "items": [
+          {"text": "A museum historian's page about the ice trade, updated in 2024", "bin": 0},
+          {"text": "A page that sells ice chests, with no author and no date", "bin": 1},
+          {"text": "A historian's book from a university press", "bin": 0},
+          {"text": "A forum post by coolfacts99 that says trust me", "bin": 1}
+        ],
+        "hints": [
+          "For each one ask: do we know who wrote it, and are they trying to sell us something?",
+          "A named historian and a university press can be checked. No author, a sale or trust me are warning signs."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why should a researcher be careful with the ICE BOX FACTS page?",
+        "options": [
+          {"text": "It is on a website."},
+          {"text": "It is selling ice chests, has no author or date, and says iceboxes were freezer cold, which other sources show is false."},
+          {"text": "It has too many facts in it."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Being online doesn't make a source weak by itself. What else is wrong with this page?",
+          "Think about why it was written, who wrote it, and whether its claim matches the icebox page and Helen Marsh's book."
+        ],
+        "praise": "Exactly. Selling something, no author and a claim other sources disprove are three good reasons."
+      },
+      {
+        "type": "choose",
+        "say": "The question is how the ice trade helped American families keep food cold. Which source is credible but not relevant?",
+        "options": [
+          {"text": "A science museum page by a physicist about why ice skates glide"},
+          {"text": "Ruth Okafor's museum page about the frozen water trade"},
+          {"text": "Helen Marsh's book about how Americans kept food fresh"}
+        ],
+        "answer": 0,
+        "hints": [
+          "All three are credible. Which one doesn't help answer a question about families keeping food cold?",
+          "Ice skating is about ice, but is it about the ice trade or food?"
+        ],
+        "praise": "Right. A source can be trustworthy and still not belong in this project."
+      },
+      {
+        "type": "choose",
+        "say": "Original: Historians who study the period agree that the ice trade helped change the American diet. Which version is patchwriting?",
+        "options": [
+          {"text": "Historians who study the time agree that the ice business helped change the American diet."},
+          {"text": "According to historian Ruth Okafor, the ice trade changed what Americans ate."},
+          {"text": "Ruth Okafor writes that the ice trade \"helped change the American diet.\""}
+        ],
+        "answer": 0,
+        "hints": [
+          "Patchwriting keeps the original sentence and swaps only a few words. Compare each choice with the original, word by word.",
+          "Two choices give Ruth Okafor credit and use her words honestly. Which one copies her sentence with no credit?"
+        ],
+        "praise": "Yes. Swapping time for period and business for trade doesn't make it your own. That is still plagiarism."
+      },
+      {
+        "type": "choose",
+        "say": "Original from Helen Marsh: In a hot city summer, a family might need a fresh block every day or two. Which is an honest paraphrase?",
+        "options": [
+          {"text": "In a warm city summer, a family may need a new block every day or two."},
+          {"text": "Helen Marsh explains that city families in summer often had to buy ice again after a day or two."},
+          {"text": "Families needed ice."}
+        ],
+        "answer": 1,
+        "hints": [
+          "An honest paraphrase has new words, a new sentence, the same idea and credit.",
+          "One choice swaps only a few words, and one leaves out most of the idea. Which one names the author?"
+        ],
+        "praise": "Right. New words, a new sentence, the same idea and the author's name."
+      },
+      {
+        "type": "order",
+        "say": "Put this source list entry in the right order.",
+        "items": [
+          {"text": "Marsh, Helen."},
+          {"text": "Cold Comfort: How Americans Kept Food Fresh."},
+          {"text": "Lakeview University Press,"},
+          {"text": "2015."}
+        ],
+        "hints": [
+          "A source list entry goes who, what, where, when.",
+          "The author comes first, last name then first name. The date comes last."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You judged sources like a fact checker and gave credit like a real researcher!",
+        "offscreen": "Find one claim on a package or an ad at home and run the five source questions on it with a grown-up."
+      }
+    ]
+  }
+}

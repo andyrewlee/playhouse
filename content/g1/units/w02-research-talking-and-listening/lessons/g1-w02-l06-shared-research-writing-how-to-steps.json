@@ -1,0 +1,152 @@
+{
+  "id": "g1-w02-l06",
+  "order": 6,
+  "title": "Shared research: writing how-to steps",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.1.7", "W.1.8"],
+  "objective": "Your child takes part in a shared research and writing project with you: you read two how-to texts about growing a bean together, gather the steps and the answer to a question from them, and write one set of numbered instructions as a team. Then you follow your own instructions and plant a bean.",
+  "objectiveChild": "I can help read how-to texts and use them to write steps with a partner.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The two texts How to Grow a Bean Plant and A Bean in a Jar in this lesson, copied or printed",
+    "A few dry beans from the grocery store",
+    "A small pot or a paper cup with a hole poked in the bottom",
+    "Potting soil",
+    "A clear jar",
+    "A paper towel",
+    "Water",
+    "A tray or old newspaper",
+    "Sticky notes",
+    "A large sheet of paper",
+    "A marker",
+    "A pencil",
+    "Crayons",
+    "A stapler"
+  ],
+  "vocabulary": [
+    {"word": "research", "meaning": "Looking in sources to find out about something."},
+    {"word": "how-to", "meaning": "Writing that tells the steps to make or do something, in order."},
+    {"word": "steps", "meaning": "The things you do, one after another, to finish a job."},
+    {"word": "damp", "meaning": "A little bit wet, but not soaking."},
+    {"word": "sprout", "meaning": "A tiny new plant that just started to grow."}
+  ],
+  "prerequisites": ["g1-w02-l05", "g1-w01-l03"],
+  "checks": [
+    {
+      "id": "g1-w02-l06-c1",
+      "prompt": "Ask: 'Our research question was: What does a bean need to grow? What did our two texts tell us? Show me where.'",
+      "lookFor": "Your child names water and warmth or light from the texts, and points to or names the part of a text that says so.",
+      "ifNotYet": "Reread one text and put a sticky note on each thing a bean needs, then do the same with the second text.",
+      "standards": ["W.1.8"],
+      "milestone": "Gathers the answer to a research question from two given sources."
+    },
+    {
+      "id": "g1-w02-l06-c2",
+      "prompt": "Write the bean instructions together on the big paper. You write one step, then your child says or writes the next.",
+      "lookFor": "Your child adds steps from the texts in a sensible order, uses order words or numbers, and listens to and uses or answers your ideas.",
+      "ifNotYet": "Lay the step sticky notes in a row first and let your child put them in order before you write.",
+      "standards": ["W.1.7"],
+      "milestone": "Takes part in writing a set of instructions with a partner, using steps from the sources."
+    },
+    {
+      "id": "g1-w02-l06-c3",
+      "prompt": "On day 2, ask: 'Let's write how to wash your hands. What sources could we use? What steps would go in?'",
+      "lookFor": "Your child names a source, such as a sign by a sink or asking a grown-up, and helps put four or five steps in order.",
+      "ifNotYet": "Wash hands together slowly while your child names each step, then write the steps together.",
+      "standards": ["W.1.7", "W.1.8"],
+      "milestone": "Helps plan a new how-to piece and names where the information could come from."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-w02-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Shared research: writing how-to steps",
+        "instructions_parent": "Do 1 to 7 out loud with the two texts, and tick Done. For 8, take turns writing the hand washing steps on the lines: one of you writes a step, then the other. Number the steps and add a title.",
+        "items": [
+          {"type": "info", "title": "How to Grow a Bean Plant", "text": "You need: a dry bean, a small pot or cup with a hole in the bottom, soil and water.\n1. Soak the bean in water overnight. This makes it soft.\n2. Fill the pot with soil.\n3. Push the bean into the soil, about as deep as the top part of your finger.\n4. Water the soil until it is damp, but not soaking wet.\n5. Put the pot in a warm, sunny window.\n6. Check it every day. Add a little water when the soil feels dry.\nIn about one or two weeks, a green sprout will poke up out of the soil!"},
+          {"type": "passage", "part": "A Bean in a Jar"},
+          {"type": "oral", "text": "What was our research question?"},
+          {"type": "oral", "text": "Tomas wants to grow a bean. Name two things it needs."},
+          {"type": "oral", "text": "Name one thing that was the same in both texts."},
+          {"type": "oral", "text": "Name one thing that was different."},
+          {"type": "choice", "text": "What grows first out of the bean in the jar text?", "choices": ["the root", "the shoot"]},
+          {"type": "oral", "text": "In How to Grow a Bean Plant, how long does it take for a sprout to poke up?"},
+          {"type": "oral", "text": "We'll write \"How to Wash Your Hands\" for cousin Ines. Which sources could we use? Wash your hands slowly together and name each step out loud."},
+          {"type": "problem", "text": "Write the steps for Ines together, taking turns: one of us writes a step, then the other. Number the steps and give it a title.", "answer": "lines", "lines": 6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read the two bean texts together before this game. Your child puts how-to steps in order and finds what both sources say.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Researchers read more than one source. Then they use what they learned to write.",
+        "show": {"picture": "sprout"}
+      },
+      {
+        "type": "order",
+        "say": "Put the steps for growing a bean in a pot in order.",
+        "items": [{"text": "Fill the pot with soil."}, {"text": "Push the bean into the soil."}, {"text": "Water the soil."}, {"text": "A green sprout pokes up."}],
+        "hints": [
+          "What do you need in the pot before the bean goes in?",
+          "The sprout comes last, after the bean is planted and watered."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Both bean texts say a bean needs this to grow. What is it?",
+        "options": [{"text": "a jar"}, {"text": "water"}, {"text": "a pot"}],
+        "answer": 1,
+        "hints": [
+          "One text uses a pot and one uses a jar. What do they both use?",
+          "Both texts say to keep it damp."
+        ],
+        "praise": "Yes. Both sources say a bean needs water."
+      },
+      {
+        "type": "choose",
+        "say": "Our question is: What does a bean need to grow? Which source helps us answer it?",
+        "options": [{"text": "a joke book"}, {"text": "a song about trucks"}, {"text": "our two bean texts"}],
+        "answer": 2,
+        "hints": [
+          "The question is about beans.",
+          "Which source tells about growing beans?"
+        ],
+        "praise": "Right. Our bean texts help answer a bean question."
+      },
+      {
+        "type": "choose",
+        "say": "Which one is a how-to step?",
+        "options": [{"text": "Put the pot in a sunny window."}, {"text": "Beans are fun."}, {"text": "I like green."}],
+        "answer": 0,
+        "hints": [
+          "A how-to step tells you something to do.",
+          "Which one tells you where to put the pot?"
+        ],
+        "praise": "Yes. A how-to step tells what to do."
+      },
+      {
+        "type": "choose",
+        "say": "In the jar text, what grows down out of the bean first?",
+        "options": [{"text": "a root"}, {"text": "a flower"}, {"text": "a leaf"}],
+        "answer": 0,
+        "hints": [
+          "Listen to the jar text again: the bean splits open, and then...",
+          "It grows down, into the ground in a pot."
+        ],
+        "praise": "Right. A tiny root grows down first."
+      },
+      {
+        "type": "done",
+        "say": "You did research and wrote how-to steps with a partner!",
+        "offscreen": "Check your bean every day and draw what you see."
+      }
+    ]
+  }
+}

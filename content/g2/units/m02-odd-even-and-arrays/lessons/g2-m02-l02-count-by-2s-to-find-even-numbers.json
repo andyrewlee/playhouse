@@ -1,0 +1,179 @@
+{
+  "id": "g2-m02-l02",
+  "order": 2,
+  "title": "Count by 2s to find even numbers",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.OA.C.3", "MP8"],
+  "objective": "Your child counts by 2s from 0 to 20 and uses it to tell odd from even: the numbers you say when you count by 2s are even, and the numbers you skip are odd. They count a group of up to 20 objects by 2s and say whether it lands on the last one exactly or has one left over.",
+  "objectiveChild": "I can count by 2s to tell if a number is odd or even.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A number path 0 to 20 drawn on a strip of paper",
+    "7 pairs of shoes",
+    "About 25 buttons or dried beans in a bowl",
+    "Two crayons of different colors",
+    "Index cards numbered 1 to 20",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "count by 2s", "meaning": "Counting 2, 4, 6, 8, saying every second number."},
+    {"word": "skip", "meaning": "To jump over a number without saying it."},
+    {"word": "pattern", "meaning": "Something that repeats in a way you can predict."}
+  ],
+  "prerequisites": ["g2-m02-l01"],
+  "checks": [
+    {
+      "id": "g2-m02-l02-c1",
+      "prompt": "Say: 'Count by 2s from 0 to 20.' Then: 'Is 14 odd or even? Is 11 odd or even? How do you know?'",
+      "lookFor": "0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20 without slips. 14 is even because you say it when counting by 2s; 11 is odd because you skip it.",
+      "ifNotYet": "Color the even numbers on the number path while counting by 2s out loud, every day for a week. Point to each number as you say it.",
+      "standards": ["2.OA.C.3"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g2-m02-l02-c2",
+      "prompt": "Put out 17 counters. Say: 'Count these by 2s. Is the group odd or even?'",
+      "lookFor": "Your child moves 2 at a time, says 2, 4, 6, 8, 10, 12, 14, 16, then finds 1 left over: odd.",
+      "ifNotYet": "Pair the counters first (lesson 1), then count the pairs by 2s. Try groups of 9, 10 and 13 before 17 again.",
+      "standards": ["2.OA.C.3"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Count by 2s to find even numbers",
+        "instructions_parent": "Your child counts by 2s on the number path at the top, or with counters, and writes or circles each answer. Have about 20 counters on hand for problem 9.",
+        "items": [
+          {"type": "info", "text": "Number path: use it to count by 2s.", "visual": {"kind": "number-line", "from": 0, "to": 20, "step": 1, "labels": "all"}},
+          {"type": "problem", "text": "Count by 2s from 0 to 10.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Count by 2s from 10 to 20.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A carton has 6 eggs left. Is 6 **odd** or **even**? Circle one.", "answer": "none"},
+          {"type": "problem", "text": "Is 7 **odd** or **even**? Circle one.", "answer": "none"},
+          {"type": "problem", "text": "Fill in: 2, 4, ___, 8, ___, 12", "answer": "none"},
+          {"type": "problem", "text": "Hana's house number is 15. Is 15 **odd** or **even**? Circle one.", "answer": "none"},
+          {"type": "problem", "text": "A class has 18 kids. Is 18 **odd** or **even**? Circle one.", "answer": "none"},
+          {"type": "problem", "text": "Fill in: 10, 12, ___, ___, 18, 20", "answer": "none"},
+          {"type": "problem", "text": "Count 13 shells by 2s. Is 13 **odd** or **even**? Circle one.", "answer": "none"},
+          {"type": "problem", "text": "Write all the odd numbers from 1 to 19.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {
+        "type": "show",
+        "say": "When you count by 2s, you say the even numbers. The numbers you skip are odd.",
+        "show": {"text": "0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20"}
+      },
+      {
+        "type": "number-line",
+        "say": "Count by 2s. Which numbers are missing?",
+        "from": 0,
+        "to": 20,
+        "step": 2,
+        "missing": [8, 14],
+        "options": [7, 8, 13, 14],
+        "hints": [
+          "Count by 2s out loud from 0 and point to each number.",
+          "What comes after 6? What comes after 12?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count the mittens by 2s. How many mittens?",
+        "picture": "mitten",
+        "count": 12,
+        "arrangement": "array",
+        "columns": 2,
+        "options": [10, 12, 14],
+        "answer": 12,
+        "hints": [
+          "Touch one row at a time. Each row has 2 mittens.",
+          "Say 2, 4, 6 and keep going until you run out of rows."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Count by 2s from 0 to 20. Do you say 13?",
+        "options": [{"text": "No"}, {"text": "Yes"}],
+        "answer": 0,
+        "hints": [
+          "Say them: 0, 2, 4, 6, 8, 10, 12. What comes next?",
+          "After 12 you say 14. Did you skip a number?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You skip 13 when you count by 2s. Is 13 odd or even?",
+        "options": [{"text": "Even"}, {"text": "Odd"}],
+        "answer": 1,
+        "hints": [
+          "Numbers you say when you count by 2s are even. Did you say 13?",
+          "Make 13 with pairs: 6 pairs and how many left over?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the numbers. Count by 2s to check each one.",
+        "bins": [{"text": "Odd"}, {"text": "Even"}],
+        "items": [
+          {"numeral": 4, "bin": 1},
+          {"numeral": 7, "bin": 0},
+          {"numeral": 10, "bin": 1},
+          {"numeral": 15, "bin": 0},
+          {"numeral": 18, "bin": 1},
+          {"numeral": 11, "bin": 0}
+        ],
+        "hints": [
+          "Count by 2s to 20 slowly. Which of these numbers do you say?",
+          "The ones you skip go with odd."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number is even?",
+        "options": [{"numeral": 9}, {"numeral": 19}, {"numeral": 16}],
+        "answer": 2,
+        "hints": [
+          "Count by 2s from 10: 10, 12, 14. Keep going. Which of these do you say?",
+          "Do you say 9 when you count by 2s? Do you say 19?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count the cookies by 2s. How many cookies?",
+        "picture": "cookie",
+        "count": 15,
+        "arrangement": "array",
+        "columns": 2,
+        "options": [14, 15, 16],
+        "answer": 15,
+        "hints": [
+          "Count the full rows by 2s first.",
+          "The last cookie has no partner. Count on 1 more after the full rows."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number is odd?",
+        "options": [{"numeral": 17}, {"numeral": 12}, {"numeral": 20}],
+        "answer": 0,
+        "hints": [
+          "Count by 2s to 20. Which of these numbers do you skip?",
+          "You say 12 and you say 20. What about the other number?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You counted by 2s to find odd and even numbers.",
+        "offscreen": "Count the stairs or the steps across a room by 2s. Did you land right on the last one, or was one left over?"
+      }
+    ]
+  }
+}

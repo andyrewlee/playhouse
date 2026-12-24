@@ -1,0 +1,122 @@
+{
+  "id": "k3-s02-l03",
+  "order": 3,
+  "title": "Make some shade",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["K-PS3-2"],
+  "objective": "Your child designs and builds a sunshade that stands up by itself and keeps sunlight off an ice cube. They test it next to an ice cube with no shade, compare how much each one melted, and choose one thing to change.",
+  "objectiveChild": "I can build something that makes shade and test if it keeps things cooler.",
+  "durationMin": 19,
+  "sessions": 2,
+  "materials": [
+    "At least four ice cubes of the same size",
+    "Two matching saucers",
+    "Craft sticks or straws",
+    "Paper",
+    "Foil",
+    "A scrap of cloth",
+    "A paper cup",
+    "Modeling clay",
+    "Tape",
+    "Two small toys",
+    "A flashlight",
+    "A sunny day or a sunny windowsill"
+  ],
+  "vocabulary": [
+    { "word": "shade", "meaning": "A place where something blocks the sunlight." },
+    { "word": "block", "meaning": "To get in the way, so that something can't get through." },
+    { "word": "melt", "meaning": "To turn from ice into water." },
+    { "word": "design", "meaning": "A plan for something you want to make." }
+  ],
+  "prerequisites": ["k3-s02-l02"],
+  "checks": [
+    {
+      "id": "k3-s02-l03-c1",
+      "prompt": "Put a toy in the sun, or in front of a lamp. Give your child paper, sticks and clay. Say: 'Make something that keeps the light off this toy. It has to stand up by itself.'",
+      "lookFor": "Puts something between the light and the toy, and moves it until the toy is in the shade.",
+      "ifNotYet": "Hold a sheet of paper and move it slowly while your child calls out 'shade!' when the toy is covered. Then find something to hold it there.",
+      "standards": ["K-PS3-2"],
+      "milestone": "Builds a shade and tells how to test it."
+    },
+    {
+      "id": "k3-s02-l03-c2",
+      "prompt": "Point to the shade they made. Say: 'How could we find out if it really keeps things cooler?'",
+      "lookFor": "Says to put something in the shade and the same thing in the sun, then feel or look at both.",
+      "ifNotYet": "Put one ice cube in the shade and one in the sun again. Take the sunny one away and ask, 'Now can we tell if the shade helped?'",
+      "standards": ["K-PS3-2"],
+      "milestone": "Builds a shade and tells how to test it."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-s02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Make some shade",
+        "instructions_parent": "Read each one aloud. In number 3, ask your child to show you where the sun is and where the shade is. Write down their words for number 5.",
+        "items": [
+          { "type": "oral", "text": "Make some shade with your hands. Tell me what your hands are doing to the sunlight." },
+          { "type": "problem", "text": "The two ice cubes started out the same. Circle the one that was in the shade: A or B.", "answer": "none", "visual": { "kind": "figure", "width": 6, "height": 1.5, "shapes": [
+            { "poly": [0.6, 0.35, 2.4, 0.35, 2.65, 0.5, 2.3, 0.65, 0.7, 0.65, 0.35, 0.5], "fill": "sky" }, { "rect": [1.32, 0.45, 0.36, 0.32], "fill": "#ffffff" }, { "text": "A", "at": [1.5, 0.05], "size": 16, "bold": true, "align": "center" },
+            { "poly": [3.95, 0.4, 5.05, 0.4, 5.2, 0.5, 5.0, 0.58, 4.0, 0.58, 3.8, 0.5], "fill": "sky" }, { "rect": [4.05, 0.45, 0.9, 0.85], "fill": "#ffffff" }, { "text": "B", "at": [4.5, 0.05], "size": 16, "bold": true, "align": "center" } ] } },
+          { "type": "problem", "text": "Your teddy is in the sun. Draw something that will keep Teddy cool.", "answer": "space", "space": 2.0 },
+          { "type": "oral", "text": "How is a squirrel's tail like an umbrella?" },
+          { "type": "problem", "text": "Zoe made a sunshade out of clear plastic wrap. The ice melted fast. Why? What should she use?", "answer": "lines", "lines": 1 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 5,
+    "screens": [
+      { "type": "show", "say": "Shade is a spot where something blocks the sunlight.", "show": [{ "picture": "sun" }, { "picture": "umbrella" }] },
+      {
+        "type": "choose",
+        "say": "You are hot in the sun. Which one could make shade for you?",
+        "options": [{ "picture": "ball" }, { "picture": "tree" }, { "picture": "cup" }],
+        "answer": 1,
+        "hints": ["Which one is big enough to block the light?", "You could sit under it. What is it?"]
+      },
+      {
+        "type": "choose",
+        "say": "Two ice cubes start out the same. One is in the sun, and one is in the shade. Which one melts faster?",
+        "options": [{ "text": "the one in the sun" }, { "text": "the one in the shade" }],
+        "answer": 0,
+        "hints": ["Which one does the sunlight land on?", "Sunlight warms things. Warm ice melts!"]
+      },
+      {
+        "type": "choose",
+        "say": "Where should you put a sunshade?",
+        "options": [{ "text": "under the ice" }, { "text": "next to the ice" }, { "text": "between the sun and the ice" }],
+        "answer": 2,
+        "hints": ["The light comes from the sun to the ice. How can you stop it?", "The shade must be in the way of the light."]
+      },
+      {
+        "type": "sort",
+        "say": "Which ones could block the sun? Which ones let the light through?",
+        "bins": [{ "text": "Blocks it" }, { "text": "Lets it through" }],
+        "items": [
+          { "text": "thick cardboard", "bin": 0 },
+          { "text": "clear plastic", "bin": 1 },
+          { "text": "a wooden board", "bin": 0 },
+          { "text": "a glass window", "bin": 1 }
+        ],
+        "hints": ["Could you see through it?", "If you can see through it, the light can get through too."]
+      },
+      {
+        "type": "choose",
+        "say": "You made a sunshade. How can you find out if it works?",
+        "options": [{ "text": "color it blue" }, { "text": "put ice in the shade and ice in the sun" }, { "text": "ask it" }],
+        "answer": 1,
+        "hints": ["You want to see if things stay cooler. What could you put under it?", "You need one with shade and one without, so you can compare."]
+      },
+      {
+        "type": "order",
+        "say": "You want to keep your dog cool. What do you do first, next and last?",
+        "items": [{ "text": "plan a shade" }, { "text": "build it" }, { "text": "check that the dog is in the shade" }],
+        "hints": ["What comes before building?", "Plan, build, then check."]
+      },
+      { "type": "done", "say": "You are a shade maker!", "offscreen": "Find the shadiest spot near your home. What is blocking the sun there?" }
+    ]
+  }
+}

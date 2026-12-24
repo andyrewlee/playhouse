@@ -1,0 +1,86 @@
+{
+  "id": "g2-h04-l02",
+  "order": 2,
+  "title": "From farm to store",
+  "strand": "history",
+  "domain": "Economics",
+  "standards": ["D2.Eco.7.K-2", "D2.Eco.13.K-2", "D2.Eco.5.K-2"],
+  "objective": "Your child adds up what a bag of snack costs to make and tries out three prices. They tell materials from tools and know-how, and describe and compare real prices for one food.",
+  "objectiveChild": "I can tell what it costs to make something and why prices are different.",
+  "durationMin": 25,
+  "sessions": 3,
+  "materials": [
+    "Three snack foods, a bowl and a scoop",
+    "6 small bags or cups",
+    "60 pennies or beans",
+    "Prices for one food from two or three stores",
+    "Notes for price tags",
+    "A die, paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "cost", "meaning": "What you have to pay to make something." },
+    { "word": "price", "meaning": "What a buyer pays for something." },
+    { "word": "tools", "meaning": "Things you use again and again to make other things." },
+    { "word": "know-how", "meaning": "Skills and learning that help people do a job." },
+    { "word": "sap", "meaning": "The watery juice inside a tree." }
+  ],
+  "prerequisites": ["g2-h04-l01"],
+  "checks": [
+    {
+      "id": "g2-h04-l02-c1",
+      "prompt": "Say: 'You want to sell muffins. What will you have to pay for?'",
+      "lookFor": "At least three costs, such as flour, eggs, paper cups, power for the oven or a helper's time.",
+      "ifNotYet": "Bake or make a sandwich together. Put a bean down each time you use something that cost money.",
+      "standards": ["D2.Eco.7.K-2"],
+      "milestone": "Names costs of making something."
+    },
+    {
+      "id": "g2-h04-l02-c2",
+      "prompt": "Say: 'A barber needs tools and needs know-how. Tell me some of each.'",
+      "lookFor": "Tools such as scissors, a chair and clippers. Know-how such as how to cut evenly and how to be careful around ears.",
+      "ifNotYet": "Watch someone work for five minutes. Ask 'What are they using?' and then 'What do they know?'",
+      "standards": ["D2.Eco.13.K-2"],
+      "milestone": "Tells tools from the skills people have."
+    },
+    {
+      "id": "g2-h04-l02-c3",
+      "prompt": "Show two prices for the same kind of food. Say: 'Tell me about these prices. Why might they be different?'",
+      "lookFor": "Says which costs more and gives a sensible reason, such as size, a sale, a longer trip or a different brand.",
+      "ifNotYet": "On the next two shopping trips, let your child write down the price of one food and compare it at home.",
+      "standards": ["D2.Eco.5.K-2"],
+      "milestone": "Describes and compares prices in local stores."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-h04-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "From farm to store",
+        "instructions_parent": "Put the snack things and passage away first. Pennies are fine for 4. In 5 and 7, look for a reason that makes sense.",
+        "items": [
+          { "type": "problem", "text": "Name three costs of making maple syrup.", "answer": "lines", "lines": 2 },
+          { "type": "choice", "text": "Which one is a tool that can be used again and again?", "choices": ["the sap", "the bucket", "the firewood"] },
+          { "type": "problem", "text": "What does a maple farmer need to know?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "A lemonade cup costs 3 cents for the cup, 6 cents for lemons and 4 cents for sugar. What does it cost to make? You sell it for 20 cents. How much is left?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Bread is $3 at one store and $4 at another. Give one reason why the prices might be different.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Nia knits hats. Name one thing she uses up, one tool, and one kind of know-how.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "There was a late frost, and most of the peaches in the area died. What do you think will happen to the price of local peaches? Why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw the trip of one food from the farm to a store. Label two jobs that people do on the way.", "answer": "space", "space": 2.0 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Syrup starts in a tree. It takes tools, work and know-how to get it to you.", "show": [{ "picture": "tree" }, { "picture": "bucket" }, { "picture": "truck" }] },
+      { "type": "sort", "say": "Used up, or used again?", "bins": [{ "text": "Used up" }, { "text": "Used again" }], "items": [{ "text": "flour", "bin": 0 }, { "text": "an oven", "bin": 1 }, { "text": "eggs", "bin": 0 }, { "text": "a mixing bowl", "bin": 1 }], "hints": ["After you bake a cake, what is still there?", "You can wash a bowl and use it tomorrow."] },
+      { "type": "choose", "say": "A bag costs 10 cents to make. You sell it for 8 cents. What happens?", "options": [{ "text": "You lose 2 cents" }, { "text": "You make 2 cents" }, { "text": "You make 18 cents" }], "answer": 0, "hints": ["Did you get back what you spent?", "You spent 10 and got only 8."] },
+      { "type": "choose", "say": "Which one is know-how?", "options": [{ "text": "a big pan" }, { "text": "firewood" }, { "text": "knowing when the sap will run" }], "answer": 2, "hints": ["Which one can't you touch?", "Which one is learned?"] },
+      { "type": "order", "say": "Put the syrup's trip in order.", "items": [{ "text": "Sap drips into a bucket" }, { "text": "Sap boils in a pan" }, { "text": "Syrup goes into bottles" }, { "text": "A truck takes it to the store" }], "hints": ["What comes out of the tree first?", "It has to be boiled before it's syrup."] },
+      { "type": "choose", "say": "Eggs cost $4 at one store and $3 at another. Which is the lower price?", "options": [{ "text": "$4" }, { "text": "$3" }], "answer": 1, "hints": ["Which would leave you more money?", "3 is less than 4."] },
+      { "type": "choose", "say": "Very few apples grew this year, and people still want them. What will probably happen to the price?", "options": [{ "text": "Apples will be free" }, { "text": "It will go up" }, { "text": "Stores will sell rocks" }], "answer": 1, "hints": ["Are there enough apples for everybody?", "When there isn't much of something people want, it often costs more."] },
+      { "type": "done", "say": "You know what's behind a price tag!", "offscreen": "Pick one food at home. Name three things somebody paid for to make it." }
+    ]
+  }
+}

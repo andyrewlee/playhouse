@@ -1,0 +1,120 @@
+{
+  "id": "g1-s04-l03",
+  "order": 3,
+  "title": "Stars at night",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["1-ESS1-1"],
+  "objective": "Your child makes stars with a flashlight and foil, sees them fade when a lamp is on, and explains that real stars are always there but are hidden by the bright daytime sky. They notice that stars move across the sky during a night, as the sun and moon do.",
+  "objectiveChild": "I can tell why we see stars at night and not in the day.",
+  "durationMin": 24,
+  "sessions": 3,
+  "materials": [
+    "A flashlight",
+    "A cup or cardboard tube that the flashlight fits into",
+    "Kitchen foil",
+    "A rubber band",
+    "A sharp pencil",
+    "A lamp",
+    "12 dried beans",
+    "A dark cloth or dark paper",
+    "Paper and crayons"
+  ],
+  "vocabulary": [
+    { "word": "star", "meaning": "A giant ball of hot gas that makes its own light. The sun is a star." },
+    { "word": "faint", "meaning": "Hard to see, because there is only a little light." },
+    { "word": "Milky Way", "meaning": "A long, pale band of light in the night sky, made of a great many stars." },
+    { "word": "planetarium", "meaning": "A room with a round ceiling where you can see a make-believe sky." }
+  ],
+  "prerequisites": ["g1-s04-l02", "g1-s01-l03"],
+  "checks": [
+    {
+      "id": "g1-s04-l03-c1",
+      "prompt": "Say: 'It's noon. Are the stars in the sky? Use the flashlight and foil and a lamp to show me what you mean.'",
+      "lookFor": "Yes. With the lamp on, the foil stars fade, but the flashlight is still on. The bright sky hides stars in the same way.",
+      "ifNotYet": "Let your child run both lights. Each time ask 'Did the stars stop, or can't we see them?' Try it again at bedtime.",
+      "standards": ["1-ESS1-1"],
+      "milestone": "Explains when stars can be seen and how they seem to move."
+    },
+    {
+      "id": "g1-s04-l03-c2",
+      "prompt": "Say: 'I will look for stars tomorrow at breakfast, at lunch and an hour after dark. When will I see them? What will they do if I stay out for a long time?'",
+      "lookFor": "After dark, if it is clear. They will move slowly across the sky, all together.",
+      "ifNotYet": "On a clear night, line up a bright star with a roof and look again an hour later from the same spot.",
+      "standards": ["1-ESS1-1"],
+      "milestone": "Explains when stars can be seen and how they seem to move."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-s04-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Stars at night",
+        "instructions_parent": "Read each question aloud. In 5, ask your child why the two skies look the way they do.",
+        "items": [
+          { "type": "choice", "text": "Are there stars in the sky at noon?", "choices": ["yes", "no"] },
+          { "type": "problem", "text": "Why can't we see them then?", "answer": "lines", "lines": 1 },
+          { "type": "choice", "text": "What is a star?", "choices": ["a hole in the sky", "a ball of rock", "a giant ball that makes its own light"] },
+          { "type": "problem", "text": "Which star is the closest to us?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Draw the night sky over a farm and the night sky over a big city. Which has more stars that you can see?", "answer": "space", "space": 1.8 },
+          { "type": "problem", "text": "Mei sees a star just over the garage at bedtime. She looks an hour later from the same place. What might she see?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "A family turns off the porch lamp, and suddenly they see more stars. Did new stars come out? Tell what happened.", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Stars are always in the sky. So why do we see them just at night?", "show": [{ "picture": "star" }, { "picture": "star" }, { "picture": "star" }] },
+      {
+        "type": "choose",
+        "say": "Where are the stars in the daytime?",
+        "options": [{ "text": "They fall in the sea." }, { "text": "They are still in the sky." }, { "text": "They turn off." }],
+        "answer": 1,
+        "hints": ["Think of a night light in a sunny room. Is it still on?", "The sky is so bright that you can't see them."]
+      },
+      {
+        "type": "choose",
+        "say": "What hides the stars in the day?",
+        "options": [{ "text": "the bright light of the sun" }, { "text": "the birds" }, { "text": "the tall trees" }],
+        "answer": 0,
+        "hints": ["What makes the day sky so bright?", "Faint light is hard to see next to strong light."]
+      },
+      {
+        "type": "sort",
+        "say": "Does it make its own light?",
+        "bins": [{ "text": "Makes its own light" }, { "text": "Does not" }],
+        "items": [
+          { "text": "the sun", "bin": 0 },
+          { "text": "the moon", "bin": 1 },
+          { "text": "a far-off star", "bin": 0 },
+          { "text": "the Earth", "bin": 1 }
+        ],
+        "hints": ["Stars make light. Which of these are stars?", "The moon is rock. Whose light does it send to us?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the best place to see lots of stars?",
+        "options": [{ "text": "a street with bright lamps" }, { "text": "a ball park with its lights on" }, { "text": "a dark field far from town" }],
+        "answer": 2,
+        "hints": ["What makes faint stars hard to see?", "Which place has the least light?"]
+      },
+      {
+        "type": "choose",
+        "say": "You see a star over a roof. You look an hour later from the same spot. What did the star do?",
+        "options": [{ "text": "It moved to a new place in the sky." }, { "text": "It grew as big as the moon." }, { "text": "It went back to bed." }],
+        "answer": 0,
+        "hints": ["What does the sun do in the sky as time goes by?", "The stars go across the sky, too."]
+      },
+      {
+        "type": "choose",
+        "say": "Why does the sun look so much bigger than the other stars?",
+        "options": [{ "text": "It is the only star." }, { "text": "It is much closer to us." }, { "text": "It is awake in the day." }],
+        "answer": 1,
+        "hints": ["Does a car look big when it is far away?", "Think about how far off the other stars are."]
+      },
+      { "type": "done", "say": "You know where the stars go in the day!", "offscreen": "On a clear night, go out with a grown-up. Find the brightest star you can." }
+    ]
+  }
+}

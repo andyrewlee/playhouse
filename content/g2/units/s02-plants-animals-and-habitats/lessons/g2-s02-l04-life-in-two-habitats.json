@@ -1,0 +1,77 @@
+{
+  "id": "g2-s02-l04",
+  "order": 4,
+  "title": "Life in two habitats",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["2-LS4-1"],
+  "objective": "Your child looks closely at the same size of space in a sunny place and a shady, damp one, and records the kinds of plants and animals in each. They compare the two and explain why living things are found where they are.",
+  "objectiveChild": "I can compare the kinds of living things in two different habitats.",
+  "durationMin": 25,
+  "sessions": 3,
+  "materials": [
+    "Two loops of string, as wide as your child's arms can spread",
+    "A stiff card to write on",
+    "A plain spoon",
+    "Paper and a pencil",
+    "A flashlight",
+    "16 slips of paper"
+  ],
+  "vocabulary": [
+    { "word": "habitat", "meaning": "The place where a living thing gets what it needs to live." },
+    { "word": "shelter", "meaning": "A safe place to hide or rest." },
+    { "word": "diversity", "meaning": "How many different kinds of living things there are in a place." },
+    { "word": "saguaro", "meaning": "A very tall cactus with arms. You say it suh-WAH-roh." }
+  ],
+  "prerequisites": ["g2-s02-l03"],
+  "checks": [
+    {
+      "id": "g2-s02-l04-c1",
+      "prompt": "Pick two places you can see, such as a tree trunk and a patch of grass. Say: 'Look at each one for two minutes. How are the living things different? How many kinds are there in each?'",
+      "lookFor": "Counts kinds, not things, looks at plants as well as animals, and tells at least one difference between the places.",
+      "ifNotYet": "Do one small loop a day. Draw one box for each new kind, and only make a tally mark when you find another of the same kind.",
+      "standards": ["2-LS4-1"],
+      "milestone": "Compares the kinds of living things in two habitats and gives a reason for a difference."
+    },
+    {
+      "id": "g2-s02-l04-c2",
+      "prompt": "Say: 'A worm and a lizard trade homes. The worm goes to a hot, dry rock, and the lizard goes into cold, wet mud. What happens? Why?'",
+      "lookFor": "Neither gets what it needs. The worm would dry out, and the lizard couldn't get warm or find its food.",
+      "ifNotYet": "Pick one animal from a book each day and ask three questions: 'What does it eat? Where does it get water? Where does it hide?'",
+      "standards": ["2-LS4-1"],
+      "milestone": "Compares the kinds of living things in two habitats and gives a reason for a difference."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-s02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Life in two habitats",
+        "instructions_parent": "Put the two circles and the reading away first. In 4, the word to notice is kinds. Any plant and animal that could live there is right in 7.",
+        "items": [
+          { "type": "problem", "text": "What is a habitat?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Name three things an animal needs from its habitat.", "answer": "lines", "lines": 1 },
+          { "type": "choice", "text": "Which would you find under a damp log in the shade?", "choices": ["a pill bug", "a saguaro", "a shark"] },
+          { "type": "problem", "text": "Nora counted the animals in two places. Which place had more kinds of animals? How many?", "answer": "lines", "lines": 1, "visual": { "kind": "table", "rows": [["In the grass", "Under the bush"], ["50 ants", "2 ants"], ["1 beetle", "3 snails"], [" ", "1 spider"], [" ", "1 worm"]] } },
+          { "type": "problem", "text": "How do a saguaro's folds help it live in the desert?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Paul looked at the desert at noon and said, \"Nothing lives here.\" Why might he be wrong?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Draw two habitats side by side. Put one plant and one animal in each that fit there.", "answer": "space", "space": 1.8 },
+          { "type": "problem", "text": "A pond dries up. Choose one living thing from the pond and tell what might happen to it.", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Every living thing has a place that suits it. Let's visit some.", "show": [{ "picture": "cactus" }, { "picture": "frog" }, { "picture": "owl" }] },
+      { "type": "choose", "say": "What must a habitat give an animal?", "options": [{ "text": "a name and a cage" }, { "text": "food, water and shelter" }, { "text": "warm sunshine all day" }], "answer": 1, "hints": ["What would a frog miss in a sock drawer?", "Think of what you need to stay alive. Some animals hate the sun!"] },
+      { "type": "sort", "say": "Would it do better in a rain forest or a desert?", "bins": [{ "text": "Rain forest" }, { "text": "Desert" }], "items": [{ "text": "moss that must stay wet", "bin": 0 }, { "text": "a cactus that stores water", "bin": 1 }, { "text": "a slug with damp skin", "bin": 0 }, { "text": "a mouse that hides from hot sun", "bin": 1 }], "hints": ["Which place is wet and which is dry?", "Does it need to stay damp, or can it live with very little water?"] },
+      { "type": "choose", "say": "Which place has the most kinds of animals?", "options": [{ "text": "100 ants" }, { "text": "20 bees and 20 flies" }, { "text": "1 crab, 1 snail, 1 fish" }], "answer": 2, "hints": ["Count kinds, not how many there are.", "All the ants are one kind. How many kinds are in the others?"] },
+      { "type": "choose", "say": "You look at a desert at noon and see no animals. What is the best thing to say?", "options": [{ "text": "I didn't see any animals" }, { "text": "No animals live here" }, { "text": "Deserts are only for plants" }], "answer": 0, "hints": ["Could something be hiding from the heat?", "Not seeing something is different from it not being there."] },
+      { "type": "place", "say": "Who lives where?", "items": [{ "text": "a worm" }, { "text": "an elf owl" }, { "text": "a trout" }], "spots": [{ "text": "a cold stream" }, { "text": "damp soil" }, { "text": "a hole in a cactus" }], "answer": [1, 2, 0], "hints": ["What does each one need to breathe, eat and hide?", "One swims, one digs and one flies."] },
+      { "type": "choose", "say": "You want to compare two places fairly. What should you do?", "options": [{ "text": "Look longer at the one you like" }, { "text": "Look at one today and guess the other" }, { "text": "Use the same size of space and the same time" }], "answer": 2, "hints": ["If you look longer in one place, what might happen?", "A fair test keeps everything the same except the place."] },
+      { "type": "done", "say": "You look at places like a scientist!", "offscreen": "Lie on the ground for two minutes. How many kinds of living things can you count?" }
+    ]
+  }
+}

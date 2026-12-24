@@ -1,0 +1,94 @@
+{
+  "id": "k3-s02",
+  "number": 61,
+  "title": "Sun and weather",
+  "theme": "How does the weather change what we do? Keep a weather chart, feel what sunshine warms, build some shade, and use a forecast to get ready for a storm.",
+  "lessons": ["k3-s02-l01", "k3-s02-l02", "k3-s02-l03", "k3-s02-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "k3-s02-check-01",
+      "prompt": "Go to the door or a window. Say: 'Be the weather reporter. Tell me three things about the weather right now, and how you know.'",
+      "lookFor": "Three things about the sky, the warmth, the wind or the wet, with something they saw or felt.",
+      "ifNotYet": "Revisit k3-s02-l01. Do a one-minute report at the door every day for a week, asking about one sense at a time, then ask again.",
+      "standards": ["K-ESS2-1"],
+      "lessons": ["k3-s02-l01"]
+    },
+    {
+      "id": "k3-s02-check-02",
+      "prompt": "Say: 'I left one shoe in the sun and one under the porch. After lunch I pick them both up. What will I notice? Why?'",
+      "lookFor": "The shoe in the sun is warmer, because the sun was shining on it.",
+      "ifNotYet": "Revisit k3-s02-l02. Leave a pair of things out in the sun and shade each sunny day, feel both, and ask, 'Where was this one?'",
+      "standards": ["K-PS3-1"],
+      "lessons": ["k3-s02-l02"]
+    },
+    {
+      "id": "k3-s02-check-03",
+      "prompt": "Put a toy in the sun or in front of a lamp. Give your child a cloth, some paper, sticks and clay. Say: 'Keep this toy in the shade. Your shade has to stand up without you.'",
+      "lookFor": "Builds something that stands between the light and the toy, checks it and moves it if it isn't right.",
+      "ifNotYet": "Revisit k3-s02-l03. Play with shadows on sunny days: 'Can you cover my shoe with shade?' Then build again.",
+      "standards": ["K-PS3-2"],
+      "lessons": ["k3-s02-l03"]
+    },
+    {
+      "id": "k3-s02-check-04",
+      "prompt": "Say: 'The radio says a big storm is coming tonight. What would you ask? What should we do before it gets here?'",
+      "lookFor": "One real question, such as 'What time?', and one or two ways to get ready.",
+      "ifNotYet": "Revisit k3-s02-l04. Listen to one forecast a day. Each of you asks a question, and you choose one thing to do about it.",
+      "standards": ["K-ESS3-2"],
+      "lessons": ["k3-s02-l04"]
+    },
+    {
+      "id": "k3-s02-check-05",
+      "prompt": "Get your weather chart. Say: 'Which kind of weather came most? Which came least? What else do you notice?'",
+      "lookFor": "Counts or compares the boxes to name the most and the least, and may find another pattern.",
+      "ifNotYet": "Revisit k3-s02-l01. Put a button on each sunny box and a bean on each rainy one, line them up and compare. Keep the chart for one more week.",
+      "standards": ["K-ESS2-1"],
+      "lessons": ["k3-s02-l01"]
+    },
+    {
+      "id": "k3-s02-check-06",
+      "prompt": "Say: 'At the beach the sand burned my feet, but the water was still cool. The sun was shining on both. What does that tell you?'",
+      "lookFor": "The sun warms some things more or faster than others; sand heats up more than water does.",
+      "ifNotYet": "Revisit k3-s02-l02. Put a saucer of sand and a cup of water in the sun side by side, and feel them together after an hour.",
+      "standards": ["K-PS3-1"],
+      "lessons": ["k3-s02-l02"]
+    },
+    {
+      "id": "k3-s02-check-07",
+      "prompt": "Say: 'Ravi made a sunshade for his ice cube, and he thinks it's a good one. How could he find out for sure?'",
+      "lookFor": "Put one ice cube under the shade and one the same in the sun, and see which one melts first.",
+      "ifNotYet": "Revisit k3-s02-l03. Run the test of two ice cubes again. Take the sunny one away, and ask, 'Can we still tell if the shade helped?'",
+      "standards": ["K-PS3-2"],
+      "lessons": ["k3-s02-l03"]
+    },
+    {
+      "id": "k3-s02-check-08",
+      "prompt": "Say: 'We're at the park and we hear thunder. What do we do? When can we go out again?'",
+      "lookFor": "Go inside a building right away, and wait a good while (30 minutes) after the last thunder.",
+      "ifNotYet": "Revisit k3-s02-l04. Act it out every day: you pound the floor, and your child leads the way to the safe place.",
+      "standards": ["K-ESS3-2"],
+      "lessons": ["k3-s02-l04"]
+    },
+    {
+      "id": "k3-s02-check-m1",
+      "prompt": "Say: 'Our dog's water bowl is in the sun, and the water gets warm. Why does that happen? What could we build? How would we know that it helped?'",
+      "lookFor": "The sun warms the water; something to block the light; feel the water, or compare it with a bowl left in the sun.",
+      "ifNotYet": "Revisit k3-s02-l02 and k3-s02-l03. Set out two bowls of water, one with shade and one without, and check them together a few times in an afternoon.",
+      "standards": ["K-PS3-1", "K-PS3-2"],
+      "lessons": ["k3-s02-l02", "k3-s02-l03"]
+    },
+    {
+      "id": "k3-s02-check-m2",
+      "prompt": "Show your child the weather chart and tomorrow's forecast. Say: 'You're in charge tomorrow. What will the weather probably be? What should we wear, and what should we do?'",
+      "lookFor": "Uses the forecast or the chart, not just a wish, and makes a plan that fits the weather.",
+      "ifNotYet": "Revisit k3-s02-l01 and k3-s02-l04. Let your child plan one small thing a day from the forecast, then talk that night about whether it was a good plan.",
+      "standards": ["K-ESS2-1", "K-ESS3-2"],
+      "lessons": ["k3-s02-l01", "k3-s02-l04"]
+    }
+  ]
+}

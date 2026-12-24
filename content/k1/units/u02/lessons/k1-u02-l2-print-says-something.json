@@ -1,0 +1,116 @@
+{
+  "id": "k1-u02-l2",
+  "order": 2,
+  "title": "Print Says Something",
+  "strand": "literacy",
+  "domain": "print",
+  "week": 6,
+  "standards": ["RF.K.1.a", "RF.K.1.b"],
+  "skills": ["print-meaning", "print-directionality"],
+  "foundations": ["P-LIT 2"],
+  "objective": "Shows that print, not the picture, tells the words and follows the adult's finger left to right.",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "music for freeze dance",
+    "4 feeling faces drawn on a card",
+    "a card with writing and a picture",
+    "an envelope",
+    "Picture and Words page (to print)",
+    "name card (to print)",
+    "green crayon",
+    "marker",
+    "paper",
+    "crayons"
+  ],
+  "manipulatives": ["name-cards"],
+  "vocabulary": ["words", "read", "start"],
+  "review": ["k1-u01-l1", "k1-u01-l3"],
+  "prerequisites": ["k1-u01-l1"],
+  "checks": [
+    {
+      "id": "k1-u02-l2-check",
+      "prompt": "at story time on a review day, open a picture book to a page with one short line of print. Say: Show me where I read. Where do I start?",
+      "lookFor": "on their own, they point to the print, start at the left end, and follow your finger left to right.",
+      "ifNotYet": "Not yet looks like: your child points to the picture or anywhere on the page. Not yet goes back to the Scaffold moves on review days.",
+      "standards": ["RF.K.1.a", "RF.K.1.b"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u02-l2.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Picture and Words",
+        "skill_ids": ["print-meaning", "print-directionality"],
+        "instruction_for_parent": "Read each line with your finger under the words, from the green dot. Cover the words, then the picture: which one tells you what to read? Your child slides their finger from the green dot.",
+        "layout": "mat",
+        "items": [
+          {
+            "pictures": ["mom"],
+            "text": "I LOVE MOM",
+            "task": "point to the words and slide from the green dot"
+          },
+          {
+            "pictures": ["house"],
+            "text": "MY HOUSE",
+            "task": "point to the words and slide from the green dot"
+          }
+        ]
+      },
+      {
+        "title": "My Family Note",
+        "skill_ids": ["print-meaning"],
+        "instruction_for_parent": "You write your child's words in big capitals from the green dot. They draw in the box. Read it back together, left to right.",
+        "layout": "free-draw",
+        "items": [{"pictures": [], "text": "", "task": "draw a picture for the note"}]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 3,
+    "parentIntro": "Sit beside your child. The words tell us what to read. Point to the words as they are read.",
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Tap the words.",
+        "hints": [
+          "Hmm, let's look again. Tap the words.",
+          "Look for the letters. Picture or words?",
+          "Here are the words. I see Dad. Tap the words."
+        ],
+        "praise": "You tapped the words. Words tell us what to read!",
+        "parentCard": "Ask: Do I read the picture or the words?",
+        "options": [{"picture": "print-line"}, {"picture": "dad"}],
+        "answer": 0
+      },
+      {
+        "type": "place",
+        "say": "Where do we start? Drag the bug there.",
+        "hints": [
+          "Hmm, let's look again. Where do we start?",
+          "Find the green dot at this end.",
+          "We start here, at the green dot. Drag the bug here."
+        ],
+        "praise": "You found the start. We read this way!",
+        "parentCard": "Show the direction with your finger.",
+        "items": [{"picture": "ladybug", "name": "the ladybug"}],
+        "spots": [{"token": "circle-green", "name": "the green dot"}],
+        "answer": [0]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the words.",
+        "hints": [
+          "Hmm, let's look again. Tap the words.",
+          "Look for the letters. Picture or words?",
+          "These are the words. I love Grandma. Tap them."
+        ],
+        "praise": "You found the words. I love Grandma!",
+        "parentCard": "Read it together, sliding left to right.",
+        "options": [{"picture": "grandma"}, {"picture": "print-line"}],
+        "answer": 1
+      },
+      {"type": "done", "say": "All done! Let's find words at home.", "offscreen": "Family Note"}
+    ]
+  }
+}

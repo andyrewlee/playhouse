@@ -1,0 +1,242 @@
+/**
+ * A check for understanding in Effect UI (`#/check/<level>[/<unit>[/<week>]]`): a week's checks, a
+ * unit's end-of-unit check or a level's readiness check. For each item the grown-up taps Not yet,
+ * Getting there or Got it; what they tap is saved in the shared check notes (this device only),
+ * and the next step or the stretch shows under it.
+ *
+ * It keeps no state of its own: the check notes come through the shared atom, and a tap writes
+ * them back through it (state/atoms.ts recordCheckAtom).
+ */
+import { LEVEL_IDS, type CheckItem } from "@playhouse/curriculum"
+import { Button } from "@playhouse/uicontext/Button"
+import { ToggleGroup } from "@playhouse/uicontext/ToggleGroup"
+import * as stylex from "@stylexjs/stylex"
+import { Schema } from "effect"
+import { UiSchema } from "effect/ui"
+import { Html } from "effect/ui/html"
+import { ps } from "../../components/parentStyles"
+import { courseLevel } from "../../course/data"
+import { findLevel, findUnit } from "../../data"
+import {
+	checkKey,
+	STATUS_LABEL,
+	STATUS_ORDER,
+	type CheckPlace,
+	type Status,
+} from "../../engine/progress"
+import { checkDays, itemNumber } from "../../parent/checkDays"
+import { ProgressNotes, RecordCheck } from "../atoms"
+import { NotFoundView } from "../course/NotFoundPage"
+import { Crumbs } from "../shared/Crumbs"
+import { Inline } from "../shared/Markdown"
+import { SlowReading } from "../shared/SlowReading"
+import { CheckGuide, Codes } from "../shared/TeachersEdition"
+import { sx } from "../sx"
+
+export const CheckPageProps = Schema.Struct({
+	level: Schema.Literals(LEVEL_IDS),
+	/** The unit's number, or null for the level's readiness check. */
+	unit: Schema.NullOr(Schema.Finite),
+	/** The week in the unit, or null for the unit's own check. */
+	week: Schema.NullOr(Schema.Finite),
+})
+
+type CheckPageProps = typeof CheckPageProps.Type
+
+const StatusSchema = Schema.Literals(STATUS_ORDER)
+
+export const CheckPageMessage = UiSchema.TaggedEnum({
+	ClickedPage: { path: Schema.String },
+	ChoseStatus: { item: Schema.String, status: StatusSchema },
+})
+
+type CheckPageMessage = typeof CheckPageMessage.Type
+
+/** Events for the host: open another page of the app. */
+export const CheckPageEvents = UiSchema.TaggedEnum({
+	RequestedPage: { path: Schema.String },
+})
+
+const styles = stylex.create({
+	head: { marginBottom: 14 },
+	list: { display: "grid", gap: 10, listStyle: "none", padding: 0, margin: 0 },
+	/** A check item: a card with a thick left edge in the colour of its answer. */
+	item: { borderLeftWidth: 6 },
+	"not-yet": { borderLeftColor: "#f2c48d" },
+	emerging: { borderLeftColor: "#a9d6f5" },
+	"got-it": { borderLeftColor: "#8fd1a4" },
+	guide: { marginBottom: 14 },
+	day: { cursor: "pointer", fontWeight: 700, paddingBlock: 8 },
+	answers: { marginTop: 10, marginInline: 0, marginBottom: 6 },
+	nextStep: {
+		backgroundColor: "var(--secondary)",
+		borderRadius: 12,
+		paddingBlock: 8,
+		paddingInline: 12,
+		marginBlock: 6,
+		marginInline: 0,
+	},
+})
+
+/** Where the check is, its items, its title and the page to go back to; null when the place isn't there. */
+export function checkOf(props: CheckPageProps) {
+	const level = findLevel(props.level)
+	if (!level) return null
+	const unit = props.unit ? findUnit(props.level, props.unit) : undefined
+	if (props.unit && !unit) return null
+	const week = unit && props.week ? unit.weeks.find((w) => w.inUnit === props.week) : undefined
+	if (props.week && !week) return null
+	const place: CheckPlace = { level: level.id, unit: unit?.number ?? 0, week: week?.inUnit ?? 0 }
+	const items: CheckItem[] = week ? week.checks : unit ? unit.assessment : level.readiness
+	const title = week
+		? `Week ${week.inUnit} check: Unit ${unit!.number}`
+		: unit
+			? `Unit ${unit.number} check: ${unit.title}`
+			: `${level.name}: the year-end check`
+	const back = week
+		? `practice/level/${level.id}/unit/${unit!.number}/week/${week.inUnit}`
+		: unit
+			? `practice/level/${level.id}/unit/${unit.number}`
+			: `practice/level/${level.id}`
+	return { level, unit, place, items, title, back }
+}
+
+const isStatus = (value: string | undefined): value is Status =>
+	(STATUS_ORDER as ReadonlyArray<string>).includes(value ?? "")
+
+export const CheckPage = Html.component({
+	name: "CheckPage",
+	props: CheckPageProps,
+	model: Schema.Null,
+	message: CheckPageMessage,
+	events: CheckPageEvents,
+	reads: { progress: ProgressNotes },
+}).make({
+	init: () => null,
+	update: {
+		ClickedPage: ($, { path }) => $.emit(CheckPageEvents.RequestedPage({ path })),
+		ChoseStatus: ($, { item: id, status }) => {
+			const check = checkOf($.props)
+			const item = check?.items.find((i) => i.id === id)
+			if (!check || !item) return $
+			return $.run(RecordCheck.set({ place: check.place, item, status }))
+		},
+	},
+	view: (h) => {
+		const check = checkOf(h.props)
+		if (!check) return NotFoundView(h, CheckPageMessage.ClickedPage({ path: "" }))
+		const { level, unit, place, items, title, back } = check
+		const progress = h.reads.progress
+		const crumbs: Array<[string, string]> = [
+			["Practice games", "practice"],
+			[level.name, `practice/level/${level.id}`],
+		]
+		if (unit) crumbs.push([`Unit ${unit.number}`, `practice/level/${level.id}/unit/${unit.number}`])
+		crumbs.push(["Check", ""])
+		const course = courseLevel(level.id)
+		const days = unit || !course ? [] : checkDays(course.guide, items)
+		/** The first day with something still to ask. */
+		const next = days.find((d) =>
+			d.items.some((i) => progress.checks[checkKey(place, i.id)] === undefined),
+		)
+		const unitId = course?.units.find((u) => u.number === unit?.number)?.id
+		const about = place.week
+			? null
+			: unit
+				? unitId && !["k1", "k2"].includes(level.id)
+					? `#/unit/${encodeURIComponent(unitId)}?at=check`
+					: null
+				: days.length > 0
+					? `#/level/${level.id}?at=year-end`
+					: null
+		const row = (item: CheckItem) => {
+			const number = itemNumber(item.id)
+			const status = progress.checks[checkKey(place, item.id)]
+			return sx(h.article, undefined, ps.card, styles.item, status !== undefined && styles[status])
+				.key(item.id)
+				.children(
+					number ? sx(h.p, undefined, ps.muted, ps.m0).children(`Item ${number}`) : null,
+					CheckGuide(h, item),
+					ToggleGroup<CheckPageMessage>(h, {
+						key: item.id,
+						label: `Result for: ${item.prompt}`,
+						items: STATUS_ORDER.map((s) => ({ value: s, label: STATUS_LABEL[s] })),
+						value: status ? [status] : [],
+						// Pressing the answer that is already on keeps it.
+						onChange: (value) =>
+							CheckPageMessage.ChoseStatus({
+								item: item.id,
+								status: isStatus(value[0]) ? value[0] : (status ?? "not-yet"),
+							}),
+						style: styles.answers,
+					}),
+					status === "not-yet" &&
+						sx(h.p, undefined, styles.nextStep).children(
+							h.strong.children("Next: "),
+							...Inline(h, item.ifNotYet),
+						),
+					status === "got-it" &&
+						item.ifEasy &&
+						sx(h.p, undefined, styles.nextStep).children(
+							h.strong.children("Stretch: "),
+							...Inline(h, item.ifEasy),
+						),
+					Codes(h, item.standards),
+				)
+		}
+		return sx(h.div, undefined, ps.page).children(
+			Crumbs(
+				h,
+				crumbs.map(
+					([label, path], i) => [label, `#/${i === crumbs.length - 1 ? back : path}`] as const,
+				),
+			),
+			sx(h.header, undefined, styles.head).children(
+				h.h1.children(title),
+				sx(h.p, undefined, ps.muted).children(
+					days.length > 0
+						? "One day at a time, side by side. Ask as it is written and don't help, so you find out what stuck. Tap what you saw. You can change it any time. Only your family and the agents you connect can see it."
+						: "Do these in play, a few at a time, never as a test. Tap what you saw today. You can change it any time. Only your family and the agents you connect can see it.",
+				),
+			),
+			items.length === 0 && sx(h.p, undefined, ps.muted).children("No checks here yet."),
+			about !== null &&
+				sx(h.p, undefined, styles.guide)
+					.key("guide")
+					.children(
+						h.a.attr("href", about).children("What you need, and anything to read or copy out"),
+						" is in the guide. Read it first.",
+					),
+			days.length > 0
+				? sx(h.div, undefined, styles.list).children(
+						days.map((day) => {
+							const left = day.items.filter(
+								(i) => progress.checks[checkKey(place, i.id)] === undefined,
+							).length
+							return sx(h.details, undefined, ps.card)
+								.key(day.name)
+								.attrs({ open: day === next ? "" : undefined })
+								.children(
+									sx(h.summary, undefined, styles.day).children(
+										`${day.name}: ${day.about}`,
+										sx(h.span, undefined, ps.block, ps.muted, ps.smaller).children(
+											left === 0 ? "Done" : `${left} of ${day.items.length} still to ask`,
+										),
+									),
+									sx(h.div, undefined, styles.list).children(day.items.map(row)),
+								)
+						}),
+					)
+				: sx(h.div, undefined, styles.list).children(items.map(row)),
+			SlowReading(h, progress, level.id),
+			sx(h.div, undefined, ps.homeLinks).children(
+				Button(h)
+					.on("click", CheckPageMessage.ClickedPage({ path: back }))
+					.children("Back"),
+				Button(h)
+					.on("click", CheckPageMessage.ClickedPage({ path: `progress/${level.id}` }))
+					.children("See progress"),
+			),
+		)
+	},
+})

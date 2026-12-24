@@ -1,0 +1,130 @@
+{
+  "id": "g4-s04-l02",
+  "order": 2,
+  "title": "Stories in rock layers",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["4-ESS1-1"],
+  "objective": "Your child reads the layers and fossils in a model landscape from oldest to youngest, and uses them as evidence for how a place has changed over a very long time.",
+  "objectiveChild": "I can read rock layers and fossils to tell how a place has changed.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "A full laundry basket, or a stack of the week's mail",
+    "Two tall, clear glasses or jars",
+    "Damp sand, soil, flour or cornmeal, and oatmeal or crushed crackers",
+    "Pasta shells or seashells, small leaves, a twig and dried beans",
+    "A spoon, a straw and a towel",
+    "12 cards",
+    "Bread and sandwich fillings (for Sandwich Geology)",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "layer", "meaning": "One flat sheet of rock or soil in a stack." },
+    { "word": "sedimentary rock", "meaning": "Rock made from sand, mud or shells that settled, piled up and hardened." },
+    { "word": "fossil", "meaning": "The remains or traces of something that lived long ago." },
+    { "word": "landscape", "meaning": "What the land in a place is like." },
+    { "word": "canyon", "meaning": "A deep valley with steep sides, usually cut by a river." }
+  ],
+  "prerequisites": ["g4-s04-l01"],
+  "checks": [
+    {
+      "id": "g4-s04-l02-c1",
+      "prompt": "Draw three layers. Put a fern in the bottom one, a seashell in the middle and a lizard's footprints in sand at the top. Say: 'Tell me the history of this place, in order. How do you know?'",
+      "lookFor": "First land with ferns, then a sea, then dry sand with land animals. The bottom layer is oldest, and the fossils show what each place was like.",
+      "ifNotYet": "Build the same three layers in a glass, one at a time, saying what the place is as each goes in. Then ask which happened first.",
+      "standards": ["4-ESS1-1"],
+      "milestone": "Uses rock layers and fossils as evidence that a landscape changed over time."
+    },
+    {
+      "id": "g4-s04-l02-c2",
+      "prompt": "Say: 'I found a rock full of seashells high on a mountain, a long way from any ocean. What does it tell you about that place long ago, and what must have happened since?'",
+      "lookFor": "The rock formed under a sea, and the land was lifted up later. The shells are the evidence.",
+      "ifNotYet": "Lay out a towel with a shell on it, push the sides together so that it rises, and ask what moved. Look back at the top layer of the Grand Canyon story.",
+      "standards": ["4-ESS1-1"],
+      "milestone": "Uses rock layers and fossils as evidence that a landscape changed over time."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-s04-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Stories in rock layers",
+        "instructions_parent": "Your child uses the picture for 3 and 4, and memory for the rest. In 4 and 6, check the order of the layers.",
+        "items": [
+          { "type": "problem", "text": "In a stack of rock layers that hasn't been turned over, where is the oldest layer?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "What is a fossil? Give two examples.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Look at this cliff. Which layer formed first? Which formed last?", "answer": "lines", "lines": 1, "visual": { "kind": "figure", "width": 4.6, "height": 2, "shapes": [
+            { "rect": [0.1, 1.5, 4.4, 0.45], "fill": "grass" },
+            { "rect": [0.1, 1.05, 4.4, 0.45], "fill": "light" },
+            { "rect": [0.1, 0.6, 4.4, 0.45], "fill": "gray" },
+            { "rect": [0.1, 0.15, 4.4, 0.45], "fill": "ground" },
+            { "text": "A: pinecones", "at": [2.3, 1.66] },
+            { "text": "B: seashells", "at": [2.3, 1.21] },
+            { "text": "C: fish bones and mud", "at": [2.3, 0.76] },
+            { "text": "D: fern leaves", "at": [2.3, 0.31] }
+          ] } },
+          { "type": "problem", "text": "Use the same cliff. Tell the story of how this place changed, in order.", "answer": "lines", "lines": 4 },
+          { "type": "problem", "text": "Layers of rock are cut through by a river. Which is older, the layers or the river's valley? How do you know?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a cliff with three layers that shows a place that was a sea, then a desert, then a forest.", "answer": "space", "space": 1.8 },
+          { "type": "problem", "text": "You find sandstone with sloping stripes, footprints of small reptiles and no shells. Eli says it formed on a sea floor. What evidence is there that he's wrong?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A scientist finds the same kind of rock, with the same kind of sea fossils, on two sides of a wide valley. What might that tell you about the land before the valley was there?", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Rock layers are like pages. Let's read some.", "show": [{ "text": "top" }, { "text": "middle" }, { "text": "bottom" }] },
+      {
+        "type": "choose",
+        "say": "A cliff has layers that were never turned over. Which layer is the oldest?",
+        "options": [{ "text": "The top one" }, { "text": "The thickest one" }, { "text": "The bottom one" }],
+        "answer": 2,
+        "hints": ["Think of a laundry basket. Which clothes went in first?", "A layer can't be laid down on top of something that isn't there yet."]
+      },
+      {
+        "type": "sort",
+        "say": "Which place does each fossil clue point to?",
+        "bins": [{ "text": "Sea" }, { "text": "Land" }],
+        "items": [
+          { "text": "coral", "bin": 0 },
+          { "text": "fern leaves", "bin": 1 },
+          { "text": "lizard footprints", "bin": 1 },
+          { "text": "sponges and clam shells", "bin": 0 },
+          { "text": "a tree stump with roots", "bin": 1 }
+        ],
+        "hints": ["Where does each of these live today?", "Coral, sponges and clams live in water. Ferns, trees and lizards live on land."]
+      },
+      {
+        "type": "order",
+        "say": "From the bottom up, a cliff has ferns, then dune sand, then seashells. Put the place's history in order.",
+        "items": [{ "text": "Ferns grow by rivers" }, { "text": "It becomes a desert" }, { "text": "A sea covers it" }, { "text": "The land is lifted up high and dry" }],
+        "hints": ["Which layer is at the bottom? Start there.", "Read upward. Lifting comes last, because the sea layer had to form first."]
+      },
+      {
+        "type": "choose",
+        "say": "A river has cut a canyon through many rock layers. Which is older?",
+        "options": [{ "text": "The rock layers" }, { "text": "The canyon" }, { "text": "They are the same age" }],
+        "answer": 0,
+        "hints": ["Can you slice a cake before it is baked?", "The river needed something to cut through."]
+      },
+      {
+        "type": "choose",
+        "say": "Seashells are found in rock near the top of a mountain. What is the best explanation?",
+        "options": [{ "text": "Someone carried them up" }, { "text": "The rock formed under a sea and was lifted later" }, { "text": "Shells can grow in rock" }],
+        "answer": 1,
+        "hints": ["Are the shells lying on the rock, or are they part of it?", "Land can be pushed up very slowly, over millions of years."]
+      },
+      {
+        "type": "choose",
+        "say": "Which find would best prove that a sandy layer was once a desert, not a beach?",
+        "options": [{ "text": "Clam shells" }, { "text": "The sand is yellow" }, { "text": "Dune stripes and scorpion tracks" }],
+        "answer": 2,
+        "hints": ["Both places have sand. What would only one of them have?", "Look for an animal and a pattern that belong on dry land."]
+      },
+      { "type": "done", "say": "You can read a cliff like a book!", "offscreen": "Look in a drawer or a closet. What is at the bottom? What does it tell you about what came first?" }
+    ]
+  }
+}

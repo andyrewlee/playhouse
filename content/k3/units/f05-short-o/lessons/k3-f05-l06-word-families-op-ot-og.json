@@ -1,0 +1,262 @@
+{
+  "id": "k3-f05-l06",
+  "order": 6,
+  "title": "Word families: -op, -ot, -og",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 16,
+  "standards": ["RF.K.2.c", "RF.K.3.b"],
+  "objective": "Your child blends a first sound with a word-family ending (/m/ + op = mop), splits spoken words into first sound and ending (dog = /d/ + og), reads words in the -op, -ot and -og families, and sorts them by family, including words from earlier families.",
+  "objectiveChild": "I can read and make words in the -op, -ot and -og families.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Letter tiles (o, p, t, g, m, h, c, d, l, n, j, f)",
+    "Extra letter tiles b and z",
+    "Word cards: -op, -ot, -og families",
+    "Word cards: pig and cat",
+    "Three-group sorting mat",
+    "Picture cards: mop, top, hop, pot, cot, hot, dog, log",
+    "Three paper cups labeled -op, -ot, -og (family houses)",
+    "Index cards for the -op, -ot and -og chunk cards",
+    "A small bag",
+    "Paper and a pencil for keeping score"
+  ],
+  "manipulatives": [
+    "k3-pr-letter-tiles",
+    "k3-pr-word-cards",
+    "k3-pr-sorting-mats",
+    "k3-pr-picture-cards"
+  ],
+  "vocabulary": [
+    {"word": "word family", "meaning": "Words that end the same way, like hop, mop and top."},
+    {"word": "rhyme", "meaning": "Words that sound the same at the end."},
+    {"word": "fog", "meaning": "A cloud that sits low on the ground so it's hard to see."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f05-l06-c1",
+      "prompt": "Say: '/j/... og. What word?'",
+      "lookFor": "jog",
+      "ifNotYet": "One more day of slide-on blending with one family at a time, then retry.",
+      "standards": ["RF.K.2.c", "RF.K.3.b"],
+      "milestone": "4 of 4, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-f05-l06-c2",
+      "prompt": "Say: 'Chop the word pot into its first sound and its ending.'",
+      "lookFor": "/p/... ot",
+      "ifNotYet": "One more day of slide-on blending with one family at a time, then retry.",
+      "standards": ["RF.K.2.c", "RF.K.3.b"],
+      "milestone": "4 of 4, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-f05-l06-c3",
+      "prompt": "Show 'hop'. 'Read it. What family?'",
+      "lookFor": "hop, the -op family",
+      "ifNotYet": "One more day of slide-on blending with one family at a time, then retry.",
+      "standards": ["RF.K.2.c", "RF.K.3.b"],
+      "milestone": "4 of 4, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-f05-l06-c4",
+      "prompt": "Say: 'Tell me a word that rhymes with hot.'",
+      "lookFor": "Any -ot word (pot, cot, dot, not, got, lot) or a silly rhyme",
+      "ifNotYet": "One more day of slide-on blending with one family at a time, then retry.",
+      "standards": ["RF.K.2.c", "RF.K.3.b"],
+      "milestone": "4 of 4, or 3 of 4 with quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f05-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Word Family Houses: -op, -ot, -og",
+        "instructions_parent": "Read each direction to your child. For the cut-and-sort, they read each word card themselves before gluing it under its family. For the circle row, say each picture's name; they circle the ones in the -ot family. In the last box they write one more word in any family and draw it.",
+        "items": [
+          {
+            "type": "cut-sort",
+            "prompt": "Cut out the words. Read each one. Glue it in its family house.",
+            "categories": ["-op", "-ot", "-og"],
+            "cards": [
+              {"text": "top"},
+              {"text": "cop"},
+              {"text": "dot"},
+              {"text": "lot"},
+              {"text": "hog"},
+              {"text": "log"}
+            ]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the pictures in the -ot family.",
+            "pictures": ["pot", "mop", "cot", "dog", "hot"]
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Read the word. Draw a line to its picture.",
+            "left": ["mop", "log", "top"],
+            "right": ["pic:top", "pic:mop", "pic:log"]
+          },
+          {"type": "word-boxes", "picture": "pot", "boxes": 3},
+          {"type": "draw-box", "prompt": "Write a new word for one family. Draw it.", "lines": 1}
+        ]
+      }
+    ],
+    "manipulatives": [
+      "k3-pr-letter-tiles",
+      "k3-pr-word-cards",
+      "k3-pr-sorting-mats",
+      "k3-pr-picture-cards"
+    ]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Look at the middle letter. Read the word and tap its picture.",
+        "word": "map",
+        "options": [{"picture": "mop"}, {"picture": "map"}, {"picture": "mug"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Look at the middle letter. Read the word and tap its picture.",
+        "word": "mop",
+        "options": [{"picture": "map"}, {"picture": "mug"}, {"picture": "mop"}],
+        "answer": 2,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the first sound and the ending. Tap the picture.",
+        "parts": ["m", "op"],
+        "options": [{"picture": "map"}, {"picture": "mop"}, {"picture": "top"}],
+        "answer": 1,
+        "hints": [
+          "Say the two parts closer and closer together. What word do you hear?",
+          "Now say them fast, with no stop in the middle. Which picture is it?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the first sound and the ending. Tap the picture.",
+        "parts": ["c", "ot"],
+        "options": [{"picture": "cot"}, {"picture": "cat"}, {"picture": "pot"}],
+        "answer": 0,
+        "hints": [
+          "Say the two parts closer and closer together. What word do you hear?",
+          "Now say them fast, with no stop in the middle. Which picture is it?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the first sound and the ending. Tap the picture.",
+        "parts": ["l", "og"],
+        "options": [{"picture": "dog"}, {"picture": "lid"}, {"picture": "log"}],
+        "answer": 2,
+        "hints": [
+          "Say the two parts closer and closer together. What word do you hear?",
+          "Now say them fast, with no stop in the middle. Which picture is it?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the first sound and the ending. Tap the picture.",
+        "parts": ["t", "op"],
+        "options": [{"picture": "top"}, {"picture": "hop"}, {"picture": "tub"}],
+        "answer": 0,
+        "hints": [
+          "Say the two parts closer and closer together. What word do you hear?",
+          "Now say them fast, with no stop in the middle. Which picture is it?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word. Change the first letter to make a new word. Make the word hop.",
+        "word": "hop",
+        "letters": ["h", "o", "p", "m", "t"],
+        "hints": [
+          "Say hop slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of hop? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word pot.",
+        "word": "pot",
+        "letters": ["p", "o", "t", "h", "c"],
+        "hints": [
+          "Say pot slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of pot? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word dog.",
+        "word": "dog",
+        "letters": ["d", "o", "g", "l", "f"],
+        "hints": [
+          "Say dog slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of dog? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Read each word. Put it in its family house.",
+        "bins": [{"text": "-op"}, {"text": "-ot"}, {"text": "-og"}],
+        "items": [
+          {"text": "hop", "bin": 0},
+          {"text": "hot", "bin": 1},
+          {"text": "fog", "bin": 2},
+          {"text": "pop", "bin": 0},
+          {"text": "not", "bin": 1},
+          {"text": "jog", "bin": 2}
+        ],
+        "hints": ["Cover the first letter. What ending is left?", "Which house has that ending?"]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to the word. Which picture rhymes with it? fog Which one rhymes with fog?",
+        "options": [{"picture": "dog"}, {"picture": "dig"}, {"picture": "mop"}],
+        "answer": 0,
+        "hints": [
+          "Say fog. Now say each picture name. Which one sounds like fog at the end?",
+          "Listen to the end of fog: -og. Which picture ends with -og too?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "dot Which one rhymes with dot?",
+        "options": [{"picture": "top"}, {"picture": "pot"}, {"picture": "pin"}],
+        "answer": 1,
+        "hints": [
+          "Say dot. Now say each picture name. Which one sounds like dot at the end?",
+          "Listen to the end of dot: -ot. Which picture ends with -ot too?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "cop Which one rhymes with cop?",
+        "options": [{"picture": "cot"}, {"picture": "cat"}, {"picture": "mop"}],
+        "answer": 2,
+        "hints": [
+          "Say cop. Now say each picture name. Which one sounds like cop at the end?",
+          "Listen to the end of cop: -op. Which picture ends with -op too?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Family Flip: Put one chunk on the table and stack first-letter tiles face down. Your child flips one, slides it on, blends, and says 'real' or 'silly'. Keep a tally of real words for each family."
+      }
+    ]
+  }
+}

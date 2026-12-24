@@ -1,0 +1,141 @@
+{
+  "id": "k2-u09-l06",
+  "order": 6,
+  "title": "If This, Then That",
+  "strand": "math",
+  "domain": "computing",
+  "standards": ["PK.CS", "K.MD.B.3", "PK.EF"],
+  "skills": ["md-sort-classify", "cc-how-many", "ef-impulse-control"],
+  "foundations": ["ELOF P-LC 7", "ELOF P-ATL 9", "CA PLF Algebra and Functions 1.1"],
+  "objective": "I can follow and make if-then rules: if it rains, then I take an umbrella.",
+  "objectiveChild": "I can follow and make if-then rules: if it rains, then I take an umbrella.",
+  "durationMin": 16,
+  "sessions": 3,
+  "materials": [
+    "an umbrella",
+    "a mitten or glove",
+    "a basket and a box",
+    "3 or 4 pieces of fruit and 3 or 4 small toys",
+    "picture cards of weather",
+    "a stuffed animal to be Teddy"
+  ],
+  "manipulatives": ["sort-mats", "picture-cards", "counters"],
+  "vocabulary": ["if", "then", "rule", "sort"],
+  "review": ["k2-u09-l04", "k2-u05-l09", "k2-u01-l08"],
+  "checks": [
+    {
+      "id": "k2-u09-l06-check",
+      "prompt": "\"Make up an if-then rule for me.\" Then: \"If it's food, then basket. If it's a toy, then box. Sort them and tell me how many in each.\"",
+      "lookFor": "makes a rule with both parts, sorts by the rule and counts each group correctly, and explains why a silly rule is wrong.",
+      "ifNotYet": "Almost: follows rules and sorts, but needs help making a rule or saying why a rule is silly.\nNot yet: mixes up the rules in the game or sorts without a rule. Play one-rule games for a few days.",
+      "standards": ["PK.CS", "K.MD.B.3"],
+      "ifEasy": "Not rules: \"If it's NOT fruit, then it goes in the box.\"",
+      "milestone": "Follows 3 different if-then rules in a game (\"If I clap, then you jump\"), sorts things by an if-then rule and counts each group, and makes up an if-then rule of their own, on 2 different days, in 2 formats (body game and sorting)."
+    }
+  ],
+  "printablePdfs": ["printables/u09/k2-u09-l06.pdf"],
+  "printableSpec": {
+    "page_title": "If This, Then That",
+    "instructions_for_parent": "Read each rule aloud. Your child circles the picture that matches the then part, then sorts the cut-out pictures by the rule and counts each group.",
+    "sections": [
+      {
+        "type": "picture_choice_row",
+        "prompt": "If it rains, then I take an...",
+        "pictures": ["umbrella", "ice cream", "kite"],
+        "answer": ["umbrella"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "If it is cold, then I wear...",
+        "pictures": ["mitten", "sun", "watermelon"],
+        "answer": ["mitten"]
+      },
+      {
+        "type": "sort_mat",
+        "prompt": "If it's food, then it goes in the first box. If it's a toy, then the second box. Cut, sort and count.",
+        "categories": ["Food", "Toys"],
+        "pictures": ["apple", "ball", "banana", "kite", "pear", "drum"]
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Draw your own if-then rule. Draw the if part, then the then part.",
+        "lines": 0
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "If it rains, then we take an umbrella. That's an if-then rule.",
+        "show": {"picture": "umbrella-rain"}
+      },
+      {
+        "type": "choose",
+        "say": "If it is raining, then what do you take?",
+        "hints": ["Which one keeps you dry?"],
+        "options": [{"picture": "umbrella"}, {"picture": "ice cream"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "If it is cold, then what do you wear?",
+        "hints": ["Which one keeps your hands warm?"],
+        "options": [{"picture": "watermelon"}, {"picture": "mitten"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "If you are hungry, then what do you do?",
+        "hints": ["What makes your tummy full?"],
+        "options": [{"picture": "eat"}, {"picture": "sleep"}, {"picture": "swim"}],
+        "answer": 0
+      },
+      {
+        "type": "sort",
+        "say": "Rule: if it's fruit, then basket. If it's a toy, then box.",
+        "hints": ["Can you eat it? Then which one does it go in?"],
+        "bins": [{"picture": "basket"}, {"picture": "box"}],
+        "items": [
+          {"picture": "apple", "bin": 0},
+          {"picture": "ball", "bin": 1},
+          {"picture": "banana", "bin": 0},
+          {"picture": "car", "bin": 1},
+          {"picture": "pear", "bin": 0}
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count the fruit in the basket. How many?",
+        "hints": ["Touch each one once. Which number did you say last?"],
+        "picture": "pear",
+        "count": 3,
+        "arrangement": "scatter",
+        "options": [2, 3, 4],
+        "answer": 3
+      },
+      {
+        "type": "debug",
+        "say": "The robot's rain plan. One step is wrong. Tap it.",
+        "hints": ["If it rains, what do you need to stay dry?"],
+        "steps": [
+          {"picture": "rain", "name": "it rains"},
+          {"picture": "ice cream", "name": "get ice cream"},
+          {"picture": "boot", "name": "put on boots"}
+        ],
+        "wrong": 1,
+        "fix": {"picture": "umbrella", "name": "take an umbrella"}
+      },
+      {
+        "type": "choose",
+        "say": "Teddy's rule: if it's sunny, then wear mittens. Is Teddy right?",
+        "hints": ["Is it hot or cold on a sunny day?"],
+        "options": [{"picture": "thumbs-up"}, {"picture": "no-sign"}],
+        "answer": 1
+      },
+      {"type": "say-aloud", "say": "Play If-Then with a grown-up: if I clap, then you jump!"},
+      {"type": "done", "say": "You followed if-then rules and sorted by a rule!"}
+    ]
+  }
+}

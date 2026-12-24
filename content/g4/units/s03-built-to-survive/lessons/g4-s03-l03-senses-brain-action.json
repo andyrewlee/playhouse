@@ -1,0 +1,120 @@
+{
+  "id": "g4-s03-l03",
+  "order": 3,
+  "title": "Senses, brain, action",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["4-LS1-2"],
+  "objective": "Your child measures how fast they react to seeing, hearing and feeling, and uses a model to show how a message goes from the senses to the brain and out to the muscles.",
+  "objectiveChild": "I can show how a message travels from my senses to my brain to my muscles.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "A 30 cm ruler (or a meter stick)",
+    "A dollar bill or a strip of paper that size",
+    "A blindfold or scarf",
+    "5 sticky notes",
+    "Crumpled paper",
+    "A paper clip",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "sense receptor", "meaning": "A cell that picks up something such as light, sound, touch, warmth or a smell." },
+    { "word": "nerve", "meaning": "A pathway that carries signals to and from the brain." },
+    { "word": "brain", "meaning": "The part that works out what signals mean and decides what to do." },
+    { "word": "respond", "meaning": "To act because of something you sensed." },
+    { "word": "reflex", "meaning": "A very quick action that happens before you think about it." }
+  ],
+  "prerequisites": ["g4-s03-l02", "g4-s02-l03"],
+  "checks": [
+    {
+      "id": "g4-s03-l03-c1",
+      "prompt": "Clap your hands behind your child. When they turn around, say: 'Draw or act out the message's whole trip, from my clap to your turning around.'",
+      "lookFor": "Sound reaches the ear, a nerve carries a signal to the brain, the brain works out what it is and decides, nerves carry a signal to the muscles, and the head turns.",
+      "ifNotYet": "Walk the sticky-note path again with this example, stopping at the brain to ask 'What was decided here?' Try a new example each day.",
+      "standards": ["4-LS1-2"],
+      "milestone": "Models how animals sense, process and respond to information."
+    },
+    {
+      "id": "g4-s03-l03-c2",
+      "prompt": "Say: 'A cat hears a can being opened in the kitchen and comes running. It didn't do that when it was a tiny kitten. What is the brain doing now?'",
+      "lookFor": "The brain links the sound with a memory of food and sends signals to the legs. The ears hear the same sound, but the brain has learned what it means.",
+      "ifNotYet": "Ask about a sound your child knows well, such as a doorbell or a phone tone. 'Would a baby know what that means? What's different, the ear or the brain?'",
+      "standards": ["4-LS1-2"],
+      "milestone": "Models how animals sense, process and respond to information."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-s03-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Senses, brain, action",
+        "instructions_parent": "Your child works from memory. In 2, they can number the steps 1 to 5. In 5, follow the arrows and check that no stop is missing.",
+        "items": [
+          { "type": "problem", "text": "What is a sense receptor? Give an example of one place in your body that has them.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Number these 1 to 5 in order for catching a ball: ___ brain decides   ___ muscles move   ___ eyes catch light   ___ nerves carry a signal in   ___ nerves carry a signal out", "answer": "none" },
+          { "type": "problem", "text": "What do nerves do?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Why can't anybody catch the ruler at exactly 0, however hard they try?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a rabbit that hears a twig snap and runs. Use arrows and labels to show the message's whole trip.", "answer": "space", "space": 2.2 },
+          { "type": "problem", "text": "In Payne's dark room, why was it useful to have the mouse pull a noisy wad of paper behind it?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Jada caught the ruler at 24, 11, 23, 25 and 22 cm. Which catch looks odd? What might have happened?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A robot vacuum bumps into a chair and turns around. Compare it with an animal: what acts like the sense, the brain and the muscle? What is one thing that's different?", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Your senses, your brain and your muscles work as a team. Let's follow a message.", "show": [{ "text": "sense" }, { "text": "brain" }, { "text": "act" }] },
+      {
+        "type": "order",
+        "say": "A dog smells a treat and runs to it. Put the message's trip in order.",
+        "items": [{ "text": "The nose picks up the smell" }, { "text": "A nerve carries a signal in" }, { "text": "The brain works out what it is" }, { "text": "A nerve carries a signal out" }, { "text": "The legs run" }],
+        "hints": ["What has to happen before the brain can know anything?", "In to the brain, then out from the brain. The muscles come last."]
+      },
+      {
+        "type": "choose",
+        "say": "Mia catches a falling ruler at 12 cm. Sam catches it at 24 cm. Who reacted faster?",
+        "options": [{ "text": "Mia" }, { "text": "Sam" }, { "text": "They were the same" }],
+        "answer": 0,
+        "hints": ["Whose ruler fell farther before the catch?", "A longer fall means more time went by."]
+      },
+      {
+        "type": "sort",
+        "say": "What does each one do?",
+        "bins": [{ "text": "Collects information" }, { "text": "Carries it" }, { "text": "Acts on it" }],
+        "items": [
+          { "text": "eyes", "bin": 0 },
+          { "text": "nerves", "bin": 1 },
+          { "text": "leg muscles", "bin": 2 },
+          { "text": "skin", "bin": 0 },
+          { "text": "arm muscles", "bin": 2 }
+        ],
+        "hints": ["Does it notice something, pass it on, or move?", "Muscles move. Nerves are like cables. Senses pick up the news."]
+      },
+      {
+        "type": "choose",
+        "say": "An owl hears a mouse with both ears. What works out where the mouse is?",
+        "options": [{ "text": "The ears" }, { "text": "The claws" }, { "text": "The brain" }],
+        "answer": 2,
+        "hints": ["Each ear hears a slightly different sound. What compares them?", "The ears only collect. Something has to make sense of it."]
+      },
+      {
+        "type": "choose",
+        "say": "In a pitch-black room, an owl strikes a wad of paper pulled through leaves. What does that show?",
+        "options": [{ "text": "Owls eat paper" }, { "text": "It hunted by sound, not smell" }, { "text": "Owls can see in total darkness" }],
+        "answer": 1,
+        "hints": ["Does paper smell like a mouse? Was there any light?", "Cross off sight, smell and warmth. What is left?"]
+      },
+      {
+        "type": "choose",
+        "say": "You touch something very hot and your hand jerks back before you think. What is that called?",
+        "options": [{ "text": "a memory" }, { "text": "a reflex" }, { "text": "a receptor" }],
+        "answer": 1,
+        "hints": ["Did you decide to do it?", "It is a quick action that doesn't wait for you to think."]
+      },
+      { "type": "done", "say": "You can trace a message through a body!", "offscreen": "Watch a pet, a bird or a person react to something. Tell the message's trip from sense to action." }
+    ]
+  }
+}

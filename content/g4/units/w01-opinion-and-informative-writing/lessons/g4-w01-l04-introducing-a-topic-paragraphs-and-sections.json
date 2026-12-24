@@ -1,0 +1,180 @@
+{
+  "id": "g4-w01-l04",
+  "order": 4,
+  "title": "Introducing a topic, paragraphs and sections",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.4.2.a"],
+  "objective": "Your child introduces the topic of an informative piece clearly and previews what the reader will learn. Your child groups related information into paragraphs, each with one main idea, and paragraphs into sections with headings, and adds labeled illustrations and a multimedia idea, such as a short recording or a slide, where they help the reader understand.",
+  "objectiveChild": "I can introduce a topic, group my facts into paragraphs and sections with headings, and add pictures that help my reader.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The model piece Honeybees: A Busy Team in this lesson, copied or printed in large type",
+    "A cookbook, game rule booklet or manual with headings",
+    "A junk drawer, pencil case or bin of small toys to sort",
+    "12 index cards",
+    "A marker",
+    "Lined paper",
+    "A pencil",
+    "Colored pencils",
+    "A nonfiction book or encyclopedia page about your child's topic, if you have one",
+    "Scissors, if your child wants to cut out the Moon cards"
+  ],
+  "vocabulary": [
+    {"word": "informative piece", "meaning": "Writing that teaches the reader facts about a topic, without giving an opinion."},
+    {"word": "paragraph", "meaning": "A group of sentences about one main idea. A new paragraph starts on a new line."},
+    {"word": "section", "meaning": "A part of a longer piece, with a heading, that can hold one or more paragraphs about the same big idea."},
+    {"word": "heading", "meaning": "A short title at the top of a section that tells what the section is about."},
+    {"word": "illustration", "meaning": "A picture, diagram, map or chart that teaches something. Labels name its parts."},
+    {"word": "multimedia", "meaning": "Ways to share information beyond words on paper, such as a sound recording, a short video or a slide show."}
+  ],
+  "prerequisites": ["g4-w01-l03", "g3-w01-l04"],
+  "checks": [
+    {
+      "id": "g4-w01-l04-c1",
+      "prompt": "Write these facts on cards: 'The Moon travels around Earth.' 'The Moon has no air.' 'The Moon's surface is covered with craters.' 'The Moon does not make its own light.' 'Moonlight is sunlight bouncing off the Moon.' 'It takes the Moon about a month to go around Earth.' Say: 'Group the facts into sections, write a heading for each, and write an introduction that previews what the reader will learn.'",
+      "lookFor": "Three groups of two: the Moon's movement (travels around Earth, about a month), its surface (no air, craters) and its light (no light of its own, sunlight bouncing off). Fitting headings, and an introduction that names the topic and previews the sections.",
+      "ifNotYet": "Ask about each card: 'Is this about how the Moon moves, what the Moon is like, or the Moon's light?' Make the three piles together first, then your child writes the headings.",
+      "standards": ["W.4.2.a"],
+      "milestone": "Groups facts into sections with headings and previews them in an introduction, without help."
+    },
+    {
+      "id": "g4-w01-l04-c2",
+      "prompt": "Write this on paper as one long block: 'Rabbits. Rabbits eat grass and hay. Rabbits have long ears that turn to catch sounds. They also eat leafy vegetables. Their strong back legs help them hop fast. Some wild rabbits live in burrows. A burrow is a hole or tunnel they dig in the ground. These rabbits often live together in groups of burrows.' Say: 'Fix it so each paragraph has one main idea. Add headings, and tell me one picture you would add and what its labels would say.'",
+      "lookFor": "Three paragraphs: food (grass, hay, leafy vegetables), body (ears, back legs), homes (burrows, groups of burrows), each with a heading, and a picture idea with labels that teach, such as a rabbit with its ears and back legs labeled, or a cutaway drawing of a burrow.",
+      "ifNotYet": "Your child underlines food facts in one color, body facts in another and home facts in a third, then rewrites each color as its own paragraph.",
+      "standards": ["W.4.2.a"],
+      "milestone": "Splits mixed facts into paragraphs with one main idea each and plans a helpful labeled picture."
+    },
+    {
+      "id": "g4-w01-l04-c3",
+      "prompt": "Say: 'Plan an informative piece about something you know well, like a sport, a pet or a place you love. Show me your introduction, your section headings, which facts go in each section, one illustration and one multimedia idea that would help the reader.'",
+      "lookFor": "An introduction that names the topic and previews it, two or three section headings with fitting facts under each, a labeled illustration that teaches, and a multimedia idea that fits, such as a recording of a sound or a short video of a move. No private details such as an address or a school name.",
+      "ifNotYet": "Start with the headings: 'What are two or three big things a reader should learn?' Then your child lists two facts under each heading before planning the pictures.",
+      "standards": ["W.4.2.a"],
+      "milestone": "Plans the structure of an informative piece with sections, an illustration and a multimedia idea."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-w01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Introducing a topic, paragraphs and sections",
+        "instructions_parent": "Read each item aloud if it helps. Your child circles an answer or writes on the lines, as the item says. For 7 and 8, your child can cut out the Moon cards or just write the card numbers in the table.",
+        "items": [
+          {"type": "info", "title": "Moon cards", "text": "1. The Moon travels around Earth.\n2. The Moon has no air.\n3. The Moon's surface is covered with craters.\n4. The Moon does not make its own light.\n5. Moonlight is sunlight bouncing off the Moon.\n6. It takes the Moon about a month to go around Earth."},
+          {"type": "problem", "text": "Which is a heading and which is a sentence? \"Honeybees make honey from nectar.\" \"Making Honey\"", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Which introduction previews the sections?", "choices": ["(a) \"This is about whales.\"", "(b) \"Whales are huge animals that live in the ocean. In this piece, you'll learn what whales eat, how they breathe and how they talk to each other.\""]},
+          {"type": "problem", "text": "Kofi's paragraph about what owls eat has this sentence: \"Owls have very good eyesight at night.\" Does it belong? Why or why not?", "answer": "lines", "lines": 2},
+          {"type": "choice", "text": "Which heading fits these facts? \"Penguins have black backs and white bellies. Their wings are shaped like flippers.\"", "choices": ["(a) What Penguins Eat", "(b) A Penguin's Body", "(c) Where Penguins Live"]},
+          {"type": "problem", "text": "Lucía is writing about volcanoes. Which would help the reader more: a labeled diagram of a volcano, or a drawing of a sunset?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Mei is writing a piece about birdsongs. Name one multimedia idea that would help Mei's reader, and say why.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Sort the six Moon cards into three sections and write a heading for each.", "answer": "none", "visual": {"kind": "table", "min_cell": 2.1, "rows": [["Section 1", "Section 2", "Section 3"], ["Heading:", "Heading:", "Heading:"], ["Cards:", "Cards:", "Cards:"], ["", "", ""]]}},
+          {"type": "problem", "text": "Write an introduction for a piece about the Moon that previews your three sections.", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Honeybees: A Busy Team together before this game. Your child picks a clear introduction, sorts facts into sections, chooses headings, finds a sentence in the wrong paragraph and picks pictures and multimedia that help.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "An informative piece introduces the topic, then groups facts into paragraphs and sections with headings. Pictures and multimedia can teach, too.",
+        "show": {"text": "Introduction. Sections with headings. Paragraphs. Pictures."}
+      },
+      {
+        "type": "choose",
+        "say": "Which introduction introduces the topic clearly and tells what the reader will learn?",
+        "options": [{"text": "Bees."}, {"text": "I got stung by a bee once, and it hurt."}, {"text": "Honeybees are insects that live together in large groups and make honey. You will learn how a colony works, what bees do all day and why they matter."}],
+        "answer": 2,
+        "hints": [
+          "Which one tells a new reader what a honeybee is?",
+          "Which one also tells what the sections will be about?"
+        ],
+        "praise": "Yes! It tells what honeybees are and previews the three sections."
+      },
+      {
+        "type": "sort",
+        "say": "Sort each fact into its section.",
+        "bins": [{"text": "Life in the Hive"}, {"text": "Why Honeybees Matter"}],
+        "items": [
+          {"text": "Honeycomb is made of six-sided cells.", "bin": 0},
+          {"text": "Every colony has one queen.", "bin": 0},
+          {"text": "Bees carry pollen from flower to flower.", "bin": 1},
+          {"text": "Bees help apples and blueberries grow.", "bin": 1}
+        ],
+        "hints": [
+          "Is the fact about the inside of the hive, or about how bees help plants and people?",
+          "Honeycomb and the queen are in the hive. Pollen and apples are about helping plants."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which heading fits this section? Young workers clean the cells. Older workers guard the hive. The oldest workers collect nectar.",
+        "options": [{"text": "The Queen"}, {"text": "A Worker's Busy Day"}, {"text": "Bears and Honey"}],
+        "answer": 1,
+        "hints": [
+          "Which kind of bee is every sentence about?",
+          "What are the workers doing in every sentence?"
+        ],
+        "praise": "Right. Every sentence is about a worker's jobs, so the heading fits the whole section."
+      },
+      {
+        "type": "choose",
+        "say": "This paragraph is about the three kinds of bees. Which sentence belongs in a different paragraph?",
+        "options": [{"text": "Bees turn nectar into honey."}, {"text": "There is one queen, and she lays the eggs."}, {"text": "Most of the bees are workers."}],
+        "answer": 0,
+        "hints": [
+          "Read each sentence and ask: is it about a kind of bee?",
+          "Two sentences name a kind of bee. Which one is about food instead?"
+        ],
+        "praise": "Yes. Making honey is a different main idea, so it belongs in another paragraph."
+      },
+      {
+        "type": "choose",
+        "say": "Which illustration would help a reader most in the section Life in the Hive?",
+        "options": [{"text": "A labeled drawing of honeycomb, with honey in some cells and eggs in others"}, {"text": "A drawing of a flower with no labels"}, {"text": "A drawing of a beekeeper's truck"}],
+        "answer": 0,
+        "hints": [
+          "Which picture shows something from inside the hive?",
+          "Which picture has labels that teach the reader something new?"
+        ],
+        "praise": "Right. It shows what's inside the hive, and the labels teach."
+      },
+      {
+        "type": "choose",
+        "say": "Which multimedia would best help a reader understand the waggle dance?",
+        "options": [{"text": "A recording of a song about the beach"}, {"text": "A list of flower names"}, {"text": "A short video of bees doing the waggle dance"}],
+        "answer": 2,
+        "hints": [
+          "The waggle dance is a way of moving. What kind of media shows movement?",
+          "Which choice is about the dance itself?"
+        ],
+        "praise": "Yes. A dance is easier to understand when you can watch it move."
+      },
+      {
+        "type": "order",
+        "say": "Put the parts of the honeybee piece in order.",
+        "items": [
+          {"text": "Introduction: what honeybees are and what you'll learn"},
+          {"text": "Section: Life in the Hive"},
+          {"text": "Section: A Worker's Busy Day"},
+          {"text": "Section: Why Honeybees Matter"},
+          {"text": "Conclusion: every bee has a job"}
+        ],
+        "hints": [
+          "What comes first and what comes last in any piece?",
+          "The introduction previews the sections. Which order did it name them in?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You introduced a topic and organized facts into paragraphs and sections!",
+        "offscreen": "Pick an animal you know. Tell a grown-up two headings you would use for a piece about it and one fact under each."
+      }
+    ]
+  }
+}

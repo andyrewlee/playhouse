@@ -1,0 +1,1418 @@
+{
+  "id": "g6",
+  "name": "Grade 6",
+  "ages": "11 to 12",
+  "summary": "Every Common Core Grade 6 math and English language arts standard: ratios and rates, dividing fractions, negative numbers, expressions and equations, area and volume, and statistics; reading and comparing texts, argument writing and research. Science and history: particles, chemistry, forces, early farmers, Mesopotamia and Egypt, India and China, and Greece and Rome.",
+  "guide": [
+    "README.md",
+    {
+      "heading": "Scope and sequence",
+      "file": "scope-and-sequence.md",
+      "nest": true
+    },
+    {
+      "heading": "Readiness check",
+      "file": "readiness-check.md",
+      "nest": true
+    }
+  ],
+  "readiness": [
+    {
+      "id": "g6-ready-01",
+      "prompt": "Write: In a garden bed there are 6 tomato plants and 9 pepper plants. 'Tell me the ratio of tomato plants to pepper plants three ways. Then tell me the ratio of pepper plants to all the plants. Say one of them as a sentence that starts with For every.'",
+      "lookFor": "6:9, 6 to 9 and 6/9 (2:3 in simplest form is fine too). Pepper plants to all the plants is 9:15 (or 3:5). A sentence such as 'For every 2 tomato plants there are 3 pepper plants.' Names the plants in the same order as the numbers.",
+      "ifNotYet": "Go back to Grade 6 unit M01, lesson 1 (What a ratio is). Grab a handful of beans in two colors and take turns saying the ratio both ways, always naming the colors before the numbers.",
+      "standards": [
+        "6.RP.A.1"
+      ]
+    },
+    {
+      "id": "g6-ready-02",
+      "prompt": "'A smoothie recipe uses 4 cups of strawberries for every 6 cups of yogurt. How many cups of strawberries is that for each cup of yogurt? How many cups of yogurt for each cup of strawberries?' Then: 'Six movie tickets cost $42. What is the unit rate? Say it with per.'",
+      "lookFor": "4/6 = 2/3 cup of strawberries per cup of yogurt. 6/4 = 1 1/2 cups of yogurt per cup of strawberries. $7 per ticket (42 ÷ 6 = 7). Names both units every time.",
+      "ifNotYet": "Go back to unit M01, lesson 2 (Unit rates and rate language). Read price tags at the store and ask 'How much for one?' each time, saying the answer with per.",
+      "standards": [
+        "6.RP.A.2"
+      ]
+    },
+    {
+      "id": "g6-ready-03",
+      "prompt": "'A paint color uses 2 cans of blue for every 5 cans of white. Make a table with 4 rows of equivalent ratios. How many cans of white go with 12 cans of blue? How many cans of blue go with 35 cans of white?'",
+      "lookFor": "Rows such as 2 and 5, 4 and 10, 6 and 15, 8 and 20. 30 cans of white (12 is 6 times 2, so 6 times 5). 14 cans of blue (35 is 7 times 5, so 7 times 2).",
+      "ifNotYet": "Go back to unit M01, lesson 3 (Tables of equivalent ratios). Build the table one batch at a time with cups of water and drops of food coloring, and write the multiplier beside each row.",
+      "standards": [
+        "6.RP.A.3.a"
+      ]
+    },
+    {
+      "id": "g6-ready-04",
+      "prompt": "Give your child grid paper. 'Plot the pairs from your paint table, with cans of blue across the bottom and cans of white up the side. What do you notice?' Then: 'A second paint uses 3 cans of blue for every 7 cans of white. Which paint is bluer? Use a table to show how you know.'",
+      "lookFor": "(2, 5), (4, 10), (6, 15) and (8, 20) lie on a straight line that would pass through (0, 0). The second paint is bluer: with 35 cans of white, the first paint has 14 cans of blue and the second has 15 (or with 6 cans of blue, the first has 15 cans of white and the second only 14).",
+      "ifNotYet": "Go back to unit M01, lesson 4 (Graphing equivalent ratios). Plot each row of a ratio table as you make it, and lay a ruler along the points to see that they line up with (0, 0).",
+      "standards": [
+        "6.RP.A.3.a"
+      ]
+    },
+    {
+      "id": "g6-ready-05",
+      "prompt": "'A 12-ounce jar of honey costs $5.40 and a 20-ounce jar costs $8.60. Which is the better buy? Show me the unit prices.' Then: 'A cyclist rides 45 miles in 3 hours at a constant speed. How far does the cyclist go in 7 hours? How long does it take to ride 60 miles?'",
+      "lookFor": "The 20-ounce jar: $5.40 ÷ 12 = $0.45 an ounce and $8.60 ÷ 20 = $0.43 an ounce. The speed is 15 miles per hour (45 ÷ 3), so 105 miles in 7 hours, and 4 hours for 60 miles.",
+      "ifNotYet": "Go back to unit M01, lesson 5 (Unit price and constant speed). Each week at the store, compare two sizes of the same product by finding the price of one ounce of each.",
+      "standards": [
+        "6.RP.A.3.b"
+      ]
+    },
+    {
+      "id": "g6-ready-06",
+      "prompt": "'What does 35% mean? Shade 35% of a hundredths grid.' Then: 'Work out 30% of 80, 15% of 60 and 125% of 40.'",
+      "lookFor": "35 out of every 100, or 35/100: 35 small squares shaded. 24 (0.3 × 80). 9 (0.15 × 60). 50 (1.25 × 40).",
+      "ifNotYet": "Go back to unit M02, lessons 1 and 2 (Percent as a rate per 100; Finding a percent of a quantity). Start with 10% (divide by 10), then build other percents from it: 30% is three of those, and 15% is 10% plus half of 10%.",
+      "standards": [
+        "6.RP.A.3.c"
+      ]
+    },
+    {
+      "id": "g6-ready-07",
+      "prompt": "'18 is 30% of what number?' Then: 'In a class, 12 students walk to school. That is 40% of the class. How many students are in the class? Show how you found it with a table or a double number line.'",
+      "lookFor": "60 (30% is 18, so 10% is 6, and 100% is 60). 30 students (40% is 12, so 10% is 3, and 100% is 30). A table or double number line with 0% lined up with 0 and 100% with the whole.",
+      "ifNotYet": "Go back to unit M02, lesson 3 (Finding the whole from a part and a percent). Draw a double number line, mark the part and its percent, find 10% first, then count up to 100%.",
+      "standards": [
+        "6.RP.A.3.c"
+      ]
+    },
+    {
+      "id": "g6-ready-08",
+      "prompt": "'Change these, using a ratio table or a unit rate: 5 feet to inches, 90 inches to feet, 3 kilometers to meters, 2 1/2 hours to minutes.'",
+      "lookFor": "60 inches (1 foot to 12 inches). 7 1/2 feet, or 7.5 feet (90 ÷ 12). 3,000 meters. 150 minutes. Writes the unit with every number.",
+      "ifNotYet": "Go back to unit M02, lesson 4 (Converting units with ratio reasoning). Make a ratio table for one conversion at a time (1 foot, 12 inches; 2 feet, 24 inches) and use it to measure things around the house.",
+      "standards": [
+        "6.RP.A.3.d"
+      ]
+    },
+    {
+      "id": "g6-ready-09",
+      "prompt": "'A car goes 28 miles on each gallon of gas. How far can it go on 12 gallons? How many gallons does it need for 196 miles? Show what happens to the units in each step.'",
+      "lookFor": "336 miles: 28 miles per gallon × 12 gallons, and the gallons cancel, leaving miles. 7 gallons: 196 miles ÷ 28 miles per gallon, and the miles cancel, leaving gallons.",
+      "ifNotYet": "Go back to unit M02, lesson 5 (Keeping track of units when multiplying and dividing). Write every number with its unit, and cross out units that cancel, like crossing out matching cards.",
+      "standards": [
+        "6.RP.A.3.d"
+      ]
+    },
+    {
+      "id": "g6-ready-10",
+      "prompt": "'How many 3/4-cup servings are in 6 cups of trail mix? Draw it.' Then: 'Work out 2/3 ÷ 3/4. Then check your answer by multiplying.'",
+      "lookFor": "8 servings: 6 cups cut into fourths makes 24 fourths, and they make 8 groups of 3 (6 ÷ 3/4 = 8). 2/3 ÷ 3/4 = 2/3 × 4/3 = 8/9. Check: 3/4 × 8/9 = 24/36 = 2/3.",
+      "ifNotYet": "Go back to unit M03, lessons 1 and 4 (How many groups fit; Dividing with the reciprocal). Use measuring cups: count how many 3/4 cups of rice fill 6 cups, then write the division.",
+      "standards": [
+        "6.NS.A.1"
+      ]
+    },
+    {
+      "id": "g6-ready-11",
+      "prompt": "'A watering can is 3/4 full and holds 2 1/4 liters right now. How much does it hold when it is full?' Then: 'A garden path is 5/6 of a mile long. Each load of gravel covers 5/12 of a mile. How many loads are needed?' 'Write a division for each.'",
+      "lookFor": "2 1/4 ÷ 3/4 = 9/4 × 4/3 = 3 liters. 5/6 ÷ 5/12 = 5/6 × 12/5 = 2 loads. Can say that the first asks how much is in one whole group and the second asks how many groups fit.",
+      "ifNotYet": "Go back to unit M03, lessons 3 and 5 (How much is in one group; Story problems with fraction division). Draw a tape diagram for each story before writing the division, and ask 'Am I looking for how many groups, or how much is in one group?'",
+      "standards": [
+        "6.NS.A.1"
+      ]
+    },
+    {
+      "id": "g6-ready-12",
+      "prompt": "'Work out 8,736 ÷ 24 and 15,012 ÷ 36 with long division.' Then: 'Work out 5,000 ÷ 17. What is left over?'",
+      "lookFor": "364 and 417. 294 with 2 left over (17 × 294 = 4,998). Each step of divide, multiply, subtract and bring down written neatly in columns.",
+      "ifNotYet": "Go back to unit M04, lessons 1 and 2 (Long division with the standard algorithm; Dividing by two-digit numbers). Write a list of multiples of the divisor before starting (24, 48, 72 and so on), and check each quotient by multiplying.",
+      "standards": [
+        "6.NS.B.2"
+      ]
+    },
+    {
+      "id": "g6-ready-13",
+      "prompt": "'Work out 23.07 + 6.895 and 40 − 17.36. Show me how you lined them up.'",
+      "lookFor": "29.965 and 22.64, with the decimal points lined up and zeros filled in where they help (23.070 + 6.895 and 40.00 − 17.36).",
+      "ifNotYet": "Go back to unit M04, lesson 3 (Adding and subtracting multi-digit decimals). Use grid paper with one digit in each square and the decimal points in one column.",
+      "standards": [
+        "6.NS.B.3"
+      ]
+    },
+    {
+      "id": "g6-ready-14",
+      "prompt": "'Work out 3.45 × 2.6 and 0.07 × 1.3. Estimate first, so you know where the decimal point goes.'",
+      "lookFor": "8.97 (estimate 3 × 3 = 9) and 0.091 (estimate a little under 0.1). Multiplies as whole numbers (345 × 26 = 8,970 and 7 × 13 = 91), then counts the decimal places.",
+      "ifNotYet": "Go back to unit M04, lesson 4 (Multiplying multi-digit decimals). Estimate every product before working it out, and use the estimate to check the decimal point.",
+      "standards": [
+        "6.NS.B.3"
+      ]
+    },
+    {
+      "id": "g6-ready-15",
+      "prompt": "'Work out 18.72 ÷ 2.4 and 6.3 ÷ 0.09. Explain what you did with the decimal point in the divisor.'",
+      "lookFor": "7.8 and 70. Multiplies both numbers by the same power of ten so the divisor is a whole number: 187.2 ÷ 24 = 7.8 and 630 ÷ 9 = 70.",
+      "ifNotYet": "Go back to unit M04, lesson 5 (Dividing multi-digit decimals). Use money: how many 9-cent stickers can you buy with $6.30? Then write it as 6.3 ÷ 0.09.",
+      "standards": [
+        "6.NS.B.3"
+      ]
+    },
+    {
+      "id": "g6-ready-16",
+      "prompt": "'Find the greatest common factor of 36 and 60, and the least common multiple of 8 and 12.' Then: 'You have 18 apples and 24 oranges to pack into matching bags with nothing left over. What is the greatest number of bags you can make? What goes in each bag?' Then: 'Hot dogs come in packs of 10 and buns in packs of 8. What is the fewest packs of each you can buy to have the same number of hot dogs and buns?'",
+      "lookFor": "12 (36 = 2 × 2 × 3 × 3 and 60 = 2 × 2 × 3 × 5 share 2 × 2 × 3) and 24. 6 bags, each with 3 apples and 4 oranges (6 is the greatest common factor of 18 and 24). 4 packs of hot dogs and 5 packs of buns, 40 of each (40 is the least common multiple of 10 and 8).",
+      "ifNotYet": "Go back to unit M05, lessons 1 to 3 (Prime factorization with factor trees; The greatest common factor; The least common multiple). Build two factor trees and circle the factors they share. For multiples, count by each number out loud until you both land on the same one.",
+      "standards": [
+        "6.NS.B.4"
+      ]
+    },
+    {
+      "id": "g6-ready-17",
+      "prompt": "'Write 36 + 8 as the greatest common factor times a sum. Do the same for 42 + 56.' Then: 'Use the distributive property to work out 7 × 46 in your head. Tell me how.'",
+      "lookFor": "4(9 + 2). 14(3 + 4). 7 × 40 + 7 × 6 = 280 + 42 = 322.",
+      "ifNotYet": "Go back to unit M05, lessons 4 and 5 (The distributive property; Factoring a sum with the greatest common factor). Lay out 36 red and 8 blue counters, then sort them into the most equal groups that have the same mix in each group.",
+      "standards": [
+        "6.NS.B.4"
+      ]
+    },
+    {
+      "id": "g6-ready-18",
+      "prompt": "'Write a number for each of these, and tell me what 0 means each time: 8 degrees below zero; a diver 25 feet below sea level; a $40 deposit into a bank account; a $15 withdrawal.'",
+      "lookFor": "−8 degrees, where 0 is zero degrees on the thermometer. −25 feet, where 0 is sea level. +40 (or 40) dollars and −15 dollars, where 0 means no change to the balance.",
+      "ifNotYet": "Go back to unit M06, lesson 1 (Positive and negative numbers in the world). Look at a thermometer, a weather report or an elevator panel with a basement floor, and say what 0 means there.",
+      "standards": [
+        "6.NS.C.5"
+      ]
+    },
+    {
+      "id": "g6-ready-19",
+      "prompt": "Draw a number line from −10 to 10. 'What is the opposite of 7? Of −4.5? Show them on the line. What is −(−6)? What is the opposite of 0?'",
+      "lookFor": "−7 and 4.5, each the same distance from 0 as the number, on the other side. −(−6) = 6, because the opposite of the opposite of 6 is 6 itself. 0 is its own opposite.",
+      "ifNotYet": "Go back to unit M06, lesson 2 (Opposites on the number line). Fold a paper number line at 0 and see which numbers land on top of each other.",
+      "standards": [
+        "6.NS.C.6.a"
+      ]
+    },
+    {
+      "id": "g6-ready-20",
+      "prompt": "'Place −2.5, 1 3/4, −1/2 and 0.75 on a number line.' Then draw a vertical number line from −5 to 5. 'Mark −3.5 and 2 on it.' Then, on grid paper with all four quadrants: 'Plot (−3, 2.5) and (1.5, −4).'",
+      "lookFor": "−2.5 halfway between −3 and −2; −1/2 halfway between −1 and 0; 0.75 three quarters of the way from 0 to 1; 1 3/4 three quarters of the way from 1 to 2. On the vertical line, −3.5 is below 0, halfway between −4 and −3, and 2 is above 0. (−3, 2.5) is 3 left and 2 1/2 up; (1.5, −4) is 1 1/2 right and 4 down.",
+      "ifNotYet": "Go back to unit M06, lesson 3 (Rational numbers on number lines and the coordinate plane). Make a long number line with tape on the floor, mark halves and quarters, and stand on numbers your child calls out.",
+      "standards": [
+        "6.NS.C.6.c"
+      ]
+    },
+    {
+      "id": "g6-ready-21",
+      "prompt": "Write: −3 > −7. 'Read this to me and explain why it is true, using a number line.' Then: 'Put < or > between −2 and −9, and between −0.5 and −5.'",
+      "lookFor": "Negative 3 is greater than negative 7, because −3 is to the right of −7 on the number line. −2 > −9 and −0.5 > −5, for the same reason.",
+      "ifNotYet": "Go back to unit M06, lesson 4 (Comparing and ordering rational numbers). Point at pairs of numbers on a number line, positive and negative, and say 'farther right is greater' each time.",
+      "standards": [
+        "6.NS.C.7.a"
+      ]
+    },
+    {
+      "id": "g6-ready-22",
+      "prompt": "'On Tuesday the low temperature was −6 °C. On Wednesday it was −11 °C. Write an inequality to compare them, and tell me what it means about the weather.' Then: 'Order these temperatures from coldest to warmest: −4 °C, 3 °C, −9.5 °C, 0 °C, −1 °C.'",
+      "lookFor": "−11 < −6 (or −6 > −11): Wednesday was colder than Tuesday. −9.5, −4, −1, 0, 3.",
+      "ifNotYet": "Go back to unit M06, lesson 4 (Comparing and ordering rational numbers). Look up the temperatures of several cold places, write them on cards, and line them up from coldest to warmest.",
+      "standards": [
+        "6.NS.C.7.b"
+      ]
+    },
+    {
+      "id": "g6-ready-23",
+      "prompt": "'What are |−12|, |5| and |0|? What does absolute value mean?' Then: 'An account has a balance of −45 dollars. How big is the debt?' Then: 'A fish swims at −20 feet. How far below the surface is it?'",
+      "lookFor": "12, 5 and 0. A number's distance from 0 on the number line. A debt of 45 dollars (|−45| = 45). 20 feet below the surface.",
+      "ifNotYet": "Go back to unit M06, lesson 5 (Absolute value as distance from zero). Count steps from 0 on a floor number line: −12 and 12 are both 12 steps away.",
+      "standards": [
+        "6.NS.C.7.c"
+      ]
+    },
+    {
+      "id": "g6-ready-24",
+      "prompt": "'Account A has a balance of −50 dollars and Account B has a balance of −20 dollars. Which balance is less? Which account owes more money?' Then: 'True or false: a balance less than −30 dollars means a debt of more than 30 dollars. Explain.'",
+      "lookFor": "−50 < −20, so Account A's balance is less, and Account A owes more: $50 is more than $20, because |−50| > |−20|. True: a balance such as −40 is less than −30, and its debt, 40 dollars, is more than 30.",
+      "ifNotYet": "Go back to unit M06, lesson 6 (Absolute value or order?). Sort cards that say colder, deeper, owes more and less than, and talk through whether each one is about order or about size.",
+      "standards": [
+        "6.NS.C.7.d"
+      ]
+    },
+    {
+      "id": "g6-ready-25",
+      "prompt": "'Which quadrant is each point in: (−4, 3), (5, −2), (−1, −6)? How can you tell from the signs?' Then: 'Reflect (3, −5) across the x-axis, across the y-axis, and across both.'",
+      "lookFor": "Quadrant II (x negative, y positive), Quadrant IV (x positive, y negative), Quadrant III (both negative). (3, 5) across the x-axis; (−3, −5) across the y-axis; (−3, 5) across both. Only the signs change.",
+      "ifNotYet": "Go back to unit M07, lessons 1 and 2 (Four quadrants and the signs of a point; Reflecting points across the axes). Fold the grid paper along an axis and poke a pencil through a point to see where its reflection lands.",
+      "standards": [
+        "6.NS.C.6.b"
+      ]
+    },
+    {
+      "id": "g6-ready-26",
+      "prompt": "On grid paper with all four quadrants, mark a map with each unit 1 block: the school at (−4, 3), the library at (5, 3) and the park at (5, −6). 'How many blocks is it from the school to the library? From the library to the park? How long is the walk from the school to the library and then on to the park?'",
+      "lookFor": "9 blocks (|−4| + |5| = 4 + 5, since both points have a y-coordinate of 3). 9 blocks (|3| + |−6| = 3 + 6, since both have an x-coordinate of 5). 18 blocks in all.",
+      "ifNotYet": "Go back to unit M07, lessons 3 to 5 (Graphing points to solve problems; Distance between points with absolute value; Routes and perimeters on the plane). Count the blocks on the grid first, then show how the absolute values give the same count.",
+      "standards": [
+        "6.NS.C.8"
+      ]
+    },
+    {
+      "id": "g6-ready-27",
+      "prompt": "'Work out 2⁵, 3⁴, (1/2)³ and 0.3².' Then: 'Work out 5 + 2³ × 3 and (4 + 2)² ÷ 4 − 1. Tell me the order you used.'",
+      "lookFor": "32, 81, 1/8 and 0.09. 29 (2³ = 8, then 8 × 3 = 24, then 5 + 24 = 29). 8 (4 + 2 = 6, then 6² = 36, then 36 ÷ 4 = 9, then 9 − 1 = 8).",
+      "ifNotYet": "Go back to unit M08, lessons 1 and 2 (Exponents as repeated multiplication; Order of operations with exponents). Write each power as a multiplication first (3⁴ = 3 × 3 × 3 × 3), and keep a card with the order: parentheses, exponents, multiply and divide, add and subtract.",
+      "standards": [
+        "6.EE.A.1"
+      ]
+    },
+    {
+      "id": "g6-ready-28",
+      "prompt": "'Write an expression for each of these: subtract y from 12; 5 less than twice n; the quotient of p and 4, plus 3; 3 times the sum of x and 7.'",
+      "lookFor": "12 − y. 2n − 5. p ÷ 4 + 3 (or p/4 + 3). 3(x + 7). Watch for y − 12 or 5 − 2n, which reverse the order.",
+      "ifNotYet": "Go back to unit M08, lesson 3 (Writing expressions with variables). Say a phrase and build it with cards (numbers, letters and operation signs), then read it back to check the order.",
+      "standards": [
+        "6.EE.A.2.a"
+      ]
+    },
+    {
+      "id": "g6-ready-29",
+      "prompt": "Write: 4x + 7y + 9. 'How many terms are there? What are the coefficients? Which term is a constant?' Then write 3(a + 5). 'Describe this with the words product, factor and sum.'",
+      "lookFor": "Three terms: 4x, 7y and 9. The coefficients are 4 and 7. 9 is the constant. 3(a + 5) is a product of two factors, 3 and (a + 5); (a + 5) is one quantity and also a sum of two terms.",
+      "ifNotYet": "Go back to unit M08, lesson 4 (Naming the parts of an expression). Draw a box around each term and a circle around each coefficient, and say the parts out loud.",
+      "standards": [
+        "6.EE.A.2.b"
+      ]
+    },
+    {
+      "id": "g6-ready-30",
+      "prompt": "'Find the value of 3x² − 2x when x = 4.' Then: 'A cube has edges 1/2 foot long. Use V = s³ and A = 6s² to find its volume and its surface area.'",
+      "lookFor": "40 (3 × 16 = 48, 2 × 4 = 8, and 48 − 8 = 40). V = (1/2)³ = 1/8 cubic foot. A = 6 × (1/2)² = 6 × 1/4 = 1 1/2 square feet.",
+      "ifNotYet": "Go back to unit M08, lesson 5 (Evaluating expressions and formulas). Write the value in parentheses where the letter was before doing anything else, then follow the order of operations.",
+      "standards": [
+        "6.EE.A.2.c"
+      ]
+    },
+    {
+      "id": "g6-ready-31",
+      "prompt": "'Write each of these another way: 3(2 + x) without parentheses; 24x + 18y as a number times a sum; y + y + y; 5a + 3 + 2a.'",
+      "lookFor": "6 + 3x. 6(4x + 3y). 3y. 7a + 3.",
+      "ifNotYet": "Go back to unit M08, lesson 6 (Equivalent expressions). Model 3(2 + x) with 3 groups, each of 2 counters and one cup standing for x, then count the counters and the cups.",
+      "standards": [
+        "6.EE.A.3"
+      ]
+    },
+    {
+      "id": "g6-ready-32",
+      "prompt": "'Are 2(x + 4) and 2x + 4 equivalent? Test them with x = 1 and x = 5, then explain.' Then: 'Are 4n − n and 3n equivalent? How do you know they will match for every number?'",
+      "lookFor": "No: with x = 1 they give 10 and 6, and with x = 5 they give 18 and 14, because 2(x + 4) is 2x + 8. Yes: taking 1 n away from 4 n leaves 3 n, whatever number n is (testing a few values agrees).",
+      "ifNotYet": "Go back to unit M08, lesson 6 (Equivalent expressions). Make a table with three values of x and both expressions; if any row doesn't match, the expressions aren't equivalent.",
+      "standards": [
+        "6.EE.A.4"
+      ]
+    },
+    {
+      "id": "g6-ready-33",
+      "prompt": "Write: 3x + 4 = 19 and 2x > 10. 'Which of these numbers make each one true: 2, 5, 8, 11? Show me how you checked.'",
+      "lookFor": "Only 5 makes 3x + 4 = 19 true (3 × 5 + 4 = 19). 8 and 11 make 2x > 10 true (16 and 22 are greater than 10; 2 gives 4, and 5 gives exactly 10, which is not greater). Puts each number in for x to check.",
+      "ifNotYet": "Go back to unit M09, lesson 1 (Which values make it true). Write the numbers on cards, put each one in for x, and sort the cards into a true pile and a false pile.",
+      "standards": [
+        "6.EE.B.5"
+      ]
+    },
+    {
+      "id": "g6-ready-34",
+      "prompt": "'Kai is k years old. Kai's sister is 4 years older. Write an expression for the sister's age, and one for the two ages added together.' Then: 'Notebooks cost $2.50 each and a binder costs $4. Write an expression for the cost of n notebooks and one binder. What does n stand for?'",
+      "lookFor": "k + 4. k + (k + 4), or 2k + 4. 2.50n + 4 (or 2.5n + 4). n is the number of notebooks, which could be any whole number you might buy.",
+      "ifNotYet": "Go back to unit M09, lesson 2 (Variables that stand for numbers). Make up stories about your family with a letter for an age or a price, and write the expression together before trying numbers in it.",
+      "standards": [
+        "6.EE.B.6"
+      ]
+    },
+    {
+      "id": "g6-ready-35",
+      "prompt": "'Solve x + 3.7 = 10.2, 4y = 26 and (2/3)z = 10.' Then: 'Lena had some money saved, then earned $18 more and now has $55. Write an equation and solve it.'",
+      "lookFor": "x = 6.5. y = 6.5. z = 15 (10 ÷ 2/3 = 10 × 3/2 = 15). s + 18 = 55 (or 18 + s = 55), so s = 37: Lena had $37 saved. Checks each answer by putting it back in the equation.",
+      "ifNotYet": "Go back to unit M09, lessons 3 to 5 (Solving addition equations; Solving multiplication equations; Writing equations for real problems). Use a balance, or a drawing of one: do the same thing to both sides, then check the answer in the first equation.",
+      "standards": [
+        "6.EE.B.7"
+      ]
+    },
+    {
+      "id": "g6-ready-36",
+      "prompt": "'A suitcase must weigh less than 50 pounds. Write an inequality for its weight, w. Show all the weights that work on a number line. Name three weights that work. How many weights work in all?'",
+      "lookFor": "w < 50. An open circle at 50 with the line shaded to the left (down to 0, since a weight can't be negative). Any three such as 12, 35.5 and 49.9 pounds. Infinitely many.",
+      "ifNotYet": "Go back to unit M09, lesson 6 (Inequalities on a number line). Read rules around you (a speed limit, a height rule for a ride) and write each one as an inequality, then draw it.",
+      "standards": [
+        "6.EE.B.8"
+      ]
+    },
+    {
+      "id": "g6-ready-37",
+      "prompt": "'A seedling is 4 centimeters tall and grows 1.5 centimeters each week. Which variable depends on the other? Write an equation for its height h after w weeks, make a table for weeks 0 to 4, and graph it.'",
+      "lookFor": "The height depends on the number of weeks, so w is the independent variable and h is the dependent variable. h = 4 + 1.5w (or h = 1.5w + 4). Table: 0 weeks, 4 cm; 1, 5.5; 2, 7; 3, 8.5; 4, 10. The points lie in a straight line, with weeks across the bottom and height up the side.",
+      "ifNotYet": "Go back to unit M10, lessons 1 to 3 (Independent and dependent variables; Writing equations from tables; Graphing two variables). Ask 'Which one changes because of the other?' and put that one up the side of the graph.",
+      "standards": [
+        "6.EE.C.9"
+      ]
+    },
+    {
+      "id": "g6-ready-38",
+      "prompt": "'A train travels at a constant 65 miles per hour. Write an equation for the distance d it travels in t hours. How far does it go in 3 hours? How long does it take to go 390 miles?'",
+      "lookFor": "d = 65t. 195 miles. 6 hours (390 ÷ 65 = 6).",
+      "ifNotYet": "Go back to unit M10, lessons 4 and 5 (Distance, time and constant speed; Tables, graphs and equations together). On a car trip, keep a table of the time and the miles, and find the speed from it.",
+      "standards": [
+        "6.EE.C.9"
+      ]
+    },
+    {
+      "id": "g6-ready-39",
+      "prompt": "Draw and label a parallelogram with a base of 9 cm and a height of 4 cm; a triangle with a base of 10 cm and a height of 7 cm; and a trapezoid with parallel sides of 6 cm and 10 cm and a height of 5 cm. 'Find each area. For the triangle, show why the formula has a 1/2 in it.'",
+      "lookFor": "36 square cm (9 × 4). 35 square cm (1/2 × 10 × 7): two copies of the triangle make a parallelogram with a base of 10 and a height of 7, so one triangle is half of 70. 40 square cm (cut into two triangles, 1/2 × 6 × 5 = 15 and 1/2 × 10 × 5 = 25, or 1/2 × (6 + 10) × 5).",
+      "ifNotYet": "Go back to unit M11, lessons 1 to 3 (Area of parallelograms; Area of triangles; Area of trapezoids and other polygons). Cut the shapes out of paper and rearrange or double them to make rectangles.",
+      "standards": [
+        "6.G.A.1"
+      ]
+    },
+    {
+      "id": "g6-ready-40",
+      "prompt": "Draw a house shape: a rectangle 8 m wide and 6 m tall, with a triangle roof on top that is 8 m across and 3 m tall. 'What is the area of the whole wall?'",
+      "lookFor": "60 square meters: the rectangle is 8 × 6 = 48, the triangle is 1/2 × 8 × 3 = 12, and 48 + 12 = 60.",
+      "ifNotYet": "Go back to unit M11, lesson 3 (Area of trapezoids and other polygons). Draw the outline of a room or a garden bed on grid paper and split it into rectangles and triangles you already know.",
+      "standards": [
+        "6.G.A.1"
+      ]
+    },
+    {
+      "id": "g6-ready-41",
+      "prompt": "On grid paper with all four quadrants: 'Plot (−3, 2), (4, 2), (4, −3) and (−3, −3), and join them in order. How long is each side? What are the perimeter and the area?'",
+      "lookFor": "A rectangle. The top and bottom sides are 7 units (from −3 to 4), and the left and right sides are 5 units (from 2 to −3). Perimeter 24 units. Area 35 square units.",
+      "ifNotYet": "Go back to unit M11, lesson 4 (Polygons on the coordinate plane). Plot the corners, count the squares along each side, then show the same lengths with the coordinates.",
+      "standards": [
+        "6.G.A.3"
+      ]
+    },
+    {
+      "id": "g6-ready-42",
+      "prompt": "'Draw a net for a box 5 cm long, 3 cm wide and 2 cm tall. Label every rectangle, and use the net to find the surface area.' Then: 'A pyramid has a square base 6 inches on a side and four triangle faces, each 6 inches across the bottom and 4 inches tall. What is its surface area?'",
+      "lookFor": "Six rectangles: two 5 by 3 (15 square cm each), two 5 by 2 (10 each) and two 3 by 2 (6 each), so 30 + 20 + 12 = 62 square cm. 36 + 4 × 12 = 84 square inches (each triangle is 1/2 × 6 × 4 = 12).",
+      "ifNotYet": "Go back to unit M11, lesson 5 (Nets and surface area). Cut open a cereal box along its edges, lay it flat, and find the area of each face before adding them up.",
+      "standards": [
+        "6.G.A.4"
+      ]
+    },
+    {
+      "id": "g6-ready-43",
+      "prompt": "'A box is 2 1/2 units long, 1 1/2 units wide and 2 units tall. How many cubes with edges of 1/2 unit fill it? What is the volume of one of those cubes? Use them to find the volume of the box, then check with V = l w h.' Then: 'Another box has a base of 3/4 square foot and a height of 2/3 foot. What is its volume?'",
+      "lookFor": "5 × 3 × 4 = 60 small cubes. Each one is 1/2 × 1/2 × 1/2 = 1/8 cubic unit, so the volume is 60/8 = 7 1/2 cubic units. Check: 5/2 × 3/2 × 2 = 30/4 = 7 1/2. V = b h = 3/4 × 2/3 = 6/12 = 1/2 cubic foot.",
+      "ifNotYet": "Go back to unit M11, lesson 6 (Volume with fraction edge lengths). Build a box from sugar cubes, calling each cube 1/2 unit on a side, and count how many make one whole unit cube (8).",
+      "standards": [
+        "6.G.A.2"
+      ]
+    },
+    {
+      "id": "g6-ready-44",
+      "prompt": "'Which of these are statistical questions? How tall is the oak tree in our yard? How tall are the trees in the park? How many hours do kids in my class sleep on school nights? How many days are in June?' Then: 'Change How many pets do I have? into a statistical question.'",
+      "lookFor": "How tall are the trees in the park? and How many hours do kids in my class sleep on school nights? are statistical, because the answers vary and you need data to answer them. The other two have one answer. Something like How many pets do the families on our street have?",
+      "ifNotYet": "Go back to unit M12, lesson 1 (Statistical questions). Play 'One answer or many?': take turns asking questions and deciding whether you'd expect the answers to vary.",
+      "standards": [
+        "6.SP.A.1"
+      ]
+    },
+    {
+      "id": "g6-ready-45",
+      "prompt": "Write this data set, the number of books 15 students read over the summer: 2, 3, 3, 4, 4, 4, 5, 5, 5, 5, 6, 6, 7, 8, 14. 'Make a dot plot. Describe the data: where is its center, how spread out is it, and what is its shape?'",
+      "lookFor": "A dot plot from 2 to 14. The center is around 5 (the median is 5). Most values are between 3 and 7, and the whole set spreads from 2 to 14. It is mounded in the middle and fairly balanced, except for one value, 14, far to the right of the rest.",
+      "ifNotYet": "Go back to unit M12, lessons 2 and 3 (Data has a distribution; The shape of a distribution). Collect a quick data set at home, such as the number of letters in your relatives' first names, make a dot plot, and describe its shape out loud.",
+      "standards": [
+        "6.SP.A.2"
+      ]
+    },
+    {
+      "id": "g6-ready-46",
+      "prompt": "Write: 3, 5, 5, 6, 8, 9, 13. 'Find the mean and the median. Find the range. Which of these numbers describe the center of the data, and which one describes how spread out it is?'",
+      "lookFor": "Mean 7 (49 ÷ 7). Median 6. Range 10 (13 − 3). The mean and the median each sum up the whole data set with one number for its center; the range is one number that tells how much the values vary.",
+      "ifNotYet": "Go back to unit M12, lessons 4 and 5 (One number for the center: mean and median; One number for the spread). Find the mean by leveling stacks of cubes until every stack is the same height.",
+      "standards": [
+        "6.SP.A.3"
+      ]
+    },
+    {
+      "id": "g6-ready-47",
+      "prompt": "Write the minutes 12 students spent on homework one night: 15, 20, 20, 25, 30, 30, 35, 40, 40, 45, 50, 70. 'Make a histogram with the groups 10 to 19, 20 to 29, and so on up to 70 to 79. Then find the five-number summary and draw a box plot.'",
+      "lookFor": "Histogram bars: 10 to 19, 1; 20 to 29, 3; 30 to 39, 3; 40 to 49, 3; 50 to 59, 1; 60 to 69, 0; 70 to 79, 1. Five-number summary: least value 15, first quartile 22.5, median 32.5, third quartile 42.5, greatest value 70. A box from 22.5 to 42.5 with a line at 32.5, and whiskers out to 15 and 70.",
+      "ifNotYet": "Go back to unit M13, lessons 1 and 2 (Histograms; Box plots and the five-number summary). Write each value on a sticky note, line them up in order, and split the line in half, then each half in half again, to find the median and the quartiles.",
+      "standards": [
+        "6.SP.B.4"
+      ]
+    },
+    {
+      "id": "g6-ready-48",
+      "prompt": "'Using the homework data, what is the interquartile range? What does it tell you? Is there a value that stands out from the pattern?' Then write: 4, 6, 7, 9, 14. 'Find the mean and the mean absolute deviation.'",
+      "lookFor": "42.5 − 22.5 = 20 minutes: the middle half of the students' times fall within a 20-minute span. 70 minutes stands out: it is 20 minutes more than any other student's. Mean 8 (40 ÷ 5). Distances from 8: 4, 2, 1, 1 and 6, which add to 14, so the mean absolute deviation is 14 ÷ 5 = 2.8.",
+      "ifNotYet": "Go back to unit M13, lessons 3 and 4 (The interquartile range; The mean absolute deviation). Mark the mean on a number line, draw a line from each value to it, and measure each line's length.",
+      "standards": [
+        "6.SP.B.5.c"
+      ]
+    },
+    {
+      "id": "g6-ready-49",
+      "prompt": "'Describe the homework data as if you were reporting it: how many observations are there, what was measured, how do you think it was measured, and in what units?'",
+      "lookFor": "12 observations. The time each student spent on homework on one night, in minutes, probably reported or timed by each student. May notice that how it was measured matters: times that people report are often rounded, so most of these end in 0 or 5.",
+      "ifNotYet": "Go back to unit M13, lesson 5 (Summarizing a data set). Before working with any data set, fill in a card together: how many, what was measured, how, and in what units.",
+      "standards": [
+        "6.SP.B.5.a",
+        "6.SP.B.5.b"
+      ]
+    },
+    {
+      "id": "g6-ready-50",
+      "prompt": "'Six friends get these weekly allowances: $5, $6, $6, $7, $8 and $40. Find the mean and the median. Which one better describes a typical allowance, and why? To describe the spread, would you use the interquartile range or the mean absolute deviation?'",
+      "lookFor": "Mean $12 (72 ÷ 6). Median $6.50. The median is better, because the $40 pulls the mean above what five of the six friends get. The interquartile range, for the same reason: the one extreme value barely affects it, but it pulls the mean absolute deviation up.",
+      "ifNotYet": "Go back to unit M13, lesson 6 (Choosing measures to fit the data). Find the mean and the median of a small data set, then change one value to something huge and see which one moves.",
+      "standards": [
+        "6.SP.B.5.d"
+      ]
+    },
+    {
+      "id": "g6-ready-51",
+      "prompt": "'A jacket costs $64.50. It is on sale for 20% off. How much do you save? What is the sale price?' Then: 'A sales tax of 6% is added to the sale price. What is the final cost, to the nearest cent?'",
+      "lookFor": "$12.90 saved (0.2 × 64.50). A sale price of $51.60 (64.50 − 12.90, or 0.8 × 64.50). The tax is 0.06 × 51.60 = 3.096, about $3.10, so the final cost is $54.70.",
+      "ifNotYet": "Go back to unit M02, lesson 2 (Finding a percent of a quantity) and unit M04, lessons 3 and 4 (Adding and subtracting multi-digit decimals; Multiplying multi-digit decimals). Work out real sale prices from a store flyer, finding 10% first and lining up the decimal points.",
+      "standards": [
+        "6.RP.A.3.c",
+        "6.NS.B.3"
+      ]
+    },
+    {
+      "id": "g6-ready-52",
+      "prompt": "'A planter box has a base 3/4 foot long and 1/2 foot wide. It holds 3/16 cubic foot of soil when it is full. How tall is it?'",
+      "lookFor": "The base is 3/4 × 1/2 = 3/8 square foot. The height is 3/16 ÷ 3/8 = 3/16 × 8/3 = 24/48 = 1/2 foot. Check: 3/8 × 1/2 = 3/16.",
+      "ifNotYet": "Go back to unit M11, lesson 6 (Volume with fraction edge lengths) and unit M03, lesson 3 (How much is in one group). Write V = b h with the numbers you know, then ask 'What times 3/8 gives 3/16?'",
+      "standards": [
+        "6.NS.A.1",
+        "6.G.A.2"
+      ]
+    },
+    {
+      "id": "g6-ready-53",
+      "prompt": "'Pears cost $1.25 a pound. Theo paid $8.75 for a bag of pears. Write an equation for the number of pounds, p, and solve it.' Then: 'At the same price, how much would 3.2 pounds of pears cost?'",
+      "lookFor": "1.25p = 8.75, so p = 8.75 ÷ 1.25 = 7 pounds. 3.2 × $1.25 = $4.00.",
+      "ifNotYet": "Go back to unit M09, lesson 4 (Solving multiplication equations) and unit M01, lesson 5 (Unit price and constant speed). Use real grocery receipts: cover the weight and work it out from the price per pound and the total.",
+      "standards": [
+        "6.EE.B.7",
+        "6.RP.A.3.b"
+      ]
+    },
+    {
+      "id": "g6-ready-54",
+      "prompt": "On grid paper with all four quadrants: 'Plot A(−4, 3), B(2, 3), C(5, −2) and D(−4, −2), and join them in order. Use the coordinates to find the lengths of AB, DC and AD. What shape is it? What is its area?'",
+      "lookFor": "AB = 6 (|−4| + |2|), DC = 9 (|−4| + |5|) and AD = 5 (|3| + |−2|). A trapezoid, because AB and DC are parallel, with right angles at A and D. Area 1/2 × (6 + 9) × 5 = 37 1/2 square units (or a 6 by 5 rectangle, 30, plus a triangle with legs 3 and 5, 7 1/2).",
+      "ifNotYet": "Go back to unit M07, lesson 4 (Distance between points with absolute value) and unit M11, lessons 3 and 4 (Area of trapezoids and other polygons; Polygons on the coordinate plane). Plot shapes whose corners are in different quadrants, and find each side by counting squares and then with absolute values.",
+      "standards": [
+        "6.NS.C.8",
+        "6.G.A.3",
+        "6.G.A.1"
+      ]
+    },
+    {
+      "id": "g6-ready-55",
+      "prompt": "'A cube has edges 4 inches long. Draw its net. Write its surface area as an expression with an exponent, and work it out. Do the same for its volume.'",
+      "lookFor": "A net of six 4 by 4 squares. Surface area 6 × 4² = 6 × 16 = 96 square inches. Volume 4³ = 64 cubic inches.",
+      "ifNotYet": "Go back to unit M11, lesson 5 (Nets and surface area) and unit M08, lesson 1 (Exponents as repeated multiplication). Build a cube from six paper squares and say 'six faces, each one 4 squared'.",
+      "standards": [
+        "6.EE.A.1",
+        "6.G.A.4"
+      ]
+    },
+    {
+      "id": "g6-ready-56",
+      "prompt": "'Here are five race times, in seconds: 12.4, 13.1, 12.8, 14.0 and 12.7. Find the mean and the mean absolute deviation.'",
+      "lookFor": "The times add to 65.0, so the mean is 65.0 ÷ 5 = 13.0 seconds. The distances from 13.0 are 0.6, 0.1, 0.2, 1.0 and 0.3, which add to 2.2, so the mean absolute deviation is 2.2 ÷ 5 = 0.44 second.",
+      "ifNotYet": "Go back to unit M13, lesson 4 (The mean absolute deviation) and unit M04, lessons 3 and 5 (Adding and subtracting multi-digit decimals; Dividing multi-digit decimals). Time a few runs across the yard, then find the mean and the mean absolute deviation of your own times.",
+      "standards": [
+        "6.SP.B.5.c",
+        "6.NS.B.3"
+      ]
+    },
+    {
+      "id": "g6-ready-57",
+      "prompt": "'A pancake recipe uses 3 cups of flour for every 2 eggs. Make a table for 2, 4, 6 and 8 eggs. Write an equation for the cups of flour, f, when you use e eggs, and graph it. Is the point (10, 15) on the line? What would it mean?'",
+      "lookFor": "2 eggs, 3 cups; 4 eggs, 6 cups; 6 eggs, 9 cups; 8 eggs, 12 cups. f = 1.5e (or f = 3/2 e). The points lie on a straight line through (0, 0). Yes: 1.5 × 10 = 15, so 10 eggs go with 15 cups of flour.",
+      "ifNotYet": "Go back to unit M01, lesson 3 (Tables of equivalent ratios) and unit M10, lesson 2 (Writing equations from tables). Find the flour for 1 egg first, then write that number in front of e.",
+      "standards": [
+        "6.EE.C.9",
+        "6.RP.A.3.a"
+      ]
+    },
+    {
+      "id": "g6-ready-58",
+      "prompt": "'Write 24x + 36 as the greatest common factor times a sum.' Then: 'Is 6(4x + 6) equivalent to it? Why is your first answer the one that uses the greatest common factor?'",
+      "lookFor": "12(2x + 3). Yes, 6(4x + 6) is also 24x + 36, but 4x and 6 still share a factor of 2, so 6 isn't the greatest common factor; 12 is, and 2x and 3 have no common factor left.",
+      "ifNotYet": "Go back to unit M05, lesson 5 (Factoring a sum with the greatest common factor) and unit M08, lesson 6 (Equivalent expressions). Find the greatest common factor of the numbers first, then check the factored form by multiplying it back out.",
+      "standards": [
+        "6.NS.B.4",
+        "6.EE.A.3"
+      ]
+    },
+    {
+      "id": "g6-ready-59",
+      "prompt": "'Here are the low temperatures for one week, in °C: −3, 2, −5, 0, 4, −1, −3. Put them in order. Find the median and the five-number summary, and draw a box plot. How many degrees apart are the coldest and the warmest days?'",
+      "lookFor": "−5, −3, −3, −1, 0, 2, 4. Median −1 °C. Five-number summary: −5, −3, −1, 2, 4 (the first quartile is the middle of −5, −3, −3 and the third quartile is the middle of 0, 2, 4). A box from −3 to 2 with a line at −1 and whiskers out to −5 and 4. 9 degrees apart: 5 degrees from −5 up to 0, and 4 more up to 4.",
+      "ifNotYet": "Go back to unit M06, lesson 4 (Comparing and ordering rational numbers) and unit M13, lesson 2 (Box plots and the five-number summary). Write the temperatures on cards, line them up from coldest to warmest on a floor number line, and find the middle card.",
+      "standards": [
+        "6.NS.C.7.b",
+        "6.SP.B.4",
+        "6.SP.B.5.c"
+      ]
+    },
+    {
+      "id": "g6-ready-60",
+      "prompt": "Give your child The Hum (in the readiness check guide). 'Read both chapters on your own.' Help with at most two words. Then: 'Tell me what happens, in order.'",
+      "lookFor": "Reads it alone with little help, then tells the main events in order: Wren plans to stay away from bees all summer; Mom sends Wren to help Mrs. Whitcomb at the Millrace Garden; Wren weeds far from the hives and decides not to go back; on Tuesday a swarm hangs from the maple; Wren holds the box while Mrs. Whitcomb catches it, and isn't stung; Wren listens to the new hive and asks for a veil.",
+      "ifNotYet": "Go back to Grade 6 unit R01, lessons 1 and 4 (Citing evidence for what a story says and suggests; Figurative language, connotation and tone). Share the reading of harder books: take turns by page, and stop at the end of each chapter to say what changed.",
+      "standards": [
+        "RL.6.10"
+      ]
+    },
+    {
+      "id": "g6-ready-61",
+      "prompt": "'Quote a sentence from chapter 1 that shows straight out how Wren feels about bees.' Then: 'The story never says Wren is lonely in Cedar Bend. What can you infer? Quote the words that make you think so.'",
+      "lookFor": "For example 'To me they were a cloud of tiny buzzing knives.' or 'every time one zipped past my ear, my whole body went stiff.' An inference such as: Wren is new in town and doesn't know anyone yet, backed by 'my first summer in Cedar Bend,' the plan to 'stay inside, keep the door shut,' and Mom's 'You'll meet people.'",
+      "ifNotYet": "Go back to unit R01, lesson 1 (Citing evidence for what a story says and suggests). After reading, ask 'How do you know?' and have your child find and read the exact words, then say what they show.",
+      "standards": [
+        "RL.6.1"
+      ]
+    },
+    {
+      "id": "g6-ready-62",
+      "prompt": "'The plot of The Hum moves in episodes. Name the main ones in order. How does Wren respond in each one, and how has Wren changed by the end?'",
+      "lookFor": "Mom's announcement (Wren protests); the first morning in the garden (Wren weeds far from the hives, goes stiff whenever a bee flies past, and decides not to go back); the swarm (Wren panics, then holds the box); the bees walking on Wren's arms (Wren waits to be stung and isn't); listening to the new hive (it sounds different now). Wren changes from afraid and set on staying away to curious and willing, asking for a veil.",
+      "ifNotYet": "Go back to unit R01, lesson 3 (How a plot unfolds and characters change). Draw a plot line with a box for each episode, and under each box write how the main character feels and acts.",
+      "standards": [
+        "RL.6.3"
+      ]
+    },
+    {
+      "id": "g6-ready-63",
+      "prompt": "'In chapter 1, Wren calls the hives a row of fortresses and the bees a cloud of tiny buzzing knives. In chapter 2, the hive sounds like a kitchen full of people cooking dinner together. What does each comparison suggest? How do these word choices change the tone from the start of the story to the end?'",
+      "lookFor": "Fortresses suggests the hives are closed off, guarded and threatening; knives suggests sharp danger, as if every bee could cut. A kitchen full of people cooking together suggests warmth, teamwork and home. The tone moves from tense and fearful to warm and calm, because the words change from weapons and walls to family and food.",
+      "ifNotYet": "Go back to unit R01, lesson 4 (Figurative language, connotation and tone). Collect comparisons from a book you're reading, and sort them into ones that feel friendly and ones that feel threatening.",
+      "standards": [
+        "RL.6.4"
+      ]
+    },
+    {
+      "id": "g6-ready-64",
+      "prompt": "'What is a theme of The Hum? Which details show it?' Then: 'Summarize the story in 4 or 5 sentences, without giving your own opinion.'",
+      "lookFor": "A theme such as 'Understanding what you fear can turn fear into belonging' or 'You find where you belong by joining in,' shown by Wren's plan to stay away, the bees not stinging, Mrs. Whitcomb's 'There are bees everywhere. That's sort of the point,' and Wren asking for a veil. A short summary of the main events in order, in their own words, with no 'I liked' or 'the best part'.",
+      "ifNotYet": "Go back to unit R01, lesson 2 (Theme and an objective summary). After a story, write the summary on a card that only fits five sentences, and cross out any word that tells what you think rather than what happened.",
+      "standards": [
+        "RL.6.2"
+      ]
+    },
+    {
+      "id": "g6-ready-65",
+      "prompt": "'Why do you think the story begins with Wren's plan to stay inside, keep the door shut, and stay far away from anything with a stinger? Where does the plan come back near the end, and why?' Then: 'What would the story lose without chapter 2?'",
+      "lookFor": "The first sentence sets up Wren's fear and what Wren wants, so the reader knows what has to change. The plan comes back when Wren thinks 'Stay inside. Keep the door shut.' just before asking for a veil, which shows Wren choosing to drop it. Without chapter 2 there would be no turning point and no change: the swarm is where Wren faces the bees, so that chapter carries both the most exciting part of the plot and the theme.",
+      "ifNotYet": "Go back to unit R01, lesson 5 (How a scene fits a play, on the page and on stage). Cover one part of a short story and ask 'What would we miss? What does this part do for the rest?'",
+      "standards": [
+        "RL.6.5"
+      ]
+    },
+    {
+      "id": "g6-ready-66",
+      "prompt": "'Wren tells this story. In chapter 1, what does Wren think of Mrs. Whitcomb? How does the author let the reader see more than Wren does?'",
+      "lookFor": "Wren thinks Mrs. Whitcomb is a 'Stubborn old woman' who will get stung one day and who thinks Wren is a baby. The author lets the reader see Mrs. Whitcomb's own words and calm actions (lifting a lid 'as calm as someone checking a pot of soup,' 'Not bad,' 'There are bees everywhere'), so the reader can tell she is patient and isn't making fun of Wren, even though Wren's fear colors everything Wren describes.",
+      "ifNotYet": "Go back to unit R01, lesson 6 (How an author builds a narrator's point of view). Read a page told by an I narrator and make two columns: what the narrator thinks, and what the other characters' own words and actions show.",
+      "standards": [
+        "RL.6.6"
+      ]
+    },
+    {
+      "id": "g6-ready-67",
+      "prompt": "Give your child the play Opening the Hive. 'Read it to yourself first, and notice what you picture.' Then perform it together: you read Milo and Mrs. Whitcomb, your child reads Wren, and you hum softly for the hive. 'What did you picture when you read it? What did you notice when we performed it that the page didn't give you?'",
+      "lookFor": "Names something pictured while reading (the frame covered with bees, Milo hanging back by the gate) and something the performance added: the voices (Milo's whisper, Wren's calm), the timing of the pause before 'There.', the hum rising at the end, or how long Milo stayed frozen. Can say that a performance makes choices the script leaves open.",
+      "ifNotYet": "Go back to unit R01, lesson 5 (How a scene fits a play, on the page and on stage). Read a short scene from a book, then listen to the audiobook or watch a film of the same part, and list one thing each version gives that the other doesn't.",
+      "standards": [
+        "RL.6.7"
+      ]
+    },
+    {
+      "id": "g6-ready-68",
+      "prompt": "Give your child the poem Winter Cluster. 'The Hum is a story and Winter Cluster is a poem. How do they handle a similar theme? How does the form of each one change the way it gets there?'",
+      "lookFor": "Both are about not facing something hard alone: in the poem the bees survive the winter only by crowding together and taking turns at the cold edge ('Not one of us could last alone'); in the story Wren finds a place by joining in, helped by Mrs. Whitcomb, and the bees themselves work together. The story shows it through a character who changes over several episodes, with dialogue; the poem says it in four short rhyming stanzas, spoken by the bees, building to the last stanza.",
+      "ifNotYet": "Go back to unit R01, lesson 7 (Comparing a story and a poem on one theme). Fill in a chart for the two texts: who is speaking or telling, what the hard thing is, how it is faced, and what that shows.",
+      "standards": [
+        "RL.6.9"
+      ]
+    },
+    {
+      "id": "g6-ready-69",
+      "prompt": "Give your child Inside a Honeybee Colony. 'Read it on your own, using the headings, the table and the glossary.' Help with at most two words. Then: 'Tell me four things you learned.'",
+      "lookFor": "Reads it alone with little help and names four accurate facts, such as: a colony has one queen, thousands of female workers and, in spring and summer, male drones; a worker's jobs change as she gets older; foragers show other bees where flowers are with a waggle dance; workers shiver to warm the nest and fan to cool it; a crowded colony splits in two by swarming.",
+      "ifNotYet": "Go back to Grade 6 unit R02, lessons 1 and 4 (Citing evidence for what a text says and suggests; Technical, figurative and connotative words). Read a short science article section by section, saying the point of each section before going on.",
+      "standards": [
+        "RI.6.10"
+      ]
+    },
+    {
+      "id": "g6-ready-70",
+      "prompt": "'Quote the sentence that tells you why swarming bees are usually gentle.' Then: 'The article doesn't say who takes over the old hive after the swarm leaves. What can you infer? Quote the words that help.'",
+      "lookFor": "'A swarm can look frightening, but swarming bees are usually gentle: they have filled up on honey and have no home or brood to defend.' One of the new queens the workers raised stays and takes over the old hive, because 'Workers raise several new queens' and the old queen leaves 'Before the first new queen comes out.'",
+      "ifNotYet": "Go back to unit R02, lesson 1 (Citing evidence for what a text says and suggests). Ask 'Does the text say that straight out, or are you working it out?' and have your child point to the words either way.",
+      "standards": [
+        "RI.6.1"
+      ]
+    },
+    {
+      "id": "g6-ready-71",
+      "prompt": "'What is the central idea of Inside a Honeybee Colony? Name three details that build it.' Then: 'Summarize the article in 3 or 4 sentences, without your own opinions.'",
+      "lookFor": "Something like 'A honeybee colony survives because thousands of bees share the work, each with a job.' Details: the queen lays the eggs while the workers do everything else; workers change jobs as they age; foragers share where the flowers are; workers warm and cool the nest together; the colony makes new colonies by swarming. A short, neutral summary in their own words.",
+      "ifNotYet": "Go back to unit R02, lesson 2 (Central idea and an objective summary). Write a one-line title for each section, then ask 'What do all these titles have in common?'",
+      "standards": [
+        "RI.6.2"
+      ]
+    },
+    {
+      "id": "g6-ready-72",
+      "prompt": "'Use the article to tell me what brood and forager mean. Which one is explained right in a sentence?' Then: 'The article says workers fanning their wings work like a living air conditioner. What does that comparison help you understand?' Then: 'Why do you think the writer uses the word frightening for how a swarm looks, but gentle for how it acts?'",
+      "lookFor": "Brood: the young bees growing in the comb, explained in the sentence itself ('the young, which beekeepers call the brood'). Forager: a worker that flies out to gather nectar, pollen and water (in the text and the glossary). The bees cool the hive by moving air through it, the way an air conditioner does, except the machine is made of bees. Frightening shows how a swarm seems to people at first; gentle, a soft and calm word, tells what it is really like, so the contrast corrects the fear.",
+      "ifNotYet": "Go back to unit R02, lesson 4 (Technical, figurative and connotative words). Keep a three-column list while reading science: technical words, comparisons, and words with strong feelings attached.",
+      "standards": [
+        "RI.6.4"
+      ]
+    },
+    {
+      "id": "g6-ready-73",
+      "prompt": "'How does the section Why Bees Swarm fit into the whole article? Why do you think it comes last?' Then: 'What does the table add that the paragraph A Job for Every Age doesn't?'",
+      "lookFor": "The earlier sections show how one colony lives; the last one shows how a colony makes a new colony, so the article ends with the colony growing, like a plant making seeds. It also answers a fear people have (a swarm looks scary but usually isn't). The table lays out the ages for each job in order, so a reader can see at a glance when each job starts and how long it lasts.",
+      "ifNotYet": "Go back to unit R02, lesson 5 (How the parts fit, with tables and diagrams). Cut an article apart by sections, shuffle them, and put them back in order, saying why each section belongs where it goes.",
+      "standards": [
+        "RI.6.5"
+      ]
+    },
+    {
+      "id": "g6-ready-74",
+      "prompt": "'Use the table and the words together. At about what age does a worker first fly out to gather food? About how much of her summer life is spent foraging? What does the paragraph tell you that the table doesn't?'",
+      "lookFor": "At about 22 days old. About 3 weeks of a life of about 6 weeks (from day 22 to about day 42), or roughly half. The paragraph adds that the ages are only rough, that workers can switch jobs early or late when the colony needs it, and that the wax comes from the worker's own body.",
+      "ifNotYet": "Go back to unit R02, lesson 5 (How the parts fit, with tables and diagrams). Ask questions that need both the words and a chart or map to answer, and have your child point to each part used.",
+      "standards": [
+        "RI.6.7"
+      ]
+    },
+    {
+      "id": "g6-ready-75",
+      "prompt": "Give your child The Bee Lady of Cedar Bend. 'How does the writer introduce Opal Whitcomb? Which stories, or anecdotes, does the writer use to show what she is like? What does each one show?'",
+      "lookFor": "She is introduced as the person everyone in town names as the bee expert, then pictured at her hives with no gloves. Anecdotes: the sting at eleven, after which she sat and watched the hive (curious, brave); talking the town into the first two hives (determined); the winter of 1997, when every colony died and she started again and wrapped her hives (doesn't give up, learns from failure); the free class, with a former student's words (encouraging); the joke about retiring (still full of energy). Together they build a picture of someone fearless, stubborn in a good way, and devoted to bees and young people.",
+      "ifNotYet": "Go back to unit R02, lesson 3 (How a text develops a key person). In a biography, mark each little story with a sticky note and write one word on it for what it shows about the person.",
+      "standards": [
+        "RI.6.3"
+      ]
+    },
+    {
+      "id": "g6-ready-76",
+      "prompt": "Give your child My First Sting. 'Opal Whitcomb wrote this memoir herself. Compare how the memoir and the newspaper article tell the story of her first sting. What is different, and why might that be?'",
+      "lookFor": "The article, going on family stories and her brother's words, says she didn't cry and calls her 'never afraid of anything.' The memoir says she howled, ran to the farmhouse and thought she would die, then went back after Uncle Ray's words and watched the bees until sunset, and it points out that her brother was six and wasn't there. The memoir is firsthand and shares her feelings and what she learned; the article is secondhand, depends on what others remember, and is written to admire her.",
+      "ifNotYet": "Go back to unit R02, lesson 7 (Memoir and biography). Compare a family story told by the person it happened to with the same story told by someone else, and list what each one adds or leaves out.",
+      "standards": [
+        "RI.6.9"
+      ]
+    },
+    {
+      "id": "g6-ready-77",
+      "prompt": "Give your child Let the Roadsides Bloom. 'What is the writers' point of view, and what is their purpose? Find words and parts of the letter that show it.'",
+      "lookFor": "The Millrace Garden Club wants the town to mow its roadsides only twice a year and let wildflowers grow; their purpose is to persuade the town council. It shows in the request in the first paragraph and the last line, 'Please let the roadsides bloom,' in the reasons labeled first, second and third, in answering the worries about corners and messiness, and in words with strong feelings such as 'brown stubble' and 'disappear forever'.",
+      "ifNotYet": "Go back to unit R02, lesson 6 (Point of view, purpose and argument). Read ads, reviews and letters to the editor together, and ask 'What does the writer want me to think or do? Which words push me?'",
+      "standards": [
+        "RI.6.6"
+      ]
+    },
+    {
+      "id": "g6-ready-78",
+      "prompt": "'Trace the argument in the letter: what is the claim, and what are the reasons? Which claims are backed by reasons and evidence, and which are not? Is the bee count strong evidence? What would make it stronger?'",
+      "lookFor": "Claim: mow twice a year and let wildflowers grow. Supported: bees need flowers (the count of 14 bees at mowed spots and 56 at unmowed ones); money (about $1,800 a mowing, $18,000 a summer, $14,400 saved); gardens and farms need pollinators (apples, squash and blueberries). Not supported: 'a roadside full of flowers is prettier' (an opinion), 'everyone we have talked to loves the idea' (no numbers, and only people they chose to ask), and 'the bees of Cedar Bend will disappear forever' (an exaggeration with no evidence). The count is a start but small: one month, ten spots, ten minutes each, done by people who hoped for a certain result. Counts over the whole summer, at more spots, or by someone with no side to take would make it stronger.",
+      "ifNotYet": "Go back to unit R02, lesson 6 (Point of view, purpose and argument). Underline each claim in a short argument, then draw an arrow to its evidence; claims with no arrow are the unsupported ones.",
+      "standards": [
+        "RI.6.8"
+      ]
+    },
+    {
+      "id": "g6-ready-79",
+      "prompt": "'Read Winter Cluster aloud. What does cold bites hard mean? What does we hold the summer on mean? How does the last stanza fit with the three before it?'",
+      "lookFor": "Cold bites hard: the cold is so sharp it hurts, as if it had teeth. We hold the summer on: the bees keep summer going through the winter, in the honey they saved and the warmth they make together. The first three stanzas show what the bees do (crowd into a ball, shiver and eat honey, take turns at the edge); the last stanza steps back and says why it works, which gives the poem its theme.",
+      "ifNotYet": "Go back to unit R01, lessons 4 and 5 (Figurative language, connotation and tone; How a scene fits a play, on the page and on stage). Give each stanza of a poem a one-line title, then ask what the last stanza does that the others don't.",
+      "standards": [
+        "RL.6.4",
+        "RL.6.5"
+      ]
+    },
+    {
+      "id": "g6-ready-80",
+      "prompt": "'Wren's point of view shapes how the bees are described in The Hum. How does the garden club's point of view shape how the roadsides are described in Let the Roadsides Bloom? Compare the two.'",
+      "lookFor": "Wren is afraid, so the bees become knives and the hives fortresses, until Wren's view changes. The club wants the flowers, so a blooming roadside gets warm words ('full of flowers,' 'bloom') and a mowed one gets an ugly picture ('a strip of brown stubble'). In both, the speaker's feelings choose the words, so a reader has to ask what the thing is really like.",
+      "ifNotYet": "Go back to unit R01, lesson 6 (How an author builds a narrator's point of view) and unit R02, lesson 6 (Point of view, purpose and argument). Describe the same thing twice, once as a fan and once as someone who can't stand it, and circle the words that changed.",
+      "standards": [
+        "RL.6.6",
+        "RI.6.6"
+      ]
+    },
+    {
+      "id": "g6-ready-81",
+      "prompt": "'In The Hum, Mrs. Whitcomb tells Wren why the swarm won't sting. Quote what she says. Then quote the sentence in Inside a Honeybee Colony that agrees with her. Does the story get the science right?'",
+      "lookFor": "'They're the gentlest bees you'll ever meet. They have no home to defend, and they filled their stomachs with honey before they left.' The article: 'A swarm can look frightening, but swarming bees are usually gentle: they have filled up on honey and have no home or brood to defend.' Yes: the story matches the article, and both also say the swarm waits on a branch while scouts look for a new home.",
+      "ifNotYet": "Go back to unit R01, lesson 1 (Citing evidence for what a story says and suggests) and unit R02, lesson 1 (Citing evidence for what a text says and suggests). Practice copying a quotation exactly, with quotation marks, and saying where it came from.",
+      "standards": [
+        "RL.6.1",
+        "RI.6.1"
+      ]
+    },
+    {
+      "id": "g6-ready-82",
+      "prompt": "Show your child the bar graph under Let the Roadsides Bloom. 'How many bees were counted in all? What percent of them were at the unmowed spots? How many times as many bees were at the unmowed spots as at the mowed spots? Which sentence in the letter says what the graph shows?'",
+      "lookFor": "70 bees (14 + 56). 80% (56/70 = 8/10 = 80/100). 4 times as many (56 ÷ 14 = 4), a ratio of 1 to 4. The sentence 'We counted 14 bees in all at the mowed spots and 56 at the unmowed spots, where clover, chicory and black-eyed Susans were blooming.'",
+      "ifNotYet": "Go back to unit R02, lesson 5 (How the parts fit, with tables and diagrams) and unit M02, lesson 1 (Percent as a rate per 100). Turn each bar graph you meet into a sentence, and then into a percent.",
+      "standards": [
+        "RI.6.7",
+        "6.RP.A.3.c"
+      ]
+    },
+    {
+      "id": "g6-ready-83",
+      "prompt": "'Wren changes over the course of The Hum, and Opal Whitcomb is built up over The Bee Lady of Cedar Bend. How is the way a story shows a character changing like the way a biography builds a picture of a real person? How is it different?'",
+      "lookFor": "Alike: both use events (episodes in the story, anecdotes in the biography) and people's own words to show what someone is like. Different: Wren changes from scared to curious within a few days, told from inside Wren's head; the biography shows Opal Whitcomb as mostly the same brave, determined person over many years, told from outside, with quotations from other people and facts such as dates and numbers.",
+      "ifNotYet": "Go back to unit R01, lesson 3 (How a plot unfolds and characters change) and unit R02, lesson 3 (How a text develops a key person). Make a timeline for a character in a story and one for a real person, and mark what each event shows.",
+      "standards": [
+        "RL.6.3",
+        "RI.6.3"
+      ]
+    },
+    {
+      "id": "g6-ready-84",
+      "prompt": "'Compare the theme of Winter Cluster with the central idea of Inside a Honeybee Colony. How is a poem's theme different from an article's central idea, even when both are about the same thing?'",
+      "lookFor": "Both are about bees surviving by working together. The article's central idea is a fact about bees, shown with information (jobs, dances, temperatures). The poem's theme is a lesson about life, that no one gets through hard times alone, which a reader can apply to people too.",
+      "ifNotYet": "Go back to unit R01, lesson 2 (Theme and an objective summary) and unit R02, lesson 2 (Central idea and an objective summary). After reading a story and an article on one topic, finish two sentences: 'The article teaches that...' and 'The story suggests that people...'",
+      "standards": [
+        "RL.6.2",
+        "RI.6.2"
+      ]
+    },
+    {
+      "id": "g6-ready-85",
+      "prompt": "'The letter says the town pays about $1,800 each time it mows, or $18,000 a summer, and that mowing twice a year would save $14,400. Check the numbers. How many times a summer does the town mow? What would mowing twice cost? Is the claim about saving money supported?'",
+      "lookFor": "$18,000 ÷ $1,800 = 10 times, which matches 'ten times' in the first paragraph. Mowing twice would cost 2 × $1,800 = $3,600, and $18,000 − $3,600 = $14,400. The numbers fit together, so the claim is supported, though the reader is trusting the club's figure of $1,800 a mowing.",
+      "ifNotYet": "Go back to unit R02, lesson 6 (Point of view, purpose and argument) and unit M01, lesson 5 (Unit price and constant speed). When a text gives numbers, work out the unit rate and check that the totals agree.",
+      "standards": [
+        "RI.6.8",
+        "6.RP.A.3.b"
+      ]
+    },
+    {
+      "id": "g6-ready-86",
+      "prompt": "'In the play, Wren is the calm one and Milo is scared. How does that show how far Wren has come since chapter 1 of The Hum? When we performed it, which moment showed the change best?'",
+      "lookFor": "Wren now uses Mrs. Whitcomb's own words ('They won't bother you if you don't bother them'), lifts the frame, finds the queen and calms Milo the way Mrs. Whitcomb calmed Wren. Milo even quotes Wren's old 'cloud of tiny buzzing knives,' and Wren answers 'That was June.' Names a moment from the performance, such as Wren kneeling and saying 'Breathe' in a steady voice, or Wren's last line, 'Tuesday. Nine o'clock.', which echoes what Mom said in chapter 1.",
+      "ifNotYet": "Go back to unit R01, lessons 3 and 5 (How a plot unfolds and characters change; How a scene fits a play, on the page and on stage). Act out a scene from a favorite book, then talk about what the actors' voices showed about how a character had changed.",
+      "standards": [
+        "RL.6.7",
+        "RL.6.3"
+      ]
+    },
+    {
+      "id": "g6-ready-87",
+      "prompt": "'Should Cedar Bend let its roadsides bloom? Or choose your own question, such as Should our town plant wildflowers instead of grass in its parks? Write an argument. State your claim clearly at the start, and organize your reasons and evidence.'",
+      "lookFor": "An opening that introduces the topic and states a clear claim, then reasons in a sensible order, each with its own evidence, in paragraphs. The organization is easy to follow.",
+      "ifNotYet": "Go back to Grade 6 unit W01, lesson 1 (Introducing a claim and organizing an argument). Plan with boxes: the claim, reason 1 and its evidence, reason 2 and its evidence, and the conclusion. Talk the plan through before writing.",
+      "standards": [
+        "W.6.1.a"
+      ]
+    },
+    {
+      "id": "g6-ready-88",
+      "prompt": "Read the argument together. 'For each reason, show me the evidence. Where did it come from, and why should a reader trust that source?'",
+      "lookFor": "Each reason has relevant evidence (facts, numbers, examples or quotations), not just more opinions. Can name each source (the letter, the article, a book or a trusted website) and say why it is credible, such as who wrote it and how they know.",
+      "ifNotYet": "Go back to unit W01, lesson 2 (Supporting a claim with reasons and credible evidence). For each reason, ask 'How do you know? Who says so, and how do they know?'",
+      "standards": [
+        "W.6.1.b"
+      ]
+    },
+    {
+      "id": "g6-ready-89",
+      "prompt": "'Point to the words, phrases and clauses that connect your reasons to your claim, such as because, as a result or this shows that. Then read me your conclusion. How does it follow from your argument?'",
+      "lookFor": "Words, phrases and clauses that link the claim and the reasons (for example 'The most important reason is...', 'Because of this,' 'Another reason the town should...'). A concluding statement or paragraph that sums up the argument and follows from it, not a brand-new idea.",
+      "ifNotYet": "Go back to unit W01, lesson 3 (Linking claims and reasons and concluding an argument). Keep a list of linking words where your child writes, and practice ending an argument by restating the claim in new words and saying why it matters.",
+      "standards": [
+        "W.6.1.c",
+        "W.6.1.e"
+      ]
+    },
+    {
+      "id": "g6-ready-90",
+      "prompt": "'Write an informative piece that explains how a honeybee colony works as a team, using the texts from English days 1 and 2. Introduce the topic, organize your ideas (for example by kinds of bees, by jobs, or by cause and effect), and use headings. Add a chart, table or diagram where it helps.'",
+      "lookFor": "An introduction that names the topic and previews the main ideas; sections organized by a clear strategy, such as classification (queen, workers and drones) or cause and effect (why bees swarm, shiver or fan), with headings; a chart, table or labeled diagram that adds information.",
+      "ifNotYet": "Go back to unit W01, lesson 4 (Introducing and organizing an informative topic). Sort fact cards into piles, give each pile a heading, then decide the order of the piles before writing.",
+      "standards": [
+        "W.6.2.a"
+      ]
+    },
+    {
+      "id": "g6-ready-91",
+      "prompt": "Read the colony piece together. 'Show me a fact, a definition, a concrete detail, a quotation and an example. Which words are the special science words for this topic?'",
+      "lookFor": "Relevant facts (such as the ages from the table), a definition (for example of brood or forager), concrete details, a quotation from a text in quotation marks, and an example. Precise science words such as colony, forager, brood, comb and waggle dance, used correctly.",
+      "ifNotYet": "Go back to unit W01, lesson 5 (Developing a topic with evidence and precise vocabulary). Make a checklist of the five kinds of support, and tick each one off as your child finds it in the writing.",
+      "standards": [
+        "W.6.2.b",
+        "W.6.2.d"
+      ]
+    },
+    {
+      "id": "g6-ready-92",
+      "prompt": "'Point to the transitions that show how your ideas connect, such as for example, as a result, in contrast or meanwhile. Then read me your conclusion.'",
+      "lookFor": "Transitions that make relationships clear, inside sections and between them (cause and effect, comparison, example). A concluding section that follows from the information, such as what all that teamwork means for the colony, rather than 'That's all about bees.'",
+      "ifNotYet": "Go back to unit W01, lesson 6 (Transitions and conclusions in informative writing). Read the last sentence of one section and the first sentence of the next aloud, and ask 'How are these connected? Which word could show it?'",
+      "standards": [
+        "W.6.2.c",
+        "W.6.2.f"
+      ]
+    },
+    {
+      "id": "g6-ready-93",
+      "prompt": "'Read your argument and your colony piece again, this time for style. Find any place that sounds like texting or chatting with a friend, and change it so it sounds formal.'",
+      "lookFor": "Both pieces keep a formal style: no slang, no 'like' or 'totally', no talking to the reader as 'you guys', and complete sentences. Finds and fixes at least one place that slipped, or shows that the style holds all the way through.",
+      "ifNotYet": "Go back to unit W01, lesson 7 (Establishing and keeping a formal style). Say the same sentence two ways, to a friend and to a principal, and talk about which words changed.",
+      "standards": [
+        "W.6.1.d",
+        "W.6.2.e"
+      ]
+    },
+    {
+      "id": "g6-ready-94",
+      "prompt": "'Write a short story, real or made up, about someone who faces something they are afraid of. Introduce a narrator or characters, set up the situation so a reader is pulled in, and organize the events so they unfold naturally.'",
+      "lookFor": "An opening that sets the scene and introduces the narrator or characters and makes a reader want to keep going; a clear situation or problem; events in an order that makes sense, each one leading to the next.",
+      "ifNotYet": "Go back to unit W02, lesson 1 (Engaging the reader and organizing events that unfold logically). Plan on a story map first (who, where, the problem, three events and the ending), then try two different first lines.",
+      "standards": [
+        "W.6.3.a"
+      ]
+    },
+    {
+      "id": "g6-ready-95",
+      "prompt": "Read the story together. 'Show me where you used dialogue, where you described something, and where you slowed down for an important moment or sped past a dull part. How do these show what a character is like?'",
+      "lookFor": "Dialogue that sounds like real people and shows something about them; description of people and places; pacing that slows down at the key moment (more detail, shorter sentences) and moves quickly through less important time.",
+      "ifNotYet": "Go back to unit W02, lesson 2 (Dialogue, pacing and description that develop characters). Tell one exciting moment two ways, fast in one sentence and slow in a whole paragraph, and compare them.",
+      "standards": [
+        "W.6.3.b"
+      ]
+    },
+    {
+      "id": "g6-ready-96",
+      "prompt": "'Find three places where you used precise words or the senses: sight, sound, smell, touch or taste. Now change one plain word, such as went, said or nice, into a more exact one.'",
+      "lookFor": "Precise words and phrases (crept, shoved, a cracked blue bucket) and sensory details, including at least one sense other than sight. The change makes the picture clearer.",
+      "ifNotYet": "Go back to unit W02, lesson 3 (Precise words, sensory language and writing routinely). Take a 5-minute senses walk: jot down what you see, hear, smell and feel, then use two of the notes in a sentence.",
+      "standards": [
+        "W.6.3.d"
+      ]
+    },
+    {
+      "id": "g6-ready-97",
+      "prompt": "'Point to the transitions that show time passing or the setting changing, such as later that afternoon or back at the house. Read me your ending. How does it follow from what happened?'",
+      "lookFor": "A variety of transition words, phrases and clauses that show the order of events and shifts in time or place. An ending that grows out of the events (a change, a lesson, a final image), not a sudden 'and then I woke up.'",
+      "ifNotYet": "Go back to unit W02, lesson 4 (Transitions that signal shifts and a conclusion that follows). Keep a list of time and place transitions by the writing table, and try three endings for one story to see which grows best from the events.",
+      "standards": [
+        "W.6.3.c",
+        "W.6.3.e"
+      ]
+    },
+    {
+      "id": "g6-ready-98",
+      "prompt": "'Write a sign of 50 to 80 words for the fence by the Millrace Garden hives, for children who visit. Then write two sentences about the same hives for the town council's newsletter.' Then: 'How did you change your writing for each reader?'",
+      "lookFor": "The sign is short, clear and friendly for young readers (simple words, a calm safety tip such as moving slowly, maybe a fun fact). The newsletter sentences are more formal and informative. Can explain the changes in words, sentence length, tone and what each reader needs.",
+      "ifNotYet": "Go back to unit W02, lesson 5 (Writing for task, purpose and audience, and revising with feedback). Before writing anything, ask three questions together: Who will read this? Why? What do they need?",
+      "standards": [
+        "W.6.4"
+      ]
+    },
+    {
+      "id": "g6-ready-99",
+      "prompt": "Choose one of the pieces and give one suggestion, such as a clearer opening, a missing piece of evidence or a dull verb. 'Let's make it stronger.' Then: 'Try a new way to begin your story: start with dialogue, or in the middle of the action.' Then edit one page together for spelling and punctuation.",
+      "lookFor": "Takes the suggestion and really revises (adds, cuts, moves or replaces something, rather than copying it out neatly). Tries a new opening. Finds and fixes some errors while editing.",
+      "ifNotYet": "Go back to unit W02, lessons 1 and 5 (Engaging the reader and organizing events that unfold logically; Writing for task, purpose and audience, and revising with feedback). Revise with a different colored pen, one kind of change at a time: first ideas, then sentences, then spelling.",
+      "standards": [
+        "W.6.5"
+      ]
+    },
+    {
+      "id": "g6-ready-100",
+      "prompt": "Sit beside your child at a computer or tablet with a keyboard. 'Type your colony piece, at least three pages, in this sitting.' Then add one suggestion as a comment, in a writing program on the device or in a shared document you set up yourself, and have your child answer it.",
+      "lookFor": "Types at least three pages in one sitting and uses the program's tools (headings, a table or picture, spell check). Reads the comment and replies to it or revises.",
+      "ifNotYet": "Go back to unit W02, lesson 6 (Typing three pages, publishing and writing with others online). Type for 15 minutes a few times a week (copying a favorite page is fine), and share one piece with a relative for comments.",
+      "standards": [
+        "W.6.6"
+      ]
+    },
+    {
+      "id": "g6-ready-101",
+      "prompt": "'Do a short research project on this question: How do honeybees get through the winter? Use the article and at least two more sources, such as a library book and a website we choose together. If the question turns out too big or too small, change it, and tell me why.' Your child writes a page or two.",
+      "lookFor": "Answers the question with information from several sources, for example the winter cluster, shivering to make heat and eating stored honey. Refocuses the question when needed (narrowing it to What do bees eat in winter? or widening it to How do insects survive winter?) and can explain the change.",
+      "ifNotYet": "Go back to unit W03, lesson 1 (Asking a research question and refocusing). Write the question in the middle of a page, add what each source says around it, and circle any part of the question no source answers.",
+      "standards": [
+        "W.6.7"
+      ]
+    },
+    {
+      "id": "g6-ready-102",
+      "prompt": "'Show me your notes. Read me one quotation and one paraphrase, and show me your list of sources.' Then describe three sources: a blog post with no author's name from a company that sells honey; a beekeeping guide from a state university, updated two years ago; and a video called Bees Hate This One Trick! that names no sources. 'Which would you trust most for your project, and why?'",
+      "lookFor": "A quotation copied exactly, in quotation marks, with its source, and a paraphrase in their own words that keeps the meaning. A source list with the title, the author or organization, and the date or website for each. The university guide is the most credible (experts, recent, nothing to sell); the company blog may lean toward selling honey; the video gives no sources and no expert.",
+      "ifNotYet": "Go back to unit W03, lesson 2 (Judging sources and giving credit). For each source, ask: Who made it? How do they know? When was it made? What do they want from me?",
+      "standards": [
+        "W.6.8"
+      ]
+    },
+    {
+      "id": "g6-ready-103",
+      "prompt": "'Write a paragraph comparing how The Hum and Winter Cluster handle the idea of not facing hard things alone. Use at least two pieces of evidence from each, quoted or in your own words, and explain what each one shows.'",
+      "lookFor": "A clear point about the shared theme; at least two specific details from each text, with quotations marked; an explanation of how each detail supports the point, and a note about one difference in how the story and the poem get there.",
+      "ifNotYet": "Go back to unit W03, lesson 3 (Comparing a story and a poem). Fill in a chart first (the detail, which text it's from, what it shows), then turn each row into a sentence.",
+      "standards": [
+        "W.6.9.a"
+      ]
+    },
+    {
+      "id": "g6-ready-104",
+      "prompt": "'Write a paragraph that traces and judges the argument in Let the Roadsides Bloom. Say which claims are well supported, which are not, and whether you are convinced overall.'",
+      "lookFor": "Names the claim and the reasons; points to the evidence for the supported claims (the bee count, the cost, what pollinators do) and names the unsupported ones (prettier, everyone loves it, disappear forever); gives an overall judgment with a reason.",
+      "ifNotYet": "Go back to unit W03, lesson 4 (Tracing and evaluating an argument). Draw a map of the letter: the claim at the top, each reason below it, and each piece of evidence under its reason, marking any reason with nothing under it.",
+      "standards": [
+        "W.6.9.b"
+      ]
+    },
+    {
+      "id": "g6-ready-105",
+      "prompt": "Look over all the writing in this check: the argument, the colony piece, the story, the sign and the research project. Also give one quick write: 'You have 10 minutes. Write about a time you changed your mind about something.'",
+      "lookFor": "Finishes both the longer pieces (written over several days, with research and revision) and the quick write in one short sitting, each fitting its purpose. The quick write has a clear focus and some detail, even in 10 minutes.",
+      "ifNotYet": "Go back to unit W02, lessons 3 and 6 (Precise words, sensory language and writing routinely; Typing three pages, publishing and writing with others online). Keep a notebook for a daily 10-minute quick write, and keep one longer project going each month.",
+      "standards": [
+        "W.6.10"
+      ]
+    },
+    {
+      "id": "g6-ready-106",
+      "prompt": "A day before you talk about whether Cedar Bend should let its roadsides bloom, ask your child to reread Let the Roadsides Bloom and Inside a Honeybee Colony and jot down a few notes. When you start: 'Bring your notes. What evidence do you have? What questions do you want to ask?'",
+      "lookFor": "Comes prepared with notes and refers to specific evidence during the talk (the bee count, the cost, what pollinators do), using it to explore the question rather than just repeating an opinion.",
+      "ifNotYet": "Go back to unit W03, lesson 5 (Preparing for discussion: rules, goals and roles). Before a family talk, give your child the question a day ahead and ask for three notes and one question.",
+      "standards": [
+        "SL.6.1.a"
+      ]
+    },
+    {
+      "id": "g6-ready-107",
+      "prompt": "Before the talk, agree on two or three rules together, set a goal and a time limit (for example, decide in 15 minutes whether to support the letter), and give your child a role, such as leader, note taker or timekeeper. Watch during the whole check too: does your child listen, take turns and disagree politely?",
+      "lookFor": "Helps set fair rules, a specific goal and a deadline, and carries out the role (keeps time, takes notes or keeps the talk on topic). Listens, waits for a turn and disagrees respectfully.",
+      "ifNotYet": "Go back to unit W03, lesson 5 (Preparing for discussion: rules, goals and roles). Write your discussion rules and goal on a card, and take turns with the roles at family meetings.",
+      "standards": [
+        "SL.6.1.b"
+      ]
+    },
+    {
+      "id": "g6-ready-108",
+      "prompt": "Keep talking, and take the other side: 'Tall plants by the road could hide deer and kids on bikes from drivers. And a lot of people like a neat lawn.' Keep going for at least five turns each. Then ask: 'What were the key ideas we talked about? Can you put my view into your own words, and yours? Did your thinking change?'",
+      "lookFor": "Asks specific questions ('Which corners do you mean?') and answers with detail and reasons, adding to what was said rather than repeating it. At the end, sums up the key ideas, paraphrases both views fairly, and can say whether, or how, their thinking changed.",
+      "ifNotYet": "Go back to unit W03, lesson 6 (Building a discussion and interpreting media). Practice sentence starters in family talks: 'Can you say more about...?', 'Building on that...', 'So what you're saying is...'",
+      "standards": [
+        "SL.6.1.c",
+        "SL.6.1.d"
+      ]
+    },
+    {
+      "id": "g6-ready-109",
+      "prompt": "Draw a line graph of the Millrace Garden's honey harvest over five years: 120, 95, 140, 150 and 175 pounds. Show it to your child while you say, once: 'The garden added two hives in year three. The dip in year two came after a dry summer with few flowers.' Then: 'What does the graph show that my words didn't? What did my words add? How does this connect to the roadside letter?'",
+      "lookFor": "The graph shows the numbers and their pattern at a glance: a drop from 120 to 95 pounds, then a steady rise to 175. The spoken words explain why: few flowers in a dry summer, and more hives later. It connects to the letter's point that bees need flowers: fewer flowers meant less honey.",
+      "ifNotYet": "Go back to unit W03, lesson 6 (Building a discussion and interpreting media). When you watch a weather report or the news together, ask 'What did the map or chart show? What did the speaker add?'",
+      "standards": [
+        "SL.6.2"
+      ]
+    },
+    {
+      "id": "g6-ready-110",
+      "prompt": "Give this short speech while your child listens: 'Cedar Bend should keep the town pool open until 8 every evening in summer. Last summer, the lifeguards counted more than 100 swimmers after 5 o'clock on 40 of the 70 days the pool was open. Staying open three more hours would cost about $90 a night for two lifeguards, which is less than those swimmers pay to get in. And everybody knows our pool is the best place in the whole county.' Then: 'What is my claim? Which of my claims did I back up with evidence, and which didn't I?'",
+      "lookFor": "The claim: keep the pool open until 8 every evening in summer. Supported: the pool is busy in the evening (the lifeguards' count) and what it would cost ($90 a night). Not supported: that the cost is less than what swimmers pay (no ticket price is given) and that everybody knows it is the best place in the county (an opinion with no evidence).",
+      "ifNotYet": "Go back to unit W03, lesson 4 (Tracing and evaluating an argument). Listen to a short ad or speech together, and hold up a finger for each claim and a thumb for each piece of evidence.",
+      "standards": [
+        "SL.6.3"
+      ]
+    },
+    {
+      "id": "g6-ready-111",
+      "prompt": "'Give me a 3-minute presentation on what you found in your research project, as if I were your class. Use notes, but don't read your writing word for word.'",
+      "lookFor": "Presents the findings in a logical order (the question, the main points, a conclusion) with relevant facts and details; looks up at the listener often, speaks loudly enough and pronounces words clearly.",
+      "ifNotYet": "Go back to unit W03, lesson 7 (Presenting findings with media and formal English). Practice short talks from three note cards (opening, middle, end), and record one to watch together.",
+      "standards": [
+        "SL.6.4"
+      ]
+    },
+    {
+      "id": "g6-ready-112",
+      "prompt": "'Add something to your presentation that makes it clearer: a diagram of a winter cluster, a slide with the table of worker jobs, a picture, or a sound you record yourself on a voice recorder that works without the internet. Show me when you would use it and why.'",
+      "lookFor": "Chooses a visual or a sound that makes a point clearer rather than just decorating it, and uses it at the right moment in the talk.",
+      "ifNotYet": "Go back to unit W03, lesson 7 (Presenting findings with media and formal English). Before a talk, ask 'What could your listener see or hear that would make this clearer?' and add one thing.",
+      "standards": [
+        "SL.6.5"
+      ]
+    },
+    {
+      "id": "g6-ready-113",
+      "prompt": "'Tell me about the swarm in The Hum the way you'd tell a friend on the phone.' Then: 'Now tell the town council, in one minute, why the garden club wants the roadsides to bloom.'",
+      "lookFor": "The retelling is relaxed and lively. The statement to the council uses formal English: a greeting, complete sentences, no slang, a respectful tone and a clear request.",
+      "ifNotYet": "Go back to unit W03, lesson 7 (Presenting findings with media and formal English). Play 'Who's listening?': tell the same news to a little cousin, a friend and a principal, and talk about what changed.",
+      "standards": [
+        "SL.6.6"
+      ]
+    },
+    {
+      "id": "g6-ready-114",
+      "prompt": "Write these, and ask your child to fix the pronouns: Wren and me carried the box. Mrs. Whitcomb gave the veils to Milo and I. Is this notebook yours or her's? Them and us are going on Tuesday. 'Tell me why each fix is right.'",
+      "lookFor": "Wren and I carried the box (a subject). Mrs. Whitcomb gave the veils to Milo and me (after to, an object). Is this notebook yours or hers? (possessive pronouns have no apostrophe). They and we are going on Tuesday (or We and they). Can check by leaving out the other person: 'me carried the box' and 'gave the veils to I' sound wrong.",
+      "ifNotYet": "Go back to Grade 6 unit L01, lesson 1 (Pronoun case: subjective, objective and possessive). Cover the other name with a finger and read the sentence with just the pronoun to hear which one fits.",
+      "standards": [
+        "L.6.1.a"
+      ]
+    },
+    {
+      "id": "g6-ready-115",
+      "prompt": "'Finish these with an intensive pronoun: The queen ___ almost never leaves the hive. We built the hive stand ___. I ___ was surprised.' Then: 'What does the pronoun add? Does the sentence still work without it?'",
+      "lookFor": "herself, ourselves, myself. It adds emphasis (the queen, and not other bees; we did it with no help). Yes: an intensive pronoun can be taken out and the sentence still makes sense, which is what makes it intensive.",
+      "ifNotYet": "Go back to unit L01, lesson 2 (Intensive pronouns: myself, ourselves and themselves). Read sentences with and without the intensive pronoun and talk about the difference in emphasis.",
+      "standards": [
+        "L.6.1.b"
+      ]
+    },
+    {
+      "id": "g6-ready-116",
+      "prompt": "Write: When beekeepers open a hive, you should move slowly, and they should never swat. We put on our veils because you never know when a bee will land on your face. The bees fanned their wings at the entrance, and it called the rest of the swarm inside. 'Something shifts in each sentence. Fix it.'",
+      "lookFor": "The first two shift in person (beekeepers, then you; we, then you), and the third shifts in number (bees, then it). Fixes: When beekeepers open a hive, they should move slowly and never swat. We put on our veils because we never know when a bee will land on our faces. The bees fanned their wings at the entrance, and they called the rest of the swarm inside.",
+      "ifNotYet": "Go back to unit L01, lesson 3 (Pronoun shifts and vague pronouns). Circle every pronoun in a paragraph in one color and draw an arrow to the word it stands for, checking that each one matches in person and number.",
+      "standards": [
+        "L.6.1.c"
+      ]
+    },
+    {
+      "id": "g6-ready-117",
+      "prompt": "Write: Mrs. Whitcomb told Mom that she needed a new veil. Wren put the frame on the box and carried it to the bench. They say bees can see colors we can't. 'What is unclear about a pronoun in each one? Rewrite each so a reader knows exactly who or what it means.'",
+      "lookFor": "She could be Mrs. Whitcomb or Mom: Mrs. Whitcomb told Mom, 'I need a new veil.' It could be the frame or the box: Wren put the frame on the box and carried the box to the bench. They points to no one: Scientists say bees can see colors we can't (such as ultraviolet).",
+      "ifNotYet": "Go back to unit L01, lesson 3 (Pronoun shifts and vague pronouns). Read a paragraph aloud and, at each pronoun, ask 'Who exactly?' and point back to the word it stands for.",
+      "standards": [
+        "L.6.1.d"
+      ]
+    },
+    {
+      "id": "g6-ready-118",
+      "prompt": "Write: Me and Milo was gonna go to the garden, but we didn't have no time. 'Which parts are different from standard English? Rewrite it for a school report.' Then: 'When might talking like the first version be just fine?'",
+      "lookFor": "Milo and I were going to go to the garden, but we didn't have any time (or we had no time). The changes: Me and Milo to Milo and I, was to were, gonna to going to, didn't have no to didn't have any. It's fine in casual talk with friends or family, or in a character's dialogue in a story.",
+      "ifNotYet": "Go back to unit L01, lesson 4 (Standard English in writing and speaking). Play 'Translate it': take turns saying a casual sentence and turning it into standard English for a teacher, then back again.",
+      "standards": [
+        "L.6.1.e"
+      ]
+    },
+    {
+      "id": "g6-ready-119",
+      "prompt": "Say these and have your child write them, adding commas, parentheses or a pair of dashes where they belong: Mrs. Whitcomb who is 78 still lifts the heavy boxes. The swarm a ball the size of a football hung from the maple. My brother Milo is afraid of bees. (Tell your child that Wren has only one brother.) Then have your child write: The bees that live in hive three are gentle. 'Does this one need commas? Why or why not?'",
+      "lookFor": "Mrs. Whitcomb, who is 78, still lifts the heavy boxes. The swarm, a ball the size of a football, hung from the maple (parentheses or a pair of dashes also work; by hand, a dash is one long line). My brother, Milo, is afraid of bees (Wren has only one brother, so the name is extra). No commas in the last one: that live in hive three tells which bees, so it can't be taken out.",
+      "ifNotYet": "Go back to unit L01, lesson 5 (Commas, parentheses and dashes for extra information). Read a sentence without the extra part; if it still makes sense and means the same thing, set the extra part off on both sides.",
+      "standards": [
+        "L.6.2.a"
+      ]
+    },
+    {
+      "id": "g6-ready-120",
+      "prompt": "Say this sentence and have your child write it: The committee definitely received their beginning beekeeping kits on Wednesday. Then: 'Spell hurrying, studied, hoping, occurred and carefully. Check any you aren't sure of in a dictionary.'",
+      "lookFor": "committee, definitely, received, their, beginning and Wednesday spelled correctly. hurrying, studied, hoping, occurred and carefully. Uses the suffix rules (keep the y before -ing but change it to i before -ed, drop the silent e before -ing, double the r in occurred) and checks doubtful words.",
+      "ifNotYet": "Go back to unit L01, lesson 6 (Spelling correctly: suffix rules, tricky words and homophones). Keep a personal list of tricky words, practice five a week by writing them in sentences, and check them in a dictionary.",
+      "standards": [
+        "L.6.2.b"
+      ]
+    },
+    {
+      "id": "g6-ready-121",
+      "prompt": "Write: The swarm hung from the maple. It was dark. It was moving. Wren backed away. 'Rewrite these four sentences so they read better: combine some, start one in a different way, and keep one short sentence for effect.'",
+      "lookFor": "Varied sentences, for example: Hanging from the maple was a dark, moving swarm. Wren backed away. Combines sentences, varies how they begin, and uses a short sentence for emphasis.",
+      "ifNotYet": "Go back to unit L01, lesson 7 (Varying sentences and keeping style and tone consistent). Read a paragraph aloud and tap the table at the start of each sentence; if every sentence starts the same way, give one a new start.",
+      "standards": [
+        "L.6.3.a"
+      ]
+    },
+    {
+      "id": "g6-ready-122",
+      "prompt": "Write: The Millrace Garden Club respectfully asks the council to mow the roadsides less often. Honestly, mowing all the time is super lame and a total waste. We believe the money saved could help the library. 'Which sentence doesn't match the others? Rewrite it so the style and tone stay the same.'",
+      "lookFor": "The second sentence is too casual. Something like: Mowing ten times each summer uses money and fuel that could be spent more wisely.",
+      "ifNotYet": "Go back to unit L01, lesson 7 (Varying sentences and keeping style and tone consistent). Read a piece aloud and listen for the sentence that sounds as if a different person wrote it.",
+      "standards": [
+        "L.6.3.b"
+      ]
+    },
+    {
+      "id": "g6-ready-123",
+      "prompt": "'In The Bee Lady of Cedar Bend, a long cold snap killed every one of her colonies. What does cold snap mean? What helped you?' Then: 'What is a millrace? How did the sentence tell you?' Then: 'In Winter Cluster, what does put by mean in we sip the honey we put by?'",
+      "lookFor": "A sudden stretch of very cold weather (long, cold and killed are clues, and it happened in winter). A stone channel that once carried water to a flour mill: the meaning comes right after the word, set off by a comma. Saved for later: the bees stored the honey in summer to eat in winter.",
+      "ifNotYet": "Go back to Grade 6 unit L02, lesson 1 (Context clues in sentences and paragraphs). When you meet a new word, cover it, read the sentences around it, and guess a word that would fit in its place.",
+      "standards": [
+        "L.6.4.a"
+      ]
+    },
+    {
+      "id": "g6-ready-124",
+      "prompt": "Write: audible, inaudible, audience, chronological, synchronize, geology. 'Which root means hear, which means time, and which means earth? What does the prefix in inaudible do? Use the parts to tell me what each word means.'",
+      "lookFor": "aud means hear: audible, able to be heard; inaudible, not able to be heard (in- means not); audience, the people who listen. chron means time: chronological, in time order; synchronize, to make things happen at the same time (syn- means together). geo means earth: geology, the study of the earth (-logy means the study of).",
+      "ifNotYet": "Go back to unit L02, lesson 2 (Greek and Latin affixes and roots). Make a root tree for one root at a time, with a word on each branch, and add to it all week.",
+      "standards": [
+        "L.6.4.b"
+      ]
+    },
+    {
+      "id": "g6-ready-125",
+      "prompt": "Give your child a dictionary and a thesaurus (print, or an app that works without the internet). 'Look up colony. How do you say it, which syllable is stressed, and what part of speech is it? Which meaning fits Inside a Honeybee Colony?' Then: 'Find a synonym for frightening that would also fit in the article.'",
+      "lookFor": "KOL-uh-nee, with the stress on the first syllable; a noun. The meaning about a group of animals or insects of one kind living together, not a settlement or land ruled by a faraway country. A synonym such as scary, alarming or intimidating.",
+      "ifNotYet": "Go back to unit L02, lesson 3 (Dictionaries, glossaries and thesauruses). Look up one interesting word a day together: say it, find its part of speech, and pick the meaning that fits where you found it.",
+      "standards": [
+        "L.6.4.c"
+      ]
+    },
+    {
+      "id": "g6-ready-126",
+      "prompt": "'In Let the Roadsides Bloom, the unmowed spots had clover, chicory and black-eyed Susans. Guess what chicory is from the sentence. Then check your guess in a dictionary. Were you right?'",
+      "lookFor": "A guess from context, such as a kind of wildflower or plant, since it is listed with clover and black-eyed Susans as things that were blooming. The dictionary says it is a plant, often with bright blue flowers, whose root can be roasted and used in place of coffee. Can say whether the guess was right and what the dictionary added.",
+      "ifNotYet": "Go back to unit L02, lesson 4 (Checking a first guess and learning academic words). Write a guess on a sticky note before looking a word up, then check it and mark it right, close or wrong.",
+      "standards": [
+        "L.6.4.d"
+      ]
+    },
+    {
+      "id": "g6-ready-127",
+      "prompt": "'In Winter Cluster, what does frost has shut the last wild rose mean? What figure of speech is it?' Then write: The old hive grumbled as Mrs. Whitcomb pried off its lid. 'What is the hive really doing? How does the personification make you feel about the moment?'",
+      "lookFor": "The frost has killed or closed the last flowers, as if it could shut them like a door: personification, giving frost a person's action. The hive buzzes loudly as the lid comes off, like a person complaining about being bothered, which makes the bees seem grumpy and the moment a little funny.",
+      "ifNotYet": "Go back to unit L02, lesson 5 (Personification and other figures of speech). Make up sentences in which the weather, a machine or a room acts like a person, and say what each one really means.",
+      "standards": [
+        "L.6.5.a"
+      ]
+    },
+    {
+      "id": "g6-ready-128",
+      "prompt": "'Finish these, and tell me how the words are related each time: A cell is to a comb as a page is to a ___. Clover is to wildflower as robin is to ___. A sting is to swelling as a cold snap is to ___.'",
+      "lookFor": "Book (part and whole). Bird (item and category). Lost colonies, frozen pipes or another fitting effect (cause and effect). Names each relationship.",
+      "ifNotYet": "Go back to unit L02, lesson 6 (Word relationships: cause, part and category). Play an analogy game in the car: one person gives the first pair, the other finishes the second and names the relationship.",
+      "standards": [
+        "L.6.5.b"
+      ]
+    },
+    {
+      "id": "g6-ready-129",
+      "prompt": "'The town council is deciding how to spend money. Which of these words would make the council sound good, and which would make it sound bad: stingy, thrifty, cheap, economical? Put them in order from most positive to most negative.'",
+      "lookFor": "Thrifty and economical sound good (careful and sensible with money); cheap and stingy sound bad (unwilling to spend, even mean). An order such as thrifty, economical, cheap, stingy (thrifty and economical can swap, and so can cheap and stingy).",
+      "ifNotYet": "Go back to unit L02, lesson 7 (Connotations: words with similar meanings). Line up word cards on a strip from positive to negative, and talk about who might choose each word, and why.",
+      "standards": [
+        "L.6.5.c"
+      ]
+    },
+    {
+      "id": "g6-ready-130",
+      "prompt": "'Finish each sentence with one of these: consequently, in contrast, for instance, evidence. Mowed spots had few bees. ___, unmowed spots had four times as many. The club offered ___ from its bee count. Many crops need pollinators; ___, apples and squash do. The colony was crowded; ___, it swarmed.' Then: 'Use the word analyze in a sentence about the letter.'",
+      "lookFor": "In contrast. evidence. for instance. consequently. A sentence such as 'I analyzed the letter's claims to see which ones had evidence.' Uses each word correctly and can say what it signals.",
+      "ifNotYet": "Go back to unit L02, lesson 4 (Checking a first guess and learning academic words). Keep a chart of signal words (for instance, in contrast, consequently) by the writing table, and use one new academic word at dinner each day.",
+      "standards": [
+        "L.6.6"
+      ]
+    },
+    {
+      "id": "g6-ready-131",
+      "prompt": "Pick a paragraph from your child's story or colony piece. 'Read it again only for pronouns. Does any pronoun shift in person or number, or leave a reader unsure who or what it means? Fix it.'",
+      "lookFor": "Finds and fixes a shift (for example from a bee to they, or from we to you) or a vague pronoun that could point to two people or things, or shows that every pronoun is clear and consistent.",
+      "ifNotYet": "Go back to unit W02, lesson 5 (Writing for task, purpose and audience, and revising with feedback) and unit L01, lesson 3 (Pronoun shifts and vague pronouns). Revise in one pass for one thing only: circle every pronoun and draw an arrow to the word it stands for.",
+      "standards": [
+        "W.6.5",
+        "L.6.1.c",
+        "L.6.1.d"
+      ]
+    },
+    {
+      "id": "g6-ready-132",
+      "prompt": "'In your colony piece, underline three science words and two academic words such as consequently, in contrast or evidence. Add one more academic word where it would make a link clearer.'",
+      "lookFor": "Science words used correctly (colony, forager, brood, comb, swarm) and academic words that fit their meaning; the added word makes a relationship between ideas clearer.",
+      "ifNotYet": "Go back to unit W01, lesson 5 (Developing a topic with evidence and precise vocabulary) and unit L02, lesson 4 (Checking a first guess and learning academic words). Keep a word bank for each topic, with science words on one side and signal words on the other.",
+      "standards": [
+        "W.6.2.d",
+        "L.6.6"
+      ]
+    },
+    {
+      "id": "g6-ready-133",
+      "prompt": "'Read your argument out loud. Does any sentence sound as if a different person wrote it? Make the style and tone match all the way through.'",
+      "lookFor": "Finds any sentence that slips into chatty or overexcited language and rewrites it to match the formal tone while keeping the meaning, or shows that the tone holds steady throughout.",
+      "ifNotYet": "Go back to unit W01, lesson 7 (Establishing and keeping a formal style) and unit L01, lesson 7 (Varying sentences and keeping style and tone consistent). Read writing aloud in a news reporter's voice and stop at any sentence that doesn't fit that voice.",
+      "standards": [
+        "W.6.1.d",
+        "L.6.3.b"
+      ]
+    },
+    {
+      "id": "g6-ready-134",
+      "prompt": "'Add personification to your story in one place: make the weather, an object or a place act like a person. Then add one sensory detail beside it.'",
+      "lookFor": "A fitting personification (such as the door groaned or the wind shoved me) and a sensory detail; both match the mood of that moment in the story.",
+      "ifNotYet": "Go back to unit W02, lesson 3 (Precise words, sensory language and writing routinely) and unit L02, lesson 5 (Personification and other figures of speech). Look out the window and describe one thing as if it were a person, then add what you hear or smell.",
+      "standards": [
+        "W.6.3.d",
+        "L.6.5.a"
+      ]
+    },
+    {
+      "id": "g6-ready-135",
+      "prompt": "'Your research question was How do honeybees get through the winter? That question is answered by reading. Turn it into a statistical question you could answer by collecting data, and tell me what data you would collect.'",
+      "lookFor": "A question that expects answers to vary and needs data, such as 'How much did each Millrace Garden hive weigh at the start of each winter month?' or 'How many bees leave a hive each minute on days with different temperatures?' Names the data and how to collect it.",
+      "ifNotYet": "Go back to unit W03, lesson 1 (Asking a research question and refocusing) and unit M12, lesson 1 (Statistical questions). Sort questions into ones you answer by reading and ones you answer by collecting many numbers.",
+      "standards": [
+        "W.6.7",
+        "6.SP.A.1"
+      ]
+    },
+    {
+      "id": "g6-ready-136",
+      "prompt": "Read this aloud once while your child just listens: 'Mrs. Whitcomb weighed hive two on the first day of each month from May to September. It weighed 62, 71, 88, 95 and 84 pounds.' Then: 'Tell me what I said in your own words. What were the median and the mean weights? Why do you think the weight went up and then down?'",
+      "lookFor": "Retells the five weights and the months. Median 84 pounds (in order: 62, 71, 84, 88, 95). Mean 80 pounds (400 ÷ 5). The hive got heavier as the bees stored honey through the summer, and lighter by September, perhaps because fewer flowers were blooming and the bees ate some honey, or the beekeeper took some.",
+      "ifNotYet": "Go back to unit W03, lesson 6 (Building a discussion and interpreting media) and unit M13, lesson 5 (Summarizing a data set). Say four or five numbers out loud for your child to jot down, then find the median and the mean together.",
+      "standards": [
+        "SL.6.2",
+        "6.SP.B.5.c"
+      ]
+    },
+    {
+      "id": "g6-ready-137",
+      "prompt": "'In the play, Milo whispers that the queen is like a queen in a movie, with everybody bowing. How might you say the same idea in a report for school?' Then: 'Ask me, as if I were your teacher, to borrow a book about bees. Now ask the way you would ask a friend.'",
+      "lookFor": "Something like 'The workers treat the queen like royalty: they face her, feed her and clean her.' The request to a teacher is polite and formal ('Excuse me, may I please borrow...'); the request to a friend is relaxed ('Can I borrow your bee book?'). Can say why each fits its listener.",
+      "ifNotYet": "Go back to unit W03, lesson 7 (Presenting findings with media and formal English) and unit L01, lesson 4 (Standard English in writing and speaking). Role-play quick conversations with different listeners (a librarian, a coach, a little cousin) and talk about what changes.",
+      "standards": [
+        "SL.6.6",
+        "L.6.1.e"
+      ]
+    },
+    {
+      "id": "g6-ready-138",
+      "prompt": "Write: apiary, apiarist. 'The Latin word apis means bee, and -ary can mean a place for something. Guess what apiary and apiarist mean. Then check your guesses in a dictionary.'",
+      "lookFor": "Apiary: a place where bees are kept, such as the row of hives at the Millrace Garden. Apiarist: a beekeeper (-ist means a person who does something, as in artist). The dictionary confirms both; can say what it added.",
+      "ifNotYet": "Go back to unit L02, lessons 2 and 4 (Greek and Latin affixes and roots; Checking a first guess and learning academic words). Guess a new word's meaning from its parts, write the guess down, then check it in a dictionary.",
+      "standards": [
+        "L.6.4.b",
+        "L.6.4.d"
+      ]
+    },
+    {
+      "id": "g6-ready-139",
+      "prompt": "'In chapter 1 of The Hum, Wren calls Mrs. Whitcomb a stubborn old woman. Stubborn, determined and persistent mean nearly the same thing. What does each one suggest? Which word would Wren choose by the end of the story, and why?'",
+      "lookFor": "Stubborn suggests refusing to change, in an annoying way; determined and persistent suggest sticking with something in a way people admire. By the end Wren would more likely say determined (or patient), because Wren has come to respect how calm and steady Mrs. Whitcomb is with the bees. The word in chapter 1 shows more about Wren's fear and annoyance than about Mrs. Whitcomb.",
+      "ifNotYet": "Go back to unit R01, lesson 4 (Figurative language, connotation and tone) and unit L02, lesson 7 (Connotations: words with similar meanings). Swap one describing word in a sentence for a near synonym and talk about how the feeling changes.",
+      "standards": [
+        "RL.6.4",
+        "L.6.5.c"
+      ]
+    },
+    {
+      "id": "g6-ready-140",
+      "prompt": "Read the walker's diary together. 'Is the diary a primary or a secondary source? Quote two clues from it. Then quote the sentence of the article that tells why the buses were nearly empty.'",
+      "lookFor": "Primary (written as if by someone who was there, at the time): clues such as \"Walked to the Hendersons' kitchen again this morning\" or \"The buses roll by with hardly a soul in them.\" Article: \"Because so many riders stayed away, the bus company lost most of its passengers.\" Quotes word for word.",
+      "ifNotYet": "Go back to unit R03, lesson 1 (Primary and secondary sources) and lesson 6 (Reading a map with a history text). Play Then or Later with sentences from your child's history book, and ask for the exact words that prove each answer.",
+      "standards": [
+        "RH.6-8.1"
+      ]
+    },
+    {
+      "id": "g6-ready-141",
+      "prompt": "'What is the central idea of Walking to Freedom? Now summarize it in three or four sentences, with no opinions and nothing that isn't in the article.'",
+      "lookFor": "Central idea, for example: after Rosa Parks's arrest, Black residents of Montgomery boycotted the segregated buses for 381 days, and together with a court case the boycott ended bus segregation and helped start the civil rights movement. The summary keeps the arrest, the boycott and how it held, the court ruling and why it mattered, in your child's own words, with no opinion words such as brave or unfair and no outside facts.",
+      "ifNotYet": "Go back to unit R03, lesson 2 (Central ideas and an objective summary of a source). Play Summary Squeeze with a page of a history book, and cross out any opinion word or outside fact in the summary.",
+      "standards": [
+        "RH.6-8.2"
+      ]
+    },
+    {
+      "id": "g6-ready-142",
+      "prompt": "'Using From the street to the Supreme Court, list the steps that took the bus case from a lawsuit to the buses being integrated. Which words show the order?'",
+      "lookFor": "A lawyer filed a lawsuit in federal court (February 1956); three federal judges ruled 2 to 1 that bus segregation broke the Constitution (June); the city appealed to the Supreme Court; the Supreme Court agreed with the judges (November 13); the order reached Montgomery (December 20) and Black riders sat where they chose the next morning. Signal words: In February, In June, Next, On November 13, Finally.",
+      "ifNotYet": "Go back to unit R03, lesson 3 (The steps of how a bill becomes a law). Write the steps of a process from a history text on index cards, shuffle them, and have your child put them in order and quote each one.",
+      "standards": [
+        "RH.6-8.3"
+      ]
+    },
+    {
+      "id": "g6-ready-143",
+      "prompt": "'What do segregated, boycott and appealed mean in the article? Show the words that helped you.'",
+      "lookFor": "Segregated: Black and white riders kept apart by law (\"which means Black and white riders were kept apart by law\"). Boycott: a protest in which people refuse to buy or use something (the definition right after the word). Appealed: asked a higher court to overturn a ruling (\"asking the United States Supreme Court to overturn the ruling\").",
+      "ifNotYet": "Go back to unit R03, lesson 3 (The steps of how a bill becomes a law) and lesson 4 (How a history text is organized). For each new history word, reread the whole sentence and look for its meaning right after a comma, a dash or the words which means.",
+      "standards": [
+        "RH.6-8.4"
+      ]
+    },
+    {
+      "id": "g6-ready-144",
+      "prompt": "'How is the section 381 days organized: in time order, by comparison or by cause and effect? And how is From the street to the Supreme Court organized? Name a signal word for each.'",
+      "lookFor": "381 days: mostly cause and effect (\"Because so many riders stayed away, the bus company lost most of its passengers\"; the city's actions and the boycott holding). From the street to the Supreme Court: time order (In February, In June, Next, Finally).",
+      "ifNotYet": "Go back to unit R03, lesson 4 (How a history text is organized). Play Shape Shout with paragraphs from a history book, naming the signal word each time.",
+      "standards": [
+        "RH.6-8.5"
+      ]
+    },
+    {
+      "id": "g6-ready-145",
+      "prompt": "Read the newspaper column together. 'What are the writer's point of view and purpose? Name three loaded words or phrases, and two facts from the article the column leaves out.'",
+      "lookFor": "The writer is against the boycott and wants readers to blame its leaders and want it to end. Loaded words: outside agitators, troublemakers, foolish, dangerous, faithfully, good citizens, peaceful. Left out: that the buses were segregated by law, that Black riders could be ordered to give up their seats, that most riders were Black, and that the city ticketed carpool drivers and arrested leaders while King's house was bombed.",
+      "ifNotYet": "Go back to unit R03, lesson 5 (Loaded words, left-out facts and reasoned judgment). Play Spin It, then list which facts each of two accounts of an event includes and leaves out.",
+      "standards": [
+        "RH.6-8.6"
+      ]
+    },
+    {
+      "id": "g6-ready-146",
+      "prompt": "Look at the timeline. 'About how long after the boycott began did the federal judges rule? And how does the timeline help you check the article's claim that the boycott lasted 381 days?'",
+      "lookFor": "About six months (December 1955 to June 1956). The timeline runs from December 5, 1955 to December 21, 1956, a little over a year: about 365 days plus about 16 more, which is close to 381.",
+      "ifNotYet": "Go back to unit R03, lesson 6 (Reading a map with a history text). Play Where Am I, Captain? with a timeline or table from your child's history book, answering each question with the visual and the words together.",
+      "standards": [
+        "RH.6-8.7"
+      ]
+    },
+    {
+      "id": "g6-ready-147",
+      "prompt": "'Fact, opinion or reasoned judgment? (a) On November 13, 1956, the Supreme Court agreed with the judges. (b) The boycott leaders should go home and let Montgomery be. (c) Since many of the protests of the next ten years used the same methods, the Montgomery boycott is often seen as one of the beginnings of the civil rights movement.'",
+      "lookFor": "(a) fact: it can be checked in records. (b) opinion: what someone thinks should happen, with no reasons given. (c) reasoned judgment: a conclusion, with its reason given (the later protests used the same methods).",
+      "ifNotYet": "Go back to unit R03, lesson 5 (Loaded words, left-out facts and reasoned judgment). Sort sentences from a history article into fact, opinion and reasoned judgment, asking 'Could someone check it? Are reasons shown?'",
+      "standards": [
+        "RH.6-8.8"
+      ]
+    },
+    {
+      "id": "g6-ready-148",
+      "prompt": "'How does the walker's diary relate to the article? Where do they agree, and what does each one add?'",
+      "lookFor": "They agree that people walked long distances, that carpools gave rides and that the buses were nearly empty. The diary adds what it felt like for one person (sore feet, a driver who took no money, an employer's pressure). The article adds the whole story: why the boycott started, how long it lasted, the court case and why it mattered.",
+      "ifNotYet": "Go back to unit R03, lesson 1 (Primary and secondary sources) and lesson 7 (Reading history on your own). Set a primary source beside an article about it and fill in a T-chart: where they agree, and what each adds.",
+      "standards": [
+        "RH.6-8.9"
+      ]
+    },
+    {
+      "id": "g6-ready-149",
+      "prompt": "Your child reads One evening on a bus and A boycott begins aloud on their own, then explains them without looking back. Then look at their History reading log together. 'What have you read since the unit ended, and what was the toughest part?'",
+      "lookFor": "Reads both sections with no more than two or three words of help, and explains Parks's arrest, the leaflets, the empty buses on December 5 and the new group that chose King. The log shows history reading on their own, about three times a week, with a central idea for each entry.",
+      "ifNotYet": "Go back to unit R03, lesson 2 (Central ideas and an objective summary of a source) and lesson 7 (Reading history on your own). Keep the History reading log going three days a week with the read-alone routine card, choosing books that feel just right.",
+      "standards": [
+        "RH.6-8.10"
+      ]
+    },
+    {
+      "id": "g6-ready-150",
+      "prompt": "'Compare how the newspaper column and the walker's diary describe the boycott. Use the article to decide which one gives a truer picture of the boycotters, and why.'",
+      "lookFor": "The column calls the boycotters troublemakers stirred up by outsiders and leaves out the segregation laws; the diary shows a local worker walking miles by choice. The article agrees with the diary (local leaders such as Robinson and Parks, people walking, carpools), so the diary gives the truer picture; the column's loaded words show its purpose.",
+      "ifNotYet": "Go back to unit R03, lesson 5 (Loaded words, left-out facts and reasoned judgment) and lesson 7 (Reading history on your own). Read two accounts of the same event, mark loaded words and missing facts in each, then check them against a third source.",
+      "standards": [
+        "RH.6-8.6",
+        "RH.6-8.9"
+      ]
+    },
+    {
+      "id": "g6-ready-151",
+      "prompt": "'Using the timeline and the article, summarize in three sentences how the bus boycott ended, with at least one date from the timeline.'",
+      "lookFor": "For example: Black riders stayed off the buses for 381 days while a lawsuit went through the courts. In June 1956 federal judges ruled bus segregation unconstitutional, and on November 13, 1956 the Supreme Court agreed. On December 21, 1956, the buses were integrated and the boycott ended. Objective, with a date from the timeline.",
+      "ifNotYet": "Go back to unit R03, lesson 2 (Central ideas and an objective summary of a source) and lesson 6 (Reading a map with a history text). Summarize a history article that has a timeline, a map or a table, putting one fact from the visual in the summary.",
+      "standards": [
+        "RH.6-8.7",
+        "RH.6-8.2"
+      ]
+    }
+  ]
+}

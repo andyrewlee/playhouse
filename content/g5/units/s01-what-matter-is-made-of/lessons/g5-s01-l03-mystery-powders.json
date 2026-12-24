@@ -1,0 +1,171 @@
+{
+  "id": "g5-s01-l03",
+  "order": 3,
+  "title": "Mystery powders",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["5-PS1-3"],
+  "objective": "Your child tests four labeled white powders, records their properties in a table, measures how much dissolves, and uses the evidence to name two mystery powders.",
+  "objectiveChild": "I can use tests and measurements to find out what something is made of.",
+  "durationMin": 36,
+  "sessions": 3,
+  "materials": [
+    "Salt, white sugar, baking soda and cornstarch",
+    "6 small cups for the powders, 8 small clear cups or a muffin tin for tests",
+    "Vinegar and water",
+    "Measuring spoons",
+    "A dark plate",
+    "A magnifying glass, or a phone camera zoomed in",
+    "Coins for the game",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {
+      "word": "property",
+      "meaning": "Something about a material that you can observe or measure, such as color, hardness or whether it dissolves."
+    },
+    { "word": "substance", "meaning": "One kind of material, such as salt or water." },
+    { "word": "dissolve", "meaning": "To spread out in a liquid as particles too small to see." },
+    { "word": "evidence", "meaning": "What you saw or measured that backs up your answer." }
+  ],
+  "prerequisites": ["g5-s01-l02"],
+  "checks": [
+    {
+      "id": "g5-s01-l03-c1",
+      "prompt": "Hand your child a cup of baking soda with no label, water and vinegar. Say: 'Find out whether this is baking soda, salt or cornstarch. Tell me what each test proves.'",
+      "lookFor": "Names baking soda, because it fizzes in vinegar and salt and cornstarch don't, and can say what one of the tests rules out.",
+      "ifNotYet": "Go back to two labeled powders. Test both side by side, say 'It can't be ___ because ___', then try one mystery cup.",
+      "standards": ["5-PS1-3"],
+      "milestone": "Identifies a material from its properties."
+    },
+    {
+      "id": "g5-s01-l03-c2",
+      "prompt": "Say: 'Salt and sugar look alike and both dissolve. What could you measure to tell them apart? What must you keep the same?'",
+      "lookFor": "How much of each dissolves in the same amount of water, stirred for the same time.",
+      "ifNotYet": "Stir 2 teaspoons of each into 1 tablespoon of water again. Look at the bottom of both cups and ask what the difference tells you.",
+      "standards": ["5-PS1-3"],
+      "milestone": "Identifies a material from its properties."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-s01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Mystery powders",
+        "instructions_parent": "Put the table away first. In question 8, any safe plan works if it says what each result would mean.",
+        "items": [
+          { "type": "problem", "text": "What is a property? Give two examples.", "answer": "lines", "lines": 2 },
+          {
+            "type": "choice",
+            "text": "Two white powders both dissolve in water. One fizzes in vinegar and the other doesn't. Which is baking soda?",
+            "choices": ["the one that fizzes", "the one that doesn't", "you can't tell"]
+          },
+          {
+            "type": "choice",
+            "text": "Water turns milky when you stir in a powder, and later the powder sinks to the bottom. Is it sugar, salt or cornstarch?",
+            "choices": ["sugar", "salt", "cornstarch"]
+          },
+          {
+            "type": "problem",
+            "text": "Salt and sugar both dissolve. What could you measure to tell them apart?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Why did you test the labeled powders before you tested X and Y?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Steel is gray and stiff, and a magnet pulls it. Copper is reddish, bends easily, and a magnet doesn't pull it. Aluminum is gray, bends easily, and a magnet doesn't pull it. A mystery metal is gray, a magnet doesn't pull it, and it bends easily. Which one is it, and how do you know?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Gus says, \"My rock is heavy, so it must be gold.\" Why isn't that enough? Name a better test.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "You find two clear liquids in unlabeled cups. One is water and one is vinegar. Plan a safe way to tell which is which, without tasting or drinking.",
+            "answer": "lines",
+            "lines": 3
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "You can find out what something is without a label. You need its properties.",
+        "show": [{"text": "look"}, {"text": "feel"}, {"text": "test"}]
+      },
+      {
+        "type": "choose",
+        "say": "A white powder fizzes in vinegar. Which could it be?",
+        "options": [{"text": "salt"}, {"text": "sugar"}, {"text": "baking soda"}],
+        "answer": 2,
+        "hints": ["Which one puffs up a cake?", "Salt and sugar just sit in vinegar or dissolve. One powder makes gas."]
+      },
+      {
+        "type": "choose",
+        "say": "A white powder makes water milky and then sinks. Which is it?",
+        "options": [{"text": "cornstarch"}, {"text": "sugar"}, {"text": "salt"}],
+        "answer": 0,
+        "hints": ["Which ones make clear water?", "Salt and sugar dissolve. This one doesn't."]
+      },
+      {
+        "type": "sort",
+        "say": "Does it help tell you what something is made of?",
+        "bins": [{"text": "Property that helps"}, {"text": "Doesn't help"}],
+        "items": [
+          { "text": "a magnet pulls it", "bin": 0 },
+          { "text": "there are two cups of it", "bin": 1 },
+          { "text": "it dissolves in water", "bin": 0 },
+          { "text": "it is in a jar", "bin": 1 }
+        ],
+        "hints": [
+          "Would it be true of a tiny bit and a giant pile?",
+          "The amount and the container can be anything. What it does in a test can't."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A powder does not fizz in vinegar. What do you know for sure?",
+        "options": [{"text": "It is salt"}, {"text": "It isn't baking soda"}, {"text": "The test failed"}],
+        "answer": 1,
+        "hints": ["What would baking soda have done?", "No fizz crosses one powder off. It doesn't pick the winner."]
+      },
+      {
+        "type": "choose",
+        "say": "You want to know which dissolves more, salt or sugar. What must be the same?",
+        "options": [{"text": "the amount of water"}, {"text": "the color of the cups"}, {"text": "nothing"}],
+        "answer": 0,
+        "hints": ["What if one cup had a gallon of water?", "More water takes in more powder, so the water has to match."]
+      },
+      {
+        "type": "choose",
+        "say": "How could you tell gold from fool's gold?",
+        "options": [
+          { "text": "See which is shinier" },
+          { "text": "See which is bigger" },
+          { "text": "Tap it: gold flattens and fool's gold shatters" }
+        ],
+        "answer": 2,
+        "hints": ["Which clue could both of them have?", "Look for something gold does and the other can't."]
+      },
+      {
+        "type": "done",
+        "say": "You can name it without a label!",
+        "offscreen": "Find two things at home that look alike. What safe test would tell them apart?"
+      }
+    ]
+  }
+}

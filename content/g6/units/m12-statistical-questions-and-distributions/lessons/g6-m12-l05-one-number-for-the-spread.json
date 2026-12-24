@@ -1,0 +1,160 @@
+{
+  "id": "g6-m12-l05",
+  "order": 5,
+  "title": "One number for the spread",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.SP.A.3", "MP7"],
+  "objective": "Your child learns that a measure of variation describes how the values vary with one number, while a measure of center sums them up with one number. They find the range (the greatest value minus the least) and see that two data sets with the same mean can vary very differently: points of 9, 10, 10, 10, 11 and 2, 6, 10, 14, 18 both have a mean of 10, but ranges of 2 and 16. They also see that one outlier can make the range misleading, which is why the next unit adds other measures of variation.",
+  "objectiveChild": "I can find the range of a data set and explain how a measure of variation is different from a measure of center.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A pair of socks rolled into a ball",
+    "Masking tape",
+    "A tape measure",
+    "A long strip of paper for a number line",
+    "About 10 pennies and 10 dimes",
+    "Index cards",
+    "Paper and a pencil",
+    "A calculator"
+  ],
+  "vocabulary": [
+    {"word": "measure of variation", "meaning": "One number that describes how much the values in a data set vary, or how spread out they are."},
+    {"word": "range", "meaning": "The greatest value minus the least value. It tells how wide the whole data set is."},
+    {"word": "consistent", "meaning": "Staying about the same each time. Data with little variation is consistent."},
+    {"word": "measure of center", "meaning": "One number that sums up all the values by telling what is typical, such as the mean or the median."}
+  ],
+  "prerequisites": ["g6-m12-l04"],
+  "checks": [
+    {
+      "id": "g6-m12-l05-c1",
+      "prompt": "Say: 'Ava scored 9, 10, 10, 10 and 11 points in five games. Ben scored 2, 6, 10, 14 and 18. Both have a mean of 10. Find the range of each. Who is the more consistent scorer?'",
+      "lookFor": "Ava's range is 11 - 9 = 2 and Ben's range is 18 - 2 = 16. Ava is more consistent: same mean, but much less variation.",
+      "ifNotYet": "Plot both players on one number line in two colors. Ask 'Which player's dots are close together? Which are spread out?' Then find each range by subtracting the least from the greatest. Compare one pair of players a day for a week.",
+      "standards": ["6.SP.A.3"],
+      "milestone": "Both ranges right and a reason that uses variation, not the mean."
+    },
+    {
+      "id": "g6-m12-l05-c2",
+      "prompt": "Say: 'A weather report for one week says: the mean high temperature was 70 degrees, and the range was 36 degrees. Which number is a measure of center and which is a measure of variation? What does each one tell you?'",
+      "lookFor": "70 degrees is the measure of center: it sums up all the week's highs with one typical value. 36 degrees is the measure of variation: the highs were spread over 36 degrees from the coldest to the warmest day, so the week varied a lot.",
+      "ifNotYet": "Ask 'Which number tells what a typical day was like? Which one tells how different the days were from each other?' Sort cards of statements into center and variation for a week.",
+      "standards": ["6.SP.A.3", "MP7"],
+      "milestone": "Names both correctly and explains what each one describes."
+    },
+    {
+      "id": "g6-m12-l05-c3",
+      "prompt": "Write 10, 11, 11, 12, 12, 13, 40. Say: 'Find the range. Does it describe how much most of these values vary? Why or why not?'",
+      "lookFor": "The range is 40 - 10 = 30. It is misleading: six of the seven values are from 10 to 13, a range of only 3. One outlier, 40, makes the data look much more spread out than it is.",
+      "ifNotYet": "Plot the values on a number line and cover the 40 with a finger. Ask 'What is the range without it?' Then uncover it. Find the range with and without an outlier once a day for a week.",
+      "standards": ["6.SP.A.3"],
+      "milestone": "Finds the range and explains the effect of the outlier."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m12-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "One number for the spread",
+        "instructions_parent": "Your child shows the subtraction for every range. For problem 5 they can count on the number line, and for problems 3 and 9 they fill in the table.",
+        "items": [
+          {"type": "problem", "text": "Ngozi's family got 4, 9, 2, 7 and 5 pieces of mail on five days. Find the range.", "answer": "box"},
+          {"type": "problem", "text": "Find the range of 15, 15, 15, 15. What does that range tell you?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Hamid's bean plants grew 12, 13, 13, 14 and 13 cm. Zoe's bean plants grew 8, 18, 13, 10 and 16 cm. Find the mean and the range of each gardener's plants.", "answer": "none", "work": 0.6, "visual": {"kind": "table", "rows": [["Gardener", "Mean", "Range"], ["Hamid", "", ""], ["Zoe", "", ""]], "min_cell": 1.1}},
+          {"type": "problem", "text": "Whose plants in problem 3 grew more evenly? How do you know?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The morning temperatures on five winter days in Fargo were −3, 2, 5, 8 and 1 degrees. Find the range.", "answer": "box", "visual": {"kind": "number-line", "from": -4, "to": 10, "step": 1}},
+          {"type": "problem", "text": "The cheapest bike helmet at a store costs $25, and the helmet prices have a range of $10. How much does the most expensive helmet cost?", "answer": "box"},
+          {"type": "problem", "text": "To decide whether Tavita or Marco is the more consistent bowler, would you compare their means or their ranges? Why?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Find the range of 20, 21, 22, 22, 23, 50. Is it a good description of how much these values vary? Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Make two data sets of 5 values, both with a mean of 6, one with a range of 2 and one with a range of 8.", "answer": "none", "visual": {"kind": "table", "rows": [["", "Value 1", "Value 2", "Value 3", "Value 4", "Value 5"], ["Range 2", "", "", "", "", ""], ["Range 8", "", "", "", "", ""]], "min_cell": 0.75}},
+          {"type": "problem", "text": "Say whether each is a measure of center or of variation: (a) the mean high was 70 degrees; (b) the range was 36 degrees; (c) the median was 10 points; (d) the greatest value minus the least value.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "A measure of center tells what is typical. A measure of variation tells how much the values vary. The range is the greatest value minus the least.", "show": [{"text": "Center: mean, median"}, {"text": "Variation: range = greatest - least"}]},
+      {
+        "type": "equation",
+        "say": "Ben's greatest score was 18 points and the least was 2 points. Subtract to find the range.",
+        "a": 18,
+        "b": 2,
+        "op": "-",
+        "options": [12, 16, 20],
+        "answer": 16,
+        "hints": [
+          "The range is the greatest value take away the least value. Which number do you start with?",
+          "Count up from the least score to the greatest score. How far is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ava scored 9, 10, 10, 10, 11 points. Ben scored 2, 6, 10, 14, 18. Both means are 10. Who is the more consistent scorer?",
+        "options": [{"text": "Ben, because Ben's best game was higher"}, {"text": "Ava, because Ava's scores have a much smaller range"}, {"text": "They are the same, because the means are the same"}],
+        "answer": 1,
+        "hints": [
+          "Consistent means about the same every game. Whose scores stay close together?",
+          "The means match, so look at the variation. Find each player's greatest minus least. Which range is smaller?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is each one a measure of center or a measure of variation?",
+        "bins": [{"text": "Measure of center"}, {"text": "Measure of variation"}],
+        "items": [
+          {"text": "Mean", "bin": 0},
+          {"text": "Median", "bin": 0},
+          {"text": "Range", "bin": 1},
+          {"text": "The greatest value minus the least value", "bin": 1},
+          {"text": "The middle value in order", "bin": 0},
+          {"text": "How wide the whole data set is", "bin": 1}
+        ],
+        "hints": [
+          "Does it tell you what is typical, or how much the values differ from each other?",
+          "The mean and the median both find one typical value. Anything about how far apart the values are is variation."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "One week's high temperatures in a town were 52, 60, 70, 75, 80, 88 and 65 degrees. Which statement describes variation?",
+        "options": [{"text": "The mean high was 70 degrees."}, {"text": "The high was 75 degrees on one day."}, {"text": "The highs went from 52 to 88 degrees, a range of 36 degrees."}],
+        "answer": 2,
+        "hints": [
+          "Variation is about how much the values differ. Which statement uses more than one day's temperature to show that?",
+          "One statement gives a typical value and one gives a single day. Which one tells how spread out the week was?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "In another town, the week's warmest high was 72 degrees and the coldest high was 68 degrees. What is the range?",
+        "a": 72,
+        "b": 68,
+        "op": "-",
+        "options": [2, 4, 6],
+        "answer": 4,
+        "hints": [
+          "Which is the greatest value and which is the least?",
+          "Count up from the coldest high to the warmest high. How many degrees is that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The data 10, 11, 11, 12, 12, 13, 40 has a range of 30. Why can that range be misleading?",
+        "options": [{"text": "One outlier makes the data look far more spread out than most of the values are."}, {"text": "The range should always be smaller than the mean."}, {"text": "The range only works with an even number of values."}],
+        "answer": 0,
+        "hints": [
+          "Look at the values from 10 to 13. How spread out are they?",
+          "The range uses only the greatest and least values. Is the greatest value like the others?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found ranges and told measures of center from measures of variation.",
+        "offscreen": "Check the weather forecast for the next five days. Find the mean high and the range of the highs."
+      }
+    ]
+  }
+}

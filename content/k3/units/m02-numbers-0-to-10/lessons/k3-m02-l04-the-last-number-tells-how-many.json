@@ -1,0 +1,194 @@
+{
+  "id": "k3-m02-l04",
+  "order": 4,
+  "title": "The last number tells how many",
+  "strand": "math",
+  "domain": "Math",
+  "week": 5,
+  "standards": ["K.CC.B.4.b"],
+  "objective": "After counting a group, your child answers 'How many?' with the last number said, without recounting. They also know the total does not change when the same objects are moved into a new arrangement or counted in a different order (starting from the other end, or from the middle), and can predict this before checking.",
+  "objectiveChild": "I can tell how many by the last number I count, and I know it stays the same if I count a different way.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "10 toy cars of different colors (or 10 different small toys)",
+    "A shoebox to be the garage",
+    "A teddy bear or other stuffed animal",
+    "Number cards 0 to 20 (use 1 to 10)",
+    "A cloth or dish towel",
+    "12 buttons or coins for points"
+  ],
+  "manipulatives": ["k3-pr-number-cards-0-20", "k3-pr-ten-frame"],
+  "vocabulary": [
+    {"word": "how many", "meaning": "The number that tells all of them together."},
+    {"word": "in all", "meaning": "Counting every one of them together."},
+    {"word": "the same", "meaning": "Not more and not fewer. Just as many."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m02-l04-c1",
+      "prompt": "Your child counts 6 blocks. 'How many blocks?'",
+      "lookFor": "6, without recounting",
+      "ifNotYet": "Play Count and Cover each day for 2 to 3 more days with 5 to 7 objects; then go on. This idea gets practice in every later counting lesson.",
+      "standards": ["K.CC.B.4.b"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction; item 2 must be answered by reasoning, not by recounting."
+    },
+    {
+      "id": "k3-m02-l04-c2",
+      "prompt": "Spread the 6 blocks out wide. 'How many now?' (before counting)",
+      "lookFor": "6; nothing was added or taken away",
+      "ifNotYet": "Play Count and Cover each day for 2 to 3 more days with 5 to 7 objects; then go on. This idea gets practice in every later counting lesson.",
+      "standards": ["K.CC.B.4.b"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction; item 2 must be answered by reasoning, not by recounting."
+    },
+    {
+      "id": "k3-m02-l04-c3",
+      "prompt": "'If you count them from the other end, how many will there be?'",
+      "lookFor": "6",
+      "ifNotYet": "Play Count and Cover each day for 2 to 3 more days with 5 to 7 objects; then go on. This idea gets practice in every later counting lesson.",
+      "standards": ["K.CC.B.4.b"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction; item 2 must be answered by reasoning, not by recounting."
+    },
+    {
+      "id": "k3-m02-l04-c4",
+      "prompt": "Put 9 toys in a circle. 'How many?'",
+      "lookFor": "9",
+      "ifNotYet": "Play Count and Cover each day for 2 to 3 more days with 5 to 7 objects; then go on. This idea gets practice in every later counting lesson.",
+      "standards": ["K.CC.B.4.b"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction; item 2 must be answered by reasoning, not by recounting."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The Last Number Tells How Many",
+        "instructions_parent": "Read each line to your child. For each group, they count (crossing off each picture), then circle or write how many. Ask 'How many?' after each one and let them answer without recounting. For the drawing boxes, read the prompt and they draw; you can write the number they tell you.",
+        "items": [
+          {"type": "count-circle", "picture": "turtle", "count": 6, "choices": [5, 6, 7]},
+          {"type": "count-write", "picture": "car", "count": 8},
+          {"type": "count-write", "picture": "flower", "count": 10},
+          {"type": "count-circle", "picture": "bee", "count": 9, "choices": [8, 9, 10]},
+          {"type": "draw-box", "prompt": "Draw 5 balls in a line. How many?", "lines": 1},
+          {
+            "type": "draw-box",
+            "prompt": "Now draw 5 balls all spread out. How many now?",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-number-cards-0-20", "k3-pr-ten-frame"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Listen to Bear count. Tap the answer. Bear counted the frogs: 1, 2, 3, 4, 5, 6. How many frogs are there?",
+        "options": [{"numeral": 1}, {"numeral": 6}, {"numeral": 7}],
+        "answer": 1,
+        "hints": [
+          "Listen to Bear again. Did Bear add any or take any away?",
+          "What was the last number Bear said? Does moving them change that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Bear counted 5 cars from left to right and got 5. Now Bear counts from right to left. How many cars will there be?",
+        "options": [{"numeral": 4}, {"numeral": 5}, {"numeral": 6}],
+        "answer": 1,
+        "hints": [
+          "Listen to Bear again. Did Bear add any or take any away?",
+          "What was the last number Bear said? Does moving them change that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Bear had 7 blocks in a line and spread them out wide. How many blocks now?",
+        "options": [{"numeral": 7}, {"numeral": 8}, {"text": "More than before"}],
+        "answer": 0,
+        "hints": [
+          "Listen to Bear again. Did Bear add any or take any away?",
+          "What was the last number Bear said? Does moving them change that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Bear counted the stars: 1, 2, 3, 4, 5, 6, 7, 8, 9. How many stars?",
+        "options": [{"numeral": 8}, {"numeral": 10}, {"numeral": 9}],
+        "answer": 2,
+        "hints": [
+          "Listen to Bear again. Did Bear add any or take any away?",
+          "What was the last number Bear said? Does moving them change that?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count them. How many in all?",
+        "picture": "turtle",
+        "count": 7,
+        "options": [6, 7, 8],
+        "answer": 7,
+        "arrangement": "line",
+        "hints": [
+          "Start at the first one on the left. Touch each one once as you count. Did you skip any?",
+          "Count again slowly and stop on the last one. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count them. How many in all?",
+        "picture": "turtle",
+        "count": 7,
+        "options": [6, 7, 8],
+        "answer": 7,
+        "arrangement": "circle",
+        "hints": [
+          "Pick one to start on and remember it. Where will you stop?",
+          "Count around until you get back to your first one. What was the last number you said?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count them. How many in all?",
+        "picture": "turtle",
+        "count": 7,
+        "options": [6, 7, 8],
+        "answer": 7,
+        "arrangement": "scatter",
+        "hints": [
+          "Touch each one once. Count the ones on this side first. How many so far?",
+          "Now count the rest, one touch for each. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count them. How many in all?",
+        "picture": "bee",
+        "count": 9,
+        "options": [8, 9, 10],
+        "answer": 9,
+        "arrangement": "array",
+        "columns": 3,
+        "hints": [
+          "Count one row at a time, like reading a book. How many are in the top row?",
+          "Keep counting into the next row. What number do you say on the very last one?"
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Count and tell me how many! Count 6 toys. Then mix them up. Tell me how many there are now and why."
+      },
+      {
+        "type": "say-aloud",
+        "say": "Count your fingers starting with your thumb, then starting with your little finger. What did you find?"
+      },
+      {"type": "say-aloud", "say": "Tell me the counting secret."},
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Count and Cover: Your child counts a group. You cover it. 'How many under the towel?' Then you move them under the towel (they can hear them shuffle). 'How many now?' Lift to check."
+      }
+    ]
+  }
+}

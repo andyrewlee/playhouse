@@ -1,0 +1,117 @@
+{
+  "id": "g8-h02-l04",
+  "order": 4,
+  "title": "Reconstruction",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.His.2.6-8", "D2.His.16.6-8"],
+  "objective": "Your child sorts events from 1865 to 1908 into change, continuity or both, and graphs how the vote was taken away in Louisiana. They organize evidence into an argument about whether Reconstruction failed or was broken.",
+  "objectiveChild": "I can say what changed and what didn't after the Civil War, and build an argument about it with evidence.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "About 25 slips of paper or cards",
+    "Graph paper, a ruler and two colored pencils",
+    "Four sheets of paper",
+    "A timer",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "Reconstruction", "meaning": "The years after the Civil War, 1865 to about 1877, when the country fought over what freedom would mean." },
+    { "word": "continuity", "meaning": "Something that carries on from one time to the next." },
+    { "word": "sharecropping", "meaning": "Farming someone else's land in return for a share of the crop." },
+    { "word": "disfranchise", "meaning": "To take away the right to vote." },
+    { "word": "enforce", "meaning": "To make sure that a law is really obeyed." }
+  ],
+  "prerequisites": ["g8-h02-l03"],
+  "checks": [
+    {
+      "id": "g8-h02-l04-c1",
+      "prompt": "Say: 'A freed family in 1875 can marry, vote and send children to school. They farm land owned by the man who used to enslave them. What is change here, and what is continuity?'",
+      "lookFor": "Change: marriage, voting, school, no one can sell them. Continuity: his land, his power over their living, poverty. May say that some things are both.",
+      "ifNotYet": "Pick one day in the family's life, in 1860 and in 1875, and list what is different and what is the same.",
+      "standards": ["D2.His.2.6-8"],
+      "milestone": "Sorts change from continuity and builds an argument with evidence."
+    },
+    {
+      "id": "g8-h02-l04-c2",
+      "prompt": "Say: 'Convince me in one minute that Reconstruction was more than a failure. Use three pieces of evidence, in an order that works, and deal with the best point against you.'",
+      "lookFor": "A clear claim, three facts linked to it, and a fair answer to the violence or the loss of the vote.",
+      "ifNotYet": "Go back to the four sheets. Choose one piece of evidence a day and finish the sentence 'and that shows...'",
+      "standards": ["D2.His.16.6-8"],
+      "milestone": "Sorts change from continuity and builds an argument with evidence."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-h02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Reconstruction",
+        "instructions_parent": "Notes away. In 5 the shape and the labels matter, not exact years. In 7 either side can be argued well; look for evidence, order and a fair answer.",
+        "items": [
+          { "type": "problem", "text": "What did the Thirteenth, Fourteenth and Fifteenth Amendments do? One phrase for each.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "What did the men on Edisto Island say they needed, besides being free?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What is sharecropping? Why did many families stay poor in it?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Sort these into change and continuity, and explain one of them: legal marriage for freed people, working on a former enslaver's land, Black men in Congress, violence to control Black people.", "answer": "lines", "lines": 4 },
+          { "type": "problem", "text": "Draw a line graph shape, without numbers, for Black voting in the South from 1865 to 1905. Label what pushed it up and what pulled it down.", "answer": "space", "space": 1.6 },
+          { "type": "problem", "text": "How could states take the vote away while the Fifteenth Amendment was still in force?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "\"Reconstruction failed.\" Write a short argument for or against that sentence, with two pieces of evidence and one point from the other side.", "answer": "lines", "lines": 6 },
+          { "type": "problem", "text": "A city passes a law that all buildings must have ramps. Ten years later few do. What else would the law have needed? Which part of this lesson does it remind you of?", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "The war was over. Now the country had to decide what freedom meant.", "show": [{ "text": "change" }, { "text": "continuity" }] },
+      {
+        "type": "sort",
+        "say": "After 1865, was this a change, or did it carry on from before?",
+        "bins": [{ "text": "Change" }, { "text": "Carried on" }],
+        "items": [
+          { "text": "Black men serve in Congress", "bin": 0 },
+          { "text": "former enslavers own most of the land", "bin": 1 },
+          { "text": "freed people marry legally", "bin": 0 },
+          { "text": "violence is used to control Black people", "bin": 1 }
+        ],
+        "hints": ["Did it happen before the war too?", "New rights are change. Old power in the same hands is continuity."]
+      },
+      {
+        "type": "choose",
+        "say": "Which amendment ended slavery?",
+        "options": [{ "text": "the First" }, { "text": "the Fifteenth" }, { "text": "the Thirteenth" }],
+        "answer": 2,
+        "hints": ["Three came after the war, in number order. Which had to come first?", "Freedom first, then citizenship, then the vote."]
+      },
+      {
+        "type": "choose",
+        "say": "Freed families asked the government for land. Why did land matter so much?",
+        "options": [{ "text": "Without it they had to work for the people who used to own it all" }, { "text": "They wanted to live far from towns" }, { "text": "Land was needed to get married" }],
+        "answer": 0,
+        "hints": ["In a farming country, how did most people earn a living?", "If you own no land, whom do you depend on?"]
+      },
+      {
+        "type": "choose",
+        "say": "A state makes voters pass a reading test, and white officials decide who passes. What happens?",
+        "options": [{ "text": "Everyone learns to read" }, { "text": "Black citizens are kept from voting" }, { "text": "The Fifteenth Amendment is removed" }],
+        "answer": 1,
+        "hints": ["Who gets to say whether you passed?", "In Louisiana, Black voters fell from about 130,000 to about 5,000 in four years."]
+      },
+      {
+        "type": "choose",
+        "say": "You claim that Reconstruction left something lasting. Which is the best evidence?",
+        "options": [{ "text": "It lasted twelve years" }, { "text": "Some people disliked it" }, { "text": "Its amendments were used by the civil rights movement" }],
+        "answer": 2,
+        "hints": ["Which one shows an effect long afterward?", "Good evidence fits the claim. The claim is about something that lasted."]
+      },
+      {
+        "type": "order",
+        "say": "Put the parts of a strong argument in order.",
+        "items": [{ "text": "Say your claim" }, { "text": "Give your evidence" }, { "text": "Explain what it shows" }, { "text": "Answer the other side" }],
+        "hints": ["What does your reader need to know first?", "Evidence needs an explanation right after it."]
+      },
+      { "type": "done", "say": "You can tell a broken promise from a bad idea.", "offscreen": "Name one promise in your town that someone keeps every day. Who?" }
+    ]
+  }
+}

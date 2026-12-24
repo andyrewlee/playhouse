@@ -1,0 +1,118 @@
+{
+  "id": "g3-s04-l04",
+  "order": 4,
+  "title": "Build it to stand the storm",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["3-ESS3-1", "3-5-ETS1-2"],
+  "objective": "Your child sets goals and limits for a house that must stand up to wind, designs two different houses from index cards, and tests both in the same way. They compare how well each fits the goals, then change one thing to make the better one stronger.",
+  "objectiveChild": "I can come up with more than one design for a windy place and compare how well each one works.",
+  "durationMin": 37,
+  "sessions": 3,
+  "materials": [
+    "About 30 index cards",
+    "Tape and scissors",
+    "8 drinking straws",
+    "Coins and a small toy person",
+    "A stiff piece of cardboard the size of a large book",
+    "A ruler and a clock",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "criteria", "meaning": "What a good design must do." },
+    { "word": "limits", "meaning": "What you have to work with, such as materials, time and money." },
+    { "word": "design", "meaning": "A plan for something you are going to make." },
+    { "word": "compare", "meaning": "To look at how things are alike and different." }
+  ],
+  "prerequisites": ["g3-s04-l03", "g3-s01-l04"],
+  "checks": [
+    {
+      "id": "g3-s04-l04-c1",
+      "prompt": "Say: 'We need to keep a stack of paper from blowing off a table outside. Give me two different ideas. Then tell me which one fits better, if it has to cost nothing and take one minute.'",
+      "lookFor": "Two ideas that truly differ, such as a stone on top or a box over it, and a choice that goes back to the cost and the time.",
+      "ifNotYet": "Pick one tiny problem a day and take turns giving ideas until there are three, then judge them against one goal and one limit.",
+      "standards": ["3-5-ETS1-2"],
+      "milestone": "Comes up with several solutions and compares how well they fit the goals and limits."
+    },
+    {
+      "id": "g3-s04-l04-c2",
+      "prompt": "Put your child's two houses side by side. Say: 'Which would you rather be inside in a storm? What's your evidence? What is still weak about it?'",
+      "lookFor": "Uses what was seen in the test, such as how many waves it stood or what moved first, and names a weak spot.",
+      "ifNotYet": "Test one house again, slowly, and have your child say what they see at each wave. Then ask again.",
+      "standards": ["3-ESS3-1", "3-5-ETS1-2"],
+      "milestone": "Judges how well a design protects people from a weather hazard."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-s04-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Build it to stand the storm",
+        "instructions_parent": "Clear away the houses and the reports first. Your child works from memory; read a question aloud if that helps. In 5 and 8, look for an answer that goes back to the goals and the limits.",
+        "items": [
+          { "type": "problem", "text": "What are criteria? What are limits?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Wind blows hard over the top of a roof. What can it do to the roof besides pushing it sideways?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Name two things that can help a real house stand up to a hurricane.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why should you come up with more than one idea before you choose?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A tent must stay up in wind and weigh less than 5 pounds. Tent A stayed up for 10 minutes and weighs 9 pounds. Tent B stayed up for 8 minutes and weighs 4 pounds. Tent C blew down in 1 minute and weighs 2 pounds. Which fits the goals best? Explain.", "answer": "lines", "lines": 2, "visual": { "kind": "table", "rows": [["Tent", "Stayed up", "Weight"], ["A", "10 minutes", "9 pounds"], ["B", "8 minutes", "4 pounds"], ["C", "1 minute", "2 pounds"]] } },
+          { "type": "problem", "text": "Draw two different designs for a bus shelter in a very windy place. Under each, write one good point and one weak point.", "answer": "space", "space": 2.4 },
+          { "type": "problem", "text": "Ruby's card house fell over. She changed the roof, the base and the tape, and then it stood. What does she know now? What doesn't she know?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A town in a snowy climate wants a new roof for its school. What must the roof do? Write two criteria and one limit.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Good engineers think of more than one idea. Then they test and compare. Let's try it.", "show": [{ "text": "goals" }, { "text": "ideas" }, { "text": "test" }] },
+      {
+        "type": "sort",
+        "say": "We're building a model house. Is this something it must do, or a limit?",
+        "bins": [{ "text": "It must do this" }, { "text": "A limit" }],
+        "items": [
+          { "text": "stand up in the wind", "bin": 0 },
+          { "text": "use only 6 cards", "bin": 1 },
+          { "text": "keep its roof on", "bin": 0 },
+          { "text": "be done in 7 minutes", "bin": 1 }
+        ],
+        "hints": ["Is it about how good the house is, or about what you're allowed to use?", "Cards and minutes are things you can run out of."]
+      },
+      {
+        "type": "choose",
+        "say": "Strong wind blows over the top of a roof. What can happen?",
+        "options": [{ "text": "The roof gets heavier" }, { "text": "The roof is lifted up" }, { "text": "Nothing, wind only pushes walls" }],
+        "answer": 1,
+        "hints": ["What did the strip of paper do when you blew over it?", "It rose. A roof is pulled the same way."]
+      },
+      {
+        "type": "choose",
+        "say": "The goal is a kite that flies and costs under 3 dollars. Which fits best?",
+        "options": [{ "text": "flies well, costs 2 dollars" }, { "text": "flies very well, costs 9 dollars" }, { "text": "doesn't fly, costs 1 dollar" }],
+        "answer": 0,
+        "hints": ["Check both goals for each kite.", "One is too expensive, and one won't fly."]
+      },
+      {
+        "type": "order",
+        "say": "Put an engineer's steps in order.",
+        "items": [{ "text": "Say what it must do" }, { "text": "Think of several ideas" }, { "text": "Test them the same way" }, { "text": "Improve the best one" }],
+        "hints": ["What do you need to know before you start having ideas?", "You can't improve the best one until you've tested them."]
+      },
+      {
+        "type": "choose",
+        "say": "Two card houses are tested. How can you keep the test fair?",
+        "options": [{ "text": "Blow harder on the one you don't like" }, { "text": "Test them on different days" }, { "text": "Use the same wind from the same distance" }],
+        "answer": 2,
+        "hints": ["What should be different between the two tests?", "Only the house should change. The wind should be the same."]
+      },
+      {
+        "type": "choose",
+        "say": "A house falls down in the first test. What should an engineer do next?",
+        "options": [{ "text": "Give up on the idea" }, { "text": "Find what broke first, and change it" }, { "text": "Change everything at once" }],
+        "answer": 1,
+        "hints": ["What did the test teach you?", "If you change one thing, you'll know whether it helped."]
+      },
+      { "type": "done", "say": "You can design, test and make it better!", "offscreen": "Be a storm inspector. Find something outside that a strong wind could move, and think of two ways to hold it down." }
+    ]
+  }
+}

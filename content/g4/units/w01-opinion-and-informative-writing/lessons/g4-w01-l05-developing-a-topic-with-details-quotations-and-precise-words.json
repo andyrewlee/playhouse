@@ -1,0 +1,163 @@
+{
+  "id": "g4-w01-l05",
+  "order": 5,
+  "title": "Developing a topic with details, quotations and precise words",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.4.2.b", "W.4.2.d"],
+  "objective": "Your child develops each section of an informative piece with facts, definitions, concrete details, quotations and examples. Your child replaces vague words such as stuff, thing and big with precise language and the subject's own vocabulary, explaining each subject word for the reader the first time it appears.",
+  "objectiveChild": "I can teach my reader with facts, definitions, details, quotations and examples, and I can use exact words that experts use.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The two model pieces in this lesson, Leo's first draft and Volcanoes: Windows into Earth, copied or printed in large type",
+    "Three highlighters or colored pencils",
+    "A hidden kitchen tool, such as a whisk or a ladle",
+    "8 index cards",
+    "A marker",
+    "Lined paper",
+    "A pencil",
+    "Your child's fact cards and introduction from lesson 4",
+    "A nonfiction book about your child's topic, if you have one"
+  ],
+  "vocabulary": [
+    {"word": "definition", "meaning": "A sentence that tells what a word means, such as 'Magma is melted rock under the ground.'"},
+    {"word": "concrete detail", "meaning": "An exact detail a reader can picture or measure, such as a number, a size, a color or a name."},
+    {"word": "quotation", "meaning": "The exact words someone said or wrote, inside quotation marks, with the name of who said them."},
+    {"word": "precise", "meaning": "Exact. A precise word says just what you mean, like lava instead of hot stuff."},
+    {"word": "subject vocabulary", "meaning": "The special words experts use for a topic, such as magma, crater and erupt for volcanoes."}
+  ],
+  "prerequisites": ["g4-w01-l04"],
+  "checks": [
+    {
+      "id": "g4-w01-l05-c1",
+      "prompt": "Write this section on paper: 'Sharks. Sharks live in the ocean. Sharks are scary. Sharks have teeth.' Say: 'Develop this section. Take out anything that isn't information, define one word, and add a concrete detail and an example.'",
+      "lookFor": "'Sharks are scary' comes out. A definition (for example 'Sharks are fish, animals that live in water and breathe with gills'), a concrete detail (for example 'A shark's skeleton is made of cartilage, the same bendy material that is in your ears and nose') and an example (for example 'Many sharks lose teeth and grow new ones all their lives'). Check together any detail you aren't sure of.",
+      "ifNotYet": "Ask one question at a time and have your child write each answer as a sentence: 'What kind of animal is a shark? What is special about its teeth or body? Can you give an example?' Use a nonfiction book together for the answers.",
+      "standards": ["W.4.2.b"],
+      "milestone": "Develops a thin section with a definition, a concrete detail and an example, and keeps opinions out."
+    },
+    {
+      "id": "g4-w01-l05-c2",
+      "prompt": "Write this on paper: 'The thing at the top of the volcano is a big hole. Hot stuff comes out of it and goes down the sides. Then the stuff gets hard.' Say: 'Rewrite this with precise words. Use at least three volcano words from this lesson.'",
+      "lookFor": "Vague words replaced with precise ones, such as 'The crater is a bowl-shaped hole at the top of the volcano. During an eruption, lava pours out of the vent and flows down the sides. As the lava cools, it hardens into rock.' At least three subject words used correctly.",
+      "ifNotYet": "Underline each vague word together (thing, big hole, hot stuff, goes, gets hard). For each, ask 'What would a geologist call it?' and point to the word in the model.",
+      "standards": ["W.4.2.d"],
+      "milestone": "Replaces vague words with precise language and subject vocabulary."
+    },
+    {
+      "id": "g4-w01-l05-c3",
+      "prompt": "Say: 'Write one section of your informative piece from lesson 4. Include a definition, a concrete detail, an example and at least two words an expert on your topic would use. If you asked someone who knows about your topic a question, add a quotation of their exact words and say who said it.'",
+      "lookFor": "A section that stays on one big idea and includes a definition, a concrete detail, an example and at least two subject words used correctly and explained. A quotation, if used, is in quotation marks, credits the speaker and is their real words.",
+      "ifNotYet": "Make a checklist card (Definition, Detail, Example, Expert words) and tick each one off as your child adds it. Write one item a day for two days if needed.",
+      "standards": ["W.4.2.b", "W.4.2.d"],
+      "milestone": "Develops a section with several kinds of information and precise subject words, without help."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-w01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Developing a topic with details, quotations and precise words",
+        "instructions_parent": "Your child rereads Volcanoes: Windows into Earth for problem 6. Read each item aloud if it helps. Your child circles an answer or writes on the lines, as the item says.",
+        "items": [
+          {"type": "passage", "part": "Volcanoes: Windows into Earth"},
+          {"type": "choice", "text": "Which sentence is a definition?", "choices": ["(a) \"A crater is a bowl-shaped hole at the top of a volcano.\"", "(b) \"Craters are cool.\""]},
+          {"type": "choice", "text": "Which word is more precise for a piece about weather?", "choices": ["rain", "water stuff"]},
+          {"type": "problem", "text": "Zainab wrote this in a nature journal: \"The bird made a thing out of twigs.\" What is the precise word for \"thing\"?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Which sentence is a quotation, and how can you tell? (a) \"The park ranger said that bears can smell food from far away.\" (b) \"The park ranger told us, 'Never leave food in your tent.'\"", "answer": "lines", "lines": 2},
+          {"type": "choice", "text": "Rahel is writing a report on elephants. Which is the more concrete detail?", "choices": ["(a) \"Elephants eat a lot.\"", "(b) \"An adult elephant can spend most of the day eating.\""]},
+          {"type": "problem", "text": "Write a definition for erupt, using what you learned in Leo's piece.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Dev's report on fruit says: \"Some foods grow on trees.\" Add an example.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Rewrite with precise words: \"The big animal in the ocean ate small stuff.\"", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read both volcano pieces together before this game. Your child finds a definition, picks precise words, sorts magma from lava, finds a quotation and the most concrete detail, and names a kind of volcano.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Develop a topic with facts, definitions, details, quotations and examples. Use precise words that say exactly what you mean.",
+        "show": {"text": "Facts. Definitions. Details. Quotations. Examples. Precise words."}
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence defines a word for the reader?",
+        "options": [{"text": "Volcanoes are amazing."}, {"text": "Magma is melted rock under the ground."}, {"text": "I saw a volcano in a movie."}],
+        "answer": 1,
+        "hints": [
+          "A definition tells what a word means. Which sentence explains a word?",
+          "Look for a sentence shaped like: a ___ is ___."
+        ],
+        "praise": "Yes! It tells the reader exactly what magma means."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence uses precise volcano words?",
+        "options": [{"text": "Lava poured out of the vent."}, {"text": "Hot stuff came out of the top."}, {"text": "Something happened at the mountain."}],
+        "answer": 0,
+        "hints": [
+          "Find the vague words, like stuff and something. Which sentence has none?",
+          "Which sentence uses words a geologist would use?"
+        ],
+        "praise": "Right. Lava, poured and vent say exactly what happened."
+      },
+      {
+        "type": "sort",
+        "say": "Sort each description: magma or lava?",
+        "bins": [{"text": "Magma"}, {"text": "Lava"}],
+        "items": [
+          {"text": "Melted rock deep underground", "bin": 0},
+          {"text": "Collects in a chamber below the volcano", "bin": 0},
+          {"text": "Melted rock that has come out on the surface", "bin": 1},
+          {"text": "Can flow downhill like a glowing river", "bin": 1}
+        ],
+        "hints": [
+          "Is the melted rock still underground, or has it come out?",
+          "Melted rock gets a new name once it reaches the surface."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence includes a quotation?",
+        "options": [{"text": "Aunt Rosa is a geologist."}, {"text": "Aunt Rosa likes rocks a lot."}, {"text": "Aunt Rosa told me, \"A volcano is like a window into our planet.\""}],
+        "answer": 2,
+        "hints": [
+          "A quotation gives someone's exact words. Which sentence tells what Rosa said?",
+          "Look for the marks that go around spoken words."
+        ],
+        "praise": "Yes. The quotation marks show Rosa's exact words, and the sentence says who said them."
+      },
+      {
+        "type": "choose",
+        "say": "Which detail is the most concrete?",
+        "options": [{"text": "Lava is really, really hot."}, {"text": "Lava is hot like fire."}, {"text": "Some lava is hotter than 1,000 degrees Celsius."}],
+        "answer": 2,
+        "hints": [
+          "A concrete detail can be measured or pictured exactly. Which one could you measure?",
+          "Which sentence has a number and a unit?"
+        ],
+        "praise": "Right. A number with a unit tells the reader exactly how hot."
+      },
+      {
+        "type": "choose",
+        "say": "A volcano has not erupted for a long time, but it could erupt again. What do scientists call it?",
+        "options": [{"text": "dormant"}, {"text": "active"}, {"text": "extinct"}],
+        "answer": 0,
+        "hints": [
+          "It isn't erupting now, so is it active? Could it ever erupt again?",
+          "Which word means it's resting, like sleeping, but not finished?"
+        ],
+        "praise": "Yes. A dormant volcano is quiet for now but could wake up."
+      },
+      {
+        "type": "done",
+        "say": "You developed a topic with details, quotations and precise words!",
+        "offscreen": "Teach a grown-up three volcano words, with a definition for each. Then ask them to define one back to you."
+      }
+    ]
+  }
+}

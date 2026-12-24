@@ -1,0 +1,22 @@
+{
+	"name": "@playhouse/curriculum",
+	"version": "1.0.0",
+	"private": true,
+	"type": "module",
+	"main": "src/index.ts",
+	"types": "src/index.ts",
+	"exports": {
+		".": "./src/index.ts",
+		"./schema": "./src/schema.ts",
+		"./official": "./src/official.ts"
+	},
+	"scripts": {
+		"test": "bun test",
+		"typecheck": "effect-tsgo tsc --noEmit",
+		"export-json": "bun run src/export-json.ts"
+	},
+	"dependencies": {
+		"@playhouse/art": "workspace:*",
+		"effect": "4.2.1"
+	}
+}

@@ -1,0 +1,132 @@
+{
+  "id": "g3-l01-l06",
+  "order": 6,
+  "title": "Capitals in titles and commas in addresses and dialogue",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.3.2.a", "L.3.2.b", "L.3.2.c"],
+  "objective": "Your child capitalizes the first word, the last word and every important word in a title, and keeps short words such as a, the, and, of and in lowercase in the middle. Your child uses commas in addresses (Austin, Texas) and puts quotation marks around the exact words a speaker says, with a comma, question mark or exclamation point to separate the spoken words from the speaker tag.",
+  "objectiveChild": "I can capitalize titles, put commas in addresses, and punctuate what people say in a story.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Four or five books from your shelf",
+    "A piece of mail from a business",
+    "Sticky notes",
+    "A blank postcard or an index card",
+    "A comic strip with several speech bubbles",
+    "Scissors",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "title", "meaning": "The name of a book, story, song, movie or poem."},
+    {"word": "address", "meaning": "The street, city and state that tell where a person lives or where mail should go."},
+    {"word": "dialogue", "meaning": "The words characters say to each other in a story."},
+    {"word": "quotation marks", "meaning": "The marks that go before and after the exact words someone says (\" \")."},
+    {"word": "speaker tag", "meaning": "The words that tell who is talking, like said Mom or asked Leo."}
+  ],
+  "prerequisites": ["g3-l01-l05", "g2-l01-l07"],
+  "checks": [
+    {
+      "id": "g3-l01-l06-c1",
+      "prompt": "Write these titles with no capitals and ask your child to fix them: 'the secret of the old barn' and 'a pirate in my bathtub'.",
+      "lookFor": "The Secret of the Old Barn; A Pirate in My Bathtub.",
+      "ifNotYet": "Play Title fix-up at the bookshelf for a few days, copying one title a day and saying why each word has or doesn't have a capital.",
+      "standards": ["L.3.2.a"],
+      "milestone": "Secure: both titles correct."
+    },
+    {
+      "id": "g3-l01-l06-c2",
+      "prompt": "Say: 'Add the commas: My cousin moved from Miami Florida to Boston Massachusetts last year.'",
+      "lookFor": "My cousin moved from Miami, Florida, to Boston, Massachusetts, last year.",
+      "ifNotYet": "Address one pretend envelope a day for a few days to a made-up character, and say each city and state aloud with a pause where the comma goes.",
+      "standards": ["L.3.2.b"],
+      "milestone": "Secure: commas between each city and state; a comma after each state is a bonus."
+    },
+    {
+      "id": "g3-l01-l06-c3",
+      "prompt": "Say these lines and your child writes them: Dad asked, 'Who wants pancakes?' Then: 'I do!' shouted Kim.",
+      "lookFor": "Dad asked, \"Who wants pancakes?\" and \"I do!\" shouted Kim. Quotation marks around only the spoken words, the end mark inside the closing quotation mark, and capitals at the start of each quote.",
+      "ifNotYet": "Play Comic strip to dialogue for a few days, turning one speech bubble a day into a line with quotation marks.",
+      "standards": ["L.3.2.c"],
+      "milestone": "Secure: both lines punctuated correctly."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-l01-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Capitals in titles and commas in addresses and dialogue",
+        "instructions_parent": "Read the items aloud if that helps. Your child rewrites each title, place or sentence on the line with the right capitals, commas and quotation marks.",
+        "items": [
+          {"type": "problem", "text": "Fix the title of Ama's story: the day the river froze", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fix the title: a house for a mouse", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fix the title: the girl who ran with the wind", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Add the comma to the place on Ruby's postcard: Seattle Washington", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Add the commas: Auntie Bisi flew from Tampa Florida to Phoenix Arizona.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write the last line of an envelope for a made-up friend who lives in the town of Hill Valley in the state of Ohio.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Add the marks: Dad said Clean up your room", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Add the marks: Can I have a snack asked Tomás", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Add the marks: We won shouted the team", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Add the marks: I'll help you said Grandpa Arjun", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Titles get capitals on the important words. Commas go between a city and its state. Quotation marks go around the exact words someone says.", "show": {"text": "\"Let's go to Austin, Texas!\" said Ava."}},
+      {
+        "type": "choose",
+        "say": "Which book title is capitalized correctly?",
+        "options": [{"text": "The Day The Kite Flew Away"}, {"text": "The Day the Kite Flew Away"}, {"text": "the day the kite flew away"}],
+        "answer": 1,
+        "hints": ["The first word always gets a capital. Now look at the small words in the middle.", "Short words like the, a, and, of and in stay lowercase in the middle of a title. Which title does that?"]
+      },
+      {
+        "type": "sort",
+        "say": "In the middle of a title, does the word get a capital? Sort the words.",
+        "bins": [{"text": "Capital"}, {"text": "Lowercase"}],
+        "items": [{"text": "jumps", "bin": 0}, {"text": "of", "bin": 1}, {"text": "elephant", "bin": 0}, {"text": "and", "bin": 1}, {"text": "happy", "bin": 0}, {"text": "the", "bin": 1}],
+        "hints": ["Important words are nouns, verbs, adjectives and pronouns. Which words are those?", "Small joining words and words like a and the stay lowercase in the middle."]
+      },
+      {
+        "type": "choose",
+        "say": "Which is written correctly?",
+        "options": [{"text": "Denver, Colorado"}, {"text": "Denver Colorado"}, {"text": "Denver, colorado"}],
+        "answer": 0,
+        "hints": ["A state is a name. Does it need a capital?", "What mark goes between the city and the state?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence uses commas correctly?",
+        "options": [{"text": "We drove from Chicago Illinois to Omaha Nebraska."}, {"text": "We drove from, Chicago Illinois to, Omaha Nebraska."}, {"text": "We drove from Chicago, Illinois, to Omaha, Nebraska."}],
+        "answer": 2,
+        "hints": ["Find each city and state pair. Is there a comma between them?", "In a sentence, a comma goes between the city and state, and another after the state."]
+      },
+      {
+        "type": "choose",
+        "say": "Which line of dialogue is punctuated correctly?",
+        "options": [{"text": "\"Can we play outside\" asked Jayden."}, {"text": "Can we play outside? asked Jayden."}, {"text": "\"Can we play outside?\" asked Jayden."}],
+        "answer": 2,
+        "hints": ["What exact words did Jayden say? Do they have marks around them?", "Jayden asked a question. Where does the question mark go: inside or outside the closing quotation mark?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which line is punctuated correctly?",
+        "options": [{"text": "Grandma said, \"Dinner is ready.\""}, {"text": "Grandma said \"Dinner is ready.\""}, {"text": "Grandma said, Dinner is ready."}],
+        "answer": 0,
+        "hints": ["Are Grandma's exact words inside quotation marks?", "When the speaker tag comes first, what mark comes right after said?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which line is punctuated correctly?",
+        "options": [{"text": "\"I found a frog.\" said Omar."}, {"text": "\"I found a frog,\" said Omar."}, {"text": "\"I found a frog\", said Omar."}],
+        "answer": 1,
+        "hints": ["The sentence keeps going after the quote, with said Omar. Should it end with a period there?", "When the speaker tag comes after, a comma goes at the end of the spoken words. Is it inside or outside the quotation mark?"]
+      },
+      {"type": "done", "say": "You capitalized titles and punctuated addresses and dialogue like a real writer!", "offscreen": "Pick a comic strip and write one speech bubble as a sentence with quotation marks and a speaker tag."}
+    ]
+  }
+}

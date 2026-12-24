@@ -1,0 +1,165 @@
+{
+  "id": "k2-u08",
+  "number": 8,
+  "title": "Ready to Grow",
+  "theme": "Look how much I have grown: celebrating K2 and getting ready for K3",
+  "weeks": [29, 30, 31, 32],
+  "lessons": [
+    "k2-u08-l01",
+    "k2-u08-l02",
+    "k2-u08-l03",
+    "k2-u08-l04",
+    "k2-u08-l05",
+    "k2-u08-l06",
+    "k2-u08-l07",
+    "k2-u08-l08",
+    "k2-u08-l09"
+  ],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    {"heading": "Unit check for understanding", "file": "check-for-understanding.md"}
+  ],
+  "checks": [
+    {
+      "id": "k2-u08-c01",
+      "prompt": "Robot Bug wants to learn robot talk from you! Here's a picture: sun. Push a token into a box for each sound you hear. (Then map, net, dog, bus.)\n\nYou need: sound-boxes 3-box mat and 3 tokens, picture-cards sun map net dog bus, any toy as Robot Bug",
+      "lookFor": "One token and one separate sound per sound, for 4 of 5 words.",
+      "ifNotYet": "Repeat two-part splits (k2-u06-l01) for a week, then k2-u08-l01. If only the middle vowel is missing, keep stretching vowels in daily robot talk; K3 firms this up.",
+      "standards": ["RF.K.2.d"],
+      "milestone": "splits 3-sound words into sounds with tokens",
+      "skills": ["pa-phoneme-segment"],
+      "lessons": ["k2-u08-l01"]
+    },
+    {
+      "id": "k2-u08-c06",
+      "prompt": "Stand on 5. Count on as you hop to 10. Here's a tower of 7. I take one block off. How many now?\n\nYou need: numeral-cards 0-10 on the floor or number-path, 10 blocks",
+      "lookFor": "Counts on from 5 without going back to 1 and says 6 for one less than 7.",
+      "ifNotYet": "Repeat one more (k2-u05-l05), then k2-u08-l05 with towers 1 to 5; play Staircase Race.",
+      "standards": ["K.CC.A.2", "K.CC.B.4.c"],
+      "milestone": "counts on from a given number and says one less",
+      "skills": ["cc-count-on", "cc-one-more"],
+      "lessons": ["k2-u08-l05"]
+    },
+    {
+      "id": "k2-u08-c02",
+      "prompt": "Go fishing! Tell me the name of each letter you catch. (Lowercase one day, uppercase another day.)\n\nYou need: letter-cards (all 52), a towel as a pond, a spoon as a fishing rod",
+      "lookFor": "Names all 26 letters in both cases, fixing any slip on their own.",
+      "ifNotYet": "Put missed letters on a still-growing note for letter of the day; repeat each letter's own lesson Day 2 game; b d p q mix-ups: k2-u07-l03; upper and lower matching: k2-u05-l04.",
+      "standards": ["RF.K.1.d"],
+      "milestone": "names all 26 uppercase and lowercase letters",
+      "skills": ["abc-letter-names-upper", "abc-letter-names-lower"],
+      "lessons": ["k2-u08-l02"]
+    },
+    {
+      "id": "k2-u08-c07",
+      "prompt": "After each of 5 mixed stories: More or fewer? Show me with the toys. How many now?\n\nYou need: 5 stuffed animals or toys, 5 snacks, a plate",
+      "lookFor": "4 of 5 right, says more or fewer correctly first, and tells a story of their own.",
+      "ifNotYet": "Repeat add-to stories (k2-u06-l06), then take-from stories (k2-u06-l07), one kind at a time, then mix again (k2-u08-l06).",
+      "standards": ["K.OA.A.1", "K.OA.A.2"],
+      "milestone": "solves mixed add-to and take-from story problems within 5",
+      "skills": ["oa-word-problems"],
+      "lessons": ["k2-u08-l06"]
+    },
+    {
+      "id": "k2-u08-c03",
+      "prompt": "What sound does it make? (For vowels: what sound does it make in apple, egg, iguana, octopus, umbrella?)\n\nYou need: lowercase letter-cards in the Letter Pond game",
+      "lookFor": "Common sound for every consonant (c /k/, g /g/, x /ks/, q /kw/) and short sound for all 5 vowels.",
+      "ifNotYet": "Still-growing letters as letter of the day; Alphabet Treasure Hunt with those letters; Red letter club (k2-u08-l02 Day 2) daily for vowels; repeat each letter's own lesson.",
+      "standards": ["RF.K.3.a", "RF.K.3.b"],
+      "milestone": "gives the common sound of each consonant and the short sound of each vowel",
+      "skills": ["ph-consonant-sounds", "ph-short-vowels"],
+      "lessons": ["k2-u08-l02"]
+    },
+    {
+      "id": "k2-u08-c08",
+      "prompt": "Sort these. Now make a graph: one in each box, starting at the bottom. Which has the most? The fewest? How do you know?\n\nYou need: graph-mat, a mixed set of up to 8 of each of 3 kinds (socks, snacks, counters)",
+      "lookFor": "Sorts correctly, one per box from the bottom, counts each column, names most and fewest with a reason.",
+      "ifNotYet": "Repeat sorting (k2-u01-l08) and more, fewer, same (k2-u03-l07), then k2-u08-l07.",
+      "standards": ["K.MD.B.3"],
+      "milestone": "sorts into 3 groups, builds a picture graph, names most and fewest",
+      "skills": ["md-sort-classify", "md-data-represent"],
+      "lessons": ["k2-u08-l07"]
+    },
+    {
+      "id": "k2-u08-c04",
+      "prompt": "Chef, I'd like to order 'at', please. Now I'd like 'sat'. Can you read it to me? Touch each letter.\n\nYou need: letter-tiles m s a t, sound-boxes mats",
+      "lookFor": "Picks the tile for each sound with at most one hint and touches and blends the word.",
+      "ifNotYet": "A preview only; does not hold back K3. Keep splitting with tokens (k2-u08-l01) and letter-sound games (k2-u08-l02).",
+      "standards": ["RF.K.2.d", "RF.K.3.a", "L.K.2.d"],
+      "milestone": "builds at and sat with letter tiles and touches to blend (preview)",
+      "skills": ["pa-phoneme-segment", "ph-cvc-decode"],
+      "lessons": ["k2-u08-l03"]
+    },
+    {
+      "id": "k2-u08-c09",
+      "prompt": "Make your own pattern with the tiles. Show me the part that repeats. Now turn it into a parade: what moves will you do?\n\nYou need: pattern-tiles, music",
+      "lookFor": "A pattern with at least 2 full repeats, the core named or framed, and moves that match the pattern.",
+      "ifNotYet": "Repeat ABB, AAB and ABC patterns (k2-u05-l08), and AB patterns (k2-u02-l08) if needed.",
+      "standards": ["MP7", "MP8"],
+      "milestone": "makes a pattern, names the part that repeats, and translates it",
+      "skills": ["pat-create", "pat-identify-unit"],
+      "lessons": ["k2-u08-l08"]
+    },
+    {
+      "id": "k2-u08-c05",
+      "prompt": "Will you read me your book? Show me where your name is. What does this letter say?\n\nYou need: the child's Look How I Grow book",
+      "lookFor": "4 pages in order with a dictated sentence each, name written correctly or nearly, at least 2 matching first-sound letters, reads front to back.",
+      "ifNotYet": "Repeat draw and tell (k2-u03-l04) and name writing (k2-u05-l04, k2-u01-l04); make a 2-page book every couple of weeks.",
+      "standards": ["W.K.3", "W.K.2", "RF.K.1.a", "L.K.2.c", "L.K.1.a"],
+      "milestone": "makes a 4-page book by drawing, dictating, writing name and first-sound letters",
+      "skills": ["wr-narrative", "wr-dictate", "wr-invented-spelling", "print-book-handling"],
+      "lessons": ["k2-u08-l04"]
+    },
+    {
+      "id": "k2-u08-c10",
+      "prompt": "(After a book read aloud or an outing.) Make something about it: draw it, act it out or make up a rhyme. Tell me about it. (Ask one friendly question about it.) Can you add that?\n\nYou need: a book you just read or a page of the Look How I Grow book, paper and crayons, a pencil for you",
+      "lookFor": "Makes a drawing, act-out or rhyme that fits the book or the outing, adds a detail that answers the question, and says what was added.",
+      "ifNotYet": "Repeat Tell Me More (k2-u08-l09) Day 1 with your own drawing about the book first; offer a choice of two parts of the story to show, ask only who questions and point to an empty spot on the page.",
+      "standards": ["W.K.5", "SL.K.5"],
+      "milestone": "makes a response to a book or an experience (art, acting out or a rhyme) and adds a detail after a question",
+      "skills": ["wr-add-details", "wr-dictate"],
+      "lessons": ["k2-u08-l09"]
+    },
+    {
+      "id": "k2-u08-m1",
+      "prompt": "Letter tiles s, a, t. Say: Build sat. How many letters? Take the s away. What word is left? How many letters now?\n\nYou need: letter tiles s, a, t",
+      "lookFor": "Builds sat, says 3, reads at after the s goes, and says 2, one less.",
+      "ifNotYet": "Play Word Builder Café with at and sat, and \"one less\" with snacks.",
+      "standards": ["RF.K.2.d", "RF.K.3.a", "K.CC.B.4.c"],
+      "milestone": "builds sat with tiles, takes one letter away, and says how many letters are left",
+      "skills": ["pa-phoneme-segment", "ph-cvc-decode", "cc-one-more"],
+      "lessons": ["k2-u08-l03", "k2-u08-l05"]
+    },
+    {
+      "id": "k2-u08-m2",
+      "prompt": "Paper with 2 columns of 5 boxes, crayons, and two kinds of toys (cars and balls). Say: Make a page for your book: color a box for each car and each ball. Tell me what your page shows.\n\nYou need: paper with 2 columns of 5 boxes, crayons, toy cars and balls",
+      "lookFor": "Colors one box per toy from the bottom up and tells a fact (\"There are more cars\").",
+      "ifNotYet": "Sort-and-graph the laundry, then ask your child to tell Grandma what the graph shows.",
+      "standards": ["W.K.2", "K.MD.B.3"],
+      "milestone": "makes a book page with a picture graph and tells what it shows",
+      "skills": ["wr-informative", "md-data-represent"],
+      "lessons": ["k2-u08-l04", "k2-u08-l07"]
+    }
+  ],
+  "manipulativePdfs": [
+    "manipulatives/sound-boxes.pdf",
+    "manipulatives/picture-cards.pdf",
+    "manipulatives/letter-cards.pdf",
+    "manipulatives/alphabet-chart.pdf",
+    "manipulatives/letter-tiles.pdf",
+    "manipulatives/name-card.pdf",
+    "manipulatives/story-cards.pdf",
+    "manipulatives/number-path.pdf",
+    "manipulatives/numeral-cards.pdf",
+    "manipulatives/ten-frame.pdf",
+    "manipulatives/counters.pdf",
+    "manipulatives/five-frame.pdf",
+    "manipulatives/part-whole-mat.pdf",
+    "manipulatives/graph-mat.pdf",
+    "manipulatives/sort-mats.pdf",
+    "manipulatives/pattern-tiles.pdf",
+    "manipulatives/shape-cards.pdf",
+    "manipulatives/handwriting-paper.pdf"
+  ]
+}

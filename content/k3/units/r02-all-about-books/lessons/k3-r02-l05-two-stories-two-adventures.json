@@ -1,0 +1,248 @@
+{
+  "id": "k3-r02-l05",
+  "order": 5,
+  "title": "Two stories, two adventures",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 8,
+  "standards": ["RL.K.9"],
+  "objective": "With prompting and support, after hearing two stories, your child compares the adventures and experiences of the two main characters: at least two ways they are the same (both tried something new, both were scared or upset, both tried again, both felt proud) and at least two ways they are different (what they learned, where, who helped, what went wrong), using the words 'same' / 'both' and 'different'.",
+  "objectiveChild": "I can tell how two characters' adventures are the same and different.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "The two read-aloud stories in this lesson, Poppy Rides a Bike and Benny Learns to Swim",
+    "A large sheet of paper with two overlapping circles drawn on it (a 'same and different' map)",
+    "A marker",
+    "Sorting mat with three groups",
+    "A bandage",
+    "A bell or a toy bike",
+    "A cup of water and a straw",
+    "10 index cards for the Both or Just One? game",
+    "Optional: The Kissing Hand and Llama Llama Misses Mama (two stories about a first day of school) from the library"
+  ],
+  "manipulatives": ["k3-pr-sorting-mats"],
+  "vocabulary": [
+    {"word": "same", "meaning": "Alike. Both have it."},
+    {"word": "different", "meaning": "Not alike."},
+    {
+      "word": "compare",
+      "meaning": "Look at two things to see how they are the same and how they are different."
+    },
+    {"word": "adventure", "meaning": "Something exciting or new that happens to a character."}
+  ],
+  "checks": [
+    {
+      "id": "k3-r02-l05-c1",
+      "prompt": "'What did Poppy learn to do? What did Benny learn to do?'",
+      "lookFor": "Poppy learned to ride a bike; Benny learned to swim",
+      "ifNotYet": "Compare two very familiar stories (such as The Three Little Pigs and The Three Billy Goats Gruff) on the circle map over two more days, then check again.",
+      "standards": ["RL.K.9"],
+      "milestone": "3 of 4 correct, including one same and one different."
+    },
+    {
+      "id": "k3-r02-l05-c2",
+      "prompt": "'Tell me one way their adventures were the same.'",
+      "lookFor": "Both tried something new / were scared or wanted to quit / tried again / felt proud at the end",
+      "ifNotYet": "Compare two very familiar stories (such as The Three Little Pigs and The Three Billy Goats Gruff) on the circle map over two more days, then check again.",
+      "standards": ["RL.K.9"],
+      "milestone": "3 of 4 correct, including one same and one different."
+    },
+    {
+      "id": "k3-r02-l05-c3",
+      "prompt": "'Tell me one way they were different.'",
+      "lookFor": "Bike vs swim, park vs lake, Grandma vs Dad and the turtle, fell vs got water up his nose",
+      "ifNotYet": "Compare two very familiar stories (such as The Three Little Pigs and The Three Billy Goats Gruff) on the circle map over two more days, then check again.",
+      "standards": ["RL.K.9"],
+      "milestone": "3 of 4 correct, including one same and one different."
+    },
+    {
+      "id": "k3-r02-l05-c4",
+      "prompt": "'What did both of them learn about trying?'",
+      "lookFor": "If you keep trying (or learn a trick), you can do a hard thing",
+      "ifNotYet": "Compare two very familiar stories (such as The Three Little Pigs and The Three Billy Goats Gruff) on the circle map over two more days, then check again.",
+      "standards": ["RL.K.9"],
+      "milestone": "3 of 4 correct, including one same and one different."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r02-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Poppy and Benny: Same and Different",
+        "instructions_parent": "Read each line to your child. For the matching, they draw a line from each character to the thing they learned. For the cut-and-sort, read each card aloud and they glue it under Poppy, Benny or Both.",
+        "items": [
+          {
+            "type": "match-lines",
+            "prompt": "Match each character to their adventure.",
+            "left": ["pic:rabbit", "pic:bear"],
+            "right": ["pic:swim", "pic:bike"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle where Poppy's adventure happened.",
+            "pictures": ["lake", "park", "school"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle where Benny's adventure happened.",
+            "pictures": ["park", "farm", "lake"]
+          },
+          {
+            "type": "cut-sort",
+            "prompt": "Cut out the cards. Glue each one under Poppy, Benny or Both.",
+            "categories": ["Poppy", "Benny", "Both"],
+            "cards": [
+              {"text": "rode a bike", "picture": "bike"},
+              {"text": "swam in the lake", "picture": "swim"},
+              {"text": "wanted to give up", "picture": "sad"},
+              {"text": "tried again and felt proud", "picture": "happy"}
+            ]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw a hard thing you learned to do. Tell a grown-up how you are like Poppy or Benny.",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-sorting-mats"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "sort",
+        "say": "Whose adventure was it? Put each card under Poppy, Benny or Both.",
+        "bins": [{"text": "Poppy"}, {"text": "Benny"}, {"text": "Both"}],
+        "items": [
+          {"picture": "bike", "text": "learned to ride a bike", "bin": 0},
+          {"picture": "swim", "text": "learned to swim", "bin": 1},
+          {"picture": "star", "text": "tried something new", "bin": 2}
+        ],
+        "hints": [
+          "Did that happen to Poppy, to Benny, or to both of them?",
+          "Think of Poppy's bike story. Did it happen there?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Whose adventure was it? Put each card under Poppy, Benny or Both.",
+        "bins": [{"text": "Poppy"}, {"text": "Benny"}, {"text": "Both"}],
+        "items": [
+          {"picture": "park", "text": "went to the park", "bin": 0},
+          {"picture": "lake", "text": "went to the lake", "bin": 1},
+          {"picture": "sad", "text": "wanted to give up", "bin": 2}
+        ],
+        "hints": [
+          "Did that happen to Poppy, to Benny, or to both of them?",
+          "Think of Poppy's bike story. Did it happen there?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Whose adventure was it? Put each card under Poppy, Benny or Both.",
+        "bins": [{"text": "Poppy"}, {"text": "Benny"}, {"text": "Both"}],
+        "items": [
+          {"picture": "grandma", "text": "Grandma helped", "bin": 0},
+          {"picture": "turtle", "text": "a turtle shared a trick", "bin": 1},
+          {"picture": "happy", "text": "felt proud at the end", "bin": 2}
+        ],
+        "hints": [
+          "Did that happen to Poppy, to Benny, or to both of them?",
+          "Think of Poppy's bike story. Did it happen there?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen. Who is it about, Poppy or Benny? Who fell on the grass and scraped a knee? Who fell?",
+        "options": [{"picture": "rabbit"}, {"picture": "bear"}, {"picture": "owl"}],
+        "answer": 0,
+        "hints": [
+          "Was it the bike story or the lake story?",
+          "Who was learning to ride? Who was learning to swim?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Who got water up his nose?",
+        "options": [{"picture": "rabbit"}, {"picture": "bear"}, {"picture": "frog"}],
+        "answer": 1,
+        "hints": [
+          "Was it the bike story or the lake story?",
+          "Who was learning to ride? Who was learning to swim?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Who learned to blow bubbles from a turtle? Who learned the trick?",
+        "options": [{"picture": "bear"}, {"picture": "rabbit"}, {"picture": "turtle"}],
+        "answer": 0,
+        "hints": [
+          "Was it the bike story or the lake story?",
+          "Who was learning to ride? Who was learning to swim?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Who rang a bell at the end? Ring, ring! Who rang the bell?",
+        "options": [{"picture": "bear"}, {"picture": "rabbit"}, {"picture": "duck"}],
+        "answer": 1,
+        "hints": [
+          "Was it the bike story or the lake story?",
+          "Who was learning to ride? Who was learning to swim?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Compare Poppy and Benny. How were Poppy and Benny the same?",
+        "options": [
+          {"picture": "swim", "text": "Both learned to swim"},
+          {"picture": "happy", "text": "Both tried again after a hard time"},
+          {"picture": "bike", "text": "Both rode bikes"}
+        ],
+        "answer": 1,
+        "hints": ["How did each story end?", "Did that happen to both Poppy and Benny?"]
+      },
+      {
+        "type": "choose",
+        "say": "How were they different?",
+        "options": [
+          {"picture": "lake", "text": "Poppy learned at the park, but Benny learned at the lake"},
+          {"picture": "sad", "text": "Both were scared"},
+          {"picture": "happy", "text": "Both felt proud"}
+        ],
+        "answer": 0,
+        "hints": ["How did each story end?", "Did that happen to both Poppy and Benny?"]
+      },
+      {
+        "type": "choose",
+        "say": "Who helped Benny?",
+        "options": [
+          {"picture": "grandma", "text": "Grandma"},
+          {"picture": "owl", "text": "Ollie"},
+          {"picture": "turtle", "text": "Dad and the turtle"}
+        ],
+        "answer": 2,
+        "hints": ["How did each story end?", "Did that happen to both Poppy and Benny?"]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Compare the two stories. Your grown-up will listen. Tell one way Poppy and Benny were the same. Start with: Both..."
+      },
+      {
+        "type": "say-aloud",
+        "say": "Tell one way they were different. Try: Poppy ..., but Benny ..."
+      },
+      {
+        "type": "say-aloud",
+        "say": "Tell about a time you did something hard, like Poppy and Benny."
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Hula Hoop Compare: Lay two circles on the floor so they overlap. One is Poppy, one is Benny, the middle is Both. She places objects or cards and says why: 'The bandage goes with Poppy because she scraped her knee.'"
+      }
+    ]
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "id": "k2-u03-l09",
+  "order": 9,
+  "title": "Animal Parade: First and Last",
+  "strand": "math",
+  "domain": "counting-cardinality",
+  "standards": ["K.G.A.1", "K.CC.B.4.b", "PK.CS"],
+  "skills": ["cc-ordinal", "geo-position-words", "cc-cardinality"],
+  "items": ["cc-ordinal.first", "cc-ordinal.last"],
+  "foundations": ["ELOF P-MATH 4", "ELOF P-MATH 10", "CA PLF Geometry 2.1"],
+  "objective": "I can tell who is first and who is last in a line or in the order things happen.",
+  "objectiveChild": "I can tell who is first and who is last in a line or in the order things happen.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "4 or 5 toy animals or stuffed animals",
+    "a box or a block for the barn",
+    "3 kitchen things for a getting-ready line (a sock, a shoe and a hat)",
+    "a few counters or blocks"
+  ],
+  "manipulatives": ["position-cards", "counters", "story-cards"],
+  "vocabulary": ["first", "last", "next", "line", "front / end", "in front of / behind"],
+  "review": ["k2-u03-l08", "k2-u03-l07", "k2-u01-l07"],
+  "checks": [
+    {
+      "id": "k2-u03-l09-check",
+      "prompt": "In play, line up 4 toy animals toward a box. Say: \"Who is first? Who is last?\" Turn the line around and ask again. Then put a sock, a shoe and a hat in a jumble and Say: \"Show me what goes on first and what goes on last.\"",
+      "lookFor": "Names the first and last animal both ways, and puts sock first and hat (or shoe) last, saying the words first and last.",
+      "ifNotYet": "Almost: Gets first and last when the line faces one way, but not after it turns, or points correctly without saying the words.\nNot yet: Mixes up first and last even in a line of 2 or 3 with the barn as a cue.",
+      "standards": ["K.G.A.1"],
+      "ifEasy": "Add next and second. \"Who is next after Duck? Who is second?\" Order words up to tenth come later (ELOF puts first to tenth at the end of preschool); keep it to first, second, next and last for now.",
+      "milestone": "Says which one is first and which one is last in a line of 3 to 5 (and in a line that faces the other way), and which thing happened first and last in a 3-step routine, on 2 different days, in 2 formats (toy parade, then a body line-up or a routine)."
+    }
+  ],
+  "printablePdfs": ["printables/u03/k2-u03-l09.pdf"],
+  "printableSpec": {
+    "page_title": "First and Last",
+    "instructions_for_parent": "Read each line aloud. For the cards, your child cuts them out and glues them in order from left to right, saying first, next and last. For the parade, help your child draw a barn at one end so the line has somewhere to go.",
+    "sections": [
+      {"type": "text", "text": "First is at the front. Last is at the very end."},
+      {
+        "type": "sequence_cards",
+        "prompt": "Getting dressed. Cut out the cards. Glue them in order: first, next, last.",
+        "steps": [
+          {"caption": "Put on socks.", "picture": "sock"},
+          {"caption": "Put on shoes.", "picture": "shoe"},
+          {"caption": "Put on a hat.", "picture": "hat"}
+        ]
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Draw a barn. Draw 3 animals walking to the barn in a line. Circle the animal that is first. Put an X on the animal that is last.",
+        "lines": 0
+      },
+      {
+        "type": "count_and_circle",
+        "prompt": "Count the ducks in the parade, from first to last. Circle how many.",
+        "items": [{"picture": "duck", "count": 4, "choices": [3, 4, 5]}]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "First means at the very start. Last means at the very end.",
+        "show": {"picture": "train"}
+      },
+      {
+        "type": "story",
+        "say": "",
+        "pages": [
+          {"say": "The animals are having a parade to the barn!", "picture": "house"},
+          {"say": "Duck walks first, at the front. Quack!", "picture": "duck"},
+          {"say": "Next comes Pig. Oink!", "picture": "pig"},
+          {"say": "Then comes Goat. Maa!", "picture": "goat"},
+          {"say": "Cow walks last, at the very end. Moo!", "picture": "cow"}
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Who walked first in the parade?",
+        "hints": ["Who was closest to the barn?"],
+        "options": [{"picture": "duck"}, {"picture": "cow"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Who walked last, at the very end?",
+        "hints": ["Who was at the very end, with nobody behind?"],
+        "options": [{"picture": "pig"}, {"picture": "cow"}, {"picture": "duck"}],
+        "answer": 1
+      },
+      {"type": "listen", "say": "Say it with me: first, last.", "word": "first, last"},
+      {
+        "type": "order",
+        "say": "Line up the parade again. Duck first, then Pig, then Goat. Cow last.",
+        "items": [
+          {"picture": "duck", "text": "first"},
+          {"picture": "pig", "text": "next"},
+          {"picture": "goat", "text": "next"},
+          {"picture": "cow", "text": "last"}
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count the ducks in this line, first to last. How many?",
+        "picture": "duck",
+        "count": 4,
+        "arrangement": "line",
+        "options": [3, 4, 5],
+        "answer": 4
+      },
+      {
+        "type": "choose",
+        "say": "Getting dressed! What do you put on first?",
+        "hints": ["Can you put a sock on over a shoe?"],
+        "options": [{"picture": "sock"}, {"picture": "shoe"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Bedtime! Bath, then pajamas, then bed. What comes last?",
+        "options": [{"picture": "bath"}, {"picture": "bed"}],
+        "answer": 1
+      },
+      {
+        "type": "say-aloud",
+        "say": "Line up 3 toys. Tell your grown-up who is first and who is last.",
+        "parentCard": "Ask: Who is first? Who is last? Then turn the line around and ask again."
+      },
+      {
+        "type": "debug",
+        "say": "The robot's plan to get dressed. One step is silly. Tap it.",
+        "hints": ["Which one do you not wear?"],
+        "steps": [
+          {"picture": "sock", "name": "socks"},
+          {"picture": "cake", "name": "cake"},
+          {"picture": "hat", "name": "hat"}
+        ],
+        "wrong": 1,
+        "fix": {"picture": "shoe", "name": "shoes"}
+      },
+      {"type": "done", "say": "You found first and last by looking at the front and the end."}
+    ]
+  }
+}

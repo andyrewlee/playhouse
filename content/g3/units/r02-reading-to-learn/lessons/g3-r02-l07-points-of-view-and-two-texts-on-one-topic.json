@@ -1,0 +1,179 @@
+{
+  "id": "g3-r02-l07",
+  "order": 7,
+  "title": "Points of view and two texts on one topic",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.3.6", "RI.3.9", "RI.3.2"],
+  "objective": "Your child reads two texts about sharks, tells each author's point of view apart from their own, and gives reasons for their own view. They find the most important points and key details of each text and compare and contrast them: what both texts say and what only one says.",
+  "objectiveChild": "I can tell my own point of view apart from an author's, and compare the most important points of two texts on the same topic.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The texts Sharks: Built to Hunt and Sharks Need Friends in this lesson, printed or copied",
+    "A long piece of string or masking tape",
+    "Two paper signs, SCARY and FRIENDLY",
+    "Two hula hoops or two long loops of yarn",
+    "Sticky notes in two colors",
+    "Two paper plates",
+    "Index cards",
+    "A marker",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "point of view", "meaning": "What a person thinks or feels about a topic."},
+    {"word": "author", "meaning": "The person who wrote a text."},
+    {"word": "opinion", "meaning": "What someone thinks or feels, which can't be proved true or false."},
+    {"word": "compare and contrast", "meaning": "To tell how two things are alike and how they are different."},
+    {"word": "cartilage", "meaning": "Strong, bendy material in the body, like the inside of your ears and the tip of your nose."}
+  ],
+  "prerequisites": ["g3-r02-l06", "g3-r02-l02"],
+  "checks": [
+    {
+      "id": "g3-r02-l07-c1",
+      "prompt": "Ask: 'What does the author of Sharks Need Friends think about sharks? What do you think? Give a reason for your view.'",
+      "lookFor": "The author thinks sharks deserve respect and protection, not fear. Your child states their own view in a separate sentence, such as 'The author thinks..., but I think...' or 'I agree because...', with a reason from the texts or their life.",
+      "ifNotYet": "Point to the sentence that starts 'I think sharks deserve'. Ask 'Whose idea is this?' Then ask 'Now what do YOU think?' and write the two views on two different plates.",
+      "standards": ["RI.3.6"],
+      "milestone": "States an author's point of view and their own as two different views, with a reason, without help."
+    },
+    {
+      "id": "g3-r02-l07-c2",
+      "prompt": "Ask: 'What is the most important point of each text? Tell me one thing both texts say and one thing only one text says.'",
+      "lookFor": "Built to Hunt: sharks' bodies are built for hunting. Sharks Need Friends: sharks are rarely dangerous to people and need protection. Both: sharks are hunters with strong senses. Only one: cartilage, teeth and the whale shark are in Built to Hunt; how long sharks have lived, how rare attacks are, and how many are caught are in Sharks Need Friends.",
+      "ifNotYet": "Use the two hoops. Put one detail at a time on a sticky note and ask 'Which text said it? Did the other one say it too?'",
+      "standards": ["RI.3.9", "RI.3.2"],
+      "milestone": "Compares the most important points and key details of two texts on one topic."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-r02-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Points of view and two texts on one topic",
+        "instructions_parent": "Reread both texts, with your child reading Sharks Need Friends on their own. Read each question aloud; your child writes the answers on the lines.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "What is the most important point of Sharks: Built to Hunt?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What is the most important point of Sharks Need Friends?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name two key details from Built to Hunt that support its main point.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Name two key details from Sharks Need Friends that support its main point.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Yusuf wants to tell his sister one point both texts make. What is it?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What is one important point only Sharks Need Friends makes?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Arjun says the author of Built to Hunt hates sharks. What does the author really think? Which words show it?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Abuela Carmen hears on the radio: \"Shark attacks on people are very rare.\" Fact or opinion? How could she check?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write two sentences: one that starts \"The author of Sharks Need Friends thinks\" and one that starts \"I think\". Give a reason in the second one.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Ngozi is writing a report about sharks. Which text should she use for facts about their bodies, and which for facts about sharks and people? Why?", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Sharks: Built to Hunt and Sharks Need Friends together before this game. Your child finds each author's point of view, sorts details by text and compares the texts' main points.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "An author has a point of view, and so do you. They can be the same or different. Two texts on one topic can also make different important points.",
+        "show": {"text": "The author thinks... I think... because..."}
+      },
+      {
+        "type": "choose",
+        "say": "What is the author's point of view in Sharks: Built to Hunt?",
+        "options": [
+          {"text": "Sharks are perfectly built hunters, and that is a little frightening."},
+          {"text": "Sharks are boring fish."},
+          {"text": "People should catch more sharks."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Look for a sentence where the author tells what they think, with words like to me.",
+          "Read the last paragraph of Built to Hunt. How does the author feel about sharks?"
+        ],
+        "praise": "Yes. You found the author's own view, not just the facts."
+      },
+      {
+        "type": "sort",
+        "say": "Is each sentence a fact from the texts or the author's opinion?",
+        "bins": [{"text": "Fact"}, {"text": "Author's opinion"}],
+        "items": [
+          {"text": "A shark's skeleton is made of cartilage.", "bin": 0},
+          {"text": "The whale shark is the biggest fish in the world.", "bin": 0},
+          {"text": "Sharks deserve our respect, not our fear.", "bin": 1},
+          {"text": "Sharks are the most perfectly built hunters in the sea.", "bin": 1}
+        ],
+        "hints": [
+          "A fact can be checked in a book. An opinion tells what someone thinks.",
+          "Could someone disagree with the sentence about respect? Could someone disagree about what a skeleton is made of?"
+        ],
+        "praise": "Good sorting. Spotting opinions helps you see the author's point of view."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence keeps the reader's own point of view separate from the author's?",
+        "options": [
+          {"text": "Sharks need friends."},
+          {"text": "The author thinks people should not fear sharks, but I still think I would be scared to swim with one."},
+          {"text": "Sharks have rows of teeth."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Look for a sentence that names two different people's thinking.",
+          "Which sentence has both the author thinks and I think?"
+        ],
+        "praise": "Yes. That reader says the author's view and their own view, and keeps them apart."
+      },
+      {
+        "type": "choose",
+        "say": "Which important point do BOTH texts make?",
+        "options": [
+          {"text": "Sharks are hunters with strong senses."},
+          {"text": "Shark attacks on people are very rare."},
+          {"text": "A shark's skeleton is made of cartilage."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Only one text talks about attacks, and only one talks about skeletons.",
+          "Look for an idea that appears in Built to Hunt and in Sharks Need Friends."
+        ],
+        "praise": "Right. Both texts agree that sharks are skilled hunters."
+      },
+      {
+        "type": "sort",
+        "say": "Which text gives each key detail?",
+        "bins": [{"text": "Sharks: Built to Hunt"}, {"text": "Sharks Need Friends"}],
+        "items": [
+          {"text": "Sharks lose teeth and grow new ones.", "bin": 0},
+          {"text": "Sharks can sense tiny electric signals.", "bin": 0},
+          {"text": "Sharks lived in the oceans before the dinosaurs.", "bin": 1},
+          {"text": "People catch millions of sharks every year.", "bin": 1}
+        ],
+        "hints": [
+          "Built to Hunt is about the shark's body. Sharks Need Friends is about sharks and people.",
+          "Which two details are about the shark's body?"
+        ],
+        "praise": "You kept track of which text said what. That's careful comparing."
+      },
+      {
+        "type": "choose",
+        "say": "What is the most important point of Sharks Need Friends?",
+        "options": [
+          {"text": "Sharks have very good noses."},
+          {"text": "Sharks are rarely dangerous to people, and many need our protection."},
+          {"text": "Whale sharks eat tiny plankton."}
+        ],
+        "answer": 1,
+        "hints": [
+          "The most important point is what the whole text keeps coming back to.",
+          "Which choice covers both the part about attacks and the part about sharks being caught?"
+        ],
+        "praise": "Yes. That point covers the whole text."
+      },
+      {
+        "type": "done",
+        "say": "You compared two texts and kept your own point of view clear!",
+        "offscreen": "Tell your grown-up which shark text you liked better and why. Then say one thing you think about sharks that is different from one of the authors."
+      }
+    ]
+  }
+}

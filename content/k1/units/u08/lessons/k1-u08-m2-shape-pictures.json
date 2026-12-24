@@ -1,0 +1,136 @@
+{
+  "id": "k1-u08-m2",
+  "order": 2,
+  "title": "Shape Pictures",
+  "strand": "math",
+  "domain": "shapes",
+  "week": 30,
+  "standards": ["K.G.B.6"],
+  "skills": ["geo-compose-shapes"],
+  "foundations": ["P-MATH 9"],
+  "objective": "Puts shapes together to make a picture.",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "Shape pieces with outline guide mats (to print)",
+    "shape cards (to print)",
+    "a tray or baking sheet",
+    "a dish towel",
+    "glue stick (optional)",
+    "a red card and a green card",
+    "4 feeling faces"
+  ],
+  "manipulatives": ["shape-pieces", "shape-cards"],
+  "vocabulary": ["circle", "square", "triangle", "rectangle", "turn", "fit", "picture"],
+  "review": ["k1-u02-m1", "k1-u02-m2", "k1-u03-m1", "k1-u04-m1", "k1-u07-m1", "k1-u07-m2"],
+  "prerequisites": ["k1-u04-m1", "k1-u07-m1"],
+  "checks": [
+    {
+      "id": "k1-u08-m2-check",
+      "prompt": "On a review day, give your child a mat they haven't built in a while and only its pieces. Say: \"Can you build this picture?\"",
+      "lookFor": "your child fills the outline on their own, turning at least one piece to fit, and names one shape they used.",
+      "ifNotYet": "Not yet looks like: your child leaves pieces off or needs you to place most of them. Not yet, go back to the house mat with 2 pieces; got it, check again a week later.",
+      "standards": ["K.G.B.6"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u08-m2.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Build the Pictures",
+        "skill_ids": ["geo-compose-shapes"],
+        "instruction_for_parent": "Cut out the shapes. Your child places or glues each one on its outline. One triangle is drawn turned on purpose.",
+        "layout": "cut-out",
+        "items": [
+          {
+            "picture": "house",
+            "shapes": ["square", "triangle", "rectangle"],
+            "task": "fit the shapes"
+          },
+          {
+            "picture": "rocket",
+            "shapes": ["rectangle", "triangle", "circle"],
+            "rotate": 30,
+            "task": "fit the shapes"
+          }
+        ]
+      },
+      {
+        "title": "My Shape Picture",
+        "skill_ids": ["geo-compose-shapes"],
+        "instruction_for_parent": "Your child glues shapes to make their own picture. Write what they tell you.",
+        "layout": "free-draw",
+        "items": [
+          {
+            "prompt": "My shape picture",
+            "shapes": ["circle", "square", "triangle", "rectangle"],
+            "task": "make your own picture"
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. They fit shapes into pictures. Turned shapes are still the same shape.",
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Drag the triangle to the roof.",
+        "hints": [
+          "Hmm, let's look again.",
+          "The roof has three points. Which one has points?",
+          "This is the triangle. Drag it to the roof."
+        ],
+        "praise": "You put the triangle on the house. A roof!",
+        "parentCard": "Ask: What shape is under the roof?",
+        "options": [{"shape": "triangle"}, {"shape": "circle"}],
+        "answer": 0
+      },
+      {"type": "show", "say": "Look.", "show": {"picture": "rocket-outline"}},
+      {
+        "type": "choose",
+        "say": "Which shape fits the rocket window?",
+        "hints": [
+          "Hmm, let's look again.",
+          "The window is round. Which one is round?",
+          "The circle is round. Tap the circle."
+        ],
+        "praise": "You picked the round circle for the round window.",
+        "parentCard": "Trace the window with your finger together.",
+        "options": [{"shape": "circle"}, {"shape": "square"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Turn it! Drag the triangle to the sail.",
+        "hints": [
+          "Hmm, let's look again.",
+          "The sail has three points. Which one has points?",
+          "This triangle is turned. It still fits. Drag it."
+        ],
+        "praise": "You fit the turned triangle. Still a triangle!",
+        "parentCard": "Ask: Why didn't the oval fit?",
+        "options": [{"token": "triangle-turned"}, {"shape": "oval"}],
+        "answer": 0
+      },
+      {
+        "type": "show",
+        "say": "This cat is made of shapes. Which shapes?",
+        "hints": [
+          "Let's look at the cat's face.",
+          "The ears are pointy. What shape?",
+          "Triangle ears, a circle face. You say one."
+        ],
+        "praise": "You named the shapes that made the cat.",
+        "parentCard": "Thumbs-up when your child names a shape.",
+        "show": {"picture": "cat-from-shapes"}
+      },
+      {
+        "type": "done",
+        "say": "All done! Next time you build shape pictures on the mats.",
+        "offscreen": "Shape pictures on the outline mats"
+      }
+    ]
+  }
+}

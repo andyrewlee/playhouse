@@ -1,0 +1,182 @@
+{
+  "id": "g4-m05-l06",
+  "order": 6,
+  "title": "Estimate, explain and check products",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NBT.B.5", "MP3"],
+  "objective": "Your child puts the unit together: they estimate a product with friendly numbers before working it out (6 × 1,982 is about 6 × 2,000 = 12,000), find the exact product with the method they choose, and explain it with an equation or an area model. They solve word problems with up to four-digit times one-digit and two-digit times two-digit products, judge whether an answer is reasonable, and find and fix mistakes in someone else's work.",
+  "objectiveChild": "I can estimate a product, find it exactly, and explain why my answer makes sense.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A chapter book with full pages of text",
+    "Sticky notes",
+    "Grid paper",
+    "Index cards",
+    "Cards with the digits 0 to 9",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "estimate", "meaning": "A close guess made with friendly numbers, used to check that an answer makes sense."},
+    {"word": "reasonable", "meaning": "Close enough to the estimate that it makes sense."},
+    {"word": "explain", "meaning": "Show how you know, with an equation, a drawing or words."}
+  ],
+  "prerequisites": ["g4-m05-l05", "g4-m05-l03", "g4-m03-l06"],
+  "checks": [
+    {
+      "id": "g4-m05-l06-c1",
+      "prompt": "Say: 'A school buys 14 boxes of pencils with 36 pencils in each box. Estimate first, then find the exact number. Show me how you know.'",
+      "lookFor": "An estimate such as 10 × 40 = 400 or 15 × 36 is a bit more than 500. The exact answer is 504, shown with an area model or an equation such as 10 × 36 + 4 × 36 = 360 + 144.",
+      "ifNotYet": "Write the estimate in a corner before every product for a week, then compare it with the exact answer. Then ask again.",
+      "standards": ["4.NBT.B.5", "MP3"],
+      "milestone": "All checks right on one day, each with an estimate and an explanation."
+    },
+    {
+      "id": "g4-m05-l06-c2",
+      "prompt": "Say: 'Sam says 7 × 3,250 = 2,275. Is that reasonable? Find the right product.'",
+      "lookFor": "No. 7 × 3,000 = 21,000, so the product must be more than 21,000. It is 21,000 + 1,400 + 350 = 22,750.",
+      "ifNotYet": "Practice rounding the big factor to the nearest thousand and multiplying, for a week, with one product a day. Then ask again.",
+      "standards": ["4.NBT.B.5", "MP3"],
+      "milestone": "All checks right on one day, each with an estimate and an explanation."
+    },
+    {
+      "id": "g4-m05-l06-c3",
+      "prompt": "Say: 'Find 27 × 43. Then explain your answer two ways: with an equation and with an area model.'",
+      "lookFor": "1,161. For example 20 × 43 + 7 × 43 = 860 + 301, and an area model with 800 + 60 + 280 + 21.",
+      "ifNotYet": "Draw the four-box model, then circle the two top boxes and the two bottom boxes to make the two-part equation. Practice one product a day for a week.",
+      "standards": ["4.NBT.B.5"],
+      "milestone": "All checks right on one day, each with an estimate and an explanation."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m05-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Estimate, explain and check products",
+        "instructions_parent": "For each problem, your child writes an estimate first, then works out the exact answer in the work space. For 9 and 10 they decide if the answer given is reasonable and fix it.",
+        "items": [
+          {"type": "problem", "answer": "none", "text": "A school buys 4 microscopes at 298 dollars each. 4 × 298      Estimate: ___      Exact: ___", "work": 0.6},
+          {"type": "problem", "answer": "none", "text": "5 × 1,203      Estimate: ___      Exact: ___", "work": 0.6},
+          {"type": "problem", "answer": "none", "text": "Ines reads 19 pages a day for all 31 days of July. 31 × 19      Estimate: ___      Exact: ___", "work": 0.6},
+          {"type": "problem", "answer": "none", "text": "A stadium sells 2,475 hot dogs at each game. How many in 8 home games? 8 × 2,475      Estimate: ___      Exact: ___", "work": 0.6},
+          {"type": "problem", "answer": "none", "text": "42 × 58      Estimate: ___      Exact: ___", "work": 0.6},
+          {"type": "problem", "answer": "none", "text": "69 × 71      Estimate: ___      Exact: ___", "work": 0.6},
+          {"type": "problem", "text": "A train has 8 cars with 112 seats in each car. How many seats are on the train?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "A hall has 27 rows of 43 chairs. How many chairs are in the hall?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "Malik says 38 × 24 = 612. Is that reasonable? Find the right product.", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "Freya says 7 × 3,250 = 2,275. Is that reasonable? Explain, then fix it.", "answer": "lines", "lines": 2, "work": 0.6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Estimate first with friendly numbers. Then you will know whether your exact answer makes sense.",
+        "show": [{"text": "38 × 24"}, {"text": "about 40 × 25 = 1,000"}, {"text": "exactly 912"}]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the best estimate for 6 × 1,982?",
+        "options": [
+          {"text": "6 × 1,000 = 6,000"},
+          {"text": "6 × 100 = 600"},
+          {"text": "6 × 2,000 = 12,000"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Is 1,982 closer to 1,000 or to 2,000?",
+          "Round 1,982 to the nearest thousand, then multiply by 6."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Now find exactly: what is 6 times 1982?",
+        "a": 6,
+        "b": 1982,
+        "op": "×",
+        "options": [1892, 11892, 11982],
+        "answer": 11892,
+        "hints": [
+          "Use partial products: 6,000 and 5,400 and 480 and 12.",
+          "Your answer should be a little less than 12,000. Is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sam says 38 × 24 = 612. Is that reasonable?",
+        "options": [
+          {"text": "No, it should be close to 1,000"},
+          {"text": "Yes, it looks about right"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Round 38 to 40 and 24 to 25. What is 40 × 25?",
+          "Is 612 close to your estimate?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A school buys 14 boxes with 36 pencils in each box. How many pencils?",
+        "a": 14,
+        "b": 36,
+        "op": "×",
+        "options": [404, 504, 514],
+        "answer": 504,
+        "hints": [
+          "Estimate: 10 boxes would be 360, so it is more than that.",
+          "Split 14 into 10 and 4. Find 10 × 36 and 4 × 36, then add."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A farm packs 3250 eggs each day. How many eggs does it pack in 7 days?",
+        "a": 7,
+        "b": 3250,
+        "op": "×",
+        "options": [21750, 22750, 23750],
+        "answer": 22750,
+        "hints": [
+          "Estimate: 7 × 3,000 is 21,000, so the answer is a bit more.",
+          "Partial products: 21,000 and 1,400 and 350. Add them."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which equation explains 8 × 112?",
+        "options": [
+          {"text": "8 × 100 + 10 + 2"},
+          {"text": "8 × 100 + 8 × 10 + 8 × 2"},
+          {"text": "8 + 112"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Split 112 by place: 100 + 10 + 2.",
+          "Every part gets multiplied by 8. Which one does that?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A hall has 27 rows of 43 chairs. How many chairs?",
+        "a": 27,
+        "b": 43,
+        "op": "×",
+        "options": [1061, 1161, 1171],
+        "answer": 1161,
+        "hints": [
+          "Estimate: 30 × 40 is 1,200.",
+          "Partial products: 20 × 43 is 860 and 7 × 43 is 301. Add them."
+        ],
+        "praise": "You estimated, worked it out, and your answer was close to your guess."
+      },
+      {
+        "type": "done",
+        "say": "You estimated, multiplied and checked that every answer made sense.",
+        "offscreen": "Find something at home that comes in rows, like eggs or tiles. Estimate how many, then work it out exactly."
+      }
+    ]
+  }
+}

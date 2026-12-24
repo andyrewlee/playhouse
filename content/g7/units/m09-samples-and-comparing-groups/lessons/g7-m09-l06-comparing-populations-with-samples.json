@@ -1,0 +1,166 @@
+{
+  "id": "g7-m09-l06",
+  "order": 6,
+  "title": "Comparing populations with samples",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.SP.B.4", "MP3"],
+  "objective": "Your child uses random samples from two populations to compare them: they choose the measures that fit the data (medians and IQRs for skewed data, means and MADs for roughly symmetric data), compare the centers against the spread, and write a careful conclusion about the populations, such as \"words in this grade 7 science book tend to be longer than words in this grade 4 book, though many words in both are short.\" They explain why a small gap is not evidence of a real difference, and why repeated samples that agree make a conclusion stronger.",
+  "objectiveChild": "I can use random samples to compare two populations and explain how sure I can be.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Two books written for different ages",
+    "Small slips of paper numbered 0 to 9",
+    "A paper bag",
+    "Index cards and a marker",
+    "Long strips of paper for number lines",
+    "Colored pencils",
+    "A calculator",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "comparative inference", "meaning": "A conclusion about how two populations differ, drawn from random samples of each."},
+    {"word": "measure of center", "meaning": "One number for a typical value: the mean or the median."},
+    {"word": "measure of variability", "meaning": "One number for how spread out the values are: the MAD, the IQR or the range."},
+    {"word": "tend to", "meaning": "Words for a difference that holds on the whole, but not for every single member."}
+  ],
+  "prerequisites": ["g7-m09-l05", "g6-m13-l06"],
+  "checks": [
+    {
+      "id": "g7-m09-l06-c1",
+      "prompt": "Write: Newspaper words: 2, 4, 5, 6, 7, 8, 10. Picture book words: 1, 2, 3, 3, 4, 5, 6 (random samples, lengths in letters). Say: 'Find each median and IQR, and compare the word lengths in the newspaper and the picture book.'",
+      "lookFor": "Newspaper: median 6, Q1 4, Q3 8, IQR 4. Picture book: median 3, Q1 2, Q3 5, IQR 3. The medians are 3 letters apart, about 1 IQR, so newspaper words tend to be longer, but the lengths overlap from 2 to 6. A careful sentence uses \"tend to\" and names both the gap and the overlap.",
+      "ifNotYet": "Draw both box plots on one number line and ask 'Where do the boxes overlap? How far apart are the middle lines?' Compare one pair of small samples a day for a week.",
+      "standards": ["7.SP.B.4"],
+      "milestone": "Finds both summaries and writes a conclusion with \"tend to\" and the overlap."
+    },
+    {
+      "id": "g7-m09-l06-c2",
+      "prompt": "Say: 'A random sample of 30 students at School X had a mean commute of 18 minutes with a MAD of 4 minutes. A random sample of 30 at School Y had a mean of 26 minutes with a MAD of 4. What can you say about the commutes of all the students at the two schools?'",
+      "lookFor": "The means are 8 minutes apart, which is 2 MADs, a noticeable difference. Students at School Y probably tend to have longer commutes than students at School X, though some X students travel longer than some Y students.",
+      "ifNotYet": "Sketch two hills on a number line with centers 18 and 26 and lay two 4-minute strips between them. Ask 'Is this gap big compared with the spread?'",
+      "standards": ["7.SP.B.4", "MP3"],
+      "milestone": "Uses the gap in MADs to make a hedged claim about both populations."
+    },
+    {
+      "id": "g7-m09-l06-c3",
+      "prompt": "Say: 'A random sample of 10 plants given a new fertilizer grew a mean of 25 cm, with a MAD of 3 cm. A random sample of 10 plants without it grew a mean of 24 cm, also with a MAD of 3 cm. The fertilizer company says its product makes plants grow taller. Convince me whether these samples back that up.'",
+      "lookFor": "No. The gap is 1 cm, only a third of a MAD, so the two groups overlap almost completely. A gap that small could easily come from which plants happened to be sampled, so these samples are not evidence that the fertilizer works.",
+      "ifNotYet": "Recall the bean samples from lesson 4: two samples from the same bag differed by more than this. Ask 'Could two random samples of the very same plants be 1 cm apart just by chance?'",
+      "standards": ["7.SP.B.4", "MP3"],
+      "milestone": "Says a gap that small compared with the spread is not evidence."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m09-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Comparing populations with samples",
+        "instructions_parent": "Assume every sample is random unless the problem says otherwise. For each comparison, your child chooses measures (means and MADs, or medians and IQRs), compares the gap with the spread in the work space, and writes one careful sentence.",
+        "items": [
+          {"type": "problem", "text": "Random samples of 9 dogs from two shelters weighed (in pounds) Shelter A: 12, 15, 18, 20, 22, 25, 30, 35, 70 and Shelter B: 30, 35, 40, 42, 45, 48, 50, 55, 60. Which measures fit? Compare the two shelters.", "answer": "lines", "lines": 2, "work": 0.8},
+          {"type": "problem", "text": "Random samples of 25 students from two schools: School P's students do a mean of 6 hours of homework a week, with a MAD of 1.5 hours; School Q's do a mean of 9 hours, with a MAD of 1.5. Compare the schools.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Random samples of 12 batteries: brand M lasted a mean of 40 hours and brand N a mean of 41.5 hours, both with MADs of 6 hours. Does brand N last longer?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Pizza Place A's sampled delivery times were 21, 25, 27, 31, 31, 35, 37 and 41 minutes. Place B's were 20, 23, 27, 30, 30, 33, 37 and 40 minutes. Find each mean and MAD. Is either place faster?", "answer": "lines", "lines": 1, "work": 0.5, "visual": {"kind": "table", "rows": [["Place A (min)", "21", "25", "27", "31", "31", "35", "37", "41"], ["distance from mean", "", "", "", "", "", "", "", ""], ["Place B (min)", "20", "23", "27", "30", "30", "33", "37", "40"], ["distance from mean", "", "", "", "", "", "", "", ""]], "header": false, "min_cell": 0.5}},
+          {"type": "problem", "text": "Random samples of people at two concerts had these ages. Concert 1: least 12, Q1 14, median 16, Q3 19, greatest 45. Concert 2: least 18, Q1 35, median 42, Q3 50, greatest 70. Compare the audiences.", "answer": "lines", "lines": 2, "visual": {"kind": "box-plot", "from": 10, "to": 70, "step": 5, "label_every": 2, "title": "Ages of people at two concerts", "plots": [{"label": "Concert 1", "min": 12, "q1": 14, "median": 16, "q3": 19, "max": 45}, {"label": "Concert 2", "min": 18, "q1": 35, "median": 42, "q3": 50, "max": 70}]}},
+          {"type": "problem", "text": "Lucas compared two books by taking the first 15 words on page 1 of each. Why might his comparison be unfair? What should he do instead?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Five pairs of random samples of 20 tomatoes from two farms had these mean weights in grams. Farm A: 150, 148, 153, 151, 149. Farm B: 147, 152, 149, 150, 151. Are Farm A's tomatoes heavier?", "answer": "lines", "lines": 2, "visual": {"kind": "table", "rows": [["pair", "1", "2", "3", "4", "5"], ["Farm A", "150", "148", "153", "151", "149"], ["Farm B", "147", "152", "149", "150", "151"]], "min_cell": 0.6}},
+          {"type": "problem", "text": "Which measures would you use to compare (a) house prices in two towns, where a few houses cost far more than the rest, and (b) the heights of two large groups of adults?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Ava wrote: \"Every word in the grade 7 science book is longer than every word in the grade 4 book.\" Rewrite her sentence so that it matches the Day 1 samples.", "answer": "lines", "lines": 2, "visual": [{"kind": "card", "title": "The word samples from the lesson", "text": "Random sample of 15 words from a grade 7 science book (letters): 2, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 10, 12. Random sample of 15 words from a grade 4 book: 2, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 6, 6, 7, 8."}, {"kind": "box-plot", "from": 0, "to": 14, "step": 1, "label_every": 2, "title": "Word lengths (letters)", "plots": [{"label": "Grade 7", "min": 2, "q1": 4, "median": 6, "q3": 8, "max": 12}, {"label": "Grade 4", "min": 2, "q1": 3, "median": 4, "q3": 6, "max": 8}]}]},
+          {"type": "problem", "text": "Plan a study to compare the number of pages in picture books and chapter books at your library. Name the two populations, how you would sample, and which measures you would compare.", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "To compare two populations: take a random sample from each, choose measures that fit the data, compare the gap between the centers with the spread, and say what you found with words like 'tend to'.", "show": [{"text": "1. Random sample from each population"}, {"text": "2. Center and spread of each"}, {"text": "3. Gap compared with spread"}, {"text": "4. A careful conclusion"}]},
+      {
+        "type": "choose",
+        "say": "Word lengths are skewed right: most words are short, with a few very long ones. Which measures should you use to compare word lengths in two books?",
+        "options": [{"text": "Means and MADs"}, {"text": "Medians and IQRs"}, {"text": "Just the longest word in each sample"}],
+        "answer": 1,
+        "hints": [
+          "Which measures does one very long word barely move: the median and the IQR, or the mean and the MAD?",
+          "For skewed data, we use the measures that resist the long tail. Which pair is that?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A random sample of words from a science book for older students has a median of 6 letters. A random sample from a book for younger readers has a median of 4 letters. How many letters apart are the medians?",
+        "a": 6,
+        "b": 4,
+        "op": "-",
+        "options": [1, 2, 10],
+        "answer": 2,
+        "hints": [
+          "The gap is the distance between the medians. Do you add or subtract?",
+          "Subtract the smaller median from the larger one."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The medians are 6 and 4 letters, and the IQRs are 4 and 3 letters. The boxes of the two box plots overlap from 4 to 6. Which conclusion is best?",
+        "options": [{"text": "Every word in the grade 7 book is longer than every word in the grade 4 book"}, {"text": "The samples show no difference at all"}, {"text": "Words in the grade 7 book tend to be longer, but many words in both books are short"}],
+        "answer": 2,
+        "hints": [
+          "The medians differ, so is there no difference at all? And the boxes overlap, so is every word longer?",
+          "A careful conclusion names the difference and the overlap, with words like 'tend to'."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Random samples: seventh graders sleep a mean of 9 hours on school nights, and high school seniors a mean of 7 hours. Both MADs are about 0.7 hours. About how many MADs apart are the means?",
+        "options": [{"text": "About 3"}, {"text": "About 1"}, {"text": "About 14"}],
+        "answer": 0,
+        "hints": [
+          "First find the gap between the means in hours. Then ask how many 0.7-hour steps fit in it.",
+          "The gap is 2 hours. 0.7 × 3 = 2.1, which is close to 2."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Random samples of delivery times: Pizza Place A has a mean of 31 minutes, and Place B has a mean of 30 minutes. Both MADs are 5 minutes. Is Place B faster?",
+        "options": [{"text": "Yes, B is a minute faster, so B is faster"}, {"text": "No clear evidence: the gap is only a fifth of a MAD"}, {"text": "Yes, because B's mean is smaller"}],
+        "answer": 1,
+        "hints": [
+          "Compare the gap with the spread: 1 minute is how many MADs?",
+          "Two random samples from the same pizza place could easily differ by a minute. Is a fifth of a MAD a real difference?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mia took five pairs of random samples of words from the two books. The grade 7 sample's median was higher every time. What does that add?",
+        "options": [{"text": "It makes the conclusion more convincing, because it wasn't one lucky sample"}, {"text": "Nothing, because one pair of samples is always enough"}, {"text": "It proves every grade 7 word is longer"}],
+        "answer": 0,
+        "hints": [
+          "From lesson 4: can one sample be off just by chance? What if five samples all point the same way?",
+          "Repeated samples that agree make luck an unlikely explanation. Does that prove something about every single word, though?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each comparison of random samples: good evidence of a difference, or not enough evidence?",
+        "bins": [{"text": "Good evidence of a difference"}, {"text": "Not enough evidence"}],
+        "items": [
+          {"text": "Means 9 and 7 hours, MADs about 0.7 hours", "bin": 0},
+          {"text": "Means 31 and 30 minutes, MADs 5 minutes", "bin": 1},
+          {"text": "Medians 45 and 15 pounds, IQRs about 10 pounds", "bin": 0},
+          {"text": "Means 25 and 24 cm, MADs 3 cm", "bin": 1},
+          {"text": "Means 26 and 18 minutes, MADs 4 minutes", "bin": 0}
+        ],
+        "hints": [
+          "For each one, find the gap between the centers and compare it with the spread.",
+          "A gap of 2 or more spreads is good evidence; a gap of a fraction of a spread is not. Divide each gap by its spread."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You compared two populations from random samples and said how sure you could be.",
+        "offscreen": "Pick 10 random words from a picture book and 10 from a grown-up book. Compare their medians and IQRs. Write one careful sentence."
+      }
+    ]
+  }
+}

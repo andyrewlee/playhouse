@@ -1,0 +1,102 @@
+{
+  "id": "k3-h01-l01",
+  "order": 1,
+  "title": "A game with no rules",
+  "strand": "history",
+  "domain": "Civics",
+  "standards": ["D2.Civ.3.K-2", "D2.Civ.12.K-2"],
+  "objective": "Your child plays a game that has no rules, fixes it, and explains what rules are for: keeping people safe, keeping things fair and taking care of shared places. They tell how a rule works in a public place such as a pool or a library.",
+  "objectiveChild": "I can tell what a rule is for.",
+  "durationMin": 18,
+  "sessions": 2,
+  "materials": ["A die", "10 coins", "Two small toys", "Paper and crayons"],
+  "vocabulary": [
+    { "word": "rule", "meaning": "Something people agree to do, or not to do." },
+    { "word": "fair", "meaning": "Everyone gets a turn or a chance they can agree on." },
+    { "word": "safe", "meaning": "Not likely to get hurt." }
+  ],
+  "prerequisites": ["k3-r01-l01"],
+  "checks": [
+    {
+      "id": "k3-h01-l01-c1",
+      "prompt": "Say: 'Let's play a game with these coins. Go!' and wait. Then ask: 'What do we need before we can play? Why?'",
+      "lookFor": "Says that the game needs rules, names one such as taking turns or how to win, and gives a reason like 'so it's fair' or 'so we know what to do'.",
+      "ifNotYet": "Play a game they know and leave out one rule each day. Let your child catch what is missing and tell you why it matters.",
+      "standards": ["D2.Civ.3.K-2"],
+      "milestone": "Tells what a rule is for."
+    },
+    {
+      "id": "k3-h01-l01-c2",
+      "prompt": "Say: 'Pick the pool, the library or the playground. Tell me a rule there. How does it help the people?'",
+      "lookFor": "Names a sensible rule for that place and says how it keeps people safe, keeps it fair or takes care of the place.",
+      "ifNotYet": "Visit one of the places. Find one rule together and act out, with toys, what would happen if nobody followed it.",
+      "standards": ["D2.Civ.12.K-2"],
+      "milestone": "Tells how a rule works in a public place."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-h01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "A game with no rules",
+        "instructions_parent": "Read each one aloud. Have a red and a green crayon ready for number 3. Your child tells, circles, colors or draws, and you can write down their words.",
+        "items": [
+          { "type": "oral", "text": "What was the matter with our game when it had no rules?" },
+          { "type": "choice", "text": "At the pool, people must walk, not run. What is that rule for?", "choices": ["to keep people safe", "to help someone win"] },
+          { "type": "problem", "text": "Color the light that means **stop** red. Color the light that means **go** green. What could happen if the lights broke?", "answer": "none", "visual": { "kind": "figure", "width": 6, "height": 1.9, "shapes": [
+            { "rect": [2.4, 0.1, 1.0, 1.7], "fill": "gray" }, { "circle": [2.9, 1.35, 0.34], "fill": "#ffffff" }, { "circle": [2.9, 0.55, 0.34], "fill": "#ffffff" },
+            { "text": "stop", "at": [3.65, 1.27], "size": 14 }, { "text": "go", "at": [3.65, 0.47], "size": 14 } ] } },
+          { "type": "problem", "text": "Draw a rule that helps people share at a playground.", "answer": "space", "space": 1.2 },
+          { "type": "oral", "text": "A new library opens, and it has no rules yet. Make up one rule for it. Tell me what your rule is for." }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 5,
+    "screens": [
+      { "type": "show", "say": "Rules help people play, share and stay safe. What do you remember about rules?", "show": [{ "picture": "dice" }, { "picture": "slide" }] },
+      {
+        "type": "choose",
+        "say": "Two kids want one slide at the same time. Which rule helps?",
+        "options": [{ "text": "The biggest kid goes" }, { "text": "Take turns" }, { "text": "Push hard" }],
+        "answer": 1,
+        "hints": ["Which rule would you like if you were the smaller kid?", "A fair rule gives each of them a chance."]
+      },
+      {
+        "type": "choose",
+        "say": "Which place needs the rule: walk, the floor is wet?",
+        "options": [{ "picture": "swim" }, { "picture": "farm" }, { "picture": "bed" }],
+        "answer": 0,
+        "hints": ["Where do drips and splashes make the floor slippery?", "People go there to swim."]
+      },
+      {
+        "type": "sort",
+        "say": "What is the rule for? Is it to keep us safe, or to make it fair?",
+        "bins": [{ "text": "Safe" }, { "text": "Fair" }],
+        "items": [
+          { "text": "Buckle your seat belt", "bin": 0 },
+          { "text": "One turn each", "bin": 1 },
+          { "text": "Hold hands to cross", "bin": 0 },
+          { "text": "Same number of cards", "bin": 1 }
+        ],
+        "hints": ["Would somebody get hurt, or would somebody feel cheated?", "Safe rules stop you from getting hurt. Fair rules give everyone the same chance."]
+      },
+      {
+        "type": "choose",
+        "say": "Nobody at the library brings books back. What happens?",
+        "options": [{ "text": "The shelves fill up" }, { "text": "Nothing changes" }, { "text": "There are no books to borrow" }],
+        "answer": 2,
+        "hints": ["Where would all the books be?", "If they're at people's houses, what is left on the shelf?"]
+      },
+      {
+        "type": "choose",
+        "say": "Who has to stop at a red light?",
+        "options": [{ "text": "Only slow drivers" }, { "text": "Only new drivers" }, { "text": "All drivers" }],
+        "answer": 2,
+        "hints": ["What if only some of the cars stopped?", "The light works because everyone follows the same rule."]
+      },
+      { "type": "done", "say": "You know what rules are for!", "offscreen": "Find one rule in your kitchen. Tell someone what it is for." }
+    ]
+  }
+}

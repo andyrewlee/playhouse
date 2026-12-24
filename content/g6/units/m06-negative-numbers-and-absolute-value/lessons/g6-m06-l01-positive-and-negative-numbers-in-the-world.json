@@ -1,0 +1,155 @@
+{
+  "id": "g6-m06-l01",
+  "order": 1,
+  "title": "Positive and negative numbers in the world",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.NS.C.5", "MP2"],
+  "objective": "Your child learns that positive and negative numbers describe amounts that go in opposite directions or have opposite values: temperatures above and below zero, elevations above and below sea level, money put into and taken out of an account, yards gained and lost. They write a signed number for each situation (8 degrees below zero is −8 °C) and explain what 0 means in that situation (the freezing point of water, sea level, no change in the account).",
+  "objectiveChild": "I can use positive and negative numbers to describe opposite amounts and explain what 0 means in each situation.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A phone or computer with a weather app, or a written list of city temperatures",
+    "Masking tape",
+    "A ruler",
+    "A marker",
+    "Sticky notes",
+    "Index cards",
+    "A small toy figure or game piece",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "positive number", "meaning": "A number greater than 0, such as 7 or 2.5. It can be written with a plus sign (+7), but usually the sign is left off."},
+    {"word": "negative number", "meaning": "A number less than 0, written with a minus sign in front, such as −7. Read it as 'negative 7'."},
+    {"word": "integer", "meaning": "A whole number or the opposite of one: ..., −3, −2, −1, 0, 1, 2, 3, ... Fractions and decimals like 2.5 are not integers."},
+    {"word": "sea level", "meaning": "The average height of the surface of the ocean. It counts as 0 when we measure how high or low a place is."},
+    {"word": "credit and debit", "meaning": "A credit is money added to an account, a positive change. A debit is money taken out, a negative change."}
+  ],
+  "prerequisites": ["g5-m10-l01", "g5-m02-l05"],
+  "checks": [
+    {
+      "id": "g6-m06-l01-c1",
+      "prompt": "Say: 'Write a number for each one: a temperature 8 degrees Celsius below zero, a trail 450 feet above sea level, and a debit of 25 dollars from a bank account. Then tell me what 0 means in each one.'",
+      "lookFor": "−8 °C, 450 feet (or +450 feet) and −25 dollars. 0 °C is the temperature at which water freezes, 0 feet is sea level, and 0 dollars of change means no money went in or out.",
+      "ifNotYet": "Ask 'Is it above or below the starting point? Up or down? In or out?' before writing each number, and point to 0 on a drawn number line or thermometer. Do two situations a day for a week, then ask again.",
+      "standards": ["6.NS.C.5", "MP2"],
+      "milestone": "All checks right on one day, with a sign and a meaning for 0 given for each situation."
+    },
+    {
+      "id": "g6-m06-l01-c2",
+      "prompt": "Say: 'A diver is 12 meters below the surface of a lake. A gull is flying 12 meters above it. Write a number for each. What does 0 stand for here? What is the same about the two numbers, and what is different?'",
+      "lookFor": "−12 meters and 12 meters. 0 is the surface of the lake. Both are 12 meters from the surface, but in opposite directions, so the signs are different.",
+      "ifNotYet": "Draw a vertical line with the water surface marked 0 and act it out with a toy going up and down. Ask 'Which way did it move from 0? How far?' Do one up-and-down story a day for a week.",
+      "standards": ["6.NS.C.5"],
+      "milestone": "All checks right on one day, with a sign and a meaning for 0 given for each situation."
+    },
+    {
+      "id": "g6-m06-l01-c3",
+      "prompt": "Write −15 on a card. Say: 'Tell me two different real situations this number could describe, and what 0 means in each one.'",
+      "lookFor": "Two different situations, such as 15 degrees below zero (0 is zero degrees), a loss of 15 yards in football (0 is no gain or loss), or 15 meters below sea level (0 is sea level).",
+      "ifNotYet": "Give a list of starters: temperature, elevation, money, points in a game, floors in a building. Ask 'What would −15 mean for this one?' Make up one together each day for a week.",
+      "standards": ["6.NS.C.5", "MP2"],
+      "milestone": "All checks right on one day, with a sign and a meaning for 0 given for each situation."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m06-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Positive and negative numbers in the world",
+        "instructions_parent": "Your child writes a signed number for each situation and, where asked, what 0 means. Talk through problems 8 to 10 together if writing gets in the way of the ideas.",
+        "items": [
+          {"type": "problem", "text": "The car's dashboard says it is 9 degrees Celsius below zero. Write that temperature as a number.", "answer": "box"},
+          {"type": "problem", "text": "Amara puts 60 dollars of birthday money into a savings account. Write a number for the change in the account.", "answer": "box"},
+          {"type": "problem", "text": "The mall's parking garage has 4 levels below the street. What number is the lowest level, and what is level 0?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Kenji finishes a round of mini golf 3 strokes under par. What number describes the score, and what does 0 mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The coldest temperature ever recorded on Earth was about 89 degrees Celsius below zero, at Vostok Station in Antarctica. Write it as a number.", "answer": "box"},
+          {"type": "problem", "text": "A hiker starts at sea level and climbs to 1,250 meters. A cave explorer starts at sea level and goes down to 1,250 meters below. Write a number for each. What is the same and what is different?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Ifeoma's football team gains 8 yards on one play and loses 8 yards on the next. Write a number for each play.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which is the odd one out, and why: −40 dollars as a debt, −40 meters as a depth, +40 °C as a temperature?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Make up two different situations for −6, and say what 0 means in each.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A bookstore's sales were \"−15% from last year\". What does the negative tell you, and what would 0% mean?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Positive numbers are above 0 and negative numbers are below 0. 5 degrees above zero is 5. 5 degrees below zero is negative 5.", "show": [{"text": "5 °C"}, {"text": "0 °C"}, {"text": "−5 °C"}]},
+      {
+        "type": "choose",
+        "say": "Badwater Basin in Death Valley is 282 feet below sea level. Which number gives its elevation?",
+        "options": [{"text": "282 feet"}, {"text": "−282 feet"}, {"text": "0 feet"}],
+        "answer": 1,
+        "hints": [
+          "Is Badwater Basin above sea level or below it?",
+          "Places below sea level get a sign that shows they are under 0. Which sign is that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "On a Celsius thermometer, what does 0 degrees mean?",
+        "options": [{"text": "There is no temperature at all"}, {"text": "The coldest temperature possible"}, {"text": "The temperature at which water freezes"}],
+        "answer": 2,
+        "hints": [
+          "Can a winter day be colder than 0 degrees Celsius? Then is 0 the coldest possible?",
+          "What happens to a puddle when the air reaches 0 degrees Celsius?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each change. Does it get a positive number or a negative number?",
+        "bins": [{"text": "Positive number"}, {"text": "Negative number"}],
+        "items": [
+          {"text": "Deposit 40 dollars", "bin": 0},
+          {"text": "Spend 12 dollars", "bin": 1},
+          {"text": "Climb 300 feet up a hill", "bin": 0},
+          {"text": "Dive 20 meters down", "bin": 1},
+          {"text": "The temperature drops 6 degrees", "bin": 1},
+          {"text": "Gain 5 yards in football", "bin": 0}
+        ],
+        "hints": [
+          "For each one, ask: does the amount go up or down? In or out?",
+          "Going up, putting in and gaining are positive. Going down, taking out and losing are negative."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sam's bank account shows a debit of 30 dollars. Lee's shows a credit of 30 dollars. Which is true?",
+        "options": [{"text": "Sam's change is −30 dollars and Lee's is +30 dollars"}, {"text": "Both changes are +30 dollars"}, {"text": "Sam's change is +30 dollars and Lee's is −30 dollars"}],
+        "answer": 0,
+        "hints": [
+          "A debit takes money out of the account. Does that make the balance go up or down?",
+          "Money taken out is a negative change. What kind of change is money put in?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which situation could the number negative 4 describe?",
+        "options": [{"text": "Climbing 4 floors up in a building"}, {"text": "Earning 4 dollars"}, {"text": "A temperature 4 degrees below zero"}],
+        "answer": 2,
+        "hints": [
+          "A negative number means below 0, down, out or lost. Which option goes that way?",
+          "Climbing up and earning both make an amount bigger. Which one is below 0?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A submarine is at negative 200 meters and a plane is at 200 meters. What does 0 mean here?",
+        "options": [{"text": "Sea level"}, {"text": "The bottom of the ocean"}, {"text": "The highest point the plane can fly"}],
+        "answer": 0,
+        "hints": [
+          "These numbers are elevations. Elevation is measured above or below what?",
+          "The submarine is under the water and the plane is above it. What lies between them?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You used positive and negative numbers for opposite amounts and said what 0 means.",
+        "offscreen": "Look at a weather report together this week. Is any temperature below zero somewhere in the world? Say it as a negative number and say what 0 means."
+      }
+    ]
+  }
+}

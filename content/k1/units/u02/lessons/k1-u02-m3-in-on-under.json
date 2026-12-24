@@ -1,0 +1,109 @@
+{
+  "id": "k1-u02-m3",
+  "order": 3,
+  "title": "In, On, Under",
+  "strand": "math",
+  "domain": "position",
+  "week": 7,
+  "standards": ["K.G.A.1", "L.K.1.e"],
+  "skills": ["geo-position-words", "lv-prepositions"],
+  "foundations": ["P-MATH 10", "P-LC 6"],
+  "objective": "Puts a toy in, on or under something when asked and says where it is.",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "music for freeze dance",
+    "4 feeling faces drawn on a card",
+    "a teddy bear or other soft toy",
+    "a shoebox or basket",
+    "position cards (to print)",
+    "Where Is Teddy page (to print)",
+    "2 spoons"
+  ],
+  "manipulatives": ["position-cards"],
+  "vocabulary": ["in", "on", "under", "where"],
+  "review": ["k1-u01-m3"],
+  "checks": [
+    {
+      "id": "k1-u02-m3-check",
+      "prompt": "on a review day, during cleanup or play, give three directions in mixed order with a toy and a box or chair: in, on, under. Then put the toy in one place and ask where it is.",
+      "lookFor": "on their own, they follow at least 2 of 3 directions and say or show where the toy is with the right word.",
+      "ifNotYet": "Not yet looks like: your child follows only one, or puts the toy anywhere near the box. Not yet goes back to in and on only, with gestures, on review days.",
+      "standards": ["K.G.A.1", "L.K.1.e"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u02-m3.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Where Is Teddy?",
+        "skill_ids": ["geo-position-words", "lv-prepositions"],
+        "instruction_for_parent": "Point to each picture. Ask: Where is Teddy? Your child says in, on or under, with your help. Then ask them to point: Show me Teddy under the box.",
+        "layout": "grid",
+        "items": [
+          {"pictures": ["teddy", "box"], "position": "in", "task": "say where Teddy is"},
+          {"pictures": ["teddy", "box"], "position": "on", "task": "say where Teddy is"},
+          {"pictures": ["teddy", "box"], "position": "under", "task": "say where Teddy is"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 3,
+    "parentIntro": "Sit beside your child. Today: in, on and under. Hide a toy in a box first so they hear the word.",
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Tap the teddy IN the box.",
+        "hints": [
+          "Hmm, let's look again. Teddy IN the box.",
+          "Which teddy is inside?",
+          "This teddy is in the box. Tap it."
+        ],
+        "praise": "You found the teddy in the box!",
+        "parentCard": "Ask: Where is the other teddy?",
+        "options": [{"picture": "teddy-in-box"}, {"picture": "teddy-on-box"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Tap the teddy UNDER the box.",
+        "hints": [
+          "Hmm, let's look again. Teddy UNDER the box.",
+          "Which teddy is down below?",
+          "This teddy is under the box. Tap it."
+        ],
+        "praise": "You found the teddy under the box!",
+        "parentCard": "Show under with your hand.",
+        "options": [{"picture": "teddy-on-box"}, {"picture": "teddy-under-box"}],
+        "answer": 1
+      },
+      {
+        "type": "place",
+        "say": "Put the cat ON the bed.",
+        "hints": [
+          "Hmm, let's try again. The cat goes ON the bed.",
+          "Here is the bed. On top.",
+          "On top of the bed, like this. Now you."
+        ],
+        "praise": "The cat is on the bed. Night night, cat!",
+        "parentCard": "Say it with your child: on the bed.",
+        "items": [{"picture": "cat", "name": "the cat"}],
+        "spots": [{"picture": "bed", "name": "the bed"}],
+        "answer": [0]
+      },
+      {
+        "type": "show",
+        "say": "Where is the dog?",
+        "praise": "Under the chair! You said where.",
+        "parentCard": "Your child says under (or points). Tap thumbs up.",
+        "show": {"picture": "dog-under-chair"}
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's play hide and seek with Teddy.",
+        "offscreen": "Teddy Hide and Seek"
+      }
+    ]
+  }
+}

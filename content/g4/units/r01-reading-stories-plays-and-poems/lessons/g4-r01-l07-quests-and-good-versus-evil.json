@@ -1,0 +1,173 @@
+{
+  "id": "g4-r01-l07",
+  "order": 7,
+  "title": "Quests and good versus evil in tales from two cultures",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.4.9", "RL.4.2"],
+  "objective": "Your child reads a myth from ancient Greece and a folktale from Japan and compares and contrasts how they treat the same theme, good against evil, and the same pattern of events, the quest. They summarize each tale and state a theme of each with details from the text.",
+  "objectiveChild": "I can compare how tales from different cultures tell a quest and show good and evil, and summarize each tale.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The tales Theseus and the Minotaur and Momotaro, the Peach Boy, printed in large type",
+    "A map or globe",
+    "A ball of yarn or string",
+    "Three stuffed animals",
+    "A few crackers",
+    "A large sheet of paper for a comparison chart",
+    "Sticky notes",
+    "A pencil",
+    "12 index cards"
+  ],
+  "vocabulary": [
+    {"word": "quest", "meaning": "A long, hard journey a hero takes to reach a goal or defeat an enemy."},
+    {"word": "pattern of events", "meaning": "A set of steps that many stories follow in the same order."},
+    {"word": "myth", "meaning": "A very old story about gods, heroes or monsters, told by a people long ago."},
+    {"word": "folktale", "meaning": "A story told aloud by a people for many years before it was written down."},
+    {"word": "culture", "meaning": "The ways of life, beliefs and stories shared by a group of people."},
+    {"word": "compare and contrast", "meaning": "Tell how things are alike and how they are different."}
+  ],
+  "prerequisites": ["g4-r01-l06", "g4-r01-l03"],
+  "checks": [
+    {
+      "id": "g4-r01-l07-c1",
+      "prompt": "Ask: 'Both tales are quests. Walk me through the steps of each quest. Which steps are the same?'",
+      "lookFor": "The same pattern in both: the hero hears about an evil that hurts people (the Minotaur eating young people; ogres raiding villages), chooses to leave home to stop it, gets help on the way (Ariadne's thread; the dog, monkey and pheasant), faces the enemy in its own place (the Labyrinth; Ogre Island), wins and returns home.",
+      "ifNotYet": "Make a chart with rows Hears of evil, Leaves home, Gets help, Faces the enemy, Returns. Fill one tale at a time, then ask 'Which rows match?'",
+      "standards": ["RL.4.9"],
+      "milestone": "Compares the pattern of events in two tales from different cultures."
+    },
+    {
+      "id": "g4-r01-l07-c2",
+      "prompt": "Ask: 'How do both tales show good and evil? What is different about how good wins in each one?'",
+      "lookFor": "Alike: evil hurts innocent people, a brave hero puts others first, and good wins. Different: Theseus goes into the maze alone with Ariadne's thread and defeats the Minotaur; Momotaro wins as a team with friends he earned by sharing, and he lets the ogre chief live once it promises never to steal again.",
+      "ifNotYet": "Ask 'Who is evil in each tale? What do they do to people?' Then 'How does each hero win? Alone or with friends? What happens to the enemy?'",
+      "standards": ["RL.4.9", "RL.4.2"],
+      "milestone": "Compares and contrasts how two tales treat a theme, with details."
+    },
+    {
+      "id": "g4-r01-l07-c3",
+      "prompt": "Ask: 'Summarize Momotaro in four or five sentences. Then tell me a theme of the tale.'",
+      "lookFor": "Key events in order: an old couple find a baby in a giant peach and raise him; he sets off to stop the ogres who are raiding villages; he shares dumplings with a dog, a monkey and a pheasant, who join him; together they defeat the ogres; he brings the treasure home. Theme: kindness and teamwork can defeat a strong enemy, or bravery means standing up for others.",
+      "ifNotYet": "Retell with five sticky notes, one per key event. Then ask 'What helped Momotaro win? So what does the tale teach?'",
+      "standards": ["RL.4.2"],
+      "milestone": "Summarizes a tale and states a theme with details."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-r01-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Quests and good versus evil in tales from two cultures",
+        "instructions_parent": "Your child rereads both tales first, reading Momotaro aloud alone. Read each question aloud; your child answers out loud, pointing to the words in the text, then writes a short answer on the lines.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Where does each tale come from? Is each a myth or a folktale?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What is the evil in each tale, and how does it hurt people?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "In a story Bilal reads, a girl named Tala hears that a dragon is burning farms, rides out with her grandmother's map, gets help from a fox, tricks the dragon into a cave and comes home. Name three quest steps it shares with both Theseus and Momotaro.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why do the dog, the monkey and the pheasant join Momotaro?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Who helps Theseus, and how does the help save him?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Summarize Theseus and the Minotaur in four sentences.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Name three steps of the quest pattern that both tales share.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name two differences between the tales.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "How does each tale treat good and evil? What is alike, and what is different?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "State a theme for each tale with one detail.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read both tales together before this game, and find Greece and Japan on a map.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A quest is a journey where a hero sets out to do something hard. People in many cultures tell quest tales about good against evil.",
+        "show": {"text": "Greece: Theseus. Japan: Momotaro."}
+      },
+      {
+        "type": "order",
+        "say": "Put the steps of Theseus's quest in order.",
+        "items": [
+          {"text": "Theseus chooses to go to Crete as one of the fourteen."},
+          {"text": "Ariadne gives him a ball of thread."},
+          {"text": "He unwinds the thread as he walks into the Labyrinth."},
+          {"text": "He defeats the Minotaur."},
+          {"text": "He follows the thread out and leads the young people home."}
+        ],
+        "hints": [
+          "Where does Theseus need to be before anyone can help him?",
+          "He can only follow the thread out after he has unwound it on the way in."
+        ],
+        "praise": "Yes. That's the pattern of his quest, step by step."
+      },
+      {
+        "type": "sort",
+        "say": "Which tale does each detail come from? Some come from both.",
+        "bins": [{"text": "Theseus"}, {"text": "Momotaro"}, {"text": "Both"}],
+        "items": [
+          {"text": "The hero goes into a twisting maze.", "bin": 0},
+          {"text": "The hero shares dumplings with animals.", "bin": 1},
+          {"text": "Someone gives the hero help he needs.", "bin": 2},
+          {"text": "The hero leaves home to stop an evil that hurts people.", "bin": 2}
+        ],
+        "hints": [
+          "Which tale has a Labyrinth? Which has a dog, a monkey and a pheasant?",
+          "Did both heroes get help? Did both leave home to protect others?"
+        ],
+        "praise": "Nice. Different details, the same quest pattern."
+      },
+      {
+        "type": "choose",
+        "say": "How do both tales treat good and evil?",
+        "options": [
+          {"text": "Evil wins in the end."},
+          {"text": "A brave, good hero stands up to an evil that hurts innocent people, and good wins."},
+          {"text": "Nobody in either tale is good or evil."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Who is evil in each tale, and what do they do to people?",
+          "How does each tale end for the people who were being hurt?"
+        ],
+        "praise": "Right. Both cultures tell the same big idea: good stands up to evil."
+      },
+      {
+        "type": "choose",
+        "say": "What is one big difference in how the two heroes win?",
+        "options": [
+          {"text": "Theseus has animal friends, and Momotaro has a thread."},
+          {"text": "Neither hero wins."},
+          {"text": "Theseus goes into the maze alone with a thread, while Momotaro wins with a team of friends he earned by sharing."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Who walked into the Labyrinth with Theseus?",
+          "How did Momotaro get his three friends to join him?"
+        ],
+        "praise": "Yes. One hero wins with a clever gift, the other with a team."
+      },
+      {
+        "type": "choose",
+        "say": "Which is a theme of Momotaro?",
+        "options": [
+          {"text": "Kindness and teamwork can defeat a strong enemy."},
+          {"text": "Peaches can be very big."},
+          {"text": "Ogres live on islands."}
+        ],
+        "answer": 0,
+        "hints": [
+          "A theme is a lesson about life. Which choice is a lesson, not a fact from the tale?",
+          "Why did the animals join Momotaro, and how did they help him win?"
+        ],
+        "praise": "Right. His sharing built the team that won."
+      },
+      {
+        "type": "done",
+        "say": "You compared quests from Greece and Japan and found how each one shows good and evil!",
+        "offscreen": "Think of a movie with a quest. Tell someone at home its steps: the evil, leaving home, the helpers, the big fight and coming home."
+      }
+    ]
+  }
+}

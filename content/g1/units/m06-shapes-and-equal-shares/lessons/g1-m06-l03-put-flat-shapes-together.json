@@ -1,0 +1,153 @@
+{
+  "id": "g1-m06-l03",
+  "order": 3,
+  "title": "Put flat shapes together",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["1.G.A.2", "MP7"],
+  "objective": "Your child puts flat shapes together (squares, rectangles, triangles, trapezoids, half-circles and quarter-circles) to make a new, bigger shape, and names the shape they made. Then they use that new shape as a building piece to make another shape, such as two squares built from triangles that join into a rectangle.",
+  "objectiveChild": "I can put flat shapes together to make a new shape, and use it to build again.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A slice of toast or bread",
+    "Card from a cereal box",
+    "Scissors",
+    "A ruler",
+    "A cup to trace for circles",
+    "Tape",
+    "A crayon",
+    "A pencil",
+    "A sheet of paper",
+    "10 dried beans",
+    "A timer"
+  ],
+  "vocabulary": [
+    {"word": "half-circle", "meaning": "A shape like a circle cut straight across the middle: one curved side and one flat side."},
+    {"word": "quarter-circle", "meaning": "A shape like a circle cut into 4 matching pieces: one curved side and two straight sides with a square corner."},
+    {"word": "trapezoid", "meaning": "A flat shape with 4 straight sides, where two of the sides run the same way like train tracks."},
+    {"word": "compose", "meaning": "To put parts together to make something new."}
+  ],
+  "prerequisites": ["g1-m06-l02", "k3-m04-l08"],
+  "checks": [
+    {
+      "id": "g1-m06-l03-c1",
+      "prompt": "Hand your child 2 matching triangles cut from one square. Say: 'Put these together to make a square. Now make a different shape with the same 2 triangles.'",
+      "lookFor": "A square, then a different shape such as a bigger triangle, and your child names both.",
+      "ifNotYet": "Lay the two triangles on the square they were cut from, like a puzzle. Then slide one triangle off and ask 'What else could they make?'",
+      "standards": ["1.G.A.2"],
+      "milestone": "All checks right on one day, naming the new shape without help."
+    },
+    {
+      "id": "g1-m06-l03-c2",
+      "prompt": "Hand your child 4 quarter-circles. Say: 'What shape can you make with all of these?'",
+      "lookFor": "A whole circle, made with the square corners meeting in the middle.",
+      "ifNotYet": "Start with 2 half-circles to make a circle, then cut each half-circle in half and build the circle again from 4 pieces.",
+      "standards": ["1.G.A.2"],
+      "milestone": "All checks right on one day, naming the new shape without help."
+    },
+    {
+      "id": "g1-m06-l03-c3",
+      "prompt": "Say: 'Make a square from 2 triangles. Make another one. Now put your 2 squares together. What did you make?'",
+      "lookFor": "A rectangle made of the two triangle-squares, and your child says it was built from squares that were built from triangles.",
+      "ifNotYet": "Play Build It Bigger (in this lesson's hands-on activities) for a few days, always naming the shape made at each step.",
+      "standards": ["1.G.A.2"],
+      "milestone": "All checks right on one day, naming the new shape without help."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-m06-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Put flat shapes together",
+        "instructions_parent": "Keep the card shapes nearby. Read each problem aloud; your child builds it with the cards, then writes the answer, ticks Done, or names the shapes on the lines.",
+        "items": [
+          {"type": "problem", "text": "Aiyana puts 2 square crackers side by side. What shape do they make?", "answer": "box", "box_width": 2.2, "visual": {"kind": "shapes", "shapes": ["square", "square"], "size": 0.7}},
+          {"type": "problem", "text": "Pavel puts 2 half-circle cookies together, flat side to flat side. What shape do they make?", "answer": "box", "box_width": 2.2, "visual": {"kind": "shapes", "shapes": ["half-circle", "half-circle"], "size": 0.7}},
+          {"type": "problem", "text": "A round pizza is cut into quarter-circle slices. How many quarter-circles make the whole pizza?", "answer": "box"},
+          {"type": "problem", "text": "How many quarter-circles make a half-circle?", "answer": "box"},
+          {"type": "oral", "text": "Make a square from 2 triangles."},
+          {"type": "problem", "text": "Put 2 trapezoids together, long side to long side. How many sides does the new shape have? What is it called?\n___ sides. It is a ______________.", "answer": "none", "visual": {"kind": "shapes", "shapes": ["trapezoid", "trapezoid"], "size": 0.8}},
+          {"type": "problem", "text": "Make a square from 2 triangles twice. How many triangles did you use?", "answer": "box"},
+          {"type": "problem", "text": "Put your 2 triangle-squares together. What shape did you make?", "answer": "box", "box_width": 2.2},
+          {"type": "oral", "text": "Make a big triangle from 2 small triangles."},
+          {"type": "problem", "text": "Aiyana is making a card for her grandma. Make a house or a boat from at least 4 card shapes. Name every shape you used.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Flat shapes can go together to make a new shape. 2 triangles can make a square.", "show": [{"shape": "triangle"}, {"shape": "triangle", "rotate": 180}, {"text": "make"}, {"shape": "square"}]},
+      {
+        "type": "choose",
+        "say": "Put 2 half-circles together, flat side to flat side. What shape do they make?",
+        "options": [{"shape": "square"}, {"shape": "triangle"}, {"shape": "circle"}],
+        "answer": 2,
+        "hints": [
+          "Each half-circle has one curved side. Where do the curved sides go when you push the flat sides together?",
+          "The new shape is round all the way around. Which one is round?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many quarter-circles make a whole circle?",
+        "options": [{"numeral": 4}, {"numeral": 2}, {"numeral": 3}],
+        "answer": 0,
+        "hints": [
+          "Lay quarter-circles on a whole circle, one at a time. Is the circle full yet?",
+          "2 quarter-circles make a half-circle. How many make 2 half-circles?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Put 2 squares side by side. What new shape do they make?",
+        "options": [{"shape": "triangle"}, {"shape": "rectangle"}, {"shape": "hexagon"}],
+        "answer": 1,
+        "hints": [
+          "Count the sides around the outside of the two squares together.",
+          "It has 4 sides and 4 square corners, and it is longer than it is tall. What shape is that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Put 2 trapezoids together, long side to long side. How many sides does the new shape have?",
+        "options": [{"numeral": 4}, {"numeral": 6}, {"numeral": 8}],
+        "answer": 1,
+        "hints": [
+          "The two long sides are now inside the shape, so they don't count. Each trapezoid has 3 other sides.",
+          "3 sides from one trapezoid and 3 from the other. How many is that?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Ana makes a square from 2 triangles. She makes 2 squares like that. How many triangles does she use?",
+        "a": 2,
+        "b": 2,
+        "op": "+",
+        "options": [2, 4, 6],
+        "answer": 4,
+        "hints": [
+          "One square is 2 triangles. The other square is 2 more triangles.",
+          "2 and 2 more. Count them on your fingers. How many?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A house picture has a triangle roof sitting on a square. Which 2 shapes make the house?",
+        "options": [{"text": "a triangle and a square"}, {"text": "a circle and a square"}, {"text": "2 triangles"}],
+        "answer": 0,
+        "hints": [
+          "What shape is the roof? It has 3 sides.",
+          "The roof is a triangle. What shape is under the roof?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You put shapes together to make new shapes.",
+        "offscreen": "Make a picture from your card shapes, such as a robot, a boat or a house. Tell a grown-up which shapes you used."
+      }
+    ]
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "id": "g6-h01-l04",
+  "order": 4,
+  "title": "Maps that explain settlement",
+  "strand": "history",
+  "domain": "Geography",
+  "standards": ["D2.Geo.1.6-8", "D2.Geo.3.6-8"],
+  "objective": "Your child plots early farming villages and later cities of the Fertile Crescent on a grid, adds layers for rain and rivers, and uses the pattern, on paper and on a satellite map, to explain where people settled.",
+  "objectiveChild": "I can build a map with layers and use it to explain why people settled where they did.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "Graph paper",
+    "Colored pencils in four colors and a ruler",
+    "Scrap paper",
+    "A phone or computer to look at a satellite map together",
+    "Baking paper or other see-through paper"
+  ],
+  "vocabulary": [
+    { "word": "thematic map", "meaning": "A map made to show one topic, such as rain or how many people live in each place." },
+    { "word": "layer", "meaning": "One kind of information on a map, which can be laid over another." },
+    { "word": "irrigation", "meaning": "Leading water to fields through channels." },
+    { "word": "tell", "meaning": "A mound built up over many years from the remains of old mud-brick houses." },
+    { "word": "settlement", "meaning": "A place where people live together, from a tiny village to a city." }
+  ],
+  "prerequisites": ["g6-h01-l03"],
+  "checks": [
+    {
+      "id": "g6-h01-l04-c1",
+      "prompt": "Give your child graph paper. Say: 'Make a map of an invented land with a river, dry land, wet hills and six villages. Give it a title and a key. Then tell me what your map explains.'",
+      "lookFor": "A readable map with a title and key, and villages placed for reasons to do with water, land or safety. Your child says what pattern it shows.",
+      "ifNotYet": "Start from your own street. Plot six houses and one layer, such as the road, and finish 'The homes are here because ____.' Then try the invented land.",
+      "standards": ["D2.Geo.1.6-8"],
+      "milestone": "Builds a map with layers that explains a pattern."
+    },
+    {
+      "id": "g6-h01-l04-c2",
+      "prompt": "Open a satellite map of a place neither of you knows. Say: 'Find a pattern in where the homes are. What do you think explains it, and what other layer would test your idea?'",
+      "lookFor": "Names a real pattern, such as homes along a river, road or coast, and asks for a layer that would test it, such as hills, rainfall or older roads.",
+      "ifNotYet": "Zoom out until you see one clear line of homes. Ask 'What are they lined up with?' Do one new place a day.",
+      "standards": ["D2.Geo.3.6-8"],
+      "milestone": "Reads a pattern on a digital map and tests an explanation."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-h01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Maps that explain settlement",
+        "instructions_parent": "Put the Fertile Crescent map and the passage away first. Problems 3 to 6 use the made-up map of the Silt River, whose line runs from bottom to top.",
+        "items": [
+          { "type": "problem", "text": "What is a thematic map? What makes it different from a list?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why did most early farming villages lie in an arc across the Fertile Crescent, while the great cities came up in the dry south?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "The dark line is the Silt River. West of it (left), 600 mm of rain falls each year. East of it (right), 120 mm falls. Shade the side where wheat could grow with rain alone. Which villages are on it? ___________", "answer": "none", "visual": { "kind": "coordinate", "size": 10, "points": [{ "x": 1, "y": 8, "label": "A" }, { "x": 2, "y": 5, "label": "B" }, { "x": 3, "y": 7, "label": "C" }, { "x": 6, "y": 6, "label": "D" }, { "x": 6, "y": 2, "label": "E" }, { "x": 9, "y": 4, "label": "F" }], "segments": [{ "x1": 5, "y1": 0, "x2": 5, "y2": 10 }] } },
+          { "type": "problem", "text": "D and E lie on the dry side. How might the people there get enough water to farm?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Which village on the dry side doesn't fit the pattern? Give two possible explanations.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "You may add one more layer to the Silt River map. What would you choose, and what question would it help you answer?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why were old spy photographs better than new ones for finding some ancient places?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A map shows no ancient villages in a large forest. Nela says, \"So nobody lived there.\" What would you ask Nela?", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "A list tells you names. A map can tell you why. Let's read some.", "show": [{ "text": "dots" }, { "text": "rain" }, { "text": "rivers" }] },
+      {
+        "type": "choose",
+        "say": "Early farming villages in the Fertile Crescent lie in a wide arc. What did most of them share?",
+        "options": [
+          { "text": "Enough rain to grow crops" },
+          { "text": "A harbor on the sea" },
+          { "text": "Walls to join them together" }
+        ],
+        "answer": 0,
+        "hints": ["What does wheat need, before anyone digs channels?", "The arc follows the wetter land along the hills."]
+      },
+      {
+        "type": "choose",
+        "say": "Later, great cities grew where it hardly rained. How was that possible?",
+        "options": [
+          { "text": "People there ate only fish" },
+          { "text": "The rain moved south" },
+          { "text": "People led river water to their fields" }
+        ],
+        "answer": 2,
+        "hints": ["What ran right past those cities?", "Bringing water to dry fields has a name: irrigation."]
+      },
+      {
+        "type": "choose",
+        "say": "One village sits far from any river, on dry land. What is the best next step?",
+        "options": [
+          { "text": "Rub it out, because it spoils the pattern" },
+          { "text": "Look for something the map isn't showing, like a spring" },
+          { "text": "Decide the pattern was wrong everywhere" }
+        ],
+        "answer": 1,
+        "hints": ["Could there be water that isn't drawn?", "A dot that doesn't fit is a clue, not a mistake."]
+      },
+      {
+        "type": "sort",
+        "say": "Which of these can you read from a map with dots and rivers, and which can't you?",
+        "bins": [{ "text": "Map shows it" }, { "text": "Map can't show it" }],
+        "items": [
+          { "text": "how close a town is to water", "bin": 0 },
+          { "text": "what people believed", "bin": 1 },
+          { "text": "which towns are near each other", "bin": 0 },
+          { "text": "whether they were happy", "bin": 1 }
+        ],
+        "hints": ["Is it about where, or about what people thought and felt?", "Maps are good at distance and direction. Feelings and beliefs need other sources."]
+      },
+      {
+        "type": "choose",
+        "say": "A map has no dots in a large forest. What is the safest thing to say?",
+        "options": [
+          { "text": "Nobody ever lived in the forest" },
+          { "text": "Everybody left the forest" },
+          { "text": "No sites have been found there yet" }
+        ],
+        "answer": 2,
+        "hints": ["Has anybody looked under the trees?", "Not found isn't the same as not there."]
+      },
+      {
+        "type": "choose",
+        "say": "You want to know if a town grew because of a railroad. Which layer helps most?",
+        "options": [
+          { "text": "Rail lines, with the year each was built" },
+          { "text": "Average summer temperature" },
+          { "text": "The names of the streets" }
+        ],
+        "answer": 0,
+        "hints": ["You need to compare when the town grew with something. With what?", "If the town grew just after the line came, that is a good clue."]
+      },
+      { "type": "done", "say": "You can make a map that answers a question!", "offscreen": "Look at a map of your town. Find a cluster of shops or homes, and explain why it is just there." }
+    ]
+  }
+}

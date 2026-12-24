@@ -1,0 +1,144 @@
+{
+  "id": "g3-m08-l01",
+  "order": 1,
+  "title": "Read scaled picture graphs",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.MD.B.3", "MP6"],
+  "objective": "Your child reads picture graphs where one picture stands for more than one thing, such as 2, 5 or 10. They use the key to find how many are in each category, including rows that end in half a picture, and answer one-step how many more and how many less questions.",
+  "objectiveChild": "I can use the key to read a picture graph where each picture stands for more than one.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Paper and a pencil",
+    "12 small sticky notes",
+    "About 25 dried beans, pennies or cereal pieces",
+    "Index cards for key cards",
+    "Scissors"
+  ],
+  "vocabulary": [
+    {"word": "picture graph", "meaning": "A graph that uses pictures to show how many are in each group."},
+    {"word": "key", "meaning": "The note on a picture graph that tells how many one picture stands for."},
+    {"word": "scale", "meaning": "How many each picture, or each line on a graph, stands for, such as 2, 5 or 10."},
+    {"word": "category", "meaning": "One group in the data, such as robins or sparrows."},
+    {"word": "data", "meaning": "Facts or numbers we collect, such as how many birds we saw."}
+  ],
+  "prerequisites": ["g2-m07-l06", "g3-m03-l01"],
+  "checks": [
+    {
+      "id": "g3-m08-l01-c1",
+      "prompt": "Draw a picture graph titled 'Birds at the feeder' with the key 'each circle = 2 birds'. Give sparrows 6 circles, robins 3 and a half circles and cardinals 2 circles. Say: 'How many robins came? How do you know?'",
+      "lookFor": "7 robins: 3 whole circles are 6 birds, and the half circle is 1 more bird. Your child uses the key instead of counting circles.",
+      "ifNotYet": "Write '2' inside each whole circle and '1' inside the half circle, then add. Read one new graph a day this way for a few days, then ask again with a different key.",
+      "standards": ["3.MD.B.3"],
+      "milestone": "Both checks right on one day, using the key each time."
+    },
+    {
+      "id": "g3-m08-l01-c2",
+      "prompt": "Draw a picture graph with the key 'each star = 5 books'. Give Ana 3 stars and Owen 5 stars. Say: 'How many more books did Owen read than Ana?'",
+      "lookFor": "10. Owen read 25 and Ana read 15, so 25 - 15 = 10. Or: Owen has 2 more stars, and 2 stars stand for 10 books.",
+      "ifNotYet": "Have your child write the number for each row at the end of the row first, then compare the two numbers. Try one new pair of rows a day for a week.",
+      "standards": ["3.MD.B.3"],
+      "milestone": "Both checks right on one day, using the key each time."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m08-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Read scaled picture graphs",
+        "instructions_parent": "Your child reads each picture row with its key and writes the answer in the box. For problem 7 they draw Amara's circles in her row. Read the problems aloud if that helps.",
+        "items": [
+          {"type": "problem", "text": "On the dog park graph, each circle = 2 dogs. The Saturday row has 5 circles. How many dogs came on Saturday?", "answer": "box", "visual": {"kind": "picture-graph", "labels": ["Saturday"], "values": [5], "each": "2 dogs"}},
+          {"type": "problem", "text": "On the parking lot graph, each circle = 10 cars. The red car row has 4 circles. How many red cars?", "answer": "box", "visual": {"kind": "picture-graph", "labels": ["Red cars"], "values": [4], "each": "10 cars"}},
+          {"type": "problem", "text": "Key: each circle = 5 votes. A row has 7 circles. How many votes?", "answer": "box", "visual": {"kind": "picture-graph", "labels": ["Votes"], "values": [7], "each": "5 votes"}},
+          {"type": "problem", "text": "Key: each circle = 2 apples. A row has 6 circles and half a circle. How many apples?", "answer": "box", "visual": {"kind": "picture-graph", "labels": ["Apples"], "values": [6.5], "each": "2 apples"}},
+          {"type": "problem", "text": "At the school play, each circle = 10 people. The Friday row has 2 circles and half a circle. How many people came on Friday?", "answer": "box", "visual": {"kind": "picture-graph", "labels": ["Friday"], "values": [2.5], "each": "10 people"}},
+          {"type": "problem", "text": "Key: each circle = 5 books. Kofi has 6 circles and Mei has 4 circles. How many more books did Kofi read than Mei?", "answer": "box", "visual": {"kind": "picture-graph", "labels": ["Kofi", "Mei"], "values": [6, 4], "each": "5 books"}},
+          {"type": "problem", "text": "Key: each circle = 2 shells. Amara found 9 shells at the beach. How many circles go in Amara's row? Draw them.", "answer": "box", "visual": {"kind": "picture-graph", "labels": ["Amara"], "values": [0], "each": "2 shells", "blank": true}},
+          {"type": "problem", "text": "Ravi says a row of 3 circles shows 3 kites. The key says each circle = 10 kites. Is Ravi right? What should it be?", "answer": "lines", "lines": 1, "visual": {"kind": "picture-graph", "labels": ["Kites"], "values": [3], "each": "10 kites"}},
+          {"type": "problem", "text": "A row of 4 pictures shows 40 balloons. What must the key say?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A row of 8 pictures shows 16 fish, and a row of 8 pictures on another graph shows 40 fish. What is the key on each graph?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "In this picture graph, each picture stands for 2 birds. So a row of 3 pictures shows 2 + 2 + 2, or 6 birds. Half a picture stands for 1 bird.",
+        "show": [{"text": "Key: each picture = 2 birds"}, {"text": "3 pictures = 6 birds"}]
+      },
+      {
+        "type": "choose",
+        "say": "The key says each star stands for 2 books. Jada's row has 4 stars. How many books did Jada read?",
+        "options": [{"numeral": 4}, {"numeral": 6}, {"numeral": 8}],
+        "answer": 2,
+        "hints": [
+          "Look at the key. How many books does one star stand for?",
+          "Count by 2s, one count for each star."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Each picture stands for 5 cans. The Monday row has 6 pictures. How many cans were collected on Monday?",
+        "a": 6,
+        "b": 5,
+        "op": "×",
+        "options": [11, 30, 35],
+        "answer": 30,
+        "hints": [
+          "How many cans does one picture stand for?",
+          "Skip count by 5s, one count for each of the 6 pictures."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Each picture stands for 10 votes. The soccer row has 3 whole pictures and 1 half picture. How many votes did soccer get?",
+        "options": [{"numeral": 35}, {"numeral": 30}, {"numeral": 40}],
+        "answer": 0,
+        "hints": [
+          "How many votes do the 3 whole pictures stand for?",
+          "Half a picture stands for half of 10. Add that on."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Each picture stands for 2 children. How should a row look to show 7 children?",
+        "options": [{"text": "3 pictures"}, {"text": "3 and a half pictures"}, {"text": "7 pictures"}],
+        "answer": 1,
+        "hints": [
+          "How many children do 3 whole pictures stand for?",
+          "You need 1 more child. What part of a picture stands for 1 child?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The key says each picture stands for 5 books. Owen's row has 4 pictures and Ana's row has 2 pictures. How many more books did Owen read than Ana?",
+        "options": [{"numeral": 2}, {"numeral": 10}, {"numeral": 20}],
+        "answer": 1,
+        "hints": [
+          "How many books did each of them read? Use the key for each row.",
+          "Now subtract the smaller number from the bigger number."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy reads a row of 3 pictures as 3 apples. The key says each picture stands for 10 apples. What did Teddy forget?",
+        "options": [{"text": "To use the key"}, {"text": "To count the pictures"}, {"text": "Nothing, Teddy is right"}],
+        "answer": 0,
+        "hints": [
+          "Does each picture stand for 1 apple or for more?",
+          "How many apples do 3 pictures stand for when each one means 10?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You used the key to read picture graphs where each picture stands for more than one.",
+        "offscreen": "Draw 4 smiley faces and write a key: each face = 5 people. How many people does your row show?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "id": "k3-m02-l07",
+  "order": 7,
+  "title": "One more: each next number is one bigger",
+  "strand": "math",
+  "domain": "Math",
+  "week": 6,
+  "standards": ["K.CC.B.4.c", "PK.CS"],
+  "objective": "Your child understands that each number in the counting list is exactly one more than the number before it. Given a group of up to 10, they say how many there will be after one more is added without counting from 1 ('5 and one more is 6'), and build a number staircase showing each step goes up by one.",
+  "objectiveChild": "I can tell that the next number I count is one more.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "An empty can or jar",
+    "10 coins",
+    "55 building blocks or stacking cubes (enough for towers of 1 to 10), or 15 to build to 5",
+    "A small toy figure",
+    "Number cards 0 to 20 (use 1 to 10)",
+    "Number line 0 to 10",
+    "10 counters",
+    "A cloth to hide things under"
+  ],
+  "manipulatives": ["k3-pr-number-cards-0-20", "k3-pr-number-line-0-10", "k3-pr-ten-frame"],
+  "vocabulary": [
+    {"word": "one more", "meaning": "Add just one. It makes the next number."},
+    {"word": "next", "meaning": "The number that comes right after."},
+    {"word": "staircase", "meaning": "Towers that go up one step at a time."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m02-l07-c1",
+      "prompt": "Show a tower of 6. 'If I add one more block, how many?'",
+      "lookFor": "7, without counting from 1",
+      "ifNotYet": "Play the hidden one-more game and the staircase for 2 more days, using 1 to 5, before moving on to unit M03.",
+      "standards": ["K.CC.B.4.c"],
+      "milestone": "3 of 4 answered quickly without recounting from 1."
+    },
+    {
+      "id": "k3-m02-l07-c2",
+      "prompt": "'What is one more than 3?'",
+      "lookFor": "4",
+      "ifNotYet": "Play the hidden one-more game and the staircase for 2 more days, using 1 to 5, before moving on to unit M03.",
+      "standards": ["K.CC.B.4.c"],
+      "milestone": "3 of 4 answered quickly without recounting from 1."
+    },
+    {
+      "id": "k3-m02-l07-c3",
+      "prompt": "'What is one more than 9?'",
+      "lookFor": "10",
+      "ifNotYet": "Play the hidden one-more game and the staircase for 2 more days, using 1 to 5, before moving on to unit M03.",
+      "standards": ["K.CC.B.4.c"],
+      "milestone": "3 of 4 answered quickly without recounting from 1."
+    },
+    {
+      "id": "k3-m02-l07-c4",
+      "prompt": "Point to the staircase. 'What's the same about every step?'",
+      "lookFor": "Each one is one more (one block higher)",
+      "ifNotYet": "Play the hidden one-more game and the staircase for 2 more days, using 1 to 5, before moving on to unit M03.",
+      "standards": ["K.CC.B.4.c"],
+      "milestone": "3 of 4 answered quickly without recounting from 1."
+    },
+    {
+      "id": "k3-m02-l07-c5",
+      "prompt": "Show towers of 2, 3, 5 and 6 blocks. Ask: 'Each tower should be one more. Which one is wrong?'",
+      "lookFor": "Your child finds that a 4 is missing (5 is two more than 3) and fixes it.",
+      "ifNotYet": "Play the hidden one-more game and the staircase for 2 more days, using 1 to 5, before moving on to unit M03.",
+      "standards": ["PK.CS", "K.CC.B.4.c"],
+      "milestone": "3 of 4 answered quickly without recounting from 1."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m02-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "One More",
+        "instructions_parent": "Read each line to your child. For the frames, they color the number, then color one more box in a different color and say how many now. For the missing numbers, they write the next number. For the drawing box, they draw, add one more, and write how many.",
+        "items": [
+          {
+            "type": "fill-frame",
+            "number": 5,
+            "frame": "ten",
+            "prompt": "Color 4 red. Color one more blue. How many now? __"
+          },
+          {
+            "type": "fill-frame",
+            "number": 8,
+            "frame": "ten",
+            "prompt": "Color 7 red. Color one more blue. How many now? __"
+          },
+          {"type": "missing-number", "sequence": [3, 4, null], "prompt": "One more than 4 is..."},
+          {"type": "missing-number", "sequence": [8, 9, null], "prompt": "One more than 9 is..."},
+          {
+            "type": "draw-box",
+            "prompt": "Draw 3 cats. Draw one more cat. How many cats now?",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-number-cards-0-20", "k3-pr-number-line-0-10", "k3-pr-ten-frame"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "number-line",
+        "say": "Start on the number. Hop one more. Where do you land? Start on 3. Hop 1 forward.",
+        "from": 0,
+        "to": 10,
+        "missing": [4],
+        "options": [3, 4, 5],
+        "hints": [
+          "Put your finger on 3. Don't count 3 again. Hop forward one space at a time. How many hops will you make?",
+          "Count the hops out loud as you go: one, two... Which number are you on after 1 hop?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Start on 6. Hop 1 forward.",
+        "from": 0,
+        "to": 10,
+        "missing": [7],
+        "options": [6, 7, 8],
+        "hints": [
+          "Put your finger on 6. Don't count 6 again. Hop forward one space at a time. How many hops will you make?",
+          "Count the hops out loud as you go: one, two... Which number are you on after 1 hop?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Start on 8. Hop 1 forward.",
+        "from": 0,
+        "to": 10,
+        "missing": [9],
+        "options": [8, 9, 10],
+        "hints": [
+          "Put your finger on 8. Don't count 8 again. Hop forward one space at a time. How many hops will you make?",
+          "Count the hops out loud as you go: one, two... Which number are you on after 1 hop?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Start on 9. Hop 1 forward.",
+        "from": 0,
+        "to": 10,
+        "missing": [10],
+        "options": [8, 9, 10],
+        "hints": [
+          "Put your finger on 9. Don't count 9 again. Hop forward one space at a time. How many hops will you make?",
+          "Count the hops out loud as you go: one, two... Which number are you on after 1 hop?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Each number is one more. What comes next?",
+        "from": 2,
+        "to": 5,
+        "missing": [5],
+        "options": [4, 5, 6],
+        "hints": [
+          "Point to each number and count along out loud. What do you say in the gap?",
+          "What comes just after 4? Say 4, then the next number."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Each number is one more. What comes next?",
+        "from": 5,
+        "to": 7,
+        "missing": [7],
+        "options": [6, 7, 8],
+        "hints": [
+          "Point to each number and count along out loud. What do you say in the gap?",
+          "What comes just after 6? Say 6, then the next number."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Each number is one more. What comes next?",
+        "from": 7,
+        "to": 9,
+        "missing": [9],
+        "options": [8, 9, 10],
+        "hints": [
+          "Point to each number and count along out loud. What do you say in the gap?",
+          "What comes just after 8? Say 8, then the next number."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Each number is one more. What comes next?",
+        "from": 12,
+        "to": 14,
+        "missing": [14],
+        "options": [13, 14, 15],
+        "hints": [
+          "Point to each number and count along out loud. What do you say in the gap?",
+          "What comes just after 13? Say 13, then the next number."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to the story. How many now? There are 5 ducks in the pond. One more duck swims in. How many ducks now?",
+        "options": [{"numeral": 4}, {"numeral": 5}, {"numeral": 6}],
+        "answer": 2,
+        "hints": [
+          "Hold up fingers for how many there were. Now put up one more. How many fingers?",
+          "What number comes right after the first number in the story?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mia has 7 stickers. Grandma gives her one more. How many stickers now?",
+        "options": [{"numeral": 8}, {"numeral": 9}, {"numeral": 7}],
+        "answer": 0,
+        "hints": [
+          "Hold up fingers for how many there were. Now put up one more. How many fingers?",
+          "What number comes right after the first number in the story?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "There are 9 birds on a wire. One more lands. How many birds now?",
+        "options": [{"numeral": 9}, {"numeral": 10}, {"numeral": 11}],
+        "answer": 1,
+        "hints": [
+          "Hold up fingers for how many there were. Now put up one more. How many fingers?",
+          "What number comes right after the first number in the story?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "The robot built a one-more staircase. One step is wrong. Tap it. Each step should be one more: 3, then 4, then 6. Which step is wrong?",
+        "steps": [{"dots": 3}, {"dots": 4}, {"dots": 6}],
+        "wrong": 2,
+        "fix": {"dots": 5},
+        "hints": [
+          "Count the dots on each step. Does each one have one more than the step before?",
+          "What is one more than 4? Which step does not have that many?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "One More Please: Hide a number of counters under the cloth and tell your child how many. Add one more while they watch. They say how many now, then lift the cloth to check. Switch roles."
+      }
+    ]
+  }
+}

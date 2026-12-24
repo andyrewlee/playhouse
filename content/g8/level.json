@@ -1,0 +1,1364 @@
+{
+  "id": "g8",
+  "name": "Grade 8",
+  "ages": "13 to 14",
+  "summary": "Every Common Core Grade 8 math and English language arts standard: irrational numbers, exponents and scientific notation, linear equations and systems, functions, transformations, the Pythagorean theorem and scatter plots; analyzing texts and arguments, writing and research. Science and history: space, rocks and plates, weather and climate, United States history from the Constitution to civil rights, and citizens and the economy.",
+  "guide": [
+    "README.md",
+    {
+      "heading": "Scope and sequence",
+      "file": "scope-and-sequence.md",
+      "nest": true
+    },
+    {
+      "heading": "Readiness check",
+      "file": "readiness-check.md",
+      "nest": true
+    },
+    {
+      "heading": "After Grade 8",
+      "file": "after-grade-8.md",
+      "nest": true
+    }
+  ],
+  "readiness": [
+    {
+      "id": "g8-ready-01",
+      "prompt": "'Write 5/8 and 4/11 as decimals by long division. Which one ends and which one repeats?' Then: 'Without dividing, will 7/20 end or repeat? How can you tell?'",
+      "lookFor": "5/8 = 0.625, which ends. 4/11 = 0.363636..., where 36 repeats forever. 7/20 ends (it is 0.35), because 20 = 2 × 2 × 5 has only 2s and 5s as prime factors; a fraction in lowest terms ends exactly when its denominator has no prime factors except 2 and 5.",
+      "ifNotYet": "Go back to Grade 8 unit M01, lesson 1 (Decimal expansions of rational numbers). Write fractions with denominators from 2 to 12 on cards, divide each one, and sort them into an Ends pile and a Repeats pile. Then factor each denominator and look for the pattern.",
+      "standards": [
+        "8.NS.A.1"
+      ]
+    },
+    {
+      "id": "g8-ready-02",
+      "prompt": "'Write 0.454545..., where 45 repeats, as a fraction in lowest terms. Then write 0.1666..., where only the 6 repeats. Show me how you did it.'",
+      "lookFor": "Let x = 0.4545...; 100x = 45.4545..., so 99x = 45 and x = 45/99 = 5/11. Let y = 0.1666...; 10y = 1.666... and 100y = 16.666..., so 90y = 15 and y = 15/90 = 1/6. Checks by dividing: 5/11 = 0.4545... and 1/6 = 0.1666....",
+      "ifNotYet": "Go back to unit M01, lesson 2 (Writing repeating decimals as fractions). Start with one repeating digit (0.777... = 7/9), then two (0.2727... = 27/99), and say out loud why you multiply by 10 or by 100 before you subtract.",
+      "standards": [
+        "8.NS.A.1"
+      ]
+    },
+    {
+      "id": "g8-ready-03",
+      "prompt": "Write: √36, √20, −7/3, π, 0.121212... (12 repeats) and 0.1211211121111... (one more 1 each time). 'Sort these into rational and irrational, with a reason for each.'",
+      "lookFor": "Rational: √36 (it is 6), −7/3 (a fraction of integers) and 0.121212... (it repeats, so it is a fraction: 12/99 = 4/33). Irrational: √20 (20 is not a perfect square), π, and 0.1211211121111..., which never ends and never repeats because the run of 1s keeps growing.",
+      "ifNotYet": "Go back to unit M01, lesson 3 (Numbers that are not rational). Play Prove it: one person names a number, the other says rational or irrational and has to back it up, with a fraction for rational and a reason for irrational.",
+      "standards": [
+        "8.NS.A.1"
+      ]
+    },
+    {
+      "id": "g8-ready-04",
+      "prompt": "'Between which two whole numbers is √30? Now squeeze it between two tenths, without a square root key. Which tenth is it closer to? Mark it on a number line.'",
+      "lookFor": "Between 5 and 6, because 5² = 25 and 6² = 36. Between 5.4 and 5.5, because 5.4² = 29.16 and 5.5² = 30.25. Closer to 5.5, since 30.25 is only 0.25 away from 30 and 29.16 is 0.84 away. The mark sits between 5.4 and 5.5, nearer 5.5 (√30 is about 5.48).",
+      "ifNotYet": "Go back to unit M01, lesson 4 (Estimating square roots). Make a strip of perfect squares from 1 to 144 and play Trap the root: name a number, and your child traps its square root between two whole numbers, then two tenths, squaring to check.",
+      "standards": [
+        "8.NS.A.2"
+      ]
+    },
+    {
+      "id": "g8-ready-05",
+      "prompt": "Write √10, 3.2, 22/7 and π. 'Put these in order from least to greatest and place them on a number line from 3 to 3.3.' Then: 'Estimate 2√5 to one decimal place.'",
+      "lookFor": "π (3.14159...), 22/7 (3.142857...), √10 (about 3.162, since 3.16² = 9.9856 and 3.17² = 10.0489), 3.2. √5 is between 2.23 and 2.24 (2.23² = 4.9729 and 2.24² = 5.0176), so 2√5 is between 4.46 and 4.48: about 4.5.",
+      "ifNotYet": "Go back to unit M01, lesson 5 (Comparing and estimating with irrational numbers). Write each number on a sticky note as a decimal to three places and line the notes up on a long paper number line; zoom in by redrawing just the stretch from 3.1 to 3.2.",
+      "standards": [
+        "8.NS.A.2"
+      ]
+    },
+    {
+      "id": "g8-ready-06",
+      "prompt": "'Write each as a single power: 5³ × 5⁴, 2¹⁰ ÷ 2⁶ and (4³)². Show why one of them works by writing out the factors.' Then: 'Find (−2)⁴ and −2⁴. Why are they different?'",
+      "lookFor": "5⁷, 2⁴ (which is 16) and 4⁶, with factors written out for one, such as 5³ × 5⁴ = (5 × 5 × 5)(5 × 5 × 5 × 5), seven 5s. (−2)⁴ = 16, because four factors of −2 multiply to a positive number; −2⁴ = −16, because only the 2 is raised to the fourth power and the minus sign is applied after.",
+      "ifNotYet": "Go back to Grade 8 unit M02, lesson 1 (Multiplying and dividing powers). Write factors on cards (four 5 cards, three 5 cards) and push the piles together or cross factors out in pairs, counting what is left before naming the rule.",
+      "standards": [
+        "8.EE.A.1"
+      ]
+    },
+    {
+      "id": "g8-ready-07",
+      "prompt": "'Find 3⁻², 7⁰ and 2⁵ × 2⁻⁸ as fractions.' Then: 'Convince me that 7⁰ has to be 1.'",
+      "lookFor": "3⁻² = 1/9, 7⁰ = 1, and 2⁵ × 2⁻⁸ = 2⁻³ = 1/8. An argument such as: 7³ ÷ 7³ is 1, and the dividing rule says it is 7³⁻³ = 7⁰, so 7⁰ = 1; or the pattern 7² = 49, 7¹ = 7, 7⁰ = 1, dividing by 7 each step down.",
+      "ifNotYet": "Go back to unit M02, lesson 2 (Zero and negative exponents). Write a column of powers of 2 from 2⁴ = 16 down, dividing by 2 each time, and keep going past 2¹ into 2⁰ and 2⁻¹ until the pattern makes the rule obvious.",
+      "standards": [
+        "8.EE.A.1"
+      ]
+    },
+    {
+      "id": "g8-ready-08",
+      "prompt": "'Solve x² = 81 and x³ = 64. Find √(25/49) and ∛(1/1000).' Then: 'Why can't √2 be written as a fraction? You don't need a proof, just a good reason.'",
+      "lookFor": "x = 9 or x = −9 (both square to 81). x = 4. 5/7. 1/10. A reason such as: no fraction multiplied by itself gives exactly 2; squeezing shows √2 is between 1.41 and 1.42 (1.9881 and 2.0164) and the squeezing never lands exactly, so its decimal never ends or repeats.",
+      "ifNotYet": "Go back to unit M02, lesson 3 (Square roots and cube roots). Build squares and cubes from small blocks: 9 blocks make a 3 by 3 square, 64 make a 4 by 4 by 4 cube, and ask what side length each number of blocks needs.",
+      "standards": [
+        "8.EE.A.2"
+      ]
+    },
+    {
+      "id": "g8-ready-09",
+      "prompt": "'Write 48,000,000 and 0.00031 each as a single digit times a power of 10.' Then: 'A city has about 9 × 10⁶ people and a town has about 3 × 10³. About how many times as many people live in the city?'",
+      "lookFor": "About 5 × 10⁷ and about 3 × 10⁻⁴. (9 × 10⁶) ÷ (3 × 10³) = 3 × 10³, so about 3,000 times as many.",
+      "ifNotYet": "Go back to unit M02, lesson 4 (Estimating with powers of 10). Read big and small numbers off food labels and the news, round each to one digit times a power of 10, and compare two of them by dividing the digits and subtracting the exponents.",
+      "standards": [
+        "8.EE.A.3"
+      ]
+    },
+    {
+      "id": "g8-ready-10",
+      "prompt": "'Find (6 × 10⁴) × (3 × 10⁵) and (8.4 × 10⁶) ÷ (2.1 × 10⁻²). Give each answer in scientific notation.'",
+      "lookFor": "18 × 10⁹, rewritten in scientific notation as 1.8 × 10¹⁰. 8.4 ÷ 2.1 = 4 and 10⁶ ÷ 10⁻² = 10⁸, so 4 × 10⁸.",
+      "ifNotYet": "Go back to unit M02, lesson 5 (Multiplying and dividing in scientific notation). Cover the powers of 10 with one hand and work the front numbers, then cover the front numbers and work the powers, then fix the answer so its first part is at least 1 and less than 10.",
+      "standards": [
+        "8.EE.A.4"
+      ]
+    },
+    {
+      "id": "g8-ready-11",
+      "prompt": "'Find (5.2 × 10⁵) + (8 × 10⁴) and (3 × 10⁶) − (4 × 10⁵) in scientific notation.' Then: 'A calculator shows 3.6E−5. What number is that?' Then: 'A sheet of paper is about 1 × 10⁻⁴ meters thick. Say that in a more sensible unit.'",
+      "lookFor": "520,000 + 80,000 = 600,000 = 6 × 10⁵. 3,000,000 − 400,000 = 2,600,000 = 2.6 × 10⁶. 3.6E−5 means 3.6 × 10⁻⁵ = 0.000036. About 0.1 millimeter (one tenth of a millimeter).",
+      "ifNotYet": "Go back to unit M02, lesson 6 (Adding, subtracting and reading scientific notation). Before adding, rewrite both numbers with the same power of 10 (8 × 10⁴ = 0.8 × 10⁵), and check by writing both in standard form on a place value chart.",
+      "standards": [
+        "8.EE.A.4"
+      ]
+    },
+    {
+      "id": "g8-ready-12",
+      "prompt": "Give your child grid paper. 'A printer prints 18 pages every 3 minutes. Graph pages against minutes. What is the slope, and what does it mean? Write an equation.'",
+      "lookFor": "Points such as (0, 0), (1, 6), (2, 12) and (3, 18) on a straight line through the origin, with minutes along the bottom and pages up the side. The slope is 6, the unit rate: 6 pages each minute. y = 6x.",
+      "ifNotYet": "Go back to Grade 8 unit M03, lesson 1 (The unit rate is the slope). Walk the graph with a finger: one step right for 1 minute, six steps up for 6 pages, and repeat, saying the unit rate each time.",
+      "standards": [
+        "8.EE.B.5"
+      ]
+    },
+    {
+      "id": "g8-ready-13",
+      "prompt": "'Printer B prints 30 pages in 4 minutes and 75 pages in 10 minutes. Which printer is faster, the one from the last item or Printer B? By how much? Whose line would be steeper on the same graph?'",
+      "lookFor": "Printer B prints 30 ÷ 4 = 7.5 pages a minute (75 ÷ 10 = 7.5 too, so it is proportional). Printer A prints 6 pages a minute. B is faster by 1.5 pages a minute, and B's line is steeper.",
+      "ifNotYet": "Go back to unit M03, lesson 2 (Comparing proportional relationships). Show the same kind of relationship two ways (a table and an equation) and find the unit rate of each before comparing.",
+      "standards": [
+        "8.EE.B.5"
+      ]
+    },
+    {
+      "id": "g8-ready-14",
+      "prompt": "'Draw the line through (1, 2) and (5, 5). Draw two different slope triangles on it, one small and one large. Find the slope from each. Why do they always give the same slope?'",
+      "lookFor": "For example, from (1, 2) to (5, 5): rise 3, run 4; from (1, 2) to (9, 8): rise 6, run 8. Both give 3/4. The triangles are similar (each has a right angle and the same angle where the line crosses), so their sides are in the same ratio, and rise over run is the same everywhere on the line.",
+      "ifNotYet": "Go back to unit M03, lesson 3 (Slope triangles and similar triangles). Cut slope triangles of different sizes from one line on grid paper and stack them corner to corner to see that they are the same shape.",
+      "standards": [
+        "8.EE.B.6"
+      ]
+    },
+    {
+      "id": "g8-ready-15",
+      "prompt": "'Tell me why every point (x, y) on a line through the origin with slope m fits the equation y = mx.' Then: 'Write the equation of the line with slope 3 that crosses the y-axis at (0, −2). Is (2, 4) on it?'",
+      "lookFor": "A slope triangle from (0, 0) to (x, y) has rise y and run x, so y/x = m, which means y = mx. y = 3x − 2. Yes: 3 × 2 − 2 = 4. A strong answer adds that a slope triangle from (0, b) to (x, y) gives (y − b)/x = m, so y = mx + b.",
+      "ifNotYet": "Go back to unit M03, lessons 4 and 5 (Lines through the origin; Lines that cross the y-axis at b). Pick any point on a drawn line, draw the slope triangle back to the origin or to the y-axis, and write what the rise and run are in letters.",
+      "standards": [
+        "8.EE.B.6"
+      ]
+    },
+    {
+      "id": "g8-ready-16",
+      "prompt": "Write: 3(x + 2) = 3x + 6, 4x − 5 = 4x + 1 and 2x + 7 = 5x − 2. 'Which has one solution, which has no solution and which has infinitely many? How can you tell?' Then: 'Change one number in the second equation so it has infinitely many solutions.'",
+      "lookFor": "3(x + 2) = 3x + 6: infinitely many, because both sides are the same expression. 4x − 5 = 4x + 1: no solution, because the same 4x can't give −5 and +1 at once (it simplifies to −5 = 1). 2x + 7 = 5x − 2: one solution, x = 3 (both sides are 13). For example, 4x − 5 = 4x − 5, changing the 1 to −5.",
+      "ifNotYet": "Go back to Grade 8 unit M04, lesson 4 (One solution, no solution or infinitely many). Simplify each side as far as it goes and sort the results: x = a number, a false statement such as 3 = 7, or a true statement such as 6 = 6.",
+      "standards": [
+        "8.EE.C.7.a"
+      ]
+    },
+    {
+      "id": "g8-ready-17",
+      "prompt": "'Solve 9 − 2x = 4x − 15 and 5(x − 3) + 2x = 3x + 9. Check each answer.'",
+      "lookFor": "x = 4: 24 = 6x. Check: 9 − 8 = 1 and 16 − 15 = 1. x = 6: 7x − 15 = 3x + 9, so 4x = 24. Check: 5(3) + 12 = 27 and 18 + 9 = 27.",
+      "ifNotYet": "Go back to unit M04, lessons 1 and 2 (Equations with variables on both sides; Using the distributive property and like terms). Model equations with cups (for x) and counters on a balance drawn on paper, and do the same step to both sides each time.",
+      "standards": [
+        "8.EE.C.7.b"
+      ]
+    },
+    {
+      "id": "g8-ready-18",
+      "prompt": "'Solve (2/3)x − 4 = (1/2)x + 1 and 0.4(x + 5) = 0.2x + 3.'",
+      "lookFor": "x = 30: multiplying every term by 6 gives 4x − 24 = 3x + 6. Check: 20 − 4 = 16 and 15 + 1 = 16. x = 5: 0.4x + 2 = 0.2x + 3, so 0.2x = 1. Check: 0.4 × 10 = 4 and 1 + 3 = 4.",
+      "ifNotYet": "Go back to unit M04, lesson 3 (Equations with fractions and decimals). Clear the fractions or decimals first by multiplying every term by the same number, then solve the whole-number equation you get.",
+      "standards": [
+        "8.EE.C.7.b"
+      ]
+    },
+    {
+      "id": "g8-ready-19",
+      "prompt": "'Gym A charges $40 to join and $12 a month. Gym B charges $20 a month and nothing to join. Write an equation for when they cost the same, solve it, and say what the answer means.'",
+      "lookFor": "40 + 12m = 20m, so 8m = 40 and m = 5. After 5 months both cost $100 in all (40 + 60 = 100 and 20 × 5 = 100). Before that Gym B costs less; after that Gym A does.",
+      "ifNotYet": "Go back to unit M04, lesson 5 (Writing and solving equations for real situations). Make a month-by-month table for both gyms first, then write the equation that says the two totals are equal.",
+      "standards": [
+        "8.EE.C.7.b"
+      ]
+    },
+    {
+      "id": "g8-ready-20",
+      "prompt": "Give your child grid paper. 'Graph y = x + 1 and y = −x + 5. Where do they cross, and what does that point mean?' Then: 'Is (1, 2) a solution of this system?'",
+      "lookFor": "They cross at (2, 3), and it is the solution: x = 2 and y = 3 make both equations true at once (2 + 1 = 3 and −2 + 5 = 3), because the point is on both lines. (1, 2) is not a solution: it is on the first line (1 + 1 = 2) but not the second (−1 + 5 = 4).",
+      "ifNotYet": "Go back to Grade 8 unit M05, lessons 1 and 2 (What a solution to a system means; Solving systems by graphing). Draw two lines on a floor grid of tape, stand on the crossing point and check it in both equations out loud.",
+      "standards": [
+        "8.EE.C.8.a"
+      ]
+    },
+    {
+      "id": "g8-ready-21",
+      "prompt": "'Solve this system by substitution: y = 2x − 1 and 3x + y = 14.'",
+      "lookFor": "3x + (2x − 1) = 14, so 5x = 15, x = 3 and y = 5. Check: 2 × 3 − 1 = 5 and 9 + 5 = 14. The solution is (3, 5).",
+      "ifNotYet": "Go back to unit M05, lesson 3 (Solving systems by substitution). Write the first equation on a strip of paper and lay it right over the y in the second equation, then solve the one-variable equation that is left.",
+      "standards": [
+        "8.EE.C.8.b"
+      ]
+    },
+    {
+      "id": "g8-ready-22",
+      "prompt": "'Solve this system by elimination: 2x + 3y = 12 and 4x − 3y = 6.'",
+      "lookFor": "Adding the equations: 6x = 18, so x = 3; then 6 + 3y = 12, so y = 2. Check: 12 − 6 = 6. The solution is (3, 2).",
+      "ifNotYet": "Go back to unit M05, lesson 4 (Solving systems by elimination). Line the two equations up and circle the pair of terms that would cancel, adding or subtracting the whole equations, before doing any arithmetic.",
+      "standards": [
+        "8.EE.C.8.b"
+      ]
+    },
+    {
+      "id": "g8-ready-23",
+      "prompt": "'Without solving, tell me how many solutions each system has: 3x + 2y = 5 and 3x + 2y = 6; then y = 2x + 4 and 4x − 2y = −8.'",
+      "lookFor": "None for the first: 3x + 2y can't equal 5 and 6 at the same time (the lines are parallel). Infinitely many for the second: 4x − 2y = −8 rearranges to y = 2x + 4, the same line.",
+      "ifNotYet": "Go back to unit M05, lesson 5 (Systems with no solution or infinitely many). Put each equation in y = mx + b form and compare: same slope and different b means parallel; same slope and same b means the same line.",
+      "standards": [
+        "8.EE.C.8.b"
+      ]
+    },
+    {
+      "id": "g8-ready-24",
+      "prompt": "'A school play sold 120 tickets for $750. Adult tickets cost $8 and student tickets cost $5. How many of each were sold?' Then: 'Does the line through (0, 1) and (2, 5) cross the line through (0, −3) and (1, −1)?'",
+      "lookFor": "a + s = 120 and 8a + 5s = 750, so 8a + 5(120 − a) = 750, 3a = 150: 50 adult and 70 student tickets. Check: 400 + 350 = 750. The lines are y = 2x + 1 and y = 2x − 3: same slope 2, different y-intercepts, so they are parallel and never cross.",
+      "ifNotYet": "Go back to unit M05, lesson 6 (Systems for real problems). Name the two unknowns first, write one equation for the count and one for the money, and guess and check with a table before solving.",
+      "standards": [
+        "8.EE.C.8.c"
+      ]
+    },
+    {
+      "id": "g8-ready-25",
+      "prompt": "Write two lists of ordered pairs: A: (1, 4), (2, 5), (3, 4), (4, 6). B: (2, 1), (3, 5), (2, 7). 'Which is a function? Why?' Then draw a circle on a coordinate grid. 'Is this the graph of a function?'",
+      "lookFor": "A is a function: each input has exactly one output (two inputs sharing the output 4 is fine). B is not: the input 2 has two outputs, 1 and 7. The circle is not a function: a vertical line through it crosses it twice, so one input has two outputs.",
+      "ifNotYet": "Go back to Grade 8 unit M06, lessons 1 and 2 (What makes a function; The graph of a function). Play Function machine: your child is the machine and must give one output for each input you feed in; then try a rule that breaks it.",
+      "standards": [
+        "8.F.A.1"
+      ]
+    },
+    {
+      "id": "g8-ready-26",
+      "prompt": "'Function A is y = 3x + 2. Function B is this table: x = 0, 1, 2, 3 gives y = 5, 7, 9, 11. Which has the greater rate of change? Which has the greater initial value?'",
+      "lookFor": "A has the greater rate of change: 3, compared with 2 for B (y goes up 2 each time). B has the greater initial value: 5, compared with 2 for A.",
+      "ifNotYet": "Go back to unit M06, lesson 5 (Comparing functions shown in different ways). Turn each representation into the same one (a table or y = mx + b) and set them side by side before comparing.",
+      "standards": [
+        "8.F.A.2"
+      ]
+    },
+    {
+      "id": "g8-ready-27",
+      "prompt": "Write: y = 4x − 1; y = x²; the area of a square, A = s²; a table where x = 1, 2, 3, 4 gives y = 3, 6, 12, 24; y = x/2 + 3. 'Which are linear functions? For one that isn't, give three points that show it isn't.'",
+      "lookFor": "Linear: y = 4x − 1 and y = x/2 + 3. Not linear: y = x² and A = s² (for example (1, 1), (2, 4) and (3, 9) are not on one line: y goes up 3, then 5), and the table (y doubles, going up 3, then 6, then 12).",
+      "ifNotYet": "Go back to unit M06, lessons 3 and 4 (Linear functions and y = mx + b; Functions that are not linear). Make a table of values for each rule, find the change from one row to the next, and plot the points to see whether they line up.",
+      "standards": [
+        "8.F.A.3"
+      ]
+    },
+    {
+      "id": "g8-ready-28",
+      "prompt": "'A candle is 30 centimeters tall and burns down 2.5 centimeters each hour. Write a function for its height after t hours. What are the initial value and the rate of change? When does it burn out?'",
+      "lookFor": "h = 30 − 2.5t (or h = −2.5t + 30). The initial value is 30 cm, its height before it is lit. The rate of change is −2.5 cm per hour. It burns out after 12 hours, because 30 ÷ 2.5 = 12.",
+      "ifNotYet": "Go back to Grade 8 unit M07, lesson 1 (Initial value and rate of change from words and tables). Make a table for the first few hours and point to where the starting amount and the change each hour show up in it.",
+      "standards": [
+        "8.F.B.4"
+      ]
+    },
+    {
+      "id": "g8-ready-29",
+      "prompt": "'A 2-mile taxi ride costs $9.50 and a 5-mile ride costs $17.00. The cost is a linear function of the miles. Find the function. What do the rate of change and initial value mean here? What would an 8-mile ride cost?'",
+      "lookFor": "Rate of change: (17.00 − 9.50) ÷ (5 − 2) = 2.50 dollars per mile. Initial value: 9.50 − 2 × 2.50 = 4.50, a starting fee before any miles. C = 2.5m + 4.5. An 8-mile ride costs 2.5 × 8 + 4.5 = $24.50.",
+      "ifNotYet": "Go back to unit M07, lessons 2 and 3 (Finding a function from two points or a graph; Using a linear model and explaining what it means). Plot the two rides, draw the line back to the y-axis, and label the slope and the intercept with words before numbers.",
+      "standards": [
+        "8.F.B.4"
+      ]
+    },
+    {
+      "id": "g8-ready-30",
+      "prompt": "Draw this graph: time in minutes along the bottom, distance from home in miles up the side. A straight line rises from 0 to 3 miles over the first 15 minutes, stays flat at 3 miles until 35 minutes, then falls in a straight line to 0 at 45 minutes. 'Tell me the story of this graph.' Then: 'Sketch a graph of the water level in a bathtub as it fills, someone gets in, sits, gets out, and it drains.'",
+      "lookFor": "A story such as: someone bikes 3 miles away from home at a steady speed for 15 minutes, stays there for 20 minutes, then comes home in 10 minutes, faster than on the way out (steeper line). The sketch: a steady rise while filling, a sudden jump up when the person gets in, flat while they sit, a sudden drop when they get out, then a steady fall to 0 while draining.",
+      "ifNotYet": "Go back to unit M07, lessons 4 and 5 (Describing a graph in words; Sketching a graph from a story). Act a graph out: walk away from a wall, stand still, walk back, and sketch your distance from the wall together afterward.",
+      "standards": [
+        "8.F.B.5"
+      ]
+    },
+    {
+      "id": "g8-ready-31",
+      "prompt": "Give your child tracing paper (or baking paper) and a ruler. 'Draw a line segment 6 centimeters long. Trace it, then slide the tracing, flip it over and turn it. Measure the segment each time. What do these moves do to lines and segments?'",
+      "lookFor": "After each translation, reflection and rotation the segment is still a straight segment and still 6 cm long. Lines are taken to lines and segments to segments of the same length.",
+      "ifNotYet": "Go back to Grade 8 unit M08, lesson 1 (Translations, reflections and rotations). Practice each move with tracing paper on a drawing, naming it each time (slide, flip over a line, turn around a point), and measure before and after.",
+      "standards": [
+        "8.G.A.1.a"
+      ]
+    },
+    {
+      "id": "g8-ready-32",
+      "prompt": "'Draw a 50 degree angle and a pair of parallel lines. Trace them and move the tracing by a slide, a flip and a turn. What happens to the angle and to the parallel lines?'",
+      "lookFor": "The angle still measures 50 degrees after every move, and the parallel lines are still parallel (the same distance apart all the way along). Rigid motions keep angle measures and keep parallel lines parallel.",
+      "ifNotYet": "Go back to unit M08, lesson 2 (Angles and parallel lines under rigid motions). Measure an angle with a protractor before and after each move, and lay a ruler along the moved lines to check they never meet.",
+      "standards": [
+        "8.G.A.1.b",
+        "8.G.A.1.c"
+      ]
+    },
+    {
+      "id": "g8-ready-33",
+      "prompt": "Give your child grid paper. 'Triangle ABC has A(1, 2), B(4, 2) and C(1, 6). Give the new coordinates after each move, starting from ABC each time: a translation 3 left and 2 down; a reflection across the x-axis; a rotation of 90 degrees counterclockwise about the origin.'",
+      "lookFor": "Translation: (−2, 0), (1, 0), (−2, 4). Reflection across the x-axis: (1, −2), (4, −2), (1, −6). Rotation: (−2, 1), (−2, 4), (−6, 1), using the rule (x, y) becomes (−y, x).",
+      "ifNotYet": "Go back to unit M08, lessons 3 and 4 (Translations and reflections with coordinates; Rotations with coordinates). Do each move with tracing paper first, read off the new points, then look for the rule in the coordinates.",
+      "standards": [
+        "8.G.A.3"
+      ]
+    },
+    {
+      "id": "g8-ready-34",
+      "prompt": "Draw triangle P with corners (1, 1), (3, 1) and (1, 4), and triangle Q with corners (−1, −1), (−3, −1) and (−1, −4). 'Are these congruent? Describe a sequence of moves that takes P exactly onto Q.'",
+      "lookFor": "Yes, they are congruent. A rotation of 180 degrees about the origin takes each (x, y) to (−x, −y) and P onto Q; a reflection across the y-axis and then across the x-axis also works.",
+      "ifNotYet": "Go back to unit M08, lesson 5 (Congruent figures and sequences of moves). Cut out a paper copy of one figure and move it onto the other one step at a time, naming each step.",
+      "standards": [
+        "8.G.A.2"
+      ]
+    },
+    {
+      "id": "g8-ready-35",
+      "prompt": "'Dilate triangle ABC from the earlier item, with A(1, 2), B(4, 2) and C(1, 6), by a scale factor of 2 with the center at the origin. Then by a scale factor of 1/2. What changes and what stays the same?'",
+      "lookFor": "Scale factor 2: (2, 4), (8, 4), (2, 12). Scale factor 1/2: (0.5, 1), (2, 1), (0.5, 3). The side lengths are doubled or halved; the angles stay the same, so the shape is the same.",
+      "ifNotYet": "Go back to unit M08, lesson 6 (Dilations with coordinates). Multiply both coordinates of each corner by the scale factor, plot the new triangle, and measure the sides of both with a ruler.",
+      "standards": [
+        "8.G.A.3"
+      ]
+    },
+    {
+      "id": "g8-ready-36",
+      "prompt": "Draw a rectangle with corners (0, 0), (2, 0), (2, 1) and (0, 1), and another with corners (3, 3), (7, 3), (7, 5) and (3, 5). 'Are these similar? Describe a sequence that takes the small one onto the large one.' Then: 'Is a 4 by 6 rectangle similar to a 6 by 8 rectangle?'",
+      "lookFor": "Yes: dilate by a scale factor of 2 from the origin, giving (0, 0), (4, 0), (4, 2) and (0, 2), then translate 3 right and 3 up. The 4 by 6 and 6 by 8 rectangles are not similar: 4/6 = 2/3 but 6/8 = 3/4, so no single scale factor works.",
+      "ifNotYet": "Go back to Grade 8 unit M09, lessons 1 and 2 (What makes figures similar; Describing a similarity sequence). Enlarge a small drawing on grid paper by doubling every length, then slide it into place, naming the dilation and the translation.",
+      "standards": [
+        "8.G.A.4"
+      ]
+    },
+    {
+      "id": "g8-ready-37",
+      "prompt": "'Two parallel lines are cut by a third line, and one of the angles is 65 degrees. Find all eight angles.' Then: 'A triangle has angles of 48 and 71 degrees. Find the third angle and the exterior angle next to it. Why do a triangle's angles always add to 180 degrees?'",
+      "lookFor": "Four angles of 65 degrees and four of 115 degrees, with matching angles in the same positions at both crossings. The third angle is 61 degrees (180 − 48 − 71); the exterior angle is 119 degrees, which equals 48 + 71. An argument such as tearing off the three corners and lining them up to make a straight angle, or drawing a line through one corner parallel to the opposite side.",
+      "ifNotYet": "Go back to unit M09, lessons 3 and 4 (Parallel lines cut by a transversal; Angle sums and exterior angles of triangles). Draw parallel lines on lined paper, cut across them, and color equal angles the same color; tear the corners off a paper triangle and line them up.",
+      "standards": [
+        "8.G.A.5"
+      ]
+    },
+    {
+      "id": "g8-ready-38",
+      "prompt": "'At the same time of day, a 1.5-meter post casts a 2-meter shadow and a tree casts a 12-meter shadow. How tall is the tree? Why are the two triangles similar?'",
+      "lookFor": "9 meters, since 1.5/2 = h/12 (or the shadow is 6 times as long, so the tree is 6 × 1.5). The triangles are similar by angle-angle: each has a right angle at the ground, and the sun's rays hit both at the same angle.",
+      "ifNotYet": "Go back to unit M09, lesson 5 (The angle-angle test for similar triangles). Measure the shadows of a person and a pole outside at the same moment and work out the pole's height.",
+      "standards": [
+        "8.G.A.5"
+      ]
+    },
+    {
+      "id": "g8-ready-39",
+      "prompt": "'Use a drawing to explain why a² + b² = c² for a right triangle.' Then: 'Is a triangle with sides 9, 12 and 15 a right triangle? What about 7, 8 and 11?'",
+      "lookFor": "An explanation with squares, such as four copies of the right triangle arranged inside a big square, showing the leftover area as a² + b² one way and c² the other way. 9, 12, 15: yes, 81 + 144 = 225 = 15². 7, 8, 11: no, 49 + 64 = 113 but 11² = 121.",
+      "ifNotYet": "Go back to Grade 8 unit M10, lessons 1 and 2 (Squares on the sides of a right triangle; Testing for a right triangle with the converse). Draw squares on the sides of a 3, 4, 5 triangle on grid paper and count the little squares.",
+      "standards": [
+        "8.G.B.6"
+      ]
+    },
+    {
+      "id": "g8-ready-40",
+      "prompt": "'A 13-foot ladder leans against a wall, and its foot is 5 feet from the wall. How high up the wall does it reach?' Then: 'What is the longest pencil that fits in a box 3 inches by 4 inches by 12 inches, laid corner to corner?'",
+      "lookFor": "12 feet, since 13² − 5² = 169 − 25 = 144. The diagonal across the bottom is 5 inches (3² + 4² = 25), and from a bottom corner to the opposite top corner is √(5² + 12²) = √169 = 13 inches.",
+      "ifNotYet": "Go back to unit M10, lessons 3 and 4 (Finding a missing side; Right triangles in three dimensions). Lean a broom against a wall and measure; then find the right triangle hiding inside a shoebox with a piece of string.",
+      "standards": [
+        "8.G.B.7"
+      ]
+    },
+    {
+      "id": "g8-ready-41",
+      "prompt": "Give your child grid paper. 'Find the distance between (−2, 1) and (4, 9).'",
+      "lookFor": "10. The horizontal leg is 6 and the vertical leg is 8, and √(36 + 64) = √100 = 10.",
+      "ifNotYet": "Go back to unit M10, lesson 5 (Distance between two points). Plot the two points, draw the right triangle under the segment, count the legs, then use the Pythagorean theorem.",
+      "standards": [
+        "8.G.B.8"
+      ]
+    },
+    {
+      "id": "g8-ready-42",
+      "prompt": "'A cylinder, a cone and a sphere each have a radius of 3 centimeters, and the cylinder and the cone are 10 centimeters tall. Find each volume in terms of π, and then using 3.14.'",
+      "lookFor": "Cylinder: π × 3² × 10 = 90π, about 282.6 cm³. Cone: 1/3 of the cylinder, 30π, about 94.2 cm³. Sphere: (4/3)π × 3³ = 36π, about 113.04 cm³.",
+      "ifNotYet": "Go back to Grade 8 unit M11, lessons 1 to 3 (Volume of cylinders; Volume of cones; Volume of spheres). Fill a paper cone with rice and pour it into a cylinder with the same base and height, counting how many cones fill it.",
+      "standards": [
+        "8.G.C.9"
+      ]
+    },
+    {
+      "id": "g8-ready-43",
+      "prompt": "'A cylinder holds 200π cubic centimeters and its radius is 5 centimeters. How tall is it?' Then: 'A cone-shaped paper cup has a radius of 4 centimeters and a height of 9 centimeters. How many cupfuls fill a cylinder jug with a radius of 6 centimeters and a height of 16 centimeters?'",
+      "lookFor": "8 cm, since π × 25 × h = 200π and h = 200 ÷ 25. The cup holds (1/3)π × 16 × 9 = 48π; the jug holds π × 36 × 16 = 576π; 576π ÷ 48π = 12 cupfuls.",
+      "ifNotYet": "Go back to unit M11, lessons 4 and 5 (Finding a missing radius or height; Solving problems with cylinders, cones and spheres). Write the volume formula, put in every number you know, and solve for the one that is left, as with any equation.",
+      "standards": [
+        "8.G.C.9"
+      ]
+    },
+    {
+      "id": "g8-ready-44",
+      "prompt": "Give your child this table of hours studied and quiz scores for ten students: (1, 62), (2, 66), (2, 70), (3, 72), (3, 95), (4, 78), (5, 80), (5, 84), (6, 88), (7, 90). 'Make a scatter plot. Describe the pattern you see.'",
+      "lookFor": "A correctly scaled and labeled scatter plot, with hours along the bottom and scores up the side. A positive, roughly linear association (more hours, higher scores), with one outlier, (3, 95), well above the others.",
+      "ifNotYet": "Go back to Grade 8 unit M12, lessons 1 and 2 (Making and reading scatter plots; Clusters, outliers and curved patterns). Collect pairs from home life, such as minutes of practice and pieces finished, plot them and describe the shape with the words positive, negative, linear, cluster and outlier.",
+      "standards": [
+        "8.SP.A.1"
+      ]
+    },
+    {
+      "id": "g8-ready-45",
+      "prompt": "On the scatter plot, draw two lines: Line A through (0, 60) and (8, 96), and Line B through (0, 70) and (8, 78). 'Which line fits the data better? How can you tell?'",
+      "lookFor": "Line A. It follows the trend, and the points sit close to it, with some above and some below all along. Line B is too flat: it is above the points on the left and far below them on the right.",
+      "ifNotYet": "Go back to unit M12, lesson 3 (Fitting a line by eye). Lay a strand of uncooked spaghetti across a scatter plot and move it until about as many points are above as below and they are close to it.",
+      "standards": [
+        "8.SP.A.2"
+      ]
+    },
+    {
+      "id": "g8-ready-46",
+      "prompt": "'The equation of Line A is y = 4.5x + 60. What do 4.5 and 60 mean for these students? What score does the line predict for 8 hours of study?'",
+      "lookFor": "4.5: each extra hour of study goes with about 4.5 more points. 60: the predicted score for 0 hours. For 8 hours: 4.5 × 8 + 60 = 96.",
+      "ifNotYet": "Go back to unit M12, lesson 4 (Using the equation of a linear model). Read a model equation aloud as a sentence about the situation (start at 60, add 4.5 for each hour) before using it to predict.",
+      "standards": [
+        "8.SP.A.3"
+      ]
+    },
+    {
+      "id": "g8-ready-47",
+      "prompt": "Read this aloud: 'In a group of 80 eighth graders, 30 play a musical instrument. 9 of the instrument players also play a sport. 44 students in all play a sport.' 'Make a two-way table. Then compare: what share of instrument players play a sport, and what share of the others? Is there an association?'",
+      "lookFor": "Instrument and sport 9; instrument, no sport 21; no instrument and sport 35; no instrument, no sport 15; totals 30 and 50 across, 44 and 36 down, 80 in all. 9/30 = 30% of instrument players play a sport; 35/50 = 70% of the others do. Yes: in this group, students who play an instrument are less likely to play a sport.",
+      "ifNotYet": "Go back to unit M12, lessons 5 and 6 (Making two-way tables; Relative frequencies and association). Survey family and friends with two yes or no questions, tally the answers in a 2 by 2 table, and turn each row into percents before comparing.",
+      "standards": [
+        "8.SP.A.4"
+      ]
+    },
+    {
+      "id": "g8-ready-48",
+      "prompt": "'Write 3⁻², 2⁻³ and 6⁻¹ as fractions, then as decimals. Which decimals end and which repeat? Why?'",
+      "lookFor": "1/9 = 0.111..., 1/8 = 0.125 and 1/6 = 0.1666.... Only 1/8 ends, because 8 = 2 × 2 × 2 has only 2s; 9 and 6 have a factor of 3, so those decimals repeat.",
+      "ifNotYet": "Go back to unit M02, lesson 2 (Zero and negative exponents) and unit M01, lesson 1 (Decimal expansions of rational numbers). Turn each negative power into a fraction first, then divide, and factor each denominator.",
+      "standards": [
+        "8.NS.A.1",
+        "8.EE.A.1"
+      ]
+    },
+    {
+      "id": "g8-ready-49",
+      "prompt": "'A square garden has an area of 72 square meters. Between which two tenths is the length of its side? How long is the path straight across it, from one corner to the opposite corner? Which of the two lengths is rational?'",
+      "lookFor": "The side is √72, between 8.4 and 8.5 (8.4² = 70.56 and 8.5² = 72.25), closer to 8.5. The diagonal d has d² = 72 + 72 = 144, so d = 12 meters exactly. The diagonal is rational; the side is irrational.",
+      "ifNotYet": "Go back to unit M01, lesson 4 (Estimating square roots) and unit M10, lesson 3 (Finding a missing side). Draw the square on grid paper, label the side √72, and write the Pythagorean theorem for the triangle half of it.",
+      "standards": [
+        "8.NS.A.2",
+        "8.G.B.7"
+      ]
+    },
+    {
+      "id": "g8-ready-50",
+      "prompt": "'A water tank is a cylinder with a radius of 2 meters and a height of 5 meters. Find its volume using 3.14. One cubic meter holds 1,000 liters: how many liters is that, in scientific notation? A drop of water is about 5 × 10⁻⁵ liters. About how many drops fill the tank?'",
+      "lookFor": "π × 2² × 5 = 20π, about 62.8 m³. That is 62,800 liters, or 6.28 × 10⁴ liters. (6.28 × 10⁴) ÷ (5 × 10⁻⁵) = 1.256 × 10⁹, about 1.3 × 10⁹ drops (more than a billion).",
+      "ifNotYet": "Go back to unit M11, lesson 1 (Volume of cylinders) and unit M02, lesson 5 (Multiplying and dividing in scientific notation). Work the volume first, then change units, then divide the front numbers and subtract the exponents.",
+      "standards": [
+        "8.G.C.9",
+        "8.EE.A.4"
+      ]
+    },
+    {
+      "id": "g8-ready-51",
+      "prompt": "'The robotics club has $40 and adds $15 every week. The chess club's money is shown in this table: week 0, $160; week 2, $150; week 4, $140. Write a function for each club. In which week will the clubs have the same amount, and how much will it be?'",
+      "lookFor": "Robotics: R = 15w + 40. Chess: it loses $5 a week, so C = 160 − 5w. 15w + 40 = 160 − 5w, so 20w = 120 and w = 6. In week 6, both have $130 (90 + 40 and 160 − 30).",
+      "ifNotYet": "Go back to unit M07, lesson 1 (Initial value and rate of change from words and tables) and unit M05, lesson 6 (Systems for real problems). Find each club's starting amount and change each week, write both functions, then set them equal.",
+      "standards": [
+        "8.F.B.4",
+        "8.EE.C.8.c"
+      ]
+    },
+    {
+      "id": "g8-ready-52",
+      "prompt": "Give your child grid paper. 'Triangle ABC has A(0, 0), B(6, 0) and C(6, 8). Rotate it 90 degrees counterclockwise about the origin and give the new coordinates. Find the length of AC and of A′C′. What do you notice, and why?'",
+      "lookFor": "A′(0, 0), B′(0, 6), C′(−8, 6). AC = √(6² + 8²) = 10 and A′C′ = √(8² + 6²) = 10. The lengths are equal (and BC = B′C′ = 8), because a rotation is a rigid motion and keeps lengths the same.",
+      "ifNotYet": "Go back to unit M08, lesson 4 (Rotations with coordinates) and unit M10, lesson 5 (Distance between two points). Do the rotation with tracing paper, then draw the right triangle under each segment to measure it.",
+      "standards": [
+        "8.G.A.3",
+        "8.G.B.8"
+      ]
+    },
+    {
+      "id": "g8-ready-53",
+      "prompt": "'A triangle's angles measure (x + 10) degrees, 2x degrees and (3x − 40) degrees. Find x and all three angles. Then find the exterior angle at the (3x − 40) degree corner.'",
+      "lookFor": "(x + 10) + 2x + (3x − 40) = 180, so 6x − 30 = 180, 6x = 210 and x = 35. The angles are 45, 70 and 65 degrees, which add to 180. The (3x − 40) degree angle is 65 degrees, so the exterior angle there is 115 degrees, which equals 45 + 70.",
+      "ifNotYet": "Go back to unit M09, lesson 4 (Angle sums and exterior angles of triangles) and unit M04, lesson 2 (Using the distributive property and like terms). Write the angle sum as an equation first, collect the x terms and the numbers, then solve.",
+      "standards": [
+        "8.G.A.5",
+        "8.EE.C.7.b"
+      ]
+    },
+    {
+      "id": "g8-ready-54",
+      "prompt": "Draw triangle ABC with corners (0, 0), (3, 0) and (0, 4). Then draw P: (5, 1), (8, 1), (5, 5); Q: (0, 0), (6, 0), (0, 8); R: (0, 0), (−3, 0), (0, −4); S: (0, 0), (3, 0), (0, 5). 'Which are congruent to ABC, which are similar but not congruent, and which are neither? Name the moves.'",
+      "lookFor": "P is congruent: a translation 5 right and 1 up. R is congruent: a rotation of 180 degrees about the origin. Q is similar but not congruent: a dilation by a scale factor of 2 from the origin. S is neither: its legs are 3 and 5, and 3/3 is not equal to 5/4, so no dilation or rigid motion works.",
+      "ifNotYet": "Go back to unit M08, lesson 5 (Congruent figures and sequences of moves) and unit M09, lesson 1 (What makes figures similar). Sort cut-out paper triangles into same size and shape, same shape only, and different shape.",
+      "standards": [
+        "8.G.A.2",
+        "8.G.A.4"
+      ]
+    },
+    {
+      "id": "g8-ready-55",
+      "prompt": "'Using the model y = 4.5x + 60 from the quiz scores, how many hours of study does it predict for a score of 87? What does it predict for 12 hours? Does that make sense?'",
+      "lookFor": "4.5x + 60 = 87, so 4.5x = 27 and x = 6 hours. For 12 hours it predicts 4.5 × 12 + 60 = 114, which doesn't make sense: a quiz score can't be more than 100, and 12 hours is far outside the data, so the model shouldn't be used there.",
+      "ifNotYet": "Go back to unit M12, lesson 4 (Using the equation of a linear model) and unit M04, lesson 1 (Equations with variables on both sides). Ask what the model's x and y stand for before solving, and check every answer against the real situation.",
+      "standards": [
+        "8.SP.A.3",
+        "8.EE.C.7.b"
+      ]
+    },
+    {
+      "id": "g8-ready-56",
+      "prompt": "Give your child The Ceiling (in the readiness check guide). 'Read the whole story to yourself, then tell me in a minute or two what happens and what changes for Mara.' Then: 'Read me Part 2, from Then the glider found the hawk's secret to the end of the part.'",
+      "lookFor": "Reads the story alone in one go and retells it in order: Mara and Grandpa Amos build a glider, it climbs in a thermal past the 400 foot ceiling and is lost in the sun, they find it broken in the reservoir, and Grandpa Amos admits to failing eyesight. Reads Part 2 aloud with help on no more than three words, speeding up and slowing down with the action and letting the short sentences (Four. Five. Six.) land.",
+      "ifNotYet": "Go back to Grade 8 unit R01, lesson 1 (Citing the strongest evidence for an analysis). Keep 30 minutes of reading for fun every day, and once a week read a short story together, taking turns aloud, and retell it to each other at the end.",
+      "standards": [
+        "RL.8.10"
+      ]
+    },
+    {
+      "id": "g8-ready-57",
+      "prompt": "'What does the story say outright about how high the glider went? Then: the story never says outright why Mara kept climbing past the ceiling. What is your inference, and which single piece of evidence supports it most strongly? Why is it stronger than the others?'",
+      "lookFor": "Said outright: 'The screen read 410 when the sun swallowed the glider whole,' over the 400 foot ceiling. Inference: Mara wanted the record and the thrill more than obeying the rule. Strongest: 'nobody had ever stayed up seven minutes at Callis. Just a little more, she thought. Just to seven.' (Part 2), because it gives Mara's own reason, in Mara's own thoughts. 'Mara's heart climbed with it' shows excitement but not why Mara broke the rule.",
+      "ifNotYet": "Go back to unit R01, lesson 1 (Citing the strongest evidence for an analysis). After each answer ask 'Which words prove that best?' and have your child compare two quotations and say which one proves more.",
+      "standards": [
+        "RL.8.1"
+      ]
+    },
+    {
+      "id": "g8-ready-58",
+      "prompt": "'What is a theme of The Ceiling? Show how it grows through the beginning, middle and end, and how the setting and the characters help build it.' Then: 'Summarize the story in four or five sentences, with no opinions.'",
+      "lookFor": "A theme such as 'The limits people who love us set often come from their own losses' or 'Freedom is better shared than taken alone.' Beginning: Grandpa Amos's strict rule, 'Fly where I can see it.' Middle: the thermal and the record pull Mara past the ceiling, and the glider is lost. End: Grandpa Amos admits to failing eyesight, and they agree to fly 'Somewhere in the middle,' together. The flat Kansas setting, where the sky is huge and the one hill matters, and the family memory of the Dust Bowl help build it. A summary with the main events in order and no opinion words.",
+      "ifNotYet": "Go back to unit R01, lesson 2 (How a theme grows through characters, setting and plot). Draw a three-part strip (beginning, middle, end) and write what the main character wants and learns in each part, then turn the last box into a sentence about life.",
+      "standards": [
+        "RL.8.2"
+      ]
+    },
+    {
+      "id": "g8-ready-59",
+      "prompt": "'What does Grandpa Amos's line I see it in Part 2 do for the story? Later, how does that same line lead to the conversation at the reservoir? What does Mara's Just to seven reveal about Mara?'",
+      "lookFor": "In Part 2 the line lets Mara believe Grandpa Amos is watching and keeps the action going; at the reservoir Mara says 'But you said you saw it,' which leads Grandpa Amos to admit to failing eyesight. That moment leads to the decision to fly together, with Mara calling out every turn. 'Just to seven' reveals that Mara is ambitious and is bargaining, knowing the risk.",
+      "ifNotYet": "Go back to unit R01, lesson 3 (Lines and moments that move a story forward). Pick one line of dialogue in a story you are reading and ask three questions: What happens because of it? What does it show about the speaker? What does someone decide because of it?",
+      "standards": [
+        "RL.8.3"
+      ]
+    },
+    {
+      "id": "g8-ready-60",
+      "prompt": "'What do these mean, and what do they add to the tone: a blade so sharp it whispered; the sun swallowed the glider whole; Grandpa laughed, a rusty sound?' Then: 'Grandpa Amos says, In 1935 the wind took half her farm to Missouri. What is Grandpa Amos referring to?'",
+      "lookFor": "The blade cuts so easily it barely makes a sound (personification), showing care and skill. The glider disappears into the sun's glare as if eaten, a sudden, frightening loss (metaphor). Grandpa's laugh is rough, as if Grandpa Amos hasn't laughed in a while, a tender, sad-but-hopeful tone at the end. The line refers to the Dust Bowl, when wind blew farm soil away in huge dust storms; it is a joking exaggeration with a sad story behind it.",
+      "ifNotYet": "Go back to unit R01, lesson 4 (Word choice, tone, analogy and allusion). Collect three striking phrases from a book you are reading, say what each means, and swap one word for a plainer one to hear how the tone changes.",
+      "standards": [
+        "RL.8.4"
+      ]
+    },
+    {
+      "id": "g8-ready-61",
+      "prompt": "Give your child The Middle Way (in the readiness check guide). 'Compare how The Ceiling and The Middle Way are built. How does each one's structure add to its meaning?'",
+      "lookFor": "The story is told in three parts, in time order, with dialogue and Mara's point of view, building suspense to the loss of the glider and a secret revealed at the end. The poem is built in short stanzas of three lines that repeat 'Not too low, they told me' and 'Not too high, they told me', then turns with 'until', and ends on a single line set apart: 'from someone who already fell.' The repeated warnings sound like advice heard over and over, and the last line stands alone to make the meaning hit: the rules came from someone who learned the hard way, as Grandpa Amos did.",
+      "ifNotYet": "Go back to unit R01, lesson 5 (Comparing how two texts are built). Lay a story and a poem on the same topic side by side and mark each one's parts with sticky notes (beginning, turn, ending), then talk about what each shape does to the reader.",
+      "standards": [
+        "RL.8.5"
+      ]
+    },
+    {
+      "id": "g8-ready-62",
+      "prompt": "Give your child Seven Minutes, the play scene. 'When Grandpa Amos says I see it, what does the audience know that Mara doesn't? What effect does that have? Is there anything funny in the scene, and why?'",
+      "lookFor": "From the opening phone call and the glider held almost to Grandpa Amos's nose, the audience knows Grandpa Amos can barely see, so the lines 'I see it' and 'Prettiest thing in Kansas' are not true. That gap is dramatic irony: it builds suspense (the audience fears no one is watching the ceiling) and makes the scene sad. 'I just can't read it ... That was a joke' is funny, a dry joke that hides a worry.",
+      "ifNotYet": "Go back to unit R01, lesson 6 (Dramatic irony on the page and on the stage). Watch a scene of a film or show together and pause whenever the audience knows something a character doesn't; say what feeling it creates.",
+      "standards": [
+        "RL.8.6"
+      ]
+    },
+    {
+      "id": "g8-ready-63",
+      "prompt": "Read the notes on the video club's film together. 'Which choices stay faithful to the script and which change it? Judge two of them: are they good choices?'",
+      "lookFor": "Faithful: the phone call's words, and the blurry sky, which shows on screen what the stage direction (looking at the wrong part of the sky) already suggests. Changed: the phone call moved to the end, the judge's lines cut, the music added, and the look at Mara. A strong answer judges two with reasons, for example: moving the phone call to the end loses the dramatic irony, because the audience no longer knows the secret during the climb and gets a surprise instead of suspense; looking at Mara is a good choice, because the line becomes about loving Mara, not about the glider.",
+      "ifNotYet": "Go back to unit R01, lesson 6 (Dramatic irony on the page and on the stage). Read a short scene, then watch a filmed or stage version of a play you know, and keep a two-column list: what the director kept and what the director changed.",
+      "standards": [
+        "RL.8.7"
+      ]
+    },
+    {
+      "id": "g8-ready-64",
+      "prompt": "Give your child Daedalus and Icarus. 'Read the myth. How does The Ceiling draw on it? Name at least three things it borrows. Then: what does the story change to make it new?'",
+      "lookFor": "Borrows: a young flier and an older inventor who builds wings with them; the warning not to fly too low (the sea, the cottonwoods) or too high (the sun); the thrill of a rising flight that takes the young flier higher; the sun as the danger; a fall into water; the older one's cry, 'Where are you?' Changes: no one dies, and it is the glider that falls, not the child; the older one is a grandfather whose own failing eyes are the secret; the warning becomes a partnership ('Somewhere in the middle'); and the story turns toward what the older one does next, which the myth leaves out.",
+      "ifNotYet": "Go back to unit R01, lesson 7 (Old stories made new: myths in modern fiction). Read a myth together, then name a film or book that borrows from it, and make a two-column chart: what it kept and what it changed.",
+      "standards": [
+        "RL.8.9"
+      ]
+    },
+    {
+      "id": "g8-ready-65",
+      "prompt": "Give your child Black Blizzards: The Story of the Dust Bowl. 'Read it to yourself. Then tell me in two minutes what the Dust Bowl was, why it happened and how people fought it.'",
+      "lookFor": "Reads the article alone and explains that the Dust Bowl was a time of huge dust storms on the southern plains in the 1930s; that prairie grass had been plowed up for wheat, so when drought came the bare soil blew away; and that the Soil Conservation Service, new ways of plowing and planting, grass and the Shelterbelt trees helped hold the soil.",
+      "ifNotYet": "Go back to Grade 8 unit R02, lesson 1 (Choosing the strongest evidence). Read a short news or science article together every week; afterward your child explains it to you in two minutes without looking.",
+      "standards": [
+        "RI.8.10"
+      ]
+    },
+    {
+      "id": "g8-ready-66",
+      "prompt": "'The article never says outright that farmers made the Dust Bowl worse. What can you infer, and which sentences are the strongest evidence? Why are they stronger than Few people asked what would happen when the rain stopped?'",
+      "lookFor": "Plowing up the grass made the soil blow away when the drought came. Strongest: 'Crops withered in the parched fields, and the plowed ground lay bare. With no roots to hold it, the dry topsoil blew away.' (When the rain stopped), together with 'Even when the tops dried out, the roots held the ground in place' (A grassland turned upside down), because they show the cause: grassland survived droughts, plowed land did not. 'Few people asked...' only hints that people were careless.",
+      "ifNotYet": "Go back to unit R02, lesson 1 (Choosing the strongest evidence). Give your child a claim and three quotations, and have them rank the quotations from strongest to weakest, explaining the top choice.",
+      "standards": [
+        "RI.8.1"
+      ]
+    },
+    {
+      "id": "g8-ready-67",
+      "prompt": "'What is the central idea of the article? How does it develop from the first section to the last?' Then: 'Summarize the article in three or four sentences, with no opinions.'",
+      "lookFor": "A central idea such as: the Dust Bowl happened when plowed land met a long drought, and it taught people to protect the soil. It develops from the scene of Black Sunday, to the grassland that was plowed, to the drought and the storms, to the work of holding the soil, ending on 'when people take care of the soil, the soil takes care of them.' A summary with the main points in order and no opinion words.",
+      "ifNotYet": "Go back to unit R02, lesson 2 (A central idea and how it develops). Write one sentence for each section of an article on a sticky note, then line them up and write one sentence that all of them support.",
+      "standards": [
+        "RI.8.2"
+      ]
+    },
+    {
+      "id": "g8-ready-68",
+      "prompt": "'How does the article connect World War I to the Dust Bowl? What does the comparison with stitches in a quilt help you understand? In the last section, what categories could you sort the ways of holding the soil into?'",
+      "lookFor": "A chain: the war sent wheat prices soaring, so farmers plowed faster, so more grass was gone when the drought came. The quilt comparison shows how roots held the soil together, and that once they were gone the soil came apart. Categories such as: ways of plowing (contour plowing), ways of planting (strip cropping, leaving stalks, grass), and blocking the wind (the Shelterbelt trees).",
+      "ifNotYet": "Go back to unit R02, lesson 3 (Comparisons, analogies and categories). Draw a chain of arrows from one cause to the final effect in an article, and sort its examples into groups with your own labels.",
+      "standards": [
+        "RI.8.3"
+      ]
+    },
+    {
+      "id": "g8-ready-69",
+      "prompt": "'Why would people call the storms black blizzards? What feeling does that name give? What does plowed under suggest? The article says the darkness felt like the plague of darkness in the Book of Exodus: what does that allusion add? What is the tone of the last sentence?'",
+      "lookFor": "A blizzard is a blinding, dangerous snowstorm; black makes it dirt instead of snow and adds darkness and death, so the name feels frightening. Plowed under suggests the grass was buried and destroyed for good. The Exodus allusion, the plague of darkness in the Bible, makes the storms feel like a punishment or a disaster of huge, almost unnatural size. The last sentence is hopeful and wise, like a lesson.",
+      "ifNotYet": "Go back to unit R02, lesson 4 (Word choice, allusions and tone). Swap one strong word in a sentence for a plain one and read both aloud, then talk about how the feeling changes.",
+      "standards": [
+        "RI.8.4"
+      ]
+    },
+    {
+      "id": "g8-ready-70",
+      "prompt": "'Look at the first paragraph under Holding the soil. What job does its first sentence do? Which sentence states the key idea? What do the sentences after it do, and why does the Shelterbelt come last?'",
+      "lookFor": "'The federal government stepped in' introduces the section's topic. 'Its experts showed farmers new ways to work the land' is the key idea. The sentences after it each give one method and how it worked (contour plowing, strip cropping, leaving stalks, planting grass). The Shelterbelt comes last as the biggest example, with the largest number, more than 200 million trees.",
+      "ifNotYet": "Go back to unit R02, lesson 5 (How a paragraph is built, and choosing a medium). Color-code the sentences of a paragraph: one color for the key idea, one for the examples and one for the sentence that wraps up.",
+      "standards": [
+        "RI.8.5"
+      ]
+    },
+    {
+      "id": "g8-ready-71",
+      "prompt": "Read the description of the Dust Bowl Days online exhibit aloud. 'What can the video, the map and the photographs do that the article can't? What can the article do better? If you had to explain why the Dust Bowl happened to a younger cousin, which would you choose, and why?'",
+      "lookFor": "The video lets you hear the wind and see the storm, and hearing survivors makes it real; the animated map shows the plowing spreading over time in a few seconds; the photographs show change at a glance. The article explains causes and solutions in more detail, with dates and names, and can be reread. A choice with a reason, such as the map, because it shows the cause and effect at once.",
+      "ifNotYet": "Go back to unit R02, lesson 5 (How a paragraph is built, and choosing a medium). Learn one fact from a short video and the same fact from a paragraph, then list what each one did best.",
+      "standards": [
+        "RI.8.7"
+      ]
+    },
+    {
+      "id": "g8-ready-72",
+      "prompt": "Give your child the two authors' passages. 'What is Author B's point of view? How does Author B deal with people who see it differently?'",
+      "lookFor": "Author B believes people, not weather, caused the Dust Bowl, by plowing up the grass. Author B names the other view and answers it: 'It is tempting to blame the sky. But...' with the evidence of the 1890s drought, and 'Some argue that farmers could not have known the danger. Yet...' with Bennett's warnings from the 1920s.",
+      "ifNotYet": "Go back to unit R02, lesson 6 (Answering the other side and judging an argument). Find the words but, yet, however and some argue in an opinion piece, and say which side each one introduces.",
+      "standards": [
+        "RI.8.6"
+      ]
+    },
+    {
+      "id": "g8-ready-73",
+      "prompt": "Give your child Give the Hollis Section Back to the Grass. 'What is Della Haskins's claim and what are the reasons? For each reason, is the evidence relevant and enough? Is there anything that doesn't belong, or any reasoning that doesn't hold up?'",
+      "lookFor": "Claim: plant the Hollis section with native grass instead of leasing it for wheat. Reasons: the soil is wearing away (relevant, with a credible local test, though only one test); grass brings wildlife and hunters (relevant but with no numbers); the cost can be covered (answers the other side, but does not say how much the programs pay). Irrelevant: the sunflower is the state flower. Unsound: one dust storm last April doesn't prove another Dust Bowl is coming; that is a hasty conclusion.",
+      "ifNotYet": "Go back to unit R02, lesson 6 (Answering the other side and judging an argument). Read an opinion letter in a newspaper and mark each sentence: claim, reason, evidence, answer to the other side, or doesn't belong.",
+      "standards": [
+        "RI.8.8"
+      ]
+    },
+    {
+      "id": "g8-ready-74",
+      "prompt": "'Where do Author A and Author B agree on the facts? Where do they disagree? What does each one leave out?'",
+      "lookFor": "Both agree that there was a long drought in the 1930s and that farmers had plowed the plains. They disagree about interpretation: A says the weather caused the Dust Bowl and farmers acted in good faith; B says plowing caused it and the drought only set it off. A leaves out that earlier droughts didn't cause such storms and that scientists had warned of erosion; B leaves out how severe and long the drought was.",
+      "ifNotYet": "Go back to unit R02, lesson 7 (When texts conflict). Read two short reviews of the same film or game, and make a chart: facts both give, facts only one gives, and where their opinions differ.",
+      "standards": [
+        "RI.8.9"
+      ]
+    },
+    {
+      "id": "g8-ready-75",
+      "prompt": "'In Part 3, Mara thinks of the boy in the Greek myth whose wax wings melted. What does that allusion add at that moment? Then: Nobody ever talked about what his father did next. How does the rest of the story answer that line?'",
+      "lookFor": "The allusion links Mara to Icarus and makes the moment heavier: Mara knows the flight ended the way Icarus's did. The line turns the focus to the father, and the rest of the story answers it through Grandpa Amos, the Daedalus figure, who doesn't blame Mara, shares a secret about failing eyesight and agrees to fly together; the myth ends with grief, the story with a new start.",
+      "ifNotYet": "Go back to unit R01, lesson 4 (Word choice, tone, analogy and allusion) and unit R01, lesson 7 (Old stories made new: myths in modern fiction). Read the myth and the passage side by side and draw lines between what matches.",
+      "standards": [
+        "RL.8.4",
+        "RL.8.9"
+      ]
+    },
+    {
+      "id": "g8-ready-76",
+      "prompt": "'In the play, Mara asks, Tell me when, and Grandpa Amos answers, You're the pilot. What does that line reveal about Grandpa Amos, what does it make Mara do, and how does dramatic irony change what the line means?'",
+      "lookFor": "To Mara, it sounds like trust, so Mara decides to go 'Just to seven.' The audience knows Grandpa Amos can't see the glider and can't tell Mara when, so the line reveals that Grandpa Amos is hiding the failing eyesight and handing Mara a decision no one there can help with, which makes it painful and tense rather than proud.",
+      "ifNotYet": "Go back to unit R01, lesson 3 (Lines and moments that move a story forward) and unit R01, lesson 6 (Dramatic irony on the page and on the stage). Read the line twice, once as Mara hears it and once as the audience hears it, and talk about the difference.",
+      "standards": [
+        "RL.8.3",
+        "RL.8.6"
+      ]
+    },
+    {
+      "id": "g8-ready-77",
+      "prompt": "'Both The Ceiling and The Middle Way are about flying too high. How do the endings, the last sentence of the story and the last line of the poem, each state the theme in a way that fits how the whole text is built?'",
+      "lookFor": "The story ends with an image after the events: 'the first star come out, right where the glider had been,' showing loss turned into something hopeful, which fits a story told in time order. The poem's single last line, 'from someone who already fell,' stands apart from the three-line stanzas and states the theme directly: the middle way is advice from someone who learned the hard way.",
+      "ifNotYet": "Go back to unit R01, lesson 2 (How a theme grows through characters, setting and plot) and unit R01, lesson 5 (Comparing how two texts are built). Reread only the last lines of a story and a poem and ask what each one leaves you thinking.",
+      "standards": [
+        "RL.8.2",
+        "RL.8.5"
+      ]
+    },
+    {
+      "id": "g8-ready-78",
+      "prompt": "'Grandpa Amos says the wind took half her farm to Missouri. The article calls the storms black blizzards. Compare the two ways of describing the Dust Bowl. What tone does each create?'",
+      "lookFor": "Grandpa Amos's line is an exaggeration with dry, joking humor that hides family pain; it sounds like an old family story. Black blizzards is a frightening metaphor that makes the storms sound blinding and deadly; its tone is serious and dramatic. Both make the wind sound strong enough to carry the land away.",
+      "ifNotYet": "Go back to unit R01, lesson 4 (Word choice, tone, analogy and allusion) and unit R02, lesson 4 (Word choice, allusions and tone). Describe the same weather twice, once as a joke and once as a warning, and compare the words.",
+      "standards": [
+        "RL.8.4",
+        "RI.8.4"
+      ]
+    },
+    {
+      "id": "g8-ready-79",
+      "prompt": "'How do the article's headings and the order of its sections help build its central idea? What would be lost if the section Holding the soil came first?'",
+      "lookFor": "The headings move from the disaster (Black Sunday), to its cause (the grassland plowed up), to its effects (when the rain stopped), to the answer (holding the soil), so the reader understands the problem before the solution and the ending lesson makes sense. If Holding the soil came first, the methods would have no reason yet and the lesson would have nothing to build on.",
+      "ifNotYet": "Go back to unit R02, lesson 2 (A central idea and how it develops) and unit R02, lesson 5 (How a paragraph is built, and choosing a medium). Cut an article apart by sections, shuffle them, and have your child put them back in order and explain why.",
+      "standards": [
+        "RI.8.2",
+        "RI.8.5"
+      ]
+    },
+    {
+      "id": "g8-ready-80",
+      "prompt": "'Author A also admits the other side: Farmers had plowed the plains, it is true. Compare how Author A and Author B each handle the opposing view. Which author answers the other side more convincingly, and why?'",
+      "lookFor": "Author A admits the plowing but answers with 'in good faith' and 'No farming method could have kept crops alive without water,' without evidence about the earlier droughts. Author B names the weather view and answers it with evidence (the 1890s drought, Bennett's warnings). A strong answer chooses one with a reason, often Author B, for answering with facts rather than reassurance.",
+      "ifNotYet": "Go back to unit R02, lesson 6 (Answering the other side and judging an argument) and unit R02, lesson 7 (When texts conflict). Underline each author's admission in one color and the answer to it in another, then judge which answer has evidence.",
+      "standards": [
+        "RI.8.6",
+        "RI.8.9"
+      ]
+    },
+    {
+      "id": "g8-ready-81",
+      "prompt": "'The article explains a chain of causes with words. Which part of the online exhibit shows that same chain best? What does it make clearer, and what does it leave out?'",
+      "lookFor": "The animated map: brown plowed patches spread year by year, then dust rises from them in the dry years, so the link between plowing, drought and dust is clear at a glance. It leaves out the reasons for the plowing (high wheat prices, the war, tractors) and the details of how people fixed it.",
+      "ifNotYet": "Go back to unit R02, lesson 3 (Comparisons, analogies and categories) and unit R02, lesson 5 (How a paragraph is built, and choosing a medium). Draw the cause and effect chain as a comic strip, then talk about what the pictures show that words don't.",
+      "standards": [
+        "RI.8.3",
+        "RI.8.7"
+      ]
+    },
+    {
+      "id": "g8-ready-82",
+      "prompt": "'Which single sentence in Della Haskins's letter is the strongest evidence for the claim? Quote it. Which sentence would you cut, and why?'",
+      "lookFor": "Strongest: 'Last spring, the county extension office tested the soil there and found that the topsoil was about four inches thinner than on the grassland across the road,' because it is a measured fact from a credible source that shows the land is being damaged. Cut: the sentence about the sunflower, because it doesn't support planting grass (or the Route 9 sentence, because it draws too big a conclusion from one storm).",
+      "ifNotYet": "Go back to unit R02, lesson 1 (Choosing the strongest evidence) and unit R02, lesson 6 (Answering the other side and judging an argument). For every piece of evidence in a letter, ask 'Does this prove the claim, and how much?' and rank them.",
+      "standards": [
+        "RI.8.8",
+        "RI.8.1"
+      ]
+    },
+    {
+      "id": "g8-ready-83",
+      "prompt": "'Should Callis County plant the Hollis section with grass, or keep leasing it for wheat? Or choose your own question that people disagree about in more than one way, such as Should our town turn an empty lot into a garden or a parking area? Write the introduction to an argument: make a clear claim, name the opposing claim and at least one alternate claim, and show how yours differs from each. Then plan how you will organize your reasons and evidence.' Your child plans and writes on their own.",
+      "lookFor": "An introduction that states a precise claim, names the opposing claim (keep leasing for wheat) and an alternate one (such as leasing it for wheat with strip cropping, or selling it), and says how the claim differs from each; and a plan that puts the reasons in a logical order, lists the evidence for each and shows where the counterclaim will be answered.",
+      "ifNotYet": "Go back to Grade 8 unit W01, lesson 1 (Introducing a claim and distinguishing it from opposing claims). Take a question from the news and write three claims about it on cards (yours, the opposite, a third way), then say one sentence that shows how yours is different from each.",
+      "standards": [
+        "W.8.1.a"
+      ]
+    },
+    {
+      "id": "g8-ready-84",
+      "prompt": "Your child writes the body of the argument, using the texts from English days 1 and 2 and at least one other credible source. Then: 'For each reason, show me your evidence and where it came from. Why is that source credible? How does your reasoning connect the evidence to your claim?'",
+      "lookFor": "Each reason is backed by relevant, accurate evidence, such as the soil test from the letter or facts from the article, from sources your child can defend as credible (an expert, a government agency, a careful history), with a sentence that explains how the evidence supports the claim. No evidence that doesn't belong, like the sunflower sentence in the letter.",
+      "ifNotYet": "Go back to unit W01, lesson 2 (Supporting claims with logical reasoning and credible sources). After each piece of evidence, have your child finish the sentence 'This shows that...' out loud, and ask 'Who says so, and how would they know?'",
+      "standards": [
+        "W.8.1.b"
+      ]
+    },
+    {
+      "id": "g8-ready-85",
+      "prompt": "'Finish your argument. Link your claim, counterclaim, reasons and evidence with words, phrases and clauses that show how they connect, and end with a concluding section.'",
+      "lookFor": "Links that fit their job, such as Admittedly, Even so, As a result, For this reason, and clauses such as 'Although some commissioners worry about the lease money, ...'; a counterclaim answered with evidence; and a concluding section that follows from the argument, restates the claim in new words, pulls the reasons together and adds no new evidence.",
+      "ifNotYet": "Go back to unit W01, lesson 3 (Linking claims and counterclaims and concluding an argument). Write link words on cards and sort them by job (adding, admitting, answering, concluding), then use one from each pile in a short argument.",
+      "standards": [
+        "W.8.1.c",
+        "W.8.1.e"
+      ]
+    },
+    {
+      "id": "g8-ready-86",
+      "prompt": "'Write an informative piece that explains the Dust Bowl: what caused it and how people fought it. Use the article, the online exhibit and the two authors. Introduce the topic and preview what is to follow, organize it into broader categories with headings, and add a graphic, such as a timeline, a cause and effect chain or a table, where it helps.' This piece can take two days.",
+      "lookFor": "An introduction that hooks the reader, names the topic and previews the sections; the information grouped into broader categories (such as the causes, the storms and their effects, and the fight to hold the soil) under clear headings; and at least one graphic, placed where it helps the reader understand.",
+      "ifNotYet": "Go back to unit W01, lesson 4 (Introducing a topic and organizing it into broader categories). Write each fact on a card, sort the cards into piles, give each pile a heading, and order the piles before writing.",
+      "standards": [
+        "W.8.2.a"
+      ]
+    },
+    {
+      "id": "g8-ready-87",
+      "prompt": "Read the informative piece together. 'Show me a fact, a definition, a concrete detail, a quotation and an example in your piece. Which words would a scientist or historian use, and did you explain them for your reader?'",
+      "lookFor": "The topic developed with well-chosen, relevant facts, definitions (such as dust pneumonia or contour plowing), concrete details (wet sheets over doorways), a quotation (from the article or an author) and examples; precise words and domain words such as topsoil, drought, erosion and shelterbelt, each explained where it first appears.",
+      "ifNotYet": "Go back to unit W01, lesson 5 (Developing a topic with well-chosen evidence and precise language). Highlight a paragraph in four colors (facts, definitions, details, quotations) to see what is missing, and circle any vague word to replace.",
+      "standards": [
+        "W.8.2.b",
+        "W.8.2.d"
+      ]
+    },
+    {
+      "id": "g8-ready-88",
+      "prompt": "'Revise your piece with transitions that show how ideas connect, at least four kinds, and write a concluding section that follows from the information.'",
+      "lookFor": "Varied transitions that show the relationships between ideas, such as As a result, In contrast, Meanwhile, For example and clauses like 'Because the grass was gone, ...', with no single transition used over and over; and a concluding section that sums up what the piece explained, may say why it matters, and adds no new facts or opinions.",
+      "ifNotYet": "Go back to unit W01, lesson 6 (Varied transitions and conclusions in informative writing). Read a piece aloud and stop at the start of each paragraph to ask how it connects to the one before, then choose a transition that says that.",
+      "standards": [
+        "W.8.2.c",
+        "W.8.2.f"
+      ]
+    },
+    {
+      "id": "g8-ready-89",
+      "prompt": "'Read your argument and your informative piece once only for style, and fix anything that sounds like a text to a friend.' Then write: 'Honestly the Dust Bowl was super bad and the farmers kinda messed up big time.' 'Rewrite this in a formal style.'",
+      "lookFor": "Both pieces keep a formal, objective style from start to finish: no slang, no 'you guys', no insults toward the other side, and opinions only where the argument states its claim. A rewrite such as: 'The Dust Bowl was a severe disaster, and the way the plains had been farmed made it worse.'",
+      "ifNotYet": "Go back to unit W01, lesson 7 (Establishing and keeping a formal style). Play Two voices: say the same thing as a text to a friend and as a sentence for a report, and list what changed.",
+      "standards": [
+        "W.8.1.d",
+        "W.8.2.e"
+      ]
+    },
+    {
+      "id": "g8-ready-90",
+      "prompt": "'Write a short story of two or three pages, about someone who ignores a warning, or about Soaring Day told by Grandpa Amos. First plan it: who tells it, where and when it starts, what the main character wants, and the events in order. Then write the opening.'",
+      "lookFor": "A plan with a point of view, a setting, a main character who wants something, and events in an order where each one leads to the next; an opening that draws the reader in, sets up the situation and point of view, and introduces the narrator or characters.",
+      "ifNotYet": "Go back to Grade 8 unit W02, lesson 1 (Point of view, context and events that unfold naturally and logically). Plan on a story arc drawn on paper, and test each event by asking 'Why does this happen?'",
+      "standards": [
+        "W.8.3.a"
+      ]
+    },
+    {
+      "id": "g8-ready-91",
+      "prompt": "Your child writes the story. 'Read me your most important scene. Where did you use dialogue? Where did you slow down, and where did you speed up? Where does a character reflect on what is happening?'",
+      "lookFor": "Dialogue that shows character or moves the action; pacing that skims the unimportant parts and slows down at the most important moment; description that helps the reader see the scene; and at least one moment of reflection, a character thinking about what it means.",
+      "ifNotYet": "Go back to unit W02, lesson 2 (Dialogue, pacing, description and reflection that develop characters and events). Take a scene from a favorite book and mark it in colors: dialogue, description, reflection, fast and slow parts.",
+      "standards": [
+        "W.8.3.b"
+      ]
+    },
+    {
+      "id": "g8-ready-92",
+      "prompt": "'Finish your story. Show me the transitions that move the reader to another time or place, and the ones that show how events are related. Then read me your ending: what does it show that the main character has learned or felt?'",
+      "lookFor": "Transitions that signal shifts in time or setting (Two hours later, Back at the house, Meanwhile) and show how events relate (Because of that, Even then); an ending that follows from the events and reflects on what they meant, without a lecture or a dream.",
+      "ifNotYet": "Go back to unit W02, lesson 4 (Transitions that signal shifts and show how events relate, and a conclusion that reflects). Retell the events of a familiar story using only transitions and short sentences, then compare two endings for it.",
+      "standards": [
+        "W.8.3.c",
+        "W.8.3.e"
+      ]
+    },
+    {
+      "id": "g8-ready-93",
+      "prompt": "Write: 'The glider went up. It was really high. Mara felt good. Then it was gone.' 'Rewrite this to capture the action, with precise verbs, telling details and details from at least three senses.'",
+      "lookFor": "Precise verbs in place of went and was (climbed, spiraled, vanished), telling details (the orange fleck, the numbers on the screen), sensory language from three senses (the hot glare, the crowd's cheer, the warm wind on Mara's arms), and no vague words such as really or good.",
+      "ifNotYet": "Go back to unit W02, lesson 3 (Precise words, sensory language and writing routinely for many purposes). Sit somewhere for two minutes and list what you see, hear, smell and feel, then use three of them in one sentence.",
+      "standards": [
+        "W.8.3.d"
+      ]
+    },
+    {
+      "id": "g8-ready-94",
+      "prompt": "'Write two short pieces about losing the glider: a formal email from Mara to the Soaring Day judges asking whether a repaired glider may fly again next year, and a text message from Mara to a friend about the day. What did you change for each, and why?'",
+      "lookFor": "An email with a greeting, a clear request, the needed facts in order, a polite tone and a sign-off; a text that is short, casual and full of feeling. Your child explains that the task, purpose and audience changed the words, the length, the order and the details.",
+      "ifNotYet": "Go back to unit W02, lesson 5 (Writing for task, purpose and audience, and revising for the reader). Before any writing, fill in three blanks: I am writing a ___ for ___ so that they ___.",
+      "standards": [
+        "W.8.4"
+      ]
+    },
+    {
+      "id": "g8-ready-95",
+      "prompt": "Your child picks the story or the informative piece. You read it and give one praise, one question and one suggestion. 'Plan your revision, revise for your reader and your purpose, then edit. Try one part a new way, such as a different opening.'",
+      "lookFor": "A short revision plan, changes that answer your question and suggestion (adding, cutting, moving or replacing words), a second version of one part tried a new way and a choice between them with a reason, then a careful edit for spelling, punctuation and grammar.",
+      "ifNotYet": "Go back to unit W02, lesson 5 (Writing for task, purpose and audience, and revising for the reader). Revise in colored pencil, one pass for each job: once for the reader's questions, once for order, once for words, once for errors.",
+      "standards": [
+        "W.8.5"
+      ]
+    },
+    {
+      "id": "g8-ready-96",
+      "prompt": "At the computer or tablet, beside your child. 'Type your final story or informative piece and publish it in a private place, such as a document you share only with family. Give it a title, headings or a picture with a caption, and at least one link to a source on words that say where it leads.' Then: 'If you were writing this with a cousin in a shared document, how would you suggest a change without deleting their words?'",
+      "lookFor": "A typed, finished piece with a title, clear layout, a picture or table that helps, and a working link on descriptive words; your child uses the program's tools well (headings, captions, links) and names a way to suggest a change to someone else's writing, such as suggesting mode or a comment.",
+      "ifNotYet": "Go back to unit W02, lesson 6 (Publishing online, showing how ideas connect, and writing with others). Publish one short piece together each month in a family-only document, adding one new tool each time.",
+      "standards": [
+        "W.8.6"
+      ]
+    },
+    {
+      "id": "g8-ready-97",
+      "prompt": "Over two or three days: 'Come up with your own question about soil, dust storms, wind or flight, such as How do farmers in dry places protect their soil today? Answer it using at least three sources. Then write two or three new, related questions your research raised.' Sit beside your child for any online search.",
+      "lookFor": "A focused question your child made up, an answer drawn from several sources and written in their own words, and two or three related, focused questions that would take the research further.",
+      "ifNotYet": "Go back to Grade 8 unit W03, lesson 1 (Researching a question that opens new paths). Keep a question log: write the starting question at the top, and add every new question that comes up while reading.",
+      "standards": [
+        "W.8.7"
+      ]
+    },
+    {
+      "id": "g8-ready-98",
+      "prompt": "'Show me the search terms you used and how you improved them. How did you decide whether each source was credible and accurate? Show me one quotation and one paraphrase from your sources, each with a citation, and your list of sources.'",
+      "lookFor": "Search terms that got more precise (such as moving from dust to no-till farming drought soil), a reason for trusting or rejecting each source (who wrote it, when, why, whether other sources agree), a quotation in quotation marks and a paraphrase in your child's own words, each with a citation, and a list of sources in a standard format.",
+      "ifNotYet": "Go back to unit W03, lesson 2 (Searching, judging sources and citing data). Compare two websites on the same topic and fill in a card for each: who made it, when, why, and can I check it?",
+      "standards": [
+        "W.8.8"
+      ]
+    },
+    {
+      "id": "g8-ready-99",
+      "prompt": "'Write a paragraph or two that analyzes how The Ceiling draws on the myth of Daedalus and Icarus: what it borrows, how it makes the material new, and why the author might have made those changes. Quote both texts.'",
+      "lookFor": "A clear claim about how the story uses the myth, at least two borrowings and one change (for example, the warning not to fly too low or too high; no one dies; the story follows the older one, as 'Nobody ever talked about what his father did next' suggests), quotations from both texts, and a reason for a change, such as making the theme about sharing limits rather than punishment.",
+      "ifNotYet": "Go back to unit W03, lesson 3 (How modern stories make old myths new). Make a two-column chart (myth, story) with quotations in each column, then write one sentence that says what the changes add up to.",
+      "standards": [
+        "W.8.9.a"
+      ]
+    },
+    {
+      "id": "g8-ready-100",
+      "prompt": "'Write a paragraph or two that evaluates Della Haskins's letter. Trace the claim and the reasons, judge whether the reasoning is sound and the evidence relevant and enough, and point out anything that doesn't belong. Quote the letter.'",
+      "lookFor": "A paragraph that names the claim and reasons, judges each one with quotations (the soil test is strong; the wildlife reason has no numbers; the cost answer is vague), and names the irrelevant sunflower sentence and the unsound jump from one dust storm to 'another Dust Bowl is coming'.",
+      "ifNotYet": "Go back to unit W03, lesson 4 (Judging arguments and spotting irrelevant evidence). Read a short opinion piece and write one sentence for each reason: what it claims, what it uses as proof, and whether the proof is good enough.",
+      "standards": [
+        "W.8.9.b"
+      ]
+    },
+    {
+      "id": "g8-ready-101",
+      "prompt": "Look over all the writing from this check together: the pieces written over several days and the shorter ones. Then: 'Set a timer for 20 minutes. In one sitting, write a short piece that explains what a thermal is to a younger reader.'",
+      "lookFor": "Long pieces finished over several days with planning and revision, and shorter pieces that fit their task. In the timed write, your child starts within a minute, writes steadily, and finishes a short, accurate piece for a young reader, such as: the sun warms the ground, the air above it warms and rises, and birds and gliders circle inside it to climb.",
+      "ifNotYet": "Go back to unit W02, lessons 3 and 6 (Precise words, sensory language and writing routinely for many purposes; Publishing online, showing how ideas connect, and writing with others). Keep a quick write notebook and write in it for 15 minutes three times a week, on prompts from every subject.",
+      "standards": [
+        "W.8.10"
+      ]
+    },
+    {
+      "id": "g8-ready-102",
+      "prompt": "A day before, ask your child to reread Black Blizzards, the two authors and Della Haskins's letter and jot down notes on this question: Should Callis County give the Hollis section back to the grass? Include a third person if you can. When you start: 'Bring your notes. Help us set our rules for talking and how we will decide, a goal with a time limit, and a role for each of us.'",
+      "lookFor": "Comes with notes and quotations from the texts and uses them during the talk; leads the group in agreeing on rules for talking and for deciding (such as a vote or agreement by all), a goal with a time limit, and roles (such as leader, note taker, timekeeper); and tracks whether the goal is met.",
+      "ifNotYet": "Go back to unit W03, lesson 5 (Preparing for discussion and making decisions together). Before family talks, give the question a day early and ask for three notes; at the start, agree on rules and roles together.",
+      "standards": [
+        "SL.8.1.a",
+        "SL.8.1.b"
+      ]
+    },
+    {
+      "id": "g8-ready-103",
+      "prompt": "Keep talking for at least 8 minutes, taking the other side: 'The county needs the $18,000.' Halfway through, hand over this card: 'New information: the county extension office says wheat harvests on the Hollis section have dropped by about a third in ten years.' Near the end ask: 'Has anything you heard changed your view?'",
+      "lookFor": "Asks questions that link the ideas of more than one speaker ('If the lease money drops, does your reason still hold?'), answers with relevant evidence and observations, takes in the new information out loud, and either qualifies their view ('I still think..., but now...') or justifies it with reasons.",
+      "ifNotYet": "Go back to unit W03, lesson 6 (Connecting ideas, qualifying views and judging motives). Practice sentence starters in family talks: 'How does that fit with what ... said?', 'That changes my mind about...', 'I still think..., because...'",
+      "standards": [
+        "SL.8.1.c",
+        "SL.8.1.d"
+      ]
+    },
+    {
+      "id": "g8-ready-104",
+      "prompt": "Read these aloud. An ad: 'Prairie Pride native grass seed. Bring back the prairie your grandparents knew! Order by March 1 and save 15 percent.' A flyer: 'Vote for Garrett Mills for County Commission. Keep Callis farming! The Hollis lease pays the county $18,000 a year.' And the Dust Bowl Days online exhibit. 'What is the purpose of each one, and what is the motive behind it? What does each show clearly, and what does each leave out?'",
+      "lookFor": "The ad is commercial: it wants to sell seed, so it uses nostalgia and a discount and leaves out cost and whether grass will grow. The flyer is political: it wants votes, so it shows the lease money and leaves out the soil damage. The exhibit is educational, to inform about history: it shows the storms and causes vividly but leaves out today's choices. Your child judges each motive before deciding what to trust.",
+      "ifNotYet": "Go back to unit W03, lesson 6 (Connecting ideas, qualifying views and judging motives). Collect an ad, a political message and a news story, and for each ask: Who made this? What do they want me to do or think? What did they leave out?",
+      "standards": [
+        "SL.8.2"
+      ]
+    },
+    {
+      "id": "g8-ready-105",
+      "prompt": "Read this speech aloud once without showing it: 'I'm Garrett Mills, and I say we keep leasing the Hollis section for wheat. First, the lease brings the county $18,000 a year, and last year that money paid for new books at the library. Second, farmers today use no-till planting and other conservation methods, so the soil is better protected than it was in the 1930s. Third, my family has farmed here for four generations, so I know this land better than anyone. And the Dust Bowl was about 90 years ago, so it could never happen again.' 'What is the claim, and what are the reasons? Which are sound and relevant, and which are not?'",
+      "lookFor": "Claim: keep leasing the Hollis section for wheat. Sound and relevant: the lease money, with a figure. Relevant but unsupported: modern methods, with no evidence that they are used on the Hollis section. Irrelevant: four generations of farming doesn't prove the claim. Unsound: time passing doesn't stop a drought from happening again.",
+      "ifNotYet": "Go back to unit W03, lesson 4 (Judging arguments and spotting irrelevant evidence). Listen to a short speech or advertisement together and hold up a card for each reason: good evidence, weak evidence or doesn't belong.",
+      "standards": [
+        "SL.8.3"
+      ]
+    },
+    {
+      "id": "g8-ready-106",
+      "prompt": "'Give your argument about the Hollis section, or your own question, as a 2 to 3 minute speech, using only note cards.'",
+      "lookFor": "Presents the claim and reasons in a clear, logical order, with relevant evidence, sound reasoning and well-chosen details; looks up at the listeners, speaks loudly and clearly enough, and pronounces words clearly.",
+      "ifNotYet": "Go back to unit W03, lesson 7 (Presenting claims with media and formal English). Practice a one-minute speech in front of a mirror or a phone camera kept offline, and watch for eye contact, volume and pace.",
+      "standards": [
+        "SL.8.4"
+      ]
+    },
+    {
+      "id": "g8-ready-107",
+      "prompt": "'Add two pieces of media to your speech, such as a chart, a map, a photo or a short sound clip. For each one, tell me whether it makes information clearer, makes your claim stronger or adds interest, and exactly when you will use it.' Hold any recording device yourself.",
+      "lookFor": "Two pieces of media, each tied to a point and a moment in the speech and explained as it appears (for example, a map of where the Dust Bowl hit, to make information clearer; a chart of the soil test, to strengthen the claim), with no private information in them.",
+      "ifNotYet": "Go back to unit W03, lesson 7 (Presenting claims with media and formal English). For every slide or picture in a talk, have your child finish the sentence 'This shows...' and cut any that don't fit.",
+      "standards": [
+        "SL.8.5"
+      ]
+    },
+    {
+      "id": "g8-ready-108",
+      "prompt": "'Tell me about Soaring Day the way Mara would tell a friend on the bus. Now give the judges' report on Soaring Day at a county commission meeting, in formal English.' Then: 'Explain what a thermal is to a six-year-old without saying anything that isn't true.'",
+      "lookFor": "Relaxed, everyday talk for the friend; formal English for the commission (complete sentences, no slang, 'This year's Soaring Day was held on...'); and a simple, accurate explanation for the child (the sun warms the ground, warm air rises, and gliders and birds ride it up). Your child can say why each fits.",
+      "ifNotYet": "Go back to unit W03, lesson 7 (Presenting claims with media and formal English). Play Who's listening?: tell the same news to a pretend principal, a best friend and a small child.",
+      "standards": [
+        "SL.8.6"
+      ]
+    },
+    {
+      "id": "g8-ready-109",
+      "prompt": "Write: 'Building the glider took all winter, and the finished wings, covered in orange film, were ready to fly.' 'Find the real verbs. Then find four verbals, name each one and tell its job.'",
+      "lookFor": "The real verbs are took and were. Building the glider: a gerund phrase, the subject of took (a noun job). Finished: a participle describing wings (an adjective job). Covered in orange film: a participial phrase describing wings (an adjective job). To fly: an infinitive that tells ready for what (an adverb job).",
+      "ifNotYet": "Go back to Grade 8 unit L01, lesson 1 (Verbals: gerunds, participles and infinitives). Take one verb, such as fly, and use it three ways in three sentences: flying as a noun, flying as a describing word, to fly; ask what job each does.",
+      "standards": [
+        "L.8.1.a"
+      ]
+    },
+    {
+      "id": "g8-ready-110",
+      "prompt": "Write: 'The glider was found in the reservoir at sunset.' and 'The wind blew away the topsoil.' 'Which is in the active voice and which is in the passive? Rewrite each in the other voice.'",
+      "lookFor": "The first is passive (the glider receives the action; was plus the past participle found). Active: 'Mara and Grandpa Amos found the glider in the reservoir at sunset.' The second is active. Passive: 'The topsoil was blown away by the wind.'",
+      "ifNotYet": "Go back to unit L01, lesson 2 (Active and passive voice). Ask 'Who did it?' about each sentence; if the doer is missing or comes after by, it is passive.",
+      "standards": [
+        "L.8.1.b"
+      ]
+    },
+    {
+      "id": "g8-ready-111",
+      "prompt": "Write: 'Fly where I can see it.' 'Did you see the hawk?' 'The judges never bend the ceiling rule.' 'We could fix the wing.' 'Mara wishes the thermal were stronger.' 'Name the mood of each sentence.' Then: 'Write your own sentence in the subjunctive.'",
+      "lookFor": "Imperative (a command); interrogative (a question); indicative (a statement of fact); conditional (could, something that might happen); subjunctive (a wish, with were). A subjunctive of their own, such as 'If I were a pilot, I would fly every day' or 'The coach asked that every player be on time.'",
+      "ifNotYet": "Go back to unit L01, lesson 3 (Verb moods: indicative, imperative, interrogative, conditional and subjunctive). Turn one idea into all five moods together (a fact, a command, a question, a maybe and a wish) and say how each one feels.",
+      "standards": [
+        "L.8.1.c"
+      ]
+    },
+    {
+      "id": "g8-ready-112",
+      "prompt": "Write: 'Before you launch, check the battery. The wings should be inspected for tears, and then you would test the controls.' and 'If the wind were calmer, we would fly today, and we will win the contest.' 'Find each shift in voice or mood and fix it.'",
+      "lookFor": "First: it shifts from commands to the passive voice (should be inspected) and then to the conditional (would test). Fixed: 'Before you launch, check the battery, inspect the wings for tears, and then test the controls.' Second: it shifts from the conditional to the indicative (will win). Fixed: '...we would fly today, and we would win the contest.'",
+      "ifNotYet": "Go back to unit L01, lesson 4 (Fixing shifts in verb voice and mood). Read a set of directions aloud and clap at any sentence that stops sounding like a command.",
+      "standards": [
+        "L.8.1.d"
+      ]
+    },
+    {
+      "id": "g8-ready-113",
+      "prompt": "Write these without the marks: 'I thought it was right there wait is that it' and 'I know about too high' (the speaker pauses after know) and 'Well I'm sorry'. 'Punctuate each to show the break or the pause.' Then: 'Quote this sentence from Black Blizzards, but stop after soil and show that you left words out: Buffalo grass and blue grama grew in thick mats, and their roots reached deep into the soil and wove it together, the way stitches hold the layers of a quilt.'",
+      "lookFor": "'I thought it was right there--wait, is that it?' (a dash for a sudden break; two hyphens when typed, one long line by hand). 'I know... about too high.' (an ellipsis for a pause). 'Well, I'm sorry.' (a comma for a short pause). 'Buffalo grass and blue grama grew in thick mats, and their roots reached deep into the soil....' (an ellipsis to show words left out, without changing the meaning).",
+      "ifNotYet": "Go back to unit L01, lesson 5 (Commas, ellipses and dashes for pauses, breaks and omissions). Read lines of dialogue aloud in three ways, a short pause, a trailing off and a sudden stop, and punctuate each to match.",
+      "standards": [
+        "L.8.2.a",
+        "L.8.2.b"
+      ]
+    },
+    {
+      "id": "g8-ready-114",
+      "prompt": "Say these words for your child to spell: embarrass, privilege, committed, beginning, conscience, maintenance, occasionally, preferred. Then: 'Why does committed have two t's but commitment only one?'",
+      "lookFor": "Spells at least 7 of the 8 correctly. The final t doubles before a suffix that starts with a vowel (-ed), when the stress is on the last syllable (com-MIT); -ment starts with a consonant, so nothing doubles.",
+      "ifNotYet": "Go back to unit L01, lesson 6 (Spelling correctly: stress and doubling, verb forms and commonly misspelled words). Keep a personal list of tricky words, practice three a day, and say each one slowly by syllables while writing it.",
+      "standards": [
+        "L.8.2.c"
+      ]
+    },
+    {
+      "id": "g8-ready-115",
+      "prompt": "'Mara says, I flew too high. Mara could have said, The glider was flown too high. Why is the active voice the stronger choice for an apology? When might someone choose the passive voice on purpose?' Then: 'Write a sign for Soaring Day pilots about the ceiling, first in the imperative, then in the conditional. Which works better on a sign?'",
+      "lookFor": "The active voice names Mara as the doer, so it takes responsibility; the passive hides who did it. Someone might choose the passive when the doer is unknown or unimportant ('The glider was found at sunset') or to avoid blame. The imperative ('Stay below 400 feet.') is clearer and stronger on a sign than the conditional ('Pilots should stay below 400 feet' or 'You might want to stay low').",
+      "ifNotYet": "Go back to unit L01, lesson 7 (Choosing voice and mood for effect). Find a sign, a recipe and an apology, and rewrite one sentence of each in another voice or mood to hear what changes.",
+      "standards": [
+        "L.8.3.a"
+      ]
+    },
+    {
+      "id": "g8-ready-116",
+      "prompt": "'Use the words around them to work out what these mean: thermal (The Ceiling, Part 2); withered and seeped (Black Blizzards, When the rain stopped); anchor (Holding the soil). Tell me which clue helped.'",
+      "lookFor": "Thermal: a rising column of warm air (the sentence just before it describes one). Withered: dried up and shriveled (parched, bare). Seeped: leaked slowly through small openings (through closed windows, wet sheets over doorways). Anchor: to hold firmly in place (stalks left standing, so the soil stays).",
+      "ifNotYet": "Go back to Grade 8 unit L02, lesson 1 (Context clues in challenging texts). When reading, cover a hard word, guess what would fit from the sentence, then uncover it and check.",
+      "standards": [
+        "L.8.4.a"
+      ]
+    },
+    {
+      "id": "g8-ready-117",
+      "prompt": "Write: altimeter, aviation, recede, conservation. 'Use the Greek or Latin parts to work out each meaning. Then name two other words with cede or ceed in them.'",
+      "lookFor": "Altimeter: alt (high) and meter (measure), a tool that measures height. Aviation: avi (bird), flying in aircraft. Recede: re (back) and cede (go), to go back or move away. Conservation: con (together, with) and serv (keep), keeping something safe. Other words such as precede, proceed, exceed, secede or succeed.",
+      "ifNotYet": "Go back to unit L02, lesson 2 (Roots and affixes: precede, recede, secede). Make a word web with one root in the middle and as many words as you can find around it, with their meanings.",
+      "standards": [
+        "L.8.4.b"
+      ]
+    },
+    {
+      "id": "g8-ready-118",
+      "prompt": "Give your child a dictionary, in print or an app that works without the internet. 'Look up thermal and contour. Tell me how to say each one, its parts of speech, the meaning that fits the story or the article, and where the word comes from.'",
+      "lookFor": "Thermal (THUR-muhl): an adjective meaning to do with heat, and a noun for a rising current of warm air, the meaning in the story; from a Greek word for heat. Contour (KON-toor): a noun for the outline or shape of something, used as a describing word in contour plowing, the meaning in the article; from a French and Italian word for drawing an outline. Your child finds the right meaning among several.",
+      "ifNotYet": "Go back to unit L02, lesson 3 (Print and digital references). Race to look up a word in a print dictionary and in an offline app, and read out the pronunciation, part of speech and origin from each.",
+      "standards": [
+        "L.8.4.c"
+      ]
+    },
+    {
+      "id": "g8-ready-119",
+      "prompt": "'Author B writes about soil erosion. Guess what erosion means from the words around it, then check it in a dictionary. Were you right?' Then: 'Use three science words from the article and two of these academic words in sentences of your own: interpretation, evidence, conserve, consequence.'",
+      "lookFor": "A guess such as 'the soil being worn or blown away', checked and confirmed (erosion: the wearing away of soil or rock by wind or water). Three domain words used correctly, such as topsoil, drought, contour plowing or shelterbelt, and two academic words used correctly, such as 'Each author offers a different interpretation of the same evidence.'",
+      "ifNotYet": "Go back to unit L02, lesson 4 (Testing first guesses and learning academic words). Keep a word notebook with two columns, subject words and words for thinking, and use one new word from each at dinner.",
+      "standards": [
+        "L.8.4.d",
+        "L.8.6"
+      ]
+    },
+    {
+      "id": "g8-ready-120",
+      "prompt": "Read these aloud. 'After the glider landed in the reservoir, Mara's friend said, Well, that went swimmingly.' 'A farmer in 1935 looks out at a black blizzard and says, Lovely day to hang out the laundry.' 'The glider club's motto: We're always up for it.' 'Which are verbal irony, which are puns, and how do they work?'",
+      "lookFor": "Swimmingly is both: it means very well, though the flight went badly (verbal irony), and the glider really did end up in the water (a pun). The farmer's line is verbal irony: the opposite of what is meant. The motto is a pun: up means in the air and also willing (up for it).",
+      "ifNotYet": "Go back to unit L02, lesson 5 (Verbal irony and puns). Collect puns from jokes, ads and headlines for a week, and explain each one's two meanings.",
+      "standards": [
+        "L.8.5.a"
+      ]
+    },
+    {
+      "id": "g8-ready-121",
+      "prompt": "Write: 'drought : rain :: famine : ___', 'glider : pilot :: tractor : ___', 'shelterbelt : wind :: levee : ___' and 'feather : wing :: brick : ___'. 'Complete each and name the relationship.'",
+      "lookFor": "Food (a lack of something). Farmer or driver (a person who operates it). Flood (something built to block it). Wall (a part of a whole).",
+      "ifNotYet": "Go back to unit L02, lesson 6 (Word relationships and analogies). Say the relationship of the first pair as a sentence ('A drought is a lack of rain') and use the same sentence for the second pair.",
+      "standards": [
+        "L.8.5.b"
+      ]
+    },
+    {
+      "id": "g8-ready-122",
+      "prompt": "'Mara flew past the ceiling. Put these words in order from most negative to most positive: reckless, bold, foolhardy, daring. Which would the judge who disqualified the glider use? Which would a cheering friend use?' Then: 'Grandpa Amos is old. What is different about elderly, ancient and seasoned?'",
+      "lookFor": "An order such as foolhardy, reckless, daring, bold (foolhardy or reckless most negative; daring or bold most positive). The judge: reckless. The friend: daring or bold. Elderly is polite and neutral, ancient is joking or insulting, and seasoned is positive, suggesting skill from experience.",
+      "ifNotYet": "Go back to unit L02, lesson 7 (Connotations: bullheaded, firm or resolute?). Line up word cards from nasty to kind for the same idea, such as cheap, thrifty and economical, and argue about the order.",
+      "standards": [
+        "L.8.5.c"
+      ]
+    },
+    {
+      "id": "g8-ready-123",
+      "prompt": "'Write six lines of dialogue between Mara and Grandpa Amos as they carry the broken glider to the truck. One line should break off suddenly, one should trail off, and one should have a short pause.'",
+      "lookFor": "Six lines of dialogue in quotation marks, a new paragraph for each speaker, that show both characters' feelings, with a dash for the sudden break, an ellipsis for the trailing off and a comma for the pause, for example: \"Grandpa, I didn't mean to--\" \"I know.\" \"It was so close to seven...\" \"Well, seven minutes is a long time to be lost.\"",
+      "ifNotYet": "Go back to unit W02, lesson 2 (Dialogue, pacing, description and reflection that develop characters and events) and unit L01, lesson 5 (Commas, ellipses and dashes for pauses, breaks and omissions). Act out the conversation first, then write it down, punctuating each pause the way you said it.",
+      "standards": [
+        "W.8.3.b",
+        "L.8.2.a"
+      ]
+    },
+    {
+      "id": "g8-ready-124",
+      "prompt": "'Add one more paragraph to your argument that uses a source you found yourself, with one quotation and one paraphrase, each cited. Tell me why that source is credible.'",
+      "lookFor": "A new body paragraph with a reason supported by a quotation in quotation marks and a paraphrase in your child's own words, both cited, from a source your child can defend (who wrote it, when, and why it can be trusted), and a sentence explaining how the evidence supports the claim.",
+      "ifNotYet": "Go back to unit W01, lesson 2 (Supporting claims with logical reasoning and credible sources) and unit W03, lesson 2 (Searching, judging sources and citing data). Practice turning one sentence from a source into a quotation and a paraphrase, with the author's name in each.",
+      "standards": [
+        "W.8.1.b",
+        "W.8.8"
+      ]
+    },
+    {
+      "id": "g8-ready-125",
+      "prompt": "'The article says millions of acres of prairie were plowed under. Who did the plowing? Author B writes that grass had been plowed under for wheat, often by farmers rushing to profit from high prices. Why might the article leave out who did it, while Author B names them? Rewrite the article's sentence in the active voice.'",
+      "lookFor": "The passive voice in the article leaves out the doers, which keeps the focus on the land and sounds neutral. Author B names the farmers in a by phrase, which places responsibility on people and fits Author B's point of view that people caused the Dust Bowl. Active: 'During the 1920s, farmers plowed under millions of acres of prairie and planted them with wheat.'",
+      "ifNotYet": "Go back to unit L01, lesson 7 (Choosing voice and mood for effect) and unit R02, lesson 6 (Answering the other side and judging an argument). Find passive sentences in a news story and ask who the writer left out, and why.",
+      "standards": [
+        "L.8.3.a",
+        "RI.8.6"
+      ]
+    },
+    {
+      "id": "g8-ready-126",
+      "prompt": "'Use the words around it to work out what parched means in Crops withered in the parched fields. Then compare dry, parched, thirsty and arid. Which would a scientist use? Which make you feel the land suffering?'",
+      "lookFor": "Parched means very dry, dried out by heat (clues: withered, lay bare, drought). Dry is plain and neutral; arid is the scientist's word for a climate with little rain; parched and thirsty make the land feel like it is suffering, as if it needed water to drink.",
+      "ifNotYet": "Go back to unit L02, lesson 1 (Context clues in challenging texts) and unit L02, lesson 7 (Connotations: bullheaded, firm or resolute?). Read a sentence with each word in the gap and say how the feeling changes.",
+      "standards": [
+        "L.8.4.a",
+        "L.8.5.c"
+      ]
+    },
+    {
+      "id": "g8-ready-127",
+      "prompt": "'Give the claim and findings of your research project as a 3 minute talk to the family. Make your most important finding stand out, and tell us the new questions it raised.'",
+      "lookFor": "A focused talk that states the research question and main finding, supports it with evidence from several sources (credited aloud), makes one point stand out by slowing down, repeating it or showing it, and ends with the related questions; good eye contact, volume and clear pronunciation.",
+      "ifNotYet": "Go back to unit W03, lesson 7 (Presenting claims with media and formal English) and unit W03, lesson 1 (Researching a question that opens new paths). Turn the question log into note cards: one card for the question, one for each finding, one for the new questions.",
+      "standards": [
+        "SL.8.4",
+        "W.8.7"
+      ]
+    },
+    {
+      "id": "g8-ready-128",
+      "prompt": "Pick the most important moment in your child's story. 'Revise it to capture the action. Use two participial phrases and one infinitive phrase, and details from at least two senses.'",
+      "lookFor": "A revised passage with two participial phrases that show action (such as 'Gripping the controls, Mara...' or 'the glider, spinning in the glare, ...'), one infinitive phrase (such as 'to find the orange speck'), precise verbs and sensory details, and commas after opening participial phrases.",
+      "ifNotYet": "Go back to unit L01, lesson 1 (Verbals: gerunds, participles and infinitives) and unit W02, lesson 3 (Precise words, sensory language and writing routinely for many purposes). Combine two short sentences into one with a participial phrase ('Mara squinted. Mara searched the sky.' becomes 'Squinting, Mara searched the sky.').",
+      "standards": [
+        "L.8.1.a",
+        "W.8.3.d"
+      ]
+    },
+    {
+      "id": "g8-ready-129",
+      "prompt": "Read this speech aloud and give your child grid paper: 'Students who play more video games get better grades. I asked ten friends how many hours a week they play and their last math test score: 2 hours, 85; 3, 72; 4, 90; 5, 78; 6, 88; 7, 70; 8, 82; 9, 75; 10, 86; and 20, 98. My friend who plays 20 hours got a 98, which proves it. Video games are also really fun, and my cousin designs games for a living.' 'Make a scatter plot of the data. Then judge the speech: is the claim supported?'",
+      "lookFor": "A correct scatter plot. The first nine points show no clear association: scores go up and down with no pattern. (20, 98) is an outlier, and one point can't prove a pattern. Ten friends is a small group that may not be typical, and even a pattern wouldn't show that games cause better grades. 'Really fun' and the cousin are irrelevant. The claim is not supported.",
+      "ifNotYet": "Go back to unit M12, lessons 1 and 2 (Making and reading scatter plots; Clusters, outliers and curved patterns) and unit W03, lesson 4 (Judging arguments and spotting irrelevant evidence). When someone quotes data, plot it before deciding whether it proves the point.",
+      "standards": [
+        "SL.8.3",
+        "8.SP.A.1"
+      ]
+    },
+    {
+      "id": "g8-ready-130",
+      "prompt": "'Read your informative piece once only for shifts in voice and mood. Fix any you find, and tell me why each fix makes it clearer.'",
+      "lookFor": "Finds and fixes any shift in voice (active to passive without a reason) or mood (from statements to commands or to could and would) in their own writing, or shows the sentences they checked when there is none, and explains that a steady voice and mood are easier to follow.",
+      "ifNotYet": "Go back to unit L01, lesson 4 (Fixing shifts in verb voice and mood) and unit W02, lesson 5 (Writing for task, purpose and audience, and revising for the reader). During each revision, read once just for verbs.",
+      "standards": [
+        "L.8.1.d",
+        "W.8.5"
+      ]
+    },
+    {
+      "id": "g8-ready-131",
+      "prompt": "Show this fact card: 'The United States built the Panama Canal from 1904 to 1914, and it opened in August 1914. It cost about $375 million. A ship sailing from New York to San Francisco through the canal saved nearly 8,000 miles compared with the trip around South America. Thousands of workers died during construction, many from malaria and yellow fever.' Say: 'Write a paragraph that answers: Was building the canal worth it? Make a claim, name the other side, and say why your claim holds up better.'",
+      "lookFor": "A clear claim about whether the canal was worth it, the other side named fairly (the cost in money and in lives, or the time and miles saved), and a sentence that sets the claim apart from it, with reasons in a logical order that use facts from the card accurately and say why each fact matters.",
+      "ifNotYet": "Go back to unit W04, lesson 1 (Arguing a history question with claims and evidence). Play Evidence tug-of-war with the fact card, then write the claim and the counterclaim side by side before the paragraph.",
+      "standards": [
+        "WHST.6-8.1.a",
+        "WHST.6-8.1.b"
+      ]
+    },
+    {
+      "id": "g8-ready-132",
+      "prompt": "Show this draft: 'Our street should get more trees. Trees are good. In summer the sidewalks get really hot. Trees give shade. Some people say trees cost too much. That's dumb. Anyway, trees are awesome.' Say: 'Rewrite it so that the sentences link with words that show how the ideas connect, the style stays formal all the way through, and it ends with a conclusion that follows from the argument.'",
+      "lookFor": "Words, phrases or clauses that show the relationships, such as because, as a result, although and for this reason, including one that answers the counterclaim. A formal style from start to finish (no 'really hot', 'dumb', 'Anyway' or 'awesome'). A concluding sentence or short section that restates the claim in new words and follows from the reasons.",
+      "ifNotYet": "Go back to unit W04, lesson 2 (Linking, styling and concluding a science argument). Play Link it or lose it and Style radio with the draft, then write the conclusion as the claim in new words plus one next step.",
+      "standards": [
+        "WHST.6-8.1.c",
+        "WHST.6-8.1.d",
+        "WHST.6-8.1.e"
+      ]
+    },
+    {
+      "id": "g8-ready-133",
+      "prompt": "Show these notes: 'Apollo 11 launched on July 16, 1969. On July 20, the lunar module Eagle landed on the Moon. Neil Armstrong and Buzz Aldrin walked on the surface while Michael Collins orbited in the command module. Lunar module: the small craft that carried two astronauts from orbit down to the surface and back. The crew collected Moon rocks and set up experiments. They splashed down in the Pacific Ocean on July 24.' Say: 'Write a short explanation with an introduction that previews what follows, two headings, and a timeline. Include a definition and at least one concrete detail.'",
+      "lookFor": "An introduction that tells the reader what is coming, two sections under headings that match the preview (for example The landing and The return), a timeline with the dates in order, relevant facts and a definition of lunar module from the notes, and a concrete detail such as the names of the astronauts or the Pacific splashdown.",
+      "ifNotYet": "Go back to unit W04, lesson 3 (Explaining a historical event with headings and graphics). Sort the notes into piles before writing, give each pile a heading, then write the preview from the headings.",
+      "standards": [
+        "WHST.6-8.2.a",
+        "WHST.6-8.2.b"
+      ]
+    },
+    {
+      "id": "g8-ready-134",
+      "prompt": "With a grown-up, your child sets a white paper, a black paper and a piece of foil in the same sunny spot for 20 minutes, then feels each one and records which is warmest. Say: 'Write the procedure and results so a stranger could repeat this. Use at least four transitions that show how the steps and ideas connect, and precise words from science.'",
+      "lookFor": "Steps in order with varied transitions such as first, after 20 minutes, as a result and in contrast, used for what they really mean, and precise words such as variable, absorb, reflect and same distance from the window, with exact amounts and times instead of words like stuff or a while.",
+      "ifNotYet": "Go back to unit W04, lesson 4 (Writing a lab report with precise language and transitions). Play Vague word bounty with the draft, then circle every then and replace it with a transition that shows the real relationship.",
+      "standards": [
+        "WHST.6-8.2.c",
+        "WHST.6-8.2.d"
+      ]
+    },
+    {
+      "id": "g8-ready-135",
+      "prompt": "Using the sunny spot test, say: 'Write the results paragraph in a formal style and an objective tone, then write a concluding statement that follows from what you found.'",
+      "lookFor": "Facts and measurements without feelings or slang (no 'I was shocked' or 'super hot'), the same formal style throughout, and a concluding statement that says what the data shows (for example, the black paper felt warmest) and what it does not show (one test on one day).",
+      "ifNotYet": "Go back to unit W04, lesson 4 (Writing a lab report with precise language and transitions). End every report with 'The data shows ___. It does not show ___.'",
+      "standards": [
+        "WHST.6-8.2.e",
+        "WHST.6-8.2.f"
+      ]
+    },
+    {
+      "id": "g8-ready-136",
+      "prompt": "Say: 'Explain why the Moon has phases twice: once as a three-sentence note for a 7-year-old, and once as a paragraph for a science club newsletter. Then tell me what you changed and why.'",
+      "lookFor": "Two versions with clear, organized writing that fits each task, purpose and audience: short sentences and everyday words for the younger reader, more precise words such as orbit and reflect and more detail for the newsletter, and a reason for each change.",
+      "ifNotYet": "Go back to unit W04, lesson 5 (Writing for an audience, revising and publishing). Play Who's it for? with one fact and three readers.",
+      "standards": [
+        "WHST.6-8.4"
+      ]
+    },
+    {
+      "id": "g8-ready-137",
+      "prompt": "Take a piece your child wrote for item 133 or item 134. Give two comments about whether it fits its reader. Say: 'Plan, revise, edit or rewrite it, or try a new approach, so it meets its purpose and audience. Show me what you changed.'",
+      "lookFor": "Uses the feedback to make real changes that help the reader (adds a missing step or definition, cuts what doesn't fit, reorders a section, or tries a new approach), fixes errors in editing, and can point to each change and say how it helps.",
+      "ifNotYet": "Go back to unit W04, lesson 5 (Writing for an audience, revising and publishing). Make a Before and after board for one revised piece.",
+      "standards": [
+        "WHST.6-8.5"
+      ]
+    },
+    {
+      "id": "g8-ready-138",
+      "prompt": "Sitting together at the computer, say: 'Type your revised piece with a heading and a table or chart that shows how the information relates, and save it.' If you share it online with a relative, do it yourself from your own account.",
+      "lookFor": "Uses the computer to produce the writing with a heading and a table or chart that makes the relationships clear, saves it, and can say who could read it and how it would be shared, with a grown-up doing any online sharing.",
+      "ifNotYet": "Go back to unit W04, lesson 5 (Writing for an audience, revising and publishing). Type one short piece a week with a heading and a table, sitting together.",
+      "standards": [
+        "WHST.6-8.6"
+      ]
+    },
+    {
+      "id": "g8-ready-139",
+      "prompt": "Over two or three days, say: 'Do a short research project on this question: How did people keep food cold before electric refrigerators? Use at least three sources, and at the end draw a question tree with at least two new focused questions.' Sit beside your child for any search online.",
+      "lookFor": "A short project that answers the question from several sources, notes that come from more than one source, and a question tree whose new questions are focused and lead to more research, such as 'Where did the ice come from?' or 'How long did a block of ice last?'",
+      "ifNotYet": "Go back to unit W04, lesson 6 (A short research project with credible sources). Do a smaller project together: one question, three sources and a two-branch question tree.",
+      "standards": [
+        "WHST.6-8.7"
+      ]
+    },
+    {
+      "id": "g8-ready-140",
+      "prompt": "Using the research project, say: 'Show me your search terms, your source chart with a score for how credible and accurate each source is, one sentence where you quoted, one where you paraphrased, and your list of sources.'",
+      "lookFor": "Search terms that are specific, sources judged for credibility and accuracy (who wrote it, when, and whether a second source agrees), a quotation in quotation marks and a paraphrase in their own words, both credited, and a list of sources in a standard format, with no copied sentences passed off as their own.",
+      "ifNotYet": "Go back to unit W04, lesson 6 (A short research project with credible sources). Play Trust it or bust it and Paraphrase pass.",
+      "standards": [
+        "WHST.6-8.8"
+      ]
+    },
+    {
+      "id": "g8-ready-141",
+      "prompt": "Give your child a short newspaper or magazine article on a science or history topic. Say: 'Write a paragraph that answers: What is the most important idea in this article? Use two pieces of evidence from the article, and explain how each supports your answer.'",
+      "lookFor": "A clear answer supported by two pieces of evidence drawn from the article, quoted or paraphrased accurately and credited, each followed by a sentence that explains how it supports the answer.",
+      "ifNotYet": "Go back to unit W04, lesson 7 (Drawing evidence from texts and writing every week). Play Evidence race with a new article.",
+      "standards": [
+        "WHST.6-8.9"
+      ]
+    },
+    {
+      "id": "g8-ready-142",
+      "prompt": "Look back at the last two weeks of writing together. Say: 'Show me one piece you wrote in one sitting and one you worked on over several days. Which subjects did you write about, and what was each piece for?'",
+      "lookFor": "Writing done regularly over both long and short stretches of time, for a range of history, science and technical tasks, purposes and audiences, such as a quick write, a lab report and a research piece, with a log or folder that shows it.",
+      "ifNotYet": "Go back to unit W04, lesson 7 (Drawing evidence from texts and writing every week). Keep the Friday writing log for a month.",
+      "standards": [
+        "WHST.6-8.10"
+      ]
+    },
+    {
+      "id": "g8-ready-143",
+      "prompt": "Using the lab report from item 134, say: 'Underline three science words you used. For each, tell me what it means and whether a more precise word would fit better.'",
+      "lookFor": "Three domain words used correctly in the report, such as absorb, reflect, variable or temperature, each explained accurately, with a more precise word chosen where one fits (for example, absorbed in place of took in).",
+      "ifNotYet": "Go back to unit W04, lesson 4 (Writing a lab report with precise language and transitions) and unit L02, lesson 4 (Testing first guesses and learning academic words). Keep a list of science words met in the week and use two in each report.",
+      "standards": [
+        "WHST.6-8.2.d",
+        "L.8.6"
+      ]
+    },
+    {
+      "id": "g8-ready-144",
+      "prompt": "Using the Panama Canal paragraph from item 131, say: 'Trade with me. Judge my argument: The canal was a mistake because some workers got sick. Is my reasoning sound, and is my evidence enough? Then explain how your own paragraph's evidence is stronger.'",
+      "lookFor": "Says the reasoning is weak because one fact stands for the whole question and nothing about the miles or time saved is weighed, so the evidence is not sufficient, and shows how their own paragraph uses relevant, accurate facts and says why each matters.",
+      "ifNotYet": "Go back to unit W04, lesson 1 (Arguing a history question with claims and evidence) and unit R02, lesson 6 (Answering the other side and judging an argument). Judge one argument a day from an ad or a letter in the newspaper, then write one with better evidence.",
+      "standards": [
+        "WHST.6-8.1.b",
+        "RI.8.8"
+      ]
+    }
+  ]
+}

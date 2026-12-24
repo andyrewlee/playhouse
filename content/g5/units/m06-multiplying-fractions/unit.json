@@ -1,0 +1,138 @@
+{
+  "id": "g5-m06",
+  "number": 6,
+  "title": "Multiplying fractions",
+  "theme": "See a fraction as a division, multiply whole numbers and fractions by fractions with drawings, folded paper and tiles, find areas of rectangles with fraction sides, predict the size of a product by scaling, and solve real-world problems with fractions and mixed numbers.",
+  "lessons": ["g5-m06-l01", "g5-m06-l02", "g5-m06-l03", "g5-m06-l04", "g5-m06-l05", "g5-m06-l06"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g5-m06-check-01",
+      "prompt": "Say: '3 pizzas are shared equally by 4 friends. How much pizza does each friend get? Write it as a division and as a fraction.'",
+      "lookFor": "3 ÷ 4 = 3/4 of a pizza each. Your child cuts or draws each pizza in fourths and gives each friend one fourth of every pizza, which makes 3 fourths.",
+      "ifNotYet": "Revisit g5-m06-l01. Share paper pizzas among stuffed animals a few times a week, writing the division and the fraction for every share, then ask again on a new day.",
+      "standards": ["5.NF.B.3", "MP4"],
+      "lessons": ["g5-m06-l01"]
+    },
+    {
+      "id": "g5-m06-check-02",
+      "prompt": "Say: 'What is (2/3) × 6? Show me with a drawing or with beans.'",
+      "lookFor": "4. Six split into 3 equal parts makes parts of 2, and 2 of those parts make 4. Or 2 × 6 = 12 and 12 ÷ 3 = 4.",
+      "ifNotYet": "Revisit g5-m06-l02. Split a pile of beans into equal groups and take some of the groups, saying 'split into 3, take 2' out loud. Do one a day for a week, then ask again.",
+      "standards": ["5.NF.B.4.a", "MP4"],
+      "lessons": ["g5-m06-l02"]
+    },
+    {
+      "id": "g5-m06-check-03",
+      "prompt": "Draw a unit square cut into 3 rows of 3 small squares. Say: 'A rectangle is 4/3 units long and 2/3 unit wide. Tile it with these small squares. What is its area? Show that multiplying the sides gives the same answer.'",
+      "lookFor": "8/9 square unit: the rectangle is 4 small squares by 2 small squares, 8 tiles, and each tile is 1/9 of the unit square. 4/3 × 2/3 = 8/9.",
+      "ifNotYet": "Revisit g5-m06-l04. Count how many small squares fill the unit square before tiling anything. Play Tile Count from that lesson for a week, then ask again.",
+      "standards": ["5.NF.B.4.b", "MP4"],
+      "lessons": ["g5-m06-l04"]
+    },
+    {
+      "id": "g5-m06-check-04",
+      "prompt": "Write 5/6 × 48, 7/5 × 48 and 6/6 × 48 on three cards. Say: 'Without multiplying, sort these into less than 48, equal to 48 and more than 48. How do you know?'",
+      "lookFor": "5/6 × 48 is less (5/6 is less than 1), 6/6 × 48 is equal (6/6 is 1), 7/5 × 48 is more (7/5 is more than 1). Your child decides by the fraction alone.",
+      "ifNotYet": "Revisit g5-m06-l05. Mark a number on a paper strip and show where half of it, all of it and one and a half times it land. Play Shrink or Stretch from the unit's activities for a week, then ask again.",
+      "standards": ["5.NF.B.5.a", "MP7"],
+      "lessons": ["g5-m06-l05"]
+    },
+    {
+      "id": "g5-m06-check-05",
+      "prompt": "Give your child a sheet of paper and two colored pencils. Say: 'Fold and shade to show (1/2) × (3/4). What fraction of the paper is shaded twice?'",
+      "lookFor": "3/8. Your child shades 3 of 4 columns, then shades half the paper in rows across them, and counts 3 double-shaded pieces out of 8.",
+      "ifNotYet": "Revisit g5-m06-l03. Fold one paper a day for a week, always shading the second fraction across the first, and count the small pieces before the double-shaded ones. Then ask again.",
+      "standards": ["5.NF.B.4.a", "MP7"],
+      "lessons": ["g5-m06-l03"]
+    },
+    {
+      "id": "g5-m06-check-06",
+      "prompt": "Say: 'A pancake recipe needs 2/3 cup of milk. You make 1 1/2 batches. How much milk do you need? Show it with a model or an equation.'",
+      "lookFor": "1 cup. One batch is 2/3 cup and half a batch is 1/3 cup, so 1 cup. Or 3/2 × 2/3 = 6/6 = 1.",
+      "ifNotYet": "Revisit g5-m06-l06. Measure it with real cups of water: one batch, then half a batch. Play Batch Roll from the unit's activities for a week, then ask again.",
+      "standards": ["5.NF.B.6", "MP1"],
+      "lessons": ["g5-m06-l06"]
+    },
+    {
+      "id": "g5-m06-check-07",
+      "prompt": "Say: 'A 50-pound bag of rice is shared equally into 8 smaller bags. How many pounds go in each bag? Between which two whole numbers is your answer?'",
+      "lookFor": "50/8 pounds, which is 6 2/8 or 6 1/4 pounds, between 6 and 7. 8 × 6 = 48, and the 2 pounds left are shared into eighths.",
+      "ifNotYet": "Revisit g5-m06-l01. Ask 'What times 8 is close to 50 without going over?' first, then share what is left. Do one sharing story a day for a week, then ask again.",
+      "standards": ["5.NF.B.3", "MP1"],
+      "lessons": ["g5-m06-l01"]
+    },
+    {
+      "id": "g5-m06-check-08",
+      "prompt": "Say: 'What is (3/4) × 5? Write it as a fraction and as a mixed number, and tell me a story that matches.'",
+      "lookFor": "15/4 = 3 3/4. For example, 5 cups of juice and you drink 3/4 of them. Your child may use 3 × 5 ÷ 4 or draw 5 bars split into fourths.",
+      "ifNotYet": "Revisit g5-m06-l02. Draw 5 bars, split each into fourths and shade 3 fourths of each, then count the fourths. Do one drawing a day for a week, then ask again.",
+      "standards": ["5.NF.B.4.a", "MP2"],
+      "lessons": ["g5-m06-l02"]
+    },
+    {
+      "id": "g5-m06-check-09",
+      "prompt": "Say: 'Explain why 7/4 × 20 is more than 20, but 4/7 × 20 is less than 20.'",
+      "lookFor": "7/4 is more than 1, so it is all of 20 and 3/4 of 20 more. 4/7 is less than 1, so it is only part of 20. Your child explains with the size of the fraction, not by multiplying.",
+      "ifNotYet": "Revisit g5-m06-l05. Split 7/4 into 4/4 and 3/4 and ask 'What is 4/4 of 20?' Talk through one pair a day for a week, then ask again.",
+      "standards": ["5.NF.B.5.b", "MP3"],
+      "lessons": ["g5-m06-l05"]
+    },
+    {
+      "id": "g5-m06-check-10",
+      "prompt": "Say: 'What is (2/3) × (4/5)? Fold or draw it. Why is the bottom number 15?'",
+      "lookFor": "8/15. The paper is cut into 3 rows and 5 columns, 15 equal pieces, and 2 rows of 4 pieces are shaded twice, so 8 of 15.",
+      "ifNotYet": "Revisit g5-m06-l03. Fold a paper into thirds one way and fifths the other way and count the pieces together. Fold one product a day for a week, then ask again.",
+      "standards": ["5.NF.B.4.a", "MP7"],
+      "lessons": ["g5-m06-l03"]
+    },
+    {
+      "id": "g5-m06-check-11",
+      "prompt": "Say: 'A rug is 2 1/2 meters long and 1 1/2 meters wide. Tile it with squares that are half a meter on each side. What is its area?'",
+      "lookFor": "15/4 = 3 3/4 square meters. The rug is 5 squares by 3 squares, 15 tiles, and 4 tiles make 1 square meter. 5/2 × 3/2 = 15/4.",
+      "ifNotYet": "Revisit g5-m06-l04. Draw a square meter as 2 by 2 small squares first, then tile the rug. Do one tiling a day for a week, then ask again.",
+      "standards": ["5.NF.B.4.b", "MP4"],
+      "lessons": ["g5-m06-l04"]
+    },
+    {
+      "id": "g5-m06-check-12",
+      "prompt": "Say: 'A path is 3 1/2 miles long. Jo walks 2/3 of it. How far does Jo walk? Estimate first.'",
+      "lookFor": "2 1/3 miles. The estimate: less than 3 1/2 miles and more than half of it. Then 2/3 × 7/2 = 14/6 = 2 1/3, or 2/3 of 3 is 2 and 2/3 of 1/2 is 1/3.",
+      "ifNotYet": "Revisit g5-m06-l06. Rename the mixed number as a fraction before multiplying, and estimate before every problem. Do one story a day for a week, then ask again.",
+      "standards": ["5.NF.B.6", "MP1"],
+      "lessons": ["g5-m06-l06"]
+    },
+    {
+      "id": "g5-m06-check-13",
+      "prompt": "Write 3/5 = 12/20. Say: 'These fractions are equal. Show me what we multiplied 3/5 by, and why that doesn't change its value.'",
+      "lookFor": "3/5 × 4/4 = 12/20, and 4/4 is 1. Multiplying by 1 keeps a number the same size.",
+      "ifNotYet": "Revisit g5-m06-l05. Fold a strip showing 3/5, then fold each fifth into 4 and count twentieths. Do one pair of equal fractions a day for a week, then ask again.",
+      "standards": ["5.NF.B.5.b", "MP7"],
+      "lessons": ["g5-m06-l05"]
+    },
+    {
+      "id": "g5-m06-check-14",
+      "prompt": "Write 12 × 3/2, 12 × 2/3 and 12 × 1 on cards. Say: 'Put these in order from least to greatest without multiplying.'",
+      "lookFor": "12 × 2/3, then 12 × 1, then 12 × 3/2, because 2/3 is less than 1 and 3/2 is more than 1.",
+      "ifNotYet": "Revisit g5-m06-l05. Compare each fraction to 1 out loud before ordering. Play Shrink or Stretch from the unit's activities for a week, then ask again.",
+      "standards": ["5.NF.B.5.a", "MP7"],
+      "lessons": ["g5-m06-l05"]
+    },
+    {
+      "id": "g5-m06-check-m1",
+      "prompt": "Say: 'A puppy weighs 12 pounds. A kitten weighs 3/4 as much as the puppy, and a big dog weighs 2 1/2 times as much. Without multiplying, which animal weighs more than the puppy and which weighs less? Then find both weights.'",
+      "lookFor": "The kitten weighs less (3/4 is less than 1) and the dog weighs more (2 1/2 is more than 1). Kitten 9 pounds (3/4 × 12), dog 30 pounds (5/2 × 12 or 2 × 12 + 6). Does your child predict first and then use the prediction to check the answers?",
+      "ifNotYet": "Revisit g5-m06-l05 and g5-m06-l06. For a week, do one story a day where your child says 'more' or 'less' before working it out, then compares the answer to the prediction. Then try the item again.",
+      "standards": ["5.NF.B.5.a", "5.NF.B.6", "MP1"],
+      "lessons": ["g5-m06-l05", "g5-m06-l06"]
+    },
+    {
+      "id": "g5-m06-check-m2",
+      "prompt": "Say: 'A rectangle has an area of 3 square meters and is 4 meters long. How wide is it? Then check your answer by multiplying the sides.'",
+      "lookFor": "3 ÷ 4 = 3/4 meter wide, and 4 × 3/4 = 12/4 = 3 square meters. Does your child see the width as a division that gives a fraction, and use the area rule to check it?",
+      "ifNotYet": "Revisit g5-m06-l01 and g5-m06-l04. For a week, draw one rectangle a day with a whole-number area and length, find the width as a fraction, and check it with length times width. Then try the item again.",
+      "standards": ["5.NF.B.3", "5.NF.B.4.b", "MP4"],
+      "lessons": ["g5-m06-l01", "g5-m06-l04"]
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "id": "k3-r07-l03",
+  "order": 3,
+  "title": "Question words",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 25,
+  "standards": ["L.K.1.d", "SL.K.3"],
+  "objective": "Your child knows what kind of answer each question word asks for (who: a person or animal; what: a thing or action; where: a place; when: a time; why: a reason, often with 'because'; how: the way something is done), answers questions of each kind, and asks their own questions to get information or help.",
+  "objectiveChild": "I can ask and answer questions with who, what, where, when, why and how.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Read-aloud 'Pip Asks Why' (in this lesson)",
+    "Question word cards (who, what, where, when, why, how)",
+    "A hat or bowl to draw cards from",
+    "A paper bag with one mystery object inside (a whisk, a toothbrush or a toy car)",
+    "A cup to put on a high shelf",
+    "Two socks and two small things to hide in them",
+    "Optional picture book: Ask Me by Bernard Waber"
+  ],
+  "manipulatives": ["k3-pr-question-word-cards"],
+  "vocabulary": [
+    {"word": "question", "meaning": "Words we say when we want to find out something."},
+    {"word": "answer", "meaning": "What we say back to tell someone what they want to know."},
+    {"word": "because", "meaning": "A word that starts the reason why."}
+  ],
+  "checks": [
+    {
+      "id": "k3-r07-l03-c1",
+      "prompt": "'Where do you sleep?'",
+      "lookFor": "A place: in my bed, in my room.",
+      "ifNotYet": "Spend another session with just who, what, where and when using the cards, adding why and how once those four are steady.",
+      "standards": ["L.K.1.d", "SL.K.3"],
+      "milestone": "4 of 5 correct, including at least one question your child asks themselves."
+    },
+    {
+      "id": "k3-r07-l03-c2",
+      "prompt": "'Who cooks dinner at our house?'",
+      "lookFor": "A person.",
+      "ifNotYet": "Spend another session with just who, what, where and when using the cards, adding why and how once those four are steady.",
+      "standards": ["L.K.1.d", "SL.K.3"],
+      "milestone": "4 of 5 correct, including at least one question your child asks themselves."
+    },
+    {
+      "id": "k3-r07-l03-c3",
+      "prompt": "'Why do we use an umbrella?'",
+      "lookFor": "A reason: because it is raining, to stay dry.",
+      "ifNotYet": "Spend another session with just who, what, where and when using the cards, adding why and how once those four are steady.",
+      "standards": ["L.K.1.d", "SL.K.3"],
+      "milestone": "4 of 5 correct, including at least one question your child asks themselves."
+    },
+    {
+      "id": "k3-r07-l03-c4",
+      "prompt": "'Ask me a when question.'",
+      "lookFor": "A question starting with when, such as 'When is my birthday?'",
+      "ifNotYet": "Spend another session with just who, what, where and when using the cards, adding why and how once those four are steady.",
+      "standards": ["L.K.1.d", "SL.K.3"],
+      "milestone": "4 of 5 correct, including at least one question your child asks themselves."
+    },
+    {
+      "id": "k3-r07-l03-c5",
+      "prompt": "'Ask me a how question.'",
+      "lookFor": "A question starting with how, such as 'How do birds fly?'",
+      "ifNotYet": "Spend another session with just who, what, where and when using the cards, adding why and how once those four are steady.",
+      "standards": ["L.K.1.d", "SL.K.3"],
+      "milestone": "4 of 5 correct, including at least one question your child asks themselves."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r07-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Question Detective",
+        "instructions_parent": "Read each direction to your child and name the pictures. For the matching item, read each question word, show them the picture cue from the question word cards if they need it, and they draw a line to the kind of answer it wants. For the drawing, they draw something they wonder about; you write their question under it exactly as they say it.",
+        "items": [
+          {
+            "type": "match-lines",
+            "prompt": "Match each question word to the answer it wants.",
+            "left": ["Who?", "Where?", "When?", "What?"],
+            "right": ["pic:house", "pic:ball", "pic:teacher", "pic:clock"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Who? Circle the pictures that could answer a who question.",
+            "pictures": ["doctor", "school", "grandma", "moon", "baby"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Where? Circle the pictures that are places.",
+            "pictures": ["park", "apple", "beach", "home", "shoe"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw something you wonder about. Tell me your question and I will write it.",
+            "lines": 2
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-question-word-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "sort",
+        "say": "Who: a person. Where: a place. When: a time. Sort each picture.",
+        "bins": [
+          {"text": "who? (a person)"},
+          {"text": "where? (a place)"},
+          {"text": "when? (a time)"}
+        ],
+        "items": [
+          {"picture": "teacher", "text": "teacher", "bin": 0},
+          {"picture": "park", "text": "park", "bin": 1},
+          {"picture": "night", "text": "night", "bin": 2},
+          {"picture": "grandma", "text": "grandma", "bin": 0}
+        ],
+        "hints": [
+          "Is it a person, a place or a time?",
+          "Could you visit it, talk to it, or see it on a clock?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Who: a person. Where: a place. When: a time. Sort each picture.",
+        "bins": [
+          {"text": "who? (a person)"},
+          {"text": "where? (a place)"},
+          {"text": "when? (a time)"}
+        ],
+        "items": [
+          {"picture": "school", "text": "school", "bin": 1},
+          {"picture": "clock", "text": "clock", "bin": 2},
+          {"picture": "doctor", "text": "doctor", "bin": 0},
+          {"picture": "beach", "text": "beach", "bin": 1}
+        ],
+        "hints": [
+          "Is it a person, a place or a time?",
+          "Could you visit it, talk to it, or see it on a clock?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Who: a person. Where: a place. When: a time. Sort each picture.",
+        "bins": [
+          {"text": "who? (a person)"},
+          {"text": "where? (a place)"},
+          {"text": "when? (a time)"}
+        ],
+        "items": [
+          {"picture": "baby", "text": "baby", "bin": 0},
+          {"picture": "farm", "text": "farm", "bin": 1},
+          {"picture": "calendar", "text": "calendar", "bin": 2},
+          {"picture": "police", "text": "police officer", "bin": 0}
+        ],
+        "hints": [
+          "Is it a person, a place or a time?",
+          "Could you visit it, talk to it, or see it on a clock?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to the question. Tap the answer that fits. Where does a fish live?",
+        "options": [
+          {"picture": "water", "text": "in the water"},
+          {"picture": "moon", "text": "at night"},
+          {"picture": "boy", "text": "a boy"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Listen to the question word again. Does it want a person, a place or a time?",
+          "Which answer is that kind?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Who puts out fires?",
+        "options": [
+          {"picture": "firetruck", "text": "a firefighter"},
+          {"picture": "house", "text": "in a house"},
+          {"picture": "clock", "text": "at noon"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Listen to the question word again. Does it want a person, a place or a time?",
+          "Which answer is that kind?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "When do we sleep?",
+        "options": [
+          {"picture": "bed", "text": "in bed"},
+          {"picture": "night", "text": "at night"},
+          {"picture": "baby", "text": "the baby"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Listen to the question word again. Does it want a person, a place or a time?",
+          "Which answer is that kind?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why do we wear a coat?",
+        "options": [
+          {"picture": "jacket", "text": "a coat"},
+          {"picture": "cold", "text": "because it is cold"},
+          {"picture": "park", "text": "at the park"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Listen to the question word again. Does it want a person, a place or a time?",
+          "Which answer is that kind?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How do you clean your teeth?",
+        "options": [
+          {"picture": "toothbrush", "text": "with a toothbrush"},
+          {"picture": "night", "text": "at night"},
+          {"picture": "teeth", "text": "my teeth"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Listen to the question word again. Does it want a person, a place or a time?",
+          "Which answer is that kind?"
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Ask a question out loud. Start with the question word. Ask a question that starts with who."
+      },
+      {"type": "say-aloud", "say": "Ask a question that starts with where."},
+      {"type": "say-aloud", "say": "Ask a question that starts with why."},
+      {"type": "say-aloud", "say": "Ask a question that starts with how."},
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Interview: Your child is a news reporter. They interview a family member (or a stuffed animal you voice), using at least three different question word cards: 'Who is your favorite friend? Where do you work? Why do you like pizza?' Then switch: you interview them."
+      }
+    ]
+  }
+}

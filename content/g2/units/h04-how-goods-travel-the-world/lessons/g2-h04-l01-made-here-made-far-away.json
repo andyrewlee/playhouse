@@ -1,0 +1,77 @@
+{
+  "id": "g2-h04-l01",
+  "order": 1,
+  "title": "Made here, made far away",
+  "strand": "history",
+  "domain": "Economics",
+  "standards": ["D2.Eco.4.K-2", "D2.Eco.15.K-2"],
+  "objective": "Your child reads labels at home and sorts things made nearby from things made far away. They name goods and services from their own area, things made abroad and sold here, and things made here and sold abroad.",
+  "objectiveChild": "I can tell what is made here, what comes from far away and what we sell to other countries.",
+  "durationMin": 25,
+  "sessions": 3,
+  "materials": [
+    "A cotton T-shirt with a label",
+    "About 10 things with labels, one of them local",
+    "A world map or globe",
+    "Sticky notes",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "goods", "meaning": "Things people make or grow that you can buy." },
+    { "word": "service", "meaning": "A job someone does for you." },
+    { "word": "local", "meaning": "From close to where you live." },
+    { "word": "import", "meaning": "Something made in another country and sold here." },
+    { "word": "export", "meaning": "Something made here and sold in another country." }
+  ],
+  "prerequisites": ["g2-h01-l03"],
+  "checks": [
+    {
+      "id": "g2-h04-l01-c1",
+      "prompt": "Say: 'Name one good and one service that people make or do right here. Then name two things we use that were made in other places.'",
+      "lookFor": "A real local good and service, such as eggs and a haircut, and two things from elsewhere, such as a toy and a shirt.",
+      "ifNotYet": "On your next errand, name who does each job you see. At home, read two labels and find the places on the map.",
+      "standards": ["D2.Eco.4.K-2"],
+      "milestone": "Tells local goods and services from those made elsewhere."
+    },
+    {
+      "id": "g2-h04-l01-c2",
+      "prompt": "Point to your country on a map. Say: 'Show me with your finger something that comes in from another country, and something that goes out. What are they?'",
+      "lookFor": "One arrow in, such as clothes or bananas, and one arrow out, such as corn, cotton or airplanes.",
+      "ifNotYet": "Draw the shirt's trip again. Color the part that leaves the country red and the part that comes in blue.",
+      "standards": ["D2.Eco.15.K-2"],
+      "milestone": "Names goods that are imported and goods that are exported."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-h04-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Made here, made far away",
+        "instructions_parent": "Put the map and passage away first. Your child may look at one label for 1. In 3, the reason counts as much as the choice.",
+        "items": [
+          { "type": "problem", "text": "Find one thing in this room with a label. What is it, and where was it made?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Name one good and one service that come from your own area.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Which of these is most likely to come from close to home: a haircut, a toy car or a banana? Why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name one thing that is made in another country and sold here.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Name one thing that is grown or made here and sold in other countries.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "A shirt says \"Made in Vietnam\". The cotton grew in Texas. What does the label leave out?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Omar's town has a bakery, a dentist and a shoe store. The shoes come from Italy. What is made or done in town, and what comes from far away?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a map with your home on one side and a far country on the other. Draw one thing coming in and one thing going out. Add arrows.", "answer": "space", "space": 2.2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Your shirt may have crossed an ocean before you wore it.", "show": [{ "picture": "shirt" }, { "picture": "ship" }, { "picture": "globe" }] },
+      { "type": "sort", "say": "Is it a good or a service?", "bins": [{ "text": "Good" }, { "text": "Service" }], "items": [{ "text": "a shirt", "bin": 0 }, { "text": "a haircut", "bin": 1 }, { "text": "a loaf of bread", "bin": 0 }, { "text": "a bus ride", "bin": 1 }], "hints": ["Can you hold it, or does someone do it for you?", "You can put bread in a bag. Can you put a bus ride in a bag?"] },
+      { "type": "choose", "say": "A label says: Made in India. Where was the shirt sewn?", "options": [{ "text": "at the store" }, { "text": "in Texas" }, { "text": "in India" }], "answer": 2, "hints": ["Read the last word on the label.", "The label tells you where the last big step was done."] },
+      { "type": "choose", "say": "Corn grows here and is sold in Japan. For us, it is an...", "options": [{ "text": "export" }, { "text": "import" }], "answer": 0, "hints": ["Is it going out or coming in?", "Ex sounds like exit."] },
+      { "type": "order", "say": "Put the shirt's trip in order.", "items": [{ "text": "Cotton grows" }, { "text": "Cotton is spun and made into cloth" }, { "text": "The shirt is sewn" }, { "text": "The shirt gets to a store" }], "hints": ["What was the shirt before it was cloth?", "Nobody can sew until there is cloth."] },
+      { "type": "choose", "say": "Which one almost always comes from your own area?", "options": [{ "text": "a toy" }, { "text": "a visit to the dentist" }, { "text": "a banana" }], "answer": 1, "hints": ["Which one can't be put on a ship?", "The dentist has to be near your teeth!"] },
+      { "type": "choose", "say": "Shoes are made in Italy and sold in your town. What are they for your town?", "options": [{ "text": "a service" }, { "text": "an export" }, { "text": "an import" }], "answer": 2, "hints": ["Did they come in or go out?", "Im sounds like in."] },
+      { "type": "done", "say": "You can read where things come from!", "offscreen": "Find three labels at home. Which one traveled farthest?" }
+    ]
+  }
+}

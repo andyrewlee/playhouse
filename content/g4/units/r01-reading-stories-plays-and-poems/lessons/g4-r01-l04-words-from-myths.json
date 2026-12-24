@@ -1,0 +1,168 @@
+{
+  "id": "g4-r01-l04",
+  "order": 4,
+  "title": "Words from myths and word meanings in a story",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.4.4"],
+  "objective": "Your child works out what words and phrases mean as they are used in a story, using clues in the sentences around them. They learn four phrases that come from characters in Greek myths (Herculean, Achilles' heel, Pandora's box and the Midas touch) and explain each one from the myth it comes from and from the story.",
+  "objectiveChild": "I can figure out what words and phrases mean in a story, even ones that come from old myths.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The myth notes and the story Moving Day, printed in large type",
+    "13 index cards",
+    "Two highlighters",
+    "Colored pencils",
+    "A sheet of paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "context clue", "meaning": "Words near a new word or phrase that help you figure out what it means."},
+    {"word": "allusion", "meaning": "A short mention of a famous story or character that the writer expects you to know."},
+    {"word": "Herculean", "meaning": "Needing enormous strength or effort, like the jobs of the hero Hercules."},
+    {"word": "Achilles' heel", "meaning": "A person's one weak spot."},
+    {"word": "Pandora's box", "meaning": "Something that, once started, causes a whole lot of problems."},
+    {"word": "Midas touch", "meaning": "The ability to make everything you try turn out well."}
+  ],
+  "prerequisites": ["g4-r01-l03", "g3-r01-l04"],
+  "checks": [
+    {
+      "id": "g4-r01-l04-c1",
+      "prompt": "Ask: 'The story says moving the family was going to be a Herculean task. What does Herculean mean, and which myth does it come from?'",
+      "lookFor": "It means needing huge strength and effort. It comes from Hercules, the strongest hero in Greek myths, who did twelve labors that seemed impossible. Clues in the story: forty-two boxes, a piano, two cats and a broken elevator.",
+      "ifNotYet": "Reread the Hercules note together. Ask 'Were his jobs easy or hard? Now look at all the things the family has to move. Easy or hard?'",
+      "standards": ["RL.4.4"],
+      "milestone": "Explains a word from mythology using the myth and the clues in the story."
+    },
+    {
+      "id": "g4-r01-l04-c2",
+      "prompt": "Ask: 'Rosa says Gabe opened a real Pandora's box. What does she mean? Which words in the story help you?'",
+      "lookFor": "His idea started a whole chain of problems at once: the bag burst, feathers scattered, a dog chased them, the cats escaped. Your child links this to Pandora letting all the troubles out of the jar.",
+      "ifNotYet": "List what went wrong after the bag fell, one problem per finger. Then reread the Pandora note and ask 'How is this like what flew out of the jar?'",
+      "standards": ["RL.4.4"],
+      "milestone": "Explains a mythology phrase in context with evidence."
+    },
+    {
+      "id": "g4-r01-l04-c3",
+      "prompt": "Ask: 'The elevator was temporarily out of order. What does temporarily mean? How can you tell from the story?'",
+      "lookFor": "For a short time, not forever. Clues: the quotation marks around the phrase and 'since March' show the joke that it has been broken a long time, even though the sign says it is only for a short while.",
+      "ifNotYet": "Try the word in a sentence about home: 'The park is temporarily closed while they fix the swings.' Ask 'Will it be closed forever?' Then go back to the story.",
+      "standards": ["RL.4.4"],
+      "milestone": "Uses context clues to work out the meaning of an unfamiliar word."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-r01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Words from myths and word meanings in a story",
+        "instructions_parent": "Your child rereads Moving Day first, reading it all aloud. Read each question aloud; your child answers out loud, pointing to the words in the text, then writes a short answer on the lines.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "What does \"Herculean task\" mean? Which clues in the story show it?", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "Tell the myth behind \"Herculean\" in two sentences."},
+          {"type": "problem", "text": "What is Gabe's Achilles' heel? How do you know?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Lupe can solve hard math puzzles faster than anyone on her team, but she always forgets to carry the one. Her coach calls it her Achilles' heel. What does the coach mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What does \"the Midas touch\" mean in the story? Is it a good thing here?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "In the myth, was Midas's golden touch a good thing? How is the meaning different in the story?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why does Rosa say Gabe opened a Pandora's box? List the problems that followed.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What does \"Pace yourself... It's a marathon, not a sprint\" mean here?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "\"Dmitri's room was in chaos: socks on the lamp, books under the bed and half a sandwich on the dresser.\" What does chaos mean? Which clues tell you?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write your own sentence about home that uses one of the four myth phrases correctly.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read the myth notes and Moving Day together before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Some words come from characters in old myths. If you know the myth, and you read the words around it, you can figure out what it means.",
+        "show": {"text": "Herculean. Achilles' heel. Pandora's box. Midas touch."}
+      },
+      {
+        "type": "choose",
+        "say": "Moving the family was going to be a Herculean task. What does Herculean mean here?",
+        "options": [
+          {"text": "Quick and easy."},
+          {"text": "Done by someone wearing a cape."},
+          {"text": "Needing enormous strength and effort."}
+        ],
+        "answer": 2,
+        "hints": [
+          "What were Hercules's twelve labors like: simple chores or jobs that seemed impossible?",
+          "Look at the next sentence: forty-two boxes, a piano, two cats and no elevator."
+        ],
+        "praise": "Yes. The myth and the long list of things to move both point to a huge job."
+      },
+      {
+        "type": "choose",
+        "say": "Gabe's Achilles' heel was the stairs. What does that mean?",
+        "options": [
+          {"text": "The stairs were his weak spot."},
+          {"text": "He hurt his foot on the stairs."},
+          {"text": "He liked to run up the stairs."}
+        ],
+        "answer": 0,
+        "hints": [
+          "In the myth, why did Achilles' heel matter so much?",
+          "Read on: what happened to Gabe's legs by the second flight?"
+        ],
+        "praise": "Right. Gabe was strong everywhere except on the stairs, like Achilles everywhere except his heel."
+      },
+      {
+        "type": "choose",
+        "say": "Why does Rosa say Gabe opened a real Pandora's box?",
+        "options": [
+          {"text": "He found a box full of feathers."},
+          {"text": "His idea let loose a whole string of problems at once."},
+          {"text": "He opened a present too early."}
+        ],
+        "answer": 1,
+        "hints": [
+          "What flew out when Pandora lifted the lid?",
+          "After the bag burst, count what went wrong: feathers, a dog, the cats."
+        ],
+        "praise": "Yes. One loose knot let out trouble after trouble, just like Pandora's jar."
+      },
+      {
+        "type": "choose",
+        "say": "Rosa seemed to have the Midas touch. Which sentence shows what that means in this story?",
+        "options": [
+          {"text": "She raised one eyebrow."},
+          {"text": "She picked a feather out of her hair."},
+          {"text": "Everything she lifted got where it was going."}
+        ],
+        "answer": 2,
+        "hints": [
+          "In the myth, everything Midas touched turned to gold. In the story, does Rosa make things turn to gold, or turn out well?",
+          "Look for the sentence right after the Midas touch that tells what happened to everything she carried."
+        ],
+        "praise": "Right. In the story the phrase means everything she tries works out."
+      },
+      {
+        "type": "choose",
+        "say": "Gabe was so exhausted that he fell asleep before anyone unpacked a plate. What does exhausted mean?",
+        "options": [
+          {"text": "Very tired."},
+          {"text": "Very hungry."},
+          {"text": "Very excited."}
+        ],
+        "answer": 0,
+        "hints": [
+          "What did Gabe do as soon as he got to the new house?",
+          "He carried boxes up and down the stairs all day. How would your body feel?"
+        ],
+        "praise": "Yes. Falling asleep right away is the clue."
+      },
+      {
+        "type": "done",
+        "say": "You used myths and context clues to figure out tricky words and phrases!",
+        "offscreen": "Listen for Achilles' heel, Herculean or Pandora's box in a show or book this week, and explain it to someone at home."
+      }
+    ]
+  }
+}

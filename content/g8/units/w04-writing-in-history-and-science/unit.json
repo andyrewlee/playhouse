@@ -1,0 +1,270 @@
+{
+  "id": "g8-w04",
+  "number": 43,
+  "title": "Writing in history and science",
+  "theme": "Arguments on history and science questions with precise claims set apart from opposing and alternate claims, reasons in a logical order and accurate data from credible sources, linked by words, phrases and clauses, kept formal to the end and closed with a conclusion that follows; informative writing that narrates historical events and scientific procedures, with a preview, categories, headings, graphics and multimedia, well-chosen facts, definitions, details and quotations, varied transitions, precise subject vocabulary, a formal style and objective tone and a conclusion that fits the information; writing shaped for its task, purpose and audience, strengthened with feedback and new approaches, and produced and published with technology; short research projects that grow new focused questions, with effective searches, sources judged for credibility and accuracy, paraphrase without plagiarism and MLA citations; evidence drawn from informational texts for analysis, reflection and research; and a weekly routine of short and extended writing across history and science.",
+  "lessons": [
+    "g8-w04-l01",
+    "g8-w04-l02",
+    "g8-w04-l03",
+    "g8-w04-l04",
+    "g8-w04-l05",
+    "g8-w04-l06",
+    "g8-w04-l07"
+  ],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g8-w04-check-01",
+      "prompt": "Show this fact card: \"In 1867, the United States bought Alaska from Russia for $7.2 million, about 2 cents an acre. Secretary of State William Seward arranged the deal, and critics mocked it as 'Seward's Folly.' Few Americans had seen the land, and the Alaska Native peoples who lived there were not asked. Gold rushes in the late 1890s brought thousands of people north, and oil was found at Prudhoe Bay in 1968. Alaska became a state in 1959.\" Say: \"Was buying Alaska worth it? Write an introduction with a precise claim. Acknowledge the opposing claim and one alternate claim, and show how yours differs. Then list your reasons in the order you'd use them and tell me why.\"",
+      "lookFor": "A claim that says worth it or not, for whom or by what measure (such as worth it for the United States because of its resources and size at about 2 cents an acre); the opposing claim (a waste of money on a frozen land) and an alternate claim (worth it for the United States but not fair to the Alaska Native peoples who were not asked) stated fairly; a sentence that shows where the claims part ways (critics judged before gold and oil were found); and reasons in a logical order with a reason for it.",
+      "ifNotYet": "Revisit g8-w04-l01. Play Evidence tug-of-war this week. Then redo this standard's items on a new day.",
+      "standards": ["WHST.6-8.1.a"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g8-w04-l01"]
+    },
+    {
+      "id": "g8-w04-check-02",
+      "prompt": "Show these notes: \"A bill can start in the House of Representatives or the Senate. A committee studies it and may change it. The House and the Senate each vote on it. If both pass it, it goes to the president, who can sign it into law or veto it. Congress can override a veto with a two-thirds vote in both the House and the Senate.\" Say: \"Write the introduction for an explanation of how a bill becomes a law, with a preview. Then give me your headings, and draw a graphic that would help a reader.\"",
+      "lookFor": "An introduction that states the topic clearly and previews the sections in order; two to four headings that sort the notes into broader categories (such as Starting a bill, The vote in Congress, The president's choice); and a fitting graphic, such as a flowchart from bill to law with a branch for a veto and an override, with a sentence on why it helps.",
+      "ifNotYet": "Revisit g8-w04-l03. Play Category snap with these notes cut into strips. Then redo this standard's items on a new day.",
+      "standards": ["WHST.6-8.2.a"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g8-w04-l03"]
+    },
+    {
+      "id": "g8-w04-check-03",
+      "prompt": "Show this fact card: \"In 1867, the United States bought Alaska from Russia for $7.2 million, about 2 cents an acre. Secretary of State William Seward arranged the deal, and critics mocked it as 'Seward's Folly.' Few Americans had seen the land, and the Alaska Native peoples who lived there were not asked. Gold rushes in the late 1890s brought thousands of people north, and oil was found at Prudhoe Bay in 1968. Alaska became a state in 1959.\" Then show two more sources. Source 1, from the Northland State Archives website, by archivist Paul Strand, updated 2024: \"Alaska covers about 586,000 square miles, more than twice the size of Texas.\" Source 2, a post with no name or date: \"Alaska was bought for 7 dollars and it's mostly empty ice.\" Say: \"Write one body paragraph that supports the claim that buying Alaska was worth it. Use accurate data from a credible source, say where it comes from, and explain why it supports the claim.\"",
+      "lookFor": "A reason, accurate data credited to a credible source (the price of about 2 cents an acre from the fact card, or the size from Source 1), and reasoning that explains why the data matters (a huge land for a small price, later rich in gold and oil); Source 2 left out because it is anonymous and wrong about the price.",
+      "ifNotYet": "Revisit g8-w04-l01. Point to the number in the paragraph and ask 'So what changed, and for whom?' Then redo this standard's items on a new day.",
+      "standards": ["WHST.6-8.1.b"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g8-w04-l01"]
+    },
+    {
+      "id": "g8-w04-check-04",
+      "prompt": "Using the notes about how a bill becomes a law, say: \"Write the section called The president's choice. Use at least two facts, a definition of veto, a concrete detail or example, and leave out any note that belongs somewhere else.\"",
+      "lookFor": "Relevant facts (the president can sign or veto; Congress can override with a two-thirds vote in both houses), a definition of veto (the president's refusal to sign a bill), a concrete example (such as a made-up bill about school lunches that the president vetoes and Congress overrides), and notes about committees left for another section.",
+      "ifNotYet": "Revisit g8-w04-l03. Highlight the notes for one heading in three colors (facts, definitions, details) and write a sentence for each. Then redo this standard's items on a new day.",
+      "standards": ["WHST.6-8.2.b"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g8-w04-l03"]
+    },
+    {
+      "id": "g8-w04-check-05",
+      "prompt": "Your child reads this draft: \"Our school should totally start composting. Food scraps make a lot of trash. The student council weighed the cafeteria's fruit and vegetable scraps for a week and got about 40 pounds a day. Compost turns scraps into soil for the garden. Some people say it smells. That is a dumb thing to worry about. A covered bin with the right mix of dry leaves and scraps doesn't smell much. Anyway, everyone should also walk to school more.\" (The student council's count is written for this check.) Say: \"Rewrite the middle of this argument so each sentence shows how it connects: claim, reason, evidence, counterclaim and your answer to it. Use linking words, phrases or clauses.\"",
+      "lookFor": "Linking words that match each relationship, such as \"The main reason is that...\", \"According to the student council's count...\", \"Admittedly, some people worry about the smell. However, a covered bin...\" or a clause such as \"Even though compost can smell, a covered bin with dry leaves...\"; no linking word that shows the wrong relationship.",
+      "ifNotYet": "Revisit g8-w04-l02. Play Link it or lose it with strips cut from this draft. Then redo this standard's items on a new day.",
+      "standards": ["WHST.6-8.1.c"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g8-w04-l02"]
+    },
+    {
+      "id": "g8-w04-check-06",
+      "prompt": "Your child runs this test with you: two ice cubes of the same size on two plates, a teaspoon of salt sprinkled on one, and a timer. They check every 5 minutes and record which cube is smaller. Afterward say: \"Write the procedure so a stranger could repeat it. Use at least four different transitions that show order, purpose, cause or contrast.\"",
+      "lookFor": "Varied transitions that fit (first, next, so that, as a result, by contrast, finally) instead of a string of thens, and steps a stranger could follow in order.",
+      "ifNotYet": "Revisit g8-w04-l04. Circle each then in a draft and ask 'Is this order, purpose, cause or contrast?' Then redo this standard's items on a new day.",
+      "standards": ["WHST.6-8.2.c"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g8-w04-l04"]
+    },
+    {
+      "id": "g8-w04-check-07",
+      "prompt": "Using the compost draft, say: \"Rewrite the whole draft in a formal style, and keep it formal from the first sentence to the last. Then read me your first and last sentences.\"",
+      "lookFor": "No slang or insults anywhere (\"totally\", \"a lot of trash\", \"dumb\" and \"Anyway\" gone), exact words and numbers, the other side treated with respect, and first and last sentences in the same formal style.",
+      "ifNotYet": "Revisit g8-w04-l02. Play Style radio with this draft. Then redo this standard's items on a new day.",
+      "standards": ["WHST.6-8.1.d"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g8-w04-l02"]
+    },
+    {
+      "id": "g8-w04-check-08",
+      "prompt": "Say: \"Make this precise, with the words a scientist would use: 'We put salt on the ice and it went away faster because salt does stuff to ice.'\" Then ask: \"What does salt do to the temperature at which ice melts?\"",
+      "lookFor": "Precise language and subject words used correctly, such as \"After a teaspoon of salt was sprinkled on one ice cube, that cube melted faster than the cube without salt, because salt lowers the freezing point of water.\"; and the idea that salty water stays liquid below 32 degrees Fahrenheit (0 degrees Celsius), which is why road crews spread salt.",
+      "ifNotYet": "Revisit g8-w04-l04. Play Vague word bounty with science words from this test. Then redo this standard's items on a new day.",
+      "standards": ["WHST.6-8.2.d"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g8-w04-l04"]
+    },
+    {
+      "id": "g8-w04-check-09",
+      "prompt": "Using the compost draft, say: \"Write a concluding section that follows from this argument and supports it.\"",
+      "lookFor": "A conclusion that restates the claim in new words, pulls together the reasons (40 pounds of scraps a day, soil for the garden, a covered bin answers the smell), ends with a thought that follows from them (such as starting with one bin by the cafeteria), and leaves out the new topic of walking to school.",
+      "ifNotYet": "Revisit g8-w04-l02. Write the conclusion together as three sentences: the claim in new words, the reasons in one sentence, a next step. Then redo this standard's items on a new day.",
+      "standards": ["WHST.6-8.1.e"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g8-w04-l02"]
+    },
+    {
+      "id": "g8-w04-check-10",
+      "prompt": "Say: \"Rewrite this in a formal style and an objective tone: 'The Wright brothers were total geniuses and their first flight was super short but honestly amazing. I love that they ran a bike shop.'\"",
+      "lookFor": "Facts reported without feelings or slang, such as \"Orville and Wilbur Wright, who ran a bicycle shop in Dayton, Ohio, made the first controlled, powered airplane flight on December 17, 1903. It lasted 12 seconds.\"",
+      "ifNotYet": "Revisit g8-w04-l04. Underline each word that describes the writer instead of the event and ask 'What happened, exactly?' Then redo this standard's items on a new day.",
+      "standards": ["WHST.6-8.2.e"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g8-w04-l04"]
+    },
+    {
+      "id": "g8-w04-check-11",
+      "prompt": "Show these notes: \"On December 17, 1903, near Kitty Hawk, North Carolina, Orville and Wilbur Wright made the first controlled, powered flights in an airplane. The first flight, with Orville at the controls, lasted 12 seconds and covered 120 feet. They flew four times that day; the longest flight, by Wilbur, lasted 59 seconds and covered 852 feet. The brothers ran a bicycle shop in Dayton, Ohio. They tested wing shapes in a homemade wind tunnel. They steered by twisting the wings, called wing warping. Kitty Hawk had steady winds and soft sand for landing.\" Say: \"These notes are the body of an explanation of the first flights. Write a concluding section that follows from the information and supports it.\"",
+      "lookFor": "A conclusion that pulls the information together (careful testing, a good site, short first flights growing to 59 seconds on the same day) and ends with a point that follows from it, such as how a 12-second flight showed that controlled, powered flight was possible, without adding new claims the notes don't support.",
+      "ifNotYet": "Revisit g8-w04-l04. Use the frame 'In short, ___. This shows ___.' Then redo this standard's items on a new day.",
+      "standards": ["WHST.6-8.2.f"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g8-w04-l04"]
+    },
+    {
+      "id": "g8-w04-check-12",
+      "prompt": "Say: \"Explain why road crews spread salt on icy roads twice: once in three sentences for a 6-year-old, and once in a short paragraph for the newsletter of the town's highway department. Then tell me what you changed and why.\"",
+      "lookFor": "A version for a young child with short sentences and everyday words that is still true (salt makes ice melt even when it's cold); a version for adults with subject words (freezing point) and practical detail; and an explanation of the choices in development, organization and style made for each reader.",
+      "ifNotYet": "Revisit g8-w04-l05. Play Who's it for? this week. Then redo this standard's items on a new day.",
+      "standards": ["WHST.6-8.4"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g8-w04-l05"]
+    },
+    {
+      "id": "g8-w04-check-13",
+      "prompt": "Take one piece your child wrote this unit. Read it as its audience would, and give three comments that focus on purpose and audience (Who is this for, and how can I tell? What does the reader need that isn't here yet? What could be cut or moved?). Say: \"Revise it, or try a new approach, and show me what changed and why.\"",
+      "lookFor": "Changes to content or order, not only spelling, tied to the comments; at least one comment your child decides not to use, with a reason; and, if a new approach is tried (a table, questions and answers, a new order), an explanation of why it serves the reader better.",
+      "ifNotYet": "Revisit g8-w04-l05. Give one comment at a time and revise after each. Then redo this standard's items on a new day.",
+      "standards": ["WHST.6-8.5"],
+      "milestone": "Secure: 2 of 2 items for this standard done with only the help the standard expects. Developing: 1 of 2, or both with a lot of help. Not yet: 0 of 2.",
+      "lessons": ["g8-w04-l05"]
+    },
+    {
+      "id": "g8-w04-check-14",
+      "prompt": "Sitting together at the computer, say: \"Type your revised piece with a heading, add a table or a graphic that shows how the information relates, and save it or print it.\" If you share it online with a relative, do it yourself from your own account while your child watches, and ask \"Who will be able to see this?\"",
+      "lookFor": "A typed piece with a heading; a table or graphic placed where it helps and explained (what relationship it shows at a glance); a saved or printed copy; and an answer about who the audience will be.",
+      "ifNotYet": "Revisit g8-w04-l05. Start from a document with the heading and an empty table already made. Then redo this standard's items on a new day.",
+      "standards": ["WHST.6-8.6"],
+      "milestone": "Secure: 2 of 2 items for this standard done with only the help the standard expects. Developing: 1 of 2, or both with a lot of help. Not yet: 0 of 2.",
+      "lessons": ["g8-w04-l05"]
+    },
+    {
+      "id": "g8-w04-check-15",
+      "prompt": "Over two or three days, say: \"Do a short research project on a history or science question you choose. Use at least three sources. At the end, draw a question tree with at least three branches and a focused question on each, and pick your next avenue.\" Sit beside your child for any online search.",
+      "lookFor": "A question your child chose, small enough for a few sources; an answer that combines at least two sources, each credited; a question tree with at least three branches (such as science, technology, people, places), each question tied to something learned; and a next avenue chosen with a reason.",
+      "ifNotYet": "Revisit g8-w04-l06. Do a smaller project together: one question, three sources, a two-branch tree. Then redo this standard's items on a new day.",
+      "standards": ["WHST.6-8.7"],
+      "milestone": "Secure: 2 of 2 items for this standard done with only the help the standard expects. Developing: 1 of 2, or both with a lot of help. Not yet: 0 of 2.",
+      "lessons": ["g8-w04-l06"]
+    },
+    {
+      "id": "g8-w04-check-16",
+      "prompt": "Show three sources about the first flight. Source 1, from the Coastal Aviation Museum website, \"The First Flights\" by Dana Reyes, curator, updated 2022: \"On December 17, 1903, the Wright brothers' first flight lasted 12 seconds and covered 120 feet. In my view, their wind tunnel tests mattered more than their engine.\" Source 2, a toy store's page with no author: \"The Wright brothers flew across the whole country in 1903!\" Source 3, a comment with no name: \"my teacher said they crashed every time\". (All three are written for this check.) Say: \"Give me a precise search for this topic. Judge each source. Then write one sentence with data and one that paraphrases the curator's conclusion, each with a citation, and the Works Cited entry.\"",
+      "lookFor": "A precise search (such as Wright brothers first flight 1903 Kitty Hawk); Source 1 judged credible and Sources 2 and 3 not, with Source 2 shown to be inaccurate (12 seconds and 120 feet, not across the country); a sentence with credited data; a true paraphrase of the conclusion with a citation; and the entry Reyes, Dana. \"The First Flights.\" Coastal Aviation Museum, 2022.",
+      "ifNotYet": "Revisit g8-w04-l06. Play Trust it or bust it and Paraphrase pass this week. Then redo this standard's items on a new day.",
+      "standards": ["WHST.6-8.8"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g8-w04-l06"]
+    },
+    {
+      "id": "g8-w04-check-17",
+      "prompt": "Your child reads (written for this check): \"In 1962, the marine biologist Rachel Carson published Silent Spring. She argued that pesticides such as DDT, sprayed widely to kill insects, were also harming birds, fish and other wildlife, and could build up in the bodies of animals that ate poisoned insects. Chemical companies attacked her book. The next year, a science advisory committee for President Kennedy studied pesticides and called for more careful use. In 1972, the United States banned DDT for most uses. In the years that followed, the numbers of bald eagles, whose eggs had been weakened by DDT, slowly recovered.\" Say: \"Write a paragraph that analyzes how Carson's book led to change, using evidence from the text. Then write one reflection sentence and one research question.\"",
+      "lookFor": "An analysis that draws specific evidence from the text (the book in 1962, the committee the next year, the ban in 1972, the eagles' recovery) and explains the chain from book to study to law; a reflection tied to a detail (such as the companies' attacks); and a research question that grows out of a sentence.",
+      "ifNotYet": "Revisit g8-w04-l07. Play Evidence race with this text. Then redo this standard's items on a new day.",
+      "standards": ["WHST.6-8.9"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g8-w04-l07"]
+    },
+    {
+      "id": "g8-w04-check-18",
+      "prompt": "After two weeks of the writing routine, say: \"Lay out everything you wrote for history and science. Sort it into short pieces and the long piece, and tell me the task, purpose and audience of each. Then show me what changed in the long piece between the draft and the final copy.\"",
+      "lookFor": "Several short pieces written in a sitting or a day or two and one extended piece written over about a week; a range of tasks, purposes and audiences across history and science; and real revisions in the long piece after time to reflect.",
+      "ifNotYet": "Revisit g8-w04-l07. Plan one week with two short pieces and one longer piece, and look at the writing log together on Friday. Then redo this standard's items on a new day.",
+      "standards": ["WHST.6-8.10"],
+      "milestone": "Secure: 2 of 2 items for this standard done with only the help the standard expects. Developing: 1 of 2, or both with a lot of help. Not yet: 0 of 2.",
+      "lessons": ["g8-w04-l07"]
+    },
+    {
+      "id": "g8-w04-check-19",
+      "prompt": "Using the Alaska fact card and sources from items 1 and 3, say: \"Write the full argument: an introduction with your claim set apart from the other claims, two body paragraphs in a logical order with credible data and reasoning, and a short answer to the opposing claim.\"",
+      "lookFor": "A precise claim distinguished from opposing and alternate claims; reasons in an order with a reason; accurate data from the credible sources, credited; reasoning after each piece of data; and the anonymous post left out.",
+      "ifNotYet": "Revisit g8-w04-l01. Lay the reasons out as cards and build one paragraph at a time. Then redo this standard's items on a new day.",
+      "standards": ["WHST.6-8.1.a", "WHST.6-8.1.b"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g8-w04-l01"]
+    },
+    {
+      "id": "g8-w04-check-20",
+      "prompt": "Say: \"Write a short argument on this science question: Should our family use reusable water bottles instead of buying bottled water? Include a counterclaim and your answer to it, link every part, keep a formal style all the way through, and end with a conclusion that follows.\"",
+      "lookFor": "Linking words, phrases or clauses that show the relationships among claim, counterclaim, reasons and evidence; no slang or insults anywhere; and a conclusion that restates the claim, pulls the reasons together and adds no new topic.",
+      "ifNotYet": "Revisit g8-w04-l02. Color each sentence by its job before linking, and read the first and last sentences aloud together. Then redo this standard's items on a new day.",
+      "standards": ["WHST.6-8.1.c", "WHST.6-8.1.d", "WHST.6-8.1.e"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g8-w04-l02"]
+    },
+    {
+      "id": "g8-w04-check-21",
+      "prompt": "Show these notes: \"On December 17, 1903, near Kitty Hawk, North Carolina, Orville and Wilbur Wright made the first controlled, powered flights in an airplane. The first flight, with Orville at the controls, lasted 12 seconds and covered 120 feet. They flew four times that day; the longest flight, by Wilbur, lasted 59 seconds and covered 852 feet. The brothers ran a bicycle shop in Dayton, Ohio. They tested wing shapes in a homemade wind tunnel. They steered by twisting the wings, called wing warping. Kitty Hawk had steady winds and soft sand for landing.\" Say: \"Write an explanation of the first flights for a history display. Introduce the topic with a preview, use two or three headings, add a small table or graphic, and develop each section with facts, a definition and concrete details.\"",
+      "lookFor": "A clear introduction and a preview that matches the headings (such as Who the Wrights were, Getting ready, December 17, 1903); a fitting graphic (a table of the four flights' times or distances, or a timeline); facts chosen for each heading; a definition of wing warping; and concrete details (a homemade wind tunnel, soft sand, 120 feet).",
+      "ifNotYet": "Revisit g8-w04-l03. Cut the notes into strips, sort them under headings, and write one section at a time. Then redo this standard's items on a new day.",
+      "standards": ["WHST.6-8.2.a", "WHST.6-8.2.b"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g8-w04-l03"]
+    },
+    {
+      "id": "g8-w04-check-22",
+      "prompt": "Your child runs this test with you: two ice cubes of the same size on two plates, a teaspoon of salt sprinkled on one, and a timer. They check every 5 minutes and record which cube is smaller. Say: \"Write the procedure and the results for a lab report, with varied transitions and precise science words.\"",
+      "lookFor": "Varied transitions that show order, purpose, cause and contrast; exact amounts and sizes; and subject words used correctly (dissolve, freezing point, solution, sample, trial), with results reported as observations at each 5-minute check.",
+      "ifNotYet": "Revisit g8-w04-l04. Write the procedure as numbered commands first, then join them with transitions. Then redo this standard's items on a new day.",
+      "standards": ["WHST.6-8.2.c", "WHST.6-8.2.d"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g8-w04-l04"]
+    },
+    {
+      "id": "g8-w04-check-23",
+      "prompt": "Using the salt and ice test, say: \"Write the conclusion of your lab report in a formal style and an objective tone. Say what your data shows and what it doesn't.\"",
+      "lookFor": "A formal, objective conclusion with no feelings or slang, such as \"In this test, the ice cube with salt melted faster than the cube without salt, which supports the idea that salt lowers the freezing point of water.\", and a limit stated (one trial, one kind of salt, room temperature only).",
+      "ifNotYet": "Revisit g8-w04-l04. Use the frame 'The test showed ___. It did not test ___.' Then redo this standard's items on a new day.",
+      "standards": ["WHST.6-8.2.e", "WHST.6-8.2.f"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g8-w04-l04"]
+    },
+    {
+      "id": "g8-w04-check-24",
+      "prompt": "Say: \"Choose a reader for your Wright brothers explanation from item 21, such as a younger cousin or a museum visitor. Revise it for that reader after my feedback, then type it with a heading and a table and save or print it.\"",
+      "lookFor": "Changes in development, organization and style that fit the chosen reader; revisions tied to feedback about purpose and audience; and a typed, saved or printed piece with a heading and a table placed where it helps.",
+      "ifNotYet": "Revisit g8-w04-l05. Say the task, purpose and audience aloud before revising, and give one comment at a time. Then redo this standard's items on a new day.",
+      "standards": ["WHST.6-8.4", "WHST.6-8.5", "WHST.6-8.6"],
+      "milestone": "Secure: 2 of 2 items for this standard done with only the help the standard expects. Developing: 1 of 2, or both with a lot of help. Not yet: 0 of 2.",
+      "lessons": ["g8-w04-l05"]
+    },
+    {
+      "id": "g8-w04-check-25",
+      "prompt": "Hand back the research project from item 15. Say: \"Show me your search terms, your source chart and your Works Cited list. Point to one fact you checked against a second source, and one place you paraphrased a conclusion.\"",
+      "lookFor": "A sharper search after a vague one; reasons on the source chart for each rating; at least one fact checked against another source; a paraphrased conclusion with a citation; and correct entries in alphabetical order.",
+      "ifNotYet": "Revisit g8-w04-l06. Judge one source at a time with the five questions on the source chart. Then redo this standard's items on a new day.",
+      "standards": ["WHST.6-8.7", "WHST.6-8.8"],
+      "milestone": "Secure: 2 of 2 items for this standard done with only the help the standard expects. Developing: 1 of 2, or both with a lot of help. Not yet: 0 of 2.",
+      "lessons": ["g8-w04-l06"]
+    },
+    {
+      "id": "g8-w04-check-26",
+      "prompt": "Give your child a short newspaper or magazine article on a science or history topic. Say: \"Do a 10-minute quick write that uses two pieces of evidence from the article. Then add one longer piece about this article to your writing calendar, with days for drafting and revising.\"",
+      "lookFor": "A quick write finished in one sitting that draws two specific pieces of evidence from the article and explains them; and a longer piece planned over several days with a task, purpose and audience and time to revise.",
+      "ifNotYet": "Revisit g8-w04-l07. Start the quick write with the frame 'The article says ___. This shows ___.' Then redo this standard's items on a new day.",
+      "standards": ["WHST.6-8.9", "WHST.6-8.10"],
+      "milestone": "Secure: 2 of 2 items for this standard done with only the help the standard expects. Developing: 1 of 2, or both with a lot of help. Not yet: 0 of 2.",
+      "lessons": ["g8-w04-l07"]
+    },
+    {
+      "id": "g8-w04-check-m1",
+      "prompt": "Show the Alaska sources from item 3. Say: \"Before you use any source in your argument, judge it. Then write one paragraph that supports your claim with data from only the credible sources, with in-text citations, and a Works Cited entry for the archive's page, called 'Alaska by the Numbers'.\"",
+      "lookFor": "The anonymous post judged not credible and left out; data from the fact card and Source 1 used with reasoning and in-text citations, such as (Strand); and the entry Strand, Paul. \"Alaska by the Numbers.\" Northland State Archives, 2024. Watch for: does your child judge sources before choosing evidence?",
+      "ifNotYet": "Revisit g8-w04-l01 and g8-w04-l06. Fill in the source chart before writing any argument, and use only sources rated 4 or 5.",
+      "standards": ["WHST.6-8.1.b", "WHST.6-8.8"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g8-w04-l01", "g8-w04-l06"]
+    },
+    {
+      "id": "g8-w04-check-m2",
+      "prompt": "Using the Rachel Carson text from item 17, say: \"Explain, with evidence from the text, how DDT harmed bald eagles. Use precise science words, and define any word a reader might not know.\"",
+      "lookFor": "Evidence drawn from the text (pesticides could build up in animals that ate poisoned insects; eagles' eggs were weakened by DDT; eagle numbers recovered after the 1972 ban) and precise words used and defined, such as pesticide (a chemical used to kill pests). Watch for: does your child stay within what the text says, and not add claims it doesn't support?",
+      "ifNotYet": "Revisit g8-w04-l04 and g8-w04-l07. Highlight the evidence first, then write one sentence per highlight using a precise word.",
+      "standards": ["WHST.6-8.2.d", "WHST.6-8.9"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g8-w04-l04", "g8-w04-l07"]
+    }
+  ]
+}

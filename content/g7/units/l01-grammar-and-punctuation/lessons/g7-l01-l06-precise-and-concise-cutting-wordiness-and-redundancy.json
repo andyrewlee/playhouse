@@ -1,0 +1,140 @@
+{
+  "id": "g7-l01-l06",
+  "order": 6,
+  "title": "Precise and concise: cutting wordiness and redundancy",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.7.3.a"],
+  "objective": "Your child chooses language that expresses ideas precisely and concisely. They recognize and cut redundancy (each and every, return back), filler phrases (due to the fact that, in order to), empty words (basically, really), weak openers (There are many students who...) and buried verbs (made a decision for decided), and they replace vague words with exact nouns, verbs and numbers. An original article about the Mars Climate Orbiter, lost in 1999 because two teams used different units, shows why one precise word can matter.",
+  "objectiveChild": "I can cut words that add nothing and choose exact words so my writing is precise and concise.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Sugar",
+    "A teaspoon",
+    "A tablespoon",
+    "A 1-cup measure",
+    "The article The Mission Lost to a Mix-Up of Units, copied or printed",
+    "Index cards",
+    "A marker",
+    "Five sheets of paper labeled Redundancy, Filler phrase, Empty word, Weak opener and Buried verb",
+    "Lined paper",
+    "A pencil",
+    "A red pencil",
+    "A highlighter",
+    "Coins or buttons"
+  ],
+  "vocabulary": [
+    {"word": "concise", "meaning": "Saying an idea in as few words as it needs, with nothing wasted."},
+    {"word": "precise", "meaning": "Exact: using the specific word, number or unit that says what you mean, such as 57 kilometers instead of very low."},
+    {"word": "wordiness", "meaning": "Using more words than an idea needs, such as due to the fact that instead of because."},
+    {"word": "redundancy", "meaning": "Saying the same thing twice, as in return back or red in color."},
+    {"word": "filler phrase", "meaning": "A long phrase that can be replaced by one or two words, such as in order to (to) or at this point in time (now)."},
+    {"word": "buried verb", "meaning": "An action hidden inside a noun, as in made a decision. Digging out the verb (decided) makes the sentence tighter."}
+  ],
+  "prerequisites": ["g7-l01-l02", "g7-l01-l05"],
+  "checks": [
+    {
+      "id": "g7-l01-l06-c1",
+      "prompt": "Write: 'The final outcome of the meeting was that each and every student will return back to class at 1 p.m. in the afternoon.' Ask your child to find every redundancy and rewrite the sentence.",
+      "lookFor": "Four redundancies: final outcome, each and every, return back, p.m. in the afternoon. A revision such as The meeting decided that every student will return to class at 1 p.m.",
+      "ifNotYet": "Play Word budget for a few days with two sentences a day, naming each cut word and why it could go.",
+      "standards": ["L.7.3.a"],
+      "milestone": "Secure: at least three redundancies found and a correct concise rewrite."
+    },
+    {
+      "id": "g7-l01-l06-c2",
+      "prompt": "Write: 'Due to the fact that the bus was late, we made the decision to walk in order to get there on time.' Ask your child to make it concise and name each kind of wordiness they cut.",
+      "lookFor": "Because the bus was late, we decided to walk to get there on time. Filler phrases (due to the fact that, in order to) and a buried verb (made the decision).",
+      "ifNotYet": "For a few days, your child picks one sentence a day from their own writing or a flyer and checks it against the five kinds of wordiness on the fix-it chart.",
+      "standards": ["L.7.3.a"],
+      "milestone": "Secure: a concise version with every fact kept and two kinds of wordiness named."
+    },
+    {
+      "id": "g7-l01-l06-c3",
+      "prompt": "Say: 'Rewrite this to be precise: Some people did stuff to help the park, and it was really good.' Then ask: 'Which words did you replace, and what question does each new word answer?'",
+      "lookFor": "A sentence with exact nouns, verbs and numbers, such as Twelve neighbors planted 30 trees and cleared trash from the pond, and the park looks cleaner. Your child names the vague words (some people, did stuff, really good) and the questions answered (who, how many, what exactly).",
+      "ifNotYet": "Play Vague detector for a few days with one short paragraph a day.",
+      "standards": ["L.7.3.a"],
+      "milestone": "Secure: every vague word replaced with an exact one."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-l01-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Precise and concise: cutting wordiness and redundancy",
+        "instructions_parent": "Your child rewrites each sentence in 1 to 8 and 10 to be concise and precise. Read The Mission Lost to a Mix-Up of Units together before 9.",
+        "items": [
+          {"type": "problem", "text": "Arjun's lunch box is square in shape and blue in color.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "In the event that it rains, the picnic will be moved indoors.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "There are three reasons that explain why I like soccer.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Dr. Ito conducted an investigation of the pond water samples.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "It is important to note that the library is basically really quiet.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Please repeat that again.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Make it precise: Oskar's dog was big and made a noise.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Make it precise: Zainab and I got a lot of stuff at the store for the party.", "answer": "lines", "lines": 1},
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Find two places where The Mission Lost to a Mix-Up of Units uses an exact number or term instead of a vague word. Explain why each one matters.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Rewrite to be concise: \"Due to the fact that I had the ability to swim, I made the decision to join the team in order to get better at it.\"", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Concise means no wasted words. Precise means the exact word.", "show": {"text": "Wordy: Due to the fact that it was raining outside, we made the decision to return back home. Concise: Because it was raining, we decided to go home."}},
+      {
+        "type": "choose",
+        "say": "Which phrase is redundant, saying the same thing twice?",
+        "options": [{"text": "a small gift"}, {"text": "a free gift"}, {"text": "a birthday gift"}],
+        "answer": 1,
+        "hints": ["Which describing word tells you something a gift always is?", "Do you ever pay for a gift? Which word is already part of the meaning of gift?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the most concise way to say due to the fact that?",
+        "options": [{"text": "owing to the fact that"}, {"text": "for the reason that"}, {"text": "because"}],
+        "answer": 2,
+        "hints": ["All three mean the same thing. Count the words in each.", "One choice is a single word."]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the sentences. Concise or wordy?",
+        "bins": [{"text": "Concise"}, {"text": "Wordy"}],
+        "items": [
+          {"text": "We decided to leave.", "bin": 0},
+          {"text": "We made the decision to leave.", "bin": 1},
+          {"text": "Many students walk to school.", "bin": 0},
+          {"text": "There are many students who walk to school.", "bin": 1},
+          {"text": "The meeting is at 8 a.m.", "bin": 0},
+          {"text": "The meeting is at 8 a.m. in the morning.", "bin": 1}
+        ],
+        "hints": ["Compare the sentences in pairs. Which one says the same thing in fewer words?", "Look for a hidden verb, a slow there are opener and a phrase that repeats what a.m. already means."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is the most precise?",
+        "options": [{"text": "The storm did a lot of damage to stuff."}, {"text": "The storm was really bad and things got wrecked."}, {"text": "The storm knocked down 14 trees and two power lines."}],
+        "answer": 2,
+        "hints": ["Which sentence answers the questions how many and what exactly?", "Words such as stuff, things and a lot are vague. Which choice has none of them?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which revision cuts the wordiness without losing meaning? In order to finish the project, we basically worked really hard each and every day.",
+        "options": [{"text": "To finish the project, we worked hard every day."}, {"text": "We worked."}, {"text": "In order to finish, we basically worked each and every day hard."}],
+        "answer": 0,
+        "hints": ["Which choice lost an important fact? Which still has the wordy parts?", "Find the choice that keeps the project and every day but cuts in order, basically, really and each and."]
+      },
+      {
+        "type": "choose",
+        "say": "In the orbiter article, two teams used different units. Which sentence is most precise?",
+        "options": [{"text": "The thrust was recorded in some kind of unit."}, {"text": "The thrust was recorded in pound-force seconds."}, {"text": "The thrust was recorded in a certain way."}],
+        "answer": 1,
+        "hints": ["Which choice tells the reader exactly which unit?", "Some kind of and a certain way are vague. Which choice names the unit?"]
+      },
+      {"type": "done", "say": "You cut words that added nothing and chose exact words instead of vague ones.", "offscreen": "Find a sentence on a sign, a box or a flyer that could lose three words. Rewrite it, and check that nothing important was lost."}
+    ]
+  }
+}

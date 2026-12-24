@@ -1,0 +1,117 @@
+{
+  "id": "g3-h04-l04",
+  "order": 4,
+  "title": "From problem to plan",
+  "strand": "history",
+  "domain": "Civics",
+  "standards": ["D2.Civ.13.3-5"],
+  "objective": "Your child explains how a public problem becomes a rule or plan, from noticing it to checking whether it worked, and drafts a proposal for a real problem nearby.",
+  "objectiveChild": "I can explain how people turn a public problem into a plan, and make a plan of my own.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "6 index cards",
+    "6 sheets of scrap paper to scrunch into snowballs",
+    "12 slips of paper",
+    "6 dry beans for each player",
+    "Paper, a pencil and an envelope",
+    "The time and place of a local meeting, and an address to write to"
+  ],
+  "vocabulary": [
+    { "word": "public", "meaning": "For everyone, or touching many people." },
+    { "word": "policy", "meaning": "A rule or plan that a group makes to deal with a problem." },
+    { "word": "propose", "meaning": "To offer a plan for others to think about." },
+    { "word": "evidence", "meaning": "Facts that help to show something is true." }
+  ],
+  "prerequisites": ["g3-h04-l03"],
+  "checks": [
+    {
+      "id": "g3-h04-l04-c1",
+      "prompt": "Say: 'People keep tripping on a broken sidewalk. Tell me how that problem could turn into a plan, step by step.'",
+      "lookFor": "Notice and get evidence, find out whose job it is, think of fixes, propose one, the council or office decides, then check that it worked.",
+      "ifNotYet": "Put the six step cards in order with the snowball story, then with one small problem at home.",
+      "standards": ["D2.Civ.13.3-5"],
+      "milestone": "Explains how people turn a public problem into a rule or plan."
+    },
+    {
+      "id": "g3-h04-l04-c2",
+      "prompt": "Ask your child to show you their plan. Say: 'Who might worry about this, and what would you tell them?'",
+      "lookFor": "Names a real concern, such as cost or noise, and gives an answer or changes the plan to meet it.",
+      "ifNotYet": "Play Pass It! and ask one friendly, hard question each time. Then come back to the plan.",
+      "standards": ["D2.Civ.13.3-5"],
+      "milestone": "Explains how people turn a public problem into a rule or plan."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-h04-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "From problem to plan",
+        "instructions_parent": "Put the cards and the passage away first. In 6, each fix needs a good point and a problem. In 7, look for a sensible order of steps.",
+        "items": [
+          { "type": "problem", "text": "What makes a problem **public**? Give an example.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What is a policy?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What was the old rule in Severance really meant to stop?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "List three things Dane did before the board voted.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Why is it a good idea to think about who might not like your plan?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A park has only one trash can, and litter blows around. Think of two different fixes. Name one good thing and one problem for each.", "answer": "lines", "lines": 5 },
+          { "type": "problem", "text": "The town puts in a new bike rack, and nobody uses it. What might have gone wrong? What should the town do now?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "\"I'm only a kid, so I can't change anything.\" What would you say to this person?", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "A problem can turn into a plan, and a plan can turn into a rule. Let's follow the steps.", "show": [{ "text": "notice" }, { "text": "find out" }, { "text": "propose" }, { "text": "decide" }, { "text": "watch" }] },
+      {
+        "type": "sort",
+        "say": "Is it a private problem or a public problem?",
+        "bins": [{ "text": "Private" }, { "text": "Public" }],
+        "items": [
+          { "text": "my shoelace broke", "bin": 0 },
+          { "text": "the bus stop floods", "bin": 1 },
+          { "text": "I can't find my hat", "bin": 0 },
+          { "text": "there's no safe place to cross the road", "bin": 1 }
+        ],
+        "hints": ["How many people does it touch?", "Could one family fix it by themselves?"]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps in order.",
+        "items": [{ "text": "Notice a problem" }, { "text": "Find out whose job it is" }, { "text": "Propose a plan to them" }, { "text": "They vote on it" }, { "text": "Check whether it worked" }],
+        "hints": ["Before you ask for something, whom do you have to find?", "You can only check a plan after it has started."]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is a proposal, and not only a complaint?",
+        "options": [{ "text": "This park is awful" }, { "text": "Somebody should do something" }, { "text": "Please add two trash cans by the gate, where most litter is" }],
+        "answer": 2,
+        "hints": ["Which one says exactly what to do?", "Which one could a town board vote on?"]
+      },
+      {
+        "type": "choose",
+        "say": "The board asked Dane about safety. Why was that a good moment for him?",
+        "options": [{ "text": "He had thought about it and had an answer ready" }, { "text": "He could go home early" }, { "text": "It meant they had said no" }],
+        "answer": 0,
+        "hints": ["What did he say about rocks and windows?", "Is a question the same as a no?"]
+      },
+      {
+        "type": "choose",
+        "say": "A town puts in a speed bump. Cars slow down, but now the ambulance is slow too. What should the town do?",
+        "options": [{ "text": "Pretend it isn't happening" }, { "text": "Look at the plan again and improve it" }, { "text": "Never fix anything again" }],
+        "answer": 1,
+        "hints": ["Which is the last step on the cards?", "A plan can solve one problem and make a new one."]
+      },
+      {
+        "type": "choose",
+        "say": "You want the town pool to open earlier. What should you find out first?",
+        "options": [{ "text": "What color the pool is" }, { "text": "Who will agree with you no matter what" }, { "text": "Who decides the hours, and why they are what they are" }],
+        "answer": 2,
+        "hints": ["Whose job is it?", "There may be a reason for the rule. What if you knew it?"]
+      },
+      { "type": "done", "say": "You know how a problem can become a plan.", "offscreen": "Tell someone about one thing near you that you would like to fix. Ask them if it bothers them too." }
+    ]
+  }
+}

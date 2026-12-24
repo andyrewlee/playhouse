@@ -1,0 +1,163 @@
+{
+  "id": "g5-w03-l03",
+  "order": 3,
+  "title": "Comparing characters with evidence",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.5.9.a"],
+  "objective": "Your child writes about literature using evidence from the text. They gather specific details about two characters (and then two events) in a story, sort them into how the two are alike and how they are different, and write a compare-and-contrast paragraph with a clear claim, quotations and specific details from the story, and an explanation of what each detail shows.",
+  "objectiveChild": "I can compare two characters or two events in a story and back up what I say with specific details and quotations from the text.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The story The Bridge Contest in this lesson, copied or printed in large type",
+    "A ruler",
+    "A bottle of glue or a glue stick",
+    "Two highlighters in different colors",
+    "A large sheet of paper for a comparison chart",
+    "Sticky notes",
+    "Lined paper",
+    "A pencil",
+    "A story or chapter book your child has read recently"
+  ],
+  "vocabulary": [
+    {"word": "compare", "meaning": "To show how two things are alike."},
+    {"word": "contrast", "meaning": "To show how two things are different."},
+    {"word": "evidence", "meaning": "Details, words or events from the text that show your idea is true."},
+    {"word": "specific detail", "meaning": "An exact fact from the story, such as what a character said or did, not a general idea."},
+    {"word": "quotation", "meaning": "The author's exact words, copied inside quotation marks."},
+    {"word": "claim", "meaning": "The main point your paragraph sets out to show."},
+    {"word": "trait", "meaning": "A word for what a character is like, such as careful, bold or patient."}
+  ],
+  "prerequisites": ["g5-w03-l02", "g5-r01-l02"],
+  "checks": [
+    {
+      "id": "g5-w03-l03-c1",
+      "prompt": "Say: 'Tell me one way Tess and Omar are different and one way they are alike. For each, give a specific detail from the story and explain what it shows.'",
+      "lookFor": "A difference such as 'Tess plans before she builds, but Omar builds to find out' with details such as her ruler and graph paper and his flat bridge built by dinner; a likeness such as 'both want a strong bridge' or 'both learn from each other', with a detail such as Tess picking up the broken piece or Omar testing her triangle design; and an explanation after each detail.",
+      "ifNotYet": "Make a two-column chart, Tess and Omar. Ask 'What does Tess do on the first afternoon? What does Omar do?' Write one detail in each column, then ask 'So how are they different?'",
+      "standards": ["W.5.9.a"],
+      "milestone": "Names a likeness and a difference between two characters, each backed by a specific detail from the text."
+    },
+    {
+      "id": "g5-w03-l03-c2",
+      "prompt": "Say: 'Write a paragraph that compares and contrasts the first test of Omar's bridge with the test on contest day. Use at least two specific details from the story, with at least one exact quotation, and explain what the difference shows.'",
+      "lookFor": "A claim sentence about the two events (such as 'The two tests show how much the cousins learned'); specific details such as the soup can and the snap after seconds versus 312 pennies; at least one quotation such as 'Now I know flat bridges are weak'; a likeness (both bridges broke, both times Omar stayed cheerful); and an explanation that the second bridge was stronger because of the triangles and teamwork.",
+      "ifNotYet": "Fill in a chart with three rows, What happened, How it ended and How the characters felt, for each test. Write the claim together, then let your child write one sentence from each row.",
+      "standards": ["W.5.9.a"],
+      "milestone": "Writes a compare-and-contrast paragraph about two events using specific details and a quotation from the text."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-w03-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Comparing characters with evidence",
+        "instructions_parent": "Problems 1 to 7 use The Bridge Contest, printed above. For problem 8 your child needs a book they have read recently, and writes the chart and paragraph on lined paper.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Mei wrote two sentences about the cousins. Is each a compare (alike) or a contrast (different)? (a) Both cousins want to win. (b) Tess draws first, but Omar builds first.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Darius says Omar stays cheerful even when things go wrong. Find a specific detail that proves Darius right.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Find a specific detail that shows Tess is not completely sure of herself.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What does Tess do right after she frowns at the broken sticks? What might that show?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write one claim, evidence and explanation sentence set about how Tess and Omar work together on day 2.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Compare the first test with the contest-day test: write one way they are alike and one way they are different, with a detail for each.", "answer": "lines", "lines": 3},
+          {"type": "write", "text": "Write a compare-and-contrast paragraph about the two tests, with a claim, at least two specific details, at least one quotation and an explanation for each detail.", "lines": 6},
+          {"type": "oral", "text": "Choose two characters from a book your child has read recently. Make a Tess, Both, Omar style chart for them, then write a compare-and-contrast paragraph with at least two specific details from the book."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read The Bridge Contest together before this game. Your child finds details that show each character's traits, sorts details into Tess, Omar or both, picks a claim for a comparison paragraph, matches evidence to a claim, picks the best explanation of a quotation and orders the parts of a compare-and-contrast paragraph.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "When you compare two characters, say how they are alike and how they are different, and prove each point with specific details from the story.",
+        "show": {"text": "Alike. Different. Prove it with the text."}
+      },
+      {
+        "type": "choose",
+        "say": "Which detail from the story best shows that Tess is careful?",
+        "options": [{"text": "Tess and her cousin Omar were a team."}, {"text": "They came in second."}, {"text": "She drew a bridge from the side, then from the top, then from the side again, erasing until the paper was thin."}],
+        "answer": 2,
+        "hints": [
+          "A careful person checks and rechecks. Which detail shows Tess doing something over and over to get it right?",
+          "One detail is about the team and one is about the result. Which one shows how Tess works?"
+        ],
+        "praise": "Yes! Drawing and erasing until the paper is thin is a specific detail that proves she is careful."
+      },
+      {
+        "type": "sort",
+        "say": "Does each detail describe Tess, Omar or both cousins?",
+        "bins": [{"text": "Tess"}, {"text": "Omar"}, {"text": "Both"}],
+        "items": [
+          {"text": "Sat with a ruler, graph paper and three sharpened pencils", "bin": 0},
+          {"text": "Built a long, flat bridge by dinner", "bin": 1},
+          {"text": "Wanted to build a strong bridge for the contest", "bin": 2},
+          {"text": "Laughed when the first bridge snapped", "bin": 1},
+          {"text": "Measured and marked every stick", "bin": 0},
+          {"text": "Talked about what to do next year", "bin": 2}
+        ],
+        "hints": [
+          "Who plans with paper and rulers? Who jumps in and tests? Which details fit the whole team?",
+          "Think about the very end of the story. Who talks about next year?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is the best claim for a paragraph comparing Tess and Omar?",
+        "options": [{"text": "Tess and Omar are cousins in a story."}, {"text": "Tess plans carefully and Omar learns by testing, but by the end each one has learned to work a little like the other."}, {"text": "The bridge held 312 pennies."}],
+        "answer": 1,
+        "hints": [
+          "A claim makes a point that the paragraph will prove. Which sentence says how they are alike and different?",
+          "One sentence is a plain fact about who they are, and one is a single detail. Which one gives the reader something to prove?"
+        ],
+        "praise": "Right. It names a difference and a change, so every detail in the paragraph can support it."
+      },
+      {
+        "type": "choose",
+        "say": "The claim is: Omar learns from mistakes. Which quotation is the strongest evidence?",
+        "options": [{"text": "\"Okay! Now I know flat bridges are weak.\""}, {"text": "\"We need a plan.\""}, {"text": "\"I read that triangles keep their shape when you push on them.\""}],
+        "answer": 0,
+        "hints": [
+          "Who says each line? The evidence has to be about Omar.",
+          "Two lines are Tess's words. Which line shows Omar turning a broken bridge into something he learned?"
+        ],
+        "praise": "Yes. His own words show he turned a failure into a lesson."
+      },
+      {
+        "type": "choose",
+        "say": "A writer quotes: Tess was already reaching for her graph paper. Which explanation shows what the detail means?",
+        "options": [{"text": "This shows Tess has graph paper."}, {"text": "This is the last sentence of the story."}, {"text": "This shows that Tess is still a planner, but now she plans to test and break bridges, which is what Omar taught her."}],
+        "answer": 2,
+        "hints": [
+          "A good explanation says what the detail shows about the character, not just what it says.",
+          "Two choices just repeat the detail or say where it is. Which one connects it to how Tess changed?"
+        ],
+        "praise": "Right. The explanation does the thinking: it shows how the detail proves the claim."
+      },
+      {
+        "type": "order",
+        "say": "Put the parts of a compare-and-contrast paragraph in order.",
+        "items": [
+          {"text": "A claim that says how the two are alike and different"},
+          {"text": "A difference, with a specific detail or quotation"},
+          {"text": "An explanation of what that detail shows"},
+          {"text": "A likeness, with a detail and its explanation"},
+          {"text": "A closing sentence that sums up the comparison"}
+        ],
+        "hints": [
+          "What tells the reader the point of the whole paragraph?",
+          "Each piece of evidence is followed by an explanation. What goes at the very end?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You compared two characters and proved every point with the text!",
+        "offscreen": "Pick two characters from a book or show you know and tell a grown-up one way they are alike and one way they are different, with proof."
+      }
+    ]
+  }
+}

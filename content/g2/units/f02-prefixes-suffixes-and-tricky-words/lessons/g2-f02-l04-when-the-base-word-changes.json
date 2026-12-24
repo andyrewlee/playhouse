@@ -1,0 +1,129 @@
+{
+  "id": "g2-f02-l04",
+  "order": 4,
+  "title": "When the base word changes",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.2.3.d"],
+  "objective": "Your child decodes words where the base word's spelling changes before a suffix: a doubled last letter (hopping, bigger, runner), a dropped silent e (hoping, baked, rider) and y changed to i (cried, babies, happily). Your child uses the change as a clue to find the base word, so hopping is read from hop and hoping from hope.",
+  "objectiveChild": "I can find the base word in words like hopping, hoping and cried.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A note in big print: Our bunny was hoping all over the yard. I am hopping for snow tomorrow.",
+    "15 small paper squares for letter tiles: h, o, p, p, e, b, a, k, c, r, y, i, -ing, -ed, -es",
+    "16 changed-word cards: running, hoping, hopping, baked, cried, babies, happily, bigger, rider, sitting, tapped, taped, smiling, tried, hopped, hoped",
+    "A sheet of paper with a track of 15 boxes drawn on it",
+    "A small toy or coin for each player",
+    "Two sheets of paper and a marker",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "base word", "meaning": "The word inside a longer word before a suffix is added. Hop is the base word in hopping."},
+    {"word": "double", "meaning": "To write the same letter twice. Hop doubles its p to make hopping."},
+    {"word": "drop the e", "meaning": "To take off a silent e before adding a suffix. Bake drops its e to make baking."}
+  ],
+  "prerequisites": ["g2-f02-l03"],
+  "checks": [
+    {
+      "id": "g2-f02-l04-c1",
+      "prompt": "Write in a column: running, baked, cried, bigger, riding, babies. 'Read these words to me. What is the base word in each?'",
+      "lookFor": "Reads 6 of 6 and names run, bake, cry, big, ride and baby.",
+      "ifNotYet": "Write the base word above each long word and draw a line to the part that changed. Your child reads the base word, then the long word. Practice three words a day for about a week.",
+      "standards": ["RF.2.3.d"],
+      "milestone": "Secure: 6 of 6 read, with at least 5 base words named."
+    },
+    {
+      "id": "g2-f02-l04-c2",
+      "prompt": "Write: hopping, hoping, tapped, taped. 'Read these words to me. How do you know which is which?'",
+      "lookFor": "Reads all four correctly and explains that the double letter means a short vowel (hop, tap), and the single letter means the base word had a silent e (hope, tape).",
+      "ifNotYet": "Build each word from its base word card in front of your child: hop plus p plus -ing, hope minus e plus -ing. Read the pairs side by side for a few days.",
+      "standards": ["RF.2.3.d"],
+      "milestone": "Secure: all four read correctly with the reason."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-f02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "When the base word changes",
+        "instructions_parent": "Your child reads each word aloud and writes or says its base word, like sit for sitting. For 5 to 8, read the start of the line aloud; your child reads only the word in bold. For 9 and 10 they read the sentence aloud and name the base words of the changed words.",
+        "items": [
+          {"type": "problem", "text": "sitting", "big": true, "answer": "none"},
+          {"type": "problem", "text": "baked", "big": true, "answer": "none"},
+          {"type": "problem", "text": "cried", "big": true, "answer": "none"},
+          {"type": "problem", "text": "runner", "big": true, "answer": "none"},
+          {"type": "problem", "text": "Ingrid's wish for snow: **hoping**", "big": true, "answer": "none"},
+          {"type": "problem", "text": "Yusuf's frog in the grass: **hopping**", "big": true, "answer": "none"},
+          {"type": "problem", "text": "In the hospital nursery: **babies**", "big": true, "answer": "none"},
+          {"type": "problem", "text": "Yusuf's tallest block tower: **biggest**", "big": true, "answer": "none"},
+          {"type": "oral", "text": "Ingrid was smiling at the bike rider.", "big": true},
+          {"type": "oral", "text": "The baby tried to stop crying, then happily napped.", "big": true}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Hop and hope can both take -ing. Hop doubles its p: hopping. Hope drops its e: hoping. The spelling is a clue to the base word.", "show": [{"text": "hop"}, {"text": "hopping"}, {"text": "hope"}, {"text": "hoping"}]},
+      {
+        "type": "choose",
+        "say": "What is the base word in hopping?",
+        "options": [{"text": "hop"}, {"text": "hope"}, {"text": "hopp"}],
+        "answer": 0,
+        "hints": ["Hopping has two p letters. Take one away with the -ing.", "Is the o long or short in hopping? Which base word has a short o?"]
+      },
+      {
+        "type": "choose",
+        "say": "What is the base word in baking?",
+        "options": [{"text": "bak"}, {"text": "bake"}, {"text": "back"}],
+        "answer": 1,
+        "hints": ["The a in baking says its name. Which base word has a long a?", "Bake dropped a letter before -ing. Which letter?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word says hoping?",
+        "options": [{"text": "hopping"}, {"text": "hopped"}, {"text": "hoping"}],
+        "answer": 2,
+        "hints": ["Hoping comes from hope, with a long o. Does it have one p or two?", "One p means the base word had a silent e. Find the word with one p and -ing."]
+      },
+      {
+        "type": "sort",
+        "say": "Read each word. How did the base word change?",
+        "bins": [{"text": "doubled the last letter"}, {"text": "dropped the e"}, {"text": "changed y to i"}],
+        "items": [
+          {"text": "running", "bin": 0},
+          {"text": "riding", "bin": 1},
+          {"text": "cried", "bin": 2},
+          {"text": "bigger", "bin": 0},
+          {"text": "baked", "bin": 1},
+          {"text": "babies", "bin": 2}
+        ],
+        "hints": ["Find the base word first: run, ride, cry, big, bake, baby.", "Now look at the long word. Is a letter doubled, is the e gone, or is there an i where the y was?"]
+      },
+      {
+        "type": "choose",
+        "say": "What is the base word in happily?",
+        "options": [{"text": "happ"}, {"text": "hap"}, {"text": "happy"}],
+        "answer": 2,
+        "hints": ["Cover the suffix -ly. What is left?", "When a word ends with i before a suffix, the base word may end with y."]
+      },
+      {
+        "type": "build-word",
+        "say": "Spell sitting. Spell the base word sit, double the t, then add -ing.",
+        "word": "sitting",
+        "letters": ["s", "i", "t", "t", "i", "n", "g", "e"],
+        "hints": ["First spell sit: s, i, t.", "Add one more t, then i, n, g."]
+      },
+      {
+        "type": "choose",
+        "say": "Read each sentence. Which one is spelled the right way?",
+        "options": [{"text": "Mom is bakeing a cake."}, {"text": "Mom is baking a cake."}, {"text": "Mom is bakking a cake."}],
+        "answer": 1,
+        "hints": ["Bake ends with a silent e. What happens to it before -ing?", "Bake has a long a, so the k is not doubled."]
+      },
+      {"type": "done", "say": "You can find the base word even when it changes! Now let's play away from the screen.", "offscreen": "Change it: take the base word card hop. Your child writes hopping and hopped, then takes hope and writes hoping and hoped, and reads all four."}
+    ]
+  }
+}

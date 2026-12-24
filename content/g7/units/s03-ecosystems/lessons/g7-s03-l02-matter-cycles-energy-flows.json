@@ -1,0 +1,134 @@
+{
+  "id": "g7-s03-l02",
+  "order": 2,
+  "title": "Matter cycles, energy flows",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-LS2-3"],
+  "objective": "Your child models energy with water poured up a food chain and matter with beans moved around an ecosystem. They explain that atoms are used again and again, while energy comes in as light, passes through and leaves as heat.",
+  "objectiveChild": "I can build a model that shows how matter goes around an ecosystem and energy goes through it.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A liter of water, a measuring jug, four clear containers and a bucket",
+    "Five sheets of paper",
+    "About 60 dry beans, 6 cups and a die",
+    "Paper and two colors of pencil"
+  ],
+  "vocabulary": [
+    { "word": "ecosystem", "meaning": "All the living things in a place, together with the water, air, soil and light they depend on." },
+    { "word": "decomposer", "meaning": "A living thing, such as a fungus, that breaks down dead matter and waste and puts the atoms back into use." },
+    { "word": "consumer", "meaning": "A living thing that gets its food by eating others." },
+    { "word": "food chain", "meaning": "Who eats whom, in a line, starting with something that makes its own food." },
+    { "word": "matter", "meaning": "The stuff things are made of: atoms." }
+  ],
+  "prerequisites": ["g7-s03-l01", "g7-m02-l01"],
+  "checks": [
+    {
+      "id": "g7-s03-l02-c1",
+      "prompt": "Say: 'Draw me a forest with a tree, a deer, a wolf and some mushrooms. Show me where the carbon goes and where the energy goes.'",
+      "lookFor": "Carbon arrows loop: air to tree, deer, wolf, mushrooms and back to air, with breathing from all of them. Energy comes in from the sun, passes along and leaves each one as heat. No energy arrow goes back to the tree.",
+      "ifNotYet": "Lay the ring of papers out again. Move one bean and say its story, then pour a little water into HEAT for each living thing it passes through.",
+      "standards": ["MS-LS2-3"],
+      "milestone": "Models how matter cycles and energy flows in an ecosystem."
+    },
+    {
+      "id": "g7-s03-l02-c2",
+      "prompt": "Say: 'A closed glass jar with plants, soil and worms lives for years in a window. Nothing goes in. Is that true, that nothing goes in?'",
+      "lookFor": "No matter goes in, because the atoms go around inside. But light goes in and heat goes out, and it couldn't live without that.",
+      "ifNotYet": "Ask 'What would happen in a closet?' Then go through the jar one part at a time: who makes oxygen, who uses it, who breaks down dead leaves.",
+      "standards": ["MS-LS2-3"],
+      "milestone": "Models how matter cycles and energy flows in an ecosystem."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-s03-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Matter cycles, energy flows",
+        "instructions_parent": "Put away the ring and the notes. In 5, follow each kind of arrow from start to finish and ask your child to explain its path.",
+        "items": [
+          { "type": "problem", "text": "What do decomposers do? Name two.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Grass in a meadow stores 40,000 units of energy. About how much gets stored in the insects that eat it, and then in the birds that eat those insects? Use the one-tenth rule.", "answer": "space", "space": 0.9 },
+          { "type": "problem", "text": "Where did most of the rest go?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "We started with 12 beans and ended with 12. What does that model about matter?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a model of a pond with the sun, algae, a small fish, a heron and bacteria. Show matter and energy with two different arrows.", "answer": "space", "space": 2.5 },
+          { "type": "problem", "text": "A sealed glass jar with moss, soil and tiny insects can stay alive for years on a windowsill, but not in a closet. Explain why, using matter and energy.", "answer": "lines", "lines": 4 },
+          { "type": "problem", "text": "Jonah says, \"When the fox dies, its energy goes back to the plants through the soil.\" Which part is right for matter, and why is it wrong for energy?", "answer": "lines", "lines": 4 },
+          { "type": "problem", "text": "Ten tons of grain can feed cattle, or it can feed people directly. Which way feeds more people? Use what you know about energy, and name one other thing you'd want to think about before you decided how to use the land.", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "Matter and energy both move through an ecosystem, but not in the same way.", "show": [{ "text": "matter goes around" }, { "text": "energy goes through" }] },
+      {
+        "type": "sort",
+        "say": "Is it used again and again, or does it need to come in fresh?",
+        "bins": [{ "text": "Used again" }, { "text": "Must come in fresh" }],
+        "items": [
+          { "text": "carbon atoms", "bin": 0 },
+          { "text": "energy from light", "bin": 1 },
+          { "text": "water", "bin": 0 },
+          { "text": "minerals", "bin": 0 }
+        ],
+        "hints": ["Which of these is made of atoms?", "Only one of them leaves as heat and can't be used by plants again."]
+      },
+      {
+        "type": "choose",
+        "say": "Plants store 2,000 units of energy. About how much ends up stored in the deer that eat them?",
+        "options": [{ "text": "2,000" }, { "text": "1,000" }, { "text": "200" }],
+        "answer": 2,
+        "hints": ["What fraction went up at each pour?", "Find one tenth of 2,000."]
+      },
+      {
+        "type": "choose",
+        "say": "Why are there far fewer wolves than deer in a forest?",
+        "options": [
+          { "text": "Only a small part of the deer's energy is left for wolves" },
+          { "text": "Wolves don't like company" },
+          { "text": "Deer have more energy because they run faster" }
+        ],
+        "answer": 0,
+        "hints": ["How much was in the glass by the third pour?", "Each deer uses most of its energy just to live."]
+      },
+      {
+        "type": "order",
+        "say": "Put one carbon atom's trip in order.",
+        "items": [
+          { "text": "In the air" },
+          { "text": "Built into a leaf" },
+          { "text": "Eaten by a caterpillar" },
+          { "text": "In a fungus on the dead caterpillar" },
+          { "text": "Breathed out into the air" }
+        ],
+        "hints": ["How does carbon get into living things to begin with?", "Decomposers get their turn after something dies."]
+      },
+      {
+        "type": "choose",
+        "say": "All the decomposers in a forest stop working. What happens first?",
+        "options": [
+          { "text": "Plants get more light" },
+          { "text": "Dead leaves and wood pile up, with their atoms locked inside" },
+          { "text": "The atoms in dead things vanish" }
+        ],
+        "answer": 1,
+        "hints": ["Who usually breaks down dead leaves?", "Think of the round when no beans could leave."]
+      },
+      {
+        "type": "choose",
+        "say": "A whale's body feeds life on the dark sea floor. Where did that energy come from to begin with?",
+        "options": [
+          { "text": "The cold water" },
+          { "text": "The whale made it" },
+          { "text": "Sunlight, stored by tiny drifting plants" }
+        ],
+        "answer": 2,
+        "hints": ["What did the whale eat, and what did that eat?", "Go back step by step until you reach something that makes its own food."]
+      },
+      { "type": "done", "say": "You can tell matter and energy apart in any ecosystem!", "offscreen": "Find something rotting outdoors. Say where its atoms are going and where its energy is going." }
+    ]
+  }
+}

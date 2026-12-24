@@ -1,0 +1,106 @@
+{
+  "id": "g6-m03",
+  "number": 3,
+  "title": "Dividing fractions by fractions",
+  "theme": "Read a division by a fraction as how many groups fit or as how much is in one whole group, model it with tape diagrams, number lines and measuring cups, name leftovers as part of a group, discover why dividing by a fraction is multiplying by its reciprocal, and solve real-world problems with an estimate and a multiplication check.",
+  "lessons": ["g6-m03-l01", "g6-m03-l02", "g6-m03-l03", "g6-m03-l04", "g6-m03-l05"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g6-m03-check-01",
+      "prompt": "Write 3 ÷ (3/4). Say: 'What question does this division ask? Answer it with a number line, then check it with multiplication.'",
+      "lookFor": "'How many 3/4s fit in 3?' 4, because jumps of 3/4 land on 3/4, 1 1/2, 2 1/4 and 3. Check: 4 × (3/4) = 12/4 = 3.",
+      "ifNotYet": "Revisit g6-m03-l01. Pour 1/4 cups of rice into a cup up to the 3/4 line, then count how many of those 3/4 cups fill 3 cups. Do one how-many-fit problem a day for a week, then ask again.",
+      "standards": ["6.NS.A.1", "MP4"],
+      "lessons": ["g6-m03-l01"]
+    },
+    {
+      "id": "g6-m03-check-02",
+      "prompt": "Say: '1/2 liter of water fills 3/4 of a bottle. How much water does the whole bottle hold? Draw a tape diagram.'",
+      "lookFor": "(1/2) ÷ (3/4) = 2/3 liter. The bottle is 4 equal parts; 3 parts hold 1/2 liter, so 1 part holds 1/6 liter and 4 parts hold 4/6 = 2/3 liter.",
+      "ifNotYet": "Revisit g6-m03-l03. Use the frame 'Find 1 part. Then find all the parts' with whole numbers first ('12 is 3/4 of what?'), then fractions. Do one story a day for a week, then ask again.",
+      "standards": ["6.NS.A.1", "MP2"],
+      "lessons": ["g6-m03-l03"]
+    },
+    {
+      "id": "g6-m03-check-03",
+      "prompt": "Say: 'Find (2/3) ÷ (3/4) by writing both fractions with the same denominator. What does the answer mean?'",
+      "lookFor": "(8/12) ÷ (9/12) = 8/9. A full group is 9 twelfths and there are only 8 twelfths, so 8/9 of a group fits.",
+      "ifNotYet": "Revisit g6-m03-l02. Shade 2/3 and 3/4 on two strips marked in twelfths and ask 'Is there a full group of 9 twelfths?' Do one pair a day for a week, then ask again.",
+      "standards": ["6.NS.A.1", "MP7"],
+      "lessons": ["g6-m03-l02"]
+    },
+    {
+      "id": "g6-m03-check-04",
+      "prompt": "Write (7/10) ÷ (2/5). Say: 'Estimate first. Then solve it with the reciprocal and check with multiplication.'",
+      "lookFor": "More than 1. (7/10) × (5/2) = 35/20 = 7/4 = 1 3/4. Check: (7/4) × (2/5) = 14/20 = 7/10.",
+      "ifNotYet": "Revisit g6-m03-l04. Circle the divisor before inverting it, and say the estimate out loud before every problem. Play Reciprocal Memory from that lesson for a week, then ask again.",
+      "standards": ["6.NS.A.1", "MP8"],
+      "lessons": ["g6-m03-l04"]
+    },
+    {
+      "id": "g6-m03-check-05",
+      "prompt": "Say: 'How many 3/4-cup servings are in 2/3 cup of yogurt? Write the equation, solve it, and say what the answer means.'",
+      "lookFor": "(2/3) ÷ (3/4) = 8/9. Not a full serving: 2/3 cup is 8/9 of one serving. Check: (8/9) × (3/4) = 2/3.",
+      "ifNotYet": "Revisit g6-m03-l05. Measure it with water and a measuring cup, then write the equation. Use the five problem-solving steps on one story a day for a week, then ask again.",
+      "standards": ["6.NS.A.1", "MP1"],
+      "lessons": ["g6-m03-l05"]
+    },
+    {
+      "id": "g6-m03-check-06",
+      "prompt": "Write (3/4) ÷ (1/8). Say: 'Find the quotient with a drawing, and prove it with multiplication.'",
+      "lookFor": "6. A strip in eighths with 3/4 shaded shows 6 eighths. 6 × (1/8) = 6/8 = 3/4.",
+      "ifNotYet": "Revisit g6-m03-l01. Fold a strip into eighths, shade 3/4 and count the eighths. Do one drawing a day for a week, then ask again.",
+      "standards": ["6.NS.A.1", "MP4"],
+      "lessons": ["g6-m03-l01"]
+    },
+    {
+      "id": "g6-m03-check-07",
+      "prompt": "Write 2 ÷ (3/4). Say: 'How many full groups of 3/4 fit in 2, and what part of a group is left? What is the quotient?'",
+      "lookFor": "2 2/3. Two groups make 1 1/2, and the 1/2 left is 2 of the 3 fourths a group needs, so 2/3 of a group. (2 1/2 is the common wrong answer.)",
+      "ifNotYet": "Revisit g6-m03-l02. Color each full group and the leftover in different colors on strips marked in fourths, and use the frame 'A full group is ___ pieces. I have ___ left.' Play Leftover Lineup for a week, then ask again.",
+      "standards": ["6.NS.A.1", "MP7"],
+      "lessons": ["g6-m03-l02"]
+    },
+    {
+      "id": "g6-m03-check-08",
+      "prompt": "Say: 'A snail crawls 3/10 meter in 1/2 hour. How far does it crawl in 1 hour? Write the division.'",
+      "lookFor": "(3/10) ÷ (1/2) = 6/10 = 3/5 meter. 1 hour is two half hours, so the snail crawls twice as far.",
+      "ifNotYet": "Revisit g6-m03-l03. Draw 1 hour as a strip in 2 halves, label one half 3/10 meter, and ask 'What is the whole hour?' Do one rate story a day for a week, then ask again.",
+      "standards": ["6.NS.A.1", "MP2"],
+      "lessons": ["g6-m03-l03"]
+    },
+    {
+      "id": "g6-m03-check-09",
+      "prompt": "Say: 'Lee says (3/8) ÷ (3/4) = 2. Is Lee right? Explain, and find the right answer.'",
+      "lookFor": "No. 3/8 is less than 3/4, so the answer must be less than 1. Lee inverted the dividend. (3/8) × (4/3) = 12/24 = 1/2.",
+      "ifNotYet": "Revisit g6-m03-l04. Before every division, write 'more or less than 1?' and circle the divisor. Find one planted mistake a day for a week, then ask again.",
+      "standards": ["6.NS.A.1", "MP8"],
+      "lessons": ["g6-m03-l04"]
+    },
+    {
+      "id": "g6-m03-check-10",
+      "prompt": "Say: 'A rectangle has an area of 2 1/4 square feet and a width of 3/4 foot. How long is it? Check by finding the area.'",
+      "lookFor": "3 feet. (2 1/4) ÷ (3/4) = (9/4) × (4/3) = 3. Check: 3 × (3/4) = 9/4 = 2 1/4 square feet.",
+      "ifNotYet": "Revisit g6-m03-l05. Write the multiplication with a missing factor first (? × 3/4 = 2 1/4), then the division. Do one rectangle a day for a week, starting with whole-number areas, then ask again.",
+      "standards": ["6.NS.A.1", "MP1"],
+      "lessons": ["g6-m03-l05"]
+    },
+    {
+      "id": "g6-m03-check-m1",
+      "prompt": "Write 2 ÷ (2/5). Say: 'Show it on a number line. Then solve it with the reciprocal. Explain why both ways give the same answer.'",
+      "lookFor": "5. The number line from 0 to 2 in fifths has 10 fifths, grouped into 5 jumps of 2 fifths. With the reciprocal, 2 × (5/2) = 10/2 = 5. Counting the fifths is multiplying by 5 and grouping them by twos is dividing by 2, which together is multiplying by 5/2. Does your child connect the model to the rule?",
+      "ifNotYet": "Revisit g6-m03-l01 and g6-m03-l04. For a week, solve one division a day both ways, writing '× 5' under the step that counts the pieces and '÷ 2' under the step that groups them. Then try the item again.",
+      "standards": ["6.NS.A.1", "MP4", "MP8"],
+      "lessons": ["g6-m03-l01", "g6-m03-l04"]
+    },
+    {
+      "id": "g6-m03-check-m2",
+      "prompt": "Write (3/4) ÷ (1/2). Say: 'Write two stories for this division: one that asks how many groups fit, and one that asks for a whole when you know a part. Solve both and say each answer with its unit.'",
+      "lookFor": "Both answers are 3/2 = 1 1/2. For example: 'How many 1/2-cup scoops are in 3/4 cup?' (1 1/2 scoops) and '3/4 mile is 1/2 of a trail. How long is the trail?' (1 1/2 miles). Does your child write two stories with different meanings and give each answer the right unit?",
+      "ifNotYet": "Revisit g6-m03-l03 and g6-m03-l05. For a week, take one division a day and write both kinds of story for it, using the frames 'How many ___ of ___ are in ___?' and '___ is ___ of what?' Then try the item again.",
+      "standards": ["6.NS.A.1", "MP2", "MP1"],
+      "lessons": ["g6-m03-l01", "g6-m03-l03", "g6-m03-l05"]
+    }
+  ]
+}

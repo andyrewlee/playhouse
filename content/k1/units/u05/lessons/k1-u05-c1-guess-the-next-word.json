@@ -1,0 +1,127 @@
+{
+  "id": "k1-u05-c1",
+  "order": 1,
+  "title": "Guess the Next Word",
+  "strand": "world",
+  "domain": "computing",
+  "week": 20,
+  "standards": ["PK.CS", "RF.K.2.a"],
+  "skills": ["cs-next-word", "pa-rhyme-produce"],
+  "foundations": ["P-LIT 1"],
+  "objective": "Finishes a familiar rhyme by guessing the next word, and checks when a pretend talking robot guesses wrong.",
+  "objectiveChild": "Let's guess the next word, and check the robot!",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "rhyme cards (to print)",
+    "a sock puppet called Robot",
+    "a shoe",
+    "a door nearby",
+    "Guess the Next Word page (to print)",
+    "crayons"
+  ],
+  "manipulatives": ["rhyme-cards"],
+  "vocabulary": ["next", "guess", "word", "rhyme", "robot", "check"],
+  "review": ["k1-u02-l1", "k1-u05-l1"],
+  "prerequisites": ["k1-u05-l1"],
+  "checks": [
+    {
+      "id": "k1-u05-c1-check",
+      "prompt": "in play, say 3 familiar rhyme lines and stop before the last word. Then let Robot say one with a silly ending. Say: Is Robot right?",
+      "lookFor": "finishes 2 of 3 lines and says Robot is wrong on the silly one, on their own.",
+      "ifNotYet": "Not yet looks like: stays quiet on most lines, or agrees with every silly guess, even after you sing it again. If they got it, use rhymes from a new book. If not yet, sing the rhymes every day this week before checking Robot.",
+      "standards": ["PK.CS", "RF.K.2.a"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u05-c1.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Guess the Next Word",
+        "skill_ids": ["cs-next-word", "pa-rhyme-produce"],
+        "instruction_for_parent": "Read each rhyme line and stop before the last word. Your child points to and circles the picture that finishes it. Then ask: Would a silly robot say the other one?",
+        "layout": "pairs",
+        "items": [
+          {"pictures": ["shoe", "hat"], "task": "One, two, buckle my... (shoe)"},
+          {"pictures": ["cake", "door"], "task": "Three, four, shut the... (door)"},
+          {"pictures": ["moon", "car"], "task": "The cow jumped over the... (moon)"},
+          {"pictures": ["star", "sock"], "task": "Twinkle, twinkle, little... (star)"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child with a sock puppet robot. Today: guess the next word, and check the robot.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "This is a pretend talking robot. It guesses the next word. Let's guess too!",
+        "hints": ["Look at the robot.", "It is pretend.", "Let's guess words!"],
+        "praise": "Let's play the guessing game.",
+        "parentCard": "Say: Robots are machines, not people.",
+        "show": {"picture": "robot"}
+      },
+      {
+        "type": "next-word",
+        "say": "One, two, buckle my... what comes next?",
+        "hints": [
+          "Say it with me: one, two, buckle my...",
+          "It sounds like two. Two, sh...?",
+          "Shoe! One, two, buckle my shoe. Tap the shoe."
+        ],
+        "praise": "Shoe! You guessed it from the words before.",
+        "parentCard": "Ask: How did you know it was shoe?",
+        "words": "One, two, buckle my",
+        "options": [{"picture": "shoe"}, {"picture": "hat"}],
+        "answer": 0
+      },
+      {
+        "type": "next-word",
+        "say": "Three, four, shut the... what comes next?",
+        "hints": [
+          "Say it with me: three, four, shut the...",
+          "It sounds like four. Four, d...?",
+          "Door! Shut the door. Tap the door."
+        ],
+        "praise": "Door! It rhymes with four.",
+        "parentCard": "Act it out: shut a real door.",
+        "words": "Three, four, shut the",
+        "options": [{"picture": "car"}, {"picture": "door"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Robot says: Hey diddle diddle, the cow jumped over the... car! Is Robot right?",
+        "hints": [
+          "Sing it with me. The cow jumped over the...",
+          "Does a cow jump over a car, or the moon?",
+          "It's the moon, so Robot is wrong. Tap thumbs down."
+        ],
+        "praise": "You checked Robot. Computers can be wrong, so we check!",
+        "parentCard": "Ask: What should Robot say?",
+        "options": [{"picture": "thumbs-up"}, {"picture": "thumbs-down"}],
+        "answer": 1
+      },
+      {
+        "type": "next-word",
+        "say": "Hey diddle diddle, the cow jumped over the... what comes next?",
+        "hints": [
+          "Sing it with me: the cow jumped over the...",
+          "Is it up in the sky at night?",
+          "The moon! Tap the moon."
+        ],
+        "praise": "The moon! You fixed Robot's guess.",
+        "parentCard": "Ask: Was Robot right before? How do you know?",
+        "words": "Hey diddle diddle, the cow jumped over the",
+        "options": [{"picture": "moon"}, {"picture": "cake"}],
+        "answer": 0
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's play check the robot.",
+        "offscreen": "Check the robot"
+      }
+    ]
+  }
+}

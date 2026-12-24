@@ -1,0 +1,170 @@
+{
+  "id": "g5-m02-l02",
+  "order": 2,
+  "title": "Powers of ten and exponents",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.NBT.A.2", "MP8"],
+  "objective": "Your child learns that 10, 100, 1,000 and so on are powers of 10, and writes them with whole-number exponents: 10³ means 10 × 10 × 10, which is 1,000. They multiply whole numbers by powers of 10 and explain the pattern in the zeros: each factor of 10 moves every digit one place to the left, and a 0 holds the empty place.",
+  "objectiveChild": "I can write powers of 10 with exponents and explain the pattern of zeros when I multiply by 10, 100 or 1,000.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The grid paper square and strip from lesson 1",
+    "A stack of 10 sticky notes or index cards",
+    "The place value chart from lesson 1",
+    "Index cards with the digits 0 to 9 and four extra 0 cards",
+    "Two dice",
+    "12 blank index cards",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "power of 10", "meaning": "A number you get by multiplying 10 by itself some number of times, such as 10, 100 or 1,000."},
+    {"word": "exponent", "meaning": "The small raised number that tells how many times to use a number as a factor. In 10³, the exponent is 3."},
+    {"word": "base", "meaning": "The number being multiplied by itself. In 10³, the base is 10."},
+    {"word": "placeholder", "meaning": "A 0 that holds an empty place so the other digits stay in their places, like the 0s in 4,000."}
+  ],
+  "prerequisites": ["g5-m02-l01"],
+  "checks": [
+    {
+      "id": "g5-m02-l02-c1",
+      "prompt": "Say: 'Write 10⁵ as a number. Then write 1,000 as a power of 10. How do you know?'",
+      "lookFor": "10⁵ is 100,000 because it is five 10s multiplied (10 × 10 × 10 × 10 × 10). 1,000 is 10³ because it is 10 × 10 × 10, with three zeros.",
+      "ifNotYet": "Build the powers in a column: 10, then × 10 is 100, then × 10 is 1,000, writing the exponent beside each. Count the 10s and the zeros together. Practice one power a day for a week, then ask again.",
+      "standards": ["5.NBT.A.2"],
+      "milestone": "Goes both ways, from exponent to number and from number to exponent."
+    },
+    {
+      "id": "g5-m02-l02-c2",
+      "prompt": "Say: 'What is 52 × 1,000? What is 300 × 100? Explain the pattern in the zeros.'",
+      "lookFor": "52,000 and 30,000. Multiplying by 1,000 moves each digit three places left, so three zeros fill the empty places. 300 already has two zeros, and 100 adds two more, so 30,000 has four.",
+      "ifNotYet": "Put 5 and 2 cards on the place value chart, slide them three places left one step at a time, and fill the empty places with 0 cards. Do one problem a day for a week, then ask again.",
+      "standards": ["5.NBT.A.2"],
+      "milestone": "Explains the zeros as digits moving left, not just as a trick."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Powers of ten and exponents",
+        "instructions_parent": "Your child writes each answer in the box. Exponents are written small and raised, like 10⁴. For problem 10 they explain on the lines using place value.",
+        "items": [
+          {"type": "problem", "text": "Write 10 × 10 × 10 × 10 as a power of 10.", "answer": "box"},
+          {"type": "problem", "text": "A dollar is worth 10² cents. Write 10² as a number.", "answer": "box"},
+          {"type": "problem", "text": "Write 10⁵ as a number.", "answer": "box"},
+          {"type": "problem", "text": "A city has about 1,000,000 people. Write 1,000,000 as a power of 10.", "answer": "box"},
+          {"type": "equation", "expression": "27 × 10 = ___"},
+          {"type": "equation", "expression": "27 × 100 = ___"},
+          {"type": "equation", "expression": "27 × 10³ = ___"},
+          {"type": "equation", "expression": "400 × 1,000 = ___", "text": "A warehouse has 1,000 boxes of paper clips with 400 clips in each box. How many clips is that?"},
+          {"type": "problem", "text": "A big soccer stadium holds 90,000 fans. Write 90,000 as 9 times a power of 10.", "answer": "box"},
+          {"type": "problem", "text": "Dmitri says 50 × 100 has two zeros because 100 has two zeros. Is Dmitri right? Explain using place value.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "10³ means 10 × 10 × 10, which is 1,000. The small 3 is the exponent. It tells how many 10s are multiplied.",
+        "show": [{"text": "10³"}, {"text": "10 × 10 × 10"}, {"text": "1,000"}]
+      },
+      {
+        "type": "choose",
+        "say": "Which number is the same as 10⁴?",
+        "options": [{"text": "10,000"}, {"text": "40"}, {"text": "1,000"}],
+        "answer": 0,
+        "hints": [
+          "The exponent tells how many 10s you multiply. How many 10s is that?",
+          "Multiply 10 × 10 first, then keep going until you have used four 10s."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Write 100,000 as a power of 10.",
+        "options": [{"text": "10⁶"}, {"text": "10⁵"}, {"text": "10⁴"}],
+        "answer": 1,
+        "hints": [
+          "Count the zeros in 100,000.",
+          "Each zero stands for one more 10 multiplied in."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Multiply 36 by 100.",
+        "a": 36,
+        "b": 100,
+        "op": "×",
+        "options": [360, 3600, 36000],
+        "answer": 3600,
+        "hints": [
+          "How many zeros does 100 have? That is how many places each digit moves left.",
+          "Slide the 3 and the 6 two places to the left. What fills the empty places?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Multiply 45 by 1000.",
+        "a": 45,
+        "b": 1000,
+        "op": "×",
+        "options": [4500, 45000, 450000],
+        "answer": 45000,
+        "hints": [
+          "1,000 is 10³. How many places does each digit move?",
+          "45 thousands. How do you write that?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Multiply 60 by 1000. Count the zeros in both numbers first.",
+        "a": 60,
+        "b": 1000,
+        "op": "×",
+        "options": [6000, 60000, 600000],
+        "answer": 60000,
+        "hints": [
+          "Count all the zeros in both numbers. How many is that in all?",
+          "6 × 1 is 6. Now write the zeros you counted after the 6."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 7 × 10⁴?",
+        "options": [{"text": "7,000"}, {"text": "700,000"}, {"text": "70,000"}],
+        "answer": 2,
+        "hints": [
+          "First write 10⁴ as a number. How many zeros does it have?",
+          "7 groups of ten thousand. How many ten thousands is that?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these powers of 10 in order from least to greatest.",
+        "items": [{"text": "10¹"}, {"text": "10²"}, {"text": "10⁴"}, {"text": "10⁵"}],
+        "hints": [
+          "Which one multiplies the fewest 10s?",
+          "Write each one out with its zeros, then compare."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ana says 10³ = 30. Is Ana right?",
+        "options": [{"text": "Yes"}, {"text": "No, 10³ = 1,000"}, {"text": "No, 10³ = 300"}],
+        "answer": 1,
+        "hints": [
+          "Does the small 3 mean 10 times 3, or three 10s multiplied together?",
+          "What is 10 × 10? Now multiply that by 10 again."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You wrote powers of 10 with exponents and explained the zeros: every digit moves left.",
+        "offscreen": "Ask a grown-up how many cents are in 100 dollars. Write it as a number times a power of 10."
+      }
+    ]
+  }
+}

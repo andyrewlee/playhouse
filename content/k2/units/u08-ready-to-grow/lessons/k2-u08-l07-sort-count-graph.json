@@ -1,0 +1,153 @@
+{
+  "id": "k2-u08-l07",
+  "order": 7,
+  "title": "Sort, Count and Graph",
+  "strand": "math",
+  "domain": "measurement-data",
+  "standards": ["K.MD.B.3", "PK.CS"],
+  "skills": ["md-sort-classify", "md-data-represent", "cc-compare-groups"],
+  "foundations": ["ELOF P-MATH 4", "ELOF P-LC 7", "CA PLF Algebra and Functions 1.1"],
+  "objective": "I can sort things into groups, count each group, and make a graph that shows which group has the most.",
+  "objectiveChild": "I can sort things into groups, count each group, and make a graph that shows which group has the most.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "graph mat (blank side and apple-banana-grapes side)",
+    "picture counters (5 cars, 3 bears, 6 balls)",
+    "a bag or pillowcase",
+    "the 3-circle sort mat",
+    "red counters or coins for Day 2",
+    "a marker"
+  ],
+  "manipulatives": ["graph-mat", "counters", "sort-mats"],
+  "vocabulary": ["sort", "graph", "column", "most / fewest / same", "vote", "tallest / shortest"],
+  "review": ["k2-u01-l08", "k2-u03-l07", "k2-u07-l06", "k2-u06-l05"],
+  "checks": [
+    {
+      "id": "k2-u08-l07-check",
+      "prompt": "In the You do round or on Day 2, use a new mixed set (for example 4 forks, 2 spoons and 6 crayons, or picture counters). Ask your child to sort, graph, count, and tell which has the most and the fewest.",
+      "lookFor": "sorts correctly, puts one item per box starting at the bottom, counts each column correctly, and names the most and fewest with a reason.",
+      "ifNotYet": "Almost: sorts and counts correctly but needs a reminder to start at the bottom or fill every box, or names the most but not the fewest.\nNot yet: mixes groups while sorting, or can't yet say which has the most. Go back to sorting and comparing (k2-u01-l08, k2-u03-l07).",
+      "standards": ["K.MD.B.3"],
+      "ifEasy": "How many more? \"How many more balls than bears?\" Look at the graph: the extra boxes above the bears are the answer. Do it by matching, not by subtracting.",
+      "milestone": "Sorts a mixed set into 3 groups, builds a picture graph from the bottom with one picture per box, counts each column (up to 8), and tells which column has the most and the fewest (and if any are the same), on 2 different days with 2 different sets of things."
+    }
+  ],
+  "printablePdfs": ["printables/u08/k2-u08-l07.pdf"],
+  "printableSpec": {
+    "page_title": "Sort, Count and Graph",
+    "instructions_for_parent": "Read each line aloud. In the last part, cut out the pictures with your child and glue each one in its column, starting at the bottom, one picture per space. Then count each column together.",
+    "sections": [
+      {
+        "type": "count_and_write",
+        "prompt": "Count each group. Write the number.",
+        "items": [
+          {"picture": "car", "count": 5},
+          {"picture": "bear", "count": 3},
+          {"picture": "ball", "count": 4}
+        ]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Which group had the most? Circle it. Which had the fewest? Put an X on it.",
+        "pictures": ["car", "bear", "ball"],
+        "answer": ["car"]
+      },
+      {
+        "type": "sort_mat",
+        "prompt": "Make a graph! Cut out the pictures. Glue each one in its column, starting at the bottom. Which column is the tallest?",
+        "categories": ["Food", "Animals", "Things that go"],
+        "pictures": ["banana", "grapes", "pear", "cherry", "cat", "cow", "bus", "truck", "train"]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Let's sort, count and make a graph! A graph is a picture that shows how many.",
+        "show": {"picture": "car"}
+      },
+      {
+        "type": "sort",
+        "say": "Food goes with the apple. Animals go with the dog.",
+        "bins": [{"picture": "apple"}, {"picture": "dog"}],
+        "items": [
+          {"picture": "banana", "bin": 0},
+          {"picture": "cat", "bin": 1},
+          {"picture": "pear", "bin": 0},
+          {"picture": "cow", "bin": 1},
+          {"picture": "grapes", "bin": 0}
+        ]
+      },
+      {
+        "type": "count",
+        "say": "This column of the graph has cars. Count the cars.",
+        "picture": "car",
+        "count": 5,
+        "arrangement": "line",
+        "options": [4, 5, 6],
+        "answer": 5
+      },
+      {
+        "type": "count",
+        "say": "This column has bears. Count the bears.",
+        "picture": "bear",
+        "count": 3,
+        "arrangement": "line",
+        "options": [2, 3, 4],
+        "answer": 3
+      },
+      {
+        "type": "count",
+        "say": "This column has balls. Count the balls.",
+        "picture": "ball",
+        "count": 6,
+        "arrangement": "line",
+        "options": [5, 6, 7],
+        "answer": 6
+      },
+      {
+        "type": "choose",
+        "say": "Cars: 5. Bears: 3. The taller column has more. Which?",
+        "options": [{"picture": "car"}, {"picture": "bear"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Cars 5, bears 3, balls 6. Which has the most?",
+        "options": [{"picture": "car"}, {"picture": "bear"}, {"picture": "ball"}],
+        "answer": 2
+      },
+      {
+        "type": "choose",
+        "say": "Which group has the fewest?",
+        "options": [{"picture": "car"}, {"picture": "bear"}, {"picture": "ball"}],
+        "answer": 1
+      },
+      {
+        "type": "show",
+        "say": "Now ask your family a question, like: which fruit do you like best? Make a graph of the answers!",
+        "show": {"picture": "family"}
+      },
+      {
+        "type": "teach-robot",
+        "say": "Teach the robot: animals that fly, or animals that swim?",
+        "groups": [{"picture": "bird", "text": "Fly"}, {"picture": "fish", "text": "Swim"}],
+        "examples": [
+          {"picture": "butterfly", "group": 0, "looks": ["wings", "colorful"]},
+          {"picture": "bee", "group": 0, "looks": ["wings", "small"]},
+          {"picture": "whale", "group": 1, "looks": ["big", "gray"]},
+          {"picture": "crab", "group": 1, "looks": ["red", "small"]}
+        ],
+        "tests": [
+          {"picture": "owl", "group": 0, "looks": ["wings", "brown"]},
+          {"picture": "ladybug", "group": 0, "looks": ["red", "small", "spots"]},
+          {"picture": "shark", "group": 1, "looks": ["gray", "fins"]}
+        ]
+      },
+      {"type": "done", "say": "You sorted, counted and made a graph. Great data work!"}
+    ]
+  }
+}

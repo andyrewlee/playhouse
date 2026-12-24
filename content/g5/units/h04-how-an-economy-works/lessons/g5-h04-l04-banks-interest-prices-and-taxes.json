@@ -1,0 +1,316 @@
+{
+  "id": "g5-h04-l04",
+  "order": 4,
+  "title": "Banks, interest, prices and taxes",
+  "strand": "history",
+  "domain": "Economics",
+  "standards": [
+    "D2.Eco.9.3-5",
+    "D2.Eco.10.3-5",
+    "D2.Eco.11.3-5",
+    "D2.Eco.12.3-5"
+  ],
+  "objective": "Your child follows savings through a bank to a borrower, works out interest, and runs an auction to see one way that prices can rise. They learn what unemployment and insurance are, plan how a town pays for shared things, and meet Maggie Lena Walker and her bank.",
+  "objectiveChild": "I can explain interest, inflation and unemployment, and how we pay for things we share.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "100 dry beans and three cups",
+    "5 small treats or favors",
+    "30 coins or buttons",
+    "6 slips",
+    "A die",
+    "A calculator, paper and a pencil",
+    "A store flyer or website, and a receipt with sales tax if you have one"
+  ],
+  "vocabulary": [
+    {
+      "word": "interest",
+      "meaning": "The price paid for using someone else's money."
+    },
+    {
+      "word": "loan",
+      "meaning": "Money that is lent and has to be paid back."
+    },
+    {
+      "word": "credit union",
+      "meaning": "A place for saving and borrowing that its members own."
+    },
+    {
+      "word": "insurance",
+      "meaning": "Many people pay a little, so that a big loss can be covered."
+    },
+    {
+      "word": "inflation",
+      "meaning": "A rise in prices in general over time."
+    },
+    {
+      "word": "deflation",
+      "meaning": "A fall in prices in general over time."
+    },
+    {
+      "word": "unemployed",
+      "meaning": "Wanting a job and looking for one, but not having one."
+    },
+    {
+      "word": "tax",
+      "meaning": "Money that people pay to the government for shared things."
+    }
+  ],
+  "prerequisites": [
+    "g5-h04-l03"
+  ],
+  "checks": [
+    {
+      "id": "g5-h04-l04-c1",
+      "prompt": "Say: 'Lend me $20 for a year at 10 percent. What will I owe you, and why should I pay extra? Besides a bank, where could I save or borrow, or protect myself against a fire?'",
+      "lookFor": "Says $22, and that the $2 is the price for using the money. Names a credit union and an insurance company, and what each does.",
+      "ifNotYet": "Lend and borrow beans with a little interest each day. Then tell the story of 100 families and one fire.",
+      "standards": [
+        "D2.Eco.10.3-5",
+        "D2.Eco.9.3-5"
+      ],
+      "milestone": "Explains interest and what financial institutions do."
+    },
+    {
+      "id": "g5-h04-l04-c2",
+      "prompt": "Say: 'This year a loaf, a bus ride, a haircut and most other things cost more than last year. What is that called? What would we call the opposite? And what is unemployment?'",
+      "lookFor": "Uses inflation and deflation correctly, and says that unemployment means people want work and are looking but have no job.",
+      "ifNotYet": "Take one of the three words a day. Give two examples, one right and one wrong, and let your child choose.",
+      "standards": [
+        "D2.Eco.11.3-5"
+      ],
+      "milestone": "Explains inflation, deflation and unemployment."
+    },
+    {
+      "id": "g5-h04-l04-c3",
+      "prompt": "On a walk or from a window, say: 'Find me three things that taxes paid for. Why do we pay for those together?'",
+      "lookFor": "Finds true examples, and says that everybody uses them or that few people could buy them alone.",
+      "ifNotYet": "Point to one thing a day and ask, 'Who paid? Who uses it?'",
+      "standards": [
+        "D2.Eco.12.3-5"
+      ],
+      "milestone": "Explains how the government pays for goods and services."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g5-h04-l04.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Banks, interest, prices and taxes",
+        "instructions_parent": "A calculator is fine for checking. In 7, the reason matters as much as the name. In 8, accept anything your town really pays for.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "Why does a borrower pay interest? Why does a saver get it?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "You save $50 at 10 percent for one year. How much interest do you earn? How much do you have?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "What is one way that a credit union is different from a bank?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "A hundred families each pay an insurance company $20 a year. One family has a fire, and it's paid $1,500. How much came in? Why would the other 99 families still want to pay?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Which of these is inflation: the price of oranges goes up after a frost, or nearly all prices go up through the year? How do you know?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Why can it be bad when prices in general keep falling?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Ray has no job and isn't looking for one. Kim has no job and sent off three applications this week. Who is unemployed? Why?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Name three things in your town that taxes pay for. Pick one, and explain why it might not work to let each person buy it alone.",
+            "answer": "lines",
+            "lines": 4
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Follow the money: to the bank, to a borrower, and back.",
+        "show": [
+          {
+            "text": "save"
+          },
+          {
+            "text": "lend"
+          },
+          {
+            "text": "repay"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is interest?",
+        "options": [
+          {
+            "text": "A kind of tax"
+          },
+          {
+            "text": "The price of using someone else's money"
+          },
+          {
+            "text": "Money the bank finds"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "What does a borrower pay on top of the loan?",
+          "What does a saver get for lending?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You save $100 at 10 percent a year. How much do you have after two years?",
+        "options": [
+          {
+            "text": "$121"
+          },
+          {
+            "text": "$120"
+          },
+          {
+            "text": "$110"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "After one year you have $110.",
+          "In year two, take 10 percent of $110, not of $100."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is this inflation, or just one price changing?",
+        "bins": [
+          {
+            "text": "Inflation"
+          },
+          {
+            "text": "One price"
+          }
+        ],
+        "items": [
+          {
+            "text": "nearly everything costs more than last year",
+            "bin": 0
+          },
+          {
+            "text": "oranges cost more after a frost",
+            "bin": 1
+          },
+          {
+            "text": "food, rent, clothes and bus rides all go up",
+            "bin": 0
+          },
+          {
+            "text": "one shop raises the price of a hat",
+            "bin": 1
+          }
+        ],
+        "hints": [
+          "Is it prices in general, or a single thing?",
+          "Count how many kinds of things went up."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Who is unemployed?",
+        "options": [
+          {
+            "text": "A grandpa who has retired"
+          },
+          {
+            "text": "A baby"
+          },
+          {
+            "text": "A cook with no job who is applying for one"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Unemployed people want a job. What else?",
+          "Which one is looking for work?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A hundred families each pay a little, and the one that has a fire is helped. What is that?",
+        "options": [
+          {
+            "text": "Inflation"
+          },
+          {
+            "text": "Insurance"
+          },
+          {
+            "text": "A loan"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Nobody has to pay it back.",
+          "Many pay a little, so that a big loss is covered."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why do towns pay for streetlights with taxes?",
+        "options": [
+          {
+            "text": "They shine for everyone, so few people would buy one alone"
+          },
+          {
+            "text": "Lights are free to make"
+          },
+          {
+            "text": "Only drivers need them"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "If your neighbor bought one, would you still need to?",
+          "Who uses the light when it is on?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You know how money moves through a bank and a town.",
+        "offscreen": "On your next walk, count the things that taxes paid for. Can you reach ten?"
+      }
+    ]
+  }
+}

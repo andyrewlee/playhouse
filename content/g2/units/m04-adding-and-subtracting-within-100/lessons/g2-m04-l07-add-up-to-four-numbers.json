@@ -1,0 +1,130 @@
+{
+  "id": "g2-m04-l07",
+  "order": 7,
+  "title": "Add up to four numbers",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.NBT.B.6", "MP6"],
+  "objective": "Your child adds four two-digit numbers, such as 24 + 13 + 36 + 17. They line the numbers up with tens under tens, add all the tens and all the ones, and put them together, or they pair up partners first. Totals may go past 100.",
+  "objectiveChild": "I can add four two-digit numbers by adding the tens, then the ones, or by finding partners.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "Paper tens strips and ones squares",
+    "A place-value mat: a sheet of paper with two columns labeled Tens and Ones",
+    "Grid paper or lined paper turned sideways, for lining up numbers",
+    "A laundry basket",
+    "A box",
+    "A mixing bowl",
+    "A pair of rolled-up socks",
+    "Sticky notes",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "line up", "meaning": "Write numbers one under another so the tens are in one column and the ones are in another."},
+    {"word": "column", "meaning": "A line of numbers going down the page."},
+    {"word": "total", "meaning": "How many there are in all after you add."}
+  ],
+  "prerequisites": ["g2-m04-l06"],
+  "checks": [
+    {
+      "id": "g2-m04-l07-c1",
+      "prompt": "Write 14 + 23 + 16 + 27. Say: 'Find the total. Tell me which numbers you added first.'",
+      "lookFor": "80. Your child pairs 14 + 16 = 30 and 23 + 27 = 50, then adds 30 + 50, or adds the tens (60) and the ones (20).",
+      "ifNotYet": "Play Sock Toss Showdown (in this lesson's hands-on activities) for a week, pairing partners before adding. Then ask again.",
+      "standards": ["2.NBT.B.6"],
+      "milestone": "Both checks right on one day, with the numbers lined up or paired."
+    },
+    {
+      "id": "g2-m04-l07-c2",
+      "prompt": "Say: 'Write 31, 12, 25 and 20 in a column, tens under tens. Then add them.'",
+      "lookFor": "88. The tens line up in one column; your child adds 30 + 10 + 20 + 20 = 80 and 1 + 2 + 5 + 0 = 8.",
+      "ifNotYet": "For a week, write each four-number problem on grid paper with one digit per box, and add each column with strips and squares. Then ask again.",
+      "standards": ["2.NBT.B.6"],
+      "milestone": "Both checks right on one day, with the numbers lined up or paired."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m04-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Add up to four numbers",
+        "instructions_parent": "For each problem ask \"Line up or partners?\" Your child adds the column of numbers, ticking each one as they use it, and writes the total. Read the stories in problems 4, 6, 8 and 9 aloud; your child can line those numbers up in the work space.",
+        "items": [
+          {"type": "vertical", "numbers": ["10", "20", "30", "40"], "op": "+"},
+          {"type": "vertical", "numbers": ["12", "21", "13", "31"], "op": "+"},
+          {"type": "vertical", "numbers": ["25", "14", "25", "16"], "op": "+"},
+          {"type": "problem", "text": "Gabriela's family drove 33 miles on Monday, 17 on Tuesday, 22 on Wednesday and 18 on Thursday. How many miles in all?", "answer": "box", "work": 0.9},
+          {"type": "vertical", "numbers": ["19", "24", "11", "30"], "op": "+"},
+          {"type": "problem", "text": "Four classes at Ravi's school collected 26, 32, 14 and 19 books for a book drive. How many books in all?", "answer": "box", "work": 0.9},
+          {"type": "vertical", "numbers": ["45", "27", "15", "13"], "op": "+"},
+          {"type": "problem", "text": "Hana read for 15 minutes on Monday, 20 on Tuesday, 25 on Wednesday and 18 on Thursday. How many minutes in all?", "answer": "box", "work": 0.9},
+          {"type": "problem", "text": "Malik counted birds at the feeder in one week: 38 sparrows, 29 pigeons, 12 cardinals and 24 finches. How many birds? Show how you kept track.", "answer": "box", "work": 0.9},
+          {"type": "vertical", "numbers": ["47", "36", "53", "28"], "op": "+"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "24 plus 13 plus 36 plus 17. The tens make 70. The ones make 20. 70 plus 20 is 90.", "show": {"text": "24 + 13 + 36 + 17 = 90"}},
+      {
+        "type": "choose",
+        "say": "Add only the tens in 31, 22, 14 and 20. How much do the tens make?",
+        "options": [{"numeral": 60}, {"numeral": 87}, {"numeral": 80}],
+        "answer": 2,
+        "hints": [
+          "How many tens are in each number? 3, 2, 1 and 2.",
+          "3 tens and 2 tens and 1 ten and 2 tens is how many tens?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Now add the ones too. What is 31 plus 22 plus 14 plus 20?",
+        "options": [{"numeral": 80}, {"numeral": 87}, {"numeral": 97}],
+        "answer": 1,
+        "hints": [
+          "The ones are 1, 2, 4 and 0. How many ones is that?",
+          "Put the tens and the ones together."
+        ],
+        "praise": "You added the tens, then the ones."
+      },
+      {
+        "type": "choose",
+        "say": "Look at 15, 28, 35 and 12. Which two are partners that make a tens number?",
+        "options": [{"text": "15 + 35"}, {"text": "15 + 28"}, {"text": "28 + 35"}],
+        "answer": 0,
+        "hints": [
+          "Which ones digits make 10 together?",
+          "5 and 5 make 10. Which numbers end in 5?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 15 plus 28 plus 35 plus 12?",
+        "options": [{"numeral": 90}, {"numeral": 80}, {"numeral": 100}],
+        "answer": 0,
+        "hints": [
+          "15 and 35 make 50. What do 28 and 12 make?",
+          "Now add the two tens numbers."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mia scored 23, 18, 30 and 25 points in four games. How many points in all?",
+        "options": [{"numeral": 86}, {"numeral": 106}, {"numeral": 96}],
+        "answer": 2,
+        "hints": [
+          "Add the tens: 20, 10, 30 and 20.",
+          "Now the ones: 3, 8, 0 and 5. Then put the tens and ones together."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You added four numbers by lining up tens and ones and finding partners.",
+        "offscreen": "Keep score in a family game for four rounds, then add up each player's four scores."
+      }
+    ]
+  }
+}

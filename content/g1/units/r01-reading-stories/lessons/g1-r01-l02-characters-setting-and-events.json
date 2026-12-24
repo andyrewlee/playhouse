@@ -1,0 +1,174 @@
+{
+  "id": "g1-r01-l02",
+  "order": 2,
+  "title": "Characters, setting and big events",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.1.3", "RL.1.7"],
+  "objective": "Your child describes the characters, the setting and the big events of a story, using key details from the words. They also use the pictures to learn more about the characters, the setting and what happens, noticing details the words leave out.",
+  "objectiveChild": "I can tell who is in a story, where it happens and what happens, using the words and the pictures.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The story The Blanket Fort in this lesson",
+    "6 sheets of paper",
+    "Crayons or markers",
+    "Sticky notes",
+    "A pencil",
+    "A picture book from your shelf",
+    "Buttons or coins for points",
+    "A blanket",
+    "Two chairs",
+    "Pillows",
+    "A flashlight",
+    "A stuffed animal"
+  ],
+  "vocabulary": [
+    {"word": "character", "meaning": "A person or animal in a story."},
+    {"word": "setting", "meaning": "Where and when a story happens."},
+    {"word": "event", "meaning": "Something that happens in a story."},
+    {"word": "illustration", "meaning": "A picture in a book that shows part of the story."}
+  ],
+  "prerequisites": ["g1-r01-l01", "k3-r01-l06"],
+  "checks": [
+    {
+      "id": "g1-r01-l02-c1",
+      "prompt": "After reading The Blanket Fort, ask: 'Tell me about Ivy. What is she like? What in the story tells you?'",
+      "lookFor": "A describing word plus a detail, such as 'She has good ideas, because she thought of the fort' or 'She is little and giggly, she giggled at Biscuit.'",
+      "ifNotYet": "Ask a smaller question first: 'What did Ivy do when Leo was sad?' Then: 'So what kind of sister is she?'",
+      "standards": ["RL.1.3"],
+      "milestone": "Describes a character, the setting and one big event, each with a detail from the story."
+    },
+    {
+      "id": "g1-r01-l02-c2",
+      "prompt": "Show picture 1 and ask: 'What does this picture tell you that the words do not say?'",
+      "lookFor": "A detail from the picture, such as the soccer ball by the door showing Leo wanted to play soccer, or Ivy hugging a stuffed bunny.",
+      "ifNotYet": "Point to one thing in the picture: 'What is this by the door? Why might it be there?'",
+      "standards": ["RL.1.7"],
+      "milestone": "Names 2 things the pictures show and uses one of them to describe a character, the setting or an event."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-r01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Characters, setting and big events",
+        "instructions_parent": "Reread The Blanket Fort together; the picture notes in the story tell what each picture shows. Then read each task aloud. Your child answers out loud and you tick Done; for 9 they draw in the box and tell you about it.",
+        "items": [
+          {"type": "passage", "part": "The Blanket Fort"},
+          {"type": "oral", "text": "Name the three characters."},
+          {"type": "oral", "text": "Nia says this story happens at the park. Is Nia right?"},
+          {"type": "oral", "text": "When does it happen? (What day and what weather?)"},
+          {"type": "oral", "text": "What is the problem at the start?"},
+          {"type": "oral", "text": "Describe Ivy with one word. What did she do that shows it?"},
+          {"type": "oral", "text": "Arjun missed the middle. What happened to the first fort?"},
+          {"type": "oral", "text": "Look at picture 1. What does it show that the words do not say?"},
+          {"type": "oral", "text": "Look at picture 3. How has the setting changed?"},
+          {"type": "problem", "text": "Freya wants a picture for the very end, after the rain stops. Draw it and tell what it shows.", "answer": "space", "space": 2.0}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read The Blanket Fort together and look at the pictures you drew before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Every story has characters, a setting and events. Who is in it? Where and when is it? What happens?",
+        "show": {"text": "Characters. Setting. Events."}
+      },
+      {
+        "type": "sort",
+        "say": "Sort the cards. Is it a character or part of the setting?",
+        "bins": [{"text": "Character"}, {"text": "Setting"}],
+        "items": [
+          {"text": "Leo", "bin": 0},
+          {"text": "the living room", "bin": 1},
+          {"text": "Biscuit the puppy", "bin": 0},
+          {"text": "a rainy Sunday afternoon", "bin": 1},
+          {"text": "Ivy", "bin": 0}
+        ],
+        "hints": [
+          "Is it a person or an animal in the story? Then it is a character.",
+          "Does it tell where or when the story happens? Then it is the setting."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Where does The Blanket Fort happen?",
+        "options": [{"picture": "home"}, {"picture": "park"}, {"picture": "beach"}],
+        "answer": 0,
+        "hints": [
+          "Leo said, 'No park today.' So did they go to the park?",
+          "They pulled chairs into the living room. What kind of place has a living room?"
+        ],
+        "praise": "Yes, at home, in the living room. You used the words to find the setting."
+      },
+      {
+        "type": "choose",
+        "say": "Picture 1 shows a soccer ball by the door. What did Leo want to do?",
+        "options": [
+          {"text": "Go swimming"},
+          {"text": "Play soccer at the park"},
+          {"text": "Bake a cake"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Leo said, 'No park today.' Where did he want to go?",
+          "What do you do with a soccer ball at the park?"
+        ],
+        "praise": "Right! The picture shows the ball, and the words say park. You put them together."
+      },
+      {
+        "type": "choose",
+        "say": "Leo pressed his nose to the window and sighed. How did Leo feel at the start?",
+        "options": [
+          {"picture": "happy", "text": "happy"},
+          {"picture": "angry", "text": "angry"},
+          {"picture": "sad", "text": "sad"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Leo could not go to the park. Would that make you glad?",
+          "A sigh is a long, slow breath out. People sigh when they are let down. What feeling is that?"
+        ],
+        "praise": "Yes, sad, because of the rain. You used a detail to describe Leo."
+      },
+      {
+        "type": "order",
+        "say": "Put the big events in order, first to last.",
+        "items": [
+          {"text": "Rain means no park today."},
+          {"text": "Leo and Ivy build a blanket fort."},
+          {"text": "Biscuit pulls the blanket down."},
+          {"text": "They build a bigger fort for three."}
+        ],
+        "hints": [
+          "What was the problem at the very start?",
+          "What happened right after the fort was built?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Picture 3 shows the sun out the window. What does that tell you about the end of the story?",
+        "options": [
+          {"text": "It got dark."},
+          {"text": "It began to snow."},
+          {"text": "The rain stopped."}
+        ],
+        "answer": 2,
+        "hints": [
+          "What was the weather at the start of the story?",
+          "If you can see the sun, is it still raining?"
+        ],
+        "praise": "Yes! The rain stopped. The picture showed you how the setting changed."
+      },
+      {
+        "type": "done",
+        "say": "You described the characters, the setting and the events, with words and pictures!",
+        "offscreen": "Pick a picture book and tell a grown-up one thing the pictures show that the words do not say."
+      }
+    ]
+  }
+}

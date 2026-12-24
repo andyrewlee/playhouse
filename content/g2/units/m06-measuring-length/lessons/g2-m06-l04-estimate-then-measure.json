@@ -1,0 +1,151 @@
+{
+  "id": "g2-m06-l04",
+  "order": 4,
+  "title": "Estimate, then measure",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.MD.A.3", "MP6"],
+  "objective": "Your child estimates lengths in inches, feet, centimeters and meters before measuring, using benchmarks they have measured for themselves (something about 1 centimeter, 1 inch, 1 foot and 1 meter long). They choose a sensible unit for the thing being estimated, check the estimate by measuring, and say how close it was.",
+  "objectiveChild": "I can make a smart guess about a length in inches, feet, centimeters or meters, then measure to check.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A wooden spoon or a large serving spoon",
+    "A 12-inch ruler with inches and centimeters",
+    "A measuring tape",
+    "A meter stick, or a measuring tape marked at 100 centimeters",
+    "A sheet of printer paper",
+    "Sticky notes",
+    "4 index cards",
+    "A book",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "estimate", "meaning": "A smart guess about a number, made by thinking about something you already know."},
+    {"word": "benchmark", "meaning": "Something whose length you know, used to help you estimate, like a sheet of paper that is about 1 foot long."},
+    {"word": "close", "meaning": "Not far off. An estimate of 8 inches is close to a real length of 9 inches."},
+    {"word": "about", "meaning": "Near, but not exactly."}
+  ],
+  "prerequisites": ["g2-m06-l03"],
+  "checks": [
+    {
+      "id": "g2-m06-l04-c1",
+      "prompt": "Hold up a book. Say: 'Without measuring, about how long is this book in inches? How did you decide?' Then: 'Now measure. How close were you?'",
+      "lookFor": "An estimate within a few inches of the real length, a reason that uses a benchmark (it's shorter than a ruler, or about 2 of my hand), and the difference between the estimate and the measurement.",
+      "ifNotYet": "Lay the ruler near the book without letting your child read it. 'Is the book longer or shorter than the ruler? About half? More than half?' Make one estimate a day this way for a week.",
+      "standards": ["2.MD.A.3"],
+      "milestone": "All checks right on one day, with a benchmark named for each estimate."
+    },
+    {
+      "id": "g2-m06-l04-c2",
+      "prompt": "Say: 'Which unit would you use to estimate a ladybug? A bed? A swimming pool? Estimate one of them.'",
+      "lookFor": "Centimeters (or inches) for the ladybug, feet (or inches) for the bed, meters (or feet) for the pool, and a sensible estimate with its unit.",
+      "ifNotYet": "Put out the centimeter edge, the ruler and the meter stick. 'Which one is closest in size to the thing?' Practice choosing units for 3 things a day.",
+      "standards": ["2.MD.A.3"],
+      "milestone": "All checks right on one day, with a benchmark named for each estimate."
+    },
+    {
+      "id": "g2-m06-l04-c3",
+      "prompt": "Point to a door. Say: 'About how tall is this door in meters? In feet?'",
+      "lookFor": "About 2 meters, and about 6 or 7 feet, reasoned from a benchmark such as a meter stick or the child's own height.",
+      "ifNotYet": "Stand the meter stick against the door and mark its top with a sticky note. 'How many more meter sticks to the top?' Then do the same with a 12-inch ruler and feet.",
+      "standards": ["2.MD.A.3"],
+      "milestone": "All checks right on one day, with a benchmark named for each estimate."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m06-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Estimate, then measure",
+        "instructions_parent": "Read each problem aloud if needed. Your child circles or writes each answer, using benchmarks like a paper clip for a centimeter and a sheet of paper for a foot. Have a ruler and measuring tape ready for problems 6 and 10.",
+        "items": [
+          {"type": "choice", "text": "Which unit would you use to estimate a ladybug?", "choices": ["centimeters", "meters"]},
+          {"type": "choice", "text": "Which unit would you use to estimate a hallway?", "choices": ["inches", "feet"]},
+          {"type": "problem", "text": "A sheet of printer paper is about 1 foot long. The kitchen table is about as long as 3 sheets of paper. About how many feet long is the table?", "answer": "box"},
+          {"type": "choice", "text": "Which estimate makes sense for a bathtub?", "choices": ["5 inches", "5 feet", "50 feet"]},
+          {"type": "choice", "text": "Which estimate makes sense for a paper clip?", "choices": ["3 centimeters", "3 meters"]},
+          {"type": "problem", "text": "Estimate your pencil in centimeters, then measure.\nEstimate: ___ cm     Measure: ___ cm\nHow far off? ___", "answer": "none"},
+          {"type": "problem", "text": "Kalani estimated a winter scarf is 40 inches long. It measured 45 inches. How far off was the estimate?", "answer": "box"},
+          {"type": "problem", "text": "Two estimates for a book that is 9 inches long: Zainab said 10 inches, Diego said 15 inches. Whose estimate was closer? By how much?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Estimate how tall a door is in meters.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Estimate the length of a room in feet. Then measure it with a measuring tape.\nEstimate: ___ feet     Measure: ___ feet\nHow far off? ___", "answer": "none"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "An estimate is a smart guess. Think of something you know, guess, then measure to check.", "show": [{"text": "estimate"}, {"text": "measure"}, {"text": "how close?"}]},
+      {
+        "type": "choose",
+        "say": "About how tall is a door?",
+        "options": [{"text": "about 2 centimeters"}, {"text": "about 2 meters"}, {"text": "about 20 meters"}],
+        "answer": 1,
+        "hints": [
+          "Is a centimeter tiny or big? Is a meter tiny or big?",
+          "Picture meter sticks standing on top of each other by a door. Would a few reach the top, or a whole tall pile?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the best estimate for the length of a new crayon?",
+        "options": [{"text": "about 9 meters"}, {"text": "about 90 centimeters"}, {"text": "about 9 centimeters"}],
+        "answer": 2,
+        "hints": [
+          "Is a crayon shorter or longer than a 12-inch ruler?",
+          "A crayon fits in your hand. Which unit is small enough to count across your hand?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which unit would you use to estimate how long a car is?",
+        "options": [{"text": "meters"}, {"text": "centimeters"}],
+        "answer": 0,
+        "hints": [
+          "Is a car small like a crayon, or big?",
+          "Would you rather count hundreds of tiny units, or a few big ones?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A sheet of printer paper is 11 inches long, just under 1 foot. A rug is about as long as 5 sheets of paper laid end to end. What is the best estimate for the rug?",
+        "options": [{"text": "about 5 inches"}, {"text": "about 5 feet"}, {"text": "about 50 feet"}],
+        "answer": 1,
+        "hints": [
+          "Each sheet of paper is about 1 of which unit?",
+          "5 sheets, each about a foot. Is the rug tiny, or as long as a grown-up is tall?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Jo estimated the table is 30 inches tall. It measured 28 inches. How far off was the estimate?",
+        "a": 30,
+        "b": 28,
+        "op": "-",
+        "options": [2, 28, 58],
+        "answer": 2,
+        "hints": [
+          "Which is more, the estimate or the measurement?",
+          "Count up from 28 to 30, one inch at a time."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ali estimated a pencil is 6 inches long. Mo estimated 20 inches. It measured 7 inches. Whose estimate was closer?",
+        "options": [{"text": "Ali"}, {"text": "Mo"}],
+        "answer": 0,
+        "hints": [
+          "How far is 6 from 7?",
+          "How far is 20 from 7? Is that more or less than Ali's?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You made smart guesses and checked them by measuring.",
+        "offscreen": "Estimate how tall your bed is in inches, then measure. How close were you?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "id": "g3-f01-l01",
+  "order": 1,
+  "title": "Prefixes that change meaning",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.3.3.a"],
+  "objective": "Your child identifies the most common prefixes and knows what each one means: un-, dis-, non-, in- and im- (not), re- (again), mis- (wrongly), pre- (before), over- (too much, or above), under- (too little, or below), sub- (under) and mid- (middle). Your child finds the prefix, reads the base word, then puts the two meanings together to explain the whole word: unsafe means not safe, and precook means cook before. Your child also checks that what is left after the prefix is a real word, so uncle and under are not split.",
+  "objectiveChild": "I can find a prefix, tell what it means, and use it to explain a whole word.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Index cards for prefix, base word and impostor cards, about 44",
+    "A kitchen package with a prefix word on it, such as unsalted butter",
+    "A sticky note",
+    "Two paper plates for sorting",
+    "A small toy",
+    "Paper and a pencil",
+    "A children's dictionary, if you have one"
+  ],
+  "vocabulary": [
+    {"word": "prefix", "meaning": "A word part added to the start of a word that changes its meaning, like un in unsafe."},
+    {"word": "base word", "meaning": "The word you have left when you take off a prefix or a suffix, like safe in unsafe."},
+    {"word": "meaning", "meaning": "What a word tells you or stands for."}
+  ],
+  "prerequisites": ["g2-f02-l02", "g2-f02-l01"],
+  "checks": [
+    {
+      "id": "g3-f01-l01-c1",
+      "prompt": "Write in a column: impossible, nonstop, misread, overcook. 'Read each word. Show me the prefix and tell me what the whole word means.'",
+      "lookFor": "All four read correctly. Impossible means not possible, nonstop means without stopping, misread means read wrongly, overcook means cook too much. Your child names the prefix in each one (im, non, mis, over).",
+      "ifNotYet": "Make a prefix card for each one with its meaning on the back. Your child reads the base word first, flips the prefix card to read its meaning, then says the whole meaning in a sentence. Practice four words a day for about a week.",
+      "standards": ["RF.3.3.a"],
+      "milestone": "Secure: 4 of 4 read and explained without a hint."
+    },
+    {
+      "id": "g3-f01-l01-c2",
+      "prompt": "Say: 'Make a word that means heat before.' Then: 'Make a word that means not correct.' Then: 'Make a word that means below the water.' Your child says and writes each word.",
+      "lookFor": "preheat, incorrect, underwater. Your child can say which part of each word gives which part of the meaning.",
+      "ifNotYet": "Lay out the prefix cards face up, meaning side showing. Say the meaning, and your child finds the card whose meaning matches, then adds the base word. Do three a day for a week.",
+      "standards": ["RF.3.3.a"],
+      "milestone": "Secure: all three made and spelled correctly without a hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-f01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Prefixes that change meaning",
+        "instructions_parent": "Read any sentence aloud. For 1 to 6, your child circles the prefix and writes what the word means in the box. For 7 to 10, your child writes the word in the box.",
+        "items": [
+          {"type": "problem", "text": "preview", "answer": "box", "big": true, "box_width": 3.4},
+          {"type": "problem", "text": "disobey", "answer": "box", "big": true, "box_width": 3.4},
+          {"type": "problem", "text": "misunderstand", "answer": "box", "big": true, "box_width": 3.4},
+          {"type": "problem", "text": "The flight board at the airport says: Lagos, **nonstop**. What does nonstop mean?", "answer": "box", "box_width": 3.4},
+          {"type": "problem", "text": "The noodle box says: Do not **overcook**. What does overcook mean?", "answer": "box", "box_width": 3.4},
+          {"type": "problem", "text": "Amara's water bottle says: **Refill** and reuse. What does refill mean?", "answer": "box", "box_width": 3.4},
+          {"type": "problem", "text": "Hamid's puzzle is missing 3 pieces. Write a word that means not complete.", "answer": "box", "box_width": 2.4},
+          {"type": "problem", "text": "Write the word for a ship that travels under the sea.", "answer": "box", "box_width": 2.4},
+          {"type": "problem", "text": "Grandma Lupe's rice is still hard in the middle. Write a word that means cooked too little.", "answer": "box", "box_width": 2.4},
+          {"type": "problem", "text": "Swim lessons are on Wednesday. Write one word that means the middle of the week.", "answer": "box", "box_width": 2.4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A prefix goes at the start of a word and changes what it means. Un plus safe makes unsafe, which means not safe.", "show": [{"text": "un"}, {"text": "safe"}, {"text": "unsafe"}]},
+      {
+        "type": "choose",
+        "say": "What does the prefix in impossible mean?",
+        "options": [{"text": "not"}, {"text": "again"}, {"text": "before"}],
+        "answer": 0,
+        "hints": ["Cover im. What word is left? Now put im back.", "Something impossible can't happen. Which meaning makes the word mean can't happen?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word means to heat before?",
+        "options": [{"text": "reheat"}, {"text": "overheat"}, {"text": "preheat"}],
+        "answer": 2,
+        "hints": ["All three end in heat. Look only at the prefixes. Which prefix means before?", "Re means again, and over means too much. Which prefix is left?"]
+      },
+      {
+        "type": "sort",
+        "say": "Read each word. Does its prefix mean not, or again?",
+        "bins": [{"text": "Not"}, {"text": "Again"}],
+        "items": [
+          {"text": "unfair", "bin": 0},
+          {"text": "dishonest", "bin": 0},
+          {"text": "nonfiction", "bin": 0},
+          {"text": "rewrite", "bin": 1},
+          {"text": "reread", "bin": 1},
+          {"text": "rebuild", "bin": 1}
+        ],
+        "hints": ["Cover the prefix and read the base word. Then say: not fair, or fair again?", "Un, dis and non all mean not. Re means again. Find the prefix in each word."]
+      },
+      {
+        "type": "choose",
+        "say": "A submarine travels below the waves. What does the prefix sub mean?",
+        "options": [{"text": "above"}, {"text": "under"}, {"text": "middle"}],
+        "answer": 1,
+        "hints": ["Think of a subway train. Where does it run, up in the sky or down below the street?", "Below and beneath mean the same thing. Which option means below?"]
+      },
+      {
+        "type": "choose",
+        "say": "Mia overslept and missed the bus. What does overslept mean?",
+        "options": [{"text": "slept too long"}, {"text": "slept again"}, {"text": "did not sleep"}],
+        "answer": 0,
+        "hints": ["What does over mean when you overcook food?", "Mia missed the bus. Did she sleep too little, or too much?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word means the middle of the night?",
+        "options": [{"text": "overnight"}, {"text": "midnight"}, {"text": "tonight"}],
+        "answer": 1,
+        "hints": ["Which prefix means middle?", "Overnight means all through the night, and tonight means this night. What is left?"]
+      },
+      {
+        "type": "choose",
+        "say": "In which word is un NOT a prefix?",
+        "options": [{"text": "unlock"}, {"text": "unpack"}, {"text": "uncle"}],
+        "answer": 2,
+        "hints": ["Cover un in each word. Is a real word left?", "Lock and pack are real words. Cover un in the first word. Is cle a word?"]
+      },
+      {
+        "type": "build-word",
+        "say": "Spell incorrect. Spell the prefix in, then the base word correct.",
+        "word": "incorrect",
+        "letters": ["i", "n", "c", "o", "r", "r", "e", "c", "t", "m"],
+        "hints": ["The prefix in means not. Start with i and n.", "Now spell correct: c, o, double r, e, c, t."]
+      },
+      {"type": "done", "say": "You can find a prefix and use it to explain a word! Now let's play away from the screen.", "offscreen": "Prefix hunt: look at a cereal box, a game box or a page of a book and find three words with a prefix. Tell a grown-up what each prefix means and what the whole word means."}
+    ]
+  }
+}

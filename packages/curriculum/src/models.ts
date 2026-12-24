@@ -1,0 +1,203 @@
+/**
+ * Math tools: a fraction bar, a number line, an array and the like, as plain data.
+ *
+ * One `Model` is drawn the same everywhere (@playhouse/art `modelArt`): as a picture on any screen or
+ * choice, riding a thing in a game, on a worksheet, and as something to work with (the "model"
+ * screen, where the child sets the tool and the model is what it should show).
+ */
+import * as Schema from "effect/Schema"
+
+export type Model =
+	/** `shaded` of `parts` equal parts of one whole. */
+	| { kind: "fraction"; parts: number; shaded: number; as?: "bar" | "circle" }
+	/** `from` to `to`, each unit cut in `parts` (default 1), with a point at `point`. */
+	| { kind: "number-line"; from: number; to: number; parts?: number; point: number }
+	/** Rows and columns of squares. */
+	| { kind: "array"; rows: number; columns: number }
+	/** Points on a grid from `min` (default 0) to `max` both ways. */
+	| { kind: "coordinate-plane"; min?: number; max: number; points: { x: number; y: number }[] }
+	| { kind: "clock"; hour: number; minute: number }
+	| { kind: "base-ten"; hundreds?: number; tens: number; ones: number }
+	/** Seen, not set: an angle of so many degrees. */
+	| { kind: "angle"; degrees: number }
+
+export const MODEL_KINDS = [
+	"fraction",
+	"number-line",
+	"array",
+	"coordinate-plane",
+	"clock",
+	"base-ten",
+	"angle",
+] as const
+
+/** What each math tool shows, with an example: for agents. */
+export const MODEL_TOOLS: { readonly [K in Model["kind"]]: { about: string; example: Model } } = {
+	fraction: {
+		about: 'Equal parts of one whole, some colored. as: "bar" (the default) or "circle".',
+		example: { kind: "fraction", parts: 4, shaded: 3 },
+	},
+	"number-line": {
+		about: "A line from one whole number to another, each unit cut in equal parts, with a point.",
+		example: { kind: "number-line", from: 0, to: 2, parts: 4, point: 0.75 },
+	},
+	array: {
+		about: "Rows and columns of squares, for multiplying and area.",
+		example: { kind: "array", rows: 3, columns: 4 },
+	},
+	"coordinate-plane": {
+		about: "Points on a grid. Give min for a grid with negative numbers.",
+		example: { kind: "coordinate-plane", max: 6, points: [{ x: 2, y: 5 }] },
+	},
+	clock: {
+		about: "A clock face showing a time.",
+		example: { kind: "clock", hour: 3, minute: 30 },
+	},
+	"base-ten": {
+		about: "Hundreds, tens and ones blocks.",
+		example: { kind: "base-ten", hundreds: 1, tens: 2, ones: 4 },
+	},
+	angle: { about: "An angle of so many degrees.", example: { kind: "angle", degrees: 60 } },
+}
+
+const opt = Schema.optionalKey
+const whole = (min: number, max: number) =>
+	Schema.Finite.check(
+		Schema.makeFilter((n: number) =>
+			Number.isInteger(n) && n >= min && n <= max
+				? undefined
+				: `must be a whole number from ${min} to ${max}`,
+		),
+	)
+
+export const ModelSchema = Schema.Union([
+	Schema.Struct({
+		kind: Schema.Literal("fraction"),
+		parts: whole(1, 24),
+		shaded: whole(0, 24),
+		as: opt(Schema.Literals(["bar", "circle"])),
+	}),
+	Schema.Struct({
+		kind: Schema.Literal("number-line"),
+		from: whole(-1000, 1000),
+		to: whole(-1000, 1000),
+		parts: opt(whole(1, 12)),
+		point: Schema.Finite,
+	}),
+	Schema.Struct({ kind: Schema.Literal("array"), rows: whole(1, 12), columns: whole(1, 12) }),
+	Schema.Struct({
+		kind: Schema.Literal("coordinate-plane"),
+		min: opt(whole(-10, 0)),
+		max: whole(2, 12),
+		points: Schema.mutable(Schema.Array(Schema.Struct({ x: whole(-10, 12), y: whole(-10, 12) }))),
+	}),
+	Schema.Struct({ kind: Schema.Literal("clock"), hour: whole(1, 12), minute: whole(0, 59) }),
+	Schema.Struct({
+		kind: Schema.Literal("base-ten"),
+		hundreds: opt(whole(0, 9)),
+		tens: whole(0, 19),
+		ones: whole(0, 19),
+	}),
+	Schema.Struct({ kind: Schema.Literal("angle"), degrees: whole(1, 359) }),
+])
+
+const TICKS = 40
+
+/** What can't be drawn or answered about a model of the right shape, or undefined. */
+export function modelProblem(model: Model): string | undefined {
+	switch (model.kind) {
+		case "fraction":
+			return model.shaded > model.parts ? "shaded can't be more than parts" : undefined
+		case "number-line": {
+			const parts = model.parts ?? 1
+			if (model.from >= model.to) return "from must be less than to"
+			if ((model.to - model.from) * parts > TICKS) return `a line can have at most ${TICKS} steps`
+			if (model.point < model.from || model.point > model.to) return "the point must be on the line"
+			const at = (model.point - model.from) * parts
+			return Math.abs(at - Math.round(at)) < 1e-3 ? undefined : "the point must be on a tick"
+		}
+		case "coordinate-plane": {
+			const min = model.min ?? 0
+			if (model.points.length === 0 || model.points.length > 6) return "give 1 to 6 points"
+			return model.points.some((p) => [p.x, p.y].some((n) => n < min || n > model.max))
+				? "every point must be on the grid"
+				: undefined
+		}
+		default:
+			return undefined
+	}
+}
+
+const plural = (n: number, one: string) => `${n} ${one}${n === 1 ? "" : "s"}`
+
+/** What a model shows, in words that don't give the answer's name away: for screen readers and speech. */
+export function modelLabel(model: Model): string {
+	switch (model.kind) {
+		case "fraction":
+			return `a ${model.as === "circle" ? "circle" : "bar"} in ${plural(model.parts, "equal part")}, ${model.shaded} shaded`
+		case "number-line":
+			return `a number line from ${model.from} to ${model.to}, with a point at ${Number(model.point.toFixed(3))}`
+		case "array":
+			return `${plural(model.rows, "row")} of ${model.columns}`
+		case "coordinate-plane":
+			return `a grid with ${model.points.length === 1 ? "a point" : "points"} at ${model.points.map((p) => `(${p.x}, ${p.y})`).join(" and ")}`
+		case "clock":
+			return `a clock, short hand by ${model.hour}, long hand at ${model.minute} minutes`
+		case "base-ten":
+			return [
+				model.hundreds ? plural(model.hundreds, "hundred") : "",
+				plural(model.tens, "ten"),
+				plural(model.ones, "one"),
+			]
+				.filter(Boolean)
+				.join(", ")
+		case "angle":
+			return `an angle of ${model.degrees} degrees`
+	}
+}
+
+/** The tool as the child finds it, before setting it. */
+export function blankModel(model: Model): Model {
+	switch (model.kind) {
+		case "fraction":
+			return { ...model, shaded: 0 }
+		case "number-line":
+			return { ...model, point: model.from }
+		case "array":
+			return { ...model, rows: 1, columns: 1 }
+		case "coordinate-plane":
+			return { ...model, points: [] }
+		case "clock":
+			return { ...model, hour: 12, minute: 0 }
+		case "base-ten":
+			return {
+				...model,
+				...(model.hundreds === undefined ? {} : { hundreds: 0 }),
+				tens: 0,
+				ones: 0,
+			}
+		case "angle":
+			return model
+	}
+}
+
+const value = (m: Extract<Model, { kind: "base-ten" }>) =>
+	(m.hundreds ?? 0) * 100 + m.tens * 10 + m.ones
+
+/** Whether the tool as set shows what was asked. Blocks count by what they are worth. */
+export function modelMatches(set: Model, asked: Model): boolean {
+	if (set.kind === "base-ten" && asked.kind === "base-ten") return value(set) === value(asked)
+	if (set.kind === "number-line" && asked.kind === "number-line")
+		return Math.abs(set.point - asked.point) < 1e-3
+	if (set.kind === "coordinate-plane" && asked.kind === "coordinate-plane") {
+		const key = (p: { x: number; y: number }) => `${p.x},${p.y}`
+		const want = new Set(asked.points.map(key))
+		return set.points.length === want.size && set.points.every((p) => want.has(key(p)))
+	}
+	if (set.kind === "fraction" && asked.kind === "fraction") return set.shaded === asked.shaded
+	if (set.kind === "array" && asked.kind === "array")
+		return set.rows === asked.rows && set.columns === asked.columns
+	if (set.kind === "clock" && asked.kind === "clock")
+		return set.hour === asked.hour && set.minute === asked.minute
+	return false
+}

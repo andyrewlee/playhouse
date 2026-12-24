@@ -1,0 +1,155 @@
+{
+  "id": "g4-m09-l03",
+  "order": 3,
+  "title": "Groups of a fraction",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NF.B.4.b", "MP7"],
+  "objective": "Your child understands a whole number times a fraction as equal groups of that fraction, and rewrites it as a multiple of a unit fraction. 3 × 2/5 is 3 groups of 2/5. Each group is 2 fifths, so there are 6 fifths in all: 3 × 2/5 = 6 × 1/5 = 6/5. They show this with paper pieces and drawings and write the matching equations.",
+  "objectiveChild": "I can show 3 × 2/5 as 3 groups of 2 fifths and tell how many fifths that is.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Three small plates or bowls",
+    "Paper strips of the same length",
+    "A ruler",
+    "Scissors",
+    "A granola bar",
+    "Crackers",
+    "A die",
+    "Index cards",
+    "Colored pencils",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "equal groups", "meaning": "Groups that each hold the same amount. 3 × 2/5 means 3 equal groups of 2/5."},
+    {"word": "factor", "meaning": "A number you multiply. In 3 × 2/5, the factors are 3 and 2/5."},
+    {"word": "product", "meaning": "The answer to a multiplication. The product of 3 × 2/5 is 6/5."},
+    {"word": "unit fraction", "meaning": "A fraction with 1 on top, one equal piece of a whole, such as 1/5."}
+  ],
+  "prerequisites": ["g4-m09-l02", "g4-m09-l01"],
+  "checks": [
+    {
+      "id": "g4-m09-l03-c1",
+      "prompt": "Say: 'Draw 4 × 2/3 as groups of thirds. How many thirds are there in all? Write the equation with a unit fraction in it.'",
+      "lookFor": "4 groups, each with 2 thirds, 8 thirds in all: 4 × 2/3 = 8 × 1/3 = 8/3.",
+      "ifNotYet": "Put 2 one-third pieces on each of 4 plates and count the thirds together. Write the equation under the plates. Ask again on a new day with 3 × 2/4.",
+      "standards": ["4.NF.B.4.b"],
+      "milestone": "All checks right on one day, each with the unit fraction step written."
+    },
+    {
+      "id": "g4-m09-l03-c2",
+      "prompt": "Write 3 × 3/10 on paper. Say: 'Write this as a multiple of 1/10. What fraction is it?'",
+      "lookFor": "3 × 3/10 = 9 × 1/10 = 9/10.",
+      "ifNotYet": "Ask 'How many tenths are in one group of 3/10? How many groups?' Draw 3 boxes with 3 tenths in each. Ask again with 4 × 2/10.",
+      "standards": ["4.NF.B.4.b"],
+      "milestone": "All checks right on one day, each with the unit fraction step written."
+    },
+    {
+      "id": "g4-m09-l03-c3",
+      "prompt": "Say: 'Write 6/8 as a whole number times a fraction in eighths, in two different ways.'",
+      "lookFor": "Any two of 6 × 1/8, 3 × 2/8, 2 × 3/8 and 1 × 6/8. Your child explains that each one makes 6 eighths.",
+      "ifNotYet": "Lay out 6 one-eighth pieces and group them: in 3 groups of 2, then in 2 groups of 3. Write an equation for each grouping. Ask again with 6/10.",
+      "standards": ["4.NF.B.4.b"],
+      "milestone": "All checks right on one day, each with the unit fraction step written."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m09-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Groups of a fraction",
+        "instructions_parent": "Your child fills in both boxes for each problem, first as a number of unit fractions and then as one fraction. They draw the groups for problem 10 in the work space.",
+        "items": [
+          {"type": "equation", "text": "2 plates each hold 2/5 of a granola bar.", "expression": "2 × 2/5 = ___ × 1/5 = ___"},
+          {"type": "equation", "expression": "3 × 2/3 = ___ × 1/3 = ___"},
+          {"type": "equation", "expression": "4 × 2/4 = ___ × 1/4 = ___"},
+          {"type": "equation", "text": "3 glasses each hold 3/10 of a liter of milk.", "expression": "3 × 3/10 = ___ × 1/10 = ___"},
+          {"type": "equation", "expression": "2 × 5/6 = ___ × 1/6 = ___"},
+          {"type": "equation", "text": "4 kids each eat 3/8 of a pizza.", "expression": "4 × 3/8 = ___ × 1/8 = ___"},
+          {"type": "equation", "expression": "6 × 2/12 = ___ × 1/12 = ___"},
+          {"type": "problem", "text": "Hiroshi pours 2/6 of a cup of water into a plant pot 4 times. Write 2/6 + 2/6 + 2/6 + 2/6 as a whole number times a fraction.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write 8/10 as a whole number times a fraction in tenths, in two different ways.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Wanjiru says 4 × 2/3 = 8/12. Draw groups to show what 4 × 2/3 really is.", "answer": "lines", "lines": 1, "work": 0.7}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "3 × 2/5 means 3 groups of 2/5. Each group is 2 fifths, so there are 6 fifths in all. 3 × 2/5 = 6 × 1/5 = 6/5.", "show": [{"text": "2/5 + 2/5 + 2/5"}, {"text": "6 × 1/5"}, {"text": "6/5"}]},
+      {
+        "type": "equation",
+        "say": "3 groups, with 2 fifths in each group. How many fifths in all?",
+        "a": 3,
+        "b": 2,
+        "op": "×",
+        "options": [5, 6, 8],
+        "answer": 6,
+        "hints": [
+          "How many fifths are in one group?",
+          "Count the fifths by 2s, once for each group."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "4 × 2/3 is the same as which multiple of 1/3?",
+        "options": [{"text": "6 × 1/3"}, {"text": "2 × 1/12"}, {"text": "8 × 1/3"}],
+        "answer": 2,
+        "hints": [
+          "4 groups of 2 thirds. How many thirds is that?",
+          "Count by 2s, once for each of the 4 groups."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "5 groups of 3 eighths. How many eighths in all?",
+        "a": 5,
+        "b": 3,
+        "op": "×",
+        "options": [8, 15, 18],
+        "answer": 15,
+        "hints": [
+          "How many eighths are in each group?",
+          "Count by 3s, once for each group."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the same as 2 × 3/4?",
+        "options": [{"text": "6/4"}, {"text": "6/8"}, {"text": "5/4"}],
+        "answer": 0,
+        "hints": [
+          "2 groups of 3 fourths. Do the pieces stay fourths?",
+          "Count the fourths in both groups together."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which addition shows 3 × 2/6?",
+        "options": [{"text": "3/6 + 2/6"}, {"text": "2/6 + 2/6 + 2/6"}, {"text": "2/6 + 2/6"}],
+        "answer": 1,
+        "hints": [
+          "3 × 2/6 means how many groups of 2/6?",
+          "Find the addition that has 2/6 three times."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "6 × 1/5 = 6/5. Which other product also equals 6/5?",
+        "options": [{"text": "3 × 2/5"}, {"text": "2 × 2/5"}, {"text": "6 × 6/5"}],
+        "answer": 0,
+        "hints": [
+          "Find how many fifths each product makes.",
+          "You need 6 fifths in all. Which groups of fifths add up to that?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You turned groups of a fraction into a number of unit fractions.",
+        "offscreen": "Draw 4 × 3/10 as groups of tenths. Tell a grown-up how many tenths there are in all."
+      }
+    ]
+  }
+}

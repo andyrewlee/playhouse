@@ -1,0 +1,122 @@
+{
+  "id": "g1-h01-l03",
+  "order": 3,
+  "title": "Two sides of a story",
+  "strand": "history",
+  "domain": "Civics",
+  "standards": ["D2.Civ.10.K-2"],
+  "objective": "Your child looks at one object from two sides of a table and one event from two people's places. They tell another person's point of view with a reason, and compare it with their own.",
+  "objectiveChild": "I can tell your side and my side, and say how they are alike and different.",
+  "durationMin": 22,
+  "sessions": 3,
+  "materials": [
+    "Paper with a large 6 on it",
+    "A teapot, mug or stuffed animal with different sides",
+    "Two chairs",
+    "20 dry beans",
+    "Slips of paper",
+    "2 pencils and crayons"
+  ],
+  "vocabulary": [
+    { "word": "point of view", "meaning": "How something looks to you, or what you think about it and why." },
+    { "word": "agree", "meaning": "To think the same." },
+    { "word": "disagree", "meaning": "To think something different." },
+    { "word": "reason", "meaning": "The why. It often comes after the word because." },
+    { "word": "neighbor", "meaning": "A person who lives near you." }
+  ],
+  "prerequisites": ["g1-h01-l02"],
+  "checks": [
+    {
+      "id": "g1-h01-l03-c1",
+      "prompt": "Say: 'A family gets a puppy that barks a lot. Tell me what the kids think and why. Tell me what the person next door thinks and why.'",
+      "lookFor": "Two different views, each with a reason that fits that person.",
+      "ifNotYet": "Act out one small event a day with puppets, and have your child give each puppet a 'because'.",
+      "standards": ["D2.Civ.10.K-2"],
+      "milestone": "Tells another person's point of view with a reason and compares it with their own."
+    },
+    {
+      "id": "g1-h01-l03-c2",
+      "prompt": "Say: 'What is something that you and I see differently? Tell me my side, and then your side. Is there anything we both want?'",
+      "lookFor": "Your side told fairly, their own side, and one thing that is shared.",
+      "ifNotYet": "Change chairs when you talk about it. Your child has to answer as you, and you answer as them.",
+      "standards": ["D2.Civ.10.K-2"],
+      "milestone": "Tells another person's point of view with a reason and compares it with their own."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-h01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Two sides of a story",
+        "instructions_parent": "Read each question aloud. Listen for a reason on both sides. In 7, ask your child how they decided.",
+        "items": [
+          { "type": "problem", "text": "What does point of view mean?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "You and a friend sit on opposite sides of a cat. You see its face. What does your friend see?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "It rains all day. Who might be glad? Who might be sad? Give a reason for each.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "In Des Moines, what did the neighbors of the chickens want? What did the owners want?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw one swing and two children who both want it. Give each one a bubble that says why.", "answer": "space", "space": 1.8 },
+          { "type": "problem", "text": "Your sister wants quiet, and you want to play the drum. What could you do that both of you would be all right with?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Theo says, \"The cup broke by itself.\" Mia says, \"I saw the ball hit it.\" Is this two points of view, or do we need to find out what happened? How could we?", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Is it a six or a nine? It depends on where you sit!", "show": [{ "numeral": "6" }, { "numeral": "9" }] },
+      {
+        "type": "choose",
+        "say": "Ben sits in front of an elephant. Kim sits behind it. What does Kim see?",
+        "options": [{ "text": "the trunk" }, { "text": "the tail" }, { "text": "the same as Ben" }],
+        "answer": 1,
+        "hints": ["Walk around the elephant in your mind. Where is Kim?", "Which part is at the back?"]
+      },
+      {
+        "type": "choose",
+        "say": "Snow falls all night. Who is most likely to say, 'Oh no, so much work'?",
+        "options": [{ "text": "a person who clears the roads" }, { "text": "a kid with a sled" }, { "text": "a snowman" }],
+        "answer": 0,
+        "hints": ["What does each one have to do in the morning?", "Who has to move all that snow?"]
+      },
+      {
+        "type": "sort",
+        "say": "A rooster crows at five in the morning. Who would say it?",
+        "bins": [{ "text": "Rooster's owner" }, { "text": "Sleepy neighbor" }],
+        "items": [
+          { "text": "I love my bird.", "bin": 0 },
+          { "text": "Please, I need to rest.", "bin": 1 },
+          { "text": "I raised him from a chick.", "bin": 0 },
+          { "text": "He wakes my baby.", "bin": 1 }
+        ],
+        "hints": ["Who takes care of the rooster?", "Who only hears it through the window?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one tells the other person's side fairly?",
+        "options": [
+          { "text": "You want the window open because you are bad." },
+          { "text": "You are wrong." },
+          { "text": "You want the window open because you feel hot." }
+        ],
+        "answer": 2,
+        "hints": ["Would the other person say, 'Yes, that's why'?", "Look for a real reason after the word because."]
+      },
+      {
+        "type": "choose",
+        "say": "I know why you want to stay up late. Do I have to say yes?",
+        "options": [{ "text": "Yes, if I understand, I must agree." }, { "text": "No, I can understand and still say no." }],
+        "answer": 1,
+        "hints": ["Is knowing why the same as saying yes?", "Think of a time someone knew what you wanted, and the answer was no."]
+      },
+      {
+        "type": "choose",
+        "say": "Two kids want one ball. What should they do first?",
+        "options": [{ "text": "Grab it." }, { "text": "Hide it." }, { "text": "Ask each other why they want it." }],
+        "answer": 2,
+        "hints": ["What do they need to know to find a good plan?", "Maybe one wants to throw it, and one wants to sit on it!"]
+      },
+      { "type": "done", "say": "You can stand in somebody else's shoes!", "offscreen": "Tell a grown-up about their day as if you were them. Did you get it right?" }
+    ]
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "id": "g5-r02-l06",
+  "order": 6,
+  "title": "Several accounts, several points of view",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.5.6", "RI.5.9"],
+  "objective": "Your child reads three accounts of the return of gray wolves to Yellowstone National Park, a news article, a rancher's story and a park scientist's notebook, and analyzes the important similarities and differences in the points of view they represent. Then they combine information from all three to speak and write about the topic knowledgeably.",
+  "objectiveChild": "I can compare several accounts of the same event and their points of view, and combine information from several texts to explain a topic.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The three accounts of wolves returning to Yellowstone, printed in large type",
+    "Sticky notes in three colors",
+    "A large sheet of paper",
+    "A dinner plate to trace",
+    "A sheet of paper for a three-column chart",
+    "Index cards",
+    "Three chairs",
+    "Yarn or string",
+    "Tape",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "account", "meaning": "A telling of what happened."},
+    {"word": "point of view", "meaning": "How a person sees an event, shaped by who they are, what they do and what they care about."},
+    {"word": "firsthand account", "meaning": "A telling by someone who was there and saw or did it."},
+    {"word": "secondhand account", "meaning": "A telling by someone who learned about an event from others and from study."},
+    {"word": "pack", "meaning": "A family group of wolves that lives and hunts together."},
+    {"word": "biologist", "meaning": "A scientist who studies living things."}
+  ],
+  "prerequisites": ["g5-r02-l05", "g4-r02-l06"],
+  "checks": [
+    {
+      "id": "g5-r02-l06-c1",
+      "prompt": "Ask: 'How are Dale's and Ana's points of view alike and different? Why do you think each one sees the wolves that way?'",
+      "lookFor": "Different: Dale sees the wolves as a cost and a worry because they killed two of his calves and he now checks his herd at night; Ana is excited by taller willows, beavers and nervous elk, but careful, because her job is to measure and keep asking questions. Alike: both care about wild animals and both have watched the wolves change things.",
+      "ifNotYet": "Fill in the chart rows What they focus on and How they feel together. Ask 'What does Dale stand to lose? What is Ana's job?' Then ask the question again.",
+      "standards": ["RI.5.6"],
+      "milestone": "Analyzes similarities and differences in the points of view of several accounts."
+    },
+    {
+      "id": "g5-r02-l06-c2",
+      "prompt": "Ask: 'Explain how the return of wolves has affected Yellowstone and the people near it. Use information from all three accounts.'",
+      "lookFor": "Wolves came back from Canada in 1995 and 1996 (article); elk moved more and some willows grew taller, bringing back beavers and songbirds (article, Ana); scientists aren't sure how much was the wolves, since wet years help willows (Ana, article); ranchers like Dale lost animals and work harder to protect them (Dale, article); visitors come to see wolves (article). Information from each account.",
+      "ifNotYet": "Ask one question at a time, such as 'What happened to the willows?', and find the answer in each account before joining the answers.",
+      "standards": ["RI.5.9"],
+      "milestone": "Combines information from several texts to speak knowledgeably about a topic."
+    },
+    {
+      "id": "g5-r02-l06-c3",
+      "prompt": "Ask: 'How is the point of view of the article different from Dale's and Ana's?'",
+      "lookFor": "The article is secondhand and covers many sides calmly (elk, trees, beavers, ranchers, visitors) without saying I or taking a side; Dale and Ana tell what they saw and felt from their own positions.",
+      "ifNotYet": "Look for I and my in each account. Ask 'Does the article tell how the writer feels? Does it give both good and bad effects?'",
+      "standards": ["RI.5.6"],
+      "milestone": "Contrasts the point of view of a secondhand account with firsthand accounts."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-r02-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Several accounts, several points of view",
+        "instructions_parent": "Reread the three accounts together, with your child reading the article alone. Then read each task aloud and let your child write the answers. The paragraph in problem 9 uses information from all three accounts.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Who tells each account? Which accounts are firsthand?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What does Dale focus on? How does he feel, and why?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What does Ana focus on? How does she feel, and why?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name one fact that appears in both the article and Dale's story. How is the point of view different?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name one fact that appears in both the article and Ana's notebook.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "On what does Dale agree with Ana, even though their points of view differ?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Amara's little brother says, \"Ana proved the wolves made the willows grow.\" Why does Ana say, \"One creek does not prove that wolves caused all of this\"? Which other account says something similar?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Olu is writing a school report on wolves and needs facts from beyond the two firsthand accounts. What does the article tell that neither Dale nor Ana tells?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Olu's report needs a paragraph of five or six sentences explaining how the return of wolves has affected Yellowstone and the people near it. Write it, using information from all three accounts.", "answer": "lines", "lines": 6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read the three accounts of wolves returning to Yellowstone together before this game. Your child compares points of view and combines information from all three.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Several accounts of the same event can show different points of view. Who a person is and what they care about shapes what they notice.",
+        "show": {"text": "Article: many sides | Dale: rancher | Ana: scientist"}
+      },
+      {
+        "type": "choose",
+        "say": "How does Dale feel about the wolves coming back?",
+        "options": [
+          {"text": "Thrilled, because he loves watching them"},
+          {"text": "Worried and upset, because wolves killed two of his calves"},
+          {"text": "He doesn't care either way."}
+        ],
+        "answer": 1,
+        "hints": [
+          "What did Dale find in the pasture behind his barn?",
+          "Dale says people in the city cheered. Did he cheer too?"
+        ],
+        "praise": "Yes. His experience as a rancher shapes how he feels."
+      },
+      {
+        "type": "sort",
+        "say": "Who would say each thing, Dale or Ana?",
+        "bins": [{"text": "Dale"}, {"text": "Ana"}],
+        "items": [
+          {"text": "I check on my herd late at night now.", "bin": 0},
+          {"text": "Nobody paid me for the lost sleep.", "bin": 0},
+          {"text": "Many willows here are taller than my head.", "bin": 1},
+          {"text": "One creek does not prove that wolves caused all of this.", "bin": 1}
+        ],
+        "hints": [
+          "Who has a herd of cattle? Who measures willows?",
+          "A scientist is careful about what the evidence proves. Who is the scientist?"
+        ],
+        "praise": "Nice sorting. You can tell each point of view by what the person notices."
+      },
+      {
+        "type": "choose",
+        "say": "Why might Dale and Ana see the wolves so differently?",
+        "options": [
+          {"text": "Dale's job is raising cattle, and Ana's job is studying the park."},
+          {"text": "They read different newspapers."},
+          {"text": "Dale has never seen a wolf."}
+        ],
+        "answer": 0,
+        "hints": [
+          "What does each person do for work?",
+          "What does each person gain or lose when the wolves come back?"
+        ],
+        "praise": "Right. Their positions shape their points of view."
+      },
+      {
+        "type": "choose",
+        "say": "What do all three accounts agree on?",
+        "options": [
+          {"text": "The wolves have caused only good changes."},
+          {"text": "The wolves should be taken away again."},
+          {"text": "The wolves are back, and they are changing things in and around the park."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Does Dale think all the changes are good? Does Ana?",
+          "Which choice would the reporter, Dale and Ana all accept?"
+        ],
+        "praise": "Yes. Different points of view can still share some facts."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence combines information from the article and Ana's notebook?",
+        "options": [
+          {"text": "Wolves came from Canada in 1995 and 1996, and now Ana sees beavers building dams with taller willows."},
+          {"text": "Dale bought two big guard dogs."},
+          {"text": "Yellowstone is the first national park in the world."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Look for a sentence with a fact from the article and something Ana saw.",
+          "Which sentence has two parts, from two different accounts?"
+        ],
+        "praise": "Right. Joining two sources makes you sound like an expert."
+      },
+      {
+        "type": "choose",
+        "say": "A friend asks: did the wolves make the willows grow back? Which answer uses the texts best?",
+        "options": [
+          {"text": "Yes, definitely. The wolves did it all."},
+          {"text": "Probably partly. Elk move more now and willows are taller, but scientists aren't sure how much was wet years or other causes."},
+          {"text": "No. Willows have nothing to do with wolves."}
+        ],
+        "answer": 1,
+        "hints": [
+          "What does Ana say she has to be careful about?",
+          "What does the article say scientists still disagree about?"
+        ],
+        "praise": "Yes. You combined the accounts and kept the uncertainty, like a real expert."
+      },
+      {
+        "type": "done",
+        "say": "You compared points of view and combined several accounts!",
+        "offscreen": "Ask two people in your family about the same event, like a trip or a game. Tell your grown-up how their accounts were alike and different."
+      }
+    ]
+  }
+}

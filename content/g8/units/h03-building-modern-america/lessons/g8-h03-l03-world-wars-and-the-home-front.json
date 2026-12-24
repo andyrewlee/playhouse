@@ -1,0 +1,288 @@
+{
+  "id": "g8-h03-l03",
+  "order": 3,
+  "title": "World wars and the home front",
+  "strand": "history",
+  "domain": "History",
+  "standards": [
+    "D2.His.12.6-8",
+    "D2.His.17.6-8"
+  ],
+  "objective": "Your child questions two presidential orders, a letter and a photograph from the Second World War, and names further sources that could answer what they leave open. They compare the arguments of two scholars about the war's effect on women's work.",
+  "objectiveChild": "I can use sources to ask better questions, and compare what two historians say about the home front.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "The Mochida family photograph, on a screen or printed",
+    "About 25 strips or slips of paper",
+    "5 old photos or objects from home",
+    "A die",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {
+      "word": "home front",
+      "meaning": "Life in a country at war, away from the fighting."
+    },
+    {
+      "word": "incarceration",
+      "meaning": "Being held in prison or a guarded place."
+    },
+    {
+      "word": "impound",
+      "meaning": "To take and lock something away officially."
+    },
+    {
+      "word": "archive",
+      "meaning": "A place where records of the past are kept."
+    },
+    {
+      "word": "executive order",
+      "meaning": "A direction from the president that has the force of law."
+    }
+  ],
+  "prerequisites": [
+    "g8-h03-l02"
+  ],
+  "checks": [
+    {
+      "id": "g8-h03-l03-c1",
+      "prompt": "Show any old photograph. Say: 'Give me two questions this raises, and tell me which other source could answer each one.'",
+      "lookFor": "Questions grow out of what is in the photo. Each is matched with a fitting source, such as a census page, letter, map or interview, with one limit of that source.",
+      "ifNotYet": "Ask three questions of one photograph a day, starting with who, who decided and what happened next.",
+      "standards": [
+        "D2.His.12.6-8"
+      ],
+      "milestone": "Uses sources to find new questions and compares historians' arguments."
+    },
+    {
+      "id": "g8-h03-l03-c2",
+      "prompt": "Say: 'One historian says the Second World War changed women's work for good. Another says the change was smaller than it looks. What evidence would each use?'",
+      "lookFor": "The first points to millions of new workers and jobs newly open. The second points to women who already worked before, and to how many left after the war.",
+      "ifNotYet": "Write each view as a single sentence, then sort five facts under the one it helps.",
+      "standards": [
+        "D2.His.17.6-8"
+      ],
+      "milestone": "Uses sources to find new questions and compares historians' arguments."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g8-h03-l03.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "World wars and the home front",
+        "instructions_parent": "Sources away. In 7 the last answer should name a new source. In 8, look for a reason that fits each source.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "What is the home front? Name two ways that war changed it.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "What did Executive Order 9066 lead to? Whom did it not mention by name?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "What did James Thompson ask, and why was it a hard question for the country to answer?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Why were Dorothea Lange's photographs locked away?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Chafe and Goldin disagree about women's work in the war. Give each one's main point.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Draw a simple sketch of a photo a government might hand out in wartime, and beside it one that it might hide. Label what each leaves out.",
+            "answer": "space",
+            "space": 1.7
+          },
+          {
+            "type": "problem",
+            "text": "You find a 1943 payroll list from a shipyard with names, jobs and pay. Write two questions that it could answer, and one that it raises but can't answer. What source would you look for next?",
+            "answer": "lines",
+            "lines": 4
+          },
+          {
+            "type": "problem",
+            "text": "An online video says \"The war gave women equality.\" A chart shows that women's jobs fell sharply in 1946. How would you use both?",
+            "answer": "lines",
+            "lines": 3
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Every source answers one question and starts another.",
+        "show": [
+          {
+            "text": "answer"
+          },
+          {
+            "text": "new question"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Executive Order 9066 let the army remove any or all persons from an area. Who was forced out?",
+        "options": [
+          {
+            "text": "Soldiers"
+          },
+          {
+            "text": "About 120,000 people of Japanese descent"
+          },
+          {
+            "text": "Everyone in California"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "The order didn't name them.",
+          "Think of the Mochida family, waiting for the bus."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "An order in 1941 banned discrimination in defense jobs. Which source would best show whether it worked?",
+        "options": [
+          {
+            "text": "The order itself"
+          },
+          {
+            "text": "A recruiting poster"
+          },
+          {
+            "text": "Factory hiring lists from 1942 and 1943"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "The order tells you what was promised.",
+          "You need a record of who was really hired."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Would this source be better for facts about many people, or for one person's feelings?",
+        "bins": [
+          {
+            "text": "Many people"
+          },
+          {
+            "text": "One person's feelings"
+          }
+        ],
+        "items": [
+          {
+            "text": "a census table",
+            "bin": 0
+          },
+          {
+            "text": "a private diary",
+            "bin": 1
+          },
+          {
+            "text": "a payroll list",
+            "bin": 0
+          },
+          {
+            "text": "a letter home",
+            "bin": 1
+          }
+        ],
+        "hints": [
+          "Numbers and lists cover a lot of people.",
+          "Who would tell a list that they're scared?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why were Dorothea Lange's photographs locked away?",
+        "options": [
+          {
+            "text": "They made the removal look unjust"
+          },
+          {
+            "text": "They were out of focus"
+          },
+          {
+            "text": "She asked for them back"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Who hired her, and what did it hope to show?",
+          "Her pictures showed neighbors, not enemies."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Goldin found that over half of married women working in 1950 had already worked in 1940. Which view does that support?",
+        "options": [
+          {
+            "text": "The war changed everything for women"
+          },
+          {
+            "text": "No women worked before the war"
+          },
+          {
+            "text": "The war's direct effect was smaller than many think"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Were those women brought in by the war?",
+          "If they were already working, something besides the war explains it."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put a researcher's steps in order.",
+        "items": [
+          {
+            "text": "Look closely at a source"
+          },
+          {
+            "text": "Ask what it leaves out"
+          },
+          {
+            "text": "Choose a source that might know"
+          },
+          {
+            "text": "Compare the two"
+          }
+        ],
+        "hints": [
+          "What do you do before you ask a question?",
+          "You can't compare until you have a second source."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You let one source lead you to the next.",
+        "offscreen": "Pick an old photo at home. What's one thing it can't tell you, and who could?"
+      }
+    ]
+  }
+}

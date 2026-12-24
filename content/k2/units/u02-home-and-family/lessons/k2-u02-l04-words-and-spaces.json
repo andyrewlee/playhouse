@@ -1,0 +1,133 @@
+{
+  "id": "k2-u02-l04",
+  "order": 4,
+  "title": "Print Talks: Words and Spaces",
+  "strand": "literacy",
+  "domain": "books-print",
+  "standards": ["RF.K.1.a", "RF.K.1.b", "RF.K.1.c"],
+  "skills": ["print-directionality", "print-concept-of-word", "print-meaning"],
+  "foundations": ["ELOF P-LIT 2", "CA PLF Reading 1.1", "CA PLF Reading 1.2"],
+  "objective": "I can show where to start reading, follow the words with my finger, and find the spaces between words.",
+  "objectiveChild": "I can show where to start reading, follow the words with my finger, and find the spaces between words.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "paper strips (cut a sheet of paper into 3 long strips) or sticky notes",
+    "a dark marker",
+    "a green crayon or sticker for the start dot",
+    "a craft stick or clean spoon (the space stick)",
+    "6 small blocks or toy cars",
+    "safety scissors for you",
+    "a picture book with large print",
+    "your child's name card"
+  ],
+  "manipulatives": ["name-card"],
+  "vocabulary": [
+    "print",
+    "word",
+    "letter",
+    "space",
+    "sentence",
+    "line",
+    "first word",
+    "last word",
+    "title",
+    "left",
+    "right",
+    "top",
+    "start",
+    "note"
+  ],
+  "review": ["k2-u01-l04", "k2-u02-l03", "k2-u02-l02"],
+  "checks": [
+    {
+      "id": "k2-u02-l04-check",
+      "prompt": "During the note, a read-aloud or the app, write or find a short sentence of 3 to 5 one-clap words and ask: \"Where do I start reading? Point to each word as I read. Show me a space.\"",
+      "lookFor": "starts at the left, points to each word as you read (one point per word), and shows a space. In a two-line sentence, goes back to the left on the next line.",
+      "ifNotYet": "Almost: starts in the right place but slides the finger instead of pointing word by word, or needs the green dot reminder.\nNot yet: starts anywhere or points to letters. Keep doing short notes with the green dot and hand-over-hand pointing in read-alouds for another week.",
+      "standards": ["RF.K.1.a", "RF.K.1.b", "RF.K.1.c"],
+      "ifEasy": "Two lines. Write a two-line note and practice the return sweep: \"Zip back to the left and down.\"",
+      "milestone": "Points to where to start, moves a finger left to right and down to the next line, and points to each word in a short sentence (3 to 5 words) while you read, on 2 different days, in 2 formats (a family note and a picture book or the app)."
+    }
+  ],
+  "printablePdfs": ["printables/u02/k2-u02-l04.pdf"],
+  "printableSpec": {
+    "page_title": "Print Talks",
+    "instructions_for_parent": "Read each big sentence aloud, slowly, with your finger under each word. Then your child puts a finger on the first word, touches each word as you read it again, and makes a crayon dot in each space.",
+    "sections": [
+      {"type": "text", "text": "I love you."},
+      {"type": "text", "text": "We can hop and pop."},
+      {
+        "type": "draw_box",
+        "prompt": "Draw your family. Tell your grown-up one sentence about it. Your grown-up writes it on the lines. Point to each word together.",
+        "lines": 2
+      },
+      {
+        "type": "sequence_cards",
+        "prompt": "Cut out the cards. Glue them in order, from left to right. Point to each word and read it with your grown-up.",
+        "steps": [
+          {"caption": "Get up.", "picture": "sun"},
+          {"caption": "Eat.", "picture": "bread"},
+          {"caption": "Take a bath.", "picture": "bath"},
+          {"caption": "Go to bed.", "picture": "bed"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "story",
+        "say": "",
+        "pages": [
+          {"say": "Pip wrote a note. It says, I love you.", "picture": "envelope"},
+          {"say": "Pip gave the note to Grandma.", "picture": "grandma"},
+          {"say": "Grandma read it. I love you! Print talks.", "picture": "heart"}
+        ]
+      },
+      {
+        "type": "show",
+        "say": "A word is made of letters. Spaces go between words.",
+        "show": {"picture": "book"}
+      },
+      {
+        "type": "choose",
+        "say": "Tap the word. A word has many letters.",
+        "hints": ["Which one has letters stuck together?"],
+        "options": [{"text": "cat"}, {"letter": "c"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Now tap the one letter.",
+        "hints": ["Which one is just one letter, all alone?"],
+        "options": [{"text": "mom"}, {"letter": "m"}],
+        "answer": 1
+      },
+      {"type": "listen", "say": "Clap each word with me. I love you.", "word": "I love you"},
+      {
+        "type": "choose",
+        "say": "I love you. How many claps?",
+        "hints": ["Say it with me and clap once for each word. How many claps?"],
+        "options": [{"numeral": "2"}, {"numeral": "3"}, {"numeral": "4"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "We read this way. Which arrow?",
+        "hints": ["Which side do we start reading on?"],
+        "options": [{"text": "→"}, {"text": "←"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Tap the word.",
+        "hints": ["Which one has letters stuck together?"],
+        "options": [{"letter": "s"}, {"text": "sun"}, {"letter": "t"}],
+        "answer": 1
+      },
+      {"type": "done", "say": "You found words and letters. Now write a note with your grown-up!"}
+    ]
+  }
+}

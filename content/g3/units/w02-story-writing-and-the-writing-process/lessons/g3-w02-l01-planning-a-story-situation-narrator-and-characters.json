@@ -1,0 +1,165 @@
+{
+  "id": "g3-w02-l01",
+  "order": 1,
+  "title": "Planning a story: situation, narrator and characters",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.3.3.a", "W.3.5"],
+  "objective": "Your child plans a story before drafting it: they set up a situation (who, where and what is going on), choose a narrator who is a character inside the story or a narrator outside it, introduce the characters, and line up events on a story mountain so each one grows out of the one before. With your questions as a listener, your child talks the plan through and strengthens it before writing a word of the draft.",
+  "objectiveChild": "I can plan a story with a situation, a narrator, characters and events that make sense one after another.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The model story The Night the Lights Went Out in this lesson, copied or printed in large type",
+    "A staircase, or couch cushions stacked like steps",
+    "Two small toys to stand in for characters",
+    "Sticky notes",
+    "3 colored pencils",
+    "A pencil",
+    "A sheet of paper with a story mountain drawn on it",
+    "A folder for the unit's writing"
+  ],
+  "vocabulary": [
+    {"word": "situation", "meaning": "What is going on at the start of a story: who is there, where they are and what is happening."},
+    {"word": "narrator", "meaning": "The voice telling the story. It can be a character inside the story who says I, or a voice outside the story that uses the characters' names."},
+    {"word": "character", "meaning": "A person or animal in a story."},
+    {"word": "story mountain", "meaning": "A plan shaped like a mountain: the beginning, the problem, events that climb up to the most exciting part, the solution and the ending."},
+    {"word": "plan", "meaning": "The notes a writer makes before drafting, so they know where the story is going."}
+  ],
+  "prerequisites": ["g3-r01-l06", "g3-w01-l01"],
+  "checks": [
+    {
+      "id": "g3-w02-l01-c1",
+      "prompt": "Say: 'A kid finds a key that doesn't fit any door in the house. Plan a story about it on a story mountain. Choose your narrator, name your characters, and plan a problem, three events and a solution.'",
+      "lookFor": "A situation (who, where, what is going on), a narrator chosen and named (a character who says I, or a narrator outside the story), one to three named characters, a clear problem, three events where each grows out of the one before, and a solution.",
+      "ifNotYet": "Plan out loud first. Ask one question at a time: 'Who finds the key? Where? What do they want to find out? What do they try first? What happens because of that?' Write each answer on a sticky note and stick it on the mountain. Try again the next day.",
+      "standards": ["W.3.3.a", "W.3.5"],
+      "milestone": "Plans a whole story with a situation, a narrator, characters and events that unfold naturally, without help."
+    },
+    {
+      "id": "g3-w02-l01-c2",
+      "prompt": "Read aloud this plan: 'Problem: Lena's cat is stuck on the garage roof. Event 1: Lena calls the cat's name. Event 2: Lena goes to the beach. Event 3: Lena's dad brings a ladder.' Ask: 'Which event doesn't grow out of the one before? How would you fix it?'",
+      "lookFor": "Your child names going to the beach as the event that doesn't fit, explains that it has nothing to do with the stuck cat, and replaces it with an event that does, such as 'The cat won't come down, so Lena shakes the treat bag.'",
+      "ifNotYet": "Play the So test: read each pair of events with 'so' between them. 'Lena calls the cat, so she goes to the beach.' Ask 'Does that make sense?' Try it with each pair, then fix the one that doesn't.",
+      "standards": ["W.3.3.a"],
+      "milestone": "Finds the event that doesn't unfold naturally and replaces it with one that does."
+    },
+    {
+      "id": "g3-w02-l01-c3",
+      "prompt": "Ask: 'Who is the narrator of The Night the Lights Went Out? How do you know?' Then say: 'Write the first two sentences again with a narrator outside the story.'",
+      "lookFor": "Your child says Kai is the narrator, a character inside the story, because the story says I and my. The rewrite uses names instead of I, such as 'The wind had been howling all afternoon. Kai was finishing math homework at the table when the rain began to hit the window sideways.'",
+      "ifNotYet": "Underline every I, me and my in the first paragraph together. Ask 'Who is I?' Then swap each one for Kai and read it aloud.",
+      "standards": ["W.3.3.a"],
+      "milestone": "Names the narrator, explains how they know and rewrites the opening with a narrator outside the story."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-w02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Planning a story: situation, narrator and characters",
+        "instructions_parent": "Read each item aloud if that helps. Your child writes the answers on the lines and circles in 2, 3 and 5. For 7 they plan on a story mountain on their own paper (sticky notes work well), then tell you the plan for 8.",
+        "items": [
+          {"type": "problem", "text": "What three things does a situation tell the reader?", "answer": "lines", "lines": 2},
+          {"type": "choice", "text": "Who is the narrator? \"I pressed my ear to my sister's door. Was she wrapping my present?\"", "choices": ["a character inside the story", "a narrator outside the story"]},
+          {"type": "choice", "text": "Who is the narrator? \"Hamid pressed his ear to his sister's door. Was she wrapping his present?\"", "choices": ["a character inside the story", "a narrator outside the story"]},
+          {"type": "problem", "text": "Rewrite item 2 with a narrator outside the story. Give the character a name.", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Which opening sets up the situation better?", "choices": ["(a) \"This is my story. I hope you like it.\"", "(b) \"The morning of the science fair, I opened the fridge and found that my volcano had been eaten.\""]},
+          {"type": "problem", "text": "Find the event that doesn't grow out of the problem, and fix it: \"Problem: Dmitri's soccer ball sails over the fence into Mrs. Okafor's tomato garden. Event 1: Dmitri knocks on Mrs. Okafor's door. Event 2: Dmitri learns to ride a bike. Event 3: Mrs. Okafor hands the ball back over the fence.\"", "answer": "lines", "lines": 3},
+          {"type": "oral", "text": "Plan a story on a new story mountain from this idea: \"A kid wakes up and finds that the family's goldfish can talk.\" Name the narrator at the top."},
+          {"type": "oral", "text": "Tell your plan from item 7 to a grown-up. Ask them for one question, and change one sticky note to answer it."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read The Night the Lights Went Out together before this game. Your child picks an opening that sets up a situation, tells narrators inside and outside the story apart, orders a story plan and finds events that unfold naturally.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Before writers draft a story, they plan it. A plan sets up the situation, picks a narrator and lines up the events.",
+        "show": {"text": "Who? Where? What is going on?"}
+      },
+      {
+        "type": "choose",
+        "say": "Which opening sets up a situation for the reader?",
+        "options": [
+          {"text": "On the first night of camp, Jonah found out his tent was right next to a pond full of very loud frogs."},
+          {"text": "This story is about some stuff that happened."},
+          {"text": "The end."}
+        ],
+        "answer": 0,
+        "hints": [
+          "A situation tells who, where and what is going on. Which opening tells all three?",
+          "Which one names a character, a place and a problem?"
+        ],
+        "praise": "Yes! It tells who (Jonah), where (camp) and what is going on (noisy frogs)."
+      },
+      {
+        "type": "sort",
+        "say": "Who is telling it? Sort each sentence: a narrator inside the story, or a narrator outside the story.",
+        "bins": [{"text": "Inside the story (I, we)"}, {"text": "Outside the story (names, he, she, they)"}],
+        "items": [
+          {"text": "I clicked on the flashlight.", "bin": 0},
+          {"text": "Kai clicked on the flashlight.", "bin": 1},
+          {"text": "We ate our soup on the floor.", "bin": 0},
+          {"text": "The family ate soup on the floor.", "bin": 1}
+        ],
+        "hints": [
+          "A narrator inside the story is a character who says I or we.",
+          "Look for I or we. If it is there, the narrator is inside the story."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put Ana's story plan in an order where each event grows out of the one before.",
+        "items": [
+          {"text": "Ana and her grandpa fly a new kite at the park."},
+          {"text": "A gust of wind pulls the kite into a tall oak tree."},
+          {"text": "Grandpa reaches up with a long stick, but the stick is too short."},
+          {"text": "A park worker brings a ladder, and the kite is free."}
+        ],
+        "hints": [
+          "Which part sets up who and where?",
+          "Each event happens because of the one before it. What happens because the kite is stuck?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ana's kite is stuck in a tree. Which event unfolds naturally from that problem?",
+        "options": [
+          {"text": "Ana eats a sandwich."},
+          {"text": "Ana tugs the string gently to try to pull the kite loose."},
+          {"text": "Ana's friend gets a new bike."}
+        ],
+        "answer": 1,
+        "hints": [
+          "An event that unfolds naturally happens because of the problem. Which one is about the stuck kite?",
+          "Try saying: The kite is stuck, so Ana... Which choice makes sense after so?"
+        ],
+        "praise": "Right. The kite is stuck, so Ana tugs the string. That event grows out of the problem."
+      },
+      {
+        "type": "choose",
+        "say": "You tell your story plan to a grown-up. Which question from them will help you make the plan stronger?",
+        "options": [
+          {"text": "Is it done yet?"},
+          {"text": "How many pages will it be?"},
+          {"text": "Why does your character want the key so badly?"}
+        ],
+        "answer": 2,
+        "hints": [
+          "A helpful question makes the writer think more about the story. Which one does that?",
+          "Which question is about the character and what they want?"
+        ],
+        "praise": "Yes. Answering that question gives your story a reason for everything the character does."
+      },
+      {
+        "type": "done",
+        "say": "You planned like a real story writer!",
+        "offscreen": "Tell a grown-up a story plan in one breath: who, where, the problem, and how it gets solved."
+      }
+    ]
+  }
+}

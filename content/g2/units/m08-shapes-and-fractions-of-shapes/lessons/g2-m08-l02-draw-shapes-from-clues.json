@@ -1,0 +1,146 @@
+{
+  "id": "g2-m08-l02",
+  "order": 2,
+  "title": "Draw shapes from clues",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.G.A.1", "MP6"],
+  "objective": "Your child draws a shape that fits a clue about its number of angles or sides, or about sides of equal length, such as 'a quadrilateral with all 4 sides the same length' or 'a triangle with 2 sides the same length'. They use a ruler to make equal sides and check their drawing against every part of the clue.",
+  "objectiveChild": "I can draw a shape that fits a clue about its sides and angles.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "Dot paper: a sheet of paper with rows of dots 1 inch apart",
+    "A ruler with inches",
+    "A pencil",
+    "An eraser",
+    "Index cards for clue cards",
+    "4 straws cut to the same length"
+  ],
+  "vocabulary": [
+    {"word": "clue", "meaning": "A fact that helps you work out what to draw or find."},
+    {"word": "equal sides", "meaning": "Sides that are exactly the same length."},
+    {"word": "attribute", "meaning": "Something true about a shape, like how many sides it has or which sides are the same length."}
+  ],
+  "prerequisites": ["g2-m08-l01"],
+  "checks": [
+    {
+      "id": "g2-m08-l02-c1",
+      "prompt": "Say: 'Draw a shape with 5 angles.' When it's done, ask: 'What is it called? How do you know it fits the clue?'",
+      "lookFor": "A closed shape with 5 straight sides and 5 angles, named a pentagon. Your child counts the angles to check.",
+      "ifNotYet": "Draw 5 dots on paper, not in a line, and have your child join them in order and back to the first dot. Then count the angles together.",
+      "standards": ["2.G.A.1"],
+      "milestone": "Both checks right on one day, checking the drawing against the clue without being asked."
+    },
+    {
+      "id": "g2-m08-l02-c2",
+      "prompt": "Say: 'Draw a quadrilateral where all 4 sides are the same length. Show me with the ruler that they are equal.'",
+      "lookFor": "A square or a diamond with 4 sides measured the same length, such as 2 inches each.",
+      "ifNotYet": "On dot paper, draw one side 2 dots long. 'Every side has to be 2 dots long too.' Draw the next side together, then let your child finish.",
+      "standards": ["2.G.A.1"],
+      "milestone": "Both checks right on one day, checking the drawing against the clue without being asked."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m08-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Draw shapes from clues",
+        "instructions_parent": "Read each clue aloud. Your child draws on the grid with a pencil and a ruler, then checks the drawing against the clue. Each little square side is a quarter inch, so 4 squares make 1 inch. Where asked, they also write the shape's name on the line.",
+        "items": [
+          {"type": "problem", "text": "Tomás wants a flag with 3 angles for his fort. Draw it. Its name: ______", "answer": "none", "visual": {"kind": "grid", "rows": 3, "cols": 26, "cell": 0.25}},
+          {"type": "problem", "text": "Draw a shape with 4 angles. Its name: ______", "answer": "none", "visual": {"kind": "grid", "rows": 3, "cols": 26, "cell": 0.25}},
+          {"type": "problem", "text": "A garden stepping stone has 6 sides. Draw one. Its name: ______", "answer": "none", "visual": {"kind": "grid", "rows": 3, "cols": 26, "cell": 0.25}},
+          {"type": "problem", "text": "Aisha wants a coaster that is a quadrilateral with all 4 sides 1 inch long. Draw it.", "answer": "none", "visual": {"kind": "grid", "rows": 3, "cols": 26, "cell": 0.25}},
+          {"type": "problem", "text": "Draw a pentagon that does not look like a house.", "answer": "none", "visual": {"kind": "grid", "rows": 3, "cols": 26, "cell": 0.25}},
+          {"type": "problem", "text": "Draw a triangle with 2 sides the same length.", "answer": "none", "visual": {"kind": "grid", "rows": 3, "cols": 26, "cell": 0.25}},
+          {"type": "problem", "text": "A triangle sticker has sides of 2 inches, 2 inches and 2 inches. How many sides are the same length?", "answer": "box"},
+          {"type": "problem", "text": "Draw a quadrilateral that has only 2 sides the same length.", "answer": "none", "visual": {"kind": "grid", "rows": 3, "cols": 26, "cell": 0.25}},
+          {"type": "problem", "text": "The clue was \"5 angles\", but Rafael drew a hexagon. Draw a shape that fixes Rafael's drawing.", "answer": "none", "visual": {"kind": "grid", "rows": 3, "cols": 26, "cell": 0.25}},
+          {"type": "problem", "text": "Write your own clue with two parts. Draw a shape that fits it.", "answer": "lines", "lines": 1, "visual": {"kind": "grid", "rows": 3, "cols": 26, "cell": 0.25}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {
+        "type": "show",
+        "say": "A clue tells you what to draw. Clue: 5 angles. Count as you draw: 5 sides, 5 angles. That's a pentagon.",
+        "show": {"text": "Clue: 5 angles. Draw a pentagon."}
+      },
+      {
+        "type": "choose",
+        "say": "Clue: 3 angles. Which shape fits the clue?",
+        "options": [{"shape": "square"}, {"shape": "hexagon"}, {"shape": "triangle"}],
+        "answer": 2,
+        "hints": [
+          "Count the angles of each shape. Where do two sides meet?",
+          "A square has 4 angles. Which shape has fewer than a square?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Clue: 4 sides, and all 4 sides are the same length. Which shape fits the clue?",
+        "options": [{"shape": "rectangle"}, {"shape": "square"}, {"shape": "triangle"}],
+        "answer": 1,
+        "hints": [
+          "First, which shapes have 4 sides?",
+          "A rectangle has 2 long sides and 2 short sides. Which 4-sided shape has every side the same?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mia's clue says 6 angles. What shape will Mia draw?",
+        "options": [{"text": "a pentagon"}, {"text": "a quadrilateral"}, {"text": "a hexagon"}],
+        "answer": 2,
+        "hints": [
+          "A shape has the same number of sides as angles. How many sides will it have?",
+          "Hex means 6. Which word starts with hex?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Leo's clue says 4 angles. Leo drew a shape with 5 sides. Does his drawing fit the clue?",
+        "options": [{"text": "Yes, it fits the clue"}, {"text": "No, it does not fit the clue"}],
+        "answer": 1,
+        "hints": [
+          "A shape with 5 sides has how many angles?",
+          "The clue says 4 angles. Is that the same as the number Leo drew?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A triangle has sides of 3 inches, 3 inches and 2 inches. How many of its sides are the same length?",
+        "options": [{"numeral": 2}, {"numeral": 3}, {"numeral": 0}],
+        "answer": 0,
+        "hints": [
+          "Look for sides with the same number of inches.",
+          "Find each side that is 3 inches long. Count those sides."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Clue: 4 angles. Does the shape fit the clue?",
+        "bins": [{"text": "Fits the clue"}, {"text": "Does not fit"}],
+        "items": [
+          {"shape": "rectangle", "bin": 0},
+          {"shape": "triangle", "bin": 1},
+          {"shape": "diamond", "bin": 0},
+          {"shape": "hexagon", "bin": 1},
+          {"shape": "square", "bin": 0}
+        ],
+        "hints": [
+          "Count the angles of each shape. The clue says 4.",
+          "Any shape with 4 sides has 4 angles. Which shapes have 4 sides?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You matched shapes to clues and checked every part.",
+        "offscreen": "Write a clue card for a grown-up, like '6 angles' or '4 equal sides'. Check their drawing with a ruler."
+      }
+    ]
+  }
+}

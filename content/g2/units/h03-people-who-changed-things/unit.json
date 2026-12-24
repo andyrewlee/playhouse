@@ -1,0 +1,94 @@
+{
+  "id": "g2-h03",
+  "number": 72,
+  "title": "People who changed things",
+  "theme": "How can one person change things? Ask big questions about Wangari Maathai, Harriet Tubman, Ruby Bridges and the people who walked in Montgomery, look for everyone who helped, and use clues to say why things changed.",
+  "lessons": ["g2-h03-l01", "g2-h03-l02", "g2-h03-l03", "g2-h03-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g2-h03-check-01",
+      "prompt": "Say: 'Ask me two big questions about Wangari Maathai, or about the women who planted trees with her.'",
+      "lookFor": "Two why, how or what-was-it-like questions.",
+      "ifNotYet": "Revisit g2-h03-l01. Play window or door, then open up one small question a day.",
+      "standards": ["D2.His.3.K-2"],
+      "lessons": ["g2-h03-l01"]
+    },
+    {
+      "id": "g2-h03-check-02",
+      "prompt": "Say: 'Who was Harriet Tubman? What would you still like to find out about her?'",
+      "lookFor": "She escaped slavery and led others to freedom, and your child asks a big question.",
+      "ifNotYet": "Revisit g2-h03-l02. Read one paragraph of the passage a day and ask one question after it.",
+      "standards": ["D2.His.3.K-2"],
+      "lessons": ["g2-h03-l02"]
+    },
+    {
+      "id": "g2-h03-check-03",
+      "prompt": "Say: 'Why might Harriet Tubman have gone back? Give me two possible reasons.'",
+      "lookFor": "Two that fit, such as her family was still enslaved and she believed slavery was wrong.",
+      "ifNotYet": "Revisit g2-h03-l02. Lay out the reason slips again and look for a clue for each.",
+      "standards": ["D2.His.14.K-2"],
+      "lessons": ["g2-h03-l02"]
+    },
+    {
+      "id": "g2-h03-check-04",
+      "prompt": "Say: 'People hid others in their homes, though it was dangerous. Why might they have done that? Give me two reasons.'",
+      "lookFor": "Two that make sense, such as they knew slavery was wrong and someone had asked for help.",
+      "ifNotYet": "Revisit g2-h03-l02. Do A Table of Reasons with the card about the friend and the barn.",
+      "standards": ["D2.His.14.K-2"],
+      "lessons": ["g2-h03-l02"]
+    },
+    {
+      "id": "g2-h03-check-05",
+      "prompt": "Say: 'What did Ruby Bridges think she saw? What did the marshal notice?'",
+      "lookFor": "Ruby thought it was Mardi Gras. He noticed how brave she was.",
+      "ifNotYet": "Revisit g2-h03-l03. Read the two quotes again and sort the slips by who told us.",
+      "standards": ["D2.His.6.K-2"],
+      "lessons": ["g2-h03-l03"]
+    },
+    {
+      "id": "g2-h03-check-06",
+      "prompt": "Say: 'Sam says the beach was great because of the waves. His sister says it was awful because of the sand in her lunch. Were they at the same beach? Why do they tell it differently?'",
+      "lookFor": "Yes. Each one noticed and cared about different things.",
+      "ifNotYet": "Revisit g2-h03-l03. Do the screen again with new sounds and compare your two papers.",
+      "standards": ["D2.His.6.K-2"],
+      "lessons": ["g2-h03-l03"]
+    },
+    {
+      "id": "g2-h03-check-07",
+      "prompt": "Say: 'Which more likely helped change the bus law in Montgomery: thousands of people not riding, or a new kind of bus seat? What's your clue?'",
+      "lookFor": "People not riding. The bus company lost fares every day.",
+      "ifNotYet": "Revisit g2-h03-l04. Slide the coins again, then put a bean on each reason that has a clue.",
+      "standards": ["D2.His.16.K-2"],
+      "lessons": ["g2-h03-l04"]
+    },
+    {
+      "id": "g2-h03-check-08",
+      "prompt": "Say: 'The playground is empty on a Saturday, and the ground is soaked. Is it more likely that it rained, or that children stopped liking swings?'",
+      "lookFor": "It rained. The wet ground is the clue.",
+      "ifNotYet": "Revisit g2-h03-l04. Solve one house mystery a day with three reasons and a likely line.",
+      "standards": ["D2.His.16.K-2"],
+      "lessons": ["g2-h03-l04"]
+    },
+    {
+      "id": "g2-h03-check-m1",
+      "prompt": "Say: 'Mrs. Diaz wrote to the town five times, and now there's a crosswalk. What big question would you ask her? What is a likely reason that the town said yes?'",
+      "lookFor": "A how or why question, and a reason that fits, such as she kept asking or she showed it was unsafe.",
+      "ifNotYet": "Revisit g2-h03-l01 and g2-h03-l04. Pick a change in your own town, ask one big question and give two reasons.",
+      "standards": ["D2.His.3.K-2", "D2.His.16.K-2"],
+      "lessons": ["g2-h03-l01", "g2-h03-l04"]
+    },
+    {
+      "id": "g2-h03-check-m2",
+      "prompt": "Say: 'A driver says the closed bridge ruined the day. A child who lives beside it says it was the best day ever. Give a possible reason for each.'",
+      "lookFor": "The driver was late or had to go around. The child could play, or it was quiet.",
+      "ifNotYet": "Revisit g2-h03-l02 and g2-h03-l03. Take one family event and give a reason why each person tells it their way.",
+      "standards": ["D2.His.6.K-2", "D2.His.14.K-2"],
+      "lessons": ["g2-h03-l02", "g2-h03-l03"]
+    }
+  ]
+}

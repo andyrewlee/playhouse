@@ -1,0 +1,146 @@
+{
+  "id": "g1-f01-l06",
+  "order": 6,
+  "title": "Reading words and sentences",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.1.3.b", "RF.1.1.a"],
+  "objective": "Your child decodes regularly spelled one-syllable words with short vowels, blends and letter teams, then reads them in sentences. Your child also learns the features of a sentence: it starts with a capital letter on the first word and ends with an end mark (a period, a question mark or an exclamation mark).",
+  "objectiveChild": "I can read short words and sentences, and I can tell where a sentence starts and ends.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "Paper strips for writing sentences",
+    "Scissors",
+    "5 envelopes",
+    "A pencil and a crayon",
+    "Scrap paper",
+    "A bowl of buttons",
+    "A timer",
+    "The reading passage in this lesson, copied out in big print"
+  ],
+  "vocabulary": [
+    {"word": "sentence", "meaning": "A group of words that tells a whole idea or asks a whole question."},
+    {"word": "capital letter", "meaning": "The big form of a letter, like B instead of b. The first word of a sentence starts with one."},
+    {"word": "end mark", "meaning": "The mark at the end of a sentence: a period (.), a question mark (?) or an exclamation mark (!)."}
+  ],
+  "prerequisites": ["g1-f01-l05", "k3-f05-l04"],
+  "checks": [
+    {
+      "id": "g1-f01-l06-c1",
+      "prompt": "Write: crab, drum, shop, nest, chin, swim. 'Read these words to me.'",
+      "lookFor": "Reads 5 or 6 of 6 by blending, with no letters dropped from the blends.",
+      "ifNotYet": "Read the words slowly with a finger under each letter or team, then blend. Practice 4 words a day from the passage until it is quick.",
+      "standards": ["RF.1.3.b"],
+      "milestone": "Secure: 5 of 6 words read correctly."
+    },
+    {
+      "id": "g1-f01-l06-c2",
+      "prompt": "Write: 'the dog can run' with no capital and no end mark. 'What does this sentence need? Fix it.'",
+      "lookFor": "Your child changes t to a capital T and adds a period at the end.",
+      "ifNotYet": "Play Sentence Doctor for a few days: you write short sentences with one thing missing, and your child finds and fixes it.",
+      "standards": ["RF.1.1.a"],
+      "milestone": "Secure: fixes both the capital and the end mark without a hint."
+    },
+    {
+      "id": "g1-f01-l06-c3",
+      "prompt": "Write: 'Can the fish swim?' 'Read this sentence. Point to the first word. What mark is at the end, and why?'",
+      "lookFor": "Reads it, points to Can, and says it ends with a question mark because it asks something.",
+      "ifNotYet": "Read a short page together and point to each capital letter at the start of a sentence and each end mark. Ask, 'Is this a telling sentence or an asking sentence?'",
+      "standards": ["RF.1.1.a", "RF.1.3.b"],
+      "milestone": "Secure: reads the sentence and names the first word and the end mark."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-f01-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Reading words and sentences",
+        "instructions_parent": "For 1 to 6, you read the small words and your child reads the bold or big words aloud. For 7 and 8 they write the sentence the right way, for 9 they write the number, and for 10 they point to the first word of each sentence.",
+        "items": [
+          {"type": "oral", "text": "Malia rides a **sled** down the hill."},
+          {"type": "oral", "text": "chop", "big": true},
+          {"type": "oral", "text": "Wen bangs a **drum** in the parade."},
+          {"type": "oral", "text": "bath", "big": true},
+          {"type": "oral", "text": "Malia puts a **stamp** on a card for Grandpa."},
+          {"type": "oral", "text": "The cat had a nap.", "big": true},
+          {"type": "problem", "text": "Fix Wen's fridge note: the dog ran", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fix Malia's question for Wen: Can you jump", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Read: Beth and Chad get wet. They sit on the grass. How many sentences?", "answer": "box"},
+          {"type": "oral", "text": "Read: The fish is red. It can swim fast. Point to the first word of each sentence."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A sentence starts with a capital letter on the first word. It ends with an end mark, like a period.", "show": {"text": "The frog can jump."}},
+      {
+        "type": "choose",
+        "say": "Which sentence is written the right way?",
+        "options": [{"text": "the cat ran."}, {"text": "The cat ran."}, {"text": "The cat ran"}],
+        "answer": 1,
+        "hints": ["Look at the first word of each sentence. Does it start with a capital letter?", "Now look at the very end. Is there an end mark?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is written the right way?",
+        "options": [{"text": "Can you swim?"}, {"text": "can you swim?"}, {"text": "Can you swim"}],
+        "answer": 0,
+        "hints": ["Check the start: which ones begin with a capital letter?", "Check the end: this sentence asks something. Which one has a question mark?"]
+      },
+      {
+        "type": "order",
+        "say": "Put the words in order to make a sentence.",
+        "items": [{"text": "The"}, {"text": "dog"}, {"text": "can"}, {"text": "dig."}],
+        "hints": ["Which word has a capital letter? That one goes first.", "Which word has the period? That one goes last."]
+      },
+      {
+        "type": "order",
+        "say": "Put the words in order to make a sentence.",
+        "items": [{"text": "Chad"}, {"text": "has"}, {"text": "a"}, {"text": "red"}, {"text": "net."}],
+        "hints": ["Find the word with the capital letter. It starts the sentence.", "Find the word with the end mark. Then read it all to check it makes sense."]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Tap its picture.",
+        "word": "truck",
+        "options": [{"picture": "duck"}, {"picture": "truck"}, {"picture": "clock"}],
+        "answer": 1,
+        "hints": ["Look at the first two letters. What sounds do they make together?", "Now blend the rest: the vowel and the ck at the end. Which picture is it?"]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Tap its picture.",
+        "word": "crab",
+        "options": [{"picture": "clap"}, {"picture": "cat"}, {"picture": "crab"}],
+        "answer": 2,
+        "hints": ["Say the sound of each letter, one at a time.", "Now blend them with no stops. Did you keep the second letter? Which picture is it?"]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Tap its picture.",
+        "word": "dish",
+        "options": [{"picture": "fish"}, {"picture": "dish"}, {"picture": "duck"}],
+        "answer": 1,
+        "hints": ["Find the letter team at the end. What sound does it make?", "Now look at the first letter. Which picture starts with that sound?"]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the word: crash.",
+        "options": [{"text": "trash"}, {"text": "crab"}, {"text": "crash"}],
+        "answer": 2,
+        "hints": ["Crash ends with a letter team. Which words end with sh?", "Now look at the start. Which one starts with c and r?"]
+      },
+      {
+        "type": "choose",
+        "say": "Read: Did the frog jump in the pond. Which end mark should this sentence have?",
+        "options": [{"text": "."}, {"text": "?"}, {"text": "!"}],
+        "answer": 1,
+        "hints": ["Read the sentence again. Is it telling something or asking something?", "An asking sentence needs a special mark. Which one is it?"]
+      },
+      {"type": "done", "say": "You read words and sentences! Now let's play away from the screen.", "offscreen": "Sentence Doctor: write a short sentence with one thing wrong, like 'the hen sat on a nest' with no capital or no end mark. Your child reads it, finds what is missing and fixes it with a crayon. Then your child writes a broken sentence for you to fix."}
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "id": "g2-h04",
+  "number": 73,
+  "title": "How goods travel the world",
+  "theme": "Where does our stuff come from? Read labels, add up what things cost to make, follow a T-shirt, a jug of syrup and a banana from farm to home, run a bank in a jar, and see how a storm can stop it all.",
+  "lessons": ["g2-h04-l01", "g2-h04-l02", "g2-h04-l03", "g2-h04-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g2-h04-check-01",
+      "prompt": "Say: 'Name a good and a service from our own area, and one thing that was made somewhere else.'",
+      "lookFor": "Such as eggs, a haircut, and a toy from another place.",
+      "ifNotYet": "Revisit g2-h04-l01. Take The Service Walk, then read three labels at home.",
+      "standards": ["D2.Eco.4.K-2"],
+      "lessons": ["g2-h04-l01"]
+    },
+    {
+      "id": "g2-h04-check-02",
+      "prompt": "Say: 'Name something made in another country and sold here, and something from here that is sold in other countries.'",
+      "lookFor": "Such as shirts coming in; corn or airplanes going out.",
+      "ifNotYet": "Revisit g2-h04-l01. Draw one arrow in and one arrow out on the map each day.",
+      "standards": ["D2.Eco.15.K-2"],
+      "lessons": ["g2-h04-l01"]
+    },
+    {
+      "id": "g2-h04-check-03",
+      "prompt": "Hold up the can or box. Say: 'What did somebody have to pay for to make this and get it here?'",
+      "lookFor": "At least three costs, such as food, a package, workers, a truck.",
+      "ifNotYet": "Revisit g2-h04-l02. Be cost detectives with one thing from the kitchen shelf.",
+      "standards": ["D2.Eco.7.K-2"],
+      "lessons": ["g2-h04-l02"]
+    },
+    {
+      "id": "g2-h04-check-04",
+      "prompt": "Say: 'Tell me one tool a baker uses and one thing a baker has to know.'",
+      "lookFor": "Such as an oven; how long to bake.",
+      "ifNotYet": "Revisit g2-h04-l02. Cook together and sort what you use into used up, used again and know-how.",
+      "standards": ["D2.Eco.13.K-2"],
+      "lessons": ["g2-h04-l02"]
+    },
+    {
+      "id": "g2-h04-check-05",
+      "prompt": "Show the two prices. Say: 'Tell me about these. Why might they be different?'",
+      "lookFor": "Says which is higher, with a sensible reason.",
+      "ifNotYet": "Revisit g2-h04-l02. Follow the price of one food for two shopping trips and talk about what you find.",
+      "standards": ["D2.Eco.5.K-2"],
+      "lessons": ["g2-h04-l02"]
+    },
+    {
+      "id": "g2-h04-check-06",
+      "prompt": "Say: 'Why do people in Guatemala sell bananas to people here? Why do people here buy them?'",
+      "lookFor": "It's warm there, and they earn money; most places here are too cold to grow them.",
+      "ifNotYet": "Revisit g2-h04-l03. Trade crackers and grapes, and each finish 'I said yes because...'",
+      "standards": ["D2.Eco.14.K-2"],
+      "lessons": ["g2-h04-l03"]
+    },
+    {
+      "id": "g2-h04-check-07",
+      "prompt": "Say: 'How do goods cross the ocean, and why do they go in big metal boxes?'",
+      "lookFor": "By ship; boxes are quick to load and keep things safe.",
+      "ifNotYet": "Revisit g2-h04-l03. Race the spoon against the cups again, then draw the banana's road.",
+      "standards": ["D2.Geo.7.K-2"],
+      "lessons": ["g2-h04-l03"]
+    },
+    {
+      "id": "g2-h04-check-08",
+      "prompt": "Say: 'How does eating a banana join you to people far away?'",
+      "lookFor": "People there grew and packed it, and what we pay helps to pay them.",
+      "ifNotYet": "Revisit g2-h04-l03. At dinner, name the people who helped one food get to the table.",
+      "standards": ["D2.Geo.11.K-2"],
+      "lessons": ["g2-h04-l03"]
+    },
+    {
+      "id": "g2-h04-check-09",
+      "prompt": "Put out the jar and coins. Say: 'Show me what a bank does with money.'",
+      "lookFor": "Keeps deposits, lends some, and gets it back with a little extra.",
+      "ifNotYet": "Revisit g2-h04-l04. Run the jar with one saver and one borrower.",
+      "standards": ["D2.Eco.9.K-2"],
+      "lessons": ["g2-h04-l04"]
+    },
+    {
+      "id": "g2-h04-check-10",
+      "prompt": "Say: 'Tell me three ways a hurricane can change people's lives.'",
+      "lookFor": "Such as homes, power and jobs lost, or roads closed.",
+      "ifNotYet": "Revisit g2-h04-l04. Take turns making a chain that starts 'The storm came, so...'",
+      "standards": ["D2.Geo.12.K-2"],
+      "lessons": ["g2-h04-l04"]
+    },
+    {
+      "id": "g2-h04-check-m1",
+      "prompt": "Say: 'Dee wants to open a pizza shop and doesn't have enough money. How could a bank help? What tools, know-how and materials will Dee need?'",
+      "lookFor": "A loan to pay back; an oven, how to make dough, flour and cheese.",
+      "ifNotYet": "Revisit g2-h04-l02 and g2-h04-l04. Plan a pretend shop together: list what it needs, then use the jar to lend the money.",
+      "standards": ["D2.Eco.9.K-2", "D2.Eco.13.K-2", "D2.Eco.7.K-2"],
+      "lessons": ["g2-h04-l02", "g2-h04-l04"]
+    },
+    {
+      "id": "g2-h04-check-m2",
+      "prompt": "Say: 'A storm far away closes a port where toys are loaded. How could that change things there, and here?'",
+      "lookFor": "Workers there can't load ships or may lose pay; toys come late or run out here.",
+      "ifNotYet": "Revisit g2-h04-l03 and g2-h04-l04. Lay out the banana's road, take away one stop and say who is affected on each side.",
+      "standards": ["D2.Geo.12.K-2", "D2.Geo.11.K-2", "D2.Geo.7.K-2"],
+      "lessons": ["g2-h04-l03", "g2-h04-l04"]
+    },
+    {
+      "id": "g2-h04-check-m3",
+      "prompt": "Say: 'A farm near you makes peanut butter. It's $4 at the farm and $6 in a store in Canada. Who gets it as a local good, and who gets it as an import? Why would people in Canada buy it? Why might it cost more there?'",
+      "lookFor": "Local for you, an import for Canada; they want it, and peanuts need a warm place; it had a longer trip.",
+      "ifNotYet": "Revisit g2-h04-l01, g2-h04-l02 and g2-h04-l03. Take one local food and tell its story from the farm, the store and a buyer far away.",
+      "standards": ["D2.Eco.4.K-2", "D2.Eco.5.K-2", "D2.Eco.14.K-2", "D2.Eco.15.K-2"],
+      "lessons": ["g2-h04-l01", "g2-h04-l02", "g2-h04-l03"]
+    }
+  ]
+}

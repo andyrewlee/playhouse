@@ -1,0 +1,139 @@
+{
+  "id": "g4-l01-l06",
+  "order": 6,
+  "title": "Confused words and checking spelling",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.4.1.g", "L.4.2.d"],
+  "objective": "Your child correctly uses words that are often mixed up because they sound alike or nearly alike: to, too and two; there, their and they're; your and you're; its and it's; then and than. Your child spells grade 4 words correctly, uses word parts and memory tricks for hard spellings, and checks a doubtful spelling in a dictionary or glossary using guide words.",
+  "objectiveChild": "I can choose the right word from to, too and two or there, their and they're, and check my spelling in a dictionary.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A sheet of paper",
+    "28 index cards",
+    "A children's dictionary",
+    "A highlighter",
+    "Lined paper",
+    "A pencil",
+    "A notebook"
+  ],
+  "vocabulary": [
+    {"word": "homophones", "meaning": "Words that sound the same but have different spellings and meanings, such as to, too and two."},
+    {"word": "contraction", "meaning": "Two words squeezed into one with an apostrophe in place of the missing letters: they're means they are."},
+    {"word": "guide words", "meaning": "The two words at the top of a dictionary page that show the first and last words on that page."},
+    {"word": "reference", "meaning": "A book or tool you check for correct information, such as a dictionary or a glossary."},
+    {"word": "glossary", "meaning": "A small dictionary at the back of a book that explains the book's special words."}
+  ],
+  "prerequisites": ["g4-l01-l05", "g3-l01-l07"],
+  "checks": [
+    {
+      "id": "g4-l01-l06-c1",
+      "prompt": "Say this sentence twice and your child writes it: 'They're going to bring their two dogs over there, and I'm coming too.'",
+      "lookFor": "They're, to, their, two, there and too all spelled correctly: 5 or 6 of 6.",
+      "ifNotYet": "Play Homophone hop for a few days with one set of words a day, saying the test for each one (they are, belongs to them, a place) before writing.",
+      "standards": ["L.4.1.g"],
+      "milestone": "Secure: all six correct."
+    },
+    {
+      "id": "g4-l01-l06-c2",
+      "prompt": "Write: 'Your going to love it's new color. Its brighter then the old one.' Ask your child to fix the words that are used wrong.",
+      "lookFor": "You're going to love its new color. It's brighter than the old one.",
+      "ifNotYet": "For a few days, expand every contraction aloud before writing it: you are, it is. If the long form doesn't fit, use the other spelling.",
+      "standards": ["L.4.1.g"],
+      "milestone": "Secure: all four fixed."
+    },
+    {
+      "id": "g4-l01-l06-c3",
+      "prompt": "Say these words, each in a sentence, and your child writes them: because, different, believe, through, favorite. Then write 'seperate' and ask your child to check it in the dictionary and fix it.",
+      "lookFor": "4 or 5 of the 5 words correct, and separate found by checking the guide words and trying another vowel.",
+      "ifNotYet": "Practice four tricky words a week with a memory trick for each, and do one dictionary look-up a day for a few days, saying the guide words aloud.",
+      "standards": ["L.4.2.d"],
+      "milestone": "Secure: 4 of 5 spelled right and separate found and fixed."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-l01-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Confused words and checking spelling",
+        "instructions_parent": "Your child writes each answer in the blanks or on the line. For problem 7, read these words aloud one at a time: thought, enough, probably, Wednesday. Have a dictionary on hand for 9 and 10.",
+        "items": [
+          {"type": "problem", "text": "Fill in to, too or two: Yusuf wants ___ go ___ the store with you ___.", "answer": "none"},
+          {"type": "problem", "text": "Fill in there, their or they're: Soo-jin and Marisol say ___ going to lock ___ bikes over ___.", "answer": "none"},
+          {"type": "problem", "text": "Fill in your or you're: ___ cleats are by the door, and ___ late for practice.", "answer": "none"},
+          {"type": "problem", "text": "Fill in its or it's: ___ cold outside, and the cat wants ___ blanket.", "answer": "none"},
+          {"type": "problem", "text": "Fill in then or than: We finished the puzzle, and ___ we had cocoa. The cocoa was hotter ___ the soup.", "answer": "none"},
+          {"type": "problem", "text": "Fix the mistakes: Their are to many ants on the picnic blanket.", "answer": "lines", "lines": 1},
+          {"type": "problem", "answer": "lines", "text": "Spell the four words your grown-up reads aloud.", "lines": 1},
+          {"type": "choice", "text": "Which spelling is right?", "choices": ["recieve", "receive"]},
+          {"type": "problem", "text": "Use the guide words: Would the word frozen be on a page with guide words friend and frog?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Look up one word you are unsure of in the dictionary and write it with its guide words.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "To, too and two sound alike but mean different things. So do there, their and they're. When you're not sure how to spell a word, check a dictionary.", "show": {"text": "They're bringing their two dogs over there too."}},
+      {
+        "type": "choose",
+        "say": "Which word fits? We have ___ cats and a dog.",
+        "options": [{"text": "to"}, {"text": "two"}, {"text": "too"}],
+        "answer": 1,
+        "hints": ["Is the word telling how many cats?", "Which spelling is the number word?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word fits? The kids left ___ coats by the door.",
+        "options": [{"text": "their"}, {"text": "there"}, {"text": "they're"}],
+        "answer": 0,
+        "hints": ["Do the coats belong to the kids?", "Which spelling shows that something belongs to them?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word fits? ___ going to love this game!",
+        "options": [{"text": "You're"}, {"text": "Your"}],
+        "answer": 0,
+        "hints": ["Try saying you are in the blank. Does it make sense?", "Which spelling is the short way to write you are?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word fits? The dog wagged ___ tail.",
+        "options": [{"text": "it's"}, {"text": "its"}],
+        "answer": 1,
+        "hints": ["Try saying it is in the blank. The dog wagged it is tail. Does that make sense?", "Which spelling shows belonging with no apostrophe?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word fits? My backpack is heavier ___ yours.",
+        "options": [{"text": "than"}, {"text": "then"}],
+        "answer": 0,
+        "hints": ["Is the sentence comparing two things or telling what happened next?", "Which word do we use to compare?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word is spelled correctly?",
+        "options": [{"text": "beleive"}, {"text": "beleave"}, {"text": "believe"}],
+        "answer": 2,
+        "hints": ["Remember the trick: never believe a lie. Which spelling has lie in the middle?", "I before e except after c. Which choice has i before e?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word is spelled correctly?",
+        "options": [{"text": "diffrent"}, {"text": "different"}, {"text": "diferent"}],
+        "answer": 1,
+        "hints": ["Say it slowly in three parts: dif, fer, ent. Which spelling has all three parts?", "The base word is differ. How many f's does it have?"]
+      },
+      {
+        "type": "choose",
+        "say": "A dictionary page has the guide words sense and shark. Which word is on that page?",
+        "options": [{"text": "sheep"}, {"text": "salad"}, {"text": "separate"}],
+        "answer": 2,
+        "hints": ["Look at the second letter of each word. Which ones could come after se?", "Sheep starts with she, which comes after sha. Which word fits between sense and shark?"]
+      },
+      {"type": "done", "say": "You chose the right sound-alike words and checked spellings like a careful editor.", "offscreen": "Find one sound-alike word on a sign or a package today and tell someone how you know it is the right spelling."}
+    ]
+  }
+}

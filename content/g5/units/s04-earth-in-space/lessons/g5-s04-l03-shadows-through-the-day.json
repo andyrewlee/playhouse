@@ -1,0 +1,156 @@
+{
+  "id": "g5-s04-l03",
+  "order": 3,
+  "title": "Shadows through the day",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["5-ESS1-2"],
+  "objective": "Your child measures and traces one shadow through a day, graphs its length, describes the pattern, and uses a lamp and a ball to explain that the pattern comes from the Earth's spin.",
+  "objectiveChild": "I can graph how shadows change through the day and explain the pattern.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "A stick about 10 centimeters tall and a lump of clay",
+    "A big sheet of paper on a board, or chalk",
+    "A ruler, a pencil and a clock",
+    "Graph paper",
+    "A lamp without its shade",
+    "A ball or an orange with a toothpick",
+    "A flashlight",
+    "5 coins and a bean"
+  ],
+  "vocabulary": [
+    { "word": "shadow", "meaning": "The dark shape made where something blocks light." },
+    { "word": "spin", "meaning": "To turn around on the spot. The Earth spins once in 24 hours." },
+    { "word": "pattern", "meaning": "Something that repeats in a way you can predict." },
+    { "word": "sundial", "meaning": "A clock that uses a shadow to show the time." }
+  ],
+  "prerequisites": ["g5-s04-l02"],
+  "checks": [
+    {
+      "id": "g5-s04-l03-c1",
+      "prompt": "Say: 'Here are the lengths of a shadow: 8:00, 45 centimeters; 10:00, 25; 12:00, 15; 2:00, 25. Graph them, and tell me what you'd expect at 4:00.'",
+      "lookFor": "A clear graph with a valley at 12:00, and about 45 centimeters at 4:00, because the afternoon matches the morning.",
+      "ifNotYet": "Measure one real shadow three times today, graph just those three points, and predict the fourth together.",
+      "standards": ["5-ESS1-2"],
+      "milestone": "Graphs daily patterns and explains them with the Earth's motion."
+    },
+    {
+      "id": "g5-s04-l03-c2",
+      "prompt": "Give your child a ball with a toothpick in it, and a lamp. Say: 'Show me morning, noon and night for this toothpick. What's moving?'",
+      "lookFor": "Turns the ball so that the toothpick goes into the light, faces the lamp, and goes into the dark, and says that the Earth spins.",
+      "ifNotYet": "Have your child be the Earth and turn slowly on the spot by the lamp, calling out the time of day.",
+      "standards": ["5-ESS1-2"],
+      "milestone": "Graphs daily patterns and explains them with the Earth's motion."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-s04-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Shadows through the day",
+        "instructions_parent": "Your child needs a ruler. In question 4, look for labels on both sides, even steps, and points that match the numbers.",
+        "items": [
+          { "type": "problem", "text": "What makes a shadow?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "When in the day are shadows shortest? Why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What causes day and night?", "answer": "lines", "lines": 2 },
+          {
+            "type": "problem",
+            "text": "Kim measured a stick's shadow: 9:00, 34 centimeters; 10:00, 24; 11:00, 18; 12:00, 16; 1:00, 18; 2:00, 24. Graph the lengths.",
+            "answer": "lines",
+            "lines": 1,
+            "visual": { "kind": "grid", "rows": 8, "cols": 14, "cell": 0.3 }
+          },
+          {
+            "type": "problem",
+            "text": "Use Kim's numbers. How long do you think the shadow was at 3:00? How did you decide?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "In the morning, the shadow of a tree points west. Where is the sun? Which way will the shadow point in the late afternoon?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Leo says, \"The sun goes around the Earth every day. I can see it move.\" What would you show him?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "A photo shows a tall flagpole with a very short shadow. Another photo of the same pole shows a very long shadow. What can you say about when each was taken? What can't you tell?",
+            "answer": "lines",
+            "lines": 3
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Shadows change all day long, in the same way every day. What's behind it?",
+        "show": [{"text": "morning"}, {"text": "noon"}, {"text": "evening"}]
+      },
+      {
+        "type": "choose",
+        "say": "When is your shadow shortest?",
+        "options": [{"text": "early morning"}, {"text": "around the middle of the day"}, {"text": "sunset"}],
+        "answer": 1,
+        "hints": ["When is the sun highest?", "A high light makes a short shadow."]
+      },
+      {
+        "type": "order",
+        "say": "Put these shadows of one stick in order, from early morning to noon.",
+        "items": [
+          { "text": "45 centimeters" },
+          { "text": "30 centimeters" },
+          { "text": "20 centimeters" },
+          { "text": "15 centimeters" }
+        ],
+        "hints": [
+          "Is the shadow growing or shrinking all morning?",
+          "The sun is climbing, so each one is shorter than the last."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What makes day and night?",
+        "options": [{"text": "The sun goes around the Earth"}, {"text": "The moon covers the sun"}, {"text": "The Earth spins"}],
+        "answer": 2,
+        "hints": ["In the lamp model, what did you turn?", "Our side turns toward the sun and then away from it."]
+      },
+      {
+        "type": "choose",
+        "say": "It's morning, and the sun is in the east. Which way does your shadow point?",
+        "options": [{"text": "west"}, {"text": "east"}, {"text": "straight up"}],
+        "answer": 0,
+        "hints": ["Does a shadow point toward the light or away from it?", "It falls on the side opposite the sun."]
+      },
+      {
+        "type": "choose",
+        "say": "A shadow was 30 centimeters at 10:00 and 18 at 12:00, its shortest. About how long is it at 2:00?",
+        "options": [{"text": "5 centimeters"}, {"text": "18 centimeters"}, {"text": "30 centimeters"}],
+        "answer": 2,
+        "hints": ["Does the afternoon look like the morning, backward?", "2:00 is as long after noon as 10:00 is before it."]
+      },
+      {
+        "type": "choose",
+        "say": "How far does the Earth turn in one hour?",
+        "options": [{"text": "15 degrees"}, {"text": "90 degrees"}, {"text": "360 degrees"}],
+        "answer": 0,
+        "hints": ["A full turn is 360 degrees and takes 24 hours. What is one part of 24?", "360 divided by 24 is 15."]
+      },
+      {
+        "type": "done",
+        "say": "You can read a shadow like a clock!",
+        "offscreen": "Mark the end of a shadow with a stone. Guess where it'll be in an hour, and go back to check."
+      }
+    ]
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "id": "g3-m04-l01",
+  "order": 1,
+  "title": "Two steps to the answer",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.OA.D.8", "MP1"],
+  "objective": "Your child solves word problems that take two steps of adding and subtracting, such as 'Mia had 45 stickers, got 18 more, then gave 20 away.' They find the hidden question in the middle of the story, draw a bar model for each step and answer in a sentence.",
+  "objectiveChild": "I can find the hidden question and solve a story that takes two steps.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "30 pieces of dry pasta or small crackers",
+    "A bowl",
+    "Scrap paper for strips",
+    "Tape",
+    "Scissors",
+    "12 index cards",
+    "Paper and a pencil",
+    "Colored pencils",
+    "A sticky note",
+    "A chapter book your child is reading"
+  ],
+  "vocabulary": [
+    {"word": "two-step problem", "meaning": "A story problem you solve with two math steps, one after the other."},
+    {"word": "hidden question", "meaning": "The question the story doesn't ask out loud, but you have to answer first."},
+    {"word": "bar model", "meaning": "A drawing of long boxes that shows the parts and the whole in a story."}
+  ],
+  "prerequisites": ["g3-m02-l06", "g3-m01-l03"],
+  "checks": [
+    {
+      "id": "g3-m04-l01-c1",
+      "prompt": "Say: 'A bakery made 64 muffins. It sold 25 in the morning and 18 in the afternoon. How many muffins are left?' Ask your child to show both steps.",
+      "lookFor": "21, with two clear steps: 25 + 18 = 43 and 64 - 43 = 21, or 64 - 25 = 39 and 39 - 18 = 21. An answer sentence such as 'There are 21 muffins left.'",
+      "ifNotYet": "Draw the bar model together: one long bar for 64, with parts for 25 and 18 and a part marked '?'. Ask 'What do we need to know first?' Solve one two-step story a day this way for a week, then try again.",
+      "standards": ["3.OA.D.8"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g3-m04-l01-c2",
+      "prompt": "Say: 'Leo has 36 cards. Ana has 15 more cards than Leo. How many cards do they have together?' Ask 'What is the hidden question?'",
+      "lookFor": "Your child names the hidden question (how many cards does Ana have?), finds 51, then adds 36 + 51 = 87.",
+      "ifNotYet": "Cover the last sentence of the story with a sticky note and ask only 'How many does Ana have?' Then uncover it and ask the real question. Practice with one 'more than' story a day.",
+      "standards": ["3.OA.D.8"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m04-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Two steps to the answer",
+        "instructions_parent": "Read each story aloud if that helps. In the work space your child draws a bar model and writes both steps, then writes an answer sentence on the line. The problems get harder as they go.",
+        "items": [
+          {"type": "problem", "text": "Kofi has 27 marbles. He finds 12 more under the couch, then wins 10 more at recess. How many marbles does Kofi have now?", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "problem", "text": "A city bus has 50 seats. 18 people get on at the first stop and 15 at the next stop. How many seats are still empty?", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "problem", "text": "Mei's library book has 90 pages. She read 34 pages on Monday and 28 on Tuesday. How many pages are left?", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "problem", "text": "The class library has 75 books. 32 are borrowed on Monday, then 14 are brought back on Friday. How many books are on the shelf now?", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "problem", "text": "Rania has 42 beads. Her sister has 17 fewer beads. How many beads do the two of them have in all?", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "problem", "text": "A farmer picks 46 apples in the morning and 37 in the afternoon. She sells 50 at the market. How many apples are left?", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "problem", "text": "Dmitri saved 65 dollars. He spent 24 dollars on a soccer ball and 18 dollars on a book. How much money is left?", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "problem", "text": "Ines built a tower 48 blocks tall. Tomas's tower is 19 blocks shorter than Ines's. Yuki's tower is 25 blocks taller than Tomas's. How tall is Yuki's tower?", "answer": "lines", "lines": 1, "work": 0.9}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Some stories take two steps. First answer the hidden question, then answer the question the story asks.",
+        "show": {"text": "First the hidden question, then the real question"}
+      },
+      {
+        "type": "equation",
+        "say": "Mia has 45 stickers. She gets 18 more. How many stickers does Mia have now?",
+        "a": 45,
+        "b": 18,
+        "op": "+",
+        "options": [53, 63, 27],
+        "answer": 63,
+        "hints": [
+          "Add the tens first. What is 40 and 10?",
+          "Now the ones: 5 and 8 make 13. What is 50 and 13?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Now Mia has 63 stickers. She gives 20 to her brother. How many stickers are left?",
+        "a": 63,
+        "b": 20,
+        "op": "-",
+        "options": [43, 83, 33],
+        "answer": 43,
+        "hints": [
+          "Giving away makes the number smaller. Which answers are smaller than 63?",
+          "Take away 2 tens from 6 tens. How many tens are left?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Leo has 36 cards. Ana has 15 more cards than Leo. How many cards do they have together? What is the hidden question?",
+        "options": [{"text": "How many cards come in a pack?"}, {"text": "How many fewer cards does Leo have?"}, {"text": "How many cards does Ana have?"}],
+        "answer": 2,
+        "hints": [
+          "To add their cards together, you need both numbers. Which number does the story not tell you?",
+          "The story tells you Leo's cards. Whose cards do you need to find first?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Leo has 36 cards. Ana has 15 more cards than Leo. How many cards does Ana have?",
+        "a": 36,
+        "b": 15,
+        "op": "+",
+        "options": [51, 21, 41],
+        "answer": 51,
+        "hints": [
+          "Ana has more than Leo. Should Ana's number be bigger or smaller than 36?",
+          "Add 36 and 15: 30 and 10 is 40, 6 and 5 is 11. What is 40 and 11?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Leo has 36 cards and Ana has 51 cards. How many cards do they have together?",
+        "a": 36,
+        "b": 51,
+        "op": "+",
+        "options": [77, 87, 15],
+        "answer": 87,
+        "hints": [
+          "Together means add. What is 30 and 50?",
+          "Now add the ones: 6 and 1 make 7. What is 80 and 7?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A bakery made 64 muffins. It sold 25 in the morning and 18 in the afternoon. How many muffins are left?",
+        "options": [{"numeral": 21}, {"numeral": 39}, {"numeral": 43}],
+        "answer": 0,
+        "hints": [
+          "First find all the muffins sold. What is 25 and 18?",
+          "43 muffins were sold. Take 43 away from 64. What is left?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "50 children go on a trip. 22 ride the bus and 19 ride in vans. The rest walk. Which plan finds how many walk?",
+        "options": [{"text": "Add 50, 22 and 19."}, {"text": "Add 22 and 19, then take that away from 50."}, {"text": "Take 19 away from 22."}],
+        "answer": 1,
+        "hints": [
+          "The walkers are the children left over. Do you start with all 50?",
+          "First find how many ride. Then what do you do with that number and 50?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found hidden questions and solved two-step stories.",
+        "offscreen": "Tell a grown-up a two-step story about your toys or snacks. Ask them to say the hidden question before they solve it."
+      }
+    ]
+  }
+}

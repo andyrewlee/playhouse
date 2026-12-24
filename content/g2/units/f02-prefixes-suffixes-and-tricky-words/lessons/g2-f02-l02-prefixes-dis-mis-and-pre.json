@@ -1,0 +1,133 @@
+{
+  "id": "g2-f02-l02",
+  "order": 2,
+  "title": "Prefixes dis-, mis- and pre-",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.2.3.d"],
+  "objective": "Your child decodes words with three more common prefixes: dis- (dislike, disagree, disappear), mis- (misread, misplace, misspell) and pre- (preschool, preheat, precut). Your child uses the same plan as with un- and re-: find the prefix, read the base word, put them together, and check that the base word is real. Your child also notices that misspell keeps both letters s, one from the prefix and one from the base word.",
+  "objectiveChild": "I can read long words that start with dis-, mis- and pre-.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "12 base word cards: like, agree, appear, obey, read, place, spell, match, school, heat, cut, pay",
+    "3 new prefix cards: dis-, mis- and pre-",
+    "The un- and re- cards from the last lesson",
+    "A sheet with four words written in a square: misplace, dish, preheat, disagree",
+    "4 or 5 socks: one matching pair and a few odd ones",
+    "A coin and a paper cup",
+    "A sticky note to cover the prefix",
+    "A crayon or highlighter",
+    "Paper and a pencil",
+    "A timer"
+  ],
+  "vocabulary": [
+    {"word": "dis-", "meaning": "A prefix that means not, or the opposite. Disagree means not agree."},
+    {"word": "mis-", "meaning": "A prefix that means wrong or wrongly. Misread means read it wrong."},
+    {"word": "pre-", "meaning": "A prefix that means before. Preheat means heat before."},
+    {"word": "prefix", "meaning": "A word part added to the front of a base word that changes what it means."}
+  ],
+  "prerequisites": ["g2-f02-l01"],
+  "checks": [
+    {
+      "id": "g2-f02-l02-c1",
+      "prompt": "Write in a column: dislike, misread, preheat, disagree, misplace, precut. 'Read these words to me.'",
+      "lookFor": "Reads 6 of 6 as smooth words, with pre- saying /pree/.",
+      "ifNotYet": "Cover the prefix with a sticky note. Your child reads the base word, then you uncover the prefix and they add it. Practice four words a day with the prefix cards for about a week.",
+      "standards": ["RF.2.3.d"],
+      "milestone": "Secure: 6 of 6, or 5 of 6 with a quick self-correction."
+    },
+    {
+      "id": "g2-f02-l02-c2",
+      "prompt": "Write: 'The cat can disappear, so do not misplace it at the preschool.' 'Read this sentence to me. Which words have a prefix?'",
+      "lookFor": "Reads every word correctly and names disappear, misplace and preschool.",
+      "ifNotYet": "Read one short sentence a day with one prefix word in it. Your child highlights the prefix before reading the whole sentence.",
+      "standards": ["RF.2.3.d"],
+      "milestone": "Secure: reads the sentence and names all three without a hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-f02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Prefixes dis-, mis- and pre-",
+        "instructions_parent": "Your child reads each word aloud, circles the prefix if there is one and underlines the base word. For 5 to 8, read the start of the line aloud; your child reads only the word in bold. For 9 and 10 they read the sentence aloud and point to the words with prefixes.",
+        "items": [
+          {"type": "problem", "text": "dislike", "big": true, "answer": "none"},
+          {"type": "problem", "text": "misread", "big": true, "answer": "none"},
+          {"type": "problem", "text": "preheat", "big": true, "answer": "none"},
+          {"type": "problem", "text": "disagree", "big": true, "answer": "none"},
+          {"type": "problem", "text": "Tomasz's kitchen shelf: **dish**", "big": true, "answer": "none"},
+          {"type": "problem", "text": "Farah lost the card again: **misplace**", "big": true, "answer": "none"},
+          {"type": "problem", "text": "Tomasz's brother goes to: **preschool**", "big": true, "answer": "none"},
+          {"type": "problem", "text": "The magic show rabbit: **disappear**", "big": true, "answer": "none"},
+          {"type": "oral", "text": "Farah and Tomasz did not misspell a word on the pretest.", "big": true},
+          {"type": "oral", "text": "The puppy did not disobey. It just misread the hand signal.", "big": true}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Three more prefixes. Dis means not, mis means wrong, and pre means before. Dislike, misread, preheat.", "show": [{"text": "dislike"}, {"text": "misread"}, {"text": "preheat"}]},
+      {
+        "type": "choose",
+        "say": "Which word means the opposite of like?",
+        "options": [{"text": "like"}, {"text": "dislike"}, {"text": "liked"}],
+        "answer": 1,
+        "hints": ["The opposite needs a prefix. Which word has letters in front of like?", "The prefix dis means not. Look for d, i, s at the start."]
+      },
+      {
+        "type": "choose",
+        "say": "Which word means to heat before you cook?",
+        "options": [{"text": "reheat"}, {"text": "preheat"}, {"text": "heater"}],
+        "answer": 1,
+        "hints": ["Re means again. Which prefix means before?", "Pre means before. Look for p, r, e at the start."]
+      },
+      {
+        "type": "sort",
+        "say": "Read each word. Which prefix does it start with?",
+        "bins": [{"text": "dis"}, {"text": "mis"}, {"text": "pre"}],
+        "items": [
+          {"text": "disagree", "bin": 0},
+          {"text": "misplace", "bin": 1},
+          {"text": "preschool", "bin": 2},
+          {"text": "disobey", "bin": 0},
+          {"text": "mismatch", "bin": 1},
+          {"text": "precut", "bin": 2}
+        ],
+        "hints": ["Cover the base word with your finger. What is left at the front?", "Look at the first letter: d, m or p?"]
+      },
+      {
+        "type": "choose",
+        "say": "Misspell has two s letters in the middle. Why?",
+        "options": [{"text": "The prefix mis ends with s, and spell starts with s."}, {"text": "The word miss has two s letters."}, {"text": "It is a mistake."}],
+        "answer": 0,
+        "hints": ["Find the base word in misspell. What is it?", "Cover mis. What is left, and what letter does it start with?"]
+      },
+      {
+        "type": "choose",
+        "say": "Only one of these has a prefix. Cover the start. Which one leaves a real word?",
+        "options": [{"text": "dish"}, {"text": "mist"}, {"text": "prepay"}],
+        "answer": 2,
+        "hints": ["Cover dis, mis or pre in each word. Read what is left: h, t, pay.", "Only one of those is a word you know. Which one?"]
+      },
+      {
+        "type": "build-word",
+        "say": "Spell misread. Start with the prefix, then the base word read.",
+        "word": "misread",
+        "letters": ["m", "i", "s", "r", "e", "a", "d", "p"],
+        "hints": ["The prefix mis comes first: m, i, s.", "Now spell read: r, e, a, d."]
+      },
+      {
+        "type": "choose",
+        "say": "Read each sentence. Which one makes sense?",
+        "options": [{"text": "We preheat the oven before we bake."}, {"text": "We dislike the oven before we bake."}, {"text": "We misplace the oven before we bake."}],
+        "answer": 0,
+        "hints": ["Read each sentence out loud. What do we do to an oven before we bake?", "The sentence says before. Which prefix means before?"]
+      },
+      {"type": "done", "say": "You can read words with dis, mis and pre! Now let's play away from the screen.", "offscreen": "Prefix match: lay out the base word cards. Your child picks a prefix card, finds a base word it fits, and reads the new word."}
+    ]
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "id": "g1-m04-l05",
+  "order": 5,
+  "title": "Make a new ten when you add",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["1.NBT.C.4", "MP5"],
+  "objective": "Your child adds a one-digit number to a two-digit number when the ones make 10 or more, such as 38 + 5 or 47 + 6. They bundle 10 loose ones into a new ten, or make the next ten first (38 + 2 = 40, then 40 + 3 = 43), and write the equation.",
+  "objectiveChild": "I can make a new ten when I add ones.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The bundles of ten and loose sticks",
+    "Rubber bands or hair ties",
+    "A tens and ones mat: a sheet of paper with two columns labeled Tens and Ones",
+    "A 120 chart on paper: 12 rows of 10 boxes, numbered 1 to 120",
+    "A small toy to hop along the chart",
+    "Index cards",
+    "Paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "make a new ten", "meaning": "Put 10 loose ones together into one ten, like banding 10 sticks into a bundle."},
+    {"word": "next ten", "meaning": "The tens number just after a number. The next ten after 38 is 40."},
+    {"word": "regroup", "meaning": "Trade 10 ones for 1 ten. The number stays the same, it is just grouped a new way."}
+  ],
+  "prerequisites": ["g1-m04-l04", "g1-m01-l02"],
+  "checks": [
+    {
+      "id": "g1-m04-l05-c1",
+      "prompt": "Write 47 + 6. Say: 'Solve it. Show me with bundles and loose sticks.'",
+      "lookFor": "53. Your child sees 13 loose sticks, bands 10 of them into a new bundle, and reads 5 tens and 3 ones.",
+      "ifNotYet": "Play Bundle Up (in this lesson's hands-on activities) for a week, banding a new ten as soon as there are 10 loose sticks.",
+      "standards": ["1.NBT.C.4"],
+      "milestone": "Both checks right on one day, making the new ten on their own."
+    },
+    {
+      "id": "g1-m04-l05-c2",
+      "prompt": "Write 29 + 4. Say: 'Solve it and tell me how you did it.'",
+      "lookFor": "33, with a reason such as '29 and 1 makes 30, and 3 more is 33' or '9 and 4 is 13 ones, that's a new ten'.",
+      "ifNotYet": "Each day for a week, solve two problems by first asking 'How many to the next ten?' on the 120 chart. Then ask again.",
+      "standards": ["1.NBT.C.4"],
+      "milestone": "Both checks right on one day, making the new ten on their own."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-m04-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Make a new ten when you add",
+        "instructions_parent": "Your child writes each answer in the box, using bundles, the chart or a drawing. After each one, ask \"Did you make a new ten?\" Read problem 9 aloud if needed.",
+        "items": [
+          {"type": "equation", "expression": "19 + 2 = ___", "text": "Imani has 19 stickers. She gets 2 more. How many stickers now?"},
+          {"type": "equation", "expression": "27 + 5 = ___"},
+          {"type": "equation", "expression": "36 + 4 = ___"},
+          {"type": "equation", "expression": "48 + 7 = ___"},
+          {"type": "equation", "expression": "6 + 55 = ___"},
+          {"type": "equation", "expression": "64 + 9 = ___"},
+          {"type": "equation", "expression": "78 + 8 = ___"},
+          {"type": "equation", "expression": "92 + 6 = ___", "text": "Pablo has 92 cents and finds 6 pennies. How many cents now?"},
+          {"type": "problem", "text": "Imani has 57 beads. She buys a bag of 8 more. How many beads does she have now?", "answer": "box", "work": 0.6},
+          {"type": "equation", "expression": "85 + ___ = 91", "text": "Pablo has 85 points. How many more points does he need to reach 91?"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "38 plus 5. 8 ones and 5 ones make 13 ones. That is a new ten and 3 ones.", "show": {"text": "38 + 5 = 43"}},
+      {
+        "type": "equation",
+        "say": "38 plus 5 is what number?",
+        "a": 38,
+        "b": 5,
+        "op": "+",
+        "options": [33, 43, 88],
+        "answer": 43,
+        "hints": [
+          "How many more does 38 need to make 40?",
+          "Use 2 of the 5 to make 40. How many are still left to add?"
+        ],
+        "praise": "You made a new ten."
+      },
+      {
+        "type": "equation",
+        "say": "47 plus 6 is what number?",
+        "a": 47,
+        "b": 6,
+        "op": "+",
+        "options": [43, 53, 107],
+        "answer": 53,
+        "hints": [
+          "How many does 47 need to make 50?",
+          "Use 3 of the 6 to make 50. How many are left to add to 50?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "29 plus 4 is what number?",
+        "a": 29,
+        "b": 4,
+        "op": "+",
+        "options": [23, 33, 69],
+        "answer": 33,
+        "hints": [
+          "29 needs just 1 more to make the next ten. What is the next ten?",
+          "After you use 1 of the 4, how many are left to add?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "56 plus 7. Do the ones make a new ten?",
+        "options": [{"text": "Yes"}, {"text": "No"}],
+        "answer": 0,
+        "hints": [
+          "How many ones do 6 and 7 make?",
+          "Is that 10 or more?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "65 plus 8 is what number?",
+        "a": 65,
+        "b": 8,
+        "op": "+",
+        "options": [63, 73, 145],
+        "answer": 73,
+        "hints": [
+          "65 needs how many more to make 70?",
+          "Take that many from the 8. How many are left to add to 70?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "9 plus 84 is what number?",
+        "a": 9,
+        "b": 84,
+        "op": "+",
+        "options": [83, 93, 174],
+        "answer": 93,
+        "hints": [
+          "Start at the bigger number, 84.",
+          "84 needs 6 more to make 90. How many of the 9 are left?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You made new tens when you added.",
+        "offscreen": "Count your toy cars or crayons into bundles of 10. Add a few more. Did you make a new ten?"
+      }
+    ]
+  }
+}

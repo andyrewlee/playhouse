@@ -1,0 +1,161 @@
+{
+  "id": "g1-m06-l06",
+  "order": 6,
+  "title": "Fourths and quarters: more shares, smaller shares",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["1.G.A.3", "MP3"],
+  "objective": "Your child splits circles and rectangles into 4 equal shares and names each share a fourth or a quarter, using the words fourth of and quarter of. They say that 4 fourths make the whole, and explain that cutting the same shape into more equal shares makes each share smaller, so a fourth is smaller than a half.",
+  "objectiveChild": "I can cut a shape into fourths, and I know more equal shares means smaller shares.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "Paper circles traced from a plate, all the same size",
+    "Paper rectangles, all the same size",
+    "Scissors",
+    "Crayons",
+    "A pencil",
+    "A tortilla or a big pancake",
+    "A butter knife for the grown-up",
+    "2 paper plates",
+    "A die",
+    "A timer"
+  ],
+  "vocabulary": [
+    {"word": "fourth", "meaning": "One of 4 equal shares of a whole."},
+    {"word": "quarter", "meaning": "Another name for a fourth: one of 4 equal shares."},
+    {"word": "fourths", "meaning": "The word for 4 fourths together. 4 fourths make one whole."},
+    {"word": "smaller", "meaning": "Less big. When the same whole has more equal shares, each share is smaller."}
+  ],
+  "prerequisites": ["g1-m06-l05"],
+  "checks": [
+    {
+      "id": "g1-m06-l06-c1",
+      "prompt": "Give your child a paper circle and a crayon. Say: 'Split this circle into 4 equal shares. What is each share called? Tell me another name too.'",
+      "lookFor": "Two lines through the middle making 4 matching parts, and your child says a fourth and a quarter.",
+      "ifNotYet": "Fold a paper circle in half and in half again, open it and color each fourth a different color. Do this with circles and rectangles for a few days.",
+      "standards": ["1.G.A.3"],
+      "milestone": "All checks right on one day, with a reason for the last one."
+    },
+    {
+      "id": "g1-m06-l06-c2",
+      "prompt": "Show two same-size paper circles, one cut into halves and one cut into fourths. Say: 'Which share is bigger, a half or a fourth? Why?'",
+      "lookFor": "A half, because the same circle is split into fewer shares. More shares make each share smaller.",
+      "ifNotYet": "Lay a fourth on top of a half so your child sees the half sticking out. Play Pizza Party (in this unit's activities) and ask which share they would choose if they were very hungry.",
+      "standards": ["1.G.A.3"],
+      "milestone": "All checks right on one day, with a reason for the last one."
+    },
+    {
+      "id": "g1-m06-l06-c3",
+      "prompt": "Say: 'How many fourths make a whole rectangle?'",
+      "lookFor": "4.",
+      "ifNotYet": "Cut a paper rectangle into fourths and put them back together, counting each fourth as it goes on.",
+      "standards": ["1.G.A.3"],
+      "milestone": "All checks right on one day, with a reason for the last one."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-m06-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Fourths and quarters: more shares, smaller shares",
+        "instructions_parent": "Have paper circles and rectangles nearby. Read each problem aloud; your child folds for 4, draws lines on the rectangles for 5 and 6, and writes or circles the other answers.",
+        "items": [
+          {"type": "problem", "text": "A shape is cut into 4 equal shares. What is each share called?", "answer": "box"},
+          {"type": "problem", "text": "What is another name for a fourth?", "answer": "box", "box_width": 2.2},
+          {"type": "problem", "text": "How many fourths make one whole?", "answer": "box"},
+          {"type": "oral", "text": "Fold a paper circle into fourths. Color one fourth."},
+          {"type": "problem", "text": "Draw lines to split the rectangle into fourths.", "answer": "none", "visual": {"kind": "shapes", "shapes": ["rectangle"], "size": 1.8}},
+          {"type": "problem", "text": "Split this rectangle into fourths a different way.", "answer": "none", "visual": {"kind": "shapes", "shapes": ["rectangle"], "size": 1.8}},
+          {"type": "choice", "text": "Hana and Malik each have a same-size pizza. Hana's is cut into halves and Malik's is cut into fourths. Whose slices are bigger?", "choices": ["Hana's halves", "Malik's fourths"], "visual": [{"kind": "fraction", "shape": "circle", "parts": 2, "shaded": 0, "size": 0.9}, {"kind": "fraction", "shape": "circle", "parts": 4, "shaded": 0, "size": 0.9}]},
+          {"type": "problem", "text": "Malik's dad cuts a pan of brownies into 4 pieces, but 2 are big and 2 are small. Is it cut into fourths? Why?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A sandwich is cut into fourths. Malik eats 1 fourth. How many fourths are left?", "answer": "box"},
+          {"type": "problem", "text": "Hana says a fourth is bigger than a half because 4 is bigger than 2. Is Hana right? Explain.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Cut a shape into 4 equal shares. Each share is a fourth. Another name for a fourth is a quarter.", "show": {"text": "4 equal shares = 4 fourths = 4 quarters"}},
+      {
+        "type": "choose",
+        "say": "A pizza is cut into 4 equal shares. What is each share called?",
+        "options": [{"text": "a half"}, {"text": "a fourth"}, {"text": "a whole"}],
+        "answer": 1,
+        "hints": [
+          "How many shares are there? Are they the same size?",
+          "2 equal shares are halves. What do we call 4 equal shares?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is another name for a fourth?",
+        "options": [{"text": "a half"}, {"text": "a whole"}, {"text": "a quarter"}],
+        "answer": 2,
+        "hints": [
+          "It is also one of 4 equal shares.",
+          "4 of these make a whole pizza. The word starts like queen: quar... what?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many fourths make one whole?",
+        "options": [{"numeral": 2}, {"numeral": 3}, {"numeral": 4}],
+        "answer": 2,
+        "hints": [
+          "A fourth is one of how many equal shares?",
+          "Count the shares of a pizza cut into fourths. How many to make the whole pizza again?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two pizzas are the same size. One is cut into halves. One is cut into fourths. Which share is bigger?",
+        "options": [{"text": "a half"}, {"text": "a fourth"}],
+        "answer": 0,
+        "hints": [
+          "The pizzas are the same. One is shared by 2 people, one by 4 people. Who gets more?",
+          "More equal shares make smaller shares. Which pizza has fewer shares?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "The pizzas are all the same size. Put the pieces in order from biggest to smallest.",
+        "items": [{"text": "a whole pizza"}, {"text": "half of a pizza"}, {"text": "a fourth of a pizza"}],
+        "hints": [
+          "The whole pizza is not cut at all. Is it the biggest or the smallest?",
+          "A half is one of 2 shares. A fourth is one of 4 shares. Which share is smaller?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A sandwich is cut into fourths. Leo eats 1 fourth. How many fourths are left?",
+        "a": 4,
+        "b": 1,
+        "op": "-",
+        "options": [2, 3, 4],
+        "answer": 3,
+        "hints": [
+          "The whole sandwich is 4 fourths. Leo ate 1 of them.",
+          "4 take away 1. How many?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Nia says a fourth of a pizza is bigger than a half, because 4 is bigger than 2. Is Nia right?",
+        "options": [{"text": "Yes, 4 is bigger."}, {"text": "No, more shares make each share smaller."}],
+        "answer": 1,
+        "hints": [
+          "Picture the same pizza shared by 4 people instead of 2. Does each person get more or less?",
+          "When you cut the same whole into more equal shares, what happens to each share?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You cut shapes into fourths and found that more shares make smaller shares.",
+        "offscreen": "At snack time, help cut a tortilla or a slice of bread into fourths. Count the fourths, then put them back together to make the whole."
+      }
+    ]
+  }
+}

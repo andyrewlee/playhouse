@@ -1,0 +1,158 @@
+{
+  "id": "g3-m04-l03",
+  "order": 3,
+  "title": "A letter for the unknown",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.OA.D.8", "MP2"],
+  "objective": "Your child writes one equation for a two-step story, using a letter such as n to stand for the number they don't know yet, and solves it. They learn that when there are no parentheses, you multiply or divide before you add or subtract, and that parentheses show which part to do first.",
+  "objectiveChild": "I can write an equation with a letter for the unknown number and solve it.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A paper bag or an envelope",
+    "50 dried beans",
+    "Sticky notes",
+    "Index cards",
+    "A small box or cup",
+    "A die",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "unknown", "meaning": "The number in a problem that you don't know yet and have to find."},
+    {"word": "letter for the unknown", "meaning": "A letter, like n, that stands for the unknown number in an equation."},
+    {"word": "parentheses", "meaning": "The curved marks ( ) that show which part of an equation to do first."}
+  ],
+  "prerequisites": ["g3-m04-l02"],
+  "checks": [
+    {
+      "id": "g3-m04-l03-c1",
+      "prompt": "Say: 'There are 6 rows of 4 chairs, and then 5 more chairs are brought in. Write one equation with a letter for the number of chairs, then solve it.'",
+      "lookFor": "An equation such as 6 × 4 + 5 = c, and c = 29. Your child says what the letter stands for: 'c is the number of chairs.'",
+      "ifNotYet": "Write the two steps on two lines first (6 × 4 = 24, 24 + 5 = 29), then show how they join into one line by putting 6 × 4 where the 24 was. Practice with one story a day.",
+      "standards": ["3.OA.D.8"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g3-m04-l03-c2",
+      "prompt": "Write w + 3 × 6 = 25. Say: 'What number is w? How do you know?'",
+      "lookFor": "w = 7. Your child finds 3 × 6 = 18 first, then thinks 'what plus 18 makes 25?' and checks: 7 + 18 = 25.",
+      "ifNotYet": "Cover w with a sticky note. Find 3 × 6 and write 18 under it, so the line reads ? + 18 = 25. Count up from 18 to 25 together. Try one each day for a week.",
+      "standards": ["3.OA.D.8"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m04-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "A letter for the unknown",
+        "instructions_parent": "For 1 to 4, your child writes one equation with a letter for the unknown, solves it and tells you what the letter stands for. For 5 to 8 they find the letter, and for 9 they write a story and solve it.",
+        "items": [
+          {"type": "problem", "text": "Chiara has 5 bags of 6 marbles. She finds 8 more marbles. How many marbles does she have?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "5 friends share 45 grapes equally. Then each friend eats 3 of their grapes. How many grapes does each friend have left?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Some birds sat on a fence. 9 more came, then 4 flew away. Now there are 20 birds. How many birds were there at first?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A bakery has 7 boxes of 4 cupcakes. It sells 10 cupcakes. How many are left?", "answer": "lines", "lines": 2},
+          {"type": "equation", "expressions": ["8 × 3 + 6 = n", "n = ___"]},
+          {"type": "equation", "expressions": ["50 − 4 × 9 = n", "n = ___"]},
+          {"type": "equation", "expressions": ["(12 + 18) ÷ 5 = n", "n = ___"]},
+          {"type": "equation", "expressions": ["6 × 7 − k = 30", "k = ___"]},
+          {"type": "problem", "text": "Write a story for 4 × 6 + 5 = t, then solve it.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {
+        "type": "show",
+        "say": "A letter can stand for a number we don't know yet. In 3 × 8 - 5 = j, j is the juice boxes left. Multiply first, then subtract.",
+        "show": {"text": "3 × 8 - 5 = j"}
+      },
+      {
+        "type": "choose",
+        "say": "Tom buys 3 packs of 8 juice boxes. His family drinks 5. Let j be the juice boxes left. Which equation fits the story?",
+        "options": [{"text": "3 + 8 - 5 = j"}, {"text": "3 × 8 - 5 = j"}, {"text": "3 × 8 + 5 = j"}],
+        "answer": 1,
+        "hints": [
+          "3 packs of 8 are equal groups. Should that part use + or ×?",
+          "Drinking 5 makes fewer. Should the 5 be added or taken away?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "In p + 15 = 40, what number is p?",
+        "a": 25,
+        "b": 15,
+        "op": "+",
+        "unknown": "a",
+        "options": [25, 55, 35],
+        "answer": 25,
+        "hints": [
+          "Think: what number plus 15 makes 40?",
+          "Count up from 15 to 40: 5 more is 20, then 20 more is 40. What is 5 and 20?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solve 4 × 5 + 7 = m. Remember to multiply first.",
+        "options": [{"numeral": 48}, {"numeral": 16}, {"numeral": 27}],
+        "answer": 2,
+        "hints": [
+          "Find 4 × 5 first. What is it?",
+          "4 × 5 is 20. Now add 7. What is m?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Kim had some cards. She got 4 packs of 5 cards. Now she has 32 cards. Let c be the cards Kim had at first. Which equation fits?",
+        "options": [{"text": "c + 4 × 5 = 32"}, {"text": "c - 4 × 5 = 32"}, {"text": "4 + 5 + c = 32"}],
+        "answer": 0,
+        "hints": [
+          "Kim got more cards, so do we add or take away the packs?",
+          "4 packs of 5 are equal groups. Which equation has 4 × 5 added to c?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Kim got 20 cards and now has 32. In c + 20 = 32, what number is c?",
+        "a": 12,
+        "b": 20,
+        "op": "+",
+        "unknown": "a",
+        "options": [12, 52, 22],
+        "answer": 12,
+        "hints": [
+          "Kim had fewer than 32 at first. Which answers are less than 32?",
+          "What number plus 20 makes 32? Take 20 away from 32."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solve (30 - 6) ÷ 4 = k. Do the part in parentheses first.",
+        "options": [{"numeral": 24}, {"numeral": 8}, {"numeral": 6}],
+        "answer": 2,
+        "hints": [
+          "What is 30 - 6?",
+          "30 - 6 is 24. Now share 24 into 4 equal groups. How many in each?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 18 + 6 × 2? Multiply before you add.",
+        "options": [{"numeral": 30}, {"numeral": 48}, {"numeral": 26}],
+        "answer": 0,
+        "hints": [
+          "Find 6 × 2 first. What is it?",
+          "6 × 2 is 12. Now what is 18 + 12?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You wrote equations with a letter for the unknown and solved them in the right order.",
+        "offscreen": "Make up a story with a mystery number, like 'I had some grapes, ate 5, and now have 9.' Write it with a letter and ask a grown-up to solve it."
+      }
+    ]
+  }
+}

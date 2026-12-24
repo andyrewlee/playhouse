@@ -1,0 +1,200 @@
+{
+  "id": "g2-r01",
+  "number": 30,
+  "title": "Reading stories",
+  "theme": "Asking questions about key details, how stories begin and end, how characters respond, points of view and voices, rhythm in poems, fables and folktales from many cultures, and comparing two versions of one story.",
+  "lessons": [
+    "g2-r01-l01",
+    "g2-r01-l02",
+    "g2-r01-l03",
+    "g2-r01-l04",
+    "g2-r01-l05",
+    "g2-r01-l06",
+    "g2-r01-l07"
+  ],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g2-r01-check-01",
+      "prompt": "Read The Kite Contest together. Then ask: 'Why did the first kite tear? Show me the words that tell you.'",
+      "lookFor": "It was huge and too heavy, so it dragged along the grass, bumped and flopped, and a corner tore. Your child points to those sentences.",
+      "ifNotYet": "Revisit g2-r01-l01. After each bedtime story this week, ask one why question and look back in the words for the answer together. Then redo this standard's items on a new day.",
+      "standards": ["RL.2.1"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r01-l01", "g2-r01-l02", "g2-r01-l06"]
+    },
+    {
+      "id": "g2-r01-check-02",
+      "prompt": "Ask: 'What does the beginning of The Kite Contest tell us?'",
+      "lookFor": "Who (Zoe and her cousin Max), where (Lookout Hill), when (the first windy Saturday in spring) and what they want (to build a kite together for the town's kite contest).",
+      "ifNotYet": "Revisit g2-r01-l02. Before each new book this week, read the first page and ask 'Who, where, when, and what does someone want?' Then redo this standard's items on a new day.",
+      "standards": ["RL.2.5"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r01-l02"]
+    },
+    {
+      "id": "g2-r01-check-03",
+      "prompt": "Ask: 'At the start, how did Zoe and Max see the kite differently? Why did each one think that?'",
+      "lookFor": "Zoe wanted it huge and bright with every color, because she thought small was boring. Max wanted it small and light, because a huge kite is too heavy and small flies better, as his kite book said.",
+      "ifNotYet": "Revisit g2-r01-l04. When two characters disagree in a read-aloud, ask 'What does each one want? Why?' Then redo this standard's items on a new day.",
+      "standards": ["RL.2.6"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r01-l04"]
+    },
+    {
+      "id": "g2-r01-check-04",
+      "prompt": "Show the check picture. Ask: 'What does the picture tell you about the place where the contest happens that the words don't?'",
+      "lookFor": "There is a lake at the bottom of the hill, and trees bending in the wind; one other kite is stuck in a tree. Your child names at least one detail only the picture gives.",
+      "ifNotYet": "Revisit g2-r01-l03. Play Picture walk with a new picture book: look at the pictures first, then read and check what only the pictures showed. Then redo this standard's items on a new day.",
+      "standards": ["RL.2.7"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r01-l03"]
+    },
+    {
+      "id": "g2-r01-check-05",
+      "prompt": "Read the poem Windy Day together. Ask: 'Find the line that repeats, a pair of rhyming words, and two words close together that start with the same sound.'",
+      "lookFor": "Repeated line: Whoosh, whoosh, the wind is here. Rhymes: here and ear, or high and sky. Same first sound: whistles and whirls (or whoosh and wind).",
+      "ifNotYet": "Revisit g2-r01-l05. Sing a favorite song each day and find what repeats and what rhymes. Then redo this standard's items on a new day.",
+      "standards": ["RL.2.4"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r01-l05"]
+    },
+    {
+      "id": "g2-r01-check-06",
+      "prompt": "Say: 'Retell The Kite Contest from the beginning to the end.'",
+      "lookFor": "In order: Zoe and Max build a kite for the contest; Zoe wants it huge and Max wants it small; the huge kite drags and tears; Max suggests combining their ideas; the small kite with a rainbow tail flies and wins Most Colorful.",
+      "ifNotYet": "Revisit g2-r01-l06. Retell a short story or fable every day this week with five paper strips. Then redo this standard's items on a new day.",
+      "standards": ["RL.2.2"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r01-l06", "g2-r01-l07"]
+    },
+    {
+      "id": "g2-r01-check-07",
+      "prompt": "Ask: 'How did Zoe respond when the kite tore? How did she respond to Max's idea?'",
+      "lookFor": "She threw the string down and shouted 'This is the worst day ever!'. Then she wiped her eyes, looked at the tear and nodded yes to Max's idea.",
+      "ifNotYet": "Revisit g2-r01-l03. After something big happens in a read-aloud, ask 'What did the character feel, say and do?' Then redo this standard's items on a new day.",
+      "standards": ["RL.2.3"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r01-l03", "g2-r01-l04"]
+    },
+    {
+      "id": "g2-r01-check-08",
+      "prompt": "Read Nail Soup together. Ask: 'Think about Stone Soup. How are the two versions the same? How are they different?'",
+      "lookFor": "Same: a hungry traveler, people who say they have no food, soup made from an object in water, 'it would be even better with...', food added bit by bit, a shared meal and surprise at the end. Different: a nail versus a stone, one old woman versus a whole village, Sweden versus many countries in Europe, flour, potatoes, butter and milk versus carrots, onions, potatoes and beans.",
+      "ifNotYet": "Revisit g2-r01-l07. Use two overlapping circles to compare two versions of a tale you know, one detail at a time. Then redo this standard's items on a new day.",
+      "standards": ["RL.2.9"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r01-l07"]
+    },
+    {
+      "id": "g2-r01-check-09",
+      "prompt": "Ask your child to read the poem Windy Day aloud.",
+      "lookFor": "Reads the five lines with a steady beat and your help on no more than a word or two.",
+      "ifNotYet": "Revisit g2-r01-l05. Echo read a short poem each day: you read a line, your child reads it back, then read it together with a beat. Then redo this standard's items on a new day.",
+      "standards": ["RL.2.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r01-l01", "g2-r01-l05"]
+    },
+    {
+      "id": "g2-r01-check-10",
+      "prompt": "Ask: 'How did Zoe and Max fix their kite? Show me the words.'",
+      "lookFor": "They cut the paper down to a small diamond and taped strips of rainbow paper into a long tail. Your child points to that sentence.",
+      "ifNotYet": "Revisit g2-r01-l01. Ask one how question after each read-aloud this week and find the steps in the words together. Then redo this standard's items on a new day.",
+      "standards": ["RL.2.1"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r01-l01", "g2-r01-l02", "g2-r01-l06"]
+    },
+    {
+      "id": "g2-r01-check-11",
+      "prompt": "Ask: 'How does the ending wrap up The Kite Contest?'",
+      "lookFor": "The kite flies, the judge gives Zoe and Max a blue ribbon for Most Colorful, and Zoe says next year they'll listen to each other from the start, so the contest is over and the disagreement is settled.",
+      "ifNotYet": "Revisit g2-r01-l02. Read only the last page of a few picture books and ask 'How did it all turn out?' Then redo this standard's items on a new day.",
+      "standards": ["RL.2.5"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r01-l02"]
+    },
+    {
+      "id": "g2-r01-check-12",
+      "prompt": "Ask your child to read Max's line 'A huge kite is too heavy' and Zoe's line 'This is the worst day ever!' aloud, each in a voice that fits.",
+      "lookFor": "Max sounds slow and careful, as the words 'he said slowly' tell; Zoe sounds loud and upset, as 'she shouted' tells.",
+      "ifNotYet": "Revisit g2-r01-l04. At read-aloud time, let your child read one character's lines in a voice that matches the clue words. Then redo this standard's items on a new day.",
+      "standards": ["RL.2.6"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r01-l04"]
+    },
+    {
+      "id": "g2-r01-check-13",
+      "prompt": "Point to Zoe in the check picture. Ask: 'Use the words and the picture to tell me how Zoe feels at the end, and why.'",
+      "lookFor": "Happy and proud: in the picture she is smiling and pointing up at the kite, with the blue ribbon on her jacket; the words say she grinned and the judge pinned on a Most Colorful ribbon.",
+      "ifNotYet": "Revisit g2-r01-l03. Before reading a page of a picture book, ask 'How does this character feel? What in the picture shows it?' Then read the words to check. Then redo this standard's items on a new day.",
+      "standards": ["RL.2.7"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r01-l03"]
+    },
+    {
+      "id": "g2-r01-check-14",
+      "prompt": "Ask: 'In Windy Day, how do the words up, up so high help you picture the kite?'",
+      "lookFor": "Saying up two times shows the kite climbing higher and higher, and it keeps the beat of the line.",
+      "ifNotYet": "Revisit g2-r01-l05. Read a line with a repeated word, then without it, and ask 'What changed? What does saying it twice show?' Then redo this standard's items on a new day.",
+      "standards": ["RL.2.4"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r01-l05"]
+    },
+    {
+      "id": "g2-r01-check-15",
+      "prompt": "Ask: 'What lesson does The Kite Contest teach? How do you know?'",
+      "lookFor": "Listen to each other, or two ideas together can be better than one: the kite only flew when they used Max's idea and Zoe's idea together, and Zoe says they will listen to each other from the start.",
+      "ifNotYet": "Revisit g2-r01-l06. After each read-aloud this week, ask 'What does this story teach? What happened that shows it?' Then redo this standard's items on a new day.",
+      "standards": ["RL.2.2"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r01-l06", "g2-r01-l07"]
+    },
+    {
+      "id": "g2-r01-check-16",
+      "prompt": "Ask: 'How did Max respond when the kite tore?'",
+      "lookFor": "He stayed calm, picked up the torn kite and suggested they could both be right: make it small and light, with Zoe's long rainbow tail.",
+      "ifNotYet": "Revisit g2-r01-l03. Compare how two characters respond to the same event in a story you read together. Then redo this standard's items on a new day.",
+      "standards": ["RL.2.3"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r01-l03", "g2-r01-l04"]
+    },
+    {
+      "id": "g2-r01-check-17",
+      "prompt": "Ask: 'Think about Cinderella and Yeh-Shen. Who helps each girl, and why does each girl run away from the party?'",
+      "lookFor": "A fairy godmother helps Cinderella, and magic fish bones help Yeh-Shen. Cinderella runs because the magic ends at midnight; Yeh-Shen runs because she is afraid her stepsister has recognized her.",
+      "ifNotYet": "Revisit g2-r01-l07. Retell both tales with the overlapping circles and compare one part at a time: the helper, the party, the ending. Then redo this standard's items on a new day.",
+      "standards": ["RL.2.9"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r01-l07"]
+    },
+    {
+      "id": "g2-r01-check-18",
+      "prompt": "Ask your child to read The Kite Contest aloud from 'Max picked up the torn kite' to the end.",
+      "lookFor": "Reads the part with your help on no more than a few words, and the reading makes sense.",
+      "ifNotYet": "Revisit g2-r01-l01. Take turns reading paragraphs of a short story every day this week. Then redo this standard's items on a new day.",
+      "standards": ["RL.2.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r01-l01", "g2-r01-l05"]
+    },
+    {
+      "id": "g2-r01-check-m1",
+      "prompt": "Ask: 'Retell The Kite Contest the way Max would tell it. Start with I.'",
+      "lookFor": "A retell in order, told from Max's point of view: 'I wanted a small, light kite because my book said it flies better, but Zoe wanted a huge one. The huge one tore, so I said we could both be right...' Watch for: does your child keep the key events and show what Max thought?",
+      "ifNotYet": "Revisit g2-r01-l06 and g2-r01-l04. Retell a story you know, then retell it again as a different character, starting with I. Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["RL.2.2", "RL.2.6"],
+      "lessons": ["g2-r01-l04", "g2-r01-l06"]
+    },
+    {
+      "id": "g2-r01-check-m2",
+      "prompt": "Ask: 'How did Zoe feel when the kite tore, and how has she changed by the ending? How does the ending show it?'",
+      "lookFor": "Angry and upset when it tore (threw the string, shouted); by the ending she is happy and has learned to listen: she grins at Max and says next year they'll listen to each other from the very start.",
+      "ifNotYet": "Revisit g2-r01-l02 and g2-r01-l03. With each read-aloud, find how the main character feels in the middle and at the end, and what the ending shows about the change. Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["RL.2.5", "RL.2.3"],
+      "lessons": ["g2-r01-l02", "g2-r01-l03"]
+    }
+  ]
+}

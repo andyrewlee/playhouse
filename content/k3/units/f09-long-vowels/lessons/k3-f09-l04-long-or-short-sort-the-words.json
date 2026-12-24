@@ -1,0 +1,274 @@
+{
+  "id": "k3-f09-l04",
+  "order": 4,
+  "title": "Long or short? Sort the words",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 28,
+  "standards": ["RF.K.3.b", "RF.K.3.d"],
+  "objective": "Your child reads a mix of short-vowel CVC words, open-syllable words (go, he, hi) and silent e words, decides for each whether the vowel is short or long, and explains how they know (a consonant after it, the vowel at the end, or a silent e). They read word chains where one letter changes at a time (kit, kite, bite, bit, but, cut, cute) and names the sound that changed.",
+  "objectiveChild": "I can tell if a vowel is long or short and read words like hop and hope.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Word cards: cap, cape, kit, kite, hop, hope, tub, tube, pin, pine, not, note, go, got, he, hen",
+    "Two bowls labeled short and long",
+    "A stuffed animal to play Teddy",
+    "Letter tiles",
+    "7 sticky notes for the word train",
+    "Two shoeboxes to be mailboxes",
+    "A handful of beans or buttons for stamps"
+  ],
+  "manipulatives": ["k3-pr-word-cards", "k3-pr-sorting-mats", "k3-pr-letter-tiles"],
+  "vocabulary": [
+    {"word": "short vowel", "meaning": "A vowel making its quick sound, like a in cap."},
+    {"word": "long vowel", "meaning": "A vowel saying its name, like a in cape."},
+    {"word": "sort", "meaning": "Put things into groups that go together."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f09-l04-c1",
+      "prompt": "Show hop and hope. 'Read both.'",
+      "lookFor": "hop, hope",
+      "ifNotYet": "Go back to pairs only (hop and hope side by side) for another day, then try the mixed sort again and go on to the book. The book gives more practice, and silent e is a 1st grade bridge, so help freely and don't hold your child back for it.",
+      "standards": ["RF.K.3.b", "RF.K.3.d"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-f09-l04-c2",
+      "prompt": "'Is the o in hope long or short? How do you know?'",
+      "lookFor": "Long, because of the silent e.",
+      "ifNotYet": "Go back to pairs only (hop and hope side by side) for another day, then try the mixed sort again and go on to the book. The book gives more practice, and silent e is a 1st grade bridge, so help freely and don't hold your child back for it.",
+      "standards": ["RF.K.3.b", "RF.K.3.d"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-f09-l04-c3",
+      "prompt": "Show go. 'Long or short? Why?'",
+      "lookFor": "Long, because the o is at the end.",
+      "ifNotYet": "Go back to pairs only (hop and hope side by side) for another day, then try the mixed sort again and go on to the book. The book gives more practice, and silent e is a 1st grade bridge, so help freely and don't hold your child back for it.",
+      "standards": ["RF.K.3.b", "RF.K.3.d"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-f09-l04-c4",
+      "prompt": "Build cut, then add e. 'Read the new word.'",
+      "lookFor": "cute",
+      "ifNotYet": "Go back to pairs only (hop and hope side by side) for another day, then try the mixed sort again and go on to the book. The book gives more practice, and silent e is a 1st grade bridge, so help freely and don't hold your child back for it.",
+      "standards": ["RF.K.3.b", "RF.K.3.d"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f09-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Long or Short?",
+        "instructions_parent": "Read each direction to your child. For the cut and sort, cut the cards apart first; they read each word aloud and glue it under short or long. For the sentences, they read on their own, then draw. If they are stuck on a word, point to the end of the word and ask 'Is there a silent e?'",
+        "items": [
+          {
+            "type": "cut-sort",
+            "prompt": "Read each word. Glue it under short or long.",
+            "categories": ["short", "long"],
+            "cards": [
+              {"text": "cap"},
+              {"text": "cape"},
+              {"text": "kit"},
+              {"text": "kite"},
+              {"text": "hop"},
+              {"text": "hope"},
+              {"text": "tub"},
+              {"text": "tube"}
+            ]
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Read the word. Draw a line to its picture.",
+            "left": ["cub", "cube", "pin", "pine"],
+            "right": ["pic:pine", "pic:cube", "pic:pin", "pic:cub"]
+          },
+          {"type": "read-sentence", "sentence": "Jake rode a bike.", "prompt": "Read it. Draw it."},
+          {"type": "read-sentence", "sentence": "The cub is cute.", "prompt": "Read it. Draw it."}
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-word-cards", "k3-pr-sorting-mats", "k3-pr-letter-tiles"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Read the word. Tap its picture.",
+        "word": "kit",
+        "options": [{"picture": "kit"}, {"picture": "kite"}, {"picture": "bike"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Tap its picture.",
+        "word": "kite",
+        "options": [{"picture": "kit"}, {"picture": "kite"}, {"picture": "hive"}],
+        "answer": 1,
+        "hints": [
+          "Peek at the end of the word first. Is there a silent e?",
+          "A silent e makes the vowel say its name. Say each sound and slide. Which picture is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Change one letter. Which word did we make? Kit. Add silent e. Which word is it now?",
+        "options": [{"text": "kite"}, {"text": "kit"}, {"text": "bite"}],
+        "answer": 0,
+        "hints": [
+          "Put an e at the end of the word. What does the vowel say now?",
+          "Which word has the same letters, plus an e at the end?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Hope. Change h to r. Which word is it now?",
+        "options": [{"text": "hop"}, {"text": "rope"}, {"text": "rode"}],
+        "answer": 1,
+        "hints": [
+          "Read each choice slowly. Which one has /r/ at the start?",
+          "Which one matches every sound you hear?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Cut. Add silent e. Which word is it now?",
+        "options": [{"text": "cub"}, {"text": "cut"}, {"text": "cute"}],
+        "answer": 2,
+        "hints": [
+          "Put an e at the end of the word. What does the vowel say now?",
+          "Which word has the same letters, plus an e at the end?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Rid. Add silent e. Which word is it now?",
+        "options": [{"text": "ride"}, {"text": "rod"}, {"text": "hide"}],
+        "answer": 0,
+        "hints": [
+          "Put an e at the end of the word. What does the vowel say now?",
+          "Which word has the same letters, plus an e at the end?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Read the word. Is the vowel short or long?",
+        "bins": [{"text": "short"}, {"text": "long"}],
+        "items": [
+          {"text": "cap", "bin": 0},
+          {"text": "cape", "bin": 1},
+          {"text": "hop", "bin": 0},
+          {"text": "hope", "bin": 1},
+          {"text": "pin", "bin": 0},
+          {"text": "pine", "bin": 1}
+        ],
+        "hints": [
+          "Is there a silent e at the end, or is the vowel the last letter?",
+          "Say the word out loud. Does the vowel say its name, or its short sound?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Read the word. Is the vowel short or long?",
+        "bins": [{"text": "short"}, {"text": "long"}],
+        "items": [
+          {"text": "go", "bin": 1},
+          {"text": "got", "bin": 0},
+          {"text": "tub", "bin": 0},
+          {"text": "tube", "bin": 1},
+          {"text": "he", "bin": 1},
+          {"text": "hen", "bin": 0}
+        ],
+        "hints": [
+          "Is there a silent e at the end, or is the vowel the last letter?",
+          "Say the word out loud. Does the vowel say its name, or its short sound?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Read the word. Is the vowel short or long?",
+        "bins": [{"text": "short"}, {"text": "long"}],
+        "items": [
+          {"text": "not", "bin": 0},
+          {"text": "note", "bin": 1},
+          {"text": "kit", "bin": 0},
+          {"text": "kite", "bin": 1},
+          {"text": "cut", "bin": 0},
+          {"text": "cute", "bin": 1}
+        ],
+        "hints": [
+          "Is there a silent e at the end, or is the vowel the last letter?",
+          "Say the word out loud. Does the vowel say its name, or its short sound?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Tap its picture.",
+        "word": "cap",
+        "options": [{"picture": "cap"}, {"picture": "cape"}, {"picture": "can"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Tap its picture.",
+        "word": "bone",
+        "options": [{"picture": "bone"}, {"picture": "box"}, {"picture": "cone"}],
+        "answer": 0,
+        "hints": [
+          "Peek at the end of the word first. Is there a silent e?",
+          "A silent e makes the vowel say its name. Say each sound and slide. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Tap its picture.",
+        "word": "tub",
+        "options": [{"picture": "tube"}, {"picture": "tub"}, {"picture": "cub"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Quick check: short or long? Read the word and tap its picture.",
+        "word": "dime",
+        "options": [{"picture": "dig"}, {"picture": "dime"}, {"picture": "pine"}],
+        "answer": 1,
+        "hints": [
+          "Peek at the end of the word first. Is there a silent e?",
+          "A silent e makes the vowel say its name. Say each sound and slide. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Quick check: short or long? Read the word and tap its picture.",
+        "word": "hop",
+        "options": [{"picture": "hop"}, {"picture": "home"}, {"picture": "mop"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Long and Short Mail: Label one box 'short' (draw a fist) and one 'long' (draw arms wide). Your child is the mail carrier: they read each word card aloud and 'mails' it into the right box. At the end, open each box, read the mail together and check."
+      }
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "g3-m01",
+  "number": 1,
+  "title": "What multiplication means",
+  "theme": "See a product as equal groups or an array, tell stories for times facts, and use turn-around, grouping and break-apart strategies to multiply.",
+  "lessons": ["g3-m01-l01", "g3-m01-l02", "g3-m01-l03", "g3-m01-l04", "g3-m01-l05", "g3-m01-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g3-m01-check-01",
+      "prompt": "Give your child cups and beans. Say: 'What does 6 × 4 mean? Show me, and tell me the product.'",
+      "lookFor": "6 cups with 4 beans in each, '6 groups of 4', and 24.",
+      "ifNotYet": "Revisit g3-m01-l01. Play Cup Shop for a week, saying 'groups of' out loud for every order, then ask again on a new day.",
+      "standards": ["3.OA.A.1"],
+      "lessons": ["g3-m01-l01"]
+    },
+    {
+      "id": "g3-m01-check-02",
+      "prompt": "Say: '3 × 8 is 24. What is 8 × 3? How do you know without counting?'",
+      "lookFor": "24, because 'it's the same array turned on its side' or 'swapping the factors doesn't change the product'.",
+      "ifNotYet": "Revisit g3-m01-l04. Cut out one grid paper array a day and turn it, writing both facts, for a week. Then ask again on a new day.",
+      "standards": ["3.OA.B.5"],
+      "lessons": ["g3-m01-l04"]
+    },
+    {
+      "id": "g3-m01-check-03",
+      "prompt": "Say: 'Tell me a story that 7 × 3 could be about. Then solve your story.'",
+      "lookFor": "A story with 7 equal groups of 3 (for example '7 kids each have 3 stickers'), and 21. Your child can say which number is the groups.",
+      "ifNotYet": "Revisit g3-m01-l03. Play Times or Trick for a week, naming the groups in every story, then ask again on a new day.",
+      "standards": ["3.OA.A.1"],
+      "lessons": ["g3-m01-l03"]
+    },
+    {
+      "id": "g3-m01-check-04",
+      "prompt": "Give your child grid paper. Say: 'Draw an array for 6 × 7. Break it apart into two easier facts to find the product.'",
+      "lookFor": "42, with a line through the array and two facts such as 6 × 5 = 30 and 6 × 2 = 12.",
+      "ifNotYet": "Revisit g3-m01-l06. Color one split array a day in two colors for a week, always splitting after 5 columns, then ask again on a new day.",
+      "standards": ["3.OA.B.5"],
+      "lessons": ["g3-m01-l06"]
+    },
+    {
+      "id": "g3-m01-check-05",
+      "prompt": "Draw an array of 4 rows with 9 dots in each row. Say: 'Write a times equation for this array. What is the product?'",
+      "lookFor": "4 × 9 = 36, with '4 rows of 9'.",
+      "ifNotYet": "Revisit g3-m01-l02. Play Roll an Array for a week, writing the fact for every array, then ask again on a new day.",
+      "standards": ["3.OA.A.1"],
+      "lessons": ["g3-m01-l02"]
+    },
+    {
+      "id": "g3-m01-check-06",
+      "prompt": "Say: 'What is 5 × 3 × 2? Which two did you multiply first, and why?'",
+      "lookFor": "30, by finding 5 × 2 = 10 first and then 3 × 10 = 30, or 15 × 2 = 30. Any order with a reason is right.",
+      "ifNotYet": "Revisit g3-m01-l05. Play Three-Dice Products for a week, hunting for a 10 each time, then ask again on a new day.",
+      "standards": ["3.OA.B.5"],
+      "lessons": ["g3-m01-l05"]
+    },
+    {
+      "id": "g3-m01-check-07",
+      "prompt": "Say: 'Is this a times story? Ana has 4 red beads and 8 blue beads. Why or why not? Now change it so it is a times story.'",
+      "lookFor": "'No, the groups aren't equal' and a fixed story such as 'Ana has 4 bags with 8 beads in each bag', with 4 × 8 = 32.",
+      "ifNotYet": "Revisit g3-m01-l03. Each day for a week, tell three short stories and sort them into times and not times, building each with beans. Then ask again.",
+      "standards": ["3.OA.A.1"],
+      "lessons": ["g3-m01-l03"]
+    },
+    {
+      "id": "g3-m01-check-08",
+      "prompt": "Say: '8 × 5 is 40 and 8 × 2 is 16. Use those to find 8 × 7.'",
+      "lookFor": "56, with '5 and 2 make 7, so 40 + 16 = 56'.",
+      "ifNotYet": "Revisit g3-m01-l06. Play Fact Builder Cards for a week, then ask again on a new day.",
+      "standards": ["3.OA.B.5"],
+      "lessons": ["g3-m01-l06"]
+    },
+    {
+      "id": "g3-m01-check-m1",
+      "prompt": "Say: 'Tell me a story for 4 × 9 and a story for 9 × 4. Are the stories the same? Are the products the same?'",
+      "lookFor": "Two stories, such as '4 bags of 9 apples' and '9 bags of 4 apples', with 'The stories are different, but both products are 36.'",
+      "ifNotYet": "Revisit g3-m01-l03 and g3-m01-l04. Build 4 cups of 9 beans next to 9 cups of 4 beans and count both. Tell one pair of turn-around stories a day for a week. Try the item again in a week.",
+      "standards": ["3.OA.A.1", "3.OA.B.5"],
+      "lessons": ["g3-m01-l03", "g3-m01-l04"]
+    },
+    {
+      "id": "g3-m01-check-m2",
+      "prompt": "Give your child grid paper. Say: 'Draw an array for 7 × 8. Tell me what the 7 and the 8 mean in your array. Then break it apart to find the product.'",
+      "lookFor": "7 rows with 8 in each row, 'the 7 is the rows and the 8 is how many in each row', and 56 from a split such as 7 × 5 + 7 × 3 = 35 + 21.",
+      "ifNotYet": "Revisit g3-m01-l02 and g3-m01-l06. Draw one array a day for a week, naming the rows first, then splitting it after 5 columns. Try the item again in a week.",
+      "standards": ["3.OA.A.1", "3.OA.B.5"],
+      "lessons": ["g3-m01-l02", "g3-m01-l06"]
+    }
+  ]
+}

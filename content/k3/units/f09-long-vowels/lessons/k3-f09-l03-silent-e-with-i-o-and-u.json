@@ -1,0 +1,296 @@
+{
+  "id": "k3-f09-l03",
+  "order": 3,
+  "title": "Silent e with i, o and u",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 27,
+  "standards": ["RF.K.3.b", "RF.K.3.d", "PK.CS"],
+  "objective": "Your child uses the silent e rule they learned with a on the other vowels: i_e (kite, bike, pine, dime, ride, hide), o_e (bone, cone, home, rope, robe, rode) and u_e (cube, tube, mule, cute). They read pairs that differ only by the final e (kit/kite, pin/pine, hop/hope, not/note, cub/cube, tub/tube) and names the vowel sound that changed.",
+  "objectiveChild": "I can read silent e words with i, o and u, like kite, bone and cube.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Letter tiles",
+    "Word cards: kit, kite, pin, pine, hop, hope, not, note, cub, cube, tub, tube, bike, bone, home, rope",
+    "Picture cards: kite, bike, hive, bone, cone, rope, cube, tube, mule",
+    "The e wand from last lesson",
+    "Sound boxes",
+    "One ice cube in a small bowl",
+    "A bowl and 4 sticky notes for Fish for an e"
+  ],
+  "manipulatives": [
+    "k3-pr-letter-tiles",
+    "k3-pr-word-cards",
+    "k3-pr-picture-cards",
+    "k3-pr-sound-boxes"
+  ],
+  "vocabulary": [
+    {
+      "word": "silent e",
+      "meaning": "An e at the end that makes no sound but helps the vowel say its name."
+    },
+    {
+      "word": "long i, long o, long u",
+      "meaning": "When i, o or u says its own name, like in kite, bone and cube."
+    }
+  ],
+  "checks": [
+    {
+      "id": "k3-f09-l03-c1",
+      "prompt": "Show kit and kite. 'Read both words.'",
+      "lookFor": "kit, kite",
+      "ifNotYet": "Spend one more day with the e wand using only one vowel at a time (i first, then o, then u), then go on. The next lesson keeps practicing the same idea, and silent e is a 1st grade bridge, so shaky is fine.",
+      "standards": ["RF.K.3.b", "RF.K.3.d", "PK.CS"],
+      "milestone": "4 of 5 correct, including both words in the kit/kite pair."
+    },
+    {
+      "id": "k3-f09-l03-c2",
+      "prompt": "Show hope. 'Read this word.'",
+      "lookFor": "hope",
+      "ifNotYet": "Spend one more day with the e wand using only one vowel at a time (i first, then o, then u), then go on. The next lesson keeps practicing the same idea, and silent e is a 1st grade bridge, so shaky is fine.",
+      "standards": ["RF.K.3.b", "RF.K.3.d", "PK.CS"],
+      "milestone": "4 of 5 correct, including both words in the kit/kite pair."
+    },
+    {
+      "id": "k3-f09-l03-c3",
+      "prompt": "Show cube. 'Read it. What does the u say?'",
+      "lookFor": "cube; its name, /yoo/",
+      "ifNotYet": "Spend one more day with the e wand using only one vowel at a time (i first, then o, then u), then go on. The next lesson keeps practicing the same idea, and silent e is a 1st grade bridge, so shaky is fine.",
+      "standards": ["RF.K.3.b", "RF.K.3.d", "PK.CS"],
+      "milestone": "4 of 5 correct, including both words in the kit/kite pair."
+    },
+    {
+      "id": "k3-f09-l03-c4",
+      "prompt": "Show rode. 'Read this word.'",
+      "lookFor": "rode",
+      "ifNotYet": "Spend one more day with the e wand using only one vowel at a time (i first, then o, then u), then go on. The next lesson keeps practicing the same idea, and silent e is a 1st grade bridge, so shaky is fine.",
+      "standards": ["RF.K.3.b", "RF.K.3.d", "PK.CS"],
+      "milestone": "4 of 5 correct, including both words in the kit/kite pair."
+    },
+    {
+      "id": "k3-f09-l03-c5",
+      "prompt": "'What changed from pin to pine?'",
+      "lookFor": "The i changed from /i/ to /ī/ (it says its name) because of the silent e.",
+      "ifNotYet": "Spend one more day with the e wand using only one vowel at a time (i first, then o, then u), then go on. The next lesson keeps practicing the same idea, and silent e is a 1st grade bridge, so shaky is fine.",
+      "standards": ["RF.K.3.b", "RF.K.3.d", "PK.CS"],
+      "milestone": "4 of 5 correct, including both words in the kit/kite pair."
+    },
+    {
+      "id": "k3-f09-l03-c6",
+      "prompt": "Bonus, not counted in the mastery rule: build b, a, n, e and say 'Robot built bone.' Which letter is wrong?",
+      "lookFor": "a is wrong. It should be o: b, o, n, e.",
+      "ifNotYet": "Spend one more day with the e wand using only one vowel at a time (i first, then o, then u), then go on. The next lesson keeps practicing the same idea, and silent e is a 1st grade bridge, so shaky is fine.",
+      "standards": ["PK.CS", "RF.K.3.b"],
+      "milestone": "4 of 5 correct, including both words in the kit/kite pair."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f09-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Silent e with i, o and u",
+        "instructions_parent": "Read each direction to your child. For the sound boxes, they say the word slowly, write one sound in each box, and write the silent e just outside the last box. For the matching and sentences, they read the words themselves; if they are stuck, point to the end of the word and ask 'Is there a silent e?'",
+        "items": [
+          {"type": "word-boxes", "picture": "bike", "boxes": 3},
+          {"type": "word-boxes", "picture": "bone", "boxes": 3},
+          {"type": "word-boxes", "picture": "cube", "boxes": 3},
+          {
+            "type": "match-lines",
+            "prompt": "Read the word. Draw a line to its picture.",
+            "left": ["kite", "kit", "tube", "tub"],
+            "right": ["pic:tub", "pic:kite", "pic:kit", "pic:tube"]
+          },
+          {"type": "read-sentence", "sentence": "I like my bike.", "prompt": "Read it. Draw it."},
+          {
+            "type": "read-sentence",
+            "sentence": "The dog hid a bone.",
+            "prompt": "Read it. Draw it."
+          }
+        ]
+      }
+    ],
+    "manipulatives": [
+      "k3-pr-letter-tiles",
+      "k3-pr-word-cards",
+      "k3-pr-picture-cards",
+      "k3-pr-sound-boxes"
+    ]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Read the word. Tap its picture.",
+        "word": "cap",
+        "options": [{"picture": "cap"}, {"picture": "cape"}, {"picture": "cake"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Tap its picture.",
+        "word": "cape",
+        "options": [{"picture": "cap"}, {"picture": "cape"}, {"picture": "tape"}],
+        "answer": 1,
+        "hints": [
+          "Peek at the end of the word first. Is there a silent e?",
+          "A silent e makes the vowel say its name. Say each sound and slide. Which picture is it?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Build the word. Do not forget silent e. Make the word bike.",
+        "word": "bike",
+        "letters": ["b", "i", "k", "e", "a"],
+        "hints": [
+          "Say bike slowly. Which sounds do you hear, in order?",
+          "The vowel says its name in bike. Which quiet letter goes at the end to make it do that?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word bone.",
+        "word": "bone",
+        "letters": ["b", "o", "n", "e", "u"],
+        "hints": [
+          "Say bone slowly. Which sounds do you hear, in order?",
+          "The vowel says its name in bone. Which quiet letter goes at the end to make it do that?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word cube.",
+        "word": "cube",
+        "letters": ["c", "u", "b", "e", "o"],
+        "hints": [
+          "Say cube slowly. Which sounds do you hear, in order?",
+          "The vowel says its name in cube. Which quiet letter goes at the end to make it do that?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word rope.",
+        "word": "rope",
+        "letters": ["r", "o", "p", "e", "i"],
+        "hints": [
+          "Say rope slowly. Which sounds do you hear, in order?",
+          "The vowel says its name in rope. Which quiet letter goes at the end to make it do that?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "The robot built a word, but one letter is wrong. Find it and fix it. The robot wanted to build kite. Which letter is wrong?",
+        "steps": [{"letter": "k"}, {"letter": "i"}, {"letter": "t"}, {"letter": "a"}],
+        "wrong": 3,
+        "fix": {"letter": "e"},
+        "hints": [
+          "In kite, the i says its name. Which letter at the end makes it do that?",
+          "Silent e goes at the end. Which letter is not an e?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "The robot wanted to build bone. Which letter is wrong?",
+        "steps": [{"letter": "b"}, {"letter": "a"}, {"letter": "n"}, {"letter": "e"}],
+        "wrong": 1,
+        "fix": {"letter": "o"},
+        "hints": [
+          "Say bone slowly. Which vowel says its name in the middle?",
+          "Which letter says /ō/? Is that the one the robot used?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Read each word. Which vowel says its name?",
+        "bins": [{"text": "long i"}, {"text": "long o"}, {"text": "long u"}],
+        "items": [
+          {"picture": "kite", "text": "kite", "bin": 0},
+          {"picture": "hive", "text": "hive", "bin": 0},
+          {"picture": "bone", "text": "bone", "bin": 1},
+          {"picture": "cone", "text": "cone", "bin": 1},
+          {"picture": "cube", "text": "cube", "bin": 2},
+          {"picture": "mule", "text": "mule", "bin": 2}
+        ],
+        "hints": [
+          "Find the vowel before the silent e. Which letter is it?",
+          "That vowel says its name. Which house has its name?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Tap its picture.",
+        "word": "kit",
+        "options": [{"picture": "kit"}, {"picture": "kite"}, {"picture": "bike"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Tap its picture.",
+        "word": "kite",
+        "options": [{"picture": "kit"}, {"picture": "kite"}, {"picture": "hive"}],
+        "answer": 1,
+        "hints": [
+          "Peek at the end of the word first. Is there a silent e?",
+          "A silent e makes the vowel say its name. Say each sound and slide. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Tap its picture.",
+        "word": "pine",
+        "options": [{"picture": "pin"}, {"picture": "pine"}, {"picture": "dime"}],
+        "answer": 1,
+        "hints": [
+          "Peek at the end of the word first. Is there a silent e?",
+          "A silent e makes the vowel say its name. Say each sound and slide. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Tap its picture.",
+        "word": "cub",
+        "options": [{"picture": "cub"}, {"picture": "cube"}, {"picture": "tub"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Quick check: read the word. Tap its picture.",
+        "word": "tube",
+        "options": [{"picture": "tub"}, {"picture": "tube"}, {"picture": "cube"}],
+        "answer": 1,
+        "hints": [
+          "Peek at the end of the word first. Is there a silent e?",
+          "A silent e makes the vowel say its name. Say each sound and slide. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Quick check: read the word. Tap its picture.",
+        "word": "robe",
+        "options": [{"picture": "rope"}, {"picture": "robe"}, {"picture": "bone"}],
+        "answer": 1,
+        "hints": [
+          "Peek at the end of the word first. Is there a silent e?",
+          "A silent e makes the vowel say its name. Say each sound and slide. Which picture is it?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Silent e flip strips: Write kit on a paper strip, leaving space at the end. Tape a small paper flap at the end with e written on it. Your child reads kit, flips the e on, and reads kite. Make strips for pin/pine, hop/hope and cub/cube. Keep them in a bag for quick review."
+      }
+    ]
+  }
+}

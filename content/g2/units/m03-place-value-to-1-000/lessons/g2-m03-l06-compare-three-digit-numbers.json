@@ -1,0 +1,146 @@
+{
+  "id": "g2-m03-l06",
+  "order": 6,
+  "title": "Compare three-digit numbers",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.NBT.A.4", "MP6"],
+  "objective": "Your child compares two three-digit numbers by looking at the hundreds first, then the tens, then the ones. They record the result with > (is greater than), = (is equal to) or < (is less than) and read the comparison aloud.",
+  "objectiveChild": "I can compare three-digit numbers and write >, = or <.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "Two boxes or bags from the pantry with weights in grams",
+    "Sticky notes",
+    "Three sign cards: one each for >, = and <",
+    "Index cards with the number pairs 836 and 863, 482 and 489, 709 and 690, 530 and 530",
+    "Digit cards 0 to 9 on index cards",
+    "The paper place-value pieces",
+    "5 books with more than 100 pages",
+    "A pencil and paper"
+  ],
+  "vocabulary": [
+    {"word": "compare", "meaning": "Look at two numbers to find which is greater, which is less, or whether they are equal."},
+    {"word": "greater than", "meaning": "More. 512 > 498 says 512 is greater than 498."},
+    {"word": "less than", "meaning": "Fewer. 618 < 681 says 618 is less than 681."}
+  ],
+  "prerequisites": ["g2-m03-l05", "g1-m03-l06"],
+  "checks": [
+    {
+      "id": "g2-m03-l06-c1",
+      "prompt": "Write 618 ___ 681. Say: 'Which sign goes in the blank? Read it to me and tell me how you know.'",
+      "lookFor": "<, read as '618 is less than 681', because the hundreds are the same and 1 ten is less than 8 tens.",
+      "ifNotYet": "Build both numbers with pieces side by side and compare one place at a time, starting with the hundreds, every day for a week.",
+      "standards": ["2.NBT.A.4"],
+      "milestone": "All checks right on one day, with a reason that names the place that decided it."
+    },
+    {
+      "id": "g2-m03-l06-c2",
+      "prompt": "Write 709 ___ 690. Say: 'Which sign goes in the blank? How do you know?'",
+      "lookFor": ">, because 7 hundreds is more than 6 hundreds. Your child does not choose 690 because of its 9 tens.",
+      "ifNotYet": "Circle the hundreds digits before comparing for a week. Play Greatest Number Wins from this unit's activities.",
+      "standards": ["2.NBT.A.4"],
+      "milestone": "All checks right on one day, with a reason that names the place that decided it."
+    },
+    {
+      "id": "g2-m03-l06-c3",
+      "prompt": "Write 452 ___ 452 and 399 ___ 401. Say: 'Fill in the signs and read each one.'",
+      "lookFor": "452 = 452 and 399 < 401, read as 'is equal to' and 'is less than'.",
+      "ifNotYet": "Read every comparison aloud from left to right for a week, pointing to the sign as you say its words.",
+      "standards": ["2.NBT.A.4"],
+      "milestone": "All checks right on one day, with a reason that names the place that decided it."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m03-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Compare three-digit numbers",
+        "instructions_parent": "Your child writes >, = or < in each box, then reads the sentence aloud, like \"500 is greater than 300.\"",
+        "items": [
+          {"type": "equation", "expression": "500 ___ 300"},
+          {"type": "equation", "text": "Two farms have 274 sheep and 427 sheep.", "expression": "274 ___ 427"},
+          {"type": "equation", "expression": "836 ___ 863"},
+          {"type": "equation", "text": "Oak School has 950 students and Pine School has 905.", "expression": "950 ___ 905"},
+          {"type": "equation", "expression": "718 ___ 718"},
+          {"type": "equation", "expression": "601 ___ 599"},
+          {"type": "equation", "text": "Kofi scored 349 points and Mei scored 352.", "expression": "349 ___ 352"},
+          {"type": "equation", "expression": "482 ___ 489"},
+          {"type": "problem", "text": "The library has 670 picture books and 607 chapter books. Which is greater? Write it with a sign.", "answer": "box", "box_width": 2.2},
+          {"type": "equation", "text": "Write a three-digit number that makes this true.", "expression": "___ < 215"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To compare, look at the hundreds first. 512 is greater, because 5 hundreds is more than 4 hundreds.", "show": {"text": "512 > 498"}},
+      {
+        "type": "choose",
+        "say": "Which number is greater, 389 or 412?",
+        "options": [{"text": "412"}, {"text": "389"}],
+        "answer": 0,
+        "hints": [
+          "Look at the hundreds first. How many hundreds does each number have?",
+          "More hundreds means a greater number, even if the tens and ones are small. Which has more hundreds?"
+        ],
+        "praise": "You looked at the hundreds first."
+      },
+      {
+        "type": "choose",
+        "say": "Which sign goes between 645 and 654?",
+        "options": [{"text": ">"}, {"text": "="}, {"text": "<"}],
+        "answer": 2,
+        "hints": [
+          "Both numbers have 6 hundreds. When the hundreds are the same, what do you look at next?",
+          "645 has 4 tens and 654 has 5 tens. The open side of the sign faces the greater number."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sign goes between 802 and 798?",
+        "options": [{"text": "="}, {"text": ">"}, {"text": "<"}],
+        "answer": 1,
+        "hints": [
+          "Compare the hundreds. 802 has 8 hundreds. How many hundreds does 798 have?",
+          "The first number has more hundreds. Which sign says the first number is greater?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sign goes between 530 and 530?",
+        "options": [{"text": ">"}, {"text": "="}, {"text": "<"}],
+        "answer": 1,
+        "hints": [
+          "Check the hundreds, then the tens, then the ones. Is any place different?",
+          "When two numbers are the same amount, which sign do we use?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number is less, 176 or 167?",
+        "options": [{"text": "167"}, {"text": "176"}],
+        "answer": 0,
+        "hints": [
+          "The hundreds are the same. Look at the tens next. How many tens does each have?",
+          "Fewer tens means a smaller number when the hundreds match. Which has fewer tens?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these numbers in order, smallest first.",
+        "items": [{"numeral": 199}, {"numeral": 291}, {"numeral": 309}, {"numeral": 390}],
+        "hints": [
+          "Look at the hundreds digit of each number. Which has the fewest hundreds?",
+          "Two numbers have 3 hundreds. Compare their tens to see which comes first."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You compared big numbers place by place.",
+        "offscreen": "Compare two three-digit numbers you see today, such as page numbers or prices. Say which is greater and which place told you."
+      }
+    ]
+  }
+}

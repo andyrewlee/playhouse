@@ -1,0 +1,138 @@
+{
+  "id": "k2-u01-l04",
+  "order": 4,
+  "title": "My Name and My Book",
+  "strand": "literacy",
+  "domain": "books-print",
+  "standards": ["RF.K.1.a", "RF.K.1.b", "L.K.1.a", "RI.K.5", "W.K.2"],
+  "skills": ["print-own-name", "wr-own-name", "print-book-handling", "print-directionality"],
+  "foundations": [
+    "ELOF P-LIT 2",
+    "ELOF P-LIT 6",
+    "CA PLF Reading 1.1",
+    "CA PLF Reading 3.1",
+    "CA PLF Writing 1.3"
+  ],
+  "objective": "I can find and build my name, write it my way, and show how we read a book: front to back, left to right, top to bottom.",
+  "objectiveChild": "I can find and build my name, write it my way, and show how we read a book: front to back, left to right, top to bottom.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "name card with your child's name written on it",
+    "a second name card cut into a letter puzzle",
+    "2 name cards for family members",
+    "a picture book with clear print",
+    "the \"This Is Me\" poem written large on paper",
+    "crayons or markers",
+    "handwriting paper",
+    "2 sheets of plain paper and a stapler for Day 2"
+  ],
+  "manipulatives": ["name-card", "handwriting-paper", "letter-cards"],
+  "vocabulary": [
+    "name, letter",
+    "first letter",
+    "front cover, title, author",
+    "top, left, this way",
+    "word",
+    "excited"
+  ],
+  "review": ["k2-u01-l02", "k2-u01-l03"],
+  "checks": [
+    {
+      "id": "k2-u01-l04-check",
+      "prompt": "During play, lay out 3 name cards. Say: \"Find your name.\" Then: \"Build your name with these letters.\" Later: \"Write your name for our book.\"",
+      "lookFor": "finds own name, builds it in order, writes it with most letters (backwards letters are fine), and shows the front cover, the first word and the left-to-right direction, on 2 different days.",
+      "ifNotYet": "Almost: finds and builds the name with the card as a model; writes the first letter and some letter-like marks; knows the front of the book but not yet where to start reading.\nNot yet: does not yet pick out own name, or scribbles only for writing. That is a normal step. Keep the name card everywhere and build the puzzle often.",
+      "standards": ["RF.K.1.a", "RF.K.1.b", "L.K.1.a", "RI.K.5"],
+      "ifEasy": "Last name or a family name. Build and write another name in the family, or your child's last name.",
+      "milestone": "Finds own name among 3 cards, builds it from letter pieces in order, writes it close to correctly or with most letters (any try is celebrated), and shows the front of a book, where to start reading and which way to go, on 2 different days, in 2 formats (name card and puzzle, and the Day 2 book)."
+    }
+  ],
+  "printablePdfs": ["printables/u01/k2-u01-l04.pdf"],
+  "printableSpec": {
+    "page_title": "All About Me",
+    "instructions_for_parent": "Write your child's name in the yellow box: a capital first letter, then small letters. Your child writes their name on the lines, looking at yours. Any try is good: celebrate letters, not neatness. Then read 'This is me!' together, pointing under each word from left to right.",
+    "sections": [
+      {
+        "type": "trace_name",
+        "prompt": "Look at your name. Write it your way, starting at the green dot.",
+        "count": 2
+      },
+      {"type": "text", "text": "This is me!"},
+      {"type": "draw_box", "prompt": "Draw yourself! Then write your name on the line.", "lines": 1}
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "story",
+        "say": "",
+        "pages": [
+          {
+            "say": "This is me, from head to toes. Here are my eyes, and here's my nose.",
+            "picture": "nose"
+          },
+          {
+            "say": "I have two hands. I clap, clap, clap! I put them in my lap, lap, lap.",
+            "picture": "hand"
+          },
+          {
+            "say": "I have two feet. They stomp the ground. I have two ears to hear a sound.",
+            "picture": "foot"
+          },
+          {
+            "say": "I have a mouth to smile and say: This is me! Hip, hip, hooray!",
+            "picture": "lips"
+          }
+        ]
+      },
+      {
+        "type": "show",
+        "say": "Words are made of letters. Your name is made of letters too, always in the same order.",
+        "show": {"picture": "pencil"}
+      },
+      {
+        "type": "choose",
+        "say": "Which one is a letter?",
+        "options": [{"letter": "M"}, {"picture": "moon"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Which one is a letter?",
+        "options": [{"picture": "sun"}, {"numeral": "4"}, {"letter": "s"}],
+        "answer": 2
+      },
+      {
+        "type": "choose",
+        "say": "Tap the arrow that points the way we read.",
+        "options": [{"text": "→"}, {"text": "←"}],
+        "answer": 0
+      },
+      {
+        "type": "sort",
+        "say": "Letters go to the A. Pictures go to the apple.",
+        "bins": [{"letter": "A"}, {"picture": "apple"}],
+        "items": [
+          {"letter": "m", "bin": 0},
+          {"picture": "moon", "bin": 1},
+          {"letter": "t", "bin": 0},
+          {"picture": "book", "bin": 1}
+        ]
+      },
+      {
+        "type": "trace",
+        "say": "Draw big A with your finger. Start at the top.",
+        "glyph": "A",
+        "case": "upper"
+      },
+      {
+        "type": "show",
+        "say": "Now get your name card. Show your grown-up the first letter of your name!",
+        "show": {"picture": "pencil"}
+      },
+      {"type": "done", "say": "You found the letters and showed the way we read!"}
+    ]
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "id": "g4-m04-l01",
+  "order": 1,
+  "title": "Add big numbers place by place",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NBT.B.4", "MP6"],
+  "objective": "Your child adds four- and five-digit numbers with the standard algorithm: they line up the places, add from the ones to the left, and regroup 10 of one place as 1 of the next place. They line up numbers with different numbers of digits correctly and explain each regrouped 1 as a ten, a hundred or a thousand.",
+  "objectiveChild": "I can line up the places and add big numbers, regrouping when a place makes 10 or more.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Paper place-value disks",
+    "A place-value mat drawn on paper",
+    "Grid paper or lined paper turned sideways",
+    "A pencil",
+    "A colored pencil",
+    "A scrap of paper",
+    "Three dice",
+    "Sticky notes"
+  ],
+  "vocabulary": [
+    {"word": "standard algorithm", "meaning": "The usual written way to add or subtract: line up the places and work one place at a time, starting with the ones."},
+    {"word": "regroup", "meaning": "Trade 10 of one place for 1 of the next place to the left, such as 10 ones for 1 ten."},
+    {"word": "sum", "meaning": "The answer when you add."},
+    {"word": "addend", "meaning": "One of the numbers you add together."}
+  ],
+  "prerequisites": ["g4-m03-l03", "g3-m05-l03"],
+  "checks": [
+    {
+      "id": "g4-m04-l01-c1",
+      "prompt": "Write 6,258 + 2,947 across the page. Say: 'Write this in columns and add. Tell me what each little 1 you write stands for.'",
+      "lookFor": "9,205, with the digits lined up by place and each regrouped 1 named: 15 ones is 1 ten and 5 ones, 10 tens is 1 hundred and 0 tens, 12 hundreds is 1 thousand and 2 hundreds.",
+      "ifNotYet": "Build both numbers with place-value disks on the chart, push them together and trade every group of 10 disks for 1 disk of the next place, writing each trade as you go. Do one problem a day this way for a week, then try again.",
+      "standards": ["4.NBT.B.4", "MP6"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g4-m04-l01-c2",
+      "prompt": "Say: 'Add 4,309 and 27,564. Show me how you lined them up.'",
+      "lookFor": "31,873, with the 4 of 4,309 under the 7 of 27,564 (thousands under thousands) and the ones digits in one column.",
+      "ifNotYet": "Write the place names (TTh, Th, H, T, O) across the top of grid paper and write one digit per box, starting from the ones. Line up three pairs of numbers with different lengths this way before adding again.",
+      "standards": ["4.NBT.B.4", "MP6"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m04-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Add big numbers place by place",
+        "instructions_parent": "Your child adds each problem in columns with the standard algorithm and circles each regrouped 1. Read problems 6 to 9 aloud if needed; your child writes the columns in the work space and the answer on the line.",
+        "items": [
+          {"type": "vertical", "numbers": ["3,214", "5,463"], "op": "+"},
+          {"type": "vertical", "numbers": ["2,638", "4,251"], "op": "+"},
+          {"type": "vertical", "numbers": ["5,847", "1,125"], "op": "+"},
+          {"type": "vertical", "numbers": ["6,573", "2,684"], "op": "+"},
+          {"type": "vertical", "numbers": ["4,096", "3,908"], "op": "+"},
+          {"type": "problem", "text": "Amara walked 7,245 steps on Saturday and 18,632 steps on a long Sunday hike. How many steps did Amara walk in the two days?", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "problem", "text": "A ballpark had 35,468 fans on Friday night and 42,795 fans on Saturday night. How many fans came on the two nights?", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "problem", "text": "The Okafor family's car had 56,348 miles on it in January. This year they drove 8,907 miles. What will the odometer show at the end of the year?", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "problem", "text": "Tomasz added 4,682 + 3,519 and got 7,191. Is Tomasz right? Fix it.", "answer": "lines", "lines": 2, "work": 0.9}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "To add big numbers, line up the places, then add one place at a time, starting with the ones. When a place makes 10 or more, regroup.",
+        "show": {"text": "4,527 + 3,168 = 7,695"}
+      },
+      {
+        "type": "equation",
+        "say": "Line up the places and add. Start with the ones.",
+        "a": 2463,
+        "b": 3512,
+        "op": "+",
+        "options": [5975, 5875, 6975],
+        "answer": 5975,
+        "hints": [
+          "Add the ones first: 3 and 2. Then the tens: 6 and 1. What do you get in each place?",
+          "Now the hundreds, 4 and 5, and the thousands, 2 and 3. Read your digits from left to right."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Add. Watch the ones: you will need to regroup.",
+        "a": 4527,
+        "b": 3168,
+        "op": "+",
+        "options": [7695, 7685, 7595],
+        "answer": 7695,
+        "hints": [
+          "7 ones and 8 ones make 15 ones. That is 1 ten and how many ones?",
+          "Write 5 in the ones and carry the 1 ten. Now add the tens: 2, 6 and the 1 you carried."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Line up 5,206 under 38,471. Which digit of 5,206 goes under the 8?",
+        "options": [{"text": "5"}, {"text": "2"}, {"text": "6"}],
+        "answer": 0,
+        "hints": [
+          "Line up the numbers on the right, ones under ones. What place is the 8 in?",
+          "The 8 is in the thousands place. Which digit of 5,206 is in the thousands place?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Add. Line the numbers up on the right, ones under ones.",
+        "a": 5206,
+        "b": 38471,
+        "op": "+",
+        "options": [43677, 90531, 42677],
+        "answer": 43677,
+        "hints": [
+          "One number has four digits and one has five. Which place does the shorter number start in?",
+          "Add place by place from the ones. In the thousands, add 5 and 8, and remember the ten thousands."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Add. Watch for every place that needs to regroup.",
+        "a": 26354,
+        "b": 41783,
+        "op": "+",
+        "options": [68137, 67037, 68037],
+        "answer": 68137,
+        "hints": [
+          "The tens make 5 and 8. How many hundreds and tens is that?",
+          "The hundreds make 3, 7 and the 1 you carried. That is 1 thousand and how many hundreds?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Max added 3,456 + 2,378 and got 5,724. Is Max right?",
+        "options": [{"text": "Yes, Max is right"}, {"text": "No, Max forgot to regroup"}],
+        "answer": 1,
+        "hints": [
+          "Add the ones: 6 and 8. Is that more than 9?",
+          "Max wrote 4 in the ones. Where did the 1 ten go? Add the tens again with it."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You lined up the places and regrouped like a pro.",
+        "offscreen": "Find two four-digit numbers at home, such as page counts or prices in cents. Write them in columns and add them. Tell your grown-up what each carried 1 stands for."
+      }
+    ]
+  }
+}

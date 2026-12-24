@@ -1,0 +1,127 @@
+{
+  "id": "g5-m07-l05",
+  "order": 5,
+  "title": "Sharing story problems",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.NF.B.7.c", "5.NF.B.7.a", "MP4"],
+  "objective": "Your child solves real-world problems where a unit fraction is shared equally by a whole number of people or parts, such as 3 friends sharing 1/2 pound of chocolate. They draw a model, write the equation (1/2) ÷ 3 = 1/6, answer in words with the unit, and check with multiplication. They name the whole the answer is a fraction of.",
+  "objectiveChild": "I can solve a story about sharing a fraction with a drawing and an equation, and answer in words.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Paper for drawing brownie pans",
+    "A ruler with centimeters",
+    "24 dried beans or pieces of cereal",
+    "3 small plates or cups",
+    "Index cards",
+    "Colored pencils",
+    "Graph paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "equation", "meaning": "A number sentence with an equal sign, such as (1/2) ÷ 3 = 1/6. A story's equation shows what the story does with its numbers."},
+    {"word": "share equally", "meaning": "Split into parts that are all the same size, so everyone gets the same amount."},
+    {"word": "unit", "meaning": "What a number counts or measures, such as pounds, liters or pizzas. A story's answer needs its unit."},
+    {"word": "model", "meaning": "A drawing, strip or number line that shows the story, so you can see the math."}
+  ],
+  "prerequisites": ["g5-m07-l02", "g5-m07-l04"],
+  "checks": [
+    {
+      "id": "g5-m07-l05-c1",
+      "prompt": "Say: '4 hikers share 1/2 liter of water equally. How much water does each hiker get? Draw it, write the equation and answer in words.'",
+      "lookFor": "A drawing of half a liter split into 4 equal parts, (1/2) ÷ 4 = 1/8, and 'Each hiker gets 1/8 liter.'",
+      "ifNotYet": "Act it out with a paper strip as the liter: fold it in half, fold the half into 4, unfold and count the parts in the whole strip. Do one sharing story a day for a week, then ask again.",
+      "standards": ["5.NF.B.7.c", "5.NF.B.7.a"],
+      "milestone": "Both checks right on one day, each with a model, an equation and an answer in words."
+    },
+    {
+      "id": "g5-m07-l05-c2",
+      "prompt": "Say: 'Mia has 1/3 of a pan of lasagna. Mia cuts it into 2 equal pieces. What fraction of the whole pan is one piece? How do you know you're right?'",
+      "lookFor": "(1/3) ÷ 2 = 1/6 of the pan, checked with 2 × (1/6) = 2/6 = 1/3. Your child says the answer is a fraction of the whole pan.",
+      "ifNotYet": "Draw the whole pan as a rectangle, shade the third and split every third in 2 so the whole pan shows. Ask 'One piece is 1 out of how many in the whole pan?' Ask again on a new day.",
+      "standards": ["5.NF.B.7.c", "5.NF.B.7.a"],
+      "milestone": "Both checks right on one day, each with a model, an equation and an answer in words."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m07-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Sharing story problems",
+        "instructions_parent": "For each story your child draws a quick model in the work space, writes the equation and its check, such as (1/2) ÷ 2 = 1/4 and 2 × (1/4) = 1/2, then answers in a sentence with the unit.",
+        "items": [
+          {"type": "problem", "text": "Zainab and a friend share half a cantaloupe equally. How much of the whole melon does each get?", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "Diego's 3 cats share 1/4 can of wet food equally at breakfast. How much of a can does each cat get?", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "1/3 of a pie is left after Thanksgiving dinner, and 2 cousins split it equally. What fraction of the whole pie does each cousin get?", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "6 scouts share 1/2 of a poster board equally to make signs for a bake sale. How much of the board does each scout get?", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "Zainab spreads 1/5 of a bag of potting soil equally over 2 flowerpots. How much of the bag goes in each pot?", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "Diego packs 1/3 pound of grapes equally into 4 lunch bags. How much does each bag hold?", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "Keiko's piano teacher splits a 1/2-hour lesson equally into 3 parts: scales, a new song and a review song. What fraction of an hour is each part?", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "5 friends share 1/4 of a party sub equally. Keiko says each friend gets 1/9 of the sub. Is Keiko right? Explain with a check.", "answer": "lines", "lines": 2, "work": 0.6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Three friends share 1/2 pound of chocolate equally. The equation is (1/2) ÷ 3 = 1/6, so each friend gets 1/6 pound.", "show": [{"text": "(1/2) ÷ 3 = 1/6"}, {"text": "1/6 pound each"}]},
+      {
+        "type": "choose",
+        "say": "Mia shares 1/4 of a pan of brownies equally between 2 people. Which equation fits the story?",
+        "options": [{"text": "2 ÷ (1/4)"}, {"text": "(1/4) + 2"}, {"text": "(1/4) ÷ 2"}],
+        "answer": 2,
+        "hints": [
+          "What is being shared: 2 pans, or 1/4 of a pan?",
+          "The amount being shared comes first. It is divided by the number of people."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mia shares 1/4 of a pan of brownies between 2 people. How much of the whole pan does each person get?",
+        "options": [{"text": "1/2 of the pan"}, {"text": "1/8 of the pan"}, {"text": "8 pans"}],
+        "answer": 1,
+        "hints": [
+          "Picture every fourth of the pan cut in 2. How many pieces does the whole pan have?",
+          "Can each person get more than the 1/4 being shared?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Four hikers share 1/2 liter of water equally. How much water does each hiker get?",
+        "options": [{"text": "1/8 liter"}, {"text": "1/6 liter"}, {"text": "2 liters"}],
+        "answer": 0,
+        "hints": [
+          "Write the equation: what is shared, divided by how many hikers?",
+          "Split both halves of the liter into 4 parts. How many parts in the whole liter?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Leo plants 1/3 of a garden, then splits that part into 4 equal beds. What fraction of the whole garden is each bed?",
+        "options": [{"text": "1/7"}, {"text": "1/12"}, {"text": "4/3"}],
+        "answer": 1,
+        "hints": [
+          "Is each bed bigger or smaller than 1/3 of the garden?",
+          "Split every third of the garden into 4 beds. How many beds would fill the whole garden?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A team of 5 shares 1/2 of a pizza equally. Sam says each player gets 1/10 of the pizza. Which check proves Sam is right?",
+        "options": [{"text": "5 × (1/10) = 1/2"}, {"text": "10 × (1/2) = 5"}, {"text": "1/2 + 5 = 5 1/2"}],
+        "answer": 0,
+        "hints": [
+          "If the 5 players put their shares back together, what should they get?",
+          "Multiply one share by the number of players. Does it rebuild the 1/2?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You solved sharing stories with models and equations, and answered in words.",
+        "offscreen": "Make up a sharing story about 1/2 of something at home. Ask a grown-up to solve it, then check their answer with multiplication."
+      }
+    ]
+  }
+}

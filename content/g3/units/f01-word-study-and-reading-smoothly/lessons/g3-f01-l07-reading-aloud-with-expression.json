@@ -1,0 +1,128 @@
+{
+  "id": "g3-f01-l07",
+  "order": 7,
+  "title": "Reading aloud smoothly: stories and poems",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.3.4.b", "RF.3.4.a"],
+  "objective": "Your child reads a story and a poem aloud with accuracy, a natural rate and expression, and gets smoother on each new reading. Your child reads in phrases, uses punctuation and line breaks to know when to pause, keeps going when a sentence in a poem runs on to the next line, and matches the voice to what a character feels. Your child times three readings, charts the words read correctly in a minute, and tells what each text is about, so understanding grows along with smoothness.",
+  "objectiveChild": "I can read a story or a poem aloud so it sounds smooth and full of feeling, and get better each time I read it.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Copies of The Night Train and Lena's Big Line, below",
+    "A timer or a phone set to timer mode",
+    "A pencil",
+    "Plain paper for a reading chart",
+    "A phone that records, if you have one",
+    "A die"
+  ],
+  "vocabulary": [
+    {"word": "expression", "meaning": "Reading with feeling, so your voice shows what the words mean and how a character feels."},
+    {"word": "rate", "meaning": "How fast you read. A good rate sounds like talking."},
+    {"word": "phrase", "meaning": "A small group of words that go together, like down the silver track."}
+  ],
+  "prerequisites": ["g3-f01-l06", "g2-f03-l05"],
+  "checks": [
+    {
+      "id": "g3-f01-l07-c1",
+      "prompt": "Your child reads the first half of Lena's Big Line aloud to you, after practicing it twice. Listen for accuracy, rate and expression.",
+      "lookFor": "Almost every word read right, at a talking speed, in phrases rather than word by word. Lena's lines and Dad's lines sound like people talking, with the feeling the story describes.",
+      "ifNotYet": "Read one paragraph aloud first while your child follows, then read it together, then your child reads it alone (I read, we read, you read). Do one paragraph a day for a week, and record the last reading so your child can hear the change.",
+      "standards": ["RF.3.4.b"],
+      "milestone": "Secure: smooth, accurate and expressive on the third reading, without a hint."
+    },
+    {
+      "id": "g3-f01-l07-c2",
+      "prompt": "Your child reads The Night Train aloud. Then ask: 'What is the poem about? How did you decide how to read the owl's line?'",
+      "lookFor": "Your child reads with the poem's rhythm, carries on where a sentence runs on to the next line, and reads the owl's question with a rising voice. Your child says the poem is about a train's trip through the night until it gets home, and links the voice to the meaning.",
+      "ifNotYet": "Clap the rhythm of one stanza together, then read it with the claps. Draw an arrow at the end of each line where the sentence keeps going. Practice one stanza a day.",
+      "standards": ["RF.3.4.b", "RF.3.4.a"],
+      "milestone": "Secure: read with rhythm and expression, and the poem told back correctly."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-f01-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Reading aloud smoothly: stories and poems",
+        "instructions_parent": "Read each task aloud to your child and do them in order. They mark the poem on this page for task 2, and you need a one-minute timer and the reading chart from Day 1 for tasks 5 to 7.",
+        "items": [
+          {"type": "passage"},
+          {"type": "oral", "text": "Read The Night Train aloud once, just for practice."},
+          {"type": "oral", "text": "In the first stanza, draw a slash where you will breathe. Draw an arrow at the end of any line where the sentence keeps going."},
+          {"type": "oral", "text": "Read the owl's line the way an owl might ask it."},
+          {"type": "oral", "text": "Read Dad's line \"Nice. But would anyone run from that?\" so it sounds kind and a little funny."},
+          {"type": "problem", "text": "Timed reading 2: read Lena's Big Line for one minute. Count the words right and color the second bar.", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "Timed reading 3: read it again for one minute. Color the third bar.", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "Look at your chart. Did your bars go up? What helped most?", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "Tell what The Night Train is about, from the start of the trip to the end."},
+          {"type": "oral", "text": "Perform The Night Train at bedtime for someone at home, or on a video call with a grandparent."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A smooth reader reads the words right, at a talking speed, with feeling. Every time you read a text again, it gets smoother.", "show": [{"text": "right"}, {"text": "talking speed"}, {"text": "feeling"}]},
+      {
+        "type": "choose",
+        "say": "A village kid has just seen a dragon. How should you read the line: The dragon is coming! Run for the hills!",
+        "options": [{"text": "in a flat, slow voice"}, {"text": "in a scared, strong voice"}, {"text": "in a sleepy whisper"}],
+        "answer": 1,
+        "hints": ["How would you feel if you had just seen a dragon?", "Look at the end marks. What do exclamation points tell your voice to do?"]
+      },
+      {
+        "type": "choose",
+        "say": "In The Night Train, one line ends with the word yawn, and the next line starts with and. There is no comma or period after yawn. Should you take a long pause after yawn?",
+        "options": [{"text": "No, the sentence keeps going, so read on."}, {"text": "Yes, always stop at the end of every line."}],
+        "answer": 0,
+        "hints": ["Does the idea finish at yawn, or does it keep going on the next line?", "When a sentence runs on to the next line, the idea isn't finished yet. What should your voice do?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which way of reading aloud sounds most like talking?",
+        "options": [{"text": "one word at a time, very slowly"}, {"text": "as fast as you can"}, {"text": "in phrases, at a talking speed"}],
+        "answer": 2,
+        "hints": ["When you talk to a friend, do you stop after every word?", "When you talk, you don't race either. Which choice is not too slow and not too fast?"]
+      },
+      {
+        "type": "choose",
+        "say": "The owl asks: Who's that rushing by? How should your voice sound at the end?",
+        "options": [{"text": "it goes up, like a question"}, {"text": "it gets very loud"}, {"text": "it stops in the middle"}],
+        "answer": 0,
+        "hints": ["What end mark is after by?", "Ask someone a question out loud. Listen to your voice at the end."]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the reading habits.",
+        "bins": [{"text": "Makes reading smooth"}, {"text": "Makes reading choppy"}],
+        "items": [
+          {"text": "reading in phrases", "bin": 0},
+          {"text": "pausing at commas", "bin": 0},
+          {"text": "rereading a hard part", "bin": 0},
+          {"text": "stopping after every word", "bin": 1},
+          {"text": "skipping the end marks", "bin": 1},
+          {"text": "racing past periods", "bin": 1}
+        ],
+        "hints": ["For each habit, imagine a reader doing it. Would it sound like talking?", "Punctuation and phrases help your voice. Ignoring them makes reading bumpy."]
+      },
+      {
+        "type": "choose",
+        "say": "Sam read the same story three times. He read 62 words right in one minute, then 75, then 84. What does that show?",
+        "options": [{"text": "His reading got smoother each time."}, {"text": "He read slower each time."}, {"text": "He made more mistakes each time."}],
+        "answer": 0,
+        "hints": ["Are the numbers getting bigger or smaller?", "More words right in the same minute means the reading is getting faster and more accurate. Which choice says that?"]
+      },
+      {
+        "type": "choose",
+        "say": "Lena's dad asked her, What is your character feeling? Why did that help Lena read her line?",
+        "options": [{"text": "It made the line shorter."}, {"text": "She knew how to make her voice sound."}, {"text": "She learned new words."}],
+        "answer": 1,
+        "hints": ["After she knew her character was scared, what did Lena change?", "Lena's words stayed the same. What changed was how she said them. Which choice is about that?"]
+      },
+      {"type": "done", "say": "You can read stories and poems aloud smoothly, with feeling! Now let's play away from the screen.", "offscreen": "Encore: choose a favorite page from any book. Practice it three times, then perform it for someone at home, like Lena in the play."}
+    ]
+  }
+}

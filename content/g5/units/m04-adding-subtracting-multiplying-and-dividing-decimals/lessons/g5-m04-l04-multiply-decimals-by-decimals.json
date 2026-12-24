@@ -1,0 +1,157 @@
+{
+  "id": "g5-m04-l04",
+  "order": 4,
+  "title": "Multiply decimals by decimals",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.NBT.B.7", "MP4"],
+  "objective": "Your child multiplies a decimal by a decimal when the product is in hundredths, such as 0.3 × 0.4 or 2.5 × 1.3. They shade the overlap on a hundredths grid to see that a tenth times a tenth is a hundredth, use an area model for decimals bigger than 1, and estimate to decide where the decimal point goes.",
+  "objectiveChild": "I can multiply tenths by tenths with a grid or an area model and use an estimate to place the decimal point.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Masking tape or painter's tape",
+    "A tape measure or meter stick",
+    "A marker",
+    "Hundredths grids drawn on paper",
+    "Colored pencils",
+    "Two dice",
+    "Grid paper",
+    "A pencil",
+    "Index cards"
+  ],
+  "vocabulary": [
+    {"word": "hundredths grid", "meaning": "A square split into 10 rows and 10 columns. The whole square is 1, each row or column is a tenth and each small box is a hundredth."},
+    {"word": "overlap", "meaning": "The part of the grid shaded both ways. Its boxes show the product."},
+    {"word": "area model", "meaning": "A rectangle split into parts, one for each place of each factor, so you can multiply the parts and add them up."},
+    {"word": "factor", "meaning": "One of the numbers you multiply."}
+  ],
+  "prerequisites": ["g5-m04-l03", "g4-m05-l04"],
+  "checks": [
+    {
+      "id": "g5-m04-l04-c1",
+      "prompt": "Give your child a hundredths grid. Say: 'Show me 0.4 × 0.7 on the grid. What is the product? How do you know?'",
+      "lookFor": "0.28. Your child shades 4 tenths one way and 7 tenths the other way, counts 28 small boxes in the overlap, and says each box is a hundredth.",
+      "ifNotYet": "Shade one factor in one color and the other factor in a second color on separate days first, then put them on the same grid. Do one grid a day for a week, then try again.",
+      "standards": ["5.NBT.B.7", "MP4"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g5-m04-l04-c2",
+      "prompt": "Say: 'What is 1.6 × 0.3? Estimate first, then tell me where the decimal point goes and why.'",
+      "lookFor": "0.48, with an estimate such as 'about half of 1, a bit less' or '2 × 0.3 = 0.6', and either an area model (0.3 + 0.18) or the reason that 16 tenths × 3 tenths is 48 hundredths.",
+      "ifNotYet": "Draw the area model together: a box for 1 × 0.3 and a box for 0.6 × 0.3. Multiply each box, then add. Try again on a new day with 1.4 × 0.2.",
+      "standards": ["5.NBT.B.7", "MP4"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m04-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Multiply decimals by decimals",
+        "instructions_parent": "Your child estimates first. For problems 1 to 4 they shade one factor across the columns and the other down the rows, and count the overlap. For the rest they draw a quick area model in the margin. They write each product in the box, and for problem 10 explain Hamid's mistake.",
+        "items": [
+          {"type": "problem", "text": "0.2 × 0.4 = ?  Shade the grid.", "answer": "box", "visual": {"kind": "grid", "rows": 10, "cols": 10, "cell": 0.15}},
+          {"type": "problem", "text": "0.6 × 0.3 = ?  Shade the grid.", "answer": "box", "visual": {"kind": "grid", "rows": 10, "cols": 10, "cell": 0.15}},
+          {"type": "problem", "text": "0.7 × 0.7 = ?  Shade the grid.", "answer": "box", "visual": {"kind": "grid", "rows": 10, "cols": 10, "cell": 0.15}},
+          {"type": "problem", "text": "0.5 × 0.8 = ?  Shade the grid.", "answer": "box", "visual": {"kind": "grid", "rows": 10, "cols": 10, "cell": 0.15}},
+          {"type": "equation", "expression": "1.3 × 0.2 = ___"},
+          {"type": "equation", "text": "Mei uses 0.5 of a 2.4-meter string for a kite tail. How many meters is that?", "expression": "2.4 × 0.5 = ___"},
+          {"type": "equation", "text": "A square floor tile is 1.5 feet on each side. What is its area in square feet?", "expression": "1.5 × 1.5 = ___"},
+          {"type": "equation", "text": "Esi buys 3.2 pounds of grapes at $1.40 a pound. How much does Esi pay?", "expression": "3.2 × 1.4 = ___"},
+          {"type": "problem", "text": "Bilal's rug is 2.5 meters long and 1.2 meters wide. What is its area?", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "Hamid says 0.4 × 0.6 = 2.4. Is Hamid right? Fix it.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "On a hundredths grid, 0.3 × 0.4 is where 3 tenths and 4 tenths overlap: 12 small boxes, or 12 hundredths.",
+        "show": {"text": "0.3 × 0.4 = 0.12"}
+      },
+      {
+        "type": "equation",
+        "say": "Shade 3 rows and 4 columns of a hundredths grid. The overlap is 3 rows of 4 boxes. How many boxes?",
+        "a": 3,
+        "b": 4,
+        "op": "×",
+        "options": [7, 12, 34],
+        "answer": 12,
+        "hints": [
+          "The overlap is a small rectangle. How many rows tall is it, and how many boxes are in each row?",
+          "Multiply the rows by the boxes in each row."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Each small box is one hundredth. So what is 0.3 × 0.4?",
+        "options": [{"text": "1.2"}, {"text": "0.12"}, {"text": "0.7"}],
+        "answer": 1,
+        "hints": [
+          "How many small boxes are in the overlap? What is each box worth?",
+          "12 boxes, and each box is a hundredth. How do you write 12 hundredths?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 0.5 × 0.6?",
+        "options": [{"text": "0.3"}, {"text": "3.0"}, {"text": "0.11"}],
+        "answer": 0,
+        "hints": [
+          "Think 5 × 6 first. Then: a tenth times a tenth makes what size piece?",
+          "Tenths times tenths makes hundredths. How many hundredths, and can you write that with fewer digits?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tom says 0.2 × 0.3 = 0.6. Use the grid. Is Tom right?",
+        "options": [{"text": "Yes, Tom is right."}, {"text": "No. It is 6."}, {"text": "No. The overlap is 6 boxes, which is 0.06."}],
+        "answer": 2,
+        "hints": [
+          "Shade 2 tenths one way and 3 tenths the other way. How many small boxes overlap?",
+          "Each small box is a hundredth. Are 6 hundredths the same as 6 tenths?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 1.2 × 0.4? Use 1 × 0.4 plus 0.2 × 0.4.",
+        "options": [{"text": "0.48"}, {"text": "4.8"}, {"text": "0.408"}],
+        "answer": 0,
+        "hints": [
+          "1 × 0.4 is 4 tenths. What is 2 tenths times 4 tenths?",
+          "2 tenths times 4 tenths is 8 hundredths. Add 4 tenths and 8 hundredths."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Estimate first. Where does the decimal point go in 2.5 × 1.3?",
+        "options": [{"text": "32.5"}, {"text": "3.25"}, {"text": "0.325"}],
+        "answer": 1,
+        "hints": [
+          "2.5 is about 3 and 1.3 is about 1. About how big is the product?",
+          "25 × 13 is 325. Which choice is close to your estimate?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A garden bed is 1.5 meters long and 0.8 meters wide. What is its area?",
+        "options": [{"text": "12 square meters"}, {"text": "2.3 square meters"}, {"text": "1.2 square meters"}],
+        "answer": 2,
+        "hints": [
+          "Area is length times width. Split 1.5 into 1 and 0.5. What is 1 × 0.8?",
+          "Now 0.5 × 0.8, which is half of 0.8. Add the two parts."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You multiplied tenths by tenths with a grid and an area model, and placed the decimal point with an estimate.",
+        "offscreen": "Measure a small rug, mat or table in meters to the nearest tenth, such as 1.2 meters by 0.8 meters. Estimate its area, then work it out with an area model."
+      }
+    ]
+  }
+}

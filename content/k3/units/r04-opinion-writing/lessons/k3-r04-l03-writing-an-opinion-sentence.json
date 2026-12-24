@@ -1,0 +1,230 @@
+{
+  "id": "k3-r04-l03",
+  "order": 3,
+  "title": "Writing an opinion sentence",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 14,
+  "standards": ["W.K.1", "L.K.1.a", "L.K.2.d"],
+  "objective": "Your child writes their own opinion sentence, 'I like ___.', on primary paper: they write I and like from memory, spell the topic word by its sounds (for example 'pizu' for pizza or 'kat' for cat), form their letters with upper and lowercase used sensibly, and draw a matching picture. They tell a reason aloud with because, and write some of it by sounds or dictate the rest.",
+  "objectiveChild": "I can write my own opinion sentence, spelling words by their sounds.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "The read-aloud poem 'Things I Like' (in this lesson)",
+    "Primary writing paper with a picture box",
+    "Sound boxes (three-box mat)",
+    "A handful of coins",
+    "Alphabet and sound chart",
+    "A clean sock",
+    "A rubber band or hair tie",
+    "A popsicle stick as a 'space finger'",
+    "A pencil",
+    "Tape",
+    "A paper bag",
+    "10 small things with short names (cup, pen, hat, sock, toy bus, mop, egg, key, lamp, toy frog)",
+    "A sheet of paper for a door sign",
+    "Markers"
+  ],
+  "manipulatives": ["k3-pr-writing-paper", "k3-pr-sound-boxes", "k3-pr-alphabet-chart"],
+  "vocabulary": [
+    {
+      "word": "stretch",
+      "meaning": "Say a word slowly, like pulling a rubber band, so you can hear every sound."
+    },
+    {
+      "word": "sound spelling",
+      "meaning": "Writing a letter for each sound you hear. It is how writers your age spell."
+    },
+    {"word": "space", "meaning": "The little gap between words, about one finger wide."},
+    {"word": "reason", "meaning": "Why you think what you think."}
+  ],
+  "checks": [
+    {
+      "id": "k3-r04-l03-c1",
+      "prompt": "'Write the word I.'",
+      "lookFor": "A capital I.",
+      "ifNotYet": "Practice spelling three-sound words with the sound boxes for a few days in phonics time, then write one more 'I like' sentence together, sharing the pen (your child writes the letters they can, you write the rest).",
+      "standards": ["W.K.1", "L.K.1.a", "L.K.2.d"],
+      "milestone": "4 of 5 correct, including writing their own sentence."
+    },
+    {
+      "id": "k3-r04-l03-c2",
+      "prompt": "'Write the word like.'",
+      "lookFor": "like (your child knows it as a sight word)",
+      "ifNotYet": "Practice spelling three-sound words with the sound boxes for a few days in phonics time, then write one more 'I like' sentence together, sharing the pen (your child writes the letters they can, you write the rest).",
+      "standards": ["W.K.1", "L.K.1.a", "L.K.2.d"],
+      "milestone": "4 of 5 correct, including writing their own sentence."
+    },
+    {
+      "id": "k3-r04-l03-c3",
+      "prompt": "'Write the word pin. Say it slowly and write each sound.'",
+      "lookFor": "pin (or close sound spelling such as pn)",
+      "ifNotYet": "Practice spelling three-sound words with the sound boxes for a few days in phonics time, then write one more 'I like' sentence together, sharing the pen (your child writes the letters they can, you write the rest).",
+      "standards": ["W.K.1", "L.K.1.a", "L.K.2.d"],
+      "milestone": "4 of 5 correct, including writing their own sentence."
+    },
+    {
+      "id": "k3-r04-l03-c4",
+      "prompt": "'Write a sentence that tells something you like.'",
+      "lookFor": "An 'I like ___' sentence with spaces and a sound-spelled topic word, read back by your child.",
+      "ifNotYet": "Practice spelling three-sound words with the sound boxes for a few days in phonics time, then write one more 'I like' sentence together, sharing the pen (your child writes the letters they can, you write the rest).",
+      "standards": ["W.K.1", "L.K.1.a", "L.K.2.d"],
+      "milestone": "4 of 5 correct, including writing their own sentence."
+    },
+    {
+      "id": "k3-r04-l03-c5",
+      "prompt": "'Tell me why you like it.'",
+      "lookFor": "A spoken reason with because.",
+      "ifNotYet": "Practice spelling three-sound words with the sound boxes for a few days in phonics time, then write one more 'I like' sentence together, sharing the pen (your child writes the letters they can, you write the rest).",
+      "standards": ["W.K.1", "L.K.1.a", "L.K.2.d"],
+      "milestone": "4 of 5 correct, including writing their own sentence."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r04-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "My Opinion Sentence",
+        "instructions_parent": "Read each line to your child. They trace I and like. For the sound boxes, say the picture's name; they say it slowly and write one letter in each box for each sound they hear. They read the sentence on their own (all words are ones they have learned) and draw it. In the last box they write their own sentence by sounds and draw a picture. Praise the sounds they catch; do not correct their spelling.",
+        "items": [
+          {
+            "type": "trace-write",
+            "glyphs": ["I", "like", "I", "like"],
+            "prompt": "Trace, then write: I like"
+          },
+          {"type": "word-boxes", "picture": "cat", "boxes": 3},
+          {"type": "word-boxes", "picture": "pig", "boxes": 3},
+          {"type": "read-sentence", "sentence": "I like the cat.", "prompt": "Read it. Draw it."},
+          {
+            "type": "draw-box",
+            "prompt": "Write your own sentence: I like ___. Spell it by sounds. Draw a picture.",
+            "lines": 2
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-writing-paper", "k3-pr-sound-boxes", "k3-pr-alphabet-chart"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "build-word",
+        "say": "Listen to the word. Build it one sound at a time. Make the word cat.",
+        "word": "cat",
+        "letters": ["c", "a", "t", "m"],
+        "hints": [
+          "Say the word slowly, like a snail. What is the first sound?",
+          "Which sound comes at the very end?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word pig.",
+        "word": "pig",
+        "letters": ["p", "i", "g", "s"],
+        "hints": [
+          "Say the word slowly, like a snail. What is the first sound?",
+          "Which sound comes at the very end?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word fan.",
+        "word": "fan",
+        "letters": ["f", "a", "n", "t"],
+        "hints": [
+          "Say the word slowly, like a snail. What is the first sound?",
+          "Which sound comes at the very end?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word pin.",
+        "word": "pin",
+        "letters": ["p", "i", "n", "b"],
+        "hints": [
+          "Say the word slowly, like a snail. What is the first sound?",
+          "Which sound comes at the very end?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word map.",
+        "word": "map",
+        "letters": ["m", "a", "p", "d"],
+        "hints": [
+          "Say the word slowly, like a snail. What is the first sound?",
+          "Which sound comes at the very end?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Listen to the word. Tap it. Tap the word: like.",
+        "word": "like",
+        "options": [{"text": "look"}, {"text": "like"}, {"text": "lid"}],
+        "answer": 1,
+        "hints": [
+          "Which word starts the same way as like?",
+          "Which word has an l, an i, a k and an e?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: I.",
+        "word": "I",
+        "options": [{"text": "a"}, {"text": "I"}, {"text": "is"}],
+        "answer": 1,
+        "hints": [
+          "This word has only one letter. Which words have just one letter?",
+          "It is always a capital. Which one is a capital letter?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: the.",
+        "word": "the",
+        "options": [{"text": "the"}, {"text": "to"}, {"text": "and"}],
+        "answer": 0,
+        "hints": [
+          "Which words start with t?",
+          "Now check every letter: t, h, e. Which word has all of them?"
+        ]
+      },
+      {
+        "type": "trace",
+        "say": "Trace the words that start an opinion sentence. Trace I.",
+        "glyph": "I",
+        "case": "upper"
+      },
+      {
+        "type": "trace",
+        "say": "Now write like, one letter at a time. Trace l.",
+        "glyph": "l",
+        "case": "lower"
+      },
+      {"type": "trace", "say": "Trace i.", "glyph": "i", "case": "lower"},
+      {"type": "trace", "say": "Trace k.", "glyph": "k", "case": "lower"},
+      {
+        "type": "trace",
+        "say": "Trace e. You wrote like. Now you can write I like!",
+        "glyph": "e",
+        "case": "lower"
+      },
+      {
+        "type": "say-aloud",
+        "say": "Say your opinion sentence before you write it. Then listen to yourself. Say: I like... and tell something you like."
+      },
+      {"type": "say-aloud", "say": "Add your reason: I like it because..."},
+      {
+        "type": "say-aloud",
+        "say": "Stretch your favorite word slowly, like a rubber band, so you can hear every sound."
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Rubber Band Stretch: Say a word. Your child stretches the rubber band slowly as they say the word slowly (/ffff/ /aaaa/ /nnnn/), then let it snap back as they say it fast: fan! Then they write a letter for each sound. Use words they like: cat, pig, sun, map."
+      }
+    ]
+  }
+}

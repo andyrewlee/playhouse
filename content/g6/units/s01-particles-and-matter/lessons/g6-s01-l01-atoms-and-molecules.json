@@ -1,0 +1,303 @@
+{
+  "id": "g6-s01-l01",
+  "order": 1,
+  "title": "Atoms and molecules",
+  "strand": "science",
+  "domain": "Science",
+  "standards": [
+    "MS-PS1-1"
+  ],
+  "objective": "Your child models oxygen, water, carbon dioxide and methane, and a piece of a salt crystal, out of dough. They read a formula as a count of atoms, and explain how a molecule with a fixed number of atoms differs from a pattern that repeats without end.",
+  "objectiveChild": "I can model a molecule from its formula and explain how a crystal is different.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A strip of kitchen foil about 28 cm long and 2 cm wide",
+    "Scissors",
+    "Table salt and sugar",
+    "A dark plate",
+    "A magnifying glass or a phone camera",
+    "Play dough or soft candies in five colors",
+    "About 20 toothpicks",
+    "Small paper squares and a bag",
+    "Paper and colored pencils"
+  ],
+  "vocabulary": [
+    {
+      "word": "atom",
+      "meaning": "The smallest piece of an element. Everything is made of atoms."
+    },
+    {
+      "word": "element",
+      "meaning": "A substance made of only one kind of atom, such as oxygen or gold."
+    },
+    {
+      "word": "molecule",
+      "meaning": "Two or more atoms joined together in one small group."
+    },
+    {
+      "word": "formula",
+      "meaning": "Letters and numbers that say which atoms are in something and how many, such as H2O."
+    },
+    {
+      "word": "crystal",
+      "meaning": "A solid whose particles sit in a pattern that repeats over and over."
+    },
+    {
+      "word": "model",
+      "meaning": "Something that stands for the real thing and helps us think about it."
+    }
+  ],
+  "prerequisites": [
+    "g5-s01-l01"
+  ],
+  "checks": [
+    {
+      "id": "g6-s01-l01-c1",
+      "prompt": "Hand over the dough and toothpicks. Say: 'Here is a formula I haven't shown you: NH3. N is nitrogen. Build one molecule, and tell me how you knew what to use.'",
+      "lookFor": "One nitrogen joined to three hydrogens, 4 atoms in all. Your child says that the 3 counts the hydrogens and that no number means one.",
+      "ifNotYet": "Write one formula a day and have your child put a colored dot under each letter for every atom before they build it. Ask again with a new formula after a week.",
+      "standards": [
+        "MS-PS1-1"
+      ],
+      "milestone": "Models simple molecules and a repeating structure, and tells them apart."
+    },
+    {
+      "id": "g6-s01-l01-c2",
+      "prompt": "Say: 'Someone asks you for one molecule of table salt. What do you tell them? Draw something that helps.'",
+      "lookFor": "Salt has no separate molecules. Sodium and chlorine take turns in a pattern that can always go on, and the drawing shows them taking turns.",
+      "ifNotYet": "Build the flat salt square again and have your child try to circle one molecule. Add a row and try again. Compare it with a dough water molecule, which stops at 3 atoms.",
+      "standards": [
+        "MS-PS1-1"
+      ],
+      "milestone": "Models simple molecules and a repeating structure, and tells them apart."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g6-s01-l01.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Atoms and molecules",
+        "instructions_parent": "Put the dough models and the reading away first. Your child works from memory and may sketch on scrap paper. In 5 and 8 a color key matters more than neat circles.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "What is the difference between an atom and a molecule?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "How many atoms are in one molecule of CO2, and how many of each kind?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "choice",
+            "text": "A molecule has 1 nitrogen atom (N) and 3 hydrogen atoms (H). Which formula is right?",
+            "choices": [
+              "N3H",
+              "NH3",
+              "3NH"
+            ]
+          },
+          {
+            "type": "problem",
+            "text": "Sugar is C12H22O11. How many atoms are in one molecule of it?",
+            "answer": "box",
+            "work": 0.5
+          },
+          {
+            "type": "problem",
+            "text": "Draw a model of one water molecule. Add a key that says what each circle stands for.",
+            "answer": "space",
+            "space": 1.5
+          },
+          {
+            "type": "problem",
+            "text": "Priya says, \"I broke a salt grain in half, so I broke a salt molecule in half.\" What would you tell her?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "H2O is water and H2O2 is hydrogen peroxide. Theo says they must behave the same because they have the same two elements. Is he right? Explain.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Draw a repeating pattern, at least 4 by 4, for a made-up crystal that has two green atoms for every one yellow atom. Then write what the formula would be, using G and Y.",
+            "answer": "space",
+            "space": 2
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Everything is made of atoms, and many atoms join up into molecules. Let's see what you remember.",
+        "show": [
+          {
+            "text": "H2O"
+          },
+          {
+            "text": "CO2"
+          },
+          {
+            "text": "O2"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many atoms are in one molecule of H2O?",
+        "options": [
+          {
+            "text": "1"
+          },
+          {
+            "text": "3"
+          },
+          {
+            "text": "2"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "How many hydrogens does the 2 count?",
+          "Two hydrogens, plus the oxygen. No number after a letter means one."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A molecule has 1 carbon atom and 4 hydrogen atoms. What is its formula?",
+        "options": [
+          {
+            "text": "C4H"
+          },
+          {
+            "text": "4CH"
+          },
+          {
+            "text": "CH4"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Which atom are there four of?",
+          "The small number goes right after the letter it counts."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is it made of separate molecules, or is it one pattern that keeps going?",
+        "bins": [
+          {
+            "text": "Separate molecules"
+          },
+          {
+            "text": "Pattern that keeps going"
+          }
+        ],
+        "items": [
+          {
+            "text": "water",
+            "bin": 0
+          },
+          {
+            "text": "table salt",
+            "bin": 1
+          },
+          {
+            "text": "carbon dioxide",
+            "bin": 0
+          },
+          {
+            "text": "oxygen in the air",
+            "bin": 0
+          },
+          {
+            "text": "a gold bar",
+            "bin": 1
+          }
+        ],
+        "hints": [
+          "Could you pick out one small group and say, this is all of it?",
+          "Gases and water come in small groups. Salt and metals can always take another row."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Hydrogen peroxide is H2O2 and water is H2O. What is true?",
+        "options": [
+          {
+            "text": "They are different stuff, because the count of atoms is different"
+          },
+          {
+            "text": "They are the same stuff, because they have the same elements"
+          },
+          {
+            "text": "Hydrogen peroxide is just wetter"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "What does the last 2 change?",
+          "Change the number of atoms and you have a different molecule. Does it act the same?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You cut a grain of salt in half. What do you have?",
+        "options": [
+          {
+            "text": "Half a salt molecule on each side"
+          },
+          {
+            "text": "Two smaller pieces of the same pattern"
+          },
+          {
+            "text": "Sodium on one side and chlorine on the other"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "What did the salt model look like if you took a row away?",
+          "Every piece still has sodium and chlorine taking turns."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A dough model shows an oxygen atom as a red ball. What does the red tell us?",
+        "options": [
+          {
+            "text": "Oxygen atoms are red"
+          },
+          {
+            "text": "Oxygen atoms are hot"
+          },
+          {
+            "text": "Nothing about real oxygen; it is only a label"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Did you choose the colors, or did the atoms?",
+          "One atom has no color. Colors in a model help us tell the kinds apart."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You can read a molecule from its formula!",
+        "offscreen": "Find one formula on a label at home. Say which atoms are in it, and how many of each."
+      }
+    ]
+  }
+}

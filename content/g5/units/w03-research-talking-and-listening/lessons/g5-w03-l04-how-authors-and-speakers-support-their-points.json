@@ -1,0 +1,165 @@
+{
+  "id": "g5-w03-l04",
+  "order": 4,
+  "title": "How authors and speakers support their points",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.5.9.b", "SL.5.3"],
+  "objective": "Your child reads an opinion article with several points and works out which reasons and evidence support which point, then writes a paragraph that explains how the author uses them and judges which support is strongest and weakest. By ear, they summarize the points a speaker makes and explain how each claim is supported by reasons and evidence, noticing a claim that has none.",
+  "objectiveChild": "I can explain in writing how an author uses reasons and evidence to support each point, and I can sum up a speaker's points and tell how each claim is backed up.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The article Our Town Needs a Tool Library in this lesson, copied or printed in large type",
+    "The speech Keep the Library Open Later in this lesson, for you to read aloud",
+    "Three paper cups",
+    "A handful of coins or dried beans",
+    "Slips of scrap paper",
+    "Tape",
+    "Highlighters in three colors",
+    "Lined paper",
+    "A pencil",
+    "A short opinion piece from a kids' magazine or newspaper"
+  ],
+  "vocabulary": [
+    {"word": "point", "meaning": "One of the big ideas an author or speaker wants you to accept."},
+    {"word": "claim", "meaning": "A statement someone says is true and should be able to back up."},
+    {"word": "reason", "meaning": "Why the author or speaker thinks a point or claim is true."},
+    {"word": "evidence", "meaning": "Facts, numbers, examples or an expert's words that show a reason is true and can be checked."},
+    {"word": "support", "meaning": "The reasons and evidence that hold up a point, the way legs hold up a table."},
+    {"word": "unsupported claim", "meaning": "A claim with no reason or evidence behind it, only a feeling or a guess."}
+  ],
+  "prerequisites": ["g5-w03-l03", "g5-w01-l02"],
+  "checks": [
+    {
+      "id": "g5-w03-l04-c1",
+      "prompt": "Say: 'Write a paragraph that explains how Priya supports her point that a tool library would save families money. Name the reasons and evidence she uses for that point, and say how strong the support is.'",
+      "lookFor": "A paragraph that names the point; the reason (families buy tools they hardly use) with its evidence (31 of 40 families had bought a tool they used only once or twice) and the price example (about 200 dollars for a pressure washer, free to borrow in Riverton); and a judgment that the support is strong because it uses a survey and real prices that can be checked.",
+      "ifNotYet": "Draw the point at the top of a card and two legs underneath. Ask 'Which sentences hold this point up?' and write one on each leg. Then write the paragraph together from the card.",
+      "standards": ["W.5.9.b"],
+      "milestone": "Explains in writing which reasons and evidence an author uses to support a particular point, and how strong they are."
+    },
+    {
+      "id": "g5-w03-l04-c2",
+      "prompt": "Read Keep the Library Open Later aloud once, without showing it. Ask: 'Summarize Eli's points. How did he support each one? Which claim had no evidence?'",
+      "lookFor": "A summary of the speaker's main point (the library should stay open until 8 on weekdays) and three claims: many families can't come before 5 (swim team survey, 18 of 25 kids), students need a quiet homework place (a teacher's words, his own crowded kitchen), and it wouldn't cost much (no evidence, only 'I'm sure'), with the third named as unsupported.",
+      "ifNotYet": "Read the speech again, one claim at a time, pausing after each. After each pause ask 'What did he say? What did he give to prove it?' and write each on a card.",
+      "standards": ["SL.5.3"],
+      "milestone": "Summarizes a speaker's points and explains how each claim is supported, noticing a claim with no support."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-w03-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How authors and speakers support their points",
+        "instructions_parent": "Priya's article is printed above for problems 1 to 3. For problems 4 to 7, read Eli's speech, Keep the Library Open Later, aloud from the teacher's edition without showing it; your child answers by ear. Problem 9 needs a short opinion piece from a kids' magazine or newspaper.",
+        "items": [
+          {"type": "info", "text": "**Our Town Needs a Tool Library (an opinion article by Priya, age 11)**\nHave you ever bought a tool, used it once and then watched it collect dust in the garage? Our town should open a tool library, a place where people can borrow tools for free, the same way they borrow books. A tool library would save families money, cut down on waste and bring neighbors together."},
+          {"type": "info", "text": "First, a tool library would save families money. Many families buy expensive tools that they hardly ever use. Our class asked 40 families, and 31 of them said they had bought a tool they used only once or twice. Some tools cost a lot. A pressure washer costs about 200 dollars at the hardware store downtown, but the tool library in the nearby town of Riverton lends one for free for a whole week."},
+          {"type": "info", "text": "Second, a tool library would mean less waste. When every family buys its own tools, many tools end up sitting unused or being thrown away. Dana, who runs our town's recycling center, told our class that broken and unwanted tools are some of the things people throw out most after spring cleaning. One shared ladder can do the job of many ladders sitting in many garages."},
+          {"type": "info", "text": "Third, a tool library would bring neighbors together. The Riverton tool library holds a fix-it day once a month, and about 30 people come each time. The librarian there, Ben, says neighbors who have never met end up teaching each other how to fix lamps, bikes and chairs."},
+          {"type": "info", "text": "Besides, tools are awesome, and everyone would love it."},
+          {"type": "info", "text": "A tool library would help our wallets, our planet and our neighborhood. Please ask the town council to open one this year."},
+          {"type": "problem", "text": "Reason, evidence or feeling? (a) \"31 of 40 families bought a tool they used only once or twice.\" (b) \"Tools are awesome.\" (c) \"Many families buy expensive tools they hardly ever use.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "In Priya's survey, 31 of 40 families said yes. How many families did not say yes?", "answer": "box"},
+          {"type": "problem", "text": "Ifeoma says Ben's statement supports Priya's money point. Is Ifeoma right? Which point does it support, and how do you know?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "(By ear) Listen to Keep the Library Open Later. What is Eli's main point?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "(By ear) Summarize Eli's three claims in your own words.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "(By ear) For each claim, say what support Eli gives. Which claim has no evidence?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Eli asked 25 swimmers, and 18 said their parents work until 5 or later. How many did not? Is a swim team survey enough to speak for the whole town? Why or why not?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Rafael wants to help Eli fix his third claim. What evidence could Eli find, and from whom?", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "Read a short opinion piece from a kids' magazine or newspaper. Make a point, reason and evidence map, then write a paragraph that explains which evidence supports which point, and which support is strongest and weakest."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Our Town Needs a Tool Library together, and read the speech aloud, before this game. Your child finds Priya's main point, matches evidence to the point it supports, finds the unsupported claim, summarizes Eli's speech, explains how he supports a claim and picks a sentence that explains how an author uses evidence.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Strong writers and speakers hold up each point with reasons and evidence. Your job is to find which evidence holds up which point, and to notice a point with nothing under it.",
+        "show": {"text": "Point. Reasons. Evidence. Which holds up which?"}
+      },
+      {
+        "type": "choose",
+        "say": "What is Priya's main point in Our Town Needs a Tool Library?",
+        "options": [{"text": "Our town should open a library where people can borrow tools for free."}, {"text": "A pressure washer costs a lot."}, {"text": "Riverton has a fix-it day."}],
+        "answer": 0,
+        "hints": [
+          "The main point is what the whole article wants you to agree with. The others are pieces of evidence.",
+          "Look at the title and the first paragraph. What does Priya want the town to do?"
+        ],
+        "praise": "Yes! Everything else in the article is there to hold up that one main point."
+      },
+      {
+        "type": "sort",
+        "say": "Which of Priya's points does each piece of evidence support?",
+        "bins": [{"text": "Saves money"}, {"text": "Less waste"}, {"text": "Brings neighbors together"}],
+        "items": [
+          {"text": "31 of 40 families had bought a tool they used only once or twice", "bin": 0},
+          {"text": "Dana at the recycling center says broken tools are thrown out a lot after spring cleaning", "bin": 1},
+          {"text": "About 30 people come to Riverton's fix-it day each month", "bin": 2},
+          {"text": "A pressure washer costs about 200 dollars but is free to borrow", "bin": 0},
+          {"text": "One shared ladder can do the job of many ladders in many garages", "bin": 1},
+          {"text": "The Riverton librarian says neighbors teach each other how to fix things", "bin": 2}
+        ],
+        "hints": [
+          "Ask about each piece: is it about dollars, about things thrown away, or about people meeting?",
+          "Prices and buying are money. Trash and too many tools are waste. Fix-it day and teaching each other are neighbors."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which of Priya's claims is unsupported?",
+        "options": [{"text": "A tool library would save families money."}, {"text": "A tool library would bring neighbors together."}, {"text": "Besides, tools are awesome, and everyone would love it."}],
+        "answer": 2,
+        "hints": [
+          "An unsupported claim has no facts, numbers or expert words after it. Which one is only a feeling?",
+          "Two claims have a survey, prices or someone who knows. Which one has nothing that could be checked?"
+        ],
+        "praise": "Right. Awesome is a feeling, and everyone would love it can't be checked."
+      },
+      {
+        "type": "choose",
+        "say": "Which is the best summary of Eli's speech?",
+        "options": [{"text": "Eli likes the library."}, {"text": "Eli says the library should stay open until 8 on weekdays because many families can't come before 5 and students need a quiet place for homework, and he thinks it wouldn't cost much."}, {"text": "Eli's swim team has 25 kids."}],
+        "answer": 1,
+        "hints": [
+          "A summary of a speech names the main point and each claim. Which choice covers all of them?",
+          "One choice is too vague and one is a single detail. Which one tells what Eli wants and why?"
+        ],
+        "praise": "Yes. It names the main point and every claim, in a few words."
+      },
+      {
+        "type": "choose",
+        "say": "How does Eli support his claim that students need a quiet place to do homework?",
+        "options": [{"text": "He gives a survey of the swim team."}, {"text": "He gives a teacher's words and an example from his own home."}, {"text": "He gives no support at all."}],
+        "answer": 1,
+        "hints": [
+          "Think about the middle part of the speech. Who did Eli quote, and what did he say about his kitchen?",
+          "The survey went with a different claim. What did Eli give for the homework claim?"
+        ],
+        "praise": "Right. An expert's words and a real example both back up that claim."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence best explains how Priya uses evidence?",
+        "options": [{"text": "Priya uses evidence."}, {"text": "Priya's article is about tools."}, {"text": "Priya supports her money point with a survey of 40 families and real prices, which a reader could check, but her last claim has only a feeling."}],
+        "answer": 2,
+        "hints": [
+          "A good explanation names which evidence goes with which point and says how strong it is.",
+          "Two choices are too short to explain anything. Which one names the evidence and judges it?"
+        ],
+        "praise": "Yes. It names the point, the evidence and how strong it is, and notices the weak spot too."
+      },
+      {
+        "type": "done",
+        "say": "You traced every point to its support, in writing and by ear!",
+        "offscreen": "Next time you hear an ad, tell a grown-up its point and whether it gave any evidence."
+      }
+    ]
+  }
+}

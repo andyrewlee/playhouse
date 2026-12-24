@@ -1,0 +1,150 @@
+{
+  "id": "g2-m03-l01",
+  "order": 1,
+  "title": "Hundreds, tens and ones",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.NBT.A.1.a"],
+  "objective": "Your child bundles ten tens into one hundred and learns that 100 is a bundle of ten tens. They read the three digits of a number like 243 as 2 hundreds, 4 tens and 3 ones, and build it with place-value pieces.",
+  "objectiveChild": "I can tell what each digit in a three-digit number means.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "125 craft sticks, straws or toothpicks",
+    "15 rubber bands or hair ties",
+    "Paper place-value pieces: 10 hundred squares, 20 tens strips and 30 ones squares cut from paper",
+    "Two place-value mats: sheets of paper with three columns labeled Hundreds, Tens and Ones",
+    "Index cards",
+    "A die",
+    "A pencil and paper"
+  ],
+  "vocabulary": [
+    {"word": "hundred", "meaning": "Ten tens bundled together. One hundred is 100 ones."},
+    {"word": "three-digit number", "meaning": "A number written with three digits, such as 243. The digits tell the hundreds, the tens and the ones."},
+    {"word": "hundreds place", "meaning": "The left digit of a three-digit number. It tells how many hundreds."}
+  ],
+  "prerequisites": ["g1-m03-l04", "g1-m03-l02"],
+  "checks": [
+    {
+      "id": "g2-m03-l01-c1",
+      "prompt": "Give your child 10 bundles of ten sticks. Say: 'How many tens is this? Make them into one big bundle. What do we call ten tens?'",
+      "lookFor": "Counts the bundles by tens to 100, says it is 10 tens, bands them together and calls it a hundred.",
+      "ifNotYet": "Count the ten bundles by tens together every day for a week, banding them into a hundred at the end. Then try again.",
+      "standards": ["2.NBT.A.1.a"],
+      "milestone": "All checks right on one day, naming hundreds, tens and ones without a reminder."
+    },
+    {
+      "id": "g2-m03-l01-c2",
+      "prompt": "Write 352. Say: 'What does each digit mean? Show me with the pieces.'",
+      "lookFor": "3 hundreds, 5 tens and 2 ones, shown as 3 hundred squares, 5 tens strips and 2 ones squares on the mat.",
+      "ifNotYet": "Write a number above the place-value mat and put the pieces under each digit every day for a week, then try again.",
+      "standards": ["2.NBT.A.1.a"],
+      "milestone": "All checks right on one day, naming hundreds, tens and ones without a reminder."
+    },
+    {
+      "id": "g2-m03-l01-c3",
+      "prompt": "Lay out 4 hundred squares, 1 tens strip and 6 ones squares. Say: 'Write the number.'",
+      "lookFor": "416, with the hundreds digit first.",
+      "ifNotYet": "Play Build It, Write It (in this unit's activities) for a week, always writing the hundreds digit first, then try again.",
+      "standards": ["2.NBT.A.1.a"],
+      "milestone": "All checks right on one day, naming hundreds, tens and ones without a reminder."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m03-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Hundreds, tens and ones",
+        "instructions_parent": "Read each problem aloud if your child needs it. Your child writes each answer, building with base-ten pieces or drawing them whenever they want to.",
+        "items": [
+          {"type": "problem", "text": "A book has 482 pages. What does the 4 mean?", "answer": "box", "box_width": 2.2},
+          {"type": "problem", "text": "Our bus is number 361. What does the 6 mean?", "answer": "box", "box_width": 2.2},
+          {"type": "problem", "text": "A jar holds 529 beads. What does the 9 mean?", "answer": "box", "box_width": 2.2},
+          {"type": "problem", "text": "Write the number: 2 hundreds, 7 tens, 5 ones.", "answer": "box", "visual": {"kind": "base-ten", "hundreds": 2, "tens": 7, "ones": 5}},
+          {"type": "problem", "text": "Write the number: 8 hundreds, 1 ten, 4 ones.", "answer": "box"},
+          {"type": "problem", "text": "Write the number: 6 hundreds, 0 tens, 3 ones.", "answer": "box"},
+          {"type": "problem", "text": "A bakery made 940 rolls. How many hundreds, tens and ones?\n___ hundreds   ___ tens   ___ ones", "answer": "none"},
+          {"type": "problem", "text": "How many tens make one hundred?", "answer": "box"},
+          {"type": "problem", "text": "Write the number: 3 ones, 5 hundreds, 2 tens. (Careful: the order is mixed up.)", "answer": "box"},
+          {"type": "problem", "text": "Use the digits 1, 4 and 7 to write the number with 7 hundreds and 1 ten.", "answer": "box"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Ten tens make one hundred. In 243, the 2 means 2 hundreds.", "show": {"text": "243 = 2 hundreds, 4 tens, 3 ones"}},
+      {
+        "type": "choose",
+        "say": "Ten tens make how many ones?",
+        "options": [{"text": "10"}, {"text": "100"}, {"text": "1000"}],
+        "answer": 1,
+        "hints": [
+          "Count the tens by tens: 10, 20, 30. Keep going until you have counted ten tens.",
+          "Ten tens make one big bundle. What do we call that bundle?"
+        ],
+        "praise": "Ten tens is a hundred. You counted by tens."
+      },
+      {
+        "type": "choose",
+        "say": "In 243, what does the 2 stand for?",
+        "options": [{"text": "2 ones"}, {"text": "2 tens"}, {"text": "2 hundreds"}],
+        "answer": 2,
+        "hints": [
+          "243 has three digits. Which place is the left digit in?",
+          "The left digit of a three-digit number tells the hundreds. Where is the 2?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the number with 5 hundreds, 1 ten and 7 ones.",
+        "options": [{"text": "157"}, {"text": "517"}, {"text": "571"}],
+        "answer": 1,
+        "hints": [
+          "The hundreds digit comes first, on the left. Which numbers start with a 5?",
+          "After the hundreds comes the tens digit. Which one has a 1 in the middle?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In 708, how many tens are there?",
+        "options": [{"text": "0"}, {"text": "7"}, {"text": "8"}],
+        "answer": 0,
+        "hints": [
+          "The middle digit tells the tens. What is the middle digit of 708?",
+          "708 is 7 hundreds and 8 ones. Are there any tens strips?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "600 and 25 more makes what number?",
+        "a": 600,
+        "b": 25,
+        "op": "+",
+        "options": [625, 652, 6025],
+        "answer": 625,
+        "hints": [
+          "600 is 6 hundreds. 25 is 2 tens and 5 ones.",
+          "Write the hundreds digit, then the tens digit, then the ones digit. Which number has three digits in that order?"
+        ],
+        "praise": "6 hundreds, 2 tens, 5 ones. You put each digit in its place."
+      },
+      {
+        "type": "choose",
+        "say": "Tap what 230 means.",
+        "options": [{"text": "2 hundreds, 3 tens, 0 ones"}, {"text": "2 hundreds, 0 tens, 3 ones"}, {"text": "23 ones"}],
+        "answer": 0,
+        "hints": [
+          "Read the digits from the left: hundreds, tens, ones. What is the middle digit?",
+          "The last digit of 230 is a 0. How many ones does that mean?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You read hundreds, tens and ones in big numbers.",
+        "offscreen": "Find a three-digit number at home, such as a page number or a house number, and say what each digit means."
+      }
+    ]
+  }
+}

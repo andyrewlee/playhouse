@@ -1,0 +1,315 @@
+{
+  "id": "k3-f08-l01",
+  "order": 1,
+  "title": "Mixed short vowel words",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 23,
+  "standards": ["RF.K.3.b"],
+  "objective": "Your child reads three-letter words with all five short vowels in mixed order (sun, pig, bed, hot, cap, web, rug, kid) using a 'vowel first' check: find the red vowel, say its short sound, then blend the whole word. They also read a few made-up words (fip, dat) to show they are blending, not guessing.",
+  "objectiveChild": "I can read words with any short vowel by checking the vowel first.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Letter tiles (vowels in red)",
+    "Word cards: mixed CVC words from units F03 to F07",
+    "4 index cards for silly words",
+    "A pillowcase",
+    "Five kitchen things: a cup, a pan, a pen, a lid and a pot",
+    "Buttons or cereal pieces",
+    "Sticky notes and a pencil",
+    "Two paper strips with five boxes, for the game",
+    "A kitchen timer",
+    "A red crayon for the worksheet"
+  ],
+  "manipulatives": [
+    "k3-pr-letter-tiles",
+    "k3-pr-word-cards",
+    "k3-pr-alphabet-chart",
+    "k3-pr-picture-cards"
+  ],
+  "vocabulary": [
+    {"word": "vowel", "meaning": "One of the letters a, e, i, o, u. We check it first."},
+    {"word": "short vowel", "meaning": "The quick sound a vowel makes, like /a/ in apple."},
+    {"word": "silly word", "meaning": "A made-up word we can still read, like zim."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f08-l01-c1",
+      "prompt": "Show the card hug. 'Read it.'",
+      "lookFor": "hug",
+      "ifNotYet": "Practice the grab bag with only two or three vowels a day for a few days, and keep the vowel check warm-up going. Try again before the unit check.",
+      "standards": ["RF.K.3.b"],
+      "milestone": "5 of 5 correct, or 4 of 5 with a quick self-correction."
+    },
+    {
+      "id": "k3-f08-l01-c2",
+      "prompt": "Show the card lip. 'Read it.'",
+      "lookFor": "lip",
+      "ifNotYet": "Practice the grab bag with only two or three vowels a day for a few days, and keep the vowel check warm-up going. Try again before the unit check.",
+      "standards": ["RF.K.3.b"],
+      "milestone": "5 of 5 correct, or 4 of 5 with a quick self-correction."
+    },
+    {
+      "id": "k3-f08-l01-c3",
+      "prompt": "Show the card pet. 'Read it.'",
+      "lookFor": "pet",
+      "ifNotYet": "Practice the grab bag with only two or three vowels a day for a few days, and keep the vowel check warm-up going. Try again before the unit check.",
+      "standards": ["RF.K.3.b"],
+      "milestone": "5 of 5 correct, or 4 of 5 with a quick self-correction."
+    },
+    {
+      "id": "k3-f08-l01-c4",
+      "prompt": "Show the silly word card vot. 'Read this silly word.'",
+      "lookFor": "vot (/v/ /o/ /t/)",
+      "ifNotYet": "Practice the grab bag with only two or three vowels a day for a few days, and keep the vowel check warm-up going. Try again before the unit check.",
+      "standards": ["RF.K.3.b"],
+      "milestone": "5 of 5 correct, or 4 of 5 with a quick self-correction."
+    },
+    {
+      "id": "k3-f08-l01-c5",
+      "prompt": "Show the card mad. 'Find the vowel first. What sound? Read it.'",
+      "lookFor": "a, /a/, mad",
+      "ifNotYet": "Practice the grab bag with only two or three vowels a day for a few days, and keep the vowel check warm-up going. Try again before the unit check.",
+      "standards": ["RF.K.3.b"],
+      "milestone": "5 of 5 correct, or 4 of 5 with a quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f08-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Find It, Say It, Blend It",
+        "instructions_parent": "Read each line to your child. On the matching rows, they color each vowel red first, then read the word and draw a line to its picture. For the sound boxes, say the picture's name slowly; they write a letter per box. They read the sentences themselves and draw one of them.",
+        "items": [
+          {
+            "type": "match-lines",
+            "prompt": "Color the vowel. Read the word. Draw a line to the picture.",
+            "left": ["bed", "pig", "box"],
+            "right": ["pic:box", "pic:bed", "pic:pig"]
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Color the vowel. Read the word. Draw a line to the picture.",
+            "left": ["hat", "mug", "jet"],
+            "right": ["pic:jet", "pic:hat", "pic:mug"]
+          },
+          {"type": "word-boxes", "picture": "log", "boxes": 3},
+          {"type": "word-boxes", "picture": "pup", "boxes": 3},
+          {
+            "type": "read-sentence",
+            "sentence": "A big pig sat on a red rug.",
+            "prompt": "Read it. Draw it."
+          },
+          {
+            "type": "read-sentence",
+            "sentence": "The cat and the dog run in the sun.",
+            "prompt": "Read it."
+          }
+        ]
+      }
+    ],
+    "manipulatives": [
+      "k3-pr-letter-tiles",
+      "k3-pr-word-cards",
+      "k3-pr-alphabet-chart",
+      "k3-pr-picture-cards"
+    ]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Look at the middle letter. Read the word. Tap its picture.",
+        "word": "hut",
+        "options": [{"picture": "hat"}, {"picture": "hot"}, {"picture": "hut"}],
+        "answer": 2,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Look at the middle letter. Read the word. Tap its picture.",
+        "word": "bug",
+        "options": [{"picture": "bag"}, {"picture": "bug"}, {"picture": "pig"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the sounds. Blend them. Tap the picture.",
+        "parts": ["k", "i", "d"],
+        "options": [{"picture": "kid"}, {"picture": "kit"}, {"picture": "lid"}],
+        "answer": 0,
+        "hints": [
+          "Listen again. What sound do you hear first? Which pictures start that way?",
+          "Now say the sounds faster and faster, with no stops. Which word do they make?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the sounds. Blend them. Tap the picture.",
+        "parts": ["b", "u", "s"],
+        "options": [{"picture": "sun"}, {"picture": "bus"}, {"picture": "box"}],
+        "answer": 1,
+        "hints": [
+          "Listen again. What sound do you hear first? Which pictures start that way?",
+          "Now say the sounds faster and faster, with no stops. Which word do they make?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the sounds. Blend them. Tap the picture.",
+        "parts": ["v", "a", "n"],
+        "options": [{"picture": "vet"}, {"picture": "fan"}, {"picture": "van"}],
+        "answer": 2,
+        "hints": [
+          "Listen again. What sound do you hear first? Which pictures start that way?",
+          "Now say the sounds faster and faster, with no stops. Which word do they make?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the sounds. Blend them. Tap the picture.",
+        "parts": ["p", "o", "t"],
+        "options": [{"picture": "pot"}, {"picture": "top"}, {"picture": "pet"}],
+        "answer": 0,
+        "hints": [
+          "Listen again. What sound do you hear first? Which pictures start that way?",
+          "Now say the sounds faster and faster, with no stops. Which word do they make?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Say the word. Make it with letters. Pick the right vowel! Make the word fox.",
+        "word": "fox",
+        "letters": ["f", "o", "x", "a", "e"],
+        "hints": [
+          "Say fox slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of fox? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word net.",
+        "word": "net",
+        "letters": ["n", "e", "t", "i", "u"],
+        "hints": [
+          "Say net slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of net? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word cup.",
+        "word": "cup",
+        "letters": ["c", "u", "p", "a", "o"],
+        "hints": [
+          "Say cup slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of cup? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Find the vowel first. Say it. Blend the word. Tap the picture.",
+        "word": "sun",
+        "options": [{"picture": "sun"}, {"picture": "bus"}, {"picture": "nut"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Find the vowel first. Say it. Blend the word. Tap the picture.",
+        "word": "pig",
+        "options": [{"picture": "pin"}, {"picture": "pig"}, {"picture": "bag"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Find the vowel first. Say it. Blend the word. Tap the picture.",
+        "word": "web",
+        "options": [{"picture": "bed"}, {"picture": "wig"}, {"picture": "web"}],
+        "answer": 2,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Find the vowel first. Say it. Blend the word. Tap the picture.",
+        "word": "mop",
+        "options": [{"picture": "mop"}, {"picture": "map"}, {"picture": "top"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Read each word. Sort it by its vowel.",
+        "bins": [
+          {"letter": "a"},
+          {"letter": "e"},
+          {"letter": "i"},
+          {"letter": "o"},
+          {"letter": "u"}
+        ],
+        "items": [
+          {"text": "nap", "bin": 0},
+          {"text": "pet", "bin": 1},
+          {"text": "dig", "bin": 2},
+          {"text": "cot", "bin": 3},
+          {"text": "hut", "bin": 4},
+          {"text": "jam", "bin": 0},
+          {"text": "bib", "bin": 2},
+          {"text": "tub", "bin": 4}
+        ],
+        "hints": [
+          "Find the vowel in the word. Which letter is it?",
+          "Say the word. Does its middle sound match that vowel?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Quick check: find the vowel first. Blend the word. Tap the picture.",
+        "word": "cap",
+        "options": [{"picture": "cup"}, {"picture": "cap"}, {"picture": "can"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Quick check: find the vowel first. Blend the word. Tap the picture.",
+        "word": "rug",
+        "options": [{"picture": "rat"}, {"picture": "bug"}, {"picture": "rug"}],
+        "answer": 2,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Vowel Bingo: You say a word (or a vowel sound: 'Find a word with /o/'). Your child reads the words on their board, finds the match, and covers it. Three in a row wins. Then switch: they call, you cover."
+      }
+    ]
+  }
+}

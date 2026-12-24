@@ -1,0 +1,282 @@
+{
+  "id": "g4-l01",
+  "number": 50,
+  "title": "Grammar and punctuation",
+  "theme": "Complete sentences and compound-sentence commas, relative pronouns and adverbs, progressive tenses and helping verbs, adjective order and prepositional phrases, capitals and quotation marks, sound-alike words and checking spelling, and choosing words, punctuation and formal or informal English on purpose.",
+  "lessons": ["g4-l01-l01", "g4-l01-l02", "g4-l01-l03", "g4-l01-l04", "g4-l01-l05", "g4-l01-l06", "g4-l01-l07"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g4-l01-check-01",
+      "prompt": "Write: 'Behind the old barn.' and 'Because the river was too high.' Ask: 'Are these sentences? Fix each one so it is complete.'",
+      "lookFor": "Both are fragments. The first has no subject or verb; the second is not a complete thought. Fixes such as The goats sleep behind the old barn. We stayed home because the river was too high.",
+      "ifNotYet": "Revisit g4-l01-l01. Play Fragment rescue with two strips a day for about a week, asking 'Who or what? Did what? Is the thought finished?', then redo this standard's items on a new day.",
+      "standards": ["L.4.1.f"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l01-l01"]
+    },
+    {
+      "id": "g4-l01-check-02",
+      "prompt": "Say these lines twice and your child writes them: Where are my keys asked Dad. Then: If you look said Grandma you will find them.",
+      "lookFor": "\"Where are my keys?\" asked Dad. \"If you look,\" said Grandma, \"you will find them.\" End marks and commas inside the quotation marks, and you lowercase in the split quotation.",
+      "ifNotYet": "Revisit g4-l01-l05. Play Comic strip to story with one speech bubble a day for about a week, trying the tag first, last and in the middle, then redo this standard's items on a new day.",
+      "standards": ["L.4.2.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l01-l05"]
+    },
+    {
+      "id": "g4-l01-check-03",
+      "prompt": "Say: 'Fill in who, whose, which, where or when. This is the cafe ___ we eat on Fridays. I met a girl ___ brother plays the tuba. Spring is the season ___ the lilacs bloom. The bus ___ takes us to school is yellow.'",
+      "lookFor": "where; whose; when; which (that is also fine).",
+      "ifNotYet": "Revisit g4-l01-l02. Play Relative word match for about a week, saying 'person, thing, place, time, reason or belonging?' before each card, then redo this standard's items on a new day.",
+      "standards": ["L.4.1.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l01-l02"]
+    },
+    {
+      "id": "g4-l01-check-04",
+      "prompt": "Say: 'Put each set in the usual order: green, a, big, tractor. And: cotton, a, white, new, shirt.'",
+      "lookFor": "a big green tractor; a new white cotton shirt.",
+      "ifNotYet": "Revisit g4-l01-l04. Play Adjective train with three cards a day for about a week, saying the order aloud first, then redo this standard's items on a new day.",
+      "standards": ["L.4.1.d"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l01-l04"]
+    },
+    {
+      "id": "g4-l01-check-05",
+      "prompt": "Say this sentence twice and your child writes it: 'They're bringing their two cousins over there, and we are coming too.'",
+      "lookFor": "They're, their, two, there and too spelled correctly: 4 or 5 of 5.",
+      "ifNotYet": "Revisit g4-l01-l06. Play Homophone hop with one set of sound-alikes a day for about a week, saying each test aloud, then redo this standard's items on a new day.",
+      "standards": ["L.4.1.g"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l01-l06"]
+    },
+    {
+      "id": "g4-l01-check-06",
+      "prompt": "Say: 'Formal or informal, and why? Explaining your project to visitors at a science fair. Telling a friend at recess about a funny dream.'",
+      "lookFor": "The science fair is formal (presenting to people you don't know); the dream is informal (a friend in a small group).",
+      "ifNotYet": "Revisit g4-l01-l07. Play Two ways to say it with one piece of news a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.4.3.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l01-l07"]
+    },
+    {
+      "id": "g4-l01-check-07",
+      "prompt": "Say: 'Use bake in each sentence with the -ing form. Yesterday at three, we ___. Right now, Dad ___. Tomorrow at three, they ___.'",
+      "lookFor": "were baking; is baking; will be baking, with the e dropped in baking.",
+      "ifNotYet": "Revisit g4-l01-l03. Play Verb time machine with two verbs a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.4.1.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l01-l03"]
+    },
+    {
+      "id": "g4-l01-check-08",
+      "prompt": "Write: 'The movie ended and we walked home.' and 'The movie ended and started again.' Ask: 'Which one needs a comma before and? Add it, and tell me why the other one doesn't.'",
+      "lookFor": "The movie ended, and we walked home. The second has no subject after and, so it gets no comma.",
+      "ifNotYet": "Revisit g4-l01-l01. For about a week, cover the joining word in one sentence a day and test whether each side can stand alone, then redo this standard's items on a new day.",
+      "standards": ["L.4.2.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l01-l01"]
+    },
+    {
+      "id": "g4-l01-check-09",
+      "prompt": "Write with no capitals: 'every august, grandpa and i fish in the colorado river, and my uncle cooks mexican food on labor day.' Ask your child to fix the capitals.",
+      "lookFor": "Every August, Grandpa and I fish in the Colorado River, and my uncle cooks Mexican food on Labor Day. Uncle stays lowercase after my.",
+      "ifNotYet": "Revisit g4-l01-l05. Play Capital detective with one sentence a day for about a week, giving a reason for every capital, then redo this standard's items on a new day.",
+      "standards": ["L.4.2.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l01-l05"]
+    },
+    {
+      "id": "g4-l01-check-10",
+      "prompt": "Write: 'During the storm, the cat hid under the bed with my sister.' Ask: 'Find the three prepositional phrases and tell me what each one tells: when, where or how.'",
+      "lookFor": "during the storm (when); under the bed (where); with my sister (how, or with whom).",
+      "ifNotYet": "Revisit g4-l01-l04. Play Toy in the box for about a week, saying a full phrase each time the toy moves, then redo this standard's items on a new day.",
+      "standards": ["L.4.1.e"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l01-l04"]
+    },
+    {
+      "id": "g4-l01-check-11",
+      "prompt": "Write: 'The man said something and went to the store to get stuff.' Say: 'Rewrite it with precise words so I can see exactly what happened.'",
+      "lookFor": "At least three vague words replaced, such as The baker muttered a complaint and hurried to the market to buy flour and eggs.",
+      "ifNotYet": "Revisit g4-l01-l07. Play Word upgrade with one vague word a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.4.3.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l01-l07"]
+    },
+    {
+      "id": "g4-l01-check-12",
+      "prompt": "Say: 'Pick can, may or must, and tell me why. Swimmers ___ shower before entering the pool. Our parrot ___ say ten words. ___ I please be excused?'",
+      "lookFor": "must (a rule); can (able to); May (asking permission).",
+      "ifNotYet": "Revisit g4-l01-l03. For about a week, sort one family rule or skill a day into able, allowed and have to, then redo this standard's items on a new day.",
+      "standards": ["L.4.1.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l01-l03"]
+    },
+    {
+      "id": "g4-l01-check-13",
+      "prompt": "Say each word, then a sentence with it, and your child writes it: thought, believe, different, Wednesday, probably.",
+      "lookFor": "thought, believe, different, Wednesday, probably: 4 or 5 of 5.",
+      "ifNotYet": "Revisit g4-l01-l06. Keep the spelling detective notebook for about a week, adding one tricky word and a memory trick each day, then redo this standard's items on a new day.",
+      "standards": ["L.4.2.d"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l01-l06"]
+    },
+    {
+      "id": "g4-l01-check-14",
+      "prompt": "Write: 'We heard a noise in the attic and went up and it was the cat.' Say: 'Change the punctuation, and you may split it into shorter sentences, to build suspense. Tell me why your change works.'",
+      "lookFor": "A version such as We heard a noise in the attic. We crept up the stairs. It was... the cat! with a reason such as the short sentences and the dots make the reader wait.",
+      "ifNotYet": "Revisit g4-l01-l07. Read one exciting page aloud each day for about a week and name what each exclamation point, ellipsis or short sentence makes you feel, then redo this standard's items on a new day.",
+      "standards": ["L.4.3.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l01-l07"]
+    },
+    {
+      "id": "g4-l01-check-15",
+      "prompt": "Write: 'My brother loves soccer he plays every Saturday.' and 'The lights flickered, the dog barked.' Ask: 'What is wrong with each? Fix them.'",
+      "lookFor": "Both are run-ons. Fixes such as My brother loves soccer. He plays every Saturday. And: The lights flickered, and the dog barked.",
+      "ifNotYet": "Revisit g4-l01-l01. Play Run-on red light with a paragraph a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.4.1.f"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l01-l01"]
+    },
+    {
+      "id": "g4-l01-check-16",
+      "prompt": "Say: 'Combine each pair with who, whom, where or why. That is the teacher. I gave the flowers to her. And: I know the reason. The baby is crying.'",
+      "lookFor": "That is the teacher to whom I gave the flowers (or whom I gave the flowers to). I know the reason why the baby is crying.",
+      "ifNotYet": "Revisit g4-l01-l02. For about a week, combine one pair of short sentences a day, crossing out the repeated word, then redo this standard's items on a new day.",
+      "standards": ["L.4.1.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l01-l02"]
+    },
+    {
+      "id": "g4-l01-check-17",
+      "prompt": "Show the story The Bridge Contest from lesson 5. Say: 'Write a sentence that quotes what Nia says about triangles, using her exact words and naming the story.'",
+      "lookFor": "A sentence such as In The Bridge Contest, Nia says, \"If we make triangles, the sides can't bend.\" Exact words, quotation marks and the title named.",
+      "ifNotYet": "Revisit g4-l01-l05. For about a week, quote one sentence a day from a book you're reading and check it word for word, then redo this standard's items on a new day.",
+      "standards": ["L.4.2.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l01-l05"]
+    },
+    {
+      "id": "g4-l01-check-18",
+      "prompt": "Write: 'I found a brown tiny old mouse in a box wooden.' Ask your child to fix the order of the describing words.",
+      "lookFor": "I found a tiny old brown mouse in a wooden box.",
+      "ifNotYet": "Revisit g4-l01-l04. Keep the adjective order strip by the writing spot and build one adjective train a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.4.1.d"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l01-l04"]
+    },
+    {
+      "id": "g4-l01-check-19",
+      "prompt": "Say: 'Finish with a past progressive verb: I ___ when the phone rang. Then tell me what you will be doing at bedtime tonight.'",
+      "lookFor": "A sentence such as I was washing the dishes when the phone rang, and a future progressive such as I will be reading in bed.",
+      "ifNotYet": "Revisit g4-l01-l03. At dinner for about a week, each tell one interrupted moment with was or were and an -ing verb, then redo this standard's items on a new day.",
+      "standards": ["L.4.1.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l01-l03"]
+    },
+    {
+      "id": "g4-l01-check-20",
+      "prompt": "Write: 'Its to late too go outside, and you're boots are wet. My boots are drier then yours.' Ask your child to fix every word used wrong.",
+      "lookFor": "It's too late to go outside, and your boots are wet. My boots are drier than yours.",
+      "ifNotYet": "Revisit g4-l01-l06. Fix one sentence with a sound-alike mistake each day for about a week, saying the test for each word, then redo this standard's items on a new day.",
+      "standards": ["L.4.1.g"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l01-l06"]
+    },
+    {
+      "id": "g4-l01-check-21",
+      "prompt": "Say: 'Join each pair into a compound sentence with a comma and and, but or or: The game was close. We lost by one point. And: We can paint the fence. We can wash the car.'",
+      "lookFor": "The game was close, but we lost by one point. We can paint the fence, or we can wash the car. A comma before each joining word.",
+      "ifNotYet": "Revisit g4-l01-l01. For about a week, join one pair of sentences a day and say why you picked and, but or or, then redo this standard's items on a new day.",
+      "standards": ["L.4.2.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l01-l01"]
+    },
+    {
+      "id": "g4-l01-check-22",
+      "prompt": "Say: 'Pick the most precise word and tell me why. The kitten (moved, pounced, went) on the yarn. Grandma (said, whispered, talked) the secret.'",
+      "lookFor": "pounced; whispered, with reasons such as pounced shows a sudden jump and whispered shows it was quiet and secret.",
+      "ifNotYet": "Revisit g4-l01-l07. While reading aloud for about a week, stop at one strong verb a day and ask why the author chose it, then redo this standard's items on a new day.",
+      "standards": ["L.4.3.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l01-l07"]
+    },
+    {
+      "id": "g4-l01-check-23",
+      "prompt": "Say: 'Write the title of a made-up book about a dog who goes to the moon. Then write this with the right capitals: we went to see aunt maria in july, and my aunt took us to the beach.'",
+      "lookFor": "A title with capitals on the first, last and important words, such as The Dog Who Went to the Moon; and We went to see Aunt Maria in July, and my aunt took us to the beach.",
+      "ifNotYet": "Revisit g4-l01-l05. Write one title and one sentence with names each day for about a week and check each capital, then redo this standard's items on a new day.",
+      "standards": ["L.4.2.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l01-l05"]
+    },
+    {
+      "id": "g4-l01-check-24",
+      "prompt": "Write: 'The squirrel ran.' Say: 'Add two prepositional phrases, one that tells where and one that tells when.'",
+      "lookFor": "A sentence such as After breakfast, the squirrel ran up the oak tree. Each phrase starts with a preposition and ends with a noun.",
+      "ifNotYet": "Revisit g4-l01-l04. For about a week, add one prepositional phrase a day to a bare sentence from a book, then redo this standard's items on a new day.",
+      "standards": ["L.4.1.e"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l01-l04"]
+    },
+    {
+      "id": "g4-l01-check-25",
+      "prompt": "Say: 'Tell me one thing you can do, one thing you may do after homework, one thing you must do every morning and one thing you might do this summer.'",
+      "lookFor": "Four sentences that use can for ability, may for permission, must for a need or rule and might for a maybe.",
+      "ifNotYet": "Revisit g4-l01-l03. Play Rules, skills and maybes with a new room of the house each day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.4.1.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l01-l03"]
+    },
+    {
+      "id": "g4-l01-check-26",
+      "prompt": "Write 'recieve' on paper. Say: 'Use the dictionary to check this spelling and fix it.' Then ask: 'Would the word puzzle be on a page with the guide words pumpkin and pure?'",
+      "lookFor": "receive, found by checking the guide words and trying ei after c. No: puz comes after pur, so puzzle is on a later page.",
+      "ifNotYet": "Revisit g4-l01-l06. Do one dictionary look-up a day for about a week, saying the guide words aloud, then redo this standard's items on a new day.",
+      "standards": ["L.4.2.d"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l01-l06"]
+    },
+    {
+      "id": "g4-l01-check-27",
+      "prompt": "Say: 'Say this the formal way, as if you were asking the librarian for help: Hey, um, where's the dinosaur stuff?'",
+      "lookFor": "A polite, complete sentence such as Excuse me, could you please help me find books about dinosaurs?",
+      "ifNotYet": "Revisit g4-l01-l07. Practice one polite, formal question a day for about a week before a real errand or call, then redo this standard's items on a new day.",
+      "standards": ["L.4.3.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l01-l07"]
+    },
+    {
+      "id": "g4-l01-check-28",
+      "prompt": "Write: 'Fire! Get out of the kitchen!' and 'I like apples! They are red!' Ask: 'Which uses exclamation points for a good reason, and which doesn't? Fix the one that doesn't.'",
+      "lookFor": "The first shows danger, so the exclamation points fit. The second is calm, so I like apples. They are red.",
+      "ifNotYet": "Revisit g4-l01-l07. For about a week, read one short piece of your child's writing aloud and keep only the exclamation points that deserve a shout, then redo this standard's items on a new day.",
+      "standards": ["L.4.3.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l01-l07"]
+    },
+    {
+      "id": "g4-l01-check-m1",
+      "prompt": "Say: 'Write three lines of a conversation between two friends at a park. Use quotation marks, one progressive verb such as was running or are building, and one relative word such as who, which or where.'",
+      "lookFor": "Three lines of dialogue with quotation marks, commas or end marks inside them and a new paragraph for each speaker; a progressive verb with the right helping verb; and a relative word that fits, such as \"Look at the kids who are building a fort,\" said Ana. \"They were working on it when we got here,\" Ben answered.",
+      "ifNotYet": "Revisit g4-l01-l02, g4-l01-l03 and g4-l01-l05. For a few weeks, your child writes a short comic-strip conversation once a week and checks every quotation mark, helping verb and relative word before sharing it. Then try the mixed item again on a new day.",
+      "standards": ["L.4.2.b", "L.4.1.b", "L.4.1.a"],
+      "lessons": ["g4-l01-l02", "g4-l01-l03", "g4-l01-l05"]
+    },
+    {
+      "id": "g4-l01-check-m2",
+      "prompt": "Say: 'Write one compound sentence about two pets. Use a comma and a joining word, at least one prepositional phrase, and the word their or there.'",
+      "lookFor": "A compound sentence with a comma before and, but or or, a prepositional phrase, and their or there used correctly, such as Our cats sleep on the couch, but their favorite spot is under the stairs.",
+      "ifNotYet": "Revisit g4-l01-l01, g4-l01-l04 and g4-l01-l06. For a few weeks, your child writes one compound sentence about the family each week and checks the comma, the phrases and every sound-alike word. Then try the mixed item again on a new day.",
+      "standards": ["L.4.2.c", "L.4.1.e", "L.4.1.g"],
+      "lessons": ["g4-l01-l01", "g4-l01-l04", "g4-l01-l06"]
+    }
+  ]
+}

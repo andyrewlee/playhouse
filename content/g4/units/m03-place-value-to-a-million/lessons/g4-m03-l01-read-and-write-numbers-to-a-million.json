@@ -1,0 +1,140 @@
+{
+  "id": "g4-m03-l01",
+  "order": 1,
+  "title": "Read and write numbers to a million",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NBT.A.2", "MP7"],
+  "objective": "Your child reads and writes whole numbers up to 1,000,000 with digits and with number names, such as 345,208 and three hundred forty-five thousand, two hundred eight. They name the place of every digit, use the comma to split the thousands from the ones, and put zeros where a place is empty.",
+  "objectiveChild": "I can read and write numbers up to one million with digits and with words.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A place-value chart drawn on paper with six columns: Hundred thousands, Ten thousands, Thousands, Hundreds, Tens and Ones",
+    "Two sets of digit cards from 0 to 9 on index cards",
+    "A comma card cut from an index card",
+    "Three extra 0 cards for the game",
+    "Sticky notes",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "digit", "meaning": "One of the ten symbols 0 to 9 that we use to write every number."},
+    {"word": "place value", "meaning": "What a digit is worth because of the place it sits in. In 40,000 the 4 is worth 4 ten thousands."},
+    {"word": "period", "meaning": "A group of three places that we read together. The thousands period is to the left of the comma and the ones period is to the right."},
+    {"word": "number name", "meaning": "A number written in words, such as sixty thousand, four hundred five."},
+    {"word": "one million", "meaning": "One thousand thousands, written 1,000,000. It is the number right after 999,999."}
+  ],
+  "prerequisites": ["g3-m05-l02"],
+  "checks": [
+    {
+      "id": "g4-m03-l01-c1",
+      "prompt": "Write 507,036. Say: 'Read this number aloud. What place is the 7 in?'",
+      "lookFor": "Five hundred seven thousand, thirty-six, read in two groups with the word thousand at the comma. The 7 is in the thousands place.",
+      "ifNotYet": "Put the number on the place-value chart with digit cards and cover the ones period with a sticky note. Read the thousands period, say 'thousand', then uncover and read the rest. Do two numbers a day this way for a week, then ask again.",
+      "standards": ["4.NBT.A.2"],
+      "milestone": "Both checks right on one day, with zeros in the right places."
+    },
+    {
+      "id": "g4-m03-l01-c2",
+      "prompt": "Say: 'Write sixty thousand, four hundred five with digits. Then write ninety thousand, nine.'",
+      "lookFor": "60,405 and 90,009, each with five digits, a comma before the last three digits, and zeros in the empty places.",
+      "ifNotYet": "Draw six blanks with a comma before the last three, then fill each period from the name, one period at a time, writing 0 in any blank that has nothing. Practice two names a day for a week, then ask again.",
+      "standards": ["4.NBT.A.2"],
+      "milestone": "Both checks right on one day, with zeros in the right places."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m03-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Read and write numbers to a million",
+        "instructions_parent": "For 1 to 3, your child reads the number aloud and you listen for the word thousand at the comma. For 4 to 10, they write the answers on the page.",
+        "items": [
+          {"type": "oral", "text": "The car's odometer shows 4,316 miles. Read the number aloud.", "big": true},
+          {"type": "oral", "text": "A ballpark holds 27,450 fans. Read the number aloud.", "big": true},
+          {"type": "oral", "text": "Read 803,092.", "big": true},
+          {"type": "problem", "text": "Grandma Esperanza's town has sixty-one thousand, two hundred seventy people. Write that number with digits.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Write four hundred thousand, five hundred with digits.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Write ninety thousand, nine with digits.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "What place is the 6 in, in 162,830?", "answer": "box", "box_width": 2.2},
+          {"type": "problem", "text": "Write the number with 3 hundred thousands, 0 ten thousands, 8 thousands, 1 hundred, 0 tens and 5 ones.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Kenji wrote \"twelve thousand, forty\" as 1,240. Is Kenji right? Fix it.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write the greatest six-digit number and read it aloud.", "answer": "box", "box_width": 1.8}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Big numbers are read in groups of three digits. The comma splits the thousands from the ones.", "show": [{"text": "345,208"}, {"text": "345 thousand, 208"}]},
+      {
+        "type": "choose",
+        "say": "How do you read 345,208?",
+        "options": [{"text": "three hundred forty-five thousand, two hundred eight"}, {"text": "three hundred forty-five, two hundred eight"}, {"text": "thirty-four thousand, five hundred twenty-eight"}],
+        "answer": 0,
+        "hints": [
+          "The digits before the comma tell how many thousands. What number is before the comma?",
+          "Read the part before the comma, say the word thousand, then read the part after the comma."
+        ],
+        "praise": "You read it in two groups and said thousand at the comma."
+      },
+      {
+        "type": "choose",
+        "say": "Which shows sixty thousand, four hundred five with digits?",
+        "options": [{"text": "6,405"}, {"text": "60,450"}, {"text": "60,405"}],
+        "answer": 2,
+        "hints": [
+          "Sixty thousand goes before the comma. How do you write sixty?",
+          "After the comma you need three digits: hundreds, tens and ones. How many tens are in four hundred five?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number has a 7 in the ten thousands place?",
+        "options": [{"text": "472,019"}, {"text": "147,302"}, {"text": "704,516"}],
+        "answer": 0,
+        "hints": [
+          "Name the places from the right: ones, tens, hundreds, thousands. What comes next?",
+          "In a six-digit number, the ten thousands digit is the middle one of the three before the comma. Which number has a 7 there?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the place names in order, starting with the ones place and moving left.",
+        "items": [{"text": "ones"}, {"text": "tens"}, {"text": "hundreds"}, {"text": "thousands"}, {"text": "ten thousands"}, {"text": "hundred thousands"}],
+        "hints": [
+          "The first three places are the ones period. What are they?",
+          "The thousands period repeats the same pattern: thousands, then tens of thousands, then hundreds of thousands."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is nine hundred thousand, nine written with digits?",
+        "options": [{"text": "900,900"}, {"text": "900,009"}, {"text": "9,009"}],
+        "answer": 1,
+        "hints": [
+          "Nine hundred thousand is 900 thousands. What goes before the comma?",
+          "After the comma there are three places, and only the ones place gets a 9. Which places get zeros?"
+        ],
+        "praise": "You kept the zeros as placeholders."
+      },
+      {
+        "type": "choose",
+        "say": "A computer read 50,060 aloud as five thousand, sixty. Computers can be wrong, so check. How should it be read?",
+        "options": [{"text": "five thousand, sixty"}, {"text": "fifty thousand, sixty"}, {"text": "fifty thousand, six hundred"}],
+        "answer": 1,
+        "hints": [
+          "What number is before the comma: 5 or 50?",
+          "After the comma, the digits are 0, 6 and 0. Which place is the 6 in?"
+        ],
+        "praise": "You checked the computer and caught its mistake."
+      },
+      {
+        "type": "done",
+        "say": "You read and wrote numbers up to a million.",
+        "offscreen": "Find a big number at home, on a box, a receipt or a car's mileage, and read it aloud to your grown-up."
+      }
+    ]
+  }
+}

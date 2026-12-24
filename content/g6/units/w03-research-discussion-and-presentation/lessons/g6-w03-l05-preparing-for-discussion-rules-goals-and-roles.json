@@ -1,0 +1,167 @@
+{
+  "id": "g6-w03-l05",
+  "order": 5,
+  "title": "Preparing for discussion: rules, goals and roles",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["SL.6.1.a", "SL.6.1.b"],
+  "objective": "Your child reads and marks a text before a discussion, fills in a prep sheet with evidence on both sides, a probing question and a position, and then uses that preparation in the talk by pointing to evidence to probe and reflect on ideas. They help set rules for a respectful discussion, agree on specific goals with deadlines, and carry out an individual role from start to finish.",
+  "objectiveChild": "I can come to a discussion prepared and use my evidence to dig into ideas, and I can help set rules, goals and deadlines and do my role.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The article Should We Bring Back Extinct Animals? in this lesson, copied or printed with numbered paragraphs",
+    "A prep sheet you make on paper",
+    "A wooden spoon",
+    "A bookmark",
+    "A clipboard or notebook",
+    "A kitchen timer",
+    "A sheet of poster paper for the rules",
+    "A strip of paper for a timeline",
+    "Sticky notes",
+    "A pencil",
+    "A third person for the day 2 discussion, if you can"
+  ],
+  "vocabulary": [
+    {"word": "prepared", "meaning": "Having read and marked the text, with evidence and questions ready before the discussion starts."},
+    {"word": "probe", "meaning": "To ask or say something that digs deeper into an idea or pushes at a weak spot."},
+    {"word": "position", "meaning": "What you think about the question right now; it can change during the discussion."},
+    {"word": "facilitator", "meaning": "The person who opens the discussion, invites everyone in, keeps it on the question and closes it."},
+    {"word": "goal", "meaning": "Something specific the group agrees to get done in the discussion."},
+    {"word": "deadline", "meaning": "The time by which a goal must be done."}
+  ],
+  "prerequisites": ["g6-w03-l04", "g5-w03-l05"],
+  "checks": [
+    {
+      "id": "g6-w03-l05-c1",
+      "prompt": "The day before, hand your child a short article on a debatable question and say only: 'We'll discuss this tomorrow.' In the discussion, ask the question and one follow-up. Afterward ask: 'How did you get ready? Show me where you used it.'",
+      "lookFor": "The article read and marked ahead without reminders, a position and evidence on both sides ready, and the preparation used explicitly in the talk: at least one point with a paragraph number or quotation, and a probing question or comment that digs into an idea rather than just stating an opinion.",
+      "ifNotYet": "Play Prep card race twice this week, then hold a short discussion where your child promises in advance to say one starred piece of evidence out loud.",
+      "standards": ["SL.6.1.a"],
+      "milestone": "Comes to discussions prepared and uses evidence from the preparation to probe and reflect on ideas."
+    },
+    {
+      "id": "g6-w03-l05-c2",
+      "prompt": "Before a family discussion of 10 to 15 minutes, say: 'You're in charge of setting us up. Help us agree on rules, set two goals with deadlines, and assign roles.' Then hold the discussion with no reminders.",
+      "lookFor": "Three or more rules for respectful talk agreed together; two goals that each say exactly what to get done and by what minute; a role for each person with a clear job; and your child following the rules and carrying out their own role from start to finish, including checking the deadlines.",
+      "ifNotYet": "Use the role cards and goal examples from day 1, step 4, and hold a Dinner table seminar this week where your child takes the timekeeper role first, then the facilitator role.",
+      "standards": ["SL.6.1.b"],
+      "milestone": "Follows rules for respectful discussion, sets specific goals and deadlines, and carries out an individual role."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-w03-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Preparing for discussion: rules, goals and roles",
+        "instructions_parent": "Number the article's paragraphs 1 to 9 in the margin, then hold a full discussion of 12 to 15 minutes, with a third person if you can, giving your child different props and roles from day 1. Afterward, work through these items together; your child writes the answers.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Which piece of your preparation did you use in the discussion? What did you say?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Which rule did we follow best? Which was hardest? What would help next time?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Did we meet each goal by its deadline? If not, what slowed us down?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Describe exactly what you did in your role. What would a great facilitator (or checker, recorder, timekeeper) do that you didn't?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Your cousin Rafael asks \"Is de-extinction good?\" Turn Rafael's question into a probing question.", "answer": "lines", "lines": 2},
+          {"type": "choice", "text": "Three families wrote goals for a 15 minute talk. Which is a specific goal with a deadline?", "choices": ["(a) \"Let's talk about mammoths.\"", "(b) \"By minute 8, we'll agree on the biggest risk of bringing back an animal.\"", "(c) \"Let's be respectful.\""]},
+          {"type": "problem", "text": "Mei said \"Mammoths would be cool to see.\" Rewrite Mei's comment so it uses evidence from the text.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Did your position change during the discussion? What evidence or comment changed it, or made it stronger?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Should We Bring Back Extinct Animals? together before this game. Your child picks the most useful prep note, sorts discussion behaviors, finds a specific goal with a deadline, matches jobs to roles and picks a comment that uses preparation to probe an idea.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A great discussion starts before anyone talks. Read and mark the text, fill your prep sheet, then agree on rules, goals, deadlines and roles.",
+        "show": {"text": "Prepared. Rules. Goals with deadlines. Roles."}
+      },
+      {
+        "type": "choose",
+        "say": "Which prep note will help most in the discussion?",
+        "options": [
+          {"text": "Paragraph 7: the forests and food a revived animal needs may be gone. Question: where would new passenger pigeons live?"},
+          {"text": "I think it's cool."},
+          {"text": "Pigeons are birds."}
+        ],
+        "answer": 0,
+        "hints": [
+          "A useful prep note has evidence you can point to and a question that digs deeper.",
+          "One choice is only a feeling and one is a fact everyone knows. Which one has a paragraph number and a question?"
+        ],
+        "praise": "Yes. Evidence with its paragraph, plus a question that pushes at a weak spot."
+      },
+      {
+        "type": "sort",
+        "say": "Sort each behavior: does it follow our discussion rules, or break them?",
+        "bins": [{"text": "Follows the rules"}, {"text": "Breaks the rules"}],
+        "items": [
+          {"text": "Waits until the speaker finishes before talking", "bin": 0},
+          {"text": "Says that's a dumb idea", "bin": 1},
+          {"text": "Says I disagree, because paragraph 7 says the habitat may be gone", "bin": 0},
+          {"text": "Talks for five minutes without letting anyone else in", "bin": 1},
+          {"text": "Invites a quiet person to share", "bin": 0},
+          {"text": "Changes the subject to a video game", "bin": 1}
+        ],
+        "hints": [
+          "Our rules: one speaker at a time, disagree with ideas not people, back it up with evidence, everyone gets a turn, stay on the question.",
+          "Calling an idea dumb, hogging the talk and changing the subject break the rules. The others follow them."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is a specific goal with a deadline?",
+        "options": [
+          {"text": "Let's talk about extinct animals."},
+          {"text": "Let's have a really good discussion."},
+          {"text": "By minute 6, we'll list the strongest reason on each side."}
+        ],
+        "answer": 2,
+        "hints": [
+          "A specific goal says exactly what you'll get done. A deadline says by when.",
+          "Which choice has a minute in it, and a thing you could check off?"
+        ],
+        "praise": "Right. You could check at minute 6 whether you did it."
+      },
+      {
+        "type": "sort",
+        "say": "Which role does each job belong to?",
+        "bins": [{"text": "Facilitator"}, {"text": "Evidence checker"}, {"text": "Timekeeper"}],
+        "items": [
+          {"text": "Opens with the question and invites everyone in", "bin": 0},
+          {"text": "Asks where in the article it says that", "bin": 1},
+          {"text": "Says five minutes left until our first goal", "bin": 2},
+          {"text": "Steers the talk back to the question", "bin": 0},
+          {"text": "Checks a quotation against the text", "bin": 1},
+          {"text": "Watches the clock for each deadline", "bin": 2}
+        ],
+        "hints": [
+          "The facilitator runs the talk, the checker looks at the article, and the timekeeper watches the clock.",
+          "Anything about the question or inviting people is the facilitator's. Anything about the text is the checker's. Anything about minutes is the timekeeper's."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which comment uses preparation to probe an idea?",
+        "options": [
+          {"text": "Mammoths are huge."},
+          {"text": "Paragraph 5 says mammoths may have kept the Arctic grasslands open. Does the Arctic still need that today, and how would we know?"},
+          {"text": "I read the article."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Probing means using evidence to dig deeper, often with a question.",
+          "Which choice points to a paragraph and then asks something that pushes the idea further?"
+        ],
+        "praise": "Yes. You used the text and then pushed the idea with a real question."
+      },
+      {
+        "type": "done",
+        "say": "You're ready to lead a discussion that gets somewhere!",
+        "offscreen": "Before your next family decision, suggest one rule, one goal with a deadline and a role for each person."
+      }
+    ]
+  }
+}

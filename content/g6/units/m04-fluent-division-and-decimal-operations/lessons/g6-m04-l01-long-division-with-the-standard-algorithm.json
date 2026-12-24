@@ -1,0 +1,171 @@
+{
+  "id": "g6-m04-l01",
+  "order": 1,
+  "title": "Long division with the standard algorithm",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.NS.B.2", "MP8"],
+  "objective": "Your child divides multi-digit numbers by a one-digit divisor with the standard algorithm, repeating the same four steps (divide, multiply, subtract, bring down) from the biggest place to the smallest. They connect it to the partial quotients they used in grade 5, write a 0 in the quotient when a place has too little to divide (8,136 ÷ 4 = 2,034), write a remainder when one is left, and check every answer by multiplying.",
+  "objectiveChild": "I can divide big numbers with long division, one place at a time, and check my answer by multiplying.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Grid paper",
+    "A pencil",
+    "Index cards or scrap paper for play money",
+    "Scissors",
+    "A marker",
+    "4 small plates",
+    "A bowl",
+    "A sticky note for the four steps",
+    "A die for each player"
+  ],
+  "vocabulary": [
+    {"word": "dividend", "meaning": "The number being divided. In 8,136 ÷ 4, the dividend is 8,136."},
+    {"word": "divisor", "meaning": "The number you divide by. In 8,136 ÷ 4, the divisor is 4."},
+    {"word": "quotient", "meaning": "The answer to a division."},
+    {"word": "remainder", "meaning": "What is left over when the divisor does not go in evenly. It is always less than the divisor."},
+    {"word": "standard algorithm", "meaning": "The usual written method, step by step, that works for every problem of its kind."}
+  ],
+  "prerequisites": ["g5-m03-l05", "g5-m03-l06"],
+  "checks": [
+    {
+      "id": "g6-m04-l01-c1",
+      "prompt": "Say: 'Divide 7,236 ÷ 4 with long division. Then check your answer by multiplying.'",
+      "lookFor": "1,809, with a 0 written in the tens place of the quotient (after the hundreds, 4 goes into 3 tens zero times), and the check 1,809 × 4 = 7,236.",
+      "ifNotYet": "Work it on grid paper, one digit to a square, and say the four steps out loud at every place. When a place is too small, ask 'How many 4s fit in this? Write that number, even if it is 0.' Do one problem a day for a week, then ask again.",
+      "standards": ["6.NS.B.2"],
+      "milestone": "All checks right on one day, each with a multiplication check."
+    },
+    {
+      "id": "g6-m04-l01-c2",
+      "prompt": "Say: 'Divide 5,317 ÷ 6. What is the remainder? Show me how to check it.'",
+      "lookFor": "886 remainder 1. The check is 886 × 6 + 1 = 5,316 + 1 = 5,317. Your child knows the remainder must be less than 6.",
+      "ifNotYet": "Ask 'What is the biggest number of 6s that fits without going over?' at each step, and have your child list 6, 12, 18, 24, 30, 36, 42, 48, 54 on the side. Do one problem with a remainder a day for a week, then ask again.",
+      "standards": ["6.NS.B.2"],
+      "milestone": "All checks right on one day, each with a multiplication check."
+    },
+    {
+      "id": "g6-m04-l01-c3",
+      "prompt": "Write 2,418 ÷ 6 = 43. Say: 'Sam got this answer. Is Sam right? Convince me.'",
+      "lookFor": "No. 43 × 6 = 258, nowhere near 2,418. The answer is 403: Sam skipped the 0 in the tens place, where 6 goes into 1 zero times. An estimate also shows it: 2,400 ÷ 6 = 400.",
+      "ifNotYet": "Have your child estimate first ('About how much is 2,400 ÷ 6?') and then compare. Redo the division on grid paper with one digit of the quotient over each digit of the dividend. Check one wrong answer a day for a week.",
+      "standards": ["6.NS.B.2", "MP8"],
+      "milestone": "All checks right on one day, each with a multiplication check."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m04-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Long division with the standard algorithm",
+        "instructions_parent": "Your child estimates first, divides with long division in the shared grid below each group of problems (one digit to a square, the problems side by side), writes the quotient in the box, and checks it by multiplying. Problems get harder as they go.",
+        "items": [
+          {"type": "problem", "text": "852 ÷ 3", "answer": "box", "big": true, "box_width": 1.8},
+          {"type": "problem", "text": "4,375 ÷ 5", "answer": "box", "big": true, "box_width": 1.8},
+          {"type": "problem", "text": "A stadium splits its 6,912 seats evenly into 8 sections. How many seats are in each section?", "answer": "box", "box_width": 1.8, "visual": {"kind": "grid", "rows": 10, "cols": 36, "cell": 0.2, "label": "Work space for problems 1, 2 and 3"}},
+          {"type": "problem", "text": "7,245 ÷ 7", "answer": "box", "big": true, "box_width": 1.8},
+          {"type": "problem", "text": "9,048 ÷ 6", "answer": "box", "big": true, "box_width": 1.8},
+          {"type": "problem", "text": "23,616 ÷ 9", "answer": "box", "big": true, "box_width": 1.8, "visual": {"kind": "grid", "rows": 12, "cols": 36, "cell": 0.2, "label": "Work space for problems 4, 5 and 6"}},
+          {"type": "problem", "text": "Kwame and 3 friends split 5,003 arcade tickets evenly. How many tickets does each of the 4 get, and how many are left over?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "40,812 ÷ 3", "answer": "box", "big": true, "box_width": 1.8},
+          {"type": "problem", "text": "A bakery bakes 2,736 muffins and packs them in boxes of 6. How many boxes does it fill?", "answer": "box", "box_width": 1.8, "visual": {"kind": "grid", "rows": 11, "cols": 36, "cell": 0.2, "label": "Work space for problems 7, 8 and 9"}},
+          {"type": "problem", "text": "Mei says 3,627 ÷ 9 = 43. Is Mei right? Fix it and explain the mistake.", "answer": "lines", "lines": 2, "visual": {"kind": "grid", "rows": 8, "cols": 18, "cell": 0.2}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Long division repeats the same four steps at every place: divide, multiply, subtract, bring down.", "show": [{"text": "Divide"}, {"text": "Multiply"}, {"text": "Subtract"}, {"text": "Bring down"}]},
+      {
+        "type": "order",
+        "say": "Put the four steps of one round of long division in order.",
+        "items": [{"text": "Divide"}, {"text": "Multiply"}, {"text": "Subtract"}, {"text": "Bring down"}],
+        "hints": [
+          "First you ask how many times the divisor fits. Which step is that?",
+          "You can only subtract after you know what to take away. What do you do just before subtracting?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Use long division. What is the quotient?",
+        "a": 5256,
+        "b": 4,
+        "op": "÷",
+        "options": [134, 1314, 1304],
+        "answer": 1314,
+        "hints": [
+          "How many 4s fit in the 5 thousands? Write that over the thousands place.",
+          "Each place of the dividend gets a digit in the quotient. How many digits should the answer have?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Use long division. Watch for a place where the divisor does not fit.",
+        "a": 8136,
+        "b": 4,
+        "op": "÷",
+        "options": [234, 2034, 2304],
+        "answer": 2034,
+        "hints": [
+          "After the thousands, you bring down the hundreds digit. How many 4s fit in it?",
+          "When the divisor fits zero times, you still write a digit in the quotient. Which digit?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Use long division. What is the quotient?",
+        "a": 3627,
+        "b": 9,
+        "op": "÷",
+        "options": [43, 403, 430],
+        "answer": 403,
+        "hints": [
+          "Estimate first: about how much is 3600 ÷ 9?",
+          "9 does not fit in 3, so start with 36 hundreds. Then bring down the tens digit. How many 9s fit in it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "9,437 ÷ 6 = 1,572 with a remainder. What is the remainder?",
+        "options": [{"text": "remainder 7"}, {"text": "remainder 1"}, {"text": "remainder 5"}],
+        "answer": 2,
+        "hints": [
+          "What is 1,572 × 6?",
+          "How far is that product from 9,437? A remainder must be less than 6."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Jordan says 8,136 ÷ 4 = 234. What went wrong?",
+        "options": [
+          {"text": "Jordan left out the 0 in the hundreds place. It is 2,034."},
+          {"text": "Jordan is right. 234 is the quotient."},
+          {"text": "Jordan should have multiplied 8,136 by 4."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Check it: what is 234 × 4? Is it close to 8,136?",
+          "Estimate: 8,000 ÷ 4 is about 2,000. How many digits should the quotient have?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which calculation checks that 5,317 ÷ 6 = 886 remainder 1?",
+        "options": [{"text": "886 × 1 + 6"}, {"text": "886 × 6 + 1"}, {"text": "886 + 6 + 1"}],
+        "answer": 1,
+        "hints": [
+          "Division undoes multiplication. What do you multiply the quotient by?",
+          "After you multiply, the leftover still has to go somewhere. What do you do with it?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You divided big numbers one place at a time, wrote zeros where the divisor did not fit, and checked by multiplying.",
+        "offscreen": "Find a big number at home, such as the pages in a thick book or the miles on a car. Divide it by 7 with long division and check it by multiplying."
+      }
+    ]
+  }
+}

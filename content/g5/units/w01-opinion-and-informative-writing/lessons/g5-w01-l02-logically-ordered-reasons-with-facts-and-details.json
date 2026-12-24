@@ -1,0 +1,168 @@
+{
+  "id": "g5-w01-l02",
+  "order": 2,
+  "title": "Logically ordered reasons with facts and details",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.5.1.b"],
+  "objective": "Your child puts the reasons of an opinion piece in a logical order and can explain the order: building to the most important reason, following time, following a chain of cause and effect, or moving from the writer outward to family and community. Your child supports every reason with facts a reader could check and specific details, and takes out feelings and repeats that only pretend to be support.",
+  "objectiveChild": "I can put my reasons in an order that makes sense and back up each one with facts and details.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The model piece Every Kid Should Learn to Cook and Mateo's first draft in this lesson, copied or printed in large type",
+    "A measuring tablespoon and teaspoon, if you have them",
+    "A glass of water",
+    "About 30 index cards",
+    "Slips of scrap paper",
+    "Sticky notes",
+    "A marker",
+    "Highlighters in two colors",
+    "Lined paper",
+    "A pencil",
+    "Your child's plan and introduction from lesson 1",
+    "A staircase or three chairs in a row"
+  ],
+  "vocabulary": [
+    {"word": "reason", "meaning": "A why behind the opinion: one big idea that explains why the writer thinks so."},
+    {"word": "logical order", "meaning": "An order that makes sense to the reader and that the writer can explain, such as saving the most important reason for last."},
+    {"word": "fact", "meaning": "A statement that can be checked and proved true, such as a number or something you can look up."},
+    {"word": "detail", "meaning": "A specific example, event or description that shows the reason in action."},
+    {"word": "evidence", "meaning": "The facts and details that prove a reason."},
+    {"word": "cause and effect", "meaning": "When one thing makes another thing happen."}
+  ],
+  "prerequisites": ["g5-w01-l01"],
+  "checks": [
+    {
+      "id": "g5-w01-l02-c1",
+      "prompt": "Write these three reasons on cards and mix them up: 'Biking to school would give me exercise every morning.' 'Biking would save our family the drive, so Mom could get to work earlier.' 'If more families biked, there would be fewer cars at drop-off, and the street would be safer for everyone.' Say: 'Put the reasons in a logical order for a piece arguing that you should bike to school. Tell me what order you chose and why.'",
+      "lookFor": "An order your child can name and explain. Me, my family, then everyone (exercise, Mom's time, a safer street) builds outward and saves the biggest reason for last. Any other order counts if the explanation shows a real plan, not a random one.",
+      "ifNotYet": "Ask 'Which reason helps the most people? Which helps only you?' Line the cards up from fewest people to most, then ask why a reader might remember the last one best.",
+      "standards": ["W.5.1.b"],
+      "milestone": "Puts reasons in a logical order and explains the order."
+    },
+    {
+      "id": "g5-w01-l02-c2",
+      "prompt": "Read aloud the reason 'Cooking makes you better at math' and these sentences: 'Cooking is awesome.' 'Recipes use fractions, such as 3/4 cup of milk.' 'When I doubled our pancake recipe, I had to change 3/4 cup to 1 1/2 cups.' 'Math is important because it is math.' Ask: 'Which two sentences support the reason? Which is a fact and which is a detail? What's wrong with the other two?'",
+      "lookFor": "The fractions sentence (a fact anyone could check in a recipe book) and the doubled pancake sentence (a specific detail from the writer's life). 'Cooking is awesome' is a feeling, and the last sentence only repeats itself.",
+      "ifNotYet": "Ask of each sentence: 'Could I check it, or did it really happen to someone? Or is it just a feeling?' Sort the four sentences into Proof and Not proof before naming fact and detail.",
+      "standards": ["W.5.1.b"],
+      "milestone": "Tells facts and details apart from feelings and repeats, and chooses support that proves the reason."
+    },
+    {
+      "id": "g5-w01-l02-c3",
+      "prompt": "Say: 'Write the body paragraphs for the opinion piece you planned in lesson 1. Put your reasons in a logical order, and support each one with at least one fact and one detail.'",
+      "lookFor": "Body paragraphs in an order your child can explain, each with a clear reason sentence, at least one checkable fact and one specific detail, and no feelings or repeats passing as proof.",
+      "ifNotYet": "Before writing, your child numbers the reasons on the plan and writes F (fact) and D (detail) beside the support for each. Write one paragraph a day.",
+      "standards": ["W.5.1.b"],
+      "milestone": "Writes logically ordered reasons, each supported by facts and details, without help."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-w01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Logically ordered reasons with facts and details",
+        "instructions_parent": "Read each item aloud with your child. They circle or write the answers. Problem 8 is the next step of the opinion piece in their writing folder; tick Done when the body paragraphs are finished.",
+        "items": [
+          {"type": "problem", "text": "Name two kinds of logical order for reasons.", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Dev argues that his family should bike to the farmers' market. Fact or detail? \"A bicycle gives off no exhaust.\"", "choices": ["fact", "detail"]},
+          {"type": "choice", "text": "Fact or detail? \"Last Saturday, Dev and his brother biked to the market in 20 minutes.\"", "choices": ["fact", "detail"]},
+          {"type": "choice", "text": "Which sentence is not proof?", "choices": ["(a) Water freezes at 32 degrees Fahrenheit.", "(b) Winter is the most beautiful season."]},
+          {"type": "problem", "text": "Lucía's class wants to plant a tree. Put her reasons in a cause and effect order: \"Shade cools the playground.\" \"A tree grows big and makes shade.\" \"A cooler playground means kids can play outside longer on hot days.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Kwame wants a library card. Put his reasons in me, my family, everyone order: \"I could borrow books for my reports.\" \"Our family could save money on books.\" \"More people using the library helps it stay open for the whole town.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "This reason has weak support: \"Dogs make great pets. Dogs are so great. Everyone loves dogs.\" Rewrite it with one fact and one detail.", "answer": "lines", "lines": 3},
+          {"type": "oral", "text": "Finish the body paragraphs of your opinion piece, one paragraph for each reason, in your logical order."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Every Kid Should Learn to Cook together before this game. Your child names Mateo's order, puts a cause and effect chain in order, picks facts and details that prove a reason and spots weak support.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Strong reasons come in an order that makes sense, and each one is backed by facts and details.",
+        "show": {"text": "Reason + fact + detail, in a logical order"}
+      },
+      {
+        "type": "choose",
+        "say": "Mateo's reasons are math, new foods, then taking care of your family. Why did he put taking care of your family last?",
+        "options": [{"text": "It's his most important reason, so he saved it for the end."}, {"text": "It's the shortest reason."}, {"text": "He picked the order at random."}],
+        "answer": 0,
+        "hints": [
+          "Look at the words that start his last reason paragraph. What do they tell you?",
+          "Mateo starts that paragraph with Most important. Where do writers often put the reason they most want you to remember?"
+        ],
+        "praise": "Yes! Mateo builds up to his most important reason, so it's the one you remember."
+      },
+      {
+        "type": "order",
+        "say": "These reasons for going to bed earlier form a chain of cause and effect. Put them in order.",
+        "items": [
+          {"text": "Going to bed earlier gives your body more hours of sleep."},
+          {"text": "With more sleep, you wake up rested and alert."},
+          {"text": "When you're alert, you can pay attention and learn more at school."}
+        ],
+        "hints": [
+          "Which reason has to happen first before the others can happen?",
+          "Each reason causes the next one. What does more sleep lead to?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is a fact a reader could check?",
+        "options": [{"text": "Cooking is the best hobby ever."}, {"text": "A tablespoon holds 3 teaspoons."}, {"text": "Kids should cook more."}],
+        "answer": 1,
+        "hints": [
+          "A fact can be proved true. Which sentence could you test with measuring spoons?",
+          "The other two tell what someone thinks. Which one is about measuring?"
+        ],
+        "praise": "Right. You could check it with real measuring spoons."
+      },
+      {
+        "type": "sort",
+        "say": "Sort Mateo's support: is it a fact anyone could check, or a detail from his life?",
+        "bins": [{"text": "Fact"}, {"text": "Detail"}],
+        "items": [
+          {"text": "Recipes use fractions, such as 1/2 teaspoon of salt.", "bin": 0},
+          {"text": "A tablespoon holds 3 teaspoons.", "bin": 0},
+          {"text": "I chopped spinach for the soup and tried one spoonful.", "bin": 1},
+          {"text": "For six weeks, I helped make dinner every night.", "bin": 1}
+        ],
+        "hints": [
+          "Is the sentence true for everyone, or did it happen to Mateo?",
+          "Sentences with I tell what happened to Mateo. Those are details."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence best supports the reason 'Cooking gets you to try new foods'?",
+        "options": [{"text": "A tablespoon holds 3 teaspoons."}, {"text": "Cooking is fun."}, {"text": "I refused anything green, but after I chopped spinach for soup, I tried it and now I ask for that soup every week."}],
+        "answer": 2,
+        "hints": [
+          "The reason is about trying new foods. Which sentence is about food at all?",
+          "Which sentence shows someone actually trying something new?"
+        ],
+        "praise": "Yes. That detail shows the reason happening in real life."
+      },
+      {
+        "type": "choose",
+        "say": "Mateo's first draft said 'Cooking is the best thing ever.' What's the problem with it as support?",
+        "options": [{"text": "It's a feeling, not a fact or a detail."}, {"text": "It's too long."}, {"text": "It has a number in it."}],
+        "answer": 0,
+        "hints": [
+          "Could you check it or prove it?",
+          "Is it something that can be proved, or something Mateo feels?"
+        ],
+        "praise": "Right. A feeling can't prove a reason. Facts and details can."
+      },
+      {
+        "type": "done",
+        "say": "You put reasons in a logical order and found the facts and details that prove them!",
+        "offscreen": "Tell a grown-up one reason you should get a later bedtime, with one fact and one detail to back it up."
+      }
+    ]
+  }
+}

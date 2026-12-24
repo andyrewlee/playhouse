@@ -1,0 +1,49 @@
+# Unit check: The coordinate plane and sorting shapes
+
+## How to run the check
+
+Do the check after lesson 6, on a day when your child is rested. It takes about 35 minutes, one-on-one, and works well split over two days (items 1 to 6, then items 7 to 12).
+
+- Call it a game: "Let's see everything you can do with the coordinate plane and shape families now."
+- Have on the table: graph paper, a ruler, an index card with square corners, plain paper, colored pencils and a pencil. Before you start, draw the park map for item 3 (gate at the origin, pond at (6, 3), playground at (2, 5)), write the plant table for item 6, draw the hike graph for item 9 and write the six family names on cards for item 4.
+- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping. Your child may draw on graph paper or use the shape cards for any item.
+- Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer with no reason when one is asked) or **Not yet**.
+- Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; a reason about the axes or about a shape family tells you more than the answer alone.
+- Play the items in the order below. It mixes the skills on purpose.
+- **Ready to move on:** 10 or more of 12 marked Got it, and no more than one Not yet for any standard. For a standard that isn't there yet, use the "if not yet" game in its items for about a week, then check just that standard again on a new day.
+
+## The check
+
+1. **Make a plane and plot (5.G.A.1).** "Draw a coordinate plane with both axes numbered 0 to 10. Label the origin, the x-axis and the y-axis. Plot A at (2, 7) and B at (7, 2), and tell me how you traveled to each one." **Answer:** Perpendicular axes meeting at (0, 0); A is 2 along the x-axis and 7 up, B is 7 along and 2 up; they are different points
+2. **Properties pass down (5.G.B.3).** "Every rectangle has 4 right angles and 2 pairs of parallel sides. A square is a rectangle. What do you know about the angles and sides of every square? Why?" **Answer:** Every square has 4 right angles and 2 pairs of parallel sides, because squares are rectangles
+3. **Map (5.G.A.2).** Show the park map: gate at the origin, x-axis east, y-axis north, 1 block per unit. "What do the pond's coordinates, (6, 3), tell you? How many blocks east of the playground at (2, 5) is the pond?" **Answer:** 6 blocks east and 3 blocks north of the gate; 4 blocks east of the playground
+4. **Family tree (5.G.B.4).** "Arrange the six name cards in a family tree, biggest family at the top. Explain where you put the square." **Answer:** Quadrilateral, trapezoid, parallelogram, then rectangle and rhombus side by side, with square under both
+5. **Axes and the missing corner (5.G.A.1).** "Plot (0, 4) and (4, 0). Which axis is each one on? A rectangle has vertices at (1, 2), (8, 2) and (8, 6). Where is the fourth vertex?" **Answer:** (0, 4) on the y-axis, (4, 0) on the x-axis; (1, 6)
+6. **Graph data (5.G.A.2).** Show the table: Week 0, 1, 2, 3, 4 and Height in centimeters 2, 5, 8, 11, 14. "Graph the plant's height with labeled axes. What do (3, 11) and (0, 2) mean?" **Answer:** After 3 weeks the plant was 11 cm tall; at the start it was 2 cm tall
+7. **Not back up (5.G.B.3).** "Teddy says: every rectangle has 4 right angles, and rectangles are parallelograms, so every parallelogram has 4 right angles. Is Teddy right? Draw a shape to show me." **Answer:** No; a slanted parallelogram has no right angles. Properties pass down, not up
+8. **Every name (5.G.B.4).** Draw a rhombus with no right angles. "Give every name from our family tree that fits this shape. Which is the most exact?" **Answer:** Quadrilateral, trapezoid, parallelogram, rhombus; rhombus is the most exact
+9. **Read a graph (5.G.A.2).** Show the hike graph: (0, 0), (1, 3), (2, 6), (3, 8), (4, 8), hours across and miles up. "How far had the hikers walked after 2 hours? What happened between hour 3 and hour 4?" **Answer:** 6 miles; they stopped, because the miles stayed at 8
+10. **Distance in a line (5.G.A.1).** "Plot (3, 8) and (3, 2). How far apart are they? How can you tell without counting squares?" **Answer:** 6 units; same x-coordinate, and 8 - 2 = 6
+11. **Mixed: plot and name (5.G.A.1, 5.G.B.4).** "Plot (1, 1), (5, 1), (5, 4) and (1, 4), and join them in order. What shape did you make? Give every name that fits it and the most exact one." **Answer:** A rectangle 4 units by 3 units: quadrilateral, trapezoid, parallelogram, rectangle; rectangle is the most exact, not a square
+12. **Mixed: the flower bed (5.G.A.2, 5.G.B.3).** "On a garden map, each unit is 1 meter. A flower bed has corners at (2, 3), (6, 3), (6, 7) and (2, 7). How long is each side? The gardener says it's a square. Name two properties it must have because every square is a rectangle." **Answer:** Each side is 4 meters; for example 4 right angles and 2 pairs of parallel sides
+
+## Record sheet
+
+Date: ____________
+
+| Item | Standard | Answer | Got it, Almost or Not yet | Notes |
+| --- | --- | --- | --- | --- |
+| 1 | 5.G.A.1 | Plane drawn; A (2, 7) and B (7, 2) plotted | | |
+| 2 | 5.G.B.3 | 4 right angles, 2 pairs of parallel sides | | |
+| 3 | 5.G.A.2 | 6 east, 3 north; 4 blocks | | |
+| 4 | 5.G.B.4 | Tree with square under rectangle and rhombus | | |
+| 5 | 5.G.A.1 | y-axis, x-axis; (1, 6) | | |
+| 6 | 5.G.A.2 | 11 cm after 3 weeks; 2 cm at the start | | |
+| 7 | 5.G.B.3 | No; a slanted parallelogram | | |
+| 8 | 5.G.B.4 | Quadrilateral, trapezoid, parallelogram, rhombus | | |
+| 9 | 5.G.A.2 | 6 miles; they stopped | | |
+| 10 | 5.G.A.1 | 6 units | | |
+| 11 | 5.G.A.1, 5.G.B.4 | Rectangle (and its other names) | | |
+| 12 | 5.G.A.2, 5.G.B.3 | 4 m sides; 4 right angles, parallel sides | | |
+
+**Total Got it:** ______ of 12

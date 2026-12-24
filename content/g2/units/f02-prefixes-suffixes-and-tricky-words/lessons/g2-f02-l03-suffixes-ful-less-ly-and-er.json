@@ -1,0 +1,140 @@
+{
+  "id": "g2-f02-l03",
+  "order": 3,
+  "title": "Suffixes -ful, -less, -ly and -er",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.2.3.d"],
+  "objective": "Your child decodes words that end with the common suffixes -ful (helpful), -less (careless), -ly (slowly) and -er (teacher, taller), on base words that keep their spelling. Your child covers the suffix, reads the base word, then adds the suffix, and checks that the base word is real so words like under and never are read the regular way. Your child also reads words with a prefix and a suffix, such as unhelpful.",
+  "objectiveChild": "I can read words that end with -ful, -less, -ly and -er.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A paper strip with help written on it in big letters",
+    "6 sticky notes: -ful, -less, -er, -ing, -s and un-",
+    "Base word cards: help, care, thank, play, end, sleep, slow, soft, quick, sad, teach, paint, farm, sing, tall",
+    "6 sort cards: careful, careless, thankful, sleepless, playful, endless",
+    "A set of 4 suffix cards for each player: -ful, -less, -ly and -er",
+    "6 cards with -ly words: slowly, quickly, softly, sadly, loudly, gladly",
+    "2 clear cups and some water",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "suffix", "meaning": "A word part added to the end of a base word that changes what it means, like -ful in helpful."},
+    {"word": "-ful", "meaning": "A suffix that means full of. Playful means full of play."},
+    {"word": "-less", "meaning": "A suffix that means without. Sleepless means without sleep."},
+    {"word": "-ly", "meaning": "A suffix that tells how something is done. Slowly means in a slow way."},
+    {"word": "-er", "meaning": "A suffix that can mean a person who does something, like a teacher, or more, like taller."}
+  ],
+  "prerequisites": ["g2-f02-l02"],
+  "checks": [
+    {
+      "id": "g2-f02-l03-c1",
+      "prompt": "Write in a column: helpful, careless, softly, painter, thankful, endless. 'Read these words to me.'",
+      "lookFor": "Reads 6 of 6 as smooth words, without dropping the suffix.",
+      "ifNotYet": "Cover the suffix with a sticky note. Your child reads the base word, then you uncover the suffix and they add it. Practice four words a day with the suffix cards for about a week.",
+      "standards": ["RF.2.3.d"],
+      "milestone": "Secure: 6 of 6, or 5 of 6 with a quick self-correction."
+    },
+    {
+      "id": "g2-f02-l03-c2",
+      "prompt": "Write: 'The playful singer was not careless. She sang softly.' 'Read these sentences. Which words have a suffix? What is the base word?'",
+      "lookFor": "Reads both sentences and names playful (play), singer (sing), careless (care) and softly (soft).",
+      "ifNotYet": "Read one short sentence a day with a suffix word in it. Your child frames the base word with two fingers before reading the whole word.",
+      "standards": ["RF.2.3.d"],
+      "milestone": "Secure: names at least three of the four, with base words, without a hint."
+    },
+    {
+      "id": "g2-f02-l03-c3",
+      "prompt": "Write: unhelpful, unkindly. 'Read these words. Show me the prefix, the base word and the suffix.'",
+      "lookFor": "Reads both, and splits them as un | help | ful and un | kind | ly.",
+      "ifNotYet": "Build the words with the prefix card, a base word card and a suffix card. Your child reads the base word first, adds the suffix, then adds the prefix. Do two words a day.",
+      "standards": ["RF.2.3.d"],
+      "milestone": "Secure: both words read and split correctly."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-f02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Suffixes -ful, -less, -ly and -er",
+        "instructions_parent": "Your child reads each word aloud and underlines the base word. For 5 to 8, read the start of the line aloud; your child reads only the word in bold. For 9 and 10 they read the sentence aloud and point to the words with suffixes.",
+        "items": [
+          {"type": "problem", "text": "helpful", "big": true, "answer": "none"},
+          {"type": "problem", "text": "softly", "big": true, "answer": "none"},
+          {"type": "problem", "text": "teacher", "big": true, "answer": "none"},
+          {"type": "problem", "text": "careless", "big": true, "answer": "none"},
+          {"type": "problem", "text": "Aiyana's note to Grandpa: **thankful**", "big": true, "answer": "none"},
+          {"type": "problem", "text": "Dev after the thunderstorm: **sleepless**", "big": true, "answer": "none"},
+          {"type": "problem", "text": "How Aiyana ran for the bus: **quickly**", "big": true, "answer": "none"},
+          {"type": "problem", "text": "Dev's cat during homework: **unhelpful**", "big": true, "answer": "none"},
+          {"type": "oral", "text": "The playful puppy watched the painter work slowly.", "big": true},
+          {"type": "oral", "text": "Dev was thankful when the endless car ride was over.", "big": true}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A suffix goes at the end. Help is the base word. Add -ful, and it says helpful. Find the base word first, then add the suffix.", "show": [{"text": "help"}, {"text": "ful"}, {"text": "helpful"}]},
+      {
+        "type": "choose",
+        "say": "Which word ends with -less?",
+        "options": [{"text": "careless"}, {"text": "careful"}, {"text": "care"}],
+        "answer": 0,
+        "hints": ["All three have the base word care. Look at what comes after care.", "The suffix -less is four letters: l, e, s, s."]
+      },
+      {
+        "type": "sort",
+        "say": "Read each word. Which suffix does it end with?",
+        "bins": [{"text": "-ful"}, {"text": "-less"}, {"text": "-ly"}],
+        "items": [
+          {"text": "thankful", "bin": 0},
+          {"text": "sleepless", "bin": 1},
+          {"text": "softly", "bin": 2},
+          {"text": "playful", "bin": 0},
+          {"text": "endless", "bin": 1},
+          {"text": "quickly", "bin": 2}
+        ],
+        "hints": ["Cover the base word with your finger. What is left at the end?", "Is it f, u, l or l, e, s, s or l, y?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word means full of help?",
+        "options": [{"text": "helper"}, {"text": "helpless"}, {"text": "helpful"}],
+        "answer": 2,
+        "hints": ["Which suffix means full of?", "Look for the suffix f, u, l at the end."]
+      },
+      {
+        "type": "choose",
+        "say": "A painter is a person who paints. Which word means a person who farms?",
+        "options": [{"text": "farming"}, {"text": "farmer"}, {"text": "farmed"}],
+        "answer": 1,
+        "hints": ["Look at painter. What suffix did it use for a person?", "Find the word that ends with e, r."]
+      },
+      {
+        "type": "choose",
+        "say": "Only one of these has the suffix -er. Cover the e and r. Which one leaves a real word?",
+        "options": [{"text": "under"}, {"text": "never"}, {"text": "singer"}],
+        "answer": 2,
+        "hints": ["Cover er in each word. Read what is left: und, nev, sing.", "Only one of those is a word you know. Which one?"]
+      },
+      {
+        "type": "build-word",
+        "say": "Spell slowly. Spell the base word slow, then add the suffix.",
+        "word": "slowly",
+        "letters": ["s", "l", "o", "w", "l", "y", "e", "r"],
+        "hints": ["First spell slow: s, l, o, w.", "The suffix that tells how is two letters, l and y."]
+      },
+      {
+        "type": "choose",
+        "say": "Read each sentence. Which one makes sense?",
+        "options": [{"text": "The turtle walked slowly."}, {"text": "The turtle walked slowful."}, {"text": "The turtle walked slowless."}],
+        "answer": 0,
+        "hints": ["Read each sentence out loud. Which one sounds like real talk?", "Which suffix tells how something is done?"]
+      },
+      {"type": "done", "say": "You can read words with suffixes! Now let's play away from the screen.", "offscreen": "Suffix switch: lay down the base word card care. Your child puts -ful, -less and -ly after it, one at a time, and reads careful, careless and carely. Which one is not a real word?"}
+    ]
+  }
+}

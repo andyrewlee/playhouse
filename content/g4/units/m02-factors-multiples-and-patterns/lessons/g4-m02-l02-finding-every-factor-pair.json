@@ -1,0 +1,134 @@
+{
+  "id": "g4-m02-l02",
+  "order": 2,
+  "title": "Finding every factor pair",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.OA.B.4", "MP6"],
+  "objective": "Your child learns an organized way to find all the factor pairs of any number up to 100: try 1, 2, 3 and so on in order, write each pair that works, and stop when the factors meet or cross. They use it on numbers such as 36, 48, 60 and 100 and explain how they know they found every pair.",
+  "objectiveChild": "I can find all the factor pairs of a number up to 100 and know when I have found them all.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "48 dried beans, pasta shapes or buttons",
+    "A multiplication chart up to 10 × 10",
+    "Small sticky notes or paper scraps",
+    "Index cards",
+    "Grid paper",
+    "Colored pencils",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "factor pair", "meaning": "Two whole numbers that multiply to make a number, like 4 and 9 for 36."},
+    {"word": "organized list", "meaning": "A list made in an order, so you can tell nothing is missing."},
+    {"word": "square number", "meaning": "A number you get by multiplying a number by itself, like 36 = 6 × 6. It makes a square of tiles."}
+  ],
+  "prerequisites": ["g4-m02-l01"],
+  "checks": [
+    {
+      "id": "g4-m02-l02-c1",
+      "prompt": "Say: 'Find all the factor pairs of 36. How do you know you found them all?'",
+      "lookFor": "1 × 36, 2 × 18, 3 × 12, 4 × 9, 6 × 6, found by trying 1, 2, 3 and up in order, and stopping at 6 × 6 because the factors met.",
+      "ifNotYet": "Make a T-chart together with two columns. Try each number from 1 up, write the pair when it works and a cross when it doesn't. Point out where the left column catches up to the right. Do one number a day for a week (16, 20, 24, 30, 36), then ask again.",
+      "standards": ["4.OA.B.4"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g4-m02-l02-c2",
+      "prompt": "Say: 'Find all the factor pairs of 60.'",
+      "lookFor": "1 × 60, 2 × 30, 3 × 20, 4 × 15, 5 × 12, 6 × 10, with 7, 8 and 9 tried and crossed out, and a stop at 10 because 10 is the last partner written.",
+      "ifNotYet": "Work the T-chart for 60 together, saying 'Does 7 go in? 7 × 8 is 56 and 7 × 9 is 63, so no.' Practice with 40, 48 and 72 over the next week, then ask again.",
+      "standards": ["4.OA.B.4"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Finding every factor pair",
+        "instructions_parent": "Your child finds every factor pair in the work space, using a T-chart and crossing out numbers that don't work, then writes the pairs on the line.",
+        "items": [
+          {"type": "problem", "text": "Find all the factor pairs of 16.", "answer": "lines", "lines": 1, "work": 0.75},
+          {"type": "problem", "text": "Find all the factor pairs of 28.", "answer": "lines", "lines": 1, "work": 0.75},
+          {"type": "problem", "text": "A coach has 40 players to split into equal teams. Find every factor pair of 40.", "answer": "lines", "lines": 1, "work": 0.75},
+          {"type": "problem", "text": "Find all the factor pairs of 45.", "answer": "lines", "lines": 1, "work": 0.75},
+          {"type": "problem", "text": "Find all the factor pairs of 64.", "answer": "lines", "lines": 1, "work": 0.75},
+          {"type": "problem", "text": "Kenji plants 72 tulip bulbs in equal rows. Find every factor pair of 72 he could use.", "answer": "lines", "lines": 1, "work": 0.75},
+          {"type": "problem", "text": "Find all the factor pairs of 84.", "answer": "lines", "lines": 1, "work": 0.75},
+          {"type": "problem", "text": "A tiler wants a square patio. Which number of tiles makes a perfect square: 49, 50 or 54? Write that pair.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Zainab says the factor pairs of 90 are 1 × 90, 2 × 45, 3 × 30, 9 × 10. Find the pairs Zainab missed.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "To find every factor pair of 36, try 1, 2, 3 and up, in order. Stop when the pairs meet at 6 × 6.",
+        "show": {"text": "1 × 36, 2 × 18, 3 × 12, 4 × 9, 6 × 6"}
+      },
+      {
+        "type": "choose",
+        "say": "How many factor pairs does 20 have?",
+        "options": [{"numeral": 3}, {"numeral": 2}, {"numeral": 4}],
+        "answer": 0,
+        "hints": [
+          "Try 1, 2, 3, 4 and 5 in turn. Which of them go into 20 with nothing left over?",
+          "1 × 20 and 2 × 10 are pairs. Is there a pair with 4 in it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "This list of factor pairs of 48 is missing one: 1 × 48, 2 × 24, 3 × 16, 6 × 8. Which one?",
+        "options": [{"text": "5 × 10"}, {"text": "7 × 7"}, {"text": "4 × 12"}],
+        "answer": 2,
+        "hints": [
+          "Go in order. After trying 3, which number do you try next?",
+          "Check each choice: what does each one multiply to make?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "9 is a factor of 72. What is its partner? 9 × ? = 72",
+        "a": 9,
+        "b": 8,
+        "op": "×",
+        "unknown": "b",
+        "options": [7, 8, 9],
+        "answer": 8,
+        "hints": [
+          "9 × 6 is 54. Count on by 9s from 54 until you reach 72.",
+          "How many 9s did you add to 54? Add that to 6."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap every number that is a factor of 18.",
+        "options": [{"numeral": 2}, {"numeral": 4}, {"numeral": 6}, {"numeral": 9}],
+        "answer": [0, 2, 3],
+        "hints": [
+          "Which numbers can you count by and land exactly on 18?",
+          "Try 4: 4, 8, 12, 16, 20. Does it land on 18?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number has a factor pair made of the same number twice?",
+        "options": [{"numeral": 24}, {"numeral": 36}, {"numeral": 40}],
+        "answer": 1,
+        "hints": [
+          "Think of a number times itself: 5 × 5, 6 × 6, 7 × 7. What does each make?",
+          "Is there a number that times itself makes 24? What about 40?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You made organized lists and found every factor pair.",
+        "offscreen": "Pick a number between 40 and 100. Make a T-chart of its factor pairs and show a grown-up where you stopped and why."
+      }
+    ]
+  }
+}

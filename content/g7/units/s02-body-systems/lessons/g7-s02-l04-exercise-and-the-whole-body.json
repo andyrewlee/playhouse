@@ -1,0 +1,129 @@
+{
+  "id": "g7-s02-l04",
+  "order": 4,
+  "title": "Exercise and the whole body",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-LS1-3"],
+  "objective": "Your child measures and graphs pulse and breathing before and after exercise. They use the data to argue that the heart and vessels, lungs, nerves, skin and muscles act together to supply muscle cells.",
+  "objectiveChild": "I can use my own data to argue that my body is a system made of smaller systems that work together.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A timer or clock that shows seconds",
+    "Space to jump or run on the spot, and water to drink",
+    "Graph paper or ruled paper and two colors of pencil",
+    "Coins (10 each and 20 for the middle) and 6 slips of paper"
+  ],
+  "vocabulary": [
+    { "word": "pulse", "meaning": "The beat you feel in a blood vessel each time the heart pumps." },
+    { "word": "circulatory system", "meaning": "The heart, blood vessels and blood, which carry things to and from every cell." },
+    { "word": "respiratory system", "meaning": "The lungs and airways, which take in oxygen and let out carbon dioxide." },
+    { "word": "nervous system", "meaning": "The brain, spinal cord and nerves, which carry signals and give orders." },
+    { "word": "recovery", "meaning": "The time in which the body goes back to its resting state after exercise." }
+  ],
+  "prerequisites": ["g7-s02-l02", "g7-s02-l03"],
+  "checks": [
+    {
+      "id": "g7-s02-l04-c1",
+      "prompt": "Say: 'You ran up the stairs. Tell me what your lungs, heart, nerves and skin each did for your leg muscles.'",
+      "lookFor": "Lungs took in more oxygen and let out carbon dioxide; the heart moved blood faster; nerves signaled the muscles and sped things up; the skin got rid of heat.",
+      "ifNotYet": "Run up the stairs together, then draw the web of arrows with 'muscle cell' in the middle. Label every arrow with what is passed on.",
+      "standards": ["MS-LS1-3"],
+      "milestone": "Argues with evidence that the body is a system of smaller systems."
+    },
+    {
+      "id": "g7-s02-l04-c2",
+      "prompt": "Show your child their graph. Say: 'What does this line prove about how your body works, and what doesn't it tell us?'",
+      "lookFor": "It shows that the heart responds to what muscles need and takes minutes to recover. It doesn't show what lungs, vessels or nerves did, or whether other people are the same.",
+      "ifNotYet": "Cover the graph and uncover one point at a time, asking 'What was the body busy with here? How do you know?'",
+      "standards": ["MS-LS1-3"],
+      "milestone": "Argues with evidence that the body is a system of smaller systems."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-s02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Exercise and the whole body",
+        "instructions_parent": "Put the graph and the web of arrows away. In 6, every arrow should have a label.",
+        "items": [
+          { "type": "problem", "text": "Name three body systems that change when you run, and say what each one does differently.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Why do muscle cells need more blood when you exercise? Name two things that the blood brings and one that it takes away.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Here is Sami's pulse in beats per minute. Graph it.", "visual": { "kind": "table", "rows": [["Rest", "Just after", "1 min", "2 min", "3 min", "4 min", "5 min"], ["76", "164", "128", "106", "94", "86", "80"]] }, "answer": "space", "space": 2.6 },
+          { "type": "problem", "text": "In which minute did Sami's pulse fall most? By how much?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "At rest a heart moves 5 liters a minute, and about one fifth goes to muscles. In hard exercise it moves 20 liters, and about four fifths goes to muscles. How many liters a minute do the muscles get each time? How many times as much is that?", "answer": "space", "space": 1.0 },
+          { "type": "problem", "text": "Draw a diagram with arrows to show how lungs, heart and a leg muscle depend on each other.", "answer": "space", "space": 2.0 },
+          { "type": "problem", "text": "Grace says, \"My heart beats faster because it gets tired too.\" What would you tell her?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A runner trains at sea level, then races high in the mountains, where each breath brings in less oxygen. Predict what will be different about the runner's breathing and pulse, and explain why more than one system has to change.", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "When you run, your whole body changes what it's doing. Who does what?", "show": [{ "text": "heart" }, { "text": "lungs" }, { "text": "nerves" }, { "text": "skin" }] },
+      {
+        "type": "place",
+        "say": "What does each one do for a hard-working muscle?",
+        "items": [{ "text": "lungs" }, { "text": "heart" }, { "text": "skin" }, { "text": "nerves" }],
+        "spots": [{ "text": "gets rid of heat" }, { "text": "take in oxygen" }, { "text": "carry orders" }, { "text": "pumps blood faster" }],
+        "answer": [1, 3, 0, 2],
+        "hints": ["Start with the one that sweats.", "Which one brings in air, and which one moves the blood that carries it?"]
+      },
+      {
+        "type": "choose",
+        "say": "Why does your heart beat faster when you run?",
+        "options": [
+          { "text": "Your heart is getting tired" },
+          { "text": "Muscle cells need more oxygen and sugar" },
+          { "text": "Your body has to make more blood" }
+        ],
+        "answer": 1,
+        "hints": ["What is the blood carrying?", "Cells that work harder need deliveries more often."]
+      },
+      {
+        "type": "choose",
+        "say": "You stop running. What does your pulse do?",
+        "options": [
+          { "text": "Falls quickly at first, then more slowly" },
+          { "text": "Goes back to normal at once" },
+          { "text": "Keeps going up for an hour" }
+        ],
+        "answer": 0,
+        "hints": ["Does your body still have work to do when you stop?", "Think of the line on the graph: steep, then gentle."]
+      },
+      {
+        "type": "choose",
+        "say": "In 15 seconds you count 21 beats. What is your pulse in beats per minute?",
+        "options": [{ "text": "21" }, { "text": "42" }, { "text": "84" }],
+        "answer": 2,
+        "hints": ["How many lots of 15 seconds are in a minute?", "4 lots of 21."]
+      },
+      {
+        "type": "choose",
+        "say": "Healthy young men stayed in bed for three weeks. What happened to the most blood their hearts could pump in one beat?",
+        "options": [
+          { "text": "It went up, because they were rested" },
+          { "text": "It went down, because the heart had less work to do" },
+          { "text": "Nothing, only their legs changed" }
+        ],
+        "answer": 1,
+        "hints": ["What do living cells do when they aren't asked to work much?", "Heart muscle gets weaker too when it has little to do."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence uses evidence to show that body systems work together?",
+        "options": [
+          { "text": "Exercise is good for you" },
+          { "text": "My legs hurt after I ran" },
+          { "text": "My breathing and my pulse both doubled while my leg muscles worked" }
+        ],
+        "answer": 2,
+        "hints": ["Which sentence has something you could measure?", "Which one is about more than one system?"]
+      },
+      { "type": "done", "say": "You can use your own heartbeat as evidence!", "offscreen": "Measure your pulse, then watch something exciting for a few minutes and measure it again. Which system sent the order?" }
+    ]
+  }
+}

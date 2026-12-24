@@ -1,0 +1,145 @@
+{
+  "id": "g4-m13-l03",
+  "order": 3,
+  "title": "Parallel and perpendicular lines",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.G.A.1", "MP7"],
+  "objective": "Your child learns that parallel lines run side by side, always the same distance apart, and never meet, and that perpendicular lines cross or meet at right angles. They draw both kinds with a ruler and an index card, and find parallel and perpendicular sides in letters, shapes and the world around them.",
+  "objectiveChild": "I can draw parallel and perpendicular lines and find them in shapes.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A roll of masking tape or painter's tape",
+    "A toy car or a small box",
+    "A ruler",
+    "An index card with square corners",
+    "Plain paper",
+    "A pencil",
+    "Colored pencils in two colors",
+    "A die"
+  ],
+  "vocabulary": [
+    {"word": "parallel lines", "meaning": "Lines that run side by side, always the same distance apart, and never meet."},
+    {"word": "perpendicular lines", "meaning": "Lines that meet or cross to make right angles."},
+    {"word": "intersect", "meaning": "To cross or meet at a point."}
+  ],
+  "prerequisites": ["g4-m13-l02"],
+  "checks": [
+    {
+      "id": "g4-m13-l03-c1",
+      "prompt": "Give your child paper, a ruler and an index card. Say: 'Draw two parallel lines. Then draw a line perpendicular to both of them. How do you know they are perpendicular?'",
+      "lookFor": "Two lines the same distance apart all along, and a third line crossing both with square corners, checked with the card at each crossing.",
+      "ifNotYet": "Trace the two long edges of the ruler for parallel lines. Then lay the card's edge along one line and trace its other edge to make a perpendicular one. Practice once a day for a week, then ask again.",
+      "standards": ["4.G.A.1"],
+      "milestone": "Draws both kinds and checks with the card without being reminded."
+    },
+    {
+      "id": "g4-m13-l03-c2",
+      "prompt": "Write the capital letters E, H, L, N and Z with a ruler. Say: 'Find a pair of parallel segments and a pair of perpendicular segments. Which letter has parallel segments but no perpendicular ones?'",
+      "lookFor": "Parallel segments in E, H, N or Z (for example the two tall sides of H), perpendicular segments in E, H or L, and N or Z as the letters with parallel segments and no perpendicular ones.",
+      "ifNotYet": "Color each pair in two colors, testing corners with the card. Use one new letter a day for a week, then ask again.",
+      "standards": ["4.G.A.1"],
+      "milestone": "Finds both kinds in three letters."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m13-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Parallel and perpendicular lines",
+        "instructions_parent": "Your child needs a ruler and an index card for checking square corners. They draw in the spaces and write the other answers in the boxes and on the lines.",
+        "items": [
+          {"type": "problem", "text": "Draw two parallel lines.", "answer": "space", "space": 0.8},
+          {"type": "problem", "text": "Draw two perpendicular lines and mark a right angle.", "answer": "space", "space": 0.9},
+          {"type": "choice", "text": "Are the lines on notebook paper parallel or perpendicular?", "choices": ["parallel", "perpendicular"]},
+          {"type": "problem", "text": "Name a capital letter with only perpendicular segments.", "answer": "box"},
+          {"type": "problem", "text": "Name a capital letter with parallel segments but no perpendicular segments.", "answer": "box"},
+          {"type": "problem", "text": "Dmitri's bedroom window has a square frame. How many pairs of parallel sides does the frame have?", "answer": "box", "visual": {"kind": "shapes", "shapes": ["square"], "size": 0.7}},
+          {"type": "problem", "text": "Hana's street crosses Main Street at a square corner. How many right angles are there where the two streets cross?", "answer": "box", "visual": {"kind": "shapes", "shapes": ["perpendicular"], "size": 0.8}},
+          {"type": "problem", "text": "Draw line AB. Draw a line through point C that is parallel to AB, and a line through point D that is perpendicular to AB.", "answer": "space", "space": 1.4},
+          {"type": "problem", "text": "A triangle has sides that go in three different directions. Can a triangle have parallel sides? Why or why not?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Dmitri draws the side of a flowerpot: a wide top, a narrower bottom parallel to it, and two slanted sides. Draw a shape with 4 sides that has exactly one pair of parallel sides.", "answer": "space", "space": 1.0}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Parallel lines never meet. They stay the same distance apart. Perpendicular lines meet at right angles.", "show": [{"text": "parallel: never meet"}, {"text": "perpendicular: meet at square corners"}]},
+      {
+        "type": "choose",
+        "say": "Two lines cross and make square corners. What are they?",
+        "options": [{"text": "parallel"}, {"text": "perpendicular"}, {"text": "neither"}],
+        "answer": 1,
+        "hints": [
+          "Do the lines meet? Then can they be parallel?",
+          "What kind of angle is a square corner? Which word means lines that meet at that angle?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The two rails of a long, straight train track never touch. What are they?",
+        "options": [{"text": "parallel"}, {"text": "perpendicular"}],
+        "answer": 0,
+        "hints": [
+          "Do the rails ever cross?",
+          "Which word means side by side and never meeting?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each pair of lines.",
+        "bins": [{"text": "Parallel"}, {"text": "Perpendicular"}, {"text": "Neither"}],
+        "items": [
+          {"text": "the lines on notebook paper", "bin": 0},
+          {"text": "the two long edges of a ruler", "bin": 0},
+          {"text": "the top edge and side edge of a door", "bin": 1},
+          {"text": "clock hands at 9:00", "bin": 1},
+          {"text": "clock hands at 2:00", "bin": 2},
+          {"text": "the two sides of the letter V", "bin": 2}
+        ],
+        "hints": [
+          "Do the two lines meet? If they never meet, they are parallel.",
+          "If they meet, test the corner. Is it a square corner?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In the capital letter H, how do the two tall sides go?",
+        "options": [{"text": "perpendicular"}, {"text": "neither"}, {"text": "parallel"}],
+        "answer": 2,
+        "hints": [
+          "Do the two tall sides ever touch each other?",
+          "Are they the same distance apart all the way up?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Can two lines be parallel and perpendicular at the same time?",
+        "options": [{"text": "No, parallel lines never meet"}, {"text": "Yes, if they are long"}],
+        "answer": 0,
+        "hints": [
+          "To be perpendicular, do two lines have to meet?",
+          "Can lines that never meet also cross at a square corner?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many pairs of parallel sides does a rectangle have?",
+        "options": [{"numeral": "1"}, {"numeral": "4"}, {"numeral": "2"}],
+        "answer": 2,
+        "hints": [
+          "Look at the top and bottom sides. Do they ever meet?",
+          "Now look at the left and right sides. Are they a pair too?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found parallel lines that never meet and perpendicular lines that meet at square corners.",
+        "offscreen": "Find parallel and perpendicular lines on a window, a bookshelf or a tiled floor, and test the corners with your index card."
+      }
+    ]
+  }
+}

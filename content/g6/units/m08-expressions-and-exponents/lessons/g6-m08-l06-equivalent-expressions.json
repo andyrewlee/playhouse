@@ -1,0 +1,155 @@
+{
+  "id": "g6-m08-l06",
+  "order": 6,
+  "title": "Equivalent expressions",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.EE.A.3", "6.EE.A.4", "MP3"],
+  "objective": "Your child uses the properties of operations to write equivalent expressions: the distributive property (3(2 + x) = 6 + 3x), factoring out a common factor (24x + 18y = 6(4x + 3y)) and combining like terms (y + y + y = 3y, 5a + 2 + 3a = 8a + 2). They decide whether two expressions are equivalent, meaning equal for every value of the variable, by testing values and by reasoning with the properties, and they know one value that gives different results is enough to show two expressions are not equivalent.",
+  "objectiveChild": "I can write equivalent expressions and prove whether two expressions are equivalent.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "8 small paper cups",
+    "About 30 dry beans",
+    "4 sandwich bags",
+    "Grid paper",
+    "Colored pencils in two colors",
+    "Index cards and a marker",
+    "A store flyer, takeout menu or receipt",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "equivalent expressions", "meaning": "Expressions that have the same value for every number you put in for the variable, such as y + y + y and 3y."},
+    {"word": "distributive property", "meaning": "Multiplying a sum is the same as multiplying each term and adding: 3(2 + x) = 3 × 2 + 3 × x = 6 + 3x."},
+    {"word": "like terms", "meaning": "Terms with the same variable part, such as 5a and 3a. They can be added into one term, 8a."},
+    {"word": "factor out", "meaning": "To use the distributive property backward, pulling a common factor out of each term: 24x + 18y = 6(4x + 3y)."},
+    {"word": "counterexample", "meaning": "One example that shows a statement is false. One value that gives two expressions different results shows they are not equivalent."}
+  ],
+  "prerequisites": ["g6-m08-l05", "g6-m08-l04"],
+  "checks": [
+    {
+      "id": "g6-m08-l06-c1",
+      "prompt": "Write 5(2n + 3). Say: 'Write an expression that is equivalent to this, without parentheses. Explain which property you used.'",
+      "lookFor": "10n + 15. Your child multiplies the 5 by both terms (the distributive property): 5 × 2n = 10n and 5 × 3 = 15.",
+      "ifNotYet": "Draw a rectangle 5 tall, split into a 2n part and a 3 part, and find the area of each part. Do one area drawing a day for a week, then ask again.",
+      "standards": ["6.EE.A.3"],
+      "milestone": "All checks right on one day, with a property or a test value named for each."
+    },
+    {
+      "id": "g6-m08-l06-c2",
+      "prompt": "Write 12a + 30. Say: 'Factor this using the greatest common factor of 12 and 30. Then check by multiplying back out.'",
+      "lookFor": "6(2a + 5). The greatest common factor of 12 and 30 is 6, and 6(2a + 5) = 12a + 30.",
+      "ifNotYet": "List the factors of 12 and of 30 and circle the biggest one they share. Then ask 'What times 6 gives 12a? What times 6 gives 30?' Factor one expression a day for a week, then ask again.",
+      "standards": ["6.EE.A.3"],
+      "milestone": "All checks right on one day, with a property or a test value named for each."
+    },
+    {
+      "id": "g6-m08-l06-c3",
+      "prompt": "Write 4(m + 1) and 4m + 1. Say: 'Are these equivalent? Prove it.'",
+      "lookFor": "Not equivalent. One counterexample is enough: when m = 1, 4(1 + 1) = 8 but 4(1) + 1 = 5. Your child may also say that 4(m + 1) = 4m + 4 by the distributive property, which is not 4m + 1.",
+      "ifNotYet": "Make a table with m = 0, 1, 2 and evaluate both expressions in each column. Ask 'Do they have to match for every value, or just some?' Test one pair each day for a week, then ask again.",
+      "standards": ["6.EE.A.4", "MP3"],
+      "milestone": "All checks right on one day, with a property or a test value named for each."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m08-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Equivalent expressions",
+        "instructions_parent": "Your child writes each equivalent expression in the box or on the lines. For problem 9 they test with n = 1 in the work space before explaining.",
+        "items": [
+          {"type": "problem", "text": "Lucía buys 5 movie combos, each with an x-dollar ticket and a $6 snack. The cost is 5(x + 6). Write it without parentheses.", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "Write 6(2a + 1) without parentheses.", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "Write 3(4 + 2y) without parentheses.", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "Arjun packs 10 bags of x marbles and 15 loose marbles into 5 equal gift sets. Write 10x + 15 as 5 times one gift set.", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "Factor 20x + 12y using the greatest common factor.", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "Kofi walks the dog for m minutes every day for 4 days. Write m + m + m + m as one term.", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "Combine like terms: 7b + 3 + 2b.", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "Write 2(x + 4) + 3x as simply as you can.", "answer": "box", "box_width": 1.6, "work": 0.5},
+          {"type": "problem", "text": "Two friends write the cost of 3 hot dogs at n dollars each, each with a $2 drink. One writes 3(n + 2) and one writes 3n + 2. Are they equivalent? Test with n = 1, then explain.", "answer": "lines", "lines": 2, "work": 0.6},
+          {"type": "problem", "text": "Are 5x + 3x and 8x equivalent? Explain with a property.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "3(2 + x) = 6 + 3x. The 3 multiplies each term inside the parentheses. That is the distributive property.", "show": [{"text": "3(2 + x)"}, {"text": "3 × 2 + 3 × x"}, {"text": "6 + 3x"}]},
+      {
+        "type": "choose",
+        "say": "Which expression is equivalent to 4(x + 5)?",
+        "options": [{"text": "4x + 20"}, {"text": "4x + 5"}, {"text": "x + 20"}],
+        "answer": 0,
+        "hints": [
+          "The 4 multiplies everything inside the parentheses. What is 4 times x?",
+          "Now multiply the 4 by the second term inside, the 5, too."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which expression is equivalent to 24x + 18y?",
+        "options": [{"text": "6(4x + 18y)"}, {"text": "42(x + y)"}, {"text": "6(4x + 3y)"}],
+        "answer": 2,
+        "hints": [
+          "Multiply each choice back out. Which one gives 24x and 18y?",
+          "6 is a factor of both 24 and 18. What times 6 gives 18?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which expression is equivalent to y + y + y?",
+        "options": [{"text": "y³"}, {"text": "3y"}, {"text": "3 + y"}],
+        "answer": 1,
+        "hints": [
+          "Is y + y + y adding y's or multiplying y's?",
+          "Try y = 2: 2 + 2 + 2. Which choice gives the same value when y is 2?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which expression is equivalent to 5a + 2 + 3a?",
+        "options": [{"text": "8a + 2"}, {"text": "10a"}, {"text": "8a² + 2"}],
+        "answer": 0,
+        "hints": [
+          "Which terms are like terms, with the same variable part?",
+          "5 a's and 3 more a's make how many a's? The 2 has no a, so it stays on its own."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort these expressions: which ones are equivalent to 2(x + 3)?",
+        "bins": [{"text": "Equivalent to 2(x + 3)"}, {"text": "Not equivalent"}],
+        "items": [
+          {"text": "2x + 6", "bin": 0},
+          {"text": "6 + 2x", "bin": 0},
+          {"text": "x + 3 + x + 3", "bin": 0},
+          {"text": "2(3 + x)", "bin": 0},
+          {"text": "2x + 3", "bin": 1},
+          {"text": "x + 6", "bin": 1}
+        ],
+        "hints": [
+          "Use the distributive property on 2(x + 3) first. What do you get?",
+          "Test each one with x = 1. 2(1 + 3) is 8. Which ones also give 8?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "x² and x have the same value when x = 0 and when x = 1. Are they equivalent?",
+        "options": [{"text": "Yes, because they matched twice."}, {"text": "Yes, because they use the same letter."}, {"text": "No. When x = 2, x² is 4 but x is 2."}],
+        "answer": 2,
+        "hints": [
+          "Equivalent means the same value for every number you put in. Try another value.",
+          "What is 2²? Is it the same as 2?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You wrote equivalent expressions with the properties and tested whether two expressions are always equal.",
+        "offscreen": "Write two expressions that look different but are equivalent, like 3(x + 2) and 3x + 6. Ask someone at home to test them with any number they like."
+      }
+    ]
+  }
+}

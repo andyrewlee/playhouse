@@ -1,0 +1,126 @@
+{
+  "id": "g7-m06",
+  "number": 6,
+  "title": "Equations and inequalities",
+  "theme": "Solve multi-step real problems with positive and negative numbers in any form, checking with estimates; write and solve equations of the form px + q = r and p(x + q) = r and compare algebraic and arithmetic solutions; and write, solve and graph inequalities of the form px + q > r or px + q < r, reversing the sign for a negative and explaining the solutions in the story.",
+  "lessons": ["g7-m06-l01", "g7-m06-l02", "g7-m06-l03", "g7-m06-l04", "g7-m06-l05", "g7-m06-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g7-m06-check-01",
+      "prompt": "Say: 'A $64 jacket is 30% off, and then 8% sales tax is added to the sale price. Estimate the final cost first, then find it exactly.'",
+      "lookFor": "An estimate such as 'about $45 plus about $3.60, so about $48'. Exact: 30% of $64 is $19.20, so the sale price is $44.80; 8% of $44.80 is $3.584, so the cost is $48.38 to the nearest cent. Your child explains the friendly forms used (30% as 3 × 10%).",
+      "ifNotYet": "Revisit g7-m06-l01. Do the discount and the tax as two separate steps, each with its own estimate, using 10% as the building block. Do one sale-and-tax problem a day for a week, then ask again.",
+      "standards": ["7.EE.B.3", "MP1"],
+      "lessons": ["g7-m06-l01"]
+    },
+    {
+      "id": "g7-m06-check-02",
+      "prompt": "Say: 'Solve −5x + 8 = −17. Then check your answer by substitution.'",
+      "lookFor": "x = 5. Subtracting 8 from both sides gives −5x = −25, and dividing by −5 gives 5. Check: −5 × 5 + 8 = −25 + 8 = −17.",
+      "ifNotYet": "Revisit g7-m06-l02. Cover −5x with a sticky note and ask 'What plus 8 is −17?' Then lift it: '−5 times what is −25?' Do one equation with a negative coefficient a day for a week.",
+      "standards": ["7.EE.B.4.a"],
+      "lessons": ["g7-m06-l02"]
+    },
+    {
+      "id": "g7-m06-check-03",
+      "prompt": "Say: 'Solve 2x − 9 > 3, graph the solutions on a number line, and test one value from your graph.'",
+      "lookFor": "x > 6, with an open circle at 6 and an arrow to the right. A test such as x = 10: 2 × 10 − 9 = 11, and 11 > 3 is true.",
+      "ifNotYet": "Revisit g7-m06-l05. Solve 2x − 9 = 3 first to find the edge (6), then test 5 and 7 in the inequality to see which side works. Do one inequality a day for a week.",
+      "standards": ["7.EE.B.4.b"],
+      "lessons": ["g7-m06-l05"]
+    },
+    {
+      "id": "g7-m06-check-04",
+      "prompt": "Say: 'A rectangle has a perimeter of 42 centimeters and a length of 12.5 centimeters. Write and solve an equation for its width. Then find the width with arithmetic only, and tell me what is the same.'",
+      "lookFor": "2(w + 12.5) = 42, so w + 12.5 = 21 and w = 8.5 cm. Arithmetic: 42 ÷ 2 = 21 and 21 − 12.5 = 8.5. Your child says both ways halve the perimeter and then take away the length.",
+      "ifNotYet": "Revisit g7-m06-l03. Draw the rectangle with all four sides labeled, and ask 'What do one length and one width add up to?' Do one perimeter problem a day for a week, then ask again.",
+      "standards": ["7.EE.B.4.a", "MP3"],
+      "lessons": ["g7-m06-l03"]
+    },
+    {
+      "id": "g7-m06-check-05",
+      "prompt": "Say: 'A shelf 15 3/4 inches long is hung in the center of a wall 36 inches wide. Estimate how far it is from each edge, then find the exact distance.'",
+      "lookFor": "An estimate such as (36 − 16) ÷ 2 = 10 inches. Exact: 36 − 15 3/4 = 20 1/4, and half of that is 10 1/8 inches (10.125). Your child checks that 10 1/8 + 15 3/4 + 10 1/8 = 36.",
+      "ifNotYet": "Revisit g7-m06-l01. Draw the wall as a strip with the shelf in the middle and label the parts. Ask 'How much is left for both gaps?' before halving. Do one centering problem a day for a week.",
+      "standards": ["7.EE.B.3"],
+      "lessons": ["g7-m06-l01"]
+    },
+    {
+      "id": "g7-m06-check-06",
+      "prompt": "Say: 'A salesperson is paid $45 a week plus $4 for each sale. How many sales are needed to earn at least $100 in a week? Write and solve an inequality and explain what it means.'",
+      "lookFor": "Let s be the number of sales. 4s + 45 ≥ 100, so 4s ≥ 55 and s ≥ 13.75. Sales are whole numbers, so at least 14 sales. Check: 13 sales earn $97 and 14 sales earn $101.",
+      "ifNotYet": "Revisit g7-m06-l06. Make a table of earnings for 12, 13, 14 and 15 sales first, then write the inequality and compare. Do one 'at least' story a day for a week.",
+      "standards": ["7.EE.B.4.b", "MP2"],
+      "lessons": ["g7-m06-l06"]
+    },
+    {
+      "id": "g7-m06-check-07",
+      "prompt": "Say: 'A gym charges a $20 sign-up fee plus $15.50 a month. Ray has paid $175 in all. Define a variable, write an equation and solve it. Then solve it with arithmetic and compare.'",
+      "lookFor": "Let m be the number of months. 15.5m + 20 = 175, so 15.5m = 155 and m = 10 months. Arithmetic: 175 − 20 = 155 and 155 ÷ 15.50 = 10. Your child says both ways take away the fee and then divide by the monthly price.",
+      "ifNotYet": "Revisit g7-m06-l04. Start with 'Let ___ be the number of ___,' and make a table for 1, 2 and 3 months before writing the equation. Do one fee-plus-rate story a day for a week.",
+      "standards": ["7.EE.B.4.a", "MP4"],
+      "lessons": ["g7-m06-l04"]
+    },
+    {
+      "id": "g7-m06-check-08",
+      "prompt": "Say: 'The temperature was −4.5 °F at 6 a.m. and rose at a steady rate to 12 °F at noon. Estimate the change each hour, then write and solve an equation to find it exactly.'",
+      "lookFor": "An estimate such as 'it rose about 16 or 17 degrees in 6 hours, a bit less than 3 an hour'. Exact: 6r − 4.5 = 12, so 6r = 16.5 and r = 2.75 °F per hour. The change is positive because it got warmer.",
+      "ifNotYet": "Revisit g7-m06-l04. Mark −4.5 and 12 on a vertical number line and count the whole change first, then split it into 6 equal hours. Do one temperature or depth story a day for a week.",
+      "standards": ["7.EE.B.3", "7.EE.B.4.a"],
+      "lessons": ["g7-m06-l04"]
+    },
+    {
+      "id": "g7-m06-check-09",
+      "prompt": "Say: 'Solve −3y + 4 < 19. Test a value to check your answer, and explain why the sign changed.'",
+      "lookFor": "−3y < 15, and dividing by −3 reverses the sign: y > −5. A test such as y = 0: 4 < 19 is true, and 0 is greater than −5. Your child explains that dividing by a negative flips the order of numbers, as 2 < 5 but −2 > −5.",
+      "ifNotYet": "Revisit g7-m06-l05. Before dividing, test y = 0 and y = −10 in the original to see which way the solutions go. Do one inequality with a negative coefficient a day for a week.",
+      "standards": ["7.EE.B.4.b", "MP6"],
+      "lessons": ["g7-m06-l05"]
+    },
+    {
+      "id": "g7-m06-check-10",
+      "prompt": "Say: 'Solve (3/4)n − 2 = 7. Show it with a tape diagram or with equations.'",
+      "lookFor": "n = 12. Adding 2 gives (3/4)n = 9, so each fourth is 3 and the whole is 12. Check: 3/4 of 12 is 9, and 9 − 2 = 7.",
+      "ifNotYet": "Revisit g7-m06-l02. Do the first step alone ('What minus 2 is 7?'), then draw a bar in 4 equal parts with 3 parts labeled 9. Do one fraction equation a day for a week.",
+      "standards": ["7.EE.B.4.a"],
+      "lessons": ["g7-m06-l02"]
+    },
+    {
+      "id": "g7-m06-check-11",
+      "prompt": "Say: 'You have $30 and buy a $7.25 sandwich. Drinks cost $1.75 each. What is the greatest number of drinks you can buy? Estimate first and check the edge.'",
+      "lookFor": "An estimate such as 'about $23 left at about $2 each, so about 11 to 13'. 1.75d + 7.25 ≤ 30, so 1.75d ≤ 22.75 and d ≤ 13. At most 13 drinks: 13 drinks and the sandwich cost exactly $30, which is allowed, and 14 would cost $31.75.",
+      "ifNotYet": "Revisit g7-m06-l06 and g7-m06-l01. Find the money left after the sandwich first, then ask 'How many $1.75 drinks fit in that?' and check the whole numbers at the edge. Do one budget story a day for a week.",
+      "standards": ["7.EE.B.3", "7.EE.B.4.b"],
+      "lessons": ["g7-m06-l06"]
+    },
+    {
+      "id": "g7-m06-check-12",
+      "prompt": "Say: 'A freezer at 5 °C cools 1.5 °C each hour. After how long is it colder than −7 °C? Write and solve an inequality, graph it, and say what the graph means.'",
+      "lookFor": "5 − 1.5h < −7, so −1.5h < −12 and h > 8, reversing the sign. Open circle at 8 and an arrow to the right: any time after 8 hours, including times between whole hours. At exactly 8 hours it is −7 °C, not colder.",
+      "ifNotYet": "Revisit g7-m06-l06. Make a table of the temperature after 6, 7, 8 and 9 hours first, then solve and compare. Remind your child to reverse the sign when dividing by −1.5.",
+      "standards": ["7.EE.B.4.b"],
+      "lessons": ["g7-m06-l06"]
+    },
+    {
+      "id": "g7-m06-check-m1",
+      "prompt": "Say: 'Solve −2(x + 1.5) = 9. Then solve and graph −2x − 3 > 9. How is the answer to the equation related to your graph?'",
+      "lookFor": "Equation: x + 1.5 = −4.5, so x = −6. Inequality: −2x > 12, and dividing by −2 reverses the sign, so x < −6: an open circle at −6 and an arrow to the left. Your child notices that −2(x + 1.5) is the same as −2x − 3, so the equation's solution is the edge of the inequality's graph.",
+      "ifNotYet": "Revisit g7-m06-l03 and g7-m06-l05. For a week, solve one equation a day, then turn its equal sign into > or < and solve again, marking the equation's answer as the edge on a number line. Then try the item again.",
+      "standards": ["7.EE.B.4.a", "7.EE.B.4.b", "MP7"],
+      "lessons": ["g7-m06-l03", "g7-m06-l05"]
+    },
+    {
+      "id": "g7-m06-check-m2",
+      "prompt": "Say: 'A school club has $85.50 and earns $12.75 at each bake sale. After how many bake sales will it have exactly $200.25? How many bake sales does it need to have at least $250? Estimate, then write and solve an equation and an inequality.'",
+      "lookFor": "Equation: 12.75b + 85.5 = 200.25, so 12.75b = 114.75 and b = 9 bake sales. Inequality: 12.75b + 85.5 ≥ 250, so 12.75b ≥ 164.5 and b ≥ 12.9 (about), so at least 13 bake sales. Check: 12 sales give $238.50 and 13 give $251.25. Does your child estimate (about $165 more at about $13 each) and round up for the goal?",
+      "ifNotYet": "Revisit g7-m06-l04 and g7-m06-l06. For a week, take one story a day and ask two questions about it: an 'exactly' question (an equation) and an 'at least' or 'at most' question (an inequality). Then try the item again.",
+      "standards": ["7.EE.B.3", "7.EE.B.4.a", "7.EE.B.4.b"],
+      "lessons": ["g7-m06-l04", "g7-m06-l06"]
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "id": "k3-f02-l04",
+  "order": 4,
+  "title": "Onset and rime: c-at",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 5,
+  "standards": ["RF.K.2.c"],
+  "objective": "Your child blends a spoken first sound (onset) and ending (rime) into a word: /k/ + 'at' makes cat. They also split a one-syllable word into its first sound and its ending: 'sun' becomes /s/ ... 'un'. This is oral work; no reading yet.",
+  "objectiveChild": "I can put a first sound and an ending together to make a word, and split a word into its first sound and ending.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Picture cards (rhyme families)",
+    "A stuffed animal to be Slow Snail, who talks in two parts",
+    "A pillowcase or big sock with a cup, a sock and a toy car hidden inside",
+    "Paper and a marker",
+    "8 small household things for Snail Says",
+    "A sock puppet or stuffed animal for each player"
+  ],
+  "manipulatives": ["k3-pr-picture-cards"],
+  "vocabulary": [
+    {
+      "word": "first sound",
+      "meaning": "The sound at the very start of a word. Cat starts with /k/."
+    },
+    {
+      "word": "ending",
+      "meaning": "The rest of the word after the first sound. The ending of cat is -at."
+    },
+    {"word": "blend", "meaning": "Push sounds together to make a word."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f02-l04-c1",
+      "prompt": "'/m/ ... op. What word?'",
+      "lookFor": "mop",
+      "ifNotYet": "Needs more time: blending is the must-have skill. If your child blends 2 or fewer, add 3 minutes of 'Snail says' every day with -at words only and pictures to choose from, and recheck in a few days before lesson 6. Splitting may lag behind blending; that's fine as long as they are improving.",
+      "standards": ["RF.K.2.c"],
+      "milestone": "4 of 5 correct, including all three blends."
+    },
+    {
+      "id": "k3-f02-l04-c2",
+      "prompt": "'/p/ ... ig. What word?'",
+      "lookFor": "pig",
+      "ifNotYet": "Needs more time: blending is the must-have skill. If your child blends 2 or fewer, add 3 minutes of 'Snail says' every day with -at words only and pictures to choose from, and recheck in a few days before lesson 6. Splitting may lag behind blending; that's fine as long as they are improving.",
+      "standards": ["RF.K.2.c"],
+      "milestone": "4 of 5 correct, including all three blends."
+    },
+    {
+      "id": "k3-f02-l04-c3",
+      "prompt": "'/h/ ... en. What word?'",
+      "lookFor": "hen",
+      "ifNotYet": "Needs more time: blending is the must-have skill. If your child blends 2 or fewer, add 3 minutes of 'Snail says' every day with -at words only and pictures to choose from, and recheck in a few days before lesson 6. Splitting may lag behind blending; that's fine as long as they are improving.",
+      "standards": ["RF.K.2.c"],
+      "milestone": "4 of 5 correct, including all three blends."
+    },
+    {
+      "id": "k3-f02-l04-c4",
+      "prompt": "'Say cat in two parts.'",
+      "lookFor": "/k/ ... at",
+      "ifNotYet": "Needs more time: blending is the must-have skill. If your child blends 2 or fewer, add 3 minutes of 'Snail says' every day with -at words only and pictures to choose from, and recheck in a few days before lesson 6. Splitting may lag behind blending; that's fine as long as they are improving.",
+      "standards": ["RF.K.2.c"],
+      "milestone": "4 of 5 correct, including all three blends."
+    },
+    {
+      "id": "k3-f02-l04-c5",
+      "prompt": "'Say sun in two parts.'",
+      "lookFor": "/s/ ... un",
+      "ifNotYet": "Needs more time: blending is the must-have skill. If your child blends 2 or fewer, add 3 minutes of 'Snail says' every day with -at words only and pictures to choose from, and recheck in a few days before lesson 6. Splitting may lag behind blending; that's fine as long as they are improving.",
+      "standards": ["RF.K.2.c"],
+      "milestone": "4 of 5 correct, including all three blends."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Snail Talk",
+        "instructions_parent": "Name all the pictures with your child's first. For each row, read the two parts like Slow Snail (with a one-second pause), for example '/b/ ... at'. They blend the parts and circle the picture. For the cut and sort, they say each picture's name in two parts and glue it under -at or -og (read the headings to them).",
+        "items": [
+          {
+            "type": "circle-picture",
+            "prompt": "Listen: /b/ ... at. Circle the picture.",
+            "pictures": ["bat", "ball", "bus"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Listen: /s/ ... ock. Circle the picture.",
+            "pictures": ["sun", "sock", "snake"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Listen: /m/ ... ap. Circle the picture.",
+            "pictures": ["mop", "moon", "map"]
+          },
+          {
+            "type": "cut-sort",
+            "prompt": "Cut out the pictures. Glue each one under its ending.",
+            "categories": ["-at", "-og"],
+            "cards": [
+              {"picture": "cat"},
+              {"picture": "dog"},
+              {"picture": "hat"},
+              {"picture": "log"},
+              {"picture": "rat"},
+              {"picture": "frog"}
+            ]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw something that ends with -at. Say it in two parts.",
+            "lines": 0
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-picture-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Listen to the word. Tap the picture that rhymes with it. boat Which one rhymes with boat?",
+        "options": [{"picture": "goat"}, {"picture": "cake"}, {"picture": "ball"}],
+        "answer": 0,
+        "hints": [
+          "Say boat. Now say each picture name. Which one sounds like boat at the end?",
+          "Listen to the end of boat: -oat. Which picture ends with -oat too?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "bee Which one rhymes with bee?",
+        "options": [{"picture": "cup"}, {"picture": "fox"}, {"picture": "tree"}],
+        "answer": 2,
+        "hints": [
+          "Say bee. Now say each picture name. Which one sounds like bee at the end?",
+          "Listen to the end of bee: -ee. Which picture ends with -ee too?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to the ending. Which picture has that ending? Which one ends with -at? Tap the picture that ends with -at.",
+        "options": [{"picture": "rat"}, {"picture": "rock"}, {"picture": "rug"}],
+        "answer": 0,
+        "hints": [
+          "Say each picture name. What sound do you hear at the end?",
+          "Which one sounds like -at at the end?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one ends with -og? Tap the picture that ends with -og.",
+        "options": [{"picture": "pig"}, {"picture": "log"}, {"picture": "leg"}],
+        "answer": 1,
+        "hints": [
+          "Say each picture name. What sound do you hear at the end?",
+          "Which one sounds like -og at the end?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one ends with -en? Tap the picture that ends with -en.",
+        "options": [{"picture": "hen"}, {"picture": "hat"}, {"picture": "sun"}],
+        "answer": 0,
+        "hints": [
+          "Say each picture name. What sound do you hear at the end?",
+          "Which one sounds like -en at the end?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one ends with -ug? Tap the picture that ends with -ug.",
+        "options": [{"picture": "bag"}, {"picture": "bug"}, {"picture": "bed"}],
+        "answer": 1,
+        "hints": [
+          "Say each picture name. What sound do you hear at the end?",
+          "Which one sounds like -ug at the end?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to the two parts. Push them together. Tap the picture. /k/ ... at What word is it?",
+        "options": [{"picture": "cat"}, {"picture": "hat"}, {"picture": "cup"}],
+        "answer": 0,
+        "phoneme": "k",
+        "hints": [
+          "Say the parts again, closer together. What do you hear?",
+          "Now say them fast, with no stops. Which picture is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/h/ ... at What word is it?",
+        "options": [{"picture": "bat"}, {"picture": "hat"}, {"picture": "hen"}],
+        "answer": 1,
+        "phoneme": "h",
+        "hints": [
+          "Say the parts again, closer together. What do you hear?",
+          "Now say them fast, with no stops. Which picture is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/d/ ... og What word is it?",
+        "options": [{"picture": "dog"}, {"picture": "log"}, {"picture": "duck"}],
+        "answer": 0,
+        "phoneme": "d",
+        "hints": [
+          "Say the parts again, closer together. What do you hear?",
+          "Now say them fast, with no stops. Which picture is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/s/ ... un What word is it?",
+        "options": [{"picture": "sock"}, {"picture": "bus"}, {"picture": "sun"}],
+        "answer": 2,
+        "phoneme": "s",
+        "hints": [
+          "Say the parts again, closer together. What do you hear?",
+          "Now say them fast, with no stops. Which picture is it?"
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Talk like Slow Snail. Say the first sound, then the ending. Say 'cat' in two parts."
+      },
+      {"type": "say-aloud", "say": "Say 'sun' in two parts."},
+      {"type": "say-aloud", "say": "Say 'mop' in two parts."},
+      {"type": "say-aloud", "say": "Say 'pig' in two parts."},
+      {
+        "type": "choose",
+        "say": "Quick check: push the two parts together. Tap the picture. /f/ ... ish What word is it?",
+        "options": [{"picture": "fox"}, {"picture": "fish"}, {"picture": "dish"}],
+        "answer": 1,
+        "phoneme": "f",
+        "hints": [
+          "Say the parts again, closer together. What do you hear?",
+          "Now say them fast, with no stops. Which picture is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/b/ ... ed What word is it?",
+        "options": [{"picture": "bed"}, {"picture": "red"}, {"picture": "bell"}],
+        "answer": 0,
+        "phoneme": "b",
+        "hints": [
+          "Say the parts again, closer together. What do you hear?",
+          "Now say them fast, with no stops. Which picture is it?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Car crash words: One car is the first sound, the other is the ending. Drive them slowly toward each other while you say the parts. When they crash, your child shouts the word."
+      }
+    ]
+  }
+}

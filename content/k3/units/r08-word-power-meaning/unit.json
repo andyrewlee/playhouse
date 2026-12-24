@@ -1,0 +1,163 @@
+{
+  "id": "k3-r08",
+  "number": 28,
+  "title": "Word Power: Meaning",
+  "theme": "Reading, Writing, Speaking and Language",
+  "weeks": [28, 29, 30, 31],
+  "lessons": ["k3-r08-l01", "k3-r08-l02", "k3-r08-l03", "k3-r08-l04", "k3-r08-l05"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "k3-r08-check-01",
+      "prompt": "Mix picture cards: apple, banana, dog, cow, shirt, dress. 'Sort them into groups. What is each group called?'",
+      "lookFor": "Food, animals, clothes.",
+      "ifNotYet": "Revisit k3-r08-l01. Play: Category sort (k3-pr-sorting-mats, k3-pr-word-meaning-cards): foods, animals, clothes; name each group. Odd one out: 'apple, pear, shoe, banana: which doesn't belong?' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.5.a"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r08-l01"]
+    },
+    {
+      "id": "k3-r08-check-03",
+      "prompt": "'Tell me the opposite: hot... big... up... open...'",
+      "lookFor": "Cold, little/small, down, close/shut.",
+      "ifNotYet": "Revisit k3-r08-l02. Play: Opposites charades: act out big/little, fast/slow, push/pull; your child says the opposite. Opposite cards (k3-pr-word-meaning-cards) memory match. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.5.b"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r08-l02"]
+    },
+    {
+      "id": "k3-r08-check-05",
+      "prompt": "'Find something in this room that is soft. Now something shiny.'",
+      "lookFor": "Any real soft and shiny objects.",
+      "ifNotYet": "Revisit k3-r08-l03. Play: Word hunt at home or outside: find something soft, loud, shiny, bumpy. 'Where do we see the word ___ in real life?' at the store or park. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.5.c"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r08-l03"]
+    },
+    {
+      "id": "k3-r08-check-07",
+      "prompt": "'Remember a word we learned from a book, like enormous or brave? Use one in a sentence about something here.'",
+      "lookFor": "A sentence using a book word correctly.",
+      "ifNotYet": "Revisit k3-r08-l03, k3-r08-l05. Play: Word of the day from a book: use it three times during the day together. Praise when your child uses a new book word in their own talk. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.6"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r08-l03", "k3-r08-l05"]
+    },
+    {
+      "id": "k3-r08-check-09",
+      "prompt": "'Show me walk. Now march. Now tiptoe. Now stomp.'",
+      "lookFor": "Four clearly different movements.",
+      "ifNotYet": "Revisit k3-r08-l04. Play: Movement game: walk, march, tiptoe, stomp, strut, prance across the room; talk about how they differ. Shades cards (k3-pr-word-meaning-cards): act one out, you guess. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.5.d"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r08-l04"]
+    },
+    {
+      "id": "k3-r08-check-11",
+      "prompt": "'A dog can bark. What else is bark?'",
+      "lookFor": "The outside of a tree.",
+      "ifNotYet": "Revisit k3-r08-l05, k3-r02-l04. Play: Double-meaning words: duck, bat, bark, ring; act out or draw both meanings (k3-pr-word-meaning-cards). Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.4.a"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r08-l05"]
+    },
+    {
+      "id": "k3-r08-check-13",
+      "prompt": "'If happy means glad, what does unhappy mean? What does untie mean?'",
+      "lookFor": "Not happy (sad); to undo a tie.",
+      "ifNotYet": "Revisit k3-r08-l05, k3-f10-l05, k3-r07-l02. Play: Word part play: happy/unhappy, tie/untie, do/redo, help/helpful, fear/fearless; 'What does the part change?' -s and -ed listening: 'Is it one or more? Now or yesterday?' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.4.b"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r08-l05"]
+    },
+    {
+      "id": "k3-r08-check-02",
+      "prompt": "'Which one doesn't belong: apple, banana, shoe, grapes? Why?'",
+      "lookFor": "Shoe; it's not a food.",
+      "ifNotYet": "Revisit k3-r08-l01. Play: Category sort (k3-pr-sorting-mats, k3-pr-word-meaning-cards): foods, animals, clothes; name each group. Odd one out: 'apple, pear, shoe, banana: which doesn't belong?' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.5.a"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r08-l01"]
+    },
+    {
+      "id": "k3-r08-check-04",
+      "prompt": "'Show me push. Now show me the opposite. Show me laugh, now the opposite.'",
+      "lookFor": "Pull; cry.",
+      "ifNotYet": "Revisit k3-r08-l02. Play: Opposites charades: act out big/little, fast/slow, push/pull; your child says the opposite. Opposite cards (k3-pr-word-meaning-cards) memory match. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.5.b"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r08-l02"]
+    },
+    {
+      "id": "k3-r08-check-06",
+      "prompt": "'Where is a place that is noisy? Where is a place that is quiet?'",
+      "lookFor": "Any sensible places (a playground; a library).",
+      "ifNotYet": "Revisit k3-r08-l03. Play: Word hunt at home or outside: find something soft, loud, shiny, bumpy. 'Where do we see the word ___ in real life?' at the store or park. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.5.c"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r08-l03"]
+    },
+    {
+      "id": "k3-r08-check-10",
+      "prompt": "'Which is quieter, tiptoe or stomp? Show me nibble, then gobble. Which is faster?'",
+      "lookFor": "Tiptoe; gobble is faster.",
+      "ifNotYet": "Revisit k3-r08-l04. Play: Movement game: walk, march, tiptoe, stomp, strut, prance across the room; talk about how they differ. Shades cards (k3-pr-word-meaning-cards): act one out, you guess. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.5.d"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r08-l04"]
+    },
+    {
+      "id": "k3-r08-check-12",
+      "prompt": "'A ring goes on your finger. What else can ring do? Use it in a sentence.'",
+      "lookFor": "A phone or bell can ring ('The phone rings').",
+      "ifNotYet": "Revisit k3-r08-l05, k3-r02-l04. Play: Double-meaning words: duck, bat, bark, ring; act out or draw both meanings (k3-pr-word-meaning-cards). Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.4.a"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r08-l05"]
+    },
+    {
+      "id": "k3-r08-check-14",
+      "prompt": "'What does redo mean? What does helpful mean?'",
+      "lookFor": "Do it again; full of help, helps a lot.",
+      "ifNotYet": "Revisit k3-r08-l05, k3-f10-l05, k3-r07-l02. Play: Word part play: happy/unhappy, tie/untie, do/redo, help/helpful, fear/fearless; 'What does the part change?' -s and -ed listening: 'Is it one or more? Now or yesterday?' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.4.b"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r08-l05"]
+    },
+    {
+      "id": "k3-r08-check-08",
+      "prompt": "Through the check, listen for a new word your child uses on their own (from books or talks).",
+      "lookFor": "Uses at least one 'book word' naturally.",
+      "ifNotYet": "Revisit k3-r08-l03, k3-r08-l05. Play: Word of the day from a book: use it three times during the day together. Praise when your child uses a new book word in their own talk. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.6"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r08-l03", "k3-r08-l05"]
+    },
+    {
+      "id": "k3-r08-check-m1",
+      "prompt": "'Name three animals. Now tell me the opposite of fast. Which of your animals is fast, and which is slow?'",
+      "lookFor": "Three animals; slow; one fast and one slow animal from your child's list. do they stay inside the animal group?",
+      "ifNotYet": "Revisit k3-r08-l01, k3-r08-l02. Play: Category opposites: name a group (animals, foods, toys) and sort the things in it by an opposite pair. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["L.K.5.a", "L.K.5.b"],
+      "lessons": ["k3-r08-l01", "k3-r08-l02"]
+    },
+    {
+      "id": "k3-r08-check-m2",
+      "prompt": "'Find something soft in this room. Show me how you would pat it, then how you would squeeze it. Which is gentler?'",
+      "lookFor": "A soft thing; a pat and a squeeze; pat is gentler. Do your child's actions show the difference clearly?",
+      "ifNotYet": "Revisit k3-r08-l03, k3-r08-l04. Play: Shades at home: act out pairs like pat and squeeze or sip and gulp with real things around the house. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["L.K.5.d", "L.K.5.c"],
+      "lessons": ["k3-r08-l03", "k3-r08-l04"]
+    }
+  ],
+  "manipulativePdfs": [
+    "printables/pdf/k3-pr-word-meaning-cards.pdf",
+    "printables/pdf/k3-pr-sorting-mats.pdf",
+    "printables/pdf/k3-pr-writing-paper.pdf",
+    "printables/pdf/k3-pr-letter-tiles.pdf"
+  ]
+}

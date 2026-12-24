@@ -1,0 +1,305 @@
+/**
+ * The school day and the school record, for a family's agent: what the app's Today, Year and School
+ * records pages show, worked out with the same plan (`@playhouse/curriculum` school.ts). Pure functions
+ * over the course's outline and what is kept of a kid.
+ */
+import {
+	childOf,
+	cleanLog,
+	doneKeys,
+	entryName,
+	hoursOf,
+	ideaWeek,
+	isDay,
+	mergeLogs,
+	MOST_MINUTES,
+	minutesOf,
+	schoolDayOf,
+	schoolWeekOf,
+	schoolYearOf,
+	stepName,
+	SUBJECTS_APART,
+	subjectLevelsOf,
+	SUBJECT_IDS,
+	SUBJECT_NAMES,
+	ticked,
+	weekReached,
+	wordDay,
+	wordKey,
+	bookKey,
+	mixKey,
+	readingWeeks,
+	weekAfter,
+	YEAR_WEEKS,
+	type Block,
+	type Book,
+	type Child,
+	type Course,
+	type CourseLevel,
+	type LevelId,
+	type LogEntry,
+	type Step,
+	type SubjectApart,
+	type SubjectId,
+	type Together,
+} from "@playhouse/curriculum"
+import { NotSaved } from "./session"
+
+/** A kid as the plan needs them: their level, and what the app keeps of them (`settings`, `log` and so on). */
+export interface SchoolKid {
+	readonly name: string
+	readonly level: LevelId
+	readonly state: Readonly<Record<string, unknown>>
+}
+
+const askedDay = (day: string | undefined, now: Date): string => {
+	const given = day ?? now.toISOString().slice(0, 10)
+	if (!isDay(given)) throw new NotSaved(`"${String(given)}" isn't a date. Write it as 2026-09-08.`)
+	return given
+}
+
+/** The outline of each subject's own grade, where the family chose another than the kid's. */
+const apartOf = (course: Course, kid: SchoolKid): Child["apart"] => {
+	const settings = kid.state["settings"] as { setup?: { subjects?: unknown } } | undefined
+	const out: { -readonly [S in SubjectApart]?: CourseLevel } = {}
+	const chosen = subjectLevelsOf(kid.level, settings?.setup?.subjects)
+	for (const s of SUBJECTS_APART) {
+		const level = course.levels.find((l) => l.id === chosen[s])
+		if (level) out[s] = level
+	}
+	return out
+}
+
+const read = (course: Course, kid: SchoolKid) => {
+	const level = course.levels.find((l) => l.id === kid.level)
+	if (!level) throw new NotSaved(`There is no level ${kid.level}.`)
+	const units = new Map(course.levels.flatMap((l) => l.units.map((u) => [u.id, u] as const)))
+	const lessons = new Map(
+		course.levels.flatMap((l) => l.units.flatMap((u) => u.lessons.map((x) => [x.id, x] as const))),
+	)
+	const log = cleanLog(kid.state["log"])
+	return {
+		level,
+		units,
+		lessons,
+		log,
+		child: { ...childOf(kid.level, { ...kid.state, log }), apart: apartOf(course, kid) },
+		nameOf: (s: Step) => stepName(s, lessons.get(s.lessonId ?? ""), units.get(s.unitId)),
+		strandOf: (id: string) => lessons.get(id)?.strand ?? units.get(id)?.lessons[0]?.strand,
+	}
+}
+
+/** The grades a kid does English and math in: their words and books, and their math mix. */
+export const weeklyLevelsOf = (kid: SchoolKid): { english: LevelId; math: LevelId } => {
+	const settings = kid.state["settings"] as { setup?: { subjects?: unknown } } | undefined
+	const { english = kid.level, math = kid.level } = subjectLevelsOf(
+		kid.level,
+		settings?.setup?.subjects,
+	)
+	return { english, math }
+}
+
+/** Today's list, the week, how far the year has got, and what the parent reads tonight. */
+export function planFor(
+	course: Course,
+	kid: SchoolKid,
+	appUrl: string,
+	now: Date,
+	day?: string,
+	together?: Together,
+): object {
+	const today = askedDay(day, now)
+	const { level, units, child, nameOf } = read(course, kid)
+	const school = schoolDayOf(level, child, today)
+	const step = (s: Step) => ({
+		key: s.key,
+		what: nameOf(s),
+		subject: s.track,
+		...(s.lessonId ? { lesson: s.lessonId } : { unit: s.unitId }),
+	})
+	const line = (b: Block) => ({
+		...(b.kind === "step"
+			? step(b.step)
+			: { key: b.key, what: b.kind === "practice" ? b.practice.title : b.habit.title }),
+		minutes: minutesOf(b),
+		done: b.done,
+	})
+	const done = doneKeys(school.tracks, ticked(child.log), child.touchedBefore(today))
+	const weekly = weeklyLevelsOf(kid)
+	return {
+		kid: kid.name,
+		level: level.name,
+		day: today,
+		...(school.plan.weekend ? { note: "It's the weekend: this is Monday's list." } : {}),
+		today: school.plan.blocks.map(line),
+		minutes: school.plan.minutes,
+		week: schoolWeekOf(level, child, today).map((d) => ({
+			day: d.day,
+			done: d.done.map(nameOf),
+			planned: d.planned.map(nameOf),
+		})),
+		ifThereIsTime: school.more.map(step),
+		parentReadsTonight: school.tonight.map((id) => ({
+			unit: id,
+			title: units.get(id)?.title ?? id,
+			link: `${appUrl}/#/unit/${encodeURIComponent(id)}`,
+		})),
+		year: school.tracks.map((t) => ({
+			subject: t.name,
+			week: weekReached(t, done),
+			of: YEAR_WEEKS,
+			stepsDone: t.steps.filter((s) => done.has(s.key)).length,
+			steps: t.steps.length,
+		})),
+		...(together
+			? besideLessons(together, ideaWeek(school.tracks, done), {
+					words: daysOf(wordKey(weekly.english), child.log, today),
+					mix: daysOf(mixKey(weekly.math), child.log, today),
+					book: daysOf(bookKey(weekly.english), child.log, today),
+				})
+			: {}),
+		link: `${appUrl}/#/today`,
+	}
+}
+
+/** Days a habit was done before today, as the app's pages count them. */
+const daysOf = (key: string, log: ReadonlyArray<LogEntry>, today: string): number =>
+	new Set(log.filter((e) => e.key === key && e.day < today).map((e) => e.day)).size
+
+/** This week's art, music and moving, its word work, math mix and book talk, and the books that fit the level. */
+const besideLessons = (
+	{ weeks, books, words, mix, reading }: Together,
+	week: number,
+	days: { readonly words: number; readonly mix: number; readonly book: number },
+): object => {
+	const at = words && words.length > 0 ? wordDay(days.words, words.length) : undefined
+	const mixWeek = weekAfter(days.mix, mix?.length ?? 0)
+	const all = readingWeeks(reading ?? [])
+	const bookWeek = weekAfter(days.book, all.length)
+	const now = all[bookWeek - 1]
+	const ideas = weeks[Math.min(week, weeks.length) - 1]
+	const brief = (b: Book) => ({
+		title: b.title,
+		by: b.by,
+		why: b.why,
+		...(b.care ? { goodToKnow: b.care } : {}),
+	})
+	return {
+		...(ideas ? { thisWeekTogether: ideas } : {}),
+		...(at ? { wordWork: { ...at, ...words![at.week - 1] } } : {}),
+		...(mix && mix.length > 0
+			? { mathMix: { week: mixWeek, problems: mix[mixWeek - 1]!.problems.length } }
+			: {}),
+		...(now
+			? {
+					bookTalk: {
+						week: bookWeek,
+						title: now.week.instead?.title ?? now.book.title,
+						by: now.week.instead?.by ?? now.book.by,
+						read: now.week.read,
+						write: now.week.write,
+					},
+				}
+			: {}),
+		booksToReadAloud: books.together.map(brief),
+		booksToReadAlone: books.alone.map(brief),
+	}
+}
+
+/** Days, hours by subject and what was taught between two dates: this school year when none are given. */
+export function recordsFor(
+	course: Course,
+	kid: SchoolKid,
+	appUrl: string,
+	now: Date,
+	range: { readonly from?: string | undefined; readonly to?: string | undefined },
+): object {
+	const year = schoolYearOf(askedDay(range.to, now))
+	const from = askedDay(range.from ?? year.from, now)
+	const to = askedDay(range.to ?? year.to, now)
+	const { log, lessons, units, strandOf } = read(course, kid)
+	const kept = ticked(log).filter((e) => e.day >= from && e.day <= to)
+	const hours = hoursOf(kept, from, to, strandOf)
+	const recent = 200
+	return {
+		kid: kid.name,
+		from,
+		to,
+		days: hours.days,
+		hours: Math.round(hours.minutes / 6) / 10,
+		hoursBySubject: Object.fromEntries(
+			SUBJECT_IDS.filter((s) => hours.bySubject[s] > 0).map((s) => [
+				SUBJECT_NAMES[s],
+				Math.round(hours.bySubject[s] / 6) / 10,
+			]),
+		),
+		done: kept.slice(-recent).map((e) => ({
+			day: e.day,
+			key: e.key,
+			what: entryName(e, lessons, units),
+			minutes: e.minutes,
+		})),
+		...(kept.length > recent
+			? {
+					note: `Only the latest ${recent} of ${kept.length} things are listed. Give from and to for others.`,
+				}
+			: {}),
+		link: `${appUrl}/#/records`,
+	}
+}
+
+export interface Marked {
+	readonly day?: string | undefined
+	readonly key?: string | undefined
+	readonly title?: string | undefined
+	readonly subject?: string | undefined
+	readonly minutes?: number | undefined
+	readonly remove?: boolean | undefined
+}
+
+/** A kid's log with a thing marked done on a day, or taken off, and what to tell the parent. */
+export function markFor(
+	course: Course,
+	kid: SchoolKid,
+	now: Date,
+	given: Marked,
+): { readonly log: LogEntry[]; readonly said: string } {
+	const day = askedDay(given.day, now)
+	const { level, child, log, lessons, units } = read(course, kid)
+	const save = (entry: LogEntry): { log: LogEntry[]; said: string } => {
+		const at = now.toISOString()
+		const next = given.remove ? { ...entry, at, off: true as const } : { ...entry, at }
+		return {
+			log: mergeLogs(log, [next]),
+			said: `${given.remove ? "Took off" : "Marked done"} for ${kid.name} on ${day}: ${entryName(entry, lessons, units)}.`,
+		}
+	}
+	const minutes = given.minutes
+	if (minutes !== undefined && !(minutes > 0 && minutes <= MOST_MINUTES))
+		throw new NotSaved(`Minutes go from 1 to ${MOST_MINUTES}.`)
+	const was = given.key ? ticked(log).find((e) => e.day === day && e.key === given.key) : undefined
+	if (given.remove) {
+		if (!was) throw new NotSaved(`Nothing with that key is marked on ${day}. See get_records.`)
+		return save(was)
+	}
+	if (given.key) {
+		const school = schoolDayOf(level, child, day)
+		const step = school.tracks.flatMap((t) => t.steps).find((s) => s.key === given.key)
+		const block = school.plan.blocks.find((b) => b.key === given.key)
+		if (!step && !block && !was)
+			throw new NotSaved(`"${given.key}" isn't a key on the plan. Use one from get_plan.`)
+		return save({
+			day,
+			key: given.key,
+			minutes: minutes ?? was?.minutes ?? step?.minutes ?? (block ? minutesOf(block) : 0),
+		})
+	}
+	const title = given.title?.trim()
+	if (!title || title.length > 120)
+		throw new NotSaved("Give a key from get_plan, or a title of 120 letters or fewer.")
+	if (minutes === undefined) throw new NotSaved("Say how many minutes it took.")
+	const subject = (given.subject ?? "other") as SubjectId
+	if (!SUBJECT_IDS.includes(subject))
+		throw new NotSaved(`There is no subject "${subject}". Subjects: ${SUBJECT_IDS.join(", ")}.`)
+	return save({ day, key: `other:${now.getTime()}`, minutes, title, subject })
+}

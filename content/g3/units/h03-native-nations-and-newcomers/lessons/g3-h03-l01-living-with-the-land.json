@@ -1,0 +1,123 @@
+{
+  "id": "g3-h03-l01",
+  "order": 1,
+  "title": "Living with the land",
+  "strand": "history",
+  "domain": "Geography",
+  "standards": ["D2.Geo.4.3-5"],
+  "objective": "Your child learns how the Karuk and Yurok nations look after their land with careful fire, and explains how what people know and value shapes the ways they adapt to a place and change it.",
+  "objectiveChild": "I can explain how people change the land or fit in with it, and what that shows about what matters to them.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "Two twigs, one green and bendy and one old and forked",
+    "A cup",
+    "12 strips of paper",
+    "6 slips of paper",
+    "Paper, a pencil and crayons",
+    "A map that shows northern California",
+    "A timer"
+  ],
+  "vocabulary": [
+    { "word": "culture", "meaning": "What a group of people know, make, believe and teach their children." },
+    { "word": "adapt", "meaning": "To change what you do so that you can live well in a place." },
+    { "word": "modify", "meaning": "To change something, such as the land." },
+    { "word": "nation", "meaning": "A people with their own land, government and way of life." },
+    { "word": "cultural burning", "meaning": "Lighting small, careful fires to look after the land, as many Native nations do." }
+  ],
+  "prerequisites": ["g3-h02-l04"],
+  "checks": [
+    {
+      "id": "g3-h03-l01-c1",
+      "prompt": "Say: 'Why do the Karuk and Yurok light careful fires? What does that tell you about what matters to them?'",
+      "lookFor": "Names a result, such as straight hazel shoots, better acorns or less brush, and links it to something people value, such as baskets, food, or teaching children.",
+      "ifNotYet": "Try the two twigs again and ask 'Who needs this one? What for? How could there be more?' Then have your child tell it back as a chain.",
+      "standards": ["D2.Geo.4.3-5"],
+      "milestone": "Explains how culture shapes the way people change and adapt to their land."
+    },
+    {
+      "id": "g3-h03-l01-c2",
+      "prompt": "Say: 'Think of a place that is very cold, or very dry. Tell me one way people could change themselves to live there, and one way they could change the place.'",
+      "lookFor": "One adaptation, such as thick clothes or resting at noon, and one change to the place, such as a well, a wall or a planted field.",
+      "ifNotYet": "Look around your home for a week and sort what you find: did we change us, or change the place?",
+      "standards": ["D2.Geo.4.3-5"],
+      "milestone": "Explains how culture shapes the way people change and adapt to their land."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-h03-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Living with the land",
+        "instructions_parent": "Put the drawings and the passage away first. In 7 and 8 many answers work. Look for a link between what people care about and what they change.",
+        "items": [
+          { "type": "problem", "text": "Name the two nations in the passage and the river they live along.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What does a careful fire do for a hazel bush?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why do straight hazel shoots matter to weavers and their families?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What did newcomers do about the burning, and what happened to the forest?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Are these nations still here? How do you know?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Write **place** if people changed the place, and **people** if they changed what they do: digging a canal, wearing snowshoes, clearing trees for a field, sleeping during the hottest part of the day.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Two villages live by the same river. One loves to fish. The other grows rice. How might each one change the river or the land beside it?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Draw something people have changed about the land where you live. Write what it shows about what they need or care about.", "answer": "space", "space": 2.2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "People change the land, and they change what they do to fit the land. What they choose shows what matters to them.", "show": [{ "text": "the land" }, { "text": "what people know" }, { "text": "what people need" }] },
+      {
+        "type": "sort",
+        "say": "Did people change the place, or change what they do?",
+        "bins": [{ "text": "Changed the place" }, { "text": "Changed what they do" }],
+        "items": [
+          { "text": "digging a canal", "bin": 0 },
+          { "text": "wearing a warm coat", "bin": 1 },
+          { "text": "clearing trees for a field", "bin": 0 },
+          { "text": "resting in the hot afternoon", "bin": 1 }
+        ],
+        "hints": ["Would the land look different afterward?", "A coat doesn't change the snow. What does it change?"]
+      },
+      {
+        "type": "order",
+        "say": "Put the story of the hazel bush in order.",
+        "items": [{ "text": "The bush grows old and tangled" }, { "text": "People light a small, careful fire" }, { "text": "Straight new shoots grow" }, { "text": "A weaver makes a basket" }],
+        "hints": ["What does the bush look like before anyone helps it?", "The weaver needs the shoots. What has to happen before they grow?"]
+      },
+      {
+        "type": "choose",
+        "say": "Why do Karuk and Yurok families care so much about straight hazel shoots?",
+        "options": [{ "text": "They sell the shoots as pencils" }, { "text": "They keep the river warm" }, { "text": "They weave them into baskets for food, fish and babies" }],
+        "answer": 2,
+        "hints": ["What did you try to wrap around a cup?", "Think of what gets passed from grandparent to grandchild."]
+      },
+      {
+        "type": "choose",
+        "say": "People stopped the careful fires for about a hundred years. What happened in the forest?",
+        "options": [{ "text": "Brush piled up and wildfires grew worse" }, { "text": "The trees disappeared" }, { "text": "Nothing changed at all" }],
+        "answer": 0,
+        "hints": ["What did the small fires use to clear away?", "If dead leaves and brush stay, what will a summer wildfire have to burn?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is true today?",
+        "options": [
+          { "text": "The Yurok lived long ago and are gone" },
+          { "text": "The Yurok and Karuk look after their land with fire now" },
+          { "text": "Nobody remembers how to weave" }
+        ],
+        "answer": 1,
+        "hints": ["Who runs the training that firefighters come to?", "Was the passage about the past, or about now too?"]
+      },
+      {
+        "type": "choose",
+        "say": "A village changes a stream by building stone fish traps. What does that tell you?",
+        "options": [{ "text": "Fish are an important food for them" }, { "text": "They are afraid of water" }, { "text": "They don't care about the stream" }],
+        "answer": 0,
+        "hints": ["Why would people do all that work?", "What people change shows what they need."]
+      },
+      { "type": "done", "say": "You can read a place for signs of what people care about.", "offscreen": "Look out of a window. Find one thing people changed. Why did they want it that way?" }
+    ]
+  }
+}

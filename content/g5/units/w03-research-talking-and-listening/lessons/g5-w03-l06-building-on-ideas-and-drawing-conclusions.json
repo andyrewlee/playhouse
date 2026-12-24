@@ -1,0 +1,161 @@
+{
+  "id": "g5-w03-l06",
+  "order": 6,
+  "title": "Building on ideas and drawing conclusions",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["SL.5.2", "SL.5.1.c", "SL.5.1.d"],
+  "objective": "Your child summarizes information presented in different formats: a talk read aloud, a table of numbers and a garden map. In a discussion about it, they ask specific questions, answer others with comments that add to the talk and build on what was said, and at the end review the key ideas and draw a conclusion from what the group learned together.",
+  "objectiveChild": "I can summarize what I hear, see in a picture and read in numbers, ask questions and build on what others say, and draw a conclusion from our discussion.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The talk What Our Garden Taught Us in this lesson, for you to read aloud",
+    "The harvest table and the garden map in this lesson, copied or printed large",
+    "A lettuce leaf, a green bean and a cherry tomato, or three labeled bottle caps",
+    "Talk move cards you make from index cards",
+    "Sticky notes",
+    "A pencil",
+    "A timer",
+    "A short kids' video, news piece with a chart, or museum sign for day 2"
+  ],
+  "vocabulary": [
+    {"word": "summarize", "meaning": "To tell the main ideas in your own words, much shorter than the original."},
+    {"word": "format", "meaning": "The way information is shown: spoken, written, in numbers, in a picture, map or chart."},
+    {"word": "specific question", "meaning": "A question that asks about one exact thing, such as 'Why did the lettuce stop growing in July?'"},
+    {"word": "build on", "meaning": "To add to what someone else said, linking your idea to theirs."},
+    {"word": "key ideas", "meaning": "The most important points raised in a discussion."},
+    {"word": "conclusion", "meaning": "A decision or new understanding you reach by putting together what you learned."}
+  ],
+  "prerequisites": ["g5-w03-l05"],
+  "checks": [
+    {
+      "id": "g5-w03-l06-c1",
+      "prompt": "Read What Our Garden Taught Us aloud once, then show the harvest table and the garden map. Say: 'Summarize what the talk, the table and the map tell us, in a few sentences. Include something from each one.'",
+      "lookFor": "A summary in your child's own words with something from each format: from the talk, that lettuce likes cool weather and turned bitter in the July heat while tomatoes love heat; from the table, that lettuce fell from 12 pounds in June to 0 in August while tomatoes rose from 4 to 25, with 83 pounds in all; from the map, that tomatoes grew in the sunny bed and lettuce near the shed.",
+      "ifNotYet": "Take one format at a time. After the talk ask 'What were the two big ideas?' At the table ask 'What changed from June to August?' At the map ask 'What does the map show that the words didn't?' Then put the three answers together.",
+      "standards": ["SL.5.2"],
+      "milestone": "Summarizes information presented in spoken, numerical and visual formats."
+    },
+    {
+      "id": "g5-w03-l06-c2",
+      "prompt": "Discuss 'What should the garden club plant next year, and when?' for 6 minutes. Once, say something vague, such as 'We should just plant the good stuff.' Give no reminders about talk moves. At the end ask: 'What were our key ideas, and what do we conclude?'",
+      "lookFor": "A specific question in response to the vague comment ('Which crops do you mean, and why?'), at least two comments that add something new and link to what you said ('Building on that...', 'I see it differently, because...'), and at the end a review of two or three key ideas and a conclusion drawn from the facts and the talk, such as 'We should plant lettuce in early spring and again in late summer, and give tomatoes more room in the sunny bed.'",
+      "ifNotYet": "Lay the talk move cards on the table and take turns using one each turn. Close every family discussion this week with 'What were our key ideas, and what do we conclude?'",
+      "standards": ["SL.5.1.c", "SL.5.1.d"],
+      "milestone": "Poses and answers specific questions, builds on others' comments, reviews key ideas and draws conclusions."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-w03-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Building on ideas and drawing conclusions",
+        "instructions_parent": "Read Lucia's talk, What Our Garden Taught Us, aloud from the teacher's edition; the harvest table and the garden map are printed here. For problems 7 and 8 pick a short kids' video, a news piece with a chart or map, or a museum sign, and set a timer for the discussion.",
+        "items": [
+          {"type": "info", "title": "Harvest table (pounds picked each month)", "visual": {"kind": "table", "rows": [["Crop", "June", "July", "August", "Total"], ["Lettuce", "12", "3", "0", "15"], ["Green beans", "6", "10", "5", "21"], ["Tomatoes", "4", "18", "25", "47"], ["All crops", "22", "31", "30", "83"]]}},
+          {"type": "info", "title": "Garden map (north is at the top)", "visual": {"kind": "table", "rows": [["Shed (casts shade in the afternoon)", "Lettuce bed, next to the shed"], ["Green bean bed, along the fence", "Empty bed, part sun"], ["Tomato bed, full sun all day", "Gate and path"]], "header": false, "min_cell": 3.0}},
+          {"type": "choice", "text": "Which format tells you why the lettuce stopped?", "choices": ["the talk", "the table", "the map"]},
+          {"type": "problem", "text": "How many pounds of green beans were picked in June and July together?", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "How many more pounds of tomatoes were picked in August than in June?", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "What does the map show that the talk does not say?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "At a garden club meeting, Yusuf says, \"The garden was kind of weird this year.\" Turn his vague comment into a specific question you could ask him.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Camila says, \"Tomatoes were the biggest crop.\" Build on her comment.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Watch a short kids' video, read a news piece with a chart or map, or look at a museum sign together. Summarize it in two or three sentences, including something you saw, not just something you heard or read.", "answer": "lines", "lines": 3},
+          {"type": "oral", "text": "Discuss a question about it for 5 minutes, using at least three talk moves each."},
+          {"type": "problem", "text": "Review the key ideas from your discussion and write one conclusion sentence with \"because\".", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read What Our Garden Taught Us aloud and look at the table and map together before this game. Your child picks a summary that uses all three formats, reads the table, chooses a specific question, sorts talk moves, picks a comment that builds on another and picks a conclusion that comes from the discussion.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Information comes in many formats: a talk, a table of numbers, a map. Summarize them together, then discuss: ask specific questions, build on what others say, and draw a conclusion.",
+        "show": {"text": "Listen. Look. Read the numbers. Discuss. Conclude."}
+      },
+      {
+        "type": "choose",
+        "say": "Which summary uses the talk, the table and the map?",
+        "options": [{"text": "The garden had plants in it."}, {"text": "Lettuce likes cool weather and fell from 12 pounds in June to none in August, while heat-loving tomatoes in the sunny bed grew to 25 pounds in August."}, {"text": "Tomatoes are red."}],
+        "answer": 1,
+        "hints": [
+          "A good summary pulls ideas from every format. Which choice has an idea from the talk, a number from the table and a place from the map?",
+          "Two choices are too general. Which one tells what happened and why, with numbers and a place?"
+        ],
+        "praise": "Yes! It puts the why from the talk together with the numbers and the map."
+      },
+      {
+        "type": "equation",
+        "say": "The table shows 4 pounds of tomatoes in June and 18 pounds in July. How many pounds of tomatoes were picked in June and July together?",
+        "a": 4,
+        "b": 18,
+        "op": "+",
+        "options": [14, 22, 25],
+        "answer": 22,
+        "hints": [
+          "Together means add the June pounds and the July pounds.",
+          "Start at 18 and count on 4 more."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Your friend says: We should just plant the good stuff. Which is the best specific question to ask back?",
+        "options": [{"text": "Which crops do you mean by the good stuff, and what makes them good for our garden?"}, {"text": "What?"}, {"text": "Okay."}],
+        "answer": 0,
+        "hints": [
+          "A specific question asks about exactly what was unclear. Which one names the unclear words?",
+          "One reply is too short to help, and one doesn't ask anything. Which one helps your friend explain?"
+        ],
+        "praise": "Right. It names the vague words and asks for a reason, so the talk gets deeper."
+      },
+      {
+        "type": "sort",
+        "say": "Is each one a specific question or a comment that builds on someone else?",
+        "bins": [{"text": "Specific question"}, {"text": "Builds on someone"}],
+        "items": [
+          {"text": "Why do you think the beans did best in July?", "bin": 0},
+          {"text": "Building on what Sam said about shade, we could put lettuce by the shed again.", "bin": 1},
+          {"text": "Can you show us on the map where the new bed would go?", "bin": 0},
+          {"text": "I agree with Ava, and I'd add that more tomatoes means more for the food pantry.", "bin": 1},
+          {"text": "What number in the table makes you say that?", "bin": 0},
+          {"text": "I see it differently from Ava, because the table shows beans lasted all summer.", "bin": 1}
+        ],
+        "hints": [
+          "Does it end with a question mark, or does it link to what a person said?",
+          "Questions ask someone to explain or show. Comments that build on someone name their idea and add to it."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which comment adds the most to the discussion?",
+        "options": [{"text": "Yeah, I agree."}, {"text": "I like lettuce on sandwiches."}, {"text": "I agree that lettuce needs cool weather, and the table backs it up, so maybe we plant it twice: early spring and late summer."}],
+        "answer": 2,
+        "hints": [
+          "A comment that adds to the talk links to what was said and brings something new. Which one does both?",
+          "One comment only agrees, and one wanders off the question. Which one gives a new idea with a reason?"
+        ],
+        "praise": "Yes. It links to an earlier idea, uses the table and adds a plan."
+      },
+      {
+        "type": "choose",
+        "say": "At the end, which conclusion comes from what the group learned?",
+        "options": [{"text": "Gardens are fun."}, {"text": "We should plant lettuce in the cool parts of the year and give tomatoes more space in the sunny bed, because lettuce stopped in the heat and tomatoes grew the most."}, {"text": "We should stop having a garden."}],
+        "answer": 1,
+        "hints": [
+          "A conclusion puts the facts and the discussion together into a decision. Which one gives a plan and a because?",
+          "One choice is just a feeling, and one ignores what the table showed. Which conclusion uses the evidence?"
+        ],
+        "praise": "Right. A real conclusion is built from the key ideas and the evidence."
+      },
+      {
+        "type": "done",
+        "say": "You summarized a talk, a table and a map, built on ideas and drew a conclusion!",
+        "offscreen": "Look at a chart, map or sign with a grown-up and tell them in two sentences what it shows."
+      }
+    ]
+  }
+}

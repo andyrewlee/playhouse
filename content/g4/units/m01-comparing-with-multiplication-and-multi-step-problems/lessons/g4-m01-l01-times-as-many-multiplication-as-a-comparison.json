@@ -1,0 +1,167 @@
+{
+  "id": "g4-m01-l01",
+  "order": 1,
+  "title": "Times as many: multiplication as a comparison",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.OA.A.1", "MP2"],
+  "objective": "Your child learns a new way to read a times fact: as a comparison. 35 = 5 × 7 means 35 is 5 times as many as 7, and also 7 times as many as 5. They show a comparison with a strip diagram, read equations as times-as-many sentences and write times-as-many sentences as equations.",
+  "objectiveChild": "I can read 35 = 5 × 7 as '35 is 5 times as many as 7' and write a times-as-many sentence as an equation.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "About 60 dried beans",
+    "Paper",
+    "A pencil",
+    "Crayons",
+    "5 index cards",
+    "A deck of playing cards",
+    "A handful of coins",
+    "A ruler"
+  ],
+  "vocabulary": [
+    {"word": "comparison", "meaning": "Telling how two amounts are different, such as which is bigger and by how much."},
+    {"word": "times as many", "meaning": "Made of copies of another amount. 15 is 3 times as many as 5, because 3 fives make 15."},
+    {"word": "strip diagram", "meaning": "A drawing of equal bars that shows how two amounts compare."},
+    {"word": "equation", "meaning": "A number sentence with an equal sign, like 35 = 5 × 7."}
+  ],
+  "prerequisites": ["g3-m03-l06", "g3-m01-l03"],
+  "checks": [
+    {
+      "id": "g4-m01-l01-c1",
+      "prompt": "Write 24 = 6 × 4. Say: 'Read this as a times-as-many sentence. Can you say it a second way?'",
+      "lookFor": "'24 is 6 times as many as 4' and '24 is 4 times as many as 6'.",
+      "ifNotYet": "Lay out 6 strips of 4 counters next to 1 strip of 4. Ask 'How many copies of the small strip make the big row?' Then turn the rows to show 4 strips of 6. Read one equation two ways each day for a week.",
+      "standards": ["4.OA.A.1"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g4-m01-l01-c2",
+      "prompt": "Say: 'Write an equation for this sentence: forty-five is 5 times as many as 9.'",
+      "lookFor": "45 = 5 × 9 (or 5 × 9 = 45).",
+      "ifNotYet": "Write the sentence on a strip of paper and underline the three numbers. Ask 'Which number is the total? Which two are being compared?' Write one sentence as an equation each day for a week.",
+      "standards": ["4.OA.A.1"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g4-m01-l01-c3",
+      "prompt": "Give your child paper and a pencil. Say: 'Draw a strip diagram that shows 18 is 3 times as many as 6.'",
+      "lookFor": "One strip labeled 6, and a row of 3 equal strips of 6 labeled 18 in all.",
+      "ifNotYet": "Cut paper strips and label each 6. Lay one strip down, then lay 3 strips in a row under it. Ask 'How many 6s make 18?' Draw one strip diagram together each day for a week.",
+      "standards": ["4.OA.A.1"],
+      "milestone": "3 of 3 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Times as many: multiplication as a comparison",
+        "instructions_parent": "Read each problem aloud if it helps. Your child writes sentences on the lines, numbers and equations in the boxes, and draws the strip diagram for problem 8 in the space.",
+        "items": [
+          {"type": "problem", "text": "Read 12 = 3 × 4 as a times-as-many sentence.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Read 12 = 3 × 4 a second way.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write an equation: 30 is 5 times as many as 6.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "A seedling is 7 inches tall. In August it is 63 inches, 9 times as tall. Write an equation for this.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Keanu read 8 pages on Monday and 4 times as many on Saturday. How many pages did he read on Saturday?", "answer": "box"},
+          {"type": "problem", "text": "An egg carton holds 6 eggs. A café uses 7 times as many each morning. How many eggs is that?", "answer": "box"},
+          {"type": "problem", "text": "A big box of 64 crayons holds 8 times as many as a small box. How many crayons are in the small box?", "answer": "box"},
+          {"type": "problem", "text": "Draw a strip diagram that shows 27 is 3 times as many as 9.", "answer": "space", "space": 0.85},
+          {"type": "problem", "text": "True or false? \"40 = 8 × 5 means 40 is 8 more than 5.\" Fix it if false.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write two times-as-many sentences for 72 = 8 × 9.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "A times fact can compare two amounts. 35 = 5 × 7 means 35 is 5 times as many as 7.", "show": [{"text": "35 = 5 × 7"}, {"text": "35 is 5 times as many as 7"}]},
+      {
+        "type": "choose",
+        "say": "Which sentence matches 28 = 4 × 7?",
+        "options": [{"text": "28 is 4 more than 7"}, {"text": "28 is 4 times as many as 7"}, {"text": "7 is 4 times as many as 28"}],
+        "answer": 1,
+        "hints": [
+          "The × sign means times, not more. Which sentences use times?",
+          "The total is the biggest number. Which sentence starts with the total and uses times?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "35 is 5 times as many as 7. What else is true?",
+        "options": [{"text": "35 is 7 more than 5"}, {"text": "7 is 5 times as many as 35"}, {"text": "35 is 7 times as many as 5"}],
+        "answer": 2,
+        "hints": [
+          "5 × 7 and 7 × 5 have the same product. What does that tell you about 35?",
+          "Look for the sentence that still starts with 35 and still uses times."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What number is 6 times as many as 8?",
+        "a": 6,
+        "b": 8,
+        "op": "×",
+        "options": [14, 48, 56],
+        "answer": 48,
+        "hints": [
+          "Times as many means copies. How many copies of 8 do you need?",
+          "Count by 8s, one count for each copy, until you have counted 6 times."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "54 is 9 times as many as what number?",
+        "a": 9,
+        "b": 6,
+        "op": "×",
+        "unknown": "b",
+        "options": [6, 45, 63],
+        "answer": 6,
+        "hints": [
+          "Think: 9 times what number makes 54?",
+          "Count by 9s until you reach 54. How many counts did you make?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which equation says 'Forty is 8 times as many as 5'?",
+        "options": [{"text": "40 = 8 + 5"}, {"text": "40 = 8 × 5"}, {"text": "8 = 40 × 5"}],
+        "answer": 1,
+        "hints": [
+          "Times as many uses which sign, + or ×?",
+          "Forty is the total. Which equation has forty alone on one side and a times sign on the other?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Kim's row has 1 strip of 9. Leo's row has 4 strips of 9. Which sentence fits?",
+        "options": [{"text": "Leo has 4 times as many as Kim"}, {"text": "Leo has 4 more than Kim"}, {"text": "Kim has 4 times as many as Leo"}],
+        "answer": 0,
+        "hints": [
+          "Whose row is longer, Kim's or Leo's?",
+          "Leo's row is made of copies of Kim's strip. Is that more than, or times as many?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Seven times as many as 4 is what number?",
+        "a": 7,
+        "b": 4,
+        "op": "×",
+        "options": [11, 28, 32],
+        "answer": 28,
+        "hints": [
+          "How many copies of 4 do you need?",
+          "Count by 4s seven times."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You read times facts as comparisons. Every times fact compares two ways.",
+        "offscreen": "Pick a times fact you know, like 6 × 3 = 18, and tell your grown-up both times-as-many sentences."
+      }
+    ]
+  }
+}

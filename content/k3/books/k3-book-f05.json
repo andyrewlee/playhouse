@@ -1,0 +1,22 @@
+{
+  "id": "k3-book-f05",
+  "unit": "k3-f05",
+  "title": "Hop, Dog, Hop",
+  "decodable_patterns": ["CVC short a", "CVC short i", "CVC short o (dog, Dot, hop, log, top, hot, not, cot)", "VC words (on, in, it)"],
+  "sight_words": ["I", "a", "see", "the", "is", "to", "and", "my", "we", "go", "can"],
+  "pages": [
+    {"text": "I see my dog. My dog is Dot.", "picture_idea": "A spotted dog with one black spot on each ear, wagging and ready to go.", "picture": "dog"},
+    {"text": "Dot can hop. Hop, Dog, hop!", "picture_idea": "Dot hopping high in the air.", "picture": "hop"},
+    {"text": "Dot can hop on a log. Dot can hop to the top.", "picture_idea": "Dot hopping along a log and up to the top of a little hill.", "picture": "log"},
+    {"text": "Dot can hop to the pit. Big Pig is in the pit.", "picture_idea": "Dot looking down into Big Pig's pit. Big Pig is sitting in the mud."},
+    {"text": "Hop, hop, hop! Dot is on Big Pig!", "picture_idea": "Dot landing right on Big Pig's back. Big Pig looks surprised.", "picture": "pig"},
+    {"text": "Dot is hot. Big Pig is not hot. We go in.", "picture_idea": "Dot panting with the tongue out. Big Pig cool in the mud. A child calls Dot to the house.", "picture": "hot"},
+    {"text": "Dot can sip and sip.", "picture_idea": "Dot drinking from a water bowl in the kitchen.", "picture": "bowl"},
+    {"text": "Dot and Pat nap on my cot.", "picture_idea": "Dot and Pat the cat asleep on a cot. On a cup by the cot, a little green bug sits and looks at them.", "picture": "cot"}
+  ],
+  "questions": [
+    "Where did Dot hop?",
+    "Why did Dot get hot? What did Dot do to feel better?",
+    "Look at the last picture. What is on the cup? Who do you think will see it?"
+  ]
+}

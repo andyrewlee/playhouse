@@ -1,0 +1,173 @@
+{
+  "id": "g4-m01-l03",
+  "order": 3,
+  "title": "Times as many or more than?",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.OA.A.2", "4.OA.A.1", "MP3"],
+  "objective": "Your child tells apart two ways to compare: by times (3 times as many, multiply or divide) and by adding (3 more than, add or subtract). They draw both kinds of strip diagram side by side, solve each kind of problem, and write both a times sentence and an adding sentence for the same pair of numbers.",
+  "objectiveChild": "I can tell a times-as-many problem from a more-than problem and solve each one.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "About 30 small crackers, cereal pieces or raisins",
+    "A plate",
+    "Paper",
+    "A pencil",
+    "Two crayons of different colors",
+    "8 index cards",
+    "One die"
+  ],
+  "vocabulary": [
+    {"word": "more than", "meaning": "Compares by adding. 3 more than 6 is 9, because 6 + 3 = 9."},
+    {"word": "times as many", "meaning": "Compares by multiplying. 3 times as many as 6 is 18, because 3 × 6 = 18."},
+    {"word": "twice as many", "meaning": "2 times as many. Twice as many as 7 is 14."},
+    {"word": "difference", "meaning": "How much more one amount is than another, found by subtracting."}
+  ],
+  "prerequisites": ["g4-m01-l02"],
+  "checks": [
+    {
+      "id": "g4-m01-l03-c1",
+      "prompt": "Say: 'Lena has 6 stickers. Max has 4 times as many stickers as Lena. Ivy has 4 more stickers than Lena. How many stickers do Max and Ivy each have?'",
+      "lookFor": "Max has 24 (4 × 6) and Ivy has 10 (6 + 4). Your child points to the words 'times as many' and 'more than' to explain.",
+      "ifNotYet": "Draw both strip diagrams under Lena's strip of 6: one row of 4 strips of 6, and one strip of 6 with a short piece of 4 added on. Solve one pair of problems like this each day for a week.",
+      "standards": ["4.OA.A.2"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g4-m01-l03-c2",
+      "prompt": "Say: 'A red ribbon is 12 inches long. A blue ribbon is 3 times as long. Is this a times comparison or an adding comparison? Solve it.'",
+      "lookFor": "A times comparison, 3 × 12 = b, 36 inches.",
+      "ifNotYet": "Underline the comparing words together before solving. Ask 'Times or more?' Then draw it. Sort five comparing phrases into times and adding each day for a week.",
+      "standards": ["4.OA.A.2"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g4-m01-l03-c3",
+      "prompt": "Say: 'Write two sentences that compare 20 and 5: one that compares by times and one that compares by adding.'",
+      "lookFor": "'20 is 4 times as many as 5' (20 = 4 × 5) and '20 is 15 more than 5' (20 = 5 + 15).",
+      "ifNotYet": "Lay out 20 counters next to 5. Ask 'How many 5s make 20?' and then 'How many extra does 20 have?' Write both sentences for one pair of numbers each day for a week.",
+      "standards": ["4.OA.A.1", "4.OA.A.2"],
+      "milestone": "3 of 3 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Times as many or more than?",
+        "instructions_parent": "Read each problem aloud. For 1 to 6, your child writes \"times\" or \"adding\", an equation with a letter, and the answer in a sentence. For 7 and 8, they follow the direction.",
+        "items": [
+          {"type": "problem", "text": "Yusuf has 9 baseball cards. Zainab has 6 times as many. How many cards does Zainab have?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Yusuf has 9 baseball cards. Oskar has 6 more than Yusuf. How many cards does Oskar have?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A whale is 50 feet long. A shark is 10 feet long. How many times as long is the whale?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A whale is 50 feet long. A shark is 10 feet long. How much longer is the whale?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A pumpkin weighs 8 pounds. A watermelon weighs 3 pounds less. How much does the watermelon weigh?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A pumpkin weighs 8 pounds. A giant pumpkin weighs 9 times as much. How much does the giant pumpkin weigh?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write a times sentence and an adding sentence that compare 36 and 4.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Is this true or false? \"21 is 3 times as many as 7, so 21 is also 3 more than 7.\" Explain.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Two ways to compare. 3 more than 6 is 9. 3 times as many as 6 is 18.", "show": [{"text": "3 more than 6 is 9"}, {"text": "3 times as many as 6 is 18"}]},
+      {
+        "type": "choose",
+        "say": "Ben has 8 marbles. Ana has 3 times as many marbles as Ben. How do you find Ana's marbles?",
+        "options": [{"text": "add 8 + 3"}, {"text": "multiply 3 × 8"}, {"text": "subtract 8 - 3"}],
+        "answer": 1,
+        "hints": [
+          "Does the story say more than, or times as many?",
+          "Ana has 3 copies of Ben's marbles. Which way makes copies?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Ben has 8 marbles. Cal has 3 more marbles than Ben. How many marbles does Cal have?",
+        "a": 8,
+        "b": 3,
+        "op": "+",
+        "options": [5, 11, 24],
+        "answer": 11,
+        "hints": [
+          "Is this a times comparison or a more-than comparison?",
+          "Cal has as many as Ben plus a few extra. Start at 8 and count on."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Ben has 8 marbles. Ana has 3 times as many marbles as Ben. How many marbles does Ana have?",
+        "a": 3,
+        "b": 8,
+        "op": "×",
+        "options": [11, 24, 38],
+        "answer": 24,
+        "hints": [
+          "Is this a times comparison or a more-than comparison?",
+          "Find 3 copies of Ben's marbles. Count by 8s three times."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the comparing words. Do they compare by times, or by adding and subtracting?",
+        "bins": [{"text": "Compare by times"}, {"text": "Compare by adding or subtracting"}],
+        "items": [
+          {"text": "5 times as tall", "bin": 0},
+          {"text": "5 inches taller", "bin": 1},
+          {"text": "twice as many", "bin": 0},
+          {"text": "7 fewer", "bin": 1},
+          {"text": "4 times as long", "bin": 0},
+          {"text": "6 more than", "bin": 1}
+        ],
+        "hints": [
+          "Look for the word times. Twice means 2 times.",
+          "Words like more, fewer and taller add or take away a few. Which ones are left?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "20 is 4 times as many as 5. Which sentence compares 20 and 5 by adding?",
+        "options": [{"text": "20 is 4 more than 5"}, {"text": "20 is 15 more than 5"}, {"text": "20 is 25 more than 5"}],
+        "answer": 1,
+        "hints": [
+          "How far is it from 5 up to 20?",
+          "Subtract to find the difference: 20 minus 5."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A puppy weighs 7 pounds. Its mother weighs 42 pounds. How many times as much does the mother weigh?",
+        "a": 42,
+        "b": 7,
+        "op": "÷",
+        "options": [6, 35, 49],
+        "answer": 6,
+        "hints": [
+          "The question asks how many times. Will you divide or subtract?",
+          "How many 7s fit into 42? Count by 7s."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A puppy weighs 7 pounds. Its mother weighs 42 pounds. How many more pounds does the mother weigh?",
+        "a": 42,
+        "b": 7,
+        "op": "-",
+        "options": [6, 35, 49],
+        "answer": 35,
+        "hints": [
+          "The question asks how many more. Will you divide or subtract?",
+          "Find the difference: take the puppy's 7 pounds away from the mother's 42."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You told times comparisons from more-than comparisons. Always look for the comparing words.",
+        "offscreen": "Pick two numbers, like 4 and 12, and tell your grown-up a times sentence and a more-than sentence about them."
+      }
+    ]
+  }
+}

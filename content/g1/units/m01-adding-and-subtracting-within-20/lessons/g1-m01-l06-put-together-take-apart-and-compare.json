@@ -1,0 +1,191 @@
+{
+  "id": "g1-m01-l06",
+  "order": 6,
+  "title": "Put together, take apart and compare",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["1.OA.A.1", "1.OA.B.4"],
+  "objective": "Your child solves story problems within 20 about two parts of a whole (6 red and 7 green apples, how many in all? 15 crayons, 9 blue, how many red?) and about comparing two groups (Leo has 14 cars, Ana has 9, how many more does Leo have?). They line up objects or draw bars to compare, and find a missing part or a difference by thinking addition.",
+  "objectiveChild": "I can solve story problems that put groups together, take them apart or compare them.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "About 25 building bricks in two colors",
+    "The family's shoes by the door",
+    "Paper",
+    "A pencil",
+    "A crayon",
+    "3 dice",
+    "About 30 dried beans"
+  ],
+  "vocabulary": [
+    {"word": "in all", "meaning": "Both parts together, the whole amount."},
+    {"word": "compare", "meaning": "Look at two groups to see which has more and how many more."},
+    {"word": "difference", "meaning": "How many more one group has than the other."}
+  ],
+  "prerequisites": ["g1-m01-l05"],
+  "checks": [
+    {
+      "id": "g1-m01-l06-c1",
+      "prompt": "Say: 'There are 15 crayons. 9 are blue and the rest are red. How many are red?'",
+      "lookFor": "6, with a reason such as '9 + 6 = 15'.",
+      "ifNotYet": "Act out part-part-whole stories with two colors of counters for a few days, always saying the whole first.",
+      "standards": ["1.OA.A.1", "1.OA.B.4"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g1-m01-l06-c2",
+      "prompt": "Say: 'Leo has 14 cars. Ana has 9 cars. How many more cars does Leo have?'",
+      "lookFor": "5, by lining up the two groups or by thinking '9 + 5 = 14'.",
+      "ifNotYet": "Build two cube towers for every compare story and snap off the extra cubes on the taller tower.",
+      "standards": ["1.OA.A.1", "1.OA.B.4"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g1-m01-l06-c3",
+      "prompt": "Say: 'Rosa has 13 beads. Jay has 5 fewer beads than Rosa. How many beads does Jay have?'",
+      "lookFor": "8, with a drawing or a reason such as '13 - 5 = 8'.",
+      "ifNotYet": "Draw Rosa's bar of 13 squares and Jay's bar 5 squares shorter, then count Jay's squares.",
+      "standards": ["1.OA.A.1"],
+      "milestone": "3 of 3 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-m01-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Put together, take apart and compare",
+        "instructions_parent": "Read each story aloud. Your child circles the kind of story first (put together, take apart or compare), then solves it with bricks, a drawing or in their head and writes the answer in the box.",
+        "items": [
+          {"type": "problem", "text": "7 red flowers and 5 yellow flowers are in a vase. How many flowers in all?\nCircle: put together · take apart · compare", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "12 socks are in the laundry basket. 8 are white and the rest are black. How many are black?\nCircle: put together · take apart · compare", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Esi has 11 marbles. Dmitri has 6. How many more marbles does Esi have?\nCircle: put together · take apart · compare", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "16 animals are on the farm. 9 are cows and the rest are pigs. How many pigs?\nCircle: put together · take apart · compare", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Anika read 7 books this month. Tomás read 6 more books than Anika. How many books did Tomás read?\nCircle: put together · take apart · compare", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Haruto has 15 shells. Noor has 8. How many fewer shells does Noor have?\nCircle: put together · take apart · compare", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "There are 14 cups. 7 are on the table and the rest are in the sink. How many are in the sink?\nCircle: put together · take apart · compare", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Yara has 9 pencils. That is 4 fewer than Sipho has. How many pencils does Sipho have?\nCircle: put together · take apart · compare", "answer": "box", "work": 0.5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Some stories put two parts together. Some compare two groups.", "show": [{"text": "Put together"}, {"text": "Compare"}]},
+      {
+        "type": "equation",
+        "say": "6 red apples and 7 green apples are in a basket. How many apples in all?",
+        "a": 6,
+        "b": 7,
+        "op": "+",
+        "options": [12, 13, 14],
+        "answer": 13,
+        "picture": "apple",
+        "hints": [
+          "What are the two parts? Do you add them or take away?",
+          "6 needs 4 to make 10. Take 4 from the 7. What do you add to 10?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "There are 15 crayons. 9 are blue and the rest are red. How many are red?",
+        "a": 9,
+        "b": 6,
+        "op": "+",
+        "unknown": "b",
+        "options": [5, 6, 7],
+        "answer": 6,
+        "picture": "crayon",
+        "hints": [
+          "You know the whole and the blue part. Which part is missing?",
+          "Think: 9 plus what makes 15? Count up from 9."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "11 coins are in two hands. The left hand has 4. How many coins are in the right hand?",
+        "a": 11,
+        "b": 4,
+        "op": "-",
+        "options": [6, 7, 8],
+        "answer": 7,
+        "picture": "coin",
+        "hints": [
+          "You know the whole and the coins in the left hand. What is missing?",
+          "Think: 4 plus what makes 11?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Leo has 14 cars. Ana has 9 cars. How many more cars does Leo have?",
+        "a": 14,
+        "b": 9,
+        "op": "-",
+        "options": [4, 5, 6],
+        "answer": 5,
+        "picture": "car",
+        "hints": [
+          "Picture the cars in two lines, Leo's cars next to Ana's. How many of Leo's cars have no partner?",
+          "Think: 9 plus what makes 14?"
+        ],
+        "praise": "You compared the two groups by finding the extra cars."
+      },
+      {
+        "type": "equation",
+        "say": "Sam has 8 stickers. Kim has 4 more stickers than Sam. How many stickers does Kim have?",
+        "a": 8,
+        "b": 4,
+        "op": "+",
+        "options": [11, 12, 13],
+        "answer": 12,
+        "hints": [
+          "Who has more stickers, Sam or Kim?",
+          "Kim has as many as Sam and 4 more. Put 8 in your head and count on 4."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Rosa has 13 beads. Jay has 5 fewer beads than Rosa. How many beads does Jay have?",
+        "a": 13,
+        "b": 5,
+        "op": "-",
+        "options": [7, 8, 9],
+        "answer": 8,
+        "hints": [
+          "Who has fewer beads, Rosa or Jay?",
+          "Take 5 from 13: take 3 to get to 10, then 2 more. Where do you land?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Ben has 6 fish. That is 3 fewer fish than Mia has. How many fish does Mia have? Add to find out.",
+        "a": 6,
+        "b": 3,
+        "op": "+",
+        "options": [3, 9, 10],
+        "answer": 9,
+        "picture": "fish",
+        "hints": [
+          "Ben has fewer fish than Mia. So who has more?",
+          "Mia has as many as Ben and 3 more. Count on 3 from 6."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which question is a compare question?",
+        "options": [{"text": "How many more does Leo have?"}, {"text": "How many are left?"}, {"text": "How many in all?"}],
+        "answer": 0,
+        "hints": [
+          "A compare question is about two groups side by side. Which question is about the gap between two people's groups?",
+          "Which question names a person and asks how many more?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You solved put-together, take-apart and compare stories.",
+        "offscreen": "Build two cube towers, one for you and one for your grown-up. Ask: how many more cubes does the taller tower have?"
+      }
+    ]
+  }
+}

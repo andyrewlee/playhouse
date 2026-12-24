@@ -1,0 +1,239 @@
+{
+  "id": "k3-r02-l04",
+  "order": 4,
+  "title": "Asking about new words",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 7,
+  "standards": ["RL.K.4", "RI.K.4", "L.K.4.a"],
+  "objective": "When your child hears a word they don't know in a story or an information text, they stop and ask 'What does ___ mean?' and, with support, answers questions about the word's meaning using the sentence around it or the picture. They identify a second meaning for familiar words (duck the bird and to duck; bark of a dog and bark of a tree; a bat the animal and a baseball bat) and use each meaning correctly in a sentence.",
+  "objectiveChild": "I can ask what a new word means, and I know one word can have two meanings.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "The read-aloud story in this lesson, Poppy at the Pond (with Ollie's Bat Facts)",
+    "Word meaning cards (multiple-meaning words)",
+    "A 'word jar' (any jar or box)",
+    "Slips of paper",
+    "A pencil",
+    "A finger ring",
+    "A bell, or a phone set to ring",
+    "A real piece of tree bark, or a tree outside",
+    "A toy dog or a picture of a dog",
+    "Optional: one of the suggested picture books from the library"
+  ],
+  "manipulatives": ["k3-pr-word-meaning-cards"],
+  "vocabulary": [
+    {"word": "glimmer", "meaning": "To shine with a soft, twinkly light."},
+    {"word": "duck", "meaning": "A bird that swims and quacks. Also: to bend down fast."},
+    {"word": "bark", "meaning": "The sound a dog makes. Also: the rough skin on a tree."},
+    {
+      "word": "mammal",
+      "meaning": "An animal with fur or hair that drinks its mother's milk when it is a baby."
+    }
+  ],
+  "checks": [
+    {
+      "id": "k3-r02-l04-c1",
+      "prompt": "'In the story, Ollie shouted Duck! What did he mean?'",
+      "lookFor": "Bend down fast (a bat was flying over)",
+      "ifNotYet": "Keep the word jar going for another week: catch one word a day from story time and act out two-meaning words at snack time, then check again.",
+      "standards": ["RL.K.4", "RI.K.4", "L.K.4.a"],
+      "milestone": "4 of 5 correct, including asking about an unknown word."
+    },
+    {
+      "id": "k3-r02-l04-c2",
+      "prompt": "'Tell me two meanings of bark.'",
+      "lookFor": "The sound a dog makes; the rough skin of a tree",
+      "ifNotYet": "Keep the word jar going for another week: catch one word a day from story time and act out two-meaning words at snack time, then check again.",
+      "standards": ["RL.K.4", "RI.K.4", "L.K.4.a"],
+      "milestone": "4 of 5 correct, including asking about an unknown word."
+    },
+    {
+      "id": "k3-r02-l04-c3",
+      "prompt": "'Grandma's ring is gold. Which ring is that?'",
+      "lookFor": "The ring you wear on your finger",
+      "ifNotYet": "Keep the word jar going for another week: catch one word a day from story time and act out two-meaning words at snack time, then check again.",
+      "standards": ["RL.K.4", "RI.K.4", "L.K.4.a"],
+      "milestone": "4 of 5 correct, including asking about an unknown word."
+    },
+    {
+      "id": "k3-r02-l04-c4",
+      "prompt": "'When you hear a word you don't know, what can you do?'",
+      "lookFor": "Ask 'What does ___ mean?' (or listen to the words around it)",
+      "ifNotYet": "Keep the word jar going for another week: catch one word a day from story time and act out two-meaning words at snack time, then check again.",
+      "standards": ["RL.K.4", "RI.K.4", "L.K.4.a"],
+      "milestone": "4 of 5 correct, including asking about an unknown word."
+    },
+    {
+      "id": "k3-r02-l04-c5",
+      "prompt": "'What does glimmer mean?'",
+      "lookFor": "To shine with a soft, twinkly light",
+      "ifNotYet": "Keep the word jar going for another week: catch one word a day from story time and act out two-meaning words at snack time, then check again.",
+      "standards": ["RL.K.4", "RI.K.4", "L.K.4.a"],
+      "milestone": "4 of 5 correct, including asking about an unknown word."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Two-Meaning Words",
+        "instructions_parent": "Read each sentence aloud to your child and say the names of the pictures. They circle the picture that shows the meaning in that sentence. For the drawing boxes, read the prompt and they draw; write any words they tell you.",
+        "items": [
+          {
+            "type": "circle-picture",
+            "prompt": "I heard the bell ring. Circle this ring.",
+            "pictures": ["ring", "bell-ring", "cake"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Grandma has a ring on her finger. Circle this ring.",
+            "pictures": ["bell-ring", "ring", "rope"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Woof! Woof! Circle who made the bark.",
+            "pictures": ["dog", "tree", "fish"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "The bark is rough and bumpy. Circle where this bark is.",
+            "pictures": ["sun", "dog", "tree"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw a duck on the pond. Then draw Poppy ducking down!",
+            "lines": 0
+          },
+          {"type": "draw-box", "prompt": "Draw something that glimmers.", "lines": 1}
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-word-meaning-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Some words have two meanings. Listen. Tap the picture that fits. Ding dong! I heard the doorbell ring. Which ring?",
+        "options": [{"picture": "ring"}, {"picture": "bell-ring"}, {"picture": "rug"}],
+        "answer": 1,
+        "hints": [
+          "Listen to the sentence again. What is happening?",
+          "Which picture fits what the sentence is about?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Grandma wears a shiny gold ring on her finger. Which ring?",
+        "options": [{"picture": "bell-ring"}, {"picture": "ring"}, {"picture": "hand"}],
+        "answer": 1,
+        "hints": [
+          "Listen to the sentence again. What is happening?",
+          "Which picture fits what the sentence is about?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The dog let out a loud bark. Woof! Who made the bark?",
+        "options": [{"picture": "tree"}, {"picture": "dog"}, {"picture": "cat"}],
+        "answer": 1,
+        "hints": [
+          "Listen to the sentence again. What is happening?",
+          "Which picture fits what the sentence is about?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Poppy rubbed the rough, bumpy bark. Where is this bark?",
+        "options": [{"picture": "dog"}, {"picture": "tree"}, {"picture": "fish"}],
+        "answer": 1,
+        "hints": [
+          "Listen to the sentence again. What is happening?",
+          "Which picture fits what the sentence is about?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The elephant used its long trunk to spray water. Which trunk?",
+        "options": [{"picture": "tree"}, {"picture": "car"}, {"picture": "elephant"}],
+        "answer": 2,
+        "hints": [
+          "Listen to the sentence again. What is happening?",
+          "Which picture fits what the sentence is about?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Think about the words in Poppy at the Pond. Ollie shouted, Duck! What did he want Poppy to do?",
+        "options": [
+          {"text": "bend down fast"},
+          {"picture": "duck", "text": "look at a duck"},
+          {"picture": "swim", "text": "go swimming"}
+        ],
+        "answer": 0,
+        "hints": [
+          "What was happening in the story right then?",
+          "Which meaning makes sense in that sentence?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The moon began to glimmer. What does glimmer mean?",
+        "options": [
+          {"picture": "moon", "text": "shine with a soft light"},
+          {"picture": "run", "text": "run very fast"},
+          {"picture": "sleep", "text": "fall asleep"}
+        ],
+        "answer": 0,
+        "hints": [
+          "What was happening in the story right then?",
+          "Which meaning makes sense in that sentence?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Bats are mammals. Which animal is also a mammal?",
+        "options": [
+          {"picture": "fish", "text": "a fish"},
+          {"picture": "dog", "text": "a dog"},
+          {"picture": "bug", "text": "a bug"}
+        ],
+        "answer": 1,
+        "hints": [
+          "What was happening in the story right then?",
+          "Which meaning makes sense in that sentence?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You hear a word you don't know. What can you say?",
+        "options": [
+          {"picture": "sleepy", "text": "Nothing"},
+          {"picture": "ear", "text": "What does that word mean?"},
+          {"picture": "run", "text": "I'm done"}
+        ],
+        "answer": 1,
+        "hints": [
+          "What was happening in the story right then?",
+          "Which meaning makes sense in that sentence?"
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Talk about words. Your grown-up will listen. Tell two meanings for the word duck."
+      },
+      {"type": "say-aloud", "say": "Use the word glimmer in a sentence. What glimmers?"},
+      {
+        "type": "say-aloud",
+        "say": "Ask your grown-up about a word you don't know. Start with: What does ... mean?"
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Two-Meaning Charades: Pick a card (duck, bark, bat, ring). Act out one meaning; your child guesses which. Then they act out the other meaning. Use each in a sentence: 'The duck swims. I duck under the table!'"
+      }
+    ]
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "id": "g1-f02-l04",
+  "order": 4,
+  "title": "Reading two-syllable words",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.1.3.e", "RF.1.3.d"],
+  "objective": "Your child decodes two-syllable words that follow basic patterns by breaking them into syllables. Your child finds the two vowel sounds, splits the word between the two consonants in the middle (nap | kin, rab | bit, cup | cake), reads each part and puts the parts together.",
+  "objectiveChild": "I can read a long word by splitting it into syllables.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "Strips of paper for word cards",
+    "Child-safe scissors",
+    "A crayon",
+    "A pencil",
+    "Paper",
+    "2 toy cars or blocks",
+    "Masking tape",
+    "A marker"
+  ],
+  "vocabulary": [
+    {"word": "syllable", "meaning": "A part of a word with one vowel sound. Napkin has two: nap and kin."},
+    {"word": "split", "meaning": "To break a word into its parts so you can read one part at a time."},
+    {"word": "compound word", "meaning": "A word made of two smaller words, like sun and set in sunset."}
+  ],
+  "prerequisites": ["g1-f02-l03"],
+  "checks": [
+    {
+      "id": "g1-f02-l04-c1",
+      "prompt": "Write in a column: napkin, rabbit, sunset, basket. 'Read these words to me.'",
+      "lookFor": "Reads 4 of 4. Your child may split each word first; that is fine as long as the whole word comes out.",
+      "ifNotYet": "Cut the words between the syllables with scissors. Your child reads each piece, then pushes the pieces together and reads the word. Do four words a day.",
+      "standards": ["RF.1.3.e"],
+      "milestone": "Secure: 4 of 4, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "g1-f02-l04-c2",
+      "prompt": "Write: muffin, picnic, cupcake. 'Draw a line where each word splits. How many syllables does each one have?'",
+      "lookFor": "muf | fin, pic | nic, cup | cake. Two syllables each.",
+      "ifNotYet": "Color the vowels first. Then point to the two consonants between them and say, 'We split between these two.' Practice with two words a day.",
+      "standards": ["RF.1.3.e", "RF.1.3.d"],
+      "milestone": "Secure: splits all three and says two syllables each."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-f02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Reading two-syllable words",
+        "instructions_parent": "Your child draws a line where each word splits into two parts, then reads it aloud. For 9 and 10 they read the sentence and you tick Done.",
+        "items": [
+          {"type": "problem", "text": "sunset", "answer": "none", "big": true},
+          {"type": "problem", "text": "napkin", "answer": "none", "big": true},
+          {"type": "problem", "text": "rabbit", "answer": "none", "big": true},
+          {"type": "problem", "text": "picnic", "answer": "none", "big": true},
+          {"type": "problem", "text": "muffin", "answer": "none", "big": true},
+          {"type": "problem", "text": "basket", "answer": "none", "big": true},
+          {"type": "problem", "text": "On the pet shop sign: **kitten**", "answer": "none", "big": true},
+          {"type": "problem", "text": "On the bake sale sign: **cupcake**", "answer": "none", "big": true},
+          {"type": "oral", "text": "Read Tenzin's story: \"The rabbit hid in the basket at the picnic.\""},
+          {"type": "oral", "text": "Read Imran's note: \"We got a pumpkin at sunset.\""}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "To read a long word, find the two vowels and split between the two consonants in the middle. Nap, kin. Napkin.", "show": [{"text": "nap"}, {"text": "kin"}]},
+      {
+        "type": "choose",
+        "say": "Where does rabbit split into syllables?",
+        "options": [{"text": "rab | bit"}, {"text": "ra | bbit"}, {"text": "rabb | it"}],
+        "answer": 0,
+        "hints": ["Find the two vowels, a and i. What letters are between them?", "Two b's sit between the vowels. Split between the two b's."]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word one part at a time. Then find its picture.",
+        "word": "basket",
+        "options": [{"picture": "basket"}, {"picture": "bucket"}],
+        "answer": 0,
+        "hints": ["Split the word between s and k. Read the first part.", "The parts are bas and ket. Put them together."]
+      },
+      {
+        "type": "choose",
+        "say": "Read the two parts: muf, fin. Which word do they make?",
+        "options": [{"text": "muffin"}, {"text": "mitten"}, {"text": "puffin"}],
+        "answer": 0,
+        "hints": ["Look at the first part. Which word starts with m, u, f?", "Read each word in two parts. Which one is muf and fin?"]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word one part at a time. Then find its picture.",
+        "word": "pumpkin",
+        "options": [{"picture": "popcorn"}, {"picture": "pumpkin"}],
+        "answer": 1,
+        "hints": ["Split the word between the m and the p. Read the first part.", "The parts are pump and kin. Which picture name is that?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word is split the right way?",
+        "options": [{"text": "cu | pcake"}, {"text": "cup | cake"}, {"text": "cupc | ake"}],
+        "answer": 1,
+        "hints": ["Cupcake is two small words put together. What are they?", "Each part needs a vowel sound, and the silent e stays with its part."]
+      },
+      {
+        "type": "build-word",
+        "say": "Spell sunset. Spell sun, then spell set.",
+        "word": "sunset",
+        "letters": ["s", "u", "n", "s", "e", "t", "i"],
+        "hints": ["Spell the first part, sun. What are its three sounds?", "Now spell the second part, set: /s/ /e/ /t/."]
+      },
+      {
+        "type": "choose",
+        "say": "Read each word. Which one says insect?",
+        "options": [{"text": "inside"}, {"text": "insect"}, {"text": "invent"}],
+        "answer": 1,
+        "hints": ["All three start with in. Read the second part of each word.", "Look for the word whose second part is sect."]
+      },
+      {"type": "done", "say": "You can read long words in parts! Now let's play away from the screen.", "offscreen": "Split and read: write napkin, picnic and basket on paper strips. Your child cuts each word between the syllables, reads the parts, then puts them back together and reads the word."}
+    ]
+  }
+}

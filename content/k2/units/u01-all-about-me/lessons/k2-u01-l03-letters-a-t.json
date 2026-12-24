@@ -1,0 +1,156 @@
+{
+  "id": "k2-u01-l03",
+  "order": 3,
+  "title": "Meet A and T",
+  "strand": "literacy",
+  "domain": "letters-sounds",
+  "standards": ["RF.K.1.d", "RF.K.3.a", "RF.K.3.b", "RF.K.2.d"],
+  "skills": [
+    "abc-letter-names-upper",
+    "abc-letter-names-lower",
+    "ph-consonant-sounds",
+    "ph-short-vowels"
+  ],
+  "items": [
+    "abc-letter-names-upper.A",
+    "abc-letter-names-upper.T",
+    "abc-letter-names-lower.a",
+    "abc-letter-names-lower.t",
+    "ph-short-vowels.a",
+    "ph-consonant-sounds.t"
+  ],
+  "foundations": ["ELOF P-LIT 3", "CA PLF Reading 3.2", "CA PLF Reading 3.3"],
+  "objective": "I can name A and T, say their sounds (/a/ as in apple, /t/ as in tiger), and find pictures that start with them.",
+  "objectiveChild": "I can name A and T, say their sounds (/a/ as in apple, /t/ as in tiger), and find pictures that start with them.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "letter cards M m S s A a T t",
+    "picture cards for a (apple, ant, alligator, ax) and t (tiger, tent, tooth, turtle, tomato, turkey)",
+    "a hand mirror",
+    "a real apple",
+    "a toothbrush or towel",
+    "a shoebox with two slots for Day 2"
+  ],
+  "manipulatives": ["letter-cards", "picture-cards", "alphabet-chart"],
+  "vocabulary": [
+    "name and sound",
+    "vowel",
+    "uppercase and lowercase",
+    "starts with",
+    "tap, puff, open wide"
+  ],
+  "review": ["k2-u01-l01", "k2-u01-l02"],
+  "checks": [
+    {
+      "id": "k2-u01-l03-check",
+      "prompt": "Lay out A, a, T, t mixed with M and S. Say: \"Point to little a.\" Then point to T: \"What's this letter? What does it say?\"",
+      "lookFor": "names A, a, T and t; says /a/ (not \"ay\") and /t/ (no \"uh\"); picks the right picture; still names and sounds M and S; on 2 different days.",
+      "ifNotYet": "Almost: knows the names but gives \"ay\" for A's sound, or needs you to stretch the word before choosing.\nNot yet: names big A and T but not their sounds yet.",
+      "standards": ["RF.K.1.d", "RF.K.3.a", "RF.K.3.b", "RF.K.2.d"],
+      "ifEasy": "Sound sort with all four letters: put m, s, a and t cards in a row and sort 8 pictures under them.",
+      "milestone": "Names A, a, T and t, says /a/ (as in apple) and /t/ (short, no 'uh'), and picks the picture that starts with /a/ or /t/ from 2, on 2 different days, in 2 formats (cards and the Day 2 mailbox game or the app)."
+    }
+  ],
+  "printablePdfs": ["printables/u01/k2-u01-l03.pdf"],
+  "printableSpec": {
+    "page_title": "A and T",
+    "instructions_for_parent": "Read each line aloud. Say every picture's name and say the first sound clearly: stretch /a/ (aaapple) and make /t/ short with no 'uh'. A's sound is /a/ as in apple, not its name 'ay'. Circling, pointing or telling you the answer all count.",
+    "sections": [
+      {
+        "type": "letter_find",
+        "prompt": "Find little a. Circle every a. Say /a/, like apple, each time.",
+        "target": "a",
+        "letters": "atamsataasmt"
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Circle the pictures that start with /a/, like apple.",
+        "pictures": ["apple", "tiger", "ant", "sun"],
+        "answer": ["apple", "ant"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Circle the pictures that start with /t/, like tiger.",
+        "pictures": ["tent", "moon", "turtle"],
+        "answer": ["tent", "turtle"]
+      },
+      {
+        "type": "picture_match",
+        "prompt": "Say each letter's sound. Draw a line to a picture that starts with that sound.",
+        "left": ["letter:m", "letter:s", "letter:a", "letter:t"],
+        "right": ["moon", "sun", "apple", "tiger"]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "This is the letter A. Big A, little a. A says a, like apple.",
+        "phoneme": "a",
+        "show": {"letter": "A a"}
+      },
+      {
+        "type": "listen",
+        "say": "Open your mouth wide and say it with me: a, a, apple.",
+        "phoneme": "a"
+      },
+      {
+        "type": "choose",
+        "say": "Which one starts with a, like apple?",
+        "phoneme": "a",
+        "options": [{"picture": "ant"}, {"picture": "sun"}],
+        "answer": 0
+      },
+      {
+        "type": "show",
+        "say": "This is the letter T. Big T, little t. T says t. Tap your tongue: t, t, tiger.",
+        "phoneme": "t",
+        "show": {"letter": "T t"}
+      },
+      {"type": "listen", "say": "Say it quick and quiet with me: t.", "phoneme": "t"},
+      {
+        "type": "choose",
+        "say": "Which one starts with t?",
+        "phoneme": "t",
+        "options": [{"picture": "moon"}, {"picture": "tent"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Tap the letter that says a.",
+        "phoneme": "a",
+        "options": [{"letter": "s"}, {"letter": "a"}, {"letter": "t"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Tap the letter that says t.",
+        "phoneme": "t",
+        "options": [{"letter": "t"}, {"letter": "m"}, {"letter": "a"}],
+        "answer": 0
+      },
+      {
+        "type": "sort",
+        "say": "A pictures go to A. T pictures go to T.",
+        "bins": [{"letter": "a"}, {"letter": "t"}],
+        "items": [
+          {"picture": "apple", "bin": 0},
+          {"picture": "tiger", "bin": 1},
+          {"picture": "alligator", "bin": 0},
+          {"picture": "tooth", "bin": 1}
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Remember M? Tap the letter that says mmm.",
+        "phoneme": "m",
+        "options": [{"letter": "s"}, {"letter": "m"}, {"letter": "t"}],
+        "answer": 1
+      },
+      {"type": "done", "say": "You know four letter sounds now: mmm, sss, a, and t!"}
+    ]
+  }
+}

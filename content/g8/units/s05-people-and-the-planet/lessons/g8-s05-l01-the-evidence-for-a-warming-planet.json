@@ -1,0 +1,129 @@
+{
+  "id": "g8-s05-l01",
+  "order": 1,
+  "title": "The evidence for a warming planet",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-ESS3-5"],
+  "objective": "Your child spots a misleading graph made from true numbers, then plots 140 years of world temperature by decade. They compare it with ice records from Japan and Finland, test two kinds of melting ice, and write the questions a careful person asks about climate data.",
+  "objectiveChild": "I can ask good questions about climate data and explain how we know that Earth is warming.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "Ice cubes or chips",
+    "Two clear glasses of the same size",
+    "A stone or lump of clay that sticks up above the water",
+    "A marker or tape",
+    "Graph paper, a ruler and colored pencils",
+    "A calculator"
+  ],
+  "vocabulary": [
+    { "word": "trend", "meaning": "The direction in which something is going over a long time, under all the wobbles." },
+    { "word": "cherry-picking", "meaning": "Choosing only the data that fits what you want to say." },
+    { "word": "global average", "meaning": "One number made from measurements all over the world." },
+    { "word": "sea level", "meaning": "The average height of the surface of the ocean." }
+  ],
+  "prerequisites": ["g8-s03-l04", "g8-s04-l02"],
+  "checks": [
+    {
+      "id": "g8-s05-l01-c1",
+      "prompt": "Say: 'A headline reads: Coldest January in 30 years in our city, so much for global warming. What questions would you ask before you believed it?'",
+      "lookFor": "Asks about the rest of the world, how long the record is, and what the trend is over decades. Says that one month in one place is weather.",
+      "ifNotYet": "Look at the friend's short table and the long graph again. Each day, write one question that shows the difference.",
+      "standards": ["MS-ESS3-5"],
+      "milestone": "Asks clear questions about the evidence for rising global temperatures."
+    },
+    {
+      "id": "g8-s05-l01-c2",
+      "prompt": "Say: 'How do we know that the planet is warming? Give me two kinds of evidence that have nothing to do with each other.'",
+      "lookFor": "Two independent clues, such as thermometers and lake ice, or glaciers and sea level, and the reason why agreement between them makes the case stronger.",
+      "ifNotYet": "Make a card for each clue. Each day, pick two and ask, 'Could the same mistake have caused both?'",
+      "standards": ["MS-ESS3-5"],
+      "milestone": "Asks clear questions about the evidence for rising global temperatures."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-s05-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The evidence for a warming planet",
+        "instructions_parent": "The long graph may be used for 1 and 2. A calculator is fine. In 8, look for a reply that is kind and uses evidence.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "Use your graph. About how much warmer was the average in the 2010s than in the 1880s? Did it go up in every step?",
+            "answer": "lines",
+            "lines": 2,
+            "visual": {
+              "kind": "table",
+              "rows": [
+                ["1880s", "1900s", "1920s", "1940s", "1960s", "1980s", "2000s", "2010s"],
+                ["-0.21", "-0.31", "-0.24", "0.04", "-0.03", "0.25", "0.59", "0.81"]
+              ]
+            }
+          },
+          { "type": "problem", "text": "Which two decades in the table that come one straight after the other were the warmest? How do you know that it isn't just one hot year?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A website shows only the years 2016 to 2022 and says that the world is cooling. What's the name for picking data like that? Write two questions that you would ask.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Name four separate kinds of evidence that the planet is warming.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A glacier on land melts into the sea. A patch of floating sea ice melts. Which one raises the sea more? Why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "In a town, the pond failed to freeze in 4 of the 80 winters from 1900 to 1979, and in 12 of the 40 winters from 1980 to 2019. What percent is that in each period? What does it suggest?", "answer": "lines", "lines": 2, "work": 0.6 },
+          { "type": "problem", "text": "Why does it matter that the records from Japan and Finland were kept by people who had never heard of each other?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Omar says, \"It was freezing here last week, so global warming can't be real.\" Write a kind and clear reply that uses evidence.", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "True numbers can tell a false story. Can you spot how?", "show": [{ "text": "a short graph" }, { "text": "a long graph" }] },
+      {
+        "type": "choose",
+        "say": "Which record tells you the most about climate?",
+        "options": [{ "text": "yesterday's temperature" }, { "text": "100 years of temperatures" }, { "text": "last summer" }],
+        "answer": 1,
+        "hints": ["Is climate about one day or many years?", "Longer records show the trend under the wobbles."]
+      },
+      {
+        "type": "sort",
+        "say": "Is it evidence about climate, or just about weather?",
+        "bins": [{ "text": "Climate" }, { "text": "Weather" }],
+        "items": [
+          { "text": "glaciers shrinking for 100 years", "bin": 0 },
+          { "text": "a snowstorm on Tuesday", "bin": 1 },
+          { "text": "lakes freezing later each decade", "bin": 0 },
+          { "text": "one very hot afternoon", "bin": 1 }
+        ],
+        "hints": ["How long did each one take?", "Climate clues cover many years."]
+      },
+      {
+        "type": "choose",
+        "say": "Somebody shows only the years that fit their claim. What is this called?",
+        "options": [{ "text": "averaging" }, { "text": "forecasting" }, { "text": "cherry-picking" }],
+        "answer": 2,
+        "hints": ["They took only the ones they liked.", "Think of picking the best fruit and leaving the rest."]
+      },
+      {
+        "type": "choose",
+        "say": "A pond failed to freeze in 10 of 50 winters. What percent is that?",
+        "options": [{ "text": "20 percent" }, { "text": "10 percent" }, { "text": "50 percent" }],
+        "answer": 0,
+        "hints": ["10 out of 50 is the same as how many out of 100?", "Double both numbers."]
+      },
+      {
+        "type": "choose",
+        "say": "Which melting ice raises the sea the most?",
+        "options": [{ "text": "ice cubes floating in a glass" }, { "text": "floating sea ice" }, { "text": "a glacier on land" }],
+        "answer": 2,
+        "hints": ["Which glass went up?", "Which ice adds water that wasn't in the sea before?"]
+      },
+      {
+        "type": "order",
+        "say": "Put these ten-year averages in order, from the coolest to the warmest.",
+        "items": [{ "text": "1900s: -0.31" }, { "text": "1940s: 0.04" }, { "text": "1980s: 0.25" }, { "text": "2010s: 0.81" }],
+        "hints": ["Negative numbers are the coolest.", "The farther above zero, the warmer."]
+      },
+      { "type": "done", "say": "You ask the right questions.", "offscreen": "Find a graph in the news. Where does it start? Why there?" }
+    ]
+  }
+}

@@ -1,0 +1,3101 @@
+{
+	"level": "g6",
+	"weeks": [
+		{
+			"focus": "Latin: bene and mal",
+			"say": "*Bene* is Latin for well, and *mal* means bad or badly. A *benefit* does you good. A *malfunction* is a machine working badly. See either one at the front of a word and you know whether to smile or worry.",
+			"read": [
+				"benefit",
+				"beneficial",
+				"beneficiary",
+				"benevolent",
+				"bonus",
+				"malice",
+				"malicious",
+				"malfunction",
+				"malnutrition",
+				"malevolent",
+				"malady",
+				"malcontent"
+			],
+			"means": [
+				{
+					"word": "benefit",
+					"means": "something good that you get from a thing"
+				},
+				{
+					"word": "beneficial",
+					"means": "good for you, or helpful"
+				},
+				{
+					"word": "beneficiary",
+					"means": "a person who gets the money or the good of something"
+				},
+				{
+					"word": "benevolent",
+					"means": "kind, and wanting good for others"
+				},
+				{
+					"word": "bonus",
+					"means": "something extra and good on top of what you expected"
+				},
+				{
+					"word": "malice",
+					"means": "the wish to hurt someone"
+				},
+				{
+					"word": "malicious",
+					"means": "meant to hurt"
+				},
+				{
+					"word": "malfunction",
+					"means": "to stop working the way it should"
+				},
+				{
+					"word": "malnutrition",
+					"means": "poor health from too little food or the wrong food"
+				},
+				{
+					"word": "malevolent",
+					"means": "wanting bad things to happen to others"
+				},
+				{
+					"word": "malady",
+					"means": "an illness"
+				},
+				{
+					"word": "malcontent",
+					"means": "a person who is never satisfied and always complaining"
+				}
+			],
+			"spell": [
+				"benefit",
+				"beneficial",
+				"benevolent",
+				"bonus",
+				"malice",
+				"malicious",
+				"malfunction",
+				"malnutrition"
+			],
+			"tricky": [
+				"receive",
+				"foreign"
+			],
+			"sentences": [
+				"The bonus was a benefit for the whole team.",
+				"A malicious robot is worse than one with a malfunction."
+			]
+		},
+		{
+			"focus": "Greek: chron and syn",
+			"say": "*Chron* is time and *syn* is together. Swimmers who *synchronize* move at the same time. *Syn* changes to match its neighbor: it is *sym* before m, b or p, and *syl* before l, as in *syllable*.",
+			"read": [
+				"chronological",
+				"chronicle",
+				"chronic",
+				"chronology",
+				"synchronize",
+				"anachronism",
+				"synonym",
+				"synthesis",
+				"syndrome",
+				"synopsis",
+				"syllable",
+				"synagogue"
+			],
+			"means": [
+				{
+					"word": "chronological",
+					"means": "in the order that things happened"
+				},
+				{
+					"word": "chronicle",
+					"means": "a record of events in the order they happened"
+				},
+				{
+					"word": "chronic",
+					"means": "lasting a long time, or always coming back"
+				},
+				{
+					"word": "chronology",
+					"means": "the order of events in time"
+				},
+				{
+					"word": "synchronize",
+					"means": "to make things happen at the same moment"
+				},
+				{
+					"word": "anachronism",
+					"means": "something shown in the wrong time, like a knight with a phone"
+				},
+				{
+					"word": "synonym",
+					"means": "a word that means nearly the same as another"
+				},
+				{
+					"word": "synthesis",
+					"means": "putting parts together to make one new whole"
+				},
+				{
+					"word": "syndrome",
+					"means": "a set of signs that happen together in an illness"
+				},
+				{
+					"word": "synopsis",
+					"means": "a short telling of a whole story"
+				},
+				{
+					"word": "syllable",
+					"means": "one beat of a word"
+				},
+				{
+					"word": "synagogue",
+					"means": "a building where Jewish people gather to pray and learn"
+				}
+			],
+			"spell": [
+				"chronological",
+				"chronicle",
+				"chronic",
+				"synchronize",
+				"synonym",
+				"synthesis",
+				"syllable",
+				"synagogue"
+			],
+			"tricky": [
+				"rhythm",
+				"calendar"
+			],
+			"sentences": [
+				"Put the events in chronological order.",
+				"Count each syllable in the synonym."
+			]
+		},
+		{
+			"focus": "Words for comparing",
+			"say": "These words show how two things are alike or different. *Likewise* says \"the same goes for this one\". *Whereas* turns to a difference: *Cats land on their feet, whereas toast lands on the jam.*",
+			"read": [
+				"comparable",
+				"similarity",
+				"distinct",
+				"distinction",
+				"distinguish",
+				"whereas",
+				"likewise",
+				"nevertheless",
+				"alternative",
+				"category",
+				"characteristic",
+				"resemblance"
+			],
+			"means": [
+				{
+					"word": "comparable",
+					"means": "alike enough to be compared"
+				},
+				{
+					"word": "similarity",
+					"means": "a way in which things are alike"
+				},
+				{
+					"word": "distinct",
+					"means": "clearly different or separate"
+				},
+				{
+					"word": "distinction",
+					"means": "a clear difference between things"
+				},
+				{
+					"word": "distinguish",
+					"means": "to see or show how things are different"
+				},
+				{
+					"word": "whereas",
+					"means": "while on the other hand"
+				},
+				{
+					"word": "likewise",
+					"means": "in the same way"
+				},
+				{
+					"word": "nevertheless",
+					"means": "in spite of that"
+				},
+				{
+					"word": "alternative",
+					"means": "another choice you could make"
+				},
+				{
+					"word": "category",
+					"means": "a group of things that belong together"
+				},
+				{
+					"word": "characteristic",
+					"means": "a feature that helps you know what something is"
+				},
+				{
+					"word": "resemblance",
+					"means": "the way one thing looks like another"
+				}
+			],
+			"spell": [
+				"comparable",
+				"similarity",
+				"distinct",
+				"distinction",
+				"distinguish",
+				"whereas",
+				"nevertheless",
+				"alternative"
+			],
+			"tricky": [
+				"separate",
+				"different"
+			],
+			"sentences": [
+				"One similarity is easy to see, but the distinction matters more.",
+				"A crow is black, whereas a robin has a distinct red chest."
+			]
+		},
+		{
+			"focus": "Latin: voc and vok",
+			"say": "*Voc* and *vok* come from the Latin for voice and call. To *evoke* a memory is to call it up. The spelling is *vok* before a silent e and *voc* before a, i or u: *provoke, provocative*.",
+			"read": [
+				"vocal",
+				"vocabulary",
+				"vocation",
+				"advocate",
+				"provoke",
+				"provocative",
+				"evoke",
+				"revoke",
+				"irrevocable",
+				"vociferous",
+				"equivocal",
+				"convocation"
+			],
+			"means": [
+				{
+					"word": "vocal",
+					"means": "to do with the voice, or ready to speak up"
+				},
+				{
+					"word": "vocabulary",
+					"means": "all the words a person knows"
+				},
+				{
+					"word": "vocation",
+					"means": "work that a person feels called to do"
+				},
+				{
+					"word": "advocate",
+					"means": "to speak up for a person or an idea"
+				},
+				{
+					"word": "provoke",
+					"means": "to make someone angry or make something happen"
+				},
+				{
+					"word": "provocative",
+					"means": "meant to stir up a strong reaction"
+				},
+				{
+					"word": "evoke",
+					"means": "to bring a feeling or memory to mind"
+				},
+				{
+					"word": "revoke",
+					"means": "to take back a permission or a right"
+				},
+				{
+					"word": "irrevocable",
+					"means": "impossible to take back or undo"
+				},
+				{
+					"word": "vociferous",
+					"means": "loud and forceful in giving an opinion"
+				},
+				{
+					"word": "equivocal",
+					"means": "unclear on purpose, so it can be taken two ways"
+				},
+				{
+					"word": "convocation",
+					"means": "a big formal gathering that people are called to"
+				}
+			],
+			"spell": [
+				"vocal",
+				"vocabulary",
+				"vocation",
+				"advocate",
+				"provoke",
+				"provocative",
+				"evoke",
+				"revoke"
+			],
+			"tricky": [
+				"answer",
+				"listen"
+			],
+			"sentences": [
+				"The smell of oranges can evoke a memory.",
+				"Do not provoke the goose or we will revoke your pass."
+			]
+		},
+		{
+			"focus": "Words for cause and effect",
+			"say": "Science and history both ask why. A *factor* is one of several causes. *Subsequent* events come after, but be careful: coming after something doesn't prove that it was caused by it.",
+			"read": [
+				"influence",
+				"impact",
+				"factor",
+				"contribute",
+				"consequence",
+				"initial",
+				"subsequent",
+				"ultimately",
+				"trigger",
+				"underlying",
+				"outcome",
+				"prompt"
+			],
+			"means": [
+				{
+					"word": "influence",
+					"means": "to change how someone thinks or how something turns out"
+				},
+				{
+					"word": "impact",
+					"means": "a strong effect"
+				},
+				{
+					"word": "factor",
+					"means": "one of the things that causes a result"
+				},
+				{
+					"word": "contribute",
+					"means": "to give a part toward something"
+				},
+				{
+					"word": "consequence",
+					"means": "what happens because of something"
+				},
+				{
+					"word": "initial",
+					"means": "first, or at the very start"
+				},
+				{
+					"word": "subsequent",
+					"means": "coming later"
+				},
+				{
+					"word": "ultimately",
+					"means": "in the end"
+				},
+				{
+					"word": "trigger",
+					"means": "to set something off"
+				},
+				{
+					"word": "underlying",
+					"means": "there beneath the surface, as the real cause"
+				},
+				{
+					"word": "outcome",
+					"means": "how something turns out"
+				},
+				{
+					"word": "prompt",
+					"means": "to cause someone to act or speak"
+				}
+			],
+			"spell": [
+				"influence",
+				"impact",
+				"factor",
+				"contribute",
+				"consequence",
+				"initial",
+				"subsequent",
+				"ultimately"
+			],
+			"tricky": [
+				"because",
+				"affect"
+			],
+			"sentences": [
+				"What factor had the greatest impact?",
+				"Each choice will ultimately have a consequence."
+			]
+		},
+		{
+			"focus": "Look back: old roots, new words",
+			"say": "You have not met these words yet, but you know what is inside them. Find *bene*, *mal*, *chron*, *syn*, *sym* or *voc* in each one and guess before you look at the meaning. *Symbiosis* is together plus life.",
+			"read": [
+				"benediction",
+				"benign",
+				"malign",
+				"malignant",
+				"chronicler",
+				"symbiosis",
+				"symphonic",
+				"synchronicity",
+				"invoke",
+				"vocalist",
+				"evocative",
+				"bounteous"
+			],
+			"means": [
+				{
+					"word": "benediction",
+					"means": "a blessing, said at the end of a service"
+				},
+				{
+					"word": "benign",
+					"means": "gentle and doing no harm"
+				},
+				{
+					"word": "malign",
+					"means": "to say bad and untrue things about someone"
+				},
+				{
+					"word": "malignant",
+					"means": "very harmful and likely to spread, like some tumors"
+				},
+				{
+					"word": "chronicler",
+					"means": "a person who writes down events as they happen"
+				},
+				{
+					"word": "symbiosis",
+					"means": "two living things that live closely together"
+				},
+				{
+					"word": "symphonic",
+					"means": "to do with a full orchestra"
+				},
+				{
+					"word": "synchronicity",
+					"means": "things happening at the same time in a striking way"
+				},
+				{
+					"word": "invoke",
+					"means": "to call on a rule, a power or a person for help"
+				},
+				{
+					"word": "vocalist",
+					"means": "a singer"
+				},
+				{
+					"word": "evocative",
+					"means": "bringing strong pictures or feelings to mind"
+				},
+				{
+					"word": "bounteous",
+					"means": "giving plenty, or more than enough"
+				}
+			],
+			"spell": [
+				"benign",
+				"malignant",
+				"chronicler",
+				"symphonic",
+				"invoke",
+				"vocalist",
+				"evocative",
+				"bounteous"
+			],
+			"tricky": [
+				"doctor",
+				"stomach"
+			],
+			"sentences": [
+				"The vocalist sang an evocative song.",
+				"The old wizard was benign and not malignant."
+			]
+		},
+		{
+			"focus": "Latin: ven and vent",
+			"say": "*Ven* and *vent* mean come. To *convene* is to come together, and to *intervene* is to come between. *Revenue* is money that comes back in.",
+			"read": [
+				"convene",
+				"convention",
+				"intervene",
+				"intervention",
+				"prevent",
+				"venue",
+				"adventurous",
+				"eventual",
+				"circumvent",
+				"revenue",
+				"advent",
+				"convenient"
+			],
+			"means": [
+				{
+					"word": "convene",
+					"means": "to come together for a meeting"
+				},
+				{
+					"word": "convention",
+					"means": "a large meeting, or the usual way of doing things"
+				},
+				{
+					"word": "intervene",
+					"means": "to step in and change what is happening"
+				},
+				{
+					"word": "intervention",
+					"means": "the act of stepping in to help or to stop something"
+				},
+				{
+					"word": "prevent",
+					"means": "to stop something before it happens"
+				},
+				{
+					"word": "venue",
+					"means": "the place where an event is held"
+				},
+				{
+					"word": "adventurous",
+					"means": "ready to try new and risky things"
+				},
+				{
+					"word": "eventual",
+					"means": "happening in the end, after some time"
+				},
+				{
+					"word": "circumvent",
+					"means": "to find a clever way around a rule or a problem"
+				},
+				{
+					"word": "revenue",
+					"means": "all the money that comes in"
+				},
+				{
+					"word": "advent",
+					"means": "the arrival of something important"
+				},
+				{
+					"word": "convenient",
+					"means": "easy to use or to fit into your day"
+				}
+			],
+			"spell": [
+				"convene",
+				"convention",
+				"intervene",
+				"intervention",
+				"prevent",
+				"venue",
+				"adventurous",
+				"eventual"
+			],
+			"tricky": [
+				"every",
+				"several"
+			],
+			"sentences": [
+				"The adventurous twins found a new venue.",
+				"A coach can intervene to prevent a fight."
+			]
+		},
+		{
+			"focus": "Greek: path, phil and phob",
+			"say": "*Path* is feeling or suffering, *phil* is love and *phob* is fear. *Empathy* is feeling with someone. A *bibliophile* loves books. Check that your guess makes sense: a *pathway* has nothing to do with feelings.",
+			"read": [
+				"sympathy",
+				"empathy",
+				"apathy",
+				"pathetic",
+				"antipathy",
+				"philosophy",
+				"philharmonic",
+				"bibliophile",
+				"phobia",
+				"arachnophobia",
+				"claustrophobia",
+				"sympathetic"
+			],
+			"means": [
+				{
+					"word": "sympathy",
+					"means": "feeling sorry for someone's trouble"
+				},
+				{
+					"word": "empathy",
+					"means": "being able to feel what another person feels"
+				},
+				{
+					"word": "apathy",
+					"means": "not caring at all"
+				},
+				{
+					"word": "pathetic",
+					"means": "so weak or sad that you feel pity"
+				},
+				{
+					"word": "antipathy",
+					"means": "a strong dislike"
+				},
+				{
+					"word": "philosophy",
+					"means": "the study of big questions about life, truth and right and wrong"
+				},
+				{
+					"word": "philharmonic",
+					"means": "a large orchestra, or loving music"
+				},
+				{
+					"word": "bibliophile",
+					"means": "a person who loves books"
+				},
+				{
+					"word": "phobia",
+					"means": "a very strong fear of one thing"
+				},
+				{
+					"word": "arachnophobia",
+					"means": "a very strong fear of spiders"
+				},
+				{
+					"word": "claustrophobia",
+					"means": "a very strong fear of small closed spaces"
+				},
+				{
+					"word": "sympathetic",
+					"means": "kind to someone who is having a hard time"
+				}
+			],
+			"spell": [
+				"sympathy",
+				"empathy",
+				"apathy",
+				"pathetic",
+				"philosophy",
+				"phobia",
+				"claustrophobia",
+				"sympathetic"
+			],
+			"tricky": [
+				"friend",
+				"enough"
+			],
+			"sentences": [
+				"Show some sympathy for his phobia.",
+				"Empathy is the opposite of apathy."
+			]
+		},
+		{
+			"focus": "Words for evidence",
+			"say": "When you *observe*, you notice. When you *infer*, you use what you noticed to work out something you didn't see. *Relevant* evidence fits the question, and *sufficient* evidence is enough to settle it.",
+			"read": [
+				"observe",
+				"observation",
+				"infer",
+				"inference",
+				"assume",
+				"assumption",
+				"interpret",
+				"interpretation",
+				"justify",
+				"relevant",
+				"sufficient",
+				"accurate"
+			],
+			"means": [
+				{
+					"word": "observe",
+					"means": "to watch carefully"
+				},
+				{
+					"word": "observation",
+					"means": "something you noticed by watching carefully"
+				},
+				{
+					"word": "infer",
+					"means": "to work something out from clues"
+				},
+				{
+					"word": "inference",
+					"means": "an idea you worked out from clues"
+				},
+				{
+					"word": "assume",
+					"means": "to believe something without checking"
+				},
+				{
+					"word": "assumption",
+					"means": "something believed without proof"
+				},
+				{
+					"word": "interpret",
+					"means": "to explain what something means"
+				},
+				{
+					"word": "interpretation",
+					"means": "one person's explanation of what something means"
+				},
+				{
+					"word": "justify",
+					"means": "to give good reasons for"
+				},
+				{
+					"word": "relevant",
+					"means": "to do with the question being asked"
+				},
+				{
+					"word": "sufficient",
+					"means": "enough"
+				},
+				{
+					"word": "accurate",
+					"means": "correct in every detail"
+				}
+			],
+			"spell": [
+				"observe",
+				"observation",
+				"inference",
+				"assume",
+				"assumption",
+				"interpret",
+				"relevant",
+				"sufficient"
+			],
+			"tricky": [
+				"evidence",
+				"believe"
+			],
+			"sentences": [
+				"Your inference needs sufficient evidence.",
+				"Never assume that an observation is relevant."
+			]
+		},
+		{
+			"focus": "Latin: mov, mot and mob",
+			"say": "*Mov*, *mot* and *mob* all mean move. A *motive* moves you to act, and an *emotion* is a feeling that moves you. Something *immobile* won't move at all.",
+			"read": [
+				"motive",
+				"motivate",
+				"motivation",
+				"demote",
+				"emotion",
+				"remote",
+				"mobile",
+				"mobility",
+				"immobile",
+				"commotion",
+				"momentum",
+				"locomotive"
+			],
+			"means": [
+				{
+					"word": "motive",
+					"means": "the reason a person does something"
+				},
+				{
+					"word": "motivate",
+					"means": "to make someone want to act"
+				},
+				{
+					"word": "motivation",
+					"means": "what makes you want to do something"
+				},
+				{
+					"word": "demote",
+					"means": "to move someone down to a lower job or level"
+				},
+				{
+					"word": "emotion",
+					"means": "a strong feeling"
+				},
+				{
+					"word": "remote",
+					"means": "far away"
+				},
+				{
+					"word": "mobile",
+					"means": "able to move or be moved"
+				},
+				{
+					"word": "mobility",
+					"means": "how easily a person or thing can move"
+				},
+				{
+					"word": "immobile",
+					"means": "not moving, or not able to move"
+				},
+				{
+					"word": "commotion",
+					"means": "noise and rushing about"
+				},
+				{
+					"word": "momentum",
+					"means": "the push a moving thing has, which makes it hard to stop"
+				},
+				{
+					"word": "locomotive",
+					"means": "the engine that pulls a train"
+				}
+			],
+			"spell": [
+				"motive",
+				"motivate",
+				"motivation",
+				"emotion",
+				"remote",
+				"mobility",
+				"immobile",
+				"commotion"
+			],
+			"tricky": [
+				"machine",
+				"engine"
+			],
+			"sentences": [
+				"The commotion had an unknown motive.",
+				"Emotion can motivate a player."
+			]
+		},
+		{
+			"focus": "Latin: pend and pens",
+			"say": "*Pend* and *pens* mean hang, and also weigh. A *pendulum* hangs and swings. Long ago people weighed out metal to pay, so *expense* and *compensate* are about money.",
+			"read": [
+				"pending",
+				"suspend",
+				"pendulum",
+				"pendant",
+				"pension",
+				"expense",
+				"expensive",
+				"compensate",
+				"expenditure",
+				"dispense",
+				"impending",
+				"appendix"
+			],
+			"means": [
+				{
+					"word": "pending",
+					"means": "waiting to be decided"
+				},
+				{
+					"word": "suspend",
+					"means": "to hang something up, or to stop it for a time"
+				},
+				{
+					"word": "pendulum",
+					"means": "a weight that hangs and swings back and forth"
+				},
+				{
+					"word": "pendant",
+					"means": "an ornament that hangs from a chain"
+				},
+				{
+					"word": "pension",
+					"means": "money paid regularly to a person who has retired"
+				},
+				{
+					"word": "expense",
+					"means": "money spent on something"
+				},
+				{
+					"word": "expensive",
+					"means": "costing a lot"
+				},
+				{
+					"word": "compensate",
+					"means": "to make up for a loss"
+				},
+				{
+					"word": "expenditure",
+					"means": "the amount of money spent"
+				},
+				{
+					"word": "dispense",
+					"means": "to give out"
+				},
+				{
+					"word": "impending",
+					"means": "about to happen, as if hanging over you"
+				},
+				{
+					"word": "appendix",
+					"means": "extra pages at the end of a book, or a small part of the gut"
+				}
+			],
+			"spell": [
+				"pending",
+				"suspend",
+				"pendulum",
+				"pendant",
+				"expense",
+				"expensive",
+				"compensate",
+				"dispense"
+			],
+			"tricky": [
+				"money",
+				"usually"
+			],
+			"sentences": [
+				"The gold pendant was too expensive.",
+				"The plan to mend the pendulum clock is still pending."
+			]
+		},
+		{
+			"focus": "Look back: move, come, feel, hang",
+			"say": "Several families are mixed up here, *mot*, *ven*, *path* and *pend* among them. Cover the meanings, find the root and make a guess. *Souvenir* is French for remember, but it goes back to Latin words for coming up into the mind.",
+			"read": [
+				"motionless",
+				"mobilize",
+				"emotional",
+				"removal",
+				"preventable",
+				"inconvenient",
+				"souvenirs",
+				"empathize",
+				"pathology",
+				"philosophical",
+				"propensity",
+				"interdependent"
+			],
+			"means": [
+				{
+					"word": "motionless",
+					"means": "completely still"
+				},
+				{
+					"word": "mobilize",
+					"means": "to get people ready and moving for a purpose"
+				},
+				{
+					"word": "emotional",
+					"means": "full of feeling"
+				},
+				{
+					"word": "removal",
+					"means": "the act of taking something away"
+				},
+				{
+					"word": "preventable",
+					"means": "able to be stopped before it happens"
+				},
+				{
+					"word": "inconvenient",
+					"means": "causing trouble or extra work"
+				},
+				{
+					"word": "souvenirs",
+					"means": "things you keep to bring a trip back to mind"
+				},
+				{
+					"word": "empathize",
+					"means": "to share and understand another person's feelings"
+				},
+				{
+					"word": "pathology",
+					"means": "the study of diseases"
+				},
+				{
+					"word": "philosophical",
+					"means": "thinking calmly about big questions"
+				},
+				{
+					"word": "propensity",
+					"means": "a natural leaning toward doing something"
+				},
+				{
+					"word": "interdependent",
+					"means": "needing each other"
+				}
+			],
+			"spell": [
+				"motionless",
+				"mobilize",
+				"emotional",
+				"removal",
+				"preventable",
+				"inconvenient",
+				"empathize",
+				"philosophical"
+			],
+			"tricky": [
+				"woman",
+				"women"
+			],
+			"sentences": [
+				"The removal of the tree was inconvenient.",
+				"He sat motionless in a philosophical mood."
+			]
+		},
+		{
+			"focus": "Latin: rect and reg",
+			"say": "*Rect* means straight and *reg* means rule or guide. A *rectangle* has corners that are \"straight up\", and to *rectify* a mistake is to put it straight. Kings gave us *regal*.",
+			"read": [
+				"rectangular",
+				"rectify",
+				"erect",
+				"directory",
+				"director",
+				"regulate",
+				"regulation",
+				"regular",
+				"regal",
+				"regime",
+				"regiment",
+				"correctional"
+			],
+			"means": [
+				{
+					"word": "rectangular",
+					"means": "shaped like a rectangle"
+				},
+				{
+					"word": "rectify",
+					"means": "to put a mistake right"
+				},
+				{
+					"word": "erect",
+					"means": "standing straight up"
+				},
+				{
+					"word": "directory",
+					"means": "a list of names and where to find them"
+				},
+				{
+					"word": "director",
+					"means": "a person in charge who guides others"
+				},
+				{
+					"word": "regulate",
+					"means": "to control something with rules or by adjusting it"
+				},
+				{
+					"word": "regulation",
+					"means": "an official rule"
+				},
+				{
+					"word": "regular",
+					"means": "happening in the same pattern each time"
+				},
+				{
+					"word": "regal",
+					"means": "fit for a king or queen"
+				},
+				{
+					"word": "regime",
+					"means": "a government, often a harsh one"
+				},
+				{
+					"word": "regiment",
+					"means": "a large group of soldiers"
+				},
+				{
+					"word": "correctional",
+					"means": "meant to put bad behavior right, as a prison is"
+				}
+			],
+			"spell": [
+				"rectangular",
+				"rectify",
+				"erect",
+				"directory",
+				"director",
+				"regulate",
+				"regulation",
+				"regular"
+			],
+			"tricky": [
+				"column",
+				"height"
+			],
+			"sentences": [
+				"The director looked in the directory.",
+				"A regulation can regulate the noise."
+			]
+		},
+		{
+			"focus": "Words for how things work",
+			"say": "Use these to explain a process, from a volcano to a bicycle. A *component* is one part, its *function* is its job, and the *mechanism* is how the parts work together.",
+			"read": [
+				"sequence",
+				"phase",
+				"transition",
+				"gradually",
+				"mechanism",
+				"function",
+				"component",
+				"interaction",
+				"method",
+				"simultaneous",
+				"efficiently",
+				"continuous"
+			],
+			"means": [
+				{
+					"word": "sequence",
+					"means": "the order in which things come"
+				},
+				{
+					"word": "phase",
+					"means": "one stage of a longer change"
+				},
+				{
+					"word": "transition",
+					"means": "the change from one state to another"
+				},
+				{
+					"word": "gradually",
+					"means": "little by little"
+				},
+				{
+					"word": "mechanism",
+					"means": "the parts and how they work together to do a job"
+				},
+				{
+					"word": "function",
+					"means": "the job that something does"
+				},
+				{
+					"word": "component",
+					"means": "one part of a whole"
+				},
+				{
+					"word": "interaction",
+					"means": "the way two things affect each other"
+				},
+				{
+					"word": "method",
+					"means": "a planned way of doing something"
+				},
+				{
+					"word": "simultaneous",
+					"means": "happening at the same time"
+				},
+				{
+					"word": "efficiently",
+					"means": "without wasting time or energy"
+				},
+				{
+					"word": "continuous",
+					"means": "going on without a break"
+				}
+			],
+			"spell": [
+				"sequence",
+				"phase",
+				"transition",
+				"gradually",
+				"mechanism",
+				"function",
+				"component",
+				"method"
+			],
+			"tricky": [
+				"muscle",
+				"through"
+			],
+			"sentences": [
+				"Each component has a function.",
+				"The transition from ice to water happens gradually."
+			]
+		},
+		{
+			"focus": "Latin: sci and cogn",
+			"say": "*Sci* and *cogn* both mean know. *Science* is knowing. If you go *incognito*, nobody knows you. The c in *sci* is easy to forget, so say \"con-science\" to yourself when you write *conscientious*.",
+			"read": [
+				"scientific",
+				"scientifically",
+				"conscientious",
+				"consciousness",
+				"unconscious",
+				"recognize",
+				"recognition",
+				"cognitive",
+				"cognizant",
+				"incognito",
+				"omniscient",
+				"prescient"
+			],
+			"means": [
+				{
+					"word": "scientific",
+					"means": "to do with science"
+				},
+				{
+					"word": "scientifically",
+					"means": "in the way that science works"
+				},
+				{
+					"word": "conscientious",
+					"means": "careful to do a job well and do what is right"
+				},
+				{
+					"word": "consciousness",
+					"means": "being awake and aware"
+				},
+				{
+					"word": "unconscious",
+					"means": "not awake or not aware"
+				},
+				{
+					"word": "recognize",
+					"means": "to know someone or something you have met before"
+				},
+				{
+					"word": "recognition",
+					"means": "knowing something again, or praise for good work"
+				},
+				{
+					"word": "cognitive",
+					"means": "to do with thinking and knowing"
+				},
+				{
+					"word": "cognizant",
+					"means": "aware of something"
+				},
+				{
+					"word": "incognito",
+					"means": "with your name or looks hidden"
+				},
+				{
+					"word": "omniscient",
+					"means": "knowing everything"
+				},
+				{
+					"word": "prescient",
+					"means": "seeming to know what will happen"
+				}
+			],
+			"spell": [
+				"scientific",
+				"conscientious",
+				"consciousness",
+				"unconscious",
+				"recognize",
+				"recognition",
+				"cognitive",
+				"incognito"
+			],
+			"tricky": [
+				"science",
+				"conscious"
+			],
+			"sentences": [
+				"Did you recognize the king when he was incognito?",
+				"A conscientious worker earned recognition."
+			]
+		},
+		{
+			"focus": "Latin: cap, cept and ceiv",
+			"say": "All of these mean take or hold. You *capture* a chess piece, and you *perceive* with your senses. *I before e, except after c* works for this family: *perceive, conceive*.",
+			"read": [
+				"capture",
+				"captive",
+				"captivate",
+				"concept",
+				"intercept",
+				"perceive",
+				"perception",
+				"receptive",
+				"reception",
+				"exceptional",
+				"deceptive",
+				"susceptible"
+			],
+			"means": [
+				{
+					"word": "capture",
+					"means": "to catch and hold"
+				},
+				{
+					"word": "captive",
+					"means": "a person or animal held and not free"
+				},
+				{
+					"word": "captivate",
+					"means": "to hold someone's whole attention"
+				},
+				{
+					"word": "concept",
+					"means": "a general idea"
+				},
+				{
+					"word": "intercept",
+					"means": "to catch something on its way to someone else"
+				},
+				{
+					"word": "perceive",
+					"means": "to notice with your senses or your mind"
+				},
+				{
+					"word": "perception",
+					"means": "the way you see or understand something"
+				},
+				{
+					"word": "receptive",
+					"means": "ready to listen to new ideas"
+				},
+				{
+					"word": "reception",
+					"means": "a formal party, or how something was received"
+				},
+				{
+					"word": "exceptional",
+					"means": "unusually good"
+				},
+				{
+					"word": "deceptive",
+					"means": "giving a false idea"
+				},
+				{
+					"word": "susceptible",
+					"means": "easily harmed or affected by something"
+				}
+			],
+			"spell": [
+				"capture",
+				"captive",
+				"captivate",
+				"concept",
+				"intercept",
+				"perceive",
+				"reception",
+				"exceptional"
+			],
+			"tricky": [
+				"receipt",
+				"ceiling"
+			],
+			"sentences": [
+				"The goalie tried to intercept an exceptional pass.",
+				"A good story can captivate a captive."
+			]
+		},
+		{
+			"focus": "Words for the ancient world",
+			"say": "You need these for the first cities. Farmers who grew a *surplus* had more than they could eat, so other people could *specialize* in making pots, laws or poems.",
+			"read": [
+				"civilization",
+				"agriculture",
+				"empire",
+				"dynasty",
+				"artifact",
+				"nomadic",
+				"irrigation",
+				"surplus",
+				"specialize",
+				"pharaoh",
+				"republic",
+				"tribute"
+			],
+			"means": [
+				{
+					"word": "civilization",
+					"means": "a large society with cities, rulers and shared ways of life"
+				},
+				{
+					"word": "agriculture",
+					"means": "farming"
+				},
+				{
+					"word": "empire",
+					"means": "many lands ruled by one ruler or state"
+				},
+				{
+					"word": "dynasty",
+					"means": "a line of rulers from one family"
+				},
+				{
+					"word": "artifact",
+					"means": "an object made by people long ago"
+				},
+				{
+					"word": "nomadic",
+					"means": "moving from place to place rather than settling"
+				},
+				{
+					"word": "irrigation",
+					"means": "bringing water to fields through ditches or pipes"
+				},
+				{
+					"word": "surplus",
+					"means": "more than is needed"
+				},
+				{
+					"word": "specialize",
+					"means": "to do one kind of work and get good at it"
+				},
+				{
+					"word": "pharaoh",
+					"means": "a ruler of ancient Egypt"
+				},
+				{
+					"word": "republic",
+					"means": "a country where people choose others to govern for them"
+				},
+				{
+					"word": "tribute",
+					"means": "goods or money paid to a stronger ruler"
+				}
+			],
+			"spell": [
+				"civilization",
+				"agriculture",
+				"empire",
+				"dynasty",
+				"artifact",
+				"surplus",
+				"specialize",
+				"republic"
+			],
+			"tricky": [
+				"ancient",
+				"government"
+			],
+			"sentences": [
+				"The artifact came from an early empire.",
+				"A surplus of grain helped the civilization grow."
+			]
+		},
+		{
+			"focus": "Halfway: look back",
+			"say": "These words are new, and every one hides something you know from this year or last. *Transcontinental* starts with *trans*, across. *Reconvene* has *re*, *con* and *ven*: come together again.",
+			"read": [
+				"reconvene",
+				"bonanza",
+				"malformed",
+				"unrecognizable",
+				"misdirection",
+				"imperceptible",
+				"unscientific",
+				"irregularity",
+				"transcontinental",
+				"telepathy",
+				"emotionless",
+				"photosensitive"
+			],
+			"means": [
+				{
+					"word": "reconvene",
+					"means": "to meet again after a break"
+				},
+				{
+					"word": "bonanza",
+					"means": "a sudden piece of very good luck"
+				},
+				{
+					"word": "malformed",
+					"means": "having the wrong shape"
+				},
+				{
+					"word": "unrecognizable",
+					"means": "so changed that nobody could tell what it is"
+				},
+				{
+					"word": "misdirection",
+					"means": "pointing people's attention the wrong way, as magicians do"
+				},
+				{
+					"word": "imperceptible",
+					"means": "so small or slow that you can't notice it"
+				},
+				{
+					"word": "unscientific",
+					"means": "not following the way science works"
+				},
+				{
+					"word": "irregularity",
+					"means": "something that breaks the pattern"
+				},
+				{
+					"word": "transcontinental",
+					"means": "reaching right across a continent"
+				},
+				{
+					"word": "telepathy",
+					"means": "passing thoughts from mind to mind, as in stories"
+				},
+				{
+					"word": "emotionless",
+					"means": "showing no feeling"
+				},
+				{
+					"word": "photosensitive",
+					"means": "changed by light"
+				}
+			],
+			"spell": [
+				"reconvene",
+				"bonanza",
+				"malformed",
+				"unrecognizable",
+				"misdirection",
+				"unscientific",
+				"telepathy",
+				"emotionless"
+			],
+			"tricky": [
+				"knowledge",
+				"secretary"
+			],
+			"sentences": [
+				"The reef was malformed and unrecognizable.",
+				"Misdirection makes a trick look like telepathy."
+			]
+		},
+		{
+			"focus": "Latin: ten and tain",
+			"say": "*Ten* and *tain* mean hold. A *container* holds things, and a *tenacious* dog won't let go. Many of the doing words end in *tain*, and their naming words change: *retain, retention*.",
+			"read": [
+				"container",
+				"retain",
+				"retention",
+				"maintain",
+				"sustain",
+				"sustenance",
+				"obtain",
+				"detain",
+				"abstain",
+				"tenant",
+				"tenacious",
+				"contentment"
+			],
+			"means": [
+				{
+					"word": "container",
+					"means": "something that holds things inside"
+				},
+				{
+					"word": "retain",
+					"means": "to keep"
+				},
+				{
+					"word": "retention",
+					"means": "the keeping of something"
+				},
+				{
+					"word": "maintain",
+					"means": "to keep something in good order, or to keep saying it is true"
+				},
+				{
+					"word": "sustain",
+					"means": "to keep something going"
+				},
+				{
+					"word": "sustenance",
+					"means": "food and drink that keep you alive"
+				},
+				{
+					"word": "obtain",
+					"means": "to get"
+				},
+				{
+					"word": "detain",
+					"means": "to hold someone back or keep them waiting"
+				},
+				{
+					"word": "abstain",
+					"means": "to choose not to do something"
+				},
+				{
+					"word": "tenant",
+					"means": "a person who pays rent to use a home or land"
+				},
+				{
+					"word": "tenacious",
+					"means": "holding on and not giving up"
+				},
+				{
+					"word": "contentment",
+					"means": "a calm, happy feeling of having enough"
+				}
+			],
+			"spell": [
+				"container",
+				"retain",
+				"retention",
+				"maintain",
+				"sustain",
+				"obtain",
+				"detain",
+				"tenant"
+			],
+			"tricky": [
+				"certain",
+				"captain"
+			],
+			"sentences": [
+				"The tenant agreed to maintain the garden.",
+				"Obtain a container that will retain water."
+			]
+		},
+		{
+			"focus": "Latin: tend and tens",
+			"say": "*Tend* and *tens* mean stretch. A stretched rope is under *tension*. If you *pretend*, you stretch the truth out in front of you like a curtain.",
+			"read": [
+				"tension",
+				"tendency",
+				"intend",
+				"intense",
+				"intensity",
+				"extend",
+				"extensive",
+				"pretend",
+				"pretense",
+				"contend",
+				"tendon",
+				"attentive"
+			],
+			"means": [
+				{
+					"word": "tension",
+					"means": "the pull in something stretched tight, or a nervous feeling"
+				},
+				{
+					"word": "tendency",
+					"means": "a way something often goes or a person often acts"
+				},
+				{
+					"word": "intend",
+					"means": "to mean to do something"
+				},
+				{
+					"word": "intense",
+					"means": "very strong"
+				},
+				{
+					"word": "intensity",
+					"means": "how strong something is"
+				},
+				{
+					"word": "extend",
+					"means": "to stretch out or make longer"
+				},
+				{
+					"word": "extensive",
+					"means": "covering a lot"
+				},
+				{
+					"word": "pretend",
+					"means": "to act as if something is true when it isn't"
+				},
+				{
+					"word": "pretense",
+					"means": "a false show"
+				},
+				{
+					"word": "contend",
+					"means": "to compete, or to argue that something is true"
+				},
+				{
+					"word": "tendon",
+					"means": "a tough cord that joins muscle to bone"
+				},
+				{
+					"word": "attentive",
+					"means": "listening and watching carefully"
+				}
+			],
+			"spell": [
+				"tension",
+				"tendency",
+				"intend",
+				"intense",
+				"intensity",
+				"extend",
+				"extensive",
+				"pretend"
+			],
+			"tricky": [
+				"tongue",
+				"against"
+			],
+			"sentences": [
+				"I intend to extend the rope.",
+				"Pretend that you feel no tension."
+			]
+		},
+		{
+			"focus": "Words for how much",
+			"say": "These words are more exact than *a lot* and *a little*. *Adequate* is just enough. *Excessive* is too much. *Negligible* is so small you can ignore it.",
+			"read": [
+				"approximately",
+				"majority",
+				"minority",
+				"significant",
+				"maximum",
+				"minimum",
+				"proportion",
+				"adequate",
+				"considerable",
+				"excessive",
+				"negligible",
+				"abundant"
+			],
+			"means": [
+				{
+					"word": "approximately",
+					"means": "close to, but not exactly"
+				},
+				{
+					"word": "majority",
+					"means": "more than half"
+				},
+				{
+					"word": "minority",
+					"means": "less than half"
+				},
+				{
+					"word": "significant",
+					"means": "large or important enough to matter"
+				},
+				{
+					"word": "maximum",
+					"means": "the most possible"
+				},
+				{
+					"word": "minimum",
+					"means": "the least possible"
+				},
+				{
+					"word": "proportion",
+					"means": "the size of one part compared with the whole"
+				},
+				{
+					"word": "adequate",
+					"means": "just enough"
+				},
+				{
+					"word": "considerable",
+					"means": "quite large"
+				},
+				{
+					"word": "excessive",
+					"means": "more than is right or needed"
+				},
+				{
+					"word": "negligible",
+					"means": "too small to matter"
+				},
+				{
+					"word": "abundant",
+					"means": "more than enough"
+				}
+			],
+			"spell": [
+				"approximately",
+				"majority",
+				"minority",
+				"significant",
+				"maximum",
+				"minimum",
+				"proportion",
+				"adequate"
+			],
+			"tricky": [
+				"quarter",
+				"amount"
+			],
+			"sentences": [
+				"Approximately ten people is the maximum.",
+				"A significant majority voted for pizza."
+			]
+		},
+		{
+			"focus": "Greek: mono and poly",
+			"say": "*Mono* is one and *poly* is many. A *monologue* is one person talking, and a *polyglot* speaks many languages. *Theism* is belief in a god, so you can take *polytheism* apart by yourself. Watch out for *monopoly*: that ending comes from a word for selling, not from many.",
+			"read": [
+				"monologue",
+				"monotone",
+				"monotonous",
+				"monopoly",
+				"monolith",
+				"monotheism",
+				"polytheism",
+				"polygon",
+				"polyglot",
+				"polymer",
+				"polyhedron",
+				"polynomial"
+			],
+			"means": [
+				{
+					"word": "monologue",
+					"means": "a long speech by one person"
+				},
+				{
+					"word": "monotone",
+					"means": "a voice that stays on one note"
+				},
+				{
+					"word": "monotonous",
+					"means": "boring because it never changes"
+				},
+				{
+					"word": "monopoly",
+					"means": "control of a whole business by one seller"
+				},
+				{
+					"word": "monolith",
+					"means": "one huge block of stone"
+				},
+				{
+					"word": "monotheism",
+					"means": "belief in one god"
+				},
+				{
+					"word": "polytheism",
+					"means": "belief in many gods"
+				},
+				{
+					"word": "polygon",
+					"means": "a flat shape with straight sides"
+				},
+				{
+					"word": "polyglot",
+					"means": "a person who speaks many languages"
+				},
+				{
+					"word": "polymer",
+					"means": "a material made of long chains of repeating parts"
+				},
+				{
+					"word": "polyhedron",
+					"means": "a solid shape with flat faces"
+				},
+				{
+					"word": "polynomial",
+					"means": "a math expression with one or more terms added together"
+				}
+			],
+			"spell": [
+				"monologue",
+				"monotone",
+				"monotonous",
+				"monopoly",
+				"monotheism",
+				"polytheism",
+				"polygon",
+				"polynomial"
+			],
+			"tricky": [
+				"people",
+				"opinion"
+			],
+			"sentences": [
+				"His monologue was monotonous.",
+				"The Greeks practiced polytheism and drew many a polygon."
+			]
+		},
+		{
+			"focus": "Half, many and all: semi, hemi, multi, omni",
+			"say": "Latin *semi* and Greek *hemi* both mean half. *Multi* is many and *omni* is all. An *omnivore* eats all kinds of food, as bears and people do.",
+			"read": [
+				"semicircle",
+				"semicolon",
+				"semifinal",
+				"semiprecious",
+				"hemisphere",
+				"multitude",
+				"multimedia",
+				"multilingual",
+				"multicultural",
+				"omnivore",
+				"omnipotent",
+				"omnipresent"
+			],
+			"means": [
+				{
+					"word": "semicircle",
+					"means": "half of a circle"
+				},
+				{
+					"word": "semicolon",
+					"means": "the mark ; that joins two closely related sentences"
+				},
+				{
+					"word": "semifinal",
+					"means": "one of the two games before the final"
+				},
+				{
+					"word": "semiprecious",
+					"means": "worth something, but less than a diamond or ruby"
+				},
+				{
+					"word": "hemisphere",
+					"means": "half of a ball, or half of the Earth"
+				},
+				{
+					"word": "multitude",
+					"means": "a very large number"
+				},
+				{
+					"word": "multimedia",
+					"means": "using sound, pictures and words together"
+				},
+				{
+					"word": "multilingual",
+					"means": "using several languages"
+				},
+				{
+					"word": "multicultural",
+					"means": "with people from many cultures"
+				},
+				{
+					"word": "omnivore",
+					"means": "an animal that eats both plants and meat"
+				},
+				{
+					"word": "omnipotent",
+					"means": "having all the power there is"
+				},
+				{
+					"word": "omnipresent",
+					"means": "found everywhere at once"
+				}
+			],
+			"spell": [
+				"semicircle",
+				"semicolon",
+				"semifinal",
+				"hemisphere",
+				"multitude",
+				"multilingual",
+				"multicultural",
+				"omnivore"
+			],
+			"tricky": [
+				"half",
+				"whole"
+			],
+			"sentences": [
+				"The omnivore slept in a semicircle.",
+				"A multitude watched the semifinal."
+			]
+		},
+		{
+			"focus": "Look back: hold, stretch, one and many",
+			"say": "Take each word apart before you read what it means. *Entertain* comes from holding people together, and *polyphonic* is made of many and sounds. Which three words here have the root that means hold?",
+			"read": [
+				"entertain",
+				"sustainable",
+				"tenacity",
+				"hypertension",
+				"extensively",
+				"intensify",
+				"monorail",
+				"monochrome",
+				"polyphonic",
+				"semiannual",
+				"multipurpose",
+				"omnidirectional"
+			],
+			"means": [
+				{
+					"word": "entertain",
+					"means": "to hold people's interest and give them fun"
+				},
+				{
+					"word": "sustainable",
+					"means": "able to keep going without running out"
+				},
+				{
+					"word": "tenacity",
+					"means": "the strength to hold on and not give up"
+				},
+				{
+					"word": "hypertension",
+					"means": "blood pressure that is too high"
+				},
+				{
+					"word": "extensively",
+					"means": "widely, or a great deal"
+				},
+				{
+					"word": "intensify",
+					"means": "to make or become stronger"
+				},
+				{
+					"word": "monorail",
+					"means": "a train that runs on one rail"
+				},
+				{
+					"word": "monochrome",
+					"means": "in shades of one color"
+				},
+				{
+					"word": "polyphonic",
+					"means": "with many tunes sounding at once"
+				},
+				{
+					"word": "semiannual",
+					"means": "happening twice a year"
+				},
+				{
+					"word": "multipurpose",
+					"means": "useful for many jobs"
+				},
+				{
+					"word": "omnidirectional",
+					"means": "working in all directions"
+				}
+			],
+			"spell": [
+				"entertain",
+				"sustainable",
+				"tenacity",
+				"extensively",
+				"intensify",
+				"monorail",
+				"monochrome",
+				"multipurpose"
+			],
+			"tricky": [
+				"minute",
+				"second"
+			],
+			"sentences": [
+				"The monorail was built to entertain visitors.",
+				"We use the multipurpose room extensively."
+			]
+		},
+		{
+			"focus": "Words for writing about a text",
+			"say": "A writer *implies*: hints without saying. A reader *infers*: works the hint out. When you *paraphrase*, you use your own words, and when you *cite*, you say where the idea came from.",
+			"read": [
+				"imply",
+				"implication",
+				"emphasize",
+				"emphasis",
+				"convey",
+				"excerpt",
+				"summarize",
+				"paraphrase",
+				"objective",
+				"subjective",
+				"cite",
+				"citation"
+			],
+			"means": [
+				{
+					"word": "imply",
+					"means": "to hint at something without saying it"
+				},
+				{
+					"word": "implication",
+					"means": "something hinted at, or a likely result"
+				},
+				{
+					"word": "emphasize",
+					"means": "to show that something is specially important"
+				},
+				{
+					"word": "emphasis",
+					"means": "extra force or attention given to something"
+				},
+				{
+					"word": "convey",
+					"means": "to get a feeling or an idea across"
+				},
+				{
+					"word": "excerpt",
+					"means": "a short piece taken from a longer text"
+				},
+				{
+					"word": "summarize",
+					"means": "to tell just the main points"
+				},
+				{
+					"word": "paraphrase",
+					"means": "to say it again in your own words"
+				},
+				{
+					"word": "objective",
+					"means": "based on facts and not on feelings"
+				},
+				{
+					"word": "subjective",
+					"means": "based on a person's feelings or opinions"
+				},
+				{
+					"word": "cite",
+					"means": "to name the source of an idea or a quote"
+				},
+				{
+					"word": "citation",
+					"means": "the note that says where a quote or fact came from"
+				}
+			],
+			"spell": [
+				"imply",
+				"implication",
+				"emphasize",
+				"emphasis",
+				"convey",
+				"excerpt",
+				"summarize",
+				"paraphrase"
+			],
+			"tricky": [
+				"quote",
+				"doubt"
+			],
+			"sentences": [
+				"Summarize the excerpt and then paraphrase one line.",
+				"What does the author imply, and where is the emphasis?"
+			]
+		},
+		{
+			"focus": "Latin: grad and gress",
+			"say": "*Grad* and *gress* mean step. When you *graduate*, you go up a step. When you *digress*, you step off the path of what you were saying.",
+			"read": [
+				"graduate",
+				"graduation",
+				"gradient",
+				"degrade",
+				"upgrade",
+				"centigrade",
+				"progression",
+				"regress",
+				"digress",
+				"transgress",
+				"aggression",
+				"ingredient"
+			],
+			"means": [
+				{
+					"word": "graduate",
+					"means": "to finish a school or a course"
+				},
+				{
+					"word": "graduation",
+					"means": "the ceremony for finishing school"
+				},
+				{
+					"word": "gradient",
+					"means": "how steep a slope is"
+				},
+				{
+					"word": "degrade",
+					"means": "to wear down or make worse"
+				},
+				{
+					"word": "upgrade",
+					"means": "to change to something better"
+				},
+				{
+					"word": "centigrade",
+					"means": "a scale with 100 steps between freezing and boiling water"
+				},
+				{
+					"word": "progression",
+					"means": "a steady move from one stage to the next"
+				},
+				{
+					"word": "regress",
+					"means": "to go back to an earlier, worse state"
+				},
+				{
+					"word": "digress",
+					"means": "to wander away from the subject"
+				},
+				{
+					"word": "transgress",
+					"means": "to break a rule or law"
+				},
+				{
+					"word": "aggression",
+					"means": "behavior that is ready to attack"
+				},
+				{
+					"word": "ingredient",
+					"means": "one of the things that goes into a mixture"
+				}
+			],
+			"spell": [
+				"graduate",
+				"graduation",
+				"gradient",
+				"upgrade",
+				"progression",
+				"digress",
+				"aggression",
+				"ingredient"
+			],
+			"tricky": [
+				"grammar",
+				"guard"
+			],
+			"sentences": [
+				"Do not digress during the graduation speech.",
+				"The last ingredient was an upgrade."
+			]
+		},
+		{
+			"focus": "Latin: curr and curs",
+			"say": "*Curr* and *curs* mean run. An electric *current* runs through a wire, and the *cursor* runs across the screen. The r is doubled in *current*, *occurring* and *recurrence*.",
+			"read": [
+				"current",
+				"currency",
+				"currently",
+				"recur",
+				"recurrence",
+				"concurrent",
+				"excursion",
+				"cursor",
+				"cursive",
+				"incur",
+				"precursor",
+				"curriculum"
+			],
+			"means": [
+				{
+					"word": "current",
+					"means": "water, air or electricity moving one way, or happening now"
+				},
+				{
+					"word": "currency",
+					"means": "the money a country uses"
+				},
+				{
+					"word": "currently",
+					"means": "now"
+				},
+				{
+					"word": "recur",
+					"means": "to happen again"
+				},
+				{
+					"word": "recurrence",
+					"means": "the happening of something again"
+				},
+				{
+					"word": "concurrent",
+					"means": "happening at the same time"
+				},
+				{
+					"word": "excursion",
+					"means": "a short trip for fun"
+				},
+				{
+					"word": "cursor",
+					"means": "the mark that shows your place on a screen"
+				},
+				{
+					"word": "cursive",
+					"means": "handwriting with joined letters"
+				},
+				{
+					"word": "incur",
+					"means": "to bring something unwelcome on yourself"
+				},
+				{
+					"word": "precursor",
+					"means": "something that comes before and leads to another"
+				},
+				{
+					"word": "curriculum",
+					"means": "the plan of what is taught"
+				}
+			],
+			"spell": [
+				"current",
+				"currency",
+				"currently",
+				"recur",
+				"recurrence",
+				"excursion",
+				"cursor",
+				"cursive"
+			],
+			"tricky": [
+				"occurred",
+				"beginning"
+			],
+			"sentences": [
+				"The current carried our boat on a long excursion.",
+				"Move the cursor to the word currency."
+			]
+		},
+		{
+			"focus": "Latin: clud, clus and clos",
+			"say": "These come from the Latin for shut. To *include* is to shut in, and to *exclude* is to shut out. A *recluse* shuts everyone out.",
+			"read": [
+				"include",
+				"inclusive",
+				"exclude",
+				"exclusive",
+				"exclusion",
+				"conclude",
+				"conclusive",
+				"seclude",
+				"recluse",
+				"preclude",
+				"enclosure",
+				"disclose"
+			],
+			"means": [
+				{
+					"word": "include",
+					"means": "to have or take in as a part"
+				},
+				{
+					"word": "inclusive",
+					"means": "open to everyone"
+				},
+				{
+					"word": "exclude",
+					"means": "to keep out"
+				},
+				{
+					"word": "exclusive",
+					"means": "for only a few people"
+				},
+				{
+					"word": "exclusion",
+					"means": "keeping someone or something out"
+				},
+				{
+					"word": "conclude",
+					"means": "to finish, or to decide after thinking"
+				},
+				{
+					"word": "conclusive",
+					"means": "settling the question for good"
+				},
+				{
+					"word": "seclude",
+					"means": "to keep away from other people"
+				},
+				{
+					"word": "recluse",
+					"means": "a person who lives alone and avoids others"
+				},
+				{
+					"word": "preclude",
+					"means": "to make something impossible"
+				},
+				{
+					"word": "enclosure",
+					"means": "a space with a wall or fence around it"
+				},
+				{
+					"word": "disclose",
+					"means": "to make something known that was hidden"
+				}
+			],
+			"spell": [
+				"include",
+				"inclusive",
+				"exclude",
+				"exclusive",
+				"exclusion",
+				"conclude",
+				"conclusive",
+				"enclosure"
+			],
+			"tricky": [
+				"close",
+				"clothes"
+			],
+			"sentences": [
+				"Please include everyone and exclude no one.",
+				"The enclosure is for the exclusive use of goats."
+			]
+		},
+		{
+			"focus": "Words for matter, energy and waves",
+			"say": "Everyday words do an exact job in science. *Potential* energy is stored and waiting, like the energy of a ball at the top of a hill. *Kinetic* energy is the energy of moving.",
+			"read": [
+				"molecule",
+				"density",
+				"reactant",
+				"conduction",
+				"radiation",
+				"kinetic",
+				"potential",
+				"acceleration",
+				"friction",
+				"amplitude",
+				"frequency",
+				"velocity"
+			],
+			"means": [
+				{
+					"word": "molecule",
+					"means": "a group of atoms joined together"
+				},
+				{
+					"word": "density",
+					"means": "how much matter is packed into a space"
+				},
+				{
+					"word": "reactant",
+					"means": "a substance that goes into a chemical reaction"
+				},
+				{
+					"word": "conduction",
+					"means": "heat or electricity passing through things that touch"
+				},
+				{
+					"word": "radiation",
+					"means": "energy that travels as waves or tiny particles"
+				},
+				{
+					"word": "kinetic",
+					"means": "to do with movement"
+				},
+				{
+					"word": "potential",
+					"means": "possible but not yet used"
+				},
+				{
+					"word": "acceleration",
+					"means": "how quickly something's speed or direction is changing"
+				},
+				{
+					"word": "friction",
+					"means": "the force that slows things rubbing together"
+				},
+				{
+					"word": "amplitude",
+					"means": "how tall a wave is, measured from the middle"
+				},
+				{
+					"word": "frequency",
+					"means": "how many waves pass each second"
+				},
+				{
+					"word": "velocity",
+					"means": "speed in a certain direction"
+				}
+			],
+			"spell": [
+				"molecule",
+				"density",
+				"radiation",
+				"kinetic",
+				"potential",
+				"acceleration",
+				"friction",
+				"amplitude"
+			],
+			"tricky": [
+				"liquid",
+				"weight"
+			],
+			"sentences": [
+				"Friction turned kinetic energy into heat.",
+				"The density of ice is lower than that of water."
+			]
+		},
+		{
+			"focus": "Look back: step, run and shut",
+			"say": "*Grad*, *gress*, *curs* and *clus* are all here, with some older roots beside them. A *cursory* look is one done at a run. A *retrograde* planet seems to step backward in the sky.",
+			"read": [
+				"undergraduate",
+				"biodegradable",
+				"retrograde",
+				"progressive",
+				"cursory",
+				"undercurrent",
+				"recurring",
+				"inconclusive",
+				"seclusion",
+				"unconventional",
+				"misconception",
+				"foreclose"
+			],
+			"means": [
+				{
+					"word": "undergraduate",
+					"means": "a college student who doesn't have a degree yet"
+				},
+				{
+					"word": "biodegradable",
+					"means": "able to rot away naturally"
+				},
+				{
+					"word": "retrograde",
+					"means": "moving backward"
+				},
+				{
+					"word": "progressive",
+					"means": "moving forward step by step"
+				},
+				{
+					"word": "cursory",
+					"means": "quick and not careful"
+				},
+				{
+					"word": "undercurrent",
+					"means": "a hidden flow beneath the surface"
+				},
+				{
+					"word": "recurring",
+					"means": "happening again and again"
+				},
+				{
+					"word": "inconclusive",
+					"means": "not settling the question"
+				},
+				{
+					"word": "seclusion",
+					"means": "being alone and away from others"
+				},
+				{
+					"word": "unconventional",
+					"means": "not following the usual way"
+				},
+				{
+					"word": "misconception",
+					"means": "a wrong idea that many people believe"
+				},
+				{
+					"word": "foreclose",
+					"means": "to take back a house when the loan isn't paid"
+				}
+			],
+			"spell": [
+				"biodegradable",
+				"progressive",
+				"recurring",
+				"inconclusive",
+				"seclusion",
+				"unconventional",
+				"misconception",
+				"foreclose"
+			],
+			"tricky": [
+				"library",
+				"February"
+			],
+			"sentences": [
+				"The test for biodegradable plastic was inconclusive.",
+				"A recurring dream broke her seclusion."
+			]
+		},
+		{
+			"focus": "Beginnings: ab and de",
+			"say": "*Ab* means away, and *de* means down or away. To *abduct* is to lead away, and to *descend* is to climb down. Not every *de* is this one, so test your guess against the sentence.",
+			"read": [
+				"absence",
+				"abstract",
+				"abnormal",
+				"abduct",
+				"absorb",
+				"absurd",
+				"descend",
+				"deplete",
+				"detach",
+				"decrease",
+				"demolish",
+				"deficient"
+			],
+			"means": [
+				{
+					"word": "absence",
+					"means": "being away"
+				},
+				{
+					"word": "abstract",
+					"means": "to do with ideas and not things you can touch"
+				},
+				{
+					"word": "abnormal",
+					"means": "not usual"
+				},
+				{
+					"word": "abduct",
+					"means": "to carry a person off by force"
+				},
+				{
+					"word": "absorb",
+					"means": "to soak up"
+				},
+				{
+					"word": "absurd",
+					"means": "so silly that it makes no sense"
+				},
+				{
+					"word": "descend",
+					"means": "to go down"
+				},
+				{
+					"word": "deplete",
+					"means": "to use up almost all of"
+				},
+				{
+					"word": "detach",
+					"means": "to take off or separate"
+				},
+				{
+					"word": "decrease",
+					"means": "to become smaller"
+				},
+				{
+					"word": "demolish",
+					"means": "to knock down completely"
+				},
+				{
+					"word": "deficient",
+					"means": "not having enough of something needed"
+				}
+			],
+			"spell": [
+				"absence",
+				"abnormal",
+				"absorb",
+				"descend",
+				"detach",
+				"decrease",
+				"demolish",
+				"deficient"
+			],
+			"tricky": [
+				"absent",
+				"desert"
+			],
+			"sentences": [
+				"A towel can absorb the water and decrease the mess.",
+				"Detach the rope before you descend."
+			]
+		},
+		{
+			"focus": "Around: circum and peri",
+			"say": "Latin *circum* and Greek *peri* both mean around. The *circumference* is the way around a circle. In *periscope*, which you met before, you look around a corner.",
+			"read": [
+				"circumference",
+				"circumstance",
+				"circumnavigate",
+				"circumspect",
+				"circular",
+				"circulate",
+				"circulation",
+				"circuit",
+				"periphery",
+				"peripheral",
+				"periodic",
+				"encircle"
+			],
+			"means": [
+				{
+					"word": "circumference",
+					"means": "the distance around a circle"
+				},
+				{
+					"word": "circumstance",
+					"means": "a fact or condition that surrounds an event"
+				},
+				{
+					"word": "circumnavigate",
+					"means": "to sail or fly all the way around"
+				},
+				{
+					"word": "circumspect",
+					"means": "careful to look around at the risks first"
+				},
+				{
+					"word": "circular",
+					"means": "shaped like a circle"
+				},
+				{
+					"word": "circulate",
+					"means": "to move around and around"
+				},
+				{
+					"word": "circulation",
+					"means": "the movement of blood around the body"
+				},
+				{
+					"word": "circuit",
+					"means": "a loop that electricity can flow around"
+				},
+				{
+					"word": "periphery",
+					"means": "the outer edge of something"
+				},
+				{
+					"word": "peripheral",
+					"means": "at the edge and not in the center"
+				},
+				{
+					"word": "periodic",
+					"means": "happening again after equal times"
+				},
+				{
+					"word": "encircle",
+					"means": "to make a ring around"
+				}
+			],
+			"spell": [
+				"circumference",
+				"circumstance",
+				"circular",
+				"circulate",
+				"circulation",
+				"circuit",
+				"peripheral",
+				"periodic"
+			],
+			"tricky": [
+				"circle",
+				"bicycle"
+			],
+			"sentences": [
+				"Measure the circumference of the circular pond.",
+				"The circuit helps the air circulate."
+			]
+		},
+		{
+			"focus": "Words for solving problems",
+			"say": "Engineers use these every day. The *criteria* are what a good answer must do, and the *constraints* are the limits, such as money and time. One is a *criterion*, and two are *criteria*.",
+			"read": [
+				"strategy",
+				"analyze",
+				"analytical",
+				"evaluate",
+				"criterion",
+				"criteria",
+				"constraint",
+				"modify",
+				"adapt",
+				"feasible",
+				"optimal",
+				"prototype"
+			],
+			"means": [
+				{
+					"word": "strategy",
+					"means": "a plan for reaching a goal"
+				},
+				{
+					"word": "analyze",
+					"means": "to look closely at the parts to understand the whole"
+				},
+				{
+					"word": "analytical",
+					"means": "good at thinking through the parts of a problem"
+				},
+				{
+					"word": "evaluate",
+					"means": "to judge how good something is"
+				},
+				{
+					"word": "criterion",
+					"means": "one standard used to judge something"
+				},
+				{
+					"word": "criteria",
+					"means": "the standards used to judge something"
+				},
+				{
+					"word": "constraint",
+					"means": "a limit on what you can do"
+				},
+				{
+					"word": "modify",
+					"means": "to change something a little"
+				},
+				{
+					"word": "adapt",
+					"means": "to change to fit a new situation"
+				},
+				{
+					"word": "feasible",
+					"means": "possible to do"
+				},
+				{
+					"word": "optimal",
+					"means": "the best possible"
+				},
+				{
+					"word": "prototype",
+					"means": "a first model made for testing"
+				}
+			],
+			"spell": [
+				"strategy",
+				"analyze",
+				"analytical",
+				"evaluate",
+				"criteria",
+				"constraint",
+				"modify",
+				"adapt"
+			],
+			"tricky": [
+				"design",
+				"guess"
+			],
+			"sentences": [
+				"Analyze the problem before you choose a strategy.",
+				"Modify the design if it fails the criteria."
+			]
+		},
+		{
+			"focus": "Words for what people are like",
+			"say": "A precise word does the work of a sentence. *Meticulous* is careful about every tiny detail. *Impetuous* is leaping before you look. Which of these would your friends choose for you?",
+			"read": [
+				"ambitious",
+				"arrogant",
+				"compassionate",
+				"diligent",
+				"humble",
+				"impetuous",
+				"meticulous",
+				"resourceful",
+				"ruthless",
+				"timid",
+				"cynical",
+				"gracious"
+			],
+			"means": [
+				{
+					"word": "ambitious",
+					"means": "wanting very much to succeed"
+				},
+				{
+					"word": "arrogant",
+					"means": "thinking you are better than everyone else"
+				},
+				{
+					"word": "compassionate",
+					"means": "caring about others who are suffering"
+				},
+				{
+					"word": "diligent",
+					"means": "working hard and steadily"
+				},
+				{
+					"word": "humble",
+					"means": "not thinking too much of yourself"
+				},
+				{
+					"word": "impetuous",
+					"means": "acting suddenly, without thinking"
+				},
+				{
+					"word": "meticulous",
+					"means": "careful about every small detail"
+				},
+				{
+					"word": "resourceful",
+					"means": "good at finding ways to solve problems"
+				},
+				{
+					"word": "ruthless",
+					"means": "showing no pity"
+				},
+				{
+					"word": "timid",
+					"means": "shy and easily frightened"
+				},
+				{
+					"word": "cynical",
+					"means": "believing that people only act for themselves"
+				},
+				{
+					"word": "gracious",
+					"means": "polite and kind, even when it's hard"
+				}
+			],
+			"spell": [
+				"ambitious",
+				"arrogant",
+				"compassionate",
+				"diligent",
+				"humble",
+				"meticulous",
+				"resourceful",
+				"ruthless"
+			],
+			"tricky": [
+				"stubborn",
+				"jealous"
+			],
+			"sentences": [
+				"The diligent spider was meticulous.",
+				"He was ambitious but humble."
+			]
+		},
+		{
+			"focus": "The words people miss most",
+			"say": "Good spellers get these wrong. Find the trap in each one and give it a silly picture or a rhyme. A *sergeant* has *serge* and *ant* in it. *Vacuum* has two u's.",
+			"read": [
+				"camouflage",
+				"etiquette",
+				"fluorescent",
+				"foreigner",
+				"leisure",
+				"jewelry",
+				"nuisance",
+				"perseverance",
+				"sergeant",
+				"thorough",
+				"vacuum",
+				"vengeance"
+			],
+			"means": [
+				{
+					"word": "camouflage",
+					"means": "colors or shapes that help something hide"
+				},
+				{
+					"word": "etiquette",
+					"means": "the rules of polite behavior"
+				},
+				{
+					"word": "fluorescent",
+					"means": "giving off a bright glow under light"
+				},
+				{
+					"word": "foreigner",
+					"means": "a person from another country"
+				},
+				{
+					"word": "leisure",
+					"means": "free time"
+				},
+				{
+					"word": "jewelry",
+					"means": "rings, necklaces and things like them"
+				},
+				{
+					"word": "nuisance",
+					"means": "something annoying"
+				},
+				{
+					"word": "perseverance",
+					"means": "going on trying when it is hard"
+				},
+				{
+					"word": "sergeant",
+					"means": "an officer in the police or army"
+				},
+				{
+					"word": "thorough",
+					"means": "done completely and with care"
+				},
+				{
+					"word": "vacuum",
+					"means": "a space with nothing in it, not even air"
+				},
+				{
+					"word": "vengeance",
+					"means": "hurting someone because they hurt you"
+				}
+			],
+			"spell": [
+				"camouflage",
+				"foreigner",
+				"jewelry",
+				"nuisance",
+				"perseverance",
+				"sergeant",
+				"thorough",
+				"vacuum"
+			],
+			"tricky": [
+				"weird",
+				"truly"
+			],
+			"sentences": [
+				"The foreigner had camouflage and jewelry.",
+				"A thorough search takes perseverance."
+			]
+		},
+		{
+			"focus": "A year of roots",
+			"say": "The last week is a test of your root box, with a new word for each of your big families. Try to explain all twelve before you read what they mean. *Malodorous* should be easy, if you hold your nose.",
+			"read": [
+				"malodorous",
+				"benefactors",
+				"asynchronous",
+				"apathetic",
+				"contravene",
+				"immovable",
+				"indispensable",
+				"incorrigible",
+				"preconceived",
+				"tenure",
+				"ostensible",
+				"circumscribe"
+			],
+			"means": [
+				{
+					"word": "malodorous",
+					"means": "having a bad smell"
+				},
+				{
+					"word": "benefactors",
+					"means": "people who give help or money"
+				},
+				{
+					"word": "asynchronous",
+					"means": "not happening at the same time"
+				},
+				{
+					"word": "apathetic",
+					"means": "not interested in anything"
+				},
+				{
+					"word": "contravene",
+					"means": "to go against a rule or law"
+				},
+				{
+					"word": "immovable",
+					"means": "impossible to move"
+				},
+				{
+					"word": "indispensable",
+					"means": "so useful that you can't do without it"
+				},
+				{
+					"word": "incorrigible",
+					"means": "so bad that nobody can put it right"
+				},
+				{
+					"word": "preconceived",
+					"means": "decided before you know the facts"
+				},
+				{
+					"word": "tenure",
+					"means": "the holding of a job or a position"
+				},
+				{
+					"word": "ostensible",
+					"means": "seeming true, but perhaps only a show"
+				},
+				{
+					"word": "circumscribe",
+					"means": "to draw a line around, or to limit"
+				}
+			],
+			"spell": [
+				"malodorous",
+				"benefactors",
+				"apathetic",
+				"contravene",
+				"immovable",
+				"indispensable",
+				"preconceived",
+				"circumscribe"
+			],
+			"tricky": [
+				"eighth",
+				"ninth"
+			],
+			"sentences": [
+				"The malodorous cheese was immovable.",
+				"Our benefactors are indispensable."
+			]
+		}
+	]
+}

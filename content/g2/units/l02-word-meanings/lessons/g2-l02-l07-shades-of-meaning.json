@@ -1,0 +1,138 @@
+{
+  "id": "g2-l02-l07",
+  "order": 7,
+  "title": "Shades of meaning",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.2.5.b", "L.2.6"],
+  "objective": "Your child tells apart closely related verbs (toss, throw, hurl; whisper, say, shout) and adjectives (thin, slender, skinny, scrawny; annoyed, angry, furious) by how strong they are and what feeling they carry. Your child lines the words up from weaker to stronger, chooses the word that fits a sentence best, and uses exact verbs, adjectives and adverbs in their own descriptions.",
+  "objectiveChild": "I can tell how words that mean almost the same are different and choose the best one.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "16 index cards",
+    "A marker",
+    "A long strip of paper for a word line",
+    "Tape",
+    "A soft ball or a pair of rolled-up socks",
+    "A couch cushion",
+    "Paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "shades of meaning", "meaning": "Small differences between words that mean almost the same thing."},
+    {"word": "hurl", "meaning": "To throw something very hard and far, with all your strength."},
+    {"word": "toss", "meaning": "To throw something gently and not far."},
+    {"word": "slender", "meaning": "Thin in a graceful, pleasing way, like a slender flower stem."},
+    {"word": "scrawny", "meaning": "Too thin, in a weak or bony way, like a scrawny stray kitten."},
+    {"word": "furious", "meaning": "Very, very angry."}
+  ],
+  "prerequisites": ["g2-l02-l06"],
+  "checks": [
+    {
+      "id": "g2-l02-l07-c1",
+      "prompt": "Mix up cards for throw, hurl and toss. Say: 'Put these in order from the gentlest to the hardest. Then show me each one with the ball.'",
+      "lookFor": "toss, throw, hurl, acted out from a soft underhand toss to a hard, far hurl.",
+      "ifNotYet": "Play Act the word for a few days with one set at a time (toss, throw, hurl; whisper, say, shout), then line the cards up together.",
+      "standards": ["L.2.5.b"],
+      "milestone": "Secure: the right order and actions, with no hint."
+    },
+    {
+      "id": "g2-l02-l07-c2",
+      "prompt": "Say: 'A ballet dancer has long, graceful arms. A stray kitten hasn't eaten for days. Which one is slender and which one is scrawny? How are those words different?'",
+      "lookFor": "The dancer's arms are slender and the kitten is scrawny; slender sounds graceful and nice, scrawny means too thin and weak.",
+      "ifNotYet": "Use the word line with thin, slender, skinny and scrawny for a few days, describing things and animals: a slender vase, a skinny branch, a scrawny chick.",
+      "standards": ["L.2.5.b"],
+      "milestone": "Secure: matches both and explains the difference, with no hint."
+    },
+    {
+      "id": "g2-l02-l07-c3",
+      "prompt": "Say: 'Tell me about a storm in two sentences. Use one strong verb and one word that tells how.'",
+      "lookFor": "An exact verb and an adverb, such as The wind howled loudly. Rain pounded hard on the roof.",
+      "ifNotYet": "During read-alouds for a week, collect strong verbs (howled, crept, gobbled) on cards and use one in a sentence each day.",
+      "standards": ["L.2.6"],
+      "milestone": "Secure: a strong verb and an adverb used correctly."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-l02-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Shades of meaning",
+        "instructions_parent": "Read each problem aloud, or let your child read it. Your child writes the words in order or circles the word that fits. Let them act out or say the words with their voice to feel the difference.",
+        "items": [
+          {"type": "problem", "text": "Put in order from gentlest to hardest: hurl, toss, throw.\n______  ______  ______", "answer": "none"},
+          {"type": "problem", "text": "Put in order from quietest to loudest: shout, whisper, say.\n______  ______  ______", "answer": "none"},
+          {"type": "problem", "text": "Tomás's little brother knocked over his tower of blocks. Put these in order from a little mad to the most mad: furious, annoyed, angry.\n______  ______  ______", "answer": "none"},
+          {"type": "choice", "text": "Which word fits? The pitcher ______ the ball as hard as possible.", "choices": ["tossed", "hurled"]},
+          {"type": "choice", "text": "Which word fits? Zainab is standing right next to you and asks, \"Please ______ me the keys.\"", "choices": ["toss", "hurl"]},
+          {"type": "choice", "text": "Which word fits? The ______ giraffe had a long, graceful neck.", "choices": ["slender", "scrawny"]},
+          {"type": "choice", "text": "Which word fits? The ______ chick was weak and needed food.", "choices": ["slender", "scrawny"]},
+          {"type": "problem", "text": "Aiyana is very hungry after swimming. Put in order from smallest bites to biggest: gobble, nibble, eat.\n______  ______  ______", "answer": "none"},
+          {"type": "problem", "text": "Make this sentence more exact by changing the verb: The dog ate its food.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Describe a windy day in one sentence with a strong verb and a word that tells how.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Toss, throw and hurl all mean to send something through the air. They are not quite the same.", "show": {"text": "toss, throw, hurl"}},
+      {
+        "type": "order",
+        "say": "Put the words in order, from the gentlest to the hardest.",
+        "items": [{"text": "toss"}, {"text": "throw"}, {"text": "hurl"}],
+        "hints": ["Which word is soft and gentle, like passing keys to someone?", "Hurl means with all your strength. Where does it go?"]
+      },
+      {
+        "type": "choose",
+        "say": "Maya wanted the ball to fly far over the fence, so she ___ it with all her strength. Which word fits best?",
+        "options": [{"text": "tossed"}, {"text": "hurled"}],
+        "answer": 1,
+        "hints": ["Was it a gentle throw or a very hard throw?", "Which word means to throw hard and far?"]
+      },
+      {
+        "type": "choose",
+        "say": "Grandpa gently ___ a few crumbs to the ducks. Which word fits best?",
+        "options": [{"text": "tossed"}, {"text": "hurled"}, {"text": "slammed"}],
+        "answer": 0,
+        "hints": ["The word gently is a clue. Was it hard or soft?", "Which word means to throw gently, not far?"]
+      },
+      {
+        "type": "order",
+        "say": "Put the words in order, from the quietest to the loudest.",
+        "items": [{"text": "whisper"}, {"text": "say"}, {"text": "shout"}],
+        "hints": ["Which one do you do in a library?", "Which one do you do to call someone across a field?"]
+      },
+      {
+        "type": "choose",
+        "say": "The lost kitten had not eaten for days. It was so thin that you could feel its bones. Which word fits best?",
+        "options": [{"text": "scrawny"}, {"text": "slender"}],
+        "answer": 0,
+        "hints": ["Is the kitten thin in a graceful way or in a weak, hungry way?", "Which word means too thin and bony?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word means thin in a graceful, pretty way, like a flower stem?",
+        "options": [{"text": "scrawny"}, {"text": "slender"}],
+        "answer": 1,
+        "hints": ["One word sounds kind and graceful. One sounds weak and bony.", "Would you call a lovely tall flower scrawny?"]
+      },
+      {
+        "type": "order",
+        "say": "Put the words in order, from a little bit angry to the angriest.",
+        "items": [{"text": "annoyed"}, {"text": "angry"}, {"text": "furious"}],
+        "hints": ["Which one is how you feel when your sock is wet: a little bothered?", "Furious means very, very angry. Where does it go?"]
+      },
+      {
+        "type": "choose",
+        "say": "The mouse crept ___ past the sleeping cat. Which word fits best?",
+        "options": [{"text": "loudly"}, {"text": "angrily"}, {"text": "quietly"}],
+        "answer": 2,
+        "hints": ["The cat is sleeping. Does the mouse want to wake it?", "Which word tells how you move so no one hears you?"]
+      },
+      {"type": "done", "say": "You chose the exact word, like a real author!", "offscreen": "Act the word: call out toss, throw or hurl, or whisper, say or shout, and your child does it with a soft ball or their voice. Then swap."}
+    ]
+  }
+}

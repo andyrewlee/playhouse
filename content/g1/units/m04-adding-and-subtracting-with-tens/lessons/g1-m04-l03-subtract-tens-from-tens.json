@@ -1,0 +1,155 @@
+{
+  "id": "g1-m04-l03",
+  "order": 3,
+  "title": "Subtract tens from tens",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["1.NBT.C.6", "MP2"],
+  "objective": "Your child subtracts a tens number from a tens number between 10 and 90, such as 80 - 30 or 50 - 50, with answers of zero or more. They use bundles, drawings and jumps back on the 120 chart, see that 8 tens take away 3 tens is 5 tens, and check by adding.",
+  "objectiveChild": "I can take tens away from tens.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "9 small zip bags or paper lunch bags",
+    "90 crackers, pretzels or pieces of dried pasta",
+    "The bundles of ten and loose sticks",
+    "A 120 chart on paper: 12 rows of 10 boxes, numbered 1 to 120",
+    "A small toy to hop along the chart",
+    "Index cards",
+    "Paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "subtract", "meaning": "Take some away and find how many are left."},
+    {"word": "difference", "meaning": "The answer to a subtraction: how many are left, or how many more one number is than the other."},
+    {"word": "zero", "meaning": "None at all. 40 - 40 is 0."}
+  ],
+  "prerequisites": ["g1-m04-l02", "g1-m01-l04"],
+  "checks": [
+    {
+      "id": "g1-m04-l03-c1",
+      "prompt": "Write 80 - 50. Say: 'Solve it. Show me with bundles or a drawing.'",
+      "lookFor": "30, found by taking 5 bundles away from 8 bundles (or crossing out 5 of 8 long lines) and counting the 3 tens left.",
+      "ifNotYet": "Play Bundle Takeaway (in this lesson's hands-on activities) for a week, saying '8 tens take away 5 tens is 3 tens' each time.",
+      "standards": ["1.NBT.C.6"],
+      "milestone": "Both checks right on one day, working in tens."
+    },
+    {
+      "id": "g1-m04-l03-c2",
+      "prompt": "Say: 'What is 60 - 60? What is 90 - 20? How can you check 90 - 20 with adding?'",
+      "lookFor": "0 and 70, and checks with 70 + 20 = 90 or 20 + 70 = 90.",
+      "ifNotYet": "Each day for a week, solve two tens subtractions with bundles and then put the bundles back to show the adding fact. Then ask again.",
+      "standards": ["1.NBT.C.6"],
+      "milestone": "Both checks right on one day, working in tens."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-m04-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Subtract tens from tens",
+        "instructions_parent": "Your child writes each answer in the box. Bundles, a drawing or the hundred chart are all fine. Read problem 9 aloud if needed.",
+        "items": [
+          {"type": "equation", "expression": "40 - 10 = ___", "text": "Sofía had 40 cents. She spent 10 cents on a pencil. How many cents are left?"},
+          {"type": "equation", "expression": "60 - 30 = ___"},
+          {"type": "equation", "expression": "90 - 70 = ___"},
+          {"type": "equation", "expression": "50 - 50 = ___"},
+          {"type": "equation", "expression": "80 - 40 = ___"},
+          {"type": "equation", "expression": "70 - 20 = ___"},
+          {"type": "equation", "expression": "90 - 10 = ___"},
+          {"type": "equation", "expression": "50 - 40 = ___", "text": "A jar holds 50 marbles. Arjun takes out 40. How many are left in the jar?"},
+          {"type": "problem", "text": "70 kids came to the school fair. 30 went home before lunch. How many kids are still at the fair?", "answer": "box", "work": 0.6},
+          {"type": "equation", "expression": "80 - ___ = 20", "text": "Arjun had 80 stickers. He gave some away and has 20 left. How many did he give away?"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "7 tens take away 3 tens is 4 tens.", "show": {"text": "70 - 30 = 40"}},
+      {
+        "type": "equation",
+        "say": "80 take away 30 is what number?",
+        "a": 80,
+        "b": 30,
+        "op": "-",
+        "options": [5, 50, 110],
+        "answer": 50,
+        "hints": [
+          "80 is 8 tens and 30 is 3 tens.",
+          "8 take away 3 is how many? Now make that many tens."
+        ],
+        "praise": "8 tens take away 3 tens is 5 tens."
+      },
+      {
+        "type": "equation",
+        "say": "90 minus 60 is what number?",
+        "a": 90,
+        "b": 60,
+        "op": "-",
+        "options": [3, 30, 150],
+        "answer": 30,
+        "hints": [
+          "How many tens in 90? How many tens in 60?",
+          "Take 6 tens away from 9 tens. How many tens are left?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Mia has 40 stickers. She gives 40 away. How many are left?",
+        "a": 40,
+        "b": 40,
+        "op": "-",
+        "options": [0, 4, 80],
+        "answer": 0,
+        "hints": [
+          "How many tens does Mia start with? How many tens does she give away?",
+          "If every bundle is gone, what number means none?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which fact helps you solve 50 - 20?",
+        "options": [{"text": "5 - 2 = 3"}, {"text": "5 + 2 = 7"}, {"text": "50 - 2 = 48"}],
+        "answer": 0,
+        "hints": [
+          "50 is 5 tens and 20 is 2 tens.",
+          "You take 2 tens away from 5 tens. Which fact takes 2 away from 5?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "70 minus what number is 20?",
+        "a": 70,
+        "b": 50,
+        "op": "-",
+        "unknown": "b",
+        "options": [5, 50, 90],
+        "answer": 50,
+        "hints": [
+          "Think adding: 20 plus how many tens makes 70?",
+          "Count by tens from 20 up to 70. How many tens did you count?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Count by tens to 90. Which numbers are missing?",
+        "from": 0,
+        "to": 90,
+        "step": 10,
+        "missing": [20, 60],
+        "options": [20, 25, 60],
+        "hints": [
+          "Every number on this line ends in 0.",
+          "Which tens numbers come between 10 and 30, and between 50 and 70?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You took tens away from tens.",
+        "offscreen": "Line up some bundles or stacks of 10 blocks. Take some stacks away and say the subtraction: 6 tens take away 2 tens is 4 tens."
+      }
+    ]
+  }
+}

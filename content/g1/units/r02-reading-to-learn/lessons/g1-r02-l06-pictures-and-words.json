@@ -1,0 +1,163 @@
+{
+  "id": "g1-r02-l06",
+  "order": 6,
+  "title": "What the pictures tell and what the words tell",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.1.6", "RI.1.7"],
+  "objective": "Your child tells apart the information they get from the pictures in a text and the information they get from the words. Then they use the pictures and the details in the words together to describe the key ideas of a text about how a caterpillar becomes a butterfly.",
+  "objectiveChild": "I can tell what I learn from the pictures and what I learn from the words, and use both to explain an idea.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The text From Caterpillar to Butterfly in this lesson, copied or printed in large type",
+    "The 4 pictures for the text, drawn on paper",
+    "Crayons",
+    "Two sheets of paper labeled Pictures and Words",
+    "Two sheets of plain paper",
+    "Sticky notes",
+    "A pencil",
+    "10 slips of paper",
+    "A paper plate",
+    "A marker",
+    "A paper fastener"
+  ],
+  "vocabulary": [
+    {"word": "illustration", "meaning": "A picture or drawing in a book."},
+    {"word": "caterpillar", "meaning": "A young butterfly or moth that looks like a soft, crawly worm and eats leaves."},
+    {"word": "chrysalis", "meaning": "A hard case a caterpillar makes, where it changes into a butterfly."},
+    {"word": "shed", "meaning": "Let something fall off, like an old skin."}
+  ],
+  "prerequisites": ["g1-r02-l05"],
+  "checks": [
+    {
+      "id": "g1-r02-l06-c1",
+      "prompt": "Ask: 'What did you learn from the pictures that the words don't tell? What did you learn from the words that the pictures can't show?'",
+      "lookFor": "From the pictures: the colors, such as the striped caterpillar, the green chrysalis with gold dots or the orange and black butterfly. From the words: that the caterpillar sheds its skin, that the butterfly's wings are wet at first, or that it is hungry.",
+      "ifNotYet": "Cover the pictures and read one sentence. Ask 'Did the words tell the color?' Then uncover the picture: 'Where did the color come from?'",
+      "standards": ["RI.1.6"],
+      "milestone": "Names one fact from the pictures and one from the words, and says which is which."
+    },
+    {
+      "id": "g1-r02-l06-c2",
+      "prompt": "Point to Picture 3. Ask: 'Use the picture and the words to tell me what a chrysalis is and what happens inside it.'",
+      "lookFor": "A hard case hanging upside down from a twig, green with gold dots, where the caterpillar's body changes into a butterfly; your child uses both the picture and the words.",
+      "ifNotYet": "Ask two narrow questions: 'What does the picture show the chrysalis hanging from?' and 'What do the words say happens inside?' Then put them together.",
+      "standards": ["RI.1.7"],
+      "milestone": "Describes a key idea using a detail from a picture and a detail from the words."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-r02-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "What the pictures tell and what the words tell",
+        "instructions_parent": "Reread the text with the four pictures you drew. Then read each item aloud. For 1 to 6, your child circles Pictures or Words, whichever told them. For 7 to 9, they answer out loud using both, pointing to each picture.",
+        "items": [
+          {"type": "passage", "part": "From Caterpillar to Butterfly"},
+          {"type": "choice", "text": "Ravi says the egg is smaller than a pea. Did he learn that from the pictures or the words?", "choices": ["Pictures", "Words"]},
+          {"type": "choice", "text": "A caterpillar hatches a few days after the egg is laid.", "choices": ["Pictures", "Words"]},
+          {"type": "choice", "text": "Kalani draws the caterpillar with yellow, black and white stripes. Did Kalani learn those colors from the pictures or the words?", "choices": ["Pictures", "Words"]},
+          {"type": "choice", "text": "The caterpillar sheds its skin several times.", "choices": ["Pictures", "Words"]},
+          {"type": "choice", "text": "The chrysalis has tiny gold dots.", "choices": ["Pictures", "Words"]},
+          {"type": "choice", "text": "Bea tells her little brother that the butterfly waits for its wings to dry. Did she learn that from the pictures or the words?", "choices": ["Pictures", "Words"]},
+          {"type": "oral", "text": "Describe the caterpillar: what it looks like and what it does."},
+          {"type": "oral", "text": "Describe the butterfly when it first comes out, and later."},
+          {"type": "oral", "text": "Tell how a caterpillar becomes a butterfly, using all 4 pictures and the words."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read From Caterpillar to Butterfly together, with the 4 pictures, before this game. Your child sorts what the pictures show from what the words tell.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "In an information text, the pictures teach you things, and the words teach you things. Sometimes they teach different things.",
+        "show": [{"picture": "caterpillar"}, {"picture": "butterfly"}]
+      },
+      {
+        "type": "story",
+        "say": "Listen to the words again.",
+        "pages": [
+          {"say": "A butterfly lays a tiny egg on a leaf. A little caterpillar hatches out.", "picture": "leaf"},
+          {"say": "The caterpillar eats and eats. It grows so fast that it sheds its old skin.", "picture": "caterpillar"},
+          {"say": "It hangs from a twig and makes a hard case called a chrysalis. Inside, its body changes.", "picture": "tree"},
+          {"say": "A butterfly climbs out. Its wings are wet at first. When they dry, it flies away.", "picture": "butterfly"}
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Where did you learn that the caterpillar has yellow, black and white stripes?",
+        "options": [{"text": "From the pictures"}, {"text": "From the words"}],
+        "answer": 0,
+        "hints": [
+          "Do the words say any colors at all?",
+          "Think of Picture 2. What did you see on the caterpillar?"
+        ],
+        "praise": "Yes. The words never say the colors. The picture showed the stripes."
+      },
+      {
+        "type": "choose",
+        "say": "Where did you learn that the caterpillar sheds its skin?",
+        "options": [{"text": "From the pictures"}, {"text": "From the words"}],
+        "answer": 1,
+        "hints": [
+          "Can a picture show something happening over and over, many times?",
+          "Listen again: 'It grows so fast that it sheds its old skin.' Was that a picture or a sentence?"
+        ],
+        "praise": "Right. The words told you that."
+      },
+      {
+        "type": "sort",
+        "say": "Did you learn it from the pictures or from the words?",
+        "bins": [{"text": "Pictures"}, {"text": "Words"}],
+        "items": [
+          {"text": "The chrysalis is green with gold dots.", "bin": 0},
+          {"text": "The butterfly's wings are wet at first.", "bin": 1},
+          {"text": "The butterfly is orange and black.", "bin": 0},
+          {"text": "The caterpillar is very hungry.", "bin": 1}
+        ],
+        "hints": [
+          "Is the card about a color? The words never tell colors.",
+          "Is the card about something you can't see in a still picture, like a feeling or a change? That came from the words."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Use the pictures and the words. What is a chrysalis?",
+        "options": [
+          {"text": "A kind of flower"},
+          {"text": "A nest for eggs"},
+          {"text": "A hard case where the caterpillar changes"}
+        ],
+        "answer": 2,
+        "hints": [
+          "In Picture 3, what is hanging from the twig?",
+          "The words say the caterpillar's body changes inside it. Which answer fits?"
+        ],
+        "praise": "Yes. You used the picture and the words together."
+      },
+      {
+        "type": "order",
+        "say": "Put the butterfly's life in order.",
+        "items": [
+          {"text": "Egg on a leaf"},
+          {"text": "Hungry caterpillar"},
+          {"text": "Chrysalis on a twig"},
+          {"text": "Butterfly"}
+        ],
+        "hints": [
+          "What hatches the caterpillar? Start there.",
+          "The butterfly climbs out of something. What does it climb out of?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You used the pictures and the words to learn about butterflies!",
+        "offscreen": "Look at a picture in any book. Tell a grown-up one thing the picture shows that the words don't say."
+      }
+    ]
+  }
+}

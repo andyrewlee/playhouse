@@ -1,0 +1,148 @@
+{
+  "id": "g2-m03-l02",
+  "order": 2,
+  "title": "Hundreds from 100 to 900",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.NBT.A.1.b", "2.NBT.A.1.a"],
+  "objective": "Your child learns that 100, 200, 300 and on to 900 mean one to nine hundreds, with 0 tens and 0 ones. They write each hundreds number with two zeros, read the zeros as empty tens and ones places, and see that each hundred is still ten tens.",
+  "objectiveChild": "I can show and write the hundreds from 100 to 900.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "Three index cards showing 3, 30 and 300",
+    "The paper place-value pieces",
+    "The place-value mat",
+    "18 index cards for the match game",
+    "A bag of dry pasta or beans",
+    "3 small zip bags or cups",
+    "A marker",
+    "A pencil and paper"
+  ],
+  "vocabulary": [
+    {"word": "hundreds number", "meaning": "A number made only of hundreds, such as 100, 200 or 700. It has 0 tens and 0 ones."},
+    {"word": "zero", "meaning": "The digit 0. In 400 the zeros say there are no tens and no ones."}
+  ],
+  "prerequisites": ["g2-m03-l01"],
+  "checks": [
+    {
+      "id": "g2-m03-l02-c1",
+      "prompt": "Lay out 6 hundred squares. Say: 'What number is this? How many tens and how many ones?'",
+      "lookFor": "600, and 6 hundreds, 0 tens and 0 ones.",
+      "ifNotYet": "Count hundred squares by hundreds every day for a week, writing each total on the mat with a 0 under Tens and a 0 under Ones.",
+      "standards": ["2.NBT.A.1.b"],
+      "milestone": "All checks right on one day, writing two zeros without a reminder."
+    },
+    {
+      "id": "g2-m03-l02-c2",
+      "prompt": "Say: 'Write the number for 9 hundreds. What does the 9 mean? Why are there zeros?'",
+      "lookFor": "900. The 9 means 9 hundreds, and the zeros show 0 tens and 0 ones.",
+      "ifNotYet": "Play Hundreds Match (in this lesson's hands-on activities) for a week, then try again.",
+      "standards": ["2.NBT.A.1.b"],
+      "milestone": "All checks right on one day, writing two zeros without a reminder."
+    },
+    {
+      "id": "g2-m03-l02-c3",
+      "prompt": "Show 3 hundred squares. Say: 'How many tens strips would cover these squares?'",
+      "lookFor": "30, because each hundred is 10 tens. Your child may count by tens to 300 to check.",
+      "ifNotYet": "Lay ten tens strips on each hundred square, one square at a time, and count the strips by tens. Do this a few times in a week.",
+      "standards": ["2.NBT.A.1.a"],
+      "milestone": "All checks right on one day, writing two zeros without a reminder."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m03-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Hundreds from 100 to 900",
+        "instructions_parent": "Read each problem aloud if your child needs it. Your child writes or circles each answer. Keep base-ten pieces or paper hundred squares nearby to build with.",
+        "items": [
+          {"type": "problem", "text": "4 boxes of 100 pencils. How many pencils?", "answer": "box", "visual": {"kind": "base-ten", "hundreds": 4, "tens": 0, "ones": 0}},
+          {"type": "problem", "text": "Write the number for 1 hundred.", "answer": "box"},
+          {"type": "problem", "text": "What does 500 mean in hundreds, tens and ones?\n___ hundreds   ___ tens   ___ ones", "answer": "none"},
+          {"type": "problem", "text": "Write the number for 8 hundreds, 0 tens, 0 ones.", "answer": "box"},
+          {"type": "choice", "text": "Which is 2 hundreds? Circle it.", "choices": ["2", "20", "200"]},
+          {"type": "problem", "text": "Missing hundreds: 100, 200, ___, 400, ___, 600", "answer": "none"},
+          {"type": "problem", "text": "How many tens are in 100?", "answer": "box"},
+          {"type": "problem", "text": "Four dollars is 400 cents. How many dimes is that?", "answer": "box"},
+          {"type": "problem", "text": "Ellie has 7 boxes of 100 stickers. How many stickers?", "answer": "box"},
+          {"type": "problem", "text": "Kai wrote three hundred as 3100. What would you tell Kai?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Each square is a hundred. 3 hundreds is written 300.", "show": {"text": "3 hundreds = 300"}},
+      {
+        "type": "choose",
+        "say": "Tap the number for 7 hundreds.",
+        "options": [{"text": "70"}, {"text": "700"}, {"text": "7000"}],
+        "answer": 1,
+        "hints": [
+          "A hundreds number has three digits. Which options have three digits?",
+          "The 7 goes in the hundreds place. What goes in the tens and ones places when there are none?"
+        ],
+        "praise": "7 hundreds, 0 tens, 0 ones. You wrote both zeros."
+      },
+      {
+        "type": "choose",
+        "say": "What does 300 mean?",
+        "options": [{"text": "3 hundreds, 0 tens, 0 ones"}, {"text": "3 hundreds, 3 tens, 3 ones"}, {"text": "30 hundreds"}],
+        "answer": 0,
+        "hints": [
+          "Read the digits of 300 from the left. What is the hundreds digit?",
+          "The tens digit and the ones digit are both 0. How many tens and ones is that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many tens are in 200?",
+        "options": [{"text": "2"}, {"text": "20"}, {"text": "200"}],
+        "answer": 1,
+        "hints": [
+          "One hundred is ten tens. How many hundreds are in 200?",
+          "Each hundred square is covered by 10 tens strips. Count the strips on 2 hundred squares by tens."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Count by hundreds. Which numbers are missing?",
+        "from": 0,
+        "to": 1000,
+        "step": 100,
+        "missing": [400, 800],
+        "options": [400, 480, 800],
+        "hints": [
+          "Say the hundreds from the start: 100, 200, 300. What comes after 300?",
+          "After 700 comes the next hundred. How many hundreds will that be?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the number that is 8 hundreds, 0 tens and 0 ones.",
+        "options": [{"text": "8"}, {"text": "80"}, {"text": "800"}, {"text": "808"}],
+        "answer": 2,
+        "hints": [
+          "The number needs a hundreds digit, a tens digit and a ones digit. Which ones have three digits?",
+          "How many ones does the number have? Which three-digit option ends in 0?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these numbers in order, smallest first.",
+        "items": [{"numeral": 200}, {"numeral": 500}, {"numeral": 700}, {"numeral": 900}],
+        "hints": [
+          "Look at the hundreds digit of each number. Which has the fewest hundreds?",
+          "Count by hundreds and put each number where you say it."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You know the hundreds from 100 to 900.",
+        "offscreen": "Count pennies into piles of 100, or count by hundreds while you jump, from 100 all the way to 900."
+      }
+    ]
+  }
+}

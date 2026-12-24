@@ -1,0 +1,165 @@
+{
+  "id": "g2-m07-l04",
+  "order": 4,
+  "title": "Money story problems",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.MD.C.8", "MP4"],
+  "objective": "Your child solves word problems with dollar bills or with coins: finding a total, the change, and how much more is needed. They know that $1 is 100¢, write dollars with the $ sign in front ($8) and cents with the ¢ sign after (45¢), and use counting up, drawings and equations within 100 to solve.",
+  "objectiveChild": "I can solve money story problems and write $ and ¢ the right way.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The coin bowl from lesson 3",
+    "Play dollar bills cut from paper: ten $1, four $5, two $10 and one $20",
+    "A real one-dollar bill to look at, if you have one",
+    "Index cards for price tags",
+    "8 small toys or snacks to sell",
+    "A pencil and paper"
+  ],
+  "vocabulary": [
+    {"word": "dollar", "meaning": "An amount of money worth 100 cents. One dollar is written $1."},
+    {"word": "$", "meaning": "The dollar sign. It goes in front of the number: $5 means 5 dollars."},
+    {"word": "price", "meaning": "How much something costs."},
+    {"word": "change", "meaning": "The money you get back when you pay more than the price."}
+  ],
+  "prerequisites": ["g2-m07-l03", "g2-m04-l05"],
+  "checks": [
+    {
+      "id": "g2-m07-l04-c1",
+      "prompt": "Say: 'You have $1. You buy an apple for 45¢. How much change do you get? Write it with the right sign.'",
+      "lookFor": "55¢, by counting up from 45 to 100 (5 to 50, then 50 more) or by 100 - 45, written with ¢ after the number.",
+      "ifNotYet": "Play Shopkeeper Change (in this lesson's hands-on activities) with prices that end in 0 first, for a week, then try again.",
+      "standards": ["2.MD.C.8"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g2-m07-l04-c2",
+      "prompt": "Say: 'Ben has a $5 bill and three $1 bills. He buys a book for $6. How much money does he have left?'",
+      "lookFor": "$2, by finding $8 first and taking away $6, with the $ in front.",
+      "ifNotYet": "Act out two-step dollar stories with the paper bills for a few days, writing the first step's answer down before the second step.",
+      "standards": ["2.MD.C.8"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g2-m07-l04-c3",
+      "prompt": "Say: 'A kite costs 90¢. Rosa has 65¢. How much more does she need?'",
+      "lookFor": "25¢, by counting up from 65 to 90 or by 65 + ? = 90.",
+      "ifNotYet": "Lay out 65¢ in coins and add coins one at a time until it reaches 90¢, counting as you go. Do this for several prices over a week.",
+      "standards": ["2.MD.C.8"],
+      "milestone": "3 of 3 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m07-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Money story problems",
+        "instructions_parent": "Read each story aloud. Your child can use coins and paper bills, and writes every answer with $ or ¢. Before each one, ask \"Will the answer be in dollars or cents?\"",
+        "items": [
+          {"type": "problem", "text": "At the farmers market, a banana costs 30¢ and an orange costs 45¢. How much for both?", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "Nadia has 3 dimes and 2 nickels. How much money does she have?", "answer": "box", "visual": {"kind": "coins", "coins": ["dime", "dime", "dime", "nickel", "nickel"]}},
+          {"type": "problem", "text": "Kenji has $1. He buys a bookmark for 70¢. How much change does he get?", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "A cap costs $9. Malik has a $5 bill and two $1 bills. How much more does he need?", "answer": "box", "visual": {"kind": "coins", "coins": ["five", "dollar", "dollar"]}},
+          {"type": "problem", "text": "A puzzle costs $7. Sione pays with a $10 bill. How much change?", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "For his birthday, Ravi gets two $10 bills and one $5 bill. How much money is that?", "answer": "box", "visual": {"kind": "coins", "coins": ["ten", "ten", "five"]}},
+          {"type": "problem", "text": "A yo-yo costs 85¢. Elif has 60¢. How much more does Elif need?", "answer": "box"},
+          {"type": "problem", "text": "Thandi has $1. At the school store she buys a pencil for 25¢ and an eraser for 40¢. How much money is left?", "answer": "box", "work": 0.55},
+          {"type": "choice", "text": "Which is written the right way for sixty cents? Circle it.", "choices": ["$60", "60¢", "¢60"]}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "One dollar is 100 cents. Dollars have the sign in front, like $5. Cents have the sign after, like 75¢.", "show": [{"text": "$1 = 100¢"}, {"text": "$5"}, {"text": "75¢"}]},
+      {
+        "type": "equation",
+        "say": "A pencil costs 35¢ and an eraser costs 20¢. How many cents for both?",
+        "a": 35,
+        "b": 20,
+        "op": "+",
+        "options": [15, 55, 65],
+        "answer": 55,
+        "hints": [
+          "Both means put the two prices together. Do you add or subtract?",
+          "Start at 35 and count on 2 tens."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mia has $1. She buys a sticker for 60¢. How much change does she get?",
+        "options": [{"text": "50¢"}, {"text": "40¢"}, {"text": "$40"}],
+        "answer": 1,
+        "hints": [
+          "$1 is the same as how many cents?",
+          "Count up from 60 to 100 by 10s. How many tens did you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sam has a $10 bill and two $5 bills. How much money does Sam have?",
+        "options": [{"text": "$17"}, {"text": "$25"}, {"text": "$20"}],
+        "answer": 2,
+        "hints": [
+          "Two $5 bills make how many dollars together?",
+          "Now put that with the $10 bill."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A book costs $8. Lena pays with a $20 bill. How many dollars of change does she get?",
+        "a": 20,
+        "b": 8,
+        "op": "-",
+        "options": [12, 18, 28],
+        "answer": 12,
+        "hints": [
+          "Lena pays more than the book costs. Do you add or subtract to find the change?",
+          "Count up from 8 to 10 first, then from 10 to 20. Put the two jumps together."
+        ],
+        "praise": "You counted up to find the change, just like a shopkeeper."
+      },
+      {
+        "type": "equation",
+        "say": "Jo wants a ball that costs 75¢. Jo has 50¢. How many more cents does Jo need?",
+        "a": 50,
+        "b": 25,
+        "op": "+",
+        "unknown": "b",
+        "options": [15, 25, 125],
+        "answer": 25,
+        "hints": [
+          "Jo has some and needs more to get to the price. Start at 50. Where do you need to get to?",
+          "Count up from 50 to 75 by 5s. How far did you go?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A toy car costs eighty cents. Which price tag is written the right way?",
+        "options": [{"text": "80¢"}, {"text": "$80"}, {"text": "80$"}],
+        "answer": 0,
+        "hints": [
+          "Is the price in dollars or in cents?",
+          "The cent sign goes after the number. Which tag has the cent sign after it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ben has 2 quarters and 1 dime. A juice costs 55¢. Does Ben have enough money?",
+        "options": [{"text": "No, Ben needs 5¢ more"}, {"text": "Yes, exactly enough"}, {"text": "Yes, with 5¢ left over"}],
+        "answer": 2,
+        "hints": [
+          "Count Ben's coins first. Start with the quarters: 25, 50.",
+          "Now compare Ben's money with 55¢. Which is more, and by how much?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You solved money stories with dollars and cents.",
+        "offscreen": "At the store, pick something under $1 and work out the change your grown-up would get from $1."
+      }
+    ]
+  }
+}

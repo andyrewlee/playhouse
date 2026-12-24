@@ -1,0 +1,144 @@
+{
+  "id": "g3-l01-l07",
+  "order": 7,
+  "title": "Spelling with suffixes, patterns and the dictionary",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.3.2.e", "L.3.2.f", "L.3.2.g"],
+  "objective": "Your child spells high-frequency words such as because, friend, said and their correctly, and adds suffixes to base words with the three ending rules: drop the silent e (smile, smiled), double the last consonant after a short vowel (sit, sitting) and change y to i (cry, cries; happy, happiness). Your child uses spelling patterns, word families and word parts to spell new words, and checks and corrects spellings in a beginning dictionary using ABC order and guide words.",
+  "objectiveChild": "I can spell words with endings, use patterns to spell new words, and check my spelling in a dictionary.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A beginning dictionary or children's dictionary",
+    "31 small paper squares",
+    "30 index cards",
+    "A marker",
+    "A timer",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "base word", "meaning": "The main word before anything is added, like hope in hoping or happy in happiness."},
+    {"word": "suffix", "meaning": "A word part added to the end of a base word that changes its meaning or use, like -ed, -ing, -es, -ness, -ful or -less."},
+    {"word": "word family", "meaning": "A group of words that share the same ending pattern, like light, night and bright."},
+    {"word": "guide words", "meaning": "The two words at the top of a dictionary page that show the first and last words on that page."},
+    {"word": "high-frequency word", "meaning": "A word we read and write very often, like because, said or their, that is worth knowing by heart."}
+  ],
+  "prerequisites": ["g3-l01-l06", "g2-l01-l06"],
+  "checks": [
+    {
+      "id": "g3-l01-l07-c1",
+      "prompt": "Say each word, then a sentence with it, and your child writes it: smiled, sitting, cries, happiness, because.",
+      "lookFor": "smiled, sitting, cries, happiness, because: 4 or 5 of 5 correct, with the drop the e, double the consonant and change y to i rules used.",
+      "ifNotYet": "Play Suffix machine for a few days with one ending rule a day, then mix them.",
+      "standards": ["L.3.2.e"],
+      "milestone": "Secure: 5 of 5, or 4 of 5 with the fifth fixed on a reread."
+    },
+    {
+      "id": "g3-l01-l07-c2",
+      "prompt": "Say: 'Use patterns you know to spell these new words: flight, sunset, helpful, unlock.' Then ask how one of them was built.",
+      "lookFor": "flight, sunset, helpful, unlock, and an explanation such as flight is in the light family or helpful is help plus -ful.",
+      "ifNotYet": "For a few days, build one word family list (-ight, -ake, -ound) and one word from parts (un- + lock, help + -ful) each day.",
+      "standards": ["L.3.2.f"],
+      "milestone": "Secure: 4 of 4 and an explanation for one word."
+    },
+    {
+      "id": "g3-l01-l07-c3",
+      "prompt": "Write 'enuff' on paper. Say: 'Someone spelled enough like this. Use the dictionary to check it and fix it.' Watch how your child looks it up.",
+      "lookFor": "Your child turns to the e section, uses the guide words to find the en words, tries the likely spellings, finds enough and writes it correctly.",
+      "ifNotYet": "Play Dictionary race for a few days with three words a day that your child has spelled wrong in real writing.",
+      "standards": ["L.3.2.g"],
+      "milestone": "Secure: finds and writes enough using the guide words, without help."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-l01-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Spelling with suffixes, patterns and the dictionary",
+        "instructions_parent": "Read each word from the Day 2 list in the teacher's edition and say a sentence with it (give the hint for 8 and 9); your child writes the word on the line. For 10 they need a dictionary.",
+        "items": [
+          {"type": "problem", "text": "____________", "answer": "none"},
+          {"type": "problem", "text": "____________", "answer": "none"},
+          {"type": "problem", "text": "____________", "answer": "none"},
+          {"type": "problem", "text": "____________", "answer": "none"},
+          {"type": "problem", "text": "____________", "answer": "none"},
+          {"type": "problem", "text": "____________", "answer": "none"},
+          {"type": "problem", "text": "____________", "answer": "none"},
+          {"type": "problem", "text": "____________", "answer": "none"},
+          {"type": "problem", "text": "____________", "answer": "none"},
+          {"type": "problem", "text": "Look up the word you were least sure of in the dictionary and write the two guide words from its page.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Three ending rules. Smile plus ed is smiled: drop the e. Sit plus ing is sitting: double the t. Cry plus es is cries: change y to i.", "show": {"text": "smiled, sitting, cries, happiness"}},
+      {
+        "type": "choose",
+        "say": "Add -ing to sit.",
+        "options": [{"text": "siting"}, {"text": "sitteing"}, {"text": "sitting"}],
+        "answer": 2,
+        "hints": ["Sit has one short vowel and ends in one consonant. What happens to that last consonant?", "Short vowel and one last consonant: double the consonant before -ing. Which word shows that?"]
+      },
+      {
+        "type": "choose",
+        "say": "Add -ed to smile.",
+        "options": [{"text": "smiled"}, {"text": "smileed"}, {"text": "smilled"}],
+        "answer": 0,
+        "hints": ["Smile ends in a silent e, and -ed starts with a vowel. What happens to the silent e?", "Drop the silent e before an ending that starts with a vowel. Which word shows that?"]
+      },
+      {
+        "type": "choose",
+        "say": "Add -es to cry.",
+        "options": [{"text": "crys"}, {"text": "cries"}, {"text": "cryes"}],
+        "answer": 1,
+        "hints": ["Look at the letter before the y in cry. Is it a vowel or a consonant?", "After a consonant, change the y to i before the ending. Which word shows that?"]
+      },
+      {
+        "type": "build-word",
+        "say": "Spell happiness: happy plus ness.",
+        "word": "happiness",
+        "letters": ["happ", "y", "i", "ness", "e"],
+        "hints": ["Start with happ. Happy ends in a consonant and y. What does the y turn into?", "The y changes to i, and then the suffix goes on the end."]
+      },
+      {
+        "type": "build-word",
+        "say": "Spell hopping: hop plus ing.",
+        "word": "hopping",
+        "letters": ["hop", "p", "e", "ing", "s"],
+        "hints": ["Hop has a short o and ends in one consonant. What happens before -ing?", "Double the last consonant, then add the ending."]
+      },
+      {
+        "type": "sort",
+        "say": "Which ending rule does each word use? Sort the words.",
+        "bins": [{"text": "Drop the e"}, {"text": "Double the consonant"}, {"text": "Change y to i"}],
+        "items": [{"text": "making", "bin": 0}, {"text": "running", "bin": 1}, {"text": "carried", "bin": 2}, {"text": "hoped", "bin": 0}, {"text": "bigger", "bin": 1}, {"text": "happily", "bin": 2}],
+        "hints": ["Find the base word first: make, run, carry, hope, big, happy. How did each one change?", "Make and hope end in e. Run and big have a short vowel. Carry and happy end in y."]
+      },
+      {
+        "type": "choose",
+        "say": "Which word is spelled correctly?",
+        "options": [{"text": "becuase"}, {"text": "because"}, {"text": "becaus"}],
+        "answer": 1,
+        "hints": ["Say it in two parts: be and cause. How do you spell cause?", "Cause has a u right after the a, and ends with an e. Which word has both?"]
+      },
+      {
+        "type": "choose",
+        "say": "A dictionary page has the guide words bright and brush. Which word is on that page?",
+        "options": [{"text": "broom"}, {"text": "bread"}, {"text": "butter"}],
+        "answer": 0,
+        "hints": ["All three start with b. Look at the second letter. Which ones have r, like bright and brush?", "Now look at the third letter. It has to come after the i in bright and before the u in brush."]
+      },
+      {
+        "type": "order",
+        "say": "Put these words in ABC order, the way a dictionary would.",
+        "items": [{"text": "plane"}, {"text": "planet"}, {"text": "plant"}],
+        "hints": ["All three start with p, l, a, n. Look at what comes next in each word.", "Plane runs out of letters first, and nothing comes before something. Then compare e and t."]
+      },
+      {"type": "done", "say": "You used the ending rules, patterns and the dictionary like a spelling expert!", "offscreen": "Look up two words you're not sure how to spell, using the guide words in your dictionary."}
+    ]
+  }
+}

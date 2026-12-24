@@ -1,0 +1,210 @@
+{
+  "id": "k3-r01-l01",
+  "order": 1,
+  "title": "Asking and answering questions about a story",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 1,
+  "standards": ["RL.K.1", "RL.K.10", "SL.K.1.a"],
+  "objective": "While you read aloud, your child listens (eyes on the book, waiting their turn to talk), answers who, what and where questions with a detail that is really in the story, and asks at least one question of their own about the story.",
+  "objectiveChild": "I can ask and answer who, what and where questions about a story.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "The read-aloud story in this lesson, Poppy and the Red Kite",
+    "Question word cards (who, what, where)",
+    "A paper bag with a ball of string or yarn inside",
+    "A small soft toy to be the talking toy",
+    "A pencil",
+    "2 sheets of paper with a kite drawn on each",
+    "10 paper strips for kite tails",
+    "Tape",
+    "A handful of dry beans or buttons for the I Wonder Walk",
+    "Optional: one of the suggested picture books from the library"
+  ],
+  "manipulatives": ["k3-pr-question-word-cards"],
+  "vocabulary": [
+    {"word": "question", "meaning": "Something you ask when you want to find out."},
+    {"word": "answer", "meaning": "What you say back to a question."},
+    {"word": "detail", "meaning": "A small piece of the story, like who, what or where."}
+  ],
+  "checks": [
+    {
+      "id": "k3-r01-l01-c1",
+      "prompt": "After rereading the story: 'Who helped Poppy get her kite?'",
+      "lookFor": "Ollie the owl",
+      "ifNotYet": "Spend one or two more story times stopping after every page with one 'who' or 'where' question and offering two choices, before moving to the next lesson.",
+      "standards": ["RL.K.1", "RL.K.10", "SL.K.1.a"],
+      "milestone": "4 of 5 correct, including the question your child asks themselves."
+    },
+    {
+      "id": "k3-r01-l01-c2",
+      "prompt": "'Where did the kite get stuck?'",
+      "lookFor": "In a (tall) tree",
+      "ifNotYet": "Spend one or two more story times stopping after every page with one 'who' or 'where' question and offering two choices, before moving to the next lesson.",
+      "standards": ["RL.K.1", "RL.K.10", "SL.K.1.a"],
+      "milestone": "4 of 5 correct, including the question your child asks themselves."
+    },
+    {
+      "id": "k3-r01-l01-c3",
+      "prompt": "'What color was the kite?'",
+      "lookFor": "Red (with a yellow tail)",
+      "ifNotYet": "Spend one or two more story times stopping after every page with one 'who' or 'where' question and offering two choices, before moving to the next lesson.",
+      "standards": ["RL.K.1", "RL.K.10", "SL.K.1.a"],
+      "milestone": "4 of 5 correct, including the question your child asks themselves."
+    },
+    {
+      "id": "k3-r01-l01-c4",
+      "prompt": "'Ask me a who question about the story.'",
+      "lookFor": "Any question that starts with who and is about the story, such as 'Who gave Poppy the kite?'",
+      "ifNotYet": "Spend one or two more story times stopping after every page with one 'who' or 'where' question and offering two choices, before moving to the next lesson.",
+      "standards": ["RL.K.1", "RL.K.10", "SL.K.1.a"],
+      "milestone": "4 of 5 correct, including the question your child asks themselves."
+    },
+    {
+      "id": "k3-r01-l01-c5",
+      "prompt": "'What do we do when someone else is talking?'",
+      "lookFor": "Listen and wait for our turn",
+      "ifNotYet": "Spend one or two more story times stopping after every page with one 'who' or 'where' question and offering two choices, before moving to the next lesson.",
+      "standards": ["RL.K.1", "RL.K.10", "SL.K.1.a"],
+      "milestone": "4 of 5 correct, including the question your child asks themselves."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Poppy's Kite Questions",
+        "instructions_parent": "Read each question aloud to your child. They circle the picture that answers it. For the last box, they draw, and you write any words they tell you (or they write a letter or two themselves).",
+        "items": [
+          {
+            "type": "circle-picture",
+            "prompt": "Who gave Poppy the kite?",
+            "pictures": ["grandma", "owl", "dog"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "What did Poppy fly?",
+            "pictures": ["ball", "kite", "balloon"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Where did the kite get stuck?",
+            "pictures": ["car", "boat", "tree"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Who helped Poppy get the kite?",
+            "pictures": ["owl", "pig", "frog"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw Poppy flying her kite on the hill. Tell a grown-up one question about your picture.",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-question-word-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "A question about Poppy and the Red Kite. Tap the answer. Who gave Poppy the red kite? Who gave Poppy the kite?",
+        "options": [{"picture": "grandma"}, {"picture": "owl"}, {"picture": "dog"}],
+        "answer": 0,
+        "hints": [
+          "Listen to the question again. Is it asking who or where?",
+          "Think back to that part of the story. What happened there?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Where did Poppy and Grandma go to fly the kite? Where did they fly the kite?",
+        "options": [{"picture": "beach"}, {"picture": "hill"}, {"picture": "school"}],
+        "answer": 1,
+        "hints": [
+          "Listen to the question again. Is it asking who or where?",
+          "Think back to that part of the story. What happened there?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The wind blew the kite away. Where did it get stuck? Where did the kite get stuck?",
+        "options": [{"picture": "house"}, {"picture": "lake"}, {"picture": "tree"}],
+        "answer": 2,
+        "hints": [
+          "Listen to the question again. Is it asking who or where?",
+          "Think back to that part of the story. What happened there?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Who flew up and got the kite down? Who helped Poppy?",
+        "options": [{"picture": "frog"}, {"picture": "owl"}, {"picture": "cat"}],
+        "answer": 1,
+        "hints": [
+          "Listen to the question again. Is it asking who or where?",
+          "Think back to that part of the story. What happened there?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is it a who or a where? Sort each picture.",
+        "bins": [{"text": "Who"}, {"text": "Where"}],
+        "items": [
+          {"picture": "rabbit", "text": "Poppy", "bin": 0},
+          {"picture": "hill", "text": "the hill", "bin": 1},
+          {"picture": "grandma", "text": "Grandma", "bin": 0},
+          {"picture": "tree", "text": "the tree", "bin": 1}
+        ],
+        "hints": [
+          "Is it someone, or somewhere?",
+          "Could you stand on it or go to it? Then it is a where."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is it a who or a where? Sort each picture.",
+        "bins": [{"text": "Who"}, {"text": "Where"}],
+        "items": [
+          {"picture": "owl", "text": "Ollie", "bin": 0},
+          {"picture": "park", "text": "the park", "bin": 1},
+          {"picture": "girl", "text": "a girl", "bin": 0},
+          {"picture": "beach", "text": "the beach", "bin": 1}
+        ],
+        "hints": [
+          "Is it someone, or somewhere?",
+          "Could you stand on it or go to it? Then it is a where."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is it a who or a where? Sort each picture.",
+        "bins": [{"text": "Who"}, {"text": "Where"}],
+        "items": [
+          {"picture": "farm", "text": "the farm", "bin": 1},
+          {"picture": "cow", "text": "a cow", "bin": 0},
+          {"picture": "lake", "text": "the lake", "bin": 1},
+          {"picture": "frog", "text": "a frog", "bin": 0}
+        ],
+        "hints": [
+          "Is it someone, or somewhere?",
+          "Could you stand on it or go to it? Then it is a where."
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Talk about the story. Your grown-up will listen. Ask a question about Poppy and the Red Kite. Start with who, what or where."
+      },
+      {"type": "say-aloud", "say": "What happened when the wind blew really hard?"},
+      {"type": "say-aloud", "say": "Have you ever lost something? Tell what happened."},
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Question Ball: Sit a few steps apart. Whoever has the ball asks a who, what or where question about the story and tosses it. The catcher answers, then asks the next question. Only the person holding the ball talks."
+      }
+    ]
+  }
+}

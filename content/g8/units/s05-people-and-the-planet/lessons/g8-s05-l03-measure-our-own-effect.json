@@ -1,0 +1,119 @@
+{
+  "id": "g8-s05-l03",
+  "order": 3,
+  "title": "Measure our own effect",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-ESS3-3", "MS-ETS1-1"],
+  "objective": "Your child sorts and weighs a day of the family's trash to get a baseline, then turns a vague wish into a precise design problem with a number, a date, limits and the science behind it. They plan how to monitor whether a change works.",
+  "objectiveChild": "I can measure one effect we have on the Earth and define the problem so clearly that a fix could be tested.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "One day of household trash and recycling",
+    "Gloves and newspaper or an old sheet",
+    "Small bags or boxes for sorting",
+    "A kitchen or bathroom scale",
+    "A calculator",
+    "Slips of paper and a timer",
+    "Food coloring, if you do the leak check"
+  ],
+  "vocabulary": [
+    { "word": "monitor", "meaning": "To measure the same thing in the same way over time." },
+    { "word": "baseline", "meaning": "The measurement you take before you change anything." },
+    { "word": "design problem", "meaning": "A need written so clearly, with goals and limits, that a solution can be tested." },
+    { "word": "audit", "meaning": "A careful count of what is used or thrown away." },
+    { "word": "ozone layer", "meaning": "A thin layer of gas high in the air that blocks most of the sun's harmful ultraviolet light." }
+  ],
+  "prerequisites": ["g8-s04-l03", "g8-s05-l02"],
+  "checks": [
+    {
+      "id": "g8-s05-l03-c1",
+      "prompt": "Say: 'The river near a town has too much trash in it. Turn that into a design problem that an engineer could start on tomorrow.'",
+      "lookFor": "Gives a number to change and a date, at least two limits such as cost or safety for fish, some science about where the trash comes from, and a possible side effect.",
+      "ifNotYet": "Use the frame 'change ___ from ___ to ___ by ___ without ___' on one small family wish each day.",
+      "standards": ["MS-ETS1-1"],
+      "milestone": "Defines a design problem precisely, with goals, limits, science and effects."
+    },
+    {
+      "id": "g8-s05-l03-c2",
+      "prompt": "Say: 'How will we know if our new habit is working? Walk me through what you'll measure.'",
+      "lookFor": "Has a baseline, measures the same thing in the same way at set times, compares before and after, and knows what would count as success.",
+      "ifNotYet": "Go back to the ozone story and find the baseline, the measuring and the change. Then find the same three parts in your own plan.",
+      "standards": ["MS-ESS3-3"],
+      "milestone": "Designs a way to monitor and reduce a human effect on the environment."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-s05-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Measure our own effect",
+        "instructions_parent": "A calculator is fine. In 4, check for a number, a date and two limits. In 7, look for a reason and a better thing to measure.",
+        "items": [
+          { "type": "problem", "text": "What is a baseline? Why do you need one before you change anything?", "answer": "lines", "lines": 2 },
+          { "type": "choice", "text": "Which of these is a design problem that could be tested?", "choices": ["A: Be kinder to the Earth.", "B: Cut the electricity we use from 30 to 24 units a day by June 1, for under $50.", "C: Everyone should care about waste."] },
+          { "type": "problem", "text": "A family of 4 threw out 10 pounds in one day, and 3.5 pounds of it was food. How much is that for each person? What percent was food? About how much food would the family throw out in a year at that rate?", "answer": "lines", "lines": 2, "work": 0.7 },
+          { "type": "problem", "text": "Rewrite this wish as a precise design problem, with a goal, a date and two limits: \"We should use less water in the shower.\"", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "How did Shanklin's team know that ozone had gone down? What would have happened if nobody had measured it in earlier years?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A family measures its trash for one day, the day after a party. What's wrong with using that as a baseline? How could they do better?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A town wants less trash in its cans, so it takes away half of the cans in the park. The weight in the cans goes down by half. Has the problem been solved? What should it have measured?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Design a way to monitor one human effect near your home, such as litter on a street, lights left on, or water from a leak. Say what you would measure, how, how often, and what you would do with the results.", "answer": "lines", "lines": 5 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "You can't fix what you can't measure. Where do you start?", "show": [{ "text": "a wish" }, { "text": "a design problem" }] },
+      {
+        "type": "choose",
+        "say": "Which one is a design problem that you could test?",
+        "options": [{ "text": "Help the ocean" }, { "text": "Waste less" }, { "text": "Cut our food waste from 4 pounds to 2 pounds a week by May" }],
+        "answer": 2,
+        "hints": ["Which one has numbers in it?", "Look for how much and by when."]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps in order.",
+        "items": [{ "text": "measure a baseline" }, { "text": "define the problem" }, { "text": "try a change" }, { "text": "measure again and compare" }],
+        "hints": ["What must you know before you change anything?", "You can only compare at the end."]
+      },
+      {
+        "type": "sort",
+        "say": "Is it a goal or a limit?",
+        "bins": [{ "text": "Goal" }, { "text": "Limit" }],
+        "items": [
+          { "text": "cut water use by a quarter", "bin": 0 },
+          { "text": "spend no more than $20", "bin": 1 },
+          { "text": "halve our food waste", "bin": 0 },
+          { "text": "take under 5 minutes a day", "bin": 1 }
+        ],
+        "hints": ["Which ones say what should change?", "Which ones say what you can't go beyond?"]
+      },
+      {
+        "type": "choose",
+        "say": "A family of 4 threw out 8 pounds in a day. How much is that each?",
+        "options": [{ "text": "2 pounds" }, { "text": "4 pounds" }, { "text": "32 pounds" }],
+        "answer": 0,
+        "hints": ["Share 8 pounds among 4 people.", "8 divided by 4."]
+      },
+      {
+        "type": "choose",
+        "say": "How could Shanklin's team tell that ozone had gone down?",
+        "options": [{ "text": "They could see a hole with their eyes" }, { "text": "They had readings from earlier years to compare with" }, { "text": "A satellite told them first" }],
+        "answer": 1,
+        "hints": ["What was in the heap of paper?", "You need a baseline to see a change."]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the best baseline for a family's trash?",
+        "options": [{ "text": "The day after a birthday party" }, { "text": "A good guess" }, { "text": "The average for an ordinary week" }],
+        "answer": 2,
+        "hints": ["One day might be unusual.", "More days make a fairer picture."]
+      },
+      { "type": "done", "say": "Now your problem is sharp enough to solve.", "offscreen": "Tell your family your design problem in one sentence, with a number and a date." }
+    ]
+  }
+}

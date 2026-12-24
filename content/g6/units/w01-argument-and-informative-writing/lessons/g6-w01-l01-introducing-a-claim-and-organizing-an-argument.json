@@ -1,0 +1,172 @@
+{
+  "id": "g6-w01-l01",
+  "order": 1,
+  "title": "Introducing a claim and organizing an argument",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.6.1.a"],
+  "objective": "Your child learns what makes a claim worth arguing: people could disagree with it, it is specific, and it can be supported with evidence. Your child writes an introduction that gives background, states the claim and previews the reasons, and organizes the argument so each body paragraph gives one reason with its own evidence, in an order they can explain.",
+  "objectiveChild": "I can introduce a clear claim and organize my reasons and evidence so a reader can follow my argument.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The model piece Our Library Should Lend More Than Books in this lesson, printed twice in large type",
+    "Index cards",
+    "A marker",
+    "Highlighters in three colors",
+    "Scissors",
+    "Lined paper",
+    "A pencil",
+    "A folder for your child's writing"
+  ],
+  "vocabulary": [
+    {"word": "argument", "meaning": "A piece of writing that tries to convince a reader that a claim is true or a plan is wise, using reasons and evidence."},
+    {"word": "claim", "meaning": "The main point the writer argues for. People could disagree with it, so it needs support."},
+    {"word": "reason", "meaning": "A statement that explains why the claim makes sense."},
+    {"word": "evidence", "meaning": "Facts, numbers, examples or an expert's words that show a reason is true."},
+    {"word": "introduction", "meaning": "The opening paragraph. In an argument it gives background, states the claim and previews the reasons."},
+    {"word": "preview", "meaning": "A sentence that tells the reader which reasons are coming, in order."},
+    {"word": "reverse outline", "meaning": "A list of what each paragraph does, made after a piece is written, to check how it is organized."}
+  ],
+  "prerequisites": ["g5-w01-l01"],
+  "checks": [
+    {
+      "id": "g6-w01-l01-c1",
+      "prompt": "Say these statements one at a time and ask your child which are claims worth arguing, and why the others are not: 'Our town has two public pools.' 'Summer is fun.' 'Our town should keep its pools open until 8 p.m. in July and August.' 'I like swimming better than biking.' 'Students should be allowed to listen to music while they do independent work in class.'",
+      "lookFor": "The pool hours and the music statements are claims: people could disagree, they are specific and they can be supported with evidence. The two pools is a fact anyone can check, summer is fun is too vague, and liking swimming is a personal preference that no evidence could change.",
+      "ifNotYet": "Write three questions on a card: Could someone disagree? Is it specific? Could I find evidence? Run each statement through the three questions together, then have your child turn the vague one into a claim, such as 'Our town should hold a free summer festival in the park.'",
+      "standards": ["W.6.1.a"],
+      "milestone": "Tells an arguable, specific, supportable claim from a fact, a preference or a vague statement."
+    },
+    {
+      "id": "g6-w01-l01-c2",
+      "prompt": "Write these on separate cards and mix them up. The claim: 'Our school should add a 20-minute recess for middle schoolers.' The reasons: 'Movement helps students focus.' 'Recess gives students time to build friendships.' 'Students need a break from screens.' The evidence: 'On Tuesdays, right after gym class, our math class finishes more problems than on other days.' 'At recess in fifth grade, students from different classes met and played together.' 'Most of our assignments are done on laptops.' 'The school got a new gym floor last year.' Say: 'Build an outline: the claim at the top, each reason with the evidence that proves it underneath, in an order you can explain.'",
+      "lookFor": "The claim on top; focus with the gym class card, friendships with the fifth grade recess card, screens with the laptops card; the gym floor card set aside because it proves none of the reasons; and an order your child can explain, such as the strongest reason last.",
+      "ifNotYet": "Hold up one evidence card at a time and ask 'Which reason does this prove? Read them together: does it make sense?' Then ask 'Which reason would convince the principal most? Put that one last so the reader remembers it.'",
+      "standards": ["W.6.1.a"],
+      "milestone": "Groups each reason with its own evidence and orders the reasons for a purpose they can explain."
+    },
+    {
+      "id": "g6-w01-l01-c3",
+      "prompt": "Say: 'Write the introduction for your own argument: the background a reader needs, your claim, and a preview of your reasons.'",
+      "lookFor": "An opening that catches the reader's attention and gives background, a claim that is arguable, specific and supportable, and a preview that names the reasons in the order the body paragraphs will follow.",
+      "ifNotYet": "Write three labels down the side of a page: Background, Claim, Preview. Your child says each part aloud first, you jot key words beside each label, and then your child writes the paragraph from the notes.",
+      "standards": ["W.6.1.a"],
+      "milestone": "Writes an introduction with background, a clear claim and a preview of the reasons, without help."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-w01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Introducing a claim and organizing an argument",
+        "instructions_parent": "Read each item aloud with your child; they circle or write the answers. Item 9 is for their own argument, so have their draft from day 1 at hand.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "choice", "text": "Is \"Our town has three playgrounds\" a fact, a preference or a claim?", "choices": ["fact", "preference", "claim"]},
+          {"type": "choice", "text": "Is \"Our town should add lights to the playground so families can use it after dark\" a fact, a preference or a claim?", "choices": ["fact", "preference", "claim"]},
+          {"type": "problem", "text": "Kwame tells a friend, \"Video games are interesting.\" Rewrite Kwame's statement as a claim worth arguing.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Which is the claim in Amara's introduction? \"Every year, our class collects canned food for the food bank in November. Many families need help in other months, too. Our school should hold a food drive every season, not just once a year.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a preview sentence for the claim in item 4 that names three reasons.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Here are a claim, three reasons and three pieces of evidence, mixed up. Match each reason with its evidence. Claim: \"Our town should plant more trees along Main Street.\" Reasons: (a) Trees make summer streets cooler. (b) Trees make shopping streets more inviting. (c) Trees help manage rainwater. Evidence: (x) Roots and leaves soak up rainwater before it rushes into storm drains. (y) On a hot day, pavement under a shade tree is much cooler than pavement in full sun. (z) Main Street shop owners told me customers stay longer on the shady side.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Put the three reasons from item 6 in an order you can defend, and explain your order in one sentence.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Haruto's outline has a problem. Find it: \"Claim: Students should get a 10-minute break between classes. Reason 1: Short breaks help students focus. Evidence: none. Reason 2: Breaks let students get water and use the restroom. Evidence: The water fountains are far from most classrooms.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Finish the introduction for your own argument if you didn't on day 1, then make a plan: under each reason, write one piece of evidence you will look for in lesson 2.", "answer": "none", "visual": {"kind": "table", "rows": [["Reason", "Evidence I will look for"], ["Reason 1", ""], ["Reason 2", ""], ["Reason 3", ""]], "size": 14, "min_cell": 3.3}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Our Library Should Lend More Than Books together before this game. Your child picks an arguable claim, sorts claims from facts, puts the parts of Jordan's introduction in order, matches reasons and evidence and explains why the strongest reason comes last.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "An argument states a claim, gives reasons for it, and backs every reason with evidence.",
+        "show": {"text": "Claim   |   Reasons   |   Evidence"}
+      },
+      {
+        "type": "choose",
+        "say": "Which one is a claim worth arguing?",
+        "options": [{"text": "The Millbrook library should lend tools, games and equipment."}, {"text": "The Millbrook library opens at 9 a.m. on Saturdays."}, {"text": "Libraries are nice places."}],
+        "answer": 0,
+        "hints": [
+          "Could anyone argue about an opening time, or could you just check it?",
+          "Which statement could people disagree about, and is specific enough to prove with evidence?"
+        ],
+        "praise": "Yes! People could disagree about lending tools, it is specific, and Jordan can prove it with evidence."
+      },
+      {
+        "type": "sort",
+        "say": "Is each one a fact anyone can check, or a claim people could argue about?",
+        "bins": [{"text": "Fact to check"}, {"text": "Claim to argue"}],
+        "items": [
+          {"text": "The library has 40 computers.", "bin": 0},
+          {"text": "Our town should build a skate park.", "bin": 1},
+          {"text": "Mount Everest is the tallest mountain above sea level.", "bin": 0},
+          {"text": "Students should have a longer lunch period.", "bin": 1}
+        ],
+        "hints": [
+          "Could you settle it by counting, measuring or looking it up? Then it is a fact.",
+          "Look for the word should. A should statement asks the reader to agree with a plan."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the parts of Jordan's introduction in the order Jordan wrote them.",
+        "items": [
+          {"text": "Hook: Mr. Alvarez's ladder, used for one afternoon"},
+          {"text": "Background: stories like this are common on my street"},
+          {"text": "Claim: the library should start a Library of Things"},
+          {"text": "Preview: save money, cut waste, help people learn"}
+        ],
+        "hints": [
+          "What grabs the reader's attention first: the story or the claim?",
+          "The preview names the reasons that are coming. Does it come before or after the claim?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is each sentence a reason or a piece of evidence?",
+        "bins": [{"text": "Reason"}, {"text": "Evidence"}],
+        "items": [
+          {"text": "A Library of Things would save families money.", "bin": 0},
+          {"text": "A basic sewing machine costs over $100 at most stores.", "bin": 1},
+          {"text": "Sharing equipment would cut down on waste.", "bin": 0},
+          {"text": "The Berkeley Public Library has lent tools since 1979.", "bin": 1}
+        ],
+        "hints": [
+          "A reason explains why the claim makes sense. Evidence is a fact or example that proves a reason.",
+          "Sentences with a number, a price or a real library's name are facts you could check."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Jordan writes that a student could borrow a telescope to study the moon. Which reason does that evidence prove?",
+        "options": [{"text": "Saving families money"}, {"text": "Cutting down on waste"}, {"text": "Helping people learn new skills"}],
+        "answer": 2,
+        "hints": [
+          "What would the student get from the telescope: money back, less trash, or new knowledge?",
+          "Which paragraph talks about studying craters and making clothes?"
+        ],
+        "praise": "Right. The telescope shows how borrowing helps people learn."
+      },
+      {
+        "type": "choose",
+        "say": "Jordan put the learning reason last and called it the most important. Why put it last?",
+        "options": [{"text": "It was the shortest reason."}, {"text": "The last reason stays freshest in the reader's mind, so the strongest one goes there."}, {"text": "Reasons always go in ABC order."}],
+        "answer": 1,
+        "hints": [
+          "Think about which paragraph a reader remembers best when they finish reading.",
+          "Is Jordan's order about length, the alphabet, or what will convince the reader most?"
+        ],
+        "praise": "Yes. Saving the strongest reason for last leaves it ringing in the reader's ears."
+      },
+      {
+        "type": "done",
+        "say": "You found the claim, mapped the introduction and matched reasons with evidence!",
+        "offscreen": "Tell a grown-up a claim about your town, give two reasons, and say which reason you would put last, and why."
+      }
+    ]
+  }
+}

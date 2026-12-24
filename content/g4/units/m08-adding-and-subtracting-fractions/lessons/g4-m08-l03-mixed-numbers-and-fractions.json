@@ -1,0 +1,154 @@
+{
+  "id": "g4-m08-l03",
+  "order": 3,
+  "title": "Mixed numbers and fractions greater than 1",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NF.B.3.b", "4.NF.B.3.c", "MP7"],
+  "objective": "Your child breaks a mixed number into wholes and a fraction and writes each whole as a fraction: 2 1/8 = 1 + 1 + 1/8 = 8/8 + 8/8 + 1/8 = 17/8. They also go the other way, grouping a fraction greater than 1 into wholes: 11/4 = 4/4 + 4/4 + 3/4 = 2 3/4. This renaming is the first step in adding and subtracting mixed numbers.",
+  "objectiveChild": "I can write a mixed number as a fraction and a fraction greater than 1 as a mixed number.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "12 quarters or paper squares marked 25 cents",
+    "3 paper rectangles marked $1",
+    "2 paper strips of the same length",
+    "A 1/4 cup measure",
+    "A 1 cup measure",
+    "2 bowls",
+    "Dry rice or beans",
+    "A die",
+    "16 index cards",
+    "Colored pencils",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "mixed number", "meaning": "A whole number and a fraction together, such as 2 1/8, which means 2 wholes and 1/8 more."},
+    {"word": "fraction greater than 1", "meaning": "A fraction with a numerator bigger than its denominator, such as 9/4. It is more than one whole."},
+    {"word": "whole", "meaning": "All the pieces of one thing. One whole can be written 4/4, 8/8 or 10/10."},
+    {"word": "rename", "meaning": "Write the same amount a different way, such as 1 3/4 as 7/4."}
+  ],
+  "prerequisites": ["g4-m08-l02"],
+  "checks": [
+    {
+      "id": "g4-m08-l03-c1",
+      "prompt": "Write 2 1/6 on paper. Say: 'Break it into wholes and sixths, write each whole in sixths, and write it as one fraction.'",
+      "lookFor": "2 1/6 = 1 + 1 + 1/6 = 6/6 + 6/6 + 1/6 = 13/6.",
+      "ifNotYet": "Lay out two whole strips marked in sixths and one loose sixth. Ask 'How many sixths in each whole strip? How many sixths in all?' Do one mixed number a day for a week, then ask again.",
+      "standards": ["4.NF.B.3.b", "4.NF.B.3.c"],
+      "milestone": "Both checks right on one day, each with the steps written."
+    },
+    {
+      "id": "g4-m08-l03-c2",
+      "prompt": "Write 11/4 on paper. Say: 'How many wholes are in 11/4, and how much is left over? Write it as a mixed number.'",
+      "lookFor": "11/4 = 4/4 + 4/4 + 3/4 = 2 3/4. Your child groups the fourths in sets of 4 to make wholes.",
+      "ifNotYet": "Give your child 11 loose fourth pieces and ask them to build whole strips from them. 'How many whole strips did you make? How many pieces are left?' Ask again on a new day.",
+      "standards": ["4.NF.B.3.b", "4.NF.B.3.c"],
+      "milestone": "Both checks right on one day, each with the steps written."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m08-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Mixed numbers and fractions greater than 1",
+        "instructions_parent": "Your child writes each answer in the boxes and shows the steps as an equation where there is room. A drawn strip for each whole helps.",
+        "items": [
+          {"type": "problem", "text": "Write 1 as sixths.", "answer": "box"},
+          {"type": "equation", "expression": "1 2/3 = ___ / 3", "text": "Each sub roll is cut into thirds. Nkechi's family eats 1 2/3 rolls. How many thirds is that?"},
+          {"type": "equation", "expression": "2 3/5 = ___ / 5"},
+          {"type": "equation", "expression": "3 1/4 = ___ / 4", "text": "Ximena has 3 1/4 dollars, all in quarters. How many quarters is that?"},
+          {"type": "equation", "expression": "7/4 = 1 ___ / 4", "text": "Hamid pours 7 quarter cups of rice into a bowl. How many cups is that?"},
+          {"type": "equation", "expression": "9/5 = ___"},
+          {"type": "equation", "expression": "14/6 = ___"},
+          {"type": "equation", "expression": "2 5/8 = 8/8 + 8/8 + ___ = ___ / 8"},
+          {"type": "problem", "text": "Dev ran 2 1/3 laps and Sofia ran 8/3 laps. Who ran farther? Rename one to check.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Pavel says 13/10 = 1 3/10 and Yuki says 13/10 = 3 1/10. Who is right? Explain.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A mixed number is wholes and a fraction. Each whole can be written in fourths, so 2 1/4 is 4/4 + 4/4 + 1/4, which is 9/4.", "show": [{"text": "2 1/4 = 4/4 + 4/4 + 1/4 = 9/4"}]},
+      {
+        "type": "choose",
+        "say": "How many fifths make one whole?",
+        "options": [{"text": "5/5"}, {"text": "1/5"}, {"text": "10/5"}],
+        "answer": 0,
+        "hints": [
+          "A whole strip cut into fifths has how many pieces?",
+          "All the pieces of the strip together make one whole. Count them."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Write 1 3/5 as a fraction.",
+        "options": [{"text": "4/5"}, {"text": "8/5"}, {"text": "13/5"}],
+        "answer": 1,
+        "hints": [
+          "How many fifths are in the 1 whole?",
+          "The whole is 5 fifths. Add the 3 more fifths."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A whole and another whole make 8 fourths. 8 fourths plus 3 fourths is how many fourths?",
+        "a": 8,
+        "b": 3,
+        "op": "+",
+        "options": [11, 12, 83],
+        "answer": 11,
+        "hints": [
+          "Count on from 8 fourths.",
+          "Add the pieces in the wholes and the pieces left over."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Write 11/4 as a mixed number.",
+        "options": [{"text": "3 2/4"}, {"text": "2 1/4"}, {"text": "2 3/4"}],
+        "answer": 2,
+        "hints": [
+          "Every 4 fourths make one whole. How many wholes can you make from 11 fourths?",
+          "8 fourths make 2 wholes. How many fourths are left over?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the same as 3 1/2?",
+        "options": [{"text": "4/2"}, {"text": "7/2"}, {"text": "31/2"}],
+        "answer": 1,
+        "hints": [
+          "Each whole is 2 halves. How many halves are in 3 wholes?",
+          "3 wholes is 6 halves. Add the 1 more half."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which equation is true?",
+        "options": [{"text": "2 1/8 = 8/8 + 8/8 + 1/8"}, {"text": "2 1/8 = 2/8 + 1/8"}, {"text": "2 1/8 = 1/8 + 1/8 + 1/8"}],
+        "answer": 0,
+        "hints": [
+          "2 1/8 has 2 whole strips. How do you write one whole strip in eighths?",
+          "Find the equation where each whole is written as a full strip of eighths."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these in order from least to greatest.",
+        "items": [{"text": "3/4"}, {"text": "5/4"}, {"text": "1 2/4"}, {"text": "2 1/4"}],
+        "hints": [
+          "Which ones are less than 1 whole? Which are more than 2?",
+          "Write 1 2/4 in fourths. Then compare it with 5/4."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You renamed mixed numbers as fractions and fractions as mixed numbers.",
+        "offscreen": "Fill a measuring cup with 1/4 cup scoops of rice until you have 2 3/4 cups. Count the scoops. How many fourths was that?"
+      }
+    ]
+  }
+}

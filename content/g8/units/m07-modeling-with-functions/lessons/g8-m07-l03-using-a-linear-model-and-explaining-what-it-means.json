@@ -1,0 +1,140 @@
+{
+  "id": "g8-m07-l03",
+  "order": 3,
+  "title": "Using a linear model and explaining what it means",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.F.B.4", "MP4"],
+  "objective": "Your child uses a linear function as a model of a real situation: they explain what the rate of change and the initial value mean with units (including negative rates and negative initial values), use the model to predict y from x and to work backward from y to x, decide whether a linear model fits a situation at all, and notice where a model stops making sense.",
+  "objectiveChild": "I can use a linear model to make predictions, explain what its numbers mean, and tell when the model stops making sense.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "6 identical paper or plastic cups that nest",
+    "A ruler or tape measure in centimeters",
+    "Index cards and a marker",
+    "Paper and a pencil",
+    "A calculator for checking"
+  ],
+  "vocabulary": [
+    {"word": "linear model", "meaning": "A function y = mx + b used to describe a real situation that changes by the same amount for each step."},
+    {"word": "predict", "meaning": "To use a model to find a value you have not measured, such as the savings after 10 weeks."},
+    {"word": "interpret", "meaning": "To explain what a number in a model means in the real situation, with its units."},
+    {"word": "nonlinear", "meaning": "Changing by different amounts for equal steps, so the graph is not a straight line."}
+  ],
+  "prerequisites": ["g8-m07-l02", "g8-m07-l01"],
+  "checks": [
+    {
+      "id": "g8-m07-l03-c1",
+      "prompt": "Say: 'Maya's savings are modeled by s = 15w + 180, where s is dollars and w is weeks. What do 15 and 180 mean? How much will she have after 10 weeks? After how many weeks will she have $450?'",
+      "lookFor": "15: she saves $15 each week. 180: she had $180 saved at week 0. After 10 weeks: 15 × 10 + 180 = $330. For $450 she needs 450 − 180 = 270 more, and 270 ÷ 15 = 18 weeks.",
+      "ifNotYet": "Make a short table from the model for weeks 0, 1 and 2 and ask what changes and what stays. For the backward question, ask 'How much more does she need beyond what she has?' Do one model a day for a week, then ask again.",
+      "standards": ["8.F.B.4"],
+      "milestone": "All checks right on one day, with units in every answer."
+    },
+    {
+      "id": "g8-m07-l03-c2",
+      "prompt": "Say: 'On a typical day, the air temperature T in degrees Celsius is about T = −6.5a + 18, where a is the height in kilometers above the ground. What do −6.5 and 18 mean? About how cold is it 4 kilometers up? At what height is it about −21 degrees?'",
+      "lookFor": "−6.5: the air cools about 6.5 degrees for each kilometer you go up. 18: it is about 18 degrees at the ground. At 4 km: −26 + 18 = −8 degrees. For −21 degrees: the air must cool 39 degrees, and 39 ÷ 6.5 = 6, so about 6 kilometers up.",
+      "ifNotYet": "Ask 'As you climb, does it get warmer or colder? So why the minus sign?' Then work the 4 km question as two steps: multiply first, then add the ground temperature. Do one decreasing model a day for a week, then ask again.",
+      "standards": ["8.F.B.4", "MP4"],
+      "milestone": "All checks right on one day, with units in every answer."
+    },
+    {
+      "id": "g8-m07-l03-c3",
+      "prompt": "Say: 'An e-reader's battery percent is modeled by b = −4t + 92, where t is hours of reading. When will the battery run out? Lena puts in t = 30 and gets −28 percent. What would you tell Lena?'",
+      "lookFor": "It runs out when −4t + 92 = 0, after 92 ÷ 4 = 23 hours. A battery can't go below 0 percent, so the model only makes sense from 0 to 23 hours; after that the e-reader is off, not at −28 percent.",
+      "ifNotYet": "Make a table for 0, 10, 20 and 23 hours and ask 'What happens after the battery reaches 0?' Talk about one model a day and where it stops making sense, for a week, then ask again.",
+      "standards": ["8.F.B.4", "MP4"],
+      "milestone": "All checks right on one day, with units in every answer."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m07-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Using a linear model and explaining what it means",
+        "instructions_parent": "Your child answers in full sentences with units and checks each backward answer by putting it into the model. Keep a calculator nearby.",
+        "items": [
+          {"type": "problem", "text": "Maya's savings are s = 15w + 180. How much does she have after 10 weeks?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "After how many weeks will Maya have $450?", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "What do 15 and 180 mean in the savings model?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Air temperature is about T = −6.5a + 18. About how warm is it 2 kilometers up?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "At about what height is it −21 degrees Celsius?", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "An e-reader's battery is b = −4t + 92. What is the battery after 5 hours of reading? After how many hours does it run out?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "A food truck's daily profit is P = 9n − 240. What do 9 and −240 mean? How many meals must be sold to make a profit?", "answer": "lines", "lines": 2, "work": 0.6},
+          {"type": "problem", "text": "Which of these can be modeled with a linear function: savings of $15 a week, or a colony of bacteria that doubles every hour? Explain.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Lena says that by the battery model, after 30 hours the battery is at −28 percent. Convince Lena that the model doesn't work there.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "A linear model like s = 15w + 180 tells a story. 15 is the rate of change, 180 is the initial value, and you can use the model to predict forward or work backward.", "show": [{"text": "s = 15w + 180"}, {"text": "15: rate of change"}, {"text": "180: initial value"}]},
+      {
+        "type": "choose",
+        "say": "Maya's savings are modeled by s = 15w + 180, where s is dollars and w is weeks. What does 15 mean?",
+        "options": [{"text": "She started with $15."}, {"text": "She saves for 15 weeks."}, {"text": "She saves $15 each week."}],
+        "answer": 2,
+        "hints": [
+          "Which number gets multiplied by the weeks?",
+          "A number multiplied by w changes the savings every week. Is it a starting amount or an amount per week?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Maya's savings are s = 15w + 180. After how many weeks will she have $450?",
+        "options": [{"text": "18 weeks"}, {"text": "30 weeks"}, {"text": "12 weeks"}],
+        "answer": 0,
+        "hints": [
+          "How much more money does she need beyond what she started with?",
+          "How many weeks of saving $15 make up that extra amount?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Air temperature in degrees Celsius is about T = −6.5a + 18, where a is kilometers above the ground. What does −6.5 mean?",
+        "options": [{"text": "It is −6.5 degrees at the ground."}, {"text": "The air cools about 6.5 degrees for each kilometer up."}, {"text": "The air warms about 6.5 degrees for each kilometer up."}],
+        "answer": 1,
+        "hints": [
+          "Which number is the temperature at the ground, when a is 0?",
+          "The −6.5 is multiplied by the kilometers. Does the minus sign mean warming or cooling?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Using T = −6.5a + 18, about how cold is it 4 kilometers up?",
+        "options": [{"text": "−44 degrees"}, {"text": "8 degrees"}, {"text": "−8 degrees"}],
+        "answer": 2,
+        "hints": [
+          "First multiply the rate of change by the kilometers. Is that number positive or negative?",
+          "Now add the ground temperature to that number. Should the answer be warmer or colder than freezing?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Would a linear function be a good model? Sort each situation.",
+        "bins": [{"text": "Linear: the same change each step"}, {"text": "Not linear"}],
+        "items": [
+          {"text": "A taxi charges $3 plus $2 per mile", "bin": 0},
+          {"text": "A pool drains 40 liters every minute", "bin": 0},
+          {"text": "A colony of bacteria doubles every hour", "bin": 1},
+          {"text": "The height of a ball thrown up in the air", "bin": 1},
+          {"text": "A candle burns down 2 cm every hour", "bin": 0},
+          {"text": "The area of a square as its side grows", "bin": 1}
+        ],
+        "hints": [
+          "For each one, ask: does it change by the same amount every step?",
+          "Doubling, going up and then down, and multiplying a side by itself do not add the same amount each time."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You used linear models to predict and to work backward, explained what their numbers mean, and decided when a linear model fits.",
+        "offscreen": "Make a model of something at home that changes steadily, such as a savings jar or the water in a filling sink. Use it to predict a value, then check it."
+      }
+    ]
+  }
+}

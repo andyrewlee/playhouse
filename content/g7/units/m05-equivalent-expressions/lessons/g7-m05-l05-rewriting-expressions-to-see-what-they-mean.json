@@ -1,0 +1,154 @@
+{
+  "id": "g7-m05-l05",
+  "order": 5,
+  "title": "Rewriting expressions to see what they mean",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.EE.A.2", "MP2"],
+  "objective": "Your child rewrites expressions from real situations in a different form to see how the quantities are related. They see that a + 0.05a = 1.05a means an increase of 5% is the same as multiplying by 1.05, and that p − 0.2p = 0.8p means 20% off is the same as paying 80%. They also rewrite perimeters (2L + 2W = 2(L + W)) and sums of numbers in a row (n + (n + 1) + (n + 2) = 3(n + 1), three times the middle number), and explain what each form shows.",
+  "objectiveChild": "I can rewrite an expression in a different form and explain what the new form tells me about the situation.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A receipt that shows a discount",
+    "Sticky notes for price tags",
+    "Four household items to tag",
+    "A wall calendar or printed month page",
+    "Index cards and a marker",
+    "A calculator for checking",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "percent increase", "meaning": "A change that adds a percent of the original amount. A 5% increase on a is a + 0.05a, which is 1.05a."},
+    {"word": "percent decrease", "meaning": "A change that takes away a percent of the original amount. A 20% decrease on p is p − 0.2p, which is 0.8p."},
+    {"word": "multiplier", "meaning": "The single number you multiply by to make a percent change in one step: 1.05 for a 5% increase, 0.8 for a 20% decrease."},
+    {"word": "consecutive numbers", "meaning": "Whole numbers in a row, such as 7, 8 and 9. Written with a variable: n, n + 1 and n + 2."},
+    {"word": "form of an expression", "meaning": "One way of writing it. 2L + 2W and 2(L + W) are two forms of the same perimeter, and each shows something different."}
+  ],
+  "prerequisites": ["g7-m05-l04", "g7-m02-l04"],
+  "checks": [
+    {
+      "id": "g7-m05-l05-c1",
+      "prompt": "Say: 'A town has P people. This year the population grows by 4%. Write the new population in two ways. What does the shorter form tell you?'",
+      "lookFor": "P + 0.04P and 1.04P. The shorter form says the new population is 1.04 times the old one, or 104% of it: you can find it by multiplying once.",
+      "ifNotYet": "Start with a number: if P = 1,000, the town gains 40 people and has 1,040. Ask 'What do you multiply 1,000 by to get 1,040?' Then write P + 0.04P = 1P + 0.04P = 1.04P. Do one percent change a day for a week, then ask again.",
+      "standards": ["7.EE.A.2", "MP2"],
+      "milestone": "All checks right on one day, with what each form means said in words."
+    },
+    {
+      "id": "g7-m05-l05-c2",
+      "prompt": "Say: 'A shirt costs s dollars and is 15% off. Explain why the sale price can be written s − 0.15s or 0.85s. What does each form tell a shopper?'",
+      "lookFor": "s − 0.15s shows the price minus the discount of 15% of s. 0.85s shows the shopper pays 85% of the price. They are equal because 1s − 0.15s = 0.85s.",
+      "ifNotYet": "Use a $20 shirt: the discount is $3 and the sale price is $17, which is 0.85 × 20. Then put s back. Look at one sale sign a day for a week and write both forms, then ask again.",
+      "standards": ["7.EE.A.2"],
+      "milestone": "All checks right on one day, with what each form means said in words."
+    },
+    {
+      "id": "g7-m05-l05-c3",
+      "prompt": "Say: 'Take three numbers in a row: n, n + 1 and n + 2. Write their sum, then rewrite it to show what it always equals.'",
+      "lookFor": "3n + 3, and then 3(n + 1). The sum is always 3 times the middle number, so it is always a multiple of 3. A check: 7 + 8 + 9 = 24 = 3 × 8.",
+      "ifNotYet": "Add a few sets of three numbers in a row first (4, 5, 6 and 10, 11, 12) and ask 'What do you notice about the total and the middle number?' Then write the algebra. Try one pattern a day for a week, then ask again.",
+      "standards": ["7.EE.A.2", "MP2"],
+      "milestone": "All checks right on one day, with what each form means said in words."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m05-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Rewriting expressions to see what they mean",
+        "instructions_parent": "Your child writes each answer, then says aloud what the form means, such as \"1.06m means m went up 6%.\"",
+        "items": [
+          {"type": "problem", "text": "Write m + 0.06m as one term.", "answer": "box"},
+          {"type": "problem", "text": "Write t − 0.25t as one term.", "answer": "box"},
+          {"type": "problem", "text": "The video game Tavita wants costs p dollars, and the price goes up 12%. Write the new price in two ways.", "answer": "box", "box_width": 2.4},
+          {"type": "problem", "text": "Marisol's dream bike costs b dollars and is 35% off. Write the sale price in two ways.", "answer": "box", "box_width": 2.4},
+          {"type": "problem", "text": "What does 0.9x tell you about a price x?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What does 1.5x tell you about an amount x?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A rectangle has length L and width 3. Write its perimeter in two ways, and say what each way shows.", "answer": "lines", "lines": 2, "visual": {"kind": "shapes", "shapes": [{"name": "rectangle", "label": "length L, width 3"}], "size": 1.4}},
+          {"type": "problem", "text": "Five numbers in a row start at n. Write their sum and rewrite it to show what it always equals.", "answer": "lines", "lines": 2, "work": 0.6},
+          {"type": "problem", "text": "Hiroshi and three friends each pay t dollars for a ticket and $2.50 for a drink. Write the total cost in two forms. Which form shows what one person pays?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A price p goes up 10%, then the new price goes down 10%. Write the final price as one term. Is it the same as p?", "answer": "lines", "lines": 1, "work": 0.5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Adding 5 percent of a to a is the same as multiplying a by 1.05. Both forms mean increase by 5 percent.", "show": [{"text": "a + 0.05a"}, {"text": "1a + 0.05a"}, {"text": "1.05a"}]},
+      {
+        "type": "choose",
+        "say": "A price p goes up 8%. Which expression shows the new price in one step?",
+        "options": [{"text": "p + 0.08"}, {"text": "0.08p"}, {"text": "1.08p"}],
+        "answer": 2,
+        "hints": [
+          "The new price is the old price plus 8% of it: p + 0.08p. How many p's is that?",
+          "1p plus 0.08p is 1.08p."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A jacket costs j dollars and is 30% off. Which expression is the sale price?",
+        "options": [{"text": "0.3j"}, {"text": "0.7j"}, {"text": "j − 30"}],
+        "answer": 1,
+        "hints": [
+          "If you take off 30% of the price, what percent of the price do you still pay?",
+          "You pay 70% of the price. What decimal is 70%?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A sale price is written 0.75x, where x is the original price. What does 0.75x tell you?",
+        "options": [{"text": "The price is 25% off."}, {"text": "The price is 75% off."}, {"text": "The price is 75 dollars off."}],
+        "answer": 0,
+        "hints": [
+          "0.75x means you pay 75% of the price. How much of the price was taken off?",
+          "100% minus 75% is how much?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort these expressions: which ones show a 10% increase on n?",
+        "bins": [{"text": "A 10% increase on n"}, {"text": "Not a 10% increase"}],
+        "items": [
+          {"text": "1.1n", "bin": 0},
+          {"text": "n + 0.1n", "bin": 0},
+          {"text": "(11/10)n", "bin": 0},
+          {"text": "n + 10", "bin": 1},
+          {"text": "0.1n", "bin": 1},
+          {"text": "0.9n", "bin": 1}
+        ],
+        "hints": [
+          "A 10% increase is n plus 10% of n. Write that, then combine it into one term.",
+          "n + 0.1n is 1.1n, and 1.1 is the same as 11/10. Test with n = 100: which ones give 110?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Three numbers in a row add up to n + (n + 1) + (n + 2), which is 3n + 3, or 3(n + 1). What does 3(n + 1) tell you?",
+        "options": [{"text": "The sum is 3 more than the first number."}, {"text": "The sum is 3 times the middle number."}, {"text": "The sum is always 3."}],
+        "answer": 1,
+        "hints": [
+          "Which of the three numbers is n + 1: the first, the middle or the last?",
+          "Try 4, 5 and 6. The sum is 15. What is 3 times the middle number?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A rectangle is L long and W wide. Which way of writing its perimeter says: add one length and one width, then double the total?",
+        "options": [{"text": "2(L + W)"}, {"text": "2L + 2W"}, {"text": "L + W + 2"}],
+        "answer": 0,
+        "hints": [
+          "Which form adds L and W first, and then multiplies?",
+          "In 2(L + W), the parentheses group one length and one width, and the 2 doubles that sum."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You rewrote expressions and explained what each form tells you about prices, populations, perimeters and numbers in a row.",
+        "offscreen": "Find a sale sign in a store or a flyer. Write the sale price in two ways, like p − 0.25p and 0.75p, and tell someone at home what each form means."
+      }
+    ]
+  }
+}

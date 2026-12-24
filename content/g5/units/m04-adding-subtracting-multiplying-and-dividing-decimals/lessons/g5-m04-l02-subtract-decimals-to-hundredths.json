@@ -1,0 +1,143 @@
+{
+  "id": "g5-m04-l02",
+  "order": 2,
+  "title": "Subtract decimals to hundredths",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.NBT.B.7", "MP7"],
+  "objective": "Your child subtracts decimals to hundredths with a hundredths grid, place-value disks and then in columns. They line up the decimal points, write zeros in empty places (5.2 as 5.20, 6 as 6.00), regroup 1 tenth as 10 hundredths or 1 one as 10 tenths when the top digit is too small, and check the difference with addition.",
+  "objectiveChild": "I can subtract decimals by lining up the places, writing zeros in empty places and regrouping when I need to.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A grocery item with a $3.68 price on a sticky note",
+    "5 paper dollar bills",
+    "Paper $10 bills drawn on paper",
+    "About 20 dimes, real or paper",
+    "About 20 pennies, real or paper",
+    "12 index cards with prices from $1.05 to $8.95",
+    "A stopwatch that shows hundredths",
+    "Grid paper",
+    "A pencil",
+    "Index cards"
+  ],
+  "vocabulary": [
+    {"word": "difference", "meaning": "The answer when you subtract."},
+    {"word": "placeholder zero", "meaning": "A 0 written in an empty place, such as 5.2 written as 5.20. It does not change the number's value."},
+    {"word": "regroup", "meaning": "In subtraction, break 1 of a bigger place into 10 of the next smaller place, such as 1 tenth into 10 hundredths."}
+  ],
+  "prerequisites": ["g5-m04-l01", "g4-m04-l04"],
+  "checks": [
+    {
+      "id": "g5-m04-l02-c1",
+      "prompt": "Say: 'Subtract 8.3 - 4.67 in columns. Show me where you wrote a 0.'",
+      "lookFor": "3.63, with 8.3 written as 8.30, the decimal points lined up, and a regrouping for the hundredths and for the tenths.",
+      "ifNotYet": "Build 8.3 with place-value disks and take away 4.67, trading 1 disk for 10 of the next smaller place whenever a place runs short. Write each trade in columns beside the disks. Do one problem a day this way for a week, then try again.",
+      "standards": ["5.NBT.B.7", "MP7"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g5-m04-l02-c2",
+      "prompt": "Say: 'Subtract 10 - 3.25. Then check your answer with addition.'",
+      "lookFor": "6.75, with 10 written as 10.00 and renamed across the zeros, and the check 6.75 + 3.25 = 10.00.",
+      "ifNotYet": "Practice with money: start with a $10 bill drawn on paper, buy something for $3.25 and count the change up to $10. Then write the same problem in columns. Try again on a new day.",
+      "standards": ["5.NBT.B.7", "MP7"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m04-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Subtract decimals to hundredths",
+        "instructions_parent": "The decimal points are already lined up. Read the stories for problems 2, 6 and 8 aloud from the teacher's edition (ribbon left over, money left, change from a $20 bill). Your child writes a zero in any empty place, subtracts in columns, and checks each answer by adding it to the number taken away. For problem 9 they explain Dev's mistake and fix it.",
+        "items": [
+          {"type": "vertical", "numbers": ["0.8", "0.3"], "op": "−"},
+          {"type": "vertical", "numbers": ["3.75", "1.42"], "op": "−"},
+          {"type": "vertical", "numbers": ["0.72", "0.38"], "op": "−"},
+          {"type": "vertical", "numbers": ["5.6 ", "2.35"], "op": "−"},
+          {"type": "vertical", "numbers": ["7.25", "3.8 "], "op": "−"},
+          {"type": "vertical", "numbers": ["9   ", "4.56"], "op": "−"},
+          {"type": "vertical", "numbers": ["12.03", "5.47"], "op": "−"},
+          {"type": "vertical", "numbers": ["20   ", "13.85"], "op": "−"},
+          {"type": "problem", "text": "Dev says 6.4 - 2.15 = 4.35. Is Dev right? Fix it.", "answer": "lines", "lines": 2, "work": 0.9}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Line up the decimal points. If the top number has an empty place, write a 0 there before you subtract.",
+        "show": {"text": "5.20 - 1.75 = 3.45"}
+      },
+      {
+        "type": "choose",
+        "say": "What is 0.9 - 0.45?",
+        "options": [{"text": "0.45"}, {"text": "0.55"}, {"text": "0.36"}],
+        "answer": 0,
+        "hints": [
+          "Write 0.9 as 0.90. How many hundredths is that?",
+          "90 hundredths take away 45 hundredths. How many hundredths are left?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 4.53 - 1.8?",
+        "options": [{"text": "4.35"}, {"text": "2.73"}, {"text": "3.73"}],
+        "answer": 1,
+        "hints": [
+          "Write 1.8 as 1.80 under 4.53. Are the 8 tenths under the 5 tenths?",
+          "5 tenths can't lose 8 tenths. Regroup 1 one as 10 tenths. How many ones are left?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Subtract 6 - 2.38.",
+        "options": [{"text": "4.38"}, {"text": "3.72"}, {"text": "3.62"}],
+        "answer": 2,
+        "hints": [
+          "Write 6 as 6.00 first. Can you take 8 hundredths from 0 hundredths?",
+          "Rename 6.00 as 5 ones, 9 tenths and 10 hundredths. Now subtract each place."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Leo says 5.2 - 1.75 = 4.55. What did Leo do?",
+        "options": [{"text": "Lined up the last digits"}, {"text": "Took the smaller digit from the bigger one in each place"}, {"text": "Nothing, Leo is right"}],
+        "answer": 1,
+        "hints": [
+          "Write 5.2 as 5.20. In the hundredths, the top digit is 0 and the bottom digit is 5. What did Leo write?",
+          "Leo wrote 5, as if it were 5 take away 0. What should Leo have done first?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A water bottle holds 1.5 liters. Kai drinks 0.65 liters. How much is left?",
+        "options": [{"text": "0.85 liters"}, {"text": "1.15 liters"}, {"text": "0.95 liters"}],
+        "answer": 0,
+        "hints": [
+          "Write 1.5 as 1.50 and line up the decimal points.",
+          "Regroup for the hundredths, then for the tenths. Is the answer less than 1 liter?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which addition checks 7.04 - 2.68 = 4.36?",
+        "options": [{"text": "7.04 + 2.68"}, {"text": "4.36 + 7.04"}, {"text": "4.36 + 2.68"}],
+        "answer": 2,
+        "hints": [
+          "To check a subtraction, add the difference to the number you took away.",
+          "If 4.36 is right, adding back the 2.68 you took away should give 7.04 again."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You lined up the decimal points, wrote zeros in the empty places and regrouped when you needed to.",
+        "offscreen": "Pretend to pay for something that costs less than $10 with a $10 bill. Work out the change in columns, then check it by adding."
+      }
+    ]
+  }
+}

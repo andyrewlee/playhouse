@@ -1,0 +1,157 @@
+{
+  "id": "g8-m12-l06",
+  "order": 6,
+  "title": "Relative frequencies and association",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.SP.A.4", "MP3"],
+  "objective": "Your child turns the counts in a two-way table into relative frequencies (fractions or percents of a row, a column or the whole table) and chooses the ones that answer the question asked. They compare row relative frequencies to decide whether two categorical variables are associated: very different percents suggest an association, about equal percents suggest none. They write a careful conclusion that says \"tend to\" and doesn't claim that one variable causes the other.",
+  "objectiveChild": "I can use relative frequencies in a two-way table to decide whether two variables are associated.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Two cups",
+    "30 coins with 14 pennies among them",
+    "Index cards and a marker",
+    "A calculator",
+    "Colored pencils",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "relative frequency", "meaning": "A count divided by a total, written as a fraction, decimal or percent: what part of a group falls in a cell."},
+    {"word": "row relative frequency", "meaning": "A cell divided by its row total. The percents across each row add up to 100%."},
+    {"word": "column relative frequency", "meaning": "A cell divided by its column total. The percents down each column add up to 100%."},
+    {"word": "association in categorical data", "meaning": "A link between two variables: the percent in one category changes a lot from one group to the other."}
+  ],
+  "prerequisites": ["g8-m12-l05", "g7-m02-l01"],
+  "checks": [
+    {
+      "id": "g8-m12-l06-c1",
+      "prompt": "Draw this table. Rows: Has a set bedtime, No set bedtime. Columns: Feels rested, Doesn't. Bedtime: 42, 18 (total 60). No bedtime: 21, 39 (total 60). Grand total 120. Say: 'Find the row relative frequencies. Is having a set bedtime associated with feeling rested? Write a careful sentence.'",
+      "lookFor": "Bedtime row: 42 ÷ 60 = 70% rested, 30% not. No bedtime row: 21 ÷ 60 = 35% rested, 65% not. The percents are very different, so there is an association: students with a set bedtime tended to feel rested more often (70% against 35%). The sentence doesn't say the bedtime causes the rest.",
+      "ifNotYet": "Cover the No bedtime row and ask 'Out of the 60 students with a bedtime, how many feel rested? What fraction is that?' Then do the other row the same way and put the two percents side by side.",
+      "standards": ["8.SP.A.4", "MP3"],
+      "milestone": "Divides by the row totals and compares the percents to judge association."
+    },
+    {
+      "id": "g8-m12-l06-c2",
+      "prompt": "Draw this table. Rows: Left-handed, Right-handed. Columns: Plays a sport, Doesn't. Left: 6, 4 (total 10). Right: 54, 36 (total 90). Grand total 100. Say: 'Right-handed students play sports 54 times and left-handed students only 6 times. Does that show an association? Convince me.'",
+      "lookFor": "No association. Left-handed: 6 ÷ 10 = 60% play a sport. Right-handed: 54 ÷ 90 = 60%. The same percent of each group plays a sport. The counts differ only because there are many more right-handed students.",
+      "ifNotYet": "Ask 'How many left-handed students are there in all? How many right-handed?' Then 'What part of each group plays a sport?' Make a fraction for each row before deciding.",
+      "standards": ["8.SP.A.4"],
+      "milestone": "Uses relative frequencies, not counts, and recognizes equal percents as no association."
+    },
+    {
+      "id": "g8-m12-l06-c3",
+      "prompt": "Use the distance table (within 1 mile: 24 walk or bike, 6 car or bus; over 1 mile: 8 walk or bike, 42 car or bus; 80 students). Say: 'What percent of the students who live within 1 mile walk or bike? What percent of the students who walk or bike live within 1 mile? Why are the answers different?'",
+      "lookFor": "Within 1 mile: 24 ÷ 30 = 80% walk or bike (a row relative frequency). Of the walkers and bikers: 24 ÷ 32 = 75% live within 1 mile (a column relative frequency). They answer different questions with different groups: the first divides by the 30 students who live close, the second by the 32 who walk or bike.",
+      "ifNotYet": "Underline the group in each question ('students who live within 1 mile', 'students who walk or bike'). Ask 'Which total counts that group?' Divide by that total.",
+      "standards": ["8.SP.A.4", "MP3"],
+      "milestone": "Chooses the row or column total that matches the question."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m12-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Relative frequencies and association",
+        "instructions_parent": "Use a calculator for the division, and round percents to the nearest whole percent. Your child writes the row percents in the blank tables for problems 1 and 2 and checks that each row adds to 100%.",
+        "items": [
+          {"type": "info", "title": "The distance table and the dog table", "visual": [{"kind": "table", "rows": [["", "Walks or bikes", "Car or bus", "Total"], ["Lives within 1 mile", "24", "6", "30"], ["Lives over 1 mile", "8", "42", "50"], ["Total", "32", "48", "80"]], "header": true, "min_cell": 0.9}, {"kind": "table", "rows": [["", "Walks most days", "Doesn't", "Total"], ["Has a dog", "9", "2", "11"], ["No dog", "2", "7", "9"], ["Total", "11", "9", "20"]], "header": true, "min_cell": 0.9}]},
+          {"type": "problem", "text": "Distance table: find the row relative frequencies for both rows. Are where students live and how they get to school associated? Write a careful sentence.", "answer": "lines", "lines": 2, "visual": {"kind": "table", "rows": [["", "Walks or bikes", "Car or bus", "Total"], ["Lives within 1 mile", "", "", "100%"], ["Lives over 1 mile", "", "", "100%"]], "header": true, "min_cell": 0.9}},
+          {"type": "problem", "text": "Dog table: find the row relative frequencies. Write a sentence about the association.", "answer": "lines", "lines": 2, "visual": {"kind": "table", "rows": [["", "Walks most days", "Doesn't", "Total"], ["Has a dog", "", "", "100%"], ["No dog", "", "", "100%"]], "header": true, "min_cell": 0.9}},
+          {"type": "info", "title": "Handedness and sports (100 students)", "visual": {"kind": "table", "rows": [["", "Plays a sport", "Doesn't", "Total"], ["Left-handed", "6", "4", "10"], ["Right-handed", "54", "36", "90"]], "header": true, "min_cell": 0.9}},
+          {"type": "problem", "text": "Handedness table: are handedness and playing a sport associated? Show the percents.", "answer": "lines", "lines": 2, "work": 0.4},
+          {"type": "problem", "text": "Lunch table from last lesson (grade 6: 18 bring, 22 buy; grade 7: 15 bring, 20 buy; grade 8: 12 bring, 33 buy). What percent of each grade brings lunch? Is grade associated with bringing lunch?", "answer": "lines", "lines": 2, "work": 0.5},
+          {"type": "problem", "text": "Phone table from last lesson (phone in the bedroom: 12 sleep 8 or more hours, 28 sleep less; no phone: 30 and 10). Find the row percents. Association?", "answer": "lines", "lines": 2, "work": 0.5},
+          {"type": "problem", "text": "In the phone table, what percent of the students who sleep 8 or more hours have no phone in the bedroom? Is that a row or a column relative frequency?", "answer": "lines", "lines": 1, "work": 0.4},
+          {"type": "problem", "text": "Mr. Osei, a principal, asked 100 students about breakfast and being on time: eats breakfast 45 on time, 15 late (60); skips breakfast 26 on time, 14 late (40). Is there an association? How strong?", "answer": "lines", "lines": 2, "work": 0.5},
+          {"type": "problem", "text": "Teddy says: \"The phone table proves that phones in the bedroom cause bad sleep.\" What would you tell Teddy?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Make up a two-way table of 50 people with rows of 20 and 30 people that shows no association. Show the percents.", "answer": "lines", "lines": 2, "visual": {"kind": "table", "rows": [["", "", "", "Total"], ["", "", "", "20"], ["", "", "", "30"], ["Total", "", "", "50"]], "header": true, "min_cell": 0.9}},
+          {"type": "problem", "text": "In the distance table, what percent of all 80 students live over 1 mile away and ride in a car or bus?", "answer": "box", "work": 0.4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "To compare groups of different sizes, divide each cell by its row total to get percents. If the percents are very different from row to row, the variables are associated. If they are about the same, there is no association.", "show": [{"text": "Relative frequency = cell ÷ total"}, {"text": "Each row's percents add to 100%"}, {"text": "Very different percents: association"}, {"text": "About the same percents: no association"}]},
+      {
+        "type": "choose",
+        "say": "Of the 30 students who live within a mile of school, 24 walk or bike. What percent of those students walk or bike?",
+        "options": [{"text": "24%"}, {"text": "80%"}, {"text": "30%"}],
+        "answer": 1,
+        "hints": [
+          "A relative frequency is the part divided by the whole group. Which number is the part, and which is the whole group?",
+          "Divide 24 by 30, then change the decimal to a percent."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "In a row of a table, 80 percent of the students walk or bike, and the rest ride in a car or bus. A row's percents add to 100 percent. What percent ride?",
+        "a": 100,
+        "b": 80,
+        "op": "-",
+        "options": [20, 80, 180],
+        "answer": 20,
+        "hints": [
+          "Everyone in the row either walks or bikes, or rides. What do the two percents add up to?",
+          "Take the walkers' percent away from the whole row."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each set of row percents: association, or no association?",
+        "bins": [{"text": "Association"}, {"text": "No association"}],
+        "items": [
+          {"text": "Lives close: 80% walk. Lives far: 16% walk.", "bin": 0},
+          {"text": "Left-handed: 60% play a sport. Right-handed: 60% play a sport.", "bin": 1},
+          {"text": "Set bedtime: 70% feel rested. No set bedtime: 35% feel rested.", "bin": 0},
+          {"text": "Wears glasses: 25% like chess. No glasses: 26% like chess.", "bin": 1},
+          {"text": "Phone in the bedroom: 30% sleep 8 hours. No phone: 75% sleep 8 hours.", "bin": 0},
+          {"text": "Has older siblings: 50% have a pet. No older siblings: 49% have a pet.", "bin": 1}
+        ],
+        "hints": [
+          "For each pair of groups, are the percents far apart or nearly the same?",
+          "A gap of a point or two is about the same. A gap of 30 or more points means the groups really differ."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In a table of 100 students, 6 of the 10 left-handed students play a sport and 54 of the 90 right-handed students do. Are handedness and playing a sport associated?",
+        "options": [{"text": "No, because 60% of each group plays a sport"}, {"text": "Yes, because 54 is far more than 6"}, {"text": "Yes, because there are more right-handed students"}],
+        "answer": 0,
+        "hints": [
+          "The groups are very different sizes. What part of each group plays a sport?",
+          "Find 6 out of 10 and 54 out of 90 as percents, and compare them."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Of the 32 students who walk or bike, 24 live within a mile of school. What percent of the walkers and bikers live that close?",
+        "options": [{"text": "80%"}, {"text": "30%"}, {"text": "75%"}],
+        "answer": 2,
+        "hints": [
+          "This question is about the students who walk or bike. Which total counts that group?",
+          "Divide 24 by 32, then change the decimal to a percent."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In a survey, 82% of dog owners walk most days, but only 22% of people without dogs do. Which conclusion is the most careful?",
+        "options": [{"text": "Getting a dog will make any person walk every day"}, {"text": "In this survey, dog owners tended to walk more often than people without dogs"}, {"text": "Walking makes people buy dogs"}],
+        "answer": 1,
+        "hints": [
+          "Does a two-way table show what causes what, or only which answers tend to go together?",
+          "A careful conclusion uses tend to and describes the people who were asked, without claiming a cause."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You used relative frequencies to compare groups and decide whether two variables are associated.",
+        "offscreen": "Take the two-way table from your family survey. Find the row percents. Are the two questions associated?"
+      }
+    ]
+  }
+}

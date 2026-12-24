@@ -1,0 +1,137 @@
+{
+  "id": "g8-l01-l04",
+  "order": 4,
+  "title": "Fixing shifts in verb voice and mood",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.8.1.d"],
+  "objective": "Your child recognizes and corrects inappropriate shifts in verb voice and mood: switching from active to passive in the middle of a sentence or a sequence (We planted the seeds, and the garden was watered), and switching between moods for no reason (First, measure the flour. Then you should add the eggs; If I were captain, I would practice daily, and I will run drills). They revise so the voice and mood stay steady, and they explain when a shift is fine because the meaning really changes.",
+  "objectiveChild": "I can find and fix a sentence that switches its voice or mood for no reason.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Two slices of bread",
+    "Peanut butter or butter",
+    "Jam",
+    "A butter knife",
+    "A plate",
+    "Index cards",
+    "A marker",
+    "Lined paper",
+    "A pencil",
+    "A red pencil",
+    "A piece of your child's own recent writing"
+  ],
+  "vocabulary": [
+    {"word": "shift", "meaning": "A change partway through a sentence or a passage, such as from active to passive voice or from one mood to another."},
+    {"word": "shift in voice", "meaning": "Switching between active and passive without a reason: Kai cleaned the cage, and the hamster was fed."},
+    {"word": "shift in mood", "meaning": "Switching between moods without a reason, such as from commands to statements: Open the box, and then you should remove the tray."},
+    {"word": "parallel", "meaning": "Built the same way. Actions in a series sound best when their verbs match: washed, dried and folded."},
+    {"word": "consistent", "meaning": "Staying the same all the way through."}
+  ],
+  "prerequisites": ["g8-l01-l02", "g8-l01-l03"],
+  "checks": [
+    {
+      "id": "g8-l01-l04-c1",
+      "prompt": "Write: 'The volunteers set up the tables, and then the chairs were unfolded by them.' Ask your child to name the shift and fix it.",
+      "lookFor": "A shift in voice from active (set up) to passive (were unfolded). Fix: The volunteers set up the tables and then unfolded the chairs.",
+      "ifNotYet": "For a few days, your child writes two actions by one person in one sentence (Dad washed the car and waxed it) and checks that both verbs are active.",
+      "standards": ["L.8.1.d"],
+      "milestone": "Secure: the voice shift named and fixed with both verbs active."
+    },
+    {
+      "id": "g8-l01-l04-c2",
+      "prompt": "Write these directions: 'Preheat the oven to 350 degrees. Next, you should grease the pan. The batter is poured in. Bake it for 30 minutes.' Ask your child to find every shift and rewrite the directions.",
+      "lookFor": "Two shifts: you should grease (imperative to a statement with should) and The batter is poured in (imperative to passive indicative). Rewrite: Preheat the oven to 350 degrees. Next, grease the pan. Pour in the batter. Bake it for 30 minutes.",
+      "ifNotYet": "Play Recipe repair for a few days with one shifted step a day, reading every step aloud to hear whether it starts with a command verb.",
+      "standards": ["L.8.1.d"],
+      "milestone": "Secure: both shifts found and fixed so every step is a command."
+    },
+    {
+      "id": "g8-l01-l04-c3",
+      "prompt": "Write: 'If I were mayor, I would build a skate park, and I will fix every pothole.' Ask: 'What is the shift, and how do you fix it? Then tell me why Wash your hands. The soap is under the sink. is not a bad shift.'",
+      "lookFor": "The sentence shifts from the conditional (would build) to the indicative (will fix) while still imagining being mayor. Fix: If I were mayor, I would build a skate park and fix every pothole. The second pair changes mood because the meaning changes: a command, then a separate fact the listener needs.",
+      "ifNotYet": "For a few days, your child writes one if I were sentence with two results and checks that both results use would, could or might.",
+      "standards": ["L.8.1.d"],
+      "milestone": "Secure: the mood shift fixed, and the fine shift explained."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-l01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Fixing shifts in verb voice and mood",
+        "instructions_parent": "Your child works through the page and writes each answer on the lines. For 1 to 7, your child names the shift (voice or mood) and writes the fixed sentence.",
+        "items": [
+          {"type": "info", "text": "For 1 to 7, name the shift (voice or mood) and fix it."},
+          {"type": "problem", "text": "Jayden mowed the lawn, and then the leaves were raked.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Coach Ferreira blew the whistle at 4:15, and the drill was started.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Stir the soup, and you should taste it for salt.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Turn left at the bakery. The library will be found on your right.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "If Grandma were here, she would tell a story, and she will make pancakes.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Put on your helmet, and you could tighten the strap.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The scientists collected 40 water samples, and they were tested in the lab by the scientists.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Is this shift fine or a problem? \"Close the window. A storm is coming.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Rewrite as steady directions: \"First, the bike is checked for flat tires. Pump the tires if needed. Then you might oil the chain.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a two-sentence pair where a mood shift is fine, and explain why.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Keep the same voice and mood unless the meaning really changes.", "show": {"text": "Shift: We planted the seeds, and the garden was watered. Fixed: We planted the seeds and watered the garden."}},
+      {
+        "type": "choose",
+        "say": "Which sentence keeps the same voice all the way through?",
+        "options": [{"text": "Kai cleaned the cage and fed the hamster."}, {"text": "Kai cleaned the cage, and the hamster was fed."}, {"text": "The cage was cleaned, and Kai fed the hamster."}],
+        "answer": 0,
+        "hints": ["Look at each verb. Is the subject doing the action, or receiving it?", "In the steady sentence, Kai does both actions, and neither verb uses was."]
+      },
+      {
+        "type": "choose",
+        "say": "Which set of directions keeps the same mood?",
+        "options": [{"text": "Open the app, tap Settings, and you should choose a sound."}, {"text": "Open the app, and then you would tap Settings."}, {"text": "Open the app, tap Settings and choose a sound."}],
+        "answer": 2,
+        "hints": ["The directions start with a command. Which choice gives a command for every step?", "Watch for should and would sneaking in partway through."]
+      },
+      {
+        "type": "choose",
+        "say": "Which revision fixes the shift? If I were captain, I would practice daily, and I will run drills.",
+        "options": [{"text": "If I was captain, I would practice daily, and I will run drills."}, {"text": "If I were captain, I would practice daily and run drills."}, {"text": "If I were captain, I practice daily, and I will run drills."}],
+        "answer": 1,
+        "hints": ["The speaker is imagining being captain. Should the second result be imagined too?", "Both results of an untrue if should use would, and were stays."]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the sentences. Does each one shift for no reason, or stay steady?",
+        "bins": [{"text": "Shifts: fix it"}, {"text": "Steady"}],
+        "items": [
+          {"text": "The fans cheered, and the players were applauded.", "bin": 0},
+          {"text": "Rinse the brush, and then you should dry it.", "bin": 0},
+          {"text": "If it were warmer, we would swim, and we will have a picnic.", "bin": 0},
+          {"text": "The fans cheered and applauded the players.", "bin": 1},
+          {"text": "Rinse the brush, and then dry it.", "bin": 1},
+          {"text": "If it were warmer, we would swim and have a picnic.", "bin": 1}
+        ],
+        "hints": ["Read each verb in a sentence. Do they all match in voice and mood?", "Look for a passive were applauded, a should, or a will after would."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence in this report shifts the voice for no reason? 1: Our class ran a food drive. 2: We collected 300 cans. 3: Then the cans were delivered to the shelter by us.",
+        "options": [{"text": "Sentence 3"}, {"text": "Sentence 1"}, {"text": "Sentence 2"}],
+        "answer": 0,
+        "hints": ["Who does the action in each sentence? Is the class the subject every time?", "Look for a sentence with were plus a past participle and by us."]
+      },
+      {
+        "type": "choose",
+        "say": "Which revision fixes this shift? The judges read every essay, and a winner was picked.",
+        "options": [{"text": "Every essay was read, and the judges picked a winner."}, {"text": "The judges read every essay and picked a winner."}, {"text": "The judges were reading every essay, and a winner was picked."}],
+        "answer": 1,
+        "hints": ["Who picked the winner? Make that the subject of both actions.", "One of the choices just moves the shift to the other half of the sentence."]
+      },
+      {"type": "done", "say": "You found and fixed shifts in voice and mood.", "offscreen": "Read the directions on a box or a bottle at home. Does every step stay a command?"}
+    ]
+  }
+}

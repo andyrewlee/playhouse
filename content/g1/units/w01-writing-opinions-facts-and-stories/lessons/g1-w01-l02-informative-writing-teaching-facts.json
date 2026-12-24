@@ -1,0 +1,144 @@
+{
+  "id": "g1-w01-l02",
+  "order": 2,
+  "title": "Informative writing: teaching facts",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.1.2"],
+  "objective": "Your child writes a short informative piece that names a topic, gives some facts about it and ends with a closing sentence. They learn that informative writing teaches true facts and leaves out opinions.",
+  "objectiveChild": "I can write facts to teach someone about a topic, and end my writing.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "An apple",
+    "A knife and a cutting board, for the grown-up",
+    "The model piece All About Apples in this lesson, copied or printed in large type",
+    "A sheet of paper with your child's hand traced on it",
+    "Lined paper",
+    "A pencil",
+    "Crayons",
+    "Tape",
+    "2 baskets or boxes",
+    "A beanbag or rolled-up pair of socks",
+    "2 sheets of paper folded and stapled into a little book"
+  ],
+  "vocabulary": [
+    {"word": "fact", "meaning": "Something that is true. You can check it."},
+    {"word": "informative", "meaning": "Writing that teaches the reader about something."},
+    {"word": "topic sentence", "meaning": "The first sentence. It tells the reader what the whole piece is about."},
+    {"word": "expert", "meaning": "Someone who knows a lot about something."}
+  ],
+  "prerequisites": ["g1-w01-l01"],
+  "checks": [
+    {
+      "id": "g1-w01-l02-c1",
+      "prompt": "Say: 'Write a piece that teaches me about an animal you know well.'",
+      "lookFor": "A topic sentence that names the animal, at least two true facts about it, and a closing sentence, with no opinions mixed in.",
+      "ifNotYet": "Plan on the fact hand first: say the topic on the thumb, one fact on each finger and the closing on the little finger. Then write from the hand.",
+      "standards": ["W.1.2"],
+      "milestone": "Writes a topic sentence, two or more facts on the topic and a closing without help."
+    },
+    {
+      "id": "g1-w01-l02-c2",
+      "prompt": "Read this aloud: 'This is all about frogs. Frogs can jump far. Frogs are the cutest animals. Frogs lay eggs in water.' Ask: 'Which sentence doesn't belong in a fact piece? What closing could you add?'",
+      "lookFor": "Frogs are the cutest animals is an opinion, so it doesn't belong. A closing such as 'Now you know about frogs!'",
+      "ifNotYet": "Ask after each sentence: 'Is that true for everyone, or what someone thinks?' Then play Fact or opinion beanbag.",
+      "standards": ["W.1.2"],
+      "milestone": "Finds the opinion and adds a closing."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-w01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Informative writing: teaching facts",
+        "instructions_parent": "Read each item aloud. Your child circles the answer, says 5 out loud while you tick Done, and writes on the lines. Help with spelling if they ask; the facts and the order matter most.",
+        "items": [
+          {"type": "choice", "text": "Fact or opinion?\n\"Apples grow on trees.\"", "choices": ["Fact", "Opinion"]},
+          {"type": "choice", "text": "Fact or opinion?\n\"Green apples taste the best.\"", "choices": ["Fact", "Opinion"]},
+          {"type": "choice", "text": "Which sentence names a topic?", "choices": ["(a) \"This is all about dogs.\"", "(b) \"Dogs bark.\""]},
+          {"type": "choice", "text": "Nia is making a poster all about frogs. Which fact belongs on it?", "choices": ["(a) \"Frogs can jump.\"", "(b) \"My bike is red.\""]},
+          {"type": "oral", "text": "Tell three facts about your home or a pet, out loud."},
+          {"type": "problem", "text": "Omar's family just got a goldfish. Write a first sentence for Omar's piece all about fish.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a closing sentence for a fact card all about cats, to hang up at the animal shelter.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write an informative piece of four or five sentences about a topic you know well: name the topic, give some facts, and write a closing.", "answer": "lines", "lines": 5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read All About Apples together before this game. Your child picks facts, topic sentences and closings.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Informative writing teaches facts. A fact is true. Tell the topic, give facts, then end it.",
+        "show": {"text": "Topic. Facts. Closing."}
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is a fact?",
+        "options": [{"text": "Apples grow on trees."}, {"text": "Apples are the yummiest fruit."}, {"text": "I think apples are pretty."}],
+        "answer": 0,
+        "hints": [
+          "A fact is true for everyone. Which one could you check?",
+          "Two of these tell what someone thinks. Which one does not?"
+        ],
+        "praise": "Yes! Apples grow on trees is true. You can check it."
+      },
+      {
+        "type": "sort",
+        "say": "Sort the sentences. Fact or opinion?",
+        "bins": [{"text": "Fact"}, {"text": "Opinion"}],
+        "items": [
+          {"text": "Bees can fly.", "bin": 0},
+          {"text": "Bees are scary.", "bin": 1},
+          {"text": "Cows give milk.", "bin": 0},
+          {"text": "Cows are the best animals.", "bin": 1}
+        ],
+        "hints": [
+          "Is it true for everyone? Then it is a fact.",
+          "Words like best and scary tell what someone thinks. That is an opinion."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence tells the reader what the whole piece is about?",
+        "options": [{"text": "Ducks can swim."}, {"text": "This is all about ducks."}, {"text": "I saw a duck."}],
+        "answer": 1,
+        "hints": [
+          "The first sentence names the topic. Which one tells you the piece is about ducks?",
+          "Look for the words all about."
+        ],
+        "praise": "Right. All about ducks names the topic."
+      },
+      {
+        "type": "choose",
+        "say": "Which fact belongs in a piece all about fish?",
+        "options": [{"text": "My shoes are new."}, {"text": "Cats can climb."}, {"text": "Fish live in water."}],
+        "answer": 2,
+        "hints": [
+          "The topic is fish. Which sentence is about fish?",
+          "Where do fish live?"
+        ],
+        "praise": "Yes. That fact is about fish, so it stays on the topic."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is a good closing for All About Fish?",
+        "options": [{"text": "Fish have fins."}, {"text": "Now you know a lot about fish!"}, {"text": "I like pizza."}],
+        "answer": 1,
+        "hints": [
+          "A closing tells the reader the writing is over. Which one sounds like an ending?",
+          "Look for the words Now you know."
+        ],
+        "praise": "Right. Now you know wraps it up."
+      },
+      {
+        "type": "done",
+        "say": "You found facts, topics and closings!",
+        "offscreen": "Teach a grown-up three facts about something in your kitchen."
+      }
+    ]
+  }
+}

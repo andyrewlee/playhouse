@@ -1,0 +1,292 @@
+# End-of-Grade 4 readiness check
+
+## What this is for
+
+At the end of Grade 4, this check answers one question: is your child ready for 5th grade, and if a few things are still wobbly, what should you go back to? It looks at all 109 Common Core Grade 4 standards (34 math and 75 English language arts) in 135 short items, played one-on-one over 7 days. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
+
+**When:** after the last units, or whenever your child has finished Grade 4. Spread the 7 days over two weeks or so, one day of the check at a time.
+
+## How to split it
+
+Today gives this check 7 days: 3 for the math, after the last math unit, and 4 for the English, after the last English unit. Each day below takes about 40 minutes or less.
+
+- **Math day 1:** items 1 to 18 (comparing, factors, patterns, place value and the four operations).
+- **Math day 2:** items 19 to 30 (fractions and decimals).
+- **Math day 3:** items 31 to 49 (measurement, line plots, angles, shapes and mixed items).
+- **English day 1:** items 50 to 63 (words, a story in two chapters, a poem, a play, a myth and a folktale).
+- **English day 2:** items 64 to 81 (four fact texts and mixed items).
+- **English day 3:** items 82 to 99 (writing and research).
+- **English day 4:** items 100 to 135 (speaking, listening, language and mixed items).
+
+Do the English days in order, because later days use texts and writing from earlier ones.
+
+The writing for English day 3 (items 82, 85, 88, 93, 95 and 96: an opinion piece, a piece that teaches about how water shapes the land, a story, a thank-you note and a notice, and a short research project) can be written ahead of time, during your usual writing time, and scored afterward. The piece about water is meant to take two days, and your child types it in item 94.
+
+Some items are mixed (42 to 49, 74 to 81 and 128 to 135). They put skills from different lessons together, such as reading a rain graph with decimals or listening to a story problem and then solving it, the way 5th grade will ask your child to.
+
+## What you need
+
+- **Math days:** paper and a pencil, grid paper, a paper rectangle and a square sheet of paper, about 20 toothpicks (or straws), a protractor, a ruler, a clock with hands, a few dimes and pennies, crayons and scissors.
+- **English, reading:** the texts at the end of this page, copied out or printed (with the diagram, the bar graph and the timeline drawn as described); sticky notes; paper and a pencil.
+- **English, writing, speaking and language:** paper, a pencil and crayons; poster paper; a computer or tablet with a keyboard and a simple writing program; a voice recorder on a phone or tablet that works without the internet; a children's dictionary and thesaurus, in print or as an app; the texts from English days 1 and 2.
+
+## How to run it
+
+- Call each day a game day, never a test. Sit side by side, with a snack and water nearby.
+- Read each prompt in your own warm voice. You can repeat it once. Wait about 5 seconds before helping.
+- Give at most one small hint, then mark the item and move on with a smile. Never say "wrong"; say "Thanks! Let's try another."
+- Praise what your child did ("You checked your quotient by multiplying!"), not "smart".
+- Mark each item **Got it** (right with no help), **Getting there** (right after one hint, or partly right) or **Not yet**. The level page of the lessons app has a Readiness check button that keeps your marks on this device, and the teacher's guide PDF for Grade 4 prints a record sheet with every item.
+- Item 101 (following the rules for talking together) is partly something you watch for during the whole check. Mark it at the end.
+- If you use a shared online document in item 94, set it up yourself through your own account and share it only with family you choose.
+- **Stop rule:** stop the moment your child is tired, silly or upset, even in the middle. A tired child shows you less than they know.
+
+## What the results mean
+
+- **Ready on a standard:** Got it on its items here, and you have seen your child do it on another day too (in a unit check, a lesson or everyday life).
+- **Getting there:** some items marked Got it or Getting there, or Got it only today. Keep it in the summer plan and look again in 2 to 3 weeks.
+- **Not yet:** most of its items marked Not yet. This is information, not a verdict. Each item's "If not yet" names the Grade 4 unit and lesson to go back to and a short game to play. Use it for 10 to 15 minutes, 3 or 4 days a week, for 2 or 3 weeks, then try just those items again on a new day.
+
+Your child is ready for 5th grade when most standards are ready and the rest are getting there. A few Not yet marks don't mean waiting: start 5th grade and keep a short daily game for those skills beside it. Multiplying and dividing big numbers (items 16 to 18) and equal and comparing fractions (items 19 and 20) are worth a few minutes every day until they are smooth, because 5th grade builds on them all year.
+
+## The texts
+
+These are written for this check, so you don't need any other books. Copy or print them in large type.
+
+### The Willow Creek Bridge
+
+*Your child reads this story (items 51 to 57, and it comes up again in items 62, 74, 78, 79, 93, 97, 124, 125 and 127). Chapter 1 is 265 words long and chapter 2 is 297.*
+
+#### Chapter 1: Washed Away
+
+The storm came on a Tuesday night in April. Rain drummed on our roof like a thousand tiny fists, and the wind howled around the corners of the house. I lay awake listening to Willow Creek behind our backyard. Usually the creek just gurgles. That night it roared like a train that never stopped passing.
+
+In the morning, my cousin Teo and I ran down the hill to look. The water was brown and fast and higher than I had ever seen it. Whole branches tumbled past. And the little wooden footbridge that every kid on our street crossed to get to the library was gone. Only four posts stuck out of the mud, two on each side.
+
+"Somebody will fix it," Teo said.
+
+"Nobody fixes anything for kids," I said, and I kicked a rock into the water. The town had promised us a new slide at the park two summers ago, and we were still waiting.
+
+That evening, Grandpa Sal came over with a measuring tape and a notebook. He built bridges for the railroad for forty years before he retired. He studied the posts, wrote down numbers and hummed to himself.
+
+"Can you fix it?" I asked.
+
+"Not alone," he said. "Rebuilding that bridge is a Herculean job. It needs strong arms, careful planning and a lot of patience." He handed me the notebook. "Nora, you and Teo can be the planners."
+
+I looked at the pages full of numbers, and my stomach did a nervous flip. But I also felt something I hadn't felt all day: a tiny spark of hope.
+
+#### Chapter 2: One Board at a Time
+
+For two weeks, Teo and I worked on the plan every day after school. We measured the gap between the banks: 12 feet. We figured out that we needed two long beams to hold the bridge up and 24 boards, each 4 feet long, for the floor. We made a list of tools and drew the bridge from the side and from the top.
+
+Then we made posters. "HELP REBUILD THE WILLOW CREEK BRIDGE," they said in giant letters. "Saturday, 9 a.m. Bring gloves!" We hung them at the library, the bakery and the bus stop.
+
+On Saturday morning, I was sure no one would come. At 8:55, the creek bank was empty except for Grandpa, Teo and me. My heart sank. Then a truck rumbled down the road. Mr. Okafor from the hardware store climbed out with a stack of boards. Behind him came Ms. Lin with a box of nails, two teenagers carrying shovels, and a whole family with a cooler of lemonade.
+
+We worked all day. The beams went across first. Then we nailed down the boards, one at a time, while Grandpa checked that each one was level. At noon, Teo laid a board across the beams, and it didn't reach. I had cut it six inches too short. I wanted to hide under the bridge. But Ms. Lin just laughed and said, "Measure twice, cut once. We all learn that the hard way." We cut a new one.
+
+By sunset, the bridge stretched across the creek, strong and straight. Teo and I were the first to walk across it. Halfway over, I stopped and looked down at the water, which was gurgling quietly again.
+
+"I guess people do fix things for kids," Teo said.
+
+"No," I said. "People fix things with kids."
+
+### Creek Song
+
+*Your child reads this poem (items 58 and 75, and it comes up again in items 106 and 124).*
+
+Beneath the willows, cool and slow,  
+the creek hums gently, sweet and low.  
+It slips past stones, a silver thread,  
+and tucks the pebbles into bed.
+
+But when the thunder shakes the hill,  
+the creek forgets how to be still.  
+It roars, a lion, wild and brown,  
+and pulls the old bridge tumbling down.
+
+Now morning comes, the storm is through;  
+the creek is calm and sparkling new.  
+It sings beneath the boards we laid,  
+a quiet song of friends who stayed.
+
+### The Too-Short Board
+
+*A play about the characters in The Willow Creek Bridge. Your child reads it (items 59 and 60).*
+
+CAST OF CHARACTERS
+
+NORA, a fourth grader who planned the new bridge  
+TEO, Nora's cousin  
+GRANDPA SAL, Nora's grandfather, who used to build railroad bridges  
+MS. LIN, a neighbor who came to help
+
+*SETTING: The bank of Willow Creek, at noon on a sunny Saturday. Two long beams stretch across the creek. Half of the bridge floor is nailed down. A pile of boards, a saw and a measuring tape lie on the grass.*
+
+*(TEO lays a board across the beams. It doesn't reach the far beam.)*
+
+TEO: Uh-oh. Nora, this one doesn't reach.
+
+NORA: (grabbing the measuring tape) That can't be right. I measured every board! (She measures.) Forty-two inches. It was supposed to be forty-eight.
+
+GRANDPA SAL: (calmly) Six inches short. That happens.
+
+NORA: (dropping the tape and covering her face) It doesn't happen to good planners. Everyone came to help, and I ruined it. I want to hide under the bridge.
+
+MS. LIN: (laughing kindly) Under which part? The part you planned so well?
+
+NORA: (peeking out between her fingers) That's not funny.
+
+MS. LIN: Measure twice, cut once. The first birdhouse I ever built had a roof three inches too small. The birds didn't mind, and neither do we.
+
+TEO: (picking up the saw) Besides, we have plenty of boards. Read me the number again?
+
+NORA: (taking a deep breath and checking the plan) Forty-eight inches. (She measures a new board slowly, twice, and marks it with a pencil.) Forty-eight. Checked twice.
+
+GRANDPA SAL: That's my planner.
+
+*(TEO saws the board. NORA lays it across the beams. It fits perfectly. Everyone cheers.)*
+
+NORA: (smiling) Okay. But I'm keeping the short one. It can be a sign for the bridge that says MEASURE TWICE.
+
+END OF SCENE
+
+### King Midas and the Golden Touch
+
+*An old myth from ancient Greece, retold the way it is often told today. Your child reads it (items 61 to 63 and 77, and it comes up again in items 100 to 102 and 133).*
+
+Long ago, a king named Midas ruled a rich land. He had a palace, a rose garden and a daughter he loved dearly. But Midas loved gold even more. Every night, he locked himself in his treasure room and counted his coins, and every night he wished for more.
+
+One day, the king's servants found an old man asleep in the rose garden. He was a friend of Dionysus, the god of grapes and feasts. Midas welcomed the old man, fed him well and sent him safely home. To thank the king, Dionysus offered him a single wish.
+
+Midas did not have to think. "I wish that everything I touch would turn to gold."
+
+"Are you sure?" asked the god.
+
+"I have never been more sure," said Midas.
+
+The next morning, Midas touched a rose, and it turned to shining gold. He touched his bed, his chair and his door, and each one turned to gold too. Midas danced through the palace, laughing.
+
+At breakfast, he picked up a piece of bread. It turned to gold in his hand. He lifted his cup, and the water became gold against his lips. His laughter stopped. How would he eat? How would he drink?
+
+Just then, his daughter ran into the room and threw her arms around him. The moment she touched him, she became a cold golden statue.
+
+Midas fell to his knees and wept. "Please take back my wish!" he begged Dionysus. "I would give every coin I own to hold my daughter again."
+
+The god told him to wash in the river. Midas ran to the river and plunged in. The gold slid off his hands and into the riverbed, where people say the sand still sparkles. He carried river water home and sprinkled it on his daughter, and she became warm and laughing again.
+
+From that day on, Midas cared more for his daughter than for any treasure, and he shared his riches with his people.
+
+### The Magic Paintbrush
+
+*A folktale from China, retold. Your child reads it (items 61, 63 and 77, and it comes up again in items 100 to 102).*
+
+Long ago in China, there lived a poor boy named Ma Liang who loved to paint. He had no money for a brush, so he drew birds in the dirt with a stick and painted fish on rocks with water. Every night, he dreamed of having a real brush.
+
+One night, an old man with a long white beard appeared in his dream. He gave Ma Liang a paintbrush and said, "Use it to help others." When Ma Liang woke up, the brush was in his hand.
+
+Ma Liang painted a bird, and it flapped its wings and flew away singing. Everything he painted came to life! So he went from house to house in his village. He painted a plow for a farmer, a water buffalo for a family that had none, and a well for an old woman who walked a long way for water every day. He never painted anything for himself.
+
+Soon a greedy emperor heard about the magic brush. His soldiers dragged Ma Liang to the palace. "Paint me a mountain of gold," the emperor ordered.
+
+"No," said Ma Liang. "My brush is for people who need help."
+
+The emperor threw him in prison. Days later, the emperor tried a trick. "Paint what I ask," he said, "and I will set you free." Ma Liang agreed, but he had a plan of his own.
+
+He painted a wide blue sea. In the middle of the sea, he painted an island with a mountain of gold. The emperor's eyes shone. "Now paint me a ship!" Ma Liang painted a fine ship, and the emperor and his officials climbed aboard.
+
+As they sailed toward the gold, the emperor shouted, "Too slow! Paint some wind!" Ma Liang painted a breeze. "More wind!" Ma Liang painted a strong wind. "More!" the emperor roared. So Ma Liang painted a storm. Huge waves rose up and crashed over the ship, and it broke apart. The greedy emperor was never seen again.
+
+Ma Liang went home to his village and kept painting for everyone who needed help.
+
+### How Water Shapes the Land
+
+*Your child reads this science article (items 64 to 66, 68 to 70, 72, 76 and 81, and it comes up again in items 85, 95, 96, 105, 106 and 123). Write the headings and the bold words darker, and draw the diagram where it says Diagram.*
+
+#### Moving Water Carries Soil
+
+Have you ever noticed that a creek is muddy after a big rain? That's because moving water picks up tiny bits of soil, sand and rock and carries them along. These bits are called **sediment**. When water wears away land and carries it off, it is called **erosion**. The faster the water moves, the more sediment it can carry and the more land it wears away.
+
+#### Where the Water Slows Down
+
+Water doesn't carry sediment forever. When a creek reaches a calm spot, such as a pond, a wide flat place or the inside of a bend, the water slows down. Slow water can't hold as much, so it drops the sediment. Dropping sediment in a new place is called **deposition**. Over many years, deposition builds sandbars, beaches and new land.
+
+#### Bends in a Creek
+
+Creeks almost never run straight. At a bend, the water on the outside of the curve moves fastest. It digs into the bank and wears it away. On the inside of the curve, the water moves slowly and drops sand and pebbles. Little by little, the bend gets deeper and curvier.
+
+**Diagram: A Bend in the Creek, Seen From Above.** *Draw a creek with one big curve. Draw blue arrows along it to show which way the water flows. Make the arrows long on the outside of the curve and short on the inside. Label the outside bank "Fast water: erosion (the bank wears away)" and the inside bank "Slow water: deposition (sand piles up)."*
+
+#### Floods
+
+Most of the time, a creek stays inside its banks. But when heavy rain falls quickly, or when the ground is already soaked, the extra water has nowhere to go but into the creek. The creek rises, spills over its banks and covers the flat land beside it. This flat land is called the **flood plain**. Because floodwater moves fast, a flood can cause a lot of erosion in just a few hours.
+
+#### Keeping Soil in Place
+
+Erosion can wash away farmland, roads and even buildings. How can people slow it down? One of the best ways is to let plants grow along the banks. Roots wrap around the soil and hold it together like a net. Grass, bushes and trees also slow down rainwater before it reaches the creek. Some towns also put large rocks along the banks where the water hits hardest.
+
+**Glossary**
+
+**bank:** the land along the side of a creek or river
+
+**deposition:** dropping sediment in a new place
+
+**erosion:** wearing away land and carrying it off
+
+**flood plain:** the flat land beside a creek or river that is covered with water during a flood
+
+**sediment:** tiny bits of soil, sand and rock carried by water
+
+### A Letter the Morning After
+
+*A firsthand account of the flood in the story's town. Your child reads it (item 71).*
+
+April 17
+
+Dear Aunt Rosa,
+
+You won't believe the night we just had. The rain was so loud that I couldn't hear the TV, even with the volume all the way up. Around midnight, Dad woke me up and said we had to carry everything out of the basement. I carried boxes of old photos up the stairs while water seeped under the basement door. It smelled like mud and wet cardboard. My hands were shaking, but I tried to be brave for my little brother, who kept asking if our house would float away.
+
+This morning, the sun came out like nothing had happened. But our backyard looks like a brown lake, and my bike is stuck in the mud up to its pedals. The footbridge over Willow Creek is gone! I watched a whole tree float by. Mom says we were lucky, because the water stopped one step below the kitchen door.
+
+I'm tired, but I'm okay. Everyone on our street is okay. Can you send some of your famous oatmeal cookies? I think we deserve them.
+
+Love,  
+Eli
+
+### The Willow Creek Flood
+
+*A secondhand account from the town's history web page. Your child reads it (items 67 to 72 and 78 to 80, and it comes up again in items 85, 95, 103, 116 and 127). Draw the bar graph and the timeline under the article.*
+
+On the night of April 16, a strong spring storm stalled over the town of Willow Creek. More than 5 inches of rain fell in about 6 hours, which is more than the town usually gets in all of April. The ground was already soaked from three days of rain, so it could not hold any more water. The rain ran off streets, roofs and fields straight into Willow Creek.
+
+By midnight, the creek had risen 8 feet above its usual level. It spilled over its banks and flooded 43 homes on the low streets near the water. The fast water also swept away the wooden footbridge near the library and knocked down 12 trees along the bank. Firefighters went door to door to help families leave their homes. No one was hurt.
+
+In the weeks after the flood, neighbors helped each other clean out their basements. On May 4, volunteers rebuilt the footbridge in a single day, using a plan drawn by two local fourth graders. That October, the town planted 200 trees along the creek. Their roots help hold the soil in place and soak up rainwater.
+
+**Bar graph: Rain in Willow Creek, April 13 to 17.** *Draw a bar graph with the days along the bottom and inches of rain up the side, from 0 to 6 marked every half inch. Label each bar with its amount: April 13, 0.4 inch; April 14, 0.75 inch; April 15, 1.2 inches; April 16, 5.3 inches; April 17, 0.1 inch.*
+
+**Timeline.** *Draw a line with these points in order:*
+
+- April 13 to 15: Three days of rain soak the ground.
+- April 16, 8 p.m.: The big storm begins.
+- April 16, midnight: Willow Creek is 8 feet above its usual level.
+- April 17, morning: The rain stops and the water starts to go down.
+- May 4: Volunteers rebuild the footbridge.
+- October 12: The town plants 200 trees along the creek.
+
+### Roots for the Creek
+
+*An opinion piece from the town newsletter, written by the town's park ranger a few weeks after the flood. Your child reads it (items 73 and 81, and it comes up again in items 95, 96 and 98).*
+
+Last month's flood showed us something important: Willow Creek needs trees. I believe our town should plant trees all along the creek this fall.
+
+First, tree roots hold soil in place. After the flood, I measured the creek banks. Near the library, where the bank was bare, the water carried away about 3 feet of the bank. Behind the school, where tall oak trees grow, the bank lost less than 3 inches.
+
+Second, trees soak up rainwater. Their roots take in water from the soil, and their leaves catch rain before it hits the ground. One large tree can take up about 100 gallons of water from the soil on a hot summer day. That means less water rushing into the creek during a storm.
+
+Third, shade keeps the creek cool for fish and frogs. On a hot day last July, I measured the water in two places. In the sunny part of the creek, it was 78 degrees. Under the trees, it was only 70 degrees.
+
+Finally, trees make the creek a beautiful place to walk.
+
+Planting trees costs less than fixing flooded streets and broken bridges. Join us on October 12 to plant 200 young trees along Willow Creek. Bring a shovel!

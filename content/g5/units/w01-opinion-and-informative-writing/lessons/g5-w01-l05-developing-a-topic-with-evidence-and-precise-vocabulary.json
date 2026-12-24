@@ -1,0 +1,171 @@
+{
+  "id": "g5-w01-l05",
+  "order": 5,
+  "title": "Developing a topic with evidence and precise vocabulary",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.5.2.b", "W.5.2.d"],
+  "objective": "Your child develops each section of an informative piece with facts, definitions, concrete details, quotations and other information and examples, such as comparisons and numbers. Your child replaces vague words with precise language and uses the subject's own vocabulary, explaining each special word for the reader the first time it appears.",
+  "objectiveChild": "I can teach my reader with facts, definitions, details, quotations and examples, and use the exact words an expert on my topic would use.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The model piece Rivers of Ice: How Glaciers Shape the Land and Nora's first draft in this lesson, copied or printed in large type",
+    "An ice cube tray",
+    "A spoonful of sand or small gravel",
+    "Play dough, modeling clay or a bar of soap",
+    "A plate",
+    "A whisk or another kitchen tool",
+    "A paper bag",
+    "Highlighters in three colors",
+    "About 20 index cards",
+    "A marker",
+    "Lined paper",
+    "A pencil",
+    "Your child's plan and introduction from lesson 4",
+    "A nonfiction book or encyclopedia page about your child's topic, if you have one"
+  ],
+  "vocabulary": [
+    {"word": "definition", "meaning": "A sentence that tells what a word means, such as A glacier is a huge mass of ice that moves slowly over land."},
+    {"word": "concrete detail", "meaning": "A specific detail a reader can picture or measure, such as hundreds of meters thick."},
+    {"word": "quotation", "meaning": "A person's exact words, in quotation marks, with the name of who said or wrote them."},
+    {"word": "precise language", "meaning": "Exact words that say just what you mean, such as crevasse instead of hole."},
+    {"word": "subject vocabulary", "meaning": "The special words experts use for a topic, such as erosion and moraine for glaciers."},
+    {"word": "erosion", "meaning": "The wearing away and carrying away of rock and soil by water, wind or ice."}
+  ],
+  "prerequisites": ["g5-w01-l04"],
+  "checks": [
+    {
+      "id": "g5-w01-l05-c1",
+      "prompt": "Write this section on paper: 'Rivers. Rivers are awesome. Rivers move water. Rivers change the ground.' Say: 'Develop this section. Take out anything that isn't information, then add a definition, a concrete detail and an example or comparison.'",
+      "lookFor": "'Rivers are awesome' comes out. A definition (for example 'A river is a large stream of water that flows across land toward a lake or the ocean'), a concrete detail (for example 'Rivers carry sand and small stones downstream') and an example or comparison (for example 'Over a very long time, a river can carve a deep valley, the way a trickle from a hose carves a line in a pile of sand'). Check together any detail you aren't sure of.",
+      "ifNotYet": "Give three sentence frames: '___ is ___ that ___.' (definition) 'For example, ___.' (example) 'It is like ___.' (comparison). Your child fills one frame at a time, then adds a detail with a number or a size.",
+      "standards": ["W.5.2.b"],
+      "milestone": "Develops a topic with facts, definitions, concrete details and examples."
+    },
+    {
+      "id": "g5-w01-l05-c2",
+      "prompt": "Write this on paper: 'A glacier is a big ice thing. It moves and messes up the ground. When it goes away, it leaves stuff behind.' Say: 'Rewrite this with precise words a scientist would use, and explain any special word for the reader.'",
+      "lookFor": "Vague words replaced, such as 'A glacier is a huge mass of ice that moves slowly over land. As it moves, it scrapes away rock and soil, which is called erosion. When it melts, it leaves behind ridges of rock called moraines.' Each special word explained the first time it appears.",
+      "ifNotYet": "Circle each vague word together (thing, big, messes up, goes away, stuff) and ask 'What would a scientist call it?' Use the model piece as a word bank.",
+      "standards": ["W.5.2.d"],
+      "milestone": "Replaces vague words with precise language and explains subject vocabulary."
+    },
+    {
+      "id": "g5-w01-l05-c3",
+      "prompt": "Say: 'Write one section of the informative piece you planned in lesson 4. Include a definition, a concrete detail, an example or comparison, and at least two subject words, each explained for the reader. If you asked someone who knows the topic a question, add a quotation of their exact words.'",
+      "lookFor": "A section that stays on its heading, with a definition, a concrete detail, an example or comparison and two or more subject words explained the first time they appear. Any quotation is real, exact, in quotation marks and has the speaker named.",
+      "ifNotYet": "Make a word bank of four subject words first, each with a short meaning. Then your child writes one sentence for each kind of evidence before joining them into a paragraph.",
+      "standards": ["W.5.2.b", "W.5.2.d"],
+      "milestone": "Writes a section developed with varied evidence and precise subject vocabulary, without help."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-w01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Developing a topic with evidence and precise vocabulary",
+        "instructions_parent": "Read each item aloud with your child. They circle or write the answers. Problem 9 is the next step of the informative piece in their writing folder; tick Done when those sections are written.",
+        "items": [
+          {"type": "problem", "text": "Name five kinds of information you can use to develop a topic.", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Mei is writing about deserts. Which sentence is a definition?", "choices": ["(a) A desert is a place that gets very little rain.", "(b) Deserts are hot and boring."]},
+          {"type": "choice", "text": "Diego is revising his plant report. Which sentence is more precise?", "choices": ["(a) The plant drinks water with its bottom parts.", "(b) The plant takes in water through its roots."]},
+          {"type": "problem", "text": "Aisha took notes at the zoo. Which sentence is a quotation, and how can you tell? (a) \"The zookeeper said that giraffes sleep very little.\" (b) \"The zookeeper told us, 'Giraffes often sleep standing up.'\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A grown giraffe can be up to 18 feet tall. Write a comparison that helps a reader picture that height.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Replace each vague word with a precise one: \"The bird used its mouth to get the stuff out of the tree.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Explain the subject word for a reader, using the pattern \"___ called ___\": a pile of rocks and soil left behind by a glacier.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "This sentence doesn't belong in an informative piece: \"Glaciers are the most beautiful thing in nature.\" Why not?", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "Write the other sections of your informative piece, each with at least two kinds of evidence and one subject word explained."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Rivers of Ice: How Glaciers Shape the Land together before this game. Your child finds a definition and a concrete detail, picks precise glacier words, sorts precise and vague words and spots an honest quotation.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Writers teach with facts, definitions, concrete details, quotations and examples, and they use the exact words an expert would use.",
+        "show": {"text": "fact  definition  detail  quotation  example  precise words"}
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is a definition?",
+        "options": [{"text": "A glacier is a huge mass of ice that moves slowly over land."}, {"text": "Glaciers are really cool."}, {"text": "My uncle hiked on a glacier."}],
+        "answer": 0,
+        "hints": [
+          "A definition tells what a word means. Which sentence tells what a glacier is?",
+          "Look for the pattern: a word, then is, then what it means."
+        ],
+        "praise": "Yes! It tells exactly what a glacier is."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence gives a concrete detail a reader could picture or measure?",
+        "options": [{"text": "Glaciers are big."}, {"text": "Glacier ice can be hundreds of meters thick."}, {"text": "Glaciers do lots of stuff."}],
+        "answer": 1,
+        "hints": [
+          "A concrete detail is specific. Which sentence gives a size you could measure?",
+          "Big and stuff are vague. Which sentence uses a measurement?"
+        ],
+        "praise": "Right. Hundreds of meters thick is specific and measurable."
+      },
+      {
+        "type": "choose",
+        "say": "As a glacier moves, the ice on top can split open, forming deep ___. Which is the precise word a scientist would use?",
+        "options": [{"text": "holes"}, {"text": "things"}, {"text": "crevasses"}],
+        "answer": 2,
+        "hints": [
+          "Things is very vague, and holes could mean any kind of hole. Which word is the special glacier word?",
+          "Uncle Ray was roped to his guide because of these deep cracks. What did Nora call them?"
+        ],
+        "praise": "Yes. A crevasse is a deep crack in a glacier, the exact word for it."
+      },
+      {
+        "type": "sort",
+        "say": "Sort the words: precise and expert, or vague?",
+        "bins": [{"text": "Precise"}, {"text": "Vague"}],
+        "items": [
+          {"text": "erosion", "bin": 0},
+          {"text": "moraine", "bin": 0},
+          {"text": "U-shaped valley", "bin": 0},
+          {"text": "stuff", "bin": 1},
+          {"text": "big ice thing", "bin": 1},
+          {"text": "messes up the ground", "bin": 1}
+        ],
+        "hints": [
+          "Would a scientist use this word in a book about glaciers?",
+          "Stuff and thing could mean almost anything. Those are vague."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence uses a quotation honestly?",
+        "options": [{"text": "Somebody once said glaciers are the best."}, {"text": "My uncle Ray told me, \"We were roped together the whole time, because a crevasse can hide under a thin layer of snow.\""}, {"text": "Uncle Ray said something about snow, I think."}],
+        "answer": 1,
+        "hints": [
+          "An honest quotation gives the exact words in quotation marks. Which one has quotation marks?",
+          "Which one names who said it and gives the words exactly?"
+        ],
+        "praise": "Yes. Exact words, in quotation marks, with the speaker named."
+      },
+      {
+        "type": "choose",
+        "say": "Nora writes that a glacier moves too slowly to see, a bit like the hour hand on a clock. What kind of information is that?",
+        "options": [{"text": "A comparison that helps you picture it"}, {"text": "An opinion"}, {"text": "A quotation"}],
+        "answer": 0,
+        "hints": [
+          "Nora is putting the glacier side by side with something you already know. Is that a feeling, or something that helps you picture it?",
+          "There are no quotation marks, and no one is saying what they like. What's left?"
+        ],
+        "praise": "Right. The clock comparison helps you picture how slowly a glacier moves."
+      },
+      {
+        "type": "done",
+        "say": "You found strong evidence and chose the exact words an expert would use!",
+        "offscreen": "Pick something in your kitchen. Tell a grown-up a definition of it and one precise word for one of its parts."
+      }
+    ]
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "id": "k3-r07-l05",
+  "order": 5,
+  "title": "Speaking in complete sentences",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 27,
+  "standards": ["L.K.1.f", "SL.K.6", "PK.CS"],
+  "objective": "Your child says complete sentences that have a 'who' part and a 'does what' part ('The dog runs'), expands them by adding words that tell what kind, where, when or how ('The big dog runs to the park after lunch'), and speaks loudly and clearly enough for a listener to understand.",
+  "objectiveChild": "I can say a whole sentence, make it longer, and say it clearly so people can hear me.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Read-aloud 'Robo Learns to Talk' (in this lesson)",
+    "Sentence builder strips and word cards",
+    "Noun and verb picture cards from the first lesson of this unit",
+    "A rubber band or a stretchy hair tie",
+    "A stuffed animal (Teddy)",
+    "10 or more building blocks",
+    "Optional picture book: I Went Walking by Sue Williams"
+  ],
+  "manipulatives": ["k3-pr-sentence-builder", "k3-pr-word-meaning-cards"],
+  "vocabulary": [
+    {"word": "sentence", "meaning": "Words that tell a whole idea: who, and what they do."},
+    {"word": "stretch", "meaning": "Make it longer by adding more words."},
+    {"word": "clear", "meaning": "Easy to hear and understand."}
+  ],
+  "checks": [
+    {
+      "id": "k3-r07-l05-c1",
+      "prompt": "'Is this a whole sentence: The big truck. Why or why not?'",
+      "lookFor": "No; it needs a does-what part, such as 'The big truck beeps.'",
+      "ifNotYet": "Spend another session on Robot Talk and Stretch It using real objects and their own experiences before the unit check.",
+      "standards": ["L.K.1.f", "SL.K.6", "PK.CS"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-r07-l05-c2",
+      "prompt": "'Tell me a whole sentence about a fish.'",
+      "lookFor": "Any complete sentence, such as 'The fish swims.'",
+      "ifNotYet": "Spend another session on Robot Talk and Stretch It using real objects and their own experiences before the unit check.",
+      "standards": ["L.K.1.f", "SL.K.6", "PK.CS"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-r07-l05-c3",
+      "prompt": "'Stretch it: tell me where the fish swims.'",
+      "lookFor": "An expanded sentence, such as 'The fish swims in the pond.'",
+      "ifNotYet": "Spend another session on Robot Talk and Stretch It using real objects and their own experiences before the unit check.",
+      "standards": ["L.K.1.f", "SL.K.6", "PK.CS"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-r07-l05-c4",
+      "prompt": "Ask your child to say their sentence to you from across the room.",
+      "lookFor": "Your child's words are clear and loud enough to understand.",
+      "ifNotYet": "Spend another session on Robot Talk and Stretch It using real objects and their own experiences before the unit check.",
+      "standards": ["L.K.1.f", "SL.K.6", "PK.CS"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r07-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Stretch a Sentence",
+        "instructions_parent": "Your child reads the first sentence themselves (it uses short-vowel words and sight words), then draws it. For the matching item, read each part to them; they draw a line from the who part to an action part and then say the whole sentence aloud. For the last two boxes they draw, then tell you a sentence about their picture and stretch it once; write their stretched sentence on the lines exactly as they say it.",
+        "items": [
+          {
+            "type": "read-sentence",
+            "sentence": "I can see a big dog.",
+            "prompt": "Read it. Draw it."
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Who? Does what? Make a sentence.",
+            "left": ["The fish", "The baby", "The bird"],
+            "right": ["sleeps.", "flies.", "swims."]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw a cat. Tell me a sentence about it. Then stretch it: where is the cat?",
+            "lines": 2
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw something you did today. Tell me a whole sentence about it.",
+            "lines": 2
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-sentence-builder", "k3-pr-word-meaning-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Which is a whole sentence? It tells who and what they do. Which one is a whole sentence?",
+        "options": [{"text": "The cat."}, {"text": "The cat naps."}, {"text": "naps on"}],
+        "answer": 1,
+        "hints": ["Does it tell who?", "Does it tell what they do?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is a whole sentence?",
+        "options": [{"text": "My dad cooks."}, {"text": "My dad."}, {"text": "cooks the"}],
+        "answer": 0,
+        "hints": ["Does it tell who?", "Does it tell what they do?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is a whole sentence?",
+        "options": [
+          {"text": "in the pond"},
+          {"text": "the big frog"},
+          {"text": "The frog hops in the pond."}
+        ],
+        "answer": 2,
+        "hints": ["Does it tell who?", "Does it tell what they do?"]
+      },
+      {
+        "type": "order",
+        "say": "Put the words in order to make a sentence.",
+        "items": [{"text": "The"}, {"picture": "dog", "text": "dog"}, {"text": "runs."}],
+        "hints": [
+          "Which word tells who? Put it near the start.",
+          "Which word tells what they do? Where does the dot go?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the words in order to make a sentence.",
+        "items": [{"letter": "A"}, {"picture": "fish", "text": "fish"}, {"text": "swims."}],
+        "hints": [
+          "Which word tells who? Put it near the start.",
+          "Which word tells what they do? Where does the dot go?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the words in order to make a sentence.",
+        "items": [
+          {"letter": "I"},
+          {"text": "see"},
+          {"text": "the"},
+          {"picture": "sun", "text": "sun."}
+        ],
+        "hints": [
+          "Which word tells who? Put it near the start.",
+          "Which word tells what they do? Where does the dot go?"
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Use your big, clear voice. Listen back. Every word clear? Say a whole sentence about your favorite toy."
+      },
+      {
+        "type": "say-aloud",
+        "say": "Say this sentence, then stretch it: 'The bird sings.' Tell where it sings."
+      },
+      {"type": "say-aloud", "say": "Tell me about your breakfast in a whole sentence."},
+      {
+        "type": "next-word",
+        "say": "Remember Robo's sentence. What word comes next?",
+        "words": "The big brown dog runs to the",
+        "options": [
+          {"picture": "moon", "text": "moon"},
+          {"picture": "park", "text": "park"},
+          {"picture": "cup", "text": "cup"}
+        ],
+        "answer": 1,
+        "robot": "Robo is a pretend robot. Real talking computers guess the next word from words they have heard before. They can sound sure and still be wrong, so we check.",
+        "hints": [
+          "Where did the dog in Robo's story run every morning?",
+          "Which place could a dog run to?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Picture Talk: Open to any picture. Take turns saying one whole sentence about it. Then the other person asks a where, when or how question, and the first person stretches the sentence to answer it."
+      }
+    ]
+  }
+}

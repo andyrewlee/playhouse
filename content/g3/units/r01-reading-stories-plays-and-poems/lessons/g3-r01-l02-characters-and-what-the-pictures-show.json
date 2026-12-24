@@ -1,0 +1,196 @@
+{
+  "id": "g3-r01-l02",
+  "order": 2,
+  "title": "Characters and what the pictures show",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.3.3", "RL.3.7"],
+  "objective": "Your child describes a character's traits, motivations and feelings, and explains how the character's actions cause the events that follow. They also explain what a story's illustrations add to the words, such as the mood of a scene or a detail that makes a character or setting stand out.",
+  "objectiveChild": "I can describe a character, tell how their actions change the story, and explain what the pictures add.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The story Lucy and the Tangled Duckling in this lesson",
+    "Two sheets of plain paper for the story pictures",
+    "Crayons or colored pencils",
+    "A pencil",
+    "Eleven index cards",
+    "Six paper strips"
+  ],
+  "vocabulary": [
+    {"word": "trait", "meaning": "What a character is like most of the time, such as brave, stubborn or kind."},
+    {"word": "motivation", "meaning": "The reason a character does something: what they want."},
+    {"word": "feeling", "meaning": "How a character feels at one moment. Feelings change; traits usually stay."},
+    {"word": "illustration", "meaning": "A picture that goes with a story."},
+    {"word": "mood", "meaning": "The feeling a part of a story or a picture gives you, such as gloomy or cozy."}
+  ],
+  "prerequisites": ["g3-r01-l01", "g2-r01-l03"],
+  "checks": [
+    {
+      "id": "g3-r01-l02-c1",
+      "prompt": "Ask: 'Tell me one trait Lucy has, what she wants at the start, and how she feels at the pond. Prove each one.'",
+      "lookFor": "A trait such as stubborn, determined or caring (she sneaks off to prove herself; she won't leave the duckling); her motivation, to prove she is old enough to go alone; and a feeling at the pond, such as scared ('Lucy's heart pounded').",
+      "ifNotYet": "Make three cards: Trait, Wants, Feels. Reread one paragraph at a time and ask which card it fits. Remind your child that a trait shows again and again, but a feeling is just for now.",
+      "standards": ["RL.3.3"],
+      "milestone": "Describes a trait, a motivation and a feeling, each with proof."
+    },
+    {
+      "id": "g3-r01-l02-c2",
+      "prompt": "Ask: 'Lucy ran home to get Grandma. How did that action change what happened next?'",
+      "lookFor": "Grandma came with scissors and a basket, they freed the duckling, Grandma saw that Lucy asked for help, and that led to the deal about going to the pond on Saturdays.",
+      "ifNotYet": "Lay the event strips in order. Cover the strip after 'Lucy ran home' and ask 'If Lucy had not run home, would this have happened?'",
+      "standards": ["RL.3.3"],
+      "milestone": "Explains how a character's action causes the next events."
+    },
+    {
+      "id": "g3-r01-l02-c3",
+      "prompt": "Show picture 1. Ask: 'What does this picture add that the words don't say? How does it make the scene feel?'",
+      "lookFor": "Details only in the picture, such as the gray sky, the sign that says No swimming alone, or how far the duckling is from Lucy, and a mood word such as worried, gloomy or scary.",
+      "ifNotYet": "Cover the words and point to one part of the picture at a time: the sky, Lucy's face, the sign. Ask 'Did the words tell us this? How does it make you feel?'",
+      "standards": ["RL.3.7"],
+      "milestone": "Names a detail only the picture gives and the mood it creates."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-r01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Characters and what the pictures show",
+        "instructions_parent": "Reread the story together and look at the two pictures you drew in Prep again; keep them beside the page for 8 and 9. Read each task aloud; your child points to the words or picture and writes a short answer.",
+        "items": [
+          {"type": "passage", "part": "Lucy and the Tangled Duckling"},
+          {"type": "problem", "text": "Who are the three characters in the story?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What does Lucy want at the start of the story?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name one trait Lucy has. Show two places where she acts that way.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "How does Lucy feel when Grandma says no? Which words show it?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "How does Lucy feel at the pond? Which words show it?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What happened because Lucy couldn't reach the duckling?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why does Lucy put the fishing line in her pocket? What trait does that show?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "In picture 1, what does the sign add that the words never say?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "How does picture 2 make you feel? Name two details that create that mood.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "If Lucy had stayed at the pond and kept trying alone, how might the story have changed?", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Lucy and the Tangled Duckling together and look at the two story pictures you drew before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A trait is what a character is like. A motivation is why they act. A feeling is how they feel right now. Pictures can add a mood or details the words leave out.",
+        "show": {"text": "Trait. Motivation. Feeling. Picture."}
+      },
+      {
+        "type": "choose",
+        "say": "What is Lucy's motivation for going to the pond alone?",
+        "options": [
+          {"text": "She wants to prove she is old enough and responsible."},
+          {"text": "She wants to go swimming with Marcus."},
+          {"text": "She heard a duckling calling for help."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Read what Lucy thinks after she flops on her bed.",
+          "She says that if she can show something, Grandma will have to say yes. What does she want to show?"
+        ],
+        "praise": "Yes. Wanting to prove herself is what starts the whole story."
+      },
+      {
+        "type": "sort",
+        "say": "Sort each word about Lucy. Is it a trait that shows again and again, or a feeling at one moment?",
+        "bins": [{"text": "Trait"}, {"text": "Feeling at one moment"}],
+        "items": [
+          {"text": "Stubborn", "bin": 0},
+          {"text": "Scared at the pond", "bin": 1},
+          {"text": "Caring about animals", "bin": 0},
+          {"text": "Sorry on the bank", "bin": 1},
+          {"text": "Frustrated when Grandma says no", "bin": 1}
+        ],
+        "hints": [
+          "A feeling is tied to one moment in the story. Does the word name a moment?",
+          "Lucy keeps going after what she wants, and she keeps looking after the duck. Those show again and again."
+        ],
+        "praise": "Nicely sorted. Traits stay; feelings come and go."
+      },
+      {
+        "type": "order",
+        "say": "Put these events in order. Each action causes the next one.",
+        "items": [
+          {"text": "Grandma says no, so Lucy decides to prove herself."},
+          {"text": "Lucy sneaks to the pond and finds a tangled duckling."},
+          {"text": "Lucy can't reach it, so she runs home for Grandma."},
+          {"text": "Grandma and Lucy free the duckling together."},
+          {"text": "Grandma makes a deal about Saturdays at the pond."}
+        ],
+        "hints": [
+          "What happens first, before Lucy leaves the house?",
+          "Lucy could not reach the duckling. What did that make her do?"
+        ],
+        "praise": "Yes. Each action leads to the next event."
+      },
+      {
+        "type": "choose",
+        "say": "Why did Grandma make the deal at the end?",
+        "options": [
+          {"text": "Lucy promised to never go to the pond again."},
+          {"text": "Marcus asked Grandma to let Lucy come."},
+          {"text": "Lucy asked for help when she needed it, and she said sorry."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Reread what Grandma says on the bank.",
+          "Grandma says one thing Lucy did was the most grown-up thing all day. What was it?"
+        ],
+        "praise": "Right. Lucy's own actions changed Grandma's mind."
+      },
+      {
+        "type": "choose",
+        "say": "Picture 1 shows a gray sky, low clouds and tall dark reeds. What mood does it give the pond scene?",
+        "options": [{"text": "Silly and fun"}, {"text": "Worried and tense"}, {"text": "Sleepy and calm"}],
+        "answer": 1,
+        "hints": [
+          "Think about how a gray, cloudy day makes you feel.",
+          "Look at Lucy's face in the picture too. Is she laughing, yawning or scrunched up?"
+        ],
+        "praise": "Yes. The picture makes the scene feel tense, just like Lucy feels."
+      },
+      {
+        "type": "choose",
+        "say": "Which detail does picture 1 show that the words never say?",
+        "options": [
+          {"text": "The duckling's foot is caught in fishing line."},
+          {"text": "A sign on a post says No swimming alone."},
+          {"text": "Lucy waded in up to her knees."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Two of these are in the words of the story. Look for them in the pond part.",
+          "Which one could you only learn by looking at the picture?"
+        ],
+        "praise": "Good eye. The sign shows the pond is not a safe place to be alone."
+      },
+      {
+        "type": "choose",
+        "say": "In picture 2, Marcus rolls his eyes but smiles. The words don't mention him at all. What does the picture add?",
+        "options": [
+          {"text": "Marcus is angry and won't go."},
+          {"text": "Marcus is asleep at the table."},
+          {"text": "Marcus pretends to be annoyed, but he is happy to take Lucy."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Rolling your eyes and smiling at the same time. What does that usually mean?",
+          "If Marcus were really angry, would he be smiling?"
+        ],
+        "praise": "Yes. The picture shows us a character the words left out."
+      },
+      {
+        "type": "done",
+        "say": "You described Lucy, followed her actions and read the pictures too!",
+        "offscreen": "Pick a picture book and look at one picture before you read its words. Tell your grown-up the mood of the picture."
+      }
+    ]
+  }
+}

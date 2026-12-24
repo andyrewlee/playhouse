@@ -1,0 +1,170 @@
+{
+  "id": "g3-m05-l06",
+  "order": 6,
+  "title": "Round to estimate and check",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.NBT.A.1", "MP3"],
+  "objective": "Your child rounds the numbers in a sum or difference to the nearest hundred or ten to estimate the answer, then compares the estimate with the exact answer to judge whether it makes sense. They explain why rounding to tens usually gives a closer estimate than rounding to hundreds, and why an answer near the estimate can still be a little wrong.",
+  "objectiveChild": "I can round numbers to estimate an answer and tell whether an answer makes sense.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A box of pasta labeled 454 grams",
+    "A soup can labeled about 305 grams",
+    "Masking tape",
+    "Sticky notes",
+    "8 small household things to price",
+    "Index cards",
+    "A pencil and paper"
+  ],
+  "vocabulary": [
+    {
+      "word": "estimate",
+      "meaning": "A close guess that you work out, not a wild guess. 486 + 327 is about 500 + 300, which is 800."
+    },
+    {"word": "exact", "meaning": "Exactly right, not rounded. The exact sum of 486 + 327 is 813."},
+    {
+      "word": "reasonable",
+      "meaning": "Makes sense. An answer is reasonable when it is close to the estimate."
+    }
+  ],
+  "prerequisites": ["g3-m05-l05", "g3-m05-l02"],
+  "checks": [
+    {
+      "id": "g3-m05-l06-c1",
+      "prompt": "Write 573 + 249. Say: 'Before you solve it, estimate by rounding each number to the nearest hundred. Then solve it and compare.'",
+      "lookFor": "600 + 200 = 800, then the exact sum 822. Your child says 822 is close to 800, so it is reasonable.",
+      "ifNotYet": "Round each number on its own first and write the rounded numbers under it, then add them. Do one estimate before every sum for a week.",
+      "standards": ["3.NBT.A.1"],
+      "milestone": "All checks right on one day, with the rounded numbers shown."
+    },
+    {
+      "id": "g3-m05-l06-c2",
+      "prompt": "Say: 'Pat says 704 - 381 = 423. Use rounding to decide whether Pat could be right.'",
+      "lookFor": "704 is about 700 and 381 is about 400, so the answer should be about 300. 423 is too far away, so Pat should check again. The exact answer is 323.",
+      "ifNotYet": "Play Estimate Store (in this lesson's hands-on activities) for a week, rounding both prices before every sum or difference.",
+      "standards": ["3.NBT.A.1"],
+      "milestone": "All checks right on one day, with the rounded numbers shown."
+    },
+    {
+      "id": "g3-m05-l06-c3",
+      "prompt": "Say: 'Estimate 362 + 129 by rounding to the nearest ten. Now estimate it by rounding to the nearest hundred. Which estimate is closer to the exact answer?'",
+      "lookFor": "360 + 130 = 490 and 400 + 100 = 500. The exact sum is 491, so the tens estimate is closer, because rounding to tens moves each number less.",
+      "ifNotYet": "Show both roundings of each number on a number line and measure how far each moved. Try one pair a day for a week.",
+      "standards": ["3.NBT.A.1"],
+      "milestone": "All checks right on one day, with the rounded numbers shown."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m05-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Round to estimate and check",
+        "instructions_parent": "For 1 to 4, your child writes the rounded numbers and the estimate in the boxes. For 5 to 7 they estimate, decide if the answer is reasonable and fix it if not. Read the word problems aloud if that helps.",
+        "items": [
+          {"type": "equation", "expression": "___ + ___ = ___", "text": "Estimate 312 + 489 by rounding to the nearest hundred."},
+          {"type": "equation", "expression": "___ − ___ = ___", "text": "A school has 678 students, and 215 of them ride the bus. Estimate how many do not ride the bus by rounding to the nearest hundred."},
+          {"type": "equation", "expression": "___ + ___ = ___", "text": "Estimate 145 + 252 by rounding to the nearest ten."},
+          {"type": "equation", "expression": "___ − ___ = ___", "text": "Estimate 823 − 378 by rounding to the nearest hundred."},
+          {"type": "problem", "text": "Is 457 + 338 = 795 reasonable?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Is 905 − 487 = 518 reasonable?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Is 264 + 371 = 5135 reasonable?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Yusuf's family drives 389 miles on Saturday and 412 miles on Sunday. About how far do they drive?", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "Lucía has 750 cents. A toy costs 289 cents and a book costs 348 cents. Estimate: can Lucía buy both? Then find the exact total.", "answer": "lines", "lines": 2, "work": 0.7},
+          {"type": "problem", "text": "Elif's class collected 478 cans on Monday and 316 on Tuesday. Elif says the total is 804, and it must be right because it is close to the estimate of 800. Is Elif right?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Round each number to the nearest hundred to guess about how big an answer should be.",
+        "show": [{"text": "486 + 327"}, {"text": "about 500 + 300"}]
+      },
+      {
+        "type": "choose",
+        "say": "Round to the nearest hundred. About how much is 486 + 327?",
+        "options": [{"text": "700"}, {"text": "800"}, {"text": "900"}],
+        "answer": 1,
+        "hints": [
+          "Round 486 to the nearest hundred. Is it closer to 400 or 500?",
+          "Round 327 to the nearest hundred. Then add the two hundreds numbers."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy says 486 + 327 = 7113. Is that a sensible answer?",
+        "options": [{"text": "No, it should be about 800"}, {"text": "Yes, it looks right"}],
+        "answer": 0,
+        "hints": [
+          "Both numbers are less than 500. Can they add up to thousands?",
+          "Round each number to the nearest hundred and add. Is 7113 near that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Round to the nearest hundred. About how much is 612 - 289?",
+        "options": [{"text": "400"}, {"text": "900"}, {"text": "300"}],
+        "answer": 2,
+        "hints": [
+          "Round 612 to the nearest hundred, then round 289.",
+          "Take 3 hundreds away from 6 hundreds. How many hundreds are left?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mia found 612 - 289 = 323. Is that close to the estimate?",
+        "options": [{"text": "Yes, it is close to 300"}, {"text": "No, it should be near 900"}],
+        "answer": 0,
+        "hints": [
+          "Is this adding or taking away? Should the answer be bigger or smaller than 612?",
+          "Your estimate was 6 hundreds take away 3 hundreds. Is 323 near that?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Round to estimate each answer. Does it make sense, or should it be checked again?",
+        "bins": [{"text": "Makes sense"}, {"text": "Check again"}],
+        "items": [
+          {"text": "396 + 205 = 601", "bin": 0},
+          {"text": "518 + 279 = 1097", "bin": 1},
+          {"text": "703 - 298 = 405", "bin": 0},
+          {"text": "841 - 432 = 109", "bin": 1}
+        ],
+        "hints": [
+          "Round both numbers in each card to the nearest hundred, then add or take away.",
+          "518 + 279 is about 500 + 300. 841 - 432 is about 800 - 400. Are those answers close?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Round to the nearest ten. About how much is 248 + 136?",
+        "options": [{"text": "380"}, {"text": "390"}, {"text": "400"}],
+        "answer": 1,
+        "hints": [
+          "Round 248 to the nearest ten. Then round 136 to the nearest ten.",
+          "Add the two rounded numbers. Start with 250."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The exact answer to 248 + 136 is 384. Which estimate is closer?",
+        "options": [{"text": "Round to hundreds: 300"}, {"text": "Round to tens: 390"}],
+        "answer": 1,
+        "hints": [
+          "How far is 384 from each estimate?",
+          "Rounding to tens moves each number only a little. Rounding to hundreds can move it a lot."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You estimated first and checked whether answers make sense.",
+        "offscreen": "At the store, round two prices and estimate the total before your grown-up pays."
+      }
+    ]
+  }
+}

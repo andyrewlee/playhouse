@@ -1,0 +1,166 @@
+{
+  "id": "g3-w01-l01",
+  "order": 1,
+  "title": "Introducing an opinion and planning the reasons",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.3.1.a"],
+  "objective": "Your child writes the introduction of an opinion piece: it introduces the topic or the text, states a clear opinion and lists the reasons that will follow. Your child also plans the whole piece on a boxes-and-bullets plan, with one paragraph for each reason, so the structure is set before the writing starts.",
+  "objectiveChild": "I can introduce my topic, state my opinion, list my reasons and plan a paragraph for each one.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The model piece Every Kid Should Learn to Cook in this lesson, copied or printed in large type",
+    "A pad of sticky notes",
+    "A sheet of plain paper for the boxes-and-bullets plan",
+    "Lined paper",
+    "A pencil",
+    "Two highlighters in different colors",
+    "A timer",
+    "18 index cards",
+    "A marker",
+    "A jar and 10 slips of paper",
+    "A book your child has read recently"
+  ],
+  "vocabulary": [
+    {"word": "opinion", "meaning": "What you think or believe about something. Other people might think something different, and that's OK."},
+    {"word": "introduction", "meaning": "The opening of a piece. It tells the reader the topic, gets them interested and gives your opinion."},
+    {"word": "hook", "meaning": "A first sentence that grabs the reader, such as a question, a surprising fact or a tiny story."},
+    {"word": "structure", "meaning": "The way a piece is built: what goes first, in the middle and at the end."},
+    {"word": "plan", "meaning": "Notes you make before writing, so you know your opinion, your reasons and what order they go in."}
+  ],
+  "prerequisites": ["g2-w01-l01"],
+  "checks": [
+    {
+      "id": "g3-w01-l01-c1",
+      "prompt": "Say: 'Should kids get to pick what the family eats for dinner once a week? Make a boxes-and-bullets plan: your opinion in the box and three reasons as bullets. Then write the introduction.'",
+      "lookFor": "A plan with a clear opinion and three different reasons, and an introduction of two to four sentences that names the topic, states the opinion and lists the reasons in the same order as the plan, ideally with a hook.",
+      "ifNotYet": "Plan out loud together first: say the opinion, then hold up a finger for each reason. Write the box and bullets from what your child says, then let your child turn the plan into an introduction. Try a new topic the next day.",
+      "standards": ["W.3.1.a"],
+      "milestone": "Plans an opinion with three reasons and writes an introduction that states the opinion and lists the reasons, without help."
+    },
+    {
+      "id": "g3-w01-l01-c2",
+      "prompt": "Write this introduction on paper: 'Dogs.' Say: 'This introduction is too thin. Rewrite it so it hooks the reader, names the topic, states an opinion and tells the reasons that are coming.'",
+      "lookFor": "A rewritten introduction with a hook, a clear opinion about dogs and a list of reasons, for example 'Who is always happy to see you? I think dogs make the best pets because they are loyal, they keep you active and they are fun to train.'",
+      "ifNotYet": "Show the three parts as three sticky notes: Hook, Opinion, Reasons. Ask one question for each note, write the answers and read them together as one introduction.",
+      "standards": ["W.3.1.a"],
+      "milestone": "Adds a hook, an opinion and a list of reasons to a thin introduction."
+    },
+    {
+      "id": "g3-w01-l01-c3",
+      "prompt": "Hand your child a book they have read. Say: 'Write an introduction for an opinion piece about this book. Introduce the book, tell what it's about in one sentence, give your opinion and name your reasons.'",
+      "lookFor": "The title is named, one sentence tells what the book is about, the opinion is clear and two or three reasons are listed.",
+      "ifNotYet": "Give the frame: 'In the book ___, ___. I think ___ because ___, ___ and ___.' Your child fills it in aloud, then writes it.",
+      "standards": ["W.3.1.a"],
+      "milestone": "Introduces a book by title and topic, states an opinion about it and lists the reasons."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-w01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Introducing an opinion and planning the reasons",
+        "instructions_parent": "Read each item aloud if that helps. Your child circles the answers for 1 to 5, writes the order for 6, and writes the plan and introduction on the lines. Item 8 needs a book your child has read.",
+        "items": [
+          {"type": "choice", "text": "Opinion or fact? \"Kenji's soccer team has 14 players.\"", "choices": ["opinion", "fact"]},
+          {"type": "choice", "text": "Opinion or fact? \"Kenji's team needs brighter uniforms.\"", "choices": ["opinion", "fact"]},
+          {"type": "choice", "text": "Which is the better hook for a piece about recess?", "choices": ["(a) \"This is about recess.\"", "(b) \"What is the one part of the school day that nobody wants to miss?\""]},
+          {"type": "choice", "text": "Which introduction lists the reasons?", "choices": ["(a) \"I think kids should have a pet.\"", "(b) \"I think kids should have a pet because pets teach responsibility, keep you active and make you laugh.\""]},
+          {"type": "choice", "text": "Amara's plan has a problem. Box: \"Bikes are the best way to get to the library.\" Bullets: \"they are fast\"; \"my bike is red\"; \"they don't need gas.\" Which bullet is not a reason?", "choices": ["they are fast", "my bike is red", "they don't need gas"]},
+          {"type": "problem", "text": "Put Lucía's introduction in order: (a) \"I think every school should have a garden.\" (b) \"Have you ever eaten a tomato you grew yourself?\" (c) \"A garden teaches science, gets kids outside and gives the cafeteria fresh food.\"\nOrder: ____   ____   ____", "answer": "none"},
+          {"type": "problem", "text": "Make a boxes-and-bullets plan for \"Is it better to have a big family or a small family?\" with three reasons.\nBox (opinion):\nBullets (reasons):", "answer": "lines", "lines": 4},
+          {"type": "write", "text": "Write an introduction for an opinion piece about a book you have read: name the book, tell what it's about in one sentence, state your opinion and list two or three reasons.", "lines": 5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read Every Kid Should Learn to Cook together before this game. Your child finds opinions, picks introductions that list the reasons and sorts the parts of an opinion piece.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "An opinion piece starts with an introduction. It names the topic, states your opinion and lists the reasons you will give.",
+        "show": {"text": "Topic. Opinion. Reasons."}
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence states an opinion?",
+        "options": [{"text": "Dogs have four legs."}, {"text": "I think dogs are the best pets for a family."}, {"text": "My neighbor's dog is named Biscuit."}],
+        "answer": 1,
+        "hints": [
+          "An opinion is what someone thinks. Could another person disagree with it?",
+          "Look for the sentence that starts with I think."
+        ],
+        "praise": "Yes! Someone could disagree, so it's an opinion, and it tells the reader what the piece will argue."
+      },
+      {
+        "type": "choose",
+        "say": "Which introduction lists the reasons the writer will give?",
+        "options": [{"text": "I think summer is the best season."}, {"text": "I think summer is the best season because of swimming, long days and family trips."}, {"text": "Summer comes after spring."}],
+        "answer": 1,
+        "hints": [
+          "Two of these don't tell why. Which one has the word because?",
+          "Count the reasons after because. Does the sentence list more than one?"
+        ],
+        "praise": "Right. That introduction tells the reader the three reasons that are coming, so the piece has a map."
+      },
+      {
+        "type": "sort",
+        "say": "Sort the sentences from an opinion piece about libraries into its parts.",
+        "bins": [{"text": "Introduction"}, {"text": "Reason paragraph"}, {"text": "Conclusion"}],
+        "items": [
+          {"text": "Where can you find a free adventure? I think every town needs a library.", "bin": 0},
+          {"text": "First, a library lets everyone borrow books for free.", "bin": 1},
+          {"text": "Second, a library is a quiet place to study.", "bin": 1},
+          {"text": "That is why every town needs a library.", "bin": 2}
+        ],
+        "hints": [
+          "Which sentence asks a question and gives the opinion? That one opens the piece.",
+          "Which sentence starts with That is why? It sums up, so it comes at the end."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put this introduction in order: the hook, then the opinion, then the reasons.",
+        "items": [
+          {"text": "Have you ever been bored on a rainy day?"},
+          {"text": "I think every family should own a board game."},
+          {"text": "Games are fun, they teach you to take turns and they need no screen."}
+        ],
+        "hints": [
+          "Which sentence grabs the reader with a question? Hooks come first.",
+          "Which sentence tells what the writer thinks? It comes before the reasons."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which plan fits the opinion: our class should get a fish tank?",
+        "options": [{"text": "Fish are calm to watch. We would learn to care for animals. A tank is quiet."}, {"text": "I like the color blue. The playground is big. Lunch is at noon."}, {"text": "Fish need water."}],
+        "answer": 0,
+        "hints": [
+          "A plan lists reasons that tell why. Which list is all about the fish tank?",
+          "Read each list after the words: we should get a fish tank because. Which one makes sense?"
+        ],
+        "praise": "Yes. Each bullet is a reason about the fish tank, and each one can become its own paragraph."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence introduces a book and states an opinion about it?",
+        "options": [{"text": "I read a book last week."}, {"text": "Cats like to sleep in the sun."}, {"text": "In Pip and the Storm, a shy cat helps save a boat, and I think it's the best story about courage I have read."}],
+        "answer": 2,
+        "hints": [
+          "An introduction about a text names the book. Which sentence gives a title?",
+          "Which sentence tells what the book is about and also says what the writer thinks?"
+        ],
+        "praise": "Right! It names the book, tells what it's about in a few words and gives an opinion."
+      },
+      {
+        "type": "done",
+        "say": "You planned opinion pieces and wrote introductions that list your reasons!",
+        "offscreen": "Tell a grown-up your opinion about the best family outing, and list three reasons on three fingers."
+      }
+    ]
+  }
+}

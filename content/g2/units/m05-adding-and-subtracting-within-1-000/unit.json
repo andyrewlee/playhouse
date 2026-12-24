@@ -1,0 +1,94 @@
+{
+  "id": "g2-m05",
+  "number": 5,
+  "title": "Adding and subtracting within 1,000",
+  "theme": "Add and take away 10 or 100 in your head, add and subtract three-digit numbers with pieces, drawings, jumps and the written method, making or breaking a ten or a hundred when needed, and explain why each strategy works.",
+  "lessons": ["g2-m05-l01", "g2-m05-l02", "g2-m05-l03", "g2-m05-l04", "g2-m05-l05", "g2-m05-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g2-m05-check-01",
+      "prompt": "Write 467. Say: 'What is 10 more than this number? What is 100 less? Tell me in your head, without counting by ones.'",
+      "lookFor": "477 and 367, said quickly, with the tens digit changing for 10 and the hundreds digit for 100.",
+      "ifNotYet": "Revisit g2-m05-l01. Play Flip and Change from that lesson a few times a week for a week, then ask this item again on a new day.",
+      "standards": ["2.NBT.B.8"],
+      "lessons": ["g2-m05-l01"]
+    },
+    {
+      "id": "g2-m05-check-02",
+      "prompt": "Write 348 + 275. Say: 'Solve this any way you like. Show me where you made a new ten or a new hundred.'",
+      "lookFor": "623. Your child trades 13 ones for a ten and 3 ones, and 12 tens for a hundred and 2 tens, in pieces, a drawing or the written method.",
+      "ifNotYet": "Revisit g2-m05-l03. Play Under a Thousand from that lesson for a week, then do one sum a day with pieces beside the written method. Then ask again.",
+      "standards": ["2.NBT.B.7"],
+      "lessons": ["g2-m05-l03"]
+    },
+    {
+      "id": "g2-m05-check-03",
+      "prompt": "Say: 'Teddy says 412 + 36 = 772. Is Teddy right? Explain what Teddy did.'",
+      "lookFor": "No, it is 448. Teddy added 3 hundreds instead of 3 tens; the 3 in 36 is worth 30, so it goes with the tens.",
+      "ifNotYet": "Revisit g2-m05-l02. Build each number with pieces and say what each digit is worth before adding, every day for a week. Then ask again.",
+      "standards": ["2.NBT.B.9"],
+      "lessons": ["g2-m05-l02"]
+    },
+    {
+      "id": "g2-m05-check-04",
+      "prompt": "Write 532 - 178. Say: 'Solve this and check your answer by adding.'",
+      "lookFor": "354, breaking a ten into 10 ones and a hundred into 10 tens, and the check 354 + 178 = 532.",
+      "ifNotYet": "Revisit g2-m05-l04. Play Empty the Jar from that lesson for a week, saying 'Is there enough?' at every place. Then ask again.",
+      "standards": ["2.NBT.B.7"],
+      "lessons": ["g2-m05-l04"]
+    },
+    {
+      "id": "g2-m05-check-05",
+      "prompt": "Say: 'What is 905 take away 10? What is 310 plus 100? What is 692 plus 10?' Ask one at a time.",
+      "lookFor": "895, 410 and 702, said without pencil or pieces, including the two that cross a hundred.",
+      "ifNotYet": "Revisit g2-m05-l05. Play Toy Car Road Race from that lesson every day for a week, with one jump that crosses a hundred each day. Then ask again.",
+      "standards": ["2.NBT.B.8"],
+      "lessons": ["g2-m05-l05"]
+    },
+    {
+      "id": "g2-m05-check-06",
+      "prompt": "Write 299 + 136. Say: 'Show me two different ways to solve this. Tell me why both ways work.'",
+      "lookFor": "435 both ways, for example 300 + 135 (moving 1 over keeps the total the same) and the written method with trades.",
+      "ifNotYet": "Revisit g2-m05-l06. Play Two Ways Race from that lesson for a week, giving a reason for each way. Then ask again.",
+      "standards": ["2.NBT.B.9", "2.NBT.B.7"],
+      "lessons": ["g2-m05-l06"]
+    },
+    {
+      "id": "g2-m05-check-07",
+      "prompt": "Say: 'Find 604 - 297. You can count up on a number line or break apart in columns.'",
+      "lookFor": "307: 3 from 297 to 300, 300 from 300 to 600 and 4 from 600 to 604, or the written method breaking across the 0.",
+      "ifNotYet": "Revisit g2-m05-l05. Play Smallest Gap from that lesson for a week, counting up across a hundred. Then ask again.",
+      "standards": ["2.NBT.B.7"],
+      "lessons": ["g2-m05-l05"]
+    },
+    {
+      "id": "g2-m05-check-08",
+      "prompt": "Write 561 - 237 = 324. Say: 'Ben got this answer. Is Ben right? Check it, and tell me why your check works.'",
+      "lookFor": "Yes, because 324 + 237 = 561. What is left and what was taken away put together make the whole again.",
+      "ifNotYet": "Revisit g2-m05-l06. For a week, build a number, take some away, put it back, and say the reason aloud. Then ask again.",
+      "standards": ["2.NBT.B.9"],
+      "lessons": ["g2-m05-l06"]
+    },
+    {
+      "id": "g2-m05-check-m1",
+      "prompt": "Write 583. Say: 'What is 100 more? What is 10 less? Why does only one digit change each time?'",
+      "lookFor": "683 and 573. Adding 100 adds one hundred, so only the hundreds digit goes up; taking away 10 takes away one ten, so only the tens digit goes down. The other places stay the same.",
+      "ifNotYet": "Revisit g2-m05-l01 and g2-m05-l06. Build the number with pieces, add or take away one piece, and say which place changed and why, every day for a week. Then try the item again.",
+      "standards": ["2.NBT.B.8", "2.NBT.B.9"],
+      "lessons": ["g2-m05-l01", "g2-m05-l06"]
+    },
+    {
+      "id": "g2-m05-check-m2",
+      "prompt": "Say: 'Pia has 456 stickers. She gets 100 more, then 10 more, then 127 more. How many stickers does she have now? Which parts could you do in your head, and why?'",
+      "lookFor": "693: 556 and 566 in the head, then 566 + 127 = 693 with a new ten. The 100 and the 10 can be done in the head because only one digit changes each time.",
+      "ifNotYet": "Revisit g2-m05-l03 and g2-m05-l05. Do one story like this each day for a week, jumping the hundreds and tens on a number line before adding the rest. Then try the item again.",
+      "standards": ["2.NBT.B.7", "2.NBT.B.8", "2.NBT.B.9"],
+      "lessons": ["g2-m05-l03", "g2-m05-l05", "g2-m05-l06"]
+    }
+  ]
+}

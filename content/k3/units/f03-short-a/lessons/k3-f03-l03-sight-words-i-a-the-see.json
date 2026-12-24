@@ -1,0 +1,290 @@
+{
+  "id": "k3-f03-l03",
+  "order": 3,
+  "title": "Sight words: I, a, the, see",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 8,
+  "standards": ["RF.K.3.c"],
+  "objective": "Your child reads the high-frequency words I, a, the and see within about 3 seconds each, out of order and in short sentences with short a words ('I see the map.'). They learn them as 'heart words': they sound out the parts that follow the rules and remember the 'heart' part that doesn't follow them yet.",
+  "objectiveChild": "I can read the words I, a, the and see right away, and read them in sentences like 'I see a cat.'",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Sight word cards: I, a, the, see",
+    "Word cards (F03 short a set)",
+    "Sentence builder strips (word cards, capital letters and periods)",
+    "A red crayon or marker for drawing hearts",
+    "Index cards or paper",
+    "A favorite picture book",
+    "Sticky notes",
+    "An envelope",
+    "2 fly swatters or spatulas",
+    "A store flyer or a page of junk mail",
+    "Yellow and blue crayons"
+  ],
+  "manipulatives": ["k3-pr-sight-word-cards", "k3-pr-word-cards", "k3-pr-sentence-builder"],
+  "vocabulary": [
+    {"word": "heart word", "meaning": "A word with a tricky part we learn by heart."},
+    {"word": "sight word", "meaning": "A word we know right away, the moment we see it."},
+    {
+      "word": "sentence",
+      "meaning": "A group of words that tells a whole idea. It starts with a big letter and ends with a dot."
+    }
+  ],
+  "checks": [
+    {
+      "id": "k3-f03-l03-c1",
+      "prompt": "Show 'the'. 'Read this word.'",
+      "lookFor": "the (within 3 seconds)",
+      "ifNotYet": "Keep 2 minutes of heart word games every day (word bank flash, swat the word) before each lesson. Your child needs all four before the book in lesson 5, so recheck on the day of lesson 5 and practice any word still slow.",
+      "standards": ["RF.K.3.c"],
+      "milestone": "All four heart words read within about 3 seconds, and at least one of the two sentences read correctly."
+    },
+    {
+      "id": "k3-f03-l03-c2",
+      "prompt": "Show 'see'.",
+      "lookFor": "see",
+      "ifNotYet": "Keep 2 minutes of heart word games every day (word bank flash, swat the word) before each lesson. Your child needs all four before the book in lesson 5, so recheck on the day of lesson 5 and practice any word still slow.",
+      "standards": ["RF.K.3.c"],
+      "milestone": "All four heart words read within about 3 seconds, and at least one of the two sentences read correctly."
+    },
+    {
+      "id": "k3-f03-l03-c3",
+      "prompt": "Show 'I' and then 'a'.",
+      "lookFor": "I, a",
+      "ifNotYet": "Keep 2 minutes of heart word games every day (word bank flash, swat the word) before each lesson. Your child needs all four before the book in lesson 5, so recheck on the day of lesson 5 and practice any word still slow.",
+      "standards": ["RF.K.3.c"],
+      "milestone": "All four heart words read within about 3 seconds, and at least one of the two sentences read correctly."
+    },
+    {
+      "id": "k3-f03-l03-c4",
+      "prompt": "Show 'I see a man.' 'Read this sentence.'",
+      "lookFor": "I see a man.",
+      "ifNotYet": "Keep 2 minutes of heart word games every day (word bank flash, swat the word) before each lesson. Your child needs all four before the book in lesson 5, so recheck on the day of lesson 5 and practice any word still slow.",
+      "standards": ["RF.K.3.c"],
+      "milestone": "All four heart words read within about 3 seconds, and at least one of the two sentences read correctly."
+    },
+    {
+      "id": "k3-f03-l03-c5",
+      "prompt": "Show 'The cat sat.'",
+      "lookFor": "The cat sat.",
+      "ifNotYet": "Keep 2 minutes of heart word games every day (word bank flash, swat the word) before each lesson. Your child needs all four before the book in lesson 5, so recheck on the day of lesson 5 and practice any word still slow.",
+      "standards": ["RF.K.3.c"],
+      "milestone": "All four heart words read within about 3 seconds, and at least one of the two sentences read correctly."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f03-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "My Heart Words",
+        "instructions_parent": "For the tracing rows, your child traces each heart word, saying each letter, then reads the word. For the word hunt (the row of mixed words), they color every 'the' yellow and every 'see' blue (tell them the colors). For the sentences, they read each one by themselves while pointing to each word, then draw a picture. Help only by pointing to letters, not by reading for them.",
+        "items": [
+          {
+            "type": "trace-write",
+            "glyphs": ["the", "the", "see", "see"],
+            "prompt": "Trace and read each heart word."
+          },
+          {
+            "type": "trace-write",
+            "glyphs": ["I", "I", "a", "a"],
+            "prompt": "Trace and read each heart word."
+          },
+          {
+            "type": "free-text",
+            "text": "the   cat   see   a   the   man   I   see   the   map   see"
+          },
+          {"type": "read-sentence", "sentence": "I see a cat.", "prompt": "Read it. Draw it."},
+          {"type": "read-sentence", "sentence": "I see the map.", "prompt": "Read it. Draw it."}
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-sight-word-cards", "k3-pr-word-cards", "k3-pr-sentence-builder"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Read the word. Say each sound, then slide. Tap its picture.",
+        "word": "hat",
+        "options": [{"picture": "hat"}, {"picture": "cap"}, {"picture": "cat"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Say each sound, then slide. Tap its picture.",
+        "word": "pan",
+        "options": [{"picture": "can"}, {"picture": "fan"}, {"picture": "pan"}],
+        "answer": 2,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Listen to the word. Tap it. Tap the word: the.",
+        "word": "the",
+        "options": [{"text": "a"}, {"text": "the"}, {"text": "see"}, {"text": "cat"}],
+        "answer": 1,
+        "hints": [
+          "Look at the first letter of each word. the starts with t. Which words start with t?",
+          "Now look at the last letter. the ends with e. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: see.",
+        "word": "see",
+        "options": [{"text": "sat"}, {"text": "the"}, {"text": "I"}, {"text": "see"}],
+        "answer": 3,
+        "hints": [
+          "Look at the first letter of each word. see starts with s. Which words start with s?",
+          "Now look at the last letter. see ends with e. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: I.",
+        "word": "I",
+        "options": [{"text": "a"}, {"text": "I"}, {"text": "the"}, {"text": "see"}],
+        "answer": 1,
+        "hints": ["How many letters does the word have?", "Which word is just one letter, I?"]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: a.",
+        "word": "a",
+        "options": [{"text": "I"}, {"text": "a"}, {"text": "at"}, {"text": "the"}],
+        "answer": 1,
+        "hints": ["How many letters does the word have?", "Which word is just one letter, a?"]
+      },
+      {
+        "type": "sort",
+        "say": "Big letter or small letter, it is the same word. Match them.",
+        "bins": [{"text": "the"}, {"text": "see"}, {"letter": "a"}],
+        "items": [{"text": "The", "bin": 0}, {"text": "See", "bin": 1}, {"letter": "A", "bin": 2}],
+        "hints": [
+          "Big letter or small letter, it's the same word. What letters come after the first one?",
+          "Which word has the same letters in the same order?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Big letter or small letter, it is the same word. Match them.",
+        "bins": [{"text": "cat"}, {"text": "the"}, {"text": "map"}],
+        "items": [{"text": "Cat", "bin": 0}, {"text": "The", "bin": 1}, {"text": "Map", "bin": 2}],
+        "hints": [
+          "Big letter or small letter, it's the same word. What letters come after the first one?",
+          "Which word has the same letters in the same order?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Big letter or small letter, it is the same word. Match them.",
+        "bins": [{"text": "see"}, {"text": "hat"}, {"letter": "a"}],
+        "items": [{"text": "See", "bin": 0}, {"text": "Hat", "bin": 1}, {"letter": "A", "bin": 2}],
+        "hints": [
+          "Big letter or small letter, it's the same word. What letters come after the first one?",
+          "Which word has the same letters in the same order?"
+        ]
+      },
+      {
+        "type": "show",
+        "say": "Look at the picture. Tap the sentence that goes with it.",
+        "show": {"picture": "hat"}
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence goes with the picture?",
+        "options": [{"text": "I see a hat."}, {"text": "I see a cat."}, {"text": "I see a map."}],
+        "answer": 0,
+        "hints": [
+          "What do you see in the picture?",
+          "Read the last word of each sentence. Which one names the picture?"
+        ]
+      },
+      {
+        "type": "show",
+        "say": "Look at the picture. Tap the sentence that goes with it.",
+        "show": {"picture": "fan"}
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence goes with the picture?",
+        "options": [{"text": "I see a man."}, {"text": "I see a fan."}, {"text": "I see a van."}],
+        "answer": 1,
+        "hints": [
+          "What do you see in the picture?",
+          "Read the last word of each sentence. Which one names the picture?"
+        ]
+      },
+      {
+        "type": "show",
+        "say": "Look at the picture. Tap the sentence that goes with it.",
+        "show": {"picture": "rat"}
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence goes with the picture?",
+        "options": [
+          {"text": "I see the bat."},
+          {"text": "I see the cat."},
+          {"text": "I see the rat."}
+        ],
+        "answer": 2,
+        "hints": [
+          "What do you see in the picture?",
+          "Read the last word of each sentence. Which one names the picture?"
+        ]
+      },
+      {
+        "type": "show",
+        "say": "Look at the picture. Tap the sentence that goes with it.",
+        "show": {"picture": "pan"}
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence goes with the picture?",
+        "options": [{"text": "I see a pan."}, {"text": "I see a can."}, {"text": "I see a cap."}],
+        "answer": 0,
+        "hints": [
+          "What do you see in the picture?",
+          "Read the last word of each sentence. Which one names the picture?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Quick check: listen to the heart word. Tap it. Tap the word: the.",
+        "word": "the",
+        "options": [{"text": "tan"}, {"text": "the"}, {"text": "see"}, {"text": "a"}],
+        "answer": 1,
+        "hints": [
+          "Look at the first letter of each word. the starts with t. Which words start with t?",
+          "Now look at the last letter. the ends with e. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: see.",
+        "word": "see",
+        "options": [{"text": "sat"}, {"text": "a"}, {"text": "the"}, {"text": "see"}],
+        "answer": 3,
+        "hints": [
+          "Look at the first letter of each word. see starts with s. Which words start with s?",
+          "Now look at the last letter. see ends with e. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Swat the word: Spread the cards on the floor. Say a word; your child swats it and reads it aloud. Then they call a word for you to swat."
+      }
+    ]
+  }
+}

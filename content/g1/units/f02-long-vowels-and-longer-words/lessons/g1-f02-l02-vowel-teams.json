@@ -1,0 +1,139 @@
+{
+  "id": "g1-f02-l02",
+  "order": 2,
+  "title": "Vowel teams: ai, ay, ee, ea and oa",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.1.3.c"],
+  "objective": "Your child learns five common vowel team spellings for long vowels: ai and ay for long a (rain, play), ee and ea for long e (feet, seat) and oa for long o (boat). Your child reads and spells one-syllable words with them, and knows that ay usually comes at the end of a word and ai in the middle.",
+  "objectiveChild": "I can read words with vowel teams, like rain, play, feet, seat and boat.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "1 sheet of paper for the fridge",
+    "Scraps of paper for single letter cards",
+    "10 vowel letter cards taped into 5 team tiles: ai, ay, ee, ea, oa",
+    "Tape",
+    "12 index cards for word cards",
+    "3 paper plates labeled long a, long e and long o",
+    "Paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "vowel team", "meaning": "Two letters that work together to make one vowel sound, like oa in boat."},
+    {"word": "long vowel", "meaning": "A vowel sound that says its own letter name, like the e in feet."}
+  ],
+  "prerequisites": ["g1-f02-l01"],
+  "checks": [
+    {
+      "id": "g1-f02-l02-c1",
+      "prompt": "Write in a column: rain, day, feet, meat, coat. 'Read these words to me.'",
+      "lookFor": "Reads 4 or 5 of 5, each with a long vowel.",
+      "ifNotYet": "Show the team cards one at a time and say the sound together: ai says a, ee says e. Then build words on the table with the team card in the middle (r, ai, n) and read them for a few days.",
+      "standards": ["RF.1.3.c"],
+      "milestone": "Secure: 4 of 5 read correctly without a hint."
+    },
+    {
+      "id": "g1-f02-l02-c2",
+      "prompt": "Show the five team cards mixed up: oa, ee, ay, ea, ai. 'What sound does each team make?'",
+      "lookFor": "Long o, long e, long a, long e, long a.",
+      "ifNotYet": "Play Team up: the team card goes on the plate for its sound. Start with ee and oa, which have one sound each, then add the others.",
+      "standards": ["RF.1.3.c"],
+      "milestone": "Secure: names all five sounds."
+    },
+    {
+      "id": "g1-f02-l02-c3",
+      "prompt": "Say: 'Write the word play. Now write the word rain.'",
+      "lookFor": "play with ay at the end, rain with ai in the middle.",
+      "ifNotYet": "Ask, 'Is the long a sound at the end of the word or in the middle?' Then show the rule: ay at the end, ai in the middle. Spell two long a words a day.",
+      "standards": ["RF.1.3.c"],
+      "milestone": "Secure: spells both words correctly."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-f02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Vowel teams: ai, ay, ee, ea and oa",
+        "instructions_parent": "Your child reads each word or sentence aloud, then you tick Done. For 7 and 8, say the word (feet, then day) and your child writes it on the line.",
+        "items": [
+          {"type": "oral", "text": "see · tree", "big": true},
+          {"type": "oral", "text": "day · play", "big": true},
+          {"type": "oral", "text": "rain · tail", "big": true},
+          {"type": "oral", "text": "eat · seat", "big": true},
+          {"type": "oral", "text": "boat · road", "big": true},
+          {"type": "oral", "text": "soap · team · mail · stay", "big": true},
+          {"type": "problem", "text": "Reem's socks got wet in the rain. Spell the word you hear.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Jay is writing the plan for the weekend. Spell the word you hear.", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Read the sign at the farm: \"Do not feed the goat a leaf.\""},
+          {"type": "oral", "text": "Read Reem's note to Jay: \"Let's play in the rain and get wet feet!\""}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Two vowels can work as a team. In goat, o and a make one sound together. The o says its name.", "show": [{"text": "oa"}, {"picture": "goat"}]},
+      {
+        "type": "read-word",
+        "say": "Read the word. Then find its picture.",
+        "word": "rain",
+        "options": [{"picture": "rain"}, {"picture": "ram"}],
+        "answer": 0,
+        "hints": ["Find the vowel team. What sound do a and i make together?", "The ai says a, the name of a. Read the word with that sound in the middle."]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Then find its picture.",
+        "word": "seal",
+        "options": [{"picture": "sheep"}, {"picture": "seal"}],
+        "answer": 1,
+        "hints": ["Look at the first letter. Is it s or sh?", "The ea says e, the name of e. Read the word sound by sound."]
+      },
+      {
+        "type": "choose",
+        "say": "Which word says boat?",
+        "options": [{"text": "boat"}, {"text": "bat"}, {"text": "bait"}],
+        "answer": 0,
+        "hints": ["Boat has a long o. Which team says o?", "Look for the word with o and a side by side."]
+      },
+      {
+        "type": "sort",
+        "say": "Read each word. Which long vowel do you hear?",
+        "bins": [{"text": "Long a"}, {"text": "Long e"}, {"text": "Long o"}],
+        "items": [
+          {"text": "rain", "bin": 0},
+          {"text": "play", "bin": 0},
+          {"text": "feet", "bin": 1},
+          {"text": "leaf", "bin": 1},
+          {"text": "road", "bin": 2},
+          {"text": "soap", "bin": 2}
+        ],
+        "hints": ["Find the vowel team in the word first. Is it ai, ay, ee, ea or oa?", "ai and ay say a. ee and ea say e. oa says o."]
+      },
+      {
+        "type": "build-word",
+        "say": "Spell tree. The long e is spelled with two e's.",
+        "word": "tree",
+        "letters": ["t", "r", "e", "e", "a"],
+        "hints": ["Say tree slowly. What are the first two sounds?", "/t/ /r/, then the long e. Which team spells long e with two of the same letter?"]
+      },
+      {
+        "type": "choose",
+        "say": "Read each word. Which one has a long a?",
+        "options": [{"text": "tell"}, {"text": "tip"}, {"text": "tail"}],
+        "answer": 2,
+        "hints": ["Long a can be spelled ai or ay. Look for those teams.", "Read each word out loud. Which one says the name of a?"]
+      },
+      {
+        "type": "choose",
+        "say": "Read each sentence. Which one makes sense?",
+        "options": [{"text": "I see a toad on the read."}, {"text": "I see a toad on the road."}, {"text": "I see a toad on the rain."}],
+        "answer": 1,
+        "hints": ["The sentences are the same until the last word. Read only the last word of each.", "Where could a toad sit? Read road, read and rain."]
+      },
+      {"type": "done", "say": "You can read vowel teams! Now let's play away from the screen.", "offscreen": "Team up: your child reads word cards like rain, play, feet, seat and boat and puts each on the long a, long e or long o plate."}
+    ]
+  }
+}

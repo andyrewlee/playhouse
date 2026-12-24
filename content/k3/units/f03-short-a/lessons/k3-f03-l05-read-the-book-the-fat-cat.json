@@ -1,0 +1,313 @@
+{
+  "id": "k3-f03-l05",
+  "order": 5,
+  "title": "Read the book: The Fat Cat",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 9,
+  "standards": ["RF.K.4", "RF.K.1.b", "PK.CS"],
+  "objective": "Your child reads the decodable book 'The Fat Cat' on their own, pointing to each word as they say it (RF.K.1b), sounding out short a words and reading the heart words I, a, the and see by sight. They read with purpose and understanding (RF.K.4): they can answer questions about the story and retell what happened.",
+  "objectiveChild": "I can read a whole book by myself, pointing to each word, and tell what happened.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Decodable mini-book: The Fat Cat (book k3-book-f03), printed, folded and stapled",
+    "Sight word cards: I, a, the, see",
+    "Word cards for the new book words: fat, sat, had, nap, rat, hat, tan, tap, ran, Bam, Pat, Nat",
+    "Letter tiles h, a, t and r",
+    "Crayons for illustrating your child's book",
+    "A strip of paper and a marker for a game track",
+    "2 buttons",
+    "A stuffed cat",
+    "A small toy mouse or rat",
+    "A doll hat or paper hat",
+    "A towel"
+  ],
+  "manipulatives": ["k3-pr-decodable-books", "k3-pr-sight-word-cards", "k3-pr-word-cards"],
+  "vocabulary": [
+    {"word": "title", "meaning": "The name of a book. It's on the front cover."},
+    {"word": "reread", "meaning": "Read it again. Every time we reread, it gets smoother."},
+    {"word": "nap", "meaning": "A short sleep in the daytime."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f03-l05-c1",
+      "prompt": "Open to page 2. 'Read this page, and point to each word.'",
+      "lookFor": "Pat had a nap. Nap, Pat, nap! (one tap per word)",
+      "ifNotYet": "If your child misreads more than 5 words, reread the book together (echo, then choral) once a day for 3 more days, and practice the missed words with sound and slide. If the missed words are heart words, add a heart-word game before each reread. If they read well but can't answer the questions, pause after every two pages to talk about what happened.",
+      "standards": ["RF.K.4", "RF.K.1.b", "PK.CS"],
+      "milestone": "Both pages read with 1 or no errors while pointing, and both questions answered with a story detail."
+    },
+    {
+      "id": "k3-f03-l05-c2",
+      "prompt": "Open to page 5. 'Read this page.'",
+      "lookFor": "Bam! Nat ran at Pat.",
+      "ifNotYet": "If your child misreads more than 5 words, reread the book together (echo, then choral) once a day for 3 more days, and practice the missed words with sound and slide. If the missed words are heart words, add a heart-word game before each reread. If they read well but can't answer the questions, pause after every two pages to talk about what happened.",
+      "standards": ["RF.K.4", "RF.K.1.b", "PK.CS"],
+      "milestone": "Both pages read with 1 or no errors while pointing, and both questions answered with a story detail."
+    },
+    {
+      "id": "k3-f03-l05-c3",
+      "prompt": "'Who had a hat?'",
+      "lookFor": "Nat the rat (at first); then Pat the cat had it.",
+      "ifNotYet": "If your child misreads more than 5 words, reread the book together (echo, then choral) once a day for 3 more days, and practice the missed words with sound and slide. If the missed words are heart words, add a heart-word game before each reread. If they read well but can't answer the questions, pause after every two pages to talk about what happened.",
+      "standards": ["RF.K.4", "RF.K.1.b", "PK.CS"],
+      "milestone": "Both pages read with 1 or no errors while pointing, and both questions answered with a story detail."
+    },
+    {
+      "id": "k3-f03-l05-c4",
+      "prompt": "'What did the cat do at the end?'",
+      "lookFor": "Pat had a nap in Nat's tan hat.",
+      "ifNotYet": "If your child misreads more than 5 words, reread the book together (echo, then choral) once a day for 3 more days, and practice the missed words with sound and slide. If the missed words are heart words, add a heart-word game before each reread. If they read well but can't answer the questions, pause after every two pages to talk about what happened.",
+      "standards": ["RF.K.4", "RF.K.1.b", "PK.CS"],
+      "milestone": "Both pages read with 1 or no errors while pointing, and both questions answered with a story detail."
+    },
+    {
+      "id": "k3-f03-l05-c5",
+      "prompt": "Bonus, not counted in the mastery rule: read 'Nat had a tan...' and ask 'What word comes next? How can we check?'",
+      "lookFor": "hat. We check by finding the page in the book.",
+      "ifNotYet": "If your child misreads more than 5 words, reread the book together (echo, then choral) once a day for 3 more days, and practice the missed words with sound and slide. If the missed words are heart words, add a heart-word game before each reread. If they read well but can't answer the questions, pause after every two pages to talk about what happened.",
+      "standards": ["PK.CS", "RF.K.4"],
+      "milestone": "Both pages read with 1 or no errors while pointing, and both questions answered with a story detail."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f03-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The Fat Cat: After Reading",
+        "instructions_parent": "Your child reads every sentence on this page themselves. Help only by pointing to letters. For the matching, they read each sentence and draw a line to the picture that goes with it. For the read-and-draw boxes, they read the sentence and draw it. In the last box, they draw their favorite part of the story and tell you about it.",
+        "items": [
+          {
+            "type": "match-lines",
+            "prompt": "Read the sentence. Draw a line to its picture.",
+            "left": ["I see a rat.", "Pat had a nap.", "Nat had a tan hat."],
+            "right": ["pic:hat", "pic:rat", "pic:nap"]
+          },
+          {"type": "read-sentence", "sentence": "Pat the cat sat.", "prompt": "Read it. Draw it."},
+          {"type": "read-sentence", "sentence": "Nat ran.", "prompt": "Read it. Draw it."},
+          {"type": "read-sentence", "sentence": "Pat had the hat!", "prompt": "Read it. Draw it."},
+          {
+            "type": "draw-box",
+            "prompt": "Draw your favorite part of The Fat Cat. Tell a grown-up about it.",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-decodable-books", "k3-pr-sight-word-cards", "k3-pr-word-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Warm up with your heart words. Listen to the word. Tap it. Tap the word: the.",
+        "word": "the",
+        "options": [{"text": "a"}, {"text": "the"}, {"text": "see"}, {"text": "cat"}],
+        "answer": 1,
+        "hints": [
+          "Look at the first letter of each word. the starts with t. Which words start with t?",
+          "Now look at the last letter. the ends with e. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: see.",
+        "word": "see",
+        "options": [{"text": "sat"}, {"text": "the"}, {"text": "I"}, {"text": "see"}],
+        "answer": 3,
+        "hints": [
+          "Look at the first letter of each word. see starts with s. Which words start with s?",
+          "Now look at the last letter. see ends with e. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read a word from the book. Tap its picture.",
+        "word": "rat",
+        "options": [{"picture": "rat"}, {"picture": "cat"}, {"picture": "bat"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read a word from the book. Tap its picture.",
+        "word": "hat",
+        "options": [{"picture": "cap"}, {"picture": "hat"}, {"picture": "cat"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read a word from the book. Tap its picture.",
+        "word": "nap",
+        "options": [{"picture": "map"}, {"picture": "cap"}, {"picture": "nap"}],
+        "answer": 2,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read a word from the book. Tap its picture.",
+        "word": "cat",
+        "options": [{"picture": "cat"}, {"picture": "rat"}, {"picture": "hat"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "story",
+        "say": "Read The Fat Cat. Point to each word as you read. The Fat Cat",
+        "pages": [
+          {
+            "say": "I see a fat cat. Pat the cat sat.",
+            "text": "I see a fat cat. Pat the cat sat.",
+            "picture": "cat"
+          },
+          {
+            "say": "Pat had a nap. Nap, Pat, nap!",
+            "text": "Pat had a nap. Nap, Pat, nap!",
+            "picture": "nap"
+          },
+          {
+            "say": "I see a rat. Nat the rat had a hat.",
+            "text": "I see a rat. Nat the rat had a hat.",
+            "picture": "rat"
+          },
+          {
+            "say": "Nat had a tan hat. Tap, tap, tap! Nat ran.",
+            "text": "Nat had a tan hat. Tap, tap, tap! Nat ran.",
+            "picture": "hat"
+          },
+          {"say": "Bam! Nat ran at Pat.", "text": "Bam! Nat ran at Pat."},
+          {"say": "Pat sat. Pat had the hat!", "text": "Pat sat. Pat had the hat!"},
+          {
+            "say": "Nat ran. Pat ran. Pat had the hat!",
+            "text": "Nat ran. Pat ran. Pat had the hat!"
+          },
+          {
+            "say": "Pat had the hat. Pat had a nap!",
+            "text": "Pat had the hat. Pat had a nap!",
+            "picture": "cat"
+          }
+        ]
+      },
+      {
+        "type": "next-word",
+        "say": "Read the words. A talking computer guesses the next word from words it has heard. Let's guess too, then check. Read it: I see a fat... What comes next?",
+        "words": "I see a fat",
+        "options": [{"text": "cat"}, {"text": "cap"}, {"text": "can"}],
+        "answer": 0,
+        "hints": [
+          "Who is the book about? Think of the title.",
+          "The title is The Fat Cat. Which word finishes the sentence?"
+        ]
+      },
+      {
+        "type": "next-word",
+        "say": "Read it: Pat had a... What comes next?",
+        "words": "Pat had a",
+        "options": [{"text": "map"}, {"text": "nap"}, {"text": "mat"}],
+        "answer": 1,
+        "hints": [
+          "What did Pat do at the start of the book?",
+          "Pat was sleepy. Which word means a little sleep?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Think about The Fat Cat. Listen to the question. Tap the answer. Who had a nap?",
+        "options": [{"picture": "rat"}, {"picture": "cat"}, {"picture": "man"}],
+        "answer": 1,
+        "hints": [
+          "Think back to the book. What happened in that part?",
+          "Find that page and read it again. What does it say?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What did Nat the rat have?",
+        "options": [{"picture": "map"}, {"picture": "bag"}, {"picture": "hat"}],
+        "answer": 2,
+        "hints": [
+          "Think back to the book. What happened in that part?",
+          "Find that page and read it again. What does it say?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Who bumped into Pat? Bam!",
+        "options": [{"picture": "rat"}, {"picture": "cat"}, {"picture": "bat"}],
+        "answer": 0,
+        "hints": [
+          "Think back to the book. What happened in that part?",
+          "Find that page and read it again. What does it say?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Who had the hat at the end?",
+        "options": [{"picture": "rat"}, {"picture": "cat"}, {"picture": "man"}],
+        "answer": 1,
+        "hints": [
+          "Think back to the book. What happened in that part?",
+          "Find that page and read it again. What does it say?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the sentences from the book in the order they happened.",
+        "items": [
+          {"picture": "cat", "text": "I see a fat cat."},
+          {"picture": "rat", "text": "I see a rat."},
+          {"picture": "hat", "text": "Pat had the hat!"}
+        ],
+        "hints": [
+          "What happened at the very start?",
+          "What happened at the very end? Put that last, then fill in the middle."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the sentences from the book in the order they happened.",
+        "items": [
+          {"picture": "nap", "text": "Pat had a nap."},
+          {"picture": "hat", "text": "Nat had a tan hat."},
+          {"picture": "rat", "text": "Bam! Nat ran at Pat."}
+        ],
+        "hints": [
+          "What happened at the very start?",
+          "What happened at the very end? Put that last, then fill in the middle."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the sentences from the book in the order they happened.",
+        "items": [
+          {"picture": "hat", "text": "Tap, tap, tap! Nat ran."},
+          {"picture": "cat", "text": "Pat sat. Pat had the hat!"},
+          {"picture": "rat", "text": "Nat ran. Pat ran."}
+        ],
+        "hints": [
+          "What happened at the very start?",
+          "What happened at the very end? Put that last, then fill in the middle."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Story theater: Your child reads a page, then acts it out with the toys. The rat tiptoes ('tap, tap, tap'), bumps into the cat ('Bam!'), and the cat ends up with the hat."
+      }
+    ]
+  }
+}

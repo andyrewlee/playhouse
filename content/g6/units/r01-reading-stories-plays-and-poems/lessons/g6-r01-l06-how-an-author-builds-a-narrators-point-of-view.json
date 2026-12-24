@@ -1,0 +1,161 @@
+{
+  "id": "g6-r01-l06",
+  "order": 6,
+  "title": "How an author builds a narrator's point of view",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.6.6"],
+  "objective": "Your child explains how an author develops the point of view of a narrator or speaker: through what the narrator notices, the words they choose, how they judge others and what they leave out. They notice when the reader understands more than the narrator, and compare a story's narrator with a poem's speaker who sees the same events from the other side.",
+  "objectiveChild": "I can explain how an author builds a narrator's point of view and notice what the narrator doesn't understand.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The story Off the Lawn and the poem The Window, printed in large type",
+    "Two colors of highlighter",
+    "A sheet of paper for a three-column chart",
+    "A window your child can stand outside of",
+    "A pencil",
+    "Index cards",
+    "A one-minute timer"
+  ],
+  "vocabulary": [
+    {"word": "narrator", "meaning": "The character or voice that tells a story."},
+    {"word": "speaker", "meaning": "The voice that talks in a poem, which may not be the poet."},
+    {"word": "point of view", "meaning": "How a narrator or speaker sees events, shaped by what they believe, feel and notice."},
+    {"word": "first person", "meaning": "Told by a narrator who uses I and takes part in the events."},
+    {"word": "unreliable narrator", "meaning": "A narrator whose telling can't be fully trusted, because they misunderstand or leave things out."}
+  ],
+  "prerequisites": ["g6-r01-l05"],
+  "checks": [
+    {
+      "id": "g6-r01-l06-c1",
+      "prompt": "Ask: 'How does the author build Owen's point of view? Give two ways the author shows what Owen believes about Mrs. Kowalski.'",
+      "lookFor": "Two ways with examples: Owen lists numbered \"evidence\" so he sounds sure; his word choices judge her (\"hates kids,\" \"like a dragon sitting on its treasure\"); he decides what her actions mean (she stares, she's making a list); he misses or misreads clues (the K on the note, \"Probably somebody named Kevin\").",
+      "ifNotYet": "Point to the first paragraph and ask 'Is \"Mrs. Kowalski hates kids\" a fact or Owen's belief?' Then look at each piece of his evidence and ask 'What did she do? What does Owen decide it means?'",
+      "standards": ["RL.6.6"],
+      "milestone": "Explains how an author develops a narrator's point of view."
+    },
+    {
+      "id": "g6-r01-l06-c2",
+      "prompt": "Ask: 'How is the speaker's point of view in The Window different from Owen's? How does the poet show it?'",
+      "lookFor": "The speaker is Mrs. Kowalski. She is lonely and misses her son Tommy; she watches the children because she loves the sound of them, and she shouts about the lawn because it is \"easier than saying come in, sit down, stay.\" The poet shows it through her own thoughts in I statements, the memory of Tommy and the balls she washes and saves. Owen thinks she watches to catch kids.",
+      "ifNotYet": "Read the poem's second stanza together and ask 'What do the kids think she is guarding? What is she really guarding? Why does she shout?'",
+      "standards": ["RL.6.6"],
+      "milestone": "Compares how two narrators' or speakers' points of view are developed."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-r01-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How an author builds a narrator's point of view",
+        "instructions_parent": "Your child reads The Window aloud, then answers on the printed page.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Who narrates Off the Lawn? What does he believe about Mrs. Kowalski in the first paragraph?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why does the author have Owen number his reasons as \"evidence\"?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What does \"like a dragon sitting on its treasure\" show about how Owen sees Mrs. Kowalski?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name two clues Owen reports but doesn't understand.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Zainab read the story and thinks Dante's big brother fixed the bike. Who most likely fixed it? Cite your evidence.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why is \"Probably somebody named Kevin\" funny? What does it show about Owen?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "How does Owen's point of view begin to change at the end? How does the author show it without Owen saying so?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Who is the speaker of The Window, and what is she really \"guarding\"?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "In the poem, what does \"come in, sit down, stay\" reveal about why she shouts?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Elif and Tavita are making a poster with two windows on it, one for each text. Explain what the window means to Owen and what it means to the speaker of the poem.", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Off the Lawn and The Window together before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "An author builds a narrator's point of view through what they notice, the words they choose and what they miss. Sometimes the reader understands more than the narrator.",
+        "show": {"text": "What the narrator believes, and what the reader can see"}
+      },
+      {
+        "type": "choose",
+        "say": "Owen numbers his reasons as evidence. What does that show about how the author builds his point of view?",
+        "options": [
+          {"text": "Owen is sure he is right and builds a case against Mrs. Kowalski."},
+          {"text": "Owen is a fair judge who has checked all the facts."},
+          {"text": "Owen secretly likes Mrs. Kowalski from the start."}
+        ],
+        "answer": 0,
+        "hints": [
+          "How sure does Owen sound in the first paragraph?",
+          "For each piece of evidence, did he check what it means, or decide?"
+        ],
+        "praise": "Yes. The author makes Owen sound like a detective so we see how certain he is."
+      },
+      {
+        "type": "choose",
+        "say": "Which of these does the reader understand better than Owen does?",
+        "options": [
+          {"text": "Owen's bike chain snapped in front of her house."},
+          {"text": "The note signed K came from Mrs. Kowalski."},
+          {"text": "Dante lost a soccer ball in June."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Which one does Owen get wrong when he guesses?",
+          "Owen guesses somebody named Kevin. Whose name really starts with that letter?"
+        ],
+        "praise": "Right. The author lets the reader solve what Owen can't."
+      },
+      {
+        "type": "sort",
+        "say": "Is each one what Owen believes, or what the reader can infer?",
+        "bins": [{"text": "What Owen believes"}, {"text": "What the reader can infer"}],
+        "items": [
+          {"text": "Mrs. Kowalski hates kids.", "bin": 0},
+          {"text": "She is making a list of kids who cut across her yard.", "bin": 0},
+          {"text": "She fixed the bike chain.", "bin": 1},
+          {"text": "She cleans the lost balls to give them back.", "bin": 1}
+        ],
+        "hints": [
+          "Which ones does Owen say outright, and which does he never figure out?",
+          "Think about the K on the note and the box in the garage."
+        ],
+        "praise": "Yes. You can read around the narrator."
+      },
+      {
+        "type": "choose",
+        "say": "In the poem The Window, why does the speaker shout about the lawn?",
+        "options": [
+          {"text": "She cares more about her grass than anything else."},
+          {"text": "The children keep breaking her windows."},
+          {"text": "It is easier than inviting the children to come in."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Find the stanza that says what she is really guarding.",
+          "What three words does she find it hard to say?"
+        ],
+        "praise": "Right. The poem shows the same shouting from the inside."
+      },
+      {
+        "type": "choose",
+        "say": "How does the author show Owen's point of view starting to change at the end?",
+        "options": [
+          {"text": "Owen says she hates kids."},
+          {"text": "Owen asks Dante's brother about the bike."},
+          {"text": "Owen stays off her lawn and waves to her."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Look at the last two paragraphs. What does Owen do, not say?",
+          "Does Owen still ride on her grass?"
+        ],
+        "praise": "Yes. His actions change before his words do."
+      },
+      {
+        "type": "done",
+        "say": "You explained how an author builds a point of view and read around the narrator!",
+        "offscreen": "Retell something that happened at home today from another family member's point of view. What would they notice that you didn't?"
+      }
+    ]
+  }
+}

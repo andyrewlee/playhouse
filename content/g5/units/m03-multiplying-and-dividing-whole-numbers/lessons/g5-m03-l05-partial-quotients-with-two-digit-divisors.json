@@ -1,0 +1,145 @@
+{
+  "id": "g5-m03-l05",
+  "order": 5,
+  "title": "Partial quotients with two-digit divisors",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.NBT.B.6", "MP8"],
+  "objective": "Your child divides numbers with up to four digits by two-digit numbers with partial quotients: take away big, easy groups of the divisor (like 100, 20 or 5 groups), write each step as an equation and add the groups at the end. A helper list of the divisor's easy multiples makes each step quick, and there is more than one right way to choose the groups.",
+  "objectiveChild": "I can divide by a two-digit number by taking away easy groups and adding the partial quotients.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "10 index cards",
+    "A sheet of paper with 180, 360, 720 and 900 written on it",
+    "Grid paper",
+    "Plain paper",
+    "A pencil with an eraser"
+  ],
+  "vocabulary": [
+    {"word": "partial quotient", "meaning": "Part of the answer to a division: how many groups you took away in one step."},
+    {"word": "helper list", "meaning": "A short list of easy multiples of the divisor, like 24 × 1, × 2, × 5, × 10, × 20 and × 100."},
+    {"word": "multiple", "meaning": "What you get when you multiply a number by a whole number. 48, 72 and 240 are multiples of 24."}
+  ],
+  "prerequisites": ["g5-m03-l04", "g4-m06-l05"],
+  "checks": [
+    {
+      "id": "g5-m03-l05-c1",
+      "prompt": "Write 896 ÷ 32. Say: 'Solve it with partial quotients, and write each step as an equation.'",
+      "lookFor": "28. For example 32 × 20 = 640, 896 - 640 = 256, 32 × 8 = 256, and 20 + 8 = 28. Other groupings that reach 28 are just as good.",
+      "ifNotYet": "Make a helper list for 32 together (32, 64, 160, 320, 640) and use only those groups. Do one division a day for a week with a helper list, then ask again.",
+      "standards": ["5.NBT.B.6"],
+      "milestone": "Both checks right on one day, without a hint, with each step written as an equation."
+    },
+    {
+      "id": "g5-m03-l05-c2",
+      "prompt": "Say: 'Solve 3,105 ÷ 45 with partial quotients.'",
+      "lookFor": "69. For example 45 × 60 = 2,700, 3,105 - 2,700 = 405, 45 × 9 = 405, and 60 + 9 = 69.",
+      "ifNotYet": "Play Group Grab from this unit's activities for a week, starting with three-digit dividends, then four. Then ask again.",
+      "standards": ["5.NBT.B.6"],
+      "milestone": "Both checks right on one day, without a hint, with each step written as an equation."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m03-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Partial quotients with two-digit divisors",
+        "instructions_parent": "Your child divides with partial quotients in the work space, writing each step as an equation such as 12 × 20 = 240, then adds the partial quotients and writes the answer in the box.",
+        "items": [
+          {"type": "problem", "text": "252 ÷ 12", "answer": "box", "work": 0.95},
+          {"type": "problem", "text": "Paulo bikes 15 kilometers every Saturday. How many Saturdays will it take to bike 495 kilometers?", "answer": "box", "work": 0.95},
+          {"type": "problem", "text": "864 ÷ 27", "answer": "box", "work": 0.95},
+          {"type": "problem", "text": "A craft store packs 1,175 beads into bags of 25. How many bags?", "answer": "box", "work": 0.95},
+          {"type": "problem", "text": "1,536 ÷ 48", "answer": "box", "work": 0.95},
+          {"type": "problem", "text": "A book series has 2,730 pages in all. Reading 35 pages a night, how many nights will Yusuf need to finish it?", "answer": "box", "work": 0.95},
+          {"type": "problem", "text": "3,276 ÷ 52", "answer": "box", "work": 0.95},
+          {"type": "problem", "text": "6,808 ÷ 74", "answer": "box", "work": 0.95},
+          {"type": "problem", "text": "Zainab's school sets up 1,152 chairs for graduation in equal rows of 32. How many rows are there?", "answer": "box", "work": 0.95},
+          {"type": "problem", "text": "4,284 ÷ 42. Check your answer by multiplying.", "answer": "box", "work": 1.0}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To find 756 ÷ 18, take away big, easy groups of 18. 18 × 40 = 720, and 36 is left. 18 × 2 = 36, and nothing is left. Add the groups: 40 + 2 = 42.", "show": [{"text": "18 × 40 = 720, and 756 - 720 = 36"}, {"text": "18 × 2 = 36, and 36 - 36 = 0"}, {"text": "40 + 2 = 42, so 756 ÷ 18 = 42"}]},
+      {
+        "type": "choose",
+        "say": "To divide 672 by 21, which first step takes away a big, easy group without going over?",
+        "options": [{"text": "21 × 30 = 630"}, {"text": "21 × 40 = 840"}, {"text": "21 × 3 = 63"}],
+        "answer": 0,
+        "hints": [
+          "A group can't be bigger than 672. Which choice is too big?",
+          "Of the groups that fit, which one takes away the most?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 672 ÷ 21?",
+        "a": 672,
+        "b": 21,
+        "op": "÷",
+        "options": [32, 30, 302],
+        "answer": 32,
+        "hints": [
+          "21 × 30 = 630. How much of 672 is left?",
+          "42 is left. How many 21s make 42? Add those groups to the 30 groups."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 896 ÷ 32?",
+        "a": 896,
+        "b": 32,
+        "op": "÷",
+        "options": [28, 27, 38],
+        "answer": 28,
+        "hints": [
+          "Make a helper list: 32 × 10 = 320 and 32 × 20 = 640. Take away 640 first.",
+          "256 is left. 32 × 5 = 160 is not enough. Try a few more groups of 32."
+        ],
+        "praise": "You took away big groups first and added the partial quotients."
+      },
+      {
+        "type": "equation",
+        "say": "What is 2592 ÷ 24?",
+        "a": 2592,
+        "b": 24,
+        "op": "÷",
+        "options": [18, 108, 1008],
+        "answer": 108,
+        "hints": [
+          "24 × 100 = 2400. How much is left after you take that away?",
+          "192 is left. How many 24s make 192? Add that to the 100 groups."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps for 3105 ÷ 45 in order.",
+        "items": [{"text": "45 × 60 = 2,700"}, {"text": "3,105 - 2,700 = 405"}, {"text": "45 × 9 = 405"}, {"text": "60 + 9 = 69"}],
+        "hints": [
+          "Which step takes away the first big group?",
+          "After you take a group away, you find what is left. What comes last?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Maya found 1,848 ÷ 22 like this: 22 × 80 = 1,760, then 22 × 4 = 88, and nothing was left. She wrote 4 as the answer. What should the quotient be?",
+        "options": [{"text": "84"}, {"text": "4"}, {"text": "88"}],
+        "answer": 0,
+        "hints": [
+          "Maya took away 80 groups of 22, then 4 more groups. Does the answer count only the last step?",
+          "The quotient is how many groups of 22 she took away in all."
+        ],
+        "praise": "You added all the partial quotients."
+      },
+      {
+        "type": "done",
+        "say": "You divided by two-digit numbers by taking away easy groups and adding the partial quotients.",
+        "offscreen": "Make a helper list for 25 (25, 50, 125, 250, 500, 2,500) and use it to find how many quarters make 50 dollars, which is 5,000 cents."
+      }
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "id": "g1-h02-l01",
+  "order": 1,
+  "title": "Reading a map key",
+  "strand": "history",
+  "domain": "Geography",
+  "standards": ["D2.Geo.2.K-2"],
+  "objective": "Your child finds a treasure with a map once they have its key, and learns that the key decides what each symbol means. They make a map that someone else can follow, and use maps to say what a place is like and how its parts connect.",
+  "objectiveChild": "I can use a map key to find my way and to tell what a place is like.",
+  "durationMin": 22,
+  "sessions": 3,
+  "materials": [
+    "A map of one room that you draw, with its key on a separate slip",
+    "A small treasure to hide",
+    "Any real map with a key",
+    "A book",
+    "Paper, pencils and crayons"
+  ],
+  "vocabulary": [
+    { "word": "map", "meaning": "A drawing of a place as you would see it from above." },
+    { "word": "key", "meaning": "The box that tells what each symbol on a map means." },
+    { "word": "symbol", "meaning": "A small picture or mark that stands for something." },
+    { "word": "island", "meaning": "Land with water all around it." }
+  ],
+  "prerequisites": ["k3-h02-l02", "g1-h01-l04"],
+  "checks": [
+    {
+      "id": "g1-h02-l01-c1",
+      "prompt": "Draw a tiny map with a wavy line, a square and a triangle, and no key. Say: 'What is on this map?' Then give a key: river, house, hill. Ask: 'Now what is this place like? What could people do here?'",
+      "lookFor": "First, that you need a key to know. Then a description of the place that uses the key, with something people could do.",
+      "ifNotYet": "Hide one small thing a day with a two-symbol map. Change the key each time.",
+      "standards": ["D2.Geo.2.K-2"],
+      "milestone": "Uses a map and its key to describe a place."
+    },
+    {
+      "id": "g1-h02-l01-c2",
+      "prompt": "Say: 'A map shows houses on one side of a river, a store on the other side, and one bridge. What does it tell you about how people live there?'",
+      "lookFor": "People cross the bridge to shop, or they depend on the bridge.",
+      "ifNotYet": "Build it with a scarf and blocks. Walk a toy person to the store, then take away the bridge.",
+      "standards": ["D2.Geo.2.K-2"],
+      "milestone": "Uses a map and its key to describe a place."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-h02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Reading a map key",
+        "instructions_parent": "For 5 and 6, read this aloud and let your child sketch it: \"On the map of Otter Town, a wavy line is a river, two short lines are a bridge, and a square is a house. All the squares are on one side of the river. The school is on the other side. There is one bridge.\"",
+        "items": [
+          { "type": "problem", "text": "What does a map key do?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "A star is a city on one map and a zoo on another. How can that be?", "answer": "lines", "lines": 1 },
+          { "type": "choice", "text": "On the maps from the Marshall Islands, what did a shell stand for?", "choices": ["a fish", "an island", "a boat"] },
+          { "type": "problem", "text": "Why did the sailors learn the map by heart?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "How do the children of Otter Town get to school?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "The bridge is closed for a week. What will change for people in the town?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a map of a playground, seen from above, with three symbols and a key.", "answer": "space", "space": 2.4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "A map is a place seen from above. Its key tells what the marks mean.", "show": [{ "text": "map" }, { "text": "key" }] },
+      {
+        "type": "choose",
+        "say": "You see a blue square on a map. How can you find out what it means?",
+        "options": [{ "text": "Look at the key." }, { "text": "It always means water." }, { "text": "Turn the map over." }],
+        "answer": 0,
+        "hints": ["Can the same mark mean two things on two maps?", "Which part of the map explains the symbols?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one shows a table on a map, seen from above?",
+        "options": [{ "text": "a top with four long legs under it" }, { "text": "a flat square" }, { "text": "a table with a person sitting at it" }],
+        "answer": 1,
+        "hints": ["Be a bird. Can you see the legs?", "From above, you see only the top."]
+      },
+      {
+        "type": "choose",
+        "say": "All the houses are on one side of a river. The store is on the other. There is one bridge. What does the map tell you?",
+        "options": [{ "text": "People there don't shop." }, { "text": "The river is dry." }, { "text": "People cross the bridge to shop." }],
+        "answer": 2,
+        "hints": ["Move your finger from a house to the store. What do you cross?", "How do you get over a river?"]
+      },
+      {
+        "type": "sort",
+        "say": "Would it be on a map of a park, or not?",
+        "bins": [{ "text": "On the map" }, { "text": "Not on it" }],
+        "items": [
+          { "text": "the path", "bin": 0 },
+          { "text": "a bird flying by", "bin": 1 },
+          { "text": "the pond", "bin": 0 },
+          { "text": "your lunch", "bin": 1 }
+        ],
+        "hints": ["Will it still be there next week?", "Would it help someone find the way?"]
+      },
+      {
+        "type": "choose",
+        "say": "Some island sailors had maps of sticks and shells. How did they use them?",
+        "options": [{ "text": "They hung them on the sail." }, { "text": "They learned them by heart on land." }, { "text": "They threw them in the sea." }],
+        "answer": 1,
+        "hints": ["Did the map go on the boat?", "The map was in their heads. How did it get there?"]
+      },
+      {
+        "type": "choose",
+        "say": "You make a map for a friend who is coming to play. What does it need?",
+        "options": [{ "text": "symbols with no key" }, { "text": "a picture of your face" }, { "text": "symbols and a key" }],
+        "answer": 2,
+        "hints": ["Your friend has never seen your marks. How will they know?", "What unlocks a map?"]
+      },
+      { "type": "done", "say": "You can unlock any map now!", "offscreen": "Draw a map from your bed to the kitchen. Can someone else follow it?" }
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "id": "g1-s01-l03",
+  "order": 3,
+  "title": "Can you see in the dark?",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["1-PS4-2"],
+  "objective": "Your child looks into a dark box, lets in light through a small door, and explains that a thing can be seen only when light shines on it or it makes its own light. They learn that waiting doesn't help when there is no light at all.",
+  "objectiveChild": "I can tell why I need light to see.",
+  "durationMin": 20,
+  "sessions": 3,
+  "materials": [
+    "A shoebox with a lid",
+    "Scissors for the grown-up",
+    "Tape",
+    "A small toy or bright sock",
+    "A flashlight",
+    "6 small things to hide",
+    "10 dried beans",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "light", "meaning": "What the sun and lamps give out. It lets us see." },
+    { "word": "dark", "meaning": "With little light or no light." },
+    { "word": "bounce", "meaning": "To hit something and go off a new way, as light does." },
+    { "word": "glow", "meaning": "To give out your own light." }
+  ],
+  "prerequisites": ["g1-s01-l02"],
+  "checks": [
+    {
+      "id": "g1-s01-l03-c1",
+      "prompt": "Put a toy in the closed box and let your child look in. Say: 'The toy is in there. Why can't you see it? What could you do?'",
+      "lookFor": "There is no light on the toy. Let light in, or shine a flashlight on it.",
+      "ifNotYet": "Let your child run the little door: open, look, close, look. Ask 'What went in when you opened it?' Do it with a new toy each day.",
+      "standards": ["1-PS4-2"],
+      "milestone": "Explains that things are seen only with light on them or light of their own."
+    },
+    {
+      "id": "g1-s01-l03-c2",
+      "prompt": "Say: 'It is so dark in a cave that you see nothing. Which could you see with no other light: a white rock, a glowing phone or a mirror? Why?'",
+      "lookFor": "The glowing phone, because it makes its own light. The rock and the mirror need light from something else.",
+      "ifNotYet": "Put a foil-wrapped spoon in the shut box, then a flashlight that is on. Look at each and ask 'Whose light is it?'",
+      "standards": ["1-PS4-2"],
+      "milestone": "Explains that things are seen only with light on them or light of their own."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-s01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Can you see in the dark?",
+        "instructions_parent": "Read each question aloud. Your child may write, draw or tell you. In 4, ask your child to follow the arrows with a finger and tell you about each one.",
+        "items": [
+          { "type": "problem", "text": "What do you need so that you can see a red ball in a box?", "answer": "lines", "lines": 1 },
+          { "type": "choice", "text": "The box is shut and has no holes for light. Can you see the ball if you wait a long, long time?", "choices": ["yes", "no"] },
+          { "type": "choice", "text": "Circle the things that make their own light.", "choices": ["the sun", "a spoon", "a candle", "a shoe", "a flashlight"] },
+          { "type": "problem", "text": "Draw a lamp, a cat and an eye. Add arrows to show how the light helps the eye see the cat.", "answer": "space", "space": 1.6 },
+          { "type": "problem", "text": "Sam says, \"I can see my chair at night, so I can see with no light.\" What would you tell Sam?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Ivy is in a dark closet with the door shut tight. She can see the numbers on her glowing clock, but not her shoes. Why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "You drop your key in the grass on a dark night. Name one thing you could use to find it, and tell how it helps.", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "What do we need so that we can see? Let's think about light.", "show": [{ "picture": "lamp" }, { "picture": "eye" }] },
+      {
+        "type": "choose",
+        "say": "A toy is in a shut box with no light. What do you see through a tiny hole?",
+        "options": [{ "text": "the toy" }, { "text": "just black" }, { "text": "a gray toy" }],
+        "answer": 1,
+        "hints": ["Is there any light landing on the toy?", "If no light comes to your eye, what do you see?"]
+      },
+      {
+        "type": "choose",
+        "say": "How can you see the toy in the dark box?",
+        "options": [{ "text": "shine a light on it" }, { "text": "wait a long time" }, { "text": "open my eyes wide" }],
+        "answer": 0,
+        "hints": ["What is missing in the box?", "Eyes need something to come into them."]
+      },
+      {
+        "type": "sort",
+        "say": "Does it make its own light, or does it need light from something else?",
+        "bins": [{ "text": "Makes light" }, { "text": "Needs light" }],
+        "items": [
+          { "picture": "sun", "bin": 0 },
+          { "picture": "spoon", "bin": 1 },
+          { "picture": "candle", "bin": 0 },
+          { "picture": "shoe", "bin": 1 }
+        ],
+        "hints": ["Could you see it in a shut box with no lamp?", "Which ones can light up a dark room?"]
+      },
+      {
+        "type": "order",
+        "say": "How do you see a ball? Put the light's trip in order.",
+        "items": [{ "text": "Light leaves the lamp." }, { "text": "Light lands on the ball." }, { "text": "Light bounces to my eye." }],
+        "hints": ["Where does the light start?", "Your eye is the last stop."]
+      },
+      {
+        "type": "choose",
+        "say": "At night you can still see your bed a little. Why?",
+        "options": [{ "text": "Eyes can see with no light." }, { "text": "The bed glows." }, { "text": "A little light gets in." }],
+        "answer": 2,
+        "hints": ["Is it really all dark? Think of the window and the door.", "Even a tiny bit of light can help you see."]
+      },
+      {
+        "type": "choose",
+        "say": "You are deep in a cave with no light. Which one can you see?",
+        "options": [{ "text": "your white shirt" }, { "text": "a lit candle" }, { "text": "a shiny coin" }],
+        "answer": 1,
+        "hints": ["Which one makes light?", "White things and shiny things need light to land on them."]
+      },
+      { "type": "done", "say": "You know the secret of seeing: light!", "offscreen": "At bedtime, turn off the lamp. Find the last little lights in your room." }
+    ]
+  }
+}

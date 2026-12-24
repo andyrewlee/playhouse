@@ -1,0 +1,94 @@
+{
+  "id": "g3-h02",
+  "number": 71,
+  "title": "Greece and Rome",
+  "theme": "What did the ancient world give us? Build a crumpled land to see why Greece was hundreds of cities, try three ways of deciding, run water down a Roman slope, and hear two people argue about the same empire.",
+  "lessons": ["g3-h02-l01", "g3-h02-l02", "g3-h02-l03", "g3-h02-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g3-h02-check-01",
+      "prompt": "Give your child six slips: Olympic Games 776 BCE; Persian Empire begins 550 BCE; Athens lets citizens rule 508 BCE; Monte Albán begun in Mexico 500 BCE; Vindolanda birthday letter 100 CE; Rome's western empire ends 476 CE. Say: 'Make a timeline.'",
+      "lookFor": "All six in order from 776 BCE to 476 CE, with BCE years counting down and CE years counting up.",
+      "ifNotYet": "Revisit g3-h02-l01. Count down along the paper strip, then place two cards a day.",
+      "standards": ["D2.His.1.3-5"],
+      "lessons": ["g3-h02-l01"]
+    },
+    {
+      "id": "g3-h02-check-02",
+      "prompt": "Show a map or satellite view of Greece. Say: 'Use this to explain why the Greeks had many small cities, and why they were good sailors.'",
+      "lookFor": "Mountains split the land into valleys, so each city ruled itself. The sea was close and was the easier way to travel and trade.",
+      "ifNotYet": "Revisit g3-h02-l01. Rebuild the crumpled land and race a donkey against a ship.",
+      "standards": ["D2.Geo.2.3-5"],
+      "lessons": ["g3-h02-l01"]
+    },
+    {
+      "id": "g3-h02-check-03",
+      "prompt": "Say: 'Athens is called the first big democracy. Who got to vote there, and who didn't? How is it different where we live?'",
+      "lookFor": "Free men from Athenian families voted. Women, enslaved people and newcomers from other cities didn't. Today women and citizens of every background can vote, mostly for people who decide for them.",
+      "ifNotYet": "Revisit g3-h02-l02. Bring out the 20 beans, and name each group as it leaves the pile.",
+      "standards": ["D2.Civ.11.3-5"],
+      "lessons": ["g3-h02-l02"]
+    },
+    {
+      "id": "g3-h02-check-04",
+      "prompt": "Say: 'A family of six has one extra ticket to a show. Tell me two different fair ways to decide who goes, and what is good and bad about each.'",
+      "lookFor": "Two different ways, such as a vote, drawing a name or letting a parent choose, each with one good point and one problem.",
+      "ifNotYet": "Revisit g3-h02-l02. Choose something small at home three ways and compare how everybody felt.",
+      "standards": ["D2.Civ.11.3-5"],
+      "lessons": ["g3-h02-l02"]
+    },
+    {
+      "id": "g3-h02-check-05",
+      "prompt": "Say: 'How did people in a Roman city get water, and how do you get yours? What is the same about the two ways?'",
+      "lookFor": "Romans got it from fountains fed by an aqueduct that sloped downhill. We get it from pipes to our homes. In both, water is brought to people from far away.",
+      "ifNotYet": "Revisit g3-h02-l03. Build the channel again and have your child explain it as you pour.",
+      "standards": ["D2.His.2.3-5"],
+      "lessons": ["g3-h02-l03"]
+    },
+    {
+      "id": "g3-h02-check-06",
+      "prompt": "Say: 'Tell me one thing about Roman life that would feel normal to you, and one thing that was deeply unfair. How do we know about them?'",
+      "lookFor": "A true likeness such as birthday parties, and a true injustice such as slavery. Mentions letters, ruins or objects.",
+      "ifNotYet": "Revisit g3-h02-l03. Read Socks from Sattua again, and make two lists as you go.",
+      "standards": ["D2.His.2.3-5"],
+      "lessons": ["g3-h02-l03"]
+    },
+    {
+      "id": "g3-h02-check-07",
+      "prompt": "Say: 'A merchant and a farmer live in the same Roman province. New soldiers arrive. Why might one be pleased and the other upset?'",
+      "lookFor": "A reason for each from what they gain or lose, such as new customers for the merchant, and grain or land taken from the farmer.",
+      "ifNotYet": "Revisit g3-h02-l04. Fill in gains and losses on the backs of the cards before asking about feelings.",
+      "standards": ["D2.His.4.3-5"],
+      "lessons": ["g3-h02-l04"]
+    },
+    {
+      "id": "g3-h02-check-08",
+      "prompt": "Say: 'We have a fiery speech against Rome, but a Roman wrote it down. What can we learn from it? What can't we?'",
+      "lookFor": "It shows what a Roman writer thought or imagined. It can't tell us for sure what the Britons said or felt.",
+      "ifNotYet": "Revisit g3-h02-l04. Describe one side of the mug and ask your child what they still don't know.",
+      "standards": ["D2.His.4.3-5"],
+      "lessons": ["g3-h02-l04"]
+    },
+    {
+      "id": "g3-h02-check-m1",
+      "prompt": "Say: 'In 508 BCE Athens began its democracy. In 100 CE Rome had an emperor. How long was it between the two? Who made the decisions in each, and which would you rather live under?'",
+      "lookFor": "About 600 years. Citizens voted in Athens, and one man held the most power in Rome. A choice with a reason.",
+      "ifNotYet": "Revisit g3-h02-l01 and g3-h02-l02. Hop along the timeline from BCE into CE, then compare one ruler with a vote.",
+      "standards": ["D2.His.1.3-5", "D2.Civ.11.3-5"],
+      "lessons": ["g3-h02-l01", "g3-h02-l02"]
+    },
+    {
+      "id": "g3-h02-check-m2",
+      "prompt": "Say: 'Romans built roads and water channels across hills and valleys. Draw one crossing a valley. Then tell me how it changed life, compared with before, for one person who was glad and one who wasn't.'",
+      "lookFor": "A drawing with a sloping channel or a road that fits the land. Two people with reasons, such as a baker with clean water and an enslaved man who had to build it.",
+      "ifNotYet": "Revisit g3-h02-l03 and g3-h02-l04. Draw the valley first, then set two of the cards beside it.",
+      "standards": ["D2.Geo.2.3-5", "D2.His.2.3-5", "D2.His.4.3-5"],
+      "lessons": ["g3-h02-l03", "g3-h02-l04"]
+    }
+  ]
+}

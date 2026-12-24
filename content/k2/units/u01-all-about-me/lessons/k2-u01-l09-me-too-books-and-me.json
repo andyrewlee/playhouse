@@ -1,0 +1,142 @@
+{
+  "id": "k2-u01-l09",
+  "order": 9,
+  "title": "Me Too! Books and Me",
+  "strand": "literacy",
+  "domain": "books-print",
+  "standards": ["RL.K.9", "RI.K.9", "RL.K.1"],
+  "skills": ["rc-connections", "rc-compare-stories", "rc-compare-info-texts"],
+  "foundations": ["ELOF P-LIT 5", "ELOF P-LIT 4", "CA PLF Reading 4.1"],
+  "objective": "I can tell how a story is like me, like another book, and like the real world.",
+  "objectiveChild": "I can tell how a story is like me, like another book, and like the real world.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "the two short stories in this lesson (Kit's Rainy Day and Duck Likes Rain)",
+    "a pair of rain boots or any shoes",
+    "an umbrella if you have one",
+    "4 to 6 picture books from home or the library",
+    "including 2 about the same thing (two bedtime books, two counting books or two animal books)",
+    "paper and crayons"
+  ],
+  "manipulatives": ["story-cards"],
+  "vocabulary": ["me too", "not yet", "same / alike", "different", "about", "real world"],
+  "review": ["k2-u01-l04", "k2-u01-l01"],
+  "checks": [
+    {
+      "id": "k2-u01-l09-check",
+      "prompt": "After any read-aloud, ask: \"Is anything in this book like you?\" Another day, hold up two books about the same thing and ask: \"What are both books about? What is different?\"",
+      "lookFor": "Tells a true me too from the book after one question, and says one thing two books on the same topic share and one thing that is different.",
+      "ifNotYet": "Almost: Makes a link or names the shared topic, but needs a choice of two or your own example first.\nNot yet: Doesn't link the book to their own life, or names a link that has nothing to do with the book, even with a choice of two.",
+      "standards": ["RL.K.9", "RI.K.9"],
+      "ifEasy": "A character me too. \"Who are you more like, Kit or Duck? Why?\"",
+      "milestone": "With one prompt, tells a true way a story is like their own life ('Me too! I...') and says one way two books about the same thing are alike, on 2 different days with 2 different pairs of books."
+    }
+  ],
+  "printablePdfs": ["printables/u01/k2-u01-l09.pdf"],
+  "printableSpec": {
+    "page_title": "Me Too!",
+    "instructions_for_parent": "Read each line aloud. For number 1, read Kit's Rainy Day from the lesson first. For number 4, your child draws, and you write their words on the line.",
+    "sections": [
+      {"type": "text", "text": "Kit's Rainy Day and Duck Likes Rain are both about rain."},
+      {
+        "type": "picture_choice_row",
+        "prompt": "Kit got ready for the rain. Circle the things Kit used.",
+        "pictures": ["boot", "umbrella", "sunflower", "cake"],
+        "answer": ["boot", "umbrella"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Both stories had this. Circle it.",
+        "pictures": ["snowman", "raindrop", "rocket"],
+        "answer": ["raindrop"]
+      },
+      {
+        "type": "picture_match",
+        "prompt": "Book twins: draw a line between two things that could be in the same book.",
+        "left": ["cow", "boot", "toothbrush"],
+        "right": ["pig", "umbrella", "bath"]
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Me too! Draw something you do in the rain, like Kit or Duck.",
+        "lines": 1
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Stories can be like you! Let's look for a me too.",
+        "show": {"picture": "kid"}
+      },
+      {
+        "type": "story",
+        "say": "",
+        "pages": [
+          {"say": "It was a rainy day. Kit put on big boots.", "picture": "boot"},
+          {"say": "Kit took a red umbrella. Drip, drop, drip!", "picture": "umbrella"},
+          {"say": "Splash! Kit jumped in a puddle.", "picture": "raindrop"},
+          {"say": "Then Kit went home and had warm milk.", "picture": "milk"}
+        ]
+      },
+      {
+        "type": "show",
+        "say": "Kit wears boots in the rain. Have you done this too? Tell your grown-up!",
+        "parentCard": "Help your child say 'Me too! I...' or 'Not yet!' Any true answer is a good answer. Ask: When did you do that?",
+        "show": {"picture": "boot"}
+      },
+      {
+        "type": "choose",
+        "say": "Kit used this to stay dry. Which one keeps you dry in the rain too?",
+        "hints": ["You hold it over your head."],
+        "options": [{"picture": "umbrella"}, {"picture": "fan"}],
+        "answer": 0
+      },
+      {
+        "type": "story",
+        "say": "",
+        "pages": [
+          {"say": "Here is another story about rain. Rain fell on the pond.", "picture": "cloud"},
+          {"say": "Duck did not want an umbrella.", "picture": "duck"},
+          {"say": "Duck liked to get wet! Quack, quack!", "picture": "duck"},
+          {"say": "Then the sun came out, and Duck had a swim.", "picture": "sun"}
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Kit's story and Duck's story. What did both stories have?",
+        "hints": ["What falls from the sky in both stories?"],
+        "options": [{"picture": "raindrop"}, {"picture": "snowman"}, {"picture": "cake"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Kit had an umbrella. Who liked to get wet?",
+        "options": [{"picture": "kid"}, {"picture": "duck"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Kit's story is about rain. Which book is about the same thing?",
+        "hints": ["Which one would Kit carry on a rainy day?"],
+        "options": [{"picture": "rocket"}, {"picture": "umbrella"}, {"picture": "cake"}],
+        "answer": 1
+      },
+      {
+        "type": "show",
+        "say": "Rain is real! Where have you seen rain? Tell your grown-up.",
+        "parentCard": "This is a real-world link. Listen for: outside, on the window, on the car, in a puddle.",
+        "show": {"picture": "raindrop"}
+      },
+      {
+        "type": "say-aloud",
+        "say": "Think of a book you know. Is anyone in it like you? Tell your grown-up!",
+        "parentCard": "Name one favorite book if your child needs help. Ask: Is anything in this book like you?"
+      },
+      {"type": "done", "say": "You found a me too! You linked books to you and to each other."}
+    ]
+  }
+}

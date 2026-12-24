@@ -1,0 +1,149 @@
+{
+  "id": "g8-m09-l03",
+  "order": 3,
+  "title": "Parallel lines cut by a transversal",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.G.A.5", "MP3"],
+  "objective": "Your child learns what happens to the eight angles formed when a line, the transversal, cuts across two parallel lines. They use a translation along the transversal to argue that corresponding angles are equal, then use vertical and supplementary angles to show that alternate interior angles are equal and same-side interior angles add to 180 degrees. They find every angle from one, solve angle equations, and explain why none of this works when the lines aren't parallel.",
+  "objectiveChild": "I can find all eight angles when a transversal cuts two parallel lines and explain why the matching angles are equal.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Masking tape or painter's tape",
+    "Sticky notes",
+    "A ruler",
+    "Thin printer paper",
+    "Scissors",
+    "Lined notebook paper",
+    "A protractor",
+    "Colored pencils",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "parallel lines", "meaning": "Lines in the same flat surface that never meet, however far they go."},
+    {"word": "transversal", "meaning": "A line that crosses two or more other lines."},
+    {"word": "corresponding angles", "meaning": "Angles in the same position at each crossing, such as both above the line and to the left of the transversal."},
+    {"word": "alternate interior angles", "meaning": "Angles between the two lines and on opposite sides of the transversal."},
+    {"word": "same-side interior angles", "meaning": "Angles between the two lines and on the same side of the transversal. When the lines are parallel, they add to 180 degrees."}
+  ],
+  "prerequisites": ["g8-m09-l01", "g7-m08-l04"],
+  "checks": [
+    {
+      "id": "g8-m09-l03-c1",
+      "prompt": "Draw two parallel lines cut by a transversal and number the angles 1 to 4 at the top crossing (top left, top right, bottom left, bottom right) and 5 to 8 at the bottom crossing in the same way. Say: 'Angle 1 is 58 degrees. Find the other seven angles, and name the relationship you used for angle 5 and angle 6.'",
+      "lookFor": "Angles 1, 4, 5 and 8 are 58 degrees, and angles 2, 3, 6 and 7 are 122 degrees. Angle 5 corresponds to angle 1. Angle 6 is an alternate interior angle with angle 3, or it is supplementary to angle 5.",
+      "ifNotYet": "Trace one crossing on tracing paper and slide it down the transversal onto the other crossing, so your child sees the four angles land on four equal angles. Fill in one transversal a day for a week, marking the small angles in one color and the big ones in another, then ask again.",
+      "standards": ["8.G.A.5", "MP3"],
+      "milestone": "Both checks right on one day, with each relationship named."
+    },
+    {
+      "id": "g8-m09-l03-c2",
+      "prompt": "Say: 'Two parallel lines are cut by a transversal. Two same-side interior angles measure (2x)° and (x + 30)°. Find x and both angles. Then convince me that alternate interior angles are always equal when the lines are parallel.'",
+      "lookFor": "2x + x + 30 = 180, so 3x = 150 and x = 50. The angles are 100° and 80°. The argument: each alternate interior angle is vertical to, or the same as, an angle that corresponds to the other one, and corresponding angles are equal because a slide along the transversal moves one crossing onto the other.",
+      "ifNotYet": "Say the relationship in words first ('same side, inside, so they add to 180'), then write the equation. For the argument, point to the three angles in a chain: alternate interior angle, its vertical angle, then the corresponding angle at the other crossing. Do one equation and one chain a day for a week, then ask again.",
+      "standards": ["8.G.A.5"],
+      "milestone": "Both checks right on one day, with each relationship named."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m09-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Parallel lines cut by a transversal",
+        "instructions_parent": "Problems 1 to 8 use the picture at the top of the page. Your child names the relationship in every answer (corresponding, alternate interior, alternate exterior or same-side interior).",
+        "items": [
+          {"type": "info", "title": "The picture for problems 1 to 8", "text": "The two horizontal lines are parallel, and the slanted line is the transversal. Each dot marks an angle: 1 to 4 at the top crossing (top left, top right, bottom left, bottom right) and 5 to 8 at the bottom crossing in the same positions. The picture shows where each angle is, not its size.", "visual": {"kind": "coordinate", "size": 10, "segments": [{"x1": 0.5, "y1": 7, "x2": 9.5, "y2": 7}, {"x1": 0.5, "y1": 3, "x2": 9.5, "y2": 3}, {"x1": 7.7, "y1": 0.5, "x2": 2.3, "y2": 9.5}], "points": [{"x": 3.0, "y": 7.4, "label": "1"}, {"x": 5.0, "y": 7.4, "label": "2"}, {"x": 3.2, "y": 6.1, "label": "3"}, {"x": 5.0, "y": 6.1, "label": "4"}, {"x": 5.2, "y": 3.4, "label": "5"}, {"x": 7.4, "y": 3.4, "label": "6"}, {"x": 5.6, "y": 2.1, "label": "7"}, {"x": 7.7, "y": 2.1, "label": "8"}], "label_every": 100}},
+          {"type": "problem", "text": "Ifeoma is building a gate like the picture: two parallel boards with a diagonal brace across them. The brace makes angle 1 = 65° at the top board. Find angle 5, at the bottom board.", "answer": "box"},
+          {"type": "problem", "text": "Elm Street and Oak Street are parallel, and a diagonal avenue crosses both like the transversal in the picture. Angle 3, at Elm Street, is 112°. Find angle 6, at Oak Street.", "answer": "box"},
+          {"type": "problem", "text": "Angle 4 is 47°. Find angle 6.", "answer": "box"},
+          {"type": "problem", "text": "Angle 2 is 135°. Find the other seven angles.", "answer": "none", "visual": {"kind": "table", "rows": [["Angle", "1", "2", "3", "4", "5", "6", "7", "8"], ["Measure", "", "135°", "", "", "", "", "", ""]], "header": false, "min_cell": 0.6}},
+          {"type": "problem", "text": "What are angles 1 and 8 called? If angle 8 is 59°, what is angle 1?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Angle 5 is (4x − 12)° and angle 1 is 68°. Find x.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Angle 4 is (5x + 5)° and angle 6 is (3x + 15)°. Find x and both angles.", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "Angle 3 is (2x + 30)° and angle 6 is (4x − 20)°. Find x and both angles.", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "Ravi wants to check whether two shelves are parallel. A slanted board crosses both, making angle 1 = 70° at the top shelf and angle 5 = 75° at the bottom shelf. Are the shelves parallel? How do you know?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A straight road crosses two parallel railroad tracks. On the north side of the first track and the east side of the road, the angle is 64°. What is the angle on the north side of the second track and the east side of the road? On the south side of the second track and the east side of the road?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "When a transversal cuts two parallel lines, corresponding angles are equal, alternate interior angles are equal, and same-side interior angles add to 180 degrees.", "show": [{"text": "corresponding: equal"}, {"text": "alternate interior: equal"}, {"text": "same-side interior: add to 180°"}]},
+      {
+        "type": "choose",
+        "say": "Two parallel lines are cut by a transversal. One angle is 72 degrees. What is the corresponding angle at the other crossing?",
+        "options": [{"text": "108°"}, {"text": "72°"}, {"text": "18°"}],
+        "answer": 1,
+        "hints": [
+          "Corresponding angles sit in the same position at each crossing. If you slid one crossing along the transversal onto the other, where would the angle land?",
+          "The slide doesn't change any angle, so corresponding angles are equal."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two parallel lines are cut by a transversal. A same-side interior angle is 118 degrees. What is the other same-side interior angle?",
+        "options": [{"text": "118°"}, {"text": "28°"}, {"text": "62°"}],
+        "answer": 2,
+        "hints": [
+          "Same-side interior angles are not equal. What do they add to when the lines are parallel?",
+          "They add to 180 degrees. What do you add to 118 to get 180?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Two parallel lines are cut by a transversal, and angle 1 is 70 degrees. Sort each angle by its size.",
+        "bins": [{"text": "70°"}, {"text": "110°"}],
+        "items": [
+          {"text": "the angle vertical to angle 1", "bin": 0},
+          {"text": "the angle corresponding to angle 1", "bin": 0},
+          {"text": "the angle alternate exterior to angle 1", "bin": 0},
+          {"text": "the angle next to angle 1 along the same line", "bin": 1},
+          {"text": "the angle corresponding to the one next to angle 1", "bin": 1},
+          {"text": "the angle vertical to the one next to angle 1", "bin": 1}
+        ],
+        "hints": [
+          "At each crossing there are only two sizes of angle. Which relationships give an equal angle, and which give a supplementary one?",
+          "Vertical, corresponding and alternate angles are equal. An angle next to another along a straight line makes 180 with it."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two parallel lines are cut by a transversal. Alternate interior angles measure (3x + 10) degrees and 85 degrees. What is x?",
+        "options": [{"text": "x = 25"}, {"text": "x = 35"}, {"text": "x = 95"}],
+        "answer": 0,
+        "hints": [
+          "Alternate interior angles are equal when the lines are parallel. What equation does that give you?",
+          "Solve 3x + 10 = 85: subtract 10 from both sides, then divide by 3."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two lines are cut by a transversal. A pair of corresponding angles measure 80 degrees and 82 degrees. What can you say about the two lines?",
+        "options": [{"text": "They are parallel"}, {"text": "The transversal is perpendicular to them"}, {"text": "They are not parallel"}],
+        "answer": 2,
+        "hints": [
+          "If the lines were parallel, what would be true about corresponding angles?",
+          "Parallel lines always give equal corresponding angles. Are these equal?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why are alternate interior angles equal when the lines are parallel?",
+        "options": [{"text": "One is vertical to the angle that corresponds to the other"}, {"text": "They sit next to each other along a straight line"}, {"text": "Every angle a transversal makes is 90 degrees"}],
+        "answer": 0,
+        "hints": [
+          "Pick one alternate interior angle. Which angle at the same crossing is equal to it?",
+          "Its vertical angle is in the same position as the other alternate interior angle, just at the other crossing. What do we call angles in the same position?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found angles made by a transversal and explained why the matching angles are equal.",
+        "offscreen": "Look for parallel lines cut by a transversal at home or outside: a ladder's rails and a rung, lines on notebook paper crossed by a ruler, or parking space lines. Name a pair of corresponding angles and a pair of alternate interior angles."
+      }
+    ]
+  }
+}

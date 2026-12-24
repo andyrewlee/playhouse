@@ -1,0 +1,244 @@
+{
+  "id": "k3-r08-l05",
+  "order": 5,
+  "title": "Word parts and new meanings",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 30,
+  "standards": ["L.K.4.a", "L.K.4.b", "L.K.6"],
+  "objective": "Your child uses common word parts as meaning clues (un- means not or undo: unhappy, untie; re- means again: redo, refill; -ful means full of: helpful, careful; -less means without: shoeless, fearless; -ed means it already happened: jumped; -s means more than one; pre- means before: preheat), and they explain and use two meanings of familiar words (a duck and to duck; a bat that flies and a bat for baseball; a dog's bark and tree bark; a ring on a finger and a phone that rings).",
+  "objectiveChild": "I can use word parts like un-, re-, -ful and -less to figure out what a word means, and I know some words have two meanings, like duck.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Read-aloud 'Dot the Duck Ducks' (in this lesson)",
+    "A toy duck",
+    "A rolled-up sock",
+    "A shoe with laces",
+    "A cup",
+    "A small pitcher of water",
+    "A ring",
+    "Letter tiles",
+    "Multiple-meaning word cards",
+    "Paper slips",
+    "A marker",
+    "A bowl",
+    "10 clothespins or coins",
+    "Optional picture book: Amelia Bedelia by Peggy Parish"
+  ],
+  "manipulatives": ["k3-pr-word-meaning-cards", "k3-pr-letter-tiles"],
+  "vocabulary": [
+    {
+      "word": "word part",
+      "meaning": "A little piece we stick on the front or end of a word to change what it means."
+    },
+    {"word": "un-", "meaning": "Means not, or do the opposite: unhappy, untie."},
+    {"word": "re-", "meaning": "Means again: redo, refill."},
+    {"word": "-ful", "meaning": "Means full of: helpful, careful."},
+    {"word": "-less", "meaning": "Means without: shoeless, fearless."},
+    {
+      "word": "two meanings",
+      "meaning": "One word that can mean two different things, like duck the bird and duck down."
+    }
+  ],
+  "checks": [
+    {
+      "id": "k3-r08-l05-c1",
+      "prompt": "'What does untie mean?'",
+      "lookFor": "The opposite of tie; take the knot out.",
+      "ifNotYet": "Spend one more session with real actions for un- and re- (untie, unpack, redo, retie) and with duck and bark only, before the unit check.",
+      "standards": ["L.K.4.a", "L.K.4.b", "L.K.6"],
+      "milestone": "4 of 5 correct, including at least one two-meaning word."
+    },
+    {
+      "id": "k3-r08-l05-c2",
+      "prompt": "'What does refill mean?'",
+      "lookFor": "Fill again.",
+      "ifNotYet": "Spend one more session with real actions for un- and re- (untie, unpack, redo, retie) and with duck and bark only, before the unit check.",
+      "standards": ["L.K.4.a", "L.K.4.b", "L.K.6"],
+      "milestone": "4 of 5 correct, including at least one two-meaning word."
+    },
+    {
+      "id": "k3-r08-l05-c3",
+      "prompt": "'What does fearless mean?'",
+      "lookFor": "Without fear; not scared.",
+      "ifNotYet": "Spend one more session with real actions for un- and re- (untie, unpack, redo, retie) and with duck and bark only, before the unit check.",
+      "standards": ["L.K.4.a", "L.K.4.b", "L.K.6"],
+      "milestone": "4 of 5 correct, including at least one two-meaning word."
+    },
+    {
+      "id": "k3-r08-l05-c4",
+      "prompt": "'Tell me or show me two meanings of duck.'",
+      "lookFor": "A bird; and to bend down fast.",
+      "ifNotYet": "Spend one more session with real actions for un- and re- (untie, unpack, redo, retie) and with duck and bark only, before the unit check.",
+      "standards": ["L.K.4.a", "L.K.4.b", "L.K.6"],
+      "milestone": "4 of 5 correct, including at least one two-meaning word."
+    },
+    {
+      "id": "k3-r08-l05-c5",
+      "prompt": "'The dog will bark. What else can bark mean?'",
+      "lookFor": "The outside of a tree.",
+      "ifNotYet": "Spend one more session with real actions for un- and re- (untie, unpack, redo, retie) and with duck and bark only, before the unit check.",
+      "standards": ["L.K.4.a", "L.K.4.b", "L.K.6"],
+      "milestone": "4 of 5 correct, including at least one two-meaning word."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r08-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Word Detective",
+        "instructions_parent": "Read every word and meaning to your child. For the matching item, they draw a line from each word to what it means and tell you which word part gave them the clue. For the circling items, read the word; they circle the two pictures that both go with that word (one for each meaning). For the drawing, they draw both meanings of duck, and you write 'a duck' and 'duck down' under them.",
+        "items": [
+          {
+            "type": "match-lines",
+            "prompt": "Match the word to its meaning.",
+            "left": ["unhappy", "refill", "helpful", "shoeless"],
+            "right": ["full of help", "with no shoes", "not happy", "fill again"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Ring: circle the two pictures that go with the word ring.",
+            "pictures": ["ring", "duck", "bell-ring", "tree"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Bark: circle the two pictures that go with the word bark.",
+            "pictures": ["cat", "dog", "fish", "tree"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw a duck. Then draw someone who has to duck.",
+            "lines": 1
+          },
+          {"type": "draw-box", "prompt": "Draw something you can unpack or untie.", "lines": 0}
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-word-meaning-cards", "k3-pr-letter-tiles"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "sort",
+        "say": "Match the word to what it means. Listen to each one.",
+        "bins": [
+          {"text": "not happy"},
+          {"text": "do again"},
+          {"text": "full of help"},
+          {"text": "without shoes"}
+        ],
+        "items": [
+          {"text": "unhappy", "bin": 0},
+          {"text": "redo", "bin": 1},
+          {"text": "helpful", "bin": 2},
+          {"text": "shoeless", "bin": 3}
+        ],
+        "hints": [
+          "Cover the word part. What is the main word?",
+          "Does the word part mean not, again, full of or without?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Match the word to what it means. Listen to each one.",
+        "bins": [
+          {"text": "the opposite of tie"},
+          {"text": "fill again"},
+          {"text": "without fear"},
+          {"text": "already jumped"}
+        ],
+        "items": [
+          {"text": "untie", "bin": 0},
+          {"text": "refill", "bin": 1},
+          {"text": "fearless", "bin": 2},
+          {"text": "jumped", "bin": 3}
+        ],
+        "hints": [
+          "Cover the word part. What is the main word?",
+          "Does the word part mean not, again, full of or without?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Match the word to what it means. Listen to each one.",
+        "bins": [
+          {"text": "the opposite of lock"},
+          {"text": "full of care"},
+          {"text": "heat before"}
+        ],
+        "items": [
+          {"text": "unlock", "bin": 0},
+          {"text": "careful", "bin": 1},
+          {"text": "preheat", "bin": 2}
+        ],
+        "hints": [
+          "Cover the word part. What is the main word?",
+          "Does the word part mean not, again, full of or without?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to the sentence. Tap what the word means here. The dog began to bark. Which picture?",
+        "options": [{"picture": "dog"}, {"picture": "tree"}, {"picture": "cat"}],
+        "answer": 0,
+        "hints": [
+          "Listen to the sentence. What is happening?",
+          "Which meaning makes sense in that sentence?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The bat flew out of the cave at night. Which picture?",
+        "options": [{"picture": "baseball-bat"}, {"picture": "bat"}, {"picture": "ball"}],
+        "answer": 1,
+        "hints": [
+          "Listen to the sentence. What is happening?",
+          "Which meaning makes sense in that sentence?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "She swung the bat and hit the ball. Which picture?",
+        "options": [{"picture": "bat"}, {"picture": "bird"}, {"picture": "baseball-bat"}],
+        "answer": 2,
+        "hints": [
+          "Listen to the sentence. What is happening?",
+          "Which meaning makes sense in that sentence?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "I hear the bell ring. Which picture?",
+        "options": [{"picture": "ring"}, {"picture": "bell-ring"}, {"picture": "duck"}],
+        "answer": 1,
+        "hints": [
+          "Listen to the sentence. What is happening?",
+          "Which meaning makes sense in that sentence?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "She wears a ring on her finger. Which picture?",
+        "options": [{"picture": "bell-ring"}, {"picture": "hand"}, {"picture": "ring"}],
+        "answer": 2,
+        "hints": [
+          "Listen to the sentence. What is happening?",
+          "Which meaning makes sense in that sentence?"
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Be a word detective. Use the word part to explain. What does unpack mean? How do you know?"
+      },
+      {"type": "say-aloud", "say": "What does reread mean?"},
+      {"type": "say-aloud", "say": "This is a made-up word: unsleepy. What do you think it means?"},
+      {"type": "say-aloud", "say": "Tell me two meanings of the word duck."},
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Duck, Duck, Duck: Take turns gently tossing a soft sock. When the tosser shouts 'Duck!', the other person ducks down fast. When the tosser says 'A duck!', the other person holds up the toy duck or quacks. Then try 'Bark!' (woof, or touch a tree or wooden table) and 'Ring!' (pretend phone or point to a finger)."
+      }
+    ]
+  }
+}

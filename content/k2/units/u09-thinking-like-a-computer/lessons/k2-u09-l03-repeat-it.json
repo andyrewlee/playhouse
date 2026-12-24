@@ -1,0 +1,143 @@
+{
+  "id": "k2-u09-l03",
+  "order": 3,
+  "title": "Repeat It: Loops",
+  "strand": "math",
+  "domain": "computing",
+  "standards": ["PK.CS", "MP7", "K.CC.B.5"],
+  "skills": ["pat-extend", "pat-identify-unit", "cc-how-many"],
+  "foundations": ["ELOF P-MATH 7", "CA PLF Algebra and Functions 2.1"],
+  "objective": "I can see steps that repeat and say them a short way: clap, repeat 3 times.",
+  "objectiveChild": "I can see steps that repeat and say them a short way: clap, repeat 3 times.",
+  "durationMin": 16,
+  "sessions": 3,
+  "materials": [
+    "pattern tiles or two colors of blocks",
+    "the floor grid and toy rabbit from lesson 1 (make it 4 squares long)",
+    "a drum or a pot and spoon",
+    "one sticky note with an arrow drawn on it"
+  ],
+  "manipulatives": ["pattern-tiles", "counters", "numeral-cards"],
+  "vocabulary": ["repeat", "loop", "times", "pattern"],
+  "review": ["k2-u09-l01", "k2-u08-l08", "k2-u02-l08"],
+  "checks": [
+    {
+      "id": "k2-u09-l03-check",
+      "prompt": "\"Say 'hop, hop, hop' the short way. Now do 'clap, repeat 4 times.'\"",
+      "lookFor": "says a loop the short way (\"hop, repeat 3 times\") and does a given loop with the right count.",
+      "ifNotYet": "Almost: does the loop with counting help, or says it the short way with a hint.\nNot yet: repeats without stopping or doesn't link the number to the times. Keep playing loop games with 2 repeats.",
+      "standards": ["PK.CS", "MP7", "K.CC.B.5"],
+      "ifEasy": "Loops in a pattern: \"red, red, blue, repeat 3 times\" with tiles. How many tiles in all?",
+      "milestone": "Says a repeated plan the short way (\"hop, repeat 3 times\") and acts it out with the right count, and finds the part that repeats in an AB pattern, on 2 different days, in 2 formats (body moves and the app's Repeat block)."
+    }
+  ],
+  "printablePdfs": ["printables/u09/k2-u09-l03.pdf"],
+  "printableSpec": {
+    "page_title": "Repeat It!",
+    "instructions_for_parent": "Read each line aloud. Your child continues the pattern, then counts how many times the part repeats.",
+    "sections": [
+      {"type": "text", "text": "Hop, repeat 3 times. Hop, hop, hop!"},
+      {
+        "type": "pattern_strip",
+        "prompt": "Red, blue, repeat. What comes next? Draw it.",
+        "sequence": ["circle-red", "circle-blue", "circle-red", "circle-blue", "circle-red", "?"]
+      },
+      {
+        "type": "pattern_strip",
+        "prompt": "Star, heart, repeat. What comes next? Draw it.",
+        "sequence": ["star-yellow", "heart-red", "star-yellow", "heart-red", "?", "?"]
+      },
+      {
+        "type": "count_and_circle",
+        "prompt": "The rabbit hopped again and again. Count the hops. Circle the number.",
+        "items": [
+          {"picture": "rabbit", "count": 3, "choices": [2, 3, 4]},
+          {"picture": "frog", "count": 4, "choices": [3, 4, 5]}
+        ]
+      },
+      {"type": "draw_box", "prompt": "Draw a move you can repeat 3 times.", "lines": 0}
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "When a step happens again and again, we can say repeat.",
+        "show": {"picture": "robot"}
+      },
+      {
+        "type": "pattern",
+        "say": "Red, blue, red, blue, red, blue. What comes next?",
+        "hints": ["Which color always comes after blue?"],
+        "sequence": [
+          "circle-red",
+          "circle-blue",
+          "circle-red",
+          "circle-blue",
+          "circle-red",
+          "circle-blue"
+        ],
+        "options": ["circle-red", "circle-blue"],
+        "answer": 0
+      },
+      {
+        "type": "count",
+        "say": "Drum, repeat. Count the drums. How many times?",
+        "hints": ["Touch each drum as you count. What number did you stop on?"],
+        "picture": "drum",
+        "count": 3,
+        "arrangement": "line",
+        "options": [2, 3, 4],
+        "answer": 3
+      },
+      {
+        "type": "program",
+        "say": "Hop to the carrot. Try the Repeat block!",
+        "hints": ["How many hops to the carrot? Repeat that many times."],
+        "grid": {"size": 4, "start": {"row": 0, "col": 0}, "goal": {"row": 0, "col": 3}},
+        "loops": true
+      },
+      {
+        "type": "program",
+        "say": "Now hop down to the carrot. Use Repeat again.",
+        "hints": ["Which arrow goes down? How many times?"],
+        "grid": {"size": 4, "start": {"row": 0, "col": 0}, "goal": {"row": 3, "col": 0}},
+        "loops": true
+      },
+      {
+        "type": "debug",
+        "say": "The robot repeats star, heart. One is wrong. Tap it.",
+        "hints": ["Say it as you point: star, heart, star, heart... what comes next?"],
+        "steps": [
+          {"token": "star-yellow", "name": "star"},
+          {"token": "heart-red", "name": "heart"},
+          {"token": "star-yellow", "name": "star"},
+          {"token": "heart-red", "name": "heart"},
+          {"token": "heart-red", "name": "heart"}
+        ],
+        "wrong": 4,
+        "fix": {"token": "star-yellow", "name": "star"}
+      },
+      {
+        "type": "choose",
+        "say": "Teddy says repeat 3 times means clap one time. Is Teddy right?",
+        "hints": ["Repeat 3 times. How many claps is that?"],
+        "options": [{"picture": "thumbs-up"}, {"picture": "no-sign"}],
+        "answer": 1
+      },
+      {
+        "type": "program",
+        "say": "A long way! Use Repeat to get there.",
+        "hints": ["Go one way first. How many hops? Then the other way."],
+        "grid": {"size": 4, "start": {"row": 0, "col": 0}, "goal": {"row": 3, "col": 3}},
+        "loops": true
+      },
+      {
+        "type": "say-aloud",
+        "say": "Make a loop dance with a grown-up: clap, stomp, repeat 3 times!"
+      },
+      {"type": "done", "say": "You used repeats to make long plans short. Those are loops!"}
+    ]
+  }
+}

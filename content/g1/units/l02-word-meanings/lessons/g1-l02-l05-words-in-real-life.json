@@ -1,0 +1,138 @@
+{
+  "id": "g1-l02-l05",
+  "order": 5,
+  "title": "Words in real life",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.1.5.c", "L.1.6"],
+  "objective": "With your help, your child connects describing words to real places and things in their own life: places at home that are cozy, things that are noisy, foods that are crunchy, things that are sticky. Your child uses words heard in a read-aloud story in their own sentences, with because to tell why.",
+  "objectiveChild": "I can find real things that match a word and use new words from a story when I talk.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "Sticky notes",
+    "A marker",
+    "A cracker or a piece of apple, and a spoon of jam or honey",
+    "A soft blanket",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "cozy", "meaning": "Warm, soft and comfy, a place where you want to snuggle."},
+    {"word": "noisy", "meaning": "Making lots of loud sounds."},
+    {"word": "crunchy", "meaning": "Making a crunch sound when you bite it, like a cracker or a carrot."},
+    {"word": "sticky", "meaning": "Something that sticks to your fingers, like jam or tape."},
+    {"word": "drizzle", "meaning": "Light rain with very small drops."},
+    {"word": "damp", "meaning": "A little bit wet."}
+  ],
+  "prerequisites": ["g1-l02-l04"],
+  "checks": [
+    {
+      "id": "g1-l02-l05-c1",
+      "prompt": "Say: 'Show me or tell me a place in our home that is cozy. Why is it cozy?'",
+      "lookFor": "A fitting place, such as my bed or the couch with blankets, and a reason, such as because it is soft and warm.",
+      "ifNotYet": "Go on a Word hunt around the home for a few days with one word a day (cozy, noisy, sticky), putting a sticky note on each thing you find.",
+      "standards": ["L.1.5.c"],
+      "milestone": "Secure: a fitting place and a reason, with no hint."
+    },
+    {
+      "id": "g1-l02-l05-c2",
+      "prompt": "Say: 'Name two foods that are crunchy and one thing in the kitchen that is noisy.'",
+      "lookFor": "Two crunchy foods, such as crackers and carrots, and a noisy thing, such as the blender or the kettle.",
+      "ifNotYet": "At meals for a week, ask one word question: 'Which food on the table is crunchy? Which is soft?'",
+      "standards": ["L.1.5.c"],
+      "milestone": "Secure: all three fit the words."
+    },
+    {
+      "id": "g1-l02-l05-c3",
+      "prompt": "After reading the story, say: 'Tell me about the weather today, using a word from the story.'",
+      "lookFor": "A word from the story used with its right meaning, such as It is a drizzle today, or The grass is damp.",
+      "ifNotYet": "Pick one new word from each read-aloud and use it on purpose the next day, and ask your child to use it too.",
+      "standards": ["L.1.6"],
+      "milestone": "Secure: uses a story word correctly in a new sentence."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-l02-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Words in real life",
+        "instructions_parent": "Read A Cozy Day In together first. Then read each question aloud. Your child writes a short answer on the line or tells you while you write it. For 10 they draw their cozy spot and tell you three things.",
+        "items": [
+          {"type": "passage", "part": "A Cozy Day In"},
+          {"type": "problem", "text": "Name a place at home that is cozy.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Name something in our home that is noisy.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Name two foods that are crunchy.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Kenji's fingers got sticky at lunch. Name something he might have eaten.", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Gabriel hugs his pillow every night. Is a pillow cozy or noisy?", "choices": ["cozy", "noisy"]},
+          {"type": "problem", "text": "Name a place that is not cozy, and tell why with because.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "In the story, what made the yard damp?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Use the word drizzle in a sentence about the weather.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name something at Lucia's birthday party that is both noisy and fun.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Draw your own cozy spot and tell three things that make it cozy.", "answer": "space", "space": 1.6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Words connect to real life. A cozy place is warm, soft and comfy.", "show": {"picture": "bed"}},
+      {
+        "type": "choose",
+        "say": "Which place at home is the most cozy?",
+        "options": [{"text": "a cold, wet step"}, {"text": "a soft bed with blankets"}, {"text": "a hard kitchen floor"}],
+        "answer": 1,
+        "hints": ["Which place is warm and soft?", "Where would you like to curl up with a book?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is noisy?",
+        "options": [{"picture": "feather"}, {"picture": "leaf"}, {"picture": "drum"}],
+        "answer": 2,
+        "hints": ["Which one makes a big sound?", "Which one could wake up a sleeping baby?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which food is crunchy?",
+        "options": [{"picture": "carrot"}, {"picture": "banana"}, {"picture": "milk"}],
+        "answer": 0,
+        "hints": ["Which one makes a crunch sound when you bite it?", "Is milk crunchy? Is a banana soft or hard?"]
+      },
+      {
+        "type": "sort",
+        "say": "Is it sticky or not sticky?",
+        "bins": [{"text": "Sticky"}, {"text": "Not sticky"}],
+        "items": [
+          {"picture": "jam", "bin": 0},
+          {"picture": "rock", "bin": 1},
+          {"picture": "tape", "bin": 0},
+          {"picture": "spoon", "bin": 1},
+          {"picture": "ball", "bin": 1}
+        ],
+        "hints": ["Which ones would stick to your fingers?", "If you touched it and lifted your hand, would it pull on your skin?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence uses the word cozy the right way?",
+        "options": [{"text": "The ice cube was cozy."}, {"text": "The loud truck was cozy."}, {"text": "I feel cozy under my warm blanket."}],
+        "answer": 2,
+        "hints": ["Does cozy go with warm and comfy, or with cold and loud?", "Which sentence tells about something warm and soft?"]
+      },
+      {
+        "type": "choose",
+        "say": "In the story, rain fell in a drizzle. What is a drizzle?",
+        "options": [{"text": "light rain"}, {"text": "a big storm"}, {"text": "a sunny day"}],
+        "answer": 0,
+        "hints": ["The story said it was not a big storm. What was it?", "Were the drops big and loud, or small and soft?"]
+      },
+      {
+        "type": "choose",
+        "say": "Finish it so it tells why: The grass was damp because...",
+        "options": [{"text": "it was green."}, {"text": "it rained in the night."}, {"text": "I like grass."}],
+        "answer": 1,
+        "hints": ["Damp means a little bit wet. What makes grass wet?", "Which ending tells how the grass got wet?"]
+      },
+      {"type": "done", "say": "You found real things for every word!", "offscreen": "Word hunt: pick one word, like cozy, noisy or sticky. Walk around your home together and put a sticky note on everything that matches it."}
+    ]
+  }
+}

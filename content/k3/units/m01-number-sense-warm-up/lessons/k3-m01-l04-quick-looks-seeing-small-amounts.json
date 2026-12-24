@@ -1,0 +1,227 @@
+{
+  "id": "k3-m01-l04",
+  "order": 4,
+  "title": "Quick looks: seeing small amounts",
+  "strand": "math",
+  "domain": "Math",
+  "week": 2,
+  "standards": ["K.CC.B.4.b", "K.CC.B.5"],
+  "objective": "Your child names groups of 1 to 5 at a glance (after a 1 to 2 second look) in dice, finger, five-frame and scattered patterns, and starts to explain what they saw: 'I saw 2 and 2, so 4.'",
+  "objectiveChild": "I can see how many dots there are, up to 5, without counting one by one.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "4 sticky notes",
+    "A marker",
+    "Dot cards 1 to 10 (use 1 to 5, and 6 to 10 to stretch)",
+    "A cereal bowl",
+    "5 two-color counters or coins",
+    "A regular die",
+    "Ten frame mat (use the five frame)",
+    "A pencil",
+    "5 paper plates",
+    "Round stickers"
+  ],
+  "manipulatives": ["k3-pr-dot-cards", "k3-pr-ten-frame", "k3-pr-counters"],
+  "vocabulary": [
+    {"word": "quick look", "meaning": "A fast peek to see how many without counting."},
+    {"word": "pattern", "meaning": "A way the dots are arranged, like a dice face."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m01-l04-c1",
+      "prompt": "Flash the 4 dice card for 2 seconds. 'How many?'",
+      "lookFor": "4, without counting",
+      "ifNotYet": "Add a 2-minute dot flash to the start of every math session for the next two weeks, starting with 1 to 4. If your child got 9 or 10 of 10 on day 1, skip the day 2 practice page and try ten-frame flashes for 6 to 10 instead.",
+      "standards": ["K.CC.B.4.b", "K.CC.B.5"],
+      "milestone": "4 of 4 correct without counting aloud, or 3 of 4 with the fourth fixed by a quick re-look."
+    },
+    {
+      "id": "k3-m01-l04-c2",
+      "prompt": "Flash a scattered 3 card. 'How many?'",
+      "lookFor": "3",
+      "ifNotYet": "Add a 2-minute dot flash to the start of every math session for the next two weeks, starting with 1 to 4. If your child got 9 or 10 of 10 on day 1, skip the day 2 practice page and try ten-frame flashes for 6 to 10 instead.",
+      "standards": ["K.CC.B.4.b", "K.CC.B.5"],
+      "milestone": "4 of 4 correct without counting aloud, or 3 of 4 with the fourth fixed by a quick re-look."
+    },
+    {
+      "id": "k3-m01-l04-c3",
+      "prompt": "Flash 5 fingers. 'Show me with your fingers.'",
+      "lookFor": "Your child shows 5 without counting",
+      "ifNotYet": "Add a 2-minute dot flash to the start of every math session for the next two weeks, starting with 1 to 4. If your child got 9 or 10 of 10 on day 1, skip the day 2 practice page and try ten-frame flashes for 6 to 10 instead.",
+      "standards": ["K.CC.B.4.b", "K.CC.B.5"],
+      "milestone": "4 of 4 correct without counting aloud, or 3 of 4 with the fourth fixed by a quick re-look."
+    },
+    {
+      "id": "k3-m01-l04-c4",
+      "prompt": "Flash 5 on a five frame. 'How many? How do you know?'",
+      "lookFor": "5; the frame is full",
+      "ifNotYet": "Add a 2-minute dot flash to the start of every math session for the next two weeks, starting with 1 to 4. If your child got 9 or 10 of 10 on day 1, skip the day 2 practice page and try ten-frame flashes for 6 to 10 instead.",
+      "standards": ["K.CC.B.4.b", "K.CC.B.5"],
+      "milestone": "4 of 4 correct without counting aloud, or 3 of 4 with the fourth fixed by a quick re-look."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Quick Looks",
+        "instructions_parent": "Cover each row with a paper. Slide the paper away for a quick peek (about 2 seconds), then cover it again. Your child says how many and circles the number. Then uncover it so they can check by counting. For the frames, they color the boxes. For the last box, they draw a dice face.",
+        "items": [
+          {"type": "count-circle", "picture": "star", "count": 3, "choices": [2, 3, 4]},
+          {"type": "count-circle", "picture": "heart", "count": 5, "choices": [3, 4, 5]},
+          {"type": "count-circle", "picture": "ladybug", "count": 4, "choices": [4, 5, 6]},
+          {
+            "type": "fill-frame",
+            "number": 4,
+            "frame": "five",
+            "prompt": "Color 4 boxes. How many are empty?"
+          },
+          {
+            "type": "fill-frame",
+            "number": 5,
+            "frame": "five",
+            "prompt": "Color 5 boxes. Is the frame full?"
+          },
+          {"type": "draw-box", "prompt": "Draw the dots on a dice face for 4.", "lines": 0}
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-dot-cards", "k3-pr-ten-frame", "k3-pr-counters"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "flash",
+        "say": "Quick look! The dots will hide. How many did you see?",
+        "dots": 3,
+        "layout": "dice",
+        "options": [2, 3, 4],
+        "answer": 3,
+        "hints": [
+          "Picture the dots again. Did they make a shape you know, like a line, a triangle or a square?",
+          "How many dots are in that shape? Was there one in the middle?"
+        ]
+      },
+      {
+        "type": "flash",
+        "say": "Quick look! The dots will hide. How many did you see?",
+        "dots": 5,
+        "layout": "dice",
+        "options": [4, 5, 6],
+        "answer": 5,
+        "hints": [
+          "Picture the dots again. Did they make a shape you know, like a line, a triangle or a square?",
+          "How many dots are in that shape? Was there one in the middle?"
+        ]
+      },
+      {
+        "type": "flash",
+        "say": "Quick look! The dots will hide. How many did you see?",
+        "dots": 4,
+        "layout": "dice",
+        "options": [3, 4, 5],
+        "answer": 4,
+        "hints": [
+          "Picture the dots again. Did they make a shape you know, like a line, a triangle or a square?",
+          "How many dots are in that shape? Was there one in the middle?"
+        ]
+      },
+      {
+        "type": "flash",
+        "say": "Quick look! The dots will hide. How many did you see?",
+        "dots": 2,
+        "layout": "dice",
+        "options": [1, 2, 3],
+        "answer": 2,
+        "hints": [
+          "Picture the dots again. Did they make a shape you know, like a line, a triangle or a square?",
+          "How many dots are in that shape? Was there one in the middle?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Quick look at the frame! How many?",
+        "picture": "apple",
+        "count": 5,
+        "options": [4, 5, 6],
+        "answer": 5,
+        "arrangement": "ten-frame",
+        "hints": [
+          "Look at the top row. Is it full, or are some boxes empty?",
+          "Touch each one in the row as you count. What number do you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Quick look at the frame! How many?",
+        "picture": "apple",
+        "count": 4,
+        "options": [3, 4, 5],
+        "answer": 4,
+        "arrangement": "ten-frame",
+        "hints": [
+          "Look at the top row. Is it full, or are some boxes empty?",
+          "Touch each one in the row as you count. What number do you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Quick look at the frame! How many?",
+        "picture": "apple",
+        "count": 6,
+        "options": [5, 6, 7],
+        "answer": 6,
+        "arrangement": "ten-frame",
+        "hints": [
+          "Look at the top row. Is it full? A full row is 5.",
+          "Start at 5 and count on the ones in the bottom row. What number do you land on?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "These are all mixed up. Quick look! How many?",
+        "picture": "ladybug",
+        "count": 3,
+        "options": [2, 3, 4],
+        "answer": 3,
+        "arrangement": "scatter",
+        "hints": [
+          "Touch each one once. Count the ones on this side first. How many so far?",
+          "Now count the rest, one touch for each. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "These are all mixed up. Quick look! How many?",
+        "picture": "ladybug",
+        "count": 4,
+        "options": [3, 4, 5],
+        "answer": 4,
+        "arrangement": "scatter",
+        "hints": [
+          "Touch each one once. Count the ones on this side first. How many so far?",
+          "Now count the rest, one touch for each. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "These are all mixed up. Quick look! How many?",
+        "picture": "ladybug",
+        "count": 5,
+        "options": [4, 5, 6],
+        "answer": 5,
+        "arrangement": "scatter",
+        "hints": [
+          "Touch each one once. Count the ones on this side first. How many so far?",
+          "Now count the rest, one touch for each. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Dice Snap: Take turns rolling. Whoever says the number first after the roll gets a point. Let your child win often at first. Then try two dice."
+      }
+    ]
+  }
+}

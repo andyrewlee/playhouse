@@ -1,0 +1,150 @@
+{
+  "id": "g2-f01-l01",
+  "order": 1,
+  "title": "Long or short? Reading one-syllable words",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.2.3.a"],
+  "objective": "Your child reads regularly spelled one-syllable words and uses the spelling to decide whether the vowel is long or short. One vowel closed in by a consonant is usually short (hop, black, shelf); a silent e (hope, stripe), a single vowel at the very end (go, she, hi) or a first grade vowel team (rain, boat) makes it long. Your child reads pairs like plan and plane or got and go without mixing them up.",
+  "objectiveChild": "I can look at a word and tell if its vowel is long or short.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A baseball cap or any hat",
+    "A bath towel",
+    "Three sticky notes",
+    "Six more sticky notes for the letter game",
+    "Index cards or paper squares for word cards, about 32",
+    "Two paper plates, one marked long and one marked short",
+    "A crayon",
+    "Buttons or dried beans for points",
+    "A strip of paper",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "long vowel", "meaning": "A vowel sound that says the letter's own name, like the o in hope."},
+    {"word": "short vowel", "meaning": "A vowel's other sound, like the o in hop or the e in bed."},
+    {"word": "closed", "meaning": "A vowel with a consonant right after it, shutting it in. A closed vowel is usually short: hop, shelf."},
+    {"word": "open", "meaning": "A vowel at the very end of a word or part, with nothing after it. An open vowel is usually long: go, she."}
+  ],
+  "prerequisites": ["g1-f02-l01", "g1-f02-l02"],
+  "checks": [
+    {
+      "id": "g2-f01-l01-c1",
+      "prompt": "Write in a column: hop, hope, plan, plane, cut, cute. 'Read these words to me. Which ones have a long vowel?'",
+      "lookFor": "Reads all six correctly and names hope, plane and cute as the long vowel words.",
+      "ifNotYet": "Work with one pair at a time on two cards. Your child covers the e with a finger, reads the short word, then uncovers it and reads the long word. Do three pairs a day for a few days.",
+      "standards": ["RF.2.3.a"],
+      "milestone": "Secure: 6 of 6 read and the three long words named without a hint."
+    },
+    {
+      "id": "g2-f01-l01-c2",
+      "prompt": "Write: go, got, she, shed. 'Read each word. Is the vowel long or short? How do you know?'",
+      "lookFor": "Go and she are long because the vowel is at the end with nothing after it. Got and shed are short because a consonant closes the vowel in.",
+      "ifNotYet": "Play Open the door: put a sticky note over the last consonant of got so only go shows, read it, then lift the note and read got. Do it with she and shed, hi and him, for a few days.",
+      "standards": ["RF.2.3.a"],
+      "milestone": "Secure: all four right with a reason, without a hint."
+    },
+    {
+      "id": "g2-f01-l01-c3",
+      "prompt": "Write: grain, grin, stripe, strip. 'Read these words to me.'",
+      "lookFor": "All four read with the right vowel sound: long a, short i, long i, short i.",
+      "ifNotYet": "Before reading, your child circles the vowel and checks what comes after it: a team, a silent e or a consonant. Then read. Practice four words a day.",
+      "standards": ["RF.2.3.a"],
+      "milestone": "Secure: 4 of 4, or 3 of 4 with a quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-f01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Long or short? Reading one-syllable words",
+        "instructions_parent": "Your child reads each word aloud and writes L for a long vowel or S for a short vowel in the box. For 3, 6 and 7, read the words around it; your child reads only the bold word. For 9 and 10, say the word and your child writes it: 9 is slide, 10 is slid.",
+        "items": [
+          {"type": "problem", "text": "pin", "big": true, "answer": "box", "box_width": 0.9},
+          {"type": "problem", "text": "pine", "big": true, "answer": "box", "box_width": 0.9},
+          {"type": "problem", "text": "On the pool sign: **no**", "big": true, "answer": "box", "box_width": 0.9},
+          {"type": "problem", "text": "not", "big": true, "answer": "box", "box_width": 0.9},
+          {"type": "problem", "text": "shelf", "big": true, "answer": "box", "box_width": 0.9},
+          {"type": "problem", "text": "Hiroshi's new socks: **stripe**", "big": true, "answer": "box", "box_width": 0.9},
+          {"type": "problem", "text": "On the bread bag: **grain**", "big": true, "answer": "box", "box_width": 0.9},
+          {"type": "problem", "text": "we", "big": true, "answer": "box", "box_width": 0.9},
+          {"type": "problem", "text": "Amara's favorite thing at the park. Listen to the word. Write it.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "How Hiroshi got to home base. Listen to the word. Write it.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Look at what comes after the vowel. In hop, a consonant closes the o in, so it is short. In hope, the silent e makes it long. In go, the o is at the end, so it is long too.", "show": [{"text": "hop"}, {"text": "hope"}, {"text": "go"}]},
+      {
+        "type": "sort",
+        "say": "Read each word. Is the vowel long or short? Sort it.",
+        "bins": [{"text": "Long vowel"}, {"text": "Short vowel"}],
+        "items": [
+          {"text": "hope", "bin": 0},
+          {"text": "hop", "bin": 1},
+          {"text": "cute", "bin": 0},
+          {"text": "cut", "bin": 1},
+          {"text": "plane", "bin": 0},
+          {"text": "plan", "bin": 1}
+        ],
+        "hints": ["Look at the end of the word. Is there a silent e?", "A silent e makes the vowel say its name. With no e, a consonant closes the vowel in and it is short."]
+      },
+      {
+        "type": "choose",
+        "say": "Which word has a long i?",
+        "options": [{"text": "stripe"}, {"text": "strip"}, {"text": "stick"}],
+        "answer": 0,
+        "hints": ["Look at what comes after the i in each word.", "Two words have a consonant closing the i in. One has a silent e at the end."]
+      },
+      {
+        "type": "choose",
+        "say": "Read the words. Which word has a short e?",
+        "options": [{"text": "she"}, {"text": "shed"}, {"text": "me"}],
+        "answer": 1,
+        "hints": ["Is the e at the very end, or does a consonant come after it?", "When the e is at the end with nothing after it, it says its name. Which word has a letter after the e?"]
+      },
+      {
+        "type": "choose",
+        "say": "The o in go is long. Why?",
+        "options": [{"text": "It has a silent e."}, {"text": "It has a vowel team."}, {"text": "It is at the end, with nothing after it."}],
+        "answer": 2,
+        "hints": ["Count the letters in go. Is there an e at the end? Is there a second vowel?", "Nothing comes after the o. Which reason says that?"]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Then find its picture.",
+        "word": "cube",
+        "options": [{"picture": "cube"}, {"picture": "cub"}],
+        "answer": 0,
+        "hints": ["Look at the end of the word. Is there a silent e?", "The silent e makes the u say its name. Read it with a long u."]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Then find its picture.",
+        "word": "kit",
+        "options": [{"picture": "kite"}, {"picture": "kit"}],
+        "answer": 1,
+        "hints": ["Is there a silent e at the end of this word?", "A consonant closes the i in, so the i is short, like in sit."]
+      },
+      {
+        "type": "choose",
+        "say": "Which word has a short a?",
+        "options": [{"text": "grain"}, {"text": "gray"}, {"text": "grab"}],
+        "answer": 2,
+        "hints": ["Two words have a vowel team. Find them first.", "ai and ay are teams that say the name of a. Which word has just one a, closed in by a consonant?"]
+      },
+      {
+        "type": "build-word",
+        "say": "Spell hope. Which letter makes the o long?",
+        "word": "hope",
+        "letters": ["h", "o", "p", "e", "a"],
+        "hints": ["Say the sounds: /h/ /o/ /p/. Which letters make them?", "The o says its name, so it needs a helper at the end of the word."]
+      },
+      {"type": "done", "say": "You can tell long vowels from short ones by looking! Now let's play away from the screen.", "offscreen": "Open the door: write go, she and hi on cards. Your child reads each one, then you add a letter on a sticky note (got, shed, him) and your child reads the new word and says whether the vowel changed."}
+    ]
+  }
+}

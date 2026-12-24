@@ -1,0 +1,163 @@
+{
+  "id": "g8-m05-l02",
+  "order": 2,
+  "title": "Solving systems by graphing",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.EE.C.8.a", "8.EE.C.8.b", "MP5"],
+  "objective": "Your child solves systems of two linear equations by graphing both lines carefully and reading the point where they cross, using slope and y-intercept (y = 2x − 3) or the two intercepts (x + y = 6). They check every crossing point in both equations, find crossings in any quadrant, and estimate a crossing that falls between grid lines, such as y = x + 1 and y = −2x + 5, knowing that a graph can only give an estimate there.",
+  "objectiveChild": "I can solve a system by graphing both lines, read or estimate where they cross, and check the point in both equations.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A big grid on a tiled floor or poster board",
+    "Two lengths of yarn or string in different colors",
+    "Masking tape",
+    "Graph paper",
+    "A ruler",
+    "Two colored pencils",
+    "Index cards",
+    "A marker",
+    "A pencil",
+    "Two devices that charge, such as a phone and a tablet"
+  ],
+  "vocabulary": [
+    {"word": "slope-intercept form", "meaning": "A line's equation written y = mx + b, where m is the slope and b is where the line crosses the y-axis."},
+    {"word": "y-intercept", "meaning": "The point where a line crosses the y-axis, where x is 0."},
+    {"word": "x-intercept", "meaning": "The point where a line crosses the x-axis, where y is 0."},
+    {"word": "estimate", "meaning": "A close value that is not exact, such as reading a crossing as about (1.3, 2.3) when it falls between grid lines."}
+  ],
+  "prerequisites": ["g8-m05-l01"],
+  "checks": [
+    {
+      "id": "g8-m05-l02-c1",
+      "prompt": "Say: 'Graph y = 2x + 1 and y = −x + 4. Where do they cross? Check the point in both equations.'",
+      "lookFor": "The lines cross at (1, 3). Your child starts the first line at (0, 1) with slope 2 and the second at (0, 4) with slope −1, reads (1, 3), and checks 2 × 1 + 1 = 3 and −1 + 4 = 3.",
+      "ifNotYet": "Graph one line at a time, saying 'start at b, then go right 1 and up m'. Make a small table for x = 0, 1, 2 for each line to plot from. Practice one system a day for a week.",
+      "standards": ["8.EE.C.8.b", "8.EE.C.8.a"],
+      "milestone": "All checks right on one day, each crossing checked in both equations."
+    },
+    {
+      "id": "g8-m05-l02-c2",
+      "prompt": "Say: 'Graph x + y = 5 and x − y = 1 using their intercepts. What is the solution of the system?'",
+      "lookFor": "Intercepts (0, 5) and (5, 0) for the first line; (0, −1) and (1, 0) for the second. The lines cross at (3, 2), and 3 + 2 = 5 and 3 − 2 = 1.",
+      "ifNotYet": "Cover x with your finger and ask 'If x is 0, what is y?' Then cover y: 'If y is 0, what is x?' Plot those two points and connect them. Do one intercept graph a day for a week.",
+      "standards": ["8.EE.C.8.b"],
+      "milestone": "All checks right on one day, each crossing checked in both equations."
+    },
+    {
+      "id": "g8-m05-l02-c3",
+      "prompt": "Say: 'Graph y = x and y = −2x + 5. Estimate where they cross. How close is your estimate?'",
+      "lookFor": "An estimate between 1.5 and 2 for both numbers, such as (1.7, 1.7). Your child tests it: at x = 1.7 the first line gives 1.7 and the second gives 1.6, which are close but not equal, so the estimate is close but not exact. (The exact point is (5/3, 5/3).)",
+      "ifNotYet": "Find y for each line at x = 1 and at x = 2 and ask 'Which line is higher at each one?' The crossing is between the two x values where the lines swap. Practice one estimate a day for a week.",
+      "standards": ["8.EE.C.8.b", "MP5"],
+      "milestone": "All checks right on one day, each crossing checked in both equations."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m05-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Solving systems by graphing",
+        "instructions_parent": "Your child graphs both lines on each grid with a ruler, reads or estimates the crossing, and writes the crossing point and its check in both equations in the space beside the grid.",
+        "items": [
+          {"type": "problem", "text": "y = x + 2 and y = −x + 4", "answer": "none", "visual": {"kind": "coordinate", "size": 6, "min": -2}},
+          {"type": "problem", "text": "Amara has $0 and saves $2 a week: y = 2x. Hiroshi already has $2 and saves $1 a week: y = x + 2. Graph both. When do they have the same amount?", "answer": "none", "visual": {"kind": "coordinate", "size": 6, "min": -2}},
+          {"type": "problem", "text": "Wanjiru bought 8 pieces of fruit, x apples and y pears, with 2 more apples than pears: x + y = 8 and x − y = 2. Graph both to find how many of each.", "answer": "none", "visual": {"kind": "coordinate", "size": 6, "min": -2}},
+          {"type": "problem", "text": "y = −2x + 3 and y = x − 3", "answer": "none", "visual": {"kind": "coordinate", "size": 6, "min": -2}},
+          {"type": "problem", "text": "A 6-liter tank drains 1 liter a minute, y = −x + 6, while a bucket fills half a liter a minute, y = (1/2)x. Graph both. When do they hold the same amount?", "answer": "none", "visual": {"kind": "coordinate", "size": 6, "min": -2}},
+          {"type": "problem", "text": "y = 3x + 4 and y = x + 2", "answer": "none", "visual": {"kind": "coordinate", "size": 6, "min": -2}},
+          {"type": "problem", "text": "2x + y = 5 and y = x − 1", "answer": "none", "visual": {"kind": "coordinate", "size": 6, "min": -2}},
+          {"type": "problem", "text": "Estimate: y = 2x and y = −x + 4", "answer": "none", "visual": {"kind": "coordinate", "size": 6, "min": -2}},
+          {"type": "problem", "text": "Teddy graphed y = x + 1 and y = −x + 4 and read the crossing as (2, 2). Is Teddy right? Explain, then give a better answer.", "answer": "lines", "lines": 3, "visual": {"kind": "coordinate", "size": 6, "min": -2, "segments": [{"x1": -2, "y1": -1, "x2": 5, "y2": 6}, {"x1": -2, "y1": 6, "x2": 6, "y2": -2}]}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "To solve a system by graphing, draw both lines and read where they cross. y = 2x − 3 starts at negative 3 and climbs 2 for each step right. y = −x + 6 starts at 6 and falls 1. They cross at (3, 3).", "show": [{"text": "y = 2x − 3"}, {"text": "y = −x + 6"}, {"text": "They cross at (3, 3)"}]},
+      {
+        "type": "choose",
+        "say": "Which two points would you plot to graph x + y = 6 quickly?",
+        "options": [{"text": "(0, 6) and (1, 6)"}, {"text": "(6, 6) and (0, 0)"}, {"text": "(1, 1) and (6, 6)"}, {"text": "(0, 6) and (6, 0)"}],
+        "answer": 3,
+        "hints": [
+          "If x is 0, what does y have to be to make the sum 6?",
+          "Now let y be 0. What does x have to be?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Graph y = 3x + 4 and y = −x − 4. Where do they cross?",
+        "options": [{"text": "(−2, −2)"}, {"text": "(2, 10)"}, {"text": "(−2, 2)"}, {"text": "(0, 4)"}],
+        "answer": 0,
+        "hints": [
+          "The crossing point is on both lines. Which choices make y = 3x + 4 true?",
+          "Of those, which one also makes y = −x − 4 true?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "On a graph, y = x + 1 and y = −2x + 5 cross between grid lines. Which is the best estimate of the crossing point?",
+        "options": [{"text": "(2, 3)"}, {"text": "(1.3, 2.3)"}, {"text": "(1, 2)"}, {"text": "(3, 4)"}],
+        "answer": 1,
+        "hints": [
+          "Find y on each line when x is 1, and when x is 2. Which line is higher each time?",
+          "The lines swap places between x = 1 and x = 2, so the crossing has an x value between them."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps for solving y = (1/2)x + 1 and y = −x + 7 by graphing in order.",
+        "items": [
+          {"text": "Plot (0, 1), then go right 2 and up 1, and draw the first line."},
+          {"text": "Plot (0, 7), then go right 1 and down 1, and draw the second line."},
+          {"text": "Read the crossing point: (4, 3)."},
+          {"text": "Check: (1/2)(4) + 1 = 3 and −4 + 7 = 3."}
+        ],
+        "hints": [
+          "You need both lines drawn before you can see where they cross.",
+          "The check comes last, after you have read a point."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each system by where its lines cross: in the first quadrant, where x and y are both positive, or somewhere else.",
+        "bins": [{"text": "First quadrant"}, {"text": "Another quadrant"}],
+        "items": [
+          {"text": "y = x + 1 and y = −x + 5", "bin": 0},
+          {"text": "y = 2x and y = x + 3", "bin": 0},
+          {"text": "x + y = 7 and x − y = 1", "bin": 0},
+          {"text": "y = x − 4 and y = −x", "bin": 1},
+          {"text": "y = −x − 2 and y = x + 4", "bin": 1},
+          {"text": "y = 2x + 3 and y = −x", "bin": 1}
+        ],
+        "hints": [
+          "Sketch each pair of lines, or test small whole numbers, to find each crossing point.",
+          "A crossing such as (2, −2) or (−3, 1) has a negative number, so it is not in the first quadrant."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy graphed y = 2x − 3 and y = −x + 6 and read the crossing as (3, 4). How can you tell Teddy misread the graph?",
+        "options": [
+          {"text": "You can't tell without drawing a new graph."},
+          {"text": "(3, 4) is right because 3 + 4 = 7."},
+          {"text": "Check it: 2 × 3 − 3 is 3, not 4, so (3, 4) is not on the first line."}
+        ],
+        "answer": 2,
+        "hints": [
+          "A crossing point must make both equations true. Test (3, 4) in y = 2x − 3.",
+          "What is 2 times 3, minus 3? Does that match the y of Teddy's point?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You solved systems by graphing, read crossings in different quadrants and estimated one between grid lines.",
+        "offscreen": "Graph y = x + 2 and y = −x + 8 on graph paper with a ruler, read the crossing, and check it in both equations."
+      }
+    ]
+  }
+}

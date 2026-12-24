@@ -1,0 +1,231 @@
+{
+  "id": "k1-u06-l4",
+  "order": 4,
+  "title": "My First Letter",
+  "strand": "literacy",
+  "domain": "prewriting",
+  "week": 24,
+  "standards": [
+    "RF.K.1.d"
+  ],
+  "skills": [
+    "abc-letter-names-upper",
+    "print-own-name"
+  ],
+  "foundations": [
+    "P-LIT 6",
+    "P-PMP 3"
+  ],
+  "objective": "Builds the first letter of their name with playdough, sticks and their body, and finds it in print.",
+  "objectiveChild": "Your name starts with a special letter. Let's build it and find it!",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "blank letter mat with your child's first letter (to print)",
+    "your child's name card (to print)",
+    "playdough",
+    "6 to 8 craft sticks",
+    "2 envelopes or folded paper",
+    "a marker",
+    "a toy car",
+    "a cereal box or picture book",
+    "4 feeling faces",
+    "the Find My Letter page (to print)"
+  ],
+  "manipulatives": [
+    "playdough-mats",
+    "name-cards"
+  ],
+  "vocabulary": [
+    "letter",
+    "first",
+    "name",
+    "build",
+    "find"
+  ],
+  "review": [
+    "k1-u03-l2",
+    "k1-u01-l3"
+  ],
+  "prerequisites": [
+    "k1-u03-l2",
+    "k1-u01-l3"
+  ],
+  "checks": [
+    {
+      "id": "k1-u06-l4-check",
+      "prompt": "In a review session next week, show a book cover or box that has your child's letter. Say: Can you find your letter? What's its name? Then hand them playdough: Make your letter.",
+      "lookFor": "your child finds their letter in print and names it with no help. Any recognizable build, reversed or wobbly, is a bonus.",
+      "ifNotYet": "Not yet looks like: your child can't pick out their letter, or doesn't know its name yet. If not yet, build and name their letter on the mat for a few more days, and point it out on their name card. The skill is secure only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.",
+      "standards": [
+        "RF.K.1.d"
+      ]
+    }
+  ],
+  "printablePdfs": [
+    "printables/pdf/k1-u06-l4.pdf"
+  ],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "My Letter Mat",
+        "skill_ids": [
+          "abc-letter-names-upper"
+        ],
+        "instruction_for_parent": "Your child's first letter, very big, with a green start dot. They cover it with playdough snakes or sticks, then drive a toy car along it. No crayon.",
+        "layout": "mat",
+        "items": [
+          {
+            "letter": "first letter of {{name_letters}}",
+            "size": "full page height",
+            "start_dot": "green",
+            "pictures": [
+              "car"
+            ],
+            "task": "build with playdough or sticks, then drive"
+          }
+        ]
+      },
+      {
+        "title": "Find My Letter",
+        "skill_ids": [
+          "print-own-name",
+          "abc-letter-names-upper"
+        ],
+        "instruction_for_parent": "Each box has two letters. Ask: Which one is your letter? Your child puts a counter on it and says its name.",
+        "layout": "grid",
+        "items": [
+          {
+            "letters": [
+              "first letter of {{name_letters}}",
+              "a letter not in your child's name"
+            ],
+            "pictures": [
+              "bus"
+            ],
+            "task": "counter on your child's letter"
+          },
+          {
+            "letters": [
+              "a letter not in your child's name",
+              "first letter of {{name_letters}}"
+            ],
+            "pictures": [
+              "train"
+            ],
+            "task": "counter on your child's letter"
+          },
+          {
+            "letters": [
+              "first letter of {{name_letters}}",
+              "a letter not in your child's name"
+            ],
+            "pictures": [
+              "boat"
+            ],
+            "task": "counter on your child's letter"
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. Today: the first letter of their name. Draw it in the air together first.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "This is your letter. Watch the car drive it.",
+        "hints": [
+          "Let's watch again.",
+          "The car starts at the green dot.",
+          "Drive the car in the air with your finger."
+        ],
+        "praise": "The car drove your letter from the top.",
+        "parentCard": "Say the letter's name together.",
+        "show": {
+          "picture": "letter-first"
+        }
+      },
+      {
+        "type": "choose",
+        "say": "Tap your letter.",
+        "hints": [
+          "Hmm, let's look again.",
+          "Your letter starts your name.",
+          "This one is your letter. Tap it."
+        ],
+        "praise": "You found your letter.",
+        "parentCard": "Ask: What's your letter's name?",
+        "options": [
+          {
+            "picture": "letter-first"
+          },
+          {
+            "picture": "letter-other"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Tap your name.",
+        "hints": [
+          "Hmm, let's look again.",
+          "Look for your letter at the start.",
+          "This one starts with your letter. Tap it."
+        ],
+        "praise": "That's your name! It starts with your letter.",
+        "parentCard": "Point to your child's letter at the start of their name.",
+        "options": [
+          {
+            "text": "{{child_name}}"
+          },
+          {
+            "picture": "decoy-letter"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "type": "show",
+        "say": "What is your letter's name? Tell your grown-up.",
+        "hints": [
+          "Look at it again.",
+          "It starts your name.",
+          "Your grown-up will say it. Now you say it!"
+        ],
+        "praise": "You named your letter.",
+        "parentCard": "Thumbs-up when your child says its name.",
+        "show": {
+          "picture": "letter-first"
+        }
+      },
+      {
+        "type": "choose",
+        "say": "Your letter is on the box. Tap it.",
+        "hints": [
+          "Look at your name card. What is the first letter?",
+          "Which one looks just like it?",
+          "This one is your letter. Tap it!"
+        ],
+        "praise": "You found your letter on the box.",
+        "parentCard": "Ask: What is your letter's name?",
+        "options": [
+          {
+            "picture": "letter-other"
+          },
+          {
+            "picture": "letter-first"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's build your letter with playdough.",
+        "offscreen": "Build it and find it"
+      }
+    ]
+  }
+}

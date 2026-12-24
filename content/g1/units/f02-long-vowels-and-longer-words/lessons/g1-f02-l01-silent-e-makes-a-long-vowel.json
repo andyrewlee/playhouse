@@ -1,0 +1,135 @@
+{
+  "id": "g1-f02-l01",
+  "order": 1,
+  "title": "Silent e makes a long vowel",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.1.3.c"],
+  "objective": "Your child learns the final -e spelling for long vowels: when a word ends in a vowel, one consonant and an e, the e is silent and the first vowel says its name (cap and cape, kit and kite). Your child reads and spells these words and tells them apart from their short vowel partners.",
+  "objectiveChild": "I can read words with a silent e at the end, like cape and kite.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A baseball cap",
+    "A bath towel",
+    "2 sticky notes",
+    "16 index cards for word cards",
+    "1 index card with a big letter e on it",
+    "A tube of toothpaste",
+    "A tub of butter or yogurt",
+    "Paper",
+    "A pencil",
+    "A crayon"
+  ],
+  "vocabulary": [
+    {"word": "silent e", "meaning": "An e at the end of a word that makes no sound of its own. It makes the vowel before it say its name."},
+    {"word": "long vowel", "meaning": "A vowel sound that says its own letter name, like the a in cape."},
+    {"word": "short vowel", "meaning": "A vowel's other sound, like the a in cap."}
+  ],
+  "prerequisites": ["g1-f01-l02", "g1-f01-l06"],
+  "checks": [
+    {
+      "id": "g1-f02-l01-c1",
+      "prompt": "Write in a column: tub, tube, pin, pine, hop, hope. 'Read these words to me.'",
+      "lookFor": "Reads all six: short vowels in tub, pin and hop, long vowels in tube, pine and hope.",
+      "ifNotYet": "Play Silent e flip for a few days: write a short word, read it, then lay the e card at the end and read it again. Ask, 'What did the e do to the vowel?'",
+      "standards": ["RF.1.3.c"],
+      "milestone": "Secure: 6 of 6, or 5 of 6 with a quick self-correction."
+    },
+    {
+      "id": "g1-f02-l01-c2",
+      "prompt": "Say: 'Write the word bike. Now write the word rope.'",
+      "lookFor": "bike and rope, each with the silent e at the end.",
+      "ifNotYet": "Say the word, then ask, 'Do you hear the vowel's name? Then it needs a silent e at the end.' Spell two silent e words a day with letter cards before writing them.",
+      "standards": ["RF.1.3.c"],
+      "milestone": "Secure: spells both words with the silent e, without a hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-f02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Silent e makes a long vowel",
+        "instructions_parent": "Your child reads each word or sentence aloud, then you tick Done together. For 7 and 8, say the word (bike, then rope) and your child writes it. For 9 they write the new word in the box.",
+        "items": [
+          {"type": "oral", "text": "cap · cape", "big": true},
+          {"type": "oral", "text": "kit · kite", "big": true},
+          {"type": "oral", "text": "hop · hope", "big": true},
+          {"type": "oral", "text": "cub · cube", "big": true},
+          {"type": "oral", "text": "lake · five · home · mule", "big": true},
+          {"type": "oral", "text": "made · mad · ride · rid", "big": true},
+          {"type": "problem", "text": "Lin is making a list for a day at the park. Spell the word you hear.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Add one more thing to Lin's park list. Spell the word you hear.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Zane is making signs for the trees in the park. One sign says **pin**. Add a silent e to make the name of a tree, then read it.", "answer": "box"},
+          {"type": "oral", "text": "Read Zane's note: \"Can we take the kite to the lake?\""}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {"type": "show", "say": "Cap. Add an e to the end and you get cape. The e is silent. It makes the a say its name.", "show": [{"text": "cap"}, {"text": "cape"}]},
+      {
+        "type": "read-word",
+        "say": "Read the word. Then find its picture.",
+        "word": "cape",
+        "options": [{"picture": "cape"}, {"picture": "cap"}],
+        "answer": 0,
+        "hints": ["Look at the end of the word. Is there a silent e?", "A silent e makes the a say its name. Say the word with a long a."]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Then find its picture.",
+        "word": "kite",
+        "options": [{"picture": "kit"}, {"picture": "kite"}],
+        "answer": 1,
+        "hints": ["Is there an e at the end? What does it do to the i?", "The i says its name here. Which picture name has the name of i in it?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word says tube?",
+        "options": [{"text": "tub"}, {"text": "tube"}],
+        "answer": 1,
+        "hints": ["Tube has a long u. It says the name of u. What letter makes the u say its name?", "Look for the word with an e at the end."]
+      },
+      {
+        "type": "choose",
+        "say": "Pin. Add silent e. Which word do you get?",
+        "options": [{"text": "pin"}, {"text": "pen"}, {"text": "pine"}],
+        "answer": 2,
+        "hints": ["Silent e goes at the very end. Which word ends with an e?", "Read that word with a long i, the name of i."]
+      },
+      {
+        "type": "sort",
+        "say": "Read each word. Does it have a silent e and a long vowel, or a short vowel?",
+        "bins": [{"text": "Long vowel with silent e"}, {"text": "Short vowel"}],
+        "items": [
+          {"text": "hope", "bin": 0},
+          {"text": "hop", "bin": 1},
+          {"text": "cute", "bin": 0},
+          {"text": "cut", "bin": 1},
+          {"text": "made", "bin": 0},
+          {"text": "mad", "bin": 1}
+        ],
+        "hints": ["Look at the last letter first. Is it an e?", "If there is an e at the end, the vowel says its name. If not, it is short."]
+      },
+      {
+        "type": "build-word",
+        "say": "Spell bike. You hear the name of i, so it needs a silent e.",
+        "word": "bike",
+        "letters": ["b", "i", "k", "e", "a"],
+        "hints": ["Say bike slowly: /b/ /I/ /k/. Which letters make those sounds?", "Now the i needs to say its name. What goes at the very end?"]
+      },
+      {
+        "type": "read-word",
+        "say": "Read carefully. Then find its picture.",
+        "word": "rope",
+        "options": [{"picture": "rope"}, {"picture": "robe"}],
+        "answer": 0,
+        "hints": ["Both pictures have a long o. Look at the letter just before the e.", "That letter is p. Which picture name has /p/ before the end?"]
+      },
+      {"type": "done", "say": "You can read silent e words! Now let's play away from the screen.", "offscreen": "Silent e flip: write cap, pin, tub and hop on cards. Your child reads each one, lays the paper e at the end, and reads the new word."}
+    ]
+  }
+}

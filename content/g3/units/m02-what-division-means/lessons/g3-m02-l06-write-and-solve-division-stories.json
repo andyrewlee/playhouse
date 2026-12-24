@@ -1,0 +1,148 @@
+{
+  "id": "g3-m02-l06",
+  "order": 6,
+  "title": "Write and solve division stories",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.OA.A.2", "MP4"],
+  "objective": "Your child puts the unit together: they read a division story, decide whether it asks how many in each group or how many groups, solve it by thinking of the missing factor, and answer in a sentence. They also write their own division stories and check each answer with multiplication.",
+  "objectiveChild": "I can solve and write division stories and check my answers with multiplication.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "An index card with the picnic plan written on it",
+    "40 counters, such as buttons or dried beans",
+    "4 bowls or plates",
+    "15 index cards for division cards and the Answer Sentence Memory game",
+    "Colored pencils",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "division story", "meaning": "A story where a total is split into equal groups."},
+    {"word": "equation", "meaning": "A number sentence with an equal sign, like 36 ÷ 9 = 4."},
+    {"word": "answer sentence", "meaning": "A sentence that answers the story's question with the number and what it counts, like 'Each bag has 4 marbles.'"}
+  ],
+  "prerequisites": ["g3-m02-l05", "g3-m02-l03"],
+  "checks": [
+    {
+      "id": "g3-m02-l06-c1",
+      "prompt": "Say: '48 children ride in 8 vans, with the same number in each van. How many children are in each van? Write the division, the times fact you used and an answer sentence.'",
+      "lookFor": "48 ÷ 8 = 6, using 8 × 6 = 48, and a sentence like 'There are 6 children in each van.'",
+      "ifNotYet": "Act the story out with 48 counters and 8 'vans' (bowls), then write 8 × ? = 48 under it. Solve one story a day this way for a week, then try without counters.",
+      "standards": ["3.OA.A.2"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g3-m02-l06-c2",
+      "prompt": "Write 36 ÷ 4 = ?. Say: 'Write a story for this division, solve it and check it with multiplication.'",
+      "lookFor": "A story with 36 things in 4 equal groups or in groups of 4, the answer 9 named in a sentence, and the check 4 × 9 = 36.",
+      "ifNotYet": "Give a story starter ('36 ___ are shared by 4 ___.'), let your child finish it, then solve it together with counters. Write one story a day for a week.",
+      "standards": ["3.OA.A.2"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m02-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Write and solve division stories",
+        "instructions_parent": "Read each story aloud. For 1 to 6, your child writes the division, the times fact that checks it and an answer sentence. For 7 and 8 they write their own story, solve it and check it.",
+        "items": [
+          {"type": "problem", "text": "Kwame has 15 pencils to share equally among 3 tables at art club. How many pencils does each table get?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Aunt Lucía bakes 24 cupcakes for the bake sale and packs them in boxes of 6. How many boxes?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Arjun sets out 32 chairs in 4 equal rows for the school concert. How many chairs are in each row?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Tomás practices piano for 45 minutes, playing songs that each take 5 minutes. How many songs?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Ngozi deals 56 cards equally to 7 players. How many cards does each player get?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "72 water bottles for the soccer tournament go in crates of 9. How many crates?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a sharing story for 24 ÷ 3. Solve it and check it.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Write a grouping story for 54 ÷ 6. Solve it and check it.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Every division can tell a story. 27 ÷ 3 = 9: 27 cards shared by 3 friends is 9 cards each.",
+        "show": {"text": "27 ÷ 3 = 9"}
+      },
+      {
+        "type": "equation",
+        "say": "36 marbles are shared equally into 9 bags. How many marbles go in each bag?",
+        "a": 36,
+        "b": 9,
+        "op": "÷",
+        "options": [4, 5, 27],
+        "answer": 4,
+        "hints": [
+          "Think: 9 times what makes 36?",
+          "Count by 9s and count how many 9s you need to reach 36."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which story fits 40 ÷ 5 = 8?",
+        "options": [{"text": "40 pennies and 5 more make 45 pennies."}, {"text": "40 pennies, and 5 are lost, leaves 35."}, {"text": "40 pennies in stacks of 5 make 8 stacks."}],
+        "answer": 2,
+        "hints": [
+          "A division story splits a total into equal groups. Which story has equal groups?",
+          "Check the numbers: does 5 × 8 make 40?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "48 children ride in 8 vans, the same number in each van. How many children are in each van?",
+        "a": 48,
+        "b": 8,
+        "op": "÷",
+        "options": [5, 6, 7],
+        "answer": 6,
+        "hints": [
+          "Think: 8 times what makes 48?",
+          "8 × 5 is 40. Add one more 8. Is it 48 now?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Jay writes a story for 20 ÷ 4: 'I have 20 grapes and I eat 4.' What is wrong with it?",
+        "options": [{"text": "Eating 4 is taking away, not making equal groups."}, {"text": "Nothing. It fits 20 ÷ 4."}],
+        "answer": 0,
+        "hints": [
+          "Where are the equal groups in Jay's story?",
+          "What would 20 grapes and eating 4 leave? Is that a division?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "27 ÷ 9 = ? Find the missing factor: 9 × ? = 27.",
+        "a": 9,
+        "b": 3,
+        "op": "×",
+        "unknown": "b",
+        "options": [3, 4, 18],
+        "answer": 3,
+        "hints": [
+          "Count by 9s and keep track of how many 9s you say.",
+          "Stop when you say 27. How many 9s did you say?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ana has 63 stickers. She puts 9 stickers on every page. What number of pages does she fill?",
+        "options": [{"numeral": 6}, {"numeral": 7}, {"numeral": 8}],
+        "answer": 1,
+        "hints": [
+          "Think: 9 times what makes 63?",
+          "9 × 6 is 54. Is that enough to use all 63 stickers?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You solved division stories, wrote your own and checked them with multiplication.",
+        "offscreen": "Write a division story about something at home, like toys, books or snacks. Ask a grown-up to solve it, then check their answer by multiplying."
+      }
+    ]
+  }
+}

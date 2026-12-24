@@ -1,0 +1,170 @@
+{
+  "id": "g2-w02-l06",
+  "order": 6,
+  "title": "Shared research: a report from several sources",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.2.7", "W.2.8"],
+  "objective": "Your child takes part in a shared research and writing project with you. You start from a research question, recall what you know from your own experiences, gather information from three sources you provide and from a simple science test you observe together, take notes that say where each fact came from, and write one short report as a team.",
+  "objectiveChild": "I can answer a research question by remembering what I know and finding facts in sources, and write a report with a grown-up.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The three penguin sources in this lesson, copied or printed",
+    "A large sheet of paper for the notes chart",
+    "A large sheet of paper for the report",
+    "A marker and a pencil",
+    "2 zip-top sandwich bags",
+    "Vegetable shortening, about 1 cup",
+    "A bowl of ice water",
+    "A spoon",
+    "A towel",
+    "Crayons"
+  ],
+  "vocabulary": [
+    {"word": "research", "meaning": "Looking for facts to answer a question."},
+    {"word": "source", "meaning": "Where information comes from, such as a book, an article, a person or a test you watch."},
+    {"word": "notes", "meaning": "Short words you write down to remember facts."},
+    {"word": "observe", "meaning": "To watch and notice carefully, using your senses."},
+    {"word": "blubber", "meaning": "A thick layer of fat under the skin of some animals that helps keep them warm."},
+    {"word": "report", "meaning": "Writing that teaches facts about one topic."}
+  ],
+  "prerequisites": ["g2-w02-l05", "g2-w02-l03", "g2-r02-l07"],
+  "checks": [
+    {
+      "id": "g2-w02-l06-c1",
+      "prompt": "With the three sources nearby, ask: 'How do emperor penguins keep their egg warm? Which source told you?' Then ask: 'What happened to your two hands in the blubber glove test? What did that show?'",
+      "lookFor": "On the dad's feet, under a flap of warm skin, from the Penguin Fact Card, found by looking back at the sources. Then a true memory of the test (the bare hand got cold fast, the glove hand stayed warm) and what it showed: fat keeps the cold out.",
+      "ifNotYet": "Read the sources again one at a time and ask one question after each. Redo the glove test and say what you notice as it happens.",
+      "standards": ["W.2.8"],
+      "milestone": "Answers a question from provided sources and from an experience, and says where the answer came from."
+    },
+    {
+      "id": "g2-w02-l06-c2",
+      "prompt": "Say: 'Let's write our report together: How Penguins Stay Warm.' Use the notes chart. Ask your child for the introduction, the facts and the conclusion, and take turns writing.",
+      "lookFor": "Your child helps make a report with a title, an introduction, at least three facts in their own words from at least two sources, and a conclusion, and suggests which notes to use and in what order.",
+      "ifNotYet": "Write the report one part a day: introduction and one fact on day 1, two more facts and the conclusion on day 2. Point to a note and ask 'How could we say that in our own words?'",
+      "standards": ["W.2.7"],
+      "milestone": "Takes an active part in a shared research report from several sources."
+    },
+    {
+      "id": "g2-w02-l06-c3",
+      "prompt": "During the blubber glove test, say: 'Scientists write down what they observe. Tell me what to write for each hand.'",
+      "lookFor": "Observations recorded in the chart for each hand, such as 'Bare hand: cold right away, wanted to pull it out' and 'Glove hand: stayed warmer for a long time'.",
+      "ifNotYet": "Ask one sense question at a time: 'How does this hand feel right now? And this one?' and write each answer together.",
+      "standards": ["W.2.7"],
+      "milestone": "Helps record science observations in a shared chart."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-w02-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Shared research: a report from several sources",
+        "instructions_parent": "Keep the three sources printed here and your notes chart nearby. Your child writes short answers to items 1 to 5 and answers item 6 out loud. Write the report together on your own paper for item 7, then your child adds the conclusion and a huddle picture in the box.",
+        "items": [
+          {"type": "passage", "part": "Source 1: Penguins of the Ice (a page from a book)"},
+          {"type": "passage", "part": "Source 2: Feathers and Huddles (a page from another book)"},
+          {"type": "passage", "part": "Source 3: Penguin Fact Card"},
+          {"type": "problem", "text": "What was our research question?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Name three ways penguins stay warm.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Your friend Tariq wants to learn about penguin huddles. Which source should Tariq read?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What did we observe in the blubber glove test?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which fact on the Penguin Fact Card does not help answer our question?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Remember a time you were cold. How is it like a penguin huddle or a penguin's blubber?"},
+          {"type": "oral", "text": "Write the report together. Your grown-up writes the title and the introduction: \"How Penguins Stay Warm. Some penguins live in the coldest places on Earth. They have clever ways to stay warm.\" You say the first fact in your own words, and your grown-up writes it. Take turns for two more facts."},
+          {"type": "problem", "text": "Write or say the conclusion, and draw a picture of a penguin huddle for the report.", "answer": "space", "space": 2.6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Play after reading the penguin sources and doing the blubber glove test. Your child picks facts that answer the research question, chooses a useful source, sorts notes, connects a memory and puts a report in order.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Researchers start with a question, remember what they know, read sources, take notes and write together.",
+        "show": {"text": "How do penguins stay warm?"}
+      },
+      {
+        "type": "choose",
+        "say": "Our question is: How do penguins stay warm? Which fact answers it?",
+        "options": [{"text": "Penguins can't fly."}, {"text": "Penguins have a thick layer of fat called blubber."}, {"text": "Penguins are black and white."}],
+        "answer": 1,
+        "hints": [
+          "All three are true. Which one is about staying warm?",
+          "Think about the blubber glove test."
+        ],
+        "praise": "Yes. Blubber is one way penguins stay warm."
+      },
+      {
+        "type": "choose",
+        "say": "Which source would help answer our question about penguins?",
+        "options": [{"text": "A cookbook about pancakes"}, {"text": "A map of our town"}, {"text": "A book called Penguins of the Ice"}],
+        "answer": 2,
+        "hints": [
+          "A good source is about the topic of your question.",
+          "Which one is about penguins?"
+        ],
+        "praise": "Right. Pick sources about your topic."
+      },
+      {
+        "type": "sort",
+        "say": "Sort the notes. Does it help answer how penguins stay warm?",
+        "bins": [{"text": "Helps answer it"}, {"text": "Doesn't help"}],
+        "items": [
+          {"text": "Penguins huddle together in storms.", "bin": 0},
+          {"text": "Penguins eat fish.", "bin": 1},
+          {"text": "Oily feathers keep water out.", "bin": 0},
+          {"text": "Penguins waddle when they walk.", "bin": 1}
+        ],
+        "hints": [
+          "All of these are true. Which ones are about staying warm?",
+          "Eating and walking aren't about keeping warm."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You remember how you stay warm on a cold night. Which memory is most like penguins huddling?",
+        "options": [{"text": "Eating ice cream on a hot day"}, {"text": "Snuggling close to my family under a blanket"}, {"text": "Swimming at the pool in summer"}],
+        "answer": 1,
+        "hints": [
+          "Huddling means staying close together to share warmth.",
+          "Which memory is about being close to others to keep warm?"
+        ],
+        "praise": "Yes. Your own memory helps you understand the facts."
+      },
+      {
+        "type": "choose",
+        "say": "In the blubber glove test, the bare hand got cold fast. The hand in the fat glove stayed warm longer. What did we observe?",
+        "options": [{"text": "A layer of fat helps keep the cold out."}, {"text": "Ice water is warm."}, {"text": "Fat makes water colder."}],
+        "answer": 0,
+        "hints": [
+          "Which hand stayed warmer?",
+          "The glove was full of fat. What did the fat do?"
+        ],
+        "praise": "Right. That is what blubber does for a penguin."
+      },
+      {
+        "type": "order",
+        "say": "Put the parts of our report in order.",
+        "items": [
+          {"text": "Title: How Penguins Stay Warm"},
+          {"text": "Introduction: Some penguins live in very cold places."},
+          {"text": "Facts: blubber, tight feathers and huddles"},
+          {"text": "Conclusion: Penguins have clever ways to stay warm."}
+        ],
+        "hints": [
+          "What goes at the very top of a report?",
+          "The conclusion wraps it up. Where does it go?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did real research and wrote a report as a team!",
+        "offscreen": "Pick a new question with a grown-up and find the answer in two books."
+      }
+    ]
+  }
+}

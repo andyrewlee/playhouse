@@ -1,0 +1,477 @@
+{
+  "id": "g4-s04-l03",
+  "order": 3,
+  "title": "Where the Earth shakes",
+  "strand": "science",
+  "domain": "Science",
+  "standards": [
+    "4-ESS2-2"
+  ],
+  "objective": "Your child plots earthquakes, volcanoes and ocean trenches on a world map, describes the pattern they make, and uses it as evidence for where others are likely.",
+  "objectiveChild": "I can use a map to describe where earthquakes and volcanoes happen, and say where I'd expect more.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "A world map to mark, or tracing paper over an atlas page",
+    "An atlas or globe that shows mountains",
+    "Red, orange and blue colored pencils",
+    "A hard-boiled egg",
+    "Squared paper and a folder (for Hidden Edge)",
+    "A shoebox with a lid, clay, and a skewer marked in centimeters (for Ocean Floor in a Box)",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {
+      "word": "earthquake",
+      "meaning": "A shaking of the ground when rock deep down slips suddenly."
+    },
+    {
+      "word": "volcano",
+      "meaning": "An opening where melted rock, ash and gas come out of the Earth."
+    },
+    {
+      "word": "trench",
+      "meaning": "A long, deep, narrow valley in the ocean floor."
+    },
+    {
+      "word": "plate",
+      "meaning": "One of the giant slabs that make up Earth's hard outer shell."
+    },
+    {
+      "word": "Ring of Fire",
+      "meaning": "The line of earthquakes and volcanoes around the Pacific Ocean."
+    }
+  ],
+  "prerequisites": [
+    "g4-s04-l02"
+  ],
+  "checks": [
+    {
+      "id": "g4-s04-l03-c1",
+      "prompt": "Show your child the finished map, or any map of earthquakes. Say: 'Describe the pattern to someone on the phone who can't see it. Use at least three places.'",
+      "lookFor": "Says that most of the marks are in long lines, with many around the edge of the Pacific, and names three places on the lines. Uses 'most', not 'all'.",
+      "ifNotYet": "Plot five more places in one color and trace a finger along them. Give the start of the sentence: 'Most of them are...'",
+      "standards": [
+        "4-ESS2-2"
+      ],
+      "milestone": "Describes patterns in maps of mountains, trenches, volcanoes and earthquakes."
+    },
+    {
+      "id": "g4-s04-l03-c2",
+      "prompt": "Say: 'Two towns want to know their chances of an earthquake. One is on the coast of Chile and one is in the middle of Brazil. What would you tell them, and what's your evidence?'",
+      "lookFor": "The Chilean town should expect more, because it's on the line of past earthquakes, volcanoes and a trench, with the Andes beside it. The Brazilian town is far from the line, so earthquakes are less likely.",
+      "ifNotYet": "Find both places on the map and count the marks near each. Ask 'What's happened here before?'",
+      "standards": [
+        "4-ESS2-2"
+      ],
+      "milestone": "Describes patterns in maps of mountains, trenches, volcanoes and earthquakes."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g4-s04-l03.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Where the Earth shakes",
+        "instructions_parent": "Problems 3 to 5 use the map of a made-up planet. In 4, look for more than \"it's a mistake\". In 7, any two true examples are right.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "What is the Ring of Fire?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Name three kinds of things that are often found in the same long lines on a map of the Earth.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Look at the map of the planet Zorb. Describe the pattern that you see.",
+            "answer": "lines",
+            "lines": 2,
+            "visual": {
+              "kind": "figure",
+              "width": 5,
+              "height": 2.85,
+              "shapes": [
+                {
+                  "rect": [
+                    0.05,
+                    0.05,
+                    4.9,
+                    2.4
+                  ],
+                  "fill": "light"
+                },
+                {
+                  "circle": [
+                    0.9,
+                    0.3,
+                    0.05
+                  ],
+                  "fill": "#c0392b"
+                },
+                {
+                  "circle": [
+                    1.15,
+                    0.62,
+                    0.05
+                  ],
+                  "fill": "#c0392b"
+                },
+                {
+                  "circle": [
+                    0.95,
+                    1.0,
+                    0.05
+                  ],
+                  "fill": "#c0392b"
+                },
+                {
+                  "circle": [
+                    1.2,
+                    1.42,
+                    0.05
+                  ],
+                  "fill": "#c0392b"
+                },
+                {
+                  "circle": [
+                    1.0,
+                    1.8,
+                    0.05
+                  ],
+                  "fill": "#c0392b"
+                },
+                {
+                  "circle": [
+                    1.3,
+                    2.15,
+                    0.05
+                  ],
+                  "fill": "#c0392b"
+                },
+                {
+                  "circle": [
+                    1.45,
+                    0.85,
+                    0.05
+                  ],
+                  "fill": "#c0392b"
+                },
+                {
+                  "poly": [
+                    1.26,
+                    0.33,
+                    1.4400000000000002,
+                    0.33,
+                    1.35,
+                    0.5
+                  ],
+                  "fill": "#e67e22"
+                },
+                {
+                  "poly": [
+                    1.3599999999999999,
+                    1.13,
+                    1.54,
+                    1.13,
+                    1.45,
+                    1.3
+                  ],
+                  "fill": "#e67e22"
+                },
+                {
+                  "poly": [
+                    1.41,
+                    1.73,
+                    1.59,
+                    1.73,
+                    1.5,
+                    1.9000000000000001
+                  ],
+                  "fill": "#e67e22"
+                },
+                {
+                  "poly": [
+                    2.91,
+                    0.38,
+                    3.09,
+                    0.38,
+                    3.0,
+                    0.55
+                  ],
+                  "fill": "#e67e22"
+                },
+                {
+                  "rect": [
+                    0.68,
+                    1.33,
+                    0.14,
+                    0.14
+                  ],
+                  "fill": "#222222"
+                },
+                {
+                  "text": "City A",
+                  "at": [
+                    0.12,
+                    1.36
+                  ]
+                },
+                {
+                  "rect": [
+                    4.0,
+                    1.4,
+                    0.14,
+                    0.14
+                  ],
+                  "fill": "#222222"
+                },
+                {
+                  "text": "City B",
+                  "at": [
+                    4.22,
+                    1.43
+                  ]
+                },
+                {
+                  "circle": [
+                    0.2,
+                    2.65,
+                    0.05
+                  ],
+                  "fill": "#c0392b"
+                },
+                {
+                  "text": "earthquake",
+                  "at": [
+                    0.35,
+                    2.61
+                  ]
+                },
+                {
+                  "poly": [
+                    1.5,
+                    2.58,
+                    1.68,
+                    2.58,
+                    1.59,
+                    2.75
+                  ],
+                  "fill": "#e67e22"
+                },
+                {
+                  "text": "volcano",
+                  "at": [
+                    1.8,
+                    2.61
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "type": "problem",
+            "text": "One volcano on Zorb doesn't fit. What does that tell you about patterns like this one?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Which city should worry more about earthquakes, A or B? Use the map as evidence.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Why are there so many earthquakes along these lines, and so few in between?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Noor says, \"Volcanoes are found in hot countries.\" Give two places that show she's wrong.",
+            "answer": "lines",
+            "lines": 1
+          },
+          {
+            "type": "problem",
+            "text": "How did an earthquake map help to show that Marie Tharp was right?",
+            "answer": "lines",
+            "lines": 2
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Earthquakes leave a pattern on the map. Let's use it.",
+        "show": [
+          {
+            "text": "earthquakes"
+          },
+          {
+            "text": "volcanoes"
+          },
+          {
+            "text": "trenches"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "If you put a dot on a map for every big earthquake, what would you see?",
+        "options": [
+          {
+            "text": "Dots scattered evenly"
+          },
+          {
+            "text": "Dots only in hot places"
+          },
+          {
+            "text": "Dots mostly in long lines"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Think of the marks on your map. Could you join them up?",
+          "They went down the Americas, and past Japan and Indonesia."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Would you expect many earthquakes there, or few?",
+        "bins": [
+          {
+            "text": "Many"
+          },
+          {
+            "text": "Few"
+          }
+        ],
+        "items": [
+          {
+            "text": "Japan",
+            "bin": 0
+          },
+          {
+            "text": "the coast of Chile",
+            "bin": 0
+          },
+          {
+            "text": "the middle of Brazil",
+            "bin": 1
+          },
+          {
+            "text": "southern Alaska",
+            "bin": 0
+          },
+          {
+            "text": "the middle of Australia",
+            "bin": 1
+          }
+        ],
+        "hints": [
+          "Which places are on the edge of the Pacific Ocean?",
+          "The middle of a plate is quiet. The edges are busy."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which ocean has the Ring of Fire around it?",
+        "options": [
+          {
+            "text": "The Pacific"
+          },
+          {
+            "text": "The Atlantic"
+          },
+          {
+            "text": "The Arctic"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Which ocean had the most marks around its edge?",
+          "It lies between Japan and California."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why do most earthquakes happen along those lines?",
+        "options": [
+          {
+            "text": "The weather is hotter there"
+          },
+          {
+            "text": "The edges of Earth's plates meet there"
+          },
+          {
+            "text": "The sea is louder there"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Think of the cracked egg. Where did the pieces rub?",
+          "The giant slabs push, pull and scrape at their edges."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "How did Marie Tharp's discovery happen? Put it in order.",
+        "items": [
+          {
+            "text": "Ships measured the depth with echoes"
+          },
+          {
+            "text": "Tharp drew slices of the sea floor"
+          },
+          {
+            "text": "She noticed a valley in every slice"
+          },
+          {
+            "text": "An earthquake map matched the valley"
+          }
+        ],
+        "hints": [
+          "What did she need before she could draw anything?",
+          "Measure, draw, notice, then check it with other evidence."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Iceland has volcanoes, but it isn't on the Pacific. Why does it still fit a pattern?",
+        "options": [
+          {
+            "text": "It is a very cold island"
+          },
+          {
+            "text": "It is close to Alaska"
+          },
+          {
+            "text": "It is on a long chain of undersea mountains"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "What runs down the middle of the Atlantic Ocean?",
+          "Marie Tharp's mountains rise out of the water in one place."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You can find the busy edges of the Earth!",
+        "offscreen": "Look at a globe or map with someone. Trace the Ring of Fire with a finger, and tell them what happens there."
+      }
+    ]
+  }
+}

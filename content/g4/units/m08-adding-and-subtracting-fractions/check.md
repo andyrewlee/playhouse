@@ -1,0 +1,49 @@
+# Unit check: Adding and subtracting fractions
+
+## How to run the check
+
+Do the check after lesson 6, on a day when your child is rested. It takes about 30 minutes, one-on-one, and works well split over two days (items 1 to 6, then items 7 to 12).
+
+- Call it a game: "Let's see everything you can do with adding and subtracting fractions now."
+- Have on the table: paper, a pencil, colored pencils, a ruler and a few blank paper strips. Before you start, draw a strip split into sixths.
+- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping. Your child may draw a strip or a number line for any item.
+- Mark each item on the record sheet: **Got it** (right, without help, with a drawing or a reason), **Almost** (right with one hint, or right with no reason) or **Not yet**.
+- Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child worked each one out: whether they traded a whole, renamed as fractions or counted up tells you as much as the answer.
+- Play the items in the order below. It mixes the skills on purpose.
+- **Ready to move on:** 10 or more of 12 marked Got it, and no standard with two of its items marked Not yet. For any standard that is not there yet, use the "if not yet" game in that item for about a week, then check just that standard again on a new day.
+
+## The check
+
+1. **Join and separate (4.NF.B.3.a).** Show the sixths strip. "Use the strip to show 2/6 + 3/6 by joining pieces, and 5/6 - 4/6 by separating pieces. Why does the denominator stay 6?" **Answer:** 5/6 and 1/6; the pieces are all sixths, so only the number of pieces changes
+2. **Three ways (4.NF.B.3.b).** "Write 6/8 as a sum of eighths in three different ways." **Answer:** Any three, such as 1/8 + 5/8, 3/8 + 3/8, 2/8 + 2/8 + 2/8
+3. **Add mixed numbers (4.NF.B.3.c).** "4 2/5 + 1 4/5. Make sure the fraction part is less than 1." **Answer:** 5 6/5 = 6 1/5
+4. **A fence story (4.NF.B.3.d).** "Pia painted 3/8 of a fence on Saturday and 4/8 of the same fence on Sunday. How much has she painted? How much is left?" **Answer:** 7/8 painted; 1/8 left
+5. **Catch Teddy (4.NF.B.3.a).** "Teddy says 3/5 + 1/5 = 4/10. Is Teddy right? Prove it with a drawing." **Answer:** No; 3/5 + 1/5 = 4/5, and 4/10 is less than half
+6. **Wholes as fourths (4.NF.B.3.b).** "Break 2 3/4 into wholes and fourths, write each whole in fourths, and write it as one fraction." **Answer:** 4/4 + 4/4 + 3/4 = 11/4
+7. **Subtract with a trade (4.NF.B.3.c).** "5 1/6 - 2 4/6. Check it by adding." **Answer:** 4 7/6 - 2 4/6 = 2 3/6; 2 3/6 + 2 4/6 = 5 1/6
+8. **A trail story (4.NF.B.3.d).** "A trail is 4 miles long. Ty has hiked 2 5/8 miles. How much farther does Ty have to go?" **Answer:** 1 3/8 miles
+9. **Rename and add (4.NF.B.3.c).** "Rename 1 3/4 and 2 2/4 as fourths and add them. Write the answer as a mixed number." **Answer:** 7/4 + 10/4 = 17/4 = 4 1/4
+10. **A milk story (4.NF.B.3.d).** "A recipe needs 2 1/4 cups of milk. Gina has poured 3/4 cup. How much more does she need? Write an equation with a box." **Answer:** 3/4 + ? = 2 1/4, so 1 2/4 cups
+11. **Mixed: a tape story (4.NF.B.3.c, 4.NF.B.3.d).** "A roll of tape had 5 1/4 yards. Ali used 1 3/4 yards, then 2 2/4 yards. How much tape is left?" **Answer:** 1 yard (5 1/4 - 1 3/4 = 3 2/4; 3 2/4 - 2 2/4 = 1)
+12. **Mixed: join, then break apart (4.NF.B.3.a, 4.NF.B.3.b).** "Show with a strip why 3/8 + 4/8 = 7/8. Then break 7/8 into three parts a different way." **Answer:** Same-size eighths counted; any three-part sum in eighths, such as 1/8 + 2/8 + 4/8
+
+## Record sheet
+
+Date: ____________
+
+| Item | Standard | Answer | Got it, Almost or Not yet | Notes |
+| --- | --- | --- | --- | --- |
+| 1 | 4.NF.B.3.a | 5/6; 1/6 | | |
+| 2 | 4.NF.B.3.b | Three sums for 6/8 | | |
+| 3 | 4.NF.B.3.c | 6 1/5 | | |
+| 4 | 4.NF.B.3.d | 7/8; 1/8 | | |
+| 5 | 4.NF.B.3.a | No; 4/5 | | |
+| 6 | 4.NF.B.3.b | 11/4 | | |
+| 7 | 4.NF.B.3.c | 2 3/6 | | |
+| 8 | 4.NF.B.3.d | 1 3/8 miles | | |
+| 9 | 4.NF.B.3.c | 17/4 = 4 1/4 | | |
+| 10 | 4.NF.B.3.d | 1 2/4 cups | | |
+| 11 | 4.NF.B.3.c, 4.NF.B.3.d | 1 yard | | |
+| 12 | 4.NF.B.3.a, 4.NF.B.3.b | 7/8 in three parts | | |
+
+**Total Got it:** ______ of 12

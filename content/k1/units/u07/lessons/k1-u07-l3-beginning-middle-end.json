@@ -1,0 +1,142 @@
+{
+  "id": "k1-u07-l3",
+  "order": 3,
+  "title": "Beginning, Middle, End",
+  "strand": "literacy",
+  "domain": "comprehension",
+  "week": 27,
+  "standards": ["RL.K.2", "RL.K.3", "SL.K.2", "PK.CS"],
+  "skills": ["rc-retell", "rc-story-elements", "cs-debug-steps"],
+  "foundations": ["P-LIT 4", "P-LIT 5"],
+  "objective": "Tells 1 or 2 things that happened in a familiar story, or acts it out with props.",
+  "objectiveChild": "Tell me something that happened in the Little Red Hen story. Or let's act it out!",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "The Little Red Hen (any picture book version, or tell it from memory)",
+    "a toy hen or bird and 3 other toy animals",
+    "a teddy",
+    "sequence cards planting set (to print)",
+    "feelings faces (to print)",
+    "music and pose cards (to print)",
+    "crayons"
+  ],
+  "manipulatives": ["sequence-cards", "pose-cards", "feelings-faces"],
+  "vocabulary": ["story", "beginning", "end", "hen", "wheat", "help"],
+  "review": ["k1-u03-l3", "k1-u04-l3", "k1-u06-l3"],
+  "prerequisites": ["k1-u04-l3", "k1-u06-l3"],
+  "checks": [
+    {
+      "id": "k1-u07-l3-check",
+      "prompt": "Run it during play on a review day, after reading a story your child knows well. Put the book open, or 2 or 3 toys for the characters, in front of them. Say: \"Tell me something that happened in this story. Or show me with the toys.\"",
+      "lookFor": "your child tells 1 or 2 things that happened in their own words, or acts out a part with the toys, with no more than one prompt from you.",
+      "ifNotYet": "Not yet looks like: your child only names pictures or toys. Keep reading the book of the week and use the starter \"The hen...\" for another week. Check it again with a new book of the week in 7 days.",
+      "standards": ["RL.K.2", "RL.K.3", "SL.K.2", "PK.CS"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u07-l3.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "The Little Red Hen",
+        "skill_ids": ["rc-retell", "rc-story-elements"],
+        "instruction_for_parent": "Point to each picture left to right: beginning, middle, end. Your child picks one and tells you what happened. They can color them. No writing.",
+        "layout": "sequence",
+        "items": [
+          {"pictures": ["hen", "sprout"], "label": "Beginning", "task": "the hen plants the wheat"},
+          {"pictures": ["sprout"], "label": "Middle", "task": "the wheat grows tall"},
+          {"pictures": ["hen", "bread"], "label": "End", "task": "the hen eats her bread"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. Today they tell about The Little Red Hen. Read the book first.",
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Who is the story about?",
+        "hints": [
+          "Hmm, let's look again.",
+          "Who planted the wheat and baked bread?",
+          "The Little Red Hen! Tap the hen."
+        ],
+        "praise": "You found the hen. The story is about her.",
+        "parentCard": "Ask: What color is the hen?",
+        "options": [{"picture": "hen"}, {"picture": "cat"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "What did the hen bake?",
+        "hints": [
+          "Hmm, let's look again.",
+          "She made it from wheat. Bread or cake?",
+          "She baked bread! Tap the bread."
+        ],
+        "praise": "You remembered. The hen baked bread.",
+        "parentCard": "Ask: Who ate the bread?",
+        "options": [{"picture": "cake"}, {"picture": "bread"}],
+        "answer": 1
+      },
+      {
+        "type": "say-aloud",
+        "say": "Nobody helped. How does the hen feel?",
+        "hints": [
+          "Look at her face.",
+          "Is she happy, sad, mad or scared?",
+          "Maybe she feels mad. Can you show a mad face?"
+        ],
+        "praise": "You told how the hen feels.",
+        "parentCard": "Every feeling word counts. Tap thumbs-up when your child answers."
+      },
+      {
+        "type": "say-aloud",
+        "say": "Tell your grown-up one thing the hen did.",
+        "hints": [
+          "Look at the pictures.",
+          "Did she plant, or bake, or eat?",
+          "She baked bread. You say it too."
+        ],
+        "praise": "You told what happened in the story!",
+        "parentCard": "Tap thumbs-up when your child tells one thing in their words."
+      },
+      {
+        "type": "order",
+        "say": "Put the hen's story in order. First, next, last.",
+        "hints": [
+          "What did the hen do first, plant or bake?",
+          "After she planted the seed, what grew?",
+          "Seed, then sprout, then bread. Now you put them in order."
+        ],
+        "praise": "First seed, next sprout, last bread!",
+        "parentCard": "Ask: How do you know the bread comes last?",
+        "items": [{"picture": "seed"}, {"picture": "sprout"}, {"picture": "bread"}]
+      },
+      {
+        "type": "debug",
+        "say": "Plant, fire, grow. One step is silly. Which one?",
+        "hints": [
+          "What does a seed need to grow?",
+          "Would fire help a seed grow, or water?",
+          "Fire is silly. Tap it, and we fix it with water."
+        ],
+        "praise": "You found the silly step. Seeds need water, not fire!",
+        "parentCard": "Ask: Why was fire silly?",
+        "steps": [
+          {"picture": "seed", "name": "plant the seed"},
+          {"picture": "fire", "name": "make a fire"},
+          {"picture": "sprout", "name": "it grows"}
+        ],
+        "wrong": 1,
+        "fix": {"picture": "water", "name": "water it"}
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's act out the story with toys.",
+        "offscreen": "Act it out"
+      }
+    ]
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "id": "k2-u06-l04",
+  "order": 4,
+  "title": "Labels and Who Made the Book",
+  "strand": "literacy",
+  "domain": "writing",
+  "standards": ["W.K.2", "RI.K.6", "RL.K.6", "L.K.2.c"],
+  "skills": ["wr-invented-spelling", "wr-informative", "rc-author-illustrator"],
+  "foundations": ["ELOF P-LIT 6", "ELOF P-LIT 2", "CA PLF Writing 1.2", "CA PLF Reading 1.1"],
+  "objective": "I can draw a picture and label it with its first sound. I know the author writes the words and the illustrator draws the pictures.",
+  "objectiveChild": "I can draw a picture and label it with its first sound. I know the author writes the words and the illustrator draws the pictures.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "2 or 3 picture books from your shelf or the library (any books with the author's name on the cover)",
+    "the unit story 'Busy Day on Maple Street' (in the unit guide)",
+    "plain paper and crayons or markers",
+    "sticky notes or small paper squares and tape (Day 2)",
+    "the alphabet chart"
+  ],
+  "manipulatives": ["alphabet-chart", "letter-cards", "handwriting-paper"],
+  "vocabulary": [
+    "author",
+    "illustrator",
+    "cover",
+    "title",
+    "label",
+    "write",
+    "draw",
+    "first sound",
+    "words by",
+    "pictures by",
+    "kid writing"
+  ],
+  "review": ["k2-u05-l04", "k2-u03-l04", "k2-u02-l04", "k2-u01-l04"],
+  "checks": [
+    {
+      "id": "k2-u06-l04-check",
+      "prompt": "Over the week, ask your child to label 3 drawings. Then hold up a book and ask, \"Who wrote the words? Who drew the pictures?\"",
+      "lookFor": "writes a letter that matches a sound in the word for 3 labels (the first sound most often), and says \"the author writes the words, the illustrator draws the pictures\" (with the words or with gestures).",
+      "ifNotYet": "Almost: writes a matching letter when given a choice of 2 cards, or knows one of the two jobs.\nNot yet: writes letters that don't match sounds yet, or mixes up the jobs. Keep labeling during play and do Cover Detectives with every read-aloud.",
+      "standards": ["W.K.2", "RI.K.6", "RL.K.6", "L.K.2.c"],
+      "ifEasy": "Invite more sounds: \"You wrote v for van. Do you hear any other sounds? Vvv-aaa-nnn.\" Any extra letter that matches a sound is correct.",
+      "milestone": "Labels 3 drawings with a sensible first-sound letter (spelling by sound is correct here) and says that the author writes the words and the illustrator draws the pictures, on 3 different days, in 2 formats (helper drawing and Day 2 house labels or the app)."
+    }
+  ],
+  "printablePdfs": ["printables/u06/k2-u06-l04.pdf"],
+  "printableSpec": {
+    "page_title": "I Am an Author and an Illustrator",
+    "instructions_for_parent": "Read each line aloud. In the matching, say each picture's name slowly; your child draws a line to its first letter. In the drawing box your child draws a helper and writes a label: the first sound they hear (more letters are welcome). Any letter that matches a sound is correct; do not fix spelling.",
+    "sections": [
+      {
+        "type": "picture_match",
+        "prompt": "Say the word. Draw a line to its first letter.",
+        "left": ["van", "doctor", "firetruck", "mailbox"],
+        "right": ["letter:v", "letter:d", "letter:f", "letter:m"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "The illustrator draws the pictures. Circle what an illustrator uses.",
+        "pictures": ["crayon", "spoon", "paint", "shoe"],
+        "answer": ["crayon", "paint"]
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Draw a helper. Write a label: the first sound you hear.",
+        "lines": 1
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "story",
+        "say": "",
+        "pages": [
+          {"say": "This story is about a vet. A vet is an animal doctor.", "picture": "doctor"},
+          {"say": "A little dog has a sore foot. The vet wraps it gently.", "picture": "dog"},
+          {"say": "A cat has a cough. The vet listens to its heart.", "picture": "cat"},
+          {"say": "Woof! Meow! Thank you, vet!", "picture": "heart"}
+        ]
+      },
+      {
+        "type": "show",
+        "say": "The author wrote the words. The illustrator drew the pictures.",
+        "show": {"picture": "book"}
+      },
+      {
+        "type": "choose",
+        "say": "Tap what an illustrator draws with.",
+        "options": [{"picture": "crayon"}, {"picture": "spoon"}],
+        "answer": 0
+      },
+      {
+        "type": "show",
+        "say": "A label tells what something is. Van starts with vvv. Label it v!",
+        "phoneme": "v",
+        "show": {"picture": "van"}
+      },
+      {
+        "type": "choose",
+        "say": "Doctor starts with d. Tap the label letter.",
+        "phoneme": "d",
+        "options": [{"letter": "t"}, {"letter": "d"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Mailbox starts with mmm. Tap the label letter.",
+        "phoneme": "m",
+        "options": [{"letter": "m"}, {"letter": "w"}, {"letter": "s"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Tap the picture that starts with fff.",
+        "phoneme": "f",
+        "options": [{"picture": "school"}, {"picture": "firetruck"}, {"picture": "cake"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Teacher starts with t. Tap the label letter.",
+        "phoneme": "t",
+        "options": [{"letter": "b"}, {"letter": "p"}, {"letter": "t"}],
+        "answer": 2
+      },
+      {
+        "type": "show",
+        "say": "Now grab a crayon. Draw a helper and write its label!",
+        "show": {"picture": "crayon"}
+      },
+      {"type": "done", "say": "You are an author and an illustrator!"}
+    ]
+  }
+}

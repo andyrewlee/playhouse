@@ -1,0 +1,170 @@
+{
+  "id": "g8-r02-l08",
+  "order": 8,
+  "title": "Reading the hardest texts on your own, and a writing life",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.8.10", "RI.8.10", "W.8.10"],
+  "objective": "Your child reads a play scene and a personal essay at the high end of the grades 6 to 8 range with no help, running a solo routine themselves: questions before reading, marks and gists during, then a self-check and a claim with a quote about what lies under the surface. They learn what puts a text at the top of the range, plan a year of reading across stories, plays, poems and literary nonfiction, and keep a log that proves independent understanding. They plan a writing life of on-demand pieces across subjects and an extended piece built over weeks with research, reflection and revision for a real reader.",
+  "objectiveChild": "I can read the hardest middle school stories, plays, poems and essays on my own, check my own understanding, make claims about what lies under the surface, and keep up both on-demand and extended writing.",
+  "durationMin": 42,
+  "sessions": 2,
+  "materials": [
+    "The texts Closing Time and The Year I Stopped Asking in this lesson, printed or copied",
+    "An index card for the solo reading routine",
+    "A reading log sheet",
+    "A notebook for writing",
+    "A four-week calendar page",
+    "A timer",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "independently", "meaning": "On your own, with no one asking the questions or explaining the hard parts."},
+    {"word": "proficiently", "meaning": "Well enough to explain, analyze and support claims about a text, not just retell it."},
+    {"word": "subtext", "meaning": "What a character means or feels but does not say."},
+    {"word": "dramatic irony", "meaning": "When the audience knows something a character does not."},
+    {"word": "on-demand writing", "meaning": "Writing done in one sitting in response to a prompt, often timed."},
+    {"word": "literary nonfiction", "meaning": "True writing that uses the tools of stories, such as memoirs, biographies, personal essays and speeches."}
+  ],
+  "prerequisites": ["g8-r02-l07", "g8-r01-l06"],
+  "checks": [
+    {
+      "id": "g8-r02-l08-c1",
+      "prompt": "Your child chooses a novel, play or poetry collection from the top of the grades 6 to 8 range that they haven't read, reads a chapter, scene or several poems with the solo routine and no help, then gives you a gist and a claim about what lies under the surface, with a quote.",
+      "lookFor": "No help asked for; an accurate gist; a claim about subtext, irony, symbol or theme rather than a retelling; and an exact quote that supports it.",
+      "ifNotYet": "Have your child write the before-reading questions and the gists for one more week while you check only the claim. Then try a new text with no checks until the end.",
+      "standards": ["RL.8.10"],
+      "milestone": "Reads literature at the high end of the grades 6 to 8 range independently and proficiently."
+    },
+    {
+      "id": "g8-r02-l08-c2",
+      "prompt": "Your child reads a memoir chapter, personal essay or speech alone, then explains its central idea and how the author develops it, with two quotes.",
+      "lookFor": "An accurate central idea, an explanation of how it develops through the text, and two exact quotes, all without help.",
+      "ifNotYet": "Have your child write a five-word gist at each paragraph break, then build the central idea from the gists.",
+      "standards": ["RI.8.10"],
+      "milestone": "Reads literary nonfiction at the high end of the grades 6 to 8 range independently and proficiently."
+    },
+    {
+      "id": "g8-r02-l08-c3",
+      "prompt": "Ask: 'Show me your writing from the last four weeks. Which pieces were on demand, in which subjects? Where is your extended piece: what did you do in research, reflection and revision? Who is it for, and what should they think when they finish?'",
+      "lookFor": "On-demand pieces across at least three subjects, an extended piece with named sources, a reflection, a revision plan carried out after feedback, and a real reader and purpose.",
+      "ifNotYet": "Break the extended piece into cards with done-when tests and put each on the calendar; check one card a week together.",
+      "standards": ["W.8.10"],
+      "milestone": "Writes routinely over extended and short time frames for a range of discipline-specific tasks, purposes and audiences."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-r02-l08.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Reading the hardest texts on your own, and a writing life",
+        "instructions_parent": "Your child rereads both texts alone with the solo routine card, then answers on the lines without help. Quotes must be word for word.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Write the two questions you set before reading Closing Time. Answer each with a quote.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "What does the audience know that June doesn't? Quote two stage directions as evidence.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Explain the line \"Knowing when a thing can't be fixed, and having the decency to say so.\" What is Oskar really talking about?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Why does June set the clocks to the same time at the end? Make a claim and support it.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "In The Year I Stopped Asking, what three things did the narrator do instead of asking for help?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What does the narrator mean by \"I had gotten longer\"?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Explain the comparison \"difficulty is not a wall. It is more like weather.\" What is the essay's central idea?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Name two features that put Closing Time at the top of the grades 6 to 8 range, with an example of each.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Sort these into on demand (one sitting or a day or two) and extended (weeks, with research, reflection and revision): a timed response to a history document; a feature article on saving the train station, with interviews and sources; a lab conclusion; a personal essay revised after two rounds of feedback.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Plan your extended piece: reader, purpose, two research steps, one reflection question and the date of your revision session.", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Closing Time and The Year I Stopped Asking before this game. Your child catches a fluent but wrong summary, finds the dramatic irony, explains the essay's central idea, chooses a self-check that needs no helper and sorts writing by its time frame.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Reading the hardest texts on your own means asking your own questions, marking what confuses you, and checking your own understanding, because no one else will.",
+        "show": {"text": "Before: ask. During: mark and gist. After: check and claim."}
+      },
+      {
+        "type": "choose",
+        "say": "A reader reads the essay's first paragraph smoothly, then says the narrator loved the book right away. What went wrong?",
+        "options": [
+          {"text": "Nothing. Smooth reading means good understanding."},
+          {"text": "The reader said the words but missed the meaning: by page twelve, the narrator was drowning."},
+          {"text": "The reader read too slowly."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Can someone say every word right and still not understand?",
+          "Find what the narrator says happened by page twelve."
+        ],
+        "praise": "Yes. Fluent isn't the same as understood, so an independent reader checks."
+      },
+      {
+        "type": "choose",
+        "say": "In Closing Time, what does the audience know that June doesn't?",
+        "options": [
+          {"text": "Mr. Patel is selling the building."},
+          {"text": "Mrs. Ruiz's watch is broken again."},
+          {"text": "Oskar is losing his eyesight."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Read only the stage directions. What does Oskar do with the tiny screw?",
+          "What happens when he reaches for his coat, and who sees it?"
+        ],
+        "praise": "Right. That's dramatic irony, and it changes every line Oskar says."
+      },
+      {
+        "type": "choose",
+        "say": "What is the central idea of The Year I Stopped Asking?",
+        "options": [
+          {"text": "Working through hard texts on your own builds the ability to read them."},
+          {"text": "Old books are better than new ones."},
+          {"text": "You should always ask a teacher for help."}
+        ],
+        "answer": 0,
+        "hints": [
+          "What changed for the narrator past page one hundred, and why?",
+          "Read the last two sentences. What is difficulty compared to?"
+        ],
+        "praise": "Yes. The weather comparison sums it up: you learn to walk through it."
+      },
+      {
+        "type": "choose",
+        "say": "You finish a hard chapter alone. Which self-check needs no helper?",
+        "options": [
+          {"text": "Answer the questions you wrote before reading, and write a claim with a quote."},
+          {"text": "Wait for someone to quiz you."},
+          {"text": "Count how many pages you read."}
+        ],
+        "answer": 0,
+        "hints": [
+          "An independent reader is their own question asker.",
+          "Which choice uses the questions from the before step of the routine?"
+        ],
+        "praise": "Right. Your own questions and a supported claim show you understood."
+      },
+      {
+        "type": "sort",
+        "say": "Is each writing job on demand or extended?",
+        "bins": [{"text": "On demand: one sitting or a day or two"}, {"text": "Extended: weeks, with research and revision"}],
+        "items": [
+          {"text": "A timed response to a history document", "bin": 0},
+          {"text": "A lab conclusion", "bin": 0},
+          {"text": "A feature article on saving the train station, with interviews and sources", "bin": 1},
+          {"text": "A personal essay revised after two rounds of feedback", "bin": 1}
+        ],
+        "hints": [
+          "Does the job need interviews, sources or several rounds of feedback?",
+          "Timed and lab pieces are written in one go. What about the other two?"
+        ],
+        "praise": "Good sorting. High school asks for both, often in the same week."
+      },
+      {
+        "type": "done",
+        "say": "You read the hardest texts on your own and planned your writing life!",
+        "offscreen": "Pick a text from the top of the range for this week. Write your two questions on the first page before you start."
+      }
+    ]
+  }
+}

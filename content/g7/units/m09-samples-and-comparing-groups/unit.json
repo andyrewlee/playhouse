@@ -1,0 +1,126 @@
+{
+  "id": "g7-m09",
+  "number": 9,
+  "title": "Samples and comparing groups",
+  "theme": "Learn about a population from a sample: tell representative samples from biased ones, choose random samples with dice, slips and random digits, estimate percents, counts, means and totals from a random sample, see how much estimates vary from sample to sample and why bigger samples vary less, measure the gap between two groups in MADs to judge their overlap, and use random samples to compare two populations with a careful, honest conclusion.",
+  "lessons": ["g7-m09-l01", "g7-m09-l02", "g7-m09-l03", "g7-m09-l04", "g7-m09-l05", "g7-m09-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g7-m09-check-01",
+      "prompt": "Say: 'A city wants to know how its 50,000 adults feel about a new bus route. It posts a survey on the bus company's website, and 2,000 people answer. Name the population and the sample. Is the sample likely to represent the population? Would 5,000 answers fix it?'",
+      "lookFor": "The population is the city's 50,000 adults; the sample is the 2,000 people who answered. It is likely biased: people chose to answer (voluntary response), and visitors to the bus company's website are more likely to ride buses and to have strong opinions. 5,000 answers chosen the same way would still be biased; size doesn't fix who is left out.",
+      "ifNotYet": "Revisit g7-m09-l01. Label P and S on the problem first, then ask 'Who is more likely to answer this survey than the average adult?' Name the population, the sample and one possible bias for one survey a day for a week, then ask again.",
+      "standards": ["7.SP.A.1"],
+      "lessons": ["g7-m09-l01"]
+    },
+    {
+      "id": "g7-m09-check-02",
+      "prompt": "Say: 'In a random sample of 40 of a school's 640 students, 6 are left-handed. Estimate how many of the 640 students are left-handed. Show two ways.'",
+      "lookFor": "About 96. Way 1: 6 ÷ 40 = 15%, and 15% of 640 is 96. Way 2: 640 ÷ 40 = 16, so each sampled student stands for 16, and 6 × 16 = 96. Your child says \"about 96\".",
+      "ifNotYet": "Revisit g7-m09-l03. Draw 40 boxes, shade 6, and ask 'If the school looked like this, what fraction would be left-handed?' Do one percent-to-count estimate a day for a week, then ask again.",
+      "standards": ["7.SP.A.2", "MP4"],
+      "lessons": ["g7-m09-l03"]
+    },
+    {
+      "id": "g7-m09-check-03",
+      "prompt": "Write Kind A: 4, 5, 6, 6, 7, 8 and Kind B: 8, 9, 10, 10, 11, 12 (days for seeds to sprout). Say: 'Find each mean and MAD. How many MADs apart are the means? How much do the two kinds overlap?'",
+      "lookFor": "Kind A: mean 36 ÷ 6 = 6 days, distances 2, 1, 0, 0, 1, 2, MAD 1 day. Kind B: mean 60 ÷ 6 = 10 days, MAD 1 day. The gap is 4 days, which is 4 MADs, so the kinds barely overlap (they only touch at 8 days): Kind A sprouts clearly faster.",
+      "ifNotYet": "Revisit g7-m09-l05. Plot both kinds on one number line in two colors, put a pencil at each mean and lay 1-day strips between them. Compare one pair of small data sets a day for a week, then ask again.",
+      "standards": ["7.SP.B.3", "MP2"],
+      "lessons": ["g7-m09-l05"]
+    },
+    {
+      "id": "g7-m09-check-04",
+      "prompt": "Say: 'A random sample of 20 adults in City R walked a mean of 6,000 steps a day, with a MAD of 1,500 steps. A random sample of 20 adults in City S walked a mean of 9,000 steps, with a MAD of 1,500. What can you say about the adults of the two cities?'",
+      "lookFor": "The means are 3,000 steps apart, which is 2 MADs, a noticeable difference. Adults in City S probably tend to walk more than adults in City R, though some City R adults walk more than some City S adults. A careful sentence says \"tend to\" and is about the cities, not just the samples.",
+      "ifNotYet": "Revisit g7-m09-l06. Use the sentence frame from that lesson and the step 'gap ÷ MAD' before writing. Compare two summaries and write one careful sentence a day for a week, then ask again.",
+      "standards": ["7.SP.B.4"],
+      "lessons": ["g7-m09-l06"]
+    },
+    {
+      "id": "g7-m09-check-05",
+      "prompt": "Write 7877 8932 8792 1742 1809. Say: 'A club's 50 members are numbered 01 to 50. Read these random digits two at a time to pick a random sample of 4 members. Which members are picked?'",
+      "lookFor": "Members 32, 17, 42 and 18. The pairs 78, 77, 89, 87 and 92 are skipped because no member has those numbers.",
+      "ifNotYet": "Revisit g7-m09-l02. Draw a slash after every two digits and cross out pairs above 50 before choosing. Pick one small sample from a row of random digits a day for a week, then ask again.",
+      "standards": ["7.SP.A.1", "MP5"],
+      "lessons": ["g7-m09-l02"]
+    },
+    {
+      "id": "g7-m09-check-06",
+      "prompt": "Say: 'Ten random samples of 25 voters and ten random samples of 100 voters each gave the percent who support a new park. One set of percents runs from 38% to 62%, and the other from 45% to 55%. Which set came from the samples of 100? Then one more sample of 25 says 60%. Should the city believe that 60% of voters support the park?'",
+      "lookFor": "The 45% to 55% set came from the samples of 100, because bigger samples vary less. No: samples of 25 can easily land anywhere from about 38% to 62%, and they pile up near 50%, so one sample saying 60% doesn't show that 60% of all voters support it.",
+      "ifNotYet": "Revisit g7-m09-l04. Do the bean bag draws with samples of 10 and 20 again and compare the two dot plots. Ask 'How much does one person change the percent in a sample of 25? Of 100?' Then ask again.",
+      "standards": ["7.SP.A.2", "MP8"],
+      "lessons": ["g7-m09-l04"]
+    },
+    {
+      "id": "g7-m09-check-07",
+      "prompt": "Say: 'Two groups have mean heights of 150 cm and 160 cm. If both MADs are 10 cm, how many MADs apart are the means, and how much do they overlap? What if both MADs are 2.5 cm instead?'",
+      "lookFor": "With MADs of 10 cm, the gap is 1 MAD, so the groups overlap a lot. With MADs of 2.5 cm, the same 10 cm gap is 4 MADs, so they barely overlap. The same gap means more when the data vary less.",
+      "ifNotYet": "Revisit g7-m09-l05. Sketch both situations as two hills on number lines, wide hills and narrow hills, with centers 10 apart. Ask 'In which picture do the hills mix?' Then ask again.",
+      "standards": ["7.SP.B.3", "MP2"],
+      "lessons": ["g7-m09-l05"]
+    },
+    {
+      "id": "g7-m09-check-08",
+      "prompt": "Write Station 1: 2, 3, 3, 3, 4, 4, 4, 5, 5, 6, 12 and Station 2: 3, 4, 4, 5, 5, 6, 6, 6, 7, 7, 8 (minutes, random samples of song lengths from two radio stations). Say: 'Which measures fit? Compare the song lengths on the two stations.'",
+      "lookFor": "Station 1 has an outlier (12), so use medians and IQRs. Station 1: median 4, Q1 3, Q3 5, IQR 2. Station 2: median 6, Q1 4, Q3 7, IQR 3. The medians are 2 minutes apart, about 1 IQR. Songs on Station 2 tend to be longer, but the lengths overlap a lot: both stations play many songs from 3 to 6 minutes long.",
+      "ifNotYet": "Revisit g7-m09-l06. Draw both box plots on one number line first and point to the overlap. Compare one pair of samples with medians and IQRs a day for a week, then ask again.",
+      "standards": ["7.SP.B.4", "MP3"],
+      "lessons": ["g7-m09-l06"]
+    },
+    {
+      "id": "g7-m09-check-09",
+      "prompt": "Say: 'Tell me, step by step, how you would choose a random sample of 20 of the 300 trees in an orchard. Then tell me why walking down one row and picking the first 20 trees is not a good way.'",
+      "lookFor": "Make a list or map of all 300 trees and number them 001 to 300; use a random tool (slips in a bag, a random number generator, or random digits read three at a time); skip repeats and numbers over 300; stop at 20 trees. One row isn't random: trees in one row may share the same soil, water or sunlight, so they may not look like the whole orchard.",
+      "ifNotYet": "Revisit g7-m09-l02. Lay out the five step cards from that lesson and have your child put them in order, then retell the steps for a new population each day for a week. Then ask again.",
+      "standards": ["7.SP.A.1"],
+      "lessons": ["g7-m09-l02"]
+    },
+    {
+      "id": "g7-m09-check-10",
+      "prompt": "Say: 'A store has 80 bags of rice. A random sample of 5 bags weighs 4.9, 5.1, 5.0, 4.8 and 5.2 pounds. Estimate the mean weight of all 80 bags and their total weight.'",
+      "lookFor": "The sample mean is 25 ÷ 5 = 5 pounds, so the mean weight of all 80 bags is about 5 pounds, and their total weight is about 5 × 80 = 400 pounds.",
+      "ifNotYet": "Revisit g7-m09-l03. Ask 'If every bag weighed about the same as a typical sampled bag, what would 80 of them weigh?' Do one mean-to-total estimate a day for a week, then ask again.",
+      "standards": ["7.SP.A.2"],
+      "lessons": ["g7-m09-l03"]
+    },
+    {
+      "id": "g7-m09-check-11",
+      "prompt": "Write Team A: 30, 31, 32, 32, 33, 34 and Team B: 31, 32, 33, 33, 34, 35 (seconds to swim 50 meters). Say: 'Find each mean and MAD and the gap in MADs. Is one team clearly faster?'",
+      "lookFor": "Team A: mean 192 ÷ 6 = 32 seconds, MAD 6 ÷ 6 = 1 second. Team B: mean 198 ÷ 6 = 33 seconds, MAD 1 second. The gap is 1 second, which is 1 MAD, so the teams overlap a lot (from 31 to 34 seconds). Team A is a little faster on average, but not clearly faster.",
+      "ifNotYet": "Revisit g7-m09-l05. Make a two-color dot plot of both teams and ask 'Could you tell which team a swimmer is on from their time?' Then ask again.",
+      "standards": ["7.SP.B.3"],
+      "lessons": ["g7-m09-l05"]
+    },
+    {
+      "id": "g7-m09-check-12",
+      "prompt": "Say: 'Five pairs of random samples of 10 batteries were taken from two brands. Brand X's sample mean was higher in 3 pairs and Brand Y's in 2, and in every pair the two means were less than half a MAD apart. Your friend says Brand X lasts longer. What would you tell your friend?'",
+      "lookFor": "The samples don't show a difference. The gaps are small compared with the spread, and the samples don't agree about which brand is higher, so the difference could easily be chance in which batteries were picked.",
+      "ifNotYet": "Revisit g7-m09-l06 and play Same Bag Twice from that lesson. Ask 'How big a difference showed up between two samples of the same bag?' Then ask again.",
+      "standards": ["7.SP.B.4", "MP3"],
+      "lessons": ["g7-m09-l06"]
+    },
+    {
+      "id": "g7-m09-check-m1",
+      "prompt": "Say: 'A school of 480 students is deciding whether to have pizza on Fridays. Sam asked the 30 students in the cafeteria line on a pizza day, and 21 said yes. Mai drew 30 names at random from the full list of students, and 12 said yes. Which sample should the school use? Estimate how many of the 480 students want pizza Fridays, and convince me why the other sample would mislead.'",
+      "lookFor": "Mai's random sample. 12 ÷ 30 = 40%, and 40% of 480 is 192 (or 480 ÷ 30 = 16, and 12 × 16 = 192), so about 192 students. Sam's sample is biased: students in the pizza line like pizza more than most, so using it (21 × 16 = 336) would overestimate. Does your child judge the samples before doing the arithmetic?",
+      "ifNotYet": "Revisit g7-m09-l01 and g7-m09-l03. For a week, give one estimate problem a day and have your child first answer 'Was this sample random? Who might be over- or under-counted?' and only then compute. Then try the item again.",
+      "standards": ["7.SP.A.1", "7.SP.A.2"],
+      "lessons": ["g7-m09-l01", "g7-m09-l03"]
+    },
+    {
+      "id": "g7-m09-check-m2",
+      "prompt": "Write Seventh graders: 10, 12, 13, 15, 15, 17, 18, 20 and Adults: 14, 17, 19, 20, 20, 21, 23, 26 (minutes to finish the same puzzle, random samples). Say: 'Find each mean and MAD and the gap in MADs. What can you say about seventh graders and adults in general? What would make you more confident?'",
+      "lookFor": "Seventh graders: mean 120 ÷ 8 = 15 minutes, distances 5, 3, 2, 0, 0, 2, 3, 5, MAD 20 ÷ 8 = 2.5 minutes. Adults: mean 160 ÷ 8 = 20 minutes, distances 6, 3, 1, 0, 0, 1, 3, 6, MAD 2.5 minutes. The gap is 5 minutes, which is 2 MADs: a noticeable difference with some overlap (14 to 20 minutes). Seventh graders tend to finish this puzzle faster than adults. More or bigger random samples that show the same gap would make the conclusion stronger. Does your child connect the gap in MADs to a careful claim about the populations?",
+      "ifNotYet": "Revisit g7-m09-l05 and g7-m09-l06. For a week, compare one pair of small samples a day: first the gap in MADs, then one careful sentence with \"tend to\". Then try the item again.",
+      "standards": ["7.SP.B.3", "7.SP.B.4"],
+      "lessons": ["g7-m09-l05", "g7-m09-l06"]
+    }
+  ]
+}

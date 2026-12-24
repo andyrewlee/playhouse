@@ -1,0 +1,151 @@
+{
+  "id": "k1-u06-l1",
+  "order": 1,
+  "title": "Clap 3 Syllables",
+  "strand": "literacy",
+  "domain": "phonological",
+  "week": 21,
+  "standards": ["RF.K.2.b"],
+  "skills": ["pa-syllable-count"],
+  "foundations": ["P-LIT 1"],
+  "objective": "Claps 2-syllable words and tries 3-syllable words with you.",
+  "objectiveChild": "Words have beats. Rock-et has two. Let's clap them like a train: choo-choo!",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "syllable cards (to print)",
+    "4 feeling faces",
+    "a toy train or car",
+    "a small basket",
+    "counters (to print)",
+    "the Clap the Things That Go page (to print)"
+  ],
+  "manipulatives": ["syllable-cards", "counters"],
+  "vocabulary": ["clap", "beat", "rocket", "butterfly"],
+  "review": ["k1-u03-l1"],
+  "prerequisites": ["k1-u02-l3", "k1-u03-l1"],
+  "checks": [
+    {
+      "id": "k1-u06-l1-check",
+      "prompt": "In a review session next week, hold up 4 cards in mixed order: 2 one-beat, 2 two-beat. Say each word once and ask your child to clap it.",
+      "lookFor": "your child claps the right number for both 2-beat words and at least one 1-beat word, with no help.",
+      "ifNotYet": "Not yet looks like: your child claps the same number for every word, or only claps along with you. If not yet, play the Word Train with their name and 2-beat words for a few days. The skill is secure only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.",
+      "standards": ["RF.K.2.b"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u06-l1.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Clap the Things That Go",
+        "skill_ids": ["pa-syllable-count"],
+        "instruction_for_parent": "Say each word slowly. Your child claps it, then puts one counter on a dot for each clap. No writing.",
+        "layout": "grid",
+        "items": [
+          {"pictures": ["car"], "dots": 1, "task": "clap car, one counter per clap"},
+          {"pictures": ["rocket"], "dots": 2, "task": "clap rock-et, one counter per clap"},
+          {"pictures": ["monkey"], "dots": 2, "task": "clap mon-key, one counter per clap"},
+          {"pictures": ["butterfly"], "dots": 3, "task": "clap but-ter-fly together"}
+        ]
+      },
+      {
+        "title": "One Clap or Two Claps?",
+        "skill_ids": ["pa-syllable-count"],
+        "instruction_for_parent": "Say the word. Your child claps it and puts the card on the 1-clap side or the 2-clap side.",
+        "layout": "mat",
+        "items": [
+          {"pictures": ["bus"], "group": "1 clap", "task": "clap and sort"},
+          {"pictures": ["boat"], "group": "1 clap", "task": "clap and sort"},
+          {"pictures": ["tiger"], "group": "2 claps", "task": "clap and sort"},
+          {"pictures": ["pizza"], "group": "2 claps", "task": "clap and sort"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. Today: clapping word beats. Clap rock-et together first.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Rock-et. Watch the hands. Two claps!",
+        "hints": [
+          "Let's watch again.",
+          "Rock... et. Two beats.",
+          "Rock (clap) et (clap). Clap with me!"
+        ],
+        "praise": "Rock-et. Two beats, two claps.",
+        "parentCard": "Clap along with the hands on screen.",
+        "show": {"picture": "rocket"}
+      },
+      {
+        "type": "show",
+        "say": "Mon-key. Clap each beat.",
+        "hints": [
+          "Listen again. Mon-key.",
+          "Say it slowly. Mon... key.",
+          "Mon (clap) key (clap). Now you clap it!"
+        ],
+        "praise": "Mon-key. You clapped two beats.",
+        "parentCard": "Tap thumbs-up when your child claps twice.",
+        "show": {"picture": "monkey"}
+      },
+      {
+        "type": "choose",
+        "say": "Which one has two claps?",
+        "hints": [
+          "Hmm, let's listen again. Ti-ger. Car.",
+          "Car is one clap. Clap ti-ger.",
+          "Ti (clap) ger (clap). Two! Tap the tiger."
+        ],
+        "praise": "Ti-ger has two beats. You listened to each one.",
+        "parentCard": "Clap both words with your child before they tap.",
+        "options": [{"picture": "tiger"}, {"picture": "car"}],
+        "answer": 0
+      },
+      {
+        "type": "show",
+        "say": "But-ter-fly. Clap it with your grown-up.",
+        "hints": [
+          "Listen again. But-ter-fly.",
+          "Slowly now. But... ter... fly.",
+          "But, ter, fly. Three! Clap it together."
+        ],
+        "praise": "But-ter-fly. You tried a long word!",
+        "parentCard": "A try together. Thumbs-up for any clapping.",
+        "show": {"picture": "butterfly"}
+      },
+      {
+        "type": "choose",
+        "say": "Which one has three claps?",
+        "hints": [
+          "Say them slowly. Car. But... ter... fly. Which is longer?",
+          "Clap car, then clap butterfly. Which one has three claps?",
+          "But-ter-fly. Three claps! Tap the butterfly."
+        ],
+        "praise": "But-ter-fly: three claps!",
+        "parentCard": "Clap it together, hands touching.",
+        "options": [{"picture": "car"}, {"picture": "butterfly"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Which one has one clap?",
+        "hints": [
+          "Say them like a robot. Bus. Rock... et. Which is short?",
+          "Clap bus, then clap rocket. Which one is just one clap?",
+          "Bus has one clap. Tap the bus."
+        ],
+        "praise": "Bus: one clap.",
+        "parentCard": "Ask: How many claps for rocket?",
+        "options": [{"picture": "bus"}, {"picture": "rocket"}],
+        "answer": 0
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's play the word train together.",
+        "offscreen": "The Word Train"
+      }
+    ]
+  }
+}

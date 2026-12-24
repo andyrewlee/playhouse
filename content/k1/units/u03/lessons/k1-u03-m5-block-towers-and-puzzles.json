@@ -1,0 +1,150 @@
+{
+  "id": "k1-u03-m5",
+  "order": 5,
+  "title": "Block Towers and Puzzles",
+  "strand": "math",
+  "domain": "spatial",
+  "week": 11,
+  "standards": ["K.G.A.1", "K.G.B.6"],
+  "skills": ["geo-spatial-puzzles", "geo-position-words"],
+  "objective": "Copies a 3-block model and does a 4 to 6 piece puzzle, using on top, next to and under.",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "6 to 10 blocks (wooden, plastic bricks, or boxes and cans)",
+    "a small toy animal",
+    "position cards (to print)",
+    "Block Towers and Puzzles printable (to print)",
+    "scissors for you",
+    "big red and green cards",
+    "4 feelings faces"
+  ],
+  "manipulatives": ["position-cards"],
+  "vocabulary": ["on top", "next to", "under", "tower", "piece", "puzzle"],
+  "review": ["k1-u02-m3", "k1-u03-m1"],
+  "prerequisites": ["k1-u02-m3"],
+  "checks": [
+    {
+      "id": "k1-u03-m5-check",
+      "prompt": "Later, during play, build a 3-block model and hand your child 3 matching blocks. Say: Can you make one like mine? Then give them the 4-piece puzzle.",
+      "lookFor": "on their own they copy the model, right blocks in the right places, and finish the 4-piece puzzle (help with one turn is fine).",
+      "ifNotYet": "Not yet looks like: your child's blocks are in the wrong order or places, or you place most pieces. A week of 2-block models and 3-placed puzzles.",
+      "standards": ["K.G.A.1", "K.G.B.6"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u03-m5.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Copy My Tower",
+        "skill_ids": ["geo-spatial-puzzles", "geo-position-words"],
+        "instruction_for_parent": "Cut apart the 4 cards. Build one with real blocks next to your child, then they copy it. Say on top and next to as you point.",
+        "layout": "grid",
+        "items": [
+          {
+            "model": "tower",
+            "blocks": 3,
+            "colors": ["yellow", "blue", "red"],
+            "task": "3 blocks, one on top of the other"
+          },
+          {
+            "model": "line",
+            "blocks": 3,
+            "colors": ["red", "blue", "yellow"],
+            "task": "3 blocks next to each other"
+          },
+          {
+            "model": "two and one on top",
+            "blocks": 3,
+            "colors": ["blue", "blue", "red"],
+            "task": "2 next to each other, 1 on top"
+          },
+          {
+            "model": "bridge",
+            "blocks": 3,
+            "colors": ["red", "red", "yellow"],
+            "task": "2 apart, 1 on top; a toy fits under"
+          }
+        ]
+      },
+      {
+        "title": "Turtle Puzzle",
+        "skill_ids": ["geo-spatial-puzzles"],
+        "instruction_for_parent": "Cut the bottom half on the solid lines for 4 pieces (a second copy cut on the dotted lines makes 6). Your child fits each piece onto the faint picture on top.",
+        "layout": "cut-out",
+        "items": [
+          {
+            "pictures": ["turtle"],
+            "pieces": 4,
+            "guide": "whole picture printed faintly on the top half",
+            "cut_lines": "solid for 4 pieces, dotted for 6"
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. Today: building and puzzles. Say on top, next to and under with them.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Watch the blocks. On top! Next to!",
+        "praise": "You watched on top and next to.",
+        "parentCard": "Show on top and next to with two real blocks.",
+        "show": {"picture": "red"}
+      },
+      {
+        "type": "place",
+        "say": "Make it match. Put red on top.",
+        "hints": [
+          "Hmm, let's listen again.",
+          "Look at the model. The top spot glows.",
+          "Watch red go on top. Now you do it."
+        ],
+        "praise": "Your tower matches! Red is on top.",
+        "parentCard": "Point from the model to your child's tower, block by block.",
+        "items": [{"token": "square-red", "name": "the red block"}],
+        "spots": [
+          {"empty": true, "name": "the top of the tower"},
+          {"token": "square-blue", "name": "the blue block"},
+          {"token": "square-yellow", "name": "the yellow block"}
+        ],
+        "answer": [0],
+        "layout": "column"
+      },
+      {
+        "type": "choose",
+        "say": "Tap the bear under the block.",
+        "hints": [
+          "Hmm, let's look again.",
+          "One bear is down low, under. Which one?",
+          "This bear is under the block. Now you tap it."
+        ],
+        "praise": "You found the bear under the block.",
+        "parentCard": "Ask: Where is the other bear?",
+        "options": [{"picture": "bear-under-block"}, {"picture": "bear-on-block"}],
+        "answer": 0
+      },
+      {
+        "type": "place",
+        "say": "Put the last piece in the puzzle.",
+        "hints": [
+          "Hmm, let's listen again.",
+          "Look at the empty spot. It glows.",
+          "Watch the piece slide in. Now you do it."
+        ],
+        "praise": "You finished the turtle puzzle. Every piece fits!",
+        "parentCard": "Ask: What part of the turtle was missing?",
+        "items": [{"picture": "turtle", "name": "the turtle piece"}],
+        "spots": [{"picture": "turtle", "empty": true, "name": "the empty spot"}],
+        "answer": [0]
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's build a tower like mine.",
+        "offscreen": "Copy my tower and the turtle puzzle"
+      }
+    ]
+  }
+}

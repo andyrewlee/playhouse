@@ -1,0 +1,115 @@
+{
+  "id": "k1-u02-m1",
+  "order": 1,
+  "title": "Circles All Around",
+  "strand": "math",
+  "domain": "shapes",
+  "week": 5,
+  "standards": ["K.G.A.2"],
+  "skills": ["geo-shapes-2d-name", "geo-shapes-in-world"],
+  "foundations": ["P-MATH 9"],
+  "objective": "Finds and names circles.",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "music for freeze dance",
+    "4 feeling faces drawn on a card",
+    "a plate or a jar lid",
+    "shape cards (to print)",
+    "an oval drawn on paper",
+    "a cloth bag or pillowcase",
+    "Circle Hunt page (to print)",
+    "crayons",
+    "a small basket"
+  ],
+  "manipulatives": ["shape-cards"],
+  "vocabulary": ["circle", "round", "shape"],
+  "review": ["k1-u01-m1", "k1-u01-m2"],
+  "prerequisites": ["k1-u01-m1"],
+  "checks": [
+    {
+      "id": "k1-u02-m1-check",
+      "prompt": "on a review day, during play, lay out 4 shape cards in the usual position: 2 circles of different sizes, 1 square and 1 triangle. Say: Can you give me all the circles? Then point to one: Say: What shape is this?",
+      "lookFor": "on their own, they give both circles and no other shapes, and name one \"circle.\"",
+      "ifNotYet": "Not yet looks like: your child picks one circle only, picks a square or triangle, or cannot name it. Not yet goes back to pairs of very different shapes on review days.",
+      "standards": ["K.G.A.2"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u02-m1.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Circle Hunt",
+        "skill_ids": ["geo-shapes-2d-name", "geo-shapes-in-world"],
+        "instruction_for_parent": "Point to each pair. Ask: Which one is a circle? Your child colors the circle. Say its name each time. The oval and the turned square are not circles.",
+        "layout": "pairs",
+        "items": [
+          {
+            "shapes": ["circle", "triangle"],
+            "sizes": ["large", "large"],
+            "task": "color the circle"
+          },
+          {"shapes": ["square-turned", "circle-small"], "task": "color the circle"},
+          {"shapes": ["oval", "circle"], "sizes": ["large", "large"], "task": "color the circle"},
+          {"pictures": ["clock", "book"], "task": "color the one that is a circle"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 3,
+    "parentIntro": "Sit beside your child. Today: circles. Trace a plate with their finger first: round and round, no corners.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A circle. Watch it turn. Still a circle!",
+        "parentCard": "Trace a circle in the air together.",
+        "show": {"token": "circle-turning"}
+      },
+      {
+        "type": "choose",
+        "say": "Tap the circle.",
+        "hints": [
+          "Hmm, let's look again. Tap the circle.",
+          "Which one is round, with no corners?",
+          "This one is the circle. Round and round! Tap it."
+        ],
+        "praise": "You found the circle. It is round!",
+        "parentCard": "Ask: How do you know it's a circle?",
+        "options": [{"shape": "circle"}, {"shape": "triangle"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Tap the circle.",
+        "hints": [
+          "Hmm, let's look again. Tap the circle.",
+          "Look for round, no corners.",
+          "This little one is a circle too! Tap it."
+        ],
+        "praise": "A little circle is still a circle. You found it!",
+        "parentCard": "Say: Big or little, it's still a circle.",
+        "options": [{"shape": "square"}, {"token": "circle-small"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Tap the one shaped like a circle.",
+        "hints": [
+          "Hmm, let's look again. Which is a circle?",
+          "Which one goes round and round?",
+          "The clock is a circle. Tap the clock."
+        ],
+        "praise": "The clock is a circle. You found it!",
+        "parentCard": "Point to a real clock if you have one.",
+        "options": [{"picture": "clock"}, {"picture": "door"}],
+        "answer": 0
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's hunt for circles at home.",
+        "offscreen": "Circle Hunt"
+      }
+    ]
+  }
+}

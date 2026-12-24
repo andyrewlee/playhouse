@@ -1,0 +1,110 @@
+{
+  "id": "g7-m02",
+  "number": 2,
+  "title": "Percent problems",
+  "theme": "Solve multistep percent problems with one equation, part = percent × whole: sales tax, tips, commissions and fees, markups and markdowns, percent increase and decrease, simple interest and percent error.",
+  "lessons": ["g7-m02-l01", "g7-m02-l02", "g7-m02-l03", "g7-m02-l04", "g7-m02-l05"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g7-m02-check-01",
+      "prompt": "Say: '54 is what percent of 72? Write an equation and check your answer.'",
+      "lookFor": "75%. 54 = p × 72, so p = 54 ÷ 72 = 0.75. Check: 0.75 × 72 = 54.",
+      "ifNotYet": "Revisit g7-m02-l01. Write the three-blank frame (part = percent × whole) and label each number before solving. Do one find-the-percent problem a day for a week, then ask again.",
+      "standards": ["7.RP.A.3", "MP7"],
+      "lessons": ["g7-m02-l01"]
+    },
+    {
+      "id": "g7-m02-check-02",
+      "prompt": "Say: 'A $48 pair of shoes is 25% off. What is the sale price? Show it with one multiplication.'",
+      "lookFor": "$36. 25% off leaves 75%, so 0.75 × 48 = 36. Or the discount is $12 and $48 − $12 = $36.",
+      "ifNotYet": "Revisit g7-m02-l03. Draw the 100% bar, shade the part that comes off and label what is left. Make a multiplier chart (10% off is × 0.9, 25% off is × 0.75) and do one sale price a day for a week, then ask again.",
+      "standards": ["7.RP.A.3", "MP2"],
+      "lessons": ["g7-m02-l03"]
+    },
+    {
+      "id": "g7-m02-check-03",
+      "prompt": "Say: 'You save $900 at 4% simple interest a year for 3 years. How much interest do you earn, and what is the balance?'",
+      "lookFor": "$108 in interest and a balance of $1,008. One year earns 0.04 × 900 = $36, and 3 years earn $108. Or 900 × 0.04 × 3 = 108.",
+      "ifNotYet": "Revisit g7-m02-l05. Make a year-by-year table with the interest and the balance, then write the formula under it. Do one interest problem a day for a week, then ask again.",
+      "standards": ["7.RP.A.3", "MP6"],
+      "lessons": ["g7-m02-l05"]
+    },
+    {
+      "id": "g7-m02-check-04",
+      "prompt": "Say: 'A haircut costs $35. With an 18% tip, how much do you pay in all?'",
+      "lookFor": "$41.30. The tip is 0.18 × 35 = $6.30, and 35 + 6.30 = 41.30. Or 1.18 × 35 = 41.30.",
+      "ifNotYet": "Revisit g7-m02-l02. Draw the 100% bar with the tip on the end and write the multiplier under the whole bar. Figure one tip or tax a day for a week, then ask again.",
+      "standards": ["7.RP.A.3", "MP4"],
+      "lessons": ["g7-m02-l02"]
+    },
+    {
+      "id": "g7-m02-check-05",
+      "prompt": "Say: 'A movie had 1,250 viewers in its first week and 1,000 in its second week. What is the percent decrease?'",
+      "lookFor": "20%. The change is 250, and 250 ÷ 1,250 = 0.2. Your child divides by the first week, the original amount.",
+      "ifNotYet": "Revisit g7-m02-l04. Use the frame Original, Change, Change ÷ original, and circle the original before dividing. Do one percent change a day for a week, then ask again.",
+      "standards": ["7.RP.A.3", "MP3"],
+      "lessons": ["g7-m02-l04"]
+    },
+    {
+      "id": "g7-m02-check-06",
+      "prompt": "Say: '38 is 40% of what number?'",
+      "lookFor": "95. 38 = 0.4 × w, so w = 38 ÷ 0.4 = 95. Check: 0.4 × 95 = 38. Or 10% is 9.5, so 100% is 95.",
+      "ifNotYet": "Revisit g7-m02-l01. Ask 'Will the whole be bigger or smaller than 38?' before solving. Play Equation Swap from the lesson for a week, then ask again.",
+      "standards": ["7.RP.A.3"],
+      "lessons": ["g7-m02-l01"]
+    },
+    {
+      "id": "g7-m02-check-07",
+      "prompt": "Say: 'With 6% sales tax, the total for a scooter is $132.50. What was the price before tax?'",
+      "lookFor": "$125. The total is 106% of the price, so 132.50 = 1.06 × p and p = 132.50 ÷ 1.06 = 125. Check: 6% of $125 is $7.50, and $125 + $7.50 = $132.50.",
+      "ifNotYet": "Revisit g7-m02-l02. Ask 'Was the 6% taken of the price or of the total?' Write the equation with a box for the price. Do one work-backward total a day for a week, then ask again.",
+      "standards": ["7.RP.A.3", "MP4"],
+      "lessons": ["g7-m02-l02"]
+    },
+    {
+      "id": "g7-m02-check-08",
+      "prompt": "Say: 'A young tree grew from 2.5 meters to 3.5 meters tall. What is the percent increase?'",
+      "lookFor": "40%. The change is 1 meter, and 1 ÷ 2.5 = 0.4. Or 3.5 ÷ 2.5 = 1.4, which is 140% of the original.",
+      "ifNotYet": "Revisit g7-m02-l04. Draw a bar for 2.5 meters and add the 1 meter on the end. Ask 'What fraction of 2.5 is 1?' Do one percent increase with decimals a day for a week, then ask again.",
+      "standards": ["7.RP.A.3"],
+      "lessons": ["g7-m02-l04"]
+    },
+    {
+      "id": "g7-m02-check-09",
+      "prompt": "Say: 'A store pays $45 for a jacket and marks it up 80%. Later it puts the jacket on sale for 30% off. What is the store's price, and what is the sale price?'",
+      "lookFor": "The store's price is 1.8 × 45 = $81. The sale price is 0.7 × 81 = $56.70.",
+      "ifNotYet": "Revisit g7-m02-l03. Write each change on its own line with its multiplier and its new price. Play Store Owner from the lesson for a week, then ask again.",
+      "standards": ["7.RP.A.3", "MP2"],
+      "lessons": ["g7-m02-l03"]
+    },
+    {
+      "id": "g7-m02-check-10",
+      "prompt": "Say: 'You estimated a trip would take 90 minutes. It took 75 minutes. What is the percent error of your estimate?'",
+      "lookFor": "20%. The error is 15 minutes, and 15 ÷ 75 = 0.2. Your child divides by the actual time, 75, not the estimate.",
+      "ifNotYet": "Revisit g7-m02-l05. Say 'error over actual' out loud and circle the actual value before dividing. Play Estimation Station from the lesson for a week, then ask again.",
+      "standards": ["7.RP.A.3", "MP6"],
+      "lessons": ["g7-m02-l05"]
+    },
+    {
+      "id": "g7-m02-check-m1",
+      "prompt": "Say: 'A $40 jacket is 25% off. Then 8% sales tax is added to the sale price. What is the total you pay?'",
+      "lookFor": "$32.40. The sale price is 0.75 × 40 = $30, and the total is 1.08 × 30 = $32.40. Or 40 × 0.75 × 1.08 = 32.40. Does your child take the discount first and the tax on the sale price, writing a multiplier for each step?",
+      "ifNotYet": "Revisit g7-m02-l02 and g7-m02-l03. For a week, do one problem a day with a discount and then tax, such as 20% off $50 with 6% tax ($42.40), writing each step and its multiplier on its own line. Then try the item again.",
+      "standards": ["7.RP.A.3", "MP2", "MP4"],
+      "lessons": ["g7-m02-l02", "g7-m02-l03"]
+    },
+    {
+      "id": "g7-m02-check-m2",
+      "prompt": "Say: 'You save $500 at 4% simple interest a year for 3 years. What is the balance at the end? By what percent did the balance increase from the start?'",
+      "lookFor": "The interest is 500 × 0.04 × 3 = $60, so the balance is $560. The increase is 60 ÷ 500 = 0.12, a 12% increase. Does your child find the balance and then compare the change with the original $500?",
+      "ifNotYet": "Revisit g7-m02-l04 and g7-m02-l05. For a week, do one savings problem a day: find the balance with a year-by-year table, then find the percent increase from the principal. Then try the item again.",
+      "standards": ["7.RP.A.3", "MP3", "MP6"],
+      "lessons": ["g7-m02-l04", "g7-m02-l05"]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "id": "g2-f03",
+  "number": 22,
+  "title": "Reading smoothly",
+  "theme": "Reading longer stories and information texts with a purpose, in phrases at a talking pace, with expression, rereading until smooth, catching and fixing mistakes, and using context for two-way words and new words",
+  "lessons": ["g2-f03-l01", "g2-f03-l02", "g2-f03-l03", "g2-f03-l04", "g2-f03-l05", "g2-f03-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g2-f03-check-01",
+      "prompt": "Write: 'A polar bear lives where it is very cold. Thick fur and a layer of fat keep it warm. It hunts seals on the ice.' Say: 'Read this to find out what keeps a polar bear warm and what it eats.' Then cover it and ask both questions.",
+      "lookFor": "Reads the sentences and answers in their own words: thick fur and fat keep it warm; it eats seals.",
+      "ifNotYet": "Revisit g2-f03-l01. Play Question first with something to read from home, 5 minutes on most days for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.2.4.a"],
+      "milestone": "Secure: both RF.2.4.a items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-f03-l01"]
+    },
+    {
+      "id": "g2-f03-check-02",
+      "prompt": "Write: 'The baby duck swam next to its mother.' Read it aloud wrong on purpose: 'The baby duck swam next to its mitten.' 'Did I read it right? How do you know? Fix it.'",
+      "lookFor": "Catches mitten, says it doesn't make sense (a duck swims next to its mother, not a mitten) and doesn't look right, and reads the sentence correctly.",
+      "ifNotYet": "Revisit g2-f03-l04. Play Silly sentence switch with the three-checks card for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.2.4.c"],
+      "milestone": "Secure: at least two of the three RF.2.4.c items right without a hint. Developing: one right, or right after a hint. Not yet: none right.",
+      "lessons": ["g2-f03-l04"]
+    },
+    {
+      "id": "g2-f03-check-03",
+      "prompt": "Write: 'On the way to school, Nora and her dad stopped at the bakery for two warm muffins.' 'Read this to me.'",
+      "lookFor": "Every word right, including bakery and muffins, a short pause at the comma, and phrases such as 'on the way to school' read together at a talking pace.",
+      "ifNotYet": "Revisit g2-f03-l02. Play Echo the phrase with a page from home for about a week, drawing scoops under the phrases at first, then redo this standard's items on a new day.",
+      "standards": ["RF.2.4.b"],
+      "milestone": "Secure: at least two of the three RF.2.4.b items right without a hint. Developing: one right, or right after a hint. Not yet: none right.",
+      "lessons": ["g2-f03-l02"]
+    },
+    {
+      "id": "g2-f03-check-04",
+      "prompt": "Write: '\"Where is my hat?\" asked Owen. \"I found it!\" shouted Lucy. \"Shh,\" whispered Mom. \"The baby is asleep.\"' 'Read these the way Owen, Lucy and Mom would say them.'",
+      "lookFor": "Every word right, Owen's voice going up at the question, a loud, happy voice for Lucy and a soft voice for Mom.",
+      "ifNotYet": "Revisit g2-f03-l03. Play Said-word charades and End mark flip for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.2.4.b"],
+      "milestone": "Secure: at least two of the three RF.2.4.b items right without a hint. Developing: one right, or right after a hint. Not yet: none right.",
+      "lessons": ["g2-f03-l03"]
+    },
+    {
+      "id": "g2-f03-check-05",
+      "prompt": "Write: 'Tess wanted to win the race, so she ran every day after school. On race day, she tripped at the start. She got up and kept going. She came in second and felt proud.' Your child reads it twice. Then cover it and ask: 'Why did Tess feel proud?'",
+      "lookFor": "Answers in their own words: she fell but got up and kept going, and still came in second.",
+      "ifNotYet": "Revisit g2-f03-l05 and g2-f03-l01. Read one short page twice a day with a question before and a tell-back after each reading, for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.2.4.a"],
+      "milestone": "Secure: both RF.2.4.a items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-f03-l05", "g2-f03-l01"]
+    },
+    {
+      "id": "g2-f03-check-06",
+      "prompt": "Write: 'Do not tear the page in the book.' and below it 'A tear fell on the page.' 'Read these to me. How did you know how to say tear each time?'",
+      "lookFor": "Reads the first tear to rhyme with hair and the second to rhyme with here, with a clue from each sentence (you can rip a page; a tear falls from your eye).",
+      "ifNotYet": "Revisit g2-f03-l06. Play Two-way word detective with one pair a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.2.4.c"],
+      "milestone": "Secure: at least two of the three RF.2.4.c items right without a hint. Developing: one right, or right after a hint. Not yet: none right.",
+      "lessons": ["g2-f03-l06"]
+    },
+    {
+      "id": "g2-f03-check-07",
+      "prompt": "Pick a paragraph your child hasn't read before, about 50 words, from a book at home. Your child reads it aloud three times in a row. Listen closely to the first and third readings.",
+      "lookFor": "The third reading is clearly smoother than the first: no more than 1 uncorrected slip, phrases instead of single words, and expression that fits.",
+      "ifNotYet": "Revisit g2-f03-l05. Play Three-star reading with a short page most days for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.2.4.b"],
+      "milestone": "Secure: at least two of the three RF.2.4.b items right without a hint. Developing: one right, or right after a hint. Not yet: none right.",
+      "lessons": ["g2-f03-l05"]
+    },
+    {
+      "id": "g2-f03-check-08",
+      "prompt": "Write: 'Max was famished. He had not eaten since breakfast, and his tummy growled. At lunch he ate two big sandwiches.' Your child reads it. Ask: 'What does famished mean? How do you know?' If your child isn't sure, ask only: 'Where could you find out?'",
+      "lookFor": "Rereads if needed and says famished means very hungry, with clues: he hadn't eaten, his tummy growled, he ate two sandwiches.",
+      "ifNotYet": "Revisit g2-f03-l06 and g2-f03-l04. Play Peek-a-word and Clue hunt for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.2.4.c"],
+      "milestone": "Secure: at least two of the three RF.2.4.c items right without a hint. Developing: one right, or right after a hint. Not yet: none right.",
+      "lessons": ["g2-f03-l06", "g2-f03-l04"]
+    },
+    {
+      "id": "g2-f03-check-m1",
+      "prompt": "Write: '\"Is the wind too strong to fly my kite?\" asked Ruby.' Read it aloud wrong on purpose, in a flat voice: 'Is the window too strong to fly my kite, asked Ruby.' 'Did I read it right? Fix it, then read it the way Ruby would.'",
+      "lookFor": "Your child catches window because it doesn't make sense and doesn't match the letters, fixes it to wind (said like win), then reads the line with every word right and the voice going up at the question.",
+      "ifNotYet": "Revisit g2-f03-l04 and g2-f03-l03. Each day, read one line of dialogue from Pancake Morning or The Sailboat Race with a wrong word and a flat voice. Your child fixes the word first, then the voice. Play for about a week, then try the mixed item again on a new day.",
+      "standards": ["RF.2.4.b", "RF.2.4.c"],
+      "lessons": ["g2-f03-l04", "g2-f03-l03"]
+    },
+    {
+      "id": "g2-f03-check-m2",
+      "prompt": "Write: 'Sam found a tiny bird on the grass under a tree. \"Is it hurt?\" Sam asked. Mom looked closely. \"It is fine,\" she said. \"It is just learning to fly.\" The bird flapped its wings and fluttered up to a low branch. \"It did it!\" cheered Sam.' Say: 'Read to find out what was wrong with the bird.' Your child reads it aloud. Then ask: 'What was wrong with the bird? What does fluttered mean?'",
+      "lookFor": "Reads every word right with expression (asking voice for Sam's question, happy voice for the cheer), fixes any misread word by rereading, and answers: nothing was wrong, it was learning to fly; fluttered means flew with quick little flaps.",
+      "ifNotYet": "Revisit g2-f03-l01, g2-f03-l03 and g2-f03-l06. Read one short page a day: set a purpose question first, read it twice with expression, then go back to find the answer and one new word's meaning. Play for about a week, then try the mixed item again on a new day.",
+      "standards": ["RF.2.4.a", "RF.2.4.b", "RF.2.4.c"],
+      "lessons": ["g2-f03-l01", "g2-f03-l03", "g2-f03-l06"]
+    }
+  ]
+}

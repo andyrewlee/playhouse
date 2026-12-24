@@ -1,0 +1,159 @@
+{
+  "id": "g6-m01-l03",
+  "order": 3,
+  "title": "Tables of equivalent ratios",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.RP.A.3.a", "MP7"],
+  "objective": "Your child makes tables of equivalent ratios by multiplying or dividing both quantities by the same number, and by adding the ratio's own pair again and again. They find missing values in a table (going up, going down, or through the unit rate), use a double number line, and compare two ratios by building tables until one quantity matches. They explain why adding the same number to both quantities does not keep a ratio the same.",
+  "objectiveChild": "I can make a table of equivalent ratios, find missing values and use tables to compare two ratios.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Food coloring or a powdered drink mix",
+    "A 1/4-cup measure",
+    "A pitcher or large jar of water",
+    "4 clear drinking glasses of the same size",
+    "A sheet of white paper",
+    "Small cups",
+    "A teaspoon",
+    "Two dice",
+    "About 20 dry beans",
+    "Index cards",
+    "A marker",
+    "A ruler",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "equivalent ratios", "meaning": "Ratios that describe the same mix, such as 2:3 and 4:6. You get one from the other by multiplying or dividing both numbers by the same number."},
+    {"word": "ratio table", "meaning": "A table with one column for each quantity, where every row is an equivalent ratio."},
+    {"word": "double number line", "meaning": "Two number lines lined up, one for each quantity, where the marks that line up are equivalent ratios."},
+    {"word": "missing value", "meaning": "A number left blank in a ratio table that you find from the ratio."}
+  ],
+  "prerequisites": ["g6-m01-l02"],
+  "checks": [
+    {
+      "id": "g6-m01-l03-c1",
+      "prompt": "Draw a table with the columns 'cups of oats' and 'cups of raisins', and fill in the first row: 3 and 2. Say: 'Fill in the rows for 6, 9 and 15 cups of oats. Then tell me how many cups of oats go with 8 cups of raisins.'",
+      "lookFor": "4, 6 and 10 cups of raisins. 12 cups of oats go with 8 cups of raisins, because 8 is 4 times 2, so the oats are 4 times 3. Your child multiplies both columns by the same number.",
+      "ifNotYet": "Write the multiplier on an arrow beside each row ('× 2', '× 3'). Ask 'What did we multiply the oats by? Did we do the same to the raisins?' Fill in one table a day for a week, then ask again.",
+      "standards": ["6.RP.A.3.a"],
+      "milestone": "All checks right on one day, with a table shown for each."
+    },
+    {
+      "id": "g6-m01-l03-c2",
+      "prompt": "Say: 'Cocoa A is 3 scoops of cocoa for 8 cups of milk. Cocoa B is 4 scoops of cocoa for 10 cups of milk. Which one is more chocolatey? Use tables to show it.'",
+      "lookFor": "Cocoa B. With 40 cups of milk, A uses 15 scoops and B uses 16 scoops, so B has more cocoa for the same milk. (Or the unit rates: 3/8 scoop against 4/10 = 2/5 scoop per cup of milk.)",
+      "ifNotYet": "Make both tables side by side and ask 'Which milk amount shows up in both tables?' Circle it, then compare the cocoa in those two rows. Compare one pair of recipes a day for a week.",
+      "standards": ["6.RP.A.3.a"],
+      "milestone": "All checks right on one day, with a table shown for each."
+    },
+    {
+      "id": "g6-m01-l03-c3",
+      "prompt": "Say: 'Jo says 2:3 and 4:5 are equivalent, because you add 2 to each number. Is Jo right? Convince me.'",
+      "lookFor": "No. The table for 2:3 goes 2:3, 4:6, 6:9, and 4:5 is not in it. With 4 cups of the first, 2:3 needs 6 of the second, not 5. Equivalent ratios multiply both numbers by the same number; adding the same number changes the mix.",
+      "ifNotYet": "Mix 2 small cups of juice with 3 of water, and 4 with 5, and taste both. Ask 'Do they taste the same?' Then build the table for 2:3 together. Talk through one 'add or multiply?' claim a day for a week.",
+      "standards": ["6.RP.A.3.a"],
+      "milestone": "All checks right on one day, with a table shown for each."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Tables of equivalent ratios",
+        "instructions_parent": "Your child fills in the ratio tables on the page and uses a table or a double number line for the rest. Problems 1 to 3 are all about the same batter, and in problem 4 they circle every ratio that is equivalent.",
+        "items": [
+          {"type": "problem", "text": "A pancake batter uses 4 cups of flour for every 3 cups of milk. Fill in the milk for 8, 12 and 20 cups of flour.", "answer": "none", "visual": {"kind": "table", "rows": [["flour (cups)", "4", "8", "12", "20"], ["milk (cups)", "3", "", "", ""]], "header": false, "min_cell": 0.7}},
+          {"type": "problem", "text": "In the same batter, how much flour goes with 12 cups of milk?", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "In the same batter, how much milk goes with 2 cups of flour?", "answer": "box", "work": 0.6},
+          {"type": "choice", "text": "Which of these are equivalent to 5:2? 10:4, 7:4, 15:6, 20:8.", "choices": ["10:4", "7:4", "15:6", "20:8"]},
+          {"type": "problem", "text": "Mei runs 6 laps in 4 minutes at a steady pace. Make a table for 2, 6 and 10 minutes.", "answer": "none", "visual": {"kind": "table", "rows": [["minutes", "4", "2", "6", "10"], ["laps", "6", "", "", ""]], "header": false, "min_cell": 0.7}},
+          {"type": "equation", "text": "Find the missing numbers: 9:12 = ?:4, and 9:12 = 15:?.", "expressions": ["9:12 = ___ : 4", "9:12 = 15 : ___"]},
+          {"type": "problem", "text": "The Hawks scored 12 goals in 8 games. The Owls scored 9 goals in 6 games. Which team scored more goals per game?", "answer": "lines", "lines": 2, "work": 0.6},
+          {"type": "problem", "text": "Paint A is 2 cans of yellow to 5 cans of blue. Paint B is 3 cans of yellow to 7 cans of blue. Which is more yellow? Show it with tables.", "answer": "lines", "lines": 1, "visual": [{"kind": "table", "rows": [["Paint A yellow", "2", "", "", "", "", ""], ["Paint A blue", "5", "", "", "", "", ""]], "header": false, "min_cell": 0.55}, {"kind": "table", "rows": [["Paint B yellow", "3", "", "", "", ""], ["Paint B blue", "7", "", "", "", ""]], "header": false, "min_cell": 0.55}]},
+          {"type": "problem", "text": "Kwame says 3:4 and 5:6 are equivalent: \"I added 2 to each number.\" Use a table to show why Kwame is not right.", "answer": "lines", "lines": 2, "visual": {"kind": "table", "rows": [["first amount", "3", "", "", ""], ["second amount", "4", "", "", ""]], "header": false, "min_cell": 0.7}},
+          {"type": "problem", "text": "Abuela Carmen's recipe for 6 muffins uses 2 eggs. How many eggs for 30 muffins? For 9 muffins?", "answer": "none", "visual": {"kind": "table", "rows": [["muffins", "6", "30", "9"], ["eggs", "2", "", ""]], "header": false, "min_cell": 0.7}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Lemonade is 2 cups of lemon juice for every 3 cups of water. Double it, triple it, or more: 4:6, 6:9 and 8:12 are equivalent ratios, so every pitcher tastes the same.", "show": [{"text": "2:3"}, {"text": "4:6"}, {"text": "6:9"}, {"text": "8:12"}]},
+      {
+        "type": "number-line",
+        "say": "On a double number line for this lemonade, the water line counts up by 3 cups for each batch. Which numbers are missing on the water line?",
+        "from": 0,
+        "to": 15,
+        "step": 3,
+        "missing": [9, 12],
+        "options": [8, 9, 12, 13],
+        "hints": [
+          "Each mark on the water line is one more batch. How many cups of water does one batch add?",
+          "Start at 0 and keep adding 3. Which numbers do you land on before 15?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The lemonade is 2 cups of lemon juice for every 3 cups of water. How much water goes with 8 cups of lemon juice?",
+        "options": [{"text": "11 cups"}, {"text": "9 cups"}, {"text": "12 cups"}],
+        "answer": 2,
+        "hints": [
+          "How many batches of 2 cups of lemon juice make 8 cups?",
+          "Each batch has 3 cups of water. How much water do all those batches need?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which ratio is NOT equivalent to 4:10?",
+        "options": [{"text": "2:5"}, {"text": "6:12"}, {"text": "8:20"}, {"text": "12:30"}],
+        "answer": 1,
+        "hints": [
+          "Divide both numbers of 4:10 by 2. What simpler ratio do you get?",
+          "For each choice, is the second number exactly 2 1/2 times the first?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Recipe A is 2 cups of lemon juice to 3 cups of water. Recipe B is 3 cups of lemon juice to 5 cups of water. Which tastes more lemony?",
+        "options": [{"text": "Recipe A"}, {"text": "Recipe B"}, {"text": "They taste the same"}],
+        "answer": 0,
+        "hints": [
+          "Make a table for each recipe until both use the same amount of water. What amount of water can both tables reach?",
+          "With 15 cups of water, how much lemon juice does each recipe use?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these drinks in order from least lemony to most lemony.",
+        "items": [
+          {"text": "1 cup lemon juice to 4 cups water"},
+          {"text": "1 cup lemon juice to 3 cups water"},
+          {"text": "2 cups lemon juice to 5 cups water"},
+          {"text": "1 cup lemon juice to 2 cups water"}
+        ],
+        "hints": [
+          "Picture each drink made with the same amount of water, such as 60 cups. How much lemon juice would each one use?",
+          "Or find the lemon juice for 1 cup of water in each drink. Which unit rate is the smallest?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A swimmer swims 12 laps in 8 minutes at a steady pace. How many laps in 2 minutes?",
+        "options": [{"text": "6 laps"}, {"text": "4 laps"}, {"text": "3 laps"}],
+        "answer": 2,
+        "hints": [
+          "How many times smaller is 2 minutes than 8 minutes?",
+          "Divide both numbers in 12 laps : 8 minutes by that same number."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You built tables of equivalent ratios, found missing values and compared two recipes.",
+        "offscreen": "Make a pitcher of a drink mix with a measured ratio, such as 1 scoop for every 2 cups of water. Write the table for 1, 2, 3 and 4 pitchers."
+      }
+    ]
+  }
+}

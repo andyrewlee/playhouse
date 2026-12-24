@@ -1,0 +1,117 @@
+{
+  "id": "g7-h03-l02",
+  "order": 2,
+  "title": "Haiti wins its freedom",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.His.3.6-8", "D2.His.15.6-8"],
+  "objective": "Your child weighs six causes of the Haitian Revolution, separating why it began from why it succeeded, and writes and uses questions that help to decide why an event or a person is significant.",
+  "objectiveChild": "I can explain how enslaved people won Haiti's freedom, argue which cause mattered most, and ask questions that show why an event is important.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "Graph paper or a 10 by 10 grid",
+    "Three colored pencils",
+    "Six slips of paper",
+    "A map of the Caribbean",
+    "Cardstock for a marker"
+  ],
+  "vocabulary": [
+    { "word": "Saint-Domingue", "meaning": "The French colony that became Haiti." },
+    { "word": "free people of color", "meaning": "People of African or mixed descent in the colony who were not enslaved, some of whom owned enslaved people." },
+    { "word": "indemnity", "meaning": "Money that one side is made to pay another for a loss." },
+    { "word": "significance", "meaning": "How much an event or person mattered, to whom, and for how long." },
+    { "word": "recognize", "meaning": "To accept officially that a country is independent." }
+  ],
+  "prerequisites": ["g7-h03-l01", "g7-h02-l04"],
+  "checks": [
+    {
+      "id": "g7-h03-l02-c1",
+      "prompt": "Say: 'A historian writes one line about Haiti: \"In 1804 the colony became independent.\" Ask me two questions that would show why it was more important than that, and answer one.'",
+      "lookFor": "Two real questions about significance, such as who won it, whom it frightened or inspired, or how long the effects lasted, and an answer with a fact, such as that it was founded by people who had freed themselves.",
+      "ifNotYet": "Practice on a family event: 'How many people did it change? For how long? Who still talks about it?' Then turn the same questions on Haiti.",
+      "standards": ["D2.His.3.6-8"],
+      "milestone": "Uses questions to analyze why people and events are seen as significant."
+    },
+    {
+      "id": "g7-h03-l02-c2",
+      "prompt": "Say: 'One person says yellow fever won Haiti's freedom. Another says the leaders and fighters did. Which cause carries more weight, and how do the two fit together?'",
+      "lookFor": "Compares them with a reason: disease killed much of the French army, but only an organized people who refused to give up could use that. Either ranking is fine if it's defended.",
+      "ifNotYet": "Lay out two cause cards. Tell the story without one, then without the other, and ask which story falls apart sooner.",
+      "standards": ["D2.His.15.6-8"],
+      "milestone": "Evaluates the relative influence of causes."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-h03-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Haiti wins its freedom",
+        "instructions_parent": "The map may stay on the table, but not the grid or the cards. In 4, any ranking is right if it is defended. In 6 and 8, look for questions, not facts.",
+        "items": [
+          { "type": "problem", "text": "Why was Saint-Domingue so valuable to France, and who did the work?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Of 570,000 people, 500,000 were enslaved. What percent is that? Round to the nearest whole number.", "answer": "space", "space": 0.9 },
+          { "type": "problem", "text": "Draw a timeline with these dates: 1791, 1794, 1802, 1804, 1825. Write what happened at each.", "answer": "space", "space": 2.2 },
+          { "type": "problem", "text": "Choose two causes of the revolution's success. Say which mattered more and why.", "answer": "lines", "lines": 4 },
+          { "type": "problem", "text": "Why did the news from France mean different things to planters and to enslaved people?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Write two questions that would help you decide whether Toussaint Louverture should be remembered as a great leader.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why did the United States and France treat Haiti so badly after 1804?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A town wants to name its new bridge after one person. Three people are suggested. Write three questions the town should ask about each before it chooses, and say why one of them matters most.", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "In 1789, nearly nine of every ten people in this colony were enslaved. By 1804 they had made it a country.", "show": [{ "text": "Saint-Domingue, 1789" }, { "text": "Haiti, 1804" }] },
+      {
+        "type": "choose",
+        "say": "Who planned and began the rising of August 1791?",
+        "options": [{ "text": "The French king" }, { "text": "The planters" }, { "text": "Enslaved people in the north" }],
+        "answer": 2,
+        "hints": ["Who had the most to gain from freedom?", "Leaders carried messages from plantation to plantation. Who lived there and did the work?"]
+      },
+      {
+        "type": "order",
+        "say": "Put these in order, from first to last.",
+        "items": [{ "text": "The rising begins" }, { "text": "France abolishes slavery" }, { "text": "Napoleon's army arrives" }, { "text": "Haiti declares independence" }, { "text": "France demands payment" }],
+        "hints": ["It began in 1791. The warships with the bill came long after independence.", "Napoleon came to take back control after slavery had been ended."]
+      },
+      {
+        "type": "sort",
+        "say": "Is it a reason it began in 1791, or a reason it could beat Napoleon in 1803?",
+        "bins": [{ "text": "Why it began" }, { "text": "Why Napoleon lost" }],
+        "items": [
+          { "text": "cruel treatment for generations", "bin": 0 },
+          { "text": "yellow fever in the French army", "bin": 1 },
+          { "text": "an army joined under Dessalines", "bin": 1 },
+          { "text": "rumors that slavery had been ended", "bin": 0 }
+        ],
+        "hints": ["Which came before the first fires, and which came ten years later?", "Napoleon's army arrived in 1802. What was happening then?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence weighs one cause against another?",
+        "options": [{ "text": "There were many causes" }, { "text": "Disease weakened the French, but it was the fighters' refusal to give up that used it" }, { "text": "Yellow fever is spread by mosquitoes" }],
+        "answer": 1,
+        "hints": ["Which one compares two causes?", "Look for a word such as but, more or without."]
+      },
+      {
+        "type": "choose",
+        "say": "In 1825, who had to pay, and for what?",
+        "options": [{ "text": "France paid Haiti for its work" }, { "text": "Haiti was made to pay for what slaveholders had lost" }, { "text": "The United States paid both" }],
+        "answer": 1,
+        "hints": ["Who sent the warships?", "The bill was 150 million francs. It arrived in Haiti."]
+      },
+      {
+        "type": "choose",
+        "say": "Which question helps you decide how significant an event was?",
+        "options": [{ "text": "How long did its effects last, and for whom?" }, { "text": "What was the weather?" }, { "text": "How do you spell it?" }],
+        "answer": 0,
+        "hints": ["Significant means that it mattered. To whom? How much?", "Which answer would tell you if the event changed lives?"]
+      },
+      { "type": "done", "say": "You can say how Haiti won its freedom, and why it matters.", "offscreen": "Tell someone what happened in 1825. Watch their face, and answer their first question." }
+    ]
+  }
+}

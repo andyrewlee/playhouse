@@ -1,0 +1,313 @@
+{
+  "id": "g5-h04-l01",
+  "order": 1,
+  "title": "Costs, benefits and incentives",
+  "strand": "history",
+  "domain": "Economics",
+  "standards": [
+    "D2.Eco.1.3-5",
+    "D2.Eco.2.3-5",
+    "D2.Eco.8.3-5"
+  ],
+  "objective": "Your child names the opportunity cost of a choice, writes and mends rules that reward people, and shows who else feels the costs and benefits of what someone does. They find out why a 1902 reward for rat tails in Hanoi backfired.",
+  "objectiveChild": "I can say what a choice really costs, and explain how rewards and penalties change what people do.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "Paper, a pencil and two colored pencils",
+    "30 coins, beans or buttons",
+    "6 slips for the rules",
+    "A real choice for your child to make this week"
+  ],
+  "vocabulary": [
+    {
+      "word": "opportunity cost",
+      "meaning": "The best thing you give up when you choose."
+    },
+    {
+      "word": "benefit",
+      "meaning": "Something good that you get from a choice."
+    },
+    {
+      "word": "incentive",
+      "meaning": "Something that pushes people toward a choice or away from it."
+    },
+    {
+      "word": "external cost",
+      "meaning": "A cost that lands on someone who didn't choose it."
+    },
+    {
+      "word": "external benefit",
+      "meaning": "A benefit that reaches someone who didn't choose it."
+    }
+  ],
+  "prerequisites": [
+    "g5-h03-l04"
+  ],
+  "checks": [
+    {
+      "id": "g5-h04-l01-c1",
+      "prompt": "Ask about a real choice your child made today. Say: 'What did you get from it, and what is the best thing you gave up?'",
+      "lookFor": "Names a real benefit and just one thing given up, the one they would have picked next.",
+      "ifNotYet": "Hold up two things and let your child choose one. Point to the other and say, 'That's what it cost.' Do it twice a day.",
+      "standards": [
+        "D2.Eco.1.3-5"
+      ],
+      "milestone": "Compares the benefits and costs of a choice."
+    },
+    {
+      "id": "g5-h04-l01-c2",
+      "prompt": "Say: 'I'll pay you a nickel for every minute you practice piano. What does that push you to do? How could it go wrong? Is it positive or negative?'",
+      "lookFor": "Says that it's a positive incentive, that it pushes toward more minutes, and that someone might just sit there without really practicing.",
+      "ifNotYet": "Find one reward and one penalty each day. Ask, 'What is it paying for? What does it want?'",
+      "standards": [
+        "D2.Eco.2.3-5"
+      ],
+      "milestone": "Explains how incentives affect people's choices."
+    },
+    {
+      "id": "g5-h04-l01-c3",
+      "prompt": "Say: 'Someone opens a bakery under an apartment. What's a benefit and a cost for the people upstairs, who had no say?'",
+      "lookFor": "Gives one of each, such as a lovely smell and noise at five in the morning, and knows that they fall on people outside the deal.",
+      "ifNotYet": "Draw one choice a day with ripples around it. Color the good and bad ripples differently.",
+      "standards": [
+        "D2.Eco.8.3-5"
+      ],
+      "milestone": "Describes costs and benefits that fall on other people."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g5-h04-l01.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Costs, benefits and incentives",
+        "instructions_parent": "Your child may talk through an answer before writing. In 5 and 8, accept any sensible idea with a reason.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "Nadia has one free hour. She could draw, bake with her dad, or nap. She wants to bake most, and draw next. She bakes. What is her opportunity cost?",
+            "answer": "lines",
+            "lines": 1
+          },
+          {
+            "type": "problem",
+            "text": "A museum is free on Mondays, but the line is two hours long. On Tuesdays it costs $5 and there's no line. Give one reason to choose each day.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Name one positive incentive and one negative incentive that a library could use to get its books back on time.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "What did the officials in Hanoi want? What did they really pay for?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "A teacher gives a sticker for every question a student asks. What might go wrong? How could you mend the rule?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "A family plants a big shady tree beside the sidewalk. Name one external benefit and one external cost.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "A factory makes cheap toys, and its smoke drifts over the town. Who gets a benefit? Who pays a cost without having chosen to?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "You have $10 and can buy a book or a ticket to a game, not both. List one benefit and one cost of each. Which would you choose, and what is the opportunity cost?",
+            "answer": "lines",
+            "lines": 4
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Every choice costs something. Let's see how good you are at spotting it.",
+        "show": [
+          {
+            "text": "choose"
+          },
+          {
+            "text": "give up"
+          },
+          {
+            "text": "who pays?"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You could read, swim or skate. You swim. Skating was your second choice. What is the opportunity cost?",
+        "options": [
+          {
+            "text": "Swimming"
+          },
+          {
+            "text": "Skating"
+          },
+          {
+            "text": "Reading and skating"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "It's the best thing you gave up.",
+          "You couldn't have done both of the others. Which one would you have picked?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is it a positive incentive or a negative one?",
+        "bins": [
+          {
+            "text": "Positive"
+          },
+          {
+            "text": "Negative"
+          }
+        ],
+        "items": [
+          {
+            "text": "a fine for littering",
+            "bin": 1
+          },
+          {
+            "text": "a free pencil for every reader",
+            "bin": 0
+          },
+          {
+            "text": "a late fee",
+            "bin": 1
+          },
+          {
+            "text": "money back for bottles",
+            "bin": 0
+          }
+        ],
+        "hints": [
+          "Does it give something, or take something away?",
+          "Negative doesn't mean bad. It means a push away."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Hanoi paid for every rat's tail. What did the city really want?",
+        "options": [
+          {
+            "text": "More tails"
+          },
+          {
+            "text": "Longer tails"
+          },
+          {
+            "text": "Fewer rats"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Why were they worried about rats?",
+          "What they paid for wasn't what they wanted."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A coach gives a sticker for every lap, however slow. What will most runners do?",
+        "options": [
+          {
+            "text": "Run more laps, maybe slowly"
+          },
+          {
+            "text": "Run one lap very fast"
+          },
+          {
+            "text": "Stop running"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "What earns the sticker?",
+          "Does the rule say anything about speed?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Your neighbor does this. Is it a benefit or a cost to you?",
+        "bins": [
+          {
+            "text": "Benefit to me"
+          },
+          {
+            "text": "Cost to me"
+          }
+        ],
+        "items": [
+          {
+            "text": "plants a tree that shades your walk",
+            "bin": 0
+          },
+          {
+            "text": "plays drums at midnight",
+            "bin": 1
+          },
+          {
+            "text": "keeps bees that visit your apple tree",
+            "bin": 0
+          },
+          {
+            "text": "burns trash by your window",
+            "bin": 1
+          }
+        ],
+        "hints": [
+          "Did you choose it? How does it feel from your side of the fence?",
+          "Bees help apples to grow."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Entry is free, but the line takes 2 hours. What does it cost you?",
+        "options": [
+          {
+            "text": "Nothing"
+          },
+          {
+            "text": "Two hours you could have used for something else"
+          },
+          {
+            "text": "Only the bus home"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Can a thing cost something besides money?",
+          "What else could you do in that time?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You can find the hidden cost in a choice.",
+        "offscreen": "Look for one sign or poster that is trying to push you. Which way?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "k3-h01-l02",
+  "order": 2,
+  "title": "Who is in charge, and why?",
+  "strand": "history",
+  "domain": "Civics",
+  "standards": ["D2.Civ.1.K-2"],
+  "objective": "Your child takes a turn at being in charge and finds that it comes with a job to do for others. They name people in authority in places they know, and say what each one has to take care of.",
+  "objectiveChild": "I can name someone who is in charge and tell what their job is.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": ["A snack to share", "Two plates and two napkins", "A paper strip and tape", "16 small paper cards", "Paper and crayons"],
+  "vocabulary": [
+    { "word": "in charge", "meaning": "Having the job of deciding and taking care of something." },
+    { "word": "responsibility", "meaning": "Something that is your job to take care of." },
+    { "word": "mayor", "meaning": "A person who leads a town or city." }
+  ],
+  "prerequisites": ["k3-h01-l01"],
+  "checks": [
+    {
+      "id": "k3-h01-l02-c1",
+      "prompt": "Say: 'Tell me two people who are in charge in places we go. What does each of them have to do?'",
+      "lookFor": "Names two people, such as a bus driver and a librarian, and a real responsibility for each.",
+      "ifNotYet": "Next time you're out, stop and watch one person at work. Ask 'What are they taking care of?' and draw it together at home.",
+      "standards": ["D2.Civ.1.K-2"],
+      "milestone": "Names people in charge and tells their responsibilities."
+    },
+    {
+      "id": "k3-h01-l02-c2",
+      "prompt": "Say: 'Max is in charge of the paint at the art table. He keeps all of it for himself. Is he doing his job? What should he do?'",
+      "lookFor": "Says no, and that being in charge means making sure that everyone gets paint.",
+      "ifNotYet": "Make your child captain of a small job each day. Afterward ask 'What did you get to do? What did you have to do?'",
+      "standards": ["D2.Civ.1.K-2"],
+      "milestone": "Names people in charge and tells their responsibilities."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-h01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Who is in charge, and why?",
+        "instructions_parent": "Read each one aloud, and read both sides of the matching in number 3. Your child tells, circles, draws lines and draws. You can write down what they say.",
+        "items": [
+          { "type": "oral", "text": "Name someone who is in charge in a place you go. What do they have to take care of?" },
+          { "type": "choice", "text": "Who is in charge of keeping swimmers safe?", "choices": ["lifeguard", "mayor", "bus driver"] },
+          { "type": "match", "text": "Draw a line from each person to what they take care of.", "left": ["bus driver", "librarian", "doctor"], "right": ["books", "sick people", "the bus"] },
+          { "type": "problem", "text": "Draw a person in charge, doing their job.", "answer": "space", "space": 1.45 },
+          { "type": "choice", "text": "Zoe is the line leader. She runs ahead and leaves everybody behind. Is she doing her job? What should she do?", "choices": ["yes", "no"] }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 5,
+    "screens": [
+      { "type": "show", "say": "People in charge have a job to do for others. Let's think about who does what.", "show": [{ "picture": "teacher" }, { "picture": "doctor" }] },
+      {
+        "type": "choose",
+        "say": "Someone feels very sick. Who can help?",
+        "options": [{ "picture": "queen" }, { "picture": "doctor" }, { "picture": "teacher" }],
+        "answer": 1,
+        "hints": ["Who learned how to help sick people?", "This person might listen to your heart."]
+      },
+      {
+        "type": "choose",
+        "say": "What does a bus driver have to take care of?",
+        "options": [{ "text": "What riders eat for supper" }, { "text": "What riders wear" }, { "text": "Getting riders there safely" }],
+        "answer": 2,
+        "hints": ["What is the driver's job while the bus is moving?", "Which one happens on the bus?"]
+      },
+      {
+        "type": "sort",
+        "say": "You're Snack Captain. Is it something you get to do, or something you have to do for others?",
+        "bins": [{ "text": "Get to" }, { "text": "Have to" }],
+        "items": [
+          { "text": "Pick where you sit", "bin": 0 },
+          { "text": "Make sure everyone has some", "bin": 1 },
+          { "text": "Say when to start", "bin": 0 },
+          { "text": "Leave the table clean", "bin": 1 }
+        ],
+        "hints": ["Is it a fun choice, or a job that helps everyone?", "The have-to jobs would leave somebody unhappy if you skipped them."]
+      },
+      {
+        "type": "choose",
+        "say": "Why can a lifeguard tell a big grown-up to stop running?",
+        "options": [{ "text": "It is her job to keep people safe" }, { "text": "She is older" }, { "text": "She is louder" }],
+        "answer": 0,
+        "hints": ["Does being loud put you in charge?", "What was she put at the pool to do?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is a real mayor's job?",
+        "options": [{ "text": "Sleep in the big chair" }, { "text": "Listen and help the town decide" }, { "text": "Own all the houses" }],
+        "answer": 1,
+        "hints": ["Which one helps the people in the town?", "Goofy the dog could do one of these. A real mayor has to do more."]
+      },
+      { "type": "done", "say": "You know that being in charge is a job!", "offscreen": "Be the captain of one small job today. Tell someone what you have to take care of." }
+    ]
+  }
+}

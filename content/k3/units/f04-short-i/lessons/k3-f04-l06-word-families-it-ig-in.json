@@ -1,0 +1,289 @@
+{
+  "id": "k3-f04-l06",
+  "order": 6,
+  "title": "Word families: -it, -ig, -in",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 12,
+  "standards": ["RF.K.2.c", "RF.K.3.b", "PK.CS"],
+  "objective": "Your child blends a first sound with a word-family ending (/p/ + ig = pig), splits spoken words into first sound and ending (sit = /s/ + it), reads words in the -it, -ig and -in families, and sorts them by family.",
+  "objectiveChild": "I can read and make words in the -it, -ig and -in families.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Letter tiles (b, d, f, h, j, k, p, s, t, w)",
+    "Word cards: sit, kit, fit, bit, hit, pig, wig, dig, big, jig, pin, fin, tin, win, bin",
+    "Picture cards: pig, wig, pin, dig",
+    "Four paper cups (one for the ig cup, three for 'family houses')",
+    "Six index cards",
+    "Paper and a pencil",
+    "A pair of rolled-up socks"
+  ],
+  "manipulatives": [
+    "k3-pr-letter-tiles",
+    "k3-pr-word-cards",
+    "k3-pr-sorting-mats",
+    "k3-pr-picture-cards"
+  ],
+  "vocabulary": [
+    {"word": "word family", "meaning": "Words that end the same way, like sit, kit and fit."},
+    {"word": "rhyme", "meaning": "Words that sound the same at the end."},
+    {"word": "ending", "meaning": "The last part of a word."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f04-l06-c1",
+      "prompt": "Say: '/w/... in. What word?'",
+      "lookFor": "win",
+      "ifNotYet": "Do one more day of slide-on blending with tiles for one family at a time, then retry.",
+      "standards": ["RF.K.2.c", "RF.K.3.b", "PK.CS"],
+      "milestone": "4 of 4, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-f04-l06-c2",
+      "prompt": "Say: 'Chop the word dig into its first sound and its ending.'",
+      "lookFor": "/d/... ig",
+      "ifNotYet": "Do one more day of slide-on blending with tiles for one family at a time, then retry.",
+      "standards": ["RF.K.2.c", "RF.K.3.b", "PK.CS"],
+      "milestone": "4 of 4, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-f04-l06-c3",
+      "prompt": "Show 'kit'. 'Read it. What family?'",
+      "lookFor": "kit, the -it family",
+      "ifNotYet": "Do one more day of slide-on blending with tiles for one family at a time, then retry.",
+      "standards": ["RF.K.2.c", "RF.K.3.b", "PK.CS"],
+      "milestone": "4 of 4, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-f04-l06-c4",
+      "prompt": "Say: 'Tell me a word that rhymes with pig.'",
+      "lookFor": "Any -ig word (wig, big, dig, fig, jig) or a silly rhyme",
+      "ifNotYet": "Do one more day of slide-on blending with tiles for one family at a time, then retry.",
+      "standards": ["RF.K.2.c", "RF.K.3.b", "PK.CS"],
+      "milestone": "4 of 4, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-f04-l06-c5",
+      "prompt": "Bonus, not counted in the mastery rule: 'A big pig in a wig did a...' What word comes next? How do you know?",
+      "lookFor": "jig (any -ig word is a good guess). It rhymes with big, pig and wig.",
+      "ifNotYet": "Do one more day of slide-on blending with tiles for one family at a time, then retry.",
+      "standards": ["PK.CS", "RF.K.2.c"],
+      "milestone": "4 of 4, or 3 of 4 with quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f04-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Word Family Houses",
+        "instructions_parent": "Read each direction to your child. For the cut-and-sort, they read each word card themselves before gluing it under its family. For the circle row, say each picture's name; they circle the ones in the -ig family. For the last box, they write one more word for any family and draw it.",
+        "items": [
+          {
+            "type": "cut-sort",
+            "prompt": "Cut out the words. Read each one. Glue it in its family house.",
+            "categories": ["-it", "-ig", "-in"],
+            "cards": [
+              {"text": "kit"},
+              {"text": "fit"},
+              {"text": "wig"},
+              {"text": "jig"},
+              {"text": "tin"},
+              {"text": "bin"}
+            ]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the pictures in the -ig family.",
+            "pictures": ["pig", "fin", "wig", "sit", "dig"]
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Read the word. Draw a line to its picture.",
+            "left": ["pin", "sit", "pig"],
+            "right": ["pic:pig", "pic:pin", "pic:sit"]
+          },
+          {"type": "word-boxes", "picture": "fin", "boxes": 3},
+          {"type": "draw-box", "prompt": "Write a new word for one family. Draw it.", "lines": 1}
+        ]
+      }
+    ],
+    "manipulatives": [
+      "k3-pr-letter-tiles",
+      "k3-pr-word-cards",
+      "k3-pr-sorting-mats",
+      "k3-pr-picture-cards"
+    ]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Look at the middle letter. Read the word and tap its picture.",
+        "word": "fin",
+        "options": [{"picture": "fan"}, {"picture": "fin"}, {"picture": "fish"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Look at the middle letter. Read the word and tap its picture.",
+        "word": "fan",
+        "options": [{"picture": "fin"}, {"picture": "fan"}, {"picture": "fox"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the first sound and the ending. Tap the picture.",
+        "parts": ["p", "ig"],
+        "options": [{"picture": "pig"}, {"picture": "pin"}, {"picture": "pan"}],
+        "answer": 0,
+        "hints": [
+          "Say the two parts closer and closer together. What word do you hear?",
+          "Now say them fast, with no stop in the middle. Which picture is it?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the first sound and the ending. Tap the picture.",
+        "parts": ["f", "in"],
+        "options": [{"picture": "fan"}, {"picture": "fin"}, {"picture": "fish"}],
+        "answer": 1,
+        "hints": [
+          "Say the two parts closer and closer together. What word do you hear?",
+          "Now say them fast, with no stop in the middle. Which picture is it?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the first sound and the ending. Tap the picture.",
+        "parts": ["k", "it"],
+        "options": [{"picture": "kit"}, {"picture": "cat"}, {"picture": "kid"}],
+        "answer": 0,
+        "hints": [
+          "Say the two parts closer and closer together. What word do you hear?",
+          "Now say them fast, with no stop in the middle. Which picture is it?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the first sound and the ending. Tap the picture.",
+        "parts": ["w", "ig"],
+        "options": [{"picture": "web"}, {"picture": "wig"}, {"picture": "pig"}],
+        "answer": 1,
+        "hints": [
+          "Say the two parts closer and closer together. What word do you hear?",
+          "Now say them fast, with no stop in the middle. Which picture is it?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word. Change the first letter to make a new word. Make the word dig.",
+        "word": "dig",
+        "letters": ["d", "i", "g", "w", "p"],
+        "hints": [
+          "Say dig slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of dig? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word pin.",
+        "word": "pin",
+        "letters": ["p", "i", "n", "f", "t"],
+        "hints": [
+          "Say pin slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of pin? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word sit.",
+        "word": "sit",
+        "letters": ["s", "i", "t", "k", "h"],
+        "hints": [
+          "Say sit slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of sit? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Read each word. Put it in its family house.",
+        "bins": [{"text": "-it"}, {"text": "-ig"}, {"text": "-in"}],
+        "items": [
+          {"text": "sit", "bin": 0},
+          {"text": "big", "bin": 1},
+          {"text": "pin", "bin": 2},
+          {"text": "hit", "bin": 0},
+          {"text": "dig", "bin": 1},
+          {"text": "win", "bin": 2}
+        ],
+        "hints": ["Cover the first letter. What ending is left?", "Which house has that ending?"]
+      },
+      {
+        "type": "next-word",
+        "say": "Read the words. A talking computer guesses the next word from words it has heard. Let's guess too, then check. Read it: A big pig in a... What comes next?",
+        "words": "A big pig in a",
+        "options": [{"text": "web"}, {"text": "wag"}, {"text": "wig"}],
+        "answer": 2,
+        "hints": [
+          "Which word rhymes with big and pig?",
+          "Listen for -ig. Which word ends with -ig?"
+        ]
+      },
+      {
+        "type": "next-word",
+        "say": "Read it: A big pig in a wig did a... What comes next?",
+        "words": "A big pig in a wig did a",
+        "options": [{"text": "jig"}, {"text": "jog"}, {"text": "jam"}],
+        "answer": 0,
+        "hints": [
+          "Read each word. Which one rhymes with pig and wig?",
+          "Which word ends with -ig, like big, pig and wig?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to the word. Which picture rhymes with it? big Which one rhymes with big?",
+        "options": [{"picture": "pig"}, {"picture": "pin"}, {"picture": "bat"}],
+        "answer": 0,
+        "hints": [
+          "Say big. Now say each picture name. Which one sounds like big at the end?",
+          "Listen to the end of big: -ig. Which picture ends with -ig too?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "tin Which one rhymes with tin?",
+        "options": [{"picture": "sit"}, {"picture": "fin"}, {"picture": "fan"}],
+        "answer": 1,
+        "hints": [
+          "Say tin. Now say each picture name. Which one sounds like tin at the end?",
+          "Listen to the end of tin: -in. Which picture ends with -in too?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "fit Which one rhymes with fit?",
+        "options": [{"picture": "wig"}, {"picture": "kit"}, {"picture": "cat"}],
+        "answer": 1,
+        "hints": [
+          "Say fit. Now say each picture name. Which one sounds like fit at the end?",
+          "Listen to the end of fit: -it. Which picture ends with -it too?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Family Flip: Put one family chunk on the table. Stack first-letter tiles face down. Your child flips one, slides it on, blends, and says 'real' or 'silly'. Real words go in a pile; count them at the end."
+      }
+    ]
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "id": "g4-l01-l03",
+  "order": 3,
+  "title": "Progressive tenses and helping verbs",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.4.1.b", "L.4.1.c"],
+  "objective": "Your child forms and uses the progressive tenses for actions that are going on: past progressive (I was walking), present progressive (I am walking) and future progressive (I will be walking), with the right form of be and the right -ing spelling. Your child uses the helping verbs can, may and must, and also might, should and could, to show different conditions: being able, having permission, maybe happening, and having to.",
+  "objectiveChild": "I can say I was walking, I am walking and I will be walking, and use can, may and must to show what is possible, allowed or needed.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A plate with crumbs or a snack wrapper",
+    "3 or 4 stuffed animals or toy figures",
+    "A real or paper clock",
+    "Three sheets of paper",
+    "22 index cards",
+    "A marker",
+    "A pencil",
+    "Lined paper"
+  ],
+  "vocabulary": [
+    {"word": "progressive tense", "meaning": "A verb form that shows an action going on for a while: was walking, am walking, will be walking."},
+    {"word": "past progressive", "meaning": "An action that was going on in the past: I was reading when the phone rang."},
+    {"word": "present progressive", "meaning": "An action going on right now: I am reading."},
+    {"word": "future progressive", "meaning": "An action that will be going on in the future: I will be reading at bedtime."},
+    {"word": "helping verb", "meaning": "A verb that works with a main verb to show time or a condition, such as was, will, can, may or must."},
+    {"word": "condition", "meaning": "What is true about an action: whether you are able to, allowed to, might, or have to do it."}
+  ],
+  "prerequisites": ["g4-l01-l02", "g3-l01-l03"],
+  "checks": [
+    {
+      "id": "g4-l01-l03-c1",
+      "prompt": "Say: 'Use swim in each sentence, with the -ing form. Yesterday at noon, I ___. Right now, I ___. Tomorrow at noon, I ___.'",
+      "lookFor": "was swimming; am swimming; will be swimming, with the m doubled in swimming.",
+      "ifNotYet": "Play Verb time machine for a few days with two new verbs a day, saying each one in all three progressive tenses.",
+      "standards": ["L.4.1.b"],
+      "milestone": "Secure: all three forms right and spelled correctly."
+    },
+    {
+      "id": "g4-l01-l03-c2",
+      "prompt": "Say: 'Pick can, may or must. You ___ wear a seat belt in the car. My brother ___ ride a bike without training wheels now. Mom says we ___ have one cookie each.'",
+      "lookFor": "must (it is a rule); can (he is able to); may (it is allowed). Can for the cookies is common in talk; ask which word shows permission.",
+      "ifNotYet": "For a few days, sort one or two family rules and skills a day into three columns: able (can), allowed (may) and have to (must).",
+      "standards": ["L.4.1.c"],
+      "milestone": "Secure: all three right, with the reason for one."
+    },
+    {
+      "id": "g4-l01-l03-c3",
+      "prompt": "Say: 'Finish this sentence with a past progressive verb and the word when: I was ___ when ___.' Then: 'Tell me one thing you might do this weekend and one thing you must do.'",
+      "lookFor": "A sentence such as I was brushing my teeth when the lights went out, and two sentences with might and must used to show maybe and have to.",
+      "ifNotYet": "At dinner for a few days, tell an interrupted moment from your day (I was cooking when the doorbell rang) and have your child tell one too.",
+      "standards": ["L.4.1.b", "L.4.1.c"],
+      "milestone": "Secure: a correct past progressive sentence and correct use of might and must."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-l01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Progressive tenses and helping verbs",
+        "instructions_parent": "Read the directions aloud if it helps. Your child writes each answer in the blank, on the line or by circling.",
+        "items": [
+          {"type": "problem", "text": "Past progressive of jump: Aiyana and Rosa ___ on the trampoline when it started to rain.", "answer": "none"},
+          {"type": "problem", "text": "Present progressive of write: I ___ a thank-you letter to my aunt.", "answer": "none"},
+          {"type": "problem", "text": "Future progressive of visit: Next week, we ___ Grandpa in Ohio.", "answer": "none"},
+          {"type": "problem", "text": "Fix the verb: Dmitri and his dad was singing in the car.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fix the spelling: Femi is hoping to win, and his sister is runing to catch up.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Finish with a past progressive verb: I ___ when the storm knocked out the power.", "answer": "none"},
+          {"type": "problem", "text": "Pick can, may or must: Visitors ___ sign in at the front desk.", "answer": "none"},
+          {"type": "problem", "text": "Pick can, may or must: Penguins ___ swim, but they ___ not fly.", "answer": "none"},
+          {"type": "problem", "text": "Pick might or must: Bring an umbrella because it ___ rain this afternoon.", "answer": "none"},
+          {"type": "problem", "text": "Write two sentences about tomorrow, one with will be and an -ing verb, one with might.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Progressive verbs show an action going on: was walking, am walking, will be walking. Can, may and must show what you are able, allowed or have to do.", "show": {"text": "I was reading when the phone rang."}},
+      {
+        "type": "choose",
+        "say": "Which one fits? Right now, the kids ___ soccer in the park.",
+        "options": [{"text": "were playing"}, {"text": "are playing"}, {"text": "will be playing"}],
+        "answer": 1,
+        "hints": ["Right now means past, present or future?", "Which choice uses am, is or are with the -ing verb?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one fits? Yesterday at noon, I ___ lunch when the doorbell rang.",
+        "options": [{"text": "was eating"}, {"text": "am eating"}, {"text": "will be eating"}],
+        "answer": 0,
+        "hints": ["Yesterday means past, present or future?", "Which choice uses was or were with the -ing verb?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one fits? At this time tomorrow, we ___ on an airplane.",
+        "options": [{"text": "were flying"}, {"text": "are flew"}, {"text": "will be flying"}],
+        "answer": 2,
+        "hints": ["Tomorrow means past, present or future?", "Which choice uses will be with the -ing verb?"]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each verb: past, present or future progressive?",
+        "bins": [{"text": "Past"}, {"text": "Present"}, {"text": "Future"}],
+        "items": [{"text": "was running", "bin": 0}, {"text": "is reading", "bin": 1}, {"text": "will be swimming", "bin": 2}, {"text": "were singing", "bin": 0}, {"text": "am cooking", "bin": 1}, {"text": "will be sleeping", "bin": 2}],
+        "hints": ["Look only at the helping verbs. Which ones are was and were?", "Am, is and are mean now. Will be means later."]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is written correctly?",
+        "options": [{"text": "She was ride her bike."}, {"text": "She riding her bike."}, {"text": "She was riding her bike."}],
+        "answer": 2,
+        "hints": ["A progressive verb needs two parts. Which ones have a helping verb and an -ing verb?", "Ride ends in e. What happens to the e when we add -ing?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which helping verb fits? You ___ wear a helmet when you ride your bike. It is the rule.",
+        "options": [{"text": "may"}, {"text": "must"}, {"text": "can"}],
+        "answer": 1,
+        "hints": ["Is this something you are able to do, allowed to do or have to do?", "Which helping verb means have to?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which helping verb fits? Dad says we ___ stay up late tonight. We have his permission.",
+        "options": [{"text": "may"}, {"text": "must"}],
+        "answer": 0,
+        "hints": ["Does permission mean you have to, or that you are allowed to?", "Which helping verb means allowed to?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which helping verb fits? My little brother ___ tie his shoes now. He learned last week.",
+        "options": [{"text": "must"}, {"text": "may"}, {"text": "can"}],
+        "answer": 2,
+        "hints": ["Is this about a rule, permission or a skill?", "Which helping verb means is able to?"]
+      },
+      {"type": "done", "say": "You showed actions going on in the past, present and future, and you used can, may and must with care.", "offscreen": "Tell someone what you were doing at breakfast, what you are doing now and what you will be doing at bedtime."}
+    ]
+  }
+}

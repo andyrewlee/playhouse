@@ -1,0 +1,385 @@
+{
+  "id": "k3-f09-l06",
+  "order": 6,
+  "title": "Read the book: Jake and the Kite",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 29,
+  "standards": [
+    "RF.K.4"
+  ],
+  "objective": "Your child reads a 10-page decodable book that uses only patterns they have been taught (short-vowel CVC words, open-syllable words like go and he, silent e words like Jake, kite, came and gave) and their heart words, including the new she, they, are and what. They read with their finger under the words, reread for smoothness, and answer questions and retell the story in order to show they understood it.",
+  "objectiveChild": "I can read the book Jake and the Kite and tell what happened.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Decodable book: Jake and the Kite (print and fold the F09 mini-book)",
+    "Story map and retell cards",
+    "Sight word cards: she, they, are, what, said, look, here, play, you",
+    "8 index cards for the stepping stones",
+    "A blue towel to be the lake",
+    "A sticky note and a pencil",
+    "Letter tiles",
+    "Paper, 2 paper clips and 10 index cards for Kite Climb",
+    "Crayons for illustrating the mini-book"
+  ],
+  "manipulatives": [
+    "k3-pr-decodable-books",
+    "k3-pr-story-map",
+    "k3-pr-sight-word-cards"
+  ],
+  "vocabulary": [
+    {
+      "word": "kite",
+      "meaning": "A toy on a long string that flies in the wind."
+    },
+    {
+      "word": "tug",
+      "meaning": "A quick, hard pull."
+    },
+    {
+      "word": "retell",
+      "meaning": "Tell what happened in a story, in order, in your own words."
+    }
+  ],
+  "checks": [
+    {
+      "id": "k3-f09-l06-c1",
+      "prompt": "Point to page 7. 'Read this page.'",
+      "lookFor": "Big Pig gave the pine a tug. Here is the kite!",
+      "ifNotYet": "Reread the book together on another day, with you reading a page and your child reading the next. Practice any silent e words they missed with the e wand before the unit check.",
+      "standards": [
+        "RF.K.4"
+      ],
+      "milestone": "Page read with no more than 1 error, and 2 of 3 questions answered correctly."
+    },
+    {
+      "id": "k3-f09-l06-c2",
+      "prompt": "'Where did Jake and Bud go?'",
+      "lookFor": "To the lake.",
+      "ifNotYet": "Reread the book together on another day, with you reading a page and your child reading the next. Practice any silent e words they missed with the e wand before the unit check.",
+      "standards": [
+        "RF.K.4"
+      ],
+      "milestone": "Page read with no more than 1 error, and 2 of 3 questions answered correctly."
+    },
+    {
+      "id": "k3-f09-l06-c3",
+      "prompt": "'What happened to the kite?'",
+      "lookFor": "It came down and got stuck in a pine (tree).",
+      "ifNotYet": "Reread the book together on another day, with you reading a page and your child reading the next. Practice any silent e words they missed with the e wand before the unit check.",
+      "standards": [
+        "RF.K.4"
+      ],
+      "milestone": "Page read with no more than 1 error, and 2 of 3 questions answered correctly."
+    },
+    {
+      "id": "k3-f09-l06-c4",
+      "prompt": "'How did the story end?'",
+      "lookFor": "Meg came, they ran home, Jake said it was a fine kite (any of these).",
+      "ifNotYet": "Reread the book together on another day, with you reading a page and your child reading the next. Practice any silent e words they missed with the e wand before the unit check.",
+      "standards": [
+        "RF.K.4"
+      ],
+      "milestone": "Page read with no more than 1 error, and 2 of 3 questions answered correctly."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/k3-f09-l06.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Jake and the Kite",
+        "instructions_parent": "Read each direction to your child. They read the sentences from the book themselves and draw a picture for each one. For the last box, they draw their favorite part and tell you about it; write their words on the lines, or let them write one word themselves.",
+        "items": [
+          {
+            "type": "read-sentence",
+            "sentence": "Jake got a red kite.",
+            "prompt": "Read it. Draw it."
+          },
+          {
+            "type": "read-sentence",
+            "sentence": "The kite came down.",
+            "prompt": "Read it. Draw it."
+          },
+          {
+            "type": "read-sentence",
+            "sentence": "Big Pig gave the pine a tug.",
+            "prompt": "Read it. Draw it."
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Read the word. Draw a line to its picture.",
+            "left": [
+              "kite",
+              "lake",
+              "pine",
+              "home"
+            ],
+            "right": [
+              "pic:home",
+              "pic:pine",
+              "pic:kite",
+              "pic:lake"
+            ]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw your favorite part of the story. Tell about it.",
+            "lines": 2
+          }
+        ]
+      }
+    ],
+    "manipulatives": [
+      "k3-pr-decodable-books",
+      "k3-pr-story-map",
+      "k3-pr-sight-word-cards"
+    ]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Warm up with your heart words. Listen. Tap the word I say. Tap the word: she.",
+        "word": "she",
+        "options": [
+          {
+            "text": "she"
+          },
+          {
+            "text": "see"
+          },
+          {
+            "text": "he"
+          },
+          {
+            "text": "the"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Look at the first letter of each word. she starts with s. Which words start with s?",
+          "Now check every letter, one at a time: s, h, e. Which word has all of them?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: they.",
+        "word": "they",
+        "options": [
+          {
+            "text": "they"
+          },
+          {
+            "text": "the"
+          },
+          {
+            "text": "to"
+          },
+          {
+            "text": "here"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Look at the first letter of each word. they starts with t. Which words start with t?",
+          "Now look at the last letter. they ends with y. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "story",
+        "say": "Read the book Jake and the Kite. Jake and the Kite",
+        "pages": [
+          {
+            "say": "The fox is Jake. Jake got a kite. It is a red kite.",
+            "text": "The fox is Jake. Jake got a kite. It is a red kite.",
+            "picture": "kite"
+          },
+          {
+            "say": "Jake and Bud go to the lake.",
+            "text": "Jake and Bud go to the lake.",
+            "picture": "lake"
+          },
+          {
+            "say": "Up, up, up! The kite is up!",
+            "text": "Up, up, up! The kite is up!"
+          },
+          {
+            "say": "Look! The kite can dive and bob.",
+            "text": "Look! The kite can dive and bob."
+          },
+          {
+            "say": "No, no! The kite came down.",
+            "text": "No, no! The kite came down."
+          },
+          {
+            "say": "It is in a pine. Jake is sad.",
+            "text": "It is in a pine. Jake is sad.",
+            "picture": "pine"
+          },
+          {
+            "say": "Big Pig gave the pine a tug. Here is the kite!",
+            "text": "Big Pig gave the pine a tug. Here is the kite!"
+          },
+          {
+            "say": "Jake is not sad. He can go and play.",
+            "text": "Jake is not sad. He can go and play."
+          },
+          {
+            "say": "Meg came. She said, \"What a cute kite!\"",
+            "text": "Meg came. She said, \"What a cute kite!\""
+          },
+          {
+            "say": "They ran home. \"You are a fine kite,\" said Jake.",
+            "text": "They ran home. \"You are a fine kite,\" said Jake.",
+            "picture": "home"
+          }
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the story in order.",
+        "items": [
+          {
+            "picture": "kite",
+            "text": "Jake got a kite."
+          },
+          {
+            "picture": "pine",
+            "text": "The kite came down."
+          },
+          {
+            "picture": "home",
+            "text": "They ran home."
+          }
+        ],
+        "hints": [
+          "What happened at the very start?",
+          "What happened at the very end? Put that last, then fill in the middle."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the story in order.",
+        "items": [
+          {
+            "picture": "lake",
+            "text": "Jake and Bud go to the lake."
+          },
+          {
+            "picture": "pig",
+            "text": "Big Pig gave the pine a tug."
+          },
+          {
+            "picture": "hen",
+            "text": "Meg came."
+          }
+        ],
+        "hints": [
+          "What happened at the very start?",
+          "What happened at the very end? Put that last, then fill in the middle."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the story in order.",
+        "items": [
+          {
+            "picture": "kite",
+            "text": "Up, up, up!"
+          },
+          {
+            "picture": "pine",
+            "text": "It is in a pine."
+          },
+          {
+            "text": "Here is the kite!"
+          }
+        ],
+        "hints": [
+          "What happened at the very start?",
+          "What happened at the very end? Put that last, then fill in the middle."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to the question. Tap the answer. Where did Jake and Bud go?",
+        "options": [
+          {
+            "picture": "lake"
+          },
+          {
+            "picture": "school"
+          },
+          {
+            "picture": "farm"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Think back to the book. What happened in that part?",
+          "Find that page and read it again. What does it say?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Where did the kite get stuck?",
+        "options": [
+          {
+            "picture": "house"
+          },
+          {
+            "picture": "pine"
+          },
+          {
+            "picture": "car"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Think back to the book. What happened in that part?",
+          "Find that page and read it again. What does it say?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How did Jake feel when the kite came down?",
+        "options": [
+          {
+            "picture": "happy"
+          },
+          {
+            "picture": "sleepy"
+          },
+          {
+            "picture": "sad"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Think back to the book. What happened in that part?",
+          "Find that page and read it again. What does it say?"
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Tell the story in your own words. Tell what happened to Jake's kite, from the beginning to the end."
+      },
+      {
+        "type": "say-aloud",
+        "say": "What would you do if your kite got stuck in a tree?"
+      },
+      {
+        "type": "say-aloud",
+        "say": "Read your favorite page in your best storyteller voice."
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Paper kite run: Fold a paper into a simple kite shape, tape a string to it and let your child decorate it. Run outside or down a hallway so it flies behind them. Act out the story: the kite goes up, up, up, then comes down. They retell what happened to Jake as they play."
+      }
+    ]
+  }
+}

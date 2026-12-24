@@ -1,0 +1,120 @@
+{
+  "id": "g3-s01-l04",
+  "order": 4,
+  "title": "A magnet solves a problem",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["3-PS2-4", "3-5-ETS1-1"],
+  "objective": "Your child describes a small problem that a magnet could solve, says what a good answer must do and what the limits are, and builds and tests a magnet latch for a box. They then find and write up a magnet problem of their own.",
+  "objectiveChild": "I can describe a problem a magnet could solve, and say how I would know it was fixed.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "Two hard fridge magnets, too big to swallow",
+    "About 8 steel paper clips",
+    "A tall, clear plastic cup of water",
+    "A small empty box, such as a tea or cereal box",
+    "Tape and scrap cardboard",
+    "A large piece of thin cardboard and a marker",
+    "Scissors (for a grown-up)",
+    "Paper, a pencil and a clock"
+  ],
+  "vocabulary": [
+    { "word": "engineer", "meaning": "A person who solves problems by designing things." },
+    { "word": "design", "meaning": "To plan how something will look and work." },
+    { "word": "criteria", "meaning": "What a good answer must do. They tell you what counts as success." },
+    { "word": "limits", "meaning": "What holds a design back, such as time, money or materials." },
+    { "word": "latch", "meaning": "Something that keeps a door or lid shut until you open it." }
+  ],
+  "prerequisites": ["g3-s01-l03"],
+  "checks": [
+    {
+      "id": "g3-s01-l04-c1",
+      "prompt": "Say: 'Tell me about a problem in our home that a magnet could solve. How would the magnet help?'",
+      "lookFor": "A real problem, not just an invention, and a sensible use of a magnet's pull on steel or its push on another magnet.",
+      "ifNotYet": "Point out two magnets that already have jobs at home, such as the fridge door, and ask what would go wrong without them. Then look for a new problem together.",
+      "standards": ["3-PS2-4"],
+      "milestone": "Describes a problem magnets could solve, with success and limits."
+    },
+    {
+      "id": "g3-s01-l04-c2",
+      "prompt": "Say: 'My lunch box keeps popping open in my bag. What must a good latch do? What limits could there be?'",
+      "lookFor": "At least one thing you could test, such as staying shut when the bag is shaken, and at least one limit, such as cost, size or time.",
+      "ifNotYet": "Act the problem out with a real box. Ask 'What do you wish it did?' for success and 'What can't we use or spend?' for limits.",
+      "standards": ["3-5-ETS1-1"],
+      "milestone": "Describes a problem magnets could solve, with success and limits."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-s01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "A magnet solves a problem",
+        "instructions_parent": "Keep the design sheets out of sight. Your child writes from memory. Questions 6 to 8 have many right answers, so listen for the reasons.",
+        "items": [
+          { "type": "problem", "text": "What does an engineer do?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Name two things a magnet can do that tape can't.", "answer": "lines", "lines": 2 },
+          { "type": "choice", "text": "A family says, \"Our cupboard door swings open and the dog gets in.\" Which is the best \"It must\" for this problem?", "choices": ["It must be nice.", "It must stay shut when the dog pushes it.", "It must be made by Friday."] },
+          { "type": "choice", "text": "\"We have only 2 magnets and 10 minutes.\" What does this tell you?", "choices": ["what success looks like", "what the limits are"] },
+          { "type": "problem", "text": "A box latch stays shut when the box is turned over, but a child can't pull it open. What would you change, and why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a design that uses a magnet to keep a pencil from rolling off a desk. Label the magnet and what it pulls on.", "answer": "space", "space": 1.6 },
+          { "type": "problem", "text": "Two toy boats keep bumping and scratching each other. How could magnets help? Which way would you turn them?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Think of a problem magnets could solve in a car, a school or a shop. Write the problem, one thing the answer must do, and one limit.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Engineers say what the problem is before they build. Let's think like one.", "show": [{ "text": "problem" }, { "text": "design" }, { "text": "test" }] },
+      {
+        "type": "order",
+        "say": "Put the engineer's steps in order.",
+        "items": [{ "text": "Say what the problem is" }, { "text": "Plan and build an answer" }, { "text": "Test it" }, { "text": "Use the test to make it better" }],
+        "hints": ["Can you build an answer before you know the problem?", "You need something built before you can test it."]
+      },
+      {
+        "type": "choose",
+        "say": "Which problem could a magnet help with most?",
+        "options": [{ "text": "Milk goes sour" }, { "text": "Paper bags tear" }, { "text": "Steel screws roll off the workbench" }],
+        "answer": 2,
+        "hints": ["What do magnets pull on?", "Look for something made of steel."]
+      },
+      {
+        "type": "sort",
+        "say": "You are designing a latch for a box. Is each one what it must do, or a limit?",
+        "bins": [{ "text": "It must" }, { "text": "Limit" }],
+        "items": [
+          { "text": "stay shut when it's shaken", "bin": 0 },
+          { "text": "we have only one dollar", "bin": 1 },
+          { "text": "open with one finger", "bin": 0 },
+          { "text": "we have only 10 minutes", "bin": 1 }
+        ],
+        "hints": ["Does it tell you what the latch does, or what you have to work with?", "Money and time are limits."]
+      },
+      {
+        "type": "choose",
+        "say": "You tape a magnet to a box. What should go on the cardboard door so that the magnet can hold it?",
+        "options": [{ "text": "a steel paper clip" }, { "text": "a plastic button" }, { "text": "kitchen foil" }],
+        "answer": 0,
+        "hints": ["Does a magnet pull on every metal?", "Magnets pull steel. Foil is aluminum."]
+      },
+      {
+        "type": "choose",
+        "say": "Your magnet latch is so strong that nobody can open the box. What is the best next step?",
+        "options": [{ "text": "Add another magnet" }, { "text": "Make the pull weaker and test again" }, { "text": "Throw the box away" }],
+        "answer": 1,
+        "hints": ["What must a latch do besides stay shut?", "It needs to hold, and to let go. Which change helps it let go?"]
+      },
+      {
+        "type": "choose",
+        "say": "You want two toy cars to push apart before they bump. What could you put on them?",
+        "options": [{ "text": "a magnet on one and a paper clip on the other" }, { "text": "paper clips on both" }, { "text": "magnets with matching poles facing" }],
+        "answer": 2,
+        "hints": ["Which two things can push each other away?", "Matching poles push. Different poles pull."]
+      },
+      { "type": "done", "say": "You can turn a grumble into a problem worth solving!", "offscreen": "Ask someone at home what annoys them. Say what the problem is, and one thing a good answer must do." }
+    ]
+  }
+}

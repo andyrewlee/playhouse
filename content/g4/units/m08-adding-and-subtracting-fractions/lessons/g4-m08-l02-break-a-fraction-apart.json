@@ -1,0 +1,169 @@
+{
+  "id": "g4-m08-l02",
+  "order": 2,
+  "title": "Break a fraction apart",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NF.B.3.b", "MP7"],
+  "objective": "Your child breaks a fraction into a sum of fractions with the same denominator in more than one way, and writes each way as an equation: 3/8 = 1/8 + 1/8 + 1/8 = 1/8 + 2/8. They break 1 whole into parts too (1 = 2/6 + 4/6), find a missing part, and explain each way with a drawing.",
+  "objectiveChild": "I can break a fraction into smaller fractions in different ways and write each way as an equation.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "An empty egg carton with 12 cups",
+    "Dried beans",
+    "Dried pasta",
+    "Coins",
+    "2 paper strips of the same length",
+    "Colored pencils",
+    "2 paper bags or socks",
+    "A timer",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "decompose", "meaning": "Break a number into smaller parts that add up to it, such as 5/6 = 2/6 + 3/6."},
+    {"word": "sum", "meaning": "The answer when you add. 1/8 + 2/8 is a sum, and it equals 3/8."},
+    {"word": "equation", "meaning": "A number sentence with an equal sign that shows two amounts are the same, such as 3/8 = 1/8 + 2/8."},
+    {"word": "unit fraction", "meaning": "A fraction with 1 on top, such as 1/8. It is one piece of the whole."}
+  ],
+  "prerequisites": ["g4-m08-l01"],
+  "checks": [
+    {
+      "id": "g4-m08-l02-c1",
+      "prompt": "Write 5/8 on paper. Say: 'Break 5/8 into a sum of eighths in three different ways. Write an equation for each.'",
+      "lookFor": "Any three, such as 5/8 = 1/8 + 1/8 + 1/8 + 1/8 + 1/8, 5/8 = 2/8 + 3/8 and 5/8 = 1/8 + 4/8. Every part is in eighths and the numerators add to 5.",
+      "ifNotYet": "Give your child 5 loose eighth pieces and ask them to split the pile into two groups, then write what they did. Do one fraction a day for a week, then ask again.",
+      "standards": ["4.NF.B.3.b"],
+      "milestone": "All checks right on one day, each with an equation."
+    },
+    {
+      "id": "g4-m08-l02-c2",
+      "prompt": "Write 1 = 3/10 + ? on paper. Say: 'What fraction is missing? How do you know?'",
+      "lookFor": "7/10. A whole is 10/10, and 3/10 + 7/10 = 10/10.",
+      "ifNotYet": "Lay out a strip in tenths, shade 3 pieces and ask 'How many pieces are not shaded? What is the whole strip in tenths?' Ask again with fifths and sixths on a new day.",
+      "standards": ["4.NF.B.3.b"],
+      "milestone": "All checks right on one day, each with an equation."
+    },
+    {
+      "id": "g4-m08-l02-c3",
+      "prompt": "Say: 'Rosa says 4/6 = 2/3 + 2/3, because 2 + 2 = 4. Is Rosa right?'",
+      "lookFor": "No. The parts must be sixths to add up to sixths. 2/3 + 2/3 is more than a whole. Ways that work: 4/6 = 2/6 + 2/6 or 1/6 + 3/6.",
+      "ifNotYet": "Draw a strip in sixths and shade 4. Ask 'Can you circle the shaded pieces in two groups? What fraction is each group?' Ask again on a new day.",
+      "standards": ["4.NF.B.3.b"],
+      "milestone": "All checks right on one day, each with an equation."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m08-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Break a fraction apart",
+        "instructions_parent": "Your child writes each answer as an equation, in the box or on the line. Fraction strips or a drawn strip help with 3, 6 and 10.",
+        "items": [
+          {"type": "equation", "expression": "2/5 = 1/5 + ___"},
+          {"type": "problem", "text": "Tariq eats 4/8 of a pizza, one slice at a time. Write 4/8 as a sum of unit fractions.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Mei needs 3/4 cup of milk for pancakes. Write 3/4 as a sum in two different ways.", "answer": "lines", "lines": 2},
+          {"type": "equation", "expression": "7/10 = 3/10 + ___", "text": "Obi has read 7/10 of his book: 3/10 last week and the rest this week."},
+          {"type": "equation", "expression": "1 = 5/8 + ___", "text": "A sandwich is cut into 8 equal pieces. Lucia eats 5/8 of it and her dad eats the rest."},
+          {"type": "problem", "text": "An egg carton has 6 of its 12 cups filled, some with brown eggs and some with white. Write 6/12 as a sum of two fractions in three different ways.", "answer": "lines", "lines": 2},
+          {"type": "equation", "expression": "9/10 = ___ + 2/10 + 3/10"},
+          {"type": "problem", "text": "Write 5/6 as a sum of three fractions.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Is 6/8 = 3/4 + 3/4 true? Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Find every way to break 4/6 into two parts (count 1/6 + 3/6 and 3/6 + 1/6 as different ways). How many are there?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "You can break a fraction into smaller parts with the same denominator. 3/8 is 1/8 + 1/8 + 1/8. It is also 1/8 + 2/8.", "show": [{"text": "3/8 = 1/8 + 1/8 + 1/8"}, {"text": "3/8 = 1/8 + 2/8"}]},
+      {
+        "type": "choose",
+        "say": "Which sum equals 4/5?",
+        "options": [{"text": "1/5 + 2/5"}, {"text": "1/5 + 3/5"}, {"text": "2/5 + 2/10"}],
+        "answer": 1,
+        "hints": [
+          "Add the numerators of each sum. Which one makes 4 fifths?",
+          "All the parts must be fifths. Which sum has only fifths and makes 4 of them?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "3/8 = 1/8 + ? What fraction is missing?",
+        "options": [{"text": "3/8"}, {"text": "2/0"}, {"text": "2/8"}],
+        "answer": 2,
+        "hints": [
+          "3 eighths take away 1 eighth leaves how many eighths?",
+          "The missing part is in eighths too. How many pieces does it need?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "7 twelfths is 3 twelfths plus how many twelfths?",
+        "a": 3,
+        "b": 4,
+        "op": "+",
+        "unknown": "b",
+        "resultFirst": true,
+        "options": [4, 10, 5],
+        "answer": 4,
+        "hints": [
+          "Count on from 3 twelfths up to 7 twelfths.",
+          "How many pieces do you add to 3 pieces to make 7 pieces?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is NOT a way to make 5/6?",
+        "options": [{"text": "2/6 + 3/6"}, {"text": "1/6 + 4/6"}, {"text": "2/3 + 3/3"}, {"text": "1/6 + 1/6 + 3/6"}],
+        "answer": 2,
+        "hints": [
+          "Check the denominators first. Are all the parts sixths?",
+          "2/3 + 3/3 is more than a whole. Can that be 5/6?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A whole strip is cut into tenths. 1 = 6/10 + ? What fraction is missing?",
+        "options": [{"text": "4/10"}, {"text": "6/10"}, {"text": "5/10"}],
+        "answer": 0,
+        "hints": [
+          "How many tenths make the whole strip?",
+          "10 tenths take away 6 tenths leaves how many tenths?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which equation breaks 4/6 into unit fractions?",
+        "options": [{"text": "4/6 = 2/6 + 2/6"}, {"text": "4/6 = 1/6 + 1/6 + 1/6 + 1/6"}, {"text": "4/6 = 1/6 + 3/6"}],
+        "answer": 1,
+        "hints": [
+          "A unit fraction has 1 on top. Which equation uses only parts with 1 on top?",
+          "Unit fractions of 4/6 are single sixths. How many do you need?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the sums. Which ones equal 5/8, and which do not?",
+        "bins": [{"text": "Equals 5/8"}, {"text": "Does not"}],
+        "items": [
+          {"text": "2/8 + 3/8", "bin": 0},
+          {"text": "4/8 + 1/8", "bin": 0},
+          {"text": "2/8 + 2/8", "bin": 1},
+          {"text": "1/8 + 1/8 + 3/8", "bin": 0},
+          {"text": "3/8 + 3/8", "bin": 1}
+        ],
+        "hints": [
+          "Add the numerators of each sum. Do they make 5?",
+          "All of these are eighths, so only the number of pieces matters. Find the ones with 5 pieces."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You broke fractions apart in more than one way.",
+        "offscreen": "Pick a fraction like 6/8. Write as many ways to break it apart as you can in two minutes. Ask a grown-up to check each one."
+      }
+    ]
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "id": "g8-w03-l06",
+  "order": 6,
+  "title": "Connecting ideas, qualifying views and judging motives",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["SL.8.1.c", "SL.8.1.d", "SL.8.2"],
+  "objective": "Your child analyzes the purpose of information about one local issue presented in different media (an ad, a campaign flyer, a radio interview and a newspaper table) and evaluates the motive behind each: commercial, political or social. In discussion, they pose questions that connect the ideas of several speakers, respond with relevant evidence, and when new information arrives, acknowledge it and either qualify their view or justify keeping it.",
+  "objectiveChild": "I can judge why information was presented and who benefits, ask questions that connect several speakers' ideas, and qualify or justify my view when new evidence comes in.",
+  "durationMin": 45,
+  "sessions": 2,
+  "materials": [
+    "The four media pieces and the discussion transcript about the Larkfield data center in this lesson, copied or printed in large type",
+    "A piece of junk mail or a store flyer",
+    "A new information card written from this lesson",
+    "A large bowl",
+    "A 1-cup measuring cup",
+    "A tablespoon",
+    "A pitcher of water",
+    "A sheet of paper for a media motive chart",
+    "Sticky notes",
+    "Index cards",
+    "A pencil",
+    "A calculator",
+    "An ad, a political flyer or mailer, and a news article with a chart about the same issue, from your mail, a newspaper or a news site"
+  ],
+  "vocabulary": [
+    {"word": "medium", "meaning": "A way information reaches you, such as a video, a printed flyer, a radio interview or a table of numbers; the plural is media."},
+    {"word": "purpose", "meaning": "What a piece of information is trying to do: inform, persuade, sell or warn."},
+    {"word": "motive", "meaning": "The reason behind the purpose: what the maker stands to gain."},
+    {"word": "commercial motive", "meaning": "Wanting to make money or win business."},
+    {"word": "political motive", "meaning": "Wanting to win votes, power or a government decision."},
+    {"word": "social motive", "meaning": "Wanting to protect or improve a community, a group or a cause, rather than to make money or win office."},
+    {"word": "qualify", "meaning": "To keep your view but add limits or conditions because of new evidence, such as only if or less strongly."},
+    {"word": "justify", "meaning": "To explain with evidence why you are keeping your view after hearing new information."}
+  ],
+  "prerequisites": ["g8-w03-l05", "g7-w03-l06"],
+  "checks": [
+    {
+      "id": "g8-w03-l06-c1",
+      "prompt": "Say: 'For each of the four media pieces about the data center, tell me its purpose, its motive, and one thing it shows clearly or leaves out. Which one would you trust most for the facts, and why?'",
+      "lookFor": "The ad: to persuade, commercial (the company wants approval), highlights jobs and green energy and leaves out water use and noise; the flyer: to persuade voters, political (Dana Ruiz wants votes), uses the 1 million gallon peak as if it were every day and leaves out the 300,000 gallon average; the radio interview: to warn, social (the neighborhood association wants quiet nights), gives firsthand detail about noise from another town but is one person's experience; the newspaper table: to inform, shows numbers side by side (300,000 is about 7.5 percent of the town's 4 million gallons a day); and the table trusted most for facts because it has no stake in the outcome and gives both the average and the peak.",
+      "ifNotYet": "Take one piece at a time with three questions: 'Who made this? What do they want me to do? What do they gain if I do it?' Then ask 'What number or fact would the other side want to add?'",
+      "standards": ["SL.8.2"],
+      "milestone": "Analyzes the purpose of information in diverse media and formats and evaluates the motives behind its presentation."
+    },
+    {
+      "id": "g8-w03-l06-c2",
+      "prompt": "Hold a 10 minute discussion of 'Should Larkfield approve the data center?' with two other speakers, or with you playing two speakers who disagree. Make sure each speaker gives a different reason. Partway through, hand over the new information card. Give no reminders. At the end ask: 'What do you think now, and why?'",
+      "lookFor": "At least one question that connects the ideas of two or more speakers (for example 'You said jobs matter most and you said water is the problem. Could the town approve it only with a water limit?'); responses with relevant evidence from the media pieces; the new information acknowledged out loud; and a view qualified with a condition or limit, or kept and justified with evidence, without ignoring the card.",
+      "ifNotYet": "Pause after two speakers and ask 'What do their two ideas have in common, or where do they clash? Ask one question that uses both.' For the new card, give the starters 'That's new information. It changes my view because...' and 'That's new, but I still think... because...'",
+      "standards": ["SL.8.1.c", "SL.8.1.d"],
+      "milestone": "Poses questions that connect several speakers' ideas, responds with relevant evidence, and qualifies or justifies views in light of new evidence."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-w03-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Connecting ideas, qualifying views and judging motives",
+        "instructions_parent": "Reread the four media pieces and the family discussion together. Then your child answers each item in writing on the page. Items 7 and 8 use the media pieces you collected for day 2; item 8 is the family discussion, so tick Done when it is over.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "For each, name the motive (commercial, political or social):\n(a) ______________ a sports drink ad with a famous athlete\n(b) ______________ a poster from a group trying to save a local wetland\n(c) ______________ a mailer that says \"Re-elect Mayor Chen.\"", "answer": "none"},
+          {"type": "problem", "text": "Your neighbor Ravi saw the ad and is ready to vote yes. The ad says the building \"will be powered by 100 percent renewable energy.\" Write two questions Ravi should ask to check that claim.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What does the radio interview offer that the table can't? What does the table offer that the interview can't?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "On the hottest days, Larkfield as a whole uses about 6 million gallons. What percent of that would the data center use at its peak? Round to the nearest whole percent.", "answer": "box", "box_width": 1.6, "work": 0.6},
+          {"type": "problem", "text": "Write a question that connects the ideas of Theo and Grandpa Lee.", "answer": "lines", "lines": 3},
+          {"type": "info", "text": "New information: Northgate Cloud announced today that it will use a closed-loop cooling system, which recycles the same water over and over. The company says this will cut its average water use to about 50,000 gallons a day. The system uses more electricity, and the company has not said how loud it will be.", "title": "The new information card"},
+          {"type": "problem", "text": "After the new information card, Grandpa Lee says: \"Well, I suppose that changes things.\" Is that a good response? How could he make it stronger?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "For each of the media pieces you collected, fill in a row of the motive chart: format, purpose, motive and what it shows clearly or leaves out.", "answer": "none", "visual": {"kind": "table", "rows": [["Piece", "Format", "Purpose", "Motive", "Shows clearly or leaves out"], ["", "", "", "", ""], ["", "", "", "", ""], ["", "", "", "", ""]], "size": 15, "min_cell": 1.0}},
+          {"type": "oral", "text": "Discuss the issue in your day 2 pieces with the family for 8 minutes. Ask at least one question that connects two speakers' ideas. A grown-up shares one new fact partway through; respond by qualifying or justifying your view."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "parentIntro": "Read the four media pieces and the discussion transcript about the Larkfield data center together before this game. Your child sorts goals by motive, spots what the flyer leaves out, reads the newspaper table, picks a question that connects several speakers, sorts responses to new information and explains what it means to qualify a view.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Every piece of media has a purpose and a motive. Ask who made it and what they gain. In discussion, connect speakers' ideas, and when new evidence comes, qualify or justify your view.",
+        "show": {"text": "Purpose? Motive? Connect ideas. Qualify or justify."}
+      },
+      {
+        "type": "sort",
+        "say": "Sort each goal by its motive.",
+        "bins": [{"text": "Commercial"}, {"text": "Political"}, {"text": "Social"}],
+        "items": [
+          {"text": "Northgate Cloud wants the town to approve its building so it can sell data storage.", "bin": 0},
+          {"text": "Dana Ruiz wants people to vote for her in the town council election.", "bin": 1},
+          {"text": "The Maple Hill Neighbors want their streets to stay quiet at night.", "bin": 2},
+          {"text": "The ad shows smiling families to give the company a friendly image.", "bin": 0},
+          {"text": "The flyer says Vote Ruiz in large red letters.", "bin": 1},
+          {"text": "The association asks residents to come to the hearing to protect the neighborhood.", "bin": 2}
+        ],
+        "hints": [
+          "Commercial means money or business. Political means votes or government power. Social means protecting a community or a cause.",
+          "Northgate Cloud is a company. Dana Ruiz is running for office. The Maple Hill Neighbors are residents protecting where they live."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The flyer says the data center will use 1 million gallons of water a day. What does the newspaper table show that the flyer leaves out?",
+        "options": [
+          {"text": "1 million gallons is the most it would use on the hottest days. On an average day, it would use about 300,000 gallons."},
+          {"text": "Nothing. The flyer gives the full picture."},
+          {"text": "The data center would use no water at all."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Compare the flyer's number with the table's two water numbers. Is the flyer's number the average or the highest?",
+          "The table gives an average day and a peak day. Which one did the flyer choose, and why might a candidate choose it?"
+        ],
+        "praise": "Right. The flyer picked the peak to make the number sound as big as possible, which fits a political motive."
+      },
+      {
+        "type": "choose",
+        "say": "Larkfield uses about 4 million gallons of water on an average day. About what share would the data center add on an average day, at 300,000 gallons?",
+        "options": [
+          {"text": "About 75 percent"},
+          {"text": "About 7.5 percent"},
+          {"text": "About 0.75 percent"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Find what fraction 300,000 is of 4,000,000. Ten percent of 4,000,000 would be 400,000.",
+          "300,000 is a bit less than 400,000, so the share is a bit less than ten percent."
+        ],
+        "praise": "Yes. 300,000 ÷ 4,000,000 = 0.075, or 7.5 percent. A table lets you check claims like that yourself."
+      },
+      {
+        "type": "choose",
+        "say": "Which question connects the ideas of several speakers in the discussion?",
+        "options": [
+          {"text": "Do you like computers?"},
+          {"text": "Theo, what did you mean?"},
+          {"text": "Aunt Rosa, you said the tax money would help the schools, and Grandpa Lee, you said the water use worries you. Could the town use part of the tax money to protect the water supply?"}
+        ],
+        "answer": 2,
+        "hints": [
+          "A connecting question names more than one speaker's idea and asks how they fit together.",
+          "One choice is off topic, and one asks only one person to repeat. Which question uses two people's points at once?"
+        ],
+        "praise": "Exactly. It brings two different ideas together and moves the discussion toward a solution."
+      },
+      {
+        "type": "sort",
+        "say": "New information: the company will use a cooling system that recycles water. Sort each response.",
+        "bins": [{"text": "Acknowledges and qualifies or justifies"}, {"text": "Ignores or dismisses"}],
+        "items": [
+          {"text": "That's new. If the recycling system cuts water use that much, I'd support it, but only if the town writes it into the permit.", "bin": 0},
+          {"text": "I don't care what they announced.", "bin": 1},
+          {"text": "That helps with water, but I still oppose it because nobody has answered the noise problem from the radio interview.", "bin": 0},
+          {"text": "Whatever. I was right anyway.", "bin": 1},
+          {"text": "That's new, and it lowers my worry about water, so I'm less strongly against it now.", "bin": 0}
+        ],
+        "hints": [
+          "A good response says the new information out loud, then either adds a condition, changes how strongly you feel, or explains with evidence why your view stays.",
+          "Saying I don't care or I was right anyway skips the new information. The other three each deal with it."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What does it mean to qualify your view?",
+        "options": [
+          {"text": "To keep your view but add a limit or condition because of new evidence, like only if."},
+          {"text": "To refuse to change anything you said."},
+          {"text": "To agree with whoever spoke last."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Qualifying is in between keeping your view exactly and dropping it.",
+          "Think of the response that said I'd support it, but only if the town writes it into the permit."
+        ],
+        "praise": "Yes. Qualifying shows you listened and that your view follows the evidence."
+      },
+      {
+        "type": "done",
+        "say": "You judged media motives, connected speakers' ideas and qualified your view like a thoughtful citizen!",
+        "offscreen": "Next time a flyer or ad comes in the mail, tell a grown-up who made it, what they want and what number they might have left out."
+      }
+    ]
+  }
+}

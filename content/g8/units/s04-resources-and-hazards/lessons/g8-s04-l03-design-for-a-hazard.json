@@ -1,0 +1,134 @@
+{
+  "id": "g8-s04-l03",
+  "order": 3,
+  "title": "Design for a hazard",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-ESS3-2", "MS-ETS1-2"],
+  "objective": "Your child designs two towers, tests both on a homemade shake table, and scores them in a decision matrix with weights agreed on beforehand. They recommend one design with evidence, and see how the best choice changes when the goals change.",
+  "objectiveChild": "I can test two designs fairly and use a decision matrix to choose the better one.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "About 90 pieces of dry spaghetti",
+    "About 50 mini marshmallows or small balls of clay",
+    "A baking tray and 4 to 6 marbles of the same size",
+    "A ruler, a timer and tape",
+    "A pile of pennies and a paper cup",
+    "Books",
+    "A calculator"
+  ],
+  "vocabulary": [
+    { "word": "criteria", "meaning": "The things that a good design should do. One of them is a criterion." },
+    { "word": "constraint", "meaning": "A limit that a design must stay within, such as cost, size or time." },
+    { "word": "decision matrix", "meaning": "A table that scores each design on each criterion, with more weight for what matters most." },
+    { "word": "cross-brace", "meaning": "A diagonal piece that keeps a frame from folding." },
+    { "word": "damper", "meaning": "Something that soaks up motion and calms a sway." }
+  ],
+  "prerequisites": ["g8-s04-l02"],
+  "checks": [
+    {
+      "id": "g8-s04-l03-c1",
+      "prompt": "Say: 'Here are two backpacks (or two of anything in the house). Show me how an engineer would decide which one is better for an evacuation kit.'",
+      "lookFor": "Names criteria and constraints first, gives weights before scoring, tests or compares both in the same way, multiplies and adds, and explains the choice.",
+      "ifNotYet": "Do one small matrix a day on real choices, with two criteria. Ask 'Which matters more?' before any scores are written.",
+      "standards": ["MS-ETS1-2"],
+      "milestone": "Uses a step-by-step method to judge competing designs."
+    },
+    {
+      "id": "g8-s04-l03-c2",
+      "prompt": "Say: 'A city sits near a fault that has had strong quakes about every 40 years. How should that change the way it builds schools? Name something in the design that would help.'",
+      "lookFor": "A quake is likely during the life of the building, though nobody knows when, so it's worth designing for. Names bracing, flexible joints, pads under the building or a wide base, and says why it helps.",
+      "ifNotYet": "Push on the square with and without a brace, then ask how long a school stands and how often the quakes come.",
+      "standards": ["MS-ESS3-2"],
+      "milestone": "Uses data on past hazards to forecast and to guide technology that protects people."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-s04-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Design for a hazard",
+        "instructions_parent": "A calculator is fine. In 4 and 5, ask to see the working for each total. In 8, check that the constraints are real limits.",
+        "items": [
+          { "type": "problem", "text": "What is the difference between a criterion and a constraint? Give one of each for a tower like ours.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Draw a square frame that would fold in an earthquake. Add one piece that would stop it, and explain why it works.", "answer": "space", "space": 1.4 },
+          { "type": "problem", "text": "Priya shook tower A for 10 seconds and tower B for 5 seconds. Tower B stood up, so she chose it. What's wrong with her test?", "answer": "lines", "lines": 2 },
+          {
+            "type": "problem",
+            "text": "A town compares three ways to protect homes from floods, each scored from 1 (poor) to 5 (great). Work out each total. Which one wins?",
+            "answer": "lines",
+            "lines": 2,
+            "work": 0.6,
+            "visual": {
+              "kind": "table",
+              "rows": [
+                ["Criterion", "Weight", "Sandbags", "Raise the house", "Sealed doors"],
+                ["Protects the home", "3", "3", "5", "4"],
+                ["Low cost", "2", "4", "1", "3"],
+                ["Quick to do", "1", "5", "1", "3"]
+              ]
+            }
+          },
+          { "type": "problem", "text": "The town then learns that worse floods are coming, and changes the weight of \"protects the home\" from 3 to 5. Work out the new totals. Which wins now?", "answer": "lines", "lines": 2, "work": 0.6 },
+          { "type": "problem", "text": "Why might a building that bends a little do better in an earthquake than one that is completely stiff?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "In Taipei 101, what does the heavy ball do when the tower leans to one side?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Choose a hazard that could happen where you live. Write two criteria and two constraints for something that would protect a home from it.", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Two designs, one winner. How do engineers decide?", "show": [{ "text": "criteria" }, { "text": "constraints" }] },
+      {
+        "type": "sort",
+        "say": "A flood wall. Is it a criterion or a constraint?",
+        "bins": [{ "text": "Criterion" }, { "text": "Constraint" }],
+        "items": [
+          { "text": "keeps out as much water as it can", "bin": 0 },
+          { "text": "costs no more than $500", "bin": 1 },
+          { "text": "is as easy to put up as possible", "bin": 0 },
+          { "text": "must fit a door 3 feet wide", "bin": 1 }
+        ],
+        "hints": ["Which ones are limits that you can't break?", "\"As much as possible\" is a goal. \"No more than\" is a limit."]
+      },
+      {
+        "type": "choose",
+        "say": "Which frame is hardest to push over sideways?",
+        "options": [{ "text": "a square with nothing inside" }, { "text": "two squares, one on top of the other" }, { "text": "a square with a corner-to-corner brace" }],
+        "answer": 2,
+        "hints": ["What did the extra stick do to our square?", "Look for triangles."]
+      },
+      {
+        "type": "order",
+        "say": "Put the engineer's steps in order.",
+        "items": [{ "text": "list the criteria and limits" }, { "text": "agree on the weights" }, { "text": "test each design the same way" }, { "text": "score them and choose" }],
+        "hints": ["What do you need to know before you test?", "The weights come before the test, so nobody is tempted to change them."]
+      },
+      {
+        "type": "choose",
+        "say": "Safety has weight 3 and cost has weight 1. A design scores 4 for safety and 2 for cost. What is its total?",
+        "options": [{ "text": "14" }, { "text": "6" }, { "text": "10" }],
+        "answer": 0,
+        "hints": ["Multiply each score by its weight first.", "4 times 3, plus 2 times 1."]
+      },
+      {
+        "type": "choose",
+        "say": "You shake one tower gently and the other hard. What's the problem?",
+        "options": [{ "text": "The towers are too tall" }, { "text": "It isn't a fair test" }, { "text": "There is no problem" }],
+        "answer": 1,
+        "hints": ["What was different besides the design?", "Only the design should change."]
+      },
+      {
+        "type": "choose",
+        "say": "In Taipei 101, what does the giant ball do?",
+        "options": [{ "text": "It holds the roof up" }, { "text": "It tells people the time" }, { "text": "It swings against the sway and calms it" }],
+        "answer": 2,
+        "hints": ["Think of pushing a swing at the wrong moment.", "It is a tuned mass damper."]
+      },
+      { "type": "done", "say": "You can choose like an engineer.", "offscreen": "Find three triangles that hold something up, in your home or on your street." }
+    ]
+  }
+}

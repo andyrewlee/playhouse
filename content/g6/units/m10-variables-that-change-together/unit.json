@@ -1,0 +1,122 @@
+{
+  "id": "g6-m10",
+  "number": 10,
+  "title": "Variables that change together",
+  "theme": "Tell which of two quantities depends on the other and name them with letters, find the rule in a table and write it as an equation such as y = 6x or y = x + 7, graph the relationship with labeled axes, use d = 65t for distance and time at a constant speed, and compare two relationships with tables, graphs and equations, backing every claim with evidence.",
+  "lessons": ["g6-m10-l01", "g6-m10-l02", "g6-m10-l03", "g6-m10-l04", "g6-m10-l05"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g6-m10-check-01",
+      "prompt": "Say: 'A bakery sells bagels for $2 each. Name the two quantities that change together with letters. Which is independent and which is dependent? Write an equation for the dependent one.'",
+      "lookFor": "For example b for bagels and c for cost. The number of bagels is independent and the cost is dependent ('the cost depends on how many bagels you buy'). The equation c = 2b, with c alone on one side.",
+      "ifNotYet": "Revisit g6-m10-l01. Ask 'Which one do you choose, and which one do you find out?' Do one price story a day for a week, saying a 'depends on' sentence each time, then ask again.",
+      "standards": ["6.EE.C.9", "MP2"],
+      "lessons": ["g6-m10-l01"]
+    },
+    {
+      "id": "g6-m10-check-02",
+      "prompt": "Give your child graph paper. Say: 'Graph y = 2x for x from 0 to 5, with both axes labeled. What is y when x is 4? Point to the point that shows it.'",
+      "lookFor": "Points (0, 0), (1, 2), (2, 4), (3, 6), (4, 8) and (5, 10) in a straight line from (0, 0), with x across and y up. y is 8 when x is 4, at the point (4, 8).",
+      "ifNotYet": "Revisit g6-m10-l03. Make the table first and plot it row by row, saying 'across x, then up y'. Graph one small table a day for a week, then ask again.",
+      "standards": ["6.EE.C.9", "MP4"],
+      "lessons": ["g6-m10-l03"]
+    },
+    {
+      "id": "g6-m10-check-03",
+      "prompt": "Write a table with x: 2, 3, 6, 9 and y: 16, 24, 48, 72. Say: 'Write an equation for y and test it on every row.'",
+      "lookFor": "y = 8x, with every row tested: 8 × 2 = 16, 8 × 3 = 24, 8 × 6 = 48 and 8 × 9 = 72.",
+      "ifNotYet": "Revisit g6-m10-l02. For each row, ask 'What do you do to this x to get this y?' and write y ÷ x on a sticky note beside it. Play Rule Detective from the unit's activities for a week, then ask again.",
+      "standards": ["6.EE.C.9", "MP7"],
+      "lessons": ["g6-m10-l02"]
+    },
+    {
+      "id": "g6-m10-check-04",
+      "prompt": "Say: 'A car drives at a steady 60 miles per hour. Write an equation for the distance d after t hours. How far does it go in 5 hours? How long does it take to go 420 miles?'",
+      "lookFor": "d = 60t. 300 miles in 5 hours, and 7 hours for 420 miles (420 ÷ 60 = 7). Your child says whether each answer is a distance or a time before working it out.",
+      "ifNotYet": "Revisit g6-m10-l04. Build the table one hour at a time, then ask 'Is the answer a time or a distance? About how big?' Do one speed story a day for a week, then ask again.",
+      "standards": ["6.EE.C.9", "MP1"],
+      "lessons": ["g6-m10-l04"]
+    },
+    {
+      "id": "g6-m10-check-05",
+      "prompt": "Say: 'Ava starts with $0 and saves $4 a week. Ben starts with $9 and saves $1 a week. Write an equation for each and make tables for 0 to 5 weeks. When do they have the same amount? Ben says he'll always have more, because he started with more. Is he right?'",
+      "lookFor": "Ava: s = 4w, with 0, 4, 8, 12, 16, 20. Ben: s = w + 9, with 9, 10, 11, 12, 13, 14. Both have $12 after 3 weeks. Ben is wrong: after week 3, Ava has more (at 5 weeks, $20 against $14).",
+      "ifNotYet": "Revisit g6-m10-l05. Put the two tables side by side and circle the row where they match. Ask 'Who is ahead in each row?' Play Which Plan Wins? from the unit's activities for a week, then ask again.",
+      "standards": ["6.EE.C.9", "MP3"],
+      "lessons": ["g6-m10-l05"]
+    },
+    {
+      "id": "g6-m10-check-06",
+      "prompt": "Say: 'A phone plays a video, and the battery goes down. Which is the dependent variable: the minutes of video watched or the percent of battery left? Why can a dependent variable go down?'",
+      "lookFor": "The percent of battery left is dependent: it changes because of the minutes watched. Dependent means it depends on the other quantity, not that it gets bigger.",
+      "ifNotYet": "Revisit g6-m10-l01. Ask 'Which one could you choose? Which one follows?' Play the Depends-On Hunt from the unit's activities for a week, including some quantities that go down, then ask again.",
+      "standards": ["6.EE.C.9", "MP2"],
+      "lessons": ["g6-m10-l01"]
+    },
+    {
+      "id": "g6-m10-check-07",
+      "prompt": "Write a table with x: 4, 7, 10, 15 and y: 13, 16, 19, 24. Say: 'Write an equation for y. What is y when x is 50?'",
+      "lookFor": "y = x + 9, because y − x is 9 in every row (and y ÷ x is not the same). y is 59 when x is 50.",
+      "ifNotYet": "Revisit g6-m10-l02. Do both tests on each row, y ÷ x and y − x, and circle the one that stays the same. Do one table a day for a week, then ask again.",
+      "standards": ["6.EE.C.9", "MP7"],
+      "lessons": ["g6-m10-l02"]
+    },
+    {
+      "id": "g6-m10-check-08",
+      "prompt": "Say: 'A bucket has 5 liters of water and gains 1 liter each minute, so w = m + 5. Graph it for 0 to 6 minutes. Where does the line start, and why there?'",
+      "lookFor": "Minutes across and liters up, labeled. A straight line from (0, 5) to (6, 11). It starts at (0, 5) because the bucket already holds 5 liters at minute 0.",
+      "ifNotYet": "Revisit g6-m10-l03. Ask 'How much water is there before any minutes pass? Which point shows that?' and plot that point first. Graph one plus rule a day for a week, then ask again.",
+      "standards": ["6.EE.C.9", "MP4"],
+      "lessons": ["g6-m10-l03"]
+    },
+    {
+      "id": "g6-m10-check-09",
+      "prompt": "Say: 'A train travels 150 miles in 3 hours at a steady speed. What is its speed? Write an equation for its distance and make a table for 0 to 4 hours.'",
+      "lookFor": "50 miles per hour, because 150 ÷ 3 = 50. The equation d = 50t and the table 0, 50, 100, 150, 200, which shows 150 miles at 3 hours.",
+      "ifNotYet": "Revisit g6-m10-l04. Ask 'If the train goes the same distance every hour, how far is that in 1 hour?' Share the miles equally among the hours on paper. Do one find-the-speed story a day for a week, then ask again.",
+      "standards": ["6.EE.C.9", "MP1"],
+      "lessons": ["g6-m10-l04"]
+    },
+    {
+      "id": "g6-m10-check-10",
+      "prompt": "Draw a graph with the points (0, 3), (1, 4), (2, 5) and (3, 6) on a straight line. Say: 'Write a table, an equation and a story for this graph. Someone says its equation is y = 3x. What would you tell them?'",
+      "lookFor": "The table from the points, the equation y = x + 3 and a story where one quantity is always 3 more than the other. y = 3x is wrong: it gives 0 when x is 0, but the graph starts at (0, 3), and it gives 6 when x is 2, but the graph has 5.",
+      "ifNotYet": "Revisit g6-m10-l05. Read the points into a table first, then test y = 3x row by row with checks and crosses. Practice one 'convince me' claim a day for a week, then ask again.",
+      "standards": ["6.EE.C.9", "MP3"],
+      "lessons": ["g6-m10-l05"]
+    },
+    {
+      "id": "g6-m10-check-11",
+      "prompt": "Say: 'Make a table for y = 11x for x = 0, 1, 2, 3. Then tell me what x is when y is 132.'",
+      "lookFor": "y: 0, 11, 22, 33. x is 12, because 11 × 12 = 132. Your child undoes the rule by dividing 132 by 11.",
+      "ifNotYet": "Revisit g6-m10-l02. Ask 'What number times 11 gives 132?' and let your child count up by 11 or use a calculator to check. Do one backwards question a day for a week, then ask again.",
+      "standards": ["6.EE.C.9", "MP7"],
+      "lessons": ["g6-m10-l02"]
+    },
+    {
+      "id": "g6-m10-check-12",
+      "prompt": "Say: 'Kai walks 4 miles per hour and Lee runs 7 miles per hour, starting at the same place and time. Write both equations and graph them on one set of axes. Whose line is steeper? How far apart are they after 3 hours?'",
+      "lookFor": "Kai d = 4t and Lee d = 7t, time across and distance up. Lee's line is steeper because Lee is faster. After 3 hours Lee has gone 21 miles and Kai 12, so they are 9 miles apart.",
+      "ifNotYet": "Revisit g6-m10-l04. Make both tables side by side for 0 to 3 hours before graphing, and ask 'Who is farther after 1 hour? Where does that show on the graph?' Play Speed Trials from the unit's activities for a week, then ask again.",
+      "standards": ["6.EE.C.9", "MP1"],
+      "lessons": ["g6-m10-l04"]
+    },
+    {
+      "id": "g6-m10-check-m1",
+      "prompt": "Write a table with x: 0, 1, 2, 3 and y: 0, 6, 12, 18. Say: 'Write the equation, then make up a story for it and graph it with axes labeled for your story. Use the graph to find y when x is 5, and check it with the equation.'",
+      "lookFor": "y = 6x, tested on every row. A story such as 6 eggs in each carton, with cartons across and eggs up. The graph extended to x = 5 gives 30, and 6 × 5 = 30 agrees. Does your child move from the table to the equation to the graph and use one to check another?",
+      "ifNotYet": "Revisit g6-m10-l02 and g6-m10-l03. For a week, take one table a day through all three steps: find and test the equation, choose a story and labels, then graph it and read one new point. Then try the item again.",
+      "standards": ["6.EE.C.9", "MP7", "MP4"],
+      "lessons": ["g6-m10-l02", "g6-m10-l03"]
+    },
+    {
+      "id": "g6-m10-check-m2",
+      "prompt": "Say: 'In a race, a tortoise starts 12 meters ahead and crawls 1 meter a minute, so d = t + 12. A hare starts at the start line and hops 4 meters a minute, so d = 4t. When are they at the same place? The tortoise says it will win a 30-meter race because it started ahead. Is it right? Show your evidence.'",
+      "lookFor": "Tables or a graph show both at 16 meters after 4 minutes. The tortoise is wrong: the hare reaches 30 meters after 7 and a half minutes (4 × 7.5 = 30), but the tortoise needs 18 minutes (18 + 12 = 30). Does your child use the speeds in the equations and back the claim with a row or a point?",
+      "ifNotYet": "Revisit g6-m10-l04 and g6-m10-l05. For a week, compare two moving things a day with side-by-side tables, marking who is ahead in each row and where they meet. Then try the item again.",
+      "standards": ["6.EE.C.9", "MP1", "MP3"],
+      "lessons": ["g6-m10-l04", "g6-m10-l05"]
+    }
+  ]
+}

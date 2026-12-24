@@ -1,0 +1,146 @@
+{
+  "id": "k2-u07-l07",
+  "order": 7,
+  "title": "Solid Shapes",
+  "strand": "math",
+  "domain": "geometry",
+  "standards": ["K.G.A.2", "K.G.A.3", "K.G.B.4", "K.G.A.1"],
+  "skills": ["geo-shapes-3d-name", "geo-flat-solid", "geo-shape-attributes"],
+  "items": [
+    "geo-shapes-3d-name.sphere",
+    "geo-shapes-3d-name.cube",
+    "geo-shapes-3d-name.cylinder",
+    "geo-shapes-3d-name.cone"
+  ],
+  "foundations": ["ELOF P-MATH 9", "CA PLF Geometry 1.1"],
+  "objective": "I can name a sphere, cube, cylinder and cone, tell solid shapes from flat shapes, and tell which ones roll, stack or slide.",
+  "objectiveChild": "I can name a sphere, cube, cylinder and cone, tell solid shapes from flat shapes, and tell which ones roll, stack or slide.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "a ball",
+    "a can of food",
+    "a square box or a toy block",
+    "a cone (party hat, ice cream cone or a paper cone)",
+    "a pillowcase or bag",
+    "a large book for a ramp",
+    "shape cards circle square triangle",
+    "household objects to sort (orange, cup, dice, tissue box, toilet-paper tube, funnel, marble)",
+    "paint or a stamp pad or a crayon for Day 2"
+  ],
+  "manipulatives": ["solid-shape-nets", "shape-cards", "sort-mats"],
+  "vocabulary": ["flat / solid", "face", "corner, point, curvy side", "roll, stack, slide"],
+  "review": ["k2-u07-l06", "k2-u05-l07", "k2-u02-l07", "k2-u03-l08"],
+  "checks": [
+    {
+      "id": "k2-u07-l07-check",
+      "prompt": "On Day 2 or 3, during the shape store or a hunt: hand your child 5 objects one at a time (an orange, a can, a die, a party hat or funnel, a toilet-paper tube) and ask \"What shape is it? Does it roll, stack, or slide?\" Then put a circle card and a ball side by side: \"Which one is flat? Which one is solid?\"",
+      "lookFor": "names 4 of 5 solids (sphere, cylinder, cube, cone; everyday names count if they also point to the right label when you say the math name), says which roll or stack, and picks the flat card.",
+      "ifNotYet": "Almost: sorts them right by matching to the labels but doesn't name them yet, or names 2 to 3.\nNot yet: calls the sphere a circle and can't tell flat from solid. Play the mystery bag again next week with only the sphere and the cube.",
+      "standards": ["K.G.A.2", "K.G.A.3", "K.G.B.4"],
+      "ifEasy": "Odd examples: a tall skinny cylinder (a candle), a short fat one (a tuna can), a tiny cone (a carrot tip) and a turned-over cone (a funnel). \"Is it still a cone?\"",
+      "milestone": "Names a sphere, cube, cylinder and cone in real objects of different sizes and turned different ways, sorts flat shape cards from solid objects, and says which solids roll, stack or slide, for 4 of 5 objects on 2 different days, in 2 formats."
+    }
+  ],
+  "printablePdfs": ["printables/u07/k2-u07-l07.pdf"],
+  "printableSpec": {
+    "page_title": "Solid Shapes",
+    "instructions_for_parent": "Read each line aloud. Sphere = ball shape. Cylinder = can shape. Cube = block or box shape. Cone = party hat shape. For the last part, cut out the pictures with your child and glue each one under the right shape.",
+    "sections": [
+      {
+        "type": "picture_choice_row",
+        "prompt": "Which ones can roll? Circle them.",
+        "pictures": ["ball", "dice", "can", "gift"],
+        "answer": ["ball", "can"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Circle the things shaped like a ball. They are spheres.",
+        "pictures": ["orange", "book", "ball", "box"],
+        "answer": ["orange", "ball"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Circle the cone. It has a point at the top.",
+        "pictures": ["drum", "ice cream", "dice"],
+        "answer": ["ice cream"]
+      },
+      {
+        "type": "sort_mat",
+        "prompt": "Cut out the pictures. Glue each one under its shape.",
+        "categories": ["sphere (ball shape)", "cylinder (can shape)", "cube (block shape)"],
+        "pictures": ["ball", "orange", "can", "drum", "candle", "dice", "gift"]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "This ball is a solid shape called a sphere. It is round all over. Spheres roll!",
+        "show": {"picture": "ball"}
+      },
+      {
+        "type": "choose",
+        "say": "Which one can roll?",
+        "options": [{"picture": "ball"}, {"picture": "dice"}],
+        "answer": 0
+      },
+      {
+        "type": "show",
+        "say": "This is a cube. All its sides are flat squares. Cubes stack!",
+        "show": {"picture": "dice"}
+      },
+      {
+        "type": "choose",
+        "say": "Which one is a cube?",
+        "options": [{"picture": "orange"}, {"picture": "dice"}],
+        "answer": 1
+      },
+      {
+        "type": "show",
+        "say": "This can is a cylinder. It has a flat circle on the top, a flat circle on the bottom, and a curvy side.",
+        "show": {"picture": "can"}
+      },
+      {
+        "type": "choose",
+        "say": "Which one is a cylinder?",
+        "options": [{"picture": "gift"}, {"picture": "ball"}, {"picture": "can"}],
+        "answer": 2
+      },
+      {
+        "type": "show",
+        "say": "This is a cone, like an ice cream cone. A flat circle at the bottom and a point at the top.",
+        "show": {"picture": "ice cream"}
+      },
+      {
+        "type": "choose",
+        "say": "Which one is shaped like a cone?",
+        "options": [{"picture": "ice cream"}, {"picture": "drum"}, {"picture": "dice"}],
+        "answer": 0
+      },
+      {
+        "type": "sort",
+        "say": "Spheres go with the ball. Cylinders go with the can.",
+        "bins": [{"picture": "ball"}, {"picture": "can"}],
+        "items": [
+          {"picture": "orange", "bin": 0},
+          {"picture": "drum", "bin": 1},
+          {"picture": "candle", "bin": 1},
+          {"picture": "peach", "bin": 0}
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is flat, like a sticker?",
+        "options": [{"shape": "circle"}, {"picture": "ball"}],
+        "answer": 0
+      },
+      {
+        "type": "done",
+        "say": "You looked for flat parts, curvy parts and points to name solid shapes. Now go find a sphere in your house!"
+      }
+    ]
+  }
+}

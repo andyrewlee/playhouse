@@ -1,0 +1,161 @@
+{
+  "id": "g7-l02-l03",
+  "order": 3,
+  "title": "Choosing and using references",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.7.4.c"],
+  "objective": "Your child uses general and specialized references, in print and online, to find a word's pronunciation, part of speech and precise meaning. They read respellings for noun and verb pairs whose stress changes with their job (REF-yoos and ri-FYOOZ), use subject labels and the sentence to choose the meaning that fits, compare a textbook glossary with a general dictionary, and choose the exact word from a thesaurus and check it in a dictionary.",
+  "objectiveChild": "I can choose the right reference and use it to find how to say a word, what part of speech it is, and the exact meaning that fits.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Index cards",
+    "A marker",
+    "A student dictionary",
+    "A thesaurus, if you have one",
+    "Sticky notes",
+    "A timer",
+    "A tablet or computer with an online dictionary, used together, if you have one",
+    "A science or history chapter your child is reading",
+    "Paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "respelling", "meaning": "The way a dictionary writes a word to show how to say it, often with the stressed syllable in capital letters, as in en-TRANS."},
+    {"word": "stress", "meaning": "Saying one syllable of a word a little louder and longer than the others."},
+    {"word": "subject label", "meaning": "A word in a dictionary entry, such as Chemistry or Music, that shows a meaning belongs to one subject."},
+    {"word": "specialized reference", "meaning": "A reference for one subject or book, such as a textbook glossary or a dictionary of music, that gives the meanings used in that field."},
+    {"word": "thesaurus", "meaning": "A reference that lists words with similar meanings, and sometimes opposite meanings, to help you choose the exact word."},
+    {"word": "indignant", "meaning": "Angry because something seems unfair."}
+  ],
+  "prerequisites": ["g7-l02-l01", "g7-l02-l02"],
+  "checks": [
+    {
+      "id": "g7-l02-l03-c1",
+      "prompt": "Show the entrance card. Say: 'Meet me at the main entrance. The street dancer's moves entranced the crowd. How do you say the word in each sentence? What part of speech is each, and what does each mean?'",
+      "lookFor": "EN-truhns, a noun, a door or way in; en-TRANST, a verb, filled with wonder and delight. Your child decides the job from the sentence first and then reads the matching respelling.",
+      "ifNotYet": "Ask, 'In the first sentence, is entrance a thing or an action? Find the meaning with that label and read its respelling aloud.' Then practice with the refuse card.",
+      "standards": ["L.7.4.c"],
+      "milestone": "Secure: both pronunciations, parts of speech and meanings correct, with no hint."
+    },
+    {
+      "id": "g7-l02-l03-c2",
+      "prompt": "Show the compound card. Say: 'Water is a compound of hydrogen and oxygen. Which meaning number fits? What clue in the entry helped, and how do you say compound here?'",
+      "lookFor": "Meaning 1, the noun with the Chemistry label, because hydrogen and oxygen are elements joined chemically. It is said KOM-pound. Your child mentions the subject label and the part of speech.",
+      "ifNotYet": "Ask, 'Is compound a thing or an action here? Which meanings are nouns? Which subject is this sentence from?' Then read meaning 1 in place of the word together.",
+      "standards": ["L.7.4.c"],
+      "milestone": "Secure: the right meaning with the label used as evidence, and the right pronunciation, with no hint."
+    },
+    {
+      "id": "g7-l02-l03-c3",
+      "prompt": "Show the thesaurus entry for angry. Say: 'Choose the most exact word: The students were ___ when the teacher gave the whole class detention for one person's joke. Then find the word in the dictionary and tell me its part of speech and how to say it.'",
+      "lookFor": "Indignant, because it means angry at something unfair. Your child finds indignant, names it as an adjective and reads the respelling with the stress on the second syllable (in-DIG-nuhnt).",
+      "ifNotYet": "Read the short meaning of each word on the card and ask, 'Why were the students angry: because it happened again and again, or because it wasn't fair?' Then look the word up together.",
+      "standards": ["L.7.4.c"],
+      "milestone": "Secure: the exact word chosen for a reason, then checked in a dictionary, with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-l02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Choosing and using references",
+        "instructions_parent": "The dictionary, glossary and thesaurus cards from Prep are printed on this page, so your child can work from them. For 10, sit with your child at an online dictionary.",
+        "items": [
+          {"type": "info", "title": "Dictionary cards", "text": "**com·pound**\n1. (KOM-pound) *noun, Chemistry:* a substance made of two or more elements joined together chemically. *Water is a compound of hydrogen and oxygen.*\n2. (KOM-pound) *noun:* an area with a wall or fence around a group of buildings. *The guards walked the edge of the compound at night.*\n3. (KOM-pound) *adjective:* made of two or more parts. *Sunflower is a compound word.*\n4. (kuhm-POUND) *verb:* to make a problem worse by adding to it. *Arguing with the referee only compounded the team's trouble.*\n\n**re·fuse**\n1. (ri-FYOOZ) *verb:* to say you will not do or accept something. *The cat refused to come out from under the bed.*\n2. (REF-yoos) *noun:* trash or garbage. *The city collects refuse every Tuesday.*\n\n**en·trance**\n1. (EN-truhns) *noun:* a door, gate or opening you go in through. *Meet me at the main entrance.*\n2. (en-TRANS) *verb:* to fill someone with wonder and delight. *The music entranced the audience.*"},
+          {"type": "problem", "text": "\"The workers refuse to cross the old bridge until it has been inspected.\" How do you say refuse here, what part of speech is it, and what does it mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "\"Bags of refuse piled up during the garbage strike.\" How do you say refuse here, and what does it mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "\"Table salt is a compound of sodium and chlorine.\" Which meaning of compound fits, and what label helped you?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "\"Forgetting the map compounded our problems on the hike.\" How do you say compounded, what part of speech is it, and what does it mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "\"At the Lunar New Year parade, the dragon dancers entranced Grandma Lin's toddler twins.\" How do you say entranced, and what does it mean?", "answer": "lines", "lines": 2},
+          {"type": "info", "title": "Glossary card: Our Restless Planet", "text": "**fault** (fawlt): a crack in Earth's crust along which blocks of rock move. Earthquakes often happen along faults.\n**magma** (MAG-muh): melted rock beneath Earth's surface. When it reaches the surface, it is called lava.\n**plate** (playt): one of the huge slabs of rock that make up Earth's outer layer and slowly move."},
+          {"type": "problem", "text": "In the Earth science glossary, what does fault mean? Would a general dictionary list that meaning first? Why does the glossary give only one meaning?", "answer": "lines", "lines": 3},
+          {"type": "info", "title": "Thesaurus card", "text": "**angry** (adjective): annoyed (a little angry), irate (very angry, often showing it loudly), indignant (angry because something seems unfair), exasperated (angry and frustrated after being bothered again and again), livid (extremely angry), incensed (made extremely angry)"},
+          {"type": "problem", "text": "Use the thesaurus card. \"The neighbors were ___ when the city cut down the park's oldest tree without asking anyone.\" Which word is most precise, and why?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Use the thesaurus card. \"By the fifth time the car alarm went off for no reason, Mr. Ortiz was ___.\" Which word is most precise, and why?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Which reference would you use first for each job? (a) How to say the word chaos. (b) What magma means in your science chapter. (c) A more exact word than happy for a poem.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "With a grown-up, look up one word from a book you are reading in an online dictionary. Write how to say it, its part of speech, how many meanings it has and which one fits your sentence. Name one sign that the site is a real dictionary.", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A dictionary entry gives the pronunciation, the part of speech and numbered meanings. Choose by part of speech, any subject label, then the sentence.", "show": {"text": "re·fuse. 1. (ri-FYOOZ) verb: to say you will not do or accept something. 2. (REF-yoos) noun: trash or garbage."}},
+      {
+        "type": "choose",
+        "say": "The city collects refuse every Tuesday. How do you say refuse in this sentence?",
+        "options": [{"text": "REF-yoos, the noun meaning trash"}, {"text": "ri-FYOOZ, the verb meaning say no"}],
+        "answer": 0,
+        "hints": ["Is refuse a thing the city collects, or an action?", "A thing is a noun. Which respelling goes with the noun?"],
+        "praise": "Yes. The job told you which respelling to read."
+      },
+      {
+        "type": "choose",
+        "say": "The workers refuse to cross the old bridge until it is inspected. What part of speech is refuse here?",
+        "options": [{"text": "a noun"}, {"text": "a verb"}, {"text": "an adjective"}],
+        "answer": 1,
+        "hints": ["What do the workers do?", "Refuse tells the workers' action, and it comes right after the workers. What kind of word is that?"],
+        "praise": "Right. It's the verb, said ri-FYOOZ."
+      },
+      {
+        "type": "choose",
+        "say": "Arguing with the referee only compounded the team's trouble. Which meaning of compound fits?",
+        "options": [{"text": "a substance made of elements joined together"}, {"text": "an area with a wall around buildings"}, {"text": "to make a problem worse by adding to it"}],
+        "answer": 2,
+        "hints": ["Compounded ends in -ed and tells what arguing did. Which meaning is a verb?", "Put each meaning in the sentence. Did arguing help, or add to the trouble?"],
+        "praise": "Yes. You matched the part of speech and the sentence."
+      },
+      {
+        "type": "choose",
+        "say": "Meaning 1 of compound has the label Chemistry. In a chemistry book, what does compound mean?",
+        "options": [{"text": "a substance made of two or more elements joined together chemically"}, {"text": "a group of buildings with a fence around them"}, {"text": "a word made of two smaller words"}],
+        "answer": 0,
+        "hints": ["A subject label tells you which subject a meaning belongs to. Which meaning has the Chemistry label?", "Chemistry is about substances and elements. Which choice talks about elements?"],
+        "praise": "Right. The subject label pointed you to the precise meaning."
+      },
+      {
+        "type": "sort",
+        "say": "Which reference would you open first? Sort each job.",
+        "bins": [{"text": "General dictionary"}, {"text": "Textbook glossary"}, {"text": "Thesaurus"}],
+        "items": [
+          {"text": "How do you say the word epitome?", "bin": 0},
+          {"text": "Is sentence a noun or a verb in: The judge will sentence him?", "bin": 0},
+          {"text": "What does plate mean in your Earth science chapter?", "bin": 1},
+          {"text": "What does magma mean in the science book you are reading?", "bin": 1},
+          {"text": "Find a more exact word than angry for your story.", "bin": 2},
+          {"text": "Find a stronger word than tired for a poem.", "bin": 2}
+        ],
+        "hints": ["Which reference gives only the meanings used in one book?", "A thesaurus gives choices of similar words. A dictionary gives pronunciation, parts of speech and every meaning."],
+        "praise": "Great. You matched each job with the right tool."
+      },
+      {
+        "type": "choose",
+        "say": "Use the thesaurus notes. The referee's unfair call left the players ___. Which word is most exact?",
+        "options": [{"text": "annoyed (a little angry)"}, {"text": "indignant (angry because something seems unfair)"}, {"text": "exasperated (angry after being bothered again and again)"}],
+        "answer": 1,
+        "hints": ["Why were the players angry?", "The call was unfair. Which short meaning mentions unfair?"],
+        "praise": "Yes. Indignant fits the reason for the anger exactly."
+      },
+      {
+        "type": "choose",
+        "say": "The incense filled the room with a sweet smell. How do you say incense here?",
+        "options": [{"text": "IN-sens, the noun"}, {"text": "in-SENS, the verb"}],
+        "answer": 0,
+        "hints": ["Is incense a thing in this sentence, or an action?", "Something that fills a room with a smell is a thing. Which respelling goes with the noun?"],
+        "praise": "Right. As a verb, in-SENS, it means to make someone extremely angry."
+      },
+      {
+        "type": "choose",
+        "say": "You search online for the meaning of indignant. Which result should you trust most?",
+        "options": [{"text": "a dictionary site from a known publisher, with parts of speech and example sentences"}, {"text": "a comment under a funny video"}, {"text": "an ad that says download our app to learn 1,000 words fast"}],
+        "answer": 0,
+        "hints": ["Which result looks like a real reference?", "Look for a publisher's name, parts of speech and example sentences."],
+        "praise": "Yes. A real dictionary is the reliable source."
+      },
+      {"type": "done", "say": "You chose the right reference and found how to say each word and its exact meaning!", "offscreen": "At dinner, use a noun and verb pair such as record or present in two sentences. Your child says which syllable is stressed each time."}
+    ]
+  }
+}

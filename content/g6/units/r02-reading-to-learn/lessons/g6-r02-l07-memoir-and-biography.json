@@ -1,0 +1,171 @@
+{
+  "id": "g6-r02-l07",
+  "order": 7,
+  "title": "Memoir and biography",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.6.9", "RI.6.1"],
+  "objective": "Your child compares and contrasts how a short memoir by a Golden Gate Bridge worker and a later biography of the same man present the same events: what each includes and leaves out, how each sounds, and where they disagree. They cite evidence from both texts and explain which text to trust on which points, and why.",
+  "objectiveChild": "I can compare how a memoir and a biography present the same events, and use evidence from both to explain how and why they differ.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The memoir From Above the Fog and the biography Frank Moreno: A Life on the Bridge, printed in large type",
+    "Two long pieces of string or yarn, or two hula hoops",
+    "About 30 index cards",
+    "Highlighters in two colors",
+    "A red pencil",
+    "20 dried beans or coins for each player",
+    "A family photo of an event your child remembers",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "memoir", "meaning": "A true account a person writes about events from their own life."},
+    {"word": "biography", "meaning": "The true story of a person's life, written by someone else."},
+    {"word": "firsthand", "meaning": "Told by someone who was there and saw or did it."},
+    {"word": "record", "meaning": "A document made at the time something happened, such as a payroll list or a report."},
+    {"word": "reliable", "meaning": "Able to be trusted to be accurate."},
+    {"word": "present", "meaning": "To show or tell something in a particular way."}
+  ],
+  "prerequisites": ["g6-r02-l06", "g5-r02-l06"],
+  "checks": [
+    {
+      "id": "g6-r02-l07-c1",
+      "prompt": "Ask: 'Compare how the memoir and the biography present Frank's fall into the net. Quote both texts.'",
+      "lookFor": "The memoir presents it through feelings and senses (\"the sky spinning and the gray water rushing up,\" \"like landing in a giant hammock\"); the biography presents it as a dated fact with a number (\"When Moreno slipped from a plank in October 1936, the net caught him, making him one of 19 men it saved\").",
+      "ifNotYet": "Highlight the fall in both texts and read the two versions aloud back to back. Ask 'Which one tells how it felt? Which one gives a date and a number?'",
+      "standards": ["RI.6.9", "RI.6.1"],
+      "milestone": "Compares and contrasts two authors' presentations of the same event, with evidence."
+    },
+    {
+      "id": "g6-r02-l07-c2",
+      "prompt": "Ask: 'Where do the two texts disagree? Which would you trust on each point, and why?'",
+      "lookFor": "The number of men the net saved (\"more than forty of us, I'd guess\" compared with \"the construction records show 19\") and Frank's job (\"I was a riveter\" compared with payroll records listing him as \"a heater\"). Trust the biography on these facts, because it uses records made at the time and Frank wrote fifty years later and admits he is guessing.",
+      "ifNotYet": "Find each number and job title in both texts and ask 'Where did each author get this? Which source was written at the time?'",
+      "standards": ["RI.6.9"],
+      "milestone": "Evaluates differences between two accounts of the same events."
+    },
+    {
+      "id": "g6-r02-l07-c3",
+      "prompt": "Ask: 'The memoir says Frank will not write about the terrible day. What can you infer about why? Use evidence from both texts.'",
+      "lookFor": "It was too painful: the memoir says \"Some of my friends did not come home,\" and the biography says ten men died on February 17, 1937, that \"Moreno lost two close friends that day\" and that he \"rarely spoke of it.\"",
+      "ifNotYet": "Ask 'What happened on that day, according to the biography? Who did Frank lose?' Then ask 'How would you feel writing about that?'",
+      "standards": ["RI.6.1"],
+      "milestone": "Supports an inference with evidence from two texts."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-r02-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Memoir and biography",
+        "instructions_parent": "Reread both texts, with your child reading the biography aloud on their own. Then read each question aloud; your child writes the answers on the lines. Ask them to quote the texts where they can.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Who wrote each text, and when?", "answer": "none", "visual": {"kind": "table", "rows": [["Text", "Who wrote it", "When"], ["The memoir", "", ""], ["The biography", "", ""]], "size": 14, "min_cell": 2.0}},
+          {"type": "problem", "text": "Name two events that both texts describe.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Elena is turning Frank's fall into a short comic strip. How does the memoir present the fall? Quote two details she could use.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "How does the biography present the same fall? Quote one detail.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name two details that appear only in the memoir.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name two details that appear only in the biography.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Aisha's history report says the net saved \"more than forty men.\" What does each text say about how many the net saved, and which is more reliable? Why?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Ravi is writing a museum label for Frank's hard hat and needs Frank's job in 1936. The texts disagree. Explain the difference and a possible reason for it.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Dmitri wonders why the memoir says so little about the worst day of the building. How does each text present the terrible day in the winter of 1937? Why might they differ?", "answer": "lines", "lines": 3},
+          {"type": "write", "text": "Write a paragraph comparing how the two authors present Frank's time on the bridge. Include one similarity, two differences and at least two quotes, one from each text.", "lines": 6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read the memoir From Above the Fog and the biography Frank Moreno: A Life on the Bridge together before this game. Your child finds an event both tell, sorts details by which text gives them, decides which text to trust where they disagree and compares how they present the hardest day.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A memoir tells what it was like to be there. A biography checks the records. Compare how each one presents the same events.",
+        "show": {"text": "Memoir and biography: same events, different tellings"}
+      },
+      {
+        "type": "choose",
+        "say": "Which event do both texts describe?",
+        "options": [
+          {"text": "Frank's fall into the safety net in 1936"},
+          {"text": "Frank's mother crying on the bridge"},
+          {"text": "Frank's job heating rivets in a furnace"}
+        ],
+        "answer": 0,
+        "hints": [
+          "For each choice, check: is it in the memoir? Is it in the biography?",
+          "Which choice has a date in the biography and feelings in the memoir?"
+        ],
+        "praise": "Yes. Both texts tell it, but in very different ways."
+      },
+      {
+        "type": "sort",
+        "say": "Which text gives each detail?",
+        "bins": [{"text": "Only the memoir"}, {"text": "Only the biography"}],
+        "items": [
+          {"text": "The fog was so thick you could not see ten feet away.", "bin": 0},
+          {"text": "He never told his mother about the fall.", "bin": 0},
+          {"text": "Payroll records list him as a heater.", "bin": 1},
+          {"text": "Ten men died when a work platform tore through the net.", "bin": 1}
+        ],
+        "hints": [
+          "Is the detail about Frank's feelings and senses, or about records and dates?",
+          "The memoir says it will not describe the terrible day. Which text gives what happened?"
+        ],
+        "praise": "Nice sorting. Each text includes things the other leaves out."
+      },
+      {
+        "type": "choose",
+        "say": "The texts disagree about how many men the net saved. Which is more reliable?",
+        "options": [
+          {"text": "The memoir, because Frank was there"},
+          {"text": "The biography, because it uses construction records from the time"},
+          {"text": "Neither, because they disagree"}
+        ],
+        "answer": 1,
+        "hints": [
+          "When did Frank write his memoir, and what words does he use right after his number?",
+          "Which author checked something written down while the bridge was being built?"
+        ],
+        "praise": "Right. Records made at the time beat a guess made fifty years later."
+      },
+      {
+        "type": "choose",
+        "say": "Why might Frank's memoir call him a riveter in 1936?",
+        "options": [
+          {"text": "He became a riveter a few months later and was proud of it, so his memory may have blended the two."},
+          {"text": "Heaters and riveters were the same job."},
+          {"text": "The payroll records were made up."}
+        ],
+        "answer": 0,
+        "hints": [
+          "What does the biography say about when Frank became a full riveter?",
+          "How does Frank feel about being a riveter in the memoir?"
+        ],
+        "praise": "Good thinking. Memories can blend over fifty years, especially about something we're proud of."
+      },
+      {
+        "type": "choose",
+        "say": "How do the texts present the terrible day in the winter of 1937 differently?",
+        "options": [
+          {"text": "The memoir gives every detail, and the biography skips it."},
+          {"text": "The memoir refuses to describe it, and the biography gives the date and how many died."},
+          {"text": "Neither text mentions it."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Find the sentence in the memoir that begins There was one terrible day. What does Frank say he will not do?",
+          "Find February 17, 1937 in the biography. What does it tell?"
+        ],
+        "praise": "Exactly. Each author's purpose shapes what they choose to tell."
+      },
+      {
+        "type": "done",
+        "say": "You compared how a memoir and a biography present the same events, and decided whom to trust on what!",
+        "offscreen": "Ask a family member to tell a story you were both there for. Tell them one thing they included that you would have left out."
+      }
+    ]
+  }
+}

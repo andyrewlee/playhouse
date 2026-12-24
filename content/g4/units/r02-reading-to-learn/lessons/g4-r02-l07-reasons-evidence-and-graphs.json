@@ -1,0 +1,188 @@
+{
+  "id": "g4-r02-l07",
+  "order": 7,
+  "title": "Reasons, evidence and graphs",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.4.8", "RI.4.7"],
+  "objective": "Your child reads a class's letter arguing that their town should plant more trees, and explains how the authors use reasons and evidence to support their point: which evidence goes with which reason, and which claim has no evidence at all. They read a bar graph and a labeled diagram, and explain how each one helps the reader understand and believe the text.",
+  "objectiveChild": "I can explain how an author uses reasons and evidence to support a point, and use a graph or diagram to understand a text better.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The text Our Street Needs More Trees, printed in large type",
+    "The bar graph and the tree diagram, drawn on paper as described in the lesson",
+    "A big sheet of paper",
+    "Index cards in two colors, or plain cards and two markers",
+    "Sticky notes",
+    "Graph paper or plain paper",
+    "A ruler",
+    "A pencil",
+    "An outdoor thermometer, if you have one"
+  ],
+  "vocabulary": [
+    {"word": "point", "meaning": "The big idea an author wants you to believe or agree with."},
+    {"word": "reason", "meaning": "Why the author thinks the point is right."},
+    {"word": "evidence", "meaning": "Facts, numbers or examples that show a reason is true."},
+    {"word": "claim", "meaning": "Something an author says is true, which may or may not be backed up."},
+    {"word": "bar graph", "meaning": "A graph that uses bars of different lengths to compare amounts."},
+    {"word": "carbon dioxide", "meaning": "A gas that people, animals and cars give off and that leaves take in."}
+  ],
+  "prerequisites": ["g4-r02-l06", "g4-r02-l05"],
+  "checks": [
+    {
+      "id": "g4-r02-l07-c1",
+      "prompt": "Ask: 'What is the class's point? Tell me two of their reasons, and the evidence they give for each one.'",
+      "lookFor": "Point: the town should plant more trees on Front Street. For example: trees keep streets cooler (the sidewalk in the sun measured 120 degrees and in the shade 90); trees help when it rains hard (roots soak up water, and the corner of Front and Oak floods); trees are homes for animals (two nests in three trees, squirrels every day for a week).",
+      "ifNotYet": "Draw a tree on paper: the point on the trunk, a reason on each branch and the evidence as leaves on each branch. Fill it in together from the text.",
+      "standards": ["RI.4.8"],
+      "milestone": "Explains how an author's reasons and evidence support a point, matching evidence to reasons."
+    },
+    {
+      "id": "g4-r02-l07-c2",
+      "prompt": "Read: 'Everyone in town loves trees.' Ask: 'What evidence do the authors give for this? Does it help their argument? How could they make it stronger?'",
+      "lookFor": "There is no evidence for it; the authors didn't ask everyone. It is a claim without support, so a careful reader shouldn't count it. They could survey people on the street and report the numbers.",
+      "ifNotYet": "Compare it with 'The sidewalk in the sun measured 120 degrees.' Ask 'How do the authors know this one? How could they know the other one?'",
+      "standards": ["RI.4.8"],
+      "milestone": "Identifies a claim that has no evidence and explains why evidence matters."
+    },
+    {
+      "id": "g4-r02-l07-c3",
+      "prompt": "Show the bar graph and the tree diagram. Ask: 'How much cooler was the sidewalk in the shade? How do the graph and the diagram help you understand the letter?'",
+      "lookFor": "30 degrees cooler (120 minus 90). The graph lets you see the difference at a glance and compare sidewalk and grass; the diagram shows where on a tree each reason happens, such as roots holding soil and leaves giving off water vapor.",
+      "ifNotYet": "Put a finger on the top of each sidewalk bar and read across to the numbers. For the diagram, read one reason from the letter and find its label together.",
+      "standards": ["RI.4.7"],
+      "milestone": "Reads a bar graph and a diagram and explains how they help in understanding a text."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-r02-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Reasons, evidence and graphs",
+        "instructions_parent": "Your child reads the whole letter alone, then looks at the graph and the diagram labels. Read each question aloud; your child answers out loud, pointing to the words in the text, then writes a short answer on the lines.",
+        "items": [
+          {"type": "passage", "part": "Our Street Needs More Trees"},
+          {"type": "info", "title": "Bar graph: Surface temperatures on Front Street", "visual": {"kind": "bar-graph", "title": "Degrees Fahrenheit at 3 p.m. on a hot June day", "labels": ["Sidewalk, sun", "Sidewalk, shade", "Grass, sun", "Grass, shade"], "values": [120, 90, 100, 85], "max": 130, "step": 10}},
+          {"type": "info", "title": "Diagram labels: How a tree helps a street", "text": "- On the leaves: \"Leaves make shade.\"\n- On wavy lines rising from the leaves: \"Leaves give off water vapor, which cools the air.\"\n- On two small arrows at the leaves, one in and one out: \"Leaves take in carbon dioxide and give off oxygen.\"\n- On the roots under the sidewalk: \"Roots soak up rain and hold the soil.\""},
+          {"type": "problem", "text": "What is the authors' point?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What are their four reasons?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What evidence supports the reason that trees keep streets cooler?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What evidence supports the reason that trees help when it rains hard?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Chidi says \"Everyone in town loves trees\" is strong evidence. Is Chidi right? How could the class find real evidence for something like it?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Elena stands barefoot on sunny grass on a hot June afternoon, then steps into the shade. Use the graph: how much cooler is the grass in the shade?", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "Use the graph. Which surface was the hottest? Which was the coolest?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which label on the diagram goes with the reason that trees make the air healthier?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Ravi's neighbor says trees cost money and their leaves need raking. The class wrote that too. Why do you think the authors included it?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Astrid is making a poster and has room for only one reason. Which reason has the strongest evidence? Explain why in two or three sentences.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Our Street Needs More Trees together and look at the bar graph and the tree diagram before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Authors who want you to agree give reasons, and good reasons have evidence: facts, numbers and examples. Graphs and diagrams can show evidence too.",
+        "show": {"text": "Point. Reasons. Evidence."}
+      },
+      {
+        "type": "choose",
+        "say": "What is the main point of the letter?",
+        "options": [
+          {"text": "Front Street has a bus stop."},
+          {"text": "The town should plant more trees on Front Street."},
+          {"text": "Squirrels live in trees."}
+        ],
+        "answer": 1,
+        "hints": [
+          "The point is what the class wants the reader to agree with.",
+          "Read the first and last paragraphs. What do the authors ask the town to do?"
+        ],
+        "praise": "Yes. Every reason in the letter supports that point."
+      },
+      {
+        "type": "sort",
+        "say": "Is each sentence a reason or a piece of evidence?",
+        "bins": [{"text": "Reason"}, {"text": "Evidence"}],
+        "items": [
+          {"text": "Trees keep streets cooler.", "bin": 0},
+          {"text": "Trees are homes for animals.", "bin": 0},
+          {"text": "We counted two bird nests in the three trees.", "bin": 1},
+          {"text": "The sidewalk in the shade measured 90 degrees.", "bin": 1}
+        ],
+        "hints": [
+          "A reason tells why. Evidence is a fact or number that proves the reason.",
+          "Which sentences give something the class counted or measured?"
+        ],
+        "praise": "Good sorting. Reasons need evidence to hold them up."
+      },
+      {
+        "type": "choose",
+        "say": "Which evidence supports the reason that trees keep streets cooler?",
+        "options": [
+          {"text": "The bus stop becomes a puddle after big storms."},
+          {"text": "We saw squirrels every day for a week."},
+          {"text": "The sidewalk in the sun was much hotter than the sidewalk in the shade."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Cooler is about temperature.",
+          "Which choice gives something the class measured with a thermometer?"
+        ],
+        "praise": "Right. The measurements back up that reason."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence from the letter has NO evidence to support it?",
+        "options": [
+          {"text": "Everyone in town loves trees."},
+          {"text": "The sidewalk in the sun measured 120 degrees."},
+          {"text": "We counted two bird nests."}
+        ],
+        "answer": 0,
+        "hints": [
+          "For each sentence, ask: how do the authors know?",
+          "Did the class ask every person in town?"
+        ],
+        "praise": "Yes. A careful reader notices a claim with nothing to back it up."
+      },
+      {
+        "type": "equation",
+        "say": "Use the bar graph. The sunny sidewalk measured 120 degrees, and the shaded sidewalk measured 90 degrees. How many degrees cooler was the shade?",
+        "a": 120,
+        "b": 90,
+        "op": "-",
+        "options": [20, 30, 40],
+        "answer": 30,
+        "hints": [
+          "Find the two sidewalk bars on the graph.",
+          "Take the shade number away from the sun number."
+        ],
+        "praise": "Yes. The graph shows that difference at a glance."
+      },
+      {
+        "type": "choose",
+        "say": "In the tree diagram, the roots soak up rain and hold the soil. Which reason do the roots help explain?",
+        "options": [
+          {"text": "Trees help when it rains hard."},
+          {"text": "Trees are homes for animals."},
+          {"text": "Trees make the air healthier."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Look at what the roots do with water.",
+          "Which reason in the letter is about storms and flooding?"
+        ],
+        "praise": "Right. The diagram shows where on the tree that reason happens."
+      },
+      {
+        "type": "done",
+        "say": "You explained how reasons and evidence work together, and used a graph and a diagram!",
+        "offscreen": "Stand in the sun and then in the shade of a tree with your grown-up. Which feels cooler? That's evidence you collected yourself."
+      }
+    ]
+  }
+}

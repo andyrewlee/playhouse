@@ -1,0 +1,119 @@
+{
+  "id": "g2-l01-l08",
+  "order": 8,
+  "title": "Check and fix your own spelling",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.2.2.e"],
+  "objective": "Your child rereads their own writing, marks the words they are not sure how to spell, and checks each one in a beginning dictionary: they find the right letter section, use guide words to find the page, compare their spelling letter by letter and fix it. When a word isn't where they expect, they try another spelling of its first sound or its vowel, and they read the meaning to make sure they found the word they meant (tail, not tale).",
+  "objectiveChild": "I can find the words I'm not sure of in my writing and check and fix them in a dictionary.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A beginning dictionary or children's dictionary",
+    "Lined paper and a pencil",
+    "A colored pencil for fixes",
+    "A sticky note",
+    "A timer and a small notebook for the games"
+  ],
+  "vocabulary": [
+    {"word": "proofread", "meaning": "To read your own writing again slowly to find and fix mistakes."},
+    {"word": "entry word", "meaning": "A word in dark print in the dictionary, with its spelling and meaning after it."},
+    {"word": "guide words", "meaning": "The two words at the top of a dictionary page: the first and last words on that page."},
+    {"word": "best guess", "meaning": "How you think a word is spelled before you check it."}
+  ],
+  "prerequisites": ["g2-l01-l06"],
+  "checks": [
+    {
+      "id": "g2-l01-l08-c1",
+      "prompt": "Say: 'Write two sentences about something you did this week. Then circle any word you're not sure of and check it in the dictionary.' Watch without helping.",
+      "lookFor": "Your child circles at least one word on their own, finds it with ABC order and guide words, and fixes any spelling that was wrong. If nothing was wrong, they say the dictionary matched.",
+      "ifNotYet": "For a week, after any writing your child does, play Circle and Check with one circled word: you hold the dictionary, your child calls out 'before' or 'after' at each page until you land on it.",
+      "standards": ["L.2.2.e"],
+      "milestone": "Secure: marks a word on their own, finds it and corrects it, with no more than one hint."
+    },
+    {
+      "id": "g2-l01-l08-c2",
+      "prompt": "Write 'nee' on paper. Say: 'This is my best guess for the word knee. I looked under n and couldn't find it. What should I try next?'",
+      "lookFor": "Your child suggests a silent letter or another first letter, finds knee under kn, and writes it correctly.",
+      "ifNotYet": "Make a 'try next' card with the letters that can start the same sound: c or k, f or ph, n or kn, r or wr, and keep it inside the dictionary cover.",
+      "standards": ["L.2.2.e"],
+      "milestone": "Secure: names another spelling to try and finds the word."
+    },
+    {
+      "id": "g2-l01-l08-c3",
+      "prompt": "Write: 'The dog wagged its tale.' Say: 'The spelling tale is in the dictionary. Is it the right word here? How can you tell?'",
+      "lookFor": "No. Your child reads both meanings in the dictionary and chooses tail, the part at the back of an animal, because tale means a story.",
+      "ifNotYet": "Look up two sound-alike words together each day for a few days (tail and tale, pair and pear, sea and see), reading both meanings aloud.",
+      "standards": ["L.2.2.e"],
+      "milestone": "Secure: says tale is wrong here and fixes it to tail, using the meaning."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-l01-l08.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Check and fix your own spelling",
+        "instructions_parent": "Have a children's dictionary on hand. Read each problem aloud. For problems 1, 2, 4 and 6, your child finds the misspelled word, checks it in the dictionary, and writes it correctly. Problem 7 is your child's own writing.",
+        "items": [
+          {"type": "problem", "text": "Find the word that is spelled wrong. Check it, then write it right.\nWe played ball at the parck.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Find the word that is spelled wrong. Check it, then write it right.\nMy frend came over after school.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Arjun looked for **nife** under **n** and could not find it. What letter should Arjun try first instead? Write the word right.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Find the word that is spelled wrong. Check it, then write it right.\nGrandpa put a pickel on my plate.", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "The dog wagged its ______. Read both meanings in the dictionary. Which word fits?", "choices": ["tail", "tale"]},
+          {"type": "problem", "text": "Find the word that is spelled wrong. Check it, then write it right.\nWe rode the trane to the city.", "answer": "lines", "lines": 1},
+          {"type": "write", "text": "Write two sentences about your favorite food. Circle one word you are not sure of. Check it and fix it if you need to.", "lines": 3},
+          {"type": "problem", "text": "Why should you read the meaning after you find a word in the dictionary?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Good writers check the words they are not sure of. They look them up and fix them.", "show": {"text": "Check it, fix it"}},
+      {
+        "type": "choose",
+        "say": "Kai wrote: I lost my tuth today. Which word should Kai check in the dictionary?",
+        "options": [{"text": "tuth"}, {"text": "lost"}, {"text": "today"}],
+        "answer": 0,
+        "hints": ["Read each word slowly. Which one looks a little odd?", "Say the word that means the white thing in your mouth. Does tuth look right for it?"]
+      },
+      {
+        "type": "choose",
+        "say": "Kai looked for nife under the letter n and could not find it. Which letter should Kai try in front of the n?",
+        "options": [{"text": "m"}, {"text": "f"}, {"text": "k"}],
+        "answer": 2,
+        "hints": ["Some words start with a letter you don't hear. Do you know a word like that, such as knee or knock?", "Knee and knock start with k and n together. Which letter goes in front?"]
+      },
+      {
+        "type": "choose",
+        "say": "The guide words on a page are tie and toy. Is the word tooth on this page?",
+        "options": [{"text": "no"}, {"text": "yes"}],
+        "answer": 1,
+        "hints": ["Does tooth come after tie in ABC order? Look at the second letters, i and o.", "Now compare tooth and toy. The third letters are o and y. Which comes first?"]
+      },
+      {
+        "type": "order",
+        "say": "Put these words in ABC order, the way you'll find them in the dictionary.",
+        "items": [{"text": "fish"}, {"text": "friend"}, {"text": "frog"}],
+        "hints": ["All three start with f. Which second letter comes first in the alphabet, i or r?", "Friend and frog both start with fr. Which third letter comes first, i or o?"]
+      },
+      {
+        "type": "choose",
+        "say": "The dog wagged its ___. The dictionary says: tail, the part at the back end of an animal. tale, a story. Which word fits?",
+        "options": [{"text": "tale"}, {"text": "tail"}],
+        "answer": 1,
+        "hints": ["Is the sentence about a story or about part of the dog?", "Which meaning is about the back end of an animal?"]
+      },
+      {
+        "type": "choose",
+        "say": "Kai checked the dictionary. Which spelling matches the entry word?",
+        "options": [{"text": "friend"}, {"text": "frend"}, {"text": "freind"}],
+        "answer": 0,
+        "hints": ["This word has a vowel you don't hear. Which two vowels are in it?", "The dictionary shows i before e in this word. Which choice has i then e?"]
+      },
+      {"type": "done", "say": "You checked and fixed words like a real proofreader!", "offscreen": "Pick something you wrote this week. Circle one word you're not sure of, and look it up together in the dictionary."}
+    ]
+  }
+}

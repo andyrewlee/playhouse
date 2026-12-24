@@ -1,0 +1,174 @@
+{
+  "id": "g1-r01-l06",
+  "order": 6,
+  "title": "Stories and information books",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.1.5"],
+  "objective": "Your child explains the major differences between texts that tell stories and texts that give information. They compare a made-up story about a frog with a text of true frog facts, then sort books and other texts from around the house by kind and say how they can tell.",
+  "objectiveChild": "I can tell a story from an information book and explain how they are different.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The two texts Fern Finds a Home and Frogs in this lesson",
+    "6 to 8 books from home or the library, some stories and some about real things",
+    "A recipe card",
+    "A magazine",
+    "A cereal box",
+    "Two baskets or two sheets of paper labeled Story and Information",
+    "A large sheet of paper for the Story and Information chart",
+    "A pencil",
+    "Buttons for points",
+    "Crayons"
+  ],
+  "vocabulary": [
+    {
+      "word": "story",
+      "meaning": "Writing that tells about characters and what happens to them. It is often made up."
+    },
+    {"word": "information", "meaning": "True facts that teach you about real things."},
+    {"word": "fact", "meaning": "Something that is true and can be checked."},
+    {
+      "word": "heading",
+      "meaning": "A title over one part of an information text that tells what that part is about."
+    }
+  ],
+  "prerequisites": ["g1-r01-l05", "k3-r02-l03"],
+  "checks": [
+    {
+      "id": "g1-r01-l06-c1",
+      "prompt": "Put Fern Finds a Home and Frogs side by side. Ask: 'Which one is a story and which gives information? Tell me two ways you know.'",
+      "lookFor": "Two real differences, such as 'The story has a frog named Fern who talks, and the other one tells true facts' or 'The facts page has headings, and the story has a problem and an ending.'",
+      "ifNotYet": "Ask one narrow question at a time: 'Can a real frog pack a bag? Is that made up or true?' Then: 'Does Frogs have a character with a name?'",
+      "standards": ["RL.1.5"],
+      "milestone": "Sorts 4 texts correctly and gives 2 differences between stories and information texts."
+    },
+    {
+      "id": "g1-r01-l06-c2",
+      "prompt": "Hand your child two books they haven't seen, one story and one information book. Ask: 'Which kind is each one? Look inside and tell me how you know.'",
+      "lookFor": "The right kind for each, with a clue from inside the book, such as headings, photos or labels for information, or characters and a problem for a story.",
+      "ifNotYet": "Look at one page together and ask: 'Is there a character with a name? Are there headings or labels?'",
+      "standards": ["RL.1.5"],
+      "milestone": "Sorts 4 texts correctly and gives 2 differences between stories and information texts."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-r01-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Stories and information books",
+        "instructions_parent": "Reread both texts together, taking turns by paragraph. Then read each item aloud. Your child circles Story or Information and tells you one clue. For 9, look around your home together.",
+        "items": [
+          {"type": "passage"},
+          {"type": "choice", "text": "Fern packed a tiny leaf bag.", "choices": ["Story", "Information"]},
+          {"type": "choice", "text": "A tadpole has a tail for swimming.", "choices": ["Story", "Information"]},
+          {"type": "choice", "text": "\"Too slippery,\" she said.", "choices": ["Story", "Information"]},
+          {"type": "choice", "text": "Many frogs eat insects.", "choices": ["Story", "Information"]},
+          {"type": "choice", "text": "Farah's book Space has real photos of planets.", "choices": ["Story", "Information"]},
+          {"type": "choice", "text": "Theo's book is about a bear who loses his hat.", "choices": ["Story", "Information"]},
+          {"type": "choice", "text": "Aiyana's poster has the heading How Bees Make Honey.", "choices": ["Story", "Information"]},
+          {"type": "choice", "text": "A book where a pig and a spider become friends and talk to each other.", "choices": ["Story", "Information"]},
+          {"type": "oral", "text": "Find one story and one information text in your home. Tell how you know which is which."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read Fern Finds a Home and Frogs together before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Some books tell stories. Some books give information, true facts about real things.",
+        "show": [{"picture": "frog", "text": "Story"}, {"picture": "frog", "text": "Information"}]
+      },
+      {
+        "type": "sort",
+        "say": "Did it come from the story or the information text? Sort them.",
+        "bins": [{"text": "Story"}, {"text": "Information"}],
+        "items": [
+          {"text": "Fern croaked, 'There is no room for me!'", "bin": 0},
+          {"text": "A tadpole has a tail for swimming.", "bin": 1},
+          {"text": "Fern invited her friends for a bug picnic.", "bin": 0},
+          {"text": "Many frogs eat insects.", "bin": 1}
+        ],
+        "hints": [
+          "Does a real frog talk or have a picnic? Then it is from the story.",
+          "Is it a true fact that teaches you about real frogs? Then it is information."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why would you read the Frogs text?",
+        "options": [
+          {"text": "To hear a made-up adventure"},
+          {"text": "To learn true facts"},
+          {"text": "To sing a song"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Does Frogs have a character with a name and a problem?",
+          "Frogs tells about eggs, tadpoles and what frogs eat. Are those true or made up?"
+        ],
+        "praise": "Yes. An information text teaches true facts."
+      },
+      {
+        "type": "choose",
+        "say": "What does Frogs have that Fern Finds a Home does not?",
+        "options": [
+          {"text": "A character with a name"},
+          {"text": "A problem and a happy ending"},
+          {"text": "Headings like Eggs and Tadpoles"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Fern is a character with a name. Is she in Frogs?",
+          "Look at the little titles over each part of Frogs. What are they called?"
+        ],
+        "praise": "Right, headings. They help you find facts fast."
+      },
+      {
+        "type": "choose",
+        "say": "A book shows a frog who drives a car to the beach. What kind of book is it?",
+        "options": [{"text": "A story"}, {"text": "An information book"}],
+        "answer": 0,
+        "hints": [
+          "Can a real frog drive a car?",
+          "Made-up things like a driving frog happen in stories. So what kind of book is it?"
+        ],
+        "praise": "Yes, a story. A driving frog is made up."
+      },
+      {
+        "type": "choose",
+        "say": "A book has real photos of frogs and a heading that says How Frogs Breathe. What kind of book is it?",
+        "options": [{"text": "A story"}, {"text": "An information book"}],
+        "answer": 1,
+        "hints": [
+          "Does a heading like How Frogs Breathe teach facts or tell an adventure?",
+          "Real photos and headings are clues. Do they belong in a story or an information book?"
+        ],
+        "praise": "Right, an information book. Photos and headings are clues."
+      },
+      {
+        "type": "choose",
+        "say": "How do you read a story?",
+        "options": [
+          {"text": "Only the last page"},
+          {"text": "Only the headings"},
+          {"text": "From the beginning to the end"}
+        ],
+        "answer": 2,
+        "hints": [
+          "A story has a beginning, a middle and an end. Can you skip to the end and understand it?",
+          "To know what happened to Fern, where do you start reading?"
+        ],
+        "praise": "Yes. You read a story in order. With an information book, you can jump to the part you need."
+      },
+      {
+        "type": "done",
+        "say": "You can tell stories from information texts!",
+        "offscreen": "Find one story book and one information book at home and tell a grown-up how you know which is which."
+      }
+    ]
+  }
+}

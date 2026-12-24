@@ -1,0 +1,142 @@
+{
+  "id": "g3-m08-l06",
+  "order": 6,
+  "title": "Line plots in halves and quarters",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.MD.B.4", "MP4"],
+  "objective": "Your child measures a set of objects to the nearest half or quarter inch and shows the lengths on a line plot. They draw a scale marked in whole numbers, halves or quarters, put an X above the right mark for each measurement, and read the line plot to answer questions such as which length is most common and how many are shorter than 3 inches.",
+  "objectiveChild": "I can measure things and show the lengths on a line plot marked in halves or quarters.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A ruler with inches",
+    "The paper ruler from the last lesson",
+    "8 to 10 crayons or pencils of different lengths",
+    "Sticky notes",
+    "A long strip of paper or a line of masking tape",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "line plot", "meaning": "A number line with an X above it for each measurement, so you can see how the data spread out."},
+    {"word": "scale", "meaning": "The marks and numbers along the line, here in whole inches, halves or quarters."},
+    {"word": "data", "meaning": "The measurements you collected, such as the lengths of 10 crayons."},
+    {"word": "most common", "meaning": "The value that comes up the most times. On a line plot it has the tallest stack of Xs."}
+  ],
+  "prerequisites": ["g3-m08-l05", "g3-m08-l03"],
+  "checks": [
+    {
+      "id": "g3-m08-l06-c1",
+      "prompt": "Give your child these leaf lengths, measured to the nearest half inch: 2, 2 1/2, 2 1/2, 3, 3, 3, 3 1/2, 4. Say: 'Make a line plot of these lengths. Mark the line in half inches.'",
+      "lookFor": "A line from 2 to 4 with equal spaces marked 2, 2 1/2, 3, 3 1/2, 4, a title or label in inches, and Xs: 1, 2, 3, 1 and 1. 8 Xs in all.",
+      "ifNotYet": "Draw the scale first by laying the paper ruler beside the line and copying its half inch marks. Then cross off each length on the list as its X goes on. Make one small line plot a day for a week.",
+      "standards": ["3.MD.B.4"],
+      "milestone": "Both checks right on one day, with equal spaces on the scale."
+    },
+    {
+      "id": "g3-m08-l06-c2",
+      "prompt": "Ask your child to measure 6 crayons or pencils to the nearest quarter inch and show the lengths on a line plot marked in quarter inches. Then say: 'Which length is most common? How many are shorter than 3 inches?'",
+      "lookFor": "Lengths read from 0 to the nearest quarter inch, a scale with every quarter inch mark in equal steps (even marks with no Xs), one X for each crayon, and answers that match the plot.",
+      "ifNotYet": "Measure the crayons together first and write the list. Then build the line plot with sticky notes on a line drawn on the table, one note for each crayon. Try it again on a new day with new crayons.",
+      "standards": ["3.MD.B.4"],
+      "milestone": "Both checks right on one day, with equal spaces on the scale."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m08-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Line plots in halves and quarters",
+        "instructions_parent": "Your child uses the crayon line plot on the page for 1 to 7 and 10, and puts Xs on the empty line in problem 8 for the leaf lengths. On this plot a label like 2 2/4 is the same mark as 2 1/2.",
+        "items": [
+          {"type": "info", "text": "", "visual": {"kind": "line-plot", "title": "Crayon lengths (inches)", "from": 2.25, "to": 4, "denominator": 4, "xs": [2.5, 2.75, 2.75, 3, 3, 3.25, 3.25, 3.25, 3.5, 4]}},
+          {"type": "problem", "text": "How many crayons were measured?", "answer": "box"},
+          {"type": "problem", "text": "Which length is most common?", "answer": "box"},
+          {"type": "problem", "text": "How many crayons are exactly 3 inches long?", "answer": "box"},
+          {"type": "problem", "text": "How many crayons are shorter than 3 inches?", "answer": "box"},
+          {"type": "problem", "text": "How many crayons are longer than 3 inches?", "answer": "box"},
+          {"type": "problem", "text": "Which marks on the line plot have no Xs?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "How many more crayons are 3 1/4 inches long than 2 3/4 inches long?", "answer": "box"},
+          {"type": "problem", "text": "Make a line plot marked in half inches for these leaf lengths: 2, 2 1/2, 2 1/2, 3, 3, 3, 3 1/2, 4.", "answer": "none", "visual": {"kind": "line-plot", "title": "Leaf lengths (inches)", "from": 2, "to": 4, "denominator": 2, "xs": []}, "space": 0},
+          {"type": "problem", "text": "On your leaf line plot, how many leaves are 3 inches or longer?", "answer": "box"},
+          {"type": "problem", "text": "Tomás finds one more crayon under the couch. It measures 2 2/4 inches. Where does its X go on the crayon line plot?", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "A line plot is a number line with an X for each measurement. This one is marked in quarter inches from 2 to 4. Three crayons are 3 1/4 inches long, so 3 Xs stack above 3 1/4.",
+        "show": [{"text": "2, 2 1/4, 2 1/2, 2 3/4, 3, 3 1/4, 3 1/2, 3 3/4, 4"}, {"text": "3 Xs above 3 1/4"}]
+      },
+      {
+        "type": "choose",
+        "say": "A line plot runs from 2 to 4 inches, marked in quarter inches. Which mark comes right after 2 3/4?",
+        "options": [{"text": "3 inches"}, {"text": "3 1/4 inches"}, {"text": "2 1/2 inches"}],
+        "answer": 0,
+        "hints": [
+          "Each mark on this line is 1/4 inch more than the one before.",
+          "How many fourths past 2 is 2 3/4? Add one more fourth. Is that a whole inch?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "On a crayon line plot, 3 1/4 has 3 Xs, 3 has 2 Xs and 2 3/4 has 2 Xs. Which length is the most common?",
+        "options": [{"text": "2 3/4 inches"}, {"text": "3 inches"}, {"text": "3 1/4 inches"}],
+        "answer": 2,
+        "hints": [
+          "Most common means the length that comes up the most times.",
+          "Which mark has the tallest stack of Xs?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A line plot has 1 X at 2 1/2 and 2 Xs at 2 3/4. All the other Xs are at 3 inches or more. How many crayons are shorter than 3 inches?",
+        "options": [{"numeral": 2}, {"numeral": 3}, {"numeral": 5}],
+        "answer": 1,
+        "hints": [
+          "Which marks are to the left of 3 on the line plot?",
+          "Add the Xs on those marks."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Your line plot is marked in half inches. You measured a ribbon as 3 2/4 inches. Which mark gets its X?",
+        "options": [{"text": "3 1/2"}, {"text": "3 1/4"}, {"text": "2 3/4"}],
+        "answer": 0,
+        "hints": [
+          "How many fourths make one half?",
+          "So 2/4 is the same as which half?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy put the X for a 2 3/4 inch crayon on the mark for 2 1/4. Is Teddy right?",
+        "options": [{"text": "Yes"}, {"text": "No, it goes 3 quarter marks past 2"}],
+        "answer": 1,
+        "hints": [
+          "How many quarter marks past 2 is 2 1/4?",
+          "How many quarter marks past 2 should 2 3/4 be?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A line plot shows 3 Xs at 3 1/4 and 1 X at 3 1/2. How many more crayons are 3 1/4 inches long than 3 1/2 inches long?",
+        "options": [{"numeral": 1}, {"numeral": 2}, {"numeral": 4}],
+        "answer": 1,
+        "hints": [
+          "How many Xs are on each of the two marks?",
+          "Subtract the smaller count from the bigger one."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You read and planned line plots marked in halves and quarters.",
+        "offscreen": "Measure the spoons in your kitchen drawer to the nearest quarter inch and make a line plot."
+      }
+    ]
+  }
+}

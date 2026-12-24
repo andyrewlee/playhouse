@@ -1,0 +1,138 @@
+{
+  "id": "g7-s02-l02",
+  "order": 2,
+  "title": "Food becomes energy",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-LS1-7"],
+  "objective": "Your child tests what saliva does to starch, then models one sugar molecule reacting with oxygen using dry foods as atoms. They explain that matter in food is rearranged, never lost, to build the body or to release energy.",
+  "objectiveChild": "I can use a model to show where the atoms in my food go, and how my cells get energy from it.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "Cornstarch and water, cooked by the grown-up (or a plain pudding cup)",
+    "Two small identical glasses, spoons, a teaspoon, a plate and a timer",
+    "6 dark beans, 12 grains of rice and 18 pieces of short pasta or coins (double for the game)",
+    "Large paper and colored pencils",
+    "A die"
+  ],
+  "vocabulary": [
+    { "word": "digestion", "meaning": "Breaking food into pieces small enough to pass into the blood." },
+    { "word": "enzyme", "meaning": "A protein that makes one kind of chemical change happen fast, such as cutting up starch." },
+    { "word": "molecule", "meaning": "Atoms joined together, such as water or sugar." },
+    { "word": "cellular respiration", "meaning": "The reaction in cells of sugar with oxygen, which makes carbon dioxide and water and releases energy." },
+    { "word": "starch", "meaning": "A long chain of sugar pieces, found in bread, rice and potatoes." }
+  ],
+  "prerequisites": ["g7-s02-l01", "g6-s02-l02"],
+  "checks": [
+    {
+      "id": "g7-s02-l02-c1",
+      "prompt": "Give your child 6 beans, 12 rice and 18 pasta. Say: 'Show me what happens to one sugar molecule in your muscle cell. Tell me what each pile is.'",
+      "lookFor": "Builds sugar and 6 oxygen, then rearranges them into 6 carbon dioxide and 6 water with nothing left over, and says that energy was released.",
+      "ifNotYet": "Do it together with sticky-note labels, counting only the beans the first time, then the rice, then the pasta.",
+      "standards": ["MS-LS1-7"],
+      "milestone": "Models how food is rearranged to release energy or build the body."
+    },
+    {
+      "id": "g7-s02-l02-c2",
+      "prompt": "Say: 'Your hair is growing right now. What is it made out of, and how did that get there?'",
+      "lookFor": "Out of molecules from food: digested into small pieces, carried by blood to cells, and linked into new molecules, which takes energy.",
+      "ifNotYet": "Trace one bite of an egg on a body drawing: mouth, stomach, intestine, blood, cell. At the cell ask 'What two things could happen to it here?'",
+      "standards": ["MS-LS1-7"],
+      "milestone": "Models how food is rearranged to release energy or build the body."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-s02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Food becomes energy",
+        "instructions_parent": "Beans and rice may stay on the table for thinking. In 7 and 8, look for a full explanation, not a single phrase.",
+        "items": [
+          { "type": "problem", "text": "What is digestion for? Why can't your cells use a piece of bread as it is?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Why did we put plain water in the second glass of starch?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Finish it: sugar + ______ → ______ + ______, and energy is released.", "answer": "none" },
+          { "type": "problem", "text": "One sugar molecule has 6 carbon atoms. How many carbon dioxide molecules can it make? How do you know?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name two different things that your cells do with the small pieces from food.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a model of what happens to food in a cell. Show matter with one kind of arrow and energy with another.", "answer": "space", "space": 2.2 },
+          { "type": "problem", "text": "Tomas says, \"Food turns into energy, so it's gone.\" What is wrong with that? Where are the atoms?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A bear eats nothing all winter in its den, but it stays warm, breathes, and comes out much lighter in spring. Where did its body get energy, and where did the lost mass go?", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "Food is made of atoms. Your body never destroys one. Let's follow them.", "show": [{ "text": "food + oxygen" }, { "text": "carbon dioxide + water" }] },
+      {
+        "type": "choose",
+        "say": "What does an enzyme in your spit do to bread?",
+        "options": [
+          { "text": "It cuts long starch chains into smaller pieces" },
+          { "text": "It turns the bread into energy" },
+          { "text": "It only makes the bread wet" }
+        ],
+        "answer": 0,
+        "hints": ["What happened to the thick starch in the glass with spit?", "The glass with plain water stayed thick, so wetness isn't the answer."]
+      },
+      {
+        "type": "sort",
+        "say": "In cellular respiration, what goes in and what comes out?",
+        "bins": [{ "text": "Goes in" }, { "text": "Comes out" }],
+        "items": [
+          { "text": "sugar", "bin": 0 },
+          { "text": "carbon dioxide", "bin": 1 },
+          { "text": "oxygen", "bin": 0 },
+          { "text": "water", "bin": 1 }
+        ],
+        "hints": ["Which one do you breathe in, and which one do you breathe out?", "Food and oxygen react. The new arrangement is two small molecules."]
+      },
+      {
+        "type": "choose",
+        "say": "A sugar molecule with 6 carbon atoms reacts in a cell. Where are those 6 carbons afterward?",
+        "options": [
+          { "text": "Used up" },
+          { "text": "Turned into heat" },
+          { "text": "In 6 molecules of carbon dioxide" }
+        ],
+        "answer": 2,
+        "hints": ["Can atoms vanish in a chemical reaction?", "Each carbon dioxide has one carbon in it. You breathe them out."]
+      },
+      {
+        "type": "order",
+        "say": "Follow a bite of bread. Put the steps in order.",
+        "items": [
+          { "text": "Spit starts cutting the starch" },
+          { "text": "Small sugars pass into the blood" },
+          { "text": "Sugar enters a muscle cell" },
+          { "text": "Sugar reacts with oxygen" }
+        ],
+        "hints": ["Where does the bread start?", "It has to be in the blood before it can reach a muscle."]
+      },
+      {
+        "type": "choose",
+        "say": "You grew 5 centimeters this year. Where did the new material come from?",
+        "options": [
+          { "text": "Your cells stretched like rubber" },
+          { "text": "Molecules from food, linked into new body parts" },
+          { "text": "Energy that turned into bone" }
+        ],
+        "answer": 1,
+        "hints": ["What went into your body that could be used for building?", "Energy isn't stuff. You need atoms to make bone."]
+      },
+      {
+        "type": "choose",
+        "say": "What is cellular respiration?",
+        "options": [
+          { "text": "Another word for breathing" },
+          { "text": "Food being chewed" },
+          { "text": "A reaction in cells that releases energy from food" }
+        ],
+        "answer": 2,
+        "hints": ["Where does it happen: in your lungs or in your cells?", "Breathing brings the oxygen. The reaction itself is in every cell."]
+      },
+      { "type": "done", "say": "You can follow an atom from your plate to your breath!", "offscreen": "Breathe on a cold window. Tell someone where some of that water came from." }
+    ]
+  }
+}

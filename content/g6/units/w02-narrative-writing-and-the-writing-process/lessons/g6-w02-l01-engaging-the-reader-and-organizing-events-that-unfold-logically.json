@@ -1,0 +1,188 @@
+{
+  "id": "g6-w02-l01",
+  "order": 1,
+  "title": "Engaging the reader and organizing events that unfold logically",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.6.3.a", "W.6.5"],
+  "objective": "Your child plans a narrative before drafting it. They decide how the opening will engage the reader and orient them to the context (who, where, when, what is going on and what the main character wants), choose a narrator on purpose, and organize the events so each one follows logically from the one before. They then try a new approach by writing the opening two different ways and choosing one with a reason.",
+  "objectiveChild": "I can plan a narrative that engages and orients my reader, choose a narrator on purpose, organize events so they unfold logically, and try a new approach to my opening.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Four books from a shelf at home",
+    "The model story Blackout in this lesson, printed in large type",
+    "A piece of string or yarn about 2 meters long",
+    "Painter's tape",
+    "8 index cards, 4 marked so and 4 marked but",
+    "Sticky notes",
+    "3 colored pencils",
+    "Lined paper",
+    "A pencil",
+    "A folder for the unit's writing"
+  ],
+  "vocabulary": [
+    {"word": "engage", "meaning": "To catch the reader's interest so they want to keep reading, often with a question, a problem or a surprising moment."},
+    {"word": "orient", "meaning": "To give the reader what they need to know to follow the story: who is there, where and when it happens, and what is going on."},
+    {"word": "context", "meaning": "The situation around the events of a story: the place, the time, the people and what has led up to now."},
+    {"word": "narrator", "meaning": "The voice telling the story. A first-person narrator is a character who says I. A third-person narrator stays outside the story and uses names and he, she or they."},
+    {"word": "point of view", "meaning": "Whose eyes the reader sees the story through, which decides what the reader can and can't know."},
+    {"word": "plant", "meaning": "A small detail put in early that turns out to matter later, so a later event feels logical instead of convenient."}
+  ],
+  "prerequisites": ["g5-w02-l01", "g5-w02-l04"],
+  "checks": [
+    {
+      "id": "g6-w02-l01-c1",
+      "prompt": "Say: 'Two friends are working the snack table at a school basketball game when the cash box goes missing at halftime. Plan a narrative about it on a story arc. Choose a narrator and tell me why you chose them, name the characters, say what the main character wants, plant one early detail that matters later, and plan the problem, at least three events that follow from each other and how it turns out.'",
+      "lookFor": "A context (who, where, when, what is going on), a main character's want, a narrator chosen with a reason (such as 'first person, so the reader only knows what my character knows and suspects the wrong person'), named characters, a planted detail that pays off, at least three events that each happen because of the one before or get in its way, and an outcome that grows out of them.",
+      "ifNotYet": "Plan out loud first, one question at a time: 'Who is there? What do they want? What goes wrong? What do they try first? So what happens? But what gets in the way?' Write each answer on a sticky note on the arc. Then ask 'Who knows the most about what really happened? Who knows the least? Which one would make a better narrator?' Try again the next day.",
+      "standards": ["W.6.3.a", "W.6.5"],
+      "milestone": "Plans a whole narrative with a context, a narrator chosen on purpose, characters, a planted detail and events that unfold logically, without help."
+    },
+    {
+      "id": "g6-w02-l01-c2",
+      "prompt": "Read aloud this plan: 'Problem: Jae's rocket for the science club launch tilts on its pad. Event 1: Jae adds clay to the nose cone, but now it is too heavy to fly high. Event 2: Jae's sister gets a new haircut. Event 3: So Jae trims the fins and tests the balance on one finger until it sits level.' Ask: 'Which event doesn't unfold logically? Explain why, and replace it so every event is joined by so or but.'",
+      "lookFor": "Your child names event 2, explains that the haircut isn't caused by the tilt and doesn't get in Jae's way, and replaces it with an event that is, such as 'So Jae removes half the clay, but the rocket still leans to one side.'",
+      "ifNotYet": "Read each pair of events aloud with so or but between them: 'Now it's too heavy to fly high, so Jae's sister gets a haircut.' Ask 'Does that make sense?' Do each pair, then fix the one that doesn't fit.",
+      "standards": ["W.6.3.a"],
+      "milestone": "Finds the event that doesn't unfold logically, explains why, and replaces it with one that follows."
+    },
+    {
+      "id": "g6-w02-l01-c3",
+      "prompt": "Say: 'Write the opening paragraph of your story two different ways. Make each one engage the reader in a different way: for example, start with dialogue, start in the middle of the action, or start with a surprising detail. Read both to me.' Then ask: 'What does each opening tell the reader about the context? Which one will you keep, and why?'",
+      "lookFor": "Two genuinely different openings that each engage the reader and orient them (who, where, when, what is going on), and a choice with a reason that names the effect on the reader, such as 'The dialogue one, because you meet both friends and the missing cash box in the first three lines.'",
+      "ifNotYet": "Show the real opening of Blackout and the alternate opening from Step 5 side by side. Your child points to where the reader learns who, where, when and what is going on in each. Then try just the first sentence of each new approach.",
+      "standards": ["W.6.5", "W.6.3.a"],
+      "milestone": "Writes an opening two different ways and chooses one with a reason about the reader, with only the guidance the standard expects."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-w02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Engaging the reader and organizing events that unfold logically",
+        "instructions_parent": "Read each item aloud with your child; they circle or write the answers. Items 9 and 10 plan and start a new story, so they can use extra paper if they need it.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "What two jobs does a narrative's opening do for the reader? Name them and say what each one means.", "answer": "lines", "lines": 3},
+          {"type": "choice", "text": "Is it first person or third person? \"Ifeoma pressed her ear to the door and held her breath.\"", "choices": ["first person", "third person"]},
+          {"type": "problem", "text": "Rewrite item 2 with a first-person narrator. What can a first-person narrator tell the reader that a third-person narrator often can't?", "answer": "lines", "lines": 3},
+          {"type": "choice", "text": "Which opening engages and orients the reader better?", "choices": ["(a) \"This story is about the worst field trip ever. You won't believe it.\"", "(b) \"Ten minutes after our bus left the aquarium, Mr. Diaz counted heads and came up one short.\""]},
+          {"type": "problem", "text": "Join these events with so or but: \"Kai wants to photograph the eclipse. The camera battery is dead. Kai builds a pinhole viewer from a cereal box.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Find the event that doesn't unfold logically, and fix it: \"Problem: Lena's garden is being eaten at night. Event 1: Lena sets up a motion-sensor camera. Event 2: Lena's class starts a unit on fractions. Event 3: The camera shows a rabbit squeezing under the fence.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "In this plan, the ending feels too convenient: \"Dev wants to get his kite out of the tall oak, but it is too high to reach. Suddenly a firefighter happens to drive by with a ladder truck.\" Write one plant for the first scene that would make the ending logical, or change the ending so it follows from Dev's own actions.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Oskar left his wallet on the number 12 bus, and Mrs. Haddad found it on the seat. Choose one of them as the narrator, and explain in two sentences what the reader would know and not know.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Plan a story on a new arc from this idea: \"A kid is in charge of the class pet over winter break.\" Write the narrator and why, what the character wants, three events joined by so or but and one planted detail.", "answer": "none", "visual": {"kind": "table", "rows": [["Part of the plan", "My plan"], ["Narrator, and why", ""], ["What the character wants", ""], ["Event 1", ""], ["Event 2 (so or but)", ""], ["Event 3 (so or but)", ""], ["Planted detail", ""]], "size": 14, "min_cell": 3.3}},
+          {"type": "write", "text": "Write the opening of your plan from item 9 two different ways. Circle the one you would keep and write one sentence telling why.", "lines": 8}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Blackout together before this game. Your child picks an opening that engages and orients the reader, sorts narrators, puts Sam's plan in a logical order, finds the plant that makes the ending believable, spots an event that doesn't follow and picks a real new approach.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A strong narrative opening does two jobs at once: it engages the reader so they want more, and it orients them so they know who, where, when and what is going on.",
+        "show": {"text": "Engage: make them want more. Orient: who, where, when, what's going on."}
+      },
+      {
+        "type": "choose",
+        "say": "Which opening both engages and orients the reader?",
+        "options": [
+          {"text": "This is a story about a camping trip that went wrong. I hope you enjoy it."},
+          {"text": "Camping is a popular activity, and millions of families go every summer."},
+          {"text": "On the second night at Lake Ridley, I woke up to find our tent half full of water and my sister's sleeping bag floating."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Orienting means telling who, where, when and what is going on. Which opening tells all of that?",
+          "Which opening drops the reader into a problem with real people in a real place?"
+        ],
+        "praise": "Yes! We know who (the narrator and a sister), where and when (a tent at Lake Ridley, the second night) and what just went wrong, and we want to know what happens next."
+      },
+      {
+        "type": "sort",
+        "say": "Who is telling it? Sort each sentence: first-person narrator or third-person narrator.",
+        "bins": [{"text": "First person (I, me, we)"}, {"text": "Third person (names, he, she, they)"}],
+        "items": [
+          {"text": "I slid my hand along the counter until I found the drawer.", "bin": 0},
+          {"text": "Sam slid a hand along the counter until the drawer appeared.", "bin": 1},
+          {"text": "We built a fort out of couch cushions.", "bin": 0},
+          {"text": "They built a fort out of couch cushions.", "bin": 1},
+          {"text": "Leo held up the owl, and a giant shadow spread across the wall.", "bin": 1}
+        ],
+        "hints": [
+          "A first-person narrator is a character in the story who says I or we.",
+          "Look for I or we outside of quotation marks. If neither is there, the narrator is third person."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the events of Blackout in an order where each one leads logically to the next.",
+        "items": [
+          {"text": "Dad leaves Sam in charge and says Leo listens to stories better than rules."},
+          {"text": "A thunderstorm knocks out the power, and Leo starts to cry."},
+          {"text": "The flashlight gives only a weak glow, so Sam needs another way to calm Leo."},
+          {"text": "Sam remembers Grandma's shadow animals and uses Leo's cardboard animals."},
+          {"text": "The parents find both kids asleep in the fort, and Sam keeps the shoebox handy."}
+        ],
+        "hints": [
+          "Which event sets up who is there and what Sam has to do?",
+          "Each event happens because of the one before. What happens because the power goes out?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In Blackout, which early detail is planted so the shadow show later feels logical?",
+        "options": [
+          {"text": "Leo drags a shoebox of cardboard animals taped to pencils across the floor."},
+          {"text": "The wedding is two hours away."},
+          {"text": "The honey jar on the counter is sticky."}
+        ],
+        "answer": 0,
+        "hints": [
+          "The shadow show needs something to make shadows with. Which early detail gives Sam that?",
+          "Which detail makes a reader think 'Oh, that's why they were there!' when the shadows appear?"
+        ],
+        "praise": "Right. Sam calls the cardboard animals babyish at the start, so when they save the night, it feels earned, not lucky."
+      },
+      {
+        "type": "choose",
+        "say": "Problem: Rosa's team bus breaks down on the way to the chess tournament. Which event does NOT unfold logically?",
+        "options": [
+          {"text": "The coach calls the tournament, but the first round starts in forty minutes."},
+          {"text": "Rosa remembers she left her library book at home."},
+          {"text": "So the parents in the car behind the bus drive the players the last ten miles."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Put so or but in front of each event. Which one has nothing to do with the broken bus?",
+          "Does the library book help Rosa get to the tournament or get in her way?"
+        ],
+        "praise": "Yes. The library book isn't caused by the breakdown and doesn't block Rosa, so it doesn't belong in this chain."
+      },
+      {
+        "type": "choose",
+        "say": "Your opening feels slow, and your writing partner agrees. Which choice is trying a new approach?",
+        "options": [
+          {"text": "Check the spelling in the first paragraph."},
+          {"text": "Begin with a line of dialogue at the moment the problem hits, and fill in the context after."},
+          {"text": "Change the font so the title stands out."}
+        ],
+        "answer": 1,
+        "hints": [
+          "A new approach changes how the writing works for the reader, not just how it looks. Which choice does that?",
+          "Which choice changes what the reader meets first?"
+        ],
+        "praise": "Yes. Starting with dialogue at the moment of trouble is a whole new approach, and it can wake up a slow opening."
+      },
+      {
+        "type": "done",
+        "say": "You planned like a real narrative writer!",
+        "offscreen": "Tell a grown-up your story plan using so and but, name your narrator and why, and name one detail you'll plant early."
+      }
+    ]
+  }
+}

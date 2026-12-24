@@ -1,0 +1,134 @@
+{
+  "id": "g8-l01-l06",
+  "order": 6,
+  "title": "Spelling correctly: stress and doubling, verb forms and commonly misspelled words",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.8.2.c"],
+  "objective": "Your child spells correctly by reasoning instead of guessing. They use stress to decide whether to double a final consonant before an ending (occur, occurred, but offer, offered; refer, referred, but reference), spell the verb forms this unit relies on (past participles such as chosen and forbidden, would have rather than would of, led and passed), and learn memory tricks for commonly misspelled words such as accommodate, embarrass, necessary, conscious and rhythm. They proofread for the errors a spell checker misses.",
+  "objectiveChild": "I can use stress and word parts to spell words with endings, verb forms and commonly misspelled words correctly.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A phone or computer with a spell checker",
+    "Sticky notes",
+    "A marker",
+    "A dictionary",
+    "Lined paper",
+    "A pencil",
+    "A red pencil",
+    "Your child's personal spelling list from grade 7, or a small notebook"
+  ],
+  "vocabulary": [
+    {"word": "stress", "meaning": "The syllable you say loudest in a word: oc-CUR, OF-fer, re-FER, REF-er-ence."},
+    {"word": "suffix", "meaning": "An ending added to a word: -ed, -ing, -ence, -able."},
+    {"word": "double the consonant", "meaning": "Write the last consonant twice before an ending that starts with a vowel, as in occur, occurred."},
+    {"word": "past participle", "meaning": "The verb form after has or was: chosen, written, forbidden, led."},
+    {"word": "homophone", "meaning": "A word that sounds like another word but has a different spelling and meaning: passed and past, led and lead (the metal)."}
+  ],
+  "prerequisites": ["g8-l01-l05"],
+  "checks": [
+    {
+      "id": "g8-l01-l06-c1",
+      "prompt": "Say this twice and your child writes it: 'The error occurred twice, so the judges preferred to check the reference guide and budgeted more time.' Then ask: 'Why do occurred and preferred have double letters, but reference and budgeted don't?'",
+      "lookFor": "occurred, preferred, reference, budgeted, all spelled correctly. Occur and prefer are stressed on the last syllable, so the r doubles before -ed. In reference, the stress moves to the first syllable (REF-er-ence), so no double r. Budget is stressed on the first syllable (BUD-get), so no double t.",
+      "ifNotYet": "Play Stress test for a few days with four words a day, clapping the stress before adding each ending.",
+      "standards": ["L.8.2.c"],
+      "milestone": "Secure: all four spelled correctly, with stress as the reason."
+    },
+    {
+      "id": "g8-l01-l06-c2",
+      "prompt": "Write: 'I would of come, but I was suppose to babysit. Then my cousin lead us passed the park.' Ask your child to fix every spelling error and explain each.",
+      "lookFor": "would have (not would of, which is a mishearing of would've); supposed to (the d is hard to hear); led (the past tense of lead); past (a preposition here: by the park; passed is a verb).",
+      "ifNotYet": "For a few days, your child writes one sentence a day using one of these pairs (have and of, led and lead, passed and past, supposed and suppose) and says why the spelling fits.",
+      "standards": ["L.8.2.c"],
+      "milestone": "Secure: all four fixed with a reason for each."
+    },
+    {
+      "id": "g8-l01-l06-c3",
+      "prompt": "Say each word, then a sentence with it, and your child writes it: accommodate, embarrass, necessary, rhythm, conscious, privilege. Then ask: 'Which memory trick helped you with two of them?'",
+      "lookFor": "accommodate, embarrass, necessary, rhythm, conscious, privilege: 5 or 6 of 6, with two tricks named, such as accommodate has room for two c's and two m's, embarrass has two r's and two s's, necessary has one collar and two sleeves, rhythm helps your two hips move, conscious has the word us inside it, or privilege has no d.",
+      "ifNotYet": "Add each missed word to the personal spelling list, and practice three a day with Look, say, cover, write, check for a week.",
+      "standards": ["L.8.2.c"],
+      "milestone": "Secure: 5 or 6 of 6, with two memory tricks named."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-l01-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Spelling correctly: stress and doubling, verb forms and commonly misspelled words",
+        "instructions_parent": "Your child works through the page and writes each answer on the lines. For 1 to 6, your child writes the whole word in the box; ask them to clap the stress first.",
+        "items": [
+          {"type": "info", "text": "For 1 to 6, add the ending and write the word."},
+          {"type": "problem", "text": "occur + ence", "answer": "box", "box_width": 2.4},
+          {"type": "problem", "text": "refer + al", "answer": "box", "box_width": 2.4},
+          {"type": "problem", "text": "forget + able", "answer": "box", "box_width": 2.4},
+          {"type": "problem", "text": "limit + ed", "answer": "box", "box_width": 2.4},
+          {"type": "problem", "text": "confer + ence", "answer": "box", "box_width": 2.4},
+          {"type": "problem", "text": "commit + ment", "answer": "box", "box_width": 2.4},
+          {"type": "problem", "text": "Fix: Mei's class has wrote three drafts of the play, and the teacher has chose the best one.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Fix: You would of laughed if you had seen the goat at the county fair.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fix: The marching band lead the crowd passed city hall.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write a sentence about a school concert using necessary, embarrass and rhythm correctly.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Stress on the last syllable: double the final consonant before -ed or -ing. Stress on an earlier syllable: don't.", "show": {"text": "oc-CUR: occurred, occurring. VIS-it: visited, visiting. re-FER: referred. REF-er-ence: reference."}},
+      {
+        "type": "choose",
+        "say": "Which word is spelled correctly?",
+        "options": [{"text": "occured"}, {"text": "ocurred"}, {"text": "occurred"}],
+        "answer": 2,
+        "hints": ["Say occur and listen for the loudest syllable. Is it the last one?", "Occur has a double c already. Because the stress is on the last syllable, the r doubles too."]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each word and ending. Does the final consonant double?",
+        "bins": [{"text": "Double it"}, {"text": "Don't double"}],
+        "items": [
+          {"text": "prefer + ed", "bin": 0},
+          {"text": "begin + ing", "bin": 0},
+          {"text": "regret + able", "bin": 0},
+          {"text": "offer + ed", "bin": 1},
+          {"text": "budget + ed", "bin": 1},
+          {"text": "limit + ing", "bin": 1}
+        ],
+        "hints": ["Clap each word and find the loudest syllable.", "Pre-FER, be-GIN and re-GRET are stressed at the end. OF-fer, BUD-get and LIM-it are stressed at the start."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is spelled correctly?",
+        "options": [{"text": "I would have called if I had known."}, {"text": "I would of called if I had known."}, {"text": "I would have call if I had knew."}],
+        "answer": 0,
+        "hints": ["Would of sounds right because people say would've. What does would've stand for?", "After would, the helping verb is have, and after had, the verb is known."]
+      },
+      {
+        "type": "choose",
+        "say": "Which words complete it correctly? The guide ___ us ___ the old mill.",
+        "options": [{"text": "lead, passed"}, {"text": "led, past"}, {"text": "led, passed"}],
+        "answer": 1,
+        "hints": ["The first blank is the past tense of lead. Which spelling is the past tense, and which is the metal?", "The second blank means by or beyond, not a verb. Passed is a verb, as in I passed the test."]
+      },
+      {
+        "type": "choose",
+        "say": "Which word is spelled correctly?",
+        "options": [{"text": "acommodate"}, {"text": "accomodate"}, {"text": "accommodate"}],
+        "answer": 2,
+        "hints": ["The memory trick is that this word is big enough to accommodate two of something. Two of what?", "It has two c's and two m's."]
+      },
+      {
+        "type": "choose",
+        "say": "Which word fits? After the fall, the hiker was still ___ and could answer questions.",
+        "options": [{"text": "conscious"}, {"text": "conscience"}, {"text": "concious"}],
+        "answer": 0,
+        "hints": ["One word means awake and aware. The other means the inner voice that tells right from wrong. Which meaning fits?", "The awake word has the letters s, c, i, o, u, s at the end, with us inside."]
+      },
+      {"type": "done", "say": "You used stress, verb forms and memory tricks to spell tricky words.", "offscreen": "Add two new words to your personal spelling list, each with a memory trick."}
+    ]
+  }
+}

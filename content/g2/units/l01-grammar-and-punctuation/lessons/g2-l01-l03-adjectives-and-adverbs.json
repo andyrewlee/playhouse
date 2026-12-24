@@ -1,0 +1,122 @@
+{
+  "id": "g2-l01-l03",
+  "order": 3,
+  "title": "Adjectives and adverbs",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.2.1.e"],
+  "objective": "Your child uses adjectives, which describe nouns (a quiet mouse, a careful helper), and adverbs, which describe verbs and often tell how (walks quietly, carries it carefully). Your child chooses between them by asking what is being described: a person or thing, or an action.",
+  "objectiveChild": "I can use describing words for things and for actions, and pick the right one.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "About 30 index cards or paper squares",
+    "A marker",
+    "A pillow",
+    "A pot and a spoon",
+    "A small toy animal",
+    "A strip of paper",
+    "Paper and a pencil",
+    "Crayons"
+  ],
+  "vocabulary": [
+    {"word": "adjective", "meaning": "A word that describes a noun, a person, place, animal or thing, like happy, tiny or careful."},
+    {"word": "adverb", "meaning": "A word that describes a verb, an action. It often tells how, like quickly, softly or carefully."},
+    {"word": "-ly", "meaning": "An ending that turns many adjectives into adverbs: slow becomes slowly, happy becomes happily."}
+  ],
+  "prerequisites": ["g2-l01-l02", "g1-l01-l06"],
+  "checks": [
+    {
+      "id": "g2-l01-l03-c1",
+      "prompt": "Say: 'Pick the right word. The baby is ___ (quiet or quietly). The baby sleeps ___ (quiet or quietly).'",
+      "lookFor": "The baby is quiet. The baby sleeps quietly. Your child can say that quiet tells about the baby and quietly tells how it sleeps.",
+      "ifNotYet": "Play Adverb charades for a few days: before each answer, ask 'Are we describing the baby or the sleeping?'",
+      "standards": ["L.2.1.e"],
+      "milestone": "Secure: both right and a reason that names what is being described."
+    },
+    {
+      "id": "g2-l01-l03-c2",
+      "prompt": "Hand your child a toy animal. Say: 'Tell me a sentence with an adjective about the animal, and a sentence with an adverb about how it moves.'",
+      "lookFor": "Two sentences, such as The fluffy rabbit is soft. The rabbit hops quickly.",
+      "ifNotYet": "Make the toy move in different ways for a few days and have your child say how: slowly, quickly, carefully, loudly.",
+      "standards": ["L.2.1.e"],
+      "milestone": "Secure: a fitting adjective for the noun and a fitting adverb for the verb."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-l01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Adjectives and adverbs",
+        "instructions_parent": "Read each problem aloud if needed. Your child underlines, circles or writes each answer. Ask \"Which word is being described?\" before they choose.",
+        "items": [
+          {"type": "problem", "text": "Underline the adjective: The tall giraffe ate leaves.", "answer": "none"},
+          {"type": "problem", "text": "Underline the adverb: Hana's cat purred softly on her lap.", "answer": "none"},
+          {"type": "choice", "text": "Pick one: At Tobias's party, the music was ___.", "choices": ["loud", "loudly"]},
+          {"type": "choice", "text": "Pick one: The band played ___.", "choices": ["loud", "loudly"]},
+          {"type": "choice", "text": "Pick one: Hana is a ___ reader.", "choices": ["quick", "quickly"]},
+          {"type": "choice", "text": "Pick one: She reads ___.", "choices": ["quick", "quickly"]},
+          {"type": "problem", "text": "Change the adjective **sad** to an adverb and finish the sentence: Tobias waved ______ as the moving truck drove away.", "answer": "none"},
+          {"type": "problem", "text": "Fix the sentence: The puppy waited patient by the door.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write a sentence about a bird with one adjective and one adverb.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "An adjective tells about a noun: a quiet mouse. An adverb tells about a verb: the mouse walks quietly.", "show": {"text": "a quiet mouse walks quietly"}},
+      {
+        "type": "choose",
+        "say": "Which word fits? Mia is a ___ helper.",
+        "options": [{"text": "careful"}, {"text": "carefully"}],
+        "answer": 0,
+        "hints": ["Is the word telling about Mia the helper, or about an action?", "Helper is a noun. Which word describes a noun?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word fits? Mia carries the eggs ___.",
+        "options": [{"text": "careful"}, {"text": "carefully"}],
+        "answer": 1,
+        "hints": ["Is the word telling about Mia, or about how she carries?", "Carries is a verb. Words that tell how often end in -ly. Which one?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word fits? Sam sang the song ___.",
+        "options": [{"text": "beautiful"}, {"text": "beautifully"}],
+        "answer": 1,
+        "hints": ["Does the word tell about the song, or how Sam sang?", "It comes right after the action and tells how. Which word has the -ly ending?"]
+      },
+      {
+        "type": "sort",
+        "say": "Does the word describe a thing or an action? Sort the words.",
+        "bins": [{"text": "Adjective"}, {"text": "Adverb"}],
+        "items": [{"text": "happy", "bin": 0}, {"text": "happily", "bin": 1}, {"text": "brave", "bin": 0}, {"text": "bravely", "bin": 1}, {"text": "neat", "bin": 0}, {"text": "neatly", "bin": 1}],
+        "hints": ["Try each word in two ways: a ___ dog, or the dog ran ___. Which way fits?", "Many words that tell how an action is done end in -ly. Which words have that ending?"]
+      },
+      {
+        "type": "choose",
+        "say": "The big dog barked loudly. Which word tells how the dog barked?",
+        "options": [{"text": "big"}, {"text": "dog"}, {"text": "loudly"}],
+        "answer": 2,
+        "hints": ["Find the action word first. What did the dog do?", "Now find the word that tells how it barked."]
+      },
+      {
+        "type": "choose",
+        "say": "The tiny bird sang sweetly. Which word describes the bird?",
+        "options": [{"text": "tiny"}, {"text": "sang"}, {"text": "sweetly"}],
+        "answer": 0,
+        "hints": ["The bird is a noun. Which word comes right before it?", "Sang is the action and sweetly tells how. What is left that tells what the bird is like?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is written the right way?",
+        "options": [{"text": "The puppy waited patient by the door."}, {"text": "The puppy waited patiently by the door."}],
+        "answer": 1,
+        "hints": ["Which word tells how the puppy waited?", "To tell how an action is done, we usually add -ly. Which sentence has it?"]
+      },
+      {"type": "done", "say": "You picked adjectives for things and adverbs for actions! Try it at home.", "offscreen": "Play Adverb charades: one person acts out walking or eating in a certain way, and the other guesses the adverb, like slowly, sadly or proudly."}
+    ]
+  }
+}

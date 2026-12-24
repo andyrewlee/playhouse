@@ -1,0 +1,137 @@
+{
+  "id": "g3-l01-l01",
+  "order": 1,
+  "title": "Parts of speech and abstract nouns",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.3.1.a", "L.3.1.c"],
+  "objective": "Your child explains what nouns, pronouns, verbs, adjectives and adverbs do, both in general and in a particular sentence, by naming the job each word is doing there. Your child also uses abstract nouns, the nouns for ideas, feelings and times of life that you cannot see or touch, such as kindness, courage, friendship and childhood.",
+  "objectiveChild": "I can tell what job each word does in a sentence, and use nouns for ideas like kindness and childhood.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "40 index cards or paper squares",
+    "Markers in five colors",
+    "A strip of paper",
+    "Scissors",
+    "A shoebox or other small box",
+    "A spoon",
+    "A sock",
+    "A crayon",
+    "A flashlight",
+    "Five small cups",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "noun", "meaning": "A word that names a person, place, thing or idea, like teacher, kitchen, ball or kindness."},
+    {"word": "pronoun", "meaning": "A word that stands in for a noun so we don't repeat it, like he, she, it, they, his or their."},
+    {"word": "verb", "meaning": "A word that shows an action or a state of being, like jump, think or is."},
+    {"word": "adjective", "meaning": "A word that describes a noun: what kind, which one or how many, like shiny, tall or three."},
+    {"word": "adverb", "meaning": "A word that describes a verb, often telling how, when or where, like quickly, yesterday or outside."},
+    {"word": "abstract noun", "meaning": "A noun for something you can't see, touch, hear, smell or taste, like an idea or a feeling: courage, friendship, childhood."}
+  ],
+  "prerequisites": ["g2-l01-l03", "g2-l01-l01"],
+  "checks": [
+    {
+      "id": "g3-l01-l01-c1",
+      "prompt": "Write: 'The tired puppy slept quietly under the table because it was full.' Ask: 'What job does each of these words do: puppy, it, slept, tired, quietly?'",
+      "lookFor": "puppy is a noun that names an animal; it is a pronoun that stands for the puppy; slept is the verb, the action; tired is an adjective that describes the puppy; quietly is an adverb that tells how it slept.",
+      "ifNotYet": "Play Word job cards for a few days with one short sentence at a time, asking 'What is this word doing here?' before naming the part of speech.",
+      "standards": ["L.3.1.a"],
+      "milestone": "Secure: all five jobs named, with a reason for at least two."
+    },
+    {
+      "id": "g3-l01-l01-c2",
+      "prompt": "Say: 'Which of these nouns can you see or touch, and which are ideas or feelings? kitten, bravery, chair, friendship, childhood, apple.' Then: 'Use childhood in a sentence.'",
+      "lookFor": "kitten, chair and apple can be touched; bravery, friendship and childhood are abstract. A sentence that uses childhood to mean the time of being a child, such as Grandpa told me about his childhood on a farm.",
+      "ifNotYet": "Play Abstract noun charades for a few days, and after each one ask, 'Could you put it in a box?'",
+      "standards": ["L.3.1.c"],
+      "milestone": "Secure: all six sorted and a sentence that uses childhood correctly."
+    },
+    {
+      "id": "g3-l01-l01-c3",
+      "prompt": "Write three sentences: 'Please light the candle.' 'The light is bright.' 'My backpack is light.' Ask: 'What job does light do in each one?'",
+      "lookFor": "a verb (an action you do to the candle); a noun (the thing that is bright); an adjective (it describes the backpack).",
+      "ifNotYet": "For a few days, pick one word that can do two jobs (play, fast, light, paint) and make up two sentences with it together.",
+      "standards": ["L.3.1.a"],
+      "milestone": "Secure: all three jobs named correctly."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-l01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Parts of speech and abstract nouns",
+        "instructions_parent": "Read the items aloud if that helps. Your child underlines right in the sentences, writes the other answers on the page and tells you the answer to problem 4.",
+        "items": [
+          {"type": "problem", "text": "Underline every noun: Mei packed two peaches in her lunchbox.", "answer": "none"},
+          {"type": "problem", "text": "Underline the verb: Tariq's little sister painted a rainbow on the sidewalk.", "answer": "none"},
+          {"type": "problem", "text": "What does the pronoun they stand for? The twins finished their pancakes, and then they raced to the bus.", "answer": "box", "box_width": 2.0},
+          {"type": "oral", "text": "Underline the adverb and say what it tells: The soccer game will start soon."},
+          {"type": "problem", "text": "Name the job of every word that is not small: The sleepy baby giggled loudly.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Is run a noun or a verb in each sentence? Grandpa Dmitri went for a long run. We run to the park every Saturday.", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Which nouns are abstract? Circle them.", "choices": ["honesty", "ladder", "curiosity", "sandwich", "fear"]},
+          {"type": "problem", "text": "Make an abstract noun from each word: kind, free, friend, child.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write a sentence about a birthday that uses the abstract noun happiness.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Ingrid says hard is always an adjective. Is Ingrid right? Name the job of fast and of hard: The fast runner worked hard.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Every word has a job. Nouns name. Pronouns stand in for nouns. Verbs show action. Adjectives describe nouns. Adverbs describe verbs.", "show": {"text": "noun, pronoun, verb, adjective, adverb"}},
+      {
+        "type": "choose",
+        "say": "Mateo quickly packed his lunch. What job does the word quickly do?",
+        "options": [{"text": "It names a thing."}, {"text": "It tells how Mateo packed."}, {"text": "It stands in for Mateo."}],
+        "answer": 1,
+        "hints": ["Find the action word first. What did Mateo do?", "Now look at quickly. Does it name something, or tell more about the action?"]
+      },
+      {
+        "type": "choose",
+        "say": "Mateo quickly packed his lunch. Which word is a pronoun?",
+        "options": [{"text": "Mateo"}, {"text": "packed"}, {"text": "his"}],
+        "answer": 2,
+        "hints": ["A pronoun takes the place of a noun. Whose lunch is it?", "Which word could you swap for Mateo's without changing the meaning?"]
+      },
+      {
+        "type": "sort",
+        "say": "What job does each word usually do? Sort the words.",
+        "bins": [{"text": "Noun"}, {"text": "Verb"}, {"text": "Adjective"}],
+        "items": [{"text": "river", "bin": 0}, {"text": "whispered", "bin": 1}, {"text": "shiny", "bin": 2}, {"text": "teacher", "bin": 0}, {"text": "jumped", "bin": 1}, {"text": "gentle", "bin": 2}],
+        "hints": ["Try each word in three ways: the ___ was big, I ___ yesterday, a ___ dog. Which one fits?", "Nouns name people, places and things. Verbs are actions. Adjectives tell what kind."]
+      },
+      {
+        "type": "choose",
+        "say": "Which noun names something you cannot see or touch?",
+        "options": [{"text": "blanket"}, {"text": "kindness"}, {"text": "window"}],
+        "answer": 1,
+        "hints": ["Could you hold a blanket? Could you touch a window?", "Which word names a way of acting toward people, not an object?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which abstract noun fits? Ava showed great ___ when she jumped off the high dive.",
+        "options": [{"text": "bravery"}, {"text": "pool"}, {"text": "quickly"}],
+        "answer": 0,
+        "hints": ["The missing word names a feeling or quality inside Ava. Can you touch it?", "The adjective is brave. Which word is the noun made from brave?"]
+      },
+      {
+        "type": "choose",
+        "say": "In which sentence is light a verb?",
+        "options": [{"text": "The light is bright."}, {"text": "Please light the candle."}, {"text": "This bag is light."}],
+        "answer": 1,
+        "hints": ["A verb is an action. In which sentence is someone doing something?", "Which sentence tells a person to do something to the candle?"]
+      },
+      {
+        "type": "choose",
+        "say": "Grandma loves to talk about her childhood. What does childhood name?",
+        "options": [{"text": "the time when she was a child"}, {"text": "a place where children play"}, {"text": "a toy for children"}],
+        "answer": 0,
+        "hints": ["Is childhood something you can touch, or an idea?", "The ending -hood can mean a time or a way of being. What time of life is Grandma remembering?"]
+      },
+      {"type": "done", "say": "You named the job of every word, and used nouns for ideas. Great thinking!", "offscreen": "Pick a sentence from a book you love and color code it: nouns in one color, pronouns in another, then verbs, adjectives and adverbs."}
+    ]
+  }
+}

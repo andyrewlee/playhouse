@@ -1,0 +1,149 @@
+{
+  "id": "g7-m03-l03",
+  "order": 3,
+  "title": "Adding signed fractions and decimals",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.NS.A.1.b", "MP4"],
+  "objective": "Your child extends the number line moves from integers to all rational numbers: −2.5 + 4 = 1.5, −3/4 + (−1/2) = −1 1/4 and 1.6 + (−4.1) = −2.5. They estimate the sign and size of a sum before working it out, and they explain what each sum means in a real situation, such as a submarine rising from −35.5 meters or a deposit into an account with a negative balance.",
+  "objectiveChild": "I can add positive and negative fractions and decimals and explain what the sum means in a real situation.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A clear 2-cup liquid measuring cup with 1/4 cup marks",
+    "A 1/4 cup scoop",
+    "Water and a bowl to pour into",
+    "Masking tape",
+    "Index cards and a marker",
+    "Play money or slips of paper marked in dollars and cents",
+    "The paper number line from −10 to 10",
+    "A ruler",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "rational number", "meaning": "Any number that can be written as a fraction of two integers, such as 3/4, −2.5 or 7. All the fractions and decimals your child uses are rational numbers."},
+    {"word": "estimate", "meaning": "A close guess made with friendly numbers before working the exact answer, so you can tell if the answer makes sense."},
+    {"word": "balance", "meaning": "How much money is in an account. A negative balance means money is owed."},
+    {"word": "common denominator", "meaning": "A shared bottom number that lets you add fractions, as in −3/4 + (−2/4)."}
+  ],
+  "prerequisites": ["g7-m03-l02"],
+  "checks": [
+    {
+      "id": "g7-m03-l03-c1",
+      "prompt": "Write −2.4 + 5.1 and −3/8 + (−1/4). Say: 'Tell me the sign of each answer before you work it out, then find each sum.'",
+      "lookFor": "−2.4 + 5.1 = 2.7 (positive, because 5.1 is farther from 0); −3/8 + (−1/4) = −3/8 + (−2/8) = −5/8 (negative, both move left).",
+      "ifNotYet": "Draw a number line in tenths or eighths and walk the move with a pencil tip. For fractions, find the common denominator first and say 'eighths are the steps'. Do two sums a day for a week.",
+      "standards": ["7.NS.A.1.b"],
+      "milestone": "All checks right on one day, with the sign predicted and the meaning explained."
+    },
+    {
+      "id": "g7-m03-l03-c2",
+      "prompt": "Say: 'A scuba diver is at −14.5 meters and rises 6.75 meters. Write an addition, find where the diver is, and tell me what the answer means.'",
+      "lookFor": "−14.5 + 6.75 = −7.75, so the diver is 7.75 meters below the surface. Your child says the diver is still underwater because the rise is smaller than the depth.",
+      "ifNotYet": "Draw a vertical line with the surface at 0. Ask 'Is the rise big enough to reach the surface?' before computing. Do one depth or money story a day for a week.",
+      "standards": ["7.NS.A.1.b", "MP4"],
+      "milestone": "All checks right on one day, with the sign predicted and the meaning explained."
+    },
+    {
+      "id": "g7-m03-l03-c3",
+      "prompt": "Say: 'Make up a real situation that −12.50 + 12.50 could describe, and tell me what the sum means.'",
+      "lookFor": "A story with two opposite amounts, such as owing 12.50 dollars and then paying 12.50 dollars. The sum is 0: the debt is paid off and nothing is owed.",
+      "ifNotYet": "Give a frame: 'I start at ___ and then ___ , so I end at ___.' Use play money to act out a debt being paid. Try one story a day for a week.",
+      "standards": ["7.NS.A.1.b", "MP4"],
+      "milestone": "All checks right on one day, with the sign predicted and the meaning explained."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m03-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Adding signed fractions and decimals",
+        "instructions_parent": "Your child estimates first, then finds each sum. The number lines are there for showing the moves. For the story problems, they also write a sentence about what the sum means.",
+        "items": [
+          {"type": "problem", "text": "**−1.5 + 4**", "answer": "box", "visual": {"kind": "number-line", "from": -5, "to": 5, "denominator": 2, "labels": "wholes"}},
+          {"type": "problem", "text": "**2.3 + (−5.8)**", "answer": "box", "visual": {"kind": "number-line", "from": -6, "to": 6, "labels": "all"}},
+          {"type": "problem", "text": "A thermometer on Ingrid's balcony reads −0.75 °C at dusk and drops 1.25 degrees more by midnight. What does it read at midnight?", "answer": "box", "visual": {"kind": "number-line", "from": -3, "to": 1, "denominator": 4, "labels": "wholes"}},
+          {"type": "problem", "text": "**−1/2 + 3/4**", "answer": "box", "visual": {"kind": "number-line", "from": -1, "to": 1, "denominator": 4, "labels": "wholes"}},
+          {"type": "problem", "text": "**−2/3 + (−1/6)**", "answer": "box", "visual": {"kind": "number-line", "from": -1, "to": 1, "denominator": 6, "labels": "wholes"}},
+          {"type": "problem", "text": "**3 1/4 + (−5 1/2)**", "answer": "box", "visual": {"kind": "number-line", "from": -6, "to": 6, "denominator": 4, "labels": "wholes"}},
+          {"type": "problem", "text": "**−4.6 + 4.6**", "answer": "box"},
+          {"type": "problem", "text": "A submarine at −42.5 meters rises 18.25 meters. Where is it now?", "answer": "lines", "lines": 2, "work": 0.6},
+          {"type": "problem", "text": "Yusuf's bank balance is −12.80 dollars, and a 30 dollar birthday check is deposited. What is the new balance?", "answer": "lines", "lines": 2, "work": 0.6},
+          {"type": "problem", "text": "The pond at Chidi's campground changes −3/8 inch on Monday and +5/8 inch on Tuesday. What is the total change over the two days?", "answer": "lines", "lines": 2, "visual": {"kind": "number-line", "from": -1, "to": 1, "denominator": 8, "labels": "wholes"}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "The same moves work for fractions and decimals. Start at negative 2.5 and move 4 to the right. You land on 1.5.", "show": [{"text": "−2.5 + 4 = 1.5"}]},
+      {
+        "type": "choose",
+        "say": "What is negative 3/4 plus negative 1/2?",
+        "options": [{"text": "−1/4"}, {"text": "−1 1/4"}, {"text": "1/4"}, {"text": "−4/6"}],
+        "answer": 1,
+        "hints": [
+          "Both numbers are negative. Which way do both moves go?",
+          "Write 1/2 as 2/4. Then −3/4 + (−2/4) is 5 fourths to the left of 0."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 1.6 plus negative 4.1?",
+        "options": [{"text": "2.5"}, {"text": "−5.7"}, {"text": "5.7"}, {"text": "−2.5"}],
+        "answer": 3,
+        "hints": [
+          "The signs are different. Which number is farther from 0? That decides the sign.",
+          "From 1.6, moving 1.6 to the left reaches 0. How much of the 4.1 is left to move?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A submarine is at negative 35.5 meters. It rises 12.75 meters. Where is it now?",
+        "options": [{"text": "−48.25 meters"}, {"text": "22.75 meters"}, {"text": "−22.75 meters"}],
+        "answer": 2,
+        "hints": [
+          "Rising is the positive direction: −35.5 + 12.75. Is the rise big enough to reach the surface?",
+          "The rise is less than the depth, so the answer stays negative. Find 35.5 − 12.75."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the sums. Which ones are equal to 0?",
+        "bins": [{"text": "Sum is 0"}, {"text": "Sum is not 0"}],
+        "items": [
+          {"text": "−2/3 + 2/3", "bin": 0},
+          {"text": "0.4 + (−4/10)", "bin": 0},
+          {"text": "−1.5 + 1 1/2", "bin": 0},
+          {"text": "−0.5 + (−1/2)", "bin": 1},
+          {"text": "3/4 + (−0.25)", "bin": 1},
+          {"text": "−2.2 + 2.02", "bin": 1}
+        ],
+        "hints": [
+          "A sum is 0 only when the two numbers are opposites. Write each pair in the same form first.",
+          "0.4 is 4/10 and 1 1/2 is 1.5. Is 2.02 the same as 2.2?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Leo's account balance is negative 18.40 dollars. Leo deposits 25 dollars. Which sentence explains the new balance?",
+        "options": [
+          {"text": "6.60 dollars: the deposit pays off the 18.40 debt and 6.60 is left"},
+          {"text": "−43.40 dollars: the deposit adds to the debt"},
+          {"text": "−6.60 dollars: Leo still owes money"}
+        ],
+        "answer": 0,
+        "hints": [
+          "A deposit is positive: −18.40 + 25. Is 25 dollars more or less than the debt?",
+          "The first 18.40 dollars pays off the debt. How much of the 25 dollars is left over?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You added positive and negative fractions and decimals and explained what each sum means.",
+        "offscreen": "Find a receipt or a bank statement together and add a refund or a fee to a total, saying what the new number means."
+      }
+    ]
+  }
+}

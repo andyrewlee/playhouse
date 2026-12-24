@@ -1,0 +1,156 @@
+{
+  "id": "g8-m06-l04",
+  "order": 4,
+  "title": "Functions that are not linear",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.F.A.3", "MP3"],
+  "objective": "Your child gives and recognizes examples of functions that are not linear, such as the area of a square A = s², the volume of a cube V = s³ and y = 12/x. They prove a function is not linear in three ways: its points are not all on one straight line, equal steps in x give unequal changes in y, and its equation cannot be written as y = mx + b. They also catch equations that only look nonlinear, such as y = 3(x + 2).",
+  "objectiveChild": "I can give examples of functions that are not linear and prove that they are not linear.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "About 30 square tiles, sticky notes or square crackers",
+    "Grid paper",
+    "A ruler",
+    "Index cards",
+    "A marker",
+    "About 20 coins",
+    "A sheet of printer paper",
+    "Paper",
+    "A pencil",
+    "A calculator for checking"
+  ],
+  "vocabulary": [
+    {"word": "nonlinear function", "meaning": "A function whose graph is not a straight line. Its rate of change is not the same everywhere."},
+    {"word": "square of a number", "meaning": "The number times itself, written with a small 2: 5² = 5 × 5 = 25."},
+    {"word": "cube of a number", "meaning": "The number times itself three times, written with a small 3: 4³ = 4 × 4 × 4 = 64."},
+    {"word": "collinear", "meaning": "Lying on one straight line. Points of a linear function are always collinear."}
+  ],
+  "prerequisites": ["g8-m06-l03"],
+  "checks": [
+    {
+      "id": "g8-m06-l04-c1",
+      "prompt": "Say: 'The area of a square is A = s². Find A when s is 1, 2 and 3. Prove that A = s² is not a linear function.'",
+      "lookFor": "The points are (1, 1), (2, 4) and (3, 9). From s = 1 to 2 the area goes up 3, and from 2 to 3 it goes up 5: equal steps in s give unequal changes in A, so the points are not on one straight line. Your child may also show that the line through (1, 1) and (3, 9) passes through (2, 5), not (2, 4).",
+      "ifNotYet": "Build squares of side 1, 2, 3 and 4 with tiles and count each area. Write the change between each pair, then plot the points and lay a ruler on them. Do one table a day for a week, then ask again.",
+      "standards": ["8.F.A.3", "MP3"],
+      "milestone": "All checks right on one day, with a reason for each answer."
+    },
+    {
+      "id": "g8-m06-l04-c2",
+      "prompt": "Write six equations: y = 4x − 1, y = x² + 2, y = 5, y = 12/x, y = (x + 3)/2 and y = 2x · x. Say: 'Which are linear functions? Prove it for each.'",
+      "lookFor": "Linear: y = 4x − 1, y = 5 (which is y = 0x + 5) and y = (x + 3)/2 (which is y = 0.5x + 1.5). Not linear: y = x² + 2, y = 12/x and y = 2x · x, which is y = 2x². Your child rewrites in the form y = mx + b where they can, and uses a short table for the others.",
+      "ifNotYet": "For each equation, first try to write it as y = mx + b. If that fails, make a table for x = 1, 2, 3 and 4 and check the change. Sort two equations a day for a week, then ask again.",
+      "standards": ["8.F.A.3"],
+      "milestone": "All checks right on one day, with a reason for each answer."
+    },
+    {
+      "id": "g8-m06-l04-c3",
+      "prompt": "Say: 'Give me your own example of a function from real life that is not linear. Show three of its points that are not on one straight line.'",
+      "lookFor": "Any real nonlinear function with correct points, such as the volume of a cube, V = s³, with (1, 1), (2, 8) and (3, 27), or sharing 12 cookies equally among x friends, with (1, 12), (2, 6) and (3, 4). Your child shows that the changes between the points are not equal.",
+      "ifNotYet": "Start from shapes: a square's area, a cube's volume. Then from sharing: a pizza split among more and more people. Make a table for each together and check the changes. Find one new example a day for a week, then ask again.",
+      "standards": ["8.F.A.3", "MP3"],
+      "milestone": "All checks right on one day, with a reason for each answer."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m06-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Functions that are not linear",
+        "instructions_parent": "Your child fills in the tables, checks the changes in y in the work spaces, and explains on the lines.",
+        "items": [
+          {"type": "problem", "text": "Make a table for y = x² + 1 for x = 0, 1, 2, 3 and 4. Is it linear?", "answer": "lines", "lines": 1, "visual": {"kind": "table", "rows": [["x", "0", "1", "2", "3", "4"], ["y", "", "", "", "", ""]], "min_cell": 0.6}},
+          {"type": "problem", "text": "Olu shares 12 cookies equally among x friends, so each gets y = 12/x. Make a table for x = 1, 2, 3, 4 and 6. Is it linear?", "answer": "lines", "lines": 1, "visual": {"kind": "table", "rows": [["Friends x", "1", "2", "3", "4", "6"], ["Cookies each y", "", "", "", "", ""]], "min_cell": 0.6}},
+          {"type": "problem", "text": "Is y = 3(x − 1) linear? If so, write it as y = mx + b.", "answer": "box", "box_width": 1.8, "work": 0.5},
+          {"type": "problem", "text": "Is y = x(x + 1) linear? Try x = 0, 1, 2 and 3.", "answer": "lines", "lines": 1, "visual": {"kind": "table", "rows": [["x", "0", "1", "2", "3"], ["y", "", "", "", ""]], "min_cell": 0.6}},
+          {"type": "problem", "text": "Is y = (2x + 6)/2 linear? If so, write it as y = mx + b.", "answer": "box", "box_width": 1.8, "work": 0.5},
+          {"type": "problem", "text": "Are (0, 1), (1, 3) and (2, 9) on one straight line?", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "Are (−1, 5), (1, 1) and (4, −5) on one straight line? If so, what is the linear function?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "A circle's circumference is about 6.28 × r and its area is about 3.14 × r × r. Which is a linear function of the radius r?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A square's perimeter is P = 4s. Its area is A = s². Which is linear?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Ngozi checked only (0, 0) and (1, 1) for y = x³ and said it was linear, because two points make a line. Is Ngozi right?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Not every function is linear. The area of a square, A = s², goes up by 3, then 5, then 7 for equal steps in s, so its points are not on a straight line.", "show": [{"text": "s: 1, 2, 3, 4"}, {"text": "A: 1, 4, 9, 16"}, {"text": "up 3, then 5, then 7"}]},
+      {
+        "type": "sort",
+        "say": "Sort each function: linear or not linear?",
+        "bins": [{"text": "Linear"}, {"text": "Not linear"}],
+        "items": [
+          {"text": "y = 5x − 2", "bin": 0},
+          {"text": "y = x²", "bin": 1},
+          {"text": "y = 12/x", "bin": 1},
+          {"text": "y = (x + 4)/2", "bin": 0},
+          {"text": "y = −7", "bin": 0},
+          {"text": "y = x³", "bin": 1}
+        ],
+        "hints": [
+          "Can you write it as y = mx + b, with x on its own and not squared, cubed or dividing?",
+          "If you are not sure, try x = 1, 2 and 3. Does y change by the same amount each time?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why are (1, 1), (2, 4) and (3, 9) not on one straight line?",
+        "options": [{"text": "The points do not include (0, 0)."}, {"text": "y goes up 3 and then 5 for equal steps in x, so the rate is not constant."}, {"text": "y gets bigger as x gets bigger."}],
+        "answer": 1,
+        "hints": [
+          "Does a line have to go through (0, 0)? Think of y = x + 5.",
+          "Find how much y changes from the first point to the second, and from the second to the third."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which table shows a function that is not linear?",
+        "options": [{"text": "x: 0, 2, 4, 6 and y: 1, 4, 7, 10"}, {"text": "x: 0, 1, 2, 3 and y: 10, 8, 6, 4"}, {"text": "x: 1, 2, 3, 4 and y: 12, 6, 4, 3"}],
+        "answer": 2,
+        "hints": [
+          "In each table, x moves in equal steps. Find the change in y each time.",
+          "Which table's changes in y are not all the same?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The volume of a cube is V = s³. What is V when s is 4?",
+        "options": [{"text": "64"}, {"text": "12"}, {"text": "16"}],
+        "answer": 0,
+        "hints": [
+          "s³ means s × s × s, not s × 3.",
+          "Work out 4 × 4 first, then multiply by 4 again."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Leo says y = 3(x + 2) is not linear because it has parentheses. Is Leo right?",
+        "options": [{"text": "No. It is the same as y = 3x + 6, so it is linear."}, {"text": "Yes. Parentheses make the graph curve."}, {"text": "Yes. It has no number added at the end."}],
+        "answer": 0,
+        "hints": [
+          "Use the distributive property: multiply 3 by each term inside the parentheses.",
+          "Once it is rewritten, does it fit the form y = mx + b?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which situation is not a linear function?",
+        "options": [{"text": "A square tile's perimeter and its side length"}, {"text": "Pay at $15 an hour and the hours worked"}, {"text": "A square tile's area and its side length"}],
+        "answer": 2,
+        "hints": [
+          "Write a rule for each one. Which rule multiplies the input by itself?",
+          "Try sides of 1, 2 and 3 for both square rules. Which one changes by the same amount each step?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You spotted functions that are not linear and proved it with tables, points and equations.",
+        "offscreen": "Fold a sheet of paper in half, then in half again, a few times. Is the number of layers a linear function of the number of folds? Make a table to find out."
+      }
+    ]
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "id": "k1-u06-l3",
+  "order": 3,
+  "title": "Tell It With Toys",
+  "strand": "literacy",
+  "domain": "comprehension",
+  "week": 23,
+  "standards": ["RL.K.2", "SL.K.4"],
+  "skills": ["rc-retell", "sl-storytelling", "atl-imaginative-play"],
+  "foundations": ["P-LIT 4", "P-LC 5"],
+  "objective": "Acts out and tells a familiar story with toys or story props.",
+  "objectiveChild": "Trip, trap! Let's tell the goat story with puppets.",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "goat and troll stick puppets (to print)",
+    "The Three Billy Goats Gruff in any traditional picture-book version",
+    "a pretend bridge",
+    "a blue towel",
+    "4 feeling faces",
+    "the Bridge Story page (to print)"
+  ],
+  "manipulatives": ["story-props"],
+  "vocabulary": ["bridge", "troll", "goat", "trip-trap"],
+  "review": ["k1-u04-l3"],
+  "prerequisites": ["k1-u03-l3", "k1-u04-l3"],
+  "checks": [
+    {
+      "id": "k1-u06-l3-check",
+      "prompt": "In a review session next week, set out the props. Say: Can you tell me the goat story with the puppets?",
+      "lookFor": "your child acts it out and tells or shows one or two key parts (the troll's question, Big Goat bumping him off) with no more than a \"What happens now?\" from you.",
+      "ifNotYet": "Not yet looks like: your child plays with the props but shows no part of the story, even with your questions. If not yet, read it 2 or 3 more times and act it out, you telling and them moving the puppets. The skill is secure only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.",
+      "standards": ["RL.K.2", "SL.K.4"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u06-l3.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "The Bridge Story Stage",
+        "skill_ids": ["rc-retell", "atl-imaginative-play"],
+        "instruction_for_parent": "Lay this flat. It shows a river, a bridge and a grassy hill. Your child walks the puppets across and tells the story.",
+        "layout": "mat",
+        "items": [
+          {
+            "pictures": ["goat", "water", "flower"],
+            "scene": "river, bridge and a grassy hill",
+            "task": "act out the story with the puppets"
+          }
+        ]
+      },
+      {
+        "title": "Tell About the Picture",
+        "skill_ids": ["rc-retell", "sl-storytelling"],
+        "instruction_for_parent": "Point to each picture. Ask: What is happening here? Your child tells it their way. Nothing to write.",
+        "layout": "sequence",
+        "items": [
+          {
+            "pictures": ["goat"],
+            "scene": "Little Goat on the bridge, troll peeking out",
+            "task": "tell what happens"
+          },
+          {
+            "pictures": ["goat", "water"],
+            "scene": "Big Goat bumps the troll into the river",
+            "task": "tell what happens"
+          },
+          {
+            "pictures": ["goat", "flower"],
+            "scene": "three goats eat grass on the hill",
+            "task": "tell what happens"
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. Today: the Three Billy Goats Gruff. Say trip, trap together first.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Trip, trap! Three goats and a troll.",
+        "hints": [
+          "Let's watch again.",
+          "Look at the goats on the bridge.",
+          "Trip, trap! Say it with me."
+        ],
+        "praise": "Trip, trap! You know this story.",
+        "parentCard": "Tap the table: trip, trap.",
+        "show": [
+          {"picture": "goat", "size": 0.5},
+          {"picture": "goat"},
+          {"picture": "goat", "size": 1},
+          {"picture": "troll"}
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Who lives under the bridge?",
+        "hints": [
+          "Hmm, let's look again.",
+          "Who said, who's on my bridge?",
+          "The troll lives there. Tap the troll."
+        ],
+        "praise": "The troll! You remembered who lives under the bridge.",
+        "parentCard": "Say the troll's line in a grumpy voice.",
+        "options": [{"picture": "troll"}, {"picture": "goat"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Who crossed the bridge first?",
+        "hints": [
+          "Hmm, let's look again.",
+          "Was it the little one or the big one?",
+          "Little Goat went first. Tap Little Goat."
+        ],
+        "praise": "Little Goat went first. You remembered!",
+        "parentCard": "Ask: Who came last?",
+        "options": [{"picture": "goat", "size": 0.5}, {"picture": "goat", "size": 1}],
+        "answer": 0
+      },
+      {
+        "type": "show",
+        "say": "What did Big Goat do? Tell your grown-up.",
+        "hints": [
+          "Big Goat met the troll.",
+          "Big Goat went bump!",
+          "Big Goat bumped the troll. Splash! You tell it."
+        ],
+        "praise": "You told what Big Goat did.",
+        "parentCard": "Thumbs-up for any telling or acting out.",
+        "show": {"picture": "goat", "size": 1}
+      },
+      {
+        "type": "choose",
+        "say": "Who crossed the bridge last?",
+        "hints": [
+          "Who came first? Who came after?",
+          "Which goat was so big the troll fell in?",
+          "Big Goat came last. Tap Big Goat."
+        ],
+        "praise": "Big Goat came last and pushed the troll!",
+        "parentCard": "Ask: How do you know Big Goat was last?",
+        "options": [{"picture": "goat", "size": 0.5}, {"picture": "goat", "size": 1}],
+        "answer": 1
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's tell the story with puppets.",
+        "offscreen": "Act out the goat story"
+      }
+    ]
+  }
+}

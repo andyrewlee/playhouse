@@ -1,0 +1,196 @@
+{
+  "id": "g5-r01",
+  "number": 30,
+  "title": "Reading stories, plays and poems",
+  "theme": "Quoting accurately to explain and infer, comparing characters, settings and events, theme from how characters meet challenges and how a poem's speaker reflects, summarizing, metaphors and similes, how scenes and stanzas fit together, how a narrator's point of view shapes a telling, what pictures and sound add, and comparing two mysteries.",
+  "lessons": [
+    "g5-r01-l01",
+    "g5-r01-l02",
+    "g5-r01-l03",
+    "g5-r01-l04",
+    "g5-r01-l05",
+    "g5-r01-l06",
+    "g5-r01-l07"
+  ],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g5-r01-check-01",
+      "prompt": "Read The Clock That Stopped together. Ask: 'How does Grandma feel when Maya asks about the clock at dinner? The story never says. Quote two details that show it.'",
+      "lookFor": "Sad, missing Grandpa, not wanting to talk about it. Quotes such as \"She set down her fork,\" \"she looked past me, toward Grandpa's empty chair,\" \"she said quietly,\" or her change of subject, \"Eat your peas.\" Each quote is word for word.",
+      "ifNotYet": "Revisit g5-r01-l01. After each chapter you read together this week, ask one question the text only hints at, and have your child answer with two exact quotes. Then redo this standard's items on a new day.",
+      "standards": ["RL.5.1"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r01-l01", "g5-r01-l02"]
+    },
+    {
+      "id": "g5-r01-check-02",
+      "prompt": "Ask: 'Compare and contrast how Maya and Leo respond to the stopped clock. Use details, including how they talk to each other.'",
+      "lookFor": "Leo jumps to a fun explanation, a ghost (\"I bet it's haunted\"), and announces it \"as if he'd discovered a dinosaur.\" Maya answers him, \"Clocks aren't haunted,\" then looks closely, makes a list of clues and checks Grandpa's coat. Alike: both notice the silence and both are glad when it ticks again.",
+      "ifNotYet": "Revisit g5-r01-l02. With two characters in your read-aloud this week, fill a Both chart: one column each and a middle column for what they share. Then redo this standard's items on a new day.",
+      "standards": ["RL.5.3"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r01-l02"]
+    },
+    {
+      "id": "g5-r01-check-03",
+      "prompt": "Ask: 'The story begins, Grandma's house has always had a heartbeat. What does that metaphor mean?'",
+      "lookFor": "The ticking of the clock sounds like a heartbeat, so the house seemed alive. When the clock stops, it is as if the house's heart has stopped, which matches the sadness in the house.",
+      "ifNotYet": "Revisit g5-r01-l04. Hunt for similes and metaphors in a book each day this week and ask 'What two things are compared? What do they share?' Then redo this standard's items on a new day.",
+      "standards": ["RL.5.4"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r01-l04"]
+    },
+    {
+      "id": "g5-r01-check-04",
+      "prompt": "Ask: 'What is a theme of The Clock That Stopped? Which details show it, including how the characters respond to their challenge?'",
+      "lookFor": "A lesson about life, such as 'Carrying on the things a loved one did keeps their memory alive' or 'Sharing a sad feeling can help you heal.' Details: Grandma couldn't wind the clock after Grandpa died; Maya finds the key and asks to learn; they wind it together, Grandma laughs and moves the coat; next Sunday it's Maya's job.",
+      "ifNotYet": "Revisit g5-r01-l03. After each read-aloud this week, ask 'What was the challenge? How did the character respond? So what's the lesson?' Then redo this standard's items on a new day.",
+      "standards": ["RL.5.2"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r01-l03", "g5-r01-l07"]
+    },
+    {
+      "id": "g5-r01-check-05",
+      "prompt": "Ask: 'Maya tells this story. How does her point of view shape the way the stopped clock is described? What can't she tell us?'",
+      "lookFor": "Maya grew up hearing the clock and thought the house was alive, so she describes the silence as something wrong, like a heart stopping. She treats it as a mystery and notices clues like the dust. She can't tell us what Grandma thinks; she can only describe what Grandma does, like looking at Grandpa's empty chair.",
+      "ifNotYet": "Revisit g5-r01-l06. Retell a small family event this week from two people's points of view, and ask 'What did each one notice and feel?' Then redo this standard's items on a new day.",
+      "standards": ["RL.5.6"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r01-l06"]
+    },
+    {
+      "id": "g5-r01-check-06",
+      "prompt": "Ask: 'How do Part 1 and Part 2 of the story fit together? What job does each part do?'",
+      "lookFor": "Part 1, Silence, sets up the mystery and the sadness: the stopped clock, the dust, Grandpa's coat, and it ends with Maya remembering the brass key. Part 2, The Key, follows that clue and solves it: she finds the key, Grandma explains, they wind the clock, and Grandma starts to heal. The end of Part 1 leads straight into Part 2.",
+      "ifNotYet": "Revisit g5-r01-l05. Give each chapter of a book you're reading a one-line job (sets up the problem, turning point, resolution) and find the line that leads into the next. Then redo this standard's items on a new day.",
+      "standards": ["RL.5.5"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r01-l05"]
+    },
+    {
+      "id": "g5-r01-check-07",
+      "prompt": "Show the check picture. Ask: 'What does the picture add to the story? Think about what it shows that the words never say, and the feeling its colors give.'",
+      "lookFor": "It adds Grandpa's smiling photo beside the clock, which the story never mentions, so it feels like he is still part of the family moment. The warm morning sunlight gives a hopeful, peaceful tone. Leo peeking over the railing adds a touch of fun.",
+      "ifNotYet": "Revisit g5-r01-l06. Look at a picture book page by page this week and ask 'What does the picture show that the words don't? How do the colors make you feel?' Then redo this standard's items on a new day.",
+      "standards": ["RL.5.7"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r01-l06"]
+    },
+    {
+      "id": "g5-r01-check-08",
+      "prompt": "Ask: 'The Clock That Stopped and The Case of the Missing Trophy are both mysteries. What mystery features do they share? How is the clock mystery's answer different?'",
+      "lookFor": "Shared: a puzzle (the missing trophy; the stopped clock), a careful detective who collects clues (Ines with her notebook; Maya with her list), a wrong explanation (Carlos took it; the clock is haunted) and a solution at the end. Different: the clock mystery has no thief at all; its answer is about grief, why Grandma let the clock stop.",
+      "ifNotYet": "Revisit g5-r01-l07. Fill the mystery chart for the clock story and compare it row by row with one of the lesson's mysteries. Then redo this standard's items on a new day.",
+      "standards": ["RL.5.9"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r01-l07"]
+    },
+    {
+      "id": "g5-r01-check-09",
+      "prompt": "Ask your child to read Part 1 of The Clock That Stopped aloud.",
+      "lookFor": "Reads Part 1 on their own with help on no more than three words, reads Leo's lines with excitement and Grandma's quietly, and the reading sounds natural.",
+      "ifNotYet": "Revisit g5-r01-l01 and g5-r01-l04. Take turns reading paragraphs of a chapter book every day this week, then let your child read a whole page alone. Then redo this standard's items on a new day.",
+      "standards": ["RL.5.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r01-l01", "g5-r01-l04"]
+    },
+    {
+      "id": "g5-r01-check-10",
+      "prompt": "Ask: 'Why did the clock stop? Quote the words that explain it.'",
+      "lookFor": "Nobody wound it after Grandpa died. Quotes: \"He wound it every Sunday,\" \"Eight days, it runs, and then it needs winding,\" \"After he was gone, I couldn't do it,\" \"So I let it stop.\" Each quote is word for word.",
+      "ifNotYet": "Revisit g5-r01-l01. Ask one why question after each read-aloud this week and have your child answer with an exact quote. Then redo this standard's items on a new day.",
+      "standards": ["RL.5.1"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r01-l01", "g5-r01-l02"]
+    },
+    {
+      "id": "g5-r01-check-11",
+      "prompt": "Ask: 'Compare the house at the start of the story with the house at the end. Give details for each.'",
+      "lookFor": "Start: silent, the pendulum still, dust on the clock's door, Grandpa's coat still on its hook, Grandma quiet and sad. End: the clock ticks again, Grandma laughs her first real laugh, the coat is moved to the closet, and the key hangs beside the clock.",
+      "ifNotYet": "Revisit g5-r01-l02. Draw the setting at the start and end of a story side by side this week, using only the story's words, and label what changed. Then redo this standard's items on a new day.",
+      "standards": ["RL.5.3"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r01-l02"]
+    },
+    {
+      "id": "g5-r01-check-12",
+      "prompt": "Ask: 'The pendulum hung perfectly still, like a held breath. Is that a simile or a metaphor? What does it mean?'",
+      "lookFor": "A simile, because it uses like. The still pendulum is compared to someone holding their breath: the house feels frozen, tense and waiting, as if something is wrong.",
+      "ifNotYet": "Revisit g5-r01-l04. Play Comparison charades with lines from your read-alouds this week. Then redo this standard's items on a new day.",
+      "standards": ["RL.5.4"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r01-l04"]
+    },
+    {
+      "id": "g5-r01-check-13",
+      "prompt": "Ask: 'Summarize The Clock That Stopped in four or five sentences.'",
+      "lookFor": "Key events in order, no opinions: Maya and Leo arrive at Grandma's and find the tall clock has stopped. Maya notices clues: dust, Grandma's sadness and Grandpa's coat. She finds a brass key in Grandpa's coat. Grandma explains that Grandpa wound it every Sunday and she couldn't after he died. They wind it together, and now it will be Maya's job.",
+      "ifNotYet": "Revisit g5-r01-l03. Summarize a chapter each day this week on the five fingers of one hand. Then redo this standard's items on a new day.",
+      "standards": ["RL.5.2"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r01-l03", "g5-r01-l07"]
+    },
+    {
+      "id": "g5-r01-check-14",
+      "prompt": "Ask: 'Who is the speaker of the poem Sunday Morning? How does the speaker's point of view shape how the house is described?'",
+      "lookFor": "Someone who lost a loved one, most likely Grandma, talking to Grandpa (\"you\"). Because the speaker is grieving, the whole house seems to mourn: it \"went still,\" the clock \"forgot,\" the garden \"didn't know what to do.\" In stanza 2 the speaker sees the child winding the clock as something new, not a replacement. Maya's telling is a mystery; the speaker's is about loss.",
+      "ifNotYet": "Revisit g5-r01-l06. When you read a poem this week, ask 'Who is the I or the speaker? What do they feel? How does that change what they describe?' Then redo this standard's items on a new day.",
+      "standards": ["RL.5.6"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r01-l06"]
+    },
+    {
+      "id": "g5-r01-check-15",
+      "prompt": "Ask: 'How do the two stanzas of Sunday Morning fit together?'",
+      "lookFor": "Stanza 1 is after the loss: everything stops and goes still. Stanza 2 is later: someone small winds the clock and the house finds its beat again. They are before and after, and the last line, \"It isn't the same. It's something new,\" answers the stillness of the first stanza.",
+      "ifNotYet": "Revisit g5-r01-l05. Give each stanza of a short poem a one-word label this week and ask 'How does the poem change from one stanza to the next?' Then redo this standard's items on a new day.",
+      "standards": ["RL.5.5"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r01-l05"]
+    },
+    {
+      "id": "g5-r01-check-16",
+      "prompt": "Read the end of Part 2 aloud twice, from 'Then she touched the pendulum' to the end: once plain, and once tapping a pencil on the table in a slow, steady tick-tock from the moment the pendulum swings. Ask: 'What did the ticking sound add? How did it change the feeling?'",
+      "lookFor": "The ticking brings the clock's heartbeat to life, so we hear the house come alive again, just as the first line described. It makes the ending feel warmer and more hopeful, and the steady sound keeps going under Leo's shout and Grandma's laugh, like life carrying on.",
+      "ifNotYet": "Revisit g5-r01-l06. Watch a short scene of a show with the sound off and then on this week, and ask 'What did the sound add?' Then redo this standard's items on a new day.",
+      "standards": ["RL.5.7"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r01-l06"]
+    },
+    {
+      "id": "g5-r01-check-17",
+      "prompt": "Ask: 'In The Clock That Stopped and The Flour Footprints, someone jumps to an easy explanation. Who, and how does each detective find the truth? What does each story say about finding the truth?'",
+      "lookFor": "Leo says the clock is haunted; Grandpa blames Max. Maya makes a list of clues and checks Grandpa's coat; Tess sets a flour trap. Both stories say look for evidence instead of guessing. The bakery story is funny and ends with the beagle; the clock story is gentle and shows the truth can be about feelings, not a culprit.",
+      "ifNotYet": "Revisit g5-r01-l07. Add the clock story as a column on the mystery chart beside The Flour Footprints and compare row by row. Then redo this standard's items on a new day.",
+      "standards": ["RL.5.9"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r01-l07"]
+    },
+    {
+      "id": "g5-r01-check-18",
+      "prompt": "Ask your child to read the poem Sunday Morning aloud.",
+      "lookFor": "Reads both stanzas on their own with help on no more than two words, pauses at the end of each stanza, and reads the last line slowly, the way the speaker would mean it.",
+      "ifNotYet": "Revisit g5-r01-l01 and g5-r01-l04. Echo read a short poem each day this week: you read a stanza, your child reads it back, then your child reads it alone. Then redo this standard's items on a new day.",
+      "standards": ["RL.5.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r01-l01", "g5-r01-l04"]
+    },
+    {
+      "id": "g5-r01-check-m1",
+      "prompt": "Ask: 'Maya calls the clock's ticking the house's heartbeat. Why would Maya, as the narrator, choose that metaphor? How might Leo describe the stopped clock instead?'",
+      "lookFor": "Maya grew up with the clock and thought the house was alive, and she can feel that something is wrong in the house, so a heartbeat fits her point of view: when it stops, it is like something died, which hints at Grandpa. Leo would describe it as spooky or exciting, a haunted clock, because he sees it as an adventure.",
+      "ifNotYet": "Revisit g5-r01-l04 and g5-r01-l06. When a narrator uses a comparison in a book this week, ask 'Why would this narrator pick this comparison? What would another character compare it to?' Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["RL.5.4", "RL.5.6"],
+      "lessons": ["g5-r01-l04", "g5-r01-l06"]
+    },
+    {
+      "id": "g5-r01-check-m2",
+      "prompt": "Ask: 'How does Grandma change from Part 1 to Part 2? Why does the story need both parts to show that change?'",
+      "lookFor": "In Part 1 she is quiet and sad, looks at Grandpa's empty chair, changes the subject and has left his coat on its hook. In Part 2 she explains, teaches Maya to wind the clock, laughs for the first time and moves the coat. Part 1 shows the sadness and sets up the clue; Part 2 shows the healing; without both parts we couldn't see the change.",
+      "ifNotYet": "Revisit g5-r01-l02 and g5-r01-l05. In a book with chapters this week, compare a character at the end of one chapter and the end of the next, and ask 'What happened in between that changed them?' Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["RL.5.3", "RL.5.5"],
+      "lessons": ["g5-r01-l02", "g5-r01-l05"]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "g8-m05",
+  "number": 5,
+  "title": "Systems of linear equations",
+  "theme": "Understand that the solution of a system of two linear equations is the point where their graphs cross, because it makes both equations true; solve systems by graphing and estimating, by substitution and by elimination; recognize systems with no solution or infinitely many by inspection; and write and solve systems for real problems, including deciding whether the line through one pair of points crosses the line through another.",
+  "lessons": ["g8-m05-l01", "g8-m05-l02", "g8-m05-l03", "g8-m05-l04", "g8-m05-l05", "g8-m05-l06"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g8-m05-check-01",
+      "prompt": "Say: 'Is (4, −1) a solution of the system x + y = 3 and 2x − y = 9? Show me how you know, and tell me where this point is on the graphs.'",
+      "lookFor": "Yes. 4 + (−1) = 3 and 2 × 4 − (−1) = 8 + 1 = 9, so both equations are true. Your child says the point is on both lines, so it is where the two lines cross.",
+      "ifNotYet": "Revisit g8-m05-l01. Test one equation at a time and mark each with a check or an X; a solution needs two checks. Watch the sign when subtracting −1. Test one point a day for a week, then ask again.",
+      "standards": ["8.EE.C.8.a"],
+      "lessons": ["g8-m05-l01"]
+    },
+    {
+      "id": "g8-m05-check-02",
+      "prompt": "Say: 'Solve the system y = 4x − 3 and y = x + 9. Check your answer.'",
+      "lookFor": "(4, 13). Setting 4x − 3 = x + 9 gives 3x = 12, so x = 4, and y = 4 + 9 = 13. Check: 4 × 4 − 3 = 13.",
+      "ifNotYet": "Revisit g8-m05-l03. Ask 'Both equations say what y is. What does that tell you about 4x − 3 and x + 9?' Solve one 'y = and y =' system a day for a week.",
+      "standards": ["8.EE.C.8.b"],
+      "lessons": ["g8-m05-l03"]
+    },
+    {
+      "id": "g8-m05-check-03",
+      "prompt": "Say: 'A school play sold 120 tickets for $810. Adult tickets cost $8 and student tickets cost $5. Define variables, write a system and find how many of each were sold.'",
+      "lookFor": "Let a be adult tickets and s be student tickets. a + s = 120 and 8a + 5s = 810. Substituting s = 120 − a gives 3a + 600 = 810, so a = 70 and s = 50. Check: 70 + 50 = 120 and $560 + $250 = $810.",
+      "ifNotYet": "Revisit g8-m05-l06. Write 'Let ___ be the number of ___' for both letters first, then one equation about how many and one about how much. Do one ticket or coin story a day for a week.",
+      "standards": ["8.EE.C.8.c", "MP4"],
+      "lessons": ["g8-m05-l06"]
+    },
+    {
+      "id": "g8-m05-check-04",
+      "prompt": "Say: 'Graph y = x + 2 and y = −x + 5. Estimate where they cross, then check your estimate in both equations.'",
+      "lookFor": "The lines cross between grid lines at about (1.5, 3.5). The check works exactly: 1.5 + 2 = 3.5 and −1.5 + 5 = 3.5. Your child explains that the crossing is the solution because it is on both lines.",
+      "ifNotYet": "Revisit g8-m05-l02. Find y on each line at x = 1 and at x = 2 and ask which line is higher each time; the crossing is between them. Graph one system a day for a week with a ruler.",
+      "standards": ["8.EE.C.8.a", "8.EE.C.8.b", "MP5"],
+      "lessons": ["g8-m05-l02"]
+    },
+    {
+      "id": "g8-m05-check-05",
+      "prompt": "Say: 'Without solving all the way, how many solutions does each system have? First: 2x + 5y = 7 and 2x + 5y = 10. Second: y = 3x − 4 and 6x − 2y = 8.'",
+      "lookFor": "The first has no solution, because 2x + 5y can't be 7 and 10 at once (parallel lines). The second has infinitely many, because 6x − 2y = 8 rewrites as y = 3x − 4, the same line.",
+      "ifNotYet": "Revisit g8-m05-l05. Rewrite each equation as y = mx + b and compare slopes, then y-intercepts. Lay two straws to show the picture. Do one system a day for a week.",
+      "standards": ["8.EE.C.8.b", "MP3"],
+      "lessons": ["g8-m05-l05"]
+    },
+    {
+      "id": "g8-m05-check-06",
+      "prompt": "Say: 'Solve 3x + y = 14 and 5x − y = 18 by elimination.'",
+      "lookFor": "(4, 2). Adding gives 8x = 32, so x = 4; then 12 + y = 14 gives y = 2. Check: 5 × 4 − 2 = 18.",
+      "ifNotYet": "Revisit g8-m05-l04. Line the equations up in columns and ask 'What is y plus negative y?' Do one add-or-subtract system a day for a week.",
+      "standards": ["8.EE.C.8.b"],
+      "lessons": ["g8-m05-l04"]
+    },
+    {
+      "id": "g8-m05-check-07",
+      "prompt": "Say: 'Pool A charges $48 for a season pass plus $3 a visit. Pool B charges $6 a visit and has no pass. After how many visits do they cost the same? Which pool is cheaper for 20 visits?'",
+      "lookFor": "y = 3v + 48 and y = 6v. Setting them equal gives 48 = 3v, so v = 16 visits, when both cost $96. For 20 visits, pool A costs $108 and pool B costs $120, so pool A is cheaper. Your child explains that B is cheaper for fewer than 16 visits.",
+      "ifNotYet": "Revisit g8-m05-l06. Make a table of both costs for 10, 14, 16 and 18 visits, find where they match, then write the system. Do one break-even story a day for a week.",
+      "standards": ["8.EE.C.8.c"],
+      "lessons": ["g8-m05-l06"]
+    },
+    {
+      "id": "g8-m05-check-08",
+      "prompt": "Say: 'Dana has $35 and saves $5 a week. Eli has $5 and saves $11 a week. Make a table for weeks 0 to 6. When do they have the same amount? What would that point be on a graph of both?'",
+      "lookFor": "Dana: 35, 40, 45, 50, 55, 60, 65. Eli: 5, 16, 27, 38, 49, 60, 71. They match at week 5 with $60. The point (5, 60) is where the two lines cross, because it fits both y = 5x + 35 and y = 11x + 5.",
+      "ifNotYet": "Revisit g8-m05-l01. Fill the table one row at a time and circle the matching row. Then plot a few rows of each on graph paper and find the circled row on the graph. Do one table pair a day for a week.",
+      "standards": ["8.EE.C.8.a", "MP2"],
+      "lessons": ["g8-m05-l01"]
+    },
+    {
+      "id": "g8-m05-check-09",
+      "prompt": "Say: 'Does the line through (0, −2) and (2, 2) cross the line through (−1, 8) and (1, 6)? If so, where?'",
+      "lookFor": "Yes. The first line has slope 4 ÷ 2 = 2, so y = 2x − 2. The second has slope −2 ÷ 2 = −1 and goes through (1, 6), so y = −x + 7. Setting 2x − 2 = −x + 7 gives x = 3 and y = 4: they cross at (3, 4).",
+      "ifNotYet": "Revisit g8-m05-l06. Plot the four points and draw both lines with a ruler first, then find each slope as rise over run and each y-intercept. Do one two-pairs question a day for a week.",
+      "standards": ["8.EE.C.8.c"],
+      "lessons": ["g8-m05-l06"]
+    },
+    {
+      "id": "g8-m05-check-10",
+      "prompt": "Say: 'Solve x = 2y − 1 and 3x − 4y = 7 by substitution.'",
+      "lookFor": "(9, 5). 3(2y − 1) − 4y = 7 gives 6y − 3 − 4y = 7, so 2y = 10 and y = 5; then x = 2 × 5 − 1 = 9. Check: 27 − 20 = 7.",
+      "ifNotYet": "Revisit g8-m05-l03. Write 3( ) − 4y = 7 and have your child fill the parentheses with 2y − 1 before distributing. Do one system with parentheses a day for a week.",
+      "standards": ["8.EE.C.8.b"],
+      "lessons": ["g8-m05-l03"]
+    },
+    {
+      "id": "g8-m05-check-m1",
+      "prompt": "Say: 'Phone plan A costs $30 a month plus $2 a gigabyte. Plan B costs $20 a month plus $2 a gigabyte. Will they ever cost the same? Now plan C costs $10 a month plus $4 a gigabyte. For how many gigabytes do plans B and C cost the same?'",
+      "lookFor": "A and B: y = 2g + 30 and y = 2g + 20 have the same slope and different y-intercepts, so there is no solution: B is always $10 cheaper. B and C: 2g + 20 = 4g + 10 gives g = 5, when both cost $30. Your child explains the first by inspection and solves the second.",
+      "ifNotYet": "Revisit g8-m05-l05 and g8-m05-l06. For a week, take one pair of plans a day and first ask 'Same rate? Same start?' to predict one, none or many, then write and solve the system. Then try the item again.",
+      "standards": ["8.EE.C.8.b", "8.EE.C.8.c"],
+      "lessons": ["g8-m05-l05", "g8-m05-l06"]
+    },
+    {
+      "id": "g8-m05-check-m2",
+      "prompt": "Say: 'Candle A is 20 cm tall and burns 2 cm an hour. Candle B is 14 cm tall and burns 1 cm an hour. Write a system, graph both lines, find where they cross and say what that point means. Check it in both equations.'",
+      "lookFor": "h = 20 − 2t and h = 14 − t. The lines cross at (6, 8): 20 − 12 = 8 and 14 − 6 = 8. After 6 hours both candles are 8 cm tall. Before that A is taller; after that B is taller.",
+      "ifNotYet": "Revisit g8-m05-l02 and g8-m05-l06. For a week, make a table of heights for each hour for one pair of candles or tanks, graph it, and say what the crossing means in the story. Then try the item again.",
+      "standards": ["8.EE.C.8.a", "8.EE.C.8.c"],
+      "lessons": ["g8-m05-l02", "g8-m05-l06"]
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "id": "k3-r02-l02",
+  "order": 2,
+  "title": "Authors and illustrators",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 6,
+  "standards": ["RL.K.6", "RI.K.6"],
+  "objective": "With prompting and support, your child finds the author's and illustrator's names on a book's cover or title page (you read the names aloud), and explains that the author writes the words and the illustrator makes the pictures, in storybooks and in information books. They know one person can do both jobs.",
+  "objectiveChild": "I can name the author and the illustrator and tell what each one does.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "The read-aloud story in this lesson, Two Jobs, One Book",
+    "Parts of a book labels (author and illustrator)",
+    "3 or 4 books: one storybook with a different author and illustrator, one by an author-illustrator (such as Eric Carle), and one nonfiction book with photos",
+    "A pencil",
+    "Crayons",
+    "A paintbrush or a marker",
+    "A phone or a toy camera",
+    "A drawing your child made this week",
+    "Paper"
+  ],
+  "manipulatives": ["k3-pr-book-parts"],
+  "vocabulary": [
+    {"word": "author", "meaning": "The person who writes the words of a book."},
+    {"word": "illustrator", "meaning": "The person who makes the pictures in a book."},
+    {
+      "word": "photographer",
+      "meaning": "A person who takes photos. Some books use photos instead of drawings."
+    }
+  ],
+  "checks": [
+    {
+      "id": "k3-r02-l02-c1",
+      "prompt": "'What does an author do?'",
+      "lookFor": "Writes the words",
+      "ifNotYet": "Before every story time this week, read the author's and illustrator's names aloud and ask 'What did this person do?' Then check again.",
+      "standards": ["RL.K.6", "RI.K.6"],
+      "milestone": "3 of 4 correct, including both jobs."
+    },
+    {
+      "id": "k3-r02-l02-c2",
+      "prompt": "'What does an illustrator do?'",
+      "lookFor": "Makes (draws, paints) the pictures",
+      "ifNotYet": "Before every story time this week, read the author's and illustrator's names aloud and ask 'What did this person do?' Then check again.",
+      "standards": ["RL.K.6", "RI.K.6"],
+      "milestone": "3 of 4 correct, including both jobs."
+    },
+    {
+      "id": "k3-r02-l02-c3",
+      "prompt": "Hand your child a book. 'Show me where the author's name is.'",
+      "lookFor": "Points to the name on the cover or title page (often after 'by')",
+      "ifNotYet": "Before every story time this week, read the author's and illustrator's names aloud and ask 'What did this person do?' Then check again.",
+      "standards": ["RL.K.6", "RI.K.6"],
+      "milestone": "3 of 4 correct, including both jobs."
+    },
+    {
+      "id": "k3-r02-l02-c4",
+      "prompt": "'In a book about real animals with photos, who took the photos?'",
+      "lookFor": "A photographer (the person who made the pictures)",
+      "ifNotYet": "Before every story time this week, read the author's and illustrator's names aloud and ask 'What did this person do?' Then check again.",
+      "standards": ["RL.K.6", "RI.K.6"],
+      "milestone": "3 of 4 correct, including both jobs."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "I Am an Author and an Illustrator",
+        "instructions_parent": "Read each line to your child. For the matching, read the two job names and they draw a line to the picture of what that person does. For the last box, they draw their own one-page story; you write the words they tell you on the lines, and they write their name after 'by'.",
+        "items": [
+          {
+            "type": "match-lines",
+            "prompt": "Match the job to what the person does.",
+            "left": ["Author", "Illustrator"],
+            "right": ["pic:crayon", "pic:write"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the things an illustrator might use.",
+            "pictures": ["crayon", "paint", "spoon", "camera"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Be the illustrator. The author wrote: Ollie flew over the moon. Draw it.",
+            "lines": 0
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Be the author AND the illustrator. Draw your story. Tell a grown-up your words to write.",
+            "lines": 3
+          },
+          {
+            "type": "trace-write",
+            "glyphs": ["by", "by"],
+            "prompt": "Trace 'by', then write your name. That's you, the author!"
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-book-parts"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "sort",
+        "say": "Who does this job, the author or the illustrator?",
+        "bins": [{"text": "Author"}, {"text": "Illustrator"}],
+        "items": [
+          {"picture": "write", "text": "writes the words", "bin": 0},
+          {"picture": "crayon", "text": "draws the pictures", "bin": 1},
+          {"picture": "pencil", "text": "thinks of the words for the story", "bin": 0},
+          {"picture": "paint", "text": "paints the pictures", "bin": 1}
+        ],
+        "hints": [
+          "Does that job use words or pictures?",
+          "Who holds the crayon, and who writes the story?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Who does this job, the author or the illustrator?",
+        "bins": [{"text": "Author"}, {"text": "Illustrator"}],
+        "items": [
+          {"picture": "book", "text": "chooses the words that tell what happens", "bin": 0},
+          {"picture": "bear", "text": "draws Benny the bear", "bin": 1},
+          {"picture": "letter", "text": "writes the title", "bin": 0},
+          {"picture": "crayon", "text": "colors the picture on the cover", "bin": 1}
+        ],
+        "hints": [
+          "Does that job use words or pictures?",
+          "Who holds the crayon, and who writes the story?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Who does this job, the author or the illustrator?",
+        "bins": [{"text": "Author"}, {"text": "Illustrator"}],
+        "items": [
+          {"picture": "rabbit", "text": "Poppy, who wrote the words", "bin": 0},
+          {"picture": "owl", "text": "Ollie, who drew the pictures", "bin": 1}
+        ],
+        "hints": [
+          "Does that job use words or pictures?",
+          "Who holds the crayon, and who writes the story?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Think about Two Jobs, One Book. Poppy wrote the words. What was her job?",
+        "options": [
+          {"picture": "write", "text": "author"},
+          {"picture": "crayon", "text": "illustrator"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Think about the story. Who wrote, and who drew?",
+          "Does the author write the words or draw the pictures?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ollie drew the pictures. What was his job?",
+        "options": [
+          {"picture": "write", "text": "author"},
+          {"picture": "crayon", "text": "illustrator"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Think about the story. Who wrote, and who drew?",
+          "Does the author write the words or draw the pictures?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Eric Carle wrote the words and made the pictures. What was his job?",
+        "options": [
+          {"text": "only author"},
+          {"text": "only illustrator"},
+          {"text": "both author and illustrator"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Think about the story. Who wrote, and who drew?",
+          "Does the author write the words or draw the pictures?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why did Ollie draw Benny tiny at first?",
+        "options": [
+          {"picture": "bear", "text": "The words didn't say Benny was big"},
+          {"picture": "sleepy", "text": "Ollie was sleepy"},
+          {"picture": "ball", "text": "Benny asked him to"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Think about the story. Who wrote, and who drew?",
+          "Does the author write the words or draw the pictures?"
+        ]
+      },
+      {
+        "type": "draw",
+        "say": "You are the illustrator. Draw a picture that matches the author's words. The author wrote: Benny the big bear kicked a red ball. Draw it."
+      },
+      {
+        "type": "draw",
+        "say": "The author wrote: Ollie the owl sat in a tall tree at night. Draw it."
+      },
+      {
+        "type": "draw",
+        "say": "Now be the author and illustrator. Draw your own story and tell your grown-up the words."
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Author and Illustrator Team: Make a book together. Your child is the author: they tell you a sentence for each page and you write it. You are the illustrator: you draw it. Then switch jobs for a second book. Put both names on the cover: 'by...' and 'illustrated by...'."
+      }
+    ]
+  }
+}

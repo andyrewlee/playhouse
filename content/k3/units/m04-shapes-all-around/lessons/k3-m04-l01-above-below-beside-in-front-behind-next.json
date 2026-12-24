@@ -1,0 +1,209 @@
+{
+  "id": "k3-m04-l01",
+  "order": 1,
+  "title": "Above, below, beside, in front, behind, next to",
+  "strand": "math",
+  "domain": "Math",
+  "week": 10,
+  "standards": ["K.G.A.1", "PK.CS"],
+  "objective": "Your child places a toy where you say (above, below, beside or next to, in front of, behind) and describes where real objects are using those words in a full phrase, such as 'The lamp is next to the bed.'",
+  "objectiveChild": "I can use words like above, below, next to, in front of and behind to tell where something is.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "A teddy bear or other small toy",
+    "A shoebox or a small box",
+    "A kitchen chair",
+    "A cracker to hide",
+    "Position word cards",
+    "Crayons for the drawing page"
+  ],
+  "manipulatives": ["k3-pr-position-cards"],
+  "vocabulary": [
+    {"word": "above", "meaning": "Higher up than something."},
+    {"word": "below", "meaning": "Lower down than something."},
+    {
+      "word": "beside / next to",
+      "meaning": "Right by the side of something. Both words mean the same thing."
+    },
+    {"word": "in front of", "meaning": "On the side you can see, closer to you."},
+    {"word": "behind", "meaning": "At the back of something, sometimes hidden."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m04-l01-c1",
+      "prompt": "'Put the spoon above the cup.'",
+      "lookFor": "Your child holds or places the spoon higher than the cup.",
+      "ifNotYet": "Play Teddy Says and Hide the Teddy for two more days, using in front of and behind most, before moving on to shapes.",
+      "standards": ["K.G.A.1"],
+      "milestone": "At least 4 of 5 placements correct, and one correct description with a position word."
+    },
+    {
+      "id": "k3-m04-l01-c2",
+      "prompt": "'Put the spoon next to the cup.'",
+      "lookFor": "Spoon right beside the cup.",
+      "ifNotYet": "Play Teddy Says and Hide the Teddy for two more days, using in front of and behind most, before moving on to shapes.",
+      "standards": ["K.G.A.1"],
+      "milestone": "At least 4 of 5 placements correct, and one correct description with a position word."
+    },
+    {
+      "id": "k3-m04-l01-c3",
+      "prompt": "'Put the toy behind the box.'",
+      "lookFor": "Toy at the far side of the box from your child, partly hidden.",
+      "ifNotYet": "Play Teddy Says and Hide the Teddy for two more days, using in front of and behind most, before moving on to shapes.",
+      "standards": ["K.G.A.1"],
+      "milestone": "At least 4 of 5 placements correct, and one correct description with a position word."
+    },
+    {
+      "id": "k3-m04-l01-c4",
+      "prompt": "'Put the toy in front of the box.'",
+      "lookFor": "Toy on your child's side of the box.",
+      "ifNotYet": "Play Teddy Says and Hide the Teddy for two more days, using in front of and behind most, before moving on to shapes.",
+      "standards": ["K.G.A.1"],
+      "milestone": "At least 4 of 5 placements correct, and one correct description with a position word."
+    },
+    {
+      "id": "k3-m04-l01-c5",
+      "prompt": "'Tell me where the lamp (or any object) is.'",
+      "lookFor": "A position word in a phrase, such as 'next to the bed' or 'above the table'.",
+      "ifNotYet": "Play Teddy Says and Hide the Teddy for two more days, using in front of and behind most, before moving on to shapes.",
+      "standards": ["K.G.A.1"],
+      "milestone": "At least 4 of 5 placements correct, and one correct description with a position word."
+    },
+    {
+      "id": "k3-m04-l01-c6",
+      "prompt": "Put a teddy 3 squares in front of a toy car. Ask: 'Which arrows get the car to Teddy? How many?' Then ask where the car is now.",
+      "lookFor": "Your child lays 3 arrows the right way and says the car is next to (or in front of) Teddy.",
+      "ifNotYet": "Play Teddy Says and Hide the Teddy for two more days, using in front of and behind most, before moving on to shapes.",
+      "standards": ["PK.CS", "K.G.A.1"],
+      "milestone": "At least 4 of 5 placements correct, and one correct description with a position word."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m04-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Where Is It?",
+        "instructions_parent": "Read each box's direction to your child, pointing to the words as you read. They draw both things in the right places. Afterwards ask them to tell you about each picture with the position word ('The bird is above the house').",
+        "items": [
+          {"type": "draw-box", "prompt": "Draw a bird above a house.", "lines": 0},
+          {"type": "draw-box", "prompt": "Draw a puppy below a table.", "lines": 0},
+          {"type": "draw-box", "prompt": "Draw a ball next to a box.", "lines": 0},
+          {"type": "draw-box", "prompt": "Draw yourself in front of a tree.", "lines": 0},
+          {"type": "draw-box", "prompt": "Draw a cat hiding behind a fence.", "lines": 0}
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-position-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Listen to the question and tap the right word. A bird flies high in the sky, over the tree. Is the bird above the tree or below the tree?",
+        "options": [{"picture": "bird", "text": "above"}, {"text": "below"}],
+        "answer": 0,
+        "hints": [
+          "Picture it in your head. Is it up high or down low? In front where you can see it, or at the back?",
+          "Use your body. Put your hand there. Which word fits?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Your shoes are on your feet. Are your shoes above your head or below your head?",
+        "options": [{"text": "above"}, {"picture": "shoe", "text": "below"}],
+        "answer": 1,
+        "hints": [
+          "Picture it in your head. Is it up high or down low? In front where you can see it, or at the back?",
+          "Use your body. Put your hand there. Which word fits?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You are hiding at the back of the couch so nobody can see you. Are you in front of the couch or behind the couch?",
+        "options": [{"text": "in front of"}, {"text": "behind"}],
+        "answer": 1,
+        "hints": [
+          "Picture it in your head. Is it up high or down low? In front where you can see it, or at the back?",
+          "Use your body. Put your hand there. Which word fits?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The cat sits right beside the dog. Which words mean the same as beside?",
+        "options": [{"text": "next to"}, {"text": "above"}, {"text": "behind"}],
+        "answer": 0,
+        "hints": [
+          "Picture it in your head. Is it up high or down low? In front where you can see it, or at the back?",
+          "Use your body. Put your hand there. Which word fits?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You stand in a line. The person you can see right ahead of you is... in front of you or behind you?",
+        "options": [{"text": "in front of"}, {"text": "behind"}],
+        "answer": 0,
+        "hints": [
+          "Picture it in your head. Is it up high or down low? In front where you can see it, or at the back?",
+          "Use your body. Put your hand there. Which word fits?"
+        ]
+      },
+      {
+        "type": "draw",
+        "say": "Draw a picture. Listen to where each thing goes. Draw a sun above a house."
+      },
+      {"type": "draw", "say": "Draw a ball below a table."},
+      {"type": "draw", "say": "Draw a tree next to a house."},
+      {"type": "draw", "say": "Draw a cat behind a fence, with only its ears peeking out."},
+      {
+        "type": "say-aloud",
+        "say": "Hide your teddy, then tell where it is. Put your teddy behind something. Say: Teddy is behind the..."
+      },
+      {"type": "say-aloud", "say": "Put your teddy next to something. Say where it is."},
+      {
+        "type": "say-aloud",
+        "say": "Look around the room. Tell one thing that is above something else."
+      },
+      {
+        "type": "program",
+        "say": "Program the bunny. Count the squares, then tap the arrows. The carrot is below the bunny. How many squares down? Tap the arrows, then press Go.",
+        "grid": {"size": 3, "start": {"row": 0, "col": 0}, "goal": {"row": 2, "col": 0}},
+        "hints": [
+          "Is the carrot above or below the bunny? Which arrow points that way?",
+          "Count the squares from the bunny to the carrot. How many down arrows do you need?"
+        ]
+      },
+      {
+        "type": "program",
+        "say": "The carrot is next to the bunny, but a rock is in the way. Plan a path around it.",
+        "grid": {
+          "size": 4,
+          "start": {"row": 1, "col": 0},
+          "goal": {"row": 1, "col": 3},
+          "rocks": [{"row": 1, "col": 1}]
+        },
+        "hints": [
+          "Where is the rock? Can the bunny go above it or below it?",
+          "Go down one square first. Now how many squares across to be right below the carrot?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "The bunny's plan has one wrong arrow. Find it. The carrot is above the bunny and over to the side. One arrow is wrong. Which one?",
+        "steps": [{"arrow": "up"}, {"arrow": "up"}, {"arrow": "right"}, {"arrow": "left"}],
+        "wrong": 3,
+        "fix": {"arrow": "right"},
+        "grid": {"size": 3, "start": {"row": 2, "col": 0}, "goal": {"row": 0, "col": 2}},
+        "hints": [
+          "Follow the arrows with your finger, one square at a time. Where does the bunny end up?",
+          "The carrot is to the right. Which arrow sends the bunny the wrong way?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Teddy Says: Like Simon Says. 'Teddy says: put me behind the chair!' Your child moves the teddy. If you leave off 'Teddy says', they should not move it. Take turns being the one who gives the directions."
+      }
+    ]
+  }
+}

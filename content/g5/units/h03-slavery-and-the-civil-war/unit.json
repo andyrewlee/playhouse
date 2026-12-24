@@ -1,0 +1,176 @@
+{
+  "id": "g5-h03",
+  "number": 72,
+  "title": "Slavery and the Civil War",
+  "theme": "What is freedom worth? Meet people who hid, wrote, sailed, fought and voted their way toward it, and find out what the country promised them, what it broke and what lasted.",
+  "lessons": [
+    "g5-h03-l01",
+    "g5-h03-l02",
+    "g5-h03-l03",
+    "g5-h03-l04"
+  ],
+  "guide": [
+    {
+      "heading": "Learn it yourself first",
+      "file": "parent-guide.md",
+      "nest": true
+    },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g5-h03-check-01",
+      "prompt": "Say: 'An enslaver puts a notice in the paper: \"Ran away for no reason, a man who reads well.\" The man later writes his own story. How might the two be different, and why?'",
+      "lookFor": "The enslaver wants him caught and won't admit why he left. The man can tell his reasons and wants readers to know the truth.",
+      "ifNotYet": "Revisit g5-h03-l01. Read one line from each paper a day and ask, 'What did this writer want?'",
+      "standards": [
+        "D2.His.6.3-5"
+      ],
+      "lessons": [
+        "g5-h03-l01"
+      ]
+    },
+    {
+      "id": "g5-h03-check-02",
+      "prompt": "Say: 'Ask me two good questions about people who resisted slavery: one about one person, and one about a group.'",
+      "lookFor": "Real questions that could lead somewhere, such as 'How did Harriet Jacobs's uncle keep the secret?' and 'How did families pass on news about safe routes?'",
+      "ifNotYet": "Revisit g5-h03-l01. Add one question a day to the wall, starting with 'How' or 'Why'.",
+      "standards": [
+        "D2.His.3.3-5"
+      ],
+      "lessons": [
+        "g5-h03-l01"
+      ]
+    },
+    {
+      "id": "g5-h03-check-03",
+      "prompt": "Say: 'Tell me two causes of the Civil War and two effects of it. Pick one cause and tell me how it led to war.'",
+      "lookFor": "Causes tied to slavery, such as new land, the Dred Scott decision, Lincoln's election or secession. Effects such as the end of slavery, huge loss of life, the Union kept together.",
+      "ifNotYet": "Revisit g5-h03-l02. Tell the chain with 'so' between the cards, once a day.",
+      "standards": [
+        "D2.His.14.3-5"
+      ],
+      "lessons": [
+        "g5-h03-l02"
+      ]
+    },
+    {
+      "id": "g5-h03-check-04",
+      "prompt": "Read aloud: 'Railroads helped the Union win. The North had more track than the South. It could move food and soldiers quickly, and repair what was broken.' Say: 'What is the writer's main claim? What supports it?'",
+      "lookFor": "Claim: railroads helped the Union win. Support: more track, quick movement of food and soldiers, repairs.",
+      "ifNotYet": "Revisit g5-h03-l02. Draw the table with legs for one short piece each day.",
+      "standards": [
+        "D2.His.17.3-5"
+      ],
+      "lessons": [
+        "g5-h03-l02"
+      ]
+    },
+    {
+      "id": "g5-h03-check-05",
+      "prompt": "Say: 'I want to know what soldiers ate during the war. Here is a cook's order list, a soldier's letter home and a painting of a battle. Which are useful, and which isn't much use? Why?'",
+      "lookFor": "The list and the letter are useful, in different ways: what was ordered and what one man really ate. The painting says little about food.",
+      "ifNotYet": "Revisit g5-h03-l03. Lay out the five sources and change the question each day.",
+      "standards": [
+        "D2.His.13.3-5"
+      ],
+      "lessons": [
+        "g5-h03-l03"
+      ]
+    },
+    {
+      "id": "g5-h03-check-06",
+      "prompt": "Say: 'How did slavery end? Give me your claim, and two or three pieces of evidence.'",
+      "lookFor": "A claim that includes more than one person's work, backed by facts such as people escaping, Black soldiers and sailors, the Proclamation or the 13th Amendment.",
+      "ifNotYet": "Revisit g5-h03-l03. Each day, add one fact under the claim and say 'This shows that...'",
+      "standards": [
+        "D2.His.16.3-5"
+      ],
+      "lessons": [
+        "g5-h03-l03"
+      ]
+    },
+    {
+      "id": "g5-h03-check-07",
+      "prompt": "Say: 'People were kept off streetcars in the 1860s. What could they do about it? If something is unfair in our town today, what could we do? What is the same, and what is new?'",
+      "lookFor": "Then: boycott, court, newspapers, voting. Now: those, and also video, online petitions and so on. Both need people to join in and to persuade someone with power.",
+      "ifNotYet": "Revisit g5-h03-l04. Sort the slips of 'ways to push' again, and find one in the news each day.",
+      "standards": [
+        "D2.Civ.14.3-5"
+      ],
+      "lessons": [
+        "g5-h03-l04"
+      ]
+    },
+    {
+      "id": "g5-h03-check-m1",
+      "prompt": "Say: 'Private Spotswood Rice wrote to his daughters, who were still held in slavery, that he would have them back \"if it cost me my life\". How did his situation shape what he wrote? What could a historian use this letter for?'",
+      "lookFor": "He was a father and a soldier, free himself but with children still enslaved. It is good for learning what families felt and what soldiers fought for, not for numbers.",
+      "ifNotYet": "Revisit g5-h03-l01 and g5-h03-l03. For one source a day, finish 'They wrote this because...' and 'It would help me find out...'",
+      "standards": [
+        "D2.His.6.3-5",
+        "D2.His.13.3-5"
+      ],
+      "lessons": [
+        "g5-h03-l01",
+        "g5-h03-l03"
+      ]
+    },
+    {
+      "id": "g5-h03-check-m2",
+      "prompt": "Say: 'Enslaved people began walking to Union army camps as soon as the war started. What effect could that have on the war? And what question would you like to ask them?'",
+      "lookFor": "It took workers from the Confederacy and gave them to the Union, and pushed the government to deal with slavery. Any real question about the people or the group.",
+      "ifNotYet": "Revisit g5-h03-l01 and g5-h03-l02. Pick one person or group a day and ask, 'What changed because of them?'",
+      "standards": [
+        "D2.His.3.3-5",
+        "D2.His.14.3-5"
+      ],
+      "lessons": [
+        "g5-h03-l01",
+        "g5-h03-l02"
+      ]
+    },
+    {
+      "id": "g5-h03-check-m3",
+      "prompt": "Say: 'Someone says, \"Nothing good came of Reconstruction.\" Do you agree? Give me evidence, and tell me one way people pushed for their rights in those years.'",
+      "lookFor": "Points to schools, voting, lawmakers such as Revels, or the amendments that were used again later. Also says that violence and unfair laws broke much of it. Names a way of pushing, such as voting, holding office or a boycott.",
+      "ifNotYet": "Revisit g5-h03-l04. Fill in 'what people built' and 'how it was broken', one line of each a day.",
+      "standards": [
+        "D2.His.16.3-5",
+        "D2.Civ.14.3-5"
+      ],
+      "lessons": [
+        "g5-h03-l04"
+      ]
+    },
+    {
+      "id": "g5-h03-check-m4",
+      "prompt": "Say: 'Somebody claims that Southern states left the Union because of taxes. What did the piece we read claim instead, and what evidence would you use to answer?'",
+      "lookFor": "Claim: they left to protect slavery. Evidence: the words of South Carolina and Mississippi, or their anger at states that protected people who had escaped.",
+      "ifNotYet": "Revisit g5-h03-l02 and g5-h03-l03. Practice saying the claim and one quotation in your own words each day.",
+      "standards": [
+        "D2.His.16.3-5",
+        "D2.His.17.3-5"
+      ],
+      "lessons": [
+        "g5-h03-l02",
+        "g5-h03-l03"
+      ]
+    },
+    {
+      "id": "g5-h03-check-m5",
+      "prompt": "Say: 'The 15th Amendment was passed in 1870. The Voting Rights Act came in 1965. What happened in between, and how are the two linked?'",
+      "lookFor": "People were kept from voting by violence, tests and taxes. They kept pushing, with courts, newspapers and marches, and the 1965 law was made to enforce the 15th Amendment.",
+      "ifNotYet": "Revisit g5-h03-l02 and g5-h03-l04. Join the two cards with yarn and tell the story along it.",
+      "standards": [
+        "D2.His.14.3-5",
+        "D2.Civ.14.3-5"
+      ],
+      "lessons": [
+        "g5-h03-l02",
+        "g5-h03-l04"
+      ]
+    }
+  ]
+}

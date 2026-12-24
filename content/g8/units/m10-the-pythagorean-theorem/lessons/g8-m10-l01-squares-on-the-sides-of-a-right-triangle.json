@@ -1,0 +1,151 @@
+{
+  "id": "g8-m10-l01",
+  "order": 1,
+  "title": "Squares on the sides of a right triangle",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.G.B.6", "MP3"],
+  "objective": "Your child draws right triangles on grid paper, builds a square on each side and finds the squares' areas, including the tilted square on the longest side. They discover that the areas of the two smaller squares always add up to the area of the largest one, a² + b² = c², and then explain a proof that works for every right triangle: four copies of the triangle fit inside one big square in two ways, leaving c² uncovered one way and a² + b² the other.",
+  "objectiveChild": "I can explain why the squares on the two legs of a right triangle add up to the square on the hypotenuse.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Grid paper with 1 cm squares",
+    "Thin cardboard, such as a cereal box",
+    "A ruler marked in centimeters",
+    "Scissors",
+    "Colored pencils",
+    "A glue stick",
+    "Paper",
+    "A pencil",
+    "A calculator",
+    "Three dice",
+    "An index card"
+  ],
+  "vocabulary": [
+    {"word": "right triangle", "meaning": "A triangle with one square corner, a right angle of 90 degrees."},
+    {"word": "legs", "meaning": "The two sides of a right triangle that meet at the square corner. We often call their lengths a and b."},
+    {"word": "hypotenuse", "meaning": "The side across from the square corner of a right triangle. It is always the longest side, and we often call its length c."},
+    {"word": "Pythagorean theorem", "meaning": "In every right triangle, the squares of the two legs add up to the square of the hypotenuse: a² + b² = c²."},
+    {"word": "proof", "meaning": "An argument that shows a statement is true in every case, not just in the examples you tried."}
+  ],
+  "prerequisites": ["g7-m07-l04", "g6-m08-l01"],
+  "checks": [
+    {
+      "id": "g8-m10-l01-c1",
+      "prompt": "Say: 'A right triangle has legs of 5 cm and 12 cm. What are the areas of the squares on the two legs? What is the area of the square on the hypotenuse? So how long is the hypotenuse?'",
+      "lookFor": "25 and 144 square cm. The square on the hypotenuse is 25 + 144 = 169 square cm, so the hypotenuse is 13 cm, because 13 × 13 = 169. Your child adds the areas, not the lengths (5 + 12 = 17 is not the hypotenuse).",
+      "ifNotYet": "Draw a 3 by 4 right triangle on grid paper and count the squares on its legs again, then box in the tilted square to find 25. Draw one right triangle a day for a week with squares on all three sides, then ask again.",
+      "standards": ["8.G.B.6"],
+      "milestone": "Both checks right on one day, without hints, with the proof explained in your child's own words."
+    },
+    {
+      "id": "g8-m10-l01-c2",
+      "prompt": "Hand your child the four cardboard triangles and the big cardboard square. Say: 'Convince me that a² + b² = c² for every right triangle, not just the ones we drew.'",
+      "lookFor": "Your child sets the four triangles in the big square both ways. One way leaves one tilted square of area c² uncovered; the other way leaves two squares of areas a² and b². The big square and the four triangles are the same both times, so the uncovered areas must be equal. They say the argument never used particular numbers, so it works for any right triangle.",
+      "ifNotYet": "Do the two arrangements together, slowly, and color the uncovered parts. Ask 'What stayed the same when we moved the triangles?' Rebuild the puzzle once a day for a few days, with your child talking it through, then ask again.",
+      "standards": ["8.G.B.6", "MP3"],
+      "milestone": "Both checks right on one day, without hints, with the proof explained in your child's own words."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m10-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Squares on the sides of a right triangle",
+        "instructions_parent": "Your child sketches each triangle, labels a, b and c, and writes the areas of the squares before finding any length. Problems 5 and 6 have a grid on the page for drawing.",
+        "items": [
+          {"type": "problem", "text": "Amara's garden plot is a right triangle with sides of 20, 21 and 29 feet. Which side is the hypotenuse?", "answer": "box"},
+          {"type": "problem", "text": "The squares on the legs of a right triangle have areas of 49 and 576. What is the area of the square on the hypotenuse? How long is the hypotenuse?", "answer": "lines", "lines": 1, "work": 0.4},
+          {"type": "problem", "text": "A phone stand is shaped like a right triangle with legs of 6 cm and 8 cm. Find the areas of all three squares and the length of the slanted side.", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "The square on the hypotenuse has an area of 169 and the square on one leg has an area of 25. What is the area of the square on the other leg? How long is that leg?", "answer": "lines", "lines": 1, "work": 0.4},
+          {"type": "problem", "text": "On grid paper, draw a right triangle with legs of 2 and 5. Box in the tilted square on the hypotenuse and find its area. Check with a² + b².", "answer": "lines", "lines": 1, "visual": {"kind": "grid", "rows": 8, "cols": 12, "cell": 0.25}},
+          {"type": "problem", "text": "On grid paper, draw a right triangle with legs of 1 and 1. What is the area of the square on its hypotenuse? How long is the hypotenuse?", "answer": "lines", "lines": 1, "visual": {"kind": "grid", "rows": 4, "cols": 8, "cell": 0.25}},
+          {"type": "problem", "text": "A skateboard ramp rises 9 inches over 40 inches of ground, with a square corner underneath. How long is the ramp's sloping surface?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Kai says a triangle with sides 4, 5 and 6 follows the rule 4² + 5² = 6². Is Kai right? Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Explain in your own words why the four-triangle proof works for any right triangle.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "The two legs of a right triangle are the same length, and the square on the hypotenuse has an area of 50. What is the area of each leg's square? How long is each leg?", "answer": "lines", "lines": 1, "work": 0.5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "In a right triangle, the two sides that make the square corner are the legs. The longest side, across from the square corner, is the hypotenuse. The squares on the legs add up to the square on the hypotenuse.", "show": [{"text": "legs: a and b"}, {"text": "hypotenuse: c"}, {"text": "a² + b² = c²"}]},
+      {
+        "type": "choose",
+        "say": "A right triangle has sides of 8, 15 and 17. Which side is the hypotenuse?",
+        "options": [{"text": "17"}, {"text": "15"}, {"text": "8"}],
+        "answer": 0,
+        "hints": [
+          "The hypotenuse sits across from the square corner. Is it the shortest side or the longest side?",
+          "The hypotenuse is always the longest side. Which of the three numbers is the biggest?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "The squares on the legs have areas of 36 and 64. What is the area of the square on the hypotenuse?",
+        "a": 36,
+        "b": 64,
+        "op": "+",
+        "options": [100, 28, 10],
+        "answer": 100,
+        "hints": [
+          "The squares on the two legs together match which square?",
+          "Add the areas of the two leg squares."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The square on one leg has an area of 9 and the square on the other leg has an area of 16. How long is the hypotenuse?",
+        "options": [{"text": "25"}, {"text": "5"}, {"text": "7"}],
+        "answer": 1,
+        "hints": [
+          "First add the two areas. That gives the area of the square on the hypotenuse, not its side.",
+          "The side of a square is the number that times itself makes the area. What number times itself makes 9 + 16?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "On grid paper, a tilted square sits inside a 5 by 5 square. The four corner triangles each have legs of 2 and 3. What is the area of the tilted square?",
+        "options": [{"text": "25"}, {"text": "19"}, {"text": "13"}],
+        "answer": 2,
+        "hints": [
+          "What is the area of the whole 5 by 5 square? What is the area of one corner triangle, half of 2 times 3?",
+          "Each corner triangle has an area of 3. Take all four triangles away from the big square."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps of the four triangle proof in order, starting with the tilted square arrangement.",
+        "items": [
+          {"text": "Place four copies of the right triangle inside a square with sides a + b."},
+          {"text": "The space left over is one tilted square with area c²."},
+          {"text": "Slide the same four triangles into two rectangles."},
+          {"text": "The space left over is two squares with areas a² and b²."},
+          {"text": "The big square and the triangles did not change, so a² + b² = c²."}
+        ],
+        "hints": [
+          "What do you need before you can see any leftover space?",
+          "Look at the first arrangement, then move the triangles, then compare what is left."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "For which triangles is a² + b² = c² always true?",
+        "options": [{"text": "Every triangle"}, {"text": "Right triangles"}, {"text": "Only triangles with whole-number sides"}],
+        "answer": 1,
+        "hints": [
+          "In the proof, the four triangles fit together around a square corner. What kind of triangle has a square corner?",
+          "Try a triangle with sides 4, 5 and 6: 16 + 25 is 41, but 6 × 6 is 36. Does it work for every triangle?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found the squares on the sides of right triangles and explained why the two small squares always add up to the big one.",
+        "offscreen": "Find a square corner at home, such as a book or a tile. Measure along both edges from the corner and across between your marks. Do the squares of the two edges add up to the square of the line across?"
+      }
+    ]
+  }
+}

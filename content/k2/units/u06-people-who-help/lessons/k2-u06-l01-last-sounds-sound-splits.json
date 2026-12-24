@@ -1,0 +1,130 @@
+{
+  "id": "k2-u06-l01",
+  "order": 1,
+  "title": "Last Sounds and Sound Splits",
+  "strand": "literacy",
+  "domain": "phonological-awareness",
+  "standards": ["RF.K.2.c", "RF.K.2.d"],
+  "skills": ["pa-onset-rime", "pa-final-medial-sound"],
+  "foundations": ["ELOF P-LIT 1", "CA PLF Reading 2.2"],
+  "objective": "I can split a word into its first sound and the rest (cat: /k/ ... /at/), and I can hear its last sound (cat ends with /t/).",
+  "objectiveChild": "I can split a word into its first sound and the rest (cat: /k/ ... /at/), and I can hear its last sound (cat ends with /t/).",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "a paper towel tube (a pretend doctor's stethoscope)",
+    "rhyme cards: cat, hat, net, jet, can, fan, pan, van, mouse, house",
+    "2 small cups or bowls",
+    "4 small tokens (buttons, pennies or dry beans)",
+    "2 pillows or 2 sheets of paper on the floor (Day 2)"
+  ],
+  "manipulatives": ["sound-boxes", "rhyme-cards", "picture-cards"],
+  "vocabulary": [
+    "first sound",
+    "last sound",
+    "end",
+    "pull apart",
+    "split",
+    "piece",
+    "slide together",
+    "stretch",
+    "listen",
+    "doctor",
+    "stethoscope"
+  ],
+  "review": ["k2-u05-l01", "k2-u03-l01", "k2-u02-l01"],
+  "checks": [
+    {
+      "id": "k2-u06-l01-check",
+      "prompt": "During the You do or the Day 2 ladder, say 5 words (for example sun, map, dog, hat, fan) and ask your child to pull each apart. Then ask the last sound of 5 words (moon, bus, house, cat, van).",
+      "lookFor": "splits 4 of 5 into the first sound and the rest, and says the last sound for 4 of 5, without your help.",
+      "ifNotYet": "Almost: gets about half, or needs you to start the sound or give a choice of two. Keep playing; this is normal at 4 to 5.\nNot yet: repeats the whole word or gives the first sound every time. Go back to Sound Slide blending and stretchy last sounds for a week.",
+      "standards": ["RF.K.2.c", "RF.K.2.d"],
+      "ifEasy": "Ask \"Same or different?\" for last sounds: \"Do bus and house end with the same sound?\" (yes) \"Do cat and fan?\" (no)",
+      "milestone": "Splits 4 of 5 short words into the first sound and the rest, and says the last sound of 4 of 5 words, on 3 different days, in 2 formats (Doctor Ears and the Day 2 ladder or the app)."
+    }
+  ],
+  "printablePdfs": ["printables/u06/k2-u06-l01.pdf"],
+  "printableSpec": {
+    "page_title": "Doctor Ears: Last Sounds",
+    "instructions_for_parent": "Say each picture's name slowly with your child, stretching or tapping the end. Your child circles the pictures with the last sound you name. For the sort, cut out the squares together; your child says each word, listens to the end, and glues it under cat (/t/) or sun (/n/).",
+    "sections": [
+      {"type": "text", "text": "Doctor Ears listens to the END of each word."},
+      {
+        "type": "picture_choice_row",
+        "prompt": "Circle the pictures that end with /t/, like cat.",
+        "pictures": ["hat", "sun", "net", "boat"],
+        "answer": ["hat", "net", "boat"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Circle the pictures that end with /n/, like sun.",
+        "pictures": ["pan", "goat", "fan", "moon"],
+        "answer": ["pan", "fan", "moon"]
+      },
+      {
+        "type": "sort_mat",
+        "prompt": "Cut, say, listen to the end, and glue. Does it end like cat or like sun?",
+        "categories": ["cat", "sun"],
+        "pictures": ["bat", "rat", "kite", "pen", "hen", "spoon"]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "I'm Doctor Ears! I listen all the way to the end of a word.",
+        "show": {"picture": "doctor"}
+      },
+      {
+        "type": "listen",
+        "say": "Say it with me. Sunnn. Sun ends with the sound nnn.",
+        "phoneme": "n"
+      },
+      {
+        "type": "choose",
+        "say": "Which one ends with the sound nnn?",
+        "phoneme": "n",
+        "options": [{"picture": "sun"}, {"picture": "cat"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Which one ends with the sound t?",
+        "phoneme": "t",
+        "options": [{"picture": "bus"}, {"picture": "hat"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Which one ends with the sound sss?",
+        "phoneme": "s",
+        "options": [{"picture": "pig"}, {"picture": "house"}, {"picture": "fan"}],
+        "answer": 1
+      },
+      {
+        "type": "show",
+        "say": "Now I pull a word apart. Map. Mmm ... ap. Two pieces!",
+        "show": {"picture": "map"}
+      },
+      {"type": "listen", "say": "Your turn. Pull sun apart. Sss ... un.", "word": "sun"},
+      {
+        "type": "blend",
+        "say": "Slide it back together. Fff ... an.",
+        "parts": ["f", "an"],
+        "options": [{"picture": "fan"}, {"picture": "van"}, {"picture": "cat"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Which one ends with the sound t?",
+        "phoneme": "t",
+        "options": [{"picture": "moon"}, {"picture": "pan"}, {"picture": "net"}],
+        "answer": 2
+      },
+      {"type": "done", "say": "You listened all the way to the end, Doctor Ears!"}
+    ]
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "id": "k2-u04-l01",
+  "order": 1,
+  "title": "Syllables: Put Together, Take Apart",
+  "strand": "literacy",
+  "domain": "phonological-awareness",
+  "standards": ["RF.K.2.b"],
+  "skills": ["pa-syllable-blend-segment", "pa-syllable-count"],
+  "foundations": ["ELOF P-LIT 1", "CA PLF Reading 2.1"],
+  "objective": "I can put word parts together and take words apart into claps.",
+  "objectiveChild": "I can put word parts together and take words apart into claps.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "a paper lunch bag or a sock to make a \"Robot Chef\" puppet",
+    "real foods or toy foods from the kitchen (an apple, a banana, a carrot, a lemon, a potato)",
+    "10 small counters or dried beans",
+    "a plate"
+  ],
+  "manipulatives": ["syllable-cards", "sort-mats", "counters"],
+  "vocabulary": [
+    "syllable",
+    "clap",
+    "part",
+    "piece",
+    "put together",
+    "take apart",
+    "blend",
+    "word",
+    "How many claps?"
+  ],
+  "review": ["k2-u03-l01", "k2-u02-l01", "k2-u03-l03"],
+  "checks": [
+    {
+      "id": "k2-u04-l01-check",
+      "prompt": "During the Day 2 Garden Hop or the Grocery Bag game, give 5 blending words with no picture choices (*pump... kin*, *lem... on*, *ba... na... na*, *to... ma... to*, *cook... ie*) and ask your child to clap 5 words (*cake*, *apple*, *carrot*, *potato*, *pizza*).",
+      "lookFor": "Blends 4 of the 5 words and claps 4 of the 5 words correctly, saying each part while clapping.",
+      "ifNotYet": "Almost: Blends 2-part words easily but needs a picture choice for 3-part words, or claps correctly only when clapping with you.\nNot yet: Repeats the parts without joining them, or claps without matching the parts, even with help.",
+      "standards": ["RF.K.2.b"],
+      "ifEasy": "Longer words: *wa-ter-mel-on*, *cat-er-pil-lar*, *al-li-ga-tor*, *hel-i-cop-ter* (the 4-clap bonus cards).",
+      "milestone": "Blends 4 of 5 spoken 2- and 3-syllable words and claps 4 of 5 words correctly, on 2 different days, in 2 formats (the Robot Chef game and the app or printable)."
+    }
+  ],
+  "printablePdfs": ["printables/u04/k2-u04-l01.pdf"],
+  "printableSpec": {
+    "page_title": "Robot Chef Talks in Pieces",
+    "instructions_for_parent": "Read each line in a robot voice, pausing between the parts. Your child puts the parts together and circles the food. For the clap sort, say each word, clap it together, then cut and glue. Accept 1 or 2 claps for words like flower.",
+    "sections": [
+      {"type": "text", "text": "Robot Chef talks in little pieces. Put the pieces together!"},
+      {
+        "type": "picture_choice_row",
+        "prompt": "Robot Chef says: car... rot. Circle what he wants.",
+        "pictures": ["corn", "carrot", "cake"],
+        "answer": ["carrot"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Robot Chef says: ba... na... na. Circle it.",
+        "pictures": ["bread", "apple", "banana"],
+        "answer": ["banana"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Robot Chef says: pump... kin. Circle it.",
+        "pictures": ["pumpkin", "pear", "pizza"],
+        "answer": ["pumpkin"]
+      },
+      {
+        "type": "sort_mat",
+        "prompt": "Say each food and clap it. Cut it out. Glue it under 1 clap, 2 claps or 3 claps.",
+        "categories": ["1 clap", "2 claps", "3 claps"],
+        "pictures": [
+          "corn",
+          "pear",
+          "cake",
+          "apple",
+          "lemon",
+          "carrot",
+          "banana",
+          "tomato",
+          "potato"
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Meet Robot Chef! Robot Chef talks in little pieces. Let's put the pieces together.",
+        "show": {"picture": "robot"}
+      },
+      {
+        "type": "blend",
+        "say": "Pop... corn. What did Robot Chef say?",
+        "hints": ["Say the two parts faster: pop, corn. What do you hear?"],
+        "parts": ["pop", "corn"],
+        "options": [{"picture": "popcorn"}, {"picture": "carrot"}],
+        "answer": 0
+      },
+      {
+        "type": "blend",
+        "say": "Lem... on. What did Robot Chef say?",
+        "hints": ["Say it faster: lem, on. Which food is that?"],
+        "parts": ["lem", "on"],
+        "options": [{"picture": "apple"}, {"picture": "lemon"}],
+        "answer": 1
+      },
+      {
+        "type": "blend",
+        "say": "Ba... na... na. What did Robot Chef say?",
+        "hints": ["Say the parts faster and faster. Which food is that?"],
+        "parts": ["ba", "na", "na"],
+        "options": [{"picture": "banana"}, {"picture": "bread"}, {"picture": "cherry"}],
+        "answer": 0
+      },
+      {
+        "type": "blend",
+        "say": "To... ma... to. What did Robot Chef say?",
+        "hints": ["Listen to the first part: to. Which food starts with to?"],
+        "parts": ["to", "ma", "to"],
+        "options": [{"picture": "potato"}, {"picture": "tomato"}, {"picture": "corn"}],
+        "answer": 1
+      },
+      {
+        "type": "show",
+        "say": "Now let's take a word apart. Clap with me: car, rot. Carrot has two claps!",
+        "show": {"picture": "carrot"}
+      },
+      {
+        "type": "choose",
+        "say": "Clap cake. How many claps?",
+        "hints": ["Say cake and clap. Did your hands clap more than once?"],
+        "options": [{"dots": 1}, {"dots": 2}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Clap pizza. How many claps?",
+        "hints": ["Put your hand under your chin and say pizza. How many drops?"],
+        "options": [{"dots": 1}, {"dots": 2}, {"dots": 3}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Clap banana. How many claps?",
+        "hints": ["Clap slowly with me: ba, na, na. How many claps?"],
+        "options": [{"dots": 1}, {"dots": 2}, {"dots": 3}],
+        "answer": 2
+      },
+      {
+        "type": "choose",
+        "say": "Corn or banana. Which has three claps?",
+        "hints": ["Clap corn. Now clap banana. Which one had more claps?"],
+        "options": [{"picture": "corn"}, {"picture": "banana"}],
+        "answer": 1
+      },
+      {
+        "type": "done",
+        "say": "You put word pieces together and clapped them apart, just like a chef!"
+      }
+    ]
+  }
+}

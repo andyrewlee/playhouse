@@ -1,0 +1,122 @@
+{
+  "id": "g3-s04-l03",
+  "order": 3,
+  "title": "Weather that can hurt",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["3-ESS3-1"],
+  "objective": "Your child floods a model town in a baking pan, times how long a wall, sandbags and sponges keep two houses dry, and gives each barrier a good point and a weak point. They judge how well a design protects people from a weather hazard.",
+  "objectiveChild": "I can judge how well a design protects people from dangerous weather.",
+  "durationMin": 36,
+  "sessions": 3,
+  "materials": [
+    "A large baking pan or plastic bin, and a book to prop it up",
+    "2 small houses, such as matchboxes or blocks",
+    "Paper towels and a bath towel",
+    "Play dough",
+    "4 small zip bags and rice",
+    "2 or 3 dry kitchen sponges",
+    "A measuring cup and water",
+    "A clock that counts seconds",
+    "About 40 blocks or coins, and a die"
+  ],
+  "vocabulary": [
+    { "word": "hazard", "meaning": "Something that can hurt people or wreck things." },
+    { "word": "flood", "meaning": "Water that covers land that is usually dry." },
+    { "word": "hurricane", "meaning": "A huge storm with very strong winds that forms over warm ocean water." },
+    { "word": "barrier", "meaning": "Something that blocks the way, such as a wall." },
+    { "word": "engineer", "meaning": "A person who designs and builds things to solve problems." }
+  ],
+  "prerequisites": ["g3-s04-l02"],
+  "checks": [
+    {
+      "id": "g3-s04-l03-c1",
+      "prompt": "Show your child their barrier table. Say: 'A town by a river asks which one to use. What would you tell them? Prove it, and warn them about its weak point.'",
+      "lookFor": "A choice backed by the times in the table, with an honest weakness, such as water going around the wall or bags that leak.",
+      "ifNotYet": "Test one barrier again and fill in two sentences: 'It worked well because' and 'It didn't work when'.",
+      "standards": ["3-ESS3-1"],
+      "milestone": "Judges how well a design protects people from a weather hazard."
+    },
+    {
+      "id": "g3-s04-l03-c2",
+      "prompt": "Say: 'A metal rod on a roof carries lightning down into the ground. In ten years the house was hit three times and never caught fire. Is it a good design? What doesn't it protect against?'",
+      "lookFor": "Yes, by the evidence of three strikes and no fire. It doesn't help with wind, floods or people who are outside.",
+      "ifNotYet": "Look at one protection a day at home or on the street and ask, 'What is it for? How do we know it works? What can't it do?'",
+      "standards": ["3-ESS3-1"],
+      "milestone": "Judges how well a design protects people from a weather hazard."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-s04-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Weather that can hurt",
+        "instructions_parent": "Put the pan, the table and the reading away first. Your child works from memory; read a question aloud if that helps. In 8, safety matters most: go over the answer key together, even if they got it right.",
+        "items": [
+          { "type": "problem", "text": "What is a weather hazard? Give two examples.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "People can't stop a hurricane. Name two things they can do to be hurt less by one.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why did we test the houses with no barrier first?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "In 1900 at least 6,000 people died in Galveston. In 1915 a storm about as strong killed about a dozen in the city. What had changed? Name two things.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A town tested two flood barriers. Barrier A kept the water out for 60 minutes and cost $50,000. Barrier B kept it out for 20 minutes and cost $2,000. It takes the town 45 minutes to get everyone to safety. Which should they choose? Why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a design that would protect a house from floodwater. Label the parts, and mark its weakest spot.", "answer": "space", "space": 2 },
+          { "type": "problem", "text": "A new wall keeps Mr. Reed's house dry, but now the water flows into Mrs. Diaz's yard. Is it a good design? Explain what you think.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A road is covered with water that is only as deep as your hand is long. A driver says, \"It's shallow. We can make it.\" What would you say, and why?", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "We can't stop dangerous weather. We can design ways to be safer. How well do they work?", "show": [{ "text": "flood" }, { "text": "wind" }, { "text": "lightning" }] },
+      {
+        "type": "place",
+        "say": "Put each protection with the weather it is made for.",
+        "items": [{ "text": "metal rod on the roof" }, { "text": "sandbags" }, { "text": "strong window shutters" }],
+        "spots": [{ "text": "high wind" }, { "text": "lightning" }, { "text": "flood" }],
+        "answer": [1, 2, 0],
+        "hints": ["What does each kind of weather do to a house?", "Bags keep water out. A rod carries lightning to the ground."]
+      },
+      {
+        "type": "choose",
+        "say": "Water covers the road ahead. What is the safest thing to do?",
+        "options": [{ "text": "Turn around" }, { "text": "Drive through fast" }, { "text": "Walk across, holding hands" }],
+        "answer": 0,
+        "hints": ["Can you tell how deep or how fast it is?", "Just a foot of rushing water can carry away most cars."]
+      },
+      {
+        "type": "choose",
+        "say": "Three walls are tested the same way. The house gets wet after 20, 90 and 45 seconds. Which wall worked best?",
+        "options": [{ "text": "the 20-second wall" }, { "text": "the 45-second wall" }, { "text": "the 90-second wall" }],
+        "answer": 2,
+        "hints": ["Do you want the water to come soon or late?", "The longer the house stays dry, the better the wall did."]
+      },
+      {
+        "type": "choose",
+        "say": "Before testing a barrier, why pour the water with no barrier at all?",
+        "options": [{ "text": "To clean the pan" }, { "text": "To have something to compare with" }, { "text": "To use up the water" }],
+        "answer": 1,
+        "hints": ["How would you know that the barrier made a difference?", "You need to know what happens without it."]
+      },
+      {
+        "type": "choose",
+        "say": "A wall protects one street and sends the flood to the next one. What would a good engineer do?",
+        "options": [{ "text": "Say the wall is perfect" }, { "text": "Hide the problem" }, { "text": "Improve the plan so both streets are safer" }],
+        "answer": 2,
+        "hints": ["Who is left out by this design?", "Finding a weak point is the first step to fixing it."]
+      },
+      {
+        "type": "choose",
+        "say": "A second storm did much less harm. The city had a new wall and an early warning. What can we say?",
+        "options": [
+          { "text": "Only the wall helped" },
+          { "text": "Together they helped, but we can't tell which did more" },
+          { "text": "Nothing helped" }
+        ],
+        "answer": 1,
+        "hints": ["How many things had changed?", "When two things change at once, it is hard to tell them apart."]
+      },
+      { "type": "done", "say": "You can judge a design that keeps people safe!", "offscreen": "Find something near your home that protects people from weather. How well do you think it works?" }
+    ]
+  }
+}

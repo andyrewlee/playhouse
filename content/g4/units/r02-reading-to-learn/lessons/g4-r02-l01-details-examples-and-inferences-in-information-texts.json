@@ -1,0 +1,185 @@
+{
+  "id": "g4-r02-l01",
+  "order": 1,
+  "title": "Details, examples and inferences in information texts",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.4.1", "RI.4.10"],
+  "objective": "Your child reads a science text about a honeybee hive and explains what it says directly and what they can infer from it, backing up every answer with specific details and examples from the text. They read parts of a grade 4 science text aloud, taking turns with you, and join details from two parts of the text to reach an inference.",
+  "objectiveChild": "I can explain what a science text says and what I can infer from it, and point to the details and examples that prove it.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The text Inside a Honeybee Hive, printed in large type",
+    "A jar of honey or maple syrup",
+    "A spoon",
+    "Index cards",
+    "Sticky notes in two colors",
+    "A pencil",
+    "Paper"
+  ],
+  "vocabulary": [
+    {"word": "detail", "meaning": "A small, specific piece of information in a text, such as a fact, a number or a name."},
+    {"word": "example", "meaning": "One case that shows what a bigger idea means."},
+    {"word": "infer", "meaning": "Work something out by putting details from the text together with what you already know."},
+    {"word": "evidence", "meaning": "The words in the text that prove your answer."},
+    {"word": "larvae", "meaning": "Young insects that have hatched from eggs but are not grown yet. One is a larva."},
+    {"word": "nectar", "meaning": "A sweet liquid inside flowers that bees collect and turn into honey."}
+  ],
+  "prerequisites": ["g4-r01-l01"],
+  "checks": [
+    {
+      "id": "g4-r02-l01-c1",
+      "prompt": "Ask: 'How does nectar turn into honey? Show me the sentences that tell you.'",
+      "lookFor": "The bees add substances from their bodies, spread it in the cells and fan their wings; the moving air dries out much of the water, so the thin nectar turns thick. Your child points to the sentences in From Flower to Honey.",
+      "ifNotYet": "Read From Flower to Honey aloud together and number each step in the margin. Ask 'What do the bees do first? Then what?' and have your child point to each step.",
+      "standards": ["RI.4.1"],
+      "milestone": "Explains what the text says directly and points to the exact sentences as evidence."
+    },
+    {
+      "id": "g4-r02-l01-c2",
+      "prompt": "Ask: 'Why do you think the workers push the drones out in the fall? The text doesn't say. Give me two details from different parts of the text.'",
+      "lookFor": "To save food for winter. Details: drones do not gather food; it happens when food runs short in the fall; all winter the bees eat the honey they stored. Your child joins details from two parts.",
+      "ifNotYet": "Ask 'What do drones do to help with food? What happens in winter?' Highlight one detail in each part, then ask 'Put those together. What do you think?'",
+      "standards": ["RI.4.1"],
+      "milestone": "Makes an inference and supports it with two details from different parts of a text."
+    },
+    {
+      "id": "g4-r02-l01-c3",
+      "prompt": "Ask your child to read the part Workers Do Everything Else aloud on their own.",
+      "lookFor": "Reads it with help on no more than two or three words, including larvae and entrance, and can tell you two jobs a worker does.",
+      "ifNotYet": "Read each sentence aloud first, then have your child read it back. Try the part alone again on another day.",
+      "standards": ["RI.4.10"],
+      "milestone": "Reads a grade 4 science paragraph aloud accurately and understands it."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-r02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Details, examples and inferences in information texts",
+        "instructions_parent": "Reread the text together, with your child reading From Flower to Honey on their own. Read each question aloud; your child answers out loud, pointing to the words in the text, then writes a short answer on the lines.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "How many queens does a hive have?", "answer": "box"},
+          {"type": "problem", "text": "Kofi's little brother says bees collect only one food from flowers. What two foods does the text name?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Name two jobs a worker bee does before she starts flying out for food.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Zainab watches a video of a bee wiggling on the honeycomb. Use the text: what is that bee telling the others?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why does a guard bee check the smell of every bee that comes in? Is your answer said directly or inferred?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Ingrid's grandfather keeps bees. On a cold January day he puts his ear near the hive and hears a low hum. Why are the bees shivering? Show the words.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Haruto says the bees in the warm middle of the winter ball are the lucky ones. Is Haruto right? What can you infer about why the bees take turns?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why do the workers push the drones out in the fall? Give two details from two parts.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The opening says the jobs in a hive fit together like the parts of a machine. Explain this with an example from the text.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write one inference of your own about honeybees, with a detail from the text and something you already know.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Inside a Honeybee Hive together before this game, and keep it nearby so your child can look back for evidence.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Some answers are right there in the words of a science text. Others you infer: you put details from the text together with what you already know.",
+        "show": {"text": "Details in the text + what I know = an inference"}
+      },
+      {
+        "type": "choose",
+        "say": "What does the text say directly about a young worker bee?",
+        "options": [
+          {"text": "She cleans the cells and feeds the larvae."},
+          {"text": "She flies out to gather nectar."},
+          {"text": "She lays more than a thousand eggs a day."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Look in the part Workers Do Everything Else.",
+          "Find the sentence that starts with A young worker. What two jobs does it name?"
+        ],
+        "praise": "Yes. You went back to the exact sentence."
+      },
+      {
+        "type": "sort",
+        "say": "Does the text say it directly, or is it an inference?",
+        "bins": [{"text": "Said directly"}, {"text": "Inference"}],
+        "items": [
+          {"text": "A queen can lay more than a thousand eggs in a day.", "bin": 0},
+          {"text": "Bees fan their wings to dry out the nectar.", "bin": 0},
+          {"text": "Guard bees can tell bees from their own hive by smell.", "bin": 1},
+          {"text": "Bees store honey so they have food in winter.", "bin": 1}
+        ],
+        "hints": [
+          "Look for each sentence in the text. If you find the same idea in the words, the text says it directly.",
+          "The text says guards check the smell of every bee. Does it say why? Does it say why bees store honey?"
+        ],
+        "praise": "Good sorting. You know the difference between what the text says and what you work out."
+      },
+      {
+        "type": "choose",
+        "say": "Why do the workers push the drones out in the fall? Which inference fits the details best?",
+        "options": [
+          {"text": "To save the stored food, because drones don't gather any."},
+          {"text": "Because drones are too big to fit in the hive."},
+          {"text": "Because the queen does not like drones."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Read what the text says drones do and don't do.",
+          "The drones go out when food runs short. What would the bees want to save?"
+        ],
+        "praise": "Right. You put two details together to make a strong inference."
+      },
+      {
+        "type": "choose",
+        "say": "Which detail best supports the inference that bees store honey to get through the winter?",
+        "options": [
+          {"text": "Pollen is a powder full of protein."},
+          {"text": "All winter long, they eat the honey they stored."},
+          {"text": "Each hive has just one queen."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Which detail is about winter?",
+          "Look in the part A Winter Without Flowers. What do the bees eat?"
+        ],
+        "praise": "Yes. That detail ties the honey to the winter."
+      },
+      {
+        "type": "order",
+        "say": "Put the steps from flower to honey in order, the way the text tells them.",
+        "items": [
+          {"text": "A worker sucks up nectar with her long tongue."},
+          {"text": "She carries it home in a special stomach."},
+          {"text": "The bees spread it in the cells and fan their wings."},
+          {"text": "The bees seal each full cell with wax."}
+        ],
+        "hints": [
+          "Where is the nectar at the very start?",
+          "The last step uses the word Finally. Which step is that?"
+        ],
+        "praise": "You followed the details in order, just as the text gives them."
+      },
+      {
+        "type": "choose",
+        "say": "The text says the jobs in a hive fit together like the parts of a machine. Which answer explains that with an example from the text?",
+        "options": [
+          {"text": "Bees are very busy insects."},
+          {"text": "Honey is sweet and sticky."},
+          {"text": "Young workers feed the larvae while older workers bring food home."}
+        ],
+        "answer": 2,
+        "hints": [
+          "An example shows two jobs that help each other.",
+          "Which answer names two different bees doing two different jobs?"
+        ],
+        "praise": "Yes. An example from the text makes your explanation clear."
+      },
+      {
+        "type": "done",
+        "say": "You found what the text says and what you can infer, with proof every time!",
+        "offscreen": "Ask your grown-up one question about bees that the text does not answer. Talk about where you could look to find out."
+      }
+    ]
+  }
+}

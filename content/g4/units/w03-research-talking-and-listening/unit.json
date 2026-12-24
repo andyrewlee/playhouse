@@ -1,0 +1,201 @@
+{
+  "id": "g4-w03",
+  "number": 42,
+  "title": "Research, talking and listening",
+  "theme": "A short research project that investigates a topic from several angles, with notes your child sorts into categories they choose and a full source list; writing about stories and articles with evidence from the text; finding a speaker's reasons and evidence; discussions with preparation, agreed rules, roles, follow-up questions and linked comments; paraphrasing talks and charts; and organized reports with helpful visuals and audio, given in formal English.",
+  "lessons": ["g4-w03-l01", "g4-w03-l02", "g4-w03-l03", "g4-w03-l04", "g4-w03-l05", "g4-w03-l06", "g4-w03-l07"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g4-w03-check-01",
+      "prompt": "Read aloud twice: 'Sea turtles spend almost their whole lives in the ocean, but they breathe air, so they swim to the surface to take breaths. They have flippers instead of feet. A sea turtle cannot pull its head into its shell. Green sea turtles eat seagrass and algae, and leatherback sea turtles eat jellyfish. A mother sea turtle crawls onto a beach at night, digs a hole in the sand and lays her eggs there. When the babies hatch, they crawl toward the ocean.' Say: 'Take brief notes, one fact per card. Then sort them into categories you name, and write a source line for what you heard.'",
+      "lookFor": "Five to seven cards of key words in your child's own words, sorted into named categories such as Body (breathe air, flippers, can't pull head in), Food (green: seagrass and algae; leatherback: jellyfish) and Babies or Nests (eggs in sand on a beach at night, hatchlings crawl to the ocean), and a source line such as 'Sea turtle paragraph, read aloud by Dad, today.'",
+      "ifNotYet": "Revisit g4-w03-l01 and g4-w03-l02. Play Note-taking relay and Category relay on most days this week. Then redo this standard's items on a new day.",
+      "standards": ["W.4.8"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-w03-l01", "g4-w03-l02"]
+    },
+    {
+      "id": "g4-w03-check-02",
+      "prompt": "Hold a 6 minute family discussion with the rules poster on the table. Give your child the role of discussion leader, and give no reminders about the rules or the role. Afterward ask: 'What did you do as leader? Which rule did we follow best?'",
+      "lookFor": "Your child follows the agreed rules (one speaker at a time, gains the floor politely, listens, stays on topic) and does the leader's job: opens with a question, invites each person, brings the talk back when it drifts and closes it; and can describe what they did.",
+      "ifNotYet": "Revisit g4-w03-l05. Use the role cards in a Dinner table book club twice this week. Then redo this standard's items on a new day.",
+      "standards": ["SL.4.1.b"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-w03-l05"]
+    },
+    {
+      "id": "g4-w03-check-03",
+      "prompt": "Show and read aloud: 'Mila stood at the edge of the stage, holding her violin so tightly that her knuckles turned white. Out in the dark, a hundred faces waited. She could hear a chair creak and a baby fussing in the back row. \"You've practiced this song every night for a month,\" she whispered to herself. She took one deep breath, walked to the center of the stage and lifted her bow.' Say: 'Write a paragraph that describes Mila in depth. Name what she is like or how she feels, give two specific details from the text and explain each one.'",
+      "lookFor": "A topic sentence such as 'Mila is nervous but determined'; two details from the text, at least one quoted exactly, such as 'her knuckles turned white,' 'she whispered to herself' or 'She took one deep breath, walked to the center of the stage'; an explanation after each that tells how it shows the trait or feeling; and a closing sentence.",
+      "ifNotYet": "Revisit g4-w03-l03. Play Detail detectives with a book you're reading this week. Then redo this standard's items on a new day.",
+      "standards": ["W.4.9.a"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-w03-l03"]
+    },
+    {
+      "id": "g4-w03-check-04",
+      "prompt": "Read aloud without showing the text: 'Our town's park opened a new walking path in May. The path is 2 miles long and loops all the way around the pond. Every month, the park counts how many people use it.' Then show this chart: May, 400 visitors. June, 650 visitors. July, 900 visitors. Say: 'Tell me in your own words what the talk and the chart say.'",
+      "lookFor": "A paraphrase in your child's own words that keeps the meaning: the park has a new 2 mile path around the pond, and more people used it each month, from 400 in May to 900 in July, more than twice as many.",
+      "ifNotYet": "Revisit g4-w03-l06. Play Paraphrase relay with a chart or map this week. Then redo this standard's items on a new day.",
+      "standards": ["SL.4.2"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-w03-l06"]
+    },
+    {
+      "id": "g4-w03-check-05",
+      "prompt": "Give this short speech aloud, without showing it: 'I think our family should walk to the farmers market on Saturdays instead of driving. First, it's close. The market is only 6 blocks away, and the last time we walked, it took us 15 minutes. Second, we would save money. We paid 5 dollars to park there last Saturday. Third, walking is just more fun.' Ask: 'What is my point? What reasons and evidence did I give? Which reason had the weakest support?'",
+      "lookFor": "The point (walk to the market instead of driving); the first reason with its evidence (6 blocks, 15 minutes); the second reason with its evidence (5 dollars for parking); and the third reason (more fun) named as weakest because it has only a feeling.",
+      "ifNotYet": "Revisit g4-w03-l04. Play Pick the point with a family member's speech this week. Then redo this standard's items on a new day.",
+      "standards": ["SL.4.3"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-w03-l04"]
+    },
+    {
+      "id": "g4-w03-check-06",
+      "prompt": "Over two or three days, say: 'Do a short research project on a new topic you choose. Split it into three aspects with a question for each, and find out about all three.' Sit beside your child for any online search.",
+      "lookFor": "Three different aspects of one topic, each with a How, Why or What question, information found for each aspect from more than one source, and at the end an explanation that shows new knowledge about all three aspects, not just one.",
+      "ifNotYet": "Revisit g4-w03-l01 and g4-w03-l02. Play Topic web race, then do a smaller project together with two aspects and two sources. Then redo this standard's items on a new day.",
+      "standards": ["W.4.7"],
+      "milestone": "Secure: 2 of 2 items for this standard done with only the help the standard expects. Developing: 1 of 2, or both with a lot of help. Not yet: 0 of 2.",
+      "lessons": ["g4-w03-l01", "g4-w03-l02"]
+    },
+    {
+      "id": "g4-w03-check-07",
+      "prompt": "Discuss the question 'What should we plant if we had a small garden?' for about 5 minutes. Once, say something a little unclear, such as 'We should just go for the easy stuff.' Give no reminders about talk moves.",
+      "lookFor": "A specific clarifying question, such as 'What do you mean by easy stuff?', at least one follow-up question that digs deeper ('How much sun would that need?'), and at least two comments that add something new and link to what you said ('Building on that...', 'I see it differently, because...').",
+      "ifNotYet": "Revisit g4-w03-l06. Play Talk move bingo at meals this week. Then redo this standard's items on a new day.",
+      "standards": ["SL.4.1.c"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-w03-l06"]
+    },
+    {
+      "id": "g4-w03-check-08",
+      "prompt": "Give your child this article to read: 'Every School Needs Water Bottle Stations, by Jada. Our school should put a water bottle filling station in every hallway. First, it would cut down on plastic. For one week, our class counted the plastic water bottles in the lunchroom trash, and we found 85. Second, students would drink more water. Our school nurse, Kim, says that many students who visit her with headaches have not had enough to drink. Third, the stations look really cool.' Say: 'Write a paragraph that explains how Jada uses reasons and evidence to support her point.'",
+      "lookFor": "A paragraph that names Jada's point; explains the evidence for her first reason (the class counted 85 bottles in one week) and her second reason (what the nurse says), with why each is strong (counted, and an expert said it); and names the third reason as weak because it has only a feeling.",
+      "ifNotYet": "Revisit g4-w03-l04. Fill in a reason and evidence chart together for a short opinion piece twice this week, then write from the chart. Then redo this standard's items on a new day.",
+      "standards": ["W.4.9.b"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-w03-l04"]
+    },
+    {
+      "id": "g4-w03-check-09",
+      "prompt": "Say: 'Give us a 2 minute report on the research topic from your project, using only your speaking cards.' Then say: 'Now tell us about a time you learned to do something new.'",
+      "lookFor": "A report with a hook and preview, sections in a sensible order with relevant facts and descriptive details, and a conclusion; a recount told in order with details; both clear, loud enough and at a pace you can follow, with pauses between parts.",
+      "ifNotYet": "Revisit g4-w03-l07. Play Family news report on most days this week. Then redo this standard's items on a new day.",
+      "standards": ["SL.4.4"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-w03-l07"]
+    },
+    {
+      "id": "g4-w03-check-10",
+      "prompt": "Say: 'Which of these call for formal English, and which are fine for informal talk? Giving a book talk to a class on a video call. Deciding which game to play with a friend. Presenting your science project to a judge. Telling your sister a joke.' Then say: 'Make this formal, as if you were presenting: So, yeah, my project is about, like, rockets and stuff.'",
+      "lookFor": "The book talk and the science project named as formal, the game choice and the joke as informal, with a reason (presenting ideas to an audience versus relaxed talk with people you know); and a formal sentence such as 'My project is about how rockets work.'",
+      "ifNotYet": "Revisit g4-w03-l07. Play Family news report with an informal commercial break this week. Then redo this standard's items on a new day.",
+      "standards": ["SL.4.6"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-w03-l07"]
+    },
+    {
+      "id": "g4-w03-check-11",
+      "prompt": "The day before, give your child a short story or article and say: 'We'll discuss this tomorrow. Get ready.' Don't say how. In the discussion, ask an open question about the text.",
+      "lookFor": "The text read ahead, at least two parts marked, a question and an idea with evidence ready, and the preparation used: your child points to a marked part, or brings in something from their own experience or other reading to explore the question.",
+      "ifNotYet": "Revisit g4-w03-l05. Play Ready, set, discuss twice this week with the prep card. Then redo this standard's items on a new day.",
+      "standards": ["SL.4.1.a"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-w03-l05"]
+    },
+    {
+      "id": "g4-w03-check-12",
+      "prompt": "Say: 'Plan a 1 minute talk about something you know well, such as a pet, a hobby or a place you love. Add one visual and one short audio recording that help your main idea. Then tell me how each one helps.' Hold the recording device yourself.",
+      "lookFor": "A visual and a recording that each connect to the main idea, not decoration, with a clear reason for each, such as 'The map shows where the trail goes' or 'The recording lets you hear how my cat chirps at birds'; and no private information in the recording.",
+      "ifNotYet": "Revisit g4-w03-l07. Play Show it or say it? this week. Then redo this standard's items on a new day.",
+      "standards": ["SL.4.5"],
+      "milestone": "Secure: 2 of 2 items for this standard done with only the help the standard expects. Developing: 1 of 2, or both with a lot of help. Not yet: 0 of 2.",
+      "lessons": ["g4-w03-l07"]
+    },
+    {
+      "id": "g4-w03-check-13",
+      "prompt": "Before a discussion, your child writes their first idea on a sticky note. Discuss for 5 minutes about 'Should kids have a say in how the family spends a Saturday?' and share a reason your child may not have thought of. Then say: 'Sum up the key ideas we talked about. What do you think now, and what in our discussion helped you think it?'",
+      "lookFor": "A review of two or three key ideas from the talk and an explanation linked to the discussion, such as 'At first I thought ___, but after you said ___, I think ___,' or 'I still think ___, and now I also know ___.'",
+      "ifNotYet": "Revisit g4-w03-l06. End each family discussion this week with 'What were our two biggest ideas? What do you think now?' Then redo this standard's items on a new day.",
+      "standards": ["SL.4.1.d"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-w03-l06"]
+    },
+    {
+      "id": "g4-w03-check-14",
+      "prompt": "Say: 'Research a topic you choose. Split it into aspects, gather notes from a book, a website we look at together and your own experience or someone you talk with, sort the notes into categories you name, and keep a source list. Then write a short report with a section for each category.'",
+      "lookFor": "Three or four aspects; brief notes in your child's own words from print, digital and experience sources, each with a source code; notes sorted into named categories; a source list with a title, who made it and where each source was found; and a short report with a heading and section for each category, ending with what they learned.",
+      "ifNotYet": "Revisit g4-w03-l01 and g4-w03-l02. Play Category relay and Source list scavenger hunt, then sort the notes together before writing. Then redo these standards' items on a new day.",
+      "standards": ["W.4.7", "W.4.8"],
+      "milestone": "Secure: 2 of 2 items for each standard done with only the help the standard expects. Developing: 1 of 2, or both with a lot of help. Not yet: 0 of 2.",
+      "lessons": ["g4-w03-l01", "g4-w03-l02"]
+    },
+    {
+      "id": "g4-w03-check-15",
+      "prompt": "Give your child a story or chapter book they have read recently. Say: 'Choose the setting or one important event. Write a paragraph that describes it in depth, with at least two specific details from the text.'",
+      "lookFor": "A paragraph that makes a point about the setting or event (not just a list), uses at least two details found in the book, with at least one exact quotation, and explains how the details make the setting feel or show why the event matters.",
+      "ifNotYet": "Revisit g4-w03-l03. Play Setting snapshot with a favorite book this week. Then redo this standard's items on a new day.",
+      "standards": ["W.4.9.a"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-w03-l03"]
+    },
+    {
+      "id": "g4-w03-check-16",
+      "prompt": "Give this speech aloud, without showing it: 'Hello, everyone. I think our classroom needs a reading corner with a rug and pillows. My first reason is that kids would read more. Last year, the class next door added a reading corner, and their teacher, Paul, says his class read 40 more books than the year before. My second reason is that we need a quiet place. Right now, there is nowhere to go when someone needs a calm moment. My third reason is that pillows are comfy. Please help us make a reading corner.' Ask your child to name the points and the evidence. Then hand over a printed copy and say: 'Write a paragraph that explains how the speaker supports the point.'",
+      "lookFor": "By ear: the point (a reading corner) and each reason with its support (40 more books, the teacher's words; nowhere to go for a calm moment; pillows are comfy). In writing: a paragraph that explains how each reason is supported, judges the first as strongest because it has a number and a teacher's statement, and the third as weakest because it is only a feeling.",
+      "ifNotYet": "Revisit g4-w03-l04. Play Evidence or feeling? and Pick the point this week. Then redo these standards' items on a new day.",
+      "standards": ["W.4.9.b", "SL.4.3"],
+      "milestone": "Secure: 2 of 2 items for each standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-w03-l04"]
+    },
+    {
+      "id": "g4-w03-check-17",
+      "prompt": "Invite a third person, such as a sibling or a grandparent on a video call. The day before, give everyone the same short text and say: 'We'll discuss this tomorrow.' Hand out role cards at the start and give no reminders.",
+      "lookFor": "Your child comes with the text read and marked and a prep card, uses a marked part or outside information in the talk, follows the agreed rules and carries out their role from start to finish.",
+      "ifNotYet": "Revisit g4-w03-l05. Hold two short Dinner table book clubs this week, preparing together, then try again. Then redo these standards' items on a new day.",
+      "standards": ["SL.4.1.a", "SL.4.1.b"],
+      "milestone": "Secure: 2 of 2 items for each standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-w03-l05"]
+    },
+    {
+      "id": "g4-w03-check-18",
+      "prompt": "Watch a short kids' nature or science video together, or read aloud a short news piece with a chart or map. Say: 'Paraphrase the main part, including something you saw.' Then discuss a question about it for 5 minutes, saying one thing a little unclear. At the end ask: 'What were our key ideas, and what do you think now?'",
+      "lookFor": "A paraphrase in your child's own words that keeps the meaning and includes something shown (a picture, a number, a place); during the talk, a clarifying or follow-up question and comments linked to what you said; at the end, a review of key ideas and an explanation of their thinking in light of the discussion.",
+      "ifNotYet": "Revisit g4-w03-l06. Play Paraphrase relay and Talk move bingo this week. Then redo these standards' items on a new day.",
+      "standards": ["SL.4.2", "SL.4.1.c", "SL.4.1.d"],
+      "milestone": "Secure: 2 of 2 items for each standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-w03-l06"]
+    },
+    {
+      "id": "g4-w03-check-19",
+      "prompt": "Say: 'Give your research presentation to our audience in formal English, with your visual and your recording.' Afterward, chat with your child about how it went, and notice whether they switch to informal talk.",
+      "lookFor": "An organized report spoken clearly at an understandable pace, a visual and a recording used at the right moments to develop main ideas, formal English throughout the presentation (complete sentences, no slang or fillers), a relaxed informal way of talking in the chat afterward, and no private information in the recording.",
+      "ifNotYet": "Revisit g4-w03-l07. Rehearse one card at a time, practice the formal swap list, and choose the visual by asking 'Which fact is easier to show than to say?' Then redo these standards' items on a new day.",
+      "standards": ["SL.4.4", "SL.4.5", "SL.4.6"],
+      "milestone": "Secure: 2 of 2 items for each standard done with only the help the standard expects. Developing: 1 of 2, or both with a lot of help. Not yet: 0 of 2.",
+      "lessons": ["g4-w03-l07"]
+    },
+    {
+      "id": "g4-w03-check-m1",
+      "prompt": "Hand over the sorted sea turtle notes from item 1. Say: 'Use only these notes to give a short report about sea turtles to the family. Start with a hook and name the topic, give the facts one category at a time, and end by summing up.'",
+      "lookFor": "A report that follows the categories in order, turns each note into a full spoken sentence, adds no facts that aren't on the cards, and is clear and steady. Watch for: does your child use the categories to organize the report, so each group of facts stays together?",
+      "ifNotYet": "Revisit g4-w03-l02 and g4-w03-l07. Lay the category mats in a row and give the report one mat at a time, then put the parts together. Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["W.4.8", "SL.4.4"],
+      "lessons": ["g4-w03-l02", "g4-w03-l07"]
+    },
+    {
+      "id": "g4-w03-check-m2",
+      "prompt": "Give this short speech aloud: 'I think our family should have a no-screens hour every evening. First, we would talk more. Last week we tried it on two nights and talked at dinner for about 30 minutes, but on the other nights we talked for about 10. Second, we would sleep better. Our doctor told us that screens right before bed can make it harder to fall asleep. Third, it would be fun.' Ask your child to name the reasons and evidence. Then discuss 'Should we try it?' for 5 minutes. At the end ask: 'What were our key ideas, and what do you think now?'",
+      "lookFor": "The reasons and evidence named (30 minutes versus 10 of talking; the doctor's advice; 'fun' with no evidence), and at the end a review of key ideas with an explanation that uses the speaker's evidence, such as 'I didn't want to at first, but the doctor's point about sleep makes me think we should try it on school nights.' Watch for: does your child weigh the speaker's evidence when explaining their own thinking?",
+      "ifNotYet": "Revisit g4-w03-l04 and g4-w03-l06. After each short speech or article this week, list the reasons and evidence first, then discuss and close with 'What do you think now, and which evidence mattered most?' Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["SL.4.3", "SL.4.1.d"],
+      "lessons": ["g4-w03-l04", "g4-w03-l06"]
+    }
+  ]
+}

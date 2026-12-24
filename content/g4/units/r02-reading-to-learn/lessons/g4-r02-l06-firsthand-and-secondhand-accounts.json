@@ -1,0 +1,187 @@
+{
+  "id": "g4-r02-l06",
+  "order": 6,
+  "title": "Firsthand and secondhand accounts",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.4.6", "RI.4.9"],
+  "objective": "Your child compares a firsthand account of a total solar eclipse, a journal by someone who saw it, with a secondhand account that explains eclipses. They describe how the two differ in focus and in the information they give, then combine information from both texts to explain the eclipse knowledgeably, in speaking and in a short piece of writing.",
+  "objectiveChild": "I can compare a firsthand and a secondhand account of the same topic, and put information from two texts together to explain it well.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The texts The Day the Sun Went Out and Total Solar Eclipses, printed in large type",
+    "Sticky notes in two colors",
+    "A flashlight",
+    "A large ball and a small ball",
+    "Index cards",
+    "A pencil",
+    "Two sheets of stiff paper",
+    "Aluminum foil",
+    "Tape",
+    "A pin"
+  ],
+  "vocabulary": [
+    {"word": "firsthand account", "meaning": "A telling by someone who was there and saw or did it, often using I and we."},
+    {"word": "secondhand account", "meaning": "A telling by someone who was not there, who learned about it from others and from study."},
+    {"word": "focus", "meaning": "What a text pays the most attention to."},
+    {"word": "eclipse", "meaning": "When one object in space blocks the light of another, as when the Moon blocks the Sun."},
+    {"word": "totality", "meaning": "The short time in a total solar eclipse when the Moon covers the whole Sun."},
+    {"word": "corona", "meaning": "The Sun's glowing outer layer, which can be seen as a white ring during totality."}
+  ],
+  "prerequisites": ["g4-r02-l05", "g4-r02-l02"],
+  "checks": [
+    {
+      "id": "g4-r02-l06-c1",
+      "prompt": "Ask: 'Which text is a firsthand account, and which is secondhand? How are they different in what they focus on and the information they give?'",
+      "lookFor": "Maya's journal is firsthand: she was there, uses I and we, and focuses on one eclipse and what she saw, heard and felt (crescents under the tree, crickets, goosebumps). Total Solar Eclipses is secondhand: it focuses on how all total eclipses work, with facts such as the 400 times, how long totality can last, how often eclipses happen and how to watch safely.",
+      "ifNotYet": "Ask 'Was the writer there? How can you tell?' Then sort details onto two colors of sticky notes: what one person noticed, and facts about all eclipses.",
+      "standards": ["RI.4.6"],
+      "milestone": "Tells firsthand from secondhand and describes the differences in focus and information."
+    },
+    {
+      "id": "g4-r02-l06-c2",
+      "prompt": "Ask: 'Explain to me what happened during Maya's eclipse and why, using information from both texts.'",
+      "lookFor": "For example: The Moon passed between Earth and the Sun and covered it. Maya's family drove into the narrow path of totality, because outside it you see only a partial eclipse. During about two and a half minutes of totality the sky got dark, it got cooler, the crickets chirped, and the white ring she saw was the corona. Your child joins details from both texts.",
+      "ifNotYet": "Make two columns, one per text. Ask one question at a time, such as 'Why did they drive two hours?', and find the part of the answer in each text.",
+      "standards": ["RI.4.9"],
+      "milestone": "Speaks knowledgeably about a topic by combining information from two texts."
+    },
+    {
+      "id": "g4-r02-l06-c3",
+      "prompt": "Ask: 'If you wanted to know what an eclipse feels like, which text would you read? If you wanted to know how often eclipses happen? Why?'",
+      "lookFor": "The firsthand journal for what it feels like, because Maya was there and tells her feelings and senses; the secondhand article for how often, because it gives facts about all eclipses.",
+      "ifNotYet": "Ask 'Does Maya's journal tell how often eclipses happen? Does the article tell how anyone felt?' Then ask the question again.",
+      "standards": ["RI.4.6"],
+      "milestone": "Explains what each kind of account is good for."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-r02-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Firsthand and secondhand accounts",
+        "instructions_parent": "Reread both texts together, with your child reading the article alone. Read each question aloud; your child answers out loud, pointing to the words in the text, then writes a short answer on the lines.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Which text is a firsthand account? How do you know?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Which text is a secondhand account? How do you know?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Hamid's grandmother asks what Maya noticed that a science book wouldn't say. Name two details only Maya's journal gives.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name two facts only Total Solar Eclipses gives.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Describe the focus of each text in one sentence.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Both texts say it got cooler. How does each text say it differently?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Sofia's favorite part of the journal is what Maya saw under the tree. What was it? Why do you think the article doesn't mention it?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Leilani says the Moon covers the Sun so exactly because they are the same size. Is Leilani right? Which text tells you?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why did everyone in the field cheer? Use both texts to explain why a total eclipse is so special.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Tariq's cousin has never seen an eclipse. Write four or five sentences explaining a total solar eclipse to the cousin, using information from both texts.", "answer": "lines", "lines": 5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read The Day the Sun Went Out and Total Solar Eclipses together before this game. Your child compares the firsthand and secondhand accounts and puts information from both together.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A firsthand account is told by someone who was there. A secondhand account is told by someone who learned about it. Each one gives different information.",
+        "show": {"text": "Firsthand: I was there. Secondhand: I learned about it."}
+      },
+      {
+        "type": "choose",
+        "say": "Which text is a firsthand account of a total solar eclipse?",
+        "options": [
+          {"text": "The Day the Sun Went Out, Maya's journal"},
+          {"text": "Total Solar Eclipses"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Which writer was there to see it?",
+          "Which text uses I and we and tells feelings?"
+        ],
+        "praise": "Yes. Maya was there, so her journal is firsthand."
+      },
+      {
+        "type": "sort",
+        "say": "Which text gives each piece of information?",
+        "bins": [{"text": "Maya's journal"}, {"text": "Total Solar Eclipses"}],
+        "items": [
+          {"text": "The crickets started chirping.", "bin": 0},
+          {"text": "I got goosebumps.", "bin": 0},
+          {"text": "The Sun is about 400 times wider than the Moon.", "bin": 1},
+          {"text": "Totality lasts no more than about seven and a half minutes.", "bin": 1}
+        ],
+        "hints": [
+          "Maya tells what she saw, heard and felt. The article tells facts about all eclipses.",
+          "Would Maya know a fact about every eclipse just by watching one?"
+        ],
+        "praise": "Good sorting. You kept track of which text said what."
+      },
+      {
+        "type": "choose",
+        "say": "How is the focus of Total Solar Eclipses different from Maya's journal?",
+        "options": [
+          {"text": "It tells how one girl felt in a field."},
+          {"text": "It describes a family car trip."},
+          {"text": "It explains how all total eclipses work, how often they happen and how to watch safely."}
+        ],
+        "answer": 2,
+        "hints": [
+          "A secondhand account usually covers more than one day or one place.",
+          "Which choice is about every eclipse, not just Maya's?"
+        ],
+        "praise": "Right. The article's focus is the facts, not one person's day."
+      },
+      {
+        "type": "choose",
+        "say": "Why did Maya's family drive two hours? Use both texts.",
+        "options": [
+          {"text": "Only people in a narrow path see a total eclipse, and at home they would see just part of it."},
+          {"text": "They wanted to have a picnic on a farm."},
+          {"text": "The Moon is closer to the Sun in the country."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Maya says at home the Moon would only cover part of the Sun.",
+          "What does the article say about where people can see a total eclipse?"
+        ],
+        "praise": "Yes. You put a detail from each text together to explain it."
+      },
+      {
+        "type": "choose",
+        "say": "Maya saw a glowing white ring around a black circle. What was the ring? Use the second text.",
+        "options": [
+          {"text": "A bright planet"},
+          {"text": "The corona, the Sun's outer layer"},
+          {"text": "A ring of clouds"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Maya only describes the ring. Which text names it?",
+          "Find the part of Total Solar Eclipses about what can be seen during totality."
+        ],
+        "praise": "Right. The firsthand account shows it, and the secondhand account names it."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence uses information from both texts?",
+        "options": [
+          {"text": "Maya put on her sweatshirt."},
+          {"text": "Maya saw about two and a half minutes of totality, and totality never lasts more than about seven and a half minutes."},
+          {"text": "The Sun is very far from Earth."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Look for a sentence with a detail from Maya and a fact from the article.",
+          "Which sentence has a number from each text?"
+        ],
+        "praise": "Yes. Combining texts makes you sound like an expert."
+      },
+      {
+        "type": "done",
+        "say": "You compared a firsthand and a secondhand account and put two texts together!",
+        "offscreen": "Tell your grown-up a firsthand account of something you saw this week. Then tell how a secondhand account of it might be different."
+      }
+    ]
+  }
+}

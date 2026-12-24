@@ -1,0 +1,402 @@
+/**
+ * How a math tool (models.ts) looks, and where it is touched. Pure: the app draws it as SVG and lays
+ * buttons over it, and the printables draw the same lines on paper.
+ */
+import type { Paint, Prim } from "@playhouse/art"
+import type { Model } from "./models"
+
+export interface ModelText {
+	readonly x: number
+	/** The middle of the words, up and down. */
+	readonly y: number
+	readonly size: number
+	readonly text: string
+}
+export interface ModelDrawing {
+	readonly w: number
+	readonly h: number
+	readonly prims: readonly Prim[]
+	readonly texts: readonly ModelText[]
+}
+
+const line = (x1: number, y1: number, x2: number, y2: number, sw = 2, stroke?: Paint): Prim => ({
+	t: "line",
+	x1,
+	y1,
+	x2,
+	y2,
+	sw,
+	...(stroke === undefined ? {} : { stroke }),
+})
+const path = (d: string, fill: Paint | "none", sw = 2): Prim => ({ t: "path", d, fill, sw }) as Prim
+const dot = (cx: number, cy: number, r: number, fill: Paint, sw = 2): Prim => ({
+	t: "circle",
+	cx,
+	cy,
+	r,
+	fill,
+	sw,
+})
+const n2 = (n: number) => Number(n.toFixed(2))
+const box = (x: number, y: number, w: number, h: number, fill: Paint, sw = 2): Prim =>
+	path(
+		`M${n2(x)} ${n2(y)} L${n2(x + w)} ${n2(y)} L${n2(x + w)} ${n2(y + h)} L${n2(x)} ${n2(y + h)} Z`,
+		fill,
+		sw,
+	)
+/** A point on a circle, `turn` of the way round from the top. */
+const around = (cx: number, cy: number, r: number, turn: number) => {
+	const a = turn * 2 * Math.PI - Math.PI / 2
+	return [n2(cx + r * Math.cos(a)), n2(cy + r * Math.sin(a))] as const
+}
+
+const BAR = { w: 200, h: 64, x: 6, y: 8 }
+const LINE = { w: 220, h: 60, x: 14, y: 24 }
+const GRID = { size: 120, pad: 12 }
+
+const barPart = (parts: number) => (BAR.w - BAR.x * 2) / parts
+const ticksOf = (m: Extract<Model, { kind: "number-line" }>) => (m.to - m.from) * (m.parts ?? 1)
+const onLine = (m: Extract<Model, { kind: "number-line" }>, value: number) =>
+	LINE.x + ((value - m.from) / (m.to - m.from)) * (LINE.w - LINE.x * 2)
+const plane = (m: Extract<Model, { kind: "coordinate-plane" }>) => {
+	const min = m.min ?? 0
+	const cell = (GRID.size - GRID.pad * 2) / (m.max - min)
+	return {
+		min,
+		cell,
+		at: (x: number, y: number) =>
+			[GRID.pad + (x - min) * cell, GRID.size - GRID.pad - (y - min) * cell] as const,
+	}
+}
+
+/** `spare`: how much of an array's empty grid to show, for a child to choose from. */
+export function modelArt(m: Model, spare?: { rows: number; columns: number }): ModelDrawing {
+	switch (m.kind) {
+		case "fraction": {
+			if (m.as === "circle") {
+				const prims = Array.from({ length: m.parts }, (_, i): Prim => {
+					const fill: Paint = i < m.shaded ? "blue" : "white"
+					if (m.parts === 1) return dot(50, 50, 44, fill, 2.5)
+					const [x1, y1] = around(50, 50, 44, i / m.parts)
+					const [x2, y2] = around(50, 50, 44, (i + 1) / m.parts)
+					return path(`M50 50 L${x1} ${y1} A44 44 0 0 1 ${x2} ${y2} Z`, fill, 2.5)
+				})
+				return { w: 100, h: 100, prims, texts: [] }
+			}
+			const w = barPart(m.parts)
+			return {
+				w: BAR.w,
+				h: BAR.h,
+				texts: [],
+				prims: Array.from({ length: m.parts }, (_, i) =>
+					box(BAR.x + i * w, BAR.y, w, BAR.h - BAR.y * 2, i < m.shaded ? "blue" : "white", 2.5),
+				),
+			}
+		}
+		case "number-line": {
+			const parts = m.parts ?? 1
+			const ticks = ticksOf(m)
+			const units = m.to - m.from
+			// as many numbers as there is room for, always the two ends
+			const room = Math.max(
+				1,
+				Math.floor(200 / (Math.max(`${m.from}`.length, `${m.to}`.length) * 8 + 6)),
+			)
+			const every =
+				[1, 2, 5, 10, 20, 50, 100, 200, 500, 1000].find((s) => units / s <= room) ?? units
+			const prims: Prim[] = [line(LINE.x - 9, LINE.y, LINE.w - LINE.x + 9, LINE.y, 2.5)]
+			const texts: ModelText[] = []
+			for (let i = 0; i <= ticks; i++) {
+				const whole = i % parts === 0
+				const value = m.from + i / parts
+				const x = onLine(m, value)
+				prims.push(
+					line(x, LINE.y - (whole ? 9 : 5), x, LINE.y + (whole ? 9 : 5), whole ? 2.5 : 1.5),
+				)
+				if (whole && ((value - m.from) % every === 0 || i === ticks))
+					if (i !== ticks || units % every === 0 || every < units)
+						texts.push({ x, y: LINE.y + 22, size: 12, text: String(value) })
+			}
+			prims.push(dot(onLine(m, m.point), LINE.y, 5.5, "red"))
+			return { w: LINE.w, h: LINE.h, prims, texts }
+		}
+		case "array": {
+			const rows = Math.max(m.rows, spare?.rows ?? 0)
+			const columns = Math.max(m.columns, spare?.columns ?? 0)
+			const cell = 100 / Math.max(rows, columns)
+			return {
+				w: columns * cell + 4,
+				h: rows * cell + 4,
+				texts: [],
+				prims: Array.from({ length: rows * columns }, (_, i) => {
+					const [r, c] = [Math.floor(i / columns), i % columns]
+					const on = r < m.rows && c < m.columns
+					return box(2 + c * cell, 2 + r * cell, cell, cell, on ? "yellow" : "white", on ? 2 : 0.8)
+				}),
+			}
+		}
+		case "coordinate-plane": {
+			const { min, cell, at } = plane(m)
+			const prims: Prim[] = []
+			const texts: ModelText[] = []
+			const every = m.max - min > 12 ? 5 : m.max - min > 8 ? 2 : 1
+			for (let v = min; v <= m.max; v++) {
+				const axis = v === 0
+				prims.push(
+					line(
+						at(v, min)[0],
+						at(v, min)[1],
+						at(v, m.max)[0],
+						at(v, m.max)[1],
+						axis ? 2.2 : 0.6,
+						axis ? "ink" : "gray",
+					),
+					line(
+						at(min, v)[0],
+						at(min, v)[1],
+						at(m.max, v)[0],
+						at(m.max, v)[1],
+						axis ? 2.2 : 0.6,
+						axis ? "ink" : "gray",
+					),
+				)
+				if (v % every !== 0) continue
+				const size = Math.min(7, cell * 0.8)
+				texts.push({ x: at(v, 0)[0], y: at(v, 0)[1] + 6, size, text: String(v) })
+				if (v !== 0) texts.push({ x: at(0, v)[0] - 6, y: at(0, v)[1], size, text: String(v) })
+			}
+			for (const p of m.points) prims.push(dot(...at(p.x, p.y), 3.6, "red", 1.5))
+			return { w: GRID.size, h: GRID.size, prims, texts }
+		}
+		case "clock": {
+			const prims: Prim[] = [dot(50, 50, 46, "white", 3)]
+			const texts: ModelText[] = []
+			for (let i = 0; i < 60; i++) {
+				const [x1, y1] = around(50, 50, 44, i / 60)
+				const [x2, y2] = around(50, 50, i % 5 ? 42 : 40, i / 60)
+				prims.push(line(x1, y1, x2, y2, i % 5 ? 0.6 : 1.4))
+			}
+			for (let i = 1; i <= 12; i++) {
+				const [x, y] = around(50, 50, 33.5, i / 12)
+				texts.push({ x, y, size: 9, text: String(i) })
+			}
+			const [hx, hy] = around(50, 50, 18, ((m.hour % 12) + m.minute / 60) / 12)
+			const [mx, my] = around(50, 50, 28, m.minute / 60)
+			prims.push(
+				line(50, 50, hx, hy, 4.5, "red"),
+				line(50, 50, mx, my, 2.6, "blue"),
+				dot(50, 50, 2.6, "ink", 0.5),
+			)
+			return { w: 100, h: 100, prims, texts }
+		}
+		case "base-ten": {
+			const prims: Prim[] = []
+			const u = 5
+			let x = 4
+			for (let i = 0; i < (m.hundreds ?? 0); i++) {
+				prims.push(box(x, 5, u * 10, u * 10, "green", 1.4))
+				for (let k = 1; k < 10; k++)
+					prims.push(
+						line(x + k * u, 5, x + k * u, 55, 0.5),
+						line(x, 5 + k * u, x + 50, 5 + k * u, 0.5),
+					)
+				x += u * 10 + 5
+			}
+			for (let i = 0; i < m.tens; i++) {
+				prims.push(box(x, 5, u, u * 10, "blue", 1.4))
+				for (let k = 1; k < 10; k++) prims.push(line(x, 5 + k * u, x + u, 5 + k * u, 0.5))
+				x += u + 3
+			}
+			if (m.tens > 0) x += 3
+			for (let i = 0; i < m.ones; i++)
+				prims.push(box(x + Math.floor(i / 5) * 8, 49 - (i % 5) * 9, u + 1, u + 1, "yellow", 1.4))
+			x += Math.ceil(m.ones / 5) * 8
+			return { w: Math.max(60, x + 4), h: 60, prims, texts: [] }
+		}
+		case "angle": {
+			const turn = m.degrees / 360
+			const arm = (t: number, r: number) => around(50, 50, r, 0.25 - t)
+			const [x, y] = arm(turn, 44)
+			const [ax, ay] = arm(0, 14)
+			const [bx, by] = arm(turn, 14)
+			return {
+				w: 100,
+				h: 100,
+				texts: [],
+				prims: [
+					m.degrees === 90
+						? path("M50 38 L62 38 L62 50", "none", 2)
+						: path(`M${ax} ${ay} A14 14 0 ${m.degrees > 180 ? 1 : 0} 0 ${bx} ${by}`, "none", 2),
+					line(50, 50, 94, 50, 3.5),
+					line(50, 50, x, y, 3.5),
+					dot(50, 50, 3, "ink", 1),
+				],
+			}
+		}
+	}
+}
+
+/** A place on the drawing that sets the tool, as a share of its width and height. */
+export interface ModelSpot {
+	readonly label: string
+	readonly x: number
+	readonly y: number
+	readonly w: number
+	readonly h: number
+	readonly on: boolean
+	readonly next: Model
+}
+
+/** How big an array a child can build. */
+export const ARRAY_ROOM = { rows: 10, columns: 10 } as const
+
+/** Where the tool can be touched, and what each touch makes it. */
+export function modelSpots(m: Model): ModelSpot[] {
+	switch (m.kind) {
+		case "fraction": {
+			// touching the last shaded part takes it back
+			const upTo = (i: number): Model => ({ ...m, shaded: i + 1 === m.shaded ? i : i + 1 })
+			if (m.as === "circle") {
+				// a square in the middle of each slice, as big as fits beside the next slice's
+				const from = m.parts === 1 ? 0 : 28
+				const size =
+					m.parts === 1 ? 60 : Math.min(30, 2 * from * Math.sin(Math.PI / m.parts) * 0.95)
+				return Array.from({ length: m.parts }, (_, i) => {
+					const [x, y] = around(50, 50, from, (i + 0.5) / m.parts)
+					return {
+						label: `part ${i + 1}`,
+						x: (x - size / 2) / 100,
+						y: (y - size / 2) / 100,
+						w: size / 100,
+						h: size / 100,
+						on: i < m.shaded,
+						next: upTo(i),
+					}
+				})
+			}
+			const w = barPart(m.parts)
+			return Array.from({ length: m.parts }, (_, i) => ({
+				label: `part ${i + 1}`,
+				x: (BAR.x + i * w) / BAR.w,
+				y: BAR.y / BAR.h,
+				w: w / BAR.w,
+				h: 1 - (BAR.y * 2) / BAR.h,
+				on: i < m.shaded,
+				next: upTo(i),
+			}))
+		}
+		case "number-line": {
+			const ticks = ticksOf(m)
+			const w = (LINE.w - LINE.x * 2) / ticks / LINE.w
+			return Array.from({ length: ticks + 1 }, (_, i) => {
+				const point = m.from + i / (m.parts ?? 1)
+				return {
+					label: `tick ${i + 1}`,
+					x: onLine(m, point) / LINE.w - w / 2,
+					y: 0,
+					w,
+					h: 0.8,
+					on: Math.abs(point - m.point) < 1e-3,
+					next: { ...m, point },
+				}
+			})
+		}
+		case "array":
+			return Array.from({ length: ARRAY_ROOM.rows * ARRAY_ROOM.columns }, (_, i) => {
+				const [r, c] = [Math.floor(i / ARRAY_ROOM.columns), i % ARRAY_ROOM.columns]
+				return {
+					label: `${r + 1} by ${c + 1}`,
+					x: (2 + c * 10) / 104,
+					y: (2 + r * 10) / 104,
+					w: 10 / 104,
+					h: 10 / 104,
+					on: r < m.rows && c < m.columns,
+					next: { ...m, rows: r + 1, columns: c + 1 },
+				}
+			})
+		case "coordinate-plane": {
+			const { min, cell, at } = plane(m)
+			const n = m.max - min + 1
+			return Array.from({ length: n * n }, (_, i) => {
+				const [x, y] = [min + (i % n), m.max - Math.floor(i / n)]
+				const [px, py] = at(x, y)
+				const had = m.points.some((p) => p.x === x && p.y === y)
+				return {
+					label: `(${x}, ${y})`,
+					x: (px - cell / 2) / GRID.size,
+					y: (py - cell / 2) / GRID.size,
+					w: cell / GRID.size,
+					h: cell / GRID.size,
+					on: had,
+					next: {
+						...m,
+						points: had ? m.points.filter((p) => p.x !== x || p.y !== y) : [...m.points, { x, y }],
+					},
+				}
+			})
+		}
+		default:
+			return []
+	}
+}
+
+export interface ModelStep {
+	readonly label: string
+	readonly text: string
+	/** Null when it can go no further. */
+	readonly next: Model | null
+}
+
+const step = (label: string, text: string, next: Model, ok: boolean): ModelStep => ({
+	label,
+	text,
+	next: ok ? next : null,
+})
+
+/** Buttons that move the tool a step at a time: for what is too small to touch, and for a keyboard. */
+export function modelSteps(m: Model): ModelStep[] {
+	switch (m.kind) {
+		case "fraction":
+			return [
+				step("Shade one less", "−", { ...m, shaded: m.shaded - 1 }, m.shaded > 0),
+				step("Shade one more", "+", { ...m, shaded: m.shaded + 1 }, m.shaded < m.parts),
+			]
+		case "number-line": {
+			const parts = m.parts ?? 1
+			const tick = Math.round((m.point - m.from) * parts)
+			const to = (t: number) => ({ ...m, point: m.from + t / parts })
+			return [
+				step("Move left", "←", to(tick - 1), tick > 0),
+				step("Move right", "→", to(tick + 1), tick < ticksOf(m)),
+			]
+		}
+		case "clock": {
+			const at = (minutes: number): Model => {
+				const all = ((((m.hour % 12) * 60 + m.minute + minutes) % 720) + 720) % 720
+				return { ...m, hour: Math.floor(all / 60) || 12, minute: all % 60 }
+			}
+			return [
+				step("One hour back", "−1 hour", at(-60), true),
+				step("One hour on", "+1 hour", at(60), true),
+				step("Five minutes on", "+5 min", at(5), true),
+				step("One minute on", "+1 min", at(1), true),
+			]
+		}
+		case "base-ten": {
+			const both = (name: "hundreds" | "tens" | "ones", one: string, most: number) => {
+				const had = m[name] ?? 0
+				return [
+					step(`Take away a ${one}`, `− ${one}`, { ...m, [name]: had - 1 }, had > 0),
+					step(`Add a ${one}`, `+ ${one}`, { ...m, [name]: had + 1 }, had < most),
+				]
+			}
+			return [
+				...(m.hundreds === undefined ? [] : both("hundreds", "hundred", 9)),
+				...both("tens", "ten", 19),
+				...both("ones", "one", 19),
+			]
+		}
+		default:
+			return []
+	}
+}

@@ -1,0 +1,160 @@
+{
+  "id": "g1-w02-l04",
+  "order": 4,
+  "title": "Describing clearly with details and pictures",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["SL.1.4", "SL.1.5", "SL.1.6"],
+  "objective": "Your child describes people, places, things and events out loud with details that fit, and says how they feel, clearly. Your child speaks in complete sentences when telling or presenting, and adds a drawing when it helps a listener understand.",
+  "objectiveChild": "I can describe things with good details in complete sentences, and add a drawing to help.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "An orange",
+    "A ball about the size of an orange",
+    "A lemon",
+    "A yellow sock",
+    "A pillowcase or bag",
+    "5 or 6 small household things, such as a mitten, a whisk and a toothbrush",
+    "4 index cards",
+    "Paper",
+    "Crayons",
+    "A pencil",
+    "A book with simple pictures"
+  ],
+  "vocabulary": [
+    {"word": "describe", "meaning": "Tell what something is like so someone else can picture it."},
+    {"word": "detail", "meaning": "A small piece of information, like a color, a size, a sound or a feeling."},
+    {"word": "complete sentence", "meaning": "A group of words that tells who or what, and what they do or are, like 'The dog is fluffy.'"},
+    {"word": "clear", "meaning": "Easy to understand."}
+  ],
+  "prerequisites": ["g1-w02-l03"],
+  "checks": [
+    {
+      "id": "g1-w02-l04-c1",
+      "prompt": "Say: 'Tell me about your favorite place. Help me picture it, and tell me how you feel there.'",
+      "lookFor": "At least three details that fit the place, such as what you see, hear or do there, and a feeling with a reason, such as 'I feel happy there because...'.",
+      "ifNotYet": "Use the detail cards (looks, sounds, feels, my feeling) and let your child pick a card for each detail.",
+      "standards": ["SL.1.4", "SL.1.6"],
+      "milestone": "Describes a place with three fitting details and a feeling, in complete sentences."
+    },
+    {
+      "id": "g1-w02-l04-c2",
+      "prompt": "Say: 'Tell me how your bedroom looks, as if I had never seen it. Then make a quick drawing that helps me understand.'",
+      "lookFor": "A drawing that shows where things are, with a label or two, and your child points to it while describing.",
+      "ifNotYet": "Draw together: your child tells where one thing goes and you draw it, then your child adds the next thing.",
+      "standards": ["SL.1.5"],
+      "milestone": "Adds a drawing that makes a description clearer."
+    },
+    {
+      "id": "g1-w02-l04-c3",
+      "prompt": "Ask: 'What did you do this morning?' and listen for complete sentences.",
+      "lookFor": "Complete sentences, such as 'I ate cereal. Then I fed the cat.', instead of single words such as 'cereal, cat'.",
+      "ifNotYet": "Echo a one-word answer as a full sentence and ask your child to say it the same way: 'Oh, I ate cereal. Can you say it like that?'",
+      "standards": ["SL.1.6"],
+      "milestone": "Tells about an event in complete sentences."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-w02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Describing clearly with details and pictures",
+        "instructions_parent": "Your child answers out loud, and you tick Done. Listen for details that fit and for complete sentences. For 7 they draw the map in the box, then explain it again.",
+        "items": [
+          {"type": "oral", "text": "Yuki says \"red apple\". Say it as a complete sentence."},
+          {"type": "oral", "text": "Amara says \"dog barking\". Make it a sentence."},
+          {"type": "choice", "text": "Which detail fits Omar's story about a snowy day?", "choices": ["(a) \"The snow crunched under my boots.\"", "(b) \"My shirt has a pocket.\""]},
+          {"type": "oral", "text": "Describe your shoes in two complete sentences."},
+          {"type": "oral", "text": "Describe a person in our family in three complete sentences: how they look, what they like to do and how you feel with them."},
+          {"type": "oral", "text": "Tell me about something that happened this week. Say who, where, what happened and how you felt."},
+          {"type": "problem", "text": "Explain how to get from your bed to the kitchen. Then draw a simple map and explain it again. Which way was clearer?", "answer": "space", "space": 1.8},
+          {"type": "oral", "text": "Pick one thing you made, such as a drawing or a block tower. Present it to the family in four complete sentences, and show it while you talk."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "parentIntro": "A short game about good details, complete sentences and when a drawing helps. The real practice is describing things out loud with you.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "When you describe something, give details and speak in complete sentences, so your listener can picture it.",
+        "show": {"text": "The dog is big and fluffy."}
+      },
+      {
+        "type": "choose",
+        "say": "Which one is a complete sentence?",
+        "options": [{"text": "big and red"}, {"text": "The ball is big and red."}, {"text": "the ball"}],
+        "answer": 1,
+        "hints": [
+          "A complete sentence tells what something is, and what it is like or does.",
+          "Which one tells what the ball is like, all in one sentence?"
+        ],
+        "praise": "Yes. It tells what and what it is like."
+      },
+      {
+        "type": "choose",
+        "say": "Zoe is describing the beach. Which detail helps you picture the beach?",
+        "options": [{"text": "My cousin has a cat."}, {"text": "I ate toast today."}, {"text": "The sand was hot and the waves were loud."}],
+        "answer": 2,
+        "hints": [
+          "Which detail is about the beach?",
+          "Look for what Zoe saw, heard or felt at the beach."
+        ],
+        "praise": "Right. Hot sand and loud waves help us picture the beach."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence tells a feeling clearly?",
+        "options": [{"text": "I felt proud when I finished my tower."}, {"text": "Tower."}, {"text": "It is a tower and."}],
+        "answer": 0,
+        "hints": [
+          "Which one names a feeling?",
+          "Which one is a whole sentence that says how you felt?"
+        ],
+        "praise": "Yes. It names the feeling and tells why."
+      },
+      {
+        "type": "sort",
+        "say": "Sort them. Complete sentence, or not a sentence?",
+        "bins": [{"text": "Complete sentence"}, {"text": "Not a sentence"}],
+        "items": [
+          {"text": "My kite is green.", "bin": 0},
+          {"text": "green kite up", "bin": 1},
+          {"text": "We played at the park.", "bin": 0},
+          {"text": "the park and", "bin": 1}
+        ],
+        "hints": [
+          "A complete sentence makes sense all by itself.",
+          "Does it tell who or what, and what they do or are?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Max wants to tell Grandma how to find his fort in the yard. What would make it clearer?",
+        "options": [{"text": "Say it very fast."}, {"text": "Draw a map of the yard."}, {"text": "Whisper it."}],
+        "answer": 1,
+        "hints": [
+          "Grandma needs to know where things are.",
+          "What shows where things are, so you can see it?"
+        ],
+        "praise": "Yes. A drawing or map makes where things are clear."
+      },
+      {
+        "type": "say-aloud",
+        "say": "Describe your favorite toy to your grown-up in two complete sentences.",
+        "hints": [
+          "What does it look like?",
+          "Try: 'My toy is... It can...'"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You described things clearly!",
+        "offscreen": "Describe something from your day to a family member and draw a picture to go with it."
+      }
+    ]
+  }
+}

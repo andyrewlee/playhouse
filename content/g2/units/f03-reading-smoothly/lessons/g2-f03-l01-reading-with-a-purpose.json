@@ -1,0 +1,123 @@
+{
+  "id": "g2-f03-l01",
+  "order": 1,
+  "title": "Reading with a purpose",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.2.4.a"],
+  "objective": "Your child learns to read a longer text with a purpose: look at the title and headings, ask a question before reading, and read to answer it. After reading, your child tells the answer in their own words, points to the sentences that prove it, and says \"It doesn't say\" when the text has no answer.",
+  "objectiveChild": "I can ask a question before I read, then read to find the answer and tell it in my own words.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The reading passage in this lesson, copied out in big print",
+    "A board game box or toy box with words on the back",
+    "Sticky notes",
+    "A pencil",
+    "A sheet of paper to cover parts of the page",
+    "Crayons",
+    "A cereal box",
+    "A recipe card",
+    "A kids' magazine or nonfiction picture book",
+    "A storybook"
+  ],
+  "vocabulary": [
+    {"word": "purpose", "meaning": "The reason you do something. Your reading purpose is what you want to find out or enjoy."},
+    {"word": "heading", "meaning": "A short title over one part of a text. It tells what that part is about."},
+    {"word": "preview", "meaning": "To look over a text before you read it: the title, the headings and the pictures."}
+  ],
+  "prerequisites": ["g2-f02-l06"],
+  "checks": [
+    {
+      "id": "g2-f03-l01-c1",
+      "prompt": "Before your child reads Busy Bees on day 2, say: 'Look at the title and headings. What do you want to find out?' Write the question on a sticky note. After reading, ask the question back.",
+      "lookFor": "Asks a real question that fits a heading (such as 'How do bees make honey?'), then answers it in their own words and points to the part that told.",
+      "ifNotYet": "Ask the question together the first few times: read one heading aloud and say, 'This part is about the bee dance. What could we wonder about it?' Then your child reads just that part to answer.",
+      "standards": ["RF.2.4.a"],
+      "milestone": "Secure: sets a question and answers it from the text without help."
+    },
+    {
+      "id": "g2-f03-l01-c2",
+      "prompt": "Write: 'A snail carries its shell on its back. When a snail is scared or too dry, it pulls its soft body inside the shell.' Say: 'Read to find out what a snail does when it is scared.' Then cover the sentences and ask.",
+      "lookFor": "Reads both sentences and answers in their own words: it hides inside its shell.",
+      "ifNotYet": "Give the question again before a second reading and have your child put a finger on the sentence that answers it before covering it.",
+      "standards": ["RF.2.4.a"],
+      "milestone": "Secure: the right answer, in their own words, after one reading."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-f03-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Reading with a purpose",
+        "instructions_parent": "First your child rereads Busy Bees, printed here. For 1 to 5, read the question aloud, then your child reads the short text and writes the answer in their own words. For 6 and 7 they look back in Busy Bees. Have a cereal box and a storybook ready for 8.",
+        "items": [
+          {"type": "passage", "part": "Busy Bees"},
+          {"type": "problem", "text": "**Question:** What color is Keiko's cat?\nKeiko has a gray cat named Mochi. It sleeps on a red rug by the door.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "**Question:** Where does the duck swim?\nA duck lives by the lake. Each day it swims to the reeds to eat.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "**Question:** How many legs does a spider have?\nA spider is not an insect. It has eight legs, and it spins a web to catch food.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "**Question:** What does Tomás need to make the paper hat?\nTo make a paper hat, Tomás needs a big sheet of newspaper and some tape. First he folds the paper in half.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "**Question:** Why did Amara stay inside?\nAmara wanted to ride her bike, but the rain came down hard. So she stayed inside and built a blanket fort.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "**Question:** What do bees eat in winter? Use Busy Bees.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "**Question:** How big is a queen bee? Use Busy Bees.", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Pick up a cereal box and a storybook. Say one question you would ask before reading each one."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Good readers know why they are reading. Look at the title and the headings, ask a question, then read to find the answer.", "show": {"text": "Read to find out: How do bees make honey?"}},
+      {
+        "type": "choose",
+        "say": "You want to find out how bees make honey. Which part of Busy Bees should you read first?",
+        "options": [{"text": "Making Honey"}, {"text": "A Home Called a Hive"}, {"text": "The Bee Dance"}],
+        "answer": 0,
+        "hints": ["Say your question out loud. What is the most important word in it?", "Read each heading. Which heading has a word from your question?"]
+      },
+      {
+        "type": "choose",
+        "say": "Read: Worker bees drink a sweet juice called nectar. Back at the hive, they turn the nectar into honey. What do bees make honey from?",
+        "options": [{"text": "pollen"}, {"text": "wax"}, {"text": "nectar"}],
+        "answer": 2,
+        "hints": ["Find the word honey. What do the bees turn into honey?", "Look at the first sentence. What sweet juice do the bees drink?"]
+      },
+      {
+        "type": "choose",
+        "say": "You want to know what the queen bee does. Which sentence answers your question?",
+        "options": [{"text": "A bee has four wings."}, {"text": "The queen bee lays all the eggs."}, {"text": "Honey is food for the winter."}],
+        "answer": 1,
+        "hints": ["Your question is about the queen. Which sentence talks about the queen?", "Does that sentence tell what the queen does, her job?"]
+      },
+      {
+        "type": "choose",
+        "say": "Leo wants to learn how to play a new board game. What should Leo read?",
+        "options": [{"text": "the rules inside the game box"}, {"text": "a poem about the sea"}, {"text": "a story about a bear"}],
+        "answer": 0,
+        "hints": ["What does Leo want to find out?", "Which one tells how to play a game?"]
+      },
+      {
+        "type": "sort",
+        "say": "Our question is: How do bees tell other bees where the flowers are? Does each sentence answer it?",
+        "bins": [{"text": "Answers it"}, {"text": "Does not answer it"}],
+        "items": [
+          {"text": "The bee does a dance in the hive.", "bin": 0},
+          {"text": "Each wax cell has six sides.", "bin": 1},
+          {"text": "The dance shows which way to fly.", "bin": 0},
+          {"text": "A honeybee has six legs.", "bin": 1}
+        ],
+        "hints": ["Read the question again. Is the sentence about finding flowers?", "Does the sentence tell how one bee shows the others the way?"]
+      },
+      {
+        "type": "choose",
+        "say": "You read all of Busy Bees, and it never tells whether bees sleep. What is the best answer?",
+        "options": [{"text": "Bees never sleep."}, {"text": "The text doesn't say."}, {"text": "Bees sleep all day."}],
+        "answer": 1,
+        "hints": ["Can you find a sentence about sleep in Busy Bees?", "If the words aren't there, can you know from this text?"]
+      },
+      {"type": "say-aloud", "say": "Tell your grown-up in your own words: how do bees make honey? Then point to the part of the text that told you.", "hints": ["What do the bees drink from the flowers?", "What do they do with it back at the hive, and where do they keep it?"]},
+      {"type": "done", "say": "You read with a purpose and found the answers! Now let's read away from the screen.", "offscreen": "Pick something to read at home, like a cereal box or a game's rules. Ask one question first, then read to find the answer."}
+    ]
+  }
+}

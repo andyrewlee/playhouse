@@ -1,0 +1,184 @@
+{
+  "id": "g5-m10-l01",
+  "order": 1,
+  "title": "Axes, origin and coordinates",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.G.A.1", "MP6"],
+  "objective": "Your child builds a coordinate system from two perpendicular number lines, the axes, that meet at 0, the origin. They learn that in an ordered pair the first number, the x-coordinate, tells how far to travel from the origin along the x-axis, and the second number, the y-coordinate, tells how far to travel in the direction of the y-axis. They use this to plot points and to name the coordinates of a point they see.",
+  "objectiveChild": "I can make a coordinate plane and use an ordered pair to find a point, like (5, 2).",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "An egg carton",
+    "A raisin, bean or button",
+    "Masking tape",
+    "Sticky notes",
+    "An index card with square corners",
+    "A small toy",
+    "Two socks",
+    "Graph paper",
+    "A ruler",
+    "Colored pencils",
+    "A pencil",
+    "Two dice",
+    "Small tokens such as coins or raisins",
+    "A book to stand up as a screen"
+  ],
+  "vocabulary": [
+    {
+      "word": "coordinate plane",
+      "meaning": "A flat surface with two number lines, one going across and one going up, used to find exact spots."
+    },
+    {
+      "word": "axis",
+      "meaning": "One of the two number lines on a coordinate plane. More than one axis are called axes."
+    },
+    {"word": "x-axis", "meaning": "The number line that goes across, left to right."},
+    {"word": "y-axis", "meaning": "The number line that goes up, from bottom to top."},
+    {
+      "word": "origin",
+      "meaning": "The point where the two axes meet. Both numbers there are 0, so it is (0, 0)."
+    },
+    {
+      "word": "coordinates",
+      "meaning": "The two numbers in an ordered pair that say exactly where a point is. The first is the x-coordinate, the second is the y-coordinate."
+    },
+    {"word": "perpendicular", "meaning": "Meeting to make a square corner, a right angle."}
+  ],
+  "prerequisites": ["g5-m01-l06"],
+  "checks": [
+    {
+      "id": "g5-m10-l01-c1",
+      "prompt": "Hand your child graph paper and a ruler. Say: 'Make a coordinate plane. Draw the axes, label the origin, the x-axis and the y-axis, and number each axis from 0 to 10.'",
+      "lookFor": "Two perpendicular lines meeting at 0 (checked with a square corner), numbers written on the grid lines with equal spacing, the x-axis going across, the y-axis going up and the origin labeled (0, 0).",
+      "ifNotYet": "Trace along two dark grid lines that meet at a corner of the paper, check the corner with the index card, and number the lines together, one number per grid line. Make one plane a day for a week, then ask again.",
+      "standards": ["5.G.A.1"],
+      "milestone": "All checks right on one day, with each point reached from the origin along the x-axis first."
+    },
+    {
+      "id": "g5-m10-l01-c2",
+      "prompt": "Say: 'Plot A at (3, 7) and B at (7, 3). Tell me how you traveled from the origin to each point. Are A and B the same point?'",
+      "lookFor": "A: 3 units along the x-axis, then 7 units in the direction of the y-axis. B: 7 along, then 3 up. They are different points, because the first number always goes with the x-axis.",
+      "ifNotYet": "Put a sticky note on the x-axis that says 'first number' and one on the y-axis that says 'second number'. Walk each point with a finger from the origin. Plot two points a day for a week, then ask again.",
+      "standards": ["5.G.A.1"],
+      "milestone": "All checks right on one day, with each point reached from the origin along the x-axis first."
+    },
+    {
+      "id": "g5-m10-l01-c3",
+      "prompt": "Put a dot at the point 6 units along the x-axis and 2 units up. Say: 'What are the coordinates of this point? Which number is the x-coordinate?'",
+      "lookFor": "(6, 2), with 6 as the x-coordinate because it tells how far along the x-axis the point is.",
+      "ifNotYet": "Drop a pencil straight down from the dot to the x-axis and read the number, then slide it straight across to the y-axis and read that number. Write them in that order. Name two points a day for a week, then ask again.",
+      "standards": ["5.G.A.1"],
+      "milestone": "All checks right on one day, with each point reached from the origin along the x-axis first."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m10-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Axes, origin and coordinates",
+        "instructions_parent": "Your child does all the labeling and plotting on the coordinate plane at the top, then answers the questions on the lines and in the boxes.",
+        "items": [
+          {"type": "info", "title": "Your coordinate plane", "visual": {"kind": "coordinate", "size": 10, "points": []}},
+          {"type": "oral", "text": "Label the x-axis, the y-axis and the origin on your plane."},
+          {"type": "oral", "text": "A ladybug lands at D (2, 3). Plot D."},
+          {"type": "oral", "text": "Plot E at (8, 5)."},
+          {"type": "problem", "text": "Plot F at (5, 8). Is F the same point as E?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What are the coordinates of the origin?", "answer": "box"},
+          {"type": "problem", "text": "In a video game, Kenji's character stands 7 units along the x-axis and 1 unit in the direction of the y-axis. Write the character's ordered pair.", "answer": "box"},
+          {"type": "problem", "text": "Plot G at (0, 6). Where on the plane did it land?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "On a sticker chart, Wiremu puts a star 4 units right of the origin and 10 units up. Write its coordinates and say which number is the x-coordinate.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Farida plotted (9, 2) by going up 9 and right 2. Which point did Farida really plot? Where should the dot be?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Two number lines that meet at 0 at a right angle make a coordinate plane. They meet at the origin. In an ordered pair, the first number tells how far to go along the x-axis and the second how far to go in the direction of the y-axis.",
+        "show": [{"text": "x-axis: across"}, {"text": "y-axis: up"}, {"text": "origin (0, 0)"}]
+      },
+      {
+        "type": "choose",
+        "say": "The x-axis and the y-axis meet at the origin. What are the coordinates of the origin?",
+        "options": [{"text": "(0, 0)"}, {"text": "(1, 1)"}, {"text": "(0, 1)"}],
+        "answer": 0,
+        "hints": [
+          "Both numbers in an ordered pair tell a distance from the origin. If you start at the origin, how far have you moved?",
+          "You haven't moved along the x-axis or in the direction of the y-axis. What number means no distance?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Point A is 5 units from the origin along the x-axis, then 2 units in the direction of the y-axis. Which ordered pair names point A?",
+        "options": [{"text": "(2, 5)"}, {"text": "(5, 2)"}, {"text": "(5, 0)"}],
+        "answer": 1,
+        "hints": [
+          "Which number in an ordered pair goes with the x-axis: the first or the second?",
+          "Write the distance along the x-axis first, then the distance in the direction of the y-axis."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You want to plot the point (4, 9). Starting at the origin, what do you do first?",
+        "options": [
+          {"text": "Go 9 units along the x-axis"},
+          {"text": "Go 4 units up the y-axis"},
+          {"text": "Go 4 units along the x-axis"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which number in (4, 9) is the x-coordinate?",
+          "The x-coordinate tells how far to travel along the x-axis. Which number comes first in the pair?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What makes the two axes of a coordinate plane?",
+        "options": [
+          {"text": "Two perpendicular number lines that meet at 0"},
+          {"text": "Two parallel number lines"},
+          {"text": "Two number lines that meet at 5"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Do the axes ever cross? What kind of corner do they make where they meet?",
+          "The origin is where the axes meet. What are its coordinates?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy plotted a point by going up 3 units and then right 8 units. Which ordered pair names the point Teddy really plotted?",
+        "options": [{"text": "(3, 8)"}, {"text": "(8, 3)"}, {"text": "(11, 0)"}],
+        "answer": 1,
+        "hints": [
+          "Teddy went right 8 units. Which coordinate tells how far right a point is?",
+          "The x-coordinate tells how far right and comes first. The y-coordinate tells how far up and comes second."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps for plotting the point (6, 1) in order.",
+        "items": [
+          {"text": "Start at the origin"},
+          {"text": "Travel 6 units along the x-axis"},
+          {"text": "Travel 1 unit in the direction of the y-axis"},
+          {"text": "Make a dot and label it"}
+        ],
+        "hints": [
+          "Where does every trip on a coordinate plane begin?",
+          "Which axis does the first number go with? Do that before the second number."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You built a coordinate plane and found points with ordered pairs.",
+        "offscreen": "Draw a coordinate plane and plot (2, 6) and (6, 2). Ask a grown-up to guess which dot is which, then check together."
+      }
+    ]
+  }
+}

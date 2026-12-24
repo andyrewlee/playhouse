@@ -1,0 +1,132 @@
+{
+  "id": "g1-l02-l03",
+  "order": 3,
+  "title": "Word parts that change meaning",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.1.4.b", "L.1.4.c"],
+  "objective": "Your child uses common word parts as clues to a word's meaning: un at the start means not or undo (unhappy, untie), re means again (reread), ful at the end means full of (helpful), and er and est compare (taller, tallest). Your child finds the root word under the word part and puts the two meanings together.",
+  "objectiveChild": "I can use word parts like un, re and ful to figure out what a word means.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "24 index cards or paper squares",
+    "A marker",
+    "3 toys or things of different heights",
+    "A shoe with laces",
+    "A zipper bag or a lunch box",
+    "A cup",
+    "A small jug of water",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "word part", "meaning": "A few letters added to the start or end of a root word that change what it means."},
+    {"word": "un", "meaning": "A word part at the start that means not, or the opposite: unhappy means not happy, untie means undo the tie."},
+    {"word": "re", "meaning": "A word part at the start that means again: reread means read again."},
+    {"word": "ful", "meaning": "A word part at the end that means full of: helpful means full of help."},
+    {"word": "er and est", "meaning": "Word parts at the end that compare: tall, taller, tallest."}
+  ],
+  "prerequisites": ["g1-l02-l02"],
+  "checks": [
+    {
+      "id": "g1-l02-l03-c1",
+      "prompt": "Say: 'What does unkind mean? What does retell mean?'",
+      "lookFor": "Not kind; tell again. Your child names the root word and the word part.",
+      "ifNotYet": "Play Word part builder for a few days with un and re cards, saying the meaning each time: un plus kind is not kind.",
+      "standards": ["L.1.4.b"],
+      "milestone": "Secure: both meanings right with no hint."
+    },
+    {
+      "id": "g1-l02-l03-c2",
+      "prompt": "Line up three toys of different heights. Say: 'Tell me about them with tall, taller and tallest. Then tell me what playful means.'",
+      "lookFor": "The right toy for each word, and playful means full of play, likes to play.",
+      "ifNotYet": "Compare things at home with er and est each day for a week (long, longer, longest; small, smaller, smallest), and ask what a ful word means at dinner.",
+      "standards": ["L.1.4.b", "L.1.4.c"],
+      "milestone": "Secure: compares all three correctly and explains ful."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-l02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Word parts that change meaning",
+        "instructions_parent": "Read each item aloud. Your child writes the answer on the line or in the blank. Short answers are fine; you can write longer ones for them as they tell you.",
+        "items": [
+          {"type": "problem", "text": "What does unsafe mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What does replay mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What does playful mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What is the root word in unlock? What does unlock mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fill in untie or retie: Amara's bow came loose, so she had to ___ it.", "answer": "none"},
+          {"type": "problem", "text": "Fill in unpack or repack: We got home from Grandpa's house and had to ___ our bags.", "answer": "none"},
+          {"type": "problem", "text": "Fill in careful or careless: \"Be ___ with the eggs, Yusuf. They break!\"", "answer": "none"},
+          {"type": "problem", "text": "Fill in fast, faster or fastest: Nia rides a scooter and her baby brother crawls. Nia is ___ than her brother.", "answer": "none"},
+          {"type": "problem", "text": "Fill in small, smaller or smallest: Kai found an ant, a beetle and a grasshopper. The ant was the ___ of all.", "answer": "none"},
+          {"type": "problem", "text": "Make a new word with un, re or ful and tell what it means.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A word part can change what a word means. Un means not. Re means again.", "show": {"text": "happy, unhappy, read, reread"}},
+      {
+        "type": "choose",
+        "say": "What does unhappy mean?",
+        "options": [{"text": "very happy"}, {"text": "not happy"}, {"text": "happy again"}],
+        "answer": 1,
+        "hints": ["What does the word part un mean?", "Think of unlocked. Is an unlocked door locked or not?"]
+      },
+      {
+        "type": "choose",
+        "say": "What does refill mean?",
+        "options": [{"text": "fill again"}, {"text": "not full"}, {"text": "full of fill"}],
+        "answer": 0,
+        "hints": ["What does the word part re mean?", "When you reread a book, how many times have you read it?"]
+      },
+      {
+        "type": "choose",
+        "say": "The box was tied with string. I had to ___ it to get it open.",
+        "options": [{"text": "retie"}, {"text": "untie"}, {"text": "tied"}],
+        "answer": 1,
+        "hints": ["Do you want the string on the box or off it?", "Which word part means undo, the opposite?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word means full of help?",
+        "options": [{"text": "helper"}, {"text": "unhelpful"}, {"text": "helpful"}],
+        "answer": 2,
+        "hints": ["Which word part means full of?", "Two words end with ful. Does one of them also have un, meaning not?"]
+      },
+      {
+        "type": "choose",
+        "say": "Sam is tall. Ben is taller. Mia is the most tall of all. Mia is the ___.",
+        "options": [{"text": "tall"}, {"text": "taller"}, {"text": "tallest"}],
+        "answer": 2,
+        "hints": ["Which ending is for the most of all?", "Taller compares two. Which word is for the top of the whole group?"]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the words. Does the word part mean not, or again?",
+        "bins": [{"text": "un means not"}, {"text": "re means again"}],
+        "items": [
+          {"text": "unkind", "bin": 0},
+          {"text": "redo", "bin": 1},
+          {"text": "unsafe", "bin": 0},
+          {"text": "reread", "bin": 1},
+          {"text": "unhappy", "bin": 0},
+          {"text": "retell", "bin": 1}
+        ],
+        "hints": ["Look at the first two letters of each word.", "Words that start with un go with not. Where do words that start with re go?"]
+      },
+      {
+        "type": "choose",
+        "say": "What is the root word in unlock?",
+        "options": [{"text": "un"}, {"text": "lock"}, {"text": "unlo"}],
+        "answer": 1,
+        "hints": ["Cover the word part un. What is left?", "Which choice is a word on its own?"]
+      },
+      {"type": "done", "say": "You used word parts as clues!", "offscreen": "Word part hunt: look on packages and signs for words with un, re or ful, like reuse, unlock or careful. Your child finds the root word and tells what the whole word means."}
+    ]
+  }
+}

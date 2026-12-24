@@ -1,0 +1,175 @@
+{
+  "id": "g7-h02",
+  "number": 71,
+  "title": "New ideas and an ocean crossed",
+  "theme": "What happens when the world gets smaller? Run a tiny press until it pays, weigh why a church split, sort dinner by ocean, and listen to people who told the truth about the slave trade.",
+  "lessons": [
+    "g7-h02-l01",
+    "g7-h02-l02",
+    "g7-h02-l03",
+    "g7-h02-l04"
+  ],
+  "guide": [
+    {
+      "heading": "Learn it yourself first",
+      "file": "parent-guide.md",
+      "nest": true
+    },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g7-h02-check-01",
+      "prompt": "Say: 'In 1440 a scholar in Florence finds a lost Greek book. In 1510 another scholar finds another. Which one will be read in London sooner, and why?'",
+      "lookFor": "The one from 1510. A printer can make hundreds of identical copies that traders carry along their routes; in 1440 each copy had to be written by hand.",
+      "ifNotYet": "Revisit g7-h02-l01. Mark five towns on a map and add coins for copies, one at a time by hand and ten at a time by press.",
+      "standards": [
+        "D2.Geo.7.6-8"
+      ],
+      "lessons": [
+        "g7-h02-l01"
+      ]
+    },
+    {
+      "id": "g7-h02-check-02",
+      "prompt": "Say: 'You invent a card game. Printing plates cost $90. Each deck costs $3 to make, and you sell it for $6. How many decks until you've earned the plates back? What are you risking?'",
+      "lookFor": "30 decks, since each earns $3 toward the $90. The risk is paying for plates and decks before knowing if anyone wants the game.",
+      "ifNotYet": "Revisit g7-h02-l01. Redo the break-even table with these numbers and circle where the two lines meet.",
+      "standards": [
+        "D2.Eco.7.6-8"
+      ],
+      "lessons": [
+        "g7-h02-l01"
+      ]
+    },
+    {
+      "id": "g7-h02-check-03",
+      "prompt": "Say: 'In 1517 Martin Luther thought the pope would agree with him. In 1521 he refused to obey the pope at all. What happened in between to change his view?'",
+      "lookFor": "He was ordered to take back his writings and wasn't shown from the Bible that he was wrong; printing had made the quarrel public; each side dug in, and he was put out of the Church.",
+      "ifNotYet": "Revisit g7-h02-l02. Redraw the line from 1517 to 1521 and add one 'because' at a time.",
+      "standards": [
+        "D2.His.5.6-8"
+      ],
+      "lessons": [
+        "g7-h02-l02"
+      ]
+    },
+    {
+      "id": "g7-h02-check-04",
+      "prompt": "Say: 'A nun left her convent and a prince left the Catholic Church, both in the 1520s. Give each one a reason, and make the two reasons different kinds.'",
+      "lookFor": "Two different kinds, such as the nun's belief that a vow shouldn't be forced or a wish for a family, and the prince's belief, or his gain in land and power.",
+      "ifNotYet": "Revisit g7-h02-l02. Put out the two cards and the four-corner sheet, and share out coins again.",
+      "standards": [
+        "D2.His.4.6-8"
+      ],
+      "lessons": [
+        "g7-h02-l02"
+      ]
+    },
+    {
+      "id": "g7-h02-check-05",
+      "prompt": "Say: 'Potatoes came to Europe, and smallpox came to Mexico. What did each one do to the number of people living in a place?'",
+      "lookFor": "Potatoes gave more food from small fields, so more people could live there. Smallpox, with war and forced labor, killed so many that towns shrank or emptied.",
+      "ifNotYet": "Revisit g7-h02-l03. Follow one arrow on the map at a time and ask 'What's different here in fifty years?'",
+      "standards": [
+        "D2.Geo.8.6-8"
+      ],
+      "lessons": [
+        "g7-h02-l03"
+      ]
+    },
+    {
+      "id": "g7-h02-check-06",
+      "prompt": "Say: 'Cortés wrote long letters to his king about Mexico. He had gone there without permission. How might that shape what he put in them?'",
+      "lookFor": "He needed the king to forgive and reward him, so he showed himself as brave and useful and made his allies' part look small.",
+      "ifNotYet": "Revisit g7-h02-l03. Each write a note asking for a favor after breaking a rule. What did you leave out?",
+      "standards": [
+        "D2.His.6.6-8"
+      ],
+      "lessons": [
+        "g7-h02-l03"
+      ]
+    },
+    {
+      "id": "g7-h02-check-07",
+      "prompt": "Say: 'A slave trader called the place where people were chained their \"apartments\". A survivor wrote that nobody had room to turn. Why did the trader choose that word?'",
+      "lookFor": "He made money from the trade and was speaking to a government that might stop it, so he picked a word that hid the suffering.",
+      "ifNotYet": "Revisit g7-h02-l04. Take the trader's sheet and swap each soft word for a plain one.",
+      "standards": [
+        "D2.His.6.6-8"
+      ],
+      "lessons": [
+        "g7-h02-l04"
+      ]
+    },
+    {
+      "id": "g7-h02-check-08",
+      "prompt": "Say: 'Here is a claim: enslaved people resisted. Back it up with three pieces of evidence, and tell me how they fit together.'",
+      "lookFor": "Three true pieces, such as revolts on ships, Maroon towns and Equiano's book, joined by a reason, such as that they show resistance at sea, on land and in print.",
+      "ifNotYet": "Revisit g7-h02-l04. Write each piece on a strip, then talk about which should come first and why.",
+      "standards": [
+        "D2.His.16.6-8"
+      ],
+      "lessons": [
+        "g7-h02-l04"
+      ]
+    },
+    {
+      "id": "g7-h02-check-m1",
+      "prompt": "Say: 'Before printing, a quarrel between a monk and the pope might have stayed small. How did the press change how far it went, and how fast people's views changed?'",
+      "lookFor": "Pamphlets reached many towns within weeks, so people far away took sides before the Church had answered. Words in print were also harder to take back.",
+      "ifNotYet": "Revisit g7-h02-l01 and l02. Play The Rumor That Grew once more, with each reply 'printed' for a whole town.",
+      "standards": [
+        "D2.Geo.7.6-8",
+        "D2.His.5.6-8"
+      ],
+      "lessons": [
+        "g7-h02-l01",
+        "g7-h02-l02"
+      ]
+    },
+    {
+      "id": "g7-h02-check-m2",
+      "prompt": "Say: 'It's 1520. A printer in a Catholic town is offered a pamphlet by Luther. It will sell. What different things pull on the printer's decision?'",
+      "lookFor": "Money to be made from a book that sells fast; the cost and risk of printing; their own faith; fear of the ruler or neighbors.",
+      "ifNotYet": "Revisit g7-h02-l02. Make a new person card for the printer and share out four coins, saying why for each.",
+      "standards": [
+        "D2.Eco.7.6-8",
+        "D2.His.4.6-8"
+      ],
+      "lessons": [
+        "g7-h02-l01",
+        "g7-h02-l02"
+      ]
+    },
+    {
+      "id": "g7-h02-check-m3",
+      "prompt": "Say: 'Sugar cane is from Asia. By 1700 it covered islands in the Caribbean. Explain, in order, how that changed who lived on those islands. Use at least three pieces of evidence.'",
+      "lookFor": "The Taíno population was destroyed by disease, forced labor and war; planters brought cane; ships carried captive Africans to do the work, about eight in ten of all captives going to sugar areas. The points are in order and linked.",
+      "ifNotYet": "Revisit g7-h02-l03 and l04. Draw three maps of one island, in 1490, 1550 and 1700, and tell what changed between them.",
+      "standards": [
+        "D2.Geo.8.6-8",
+        "D2.His.16.6-8"
+      ],
+      "lessons": [
+        "g7-h02-l03",
+        "g7-h02-l04"
+      ]
+    },
+    {
+      "id": "g7-h02-check-m4",
+      "prompt": "Say: 'For a long time, most books about the Americas and the slave trade used sources by Europeans who gained from them. What did readers miss? Use the Nahua writers and Equiano in your answer.'",
+      "lookFor": "Readers missed what it was like for those harmed, such as the sickness in Tenochtitlan and life below deck, and the skill and resistance of those people. Uses both sources and draws a conclusion.",
+      "ifNotYet": "Revisit g7-h02-l03 and l04. Lay a Spanish and a Nahua source, then a trader's and a survivor's, side by side.",
+      "standards": [
+        "D2.His.6.6-8",
+        "D2.His.16.6-8"
+      ],
+      "lessons": [
+        "g7-h02-l03",
+        "g7-h02-l04"
+      ]
+    }
+  ]
+}

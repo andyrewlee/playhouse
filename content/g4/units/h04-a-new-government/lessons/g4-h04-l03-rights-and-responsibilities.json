@@ -1,0 +1,141 @@
+{
+  "id": "g4-h04-l03",
+  "order": 3,
+  "title": "Rights and responsibilities",
+  "strand": "history",
+  "domain": "Civics",
+  "standards": ["D2.Civ.4.3-5", "D2.Civ.2.3-5"],
+  "objective": "Your child finds five freedoms in the real words of the First Amendment and decides when they apply. They read about students who took an armband rule to the Supreme Court, and explain how rules can protect freedom and why a democracy needs people to take part.",
+  "objectiveChild": "I can name my rights in the First Amendment, and explain why people have to do their part.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "Paper and pencils",
+    "5 colored pencils",
+    "5 coins",
+    "6 index cards",
+    "8 slips of paper",
+    "A strip of black paper or cloth",
+    "String"
+  ],
+  "vocabulary": [
+    { "word": "right", "meaning": "Something you are free to do or have, that the government must respect." },
+    { "word": "responsibility", "meaning": "Something you should or must do for others." },
+    { "word": "amendment", "meaning": "A change or addition to the Constitution." },
+    { "word": "Bill of Rights", "meaning": "The first ten amendments, which protect people's rights." },
+    { "word": "press", "meaning": "Newspapers and others who report the news." },
+    { "word": "assemble", "meaning": "To gather together in a group." }
+  ],
+  "prerequisites": ["g4-h04-l02"],
+  "checks": [
+    {
+      "id": "g4-h04-l03-c1",
+      "prompt": "Say: 'Think of a rule that protects somebody's freedom. What does it protect? What responsibility does it give people?'",
+      "lookFor": "A real rule or law, such as the First Amendment or quiet hours, with the freedom it protects and what people must do.",
+      "ifNotYet": "Pick one rule a day and finish 'It protects ____. It asks me to ____.' Start with rules on the road.",
+      "standards": ["D2.Civ.4.3-5"],
+      "milestone": "Explains how rules create responsibilities and protect freedoms."
+    },
+    {
+      "id": "g4-h04-l03-c2",
+      "prompt": "Say: 'What would happen in our town if nobody voted, served on a jury or went to a meeting?'",
+      "lookFor": "Something would stop working, such as no jury trials, or a few people deciding for everybody, with a reason.",
+      "ifNotYet": "Play a family game where one person makes every decision because no one else will speak. Then link it to a town.",
+      "standards": ["D2.Civ.2.3-5"],
+      "milestone": "Explains why democracy depends on people taking part."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-h04-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Rights and responsibilities",
+        "instructions_parent": "Your child may see the First Amendment for number 1 only, with the labels folded back. In 5, look for a fair answer, even if your child disagrees with the school.",
+        "items": [
+          { "type": "problem", "text": "Name the five freedoms in the First Amendment, in your own words.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "What is an amendment? Why did people want the Bill of Rights added?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "The First Amendment begins \"Congress shall make no law.\" Who is it a rule for?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Why did the Supreme Court say that wearing an armband was a kind of speech?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What was the school's reason for the rule? Say it fairly.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a balance scale with a right on one side and a responsibility on the other. Label both and write one sentence that joins them.", "answer": "space", "space": 1.9 },
+          { "type": "problem", "text": "Nora's brother tells her to stop singing at the table. She says, \"You're breaking the First Amendment!\" What would you tell her?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "In one town, only a few people come to meetings, and almost nobody votes. Everyone still has the right to. What could go wrong? Suggest one thing that would help.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "One sentence in the Constitution protects five freedoms. How many can you remember?", "show": [{ "text": "religion" }, { "text": "speech" }, { "text": "press" }, { "text": "assembly" }, { "text": "petition" }] },
+      {
+        "type": "choose",
+        "say": "Who does the First Amendment give a rule to?",
+        "options": [
+          { "text": "Children" },
+          { "text": "Newspapers" },
+          { "text": "The government" }
+        ],
+        "answer": 2,
+        "hints": ["The first words are 'Congress shall make no law'. What is Congress?", "It protects people from someone powerful. Who?"]
+      },
+      {
+        "type": "sort",
+        "say": "Is it a right, or a responsibility?",
+        "bins": [{ "text": "Right" }, { "text": "Responsibility" }],
+        "items": [
+          { "text": "Saying what you think of a law", "bin": 0 },
+          { "text": "Serving on a jury when called", "bin": 1 },
+          { "text": "Practicing your religion", "bin": 0 },
+          { "text": "Obeying the speed limit", "bin": 1 }
+        ],
+        "hints": ["Is it something you may do, or something you must do for others?", "A jury needs people to show up. Is that a freedom or a duty?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one breaks the First Amendment?",
+        "options": [
+          { "text": "A town jails a writer for criticizing the mayor" },
+          { "text": "A dad says no shouting at dinner" },
+          { "text": "A friend won't listen to your joke" }
+        ],
+        "answer": 0,
+        "hints": ["Which of these people is the government?", "Look for someone punished by a government for their opinion."]
+      },
+      {
+        "type": "choose",
+        "say": "Why did the Supreme Court side with the students who wore armbands?",
+        "options": [
+          { "text": "Students may do anything at school" },
+          { "text": "It was quiet speech that didn't stop anyone from learning" },
+          { "text": "The justices liked the color" }
+        ],
+        "answer": 1,
+        "hints": ["Did the armbands say something without words?", "The justices asked whether anyone's learning was stopped. Was it?"]
+      },
+      {
+        "type": "order",
+        "say": "Put Mary Beth Tinker's story in order.",
+        "items": [
+          { "text": "The school makes a rule against armbands" },
+          { "text": "Mary Beth is suspended" },
+          { "text": "Lower courts don't help the students" },
+          { "text": "The Supreme Court agrees with them" }
+        ],
+        "hints": ["You can't break a rule before it exists.", "The Supreme Court is the last stop."]
+      },
+      {
+        "type": "choose",
+        "say": "Everyone has the right to a jury trial. What does that right need?",
+        "options": [
+          { "text": "People willing to serve on juries" },
+          { "text": "A bigger courthouse" },
+          { "text": "A new president" }
+        ],
+        "answer": 0,
+        "hints": ["Who sits on a jury?", "If everyone stayed home, could there be a trial by jury?"]
+      },
+      { "type": "done", "say": "You know your freedoms, and what keeps them working.", "offscreen": "Find a rule today that protects someone. Who is it?" }
+    ]
+  }
+}

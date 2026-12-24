@@ -1,0 +1,159 @@
+{
+  "id": "g7-m03-l01",
+  "order": 1,
+  "title": "Opposites make zero",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.NS.A.1.a", "MP2"],
+  "objective": "Your child learns to describe situations in which opposite quantities combine to make 0: a hydrogen atom has a total charge of 0 because its proton (+1) and electron (−1) cancel, earning 20 dollars and then spending 20 dollars is a change of 0, and climbing 15 meters and then going down 15 meters puts you back where you started. They use positive and negative tiles to make zero pairs and say what is left when the pairs are removed.",
+  "objectiveChild": "I can describe situations where opposite amounts combine to make 0 and explain why they cancel.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "30 small paper squares, 15 marked + and 15 marked −",
+    "An envelope for the tiles",
+    "A strip of paper about 1 meter long for a number line from −10 to 10",
+    "A ruler",
+    "A balloon",
+    "Index cards and a marker",
+    "A coin",
+    "A paper bag",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "opposite quantities", "meaning": "Two amounts the same size that go in opposite directions, such as a gain of 8 yards and a loss of 8 yards."},
+    {"word": "zero pair", "meaning": "One positive tile and one negative tile together. Their values, +1 and −1, add to 0."},
+    {"word": "charge", "meaning": "A property of tiny particles. A proton has a charge of +1 and an electron has a charge of −1."},
+    {"word": "net change", "meaning": "The total change after all the ups and downs are put together. Earning 20 dollars and spending 20 dollars is a net change of 0."}
+  ],
+  "prerequisites": ["g6-m06-l01", "g6-m06-l02"],
+  "checks": [
+    {
+      "id": "g7-m03-l01-c1",
+      "prompt": "Say: 'A hydrogen atom has one proton and one electron. What is its total charge, and why? Write it as a sum.'",
+      "lookFor": "0, because the proton's +1 and the electron's −1 are opposites: 1 + (−1) = 0. Your child says the two charges are the same size and opposite in sign.",
+      "ifNotYet": "Lay one + tile and one − tile side by side and ask 'What is each one worth? What are they worth together?' Then call the + tile the proton and the − tile the electron. Do one zero pair story a day for a week.",
+      "standards": ["7.NS.A.1.a", "MP2"],
+      "milestone": "All checks right on one day, each with an opposite named and explained."
+    },
+    {
+      "id": "g7-m03-l01-c2",
+      "prompt": "Say: 'Tell me the opposite quantity that brings each of these back to 0: a plane climbs 300 meters; you spend 12 dollars; the temperature falls 7 degrees.'",
+      "lookFor": "The plane goes down 300 meters (−300), you earn or get back 12 dollars (+12), the temperature rises 7 degrees (+7). Each one is the same size in the opposite direction.",
+      "ifNotYet": "Act each one out on the paper number line with a coin: move it, then ask 'What move brings the coin back to where it started?' Do three a day for a week.",
+      "standards": ["7.NS.A.1.a"],
+      "milestone": "All checks right on one day, each with an opposite named and explained."
+    },
+    {
+      "id": "g7-m03-l01-c3",
+      "prompt": "Put out 9 + tiles and 4 − tiles. Say: 'Make all the zero pairs you can. What is left, and what is the whole pile worth?'",
+      "lookFor": "4 zero pairs, with 5 + tiles left over, so the pile is worth 5. Your child explains that each zero pair is worth 0, so removing it does not change the value.",
+      "ifNotYet": "Have your child push one + and one − together at a time and say 'zero' each time. Then count what is left. Try three piles a day for a week.",
+      "standards": ["7.NS.A.1.a"],
+      "milestone": "All checks right on one day, each with an opposite named and explained."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m03-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Opposites make zero",
+        "instructions_parent": "Your child may use the tiles and the paper number line for any of these. For problems 6 to 8, they can cross out each + tile paired with a − tile to show the zero pairs.",
+        "items": [
+          {"type": "problem", "text": "A hydrogen atom has 1 proton (+1) and 1 electron (−1). Write a sum for its total charge.", "answer": "box", "box_width": 2.2},
+          {"type": "problem", "text": "A helium atom has 2 protons and 2 electrons. What is its total charge?", "answer": "box"},
+          {"type": "problem", "text": "Kofi earns 35 dollars raking leaves for a neighbor. What opposite amount would bring Kofi's net change back to 0?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "A plane leaving Denver climbs 2,000 feet. What opposite move would bring it back to its starting height?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Mei's porch thermometer drops 8 degrees after sunset. What change would bring it back to where it started?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A pile has 6 + tiles and 6 − tiles. What is it worth?", "answer": "box", "visual": [{"kind": "table", "rows": [["+", "+", "+", "+", "+", "+"]], "header": false, "min_cell": 0.32}, {"kind": "table", "rows": [["−", "−", "−", "−", "−", "−"]], "header": false, "min_cell": 0.32}]},
+          {"type": "problem", "text": "A pile has 9 + tiles and 5 − tiles. Remove the zero pairs. What is left, and what is the pile worth?", "answer": "lines", "lines": 1, "visual": [{"kind": "table", "rows": [["+", "+", "+", "+", "+", "+", "+", "+", "+"]], "header": false, "min_cell": 0.32}, {"kind": "table", "rows": [["−", "−", "−", "−", "−"]], "header": false, "min_cell": 0.32}]},
+          {"type": "problem", "text": "A pile has 3 + tiles and 10 − tiles. Remove the zero pairs. What is left, and what is the pile worth?", "answer": "lines", "lines": 1, "visual": [{"kind": "table", "rows": [["+", "+", "+"]], "header": false, "min_cell": 0.32}, {"kind": "table", "rows": [["−", "−", "−", "−", "−", "−", "−", "−", "−", "−"]], "header": false, "min_cell": 0.32}]},
+          {"type": "problem", "text": "An atom has 6 protons and 7 electrons. Is its total charge 0? If not, what is it?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write your own story in which two opposite amounts make 0. Write its sum and say what 0 means.", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Opposite quantities combine to make 0. A hydrogen atom has a proton with a charge of positive 1 and an electron with a charge of negative 1. Together they make 0.", "show": [{"text": "+1 + (−1) = 0"}]},
+      {
+        "type": "choose",
+        "say": "A helium atom has 2 protons, each with a charge of positive 1, and 2 electrons, each with a charge of negative 1. What is the atom's total charge?",
+        "options": [{"text": "4"}, {"text": "0"}, {"text": "−2"}],
+        "answer": 1,
+        "hints": [
+          "Pair each proton with one electron. What is each pair worth?",
+          "Two pairs, and each pair is +1 + (−1). What do two zeros make?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Maya earns 15 dollars on Saturday and spends some of it on Sunday. Her net change for the weekend is 0 dollars. How much did she spend?",
+        "options": [{"text": "15 dollars"}, {"text": "0 dollars"}, {"text": "30 dollars"}],
+        "answer": 0,
+        "hints": [
+          "A net change of 0 means the money in and the money out cancel. What must cancel 15 dollars in?",
+          "The opposite of earning 15 dollars is spending how much?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each story. Does it combine to make 0?",
+        "bins": [{"text": "Makes 0"}, {"text": "Does not make 0"}],
+        "items": [
+          {"text": "Climb 12 m, then go down 12 m", "bin": 0},
+          {"text": "Earn 10 dollars, then spend 10 dollars", "bin": 0},
+          {"text": "+8 and −8", "bin": 0},
+          {"text": "Lose 6 points, then lose 6 more", "bin": 1},
+          {"text": "+5 and −4", "bin": 1},
+          {"text": "Warm up 3 degrees, then warm up 3 more", "bin": 1}
+        ],
+        "hints": [
+          "To make 0, the two amounts must be the same size. What else must be true?",
+          "Same size and opposite directions make 0. Do both parts go the same way, or opposite ways?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which situation combines to make 0?",
+        "options": [
+          {"text": "A diver goes down 20 feet, then down 20 more feet"},
+          {"text": "A diver goes up 20 feet, then up 20 more feet"},
+          {"text": "A diver goes down 20 feet, then up 20 feet"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which diver ends up back at the starting depth?",
+          "Down 20 is −20. Which move is its opposite?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You have 7 positive tiles and 4 negative tiles. After you remove all the zero pairs, what is left?",
+        "options": [{"text": "3 positive tiles"}, {"text": "3 negative tiles"}, {"text": "11 positive tiles"}],
+        "answer": 0,
+        "hints": [
+          "Each zero pair uses one positive and one negative tile. How many pairs can you make?",
+          "4 pairs use up all the negative tiles. How many positive tiles are still there?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A football team loses 9 yards on one play. What happens on the next play if the total for the two plays is 0 yards?",
+        "options": [{"text": "A loss of 9 yards"}, {"text": "A gain of 9 yards"}, {"text": "A gain of 0 yards"}],
+        "answer": 1,
+        "hints": [
+          "A loss of 9 yards is −9. What adds to −9 to make 0?",
+          "The opposite of losing 9 yards is gaining how many?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found opposite quantities that cancel to make 0, from atoms to football plays.",
+        "offscreen": "Look for a zero pair today: money in and out, a walk there and back, or a score that goes up and down by the same amount."
+      }
+    ]
+  }
+}

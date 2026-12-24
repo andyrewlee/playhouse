@@ -1,0 +1,162 @@
+{
+  "id": "g7-m06-l06",
+  "order": 6,
+  "title": "Inequalities in real problems",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.EE.B.4.b", "7.EE.B.3", "MP2"],
+  "objective": "Your child turns real situations with limits (at least, at most, more than, less than) into inequalities of the form px + q > r, px + q < r or p(x + q) < r, solves them, and graphs the solutions. Then they explain what the solutions mean in the story: whether only whole numbers make sense, which way to round an edge such as 16 2/3 sales, and whether the edge itself is allowed. They estimate first and check the answer at the edge.",
+  "objectiveChild": "I can write and solve an inequality for a real problem and explain what the solutions mean in the story.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A kitchen scale",
+    "A basket or tote bag",
+    "7 cans or jars of the same size",
+    "Index cards and a marker",
+    "A paper number line from −10 to 30",
+    "Small round stickers or coins for marking points",
+    "Paper and a pencil",
+    "A calculator for checking at the end"
+  ],
+  "vocabulary": [
+    {"word": "at least", "meaning": "That amount or more, written with ≥. 'At least $100' includes $100."},
+    {"word": "at most", "meaning": "That amount or less, written with ≤. 'At most 26 boxes' includes 26."},
+    {"word": "constraint", "meaning": "A limit in a real problem, such as a budget, a weight limit or a goal."},
+    {"word": "whole-number solutions", "meaning": "Solutions that must be 0, 1, 2, 3 and so on, because the story counts things like sales or boxes. They are graphed as dots, not as a solid ray."}
+  ],
+  "prerequisites": ["g7-m06-l05", "g7-m06-l04"],
+  "checks": [
+    {
+      "id": "g7-m06-l06-c1",
+      "prompt": "Say: 'A salesperson is paid $50 a week plus $3 for each sale. How many sales does the salesperson need to earn at least $100 in a week? Write and solve an inequality, and explain what the answer means.'",
+      "lookFor": "Let s be the number of sales. 3s + 50 ≥ 100, so 3s ≥ 50 and s ≥ 16 2/3. Sales come in whole numbers, so at least 17 sales. Check at the edge: 16 sales earn $98 (not enough) and 17 sales earn $101.",
+      "ifNotYet": "Make a table of earnings for 15, 16, 17 and 18 sales first, then write the inequality and compare. Do one 'at least' story a day for a week, always checking the whole numbers on both sides of the edge.",
+      "standards": ["7.EE.B.4.b", "MP2"],
+      "milestone": "All checks right on one day, each with the meaning in the story explained."
+    },
+    {
+      "id": "g7-m06-l06-c2",
+      "prompt": "Say: 'You have $75. You spend $19.50 on a phone case, and apps cost $4.25 each. What is the greatest number of apps you can buy? Show the inequality.'",
+      "lookFor": "Let a be the number of apps. 4.25a + 19.5 ≤ 75, so 4.25a ≤ 55.5 and a ≤ 13.06 (about). At most 13 apps: 13 apps and the case cost $74.75, and 14 would cost $79.",
+      "ifNotYet": "Estimate first ('About $55 is left for apps at about $4 each'), then solve. Ask 'Can you buy part of an app? Should you round up or down?' Do one budget story a day for a week.",
+      "standards": ["7.EE.B.4.b", "7.EE.B.3"],
+      "milestone": "All checks right on one day, each with the meaning in the story explained."
+    },
+    {
+      "id": "g7-m06-l06-c3",
+      "prompt": "Say: 'A freezer at 6 °C cools 2 °C each hour. After how long is it colder than −5 °C? Write and solve an inequality, graph it, and say what the graph means.'",
+      "lookFor": "Let h be the number of hours. 6 − 2h < −5, so −2h < −11 and h > 5.5, reversing the sign. Open circle at 5.5 and an arrow to the right: any time after 5 1/2 hours, including times in between whole hours.",
+      "ifNotYet": "Make a table of the temperature after 4, 5, 6 and 7 hours on a vertical number line, then solve and compare. Remind your child to reverse the sign when dividing by −2.",
+      "standards": ["7.EE.B.4.b"],
+      "milestone": "All checks right on one day, each with the meaning in the story explained."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m06-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Inequalities in real problems",
+        "instructions_parent": "For each story, your child says what the variable stands for, writes and solves an inequality in the work space, and writes what the answer means in the story. Ask them whether the graph of the answer would be dots (whole numbers only) or a ray.",
+        "items": [
+          {"type": "problem", "text": "Zainab earns $40 a week plus $5 for each dog walked. How many walks does Zainab need to earn at least $120 a week?", "answer": "box", "work": 0.6, "box_width": 2.0},
+          {"type": "problem", "text": "A van can carry at most 1,500 pounds. The driver weighs 180 pounds, and each box weighs 55 pounds. How many boxes can the van carry?", "answer": "box", "work": 0.6, "box_width": 2.0},
+          {"type": "problem", "text": "Hana has $40 and spends $8.75 on lunch. Bus rides cost $2.50 each. How many bus rides can Hana pay for?", "answer": "box", "work": 0.6, "box_width": 2.0},
+          {"type": "problem", "text": "A diver at −3 meters goes down 1.5 meters each minute. After how long is the diver deeper than −15 meters?", "answer": "box", "work": 0.6, "box_width": 2.0},
+          {"type": "problem", "text": "Five friends each buy a movie ticket and a $3.25 snack. They want to spend less than $60 in all. What can a ticket cost?", "answer": "box", "work": 0.6, "box_width": 2.0},
+          {"type": "problem", "text": "The temperature is 8 °C and falls 1.25 °C each hour. After how long is it below −2 °C?", "answer": "box", "work": 0.6, "box_width": 2.0},
+          {"type": "problem", "text": "Esi's first three test scores add up to 247. Esi wants a mean above 85 on four tests. What must Esi score on the fourth test?", "answer": "box", "work": 0.6, "box_width": 2.0},
+          {"type": "problem", "text": "A phone plan costs $25 a month plus $0.10 for each text. How many texts can you send and keep the bill under $40?", "answer": "box", "work": 0.6, "box_width": 2.0},
+          {"type": "problem", "text": "Explain why the answer to problem 1 is graphed as dots and the answer to problem 6 as a ray.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Dmitri says the answer to problem 3 is \"at least 13 rides.\" What went wrong?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "A salesperson earns 50 dollars a week plus 3 dollars a sale and wants at least 100 dollars. 3s + 50 ≥ 100 gives s ≥ 16 2/3. Sales are whole numbers, so the salesperson needs at least 17 sales.", "show": [{"text": "3s + 50 ≥ 100"}, {"text": "3s ≥ 50"}, {"text": "s ≥ 16 2/3, so at least 17 sales"}]},
+      {
+        "type": "choose",
+        "say": "Lena earns $40 a week plus $5 for each dog she walks. She wants to earn at least $120 a week. If w is the number of walks, which inequality fits?",
+        "options": [{"text": "5w + 40 ≥ 120"}, {"text": "5w + 40 ≤ 120"}, {"text": "40w + 5 ≥ 120"}, {"text": "5(w + 40) ≥ 120"}],
+        "answer": 0,
+        "hints": [
+          "Which amount is paid for each walk, and which is paid once a week?",
+          "At least $120 means $120 or more. Which sign means greater than or equal to?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Theo has $50 and buys a $14.50 book. Pens cost $2.25 each. What is the greatest number of pens Theo can buy?",
+        "options": [{"text": "16 pens"}, {"text": "15 pens"}, {"text": "15.78 pens"}, {"text": "22 pens"}],
+        "answer": 1,
+        "hints": [
+          "Write 2.25p + 14.5 ≤ 50. What do you do first to get p alone?",
+          "2.25p ≤ 35.5, so p is at most about 15.8. Can Theo buy part of a pen, and should you round up or down?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Can the answer be any number, or only whole numbers?",
+        "bins": [{"text": "Only whole numbers: dots"}, {"text": "Any number: a ray"}],
+        "items": [
+          {"text": "Number of dog walks", "bin": 0},
+          {"text": "Hours until a freezer is cold enough", "bin": 1},
+          {"text": "Number of boxes in an elevator", "bin": 0},
+          {"text": "Weight of flour in a bag, in kilograms", "bin": 1},
+          {"text": "Number of tickets sold", "bin": 0}
+        ],
+        "hints": [
+          "Could the answer be 3 1/2 of that thing in real life?",
+          "Things you count, like walks or boxes, come in whole numbers. Amounts you measure, like time or weight, can be any number."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A freezer at 4 °C cools 2.5 °C each hour. When is it colder than −6 °C?",
+        "options": [
+          {"text": "During the first 4 hours"},
+          {"text": "After more than 0.8 hour"},
+          {"text": "After more than 4 hours"},
+          {"text": "At exactly 4 hours, and no other time"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Write 4 − 2.5h < −6. Subtract 4 from both sides. What is −6 minus 4?",
+          "−2.5h < −10. When you divide by −2.5, what happens to the sign?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "An elevator can carry at most 1,200 kilograms. The operator weighs 75 kilograms, and each box weighs 42.5 kilograms. What is the greatest number of boxes it can carry with the operator?",
+        "options": [{"text": "27 boxes"}, {"text": "28 boxes"}, {"text": "1,125 boxes"}, {"text": "26 boxes"}],
+        "answer": 3,
+        "hints": [
+          "Write 42.5b + 75 ≤ 1,200. Take away the operator's weight first. How much is left for boxes?",
+          "42.5b ≤ 1,125, so b is at most about 26.5. Check the whole numbers near that: does the next one go over the limit?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Six club members each pay dues d plus $4.50 for a shirt. The club wants to collect more than $90. Which answer fits?",
+        "options": [
+          {"text": "6d + 4.5 > 90, so the dues must be more than $14.25"},
+          {"text": "6(d + 4.5) > 90, so the dues must be less than $10.50"},
+          {"text": "6(d + 4.5) > 90, so the dues must be more than $10.50"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Does every member pay for a shirt, or is the shirt paid for once?",
+          "Divide both sides by 6, a positive number. Does the sign stay the same?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You wrote inequalities for real limits, solved them, and explained what the answers mean in each story.",
+        "offscreen": "Choose a budget, such as $20, and a store's price list. Write an inequality for how many of one item you could buy after one other purchase, and solve it."
+      }
+    ]
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "id": "k3-r06-l05",
+  "order": 5,
+  "title": "Adding details to my story",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 23,
+  "standards": ["W.K.5", "W.K.3", "SL.K.3"],
+  "objective": "Your child reads their finished three-part story to you, answers your questions about it (Where were you? What did you see or hear? How did you feel?), and adds at least one new detail to the words or the picture, using a caret (^) or a sticky-note strip. They make sure the story ends with how they felt. They also ask you at least one question about your story, and then share their finished story with an audience.",
+  "objectiveChild": "I can answer questions about my story and add details to make it better.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "A small toy hidden in a sock (a little green frog works well)",
+    "Paper and a crayon",
+    "Your own plain three-sentence story on paper, in two copies",
+    "Question word cards (who, where, what, how)",
+    "Primary writing paper (for a clean final copy, optional)",
+    "'I can' record page (color a circle only for a skill your child has shown on two different days)",
+    "Your child's story folder (three sketches with sentences from lessons 2 to 4)",
+    "Sticky notes cut into strips, a colored pencil for revising, crayons",
+    "A special 'author's chair' (any chair with a blanket or sign)",
+    "A few small things from around the house (a spoon, a toy car, a shell, a key)",
+    "Optional: Ralph Tells a Story by Abby Hanlon or Owl Moon by Jane Yolen (library)"
+  ],
+  "manipulatives": [
+    "k3-pr-question-word-cards",
+    "k3-pr-story-map",
+    "k3-pr-writing-paper",
+    "k3-pr-things-i-can-do"
+  ],
+  "vocabulary": [
+    {"word": "detail", "meaning": "A small piece of a story that helps you picture it."},
+    {"word": "revise", "meaning": "Make your writing better by adding or changing things."},
+    {"word": "caret", "meaning": "A little hat mark (^) that shows where to squeeze in more words."},
+    {"word": "author", "meaning": "The person who wrote the story. That's you!"}
+  ],
+  "checks": [
+    {
+      "id": "k3-r06-l05-c1",
+      "prompt": "Ask a new question about your child's story: 'What did you hear?' or 'Who was with you?'",
+      "lookFor": "Your child answers with a fitting detail.",
+      "ifNotYet": "Practice the question game orally with books and with everyday stories ('Tell me about recess') for a week, then try adding one detail to a picture. Revising returns throughout 1st grade; one good experience now is the goal.",
+      "standards": ["W.K.5", "W.K.3", "SL.K.3"],
+      "milestone": "3 of 4 correct, including adding one detail themselves."
+    },
+    {
+      "id": "k3-r06-l05-c2",
+      "prompt": "'Can you add that to your story?'",
+      "lookFor": "Your child adds it with a caret, a sticky strip or a drawing, in a sensible place.",
+      "ifNotYet": "Practice the question game orally with books and with everyday stories ('Tell me about recess') for a week, then try adding one detail to a picture. Revising returns throughout 1st grade; one good experience now is the goal.",
+      "standards": ["W.K.5", "W.K.3", "SL.K.3"],
+      "milestone": "3 of 4 correct, including adding one detail themselves."
+    },
+    {
+      "id": "k3-r06-l05-c3",
+      "prompt": "Tell your child: 'I went to the park. I played. I came home.' Say: 'Ask me a question about my story.'",
+      "lookFor": "A real question, such as 'What did you play?'",
+      "ifNotYet": "Practice the question game orally with books and with everyday stories ('Tell me about recess') for a week, then try adding one detail to a picture. Revising returns throughout 1st grade; one good experience now is the goal.",
+      "standards": ["W.K.5", "W.K.3", "SL.K.3"],
+      "milestone": "3 of 4 correct, including adding one detail themselves."
+    },
+    {
+      "id": "k3-r06-l05-c4",
+      "prompt": "'Show me where your story tells how you felt.'",
+      "lookFor": "Points to a feeling sentence or picture at the end.",
+      "ifNotYet": "Practice the question game orally with books and with everyday stories ('Tell me about recess') for a week, then try adding one detail to a picture. Revising returns throughout 1st grade; one good experience now is the goal.",
+      "standards": ["W.K.5", "W.K.3", "SL.K.3"],
+      "milestone": "3 of 4 correct, including adding one detail themselves."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r06-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Add a Detail",
+        "instructions_parent": "Read each item aloud. For the question cards line, read the four questions; your child picks one for you to ask about their story. For the drawing boxes, they draw the detail they added and the feeling at the end; write their words on the lines or let them write by sounds.",
+        "items": [
+          {
+            "type": "free-text",
+            "text": "Reader's questions: Who was there? Where were you? What did you see or hear? How did you feel?"
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Ben's puddle was as big as a... Circle it.",
+            "pictures": ["tub", "cup", "egg"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "How did Ben feel when he splashed?",
+            "pictures": ["happy", "sad", "sleepy"]
+          },
+          {"type": "draw-box", "prompt": "Draw the detail you added to your story.", "lines": 1},
+          {
+            "type": "draw-box",
+            "prompt": "How did you feel at the end of your story? Draw your face. Write the feeling word by sounds.",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": [
+      "k3-pr-question-word-cards",
+      "k3-pr-story-map",
+      "k3-pr-writing-paper",
+      "k3-pr-things-i-can-do"
+    ]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Which sentence has more details? Listen and tap. Which helps you picture it?",
+        "options": [{"text": "I ate."}, {"text": "I ate warm soup with Grandma."}],
+        "answer": 1,
+        "hints": ["Which one tells who, what or where?", "Which one can you picture in your head?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which helps you picture it?",
+        "options": [{"text": "I jumped in a puddle as big as a bathtub."}, {"text": "I jumped."}],
+        "answer": 0,
+        "hints": ["Which one tells who, what or where?", "Which one can you picture in your head?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which helps you picture it?",
+        "options": [{"text": "The dog ran."}, {"text": "The little dog ran to the red ball."}],
+        "answer": 1,
+        "hints": ["Which one tells who, what or where?", "Which one can you picture in your head?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one tells a feeling?",
+        "options": [{"text": "I went home."}, {"text": "I felt proud and happy."}],
+        "answer": 1,
+        "hints": ["Which one tells who, what or where?", "Which one can you picture in your head?"]
+      },
+      {
+        "type": "choose",
+        "say": "Remember Ben's Puddle Story. Tap the picture. Ben said the puddle was as big as a... How big was the puddle?",
+        "options": [{"picture": "tub"}, {"picture": "cup"}, {"picture": "egg"}],
+        "answer": 0,
+        "hints": [
+          "Think about Ben's puddle story. What did he add?",
+          "Which one is big enough to sit in?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "When did Ben go outside? After the rain stopped. What had just stopped?",
+        "options": [{"picture": "rain"}, {"picture": "sun"}, {"picture": "snowflake"}],
+        "answer": 0,
+        "hints": [
+          "Think about Ben's puddle story. What did he add?",
+          "Which one is big enough to sit in?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How did Ben feel when he splashed? Tap Ben's feeling.",
+        "options": [{"picture": "happy"}, {"picture": "sad"}, {"picture": "sleepy"}],
+        "answer": 0,
+        "hints": [
+          "Think about Ben's puddle story. What did he add?",
+          "Which one is big enough to sit in?"
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Answer the question with a detail. Think of your story. Where were you?"
+      },
+      {"type": "say-aloud", "say": "What did you see or hear in your story?"},
+      {"type": "say-aloud", "say": "How did you feel at the end of your story?"},
+      {"type": "say-aloud", "say": "Now you ask a question! Ask a question about Ben's story."},
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Detail detective: You say a plain sentence about an object ('This is a car.'). Your child looks closely and adds details: 'This is a little red car with a scratch on the door.' Switch roles and you add details to theirs."
+      }
+    ]
+  }
+}

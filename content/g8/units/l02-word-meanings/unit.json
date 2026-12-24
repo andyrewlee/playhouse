@@ -1,0 +1,170 @@
+{
+  "id": "g8-l02",
+  "number": 51,
+  "title": "Word meanings",
+  "theme": "Naming the kind of context clue (restatement, contrast, examples, cause and effect, or the whole paragraph) and reading a word's job in the sentence, the Latin root cede with many prefixes (precede, recede, secede, concede) and the families cred, duc, phil, anthrop and morph, print and digital references for pronunciation, part of speech and precise meaning, testing a first guess and learning academic words from a history passage about the Rosetta Stone, verbal irony, sarcasm, understatement and puns, word relationships and analogies, and the connotations of bullheaded, willful, firm, persistent and resolute.",
+  "lessons": ["g8-l02-l01", "g8-l02-l02", "g8-l02-l03", "g8-l02-l04", "g8-l02-l05", "g8-l02-l06", "g8-l02-l07"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g8-l02-check-01",
+      "prompt": "Say: 'Unlike the confusing instructions that came with our bookshelf, Mrs. Diaz's directions were lucid: every step was numbered, every part was labeled, and we finished in ten minutes. What does lucid mean? What kinds of clues helped you?'",
+      "lookFor": "Clear and easy to understand. Your child names the contrast clue (unlike the confusing instructions) and the examples after the colon (numbered steps, labeled parts, finishing quickly).",
+      "ifNotYet": "Revisit g8-l02-l01. Play Clue type sort from that lesson for about a week, naming the clue type before every guess, then redo this standard's items on a new day.",
+      "standards": ["L.8.4.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g8-l02-l01"]
+    },
+    {
+      "id": "g8-l02-check-02",
+      "prompt": "Say: 'At the end of a long road trip, the car broke down in the rain, two miles from home. Dad looked at the steaming engine and said, Well, this trip just keeps getting better. What does Dad really mean? What tells you? What kind of irony is his comment?'",
+      "lookFor": "He means the trip keeps getting worse. The situation (a breakdown in the rain at the end of a long trip) contradicts his words. It is verbal irony, because it is something a person says that means the opposite of the words.",
+      "ifNotYet": "Revisit g8-l02-l05. Play Irony radio from that lesson for about a week, always naming the clue, then redo this standard's items on a new day.",
+      "standards": ["L.8.5.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g8-l02-l05"]
+    },
+    {
+      "id": "g8-l02-check-03",
+      "prompt": "Say: 'Con- means with, and cede means go or yield. After the recount, the losing candidate conceded. What did the candidate do? Then: re- means back, and a recession is a time when a country's economy shrinks. Why does the root cess, meaning go, fit recession?'",
+      "lookFor": "The candidate admitted losing and gave in to the winner. A recession fits because re- (back) and cess (go) mean going back: the economy goes backward, or shrinks, for a while.",
+      "ifNotYet": "Revisit g8-l02-l02. Play Root relay race from that lesson for about a week, 5 minutes on most days, then redo this standard's items on a new day.",
+      "standards": ["L.8.4.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g8-l02-l02"]
+    },
+    {
+      "id": "g8-l02-check-04",
+      "prompt": "Say: 'A landlord says an apartment is cozy and full of character. A renter's online review says it is cramped and run-down. Which words carry the feeling in each description? What plain idea sits under each pair?'",
+      "lookFor": "Cozy and cramped both mean small; full of character and run-down both mean old. The landlord's words are positive and the renter's are negative, though the apartment is the same.",
+      "ifNotYet": "Revisit g8-l02-l07. Play Compliment or complaint from that lesson for about a week, naming the plain idea under each pair of words, then redo this standard's items on a new day.",
+      "standards": ["L.8.5.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g8-l02-l07"]
+    },
+    {
+      "id": "g8-l02-check-05",
+      "prompt": "Show the entrance and brief entries from lesson g8-l02-l03. Say: 'The dancers will entrance the crowd. How do you say entrance, and what part of speech is it? Then: The lawyer handed the judge a brief. Which meaning of brief fits, and what in the entry helped you choose?'",
+      "lookFor": "en-TRANS, a verb, meaning to fill with wonder. The noun meaning with the label Law: a written document that gives a lawyer's argument to a court. Your child decides the job first and uses the subject label.",
+      "ifNotYet": "Revisit g8-l02-l03. Play Stress switch from that lesson for about a week, always naming the job before saying the word, then redo this standard's items on a new day.",
+      "standards": ["L.8.4.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g8-l02-l03"]
+    },
+    {
+      "id": "g8-l02-check-06",
+      "prompt": "Say: 'Finish the analogy and give your bridge sentence: Prologue is to epilogue as dawn is to ___. Then put these on a line from least to most tired: exhausted, tired, weary.'",
+      "lookFor": "Dusk (or sunset): a prologue begins a story and an epilogue ends it, so dawn begins the day and dusk ends it. Tired, weary, exhausted, because the words differ by degree.",
+      "ifNotYet": "Revisit g8-l02-l06. Play Analogy chains from that lesson for about a week, always saying the bridge sentence aloud, then redo this standard's items on a new day.",
+      "standards": ["L.8.5.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g8-l02-l06"]
+    },
+    {
+      "id": "g8-l02-check-07",
+      "prompt": "Show the passage The Stone That Spoke Three Ways from lesson g8-l02-l04. Say: 'His conclusion overturned centuries of assumptions. Suppose your first guess for overturned is knocked over, like a table. How would you test it? What is a better meaning?'",
+      "lookFor": "Your child puts knocked over in the sentence and sees that assumptions are ideas, not objects, so the literal meaning doesn't fit. A better meaning is reversed or proved wrong: Champollion showed the old belief was mistaken. A dictionary check confirms it.",
+      "ifNotYet": "Revisit g8-l02-l04. Use the guess-and-test chart from that lesson with two new words a week from your child's reading, then redo this standard's items on a new day.",
+      "standards": ["L.8.4.d"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g8-l02-l04"]
+    },
+    {
+      "id": "g8-l02-check-08",
+      "prompt": "Say: 'Explain why the Rosetta Stone was the key to reading hieroglyphs. Use the words inscription, decipher and significant.'",
+      "lookFor": "The stone's inscription said the same thing in three scripts, including Greek, which scholars could read. Comparing names helped Champollion decipher the hieroglyphs. The discovery was significant because scholars could then read thousands of Egyptian texts. All three words are used correctly.",
+      "ifNotYet": "Revisit g8-l02-l04. Play Academic word talk show from that lesson for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.8.6"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g8-l02-l04"]
+    },
+    {
+      "id": "g8-l02-check-09",
+      "prompt": "Say: 'The mayor will address the crowd at noon. Please write your address on the form. What job does address do in each sentence, how do you know, and what does it mean each time?'",
+      "lookFor": "In the first sentence it is a verb, because it comes after will and tells what the mayor will do; it means to speak to. In the second it is a noun, because it comes after your and names a thing; it means where you live or where mail is sent.",
+      "ifNotYet": "Revisit g8-l02-l01. Play Same word, new job from that lesson for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.8.4.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g8-l02-l01"]
+    },
+    {
+      "id": "g8-l02-check-10",
+      "prompt": "Say: 'The skeleton didn't go to the dance because he had no body to go with. Explain the pun.'",
+      "lookFor": "No body sounds like nobody: the skeleton had no one to go with, and a skeleton also literally has no body, only bones. Your child gives both meanings.",
+      "ifNotYet": "Revisit g8-l02-l05. Play Pun pairs from that lesson for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.8.5.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g8-l02-l05"]
+    },
+    {
+      "id": "g8-l02-check-11",
+      "prompt": "Say: 'Cred means believe, and -ibility means being able to be. A news website published three false stories in one week. What happened to its credibility? Dis- means the opposite of. What would it mean to discredit a rumor?'",
+      "lookFor": "Its credibility, how believable and trustworthy it is, went down. To discredit a rumor is to show it is false so people stop believing it.",
+      "ifNotYet": "Revisit g8-l02-l02. Make one word family tree a day (cede, cred, duc, anthrop, morph) for about a week, checking that each word's meaning fits, then redo this standard's items on a new day.",
+      "standards": ["L.8.4.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g8-l02-l02"]
+    },
+    {
+      "id": "g8-l02-check-12",
+      "prompt": "Say: 'Use one of these words for each person: bullheaded, willful, firm, resolute. A: a climber who kept going through a blizzard to reach a hurt friend. B: a toddler who throws food every time someone says no. C: a referee who won't change a fair call even when the crowd boos. Explain each choice.'",
+      "lookFor": "A: resolute (admirably determined). B: willful or bullheaded (stubbornly getting their own way). C: firm (not changing a decision) or resolute. Your child explains each choice by its connotation and accepts any choice they can defend.",
+      "ifNotYet": "Revisit g8-l02-l07. Play Headline spin room from that lesson for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.8.5.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g8-l02-l07"]
+    },
+    {
+      "id": "g8-l02-check-13",
+      "prompt": "Say: 'You're writing a story and want a more exact word than said for a character speaking very quietly so only one person can hear. Which reference would you use, what word might you find, and how would you check it before using it?'",
+      "lookFor": "A thesaurus, which might give whispered or murmured. Then a dictionary to check the meaning and part of speech, to make sure the word says exactly what your child wants.",
+      "ifNotYet": "Revisit g8-l02-l03. Play Reference race from that lesson for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.8.4.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g8-l02-l03"]
+    },
+    {
+      "id": "g8-l02-check-14",
+      "prompt": "Say: 'How are vaccine and immunity related? Then finish the analogy and name the relationship: Seismograph is to earthquakes as rain gauge is to ___.'",
+      "lookFor": "Cause and effect: a vaccine helps cause immunity to a disease. Rainfall (or rain): an instrument and what it measures.",
+      "ifNotYet": "Revisit g8-l02-l06. Play Word line tug-of-war or Analogy chains from that lesson for about a week, writing the bridge sentence before every answer, then redo this standard's items on a new day.",
+      "standards": ["L.8.5.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g8-l02-l06"]
+    },
+    {
+      "id": "g8-l02-check-15",
+      "prompt": "Say: 'The scientist's results were inconclusive, so she ran the experiment again with more plants. Your first guess for inconclusive is excellent. Test it, and give a better meaning.'",
+      "lookFor": "Put excellent in the sentence: if the results were excellent, she wouldn't need to run it again, so the guess fails. In- means not, and conclusive means settling a question, so inconclusive means not clear enough to reach a conclusion. A dictionary confirms it.",
+      "ifNotYet": "Revisit g8-l02-l04. Each day for about a week, choose one word from your child's reading, write a first guess with a number for how sure they are, and test it in the sentence and in the dictionary, then redo this standard's items on a new day.",
+      "standards": ["L.8.4.d"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g8-l02-l04"]
+    },
+    {
+      "id": "g8-l02-check-16",
+      "prompt": "Say: 'Show me your word log. Choose one word marked G and one marked S that you added on your own. Tell me a word in each one's family, and use each word in a sentence about a different subject from the one where you found it.'",
+      "lookFor": "Two self-chosen words, one general and one subject-specific, each with a correct family member and a new sentence that uses the word correctly on a different topic.",
+      "ifNotYet": "Revisit g8-l02-l04. Add one self-chosen word to the word log each school day for two weeks, with its family and a sentence, then redo this standard's items on a new day.",
+      "standards": ["L.8.6"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g8-l02-l04"]
+    },
+    {
+      "id": "g8-l02-check-m1",
+      "prompt": "Say: 'Pre- means before, cede means go, and -ent makes a noun. Make a first guess for precedent from its parts. Then test it in this sentence: The judge's ruling set a precedent that other judges followed for the next fifty years. Keep, adjust or replace your guess.'",
+      "lookFor": "A first guess from the parts, such as something that goes before. The sentence adjusts it: a precedent is an earlier decision or event that is used as an example or rule for later ones. Your child explains that the parts gave the start and the sentence sharpened it.",
+      "ifNotYet": "Revisit g8-l02-l02 and g8-l02-l04. Each day for about a week, find one long word in reading, make a guess from its parts, and test it in the sentence. Then try the mixed item again on a new day.",
+      "standards": ["L.8.4.b", "L.8.4.d"],
+      "lessons": ["g8-l02-l02", "g8-l02-l04"]
+    },
+    {
+      "id": "g8-l02-check-m2",
+      "prompt": "Say: 'Jay refused to wear a coat in the snow, even after he started shivering. Mom said, How resolute of you. Why is this verbal irony? What word does Mom really mean, and how does the connotation of resolute make her comment sharper?'",
+      "lookFor": "Mom uses a word of praise for foolish behavior, so she means the opposite: Jay is being bullheaded or stubborn. Because resolute has such a positive, admiring connotation, using it for shivering in the snow makes the gap between her words and the situation, and so the sarcasm, sharper.",
+      "ifNotYet": "Revisit g8-l02-l05 and g8-l02-l07. Each day for about a week, take one word from the connotation line and use it ironically in a made-up situation, then explain what the speaker really means. Then try the mixed item again on a new day.",
+      "standards": ["L.8.5.a", "L.8.5.c"],
+      "lessons": ["g8-l02-l05", "g8-l02-l07"]
+    }
+  ]
+}

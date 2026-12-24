@@ -1,0 +1,184 @@
+{
+  "id": "g6-r02-l05",
+  "order": 5,
+  "title": "How the parts fit, with tables and diagrams",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.6.5", "RI.6.7"],
+  "objective": "Your child analyzes how particular sentences, paragraphs and sections fit into the overall structure of an article about the Erie Canal and help develop its ideas. They combine information from a diagram of a canal lock and a table of shipping costs and population with the words of the article to build a clear understanding of how the canal worked and what it changed.",
+  "objectiveChild": "I can explain how a section or sentence fits into a whole text, and put information from diagrams and tables together with the words.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The article The Erie Canal: A River Built by Hand, with its diagram and table, printed in large type",
+    "A baking dish",
+    "A bowl",
+    "A stack of books",
+    "A clear plastic container",
+    "A small toy boat or a bottle cap",
+    "A cup",
+    "A drinking straw",
+    "Water",
+    "A towel",
+    "Six sticky notes",
+    "A calculator",
+    "Scissors and a spare copy of the article",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "structure", "meaning": "The way a text is organized into parts and the order of those parts."},
+    {"word": "section", "meaning": "A part of a text, often with its own heading."},
+    {"word": "diagram", "meaning": "A drawing with labels or steps that shows how something works."},
+    {"word": "table", "meaning": "Information arranged in rows and columns so it is easy to compare."},
+    {"word": "canal", "meaning": "A waterway dug by people for boats to travel on."},
+    {"word": "lock", "meaning": "A chamber with gates at both ends that raises or lowers boats by changing the water level."}
+  ],
+  "prerequisites": ["g6-r02-l04", "g5-r02-l04"],
+  "checks": [
+    {
+      "id": "g6-r02-l05-c1",
+      "prompt": "Ask: 'What job does the section Climbing with water do in the article? Why does the article end with \"Clinton's Ditch had become the road west\"?'",
+      "lookFor": "Climbing with water explains how the canal solved the problem of climbing more than 550 feet, with locks. The last sentence turns the critics' insult from A ditch or a dream? around to show how successful the canal became, tying the end to the beginning.",
+      "ifNotYet": "Cover the section with your hand and ask 'What would a reader not understand without it?' Then find Clinton's Ditch earlier in the article and ask 'Who called it that, and why?'",
+      "standards": ["RI.6.5"],
+      "milestone": "Analyzes how a section and a sentence fit into the structure of a text."
+    },
+    {
+      "id": "g6-r02-l05-c2",
+      "prompt": "Ask: 'Use the words, the diagram and the table together. How did the canal work, and what did it change?'",
+      "lookFor": "Locks lift boats by filling with water from the upper canal while the gates are closed (diagram), 83 of them climbing more than 550 feet (text). Shipping a ton of goods dropped from about $100 to about $10 (table); New York City became the busiest port (text) and grew about four times from 1820 to 1850 (table), though immigration also helped (text).",
+      "ifNotYet": "Ask one question at a time and name where to look: 'What does panel 3 of the diagram show? What does the first row of the table say?' Then join the answers into one explanation together.",
+      "standards": ["RI.6.7"],
+      "milestone": "Integrates information from a diagram and a table with the words of a text."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-r02-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How the parts fit, with tables and diagrams",
+        "instructions_parent": "Reread the article, the diagram and the table, with your child reading A ditch or a dream? and Building by hand aloud on their own. Then read each question aloud; your child writes the answers on the lines.",
+        "items": [
+          {"type": "passage", "numbered": true, "figures": {"Diagram: How a lock lifts a boat": {"kind": "figure", "width": 6, "height": 2.3, "shapes": [{"poly": [0.0, 0.77, 1.44, 0.77, 1.44, 1.07, 1.0, 1.07, 1.0, 0.87, 0.0, 0.87], "fill": "ground", "stroke": "none"}, {"rect": [0.0, 0.87, 0.42, 0.4], "fill": "water", "stroke": "none"}, {"rect": [0.47, 0.87, 0.48, 0.4], "fill": "water", "stroke": "none"}, {"rect": [1.0, 1.07, 0.44, 0.7], "fill": "water", "stroke": "none"}, {"line": [0.0, 0.87, 1.0, 0.87, 1.0, 1.07, 1.44, 1.07], "width": 1.2}, {"rect": [0.42, 1.77, 0.05, 0.2], "fill": "wood", "stroke": "dark", "width": 0.8}, {"rect": [0.95, 1.07, 0.05, 0.9], "fill": "wood", "stroke": "dark", "width": 0.8}, {"poly": [0.12, 1.35, 0.42, 1.35, 0.37, 1.24, 0.17, 1.24], "fill": "color", "stroke": "dark", "width": 0.8}, {"rect": [0.22, 1.35, 0.1, 0.07], "fill": "white", "stroke": "dark", "width": 0.6}, {"line": [0.17, 1.57, 0.44, 1.57], "arrow": "end", "width": 1.3, "stroke": "color"}, {"text": "1. Boat enters", "at": [0.72, 0.59], "align": "center", "bold": true, "size": 9.5}, {"text": "Low gates open", "at": [0.72, 0.42], "align": "center", "size": 9}, {"poly": [1.52, 0.77, 2.96, 0.77, 2.96, 1.07, 2.52, 1.07, 2.52, 0.87, 1.52, 0.87], "fill": "ground", "stroke": "none"}, {"rect": [1.52, 0.87, 0.42, 0.4], "fill": "water", "stroke": "none"}, {"rect": [1.99, 0.87, 0.48, 0.4], "fill": "water", "stroke": "none"}, {"rect": [2.52, 1.07, 0.44, 0.7], "fill": "water", "stroke": "none"}, {"line": [1.52, 0.87, 2.52, 0.87, 2.52, 1.07, 2.96, 1.07], "width": 1.2}, {"rect": [1.94, 0.87, 0.05, 1.1], "fill": "wood", "stroke": "dark", "width": 0.8}, {"rect": [2.47, 1.07, 0.05, 0.9], "fill": "wood", "stroke": "dark", "width": 0.8}, {"poly": [2.08, 1.35, 2.38, 1.35, 2.33, 1.24, 2.13, 1.24], "fill": "color", "stroke": "dark", "width": 0.8}, {"rect": [2.18, 1.35, 0.1, 0.07], "fill": "white", "stroke": "dark", "width": 0.6}, {"text": "2. Gates close", "at": [2.24, 0.59], "align": "center", "bold": true, "size": 9.5}, {"text": "Chamber is shut", "at": [2.24, 0.42], "align": "center", "size": 9}, {"poly": [3.04, 0.77, 4.48, 0.77, 4.48, 1.07, 4.04, 1.07, 4.04, 0.87, 3.04, 0.87], "fill": "ground", "stroke": "none"}, {"rect": [3.04, 0.87, 0.42, 0.4], "fill": "water", "stroke": "none"}, {"rect": [3.51, 0.87, 0.48, 0.65], "fill": "water", "stroke": "none"}, {"rect": [4.04, 1.07, 0.44, 0.7], "fill": "water", "stroke": "none"}, {"line": [3.04, 0.87, 4.04, 0.87, 4.04, 1.07, 4.48, 1.07], "width": 1.2}, {"rect": [3.46, 0.87, 0.05, 1.1], "fill": "wood", "stroke": "dark", "width": 0.8}, {"rect": [3.99, 1.07, 0.05, 0.9], "fill": "wood", "stroke": "dark", "width": 0.8}, {"poly": [3.6, 1.6, 3.9, 1.6, 3.85, 1.49, 3.65, 1.49], "fill": "color", "stroke": "dark", "width": 0.8}, {"rect": [3.7, 1.6, 0.1, 0.07], "fill": "white", "stroke": "dark", "width": 0.6}, {"line": [4.17, 1.22, 3.89, 1.22], "arrow": "end", "width": 1.6, "stroke": "#2f6db5"}, {"line": [3.75, 1.77, 3.75, 2.04], "arrow": "end", "width": 1.3, "stroke": "color"}, {"text": "3. Water flows in", "at": [3.76, 0.59], "align": "center", "bold": true, "size": 9.5}, {"text": "The boat rises", "at": [3.76, 0.42], "align": "center", "size": 9}, {"poly": [4.56, 0.77, 6.0, 0.77, 6.0, 1.07, 5.56, 1.07, 5.56, 0.87, 4.56, 0.87], "fill": "ground", "stroke": "none"}, {"rect": [4.56, 0.87, 0.42, 0.4], "fill": "water", "stroke": "none"}, {"rect": [5.03, 0.87, 0.48, 0.9], "fill": "water", "stroke": "none"}, {"rect": [5.56, 1.07, 0.44, 0.7], "fill": "water", "stroke": "none"}, {"line": [4.56, 0.87, 5.56, 0.87, 5.56, 1.07, 6.0, 1.07], "width": 1.2}, {"rect": [4.98, 0.87, 0.05, 1.1], "fill": "wood", "stroke": "dark", "width": 0.8}, {"rect": [5.51, 1.77, 0.05, 0.2], "fill": "wood", "stroke": "dark", "width": 0.8}, {"poly": [5.63, 1.85, 5.93, 1.85, 5.88, 1.74, 5.68, 1.74], "fill": "color", "stroke": "dark", "width": 0.8}, {"rect": [5.73, 1.85, 0.1, 0.07], "fill": "white", "stroke": "dark", "width": 0.6}, {"line": [5.68, 2.07, 5.95, 2.07], "arrow": "end", "width": 1.3, "stroke": "color"}, {"text": "4. Boat leaves", "at": [5.28, 0.59], "align": "center", "bold": true, "size": 9.5}, {"text": "High gates open", "at": [5.28, 0.42], "align": "center", "size": 9}, {"text": "low side", "at": [0.02, 2.1], "size": 8, "color": "soft"}, {"text": "high side", "at": [1.44, 2.1], "align": "right", "size": 8, "color": "soft"}, {"text": "To lower a boat, the steps run the other way: water is let out of the chamber into the lower canal.", "at": [3.0, 0.2], "align": "center", "size": 9}]}}},
+          {"type": "problem", "text": "What problem does the opening paragraph describe?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What job does the section A ditch or a dream? do in the article?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why does the author include the nickname \"Clinton's Ditch\" in that section, and how does the last sentence of the article use it again?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What job does the section Climbing with water do? Why does it come after Building by hand?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Tariq rides a tour boat through a canal lock on vacation. Using the diagram, explain what happens between step 2 and step 4 that makes his boat rise.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "According to the diagram, how would a lock lower a boat that is going down toward the Hudson?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Oksana visits Lockport and sees the old stone locks. What does the article tell her about them that the diagram does not?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A Buffalo farmer ships one ton of wheat to New York City in 1817 and another ton in 1826. Using the table, about how much less did the second shipment cost?", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "Nalani is making a poster for a history fair. By about how many people did New York City grow from 1820 to 1850? Round to the nearest thousand.", "answer": "box", "work": 0.9, "box_width": 1.8},
+          {"type": "write", "text": "Write a paragraph explaining how the canal changed New York, using at least one piece of information from the words and one from the table. Include the article's warning about the city's growth.", "lines": 6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read The Erie Canal: A River Built by Hand, its diagram and its table together before this game. Your child names the jobs of a section and a sentence, orders the lock diagram, reads the table and sorts information by where it comes from.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Each section and sentence has a job in the whole text. Diagrams show how, and tables show how much.",
+        "show": {"text": "Words + diagram + table = the full picture"}
+      },
+      {
+        "type": "choose",
+        "say": "What job does the opening paragraph do in the article?",
+        "options": [
+          {"text": "It describes the canal's opening day."},
+          {"text": "It explains how a lock works."},
+          {"text": "It presents the problem the canal was built to solve."}
+        ],
+        "answer": 2,
+        "hints": [
+          "What stood between the farms in the west and the cities in the east?",
+          "The rest of the article tells how people solved something. What did the opening set up?"
+        ],
+        "praise": "Yes. The whole article answers the problem the opening describes."
+      },
+      {
+        "type": "choose",
+        "say": "Why does the author include Jefferson calling the plan little short of madness?",
+        "options": [
+          {"text": "To show that Jefferson designed the canal"},
+          {"text": "To show how doubtful the plan seemed, so its success seems bigger"},
+          {"text": "To explain why the canal was 40 feet wide"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Did Jefferson think the plan was a good idea?",
+          "Later the canal is a great success. How does an early doubt make that ending stronger?"
+        ],
+        "praise": "Right. The doubts build tension that the ending pays off."
+      },
+      {
+        "type": "order",
+        "say": "Put the steps of the lock diagram in order for lifting a boat.",
+        "items": [
+          {"text": "The boat floats in through the open low gates."},
+          {"text": "The low gates close behind the boat."},
+          {"text": "Water pours in from the upper canal, and the boat rises."},
+          {"text": "The high gates open, and the boat floats out."}
+        ],
+        "hints": [
+          "Where is the boat before it can rise: inside the lock or outside it?",
+          "The water must stay in the chamber while it fills. Which gates have to close first?"
+        ],
+        "praise": "Well done. You read the diagram step by step."
+      },
+      {
+        "type": "choose",
+        "say": "Use the table. About how many times cheaper was it to ship a ton of goods after the canal?",
+        "options": [
+          {"text": "About 10 times cheaper"},
+          {"text": "About 2 times cheaper"},
+          {"text": "About 90 times cheaper"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Find the cost before and the cost after in the first table.",
+          "Divide the cost before by the cost after."
+        ],
+        "praise": "Yes. The words say prices dropped sharply, and the table shows by how much."
+      },
+      {
+        "type": "sort",
+        "say": "Where does each piece of information come from: the words or the table?",
+        "bins": [{"text": "The words of the article"}, {"text": "The table"}],
+        "items": [
+          {"text": "Mules pulled the boats along a towpath.", "bin": 0},
+          {"text": "The canal needed 83 locks.", "bin": 0},
+          {"text": "New York City had 515,547 people in 1850.", "bin": 1},
+          {"text": "Shipping a ton of goods cost about $10 after the canal.", "bin": 1}
+        ],
+        "hints": [
+          "Is it a number in a row and column, or a fact in a sentence?",
+          "Check the table: which of these numbers appear in it?"
+        ],
+        "praise": "Nice sorting. Knowing where information lives helps you put it together."
+      },
+      {
+        "type": "choose",
+        "say": "The words say New York City became the busiest port. What does the table add?",
+        "options": [
+          {"text": "That the canal was 363 miles long"},
+          {"text": "That the city's population grew about four times from 1820 to 1850"},
+          {"text": "That immigrants caused all of the growth"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Which choice is shown by numbers in the second table?",
+          "Compare the population in 1820 with the population in 1850."
+        ],
+        "praise": "Exactly. The table shows how much the city grew, and the words remind you why it may have."
+      },
+      {
+        "type": "done",
+        "say": "You explained how the parts fit together and joined the words, the diagram and the table!",
+        "offscreen": "Find a chart or diagram on a package or in a book. Tell your grown-up one thing it shows that the words don't."
+      }
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "g5-s03",
+  "number": 62,
+  "title": "Earth's systems and water",
+  "theme": "How do land, water, air and life work together? Model how Earth's systems change each other, graph where the planet's water really is, design and compare ways to clean it, and find out how communities use science to protect the places they love.",
+  "lessons": ["g5-s03-l01", "g5-s03-l02", "g5-s03-l03", "g5-s03-l04"],
+  "guide": [{"heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true}, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g5-s03-check-01",
+      "prompt": "Say: 'Draw a beach with dunes and grass on a windy day. Show me all four systems, and three things that one of them does to another.'",
+      "lookFor": "Land, water, air and life are all there, with three actions such as wind moves sand, grass holds sand, waves wear down the shore.",
+      "ifNotYet": "Revisit g5-s03-l01. Spend five minutes at a window each day and find one arrow with a verb.",
+      "standards": ["5-ESS2-1"],
+      "lessons": ["g5-s03-l01"]
+    },
+    {
+      "id": "g5-s03-check-02",
+      "prompt": "Point to the full pitcher. Say: 'This is all the water on Earth. With the teaspoon, show me the fresh water. Then split it into ice, groundwater and the rest.'",
+      "lookFor": "About 5 teaspoons fresh: about 3 1/2 of ice, about 1 1/2 of groundwater, and a few drops for the rest.",
+      "ifNotYet": "Revisit g5-s03-l02. Have your child do the pitcher model for a new person every few days.",
+      "standards": ["5-ESS2-2"],
+      "lessons": ["g5-s03-l02"]
+    },
+    {
+      "id": "g5-s03-check-03",
+      "prompt": "Say: 'A garden needs rain barrels. The red one holds 50 gallons and costs 60 dollars. The blue one holds 30 gallons and costs 20 dollars. The garden needs at least 80 gallons, and you have 100 dollars. Give me two plans and tell me which is better.'",
+      "lookFor": "For example, 1 red and 1 blue holds 80 gallons for 80 dollars; 3 blue hold 90 gallons for 60 dollars. Both work. Three blue cost less and hold more.",
+      "ifNotYet": "Revisit g5-s03-l03. Compare two ways to do a small job at home each day, with one goal and one limit.",
+      "standards": ["3-5-ETS1-2"],
+      "lessons": ["g5-s03-l03"]
+    },
+    {
+      "id": "g5-s03-check-04",
+      "prompt": "Say: 'Tell me the story of a community that helped its water or wildlife. What did they notice, and how do they know whether it worked?'",
+      "lookFor": "A true example, such as the Elwha dams or New York's oysters, with something noticed and something counted afterward.",
+      "ifNotYet": "Revisit g5-s03-l04. Tell the river story again with the four steps on cards.",
+      "standards": ["5-ESS3-1"],
+      "lessons": ["g5-s03-l04"]
+    },
+    {
+      "id": "g5-s03-check-05",
+      "prompt": "Say: 'Wet wind blows in from the sea and hits a mountain. Tell me what happens to the air, the water, the land and the living things.'",
+      "lookFor": "The air rises and cools, the water vapor turns to rain, rain wears down the rock and soaks the soil, and forests grow on the rainy side.",
+      "ifNotYet": "Revisit g5-s03-l01. Do the bowl model again and tell the story of one drop.",
+      "standards": ["5-ESS2-1"],
+      "lessons": ["g5-s03-l01"]
+    },
+    {
+      "id": "g5-s03-check-06",
+      "prompt": "Give out squared paper. Say: 'Fresh water: ice 69 percent, groundwater 30 percent, everything else 1 percent. Make a bar graph. What does 100 percent stand for here?'",
+      "lookFor": "Three labeled bars that match the numbers. 100 percent is all of the fresh water, not all of Earth's water.",
+      "ifNotYet": "Revisit g5-s03-l02. Draw both graphs side by side and ask 'A hundred percent of what?' about each.",
+      "standards": ["5-ESS2-2"],
+      "lessons": ["g5-s03-l02"]
+    },
+    {
+      "id": "g5-s03-check-07",
+      "prompt": "Say: 'Hikers pour pond water through a clean sock and some sand. It comes out clear. What did the filter do, what didn't it do, and how do towns deal with that?'",
+      "lookFor": "It caught the mud and bits. It didn't stop germs. Towns also let the bits clump and sink, and add something that kills germs.",
+      "ifNotYet": "Revisit g5-s03-l03. Compare a glass of clear salt water with plain water, and talk about what a filter can't catch.",
+      "standards": ["5-ESS3-1"],
+      "lessons": ["g5-s03-l03"]
+    },
+    {
+      "id": "g5-s03-check-08",
+      "prompt": "Say: 'A company says its new road won't hurt the frogs in a marsh. What two other sources would you look for, and what would you ask them?'",
+      "lookFor": "Sources that don't depend on the company, such as a biologist's frog counts or people who live there, with a question such as 'How many frogs were there before?'",
+      "ifNotYet": "Revisit g5-s03-l04. Take one small question a day, find two answers, and ask who says so.",
+      "standards": ["5-ESS3-1"],
+      "lessons": ["g5-s03-l04"]
+    },
+    {
+      "id": "g5-s03-check-m1",
+      "prompt": "Say: 'A town on the coast gets all its water from wells. More people move in, and the wells are dropping. Explain why the sea can't simply replace the wells. Then give me two solutions, and compare them.'",
+      "lookFor": "Sea water is salty and hard to clean. Two solutions, such as using less water and collecting rain, compared by cost, time or how much water they give.",
+      "ifNotYet": "Revisit g5-s03-l02 and g5-s03-l03. Work out the tank problem again, then compare two ways to make the water last.",
+      "standards": ["5-ESS2-2", "3-5-ETS1-2"],
+      "lessons": ["g5-s03-l02", "g5-s03-l03"]
+    },
+    {
+      "id": "g5-s03-check-m2",
+      "prompt": "Say: 'A hill was cleared of trees. Now the creek below is brown after every rain, and people see fewer fish. Which systems are changing each other? What could the community measure, and what could they try?'",
+      "lookFor": "Life (trees) is gone, so water carries land (soil) into the creek, and that harms life (fish). Measure mud or fish, try replanting or a barrier, and then measure again.",
+      "ifNotYet": "Revisit g5-s03-l01 and g5-s03-l04. Draw the hill with arrows first, then go through notice, measure, try, check.",
+      "standards": ["5-ESS2-1", "5-ESS3-1"],
+      "lessons": ["g5-s03-l01", "g5-s03-l04"]
+    }
+  ]
+}

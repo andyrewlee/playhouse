@@ -1,0 +1,106 @@
+{
+  "id": "g8-m06",
+  "number": 6,
+  "title": "What a function is",
+  "theme": "Learn that a function gives exactly one output for each input, see its graph as the set of its ordered pairs, understand why y = mx + b always makes a straight line, prove that functions such as A = s² are not linear, and compare functions shown as equations, tables, graphs and words, with tiles, grid paper, phone plans and draining tanks.",
+  "lessons": ["g8-m06-l01", "g8-m06-l02", "g8-m06-l03", "g8-m06-l04", "g8-m06-l05"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g8-m06-check-01",
+      "prompt": "Write two tables. Table 1: x 3, 5, 3, 7 and y 2, 4, 2, 6. Table 2: x 1, 2, 1, 3 and y 4, 5, 6, 7. Say: 'Which table shows y as a function of x? Prove it.'",
+      "lookFor": "Table 1 is a function: the input 3 appears twice, but both times with the output 2. Table 2 is not: the input 1 goes to 4 and also to 6. Your child explains that a repeated input is only a problem when its outputs differ.",
+      "ifNotYet": "Revisit g8-m06-l01. Draw a mapping diagram for each table and look for an input with two arrows leaving it. Test one table a day for a week, then ask again.",
+      "standards": ["8.F.A.1"],
+      "lessons": ["g8-m06-l01"]
+    },
+    {
+      "id": "g8-m06-check-02",
+      "prompt": "Say: 'For y = −4x + 9, what are m and b? Make a table for x = 0, 1, 2 and 3. Explain why the graph is a straight line.'",
+      "lookFor": "m = −4 and b = 9. The outputs are 9, 5, 1 and −3. Each time x goes up 1, y goes down 4, the same amount every step, so the points lie on a straight line that crosses the y-axis at (0, 9).",
+      "ifNotYet": "Revisit g8-m06-l03. Add a 'change in y' column to the table and find where that number is in the equation. Do one equation a day for a week, then ask again.",
+      "standards": ["8.F.A.3", "MP7"],
+      "lessons": ["g8-m06-l03"]
+    },
+    {
+      "id": "g8-m06-check-03",
+      "prompt": "Write Function A: y = 3x + 12. Draw Function B as a straight line through (0, 4) and (2, 14). Say: 'Which has the greater rate of change? The greater initial value? Which is greater when x is 6?'",
+      "lookFor": "B's rate is (14 − 4) ÷ 2 = 5, greater than A's 3. A's initial value, 12, is greater than B's, 4. At x = 6, A is 30 and B is 34, so B is greater. (They are equal at x = 4, where both are 24.)",
+      "ifNotYet": "Revisit g8-m06-l05. Fill in a 'rate' and 'start' chart for both functions before comparing, and write B as an equation. Compare one pair a day for a week, then ask again.",
+      "standards": ["8.F.A.2"],
+      "lessons": ["g8-m06-l05"]
+    },
+    {
+      "id": "g8-m06-check-04",
+      "prompt": "Say: 'Is the point (−2, 7) on the graph of y = 1 − 3x? Is (3, −10)?' Then draw a U shape lying on its side, through (0, 0), (1, 1), (1, −1), (4, 2) and (4, −2), and say: 'Does this graph show y as a function of x?'",
+      "lookFor": "(−2, 7) is on the graph, because 1 − 3 × (−2) = 7. (3, −10) is not, because the input 3 gives −8. The sideways U is not a function: an up-and-down line through x = 1 touches (1, 1) and (1, −1).",
+      "ifNotYet": "Revisit g8-m06-l02. Check each point by putting its input into the rule, and slide a ruler held straight up and down across each graph. Do two points and one graph a day for a week, then ask again.",
+      "standards": ["8.F.A.1", "MP2"],
+      "lessons": ["g8-m06-l02"]
+    },
+    {
+      "id": "g8-m06-check-05",
+      "prompt": "Write four functions: V = s³, P = 4s, y = 10/x and y = 2(x − 5). Say: 'Which are not linear? Prove it for one of them with three points.'",
+      "lookFor": "V = s³ and y = 10/x are not linear. P = 4s is linear, and y = 2(x − 5) is y = 2x − 10, also linear. A proof such as (1, 1), (2, 8) and (3, 27) for V = s³, where the changes 7 and 19 are not equal.",
+      "ifNotYet": "Revisit g8-m06-l04. Try to rewrite each equation as y = mx + b first; for the ones that fail, make a table for 1, 2 and 3 and compare the changes. Sort two equations a day for a week, then ask again.",
+      "standards": ["8.F.A.3"],
+      "lessons": ["g8-m06-l04"]
+    },
+    {
+      "id": "g8-m06-check-06",
+      "prompt": "Say: 'Is each a function? Each book in a library to its number of pages. Each number of pages to the books with that many pages.' Then: 'The rule is y = x² − 3. Find the outputs for −2, 0 and 2. Is it a function?'",
+      "lookFor": "Book to pages: yes, each book has one number of pages. Pages to books: no, many books can have 200 pages. The outputs are 1, −3 and 1; it is a function, since −2 and 2 sharing the output 1 is allowed.",
+      "ifNotYet": "Revisit g8-m06-l01. For each rule, pick one input and ask 'Could it have two outputs?' For the equation, square first, then subtract. Do one rule a day for a week, then ask again.",
+      "standards": ["8.F.A.1", "MP6"],
+      "lessons": ["g8-m06-l01"]
+    },
+    {
+      "id": "g8-m06-check-07",
+      "prompt": "Write the table x 0, 3, 6, 9 and y 2, 8, 14, 20. Say: 'Is this a linear function? If so, write it as y = mx + b. Then write 5x + y = 3 in the form y = mx + b.'",
+      "lookFor": "Yes: y goes up 6 every time x goes up 3, so m = 6 ÷ 3 = 2, and b = 2, giving y = 2x + 2. 5x + y = 3 becomes y = −5x + 3.",
+      "ifNotYet": "Revisit g8-m06-l03. Write the change in x and the change in y between rows and divide. Solve for y one step at a time. Do one table and one rewrite a day for a week, then ask again.",
+      "standards": ["8.F.A.3"],
+      "lessons": ["g8-m06-l03"]
+    },
+    {
+      "id": "g8-m06-check-08",
+      "prompt": "Say: 'Candle A is 24 cm tall and burns down 3 cm an hour. Candle B is shown by the table hours 0, 2, 4 and height 18, 14, 10 cm. Which candle burns faster? Which is taller after 4 hours? When are they the same height?'",
+      "lookFor": "Candle A burns faster: 3 cm an hour against 2 cm an hour for B (14 − 18 = −4 over 2 hours). After 4 hours, A is 12 cm and B is 10 cm, so A is taller. They are both 6 cm tall after 6 hours.",
+      "ifNotYet": "Revisit g8-m06-l05. Write each candle's start and change per hour, with the sign, and make a table for both for 0 to 8 hours. Compare one pair a day for a week, then ask again.",
+      "standards": ["8.F.A.2", "MP4"],
+      "lessons": ["g8-m06-l05"]
+    },
+    {
+      "id": "g8-m06-check-09",
+      "prompt": "Plot (0, 200), (1, 450), (2, 600) and (3, 450) and join them with a smooth curve, hours across and meters above sea level up. Say: 'This shows a hiker's height on a mountain trail. What does (2, 600) mean? Is height a function of time? At what times is the hiker 450 meters up?'",
+      "lookFor": "(2, 600) means that 2 hours into the hike, the hiker is 600 meters above sea level. Yes, it is a function: each time has exactly one height. The hiker is 450 meters up at 1 hour and at 3 hours; two inputs sharing an output is allowed.",
+      "ifNotYet": "Revisit g8-m06-l02. Use the frame 'after ___ hours, the hiker is ___ meters up' for each point, and slide a ruler held up and down across the graph. Read one story graph a day for a week, then ask again.",
+      "standards": ["8.F.A.1"],
+      "lessons": ["g8-m06-l02"]
+    },
+    {
+      "id": "g8-m06-check-10",
+      "prompt": "Say: 'Is the table x 0, 1, 2, 3 and y 1, 3, 9, 27 a linear function? Is y = 4(x + 1) − x a linear function? Convince me.'",
+      "lookFor": "The table is not linear: y goes up 2, then 6, then 18, which are not equal (each y is 3 times the one before). y = 4(x + 1) − x is linear: it is 4x + 4 − x = 3x + 4.",
+      "ifNotYet": "Revisit g8-m06-l04. Write the change column for every table, and use the distributive property and combine like terms before deciding about an equation. Do one of each a day for a week, then ask again.",
+      "standards": ["8.F.A.3", "MP3"],
+      "lessons": ["g8-m06-l04"]
+    },
+    {
+      "id": "g8-m06-check-m1",
+      "prompt": "Write two lists of points. List 1: (−2, 4), (−1, 1), (0, 0), (1, 1), (2, 4). List 2: (1, 1), (1, −1), (4, 2), (4, −2). Say: 'Is each list a function? For any that is a function, is it a linear function? Convince me.'",
+      "lookFor": "List 1 is a function, since each input has one output, but it is not linear: from x = 0 to 1, y goes up 1, and from 1 to 2 it goes up 3 (it is y = x²). List 2 is not a function at all, since 1 and 4 each have two outputs, so it cannot be a linear function.",
+      "ifNotYet": "Revisit g8-m06-l01 and g8-m06-l04. For a week, test one list a day in two steps: first 'does any input have two outputs?', then, if it is a function, 'are the changes in y equal for equal steps in x?' Then try the item again.",
+      "standards": ["8.F.A.1", "8.F.A.3", "MP3"],
+      "lessons": ["g8-m06-l01", "g8-m06-l04"]
+    },
+    {
+      "id": "g8-m06-check-m2",
+      "prompt": "Write Function A: 2x + y = 10. Write Function B as the table x 0, 1, 2 and y −3, 0, 3. Say: 'Write A in the form y = mx + b. Is B linear? Compare the rates of change and the initial values. Which function is greater at x = 1? At x = 4?'",
+      "lookFor": "A is y = −2x + 10: rate −2, initial value 10. B is linear, y = 3x − 3: rate 3, initial value −3. B has the greater rate and A the greater initial value. At x = 1, A is 8 and B is 0, so A is greater. At x = 4, A is 2 and B is 9, so B is greater.",
+      "ifNotYet": "Revisit g8-m06-l03 and g8-m06-l05. For a week, rewrite one equation a day as y = mx + b, then compare it with a table using a 'rate' and 'start' chart. Then try the item again.",
+      "standards": ["8.F.A.3", "8.F.A.2"],
+      "lessons": ["g8-m06-l03", "g8-m06-l05"]
+    }
+  ]
+}

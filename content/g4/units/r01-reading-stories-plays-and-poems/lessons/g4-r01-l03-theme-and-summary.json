@@ -1,0 +1,172 @@
+{
+  "id": "g4-r01-l03",
+  "order": 3,
+  "title": "Theme and summary",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.4.2"],
+  "objective": "Your child works out a theme of a story and of a poem from the details in the text, and explains which details show it. They summarize the story in a few sentences: the key events in order, in their own words, without small details or opinions.",
+  "objectiveChild": "I can find a theme of a story or poem from its details, and summarize the story in a few sentences.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The story The Corner Garden and the poem Small Things, printed in large type",
+    "Eight paper strips",
+    "A bowl",
+    "A sheet of paper for the theme ladder",
+    "A highlighter",
+    "A pencil",
+    "Index cards",
+    "Slips of paper",
+    "A kitchen timer"
+  ],
+  "vocabulary": [
+    {"word": "theme", "meaning": "A big idea or lesson about life that a story or poem shows, which could fit many stories."},
+    {"word": "topic", "meaning": "What a text is about, in a word or two, such as gardens or friendship."},
+    {"word": "summary", "meaning": "A short retelling of only the most important events, in order, in your own words."},
+    {"word": "key detail", "meaning": "An event or fact the story needs, which helps show its theme."},
+    {"word": "opinion", "meaning": "What someone thinks or feels about something; it does not belong in a summary."}
+  ],
+  "prerequisites": ["g4-r01-l02", "g3-r01-l03"],
+  "checks": [
+    {
+      "id": "g4-r01-l03-c1",
+      "prompt": "Ask: 'What is a theme of The Corner Garden? Which details from the story show it?'",
+      "lookFor": "A theme written as a lesson about life, such as 'One person can start a change, and when others join in, small efforts grow into something big.' Details: Mr. Ortiz starts planting alone; Priya, Dev and Mrs. Kim join; the garden brings neighbors together; his last line about a seed and a whole street.",
+      "ifNotYet": "Separate topic from theme: 'The topic is a garden. What does the story teach about people?' Then ask 'What happened because Mr. Ortiz started? Who joined?'",
+      "standards": ["RL.4.2"],
+      "milestone": "States a theme as a lesson about life and supports it with two details."
+    },
+    {
+      "id": "g4-r01-l03-c2",
+      "prompt": "Ask: 'Summarize The Corner Garden in four or five sentences.'",
+      "lookFor": "The key events in order, in your child's words: Mr. Ortiz starts planting in an empty lot full of glass and weeds; Priya helps clean it up; others join, bringing water and plants; by summer the garden grows and the neighbors become friends; Mr. Ortiz explains that one person can start, but it takes a whole street. No opinions and no small details like the red lanterns.",
+      "ifNotYet": "Lay out five paper strips with the key events, mixed up. Your child orders them, then summarizes from the strips, then without them.",
+      "standards": ["RL.4.2"],
+      "milestone": "Summarizes a story in order with only key events and no opinions."
+    },
+    {
+      "id": "g4-r01-l03-c3",
+      "prompt": "Ask: 'What is a theme of the poem Small Things? Which lines show it?'",
+      "lookFor": "Small efforts add up to something big when they are joined together. Lines: one raindrop can't fill a pail, but drop by drop the pail grows deep; stick by stick the nest is made.",
+      "ifNotYet": "Compare the two stanzas: 'What can one thing alone not do? What happens when many come together?'",
+      "standards": ["RL.4.2"],
+      "milestone": "States the theme of a poem and points to the lines that show it."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-r01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Theme and summary",
+        "instructions_parent": "Your child rereads The Corner Garden and the poem Small Things first, reading the poem aloud alone. Read each question aloud; your child answers out loud, pointing to the words in the text, then writes a short answer on the lines.",
+        "items": [
+          {"type": "passage", "part": "The Corner Garden"},
+          {"type": "info", "title": "Small Things", "text": "A raindrop alone can't fill a pail,\none footstep makes no trail,\na single stick won't build a nest,\none voice can't sing the rest.\n\nBut drop by drop, the pail grows deep,\nand step by step, the trail we keep,\nand stick by stick, the nest is made,\nand voice by voice, the song is played."},
+          {"type": "problem", "text": "What is the topic of The Corner Garden, in a word or two?", "answer": "box", "box_width": 2.2},
+          {"type": "problem", "text": "Hiroshi tells his mom about a movie: \"It was SO good. First a robot wakes up, and its eyes are blue, and it has a squeaky wheel, and...\" Name two things Hiroshi is doing that a summary should not do.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why does Priya help, even though she thinks nothing will grow? Use a detail.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name three people who join Mr. Ortiz, and what each brings or does.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Amara practices her new piano piece for ten minutes every day for a month. At the recital she plays it without one mistake. Write a theme for this tiny story in one sentence.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "State a theme of The Corner Garden in one sentence. Give two details that show it.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Summarize the story in four or five sentences.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Which of these belongs in a summary: \"Tomatoes hung like red lanterns\" or \"Neighbors joined in and the garden grew\"? Why?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What is a theme of Small Things? Which lines show it?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "How are the theme of the story and the theme of the poem alike?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read The Corner Garden and Small Things together before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A theme is a lesson about life that a story shows. A summary tells only the key events, in order, in your own words.",
+        "show": {"text": "Theme: the big idea. Summary: the key events."}
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence states a theme of The Corner Garden?",
+        "options": [
+          {"text": "Beans can climb strings up a fence."},
+          {"text": "One person can start a change, and people working together make it grow."},
+          {"text": "Empty lots are full of broken glass."}
+        ],
+        "answer": 1,
+        "hints": [
+          "A theme is a lesson for people, not a fact about gardens. Which choice could fit many stories?",
+          "Think about Mr. Ortiz's last words, about one person and a whole street."
+        ],
+        "praise": "Yes. That lesson about people could fit many stories, not just this one."
+      },
+      {
+        "type": "choose",
+        "say": "Which detail best supports that theme?",
+        "options": [
+          {"text": "The lot was at the corner of Pine and Third."},
+          {"text": "The sun went down behind the bean poles."},
+          {"text": "Dev carried water, Mrs. Kim brought tomato plants, and neighbors began to trade recipes."}
+        ],
+        "answer": 2,
+        "hints": [
+          "The theme is about people joining in. Which detail is about people joining in?",
+          "Look at what happened on the second and third Saturdays."
+        ],
+        "praise": "Right. That detail shows others joining what one person started."
+      },
+      {
+        "type": "order",
+        "say": "Put the key events of a summary of The Corner Garden in order.",
+        "items": [
+          {"text": "Mr. Ortiz starts planting beans in an empty lot."},
+          {"text": "Priya helps him pick up the broken glass."},
+          {"text": "Dev and Mrs. Kim join in."},
+          {"text": "The garden grows, and the neighbors become friends."},
+          {"text": "Mr. Ortiz explains why he started."}
+        ],
+        "hints": [
+          "Who was in the lot first, before anyone else came?",
+          "His explanation comes on an evening in August, at the very end."
+        ],
+        "praise": "Yes. Those are the key events, in order."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence does NOT belong in a summary of the story?",
+        "options": [
+          {"text": "I think this is the best story ever."},
+          {"text": "Neighbors join in, and the garden brings the street together."},
+          {"text": "Mr. Ortiz starts a garden in an empty lot."}
+        ],
+        "answer": 0,
+        "hints": [
+          "A summary tells what happened in the story. Does every choice tell what happened?",
+          "Which sentence tells what someone thinks about the story, instead of what happens in it?"
+        ],
+        "praise": "Right. Opinions don't go in a summary."
+      },
+      {
+        "type": "choose",
+        "say": "What is a theme of the poem Small Things?",
+        "options": [
+          {"text": "Birds build nests out of sticks."},
+          {"text": "Small efforts add up to something big when they are joined together."},
+          {"text": "Rain is good for filling pails."}
+        ],
+        "answer": 1,
+        "hints": [
+          "The first stanza is about one thing alone. What is the second stanza about?",
+          "Drop by drop, step by step, stick by stick. What do all of these show?"
+        ],
+        "praise": "Yes. The poem and the story share a big idea."
+      },
+      {
+        "type": "done",
+        "say": "You found themes in a story and a poem and summarized the story!",
+        "offscreen": "After your next show or movie, summarize it for someone at home in three sentences, then tell them its theme."
+      }
+    ]
+  }
+}

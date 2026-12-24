@@ -1,0 +1,147 @@
+{
+  "id": "k1-u01-m2",
+  "order": 2,
+  "title": "Color Sort",
+  "strand": "math",
+  "domain": "sorting",
+  "week": 2,
+  "standards": ["K.MD.B.3"],
+  "skills": ["md-sort-classify", "lv-categories"],
+  "foundations": ["P-SCI 3", "P-LC 7"],
+  "objective": "Sorts objects into two groups by color.",
+  "objectiveChild": "Red things go here. Yellow things go there. Let's sort!",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "color sort mats and picture cards (to print)",
+    "counters (to print)",
+    "2 bowls",
+    "6 to 8 red and yellow toys",
+    "My Color Sort page (to print)",
+    "red and yellow crayons",
+    "music for freeze dance"
+  ],
+  "manipulatives": ["color-sort-mats", "counters"],
+  "vocabulary": ["sort", "group", "color", "red", "yellow", "belongs"],
+  "review": ["k1-u01-m1"],
+  "prerequisites": ["k1-u01-m1"],
+  "checks": [
+    {
+      "id": "k1-u01-m2-check",
+      "prompt": "at tidy-up time, mix 6 things, 3 red and 3 yellow, with one starter in each bowl. Say: Can you sort these into red and yellow?",
+      "lookFor": "your child sorts all 6, or fixes any mistake themselves when you ask them to check.",
+      "ifNotYet": "Not yet looks like: your child drops things in at random or puts all in one bowl. If they got it, add a third color. If not yet, sort 4 identical blocks on review days, each held next to the starter.",
+      "standards": ["K.MD.B.3"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u01-m2.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "My Color Sort",
+        "skill_ids": ["md-sort-classify", "lv-categories"],
+        "instruction_for_parent": "Talk about each picture's color. Under it are two boxes, one with a red dot, one with a yellow dot. Your child colors the matching box.",
+        "layout": "grid",
+        "items": [
+          {
+            "pictures": ["strawberry"],
+            "colors": ["red", "yellow"],
+            "answer": "red",
+            "task": "color the red box"
+          },
+          {
+            "pictures": ["banana"],
+            "colors": ["red", "yellow"],
+            "answer": "yellow",
+            "task": "color the yellow box"
+          },
+          {
+            "pictures": ["apple"],
+            "colors": ["red", "yellow"],
+            "answer": "red",
+            "task": "color the red box"
+          },
+          {
+            "pictures": ["sun"],
+            "colors": ["red", "yellow"],
+            "answer": "yellow",
+            "task": "color the yellow box"
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child with one red and one yellow toy. Today: sorting into two color groups.",
+    "screens": [
+      {
+        "type": "place",
+        "say": "Red strawberry. Drag it to the red bowl.",
+        "hints": [
+          "Hmm, let's look again.",
+          "Is the strawberry red or yellow?",
+          "Red goes here. Watch, then you slide it to red."
+        ],
+        "praise": "You put the red strawberry with the red things!",
+        "parentCard": "Point to your child's red toy. Ask: What else is red?",
+        "items": [{"picture": "strawberry", "name": "the strawberry"}],
+        "spots": [
+          {"picture": "bowl-red", "name": "the red bowl"},
+          {"picture": "bowl-yellow", "name": "the yellow bowl"}
+        ],
+        "answer": [0]
+      },
+      {
+        "type": "place",
+        "say": "Yellow banana. Where does it go?",
+        "hints": [
+          "Hmm, let's look again.",
+          "Look at the banana. What color is it?",
+          "Yellow goes here. Watch, then you slide it to yellow."
+        ],
+        "praise": "Yellow banana, yellow bowl. You sorted it!",
+        "parentCard": "Ask: Do you like bananas?",
+        "items": [{"picture": "banana", "name": "the banana"}],
+        "spots": [
+          {"picture": "bowl-red", "name": "the red bowl"},
+          {"picture": "bowl-yellow", "name": "the yellow bowl"}
+        ],
+        "answer": [1]
+      },
+      {
+        "type": "place",
+        "say": "Here is an apple. Where does it go?",
+        "hints": [
+          "Hmm, let's look again.",
+          "Is it the same color as the strawberry?",
+          "The apple is red. Watch, then you slide it to red."
+        ],
+        "praise": "You sorted the red apple with the red strawberry.",
+        "parentCard": "Ask: How many red things now? Count them together.",
+        "items": [{"picture": "apple", "name": "the apple"}],
+        "spots": [
+          {"picture": "bowl-red", "name": "the red bowl"},
+          {"picture": "bowl-yellow", "name": "the yellow bowl"}
+        ],
+        "answer": [0]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Tell your grown-up something yellow.",
+        "hints": [
+          "Let's look at the yellow bowl again.",
+          "Look around the room. What is yellow?",
+          "The sun is yellow. Now you tell one."
+        ],
+        "praise": "You named something yellow!",
+        "parentCard": "Repeat your child's word: Yes, the banana is yellow. Tap thumbs-up when they name one."
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's sort real toys by color.",
+        "offscreen": "Toy color sort"
+      }
+    ]
+  }
+}

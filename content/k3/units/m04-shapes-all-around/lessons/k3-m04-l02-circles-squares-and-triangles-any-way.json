@@ -1,0 +1,335 @@
+{
+  "id": "k3-m04-l02",
+  "order": 2,
+  "title": "Circles, squares and triangles, any way they turn",
+  "strand": "math",
+  "domain": "Math",
+  "week": 10,
+  "standards": ["K.G.A.2", "PK.CS"],
+  "objective": "Your child names circles, squares and triangles in any size and any orientation (an upside-down triangle, a long thin triangle, a square turned on its point), and explains what makes each one that shape ('3 straight sides and 3 corners'). They also reject shapes that only look close, such as a triangle with a gap or a squished square.",
+  "objectiveChild": "I can name a circle, a square and a triangle even when it is turned, big or small.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "2D shape cards (including the tricky ones and non-examples)",
+    "A cereal box",
+    "Scissors",
+    "Paper",
+    "A pencil",
+    "3 straws or craft sticks cut to different lengths",
+    "Crayons"
+  ],
+  "manipulatives": ["k3-pr-shape-cards"],
+  "vocabulary": [
+    {"word": "side", "meaning": "A straight line on the edge of a shape."},
+    {"word": "corner", "meaning": "The point where two sides meet."},
+    {"word": "triangle", "meaning": "A closed shape with 3 straight sides and 3 corners."},
+    {
+      "word": "square",
+      "meaning": "A closed shape with 4 straight sides that are all the same length and 4 square corners."
+    },
+    {"word": "circle", "meaning": "A round closed shape with no sides and no corners."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m04-l02-c1",
+      "prompt": "Show a triangle card upside down. 'What shape is this?'",
+      "lookFor": "Triangle",
+      "ifNotYet": "Spend one more day sorting shape cards and building straw triangles, with the turning step done slowly and by their own hand, before the rectangles and hexagons lesson.",
+      "standards": ["K.G.A.2"],
+      "milestone": "5 of 6 correct, with at least 2 reasons about sides or corners."
+    },
+    {
+      "id": "k3-m04-l02-c2",
+      "prompt": "Show a square card turned on its point. 'What shape is this?'",
+      "lookFor": "Square (not 'diamond')",
+      "ifNotYet": "Spend one more day sorting shape cards and building straw triangles, with the turning step done slowly and by their own hand, before the rectangles and hexagons lesson.",
+      "standards": ["K.G.A.2"],
+      "milestone": "5 of 6 correct, with at least 2 reasons about sides or corners."
+    },
+    {
+      "id": "k3-m04-l02-c3",
+      "prompt": "Show a long thin triangle. 'Is this a triangle? How do you know?'",
+      "lookFor": "Yes; 3 straight sides and 3 corners",
+      "ifNotYet": "Spend one more day sorting shape cards and building straw triangles, with the turning step done slowly and by their own hand, before the rectangles and hexagons lesson.",
+      "standards": ["K.G.A.2"],
+      "milestone": "5 of 6 correct, with at least 2 reasons about sides or corners."
+    },
+    {
+      "id": "k3-m04-l02-c4",
+      "prompt": "Show a triangle with a gap. 'Is this a triangle?'",
+      "lookFor": "No; it is not closed",
+      "ifNotYet": "Spend one more day sorting shape cards and building straw triangles, with the turning step done slowly and by their own hand, before the rectangles and hexagons lesson.",
+      "standards": ["K.G.A.2"],
+      "milestone": "5 of 6 correct, with at least 2 reasons about sides or corners."
+    },
+    {
+      "id": "k3-m04-l02-c5",
+      "prompt": "Hold up a big blue triangle. Say: 'A robot said this is not a triangle because it is blue. Is the robot right?'",
+      "lookFor": "No. Your child counts 3 sides and 3 corners and says color and size don't change the shape.",
+      "ifNotYet": "Spend one more day sorting shape cards and building straw triangles, with the turning step done slowly and by their own hand, before the rectangles and hexagons lesson.",
+      "standards": ["PK.CS", "K.G.A.2"],
+      "milestone": "5 of 6 correct, with at least 2 reasons about sides or corners."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m04-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Shape Detective",
+        "instructions_parent": "Read each line to your child. Remind them to count sides and corners before they color. Ask 'How do you know?' about at least one turned shape.",
+        "items": [
+          {
+            "type": "shapes",
+            "prompt": "Color every triangle red.",
+            "shapes": [
+              {"shape": "triangle", "rotation": 0, "size": "medium"},
+              {"shape": "square", "rotation": 0, "size": "small"},
+              {"shape": "triangle", "rotation": 180, "size": "large"},
+              {"shape": "circle", "rotation": 0, "size": "medium"},
+              {"shape": "triangle", "rotation": 90, "size": "small"},
+              {"shape": "trapezoid", "rotation": 0, "size": "medium"}
+            ]
+          },
+          {
+            "type": "shapes",
+            "prompt": "Color every square blue.",
+            "shapes": [
+              {"shape": "square", "rotation": 45, "size": "medium"},
+              {"shape": "rhombus", "rotation": 0, "size": "medium"},
+              {"shape": "square", "rotation": 0, "size": "large"},
+              {"shape": "rectangle", "rotation": 0, "size": "medium"},
+              {"shape": "square", "rotation": 15, "size": "small"}
+            ]
+          },
+          {
+            "type": "shapes",
+            "prompt": "Color every circle yellow.",
+            "shapes": [
+              {"shape": "circle", "rotation": 0, "size": "small"},
+              {"shape": "hexagon", "rotation": 0, "size": "medium"},
+              {"shape": "circle", "rotation": 0, "size": "large"},
+              {"shape": "triangle", "rotation": 0, "size": "small"},
+              {"shape": "circle", "rotation": 0, "size": "medium"}
+            ]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the things shaped like a circle.",
+            "pictures": ["coin", "clock", "book", "cookie", "door"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw a triangle that is upside down. Then draw a tiny triangle.",
+            "lines": 0
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-shape-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Find the shape. Remember, shapes can be turned, big or small. Tap the triangle.",
+        "options": [
+          {"shape": "square", "size": 0.75},
+          {"shape": "triangle", "rotate": 180, "size": 0.5},
+          {"shape": "circle", "size": 1}
+        ],
+        "answer": 1,
+        "hints": [
+          "Count the sides on each shape with your finger. How many sides does the shape you want have?",
+          "Turn your head to look at it a new way. Which one has that many sides and corners?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the square.",
+        "options": [
+          {"shape": "rhombus", "size": 0.75},
+          {"shape": "rectangle", "size": 0.75},
+          {"shape": "square", "rotate": 45, "size": 1}
+        ],
+        "answer": 2,
+        "hints": [
+          "Count the sides on each shape with your finger. How many sides does the shape you want have?",
+          "Turn your head to look at it a new way. Which one has that many sides and corners?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the circle.",
+        "options": [
+          {"shape": "hexagon", "size": 1},
+          {"shape": "circle", "size": 0.5},
+          {"shape": "triangle", "size": 0.75}
+        ],
+        "answer": 1,
+        "hints": [
+          "Count the sides on each shape with your finger. How many sides does the shape you want have?",
+          "Turn your head to look at it a new way. Which one has that many sides and corners?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the triangle.",
+        "options": [
+          {"shape": "trapezoid", "rotate": 180, "size": 0.75},
+          {"shape": "rhombus", "rotate": 30, "size": 0.5},
+          {"shape": "triangle", "rotate": 90, "size": 1}
+        ],
+        "answer": 2,
+        "hints": [
+          "Count the sides on each shape with your finger. How many sides does the shape you want have?",
+          "Turn your head to look at it a new way. Which one has that many sides and corners?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the square.",
+        "options": [
+          {"shape": "square", "rotate": 20, "size": 0.5},
+          {"shape": "trapezoid", "size": 0.75},
+          {"shape": "circle", "size": 0.75}
+        ],
+        "answer": 0,
+        "hints": [
+          "Count the sides on each shape with your finger. How many sides does the shape you want have?",
+          "Turn your head to look at it a new way. Which one has that many sides and corners?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Be a shape detective. Find the one that is NOT the shape. Three of these are triangles. Tap the one that is not a triangle.",
+        "options": [
+          {"shape": "triangle", "size": 0.5},
+          {"shape": "triangle", "rotate": 180, "size": 1},
+          {"shape": "trapezoid", "size": 0.75},
+          {"shape": "triangle", "rotate": 270, "size": 0.75}
+        ],
+        "answer": 2,
+        "hints": [
+          "Count the sides and corners on each one. Which one has a different number?",
+          "Is every side straight? Are the sides the same length? Which one does not fit?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Three of these are squares. Tap the one that is not a square.",
+        "options": [
+          {"shape": "square", "rotate": 45, "size": 0.75},
+          {"shape": "rhombus", "rotate": 45, "size": 0.75},
+          {"shape": "square", "size": 0.5},
+          {"shape": "square", "rotate": 10, "size": 1}
+        ],
+        "answer": 1,
+        "hints": [
+          "Count the sides and corners on each one. Which one has a different number?",
+          "Is every side straight? Are the sides the same length? Which one does not fit?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Three of these are circles. Tap the one that is not a circle.",
+        "options": [
+          {"shape": "circle", "size": 1},
+          {"shape": "circle", "size": 0.5},
+          {"shape": "hexagon", "size": 0.75},
+          {"shape": "circle", "size": 0.75}
+        ],
+        "answer": 2,
+        "hints": [
+          "Count the sides and corners on each one. Which one has a different number?",
+          "Is every side straight? Are the sides the same length? Which one does not fit?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen and choose. I turn a triangle upside down. Is it still a triangle?",
+        "options": [{"text": "yes"}, {"text": "no"}],
+        "answer": 0,
+        "hints": [
+          "Picture the shape. Trace it in the air with your finger. How many corners?",
+          "Does turning a shape change how many sides it has?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many corners does a triangle have?",
+        "options": [{"numeral": 4}, {"numeral": 3}, {"numeral": 0}],
+        "answer": 1,
+        "hints": [
+          "Picture the shape. Trace it in the air with your finger. How many corners?",
+          "Does turning a shape change how many sides it has?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many corners does a circle have?",
+        "options": [{"numeral": 0}, {"numeral": 1}, {"numeral": 4}],
+        "answer": 0,
+        "hints": [
+          "Picture the shape. Trace it in the air with your finger. How many corners?",
+          "Does turning a shape change how many sides it has?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A square stands on its point, like a kite. Is it still a square?",
+        "options": [{"text": "yes"}, {"text": "no"}],
+        "answer": 0,
+        "hints": [
+          "Picture the shape. Trace it in the air with your finger. How many corners?",
+          "Does turning a shape change how many sides it has?"
+        ]
+      },
+      {
+        "type": "teach-robot",
+        "say": "Teach the robot what a triangle is. Sort the shapes for it first. Teach the robot: triangle or not a triangle?",
+        "groups": [
+          {"shape": "triangle", "text": "Triangle"},
+          {"shape": "square", "text": "Not a triangle"}
+        ],
+        "examples": [
+          {"shape": "triangle", "group": 0, "looks": ["red", "small"], "name": "small red triangle"},
+          {"shape": "square", "group": 1, "looks": ["blue", "big"], "name": "big blue square"}
+        ],
+        "tests": [
+          {
+            "shape": "triangle",
+            "rotate": 180,
+            "group": 0,
+            "looks": ["red", "small"],
+            "name": "upside-down red triangle"
+          },
+          {"shape": "triangle", "group": 0, "looks": ["blue", "big"], "name": "big blue triangle"},
+          {
+            "shape": "square",
+            "rotate": 45,
+            "group": 1,
+            "looks": ["blue", "small"],
+            "name": "small blue square"
+          },
+          {
+            "shape": "triangle",
+            "rotate": 90,
+            "group": 0,
+            "looks": ["yellow"],
+            "name": "yellow triangle"
+          }
+        ],
+        "hints": [
+          "Count the sides on this shape. How many are there?",
+          "Does a triangle stay a triangle when it is big, blue or turned? So where does it go?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Mystery Bag: Your child reaches in without looking, feels one shape, counts the corners with their fingers, and names it before pulling it out to check. Include a circle so they feel 'no corners'."
+      }
+    ]
+  }
+}

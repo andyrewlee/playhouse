@@ -1,0 +1,124 @@
+{
+  "id": "g4-s03-l01",
+  "order": 1,
+  "title": "Plant parts, inside and out",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["4-LS1-1"],
+  "objective": "Your child looks inside celery and a soaked bean, links each plant part to its job, and argues from evidence that a part helps the plant survive, grow or make seeds.",
+  "objectiveChild": "I can choose a plant part and prove that it helps the plant live, grow or make seeds.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "2 leafy celery stalks",
+    "Blue or red food coloring and a glass",
+    "4 large dried beans, soaked overnight",
+    "A cutting board and a knife (adult only)",
+    "A whole vegetable with several parts, such as a carrot with its leaves",
+    "A toothpick, and a magnifying glass if you have one",
+    "16 small cards",
+    "Paper and colored pencils"
+  ],
+  "vocabulary": [
+    { "word": "structure", "meaning": "A part of a living thing, and the way it is built." },
+    { "word": "function", "meaning": "The job that a part does." },
+    { "word": "external", "meaning": "On the outside." },
+    { "word": "internal", "meaning": "On the inside." },
+    { "word": "reproduce", "meaning": "To make more of the same kind of living thing." },
+    { "word": "pollen", "meaning": "The dust from flowers that helps make seeds." }
+  ],
+  "prerequisites": ["g4-s01-l02"],
+  "checks": [
+    {
+      "id": "g4-s03-l01-c1",
+      "prompt": "Put a whole plant or vegetable in front of your child. Say: 'Choose one part you can see and one part that's hidden inside. Convince me that each one helps the plant survive, grow or make seeds.'",
+      "lookFor": "One external and one internal part, the job of each, and a reason or evidence, such as the dye that moved up the tubes.",
+      "ifNotYet": "Cut a dyed celery stalk again. Say 'part, job, proof' for the tubes together, then do one more part a day.",
+      "standards": ["4-LS1-1"],
+      "milestone": "Argues from evidence that parts of plants and animals help them survive."
+    },
+    {
+      "id": "g4-s03-l01-c2",
+      "prompt": "Say: 'A plant in a dark forest has huge flat leaves. A plant in a desert has tiny leaves and a fat stem. Why might each one be built that way?'",
+      "lookFor": "Big leaves catch more of the little light there is. Tiny leaves lose less water, and a fat stem stores it.",
+      "ifNotYet": "Hold a large and a small piece of paper in a dim corner and ask which would catch more light. Then ask what a thirsty plant would want to keep.",
+      "standards": ["4-LS1-1"],
+      "milestone": "Argues from evidence that parts of plants and animals help them survive."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-s03-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Plant parts, inside and out",
+        "instructions_parent": "Your child works from memory. In 4, check the size and place of each part as well as the labels. In 8, two parts should be used as evidence.",
+        "items": [
+          { "type": "problem", "text": "Name one external and one internal structure of a plant.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What do roots do for a plant? Give two jobs.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "In our celery test, the dye showed up as dots, not all over. What does that tell you?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw the inside of a bean. Label the baby plant and the stored food.", "answer": "space", "space": 1.6 },
+          { "type": "problem", "text": "Milo says, \"Plants eat dirt through their roots.\" What would you tell him?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A corpse flower smells like rotting meat. How does that help it make more plants?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A deer eats all the leaves off a young bush. The roots and stem are fine. What problem does the bush have now? Why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A scientist finds a new plant with thick, waxy leaves, long spines and a fat stem full of water. What kind of place do you think it lives in? Use two of its parts as evidence.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "A plant can't run or hunt. Its parts do all the work. Let's match parts to jobs.", "show": [{ "picture": "sprout" }, { "picture": "flower" }] },
+      {
+        "type": "place",
+        "say": "Which job does each part do?",
+        "items": [{ "text": "roots" }, { "text": "leaves" }, { "text": "flowers" }, { "text": "tubes in the stem" }],
+        "spots": [{ "text": "make seeds" }, { "text": "take in water" }, { "text": "carry water up" }, { "text": "make food from light" }],
+        "answer": [1, 3, 0, 2],
+        "hints": ["Which part is in the soil, and which is in the sun?", "Water goes in at the bottom, up the middle, and to the parts in the light."]
+      },
+      {
+        "type": "choose",
+        "say": "Celery stands in blue water overnight. You cut across the stalk. What do you see?",
+        "options": [{ "text": "The whole stalk is blue" }, { "text": "Small blue dots" }, { "text": "No blue at all" }],
+        "answer": 1,
+        "hints": ["Does water go up through every part of the stem?", "It travels in tubes. What does the cut end of a tube look like?"]
+      },
+      {
+        "type": "sort",
+        "say": "Is it outside or inside the plant?",
+        "bins": [{ "text": "External" }, { "text": "Internal" }],
+        "items": [
+          { "text": "thorns", "bin": 0 },
+          { "text": "water tubes", "bin": 1 },
+          { "text": "petals", "bin": 0 },
+          { "text": "stored food in a seed", "bin": 1 },
+          { "text": "bark", "bin": 0 }
+        ],
+        "hints": ["Could you see it without cutting anything?", "External means outside. Internal means inside."]
+      },
+      {
+        "type": "choose",
+        "say": "Where does a plant's food come from?",
+        "options": [{ "text": "Its leaves make it, using light" }, { "text": "Its roots eat soil" }, { "text": "It drinks food from the rain" }],
+        "answer": 0,
+        "hints": ["What do roots really take in?", "Which part catches the sunlight?"]
+      },
+      {
+        "type": "choose",
+        "say": "A bean sprouts in the dark, under the soil. Where does it get its energy?",
+        "options": [{ "text": "From the sun" }, { "text": "From the worms" }, { "text": "From food stored in the seed" }],
+        "answer": 2,
+        "hints": ["Has it got leaves in the light yet?", "Think of the two big halves of the bean."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is an argument with evidence?",
+        "options": [{ "text": "Stems are green and long" }, { "text": "The tubes carry water, because the dye moved up them" }, { "text": "I like flowers best" }],
+        "answer": 1,
+        "hints": ["Look for a claim and a reason.", "Which one tells you how we know?"]
+      },
+      { "type": "done", "say": "You can make the case for a plant part!", "offscreen": "Find a plant outside. Choose one part and argue that it helps the plant survive." }
+    ]
+  }
+}

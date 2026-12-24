@@ -1,0 +1,167 @@
+{
+  "id": "g6-m03-l03",
+  "order": 3,
+  "title": "How much is in one group",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.NS.A.1", "MP2"],
+  "objective": "Your child solves the second kind of fraction division: you know a fraction of an amount and want the whole amount. If 3/4 cup of rice fills 2/3 of a jar, a tape diagram in thirds shows 2 parts holding 3/4 cup, so 1 part holds 3/8 cup and the whole jar holds 9/8 = 1 1/8 cups: (3/4) ÷ (2/3) = 9/8. They connect division to a missing factor ((2/3) ÷ (3/4) = 8/9 because 3/4 of 8/9 is 2/3) and find rates for one whole unit, such as distance in 1 hour.",
+  "objectiveChild": "I can find a whole amount from a fraction of it, and explain the division with a tape diagram and a multiplication.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A clear jar or glass with straight sides",
+    "Masking tape",
+    "A 1 cup measure",
+    "A 1/4 cup measure",
+    "A tablespoon",
+    "A jug of water",
+    "A towel",
+    "Paper strips of the same length",
+    "Index cards and a marker",
+    "A ruler",
+    "Colored pencils",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "missing factor", "meaning": "The unknown number in a multiplication. In (3/4) × ? = 2/3, the missing factor is 8/9, and (2/3) ÷ (3/4) finds it."},
+    {"word": "one whole group", "meaning": "The full amount, when you know only a fraction of it. If 2/3 of a jar is 3/4 cup, one whole group is the full jar."},
+    {"word": "unit rate", "meaning": "How much for one whole unit, such as miles in 1 hour or cups for 1 batch."},
+    {"word": "tape diagram", "meaning": "A long rectangle cut into equal parts to show a whole and its parts."}
+  ],
+  "prerequisites": ["g6-m03-l02", "g6-m03-l01"],
+  "checks": [
+    {
+      "id": "g6-m03-l03-c1",
+      "prompt": "Say: '3/4 cup of rice fills 2/3 of a jar. How much rice fills the whole jar? Draw a tape diagram and write the division.'",
+      "lookFor": "(3/4) ÷ (2/3) = 9/8 = 1 1/8 cups. The tape diagram for the jar is cut into 3 equal parts, 2 parts hold 3/4 cup, so each part holds 3/8 cup and 3 parts hold 9/8 cups.",
+      "ifNotYet": "Pour it for real: mark a jar in thirds with tape, fill 2 parts and ask 'If 2 parts hold this much, how much does 1 part hold?' Do one find-the-whole story a day for a week, then ask again.",
+      "standards": ["6.NS.A.1", "MP2"],
+      "milestone": "All checks right on one day, each with a tape diagram or a multiplication."
+    },
+    {
+      "id": "g6-m03-l03-c2",
+      "prompt": "Write (2/3) ÷ (3/4) = 8/9. Say: 'Explain why this is right with a multiplication. 3/4 of what number is 2/3?'",
+      "lookFor": "(3/4) × (8/9) = 24/36 = 2/3, so 3/4 of 8/9 is 2/3. The division finds the missing factor in (3/4) × ? = 2/3.",
+      "ifNotYet": "Start with whole numbers: 12 ÷ 3 = 4 because 3 × 4 = 12. Then write the fraction one in the same shape. Match one division to its multiplication a day for a week, then ask again.",
+      "standards": ["6.NS.A.1", "MP2"],
+      "milestone": "All checks right on one day, each with a tape diagram or a multiplication."
+    },
+    {
+      "id": "g6-m03-l03-c3",
+      "prompt": "Say: 'Jo walks 3/5 mile, which is 3/4 of the way to the library. How far is it to the library?'",
+      "lookFor": "4/5 mile. The whole walk is 4 fourths; 3 fourths are 3/5 mile, so each fourth is 1/5 mile and 4 fourths are 4/5 mile. (3/5) ÷ (3/4) = 4/5.",
+      "ifNotYet": "Draw the walk as a strip in 4 equal parts and label 3 of them together as 3/5 mile. Ask 'How much is one part?' Do one story a day for a week, then ask again.",
+      "standards": ["6.NS.A.1", "MP2"],
+      "milestone": "All checks right on one day, each with a tape diagram or a multiplication."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m03-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How much is in one group",
+        "instructions_parent": "Each tape diagram in problems 1 to 7 shows the known part shaded; your child labels it, finds one part, then the whole. They write the division and a multiplication check in the work space and the answer, with its unit, in the box.",
+        "items": [
+          {"type": "problem", "text": "A loaf of banana bread is cut into 3 equal parts, and 2 parts together weigh 1/2 pound. How much does the whole loaf weigh?", "answer": "box", "box_width": 1.6, "work": 0.4, "visual": {"kind": "fraction", "shape": "bar", "parts": 3, "shaded": 2, "width": 4.2}},
+          {"type": "problem", "text": "3/5 liter of water fills 2/3 of Mei's water bottle. How much does the full bottle hold?", "answer": "box", "box_width": 1.6, "work": 0.4, "visual": {"kind": "fraction", "shape": "bar", "parts": 3, "shaded": 2, "width": 4.2}},
+          {"type": "problem", "text": "Lucía walks 3/5 mile, which is 3/4 of the way to the library. How far is it to the library?", "answer": "box", "box_width": 1.6, "work": 0.4, "visual": {"kind": "fraction", "shape": "bar", "parts": 4, "shaded": 3, "width": 4.2}},
+          {"type": "problem", "text": "Kofi's family uses 2 gallons of paint to cover 4/5 of a fence. How much paint covers the whole fence?", "answer": "box", "box_width": 1.6, "work": 0.4, "visual": {"kind": "fraction", "shape": "bar", "parts": 5, "shaded": 4, "width": 4.2}},
+          {"type": "problem", "text": "A tortoise walks 2/15 mile in 1/2 hour. How far does it walk in 1 hour?", "answer": "box", "box_width": 1.6, "work": 0.4, "visual": {"kind": "fraction", "shape": "bar", "parts": 2, "shaded": 1, "width": 4.2}},
+          {"type": "problem", "text": "Yusuf pours 3/4 pound of trail mix into a bag, and it fills 3/8 of the bag. How much does the whole bag hold?", "answer": "box", "box_width": 1.6, "work": 0.4, "visual": {"kind": "fraction", "shape": "bar", "parts": 8, "shaded": 3, "width": 4.2}},
+          {"type": "problem", "text": "Siobhan runs 2/3 mile in 1/6 hour. At that speed, how far does Siobhan run in 1 hour?", "answer": "box", "box_width": 1.6, "work": 0.4, "visual": {"kind": "fraction", "shape": "bar", "parts": 6, "shaded": 1, "width": 4.2}},
+          {"type": "problem", "text": "Find the missing factor: (2/5) × ? = 3/10.", "answer": "box", "work": 0.3},
+          {"type": "problem", "text": "Find the missing factor: (3/5) × ? = 1/2.", "answer": "box", "work": 0.3},
+          {"type": "problem", "text": "Write a story for (1/2) ÷ (3/4) that asks for one whole amount, and solve it.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "3/4 cup of rice fills 2/3 of a jar. Cut the jar into 3 equal parts. 2 parts hold 3/4 cup, so 1 part holds 3/8 cup and the whole jar holds 9/8 cups.", "show": [{"text": "(3/4) ÷ (2/3)"}, {"text": "= 9/8 = 1 1/8"}]},
+      {
+        "type": "choose",
+        "say": "A jar is cut into 3 equal parts. 2 of the parts hold 3/4 cup together. How much does 1 part hold?",
+        "options": [{"text": "3/4 cup"}, {"text": "1/4 cup"}, {"text": "3/8 cup"}],
+        "answer": 2,
+        "hints": [
+          "2 parts hold 3/4 cup. Is 1 part half of that, or a third of that?",
+          "Write 3/4 as 6/8. Split 6 eighths into 2 equal parts."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Each part of the jar holds 3/8 cup. How much does the whole jar hold, all 3 parts?",
+        "options": [{"text": "3/4 cup"}, {"text": "9/8 cups"}, {"text": "1/8 cup"}],
+        "answer": 1,
+        "hints": [
+          "How many parts make the whole jar?",
+          "Add 3/8 three times, or multiply 3 × (3/8)."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which question matches (2/3) ÷ (3/4)?",
+        "options": [{"text": "3/4 of what number is 2/3?"}, {"text": "What is 3/4 of 2/3?"}, {"text": "What is 2/3 of 3/4?"}],
+        "answer": 0,
+        "hints": [
+          "A division undoes a multiplication. In (3/4) × ? = 2/3, which number is unknown?",
+          "In this division, 2/3 is the amount you know and 3/4 is the fraction it is of the unknown whole."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "8 cans of paint cover four fifths of a fence. How many cans does each fifth take?",
+        "a": 8,
+        "b": 4,
+        "op": "÷",
+        "options": [2, 4, 32],
+        "answer": 2,
+        "hints": [
+          "Four fifths take 8 cans. Split the 8 cans into 4 equal shares.",
+          "What number times 4 makes 8?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Each fifth of the fence takes 2 cans. How many cans paint the whole fence, all five fifths?",
+        "a": 5,
+        "b": 2,
+        "op": "×",
+        "options": [7, 10, 12],
+        "answer": 10,
+        "hints": [
+          "How many fifths make the whole fence?",
+          "Each of those fifths takes 2 cans. Count by twos for every fifth."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A snail crawls 3/10 meter in 1/2 hour. How far does it crawl in 1 hour?",
+        "options": [{"text": "3/5 meter"}, {"text": "3/20 meter"}, {"text": "1/5 meter"}],
+        "answer": 0,
+        "hints": [
+          "How many half hours make 1 hour?",
+          "In 1 hour the snail crawls as far as it does in two half hours. Add 3/10 + 3/10."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "(1/2) ÷ (2/3) = ? Think: 2/3 of what number is 1/2?",
+        "options": [{"text": "1/3"}, {"text": "3/4"}, {"text": "4/3"}],
+        "answer": 1,
+        "hints": [
+          "Draw a bar in 3 equal parts. 2 of the parts together make 1/2. How much is 1 part?",
+          "Find 1 part first. Then 3 parts make the whole bar."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found a whole amount from a fraction of it, and matched the division to a multiplication.",
+        "offscreen": "Fill a glass 1/2 full of water, then pour that water into a measuring cup. If that much is 1/2 of the glass, how much does the whole glass hold?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "id": "g6-s05",
+  "number": 64,
+  "title": "Waves and signals",
+  "theme": "How does information travel? Measure waves and work out their speed and energy, see what materials do to light and sound, compare smooth signals with digital ones, and choose the best design with a fair scoring table.",
+  "lessons": [
+    "g6-s05-l01",
+    "g6-s05-l02",
+    "g6-s05-l03",
+    "g6-s05-l04"
+  ],
+  "guide": [
+    {
+      "heading": "Learn it yourself first",
+      "file": "parent-guide.md",
+      "nest": true
+    },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g6-s05-check-01",
+      "prompt": "Show a drawing of a wave: 12 centimeters from its lowest point to its highest, and 5 centimeters from crest to crest. Say: 'What is the amplitude? What is the wavelength? If 4 of these go by each second, how fast is the wave?'",
+      "lookFor": "Amplitude 6 centimeters, wavelength 5 centimeters, speed 20 centimeters a second.",
+      "ifNotYet": "Revisit g6-s05-l01. Make a strip together, draw the resting line first and label one thing at a time.",
+      "standards": [
+        "MS-PS4-1"
+      ],
+      "lessons": [
+        "g6-s05-l01"
+      ]
+    },
+    {
+      "id": "g6-s05-check-02",
+      "prompt": "Say: 'Waves with an amplitude of 1 meter hit a wall every day. In a storm the amplitude is 3 meters. How many times the energy is that? Does that mean that three times as much water has crossed the ocean?'",
+      "lookFor": "9 times the energy. No: waves carry energy, and out at sea the water mostly goes up and down in one place.",
+      "ifNotYet": "Revisit g6-s05-l01. Send bumps down the rope with a ribbon on it, small and then large, and feel the difference at the far end.",
+      "standards": [
+        "MS-PS4-1"
+      ],
+      "lessons": [
+        "g6-s05-l01"
+      ]
+    },
+    {
+      "id": "g6-s05-check-03",
+      "prompt": "Say: 'Sunlight hits a thin white curtain. Draw a model of what happens to the light. Then tell me what would change if the curtain were thick and black.'",
+      "lookFor": "Some reflected, some passed through, a little absorbed, adding up to the light that came in. Thick black: nearly all absorbed, very little through, and it gets warmer.",
+      "ifNotYet": "Revisit g6-s05-l02. Share out 10 coins for the white curtain and then for the black one, and test both with a flashlight.",
+      "standards": [
+        "MS-PS4-2"
+      ],
+      "lessons": [
+        "g6-s05-l02"
+      ]
+    },
+    {
+      "id": "g6-s05-check-04",
+      "prompt": "Show this table. Loudness with a fan running: nothing around it 60; a metal box 52; a metal box lined with towels 38. Say: 'What did the metal do to the sound? What did the towels do? Why not towels for a window?'",
+      "lookFor": "The metal reflected some of the sound back inside. The towels absorbed it. A window has to let light pass through, and towels would stop it.",
+      "ifNotYet": "Revisit g6-s05-l02. Repeat the shoebox test with foil and with a towel, and draw arrows for each.",
+      "standards": [
+        "MS-PS4-2"
+      ],
+      "lessons": [
+        "g6-s05-l02"
+      ]
+    },
+    {
+      "id": "g6-s05-check-05",
+      "prompt": "Show two rows. Row A, the height of a smooth line after each copy: 5.0, 5.2, 4.9, 5.4, 5.7. Row B, a digital 1 after each copy: 1, 1, 1, 1, 1. Say: 'What happened to each? Why can B be fixed on the way when A can't?'",
+      "lookFor": "A drifts, because each small error is copied and added to. B stays the same, because a 1 with a little noise is still nearer to 1 than to 0, so it's cleaned up.",
+      "ifNotYet": "Revisit g6-s05-l03. Copy the grid once more with smudges, and have your child say 'filled' or 'empty' aloud for every box.",
+      "standards": [
+        "MS-PS4-3"
+      ],
+      "lessons": [
+        "g6-s05-l03"
+      ]
+    },
+    {
+      "id": "g6-s05-check-06",
+      "prompt": "Say: 'Someone says that old tapes are just as good as digital files for keeping family stories for a hundred years. Answer them with something that you tested and something that you read.'",
+      "lookFor": "From the test: the tracings got worse and the boxes didn't. From reading: such as Voyager's instructions arriving exactly. Each copy of a digital file can be exact, so it can be moved to something new.",
+      "ifNotYet": "Revisit g6-s05-l03. Reread the Voyager passage and finish the sentence 'This is like our boxes, because...'.",
+      "standards": [
+        "MS-PS4-3"
+      ],
+      "lessons": [
+        "g6-s05-l03"
+      ]
+    },
+    {
+      "id": "g6-s05-check-07",
+      "prompt": "Show this table. Weights: strong 3, light to carry 2, cheap 1. Backpack A scores 4, 2 and 1. Backpack B scores 2, 4 and 4. Say: 'Work out both totals. Which one wins? What does the winner do badly?'",
+      "lookFor": "A: 12 + 4 + 1 = 17. B: 6 + 8 + 4 = 18. B wins, narrowly, even though it isn't very strong.",
+      "ifNotYet": "Revisit g6-s05-l04. Do it with piles of beans: put each score down as many times as its weight says.",
+      "standards": [
+        "MS-ETS1-2"
+      ],
+      "lessons": [
+        "g6-s05-l04"
+      ]
+    },
+    {
+      "id": "g6-s05-check-08",
+      "prompt": "Say: 'A judge tested three umbrellas. The first was tested in the rain, the others indoors. Then the judge liked the red one, so gave color a weight of 3. Tell me everything that's wrong, and how you would do it.'",
+      "lookFor": "The tests weren't the same, and the weights were chosen after seeing the results, to suit a favorite. Set the criteria and weights first, and test all of them in the same way, more than once.",
+      "ifNotYet": "Revisit g6-s05-l04. Play Pitch It from that lesson, and have the customer write down the weights before anyone speaks.",
+      "standards": [
+        "MS-ETS1-2"
+      ],
+      "lessons": [
+        "g6-s05-l04"
+      ]
+    },
+    {
+      "id": "g6-s05-check-m1",
+      "prompt": "Say: 'A lighthouse sends flashes: long, short, short. Is that code analog or digital, and why does it still work in a light fog? What does fog do to the light? What would brighter light change, the amplitude or the frequency?'",
+      "lookFor": "Digital, because there are only a few fixed choices, so it can be read even when it's dim. The fog reflects (scatters) and absorbs some of the light. Brighter means a larger amplitude.",
+      "ifNotYet": "Revisit g6-s05-l01 to g6-s05-l03. Send flashes through wax paper across a dark room, and ask the questions one at a time.",
+      "standards": [
+        "MS-PS4-1",
+        "MS-PS4-2",
+        "MS-PS4-3"
+      ],
+      "lessons": [
+        "g6-s05-l01",
+        "g6-s05-l02",
+        "g6-s05-l03"
+      ]
+    },
+    {
+      "id": "g6-s05-check-m2",
+      "prompt": "Say: 'Grandpa can't hear high notes well. We could have a louder bell, a lower bell or a flashing light. Which part of the wave does each of the bells change? How would you choose fairly between the three?'",
+      "lookFor": "Louder changes the amplitude, and lower changes the frequency. Choose criteria and weights with Grandpa, test all three in the same way, score and add up.",
+      "ifNotYet": "Revisit g6-s05-l01 and g6-s05-l04. Test two real sounds with someone in the family, and fill in a small scoring table together.",
+      "standards": [
+        "MS-PS4-1",
+        "MS-ETS1-2"
+      ],
+      "lessons": [
+        "g6-s05-l01",
+        "g6-s05-l04"
+      ]
+    }
+  ]
+}

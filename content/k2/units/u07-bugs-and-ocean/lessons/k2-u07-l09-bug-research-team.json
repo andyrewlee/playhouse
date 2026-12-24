@@ -1,0 +1,127 @@
+{
+  "id": "k2-u07-l09",
+  "order": 9,
+  "title": "Bug Research Team: What Do Bugs Eat?",
+  "strand": "literacy",
+  "domain": "writing",
+  "standards": ["W.K.7", "W.K.8", "W.K.2", "RI.K.4", "PK.SCI"],
+  "skills": [
+    "wr-shared-research",
+    "wr-recall-gather",
+    "wr-informative",
+    "wr-dictate",
+    "rc-unknown-words",
+    "lv-vocabulary-growth"
+  ],
+  "foundations": ["ELOF P-LIT 6", "ELOF P-ATL 11", "ELOF P-SCI 4", "CA PLF Writing 1.2"],
+  "objective": "I can help find out the answer to a question by looking in a book and looking outside, and help make a page that shares what we found.",
+  "objectiveChild": "I can help find out the answer to a question by looking in a book and looking outside, and help make a page that shares what we found.",
+  "durationMin": 20,
+  "sessions": 3,
+  "materials": [
+    "a picture book or two with real photos of bugs (library or home)",
+    "a large sheet of paper for the team page",
+    "crayons or markers",
+    "a pencil for you",
+    "a magnifying glass (optional)",
+    "a clear jar with holes in the lid for a short look at a bug (optional)"
+  ],
+  "manipulatives": ["handwriting-paper", "sort-mats", "picture-cards"],
+  "vocabulary": ["research / researcher", "question / answer", "fact", "nectar", "team", "share"],
+  "review": ["k2-u06-l09", "k2-u05-l09", "k2-u06-l04"],
+  "checks": [
+    {
+      "id": "k2-u07-l09-check",
+      "prompt": "Look at the finished team page and watch your child share it. Then ask the question: \"What do bugs eat? How did we find out?\"",
+      "lookFor": "Answers the question with at least 2 facts from the project, says one way you found out (the book or looking outside), and drew and dictated part of the page.",
+      "ifNotYet": "Almost: Gives 1 fact, or needs the page or a choice of two to answer, or can't yet say how you found out.\nNot yet: Joins the drawing but doesn't recall any fact to answer the question, even with the page to look at.",
+      "standards": ["W.K.7", "W.K.8", "W.K.2"],
+      "ifEasy": "Your child's own question. Use the question your child wrote at the end of Day 1 for a second project: \"Where do bugs sleep?\" \"Why do bees buzz?\"",
+      "milestone": "Takes part in a short shared project from question to page: helps choose or say the question, finds at least 2 facts with you (from a book and from looking), recalls them to answer the question, and draws and dictates part of the team page, then shares it, on 2 different projects."
+    }
+  ],
+  "printablePdfs": ["printables/u07/k2-u07-l09.pdf"],
+  "printableSpec": {
+    "page_title": "Bug Research Team",
+    "instructions_for_parent": "Read each line aloud. Your child draws a line from each bug to its food. In the boxes, your child draws what the team found out, and you write their words on the line.",
+    "sections": [
+      {"type": "text", "text": "Our question: What do bugs eat?"},
+      {
+        "type": "picture_match",
+        "prompt": "Draw a line from each bug to the food it eats.",
+        "left": ["caterpillar", "bee", "ant"],
+        "right": ["flower", "bread", "leaf"]
+      },
+      {"type": "draw_box", "prompt": "We found out in a book. Draw a bug and its food.", "lines": 1},
+      {"type": "draw_box", "prompt": "We found out outside. Draw what we saw.", "lines": 1}
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Researchers ask a question, then look to find out. Our question: what do bugs eat?",
+        "show": {"picture": "ladybug"}
+      },
+      {
+        "type": "story",
+        "say": "",
+        "pages": [
+          {"say": "Let's look in a bug book.", "picture": "book"},
+          {"say": "A caterpillar eats leaves. Munch, munch.", "picture": "bug"},
+          {"say": "A bee drinks sweet juice from flowers.", "picture": "bee"},
+          {"say": "A spider catches bugs in its web.", "picture": "web"},
+          {"say": "An ant carries crumbs of food home.", "picture": "ant"}
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What does a caterpillar eat?",
+        "hints": ["Does a caterpillar munch on plants or on food from the fridge?"],
+        "options": [{"picture": "leaf"}, {"picture": "cheese"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Where does a bee find its food?",
+        "options": [{"picture": "car"}, {"picture": "flower"}, {"picture": "cup"}],
+        "answer": 1
+      },
+      {
+        "type": "sort",
+        "say": "Help each bug find its food. Leaf or flower?",
+        "bins": [{"picture": "leaf"}, {"picture": "flower"}],
+        "items": [
+          {"picture": "bug", "bin": 0},
+          {"picture": "bee", "bin": 1},
+          {"picture": "butterfly", "bin": 1}
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Nectar is a new word. It is the sweet juice inside flowers. Which one has nectar?",
+        "hints": ["Where did the bee find its sweet juice?"],
+        "options": [{"picture": "flower"}, {"picture": "rock"}, {"picture": "shoe"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "What does a spider use to catch its food?",
+        "options": [{"picture": "web"}, {"picture": "box"}],
+        "answer": 0
+      },
+      {
+        "type": "show",
+        "say": "Researchers look in books and look outside. Then they share what they found.",
+        "show": {"picture": "book"}
+      },
+      {
+        "type": "say-aloud",
+        "say": "Tell your grown-up one thing we found out about bugs.",
+        "parentCard": "Ask: What do bugs eat? How did we find out? Then go look for a bug outside together."
+      },
+      {"type": "done", "say": "You found answers to our question, like a real research team!"}
+    ]
+  }
+}

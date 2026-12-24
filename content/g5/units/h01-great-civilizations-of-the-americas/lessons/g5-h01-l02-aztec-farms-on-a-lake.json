@@ -1,0 +1,295 @@
+{
+  "id": "g5-h01-l02",
+  "order": 2,
+  "title": "Aztec farms on a lake",
+  "strand": "history",
+  "domain": "Geography",
+  "standards": [
+    "D2.Geo.4.3-5",
+    "D2.Geo.8.3-5"
+  ],
+  "objective": "Your child tests how water climbs, designs a field where every plant can reach it, and builds one with held-up edges. They explain how the Mexica used and changed a lake to feed a great city, and how people with other ideas later drained it.",
+  "objectiveChild": "I can explain how the Mexica built farms in a lake, and how people change a place to fit what they know and need.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "A glass, food coloring and a paper towel",
+    "A baking dish and 2 cups of damp soil or sand",
+    "12 toothpicks or twigs",
+    "A cup of water",
+    "Grid paper, a pencil, and blue and green pencils",
+    "A clock",
+    "The timeline from lesson 1 and one slip",
+    "A die",
+    "A celery stalk or pale flower"
+  ],
+  "vocabulary": [
+    {
+      "word": "Mexica",
+      "meaning": "The people who built Tenochtitlan. They are often called the Aztecs."
+    },
+    {
+      "word": "chinampa",
+      "meaning": "A narrow field built up from the bottom of a shallow lake."
+    },
+    {
+      "word": "canal",
+      "meaning": "A waterway that people dig."
+    },
+    {
+      "word": "causeway",
+      "meaning": "A raised road across water or wet ground."
+    },
+    {
+      "word": "adapt",
+      "meaning": "To change what you do, or the place you are in, so that you can live there."
+    }
+  ],
+  "prerequisites": [
+    "g5-h01-l01"
+  ],
+  "checks": [
+    {
+      "id": "g5-h01-l02-c1",
+      "prompt": "Say: 'The Mexica could have moved to dry land. What did they know how to do, or care about, that made a lake a good home? How did they change it?'",
+      "lookFor": "Names know-how or values, such as farming in water learned from Xochimilco, canoe travel or growing flowers, and a change such as chinampas, canals or causeways.",
+      "ifNotYet": "Go back to the two columns, 'what the lake gave' and 'what people changed'. Add one line a day and ask 'What did they have to know to do that?'",
+      "standards": [
+        "D2.Geo.4.3-5"
+      ],
+      "milestone": "Explains how what people know and value shapes how they change a place."
+    },
+    {
+      "id": "g5-h01-l02-c2",
+      "prompt": "Say: 'Why did such a big city grow on a lake? Show me with a drawing how the lake's water and mud were used.'",
+      "lookFor": "The drawing or talk shows mud built up into fields, water soaking in from canals, and canoes carrying food to the city.",
+      "ifNotYet": "Do the paper towel test again and let your child explain it to someone else. Then redraw the field together.",
+      "standards": [
+        "D2.Geo.8.3-5"
+      ],
+      "milestone": "Explains how a settlement depends on the resources around it."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g5-h01-l02.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Aztec farms on a lake",
+        "instructions_parent": "Put away the drawings and the reading. In 4, check the shading square by square against the answer key. Either field is a good choice if the reason fits. In 7 and 8, look for a reason, not only a fact.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "What is a chinampa? How is it different from a floating garden?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Why did the Mexica need to build more land?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Explain how a plant in the middle of a chinampa gets water when it doesn't rain.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Two fields each have 24 squares. One is 4 by 6 and the other is 2 by 12. Draw both, and shade the squares that touch water on at least one side. Which field would you choose, and why?",
+            "answer": "space",
+            "space": 2
+          },
+          {
+            "type": "problem",
+            "text": "Willow trees took up space where corn could have grown. Why plant them?",
+            "answer": "lines",
+            "lines": 1
+          },
+          {
+            "type": "problem",
+            "text": "Name two ways the lake helped the people of Tenochtitlan, and one problem it gave them.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "After the conquest, the Spanish drained much of the lake. What does that show about how different people can see the same place?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "A town stands on a steep, dry hillside with plenty of stones. Its people know how to build walls. How might they change the land to grow food?",
+            "answer": "lines",
+            "lines": 3
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "The Mexica built fields in a lake. Let's think about how that worked.",
+        "show": [
+          {
+            "text": "lake"
+          },
+          {
+            "text": "field"
+          },
+          {
+            "text": "canal"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What held a chinampa in place?",
+        "options": [
+          {
+            "text": "It floated and was tied to a boat"
+          },
+          {
+            "text": "It was built up from the lake bed"
+          },
+          {
+            "text": "It hung from ropes"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Could you push it like a boat?",
+          "Think of layers of mud, with willow roots at the edges."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Four fields have the same area. In which one is every square next to water?",
+        "options": [
+          {
+            "text": "6 by 6"
+          },
+          {
+            "text": "4 by 9"
+          },
+          {
+            "text": "2 by 18"
+          },
+          {
+            "text": "3 by 12"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "In which field is there no middle?",
+          "If a field is only 2 squares wide, which side is each square on?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Paper towel stands in water. What happens?",
+        "options": [
+          {
+            "text": "The water climbs up it"
+          },
+          {
+            "text": "Only the part under the water gets wet"
+          },
+          {
+            "text": "The water in the glass gets deeper"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "What happened to the colored line on your strip?",
+          "Water can creep upward through tiny gaps in paper, and in soil."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Did the lake give it, or did people make it?",
+        "bins": [
+          {
+            "text": "The lake gave it"
+          },
+          {
+            "text": "People made it"
+          }
+        ],
+        "items": [
+          {
+            "text": "rich mud",
+            "bin": 0
+          },
+          {
+            "text": "causeways",
+            "bin": 1
+          },
+          {
+            "text": "fish",
+            "bin": 0
+          },
+          {
+            "text": "stone water pipes",
+            "bin": 1
+          }
+        ],
+        "hints": [
+          "Would it be there if nobody had ever come?",
+          "Roads and pipes need builders."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The Spanish drained much of the lake. Why, when the Mexica had farmed it so well?",
+        "options": [
+          {
+            "text": "The fields had stopped growing food"
+          },
+          {
+            "text": "They wanted dry land for their own way of living"
+          },
+          {
+            "text": "The lake had always been a mistake"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Did the lake change, or did the people in charge change?",
+          "What kind of farms and streets were they used to?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps of building a chinampa in order.",
+        "items": [
+          {
+            "text": "Mark out a long, narrow shape in the water"
+          },
+          {
+            "text": "Pile up mud and plants from the lake"
+          },
+          {
+            "text": "Plant the crops"
+          }
+        ],
+        "hints": [
+          "What do you need before you can plant?",
+          "First you need to know where the field will go."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You know how a city can grow its food in a lake.",
+        "offscreen": "Find a plant at home. How does its water get from the bottom to the top?"
+      }
+    ]
+  }
+}

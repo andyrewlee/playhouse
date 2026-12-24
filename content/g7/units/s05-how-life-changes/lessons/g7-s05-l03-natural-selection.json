@@ -1,0 +1,123 @@
+{
+  "id": "g7-s05-l03",
+  "order": 3,
+  "title": "Natural selection",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-LS4-4"],
+  "objective": "Your child models natural selection by hunting paper bugs over several generations. They explain with evidence how variation that is inherited makes some more likely to survive and have young in a certain place.",
+  "objectiveChild": "I can explain how differences in a population help some to survive and have young, and how that changes the population.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "Two pieces of patterned cloth or wrapping paper in different colors",
+    "Hole-punch dots, 20 of each of four colors",
+    "A box lid or tray, a timer and graph paper",
+    "Tweezers, a spoon, a clothespin and chopsticks",
+    "Rice, dried beans and marbles or large pasta"
+  ],
+  "vocabulary": [
+    { "word": "variation", "meaning": "The differences between members of one population." },
+    { "word": "inherited", "meaning": "Passed on from parents through genes." },
+    { "word": "natural selection", "meaning": "When those whose traits suit the place survive and have young more often, so those traits spread." },
+    { "word": "adaptation", "meaning": "An inherited trait that has spread because it helps in a certain place." },
+    { "word": "resistant", "meaning": "Able to live through something, such as a drug, that kills others." }
+  ],
+  "prerequisites": ["g7-s05-l02", "g7-s04-l02"],
+  "checks": [
+    {
+      "id": "g7-s05-l03-c1",
+      "prompt": "Say: 'A hundred years ago a harbor was sandy. Then black coal dust settled on everything. Most of the crabs there are dark now. Explain it to me, without saying that they wanted or needed to.'",
+      "lookFor": "Some crabs were already darker, or a mutation made some dark. Birds caught the light ones more often. Dark ones had more young, which inherited the color. Over generations the mix changed.",
+      "ifNotYet": "Play one generation on dark cloth with two colors and tell it as a story: who was there, who was eaten, who had young.",
+      "standards": ["MS-LS4-4"],
+      "milestone": "Explains with evidence how variation affects survival and reproduction."
+    },
+    {
+      "id": "g7-s05-l03-c2",
+      "prompt": "Say: 'On a windy island, 40 of 50 beetles with short wings lived through the winter, and 15 of 50 with long wings. Work out the chances, and explain what may happen over the years.'",
+      "lookFor": "80% and 30%. Short wings help there, perhaps because long-winged beetles get blown out to sea. If wing length is inherited, short wings become more common.",
+      "ifNotYet": "Do 40 of 50 as a fraction of 100 first. Then ask 'Which kind has more parents left in spring?'",
+      "standards": ["MS-LS4-4"],
+      "milestone": "Explains with evidence how variation affects survival and reproduction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-s05-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Natural selection",
+        "instructions_parent": "Cloth and dots away. In 3, 5 and 7, listen for who or what your child says is changing.",
+        "items": [
+          { "type": "problem", "text": "Name the three facts that add up to natural selection.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "What does it mean to say that an animal is \"fit\" in its environment?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Two hundred beetles live on a tree: 180 green, 20 brown. A fire turns the bark brown. Predict the numbers after several generations, and explain.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Here are the results of a test in a gravel stream. What percent of each kind lived? Which had the better chance, and by how many times?", "visual": { "kind": "table", "rows": [["Fish", "At the start", "Alive after a month"], ["Spotted", "80", "50"], ["Plain", "80", "20"]] }, "answer": "space", "space": 1.1 },
+          { "type": "problem", "text": "Rewrite this so that it's true: \"The giraffe stretched its neck to reach high leaves, so its children had long necks.\"", "answer": "lines", "lines": 4 },
+          { "type": "problem", "text": "An island has 40 lizards, all with exactly the same genes. A new disease arrives. Why is this population in danger?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Doctors ask you to use an antibiotic only when it's needed, and exactly as they tell you. Use variation and survival to explain how bacteria can become resistant to it.", "answer": "lines", "lines": 4 },
+          { "type": "problem", "text": "Dark mice were found on two lava fields, but with changes in different genes. What does this tell you about which part is chance and which part isn't?", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "Three plain facts, added together, can change a whole population.", "show": [{ "text": "they vary" }, { "text": "it's inherited" }, { "text": "not all survive" }] },
+      {
+        "type": "order",
+        "say": "Black lava covers part of a pale desert. Put the story of the mice in order.",
+        "items": [
+          { "text": "A few mice happen to be born dark" },
+          { "text": "Owls on the lava catch more light mice" },
+          { "text": "More dark mice live and have young" },
+          { "text": "Most mice on the lava are dark" }
+        ],
+        "hints": ["Variety has to be there first.", "First who is born, then who is eaten, then who has young."]
+      },
+      {
+        "type": "choose",
+        "say": "What changes in natural selection?",
+        "options": [
+          { "text": "Each animal, a little every day" },
+          { "text": "The mix of traits in the population, over generations" },
+          { "text": "The wishes of the animals" }
+        ],
+        "answer": 1,
+        "hints": ["Did any paper bug change color?", "Count the colors at the start and the end."]
+      },
+      {
+        "type": "sort",
+        "say": "Is it chance, or is it sorted by the place?",
+        "bins": [{ "text": "Chance" }, { "text": "Sorted by the place" }],
+        "items": [
+          { "text": "which letter of DNA changes", "bin": 0 },
+          { "text": "which color hides best on black rock", "bin": 1 },
+          { "text": "which half of a parent's genes is passed on", "bin": 0 },
+          { "text": "which fish are hard to see in gravel", "bin": 1 }
+        ],
+        "hints": ["Would it be different on another kind of ground? Then the place is sorting.", "Mutations and coin flips are chance."]
+      },
+      {
+        "type": "choose",
+        "say": "45 of 60 dark moths lived, and 15 of 60 pale ones. Dark moths were how many times as likely to live?",
+        "options": [{ "text": "3 times" }, { "text": "30 times" }, { "text": "4 times" }],
+        "answer": 0,
+        "hints": ["Both groups had 60, so compare 45 with 15.", "How many fifteens are in 45?"]
+      },
+      {
+        "type": "choose",
+        "say": "All the light bugs have been eaten. Then the cloth is changed to a light one. What happens?",
+        "options": [
+          { "text": "The dark bugs turn light in a few days" },
+          { "text": "Light bugs come back, because they're needed" },
+          { "text": "The dark bugs are easy to catch, unless a light one turns up by chance" }
+        ],
+        "answer": 2,
+        "hints": ["Can need make a new color?", "Where does new variety come from?"]
+      },
+      { "type": "done", "say": "You can explain how a population changes, with nobody trying!", "offscreen": "Find an animal or plant that blends in. Say how it could have come to be that way, without the word 'want'." }
+    ]
+  }
+}

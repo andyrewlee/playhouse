@@ -1,0 +1,119 @@
+/**
+ * The first-run choices (age, level and starting unit), kept inside the saved settings object
+ * through the existing settings atom, so they live in this browser's localStorage with the rest.
+ * loadSettings keeps unknown fields, so older copies of the app simply ignore them.
+ *
+ * The placement check adds a starting lesson per strand (parent/strands.ts), with the level and
+ * day it placed into. Choosing a unit by hand clears those, so the family's own choice wins.
+ */
+import {
+	LEVEL_IDS,
+	subjectLevelsOf,
+	type LevelId,
+	type SubjectApart,
+	type SubjectLevels,
+} from "@playhouse/curriculum"
+import type { Settings } from "../engine/settings"
+import type { StrandStarts } from "../parent/strands"
+
+export interface Setup {
+	done: boolean
+	age?: number | undefined
+	/** The starting unit chosen for each level (a course unit id). */
+	starts: Partial<Record<LevelId, string>>
+	/** Subjects taken from another grade than the child's own. */
+	subjects?: SubjectLevels
+	/** From the placement check: a starting lesson per strand. */
+	strands?: StrandStarts
+	/** The level the placement check placed into. */
+	placedLevel?: LevelId | undefined
+	/** The day of the placement check (YYYY-MM-DD). */
+	placedOn?: string | undefined
+}
+
+/** A saved placement: where each strand starts, in which level, from which day. */
+export interface PlacementRecord {
+	strands: StrandStarts
+	level: LevelId
+	day: string
+}
+
+type WithSetup = Settings & { setup?: Setup }
+
+export function setupOf(s: Settings): Setup {
+	const raw = (s as WithSetup).setup
+	const out: Setup = { done: raw?.done === true, age: raw?.age, starts: raw?.starts ?? {} }
+	const subjects = subjectLevelsOf(s.current.level, raw?.subjects)
+	if (Object.keys(subjects).length > 0) out.subjects = subjects
+	if (raw?.strands && raw.placedLevel && raw.placedOn) {
+		out.strands = raw.strands
+		out.placedLevel = raw.placedLevel
+		out.placedOn = raw.placedOn
+	}
+	return out
+}
+
+/** The saved placement, if the family used the placement check's suggestion. */
+export function placementOf(s: Settings): PlacementRecord | undefined {
+	const setup = setupOf(s)
+	if (!setup.strands || !setup.placedLevel || !setup.placedOn) return undefined
+	return { strands: setup.strands, level: setup.placedLevel, day: setup.placedOn }
+}
+
+/**
+ * Settings with the level chosen and, when given, where to start in it. A placement (strands and
+ * its day) is saved with it; a unit chosen without one clears an earlier placement.
+ */
+export function withSetup(
+	s: Settings,
+	choice: {
+		level: LevelId
+		age?: number | undefined
+		unitId?: string | undefined
+		strands?: StrandStarts | undefined
+		placedOn?: string | undefined
+	},
+): Settings {
+	const prev = setupOf(s)
+	const starts = { ...prev.starts }
+	if (choice.unitId) starts[choice.level] = choice.unitId
+	const setup: Setup = { done: true, age: choice.age ?? prev.age, starts }
+	if (choice.strands && choice.placedOn) {
+		setup.strands = choice.strands
+		setup.placedLevel = choice.level
+		setup.placedOn = choice.placedOn
+		setup.subjects = placedSubjects(choice.level, choice.strands)
+	} else if (!choice.unitId && prev.strands) {
+		setup.strands = prev.strands
+		setup.placedLevel = prev.placedLevel
+		setup.placedOn = prev.placedOn
+	}
+	// Only opening the same level again keeps the subjects' own grades.
+	if (!choice.strands && !choice.unitId && choice.level === s.current.level && prev.subjects)
+		setup.subjects = prev.subjects
+	const next: WithSetup = { ...s, current: { ...s.current, level: choice.level }, setup }
+	return next
+}
+
+/** The grades a placement found apart from its level: math by its lesson, English by the lower of its two. */
+function placedSubjects(level: LevelId, strands: StrandStarts): SubjectLevels {
+	const of = (lesson: string | undefined) => LEVEL_IDS.find((l) => lesson?.startsWith(`${l}-`))
+	const english = [of(strands.phonics), of(strands.language)]
+		.filter((l) => l !== undefined)
+		.sort((a, b) => LEVEL_IDS.indexOf(a) - LEVEL_IDS.indexOf(b))[0]
+	return subjectLevelsOf(level, { math: of(strands.math), english })
+}
+
+/** Settings with one subject taken from a grade, or from the child's own again. */
+export function withSubject(s: Settings, subject: SubjectApart, level: LevelId): Settings {
+	const setup = setupOf(s)
+	const subjects = subjectLevelsOf(s.current.level, { ...setup.subjects, [subject]: level })
+	const next: WithSetup = { ...s, setup: { ...setup, subjects } }
+	return next
+}
+
+/** Mark setup as seen without changing anything else (the "skip" button). */
+export function skipSetup(s: Settings): Settings {
+	const next: WithSetup = { ...s, setup: { ...setupOf(s), done: true } }
+	return next
+}

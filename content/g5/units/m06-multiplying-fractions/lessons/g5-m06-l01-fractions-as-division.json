@@ -1,0 +1,147 @@
+{
+  "id": "g5-m06-l01",
+  "order": 1,
+  "title": "Fractions as division",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.NF.B.3", "MP4"],
+  "objective": "Your child learns that a fraction a/b means a ÷ b: when 3 pizzas are shared equally by 4 people, each gets 3/4 of a pizza, so 3 ÷ 4 = 3/4. They solve sharing stories where dividing whole numbers gives a fraction or mixed number answer (50 pounds into 8 bags is 6 1/4 pounds each) and say which two whole numbers the answer lies between.",
+  "objectiveChild": "I can show that a fraction is a division and solve sharing problems with fraction answers.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "10 paper circles the same size",
+    "4 stuffed animals or action figures",
+    "Scissors",
+    "Index cards",
+    "A marker",
+    "Paper and a pencil",
+    "A deck of playing cards",
+    "3 or 4 kitchen packages with a weight or count printed"
+  ],
+  "vocabulary": [
+    {"word": "fraction bar", "meaning": "The line between the top and bottom numbers of a fraction. It means divided by, so 3/4 means 3 ÷ 4."},
+    {"word": "quotient", "meaning": "The answer to a division. In 3 ÷ 4 = 3/4, the quotient is 3/4."},
+    {"word": "equal share", "meaning": "The amount each person gets when something is shared fairly, with nothing left over."},
+    {"word": "mixed number", "meaning": "A whole number and a fraction together, such as 6 1/4."}
+  ],
+  "prerequisites": ["g4-m08-l03", "g4-m09-l04"],
+  "checks": [
+    {
+      "id": "g5-m06-l01-c1",
+      "prompt": "Say: '3 pizzas are shared equally by 4 friends. How much pizza does each friend get? Write it as a division and as a fraction.'",
+      "lookFor": "3 ÷ 4 = 3/4 of a pizza each, shown by cutting each pizza into fourths and giving each friend one fourth of each pizza.",
+      "ifNotYet": "Act it out with paper pizzas and 4 toys. Ask 'Can each friend get a whole pizza? What if we cut every pizza into 4 pieces?' Do one sharing story a day for a week, then ask again.",
+      "standards": ["5.NF.B.3"],
+      "milestone": "All checks right on one day, with a division and a fraction written for each."
+    },
+    {
+      "id": "g5-m06-l01-c2",
+      "prompt": "Say: 'A 50-pound bag of rice is shared equally into 8 smaller bags. How many pounds go in each bag? Between which two whole numbers is your answer?'",
+      "lookFor": "50/8 = 6 2/8 = 6 1/4 pounds, between 6 and 7. Your child may say 8 × 6 = 48 and the 2 pounds left are shared into eighths.",
+      "ifNotYet": "Ask 'What times 8 is close to 50 but not over?' to find the whole pounds first, then share the 2 pounds left. Do one story with a leftover a day for a week.",
+      "standards": ["5.NF.B.3"],
+      "milestone": "All checks right on one day, with a division and a fraction written for each."
+    },
+    {
+      "id": "g5-m06-l01-c3",
+      "prompt": "Write 17/5. Say: 'Tell me a sharing story for this fraction, and give the answer as a mixed number.'",
+      "lookFor": "A story where 17 things are shared equally by 5 (such as 17 cups of soup into 5 bowls), with the answer 3 2/5.",
+      "ifNotYet": "Read 17/5 aloud as '17 divided by 5' and ask 'What could 17 be? Who are the 5?' Make up one story together each day for a week.",
+      "standards": ["5.NF.B.3"],
+      "milestone": "All checks right on one day, with a division and a fraction written for each."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m06-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Fractions as division",
+        "instructions_parent": "Read the story problems aloud if that helps. For every sharing problem your child writes a division and a fraction, such as 3 ÷ 5 = 3/5, and draws a quick picture in the work space when it helps.",
+        "items": [
+          {"type": "problem", "text": "Write 7 ÷ 10 as a fraction.", "answer": "box"},
+          {"type": "problem", "text": "Write 9/4 as a division.", "answer": "box"},
+          {"type": "problem", "text": "Amara shares 3 pancakes equally among 5 cousins. How much pancake does each cousin get?", "answer": "box", "box_width": 1.8, "work": 0.6},
+          {"type": "problem", "text": "After a bake sale, 6 volunteers split 4 leftover pies equally. How much pie does each volunteer take home?", "answer": "box", "box_width": 1.8, "work": 0.6},
+          {"type": "problem", "text": "Write 13 ÷ 4 as a fraction and as a mixed number.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Hiroshi cuts a 22-meter rope into 5 equal jump ropes. How long is each jump rope? Between which two whole numbers is your answer?", "answer": "box", "box_width": 1.8, "work": 0.6},
+          {"type": "problem", "text": "A bakery pours a 35-pound sack of flour equally into 8 bins. How many pounds go in each bin?", "answer": "box", "box_width": 1.8, "work": 0.6},
+          {"type": "problem", "text": "Lucía's scout troop has 10 scouts, and they share a 3-pound bag of trail mix equally. How many pounds does each scout get?", "answer": "box", "box_width": 1.8, "work": 0.6},
+          {"type": "problem", "text": "At a class party, 24 students share 9 long sub sandwiches equally. How much sandwich does each student get?", "answer": "box", "box_width": 1.8, "work": 0.6},
+          {"type": "problem", "text": "Write your own sharing story for 11/3 and solve it.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A fraction is a division. 3 pizzas shared equally by 4 people: each person gets 3/4 of a pizza. So 3 ÷ 4 = 3/4.", "show": [{"text": "3 ÷ 4"}, {"text": "= 3/4"}]},
+      {
+        "type": "choose",
+        "say": "Which division means the same as 5/6?",
+        "options": [{"text": "6 ÷ 5"}, {"text": "5 × 6"}, {"text": "5 ÷ 6"}],
+        "answer": 2,
+        "hints": [
+          "The fraction bar means divided by. Which number is on top of the bar?",
+          "Read the fraction as the top number divided by the bottom number."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "2 pizzas are shared equally by 3 people. How much pizza does each person get?",
+        "options": [{"text": "2/3 of a pizza"}, {"text": "3/2 of a pizza"}, {"text": "1/3 of a pizza"}],
+        "answer": 0,
+        "hints": [
+          "Cut each pizza into 3 equal pieces. How many pieces does each person get from one pizza?",
+          "Each person gets one third from each of the 2 pizzas. How many thirds is that in all?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mia says 4 ÷ 9 can't be done because 4 is smaller than 9. Is Mia right?",
+        "options": [{"text": "Yes. You can't divide a small number by a bigger one."}, {"text": "No. 4 ÷ 9 = 4/9."}, {"text": "No. 4 ÷ 9 = 9/4."}],
+        "answer": 1,
+        "hints": [
+          "Could 4 sandwiches be shared by 9 people? Would each person get a whole sandwich or part of one?",
+          "Cut each sandwich into 9 equal pieces. How many pieces does each person get?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "7 friends share 20 granola bars equally. How many bars does each friend get?",
+        "options": [{"text": "6 2/7 bars"}, {"text": "2 bars"}, {"text": "2 6/7 bars"}],
+        "answer": 2,
+        "hints": [
+          "7 × 2 = 14 and 7 × 3 = 21. How many whole bars can every friend get?",
+          "After 2 whole bars each, 6 bars are left. Share those 6 bars by 7 friends. How much more does each friend get?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A 50-pound bag of rice is shared equally into 8 bags. Between which two whole numbers is the weight of each bag?",
+        "options": [{"text": "Between 6 and 7 pounds"}, {"text": "Between 5 and 6 pounds"}, {"text": "Between 7 and 8 pounds"}],
+        "answer": 0,
+        "hints": [
+          "What times 8 is close to 50 without going over?",
+          "8 × 6 = 48 and 8 × 7 = 56. Where does 50 fit?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which story matches the fraction 17/5?",
+        "options": [{"text": "5 cups of soup poured equally into 17 bowls"}, {"text": "17 cups of soup poured equally into 5 bowls"}, {"text": "17 bowls with 5 cups of soup in each"}],
+        "answer": 1,
+        "hints": [
+          "17/5 means 17 ÷ 5. What is being shared, and into how many parts?",
+          "The top number is the amount shared. The bottom number is how many equal shares."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You showed that a fraction is a division and solved sharing stories with fraction answers.",
+        "offscreen": "Next time you share food, say the division and the fraction out loud: 5 crackers for 2 people is 5 ÷ 2, which is 5/2 or 2 1/2 crackers each."
+      }
+    ]
+  }
+}

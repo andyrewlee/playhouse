@@ -1,0 +1,142 @@
+{
+  "id": "g7-l01-l03",
+  "order": 3,
+  "title": "Misplaced and dangling modifiers",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.7.1.c"],
+  "objective": "Your child places phrases and clauses next to the words they describe, and recognizes and corrects misplaced modifiers (I found a coin walking along the beach) and dangling modifiers, whose doer is missing from the sentence (Walking into the kitchen, the smell of cookies was wonderful). They test an opening phrase by asking who is doing it, fix a dangler by naming the doer right after the comma or by turning the phrase into a clause, and place limiting words such as only, almost and just exactly where they mean.",
+  "objectiveChild": "I can put each phrase and clause next to the word it describes and fix misplaced and dangling modifiers.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Index cards",
+    "A marker",
+    "Paper strips",
+    "Lined paper",
+    "A pencil",
+    "Colored pencils",
+    "Scissors",
+    "Tape",
+    "A timer"
+  ],
+  "vocabulary": [
+    {"word": "modifier", "meaning": "A word, phrase or clause that describes another word in the sentence, such as in a raincoat or who won the race."},
+    {"word": "misplaced modifier", "meaning": "A modifier that sits next to the wrong word, so it seems to describe something it doesn't: The man walked his dog in a raincoat."},
+    {"word": "dangling modifier", "meaning": "A modifier, often an opening phrase, whose doer is missing from the sentence: Walking into the kitchen, the smell of cookies was wonderful."},
+    {"word": "limiting modifier", "meaning": "A small word such as only, almost, just or nearly that changes the meaning depending on where it sits."},
+    {"word": "participial phrase", "meaning": "A phrase built on an -ing or -ed verb form that describes a noun: Covered in frosting, the cake sat on the table."}
+  ],
+  "prerequisites": ["g7-l01-l01", "g7-l01-l02"],
+  "checks": [
+    {
+      "id": "g7-l01-l03-c1",
+      "prompt": "Write: 'The waiter served soup to the customers in small bowls.' and 'Jogging through the park, a squirrel ran across my path.' Ask: 'What does each sentence accidentally say? Fix each one.'",
+      "lookFor": "The first says the customers are in small bowls (misplaced): The waiter served the customers soup in small bowls. The second says the squirrel was jogging (dangling, since the jogger is missing): Jogging through the park, I saw a squirrel run across my path, or While I was jogging through the park, a squirrel ran across my path.",
+      "ifNotYet": "Play Picture it for a few days with two sentences a day: draw what the sentence really says, then move or add words so the drawing matches what the writer meant.",
+      "standards": ["L.7.1.c"],
+      "milestone": "Secure: both problems explained and fixed without a hint."
+    },
+    {
+      "id": "g7-l01-l03-c2",
+      "prompt": "Write: 'Only Ravi ate the pizza.' 'Ravi ate only the pizza.' 'Ravi only ate the pizza.' Ask: 'What does each one mean? Which one would you write to say Ravi ate the pizza and nothing else?'",
+      "lookFor": "Only Ravi: nobody else ate it. Ravi ate only the pizza: he ate nothing else. Ravi only ate the pizza: in careful writing, ate is all he did with it (he didn't, say, cook it), though people often say it to mean nothing else. For nothing else, your child chooses Ravi ate only the pizza and explains that only goes right before the word it limits.",
+      "ifNotYet": "For a few days, write one short sentence a day and move only (or almost) to three spots, saying what each version means.",
+      "standards": ["L.7.1.c"],
+      "milestone": "Secure: the meanings explained and the clear sentence chosen."
+    },
+    {
+      "id": "g7-l01-l03-c3",
+      "prompt": "Write: 'Having lost the map, the trail was hard to find.' Ask your child to explain the problem and fix it two different ways.",
+      "lookFor": "The trail didn't lose the map; the people who lost it are missing. Fixes such as Having lost the map, we struggled to find the trail (the doer after the comma) and Because we had lost the map, the trail was hard to find (the phrase turned into a clause).",
+      "ifNotYet": "For a few days, your child writes one sentence a day that starts with an -ing or having phrase and circles the word right after the comma to check that it is the doer.",
+      "standards": ["L.7.1.c"],
+      "milestone": "Secure: the missing doer named and both fixes correct."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-l01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Misplaced and dangling modifiers",
+        "instructions_parent": "Your child rewrites each sentence so it is clear, or answers the question, on the lines. For 10, they draw the silly picture the sentence really describes in the box, then fix the sentence.",
+        "items": [
+          {"type": "info", "text": "Rewrite each sentence so it is clear, or answer the question."},
+          {"type": "problem", "text": "The museum guide told us about the mummy with a flashlight.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "We bought a puppy for my brother that we named Biscuit.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Rushing to catch the bus, my backpack fell open.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "To earn a good grade, careful notes are necessary.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Hanging on the wall, Grandpa admired the painting.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Explain the difference: \"Ines almost read the whole book.\" and \"Ines read almost the whole book.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Add the clause \"who was wearing a cape\" in the right place: The boy waved at the crowd.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "After scoring the winning goal, the crowd carried Haruto off the field.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "I saw a moose driving through Maine.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write one sentence with a misplaced modifier on purpose, draw what it really says, then fix it.", "answer": "lines", "lines": 2, "work": 1.4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Put a modifier right next to the word it describes. An opening phrase describes whoever comes right after the comma.", "show": {"text": "Misplaced: The man walked his dog in a raincoat. Clear: The man in a raincoat walked his dog."}},
+      {
+        "type": "choose",
+        "say": "Which sentence has a misplaced modifier?",
+        "options": [{"text": "The man in a raincoat walked his dog."}, {"text": "The man walked his dog in a raincoat."}, {"text": "In a raincoat, the man walked his dog."}],
+        "answer": 1,
+        "hints": ["Picture each sentence. In which one does someone surprising end up wearing the raincoat?", "A modifier describes the word it sits next to. What sits right before in a raincoat in each choice?"]
+      },
+      {
+        "type": "choose",
+        "say": "Pick the best fix for this sentence: I found a coin walking along the beach.",
+        "options": [{"text": "Walking along the beach, I found a coin."}, {"text": "I found a coin, walking along the beach, today."}, {"text": "A coin walking along the beach was found by me."}],
+        "answer": 0,
+        "hints": ["Who was really walking along the beach?", "Put the walking phrase right next to the person who was walking."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence has a dangling modifier?",
+        "options": [{"text": "Walking into the kitchen, I smelled cookies."}, {"text": "When I walked into the kitchen, the smell of cookies was wonderful."}, {"text": "Walking into the kitchen, the smell of cookies was wonderful."}],
+        "answer": 2,
+        "hints": ["In each choice, ask who is walking into the kitchen.", "A dangling modifier has no doer in the sentence. Which choice puts the smell right after the walking phrase?"]
+      },
+      {
+        "type": "choose",
+        "say": "Pick the best fix: After finishing the homework, the TV was turned on.",
+        "options": [{"text": "The TV was turned on after finishing the homework."}, {"text": "After finishing the homework, Kai turned on the TV."}, {"text": "After finishing the homework, the TV was on."}],
+        "answer": 1,
+        "hints": ["The TV can't finish homework. Who could?", "The fix needs a person right after the comma, the one who finished the homework."]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the sentences. Is the modifier clear, or misplaced or dangling?",
+        "bins": [{"text": "Clear"}, {"text": "Misplaced or dangling"}],
+        "items": [
+          {"text": "Covered in frosting, the cake sat on the table.", "bin": 0},
+          {"text": "Covered in frosting, my aunt carried the cake.", "bin": 1},
+          {"text": "Barking loudly, the dog chased the mail carrier.", "bin": 0},
+          {"text": "Barking loudly, the mail carrier ran from the dog.", "bin": 1},
+          {"text": "Looking out the window, Nadia saw a rainbow.", "bin": 0},
+          {"text": "Nadia saw a rainbow looking out the window.", "bin": 1}
+        ],
+        "hints": ["For each sentence, ask who or what is covered, barking or looking, then check what the phrase sits next to.", "The cake is covered, the dog is barking and Nadia is looking. Is each one right next to its phrase?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence means you ate two cookies and nothing more?",
+        "options": [{"text": "Only I ate two cookies."}, {"text": "I ate only two cookies."}, {"text": "I ate two cookies only if asked."}],
+        "answer": 1,
+        "hints": ["Only limits the word right after it. What do you want to limit: who ate, or how many?", "Put only right before the number of cookies."]
+      },
+      {
+        "type": "choose",
+        "say": "Where does the clause that has a broken wheel belong? The cart is in the garage.",
+        "options": [{"text": "The cart that has a broken wheel is in the garage."}, {"text": "The cart is in the garage that has a broken wheel."}, {"text": "That has a broken wheel, the cart is in the garage."}],
+        "answer": 0,
+        "hints": ["Which thing has the broken wheel: the cart or the garage?", "A that clause goes right after the noun it describes."]
+      },
+      {"type": "done", "say": "You put modifiers next to the words they describe and gave every opening phrase its doer.", "offscreen": "Write one silly sentence with a misplaced modifier on purpose, draw what it really says, then fix it."}
+    ]
+  }
+}

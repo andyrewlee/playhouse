@@ -1,0 +1,139 @@
+{
+  "id": "k1-u05-l2",
+  "order": 2,
+  "title": "Meet A and T",
+  "strand": "literacy",
+  "domain": "letters",
+  "week": 18,
+  "standards": ["RF.K.1.d"],
+  "skills": ["abc-letter-names-upper", "ph-letter-sound-concept"],
+  "foundations": ["P-LIT 3"],
+  "objective": "Names the uppercase letters A and T.",
+  "objectiveChild": "Two new letter friends are hiding in the snow. This is A: A, /a/, apple. This is T: T, /t/, tiger.",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "letter cards A T M S and your child's name letters (to print)",
+    "3 craft sticks or straws",
+    "a tub of cotton balls or a pillow pile for snow",
+    "a dish towel",
+    "an apple and a toy or picture tiger",
+    "Meet A and T pages (to print)",
+    "crayons",
+    "a 4-face feelings card (happy, sad, mad, scared)"
+  ],
+  "manipulatives": ["letter-cards"],
+  "vocabulary": ["letter", "A", "T", "apple", "tiger"],
+  "review": ["k1-u04-l2", "k1-u04-l4"],
+  "prerequisites": ["k1-u04-l2", "k1-u03-l2"],
+  "checks": [
+    {
+      "id": "k1-u05-l2-check",
+      "prompt": "During the snow dig on a later day, hold up A, T, M and S one at a time in a mixed order. Say: What letter is this?",
+      "lookFor": "your child names A and T when they are mixed with M and S. Sounds are not counted.",
+      "ifNotYet": "Not yet looks like: your child points to A and T when you say the name but can't say it yet. That is a real step forward. If not yet, play snow dig with just A, T and one name letter for a few days, then check again.",
+      "standards": ["RF.K.1.d"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u05-l2.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Snow on A and T",
+        "skill_ids": ["abc-letter-names-upper", "ph-letter-sound-concept"],
+        "instruction_for_parent": "Say: A, /a/, apple (or T, /t/, tiger). Your child covers the big letter with cotton balls, cereal or buttons, saying the name with you. No tracing or writing.",
+        "layout": "mat",
+        "items": [
+          {"letter": "A", "pictures": ["apple"], "task": "cover the big A with snow"},
+          {"letter": "T", "pictures": ["tiger"], "task": "cover the big T with snow"}
+        ]
+      },
+      {
+        "title": "Find the Letter",
+        "skill_ids": ["abc-letter-names-upper"],
+        "instruction_for_parent": "Point to each box and say: Find the A (or T). Your child points to it and colors it any way they like.",
+        "layout": "grid",
+        "items": [
+          {"letters": ["A", "T"], "answer": "A", "task": "color the A"},
+          {"letters": ["S", "T"], "answer": "T", "task": "color the T"},
+          {"letters": ["A", "M"], "answer": "A", "task": "color the A"},
+          {"letters": ["T", "A"], "answer": "T", "task": "color the T"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child with the A and T cards in your lap. Today: two new letters, A and T.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A, {sound:a}, apple. T, {sound:t}, tiger.",
+        "hints": [
+          "Watch and listen again.",
+          "A, {sound:a}, apple. Say A.",
+          "T, {sound:t}, tiger. Say T."
+        ],
+        "praise": "You met A and T, and heard their sounds.",
+        "parentCard": "Hold up each card as the app says it. No need to repeat the sounds.",
+        "show": [{"letter": "A"}, {"picture": "apple"}, {"letter": "T"}, {"picture": "tiger"}]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the A.",
+        "hints": [
+          "Hmm, let's look again.",
+          "A is pointy like a mountain. Which one?",
+          "This is A. Tap the A!"
+        ],
+        "praise": "You found A. It has a pointy top and a line across.",
+        "parentCard": "Hold up your A card. Say A together.",
+        "options": [{"letter": "A"}, {"letter": "T"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Tap the T.",
+        "hints": [
+          "Hmm, let's look again.",
+          "T goes down tall with a line on top.",
+          "This is T. Tap the T!"
+        ],
+        "praise": "You found T. Tall line down, line across the top.",
+        "parentCard": "Ask: Does T look like your plus sign?",
+        "options": [{"letter": "S"}, {"letter": "T"}],
+        "answer": 1
+      },
+      {
+        "type": "show",
+        "say": "What letter is this?",
+        "hints": [
+          "Let's look again. What letter?",
+          "It has a tall line and a hat. T, {sound:t}...",
+          "It's T. Say T!"
+        ],
+        "praise": "You said T. You know its name!",
+        "parentCard": "Tap thumbs-up when your child says T. Only the name counts, not the sound.",
+        "show": {"letter": "T"}
+      },
+      {
+        "type": "choose",
+        "say": "Find A in the snow.",
+        "hints": [
+          "Hmm, let's look again.",
+          "A has one pointy top. M has two.",
+          "This is A. Tap the A!"
+        ],
+        "praise": "You found A, even next to M. You looked carefully!",
+        "parentCard": "Ask: Which letter is M? You met M before.",
+        "options": [{"letter": "M"}, {"letter": "A"}],
+        "answer": 1
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's dig for letters in the snow.",
+        "offscreen": "Snow dig letter game"
+      }
+    ]
+  }
+}

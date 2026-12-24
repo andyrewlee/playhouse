@@ -1,0 +1,165 @@
+{
+  "id": "g7-r01-l02",
+  "order": 2,
+  "title": "How a theme develops over a story",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.7.2"],
+  "objective": "Your child determines a theme of a story, states it as a full sentence and analyzes how it develops over the course of the text: how the beginning sets it up, the middle tests it and the ending shows it. They also write an objective summary of the key events in order, with no opinions.",
+  "objectiveChild": "I can state a theme, show how it develops from the beginning to the end of a story, and summarize the story objectively.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The story The Starter, printed in large type with numbered paragraphs",
+    "Four index cards for the hook",
+    "A piece of string or yarn about three feet long",
+    "Masking tape",
+    "A coin",
+    "A drinking glass and a spoon",
+    "Paper",
+    "A pencil",
+    "Sticky notes"
+  ],
+  "vocabulary": [
+    {"word": "topic", "meaning": "What a story is about, in a word or two, such as grief or family."},
+    {"word": "theme", "meaning": "What a story says about life, written as a full sentence that could be true for anyone."},
+    {"word": "develop", "meaning": "To grow and become clearer step by step, the way a theme is hinted at early, tested in the middle and shown fully by the end."},
+    {"word": "turning point", "meaning": "The moment when a character's understanding or the direction of the story changes."},
+    {"word": "objective summary", "meaning": "A short, fair retelling of the key events in order, in your own words, without opinions or judgments."}
+  ],
+  "prerequisites": ["g7-r01-l01"],
+  "checks": [
+    {
+      "id": "g7-r01-l02-c1",
+      "prompt": "Ask: 'What is a theme of The Starter? Say it as a full sentence. Then show how it develops: what the beginning sets up, what the middle tests and what the ending shows, with a detail from each.'",
+      "lookFor": "A full-sentence theme, such as \"Something you love survives by being shared, not by being guarded.\" A detail from each part: the beginning (DO NOT TOUCH, \"scooping some out meant there would be less\"), the middle (jars that \"crept over the rim,\" the moldy third jar) and the end (the list of thirty-one names, the labels that say Share, Dolores saying \"There's plenty\"). Your child explains how each part moves the theme forward.",
+      "ifNotYet": "Fill the theme tracker together, one column at a time. For each column ask 'What does Lena believe here? What happens to that belief?' Then read the columns from left to right and ask 'How did the idea grow?'",
+      "standards": ["RL.7.2"],
+      "milestone": "Determines a theme and analyzes how it develops over the course of a text."
+    },
+    {
+      "id": "g7-r01-l02-c2",
+      "prompt": "Ask: 'Summarize The Starter in five to seven sentences, with no opinions.'",
+      "lookFor": "The key events in order: Lena brings home her grandmother's starter after the funeral; she guards it and won't bake with it; it outgrows its jars and one molds; she finds the list of people her grandmother gave starter to; she divides it and gives jars to neighbors and to Dolores, who already has some; she bakes her first loaf and adds names to the list. No opinion words such as selfish, finally, sad or should.",
+      "ifNotYet": "Give your child six event cards to put in order and turn each into one sentence. Then circle any opinion words together and rewrite those sentences.",
+      "standards": ["RL.7.2"],
+      "milestone": "Summarizes a text objectively."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-r01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How a theme develops over a story",
+        "instructions_parent": "Reread the story together; your child reads from \"Then came the morning\" to \"Lena counted twice\" alone. Your child answers each task in writing.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "What is the topic of The Starter, in a word or two?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Three classmates wrote the story's theme on the board. Haruto wrote \"Grief.\" Dalia wrote \"Lena keeps a jar on the refrigerator.\" Wen wrote \"What we love stays alive when we pass it on.\" Whose is a theme, and why aren't the others?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Quote two details from the beginning that show what Lena believes about keeping the starter safe.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "How do the overflowing jars and the moldy jar test that belief?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Why is finding the list on the back of the card the turning point for the theme?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Grandma says, \"Feed it, and it'll outlive us all.\" How does the ending show this line meant more than Lena first understood?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Lena adds the word *Share* to the labels. How does that one word connect the end of the story to the beginning?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "A bookstore clerk wrote this summary on a shelf card: \"Lena selfishly hides the starter until she finally learns her lesson.\" Rewrite it so the card is objective.", "answer": "lines", "lines": 2},
+          {"type": "write", "text": "Your grandmother missed book club and asks what The Starter is about. Write her an objective summary in five to seven sentences.", "lines": 6},
+          {"type": "write", "text": "Your teacher wants a paragraph for the class blog explaining how the theme develops over the course of the story. Write it, with one quoted detail each from the beginning, the middle and the end.", "lines": 6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read The Starter together and fill the theme tracker before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A theme grows over a story. The beginning sets it up, the middle tests it, and the end shows it.",
+        "show": {"text": "Set up, then test, then turn, then show"}
+      },
+      {
+        "type": "choose",
+        "say": "Which of these is a theme of The Starter?",
+        "options": [
+          {"text": "Grief"},
+          {"text": "Something you love survives by being shared, not by being guarded."},
+          {"text": "Lena should have baked bread much sooner."}
+        ],
+        "answer": 1,
+        "hints": [
+          "A theme is a full sentence about life that could be true for anyone. Which one is just a word?",
+          "Which one is someone's opinion about what Lena should have done?"
+        ],
+        "praise": "Yes. That sentence is about life, not only about Lena."
+      },
+      {
+        "type": "order",
+        "say": "Put these moments in the order they develop the theme.",
+        "items": [
+          {"text": "Lena tapes a DO NOT TOUCH sign on the jar."},
+          {"text": "The starter crowds the top of the refrigerator in three jars."},
+          {"text": "Lena finds mold on the third jar."},
+          {"text": "Lena turns over the recipe card and finds a list of names."},
+          {"text": "Lena and Theo carry small jars door to door."},
+          {"text": "Lena writes new names on the recipe card."}
+        ],
+        "hints": [
+          "Which moments show Lena guarding the starter, and which show her sharing it?",
+          "What does Lena find that changes her mind? Which moments come before that, and which after?"
+        ],
+        "praise": "Right. You traced the theme from guarding to sharing."
+      },
+      {
+        "type": "sort",
+        "say": "Does each detail show Lena guarding the starter or sharing it?",
+        "bins": [{"text": "Guarding"}, {"text": "Sharing"}],
+        "items": [
+          {"text": "She puts the jar where her brother can't reach it.", "bin": 0},
+          {"text": "She won't bake because there would be less.", "bin": 0},
+          {"text": "She writes Share at the bottom of each label.", "bin": 1},
+          {"text": "She gives the bigger half of her loaf to Theo.", "bin": 1}
+        ],
+        "hints": [
+          "For each one, is Lena keeping the starter for herself or giving some of it to someone?",
+          "Which details come from the beginning of the story, and which from the end?"
+        ],
+        "praise": "Yes. The guarding details come early and the sharing details come late. That is how the theme develops."
+      },
+      {
+        "type": "choose",
+        "say": "Which moment is the turning point that changes what Lena believes?",
+        "options": [
+          {"text": "Finding the list of people Grandma gave starter to"},
+          {"text": "Feeding the starter at seven every morning"},
+          {"text": "Being late to swim practice"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Which moment makes Lena think it had never been the last one?",
+          "What was on the back of the card she had never turned over?"
+        ],
+        "praise": "Right. After the list, Lena sees that sharing is how Grandma kept it alive."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence belongs in an objective summary?",
+        "options": [
+          {"text": "Lena foolishly lets one of the jars go moldy."},
+          {"text": "The best part is when Lena finally stops being selfish."},
+          {"text": "Lena divides the starter and gives jars to her neighbors."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which sentences have a word that judges Lena?",
+          "Which sentence just tells what happens, the way a fair reporter would?"
+        ],
+        "praise": "Yes. It tells what happens with no judgment."
+      },
+      {
+        "type": "done",
+        "say": "You tracked how a theme grew from the beginning to the end, and you summarized fairly!",
+        "offscreen": "Pick a movie your family knows. Tell a grown-up its theme, where it first showed up and what tested it."
+      }
+    ]
+  }
+}

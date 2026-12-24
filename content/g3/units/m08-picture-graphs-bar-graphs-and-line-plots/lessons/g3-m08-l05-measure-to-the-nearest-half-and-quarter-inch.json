@@ -1,0 +1,142 @@
+{
+  "id": "g3-m08-l05",
+  "order": 5,
+  "title": "Measure to the nearest half and quarter inch",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.MD.B.4", "MP5", "MP6"],
+  "objective": "Your child learns the marks on an inch ruler: the whole inches, the half inch marks and the quarter inch marks. They line an object up with 0, find the mark closest to its end, and write lengths such as 3 1/2 inches and 2 3/4 inches, measuring to the nearest half inch and to the nearest quarter inch.",
+  "objectiveChild": "I can measure a length to the nearest half inch and the nearest quarter inch with a ruler.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A ruler with inches",
+    "An index card, for three inch cards",
+    "Scissors",
+    "A strip of thin card about 7 inches long, for a paper ruler",
+    "Colored pencils in 3 colors",
+    "A crayon or pencil that is not a whole number of inches long",
+    "2 or 3 small things to measure, such as a spoon, a toy car or a leaf",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "half inch", "meaning": "One of 2 equal parts of an inch. The half inch mark is in the middle of each inch."},
+    {"word": "quarter inch", "meaning": "One of 4 equal parts of an inch, also called a fourth of an inch."},
+    {"word": "nearest", "meaning": "Closest. To measure to the nearest quarter inch, find the quarter inch mark the end is closest to."},
+    {"word": "length", "meaning": "How long something is from one end to the other."}
+  ],
+  "prerequisites": ["g3-m06-l03", "g3-m06-l04", "g2-m07-l05"],
+  "checks": [
+    {
+      "id": "g3-m08-l05-c1",
+      "prompt": "Draw a line exactly 3 1/2 inches long. Give your child a ruler. Say: 'Measure this line to the nearest half inch. Show me where you start and where it ends.'",
+      "lookFor": "Your child lines the end of the line up with 0 and reads 3 1/2 inches, saying it ends on the half inch mark between 3 and 4.",
+      "ifNotYet": "Use the paper ruler with the half inch marks colored. Measure one line or object a day, starting at 0 each time, for a week, then ask again with a real ruler.",
+      "standards": ["3.MD.B.4"],
+      "milestone": "Both checks right on one day, starting at 0 each time."
+    },
+    {
+      "id": "g3-m08-l05-c2",
+      "prompt": "Give your child a crayon or pencil whose length is not a whole inch. Say: 'Measure this to the nearest quarter inch. Which mark is the end closest to?'",
+      "lookFor": "A length such as 2 3/4 or 3 1/4 inches that matches the quarter inch mark closest to the end, with the crayon lined up at 0.",
+      "ifNotYet": "Color the quarter inch marks on the paper ruler and count them out loud: '3, 3 and a quarter, 3 and a half, 3 and three quarters, 4.' Measure two things a day this way for a week.",
+      "standards": ["3.MD.B.4"],
+      "milestone": "Both checks right on one day, starting at 0 each time."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m08-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Measure to the nearest half and quarter inch",
+        "instructions_parent": "The rulers and lines on this page are true size when printed at 100%, so your child measures lines A, B and C with the printed rulers (or a real ruler). For problem 10 they need a ruler and three things to measure.",
+        "items": [
+          {"type": "problem", "text": "What is the mark halfway between 2 and 3 on a ruler?", "answer": "box", "visual": {"kind": "ruler", "length": 3, "marks": 4, "object": false}},
+          {"type": "problem", "text": "How many quarter inches make 1 inch?", "answer": "box"},
+          {"type": "choice", "text": "One cookie recipe says to roll the dough 2/4 inch thick. Another says 1/2 inch. Which dough is thicker?", "choices": ["2/4 inch", "1/2 inch", "they are the same"]},
+          {"type": "problem", "text": "Measure line A to the nearest half inch.  ____ inches", "answer": "none", "visual": {"kind": "ruler", "length": 2.5, "marks": 2}},
+          {"type": "problem", "text": "Measure line B to the nearest quarter inch.  ____ inches", "answer": "none", "visual": {"kind": "ruler", "length": 4.25, "marks": 4}},
+          {"type": "problem", "text": "Measure line C to the nearest quarter inch.  ____ inches", "answer": "none", "visual": {"kind": "ruler", "length": 3.75, "marks": 4}},
+          {"type": "problem", "text": "Keiko's pencil ends between the 5 1/4 and 5 1/2 marks, but closer to 5 1/2. How long is it to the nearest quarter inch?  ____ inches", "answer": "none", "visual": {"kind": "ruler", "length": 5.45, "marks": 4}},
+          {"type": "problem", "text": "Four ribbons for a craft measure 3 3/4 inches, 3 1/4 inches, 4 inches and 3 1/2 inches. Put them in order, shortest first.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Teddy lined a crayon up with the 1 on the ruler. The crayon ends at 4 1/2. How long is it really?", "answer": "box"},
+          {"type": "problem", "text": "Measure three things in your room to the nearest quarter inch. Write the lengths.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Each inch on a ruler can be split into 4 equal parts. The marks are 1/4, 1/2 and 3/4 of the way across the inch. A crayon that ends on the middle mark after 3 is 3 1/2 inches long.",
+        "show": [{"text": "3"}, {"text": "3 1/4"}, {"text": "3 1/2"}, {"text": "3 3/4"}, {"text": "4"}]
+      },
+      {
+        "type": "choose",
+        "say": "On a ruler, the space from 0 to 1 inch is split into 4 equal parts. What is the first mark after 0?",
+        "options": [{"text": "1/2 inch"}, {"text": "1/3 inch"}, {"text": "1/4 inch"}],
+        "answer": 2,
+        "hints": [
+          "How many equal parts is the inch split into?",
+          "What do we call one of 4 equal parts?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A crayon starts at 0 and ends on the mark halfway between 3 and 4. How long is the crayon?",
+        "options": [{"text": "3 1/2 inches"}, {"text": "3 1/4 inches"}, {"text": "4 1/2 inches"}],
+        "answer": 0,
+        "hints": [
+          "Which whole inch has the crayon gone past?",
+          "The mark exactly in the middle of an inch is which fraction of the inch?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A pencil starts at 0 and ends 3 quarter marks past 5 inches. How long is the pencil?",
+        "options": [{"text": "5 1/4 inches"}, {"text": "5 3/4 inches"}, {"text": "8 inches"}],
+        "answer": 1,
+        "hints": [
+          "Which whole inch has the pencil gone past?",
+          "Each quarter mark is 1/4 inch. How many fourths past that inch is it?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these lengths in order from shortest to longest.",
+        "items": [{"text": "2 1/4 inches"}, {"text": "2 1/2 inches"}, {"text": "2 3/4 inches"}, {"text": "3 inches"}],
+        "hints": [
+          "They all start with 2 except one. Which ones are less than 3 inches?",
+          "One fourth, two fourths, three fourths: which is the fewest fourths past 2?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A leaf ends a tiny bit past the 4 1/4 mark, much closer to it than to the 4 1/2 mark. To the nearest quarter inch, how long is the leaf?",
+        "options": [{"text": "4 1/4 inches"}, {"text": "4 inches"}, {"text": "4 1/2 inches"}],
+        "answer": 0,
+        "hints": [
+          "Which quarter inch marks is the end of the leaf between?",
+          "Which of those two marks is the end closer to?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy lines a toy car up with the 1 on the ruler, not the 0. The car ends at 4. Teddy says it is 4 inches long. How long is it really?",
+        "options": [{"text": "4 inches"}, {"text": "3 inches"}, {"text": "5 inches"}],
+        "answer": 1,
+        "hints": [
+          "Count the whole inches the car covers, from 1 to 4.",
+          "Teddy skipped the first inch of the ruler. Does the car cover that inch?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You measured to the nearest half inch and quarter inch.",
+        "offscreen": "Measure your thumb, a spoon and a crayon to the nearest quarter inch and write the lengths down."
+      }
+    ]
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "id": "g5-w01-l01",
+  "order": 1,
+  "title": "Introducing an opinion and choosing a structure",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.5.1.a"],
+  "objective": "Your child introduces a topic or a text clearly enough for a reader who knows nothing about it and states an opinion in one clear sentence. Your child chooses an organizational structure that fits the writer's purpose (a list of reasons, a problem and its solution, or a comparison of two choices) and groups the ideas logically under each part of that structure on an outline.",
+  "objectiveChild": "I can introduce my topic, state my opinion clearly and choose a structure that groups my ideas to fit my purpose.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The model piece Let's Turn the Maple Street Lot into a Garden in this lesson, copied or printed in large type",
+    "About 25 index cards",
+    "Three cereal bowls",
+    "Slips of scrap paper",
+    "A marker",
+    "Sticky notes",
+    "Highlighters in two colors",
+    "Lined paper",
+    "A pencil",
+    "A folder for your child's writing",
+    "A book your child has read",
+    "A timer"
+  ],
+  "vocabulary": [
+    {"word": "opinion", "meaning": "What you think or believe about something. Other people might think differently."},
+    {"word": "purpose", "meaning": "The reason you are writing: what you want your reader to think or do after reading."},
+    {"word": "audience", "meaning": "The people who will read your writing."},
+    {"word": "organizational structure", "meaning": "The plan for how a piece is put together: which parts come in which order, and which ideas go in each part."},
+    {"word": "problem and solution", "meaning": "A structure that first shows what is wrong, then gives a fix and explains why it works."},
+    {"word": "comparison", "meaning": "A structure that looks at two choices side by side and shows why one is better."},
+    {"word": "group logically", "meaning": "Put ideas that belong together in the same part, so each part has one job."}
+  ],
+  "prerequisites": ["g4-w01-l01", "g4-w01-l03"],
+  "checks": [
+    {
+      "id": "g5-w01-l01-c1",
+      "prompt": "Read three writing jobs aloud and ask which structure fits each: reasons, problem and solution, or comparing two choices. 'Convince your grandparents that the family should adopt a cat instead of a dog.' 'Convince the principal that the broken bike rack needs to be fixed.' 'Convince a friend that a book you loved is worth reading.' Ask 'Why does that structure fit?'",
+      "lookFor": "Comparing two choices for the cat and the dog, problem and solution for the bike rack, reasons for the book, with a reason for each that names the writer's purpose (pick one of two, fix something, or praise one thing).",
+      "ifNotYet": "Ask one question per job: 'Are there two choices? Is something broken or wrong? Or is it one thing you want to praise?' Then match the answer to the structure cards.",
+      "standards": ["W.5.1.a"],
+      "milestone": "Chooses an organizational structure that fits the writer's purpose and explains why."
+    },
+    {
+      "id": "g5-w01-l01-c2",
+      "prompt": "Hand your child six idea cards for the opinion 'Our school should start a walking school bus, a group of kids who walk to school together with a grown-up': 'The drop-off line backs up onto the street every morning.' 'Cars honk and kids dart between them.' 'Families would take turns walking the group.' 'The group would meet at the same corners at 7:45.' 'Kids would get exercise before class.' 'Kids would make friends from other grades.' Say: 'Choose a structure, make headings for it and group the cards under them.'",
+      "lookFor": "A problem and solution plan works best: The Problem (the backed-up line, the honking cars), The Solution (families take turns, the meeting corners) and What Kids Would Gain (exercise, new friends). Any structure your child can defend is fine if every card sits under the heading it supports.",
+      "ifNotYet": "Lay out three sticky notes: What's wrong? How would it work? What would get better? Your child reads each card and asks 'Which question does this answer?'",
+      "standards": ["W.5.1.a"],
+      "milestone": "Groups ideas logically under the parts of a chosen structure."
+    },
+    {
+      "id": "g5-w01-l01-c3",
+      "prompt": "Say: 'Write the introduction for the opinion piece you planned today. Give a reader who knows nothing about your topic the background they need, state your opinion in one clear sentence and preview how the piece is organized.'",
+      "lookFor": "A hook or background a stranger would need, one clear opinion sentence and a preview that matches the outline's structure (the reasons in order, or the problem and the fix, or the two choices).",
+      "ifNotYet": "Your child answers aloud first: 'What does a stranger need to know? What do you think? What will each part of your piece do?' Write the three answers as notes, and your child turns them into sentences.",
+      "standards": ["W.5.1.a"],
+      "milestone": "Writes an introduction that introduces the topic clearly, states the opinion and previews the structure."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-w01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Introducing an opinion and choosing a structure",
+        "instructions_parent": "Read each item aloud with your child. They circle or write the answers. Problem 8 is a full introduction, so they can draft it here or on lined paper for their writing folder.",
+        "items": [
+          {"type": "problem", "text": "What is a writer's purpose?", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Keiko wants her soccer coach to move practice from Friday evenings to Saturday mornings. Which structure fits her letter?", "choices": ["reasons", "problem and solution", "comparing two choices"]},
+          {"type": "choice", "text": "Tomás wants the librarian to replace the broken computer in the children's room. Which structure fits his note?", "choices": ["reasons", "problem and solution", "comparing two choices"]},
+          {"type": "choice", "text": "Amara wants to convince her cousin that her favorite card game is the best one for family game night. Which structure fits?", "choices": ["reasons", "problem and solution", "comparing two choices"]},
+          {"type": "choice", "text": "Which is the clearer opinion sentence?", "choices": ["(a) Some people like recess.", "(b) Our school should give fifth graders a second recess in the afternoon."]},
+          {"type": "info", "text": "- The drop-off line backs up onto the street every morning.\n- Cars honk and kids dart between them.\n- Families would take turns walking the group.\n- The group would meet at the same corners at 7:45.\n- Kids would get exercise before class.\n- Kids would make friends from other grades.", "title": "Walking school bus idea cards"},
+          {"type": "problem", "text": "Choose a structure for the walking school bus cards above. Write your headings and the cards that go under each.", "answer": "lines", "lines": 5},
+          {"type": "problem", "text": "Wen started a letter to the mayor like this: \"The town should fix it. It would help a lot of people.\" What does a new reader need, and how would you fix it?", "answer": "lines", "lines": 2},
+          {"type": "write", "text": "Write an introduction for an opinion piece about a book you have read, for a friend who hasn't read it. Name the book and its author, tell what it is about without the ending, state your opinion and preview your plan.", "lines": 7}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Let's Turn the Maple Street Lot into a Garden together before this game. Your child matches structures to purposes, picks a clear introduction and opinion, groups Lena's ideas and puts her parts in order.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Every opinion piece needs a plan that fits its purpose. Three common plans: reasons, problem and solution, or comparing two choices.",
+        "show": {"text": "Reasons   Problem and solution   Comparing two choices"}
+      },
+      {
+        "type": "choose",
+        "say": "Lena wants the town to fix an ugly, empty lot. Which structure fits her purpose best?",
+        "options": [{"text": "Comparing two choices"}, {"text": "Problem and solution"}, {"text": "A story of her day"}],
+        "answer": 1,
+        "hints": [
+          "Is Lena choosing between two things, or is something wrong that needs fixing?",
+          "Something is wrong with the lot, and Lena has a fix. Which plan shows what's wrong first, then the fix?"
+        ],
+        "praise": "Yes! The lot is a problem and the garden is her solution, so problem and solution fits."
+      },
+      {
+        "type": "choose",
+        "say": "Which opinion sentence is the clearest?",
+        "options": [{"text": "I believe the town should turn the Maple Street lot into a community garden."}, {"text": "There is a lot on Maple Street."}, {"text": "Gardens are kind of nice, maybe."}],
+        "answer": 0,
+        "hints": [
+          "An opinion tells what the writer thinks should happen. Which sentence is only a fact?",
+          "Which sentence says exactly what Lena wants, with no maybe?"
+        ],
+        "praise": "Right. It says exactly what Lena thinks should happen, with no maybe."
+      },
+      {
+        "type": "sort",
+        "say": "Group each idea under the part of Lena's piece where it belongs.",
+        "bins": [{"text": "The Problem"}, {"text": "What Our Neighborhood Would Gain"}],
+        "items": [
+          {"text": "Trash blows in and gets caught in the weeds.", "bin": 0},
+          {"text": "Broken glass makes it unsafe to cut through.", "bin": 0},
+          {"text": "Families could pick fresh beans and lettuce close to home.", "bin": 1},
+          {"text": "Neighbors would learn each other's names.", "bin": 1}
+        ],
+        "hints": [
+          "Is the idea about what's wrong now, or about something good that would happen later?",
+          "Trash and glass are about now. Food and neighbors are about later."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the parts of Lena's piece in order.",
+        "items": [
+          {"text": "Introduction: the empty lot, her opinion and a preview"},
+          {"text": "The Problem: trash, glass and a dumped couch"},
+          {"text": "The Solution: clear it and build raised beds"},
+          {"text": "What Our Neighborhood Would Gain: food and friends"},
+          {"text": "Conclusion: please vote for the garden"}
+        ],
+        "hints": [
+          "In a problem and solution piece, which comes first: the fix, or what's wrong?",
+          "After the fix, Lena tells what good it would do. What wraps it all up?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which introduction would help a reader who has never been to Maple Street?",
+        "options": [{"text": "The lot is gross. Fix it."}, {"text": "Gardens grow plants."}, {"text": "I walk past an empty lot full of weeds, glass and trash every day. The town should turn it into a garden."}],
+        "answer": 2,
+        "hints": [
+          "A new reader needs to picture the place. Which introduction tells what the lot is like?",
+          "Which one gives background and an opinion?"
+        ],
+        "praise": "Yes. It gives a stranger the background first, then the opinion."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence introduces a book clearly for a friend who hasn't read it?",
+        "options": [{"text": "It was so good, you have to read it."}, {"text": "The ending is when the barn burns down."}, {"text": "The book is about a girl who saves her family's farm after a terrible storm, and I think every kid should read it."}],
+        "answer": 2,
+        "hints": [
+          "A friend who hasn't read it needs to know what the book is about. Which sentence tells that?",
+          "Which sentence gives what it's about and an opinion, without spoiling the ending?"
+        ],
+        "praise": "Right. It tells what the book is about and gives an opinion without spoiling the ending."
+      },
+      {
+        "type": "done",
+        "say": "You chose structures that fit the purpose and grouped ideas where they belong!",
+        "offscreen": "Think of something at home you'd like to change. Tell a grown-up which structure you would use and why."
+      }
+    ]
+  }
+}

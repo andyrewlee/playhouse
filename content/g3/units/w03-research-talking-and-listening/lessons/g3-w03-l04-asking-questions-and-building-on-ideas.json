@@ -1,0 +1,146 @@
+{
+  "id": "g3-w03-l04",
+  "order": 4,
+  "title": "Asking questions and building on ideas",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["SL.3.1.c", "SL.3.1.d"],
+  "objective": "In a discussion, your child asks questions to check that they understand what was said, keeps to the topic and links their comments to what others said, using talk moves such as 'Do you mean...?' and 'I agree with ___ because...'. Your child also explains their own ideas and how their understanding grew or changed because of the discussion.",
+  "objectiveChild": "I can ask questions to check I understand, connect my ideas to what others say and explain what I think now after a discussion.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The article Getting Through Winter in this lesson, copied or printed in large type",
+    "About 20 LEGO bricks, wooden blocks or stacking cups",
+    "8 index cards for talk move cards",
+    "A marker",
+    "The rules poster and talking token from lesson 3",
+    "Sticky notes",
+    "Paper",
+    "A pencil",
+    "A topic for a day 2 discussion, such as a family decision or a book you are reading together"
+  ],
+  "vocabulary": [
+    {"word": "check understanding", "meaning": "Ask a question to make sure you understood what someone meant."},
+    {"word": "talk move", "meaning": "A sentence starter that helps a discussion, such as 'Can you say more about that?'"},
+    {"word": "link", "meaning": "To connect what you say to what someone else just said."},
+    {"word": "agree", "meaning": "To think the same as someone else."},
+    {"word": "disagree", "meaning": "To think something different from someone else, and say so kindly with a reason."},
+    {"word": "in light of", "meaning": "Because of something new you heard or learned."}
+  ],
+  "prerequisites": ["g3-w03-l03"],
+  "checks": [
+    {
+      "id": "g3-w03-l04-c1",
+      "prompt": "Hold a 5 minute discussion about a topic your child knows, such as 'What makes a good friend?' Say one thing that is a little unclear, such as 'A good friend is like an umbrella.' Watch whether your child asks a question to check understanding, and whether they link at least two comments to what you said.",
+      "lookFor": "A question that checks understanding, such as 'Do you mean a good friend protects you?' or 'Can you say more about that?', at least two comments that start from what you said ('I agree with you because...', 'I want to add to what you said...'), and every comment on the topic.",
+      "ifNotYet": "Lay the talk move cards on the table and ask your child to put one down each time they use it. Pause after each thing you say and ask 'Which card fits here?'",
+      "standards": ["SL.3.1.c"],
+      "milestone": "Asks a question to check understanding and links two comments to what others said, staying on topic."
+    },
+    {
+      "id": "g3-w03-l04-c2",
+      "prompt": "At the end of a discussion, say: 'Tell me what you think now, and what in our discussion made you think it. Did anything change your mind or add to your idea?'",
+      "lookFor": "Your child explains their idea and connects it to the discussion, for example 'I used to think chipmunks sleep all winter, but now I think they wake up to eat, because you read me that part,' or 'I still think ___, and now I have another reason, because you said ___.'",
+      "ifNotYet": "Give the frames on cards: 'I used to think ___, but now I think ___ because ___.' and 'I still think ___, and now I also know ___ because ___ said ___.' Fill in one together first.",
+      "standards": ["SL.3.1.d"],
+      "milestone": "Explains their own idea and how the discussion changed it or added to it."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-w03-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Asking questions and building on ideas",
+        "instructions_parent": "Hold a short discussion first, about a family topic or a book you are reading. Read each item aloud; your child writes short answers for 1 to 6, and 7 and 8 happen out loud with the talking token and talk move cards.",
+        "items": [
+          {"type": "problem", "text": "At dinner, your cousin Lucía says \"Groundhogs are good at winter.\" Ask a question to check what she means.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What can you say when you want someone to tell you more?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Dad says \"Migrating is a lot of work for a bird.\" Link a comment to what Dad said, and agree with a reason.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Now link a comment to Dad's idea and disagree kindly, with a reason.", "answer": "lines", "lines": 2},
+          {"type": "choice", "text": "Dmitri's family is talking about snowshoe hares. Which question stays on topic?", "choices": ["(a) \"Why does its coat turn white?\"", "(b) \"Can we get a pet bunny?\""]},
+          {"type": "problem", "text": "Finish this, using something from today's discussion:\n\"I used to think ______________________,\nbut now I think ______________________\nbecause ______________________.\"", "answer": "none"},
+          {"type": "oral", "text": "Hold a 5 minute discussion with the talking token and the talk move cards. Use at least one Check card and two Link cards."},
+          {"type": "oral", "text": "After the discussion, explain what you think now and which comment made you think it."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read Getting Through Winter together before this game. Your child picks questions that check understanding, comments that link to what someone said, a question that stays on topic and a way to explain a changed idea.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "In a good discussion, you check that you understand, you link your ideas to what others say, and you explain what you think now.",
+        "show": {"text": "Do you mean...? I agree with... I used to think..."}
+      },
+      {
+        "type": "choose",
+        "say": "Grandpa says: Groundhogs live off their fat all winter. You're not sure what he means. Which question checks your understanding?",
+        "options": [{"text": "Do you mean the groundhog's body uses the fat it stored, instead of eating food?"}, {"text": "Can we talk about something else?"}, {"text": "Why are you wrong?"}],
+        "answer": 0,
+        "hints": [
+          "A question that checks understanding says back what you think the person meant. Which one does that?",
+          "One changes the topic and one is rude. Which one asks Grandpa about his idea?"
+        ],
+        "praise": "Yes! Saying it back as a question lets Grandpa tell you if you understood."
+      },
+      {
+        "type": "choose",
+        "say": "Mom says: I think storing food is smart, because a chipmunk has a snack whenever it wakes up. Which comment links to what Mom said?",
+        "options": [{"text": "I like snow."}, {"text": "Birds can fly."}, {"text": "I agree with Mom, because the chipmunk doesn't have to go out in the snow to find food."}],
+        "answer": 2,
+        "hints": [
+          "A linked comment starts from what the other person said. Which one talks about Mom's idea?",
+          "Which comment names Mom's idea and adds a reason?"
+        ],
+        "praise": "Right. You connected to Mom's idea and added your own reason."
+      },
+      {
+        "type": "sort",
+        "say": "Is it a question that checks understanding, or a comment that links to someone?",
+        "bins": [{"text": "Checks understanding"}, {"text": "Links to someone"}],
+        "items": [
+          {"text": "Do you mean the bird flies south every year?", "bin": 0},
+          {"text": "Can you say more about that?", "bin": 0},
+          {"text": "What does migrate mean?", "bin": 0},
+          {"text": "I agree with Sam, because a burrow is warm.", "bin": 1},
+          {"text": "I want to add to what Mom said.", "bin": 1},
+          {"text": "I see it differently from Dad, because squirrels stay awake.", "bin": 1}
+        ],
+        "hints": [
+          "Is it asking someone to explain, or is it adding your idea to theirs?",
+          "Questions that check end with a question mark and ask about what was said. Links name the person and add an idea."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The topic is how animals get through winter. Which question stays on topic?",
+        "options": [{"text": "What is for dessert?"}, {"text": "How do geese know which way to fly?"}, {"text": "Can I play outside later?"}],
+        "answer": 1,
+        "hints": [
+          "Which question is about animals in winter?",
+          "Two questions are about you. Which one is about how an animal gets through the cold?"
+        ],
+        "praise": "Yes. A question on the topic keeps everyone thinking together."
+      },
+      {
+        "type": "choose",
+        "say": "You used to think hibernating animals just sleep. Which shows how your idea changed because of the discussion?",
+        "options": [{"text": "Hibernating is sleeping."}, {"text": "I used to think they just sleep, but now I think it is more than sleep, because their hearts slow down and their bodies get cold."}, {"text": "I don't know."}],
+        "answer": 1,
+        "hints": [
+          "Explaining a changed idea tells what you thought before, what you think now and why. Which one has all three?",
+          "Look for the words used to think, now and because."
+        ],
+        "praise": "Right. You explained your new idea and what made it change."
+      },
+      {
+        "type": "done",
+        "say": "You checked your understanding, linked your ideas and explained what you think now!",
+        "offscreen": "At dinner, use the talk move: I agree with ___ because ___."
+      }
+    ]
+  }
+}

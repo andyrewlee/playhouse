@@ -1,0 +1,189 @@
+{
+  "id": "g5-r02-l04",
+  "order": 4,
+  "title": "Comparing how texts are built",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.5.5"],
+  "objective": "Your child compares the overall structure of three short texts about earthquakes: cause and effect, problem and solution, and time order. They name each structure with its signal words, explain how the structures are alike and different, and say why each author chose the structure for their purpose.",
+  "objectiveChild": "I can compare how two or more texts are built, using signal words to name each structure.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The texts Why the Ground Shakes, Buildings That Bend and When the Shaking Starts, printed in large type",
+    "A second copy of the three texts, cut into single sentences",
+    "Scissors",
+    "Eight index cards",
+    "Highlighters in three colors",
+    "A sheet of paper",
+    "A pencil",
+    "A baking sheet",
+    "Four tennis balls or oranges",
+    "Small wooden blocks or sugar cubes",
+    "Rubber bands"
+  ],
+  "vocabulary": [
+    {"word": "structure", "meaning": "How a text is organized, such as in time order or as a problem and its solutions."},
+    {"word": "signal words", "meaning": "Words that show how ideas connect, such as first, because, however or one solution."},
+    {"word": "cause and effect", "meaning": "A structure that tells what happened and why it happened."},
+    {"word": "problem and solution", "meaning": "A structure that tells about a problem and one or more ways to fix it."},
+    {"word": "plate", "meaning": "One of the giant, slowly moving pieces that Earth's crust is broken into."},
+    {"word": "fault", "meaning": "A crack in Earth's crust where rocks slip past each other."}
+  ],
+  "prerequisites": ["g5-r02-l03", "g4-r02-l04"],
+  "checks": [
+    {
+      "id": "g5-r02-l04-c1",
+      "prompt": "Ask: 'What is the overall structure of Why the Ground Shakes, and of When the Shaking Starts? Show me the signal words.'",
+      "lookFor": "Why the Ground Shakes is cause and effect (because, as a result, since, when): plates push, stress builds, rocks slip, the ground shakes. When the Shaking Starts is time order (before, first, next, during, after).",
+      "ifNotYet": "Ask 'What question does each text answer: why, or what to do?' Then highlight because and as a result in one color and first, next and after in another, and look at where each color clusters.",
+      "standards": ["RI.5.5"],
+      "milestone": "Names the overall structure of two texts with evidence."
+    },
+    {
+      "id": "g5-r02-l04-c2",
+      "prompt": "Ask: 'How is the structure of Buildings That Bend alike and different from Why the Ground Shakes? Why do you think each author chose that structure?'",
+      "lookFor": "Alike: both connect one thing to another. Different: Buildings That Bend is problem and solution (falling buildings; flexible frames, cross braces, base isolators), because the author wants to show how people fix a danger; Why the Ground Shakes is cause and effect, because that author wants to explain why earthquakes happen.",
+      "ifNotYet": "Make a two-row chart: what each text does and its signal words. Ask 'Is anyone fixing anything in Why the Ground Shakes?' Then compare again.",
+      "standards": ["RI.5.5"],
+      "milestone": "Compares and contrasts the overall structure of two texts."
+    },
+    {
+      "id": "g5-r02-l04-c3",
+      "prompt": "Ask: 'An author wants to explain how hurricanes and tornadoes are alike and different. Which structure should they use, and which signal words?'",
+      "lookFor": "Comparison, with signal words such as both, alike, different, however, unlike and but.",
+      "ifNotYet": "Lay out the four structure cards and ask 'Which card is about how two things are alike and different?' Then brainstorm signal words for it together.",
+      "standards": ["RI.5.5"],
+      "milestone": "Matches a structure to an author's purpose."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-r02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Comparing how texts are built",
+        "instructions_parent": "Reread the three texts together, with your child reading Text 2 alone. Then read each task aloud and let your child write the answers. Problem 8 has space to draw the note-taking shapes.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "What is the overall structure of Text 3? Name three signal words.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What is the overall structure of Text 1? Name two signal words.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What is the problem in Text 2? Name two solutions.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Keanu's class wants to know why so many earthquakes happen near the Pacific Ocean. Which text should Keanu read first?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The ground starts shaking while Zara is eating breakfast. Which text helps her most right now? Why does its structure help?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "How are Text 1 and Text 3 different in the questions they answer and how they're built?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Text 1 and Text 2 both connect ideas. How are their structures alike, and how are they different?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Draw the note-taking shape that fits each text, and fill in one of them.", "answer": "space", "space": 2.0},
+          {"type": "problem", "text": "Dmitri is writing a report on how earthquakes and volcanoes are alike and different. Which structure should he use? Name two signal words he might use.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read the three earthquake texts together before this game. Your child names and compares their structures, sorts signal words and puts a cause and effect chain in order.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Texts on the same topic can be built in different ways. Signal words show the structure: time order, cause and effect, problem and solution, or comparison.",
+        "show": {"text": "first, next | because, as a result | problem, solution | both, however"}
+      },
+      {
+        "type": "choose",
+        "say": "What is the overall structure of Why the Ground Shakes?",
+        "options": [
+          {"text": "Cause and effect"},
+          {"text": "Problem and solution"},
+          {"text": "Comparison"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Does the text tell why something happens, or how people fix something?",
+          "Look for the words because and as a result."
+        ],
+        "praise": "Yes. It explains what causes the ground to shake."
+      },
+      {
+        "type": "choose",
+        "say": "What is the overall structure of Buildings That Bend?",
+        "options": [
+          {"text": "Time order"},
+          {"text": "Comparison"},
+          {"text": "Problem and solution"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Is someone trying to fix something in this text?",
+          "Find the words problem and solution. What do engineers do?"
+        ],
+        "praise": "Right. It names a problem and explains how engineers solve it."
+      },
+      {
+        "type": "sort",
+        "say": "Which structure does each signal word usually show?",
+        "bins": [{"text": "Time order"}, {"text": "Cause and effect"}],
+        "items": [
+          {"text": "first", "bin": 0},
+          {"text": "after", "bin": 0},
+          {"text": "because", "bin": 1},
+          {"text": "as a result", "bin": 1}
+        ],
+        "hints": [
+          "Does the word tell when, or why?",
+          "Words that tell when go with time order. Words that tell why go with cause and effect."
+        ],
+        "praise": "Good sorting. Signal words are like road signs."
+      },
+      {
+        "type": "order",
+        "say": "Put the causes and effects from Why the Ground Shakes in order.",
+        "items": [
+          {"text": "The plates keep pushing."},
+          {"text": "Their rough edges get stuck."},
+          {"text": "Stress builds up in the rocks."},
+          {"text": "The rocks suddenly slip."},
+          {"text": "Waves travel through the ground, and it shakes."}
+        ],
+        "hints": [
+          "What has to happen before stress can build up?",
+          "Each step causes the next one. What happens right before the ground shakes?"
+        ],
+        "praise": "Yes. Each cause leads to the next effect."
+      },
+      {
+        "type": "choose",
+        "say": "How are the structures of Buildings That Bend and When the Shaking Starts different?",
+        "options": [
+          {"text": "Both list steps in time order."},
+          {"text": "One explains solutions engineers found; the other gives steps to do before, during and after."},
+          {"text": "Both explain why plates move."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Name the structure of each text first.",
+          "One text has the words problem and solution. The other has before, during and after."
+        ],
+        "praise": "Right. You compared how the texts are built, not just what they are about."
+      },
+      {
+        "type": "choose",
+        "say": "An author wants to explain how earthquakes and volcanoes are alike and different. Which structure fits best?",
+        "options": [
+          {"text": "Time order"},
+          {"text": "Problem and solution"},
+          {"text": "Comparison"}
+        ],
+        "answer": 2,
+        "hints": [
+          "The author wants to show what is alike and what is different.",
+          "Which structure uses words like both, however and unlike?"
+        ],
+        "praise": "Yes. Comparison shows how two things are alike and different."
+      },
+      {
+        "type": "done",
+        "say": "You compared how texts are built!",
+        "offscreen": "Find a recipe or a set of directions at home. Tell your grown-up its structure and point to three signal words."
+      }
+    ]
+  }
+}

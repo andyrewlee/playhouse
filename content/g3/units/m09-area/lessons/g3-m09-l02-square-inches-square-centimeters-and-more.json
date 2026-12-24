@@ -1,0 +1,160 @@
+{
+  "id": "g3-m09-l02",
+  "order": 2,
+  "title": "Square inches, square centimeters and more",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.MD.C.6", "3.MD.C.5.b", "MP5"],
+  "objective": "Your child measures area by counting unit squares of different sizes: square centimeters, square inches, square feet and square meters, and units they make up, such as sticky notes. They learn that the same number of different units is a different amount of space, so an area always needs its unit, and that a bigger unit square gives a smaller count. They choose a sensible unit for the thing they measure.",
+  "objectiveChild": "I can measure area by counting square centimeters, square inches, square feet, square meters or my own unit squares.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Four scraps of paper for the which one doesn't belong cards",
+    "A ruler with inches and centimeters",
+    "Inch grid paper, or paper with lines drawn 1 inch apart",
+    "Centimeter grid paper, or paper with lines drawn 1 centimeter apart",
+    "The paper squares from lesson 1",
+    "A 3 by 5 inch index card",
+    "A few more index cards",
+    "6 squares of newspaper, each 1 foot on every side",
+    "Masking tape",
+    "A meter stick or a tape measure",
+    "A pad of sticky notes, all the same size",
+    "A placemat",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "square centimeter", "meaning": "A unit square with sides of 1 centimeter. It is about the size of a fingernail."},
+    {"word": "square inch", "meaning": "A unit square with sides of 1 inch."},
+    {"word": "square foot", "meaning": "A unit square with sides of 1 foot, which is 12 inches."},
+    {"word": "square meter", "meaning": "A unit square with sides of 1 meter, big enough for a few children to stand in."}
+  ],
+  "prerequisites": ["g3-m09-l01"],
+  "checks": [
+    {
+      "id": "g3-m09-l02-c1",
+      "prompt": "Draw a rectangle 3 squares by 5 squares on centimeter grid paper. Say: 'What is the area of this rectangle? Say the unit too.'",
+      "lookFor": "'15 square centimeters', found by counting the squares or by rows.",
+      "ifNotYet": "Measure one grid square with the centimeter side of the ruler together: 'This is a square centimeter.' Count the squares with a dot on each, then say the whole answer together. Measure one small drawing a day for a week.",
+      "standards": ["3.MD.C.6"],
+      "milestone": "2 of 3 checks right on one day."
+    },
+    {
+      "id": "g3-m09-l02-c2",
+      "prompt": "Say: 'Would you measure the area of a bedroom floor in square centimeters, square inches or square feet? Why?'",
+      "lookFor": "Square feet, with a reason such as 'the small squares would take too long to count' or 'a floor is big, so I'd use big squares'.",
+      "ifNotYet": "Lay a newspaper square foot and a paper square inch on the floor side by side. 'How many little ones would we need for the whole floor?' Then ask the same question about a stamp, a book and a yard on different days.",
+      "standards": ["3.MD.C.6"],
+      "milestone": "2 of 3 checks right on one day."
+    },
+    {
+      "id": "g3-m09-l02-c3",
+      "prompt": "Cover a placemat with sticky notes and count them. Say: 'If I covered it with bigger index cards instead, would I need more or fewer? Why?'",
+      "lookFor": "'Fewer, because each card covers more space.' Your child writes the first area with its unit, such as 'about 12 sticky notes'.",
+      "ifNotYet": "Cover half the placemat with sticky notes and the other half with cards, and count each half. 'Which half took fewer? Which pieces are bigger?' Try again with two other units the next day.",
+      "standards": ["3.MD.C.5.b", "3.MD.C.6"],
+      "milestone": "2 of 3 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m09-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Square inches, square centimeters and more",
+        "instructions_parent": "Your child draws problem 1 on the centimeter grid (true size when printed at 100%) and sketches problem 2 in the space, then writes every area with its unit. Have sticky notes on hand for problem 10.",
+        "items": [
+          {"type": "problem", "text": "Draw a rectangle 2 squares by 6 squares on centimeter grid paper. What is its area?", "answer": "box", "visual": {"kind": "grid", "rows": 3, "cols": 8, "cell": 0.3937}, "box_width": 2.2},
+          {"type": "problem", "text": "Draw a rectangle 3 squares by 4 squares on inch grid paper. What is its area?", "answer": "box", "work": 1.0, "box_width": 2.2},
+          {"type": "problem", "text": "Is 12 square centimeters the same amount of space as 12 square inches? Why or why not?", "answer": "lines", "lines": 2},
+          {"type": "choice", "text": "Which unit would you use for the area of a phone screen?", "choices": ["square centimeters", "square meters"]},
+          {"type": "choice", "text": "Which unit would you use for the area of a soccer field?", "choices": ["square inches", "square meters"]},
+          {"type": "problem", "text": "A doormat is covered by 4 newspaper squares, each 1 foot on every side, with no gaps and no overlaps. What is its area?", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "Femi covers a table with 16 sticky notes. Would it take Femi more or fewer index cards to cover it?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Yuki measured a book and wrote \"Area = 20\". What is missing? Fix Yuki's answer if each unit was a square inch.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A square inch has sides of 1 inch. How many square inches fit inside a square foot along one row? (Hint: how many inches are in a foot?)", "answer": "box"},
+          {"type": "problem", "text": "Cover a book or a picture frame with sticky notes. Write its area with your unit.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A unit square can be different sizes. Square centimeters, square inches, square feet and square meters are all unit squares.", "show": [{"text": "square centimeter"}, {"text": "square inch"}, {"text": "square foot"}, {"text": "square meter"}]},
+      {
+        "type": "count",
+        "say": "Each tile is a square inch. How many square inches cover this card?",
+        "picture": "block",
+        "count": 8,
+        "arrangement": "array",
+        "columns": 4,
+        "options": [6, 8, 12],
+        "answer": 8,
+        "hints": [
+          "How many tiles are in the top row?",
+          "Count the top row, then keep counting along the next row."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which unit would you use to measure the area of a bedroom floor?",
+        "options": [{"text": "square feet"}, {"text": "square centimeters"}, {"text": "square inches"}],
+        "answer": 0,
+        "hints": [
+          "A square centimeter is about the size of a fingernail. Would you want to count thousands of those on a floor?",
+          "For a big floor, pick the biggest unit square on the list."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which unit would you use to measure the area of a postage stamp?",
+        "options": [{"text": "square meters"}, {"text": "square centimeters"}, {"text": "square feet"}],
+        "answer": 1,
+        "hints": [
+          "A stamp is tiny. Would a big unit square even fit on it?",
+          "For a tiny stamp, pick the smallest unit square on the list."
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Each square is a square centimeter. What is the area of this rectangle in square centimeters?",
+        "picture": "block",
+        "count": 15,
+        "arrangement": "array",
+        "columns": 5,
+        "options": [10, 15, 20],
+        "answer": 15,
+        "hints": [
+          "How many squares are in one row? How many rows are there?",
+          "Count the first row, then keep counting through the next two rows."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ana covers a table with sticky notes. Ben covers the same table with bigger index cards. Will Ben count more or fewer?",
+        "options": [{"text": "More"}, {"text": "The same"}, {"text": "Fewer"}],
+        "answer": 2,
+        "hints": [
+          "Each index card covers more space than a sticky note. Will it take more of them or fewer?",
+          "Think of covering a floor with stamps or with blankets. Which takes fewer?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A rug is covered by 6 squares that are each a square foot, with no gaps. How should you write its area?",
+        "options": [{"text": "6 feet"}, {"text": "6 squares"}, {"text": "6 square feet"}],
+        "answer": 2,
+        "hints": [
+          "Feet measure a length, like the side of the rug. What measures the space the rug covers?",
+          "An area says how many unit squares and what kind. Which card names the kind of unit square?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You measured area in square inches, square centimeters and square feet, and you named the unit every time.",
+        "offscreen": "Cover a book with sticky notes. Write its area with your unit, like 6 sticky notes."
+      }
+    ]
+  }
+}

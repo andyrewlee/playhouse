@@ -1,0 +1,127 @@
+{
+  "id": "g1-w01",
+  "number": 40,
+  "title": "Writing opinions, facts and stories",
+  "theme": "Writing what I think and why, teaching facts, telling true stories in order, making writing better with a reader's help, and typing and sharing writing safely.",
+  "lessons": [
+    "g1-w01-l01",
+    "g1-w01-l02",
+    "g1-w01-l03",
+    "g1-w01-l04",
+    "g1-w01-l05",
+    "g1-w01-l06"
+  ],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g1-w01-check-01",
+      "prompt": "Say: 'Which is better, summer or winter? Write an opinion piece. Tell what you think, give a reason and end it.'",
+      "lookFor": "The piece names the topic, states an opinion (I think winter is better), gives a reason that fits with because, and ends with a closing sentence.",
+      "ifNotYet": "Revisit g1-w01-l01. Play Opinion corners on most days this week, then write one opinion with the Topic, Opinion, Reason and Closing cards. Then redo this standard's items on a new day.",
+      "standards": ["W.1.1"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-w01-l01", "g1-w01-l05"]
+    },
+    {
+      "id": "g1-w01-check-02",
+      "prompt": "Say: 'Write a piece that teaches me about an animal you know well.'",
+      "lookFor": "A topic sentence that names the animal, at least two true facts about it, no opinions, and a closing sentence.",
+      "ifNotYet": "Revisit g1-w01-l02. Play Teach Me on walks and make a mini fact book about the family pet or a favorite toy. Then redo this standard's items on a new day.",
+      "standards": ["W.1.2"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-w01-l02"]
+    },
+    {
+      "id": "g1-w01-check-03",
+      "prompt": "Say: 'Write a true story about one time something happened to you this week. Tell what happened, in order.'",
+      "lookFor": "Two or more events in the order they happened, time words such as first, next and finally, at least one detail, and an ending sentence.",
+      "ifNotYet": "Revisit g1-w01-l03. Make a story strip after each outing this week and tell it with time words, then write one. Then redo this standard's items on a new day.",
+      "standards": ["W.1.3"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-w01-l03", "g1-w01-l04"]
+    },
+    {
+      "id": "g1-w01-check-04",
+      "prompt": "Your child reads you the story from item 3. Ask: 'How did you feel when that happened?' Say: 'Add a sentence that answers my question.'",
+      "lookFor": "A new sentence or detail that answers the question, put in a sensible place in the story, and the story stays on its topic.",
+      "ifNotYet": "Revisit g1-w01-l04. Play Questions in a hat whenever your child tells or writes a story, and add one answer each time. Then redo this standard's items on a new day.",
+      "standards": ["W.1.5"],
+      "milestone": "Secure: 2 of 2 items done with only the light guidance the standard expects. Developing: 1 of 2, or both with a lot of help. Not yet: 0 of 2.",
+      "lessons": ["g1-w01-l04", "g1-w01-l05"]
+    },
+    {
+      "id": "g1-w01-check-05",
+      "prompt": "Sit beside your child at the computer or tablet. Say: 'Type the first two sentences of your animal piece.'",
+      "lookFor": "Two typed sentences with spaces between words, a capital made with shift, a period at the end of each, and backspace used to fix a mistake.",
+      "ifNotYet": "Revisit g1-w01-l06. Play Paper keyboard for a few minutes on most days, then type one sentence of a family message together. Then redo this standard's items on a new day.",
+      "standards": ["W.1.6"],
+      "milestone": "Secure: 2 of 2 items done with only the light guidance the standard expects. Developing: 1 of 2, or both with a lot of help. Not yet: 0 of 2.",
+      "lessons": ["g1-w01-l06"]
+    },
+    {
+      "id": "g1-w01-check-06",
+      "prompt": "Hand your child a favorite book. Say: 'Write what you think about this book. Name it, tell your opinion, give a reason from the book and end it.'",
+      "lookFor": "The book is named, an opinion is stated, the reason tells something that happens in the book, and there is a closing.",
+      "ifNotYet": "Revisit g1-w01-l05. Make Book review shelf cards for three favorite books this week. Then redo this standard's items on a new day.",
+      "standards": ["W.1.1"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-w01-l01", "g1-w01-l05"]
+    },
+    {
+      "id": "g1-w01-check-07",
+      "prompt": "Read aloud: 'Dogs have four legs. Dogs can wag their tails.' Say: 'These are the facts in the middle of a piece. Write a first sentence that names the topic and a last sentence that ends the piece.'",
+      "lookFor": "A topic sentence such as 'This is all about dogs.' and a closing such as 'Now you know a lot about dogs!'",
+      "ifNotYet": "Revisit g1-w01-l02. Plan two short pieces on the fact hand, saying the thumb and little finger sentences out loud. Then redo this standard's items on a new day.",
+      "standards": ["W.1.2"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-w01-l02"]
+    },
+    {
+      "id": "g1-w01-check-08",
+      "prompt": "Write on three cards and shuffle them: 'I jumped in the pool.' 'I dried off with a towel.' 'I put on my swimsuit.' Say: 'Put them in order, add a time word to each, and write an ending sentence.'",
+      "lookFor": "Swimsuit, pool, towel, with First, Next (or Then) and Finally, and an ending such as 'Swimming is the best way to cool off!'",
+      "ifNotYet": "Revisit g1-w01-l03. Play Mixed-up story cards with routines your child knows well. Then redo this standard's items on a new day.",
+      "standards": ["W.1.3"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-w01-l03", "g1-w01-l04"]
+    },
+    {
+      "id": "g1-w01-check-09",
+      "prompt": "Read aloud: 'I think soccer is the best game. You get to run and kick the ball. My lunch was soup. That is why I love soccer!' Ask: 'Which sentence is off the topic? What could you write instead to make the piece stronger?'",
+      "lookFor": "'My lunch was soup' is off the topic, and a replacement about soccer, such as 'I scored a goal last week.'",
+      "ifNotYet": "Revisit g1-w01-l05. Play Clap the Odd One Out and the Kind reader game on most days this week. Then redo this standard's items on a new day.",
+      "standards": ["W.1.5"],
+      "milestone": "Secure: 2 of 2 items done with only the light guidance the standard expects. Developing: 1 of 2, or both with a lot of help. Not yet: 0 of 2.",
+      "lessons": ["g1-w01-l04", "g1-w01-l05"]
+    },
+    {
+      "id": "g1-w01-check-10",
+      "prompt": "Ask: 'We want to share your typed piece with Grandpa. What tool could we use? What should we check before we share it? Who helps you?'",
+      "lookFor": "A way to share (print it, or a grown-up sends it), a check for private things such as an address, last name or password, and a grown-up helping.",
+      "ifNotYet": "Revisit g1-w01-l06. Publish one more short piece together, naming each step out loud, and sort OK to share and Keep private cards. Then redo this standard's items on a new day.",
+      "standards": ["W.1.6"],
+      "milestone": "Secure: 2 of 2 items done with only the light guidance the standard expects. Developing: 1 of 2, or both with a lot of help. Not yet: 0 of 2.",
+      "lessons": ["g1-w01-l06"]
+    },
+    {
+      "id": "g1-w01-check-m1",
+      "prompt": "Your child reads you the animal piece from item 2. Ask a question and make a suggestion: 'What does it eat? Maybe add that.' Say: 'Add a new fact that answers my question, and check that every sentence is about the animal.'",
+      "lookFor": "A new true fact that answers the question, put before the closing, and every sentence about the animal. Watch for: does your child keep it a fact piece, with no opinion added?",
+      "ifNotYet": "Revisit g1-w01-l02 and g1-w01-l05. Make a mini fact book, then play the Kind reader game with it: one question, one new fact. Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["W.1.2", "W.1.5"],
+      "lessons": ["g1-w01-l02", "g1-w01-l04", "g1-w01-l05"]
+    },
+    {
+      "id": "g1-w01-check-m2",
+      "prompt": "Sit beside your child at the computer or tablet. Say: 'Type your opinion about your favorite food, with one reason and a closing. Then check it before we print it.'",
+      "lookFor": "A typed opinion, a reason with because and a closing, with spaces, capitals and periods, and your child reads it back on the screen to check. Watch for: does the opinion piece keep all its parts when typing slows your child down?",
+      "ifNotYet": "Revisit g1-w01-l01 and g1-w01-l06. Write the opinion on paper first with the four cards, then type it together, taking turns by sentence. Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["W.1.1", "W.1.6"],
+      "lessons": ["g1-w01-l01", "g1-w01-l06"]
+    }
+  ]
+}

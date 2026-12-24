@@ -1,0 +1,78 @@
+{
+  "id": "g1-h02",
+  "number": 71,
+  "title": "Maps and how people live",
+  "theme": "How does a place shape the way people live? Unlock a treasure map, put a sock on an ice cube, follow an egg to three breakfasts, and build a land where every job fits.",
+  "lessons": ["g1-h02-l01", "g1-h02-l02", "g1-h02-l03", "g1-h02-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g1-h02-check-01",
+      "prompt": "Draw a small map with a wavy line, three squares and a tree shape, and this key: wavy line is a river, square is a house, tree shape is a forest. Say: 'What is this place like? What could the people there do? What if I change the key, and the wavy line is a road?'",
+      "lookFor": "Uses the key to describe the place, names something people could do, and sees that a new key makes a new place.",
+      "ifNotYet": "Revisit g1-h02-l01. Hide one small thing a day, and swap the key each time.",
+      "standards": ["D2.Geo.2.K-2"],
+      "lessons": ["g1-h02-l01"]
+    },
+    {
+      "id": "g1-h02-check-02",
+      "prompt": "Say: 'In a hot, dry place, homes have thick walls and tiny windows. In a place with lots of snow, roofs are steep. Why is each one a good idea?'",
+      "lookFor": "Thick walls and small windows keep the heat out. Snow slides off a steep roof.",
+      "ifNotYet": "Revisit g1-h02-l02. Find one thing a day in your own home that is there because of the weather.",
+      "standards": ["D2.Geo.4.K-2"],
+      "lessons": ["g1-h02-l02"]
+    },
+    {
+      "id": "g1-h02-check-03",
+      "prompt": "Say: 'Three children are thirsty: one in a city, one in a suburb, one on a farm. Where might the water of the city child come from? What about the farm child?'",
+      "lookFor": "The city's water comes in pipes, often from far away. The farm's may come from a well close by.",
+      "ifNotYet": "Revisit g1-h02-l03. Follow one everyday thing back to where it started, near or far.",
+      "standards": ["D2.Geo.8.K-2"],
+      "lessons": ["g1-h02-l03"]
+    },
+    {
+      "id": "g1-h02-check-04",
+      "prompt": "Say: 'A place has thick woods, a river and cold winters. Name two kinds of work people could do there. What does each one need from the land?'",
+      "lookFor": "Two jobs that fit, such as cutting trees, making syrup or fishing, each tied to something in the place.",
+      "ifNotYet": "Revisit g1-h02-l04. Build a land with pillows and put one job a day on it.",
+      "standards": ["D2.Geo.9.K-2"],
+      "lessons": ["g1-h02-l04"]
+    },
+    {
+      "id": "g1-h02-check-05",
+      "prompt": "Say: 'It has not rained for a year in a farming town. How will that change things for the people there? Think about their work, their food and their play.'",
+      "lookFor": "Two or more effects on people's lives, such as crops that fail, less money, or no pool.",
+      "ifNotYet": "Revisit g1-h02-l02. Each day ask, 'What did we do differently because of the weather?'",
+      "standards": ["D2.Geo.4.K-2"],
+      "lessons": ["g1-h02-l02"]
+    },
+    {
+      "id": "g1-h02-check-06",
+      "prompt": "Say: 'Tell me one way a city child's day and a farm child's day are alike, and one way they are different. What does each place need from the other?'",
+      "lookFor": "One likeness, one difference, and something going each way, such as food one way and tools the other.",
+      "ifNotYet": "Revisit g1-h02-l03. Walk a toy person through one morning in each place.",
+      "standards": ["D2.Geo.8.K-2"],
+      "lessons": ["g1-h02-l03"]
+    },
+    {
+      "id": "g1-h02-check-m1",
+      "prompt": "Draw a map with a coast, three boat symbols, a mountain with snow, and a key. Say: 'Use the map. What work do you think people do here? How do you know?'",
+      "lookFor": "Reads the symbols from the key, and links fishing or boat work to the coast and skiing to the snow.",
+      "ifNotYet": "Revisit g1-h02-l01 and g1-h02-l04. Have your child map the pillow land again and explain it to someone new.",
+      "standards": ["D2.Geo.2.K-2", "D2.Geo.9.K-2"],
+      "lessons": ["g1-h02-l01", "g1-h02-l04"]
+    },
+    {
+      "id": "g1-h02-check-m2",
+      "prompt": "Show any real map with a key, such as a park or a town map. Say: 'Find the key. Tell me what it's like here. Now show me where someone could work, and what the work would be.'",
+      "lookFor": "Finds and uses the key, describes the place, and names work that fits a spot on the map.",
+      "ifNotYet": "Revisit g1-h02-l01 and g1-h02-l04. Spend two minutes a day with one map and three questions.",
+      "standards": ["D2.Geo.2.K-2", "D2.Geo.9.K-2"],
+      "lessons": ["g1-h02-l01", "g1-h02-l04"]
+    }
+  ]
+}

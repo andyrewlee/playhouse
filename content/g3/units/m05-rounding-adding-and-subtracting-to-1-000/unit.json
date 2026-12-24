@@ -1,0 +1,94 @@
+{
+  "id": "g3-m05",
+  "number": 5,
+  "title": "Rounding, adding and subtracting to 1,000",
+  "theme": "Round numbers to the nearest ten or hundred with place value and a number line, add and subtract fluently within 1,000 with written methods and smart strategies, check with the opposite operation, and round to estimate whether an answer makes sense.",
+  "lessons": ["g3-m05-l01", "g3-m05-l02", "g3-m05-l03", "g3-m05-l04", "g3-m05-l05", "g3-m05-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g3-m05-check-01",
+      "prompt": "Say: 'Round 368 to the nearest ten. Now round 745 to the nearest ten. Tell me how you know.'",
+      "lookFor": "370, because 368 is between 360 and 370 and past 365. 750, because 745 is exactly halfway and halfway rounds up.",
+      "ifNotYet": "Revisit g3-m05-l01. Play Claim the Ten from that lesson a few times a week for a week, then ask this item again on a new day.",
+      "standards": ["3.NBT.A.1"],
+      "lessons": ["g3-m05-l01"]
+    },
+    {
+      "id": "g3-m05-check-02",
+      "prompt": "Write 457 + 386. Say: 'Solve this and tell me what each small 1 stands for.'",
+      "lookFor": "843, with a new ten from 13 ones and a new hundred from 14 tens, said in place-value words.",
+      "ifNotYet": "Revisit g3-m05-l03. Do one sum a day with pieces beside the written method for a week, writing each small 1 as the pieces are traded. Then ask again.",
+      "standards": ["3.NBT.A.2"],
+      "lessons": ["g3-m05-l03"]
+    },
+    {
+      "id": "g3-m05-check-03",
+      "prompt": "Say: 'Round 649, 650 and 962 to the nearest hundred.' Ask one at a time.",
+      "lookFor": "600, 700 and 1,000. Your child uses the halfway number (650 or 950) to decide each one.",
+      "ifNotYet": "Revisit g3-m05-l02. Play Hundred Hop from that lesson for a week, saying 'before halfway' or 'past halfway' every time. Then ask again.",
+      "standards": ["3.NBT.A.1"],
+      "lessons": ["g3-m05-l02"]
+    },
+    {
+      "id": "g3-m05-check-04",
+      "prompt": "Write 702 - 365. Say: 'Solve this, then check your answer by adding.'",
+      "lookFor": "337, breaking a hundred into tens and a ten into ones (6 hundreds, 9 tens, 12 ones), and the check 337 + 365 = 702.",
+      "ifNotYet": "Revisit g3-m05-l04. Play Is There Enough? from that lesson for a week, with a 0 in the tens of every starting number. Then ask again.",
+      "standards": ["3.NBT.A.2"],
+      "lessons": ["g3-m05-l04"]
+    },
+    {
+      "id": "g3-m05-check-05",
+      "prompt": "Say: 'Lee says 448 rounded to the nearest hundred is 500, because 448 rounds to 450 and 450 rounds to 500. Is Lee right?'",
+      "lookFor": "No, it is 400. 448 is less than 450, the halfway point, so it is closer to 400. You round the whole number once.",
+      "ifNotYet": "Revisit g3-m05-l02. Place numbers like 348, 448 and 648 on a number line by tens every day for a week and say which side of halfway each is on. Then ask again.",
+      "standards": ["3.NBT.A.1"],
+      "lessons": ["g3-m05-l02"]
+    },
+    {
+      "id": "g3-m05-check-06",
+      "prompt": "Say: 'Find 598 + 237 and 801 - 296 in a smart way. Tell me your way for each.'",
+      "lookFor": "835, for example 600 + 235. 505, for example counting up from 296 (4 to 300, 500 to 800, 1 to 801) or 805 - 300.",
+      "ifNotYet": "Revisit g3-m05-l05. Play Shortcut or Columns? from that lesson for a week, naming the shortcut for each card. Then ask again.",
+      "standards": ["3.NBT.A.2"],
+      "lessons": ["g3-m05-l05"]
+    },
+    {
+      "id": "g3-m05-check-07",
+      "prompt": "Say: 'Tell me every whole number that rounds to 70 when you round to the nearest ten.'",
+      "lookFor": "65, 66, 67, 68, 69, 70, 71, 72, 73 and 74. Your child explains that 65 is halfway and rounds up, and that 75 would round to 80.",
+      "ifNotYet": "Revisit g3-m05-l01. Draw a number line from 60 to 80 and color the numbers closer to 70. Do one target number a day for a week. Then ask again.",
+      "standards": ["3.NBT.A.1"],
+      "lessons": ["g3-m05-l01"]
+    },
+    {
+      "id": "g3-m05-check-08",
+      "prompt": "Say: 'You know 475 + 325 = 800. What is 800 - 325? What is 800 - 475? How do you know without working them out?'",
+      "lookFor": "475 and 325. The two parts make 800, so taking one part away from 800 leaves the other.",
+      "ifNotYet": "Revisit g3-m05-l05. Make a Fact Family House from that lesson each day for a week. Then ask again.",
+      "standards": ["3.NBT.A.2"],
+      "lessons": ["g3-m05-l05"]
+    },
+    {
+      "id": "g3-m05-check-m1",
+      "prompt": "Write 389 + 426. Say: 'First estimate by rounding each number to the nearest hundred. Then solve it exactly. Is your answer reasonable?'",
+      "lookFor": "About 400 + 400 = 800, then the exact sum 815 with two trades. 815 is close to 800, so it is reasonable.",
+      "ifNotYet": "Revisit g3-m05-l03 and g3-m05-l06. For a week, write an estimate in the corner before every sum, then compare. Then try the item again.",
+      "standards": ["3.NBT.A.1", "3.NBT.A.2"],
+      "lessons": ["g3-m05-l03", "g3-m05-l06"]
+    },
+    {
+      "id": "g3-m05-check-m2",
+      "prompt": "Say: 'A library has 812 books and 345 are checked out. About how many are on the shelves, if you round each number to the nearest ten? Now find the exact number and compare.'",
+      "lookFor": "About 810 - 350 = 460, then exactly 812 - 345 = 467, which is close to 460. Your child rounds 345 up because it is halfway.",
+      "ifNotYet": "Revisit g3-m05-l01, g3-m05-l04 and g3-m05-l06. Play Estimate Store from lesson 6 for a week, rounding to the nearest ten. Then try the item again.",
+      "standards": ["3.NBT.A.1", "3.NBT.A.2"],
+      "lessons": ["g3-m05-l01", "g3-m05-l04", "g3-m05-l06"]
+    }
+  ]
+}

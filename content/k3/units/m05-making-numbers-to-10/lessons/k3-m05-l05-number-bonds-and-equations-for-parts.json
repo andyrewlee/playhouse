@@ -1,0 +1,301 @@
+{
+  "id": "k3-m05-l05",
+  "order": 5,
+  "title": "Number bonds and equations for parts",
+  "strand": "math",
+  "domain": "Math",
+  "week": 16,
+  "standards": ["K.OA.A.3"],
+  "objective": "Your child records a split of any number up to 10 three ways: with objects or a drawing, as a number bond (whole on top, two parts below), and as equations written whole-first and parts-first (8 = 5 + 3 and 5 + 3 = 8). They read equations aloud, match a bond to its equation, and fill in a missing part in a bond.",
+  "objectiveChild": "I can show the parts of a number with a number bond and an equation.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "A stuffed animal to be Teddy",
+    "Paper with Teddy's upside-down number bond drawn on it",
+    "Number bond mat (the write-on version too)",
+    "Equation symbol and number cards",
+    "10 counters",
+    "2 plates",
+    "Paper",
+    "Pencil",
+    "Crayon",
+    "Number cards 0 to 10, two sets",
+    "10 small snacks"
+  ],
+  "manipulatives": ["k3-pr-number-bond-mat", "k3-pr-equation-cards", "k3-pr-counters"],
+  "vocabulary": [
+    {
+      "word": "number bond",
+      "meaning": "A picture that shows a whole and its two parts, with lines joining them."
+    },
+    {"word": "equation", "meaning": "A number sentence with an equals sign, like 7 = 4 + 3."},
+    {"word": "plus", "meaning": "The + sign. It means put together."},
+    {"word": "equals", "meaning": "The = sign. It means is the same amount as."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m05-l05-c1",
+      "prompt": "Draw a bond: 9 on top, 5 and an empty circle. 'What goes here?'",
+      "lookFor": "4",
+      "ifNotYet": "Spend one more day going from counters to dot drawings to numbers in the bond, using only 5, 6 and 7, before the Make 10 lesson.",
+      "standards": ["K.OA.A.3"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-m05-l05-c2",
+      "prompt": "Show 6 toys split as 2 and 4. 'Write (or build) an equation.'",
+      "lookFor": "6 = 2 + 4, 6 = 4 + 2, 2 + 4 = 6 or 4 + 2 = 6",
+      "ifNotYet": "Spend one more day going from counters to dot drawings to numbers in the bond, using only 5, 6 and 7, before the Make 10 lesson.",
+      "standards": ["K.OA.A.3"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-m05-l05-c3",
+      "prompt": "Point to 10 = 7 + 3. 'Read it. Is it true?'",
+      "lookFor": "'Ten equals seven plus three.' Yes.",
+      "ifNotYet": "Spend one more day going from counters to dot drawings to numbers in the bond, using only 5, 6 and 7, before the Make 10 lesson.",
+      "standards": ["K.OA.A.3"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-m05-l05-c4",
+      "prompt": "Point to __ = 3 + 2. 'What goes here?'",
+      "lookFor": "5",
+      "ifNotYet": "Spend one more day going from counters to dot drawings to numbers in the bond, using only 5, 6 and 7, before the Make 10 lesson.",
+      "standards": ["K.OA.A.3"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m05-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Bonds and Equations",
+        "instructions_parent": "Read each line to your child and point to the blanks. The first two rows use ten frames so they can see the parts. Read each equation aloud together before they fill it in, saying 'equals' for the = sign.",
+        "items": [
+          {
+            "type": "fill-frame",
+            "number": 7,
+            "frame": "ten",
+            "prompt": "Color some red and the rest yellow. Write the bond and the equation: 7 = __ + __"
+          },
+          {
+            "type": "fill-frame",
+            "number": 9,
+            "frame": "ten",
+            "prompt": "Color some red and the rest yellow. 9 = __ + __ and __ + __ = 9"
+          },
+          {"type": "equation-blanks", "expression": "8 = 6 + __"},
+          {"type": "equation-blanks", "expression": "__ = 4 + 1"},
+          {"type": "equation-blanks", "expression": "3 + __ = 10"},
+          {
+            "type": "draw-box",
+            "prompt": "Draw a number bond for 6. Put 6 on top and two parts below. Then write an equation to match.",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-number-bond-mat", "k3-pr-equation-cards", "k3-pr-counters"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "equation",
+        "say": "Find the missing part. Listen for the whole.",
+        "a": 4,
+        "b": 3,
+        "op": "+",
+        "options": [2, 3, 4],
+        "answer": 3,
+        "unknown": "b",
+        "resultFirst": true,
+        "picture": "star",
+        "hints": [
+          "The whole is 7. One part is 4. Hold up 4 fingers. How many more fingers make 7?",
+          "Count on from 4 up to 7, one finger for each number. How many fingers did you put up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Find the missing part. Listen for the whole.",
+        "a": 4,
+        "b": 5,
+        "op": "+",
+        "options": [3, 4, 5],
+        "answer": 4,
+        "unknown": "a",
+        "resultFirst": true,
+        "picture": "star",
+        "hints": [
+          "The whole is 9. One part is 5. How many more than 5 do you need to make 9?",
+          "Hold up 5 fingers. Count on up to 9, one finger for each number. How many more did you put up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Find the missing part. Listen for the whole.",
+        "a": 3,
+        "b": 3,
+        "op": "+",
+        "options": [2, 3, 4],
+        "answer": 3,
+        "unknown": "b",
+        "resultFirst": true,
+        "hints": [
+          "The whole is 6. One part is 3. Hold up 3 fingers. How many more fingers make 6?",
+          "Count on from 3 up to 6, one finger for each number. How many fingers did you put up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Find the missing part. Listen for the whole.",
+        "a": 8,
+        "b": 2,
+        "op": "+",
+        "options": [7, 8, 9],
+        "answer": 8,
+        "unknown": "a",
+        "resultFirst": true,
+        "hints": [
+          "The whole is 10. One part is 2. How many more than 2 do you need to make 10?",
+          "Hold up 2 fingers. Count on up to 10, one finger for each number. How many more did you put up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Now find the whole. Put the parts together.",
+        "a": 4,
+        "b": 2,
+        "op": "+",
+        "options": [5, 6, 7],
+        "answer": 6,
+        "picture": "apple",
+        "hints": [
+          "Count the pictures. How many are in the first group? Hold up 4 fingers.",
+          "Now put up 2 more and count on from 4. How many fingers are up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Now find the whole. Put the parts together.",
+        "a": 5,
+        "b": 3,
+        "op": "+",
+        "options": [7, 8, 9],
+        "answer": 8,
+        "resultFirst": true,
+        "picture": "apple",
+        "hints": [
+          "Count the pictures. How many are in the first group? Hold up 5 fingers.",
+          "Now put up 3 more and count on from 5. How many fingers are up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Now find the whole. Put the parts together.",
+        "a": 3,
+        "b": 4,
+        "op": "+",
+        "options": [6, 7, 8],
+        "answer": 7,
+        "hints": [
+          "Use your fingers. How many are in the first group? Hold up 3 fingers.",
+          "Now put up 4 more and count on from 3. How many fingers are up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Now find the whole. Put the parts together.",
+        "a": 6,
+        "b": 3,
+        "op": "+",
+        "options": [8, 9, 10],
+        "answer": 9,
+        "resultFirst": true,
+        "hints": [
+          "Use your fingers. How many are in the first group? Hold up 6 fingers.",
+          "Now put up 3 more and count on from 6. How many fingers are up?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Match the parts to the equation that says the same thing.",
+        "bins": [{"text": "7 = 5 + 2"}, {"text": "8 = 4 + 4"}, {"text": "9 = 6 + 3"}],
+        "items": [
+          {"text": "5 and 2", "bin": 0},
+          {"text": "4 and 4", "bin": 1},
+          {"text": "6 and 3", "bin": 2}
+        ],
+        "hints": [
+          "Find the two parts in the equation. Are they the same as the parts on the card?",
+          "Check the whole too. Does it match?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Match the parts to the equation that says the same thing.",
+        "bins": [{"text": "6 = 1 + 5"}, {"text": "7 + 3 = 10"}, {"text": "2 + 6 = 8"}],
+        "items": [
+          {"text": "6: 1 and 5", "bin": 0},
+          {"text": "10: 7 and 3", "bin": 1},
+          {"text": "8: 2 and 6", "bin": 2}
+        ],
+        "hints": [
+          "Find the two parts in the equation. Are they the same as the parts on the card?",
+          "Check the whole too. Does it match?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Match the parts to the equation that says the same thing.",
+        "bins": [{"text": "5 = 4 + 1"}, {"text": "6 = 3 + 3"}, {"text": "5 = 5 + 0"}],
+        "items": [
+          {"text": "4 and 1", "bin": 0},
+          {"text": "3 and 3", "bin": 1},
+          {"text": "5 and 0", "bin": 2}
+        ],
+        "hints": [
+          "Find the two parts in the equation. Are they the same as the parts on the card?",
+          "Check the whole too. Does it match?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which equation matches? The whole is 7. The parts are 3 and 4. Which equation matches?",
+        "options": [{"text": "7 = 3 + 4"}, {"text": "7 = 3 + 3"}, {"text": "4 = 3 + 7"}],
+        "answer": 0,
+        "hints": [
+          "Find the whole and the two parts. Which equation has all three?",
+          "Hold up the parts on your fingers. Do they make the whole?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Is 8 = 5 + 3 true?",
+        "options": [{"text": "yes, both sides are 8"}, {"text": "no, it's backwards"}],
+        "answer": 0,
+        "hints": [
+          "Find the whole and the two parts. Which equation has all three?",
+          "Hold up the parts on your fingers. Do they make the whole?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The whole is 10. One part is 6. What is the other part?",
+        "options": [{"numeral": 3}, {"numeral": 4}, {"numeral": 5}],
+        "answer": 1,
+        "hints": [
+          "Find the whole and the two parts. Which equation has all three?",
+          "Hold up the parts on your fingers. Do they make the whole?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Bond Match: Lay them all face up. Your child matches each bond to its equation and reads the equation aloud. Next round, turn them face down and play memory."
+      }
+    ]
+  }
+}

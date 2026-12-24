@@ -1,0 +1,247 @@
+{
+  "id": "k3-r03-l05",
+  "order": 5,
+  "title": "Why does the author say that?",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 11,
+  "standards": ["RI.K.8"],
+  "objective": "With prompting, your child identifies the author's point in a short nonfiction text ('Octopuses are amazing') and names at least two reasons the author gives to support it ('they have three hearts', 'they can change color'). They can tell a reason that supports the point from a fact that does not.",
+  "objectiveChild": "I can find the reasons an author gives to show that a big idea is true.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "The read-aloud 'Octopuses Are Amazing!' (in this lesson)",
+    "A jar with a screw-on lid and a small snack inside",
+    "A sheet of paper for tracing your child's hand",
+    "A marker",
+    "8 scraps of paper with quick topic drawings (pizza, rain, dogs, bedtime, bath, playground, broccoli, snow)",
+    "20 buttons or dried beans as points",
+    "A few sheets of colored paper or scarves",
+    "A small toy for each color",
+    "A nonfiction animal book that makes a point (optional)"
+  ],
+  "manipulatives": ["k3-pr-writing-frames", "k3-pr-picture-cards"],
+  "vocabulary": [
+    {"word": "author", "meaning": "The person who wrote the words of a book."},
+    {"word": "point", "meaning": "The big idea the author wants you to believe."},
+    {"word": "reason", "meaning": "Why. A reason shows that the big idea is true."},
+    {"word": "agree", "meaning": "To think the same thing as someone else."}
+  ],
+  "checks": [
+    {
+      "id": "k3-r03-l05-c1",
+      "prompt": "'What big idea did the author want us to believe?'",
+      "lookFor": "Octopuses are amazing.",
+      "ifNotYet": "Practice the Two Reasons game in everyday talk for a few days, then reread the octopus text with the traced hand before the unit check.",
+      "standards": ["RI.K.8"],
+      "milestone": "3 of 4 correct, including two reasons from the text."
+    },
+    {
+      "id": "k3-r03-l05-c2",
+      "prompt": "'Tell me two reasons the author gave.'",
+      "lookFor": "Any two of: eight arms with suckers that taste, three hearts, blue blood, changes color, no bones and squeezes through holes, clever and opens jars, squirts ink.",
+      "ifNotYet": "Practice the Two Reasons game in everyday talk for a few days, then reread the octopus text with the traced hand before the unit check.",
+      "standards": ["RI.K.8"],
+      "milestone": "3 of 4 correct, including two reasons from the text."
+    },
+    {
+      "id": "k3-r03-l05-c3",
+      "prompt": "'Which is a reason octopuses are amazing: they can change color, or I wore socks today?'",
+      "lookFor": "They can change color.",
+      "ifNotYet": "Practice the Two Reasons game in everyday talk for a few days, then reread the octopus text with the traced hand before the unit check.",
+      "standards": ["RI.K.8"],
+      "milestone": "3 of 4 correct, including two reasons from the text."
+    },
+    {
+      "id": "k3-r03-l05-c4",
+      "prompt": "'Tell me your own point and one reason about something you like.'",
+      "lookFor": "Any point with a matching reason, such as 'Recess is fun because I can run.'",
+      "ifNotYet": "Practice the Two Reasons game in everyday talk for a few days, then reread the octopus text with the traced hand before the unit check.",
+      "standards": ["RI.K.8"],
+      "milestone": "3 of 4 correct, including two reasons from the text."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r03-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Point and Reasons",
+        "instructions_parent": "Read each line to your child. For the hearts, they count and circle how many hearts an octopus has. For the circle rows, read the author's point and the pictures; they circle the picture that is a reason. In the drawing boxes they draw, then tell you their words and you write them on the lines.",
+        "items": [
+          {"type": "count-circle", "picture": "heart", "count": 3, "choices": [1, 3, 8]},
+          {
+            "type": "circle-picture",
+            "prompt": "Point: 'Summer is fun.' Circle a reason.",
+            "pictures": ["beach", "snowflake", "glove"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Point: 'You need a coat today.' Circle the reason.",
+            "pictures": ["hot-face", "sun", "cold"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw an octopus doing one amazing thing. Tell me: Octopuses are amazing because...",
+            "lines": 2
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Your turn to be the author. I think ___ is amazing because ___. Draw it and tell me.",
+            "lines": 2
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-writing-frames", "k3-pr-picture-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Listen to the question about our octopus book. Tap the answer. What animal is the author's big idea about?",
+        "options": [{"picture": "shark"}, {"picture": "octopus"}, {"picture": "crab"}],
+        "answer": 1,
+        "hints": [
+          "What does the author keep talking about?",
+          "What did the author say right after 'Here is why'?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many hearts does an octopus have?",
+        "options": [{"numeral": 1}, {"numeral": 3}, {"numeral": 8}],
+        "answer": 1,
+        "hints": [
+          "What does the author keep talking about?",
+          "What did the author say right after 'Here is why'?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "An octopus changes color to match what is around it, so fish cannot see it. What can it look like?",
+        "options": [{"picture": "rock"}, {"picture": "cake"}, {"picture": "car"}],
+        "answer": 0,
+        "hints": [
+          "What does the author keep talking about?",
+          "What did the author say right after 'Here is why'?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What can a clever octopus open to get a snack?",
+        "options": [{"picture": "tree"}, {"picture": "jug"}, {"picture": "cloud"}],
+        "answer": 1,
+        "hints": [
+          "What does the author keep talking about?",
+          "What did the author say right after 'Here is why'?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to the author's big idea. Tap a reason. The author says: winter is a fun time of year. Which picture shows a reason winter is fun?",
+        "options": [{"picture": "snowman"}, {"picture": "beach"}, {"picture": "sun"}],
+        "answer": 0,
+        "hints": [
+          "Does that picture show something fun about winter?",
+          "Could you do that in winter, or in summer?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The author says: bees are helpful. Which picture shows a reason bees are helpful?",
+        "options": [{"picture": "pizza"}, {"picture": "apple"}, {"picture": "ball"}],
+        "answer": 1,
+        "hints": [
+          "Does that picture show something fun about winter?",
+          "Could you do that in winter, or in summer?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The author says: you need a coat today. Which picture shows the reason?",
+        "options": [{"picture": "hot-face"}, {"picture": "cold"}, {"picture": "happy"}],
+        "answer": 1,
+        "hints": [
+          "Does that picture show something fun about winter?",
+          "Could you do that in winter, or in summer?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The author says: books are great. Which picture shows a reason books are great?",
+        "options": [{"picture": "read"}, {"picture": "sleep"}, {"picture": "cry"}],
+        "answer": 0,
+        "hints": [
+          "Does that picture show something fun about winter?",
+          "Could you do that in winter, or in summer?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Listen to the author's big idea. Sort the reasons.",
+        "bins": [{"text": "A reason a dog is a great pet"}, {"text": "Not a reason"}],
+        "items": [
+          {"picture": "ball", "bin": 0},
+          {"picture": "hug", "bin": 0},
+          {"picture": "walk", "bin": 0},
+          {"picture": "rocket", "bin": 1},
+          {"picture": "volcano", "bin": 1},
+          {"picture": "crown", "bin": 1}
+        ],
+        "hints": [
+          "Does that show why a dog is great?",
+          "Would you use that with a dog, or not at all?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Listen to the author's big idea. Sort the reasons.",
+        "bins": [{"text": "A reason summer is fun"}, {"text": "Not a reason"}],
+        "items": [
+          {"picture": "beach", "bin": 0},
+          {"picture": "swim", "bin": 0},
+          {"picture": "watermelon", "bin": 0},
+          {"picture": "snowflake", "bin": 1},
+          {"picture": "glove", "bin": 1},
+          {"picture": "scarf", "bin": 1}
+        ],
+        "hints": [
+          "Does that show why a dog is great?",
+          "Would you use that with a dog, or not at all?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Listen to the author's big idea. Sort the reasons.",
+        "bins": [{"text": "A reason rainy days are fun"}, {"text": "Not a reason"}],
+        "items": [
+          {"picture": "umbrella-rain", "bin": 0},
+          {"picture": "rainbow", "bin": 0},
+          {"picture": "frog", "bin": 0},
+          {"picture": "cactus", "bin": 1},
+          {"picture": "hot-face", "bin": 1},
+          {"picture": "beach", "bin": 1}
+        ],
+        "hints": [
+          "Does that show why a dog is great?",
+          "Would you use that with a dog, or not at all?"
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Be the author! Say your big idea and your reasons. Finish this: Octopuses are amazing because..."
+      },
+      {
+        "type": "say-aloud",
+        "say": "Pick an animal you think is amazing. Say: I think ___ are amazing. Then give two reasons."
+      },
+      {"type": "say-aloud", "say": "Give two reasons why we should go to the park."},
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Two Reasons: Take turns making a point and giving two reasons: 'I think pancakes are the best breakfast because they are fluffy and you can add syrup.' The listener holds up a finger for each reason they hear. A point with no reasons gets a silly 'Why?'"
+      }
+    ]
+  }
+}

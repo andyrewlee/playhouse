@@ -1,0 +1,147 @@
+{
+  "id": "g2-s01",
+  "number": 60,
+  "title": "What things are made of",
+  "theme": "Why do we make things from different stuff? Test and sort materials, choose the best one for a job, build new things from the same pieces, and find out which changes from heat and cold can be undone.",
+  "lessons": [
+    "g2-s01-l01",
+    "g2-s01-l02",
+    "g2-s01-l03",
+    "g2-s01-l04"
+  ],
+  "guide": [
+    {
+      "heading": "Learn it yourself first",
+      "file": "parent-guide.md",
+      "nest": true
+    },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g2-s01-check-01",
+      "prompt": "Put out a coin, a sock, a sponge and a pencil. Say: 'Sort these into two groups by a property. Tell me your rule. Now find a different rule.'",
+      "lookFor": "Two sorts by true properties, such as soft and hard, or soaks up water and doesn't.",
+      "ifNotYet": "Revisit g2-s01-l01. Play Guess My Rule for five minutes a day with new things each time, then ask again.",
+      "standards": [
+        "2-PS1-1"
+      ],
+      "lessons": [
+        "g2-s01-l01"
+      ]
+    },
+    {
+      "id": "g2-s01-check-02",
+      "prompt": "Say: 'Paint dripped through three gloves. Drops that got in: wool 9, rubber 0, cotton 6. Which glove would you wear to paint? Which numbers tell you?'",
+      "lookFor": "Rubber, because 0 drops got in.",
+      "ifNotYet": "Revisit g2-s01-l02. Do the drip test with two materials, write the numbers, and ask which one fits the job.",
+      "standards": [
+        "2-PS1-2"
+      ],
+      "lessons": [
+        "g2-s01-l02"
+      ]
+    },
+    {
+      "id": "g2-s01-check-03",
+      "prompt": "Give your child 8 blocks. Say: 'Make something with all of them. Now make something new with all of them. What changed, and what didn't?'",
+      "lookFor": "The way they are put together changed. The blocks, and how many there are, stayed the same.",
+      "ifNotYet": "Revisit g2-s01-l03. Build and rebuild with 5 blocks of different colors, counting out loud each time.",
+      "standards": [
+        "2-PS1-3"
+      ],
+      "lessons": [
+        "g2-s01-l03"
+      ]
+    },
+    {
+      "id": "g2-s01-check-04",
+      "prompt": "Say: 'An ice pop melted in its wrapper. A marshmallow burned black on the fire. Which one can be changed back? How do you know?'",
+      "lookFor": "The ice pop: freeze it and it is solid again. The marshmallow has turned into something new, and cooling it won't undo that.",
+      "ifNotYet": "Revisit g2-s01-l04. Warm and cool butter again, put toast beside it, and ask of each whether you have what you started with.",
+      "standards": [
+        "2-PS1-4"
+      ],
+      "lessons": [
+        "g2-s01-l04"
+      ]
+    },
+    {
+      "id": "g2-s01-check-05",
+      "prompt": "Say: 'Here are two ways to carry soup to a friend: a paper bag, or a jar with a lid. Tell me a good point and a bad point of each. Which would you use?'",
+      "lookFor": "The bag is light but soup leaks through it; the jar holds soup but is heavy or could break. The jar.",
+      "ifNotYet": "Revisit g2-s01-l02. Compare two bags, cups or spoons each day, with one strong and one weak point for each.",
+      "standards": [
+        "K-2-ETS1-3"
+      ],
+      "lessons": [
+        "g2-s01-l02"
+      ]
+    },
+    {
+      "id": "g2-s01-check-06",
+      "prompt": "Say: 'I have a mystery material. Tell me three tests you could do on it, and what each test would tell you.'",
+      "lookFor": "Three tests that show a property, such as bend it, put a drop of water on it, or hold it up to the light.",
+      "ifNotYet": "Revisit g2-s01-l01. Put one new material on the tray each day and do the bend, water and light tests.",
+      "standards": [
+        "2-PS1-1"
+      ],
+      "lessons": [
+        "g2-s01-l01"
+      ]
+    },
+    {
+      "id": "g2-s01-check-07",
+      "prompt": "Say: 'Eli wants the warmest cloth for a blanket. He wraps a hot cup in wool and a warm cup in cotton. Is his test fair? What would you change?'",
+      "lookFor": "No. The cups should start equally hot, and be the same size. Only the cloth should be different.",
+      "ifNotYet": "Revisit g2-s01-l02. Before each test, say together: 'We change only ___. We keep the same ___ and ___.'",
+      "standards": [
+        "2-PS1-2"
+      ],
+      "lessons": [
+        "g2-s01-l02"
+      ]
+    },
+    {
+      "id": "g2-s01-check-08",
+      "prompt": "Say: 'Lena's bricks were a wide, flat raft. She made them into a tall, thin tower, and used every one. Her brother says the tower has more bricks. What would you tell him?'",
+      "lookFor": "They are the same bricks and the same number. Count them to check.",
+      "ifNotYet": "Revisit g2-s01-l03. Spread 9 blocks into different shapes and count after each one, with your child moving the blocks.",
+      "standards": [
+        "2-PS1-3"
+      ],
+      "lessons": [
+        "g2-s01-l03"
+      ]
+    },
+    {
+      "id": "g2-s01-check-m1",
+      "prompt": "Say: 'You need a cup for hot cocoa. You can use chocolate, foil or china. Test them in your head. Which would you choose, and what happens to each one?'",
+      "lookFor": "China. Chocolate would melt from the heat, and thin foil bends and gets very hot to hold.",
+      "ifNotYet": "Revisit g2-s01-l02 and g2-s01-l04. Put a small bit of chocolate in a bag in warm water, and ask what job it could never do.",
+      "standards": [
+        "2-PS1-2",
+        "2-PS1-4"
+      ],
+      "lessons": [
+        "g2-s01-l02",
+        "g2-s01-l04"
+      ]
+    },
+    {
+      "id": "g2-s01-check-m2",
+      "prompt": "Give your child two paper boats, one plain and one covered with foil. Say: 'Float them both for five minutes. What do you notice? Tell me each one's strong and weak points, and which properties matter.'",
+      "lookFor": "The plain one soaks up water and goes soft, but it is light and easy to make. The foil one keeps water out, but it takes longer to make and can tear.",
+      "ifNotYet": "Revisit g2-s01-l01 and g2-s01-l02. Put one drop of water on each material and say which property you saw, then test the boats again.",
+      "standards": [
+        "2-PS1-1",
+        "K-2-ETS1-3"
+      ],
+      "lessons": [
+        "g2-s01-l01",
+        "g2-s01-l02"
+      ]
+    }
+  ]
+}

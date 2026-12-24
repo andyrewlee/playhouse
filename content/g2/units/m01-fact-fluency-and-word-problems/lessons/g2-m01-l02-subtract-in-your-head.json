@@ -1,0 +1,175 @@
+{
+  "id": "g2-m01-l02",
+  "order": 2,
+  "title": "Subtract in your head",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.OA.B.2"],
+  "objective": "Your child subtracts within 20 in their head with quick strategies instead of counting back by ones: think addition (14 - 8 is 8 plus what makes 14?), go back to ten (13 - 5 is 13 - 3, then 2 more) and count up through ten (16 - 9: 9 up to 10 is 1, 10 up to 16 is 6, so 7). They use the adding facts from the last lesson to take away.",
+  "objectiveChild": "I can subtract facts within 20 in my head by thinking addition or going back to ten.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "21 sticky notes or squares of paper numbered 0 to 20",
+    "A marker",
+    "20 dried beans",
+    "A cup",
+    "Number cards 1 to 9 on index cards",
+    "A strip of paper numbered 0 to 20 for the game",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "difference", "meaning": "The answer to a take-away. In 14 - 8 = 6, the difference is 6."},
+    {"word": "think addition", "meaning": "Turn a take-away into an adding question: 14 - 8 asks 8 plus what makes 14?"},
+    {"word": "back to ten", "meaning": "Take away just enough to land on 10, then take away the rest."},
+    {"word": "fact family", "meaning": "The adding and take-away facts that use the same three numbers, like 6 + 8 = 14 and 14 - 8 = 6."}
+  ],
+  "prerequisites": ["g2-m01-l01"],
+  "checks": [
+    {
+      "id": "g2-m01-l02-c1",
+      "prompt": "Say: 'What is 14 - 8? What adding fact helps?'",
+      "lookFor": "6, because 8 + 6 = 14.",
+      "ifNotYet": "Hide 8 of 14 counters under a sheet of paper and ask how many are showing. Say the adding fact each time. Do three a day for a week.",
+      "standards": ["2.OA.B.2"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g2-m01-l02-c2",
+      "prompt": "Say: 'What is 13 - 5? Go back to ten and tell me the steps.'",
+      "lookFor": "8, with steps such as '13 take away 3 is 10, then take away 2 more is 8.'",
+      "ifNotYet": "Build 13 on the ten frames and take away the loose 3 first, then 2 from the full frame. Repeat with 12 - 4 and 15 - 7 on later days.",
+      "standards": ["2.OA.B.2"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g2-m01-l02-c3",
+      "prompt": "Say these one at a time, quickly: '11 - 2, 17 - 9, 12 - 6, 15 - 7.'",
+      "lookFor": "9, 8, 6, 8, each within a few seconds and without counting back by ones.",
+      "ifNotYet": "Play Hide and Think for a few minutes most days for a week, then ask again.",
+      "standards": ["2.OA.B.2"],
+      "milestone": "3 of 3 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Subtract in your head",
+        "instructions_parent": "Read any problem aloud. Your child writes the answer and tells you the adding fact or the hop that helped, like 4 + 6 = 10 for 10 - 4. The floor number path can stay out for hopping.",
+        "items": [
+          {"type": "equation", "expression": "10 - 4 = ___"},
+          {"type": "equation", "expression": "12 - 2 = ___"},
+          {"type": "equation", "expression": "11 - 5 = ___"},
+          {"type": "equation", "text": "Lucía had 14 stickers and used 7 on a birthday card. How many stickers are left?", "expression": "14 - 7 = ___"},
+          {"type": "equation", "expression": "13 - 4 = ___"},
+          {"type": "equation", "text": "Tariq had 15 toy cars and lent 6 to his cousin. How many cars does Tariq still have?", "expression": "15 - 6 = ___"},
+          {"type": "equation", "expression": "16 - 8 = ___"},
+          {"type": "equation", "text": "A carton holds 12 eggs. Dad used 9 to make pancakes. How many eggs are left?", "expression": "12 - 9 = ___"},
+          {"type": "equation", "text": "Rhea counted back \"15, 14, 13, 12, 11, 10, 9, 8\" for 15 - 8 and said 8. What is 15 - 8 really? What adding fact proves it?", "expression": "15 - 8 = ___"},
+          {"type": "equation", "text": "Kenji needs 18 points to win the game. He has 9. How many more points does he need?", "expression": "18 - 9 = ___"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "To take away fast, think of an adding fact you know, or go back to ten first.", "show": [{"text": "14 - 8"}, {"text": "8 + ? = 14"}]},
+      {
+        "type": "equation",
+        "say": "What is 14 - 8?",
+        "a": 14,
+        "b": 8,
+        "op": "-",
+        "options": [5, 6, 7],
+        "answer": 6,
+        "hints": [
+          "Think addition. 8 plus what makes 14?",
+          "8 + 2 is 10. How many more from 10 to 14? Put the 2 with those."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 13 - 5?",
+        "a": 13,
+        "b": 5,
+        "op": "-",
+        "options": [7, 8, 9],
+        "answer": 8,
+        "hints": [
+          "How many do you take away to get back to 10?",
+          "13 - 3 is 10. You still need to take 2 more. What is 10 - 2?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 16 - 9?",
+        "a": 16,
+        "b": 9,
+        "op": "-",
+        "options": [6, 7, 8],
+        "answer": 7,
+        "hints": [
+          "Think addition. 9 plus what makes 16?",
+          "9 + 1 is 10. How far is it from 10 to 16? Add the 1 to that."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which adding fact helps you find 15 - 7?",
+        "options": [{"text": "7 + 7 = 14"}, {"text": "7 + 8 = 15"}, {"text": "5 + 7 = 12"}],
+        "answer": 1,
+        "hints": [
+          "Look for a fact that has both 7 and 15 in it.",
+          "15 - 7 asks: 7 plus what makes 15? Which fact answers that?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Find the missing number: 12 - ? = 4.",
+        "a": 12,
+        "b": 8,
+        "op": "-",
+        "unknown": "b",
+        "options": [7, 8, 9],
+        "answer": 8,
+        "hints": [
+          "Think addition. 4 plus what makes 12?",
+          "4 + 6 is 10. How many more to get to 12? Put those together with the 6."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 11 - 3?",
+        "a": 11,
+        "b": 3,
+        "op": "-",
+        "options": [7, 8, 9],
+        "answer": 8,
+        "hints": [
+          "How many do you take away to get back to 10?",
+          "11 - 1 is 10. Now take away 2 more from 10."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "17 crackers are on a plate. Your friend eats 9. How many crackers are left?",
+        "a": 17,
+        "b": 9,
+        "op": "-",
+        "options": [7, 8, 9],
+        "answer": 8,
+        "hints": [
+          "Think addition. 9 plus what makes 17?",
+          "9 + 1 is 10, and 10 + 7 is 17. Add the 1 and the 7."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You took away in your head by thinking addition and going back to ten.",
+        "offscreen": "Hide some of 15 spoons under a towel. Can your grown-up use an adding fact to say how many are hiding?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,291 @@
+{
+  "id": "g5-h02-l04",
+  "order": 4,
+  "title": "Gold, rails and newcomers",
+  "strand": "history",
+  "domain": "Geography",
+  "standards": [
+    "D2.Geo.11.3-5",
+    "D2.His.17.3-5"
+  ],
+  "objective": "Your child models San Francisco's growth in rice, tests whether it paid better to dig or to sell, and maps how gold and the railroad changed what places were for. They read about the Chinese workers who built the railroad and sum up the writer's claim and evidence.",
+  "objectiveChild": "I can show how gold and railroads changed where people worked, and find the main claim in a piece of history.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "A small bowl of rice or lentils and dark paper",
+    "A die",
+    "20 beans",
+    "Grid paper, paper, a pencil and two colored pencils",
+    "A map of the United States",
+    "The unit timeline and 5 slips",
+    "A short article from a children's magazine"
+  ],
+  "vocabulary": [
+    {
+      "word": "claim",
+      "meaning": "The main point a writer wants you to believe."
+    },
+    {
+      "word": "evidence",
+      "meaning": "Facts that show a claim is true."
+    },
+    {
+      "word": "strike",
+      "meaning": "When workers stop work together to ask for something fairer."
+    },
+    {
+      "word": "transcontinental",
+      "meaning": "All the way across a continent."
+    },
+    {
+      "word": "immigrant",
+      "meaning": "A person who comes to live in a new country."
+    }
+  ],
+  "prerequisites": [
+    "g5-h02-l03"
+  ],
+  "checks": [
+    {
+      "id": "g5-h02-l04-c1",
+      "prompt": "Say: 'Think of San Francisco before the gold rush, and a wheat farm on the Plains after the railroad. How did links with faraway places change the work people did there?'",
+      "lookFor": "Before: a small port. After gold: stores, ships and hotels for people from all over the world. After the railroad: farms could grow one crop and send it to distant cities.",
+      "ifNotYet": "Draw one place twice, before and after. Add one kind of work a day and ask, 'Who, far away, made this job possible?'",
+      "standards": [
+        "D2.Geo.11.3-5"
+      ],
+      "milestone": "Describes how links with other places change what people do for work."
+    },
+    {
+      "id": "g5-h02-l04-c2",
+      "prompt": "Choose any short history article or page. Say: 'What is this writer's main claim? Tell me in one sentence, in your own words, and show me one thing that holds it up.'",
+      "lookFor": "Gives a statement someone could argue with, not only the topic or a date, and points to a fact that supports it.",
+      "ifNotYet": "Draw a table top and legs for one paragraph a day. If the top is only a fact, ask, 'Could anybody argue with that?'",
+      "standards": [
+        "D2.His.17.3-5"
+      ],
+      "milestone": "Sums up the central claim in a piece of history."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g5-h02-l04.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Gold, rails and newcomers",
+        "instructions_parent": "Clear away the passage and maps. In 6 and 7, ask your child how they decided what was a claim. In 8, either a drawing or words will do, with a reason.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "Why did San Francisco grow so fast after 1848?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Name two kinds of work, besides mining, that spread in California because of the gold rush. Why did they?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "How did the railroad change what a farmer in the middle of the country could sell, and where?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Who built most of the western half of the railroad? Name one way they were treated unfairly and one way they stood up for themselves.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "What happened to Native people in California and on the Plains as miners and railroads came?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "What is the difference between a fact and a claim? Write one of each about the railroad.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Read this: \"Barbed wire did more to change the Plains than any gun. It was cheap. It kept cattle in and other people out. Within twenty years, land that anyone could cross was cut into pieces.\" In one sentence, what is the writer's claim? Name one piece of evidence.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "A town grows up around a railroad station. Then a highway is built 10 miles away and the trains stop. Draw or describe what the town might look like twenty years later, and why.",
+            "answer": "space",
+            "space": 2
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Gold and railroads changed the map of the West. What do you remember about who worked, and who was left out?",
+        "show": [
+          {
+            "text": "gold"
+          },
+          {
+            "text": "rails"
+          },
+          {
+            "text": "workers"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In the gold rush, many storekeepers did better than miners. Why?",
+        "options": [
+          {
+            "text": "Miners were not allowed to keep gold"
+          },
+          {
+            "text": "Every miner had to buy food and tools, but few found much gold"
+          },
+          {
+            "text": "Stores were built on top of the gold"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Who got paid even in a week with no gold?",
+          "Think of the digging game. Which player's money was steady?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "After the railroad came, why could a farm grow only wheat?",
+        "options": [
+          {
+            "text": "It could sell wheat far away and buy the rest"
+          },
+          {
+            "text": "Nothing else would grow"
+          },
+          {
+            "text": "The law said so"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Where could the wheat go now, and how fast?",
+          "If you can trade with far-off places, do you have to grow everything?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is it a fact you can look up, or a claim someone could argue with?",
+        "bins": [
+          {
+            "text": "Fact"
+          },
+          {
+            "text": "Claim"
+          }
+        ],
+        "items": [
+          {
+            "text": "The railroad was finished in 1869",
+            "bin": 0
+          },
+          {
+            "text": "The workers were treated unfairly",
+            "bin": 1
+          },
+          {
+            "text": "Workers went on strike in June 1867",
+            "bin": 0
+          },
+          {
+            "text": "The railroad mattered more than gold",
+            "bin": 1
+          }
+        ],
+        "hints": [
+          "Could two sensible people disagree about it?",
+          "Dates and events can be checked. Claims need reasons."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Who built most of the western half of the railroad?",
+        "options": [
+          {
+            "text": "Gold miners from Oregon"
+          },
+          {
+            "text": "Soldiers"
+          },
+          {
+            "text": "Chinese workers"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Who cut the tunnels through the Sierra Nevada?",
+          "Who went on strike in 1867, and was left out of the photograph?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Read this: 'The railroad was a disaster for the Plains nations. It split their hunting lands, and it brought the hunters who killed the buffalo.' What is the claim?",
+        "options": [
+          {
+            "text": "The railroad split hunting lands"
+          },
+          {
+            "text": "Hunters killed buffalo"
+          },
+          {
+            "text": "The railroad was a disaster for the Plains nations"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Which sentence do the others hold up?",
+          "Two of these are reasons. Which one do they prove?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A real photograph shows only the bosses at the end of a big job. What should a historian ask?",
+        "options": [
+          {
+            "text": "Who isn't in the picture?"
+          },
+          {
+            "text": "Is the camera expensive?"
+          },
+          {
+            "text": "Can I throw it away?"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Can a true photo still leave something out?",
+          "Who did the work that day?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You can find a writer's claim, and ask who is missing.",
+        "offscreen": "Find a group photo at home. Who took it? Who isn't in it?"
+      }
+    ]
+  }
+}

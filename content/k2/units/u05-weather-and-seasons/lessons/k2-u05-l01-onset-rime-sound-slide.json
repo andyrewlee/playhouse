@@ -1,0 +1,157 @@
+{
+  "id": "k2-u05-l01",
+  "order": 1,
+  "title": "Onset and Rime: Sound Slide",
+  "strand": "literacy",
+  "domain": "phonological-awareness",
+  "standards": ["RF.K.2.c"],
+  "skills": ["pa-onset-rime"],
+  "foundations": ["ELOF P-LIT 1", "CA PLF Reading 2.2"],
+  "objective": "I can slide two parts of a word together to say the word (/k/ ... /at/ makes cat).",
+  "objectiveChild": "I can slide two parts of a word together to say the word (/k/ ... /at/ makes cat).",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "picture cards (sun, cat, hat, map, fish, hen, bug, dog)",
+    "a paper bag",
+    "a hat",
+    "a sock",
+    "a cup",
+    "a stuffed animal or puppet",
+    "painter's tape or a chalk line (Day 2)"
+  ],
+  "manipulatives": ["picture-cards", "rhyme-cards"],
+  "vocabulary": [
+    "first sound",
+    "the rest of the word",
+    "slide",
+    "blend",
+    "put together",
+    "piece",
+    "whole word",
+    "rhyme",
+    "listen to the end"
+  ],
+  "review": ["k2-u04-l01", "k2-u03-l01", "k2-u02-l01"],
+  "checks": [
+    {
+      "id": "k2-u05-l01-check",
+      "prompt": "During the puddle hop or the app, notice: when you say a word in two parts and show 3 pictures, does your child slide the parts together and choose the right picture?",
+      "lookFor": "says the whole word and picks the right picture for 4 of 5 words, including at least one where two pictures start with the same sound.",
+      "ifNotYet": "Almost: right when the pictures sound very different, mixed up when two pictures start alike. Keep playing with 2 choices.\nNot yet: repeats the pieces without joining them. Go back to syllable blending (rain ... bow) for a few days, then try again with stretchy sounds.",
+      "standards": ["RF.K.2.c"],
+      "ifEasy": "No pictures. \"/p/ ... /ig/. What animal?\" Your child answers without seeing cards (California's 60-month foundation is \"with pictures,\" so this is a stretch).",
+      "milestone": "Blends a first sound and the rest of the word (like /s/ ... /un/) and picks the right picture from 3, for 4 of 5 words, on 2 different days, in 2 formats (Sound Slide and the Day 2 puddle hop or the app)."
+    }
+  ],
+  "printablePdfs": ["printables/u05/k2-u05-l01.pdf"],
+  "printableSpec": {
+    "page_title": "Sound Slide",
+    "instructions_for_parent": "Read each line aloud. Say the first sound, pause, then the rest of the word (/s/ ... /un/). Your child slides the parts together, says the word, and circles its picture. Pure sounds: say /k/ short and crisp, with no 'uh'.",
+    "sections": [
+      {
+        "type": "picture_choice_row",
+        "prompt": "Listen: /s/ ... /un/. Circle it.",
+        "pictures": ["sun", "dog", "hat"],
+        "answer": ["sun"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Listen: /k/ ... /at/. Circle it.",
+        "pictures": ["cup", "cat", "bed"],
+        "answer": ["cat"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Listen: /m/ ... /ap/. Circle it.",
+        "pictures": ["map", "fish", "bug"],
+        "answer": ["map"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Listen: /h/ ... /en/. Circle it.",
+        "pictures": ["hat", "sun", "hen"],
+        "answer": ["hen"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Listen: /b/ ... /ug/. Circle it.",
+        "pictures": ["bus", "bug", "fan"],
+        "answer": ["bug"]
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Draw today's weather. Say it in two pieces for your grown-up: /s/ ... /un/, /w/ ... /et/.",
+        "lines": 0
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Let's play Sound Slide! Weather Bear says words in two pieces. You slide the pieces together.",
+        "show": {"picture": "bear"}
+      },
+      {
+        "type": "blend",
+        "say": "Listen. Sss ... un. Slide it together. Which picture is it?",
+        "parts": ["s", "un"],
+        "options": [{"picture": "sun"}, {"picture": "dog"}],
+        "answer": 0
+      },
+      {
+        "type": "blend",
+        "say": "Listen. The sound k ... at. Slide it. Which one?",
+        "parts": ["k", "at"],
+        "options": [{"picture": "bed"}, {"picture": "cat"}],
+        "answer": 1
+      },
+      {
+        "type": "blend",
+        "say": "Listen. Mmm ... ap. Slide it. Which one?",
+        "parts": ["m", "ap"],
+        "options": [{"picture": "map"}, {"picture": "hen"}],
+        "answer": 0
+      },
+      {
+        "type": "blend",
+        "say": "Now three pictures. Fff ... ish. Which one?",
+        "parts": ["f", "ish"],
+        "options": [{"picture": "fan"}, {"picture": "fish"}, {"picture": "dish"}],
+        "answer": 1
+      },
+      {
+        "type": "blend",
+        "say": "Listen. The sound h ... at. Which one?",
+        "parts": ["h", "at"],
+        "options": [{"picture": "hen"}, {"picture": "cat"}, {"picture": "hat"}],
+        "answer": 2
+      },
+      {
+        "type": "blend",
+        "say": "Listen. The sound b ... ug. Which one?",
+        "parts": ["b", "ug"],
+        "options": [{"picture": "bug"}, {"picture": "bus"}, {"picture": "sun"}],
+        "answer": 0
+      },
+      {
+        "type": "blend",
+        "say": "Listen. The sound j ... et. Which one?",
+        "parts": ["j", "et"],
+        "options": [{"picture": "net"}, {"picture": "jar"}, {"picture": "jet"}],
+        "answer": 2
+      },
+      {
+        "type": "listen",
+        "say": "Your turn to be Weather Bear. Say sun in two pieces: sss ... un. Now slide it: sun!",
+        "word": "sun"
+      },
+      {
+        "type": "done",
+        "say": "You slid the sounds together like a reader! Now find a grown-up and play puddle hop."
+      }
+    ]
+  }
+}

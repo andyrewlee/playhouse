@@ -1,0 +1,325 @@
+/**
+ * Kids: who the family is teaching. Each has a level, what they like and notes, which their agent
+ * reads before it changes a lesson. A first name or nickname is all the app asks.
+ */
+import { LEVEL_NAMES, LEVELS, type Kid, type Level } from "@playhouse/family/api"
+import { Badge } from "@playhouse/uicontext/Badge"
+import { Button, ButtonLabel, ButtonLink } from "@playhouse/uicontext/Button"
+import { Callout } from "@playhouse/uicontext/Callout"
+import { ConfirmDialog } from "@playhouse/uicontext/Dialog"
+import { EmptyState } from "@playhouse/uicontext/EmptyState"
+import { FormField, Input, Select, Textarea } from "@playhouse/uicontext/FormControls"
+import { PageHeader } from "@playhouse/uicontext/PageHeader"
+import { TagInput } from "@playhouse/uicontext/TagInput"
+import { color, font, space, weight } from "@playhouse/uicontext/tokens.stylex"
+import * as stylex from "@stylexjs/stylex"
+import { Effect, Layer, Schema } from "effect"
+import { Command, Component, UiSchema } from "effect/ui"
+import { Html } from "effect/ui/html"
+import { Account, accountLayer, addKid, removeKid, updateKid } from "../../account/Account"
+import { wordsFor } from "../../account/Client"
+import { ps } from "../../components/parentStyles"
+import { loadSettings } from "../../engine/settings"
+import { signInHref } from "../../shell/Sidebar"
+import { sx } from "../sx"
+
+const Draft = Schema.Struct({
+	/** The kid being changed, or null for a new one. */
+	kid: Schema.NullOr(Schema.String),
+	name: Schema.String,
+	level: Schema.Literals(LEVELS),
+	interests: Schema.Array(Schema.String),
+	notes: Schema.String,
+})
+type Draft = typeof Draft.Type
+
+export const KidsMessage = UiSchema.TaggedEnum({
+	ClickedAdd: {},
+	ClickedEdit: { kid: Schema.String },
+	ClickedCancel: {},
+	ChangedName: { name: Schema.String },
+	PickedLevel: { level: Schema.Literals(LEVELS) },
+	ChangedInterests: { interests: Schema.Array(Schema.String) },
+	ChangedNotes: { notes: Schema.String },
+	Submitted: {},
+	ClickedRemove: { kid: Schema.String },
+	CancelledRemove: {},
+	ConfirmedRemove: {},
+	Finished: {},
+	Failed: { words: Schema.String },
+})
+type KidsMessage = typeof KidsMessage.Type
+type H = Html.H<KidsMessage>
+
+export const KidsEvents = UiSchema.TaggedEnum({ RequestedPage: { path: Schema.String } })
+
+const answered = <A, E, R>(effect: Effect.Effect<A, E, R>) =>
+	effect.pipe(
+		Effect.as(KidsMessage.Finished()),
+		Effect.catch((error) => Effect.succeed(KidsMessage.Failed({ words: wordsFor(error) }))),
+	)
+
+export class SaveKid extends Command.Service<SaveKid>()("kids/Save", {
+	args: { draft: Draft },
+	success: KidsMessage,
+}) {
+	static readonly layer = this.toLayer(({ draft }) => {
+		const { name, level, interests, notes } = draft
+		return answered(
+			draft.kid === null
+				? addKid({ name: name.trim(), level, interests })
+				: updateKid(draft.kid, { name: name.trim(), level, interests, notes }),
+		).pipe(Effect.provide(accountLayer))
+	})
+}
+
+export class RemoveKid extends Command.Service<RemoveKid>()("kids/Remove", {
+	args: { kid: Schema.String },
+	success: KidsMessage,
+}) {
+	static readonly layer = this.toLayer(({ kid }) =>
+		answered(removeKid(kid)).pipe(Effect.provide(accountLayer)),
+	)
+}
+
+const styles = stylex.create({
+	list: {
+		display: "grid",
+		gap: space.lg,
+		marginBlockStart: space.xl,
+		listStyle: "none",
+		padding: 0,
+	},
+	kid: { display: "grid", gap: space.sm },
+	head: { display: "flex", flexWrap: "wrap", alignItems: "center", gap: space.md },
+	name: { margin: 0, fontSize: font.lg, fontWeight: weight.semibold, flexGrow: 1 },
+	about: { margin: 0, color: color.muted, fontSize: font.base, overflowWrap: "anywhere" },
+	form: { display: "grid", gap: space.xl, marginBlockStart: space.xl },
+	actions: { display: "flex", gap: space.md, justifyContent: "flex-end" },
+	note: { marginBlockStart: space.xl },
+})
+
+const isLevel = (value: string): value is Level => (LEVELS as ReadonlyArray<string>).includes(value)
+
+export const KidsPageNoDeps = Html.component({
+	name: "KidsPage",
+	props: Schema.Struct({}),
+	model: Schema.Struct({
+		draft: Schema.NullOr(Draft),
+		removing: Schema.NullOr(Schema.String),
+		busy: Schema.Boolean,
+		failed: Schema.NullOr(Schema.String),
+	}),
+	message: KidsMessage,
+	events: KidsEvents,
+	reads: { account: Account },
+}).make({
+	init: () => ({ draft: null, removing: null, busy: false, failed: null }),
+	update: {
+		ClickedAdd: ($) => {
+			// What was picked before signing in is a good first guess.
+			const { name, current } = loadSettings()
+			const first = $.reads.account._tag === "SignedIn" && $.reads.account.device.kid === null
+			return {
+				...$.model,
+				failed: null,
+				draft: {
+					kid: null,
+					name: first ? name : "",
+					level: first ? current.level : "k3",
+					interests: [],
+					notes: "",
+				},
+			}
+		},
+		ClickedEdit: ($, { kid: id }) => {
+			const { account } = $.reads
+			const kid =
+				account._tag === "SignedIn"
+					? account.device.family.kids.find((k) => k.id === id)
+					: undefined
+			if (!kid) return $.model
+			const { name, level, interests, notes } = kid
+			return { ...$.model, failed: null, draft: { kid: id, name, level, interests, notes } }
+		},
+		ClickedCancel: ($) => ({ ...$.model, draft: null, failed: null }),
+		ChangedName: ($, { name }) =>
+			$.model.draft ? { ...$.model, draft: { ...$.model.draft, name } } : $.model,
+		PickedLevel: ($, { level }) =>
+			$.model.draft ? { ...$.model, draft: { ...$.model.draft, level } } : $.model,
+		ChangedInterests: ($, { interests }) =>
+			$.model.draft ? { ...$.model, draft: { ...$.model.draft, interests } } : $.model,
+		ChangedNotes: ($, { notes }) =>
+			$.model.draft ? { ...$.model, draft: { ...$.model.draft, notes } } : $.model,
+		Submitted: ($) => {
+			const { draft, busy } = $.model
+			if (draft === null || busy) return $.model
+			if (draft.name.trim() === "")
+				return { ...$.model, failed: "Give them a name or nickname first." }
+			return $.set({ ...$.model, busy: true, failed: null }).run(SaveKid.make({ draft }))
+		},
+		ClickedRemove: ($, { kid }) => ({ ...$.model, removing: kid, failed: null }),
+		CancelledRemove: ($) => ({ ...$.model, removing: null }),
+		ConfirmedRemove: ($) =>
+			$.model.removing === null
+				? $.model
+				: $.set({ ...$.model, removing: null, busy: true }).run(
+						RemoveKid.make({ kid: $.model.removing }),
+					),
+		Finished: () => ({ draft: null, removing: null, busy: false, failed: null }),
+		Failed: ($, { words }) => ({ ...$.model, busy: false, failed: words }),
+	},
+	view: (h, model) => {
+		const { account } = h.reads
+		if (account._tag === "SignedOut")
+			return sx(h.div, undefined, ps.page).children(
+				PageHeader(h, { title: "Kids" }),
+				EmptyState(h, {
+					title: "Sign in to add your kids",
+					hint: "Each kid gets their own level, progress and version of the lessons, on every device you sign in on.",
+					actions: account.reachable
+						? ButtonLink(h, signInHref("kids"), { tone: "primary" }).children("Sign in")
+						: undefined,
+				}),
+			)
+		const { kids } = account.device.family
+		const adding = model.draft !== null && model.draft.kid === null
+		const removing = kids.find((k) => k.id === model.removing)
+		return sx(h.div, undefined, ps.page).children(
+			PageHeader(h, {
+				title: "Kids",
+				description:
+					"Their level, what they like and your notes. Your agent reads these before it changes a lesson.",
+				actions:
+					kids.length > 0 && !adding
+						? Button(h, { tone: "primary" })
+								.on("click", KidsMessage.ClickedAdd())
+								.children("Add a kid")
+						: undefined,
+			}),
+			model.failed !== null && Callout(h, { tone: "danger", style: styles.note }, model.failed),
+			adding && Form(h, model.draft!, model.busy),
+			kids.length === 0 && !adding
+				? EmptyState(h, {
+						title: "Who are you teaching?",
+						hint: "Add a kid to keep their progress and make the lessons theirs.",
+						actions: Button(h, { tone: "primary" })
+							.on("click", KidsMessage.ClickedAdd())
+							.children("Add a kid"),
+					})
+				: sx(h.ul, undefined, styles.list).children(
+						kids.map((kid) =>
+							h.li
+								.key(kid.id)
+								.children(
+									model.draft?.kid === kid.id
+										? Form(h, model.draft, model.busy)
+										: KidCard(h, kid, account.device.kid === kid.id),
+								),
+						),
+					),
+			ConfirmDialog(h, {
+				open: removing !== undefined,
+				title: `Remove ${removing?.name ?? ""}?`,
+				description:
+					"Their progress and every change made for them go too, on all your devices. This can't be undone.",
+				confirmLabel: `Remove ${removing?.name ?? ""}`,
+				onCancel: KidsMessage.CancelledRemove(),
+				onConfirm: KidsMessage.ConfirmedRemove(),
+			}),
+		)
+	},
+})
+
+function KidCard(h: H, kid: Kid, inUse: boolean) {
+	return sx(h.article, undefined, ps.card, styles.kid).children(
+		sx(h.div, undefined, styles.head).children(
+			sx(h.h2, undefined, styles.name).children(kid.name),
+			inUse && Badge(h, { tone: "accent" }).children("In use"),
+			Button(h, { size: "sm" })
+				.attr("aria-label", `Edit ${kid.name}`)
+				.on("click", KidsMessage.ClickedEdit({ kid: kid.id }))
+				.children("Edit"),
+			Button(h, { size: "sm", emphasis: "ghost" })
+				.attr("aria-label", `Remove ${kid.name}`)
+				.on("click", KidsMessage.ClickedRemove({ kid: kid.id }))
+				.children("Remove"),
+		),
+		sx(h.p, undefined, styles.about).children(
+			LEVEL_NAMES[kid.level],
+			kid.changes > 0 ? ` · ${kid.changes} personalized` : "",
+		),
+		kid.interests.length > 0 &&
+			sx(h.p, undefined, styles.about).children(`Likes ${kid.interests.join(", ")}`),
+		kid.notes !== "" && sx(h.p, undefined, styles.about).children(kid.notes),
+	)
+}
+
+function Form(h: H, draft: Draft, busy: boolean) {
+	return sx(h.form, undefined, ps.card, styles.form)
+		.attr("aria-label", draft.kid === null ? "Add a kid" : `Edit ${draft.name}`)
+		.on("submit", KidsMessage.Submitted())
+		.children(
+			FormField(
+				h,
+				{
+					id: "kid-name",
+					label: "Name or nickname",
+					description:
+						"Said in lessons. Leave out last names and birthdays: Playhouse doesn't need them.",
+				},
+				(attrs) =>
+					Input(h)
+						.attrs({ ...attrs, maxlength: "40", autocomplete: "off" })
+						.value(draft.name)
+						.on("input", ({ value }) => KidsMessage.ChangedName({ name: value })),
+			),
+			FormField(h, { id: "kid-level", label: "Level" }, (attrs) =>
+				Select(h)
+					.attrs(attrs)
+					.value(draft.level)
+					.on("change", ({ value }) =>
+						isLevel(value) ? KidsMessage.PickedLevel({ level: value }) : undefined,
+					)
+					.children(
+						LEVELS.map((level) =>
+							h.option.key(level).attr("value", level).children(LEVEL_NAMES[level]),
+						),
+					),
+			),
+			TagInput(h, {
+				props: {
+					label: "What they like",
+					tags: draft.interests,
+					suggestions: ["dinosaurs", "trains", "horses", "space", "soccer", "baking", "bugs"],
+				},
+				onEmit: {
+					RequestedChange: ({ tags }) => KidsMessage.ChangedInterests({ interests: tags }),
+				},
+			}),
+			draft.kid !== null &&
+				FormField(
+					h,
+					{
+						id: "kid-notes",
+						label: "Notes for your agent",
+						description: "What's easy, what's hard, how they like to work.",
+					},
+					(attrs) =>
+						Textarea(h)
+							.attrs({ ...attrs, rows: "3", maxlength: "2000" })
+							.value(draft.notes)
+							.on("input", ({ value }) => KidsMessage.ChangedNotes({ notes: value })),
+				),
+			sx(h.div, undefined, styles.actions).children(
+				Button(h, {}).on("click", KidsMessage.ClickedCancel()).children("Cancel"),
+				Button(h, { tone: "primary", type: "submit" })
+					.disabled(busy)
+					.children(ButtonLabel(h, busy, draft.kid === null ? "Add kid" : "Save", "Saving…")),
+			),
+		)
+}
+
+export const KidsPage = KidsPageNoDeps.pipe(
+	Component.provide(Layer.mergeAll(SaveKid.layer, RemoveKid.layer)),
+)

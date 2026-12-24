@@ -1,0 +1,180 @@
+{
+  "id": "g7-w03-l04",
+  "order": 4,
+  "title": "Judging reasoning and evidence in arguments",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.7.9.b", "SL.7.3"],
+  "objective": "Your child traces the argument in an essay from its claim to each reason and its evidence, then evaluates it in writing on two counts: is the reasoning sound, and is the evidence relevant and sufficient? They learn to name common reasoning flaws, such as treating two things that happen together as cause and effect, offering only two choices, or a chain of disasters with no evidence. By ear, they lay out a speaker's argument and specific claims and judge them the same way.",
+  "objectiveChild": "I can trace an argument and judge whether its reasoning is sound and its evidence is relevant and sufficient, in writing and by ear.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The essay Our School Needs a Forest in this lesson, copied or printed in large type",
+    "The speech Four Days Are Enough in this lesson, for you to read aloud",
+    "Index cards",
+    "Green, yellow and red markers, such as coins, buttons or sticky dots",
+    "A card listing five reasoning flaws",
+    "Lined paper",
+    "A pencil",
+    "A red pen",
+    "A highlighter",
+    "A short opinion piece, editorial or letter to the editor from a newspaper or news magazine"
+  ],
+  "vocabulary": [
+    {"word": "sound reasoning", "meaning": "Thinking that really leads from the evidence to the claim, with no gaps or tricks."},
+    {"word": "relevant", "meaning": "Evidence that actually proves the reason it is under, not just something on the same topic."},
+    {"word": "sufficient", "meaning": "Enough evidence to convince a careful reader who starts out disagreeing."},
+    {"word": "correlation", "meaning": "Two things that happen together or rise and fall together; it does not prove that one causes the other."},
+    {"word": "either-or reasoning", "meaning": "Pretending there are only two choices when there are really more."},
+    {"word": "slippery slope", "meaning": "Claiming that one step will lead to a chain of disasters, without evidence for each link."},
+    {"word": "delineate", "meaning": "To lay out the parts of an argument clearly: the main claim, each specific claim and its support."}
+  ],
+  "prerequisites": ["g7-w03-l03", "g6-w03-l04"],
+  "checks": [
+    {
+      "id": "g7-w03-l04-c1",
+      "prompt": "Say: 'Write a paragraph that traces and evaluates Mateo's argument in Our School Needs a Forest. Name the claim and the reasons, then judge each one: is the reasoning sound, and is the evidence relevant and sufficient?'",
+      "lookFor": "The claim (plant a schoolyard forest of at least thirty native trees); the cooling reason judged strongest, because the club measured on four sunny days and the shade was always more than 35 degrees cooler, perhaps noting that young trees take years to give shade; the outdoor lab reason judged relevant but thin (one teacher's opinion of what could happen); the test score reason judged unsound (correlation is not cause, and 'I read online' gives no source); the orchard paragraph named as not relevant; the cost answer judged only partly sufficient (it leaves out watering and care); and the either-or ending named as a false choice with no evidence of heat stroke; 'because' after each judgment.",
+      "ifNotYet": "Fill in the argument outline together first. Then ask three questions under each reason: 'Is the evidence relevant? Is there enough? Does the reasoning really lead to the claim, or does it use one of the flaws on our card?' Write one sentence per reason from the answers.",
+      "standards": ["W.7.9.b"],
+      "milestone": "Traces and evaluates an argument in a nonfiction text in writing, judging soundness of reasoning and relevance and sufficiency of evidence."
+    },
+    {
+      "id": "g7-w03-l04-c2",
+      "prompt": "Read Four Days Are Enough aloud once, without showing it. Your child may jot short notes. Ask: 'What is Leah's main claim? Lay out her specific claims. For each one, is the reasoning sound, and is the evidence relevant and sufficient?'",
+      "lookFor": "The main claim (switch to a four-day week); the money claim judged relevant and specific but small and from one district (1.5 percent of one budget); the test score claim judged unsound (one district, one year, and a rise after a change doesn't prove the change caused it); the appointments claim judged relevant but thin (one nurse's observation); the teachers-quitting claim named as a slippery slope with no evidence; and 'everyone at my bus stop' named as popularity, not evidence.",
+      "ifNotYet": "Read the speech again one claim at a time, pausing after each. Ask 'What did she claim? What did she give to prove it? Does the reasoning hold?' and write each claim on a card. Then play Claim court this week.",
+      "standards": ["SL.7.3"],
+      "milestone": "Delineates a speaker's argument and claims by ear, evaluating the soundness of the reasoning and the relevance and sufficiency of the evidence."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-w03-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Judging reasoning and evidence in arguments",
+        "instructions_parent": "Only Mateo's essay is printed here. Read the speech Four Days Are Enough aloud again for items 5 to 7 without showing it, and have a short opinion piece or letter to the editor ready for 8.",
+        "items": [
+          {"type": "passage", "numbered": true, "part": "Our School Needs a Forest (an opinion essay by Mateo, grade 7, from the Ridgeway Middle School newspaper, written for this lesson)"},
+          {"type": "problem", "text": "Zainab is outlining Mateo's essay for the school paper's editor. Claim, reason or evidence? (a) \"Our school should plant a schoolyard forest.\" (b) \"Trees would make our schoolyard cooler.\" (c) \"The blacktop measured 128 degrees Fahrenheit.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "On the first day, how much cooler was the shade than the blacktop? Than the open grass? Why does it matter that the club measured on four days, not one?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Name the flaw in Mateo's test score reasoning, and explain what else could explain the pattern.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "The newspaper's editor, Yusuf, asks Mateo for a new ending. Rewrite Mateo's last paragraph so it ends without a false either-or.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "(By ear) What is Leah's main claim? List her specific claims.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "(By ear) Which of Leah's claims uses a slippery slope? Which uses popularity? Explain each.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Ingrid, a school board member, asks: if Pine Valley's yearly budget were 20 million dollars, how much would 1.5 percent be? Is that a lot or a little for a whole district? What else would you want to know before deciding?", "answer": "lines", "lines": 3, "work": 0.8},
+          {"type": "write", "text": "Read a short opinion piece or letter to the editor. Make an argument outline, then write a paragraph that traces the argument and evaluates the reasoning and the evidence.", "lines": 10}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "parentIntro": "Read Our School Needs a Forest together, and read Four Days Are Enough aloud, before this game. Your child finds Mateo's claim, sorts reasoning from the essay and the speech into sound and flawed, spots evidence that isn't relevant, explains the flaw in the test score reasoning, judges Leah's savings evidence and picks a sentence that evaluates rather than lists.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Trace the argument from claim to reasons to evidence. Then judge two things: is the reasoning sound, and is the evidence relevant and sufficient?",
+        "show": {"text": "Claim. Reasons. Evidence. Sound? Relevant? Sufficient?"}
+      },
+      {
+        "type": "choose",
+        "say": "What is Mateo's main claim?",
+        "options": [
+          {"text": "The blacktop measured 128 degrees."},
+          {"text": "Mateo's grandmother has a peach orchard."},
+          {"text": "Ridgeway should turn the empty corner of the field into a schoolyard forest of at least thirty native trees."}
+        ],
+        "answer": 2,
+        "hints": [
+          "The main claim is what the whole essay is trying to convince the reader to do.",
+          "Two choices are details from inside the essay. What does Mateo ask the school to do?"
+        ],
+        "praise": "Yes. Every reason in the essay is there to hold up that claim."
+      },
+      {
+        "type": "sort",
+        "say": "Sort each piece of reasoning from the essay and the speech: sound, or flawed?",
+        "bins": [{"text": "Sound reasoning"}, {"text": "Flawed reasoning"}],
+        "items": [
+          {"text": "The shade was more than 35 degrees cooler than the blacktop on four sunny days, so trees would cool the schoolyard.", "bin": 0},
+          {"text": "Schools with more trees have higher scores, so planting trees will raise our scores.", "bin": 1},
+          {"text": "Either we plant a forest or students will keep getting heat stroke.", "bin": 1},
+          {"text": "Pine Valley's scores rose the year after it switched, so the four-day week made students smarter.", "bin": 1},
+          {"text": "Free trees and volunteer planters would keep the cost of planting low.", "bin": 0},
+          {"text": "If we keep five days, teachers will all quit and our schools will close.", "bin": 1}
+        ],
+        "hints": [
+          "Check each one against the flaw card: two things together treated as cause, only two choices, or a chain of disasters with no evidence.",
+          "Measurements on four days and free trees with volunteers really lead to their conclusions. Higher scores, heat stroke and teachers quitting each use a flaw."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which part of Mateo's essay is NOT relevant to his claim?",
+        "options": [
+          {"text": "The science club's temperature measurements"},
+          {"text": "His grandmother's peach orchard being his favorite place"},
+          {"text": "Ms. Delgado's ideas for an outdoor lab"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Relevant evidence proves that the school should plant a forest. Which one only shows that Mateo likes trees?",
+          "The measurements and the lab are about the schoolyard. Is the orchard?"
+        ],
+        "praise": "Right. It may be true and lovely, but it proves nothing about Ridgeway's schoolyard."
+      },
+      {
+        "type": "choose",
+        "say": "What is wrong with the reasoning that more trees mean higher test scores?",
+        "options": [
+          {"text": "Two things happening together doesn't prove one causes the other. Schools with more trees may be different in other ways, like money or class size."},
+          {"text": "Test scores are always wrong, so they never count as evidence."},
+          {"text": "Nothing is wrong with it. If scores and trees go together, trees must cause the scores."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Think about correlation. If two things rise together, is there another explanation?",
+          "Scores can be useful evidence, and going together is not the same as causing. Which choice names another explanation?"
+        ],
+        "praise": "Yes. Correlation is not cause. A careful reader asks what else could explain the pattern."
+      },
+      {
+        "type": "choose",
+        "say": "Leah says the Pine Valley district saved about 1.5 percent of its budget. How strong is that evidence?",
+        "options": [
+          {"text": "Relevant and specific, but it is a small savings from one district, so it supports some savings, not a big one."},
+          {"text": "Useless, because it is about money."},
+          {"text": "Perfect proof that every district would save a lot of money."}
+        ],
+        "answer": 0,
+        "hints": [
+          "The claim is about saving money, so the evidence is relevant. But how much does 1.5 percent from one district prove?",
+          "Money evidence isn't useless, and one district can't prove what every district would save."
+        ],
+        "praise": "Right. Relevant, specific and honest, and a careful listener notices how small it is."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence evaluates Leah's argument instead of just listing it?",
+        "options": [
+          {"text": "Leah gives four reasons and then says thank you."},
+          {"text": "Leah's test score claim is unsound, because one district's scores rising after a change doesn't prove the change caused it."},
+          {"text": "Leah talks about a four-day school week."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Evaluating means judging: sound or flawed, and because.",
+          "Two choices describe the speech without judging anything. Which one says what is wrong, and why?"
+        ],
+        "praise": "Exactly. It judges the reasoning and explains the flaw."
+      },
+      {
+        "type": "done",
+        "say": "You judged reasoning and evidence like a debate coach, on paper and by ear!",
+        "offscreen": "Next time you hear an ad, tell a grown-up its claim and whether its reasoning is sound or uses a flaw."
+      }
+    ]
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "id": "g6-r02",
+  "number": 31,
+  "title": "Reading to learn",
+  "theme": "Citing evidence for what a text says and suggests, central ideas and objective summaries, how a text introduces and develops a key person, technical, figurative and connotative words, how sections fit the whole, combining words with diagrams and tables, an author's point of view and purpose, tracing and judging an argument, and comparing a memoir with a biography, through original articles about honeybees, the Dust Bowl, Mary Anning, GPS, the Erie Canal, school start times and the Golden Gate Bridge, and reading harder stories, poems and literary nonfiction with only the help needed, with a reading log and a writing routine.",
+  "lessons": ["g6-r02-l01", "g6-r02-l02", "g6-r02-l03", "g6-r02-l04", "g6-r02-l05", "g6-r02-l06", "g6-r02-l07", "g6-r02-l08"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g6-r02-check-01",
+      "prompt": "Read Penicillin: From a Moldy Dish to a Medicine together. Ask: 'What made Fleming look again at the dish he almost threw away? Quote the text.'",
+      "lookFor": "Your child quotes word for word: \"around the mold, the bacteria had died, leaving a clear ring.\"",
+      "ifNotYet": "Revisit g6-r02-l01. After each nonfiction text this week, ask one question the text answers outright and have your child copy the exact words, checking them word by word. Then redo this standard's items on a new day.",
+      "standards": ["RI.6.1"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r02-l01", "g6-r02-l02", "g6-r02-l07"]
+    },
+    {
+      "id": "g6-r02-check-02",
+      "prompt": "Ask: 'What is the central idea of the article? Give two details from different sections that convey it.'",
+      "lookFor": "Turning Fleming's discovery into a medicine that saved millions took many people and many years, and its success came with a warning about resistance. Two details from different sections, such as the discovery sitting on the shelf for about ten years, the Oxford mouse test or Albert Alexander, the Peoria tanks or cantaloupe, or Fleming's warning, each with how it builds the idea.",
+      "ifNotYet": "Revisit g6-r02-l02. Write a headline for each section, join them into one sentence, then find a detail that proves each half. Then redo this standard's items on a new day.",
+      "standards": ["RI.6.2"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r02-l02"]
+    },
+    {
+      "id": "g6-r02-check-03",
+      "prompt": "Ask: 'How does the article develop the idea that making penicillin into a medicine took many people and many years?'",
+      "lookFor": "It introduces the idea with Fleming's single discovery, shows it stalling for about ten years, illustrates it with examples (Heatley's bathtubs and bedpans, the mouse test, corn steep liquor, the cantaloupe) and the anecdote of Albert Alexander, and develops it section by section from London to Oxford to Peoria to the battlefield.",
+      "ifNotYet": "Revisit g6-r02-l03. Make one card per section with its best example or anecdote and what it adds to the idea, then lay the cards in order and talk about how the idea grows. Then redo this standard's items on a new day.",
+      "standards": ["RI.6.3"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r02-l03"]
+    },
+    {
+      "id": "g6-r02-check-04",
+      "prompt": "Point to resistant and corn steep liquor. Ask: 'What do these mean in the article? Which clues helped you?'",
+      "lookFor": "Resistant: no longer killed by the drug, from \"meaning the drug would no longer kill them.\" Corn steep liquor: a leftover liquid from making cornstarch, from the definition after the comma.",
+      "ifNotYet": "Revisit g6-r02-l04. With any science article, have your child read the sentences around a new word and name the clue (a definition, an example, a word part) before giving a meaning. Then redo this standard's items on a new day.",
+      "standards": ["RI.6.4"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r02-l04"]
+    },
+    {
+      "id": "g6-r02-check-05",
+      "prompt": "Ask: 'What job does the paragraph about Albert Alexander do in the structure of the article?'",
+      "lookFor": "It shows that penicillin worked on a person but that there was far too little of it, which sets up the next section, From Oxford to Peoria, about making it in large amounts.",
+      "ifNotYet": "Revisit g6-r02-l05. Cover a paragraph with your hand and ask 'What would the next section not make sense without?' Play Section shuffle with a cut-up article. Then redo this standard's items on a new day.",
+      "standards": ["RI.6.5"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r02-l05"]
+    },
+    {
+      "id": "g6-r02-check-06",
+      "prompt": "Read Save Our Antibiotics together. Ask: 'What is the letter writer's purpose and point of view? Which words convey them?'",
+      "lookFor": "Purpose: to persuade people in town to use antibiotics only when truly needed (\"I am writing to ask everyone in our town\"). Point of view: a pharmacist of twenty years who sees upset customers asking for antibiotics for colds (\"almost every week someone at my counter is upset\"), with words such as \"please\" and \"Let's finally listen.\"",
+      "ifNotYet": "Revisit g6-r02-l06. For any ad or letter, ask 'Who wrote it? What do they want readers to do? Which words show how they feel?' Then redo this standard's items on a new day.",
+      "standards": ["RI.6.6"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r02-l06"]
+    },
+    {
+      "id": "g6-r02-check-07",
+      "prompt": "Show the diagram of Fleming's dish and the timeline. Ask: 'Using the diagram and the text, what did the clear ring mean, and why did it matter? Using the timeline, how many years passed between Fleming's discovery and the first human patient?'",
+      "lookFor": "The ring was where the bacteria had died, because the mold released a substance, penicillin, that killed them; it was the first clue to a new medicine. 13 years (1941 minus 1928).",
+      "ifNotYet": "Revisit g6-r02-l05. Ask one question that needs both a picture or table and the words, and have your child point to where each part of the answer comes from. Then redo this standard's items on a new day.",
+      "standards": ["RI.6.7"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r02-l05"]
+    },
+    {
+      "id": "g6-r02-check-08",
+      "prompt": "Ask: 'Trace the argument in Save Our Antibiotics. What is the claim, and which reasons and evidence support it?'",
+      "lookFor": "Claim: use antibiotics only when truly needed. Reason 1: antibiotics cannot cure a cold, because colds and flu are caused by viruses and antibiotics kill only bacteria. Reason 2: unneeded use helps resistant bacteria spread, because survivors multiply; evidence: the study reported by the CDC that roughly 3 in 10 prescriptions in doctors' offices were not needed.",
+      "ifNotYet": "Revisit g6-r02-l06. Draw an argument tree for the letter, with the claim on the trunk, reasons on branches and evidence as leaves. Then redo this standard's items on a new day.",
+      "standards": ["RI.6.8"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r02-l06"]
+    },
+    {
+      "id": "g6-r02-check-09",
+      "prompt": "Read Telling A and Telling B together. Ask: 'Compare how the two tellings present the story of penicillin.'",
+      "lookFor": "Telling A presents one lucky accident by one person that changed medicine almost overnight, in dramatic words (\"miracle drug,\" \"lucky accident\"). Telling B presents a process of more than a decade with many people solving many problems, naming the Oxford team, Heatley, Peoria and drug companies, in careful words.",
+      "ifNotYet": "Revisit g6-r02-l07. Fill in a Venn diagram for two tellings of one event, then ask 'How does each one tell it? Which words show that?' Then redo this standard's items on a new day.",
+      "standards": ["RI.6.9"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r02-l07"]
+    },
+    {
+      "id": "g6-r02-check-10",
+      "prompt": "Ask your child to read From Oxford to Peoria aloud on their own, then explain it.",
+      "lookFor": "Reads it with help on no more than two or three words, and explains that scientists in Peoria found ways, tanks fed with corn steep liquor and the cantaloupe mold, to make far more penicillin, so there was enough by 1944.",
+      "ifNotYet": "Revisit g6-r02-l01 and g6-r02-l04. Read a section of a science or history article aloud together every day this week, explaining each paragraph before going on. Then redo this standard's items on a new day.",
+      "standards": ["RI.6.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r02-l01", "g6-r02-l04"]
+    },
+    {
+      "id": "g6-r02-check-11",
+      "prompt": "Ask: 'Why did the team collect penicillin from Albert Alexander's urine? The text doesn't say outright. Give an inference and two quotes.'",
+      "lookFor": "They had so little penicillin that they had to reuse every bit. Two quotes, word for word, such as \"the team did not have enough penicillin,\" \"so they could use it again,\" \"After five days the supply ran out\" or \"the world needed far more of it.\"",
+      "ifNotYet": "Revisit g6-r02-l01. Ask 'How much penicillin did the team have? What happened when it ran out?' and build the inference from two quotes. Then redo this standard's items on a new day.",
+      "standards": ["RI.6.1"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r02-l01", "g6-r02-l02", "g6-r02-l07"]
+    },
+    {
+      "id": "g6-r02-check-12",
+      "prompt": "Ask: 'Summarize the article in four or five sentences, without your opinions.'",
+      "lookFor": "For example: In 1928 Alexander Fleming noticed that a mold killed bacteria and named the substance penicillin, but he could not make enough to use as a medicine. In 1939 a team at Oxford began work, showed it cured infected mice and tried it on a patient, but they ran out. Scientists in Peoria found ways to make much more, and by 1944 there was enough for wounded soldiers. Fleming warned that bacteria could become resistant, which is a serious problem today. Central idea, key points, own words, no opinions.",
+      "ifNotYet": "Revisit g6-r02-l02. Use the section headlines to write the summary, then read it aloud sentence by sentence asking 'Is this the text, or is this me?' Then redo this standard's items on a new day.",
+      "standards": ["RI.6.2"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r02-l02"]
+    },
+    {
+      "id": "g6-r02-check-13",
+      "prompt": "Ask: 'How does the article introduce Fleming, and how does its picture of him change by the end?'",
+      "lookFor": "He is introduced with an anecdote: back from a holiday, he almost throws away a spoiled dish but notices the clear ring, which shows a sharp eye. Then he cannot make penicillin into a medicine. By the end he shares the Nobel Prize and gives a warning that proved right, so he is shown as a careful scientist who saw a future danger, not only a lucky one.",
+      "ifNotYet": "Revisit g6-r02-l03. Find each place Fleming appears and write one word for what each shows about him, then compare the first and last words. Then redo this standard's items on a new day.",
+      "standards": ["RI.6.3"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r02-l03"]
+    },
+    {
+      "id": "g6-r02-check-14",
+      "prompt": "Ask: 'What does the phrase \"his discovery sat on the shelf\" mean? What feeling does \"wonder drug\" carry?'",
+      "lookFor": "Sat on the shelf: it was set aside and not used for years (figurative; nothing was really on a shelf). Wonder drug: a very positive, almost magical feeling, suggesting penicillin seemed amazing.",
+      "ifNotYet": "Revisit g6-r02-l04. Ask 'Was the discovery really on a shelf? What happens to things we put on a shelf?' Then line up wonder drug, good medicine and pill from strongest feeling to plainest. Then redo this standard's items on a new day.",
+      "standards": ["RI.6.4"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r02-l04"]
+    },
+    {
+      "id": "g6-r02-check-15",
+      "prompt": "Ask: 'How does the last section, A warning, fit into the whole article?'",
+      "lookFor": "After the story of success, it turns from the past to the present with Yet: it shows a limit and a danger, resistance, and connects back to Fleming, so the article ends with a lesson and not only a happy ending.",
+      "ifNotYet": "Revisit g6-r02-l05. Read the article without its last section and ask 'How does it end now? What did the last section add?' Then redo this standard's items on a new day.",
+      "standards": ["RI.6.5"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r02-l05"]
+    },
+    {
+      "id": "g6-r02-check-16",
+      "prompt": "Ask: 'What is the purpose of Telling A, and how is it conveyed? How is Telling B's purpose different?'",
+      "lookFor": "Telling A aims to entertain and inspire young readers with an exciting story, conveyed by \"changed medicine forever,\" \"miracle drug\" and \"a lucky accident and a sharp eye.\" Telling B aims to inform accurately and correct the simple version, conveyed by \"it was only a beginning\" and \"The real story is.\"",
+      "ifNotYet": "Revisit g6-r02-l06. Ask 'Where would each telling appear? What does each author want the reader to feel or know? Which words show it?' Then redo this standard's items on a new day.",
+      "standards": ["RI.6.6"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r02-l06"]
+    },
+    {
+      "id": "g6-r02-check-17",
+      "prompt": "Ask: 'Using the timeline and the text, how many years passed from Fleming's discovery to the Nobel Prize? What happened between 1929 and 1939, according to the text?'",
+      "lookFor": "17 years (1945 minus 1928). Between 1929 and 1939 the discovery \"sat on the shelf,\" because penicillin was hard to collect and broke down quickly; the timeline shows a gap with no events.",
+      "ifNotYet": "Revisit g6-r02-l05. Point to the gap in the timeline and ask 'Which section of the article explains these years?' Then redo this standard's items on a new day.",
+      "standards": ["RI.6.7"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r02-l05"]
+    },
+    {
+      "id": "g6-r02-check-18",
+      "prompt": "Ask: 'Which claims in Save Our Antibiotics are not supported by reasons or evidence?'",
+      "lookFor": "\"Anyone who asks a doctor for antibiotics for a cold is being selfish\" and \"within a few years no antibiotic anywhere will work at all.\" Neither gives evidence, and the second is an exaggeration the article does not support.",
+      "ifNotYet": "Revisit g6-r02-l06. After each sentence of the letter, ask 'How does the writer know? Could someone check it?' Then redo this standard's items on a new day.",
+      "standards": ["RI.6.8"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r02-l06"]
+    },
+    {
+      "id": "g6-r02-check-19",
+      "prompt": "Ask: 'Where does Telling A disagree with the article and the timeline? Which telling fits them better?'",
+      "lookFor": "Telling A says infections became easy to cure \"almost overnight,\" but the timeline and the article show about 16 years from 1928 to 1944 and the work of many people. Telling B fits the article and the timeline better.",
+      "ifNotYet": "Revisit g6-r02-l07. Find each claim of Telling A in the article or timeline and mark it agrees or disagrees. Then redo this standard's items on a new day.",
+      "standards": ["RI.6.9"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r02-l07"]
+    },
+    {
+      "id": "g6-r02-check-20",
+      "prompt": "Ask your child to read A warning aloud on their own, then explain it.",
+      "lookFor": "Reads it with help on no more than two or three words, and explains that Fleming warned bacteria could become resistant to penicillin, that this is a serious problem today, and that antibiotics don't work on viruses.",
+      "ifNotYet": "Revisit g6-r02-l01 and g6-r02-l04. Take turns reading paragraphs of a science article every day this week, explaining each before going on. Then redo this standard's items on a new day.",
+      "standards": ["RI.6.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r02-l01", "g6-r02-l04"]
+    },
+    {
+      "id": "g6-r02-check-21",
+      "prompt": "Ask your child to choose a novel, play or poetry collection from home that they haven't read and that looks hard. They read for 25 minutes starting on rung 1 of the scaffold ladder, then tell you the rung they ended on and one thing the text never says outright, with a quote.",
+      "lookFor": "A rung that fits the text's difficulty (rung 1 to 3 on most grade 6 texts, higher only at the hardest end), a sound inference about a character, feeling or theme, and an exact quote that supports it.",
+      "ifNotYet": "Revisit g6-r02-l08. Read the first chapter of a hard book together on rung 4 or 5, then have your child read the next one a rung lower. Keep the Rung column going every day this week. Then redo this standard's items on a new day.",
+      "standards": ["RL.6.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r02-l08"]
+    },
+    {
+      "id": "g6-r02-check-22",
+      "prompt": "Ask your child to read the check poem Moving Day on their own, then ask: 'What does the empty room do, and what is it compared to? What is the pale rectangle, and why is it a window into the year we came? How does the speaker feel?'",
+      "lookFor": "The empty room echoes every word, compared to a parrot that has learned their names. The pale rectangle is where the bookcase stood, so the paint there is still the color it was when the family moved in. The speaker feels a mix of sadness and fondness at leaving, touching the wall once for luck before going.",
+      "ifNotYet": "Revisit g6-r02-l08. Read one short poem a day this week, first on rung 2 (read the last lines first and predict), then alone, and ask what it suggests without saying. Then redo this standard's items on a new day.",
+      "standards": ["RL.6.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r02-l08"]
+    },
+    {
+      "id": "g6-r02-check-23",
+      "prompt": "Set a timer for 25 minutes. Ask your child to write, in one sitting, a letter to a younger cousin explaining Fleming's warning about penicillin and what it means for them when they are sick, using the check text.",
+      "lookFor": "A finished letter in one sitting that explains the warning accurately (bacteria can become resistant to antibiotics; antibiotics don't work on viruses), with advice and words that fit a younger reader.",
+      "ifNotYet": "Revisit g6-r02-l08. Do three timed quick pieces this week, each in a different subject and for a different reader, and read each one aloud. Then redo this standard's items on a new day.",
+      "standards": ["W.6.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r02-l08"]
+    },
+    {
+      "id": "g6-r02-check-24",
+      "prompt": "Ask: 'Show me your writer's notebook and calendar, and your extended personal essay or another piece you worked on for weeks. What did you do in the research, reflection and revision sessions? Who is it for, and what should they understand?'",
+      "lookFor": "A research step (an interview or checked facts), a reflection, a real change made after feedback, and a reader and purpose. The notebook also shows quick pieces in at least two subjects.",
+      "ifNotYet": "Revisit g6-r02-l08. Plan the next extended piece with one small job per session, and sit with your child for the feedback and revision sessions. Then redo this standard's items on a new day.",
+      "standards": ["W.6.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r02-l08"]
+    },
+    {
+      "id": "g6-r02-check-m1",
+      "prompt": "Ask: 'In A warning, what do \"wonder drug\" and \"resistant\" mean? Why does the section put the wonder drug first and resistance after it?'",
+      "lookFor": "Wonder drug: an amazing, almost magical medicine (figurative, with a very positive feeling). Resistant: no longer killed by the drug. The section builds up the praise first, then turns with Yet to the problem, so the article moves from triumph to a warning. Watch for: does your child work out the words and then connect them to the job of the section?",
+      "ifNotYet": "Revisit g6-r02-l04 and g6-r02-l05. In any article, work out one striking word or phrase from its sentence, then ask what job its paragraph does in the whole. Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["RI.6.4", "RI.6.5"],
+      "lessons": ["g6-r02-l04", "g6-r02-l05"]
+    },
+    {
+      "id": "g6-r02-check-m2",
+      "prompt": "Ask: 'Telling A says infections became easy to cure almost overnight. The letter says no antibiotic anywhere will work within a few years. What do these two claims have in common, and how do the article and timeline help you judge them?'",
+      "lookFor": "Both are dramatic exaggerations with no evidence. The timeline shows about 16 years from discovery to large-scale use, so almost overnight is false; the article says resistance is a serious problem but does not say every antibiotic will stop working within a few years. Watch for: does your child judge each claim by checking it against another source?",
+      "ifNotYet": "Revisit g6-r02-l06 and g6-r02-l07. When two texts tell the same story, look for exaggerated claims in each and check them against a timeline, a chart or a third source. Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["RI.6.8", "RI.6.9"],
+      "lessons": ["g6-r02-l06", "g6-r02-l07"]
+    }
+  ]
+}

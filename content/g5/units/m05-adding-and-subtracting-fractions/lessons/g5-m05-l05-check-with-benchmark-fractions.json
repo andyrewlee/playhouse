@@ -1,0 +1,164 @@
+{
+  "id": "g5-m05-l05",
+  "order": 5,
+  "title": "Check with benchmark fractions",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.NF.A.2", "MP3"],
+  "objective": "Your child uses the benchmark fractions 0, 1/2 and 1 to estimate sums and differences of fractions and to decide whether an answer is reasonable. For example, they can tell at a glance that 2/5 + 1/2 = 3/7 is wrong, because 3/7 is less than 1/2. They estimate before solving short word problems and compare the estimate with the exact answer.",
+  "objectiveChild": "I can use 0, 1/2 and 1 to estimate fraction sums and differences and to tell whether an answer makes sense.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Painter's or masking tape",
+    "A pad of sticky notes",
+    "A marker",
+    "20 index cards",
+    "A timer",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "benchmark fraction", "meaning": "A friendly fraction you know well and use to compare, like 0, 1/2 or 1."},
+    {"word": "estimate", "meaning": "A close guess that you can work out quickly, used to check an exact answer."},
+    {"word": "reasonable", "meaning": "Makes sense. A reasonable answer is close to your estimate."}
+  ],
+  "prerequisites": ["g5-m05-l04", "g4-m07-l03"],
+  "checks": [
+    {
+      "id": "g5-m05-l05-c1",
+      "prompt": "Say: 'Without working it out exactly, tell me whether 2/5 + 1/2 = 3/7 can be right.'",
+      "lookFor": "No. 3/7 is less than 1/2 (half of 7 is 3 1/2), but adding 2/5 to 1/2 must give more than 1/2. Your child uses 1/2 as the benchmark without finding the exact sum (which is 9/10).",
+      "ifNotYet": "Mark 0, 1/2 and 1 on the paper number line and place 3/7 on it with your child. Then ask: 'We start at 1/2 and add more. Can we land before 1/2?' Repeat with a new wrong sum each day for a week.",
+      "standards": ["5.NF.A.2", "MP3"],
+      "milestone": "All checks right on one day, each with a benchmark reason."
+    },
+    {
+      "id": "g5-m05-l05-c2",
+      "prompt": "Say: 'Estimate 7/8 + 5/6. Is the sum more or less than 1? More or less than 2?'",
+      "lookFor": "More than 1 and less than 2, close to 2. Both fractions are close to 1 but a little less, so the sum is a little less than 2. (Exactly, it is 41/24, or 1 17/24.)",
+      "ifNotYet": "Place each fraction on the paper number line first and say which benchmark it is closest to. Practice estimating 3/4 + 7/8, 1/8 + 5/6 and 4/9 + 1/2 for a week.",
+      "standards": ["5.NF.A.2"],
+      "milestone": "All checks right on one day, each with a benchmark reason."
+    },
+    {
+      "id": "g5-m05-l05-c3",
+      "prompt": "Say: 'Lucy ran 3/4 of a mile and then walked 1/3 of a mile. About how far did Lucy go? Now find it exactly. Does it match your estimate?'",
+      "lookFor": "An estimate of a little more than 1 mile (3/4 is between 1/2 and 1, and 1/3 is a bit less than 1/2). Exactly 9/12 + 4/12 = 13/12 = 1 1/12 miles, which matches.",
+      "ifNotYet": "Have your child write the estimate in the corner before solving any problem, and circle it after solving to compare. Do one story a day this way for a week.",
+      "standards": ["5.NF.A.2", "MP3"],
+      "milestone": "All checks right on one day, each with a benchmark reason."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m05-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Check with benchmark fractions",
+        "instructions_parent": "For problems 1 to 3 your child circles the closest benchmark. For 4 to 10 they write an estimate first, using 0, 1/2 and 1, then explain or solve exactly.",
+        "items": [
+          {"type": "choice", "text": "Is 4/9 closest to 0, 1/2 or 1?", "choices": ["0", "1/2", "1"]},
+          {"type": "choice", "text": "Is 2/15 closest to 0, 1/2 or 1?", "choices": ["0", "1/2", "1"]},
+          {"type": "choice", "text": "Is 11/12 closest to 0, 1/2 or 1?", "choices": ["0", "1/2", "1"]},
+          {"type": "problem", "text": "A smoothie uses 1/2 cup of yogurt and 3/8 cup of berries. Estimate: will it all fit in a 1 cup measure?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Zainab walked 7/8 mile to school and 5/6 mile home the long way. Estimate: did Zainab walk more or less than 2 miles?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Estimate 2 1/8 + 3 4/5.", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "Wren says 2/7 + 1/2 = 3/9. Use a benchmark to explain why that can't be right, then find the right answer.", "answer": "lines", "lines": 2, "work": 0.7},
+          {"type": "problem", "text": "Pia says 5/6 - 1/3 = 4/3. Is that reasonable? Then find the right answer.", "answer": "lines", "lines": 2, "work": 0.7},
+          {"type": "problem", "text": "Rania has 3/4 cup of milk and uses 1/3 cup. Estimate, then find exactly how much is left.", "answer": "lines", "lines": 1, "work": 0.8},
+          {"type": "problem", "text": "Ray ran 1 2/3 miles on Monday and 2 3/4 miles on Tuesday. Estimate, then find exactly how far Ray ran.", "answer": "lines", "lines": 1, "work": 0.9}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "0, 1/2 and 1 are benchmark fractions. 2/5 is a little less than 1/2. So 2/5 + 1/2 is a little less than 1, and an answer like 3/7 is too small.",
+        "show": [{"text": "0"}, {"text": "1/2"}, {"text": "1"}, {"text": "2/5 + 1/2 is about 1"}]
+      },
+      {
+        "type": "choose",
+        "say": "Is 5/8 closest to 0, 1/2 or 1?",
+        "options": [{"text": "0"}, {"text": "1/2"}, {"text": "1"}],
+        "answer": 1,
+        "hints": [
+          "Half of 8 is 4, so 1/2 is 4/8. How far is 5/8 from 4/8?",
+          "5/8 is 1 eighth from 1/2 and 3 eighths from 1. Which is closer?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Is 9/10 closest to 0, 1/2 or 1?",
+        "options": [{"text": "0"}, {"text": "1/2"}, {"text": "1"}],
+        "answer": 2,
+        "hints": [
+          "How many tenths make 1 whole?",
+          "9/10 is just 1 tenth away from 10/10. Which benchmark is that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sam says 2/5 + 1/2 = 3/7. How can you tell fast that Sam is wrong?",
+        "options": [{"text": "3/7 is less than 1/2, but the sum must be more than 1/2"}, {"text": "3/7 has a 7 in it"}, {"text": "3/7 is more than 1"}],
+        "answer": 0,
+        "hints": [
+          "Half of 7 is 3 1/2. Is 3/7 more or less than 1/2?",
+          "We start with 1/2 and add more. Can the answer be less than 1/2?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Estimate 7/8 + 1/12. The sum is closest to which benchmark?",
+        "options": [{"text": "0"}, {"text": "1/2"}, {"text": "1"}],
+        "answer": 2,
+        "hints": [
+          "Is 7/8 close to 0, 1/2 or 1? Is 1/12 big or tiny?",
+          "Almost 1 plus a tiny bit. What is that close to?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sum is greater than 1?",
+        "options": [{"text": "1/3 + 1/4"}, {"text": "2/3 + 3/5"}, {"text": "1/8 + 1/2"}],
+        "answer": 1,
+        "hints": [
+          "If both fractions are less than 1/2, can the sum reach 1?",
+          "2/3 and 3/5 are both more than 1/2. What do two numbers bigger than 1/2 add up to?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ella has 3/4 cup of milk. She uses 1/3 cup. About how much is left?",
+        "options": [{"text": "A little less than 1/2 cup"}, {"text": "More than 1 cup"}, {"text": "A little more than 3/4 cup"}],
+        "answer": 0,
+        "hints": [
+          "Is there more or less milk after Ella uses some?",
+          "3/4 is 9/12 and 1/3 is 4/12, so 5/12 is left. Half a cup is 6/12."
+        ],
+        "praise": "5/12 is a little less than 1/2. Your estimate and the exact answer agree."
+      },
+      {
+        "type": "sort",
+        "say": "Without finding exact answers, sort the sums: less than 1, or greater than 1?",
+        "bins": [{"text": "Less than 1"}, {"text": "Greater than 1"}],
+        "items": [
+          {"text": "1/2 + 1/3", "bin": 0},
+          {"text": "3/4 + 1/2", "bin": 1},
+          {"text": "2/5 + 1/4", "bin": 0},
+          {"text": "5/6 + 7/8", "bin": 1}
+        ],
+        "hints": [
+          "Compare each fraction with 1/2 first.",
+          "Two fractions less than 1/2, or one equal to 1/2 and one less, stay under 1."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You used 0, 1/2 and 1 to estimate and to catch answers that don't make sense.",
+        "offscreen": "Pour some water into a measuring cup. Say whether it is closest to 0, 1/2 or 1 cup, then read the marks to check."
+      }
+    ]
+  }
+}

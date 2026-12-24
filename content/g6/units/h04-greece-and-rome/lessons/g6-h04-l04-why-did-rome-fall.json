@@ -1,0 +1,132 @@
+{
+  "id": "g6-h04-l04",
+  "order": 4,
+  "title": "Why did Rome fall?",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.His.15.6-8", "D2.His.16.6-8"],
+  "objective": "Your child ranks causes of the end of the western empire, tests how they worked on one another, and writes a claim with evidence and a fair answer to a rival view.",
+  "objectiveChild": "I can rank the causes of Rome's fall and defend my choice with evidence.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "6 cause cards and 8 date cards",
+    "20 coins or beans, 9 slips for provinces, 6 buttons for armies",
+    "A die and a timer",
+    "About 20 blocks or a stacking game, and sticky notes"
+  ],
+  "vocabulary": [
+    { "word": "cause", "meaning": "Something that helps to make an event happen." },
+    { "word": "claim", "meaning": "The point that an argument tries to prove." },
+    { "word": "counterclaim", "meaning": "What someone on the other side would say." },
+    { "word": "province", "meaning": "A region ruled by an empire from its center." },
+    { "word": "migration", "meaning": "The movement of many people to a new place to live." }
+  ],
+  "prerequisites": ["g6-h04-l03"],
+  "checks": [
+    {
+      "id": "g6-h04-l04-c1",
+      "prompt": "Say: 'Take two causes of the fall of the western empire. Which one mattered more? How do you know?'",
+      "lookFor": "Compares the two with a test, such as what would have happened without one, whether it made others worse, or why the east lasted. Any choice is fine if the reason is real.",
+      "ifNotYet": "Play the province game again and stop after each year to ask what pushed what.",
+      "standards": ["D2.His.15.6-8"],
+      "milestone": "Weighs the influence of several causes against one another."
+    },
+    {
+      "id": "g6-h04-l04-c2",
+      "prompt": "Say: 'Give me your whole argument in one minute: claim, evidence, why, and what the other side would say.'",
+      "lookFor": "A clear claim, two fitting facts, reasoning that links them, and a fair rival view with an answer to it.",
+      "ifNotYet": "Lay out four slips: claim, evidence, because, someone might say. Fill in one a day aloud, then on paper.",
+      "standards": ["D2.His.16.6-8"],
+      "milestone": "Organizes evidence into a clear argument about the past."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-h04-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Why did Rome fall?",
+        "instructions_parent": "Put the cards away first. In 5 and 7 there is no single right ranking. Look for a reason that compares one cause with another.",
+        "items": [
+          { "type": "problem", "text": "What happened in 476? Why do some historians say that Rome didn't fall then?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Give one cause from inside the empire and one from outside.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Explain how losing a province could lead to losing another.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "In the province game, how many armies can 7 provinces pay for, if each pays 2 coins and an army costs 3? Which rolls of the die lose a province?", "answer": "space", "space": 1.2 },
+          { "type": "problem", "text": "Which cause do you think mattered most? Give one reason why it outweighs another cause.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "\"Rome fell because Romans got lazy.\" Name one weakness of this argument.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "The made-up bakery Crumb & Co. closed after 40 years. A rival opened last year. The oven had been failing for five years. The owners had quarreled and stopped talking. The street was closed for a month. Rank the causes and defend your first choice.", "answer": "lines", "lines": 4 },
+          { "type": "problem", "text": "Draw a diagram that shows how at least three causes of Rome's fall worked on one another.", "answer": "space", "space": 2.2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "In 476 the last emperor in the west was sent away. People have argued about why ever since.", "show": [{ "text": "civil wars" }, { "text": "attacks" }, { "text": "lost taxes" }, { "text": "plague" }] },
+      {
+        "type": "sort",
+        "say": "Did this trouble come from inside the empire or from outside?",
+        "bins": [{ "text": "Inside" }, { "text": "Outside" }],
+        "items": [
+          { "text": "Generals fight each other to be emperor", "bin": 0 },
+          { "text": "Goths sack the city of Rome", "bin": 1 },
+          { "text": "Rich men dodge their taxes", "bin": 0 },
+          { "text": "Vandals take Carthage", "bin": 1 }
+        ],
+        "hints": ["Who is doing it, Romans or newcomers?", "Civil war and tax dodging are troubles among Romans themselves."]
+      },
+      {
+        "type": "order",
+        "say": "Put this chain in order. The first step is already bad news: a province is lost.",
+        "items": [{ "text": "Rome loses a province" }, { "text": "Less tax comes in" }, { "text": "Rome pays fewer soldiers" }, { "text": "The next province is easier to take" }],
+        "hints": ["Where does the money for soldiers come from?", "Lost land means lost tax, then fewer soldiers, then more lost land."]
+      },
+      {
+        "type": "choose",
+        "say": "Eight provinces each pay 2 coins. An army costs 3. How many whole armies can Rome pay for?",
+        "options": [
+          { "text": "5" },
+          { "text": "6" },
+          { "text": "8" }
+        ],
+        "answer": 0,
+        "hints": ["First find how many coins come in.", "16 coins. How many threes fit into 16?"]
+      },
+      {
+        "type": "choose",
+        "say": "The east had weak emperors and enemies too, but it lasted until 1453. Why does this matter for your argument?",
+        "options": [
+          { "text": "It proves that nothing happened in 476" },
+          { "text": "It shows that the west had no problems" },
+          { "text": "A good cause should explain why the west fell and the east didn't" }
+        ],
+        "answer": 2,
+        "hints": ["If two places share a problem, can that problem alone explain the difference?", "Look for what was different: money, land, walls."]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the strongest argument?",
+        "options": [
+          { "text": "Rome fell because it was old" },
+          { "text": "Lost provinces mattered most, because without their taxes Rome couldn't pay soldiers" },
+          { "text": "Rome fell because of the Huns, and that's that" }
+        ],
+        "answer": 1,
+        "hints": ["Look for a claim with a 'because' that really explains.", "Which one shows how the cause leads to the effect?"]
+      },
+      {
+        "type": "choose",
+        "say": "Someone says, 'Civil wars mattered more than you think.' What is the best answer?",
+        "options": [
+          { "text": "You're right that they cost soldiers. Even so, taxes paid for all soldiers" },
+          { "text": "No, they didn't" },
+          { "text": "I'm not listening" }
+        ],
+        "answer": 0,
+        "hints": ["Show that you've heard the other side.", "A good answer accepts the true part and then gives a reason."]
+      },
+      { "type": "done", "say": "You can argue like a historian: firmly and fairly!", "offscreen": "Rank three causes of something small that went wrong this week." }
+    ]
+  }
+}

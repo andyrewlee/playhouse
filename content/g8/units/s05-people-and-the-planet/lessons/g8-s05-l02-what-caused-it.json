@@ -1,0 +1,119 @@
+{
+  "id": "g8-s05-l02",
+  "order": 2,
+  "title": "What caused it?",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-ESS3-5"],
+  "objective": "Your child models Earth's heat balance with a leaky bottle under a faucet, then tests four suspects (the sun, volcanoes, natural cycles and burning fuel) against five pieces of evidence. They write a report that names the cause of recent warming and rules another one out.",
+  "objectiveChild": "I can use evidence to explain what has warmed the planet over the past century, and what hasn't.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A clear plastic bottle",
+    "Scissors or a craft knife, for an adult to use",
+    "Waterproof tape and a marker",
+    "A sink with a faucet",
+    "Slips of paper for five evidence cards",
+    "A calculator"
+  ],
+  "vocabulary": [
+    { "word": "greenhouse effect", "meaning": "The way some gases in the air slow down heat as it leaves Earth, which keeps the planet warm." },
+    { "word": "carbon dioxide", "meaning": "A gas made when we breathe out and when fuel burns. It holds in heat." },
+    { "word": "fossil fuel", "meaning": "Coal, oil or natural gas, made from living things that were buried millions of years ago." },
+    { "word": "infrared", "meaning": "Light that we can't see but can feel as heat. The warm ground gives it off." },
+    { "word": "correlation", "meaning": "Two things changing together. It doesn't prove that one causes the other." }
+  ],
+  "prerequisites": ["g8-s05-l01"],
+  "checks": [
+    {
+      "id": "g8-s05-l02-c1",
+      "prompt": "Say: 'I think the sun has caused all the warming. What questions would you ask me, and what evidence would you show me?'",
+      "lookFor": "Asks if the sun has grown brighter and if the high air has warmed. Uses the satellite record and the cooling of the high air to rule out the sun.",
+      "ifNotYet": "Lay out cards B and C only. Ask, 'If the sun did it, what should this card say?' Then add one more suspect each day.",
+      "standards": ["MS-ESS3-5"],
+      "milestone": "Asks questions that sort out the evidence for what has caused global warming."
+    },
+    {
+      "id": "g8-s05-l02-c2",
+      "prompt": "Say: 'Use the bottle to show me what extra carbon dioxide does, and what happens in the end if we stop adding more.'",
+      "lookFor": "Tape narrows the hole, the level rises and settles higher. If no more tape is added, the level stops at a new balance. It doesn't go back down until some tape is taken off.",
+      "ifNotYet": "Run the bottle again and have your child say 'in' and 'out' for each change before looking at the level.",
+      "standards": ["MS-ESS3-5"],
+      "milestone": "Asks questions that sort out the evidence for what has caused global warming."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-s05-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "What caused it?",
+        "instructions_parent": "Keep the evidence cards out of sight. A calculator is fine for 4. In 8, check that evidence could really answer each question.",
+        "items": [
+          { "type": "problem", "text": "What is the greenhouse effect? Would Earth be better off without it?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "In the leaky bottle, what do the stream, the hole, the tape and the water level stand for?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why did the water level stop rising at a new, higher mark, and not go on up forever?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Carbon dioxide in the air was 317 parts per million in 1960 and 414 in 2020. How much did it go up? About what percent is that?", "answer": "lines", "lines": 1, "work": 0.6 },
+          { "type": "problem", "text": "The lower air has warmed, and the air high up has cooled. Which suspect does this rule out, and why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A classmate says, \"It must be volcanoes. They pour out carbon dioxide.\" Answer with evidence.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Ice cream sales and sunburns go up in the same months. Does ice cream cause sunburn? What does that tell you about using card A (carbon dioxide going up over the years) by itself?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Write two questions that a careful person could ask about what caused the warming. For each, say what evidence would help to answer it.", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Four suspects. One warming planet. What does the evidence say?", "show": [{ "text": "the sun" }, { "text": "volcanoes" }, { "text": "natural cycles" }, { "text": "burning fuel" }] },
+      {
+        "type": "place",
+        "say": "In the leaky bottle, what does each part stand for?",
+        "items": [{ "text": "the stream" }, { "text": "the hole" }, { "text": "the tape" }],
+        "spots": [{ "text": "extra greenhouse gas" }, { "text": "sunlight coming in" }, { "text": "heat escaping to space" }],
+        "answer": [1, 2, 0],
+        "hints": ["What comes in, and what goes out?", "The tape slowed down the way out."]
+      },
+      {
+        "type": "choose",
+        "say": "If a brighter sun had caused the warming, what should we see?",
+        "options": [{ "text": "Warming high up in the air, too" }, { "text": "Cooling high up in the air" }, { "text": "No change anywhere" }],
+        "answer": 0,
+        "hints": ["Sunlight passes through the high air first.", "What we really see up there is cooling, so the sun doesn't fit."]
+      },
+      {
+        "type": "sort",
+        "say": "Does the clue fit burning fuel, or does it clear another suspect?",
+        "bins": [{ "text": "Points to burning fuel" }, { "text": "Clears another suspect" }],
+        "items": [
+          { "text": "the new carbon came from ancient plants", "bin": 0 },
+          { "text": "the sun hasn't grown brighter", "bin": 1 },
+          { "text": "people release 35 billion tons a year", "bin": 0 },
+          { "text": "volcanoes release less than 1 billion", "bin": 1 }
+        ],
+        "hints": ["Which clues are about people and their fuels?", "Which clues are about the sun or volcanoes?"]
+      },
+      {
+        "type": "choose",
+        "say": "What does a big volcanic eruption usually do to the world's temperature?",
+        "options": [{ "text": "Warms it for a hundred years" }, { "text": "Cools it for a year or two" }, { "text": "Nothing at all" }],
+        "answer": 1,
+        "hints": ["What does the dust and haze do to sunlight?", "Less sunlight gets through for a while."]
+      },
+      {
+        "type": "choose",
+        "say": "Two things go up together. What does it prove?",
+        "options": [{ "text": "The first caused the second" }, { "text": "The second caused the first" }, { "text": "Nothing yet. We need more evidence" }],
+        "answer": 2,
+        "hints": ["Think of ice cream and sunburn.", "Something else might cause both."]
+      },
+      {
+        "type": "order",
+        "say": "Put the discoveries in order.",
+        "items": [{ "text": "Foote warms a tube of the gas" }, { "text": "Tyndall shows how it catches heat" }, { "text": "Keeling starts to measure it in the air" }],
+        "hints": ["Whose work was read aloud in 1856?", "Keeling began in 1958."]
+      },
+      { "type": "done", "say": "Case closed, with evidence.", "offscreen": "Watch a clear night and a cloudy night. Which one gets colder?" }
+    ]
+  }
+}

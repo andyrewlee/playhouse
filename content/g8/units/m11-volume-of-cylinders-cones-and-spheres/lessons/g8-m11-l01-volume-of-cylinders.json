@@ -1,0 +1,143 @@
+{
+  "id": "g8-m11-l01",
+  "order": 1,
+  "title": "Volume of cylinders",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.G.C.9", "MP7"],
+  "objective": "Your child sees a cylinder as a stack of circle layers, just as a prism is a stack of layers the shape of its base, and uses V = B × h = πr²h to find the volume of any cylinder. They work from a radius or a diameter, give exact answers with π and approximate answers with 3.14, change cubic centimeters to milliliters and cubic meters to liters, and compare cylinders to see that a wide, short one can hold more than a tall, thin one.",
+  "objectiveChild": "I can find the volume of a cylinder by multiplying the area of its circle base by its height.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A stack of about 20 coins of the same kind",
+    "A tall, narrow glass or jar with straight sides",
+    "A short, wide jar or bowl with straight sides",
+    "A ruler marked in centimeters",
+    "A measuring jug marked in milliliters",
+    "Water",
+    "A tray or towel",
+    "Three dice",
+    "Paper and a pencil",
+    "A calculator"
+  ],
+  "vocabulary": [
+    {"word": "cylinder", "meaning": "A solid with two matching circle bases joined by one curved side, like a can."},
+    {"word": "volume", "meaning": "How much space a solid takes up or holds, measured in cubic units."},
+    {"word": "base area (B)", "meaning": "The area of one base. For a cylinder it is the area of a circle, π × r × r."},
+    {"word": "height of a cylinder", "meaning": "The straight distance between the two circle bases."},
+    {"word": "exact answer", "meaning": "An answer that keeps π as a symbol, such as 90π cubic centimeters."},
+    {"word": "milliliter", "meaning": "A unit for liquids. 1 cubic centimeter holds exactly 1 milliliter, and 1,000 milliliters make 1 liter."}
+  ],
+  "prerequisites": ["g7-m08-l07", "g7-m08-l02"],
+  "checks": [
+    {
+      "id": "g8-m11-l01-c1",
+      "prompt": "Say: 'A can has a diameter of 10 cm and a height of 12 cm. Find its volume as an exact answer with π and as an approximate answer. About how many milliliters does it hold?'",
+      "lookFor": "300π cubic cm, about 942 cubic cm, which is about 942 mL. Your child halves the diameter to get a radius of 5, finds the base area 25π first, and multiplies by 12.",
+      "ifNotYet": "Stack coins again and ask 'What shape is each layer? How much does one layer cover?' Then write r = ___, B = ___, h = ___ on three lines before multiplying. Do one cylinder a day for a week, then ask again.",
+      "standards": ["8.G.C.9", "MP7"],
+      "milestone": "Both checks right on one day, with the radius written first and cubic units."
+    },
+    {
+      "id": "g8-m11-l01-c2",
+      "prompt": "Say: 'A water tank is a cylinder with a radius of 2 m and a height of 3 m. How many cubic meters does it hold? How many liters is that?'",
+      "lookFor": "12π, about 37.68 cubic meters. Since 1 cubic meter is 1,000 liters, that is about 37,680 liters.",
+      "ifNotYet": "Draw a 1 m cube and talk about how it holds 10 × 10 × 10 = 1,000 cubes that are each 10 cm on a side, so 1,000 liters. Then find the tank's volume in cubic meters first and change units last. Do one tank a day for a week, then ask again.",
+      "standards": ["8.G.C.9"],
+      "milestone": "Both checks right on one day, with the radius written first and cubic units."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m11-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Volume of cylinders",
+        "instructions_parent": "Your child writes the radius first, finds the base area, then the volume. Give exact answers with π and approximate answers with 3.14.",
+        "items": [
+          {"type": "problem", "text": "A cylinder has a radius of 5 cm and a height of 4 cm. Find its volume.", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "A cylinder has a radius of 2 in and a height of 7 in. Find its volume.", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "A cylinder has a diameter of 10 cm and a height of 6 cm. Find its volume.", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "A cylinder's base has an area of 50 square cm and it is 6 cm tall. Find its volume.", "answer": "lines", "lines": 1, "work": 0.4},
+          {"type": "problem", "text": "The round hot tub at Fatima's grandparents' house has a diameter of 6 ft and holds water 1.5 ft deep. How many cubic feet of water is that?", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "Chen's soup can has a diameter of 8 cm and a height of 11 cm. About how many milliliters of soup does it hold?", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "A drainage pipe under Tevita's street has a radius of 0.5 m and is 20 m long. How much water fills it?", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "Keanu's uncle has two grain bins. Bin A has a radius of 3 m and a height of 8 m. Bin B has a radius of 4 m and a height of 4 m. Which holds more grain, and by how much?", "answer": "lines", "lines": 2, "work": 0.5},
+          {"type": "problem", "text": "Wanjiru's family fills a round backyard pool with a diameter of 6 m to a depth of 1.2 m. About how many liters of water is that?", "answer": "lines", "lines": 2, "work": 0.5},
+          {"type": "problem", "text": "A cylinder has a height of 5 units. Find its volume when the radius is 1, then when the radius is 2. How many times bigger is the second? Explain why.", "answer": "lines", "lines": 2, "work": 0.6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A cylinder is a stack of circle layers. Its volume is the area of the circle base times the height.", "show": [{"text": "V = B × h"}, {"text": "B = π × r × r"}, {"text": "V = πr²h"}]},
+      {
+        "type": "equation",
+        "say": "A cylinder's base has an area of 28 square centimeters, and the cylinder is 10 centimeters tall. What is its volume in cubic centimeters?",
+        "a": 28,
+        "b": 10,
+        "op": "×",
+        "options": [38, 280, 560],
+        "answer": 280,
+        "hints": [
+          "Each layer of the cylinder covers the base. How many layers are stacked?",
+          "Multiply the base area by the height."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A cylinder has a radius of 3 units and a height of 5 units. What is its exact volume?",
+        "options": [{"text": "45π cubic units"}, {"text": "15π cubic units"}, {"text": "30π cubic units"}],
+        "answer": 0,
+        "hints": [
+          "Find the area of the circle base first. Is it π times r, or π times r times r?",
+          "The base area is 9π. Multiply it by the height."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A cylinder has a diameter of 8 units and a height of 2 units. What is its exact volume?",
+        "options": [{"text": "128π cubic units"}, {"text": "32π cubic units"}, {"text": "16π cubic units"}],
+        "answer": 1,
+        "hints": [
+          "The formula uses the radius. What is half of the diameter?",
+          "With a radius of 4, the base area is 16π. Now multiply by the height."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A cylinder has a radius of 10 cm and a height of 2 cm. Using 3.14 for π, about how much does it hold?",
+        "options": [{"text": "about 125.6 cubic cm"}, {"text": "about 1,256 cubic cm"}, {"text": "about 628 cubic cm"}],
+        "answer": 2,
+        "hints": [
+          "Find the exact volume first: π times r times r times h. How many π is that?",
+          "The exact volume is 200π. Multiply 200 by 3.14."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Find each cylinder's exact volume. Does it hold more or less than 100π cubic units?",
+        "bins": [{"text": "more than 100π"}, {"text": "less than 100π"}],
+        "items": [
+          {"text": "radius 5, height 5", "bin": 0},
+          {"text": "radius 4, height 8", "bin": 0},
+          {"text": "radius 10, height 2", "bin": 0},
+          {"text": "radius 3, height 10", "bin": 1},
+          {"text": "radius 2, height 20", "bin": 1},
+          {"text": "radius 6, height 2", "bin": 1}
+        ],
+        "hints": [
+          "For each one, square the radius and multiply by the height. That number goes in front of π.",
+          "Radius 2 and height 20 gives 4 × 20 = 80, so 80π. Is that more or less than 100π?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found the volume of cylinders by stacking circle layers: V = πr²h, with exact answers and approximate ones.",
+        "offscreen": "Find a can or round container at home. Measure its diameter and height in centimeters, work out how many milliliters it holds, then check with a measuring jug of water."
+      }
+    ]
+  }
+}

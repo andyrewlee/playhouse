@@ -1,0 +1,159 @@
+{
+  "id": "g6-m09-l04",
+  "order": 4,
+  "title": "Solving multiplication equations",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.EE.B.7", "MP7"],
+  "objective": "Your child solves equations of the form px = q, such as 4n = 30, 0.4y = 2 or (3/4)x = 9, by dividing both sides by the same number (or multiplying both sides by the reciprocal of a fraction). They model each one with equal groups or a tape diagram, solve with whole numbers, decimals and fractions, and check every answer by substitution.",
+  "objectiveChild": "I can solve equations like px = q by dividing both sides by the same number, and check my answer.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A 1/4-cup measure",
+    "A 1/2-cup measure",
+    "A 2-cup liquid measuring cup",
+    "About 3 cups of dry rice or lentils",
+    "A bowl",
+    "A tray or baking sheet",
+    "A long paper strip",
+    "Index cards",
+    "A marker",
+    "Paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "coefficient", "meaning": "The number multiplied by the variable, such as 4 in 4n or 3/4 in (3/4)x."},
+    {"word": "inverse operations", "meaning": "Operations that undo each other. Dividing by 4 undoes multiplying by 4."},
+    {"word": "reciprocal", "meaning": "The number you multiply by to get 1. The reciprocal of 3/4 is 4/3."},
+    {"word": "quotient", "meaning": "The answer to a division, such as 7.5 in 30 ÷ 4 = 7.5."}
+  ],
+  "prerequisites": ["g6-m09-l03"],
+  "checks": [
+    {
+      "id": "g6-m09-l04-c1",
+      "prompt": "Say: 'Solve 0.6n = 4.2. Then check your answer.'",
+      "lookFor": "n = 7. Your child divides both sides by 0.6 (4.2 ÷ 0.6 = 42 ÷ 6 = 7) and checks that 0.6 × 7 = 4.2.",
+      "ifNotYet": "Ask 'How many groups of 0.6 make 4.2?' and count up by 0.6 together. Then show that 4.2 ÷ 0.6 is the same as 42 ÷ 6. Do one decimal equation a day for a week, then ask again.",
+      "standards": ["6.EE.B.7"],
+      "milestone": "All checks right on one day, each checked by substitution."
+    },
+    {
+      "id": "g6-m09-l04-c2",
+      "prompt": "Say: 'Solve (3/5)x = 12. Show me with a tape diagram.'",
+      "lookFor": "x = 20. Your child draws a bar in 5 equal parts, labels 3 parts as 12, finds each part is 4 and the whole is 20. Or 12 ÷ 3/5 = 12 × 5/3 = 20.",
+      "ifNotYet": "Fold a paper strip into fifths, shade 3 and write 12 across the shaded part. Ask 'If 3 parts are 12, what is 1 part?' Do one fraction equation a day for a week, then ask again.",
+      "standards": ["6.EE.B.7"],
+      "milestone": "All checks right on one day, each checked by substitution."
+    },
+    {
+      "id": "g6-m09-l04-c3",
+      "prompt": "Say: 'A 2.5-pound bag of rice costs $4.50. Write and solve an equation for the price of one pound.'",
+      "lookFor": "Let c be the cost of one pound in dollars. 2.5c = 4.50, so c = 4.50 ÷ 2.5 = 1.80. Each pound costs $1.80. Check: 2.5 × 1.80 = 4.50.",
+      "ifNotYet": "Try a whole-number version first: '2 pounds cost $4. What does one pound cost? What did you do?' Then use 2.5. Do one price story a day for a week, then ask again.",
+      "standards": ["6.EE.B.7"],
+      "milestone": "All checks right on one day, each checked by substitution."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m09-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Solving multiplication equations",
+        "instructions_parent": "Before solving, your child says whether the answer will be more or less than the number on the right. They solve in the work space, put the solution in the box and check it by substitution.",
+        "items": [
+          {"type": "problem", "text": "8x = 72", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "5n = 42", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "Solve 12 = 0.5k: how many half-liter bottles hold 12 liters of water for a camping trip?", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "Solve 1.5m = 9: Arjun's dog walk is 1.5 kilometers. How many walks make 9 kilometers?", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "(2/5)y = 8", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "(3/5)x = 12", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "Solve 6w = 3/4: six friends share 3/4 of a pan of lasagna equally. What part of the pan does each get?", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "(3/4)w = 5/8", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "A ribbon 10.5 meters long is cut into 7 equal pieces. Write and solve an equation for the length of each piece.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Zara says 4x = 2 has no answer because 2 is smaller than 4. Is Zara right? Explain.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To solve 3x = 18, split both sides into 3 equal parts: divide both sides by 3. Then x = 6, and 3 × 6 = 18 checks.", "show": [{"text": "3x = 18"}, {"text": "3x ÷ 3 = 18 ÷ 3"}, {"text": "x = 6"}]},
+      {
+        "type": "equation",
+        "say": "Solve 8x = 72. What number is x?",
+        "a": 8,
+        "b": 9,
+        "op": "×",
+        "unknown": "b",
+        "options": [8, 9, 64],
+        "answer": 9,
+        "hints": [
+          "What can you divide both sides by to leave x alone?",
+          "Divide both sides by 8. What is 72 divided by 8?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solve 4n = 30.",
+        "options": [{"text": "n = 26"}, {"text": "n = 7.5"}, {"text": "n = 120"}],
+        "answer": 1,
+        "hints": [
+          "Divide both sides by 4. Is 30 divided by 4 more or less than 8?",
+          "4 times 7 is 28, with 2 left over. What is 2 divided by 4 as a decimal?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solve 0.4y = 2.",
+        "options": [{"text": "y = 0.8"}, {"text": "y = 50"}, {"text": "y = 5"}],
+        "answer": 2,
+        "hints": [
+          "How many groups of 0.4 make 2? Count up by 0.4.",
+          "2 divided by 0.4 is the same as 20 divided by 4. What is that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solve (3/4)x = 9.",
+        "options": [{"text": "x = 6 3/4"}, {"text": "x = 12"}, {"text": "x = 3"}],
+        "answer": 1,
+        "hints": [
+          "Draw a bar in 4 equal parts. 3 of the parts make 9. How much is 1 part?",
+          "Each part is 3. How much are all 4 parts?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Grapes cost $2.40 a pound. Lee paid $6. Which equation and answer fit, if p is the number of pounds?",
+        "options": [{"text": "2.4p = 6, so p = 2.5 pounds"}, {"text": "p + 2.4 = 6, so p = 3.6 pounds"}, {"text": "6p = 2.4, so p = 0.4 pound"}],
+        "answer": 0,
+        "hints": [
+          "The price of one pound times the number of pounds gives the total. Which equation says that?",
+          "Check each answer: does 2.4 times the number of pounds make 6?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "What step solves each equation: subtract from both sides, or divide both sides?",
+        "bins": [{"text": "Subtract from both sides"}, {"text": "Divide both sides"}],
+        "items": [
+          {"text": "x + 2.5 = 7", "bin": 0},
+          {"text": "2.5x = 7", "bin": 1},
+          {"text": "n + 3/4 = 6", "bin": 0},
+          {"text": "(3/4)n = 6", "bin": 1}
+        ],
+        "hints": [
+          "Is a number added to the variable, or multiplied by it?",
+          "A number right next to a letter, like 2.5x, means multiply. What undoes multiplying?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You solved equations by dividing both sides by the same number, with whole numbers, decimals and fractions.",
+        "offscreen": "Have a grown-up secretly put the same number of paper clips in each of three envelopes and set out 21 loose clips that match them. Write 3x = 21, solve it, then open one envelope to check."
+      }
+    ]
+  }
+}

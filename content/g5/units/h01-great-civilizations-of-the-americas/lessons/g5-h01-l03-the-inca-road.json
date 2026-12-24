@@ -1,0 +1,292 @@
+{
+  "id": "g5-h01-l03",
+  "order": 3,
+  "title": "The Inca road",
+  "strand": "history",
+  "domain": "History",
+  "standards": [
+    "D2.Geo.7.3-5",
+    "D2.His.13.3-5"
+  ],
+  "objective": "Your child reads and ties numbers in knots, compares spoken, knotted and written messages, and learns how runners, stairs and grass bridges tied the Inca Empire together. They judge how useful a source is by asking who made it, when, for whom and why.",
+  "objectiveChild": "I can explain how news crossed the Inca Empire, and say what a source is good for.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "String or yarn",
+    "3 index cards",
+    "Paper and a pencil",
+    "A map of South America",
+    "The timeline from lesson 1",
+    "A die and a coin for each player",
+    "9 strips of paper towel",
+    "A bag and a few cans"
+  ],
+  "vocabulary": [
+    {
+      "word": "khipu",
+      "meaning": "Cords with knots that the Inca used to keep records."
+    },
+    {
+      "word": "chaski",
+      "meaning": "A runner who carried messages in a relay on the Inca road."
+    },
+    {
+      "word": "relay",
+      "meaning": "A way of moving something by passing it from one person to the next."
+    },
+    {
+      "word": "empire",
+      "meaning": "Many lands and peoples ruled by one power."
+    },
+    {
+      "word": "biased",
+      "meaning": "Leaning toward one side, so that part of the story may be left out."
+    }
+  ],
+  "prerequisites": [
+    "g5-h01-l02"
+  ],
+  "checks": [
+    {
+      "id": "g5-h01-l03-c1",
+      "prompt": "Say: 'Why did the Inca use runners, stairs and rope bridges instead of carts? What did people have to organize to make it work?'",
+      "lookFor": "Steep mountains made stairs, feet and llamas a better fit than wheels. People had to post runners along the road, supply them, and keep the road and bridges repaired.",
+      "ifNotYet": "Send a toy car and two fingers up some stairs, then play Next Runner! Ask each time, 'Who had to be there? Who sent them?'",
+      "standards": [
+        "D2.Geo.7.3-5"
+      ],
+      "milestone": "Explains how land and culture shape the way goods and news move."
+    },
+    {
+      "id": "g5-h01-l03-c2",
+      "prompt": "Show any old photo or letter, or a page about one. Say: 'Who made this, when, and for whom? What is it useful for finding out? What isn't it good for?'",
+      "lookFor": "Uses who, when and for whom to give one thing the source can tell and one thing it can't, with a reason.",
+      "ifNotYet": "Go back to the three source cards. Ask one question a day and give stars again, always with 'because'.",
+      "standards": [
+        "D2.His.13.3-5"
+      ],
+      "milestone": "Uses facts about a source to judge what it is useful for."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g5-h01-l03.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The Inca road",
+        "instructions_parent": "Clear away the cords and cards. For 2, check the order of the places and that there are clear gaps. In 6 and 7, the reason matters more than the choice.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "What was a chaski's job?",
+            "answer": "lines",
+            "lines": 1
+          },
+          {
+            "type": "problem",
+            "text": "Draw a string that shows 143 in knots. Label the ones, tens and hundreds.",
+            "answer": "space",
+            "space": 1.7
+          },
+          {
+            "type": "problem",
+            "text": "Why didn't the Inca need wheels on their road? Give a reason to do with the land.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "How did working together help move news across the empire?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Who was Pedro Cieza de León, and when did he see the road?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "You want to know how wide the road was. Is Cieza's book or an old khipu more useful? Why?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "You want to know whether farmers minded having to build the road. Why should you be careful with Cieza's book? What other source would you look for?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "A new country has a hundred islands and no bridges. How might messages and food move? What would the people have to organize?",
+            "answer": "lines",
+            "lines": 3
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "The Inca sent news across mountains, with feet, cords and grass bridges. What do you remember?",
+        "show": [
+          {
+            "text": "road"
+          },
+          {
+            "text": "runner"
+          },
+          {
+            "text": "knots"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A cord has 2 knots at the top, a wide empty gap, and then 6 knots at the bottom. What number is it?",
+        "options": [
+          {
+            "text": "26"
+          },
+          {
+            "text": "206"
+          },
+          {
+            "text": "260"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Which bunch is the ones, the top or the bottom?",
+          "The wide gap means there is nothing in the tens place."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why were stairs a good idea on the Inca road?",
+        "options": [
+          {
+            "text": "Horses like stairs"
+          },
+          {
+            "text": "Stairs make carts go faster"
+          },
+          {
+            "text": "People and llamas could climb steep slopes"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Who was using the road before the Spanish came?",
+          "What would happen to a cart on a mountainside?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "One person can run only so far. How did news travel much farther in a day?",
+        "options": [
+          {
+            "text": "Fresh runners waited along the road"
+          },
+          {
+            "text": "Runners took llamas and rode them"
+          },
+          {
+            "text": "Everybody shouted across the valleys"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Think of a relay race. What do you pass on?",
+          "Why were there small houses along the road?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "A Spanish soldier saw the road in the 1540s. Is his book strong or weak on this?",
+        "bins": [
+          {
+            "text": "Strong"
+          },
+          {
+            "text": "Weak"
+          }
+        ],
+        "items": [
+          {
+            "text": "how wide the road was",
+            "bin": 0
+          },
+          {
+            "text": "how the builders felt",
+            "bin": 1
+          },
+          {
+            "text": "what the runners' houses looked like",
+            "bin": 0
+          },
+          {
+            "text": "what a farmer said at home",
+            "bin": 1
+          }
+        ],
+        "hints": [
+          "Could he see it with his own eyes?",
+          "He could see buildings. Could he see feelings, or hear people at home?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You want to know how many blankets were in a storehouse in 1520. Which source would help most?",
+        "options": [
+          {
+            "text": "a grass bridge"
+          },
+          {
+            "text": "a song about a king"
+          },
+          {
+            "text": "a khipu made there, and someone who can read it"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Which one was made to keep counts?",
+          "Knots hold numbers."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A source is biased. What should a historian do with it?",
+        "options": [
+          {
+            "text": "Throw it away"
+          },
+          {
+            "text": "Ask what it is still good for"
+          },
+          {
+            "text": "Believe all of it"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Can someone with strong opinions still describe a road?",
+          "Every source has a maker. What can this one tell you well?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You can read knots and judge a source!",
+        "offscreen": "Tie a number for someone at home and see if they can work it out."
+      }
+    ]
+  }
+}

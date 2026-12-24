@@ -1,0 +1,261 @@
+{
+  "id": "k3-m08-l02",
+  "order": 2,
+  "title": "Counting by tens to 100",
+  "strand": "math",
+  "domain": "Math",
+  "week": 25,
+  "standards": ["K.CC.A.1", "PK.CS"],
+  "objective": "Your child counts by tens from 10 to 100 in order, and they connect each word to groups of ten (three groups of ten is thirty).",
+  "objectiveChild": "I can count by tens to 100: 10, 20, 30, all the way to 100.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "About 100 pieces of dry pasta or cereal",
+    "A big bowl",
+    "10 paper cups",
+    "Hundred chart",
+    "Paper and a crayon",
+    "Ten sticks (strips of ten squares), about 20",
+    "A die",
+    "Two index cards"
+  ],
+  "manipulatives": ["k3-pr-ten-sticks", "k3-pr-ten-frame", "k3-pr-hundred-chart"],
+  "vocabulary": [
+    {"word": "ten", "meaning": "A group of this many: all your fingers."},
+    {"word": "count by tens", "meaning": "Skip ahead one whole group of ten each time: 10, 20, 30."},
+    {"word": "hundred", "meaning": "Ten groups of ten. A really big number: 100."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m08-l02-c1",
+      "prompt": "'Count by tens to 100.'",
+      "lookFor": "10, 20, 30, 40, 50, 60, 70, 80, 90, 100",
+      "ifNotYet": "Count by tens every day as part of a routine (10 claps, then 10 more). Most children need a week or two before 'fifty, sixty' comes automatically.",
+      "standards": ["K.CC.A.1"],
+      "milestone": "Counts by tens to 100 with no more than one self-corrected slip, and answers 40 for the sticks."
+    },
+    {
+      "id": "k3-m08-l02-c2",
+      "prompt": "Lay down 3 ten sticks. 'How many squares?'",
+      "lookFor": "30 (counted by tens)",
+      "ifNotYet": "Count by tens every day as part of a routine (10 claps, then 10 more). Most children need a week or two before 'fifty, sixty' comes automatically.",
+      "standards": ["K.CC.A.1"],
+      "milestone": "Counts by tens to 100 with no more than one self-corrected slip, and answers 40 for the sticks."
+    },
+    {
+      "id": "k3-m08-l02-c3",
+      "prompt": "'What comes after 60 when we count by tens?'",
+      "lookFor": "70",
+      "ifNotYet": "Count by tens every day as part of a routine (10 claps, then 10 more). Most children need a week or two before 'fifty, sixty' comes automatically.",
+      "standards": ["K.CC.A.1"],
+      "milestone": "Counts by tens to 100 with no more than one self-corrected slip, and answers 40 for the sticks."
+    },
+    {
+      "id": "k3-m08-l02-c4",
+      "prompt": "'What do ten tens make?'",
+      "lookFor": "100",
+      "ifNotYet": "Count by tens every day as part of a routine (10 claps, then 10 more). Most children need a week or two before 'fifty, sixty' comes automatically.",
+      "standards": ["K.CC.A.1"],
+      "milestone": "Counts by tens to 100 with no more than one self-corrected slip, and answers 40 for the sticks."
+    },
+    {
+      "id": "k3-m08-l02-c5",
+      "prompt": "Clap and say 'ten, twenty, thirty' for three claps. Ask: 'If I repeat that clap 5 times, what number do I stop on?'",
+      "lookFor": "Your child counts by tens to 50, one ten for each clap.",
+      "ifNotYet": "Count by tens every day as part of a routine (10 claps, then 10 more). Most children need a week or two before 'fifty, sixty' comes automatically.",
+      "standards": ["PK.CS", "K.CC.A.1"],
+      "milestone": "Counts by tens to 100 with no more than one self-corrected slip, and answers 40 for the sticks."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m08-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Counting by Tens",
+        "instructions_parent": "Read each line to your child. On the first three, they count by tens out loud from the first number and write the missing ten. For the frames, they color every box in each frame and count the frames by tens.",
+        "items": [
+          {
+            "type": "missing-number",
+            "sequence": [10, 20, null, 40],
+            "prompt": "Count by tens. Write the missing number."
+          },
+          {
+            "type": "missing-number",
+            "sequence": [50, null, 70, 80],
+            "prompt": "Count by tens. Write the missing number."
+          },
+          {
+            "type": "missing-number",
+            "sequence": [70, 80, 90, null],
+            "prompt": "Count by tens. Write the missing number."
+          },
+          {
+            "type": "fill-frame",
+            "number": 20,
+            "frame": "double-ten",
+            "prompt": "Color every box. Count by tens: 10, 20. How many? __"
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw 3 cups. Write 10 on each cup. Count by tens. How many in all? __",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-ten-sticks", "k3-pr-ten-frame", "k3-pr-hundred-chart"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "number-line",
+        "say": "We are counting by tens. Which number is missing?",
+        "from": 10,
+        "to": 40,
+        "missing": [30],
+        "step": 10,
+        "options": [29, 30, 31],
+        "hints": [
+          "Each number is ten more than the one before. Read them out loud. What goes in the gap?",
+          "What is ten more than 20? Picture one more bundle of ten."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "We are counting by tens. Which number is missing?",
+        "from": 30,
+        "to": 60,
+        "missing": [60],
+        "step": 10,
+        "options": [60, 61, 70],
+        "hints": [
+          "Each number is ten more than the one before. Read them out loud. What goes in the gap?",
+          "What is ten more than 50? Picture one more bundle of ten."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "We are counting by tens. Which number is missing?",
+        "from": 60,
+        "to": 90,
+        "missing": [70],
+        "step": 10,
+        "options": [69, 70, 71],
+        "hints": [
+          "Each number is ten more than the one before. Read them out loud. What goes in the gap?",
+          "What is ten more than 60? Picture one more bundle of ten."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "We are counting by tens. Which number is missing?",
+        "from": 70,
+        "to": 100,
+        "missing": [100],
+        "step": 10,
+        "options": [100, 101, 110],
+        "hints": [
+          "Each number is ten more than the one before. Read them out loud. What goes in the gap?",
+          "What is ten more than 90? Picture one more bundle of ten."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "We are counting by tens. Which number is missing?",
+        "from": 10,
+        "to": 40,
+        "missing": [10],
+        "step": 10,
+        "options": [0, 10, 11],
+        "hints": [
+          "Each number is ten more than the one before. Read them out loud. What comes first?",
+          "What is ten less than 20? Take away one bundle of ten."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the tens in order, smallest first.",
+        "items": [{"numeral": 10}, {"numeral": 20}, {"numeral": 30}],
+        "hints": [
+          "Find the smallest number first. Which one do you say first when you count by tens?",
+          "Count by tens out loud: ten, twenty, thirty... Which card comes next?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the tens in order, smallest first.",
+        "items": [{"numeral": 40}, {"numeral": 50}, {"numeral": 60}, {"numeral": 70}],
+        "hints": [
+          "Find the smallest number first. Which one do you say first when you count by tens?",
+          "Count by tens out loud: ten, twenty, thirty... Which card comes next?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the tens in order, smallest first.",
+        "items": [{"numeral": 80}, {"numeral": 90}, {"numeral": 100}],
+        "hints": [
+          "Find the smallest number first. Which one do you say first when you count by tens?",
+          "Count by tens out loud: ten, twenty, thirty... Which card comes next?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Count the groups of ten. Two kids hold up all their fingers. How many fingers?",
+        "options": [{"numeral": 2}, {"numeral": 20}, {"numeral": 12}],
+        "answer": 1,
+        "hints": [
+          "Each group has ten. Count by tens, one ten for each group. What number do you say last?",
+          "Put up one finger for each group as you say the tens. What ten-word did you stop on?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "There are 5 boxes with 10 crayons in each. How many crayons?",
+        "options": [{"numeral": 50}, {"numeral": 15}, {"numeral": 5}],
+        "answer": 0,
+        "hints": [
+          "Each group has ten. Count by tens, one ten for each group. What number do you say last?",
+          "Put up one finger for each group as you say the tens. What ten-word did you stop on?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What do ten groups of ten make?",
+        "options": [{"numeral": 20}, {"numeral": 1000}, {"numeral": 100}],
+        "answer": 2,
+        "hints": [
+          "Each group has ten. Count by tens, one ten for each group. What number do you say last?",
+          "Put up one finger for each group as you say the tens. What ten-word did you stop on?"
+        ]
+      },
+      {
+        "type": "program",
+        "say": "Program the bunny. Use a repeat block to save arrows. The carrot is 4 squares to the right. Can you get there with fewer arrow cards by repeating?",
+        "grid": {"size": 5, "start": {"row": 2, "col": 0}, "goal": {"row": 2, "col": 4}},
+        "loops": true,
+        "hints": [
+          "Count the squares from the bunny to the carrot. How many right arrows would you need?",
+          "A repeat block does the same arrow 2 or 3 times. How could two blocks make 4 hops?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "The robot counted by tens. One number is wrong. Tap it. The robot counted by tens: 10, 20, 30, 50. Which number is wrong?",
+        "steps": [{"numeral": 10}, {"numeral": 20}, {"numeral": 30}, {"numeral": 50}],
+        "wrong": 3,
+        "fix": {"numeral": 40},
+        "hints": [
+          "Count by tens out loud with me: ten, twenty, thirty... What comes next?",
+          "The robot said 30, then 50. Which ten did it skip?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Hundred Cups: Fill 10 cups with 10 things each. Count the cups by tens to 100. Then pour them all into one big bowl and marvel at 100. Save the cups for the hundred chart lesson."
+      }
+    ]
+  }
+}

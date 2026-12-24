@@ -1,0 +1,135 @@
+{
+  "id": "g5-f01-l01",
+  "order": 1,
+  "title": "Suffixes that change a word's sound",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.5.3.a"],
+  "objective": "Your child learns to read the endings that don't sound the way they look: tion, sion and cian (said /shun/ or /zhun/), ture and sure (/cher/, /zher/ or /sher/), ous, cious and tious (/us/ and /shus/), and cial and tial (/shul/). Your child also learns that adding a suffix can change the sound of the base word itself, as in music and musician, decide and decision, and nature and natural. With these patterns, your child reads unfamiliar long words accurately, both in a list and in a sentence.",
+  "objectiveChild": "I can read endings like tion, sion, ture, cious and cial, and notice when a suffix changes how the base word sounds.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A cereal box, cracker box or soup can with a Nutrition Facts label",
+    "Two or three more packages or bottles with long words on the label",
+    "Index cards for ending cards and word cards, about 40",
+    "Two colors of highlighter or crayon",
+    "Sticky notes",
+    "Dried beans or coins for bingo markers",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "suffix", "meaning": "A word part added to the end of a word, like tion in invention or ous in famous. A suffix can change what a word means and how it sounds."},
+    {"word": "base word", "meaning": "The word you start with before adding parts, like music in musician or decide in decision."},
+    {"word": "related words", "meaning": "Words from the same family that share a base and a meaning but may sound different, like nature and natural."}
+  ],
+  "prerequisites": ["g4-f01-l03"],
+  "checks": [
+    {
+      "id": "g5-f01-l01-c1",
+      "prompt": "Write in a column: invention, decision, magician, furniture, treasure, spacious, official. 'Read each word. Then underline the ending and tell me how it sounds.'",
+      "lookFor": "All seven read correctly, with the endings said /shun/ (invention, magician), /zhun/ (decision), /cher/ (furniture), /zher/ (treasure), /shus/ (spacious) and /shul/ (official). Your child reads the ending as one chunk, not letter by letter.",
+      "ifNotYet": "Make one ending card a day (tion, sion, ture, cious, cial) and read five words with it, highlighting the ending first. Practice for about a week, then try a new list.",
+      "standards": ["RF.5.3.a"],
+      "milestone": "Secure: all seven read correctly, with at least six endings named, without a hint."
+    },
+    {
+      "id": "g5-f01-l01-c2",
+      "prompt": "Write in pairs: electric and electrician, decide and decision, nature and natural, sign and signal. 'Read each pair. What changes in the sound when the suffix is added?'",
+      "lookFor": "All eight read correctly. Your child notices the changes: the c moves from /k/ to /sh/ in electrician, the d becomes /zh/ and the long i becomes short in decision, the long a becomes short in natural, and the silent g is heard in signal.",
+      "ifNotYet": "Read one family a day aloud together (music, musical, musician) and talk about which sounds change and which letters stay the same. Do this for about a week.",
+      "standards": ["RF.5.3.a"],
+      "milestone": "Secure: all eight read correctly and at least three of the four sound changes named."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-f01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Suffixes that change a word's sound",
+        "instructions_parent": "Your child reads each word or sign aloud, underlines each ending on the page and tells you how it sounds, such as /shun/ in motion. Tick Done when every long word is read right and its ending is named.",
+        "items": [
+          {"type": "oral", "text": "motion", "big": true},
+          {"type": "oral", "text": "vision", "big": true},
+          {"type": "oral", "text": "capture", "big": true},
+          {"type": "oral", "text": "nervous", "big": true},
+          {"type": "oral", "text": "Kofi's grandma reads the bakery sign: \"Special today: delicious pear tarts.\""},
+          {"type": "oral", "text": "tension", "big": true},
+          {"type": "oral", "text": "A note on Aiyana's fridge says: \"The electrician comes Tuesday.\""},
+          {"type": "oral", "text": "measure", "big": true},
+          {"type": "oral", "text": "Hiroshi spots a sign at the pool: \"Caution: wet floor.\""},
+          {"type": "oral", "text": "Zainab hears the weather report: \"The temperature will drop below freezing tonight.\""}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Some endings don't sound the way they look. T, i, o, n says shun, as in action. T, u, r, e says cher, as in picture.", "show": [{"text": "tion"}, {"text": "sion"}, {"text": "ture"}, {"text": "cious"}, {"text": "cial"}]},
+      {
+        "type": "choose",
+        "say": "How does the ending ture sound in adventure and picture?",
+        "options": [{"text": "/cher/ as in teacher"}, {"text": "/tur/ as in turn"}, {"text": "/toor/ as in tour"}],
+        "answer": 0,
+        "hints": ["Say picture the way you would in a sentence. Listen to the last part.", "The t and the u slide together. Is the sound closer to a ch or to a t?"]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the words by the sound of the ending sion.",
+        "bins": [{"text": "/zhun/ as in vision"}, {"text": "/shun/ as in mission"}],
+        "items": [
+          {"text": "decision", "bin": 0},
+          {"text": "explosion", "bin": 0},
+          {"text": "confusion", "bin": 0},
+          {"text": "tension", "bin": 1},
+          {"text": "mansion", "bin": 1},
+          {"text": "discussion", "bin": 1}
+        ],
+        "hints": ["Look at the letter just before sion. Is it a vowel or a consonant?", "After a vowel, sion usually says /zhun/. After n, l or a double s, it says /shun/."]
+      },
+      {
+        "type": "choose",
+        "say": "Music ends with a /k/ sound. Now read musician. What sound does the c make in musician?",
+        "options": [{"text": "/k/ as in kite"}, {"text": "/s/ as in sun"}, {"text": "/sh/ as in shop"}],
+        "answer": 2,
+        "hints": ["Look at the letters right after the c: i, a, n.", "The ending cian, as in magician, says /shun/. The c becomes part of that ending."]
+      },
+      {
+        "type": "order",
+        "say": "Build the word delicious. Put its syllables in order.",
+        "items": [{"text": "de"}, {"text": "li"}, {"text": "cious"}],
+        "hints": ["Say delicious slowly and clap each part.", "The ending that says /shus/ goes last. Which part starts the word?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word has an ending that says /shul/, as in special?",
+        "options": [{"text": "partly"}, {"text": "partial"}, {"text": "particle"}],
+        "answer": 1,
+        "hints": ["Look at the last four letters of each word.", "T and i before a vowel at the end of a word often say /sh/. Which word ends in t, i, a, l?"]
+      },
+      {
+        "type": "choose",
+        "say": "Read nature, then natural. What happens to the first a when the suffix is added?",
+        "options": [{"text": "It changes from a long a to a short a."}, {"text": "It stays a long a."}, {"text": "It becomes silent."}],
+        "answer": 0,
+        "hints": ["Say nature. Now say natural the way you would in a sentence. Listen to the first vowel.", "In nature, the a says its name. Does it say its name in natural, or does it sound like the a in cat?"]
+      },
+      {
+        "type": "build-word",
+        "say": "Spell decision. Start from decide, and remember the ending that says /zhun/.",
+        "word": "decision",
+        "letters": ["d", "e", "c", "i", "s", "i", "o", "n", "t"],
+        "hints": ["Decide drops its last two letters, d and e, before the ending.", "After a vowel, the /zhun/ ending is spelled s, i, o, n."]
+      },
+      {
+        "type": "choose",
+        "say": "Read: The magician made the treasure disappear in a puff of smoke. Which two words have the endings that say /shun/ and /zher/?",
+        "options": [{"text": "puff and smoke"}, {"text": "magician and treasure"}, {"text": "disappear and made"}],
+        "answer": 1,
+        "hints": ["Look for the long words in the sentence.", "Find the word that ends in c, i, a, n and the word that ends in s, u, r, e."]
+      },
+      {"type": "done", "say": "You can read endings that don't sound the way they look! Now let's play away from the screen.", "offscreen": "Ending hunt: find five words in a book that end in tion, sion, ture, cious or cial. Read each one and say how its ending sounds."}
+    ]
+  }
+}

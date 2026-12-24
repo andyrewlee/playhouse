@@ -1,0 +1,106 @@
+{
+  "id": "g8-m09",
+  "number": 9,
+  "title": "Similarity and angles",
+  "theme": "Define similar figures with dilations and rigid motions, describe a sequence of transformations that turns one figure into a similar one on the coordinate plane, use a translation to find the angles where a transversal cuts parallel lines, explain why the angles of every triangle add to 180 degrees and what an exterior angle equals, and use the angle-angle test to prove triangles similar and measure heights with shadows.",
+  "lessons": ["g8-m09-l01", "g8-m09-l02", "g8-m09-l03", "g8-m09-l04", "g8-m09-l05"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g8-m09-check-01",
+      "prompt": "Say: 'A triangle has vertices (2, 1), (4, 1) and (2, 4). Dilate it about the origin with a scale factor of 3. Give the new vertices. Which measurements change, and which stay the same?'",
+      "lookFor": "(6, 3), (12, 3) and (6, 12). Every side is 3 times as long (2 becomes 6 and 3 becomes 9), and every angle stays the same, including the right angle at (2, 1), which becomes the right angle at (6, 3).",
+      "ifNotYet": "Revisit g8-m09-l01. Dilate one point at a time with (x, y) to (3x, 3y) and draw the ray from the origin through each point and its image. Dilate one small triangle a day for a week, measuring one side and one angle before and after, then ask again.",
+      "standards": ["8.G.A.4", "MP6"],
+      "lessons": ["g8-m09-l01"]
+    },
+    {
+      "id": "g8-m09-check-02",
+      "prompt": "Draw two parallel lines cut by a transversal and label one angle 124°. Say: 'Find all eight angles. Name the relationship that gives you its corresponding angle and the one that gives you an alternate interior angle.'",
+      "lookFor": "Four angles are 124° and four are 56°. The corresponding angle at the other crossing is 124°, because a slide along the transversal carries one crossing onto the other. Alternate interior angles are equal, and same-side interior angles add to 180°.",
+      "ifNotYet": "Revisit g8-m09-l03. Color the four larger angles one color and the four smaller ones another, then trace one crossing and slide it down the transversal. Fill in one transversal a day for a week, naming each relationship, then ask again.",
+      "standards": ["8.G.A.5"],
+      "lessons": ["g8-m09-l03"]
+    },
+    {
+      "id": "g8-m09-check-03",
+      "prompt": "Say: 'A triangle has angles of 38° and 77°. Find the third angle. Then find the exterior angle at that third corner two ways.'",
+      "lookFor": "The third angle is 180 − 38 − 77 = 65°. The exterior angle is 180 − 65 = 115°, and also 38 + 77 = 115°, the sum of the two remote interior angles.",
+      "ifNotYet": "Revisit g8-m09-l04. Tear the corners off a paper triangle to see the 180° straight line again, and shade each exterior angle with its two remote interior angles. Do one triangle a day for a week, finding the exterior angle both ways, then ask again.",
+      "standards": ["8.G.A.5", "MP3"],
+      "lessons": ["g8-m09-l04"]
+    },
+    {
+      "id": "g8-m09-check-04",
+      "prompt": "Say: 'Triangle ABC has A(1, 1), B(3, 1) and C(1, 4). Triangle A'B'C' has A'(2, −2), B'(6, −2) and C'(2, −8). Describe a sequence of transformations that turns ABC into A'B'C', and check every vertex.'",
+      "lookFor": "A dilation about the origin with a scale factor of 2, giving (2, 2), (6, 2) and (2, 8), then a reflection across the x-axis, giving (2, −2), (6, −2) and (2, −8). Doing the reflection first and then the dilation also works. Every vertex is checked.",
+      "ifNotYet": "Revisit g8-m09-l02. Use a table with a row for each vertex and a column for each step. Find the scale factor from AB and A'B' first, then look at the signs to choose the reflection. Do one pair of figures a day for a week, then ask again.",
+      "standards": ["8.G.A.4", "MP7"],
+      "lessons": ["g8-m09-l02"]
+    },
+    {
+      "id": "g8-m09-check-05",
+      "prompt": "Say: 'A person 1.8 meters tall casts a shadow 2.7 meters long. At the same moment, a tree casts a shadow 12 meters long. How tall is the tree? Convince me the triangles are similar.'",
+      "lookFor": "8 meters, from 1.8/2.7 = h/12 (1.8/2.7 is 2/3, and 2/3 of 12 is 8). The triangles are similar by the angle-angle test: each has a right angle at the ground, and the sun's rays meet the ground at the same angle at the same moment.",
+      "ifNotYet": "Revisit g8-m09-l05. Sketch the two triangles side by side, mark the right angles and the sun angles, and write height over shadow for each before putting in numbers. Do one shadow problem a day for a week, then ask again.",
+      "standards": ["8.G.A.5", "MP4"],
+      "lessons": ["g8-m09-l05"]
+    },
+    {
+      "id": "g8-m09-check-06",
+      "prompt": "Say: 'Is an 8 by 12 rectangle similar to a 10 by 14 rectangle? Is it similar to a 10 by 15 rectangle? Explain each answer.'",
+      "lookFor": "Not to 10 by 14: 10 ÷ 8 = 1.25 but 14 ÷ 12 is about 1.17, so no single scale factor works. Yes to 10 by 15: 10 ÷ 8 = 1.25 and 15 ÷ 12 = 1.25, and all the angles are right angles, so a dilation with a scale factor of 1.25 turns one into the other.",
+      "ifNotYet": "Revisit g8-m09-l01. Divide every pair of matching sides and write the scale factors side by side; similar needs them all equal. Compare two rectangles a day for a week, then ask again.",
+      "standards": ["8.G.A.4"],
+      "lessons": ["g8-m09-l01"]
+    },
+    {
+      "id": "g8-m09-check-07",
+      "prompt": "Say: 'Two parallel lines are cut by a transversal. Two same-side interior angles measure (3x + 15)° and (2x − 5)°. Find x and both angles.'",
+      "lookFor": "Same-side interior angles add to 180°: 3x + 15 + 2x − 5 = 180, so 5x + 10 = 180, 5x = 170 and x = 34. The angles are 117° and 63°, which add to 180°.",
+      "ifNotYet": "Revisit g8-m09-l03. Say the relationship in words before writing the equation ('same side, inside, so they add to 180'), and substitute x back in at the end. Solve one angle equation a day for a week, then ask again.",
+      "standards": ["8.G.A.5"],
+      "lessons": ["g8-m09-l03"]
+    },
+    {
+      "id": "g8-m09-check-08",
+      "prompt": "Say: 'The angles of a triangle are x°, (x + 20)° and (2x)°. Find all three angles. Then find the exterior angle at the corner with the largest angle.'",
+      "lookFor": "x + x + 20 + 2x = 180, so 4x + 20 = 180, 4x = 160 and x = 40. The angles are 40°, 60° and 80°. The exterior angle at the 80° corner is 100°, which equals 40 + 60.",
+      "ifNotYet": "Revisit g8-m09-l04. Write 'all three add to 180' above the equation, and collect the x's and the plain numbers in two colors. Solve one triangle equation a day for a week, then ask again.",
+      "standards": ["8.G.A.5", "MP3"],
+      "lessons": ["g8-m09-l04"]
+    },
+    {
+      "id": "g8-m09-check-09",
+      "prompt": "Say: 'Start with the point (2, 3). Dilate it about the origin by 2, then translate it 5 to the left. Now start over and translate 5 to the left first, then dilate by 2. Where does each sequence end? Does the order matter?'",
+      "lookFor": "Dilating first gives (4, 6) and then (−1, 6). Translating first gives (−3, 3) and then (−6, 6). The results are different, so the order matters: a dilation that comes second also stretches the translation.",
+      "ifNotYet": "Revisit g8-m09-l02. Write the point after each step on its own line, for both orders. Try one pair of orders a day for a week with a new point, then ask again.",
+      "standards": ["8.G.A.4"],
+      "lessons": ["g8-m09-l02"]
+    },
+    {
+      "id": "g8-m09-check-10",
+      "prompt": "Say: 'Triangle PQR has angles of 42° and 63°. Triangle XYZ has angles of 63° and 75°. Are they similar? Is a triangle with angles of 42° and 70° similar to PQR?'",
+      "lookFor": "PQR's third angle is 75°, and XYZ's is 42°, so both have 42°, 63° and 75°: they are similar by the angle-angle test. The other triangle has angles of 42°, 70° and 68°, so it is not similar to PQR.",
+      "ifNotYet": "Revisit g8-m09-l05. Find all three angles of each triangle and list them from smallest to largest before comparing. Compare one pair of triangles a day for a week, then ask again.",
+      "standards": ["8.G.A.5"],
+      "lessons": ["g8-m09-l05"]
+    },
+    {
+      "id": "g8-m09-check-m1",
+      "prompt": "Draw triangle ABC with A(0, 0), B(6, 0) and C(0, 9), and segment DE with D(2, 0) and E(0, 3). Tell your child that DE is parallel to BC. Say: 'Use angles to convince me that triangle ADE is similar to triangle ABC. Then describe one transformation that turns ADE into ABC, and check it.'",
+      "lookFor": "The triangles share angle A, and angle ADE equals angle ABC because they are corresponding angles where the transversal AB cuts the parallel lines DE and BC, so they are similar by the angle-angle test. A dilation about the origin (point A) with a scale factor of 3 sends D(2, 0) to (6, 0), which is B, and E(0, 3) to (0, 9), which is C. Does your child use the parallel lines for the angles and the coordinates for the dilation?",
+      "ifNotYet": "Revisit g8-m09-l05 and g8-m09-l02. For a week, draw one triangle a day with a segment parallel to one side, mark the shared angle and the corresponding angles in color, then find the scale factor from one pair of sides and dilate the small triangle to check. Then try the item again.",
+      "standards": ["8.G.A.5", "8.G.A.4", "MP3"],
+      "lessons": ["g8-m09-l05", "g8-m09-l02"]
+    },
+    {
+      "id": "g8-m09-check-m2",
+      "prompt": "Say: 'A triangle has angles of 35° and 65°, and its shortest side is 4 cm. It is dilated with a scale factor of 2.5. What are the three angles of the new triangle, and how long is its shortest side? What is an exterior angle at the largest angle of the new triangle?'",
+      "lookFor": "The third angle is 180 − 35 − 65 = 80°, and a dilation keeps every angle, so the new triangle also has 35°, 65° and 80°. The shortest side becomes 4 × 2.5 = 10 cm. The exterior angle at the 80° corner is 100°, which equals 35 + 65. Does your child say why the angles don't change and use the remote interior angles for the exterior angle?",
+      "ifNotYet": "Revisit g8-m09-l01 and g8-m09-l04. For a week, draw one triangle a day, label two angles and one side, find the third angle, then dilate it on grid paper and measure to see that the angles stay and the side is multiplied. Then try the item again.",
+      "standards": ["8.G.A.4", "8.G.A.5", "MP6"],
+      "lessons": ["g8-m09-l01", "g8-m09-l04"]
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "id": "g8-m11-l03",
+  "order": 3,
+  "title": "Volume of spheres",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.G.C.9", "MP8"],
+  "objective": "Your child puts a ball snugly inside a cylinder in their mind, and uses Archimedes' discovery that the cone and the sphere that fit the same cylinder hold 1/3 and 2/3 of it, to explain why the volume of a sphere is V = 4/3 × πr³. They use the formula with a radius or a diameter, find the volume of half spheres, start from a ball's circumference, and check a real ball's volume by measuring the water it pushes up in a jug.",
+  "objectiveChild": "I can explain where the sphere formula comes from and use V = 4/3 × π × r × r × r to find how much a ball or a dome holds.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A ball about the size of a tennis ball",
+    "A sheet of card stock",
+    "Scissors",
+    "Tape",
+    "About 2 cups of dry rice",
+    "A spoon",
+    "A tray or baking sheet",
+    "An orange or another round fruit",
+    "A measuring jug marked in milliliters",
+    "Water",
+    "A piece of string about 50 cm long",
+    "A ruler marked in centimeters",
+    "A die",
+    "Paper and a pencil",
+    "A calculator"
+  ],
+  "vocabulary": [
+    {"word": "sphere", "meaning": "A perfectly round solid, like a ball. Every point on its surface is the same distance from its center."},
+    {"word": "radius of a sphere", "meaning": "The distance from the center of the sphere to any point on its surface."},
+    {"word": "hemisphere", "meaning": "Half of a sphere, cut through its center, like a dome or a bowl."},
+    {"word": "r³", "meaning": "Read as 'r cubed': the radius times itself three times, r × r × r."},
+    {"word": "displacement", "meaning": "The water pushed up when an object sinks into it. The rise equals the object's volume."}
+  ],
+  "prerequisites": ["g8-m11-l02"],
+  "checks": [
+    {
+      "id": "g8-m11-l03-c1",
+      "prompt": "Say: 'A ball has a radius of 6 cm. Find its volume as an exact answer and an approximate answer. Then tell me where the 4/3 in the formula comes from.'",
+      "lookFor": "4/3 × 216π = 288π, about 904.32 cubic cm. Your child explains that the ball fills 2/3 of the cylinder that fits around it, and that cylinder is πr² × 2r = 2πr³, so the ball is 2/3 × 2πr³ = 4/3 × πr³.",
+      "ifNotYet": "Draw a ball inside a can that just fits it, and a cone inside the same can. Write cone + ball = can, then 1/3 + ? = 1. Cube the radius on its own line before using the formula. Do one sphere a day for a week, then ask again.",
+      "standards": ["8.G.C.9", "MP8"],
+      "milestone": "Both checks right on one day, with the radius cubed and cubic units."
+    },
+    {
+      "id": "g8-m11-l03-c2",
+      "prompt": "Say: 'A soup bowl is a hemisphere with a diameter of 18 cm. About how many milliliters of soup does it hold when full to the brim?'",
+      "lookFor": "The radius is 9, so a whole sphere is 4/3 × 729π = 972π. Half of that is 486π, about 1,526.04 cubic cm, which is about 1,526 mL, or about 1.5 liters.",
+      "ifNotYet": "Hold a half orange or a bowl and say 'whole ball first, then half.' Write r = ___, then the whole sphere, then half, on three lines. Do one hemisphere a day for a week, then ask again.",
+      "standards": ["8.G.C.9"],
+      "milestone": "Both checks right on one day, with the radius cubed and cubic units."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m11-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Volume of spheres",
+        "instructions_parent": "Your child writes the radius and the radius cubed before using the formula. Give exact answers with π and approximate answers with 3.14.",
+        "items": [
+          {"type": "problem", "text": "A sphere has a radius of 3 in. Find its volume.", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "A sphere has a radius of 4 cm. Find its volume.", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "Ingrid's beach ball has a diameter of 2 ft. How much air is inside it?", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "A sphere has a radius of 9 cm. Find its volume.", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "The planetarium at Haruto's science museum is a hemisphere with a radius of 6 m. How much air is inside?", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "Kwame keeps a ball with a radius of 5 cm in a can that fits it snugly. How much empty space is in the can around the ball?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "Zainab wraps a string around a playground ball and it measures 62.8 cm. Find the ball's volume.", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "A gift box is 10 cm on every edge, and a ball with a radius of 5 cm sits inside it. About what percent of the box does the ball fill?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "Find the volume of spheres with radii of 1, 2 and 3. How many times bigger is the second than the first? The third than the first?", "answer": "lines", "lines": 2, "work": 0.6},
+          {"type": "problem", "text": "Lucía says a sphere with a radius of 3 has a volume of 12π. Find Lucía's mistake and the right answer.", "answer": "lines", "lines": 2, "work": 0.4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A ball that just fits in a can fills two thirds of it. That gives the sphere formula.", "show": [{"text": "can: 2πr³"}, {"text": "ball: 2/3 of the can"}, {"text": "V = 4/3 × πr³"}]},
+      {
+        "type": "choose",
+        "say": "A sphere has a radius of 3 units. What is its exact volume?",
+        "options": [{"text": "12π cubic units"}, {"text": "108π cubic units"}, {"text": "36π cubic units"}],
+        "answer": 2,
+        "hints": [
+          "The formula uses r cubed: r times r times r. What is 3 cubed?",
+          "3 cubed is 27. Now find 4/3 of 27."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A sphere has a diameter of 12 units. What is its exact volume?",
+        "options": [{"text": "2,304π cubic units"}, {"text": "288π cubic units"}, {"text": "192π cubic units"}],
+        "answer": 1,
+        "hints": [
+          "The formula uses the radius. What is half of the diameter?",
+          "The radius is 6, and 6 cubed is 216. Now find 4/3 of 216."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A dome is a hemisphere with a radius of 6 meters. What is its exact volume?",
+        "options": [{"text": "144π cubic meters"}, {"text": "288π cubic meters"}, {"text": "72π cubic meters"}],
+        "answer": 0,
+        "hints": [
+          "A hemisphere is half of a sphere. Find the whole sphere first.",
+          "The whole sphere is 288π. What is half of it?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A ball fits snugly in a can that holds 600 cubic centimeters. A cone that fits the same can holds 200 cubic centimeters. The cone and the ball together match the can. How much does the ball hold?",
+        "a": 600,
+        "b": 200,
+        "op": "-",
+        "options": [200, 400, 800],
+        "answer": 400,
+        "hints": [
+          "The can holds the cone and the ball. What is left of the can after the cone's share?",
+          "Subtract the cone from the can."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these solids in order from the smallest volume to the largest.",
+        "items": [
+          {"text": "cone: radius 3, height 6"},
+          {"text": "sphere: radius 3"},
+          {"text": "cylinder: radius 3, height 6"},
+          {"text": "sphere: radius 4"}
+        ],
+        "hints": [
+          "The first three all fit around the same ball. Remember: cone, sphere and cylinder are 1, 2 and 3 parts.",
+          "The cone is 18π, the sphere 36π and the cylinder 54π. A sphere of radius 4 is 4/3 of 64π."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You explained the sphere formula with Archimedes' can and found the volume of balls, domes and bowls.",
+        "offscreen": "Wrap a string around a ball at home to find its circumference, work out its radius and volume, then sink it in a measuring jug of water to check."
+      }
+    ]
+  }
+}

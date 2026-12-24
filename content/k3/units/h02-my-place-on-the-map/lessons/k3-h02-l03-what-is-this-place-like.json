@@ -1,0 +1,100 @@
+{
+  "id": "k3-h02-l03",
+  "order": 3,
+  "title": "What is this place like?",
+  "strand": "history",
+  "domain": "Geography",
+  "standards": ["D2.Geo.6.K-2"],
+  "objective": "Your child describes your own place, and a village at the bottom of a canyon, with two kinds of clues: what nature made and what people make and do. They tell how land or weather can change the way people live.",
+  "objectiveChild": "I can tell what a place is like, with nature clues and people clues.",
+  "durationMin": 18,
+  "sessions": 2,
+  "materials": ["About 18 small paper cards", "Two bowls or two sheets of paper", "A piece of stiff paper the size of a postcard", "10 beans", "Crayons"],
+  "vocabulary": [
+    { "word": "place", "meaning": "A part of the world, big or small, such as a beach or a town." },
+    { "word": "nature", "meaning": "Things that people didn't make, such as rivers, trees and weather." },
+    { "word": "canyon", "meaning": "A deep valley with steep, rocky sides." }
+  ],
+  "prerequisites": ["k3-h02-l02"],
+  "checks": [
+    {
+      "id": "k3-h02-l03-c1",
+      "prompt": "Say: 'A child from far away asks what it's like where you live. Tell me two things about nature here, and two things about the people.'",
+      "lookFor": "Two true nature facts, such as weather, land or animals, and two true people facts, such as food, buildings or something your family does.",
+      "ifNotYet": "Stand outside for a minute with eyes closed, then open. Sketch what you notice on cards and sort them again.",
+      "standards": ["D2.Geo.6.K-2"],
+      "milestone": "Describes a place with nature clues and people clues."
+    },
+    {
+      "id": "k3-h02-l03-c2",
+      "prompt": "Say: 'Think about Supai, the village in the canyon. Tell me something about nature there, and something people do there.'",
+      "lookFor": "For nature: blue-green water, canyon or creek. For people: mail by mule, growing corn, riding horses.",
+      "ifNotYet": "Read 'Mail by Mule' again. Stop at each picture in the words and ask 'nature or people?'",
+      "standards": ["D2.Geo.6.K-2"],
+      "milestone": "Describes a place with nature clues and people clues."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-h02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "What is this place like?",
+        "instructions_parent": "Read each one aloud, with its choices. Your child tells, circles or draws. Any sensible answer counts for number 5, as long as it fits a rainy place.",
+        "items": [
+          { "type": "oral", "text": "Tell me one nature clue and one people clue about our place." },
+          { "type": "choice", "text": "Which one did nature make?", "choices": ["a bridge", "a mountain", "a mailbox"] },
+          { "type": "choice", "text": "Which clue is about what people do?", "choices": ["It snows there.", "They sing a song at every birthday."] },
+          { "type": "problem", "text": "Draw something people in Supai see near their homes.", "answer": "space", "space": 2.1 },
+          { "type": "oral", "text": "It rains nearly every day in a town. What might the people there wear, have or do because of it?" }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Every place has nature clues and people clues. Let's find some.", "show": [{ "picture": "beach" }, { "picture": "farm" }] },
+      {
+        "type": "sort",
+        "say": "Did nature make it, or did people make it?",
+        "bins": [{ "text": "Nature" }, { "text": "People" }],
+        "items": [
+          { "picture": "lake", "bin": 0 },
+          { "picture": "bus", "bin": 1 },
+          { "picture": "volcano", "bin": 0 },
+          { "picture": "house", "bin": 1 }
+        ],
+        "hints": ["Would it be there if nobody had ever lived nearby?", "Did somebody have to build it?"]
+      },
+      {
+        "type": "choose",
+        "say": "You hear waves and feel sand. Which place is it?",
+        "options": [{ "picture": "farm" }, { "picture": "beach" }, { "picture": "school" }],
+        "answer": 1,
+        "hints": ["Where does water keep rolling in?", "You could build a castle with that sand."]
+      },
+      {
+        "type": "choose",
+        "say": "In a very cold, snowy place, what might people need?",
+        "options": [{ "picture": "sled" }, { "picture": "fan" }, { "picture": "cactus" }],
+        "answer": 0,
+        "hints": ["What works well on snow?", "It slides, and it can carry children or wood."]
+      },
+      {
+        "type": "choose",
+        "say": "A village is at the bottom of a canyon with no road. Why might mail come by mule?",
+        "options": [{ "text": "Mules can read" }, { "text": "A mail truck can't drive there" }, { "text": "People there don't like trucks" }],
+        "answer": 1,
+        "hints": ["What does a truck need under its wheels?", "There is only a trail. Who can walk down a trail?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one tells what people do in a place?",
+        "options": [{ "text": "It is windy" }, { "text": "There are tall trees" }, { "text": "They dance at the summer fair" }],
+        "answer": 2,
+        "hints": ["Which one has people in it?", "Wind and trees are nature. What is left?"]
+      },
+      { "type": "done", "say": "You can tell what a place is like!", "offscreen": "Ask a grown-up about a place where they used to live. Find one nature clue and one people clue." }
+    ]
+  }
+}

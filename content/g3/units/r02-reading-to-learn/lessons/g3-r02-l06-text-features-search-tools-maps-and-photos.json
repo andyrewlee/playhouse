@@ -1,0 +1,185 @@
+{
+  "id": "g3-r02-l06",
+  "order": 6,
+  "title": "Text features, search tools, maps and photos",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.3.5", "RI.3.7"],
+  "objective": "Your child uses text features and search tools on a pretend web page about monarch butterflies (key words in a search box, headings, a menu, a sidebar, bold words and hyperlinks) to find information quickly. They also use a map and photographs together with the words to explain where, when, why and how the monarchs travel.",
+  "objectiveChild": "I can use search words, headings, sidebars and links to find facts fast, and use maps and photos with the words to understand a text.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The web page Kids Nature Explorer: Monarch Butterflies in this lesson, copied onto two sheets of paper",
+    "A sheet of paper for the map",
+    "A cookbook or other thick nonfiction book with an index",
+    "Crayons or colored pencils, including orange",
+    "A ruler",
+    "Sticky notes",
+    "Index cards",
+    "A timer or a clock with a second hand"
+  ],
+  "vocabulary": [
+    {"word": "key word", "meaning": "An important word you type into a search box or look for in a text to find a topic fast."},
+    {"word": "sidebar", "meaning": "A box beside the main text with extra facts about the topic."},
+    {"word": "hyperlink", "meaning": "A word or button on a web page that takes you to another page when you click it, often shown underlined or in color."},
+    {"word": "caption", "meaning": "Words under a picture or map that tell what it shows."},
+    {"word": "migration", "meaning": "A long trip some animals take each year to find food or a better place to live."}
+  ],
+  "prerequisites": ["g3-r02-l05"],
+  "checks": [
+    {
+      "id": "g3-r02-l06-c1",
+      "prompt": "Set a timer for one minute. Ask: 'How long does a summer monarch live? Find it as fast as you can, and tell me which feature you used.'",
+      "lookFor": "From 2 to 6 weeks, found in the Fast Facts sidebar without reading the whole page. Your child names the sidebar.",
+      "ifNotYet": "Point to the sidebar and ask 'What is this box for? Which kind of fact would be in it?' Then ask a second quick-find question, such as how wide a monarch's wings are.",
+      "standards": ["RI.3.5"],
+      "milestone": "Chooses the right text feature to find a fact quickly, without help."
+    },
+    {
+      "id": "g3-r02-l06-c2",
+      "prompt": "Ask: 'You want to know where monarchs go in winter. What key words would you type in the search box? Then use the map and the words to answer: where do they go, and when do they leave?'",
+      "lookFor": "Short key words such as 'monarch winter Mexico', not a whole sentence. Monarchs from east of the Rocky Mountains fly south in the fall to mountain forests in central Mexico; the map's arrow shows the path from Canada and the United States to Mexico.",
+      "ifNotYet": "Ask 'Which three words matter most in your question?' Then point to the map's arrow and its caption and ask 'Where does the arrow start? Where does it end?'",
+      "standards": ["RI.3.5", "RI.3.7"],
+      "milestone": "Chooses good key words and uses a map with the words to explain where and when."
+    },
+    {
+      "id": "g3-r02-l06-c3",
+      "prompt": "Ask: 'Look at the photo described under The Great Journey and read its caption. Why do monarchs crowd together on fir trees? What does the photo show that the words don't?'",
+      "lookFor": "They stay together on the trees through the winter; the photo shows how many there are, so many that the branches look orange and bend. Your child uses both the words and the photo.",
+      "ifNotYet": "Read the caption aloud and ask 'How many butterflies would it take to make a branch bend? Do the words say that, or only the photo?'",
+      "standards": ["RI.3.7"],
+      "milestone": "Explains what a photograph adds to the words to show why something happens."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-r02-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Text features, search tools, maps and photos",
+        "instructions_parent": "Reread the page together, with your child reading The Great Journey on their own; the map is described at the end of the passage (or use the one you drew). Read each question aloud; your child writes the answer and says which feature, map or photo they used.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Which heading would you read to find out how a caterpillar becomes a butterfly?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What is a chrysalis?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Hamid wants to tell his class how heavy a monarch is. Which feature gets him the answer fastest, and what is the answer?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Nkechi's family wants to plant milkweed in pots on their balcony. Which hyperlink should they click to find out which milkweed grows near them?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Sofía wonders, \"What do monarch butterflies drink?\" Write three key words she could type in the search box.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Use the map: which mountains split the eastern and western monarchs?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Use the map and the words: in which season do the monarchs fly south, and where do the western monarchs go?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Use the photo and the caption: what do the monarchs do on the fir trees in Mexico?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Ms. Kowalski's class has an empty garden bed. Why would planting milkweed there help monarchs? Use two parts of the page.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A fall monarch can live up to 8 months, but a summer monarch lives 2 to 6 weeks. Use the words to explain why the fall monarchs need to live longer.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read the Kids Nature Explorer page about monarchs together, with the map you drew, before this game. Your child picks search words and text features, and uses the map and photos to answer questions.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Web pages and books have tools to help you find facts fast: a search box, headings, a sidebar, bold words and links. Maps and photos show where, when, why and how.",
+        "show": {"text": "Search box, headings, sidebar, bold words, links, map, photo"}
+      },
+      {
+        "type": "choose",
+        "say": "You want to know what monarch caterpillars eat. What are the best words to type in the search box?",
+        "options": [
+          {"text": "I really want to know what the butterflies eat please"},
+          {"text": "butterfly"},
+          {"text": "monarch caterpillar food"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Good search words are short and name exactly what you want.",
+          "One choice is too long, and one is too wide. Which choice names the animal, its stage and what you want to know?"
+        ],
+        "praise": "Yes. A few exact key words find the fact fastest."
+      },
+      {
+        "type": "choose",
+        "say": "Which part of the page would tell you quickly how wide a monarch's wings are?",
+        "options": [
+          {"text": "The Fast Facts sidebar"},
+          {"text": "The menu at the top"},
+          {"text": "The heading How You Can Help"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Which part of the page holds short facts in a list?",
+          "Look in the box beside the main text. What is its title?"
+        ],
+        "praise": "Right. A sidebar is the place for quick facts."
+      },
+      {
+        "type": "choose",
+        "say": "The word milkweed is underlined and blue. What will probably happen if you click it?",
+        "options": [
+          {"text": "The page will be deleted."},
+          {"text": "A new page about milkweed will open."},
+          {"text": "The word will turn into a butterfly."}
+        ],
+        "answer": 1,
+        "hints": [
+          "An underlined, colored word on a web page is usually a hyperlink.",
+          "A hyperlink takes you to more about the word. What would the new page be about?"
+        ],
+        "praise": "Yes. A hyperlink opens a page with more about that word."
+      },
+      {
+        "type": "choose",
+        "say": "Use the map. Where do monarchs from east of the Rocky Mountains spend the winter?",
+        "options": [
+          {"text": "Along the coast of California"},
+          {"text": "In mountain forests in central Mexico"},
+          {"text": "In Canada"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Find the long arrow on the map. Where does it end?",
+          "The other arrow on the map goes to California. Which monarchs take that one?"
+        ],
+        "praise": "Right. The map and the words agree: central Mexico."
+      },
+      {
+        "type": "sort",
+        "say": "Which would answer each question best: the map or the photo?",
+        "bins": [{"text": "The map"}, {"text": "The photo"}],
+        "items": [
+          {"text": "Which way do the monarchs fly in the fall?", "bin": 0},
+          {"text": "Which countries do they cross?", "bin": 0},
+          {"text": "How crowded are the trees in winter?", "bin": 1},
+          {"text": "What does a monarch caterpillar look like?", "bin": 1}
+        ],
+        "hints": [
+          "A map shows places and directions. A photo shows what something looks like.",
+          "Which question is about where? Which is about how something looks?"
+        ],
+        "praise": "Good thinking. You know what each kind of picture is best at."
+      },
+      {
+        "type": "choose",
+        "say": "Why do the fall monarchs need to live so much longer than summer monarchs? Use the sidebar and the words.",
+        "options": [
+          {"text": "They have a long trip south and must last through the winter."},
+          {"text": "They eat more milkweed."},
+          {"text": "They live in Canada."}
+        ],
+        "answer": 0,
+        "hints": [
+          "The sidebar says how long each kind of monarch lives. The words tell what the fall monarchs do.",
+          "How long is the trip, and what season do they wait through in Mexico?"
+        ],
+        "praise": "Yes. You put the sidebar and the words together to answer why."
+      },
+      {
+        "type": "done",
+        "say": "You found facts fast and read the map and photos like an explorer!",
+        "offscreen": "With your grown-up, look at a real map or a book with photos. Ask each other one where question and one how question that the picture helps answer."
+      }
+    ]
+  }
+}

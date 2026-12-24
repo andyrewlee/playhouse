@@ -1,0 +1,203 @@
+{
+  "id": "k3-m02-l01",
+  "order": 1,
+  "title": "Numerals 0 to 5: read and write",
+  "strand": "math",
+  "domain": "Math",
+  "week": 3,
+  "standards": ["K.CC.A.3"],
+  "objective": "Your child reads the numerals 0 to 5 in any order, writes each one starting at the top with the correct strokes, and matches each numeral to a group with that many objects.",
+  "objectiveChild": "I can read and write the numbers 0, 1, 2, 3, 4 and 5.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "A TV remote, calculator or old phone with number buttons",
+    "Number cards 0 to 20 (use 0 to 5)",
+    "A baking tray with a thin layer of salt",
+    "6 small plates or paper squares",
+    "15 crackers or small counters",
+    "Sticky notes",
+    "Pencil and paper"
+  ],
+  "manipulatives": ["k3-pr-number-writing", "k3-pr-number-cards-0-20"],
+  "vocabulary": [
+    {"word": "number", "meaning": "A word or sign that tells how many."},
+    {"word": "numeral", "meaning": "The written sign for a number, like 3."},
+    {"word": "start dot", "meaning": "The place where your pencil begins."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m02-l01-c1",
+      "prompt": "Show cards in this order: 4, 0, 2, 5, 1, 3. 'What number is this?'",
+      "lookFor": "Four, zero, two, five, one, three",
+      "ifNotYet": "Keep a 2-minute salt-tray or whiteboard warm-up for 0 to 5 at the start of each math lesson this week. Move on to 6 to 10 anyway, since practice continues there.",
+      "standards": ["K.CC.A.3"],
+      "milestone": "4 of 4 correct; a reversed numeral counts if your child fixes it when they compare it with a number strip."
+    },
+    {
+      "id": "k3-m02-l01-c2",
+      "prompt": "'Write the number 3.'",
+      "lookFor": "A recognizable 3, started at the top",
+      "ifNotYet": "Keep a 2-minute salt-tray or whiteboard warm-up for 0 to 5 at the start of each math lesson this week. Move on to 6 to 10 anyway, since practice continues there.",
+      "standards": ["K.CC.A.3"],
+      "milestone": "4 of 4 correct; a reversed numeral counts if your child fixes it when they compare it with a number strip."
+    },
+    {
+      "id": "k3-m02-l01-c3",
+      "prompt": "'Write the number 5.'",
+      "lookFor": "A recognizable 5",
+      "ifNotYet": "Keep a 2-minute salt-tray or whiteboard warm-up for 0 to 5 at the start of each math lesson this week. Move on to 6 to 10 anyway, since practice continues there.",
+      "standards": ["K.CC.A.3"],
+      "milestone": "4 of 4 correct; a reversed numeral counts if your child fixes it when they compare it with a number strip."
+    },
+    {
+      "id": "k3-m02-l01-c4",
+      "prompt": "Show 4 spoons. 'Write how many spoons.'",
+      "lookFor": "4",
+      "ifNotYet": "Keep a 2-minute salt-tray or whiteboard warm-up for 0 to 5 at the start of each math lesson this week. Move on to 6 to 10 anyway, since practice continues there.",
+      "standards": ["K.CC.A.3"],
+      "milestone": "4 of 4 correct; a reversed numeral counts if your child fixes it when they compare it with a number strip."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Write 0 to 5",
+        "instructions_parent": "Say the stroke chant as your child traces the gray numerals, then they write their own in the empty spaces, starting at the top. For the counting rows, they count the pictures and write how many. Stop after a few good tries if their hand is tired.",
+        "items": [
+          {
+            "type": "trace-write",
+            "glyphs": ["1", "1", "1", "4", "4", "4"],
+            "prompt": "Trace, then write. Start at the top."
+          },
+          {
+            "type": "trace-write",
+            "glyphs": ["0", "0", "0", "2", "2", "2"],
+            "prompt": "Trace, then write."
+          },
+          {
+            "type": "trace-write",
+            "glyphs": ["3", "3", "3", "5", "5", "5"],
+            "prompt": "Trace, then write."
+          },
+          {"type": "count-write", "picture": "apple", "count": 4},
+          {"type": "count-write", "picture": "star", "count": 2},
+          {"type": "count-write", "picture": "ball", "count": 5}
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-number-writing", "k3-pr-number-cards-0-20"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "trace",
+        "say": "Trace the number with your finger. Start at the green dot. Trace 1.",
+        "glyph": "1"
+      },
+      {"type": "trace", "say": "Trace 4.", "glyph": "4"},
+      {"type": "trace", "say": "Trace 0.", "glyph": "0"},
+      {"type": "trace", "say": "Trace 2.", "glyph": "2"},
+      {"type": "trace", "say": "Trace 3.", "glyph": "3"},
+      {"type": "trace", "say": "Trace 5.", "glyph": "5"},
+      {
+        "type": "choose",
+        "say": "Listen and tap the number. Tap the 3.",
+        "options": [{"numeral": 5}, {"numeral": 3}, {"numeral": 2}],
+        "answer": 1,
+        "hints": [
+          "Look at each number. Which one has the shape you heard? Trace it in the air with your finger.",
+          "Say the number. Can you find it on your number cards? Which one on the screen looks the same?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the 5.",
+        "options": [{"numeral": 5}, {"numeral": 2}, {"numeral": 4}],
+        "answer": 0,
+        "hints": [
+          "Look at each number. Which one has the shape you heard? Trace it in the air with your finger.",
+          "Say the number. Can you find it on your number cards? Which one on the screen looks the same?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the 0.",
+        "options": [{"numeral": 1}, {"numeral": 4}, {"numeral": 0}],
+        "answer": 2,
+        "hints": [
+          "Look at each number. Which one has the shape you heard? Trace it in the air with your finger.",
+          "Say the number. Can you find it on your number cards? Which one on the screen looks the same?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the 2.",
+        "options": [{"numeral": 3}, {"numeral": 2}, {"numeral": 5}],
+        "answer": 1,
+        "hints": [
+          "Look at each number. Which one has the shape you heard? Trace it in the air with your finger.",
+          "Say the number. Can you find it on your number cards? Which one on the screen looks the same?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count them. Tap the number that tells how many.",
+        "picture": "frog",
+        "count": 2,
+        "options": [2, 3, 5],
+        "answer": 2,
+        "arrangement": "line",
+        "hints": [
+          "Start at the first one on the left. Touch each one once as you count. Did you skip any?",
+          "Count again slowly and stop on the last one. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count them. Tap the number that tells how many.",
+        "picture": "frog",
+        "count": 4,
+        "options": [1, 4, 5],
+        "answer": 4,
+        "arrangement": "scatter",
+        "hints": [
+          "Touch each one once. Count the ones on this side first. How many so far?",
+          "Now count the rest, one touch for each. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count them. Tap the number that tells how many.",
+        "picture": "frog",
+        "count": 5,
+        "options": [3, 4, 5],
+        "answer": 5,
+        "arrangement": "dice",
+        "hints": [
+          "Picture the dots again. Did they make a shape you know, like a line, a triangle or a square?",
+          "How many dots are in that shape? Was there one in the middle?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count them. Tap the number that tells how many.",
+        "picture": "frog",
+        "count": 3,
+        "options": [2, 3, 4],
+        "answer": 3,
+        "arrangement": "line",
+        "hints": [
+          "Start at the first one on the left. Touch each one once as you count. Did you skip any?",
+          "Count again slowly and stop on the last one. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Number Card Match: Lay the cards in a row. Your child puts the right number of toys under each card. Zero gets an empty spot. Then mix up the toys and you match; they check you."
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "id": "g3-m07-l04",
+  "order": 4,
+  "title": "Grams and kilograms",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.MD.A.2", "MP5"],
+  "objective": "Your child learns that mass is how much stuff is in an object, measured in grams and kilograms. They use benchmarks (a paper clip has a mass of about 1 gram, a full 1-liter bottle of water about 1 kilogram) to choose the right unit and make sensible estimates, then measure with a kitchen scale and read scales marked in hundreds of grams.",
+  "objectiveChild": "I can estimate and measure mass in grams and kilograms.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A full 1-liter bottle of water with its cap on",
+    "About 20 small paper clips",
+    "A kitchen scale that shows grams, if you have one",
+    "A coat hanger",
+    "String",
+    "Two plastic grocery bags",
+    "A pencil, a spoon, an apple, a book and a shoe, to weigh",
+    "4 or 5 food packages with the mass on the label",
+    "Two index cards",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "mass", "meaning": "How much stuff is in an object. We feel it as how heavy the object is."},
+    {"word": "gram", "meaning": "A small unit of mass, written g. A paper clip has a mass of about 1 gram."},
+    {"word": "kilogram", "meaning": "A bigger unit of mass, written kg. It is the same as 1,000 grams. A full 1-liter bottle of water has a mass of about 1 kilogram."},
+    {"word": "scale", "meaning": "A tool that measures mass."},
+    {"word": "estimate", "meaning": "A careful guess using something you already know."}
+  ],
+  "prerequisites": ["g3-m07-l03", "g2-m06-l04"],
+  "checks": [
+    {
+      "id": "g3-m07-l04-c1",
+      "prompt": "Hand your child an apple. Say: 'Would you measure its mass in grams or kilograms? Estimate it, then measure it on the scale.'",
+      "lookFor": "Grams, because it is much lighter than the 1-liter bottle. An estimate between about 100 and 300 grams, then the scale read correctly with the unit (for example 182 grams).",
+      "ifNotYet": "Hold the apple in one hand and the 1-liter bottle in the other. 'Is the apple close to a kilogram, or much lighter?' Weigh one thing a day for a week, estimating first, then ask again.",
+      "standards": ["3.MD.A.2"],
+      "milestone": "All checks right on one day, each with its unit."
+    },
+    {
+      "id": "g3-m07-l04-c2",
+      "prompt": "Say: 'Which is a better estimate for a bag of potatoes: 2 grams or 2 kilograms? How do you know?'",
+      "lookFor": "2 kilograms, with a reason that uses a benchmark: 2 grams is only about 2 paper clips, but the bag feels like about 2 full 1-liter bottles.",
+      "ifNotYet": "Put 2 paper clips in one hand and the bag in the other, then 2 full 1-liter bottles in a grocery bag. 'Which matches the potatoes?' Ask a new grams-or-kilograms question on another day.",
+      "standards": ["3.MD.A.2"],
+      "milestone": "All checks right on one day, each with its unit."
+    },
+    {
+      "id": "g3-m07-l04-c3",
+      "prompt": "Draw a scale dial marked 0, 100, 200 and on to 1,000 grams, with the needle halfway between 400 and 500. Say: 'What mass does the scale show?'",
+      "lookFor": "450 grams, because halfway between 400 and 500 is 450.",
+      "ifNotYet": "Draw a number line from 400 to 500 and find the middle together. Read one drawn dial a day for a week, then ask again.",
+      "standards": ["3.MD.A.2"],
+      "milestone": "All checks right on one day, each with its unit."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m07-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Grams and kilograms",
+        "instructions_parent": "Read the problems aloud if that helps. Your child circles the unit or the best estimate, reads the scales drawn as number lines in 7 and 8, and writes the rest. A real kitchen scale is fun to have nearby.",
+        "items": [
+          {"type": "choice", "text": "Lucía adds a strawberry to a smoothie. Would you measure the strawberry in grams or kilograms?", "choices": ["grams", "kilograms"]},
+          {"type": "choice", "text": "Keoni's family buys a big bag of dog food. Would you measure it in grams or kilograms?", "choices": ["grams", "kilograms"]},
+          {"type": "choice", "text": "Would you measure a sheet of paper in grams or kilograms?", "choices": ["grams", "kilograms"]},
+          {"type": "choice", "text": "Would you measure a sofa in grams or kilograms?", "choices": ["grams", "kilograms"]},
+          {"type": "choice", "text": "Which is the best estimate for a banana?", "choices": ["120 grams", "12 kilograms", "1 gram"]},
+          {"type": "choice", "text": "Which is the best estimate for a third grader?", "choices": ["3 kilograms", "30 kilograms", "300 kilograms"]},
+          {"type": "problem", "text": "A kitten sits on the vet's scale. The needle is halfway between 800 grams and 900 grams. What does it show?", "answer": "box", "visual": {"kind": "number-line", "from": 400, "to": 900, "step": 100, "labels": "all", "marks": [850]}},
+          {"type": "problem", "text": "Yusuf weighs a bunch of grapes. The scale is marked 0, 50, 100, 150 and so on, in grams. The needle is on the mark after 250. What does it show?", "answer": "box", "visual": {"kind": "number-line", "from": 0, "to": 400, "step": 50, "labels": "all", "marks": [300]}},
+          {"type": "problem", "text": "Put these in order from lightest to heaviest: a car, a paper clip, a cat, an orange.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Tavita says a cat has a mass of about 4 grams. Is that sensible? Fix it.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Mass is how much stuff is in something. A paper clip has a mass of about 1 gram. A full 1-liter bottle of water has a mass of about 1 kilogram.", "show": [{"text": "1 gram"}, {"text": "1 kilogram"}]},
+      {
+        "type": "choose",
+        "say": "Which is the best estimate for the mass of a pencil?",
+        "options": [{"text": "5 grams"}, {"text": "5 kilograms"}, {"text": "500 kilograms"}],
+        "answer": 0,
+        "hints": [
+          "Is a pencil closer to a paper clip or to a big bottle of water?",
+          "A pencil is light, a bit more than a few paper clips. Which estimate is in grams?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Would you measure the mass in grams or in kilograms? Sort them.",
+        "bins": [{"text": "grams"}, {"text": "kilograms"}],
+        "items": [
+          {"text": "a grape", "bin": 0},
+          {"text": "a bicycle", "bin": 1},
+          {"text": "a spoon", "bin": 0},
+          {"text": "a watermelon", "bin": 1}
+        ],
+        "hints": [
+          "Compare each one to a full 1-liter bottle of water. Is it much lighter, or heavier?",
+          "Much lighter than the bottle goes in grams. As heavy as the bottle or heavier goes in kilograms."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A scale counts by 100 grams. The needle is halfway between 200 grams and 300 grams. What does the scale show?",
+        "options": [{"text": "205 grams"}, {"text": "250 grams"}, {"text": "300 grams"}],
+        "answer": 1,
+        "hints": [
+          "What number is halfway between 200 and 300?",
+          "Halfway from 0 to 100 is 50. So halfway from 200 to 300 is 200 and how many more?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "A kitchen scale is marked every 100 grams. Which numbers are missing?",
+        "from": 0,
+        "to": 1000,
+        "step": 100,
+        "missing": [300, 700],
+        "options": [300, 700, 750],
+        "hints": [
+          "Count by hundreds from 0. What comes after 200?",
+          "Every mark counts by 100, so every number ends in 00. Which option does not?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these in order from the lightest to the heaviest.",
+        "items": [{"text": "a paper clip"}, {"text": "a pencil"}, {"text": "an apple"}, {"text": "a bag of potatoes"}],
+        "hints": [
+          "Which one has a mass of about 1 gram? It goes first.",
+          "Which one would you measure in kilograms? It goes last."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the best estimate for the mass of a big dog?",
+        "options": [{"text": "3 grams"}, {"text": "30 kilograms"}, {"text": "30 grams"}],
+        "answer": 1,
+        "hints": [
+          "Is a big dog lighter or heavier than a 1-liter bottle of water?",
+          "A big dog is much heavier than one bottle, so the unit is kilograms. Which estimate uses kilograms?"
+        ],
+        "praise": "You used the bottle as a benchmark to pick the unit."
+      },
+      {
+        "type": "choose",
+        "say": "A full 1-liter bottle of water is about 1 kilogram. About what is the mass of 3 full 1-liter bottles?",
+        "options": [{"text": "3 kilograms"}, {"text": "3 grams"}, {"text": "30 kilograms"}],
+        "answer": 0,
+        "hints": [
+          "Each bottle is about 1 kilogram. Is the answer in grams or in kilograms?",
+          "1 kilogram, 3 times. How many kilograms is that?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You estimated and measured mass in grams and kilograms.",
+        "offscreen": "Find three food packages at home and read their mass on the label. Is each one in grams or kilograms?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "id": "g5-w03-l05",
+  "order": 5,
+  "title": "Coming prepared, rules and roles",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["SL.5.1.a", "SL.5.1.b"],
+  "objective": "Your child comes to a discussion prepared: they read the material ahead, mark key parts, and fill in a prep card with a question, an idea backed by evidence from the text and a connection to something they already know. In the discussion they draw on that preparation by pointing to marked parts and bringing in outside information to explore the ideas. They help agree on the discussion rules, follow them, and carry out an assigned role (leader, evidence finder, connector or summarizer) from start to finish.",
+  "objectiveChild": "I can come to a discussion ready, use what I prepared and what I already know to explore ideas, follow the rules we agreed on and do my job in the group.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The story The Saturday Promise in this lesson, copied or printed in large type, one copy for each person",
+    "A large sheet of paper for a rules poster",
+    "A marker",
+    "Index cards for role cards",
+    "Index cards for prep cards",
+    "Sticky notes",
+    "A pencil for each person",
+    "A timer",
+    "A short story or article for day 2"
+  ],
+  "vocabulary": [
+    {"word": "discussion", "meaning": "A talk where people share and explore ideas about a question together."},
+    {"word": "prepared", "meaning": "Ready ahead of time: you have read the material, marked it and thought about it."},
+    {"word": "prep card", "meaning": "A card you fill in before a discussion with a question, an idea with evidence and a connection."},
+    {"word": "outside information", "meaning": "Something you know from your own life, another book, the news or earlier learning that helps you think about the topic."},
+    {"word": "agreed-upon rules", "meaning": "Discussion rules that everyone in the group helped make and promised to follow."},
+    {"word": "role", "meaning": "A job one person does to help the whole discussion work, such as leader or summarizer."}
+  ],
+  "prerequisites": ["g5-w03-l04"],
+  "checks": [
+    {
+      "id": "g5-w03-l05-c1",
+      "prompt": "The day before, give your child a short story or article and say only: 'We'll discuss this tomorrow.' In the discussion, ask an open question about it and watch.",
+      "lookFor": "The text read ahead, at least two parts marked, a prep card with a question, an idea with evidence and a connection, and the preparation used in the talk: your child points to a marked part to support an idea and brings in outside information, such as something from their own life or another book, to explore the question.",
+      "ifNotYet": "Prepare the next text together with the prep card, side by side. In the discussion, ask 'Is there a part you marked that helps here?' and 'Does this remind you of anything?' Then try again on a new text.",
+      "standards": ["SL.5.1.a"],
+      "milestone": "Comes prepared and explicitly draws on the preparation and outside information to explore ideas."
+    },
+    {
+      "id": "g5-w03-l05-c2",
+      "prompt": "Hold a 6 minute discussion of The Saturday Promise with the rules poster on the table. Give your child the summarizer role, with no reminders. Afterward ask: 'What was your job, and how did you do it? Which of our rules was hardest to follow?'",
+      "lookFor": "Your child follows the agreed rules (one speaker at a time, invites others in, disagrees with the idea and not the person, stays on topic), listens closely through the talk, gives a fair summary of the key ideas at the end, and can describe their role and a rule honestly.",
+      "ifNotYet": "Practice each role in a 3 minute talk, with you modeling the role first. Read the rules poster aloud together before each discussion this week.",
+      "standards": ["SL.5.1.b"],
+      "milestone": "Follows agreed-upon rules and carries out an assigned role through a whole discussion."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-w03-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Coming prepared, rules and roles",
+        "instructions_parent": "Most of these tasks are for doing and talking, so tick Done as each is finished; a third person makes the discussion even better. Have the rules poster, the role cards and today's short text ready. The Saturday Promise is printed above for problems 4 and 6.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Sione's book club meets tomorrow. Name three things Sione can do to come to the discussion prepared.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Say what each role does: leader, evidence finder, connector, summarizer.", "answer": "lines", "lines": 4},
+          {"type": "oral", "text": "Read the rules poster aloud and give an example of following each rule."},
+          {"type": "choice", "text": "At book club, Ingrid and Wanjiru each made a comment. Which comment draws on preparation?", "choices": ["(a) Ingrid: I think he should play soccer.", "(b) Wanjiru: In paragraph 6, Nana pauses for a long moment before she answers. I think that shows she is sad but wants Jun to choose."]},
+          {"type": "choice", "text": "Which comment uses outside information?", "choices": ["(a) My cousin quit a team to help at home, and he said he never regretted it.", "(b) Jun's soccer jersey is green."]},
+          {"type": "problem", "text": "Write a new prep card for The Saturday Promise with a different question from yesterday.", "answer": "lines", "lines": 3},
+          {"type": "oral", "text": "Read the short story or article for today, mark at least three parts and fill in a prep card."},
+          {"type": "oral", "text": "Hold a 6 minute discussion of today's text. Take a role you haven't had yet. Use your prep card, and bring in at least one piece of outside information."},
+          {"type": "problem", "text": "Afterward, write two sentences: one about how your preparation helped, and one about how you did your role.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read The Saturday Promise together before this game. Your child picks the most prepared student, sorts role jobs, picks a comment that draws on preparation, chooses what to do when a rule is broken, picks a comment that uses outside information and orders the steps of preparing.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A good discussion starts before anyone talks. Read and mark the text, fill in a prep card, agree on rules and know your role.",
+        "show": {"text": "Read. Mark. Prep card. Rules. Roles."}
+      },
+      {
+        "type": "choose",
+        "say": "Who came to the discussion most prepared?",
+        "options": [{"text": "Ben read the story twice, marked three parts and wrote a question and an idea with evidence."}, {"text": "Ana skimmed the title on the way to the table."}, {"text": "Cal remembers hearing about the story from a friend."}],
+        "answer": 0,
+        "hints": [
+          "Preparing means doing something with the text before the talk. Who did the most?",
+          "Two people didn't really read it. Who read it, marked it and wrote things down?"
+        ],
+        "praise": "Yes! Reading, marking and writing ideas ahead is what coming prepared looks like."
+      },
+      {
+        "type": "sort",
+        "say": "Which role does each job belong to?",
+        "bins": [{"text": "Leader"}, {"text": "Evidence finder"}, {"text": "Connector"}],
+        "items": [
+          {"text": "Asks the opening question", "bin": 0},
+          {"text": "Reads a line from the story to back up an idea", "bin": 1},
+          {"text": "Links the story to a time in real life", "bin": 2},
+          {"text": "Invites a quiet person to share", "bin": 0},
+          {"text": "Points to the paragraph where something happens", "bin": 1},
+          {"text": "Compares the story to another book the group knows", "bin": 2}
+        ],
+        "hints": [
+          "Who keeps the talk moving? Who goes back into the text? Who brings in the outside world?",
+          "Questions and inviting people are the leader. Lines and paragraphs are evidence. Real life and other books are connections."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which comment shows a student drawing on their preparation?",
+        "options": [{"text": "I don't know, I guess he should play soccer."}, {"text": "Can we talk about something else?"}, {"text": "I marked the part where Nana says the bakery can manage. I think that shows she wants Jun to feel free to choose."}],
+        "answer": 2,
+        "hints": [
+          "Which comment points back to something the student marked in the text?",
+          "One comment is a guess with no reason, and one changes the subject. Which one uses the text?"
+        ],
+        "praise": "Right. Pointing to a marked part turns a guess into an idea with evidence."
+      },
+      {
+        "type": "choose",
+        "say": "In your discussion, your brother keeps talking over people. You are the leader. What do you do?",
+        "options": [{"text": "Talk louder than him."}, {"text": "Point to the rule about one speaker at a time, then invite the next person to finish their thought."}, {"text": "Stop the discussion and leave."}],
+        "answer": 1,
+        "hints": [
+          "The rules were agreed by everyone. How can the leader use them kindly?",
+          "Shouting breaks the rule too, and leaving ends the talk. Which choice keeps the group going?"
+        ],
+        "praise": "Yes. Pointing to the agreed rule is fair, and it keeps the discussion moving."
+      },
+      {
+        "type": "choose",
+        "say": "Which comment uses outside information to explore the question: Should Jun keep his promise?",
+        "options": [{"text": "Last year I had to pick between art club and helping at my aunt's store, and talking honestly with my aunt helped me find a way to do both. Maybe Jun could talk to Nana that way."}, {"text": "Jun is in fifth grade."}, {"text": "The story is about a bakery."}],
+        "answer": 0,
+        "hints": [
+          "Outside information comes from beyond the story, such as your own life. Which comment brings that in?",
+          "Two comments only repeat facts from the story. Which one connects to something the speaker lived through?"
+        ],
+        "praise": "Right. A real-life connection helps the group see new possibilities in the story."
+      },
+      {
+        "type": "order",
+        "say": "Put the steps of preparing for a discussion in order.",
+        "items": [
+          {"text": "Read the text all the way through"},
+          {"text": "Read it again and mark important parts"},
+          {"text": "Write a question you want to talk about"},
+          {"text": "Write an idea with evidence from a marked part"},
+          {"text": "Add a connection to something you already know"}
+        ],
+        "hints": [
+          "You have to read before you can mark anything. What comes first?",
+          "Marking comes before writing ideas, because ideas need evidence from the marked parts. What gets added last?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You know how to come prepared, follow the rules and do your role!",
+        "offscreen": "Before dinner, read something short with your family and each bring one question to talk about."
+      }
+    ]
+  }
+}

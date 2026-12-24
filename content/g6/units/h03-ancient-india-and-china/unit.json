@@ -1,0 +1,114 @@
+{
+  "id": "g6-h03",
+  "number": 72,
+  "title": "Ancient India and China",
+  "theme": "How do ideas hold people together? Study cities whose writing nobody can read, hear what Hindus and Buddhists believe, let three Chinese advisers argue, and trade with and without coins on the Silk Road.",
+  "lessons": ["g6-h03-l01", "g6-h03-l02", "g6-h03-l03", "g6-h03-l04"],
+  "guide": [
+    {
+      "heading": "Learn it yourself first",
+      "file": "parent-guide.md",
+      "nest": true
+    },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g6-h03-check-01",
+      "prompt": "Say: 'Name one thing that the Indus finds show for certain, and one thing they can't tell us yet. Why can't they?'",
+      "lookFor": "Shows: such as shared brick proportions, drains, weights or trade. Can't tell: such as names, rulers or beliefs, because the script is unread, texts are short, and much hasn't been dug up.",
+      "ifNotYet": "Revisit g6-h03-l01. Sort two evidence cards a day into shows, suggests and can't tell.",
+      "standards": ["D2.His.10.6-8"],
+      "lessons": ["g6-h03-l01"]
+    },
+    {
+      "id": "g6-h03-check-02",
+      "prompt": "Say: 'Suppose diggers find an Indus house in a city of Mesopotamia. What two questions would you ask next? What would you look at to answer them?'",
+      "lookFor": "Two questions that evidence could settle, each with a source, such as who lived there (graves, pots, tablets) or what they traded (goods, seals, weights).",
+      "ifNotYet": "Revisit g6-h03-l01. Give your child one find a day and ask for a question and the place to look.",
+      "standards": ["D2.His.12.6-8"],
+      "lessons": ["g6-h03-l01"]
+    },
+    {
+      "id": "g6-h03-check-03",
+      "prompt": "Say: 'To one person the Ganges is water on a map. To many Hindus it's much more. Explain what it is to them, and how it helps to join people together.'",
+      "lookFor": "Many Hindus believe that the river is the goddess Ganga, and that bathing in it washes away wrongs. Pilgrims and families share the same place, stories and actions, also from far away.",
+      "ifNotYet": "Revisit g6-h03-l02. Talk about a place that matters to your family, then use the same three questions for the river.",
+      "standards": ["D2.Geo.6.6-8"],
+      "lessons": ["g6-h03-l02"]
+    },
+    {
+      "id": "g6-h03-check-04",
+      "prompt": "Say: 'Ashoka wrote that he was sorry for conquering Kalinga. Give two things that may have shaped his view. Why might someone from Kalinga not have been satisfied?'",
+      "lookFor": "Such as the huge number of deaths and his Buddhist beliefs, or wanting peace in his empire. People in Kalinga had lost families and freedom, and he kept the land.",
+      "ifNotYet": "Revisit g6-h03-l02. Fill in the chart from lesson 2 for one person at a time.",
+      "standards": ["D2.His.4.6-8"],
+      "lessons": ["g6-h03-l02"]
+    },
+    {
+      "id": "g6-h03-check-05",
+      "prompt": "Say: 'People in a town keep dumping trash in the river. What would a Confucian, a Daoist and a Legalist each say?'",
+      "lookFor": "Confucian: leaders and families should set an example and teach duty. Daoist: follow nature and ask why it happens, without piling up rules. Legalist: clear law, rewards and punishments.",
+      "ifNotYet": "Revisit g6-h03-l03. Give one everyday problem a day and let your child be one adviser.",
+      "standards": ["D2.Civ.6.6-8"],
+      "lessons": ["g6-h03-l03"]
+    },
+    {
+      "id": "g6-h03-check-06",
+      "prompt": "Say: 'The Qin dynasty fell after 15 years. What changed when the Han took over? What carried on?'",
+      "lookFor": "Changed: the ruling family and the harshest laws, with Confucian learning favored later. Carried on: an emperor, standard writing and appointed officials.",
+      "ifNotYet": "Revisit g6-h03-l03. Draw the broken and the unbroken line, and place one card a day.",
+      "standards": ["D2.His.2.6-8"],
+      "lessons": ["g6-h03-l03"]
+    },
+    {
+      "id": "g6-h03-check-07",
+      "prompt": "Say: 'Why did silk go west and fine horses go east? Use the land in your answer.'",
+      "lookFor": "China had the mulberry trees, silkworms and skill for silk. The grasslands had pasture for horses, which China wanted. Each had what the other lacked.",
+      "ifNotYet": "Revisit g6-h03-l04. Choose a product a day and ask what kind of land and skill it needs.",
+      "standards": ["D2.Geo.11.6-8"],
+      "lessons": ["g6-h03-l04"]
+    },
+    {
+      "id": "g6-h03-check-08",
+      "prompt": "Say: 'You have honey and want a drum. The drum maker wants a goat. How does this go without money? How does it go with money?'",
+      "lookFor": "Without: you need someone with a goat who wants honey, and then go back to the drum maker. With: sell honey to anybody and pay for the drum. Money saves the searching.",
+      "ifNotYet": "Revisit g6-h03-l04. Play the four traders again, once without coins and once with 5 each.",
+      "standards": ["D2.Eco.5.6-8"],
+      "lessons": ["g6-h03-l04"]
+    },
+    {
+      "id": "g6-h03-check-m1",
+      "prompt": "Say: 'A new road with safe inns joins two far-off cities, and both agree to accept the same coins. Name one thing that will change for traders, and one that will change for ideas.'",
+      "lookFor": "Traders: faster, safer trips and easier payment without barter. Ideas: beliefs, skills, words or news spread with travelers.",
+      "ifNotYet": "Revisit g6-h03-l04. Move an object and a story along the yarn, and ask what is left behind at each stop.",
+      "standards": ["D2.Geo.7.6-8", "D2.Eco.5.6-8"],
+      "lessons": ["g6-h03-l04"]
+    },
+    {
+      "id": "g6-h03-check-m2",
+      "prompt": "Say: 'The strips from the well at Liye tell us what the county clerks did for the empire. Name two of those jobs. How might a farmer who paid the tax have seen that office? Why don't we know for sure?'",
+      "lookFor": "Two jobs such as taxes, records, post or reports. The farmer may have seen fear or a burden, or perhaps order and safety, depending on what the office took and gave. The strips were written by clerks, not farmers.",
+      "ifNotYet": "Revisit g6-h03-l01 and g6-h03-l03. Look at a form or bill at home. What does the office that made it do? What does the person who gets it think?",
+      "standards": ["D2.His.10.6-8", "D2.Civ.6.6-8", "D2.His.4.6-8"],
+      "lessons": ["g6-h03-l01", "g6-h03-l03"]
+    },
+    {
+      "id": "g6-h03-check-m3",
+      "prompt": "Say: 'Buddhism began in India and now has followers across Asia and beyond. How did it travel? How can a cutting from a tree help people far away feel linked to the place where it began?'",
+      "lookFor": "With monks, merchants, books and translators along land and sea routes. Buddhists believe that the Buddha awoke under the first tree, so its descendant ties them to that place and to each other.",
+      "ifNotYet": "Revisit g6-h03-l02 and g6-h03-l04. Reread the passage about the tree, and trace on the map where its cuttings went.",
+      "standards": ["D2.Geo.7.6-8", "D2.Geo.6.6-8"],
+      "lessons": ["g6-h03-l02", "g6-h03-l04"]
+    },
+    {
+      "id": "g6-h03-check-m4",
+      "prompt": "Say: 'In an invented country, a new family takes over. The coins have a new face, but the same weight. The same caravans come for its salt. What changed, and what continued? What would you look for to find out whether ordinary life got better?'",
+      "lookFor": "Changed: the rulers and the picture. Continued: the coin's weight and the salt trade, which depends on the land. Look at such things as houses, bones, tax lists or letters.",
+      "ifNotYet": "Revisit g6-h03-l01 and g6-h03-l03 and g6-h03-l04. Ask the same three questions about your town ten years ago and today.",
+      "standards": ["D2.His.2.6-8", "D2.His.12.6-8", "D2.Geo.11.6-8"],
+      "lessons": ["g6-h03-l01", "g6-h03-l03", "g6-h03-l04"]
+    }
+  ]
+}

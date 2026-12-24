@@ -1,0 +1,110 @@
+{
+  "id": "k1-u07-l1",
+  "order": 1,
+  "title": "Which One Rhymes?",
+  "strand": "literacy",
+  "domain": "phonological",
+  "week": 25,
+  "standards": ["RF.K.2.a"],
+  "skills": ["pa-rhyme-recognize"],
+  "foundations": ["P-LIT 1"],
+  "objective": "Hears which of 2 pictures rhymes with a third word (odd one out of 3 is a stretch).",
+  "objectiveChild": "Bee and tree sound the same at the end. They rhyme! Let's find the rhyming friend.",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "Rhyme cards (to print)",
+    "feelings faces (to print)",
+    "music and pose cards (to print)",
+    "a flower pot or cup",
+    "crayons"
+  ],
+  "manipulatives": ["rhyme-cards", "pose-cards", "feelings-faces"],
+  "vocabulary": ["rhyme", "sound the same", "garden", "listen"],
+  "review": ["k1-u02-l1", "k1-u04-l1", "k1-u05-l1"],
+  "prerequisites": ["k1-u04-l1", "k1-u05-l1"],
+  "checks": [
+    {
+      "id": "k1-u07-l1-check",
+      "prompt": "Run it on a review day during play, not as a test. Use 4 new sets: car with star or egg; moon with spoon or duck; mouse with house or leaf; pear with bear or corn. Move the rhyming picture to either side. Say: \"Car. Star or egg? Which one rhymes with car?\"",
+      "lookFor": "your child picks the rhyming picture in 3 of 4 sets on their own, on either side.",
+      "ifNotYet": "Not yet looks like: your child picks one side every time or guesses. Play one-pair thumbs up or down for a week, then try again. Keep the skill in review on the schedule (1, 3, 7, then 14 days).",
+      "standards": ["RF.K.2.a"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u07-l1.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Rhyming Friends in the Garden",
+        "skill_ids": ["pa-rhyme-recognize"],
+        "instruction_for_parent": "Say the first picture in each row, then the other two. Ask: Which one rhymes? Your child colors the rhyming friend.",
+        "layout": "grid",
+        "items": [
+          {"pictures": ["pear", "bear", "corn"], "task": "color the one that rhymes with pear"},
+          {"pictures": ["mouse", "leaf", "house"], "task": "color the one that rhymes with mouse"},
+          {"pictures": ["rock", "clock", "flower"], "task": "color the one that rhymes with rock"},
+          {"pictures": ["cat", "ant", "hat"], "task": "color the one that rhymes with cat"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. Today: which picture rhymes? Say each word with the app.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Bee. Tree. They rhyme!",
+        "hints": ["Let's listen again.", "Beeee, treeee.", "Bee, tree. Same sound at the end."],
+        "praise": "You listened to bee and tree.",
+        "parentCard": "Say it with your child: bee, tree.",
+        "show": [{"picture": "bee"}, {"picture": "tree"}]
+      },
+      {
+        "type": "choose",
+        "say": "Bee. Which one rhymes? Tree or worm?",
+        "hints": [
+          "Hmm, let's listen again.",
+          "Bee, treeee. Bee, worm. Which sounds the same?",
+          "Bee, tree. Tree rhymes! Tap the tree."
+        ],
+        "praise": "You tapped tree. Bee and tree rhyme.",
+        "parentCard": "Ask: Does worm sound like bee?",
+        "options": [{"picture": "tree"}, {"picture": "worm"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Cake. Which one rhymes? Sun or snake?",
+        "hints": [
+          "Hmm, let's listen again.",
+          "Cake, snaaake. Cake, sun. Which sounds the same?",
+          "Cake, snake. Snake rhymes! Tap the snake."
+        ],
+        "praise": "You heard it. Cake and snake rhyme.",
+        "parentCard": "Stretch the ends with your child: cake, snake.",
+        "options": [{"picture": "sun"}, {"picture": "snake"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Goat. Which one rhymes? Boat or carrot?",
+        "hints": [
+          "Hmm, let's listen again.",
+          "Goat, boooat. Goat, carrot. Which sounds the same?",
+          "Goat, boat. Boat rhymes! Tap the boat."
+        ],
+        "praise": "You listened to the end and found boat.",
+        "parentCard": "Ask: How do you know they rhyme?",
+        "options": [{"picture": "boat"}, {"picture": "carrot"}],
+        "answer": 0
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's find rhyming friends in the garden.",
+        "offscreen": "Rhyme Garden"
+      }
+    ]
+  }
+}

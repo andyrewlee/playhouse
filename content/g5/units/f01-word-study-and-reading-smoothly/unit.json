@@ -1,0 +1,107 @@
+{
+  "id": "g5-f01",
+  "number": 20,
+  "title": "Word study and reading smoothly",
+  "theme": "Reading unfamiliar long words with suffixes, Greek and Latin roots and stress, confirming and fixing words from context, reading with a purpose, and reading prose and poetry aloud with a fitting rate and expression",
+  "lessons": ["g5-f01-l01", "g5-f01-l02", "g5-f01-l03", "g5-f01-l04", "g5-f01-l05", "g5-f01-l06"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g5-f01-check-01",
+      "prompt": "Write in a column: musician, decision, adventure, delicious, initial, explosion, pressure. 'Read each word. Underline the ending and tell me how it sounds.'",
+      "lookFor": "All seven read correctly, with the endings said /shun/ (musician), /zhun/ (decision, explosion), /cher/ (adventure), /shus/ (delicious), /shul/ (initial) and /sher/ (pressure). Each ending is read as one chunk.",
+      "ifNotYet": "Revisit g5-f01-l01. Play Ending sound bingo and sort five word cards a day by their ending sound, about 5 minutes on most days for a week, then redo this standard's items on a new day.",
+      "standards": ["RF.5.3.a"],
+      "milestone": "Secure: all three items for this standard right without a hint. Developing: two right, or right after a hint. Not yet: one or none right.",
+      "lessons": ["g5-f01-l01"]
+    },
+    {
+      "id": "g5-f01-check-02",
+      "prompt": "Show the passage Monarchs on the Move (in check.md). Say: 'Read to find out: why do monarch butterflies fly so far every fall?' After your child reads, ask for the answer and the proof.",
+      "lookFor": "Your child answers that monarchs can't survive a cold northern winter, so they fly south to places like the mountain forests of Mexico, where the air stays cool but not freezing and they can rest through the winter. Your child points to the sentences in the second paragraph that say so.",
+      "ifNotYet": "Revisit g5-f01-l05. Before each nonfiction reading for a week, write a purpose question on a sticky note together, skim the headings or first sentences to find the part that answers it, and put the note on the proof. Then redo this standard's items on a new day.",
+      "standards": ["RF.5.4.a"],
+      "milestone": "Secure: both items for this standard right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g5-f01-l05"]
+    },
+    {
+      "id": "g5-f01-check-03",
+      "prompt": "Write and have your child read: 'Camels can cross the desert for days.' 'Please don't desert your team.' 'The farm will produce more apples this year.' 'The store sells fresh produce.' 'Wait a minute while I find my glasses.' Then ask: 'How did you know how to say desert and produce each time?'",
+      "lookFor": "Each word said the right way: DES-ert, then de-SERT; pro-DUCE, then PRO-duce; MIN-it. Your child explains that the rest of the sentence showed whether the word was a thing or an action.",
+      "ifNotYet": "Revisit g5-f01-l04. Play Homograph duel and read one two-way word card a day, both sides, for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.5.4.c"],
+      "milestone": "Secure: both items for this standard right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g5-f01-l04"]
+    },
+    {
+      "id": "g5-f01-check-04",
+      "prompt": "After the purpose question, your child reads Monarchs on the Move aloud twice, the second time to you, as if recording it for a science podcast.",
+      "lookFor": "On the second reading: almost every word right, at a talking pace, in phrases, with pauses at commas and periods, the long words read smoothly, and a voice that shows interest in the facts.",
+      "ifNotYet": "Revisit g5-f01-l06. Do echo reading with one paragraph a day: you read, your child copies your phrasing and pace, then reads it alone. Practice for a week, then redo this standard's items on a new day.",
+      "standards": ["RF.5.4.b"],
+      "milestone": "Secure: both items for this standard right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g5-f01-l06"]
+    },
+    {
+      "id": "g5-f01-check-05",
+      "prompt": "Write in a column: biography, thermometer, chronological, inject, manuscript, conductor. 'Read each word. Then draw a box around each Greek or Latin root.'",
+      "lookFor": "All six read correctly, with bio, therm and meter, chron and log, ject, script and duct boxed (graph in biography counts too). The ch in chronological is said /k/, and each root is read as one chunk.",
+      "ifNotYet": "Revisit g5-f01-l02. Play Root riddles with two root families a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.5.3.a"],
+      "milestone": "Secure: all three items for this standard right without a hint. Developing: two right, or right after a hint. Not yet: one or none right.",
+      "lessons": ["g5-f01-l02"]
+    },
+    {
+      "id": "g5-f01-check-06",
+      "prompt": "Read this sentence from Monarchs on the Move aloud with one word wrong while your child follows along: 'The monarch's bright orange and black wings are a warming: stay away!' Ask: 'Did that make sense? Fix it.' Then ask: 'Was there a part of the passage you reread? What did you do when something didn't make sense?'",
+      "lookFor": "Your child catches warming, looks at the letters and fixes it to warning, explaining that a warming makes no sense there. Your child names a place they reread, or explains a step from the fix-up ladder they would use: reread, read to the end of the sentence, or say it in their own words.",
+      "ifNotYet": "Revisit g5-f01-l04 and g5-f01-l05. Play Spot my slip with a chapter book for about a week, and ask for a one-sentence summary of each section before going on, then redo this standard's items on a new day.",
+      "standards": ["RF.5.4.c"],
+      "milestone": "Secure: both items for this standard right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g5-f01-l04", "g5-f01-l05"]
+    },
+    {
+      "id": "g5-f01-check-07",
+      "prompt": "Write in a column: electricity, competition, photography, curiosity, academic, historical. 'Read each word. Then say it again and tap the table on the stressed syllable.'",
+      "lookFor": "All six read correctly with the stress in the right place: e-lec-TRIC-i-ty, com-pe-TI-tion, pho-TOG-ra-phy, cu-ri-OS-i-ty, ac-a-DEM-ic, his-TOR-i-cal. Your child may flex the stress once before landing on the real word.",
+      "ifNotYet": "Revisit g5-f01-l03. Play Stress shift challenge with one word family a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.5.3.a"],
+      "milestone": "Secure: all three items for this standard right without a hint. Developing: two right, or right after a hint. Not yet: one or none right.",
+      "lessons": ["g5-f01-l03"]
+    },
+    {
+      "id": "g5-f01-check-08",
+      "prompt": "Show the poem Last Bell (in check.md). Your child reads it once quietly, then aloud to you twice.",
+      "lookFor": "On the last reading: accurate, carrying on where a sentence runs to the next line (after wall, drip, desk and free), slow and bored in the first stanza, fast and excited in the second, and slower with a wry, joking tone in the third.",
+      "ifNotYet": "Revisit g5-f01-l06. Read one stanza of The Kite a day as echo reading, drawing arrows where sentences run on and marking each stanza slow or fast, for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.5.4.b"],
+      "milestone": "Secure: both items for this standard right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g5-f01-l06"]
+    },
+    {
+      "id": "g5-f01-check-09",
+      "prompt": "After reading Last Bell, ask: 'What is the poem about? How does the speaker feel in each stanza, and which words show it?'",
+      "lookFor": "Your child says it is about waiting for the last bell of the school day, rushing out, and knowing the same wait will happen tomorrow. The speaker is bored and impatient (creeping slower than slow, a tiny drip), then excited and free (racing, free, fly), then resigned but joking (that very desk, that very clock).",
+      "ifNotYet": "Revisit g5-f01-l06. After every reading for a week, ask for a two-sentence retell and one feeling word with proof before anything else, then redo this standard's items on a new day.",
+      "standards": ["RF.5.4.a"],
+      "milestone": "Secure: both items for this standard right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g5-f01-l06"]
+    },
+    {
+      "id": "g5-f01-check-m1",
+      "prompt": "Write: 'Curiosity led the photographer into the electrical storm, and her photographs were incredible!' Your child reads it once to work out the words, then a second time with expression, as if telling a friend.",
+      "lookFor": "Curiosity, photographer, electrical, photographs and incredible read correctly with the right stress the first time, and the second reading is smooth and amazed, rising to the exclamation point.",
+      "ifNotYet": "Revisit g5-f01-l03 and g5-f01-l06. Each day, write one sentence with a long word. Your child finds the stressed syllable, then reads the whole sentence twice: once to get it right and once with feeling. Play for about a week, then try the mixed item again on a new day.",
+      "standards": ["RF.5.3.a", "RF.5.4.b"],
+      "lessons": ["g5-f01-l03", "g5-f01-l06"]
+    },
+    {
+      "id": "g5-f01-check-m2",
+      "prompt": "Point to biologists in Monarchs on the Move. 'Read this word. What roots do you see, and what do they tell you a biologist studies? Then answer: how do biologists learn about the path the monarchs take?'",
+      "lookFor": "Your child reads biologists correctly, names the roots bio (life) and log (study of), and says a biologist studies living things (the passage also says so right after the word). Biologists put tiny numbered stickers on monarchs' wings, and when people find a tagged butterfly they report where, with the sentences as proof.",
+      "ifNotYet": "Revisit g5-f01-l02 and g5-f01-l05. In each nonfiction reading for a week, find one word with a root you know, read it, and use it to answer a question about that part. Then try the mixed item again on a new day.",
+      "standards": ["RF.5.3.a", "RF.5.4.a"],
+      "lessons": ["g5-f01-l02", "g5-f01-l05"]
+    }
+  ]
+}

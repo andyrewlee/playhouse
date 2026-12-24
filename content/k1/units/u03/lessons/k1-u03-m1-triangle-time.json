@@ -1,0 +1,132 @@
+{
+  "id": "k1-u03-m1",
+  "order": 1,
+  "title": "Triangle Time",
+  "strand": "math",
+  "domain": "shapes",
+  "week": 9,
+  "standards": ["K.G.A.2"],
+  "skills": ["geo-shapes-2d-name"],
+  "foundations": ["P-MATH 9"],
+  "objective": "Finds and names triangles, big and small, pointing up or tipped over, and says why a not-triangle is not one.",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "shape cards (to print)",
+    "Triangle Time printable (to print)",
+    "3 craft sticks or straws",
+    "crayons",
+    "a cracker or sandwich cut into a triangle",
+    "big red and green cards",
+    "4 feelings faces"
+  ],
+  "manipulatives": ["shape-cards"],
+  "vocabulary": ["triangle", "corner", "side", "point", "closed"],
+  "review": ["k1-u02-m1", "k1-u02-m2"],
+  "prerequisites": ["k1-u02-m1", "k1-u02-m2"],
+  "checks": [
+    {
+      "id": "k1-u03-m1-check",
+      "prompt": "During play on a later day, lay out a flat triangle and a circle or square. Say: Show me the triangle. What's its name? Then show your gap drawing: Say: Is this a triangle?",
+      "lookFor": "your child points to the triangle, says \"triangle\", and shows or says why the gap shape isn't one.",
+      "ifNotYet": "Not yet looks like: your child picks the other shape or needs you to name it. More stick building and hunting, then try again.",
+      "standards": ["K.G.A.2"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u03-m1.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Triangle or Not?",
+        "skill_ids": ["geo-shapes-2d-name"],
+        "instruction_for_parent": "Point to each shape. Ask: Is it a triangle? How do you know? Your child colors the triangles and leaves the others.",
+        "layout": "grid",
+        "items": [
+          {"shape": "triangle", "size": "large", "rotate": 0, "task": "color it"},
+          {"shape": "triangle", "size": "small", "rotate": 45, "task": "color it"},
+          {"shape": "triangle-open", "size": "large", "rotate": 0, "task": "leave it: it has a gap"},
+          {
+            "shape": "triangle-round-corners",
+            "size": "large",
+            "rotate": 0,
+            "task": "leave it: no pointy corners"
+          }
+        ]
+      },
+      {
+        "title": "Build a Triangle",
+        "skill_ids": ["geo-shapes-2d-name"],
+        "instruction_for_parent": "Your child lays 3 sticks on the outline. Count sides and corners. Then they build one in the empty space, any way up.",
+        "layout": "mat",
+        "items": [
+          {
+            "shape": "triangle",
+            "outline": "thick dashed, sitting flat",
+            "task": "lay 3 sticks on the sides"
+          },
+          {"shape": "triangle", "outline": "none, empty space", "task": "build one on your own"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. Today: triangles, big, small and tipped. Count corners with their finger.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Big, small, tipped. All triangles!",
+        "praise": "You watched three triangles.",
+        "parentCard": "Count corners with your child: 1, 2, 3.",
+        "show": {
+          "text": "a big triangle, then a small one, then one tipped over; corners glow 1, 2, 3"
+        }
+      },
+      {
+        "type": "choose",
+        "say": "Tap the triangle.",
+        "hints": [
+          "Hmm, let's look again.",
+          "Look for pointy corners. Which one has them?",
+          "This one has 3 corners. Tap the triangle."
+        ],
+        "praise": "You found the triangle. You saw its pointy corners!",
+        "parentCard": "Ask: How did you know?",
+        "options": [{"token": "triangle-flat"}, {"shape": "circle"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Which one is a triangle?",
+        "hints": [
+          "Hmm, let's look again.",
+          "One has a gap. Which one is closed?",
+          "This one is closed all round. Tap it."
+        ],
+        "praise": "You found the closed triangle. The other one has a gap!",
+        "parentCard": "Trace the gap with your child's finger: open, not a triangle.",
+        "options": [{"token": "triangle-flat"}, {"token": "triangle-open"}],
+        "answer": 0
+      },
+      {
+        "type": "place",
+        "say": "Put the tipped triangle on Fox.",
+        "hints": [
+          "Hmm, let's listen again.",
+          "See the triangle? Fox is waiting.",
+          "Watch: slide it to Fox. Now you try."
+        ],
+        "praise": "Fox has a tipped triangle hat. Still a triangle!",
+        "parentCard": "Say: Tipped over, still 3 corners.",
+        "items": [{"token": "triangle-tipped", "name": "the tipped triangle"}],
+        "spots": [{"picture": "fox", "name": "the fox"}],
+        "answer": [0]
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's go on a triangle hunt.",
+        "offscreen": "Triangle hunt and Build a Triangle"
+      }
+    ]
+  }
+}

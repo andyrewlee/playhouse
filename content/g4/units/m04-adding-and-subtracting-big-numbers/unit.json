@@ -1,0 +1,94 @@
+{
+  "id": "g4-m04",
+  "number": 4,
+  "title": "Adding and subtracting big numbers",
+  "theme": "Add and subtract whole numbers up to 1,000,000 fluently with the standard algorithm: line up the places, regroup in any place and across zeros, check with the inverse operation and an estimate, and solve word problems with big numbers.",
+  "lessons": ["g4-m04-l01", "g4-m04-l02", "g4-m04-l03", "g4-m04-l04", "g4-m04-l05", "g4-m04-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g4-m04-check-01",
+      "prompt": "Write 3,648 + 2,795 across the page. Say: 'Write this in columns and add. What does each carried 1 stand for?'",
+      "lookFor": "6,443, with the places lined up and each carry named: 1 ten from 13 ones, 1 hundred from 14 tens, 1 thousand from 14 hundreds.",
+      "ifNotYet": "Revisit g4-m04-l01. Play Disk Trader from that lesson a few times a week, writing every trade in columns, then ask this item again on a new day.",
+      "standards": ["4.NBT.B.4", "MP6"],
+      "lessons": ["g4-m04-l01"]
+    },
+    {
+      "id": "g4-m04-check-02",
+      "prompt": "Write 8,452 - 3,876. Say: 'Subtract in columns. Tell me each place where you regroup.'",
+      "lookFor": "4,576, with a regrouping for the ones, the tens and the hundreds, and each crossed-out digit rewritten one less.",
+      "ifNotYet": "Revisit g4-m04-l03. Play Countdown to Zero from this unit's activities for a week, saying 'Is the top digit big enough?' before every place, then ask again.",
+      "standards": ["4.NBT.B.4", "MP7"],
+      "lessons": ["g4-m04-l03"]
+    },
+    {
+      "id": "g4-m04-check-03",
+      "prompt": "Say: 'Add 386,759 + 245,368.'",
+      "lookFor": "632,127, with five carries (from the ones, tens, hundreds, thousands and ten thousands) all written and added.",
+      "ifNotYet": "Revisit g4-m04-l02. Play Carry Counter from that lesson for a week, predicting the carries before adding, then ask again.",
+      "standards": ["4.NBT.B.4", "MP7"],
+      "lessons": ["g4-m04-l02"]
+    },
+    {
+      "id": "g4-m04-check-04",
+      "prompt": "Say: 'Subtract 50,000 - 23,684. Show me how you renamed 50,000.'",
+      "lookFor": "26,316, with 50,000 renamed as 4 ten thousands, 9 thousands, 9 hundreds, 9 tens and 10 ones, or found with the shortcut (49,999 - 23,684) + 1.",
+      "ifNotYet": "Revisit g4-m04-l04. Play Zero Hero from that lesson for a week, renaming the round number before every problem, then ask again.",
+      "standards": ["4.NBT.B.4", "MP8"],
+      "lessons": ["g4-m04-l04"]
+    },
+    {
+      "id": "g4-m04-check-05",
+      "prompt": "Write 63,105 - 27,489 = 36,716. Say: 'Jo says this is right. Check it with an estimate and with addition. Which check catches the mistake? What is the right answer?'",
+      "lookFor": "The estimate (63,000 - 27,000 = 36,000) is close, so it doesn't catch the mistake. Addition does: 36,716 + 27,489 = 64,205, not 63,105. The right answer is 35,616.",
+      "ifNotYet": "Revisit g4-m04-l05. Play Spot the Fib from that lesson for a week, using both checks on every card and saying which one caught each fib, then ask again.",
+      "standards": ["4.NBT.B.4", "MP3"],
+      "lessons": ["g4-m04-l05"]
+    },
+    {
+      "id": "g4-m04-check-06",
+      "prompt": "Say: 'A stadium sold 48,275 tickets on Saturday and 39,860 tickets on Sunday. How many tickets did it sell on both days? How many more did it sell on Saturday?' Ask your child to draw a bar model.",
+      "lookFor": "88,135 tickets in all (48,275 + 39,860) and 8,415 more on Saturday (48,275 - 39,860), with bars that show the total and the difference, and an answer sentence for each.",
+      "ifNotYet": "Revisit g4-m04-l06. Play Story Spinner from that lesson for a week, drawing the bar model before every solve, then ask again.",
+      "standards": ["4.NBT.B.4", "MP4"],
+      "lessons": ["g4-m04-l06"]
+    },
+    {
+      "id": "g4-m04-check-07",
+      "prompt": "Say: 'Subtract 715,342 - 286,517.'",
+      "lookFor": "428,825, with a regrouping for the ones, hundreds, thousands and ten thousands, and none for the tens or the hundred thousands.",
+      "ifNotYet": "Revisit g4-m04-l03. Play Regroup or Not? from that lesson with six-digit numbers for a week, then ask again.",
+      "standards": ["4.NBT.B.4", "MP7"],
+      "lessons": ["g4-m04-l03"]
+    },
+    {
+      "id": "g4-m04-check-08",
+      "prompt": "Say: 'Add 567,438 + 432,562. What do you notice?'",
+      "lookFor": "1,000,000. Every place regroups, so each place writes 0, and the last carry makes 1 million.",
+      "ifNotYet": "Revisit g4-m04-l02. Play Million Hunt from that lesson for a week, then ask again.",
+      "standards": ["4.NBT.B.4", "MP7"],
+      "lessons": ["g4-m04-l02"]
+    },
+    {
+      "id": "g4-m04-check-m1",
+      "prompt": "Write 70,000 - 4,286 across the page. Say: 'Write this in columns and subtract. Why does the 4 of 4,286 go under a 0 and not under the 7?'",
+      "lookFor": "65,714. The 4 is 4 thousands, so it lines up under the thousands place of 70,000, which is a 0. Your child regroups across the zeros: 6 ten thousands, 9 thousands, 9 hundreds, 9 tens and 10 ones.",
+      "ifNotYet": "Revisit g4-m04-l01 and g4-m04-l04. For a week, do one problem a day with a round top number and a shorter bottom number, writing the place labels first and renaming the top number before subtracting. Then try the item again.",
+      "standards": ["4.NBT.B.4", "MP6", "MP8"],
+      "lessons": ["g4-m04-l01", "g4-m04-l04"]
+    },
+    {
+      "id": "g4-m04-check-m2",
+      "prompt": "Say: 'A library has 125,400 books. It gives away 18,750 old books and buys 9,365 new ones. How many books does it have now? Estimate first, then solve, then check that your answer makes sense.'",
+      "lookFor": "An estimate of about 125,000 - 19,000 + 9,000 = 115,000, then 125,400 - 18,750 = 106,650 and 106,650 + 9,365 = 116,015 books, close to the estimate. Your child names the two steps and checks at least one step with the inverse operation.",
+      "ifNotYet": "Revisit g4-m04-l05 and g4-m04-l06. For a week, solve one two-step story a day: estimate first, draw the bar model, solve, then check one step with the inverse. Then try the item again.",
+      "standards": ["4.NBT.B.4", "MP3", "MP4"],
+      "lessons": ["g4-m04-l05", "g4-m04-l06"]
+    }
+  ]
+}

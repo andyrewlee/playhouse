@@ -1,0 +1,106 @@
+{
+  "id": "g5-m08",
+  "number": 8,
+  "title": "Converting measurements and line plots",
+  "theme": "Convert between bigger and smaller units of length, mass, weight, liquid volume and time within the metric system and within the customary system, writing leftovers as fractions, and use conversions in multi-step real-world problems. Then make line plots of measurements in halves, fourths and eighths and use fraction operations to answer questions about the data, including sharing a total out evenly.",
+  "lessons": ["g5-m08-l01", "g5-m08-l02", "g5-m08-l03", "g5-m08-l04", "g5-m08-l05", "g5-m08-l06"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g5-m08-check-01",
+      "prompt": "Write on paper: 4.6 m = ? cm and 75 cm = ? m. Say: 'Convert both. For each one, tell me whether you multiplied or divided, and why.'",
+      "lookFor": "460 cm and 0.75 m. Your child says centimeters are smaller so there are more of them (multiply by 100), and meters are bigger so there are fewer (divide by 100).",
+      "ifNotYet": "Revisit g5-m08-l01. Play Unit Swap Cards (in lesson 1) for a week, saying 'multiply' or 'divide' for every pair, then ask this item again on a new day.",
+      "standards": ["5.MD.A.1"],
+      "lessons": ["g5-m08-l01"]
+    },
+    {
+      "id": "g5-m08-check-02",
+      "prompt": "Give your child these lengths in inches: 1 1/2, 1 3/4, 1 1/8, 1 1/2, 2, 1 3/4, 1 1/2, 1 5/8. Say: 'Make a line plot from 1 to 2 inches marked in eighths. Then tell me how much longer the longest object is than the shortest.'",
+      "lookFor": "A plot with 3 Xs at 1 1/2, 2 Xs at 1 3/4 and one X each at 1 1/8, 1 5/8 and 2 (8 Xs in all). The difference is 2 - 1 1/8 = 7/8 inch.",
+      "ifNotYet": "Revisit g5-m08-l04. Play Guess the Data (in lesson 4) for a week, renaming every half and fourth as eighths, then ask again.",
+      "standards": ["5.MD.B.2"],
+      "lessons": ["g5-m08-l04"]
+    },
+    {
+      "id": "g5-m08-check-03",
+      "prompt": "Say: 'Write 50 inches in feet and inches, and as a mixed number of feet. Then change 2 3/4 pounds to ounces.'",
+      "lookFor": "4 ft 2 in, which is 4 2/12 = 4 1/6 ft. 2 3/4 lb = 32 + 12 = 44 oz.",
+      "ifNotYet": "Revisit g5-m08-l02. Play Leftover Inches (in lesson 2) for a week, writing every leftover as a fraction of a foot, then ask again.",
+      "standards": ["5.MD.A.1"],
+      "lessons": ["g5-m08-l02"]
+    },
+    {
+      "id": "g5-m08-check-04",
+      "prompt": "Draw a line plot of 4 beakers of water in liters: one X each at 1/8, 3/8, 1/2 and 1. Say: 'What is the total? If the water were poured so every beaker had the same amount, how much would each hold?'",
+      "lookFor": "Total: 1/8 + 3/8 + 4/8 + 8/8 = 16/8 = 2 liters. Fair share: 2 ÷ 4 = 1/2 liter.",
+      "ifNotYet": "Revisit g5-m08-l05. Play Fair Share Pour (in lesson 5) for a week with real water, then ask again.",
+      "standards": ["5.MD.B.2"],
+      "lessons": ["g5-m08-l05"]
+    },
+    {
+      "id": "g5-m08-check-05",
+      "prompt": "Say: 'A bag holds 5 pounds of flour. Each loaf of bread uses 12 ounces. How many loaves can you make, and how much flour is left? Tell me your plan first.'",
+      "lookFor": "Plan: change 5 lb to 80 oz, then divide by 12. 80 ÷ 12 = 6 R 8, so 6 loaves with 8 ounces left.",
+      "ifNotYet": "Revisit g5-m08-l03. Play String Shop (in lesson 3) for a week, writing the plan before every order, then ask again.",
+      "standards": ["5.MD.A.1"],
+      "lessons": ["g5-m08-l03"]
+    },
+    {
+      "id": "g5-m08-check-06",
+      "prompt": "Draw a line plot of rain in inches: 3 Xs at 1/8, 2 Xs at 1/4, 1 X at 1/2 and 1 X at 3/4. Say: 'What was the total rain? How much more fell on the 1/2 and 3/4 inch days together than on all the 1/8 inch days?'",
+      "lookFor": "Total: 3/8 + 4/8 + 4/8 + 6/8 = 17/8 = 2 1/8 inches. Comparison: 1 1/4 - 3/8 = 7/8 inch more.",
+      "ifNotYet": "Revisit g5-m08-l06. Play Question Swap (in lesson 6) for a week, color-coding the groups of Xs first, then ask again.",
+      "standards": ["5.MD.B.2"],
+      "lessons": ["g5-m08-l06"]
+    },
+    {
+      "id": "g5-m08-check-07",
+      "prompt": "Say: 'Teddy says 3 kg is 300 g. Is Teddy right? Then change 640 mL to liters.'",
+      "lookFor": "No. Kilo means a thousand, so 3 kg = 3,000 g. 640 mL = 640 ÷ 1,000 = 0.64 L.",
+      "ifNotYet": "Revisit g5-m08-l01. Play Metric Scavenger Hunt (in lesson 1) for a week, converting every label you find, then ask again.",
+      "standards": ["5.MD.A.1"],
+      "lessons": ["g5-m08-l01"]
+    },
+    {
+      "id": "g5-m08-check-08",
+      "prompt": "Say: 'Five shells measure 2 1/4, 2 1/2, 2 1/2, 2 3/8 and 2 1/2 inches. If you lay the 2 1/2 inch shells end to end, how long is the row? How much longer is the longest shell than the shortest?'",
+      "lookFor": "3 × 2 1/2 = 7 1/2 inches. 2 1/2 - 2 1/4 = 1/4 inch.",
+      "ifNotYet": "Revisit g5-m08-l04. Play Leaf Line Plot (in lesson 4) for a week, asking one multiplying question about each plot, then ask again.",
+      "standards": ["5.MD.B.2"],
+      "lessons": ["g5-m08-l04"]
+    },
+    {
+      "id": "g5-m08-check-09",
+      "prompt": "Say: 'You buy 4 bottles of juice, each 1.75 liters. You pour it into cups of 250 mL. How many cups can you fill?'",
+      "lookFor": "4 × 1.75 = 7 L = 7,000 mL, and 7,000 ÷ 250 = 28 cups. Your child converts liters to milliliters (or 250 mL to 0.25 L) before dividing.",
+      "ifNotYet": "Revisit g5-m08-l03. Play Party Planner (in lesson 3) for a week, writing a plan for every item, then ask again.",
+      "standards": ["5.MD.A.1"],
+      "lessons": ["g5-m08-l03"]
+    },
+    {
+      "id": "g5-m08-check-10",
+      "prompt": "Draw a line plot of water used by 6 plants, in cups: 3 Xs at 1/4, 2 Xs at 3/8 and 1 X at 1/2. Say: 'What is the total? If the same total were shared evenly by the 6 plants, how much would each get?'",
+      "lookFor": "Total: 6/8 + 6/8 + 4/8 = 16/8 = 2 cups. Fair share: 2 ÷ 6 = 2/6 = 1/3 cup.",
+      "ifNotYet": "Revisit g5-m08-l05. Play Snack Share (in lesson 5) for a week, writing each share as a division and a fraction, then ask again.",
+      "standards": ["5.MD.B.2"],
+      "lessons": ["g5-m08-l05"]
+    },
+    {
+      "id": "g5-m08-check-m1",
+      "prompt": "Say: 'Six ribbons measure 10 1/2, 12, 11 3/4, 12, 10 1/2 and 11 1/4 inches. Make a line plot from 10 to 12 inches in fourths. What is the total length? Write it in feet and inches.'",
+      "lookFor": "A plot with 2 Xs at 10 1/2, 1 at 11 1/4, 1 at 11 3/4 and 2 at 12. Total: 21 + 11 1/4 + 11 3/4 + 24 = 68 inches, which is 5 ft 8 in (5 2/3 ft).",
+      "ifNotYet": "Revisit g5-m08-l02 and g5-m08-l04. Make one small plot a day for a week, total it, and change the total to feet and inches with a ruler beside you, then ask again.",
+      "standards": ["5.MD.A.1", "5.MD.B.2"],
+      "lessons": ["g5-m08-l02", "g5-m08-l04"]
+    },
+    {
+      "id": "g5-m08-check-m2",
+      "prompt": "Draw a line plot of 6 beakers in liters: 2 Xs at 1/4, 2 Xs at 1/2 and 2 Xs at 3/4. Say: 'What is the total in liters? If it were shared evenly by the 6 beakers, how many milliliters would each beaker hold?'",
+      "lookFor": "Total: 1/2 + 1 + 1 1/2 = 3 liters. Fair share: 3 ÷ 6 = 1/2 liter, which is 500 mL.",
+      "ifNotYet": "Revisit g5-m08-l01 and g5-m08-l05. Pour real water into cups, find each fair share, and say it in both units. Do one a day for a week, then ask again.",
+      "standards": ["5.MD.A.1", "5.MD.B.2"],
+      "lessons": ["g5-m08-l01", "g5-m08-l05"]
+    }
+  ]
+}

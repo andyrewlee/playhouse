@@ -1,0 +1,147 @@
+{
+  "id": "g3-l02-l04",
+  "order": 4,
+  "title": "Glossaries and dictionaries, print and digital",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.3.4.d", "L.3.6"],
+  "objective": "Your child uses a glossary and a beginning dictionary, in print and, with you beside them, on a screen, to find or check the exact meaning of key words and phrases. They find entries with guide words, read the part of speech and every numbered meaning, look for phrases listed under a main word (come down with), and choose the meaning that fits the sentence. They also learn and use science words from a passage about the water cycle.",
+  "objectiveChild": "I can look up a word or phrase in a glossary or dictionary and choose the exact meaning that fits.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A beginning dictionary or children's dictionary",
+    "The passage Where Does Rain Come From? in this lesson",
+    "A tablet or computer with a children's dictionary, used together with you, if you have one",
+    "A glass of ice water",
+    "A plate",
+    "A timer",
+    "Sticky notes",
+    "Index cards",
+    "A paper plate",
+    "Crayons",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "glossary", "meaning": "A list of key words from one book, with their meanings, in ABC order near the back."},
+    {"word": "guide words", "meaning": "The two words at the top of a dictionary page that show the first and last entries on that page."},
+    {"word": "part of speech", "meaning": "What job a word does, such as noun, verb or adjective; a dictionary tells you this for each meaning."},
+    {"word": "evaporate", "meaning": "To change from a liquid, like water, into a gas you can't see."},
+    {"word": "condense", "meaning": "To change from a gas into a liquid, like water vapor turning into tiny drops."},
+    {"word": "precipitation", "meaning": "Water that falls from clouds as rain, snow, sleet or hail."}
+  ],
+  "prerequisites": ["g3-l02-l03", "g3-l01-l07"],
+  "checks": [
+    {
+      "id": "g3-l02-l04-c1",
+      "prompt": "Show the sample entry for coat. Say: 'Dad put a fresh coat of paint on the fence. Which meaning of coat fits? Why not the other one?'",
+      "lookFor": "Meaning 2, a thin layer that covers something, because the sentence is about paint on a fence, not clothing.",
+      "ifNotYet": "Read each numbered meaning in place of the word: 'a fresh piece of clothing of paint'? Play Which meaning? with one word a day for a few days.",
+      "standards": ["L.3.4.d"],
+      "milestone": "Secure: the right meaning and a reason from the sentence, with no hint."
+    },
+    {
+      "id": "g3-l02-l04-c2",
+      "prompt": "Say: 'Grandpa came down with a cold. Look up come in the dictionary, or on the sample page. What does came down with mean here?'",
+      "lookFor": "Your child finds come, finds the phrase come down with under it, and says it means started to have an illness.",
+      "ifNotYet": "Show where phrases sit in an entry, after the main meanings in dark print. Look up one phrase together each day: come up with, give up, look after.",
+      "standards": ["L.3.4.d"],
+      "milestone": "Secure: finds the phrase and its exact meaning, with no hint."
+    },
+    {
+      "id": "g3-l02-l04-c3",
+      "prompt": "Say: 'A puddle on the sidewalk is gone by afternoon. Explain where the water went, using evaporate and water vapor.'",
+      "lookFor": "The sun heated the water and it evaporated: it changed into water vapor, a gas in the air you can't see.",
+      "ifNotYet": "Reread the second paragraph of Where Does Rain Come From? and the glossary entries. Then watch a wet cloth dry over a day and explain it together.",
+      "standards": ["L.3.6"],
+      "milestone": "Secure: uses both science words correctly in the explanation."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-l02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Glossaries and dictionaries, print and digital",
+        "instructions_parent": "Your child uses the passage and its glossary, the sample dictionary page printed here and a real dictionary (print, or on a screen with you beside them) for 7 and 8. They write each answer on the lines.",
+        "items": [
+          {"type": "passage"},
+          {"type": "info", "text": "", "visual": {"kind": "card", "title": "Sample dictionary page", "text": "**cloud** / **cool** (guide words)\n**cloud** (noun) 1. a white or gray mass of tiny drops of water or ice floating high in the sky. 2. a mass of something in the air, like smoke or dust: a cloud of dust.\n**coat** (noun) 1. a piece of clothing with sleeves that you wear over other clothes to stay warm. 2. a thin layer that covers something: a coat of paint.\n**collect** (verb) 1. to gather together: Rainwater collects in the bucket. 2. to save things of one kind as a hobby: My cousin collects stamps.\n**come** (verb) to move toward someone or something. **come down with** to start to have an illness. **come up with** to think of an idea.\n**condense** (verb) 1. to change from a gas into a liquid: Water vapor condenses into drops. 2. to make something shorter: Condense your story into one page.\n**cool** (adjective) 1. a little cold, but not very cold. 2. calm, not upset or excited."}},
+          {"type": "problem", "text": "In the glossary, what does evaporate mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Put these words in ABC order, the way a glossary lists them: water cycle, condense, precipitation, evaporate.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The guide words are cloud and cool. Is coat on that page? Is crust?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Kwame's dog raced across the dry field and left a cloud of dust behind it. Which meaning of cloud fits?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Mei's aunt collects old coins from every country she visits. Which meaning of collect fits?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Ines missed the goal, and her coach said, \"Stay cool and take a deep breath.\" Which meaning of cool fits?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Look up the word fall in your dictionary. How many meanings does it list? What part of speech is it in this sentence: The rain began to fall?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Use the dictionary to find the meaning of give up. Use it in a sentence.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Explain how a cloud forms, using the words water vapor and condense.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A dictionary website asks you to make an account with a password to keep reading. What do you do?", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "parentIntro": "Read Where Does Rain Come From? together before this game.",
+    "screens": [
+      {"type": "show", "say": "A glossary lists key words from one book. A dictionary lists almost every word. Read every meaning, then choose the one that fits your sentence.", "show": {"text": "coat (noun) 1. a piece of clothing you wear over other clothes. 2. a thin layer that covers something."}},
+      {
+        "type": "choose",
+        "say": "Dad put a fresh coat of paint on the fence. Which meaning of coat fits?",
+        "options": [{"text": "2. a thin layer that covers something"}, {"text": "1. a piece of clothing"}],
+        "answer": 0,
+        "hints": ["Is anyone wearing anything in this sentence?", "What is on the fence? Is it clothing or a layer?"],
+        "praise": "Yes. The paint is a thin layer on the fence."
+      },
+      {
+        "type": "choose",
+        "say": "In the passage, water vapor rises and cools, and it condenses into tiny drops. Which meaning of condense fits?",
+        "options": [{"text": "to make a story shorter"}, {"text": "to heat something up"}, {"text": "to change from a gas into a liquid"}],
+        "answer": 2,
+        "hints": ["The sentence is about water vapor, a gas. What does it turn into?", "Tiny drops are a liquid. Which meaning tells about a gas becoming a liquid?"],
+        "praise": "Right. In science, condense means a gas turns into a liquid."
+      },
+      {
+        "type": "choose",
+        "say": "The guide words on a dictionary page are cloud and cool. Which word is on that page?",
+        "options": [{"text": "clap"}, {"text": "collect"}, {"text": "crust"}],
+        "answer": 1,
+        "hints": ["The word must come after cloud and before cool in ABC order.", "Clap has la, which comes before lo in cloud. Crust starts with cr. What about collect?"],
+        "praise": "Yes. Collect comes between cloud and cool."
+      },
+      {
+        "type": "choose",
+        "say": "Grandpa came down with a cold last week. What does came down with mean?",
+        "options": [{"text": "walked down the stairs"}, {"text": "started to be sick with"}, {"text": "carried something down"}],
+        "answer": 1,
+        "hints": ["Read the dictionary entry for come. Phrases are listed under the main word.", "Come down with is listed as: to start to have an illness. What did Grandpa get?"],
+        "praise": "Right. The dictionary lists phrases under their main word."
+      },
+      {
+        "type": "choose",
+        "say": "Rain, snow, sleet and hail are all kinds of what?",
+        "options": [{"text": "evaporation"}, {"text": "water vapor"}, {"text": "precipitation"}],
+        "answer": 2,
+        "hints": ["Look in the passage's glossary. Which word means water that falls from clouds?", "Rain and snow fall from the sky. Evaporation goes up into the air."],
+        "praise": "Yes. Precipitation is water that falls from clouds."
+      },
+      {
+        "type": "choose",
+        "say": "You are using a dictionary website with your grown-up. A box says: Type your name, birthday and email to see the full meaning. What should you do?",
+        "options": [{"text": "stop and show your grown-up"}, {"text": "type it all in"}, {"text": "type a friend's information instead"}],
+        "answer": 0,
+        "hints": ["Is your name and birthday private information?", "Who should decide what to do when a website asks about you?"],
+        "praise": "Right. Your private information stays private. A grown-up helps you decide."
+      },
+      {
+        "type": "choose",
+        "say": "Which book part would you use to find what evaporate means in a science book about weather?",
+        "options": [{"text": "the title page"}, {"text": "the cover"}, {"text": "the glossary"}],
+        "answer": 2,
+        "hints": ["Which part of a book lists key words with their meanings?", "It is near the back, in ABC order."],
+        "praise": "Yes. The glossary explains the key words in that book."
+      },
+      {"type": "done", "say": "You found exact meanings like a real researcher!", "offscreen": "Hold a glass of ice water. When drops form on the outside, your child explains it with the word condense, then checks the word in a dictionary."}
+    ]
+  }
+}

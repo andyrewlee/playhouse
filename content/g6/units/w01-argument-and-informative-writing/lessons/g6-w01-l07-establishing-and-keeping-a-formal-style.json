@@ -1,0 +1,165 @@
+{
+  "id": "g6-w01-l07",
+  "order": 7,
+  "title": "Establishing and keeping a formal style",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.6.1.d", "W.6.2.e"],
+  "objective": "Your child learns what makes writing formal: no slang, no contractions, no text-speak, precise numbers instead of exaggeration, a respectful tone, and evidence instead of feelings. Your child sets up a formal style from the first sentence of an argument and of an informative piece, and keeps it all the way through the conclusion, revising their own two pieces from this unit.",
+  "objectiveChild": "I can write my arguments and informative pieces in a formal style from beginning to end.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The model pieces Nia's first draft and Nia's revised letter in this lesson, printed in large type",
+    "Index cards",
+    "A marker",
+    "Highlighters in two colors",
+    "Lined paper",
+    "A pencil",
+    "Your child's finished argument from lessons 1 to 3",
+    "Your child's finished informative piece from lessons 4 to 6"
+  ],
+  "vocabulary": [
+    {"word": "formal style", "meaning": "A serious, careful way of writing for school, work or the public, with precise words and no slang."},
+    {"word": "informal style", "meaning": "A relaxed, chatty way of talking or writing, like a text to a friend."},
+    {"word": "slang", "meaning": "Very casual words used in conversation, such as awesome, totally or no-brainer."},
+    {"word": "contraction", "meaning": "Two words squeezed into one with an apostrophe, such as don't for do not."},
+    {"word": "tone", "meaning": "The attitude a piece of writing shows toward its reader and topic, such as respectful, angry or playful."},
+    {"word": "objective", "meaning": "Based on facts and evidence rather than on feelings."},
+    {"word": "audience", "meaning": "The people a piece of writing is for."}
+  ],
+  "prerequisites": ["g6-w01-l03", "g6-w01-l06"],
+  "checks": [
+    {
+      "id": "g6-w01-l07-c1",
+      "prompt": "Write this on paper: 'Our town should totally build a dog park, it's a no-brainer. Dogs at Maple Field are going crazy with no place to run and literally every dog owner wants one. You guys gotta do it!!' Say: 'Rewrite this in a formal style for the town council. Keep the claim, and make every sentence formal.'",
+      "lookFor": "A formal version with the claim kept, no slang (totally, no-brainer, going crazy, gotta), no contractions, no exaggeration (literally every) and a respectful request in place of 'You guys gotta do it!!' For example: 'Our town should build a fenced dog park where dogs can run off leash. Right now, dogs have no safe place to exercise at Maple Field. I respectfully ask the town council to consider a dog park in next year's budget.'",
+      "ifNotYet": "Circle each informal word or mark together, using the formal style checklist. For each circle, ask 'What would you say to the mayor instead?' Then your child rewrites one sentence at a time.",
+      "standards": ["W.6.1.d"],
+      "milestone": "Rewrites an argument in a formal style with the claim kept and every slip fixed."
+    },
+    {
+      "id": "g6-w01-l07-c2",
+      "prompt": "Write this on paper: 'So the moon is like super interesting. It doesn't make its own light, it basically just reflects the sun's light, which is pretty wild. And it's got tons of craters from space rocks smashing into it forever ago.' Say: 'Rewrite this as a formal paragraph for an informative report.'",
+      "lookFor": "A formal, objective paragraph with no slang (super, basically, pretty wild, tons), no contractions, no chatty openers (so, like, and), no opinions and precise words in place of exaggeration. For example: 'The moon does not produce its own light. Instead, it reflects light from the sun. Its surface is covered with craters, bowl-shaped holes formed when rocks from space struck it, many of them billions of years ago.'",
+      "ifNotYet": "Your child reads each sentence and asks two questions: Would this sound right in an encyclopedia? Is this a fact or a feeling? Cross out the feelings and fix the wording one sentence at a time.",
+      "standards": ["W.6.2.e"],
+      "milestone": "Rewrites informative writing in a formal, objective style."
+    },
+    {
+      "id": "g6-w01-l07-c3",
+      "prompt": "Say: 'Reread your argument and your informative piece from this unit. Find and fix every slip from a formal style, then read me the opening and the conclusion of each.'",
+      "lookFor": "Both pieces formal from the first sentence to the last: no slang, contractions, text-speak or exaggeration, a respectful tone in the argument, an objective tone with no opinions in the informative piece, and conclusions that keep the same style.",
+      "ifNotYet": "Your child reads each piece aloud slowly, with the formal style checklist beside them, and taps the table at every slip. Fix one checklist item at a time: first slang, then contractions, then exaggeration, then tone.",
+      "standards": ["W.6.1.d", "W.6.2.e"],
+      "milestone": "Keeps a formal style through a whole argument and a whole informative piece, without help."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-w01-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Establishing and keeping a formal style",
+        "instructions_parent": "Read each item aloud with your child; they circle or write the answers. Item 9 is done aloud with their revised argument and informative piece.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Write these without contractions: don't, it's, they're, we'll, can't.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Find the slang: \"The new library hours are super convenient, and the staff is awesome.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Olu wrote to the school district: \"Our bus is late literally every single day.\" Replace the exaggeration with something precise.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Rania wants the Parks Department to fix the swings and wrote: \"You guys need to fix the swings ASAP!!\" Make the request formal and respectful.", "answer": "lines", "lines": 2},
+          {"type": "choice", "text": "Which sentence fits a formal informative report?", "choices": ["(a) \"Tornadoes are crazy scary.\"", "(b) \"A tornado is a rapidly spinning column of air that extends from a thunderstorm to the ground.\""]},
+          {"type": "problem", "text": "Rewrite this to remove the feeling and keep the fact: \"I think it's really amazing that hummingbirds can fly backward.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Gabriel's argument starts formal but slips. Find and fix two slips: \"Our school should offer a cooking class for sixth graders. Cooking teaches measurement, nutrition and safety. Plus it's super fun and everybody would sign up.\"", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Write a formal opening sentence for a letter to your town asking for a crosswalk near a school.", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "Read your revised argument and informative piece aloud and point out three changes you made for formal style."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Nia's two drafts together before this game. Your child picks formal sentences, sorts formal from informal language, replaces exaggeration with evidence, chooses a formal sentence for an informative piece and picks a formal closing.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A formal style uses precise words, no slang, no contractions, no exaggeration and a respectful tone.",
+        "show": {"text": "Formal: precise, respectful, objective"}
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is written in a formal style?",
+        "options": [{"text": "Riverside Park is one of the most popular parks in our city."}, {"text": "Riverside Park is literally the best park ever."}, {"text": "Riverside Park is awesome, trust me."}],
+        "answer": 0,
+        "hints": [
+          "Look for slang and exaggeration. Is any park literally the best ever?",
+          "Which sentence could appear in a letter to the city, with no slang at all?"
+        ],
+        "praise": "Yes. It is precise, respectful and free of slang."
+      },
+      {
+        "type": "sort",
+        "say": "Is each word or phrase formal, or informal?",
+        "bins": [{"text": "Formal"}, {"text": "Informal"}],
+        "items": [
+          {"text": "I respectfully ask", "bin": 0},
+          {"text": "According to the Environmental Protection Agency", "bin": 0},
+          {"text": "basically", "bin": 1},
+          {"text": "thx", "bin": 1}
+        ],
+        "hints": [
+          "Would you say it to a friend in a text, or write it to a city official?",
+          "Text-speak and filler words like basically are informal."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Nia's first draft said: there's tons of trash all over the place. Which revision keeps a formal style?",
+        "options": [{"text": "There is a lot of trash everywhere, seriously."}, {"text": "There's sooo much trash."}, {"text": "On one Saturday, I counted 37 empty plastic bottles near the fields."}],
+        "answer": 2,
+        "hints": [
+          "Tons and all over the place are exaggerations. Which choice gives an exact number instead?",
+          "Which choice gives evidence instead of a feeling?"
+        ],
+        "praise": "Right. A real count is precise, formal and convincing."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence keeps a formal style in an informative report about sharks?",
+        "options": [{"text": "Sharks are honestly kind of terrifying, right?"}, {"text": "Sharks have lived in Earth's oceans for more than 400 million years."}, {"text": "You'd be shocked at how old sharks are!"}],
+        "answer": 1,
+        "hints": [
+          "An informative report gives facts, not feelings. Which choices tell how the writer feels?",
+          "Which sentence has no question to the reader, no slang and no exclamation?"
+        ],
+        "praise": "Yes. It is a precise fact in an objective, formal style."
+      },
+      {
+        "type": "choose",
+        "say": "Nia's first draft ended: it'd be awesome. Which revision keeps a formal style?",
+        "options": [{"text": "It would be really awesome."}, {"text": "It'd be great."}, {"text": "Refill stations would help visitors stay safe in hot weather and reduce plastic waste."}],
+        "answer": 2,
+        "hints": [
+          "Awesome and great are feelings. Which choice says exactly what the stations would do?",
+          "Which choice has no contraction and no slang?"
+        ],
+        "praise": "Right. It says exactly what the stations would do, in formal words."
+      },
+      {
+        "type": "choose",
+        "say": "Which closing keeps Nia's letter formal all the way to the end?",
+        "options": [{"text": "Thx, Nia"}, {"text": "Sincerely, Nia Thompson"}, {"text": "Later!! Nia"}],
+        "answer": 1,
+        "hints": [
+          "Keeping a formal style means the last line matches the first.",
+          "Which closing would you use in a letter to a city department?"
+        ],
+        "praise": "Yes. Sincerely keeps the letter formal to the very last word."
+      },
+      {
+        "type": "done",
+        "say": "You found informal slips and kept a formal style from start to finish!",
+        "offscreen": "Say the same request two ways to a grown-up: once as a text to a friend and once as a formal letter to a principal. Which words changed?"
+      }
+    ]
+  }
+}

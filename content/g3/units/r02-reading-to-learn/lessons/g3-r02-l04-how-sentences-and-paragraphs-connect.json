@@ -1,0 +1,180 @@
+{
+  "id": "g3-r02-l04",
+  "order": 4,
+  "title": "How sentences and paragraphs connect",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.3.8", "RI.3.3"],
+  "objective": "Your child describes how the sentences and paragraphs of a science text about frogs and toads are connected: by comparison (alike and different), by cause and effect, or by order (first, second, third). They find the signal words that show each kind of connection and explain why the author used it.",
+  "objectiveChild": "I can tell how sentences and paragraphs connect: by comparing, by cause and effect, or by first, second, third.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The text Frogs and Toads: Cousins, Not Twins in this lesson, printed or copied in large type",
+    "A second copy of paragraph 3, cut into sentence strips",
+    "Four paper strips with pet sentences",
+    "Three colored pencils or highlighters",
+    "Index cards",
+    "A marker",
+    "Scissors",
+    "Tape",
+    "A timer"
+  ],
+  "vocabulary": [
+    {"word": "compare", "meaning": "To tell how two things are alike."},
+    {"word": "contrast", "meaning": "To tell how two things are different."},
+    {"word": "signal word", "meaning": "A word that shows how two ideas connect, such as both, but, so or first."},
+    {"word": "amphibian", "meaning": "An animal that usually starts life in water and later can live on land, such as a frog."},
+    {"word": "tadpole", "meaning": "A young frog or toad that lives in water, has a tail and breathes with gills."}
+  ],
+  "prerequisites": ["g3-r02-l03"],
+  "checks": [
+    {
+      "id": "g3-r02-l04-c1",
+      "prompt": "Point to the paragraph about skin. Ask: 'How are the sentences in this paragraph connected? Which words show you?'",
+      "lookFor": "Contrast and cause and effect: frogs have smooth, moist skin but toads have dry, bumpy skin (contrast); a frog's skin dries out quickly, so frogs stay near water; a toad's skin holds water better, and as a result toads live farther from ponds (cause and effect). Your child names the signal words.",
+      "ifNotYet": "Highlight so and as a result in one color and but in another. Ask 'What does so tell us? What does but tell us?' Then try again.",
+      "standards": ["RI.3.8"],
+      "milestone": "Names two kinds of connection in one paragraph and the signal words that show them."
+    },
+    {
+      "id": "g3-r02-l04-c2",
+      "prompt": "Ask: 'Why did the author use first, second and third in the last paragraph, but both and but in the others?'",
+      "lookFor": "The last paragraph tells how a tadpole grows, which happens in order, so it uses sequence words; the other paragraphs show how frogs and toads are alike and different, so they use comparison words.",
+      "ifNotYet": "Ask 'Does the last paragraph compare two animals or tell what happens in order?' Then ask the same about the paragraph on legs.",
+      "standards": ["RI.3.8", "RI.3.3"],
+      "milestone": "Explains why an author chose a kind of connection for what a paragraph is about."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-r02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How sentences and paragraphs connect",
+        "instructions_parent": "Reread the text, with your child reading paragraphs 3 and 5 on their own. Read each question aloud; your child writes the answers on the lines.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Find two signal words that show how frogs and toads are alike.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Nadia says frogs and toads are exactly the same. Find two signal words in the text that show how they are different.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "In paragraph 3, what is the cause and what is the effect of a frog's moist skin?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Fatima finds a dry, bumpy animal in her garden, far from any pond. Which sentence with as a result explains why it is probably a toad? What does as a result connect?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "How is paragraph 4 connected: compare and contrast, cause and effect, or order? How do you know?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Kenji's class is raising tadpoles in a tank. List the four steps they will see, with the signal words from paragraph 6.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Why does paragraph 2 begin \"First, here is how they are alike\" when the next paragraphs tell differences?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Tomás finds eggs in long strings at the pond. Write a sentence that contrasts frog eggs and toad eggs, using but.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a cause and effect sentence about a frog's long back legs, using so.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The author could have put the tadpole paragraph first. Would that work as well? Explain.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Frogs and Toads: Cousins, Not Twins together before this game. Your child names how sentences and paragraphs connect and matches signal words to each kind of connection.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Authors connect their sentences in different ways. They compare things, show cause and effect, or tell steps in order. Signal words help you see the connection.",
+        "show": {"text": "Compare: both, but, instead. Cause and effect: so, as a result. Order: first, second, third."}
+      },
+      {
+        "type": "sort",
+        "say": "Sort the signal words by the connection they show.",
+        "bins": [{"text": "Compare or contrast"}, {"text": "Cause and effect"}, {"text": "Order"}],
+        "items": [
+          {"text": "both", "bin": 0},
+          {"text": "instead", "bin": 0},
+          {"text": "as a result", "bin": 1},
+          {"text": "so", "bin": 1},
+          {"text": "second", "bin": 2},
+          {"text": "finally", "bin": 2}
+        ],
+        "hints": [
+          "Ask about each word: does it tell alike or different, does it tell why, or does it tell what comes next?",
+          "So and as a result both answer a why question. Which bin do they go in?"
+        ],
+        "praise": "You know your signal words. Now you can spot connections fast."
+      },
+      {
+        "type": "choose",
+        "say": "A frog's moist skin dries out quickly. Which sentence in the text comes because of that?",
+        "options": [
+          {"text": "So most frogs stay close to water."},
+          {"text": "Toads have shorter back legs."},
+          {"text": "A frog usually lays its eggs in a clump."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Look for the sentence right after the one about skin drying out.",
+          "Which choice starts with a cause and effect signal word?"
+        ],
+        "praise": "Yes. So shows that the second sentence is an effect of the first."
+      },
+      {
+        "type": "choose",
+        "say": "How is the paragraph about legs connected?",
+        "options": [
+          {"text": "It tells steps in order."},
+          {"text": "It contrasts frogs and toads."},
+          {"text": "It tells a story about one frog."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Does the paragraph talk about one animal or two?",
+          "Does it tell how they are alike, or how they are different?"
+        ],
+        "praise": "Right. Long legs for leaping, short legs for hopping: that is a contrast."
+      },
+      {
+        "type": "order",
+        "say": "Put the tadpole steps in order, the way the author did with first, second and third.",
+        "items": [
+          {"text": "A tadpole with a tail hatches from an egg in the water."},
+          {"text": "The tadpole grows back legs, then front legs."},
+          {"text": "The tail shrinks and lungs develop."},
+          {"text": "A young frog or toad climbs onto land."}
+        ],
+        "hints": [
+          "Find the last paragraph. Look for first, second, third and finally.",
+          "What hatches from the egg before anything grows legs?"
+        ],
+        "praise": "Yes. Order words tell how each step follows the last."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence compares, telling how frogs and toads are ALIKE?",
+        "options": [
+          {"text": "Toads have dry, bumpy skin."},
+          {"text": "Both frogs and toads catch insects with long, sticky tongues."},
+          {"text": "Frogs make big leaps."}
+        ],
+        "answer": 1,
+        "hints": [
+          "A sentence that shows alike talks about both animals at once.",
+          "Look for the signal word both."
+        ],
+        "praise": "Yes. Both is a signal that the author is showing how they are the same."
+      },
+      {
+        "type": "choose",
+        "say": "Why does the author begin the text by saying many people mix up frogs and toads?",
+        "options": [
+          {"text": "To set up a text that compares them."},
+          {"text": "To tell the steps for catching a frog."},
+          {"text": "To explain what causes rain."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Think about what the rest of the text does with frogs and toads.",
+          "If people mix two things up, what will a helpful author show them?"
+        ],
+        "praise": "Right. The first paragraph tells you a comparison is coming."
+      },
+      {
+        "type": "done",
+        "say": "You found how sentences and paragraphs connect!",
+        "offscreen": "Pick two animals or two foods you know well. Tell your grown-up one way they are alike with both and one way they are different with but."
+      }
+    ]
+  }
+}

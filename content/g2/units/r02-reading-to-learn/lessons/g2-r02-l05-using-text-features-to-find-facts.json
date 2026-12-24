@@ -1,0 +1,184 @@
+{
+  "id": "g2-r02-l05",
+  "order": 5,
+  "title": "Using text features to find facts fast",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.2.5"],
+  "objective": "Your child knows and uses text features to find key facts quickly in a mini-book about caring for teeth: subheadings, bold print, captions, a glossary and an index. They also use the electronic menu and icons on a pretend app page.",
+  "objectiveChild": "I can use subheadings, bold words, captions, a glossary, an index, menus and icons to find facts fast.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The mini-book Take Care of Your Teeth in this lesson, copied onto 4 folded sheets of paper",
+    "The Smile Helper app page in this lesson, drawn on a sheet of paper",
+    "Crayons or markers",
+    "A stapler or tape",
+    "Sticky notes",
+    "A toothbrush",
+    "Two information books from home or the library that have an index",
+    "A timer",
+    "A pencil",
+    "Six family photos or magazine pictures"
+  ],
+  "vocabulary": [
+    {"word": "subheading", "meaning": "A small title over one part of a text that tells what that part is about."},
+    {"word": "bold print", "meaning": "Dark, thick letters that show a word is important."},
+    {"word": "caption", "meaning": "A sentence next to a picture that tells what the picture shows."},
+    {"word": "glossary", "meaning": "A list at the back of a book that tells what the special words mean."},
+    {"word": "index", "meaning": "A list at the very back of a book of topics in ABC order, with the pages where you can read about each one."},
+    {"word": "icon", "meaning": "A small picture on a screen that stands for something, like a clock for a timer."}
+  ],
+  "prerequisites": ["g2-r02-l04"],
+  "checks": [
+    {
+      "id": "g2-r02-l05-c1",
+      "prompt": "Hand your child the mini-book. Ask: 'Which page tells about fluoride? Use the index to find it, then show me the fact.'",
+      "lookFor": "Your child goes to the index at the back, finds fluoride under F, turns to page 3 and points to the sentence about toothpaste with fluoride.",
+      "ifNotYet": "Show that the index is in ABC order. Run your finger down to the F words together, then ask again.",
+      "standards": ["RI.2.5"],
+      "milestone": "Uses an index to find the page for a fact, without reading the whole book."
+    },
+    {
+      "id": "g2-r02-l05-c2",
+      "prompt": "Point to the bold word plaque and then to the caption on page 2. Ask: 'Where can you find out what plaque means? What does the caption tell you?'",
+      "lookFor": "The glossary at the back: a sticky film of germs that forms on teeth. The caption tells what the picture shows: plaque is hard to see, and teeth can feel fuzzy when it builds up.",
+      "ifNotYet": "Ask 'Why is this word dark and thick? What list at the back explains special words?' Then read the caption aloud together and ask 'What does it tell us about the picture?'",
+      "standards": ["RI.2.5"],
+      "milestone": "Uses bold print with a glossary, and reads a caption to learn about a picture."
+    },
+    {
+      "id": "g2-r02-l05-c3",
+      "prompt": "Show the Smile Helper app page. Ask: 'You want a timer so you brush for two minutes. What would you tap? How do you know?'",
+      "lookFor": "Timer on the menu, or the clock icon, because a clock stands for time.",
+      "ifNotYet": "Point to each icon and ask 'What do you think this picture stands for?' Then ask again.",
+      "standards": ["RI.2.5"],
+      "milestone": "Uses an electronic menu or icon to choose where to find information."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-r02-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Using text features to find facts fast",
+        "instructions_parent": "Use the mini-book and the app page printed here (or the folded mini-book you made). Read each task aloud. Your child says which feature they used first, then writes the answer on the line.",
+        "items": [
+          {"type": "passage", "part": "Take Care of Your Teeth"},
+          {"type": "passage", "part": "Your Two Sets of Teeth (page 1)"},
+          {"type": "passage", "part": "Germs and Plaque (page 2)"},
+          {"type": "passage", "part": "Brushing and Flossing (page 3)"},
+          {"type": "passage", "part": "Food for Strong Teeth (page 4)"},
+          {"type": "passage", "part": "Glossary (page 5)"},
+          {"type": "passage", "part": "Index (page 6)"},
+          {"type": "info", "title": "The Smile Helper app page", "text": "Welcome to Smile Helper! Tap a choice on the menu.", "visual": {"kind": "table", "rows": [["Home", "Brushing", "Food", "Timer", "My Dentist Visits"], ["a little house", "a toothbrush", "an apple", "a clock", "a tooth with a star"]]}},
+          {"type": "problem", "text": "What is the subheading on page 2?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What does the caption on page 1 tell you?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which words in the book are in bold print? Name three.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What does enamel mean? Where did you look?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Use the index. Which page tells about germs?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Arjun brushes his teeth once a day. Use the index to check: how many times a day does the book say to brush, and on which page?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What is the difference between the glossary and the index?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Selin wants to see when her next dentist visit is. Which icon on the app page should she tap?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Babajide asks, \"Why is milk good for teeth?\" Which subheading and page should he read?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write a caption for a new picture of someone flossing.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Make the mini-book Take Care of Your Teeth and read it together before this game. Your child uses text features to find facts fast.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Text features help you find facts fast: subheadings, bold words, captions, a glossary, an index, menus and icons.",
+        "show": {"text": "Subheadings  Bold words  Captions  Glossary  Index  Menus  Icons"}
+      },
+      {
+        "type": "choose",
+        "say": "Which text feature tells you what a picture shows?",
+        "options": [{"text": "An index"}, {"text": "A caption"}, {"text": "A subheading"}],
+        "answer": 1,
+        "hints": [
+          "Where are the words that sit right next to a picture?",
+          "A subheading names a part, and an index lists pages. Which one is about a picture?"
+        ],
+        "praise": "Yes. A caption tells what a picture shows."
+      },
+      {
+        "type": "choose",
+        "say": "You want to know how a hole gets in a tooth. Which subheading should you look under?",
+        "options": [{"text": "Germs and Plaque"}, {"text": "Your Two Sets of Teeth"}, {"text": "Food for Strong Teeth"}],
+        "answer": 0,
+        "hints": [
+          "A hole in a tooth is called a cavity. What makes cavities?",
+          "Plaque makes acid, and acid makes holes. Which subheading talks about plaque?"
+        ],
+        "praise": "Right. The Germs and Plaque part tells how cavities happen."
+      },
+      {
+        "type": "choose",
+        "say": "The index says: floss, 3. What does the 3 tell you?",
+        "options": [
+          {"text": "There are 3 kinds of floss."},
+          {"text": "You floss 3 times a day."},
+          {"text": "You can read about floss on page 3."}
+        ],
+        "answer": 2,
+        "hints": [
+          "An index tells where to find each topic in the book.",
+          "Index numbers are page numbers. Where should you turn?"
+        ],
+        "praise": "Yes. The number in an index is the page to turn to."
+      },
+      {
+        "type": "choose",
+        "say": "Enamel is in bold print. Where can you look to find what enamel means?",
+        "options": [{"text": "The glossary"}, {"text": "The title"}, {"text": "The app menu"}],
+        "answer": 0,
+        "hints": [
+          "Bold words are special words. Which list at the back explains special words?",
+          "The index tells pages. Which list tells what words mean?"
+        ],
+        "praise": "Right. The glossary tells what the bold words mean."
+      },
+      {
+        "type": "show",
+        "say": "Here is the Smile Helper menu. The house is Home. The toothbrush is Brushing. The apple is Food. The clock is the Timer.",
+        "show": [{"picture": "home"}, {"picture": "toothbrush"}, {"picture": "apple"}, {"picture": "clock"}]
+      },
+      {
+        "type": "choose",
+        "say": "You want to time your brushing for two minutes. Which icon do you tap?",
+        "options": [{"picture": "toothbrush"}, {"picture": "apple"}, {"picture": "clock"}],
+        "answer": 2,
+        "hints": [
+          "You want to time something. Which icon is about time?",
+          "The toothbrush is Brushing tips and the apple is Food. Which icon is left?"
+        ],
+        "praise": "Yes. The clock icon opens the Timer."
+      },
+      {
+        "type": "sort",
+        "say": "Is it from the glossary or the index?",
+        "bins": [{"text": "Glossary"}, {"text": "Index"}],
+        "items": [
+          {"text": "cavity: a hole in a tooth", "bin": 0},
+          {"text": "cavity, 2", "bin": 1},
+          {"text": "fluoride: a mineral that makes enamel stronger", "bin": 0},
+          {"text": "germs, 2", "bin": 1}
+        ],
+        "hints": [
+          "Does the card tell what a word means? Then it is from the glossary.",
+          "Does the card give a page number? Then it is from the index."
+        ],
+        "praise": "Nice sorting. The glossary gives meanings, and the index gives pages."
+      },
+      {
+        "type": "done",
+        "say": "You used text features to find facts fast!",
+        "offscreen": "Find a book with an index. Pick a word in the index and turn to its page."
+      }
+    ]
+  }
+}

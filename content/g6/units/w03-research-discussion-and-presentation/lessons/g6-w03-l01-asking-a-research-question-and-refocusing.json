@@ -1,0 +1,179 @@
+{
+  "id": "g6-w03-l01",
+  "order": 1,
+  "title": "Asking a research question and refocusing",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.6.7"],
+  "objective": "Your child writes a focused research question, gathers information from at least three sources and notices what the sources actually cover. When the sources show the question is too broad, too narrow or less useful than something they found, your child refocuses it on purpose, gives a reason and answers the new question using more than one source.",
+  "objectiveChild": "I can write a research question that several sources can answer, refocus it when the sources show I should, and answer it using more than one source.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The sources Harvesting Ice, The Icebox: A Cold Cupboard and Talking with Grandpa Walt in this lesson, copied or printed in large type",
+    "A small glass of milk",
+    "Three bowls",
+    "Index cards",
+    "Sticky notes",
+    "A sheet of paper for a question log",
+    "A pencil",
+    "A library book on a topic your child chooses",
+    "A computer or tablet for searches you do together"
+  ],
+  "vocabulary": [
+    {"word": "research question", "meaning": "A question that needs information from several sources to answer, usually starting with How or Why."},
+    {"word": "too broad", "meaning": "Covering so much that you could never answer it in a short project."},
+    {"word": "too narrow", "meaning": "So small that one fact answers it, so there is nothing left to research."},
+    {"word": "source", "meaning": "Anywhere information comes from: a book, a website, an article, a video or a person you interview."},
+    {"word": "inquiry", "meaning": "The whole search for an answer, from the first question to the final answer."},
+    {"word": "refocus", "meaning": "To change your research question on purpose because of what your sources show."}
+  ],
+  "prerequisites": ["g5-w03-l01", "g5-w03-l02"],
+  "checks": [
+    {
+      "id": "g6-w03-l01-c1",
+      "prompt": "Say: 'Here are three questions: What is the history of transportation? What color were the first New York City subway cars? How did the first subways change the way people got around big cities? Which one is ready to research? Fix the other two so they are ready too, and explain each change.'",
+      "lookFor": "The third question named as ready; the first named as too broad and narrowed by place, time or one part of it (for example 'How did steam trains change travel in the United States in the 1800s?'); the second named as too narrow and widened with How or Why (for example 'Why did cities build subways underground?'); and a reason for each change.",
+      "ifNotYet": "Play Question ladder with the transportation topic, one rung at a time, and ask 'Once you know that, what's left to find out?' for the bottom rung. Then try two new questions together.",
+      "standards": ["W.6.7"],
+      "milestone": "Tells whether a research question is too broad, too narrow or ready, and fixes it."
+    },
+    {
+      "id": "g6-w03-l01-c2",
+      "prompt": "Look at your child's question log and source chart from day 2. Say: 'Tell me about your research so far. What was your first question? What do your sources actually cover? Do you need to refocus, and why? Then answer your question in two or three sentences with source numbers.'",
+      "lookFor": "A first question, at least three sources of at least two kinds, an honest decision about refocusing that is based on what the sources cover (with a written reason), and an answer that uses facts from at least two sources, each marked with its source number.",
+      "ifNotYet": "Sit together with the source chart. For each source, ask 'What question does this source answer best?' Put the answers side by side, write a new question that fits them, then answer it one sentence and one source at a time.",
+      "standards": ["W.6.7"],
+      "milestone": "Carries out a short research project from several sources and refocuses the question when it makes sense."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-w03-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Asking a research question and refocusing",
+        "instructions_parent": "Read each item aloud; your child writes the answers. Items 7 and 8 start your child's own project, which carries on in lessons 2 and 7, so stay beside them for any online search.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Too broad, too narrow or ready to research? (a) \"What is the history of food?\" (b) \"What metal lined the inside of an icebox?\" (c) \"How did icehouses keep winter ice from melting until summer?\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Turn this one-fact question into a research question: \"What year did Frederic Tudor ship ice to Martinique?\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Your cousin Tevita wants to answer \"How did families use ice at home?\" Which source should Tevita read first? Why?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Kenji's research question is \"How did ancient people keep food cold?\" All 4 of Kenji's library books are about American iceboxes. Give two ways Kenji could fix the mismatch.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Grandpa Walt says \"Ice from the pond was for town folks.\" What new question could this lead a researcher to?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write one sentence that answers \"How did the ice trade help American families keep food cold?\" using facts from two sources, with the source numbers in brackets.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Choose a topic you are curious about. Write a first research question, then check it: is it too broad, too narrow or ready?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "With a grown-up beside you for any online search, find three sources on your question: at least one book or print source and at least one website. Make a source chart. Then write in your question log whether you need to refocus, and why.", "answer": "lines", "lines": 2, "visual": {"kind": "table", "rows": [["Source", "Kind (book, website or other)", "What it covers, in a few words"], ["1", "", ""], ["2", "", ""], ["3", "", ""]], "size": 14, "min_cell": 1.0}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read the three sources about keeping food cold together before this game. Your child picks a research question of the right size, sorts questions, matches a question to the best source, chooses how to refocus, orders the steps of a research project and picks an answer that draws on more than one source.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A research question should be big enough to need several sources and small enough to answer. And when your sources point somewhere better, you refocus.",
+        "show": {"text": "Question. Sources. Refocus. Answer."}
+      },
+      {
+        "type": "choose",
+        "say": "Which is the best question for a short research project?",
+        "options": [
+          {"text": "How did the ice trade help American families keep food cold in the 1800s?"},
+          {"text": "What is food?"},
+          {"text": "In what year did Frederic Tudor ship ice to Martinique?"}
+        ],
+        "answer": 0,
+        "hints": [
+          "A research question needs several sources, but it also needs a clear answer. Which one fits both?",
+          "One choice covers everything and one is answered by a single date. Which one is left?"
+        ],
+        "praise": "Yes! It names who, what and when, and it needs more than one source to answer."
+      },
+      {
+        "type": "sort",
+        "say": "Sort each question: too broad, too narrow or ready to research?",
+        "bins": [{"text": "Too broad"}, {"text": "Too narrow"}, {"text": "Ready to research"}],
+        "items": [
+          {"text": "What is the history of science?", "bin": 0},
+          {"text": "What metal lined the inside of an icebox?", "bin": 1},
+          {"text": "How did icehouses keep winter ice from melting until summer?", "bin": 2},
+          {"text": "How have people lived everywhere in the world?", "bin": 0},
+          {"text": "How many pounds could an iceman's card ask for at most?", "bin": 1},
+          {"text": "Why did farm families use springhouses instead of iceboxes?", "bin": 2}
+        ],
+        "hints": [
+          "Ask about each one: could I write a library about it, or does one fact answer it?",
+          "Every place or all of history is too broad. One metal or one number is too narrow. How and Why questions about one thing are ready."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which source would best help answer the question: how did families use ice at home?",
+        "options": [
+          {"text": "Source 1, Harvesting Ice"},
+          {"text": "Source 3, Talking with Grandpa Walt"},
+          {"text": "Source 2, The Icebox: A Cold Cupboard"}
+        ],
+        "answer": 2,
+        "hints": [
+          "The question is about home, not about ponds or farms. Which source is about a cupboard in a family's kitchen?",
+          "Source 1 is about cutting ice, and Walt's family never bought ice. Which one is left?"
+        ],
+        "praise": "Right. The icebox page tells how the ice sat at the top, how families ordered it and who emptied the drip pan."
+      },
+      {
+        "type": "choose",
+        "say": "Grandpa Walt says farm families like his used springhouses, not ice. What is the best way to use this?",
+        "options": [
+          {"text": "Ignore the interview, because it doesn't fit the first question."},
+          {"text": "Refocus to ask how keeping food cold was different for town families and farm families."},
+          {"text": "Drop the whole topic and start over with something new."}
+        ],
+        "answer": 1,
+        "hints": [
+          "A good researcher doesn't throw away a useful source or the whole project. What can the surprise teach you?",
+          "Walt says the ice was for town folks. Which choice turns that into a better question?"
+        ],
+        "praise": "Yes. You changed the question on purpose because of what a source showed. That is refocusing."
+      },
+      {
+        "type": "order",
+        "say": "Put the steps of a short research project in order.",
+        "items": [
+          {"text": "Ask a research question"},
+          {"text": "Gather from several sources"},
+          {"text": "Notice what the sources actually cover"},
+          {"text": "Refocus the question if it makes sense"},
+          {"text": "Gather again for the new question"},
+          {"text": "Answer the question in your own words"}
+        ],
+        "hints": [
+          "You can't refocus a question you haven't asked, and you can't notice anything before you read.",
+          "Question, gather, notice. Then what do you do with what you noticed, and what comes after that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which answer to the ice trade question uses more than one source?",
+        "options": [
+          {"text": "Workers cut ice from frozen ponds and stored it in icehouses packed with sawdust, and icemen delivered blocks to town families for their iceboxes."},
+          {"text": "Ice was cool."},
+          {"text": "Frederic Tudor shipped ice to Martinique in 1806."}
+        ],
+        "answer": 0,
+        "hints": [
+          "A strong answer pulls facts together from different sources. Which choice has facts from both the ice harvesting page and the icebox page?",
+          "One choice is a single fact from one source, and one has no facts at all."
+        ],
+        "praise": "Yes. It joins the harvesting source and the icebox source into one answer."
+      },
+      {
+        "type": "done",
+        "say": "You sized up questions and refocused like a real researcher!",
+        "offscreen": "Pick something you wonder about today and turn it into a research question. Then tell a grown-up whether it is too broad, too narrow or ready."
+      }
+    ]
+  }
+}

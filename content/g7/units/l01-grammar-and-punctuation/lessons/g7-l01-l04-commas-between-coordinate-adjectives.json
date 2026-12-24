@@ -1,0 +1,137 @@
+{
+  "id": "g7-l01-l04",
+  "order": 4,
+  "title": "Commas between coordinate adjectives",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.7.2.a"],
+  "objective": "Your child uses a comma to separate coordinate adjectives, which each describe the noun on their own (It was a fascinating, enjoyable movie), and leaves out the comma between cumulative adjectives, which build on each other in a set order (He wore an old green shirt). They decide with two tests, switching the order and putting and between the adjectives, and they avoid the common traps: no comma before the noun, after a number or possessive, or where and already joins the adjectives.",
+  "objectiveChild": "I can use the switch test and the and test to decide whether two adjectives need a comma between them.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Three or four food packages from the pantry",
+    "Index cards",
+    "A marker",
+    "Five paper clips",
+    "A strip of paper",
+    "Lined paper",
+    "Sticky notes",
+    "A red pencil",
+    "A pencil",
+    "Ten small household objects",
+    "A pillowcase"
+  ],
+  "vocabulary": [
+    {"word": "adjective", "meaning": "A word that describes a noun, telling what kind, which one or how many: a steep trail."},
+    {"word": "coordinate adjectives", "meaning": "Adjectives that each describe the noun on their own and equally. They can switch places or be joined by and, and they take a comma: a warm, friendly smile."},
+    {"word": "cumulative adjectives", "meaning": "Adjectives that build on each other in a set order, so they can't switch places or take and. They take no comma: an old wooden chair."},
+    {"word": "switch test", "meaning": "Swap the two adjectives. If the phrase still sounds natural, they may be coordinate."},
+    {"word": "and test", "meaning": "Put and between the two adjectives. If the phrase still sounds natural, they may be coordinate."}
+  ],
+  "prerequisites": ["g7-l01-l03"],
+  "checks": [
+    {
+      "id": "g7-l01-l04-c1",
+      "prompt": "Say this twice and your child writes it: 'We stayed in a cozy quiet cabin near a tall pine tree.' Then ask: 'Why did you put a comma in one place and not the other?'",
+      "lookFor": "We stayed in a cozy, quiet cabin near a tall pine tree. Cozy and quiet pass both tests (a quiet, cozy cabin; a cozy and quiet cabin). Tall pine fails them (a pine tall tree and a tall and pine tree sound wrong), so no comma.",
+      "ifNotYet": "Play Comma court for a few days with four adjective pairs a day, saying both tests aloud before deciding.",
+      "standards": ["L.7.2.a"],
+      "milestone": "Secure: one comma in the right place, with the tests as the reason."
+    },
+    {
+      "id": "g7-l01-l04-c2",
+      "prompt": "Write without commas: 'a brave clever detective' and 'her favorite blue sweater'. Ask: 'Use both tests to prove whether each needs a comma.'",
+      "lookFor": "a brave, clever detective: a clever, brave detective and a brave and clever detective both sound right, so add a comma. her favorite blue sweater: her blue favorite sweater and her favorite and blue sweater sound wrong, so no comma.",
+      "ifNotYet": "For a few days, your child describes one object in the house with two adjectives and runs both tests out loud before writing the phrase.",
+      "standards": ["L.7.2.a"],
+      "milestone": "Secure: both decided correctly with both tests shown."
+    },
+    {
+      "id": "g7-l01-l04-c3",
+      "prompt": "Write: 'The tired, hungry, hikers set up two, small tents.' Ask your child to fix the commas and explain each change.",
+      "lookFor": "The tired, hungry hikers set up two small tents. No comma between the last adjective and the noun (hungry hikers), and no comma after a number (two small tents).",
+      "ifNotYet": "For a few days, your child checks the commas in one descriptive sentence from their own writing, pointing to the noun first and making sure no comma sits right before it.",
+      "standards": ["L.7.2.a"],
+      "milestone": "Secure: both extra commas removed and explained."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-l01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Commas between coordinate adjectives",
+        "instructions_parent": "Your child copies each phrase in 1 to 6 with a comma added, or writes \"no comma,\" and gives the test as the reason. For 7 to 10 they fix, write or explain on the lines.",
+        "items": [
+          {"type": "info", "text": "**For 1 to 6,** copy each phrase and add a comma or write \"no comma.\" Give the test as your reason."},
+          {"type": "problem", "text": "a cold rainy morning at the bus stop", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "a large stone wall around the garden", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Bao's delicious spicy noodle soup", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "three tiny gray kittens in a laundry basket", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "a bright cheerful room for the new baby", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "an expensive leather jacket in the store window", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fix: Sione swam in the quiet, peaceful, lake.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fix: Our neighbor Elif has two, curious, cats.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write one sentence about a storm with two coordinate adjectives before one noun and two cumulative adjectives before another noun.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Explain why \"a long and winding road\" needs no comma.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Switch them or put and between them. If both still sound right, use a comma.", "show": {"text": "a fascinating, enjoyable movie (an enjoyable, fascinating movie; a fascinating and enjoyable movie). An old green shirt: no comma."}},
+      {
+        "type": "choose",
+        "say": "Which sentence needs a comma between its two adjectives?",
+        "options": [{"text": "It was a fascinating enjoyable movie."}, {"text": "He wore an old green shirt."}, {"text": "We saw two small dogs."}],
+        "answer": 0,
+        "hints": ["Try switching the two describing words in each choice. Which pair still sounds natural?", "Try putting and between them, too. A green old shirt and two and small dogs sound wrong."]
+      },
+      {
+        "type": "choose",
+        "say": "Which phrase is punctuated correctly?",
+        "options": [{"text": "a warm, friendly smile"}, {"text": "a warm friendly, smile"}, {"text": "a warm, friendly, smile"}],
+        "answer": 0,
+        "hints": ["Where does the comma go: between the two adjectives, or between an adjective and the noun?", "Never put a comma right before the noun."]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the phrases. Do the adjectives need a comma, or not?",
+        "bins": [{"text": "Coordinate: add a comma"}, {"text": "Cumulative: no comma"}],
+        "items": [
+          {"text": "a dark stormy night", "bin": 0},
+          {"text": "a steep rocky trail", "bin": 0},
+          {"text": "a loud annoying alarm", "bin": 0},
+          {"text": "an old wooden chair", "bin": 1},
+          {"text": "a big red barn", "bin": 1},
+          {"text": "two small brown puppies", "bin": 1}
+        ],
+        "hints": ["Say each phrase with the adjectives switched, then with and between them.", "Age, color and material words usually stack in a set order. Two opinion or feeling words usually can switch."]
+      },
+      {
+        "type": "choose",
+        "say": "Use the and test. Which phrase still sounds right with and between the adjectives?",
+        "options": [{"text": "a tiny and silver ring"}, {"text": "a sweet and juicy peach"}, {"text": "a famous and French chef"}],
+        "answer": 1,
+        "hints": ["Read each choice aloud. Which one sounds like something a person would really say?", "Sweet and juicy both describe the peach on their own. Silver and French name a kind of ring and a kind of chef."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is punctuated correctly?",
+        "options": [{"text": "We walked down a long, hot, dusty, road."}, {"text": "We walked down a long, hot, dusty road."}, {"text": "We walked down a, long hot dusty road."}],
+        "answer": 1,
+        "hints": ["Long, hot and dusty can each switch places, so they are coordinate. Where do the commas go?", "Put commas between the adjectives, but not after the last one, right before the noun."]
+      },
+      {
+        "type": "choose",
+        "say": "And already joins these adjectives. Which phrase is punctuated correctly?",
+        "options": [{"text": "a long, and boring speech"}, {"text": "a long and, boring speech"}, {"text": "a long and boring speech"}],
+        "answer": 2,
+        "hints": ["The comma stands in for and. What happens when and is already there?", "When and joins the adjectives, no comma is needed."]
+      },
+      {"type": "done", "say": "You used the switch test and the and test to place commas between adjectives.", "offscreen": "Describe something in your room with two adjectives. Run both tests out loud, then write it with or without a comma."}
+    ]
+  }
+}

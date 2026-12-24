@@ -1,0 +1,134 @@
+{
+  "id": "g6-h03-l04",
+  "order": 4,
+  "title": "The Silk Road",
+  "strand": "history",
+  "domain": "Economics",
+  "standards": ["D2.Geo.7.6-8", "D2.Geo.11.6-8", "D2.Eco.5.6-8"],
+  "objective": "Your child explains how land, transport and money made long-distance trade possible, tests a market with and without coins, and shows how ideas spread along the same routes.",
+  "objectiveChild": "I can explain how goods, money and ideas moved along the Silk Road, and why coins make trade easier.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "4 trader cards and 12 goods slips",
+    "20 coins or buttons",
+    "A world map or globe and a piece of yarn",
+    "A die and 2 tokens",
+    "Paper, a pencil and an envelope"
+  ],
+  "vocabulary": [
+    { "word": "caravan", "meaning": "A group of travelers who cross a desert or other long route together." },
+    { "word": "oasis", "meaning": "A place in a desert with water, where people can live." },
+    { "word": "middleman", "meaning": "Someone who buys goods from one trader and sells them to the next." },
+    { "word": "barter", "meaning": "To swap goods without using money." },
+    { "word": "transaction cost", "meaning": "What a trade costs besides the price, such as time spent finding someone to trade with." },
+    { "word": "diffusion", "meaning": "The spread of ideas, goods or customs from place to place." }
+  ],
+  "prerequisites": ["g6-h03-l02", "g6-h03-l03"],
+  "checks": [
+    {
+      "id": "g6-h03-l04-c1",
+      "prompt": "Say: 'A trader has silk and wants a horse. Tell me what he must do without money, and what he can do with it. What is the difference worth to him?'",
+      "lookFor": "Without money he must find someone who has a horse and wants silk. With money he sells to one person and buys from another. This saves time, searching and bargaining.",
+      "ifNotYet": "Lay out the four trader cards and try the market again, first with no coins and then with 5 each.",
+      "standards": ["D2.Eco.5.6-8"],
+      "milestone": "Explains how money makes exchange easier."
+    },
+    {
+      "id": "g6-h03-l04-c2",
+      "prompt": "Say: 'Follow one product and one idea along the Silk Road. Why did the product come from that place? How did each one travel, and what changed on the way?'",
+      "lookFor": "Links a product to its land or skill, names animals, caravans, middlemen or ships, and explains that ideas such as Buddhism moved with people, books and translators and spread as they went.",
+      "ifNotYet": "Lay the yarn on the map and move one object along it, two steps at a time. Name who is holding it at each stop.",
+      "standards": ["D2.Geo.7.6-8", "D2.Geo.11.6-8"],
+      "milestone": "Explains how transport and local products link distant places."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-h03-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The Silk Road",
+        "instructions_parent": "Keep the cards and passage in the folder. Scrap paper is fine for 3 and 4. In 7, one answer should be about people or ideas.",
+        "items": [
+          { "type": "problem", "text": "Why was silk a better thing to send by camel than wheat?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name one product and the place it came from. What was it about the place that made it possible?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A bolt of silk costs 6 coins. Three middlemen each sell it for twice what they paid. What does the last buyer pay? Give one fair reason for the difference.", "answer": "space", "space": 1.3 },
+          { "type": "problem", "text": "Ana has a kite and wants a ball. Ben has a ball and wants a book. Cy has a book and wants a kite. Show why no two of them can swap. Then show how 3 coins each could help, if everything costs 3.", "answer": "space", "space": 2.0 },
+          { "type": "problem", "text": "What is a transaction cost? Give an example from the four traders.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "How did an idea such as Buddhism travel to China? Why don't ideas \"run out\"?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Two mountain towns, Pell and Orma, trade by a path that takes six days. A tunnel cuts it to one. Name two things that may change besides the price of goods. One should be about people or ideas.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Draw the chain from a silk weaver to a buyer in Rome with at least four links. Mark one place where it could break.", "answer": "space", "space": 1.8 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "The Silk Road was a web of routes. Goods went from hand to hand, and ideas went along with them.", "show": [{ "text": "silk" }, { "text": "camels" }, { "text": "coins" }] },
+      {
+        "type": "choose",
+        "say": "A camel can carry only so much. What is best to send across a desert?",
+        "options": [
+          { "text": "Bricks" },
+          { "text": "Silk" },
+          { "text": "Wheat" }
+        ],
+        "answer": 1,
+        "hints": ["Think about price and weight together.", "The best load is light and worth a lot."]
+      },
+      {
+        "type": "choose",
+        "say": "Mia has salt and wants rope. Omar has rope and wants fish. They have no money. What happens?",
+        "options": [
+          { "text": "They can't make a swap that suits both" },
+          { "text": "They swap salt for rope, and both are happy" },
+          { "text": "Omar gives Mia fish" }
+        ],
+        "answer": 0,
+        "hints": ["Does Omar want what Mia has?", "In a barter, each one must want what the other has."]
+      },
+      {
+        "type": "order",
+        "say": "Mia now has salt and wants rope, and people use coins. Put her day in order.",
+        "items": [{ "text": "She finds somebody who wants salt" }, { "text": "She sells the salt for coins" }, { "text": "She pays Omar for the rope" }],
+        "hints": ["What does she need before she can pay Omar?", "First a buyer, then coins, then rope."]
+      },
+      {
+        "type": "sort",
+        "say": "If you give it to somebody, do you still have it?",
+        "bins": [{ "text": "I still have it" }, { "text": "It's gone" }],
+        "items": [
+          { "text": "a story", "bin": 0 },
+          { "text": "a horse", "bin": 1 },
+          { "text": "a way to make paper", "bin": 0 },
+          { "text": "a glass cup", "bin": 1 }
+        ],
+        "hints": ["Can two people have it at once?", "Ideas and skills can be shared without losing them."]
+      },
+      {
+        "type": "choose",
+        "say": "A cloth costs 5 coins. Two middlemen each double the price. What does the buyer pay?",
+        "options": [
+          { "text": "10 coins" },
+          { "text": "15 coins" },
+          { "text": "20 coins" }
+        ],
+        "answer": 2,
+        "hints": ["Double it once. Then double that.", "5, then 10, then..."]
+      },
+      {
+        "type": "sort",
+        "say": "What made each product possible?",
+        "bins": [{ "text": "Grassland" }, { "text": "Mulberry trees" }, { "text": "Oasis" }],
+        "items": [
+          { "text": "silk", "bin": 1 },
+          { "text": "dates", "bin": 2 },
+          { "text": "horses", "bin": 0 }
+        ],
+        "hints": ["What does each one need to grow or live?", "Horses need pasture. Silkworms need mulberry leaves."]
+      },
+      { "type": "done", "say": "You've followed goods, coins and ideas across a continent!", "offscreen": "Try to swap something at home without money. How long did it take to agree?" }
+    ]
+  }
+}

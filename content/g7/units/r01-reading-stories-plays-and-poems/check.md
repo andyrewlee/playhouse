@@ -1,0 +1,181 @@
+# Reading stories, plays and poems: unit check
+
+## How to run the check
+
+Do the check after lesson 7, over two sittings of about 40 minutes. Sit side by side and call it a reading conversation, not a test.
+
+- **Before you start:** read the story The Warm Wednesday, the historical account The Great Molasses Flood, the short scene Rosa Alone, the film shot list and the sonnet January Thaw, 1919 (all below) yourself. Practice the radio reading described here so you can do it smoothly. Number the story's paragraphs 1 to 21, skipping the part headings.
+- **Sitting 1 (items 1 to 9):** read The Warm Wednesday together, taking turns by paragraph. Your child reads Part 1 alone in item 7. For item 6, your child reads the sonnet aloud once first.
+- **Sitting 2 (items 10 to 18 and the mixed items):** reread The Warm Wednesday together first. For item 12, your child reads Part 2 silently, then you perform the radio reading. For item 13, read Rosa Alone together, with your child reading Rosa. For items 15 and 17, your child reads the historical account aloud first. For item 16, read the film shot list together. Your child reads the sonnet alone in item 18.
+- **The radio reading (item 12):** read Part 2 aloud with sound effects. Before paragraph 12, tap a spoon very fast on a pot for the rivets, then hum one long, low note, then crumple a paper bag hard for the tank splitting. Read paragraph 14 fast and loud, getting faster. Read paragraph 16 slowly, with a pause after each step: "one step, two steps, three." Then stop and wait five seconds in silence before the last paragraph.
+- **Ask each item once.** You may repeat it once. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help" and move on cheerfully.
+- **Don't say "wrong."** Say "Thanks!" or "Interesting thinking!" after each answer.
+- **Evidence must be real.** In items 1, 5, 8, 9 and 14, score Got it only when the evidence is in the text, quoted or closely paraphrased, and in items 1 and 8 there are at least two or three pieces as the item asks. Your child may look at the page.
+- **Readings can vary.** In items 2, 4, 5, 12, 13, 14, 16, 17, M1 and M2 there is more than one good answer. Score Got it when your child's answer is a fair reading of the text and is backed by details from it.
+- **Scoring:** each item is Got it (right without help), With help, or Not yet. A standard is secure when both its items are Got it. The two mixed items at the end (M1 and M2) put two skills together; they show whether your child can use the skills at once, and they don't count toward any one standard.
+- **Stop rule:** stop as soon as your child is tired or upset, and finish another day. The scores still count.
+
+## The check
+
+### The check story: The Warm Wednesday (historical fiction)
+
+**Part 1: The Tank**
+
+The tank stood at the end of Commercial Street like a giant's soup can, fifty feet tall and painted brown, and to Aldo it was the most wonderful thing in Boston's North End.
+
+It was full of molasses, more than two million gallons of it, Papa said, shipped up from the Caribbean and pumped in from the harbor through a pipe. Most of it would be turned into alcohol at a plant across the river, but Aldo didn't care about that. He cared that the tank leaked. Thick brown drips oozed from the seams and ran down the sides in long, slow stripes, and on the way home from school the neighborhood kids scraped them up with sticks and licked them like candy.
+
+"It's sweating again," Aldo said on Wednesday morning, January 15, 1919. "Look, Rosa."
+
+His sister did not look. Rosa was fifteen, and she walked past the tank the way you walk past a dog that might bite. "Things that leak are broken," she said. "They painted it brown so nobody would notice."
+
+"So nobody would see the drips. That's all."
+
+"That's what I said."
+
+At night, Rosa said, the tank groaned. She could hear it from their bedroom window, a long, deep creak like an old ship. Papa said it was the cold. Papa unloaded ships on the docks, and he said the company men knew their business, and it wasn't the business of people like them to tell the company men theirs.
+
+"Mr. Caruso complained," Rosa said. "They told him it was fine."
+
+"Then it's fine," said Papa, and went back to his coffee.
+
+It was the strangest January Aldo could remember. Last week it had been so cold that the harbor froze at the edges. Today the air was soft and damp, almost like spring, and people walked around with their coats open, laughing at the weather. By noon, the thermometer outside the barbershop said forty-three degrees.
+
+**Part 2: The Wave**
+
+At half past twelve, Aldo was sitting on the stoop of his friend Sal's building, around the corner from the tank, eating bread and cheese, when he heard the sound.
+
+It started as a rattle, a quick, hard *tat-tat-tat-tat*, like a machine gun. Aldo learned later that it was the steel rivets bursting out of the tank's seams, one after another. Then came a groan so deep he felt it in his teeth. Then a roar.
+
+The tank split open like a paper bag.
+
+A wave of molasses came around the corner, black and shining and taller than a house. It moved faster than a man could run. It swept a wagon off its wheels and a horse off its feet. It bent the iron legs of the elevated railway as if they were straws. It filled the street from wall to wall and kept coming.
+
+Someone grabbed Aldo by the back of his coat and hauled him up the outside stairs. It was Rosa. She had been walking home from school, and she had seen the tank go, and she had run toward it instead of away.
+
+They reached the second-floor landing as the wave hit the building. The whole stairway shook. Brown sludge poured into the street below and rose up the stairs, one step, two steps, three, and then it stopped, thick and slow and sweet-smelling, on the step below Aldo's shoes.
+
+Aldo stared down at it. It looked exactly like the drips he had licked off the tank the day before.
+
+**Part 3: After**
+
+Twenty-one people died that afternoon, and about a hundred and fifty were hurt. Aldo knew some of them, like a boy from his school who had been gathering firewood under the elevated railway. For hours, sailors from a ship in the harbor waded through molasses up to their waists, pulling people out. By night, the whole neighborhood smelled of it.
+
+Rosa didn't say "I told you so." She didn't say anything for two days. On the third day, she sat down at the kitchen table with a pencil and a sheet of Papa's good paper and began a letter to the newspaper. She wrote about the leaks, the brown paint, the groaning at night and Mr. Caruso's complaint.
+
+"They won't print it," Papa said quietly. "People like us don't..." He stopped. He looked at Rosa's hands, still stained brown at the knuckles from pulling Aldo up the stairs. Then he pulled out a chair, sat down beside her and said, "Tell them about the sound it made at night. I heard it too."
+
+Aldo never ate molasses again. But for the rest of his life, whenever someone told him a thing was fine, he went and looked for himself.
+
+### The check account: The Great Molasses Flood (a historical account)
+
+On January 15, 1919, a huge steel tank burst in the North End of Boston, Massachusetts. The tank stood about 50 feet tall and held more than 2 million gallons of molasses, which a company planned to turn into industrial alcohol. The day was unusually warm for January, above 40 degrees after a stretch of bitter cold.
+
+At about 12:30 p.m., the tank split apart. People nearby reported a rumbling roar and a sound like a machine gun as the steel rivets holding the tank together burst. A wave of molasses, estimated at up to 25 feet high, rushed through the streets. It knocked buildings off their foundations, damaged the elevated railway on Commercial Street and trapped people and horses. Twenty-one people were killed and about 150 were injured. Sailors from a training ship docked nearby were among the first rescuers.
+
+The tank had leaked from the time it was built, and people in the neighborhood had noticed; some even collected the leaking molasses. At least one worker had complained that the tank groaned and leaked. Instead of fixing it, the company painted the tank brown, which made the leaks harder to see. After the disaster, families sued the company. A court found that the tank had been poorly built and not properly tested, and the company paid hundreds of thousands of dollars to victims and their families. The case helped lead to stricter rules for checking how large structures are designed and built. The cleanup took weeks, and for years afterward people said the neighborhood smelled of molasses on hot days.
+
+### The check scene: Rosa Alone (from a play version of the story)
+
+*Night, January 14, 1919. A rooftop in the North End. The brown tank looms at the back of the stage, lit by one streetlamp. ROSA stands alone, her coat around her shoulders. From the tank comes a long, low creak.*
+
+ROSA: There. Did you hear it? Of course not. Nobody hears it but me. Papa says it's the cold. Papa says the company men know their business. Aldo says it's sweating, like a boy who ran too fast. (The creak again, longer.) That isn't sweat. That's the sound a ship makes before it sinks. (She pulls her coat tighter.) And what am I supposed to do? Knock on the company's door? A girl from Commercial Street? They'd laugh me down the stairs. (A pause.) Tomorrow I'll tell Papa again. Tomorrow I'll make him listen. (She looks at the tank for a long moment, then goes inside. The creak goes on in the dark.)
+
+### The check film version: a shot list for the moment the tank bursts
+
+**Shot 1.** A wide, high shot of the sunny street: children playing, a horse and wagon, people with their coats open. Cheerful accordion music.
+
+**Shot 2.** Close-up of one rivet on the tank's brown side. The music stops. Silence, except a faint creak.
+
+**Shot 3.** The rivet bursts. Sound: a fast, very loud *tat-tat-tat*. Quick cuts between rivets popping and faces turning.
+
+**Shot 4.** Low angle from the street, looking up, as the black wave rises over the rooftops and blocks the sun. The screen goes dark brown.
+
+**Shot 5.** Slow motion: Rosa running toward the camera, not away from it, reaching for Aldo. No sound but her breathing.
+
+**Shot 6.** Silence. Close-up of molasses creeping up a stair and stopping one step below Aldo's shoe.
+
+### The check poem: January Thaw, 1919 (a sonnet)
+
+The morning came as soft as early spring,
+and Boston shrugged its heavy coats away;
+the gulls along the wharf began to sing,
+and children ran outside to stretch and play.
+Above them stood the tank, so tall, so brown,
+its seams all weeping sweetness in the sun;
+the neighbors scraped the drips and carried down
+their pails of syrup, laughing, one by one.
+Then came the crack, the rivets' rattling roar,
+the wall of black that buried street and stall;
+the sweetness swallowed stable, shop and shore
+and held what it had taken, horse and all.
+Remember, when a warning tastes like honey:
+some leaks are paid for later, not in money.
+
+### The items
+
+1. (RL.7.1) "Rosa never says outright that she is afraid of the tank. What is your inference? Cite at least three pieces of evidence from different parts of the story." **Answer:** She is afraid it will break. Evidence: she walks past it "the way you walk past a dog that might bite"; "Things that leak are broken"; "They painted it brown so nobody would notice"; she hears it groan "like an old ship" at night; she brings up Mr. Caruso's complaint.
+2. (RL.7.3) "How does the setting shape what happens in the story? Name at least two parts of the setting and what they cause." **Answer:** Any two with effects: the tank sits in a crowded neighborhood, so the wave hits homes, a wagon, a horse and the elevated railway; the unusually warm day brings people outside with coats open; it bursts at lunchtime when people are in the streets; the leaks and the groaning give Rosa her warning; it is a working neighborhood where Papa says it isn't "the business of people like them" to question the company, so the warnings are ignored.
+3. (RL.7.4) "In Part 2, the bursting rivets sound 'like a machine gun,' and the tank 'split open like a paper bag.' What do these comparisons mean, and how do the sounds in paragraphs 12 and 13 affect the scene?" **Answer:** The rivets pop fast and loud, like gunfire, which feels violent and terrifying; a giant steel tank tearing like a paper bag shows how suddenly and easily it failed. The onomatopoeia "*tat-tat-tat-tat*," then "a groan," then "a roar" build the sound from sharp to deep to huge, so the reader hears the disaster grow.
+4. (RL.7.2) "What is a theme of The Warm Wednesday? Show how it develops from the beginning to the end." **Answer:** For example, "Warning signs should be taken seriously, even when people in charge say everything is fine." Beginning: Rosa sees the leaks and hears the groaning, but Papa says "Then it's fine," and Mr. Caruso was ignored. Middle: the tank bursts. End: Rosa writes to the newspaper, Papa joins her ("I heard it too"), and Aldo always "went and looked for himself."
+5. (RL.7.6) "How does the author contrast Aldo's and Rosa's points of view about the tank?" **Answer:** Aldo thinks it is "the most wonderful thing" in the neighborhood; the leaks are "sweating" and candy to lick. Rosa sees danger: she walks past it like a dog "that might bite," says "Things that leak are broken" and hears it groan "like an old ship." The author gives them the same facts (the leaks, the brown paint) and has them read the facts in opposite ways, even in the same dialogue ("So nobody would see the drips." "That's what I said.").
+6. (RL.7.5) "Your child reads January Thaw, 1919 aloud. Ask: How is the sonnet built, and where does it turn? How does the structure add to its meaning?" **Answer:** Fourteen lines: three quatrains and a couplet, rhyming ABAB CDCD EFEF GG. The first eight lines show a warm, happy day and the leaking "sweetness"; line 9 turns with "Then came the crack"; lines 9 to 12 show the disaster; the couplet steps back to give the lesson: "Remember, when a warning tastes like honey: / some leaks are paid for later, not in money." The calm opening makes the turn more shocking, and the couplet states what the whole poem means.
+7. (RL.7.10) "Read Part 1 to me." **Answer:** Reads Part 1 with help on no more than three words, sets apart Aldo's eager voice, Rosa's flat warnings and Papa's dismissive lines.
+8. (RL.7.1) "What does the story say outright about the weather that day, and what can you infer about why the author included it? Cite evidence for both." **Answer:** Said outright: last week it was "so cold that the harbor froze at the edges," today the air was "soft and damp, almost like spring," people had their coats open, and it was "forty-three degrees" by noon. Inference: the warm day is part of what goes wrong, or it shows how normal and happy the day seemed before the disaster: people were "laughing at the weather," the warmth matches the poem's "soft as early spring," and the sudden change comes right before the tank bursts.
+9. (RL.7.3) "How do the events of the story change Aldo and Papa? Cite evidence from before and after." **Answer:** Aldo: before, he loves the tank and licks the drips; after, he "never ate molasses again" and, whenever someone said a thing was fine, "he went and looked for himself." Papa: before, "Then it's fine" and it's not "the business of people like them"; after, he sits beside Rosa and says "Tell them about the sound it made at night. I heard it too."
+10. (RL.7.4) "In lines 9 to 11 of the sonnet, which sounds repeat, and what effect do they have?" **Answer:** The r sounds in "rivets' rattling roar," the b sounds in "black that buried," and the s sounds in "sweetness swallowed stable, shop and shore." The hard r and b sounds feel loud and violent, like the crash; the s sounds in line 11 hiss and slide, like the thick wave swallowing everything.
+11. (RL.7.2) "Summarize The Warm Wednesday in five or six sentences, with no opinions." **Answer:** Aldo loves the leaking molasses tank in his Boston neighborhood, but his sister Rosa is afraid of it, and their father says the company knows best. On a warm January day in 1919, the tank bursts and a huge wave of molasses floods the streets. Rosa pulls Aldo up a stairway just in time. Twenty-one people die, and sailors help rescue people. Rosa writes a letter to the newspaper about the warnings, and her father joins her. No opinion words.
+12. (RL.7.7) Your child reads Part 2 silently, then you perform the radio reading. "What did the radio version do with sound and timing that the page left to you? What did the page give you that the radio version couldn't?" **Answer:** Specific comparisons, such as the real rattle of the spoon making the rivets frightening, the long hum and the crumpled bag, the rush of the fast reading in paragraph 14, the slow steps in paragraph 16 and the five-second silence. The page gives the reader time to picture details (the "black and shining" wave, the iron legs bending "as if they were straws") at their own pace and to reread.
+13. (RL.7.5) After reading Rosa Alone, ask: "Why does the playwright show Rosa's worry as a soliloquy? What does it add?" **Answer:** Alone on the roof, Rosa says what she can't say to anyone: that nobody listens, that she's afraid it will sink "like a ship," and that she feels powerless ("A girl from Commercial Street?"). Only the audience hears her, and the audience also knows the tank bursts tomorrow, so her repeated "Tomorrow" is painful (dramatic irony). The creak that "goes on in the dark" after she leaves shows the danger she can't stop.
+14. (RL.7.6) "How does the author develop Papa's point of view, and how does it contrast with Rosa's?" **Answer:** Papa trusts the company and believes people like them shouldn't question it: "the company men knew their business," "Then it's fine." Rosa trusts her own eyes and ears: the leaks, the brown paint, the groaning. At the end the author shows his view shifting: he starts "People like us don't..." and stops, looks at her stained hands and admits "I heard it too."
+15. (RL.7.9) Your child reads the historical account aloud. "Which parts of the story did the author take from history? Cite both texts." **Answer:** Any three: the date and place (January 15, 1919, the North End); the warm day after bitter cold; the tank's size and contents; the sound "like a machine gun" from the rivets; the wave and the damage to the elevated railway and to horses and people; twenty-one people killed and about 150 hurt; sailors helping rescue people; the leaks, the brown paint and neighbors collecting the molasses.
+16. (RL.7.7) Read the film shot list together. "How do the camera, sound and lighting choices in the film version create effects, and how is that different from the story?" **Answer:** For example: the cheerful music and sunny wide shot make the start feel safe, so the sudden silence in shot 2 is frightening; the loud rivets and quick cuts make the burst feel fast and chaotic; the low angle makes the wave tower and block the sun; slow motion and silence focus on Rosa running toward danger; the close-up of the stopping molasses mirrors paragraph 16. The story gives thoughts and background (Rosa's warnings, Papa's beliefs, what Aldo learned later) that the film shows only through images and sound.
+17. (RL.7.9) "What did the author of The Warm Wednesday change or invent, and why?" **Answer:** Invented: Aldo, Rosa, Papa, Mr. Caruso, the escape up the stairs and Rosa's letter. Changed: in the story the warning came from a neighbor, Mr. Caruso, and from Rosa, while the account says a worker complained; the story ends with a family writing to a newspaper, while the account says change came through a court case. Why: to show the disaster through one family's eyes and to build the theme that ordinary people should speak up and be heard.
+18. (RL.7.10) "Read January Thaw, 1919 to me." **Answer:** Reads all fourteen lines with help on no more than two words, keeps a steady beat, changes tone at line 9 and gives the couplet weight.
+
+### Mixed items
+
+M1. (RL.7.4 and RL.7.5) "How do the sounds of January Thaw, 1919 work together with its sonnet structure, especially at the turn and in the couplet?" **Answer:** The first eight lines use soft, gentle sounds and images ("soft as early spring," "weeping sweetness," "laughing, one by one"), so the turn at line 9 hits hard with harsh, repeated sounds ("crack," "rivets' rattling roar," "black that buried"). The s sounds of line 11 then hiss like the wave swallowing everything. The couplet's rhyme (honey, money) snaps shut on the lesson, and the word honey brings back the sweetness of the opening as a warning. Sound and structure turn together.
+
+M2. (RL.7.3 and RL.7.6) "How does the setting of The Warm Wednesday shape the different points of view of Aldo, Rosa and Papa?" **Answer:** The tank looms over the neighborhood every day, so each character has a view of it: to Aldo, a kid in a poor neighborhood, its leaks are free candy; Rosa hears its groaning from her bedroom window and sees the brown paint as a cover-up; Papa, a dock worker, believes it's not the place of "people like them" to question the company that owns it. The warm day makes the tank "sweat" more, which delights Aldo and alarms Rosa. After the setting itself is destroyed, the views change: Papa joins Rosa, and Aldo learns to look for himself.
+
+## Record sheet
+
+| Item | Standard | Got it | With help | Not yet | Notes |
+|---|---|---|---|---|---|
+| 1 | RL.7.1 | ☐ | ☐ | ☐ | |
+| 2 | RL.7.3 | ☐ | ☐ | ☐ | |
+| 3 | RL.7.4 | ☐ | ☐ | ☐ | |
+| 4 | RL.7.2 | ☐ | ☐ | ☐ | |
+| 5 | RL.7.6 | ☐ | ☐ | ☐ | |
+| 6 | RL.7.5 | ☐ | ☐ | ☐ | |
+| 7 | RL.7.10 | ☐ | ☐ | ☐ | |
+| 8 | RL.7.1 | ☐ | ☐ | ☐ | |
+| 9 | RL.7.3 | ☐ | ☐ | ☐ | |
+| 10 | RL.7.4 | ☐ | ☐ | ☐ | |
+| 11 | RL.7.2 | ☐ | ☐ | ☐ | |
+| 12 | RL.7.7 | ☐ | ☐ | ☐ | |
+| 13 | RL.7.5 | ☐ | ☐ | ☐ | |
+| 14 | RL.7.6 | ☐ | ☐ | ☐ | |
+| 15 | RL.7.9 | ☐ | ☐ | ☐ | |
+| 16 | RL.7.7 | ☐ | ☐ | ☐ | |
+| 17 | RL.7.9 | ☐ | ☐ | ☐ | |
+| 18 | RL.7.10 | ☐ | ☐ | ☐ | |
+| M1 | RL.7.4 + RL.7.5 | ☐ | ☐ | ☐ | |
+| M2 | RL.7.3 + RL.7.6 | ☐ | ☐ | ☐ | |
+
+**Reading the results.** For each standard, look at its two items. Both Got it: secure; keep it alive with an occasional question at story time. One Got it, or both with help: developing; play the matching game or activity for a few minutes on most days this week, then redo those two items. Neither: not yet; revisit the lesson named below, practice for about a week, then redo the two items on a new day. If your child is secure on both skills alone but not yet on a mixed item, practice using them together as shown below.
+
+### If not yet
+
+- **RL.7.1:** revisit g7-r01-l01 and g7-r01-l03. After each chapter you read together, ask for an inference and three pieces of evidence from the beginning, middle and end, and have your child explain what each piece adds.
+- **RL.7.2:** revisit g7-r01-l02 and g7-r01-l07. After each story or show, state a theme as a full sentence, fill a beginning, middle and end tracker for it and summarize in five sentences without opinions.
+- **RL.7.3:** revisit g7-r01-l03. Draw a story web for a book or movie with arrows from setting to characters, from setting and characters to plot, and from plot back to characters.
+- **RL.7.4:** revisit g7-r01-l04. Read poems and song lyrics aloud, mark comparisons, loaded words and repeated sounds, and say what each one does to that stanza.
+- **RL.7.5:** revisit g7-r01-l05. Find the turn and the couplet in a sonnet, and ask what a soliloquy or a voice-over lets the audience know.
+- **RL.7.6:** revisit g7-r01-l06. With a book that has two narrators, or a scene told by two people at home, chart what each one notices and believes and what the reader knows.
+- **RL.7.7:** revisit g7-r01-l06. Read a scene, then watch or listen to a version of it, and name one camera, sound or lighting choice and its effect.
+- **RL.7.9:** revisit g7-r01-l07. Pair a historical fiction book or movie with an encyclopedia article on the same event and fill a Kept, Changed, Invented chart.
+- **RL.7.10:** revisit g7-r01-l01 and g7-r01-l04. Take turns reading paragraphs or stanzas each day, then let your child read a full page or a whole poem alone.
+- **M1:** revisit g7-r01-l04 and g7-r01-l05. With any sonnet or song, find where it turns and ask how the sounds change there.
+- **M2:** revisit g7-r01-l03 and g7-r01-l06. When characters in a book disagree, ask "How does where each one lives or works shape what they see?"

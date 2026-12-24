@@ -1,0 +1,182 @@
+{
+  "id": "k3-m04",
+  "number": 4,
+  "title": "Shapes All Around",
+  "theme": "Math",
+  "weeks": [10, 11, 12, 13, 14],
+  "lessons": [
+    "k3-m04-l01",
+    "k3-m04-l02",
+    "k3-m04-l03",
+    "k3-m04-l04",
+    "k3-m04-l05",
+    "k3-m04-l06",
+    "k3-m04-l07",
+    "k3-m04-l08"
+  ],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "k3-m04-check-01",
+      "prompt": "Put a block above the teddy, then below the table, then beside the cup. Each time: 'Where is the block?'",
+      "lookFor": "Above (the teddy), below/under (the table), beside/next to (the cup).",
+      "ifNotYet": "Revisit k3-m04-l01, k3-m04-l05. Play: Teddy hide and seek: hide a toy and give clues using above, below, beside, in front of, behind, next to; then your child hides it and gives clues. Shape hunt: walk around the house naming shapes you see (the clock is a circle, the door is a rectangle). Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.G.A.1"],
+      "milestone": "Secure (mastered): 5 or more of 6 points, with no item at 0 (about 80%). Developing: 3 to 4 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-m04-l01", "k3-m04-l05"]
+    },
+    {
+      "id": "k3-m04-check-04",
+      "prompt": "Show a long, skinny triangle card pointing down. 'What shape is this?'",
+      "lookFor": "Triangle.",
+      "ifNotYet": "Revisit k3-m04-l02, k3-m04-l03, k3-m04-l05. Play: Shape cards (k3-pr-shape-cards): turn each card a different way and name it again. Include tiny and huge ones. Is it or isn't it? Mix in the non-example cards and ask 'Is this a triangle? Why or why not?' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.G.A.2"],
+      "milestone": "Secure (mastered): 5 or more of 6 points, with no item at 0 (about 80%). Developing: 3 to 4 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-m04-l02", "k3-m04-l03", "k3-m04-l05"]
+    },
+    {
+      "id": "k3-m04-check-08",
+      "prompt": "Hold up the can and a paper circle. 'Which one is flat? Which one is solid?'",
+      "lookFor": "The paper circle is flat; the can is solid.",
+      "ifNotYet": "Revisit k3-m04-l04. Play: Flat or solid sort: real objects (ball, can, box) vs paper shapes; 'Can you hold it all the way around?' App: sort activities with flat and solid shapes. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.G.A.3"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m04-l04"]
+    },
+    {
+      "id": "k3-m04-check-10",
+      "prompt": "Give your child a triangle card, then a square card. 'How many sides? How many corners?'",
+      "lookFor": "Triangle: 3 sides, 3 corners. Square: 4 sides, 4 corners.",
+      "ifNotYet": "Revisit k3-m04-l06. Play: Shape detective: count sides and corners with a finger, compare two shapes, 'How are they the same? Different?' Fold-and-tape nets (k3-pr-shape-nets): find the flat faces on a cube and a box. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.G.B.4"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m04-l06"]
+    },
+    {
+      "id": "k3-m04-check-12",
+      "prompt": "'Use these straws and playdough balls to build a triangle. Now build a square.'",
+      "lookFor": "3 straws and 3 balls for a triangle; 4 equal straws and 4 balls for a square.",
+      "ifNotYet": "Revisit k3-m04-l07. Play: Build shapes with straws or toothpicks and playdough balls; count sides as you build. Draw shapes in the air, in sand, then on paper; say 'corner, side, corner, side' as you draw. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.G.B.5"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m04-l07"]
+    },
+    {
+      "id": "k3-m04-check-14",
+      "prompt": "Give your child 2 paper triangles (the right-angle kind from the pattern blocks page, or cut a paper square on the diagonal). 'Can you put these together to make a square?'",
+      "lookFor": "The two triangles make a square.",
+      "ifNotYet": "Revisit k3-m04-l08. Play: Pattern block puzzles (k3-pr-pattern-blocks): fill the outline, then try a different way. Make a picture (a house, a rocket) from paper shapes and name the shapes inside it. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.G.B.6"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m04-l08"]
+    },
+    {
+      "id": "k3-m04-check-02",
+      "prompt": "'Put the spoon behind the box. Now put the cup in front of the teddy.'",
+      "lookFor": "Spoon behind the box; cup in front of the teddy.",
+      "ifNotYet": "Revisit k3-m04-l01, k3-m04-l05. Play: Teddy hide and seek: hide a toy and give clues using above, below, beside, in front of, behind, next to; then your child hides it and gives clues. Shape hunt: walk around the house naming shapes you see (the clock is a circle, the door is a rectangle). Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.G.A.1"],
+      "milestone": "Secure (mastered): 5 or more of 6 points, with no item at 0 (about 80%). Developing: 3 to 4 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-m04-l01", "k3-m04-l05"]
+    },
+    {
+      "id": "k3-m04-check-05",
+      "prompt": "Show a square turned on its corner (like a diamond). 'What shape is this?'",
+      "lookFor": "Square (it's just turned).",
+      "ifNotYet": "Revisit k3-m04-l02, k3-m04-l03, k3-m04-l05. Play: Shape cards (k3-pr-shape-cards): turn each card a different way and name it again. Include tiny and huge ones. Is it or isn't it? Mix in the non-example cards and ask 'Is this a triangle? Why or why not?' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.G.A.2"],
+      "milestone": "Secure (mastered): 5 or more of 6 points, with no item at 0 (about 80%). Developing: 3 to 4 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-m04-l02", "k3-m04-l03", "k3-m04-l05"]
+    },
+    {
+      "id": "k3-m04-check-09",
+      "prompt": "Mix the ball, a square card, the box and a triangle card. 'Sort these into flat and solid.'",
+      "lookFor": "Flat: square card, triangle card. Solid: ball, box.",
+      "ifNotYet": "Revisit k3-m04-l04. Play: Flat or solid sort: real objects (ball, can, box) vs paper shapes; 'Can you hold it all the way around?' App: sort activities with flat and solid shapes. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.G.A.3"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m04-l04"]
+    },
+    {
+      "id": "k3-m04-check-11",
+      "prompt": "Put a cube next to a square card. 'How are these the same? How are they different?'",
+      "lookFor": "Same: both have squares or straight sides and corners. Different: the cube is solid/fat, has 6 faces, you can hold it; the square is flat.",
+      "ifNotYet": "Revisit k3-m04-l06. Play: Shape detective: count sides and corners with a finger, compare two shapes, 'How are they the same? Different?' Fold-and-tape nets (k3-pr-shape-nets): find the flat faces on a cube and a box. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.G.B.4"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m04-l06"]
+    },
+    {
+      "id": "k3-m04-check-13",
+      "prompt": "'Draw a rectangle. Now draw a triangle.'",
+      "lookFor": "A closed 4-sided shape with square corners; a closed 3-sided shape.",
+      "ifNotYet": "Revisit k3-m04-l07. Play: Build shapes with straws or toothpicks and playdough balls; count sides as you build. Draw shapes in the air, in sand, then on paper; say 'corner, side, corner, side' as you draw. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.G.B.5"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m04-l07"]
+    },
+    {
+      "id": "k3-m04-check-15",
+      "prompt": "Give your child the hexagon outline and some triangles, rhombuses and trapezoids. 'Fill the hexagon with smaller shapes.'",
+      "lookFor": "Any filling that covers it, e.g. 2 trapezoids, 3 rhombuses, or 6 triangles.",
+      "ifNotYet": "Revisit k3-m04-l08. Play: Pattern block puzzles (k3-pr-pattern-blocks): fill the outline, then try a different way. Make a picture (a house, a rocket) from paper shapes and name the shapes inside it. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.G.B.6"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m04-l08"]
+    },
+    {
+      "id": "k3-m04-check-03",
+      "prompt": "'Find something in this room shaped like a circle. Now find something shaped like a rectangle.'",
+      "lookFor": "Any true examples (a plate or clock for a circle; a door, book or window for a rectangle).",
+      "ifNotYet": "Revisit k3-m04-l01, k3-m04-l05. Play: Teddy hide and seek: hide a toy and give clues using above, below, beside, in front of, behind, next to; then your child hides it and gives clues. Shape hunt: walk around the house naming shapes you see (the clock is a circle, the door is a rectangle). Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.G.A.1"],
+      "milestone": "Secure (mastered): 5 or more of 6 points, with no item at 0 (about 80%). Developing: 3 to 4 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-m04-l01", "k3-m04-l05"]
+    },
+    {
+      "id": "k3-m04-check-06",
+      "prompt": "Show a small hexagon and a large rectangle. 'Name these two shapes.'",
+      "lookFor": "Hexagon and rectangle.",
+      "ifNotYet": "Revisit k3-m04-l02, k3-m04-l03, k3-m04-l05. Play: Shape cards (k3-pr-shape-cards): turn each card a different way and name it again. Include tiny and huge ones. Is it or isn't it? Mix in the non-example cards and ask 'Is this a triangle? Why or why not?' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.G.A.2"],
+      "milestone": "Secure (mastered): 5 or more of 6 points, with no item at 0 (about 80%). Developing: 3 to 4 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-m04-l02", "k3-m04-l03", "k3-m04-l05"]
+    },
+    {
+      "id": "k3-m04-check-07",
+      "prompt": "Pull the ball, can, cube and cone from the shape bag one at a time. 'What solid shape is this?'",
+      "lookFor": "Sphere, cylinder, cube, cone.",
+      "ifNotYet": "Revisit k3-m04-l02, k3-m04-l03, k3-m04-l05. Play: Shape cards (k3-pr-shape-cards): turn each card a different way and name it again. Include tiny and huge ones. Is it or isn't it? Mix in the non-example cards and ask 'Is this a triangle? Why or why not?' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.G.A.2"],
+      "milestone": "Secure (mastered): 5 or more of 6 points, with no item at 0 (about 80%). Developing: 3 to 4 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-m04-l02", "k3-m04-l03", "k3-m04-l05"]
+    },
+    {
+      "id": "k3-m04-check-m1",
+      "prompt": "Put a can on top of the box and a paper circle beside the box. 'Tell me about each one: is it flat or solid, and where is it?'",
+      "lookFor": "The can is solid and on top of (above) the box; the circle is flat and beside (next to) the box. Does your child use a real position word, not just 'there'?",
+      "ifNotYet": "Revisit k3-m04-l01, k3-m04-l04, k3-m04-l05. Play: Shape hide and seek: hide flat and solid shapes around the room; your child tells you, for example, 'The ball is solid. It's under the chair.' Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["K.G.A.3", "K.G.A.1"],
+      "lessons": ["k3-m04-l01", "k3-m04-l04", "k3-m04-l05"]
+    },
+    {
+      "id": "k3-m04-check-m2",
+      "prompt": "Give your child 2 paper triangles. 'Put them together to make a new shape. How many sides does your new shape have? How many corners?'",
+      "lookFor": "For example a square: 4 sides and 4 corners (a bigger triangle has 3 and 3). Does your child count the outside edges of the new shape, not the edges of each triangle?",
+      "ifNotYet": "Revisit k3-m04-l06, k3-m04-l08. Play: Build and count: make shapes from two or three pattern blocks, then count the sides and corners of what your child built. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["K.G.B.6", "K.G.B.4"],
+      "lessons": ["k3-m04-l06", "k3-m04-l08"]
+    }
+  ],
+  "manipulativePdfs": [
+    "printables/pdf/k3-pr-position-cards.pdf",
+    "printables/pdf/k3-pr-shape-cards.pdf",
+    "printables/pdf/k3-pr-pattern-blocks.pdf",
+    "printables/pdf/k3-pr-shape-nets.pdf",
+    "printables/pdf/k3-pr-sorting-mats.pdf"
+  ]
+}

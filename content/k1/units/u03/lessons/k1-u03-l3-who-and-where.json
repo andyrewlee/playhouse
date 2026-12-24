@@ -1,0 +1,139 @@
+{
+  "id": "k1-u03-l3",
+  "order": 3,
+  "title": "Who and Where?",
+  "strand": "literacy",
+  "domain": "comprehension",
+  "week": 11,
+  "standards": ["RL.K.1", "RL.K.3", "SL.K.2"],
+  "skills": ["rc-ask-answer-details", "rc-story-elements", "lv-question-words"],
+  "foundations": ["P-LIT 4", "P-LIT 5"],
+  "objective": "Answers who and where questions about a story's pictures.",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "Little Duck's Walk mini book (to print)",
+    "the book of the week (Where's Spot, by Eric Hill)",
+    "a toy duck or any toy animal",
+    "a blue towel",
+    "stapler or tape",
+    "big red and green cards",
+    "4 feelings faces"
+  ],
+  "vocabulary": ["who", "where", "pond", "log", "nest"],
+  "review": ["k1-u01-l1", "k1-u02-m3"],
+  "prerequisites": ["k1-u01-l1", "k1-u02-l2"],
+  "checks": [
+    {
+      "id": "k1-u03-l3-check",
+      "prompt": "On a later day, open a book your child knows. On two pages, ask one who and one where question about the pictures.",
+      "lookFor": "your child answers at least 3 of the 4 on their own with a word or short phrase.",
+      "ifNotYet": "Not yet looks like: your child answers who but not where, or only points. A week of choice-of-two questions, then try again.",
+      "standards": ["RL.K.1", "RL.K.3", "SL.K.2"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u03-l3.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Little Duck's Walk",
+        "skill_ids": ["rc-ask-answer-details", "rc-story-elements"],
+        "instruction_for_parent": "Cut and staple into a 4-page book with no words. On each page ask who and where, then expand your child's answer. On page 2 ask: How does Duck feel?",
+        "layout": "sequence",
+        "items": [
+          {
+            "pictures": ["duck"],
+            "scene": "Duck swims in a round blue pond",
+            "task": "Who is this? Where is the duck?"
+          },
+          {
+            "pictures": ["duck", "frog", "log"],
+            "scene": "Frog jumps off a log and splashes Duck; Duck has a mad face",
+            "task": "Who is with Duck? How does she feel?"
+          },
+          {
+            "pictures": ["owl", "tree", "duck"],
+            "scene": "Owl sits in a tree above Duck",
+            "task": "Who is up high? Where is the owl?"
+          },
+          {
+            "pictures": ["duck", "nest", "moon"],
+            "scene": "Duck sleeps in a nest under the moon",
+            "task": "Where does Duck sleep?"
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. Ask each question out loud with the app, then add a few words to their answer.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "This is Duck. Duck swims in the pond.",
+        "praise": "You watched Duck swim.",
+        "parentCard": "Ask: Who is this? Where is Duck?",
+        "show": {"picture": "duck"}
+      },
+      {"type": "show", "say": "Look.", "show": {"picture": "frog"}},
+      {
+        "type": "choose",
+        "say": "Who is on the log?",
+        "hints": [
+          "Hmm, let's look again.",
+          "Look at the log. Who is sitting there?",
+          "It's the frog! Watch. Now you tap the frog."
+        ],
+        "praise": "You found the frog sitting on the log.",
+        "parentCard": "Expand: Yes, a green frog on a log.",
+        "options": [{"picture": "frog"}, {"picture": "cat"}],
+        "answer": 0
+      },
+      {"type": "show", "say": "Where is the owl?", "show": {"picture": "owl"}},
+      {
+        "type": "choose",
+        "say": "Tap the place.",
+        "hints": [
+          "Hmm, let's look again.",
+          "Look up high. Where is the owl?",
+          "The owl is in the tree. Now you tap it."
+        ],
+        "praise": "Yes! The owl is up in the tree.",
+        "parentCard": "Ask: Is the owl high or low?",
+        "options": [{"picture": "tree"}, {"picture": "log"}],
+        "answer": 0
+      },
+      {
+        "type": "show",
+        "say": "Duck is sleepy. Where does Duck sleep?",
+        "hints": [
+          "Let's look again.",
+          "Look under Duck.",
+          "Duck sleeps in a nest. Can you say nest?"
+        ],
+        "praise": "You told where Duck sleeps.",
+        "parentCard": "Tap thumbs-up for any where answer, like nest or bed.",
+        "show": {"picture": "duck"}
+      },
+      {
+        "type": "choose",
+        "say": "Where does Duck swim? Tap the place.",
+        "hints": [
+          "Look at the picture. Is Duck in the water?",
+          "Ducks swim in water. Which one has water?",
+          "Duck swims in the pond. Tap the water."
+        ],
+        "praise": "You found where Duck swims.",
+        "parentCard": "Ask: How do you know Duck swims there?",
+        "options": [{"picture": "lake"}, {"picture": "tree"}],
+        "answer": 0
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's read the duck book together.",
+        "offscreen": "Read with PEER and act it out with a toy duck"
+      }
+    ]
+  }
+}

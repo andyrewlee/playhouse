@@ -1,0 +1,204 @@
+{
+  "id": "k3-c01-l03",
+  "order": 3,
+  "title": "Find the bug: fix the wrong step",
+  "strand": "world",
+  "domain": "Extra: Computer Science and AI",
+  "week": 19,
+  "standards": ["PK.CS", "K.G.A.1"],
+  "objective": "Your child finds and fixes a bug: the one step in a list of steps, or the one arrow in a path, that makes the plan go wrong. They test a plan, see where it goes wrong, say which step caused it and what it should be. This uses direction and position words (K.G.A.1).",
+  "objectiveChild": "I can find the wrong step in a plan and fix it.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "The tape grid, toy bunny, toy carrot and arrow cards from lesson 2",
+    "Teddy or another stuffed animal",
+    "A toy bug or a small sticker to mark the wrong step",
+    "3 index cards and a crayon",
+    "Paper for keeping points",
+    "4 blocks in different colors",
+    "A pot lid or a pillow to slap"
+  ],
+  "manipulatives": ["k3-pr-position-cards"],
+  "vocabulary": [
+    {"word": "bug", "meaning": "A mistake in a plan or program that makes it go wrong."},
+    {"word": "debug", "meaning": "To find the mistake and fix it."},
+    {"word": "test", "meaning": "To try a plan and see if it works."}
+  ],
+  "checks": [
+    {
+      "id": "k3-c01-l03-c1",
+      "prompt": "'My steps to go outside: socks, eat a shoe, open the door. Which step is the bug?'",
+      "lookFor": "Eat a shoe; it should be put on shoes.",
+      "ifNotYet": "Practice with 2-step plans and test one step at a time together for a few days.",
+      "standards": ["PK.CS", "K.G.A.1"],
+      "milestone": "3 of 4, including finding the arrow bug."
+    },
+    {
+      "id": "k3-c01-l03-c2",
+      "prompt": "Arrow path on the grid: right, down. The carrot is two squares right. 'Find the bug.'",
+      "lookFor": "The down arrow; it should be right.",
+      "ifNotYet": "Practice with 2-step plans and test one step at a time together for a few days.",
+      "standards": ["PK.CS", "K.G.A.1"],
+      "milestone": "3 of 4, including finding the arrow bug."
+    },
+    {
+      "id": "k3-c01-l03-c3",
+      "prompt": "'How did you know which step was wrong?'",
+      "lookFor": "Tested the steps in order and saw where it went the wrong way.",
+      "ifNotYet": "Practice with 2-step plans and test one step at a time together for a few days.",
+      "standards": ["PK.CS", "K.G.A.1"],
+      "milestone": "3 of 4, including finding the arrow bug."
+    },
+    {
+      "id": "k3-c01-l03-c4",
+      "prompt": "'Show me which way the bunny should go: up, down, left or right?' (point to the carrot's place)",
+      "lookFor": "Names the direction that is correct for the board.",
+      "ifNotYet": "Practice with 2-step plans and test one step at a time together for a few days.",
+      "standards": ["PK.CS", "K.G.A.1"],
+      "milestone": "3 of 4, including finding the arrow bug."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-c01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Bug Hunt",
+        "instructions_parent": "Read each row to your child. In the first two rows, they circle the picture that is the silly step (the bug). For the arrows, read the path aloud; they circle the wrong arrow and draw the right one above it. In the box, they draw the fix for the first row.",
+        "items": [
+          {
+            "type": "circle-picture",
+            "prompt": "Grow a plant: seed, fire, plant. Circle the bug.",
+            "pictures": ["seed", "fire", "plant"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Brush teeth: toothbrush, teeth, cake. Circle the bug.",
+            "pictures": ["toothbrush", "teeth", "cake"]
+          },
+          {
+            "type": "free-text",
+            "text": "The carrot is 2 squares to the right. Bunny path: →  ↓   Circle the bug. Draw the right arrow."
+          },
+          {"type": "draw-box", "prompt": "Draw the fix: what does a seed really need?", "lines": 0}
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-position-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "debug",
+        "say": "One step is silly. Tap the bug.",
+        "steps": [
+          {"picture": "seed", "name": "Plant a seed"},
+          {"picture": "fire", "name": "Put it in a fire"},
+          {"picture": "plant", "name": "It grows"}
+        ],
+        "wrong": 1,
+        "fix": {"picture": "water", "name": "Water it"},
+        "hints": ["Does a seed need fire or water to grow?", "Which step would hurt the seed?"]
+      },
+      {
+        "type": "debug",
+        "say": "One step is silly. Tap the bug.",
+        "steps": [
+          {"picture": "toothbrush", "name": "Put paste on the brush"},
+          {"picture": "teeth", "name": "Brush your teeth"},
+          {"picture": "cake", "name": "Rinse with cake"}
+        ],
+        "wrong": 2,
+        "fix": {"picture": "cup", "name": "Rinse with water"},
+        "hints": [
+          "What do you use to rinse your mouth?",
+          "Look at the last step. Is cake for rinsing?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "One step is silly. Tap the bug.",
+        "steps": [
+          {"picture": "bath", "name": "Take a bath"},
+          {"picture": "drum", "name": "Play loud drums"},
+          {"picture": "bed", "name": "Go to bed"}
+        ],
+        "wrong": 1,
+        "fix": {"picture": "read", "name": "Read a story"},
+        "hints": [
+          "These are bedtime steps. Which one would keep everyone awake?",
+          "What is a quiet thing to do before bed?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "The bunny missed the carrot. Find the wrong arrow.",
+        "steps": [{"arrow": "right"}, {"arrow": "down"}],
+        "wrong": 1,
+        "fix": {"arrow": "right"},
+        "grid": {"size": 3, "start": {"row": 0, "col": 0}, "goal": {"row": 0, "col": 2}},
+        "hints": [
+          "The carrot is in the same row. Should the bunny go down?",
+          "Which arrow points away from the carrot?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "The bunny missed the carrot. Find the wrong arrow.",
+        "steps": [{"arrow": "up"}, {"arrow": "up"}, {"arrow": "right"}, {"arrow": "left"}],
+        "wrong": 3,
+        "fix": {"arrow": "right"},
+        "grid": {"size": 3, "start": {"row": 2, "col": 0}, "goal": {"row": 0, "col": 2}},
+        "hints": [
+          "Follow the arrows with your finger. Where does the bunny end up?",
+          "After it goes right, should it go back left?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "The bunny missed the carrot. Find the wrong arrow.",
+        "steps": [
+          {"arrow": "right"},
+          {"arrow": "down"},
+          {"arrow": "down"},
+          {"arrow": "down"},
+          {"arrow": "right"}
+        ],
+        "wrong": 1,
+        "fix": {"arrow": "right"},
+        "grid": {
+          "size": 4,
+          "start": {"row": 0, "col": 0},
+          "goal": {"row": 2, "col": 3},
+          "rocks": [{"row": 1, "col": 1}]
+        },
+        "hints": [
+          "Where is the rock? Which arrow makes the bunny bump it?",
+          "Test the first two arrows. Where does the bunny stop?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Is it a bug? Teddy's steps to go outside: put on socks, put on shoes, open the door. Is there a bug?",
+        "options": [{"picture": "thumbs-up", "text": "Yes"}, {"picture": "no-sign", "text": "No"}],
+        "answer": 1,
+        "hints": [
+          "Say each step. Does each one make sense?",
+          "Socks, then shoes, then the door. Is anything silly?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy's steps for a sandwich: eat it, get the bread, spread the jam. Is there a bug?",
+        "options": [{"picture": "thumbs-up", "text": "Yes"}, {"picture": "no-sign", "text": "No"}],
+        "answer": 0,
+        "hints": ["Can you eat a sandwich before you make it?", "Which step is in the wrong place?"]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Bug on the Grid: You lay an arrow path with one wrong card. Your child tests it by moving the bunny one card at a time, puts the toy bug on the wrong card, fixes it and tests again from the start. Then they make a buggy path for you."
+      }
+    ]
+  }
+}

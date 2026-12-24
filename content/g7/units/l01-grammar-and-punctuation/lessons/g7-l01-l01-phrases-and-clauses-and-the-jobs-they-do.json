@@ -1,0 +1,137 @@
+{
+  "id": "g7-l01-l01",
+  "order": 1,
+  "title": "Phrases and clauses and the jobs they do",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.7.1.a"],
+  "objective": "Your child tells a phrase (a group of words with no subject-and-verb pair) from a clause (a group of words with its own subject and verb), and an independent clause from a dependent one. They explain what a phrase or clause does in general and in a particular sentence: whether it works as an adjective (which one, what kind), an adverb (when, where, why, how, under what condition) or a noun (a thing that is a subject or an object), and they notice that the same words can do different jobs in different sentences.",
+  "objectiveChild": "I can tell a phrase from a clause and explain the job it does in a sentence.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Sticky notes",
+    "A marker",
+    "A sheet of paper",
+    "Lined paper",
+    "A pencil",
+    "Highlighters in two colors",
+    "The book your child is reading",
+    "Index cards",
+    "A timer"
+  ],
+  "vocabulary": [
+    {"word": "phrase", "meaning": "A group of words that works together but has no subject-and-verb pair, such as after the game or covered in mud."},
+    {"word": "clause", "meaning": "A group of words with its own subject and verb, such as after the game ended (game is the subject, ended is the verb)."},
+    {"word": "independent clause", "meaning": "A clause that can stand alone as a sentence: The storm hit."},
+    {"word": "dependent clause", "meaning": "A clause that starts with a word such as because, when, if, although, who, which or that, so it cannot stand alone: when the storm hit."},
+    {"word": "prepositional phrase", "meaning": "A phrase that starts with a preposition such as in, on, with, after or during and ends with a noun: in the park."},
+    {"word": "infinitive phrase", "meaning": "A phrase that starts with to and a verb: to win the race."}
+  ],
+  "prerequisites": ["g6-l01-l07"],
+  "checks": [
+    {
+      "id": "g7-l01-l01-c1",
+      "prompt": "Write: 'after the movie', 'after the movie ended' and 'the movie ended'. Ask: 'Which are phrases and which are clauses? Which one could stand alone as a sentence? Prove it.'",
+      "lookFor": "after the movie is a phrase (no verb). after the movie ended is a dependent clause (movie is the subject, ended is the verb, but after means it can't stand alone). the movie ended is an independent clause and could be a sentence.",
+      "ifNotYet": "Play Phrase or clause? for a few days with six cards a day, finding the subject and verb inside each card before sorting it.",
+      "standards": ["L.7.1.a"],
+      "milestone": "Secure: all three labeled correctly with the subject-and-verb reason, without a hint."
+    },
+    {
+      "id": "g7-l01-l01-c2",
+      "prompt": "Write: 'The house on the corner has a red door.' and 'We met on the corner.' Ask: 'What job does on the corner do in each sentence? How do you know?'",
+      "lookFor": "In the first, it works as an adjective: it tells which house. In the second, it works as an adverb: it tells where we met. Your child uses a question (which one? where?) as the reason.",
+      "ifNotYet": "For a few days, take one phrase a day (in the kitchen, after school, with a hat) and make one sentence where it tells which one and one where it tells when or where.",
+      "standards": ["L.7.1.a"],
+      "milestone": "Secure: both jobs named with the question that proves each."
+    },
+    {
+      "id": "g7-l01-l01-c3",
+      "prompt": "Write: 'When the alarm rang, everyone who was in the building walked to the exit.' Ask your child to find the independent clause and then explain the job of each other part.",
+      "lookFor": "The independent clause is everyone walked to the exit. When the alarm rang is a dependent clause working as an adverb (tells when). who was in the building is a dependent clause working as an adjective (tells which people). to the exit is a phrase working as an adverb (tells where they walked).",
+      "ifNotYet": "For a few days, your child chooses one long sentence from their book, highlights the independent clause first, and names one other part's job aloud.",
+      "standards": ["L.7.1.a"],
+      "milestone": "Secure: the independent clause found and at least two parts' jobs explained correctly."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-l01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Phrases and clauses and the jobs they do",
+        "instructions_parent": "Your child writes the answer on the line under each item; read the directions aloud if that helps. Before each answer for 5 to 9, have your child say the question the bracketed words answer: which one, when, where, why, how or what.",
+        "items": [
+          {"type": "info", "text": "**For 1 to 4,** write phrase or clause. For each clause, also write independent or dependent."},
+          {"type": "problem", "text": "before the bus pulled away", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "before breakfast", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "the bus pulled away", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "waving from the back window", "answer": "lines", "lines": 1},
+          {"type": "info", "text": "**For 5 to 9,** name the job of the words in brackets (adjective, adverb or noun) and the question they answer."},
+          {"type": "problem", "text": "The girl [in the green goalie gloves] is my cousin.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "[After the fireworks], our neighbors swept the street.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Nobody could remember [where Dad parked the car].", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The baker [who makes the sesame bread] waved at Mei.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Kwame shot free throws every evening [to make the team].", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write two sentences with the phrase \"under the bridge,\" once working as an adjective and once as an adverb. Explain each.", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A clause has its own subject and verb. A phrase does not. Both do a job: adjective, adverb or noun.", "show": {"text": "after the game (phrase). after the game ended (clause: game ended). The game ended (a clause that can stand alone)."}},
+      {
+        "type": "choose",
+        "say": "Which group of words is a clause?",
+        "options": [{"text": "after the long game"}, {"text": "after the game ended"}, {"text": "during the game"}],
+        "answer": 1,
+        "hints": ["Look for a verb, a word that shows an action, in each group.", "A clause has someone or something doing a verb. Who or what ended?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is an independent clause that could stand alone as a sentence?",
+        "options": [{"text": "the lights went out"}, {"text": "when the lights went out"}, {"text": "because the lights went out"}],
+        "answer": 0,
+        "hints": ["All three have a subject and a verb. Which starting words make a clause wait for more?", "When and because make a clause dependent. Which one has neither?"]
+      },
+      {
+        "type": "choose",
+        "say": "The bench in the park needs paint. What job does in the park do here?",
+        "options": [{"text": "It tells when, like an adverb."}, {"text": "It names the subject, like a noun."}, {"text": "It tells which bench, like an adjective."}],
+        "answer": 2,
+        "hints": ["Cover in the park. What do you no longer know about the bench?", "The phrase points out one bench. Which question does it answer: which one, or when?"]
+      },
+      {
+        "type": "choose",
+        "say": "We ate lunch in the park. Now what job does in the park do?",
+        "options": [{"text": "It tells where we ate, like an adverb."}, {"text": "It tells which lunch, like an adjective."}, {"text": "It names what we ate, like a noun."}],
+        "answer": 0,
+        "hints": ["Ask: we ate lunch... which one, where, or what?", "The phrase tells about the action, ate. Phrases that tell where an action happened work as adverbs."]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each sentence by the job of the words in brackets.",
+        "bins": [{"text": "Adjective: which one or what kind"}, {"text": "Adverb: when, where, why or how"}, {"text": "Noun: a thing, as subject or object"}],
+        "items": [
+          {"text": "The girl [who won the race] waved.", "bin": 0},
+          {"text": "A hat [with a feather] sat on the shelf.", "bin": 0},
+          {"text": "[Because the bus was late], we walked.", "bin": 1},
+          {"text": "We left [after the movie].", "bin": 1},
+          {"text": "I like [what you painted].", "bin": 2},
+          {"text": "Sam wanted [to win the race].", "bin": 2}
+        ],
+        "hints": ["Read each sentence and ask which question the bracketed words answer.", "If you can swap in the word something, the words are doing a noun's job. Which girl and which hat are adjective jobs."]
+      },
+      {
+        "type": "choose",
+        "say": "The road closed because the river flooded. What does the clause because the river flooded do?",
+        "options": [{"text": "It tells which road closed."}, {"text": "It tells why the road closed."}, {"text": "It names what closed."}],
+        "answer": 1,
+        "hints": ["Which word starts the clause, and what does that word usually explain?", "Because answers the question why. That is an adverb's job."]
+      },
+      {"type": "done", "say": "You told phrases from clauses and named the job each one does.", "offscreen": "Pick one long sentence from your book. Find its independent clause, then name the job of one phrase or clause in it."}
+    ]
+  }
+}

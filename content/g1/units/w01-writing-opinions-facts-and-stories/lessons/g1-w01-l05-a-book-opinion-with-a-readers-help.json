@@ -1,0 +1,144 @@
+{
+  "id": "g1-w01-l05",
+  "order": 5,
+  "title": "A book opinion, with a reader's help",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.1.1", "W.1.5"],
+  "objective": "Your child writes an opinion about a book that names it, states an opinion, gives a reason from the book and ends with a closing. With your guidance, they share it with a reader, keep every sentence on the topic, answer questions, take a suggestion and add a detail to make it stronger.",
+  "objectiveChild": "I can write what I think about a book and make it better with a reader's help.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "3 picture books your child knows well",
+    "3 sticky notes",
+    "The story Pip and the Big Leaf and Jada's draft in this lesson, copied or printed in large type",
+    "A card with the starters I like and I wonder",
+    "4 index cards",
+    "Lined paper",
+    "A pencil",
+    "A colored pencil",
+    "Crayons",
+    "9 paper slips"
+  ],
+  "vocabulary": [
+    {"word": "stay on topic", "meaning": "Make every sentence about the same thing."},
+    {"word": "draft", "meaning": "A first try at a piece of writing. You can change it."},
+    {"word": "suggestion", "meaning": "An idea someone gives you to make something better. You decide whether to use it."},
+    {"word": "review", "meaning": "Writing that tells what you think about a book, a movie or a game, and why."}
+  ],
+  "prerequisites": ["g1-w01-l01", "g1-w01-l04"],
+  "checks": [
+    {
+      "id": "g1-w01-l05-c1",
+      "prompt": "Say: 'Write what you think about Pip and the Big Leaf, or a book you love. Name the book, tell your opinion, give a reason from the book and end it.'",
+      "lookFor": "The book is named, an opinion is stated, the reason tells something that happens in the book, and there is a closing.",
+      "ifNotYet": "Open the book together and ask 'Which part made you like it?' Your child says that part as the reason, then writes it.",
+      "standards": ["W.1.1"],
+      "milestone": "Writes all four parts with a reason from the book, without help."
+    },
+    {
+      "id": "g1-w01-l05-c2",
+      "prompt": "Your child reads you the book opinion. Ask one question ('What does Pip do?') and make one suggestion ('Maybe tell who should read it.'). Say: 'You decide what to change.'",
+      "lookFor": "Your child answers the question by adding a detail and uses or thoughtfully turns down the suggestion, and every sentence stays about the book.",
+      "ifNotYet": "Write the question on a sticky note and help your child find the answer in the book. Then add it together with a ^ mark.",
+      "standards": ["W.1.5"],
+      "milestone": "Makes at least one change in answer to a reader's question or suggestion, and the piece stays on the topic."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-w01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "A book opinion, with a reader's help",
+        "instructions_parent": "Read Pip and the Big Leaf together first. Then read each item aloud. Your child circles, answers out loud, or writes on the lines. Have their favorite picture book ready for 4 to 8; for 8, read their piece, ask one question, and they make one change.",
+        "items": [
+          {"type": "passage", "part": "Pip and the Big Leaf"},
+          {"type": "choice", "text": "Which sentence is off the topic?", "choices": ["I think Pip and the Big Leaf is funny.", "Pip holds the leaf like an umbrella.", "My shoes are blue."]},
+          {"type": "choice", "text": "Which reason is about the book? \"I think Pip and the Big Leaf is a good story because...\"", "choices": ["(a) Pip shares her leaf with the ant", "(b) my cousin is six"]},
+          {"type": "oral", "text": "Your little cousin listened to Pip and the Big Leaf and asks, \"What did the ant say at the end?\" Say a sentence that answers the question."},
+          {"type": "oral", "text": "Hold up your favorite book. Say the name of the book and your opinion about it."},
+          {"type": "problem", "text": "Give a reason for your opinion that tells something that happens in the book.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Your review is going inside a book you are lending to a friend. The draft ends with \"The end.\" Write a better closing that tells the reader who should read the book.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Your aunt reads your review and says, \"I wonder what your favorite page is.\" Add a sentence about your favorite page.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a full book opinion: name the book, give your opinion, give a reason with a detail from the book, and write a closing. Then read it to a grown-up, listen to one question, and make one change.", "answer": "lines", "lines": 5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read Pip and the Big Leaf together before this game. Your child keeps a book opinion on the topic and answers a reader's question.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Writers share their writing with a reader. The reader asks questions and gives ideas, and every sentence stays on the topic.",
+        "show": {"text": "I like... I wonder..."}
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence does not belong in a piece about Pip and the Big Leaf?",
+        "options": [{"text": "Pip is kind."}, {"text": "I have a red bike."}, {"text": "Pip shares the leaf."}],
+        "answer": 1,
+        "hints": [
+          "Every sentence should be about the book. Which one is not?",
+          "Is a bike in the story about Pip?"
+        ],
+        "praise": "Yes! The bike is not about the book, so it does not belong."
+      },
+      {
+        "type": "choose",
+        "say": "I think the story is great because... Which reason is from the book?",
+        "options": [{"text": "it is Tuesday."}, {"text": "Pip shares her leaf with a wet ant."}, {"text": "I have a cat."}],
+        "answer": 1,
+        "hints": [
+          "A reason from the book tells something that happens in the story.",
+          "What did Pip do in the rain?"
+        ],
+        "praise": "Right. That reason tells what happens in the book."
+      },
+      {
+        "type": "choose",
+        "say": "A reader asks: Why do you like Pip? Which sentence answers the question?",
+        "options": [{"text": "Pip helps the little ant stay dry."}, {"text": "The book is on my shelf."}, {"text": "It rained today."}],
+        "answer": 0,
+        "hints": [
+          "The question is about Pip. Which sentence tells about Pip?",
+          "What did Pip do that was kind?"
+        ],
+        "praise": "Yes. That detail answers the reader's question."
+      },
+      {
+        "type": "sort",
+        "say": "This piece is about Pip and the Big Leaf. Sort the sentences: on topic or off topic?",
+        "bins": [{"text": "On topic"}, {"text": "Off topic"}],
+        "items": [
+          {"text": "Pip finds a big leaf.", "bin": 0},
+          {"text": "I like pancakes.", "bin": 1},
+          {"text": "The ant stays dry.", "bin": 0},
+          {"text": "My dog is brown.", "bin": 1}
+        ],
+        "hints": [
+          "Is the sentence about the story of Pip?",
+          "Pip, the leaf and the ant are in the story. Pancakes and a dog are not."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which closing tells the reader who should read the book?",
+        "options": [{"text": "The end."}, {"text": "Pip is small."}, {"text": "You should read it if you like kind friends!"}],
+        "answer": 2,
+        "hints": [
+          "Which sentence talks to the reader?",
+          "Look for the words You should read it."
+        ],
+        "praise": "Right. That closing tells the reader who would like the book."
+      },
+      {
+        "type": "done",
+        "say": "You kept your writing on topic and used a reader's help!",
+        "offscreen": "Tell a grown-up about a book you like. Ask them one question about a book they like."
+      }
+    ]
+  }
+}

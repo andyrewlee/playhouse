@@ -1,0 +1,165 @@
+{
+  "id": "g8-m08-l05",
+  "order": 5,
+  "title": "Congruent figures and sequences of moves",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.G.A.2", "MP3"],
+  "objective": "Your child learns that two figures are congruent when a sequence of translations, reflections and rotations moves one exactly onto the other. They match corresponding sides and angles, decide whether a reflection is needed by checking whether one figure is flipped, describe a sequence of moves that carries one figure onto the other, and argue why figures with different side lengths can't be congruent even when their areas or perimeters match.",
+  "objectiveChild": "I can decide whether two figures are congruent and describe a sequence of moves that takes one onto the other.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Grid paper with axes drawn from −8 to 8 in both directions",
+    "Plain paper",
+    "Card stock or a cereal box, for cutting out shapes",
+    "Scissors",
+    "Tracing paper or baking parchment",
+    "A ruler",
+    "A protractor",
+    "A pushpin",
+    "A piece of cardboard to pin into",
+    "Colored pencils",
+    "A sharp pencil",
+    "Index cards",
+    "A marker",
+    "Pairs of household things, such as shoes, gloves and forks"
+  ],
+  "vocabulary": [
+    {"word": "congruent", "meaning": "Exactly the same size and shape. Two figures are congruent when a sequence of translations, reflections and rotations moves one exactly onto the other."},
+    {"word": "sequence of moves", "meaning": "Two or more transformations done one after another, in a set order."},
+    {"word": "corresponding parts", "meaning": "The sides and angles that land on each other when one figure is moved onto the other."},
+    {"word": "congruence statement", "meaning": "A sentence such as 'triangle ABC is congruent to triangle DEF' that lists matching corners in the same order: A matches D, B matches E and C matches F."}
+  ],
+  "prerequisites": ["g8-m08-l02", "g8-m08-l04"],
+  "checks": [
+    {
+      "id": "g8-m08-l05-c1",
+      "prompt": "Cut two copies of the same scalene triangle from card stock. Lay them on paper in different places, with one turned over. Say: 'Are these congruent? Describe a sequence of moves that takes the first one exactly onto the second. Then test your sequence with tracing paper.'",
+      "lookFor": "Yes. Your child matches corresponding corners by side lengths, notices that one triangle is flipped, and gives a sequence that includes a reflection (for example a reflection, then a translation, then a rotation), with each move described fully. The tracing lands exactly on the second triangle.",
+      "ifNotYet": "Color matching corners of the two cut-outs the same color first. Then move the first cut-out by hand and say each move out loud before doing it on tracing paper. Find one sequence a day for a week, then ask again.",
+      "standards": ["8.G.A.2"],
+      "milestone": "All checks right on one day, with corresponding parts matched and every move in the sequence described fully."
+    },
+    {
+      "id": "g8-m08-l05-c2",
+      "prompt": "Say: 'Triangle JKL has corners J(2, 1), K(5, 1) and L(2, 5). Triangle MNP has corners M(−2, −1), N(−5, −1) and P(−2, −5). Describe a single move that takes JKL onto MNP. Then describe a different sequence of two moves that does it.'",
+      "lookFor": "A rotation of 180° around the origin, because every coordinate changes sign. Two moves: a reflection across the x-axis, then a reflection across the y-axis (or the other way round). Your child checks at least one corner for each sequence.",
+      "ifNotYet": "Write the coordinates of the two triangles side by side and ask 'What happened to each number?' Then try each candidate move on one corner. Find a sequence for one pair of triangles on the grid a day for a week, then ask again.",
+      "standards": ["8.G.A.2", "MP3"],
+      "milestone": "All checks right on one day, with corresponding parts matched and every move in the sequence described fully."
+    },
+    {
+      "id": "g8-m08-l05-c3",
+      "prompt": "Say: 'A 2 cm by 9 cm rectangle and a 3 cm by 6 cm rectangle both have an area of 18 square cm. Are they congruent? Convince me using what you know about rigid motions.'",
+      "lookFor": "No. Rigid motions never change a length, so no sequence could turn a 9 cm side into a side of 6 cm or 3 cm. Same area is not enough: congruent figures need all matching sides and angles to be equal.",
+      "ifNotYet": "Cut out both rectangles and try to lay one exactly on the other in every way you can. Ask 'Which side is left hanging over?' Test one same-area or same-perimeter pair a day for a week, then ask again.",
+      "standards": ["8.G.A.2", "MP3"],
+      "milestone": "All checks right on one day, with corresponding parts matched and every move in the sequence described fully."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m08-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Congruent figures and sequences of moves",
+        "instructions_parent": "The triangles for problem 7 are drawn on the grid on the page; grid paper helps for problem 6. For each sequence, your child checks at least one corner with the coordinate rules and one with tracing paper.",
+        "items": [
+          {"type": "problem", "text": "Rosa has two square coasters, each with 7 cm sides. Are they congruent? Why?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A sailmaker cuts one sail with sides of 4 m, 6 m and 7 m and another with sides of 4 m, 6 m and 8 m. Are the two sails congruent?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Triangle ABC is congruent to triangle DEF, with A matching D, B matching E and C matching F. AB = 8 cm, BC = 5 cm and angle A = 35°. Find DE, EF and angle D.", "answer": "box", "box_width": 2.4},
+          {"type": "problem", "text": "The point (2, 3) is translated 4 units left, then reflected across the x-axis. Where does it end up?", "answer": "box"},
+          {"type": "problem", "text": "A figure was reflected across the y-axis and then translated 3 units up. Describe a sequence that moves the image back onto the original.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Triangle JKL has corners J(2, 1), K(5, 1) and L(2, 5). Triangle MNP has corners M(−2, −1), N(−5, −1) and P(−2, −5). Describe a single move that takes JKL onto MNP, and a sequence of two different moves that does the same.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Describe a sequence of moves that takes triangle P(1, 2), Q(5, 2), R(1, 4) onto triangle S(−2, −1), T(−2, −5), U(−4, −1). Then check every corner.", "answer": "lines", "lines": 2, "visual": {"kind": "coordinate", "min": -5, "size": 5, "segments": [{"x1": 1, "y1": 2, "x2": 5, "y2": 2}, {"x1": 5, "y1": 2, "x2": 1, "y2": 4}, {"x1": 1, "y1": 4, "x2": 1, "y2": 2}, {"x1": -2, "y1": -1, "x2": -2, "y2": -5}, {"x1": -2, "y1": -5, "x2": -4, "y2": -1}, {"x1": -4, "y1": -1, "x2": -2, "y2": -1}], "points": [{"x": 1, "y": 2, "label": "P"}, {"x": 5, "y": 2, "label": "Q"}, {"x": 1, "y": 4, "label": "R"}, {"x": -2, "y": -1, "label": "S"}, {"x": -2, "y": -5, "label": "T"}, {"x": -4, "y": -1, "label": "U"}]}},
+          {"type": "problem", "text": "Farah's garden plan has one flower bed 2 m by 9 m and another 3 m by 6 m. They have the same area. Are the beds congruent?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Tomás says two picture frames are congruent because they have the same perimeter. Give an example that shows Tomás is wrong.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The point (3, 1) is translated 2 units right, then rotated 180° around the origin, then reflected across the y-axis. Where does it end up? Is the final figure congruent to the original? Why?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Two figures are congruent when a sequence of translations, reflections and rotations moves one exactly onto the other. Then every pair of matching sides and angles is equal.", "show": [{"text": "congruent: a sequence of rigid motions moves one onto the other"}, {"text": "matching sides are equal"}, {"text": "matching angles are equal"}]},
+      {
+        "type": "choose",
+        "say": "Two triangles both have sides of 5 cm, 7 cm and 9 cm, but one is flipped over compared with the other. Are they congruent?",
+        "options": [{"text": "Yes. A sequence that includes a reflection can move one onto the other."}, {"text": "No. A flipped triangle can never be congruent."}, {"text": "Only if they point the same way."}],
+        "answer": 0,
+        "hints": [
+          "Which rigid motion flips a figure over?",
+          "Congruent means some sequence of slides, flips and turns works. Is a flip allowed in the sequence?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is each pair of figures congruent or not congruent?",
+        "bins": [{"text": "Congruent"}, {"text": "Not congruent"}],
+        "items": [
+          {"text": "two squares with 5 cm sides", "bin": 0},
+          {"text": "a triangle and its mirror image", "bin": 0},
+          {"text": "a figure and its image after a rotation and then a translation", "bin": 0},
+          {"text": "a 2 by 6 rectangle and a 3 by 4 rectangle", "bin": 1},
+          {"text": "a triangle and its scaled copy with a scale factor of 2", "bin": 1},
+          {"text": "a circle with a 3 cm radius and a circle with a 4 cm radius", "bin": 1}
+        ],
+        "hints": [
+          "Could a slide, a flip or a turn change any length?",
+          "If two figures have any matching lengths that differ, no rigid motion can make them fit. Check the lengths in each pair."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Triangle ABC is congruent to triangle XYZ, with A matching X, B matching Y and C matching Z. Side AB is 6 cm and angle C is 40°. Which must be true?",
+        "options": [{"text": "XZ is 6 cm and angle Y is 40°."}, {"text": "XY is 6 cm and angle Z is 40°."}, {"text": "YZ is 6 cm and angle X is 40°."}],
+        "answer": 1,
+        "hints": [
+          "Which corner of XYZ matches A? Which matches B?",
+          "Side AB joins A and B, so its match joins their partners. Which corner of XYZ matches C?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Rotating triangle D(1, 1), E(4, 1), F(1, 3) 90° counterclockwise around the origin gives (−1, 1), (−1, 4) and (−3, 1). Which translation then moves it onto G(−3, 4), H(−3, 7), K(−5, 4)?",
+        "options": [{"text": "3 units left and 2 units up"}, {"text": "2 units right and 3 units down"}, {"text": "2 units left and 3 units up"}],
+        "answer": 2,
+        "hints": [
+          "The image of D is (−1, 1), and it has to land on G(−3, 4). How far left or right is that?",
+          "Compare the x-coordinates first, then the y-coordinates."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps for finding a sequence of moves in order.",
+        "items": [
+          {"text": "Match each corner to its corresponding corner."},
+          {"text": "Check whether one figure is flipped. If it is, plan a reflection."},
+          {"text": "Translate one corner onto its partner."},
+          {"text": "Rotate around that corner until a side lines up."},
+          {"text": "Check that every corner lands on its partner."}
+        ],
+        "hints": [
+          "You can't move a corner onto its partner until you know which corner is its partner. What comes first?",
+          "The last step makes sure the whole sequence worked. What do you check?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A 3 by 8 rectangle and a 4 by 6 rectangle both have an area of 24. Are they congruent?",
+        "options": [{"text": "Yes. They have the same area."}, {"text": "Yes. Both have four right angles."}, {"text": "No. Rigid motions keep side lengths, and the sides don't match."}],
+        "answer": 2,
+        "hints": [
+          "Could any slide, flip or turn change the 8 side into a 6 side?",
+          "Congruent figures need every matching side to be equal. Do these sides match?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You matched corresponding parts, described sequences of moves, and decided which figures are congruent.",
+        "offscreen": "Find two things at home that look congruent, such as two cupboard doors, two windows or two tiles. Measure their sides to check. Describe the moves that would carry one onto the other."
+      }
+    ]
+  }
+}

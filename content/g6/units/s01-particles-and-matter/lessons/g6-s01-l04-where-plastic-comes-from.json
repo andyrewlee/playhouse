@@ -1,0 +1,298 @@
+{
+  "id": "g6-s01-l04",
+  "order": 4,
+  "title": "Where plastic comes from",
+  "strand": "science",
+  "domain": "Science",
+  "standards": [
+    "MS-PS1-3"
+  ],
+  "objective": "Your child makes a plastic from milk, models a polymer chain, and gathers information from more than one source to trace a synthetic material back to a natural resource. They describe how it has changed people's lives, for better and for worse.",
+  "objectiveChild": "I can trace a synthetic material back to a natural resource and explain how it has helped and harmed.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "1 cup of milk",
+    "4 teaspoons of white vinegar",
+    "A mug, a spoon and a strainer",
+    "Paper towels and waxed paper",
+    "Cookie cutters",
+    "About 10 household objects of different materials",
+    "A piece of clothing with a polyester or nylon label",
+    "20 paper clips",
+    "A way to look something up"
+  ],
+  "vocabulary": [
+    {
+      "word": "natural resource",
+      "meaning": "Something from nature that people use, such as wood, cotton, oil or sand."
+    },
+    {
+      "word": "synthetic",
+      "meaning": "Made by people using chemistry, so that a new material exists."
+    },
+    {
+      "word": "polymer",
+      "meaning": "A very long molecule made of small parts joined in a chain."
+    },
+    {
+      "word": "raw material",
+      "meaning": "What you start with before you make something."
+    },
+    {
+      "word": "source",
+      "meaning": "Where a piece of information comes from."
+    }
+  ],
+  "prerequisites": [
+    "g6-s01-l03"
+  ],
+  "checks": [
+    {
+      "id": "g6-s01-l04-c1",
+      "prompt": "Hold up a milk jug or a plastic bag. Say: 'Tell me the story of this, starting underground. Then tell me one way it has made life better and one way it has made things worse.'",
+      "lookFor": "Natural gas or oil, small molecules, linked into long chains, shaped into the object. One real benefit and one real harm.",
+      "ifNotYet": "Make a paper clip chain while you tell the story together. Then trace one new object a day back to where it began, and end with the two sides.",
+      "standards": [
+        "MS-PS1-3"
+      ],
+      "milestone": "Traces a synthetic material to a natural resource and weighs its effects."
+    },
+    {
+      "id": "g6-s01-l04-c2",
+      "prompt": "Say: 'A website that sells bamboo toothbrushes says plastic ones never break down. Should we believe it? What would you do next?'",
+      "lookFor": "It might be true, but the site has something to sell. Your child would look for a second source without a product to sell, such as a government agency or a university.",
+      "ifNotYet": "Look up one claim from a package together. Ask 'Who says so? How do they know? Who else says it?' Do one a week.",
+      "standards": [
+        "MS-PS1-3"
+      ],
+      "milestone": "Traces a synthetic material to a natural resource and weighs its effects."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g6-s01-l04.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Where plastic comes from",
+        "instructions_parent": "The dried milk shapes may be on the table, but not the reading. For 6 and 8 there are many right answers, so look for a reason and, in 8, for a source with nothing to sell.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "What does *synthetic* mean?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Put these in order, from first to last: polyethylene, ethane from natural gas, milk jug, ethylene.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Name the natural resource that each of these starts from: a cotton sock, a glass jar, a polyethylene bag.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "What is a polymer? Draw one and label the small repeating part.",
+            "answer": "space",
+            "space": 1.3
+          },
+          {
+            "type": "problem",
+            "text": "A sign in a shop says, \"All natural, so it's safe.\" Why isn't that good reasoning? Give an example.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Celluloid took the place of ivory in things like combs. Name one good effect and one bad effect that it had on people or animals.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Hana melts a crayon and pours it into a new shape. Sam mixes hot milk with vinegar and gets lumps that dry hard. Who made a new material? How do you know?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "A town wants to ban plastic bags and use paper ones. Write two questions you'd want answered before you voted, and say what kind of source you would trust for each.",
+            "answer": "lines",
+            "lines": 4
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Every synthetic material started as something from nature.",
+        "show": [
+          {
+            "text": "natural resource"
+          },
+          {
+            "text": "chemistry"
+          },
+          {
+            "text": "new material"
+          }
+        ]
+      },
+      {
+        "type": "order",
+        "say": "How does a milk jug get made? Put the steps in order.",
+        "items": [
+          {
+            "text": "natural gas is pumped from the ground"
+          },
+          {
+            "text": "small molecules are made from it"
+          },
+          {
+            "text": "the molecules are linked into long chains"
+          },
+          {
+            "text": "the plastic is shaped into a jug"
+          }
+        ],
+        "hints": [
+          "Where does it all begin?",
+          "You need the small parts before you can make a chain."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is it a natural material in a new shape, or a new material made by chemistry?",
+        "bins": [
+          {
+            "text": "Natural, new shape"
+          },
+          {
+            "text": "Made by chemistry"
+          }
+        ],
+        "items": [
+          {
+            "text": "a wooden spoon",
+            "bin": 0
+          },
+          {
+            "text": "a nylon rope",
+            "bin": 1
+          },
+          {
+            "text": "a cotton sock",
+            "bin": 0
+          },
+          {
+            "text": "a polyethylene bag",
+            "bin": 1
+          },
+          {
+            "text": "a wool hat",
+            "bin": 0
+          }
+        ],
+        "hints": [
+          "Is it still the stuff it was when it grew?",
+          "Wood, cotton and wool are only cut, spun or knitted."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is a polymer?",
+        "options": [
+          {
+            "text": "A very long molecule made of small parts in a chain"
+          },
+          {
+            "text": "Any shiny material"
+          },
+          {
+            "text": "A kind of atom"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Think about the paper clips.",
+          "Many small parts hooked together act in a new way."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is good reasoning?",
+        "options": [
+          {
+            "text": "It's natural, so it must be safe"
+          },
+          {
+            "text": "It's synthetic, so it must be bad"
+          },
+          {
+            "text": "I need evidence about this material"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Is every plant safe to eat?",
+          "Poison ivy is natural, and a bike helmet is synthetic."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You mix hot milk and vinegar and get lumps that dry hard. Why do we say a new material was made?",
+        "options": [
+          {
+            "text": "It has a new shape"
+          },
+          {
+            "text": "It has different properties from what you started with"
+          },
+          {
+            "text": "It is a solid"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Melted wax can get a new shape too. Is it still wax?",
+          "Milk pours and won't set hard. The lumps do."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which source would you trust most about how much plastic is recycled?",
+        "options": [
+          {
+            "text": "An ad for a plastic company"
+          },
+          {
+            "text": "A government agency that counts waste"
+          },
+          {
+            "text": "A comment under a video"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Which one has nothing to sell?",
+          "Which one measured it and shows its numbers?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You can follow a material all the way back!",
+        "offscreen": "Pick one thing in your room. Trace it back until you reach a plant, an animal, a rock or a well."
+      }
+    ]
+  }
+}

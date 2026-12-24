@@ -1,0 +1,136 @@
+{
+  "id": "k2-u08-l04",
+  "order": 4,
+  "title": "Make My Own Book",
+  "strand": "literacy",
+  "domain": "writing",
+  "standards": ["W.K.3", "W.K.2", "RF.K.1.a", "L.K.2.c", "L.K.1.a"],
+  "skills": [
+    "wr-narrative",
+    "wr-dictate",
+    "wr-invented-spelling",
+    "print-book-handling",
+    "ph-emergent-reading"
+  ],
+  "foundations": ["ELOF P-LIT 6", "ELOF P-LIT 2", "CA PLF Writing 1.2", "CA PLF Writing 1.3"],
+  "objective": "I can make my own book. I draw the pictures, tell the words, and write my name as the author.",
+  "objectiveChild": "I can make my own book. I draw the pictures, tell the words, and write my name as the author.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "2 sheets of plain paper folded in half and stapled into a little book (or the printable page cut apart)",
+    "crayons or markers",
+    "a pencil",
+    "a stapler or yarn",
+    "your child's name card",
+    "a favorite picture book",
+    "optional baby photo of your child"
+  ],
+  "manipulatives": ["name-card", "alphabet-chart", "story-cards"],
+  "vocabulary": [
+    "author",
+    "illustrator",
+    "cover / title / page",
+    "first, then, next",
+    "word / space",
+    "first sound"
+  ],
+  "review": ["k2-u06-l04", "k2-u04-l04", "k2-u05-l04", "k2-u03-l04", "k2-u01-l04"],
+  "checks": [
+    {
+      "id": "k2-u08-l04-check",
+      "prompt": "Look at the finished book and watch the Author's Chair.",
+      "lookFor": "4 pages that go in order, a dictated sentence for each, the name on the cover written correctly or nearly, at least 2 first-sound letters that match, and reads it front to back while turning pages one at a time.",
+      "ifNotYet": "Almost: 2 to 3 pages, or the name is partly correct, or first-sound letters need help.\nNot yet: draws but does not tell words for the pages, or does not yet write any letters of their name. Keep up name writing (k2-u05-l04) and \"draw and tell\" (k2-u03-l04) and try another small book in a few weeks.",
+      "standards": ["W.K.3", "W.K.2", "RF.K.1.a", "L.K.2.c", "L.K.1.a"],
+      "ifEasy": "Write a word, not just a letter. On one page your child writes a whole short label by sounds, with you saying the sounds slowly (for example \"cat\" as c-a-t). Accept any spelling: \"kt\" for cat is a great try.",
+      "milestone": "Makes a 4-page book in order (then, now, next): draws a picture for each page, tells you a sentence for each page to write down, writes their name on the cover as author and illustrator, and writes at least 2 first-sound letters; then reads it aloud page by page, front to back, on 2 different days."
+    }
+  ],
+  "printablePdfs": ["printables/u08/k2-u08-l04.pdf"],
+  "printableSpec": {
+    "page_title": "Look How I Grow",
+    "instructions_for_parent": "This page is the book! Cut the boxes apart and staple them, or use them as the plan for a folded paper book. Your child draws each page and tells you the words; you write their words along the bottom of the box (or on a strip of paper glued under it); your child adds a first-sound letter next to a drawing.",
+    "sections": [
+      {
+        "type": "trace_name",
+        "prompt": "The cover: Look How I Grow, by me! Write your name. You are the author and the illustrator.",
+        "count": 1
+      },
+      {"type": "draw_box", "prompt": "Page 1. When I was a baby, I ...", "lines": 0},
+      {"type": "draw_box", "prompt": "Page 2. Now I can ...", "lines": 0},
+      {"type": "draw_box", "prompt": "Page 3. Now I can ...", "lines": 0},
+      {"type": "draw_box", "prompt": "Page 4. Next I want to learn ... I feel ...", "lines": 0}
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "story",
+        "say": "",
+        "pages": [
+          {
+            "say": "This book is called Look How I Grow. It was written and drawn by a girl named Pip. Pip is the author and the illustrator.",
+            "picture": "book"
+          },
+          {"say": "Page 1. When I was a baby, I drank milk.", "picture": "baby"},
+          {"say": "Page 2. Now I can ride a bike.", "picture": "bike"},
+          {"say": "Page 3. Now I can paint.", "picture": "paint"},
+          {
+            "say": "Page 4. Next I want to learn to swim like a fish. I feel happy!",
+            "picture": "fish"
+          }
+        ]
+      },
+      {
+        "type": "listen",
+        "say": "Say the title with me: Look How I Grow!",
+        "word": "Look How I Grow"
+      },
+      {
+        "type": "choose",
+        "say": "Which page came first in Pip's book?",
+        "options": [{"picture": "baby"}, {"picture": "fish"}],
+        "answer": 0
+      },
+      {
+        "type": "order",
+        "say": "Put Pip's pages in order: baby, now, next.",
+        "items": [
+          {"picture": "baby", "text": "When I was a baby"},
+          {"picture": "bike", "text": "Now I can ride a bike"},
+          {"picture": "fish", "text": "Next I want to swim"}
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Pip drew a bike. Bike starts with b. Tap b.",
+        "phoneme": "b",
+        "options": [{"letter": "b"}, {"letter": "m"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Pip drew paint. Paint starts with p. Tap p.",
+        "phoneme": "p",
+        "options": [{"letter": "s"}, {"letter": "p"}, {"letter": "t"}],
+        "answer": 1
+      },
+      {"type": "say-aloud", "say": "Next, Pip wants to swim like a fish!"},
+      {
+        "type": "choose",
+        "say": "Fish starts with fff. Tap the letter that says fff.",
+        "phoneme": "f",
+        "options": [{"letter": "f"}, {"letter": "h"}, {"letter": "a"}],
+        "answer": 0
+      },
+      {
+        "type": "show",
+        "say": "Now it's your turn to make a book about you! You draw, you tell the words, and you write your name on the cover.",
+        "show": {"picture": "crayon"}
+      },
+      {"type": "done", "say": "Hooray for authors and illustrators! You are both!"}
+    ]
+  }
+}

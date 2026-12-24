@@ -1,0 +1,130 @@
+{
+  "id": "g7-h04-l04",
+  "order": 4,
+  "title": "A connected planet",
+  "strand": "history",
+  "domain": "Geography",
+  "standards": ["D2.Geo.9.6-8", "D2.Geo.10.6-8", "D2.Geo.2.6-8", "D2.Eco.15.6-8"],
+  "objective": "Your child maps where everyday things come from and explains why, reads satellite images of the Aral Sea to trace a human-made change and the conflict and cooperation that followed, and weighs who gains and who pays under a tariff.",
+  "objectiveChild": "I can use satellite images and maps to explain how a place changed, say why regions differ, and name benefits and costs of a tariff.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "8 to 10 things with labels",
+    "A world map and sticky dots",
+    "A phone or computer for NASA's satellite images, or two atlases",
+    "40 coins or beans",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "globalization", "meaning": "The growing web of trade, travel and ideas that ties countries together." },
+    { "word": "region", "meaning": "An area of the world whose places share some features." },
+    { "word": "satellite image", "meaning": "A picture of Earth made from space." },
+    { "word": "irrigation", "meaning": "Bringing water to fields by canals or pipes." },
+    { "word": "trade policy", "meaning": "A government's rules about buying from and selling to other countries, such as tariffs." }
+  ],
+  "prerequisites": ["g7-h03-l04", "g7-h04-l03"],
+  "checks": [
+    {
+      "id": "g7-h04-l04-c1",
+      "prompt": "Show two satellite images of the Aral Sea. Say: 'What changed between these, and what did people do to cause it? How did it make neighbors argue, and how did it make them cooperate?'",
+      "lookFor": "Describes the change and where it is; links the drying to rivers used for crops, and the northern recovery to the dam. Says that countries disagreed over water, but signed an agreement or worked together on repairs.",
+      "ifNotYet": "Trace both shorelines in different colors. Tell the story of one river from the mountains to the sea, and stop at each border.",
+      "standards": ["D2.Geo.2.6-8", "D2.Geo.9.6-8"],
+      "milestone": "Uses images to explain environmental change and its effect on conflict and cooperation."
+    },
+    {
+      "id": "g7-h04-l04-c2",
+      "prompt": "Say: 'Chocolate starts with cocoa from West Africa. Many clothes are sewn in Bangladesh. What about the land, and what about the people, helps to explain each one?'",
+      "lookFor": "At least one environmental reason, such as heat and steady rain for cocoa, and one about people, such as many skilled workers, wages or an old textile tradition.",
+      "ifNotYet": "Pick one label at home and fill in two boxes, 'the land' and 'the people', with one fact each.",
+      "standards": ["D2.Geo.10.6-8"],
+      "milestone": "Analyzes how environmental and cultural characteristics differ among regions."
+    },
+    {
+      "id": "g7-h04-l04-c3",
+      "prompt": "Say: 'A country puts a tariff on imported bicycles. Give me the best reason for it and the best reason against it. Who would say each one?'",
+      "lookFor": "A benefit, such as jobs or factories at home, and a cost, such as higher prices for riders or other countries answering with tariffs, each tied to a group of people.",
+      "ifNotYet": "Make two columns, 'gained' and 'paid', and fill them in for the washing machines.",
+      "standards": ["D2.Eco.15.6-8"],
+      "milestone": "Explains benefits and costs of a trade policy."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-h04-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "A connected planet",
+        "instructions_parent": "Have the 2000 and 2018 images of the Aral Sea ready for number 3. In 7, there's no single right opinion. Look for a gain, a loss and a good question.",
+        "items": [
+          { "type": "problem", "text": "What does *globalization* mean? Give one example from your home.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Choose two regions of the world. For each, name one environmental characteristic and one cultural characteristic that help to explain what is made or grown there.", "answer": "lines", "lines": 4 },
+          { "type": "problem", "text": "Look at the images of the Aral Sea from 2000 and 2018. Describe two changes and say what caused each.", "answer": "lines", "lines": 4 },
+          { "type": "problem", "text": "Name one thing that a satellite image can show well and one thing that it can't.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a chain that starts with \"Two rivers are led to cotton fields\" and ends with something that happened in a fishing town. Use at least three arrows.", "answer": "space", "space": 1.8 },
+          { "type": "problem", "text": "How did the Aral Sea lead to both conflict and cooperation?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A tariff on imported washing machines created about 1,800 jobs and cost buyers about 1.5 billion dollars in a year. Name one group that gained and one that lost. What else would you want to know?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Two countries share a lake. One wants to fish, and the other wants to pump water for farms. Suggest an agreement, and say how a satellite could help to keep it.", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "In 1960 this was the fourth-largest lake in the world. What could make a lake disappear?", "show": [{ "text": "1960: one great lake" }, { "text": "2000: split in parts" }, { "text": "2014: the east is dry" }] },
+      {
+        "type": "order",
+        "say": "Put the chain in order.",
+        "items": [{ "text": "Rivers are led to cotton fields" }, { "text": "Less water reaches the sea" }, { "text": "The sea gets smaller and saltier" }, { "text": "The fish die" }, { "text": "The cannery closes" }],
+        "hints": ["What did people do first?", "Why did the fish die? What had to happen to the water before that?"]
+      },
+      {
+        "type": "sort",
+        "say": "Can a satellite image show it?",
+        "bins": [{ "text": "Yes" }, { "text": "No" }],
+        "items": [
+          { "text": "where the shoreline is", "bin": 0 },
+          { "text": "how much a lake shrank in ten years", "bin": 0 },
+          { "text": "why planners wanted cotton", "bin": 1 },
+          { "text": "how a fishing family felt", "bin": 1 }
+        ],
+        "hints": ["Could you see it from space?", "Shapes and sizes, yes. Reasons and feelings need another kind of source."]
+      },
+      {
+        "type": "choose",
+        "say": "Which reason for growing cocoa in West Africa is about the environment?",
+        "options": [{ "text": "Families there have grown it for generations" }, { "text": "It is hot, with plenty of rain" }, { "text": "Ships stop at its ports" }],
+        "answer": 1,
+        "hints": ["Which one is about climate or land?", "Skills and ports are made by people. What isn't?"]
+      },
+      {
+        "type": "choose",
+        "say": "Why did countries around the Aral Sea sign an agreement, even while they argued?",
+        "options": [{ "text": "They share the rivers, so none can fix it alone" }, { "text": "They all wanted the same thing" }, { "text": "The sea was full again" }],
+        "answer": 0,
+        "hints": ["Where does the water start, and where does it end?", "Can one country save a river that flows through several?"]
+      },
+      {
+        "type": "sort",
+        "say": "A new tariff on imported washing machines. Benefit or cost?",
+        "bins": [{ "text": "Benefit" }, { "text": "Cost" }],
+        "items": [
+          { "text": "new jobs in a home factory", "bin": 0 },
+          { "text": "buyers pay more", "bin": 1 },
+          { "text": "home makers sell more", "bin": 0 },
+          { "text": "other countries may tax our goods too", "bin": 1 }
+        ],
+        "hints": ["For each one, ask whether somebody at home is better off or worse off.", "Who would smile? Who would sigh?"]
+      },
+      {
+        "type": "choose",
+        "say": "What made the ozone agreement of 1987 a success?",
+        "options": [{ "text": "One country did all the work" }, { "text": "The hole was never real" }, { "text": "Every country joined, and the harmful gases were phased out" }],
+        "answer": 2,
+        "hints": ["The air belongs to everyone. How many needed to help?", "What did companies have to stop making?"]
+      },
+      { "type": "done", "say": "You can read a place from space, and then ask what the picture can't show.", "offscreen": "Pick one dot on your label map. Find out one thing that happened there this month." }
+    ]
+  }
+}

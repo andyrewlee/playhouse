@@ -1,0 +1,78 @@
+{
+  "id": "g1-s02",
+  "number": 61,
+  "title": "Sending messages",
+  "theme": "How can we talk across a distance? Make a code, build a telephone from cups and string, flash a message like a lighthouse, and then make one of your tools better.",
+  "lessons": ["g1-s02-l01", "g1-s02-l02", "g1-s02-l03", "g1-s02-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g1-s02-check-01",
+      "prompt": "Say: 'I'm going behind that door. Send me a message with no words. What do we have to do first?'",
+      "lookFor": "Agrees on a code first, then sends it with sound, because light won't get through the door.",
+      "ifNotYet": "Revisit g1-s02-l01. Use one family signal every day for a week, and ask 'How do we both know what it means?'",
+      "standards": ["1-PS4-4"],
+      "lessons": ["g1-s02-l01"]
+    },
+    {
+      "id": "g1-s02-check-02",
+      "prompt": "Hum into one cup of the string telephone while your child feels the string and listens. Say: 'What is going along the string? How does it turn into a sound for you?'",
+      "lookFor": "Shaking goes along the string. It makes the other cup shake, and that makes the sound.",
+      "ifNotYet": "Revisit g1-s02-l02. Touch the first cup, the string and the second cup in turn while someone hums, and name what each one is doing.",
+      "standards": ["1-PS4-1"],
+      "lessons": ["g1-s02-l02"]
+    },
+    {
+      "id": "g1-s02-check-03",
+      "prompt": "Say: 'Look at this funnel or cup. Draw it, and show me how its shape helps it do its job.'",
+      "lookFor": "A simple drawing with the important part marked, such as the wide top that catches or the sides that hold.",
+      "ifNotYet": "Revisit g1-s02-l04. Pick one kitchen tool a day and ask 'What if it was flat?' before drawing it.",
+      "standards": ["K-2-ETS1-2"],
+      "lessons": ["g1-s02-l04"]
+    },
+    {
+      "id": "g1-s02-check-04",
+      "prompt": "Dim the room and hand over a flashlight. Say: 'Make a code with two messages. Write it down for me, then send me one.'",
+      "lookFor": "Two flash patterns that are easy to tell apart, sent slowly enough to read.",
+      "ifNotYet": "Revisit g1-s02-l03. Play Safe Harbor with only the signals 1 and 2, and add the third later.",
+      "standards": ["1-PS4-4"],
+      "lessons": ["g1-s02-l03"]
+    },
+    {
+      "id": "g1-s02-check-05",
+      "prompt": "Pluck a tight string or a rubber band with a scrap of paper folded over it. Say: 'Why did the paper hop? What does that tell you about the sound?'",
+      "lookFor": "The string is shaking, and that shaking makes the sound too.",
+      "ifNotYet": "Revisit g1-s02-l02. Hold the tight string while someone hums and pinch it to stop the shaking.",
+      "standards": ["1-PS4-1"],
+      "lessons": ["g1-s02-l02"]
+    },
+    {
+      "id": "g1-s02-check-06",
+      "prompt": "Give your child paper and tape. Say: 'My voice is too quiet to get across the room. Make something that helps, and tell me why you chose that shape.'",
+      "lookFor": "A cone or a tube, with a reason: the sides keep the sound from spreading out and send it one way.",
+      "ifNotYet": "Revisit g1-s02-l04. Compare no cone, cupped hands and a cone from the same spot, and ask what the sides do.",
+      "standards": ["K-2-ETS1-2", "1-PS4-4"],
+      "lessons": ["g1-s02-l04"]
+    },
+    {
+      "id": "g1-s02-check-m1",
+      "prompt": "Say: 'You are camping, and your friend is in the next tent. It is dark. Plan two ways to say good night with no words: one with light, and one with a string.'",
+      "lookFor": "A flash code and a tug or tap code on a tight string, with the meanings agreed on first.",
+      "ifNotYet": "Revisit g1-s02-l02 and g1-s02-l03. Set up two blanket tents and try both ways for real.",
+      "standards": ["1-PS4-4", "1-PS4-1"],
+      "lessons": ["g1-s02-l02", "g1-s02-l03"]
+    },
+    {
+      "id": "g1-s02-check-m2",
+      "prompt": "Give your child a string telephone with a loose string, one cup squashed. Say: 'This doesn't work. Find out why, fix one thing at a time, and tell me when it's better.'",
+      "lookFor": "Tests it, pulls the string tight, tests again, then fixes the cup so its bottom can shake, and tests again.",
+      "ifNotYet": "Revisit g1-s02-l02 and g1-s02-l04. Break one thing on purpose each day and let your child be the repair person.",
+      "standards": ["1-PS4-1", "K-2-ETS1-2"],
+      "lessons": ["g1-s02-l02", "g1-s02-l04"]
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "id": "k3-r06",
+  "number": 26,
+  "title": "Narrative Writing",
+  "theme": "Reading, Writing, Speaking and Language",
+  "weeks": [20, 21, 22, 23, 24],
+  "lessons": ["k3-r06-l01", "k3-r06-l02", "k3-r06-l03", "k3-r06-l04", "k3-r06-l05"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "k3-r06-check-01",
+      "prompt": "'Tell me the story of when we ___. What happened first, next and last? How did you feel?'",
+      "lookFor": "Three events in order plus a feeling.",
+      "ifNotYet": "Revisit k3-r06-l01, k3-r06-l02, k3-r06-l05. Play: First, next, last (k3-pr-writing-frames): draw three boxes about something that happened today, then add 'I felt ___'. Bedtime retell of your child's day using first, then, at the end. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["W.K.3"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r06-l01", "k3-r06-l02", "k3-r06-l05"]
+    },
+    {
+      "id": "k3-r06-check-02",
+      "prompt": "'Now draw and write your story in the three boxes.' (Your child writes a word or sentence per box; they can dictate some.)",
+      "lookFor": "Three boxes in order, with words or dictation, and a feeling somewhere.",
+      "ifNotYet": "Revisit k3-r06-l01, k3-r06-l02, k3-r06-l05. Play: First, next, last (k3-pr-writing-frames): draw three boxes about something that happened today, then add 'I felt ___'. Bedtime retell of your child's day using first, then, at the end. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["W.K.3"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r06-l01", "k3-r06-l02", "k3-r06-l05"]
+    },
+    {
+      "id": "k3-r06-check-19",
+      "prompt": "While your child writes, notice: when they're stuck on a word, do they ask for help or try sounds?",
+      "lookFor": "Asks 'How do you spell...?' or 'Can you help me?' (or taps sounds).",
+      "ifNotYet": "Revisit k3-r06-l05, k3-r01-l05. Play: Give a fuzzy direction on purpose ('Bring me the thing'); praise your child for asking 'Which thing?' Practice phrases: 'Can you help me?', 'What does ___ mean?', 'Can you say it again?' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["SL.K.3"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r06-l05"]
+    },
+    {
+      "id": "k3-r06-check-03",
+      "prompt": "'Describe the place where your story happened.'",
+      "lookFor": "Two or more details about the place.",
+      "ifNotYet": "Revisit k3-r06-l01, k3-r05-l01, k3-r05-l05. Play: Describe-it game: your child describes a toy in a bag (color, size, what it does) and you guess. Add a detail: after they tell about something, ask 'Tell me more about ___.' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["SL.K.4"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r06-l01"]
+    },
+    {
+      "id": "k3-r06-check-07",
+      "prompt": "Look at your child's sentences: do they start with capitals?",
+      "lookFor": "Most sentences start with a capital.",
+      "ifNotYet": "Revisit k3-r06-l03, k3-f04-l04, k3-f07-l04, k3-r04-l02. Play: Capital detective: find capital letters at the start of sentences in a book. Your child writes one sentence a day starting with a capital, including 'I'. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.2.a"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r06-l03"]
+    },
+    {
+      "id": "k3-r06-check-11",
+      "prompt": "Look at the letters in your child's story.",
+      "lookFor": "Most letters readable.",
+      "ifNotYet": "Revisit k3-r06-l03, k3-f03-l04, k3-f06-l04, k3-r04-l03. Play: Letter formation practice (k3-pr-handwriting): 3 letters a day, start at the dot, say the strokes. Write in fun materials: shaving cream, chalk, a steamy window. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.1.a"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r06-l03"]
+    },
+    {
+      "id": "k3-r06-check-14",
+      "prompt": "Look at the words in your child's story.",
+      "lookFor": "Most sounds your child hears have a letter.",
+      "ifNotYet": "Revisit k3-r06-l04, k3-f03-l04, k3-f04-l04, k3-f06-l04, k3-f07-l04, k3-r05-l04. Play: Sound boxes (k3-pr-sound-boxes) then writing: say a word, tap each sound, write a letter for each. Label the house: your child writes the letters they hear on sticky notes (d for door, bd for bed). Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.2.c"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r06-l04"]
+    },
+    {
+      "id": "k3-r06-check-16",
+      "prompt": "Look at a word in your child's story that they spelled themselves.",
+      "lookFor": "Main sounds present ('prk' for park).",
+      "ifNotYet": "Revisit k3-r06-l04, k3-f03-l04, k3-f04-l04, k3-f05-l04, k3-f06-l04, k3-f07-l04, k3-r04-l03. Play: Daily spelling by sounds: one or two short words; praise every sound your child writes ('You heard /m/ and /p/!'). Write a shopping list together using sound spelling. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.2.d"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r06-l04"]
+    },
+    {
+      "id": "k3-r06-check-05",
+      "prompt": "Take one of your child's sentences, like 'We went to the park.' 'Let's stretch it. Who? What did you do there?'",
+      "lookFor": "A longer complete sentence ('We went to the big park to swing').",
+      "ifNotYet": "Revisit k3-r06-l02, k3-r04-l04. Play: Sentence stretch: start with 'The dog runs.' and add who, where, when: 'The big dog runs in the park.' Sentence builder strips (k3-pr-sentence-builder): build a sentence and make it longer. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.1.f"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r06-l02"]
+    },
+    {
+      "id": "k3-r06-check-04",
+      "prompt": "'Tell me more about the best part.'",
+      "lookFor": "Adds a new detail.",
+      "ifNotYet": "Revisit k3-r06-l01, k3-r05-l01, k3-r05-l05. Play: Describe-it game: your child describes a toy in a bag (color, size, what it does) and you guess. Add a detail: after they tell about something, ask 'Tell me more about ___.' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["SL.K.4"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r06-l01"]
+    },
+    {
+      "id": "k3-r06-check-17",
+      "prompt": "Ask a question about your child's story: 'What did you see there?' 'Could you add that?'",
+      "lookFor": "Adds a word, sentence or picture detail.",
+      "ifNotYet": "Revisit k3-r06-l05, k3-r04-l04. Play: Ask one friendly question about your child's drawing or writing ('What was the weather?') and help them add that detail. Add-one-thing game: they choose one word or picture detail to add. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["W.K.5"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r06-l05"]
+    },
+    {
+      "id": "k3-r06-check-09",
+      "prompt": "'What do we put at the end of a telling sentence? What's it called?'",
+      "lookFor": "A period.",
+      "ifNotYet": "Revisit k3-r06-l03, k3-f05-l04. Play: Punctuation hunt: find periods, question marks and exclamation marks in a book and read each sentence with the right voice. Sentence builder strips (k3-pr-sentence-builder): choose the end mark. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.2.b"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r06-l03"]
+    },
+    {
+      "id": "k3-r06-check-13",
+      "prompt": "'Write the first and last letters you hear in jet. Now the middle letter in fox.'",
+      "lookFor": "j and t; o.",
+      "ifNotYet": "Revisit k3-r06-l04, k3-f03-l04, k3-f04-l04, k3-f06-l04, k3-f07-l04, k3-r05-l04. Play: Sound boxes (k3-pr-sound-boxes) then writing: say a word, tap each sound, write a letter for each. Label the house: your child writes the letters they hear on sticky notes (d for door, bd for bed). Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.2.c"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r06-l04"]
+    },
+    {
+      "id": "k3-r06-check-08",
+      "prompt": "Write 'my mom and i ran.' 'I made two capital mistakes. Can you fix them?'",
+      "lookFor": "My (capital M) and I.",
+      "ifNotYet": "Revisit k3-r06-l03, k3-f04-l04, k3-f07-l04, k3-r04-l02. Play: Capital detective: find capital letters at the start of sentences in a book. Your child writes one sentence a day starting with a capital, including 'I'. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.2.a"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r06-l03"]
+    },
+    {
+      "id": "k3-r06-check-15",
+      "prompt": "'Spell the word bed.' Then 'sun.'",
+      "lookFor": "bed, sun.",
+      "ifNotYet": "Revisit k3-r06-l04, k3-f03-l04, k3-f04-l04, k3-f05-l04, k3-f06-l04, k3-f07-l04, k3-r04-l03. Play: Daily spelling by sounds: one or two short words; praise every sound your child writes ('You heard /m/ and /p/!'). Write a shopping list together using sound spelling. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.2.d"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r06-l04"]
+    },
+    {
+      "id": "k3-r06-check-06",
+      "prompt": "'Finish this sentence: The dog...'",
+      "lookFor": "'The dog ran to the door.'",
+      "ifNotYet": "Revisit k3-r06-l02, k3-r04-l04. Play: Sentence stretch: start with 'The dog runs.' and add who, where, when: 'The big dog runs in the park.' Sentence builder strips (k3-pr-sentence-builder): build a sentence and make it longer. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.1.f"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r06-l02"]
+    },
+    {
+      "id": "k3-r06-check-10",
+      "prompt": "Open a picture book. 'Find a period, a question mark and an exclamation mark, and tell me their names.'",
+      "lookFor": "Finds and names all three.",
+      "ifNotYet": "Revisit k3-r06-l03, k3-f05-l04. Play: Punctuation hunt: find periods, question marks and exclamation marks in a book and read each sentence with the right voice. Sentence builder strips (k3-pr-sentence-builder): choose the end mark. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.2.b"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r06-l03"]
+    },
+    {
+      "id": "k3-r06-check-12",
+      "prompt": "'Write these letters: q, j, z, W, K.'",
+      "lookFor": "q, j, z, W, K, readable.",
+      "ifNotYet": "Revisit k3-r06-l03, k3-f03-l04, k3-f06-l04, k3-r04-l03. Play: Letter formation practice (k3-pr-handwriting): 3 letters a day, start at the dot, say the strokes. Write in fun materials: shaving cream, chalk, a steamy window. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.1.a"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r06-l03"]
+    },
+    {
+      "id": "k3-r06-check-18",
+      "prompt": "'Writers tell how they felt. Could you add a feeling word?'",
+      "lookFor": "Adds a feeling ('hapy', 'fun').",
+      "ifNotYet": "Revisit k3-r06-l05, k3-r04-l04. Play: Ask one friendly question about your child's drawing or writing ('What was the weather?') and help them add that detail. Add-one-thing game: they choose one word or picture detail to add. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["W.K.5"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r06-l05"]
+    },
+    {
+      "id": "k3-r06-check-20",
+      "prompt": "Tell your child a short story about your day. 'Ask me a question about my story.'",
+      "lookFor": "A real question ('Where did you go?').",
+      "ifNotYet": "Revisit k3-r06-l05, k3-r01-l05. Play: Give a fuzzy direction on purpose ('Bring me the thing'); praise your child for asking 'Which thing?' Practice phrases: 'Can you help me?', 'What does ___ mean?', 'Can you say it again?' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["SL.K.3"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r06-l05"]
+    },
+    {
+      "id": "k3-r06-check-m1",
+      "prompt": "'Tell me a tiny story about this morning: what happened first and what happened last. Now write the last part as one sentence. What goes at the end?'",
+      "lookFor": "Two events in order; a sentence that ends with a period. Does your child put the period in without a reminder?",
+      "ifNotYet": "Revisit k3-r06-l01, k3-r06-l02, k3-r06-l03, k3-r06-l05. Play: Two-step stories: your child tells a first and last about their day and writes the last part, ending with a period. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["W.K.3", "L.K.2.b"],
+      "lessons": ["k3-r06-l01", "k3-r06-l02", "k3-r06-l03", "k3-r06-l05"]
+    },
+    {
+      "id": "k3-r06-check-m2",
+      "prompt": "'Describe the best part of your story: what did you see and hear? Now add one of those details to your story.'",
+      "lookFor": "Two or more details; one added to the story. Does your child add the detail in the right place?",
+      "ifNotYet": "Revisit k3-r06-l01, k3-r06-l05. Play: Describe and add: your child tells you more about one picture in their story, then adds one detail to the words. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["SL.K.4", "W.K.5"],
+      "lessons": ["k3-r06-l01", "k3-r06-l05"]
+    }
+  ],
+  "manipulativePdfs": [
+    "printables/pdf/k3-pr-story-map.pdf",
+    "printables/pdf/k3-pr-writing-frames.pdf",
+    "printables/pdf/k3-pr-sentence-builder.pdf",
+    "printables/pdf/k3-pr-writing-paper.pdf",
+    "printables/pdf/k3-pr-handwriting.pdf",
+    "printables/pdf/k3-pr-sound-boxes.pdf",
+    "printables/pdf/k3-pr-letter-tiles.pdf",
+    "printables/pdf/k3-pr-alphabet-chart.pdf",
+    "printables/pdf/k3-pr-question-word-cards.pdf",
+    "printables/pdf/k3-pr-things-i-can-do.pdf"
+  ]
+}

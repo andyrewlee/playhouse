@@ -1,0 +1,247 @@
+{
+  "id": "k3-f02-l02",
+  "order": 2,
+  "title": "Spoken words match printed words",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 4,
+  "standards": ["RF.K.1.b"],
+  "objective": "Your child understands that each spoken word is written as its own group of letters, always in the same order. They point to one printed word for each word spoken in a short, familiar sentence (voice-print matching), notice that longer spoken words usually have more letters, and know their name is always spelled with the same letters in the same order.",
+  "objectiveChild": "I can point to one written word for each word I say.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Sentence builder strips, or paper strips and a marker",
+    "Scissors",
+    "Jack and Jill went up the hill, written in large print on paper",
+    "Your child's name written on a card",
+    "Letter cards for the first letters of three family names",
+    "Sticky notes",
+    "10 buttons or dry beans for points"
+  ],
+  "manipulatives": ["k3-pr-sentence-builder"],
+  "vocabulary": [
+    {"word": "word", "meaning": "A group of letters that says something. Cat is a word."},
+    {
+      "word": "sentence",
+      "meaning": "A group of words that tells a whole idea, like 'I like my dog.'"
+    },
+    {
+      "word": "match",
+      "meaning": "When two things go together. Each word I say matches one word on the page."
+    }
+  ],
+  "checks": [
+    {
+      "id": "k3-f02-l02-c1",
+      "prompt": "Say 'I see the sun.' 'How many words?'",
+      "lookFor": "4",
+      "ifNotYet": "Needs more time: practice pointing during one short book or rhyme each day, using only 3 to 4 word sentences with one-syllable words, and recheck during lesson 3. This skill grows naturally as your child starts reading in F03, so keep pointing during every read-aloud.",
+      "standards": ["RF.K.1.b"],
+      "milestone": "4 of 4, or 3 of 4 with the tapping item correct."
+    },
+    {
+      "id": "k3-f02-l02-c2",
+      "prompt": "Show 'I like my dog.' Read it once, then your child taps each word as you read together.",
+      "lookFor": "One tap per word, ending on 'dog'.",
+      "ifNotYet": "Needs more time: practice pointing during one short book or rhyme each day, using only 3 to 4 word sentences with one-syllable words, and recheck during lesson 3. This skill grows naturally as your child starts reading in F03, so keep pointing during every read-aloud.",
+      "standards": ["RF.K.1.b"],
+      "milestone": "4 of 4, or 3 of 4 with the tapping item correct."
+    },
+    {
+      "id": "k3-f02-l02-c3",
+      "prompt": "Show 'cat' and 'caterpillar'. 'Which one says caterpillar?'",
+      "lookFor": "caterpillar (the longer word)",
+      "ifNotYet": "Needs more time: practice pointing during one short book or rhyme each day, using only 3 to 4 word sentences with one-syllable words, and recheck during lesson 3. This skill grows naturally as your child starts reading in F03, so keep pointing during every read-aloud.",
+      "standards": ["RF.K.1.b"],
+      "milestone": "4 of 4, or 3 of 4 with the tapping item correct."
+    },
+    {
+      "id": "k3-f02-l02-c4",
+      "prompt": "Write your child's name and a mixed-up version. 'Which one is your name?'",
+      "lookFor": "Your child's correctly spelled name",
+      "ifNotYet": "Needs more time: practice pointing during one short book or rhyme each day, using only 3 to 4 word sentences with one-syllable words, and recheck during lesson 3. This skill grows naturally as your child starts reading in F03, so keep pointing during every read-aloud.",
+      "standards": ["RF.K.1.b"],
+      "milestone": "4 of 4, or 3 of 4 with the tapping item correct."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "One Word, One Tap",
+        "instructions_parent": "Read each line of the rhyme to your child twice, then say it together while they tap each word with their finger, then they color a small dot under each word. For the matching, they draw a line between words that look exactly the same (letter by letter). For the sort, they cut out the word cards and sort them by length: short words and long words. Read the words to them as they sort.",
+        "items": [
+          {"type": "free-text", "text": "Jack and Jill\nwent up the hill."},
+          {"type": "free-text", "text": "I like my dog."},
+          {
+            "type": "match-lines",
+            "prompt": "Draw a line between words that look exactly the same.",
+            "left": ["cat", "dog", "pig", "hen"],
+            "right": ["hen", "pig", "cat", "dog"]
+          },
+          {
+            "type": "cut-sort",
+            "prompt": "Cut out the words. Glue the short words on one side and the long words on the other.",
+            "categories": ["Short word", "Long word"],
+            "cards": [
+              {"text": "cat"},
+              {"text": "elephant"},
+              {"text": "sun"},
+              {"text": "butterfly"},
+              {"text": "bee"},
+              {"text": "watermelon"}
+            ]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Write your name. Count your letters. Write your name again with the same letters.",
+            "lines": 2
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-sentence-builder"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Listen to the sound. Tap the picture that starts with that sound. /b/ Which picture starts with /b/?",
+        "options": [{"picture": "fish"}, {"picture": "ball"}, {"picture": "kite"}],
+        "answer": 1,
+        "phoneme": "b",
+        "hints": [
+          "Say each picture name slowly. What sound do you hear first?",
+          "Say the sound again, then say each picture name. Which one starts the same way?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/h/ Which picture starts with /h/?",
+        "options": [{"picture": "web"}, {"picture": "hat"}, {"picture": "nose"}],
+        "answer": 1,
+        "phoneme": "h",
+        "hints": [
+          "Say each picture name slowly. What sound do you hear first?",
+          "Say the sound again, then say each picture name. Which one starts the same way?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to the sentence. How many words did you hear? Listen: 'I see a dog.' How many words?",
+        "options": [{"numeral": 3}, {"numeral": 4}, {"numeral": 5}],
+        "answer": 1,
+        "hints": [
+          "Say the sentence slowly with a finger up for each word. How many fingers?",
+          "Tap the table once for each word. How many taps?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen: 'I can run.' How many words?",
+        "options": [{"numeral": 3}, {"numeral": 2}, {"numeral": 4}],
+        "answer": 0,
+        "hints": [
+          "Say the sentence slowly with a finger up for each word. How many fingers?",
+          "Tap the table once for each word. How many taps?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen: 'The big red bus is here.' How many words?",
+        "options": [{"numeral": 4}, {"numeral": 5}, {"numeral": 6}],
+        "answer": 2,
+        "hints": [
+          "Say the sentence slowly with a finger up for each word. How many fingers?",
+          "Tap the table once for each word. How many taps?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen: 'Hop.' How many words?",
+        "options": [{"numeral": 1}, {"numeral": 2}, {"numeral": 3}],
+        "answer": 0,
+        "hints": [
+          "Say the sentence slowly with a finger up for each word. How many fingers?",
+          "Tap the table once for each word. How many taps?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Match each word to the word that looks just like it.",
+        "bins": [{"text": "cat"}, {"text": "dog"}, {"text": "sun"}],
+        "items": [{"text": "cat", "bin": 0}, {"text": "dog", "bin": 1}, {"text": "sun", "bin": 2}],
+        "hints": [
+          "What is the first letter of the word?",
+          "Which word starts the same way? Do all the other letters match too?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Match each word to the word that looks just like it.",
+        "bins": [{"text": "map"}, {"text": "pam"}, {"text": "amp"}],
+        "items": [{"text": "map", "bin": 0}, {"text": "pam", "bin": 1}, {"text": "amp", "bin": 2}],
+        "hints": [
+          "What is the first letter of the word?",
+          "Which word starts the same way? Do all the other letters match too?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Match each word to the word that looks just like it.",
+        "bins": [{"text": "bed"}, {"text": "deb"}, {"text": "hen"}],
+        "items": [{"text": "bed", "bin": 0}, {"text": "deb", "bin": 1}, {"text": "hen", "bin": 2}],
+        "hints": [
+          "What is the first letter of the word?",
+          "Which word starts the same way? Do all the other letters match too?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Long words have more letters. Listen, then tap the word. Which one says 'caterpillar'?",
+        "options": [{"text": "cat"}, {"text": "caterpillar"}],
+        "answer": 1,
+        "hints": [
+          "Say the word. Is it a long word or a short word?",
+          "Long words usually have more letters. Which one is longer?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one says 'bee'?",
+        "options": [{"text": "bee"}, {"text": "butterfly"}],
+        "answer": 0,
+        "hints": [
+          "Say the word. Is it a long word or a short word?",
+          "Long words usually have more letters. Which one is longer?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Quick check: listen, then tap the word. Which one says 'watermelon'?",
+        "options": [{"text": "watermelon"}, {"text": "fig"}],
+        "answer": 0,
+        "hints": [
+          "Say the word. Is it a long word or a short word?",
+          "Long words usually have more letters. Which one is longer?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one says 'ox'?",
+        "options": [{"text": "alligator"}, {"text": "ox"}],
+        "answer": 1,
+        "hints": [
+          "Say the word. Is it a long word or a short word?",
+          "Long words usually have more letters. Which one is longer?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Word hop: Lay the word sheets on the floor in order. Your child hops onto one sheet for each word as you say the sentence together. Change the sentence by swapping one sheet."
+      }
+    ]
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "id": "g3-m03-l05",
+  "order": 5,
+  "title": "Multiply by multiples of 10",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.NBT.A.3", "MP7"],
+  "objective": "Your child multiplies a one-digit number by a multiple of 10 from 10 to 90, such as 4 × 30 or 9 × 80, using place value: 4 × 30 is 4 groups of 3 tens, which is 12 tens, or 120. They explain the answer in tens instead of just adding a zero, and use a times fact they know to find each product.",
+  "objectiveChild": "I can multiply a number by 10, 20, 30 and on up to 90 by thinking in tens.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Paper place-value pieces: 40 tens strips and 9 hundred squares",
+    "A place-value mat with Hundreds, Tens and Ones columns",
+    "4 sandwich bags or envelopes",
+    "A stuffed animal to be Teddy",
+    "A die",
+    "Index cards",
+    "About 40 dimes or buttons",
+    "Sticky notes",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "multiple of 10", "meaning": "A number you say when you count by tens: 10, 20, 30 and on to 90 and beyond."},
+    {"word": "tens", "meaning": "Groups of ten. 30 is 3 tens, and 12 tens is 120."},
+    {"word": "place value", "meaning": "What a digit is worth because of where it sits. In 120 the 2 is worth 2 tens, which is 20."}
+  ],
+  "prerequisites": ["g3-m03-l03", "g3-m03-l04"],
+  "checks": [
+    {
+      "id": "g3-m03-l05-c1",
+      "prompt": "Write 6 × 40. Say: 'How many tens is this? What is the product?'",
+      "lookFor": "24 tens, which is 240. Your child says 6 × 4 is 24, so 6 × 4 tens is 24 tens.",
+      "ifNotYet": "Build 6 groups of 4 tens strips and count the strips, then trade 10 strips for each hundred square. Do one product this way each day for a week, then ask again.",
+      "standards": ["3.NBT.A.3"],
+      "milestone": "All checks right on one day, each explained in tens."
+    },
+    {
+      "id": "g3-m03-l05-c2",
+      "prompt": "Say: 'What is 9 × 80? Explain it using tens.'",
+      "lookFor": "720. 80 is 8 tens, 9 × 8 is 72, so the product is 72 tens, which is 720.",
+      "ifNotYet": "Play Tens Builder from this unit's activities for a week, saying how many tens before saying the product. Then ask again.",
+      "standards": ["3.NBT.A.3"],
+      "milestone": "All checks right on one day, each explained in tens."
+    },
+    {
+      "id": "g3-m03-l05-c3",
+      "prompt": "Write 5 × 60. Say: 'Find the product. Why does it have two zeros?'",
+      "lookFor": "300. 5 × 6 is 30, so 5 × 6 tens is 30 tens, which is 300. One zero is in 30 and the other comes from the tens.",
+      "ifNotYet": "Practice products whose fact ends in 0 (5 × 40, 5 × 80, 4 × 50) with tens strips for a week. Then ask again.",
+      "standards": ["3.NBT.A.3"],
+      "milestone": "All checks right on one day, each explained in tens."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m03-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Multiply by multiples of 10",
+        "instructions_parent": "Read the story problems aloud if that helps. For 1 to 8, your child fills in the tens step first (3 × 2 tens = 6 tens), then the product. Tens strips on the table are fine for any problem.",
+        "items": [
+          {"type": "equation", "text": "Aisha buys 3 packs of 20 balloons. How many balloons?", "expressions": ["3 × 2 tens = ___ tens", "3 × 20 = ___"]},
+          {"type": "equation", "expressions": ["2 × 4 tens = ___ tens", "2 × 40 = ___"]},
+          {"type": "equation", "text": "The gym has 6 rows of 30 seats. How many seats?", "expressions": ["6 × 3 tens = ___ tens", "6 × 30 = ___"]},
+          {"type": "equation", "expressions": ["8 × 7 tens = ___ tens", "8 × 70 = ___"]},
+          {"type": "equation", "text": "Diego saves 50 cents a day for 4 days. How many cents?", "expressions": ["4 × 5 tens = ___ tens", "4 × 50 = ___"]},
+          {"type": "equation", "text": "An hour has 60 minutes. How many minutes are in 9 hours?", "expressions": ["9 × 6 tens = ___ tens", "9 × 60 = ___"]},
+          {"type": "equation", "expressions": ["7 × 9 tens = ___ tens", "7 × 90 = ___"]},
+          {"type": "equation", "expressions": ["5 × 8 tens = ___ tens", "5 × 80 = ___"]},
+          {"type": "equation", "expression": "3 × ___ = 270"},
+          {"type": "problem", "text": "Teddy says 6 × 50 = 30. Is Teddy right? Fix it and explain in tens.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "4 × 30 is 4 groups of 3 tens. That is 12 tens, and 12 tens is 120.", "show": {"text": "4 × 30 = 4 × 3 tens = 12 tens = 120"}},
+      {
+        "type": "equation",
+        "say": "What is 4 × 20?",
+        "a": 4,
+        "b": 20,
+        "op": "×",
+        "options": [8, 24, 80],
+        "answer": 80,
+        "hints": [
+          "20 is 2 tens. What is 4 × 2 tens?",
+          "4 × 2 is 8, so 4 × 2 tens is 8 tens. What number is 8 tens?"
+        ],
+        "praise": "You thought in tens."
+      },
+      {
+        "type": "equation",
+        "say": "What is 3 × 60?",
+        "a": 3,
+        "b": 60,
+        "op": "×",
+        "options": [18, 90, 180],
+        "answer": 180,
+        "hints": [
+          "60 is 6 tens. How many tens is 3 × 6 tens?",
+          "3 × 6 is 18. What number is 18 tens?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 9 × 80?",
+        "a": 9,
+        "b": 80,
+        "op": "×",
+        "options": [72, 720, 7200],
+        "answer": 720,
+        "hints": [
+          "80 is 8 tens. What is 9 × 8?",
+          "9 × 8 is 72, so the product is 72 tens. What number is 72 tens?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 5 × 60?",
+        "a": 5,
+        "b": 60,
+        "op": "×",
+        "options": [30, 300, 3000],
+        "answer": 300,
+        "hints": [
+          "60 is 6 tens. What is 5 × 6?",
+          "5 × 6 is 30, so the product is 30 tens. What number is 30 tens?"
+        ],
+        "praise": "You kept the zero from 30 and the zero from the tens."
+      },
+      {
+        "type": "choose",
+        "say": "Which means the same as 7 × 40?",
+        "options": [{"text": "7 × 4 tens"}, {"text": "7 + 40"}, {"text": "7 × 4 ones"}],
+        "answer": 0,
+        "hints": [
+          "How many tens are in 40?",
+          "40 is 4 tens. So 7 × 40 is 7 groups of how many tens?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "6 × ? = 240. What number is hiding?",
+        "a": 6,
+        "b": 40,
+        "op": "×",
+        "unknown": "b",
+        "options": [4, 40, 400],
+        "answer": 40,
+        "hints": [
+          "240 is 24 tens. 6 times how many tens makes 24 tens?",
+          "6 × 4 is 24, so 6 × 4 tens is 24 tens. Write 4 tens as a number."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A computer helper says 8 × 50 = 40. Computers can be wrong, so check. What is 8 × 50?",
+        "options": [{"numeral": 40}, {"numeral": 400}, {"numeral": 4000}],
+        "answer": 1,
+        "hints": [
+          "50 is 5 tens. What is 8 × 5?",
+          "8 × 5 is 40, so the product is 40 tens. What number is 40 tens?"
+        ],
+        "praise": "You checked the computer's answer with tens and caught its mistake."
+      },
+      {
+        "type": "done",
+        "say": "You multiplied by multiples of 10 by thinking in tens.",
+        "offscreen": "Roll a die for one factor and pick a multiple of 10 for the other. Find the product and say how many tens it is."
+      }
+    ]
+  }
+}

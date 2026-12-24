@@ -1,0 +1,151 @@
+{
+  "id": "g4-m06-l03",
+  "order": 3,
+  "title": "Remainders and checking with multiplication",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NBT.B.6", "MP6"],
+  "objective": "Your child divides two- and three-digit numbers that don't share evenly and writes the quotient with a remainder, such as 629 ÷ 4 = 157 R1. They check every answer by multiplying the quotient by the divisor and adding the remainder, and they know the remainder must be less than the divisor.",
+  "objectiveChild": "I can find a quotient and a remainder and check it by multiplying and adding.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A bag of dry pasta or dried beans",
+    "4 small bowls",
+    "Paper place-value disks for 1, 10 and 100, about 30 of each",
+    "Two dice",
+    "Packaged food from the pantry",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "remainder", "meaning": "What is left over when a number can't be shared into equal groups exactly. It is always less than the divisor."},
+    {"word": "R", "meaning": "Short for remainder. 18 R3 means 18 with 3 left over."},
+    {"word": "check", "meaning": "Make sure an answer is right. For division: multiply the quotient by the divisor, then add the remainder. You should get the dividend."},
+    {"word": "divisor", "meaning": "The number you divide by, which is the number of equal groups or the size of each group."}
+  ],
+  "prerequisites": ["g4-m06-l02"],
+  "checks": [
+    {
+      "id": "g4-m06-l03-c1",
+      "prompt": "Say: 'Find 143 ÷ 3. Then show me how you know it's right.'",
+      "lookFor": "47 R2, checked by 3 × 47 = 141 and 141 + 2 = 143.",
+      "ifNotYet": "Share 143 with disks into 3 cups and count what is left. Then write the check together: 'cups times each cup, plus the leftovers'. Do one problem and its check a day for a week, then ask again.",
+      "standards": ["4.NBT.B.6"],
+      "milestone": "All checks right on one day, each with a written check."
+    },
+    {
+      "id": "g4-m06-l03-c2",
+      "prompt": "Write 80 ÷ 6 = 12 R8. Say: 'Ben wrote this. Is Ben right? What would you tell Ben?'",
+      "lookFor": "No. The remainder 8 is more than 6, so another group of 6 fits. The answer is 13 R2, because 6 × 13 = 78 and 78 + 2 = 80.",
+      "ifNotYet": "Put 8 beans next to 6 cups and ask 'Can every cup get one more?' Then fix the answer together. Compare each remainder to the divisor every day for a week, then ask again.",
+      "standards": ["4.NBT.B.6"],
+      "milestone": "All checks right on one day, each with a written check."
+    },
+    {
+      "id": "g4-m06-l03-c3",
+      "prompt": "Say: 'Find 533 ÷ 4 and check it with multiplication.'",
+      "lookFor": "133 R1. Check: 4 × 133 = 532, and 532 + 1 = 533.",
+      "ifNotYet": "Share one place at a time on the place-value chart, writing what is left after each place. Then multiply to check. Do one three-digit problem a day for a week.",
+      "standards": ["4.NBT.B.6"],
+      "milestone": "All checks right on one day, each with a written check."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m06-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Remainders and checking with multiplication",
+        "instructions_parent": "Your child writes each quotient with its remainder in the blank, then writes the multiplication check on the line, like 5 × 3 + 2 = 17.",
+        "items": [
+          {"type": "problem", "answer": "lines", "text": "17 ÷ 5 = ___", "lines": 1},
+          {"type": "problem", "answer": "lines", "text": "47 ÷ 3 = ___", "lines": 1},
+          {"type": "problem", "answer": "lines", "text": "91 ÷ 4 = ___", "lines": 1},
+          {"type": "problem", "answer": "lines", "text": "Yusuf puts 98 trading cards into binder pages that hold 8 each. 98 ÷ 8 = ___", "lines": 1},
+          {"type": "problem", "answer": "lines", "text": "170 ÷ 3 = ___", "lines": 1, "work": 0.55},
+          {"type": "problem", "answer": "lines", "text": "347 ÷ 5 = ___", "lines": 1, "work": 0.55},
+          {"type": "problem", "answer": "lines", "text": "A bakery packs 500 dinner rolls into bags of 6. 500 ÷ 6 = ___", "lines": 1, "work": 0.55},
+          {"type": "problem", "answer": "lines", "text": "735 ÷ 4 = ___", "lines": 1, "work": 0.55},
+          {"type": "problem", "text": "Ingrid says 263 days is 37 weeks and 4 days, so 263 ÷ 7 = 37 R4. Is Ingrid right? Check it.", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "Chidi says 190 ÷ 8 = 22 R14, and the check works: 8 × 22 + 14 = 190. Is Chidi's answer right? Explain.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "75 ÷ 4 = 18 R3. To check, multiply and add the remainder: 4 × 18 = 72, and 72 + 3 = 75.", "show": [{"text": "75 ÷ 4 = 18 R3"}, {"text": "4 × 18 + 3 = 75"}]},
+      {
+        "type": "choose",
+        "say": "What is 158 ÷ 3?",
+        "options": [{"text": "52 R2"}, {"text": "51 R5"}, {"text": "52 R1"}],
+        "answer": 0,
+        "hints": [
+          "1 hundred won't share into 3 groups, so think of 15 tens. How many tens does each group get?",
+          "Now share the 8 ones into 3 groups. How many does each get, and how many are left?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which divisions have a remainder? Sort them.",
+        "bins": [{"text": "Has a remainder"}, {"text": "No remainder"}],
+        "items": [
+          {"text": "97 ÷ 4", "bin": 0},
+          {"text": "96 ÷ 4", "bin": 1},
+          {"text": "135 ÷ 5", "bin": 1},
+          {"text": "136 ÷ 5", "bin": 0},
+          {"text": "210 ÷ 7", "bin": 1}
+        ],
+        "hints": [
+          "A number shares into 5 groups with nothing left when it ends in 0 or 5. Which ones end that way?",
+          "Is 96 a multiple of 4? Then what about 97?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which way checks 347 ÷ 5 = 69 R2?",
+        "options": [{"text": "5 × 69, then take away 2"}, {"text": "69 + 5 + 2"}, {"text": "5 × 69, then add 2"}],
+        "answer": 2,
+        "hints": [
+          "5 groups of 69 is the part that was shared. Where do the 2 left over go?",
+          "To get back to 347, do you put the leftovers back or take them away?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ben says 87 ÷ 6 = 13 R9. What is wrong?",
+        "options": [{"text": "Nothing, it is right"}, {"text": "The remainder is more than 6, so one more group fits"}, {"text": "There should be no remainder"}],
+        "answer": 1,
+        "hints": [
+          "Compare the remainder with the divisor. Which is bigger?",
+          "If 9 are left over, can each of the 6 groups get one more?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 629 ÷ 4?",
+        "options": [{"text": "156 R5"}, {"text": "157 R1"}, {"text": "157 R3"}],
+        "answer": 1,
+        "hints": [
+          "Share 6 hundreds into 4 groups. How many hundreds each, and how many are left to trade?",
+          "Check each choice: multiply by 4 and add the remainder. Which one gives 629? Is its remainder less than 4?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mia says 500 ÷ 6 = 83 R2. Check her answer. Is she right?",
+        "options": [{"text": "Yes, 6 × 83 + 2 = 500"}, {"text": "No, it has no remainder"}, {"text": "No, the quotient is 84"}],
+        "answer": 0,
+        "hints": [
+          "What is 6 × 83? Think 6 × 80 and 6 × 3.",
+          "Add the remainder to that. Do you land on 500?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found remainders and checked every answer by multiplying and adding. Remember: the remainder is always less than the divisor.",
+        "offscreen": "Grab a handful of beans, guess how many, then share them into 4 cups. Write the division with its remainder and check it."
+      }
+    ]
+  }
+}

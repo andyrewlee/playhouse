@@ -1,0 +1,117 @@
+{
+  "id": "g7-h03-l01",
+  "order": 1,
+  "title": "The Enlightenment and the French Revolution",
+  "strand": "history",
+  "domain": "Civics",
+  "standards": ["D2.Civ.8.6-8", "D2.His.14.6-8"],
+  "objective": "Your child matches ideas in the American and French declarations and traces them to Enlightenment writers, then sorts the slow and sudden causes of the French Revolution and explains its effects.",
+  "objectiveChild": "I can explain ideas that the American and French declarations share, and show how several causes led to the French Revolution and what came of it.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "100 dried beans",
+    "14 slips of paper",
+    "24 coins and a die",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "Enlightenment", "meaning": "A movement in the 1700s that used reason to question how people should be ruled and what rights they have." },
+    { "word": "consent of the governed", "meaning": "The agreement of the people, which gives a government its right to rule." },
+    { "word": "sovereignty", "meaning": "The final say over how a country is run." },
+    { "word": "estate", "meaning": "One of the three groups in old France: clergy, nobles, and everyone else." },
+    { "word": "revolution", "meaning": "A great change in who rules or how people live, often made quickly and by force." }
+  ],
+  "prerequisites": ["g7-h02-l02", "g7-h02-l04"],
+  "checks": [
+    {
+      "id": "g7-h03-l01-c1",
+      "prompt": "Say: 'The American Declaration says governments get their power from the consent of the governed. Explain that idea, tell me where it came from, and find it again in France in 1789.'",
+      "lookFor": "Rulers have the right to rule only if the people agree. It came from Enlightenment writers such as Locke. The French Declaration says that sovereignty resides in the nation.",
+      "ifNotYet": "Lay out quotation pairs again, one pair a day, and put each into words that a younger child would follow.",
+      "standards": ["D2.Civ.8.6-8"],
+      "milestone": "Explains ideas in the founding documents and their influence."
+    },
+    {
+      "id": "g7-h03-l01-c2",
+      "prompt": "Say: 'Somebody says the French Revolution happened because people were hungry. What would you add? And tell me one effect that nobody planned.'",
+      "lookFor": "Adds at least two more causes, such as debt, unfair taxes, voting by estate or new ideas, and says how they made hunger more dangerous. Names an effect such as the Terror or Napoleon.",
+      "ifNotYet": "Sort the cause slips again. Take one away at a time and ask 'Does it still happen? In the same year?'",
+      "standards": ["D2.His.14.6-8"],
+      "milestone": "Explains multiple causes and effects of an event."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-h03-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The Enlightenment and the French Revolution",
+        "instructions_parent": "Clear away the slips and the tree first. In 5, look for arrows that join causes, not only a list. In 6, the explanation matters more than the yes or no.",
+        "items": [
+          { "type": "problem", "text": "What was the Enlightenment?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Match each thinker with an idea: Locke, Montesquieu. Ideas: split up the powers of government; government needs the people's consent.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "In the old French system, why could 95 percent of the people lose every vote?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name one idea that is in both the Declaration of Independence and the Declaration of the Rights of Man.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a cause-and-effect chart of the French Revolution with two slow causes, one sudden cause and two effects.", "answer": "space", "space": 2.6 },
+          { "type": "problem", "text": "Was the bad harvest of 1788 enough by itself to cause a revolution? Explain.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "What did Olympe de Gouges do with the Declaration, and what did she show?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A student council writes a rule: \"All students are equal.\" Only students on teams may vote. How would you use the council's own words to argue with it? Name a document that did the same thing.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "In old France there were three groups, and each group had one vote. Who wins if two of them agree?", "show": [{ "text": "clergy: 1 in 100" }, { "text": "nobles: 4 in 100" }, { "text": "everyone else: 95 in 100" }] },
+      {
+        "type": "place",
+        "say": "Put each American idea beside the French line that says nearly the same.",
+        "items": [{ "text": "all men are created equal" }, { "text": "the consent of the governed" }, { "text": "the right to alter or abolish" }],
+        "spots": [{ "text": "resistance to oppression" }, { "text": "born free and equal in rights" }, { "text": "sovereignty resides in the nation" }],
+        "answer": [1, 2, 0],
+        "hints": ["Look for the same word, or the same thought in other words.", "Consent means that the people have the final say. Which French line says who has the final say?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which part of the US Constitution shows Montesquieu's idea?",
+        "options": [{ "text": "Power is split into three branches" }, { "text": "The capital city" }, { "text": "The number of states" }],
+        "answer": 0,
+        "hints": ["What did Montesquieu fear about power?", "Who makes laws, who carries them out, and who judges?"]
+      },
+      {
+        "type": "sort",
+        "say": "Dry wood or a match? Sort the causes.",
+        "bins": [{ "text": "Built up for years" }, { "text": "Sudden" }],
+        "items": [
+          { "text": "the king's debts", "bin": 0 },
+          { "text": "the harvest of 1788 fails", "bin": 1 },
+          { "text": "unfair taxes", "bin": 0 },
+          { "text": "a rumor of soldiers near Paris", "bin": 1 }
+        ],
+        "hints": ["Could it happen in a single season or a single day?", "Debts and taxes had been there for a long time."]
+      },
+      {
+        "type": "choose",
+        "say": "There had been bad harvests before 1788. Why was this one different?",
+        "options": [{ "text": "It was the first ever" }, { "text": "People liked the king more" }, { "text": "It came on top of debt, unfair taxes and new ideas" }],
+        "answer": 2,
+        "hints": ["One cause is seldom enough. What else was going on?", "What does a match do in a wet forest? In a dry one?"]
+      },
+      {
+        "type": "order",
+        "say": "Put these in order, from first to last.",
+        "items": [{ "text": "The Bastille is stormed" }, { "text": "The king is executed" }, { "text": "The Terror" }, { "text": "Napoleon becomes emperor" }],
+        "hints": ["The Bastille fell in the first summer, in 1789.", "Napoleon came after the Terror had ended."]
+      },
+      {
+        "type": "choose",
+        "say": "What did Olympe de Gouges show by rewriting the Declaration?",
+        "options": [{ "text": "That it was badly spelled" }, { "text": "That it left out women" }, { "text": "That kings should rule" }],
+        "answer": 1,
+        "hints": ["Which word did she notice?", "Who got the vote, and who didn't?"]
+      },
+      { "type": "done", "say": "You can trace an idea across an ocean, and sort a slow cause from a sudden one.", "offscreen": "Find one rule that says 'everyone' or 'all'. Does it really mean everyone?" }
+    ]
+  }
+}

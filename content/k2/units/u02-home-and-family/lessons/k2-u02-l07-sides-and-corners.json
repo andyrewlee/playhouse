@@ -1,0 +1,159 @@
+{
+  "id": "k2-u02-l07",
+  "order": 7,
+  "title": "Shapes Have Sides and Corners",
+  "strand": "math",
+  "domain": "geometry",
+  "standards": ["K.G.A.2", "K.G.B.4", "K.G.B.5"],
+  "skills": ["geo-shapes-2d-name", "geo-shape-attributes"],
+  "items": [
+    "geo-shapes-2d-name.circle",
+    "geo-shapes-2d-name.square",
+    "geo-shapes-2d-name.triangle",
+    "geo-shapes-2d-name.rectangle"
+  ],
+  "foundations": ["ELOF P-MATH 9", "CA PLF Geometry 1.1"],
+  "objective": "I can count the sides and corners of a shape, and I know a triangle is still a triangle when it is skinny or turned.",
+  "objectiveChild": "I can count the sides and corners of a shape, and I know a triangle is still a triangle when it is skinny or turned.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "shape cards (circles, squares, triangles and rectangles in different sizes and turns, plus the \"not\" cards)",
+    "12 straws or craft sticks (cut 4 of them shorter)",
+    "a small ball of play dough",
+    "a paper towel tube for a detective spyglass",
+    "painter's tape or chalk (Day 2)"
+  ],
+  "manipulatives": ["shape-cards", "sort-mats", "numeral-cards"],
+  "vocabulary": [
+    "side",
+    "corner",
+    "straight",
+    "curved",
+    "round",
+    "closed",
+    "open",
+    "triangle",
+    "square",
+    "rectangle",
+    "circle",
+    "turned",
+    "tilted",
+    "skinny",
+    "same length",
+    "clue"
+  ],
+  "review": ["k2-u02-l06", "k2-u02-l05", "k2-u01-l08"],
+  "checks": [
+    {
+      "id": "k2-u02-l07-check",
+      "prompt": "During the detective sort, the tape shapes or the app: show a skinny triangle, a turned square, a long rectangle and a circle. Ask, \"What shape is it? How many sides? How many corners? How do you know?\"",
+      "lookFor": "names all four shapes even when turned or stretched, and counts 3 sides and 3 corners for a triangle and 4 and 4 for a square and a rectangle. Says a circle has no corners.",
+      "ifNotYet": "Almost: names the shapes in the usual position, or counts correctly with dough balls but calls the turned square a diamond.\nNot yet: names only typical-looking shapes and does not count sides or corners yet. Spend a few days on triangles only, with dough balls on the corners.",
+      "standards": ["K.G.A.2", "K.G.B.4"],
+      "ifEasy": "Hexagon. Show a hexagon card (the shape of many honeycomb cells). \"Count the sides. Count the corners.\" (6 and 6.) Hexagons come back in Unit 5.",
+      "milestone": "Names circle, square, triangle and rectangle in 3 different sizes or turns, and counts the sides and corners of a triangle, square and rectangle, on 2 different days, in 2 formats (shape detective sort and the tape shapes or app)."
+    }
+  ],
+  "printablePdfs": ["printables/u02/k2-u02-l07.pdf"],
+  "printableSpec": {
+    "page_title": "Sides and Corners",
+    "instructions_for_parent": "Read each line aloud. Some shapes are turned or stretched; your child checks the clues by counting sides and corners. A turned square is still a square.",
+    "sections": [
+      {
+        "type": "shape_find",
+        "prompt": "Color every triangle. Count the corners on one: 1, 2, 3.",
+        "target": "triangle",
+        "count": 4
+      },
+      {
+        "type": "shape_find",
+        "prompt": "Color every square, even the turned ones. Check: 4 same sides, 4 corners.",
+        "target": "square",
+        "count": 3
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Draw a shape with 3 sides and 3 corners. Then draw a shape with no corners. What are they?",
+        "lines": 0
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "A triangle has 3 sides and 3 corners.",
+        "show": {"shape": "triangle"}
+      },
+      {
+        "type": "choose",
+        "say": "Tap the triangle.",
+        "hints": ["Look for 3 corners."],
+        "options": [{"shape": "triangle"}, {"shape": "circle"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "How many corners does a triangle have?",
+        "hints": ["Touch each pointy corner. How many did you touch?"],
+        "options": [{"numeral": "3"}, {"numeral": "4"}],
+        "answer": 0
+      },
+      {
+        "type": "show",
+        "say": "A square has 4 sides. They are all the same.",
+        "show": {"shape": "square"}
+      },
+      {
+        "type": "choose",
+        "say": "Tap the square.",
+        "hints": ["Which shape has 4 sides that are all the same?"],
+        "options": [{"shape": "circle"}, {"shape": "square"}, {"shape": "triangle"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Which shape has no corners?",
+        "hints": ["Which shape is round all over, with nothing pointy?"],
+        "options": [{"shape": "square"}, {"shape": "circle"}, {"shape": "triangle"}],
+        "answer": 1
+      },
+      {
+        "type": "show",
+        "say": "A rectangle has 4 sides. Two long and two short.",
+        "show": {"shape": "rectangle"}
+      },
+      {
+        "type": "choose",
+        "say": "Tap the rectangle.",
+        "hints": ["Which shape has two long sides and two short sides?"],
+        "options": [{"shape": "triangle"}, {"shape": "circle"}, {"shape": "rectangle"}],
+        "answer": 2
+      },
+      {
+        "type": "sort",
+        "say": "Sort by corners. Three corners or four?",
+        "bins": [{"shape": "triangle"}, {"shape": "square"}],
+        "items": [
+          {"shape": "triangle", "bin": 0},
+          {"shape": "rectangle", "bin": 1},
+          {"shape": "square", "bin": 1},
+          {"shape": "triangle", "bin": 0}
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many sides does a square have?",
+        "hints": ["Count each straight side."],
+        "options": [{"numeral": "3"}, {"numeral": "4"}, {"numeral": "0"}],
+        "answer": 1
+      },
+      {
+        "type": "done",
+        "say": "You counted sides and corners like a detective. Go find shapes at home!"
+      }
+    ]
+  }
+}

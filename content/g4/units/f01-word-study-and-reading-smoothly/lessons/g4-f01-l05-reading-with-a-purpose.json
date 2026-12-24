@@ -1,0 +1,126 @@
+{
+  "id": "g4-f01-l05",
+  "order": 5,
+  "title": "Reading with a purpose",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.4.4.a", "RF.4.4.c"],
+  "objective": "Your child reads a grade-level nonfiction article with a purpose and understanding. Before reading, your child previews the title and headings and sets a purpose question; while reading, your child chooses how to read (skimming to find a part, reading closely to understand it), stops after each section to sum it up in one sentence, and rereads when a part doesn't make sense. After reading, your child answers the purpose question with proof from the text.",
+  "objectiveChild": "I can read to answer a question, check that I understand each part, and prove my answer with the text.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A copy of Inside a Honeybee Hive, below",
+    "A snack box or jar with an ingredient list",
+    "Sticky notes",
+    "Paper and a pencil",
+    "A timer",
+    "A nonfiction book or children's magazine with headings"
+  ],
+  "vocabulary": [
+    {"word": "purpose", "meaning": "The reason you are reading, such as to learn, to answer a question, to follow steps or to enjoy."},
+    {"word": "preview", "meaning": "To look over the title, headings and pictures before reading, to see what the text is about."},
+    {"word": "skim", "meaning": "To read quickly to find where something is, without reading every word."},
+    {"word": "summarize", "meaning": "To tell the most important idea of a part in a few words of your own."}
+  ],
+  "prerequisites": ["g4-f01-l04"],
+  "checks": [
+    {
+      "id": "g4-f01-l05-c1",
+      "prompt": "Show Inside a Honeybee Hive with a new purpose: 'Read to find out: why do bees fan their wings?' Watch how your child finds the answer, then ask for the answer and the proof.",
+      "lookFor": "Your child skims the headings, goes to From Flower to Honey, reads that part closely, and answers that the bees fan their wings to dry the nectar until it becomes thick honey, pointing to the sentence.",
+      "ifNotYet": "Before each nonfiction reading for a week, write a purpose question on a sticky note together. Your child points to the heading that should answer it before reading, then reads that part closely.",
+      "standards": ["RF.4.4.a"],
+      "milestone": "Secure: the right section found by its heading and the answer given with proof, without a hint."
+    },
+    {
+      "id": "g4-f01-l05-c2",
+      "prompt": "After your child reads the whole article, ask: 'Tell me the most important idea of each part in one sentence. Was there a part you had to reread? What made you go back?'",
+      "lookFor": "Four short summaries that match the sections (the bees in a colony, jobs that change with age, how honey is made, the waggle dance). Your child names a place where they went back, or explains when they would.",
+      "ifNotYet": "Read one section a day for a week. At the end, your child says its main idea in one sentence; if it doesn't come, your child rereads the section and tries again.",
+      "standards": ["RF.4.4.a", "RF.4.4.c"],
+      "milestone": "Secure: at least three sections summarized correctly, and a clear reason to reread given."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-f01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Reading with a purpose",
+        "instructions_parent": "Your child rereads Inside a Honeybee Hive first, then writes the answers on the lines. For problem 2 they read the answer aloud and point to it in the article.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Write a new purpose question about bees that the article answers.", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Find and read the answer to your question. Point to the proof."},
+          {"type": "problem", "text": "Yusuf wants to know what drones do. Which section should he read closely?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Skim to find the word larvae as fast as you can. What are larvae?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write one sentence that sums up each of the four sections.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Read this sentence as written and fix it: \"The bees shape the wax into cells with six sizes.\"", "answer": "box"},
+          {"type": "problem", "text": "Mei's little sister asks why bees need honey in the winter. What would you tell her?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name something you would read for each purpose: to follow steps, to enjoy, to learn about a place.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Before you read, ask yourself: why am I reading this? Your purpose tells you what to look for and how to read.", "show": [{"text": "to learn"}, {"text": "to answer a question"}, {"text": "to follow steps"}, {"text": "to enjoy"}]},
+      {
+        "type": "choose",
+        "say": "Which is a good purpose question for an article called Inside a Honeybee Hive?",
+        "options": [{"text": "What is my favorite color?"}, {"text": "How do bees in a hive work together?"}, {"text": "How many pages does it have?"}],
+        "answer": 1,
+        "hints": ["A purpose question is something the article could answer. Which question is about bees?", "Your favorite color and the page count aren't about what you will learn. Which question is?"]
+      },
+      {
+        "type": "choose",
+        "say": "You want to know how bees make honey. Which part should you read closely?",
+        "options": [{"text": "The Queen, the Workers and the Drones"}, {"text": "Dancing Directions"}, {"text": "From Flower to Honey"}],
+        "answer": 2,
+        "hints": ["Skim the headings. Which one has the word honey in it?", "Honey starts as nectar from flowers. Which heading goes from flowers to honey?"]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the jobs. Which ones do young workers do inside, and which do the oldest workers do outside?",
+        "bins": [{"text": "Young workers, inside"}, {"text": "Oldest workers, outside"}],
+        "items": [
+          {"text": "clean the cells", "bin": 0},
+          {"text": "feed the larvae", "bin": 0},
+          {"text": "build wax comb", "bin": 0},
+          {"text": "gather nectar", "bin": 1},
+          {"text": "collect pollen", "bin": 1}
+        ],
+        "hints": ["Look back at the part called A Job for Every Age.", "Nectar and pollen come from flowers. Can a bee get them without leaving the hive?"]
+      },
+      {
+        "type": "choose",
+        "say": "You read: Young workers clean the cells. Then you realize you don't remember what the cells are. What should you do?",
+        "options": [{"text": "Look back at the part about the comb and reread it."}, {"text": "Skip it and keep going."}, {"text": "Start the whole article over."}],
+        "answer": 0,
+        "hints": ["Is not knowing a word a signal to keep going or to check?", "You don't need to read everything again. Where does the article tell about the cells?"]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps for making honey in order.",
+        "items": [{"text": "collect nectar from flowers"}, {"text": "pass it from bee to bee"}, {"text": "fan their wings to dry it"}, {"text": "cap the cell with wax"}],
+        "hints": ["Where does the nectar come from? That is the first step.", "The article uses the word finally for the last step. What do the bees do last?"]
+      },
+      {
+        "type": "choose",
+        "say": "How does the waggle dance help the colony?",
+        "options": [{"text": "It keeps the hive warm."}, {"text": "It wakes up the queen."}, {"text": "It tells other bees where to find flowers."}],
+        "answer": 2,
+        "hints": ["Look back at the part called Dancing Directions.", "What does the direction of the dancing bee's run tell the others?"]
+      },
+      {
+        "type": "choose",
+        "say": "Your purpose question was: How do so many bees work together? Which sentence is the best proof?",
+        "options": [{"text": "A honeybee hive can look like a quiet box."}, {"text": "Thousands of bees live together in one group, called a colony, and every bee has a job."}],
+        "answer": 1,
+        "hints": ["Which sentence tells something about working together?", "What a hive looks like doesn't explain how the bees work. Which sentence talks about jobs?"]
+      },
+      {"type": "done", "say": "You can read with a purpose and prove your answer! Now let's play away from the screen.", "offscreen": "Purpose match: find a recipe, a comic and a nonfiction book at home. Say why you would read each one and how you would read it."}
+    ]
+  }
+}

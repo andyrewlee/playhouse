@@ -1,0 +1,155 @@
+{
+  "id": "g6-m13-l04",
+  "order": 4,
+  "title": "The mean absolute deviation",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.SP.B.5.c", "MP6"],
+  "objective": "Your child finds the mean absolute deviation (MAD) of a small data set in three steps: find the mean, find how far each value is from the mean, and find the mean of those distances. They explain the MAD as how far the values are from the mean on average, and use it to compare two data sets with the same mean, such as two buses that are both 5 minutes late on average but with MADs of 1 minute and 3 minutes.",
+  "objectiveChild": "I can find the mean absolute deviation and explain what it tells me about how much the data varies.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Long strips of paper for number lines",
+    "A ruler",
+    "Index cards and a marker",
+    "About 12 coins",
+    "Two pencils",
+    "Scrap paper",
+    "Scissors",
+    "Tape",
+    "A calculator",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "deviation", "meaning": "How far a value is from the mean."},
+    {"word": "absolute deviation", "meaning": "The distance between a value and the mean, always zero or positive, like a distance on a number line."},
+    {"word": "mean absolute deviation (MAD)", "meaning": "The mean of all the distances from the mean. It tells how far the values are from the mean on average."},
+    {"word": "mean", "meaning": "The total of the values shared equally: add the values and divide by how many there are."}
+  ],
+  "prerequisites": ["g6-m13-l03", "g6-m12-l04"],
+  "checks": [
+    {
+      "id": "g6-m13-l04-c1",
+      "prompt": "Write 4, 6, 10, 12. Say: 'Find the mean absolute deviation. Show all three steps.'",
+      "lookFor": "Mean 32 ÷ 4 = 8. Distances from 8: 4, 2, 2, 4. Mean of the distances: 12 ÷ 4 = 3. The MAD is 3.",
+      "ifNotYet": "Put coins on a number line at 4, 6, 10 and 12 and a pencil at the mean, 8. Count the spaces from each coin to the pencil and write them down. Do one small data set a day for a week.",
+      "standards": ["6.SP.B.5.c", "MP6"],
+      "milestone": "All three steps right, with distances that are never negative."
+    },
+    {
+      "id": "g6-m13-l04-c2",
+      "prompt": "Say: 'Bus A was 3, 7, 5, 5, 4 and 6 minutes late on six days. Bus B was 0, 10, 1, 9, 5 and 5 minutes late. Both have a mean of 5 minutes. Find each MAD. Which bus would you rather depend on?'",
+      "lookFor": "Bus A: distances 2, 2, 0, 0, 1, 1, total 6, MAD 6 ÷ 6 = 1 minute. Bus B: distances 5, 5, 4, 4, 0, 0, total 18, MAD 18 ÷ 6 = 3 minutes. Bus A, because its times are closer to the mean on average, so it is more predictable.",
+      "ifNotYet": "Plot each bus on its own number line with a pencil at 5. Ask 'Whose coins are closer to the pencil?' before computing anything. Compare one pair a day for a week.",
+      "standards": ["6.SP.B.5.c"],
+      "milestone": "Both MADs right and a choice explained with variation."
+    },
+    {
+      "id": "g6-m13-l04-c3",
+      "prompt": "Say: 'A data set of test scores has a mean of 80 and a MAD of 6 points. What does the 6 tell you? Is every score 6 points from 80?'",
+      "lookFor": "On average, a score is 6 points away from the mean of 80. Not every score is 6 away: some are closer and some are farther, and 6 is their average distance.",
+      "ifNotYet": "Look back at Bus B: its MAD is 3, but its distances are 5, 5, 4, 4, 0 and 0. Ask 'Is any distance exactly 3?' Practice saying what a MAD means, in a sentence, once a day for a week.",
+      "standards": ["6.SP.B.5.c", "MP6"],
+      "milestone": "Says what the MAD means in context, as an average distance."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m13-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The mean absolute deviation",
+        "instructions_parent": "For every MAD your child shows the three steps: find the mean, write each value's distance from the mean in the table, then find the mean of the distances. A calculator is fine for the division.",
+        "items": [
+          {"type": "problem", "text": "Find the mean, the distances from the mean and the MAD of 2, 4, 8, 10.", "answer": "box", "work": 0.45, "visual": {"kind": "table", "rows": [["Value", "2", "4", "8", "10"], ["Distance from the mean", "", "", "", ""]], "min_cell": 0.6}},
+          {"type": "problem", "text": "Aiyana's walk to the library took 10, 12, 14, 16 and 18 minutes on five days. Find the MAD.", "answer": "box", "work": 0.45, "visual": {"kind": "table", "rows": [["Value", "10", "12", "14", "16", "18"], ["Distance from the mean", "", "", "", "", ""]], "min_cell": 0.6}},
+          {"type": "problem", "text": "Find the MAD of 5, 5, 5, 5. What does it tell you?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Dmitri's scores on five spelling quizzes, out of 15, were 6, 9, 10, 11 and 14. Find the MAD.", "answer": "box", "work": 0.45, "visual": {"kind": "table", "rows": [["Value", "6", "9", "10", "11", "14"], ["Distance from the mean", "", "", "", "", ""]], "min_cell": 0.6}},
+          {"type": "problem", "text": "Player A and Player B both score a mean of 12 points a game. Player A's MAD is 1.5 points and Player B's is 6 points. Who is the more consistent scorer? Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Data set X is 20, 20, 20, 20 and data set Y is 10, 30, 10, 30. Find each mean and each MAD.", "answer": "lines", "lines": 1, "visual": {"kind": "table", "rows": [["X", "20", "20", "20", "20"], ["Distance", "", "", "", ""], ["Y", "10", "30", "10", "30"], ["Distance", "", "", "", ""]], "min_cell": 0.6, "header": false}},
+          {"type": "problem", "text": "Explain why we use distances, which are never negative, to find the MAD.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The high temperatures on five days were 15, 18, 20, 22 and 25 degrees. Find the mean and the MAD.", "answer": "box", "work": 0.45, "visual": {"kind": "table", "rows": [["Temperature", "15", "18", "20", "22", "25"], ["Distance from the mean", "", "", "", "", ""]], "min_cell": 0.6}},
+          {"type": "problem", "text": "A data set has a MAD of 0. What do you know about its values?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Chidi found the distances from the mean for 6 values and added them to get 18. Chidi said the MAD is 18. What did Chidi forget? What is the right MAD?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "The mean absolute deviation is the mean of the distances from the mean. Step 1: find the mean. Step 2: find each value's distance from it. Step 3: find the mean of the distances.", "show": [{"text": "Bus A: 3, 7, 5, 5, 4, 6 minutes late"}, {"text": "Mean: 5"}, {"text": "Distances: 2, 2, 0, 0, 1, 1"}, {"text": "MAD: 6 ÷ 6 = 1 minute"}]},
+      {
+        "type": "equation",
+        "say": "Bus B was late a total of 30 minutes over 6 days. Share the total equally among the days. What is the mean number of minutes late?",
+        "a": 30,
+        "b": 6,
+        "op": "÷",
+        "options": [4, 5, 6],
+        "answer": 5,
+        "hints": [
+          "The mean shares the total equally. How many days share the 30 minutes?",
+          "Divide the total by the number of days."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Bus B's times are 0, 10, 1, 9, 5 and 5 minutes, and the mean is 5. Which list shows how far each time is from the mean?",
+        "options": [{"text": "-5, 5, -4, 4, 0, 0"}, {"text": "0, 10, 1, 9, 5, 5"}, {"text": "5, 5, 4, 4, 0, 0"}],
+        "answer": 2,
+        "hints": [
+          "A distance on a number line is never negative. How far is 0 from 5?",
+          "Count the spaces from each time to 5. How far is 10 from 5? How far is 1 from 5?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Bus B's distances from the mean add up to 18 minutes over 6 days. What is Bus B's MAD?",
+        "a": 18,
+        "b": 6,
+        "op": "÷",
+        "options": [3, 6, 12],
+        "answer": 3,
+        "hints": [
+          "The MAD is the mean of the distances. How many distances are there?",
+          "Share the 18 minutes of distance equally among the 6 days."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Both buses are 5 minutes late on average. Bus A's MAD is 1 minute and Bus B's MAD is 3 minutes. Which bus is easier to plan around?",
+        "options": [{"text": "Bus B, because its MAD is bigger"}, {"text": "Bus A, because its times stay closer to the mean"}, {"text": "Neither, because the means are equal"}],
+        "answer": 1,
+        "hints": [
+          "Planning is easy when the bus does about the same thing every day. Does a small MAD or a big MAD mean that?",
+          "A MAD of 1 means a typical day is about 1 minute from the mean. A MAD of 3 means about 3 minutes. Which is steadier?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What does Bus B's MAD of 3 minutes tell you?",
+        "options": [{"text": "On average, a day's time is 3 minutes away from the mean of 5"}, {"text": "Bus B is always exactly 3 minutes late"}, {"text": "Bus B's latest day was 3 minutes late"}],
+        "answer": 0,
+        "hints": [
+          "The MAD is a mean of distances. Distances from what?",
+          "Bus B's distances were 5, 5, 4, 4, 0 and 0. Is any of them exactly 3? So what does the 3 describe?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The values 2, 4, 8, 10 have a mean of 6. If you subtract the mean without making the differences positive, you get -4, -2, 2 and 4. Why don't we use these to measure variation?",
+        "options": [{"text": "Negative numbers can't be divided"}, {"text": "They add up to 0, so every data set would look like it has no variation"}, {"text": "The mean must be the smallest value"}],
+        "answer": 1,
+        "hints": [
+          "Add -4, -2, 2 and 4. What do you get?",
+          "The values below the mean and above the mean balance out. Would that happen for any data set?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found mean absolute deviations and used them to compare how much data varies.",
+        "offscreen": "Time how many seconds it takes you to tie your shoes five times. Find the mean and the MAD. Can you make your MAD smaller?"
+      }
+    ]
+  }
+}

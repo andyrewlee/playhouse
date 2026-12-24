@@ -1,0 +1,230 @@
+{
+  "id": "k3-m03-l04",
+  "order": 4,
+  "title": "Compare two written numbers",
+  "strand": "math",
+  "domain": "Math",
+  "week": 9,
+  "standards": ["K.CC.C.7"],
+  "objective": "Shown two written numerals between 1 and 10 (with no objects), your child says which is greater and which is less, and explains how they know: by picturing or building the amounts, by finding them on a number line (the one farther along is greater), or by knowing which comes later when counting.",
+  "objectiveChild": "I can look at two numbers and tell which one is greater and which one is less.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Paper with a huge 2 and a tiny 9 written on it",
+    "Number cards 0 to 20 (use 1 to 10, two sets if you can)",
+    "Number line 0 to 10",
+    "About 20 LEGO bricks or stacking blocks"
+  ],
+  "manipulatives": ["k3-pr-number-cards-0-20", "k3-pr-number-line-0-10", "k3-pr-ten-frame"],
+  "vocabulary": [
+    {"word": "greater", "meaning": "Bigger. It means more things."},
+    {"word": "less", "meaning": "Smaller. It means fewer things."},
+    {"word": "number line", "meaning": "Numbers in order along a line. They get bigger as you go."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m03-l04-c1",
+      "prompt": "Show the 4 and 6 cards. 'Which is greater?'",
+      "lookFor": "6",
+      "ifNotYet": "Build both numbers with cubes for 2 more days before playing the card game without objects.",
+      "standards": ["K.CC.C.7"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m03-l04-c2",
+      "prompt": "Show the 9 and 3 cards. 'Which is less?'",
+      "lookFor": "3",
+      "ifNotYet": "Build both numbers with cubes for 2 more days before playing the card game without objects.",
+      "standards": ["K.CC.C.7"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m03-l04-c3",
+      "prompt": "Show 7 and 8. 'Which is greater? How do you know?'",
+      "lookFor": "8; it comes after 7 when we count (one more)",
+      "ifNotYet": "Build both numbers with cubes for 2 more days before playing the card game without objects.",
+      "standards": ["K.CC.C.7"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m03-l04-c4",
+      "prompt": "Write a big 2 and a small 5. 'Which is greater?'",
+      "lookFor": "5",
+      "ifNotYet": "Build both numbers with cubes for 2 more days before playing the card game without objects.",
+      "standards": ["K.CC.C.7"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m03-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Greater and Less",
+        "instructions_parent": "Read each line to your child. In each pair, they circle the number that is greater (or less, when the prompt says so). They can use the number line at the bottom of the page to check: point to both numbers and see which is farther along.",
+        "items": [
+          {"type": "compare-numbers", "left": 2, "right": 7, "prompt": "Circle the greater number."},
+          {"type": "compare-numbers", "left": 9, "right": 6, "prompt": "Circle the greater number."},
+          {
+            "type": "compare-numbers",
+            "left": 5,
+            "right": 8,
+            "prompt": "Circle the number that is less."
+          },
+          {
+            "type": "compare-numbers",
+            "left": 10,
+            "right": 3,
+            "prompt": "Circle the number that is less."
+          },
+          {
+            "type": "number-line",
+            "from": 0,
+            "to": 10,
+            "prompt": "Put one finger on 4 and one on 7. Color the greater number."
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-number-cards-0-20", "k3-pr-number-line-0-10", "k3-pr-ten-frame"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Which number is greater? Tap it.",
+        "options": [{"numeral": 3}, {"numeral": 8}],
+        "answer": 1,
+        "hints": [
+          "Count up from 1. Which do you say later, 3 or 8?",
+          "Picture 3 counters and 8 counters. Which group would have more?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number is greater? Tap it.",
+        "options": [{"numeral": 9}, {"numeral": 5}],
+        "answer": 0,
+        "hints": [
+          "Count up from 1. Which do you say later, 9 or 5?",
+          "Picture 9 counters and 5 counters. Which group would have more?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number is greater? Tap it.",
+        "options": [{"numeral": 6}, {"numeral": 7}],
+        "answer": 1,
+        "hints": [
+          "Count up from 1. Which do you say later, 6 or 7?",
+          "Picture 6 counters and 7 counters. Which group would have more?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number is greater? Tap it.",
+        "options": [{"numeral": 10}, {"numeral": 4}],
+        "answer": 0,
+        "hints": [
+          "Count up from 1. Which do you say later, 10 or 4?",
+          "Picture 10 counters and 4 counters. Which group would have more?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number is greater? Tap it.",
+        "options": [{"numeral": 2}, {"numeral": 1}],
+        "answer": 0,
+        "hints": [
+          "Count up from 1. Which do you say later, 2 or 1?",
+          "Picture 2 counters and 1 counters. Which group would have more?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number is less? Tap it.",
+        "options": [{"numeral": 7}, {"numeral": 2}],
+        "answer": 1,
+        "hints": [
+          "Count up from 1. Which do you say first, 7 or 2?",
+          "The number we say first when we count is less. Which one is that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number is less? Tap it.",
+        "options": [{"numeral": 4}, {"numeral": 6}],
+        "answer": 0,
+        "hints": [
+          "Count up from 1. Which do you say first, 4 or 6?",
+          "The number we say first when we count is less. Which one is that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number is less? Tap it.",
+        "options": [{"numeral": 9}, {"numeral": 8}],
+        "answer": 1,
+        "hints": [
+          "Count up from 1. Which do you say first, 9 or 8?",
+          "The number we say first when we count is less. Which one is that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number is less? Tap it.",
+        "options": [{"numeral": 5}, {"numeral": 10}],
+        "answer": 0,
+        "hints": [
+          "Count up from 1. Which do you say first, 5 or 10?",
+          "The number we say first when we count is less. Which one is that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen and think. Which is greater? Ana is 6 years old. Leo is 4 years old. Who is older?",
+        "options": [{"text": "Ana"}, {"text": "Leo"}],
+        "answer": 0,
+        "hints": [
+          "Count up from 1. Which number do you say later?",
+          "Picture the two towers of cubes. Which one would be taller?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "On the number line, which number is farther from 0, 3 or 9?",
+        "options": [{"numeral": 3}, {"numeral": 9}],
+        "answer": 1,
+        "hints": [
+          "Count up from 1. Which number do you say later?",
+          "Picture the two towers of cubes. Which one would be taller?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number means more things, 7 or 5?",
+        "options": [{"numeral": 5}, {"numeral": 7}],
+        "answer": 1,
+        "hints": [
+          "Count up from 1. Which number do you say later?",
+          "Picture the two towers of cubes. Which one would be taller?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number is less, 8 or 10?",
+        "options": [{"numeral": 8}, {"numeral": 10}],
+        "answer": 0,
+        "hints": [
+          "Count up from 1. Which number do you say later?",
+          "Picture the two towers of cubes. Which one would be taller?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Greater Game: Each of you flips a card. The greater number wins both. Your child says the sentence '___ is greater than ___' each round. Every few rounds, switch so the lesser number wins."
+      }
+    ]
+  }
+}

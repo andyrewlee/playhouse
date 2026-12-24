@@ -1,0 +1,118 @@
+{
+  "id": "k1-u01-l2",
+  "order": 2,
+  "title": "Listening Ears",
+  "strand": "literacy",
+  "domain": "phonological",
+  "week": 2,
+  "standards": ["RF.K.2.d"],
+  "skills": ["sl-listen-comprehend"],
+  "foundations": ["P-LIT 1"],
+  "objective": "Tells whether two everyday sounds are the same or different.",
+  "objectiveChild": "Let's turn on our listening ears. Do these two sounds match?",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "sound cards (to print)",
+    "2 metal spoons",
+    "1 small plastic jar with a spoonful of rice",
+    "a pot and lid",
+    "Sound Pairs page (to print)",
+    "crayons",
+    "music for freeze dance"
+  ],
+  "manipulatives": ["sound-cards"],
+  "vocabulary": ["listen", "same", "different", "sound", "quiet", "loud"],
+  "review": ["k1-u01-m1"],
+  "checks": [
+    {
+      "id": "k1-u01-l2-check",
+      "prompt": "in a normal game, play 4 behind-the-back pairs: 2 the same, 2 different, in mixed order.",
+      "lookFor": "your child gets 3 or 4 right with words or hand signs.",
+      "ifNotYet": "Not yet looks like: your child gets 2 or fewer, or always gives the same answer. If they got it, try sounds that are a bit alike. If not yet, let them watch the sounds being made for a few more review days.",
+      "standards": ["RF.K.2.d"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u01-l2.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Sound Pairs",
+        "skill_ids": ["sl-listen-comprehend"],
+        "instruction_for_parent": "Point to each pair and make each sound with your voice. Ask: Same or different? Your child colors the pairs that sound the same.",
+        "layout": "pairs",
+        "items": [
+          {"pictures": ["cow", "cow"], "task": "same: color it"},
+          {"pictures": ["dog", "duck"], "task": "different: just say it"},
+          {"pictures": ["bell", "bell"], "task": "same: color it"},
+          {"pictures": ["drum", "car"], "task": "different: just say it"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Turn off other noise. Sit close. Today: are two sounds the same or different?",
+    "screens": [
+      {
+        "type": "listen",
+        "say": "Listen. A bell, and a bell.",
+        "hints": [
+          "Tap the ear to hear it again.",
+          "Listen to the first bell, then the second.",
+          "Ding, ding. The same sound!"
+        ],
+        "praise": "You listened to both sounds.",
+        "parentCard": "Ask: Did they sound the same? Press palms together.",
+        "word": "bell, bell"
+      },
+      {"type": "listen", "say": "Listen.", "word": "bell, bell"},
+      {
+        "type": "choose",
+        "say": "Tap the picture you heard.",
+        "hints": [
+          "Hmm, let's listen again.",
+          "Ding, ding. Was there a drum?",
+          "Two bells. The same! Tap the two bells."
+        ],
+        "praise": "You heard two bells. They were the same!",
+        "parentCard": "Do the same hand sign with your child: palms together.",
+        "options": [{"picture": "two-bells"}, {"picture": "bell-and-drum"}],
+        "answer": 0
+      },
+      {"type": "listen", "say": "Listen.", "word": "dog, cow"},
+      {
+        "type": "choose",
+        "say": "Tap the picture you heard.",
+        "hints": [
+          "Hmm, let's listen again.",
+          "Woof, then moo. Two different animals?",
+          "A dog and a cow. Different! Tap them."
+        ],
+        "praise": "You heard a dog and a cow. Different sounds!",
+        "parentCard": "Ask: Can you moo like the cow? Hands far apart for different.",
+        "options": [{"picture": "two-dogs"}, {"picture": "dog-and-cow"}],
+        "answer": 1
+      },
+      {"type": "listen", "say": "Listen.", "word": "duck, duck"},
+      {
+        "type": "choose",
+        "say": "Tap the picture you heard.",
+        "hints": [
+          "Hmm, let's listen again.",
+          "Quack, quack. Did you hear a car?",
+          "Two ducks. The same! Tap the two ducks."
+        ],
+        "praise": "Quack and quack. You found the same sounds!",
+        "parentCard": "Ask: Same or different? Let your child answer with the hand sign.",
+        "options": [{"picture": "two-ducks"}, {"picture": "duck-and-car"}],
+        "answer": 0
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's play the listening game with real sounds.",
+        "offscreen": "Behind-the-back sound game"
+      }
+    ]
+  }
+}

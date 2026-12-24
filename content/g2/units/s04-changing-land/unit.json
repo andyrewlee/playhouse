@@ -1,0 +1,135 @@
+{
+  "id": "g2-s04",
+  "number": 63,
+  "title": "Changing land",
+  "theme": "How does Earth change, fast and slow? Watch a slope slide in a second, wear down a stone shake by shake, protect a sand hill from wind and rain, and design a way to keep a river out of a house.",
+  "lessons": [
+    "g2-s04-l01",
+    "g2-s04-l02",
+    "g2-s04-l03",
+    "g2-s04-l04"
+  ],
+  "guide": [
+    {
+      "heading": "Learn it yourself first",
+      "file": "parent-guide.md",
+      "nest": true
+    },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g2-s04-check-01",
+      "prompt": "Say: 'Tell me one change to land that takes minutes or less, and one that takes thousands of years or more. How do you know about each one?'",
+      "lookFor": "Any true pair, such as a landslide and a river cutting a canyon, with a source for each: a test, a stone or something they read.",
+      "ifNotYet": "Revisit g2-s04-l01 and g2-s04-l02. Add one fast and one slow change to your table, with who says so.",
+      "standards": [
+        "2-ESS1-1"
+      ],
+      "lessons": [
+        "g2-s04-l01",
+        "g2-s04-l02"
+      ]
+    },
+    {
+      "id": "g2-s04-check-02",
+      "prompt": "Say: 'Wind is blowing the sand off a dune in front of a village. Tell me two different ways to slow it down. What's good and bad about each?'",
+      "lookFor": "Two that differ, such as planting grass (holds the sand, but slow to grow) and a fence (works at once, but can rot or get buried).",
+      "ifNotYet": "Revisit g2-s04-l03. Protect one hill in one way each day, and name one good and one bad thing about it.",
+      "standards": [
+        "2-ESS2-1"
+      ],
+      "lessons": [
+        "g2-s04-l03"
+      ]
+    },
+    {
+      "id": "g2-s04-check-03",
+      "prompt": "Say: 'Rain runs down the hill and into our garage. Draw me a plan to stop it. Label the parts. How does the shape of one part help?'",
+      "lookFor": "A labeled drawing that shows where the water goes, with a reason about shape, such as a curve that steers it or a wide base that won't tip.",
+      "ifNotYet": "Revisit g2-s04-l04. Draw something you've built, point to each part, and ask what would happen if it were a different shape.",
+      "standards": [
+        "K-2-ETS1-2"
+      ],
+      "lessons": [
+        "g2-s04-l04"
+      ]
+    },
+    {
+      "id": "g2-s04-check-04",
+      "prompt": "Give your child the smooth stone. Say: 'How might it have gotten this smooth? Was it fast or slow? What did we do that shows it?'",
+      "lookFor": "It was knocked and rubbed for a very long time, most likely in water. The sugar cubes in the jar lost their corners a bit at a time.",
+      "ifNotYet": "Revisit g2-s04-l02. Shake a new sugar cube and stop every 25 shakes to compare it with a fresh one.",
+      "standards": [
+        "2-ESS1-1"
+      ],
+      "lessons": [
+        "g2-s04-l02"
+      ]
+    },
+    {
+      "id": "g2-s04-check-05",
+      "prompt": "Show this table: bare hill, lost 12 spoons; hill with straw, lost 5 spoons; hill with grass, lost 2 spoons. Say: 'All of them had the same rain. What do the numbers tell you? The owner needs help by tomorrow. What would you tell them?'",
+      "lookFor": "Both ways helped, and grass worked best. But grass takes a long time to grow, so use straw now and plant grass as well.",
+      "ifNotYet": "Revisit g2-s04-l03. Measure two hills after the same rain and say which lost more, and by how much.",
+      "standards": [
+        "2-ESS2-1"
+      ],
+      "lessons": [
+        "g2-s04-l03"
+      ]
+    },
+    {
+      "id": "g2-s04-check-06",
+      "prompt": "Draw two walls from the side: one thin and tall, one wide at the bottom and narrow at the top. Say: 'Which would you build to hold back a river? Draw how the water pushes on it, and tell me why the shape helps.'",
+      "lookFor": "The one with the wide bottom, because it's hard to tip over, and the water pushes hardest near the bottom.",
+      "ifNotYet": "Revisit g2-s04-l04. Build both walls from clay and send the same flood at each.",
+      "standards": [
+        "K-2-ETS1-2"
+      ],
+      "lessons": [
+        "g2-s04-l04"
+      ]
+    },
+    {
+      "id": "g2-s04-check-07",
+      "prompt": "Say: 'My neighbor says that a volcano once grew in a farmer's field in a day. Could that be true? How would you check?'",
+      "lookFor": "Yes, it could: a new hill grew in a cornfield in Mexico. Check it in a book, on a science or museum site, or with a scientist, and see if they agree.",
+      "ifNotYet": "Revisit g2-s04-l01. Pick one surprising fact each week, and find it in two places.",
+      "standards": [
+        "2-ESS1-1"
+      ],
+      "lessons": [
+        "g2-s04-l01"
+      ]
+    },
+    {
+      "id": "g2-s04-check-m1",
+      "prompt": "Say: 'A river is wearing away its bank by one step every year. There's a barn 10 steps away. Is that a fast change or a slow one? What are two things the farmer could do?'",
+      "lookFor": "It's slow to watch, but in about 10 years it will reach the barn. The farmer could protect the bank, with plants or stones, or move the barn.",
+      "ifNotYet": "Revisit g2-s04-l02 and g2-s04-l03. Read the lighthouse story again and ask what was slow about it, and what people tried.",
+      "standards": [
+        "2-ESS1-1",
+        "2-ESS2-1"
+      ],
+      "lessons": [
+        "g2-s04-l02",
+        "g2-s04-l03"
+      ]
+    },
+    {
+      "id": "g2-s04-check-m2",
+      "prompt": "Say: 'Draw two plans to keep a playground from flooding: one that keeps the water out and one that gives it somewhere to go. Tell me how each shape works. Which would you choose, and what's not so good about it?'",
+      "lookFor": "A wall or bank, and a channel or pond, both labeled. A reason about shape for each, and a choice with one weak point.",
+      "ifNotYet": "Revisit g2-s04-l04. Test a wall and a channel with the same flood, and fill in one good and one bad point for each.",
+      "standards": [
+        "2-ESS2-1",
+        "K-2-ETS1-2"
+      ],
+      "lessons": [
+        "g2-s04-l04"
+      ]
+    }
+  ]
+}

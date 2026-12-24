@@ -1,0 +1,160 @@
+{
+  "id": "k3-r04-l04",
+  "order": 4,
+  "title": "Making writing better together",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 15,
+  "standards": ["W.K.5", "L.K.1.f"],
+  "objective": "With guidance, your child responds to a question or suggestion from you ('What kind of dog? Why do you like it?') by adding details to their drawing and words. In shared talk and writing, they expand a short sentence into a fuller one ('I like dogs.' becomes 'I like big dogs because they lick me.'), and they can tell which version tells more.",
+  "objectiveChild": "I can answer questions to add details and make my writing better.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "The read-aloud 'Leo Makes It Better' (in this lesson)",
+    "Teddy or any stuffed animal",
+    "A sheet of paper for Teddy's sign",
+    "Your child's opinion pages from their writing folder (lessons 1 to 3)",
+    "Sticky notes",
+    "A pencil",
+    "A colored pencil just for revising (a 'make it better' pencil)",
+    "12 small word cards and a few blank cards",
+    "A handful of dried beans",
+    "Three cards with the questions What kind? Where? Why?"
+  ],
+  "manipulatives": ["k3-pr-sentence-builder", "k3-pr-writing-paper"],
+  "vocabulary": [
+    {"word": "revise", "meaning": "To make your writing better after you write it."},
+    {"word": "add", "meaning": "To put in more."},
+    {"word": "caret", "meaning": "A little hat mark (^) that shows where new words go."},
+    {"word": "proud", "meaning": "The happy feeling when you did something well and worked hard."}
+  ],
+  "checks": [
+    {
+      "id": "k3-r04-l04-c1",
+      "prompt": "'Make this sentence better: I see a bird.'",
+      "lookFor": "Any expanded sentence, such as 'I see a little blue bird in the tree.'",
+      "ifNotYet": "Play Grow a Sentence out loud at meals for a few days, then try one more page revision with a single 'What kind?' question before the publishing lesson.",
+      "standards": ["W.K.5", "L.K.1.f"],
+      "milestone": "3 of 4 correct, including the revision of their own page."
+    },
+    {
+      "id": "k3-r04-l04-c2",
+      "prompt": "Read 'I like cake.' and 'I like chocolate cake with sprinkles.' 'Which one tells more?'",
+      "lookFor": "The second one.",
+      "ifNotYet": "Play Grow a Sentence out loud at meals for a few days, then try one more page revision with a single 'What kind?' question before the publishing lesson.",
+      "standards": ["W.K.5", "L.K.1.f"],
+      "milestone": "3 of 4 correct, including the revision of their own page."
+    },
+    {
+      "id": "k3-r04-l04-c3",
+      "prompt": "Ask a question about one of your child's pages, such as 'Who is with you?'",
+      "lookFor": "Your child adds a detail to the drawing or words.",
+      "ifNotYet": "Play Grow a Sentence out loud at meals for a few days, then try one more page revision with a single 'What kind?' question before the publishing lesson.",
+      "standards": ["W.K.5", "L.K.1.f"],
+      "milestone": "3 of 4 correct, including the revision of their own page."
+    },
+    {
+      "id": "k3-r04-l04-c4",
+      "prompt": "'What does a writer do to make writing better?'",
+      "lookFor": "Any sensible answer: add more, add details, answer questions, tell why.",
+      "ifNotYet": "Play Grow a Sentence out loud at meals for a few days, then try one more page revision with a single 'What kind?' question before the publishing lesson.",
+      "standards": ["W.K.5", "L.K.1.f"],
+      "milestone": "3 of 4 correct, including the revision of their own page."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r04-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Make It Better",
+        "instructions_parent": "Read each line to your child. For the short sentences, ask them the question in the box, they answer out loud in a full sentence, and draw the new detail; you write their new, longer sentence on the lines (or they write some words by sounds). For the last box, they pick a page from their writing folder and draw one thing they would add to it.",
+        "items": [
+          {"type": "free-text", "text": "Before: I like dogs."},
+          {
+            "type": "draw-box",
+            "prompt": "Make it better: What kind of dog? What does it do? Draw it. Tell me your new sentence.",
+            "lines": 2
+          },
+          {"type": "free-text", "text": "Before: I see a cat."},
+          {
+            "type": "draw-box",
+            "prompt": "Make it better: What color is the cat? What is it doing? Draw it. Tell me your new sentence.",
+            "lines": 2
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Pick a page from your writing folder. Draw one thing you will add to make it better.",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-sentence-builder", "k3-pr-writing-paper"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Which picture would add a detail to the writing? Tap it. The writing says: I like the park. Which detail could you add to show what you do there?",
+        "options": [{"picture": "slide"}, {"picture": "rocket"}, {"picture": "fish"}],
+        "answer": 0,
+        "hints": [
+          "What does the writing talk about?",
+          "Which picture tells more about that same thing?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The writing says: I like my dog. Which detail could you add to show what you play together?",
+        "options": [{"picture": "volcano"}, {"picture": "ball"}, {"picture": "crown"}],
+        "answer": 1,
+        "hints": [
+          "What does the writing talk about?",
+          "Which picture tells more about that same thing?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The writing says: I like winter. Which detail could you add?",
+        "options": [{"picture": "beach"}, {"picture": "sun"}, {"picture": "snowman"}],
+        "answer": 2,
+        "hints": [
+          "What does the writing talk about?",
+          "Which picture tells more about that same thing?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The writing says: I like breakfast. Which detail could you add to show what you eat?",
+        "options": [{"picture": "egg-fried"}, {"picture": "guitar"}, {"picture": "ladder"}],
+        "answer": 0,
+        "hints": [
+          "What does the writing talk about?",
+          "Which picture tells more about that same thing?"
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Make the sentence grow! Say it longer. Then listen back. I see a cat. What kind of cat? Say a longer sentence."
+      },
+      {"type": "say-aloud", "say": "I like ice cream. What flavor? Say a longer sentence."},
+      {"type": "say-aloud", "say": "I like the park. Why? Say your sentence with because."},
+      {
+        "type": "say-aloud",
+        "say": "Read your own writing out loud. Then say it again with one new detail."
+      },
+      {
+        "type": "draw",
+        "say": "Add details to make the picture tell more. Draw a house. Now add two details: who lives there and what the weather is."
+      },
+      {"type": "draw", "say": "Draw a dog. Now add what the dog is doing and where it is."},
+      {"type": "draw", "say": "Draw your favorite food. Now add who is eating it with you."},
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Grow a Sentence: Lay out a short sentence with the cards. Take turns asking a question (what kind? where? why?) and adding a word card or a blank card with a new word written on it. Read the sentence after each new card. How long can you make it and still have it make sense?"
+      }
+    ]
+  }
+}

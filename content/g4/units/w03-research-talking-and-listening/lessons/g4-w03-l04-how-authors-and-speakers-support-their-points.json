@@ -1,0 +1,159 @@
+{
+  "id": "g4-w03-l04",
+  "order": 4,
+  "title": "How authors and speakers support their points",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.4.9.b", "SL.4.3"],
+  "objective": "Your child finds the points an author makes in an article and the reasons and evidence behind each one, then writes a paragraph that explains how the author uses reasons and evidence to support the points, including which support is strong and which is weak. They do the same by ear: listening to a speech, they name the speaker's points and the reasons and evidence that back each one up.",
+  "objectiveChild": "I can find the reasons and evidence an author or a speaker uses to support a point, and write about how well they do it.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A cereal box or other food box with claims on it",
+    "The article Our Library Should Open on Sundays in this lesson, copied or printed in large type",
+    "The speech Trees for Our Playground in this lesson, for you to read aloud",
+    "Two highlighters in different colors",
+    "Scissors",
+    "A sheet of paper for a reason and evidence chart",
+    "Index cards",
+    "Lined paper",
+    "A pencil",
+    "A short opinion piece from a kids' magazine or newspaper, or a family member to give a short speech, for day 2"
+  ],
+  "vocabulary": [
+    {"word": "point", "meaning": "The main idea an author or speaker wants you to believe or understand."},
+    {"word": "reason", "meaning": "Why the author or speaker thinks the point is true."},
+    {"word": "evidence", "meaning": "Facts, numbers, examples or quotations that prove a reason."},
+    {"word": "speaker", "meaning": "The person giving a talk or speech out loud."},
+    {"word": "survey", "meaning": "Asking many people the same question and counting their answers."},
+    {"word": "strong support", "meaning": "Evidence a reader could check, such as a number someone counted or what an expert said."}
+  ],
+  "prerequisites": ["g4-w03-l03", "g4-r02-l07"],
+  "checks": [
+    {
+      "id": "g4-w03-l04-c1",
+      "prompt": "Say: 'Write a paragraph that explains how Maya supports her point in Our Library Should Open on Sundays. Name her point, two of her reasons, the evidence for each, and tell me which reason has the weakest support and why.'",
+      "lookFor": "A paragraph that names the point (the library should open on Sunday afternoons); two reasons with their evidence, such as the survey (74 of 120 families can only come on weekends) and the visitor count and the librarian's quotation (300 on Saturdays, about 110 on weekdays, a 20 minute wait for computers); and the third reason (Sunday is a great day to read; 'I love Sundays') named as weak because it has only a feeling, not evidence.",
+      "ifNotYet": "Make a reason and evidence chart together: one row per reason, with the evidence beside it. Ask 'Could you check this? Who counted it or said it?' Then write one sentence for each row.",
+      "standards": ["W.4.9.b"],
+      "milestone": "Explains in writing how an author uses reasons and evidence to support a point, and tells strong support from weak."
+    },
+    {
+      "id": "g4-w03-l04-c2",
+      "prompt": "Give a 1 minute speech your child hasn't heard, with two points, such as why your family should have a game night every week. Back one point with evidence (a number, an example or what someone said) and the other with only a feeling. Say: 'What were my two points? What reasons and evidence did I give for each?'",
+      "lookFor": "Both points named, the reason and evidence for the first point told back accurately, and the second point identified as having no real evidence, only a feeling.",
+      "ifNotYet": "Give the speech again, one point at a time. After each point, pause and ask 'Why did I say that's true? Did I give a fact, a number, an example or just a feeling?'",
+      "standards": ["SL.4.3"],
+      "milestone": "Identifies a speaker's points and the reasons and evidence given for each, by listening."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-w03-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How authors and speakers support their points",
+        "instructions_parent": "Your child uses Maya's article and Leo's speech for 1 to 6. For 7, give a short speech or read aloud a short opinion piece while your child takes notes; 8 uses the same piece.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "What is the difference between a reason and evidence? Give an example from Maya's article.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "At a town meeting about a skate park, Wen hears three things. Is each one evidence or a feeling? (a) \"The parks director counted 64 skaters on the library steps last Saturday.\" (b) \"Skate parks are the coolest.\" (c) \"A survey of 90 kids found that 52 would use it every week.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Maya's survey asked 120 families, and 74 said weekends were their only time. How many families did not say that?", "answer": "box", "work": 0.4},
+          {"type": "problem", "text": "Leo measured 120 degrees in the sun and 85 degrees in the shade. How much cooler was the shade, and which point does that support?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Which of Leo's points is supported by an example instead of a number? What is the example?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Farah says Maya's third reason is weak. Rewrite it so it has real evidence. What could Maya count, measure or ask?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Listen to a short speech by a family member (or have a grown-up read aloud a short opinion piece). Write each point and the reasons and evidence the speaker gave.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Write a paragraph that explains how the author of a short opinion piece (from a kids' magazine, or the speech in item 7) uses reasons and evidence to support their point. Say which support is strongest and which is weakest, and why.", "answer": "lines", "lines": 6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read the article Our Library Should Open on Sundays together, and read the speech Trees for Our Playground aloud, before this game. Your child finds a point, matches evidence to a reason, sorts evidence from feelings, finds the weakest support, does the same for the speech and picks a sentence that explains how an author uses evidence.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Authors and speakers make points. They back each point with reasons, and back each reason with evidence.",
+        "show": {"text": "Point. Reasons. Evidence."}
+      },
+      {
+        "type": "choose",
+        "say": "What is Maya's main point in her article?",
+        "options": [{"text": "Saturdays at the library are crowded."}, {"text": "The library should open on Sunday afternoons."}, {"text": "Maya loves Sundays."}],
+        "answer": 1,
+        "hints": [
+          "The point is the big idea the whole article is trying to convince you of. What does Maya want to change?",
+          "Crowded Saturdays is one reason. What is it a reason for?"
+        ],
+        "praise": "Yes! Every reason in the article is there to support that one point."
+      },
+      {
+        "type": "choose",
+        "say": "Maya's reason is: Saturdays are too crowded. Which evidence supports it?",
+        "options": [{"text": "On an average Saturday 300 people came in, and about 110 on a weekday."}, {"text": "Sunday is a great day for families to read together."}, {"text": "The library is for everyone."}],
+        "answer": 0,
+        "hints": [
+          "Evidence for crowding would show how many people come. Which option has numbers?",
+          "Two of these are ideas or feelings. Which one is something the librarian counted?"
+        ],
+        "praise": "Right. Numbers someone counted are strong evidence for the crowding reason."
+      },
+      {
+        "type": "sort",
+        "say": "Sort these. Is each one evidence you could check, or just a feeling?",
+        "bins": [{"text": "Evidence"}, {"text": "Just a feeling"}],
+        "items": [
+          {"text": "74 of 120 families said weekends are their only time.", "bin": 0},
+          {"text": "I love Sundays.", "bin": 1},
+          {"text": "The librarian said kids wait twenty minutes for a computer.", "bin": 0},
+          {"text": "Sundays are the best day.", "bin": 1},
+          {"text": "Under the tree the ground measured 85 degrees.", "bin": 0},
+          {"text": "Trees are really nice.", "bin": 1}
+        ],
+        "hints": [
+          "Could someone check it by counting, measuring or asking the person who said it?",
+          "Numbers, measurements and what someone said are evidence. Love, best and nice are feelings."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which of Maya's reasons has the weakest support?",
+        "options": [{"text": "Many families can only visit on weekends."}, {"text": "Saturdays are too crowded."}, {"text": "Sunday is a great day for families to read together."}],
+        "answer": 2,
+        "hints": [
+          "Look for the reason that has no numbers, no examples and no quotation behind it.",
+          "The first two reasons have a survey and a visitor count. What does the third reason have?"
+        ],
+        "praise": "Yes. The only support for that reason is Maya's feeling, so it is the weakest."
+      },
+      {
+        "type": "choose",
+        "say": "In his speech, Leo says the playground gets too hot. Which evidence did he give?",
+        "options": [{"text": "His class measured 120 degrees on the blacktop in the sun and 85 degrees under the tree."}, {"text": "Trees are homes for birds and squirrels."}, {"text": "Twenty-two students signed up to rake leaves."}],
+        "answer": 0,
+        "hints": [
+          "Which evidence is about heat?",
+          "Birds and raking support other points. Which evidence uses a thermometer?"
+        ],
+        "praise": "Right. Leo backed his point about heat with measurements his class took."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence best explains how Maya uses evidence?",
+        "options": [{"text": "Maya wrote about the library."}, {"text": "Maya supports her second reason with a visitor count and a quotation from the librarian, which a reader could check."}, {"text": "Maya's article is good."}],
+        "answer": 1,
+        "hints": [
+          "A good explanation names the reason, the evidence and why it works.",
+          "Which sentence tells what evidence Maya used and why it is strong?"
+        ],
+        "praise": "Yes. You named the reason, the evidence and why it convinces a reader."
+      },
+      {
+        "type": "done",
+        "say": "You found points, reasons and evidence by reading and by listening!",
+        "offscreen": "The next time you hear an ad, ask a grown-up: did they give evidence, or just a feeling?"
+      }
+    ]
+  }
+}

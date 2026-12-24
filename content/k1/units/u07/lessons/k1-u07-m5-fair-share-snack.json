@@ -1,0 +1,124 @@
+{
+  "id": "k1-u07-m5",
+  "order": 5,
+  "title": "Fair Share Snack",
+  "strand": "math",
+  "domain": "operations",
+  "week": 27,
+  "standards": ["K.CC.C.6"],
+  "skills": ["oa-fair-share", "cc-compare-groups"],
+  "objective": "Shares 4 or 6 snacks between two plates one at a time and checks that both have the same.",
+  "objectiveChild": "One for you, one for Teddy. Let's share our snack so it's fair!",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "2 small plates and 1 bowl",
+    "4 or 6 safe snack pieces your child has eaten before (or apple counters (to print))",
+    "a teddy or toy animal",
+    "feelings faces (to print)",
+    "music and pose cards (to print)"
+  ],
+  "manipulatives": ["counters", "pose-cards", "feelings-faces"],
+  "vocabulary": ["share", "fair", "same", "one for you", "none", "all gone"],
+  "review": ["k1-u02-m4", "k1-u06-m3", "k1-u06-m5"],
+  "prerequisites": ["k1-u02-m4", "k1-u06-m3", "k1-u06-m5"],
+  "checks": [
+    {
+      "id": "k1-u07-m5-check",
+      "prompt": "Run it during play on a review day, with counters or toy food. Put 4 in a bowl and two plates in front of your child. Say: \"Can you share these so it's fair? Same, or not the same?\"",
+      "lookFor": "on their own, they give one at a time to each plate until none are left, and say the plates are the same.",
+      "ifNotYet": "Not yet looks like: your child piles them up, or can't tell if they match. Share 2, then 4, with the chant, for a week. Keep it in review at 1, 3, 7 and 14 days, using 4 or 6 only.",
+      "standards": ["K.CC.C.6"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u07-m5.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Fair Share Plates",
+        "skill_ids": ["oa-fair-share", "cc-compare-groups"],
+        "instruction_for_parent": "Your child shares 4 or 6 counters onto the plates, one here, one there. Ask: Is it fair? No writing.",
+        "layout": "mat",
+        "items": [
+          {
+            "plates": 2,
+            "snack": "cracker",
+            "count": 4,
+            "task": "share 4 crackers, one for each plate"
+          },
+          {
+            "plates": 2,
+            "snack": "strawberry",
+            "count": 6,
+            "task": "share 6 strawberries, one at a time"
+          },
+          {"plates": [3, 3], "snack": "apple", "task": "same? point to each pair"},
+          {"plates": [2, 1], "snack": "cookie", "task": "not the same! who needs one more?"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. Today: sharing fairly, one at a time. Put two plates and a teddy out first.",
+    "screens": [
+      {
+        "type": "place",
+        "say": "One for Teddy. Put the apple on Teddy's plate.",
+        "hints": [
+          "Hmm, let's try again.",
+          "Teddy's plate is glowing. Slide it there.",
+          "Watch. One for Teddy. Now you slide it."
+        ],
+        "praise": "You gave one to Teddy.",
+        "parentCard": "Say it with your child: one for Teddy.",
+        "items": [{"picture": "apple", "name": "the apple"}],
+        "spots": [
+          {"picture": "teddy", "name": "Teddy"},
+          {"picture": "plate", "name": "Teddy's plate"}
+        ],
+        "answer": [1]
+      },
+      {
+        "type": "place",
+        "say": "One for you. Put the apple on your plate.",
+        "hints": [
+          "Hmm, let's try again.",
+          "Your plate is glowing. Slide it there.",
+          "Watch. One for you. Now you slide it."
+        ],
+        "praise": "One for Teddy, one for you. Fair!",
+        "parentCard": "Ask: Who gets the next one?",
+        "items": [{"picture": "apple", "name": "the apple"}],
+        "spots": [{"picture": "plate", "name": "your plate"}],
+        "answer": [0]
+      },
+      {
+        "type": "choose",
+        "say": "Which plates are fair? Tap the same ones.",
+        "hints": [
+          "Hmm, let's look again.",
+          "Look at each pair of plates. Do they match?",
+          "Two and two. The same! Tap these plates."
+        ],
+        "praise": "You found the fair plates. Two and two are the same.",
+        "parentCard": "Ask: How do you know they are the same?",
+        "options": [{"picture": "plates-2-and-2"}, {"picture": "plates-3-and-1"}],
+        "answer": 0
+      },
+      {
+        "type": "show",
+        "say": "The bowl is empty. None left. All gone!",
+        "hints": ["Let's listen again.", "Look in the bowl.", "None left. All gone!"],
+        "praise": "All gone! We shared them all.",
+        "parentCard": "Say all gone with your child and show empty hands.",
+        "show": {"picture": "bowl"}
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's share a real snack with Teddy.",
+        "offscreen": "Real snack share"
+      }
+    ]
+  }
+}

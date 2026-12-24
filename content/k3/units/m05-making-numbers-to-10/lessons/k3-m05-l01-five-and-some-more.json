@@ -1,0 +1,265 @@
+{
+  "id": "k3-m05-l01",
+  "order": 1,
+  "title": "Five and some more",
+  "strand": "math",
+  "domain": "Math",
+  "week": 14,
+  "standards": ["K.CC.B.5", "K.OA.A.3"],
+  "objective": "Your child counts out 6 to 10 objects onto a ten frame with a full row of 5 first, then says each number as '5 and some more' (8 is 5 and 3) without counting from 1, shows the same numbers on their fingers (one full hand and some more), and records them as 5 + 3 = 8.",
+  "objectiveChild": "I can see 6, 7, 8, 9 and 10 as 5 and some more.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Ten frame mat (two for the game)",
+    "Dot cards 6 to 10 (the ten-frame ones)",
+    "A bowl of about 25 small snacks",
+    "A plate",
+    "A napkin",
+    "Two-color counters (or 10 beans or buttons in two colors)",
+    "Paper",
+    "Pencil",
+    "The ace, 2 and 3 cards from a deck of playing cards"
+  ],
+  "manipulatives": ["k3-pr-ten-frame", "k3-pr-counters", "k3-pr-dot-cards"],
+  "vocabulary": [
+    {"word": "ten frame", "meaning": "A box with 10 spaces, 2 rows of 5."},
+    {"word": "and some more", "meaning": "A full group of 5, plus a few extra."},
+    {"word": "equals", "meaning": "Is the same amount as."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m05-l01-c1",
+      "prompt": "'Count out 8 blocks for me.'",
+      "lookFor": "Exactly 8, stopping at 8",
+      "ifNotYet": "Play Don't Spill the Frame and the finger version for one more day before Breaking apart 5.",
+      "standards": ["K.CC.B.5", "K.OA.A.3"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-m05-l01-c2",
+      "prompt": "Flash a ten-frame card showing 6. 'How many?'",
+      "lookFor": "6 (5 and 1)",
+      "ifNotYet": "Play Don't Spill the Frame and the finger version for one more day before Breaking apart 5.",
+      "standards": ["K.CC.B.5", "K.OA.A.3"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-m05-l01-c3",
+      "prompt": "'9 is 5 and how many more?'",
+      "lookFor": "4",
+      "ifNotYet": "Play Don't Spill the Frame and the finger version for one more day before Breaking apart 5.",
+      "standards": ["K.CC.B.5", "K.OA.A.3"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-m05-l01-c4",
+      "prompt": "Point to 5 + 2 = __ on paper. 'What goes here?'",
+      "lookFor": "7",
+      "ifNotYet": "Play Don't Spill the Frame and the finger version for one more day before Breaking apart 5.",
+      "standards": ["K.CC.B.5", "K.OA.A.3"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m05-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Five and Some More",
+        "instructions_parent": "Read each line to your child. On the ten frames, they color the top row red first, then the extra dots yellow, and write the missing number. Point to the 5 in each equation and say 'the full row'.",
+        "items": [
+          {
+            "type": "fill-frame",
+            "number": 7,
+            "frame": "ten",
+            "prompt": "Color 7. Top row red, the rest yellow. 7 = 5 + __"
+          },
+          {
+            "type": "fill-frame",
+            "number": 9,
+            "frame": "ten",
+            "prompt": "Color 9. Top row red, the rest yellow. 9 = 5 + __"
+          },
+          {"type": "count-circle", "picture": "apple", "count": 8, "choices": [7, 8, 9]},
+          {"type": "equation-blanks", "expression": "5 + 3 = __", "picture": "star"},
+          {"type": "equation-blanks", "expression": "5 + 5 = __", "picture": "star"},
+          {
+            "type": "draw-box",
+            "prompt": "Draw 5 balloons and 1 more. How many balloons? Write it.",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-ten-frame", "k3-pr-counters", "k3-pr-dot-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "count",
+        "say": "Quick look! How many? Use the full row of 5 to help.",
+        "picture": "apple",
+        "count": 7,
+        "options": [6, 7, 8],
+        "answer": 7,
+        "arrangement": "ten-frame",
+        "hints": [
+          "Look at the top row. Is it full? A full row is 5.",
+          "Start at 5 and count on the ones in the bottom row. What number do you land on?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Quick look! How many? Use the full row of 5 to help.",
+        "picture": "star",
+        "count": 9,
+        "options": [8, 9, 10],
+        "answer": 9,
+        "arrangement": "ten-frame",
+        "hints": [
+          "Look at the top row. Is it full? A full row is 5.",
+          "Start at 5 and count on the ones in the bottom row. What number do you land on?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Quick look! How many? Use the full row of 5 to help.",
+        "picture": "ball",
+        "count": 6,
+        "options": [5, 6, 7],
+        "answer": 6,
+        "arrangement": "ten-frame",
+        "hints": [
+          "Look at the top row. Is it full? A full row is 5.",
+          "Start at 5 and count on the ones in the bottom row. What number do you land on?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Quick look! How many? Use the full row of 5 to help.",
+        "picture": "strawberry",
+        "count": 10,
+        "options": [9, 10, 8],
+        "answer": 10,
+        "arrangement": "ten-frame",
+        "hints": [
+          "Look at the top row. Is it full? A full row is 5.",
+          "Start at 5 and count on the ones in the bottom row. What number do you land on?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Quick look! How many? Use the full row of 5 to help.",
+        "picture": "cookie",
+        "count": 8,
+        "options": [7, 8, 9],
+        "answer": 8,
+        "arrangement": "ten-frame",
+        "hints": [
+          "Look at the top row. Is it full? A full row is 5.",
+          "Start at 5 and count on the ones in the bottom row. What number do you land on?"
+        ]
+      },
+      {
+        "type": "build",
+        "say": "Fill the top row with 5 red. The rest are yellow. Make 6.",
+        "target": 6,
+        "container": "ten-frame",
+        "item": "counter",
+        "twoColor": true,
+        "firstPart": 5,
+        "hints": [
+          "Put 5 red counters in first. Is the top row full now?",
+          "Now add yellow and count on from 5. Stop when you say 6. How many yellow did you add?"
+        ]
+      },
+      {
+        "type": "build",
+        "say": "Make 8. Put 5 red first, then yellow.",
+        "target": 8,
+        "container": "ten-frame",
+        "item": "counter",
+        "twoColor": true,
+        "firstPart": 5,
+        "hints": [
+          "Put 5 red counters in first. Is the top row full now?",
+          "Now add yellow and count on from 5. Stop when you say 8. How many yellow did you add?"
+        ]
+      },
+      {
+        "type": "build",
+        "say": "Make 9. Put 5 red first, then yellow.",
+        "target": 9,
+        "container": "ten-frame",
+        "item": "counter",
+        "twoColor": true,
+        "firstPart": 5,
+        "hints": [
+          "Put 5 red counters in first. Is the top row full now?",
+          "Now add yellow and count on from 5. Stop when you say 9. How many yellow did you add?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Five and some more. How many in all?",
+        "a": 5,
+        "b": 2,
+        "op": "+",
+        "options": [6, 7, 8],
+        "answer": 7,
+        "picture": "duck",
+        "hints": [
+          "Count the pictures. How many are in the first group? Hold up 5 fingers.",
+          "Now put up 2 more and count on from 5. How many fingers are up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Five and some more. How many in all?",
+        "a": 5,
+        "b": 4,
+        "op": "+",
+        "options": [8, 9, 10],
+        "answer": 9,
+        "picture": "duck",
+        "hints": [
+          "Count the pictures. How many are in the first group? Hold up 5 fingers.",
+          "Now put up 4 more and count on from 5. How many fingers are up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Five and some more. How many in all?",
+        "a": 5,
+        "b": 1,
+        "op": "+",
+        "options": [5, 6, 7],
+        "answer": 6,
+        "picture": "duck",
+        "hints": [
+          "Plus one means just one more. Say 5. What comes next?",
+          "Hold up 5 fingers. Put up one more. How many now?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Five and some more. How many in all?",
+        "a": 5,
+        "b": 5,
+        "op": "+",
+        "options": [9, 10, 11],
+        "answer": 10,
+        "picture": "duck",
+        "hints": [
+          "This is a double: 5 and 5. Can you show 5 on each hand?",
+          "Now count all the fingers you are holding up. How many?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Count it out: Flip a number card. Your child counts out that many snacks onto the ten frame, top row first, and says it as '5 and some more'. They eat one snack after every round (or take a toy)."
+      }
+    ]
+  }
+}

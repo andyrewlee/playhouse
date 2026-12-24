@@ -1,0 +1,137 @@
+{
+  "id": "g1-m05-l02",
+  "order": 2,
+  "title": "Compare two lengths with a third thing",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["1.MD.A.1", "MP3"],
+  "objective": "Your child compares two things that can't be put side by side, such as a table and a doorway, by using a third thing such as a piece of string. They also reason with length facts: if the rope is longer than the string and the string is longer than the pencil, then the rope is longer than the pencil.",
+  "objectiveChild": "I can use a string to compare two things that can't sit side by side.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A ball of string or yarn",
+    "Scissors for the grown-up",
+    "Masking tape",
+    "Two big things that can't be moved side by side, such as a bed and a couch",
+    "Index cards",
+    "2 sticky notes",
+    "A pencil and paper"
+  ],
+  "vocabulary": [
+    {"word": "compare", "meaning": "Look at two things to see how they are the same or different."},
+    {"word": "longer than", "meaning": "Goes farther from end to end than the other thing."},
+    {"word": "shorter than", "meaning": "Does not go as far as the other thing."},
+    {"word": "as long as", "meaning": "The same length."}
+  ],
+  "prerequisites": ["g1-m05-l01"],
+  "checks": [
+    {
+      "id": "g1-m05-l02-c1",
+      "prompt": "Say: 'Is the table longer or shorter than the doorway is wide? We can't move the table. How can you find out?' Hand your child the string, and do any cutting yourself.",
+      "lookFor": "Your child makes the string as long as one thing, carries it to the other, and says which is longer from where the string ends.",
+      "ifNotYet": "Play String Snake (in this lesson's hands-on activities) for a few days, saying aloud each time: 'The string is as long as the table. Now let's see the door.'",
+      "standards": ["1.MD.A.1"],
+      "milestone": "Both checks right on one day, with a reason."
+    },
+    {
+      "id": "g1-m05-l02-c2",
+      "prompt": "Say: 'The scarf is longer than the sock. The sock is longer than the spoon. Which is longer, the scarf or the spoon? How do you know?'",
+      "lookFor": "The scarf, because it is longer than the sock and the sock is longer than the spoon.",
+      "ifNotYet": "Lay out a real scarf, sock and spoon in order and say the two facts while pointing. Then hide them and ask again. Repeat with other sets for a week.",
+      "standards": ["1.MD.A.1"],
+      "milestone": "Both checks right on one day, with a reason."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-m05-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Compare two lengths with a third thing",
+        "instructions_parent": "Read each problem aloud. For 1 to 3, your child uses real string to compare and then circles the answer. For 4 to 8, they can use cards or a quick drawing.",
+        "items": [
+          {"type": "choice", "text": "Cut a string as long as your arm. Is the kitchen chair taller or shorter than your arm is long?", "choices": ["taller", "shorter"]},
+          {"type": "choice", "text": "Cut a string as long as the couch. Is the couch longer or shorter than the rug?", "choices": ["longer", "shorter"]},
+          {"type": "choice", "text": "Is the window wider than the door? Use one string to find out.", "choices": ["yes", "no"]},
+          {"type": "choice", "text": "A kite tail is longer than a jump rope. The jump rope is longer than a shoelace. Which is longer, the kite tail or the shoelace?", "choices": ["the kite tail", "the shoelace"]},
+          {"type": "choice", "text": "Nikolai's toothbrush is shorter than his hairbrush. The hairbrush is shorter than the broom. Which is the shortest?", "choices": ["the toothbrush", "the hairbrush", "the broom"]},
+          {"type": "choice", "text": "Dad cuts a string as long as the bed. The string is longer than the rug. Which is longer, the bed or the rug?", "choices": ["the bed", "the rug"]},
+          {"type": "problem", "text": "Zainab's paper chain is longer than Hiroshi's. Hiroshi's chain is longer than Nikolai's. Put the three chains in order from longest to shortest.", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "A string is as long as the new bookshelf. Held across the closet door, the string reaches all the way with some left over. Which is longer, the bookshelf or the door?", "choices": ["the bookshelf", "the door"]}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "We can't put a table beside a door. A string can help us compare them.", "show": {"text": "table, string, door"}},
+      {
+        "type": "choose",
+        "say": "Ana wants to know if the couch is longer than the doorway is wide. The couch is too heavy to move. What can Ana use?",
+        "options": [{"text": "A guess"}, {"text": "A string as long as the couch"}, {"text": "A song"}],
+        "answer": 1,
+        "hints": [
+          "Ana can't move the couch. What could she carry to the doorway instead?",
+          "Something as long as the couch, that is easy to carry. Which choice is that?"
+        ],
+        "praise": "Yes. The string carries the couch's length to the door."
+      },
+      {
+        "type": "choose",
+        "say": "The string is as long as the table. The string does not reach all the way across the door. Which is longer, the table or the door?",
+        "options": [{"text": "The table"}, {"text": "The door"}],
+        "answer": 1,
+        "hints": [
+          "The string and the table are the same length. Did the string reach across the door?",
+          "The door goes farther than the string. So the door goes farther than the table too. Which one is longer?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The rope is longer than the scarf. The scarf is longer than the sock. Which one is the longest?",
+        "options": [{"text": "Rope"}, {"text": "Scarf"}, {"text": "Sock"}],
+        "answer": 0,
+        "hints": [
+          "Picture them lined up. Which one is longer than the scarf?",
+          "The scarf is longer than the sock, and something is longer than the scarf. Which is that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mia's string is longer than Sam's string. Sam's string is longer than Lee's string. Whose string is the shortest?",
+        "options": [{"text": "Mia"}, {"text": "Sam"}, {"text": "Lee"}],
+        "answer": 2,
+        "hints": [
+          "Sam's string is longer than someone's string. Whose?",
+          "Mia's is longer than Sam's, and Sam's is longer than that one. So which one is shorter than both?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "The sock is shorter than the scarf. The scarf is shorter than the rope. Put them in order from shortest to longest.",
+        "items": [{"text": "sock"}, {"text": "scarf"}, {"text": "rope"}],
+        "hints": [
+          "Which one is shorter than the scarf? That one goes first.",
+          "The scarf is shorter than one thing. That thing goes last."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A stick is longer than the string. The string is longer than the pencil. Is the stick longer or shorter than the pencil?",
+        "options": [{"text": "Longer"}, {"text": "Shorter"}],
+        "answer": 0,
+        "hints": [
+          "Which goes farther, the stick or the string? And the string or the pencil?",
+          "The stick beats the string, and the string beats the pencil. So does the stick beat the pencil?"
+        ],
+        "praise": "You used the string in the middle to compare the stick and the pencil."
+      },
+      {
+        "type": "done",
+        "say": "You compared lengths with a helper in the middle.",
+        "offscreen": "Cut a string as long as your bed. Carry it around the house. Find something longer and something shorter than your bed."
+      }
+    ]
+  }
+}

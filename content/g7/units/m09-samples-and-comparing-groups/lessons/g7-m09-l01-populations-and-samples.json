@@ -1,0 +1,153 @@
+{
+  "id": "g7-m09-l01",
+  "order": 1,
+  "title": "Populations and samples",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.SP.A.1", "MP3"],
+  "objective": "Your child names the population and the sample in a statistical study, and judges whether a sample is likely to represent its population. They explain that a conclusion about a population holds only when the sample represents it, that a big sample chosen in a biased way is still biased, and that random sampling tends to give samples that look like the population.",
+  "objectiveChild": "I can tell the population from the sample and explain whether a sample is likely to represent the population.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Index cards and a marker",
+    "A clear jar or a plastic container with a lid",
+    "About 30 pennies",
+    "About 30 other coins or dry beans of another color",
+    "Two colored pencils",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "population", "meaning": "The whole group you want to learn about, such as every student in a school."},
+    {"word": "sample", "meaning": "The part of the population you actually study or ask."},
+    {"word": "census", "meaning": "A study that collects data from every member of the population."},
+    {"word": "representative sample", "meaning": "A sample that looks like the population in the ways that matter for the question."},
+    {"word": "biased sample", "meaning": "A sample chosen in a way that leans toward some kinds of members, so it gives a lopsided answer."},
+    {"word": "random sample", "meaning": "A sample chosen so that every member of the population has the same chance of being picked."}
+  ],
+  "prerequisites": ["g6-m12-l01", "g6-m13-l05"],
+  "checks": [
+    {
+      "id": "g7-m09-l01-c1",
+      "prompt": "Say: 'A town wants to know how many of its residents would like a new skate park. They ask 80 customers at the skate shop. What is the population? What is the sample? Will the results likely represent the population?'",
+      "lookFor": "The population is all the town's residents. The sample is the 80 skate shop customers. It is likely biased: people who shop at a skate shop are more likely to want a skate park, so the survey would probably overestimate support.",
+      "ifNotYet": "Ask 'Who do we want to know about? Who did we actually ask?' and write the two groups on two cards. Then ask 'Is anyone in the town less likely to be at the skate shop?' Name the population and sample for one news headline or survey a day for a week.",
+      "standards": ["7.SP.A.1"],
+      "milestone": "Names both groups and explains the bias with who is more likely to be in the sample."
+    },
+    {
+      "id": "g7-m09-l01-c2",
+      "prompt": "Say: 'A school with 800 students wants a sample of 40. Which way gives a random sample: the 40 students in the library at lunch, 40 different numbers from 1 to 800 picked by a computer and matched to the school list, or the first 40 students to answer an email? Convince me.'",
+      "lookFor": "The computer-picked numbers, because every student on the list has the same chance of being chosen. Library students are a convenience sample, and email answerers chose themselves, so some kinds of students are more likely to be in those samples.",
+      "ifNotYet": "For each method, ask 'Could a student who never goes to the library be picked? Could a student who doesn't check email be picked?' Sort three methods a day for a week into 'every student has the same chance' and 'some are more likely'.",
+      "standards": ["7.SP.A.1"],
+      "milestone": "Picks the random method and explains it with equal chances."
+    },
+    {
+      "id": "g7-m09-l01-c3",
+      "prompt": "Say: 'A random sample of 60 students and a website poll answered by 400 students give different answers about how much homework students have. Which would you trust more to describe all the students? Why doesn't the bigger number win?'",
+      "lookFor": "The random sample of 60. The 400 students chose to answer, so the poll may lean toward students with strong feelings about homework. A big sample chosen in a biased way is still biased; size doesn't fix who is left out.",
+      "ifNotYet": "Retell the 1936 magazine poll from Day 1 and ask 'Did 2 million ballots help?' Then compare one big volunteer sample and one small random sample in a made-up story each day for a week.",
+      "standards": ["7.SP.A.1", "MP3"],
+      "milestone": "Chooses the random sample and explains that size can't fix bias."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m09-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Populations and samples",
+        "instructions_parent": "Your child answers in full sentences. Where a problem asks for the population and the sample, they can mark them P and S in the problem text first.",
+        "items": [
+          {"type": "problem", "text": "A juice company tests 20 bottles from each day's batch of 5,000 bottles to check the taste. Name the population and the sample.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A coach wants to know how many hours the 120 students in the after-school sports program practice each week. She asks the 15 students on the basketball team. Name the population and the sample. Is the sample likely biased?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Why might a factory test a sample of its light bulbs instead of every bulb?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A radio host asks listeners to call in and say whether the city should build a new stadium. 900 people call, and 80% say no. Is this sample likely to represent the city's adults? Explain.", "answer": "lines", "lines": 3},
+          {"type": "choice", "text": "Which of these is a random sample of 30 of the 450 seventh graders in a district?", "choices": ["(a) the 30 seventh graders in one homeroom", "(b) 30 names drawn from a bag holding all 450 names", "(c) the first 30 seventh graders who reply to a text"]},
+          {"type": "problem", "text": "To learn how far students live from school, Tevita asks the 25 students who ride the same bus. Name one way this sample could be biased.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A website poll gets 5,000 answers, and a random sample asks 200 people. Which is more likely to represent the population? Why?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A random sample of 50 Maple students has 28 girls, but the school is half girls and half boys. Does this mean the sampling was done wrong? Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A store wants to know how satisfied its customers are. It hands a survey to every 10th customer who walks out the door all day. Is this a reasonable sample? What could still go wrong?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Rewrite the coach's sample in problem 2 so that it is much more likely to represent the 120 students.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A population is the whole group you want to know about. A sample is the part you actually ask. A random sample gives every member the same chance to be picked, so it tends to look like the population.", "show": [{"text": "Population: all 600 Maple students"}, {"text": "Sample: 50 students"}, {"text": "Random: every student has the same chance"}]},
+      {
+        "type": "choose",
+        "say": "The student council asks: how many hours do Maple Middle School students sleep on a school night? What is the population?",
+        "options": [{"text": "The 50 students the council asks"}, {"text": "Every middle school student in the country"}, {"text": "All 600 Maple Middle School students"}],
+        "answer": 2,
+        "hints": [
+          "The population is the whole group the question is about. Read the question again: whose sleep does it ask about?",
+          "The question names one school. Is it about only the students who get asked, or about everyone at that school?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The council draws 50 names from a box holding all 600 names and asks those students. What is the sample?",
+        "options": [{"text": "The 50 students whose names were drawn"}, {"text": "All 600 students"}, {"text": "The student council"}],
+        "answer": 0,
+        "hints": [
+          "The sample is the part of the population that actually gets studied. Who actually answers the question?",
+          "Only some names come out of the box. Which students are those?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each way of choosing 50 Maple students: likely to represent all 600 students, or likely biased?",
+        "bins": [{"text": "Likely represents all 600"}, {"text": "Likely biased"}],
+        "items": [
+          {"text": "Draw 50 names from a box holding all 600 names", "bin": 0},
+          {"text": "Ask the 50 students on the cross-country team", "bin": 1},
+          {"text": "Use the first 50 answers to an online survey", "bin": 1},
+          {"text": "Pick 50 numbers at random from 1 to 600 and match them to the school list", "bin": 0},
+          {"text": "Ask the 50 students in the library before school", "bin": 1}
+        ],
+        "hints": [
+          "For each way, ask: does every student have the same chance of being chosen?",
+          "A team, a room or a group of volunteers holds only some kinds of students. Which ways reach into the whole list?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why might the cross-country team give a poor estimate of how long all Maple students sleep?",
+        "options": [{"text": "50 students is too many to ask"}, {"text": "Runners may sleep differently from other students, so the sample doesn't look like the population"}, {"text": "The runners would all give the same answer"}],
+        "answer": 1,
+        "hints": [
+          "A sample works when it looks like the population. Is the team like the whole school in its habits?",
+          "Athletes often have early practices and may go to bed at different times. How could that change the answer?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "To learn what all 600 students think of a new schedule, which sample should the council trust more?",
+        "options": [{"text": "300 students who chose to answer a poll on the school website"}, {"text": "60 students picked at random from the full list"}, {"text": "They are equally good, because both are samples"}],
+        "answer": 1,
+        "hints": [
+          "Who decides who is in each sample? In the website poll, who chooses to answer?",
+          "Students with strong feelings are more likely to answer a poll. Does a bigger number fix that, or does the random way avoid it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Is a random sample guaranteed to match the population exactly?",
+        "options": [{"text": "No, but random sampling tends to give samples that look like the population"}, {"text": "Yes, a random sample always matches exactly"}, {"text": "No, so random samples are no better than any other kind"}],
+        "answer": 0,
+        "hints": [
+          "If you draw 50 names twice, will you get the exact same 50 names?",
+          "Random samples differ a little from each other, but nothing pushes them toward one kind of student. Which choice says both of those things?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You named populations and samples and judged which samples can speak for the whole group.",
+        "offscreen": "Find a survey or poll in the news or on a cereal box. Who was the population? Who was in the sample? Could the sample be biased?"
+      }
+    ]
+  }
+}

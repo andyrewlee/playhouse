@@ -1,0 +1,164 @@
+{
+  "id": "g4-w01-l03",
+  "order": 3,
+  "title": "Linking words and concluding an opinion piece",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.4.1.c", "W.4.1.d"],
+  "objective": "Your child links the opinion, the reasons and the evidence with words and phrases that show how the ideas connect, such as in order to, in addition, for instance and as a result. Your child ends the piece with a concluding statement or section that goes back to the opinion, sums up the reasons and adds nothing new, and finishes a whole opinion piece.",
+  "objectiveChild": "I can link my opinion and reasons with words like in order to, in addition and for instance, and end with a conclusion that goes back to my opinion.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The model piece Every Kid Should Learn to Play Chess in this lesson, copied or printed in large type",
+    "4 index cards",
+    "4 strips of paper",
+    "A marker",
+    "A highlighter or colored pencil",
+    "Lined paper",
+    "A pencil",
+    "Your child's outline and reason paragraph from lessons 1 and 2",
+    "The model piece Kids Need an Hour of Active Play Every Day from lesson 2"
+  ],
+  "vocabulary": [
+    {"word": "linking words", "meaning": "Words and phrases that show how ideas connect, such as in addition, for instance and as a result."},
+    {"word": "in addition", "meaning": "A phrase that adds one more reason or idea."},
+    {"word": "for instance", "meaning": "A phrase that brings in an example, like for example."},
+    {"word": "in order to", "meaning": "A phrase that tells the goal, what you do something for."},
+    {"word": "as a result", "meaning": "A phrase that tells what happened because of something."},
+    {"word": "concluding section", "meaning": "The last paragraph of a piece. In an opinion piece it goes back to the opinion and sums up the reasons."}
+  ],
+  "prerequisites": ["g4-w01-l02"],
+  "checks": [
+    {
+      "id": "g4-w01-l03-c1",
+      "prompt": "Say these sentences and ask your child to fill each blank with in order to, in addition, for instance or as a result: 'Kids should learn to ride a bike. ___, they could ride to the park with friends.' '___ stay safe, every rider needs a helmet.' 'Biking is good exercise. ___, it doesn't need any gas.' 'I practiced every day for a week. ___, I can ride without training wheels now.'",
+      "lookFor": "For instance, In order to, In addition, As a result, in that order, and your child can say what job each one does (example, goal, adds one more, result).",
+      "ifNotYet": "Lay out the four cards with their jobs written under them: example, goal, one more, what happened. For each blank, ask 'What is this sentence doing?' and let your child choose the card that does that job.",
+      "standards": ["W.4.1.c"],
+      "milestone": "Chooses the linking phrase that fits how two ideas connect, and explains its job."
+    },
+    {
+      "id": "g4-w01-l03-c2",
+      "prompt": "Read aloud Kids Need an Hour of Active Play Every Day from lesson 2 without its last paragraph. Say: 'Write a new concluding section for Priya's piece.'",
+      "lookFor": "A concluding section that goes back to Priya's opinion in new words, sums up all three reasons (a stronger body, better sleep, friends) and adds no new reason. A final thought or call to action is a plus.",
+      "ifNotYet": "Your child lists the three reasons on fingers first, then says the opinion in new words. Write those two things down, and your child adds one last sentence telling the reader what to do.",
+      "standards": ["W.4.1.d"],
+      "milestone": "Writes a conclusion that restates the opinion and sums up every reason with nothing new."
+    },
+    {
+      "id": "g4-w01-l03-c3",
+      "prompt": "Say: 'Finish your opinion piece from lessons 1 and 2. Give each reason its own paragraph with facts and details, link your ideas with at least three different linking words or phrases, and end with a concluding section.'",
+      "lookFor": "A complete opinion piece: the introduction, a paragraph for each reason with evidence, at least three different linking words or phrases each used for its job, and a concluding section that restates the opinion and sums up the reasons.",
+      "ifNotYet": "Before writing, your child writes the linking phrase they'll use at the start of each paragraph on the outline. Finish one paragraph a day, then write the conclusion last.",
+      "standards": ["W.4.1.c", "W.4.1.d"],
+      "milestone": "Completes an opinion piece with linked reasons and a concluding section, without help."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-w01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Linking words and concluding an opinion piece",
+        "instructions_parent": "Read each item aloud if it helps. Your child circles an answer or writes on the lines, as the item says. For problem 9, your child continues their own opinion piece from Day 1; extra lined paper may help.",
+        "items": [
+          {"type": "choice", "text": "Which phrase gives an example?", "choices": ["in addition", "for instance"]},
+          {"type": "choice", "text": "Which phrase tells what happened because of something?", "choices": ["as a result", "in order to"]},
+          {"type": "problem", "text": "Fill the blank: \"___ catch the 7:40 bus, Nia lays out tomorrow's clothes every night.\"", "answer": "none"},
+          {"type": "problem", "text": "Fill the blank: \"Reading every night builds your vocabulary. ___, it helps you fall asleep.\"", "answer": "none"},
+          {"type": "problem", "text": "Fill the blank: \"The Riverside Otters practiced passing all week. ___, they won Saturday's game 3 to 1.\"", "answer": "none"},
+          {"type": "problem", "text": "Fill the blank: \"Kids can help at home in many ways. ___, Arjun folds the laundry and sets the table every night.\"", "answer": "none"},
+          {"type": "choice", "text": "Which is the stronger concluding statement for a piece arguing that families should have a game night?", "choices": ["(a) \"Game night is on Fridays.\"", "(b) \"Because game night brings families together, gets everyone laughing and gives kids a break from screens, every family should try one.\""]},
+          {"type": "problem", "text": "This conclusion has a problem: \"That's why kids should learn chess. Also, chess was invented a very long time ago.\" What's wrong, and how would you fix it?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Finish the other body paragraphs of your opinion piece, using at least one linking phrase in each.", "answer": "lines", "lines": 8}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Every Kid Should Learn to Play Chess together before this game. Your child picks the linking phrase that fits each pair of ideas, sorts what belongs in a conclusion and chooses the best concluding statement.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Linking words show how ideas connect. In addition adds one more. For instance gives an example. In order to tells the goal. As a result tells what happened.",
+        "show": {"text": "in addition   for instance   in order to   as a result"}
+      },
+      {
+        "type": "choose",
+        "say": "Chess teaches you to plan ahead. ___, before I move my knight, I check whether it could be captured. Which phrase fits?",
+        "options": [{"text": "For instance"}, {"text": "In addition"}, {"text": "In order to"}],
+        "answer": 0,
+        "hints": [
+          "The second sentence shows one time Marcus planned ahead. Is it a new reason, or an example?",
+          "Which phrase brings in an example?"
+        ],
+        "praise": "Yes! The knight is an example of planning ahead, so for instance fits."
+      },
+      {
+        "type": "choose",
+        "say": "Chess teaches you to plan ahead. ___, it teaches patience. Which phrase fits?",
+        "options": [{"text": "For instance"}, {"text": "In addition"}, {"text": "In order to"}],
+        "answer": 1,
+        "hints": [
+          "Patience is a whole new reason. Which phrase adds one more?",
+          "Read the sentence with each phrase. Which one sounds like it's adding?"
+        ],
+        "praise": "Right. In addition adds a second reason."
+      },
+      {
+        "type": "choose",
+        "say": "___ win, you have to think about your opponent's next move. Which phrase fits?",
+        "options": [{"text": "As a result"}, {"text": "For instance"}, {"text": "In order to"}],
+        "answer": 2,
+        "hints": [
+          "Winning is the goal here. Which phrase tells the goal?",
+          "Which phrase can go right before a doing word like win?"
+        ],
+        "praise": "Yes. In order to tells the goal: what you have to do to win."
+      },
+      {
+        "type": "choose",
+        "say": "I stopped rushing my moves. ___, I lose my queen much less often. Which phrase fits?",
+        "options": [{"text": "As a result"}, {"text": "In order to"}, {"text": "For instance"}],
+        "answer": 0,
+        "hints": [
+          "Losing the queen less often happened because Marcus stopped rushing. Is it a goal, an example or a result?",
+          "Which phrase tells what happened because of something?"
+        ],
+        "praise": "Right! As a result shows that one thing caused the other."
+      },
+      {
+        "type": "sort",
+        "say": "Which sentences belong in the conclusion of Marcus's chess piece?",
+        "bins": [{"text": "Belongs in the conclusion"}, {"text": "Doesn't belong there"}],
+        "items": [
+          {"text": "For these reasons, every kid should have the chance to learn chess.", "bin": 0},
+          {"text": "Ask someone in your family to teach you.", "bin": 0},
+          {"text": "Chess pieces can be made of wood or plastic.", "bin": 1},
+          {"text": "Here's a new reason: chess helps you learn to read.", "bin": 1}
+        ],
+        "hints": [
+          "A conclusion goes back to the opinion and wraps up. Does the sentence add something new?",
+          "A new reason or a new fact belongs in the body, not the conclusion."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the best concluding statement for Marcus's piece?",
+        "options": [{"text": "A chessboard has 64 squares."}, {"text": "Planning ahead, patience and time with people you love are three great reasons for every kid to learn chess."}, {"text": "Checkers is fun, too."}],
+        "answer": 1,
+        "hints": [
+          "A concluding statement goes back to the opinion. Which one mentions the opinion?",
+          "Which one sums up all three reasons without adding anything new?"
+        ],
+        "praise": "Yes. It goes back to the opinion and sums up all three reasons."
+      },
+      {
+        "type": "done",
+        "say": "You linked reasons with the right phrases and wrote strong conclusions!",
+        "offscreen": "Tell a grown-up your opinion about the best board game, with one reason, for instance and an example, and a one-sentence conclusion."
+      }
+    ]
+  }
+}

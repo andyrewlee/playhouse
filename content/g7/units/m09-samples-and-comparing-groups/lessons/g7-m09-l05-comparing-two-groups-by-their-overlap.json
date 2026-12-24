@@ -1,0 +1,162 @@
+{
+  "id": "g7-m09-l05",
+  "order": 5,
+  "title": "Comparing two groups by their overlap",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.SP.B.3", "MP2"],
+  "objective": "Your child compares two numerical data sets with about the same variability by drawing them on one scale, finding the gap between their means, and measuring that gap in MADs (a 6-foot gap with MADs of 3 feet is 2 MADs). They judge informally how much the groups overlap: a gap of about 1 MAD or less means lots of overlap, about 2 MADs means a noticeable separation, and 3 or more means the groups barely overlap.",
+  "objectiveChild": "I can measure the gap between two groups' means in MADs and use it to say how much the groups overlap.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Sheets of printer paper for paper airplanes",
+    "Masking tape",
+    "A tape measure",
+    "Index cards and a marker",
+    "Long strips of paper for number lines",
+    "Small sticky notes in two colors",
+    "Colored pencils",
+    "Scissors",
+    "A calculator",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "overlap", "meaning": "The part of the number line where values from both groups appear."},
+    {"word": "mean absolute deviation (MAD)", "meaning": "The mean distance of the values from their mean: how far a value usually is from the center."},
+    {"word": "difference in means", "meaning": "How far apart the two groups' centers are: the larger mean minus the smaller mean."},
+    {"word": "separation", "meaning": "How clearly two groups sit apart on the number line, judged by the gap between centers compared with the spread."}
+  ],
+  "prerequisites": ["g7-m09-l04", "g6-m13-l04"],
+  "checks": [
+    {
+      "id": "g7-m09-l05-c1",
+      "prompt": "Write Kind A: 6, 7, 8, 8, 9, 10 and Kind B: 8, 9, 10, 10, 11, 12 (tomatoes per plant). Say: 'Find each mean and MAD. How many MADs apart are the means? Describe the overlap.'",
+      "lookFor": "Kind A: mean 48 ÷ 6 = 8, distances 2, 1, 0, 0, 1, 2, MAD 6 ÷ 6 = 1. Kind B: mean 60 ÷ 6 = 10, MAD 1. The gap is 2 tomatoes, which is 2 MADs. The groups are noticeably separated, but they overlap from 8 to 10, so some Kind A plants beat some Kind B plants.",
+      "ifNotYet": "Plot both kinds on one number line in two colors first, with a pencil at each mean. Ask 'How many MAD-sized steps from one pencil to the other?' Compare one pair of small data sets a day for a week.",
+      "standards": ["7.SP.B.3", "MP2"],
+      "milestone": "Finds both MADs, divides the gap by the MAD and describes the overlap."
+    },
+    {
+      "id": "g7-m09-l05-c2",
+      "prompt": "Say: 'Class A's mean test score is 78 and Class B's is 82. Both MADs are 8 points. How many MADs apart are the means? Can you say Class B's students generally score higher?'",
+      "lookFor": "The gap is 4 points, which is 4 ÷ 8 = half a MAD. The groups overlap a lot, so the classes' scores are very similar; you can't say B's students generally score higher.",
+      "ifNotYet": "Draw two overlapping hills on a number line with centers 78 and 82 and a typical distance of 8 on each side. Ask 'Could you tell which class a score of 80 came from?'",
+      "standards": ["7.SP.B.3"],
+      "milestone": "Gets half a MAD and concludes the groups overlap a lot."
+    },
+    {
+      "id": "g7-m09-l05-c3",
+      "prompt": "Say: 'Two pairs of groups both have means 10 units apart. In pair 1 the MADs are 2, and in pair 2 the MADs are 20. Which pair is easier to tell apart? Convince me why we measure the gap in MADs.'",
+      "lookFor": "Pair 1: 10 ÷ 2 = 5 MADs, so the groups barely overlap. Pair 2: 10 ÷ 20 = half a MAD, so they overlap a lot. The same gap can be big or small depending on how spread out the data are, so we compare the gap with the spread.",
+      "ifNotYet": "Draw both pairs as dot plots on paper: one with tight clusters and one with wide clusters, centers 10 apart in each. Ask 'In which picture do the colors mix?'",
+      "standards": ["7.SP.B.3", "MP2"],
+      "milestone": "Explains that the gap only means something next to the spread."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m09-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Comparing two groups by their overlap",
+        "instructions_parent": "In problems 1, 2 and 10, your child fills in each value's distance from the mean to find the MAD. For every comparison they show the means, the MADs and the gap in MADs.",
+        "items": [
+          {"type": "problem", "text": "Battery brand X lasted 18, 19, 20, 20, 21 and 22 hours. Brand Y lasted 21, 22, 23, 23, 24 and 25 hours. Find each mean and MAD, and the gap in MADs.", "answer": "lines", "lines": 1, "work": 0.4, "visual": {"kind": "table", "rows": [["Brand X (hours)", "18", "19", "20", "20", "21", "22"], ["distance from mean", "", "", "", "", "", ""], ["Brand Y (hours)", "21", "22", "23", "23", "24", "25"], ["distance from mean", "", "", "", "", "", ""]], "header": false, "min_cell": 0.5}},
+          {"type": "problem", "text": "Popcorn brand A: 14, 16, 18, 20, 20, 22, 24, 26 unpopped kernels. Brand B: 16, 18, 20, 22, 22, 24, 26, 28. Find the gap in MADs and describe the overlap.", "answer": "lines", "lines": 2, "work": 0.4, "visual": {"kind": "table", "rows": [["Brand A", "14", "16", "18", "20", "20", "22", "24", "26"], ["distance from mean", "", "", "", "", "", "", "", ""], ["Brand B", "16", "18", "20", "22", "22", "24", "26", "28"], ["distance from mean", "", "", "", "", "", "", "", ""]], "header": false, "min_cell": 0.5}},
+          {"type": "problem", "text": "A basketball team's mean height is 175 cm and a soccer team's is 165 cm. Both MADs are 5 cm. How many MADs apart are the means? What does that tell you?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Two kinds of apples have mean weights of 150 grams and 156 grams, and both MADs are 12 grams. Do the apples differ a lot in weight? Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Two groups have the same MAD of 4, and their means are 3 MADs apart. How far apart are the means?", "answer": "box"},
+          {"type": "problem", "text": "All four pairs below have MADs of 4. Put them in order from the most overlap to the least: (a) means 10 and 12, (b) means 10 and 22, (c) means 10 and 16, (d) means 10 and 30.", "answer": "box", "work": 0.4, "box_width": 1.8},
+          {"type": "problem", "text": "Group A has mean 50 and MAD 4. Group B has mean 60 and MAD 6. How many of A's MADs is the gap? How many of B's? About how many MADs would you say?", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "Make two data sets of 4 values each, both with a MAD of 2, whose means are 4 MADs apart.", "answer": "lines", "lines": 2, "work": 0.5},
+          {"type": "problem", "text": "Ingrid says: \"The glider's mean is 6 feet more than the dart's, so every glider flight beats every dart flight.\" What would you tell Ingrid?", "answer": "lines", "lines": 2, "visual": [{"kind": "line-plot", "from": 20, "to": 45, "step": 1, "label_every": 5, "title": "Dart flights (feet)", "xs": [24, 26, 27, 28, 30, 30, 32, 33, 34, 36]}, {"kind": "line-plot", "from": 20, "to": 45, "step": 1, "label_every": 5, "title": "Glider flights (feet)", "xs": [29, 32, 33, 35, 36, 36, 37, 39, 40, 43]}, {"kind": "card", "title": "The paper airplanes from the lesson", "text": "Each design has a MAD of 3 feet."}]},
+          {"type": "problem", "text": "Bean plants in shade grew 10, 11, 12, 13, 13, 14, 15 and 16 cm. In sun they grew 16, 17, 18, 19, 19, 20, 21 and 22 cm. Find the gap in MADs, describe the overlap, and write one sentence comparing the groups.", "answer": "lines", "lines": 2, "work": 0.4, "visual": {"kind": "table", "rows": [["Shade (cm)", "10", "11", "12", "13", "13", "14", "15", "16"], ["distance from mean", "", "", "", "", "", "", "", ""], ["Sun (cm)", "16", "17", "18", "19", "19", "20", "21", "22"], ["distance from mean", "", "", "", "", "", "", "", ""]], "header": false, "min_cell": 0.5}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To compare two groups, find the gap between their means and see how many MADs fit in it. About 1 MAD or less: lots of overlap. About 2 MADs: a noticeable separation. 3 or more: the groups barely overlap.", "show": [{"text": "Gap between means ÷ MAD"}, {"text": "1 MAD or less: lots of overlap"}, {"text": "About 2 MADs: noticeable"}, {"text": "3 or more: barely overlap"}]},
+      {
+        "type": "equation",
+        "say": "Glider airplanes flew a mean of 36 feet, and dart airplanes flew a mean of 30 feet. What is the gap between the means, in feet?",
+        "a": 36,
+        "b": 30,
+        "op": "-",
+        "options": [5, 6, 66],
+        "answer": 6,
+        "hints": [
+          "The gap is how far apart the two means are. Do you add or subtract to find a distance?",
+          "Subtract the smaller mean from the larger mean."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Both designs have a MAD of 3 feet. The gap between the means is 6 feet. How many MADs is the gap?",
+        "a": 6,
+        "b": 3,
+        "op": "÷",
+        "options": [2, 3, 18],
+        "answer": 2,
+        "hints": [
+          "How many steps of 3 feet fit into 6 feet?",
+          "Divide the gap by the MAD."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Three pairs of groups all have MADs of 4. Their means are 2 apart, 8 apart and 16 apart. Which pair overlaps the most?",
+        "options": [{"text": "The pair with means 8 apart"}, {"text": "The pair with means 16 apart"}, {"text": "The pair with means 2 apart"}],
+        "answer": 2,
+        "hints": [
+          "When the spreads are the same, do centers that are close together or far apart make the groups mix more?",
+          "Find each gap in MADs: 2 ÷ 4, 8 ÷ 4 and 16 ÷ 4. Which is smallest?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each pair of groups: lots of overlap, or little overlap?",
+        "bins": [{"text": "Lots of overlap"}, {"text": "Little overlap"}],
+        "items": [
+          {"text": "Means 20 and 22, both MADs 3", "bin": 0},
+          {"text": "Means 13 and 19, both MADs 1.5", "bin": 1},
+          {"text": "Means 50 and 52, both MADs 4", "bin": 0},
+          {"text": "Means 100 and 130, both MADs 5", "bin": 1},
+          {"text": "Means 8 and 9, both MADs 2", "bin": 0},
+          {"text": "Means 40 and 52, both MADs 3", "bin": 1}
+        ],
+        "hints": [
+          "For each pair, find the gap between the means, then ask: is it smaller than one MAD, or several MADs?",
+          "Divide each gap by the MAD. Under 1 means lots of overlap; 3 or more means little."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Basketball players on a team have a mean height of 175 cm, and soccer players have a mean of 165 cm. Both MADs are 5 cm. Which sentence is right?",
+        "options": [{"text": "Every basketball player is taller than every soccer player"}, {"text": "The means are 2 MADs apart, so the teams differ noticeably, but some players' heights overlap"}, {"text": "The teams' heights are about the same"}],
+        "answer": 1,
+        "hints": [
+          "Find the gap, 175 - 165, and divide it by the MAD.",
+          "A gap of 2 MADs is a clear difference, but each team still has players about 5 cm above and below its mean. Can the tallest soccer players pass the shortest basketball players?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two pairs of groups have means 10 apart. Pair 1 has MADs of 2 and pair 2 has MADs of 20. Which pair is easier to tell apart?",
+        "options": [{"text": "Pair 1, because 10 is 5 of its MADs"}, {"text": "Pair 2, because its MADs are bigger"}, {"text": "Both are the same, because the gaps are both 10"}],
+        "answer": 0,
+        "hints": [
+          "A gap only looks big next to the spread. How many MADs is 10 when a MAD is 2? When a MAD is 20?",
+          "5 MADs apart barely overlap. Half a MAD apart overlap a lot. Which pair is which?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You measured gaps between groups in MADs and used them to judge how much the groups overlap.",
+        "offscreen": "Fold two kinds of paper airplanes and fly each one 6 times. Find each mean and MAD. How many MADs apart are they?"
+      }
+    ]
+  }
+}

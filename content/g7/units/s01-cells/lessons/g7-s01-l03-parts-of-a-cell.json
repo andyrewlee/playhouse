@@ -1,0 +1,140 @@
+{
+  "id": "g7-s01-l03",
+  "order": 3,
+  "title": "Parts of a cell",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-LS1-2"],
+  "objective": "Your child tests potato strips in salty and plain water, builds a model plant cell, and uses it to explain how the membrane, vacuole and wall keep a plant firm. They name what the nucleus, membrane, mitochondria, chloroplasts and wall each do, and which of them animal cells lack.",
+  "objectiveChild": "I can build a model of a cell, say what each part does, and use it to explain why a potato goes limp.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A raw potato and a knife for the grown-up",
+    "Salt, a tablespoon, cups and water",
+    "A ruler with millimeters and a timer",
+    "A stiff clear food box, a large zip bag and a small zip bag",
+    "A grape, 6 dry beans and 6 green peas or bits of green paper",
+    "A die",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "organelle", "meaning": "A part inside a cell with its own job." },
+    { "word": "cell membrane", "meaning": "The thin, bendy layer around every cell that controls what goes in and out." },
+    { "word": "nucleus", "meaning": "The part that holds the cell's instructions, its DNA." },
+    { "word": "mitochondria", "meaning": "The parts that take energy out of food and put it in a form the cell can use." },
+    { "word": "chloroplast", "meaning": "The green part of a plant cell that uses light to make sugar." },
+    { "word": "cell wall", "meaning": "The stiff layer outside the membrane of a plant cell." },
+    { "word": "vacuole", "meaning": "A water-filled bag that is very large in most plant cells and helps keep them firm." },
+    { "word": "osmosis", "meaning": "Water moving through a membrane toward the side with more dissolved in it." }
+  ],
+  "prerequisites": ["g7-s01-l02"],
+  "checks": [
+    {
+      "id": "g7-s01-l03-c1",
+      "prompt": "Hand your child a pencil and paper. Say: 'Draw one of your cells and one from a leaf. Label the parts and tell me what each one does.'",
+      "lookFor": "Both have a membrane, a nucleus and mitochondria. Only the leaf cell has a wall, chloroplasts and a large vacuole. Each job is right.",
+      "ifNotYet": "Build the bag model again and have your child put in one part at a time, saying the job as it goes in. Then take out the parts that an animal cell doesn't have.",
+      "standards": ["MS-LS1-2"],
+      "milestone": "Uses a model to explain what the parts of a cell do."
+    },
+    {
+      "id": "g7-s01-l03-c2",
+      "prompt": "Say: 'A stick of celery has gone floppy. What happened in its cells, and what would you do to make it crisp again? Why would that work?'",
+      "lookFor": "The cells lost water, so the vacuoles no longer press on the walls. Put it in plain cold water; water moves in through the membranes and the cells fill up.",
+      "ifNotYet": "Do it with real celery or a carrot. Before and after, ask 'Which way is the water moving?' and draw one cell each time.",
+      "standards": ["MS-LS1-2"],
+      "milestone": "Uses a model to explain what the parts of a cell do."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-s01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Parts of a cell",
+        "instructions_parent": "Put the model and drawings out of sight. In 4 and 8, look for what moved, which way it went and what it passed through.",
+        "items": [
+          { "type": "problem", "text": "Name the part of a cell that does each job.\nHolds the instructions:\nLets things in and out:\nGets energy from food:", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Name two parts that a leaf cell has and your cells don't.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Draw a plant cell. Label the wall, membrane, nucleus, vacuole, a chloroplast and a mitochondrion.", "answer": "space", "space": 2.4 },
+          { "type": "problem", "text": "Potato strips were 50 mm long. After a night in salty water they were 46 mm. After a night in plain water they were 52 mm. What did the water do in each cup?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "What percent of its length did the strip in salty water lose?", "answer": "space", "space": 0.9 },
+          { "type": "problem", "text": "A cell from an onion bulb has no chloroplasts, but it has mitochondria. Explain why both of those make sense.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Mia says, \"The cell wall and the cell membrane are two names for the same thing.\" Give her two differences.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A gardener finds the plants beside a road drooping in spring, though the soil is wet. All winter, trucks spread salt on that road. Use what you know about cells to explain what may have happened.", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "A cell has parts, and every part has a job. Which ones can you still name?", "show": [{ "text": "nucleus" }, { "text": "membrane" }, { "text": "mitochondria" }] },
+      {
+        "type": "sort",
+        "say": "Is this part in your cells and a plant's cells, or only in a plant's?",
+        "bins": [{ "text": "Both" }, { "text": "Plant only" }],
+        "items": [
+          { "text": "cell membrane", "bin": 0 },
+          { "text": "chloroplasts", "bin": 1 },
+          { "text": "mitochondria", "bin": 0 },
+          { "text": "cell wall", "bin": 1 },
+          { "text": "nucleus", "bin": 0 }
+        ],
+        "hints": ["Which parts have to do with making food from light, or with standing up stiff?", "Every cell with a nucleus needs energy, day and night. Which part does that job?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which part gets energy out of sugar so the cell can use it?",
+        "options": [{ "text": "the nucleus" }, { "text": "the cell wall" }, { "text": "the mitochondria" }],
+        "answer": 2,
+        "hints": ["Which of these is not a container or a set of instructions?", "It is the part that was probably once a bacterium."]
+      },
+      {
+        "type": "choose",
+        "say": "A potato strip sits in very salty water and goes limp. Why?",
+        "options": [
+          { "text": "Water left its cells through the membranes" },
+          { "text": "Salt melted its cell walls" },
+          { "text": "Its cells filled up with too much water" }
+        ],
+        "answer": 0,
+        "hints": ["Did the strip get longer or shorter?", "It shrank, so it lost something. What moves easily through a membrane?"]
+      },
+      {
+        "type": "choose",
+        "say": "Potato roots and tubers grow in the dark. How do their cells get energy?",
+        "options": [
+          { "text": "They make sugar underground with chloroplasts" },
+          { "text": "Mitochondria break down sugar that the leaves made" },
+          { "text": "They don't need energy, because plants don't move" }
+        ],
+        "answer": 1,
+        "hints": ["Can chloroplasts work with no light?", "The leaves send sugar down. Which part gets the energy out of it?"]
+      },
+      {
+        "type": "choose",
+        "say": "In a model cell, a zip bag stands for the membrane. What is the best reason?",
+        "options": [
+          { "text": "It is clear" },
+          { "text": "It holds the DNA" },
+          { "text": "It bends, and it keeps the inside in and the outside out" }
+        ],
+        "answer": 2,
+        "hints": ["What does a membrane do for a cell?", "A good model matches the job, not just the look."]
+      },
+      {
+        "type": "choose",
+        "say": "Which evidence best supports the idea that chloroplasts were once bacteria?",
+        "options": [
+          { "text": "Their DNA is more like that of some bacteria than like the plant's own" },
+          { "text": "They are green" },
+          { "text": "They are found in leaves" }
+        ],
+        "answer": 0,
+        "hints": ["Which one would be surprising if chloroplasts had always been plant parts?", "Reading DNA was the test that the idea could have failed."]
+      },
+      { "type": "done", "say": "You can take a cell apart and say what every piece is for!", "offscreen": "Salt a few slices of cucumber and wait ten minutes. Explain the puddle." }
+    ]
+  }
+}

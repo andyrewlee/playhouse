@@ -1,0 +1,137 @@
+{
+  "id": "g4-l01-l05",
+  "order": 5,
+  "title": "Capitals, dialogue and quotations from a text",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.4.2.a", "L.4.2.b"],
+  "objective": "Your child uses capital letters correctly: the first word of a sentence and of a quotation, names of people, places, days, months, holidays, languages and titles, and family words like Mom only when they are used as a name. Your child uses commas and quotation marks to show direct speech, with the speaker tag before, after or in the middle, and to quote the exact words of a text and name where they came from.",
+  "objectiveChild": "I can use capitals correctly and use commas and quotation marks to show what someone said or what a text says.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A sheet of paper",
+    "A marker",
+    "8 index cards",
+    "10 small squares of paper",
+    "Scissors",
+    "A highlighter",
+    "A red pencil",
+    "Lined paper",
+    "A pencil",
+    "A comic strip from a newspaper or a book",
+    "A die"
+  ],
+  "vocabulary": [
+    {"word": "proper noun", "meaning": "The name of one particular person, place or thing, which starts with a capital letter: Ohio, Tuesday, Aunt Rosa."},
+    {"word": "direct speech", "meaning": "The exact words a person says, written inside quotation marks."},
+    {"word": "speaker tag", "meaning": "The words that tell who is talking, such as said Dad or asked Nia."},
+    {"word": "quotation", "meaning": "The exact words from a speaker or a text, copied inside quotation marks."},
+    {"word": "split quotation", "meaning": "A spoken sentence broken in two by the speaker tag: \"When we get home,\" said Mom, \"you can rest.\""}
+  ],
+  "prerequisites": ["g4-l01-l04", "g3-l01-l06", "g4-w01-l05"],
+  "checks": [
+    {
+      "id": "g4-l01-l05-c1",
+      "prompt": "Write with no capitals: 'last july my aunt and i drove to lake erie, and on the fourth of july mom made spanish rice.' Ask your child to fix the capitals.",
+      "lookFor": "Last July my aunt and I drove to Lake Erie, and on the Fourth of July Mom made Spanish rice. The word aunt stays lowercase after my.",
+      "ifNotYet": "Play Capital detective for a few days with one short sentence a day, asking 'Is it a particular name?' for each word.",
+      "standards": ["L.4.2.a"],
+      "milestone": "Secure: all capitals right, with aunt left lowercase."
+    },
+    {
+      "id": "g4-l01-l05-c2",
+      "prompt": "Say these lines twice and your child writes them: When can we go asked Leo. Then: After lunch said Mom we will leave.",
+      "lookFor": "\"When can we go?\" asked Leo. \"After lunch,\" said Mom, \"we will leave.\" The question mark inside the closing mark, and we lowercase because the sentence keeps going.",
+      "ifNotYet": "Play Comic strip to story for a few days with one speech bubble a day, putting the speaker tag first, last or in the middle.",
+      "standards": ["L.4.2.b"],
+      "milestone": "Secure: both lines punctuated correctly."
+    },
+    {
+      "id": "g4-l01-l05-c3",
+      "prompt": "Show the story The Bridge Contest. Say: 'Write a sentence that quotes what the story says about the first bridge, using the author's exact words.'",
+      "lookFor": "A sentence that names the source and quotes exactly, such as The story says the first bridge \"wobbled like jelly.\" or In The Bridge Contest, the author writes, \"The first bridge wobbled like jelly.\"",
+      "ifNotYet": "For a few days, pick one sentence from a book you're reading and have your child quote it with In (title), the author writes, then check it word for word.",
+      "standards": ["L.4.2.b", "L.4.2.a"],
+      "milestone": "Secure: exact words inside quotation marks and the source named with its title capitalized."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-l01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Capitals, dialogue and quotations from a text",
+        "instructions_parent": "Your child rereads The Bridge Contest for problems 8 and 9. For the rest they rewrite each sentence on the line with the capitals or marks fixed.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Fix the capitals: on saturday, ravi and his uncle hiked in the rocky mountains.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fix the capitals: in october, grandma and i baked forty cookies for the halloween party.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fix the capitals: my dad speaks french, and dad says ingrid should learn it too.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Add the marks: Max shouted I told you triangles would work", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Add the marks: Can we use tape asked Nia", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Add the marks: Then we'd better start now Nia answered", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Add the marks to this split quotation: If we make triangles said Nia the sides can't bend", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write what Ms. Ortiz said about tape, using a speaker tag at the start.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Quote the story's exact words about the bridge on Friday, naming the story.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a three-line conversation between two friends planning a trip to the pool, starting a new paragraph for each speaker.", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Names of people, places, days, months and holidays get capitals. Quotation marks go around the exact words someone said or wrote.", "show": {"text": "\"Meet me on Monday,\" said Aunt Rosa."}},
+      {
+        "type": "choose",
+        "say": "Which sentence has the capitals right?",
+        "options": [{"text": "We visited Aunt Rosa in Chicago last July."}, {"text": "We visited aunt Rosa in Chicago last july."}, {"text": "We Visited Aunt Rosa in Chicago Last July."}],
+        "answer": 0,
+        "hints": ["Which words are names of a particular person, place or month?", "Visited and last are ordinary words. Which choice keeps them lowercase but capitalizes every name?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is written correctly?",
+        "options": [{"text": "I asked my Mom for help."}, {"text": "I asked Mom for help."}, {"text": "I asked mom for help."}],
+        "answer": 1,
+        "hints": ["Is Mom being used as her name, or with the word my in front?", "When you could put a name like Maria in its place, it gets a capital. Which choice does that?"]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the words: needs a capital, or stays lowercase?",
+        "bins": [{"text": "Needs a capital"}, {"text": "Stays lowercase"}],
+        "items": [{"text": "tuesday", "bin": 0}, {"text": "summer", "bin": 1}, {"text": "thanksgiving", "bin": 0}, {"text": "breakfast", "bin": 1}, {"text": "spanish", "bin": 0}, {"text": "november", "bin": 0}, {"text": "river", "bin": 1}],
+        "hints": ["Is each word the name of one particular day, month, holiday or language?", "Seasons are not capitalized. Which word is a season?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is punctuated correctly?",
+        "options": [{"text": "\"I found a shell\" said Ben."}, {"text": "\"I found a shell.\" said Ben."}, {"text": "\"I found a shell,\" said Ben."}],
+        "answer": 2,
+        "hints": ["The speaker tag comes after the spoken words. Does the sentence end before said Ben?", "When the tag comes after, which mark goes inside the closing quotation mark?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is punctuated correctly?",
+        "options": [{"text": "Maya asked, \"Can we go now?\""}, {"text": "Maya asked, \"can we go now?\""}, {"text": "Maya asked \"Can we go now\"?"}],
+        "answer": 0,
+        "hints": ["Does the first spoken word need a capital?", "Does the question mark belong to Maya's words, inside the marks, or outside?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which split quotation is punctuated correctly?",
+        "options": [{"text": "\"After dinner,\" said Dad, \"We can play a game.\""}, {"text": "\"After dinner\" said Dad \"we can play a game.\""}, {"text": "\"After dinner,\" said Dad, \"we can play a game.\""}],
+        "answer": 2,
+        "hints": ["Dad says one sentence, broken in two. Does the second part start a new sentence?", "A sentence that keeps going after the tag starts with a small letter. Which choice also has both commas?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence quotes the story's exact words?",
+        "options": [{"text": "The story says the first bridge was kind of shaky."}, {"text": "The story says, \"The first bridge wobbled like jelly.\""}],
+        "answer": 1,
+        "hints": ["Which one uses quotation marks?", "A quotation copies the author's words exactly. Which one does that?"]
+      },
+      {"type": "done", "say": "You used capitals and quotation marks like a real author.", "offscreen": "Write down one thing someone in your family said today, with quotation marks and a speaker tag."}
+    ]
+  }
+}

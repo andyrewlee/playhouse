@@ -1,0 +1,145 @@
+{
+  "id": "g7-m01-l05",
+  "order": 5,
+  "title": "What a point on the graph means",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.RP.A.2.d", "MP3"],
+  "objective": "Your child explains what a point (x, y) on the graph of a proportional relationship means in its situation, such as (3, 12) meaning 3 pounds of strawberries cost $12. They give special attention to two points: (0, 0), which says that none of one quantity goes with none of the other, and (1, r), which shows the unit rate r. They find (1, r) from any point, decide whether a point belongs on the line, and argue for their answers.",
+  "objectiveChild": "I can explain what a point on a proportional graph means, especially (0, 0) and (1, r).",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Grid paper",
+    "A ruler",
+    "Colored pencils",
+    "Index cards and a marker",
+    "Paper and a pencil",
+    "A calculator for checking",
+    "A 1-cup measuring cup",
+    "A big pot",
+    "A stopwatch or phone timer"
+  ],
+  "vocabulary": [
+    {"word": "point", "meaning": "A spot on a graph named by an ordered pair (x, y). On a proportional graph it is a pair of amounts that go together."},
+    {"word": "origin", "meaning": "The point (0, 0). On a proportional graph it means zero of one quantity goes with zero of the other."},
+    {"word": "unit rate", "meaning": "The amount of y for exactly 1 of x. On a proportional graph it is r in the point (1, r)."},
+    {"word": "interpret", "meaning": "To explain what something means in the story, with its units."}
+  ],
+  "prerequisites": ["g7-m01-l04", "g7-m01-l03"],
+  "checks": [
+    {
+      "id": "g7-m01-l05-c1",
+      "prompt": "Draw a line from (0, 0) through (2, 15) and (4, 30). Label the x-axis 'hours of dog walking' and the y-axis 'dollars earned'. Say: 'What do the points (0, 0) and (2, 15) mean? Which point shows the unit rate, and what does it mean?'",
+      "lookFor": "(0, 0): 0 hours of walking earns $0. (2, 15): 2 hours earns $15. (1, 7.5) shows the unit rate: $7.50 per hour. Your child uses both units in every answer.",
+      "ifNotYet": "Point to each number of the pair and ask 'What does this number count?' Then say the sentence 'x hours earn y dollars' with the numbers in. Explain one point a day for a week, then ask again.",
+      "standards": ["7.RP.A.2.d"],
+      "milestone": "All checks right on one day, with units in every explanation."
+    },
+    {
+      "id": "g7-m01-l05-c2",
+      "prompt": "Say: 'A graph shows gallons of gas on the x-axis and miles driven on the y-axis. It is a straight line through (0, 0) and (3, 96). What does (3, 96) mean? Find the point (1, r) and say what it means. Is (5, 150) on the line?'",
+      "lookFor": "(3, 96): 3 gallons go 96 miles. (1, 32): the car goes 32 miles per gallon. (5, 150) is not on the line, because 5 gallons go 160 miles.",
+      "ifNotYet": "Divide y by x for (3, 96) to get r, then write (1, r) beside the line. Test a point by multiplying its x by r. Do one graph a day for a week, then ask again.",
+      "standards": ["7.RP.A.2.d"],
+      "milestone": "All checks right on one day, with units in every explanation."
+    },
+    {
+      "id": "g7-m01-l05-c3",
+      "prompt": "Say: 'A graph of minutes on the x-axis and pages read on the y-axis goes through (0, 0) and (10, 4). Lily says the point (1, r) is (1, 2.5), so she reads 2.5 pages per minute. Is Lily right? Convince her.'",
+      "lookFor": "No. r is y ÷ x = 4 ÷ 10 = 0.4, so the point is (1, 0.4): 0.4 page per minute. Lily divided x by y; 2.5 is minutes per page. A rate of 2.5 pages per minute would mean 25 pages in 10 minutes, not 4.",
+      "ifNotYet": "Ask 'In 10 minutes, how many pages? So in 1 minute, more or less than 4?' Then divide. Do one 'convince me' graph a day for a week, then ask again.",
+      "standards": ["7.RP.A.2.d", "MP3"],
+      "milestone": "All checks right on one day, with units in every explanation."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "What a point on the graph means",
+        "instructions_parent": "Problems 1 to 6 use the dog walking graph at the top. Each square is 1 hour across and 5 dollars up. Your child answers in full sentences with units.",
+        "items": [
+          {"type": "info", "text": "**The dog walking graph.** Hours of dog walking are on the x-axis, one hour for each square. Dollars earned are on the y-axis, five dollars for each square. The line goes from (0, 0) through (2, 15) and (4, 30).", "visual": {"kind": "coordinate", "size": 9, "x_step": 1, "y_step": 5, "x_label": "Hours of dog walking", "y_label": "Dollars earned", "segments": [{"x1": 0, "y1": 0, "x2": 6, "y2": 45}], "points": [{"x": 0, "y": 0}, {"x": 2, "y": 15, "label": "(2, 15)"}, {"x": 4, "y": 30, "label": "(4, 30)"}]}},
+          {"type": "problem", "text": "What does the point (2, 15) mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What does the point (0, 0) mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Find the point (1, r). What does it mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Is (6, 45) on the line? What does it mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Is (3, 20) on the line? Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write the equation of the line.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "A different graph has gallons of gas on the x-axis and miles on the y-axis, and goes through (0, 0) and (3, 96). Find (1, r) and say what it means.", "answer": "lines", "lines": 1, "visual": {"kind": "coordinate", "size": 6, "x_step": 0.5, "y_step": 16, "x_label": "Gallons of gas", "y_label": "Miles", "segments": [{"x1": 0, "y1": 0, "x2": 3, "y2": 96}], "points": [{"x": 0, "y": 0}, {"x": 3, "y": 96, "label": "(3, 96)"}]}},
+          {"type": "problem", "text": "On the gas graph, what does the point (0.5, 16) mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A graph of minutes (x) and pages read (y) goes through (0, 0) and (10, 4). Lily says the unit rate is 10 ÷ 4 = 2.5 pages per minute. Convince Lily she is wrong, and give the right unit rate.", "answer": "lines", "lines": 3, "visual": {"kind": "coordinate", "size": 6, "x_step": 2, "y_step": 1, "x_label": "Minutes", "y_label": "Pages read", "segments": [{"x1": 0, "y1": 0, "x2": 12, "y2": 4.8}], "points": [{"x": 0, "y": 0}, {"x": 10, "y": 4, "label": "(10, 4)"}]}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Each point on a proportional graph is a pair of amounts that go together. The point (0, 0) means none of one goes with none of the other, and the point (1, r) shows the unit rate r.", "show": [{"text": "(0, 0)"}, {"text": "(1, r)"}, {"text": "(x, y)"}]},
+      {
+        "type": "choose",
+        "say": "A graph shows pounds of strawberries on the x-axis and cost in dollars on the y-axis. What does the point (3, 12) mean?",
+        "options": [{"text": "12 pounds cost $3."}, {"text": "3 pounds cost $12."}, {"text": "Strawberries cost $3 a pound."}],
+        "answer": 1,
+        "hints": [
+          "Which quantity is on the x-axis? That is the first number.",
+          "Say it as a sentence: x pounds cost y dollars."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "On the same strawberry graph, what does the point (1, 4) tell you?",
+        "options": [{"text": "Strawberries cost $4 per pound."}, {"text": "1 dollar buys 4 pounds."}, {"text": "It is where the line starts."}],
+        "answer": 0,
+        "hints": [
+          "The first number is pounds and the second is dollars. How many pounds is this point?",
+          "What is the cost of exactly 1 pound called?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What does the point (0, 0) mean on the strawberry graph?",
+        "options": [{"text": "The strawberries are free."}, {"text": "The store has no strawberries."}, {"text": "0 pounds of strawberries cost $0."}],
+        "answer": 2,
+        "hints": [
+          "Which quantity does each 0 stand for?",
+          "Say it as a sentence: x pounds cost y dollars."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A graph of hours on the x-axis and miles walked on the y-axis goes through (0, 0) and (4, 10). Which point shows the unit rate?",
+        "options": [{"text": "(1, 4)"}, {"text": "(2.5, 1)"}, {"text": "(1, 2.5)"}],
+        "answer": 2,
+        "hints": [
+          "The unit rate point always has x equal to 1. How many miles go with 1 hour?",
+          "Divide the miles by the hours for the point (4, 10)."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "A proportional graph of hours of dog walking and dollars earned goes through (0, 0) and (1, 7.5). Sort the points: on the line or not?",
+        "bins": [{"text": "On the line"}, {"text": "Not on the line"}],
+        "items": [
+          {"text": "(2, 15)", "bin": 0},
+          {"text": "(4, 30)", "bin": 0},
+          {"text": "(3, 20)", "bin": 1},
+          {"text": "(0.5, 3.75)", "bin": 0},
+          {"text": "(6, 40)", "bin": 1},
+          {"text": "(10, 7.5)", "bin": 1}
+        ],
+        "hints": [
+          "Each hour earns the same amount. How much?",
+          "For each point, multiply the hours by that unit rate. Do you get the dollars?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You explained what points on a proportional graph mean, including (0, 0) and the unit rate point (1, r).",
+        "offscreen": "Graph how much you would earn at a job paying a steady amount per hour. What do (0, 0) and (1, r) mean on your graph?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "id": "g3-m07-l03",
+  "order": 3,
+  "title": "Time story problems",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.MD.A.1", "MP1"],
+  "objective": "Your child solves adding and subtracting word problems about minutes. They find an end time from a start time and a number of minutes, find a start time by hopping back from an end time, and add or subtract amounts of minutes. They decide what the story asks for, show it on a number line, and check that the answer makes sense.",
+  "objectiveChild": "I can solve story problems about minutes by adding or subtracting on a number line.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The paper plate clock with minute marks from lesson 1",
+    "Strips of paper for number lines",
+    "Two colored pencils",
+    "3 paper plates or sheets of paper, for sorting",
+    "Index cards",
+    "A kitchen timer",
+    "Sticky notes",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "start time", "meaning": "The time something begins."},
+    {"word": "end time", "meaning": "The time something finishes."},
+    {"word": "elapsed time", "meaning": "How much time goes by from the start time to the end time."},
+    {"word": "hop back", "meaning": "Move to an earlier time on the number line, to take minutes away."}
+  ],
+  "prerequisites": ["g3-m07-l02"],
+  "checks": [
+    {
+      "id": "g3-m07-l03-c1",
+      "prompt": "Say: 'Swim practice starts at 3:45 p.m. and lasts 50 minutes. When does it end? Show it on a number line.'",
+      "lookFor": "4:35 p.m., with a hop of 15 minutes from 3:45 to 4:00 and a hop of 35 minutes to 4:35.",
+      "ifNotYet": "Split the 50 minutes on paper first: 'How many minutes to get to 4:00? How many are left?' Do one end-time story a day this way for a week, then ask again.",
+      "standards": ["3.MD.A.1"],
+      "milestone": "All checks right on one day, each with a number line."
+    },
+    {
+      "id": "g3-m07-l03-c2",
+      "prompt": "Say: 'The bus gets to school at 8:10. The ride takes 25 minutes. What time did the bus leave?'",
+      "lookFor": "7:45, by hopping back 10 minutes to 8:00 and 15 more to 7:45. Your child may check by hopping forward from 7:45.",
+      "ifNotYet": "Act it out on the paper clock: set 8:10 and turn the long hand backward while counting down the 25 minutes. Then draw it. Try a new start-time story on another day.",
+      "standards": ["3.MD.A.1"],
+      "milestone": "All checks right on one day, each with a number line."
+    },
+    {
+      "id": "g3-m07-l03-c3",
+      "prompt": "Say: 'Ana reads for 25 minutes before dinner and 35 minutes after dinner. Ben reads for 48 minutes. Who reads longer, and by how many minutes?'",
+      "lookFor": "Ana, 60 minutes against 48, so 12 minutes longer. Your child adds Ana's times first, then compares.",
+      "ifNotYet": "Draw Ana's two hops on one number line and Ben's hop on another, lined up, so the difference shows. Ask a new two-person story on another day.",
+      "standards": ["3.MD.A.1"],
+      "milestone": "All checks right on one day, each with a number line."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m07-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Time story problems",
+        "instructions_parent": "Read each story aloud if that helps. Your child first writes what the story asks for (end time, start time or minutes), then solves it with a number line or an equation in the work space and writes the answer.",
+        "items": [
+          {"type": "problem", "text": "A movie starts at 2:20 and lasts 45 minutes. When does it end?\nThe story asks for: _______   Answer: _____", "answer": "none", "work": 0.5},
+          {"type": "problem", "text": "Dinner goes in the oven at 5:35 and bakes for 40 minutes. When is it done?\nThe story asks for: _______   Answer: _____", "answer": "none", "work": 0.5},
+          {"type": "problem", "text": "Recess ended at 10:50. It lasted 25 minutes. When did it start?\nThe story asks for: _______   Answer: _____", "answer": "none", "work": 0.5},
+          {"type": "problem", "text": "A piano lesson ended at 4:10. It lasted 30 minutes. When did it start?\nThe story asks for: _______   Answer: _____", "answer": "none", "work": 0.5},
+          {"type": "problem", "text": "Ines practices piano for 18 minutes and guitar for 26 minutes. How many minutes in all?\nThe story asks for: _______   Answer: _____", "answer": "none", "work": 0.5},
+          {"type": "problem", "text": "A puzzle took 52 minutes. Bilal worked on it for 37 minutes before lunch and finished it after lunch. How many minutes after lunch?\nThe story asks for: _______   Answer: _____", "answer": "none", "work": 0.5},
+          {"type": "problem", "text": "School starts at 8:30. The walk takes 22 minutes. What is the latest time to leave home?\nThe story asks for: _______   Answer: _____", "answer": "none", "work": 0.5},
+          {"type": "problem", "text": "A train leaves at 11:48 a.m. The ride is 36 minutes. When does it arrive?\nThe story asks for: _______   Answer: _____", "answer": "none", "work": 0.5},
+          {"type": "problem", "text": "Hana's swim lesson was from 9:15 to 9:50. Rafi's swim lesson was 40 minutes. Whose lesson was longer, and by how many minutes?\nThe story asks for: _______   Answer: _____", "answer": "none", "work": 0.5},
+          {"type": "problem", "text": "Femi says, \"The cake goes in at 6:40 and bakes for 35 minutes, so it's done at 6:75.\" Fix Femi's answer.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Time stories ask for one of three things: the end time, the start time, or how many minutes. Read the story, decide which one, then draw it on a number line.", "show": [{"text": "end time?"}, {"text": "start time?"}, {"text": "how many minutes?"}]},
+      {
+        "type": "choose",
+        "say": "Practice starts at 3:45 p.m. and lasts 50 minutes. When does it end?",
+        "options": [{"text": "4:35 p.m."}, {"text": "3:95 p.m."}, {"text": "4:45 p.m."}],
+        "answer": 0,
+        "hints": [
+          "Hop from 3:45 to 4:00 first. How many of the minutes does that hop use?",
+          "That hop uses 15 minutes, so 35 minutes are left. Where do you land if you hop 35 minutes past 4:00?"
+        ],
+        "praise": "You hopped to the hour, then used the minutes that were left."
+      },
+      {
+        "type": "choose",
+        "say": "The bus gets to school at 8:10. The ride takes 25 minutes. When did the bus leave?",
+        "options": [{"text": "8:35"}, {"text": "7:45"}, {"text": "7:55"}],
+        "answer": 1,
+        "hints": [
+          "The bus left before 8:10, so hop back. Hop back to 8:00 first. How many minutes is that?",
+          "That hop back is 10 minutes, so 15 minutes are left. What time is 15 minutes before 8:00?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Mia reads for 25 minutes before dinner and 35 minutes after dinner. How many minutes does Mia read in all?",
+        "a": 25,
+        "b": 35,
+        "op": "+",
+        "options": [50, 60, 70],
+        "answer": 60,
+        "hints": [
+          "Add the tens first: 20 and 30. Then add the ones.",
+          "20 and 30 is 50. 5 and 5 is 10. What is 50 and 10?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A pie needs 45 minutes in the oven. It has baked for 28 minutes. How many more minutes does it need?",
+        "a": 45,
+        "b": 28,
+        "op": "-",
+        "options": [17, 23, 73],
+        "answer": 17,
+        "hints": [
+          "Count up from 28 to 45. How far is it from 28 to 30?",
+          "28 to 30 is 2, and 30 to 45 is 15. Add those two hops."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A show starts at 7:30 p.m. It takes 35 minutes to drive there. What is the latest time you can leave?",
+        "options": [{"text": "8:05 p.m."}, {"text": "7:05 p.m."}, {"text": "6:55 p.m."}],
+        "answer": 2,
+        "hints": [
+          "You have to leave before the show starts, so hop back. Hop back from 7:30 to 7:00. How many minutes is that?",
+          "That hop back is 30 minutes, so 5 minutes are left. What time is 5 minutes before 7:00?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Lena's walk took 50 minutes in all. The walk to the park took 32 minutes. How many minutes was the walk home?",
+        "a": 32,
+        "b": 18,
+        "op": "+",
+        "unknown": "b",
+        "options": [18, 22, 82],
+        "answer": 18,
+        "hints": [
+          "The two parts of the walk make 50 minutes. Count up from 32 to 50.",
+          "32 to 40 is 8, and 40 to 50 is 10. Add those."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sam starts chores at 10:05. The chores take 15 minutes, 20 minutes and 12 minutes. When does Sam finish?",
+        "options": [{"text": "10:52"}, {"text": "10:47"}, {"text": "11:02"}],
+        "answer": 0,
+        "hints": [
+          "First add the chore minutes: 15, 20 and 12. How many minutes in all?",
+          "The chores take 47 minutes. Hop 47 minutes from 10:05. Does it pass 11:00?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You solved time stories by deciding what to find and hopping on a number line.",
+        "offscreen": "Pick a time you need to be somewhere tomorrow. Work out together what time you need to leave."
+      }
+    ]
+  }
+}

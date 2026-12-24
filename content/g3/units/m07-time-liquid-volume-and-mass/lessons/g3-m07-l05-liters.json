@@ -1,0 +1,167 @@
+{
+  "id": "g3-m07-l05",
+  "order": 5,
+  "title": "Liters",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.MD.A.2", "MP5"],
+  "objective": "Your child learns that liquid volume is how much liquid there is or how much a container holds, measured in liters. They use a 1-liter bottle as a benchmark, make a jug marked in liters, estimate how many liters a container holds, then measure by filling it with full liters and counting. They read a container marked in liters and tell liquid volume apart from mass.",
+  "objectiveChild": "I can estimate and measure liquid volume in liters.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "An empty 1-liter bottle with 1 L on its label",
+    "A big clear container, such as a pitcher, a large jar or a clear storage tub",
+    "Masking tape",
+    "A marker",
+    "A tall narrow glass or vase",
+    "A wide shallow bowl",
+    "A mug",
+    "A cooking pot, a mixing bowl and a bucket, to measure",
+    "A 2-liter bottle, if you have one",
+    "A towel for spills",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "liquid volume", "meaning": "How much liquid there is, or how much liquid a container can hold."},
+    {"word": "liter", "meaning": "A unit of liquid volume, written L. Many big water bottles hold 1 liter."},
+    {"word": "container", "meaning": "Something that holds things, such as a cup, a jug or a bucket."},
+    {"word": "estimate", "meaning": "A careful guess using something you already know."}
+  ],
+  "prerequisites": ["g3-m07-l04"],
+  "checks": [
+    {
+      "id": "g3-m07-l05-c1",
+      "prompt": "Hand your child a mug. Say: 'Does this hold more than 1 liter or less than 1 liter? How could you find out?'",
+      "lookFor": "Less than 1 liter, with a way to check: fill the 1-liter bottle and pour it into the mug to see it overflow, or pour full mugs into the bottle.",
+      "ifNotYet": "Pour a full 1-liter bottle into the mug over the sink together and watch it overflow. Try one more container a day for a week, guessing first, then ask again.",
+      "standards": ["3.MD.A.2"],
+      "milestone": "All checks right on one day, each with its unit."
+    },
+    {
+      "id": "g3-m07-l05-c2",
+      "prompt": "Point to the cooking pot. Say: 'Estimate how many liters it holds. Then measure it with the 1-liter bottle.'",
+      "lookFor": "A sensible estimate (more than 1 and fewer than about 10 liters), then a count of full bottles poured in, said with the unit, such as 'about 4 liters'.",
+      "ifNotYet": "Pour together, making a tally mark on paper for each full bottle, and count the marks at the end. Measure one container a day for a week, then ask again.",
+      "standards": ["3.MD.A.2"],
+      "milestone": "All checks right on one day, each with its unit."
+    },
+    {
+      "id": "g3-m07-l05-c3",
+      "prompt": "Draw a jug with marks from 0 to 10 liters and the water up to the 6 mark. Say: 'How much water is in the jug? If you pour in 1 more liter, where will the water be?'",
+      "lookFor": "6 liters, then at the 7-liter mark.",
+      "ifNotYet": "Pour water into your homemade liter jug one bottle at a time and read the mark after each pour. Ask with a new drawing on another day.",
+      "standards": ["3.MD.A.2"],
+      "milestone": "All checks right on one day, each with its unit."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m07-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Liters",
+        "instructions_parent": "Read the problems aloud if that helps. Your child circles the answers for 1 to 6 and writes the rest. A 1-liter bottle on the table makes a good guide.",
+        "items": [
+          {"type": "choice", "text": "A teacup: less or more than 1 liter?", "choices": ["less", "more"]},
+          {"type": "choice", "text": "A kitchen sink filled to the top: less or more than 1 liter?", "choices": ["less", "more"]},
+          {"type": "choice", "text": "Elan packs a juice box for lunch. Does it hold less or more than 1 liter?", "choices": ["less", "more"]},
+          {"type": "choice", "text": "Saoirse fills a wading pool in the yard. Does it hold less or more than 1 liter?", "choices": ["less", "more"]},
+          {"type": "choice", "text": "Farah waters the tomatoes with a watering can. Which is the best estimate for how much it holds?", "choices": ["5 liters", "50 liters", "500 liters"]},
+          {"type": "choice", "text": "Which is the best estimate for a glass of milk?", "choices": ["less than 1 liter", "about 10 liters", "about 100 liters"]},
+          {"type": "problem", "text": "Wiremu fills a soup pot with 6 full 1-liter bottles. How much does the pot hold?", "answer": "box"},
+          {"type": "problem", "text": "A jug marked in liters has water up to the 4-liter mark. You pour out 1 liter. Where is the water now?", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "Put these in order from the one that holds the least to the one that holds the most: a bathtub, a cup, a bucket, a 2-liter bottle.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Noor says a mug holds about 5 liters. Is that sensible? Fix it.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Liquid volume is how much liquid there is. We measure it in liters. Many big water bottles hold 1 liter.", "show": [{"text": "1 liter"}, {"text": "1 L"}]},
+      {
+        "type": "choose",
+        "say": "Which holds about 1 liter?",
+        "options": [{"text": "a spoon"}, {"text": "a big water bottle"}, {"text": "a bathtub"}],
+        "answer": 1,
+        "hints": [
+          "Think of the 1-liter bottle you filled. Which one is about that size?",
+          "A spoon holds much less, and a bathtub holds much more. Which one is left?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Does it hold less than 1 liter or more than 1 liter? Sort them.",
+        "bins": [{"text": "less than 1 liter"}, {"text": "more than 1 liter"}],
+        "items": [
+          {"text": "a mug", "bin": 0},
+          {"text": "a bathtub", "bin": 1},
+          {"text": "a spoon", "bin": 0},
+          {"text": "a bucket", "bin": 1}
+        ],
+        "hints": [
+          "Picture pouring a full 1-liter bottle into it. Would it spill over, or is there room left?",
+          "If a full liter would spill over, it holds less than 1 liter."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the best estimate for a cooking pot full of water?",
+        "options": [{"text": "400 liters"}, {"text": "4,000 liters"}, {"text": "4 liters"}],
+        "answer": 2,
+        "hints": [
+          "How many 1-liter bottles do you think would fill a pot? A few, or hundreds?",
+          "A pot holds a few liters. Which estimate is a small number of liters?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "A jug is marked in liters. Which numbers are missing?",
+        "from": 0,
+        "to": 8,
+        "missing": [3, 6],
+        "options": [3, 6, 9],
+        "hints": [
+          "Count up from 0, one liter for each mark. What comes after 2?",
+          "The jug only goes up to 8. Which option is too big?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You fill a bucket using a 1-liter bottle. It takes 9 full bottles to fill it. How much does the bucket hold?",
+        "options": [{"text": "9 liters"}, {"text": "1 liter"}, {"text": "9 kilograms"}],
+        "answer": 0,
+        "hints": [
+          "Each full bottle is 1 liter. How many did you pour?",
+          "The question is about how much liquid the bucket holds. Is that liters or kilograms?"
+        ],
+        "praise": "You measured by counting full liters, and you used the right unit."
+      },
+      {
+        "type": "order",
+        "say": "Put these in order from the one that holds the least to the one that holds the most.",
+        "items": [{"text": "a spoon"}, {"text": "a mug"}, {"text": "a 2-liter bottle"}, {"text": "a bathtub"}],
+        "hints": [
+          "Which one holds just a sip? It goes first.",
+          "Which one could you sit in? It goes last."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which unit would you use to measure how much water is in a fish tank?",
+        "options": [{"text": "liters"}, {"text": "grams"}, {"text": "minutes"}],
+        "answer": 0,
+        "hints": [
+          "Are you measuring how heavy something is, how long something takes, or how much liquid there is?",
+          "How much liquid is liquid volume. Which unit is for liquid volume?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You estimated and measured liquid volume in liters.",
+        "offscreen": "At bath or dish time, guess how many liters the tub or sink holds. Look for 1 L or 2 L on bottles in the kitchen."
+      }
+    ]
+  }
+}

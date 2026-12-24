@@ -1,0 +1,174 @@
+{
+  "id": "g4-w02-l03",
+  "order": 3,
+  "title": "Concrete words and sensory details",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.4.3.d"],
+  "objective": "Your child uses concrete words and phrases (exact nouns, precise verbs, numbers and names) and sensory details (what a character sees, hears, smells, tastes and feels) to tell the events of a story precisely. Your child learns to choose a few details that matter instead of piling on adjectives, and revises the most important moment of the unit story so the reader can be there.",
+  "objectiveChild": "I can use exact words and details from the five senses so my reader can picture my story.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The two versions of Market Morning in this lesson, copied or printed in large type",
+    "Your child's unit story draft from lesson 2",
+    "A paper bag",
+    "4 or 5 small things from the kitchen with a strong smell, sound or feel, such as an orange, a spoon, a cinnamon stick, a bag of rice or a pine cone",
+    "A sheet of paper with a five senses chart drawn on it",
+    "A colored pencil",
+    "Lined paper",
+    "A pencil",
+    "12 index cards",
+    "A marker",
+    "A notebook for each player"
+  ],
+  "vocabulary": [
+    {"word": "concrete word", "meaning": "An exact word for something you can see, hear, touch, taste or smell, like beagle instead of dog or banjo instead of music."},
+    {"word": "precise", "meaning": "Exactly right. A precise word tells the reader just what you mean, like trudged instead of went."},
+    {"word": "sensory detail", "meaning": "A detail about what a character sees, hears, smells, tastes or feels."},
+    {"word": "vague", "meaning": "Not clear or exact, like nice, stuff, good or things."},
+    {"word": "zoom in", "meaning": "Slow down at an important moment and give the reader the small details, like a camera moving close."}
+  ],
+  "prerequisites": ["g4-w02-l02"],
+  "checks": [
+    {
+      "id": "g4-w02-l03-c1",
+      "prompt": "Write this on paper: 'We went to the beach. It was really nice. There was stuff everywhere. I ate something good. Then a big thing happened with the water.' Say: 'Rewrite it with concrete words and sensory details so a reader can picture exactly what happened. Use at least three senses.'",
+      "lookFor": "Every vague word replaced: went with a precise verb, nice and good with details, stuff and something with exact nouns, the big thing with a concrete event (a wave knocked over the cooler). At least three senses, such as hot sand, the smell of sunscreen and the crash of a wave.",
+      "ifNotYet": "Circle the vague words together: went, nice, stuff, something, good, big thing. For each one, ask 'What exactly? Show me with one word you could take a picture of.' Then ask 'What did you hear? Smell? Feel?' and add one detail for each.",
+      "standards": ["W.4.3.d"],
+      "milestone": "Replaces vague words with concrete words and adds details from at least three senses, without help."
+    },
+    {
+      "id": "g4-w02-l03-c2",
+      "prompt": "Say: 'Close your eyes and picture the first snowfall of the year, or the first hot day of summer. Fill in the five senses chart with one exact detail for each sense. Then write a short paragraph that uses the three best ones.'",
+      "lookFor": "One concrete detail in each box (not just cold or hot) and a paragraph that uses three of them precisely, chosen because they fit the moment rather than to fill the chart.",
+      "ifNotYet": "Do it out loud first, one sense at a time: 'What do you see? What color exactly? What sound? Is it loud or soft?' Write the details for your child, then let them pick three and write the paragraph.",
+      "standards": ["W.4.3.d"],
+      "milestone": "Gathers sensory details and chooses the strongest ones for a paragraph."
+    },
+    {
+      "id": "g4-w02-l03-c3",
+      "prompt": "Say: 'Find the most important moment in your unit story draft. Zoom in: revise it with at least four concrete words or precise verbs and details from at least three senses.'",
+      "lookFor": "In colored pencil, at least four vague words swapped for concrete words or precise verbs, and at least three senses at the important moment, with the details fitting what is happening rather than slowing down an unimportant part.",
+      "ifNotYet": "Read the moment aloud and stop at each sentence to ask 'What exactly? What did it sound, smell or feel like?' Your child adds one detail per sentence, then reads it back.",
+      "standards": ["W.4.3.d"],
+      "milestone": "Revises an important moment of their own story with concrete words and sensory details."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-w02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Concrete words and sensory details",
+        "instructions_parent": "Read each item aloud if it helps. Your child circles an answer or writes on the lines, as the item says. Problem 8 is done in your child's own unit story draft.",
+        "items": [
+          {"type": "problem", "text": "Ravi's story says \"On my walk I saw a flower, a bird and a car.\" Give a more concrete word for each.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Give a more precise verb for said: when a coach is angry, and when a kid is speaking very quietly in the library.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which sense? \"The school gym smelled like rubber and floor wax.\"", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "Which sense? \"The hot cocoa burned the tip of my tongue.\"", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "Rewrite with concrete words: \"I got a thing for my birthday, and it was cool.\"", "answer": "lines", "lines": 2},
+          {"type": "choice", "text": "Pick the two best details for a scene where a kid is hiding during hide-and-seek. Circle two.", "choices": ["(a) the closet smelled like old shoes", "(b) the house had three bedrooms", "(c) footsteps creaked closer on the stairs", "(d) it was a Tuesday"]},
+          {"type": "problem", "text": "Fill a five senses chart for a thunderstorm at night, then write three sentences that use your best details.", "answer": "lines", "lines": 3, "visual": {"kind": "table", "min_cell": 0.9, "size": 17, "rows": [["Sense", "Exact details for a thunderstorm at night"], ["See", ""], ["Hear", ""], ["Smell", ""], ["Touch", ""], ["Taste", ""]]}},
+          {"type": "oral", "text": "Revise another moment of your unit story: one precise verb, one concrete noun and one detail from a sense you haven't used yet."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read both versions of Market Morning together before this game. Your child picks concrete words and precise verbs, names the sense a detail uses, sorts vague and concrete words and picks the most precise revision.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Concrete words are exact, like banjo instead of music. Sensory details tell what you see, hear, smell, taste and feel.",
+        "show": {"text": "music  →  a banjo that plinked and twanged"}
+      },
+      {
+        "type": "choose",
+        "say": "Which is the most concrete way to say a dog?",
+        "options": [{"text": "an animal"}, {"text": "a dog"}, {"text": "a muddy beagle puppy"}],
+        "answer": 2,
+        "hints": [
+          "A concrete word lets the reader picture exactly one thing. Which choice is most exact?",
+          "Which choice tells what kind of dog and what it looks like?"
+        ],
+        "praise": "Yes! A muddy beagle puppy is a picture the reader can see."
+      },
+      {
+        "type": "choose",
+        "say": "The tired hiker ___ up the steep hill. Which verb is most precise?",
+        "options": [{"text": "went"}, {"text": "trudged"}, {"text": "did"}, {"text": "got"}],
+        "answer": 1,
+        "hints": [
+          "A precise verb shows how the hiker moved. Which one shows slow, heavy steps?",
+          "Went, did and got could mean almost anything. Which word is left?"
+        ],
+        "praise": "Right. Trudged shows slow, tired steps, so the reader feels how hard the hill is."
+      },
+      {
+        "type": "choose",
+        "say": "Which sense does this detail use? The honey jars glowed amber in the sun.",
+        "options": [{"text": "Sight"}, {"text": "Smell"}, {"text": "Taste"}, {"text": "Touch"}],
+        "answer": 0,
+        "hints": [
+          "Glowed and amber describe something you notice with one part of your body. Which part?",
+          "Can you smell a color? Which sense notices color and light?"
+        ],
+        "praise": "Yes. Glowing and amber are things you see."
+      },
+      {
+        "type": "sort",
+        "say": "Sort the words: vague or concrete.",
+        "bins": [{"text": "Vague"}, {"text": "Concrete"}],
+        "items": [
+          {"text": "stuff", "bin": 0},
+          {"text": "wooden crates", "bin": 1},
+          {"text": "nice", "bin": 0},
+          {"text": "a straw hat", "bin": 1},
+          {"text": "things", "bin": 0},
+          {"text": "six fuzzy peaches", "bin": 1}
+        ],
+        "hints": [
+          "A concrete word is something you could take a picture of.",
+          "Could you draw stuff? Could you draw a straw hat?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which revision of 'The food was good' tells the experience most precisely?",
+        "options": [
+          {"text": "The food was really, really good."},
+          {"text": "The cornbread was warm and crumbly and a little sweet."},
+          {"text": "The food was very nice and good and yummy."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Adding really or very doesn't add a picture. Which choice names the food?",
+          "Which choice tells how the food felt and tasted?"
+        ],
+        "praise": "Yes. It names the food and gives touch and taste details."
+      },
+      {
+        "type": "choose",
+        "say": "Which detail uses the sense of touch?",
+        "options": [
+          {"text": "The peach gave a little under my thumb."},
+          {"text": "A banjo plinked near the middle of the market."},
+          {"text": "The tent smelled like fresh basil."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Touch is what you feel with your skin. Which detail is about pressing something?",
+          "Plinked is a sound, and basil is a smell. Which one is left?"
+        ],
+        "praise": "Right. Feeling the peach give under a thumb is a touch detail."
+      },
+      {
+        "type": "done",
+        "say": "You chose exact words and details from the senses!",
+        "offscreen": "Pick one food at dinner and describe it to a grown-up with three senses, without saying good or yummy."
+      }
+    ]
+  }
+}

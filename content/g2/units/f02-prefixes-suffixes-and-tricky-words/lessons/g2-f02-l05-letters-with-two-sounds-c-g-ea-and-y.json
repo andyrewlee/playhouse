@@ -1,0 +1,146 @@
+{
+  "id": "g2-f02-l05",
+  "order": 5,
+  "title": "Letters with two sounds: c, g, ea and y",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.2.3.e"],
+  "objective": "Your child identifies and reads words with common spellings that make more than one sound: c as /k/ or /s/ (cat, city), g as /g/ or /j/ (go, giant), ea as long e or short e (seat, bread) and y as /y/, long i or long e (yes, my, happy). Your child uses the clues that help (c and g before e, i or y; y at the end of a short or a long word) and, when a word could go either way, tries one sound, then the other, and keeps the one that makes a real word.",
+  "objectiveChild": "I can read words where a letter can make two sounds, like c in cat and city.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "4 kitchen packages with c words on the front, such as cereal, crackers, rice and juice",
+    "32 word cards: cat, cup, cake, cot, cent, city, rice, face, pencil, go, gum, gate, gem, giant, page, cage, girl, gift, get, seat, team, eat, head, bread, ready, my, fly, sky, happy, baby, funny, yes",
+    "6 sheets of paper labeled cat, city, go, gem, seat and bread",
+    "2 bowls",
+    "4 more ea word cards: peach, beach, feather, heavy",
+    "2 chairs",
+    "A slice of bread or a picture of one",
+    "A crayon or highlighter",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "hard c and soft c", "meaning": "C can say /k/ like in cat (hard) or /s/ like in city (soft)."},
+    {"word": "hard g and soft g", "meaning": "G can say /g/ like in go (hard) or /j/ like in gem (soft)."},
+    {"word": "flex", "meaning": "To try one sound, then the other, until the word is one you know."}
+  ],
+  "prerequisites": ["g2-f02-l04", "g2-f01-l03"],
+  "checks": [
+    {
+      "id": "g2-f02-l05-c1",
+      "prompt": "Write in a column: cent, cup, gem, gum, rice, page. 'Read these words to me. Which c and g words have the soft sound?'",
+      "lookFor": "Reads all six, and names cent, rice, gem and page as the soft sounds, because the c or g comes before e or i.",
+      "ifNotYet": "Play Soft or hard with the cat, city, go and gem sheets. Your child highlights the letter after each c or g before reading. Do six cards a day for about a week.",
+      "standards": ["RF.2.3.e"],
+      "milestone": "Secure: all six read correctly, with the soft words named."
+    },
+    {
+      "id": "g2-f02-l05-c2",
+      "prompt": "Write in a column: team, head, sky, funny, girl. 'Read these words to me.'",
+      "lookFor": "Reads all five: ea long in team and short in head, y as long i in sky and long e in funny, and g as /g/ in girl.",
+      "ifNotYet": "For each word, your child tries one sound, then the other, and says which makes a real word. Practice four words a day for about a week, mixing ea and y words.",
+      "standards": ["RF.2.3.e"],
+      "milestone": "Secure: 5 of 5, or 4 of 5 with a quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-f02-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Letters with two sounds: c, g, ea and y",
+        "instructions_parent": "Your child reads each word aloud and says which sound the bold letters make, like /s/ or /k/ for c. For 5 to 8 they read the whole line and sound out the word with the bold letters. For 9 and 10 they read the sentence aloud and point to the soft c, soft g, ea and y words.",
+        "items": [
+          {"type": "problem", "text": "**c**ent", "big": true, "answer": "none"},
+          {"type": "problem", "text": "**c**up", "big": true, "answer": "none"},
+          {"type": "problem", "text": "**g**em", "big": true, "answer": "none"},
+          {"type": "problem", "text": "h**ea**d", "big": true, "answer": "none"},
+          {"type": "problem", "text": "Kenji's kite is up in the sk**y**", "big": true, "answer": "none"},
+          {"type": "problem", "text": "Zainab's new cousin is a bab**y**", "big": true, "answer": "none"},
+          {"type": "problem", "text": "A birthday **g**ift for Kenji", "big": true, "answer": "none"},
+          {"type": "problem", "text": "The **g**iant in Zainab's story", "big": true, "answer": "none"},
+          {"type": "oral", "text": "Kenji's city cousins ate bread and rice.", "big": true},
+          {"type": "oral", "text": "At the pet store, a happy puppy sat in a huge cage.", "big": true}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Some letters can make two sounds. C says /k/ in cat and /s/ in city. Look at the letter after the c.", "show": [{"text": "cat"}, {"text": "city"}]},
+      {
+        "type": "sort",
+        "say": "Read each word. Does the c say /k/ or /s/?",
+        "bins": [{"text": "c says /k/"}, {"text": "c says /s/"}],
+        "items": [
+          {"text": "cup", "bin": 0},
+          {"text": "cent", "bin": 1},
+          {"text": "cake", "bin": 0},
+          {"text": "rice", "bin": 1},
+          {"text": "cot", "bin": 0},
+          {"text": "pencil", "bin": 1}
+        ],
+        "hints": ["Look at the letter right after the c. Is it e, i or y?", "When e, i or y comes after c, the c usually says /s/."]
+      },
+      {
+        "type": "choose",
+        "say": "Which word has a g that sounds like /j/?",
+        "options": [{"text": "gum"}, {"text": "giant"}, {"text": "gate"}],
+        "answer": 1,
+        "hints": ["Look at the letter right after each g.", "G often says /j/ when e, i or y comes next. Which g has an i after it?"]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Try the soft g. Then find its picture.",
+        "word": "giraffe",
+        "options": [{"picture": "giraffe"}, {"picture": "goat"}],
+        "answer": 0,
+        "hints": ["The g comes before i. Try /j/ for the g.", "Read it in parts: gi, raffe. Which animal is it?"]
+      },
+      {
+        "type": "choose",
+        "say": "Read: The girl got a gift. What sound does each g make?",
+        "options": [{"text": "/g/ as in go"}, {"text": "/j/ as in gem"}],
+        "answer": 0,
+        "hints": ["Try /j/ for the g in girl. Is that a word?", "Some g words break the clue. Try /g/ in girl and gift."]
+      },
+      {
+        "type": "choose",
+        "say": "In which word does ea say short e, as in bed?",
+        "options": [{"text": "seat"}, {"text": "bread"}, {"text": "team"}],
+        "answer": 1,
+        "hints": ["Read each word with a long e first. Which one is not a real word that way?", "Try short e in each one. Which word do you know?"]
+      },
+      {
+        "type": "sort",
+        "say": "Read each word. Does the y at the end say long i or long e?",
+        "bins": [{"text": "y says long i"}, {"text": "y says long e"}],
+        "items": [
+          {"text": "my", "bin": 0},
+          {"text": "happy", "bin": 1},
+          {"text": "fly", "bin": 0},
+          {"text": "baby", "bin": 1},
+          {"text": "sky", "bin": 0},
+          {"text": "funny", "bin": 1}
+        ],
+        "hints": ["Clap each word. Does it have one syllable or two?", "Y at the end of a one-syllable word says long i. At the end of a longer word, it says long e."]
+      },
+      {
+        "type": "build-word",
+        "say": "Spell city. The /s/ sound is spelled with a c.",
+        "word": "city",
+        "letters": ["c", "i", "t", "y", "s", "e"],
+        "hints": ["City starts with c, then i. What comes next?", "City ends with a y that says long e."]
+      },
+      {
+        "type": "choose",
+        "say": "Which word fits? I put jam on my ___.",
+        "options": [{"text": "bread"}, {"text": "bead"}],
+        "answer": 0,
+        "hints": ["Read both words. Do you put jam on a bead?", "Try short e in the first word. What do you eat with jam?"]
+      },
+      {"type": "done", "say": "You can read letters that make two sounds! Now let's play away from the screen.", "offscreen": "Soft or hard: lay out the cat, city, go and gem sheets. Your child reads word cards like cent, cup, gem and gum and puts each on the sheet with the same sound."}
+    ]
+  }
+}

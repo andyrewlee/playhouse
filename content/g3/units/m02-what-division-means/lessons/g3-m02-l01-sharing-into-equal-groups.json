@@ -1,0 +1,152 @@
+{
+  "id": "g3-m02-l01",
+  "order": 1,
+  "title": "Sharing into equal groups",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.OA.A.2", "MP4"],
+  "objective": "Your child learns that division shares a total into a number of equal groups and tells how many are in each group. They read and write a division equation such as 15 ÷ 3 = 5 and say what each number means in a sharing story.",
+  "objectiveChild": "I can share a total into equal groups and write a division to show how many are in each group.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A bowl of at least 30 crackers, grapes or cereal pieces",
+    "40 counters, such as dried beans or buttons",
+    "6 small plates or napkins",
+    "A stuffed animal",
+    "An index card with the ÷ sign written on it",
+    "20 index cards for the Plate Picker game",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "divide", "meaning": "To share a total into equal groups."},
+    {"word": "equal groups", "meaning": "Groups that all have the same number of things."},
+    {"word": "division sign", "meaning": "The sign ÷, read as divided by."},
+    {"word": "quotient", "meaning": "The answer to a division. In a sharing story it is how many each group gets."}
+  ],
+  "prerequisites": ["g2-m02-l06", "g2-m02-l03"],
+  "checks": [
+    {
+      "id": "g3-m02-l01-c1",
+      "prompt": "Put out 20 counters and 4 bowls. Say: 'Share these equally into the 4 bowls. How many are in each bowl? Write the division.'",
+      "lookFor": "Your child deals the counters so every bowl gets the same number, finds 5 in each bowl and writes 20 ÷ 4 = 5.",
+      "ifNotYet": "Deal together, one counter to each bowl in turn, saying 'one for you, one for you' until the pile is gone. Share two small totals a day (12 into 3 bowls, 10 into 2 bowls) for a week.",
+      "standards": ["3.OA.A.2"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g3-m02-l01-c2",
+      "prompt": "Write 18 ÷ 3 = 6. Say: 'Tell me a sharing story for this. What does the 6 mean in your story?'",
+      "lookFor": "A story where 18 things are shared equally among 3 people or places, and your child says the 6 is how many each one gets.",
+      "ifNotYet": "Give the start of a story: '18 grapes, 3 friends, shared fairly.' Your child acts it out with counters and finishes the story. Try a new division the next day.",
+      "standards": ["3.OA.A.2"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Sharing into equal groups",
+        "instructions_parent": "Read each problem aloud if that helps. Your child can share real counters into bowls, then writes the division and the answer, like 10 ÷ 2 = 5, on the line.",
+        "items": [
+          {"type": "problem", "text": "Share 10 counters equally into 2 bowls. How many in each bowl?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Mei puts 12 strawberries on 4 plates, the same number on each. How many strawberries are on each plate?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "15 shared equally into 5 groups. How many in each group?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Grandma bakes 18 cookies for 3 grandchildren to share equally. How many cookies does each grandchild get?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "24 shared equally into 6 groups. How many in each group?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Kofi and 2 friends share 21 grapes equally. How many grapes does each of the 3 friends get?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Ines puts 32 stickers on 4 album pages, the same number on each page. How many stickers are on each page?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write a sharing story for 40 ÷ 5 and solve it.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Division shares a total into equal groups. 12 shared into 3 equal groups is 4 in each group: 12 ÷ 3 = 4.",
+        "show": {"text": "12 ÷ 3 = 4"}
+      },
+      {
+        "type": "equation",
+        "say": "Share 15 cookies equally onto 3 plates. How many cookies go on each plate?",
+        "a": 15,
+        "b": 3,
+        "op": "÷",
+        "options": [3, 5, 6],
+        "answer": 5,
+        "picture": "cookie",
+        "hints": [
+          "Deal the cookies one at a time, one to each plate, until none are left.",
+          "Count the cookies on just one plate. Do all 3 plates match?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "20 stickers are shared equally among 4 friends. Which division matches the story?",
+        "options": [{"text": "4 ÷ 20"}, {"text": "20 ÷ 5"}, {"text": "20 ÷ 4"}],
+        "answer": 2,
+        "hints": [
+          "What is the total being shared? It goes first, before the ÷ sign.",
+          "How many friends share the stickers? That number goes after the ÷ sign."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "6 children share 18 apples equally. How many apples does each child get?",
+        "a": 18,
+        "b": 6,
+        "op": "÷",
+        "options": [2, 3, 12],
+        "answer": 3,
+        "picture": "apple",
+        "hints": [
+          "Give each of the 6 children 1 apple. How many apples are left to share?",
+          "Keep dealing rounds, one apple to each child. Count the rounds until the apples run out."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "24 crayons go into 4 boxes, the same number in each box. What does 24 ÷ 4 tell you?",
+        "options": [{"text": "The number of boxes"}, {"text": "The number of crayons in each box"}, {"text": "The total number of crayons"}],
+        "answer": 1,
+        "hints": [
+          "Which numbers does the story already give you?",
+          "The story tells the total and the number of boxes. What is still unknown?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Share 28 pencils equally into 4 cups. How many pencils go in each cup?",
+        "a": 28,
+        "b": 4,
+        "op": "÷",
+        "options": [6, 7, 8],
+        "answer": 7,
+        "picture": "pencil",
+        "hints": [
+          "Try 5 in each cup. 4 cups of 5 is 20. Are there pencils left over?",
+          "Try 6 in each cup. 4 cups of 6 is 24. Are there still pencils left?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mia shares 32 beads equally among 4 bracelets. What number of beads goes on each bracelet?",
+        "options": [{"numeral": 8}, {"numeral": 6}, {"numeral": 28}],
+        "answer": 0,
+        "hints": [
+          "Try 5 beads on each bracelet. 4 groups of 5 is 20. Is that all 32 beads?",
+          "Count by 4s to 32. How many 4s do you say?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You shared totals into equal groups and wrote divisions.",
+        "offscreen": "At snack time, share some crackers or grapes equally between the people at the table. Write the division on a napkin."
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "id": "g6-m10-l04",
+  "order": 4,
+  "title": "Distance, time and constant speed",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.EE.C.9", "MP1"],
+  "objective": "Your child writes an equation for distance and time at a constant speed, such as d = 65t for a car at 65 miles per hour, with time as the independent variable. They connect it to a table and a graph, use it both ways (how far in 3 hours, how long for 260 miles), find the speed from a table or a story, and compare two speeds by their equations and the steepness of their graphs.",
+  "objectiveChild": "I can write and use an equation like d = 65t for distance and time at a steady speed.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Graph paper",
+    "A ruler",
+    "Colored pencils in two colors",
+    "A tape measure",
+    "A timer or a phone stopwatch",
+    "A calculator for checking",
+    "Paper and a pencil",
+    "Painter's tape",
+    "A die",
+    "Index cards"
+  ],
+  "vocabulary": [
+    {"word": "speed", "meaning": "How far something travels in one unit of time, such as 65 miles in each hour."},
+    {"word": "constant speed", "meaning": "A speed that stays the same for the whole trip, so the same distance is covered every hour."},
+    {"word": "rate", "meaning": "How much one quantity changes for each 1 of another quantity. Miles per hour is a rate."},
+    {"word": "per", "meaning": "For each. 65 miles per hour means 65 miles for each hour."}
+  ],
+  "prerequisites": ["g6-m10-l03"],
+  "checks": [
+    {
+      "id": "g6-m10-l04-c1",
+      "prompt": "Say: 'A car drives at a constant 65 miles per hour. Write an equation for the distance d after t hours. Make a table for 0 to 4 hours, then tell me how long it takes to drive 325 miles.'",
+      "lookFor": "d = 65t. The table: t is 0, 1, 2, 3, 4 and d is 0, 65, 130, 195, 260. 325 miles takes 5 hours, because 325 ÷ 65 = 5 (or 260 + 65 = 325 is one more hour).",
+      "ifNotYet": "Ask 'How far does the car go in 1 hour? In 2 hours?' and write each row as it is said. Then ask 'What do you do to the hours to get the miles?' Do one speed story a day for a week, then ask again.",
+      "standards": ["6.EE.C.9", "MP1"],
+      "milestone": "All checks right on one day, with units on every answer."
+    },
+    {
+      "id": "g6-m10-l04-c2",
+      "prompt": "Say: 'A train travels 180 miles in 3 hours at a steady speed. What is its speed? Write an equation for its distance, and find how far it goes in 5 hours.'",
+      "lookFor": "60 miles per hour, because 180 ÷ 3 = 60. The equation d = 60t, and 300 miles in 5 hours.",
+      "ifNotYet": "Ask 'If the train goes the same distance every hour, how far is that in 1 hour?' Share 180 into 3 equal parts on paper. Do one find-the-speed story a day for a week, then ask again.",
+      "standards": ["6.EE.C.9", "MP1"],
+      "milestone": "All checks right on one day, with units on every answer."
+    },
+    {
+      "id": "g6-m10-l04-c3",
+      "prompt": "Say: 'A walker goes 3 miles per hour and a cyclist goes 12 miles per hour, both starting at the same time and place. Graph both on one set of axes for 0 to 3 hours. Whose line is steeper, and how far apart are they after 2 hours?'",
+      "lookFor": "Walker d = 3t and cyclist d = 12t, time across and distance up. The cyclist's line is steeper. After 2 hours the cyclist has gone 24 miles and the walker 6, so they are 18 miles apart.",
+      "ifNotYet": "Make both tables first, side by side, and plot one line at a time in two colors. Ask 'After 1 hour, who is farther along? Where does that show on the graph?' Do one pair a day for a week, then ask again.",
+      "standards": ["6.EE.C.9", "MP1"],
+      "milestone": "All checks right on one day, with units on every answer."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m10-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Distance, time and constant speed",
+        "instructions_parent": "Your child writes the unit (miles, hours, meters, seconds) on every answer. A calculator is fine for problems 7 to 10 once the equation is written.",
+        "items": [
+          {"type": "problem", "text": "The bus to the science museum travels at a constant 50 miles per hour. Write an equation for the distance d after t hours.", "answer": "box"},
+          {"type": "problem", "text": "Make a table for the bus for t = 0, 1, 2, 3, 4.", "answer": "none", "visual": {"kind": "table", "rows": [["t (hours)", "0", "1", "2", "3", "4"], ["d (miles)", "", "", "", "", ""]], "min_cell": 0.6}},
+          {"type": "problem", "text": "How far does the bus go in 6 hours?", "answer": "box"},
+          {"type": "problem", "text": "How long does the bus take to go 350 miles?", "answer": "box"},
+          {"type": "problem", "text": "How far does the bus go in half an hour?", "answer": "box"},
+          {"type": "problem", "text": "Kenji runs a 15-mile trail race in 3 hours at a steady pace. What is Kenji's speed? Write an equation for the distance.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A drone flies 9 meters each second. How far does it fly in 1 minute?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Sound travels about 340 meters each second. In a storm, Fatima counts 5 seconds between the lightning and the thunder. About how far away is the lightning?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Which is faster: a car with d = 45t, or a car that goes 200 miles in 4 hours? Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Zara walks (d = 3t) and Uncle Ramón cycles (d = 12t). They start together. How far apart are they after 3 hours?", "answer": "box", "work": 0.5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "A car drives at a steady 65 miles per hour. Every hour it goes 65 more miles, so the distance is d equals 65t.", "show": [{"text": "t (hours): 0, 1, 2, 3"}, {"text": "d (miles): 0, 65, 130, 195"}, {"text": "d = 65t"}]},
+      {
+        "type": "equation",
+        "say": "The car goes 65 miles each hour, for 3 hours. How many miles is that in all?",
+        "a": 65,
+        "b": 3,
+        "op": "×",
+        "options": [68, 195, 205],
+        "answer": 195,
+        "hints": [
+          "Use d = 65t with t = 3. What do you multiply?",
+          "60 × 3 is 180 and 5 × 3 is 15. Put them together."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "The car drives 260 miles, going 65 miles each hour. How many hours does it take?",
+        "a": 260,
+        "b": 65,
+        "op": "÷",
+        "options": [4, 5, 195],
+        "answer": 4,
+        "hints": [
+          "How many 65s fit into 260? Count up by 65.",
+          "65, 130, 195, 260. How many 65s did you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A train goes 240 miles in 4 hours at a steady speed. Which equation gives its distance d after t hours?",
+        "options": [{"text": "d = 240t"}, {"text": "d = 4t"}, {"text": "d = 60t"}],
+        "answer": 2,
+        "hints": [
+          "First find the speed: how far does the train go in 1 hour?",
+          "240 miles shared over 4 hours. What is 240 ÷ 4?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "A cyclist rides 12 miles each hour. The line shows the miles after each hour. Which distances are missing?",
+        "from": 0,
+        "to": 60,
+        "step": 12,
+        "missing": [24, 48],
+        "options": [24, 30, 48],
+        "hints": [
+          "Count by 12 from 0. What comes after 12?",
+          "36 is on the line. What is 36 plus 12?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Kai walks with d = 3t and Lee walks with d = 4t. On a graph of distance and time, whose line is steeper?",
+        "options": [{"text": "Kai's line"}, {"text": "Lee's line"}, {"text": "they are equally steep"}],
+        "answer": 1,
+        "hints": [
+          "Who goes farther in 1 hour?",
+          "The faster walker's line climbs more for each hour across."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The car goes 65 miles each hour. How far does it go in half an hour?",
+        "options": [{"text": "32.5 miles"}, {"text": "130 miles"}, {"text": "65.5 miles"}],
+        "answer": 0,
+        "hints": [
+          "Half an hour is t = 0.5. Is the distance more or less than 65 miles?",
+          "Half of 64 is 32, and half of 1 more mile is 0.5."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sound travels about 340 meters each second. You count 3 seconds between a lightning flash and its thunder. About how far away is the lightning?",
+        "options": [{"text": "about 1,020 meters"}, {"text": "about 343 meters"}, {"text": "about 113 meters"}],
+        "answer": 0,
+        "hints": [
+          "The distance is d = 340t. What is t here?",
+          "Multiply 340 by 3: 300 × 3 and 40 × 3."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You wrote and used equations for distance and time at a steady speed, both ways.",
+        "offscreen": "On your next car or bus ride, look at the speed. Work out how far you would go in 2 hours and in half an hour at that speed."
+      }
+    ]
+  }
+}

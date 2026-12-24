@@ -1,0 +1,160 @@
+{
+  "id": "g6-r01-l03",
+  "order": 3,
+  "title": "How a plot unfolds and characters change",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.6.3", "RL.6.1"],
+  "objective": "Your child describes how a story's plot unfolds in a series of episodes, from the setup through the climax to the resolution, and explains how each episode leads to the next. They describe how the main character responds at each stage and how he changes by the end, citing evidence for each change.",
+  "objectiveChild": "I can trace how a plot unfolds episode by episode and explain how a character responds and changes.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The story Three Mornings at Cutter's Landing, printed in large type",
+    "Eight to ten books for a book mountain",
+    "Eight sticky notes",
+    "A sheet of paper folded into three rows",
+    "A pencil",
+    "Index cards"
+  ],
+  "vocabulary": [
+    {"word": "episode", "meaning": "One part of a story's plot, like a scene in a show, that leads to the next part."},
+    {"word": "rising action", "meaning": "The events that build tension after a story's problem is set up."},
+    {"word": "climax", "meaning": "The moment of greatest tension, when the story turns."},
+    {"word": "resolution", "meaning": "How the story's problem is settled at the end."},
+    {"word": "foreshadow", "meaning": "To give a hint early in a story about something that will matter later."}
+  ],
+  "prerequisites": ["g6-r01-l02"],
+  "checks": [
+    {
+      "id": "g6-r01-l03-c1",
+      "prompt": "Ask: 'How does the plot of Three Mornings at Cutter's Landing unfold? Tell me what happens in each episode and how each one leads to the next.'",
+      "lookFor": "Monday sets up Caleb's fear and his job; Thursday he tips over, finds he can stand and learns to paddle straight, which prepares him; Saturday the wind and drifting girl build to the climax when he paddles out; the resolution is the girl safe and his name on the board. Your child names a link, such as Thursday's practice paying off on Saturday.",
+      "ifNotYet": "Place the three episode headings on the plot mountain together. For each, ask 'What does Caleb get here that he'll need later?' and draw an arrow only when your child can say why.",
+      "standards": ["RL.6.3"],
+      "milestone": "Describes how a plot unfolds in a series of episodes."
+    },
+    {
+      "id": "g6-r01-l03-c2",
+      "prompt": "Ask: 'How does Caleb change from Monday to Saturday? Cite evidence from the start and the end.'",
+      "lookFor": "From avoiding the water to acting bravely while afraid. Start: \"he said he was fine\" and \"really fine\"; he stays on the dock. End: \"he zipped up his life jacket, dragged the last kayak into the water and paddled\" and spoke \"in the calmest voice he had ever used.\" Your child may name Thursday as what changed him.",
+      "ifNotYet": "Make a two-column chart, Monday Caleb and Saturday Caleb. Find one sentence for each column together, then ask 'What happened in between?'",
+      "standards": ["RL.6.3", "RL.6.1"],
+      "milestone": "Explains how a character changes as the plot moves toward a resolution, with cited evidence."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-r01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How a plot unfolds and characters change",
+        "instructions_parent": "Your child reads the Thursday episode aloud alone, then answers on the printed page, citing evidence where asked.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "What is the setup of the story? Name the character, the setting and his problem.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Why does Caleb remember four seconds as four minutes?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What does Caleb say each time Ruth offers to let him try on Monday? What does that show?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Farah is making a poster of the story's plot. Name two things that happen on Thursday that Caleb will need on Saturday, so Farah can draw arrows from one to the other.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What event begins the trouble on Saturday?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why does the author have the radio fail?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Siosaia says the climax is when Ruth paints Caleb's name on the board. Is Siosaia right? Explain your choice of climax.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "How does Caleb change from Monday to Saturday? Cite one piece of evidence from each.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "What does Ruth mean by \"Assistant means a lot of things\"?", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Three Mornings at Cutter's Landing together before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A plot unfolds in episodes. Each one leads to the next, and the main character responds and changes along the way.",
+        "show": {"text": "Setup, rising action, climax, falling action, resolution"}
+      },
+      {
+        "type": "order",
+        "say": "Put these events from the story in order.",
+        "items": [
+          {"text": "Caleb hands out life jackets from the dock."},
+          {"text": "Caleb tips over and finds he can stand."},
+          {"text": "The wind comes up and a girl drifts toward the red buoy."},
+          {"text": "Caleb paddles out and tows her back."},
+          {"text": "Ruth paints Caleb's name on the staff board."}
+        ],
+        "hints": [
+          "Use the episode headings: Monday, Thursday, Saturday. Which day is each event?",
+          "On Saturday, what has to happen before Caleb can paddle out?"
+        ],
+        "praise": "Yes. You followed the plot episode by episode."
+      },
+      {
+        "type": "choose",
+        "say": "Why does Caleb stay on the dock on Monday?",
+        "options": [
+          {"text": "Ruth won't let assistants paddle."},
+          {"text": "He thinks kayaking is boring."},
+          {"text": "A canoe tipped over with him at camp when he was eight."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Find the sentence that says when Caleb was last in a boat.",
+          "What happened to him at summer camp, and how long did it feel?"
+        ],
+        "praise": "Right. The setup tells us where his fear comes from."
+      },
+      {
+        "type": "choose",
+        "say": "Which event is the climax, the moment of greatest tension?",
+        "options": [
+          {"text": "Ruth explains the rule about the red buoy."},
+          {"text": "Caleb paddles out to reach the girl before the red buoy."},
+          {"text": "Ruth paints Caleb's name on the staff board."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Where in the story is your heart beating fastest?",
+          "Which moment could still go either way: Caleb freezes, or Caleb goes?"
+        ],
+        "praise": "Yes. That is where the tension peaks and the story turns."
+      },
+      {
+        "type": "choose",
+        "say": "How does the Thursday episode set up Saturday?",
+        "options": [
+          {"text": "Caleb learns tipping over is not a disaster, and he practices keeping the kayak straight."},
+          {"text": "Caleb learns the name of every kayak."},
+          {"text": "Ruth takes a group of tourists to see the herons."}
+        ],
+        "answer": 0,
+        "hints": [
+          "On Saturday, what does Caleb do the way he had practiced?",
+          "What does Caleb find out about falling in when his foot hits the bottom?"
+        ],
+        "praise": "Right. Thursday gives Caleb what he needs on Saturday, so the climax is believable."
+      },
+      {
+        "type": "sort",
+        "say": "Is this Caleb at the start of the story, or at the end?",
+        "bins": [{"text": "Start"}, {"text": "End"}],
+        "items": [
+          {"text": "Says he is fine and stays on the dock", "bin": 0},
+          {"text": "Remembers four seconds as four minutes", "bin": 0},
+          {"text": "Speaks in the calmest voice he has ever used", "bin": 1},
+          {"text": "Zips up his life jacket and paddles out", "bin": 1}
+        ],
+        "hints": [
+          "Which actions avoid the water, and which go toward it?",
+          "Which ones happen on Monday, and which on Saturday?"
+        ],
+        "praise": "Yes. You can show how Caleb changed with evidence from both ends."
+      },
+      {
+        "type": "done",
+        "say": "You traced the plot episode by episode and showed how Caleb changed!",
+        "offscreen": "Tell someone at home the story of a movie you like in three episodes. Name the climax, and say how the main character changed."
+      }
+    ]
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "id": "g5-h01-l04",
+  "order": 4,
+  "title": "Disease, conquest and exchange",
+  "strand": "history",
+  "domain": "Geography",
+  "standards": [
+    "D2.Geo.9.3-5",
+    "D2.Geo.12.3-5"
+  ],
+  "objective": "Your child sorts what crossed the Atlantic after 1492, reads the words of Nahua writers about smallpox, and traces effects near and far. They explain how disease and conquest changed where people lived, and how events in the Americas changed lives in Europe and Africa.",
+  "objectiveChild": "I can explain how what happened in the Americas after 1492 changed where people lived, there and far away.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "24 small cards or slips, plus a few blank ones",
+    "A large sheet of paper with a rough world map",
+    "Pencils in two colors",
+    "The timeline from lesson 1",
+    "Sticky notes",
+    "Five foods from your kitchen"
+  ],
+  "vocabulary": [
+    {
+      "word": "Columbian Exchange",
+      "meaning": "The movement of plants, animals, people and diseases across the Atlantic after 1492."
+    },
+    {
+      "word": "epidemic",
+      "meaning": "When a disease spreads quickly to a great many people."
+    },
+    {
+      "word": "conquest",
+      "meaning": "Taking over a land and its people by force."
+    },
+    {
+      "word": "catastrophe",
+      "meaning": "A sudden, terrible event that changes many lives."
+    },
+    {
+      "word": "ally",
+      "meaning": "A person or group that joins with another for a shared goal."
+    }
+  ],
+  "prerequisites": [
+    "g5-h01-l03"
+  ],
+  "checks": [
+    {
+      "id": "g5-h01-l04-c1",
+      "prompt": "Say: 'How did disease change the towns of Mexico? Who lived there before, and what happened afterward?'",
+      "lookFor": "Many Native people died, some towns emptied or disappeared, and survivors lived under Spanish rule. Your child may add that some towns recovered.",
+      "ifNotYet": "Go back to the map and follow only the smallpox arrow. Draw one town before, during and after, using words and numbers, not pictures of sick people.",
+      "standards": [
+        "D2.Geo.9.3-5"
+      ],
+      "milestone": "Explains how a catastrophe changed where people lived."
+    },
+    {
+      "id": "g5-h01-l04-c2",
+      "prompt": "Say: 'Pick one thing that crossed the ocean after 1492. How did it change life for people far away?'",
+      "lookFor": "Names a clear link between places, such as potatoes feeding more people in Europe, or sugar planters in the Caribbean causing Africans to be captured and shipped.",
+      "ifNotYet": "Choose one card a day and finish this aloud: 'Because of ____ in ____, people in ____ ____.'",
+      "standards": [
+        "D2.Geo.12.3-5"
+      ],
+      "milestone": "Explains how events in one place affect people in another."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g5-h01-l04.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Disease, conquest and exchange",
+        "instructions_parent": "Read the questions together first, then give quiet time. Your child may talk an answer through before writing. In 5 and 6, look for causes linked to what happened to people. Make room for how your child feels about it.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "What was the Columbian Exchange?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Name two foods that came from the Americas and two plants or animals that were brought to the Americas.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Why was smallpox so much deadlier in the Americas than in Europe?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Give two reasons, besides disease itself, why so many people died.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "How did disease and conquest change where people lived in Mexico and the Caribbean?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Draw a chain of three boxes with arrows that shows how sugar in the Caribbean changed the lives of people in Africa.",
+            "answer": "space",
+            "space": 1.7
+          },
+          {
+            "type": "problem",
+            "text": "Kai says, \"A few Spanish soldiers beat the whole Aztec Empire by themselves.\" What is missing?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Imagine a plant disease destroys most of the wheat in one big farming country today. How might that affect people who live thousands of miles away?",
+            "answer": "lines",
+            "lines": 3
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "After 1492, ships joined two halves of the world. Let's think about what crossed, and what it changed.",
+        "show": [
+          {
+            "text": "foods"
+          },
+          {
+            "text": "people"
+          },
+          {
+            "text": "diseases"
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Where was it first farmed or raised?",
+        "bins": [
+          {
+            "text": "The Americas"
+          },
+          {
+            "text": "Europe, Asia or Africa"
+          }
+        ],
+        "items": [
+          {
+            "text": "potatoes",
+            "bin": 0
+          },
+          {
+            "text": "wheat",
+            "bin": 1
+          },
+          {
+            "text": "tomatoes",
+            "bin": 0
+          },
+          {
+            "text": "horses",
+            "bin": 1
+          },
+          {
+            "text": "cacao",
+            "bin": 0
+          }
+        ],
+        "hints": [
+          "Which ones could the Inca or the Mexica have eaten in 1450?",
+          "Pizza bread and cattle came from one side, pizza sauce from the other."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why did smallpox kill so many more people in the Americas than in Europe?",
+        "options": [
+          {
+            "text": "Doctors in the Americas were lazy"
+          },
+          {
+            "text": "The weather was colder"
+          },
+          {
+            "text": "No one there had ever met it before"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Who had lived with smallpox for centuries already?",
+          "People who survive smallpox are protected. Had anyone in the Americas had it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why did many warriors from Tlaxcala fight beside the Spanish?",
+        "options": [
+          {
+            "text": "The Mexica were their old enemies"
+          },
+          {
+            "text": "They were paid in tomatoes"
+          },
+          {
+            "text": "They wanted to move to Spain"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Were all Native peoples on the same side?",
+          "They had been at war with the Mexica for generations."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the chain in order, from first cause to last effect.",
+        "items": [
+          {
+            "text": "Sugarcane is carried to the Caribbean"
+          },
+          {
+            "text": "Planters want many workers"
+          },
+          {
+            "text": "Planters buy captured Africans"
+          },
+          {
+            "text": "Millions of people live far from their homes"
+          }
+        ],
+        "hints": [
+          "What had to cross the ocean before there could be sugar fields?",
+          "Planters wanted workers. What did they choose to do next?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which of these was a choice people made?",
+        "options": [
+          {
+            "text": "Smallpox spreading from person to person"
+          },
+          {
+            "text": "Forcing others to work on sugar plantations"
+          },
+          {
+            "text": "Potatoes growing well in cool weather"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Which one could somebody have decided not to do?",
+          "Germs and plants don't decide. Who does?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How do we know what the smallpox of 1520 was like for people in the Mexica capital?",
+        "options": [
+          {
+            "text": "Nahua writers wrote about it in their own language"
+          },
+          {
+            "text": "There are photographs"
+          },
+          {
+            "text": "Nobody knows"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Who made the book in Tlatelolco?",
+          "Photography came three hundred years later. What else keeps a memory?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You followed one event around the world.",
+        "offscreen": "Choose one food at dinner and tell its story: where it began, and who carried it."
+      }
+    ]
+  }
+}

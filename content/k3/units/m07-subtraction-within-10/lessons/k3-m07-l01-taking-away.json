@@ -1,0 +1,227 @@
+{
+  "id": "k3-m07-l01",
+  "order": 1,
+  "title": "Taking away",
+  "strand": "math",
+  "domain": "Math",
+  "week": 21,
+  "standards": ["K.OA.A.1"],
+  "objective": "Your child starts with a group of real objects (up to 10), takes some away, and tells how many are left, saying it as '6 take away 2 is 4'. They show taking away with objects and with fingers (putting fingers down) and know that taking away leaves fewer than they started with.",
+  "objectiveChild": "I can take some away and tell how many are left.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "A carton with 6 real eggs",
+    "An empty egg carton, cut down to 10 cups",
+    "10 cotton balls, pom-poms or foil balls as pretend eggs",
+    "Two bowls",
+    "A napkin",
+    "8 small toys",
+    "A sticky note and a pencil",
+    "7 grapes (cut lengthwise) or crackers on a plate",
+    "6 paper cups or empty plastic bottles",
+    "A rolled-up pair of socks"
+  ],
+  "manipulatives": ["k3-pr-ten-frame", "k3-pr-counters"],
+  "vocabulary": [
+    {"word": "take away", "meaning": "Move some out of the group."},
+    {"word": "left", "meaning": "The ones that are still there."},
+    {"word": "fewer", "meaning": "Not as many."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m07-l01-c1",
+      "prompt": "Put out 6 blocks. 'Take away 2. How many are left?'",
+      "lookFor": "4",
+      "ifNotYet": "Do one more day of take-away with the bowl, keeping start numbers to 5, and say the sentence together before moving on.",
+      "standards": ["K.OA.A.1"],
+      "milestone": "3 of 3 correct, or 2 of 3 with quick self-correction."
+    },
+    {
+      "id": "k3-m07-l01-c2",
+      "prompt": "'Show me 4 fingers. Put 1 down. How many are up?'",
+      "lookFor": "3",
+      "ifNotYet": "Do one more day of take-away with the bowl, keeping start numbers to 5, and say the sentence together before moving on.",
+      "standards": ["K.OA.A.1"],
+      "milestone": "3 of 3 correct, or 2 of 3 with quick self-correction."
+    },
+    {
+      "id": "k3-m07-l01-c3",
+      "prompt": "'There were 3 cupcakes. We ate all 3. How many are left?'",
+      "lookFor": "0",
+      "ifNotYet": "Do one more day of take-away with the bowl, keeping start numbers to 5, and say the sentence together before moving on.",
+      "standards": ["K.OA.A.1"],
+      "milestone": "3 of 3 correct, or 2 of 3 with quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m07-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Take Away",
+        "instructions_parent": "Read each line to your child. On the frames they color the start number, then put an X on the ones taken away and count the ones left. For the pictures they count what is shown. Let them use counters first if they want.",
+        "items": [
+          {
+            "type": "fill-frame",
+            "number": 5,
+            "frame": "ten",
+            "prompt": "Color 5. Put an X on 2. How many are left? __"
+          },
+          {
+            "type": "fill-frame",
+            "number": 8,
+            "frame": "ten",
+            "prompt": "Color 8. Put an X on 3. How many are left? __"
+          },
+          {
+            "type": "fill-frame",
+            "number": 4,
+            "frame": "five",
+            "prompt": "Color 4. Put an X on all 4. How many are left? __"
+          },
+          {"type": "count-circle", "picture": "cookie", "count": 3, "choices": [2, 3, 4]},
+          {
+            "type": "draw-box",
+            "prompt": "Draw 6 balls. Put an X on 1. How many are left? __",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-ten-frame", "k3-pr-counters"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "equation",
+        "say": "Some go away. How many are left? There were 6 cookies. I ate 2. How many cookies are left?",
+        "a": 6,
+        "b": 2,
+        "op": "-",
+        "options": [3, 4, 5],
+        "answer": 4,
+        "picture": "cookie",
+        "hints": [
+          "Count the pictures. How many were there at the start? Hold up 6 fingers.",
+          "Now fold down 2 fingers. How many are still up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "5 balloons were tied up. 1 floated away. How many balloons are left?",
+        "a": 5,
+        "b": 1,
+        "op": "-",
+        "options": [3, 4, 5],
+        "answer": 4,
+        "picture": "balloon",
+        "hints": [
+          "Take away one means the number just before. Count up to the start number. What did you say just before it?",
+          "Hold up 5 fingers and fold down 1. How many are still up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "7 apples were in the basket. 3 fell out. How many apples are left in the basket?",
+        "a": 7,
+        "b": 3,
+        "op": "-",
+        "options": [3, 4, 5],
+        "answer": 4,
+        "picture": "apple",
+        "hints": [
+          "Count the pictures. How many were there at the start? Hold up 7 fingers.",
+          "Now fold down 3 fingers. How many are still up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "4 ducks were in the pond. All 4 swam away. How many ducks are left?",
+        "a": 4,
+        "b": 4,
+        "op": "-",
+        "options": [0, 1, 2],
+        "answer": 0,
+        "picture": "duck",
+        "hints": [
+          "Start with 4. If all 4 go away, are any left?",
+          "Hold up fingers for the start, then fold them all down. How many are still up?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Some were taken away. Count the ones that are left.",
+        "picture": "strawberry",
+        "count": 3,
+        "options": [2, 3, 5],
+        "answer": 3,
+        "arrangement": "ten-frame",
+        "hints": [
+          "Look at the top row. Is it full, or are some boxes empty?",
+          "Touch each one in the row as you count. What number do you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Some were taken away. Count the ones that are left.",
+        "picture": "car",
+        "count": 5,
+        "options": [4, 5, 6],
+        "answer": 5,
+        "arrangement": "line",
+        "hints": [
+          "Start at the first one on the left. Touch each one once as you count. Did you skip any?",
+          "Count again slowly and stop on the last one. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Some were taken away. Count the ones that are left.",
+        "picture": "teddy",
+        "count": 2,
+        "options": [1, 2, 3],
+        "answer": 2,
+        "arrangement": "line",
+        "hints": [
+          "Start at the first one on the left. Touch each one once as you count. Did you skip any?",
+          "Count again slowly and stop on the last one. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Some went away. Are there more or fewer now? There were 5 fish. 2 swam away. Are there more fish now or fewer fish now?",
+        "options": [{"text": "More"}, {"text": "Fewer"}],
+        "answer": 1,
+        "hints": [
+          "Picture the story. Did some go away? Is the group bigger or smaller now?",
+          "Hold up fingers for the start, then fold down the ones that went away. How many are still up?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "There were 8 birds. 1 flew away. How many are left?",
+        "options": [{"numeral": 9}, {"numeral": 7}, {"numeral": 1}],
+        "answer": 1,
+        "hints": [
+          "Picture the story. Did some go away? Is the group bigger or smaller now?",
+          "Hold up fingers for the start, then fold down the ones that went away. How many are still up?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "There were 6 blocks. None were taken. How many are left?",
+        "options": [{"numeral": 0}, {"numeral": 5}, {"numeral": 6}],
+        "answer": 2,
+        "hints": [
+          "Picture the story. Did some go away? Is the group bigger or smaller now?",
+          "Hold up fingers for the start, then fold down the ones that went away. How many are still up?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Bowling: Set up the 'pins' and count them. Your child rolls the ball. 'How many fell down? How many are still standing?' Say the take-away sentence: '8 take away 3 is 5.' Set them up and take turns."
+      }
+    ]
+  }
+}

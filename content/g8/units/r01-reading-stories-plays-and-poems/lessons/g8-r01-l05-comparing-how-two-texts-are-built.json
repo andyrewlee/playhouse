@@ -1,0 +1,161 @@
+{
+  "id": "g8-r01-l05",
+  "order": 5,
+  "title": "Comparing how two texts are built",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.8.5"],
+  "objective": "Your child compares and contrasts the structures of two texts about the same family and the same week: a story told entirely in refrigerator notes and a poem with mirrored stanzas and a circular ending. They analyze how the different structure of each text adds to its meaning and style, from the gaps the reader fills between notes to the cycle the poem's shape creates.",
+  "objectiveChild": "I can compare how two texts are built and explain how each structure adds to its meaning and style.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Notes on the Refrigerator and Night Shift, printed in large type, two copies",
+    "Scissors",
+    "Tape or refrigerator magnets",
+    "A piece of string or yarn",
+    "Sticky notes in a second color",
+    "A large sheet of paper",
+    "Index cards",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "structure", "meaning": "How a text is built: its parts, their order and how they connect."},
+    {"word": "compare and contrast", "meaning": "To show how two things are alike and how they are different."},
+    {"word": "epistolary", "meaning": "Told through letters, notes, diary entries or messages instead of by a narrator."},
+    {"word": "stanza", "meaning": "A group of lines in a poem, set apart like a paragraph."},
+    {"word": "circular structure", "meaning": "A shape in which a text ends where it began, often with the same words."},
+    {"word": "style", "meaning": "The way a text sounds and feels because of how it is written, such as quick and funny or slow and thoughtful."}
+  ],
+  "prerequisites": ["g8-r01-l04", "g8-r01-l02"],
+  "checks": [
+    {
+      "id": "g8-r01-l05-c1",
+      "prompt": "Ask: 'How is Notes on the Refrigerator built, and what does that structure add to its meaning?'",
+      "lookFor": "It is told only in notes with dates and times, in two alternating voices, with no narrator. The reader works out what happened in the gaps (the plastic wrap smoking in note 2, Eli hiding his test in notes 5 and 6). The times show that the two hardly see each other all week, and the last note reverses the pattern: Eli takes care of Mom. The style is quick and funny (\"Close enough\").",
+      "ifNotYet": "Read notes 1 to 3 together and ask 'What happened that nobody wrote down?' Then read notes 1 and 10 side by side and ask 'Who is taking care of whom in each?'",
+      "standards": ["RL.8.5"],
+      "milestone": "Analyzes how a text's structure adds to its meaning and style."
+    },
+    {
+      "id": "g8-r01-l05-c2",
+      "prompt": "Ask: 'Compare the structure of Night Shift with Notes on the Refrigerator. How does each structure make the texts mean something different?'",
+      "lookFor": "Both show a mother and son who love each other but rarely see each other. Night Shift has one voice, three stanzas, stanzas 1 and 3 that mirror each other (\"the way the sun does, / a little at a time\") and a last line that repeats the first, so it feels like a quiet, lonely cycle that keeps repeating. The notes have two voices, dates and gaps, feel quick and funny, and end with a change as Eli grows up.",
+      "ifNotYet": "Read line 1 and line 18 of the poem aloud. Ask 'Where does the poem end up? Does anything change?' Then ask the same about the last note of Text 1.",
+      "standards": ["RL.8.5"],
+      "milestone": "Compares and contrasts the structures of two texts and how each adds to meaning and style."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-r01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Comparing how two texts are built",
+        "instructions_parent": "Reread both texts together, switching parts in Text 1. Then read each task aloud and let your child answer in writing, citing a note number or line number each time.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Name two features of Text 1's structure that a regular story with a narrator would not have.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "The lasagna's fate is never stated. How does the reader know what happened? Cite the note.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Why does the author include a date and time on every note? What do the times show?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "How does the structure of Text 1 make the last note more powerful?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Which two stanzas of Text 2 mirror each other? Quote one repeated phrase.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What is different between the mirrored stanzas, and what does the difference show?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Why does Text 2 end with the words \"clicks shut at six-fifteen\"? What does the circular structure add to the meaning?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Write a paragraph comparing the two structures. Name one way they are alike and two ways they differ, and explain how each structure adds to its text's meaning or style.", "answer": "lines", "lines": 5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Notes on the Refrigerator and Night Shift together before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Two texts can share a subject and still mean different things because of how they are built.",
+        "show": {"text": "Same week, two structures: notes with gaps, and a poem that circles back"}
+      },
+      {
+        "type": "sort",
+        "say": "Which text's structure does each feature belong to?",
+        "bins": [{"text": "Notes on the Refrigerator"}, {"text": "Night Shift"}],
+        "items": [
+          {"text": "Two voices take turns.", "bin": 0},
+          {"text": "Every part has a day and a time.", "bin": 0},
+          {"text": "The last line repeats the first line.", "bin": 1},
+          {"text": "Three stanzas: leaving, the night, coming home.", "bin": 1}
+        ],
+        "hints": [
+          "Which text is a poem in one voice?",
+          "Which text is made of messages that Mom and Eli leave each other?"
+        ],
+        "praise": "Right. Each text has its own blueprint."
+      },
+      {
+        "type": "choose",
+        "say": "Eli writes, I took the plastic off. Eventually. The smoke alarm works, by the way. What does the reader work out from the gap?",
+        "options": [
+          {"text": "He tested the smoke alarm for fun."},
+          {"text": "He forgot the plastic at first, and it smoked in the oven."},
+          {"text": "He didn't eat dinner at all."}
+        ],
+        "answer": 1,
+        "hints": [
+          "What did Mom's first note tell him to do?",
+          "Why would a smoke alarm go off while cooking?"
+        ],
+        "praise": "Yes. The notes never say it, but the structure lets you piece it together."
+      },
+      {
+        "type": "choose",
+        "say": "Stanzas 1 and 3 of Night Shift mirror each other. What changes between them that shows mother and son still miss each other?",
+        "options": [
+          {"text": "She leaves at six-fifteen."},
+          {"text": "The house is his all night."},
+          {"text": "When she comes home, her hand finds the pillow where his head was."}
+        ],
+        "answer": 2,
+        "hints": [
+          "What does she touch when she gets home at seven-twenty?",
+          "Where is Eli by then?"
+        ],
+        "praise": "Right. Even coming home, she arrives after he has gone."
+      },
+      {
+        "type": "choose",
+        "say": "The last line of Night Shift repeats its first line. Why does the poet close the poem this way?",
+        "options": [
+          {"text": "To show the routine is a cycle that keeps repeating."},
+          {"text": "Because the poet ran out of ideas."},
+          {"text": "To show the mother has quit her job."}
+        ],
+        "answer": 0,
+        "hints": [
+          "What happens again the next evening at six-fifteen?",
+          "If a poem ends where it began, does anything change?"
+        ],
+        "praise": "Yes. The circle in the poem is the circle of the night shifts."
+      },
+      {
+        "type": "choose",
+        "say": "What does the last note in Notes on the Refrigerator show, because of the pattern before it?",
+        "options": [
+          {"text": "Eli is now the one taking care of Mom, so he has grown during the week."},
+          {"text": "Mom forgot to leave a note on Saturday."},
+          {"text": "Eli is still angry about the math test."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Who left the instructions and the food all week?",
+          "Who makes the pancakes and the coffee on Saturday?"
+        ],
+        "praise": "Right. The pattern of notes makes the switch at the end mean more."
+      },
+      {
+        "type": "done",
+        "say": "You compared two blueprints and showed how each shape changes the meaning!",
+        "offscreen": "Tell a grown-up about your day twice: once as three text messages and once as a four-line poem that ends with its first line. Which shape fit better?"
+      }
+    ]
+  }
+}

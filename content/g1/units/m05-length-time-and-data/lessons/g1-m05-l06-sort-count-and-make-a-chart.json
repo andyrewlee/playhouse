@@ -1,0 +1,142 @@
+{
+  "id": "g1-m05-l06",
+  "order": 6,
+  "title": "Sort, count and make a chart",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["1.MD.C.4", "MP4"],
+  "objective": "Your child sorts things or answers into up to three groups, records them with tally marks and in a simple picture chart, and reads the chart to say how many are in each group and how many there are in all.",
+  "objectiveChild": "I can sort things into groups and show them in a chart.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A snack mix with three kinds in it, such as pretzels, crackers and cereal rings",
+    "A paper plate",
+    "A sheet of paper with a three-row chart drawn on it",
+    "A bowl of small things in three kinds, such as buttons, beans and pasta",
+    "Crayons",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "data", "meaning": "Facts we collect, like how many of each thing there are or what people chose."},
+    {"word": "sort", "meaning": "Put things that are alike in the same group."},
+    {"word": "tally mark", "meaning": "A line you draw to count one thing. The fifth line goes across the other four."},
+    {"word": "chart", "meaning": "A picture that shows data so it is easy to read."},
+    {"word": "total", "meaning": "How many there are in all."}
+  ],
+  "prerequisites": ["g1-m05-l05", "k3-m10-l04"],
+  "checks": [
+    {
+      "id": "g1-m05-l06-c1",
+      "prompt": "Give your child a small pile of three kinds of things (for example 5 buttons, 3 beans, 6 pasta). Say: 'Sort these and make a chart. How many are in each group?'",
+      "lookFor": "Three groups, a row or tally for each kind in the chart with one mark or picture for each thing, and the right count for each group.",
+      "ifNotYet": "Play Bowl to Chart (in this lesson's hands-on activities) for a few days with two kinds of things, then three.",
+      "standards": ["1.MD.C.4"],
+      "milestone": "Both checks right on one day, with a chart that matches the things."
+    },
+    {
+      "id": "g1-m05-l06-c2",
+      "prompt": "Point to the chart your child just made. Say: 'How many things are there in all? How do you know?'",
+      "lookFor": "The total, found by adding the three groups or counting on from one group to the next.",
+      "ifNotYet": "Count the total together by touching every mark in the chart, then add the groups with the count-on strategy for a few days.",
+      "standards": ["1.MD.C.4"],
+      "milestone": "Both checks right on one day, with a chart that matches the things."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-m05-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Sort, count and make a chart",
+        "instructions_parent": "First ask your family question (such as \"Which fruit do you like best?\") to at least 6 people, stuffed animals included; your child makes tally marks in the table at the bottom. Then read 1 to 8 aloud; your child answers about the chart at the top.",
+        "items": [
+          {"type": "info", "text": "Omar asked 9 people at his cousin's birthday party. Each picture is one person.", "visual": {"kind": "picture-graph", "labels": ["Apples", "Bananas", "Pears"], "values": [4, 3, 2], "each": 1, "title": "Which fruit do you like best?"}},
+          {"type": "problem", "text": "How many people chose apples?", "answer": "box"},
+          {"type": "problem", "text": "How many people chose pears?", "answer": "box"},
+          {"type": "choice", "text": "Which fruit did the most people choose?", "choices": ["apples", "bananas", "pears"]},
+          {"type": "choice", "text": "Which fruit did the fewest people choose?", "choices": ["apples", "bananas", "pears"]},
+          {"type": "problem", "text": "How many people chose apples or bananas?", "answer": "box"},
+          {"type": "problem", "text": "How many people answered in all?", "answer": "box"},
+          {"type": "problem", "text": "Ingrid counted 7 birds at the bird feeder. Draw tally marks for 7.", "answer": "space", "space": 0.8},
+          {"type": "problem", "text": "Ingrid asked 10 friends to pick cats, dogs or fish. 5 picked cats and 3 picked dogs. The rest picked fish. How many picked fish?", "answer": "box"},
+          {"type": "info", "title": "Our family question", "visual": {"kind": "table", "rows": [["Answer", "Tally", "How many"], ["", "", ""], ["", "", ""], ["", "", ""]], "min_cell": 1.8}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "We can sort things into groups, count each group and show it in a chart.", "show": [{"picture": "apple"}, {"picture": "banana"}, {"picture": "pear"}]},
+      {
+        "type": "sort",
+        "say": "Sort the fruit. Apples, bananas and pears each get their own group.",
+        "bins": [{"text": "Apples"}, {"text": "Bananas"}, {"text": "Pears"}],
+        "items": [
+          {"picture": "apple", "bin": 0},
+          {"picture": "pear", "bin": 2},
+          {"picture": "banana", "bin": 1},
+          {"picture": "pear", "bin": 2},
+          {"picture": "apple", "bin": 0},
+          {"picture": "pear", "bin": 2},
+          {"picture": "banana", "bin": 1},
+          {"picture": "apple", "bin": 0},
+          {"picture": "pear", "bin": 2}
+        ],
+        "hints": [
+          "Look at each fruit. Is it an apple, a banana or a pear?",
+          "All the apples go together in one group. Do the same for bananas and pears."
+        ]
+      },
+      {
+        "type": "count",
+        "say": "This is the pear row of the chart. How many pears are in the row?",
+        "picture": "pear",
+        "count": 4,
+        "arrangement": "line",
+        "options": [3, 4, 5],
+        "answer": 4,
+        "hints": [
+          "Touch each pear once as you count.",
+          "Start at the first pear and count again slowly. What number did you say last?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The chart shows 3 apples, 2 bananas and 4 pears. Which fruit is there the most of?",
+        "options": [{"text": "Pears"}, {"text": "Apples"}, {"text": "Bananas"}],
+        "answer": 0,
+        "hints": [
+          "Which number is biggest: 3, 2 or 4?",
+          "Find the fruit that goes with the biggest number."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The chart shows 3 apples, 2 bananas and 4 pears. How many fruits are there in all?",
+        "options": [{"text": "7"}, {"text": "8"}, {"text": "9"}],
+        "answer": 2,
+        "hints": [
+          "Add two groups first. How many apples and bananas together?",
+          "Now count on from that number for each pear."
+        ],
+        "praise": "You added all three groups to find the total."
+      },
+      {
+        "type": "choose",
+        "say": "Kai asked 9 friends to pick cats, dogs or fish. 4 picked cats and 3 picked dogs. The rest picked fish. How many picked fish?",
+        "options": [{"text": "3"}, {"text": "2"}, {"text": "1"}],
+        "answer": 1,
+        "hints": [
+          "How many friends picked cats or dogs altogether?",
+          "Count on from that number up to 9. How many numbers did you count?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You sorted, counted and made a chart.",
+        "offscreen": "Sort the socks in the laundry basket into three groups and count each group."
+      }
+    ]
+  }
+}

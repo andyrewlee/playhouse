@@ -1,0 +1,124 @@
+{
+  "id": "g1-s01-l04",
+  "order": 4,
+  "title": "What lets light through?",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["1-PS4-3"],
+  "objective": "Your child puts clear, cloudy, solid and shiny things in a beam of light and sorts them by what the light does. They explain that light can go through, go through a little, be stopped so that a shadow forms, or bounce off a mirror.",
+  "objectiveChild": "I can test what light does when it hits different things.",
+  "durationMin": 22,
+  "sessions": 3,
+  "materials": [
+    "A flashlight",
+    "A clear plastic cup or clear food bag",
+    "Wax or baking paper",
+    "Tissue paper",
+    "A piece of cardboard",
+    "A wooden spoon",
+    "Kitchen foil",
+    "A small mirror",
+    "A big book",
+    "Sticky notes",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "beam", "meaning": "A line of light, like the one from a flashlight." },
+    { "word": "shadow", "meaning": "A dark place where something blocks the light." },
+    { "word": "block", "meaning": "To stop something from getting by." },
+    { "word": "reflect", "meaning": "To make light bounce off, like a mirror does." },
+    { "word": "clear", "meaning": "Easy to see through, because light goes right through it." }
+  ],
+  "prerequisites": ["g1-s01-l03"],
+  "checks": [
+    {
+      "id": "g1-s01-l04-c1",
+      "prompt": "Put out a flashlight, a clear cup, wax paper, a book and a mirror. Say: 'Test what each one does to the light. Then tell me what you found.'",
+      "lookFor": "Puts each in the beam and looks for the light. The cup lets it through, the wax paper lets a little through, the book blocks it, and the mirror bounces it.",
+      "ifNotYet": "Test just the cup and the book, looking at the wall each time. Add one more thing each day.",
+      "standards": ["1-PS4-3"],
+      "milestone": "Tests a material in a beam and says what the light does."
+    },
+    {
+      "id": "g1-s01-l04-c2",
+      "prompt": "Say: 'Someone needs a lampshade that gives a soft glow and does not hide all the light. Would you use clear plastic, tissue paper or cardboard? Why?'",
+      "lookFor": "Tissue paper, because it lets some light through and makes it soft. Cardboard blocks the light, and clear plastic lets it all through.",
+      "ifNotYet": "Hold each one in front of the flashlight and ask 'All, some or none?' Then ask the question again.",
+      "standards": ["1-PS4-3"],
+      "milestone": "Tests a material in a beam and says what the light does."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-s01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "What lets light through?",
+        "instructions_parent": "Read each question aloud. For 1, tick the box when your child has named or acted out all four. Write down their words for the longer answers if they get tired.",
+        "items": [
+          { "type": "oral", "text": "Tell four things light can do when it meets something." },
+          { "type": "choice", "text": "You want to look at fish in a tank. What should the tank be made of?", "choices": ["clear glass", "cardboard", "wax paper"] },
+          { "type": "problem", "text": "A flashlight shines on a book. What is on the wall behind the book? Why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a flashlight, a mirror and the path of the light.", "answer": "space", "space": 1.4 },
+          { "type": "problem", "text": "Ana puts wax paper in front of her flashlight. What will the light on the wall look like?", "answer": "lines", "lines": 1 },
+          { "type": "choice", "text": "Which makes the darkest shadow?", "choices": ["a clear bag", "tissue paper", "a cookie sheet"] },
+          { "type": "problem", "text": "Omar wants a bathroom window that lets in light, but no one should be able to see him in the tub. What should he put on it? Why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "The back of your closet is dim, and the lamp is out in the room. You may not move the lamp. How could you get light to the back?", "answer": "lines", "lines": 1 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "Light can go through a thing, stop, or bounce. What will it do?", "show": [{ "picture": "window" }, { "picture": "book" }] },
+      {
+        "type": "sort",
+        "say": "Does light go through it, or does it block the light?",
+        "bins": [{ "text": "Goes through" }, { "text": "Blocks" }],
+        "items": [
+          { "text": "a clear window", "bin": 0 },
+          { "text": "a thick book", "bin": 1 },
+          { "text": "clean water", "bin": 0 },
+          { "text": "a wood door", "bin": 1 }
+        ],
+        "hints": ["Can you see what is on the other side?", "Think of the wall behind it. Would it be bright or dark?"]
+      },
+      {
+        "type": "choose",
+        "say": "You hold your hand in front of a flashlight. Why is there a dark shape on the wall?",
+        "options": [{ "text": "My hand paints the wall." }, { "text": "The wall is dirty." }, { "text": "My hand blocks the light." }],
+        "answer": 2,
+        "hints": ["Where does the light stop?", "The dark shape is the place that gets no light."]
+      },
+      {
+        "type": "choose",
+        "say": "You put wax paper over a flashlight. What do you see on the wall?",
+        "options": [{ "text": "a soft, dim glow" }, { "text": "no light at all" }, { "text": "an even brighter light" }],
+        "answer": 0,
+        "hints": ["Wax paper is cloudy. Does it stop all the light?", "A little gets through, but not all of it."]
+      },
+      {
+        "type": "choose",
+        "say": "You want to send light around a corner. What do you need?",
+        "options": [{ "text": "a pillow" }, { "text": "a mirror" }, { "text": "a clear cup" }],
+        "answer": 1,
+        "hints": ["You need something that makes light bounce.", "Which one is shiny?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which would make the darkest shadow?",
+        "options": [{ "text": "a clear bag" }, { "text": "tissue paper" }, { "text": "a pizza box" }],
+        "answer": 2,
+        "hints": ["Which one lets no light through?", "A shadow is dark when all the light is blocked."]
+      },
+      {
+        "type": "choose",
+        "say": "The sun goes behind a big hill, and the town gets dim. What did the hill do?",
+        "options": [{ "text": "It blocked the light." }, { "text": "It made the sun go out." }, { "text": "It bounced the light into town." }],
+        "answer": 0,
+        "hints": ["Is the sun still shining on the other side?", "The town is in the hill's shadow."]
+      },
+      { "type": "done", "say": "You know what light can do!", "offscreen": "Find three things: one that lets light through, one that blocks it, and one that bounces it." }
+    ]
+  }
+}

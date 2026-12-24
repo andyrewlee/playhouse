@@ -1,0 +1,838 @@
+/**
+ * Today, the parent's landing page, in Effect UI: the day's list. Each subject's next lesson (or the
+ * day of a longer one), then reading, art and moving, each with a box to tick. The next thing to do is
+ * open, with its buttons and what it needs; the rest are one line each. Then what to read tonight for
+ * tomorrow, the reviews, the grown-up's week, the optional extras, the week and progress at a glance.
+ * On a first visit it opens with a welcome that picks a level by the child's age. The list comes from
+ * the school-year planner (parent/year.ts), and ticking it keeps the school record (engine/log.ts).
+ *
+ * Elm style, like islands/progress: the page's state is the app's own atoms, read through UiAtom
+ * (../atoms.ts), so the Model is empty and the view derives everything from them. Messages are
+ * what the grown-up did; `update` turns them into atom writes (the level, the first-run setup, a
+ * holiday week), which save on the device as before, or into a request to open another page (an
+ * event the app shell turns into a navigation, shell/App.ts).
+ */
+import * as stylex from "@stylexjs/stylex"
+import {
+	LEVEL_NAMES,
+	minutesOf,
+	SUBJECT_NAMES,
+	type Block,
+	type LevelId,
+	habitKind,
+} from "@playhouse/curriculum"
+import { Schema } from "effect"
+import { UiSchema } from "effect/ui"
+import { Html } from "effect/ui/html"
+import { Badge } from "@playhouse/uicontext/Badge"
+import { Button, type ButtonOptions } from "@playhouse/uicontext/Button"
+import { Callout } from "@playhouse/uicontext/Callout"
+import { Checkbox } from "@playhouse/uicontext/Checkbox"
+import { Progress } from "@playhouse/uicontext/Progress"
+import type { Tone } from "@playhouse/uicontext/variants"
+import { Icon } from "../../components/Icon"
+import { ps } from "../../components/parentStyles"
+import { COURSE, courseLesson, courseLevel, courseUnit } from "../../course/data"
+import { fillText } from "../../course/personalize"
+import {
+	dayOf,
+	MASTERY_LABEL,
+	REVIEW_BUDGET,
+	type Attempt,
+	type MasteryState,
+} from "../../engine/mastery"
+import { dueWithCredit } from "../../engine/review"
+import { DAILY_CAP_MIN, LESSON_CAP_MIN } from "../../engine/screentime"
+import { toggleHoliday } from "../../parent/goal"
+import {
+	COMPUTING_QUERY,
+	COMPUTING_TITLE,
+	corePlan,
+	EXTRA_LABEL,
+	extrasSummary,
+	type ExtrasSummary,
+} from "../../parent/extras"
+import { glance, levelSeeds, needsFor, planOrder } from "../../parent/plan"
+import {
+	duration,
+	markedLessons,
+	yearLessons,
+	hasScreens,
+	schoolDay,
+	schoolWeek,
+	stepPath,
+	stepTitle,
+	type SchoolDay,
+} from "../../parent/year"
+import { levelForAge, setupAges } from "../../parent/placement"
+import { askAgainToday, type AskAgain } from "../../parent/questions"
+import { reviewGame } from "../../parent/review"
+import { stepBacks } from "../../parent/stepback"
+import { placedFrom } from "../../parent/strands"
+import { setupOf, skipSetup, withSetup } from "../../state/setup"
+import { Attempts, Log, Played, ProgressNotes, SelfChecks, Settings, ToggleLog } from "../atoms"
+import { GrownUpWeek } from "../shared/GrownUpWeek"
+import { SlowReading } from "../shared/SlowReading"
+import { StepBackList } from "../shared/StepBack"
+import { sx } from "../sx"
+
+export const TodayPageMessage = UiSchema.TaggedEnum({
+	ClickedAge: { age: Schema.Finite },
+	ClickedSkipSetup: {},
+	ClickedHoliday: { monday: Schema.String },
+	ClickedPage: { path: Schema.String },
+	ToggledDone: { key: Schema.String, minutes: Schema.Finite },
+})
+
+type TodayPageMessage = typeof TodayPageMessage.Type
+type H = Html.H<TodayPageMessage>
+
+/** Events for the host: open another page of the app. */
+export const TodayPageEvents = UiSchema.TaggedEnum({
+	RequestedPage: { path: Schema.String },
+})
+
+const PHONE = "@media (max-width: 480px)"
+
+const styles = stylex.create({
+	welcome: { marginBottom: 24 },
+	welcomeLinks: {
+		display: "flex",
+		flexWrap: "wrap",
+		rowGap: 8,
+		columnGap: 16,
+		alignItems: "center",
+		marginTop: 4,
+		marginInline: 0,
+		marginBottom: 0,
+	},
+	head: { marginBottom: 20 },
+	h1: { margin: 0 },
+	/** Today's lesson: the one thing to do, so it gets the most room and the only filled button. */
+	todayCard: {
+		position: "relative",
+		marginBottom: 20,
+		padding: { default: 16, "@media (min-width: 720px)": 24 },
+	},
+	title: { fontSize: 18, marginTop: 0, marginInline: 0, marginBottom: 8 },
+	objective: { maxWidth: "62ch", marginTop: 6, marginBottom: 8 },
+	meta: {
+		display: "inline-flex",
+		alignItems: "center",
+		gap: 6,
+		fontSize: "0.9rem",
+		color: "var(--muted-foreground)",
+		marginTop: 0,
+		marginBottom: 0,
+	},
+	actions: { marginTop: 12, marginInline: 0, marginBottom: 10 },
+	btnIcon: { display: "inline-flex", marginInlineEnd: 6 },
+	listHead: {
+		display: "flex",
+		flexWrap: "wrap",
+		alignItems: "baseline",
+		justifyContent: "space-between",
+		columnGap: 16,
+		marginBottom: 10,
+	},
+	dayList: { listStyle: "none", padding: 0, margin: 0, display: "grid" },
+	/** One thing to do: its box, then its name. */
+	block: {
+		display: "flex",
+		gap: 12,
+		alignItems: "flex-start",
+		paddingBlock: 12,
+		borderTopWidth: 1,
+		borderTopStyle: "solid",
+		borderTopColor: "var(--border)",
+	},
+	/** The one to do now. */
+	blockOpen: {
+		marginInline: -12,
+		paddingInline: 12,
+		paddingBlock: 16,
+		borderRadius: "var(--radius-control)",
+		backgroundColor: "var(--primary-wash)",
+		borderTopColor: "transparent",
+	},
+	tick: { width: 22, height: 22, marginTop: 1 },
+	blockBody: { flexGrow: 1, flexShrink: 1, flexBasis: 0, minWidth: 0 },
+	blockHead: {
+		display: "flex",
+		flexWrap: "wrap",
+		justifyContent: "space-between",
+		alignItems: "baseline",
+		columnGap: 12,
+	},
+	blockTitle: { fontSize: 15, fontWeight: 600, margin: 0, lineHeight: 1.45 },
+	blockDone: { color: "var(--muted-foreground)", fontWeight: 400 },
+	alsoCard: { marginBottom: 20 },
+	alsoTitle: { marginTop: 0 },
+	strip: {
+		listStyle: "none",
+		padding: 0,
+		marginTop: 0,
+		marginInline: 0,
+		marginBottom: 22,
+		display: "grid",
+		gridTemplateColumns: { default: "repeat(5, minmax(0, 1fr))", [PHONE]: "1fr" },
+		gap: 8,
+	},
+	day: {
+		paddingBlock: 12,
+		paddingInline: 12,
+		display: "flex",
+		flexDirection: { default: "column", [PHONE]: "row" },
+		flexWrap: { default: null, [PHONE]: "wrap" },
+		alignItems: { default: null, [PHONE]: "baseline" },
+		gap: { default: 6, [PHONE]: 10 },
+		minHeight: { default: 104, [PHONE]: 0 },
+		fontSize: "0.9rem",
+		lineHeight: 1.35,
+		borderRadius: "var(--radius)",
+		boxShadow: "none",
+	},
+	dayToday: {
+		borderColor: "var(--primary)",
+		backgroundColor: "var(--primary-wash)",
+		boxShadow: "0 0 0 1px var(--primary) inset",
+	},
+	dayPast: { opacity: 0.8 },
+	dayLabel: {
+		fontWeight: 650,
+		fontSize: "0.8rem",
+		color: "var(--muted-foreground)",
+		flexGrow: { default: null, [PHONE]: 0 },
+		flexShrink: { default: null, [PHONE]: 0 },
+		flexBasis: { default: null, [PHONE]: "3em" },
+	},
+	dayLabelToday: { color: "var(--primary)" },
+	dayLink: {
+		textDecorationLine: { default: "none", ":hover": "underline" },
+		fontWeight: 600,
+		borderRadius: { default: null, ":focus-visible": 4 },
+		outline: { default: null, ":focus-visible": "2px solid var(--ring)" },
+		outlineOffset: { default: null, ":focus-visible": 2 },
+	},
+	dayDone: { color: "var(--tone-green-ink)", fontWeight: 700 },
+	dayPlan: { color: "var(--foreground)" },
+	glance: { display: "grid", gap: 10 },
+	glanceNum: { fontSize: 20, fontWeight: 600, marginInlineEnd: 6 },
+	/** The "Extra: any time" badge beside the extras' heading. */
+	extra: { marginBlock: 0, marginInline: 6, verticalAlign: "middle" },
+	extras: { marginBottom: 8 },
+})
+
+/** Each mastery state as a badge tone, as on the Progress page. */
+const TONE: Record<Exclude<MasteryState, "not-started">, Tone> = {
+	secure: "success",
+	developing: "warning",
+	emerging: "info",
+	slipping: "danger",
+}
+
+const AGO = ["", "yesterday", "2 days ago", "3 days ago"]
+
+const lessonPath = (id: string) => `lesson/${encodeURIComponent(id)}`
+const lessonHref = (id: string) => `#/${lessonPath(id)}`
+const page = (path: string) => TodayPageMessage.ClickedPage({ path })
+
+/** A soft button that opens another page of the app. */
+const pageButton = (h: H, text: string, path: string, options: ButtonOptions = {}) =>
+	Button(h, { tone: "primary", emphasis: "soft", ...options })
+		.on("click", page(path))
+		.children(text)
+
+const small = (h: H, ...text: ReadonlyArray<string>) =>
+	sx(h.p, undefined, ps.small, ps.muted).children(...text)
+
+export const TodayPageNoDeps = Html.component({
+	name: "TodayPage",
+	props: Schema.Struct({
+		/** This device's date and time when the page opened, as an ISO string. */
+		now: Schema.String,
+		/** The child's screen time so far today, in milliseconds (engine/screentime.ts). */
+		screenMs: Schema.Finite,
+	}),
+	model: Schema.Null,
+	message: TodayPageMessage,
+	events: TodayPageEvents,
+	reads: {
+		settings: Settings,
+		attempts: Attempts,
+		played: Played,
+		selfChecks: SelfChecks,
+		log: Log,
+		progress: ProgressNotes,
+	},
+}).make({
+	init: () => null,
+	update: {
+		ClickedAge: ($, { age }) =>
+			$.run(Settings.set(withSetup($.reads.settings, { level: levelForAge(age), age }))),
+		ClickedSkipSetup: ($) => $.run(Settings.set(skipSetup($.reads.settings))),
+		ClickedHoliday: ($, { monday }) => {
+			const settings = $.reads.settings
+			return $.run(
+				Settings.set({
+					...settings,
+					holidayWeeks: toggleHoliday(settings.holidayWeeks ?? [], monday),
+				}),
+			)
+		},
+		ClickedPage: ($, { path }) => $.emit(TodayPageEvents.RequestedPage({ path })),
+		ToggledDone: ($, { key, minutes }) =>
+			$.run(ToggleLog.set({ day: dayOf($.props.now), key, minutes })),
+	},
+	view: (h) => {
+		const { settings, attempts, played, selfChecks, log } = h.reads
+		const now = new Date(h.props.now)
+		const level = settings.current.level
+		const setup = setupOf(settings)
+		const name = settings.name.trim()
+		const plan = planOrder(level)
+		const core = placedFrom(corePlan(level), setup.strands)
+		const today = dayOf(now.toISOString())
+		const seeds = levelSeeds(level, attempts, today)
+		const family = { settings, attempts, played, log }
+		const day = schoolDay(family, today)
+		const week = schoolWeek(family, today, name)
+		const year = yearLessons(settings)
+		const g = glance(year ?? core, attempts, played, seeds, markedLessons(level, settings, log))
+		const lv = courseLevel(level)
+		const pct = g.total ? Math.round((g.done / g.total) * 100) : 0
+
+		return sx(h.div, "today-page", ps.page).children(
+			setup.done ? null : Welcome(h),
+
+			sx(h.div, undefined, styles.head).children(
+				sx(h.p, undefined, ps.eyebrow).children(
+					now.toLocaleDateString(undefined, { weekday: "long", month: "long", day: "numeric" }),
+				),
+				sx(h.h1, undefined, styles.h1).children(name ? `Today with ${name}` : "Today"),
+			),
+			COURSE.samples.has(level)
+				? Callout(
+						h,
+						{ tone: "warning" },
+						`This build only has a short sample of ${LEVEL_NAMES[level]}.`,
+					).attr("role", "note")
+				: null,
+
+			SlowReading(h, h.reads.progress, level),
+			// Halfway through Grade 8 there is still time to choose what comes next.
+			level === "g8" && g.total > 0 && g.done * 5 >= g.total * 2
+				? sx(h.div, undefined, ps.header).children(
+						Callout(h, { tone: "info", title: "What comes after Grade 8?" }, [
+							"High school choices are made this winter and spring. ",
+							h.a
+								.attr("href", "#/level/g8?at=after-grade-8")
+								.children("Your choices, and what to do now"),
+						]).attr("role", "note"),
+					)
+				: null,
+			DayList(h, day, name),
+			sx(h.p, undefined, ps.small, ps.muted).children(
+				'Tears, a sick day or "I\'m not doing it"? ',
+				h.a.attr("href", "#/help?at=help-stuck").children("What to do on a hard day"),
+			),
+			Tonight(h, day, name),
+
+			sx(h.section, undefined, ps.card, styles.alsoCard)
+				.attr("aria-labelledby", "also-today")
+				.children(
+					sx(h.h2, undefined, ps.subTitle, styles.alsoTitle)
+						.id("also-today")
+						.children("Also today"),
+					Reviews(h, level, attempts, today, seeds, name),
+					AskAgainList(h, askAgainToday(played, attempts, today, { name }), name),
+					StepBackList(h, { items: stepBacks(plan, attempts, today), name, today }),
+					small(
+						h,
+						`Screen time today: about ${Math.round(h.props.screenMs / 60_000)} of ${DAILY_CAP_MIN[level]} minutes (${LESSON_CAP_MIN[level]} at most per lesson).`,
+					),
+				),
+
+			GrownUpWeek(h, {
+				settings,
+				attempts,
+				played,
+				log,
+				selfChecks,
+				today,
+				onHoliday: (monday) => TodayPageMessage.ClickedHoliday({ monday }),
+			}),
+
+			ExtrasCard(h, extrasSummary(level, attempts, played), name),
+
+			h.section.attr("aria-labelledby", "week-title").children(
+				sx(h.h2, undefined, ps.sectionTitle)
+					.id("week-title")
+					.children(week.some((d) => d.isToday) ? "This week" : "Next week"),
+				sx(h.ol, "week-strip", styles.strip).children(
+					week.map((d) =>
+						sx(
+							h.li,
+							undefined,
+							ps.card,
+							styles.day,
+							d.isToday && styles.dayToday,
+							d.isPast && styles.dayPast,
+						)
+							.key(d.day)
+							.attr("aria-current", d.isToday ? "date" : undefined)
+							.children(
+								sx(h.span, undefined, styles.dayLabel, d.isToday && styles.dayLabelToday).children(
+									d.label,
+									d.isToday ? sx(h.span, undefined, ps.srOnly).children(" (today)") : null,
+								),
+								d.done.map((l) =>
+									sx(h.a, undefined, styles.dayLink, styles.dayDone)
+										.key(`done ${l.path}`)
+										.attr("href", `#/${l.path}`)
+										.children(
+											h.span.attr("aria-hidden", "true").children("✓ "),
+											sx(h.span, undefined, ps.srOnly).children("Done: "),
+											l.title,
+										),
+								),
+								d.planned.map((l) =>
+									sx(h.a, "week-day-plan", styles.dayLink, styles.dayPlan)
+										.key(l.path)
+										.attr("href", `#/${l.path}`)
+										.children(sx(h.span, undefined, ps.srOnly).children("Planned: "), l.title),
+								),
+								d.done.length + d.planned.length === 0
+									? sx(h.span, undefined, ps.small, ps.muted).children(
+											d.isPast ? "Rest day" : "Practice and catch up",
+										)
+									: null,
+							),
+					),
+				),
+			),
+
+			h.section.attr("aria-labelledby", "glance-title").children(
+				sx(h.h2, undefined, ps.sectionTitle).id("glance-title").children("Progress at a glance"),
+				sx(h.div, undefined, ps.card, styles.glance).children(
+					Progress(h, {
+						key: "glance",
+						label: `${g.done} of ${g.total} ${year ? "of this year's" : (lv?.name ?? "")} lessons done`,
+						hideLabel: true,
+						showValue: false,
+						value: pct,
+						valueText: `${g.done} of ${g.total} lessons`,
+						tone: "success",
+					}),
+					sx(h.p, undefined, ps.m0).children(
+						sx(h.span, undefined, styles.glanceNum).children(`${g.done} of ${g.total}`),
+						year ? "of this year's lessons done." : `${lv?.name ?? ""} lessons done.`,
+					),
+					sx(h.ul, undefined, ps.counts).children(
+						(["secure", "developing", "emerging", "slipping"] as const).map((s) =>
+							h.li
+								.key(s)
+								.children(
+									Badge(h, { tone: TONE[s], pill: true }).children(MASTERY_LABEL[s]),
+									` ${g.mastery[s]}`,
+								),
+						),
+					),
+					sx(h.div, undefined, ps.actions).children(
+						pageButton(h, "See progress", "progress"),
+						pageButton(h, "Standards", "standards"),
+					),
+				),
+			),
+
+			sx(h.h2, undefined, ps.sectionTitle).children("More to do"),
+			sx(h.div, undefined, ps.homeLinks).children(
+				pageButton(h, "The year", "year"),
+				pageButton(h, "School records", "records"),
+				pageButton(h, "Practice games", "practice"),
+				pageButton(h, "Free play", "free"),
+				pageButton(h, "How to teach", "help"),
+			),
+			sx(h.p, undefined, ps.footnote).children(
+				"No ads or tracking. Signed in, their progress is saved to your family; signed out, it stays on this device.",
+			),
+		)
+	},
+})
+
+/** The first-run welcome: the child's age picks a level to start with. */
+function Welcome(h: H) {
+	const ages = setupAges()
+	return sx(h.section, undefined, ps.card, styles.welcome)
+		.attr("aria-labelledby", "welcome-title")
+		.children(
+			h.h2.id("welcome-title").children("Welcome! How old is your child?"),
+			sx(h.p, undefined, ps.muted).children(
+				"We'll pick a level to start with. You can change it any time in Settings.",
+			),
+			sx(h.div, undefined, ps.ages)
+				.attrs({ role: "group", "aria-label": "Child's age" })
+				.children(
+					ages.map((a) =>
+						Button(h, { size: "lg", style: ps.age })
+							.key(String(a))
+							.on("click", TodayPageMessage.ClickedAge({ age: a }))
+							.children(a === ages.at(-1) ? `${a} or older` : String(a)),
+					),
+				),
+			sx(h.p, undefined, styles.welcomeLinks).children(
+				sx(h.a, undefined, ps.tapLink)
+					.attr("href", "#/setup")
+					.children(`Not sure? Try the short "Where should we start?" check`),
+				Button(h, { tone: "primary", emphasis: "ghost", size: "sm" })
+					.on("click", TodayPageMessage.ClickedSkipSetup())
+					.children("Skip for now"),
+			),
+		)
+}
+
+/** The page a habit opens: its game, or this week's ideas and books. */
+const HABIT_PAGES: Readonly<Record<string, string>> = {
+	practice: "review",
+	words: "words",
+	mix: "mix",
+	book: "book",
+	"read-aloud": "together",
+	"own-reading": "together",
+	song: "together",
+	make: "together",
+	move: "together",
+}
+
+/** What a line of the day is called, what it says under its name, and the page it opens. */
+function line(b: Block, name: string): { title: string; about: string; path?: string | undefined } {
+	if (b.kind === "step")
+		return { title: stepTitle(b.step, name), about: b.track.name, path: stepPath(b.step) }
+	if (b.kind === "practice")
+		return {
+			title: b.practice.title,
+			about: SUBJECT_NAMES[b.practice.track === "math" ? "math" : "english"],
+		}
+	return {
+		title: b.habit.title,
+		about: SUBJECT_NAMES[b.habit.subject],
+		path: HABIT_PAGES[habitKind(b.habit.id)],
+	}
+}
+
+/** The day's list: a box to tick for each thing, the next one open and the rest one line each. */
+function DayList(h: H, day: SchoolDay, name: string) {
+	const { blocks } = day.plan
+	const done = blocks.filter((b) => b.done).length
+	const all = done === blocks.length
+	return sx(h.section, undefined, ps.card, styles.todayCard)
+		.attr("aria-labelledby", "today-list")
+		.children(
+			sx(h.div, undefined, styles.listHead).children(
+				sx(h.h2, undefined, styles.title)
+					.id("today-list")
+					.children(day.plan.weekend ? "It's the weekend" : "Today's school day"),
+				sx(h.p, undefined, styles.meta).children(
+					Icon(h, "clock", { size: 18 }),
+					`About ${duration(day.plan.minutes)}. ${done} of ${blocks.length} done.`,
+				),
+			),
+			day.plan.weekend
+				? sx(h.p, undefined, ps.muted).children("Rest, or get ahead: this is Monday's list.")
+				: null,
+			sx(h.ol, "day-list", styles.dayList).children(
+				blocks.map((b) => {
+					const { title, about, path } = line(b, name)
+					const open = b === day.now
+					const minutes = minutesOf(b)
+					return sx(h.li, undefined, styles.block, open && styles.blockOpen)
+						.key(b.key)
+						.attr("aria-current", open ? "step" : undefined)
+						.children(
+							Checkbox(h, {
+								key: `tick ${b.key}`,
+								checked: b.done,
+								ariaLabel: `Done: ${title}`,
+								onToggle: () => TodayPageMessage.ToggledDone({ key: b.key, minutes }),
+								style: styles.tick,
+							}),
+							sx(h.div, undefined, styles.blockBody).children(
+								sx(h.div, undefined, styles.blockHead).children(
+									path && !open
+										? sx(h.a, undefined, styles.blockTitle, b.done && styles.blockDone)
+												.attr("href", `#/${path}`)
+												.children(title)
+										: sx(h.h3, undefined, styles.blockTitle, b.done && styles.blockDone).children(
+												title,
+											),
+									sx(h.span, undefined, ps.small, ps.muted).children(`${about} · ${minutes} min`),
+								),
+								open ? NowPart(h, b, name) : null,
+							),
+						)
+				}),
+			),
+			all
+				? Callout(
+						h,
+						{ tone: "success", style: ps.my3 },
+						"That's the whole day. Well done, both of you. Stop here, or carry on if your child is keen.",
+					)
+						.key("all-done")
+						.attr("role", "note")
+				: null,
+			all && day.more.length > 0
+				? sx(h.p, undefined, ps.m0)
+						.key("more")
+						.children(
+							"Next up: ",
+							day.more.map((s, i) =>
+								h.span
+									.key(s.key)
+									.children(
+										i > 0 ? ", " : null,
+										h.a.attr("href", `#/${stepPath(s)}`).children(stepTitle(s, name)),
+									),
+							),
+							".",
+						)
+				: null,
+		)
+}
+
+/** The open line: what it is for, its buttons and what to have ready. */
+function NowPart(h: H, b: Block, name: string) {
+	if (b.kind !== "step") {
+		const { path } = line(b, name)
+		return [
+			h.p.key("text").children(b.kind === "practice" ? b.practice.text : b.habit.text),
+			path
+				? sx(h.div, undefined, ps.actions, styles.actions)
+						.key("actions")
+						.children(
+							pageButton(
+								h,
+								path === "review" ? "Play the Review game" : "This week's ideas and books",
+								path,
+							),
+							path === "review" ? pageButton(h, "Math facts", "facts") : null,
+						)
+				: null,
+		]
+	}
+	const { step } = b
+	const lesson = courseLesson(step.lessonId ?? "")
+	if (!lesson)
+		return [
+			h.p
+				.key("text")
+				.children(
+					step.ready && step.sessions > 1
+						? `See what stuck from the whole year. Ask only the ${step.track === "math" ? "math" : "reading, writing and language"} questions, split over ${step.sessions} days, and don't help. The page shows them a day at a time. Your answers are kept as you go.`
+						: "See what stuck. Ask the questions as they are written, and don't help. What your child misses tells you what to go back to.",
+				),
+			sx(h.div, undefined, ps.actions, styles.actions)
+				.key("actions")
+				.children(
+					pageButton(
+						h,
+						step.ready ? "Open the year-end check" : "Open the unit check",
+						stepPath(step),
+						{
+							emphasis: "solid",
+						},
+					),
+				),
+		]
+	const needs = needsFor(lesson, name)
+	const screens = hasScreens(step)
+	return [
+		step.session === 1
+			? sx(h.p, undefined, styles.objective)
+					.key("objective")
+					.children(fillText(lesson.objective, name))
+			: null,
+		sx(h.div, undefined, ps.actions, styles.actions)
+			.key("actions")
+			.children(
+				Button(h, { tone: "primary" })
+					.on("click", page(stepPath(step)))
+					.children(step.sessions > 1 ? `Teach day ${step.session}` : "Open today's lesson"),
+				screens
+					? Button(h, { tone: "primary", emphasis: "soft" })
+							.on("click", page(`${lessonPath(lesson.id)}/play`))
+							.children(
+								sx(h.span, undefined, styles.btnIcon).children(Icon(h, "play", { size: 16 })),
+								"Start the screen part",
+							)
+					: null,
+			),
+		sx(h.p, undefined, ps.small, ps.muted)
+			.key("needs")
+			.children(
+				needs.length > 0 ? `Have ready: ${needs.join("; ")}.` : "Nothing special to get ready.",
+			),
+	]
+}
+
+/** What to read this evening: the parent's own page for a unit that starts on the next school day. */
+function Tonight(h: H, day: SchoolDay, name: string) {
+	const units = day.tonight.flatMap((id) => courseUnit(id) ?? [])
+	if (units.length === 0) return null
+	return sx(h.section, undefined, ps.card, ps.cta)
+		.attr("aria-labelledby", "tonight-title")
+		.children(
+			sx(h.div, undefined, ps.ctaText).children(
+				sx(h.h2, undefined, ps.subTitle, styles.alsoTitle)
+					.id("tonight-title")
+					.children("Tonight, for you"),
+				sx(h.p, undefined, ps.m0).children(
+					`${units.length === 1 ? "A new unit starts" : "New units start"} next time. Five minutes with "Learn it yourself first" and you'll know the subject before your child asks.`,
+				),
+			),
+			...units.map((u) =>
+				pageButton(h, fillText(u.title, name), `unit/${encodeURIComponent(u.id)}?at=learn`).key(
+					u.id,
+				),
+			),
+		)
+}
+
+/** Reviews due today, the 1-tap Review game, and what was moved or can wait. */
+function Reviews(
+	h: H,
+	level: LevelId,
+	attempts: Attempt[],
+	today: string,
+	seeds: ReturnType<typeof levelSeeds>,
+	name: string,
+) {
+	const plan = planOrder(level)
+	// Lessons practised inside a harder lesson can wait (hidden review, engine/review.ts).
+	const { due, postponed, credited } = dueWithCredit(
+		attempts,
+		plan,
+		level,
+		today,
+		REVIEW_BUDGET[level],
+		seeds,
+	)
+	const game = reviewGame(attempts, level, today, { lessons: plan, seeds })
+	return [
+		sx(h.h3, undefined, ps.subTitle).key("reviews-title").children("Reviews due"),
+		...(due.length === 0
+			? [
+					sx(h.p, undefined, ps.muted)
+						.key("none-due")
+						.children(
+							"Nothing is due today. Lessons come back for a quick review a day, a few days and a week later.",
+						),
+				]
+			: [
+					h.p.key("due").children(
+						`${due.length} ${due.length === 1 ? "lesson is" : "lessons are"} due: `,
+						due.map((d, i) =>
+							h.span
+								.key(d.skill_id)
+								.children(
+									i > 0 ? ", " : null,
+									h.a
+										.attr("href", lessonHref(d.skill_id))
+										.children(fillText(COURSE.lessons.get(d.skill_id)?.title ?? d.skill_id, name)),
+									d.reteach
+										? sx(h.span, undefined, ps.small, ps.muted).children(" (re-teach first)")
+										: null,
+								),
+						),
+						".",
+					),
+					game
+						? Button(h, { tone: "primary", emphasis: "soft", size: "lg" })
+								.key("review-game")
+								.on("click", page("review"))
+								.children(h.span.attr("aria-hidden", "true").children("🔁"), " Review game")
+						: small(
+								h,
+								"These are reviewed off screen: open each lesson and try its check together.",
+							).key("off-screen-reviews"),
+					postponed.length > 0
+						? small(h, `${postponed.length} more moved to tomorrow, to keep today short.`).key(
+								"postponed",
+							)
+						: null,
+				]),
+		credited.length > 0
+			? sx(h.p, undefined, ps.small, ps.muted)
+					.key("hidden-review")
+					.attr("data-testid", "hidden-review")
+					.children(
+						`${credited.length === 1 ? "1 lesson was" : `${credited.length} lessons were`} practised inside a harder lesson, so ${credited.length === 1 ? "its" : "their"} review can wait a few days.`,
+					)
+			: null,
+	]
+}
+
+/** "Come back to it" from lessons finished one to three days ago (docs/socratic-teaching.md section 6). */
+function AskAgainList(h: H, items: ReadonlyArray<AskAgain>, name: string) {
+	if (items.length === 0) return null
+	return [
+		sx(h.h3, undefined, ps.subTitle)
+			.key("ask-again-title")
+			.id("ask-again-title")
+			.children("Ask again today"),
+		small(
+			h,
+			"Out of the blue, with no warm-up. A skill your child can show again days later is really theirs.",
+		).key("ask-again-why"),
+		sx(h.ul, "ask-again-list")
+			.key("ask-again-list")
+			.attr("aria-labelledby", "ask-again-title")
+			.children(
+				items.map((a) =>
+					h.li
+						.key(a.lesson.id)
+						.children(
+							h.a.attr("href", lessonHref(a.lesson.id)).children(fillText(a.lesson.title, name)),
+							" ",
+							sx(h.span, undefined, ps.small, ps.muted).children(`(${AGO[a.daysAgo] ?? ""})`),
+							sx(h.p, undefined, ps.m0).children(a.text),
+						),
+				),
+			),
+	]
+}
+
+/** The optional computing lessons: offered any time, never counted as behind. */
+function ExtrasCard(h: H, extras: ExtrasSummary, name: string) {
+	if (extras.lessons.length === 0) return null
+	const { next, tried, lessons } = extras
+	return sx(h.section, "extras-card", ps.card, styles.extras)
+		.attr("aria-labelledby", "extras-title")
+		.children(
+			sx(h.h2, undefined, ps.subTitle)
+				.id("extras-title")
+				.children(
+					`${COMPUTING_TITLE} `,
+					Badge(h, { tone: "success", pill: true, style: styles.extra }).children(EXTRA_LABEL),
+				),
+			h.p.children(
+				"Optional lessons on step-by-step instructions, finding mistakes and how computers learn. Do them whenever your child is keen. They are never part of the schedule, so you are never behind.",
+			),
+			small(h, `${tried} of ${lessons.length} tried.`),
+			sx(h.div, undefined, ps.actions).children(
+				next
+					? pageButton(
+							h,
+							`${tried > 0 ? "Next extra" : "Try one"}: ${fillText(next.title, name)}`,
+							lessonPath(next.id),
+						)
+					: null,
+				h.a
+					.attr("href", `#/search?q=${encodeURIComponent(COMPUTING_QUERY)}`)
+					.children("See them all"),
+			),
+		)
+}
+
+/** The page, ready to mount; it runs no Commands of its own, and the host provides the AtomRegistry. */
+export const TodayPage = TodayPageNoDeps

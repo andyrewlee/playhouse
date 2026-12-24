@@ -1,0 +1,126 @@
+{
+  "id": "g8-s02-l02",
+  "order": 2,
+  "title": "The rock cycle",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-ESS2-1"],
+  "objective": "Your child breaks, presses, warms, melts and cools chocolate to model how each kind of rock forms. They draw the rock cycle as a web of changes and mark which ones are driven by the sun and which by heat from inside Earth.",
+  "objectiveChild": "I can model how rocks change from one kind to another and say what energy drives each change.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "White, milk and dark chocolate, about a handful in all",
+    "A grater, foil, a plate and a heavy book",
+    "A bowl of hot tap water and a smaller bowl that fits inside",
+    "A fridge or freezer",
+    "Two or three rocks and a magnifying glass",
+    "Yellow and red pencils",
+    "5 sheets of paper, a die and a coin"
+  ],
+  "vocabulary": [
+    { "word": "igneous", "meaning": "Rock that formed when melted rock cooled and hardened." },
+    { "word": "sedimentary", "meaning": "Rock made of bits that settled, were buried, and were pressed and glued together." },
+    { "word": "metamorphic", "meaning": "Rock that was changed by heat and pressure without melting." },
+    { "word": "weathering", "meaning": "The breaking down of rock by water, ice, air and living things." },
+    { "word": "erosion", "meaning": "The carrying away of broken rock by water, wind, ice or gravity." },
+    { "word": "magma", "meaning": "Melted rock under the ground. At the surface it is called lava." }
+  ],
+  "prerequisites": ["g8-s02-l01"],
+  "checks": [
+    {
+      "id": "g8-s02-l02-c1",
+      "prompt": "Give your child a blank page. Say: 'Show me how a grain of sand on a beach could become part of a marble-like metamorphic rock, and then sand again. What powers each step?'",
+      "lookFor": "Sand settles, is buried and hardens to sandstone, is heated and squeezed, is lifted, and is worn down. Names Earth's inner heat for squeezing and lifting and the sun for weather and rivers.",
+      "ifNotYet": "Use the arrow map and trace one step a day with a finger, asking 'What did that? Where did the energy come from?'",
+      "standards": ["MS-ESS2-1"],
+      "milestone": "Models how Earth's materials cycle and names the energy behind each step."
+    },
+    {
+      "id": "g8-s02-l02-c2",
+      "prompt": "Say: 'Which parts of the rock cycle would stop if the sun went out? Which would keep going for a long time?'",
+      "lookFor": "Rain, rivers and most weathering and erosion would stop. Melting, squeezing and lifting would go on, because they run on heat from inside Earth.",
+      "ifNotYet": "Color the arrows on the map again in yellow and red. Cover the yellow ones with a hand and retell what is left.",
+      "standards": ["MS-ESS2-1"],
+      "milestone": "Models how Earth's materials cycle and names the energy behind each step."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-s02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The rock cycle",
+        "instructions_parent": "Hide the arrow map from Day 1 until the page is done, then compare it with 5. In 6, any true shortcut or backward step counts.",
+        "items": [
+          { "type": "problem", "text": "Name the three main kinds of rock and say in a few words how each is made.", "answer": "lines", "lines": 3 },
+          { "type": "choice", "text": "You see a rock with grains of sand stuck together in flat layers. What kind is it?", "choices": ["igneous", "sedimentary", "metamorphic"] },
+          { "type": "problem", "text": "Two rocks were both once melted. One has large crystals and the other has none that you can see. Which cooled more slowly? How do you know?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What is the difference between how metamorphic rock and igneous rock form?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a model of the rock cycle with at least five arrows. Label each arrow with what happens, and mark whether the sun or Earth's inner heat drives it.", "answer": "space", "space": 2.8 },
+          { "type": "problem", "text": "Theo says, \"The rock cycle always goes igneous, then sedimentary, then metamorphic, then back to igneous.\" Give one example that shows he is wrong.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A stone statue has stood in the rain for 300 years and its face is worn smooth. Which part of the rock cycle is this, and what energy is behind it?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A geologist finds marble high in a mountain range. Tell the story of how it got there, starting with sea animals.", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Every rock used to be something else. Let's see what you remember.", "show": [{ "text": "igneous" }, { "text": "sedimentary" }, { "text": "metamorphic" }] },
+      {
+        "type": "sort",
+        "say": "Which kind of rock is it?",
+        "bins": [{ "text": "Igneous" }, { "text": "Sedimentary" }, { "text": "Metamorphic" }],
+        "items": [
+          { "text": "cooled lava", "bin": 0 },
+          { "text": "shells pressed together", "bin": 1 },
+          { "text": "limestone baked into marble", "bin": 2 },
+          { "text": "granite with big crystals", "bin": 0 },
+          { "text": "sandstone in layers", "bin": 1 }
+        ],
+        "hints": ["Was it melted, made of bits, or changed while solid?", "Crystals that grew from melted rock are igneous. Bits stuck together are sedimentary."]
+      },
+      {
+        "type": "choose",
+        "say": "Two rocks cooled from melted rock. Which one has bigger crystals?",
+        "options": [{ "text": "the one that cooled in the sea" }, { "text": "the one that cooled slowly, deep underground" }, { "text": "they are always the same" }],
+        "answer": 1,
+        "hints": ["What do crystals need in order to grow?", "More time means bigger crystals."]
+      },
+      {
+        "type": "sort",
+        "say": "What drives each one?",
+        "bins": [{ "text": "The sun" }, { "text": "Heat inside Earth" }],
+        "items": [
+          { "text": "rain wearing down a cliff", "bin": 0 },
+          { "text": "rock melting into magma", "bin": 1 },
+          { "text": "wind carrying sand", "bin": 0 },
+          { "text": "plates pushing up mountains", "bin": 1 }
+        ],
+        "hints": ["Does it happen up here in the weather, or deep down?", "Weather runs on sunlight. Melting and mountain building don't."]
+      },
+      {
+        "type": "order",
+        "say": "How does a shell end up at the top of a mountain? Put the steps in order.",
+        "items": [{ "text": "a sea animal dies and sinks" }, { "text": "shells pile up and get buried" }, { "text": "they harden into limestone" }, { "text": "plates collide and push the rock up" }],
+        "hints": ["It starts on the bottom of a sea.", "It has to turn to stone before it can be lifted as a mountain."]
+      },
+      {
+        "type": "choose",
+        "say": "What makes a rock metamorphic and not igneous?",
+        "options": [{ "text": "It never melted" }, { "text": "It is heavier" }, { "text": "It is older" }],
+        "answer": 0,
+        "hints": ["Think of the chocolate you folded in warm hands.", "If it melts completely, the stripes are gone and it starts again."]
+      },
+      {
+        "type": "choose",
+        "say": "Which of these can be worn down into sediment?",
+        "options": [{ "text": "only sedimentary rock" }, { "text": "only igneous rock" }, { "text": "any kind of rock" }],
+        "answer": 2,
+        "hints": ["Does rain choose what it falls on?", "The rock cycle is a web, not a one-way ring."]
+      },
+      { "type": "done", "say": "You followed a rock all the way around.", "offscreen": "Find a stone in use near you. What was it before?" }
+    ]
+  }
+}

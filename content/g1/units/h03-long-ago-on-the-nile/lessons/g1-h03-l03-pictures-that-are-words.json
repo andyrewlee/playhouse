@@ -1,0 +1,119 @@
+{
+  "id": "g1-h03-l03",
+  "order": 3,
+  "title": "Pictures that are words",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.His.10.K-2", "D2.His.11.K-2"],
+  "objective": "Your child learns that many Egyptian signs stood for sounds and writes their name with them. They find out who made a thing, when and where from the thing itself, and explain how a source such as the Rosetta Stone helps us learn about the past.",
+  "objectiveChild": "I can ask an old thing who made it, when and where, and tell what we learn from it.",
+  "durationMin": 22,
+  "sessions": 3,
+  "materials": [
+    "A chart of signs and sounds that you draw",
+    "A coin",
+    "A book",
+    "A food package",
+    "An old card, ticket or letter",
+    "12 dry beans",
+    "A timer",
+    "Paper, a pencil and crayons"
+  ],
+  "vocabulary": [
+    { "word": "hieroglyphs", "meaning": "The picture signs of ancient Egypt. Many stood for sounds." },
+    { "word": "source", "meaning": "Something that tells us about the past, such as a letter, a list or a pot." },
+    { "word": "date", "meaning": "The day, month or year when something happened." },
+    { "word": "code", "meaning": "Writing that you can read only if you know the secret." },
+    { "word": "priest", "meaning": "In Egypt, a person who worked in a temple for the gods." }
+  ],
+  "prerequisites": ["g1-h03-l02", "g1-h02-l01"],
+  "checks": [
+    {
+      "id": "g1-h03-l03-c1",
+      "prompt": "Say: 'How did the Rosetta Stone help people learn about ancient Egypt? How could a list or a letter help someone learn about the past?'",
+      "lookFor": "People could read the Greek and so work out the Egyptian. Writing tells what people did, had or thought.",
+      "ifNotYet": "Look at one old family thing a day, such as a photo or a card, and ask, 'What did we just learn from it?'",
+      "standards": ["D2.His.10.K-2"],
+      "milestone": "Explains how things from the past help us learn about it."
+    },
+    {
+      "id": "g1-h03-l03-c2",
+      "prompt": "Hand your child a coin or a book. Say: 'Who made this? When? Where? Show me how you know.'",
+      "lookFor": "Points to the maker, date or place on the thing itself, and says which one is missing.",
+      "ifNotYet": "Start with things that have big print, and hunt only for the date. Add the place and the maker later.",
+      "standards": ["D2.His.11.K-2"],
+      "milestone": "Finds the maker, date and place of a source on the source itself."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-h03-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Pictures that are words",
+        "instructions_parent": "Read each question aloud. In 5, read out the label as often as your child likes. In 7, any picture is fine if there is a reason for it.",
+        "items": [
+          { "type": "choice", "text": "What did many of the Egyptian picture signs stand for?", "choices": ["sounds", "only animals", "nothing"] },
+          { "type": "problem", "text": "What is a source?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "The Rosetta Stone had three kinds of writing. Why did that help people?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What are three questions to ask any old thing?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A cup says on the bottom: \"Made by Rosa Diaz, Texas, 1962.\" Who made it? When? Where?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "You find a letter with no date. It says, \"We rode to town in the wagon, since no one here has a car yet.\" Is it from last week or from long ago? What is your clue?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Make up a sign for the sound at the start of your name. Draw it, and tell why you chose that picture.", "answer": "space", "space": 1.6 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "Old things can tell us about the past. You just have to ask them: Who? When? Where?", "show": [{ "text": "who?" }, { "text": "when?" }, { "text": "where?" }] },
+      {
+        "type": "choose",
+        "say": "In Egyptian writing, a picture of an owl often stood for what?",
+        "options": [{ "text": "a wise person" }, { "text": "a sound" }, { "text": "the night" }],
+        "answer": 1,
+        "hints": ["Think of 'ren'. The mouth in it wasn't about eating.", "Our letters stand for this, too."]
+      },
+      {
+        "type": "choose",
+        "say": "A coin says 1985. What does that tell you?",
+        "options": [{ "text": "when it was made" }, { "text": "who lost it" }, { "text": "how many there are" }],
+        "answer": 0,
+        "hints": ["Is it a year or a price?", "Which question does a date answer: who, when or where?"]
+      },
+      {
+        "type": "sort",
+        "say": "A plate says: Made by Ana, Ohio, 1950. Which question does each part answer?",
+        "bins": [{ "text": "Who?" }, { "text": "When?" }, { "text": "Where?" }],
+        "items": [
+          { "text": "Ana", "bin": 0 },
+          { "text": "1950", "bin": 1 },
+          { "text": "Ohio", "bin": 2 }
+        ],
+        "hints": ["Which one is a name of a person?", "Which one could you find on a map?"]
+      },
+      {
+        "type": "choose",
+        "say": "No one could read Egyptian writing. How did a stone with Greek on it help?",
+        "options": [{ "text": "It had better pictures." }, { "text": "It was very heavy." }, { "text": "It said the same thing in writing people could read." }],
+        "answer": 2,
+        "hints": ["Which part of the stone could people read?", "If you know what a message says, you can work out the signs."]
+      },
+      {
+        "type": "choose",
+        "say": "Which one tells us the most about how a family lived long ago?",
+        "options": [{ "text": "a letter that they wrote" }, { "text": "a rock from their yard" }, { "text": "a cloud over their house" }],
+        "answer": 0,
+        "hints": ["Which one did the people make themselves?", "Which one could tell what they ate or did?"]
+      },
+      {
+        "type": "choose",
+        "say": "A letter has no date. It says, 'We lit the candles, since we have no electric lights.' When is it most likely from?",
+        "options": [{ "text": "this morning" }, { "text": "long ago" }, { "text": "next year" }],
+        "answer": 1,
+        "hints": ["What did people use before electric lights?", "The clue is inside the letter."]
+      },
+      { "type": "done", "say": "You can make old things talk!", "offscreen": "Write your name, the date and the place on the back of a drawing." }
+    ]
+  }
+}

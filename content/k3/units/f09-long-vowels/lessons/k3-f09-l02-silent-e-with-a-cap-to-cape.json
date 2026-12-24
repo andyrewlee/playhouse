@@ -1,0 +1,261 @@
+{
+  "id": "k3-f09-l02",
+  "order": 2,
+  "title": "Silent e with a: cap to cape",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 27,
+  "standards": ["RF.K.3.b", "RF.K.3.d"],
+  "objective": "Your child learns that an e at the end of a word makes no sound but tells the vowel before it to say its name (the a_e pattern). They read word pairs that differ only by the final e (cap/cape, tap/tape, mad/made, can/cane, hat/hate, Sam/same, at/ate) and say which sound changed, then read new a_e words such as cake, game, gate, lake, rake, came and Jake.",
+  "objectiveChild": "I can read words with a silent e, like cape and cake.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Letter tiles",
+    "Word cards: cap, cape, tap, tape, mad, made, can, cane, hat, hate, cake, game, gate, rake, lake",
+    "An 'e wand': write a big e on a sticky note and stick it to a pencil or craft stick",
+    "Sound boxes",
+    "A baseball cap",
+    "A bath towel or blanket to wear as a cape",
+    "2 sticky notes",
+    "An index card to slide over words"
+  ],
+  "manipulatives": ["k3-pr-letter-tiles", "k3-pr-word-cards", "k3-pr-sound-boxes"],
+  "vocabulary": [
+    {
+      "word": "silent e",
+      "meaning": "An e at the end of a word that makes no sound but helps the vowel say its name."
+    },
+    {"word": "long a", "meaning": "When a says its name, like in cake."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f09-l02-c1",
+      "prompt": "Show cap and cape. 'Read both words.'",
+      "lookFor": "cap, cape",
+      "ifNotYet": "Repeat the e wand game with three pairs on another day before the next lesson. The next lesson uses the same idea with i, o and u.",
+      "standards": ["RF.K.3.b", "RF.K.3.d"],
+      "milestone": "4 of 5 correct, including reading both cap and cape correctly."
+    },
+    {
+      "id": "k3-f09-l02-c2",
+      "prompt": "'What sound changed from cap to cape?'",
+      "lookFor": "The a: /a/ became /ā/ (a says its name).",
+      "ifNotYet": "Repeat the e wand game with three pairs on another day before the next lesson. The next lesson uses the same idea with i, o and u.",
+      "standards": ["RF.K.3.b", "RF.K.3.d"],
+      "milestone": "4 of 5 correct, including reading both cap and cape correctly."
+    },
+    {
+      "id": "k3-f09-l02-c3",
+      "prompt": "Show made. 'Read this word.'",
+      "lookFor": "made",
+      "ifNotYet": "Repeat the e wand game with three pairs on another day before the next lesson. The next lesson uses the same idea with i, o and u.",
+      "standards": ["RF.K.3.b", "RF.K.3.d"],
+      "milestone": "4 of 5 correct, including reading both cap and cape correctly."
+    },
+    {
+      "id": "k3-f09-l02-c4",
+      "prompt": "'What does the silent e do?'",
+      "lookFor": "It is quiet and makes the a say its name (any answer like this).",
+      "ifNotYet": "Repeat the e wand game with three pairs on another day before the next lesson. The next lesson uses the same idea with i, o and u.",
+      "standards": ["RF.K.3.b", "RF.K.3.d"],
+      "milestone": "4 of 5 correct, including reading both cap and cape correctly."
+    },
+    {
+      "id": "k3-f09-l02-c5",
+      "prompt": "'Build game with your tiles.'",
+      "lookFor": "g, a, m, e",
+      "ifNotYet": "Repeat the e wand game with three pairs on another day before the next lesson. The next lesson uses the same idea with i, o and u.",
+      "standards": ["RF.K.3.b", "RF.K.3.d"],
+      "milestone": "4 of 5 correct, including reading both cap and cape correctly."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f09-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Silent e with a",
+        "instructions_parent": "Read each direction to your child. For the sound boxes, they say the word slowly, write one sound in each box, and write the silent e just outside the last box (it has no sound, so it gets no box). For the matching and the sentences, they read the words themselves; help only by pointing to the end of the word and asking 'Is there a silent e?'",
+        "items": [
+          {"type": "word-boxes", "picture": "cake", "boxes": 3},
+          {"type": "word-boxes", "picture": "tape", "boxes": 3},
+          {
+            "type": "match-lines",
+            "prompt": "Read the word. Draw a line to its picture.",
+            "left": ["cap", "cape", "tape"],
+            "right": ["pic:cape", "pic:tape", "pic:cap"]
+          },
+          {"type": "read-sentence", "sentence": "Jake ate a cake.", "prompt": "Read it. Draw it."},
+          {"type": "read-sentence", "sentence": "Sam made a cape.", "prompt": "Read it. Draw it."}
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-letter-tiles", "k3-pr-word-cards", "k3-pr-sound-boxes"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Read the word chain. Only the first letter changes. Tap the picture.",
+        "word": "can",
+        "options": [{"picture": "can"}, {"picture": "fan"}, {"picture": "van"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word chain. Only the first letter changes. Tap the picture.",
+        "word": "fan",
+        "options": [{"picture": "can"}, {"picture": "fan"}, {"picture": "man"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen. Tap the word where a says its name. cap... cape Which one has a long a?",
+        "options": [{"picture": "cap"}, {"picture": "cape"}],
+        "answer": 1,
+        "hints": [
+          "Say both words. In which one does the a say its name?",
+          "Listen again: cap, cape. Which one has the a that says its name?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "can... cake Which one has a long a?",
+        "options": [{"picture": "can"}, {"picture": "cake"}],
+        "answer": 1,
+        "hints": [
+          "In which word does the vowel say its name?",
+          "Look for a silent e at the end. Which word has one?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "rat... rake Which one has a long a?",
+        "options": [{"picture": "rat"}, {"picture": "rake"}],
+        "answer": 1,
+        "hints": [
+          "In which word does the vowel say its name?",
+          "Look for a silent e at the end. Which word has one?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "hat... gate Which one has a long a?",
+        "options": [{"picture": "hat"}, {"picture": "gate"}],
+        "answer": 1,
+        "hints": [
+          "In which word does the vowel say its name?",
+          "Look for a silent e at the end. Which word has one?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Build the word. Do not forget silent e. Make the word cape.",
+        "word": "cape",
+        "letters": ["c", "a", "p", "e", "t"],
+        "hints": [
+          "Say cape slowly. Which sounds do you hear, in order?",
+          "The vowel says its name in cape. Which quiet letter goes at the end to make it do that?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word cake.",
+        "word": "cake",
+        "letters": ["c", "a", "k", "e", "p"],
+        "hints": [
+          "Say cake slowly. Which sounds do you hear, in order?",
+          "The vowel says its name in cake. Which quiet letter goes at the end to make it do that?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word gate.",
+        "word": "gate",
+        "letters": ["g", "a", "t", "e", "d"],
+        "hints": [
+          "Say gate slowly. Which sounds do you hear, in order?",
+          "The vowel says its name in gate. Which quiet letter goes at the end to make it do that?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word rake.",
+        "word": "rake",
+        "letters": ["r", "a", "k", "e", "m"],
+        "hints": [
+          "Say rake slowly. Which sounds do you hear, in order?",
+          "The vowel says its name in rake. Which quiet letter goes at the end to make it do that?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Tap its picture.",
+        "word": "cap",
+        "options": [{"picture": "cap"}, {"picture": "cape"}, {"picture": "cake"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Tap its picture.",
+        "word": "cape",
+        "options": [{"picture": "cap"}, {"picture": "cape"}, {"picture": "tape"}],
+        "answer": 1,
+        "hints": [
+          "Peek at the end of the word first. Is there a silent e?",
+          "A silent e makes the vowel say its name. Say each sound and slide. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Tap its picture.",
+        "word": "tape",
+        "options": [{"picture": "cape"}, {"picture": "tape"}, {"picture": "game"}],
+        "answer": 1,
+        "hints": [
+          "Peek at the end of the word first. Is there a silent e?",
+          "A silent e makes the vowel say its name. Say each sound and slide. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Quick check: peek at the end. Read the word and tap its picture.",
+        "word": "gate",
+        "options": [{"picture": "gate"}, {"picture": "lake"}, {"picture": "rake"}],
+        "answer": 0,
+        "hints": [
+          "Peek at the end of the word first. Is there a silent e?",
+          "A silent e makes the vowel say its name. Say each sound and slide. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Quick check: peek at the end. Read the word and tap its picture.",
+        "word": "lake",
+        "options": [{"picture": "rake"}, {"picture": "lake"}, {"picture": "cake"}],
+        "answer": 1,
+        "hints": [
+          "Peek at the end of the word first. Is there a silent e?",
+          "A silent e makes the vowel say its name. Say each sound and slide. Which picture is it?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Cape Day: Tie on a towel cape. Spread the word cards on the floor. Your child reads a card; if it has silent e and a long a, they fly around the room like a superhero before reading the next one. If it is short a, they do a quick squat. Swap: you wear the cape and they check you."
+      }
+    ]
+  }
+}

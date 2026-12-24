@@ -1,0 +1,94 @@
+{
+  "id": "g4-m01",
+  "number": 1,
+  "title": "Comparing with multiplication and multi-step problems",
+  "theme": "Read a times fact as a comparison, solve times-as-many problems and tell them apart from more-than problems, then solve multi-step problems with a letter for the unknown, make sense of remainders and check answers by estimating.",
+  "lessons": ["g4-m01-l01", "g4-m01-l02", "g4-m01-l03", "g4-m01-l04", "g4-m01-l05", "g4-m01-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g4-m01-check-01",
+      "prompt": "Write 42 = 6 × 7 on paper. Say: 'Read this as a times-as-many sentence. Now read it a second way.'",
+      "lookFor": "'42 is 6 times as many as 7' and '42 is 7 times as many as 6'. Your child may point to a strip drawing: 6 strips of 7 or 7 strips of 6.",
+      "ifNotYet": "Revisit g4-m01-l01. Play Times-as-Many Towers for a week, saying both sentences for every tower, then ask again on a new day.",
+      "standards": ["4.OA.A.1"],
+      "lessons": ["g4-m01-l01"]
+    },
+    {
+      "id": "g4-m01-check-02",
+      "prompt": "Say: 'A goldfish is 3 inches long. A koi fish is 8 times as long. Draw a strip diagram, write an equation with a letter for the unknown, and find the length of the koi.'",
+      "lookFor": "One strip of 3 for the goldfish and 8 strips of 3 for the koi, an equation such as 8 × 3 = k, and k = 24 inches.",
+      "ifNotYet": "Revisit g4-m01-l02. Draw one strip diagram a day for a week, labeling the small amount first, then ask again on a new day.",
+      "standards": ["4.OA.A.2"],
+      "lessons": ["g4-m01-l02"]
+    },
+    {
+      "id": "g4-m01-check-03",
+      "prompt": "Say: '29 kids are going on a field trip. Each van holds 6 kids. How many vans do they need? Why?'",
+      "lookFor": "5 vans. Your child finds 29 ÷ 6 = 4 R5 and says the 5 kids left over still need a van, so the answer rounds up.",
+      "ifNotYet": "Revisit g4-m01-l05. Act it out with 29 beans and cups that hold 6. Do one remainder story a day for a week, asking 'What happens to the leftovers?', then ask again.",
+      "standards": ["4.OA.A.3"],
+      "lessons": ["g4-m01-l05"]
+    },
+    {
+      "id": "g4-m01-check-04",
+      "prompt": "Say: 'Write an equation for this sentence: sixty-three is 9 times as many as 7.'",
+      "lookFor": "63 = 9 × 7 (or 9 × 7 = 63). Your child can say which number is the total and which numbers are being compared.",
+      "ifNotYet": "Revisit g4-m01-l01. Each day for a week, say one times-as-many sentence and have your child write it as an equation, then draw it as strips. Then ask again.",
+      "standards": ["4.OA.A.1"],
+      "lessons": ["g4-m01-l01"]
+    },
+    {
+      "id": "g4-m01-check-05",
+      "prompt": "Say: 'Sara has 9 books. Ty has 4 times as many books as Sara. Ana has 4 more books than Sara. How many books do Ty and Ana each have?'",
+      "lookFor": "Ty has 36 (4 × 9) and Ana has 13 (9 + 4). Your child says 'times as many' means multiply and 'more than' means add.",
+      "ifNotYet": "Revisit g4-m01-l03. Play More or Times? for a week, drawing both strip diagrams side by side, then ask again on a new day.",
+      "standards": ["4.OA.A.2"],
+      "lessons": ["g4-m01-l03"]
+    },
+    {
+      "id": "g4-m01-check-06",
+      "prompt": "Say: 'Noah has 50 dollars. He buys 3 books that cost 8 dollars each. Write one equation with a letter for the money he has left, then solve it.'",
+      "lookFor": "An equation such as 50 - 3 × 8 = m, and m = 26 dollars. Your child multiplies first (24) and says what the letter stands for.",
+      "ifNotYet": "Revisit g4-m01-l04. Write the two steps on two lines first (3 × 8 = 24, 50 - 24 = 26), then join them into one equation. Do one story a day for a week, then ask again.",
+      "standards": ["4.OA.A.3"],
+      "lessons": ["g4-m01-l04"]
+    },
+    {
+      "id": "g4-m01-check-07",
+      "prompt": "Say: 'A building is 56 feet tall. That is 8 times as tall as a shed. How tall is the shed? How did you know whether to multiply or divide?'",
+      "lookFor": "7 feet, from 56 ÷ 8 = 7 or 8 × s = 56. Your child says 56 is the bigger amount, so they divide to find the smaller one.",
+      "ifNotYet": "Revisit g4-m01-l02. Before solving each problem for a week, ask 'Do you know the big amount or the small one?' and draw the strips. Then ask again.",
+      "standards": ["4.OA.A.2"],
+      "lessons": ["g4-m01-l02"]
+    },
+    {
+      "id": "g4-m01-check-08",
+      "prompt": "Say: 'A store had 412 apples. It sold 189 on Monday and 96 on Tuesday. Leo says 317 apples are left. Estimate: is Leo's answer reasonable? Then find the exact answer.'",
+      "lookFor": "'No.' About 400 - 200 - 100 = 100, and 317 is far from 100. The exact answer is 127 (412 - 189 = 223, 223 - 96 = 127).",
+      "ifNotYet": "Revisit g4-m01-l06. For a week, estimate before solving every problem by rounding to the nearest hundred, and compare the estimate with the answer. Then ask again.",
+      "standards": ["4.OA.A.3"],
+      "lessons": ["g4-m01-l06"]
+    },
+    {
+      "id": "g4-m01-check-m1",
+      "prompt": "Say: 'Ella saved 7 dollars. Her brother saved 4 times as much. Together they want a game that costs 50 dollars. How much more money do they need? Write equations with letters as you go.'",
+      "lookFor": "Her brother saved 28 (4 × 7 = b). Together 35 (7 + 28). They need 15 more (50 - 35 = n). Your child explains each step.",
+      "ifNotYet": "Revisit g4-m01-l02 and g4-m01-l04. Draw the strips for the comparison first, then write one step per line. Do one two-part story a day for a week, then try the item again.",
+      "standards": ["4.OA.A.2", "4.OA.A.3"],
+      "lessons": ["g4-m01-l02", "g4-m01-l04"]
+    },
+    {
+      "id": "g4-m01-check-m2",
+      "prompt": "Say: 'On a trip there are 6 times as many students as teachers. There are 8 teachers. Write the comparison as an equation and find the number of students. Each van holds 9 people, students and teachers. How many vans do they need?'",
+      "lookFor": "s = 6 × 8, so 48 students. 48 + 8 = 56 people. 56 ÷ 9 = 6 R2, so 7 vans, because the 2 extra people still need a seat.",
+      "ifNotYet": "Revisit g4-m01-l01 and g4-m01-l05. Read the comparison as strips, then act out the vans with beans and cups. Try one comparison and one remainder story a day for a week, then try the item again.",
+      "standards": ["4.OA.A.1", "4.OA.A.3"],
+      "lessons": ["g4-m01-l01", "g4-m01-l05"]
+    }
+  ]
+}

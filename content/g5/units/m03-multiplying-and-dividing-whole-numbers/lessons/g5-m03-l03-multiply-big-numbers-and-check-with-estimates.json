@@ -1,0 +1,160 @@
+{
+  "id": "g5-m03-l03",
+  "order": 3,
+  "title": "Multiply big numbers and check with estimates",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.NBT.B.5", "MP3"],
+  "objective": "Your child multiplies four-digit numbers by two-digit numbers and three-digit numbers by three-digit numbers with the standard algorithm, keeping zeros in their places. Before each product they estimate with rounded numbers, and afterwards they use the estimate to decide whether an answer, theirs or someone else's, makes sense.",
+  "objectiveChild": "I can multiply big numbers with the standard algorithm and use an estimate to check that my answer makes sense.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A calendar",
+    "Grid paper",
+    "A colored pencil",
+    "A pen",
+    "A pencil",
+    "A deck of playing cards",
+    "An index card",
+    "Three books from your shelves"
+  ],
+  "vocabulary": [
+    {"word": "estimate", "meaning": "A close guess found with rounded, friendly numbers. 1,436 × 27 is about 1,400 × 30 = 42,000."},
+    {"word": "reasonable", "meaning": "Makes sense. An answer is reasonable when it is close to the estimate."},
+    {"word": "fluently", "meaning": "Correctly and smoothly, without a struggle. It does not mean racing."}
+  ],
+  "prerequisites": ["g5-m03-l02"],
+  "checks": [
+    {
+      "id": "g5-m03-l03-c1",
+      "prompt": "Write 2,148 × 32. Say: 'Estimate first. Then solve it with the standard algorithm. Does your answer make sense?'",
+      "lookFor": "An estimate such as 2,000 × 30 = 60,000, then 68,736 from the rows 4,296 and 64,440. Your child says it is close to the estimate.",
+      "ifNotYet": "For a week, write the estimate in a box before every product, and circle the exact answer only after comparing the two. Then ask again.",
+      "standards": ["5.NBT.B.5"],
+      "milestone": "All checks right on one day, without a hint, each with an estimate."
+    },
+    {
+      "id": "g5-m03-l03-c2",
+      "prompt": "Say: 'A truck carries 215 crates with 144 eggs in each crate. How many eggs is that?'",
+      "lookFor": "30,960 eggs, from three rows (860, 8,600 and 21,500), with a placeholder 0 in the second row and two in the third. An estimate near 200 × 150 = 30,000.",
+      "ifNotYet": "Practice one three-digit by three-digit product a day for a week, writing 'times ones', 'times tens' and 'times hundreds' beside the three rows. Then ask again.",
+      "standards": ["5.NBT.B.5"],
+      "milestone": "All checks right on one day, without a hint, each with an estimate."
+    },
+    {
+      "id": "g5-m03-l03-c3",
+      "prompt": "Say: 'Sam says 405 × 23 = 2,025. Without solving it exactly, how can you tell whether Sam is right?'",
+      "lookFor": "Your child estimates 400 × 20 = 8,000 and says 2,025 is far too small, so Sam is wrong. (The product is 9,315.)",
+      "ifNotYet": "Play Estimate, Then Check from this unit's activities for a week, judging one made-up answer each round before solving. Then ask again.",
+      "standards": ["5.NBT.B.5"],
+      "milestone": "All checks right on one day, without a hint, each with an estimate."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m03-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Multiply big numbers and check with estimates",
+        "instructions_parent": "Your child writes a rounded estimate next to each problem first, then solves it with the standard algorithm and checks that the answer is close to the estimate.",
+        "items": [
+          {"type": "vertical", "numbers": ["   123", "32"], "op": "×", "rows": 3},
+          {"type": "vertical", "numbers": ["    245", "51"], "op": "×", "rows": 3},
+          {"type": "vertical", "numbers": ["  1,302", "24"], "op": "×", "rows": 3},
+          {"type": "vertical", "numbers": ["   2,316", "45"], "op": "×", "rows": 3},
+          {"type": "vertical", "numbers": ["    132", "211"], "op": "×", "rows": 4},
+          {"type": "vertical", "numbers": ["    408", "125"], "op": "×", "rows": 4},
+          {"type": "vertical", "numbers": ["   3,675", "84"], "op": "×", "rows": 3},
+          {"type": "vertical", "numbers": ["     527", "364"], "op": "×", "rows": 4},
+          {"type": "problem", "text": "Each morning train into the city carries about 1,248 riders, and 28 trains run every morning. How many riders is that?", "answer": "box", "work": 1.4},
+          {"type": "problem", "text": "A summer camp serves 2,980 meals a day for 21 days. Ingrid says that is about 600,000 meals. Is Ingrid right? Estimate, then find the exact number.", "answer": "lines", "lines": 2, "work": 1.2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Estimate first with friendly numbers. 1436 × 27 is about 1400 × 30, which is 42,000. The exact product, 38,772, is close to the estimate, so it makes sense.", "show": [{"text": "Estimate: 1,400 × 30 = 42,000"}, {"text": "Exact: 1,436 × 27 = 38,772"}, {"text": "Close to the estimate, so it makes sense"}]},
+      {
+        "type": "choose",
+        "say": "Which is the best estimate for 3,912 × 48?",
+        "options": [{"text": "4,000 × 50 = 200,000"}, {"text": "4,000 × 5 = 20,000"}, {"text": "3,000 × 40 = 120,000"}],
+        "answer": 0,
+        "hints": [
+          "Round 3,912 to the nearest thousand and 48 to the nearest ten.",
+          "Is 3,912 closer to 3,000 or to 4,000? Is 48 closer to 40 or to 50?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 1436 times 27?",
+        "a": 1436,
+        "b": 27,
+        "op": "×",
+        "options": [38772, 12924, 37772],
+        "answer": 38772,
+        "hints": [
+          "First row: 1436 × 7. Second row: 1436 × 2 tens, with a 0 in the ones place.",
+          "1436 × 7 = 10052 and 1436 × 20 = 28720. Add the rows."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 312 times 143?",
+        "a": 312,
+        "b": 143,
+        "op": "×",
+        "options": [44616, 2496, 45616],
+        "answer": 44616,
+        "hints": [
+          "Three rows: 312 × 3, then 312 × 4 tens, then 312 × 1 hundred.",
+          "The rows are 936, 12480 and 31200. Add all three, lined up on the right."
+        ],
+        "praise": "Three rows, with one placeholder zero and then two."
+      },
+      {
+        "type": "choose",
+        "say": "Sam says 405 × 23 = 2,025. Is that reasonable?",
+        "options": [{"text": "No, 400 × 20 = 8,000, so 2,025 is too small"}, {"text": "Yes, because it is close to 2,000"}, {"text": "No, it should be more than 100,000"}],
+        "answer": 0,
+        "hints": [
+          "Round 405 to the nearest hundred and 23 to the nearest ten.",
+          "Is 2,025 close to the product of your rounded numbers?"
+        ],
+        "praise": "Your estimate caught a wrong answer without solving it."
+      },
+      {
+        "type": "equation",
+        "say": "A school buys 215 boxes of crayons with 144 crayons in each box. How many crayons is that?",
+        "a": 215,
+        "b": 144,
+        "op": "×",
+        "options": [30960, 3096, 29960],
+        "answer": 30960,
+        "hints": [
+          "Estimate first: about 200 boxes of about 150 crayons.",
+          "Multiply 215 × 4, then 215 × 4 tens, then 215 × 1 hundred, and add the rows."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 2507 times 36?",
+        "a": 2507,
+        "b": 36,
+        "op": "×",
+        "options": [90252, 22563, 89252],
+        "answer": 90252,
+        "hints": [
+          "First row: 2507 × 6. Watch the 0 in the tens place.",
+          "Second row: 2507 × 3 tens, with a 0 in the ones place. Add 15042 and the second row."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You multiplied big numbers and used estimates to check that your answers made sense.",
+        "offscreen": "Ask your grown-up for a big real-life product, like the number of minutes in 365 days, and estimate it before you solve it."
+      }
+    ]
+  }
+}

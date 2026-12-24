@@ -1,0 +1,94 @@
+{
+  "id": "g2-m04",
+  "number": 4,
+  "title": "Adding and subtracting within 100",
+  "theme": "Add and subtract two-digit numbers quickly with tens and ones, make a new ten or break a ten when the ones need it, count up to subtract and check by adding, and add three or four two-digit numbers in the easiest order.",
+  "lessons": ["g2-m04-l01", "g2-m04-l02", "g2-m04-l03", "g2-m04-l04", "g2-m04-l05", "g2-m04-l06", "g2-m04-l07"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g2-m04-check-01",
+      "prompt": "Write 43 + 35. Say: 'Solve it. Tell me what you did with the tens and the ones.'",
+      "lookFor": "78, with a reason such as '40 and 30 is 70, 3 and 5 is 8'. No counting on by ones.",
+      "ifNotYet": "Revisit g2-m04-l01. Play Strip Snap a few times a week, saying the tens sum and the ones sum aloud, then ask this item again on a new day.",
+      "standards": ["2.NBT.B.5"],
+      "lessons": ["g2-m04-l01"]
+    },
+    {
+      "id": "g2-m04-check-02",
+      "prompt": "Write 27 + 18 + 13. Say: 'Find the total. Which two did you add first?'",
+      "lookFor": "58. Your child adds the partners 27 + 13 = 40 first, then 40 + 18.",
+      "ifNotYet": "Revisit g2-m04-l06. Play Partner Hunt for a week, circling partners before adding, then ask again.",
+      "standards": ["2.NBT.B.6"],
+      "lessons": ["g2-m04-l06"]
+    },
+    {
+      "id": "g2-m04-check-03",
+      "prompt": "Write 64 - 27. Say: 'Solve it. Did you need to break a ten?'",
+      "lookFor": "37. Yes: 64 is 5 tens and 14 ones, 14 - 7 = 7, 5 tens - 2 tens = 3 tens. Not 43.",
+      "ifNotYet": "Revisit g2-m04-l04. Play Snip for Two for a week, saying 'break a ten' at each snip, then ask again.",
+      "standards": ["2.NBT.B.5"],
+      "lessons": ["g2-m04-l04"]
+    },
+    {
+      "id": "g2-m04-check-04",
+      "prompt": "Write 38 + 47. Say: 'Solve it. Did you make a new ten?'",
+      "lookFor": "85. Yes: 8 + 7 = 15 ones, so 70 + 15 = 85, or 38 + 2 = 40 and 40 + 45 = 85. Not 75.",
+      "ifNotYet": "Revisit g2-m04-l02. Play Full Carton for a week, then ask again.",
+      "standards": ["2.NBT.B.5"],
+      "lessons": ["g2-m04-l02"]
+    },
+    {
+      "id": "g2-m04-check-05",
+      "prompt": "Write 87 - 52. Say: 'Solve it, then check it by adding.'",
+      "lookFor": "35, then 35 + 52 = 87.",
+      "ifNotYet": "Revisit g2-m04-l03. Play Take It Back for a week, adding back after every subtraction, then ask again.",
+      "standards": ["2.NBT.B.5"],
+      "lessons": ["g2-m04-l03"]
+    },
+    {
+      "id": "g2-m04-check-06",
+      "prompt": "Write 22 + 15 + 38 + 13. Say: 'Find the total. Show me how you kept track.'",
+      "lookFor": "88. Your child pairs 22 + 38 = 60 and 15 + 13 = 28, or lines the numbers up and adds the tens (70) and the ones (18).",
+      "ifNotYet": "Revisit g2-m04-l07. Play Sock Toss Showdown, adding on grid paper, for a week, then ask again.",
+      "standards": ["2.NBT.B.6"],
+      "lessons": ["g2-m04-l07"]
+    },
+    {
+      "id": "g2-m04-check-07",
+      "prompt": "Write 70 - 46. Say: 'Solve it by counting up. Tell me your jumps.'",
+      "lookFor": "24: 46 + 4 = 50 and 50 + 20 = 70, and 4 + 20 = 24.",
+      "ifNotYet": "Revisit g2-m04-l05. Play Squeeze the Gap, counting up on a number line, for a week, then ask again.",
+      "standards": ["2.NBT.B.5"],
+      "lessons": ["g2-m04-l05"]
+    },
+    {
+      "id": "g2-m04-check-08",
+      "prompt": "Say: 'What is 56 + 28? What is 56 - 28?'",
+      "lookFor": "84 and 28, worked out without counting by ones. Your child makes a new ten for the sum and breaks a ten (or counts up) for the difference.",
+      "ifNotYet": "Revisit g2-m04-l02 and g2-m04-l04. For a week, solve one addition and the matching subtraction with the same two numbers each day, then ask again.",
+      "standards": ["2.NBT.B.5"],
+      "lessons": ["g2-m04-l02", "g2-m04-l04"]
+    },
+    {
+      "id": "g2-m04-check-m1",
+      "prompt": "Write 26 + 37 + 14. Say: 'Find the total. Then, how many more would make 100?'",
+      "lookFor": "77, then 23. Does your child add the partners 26 + 14 first, and count up from 77 to 100 (3 to 80, 20 to 100)?",
+      "ifNotYet": "Revisit g2-m04-l06 and g2-m04-l05. For a week, add three handfuls of beans with Three Cups and then count up to 100 from the total. Then try the item again.",
+      "standards": ["2.NBT.B.6", "2.NBT.B.5"],
+      "lessons": ["g2-m04-l06", "g2-m04-l05"]
+    },
+    {
+      "id": "g2-m04-check-m2",
+      "prompt": "Say: 'Ben has 45 stickers. He gets 18 more, then 22 more. Then he gives 39 away. How many stickers does Ben have now?'",
+      "lookFor": "85 after adding (18 + 22 = 40, then 40 + 45), then 46 after taking away 39. Does your child break a ten or count up for 85 - 39?",
+      "ifNotYet": "Revisit g2-m04-l06 and g2-m04-l04. Act out the story with strips and squares, writing each step, then try a new story like it on another day.",
+      "standards": ["2.NBT.B.6", "2.NBT.B.5"],
+      "lessons": ["g2-m04-l06", "g2-m04-l04"]
+    }
+  ]
+}

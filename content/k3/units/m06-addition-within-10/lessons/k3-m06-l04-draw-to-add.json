@@ -1,0 +1,200 @@
+{
+  "id": "k3-m06-l04",
+  "order": 4,
+  "title": "Draw to add",
+  "strand": "math",
+  "domain": "Math",
+  "week": 19,
+  "standards": ["K.OA.A.1", "K.OA.A.2"],
+  "objective": "Your child solves add-to and put-together stories within 10 by making a quick 'math drawing': simple circles, dots or lines for each thing, the first group and the second group drawn so they can tell them apart. They count the drawing to find the total and write the number.",
+  "objectiveChild": "I can draw a quick math picture to solve an adding story.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Paper or a small whiteboard and marker",
+    "A pencil",
+    "Two crayons of different colors",
+    "Two-color counters, for checking",
+    "A die",
+    "Spinner (1 to 3 face) with a pencil and paper clip",
+    "Sidewalk chalk"
+  ],
+  "manipulatives": ["k3-pr-counters", "k3-pr-story-mats"],
+  "vocabulary": [
+    {
+      "word": "math drawing",
+      "meaning": "A fast picture with circles or lines instead of fancy pictures."
+    },
+    {"word": "group", "meaning": "Some things that go together."},
+    {"word": "total", "meaning": "How many in all."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m06-l04-c1",
+      "prompt": "'4 ducks swim. 2 more come. Draw it and tell me how many now.'",
+      "lookFor": "6 (drawing with 4 and 2 marks)",
+      "ifNotYet": "Practice one more day by drawing on a printed ten frame (one circle per box), using two colors for the two groups.",
+      "standards": ["K.OA.A.1", "K.OA.A.2"],
+      "milestone": "3 of 3 correct, or 2 of 3 with quick self-correction."
+    },
+    {
+      "id": "k3-m06-l04-c2",
+      "prompt": "'There are 3 green grapes and 5 purple grapes. Draw it. How many grapes in all?'",
+      "lookFor": "8",
+      "ifNotYet": "Practice one more day by drawing on a printed ten frame (one circle per box), using two colors for the two groups.",
+      "standards": ["K.OA.A.1", "K.OA.A.2"],
+      "milestone": "3 of 3 correct, or 2 of 3 with quick self-correction."
+    },
+    {
+      "id": "k3-m06-l04-c3",
+      "prompt": "Show your child a drawing with 5 circles, a gap and 2 circles. 'Tell me a story for this drawing.'",
+      "lookFor": "Any adding story with 5 and 2 that ends with 7 in all or 7 now",
+      "ifNotYet": "Practice one more day by drawing on a printed ten frame (one circle per box), using two colors for the two groups.",
+      "standards": ["K.OA.A.1", "K.OA.A.2"],
+      "milestone": "3 of 3 correct, or 2 of 3 with quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m06-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Draw to Add",
+        "instructions_parent": "Read each story to your child. They make a quick math drawing with circles in the box, using one color for the first group and a second color for the new group. Then they count and write how many in all.",
+        "items": [
+          {
+            "type": "draw-box",
+            "prompt": "2 fish are in a bowl. 3 more fish are put in. How many fish now? __",
+            "lines": 1
+          },
+          {
+            "type": "draw-box",
+            "prompt": "There are 5 red cars and 3 blue cars. How many cars in all? __",
+            "lines": 1
+          },
+          {
+            "type": "draw-box",
+            "prompt": "6 ants are on a log. 1 more ant comes. How many ants now? __",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-counters", "k3-pr-story-mats"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "draw",
+        "say": "Make a quick math drawing to solve the story. 4 bees are on a flower. 3 more bees fly over. Draw circles to show the bees. How many bees now?"
+      },
+      {
+        "type": "draw",
+        "say": "2 apples are in a bowl. 4 more are put in. Draw circles for the apples. How many apples now?"
+      },
+      {
+        "type": "draw",
+        "say": "There are 5 red balloons and 1 blue balloon. Draw circles for the balloons. How many balloons in all?"
+      },
+      {
+        "type": "equation",
+        "say": "Look at the math drawing in your head. How many in all? 6 birds sat on a wire. 3 more birds landed. How many birds now?",
+        "a": 6,
+        "b": 3,
+        "op": "+",
+        "options": [8, 9, 10],
+        "answer": 9,
+        "picture": "bird",
+        "hints": [
+          "Count the pictures. How many are in the first group? Hold up 6 fingers.",
+          "Now put up 3 more and count on from 6. How many fingers are up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "There are 3 big dogs and 3 little dogs at the park. How many dogs in all?",
+        "a": 3,
+        "b": 3,
+        "op": "+",
+        "options": [5, 6, 7],
+        "answer": 6,
+        "picture": "dog",
+        "hints": [
+          "This is a double: 3 and 3. Can you show 3 on each hand?",
+          "Now count all the fingers you are holding up. How many?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "5 boats were on the lake. 2 more boats sailed in. How many boats now?",
+        "a": 5,
+        "b": 2,
+        "op": "+",
+        "options": [6, 7, 8],
+        "answer": 7,
+        "picture": "boat",
+        "hints": [
+          "Count the pictures. How many are in the first group? Hold up 5 fingers.",
+          "Now put up 2 more and count on from 5. How many fingers are up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "1 cat was on the rug. 4 more cats came. How many cats now?",
+        "a": 1,
+        "b": 4,
+        "op": "+",
+        "options": [4, 5, 6],
+        "answer": 5,
+        "picture": "cat",
+        "hints": [
+          "Count the pictures. How many are in the first group? Hold up 1 fingers.",
+          "Now put up 4 more and count on from 1. How many fingers are up?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count the whole drawing. How many in all?",
+        "picture": "star",
+        "count": 7,
+        "options": [6, 7, 8],
+        "answer": 7,
+        "arrangement": "line",
+        "hints": [
+          "Start at the first one on the left. Touch each one once as you count. Did you skip any?",
+          "Count again slowly and stop on the last one. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count the whole drawing. How many in all?",
+        "picture": "strawberry",
+        "count": 8,
+        "options": [7, 8, 9],
+        "answer": 8,
+        "arrangement": "ten-frame",
+        "hints": [
+          "Look at the top row. Is it full? A full row is 5.",
+          "Start at 5 and count on the ones in the bottom row. What number do you land on?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count the whole drawing. How many in all?",
+        "picture": "flower",
+        "count": 6,
+        "options": [5, 6, 7],
+        "answer": 6,
+        "arrangement": "line",
+        "hints": [
+          "Start at the first one on the left. Touch each one once as you count. Did you skip any?",
+          "Count again slowly and stop on the last one. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Draw It Fast: You tell a story, and your child has to draw it with quick circles before you count to 10 slowly (it's a silly race, not a test; stop counting if they need more time). Then swap: they tell a story and you draw it, but make a mistake on purpose so they can catch it."
+      }
+    ]
+  }
+}

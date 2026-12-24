@@ -1,0 +1,165 @@
+{
+  "id": "g4-m08-l01",
+  "order": 1,
+  "title": "Joining and separating parts of the same whole",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NF.B.3.a", "MP2"],
+  "objective": "Your child learns that adding fractions means joining parts of the same whole, and subtracting means separating parts from it. With pieces of the same size, they count the pieces and keep the size: 2/8 + 3/8 = 5/8 and 7/8 - 3/8 = 4/8. They explain with strips why the denominator stays the same and why both fractions must be parts of the same whole.",
+  "objectiveChild": "I can add and subtract fractions by joining and separating pieces of the same whole.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "2 sheets of printer paper",
+    "2 small plates",
+    "3 paper strips of the same length",
+    "Scissors",
+    "A sticky note",
+    "Colored pencils",
+    "12 index cards",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "unit fraction", "meaning": "One piece of a whole cut into equal parts, such as 1/8. Every fraction is made of unit fractions: 3/8 is three pieces of 1/8."},
+    {"word": "join", "meaning": "Put parts together. Adding fractions joins pieces of the same whole."},
+    {"word": "separate", "meaning": "Take some parts away from the rest. Subtracting fractions separates pieces from the same whole."},
+    {"word": "same whole", "meaning": "The one thing all the parts come from, such as one pan of corn bread. Fractions can only be added or subtracted when they are parts of the same whole."}
+  ],
+  "prerequisites": ["g4-m07-l06", "g4-m07-l01"],
+  "checks": [
+    {
+      "id": "g4-m08-l01-c1",
+      "prompt": "Write 3/10 + 4/10 on paper. Say: 'Find the sum, then show me on a strip why the bottom number stays 10.'",
+      "lookFor": "7/10. Your child shades 3 tenths and 4 more tenths on a strip cut into tenths and says the pieces are still tenths, so only the number of pieces changes.",
+      "ifNotYet": "Lay out a strip in tenths. Ask 'How many pieces did you shade? What size is each piece?' Do one joining story a day for a week with real strip pieces, then ask again.",
+      "standards": ["4.NF.B.3.a"],
+      "milestone": "All checks right on one day, with a strip or a reason for each."
+    },
+    {
+      "id": "g4-m08-l01-c2",
+      "prompt": "Say: 'A pan of corn bread is cut into 8 equal pieces. 7 pieces are left. We eat 3 of them. What fraction of the whole pan is left? Write the equation.'",
+      "lookFor": "7/8 - 3/8 = 4/8. Your child separates 3 eighths from 7 eighths and keeps eighths as the size.",
+      "ifNotYet": "Draw the pan with 8 parts, shade 7 and cross out 3. Ask 'How many shaded parts are not crossed out? What is each part called?' Try a new story with sixths, then ask again on a new day.",
+      "standards": ["4.NF.B.3.a"],
+      "milestone": "All checks right on one day, with a strip or a reason for each."
+    },
+    {
+      "id": "g4-m08-l01-c3",
+      "prompt": "Say: 'Teddy says 1/4 + 1/4 = 2/8. Is Teddy right? Show me with strips.'",
+      "lookFor": "No. Two fourths make 2/4, half the strip. 2/8 is only a fourth of the strip, so Teddy's answer is smaller than the two pieces put together. Only the numerators are added.",
+      "ifNotYet": "Lay two 1/4 pieces end to end on a whole strip, then lay 2/8 beside them. Ask 'Which is longer? Can adding make something smaller?' Ask again on a new day.",
+      "standards": ["4.NF.B.3.a"],
+      "milestone": "All checks right on one day, with a strip or a reason for each."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m08-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Joining and separating parts of the same whole",
+        "instructions_parent": "Your child writes each answer in the box and may sketch a strip next to any problem. For 9 they show their thinking with a drawing in the work space.",
+        "items": [
+          {"type": "equation", "expression": "1/5 + 2/5 = ___"},
+          {"type": "equation", "expression": "4/6 - 1/6 = ___"},
+          {"type": "equation", "expression": "3/8 + 4/8 = ___", "text": "Amara's chocolate bar has 8 equal squares. She eats 3 and gives her brother 4. How much of the bar is gone?"},
+          {"type": "equation", "expression": "9/10 - 5/10 = ___", "text": "Kenji has 9/10 of a jar of paint. He uses 5/10 of the jar on a poster. How much of the jar is left?"},
+          {"type": "equation", "expression": "2/12 + 5/12 + 4/12 = ___"},
+          {"type": "equation", "expression": "1 - 2/3 = ___", "text": "Write the whole as thirds first."},
+          {"type": "equation", "expression": "3/4 + 1/4 = ___", "text": "What else can you call this?"},
+          {"type": "problem", "text": "A ribbon is cut into 10 equal pieces. Wanjiru uses 3 pieces and Tomas uses 4 pieces. What fraction of the ribbon did they use in all? What fraction is left?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Is 2/5 + 2/5 = 4/10 true? Explain with a drawing.", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "A pizza had 8 equal slices. 6 slices are left, and Rahul eats 2 of them. What fraction of the whole pizza is left now? Write the equation.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Adding fractions joins pieces of the same whole. 2 eighths and 3 more eighths make 5 eighths. The pieces are still eighths.", "show": [{"text": "2/8 + 3/8 = 5/8"}]},
+      {
+        "type": "choose",
+        "say": "Join the pieces. What is 3/8 + 4/8?",
+        "options": [{"text": "7/8"}, {"text": "7/16"}, {"text": "12/8"}],
+        "answer": 0,
+        "hints": [
+          "How many eighths do you have in all? Count the pieces.",
+          "The pieces are all eighths. Does the size of the pieces change when you put them together?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Separate the pieces. What is 7/8 - 3/8?",
+        "options": [{"text": "4/16"}, {"text": "4/8"}, {"text": "10/8"}],
+        "answer": 1,
+        "hints": [
+          "Start with 7 eighths. Take 3 eighths away. How many pieces are left?",
+          "The pieces left are still eighths. Which answer keeps eighths?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which equation is true?",
+        "options": [{"text": "1/4 + 1/4 = 2/8"}, {"text": "1/4 + 1/4 = 2/4"}, {"text": "1/4 + 1/4 = 1/8"}],
+        "answer": 1,
+        "hints": [
+          "Picture two fourths of a strip side by side. Is that more or less than one fourth?",
+          "2/8 is the same amount as one fourth. Can adding two fourths give only one fourth?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "4 tenths plus 5 tenths is how many tenths?",
+        "a": 4,
+        "b": 5,
+        "op": "+",
+        "options": [9, 20, 1],
+        "answer": 9,
+        "hints": [
+          "Count on from 4 tenths, one tenth at a time.",
+          "You are counting pieces. Add the numbers of pieces."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Jo ate 2/6 of a pan of corn bread. Sam ate 3/6 of the same pan. How much of the pan did they eat in all?",
+        "options": [{"text": "5/12"}, {"text": "1/6"}, {"text": "5/6"}],
+        "answer": 2,
+        "hints": [
+          "Is this joining or separating?",
+          "Join 2 sixths and 3 sixths. What size are the pieces?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A whole strip is 5/5. Take away 2/5. How much of the strip is left?",
+        "options": [{"text": "3/5"}, {"text": "3/0"}, {"text": "2/5"}],
+        "answer": 0,
+        "hints": [
+          "Start with 5 fifths. Take 2 fifths away.",
+          "How many fifths are left? The pieces are still fifths."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Can you add these by counting pieces of the same size? Sort them.",
+        "bins": [{"text": "Same size pieces"}, {"text": "Different size pieces"}],
+        "items": [
+          {"text": "1/5 + 3/5", "bin": 0},
+          {"text": "2/3 + 1/4", "bin": 1},
+          {"text": "5/12 - 2/12", "bin": 0},
+          {"text": "3/8 + 1/2", "bin": 1}
+        ],
+        "hints": [
+          "Look at the bottom numbers. They tell the size of the pieces.",
+          "When both bottom numbers match, the pieces are the same size."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You joined and separated pieces of the same whole.",
+        "offscreen": "Cut a paper strip into 6 equal pieces. Make up a joining story and a separating story with the pieces for a grown-up to solve."
+      }
+    ]
+  }
+}

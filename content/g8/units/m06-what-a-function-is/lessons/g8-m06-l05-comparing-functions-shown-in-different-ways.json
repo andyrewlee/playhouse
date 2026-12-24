@@ -1,0 +1,158 @@
+{
+  "id": "g8-m06-l05",
+  "order": 5,
+  "title": "Comparing functions shown in different ways",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.F.A.2", "MP4"],
+  "objective": "Your child compares two functions that are shown in different ways, such as an equation and a table, or a graph and a description in words. They find the rate of change and the initial value of each, decide which function grows or shrinks faster and which starts higher, and work out which is greater for a given input, using situations such as phone plans, draining tanks and plants that grow.",
+  "objectiveChild": "I can compare two functions shown in different ways by finding the rate of change and initial value of each.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "21 sticky notes",
+    "Grid paper",
+    "A ruler",
+    "Colored pencils in two colors",
+    "Index cards",
+    "A marker",
+    "Paper",
+    "A pencil",
+    "A calculator for checking"
+  ],
+  "vocabulary": [
+    {"word": "rate of change", "meaning": "How much the output changes for each 1 that the input goes up. For a table or graph, it is the change in y divided by the change in x."},
+    {"word": "initial value", "meaning": "The output when the input is 0: where a situation starts."},
+    {"word": "representation", "meaning": "A way of showing a function: an equation, a table, a graph or a description in words."},
+    {"word": "compare", "meaning": "Find what is the same and what is different, such as which function grows faster or starts higher."}
+  ],
+  "prerequisites": ["g8-m06-l03", "g8-m06-l02"],
+  "checks": [
+    {
+      "id": "g8-m06-l05-c1",
+      "prompt": "Write: Function A is y = 4x + 3. Function B is the table x 0, 2, 5 and y 1, 11, 26. Say: 'Which function has the greater rate of change? Which has the greater initial value? Which is greater when x is 5?'",
+      "lookFor": "B's rate of change is 5: (11 − 1) ÷ 2 = 5 and (26 − 11) ÷ 3 = 5. A's is 4, so B's rate is greater. A's initial value, 3, is greater than B's, 1. At x = 5, A is 23 and B is 26, so B is greater.",
+      "ifNotYet": "Write 'rate' and 'start' under each function and fill them in before comparing. For the table, write the change in x and the change in y between rows. Compare one pair a day for a week, then ask again.",
+      "standards": ["8.F.A.2"],
+      "milestone": "All checks right on one day, with a reason for each answer."
+    },
+    {
+      "id": "g8-m06-l05-c2",
+      "prompt": "Say: 'Phone plan A costs $25 a month plus $5 for each gigabyte of data. Plan B is a straight line on a graph through (0, 40) and (4, 52), with gigabytes across and dollars up. Compare the plans. Which is cheaper for 3 gigabytes? For 10 gigabytes?'",
+      "lookFor": "Plan B's rate is (52 − 40) ÷ 4 = $3 per gigabyte and it starts at $40. Plan A costs more per gigabyte but starts lower. For 3 gigabytes, A costs $40 and B costs $49, so A is cheaper. For 10 gigabytes, A costs $75 and B costs $70, so B is cheaper.",
+      "ifNotYet": "Turn both plans into equations first (y = 5x + 25 and y = 3x + 40), then make a small table of both for 0 to 10 gigabytes. Compare one pair of plans a day for a week, then ask again.",
+      "standards": ["8.F.A.2", "MP4"],
+      "milestone": "All checks right on one day, with a reason for each answer."
+    },
+    {
+      "id": "g8-m06-l05-c3",
+      "prompt": "Say: 'Tank A starts with 300 liters of water and loses 12 liters each minute. The water in Tank B, in liters, after x minutes is y = 260 − 8x. Which tank drains faster? Which has more water after 15 minutes?'",
+      "lookFor": "Tank A drains faster: 12 liters a minute against 8 (rates of −12 and −8). After 15 minutes Tank A has 300 − 180 = 120 liters and Tank B has 260 − 120 = 140 liters, so Tank B has more.",
+      "ifNotYet": "Write each tank as 'start' and 'change each minute', with the sign. Make a table for 0, 5, 10 and 15 minutes for both. Do one 'which is faster' pair a day for a week, then ask again.",
+      "standards": ["8.F.A.2"],
+      "milestone": "All checks right on one day, with a reason for each answer."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m06-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Comparing functions shown in different ways",
+        "instructions_parent": "For each pair, your child first writes the rate of change and initial value of both functions in the work space, then answers on the lines.",
+        "items": [
+          {"type": "problem", "text": "A: y = 2x + 9. B: a line through (0, 1) and (2, 9). Which has the greater rate of change? The greater initial value?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "A: the table x 0, 1, 2, 3 and y 5, 8, 11, 14. B: y = 3x + 2. Compare the rates and the initial values.", "answer": "lines", "lines": 1, "work": 0.5, "visual": {"kind": "table", "rows": [["x", "0", "1", "2", "3"], ["y", "5", "8", "11", "14"]], "min_cell": 0.6}},
+          {"type": "problem", "text": "Plant A is 12 cm tall and grows 2 cm a week. Plant B's height after x weeks is y = 3x + 8. Which is taller at the start? After 6 weeks? When are they the same height?", "answer": "lines", "lines": 2, "work": 0.6},
+          {"type": "problem", "text": "Plan A: $25 plus $5 per gigabyte. Plan B: a line through (0, 40) and (4, 52). Which is cheaper for 3 gigabytes? For 10?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "Tank A starts with 300 liters and loses 12 liters a minute. Tank B: y = 260 − 8x. Which drains faster? Which has more water after 15 minutes?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "Car A: a graph of miles against hours, a line through (0, 0) and (3, 180). Car B: the table hours 1, 2, 4 and miles 55, 110, 220. Which car is faster?", "answer": "lines", "lines": 1, "work": 0.5, "visual": [{"kind": "coordinate", "size": 8, "x_step": 0.5, "y_step": 30, "label_every": 2, "x_label": "Hours", "y_label": "Miles", "segments": [{"x1": 0, "y1": 0, "x2": 4, "y2": 240}], "points": [{"x": 0, "y": 0}, {"x": 3, "y": 180, "label": "(3, 180)"}]}, {"kind": "table", "rows": [["Hours", "1", "2", "4"], ["Miles", "55", "110", "220"]], "min_cell": 0.6}]},
+          {"type": "problem", "text": "A: y = −4x + 10. B: the table x 0, 1, 2 and y 10, 7, 4. Which has the greater rate of change? Which decreases faster?", "answer": "lines", "lines": 1, "work": 0.5, "visual": {"kind": "table", "rows": [["x", "0", "1", "2"], ["y", "10", "7", "4"]], "min_cell": 0.6}},
+          {"type": "problem", "text": "Maya has $50 and saves $8 a week. Jon's savings after x weeks are y = 12x + 10. When do they have the same amount? Who has more after that?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "Gym A: a line through (0, 30) and (5, 80), visits across and dollars up. Gym B: $50 to join and $6 a visit. Which is cheaper for 4 visits? For 10 visits?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "A: the table x 2, 3, 5 and y 4, 9, 25, from y = x². B: y = 4x. Which is greater at x = 2? At x = 3? At x = 5?", "answer": "lines", "lines": 1, "work": 0.5, "visual": {"kind": "table", "rows": [["x", "2", "3", "5"], ["y", "4", "9", "25"]], "min_cell": 0.6}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To compare two functions, find each one's rate of change and initial value, however it is shown.", "show": [{"text": "A: y = 3x + 10"}, {"text": "B: x 0, 1, 2 and y 4, 9, 14"}, {"text": "A: rate 3, starts at 10. B: rate 5, starts at 4."}]},
+      {
+        "type": "equation",
+        "say": "In a linear table, y rises 18 while x rises 3. What is the rate of change, the rise in y per unit of x?",
+        "a": 18,
+        "b": 3,
+        "op": "÷",
+        "options": [6, 15, 54],
+        "answer": 6,
+        "hints": [
+          "The rate of change is the change in y divided by the change in x.",
+          "Share the rise of 18 equally over 3 steps."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Function A is y = 2x + 9. Function B is a line through (0, 1) and (2, 9). Which has the greater rate of change?",
+        "options": [{"text": "Function A"}, {"text": "They have the same rate of change"}, {"text": "Function B"}],
+        "answer": 2,
+        "hints": [
+          "A's rate of change is the number multiplied by x.",
+          "For B, how much does y go up while x goes from 0 to 2? Divide by the change in x."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Plant A is 12 cm tall and grows 2 cm a week. Plant B's height after x weeks is y = 3x + 8. Which plant has the greater initial value?",
+        "options": [{"text": "Plant B, which starts at 8 cm"}, {"text": "Plant A, which starts at 12 cm"}, {"text": "Plant B, because it grows faster"}],
+        "answer": 1,
+        "hints": [
+          "The initial value is the height at week 0.",
+          "Which number in y = 3x + 8 is the height at week 0? Compare it with Plant A's start."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each function by its rate of change.",
+        "bins": [{"text": "Rate of change 3"}, {"text": "Rate of change 5"}],
+        "items": [
+          {"text": "y = 3x − 4", "bin": 0},
+          {"text": "x: 0, 2, 4 and y: 1, 11, 21", "bin": 1},
+          {"text": "A line through (1, 2) and (3, 8)", "bin": 0},
+          {"text": "Starts at $20 and adds $5 a week", "bin": 1},
+          {"text": "y = 5x + 7", "bin": 1},
+          {"text": "x: 1, 2, 3 and y: 10, 13, 16", "bin": 0}
+        ],
+        "hints": [
+          "For a table or two points, divide the change in y by the change in x.",
+          "Watch the tables where x goes up by 2, not by 1."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Plan A costs $25 plus $5 per gigabyte. Plan B costs y = 3x + 40 dollars for x gigabytes. Which plan costs less for 10 gigabytes?",
+        "options": [{"text": "Plan B"}, {"text": "Plan A"}, {"text": "They cost the same"}],
+        "answer": 0,
+        "hints": [
+          "Work out Plan A for 10 gigabytes: the start plus 10 times the rate.",
+          "Now put 10 into Plan B's equation and compare."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tank A starts with 300 liters and loses 12 liters a minute. Tank B's water after x minutes is y = 260 − 8x. Which tank drains faster?",
+        "options": [{"text": "Tank B"}, {"text": "They drain at the same rate"}, {"text": "Tank A"}],
+        "answer": 2,
+        "hints": [
+          "How many liters does each tank lose in one minute?",
+          "The tank that loses more each minute drains faster, whichever starts fuller."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You compared functions shown as equations, tables, graphs and words.",
+        "offscreen": "Find two prices for the same thing at home or online, such as two delivery services or two phone plans. Which one starts cheaper, and which one goes up faster?"
+      }
+    ]
+  }
+}

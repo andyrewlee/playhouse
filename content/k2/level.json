@@ -1,0 +1,372 @@
+{
+  "id": "k2",
+  "name": "K2",
+  "ages": "4 to 5",
+  "summary": "The year before Kindergarten: letters and their sounds, rhymes, counting past 20, shapes, and telling a story back. Short games with things you have at home.",
+  "guide": [
+    "README.md",
+    "scope-and-sequence.md",
+    {"heading": "End-of-year mixed review", "file": "end-of-level-mixed-review.md"}
+  ],
+  "readiness": [
+    {
+      "id": "k2-exit-01",
+      "prompt": "Go fishing! Catch a letter and tell me its name. (26 uppercase cards.)",
+      "lookFor": "Names 18 or more of the 26 uppercase letters.",
+      "ifNotYet": "Repeat each still-growing letter's own lesson as letter of the day, starting with the letters of the child's name (k2-u01-l04); then the Day 2 game of k2-u08-l02.",
+      "standards": ["RF.K.1.d"],
+      "milestone": "names 18 or more uppercase letters in mixed order"
+    },
+    {
+      "id": "k2-exit-02",
+      "prompt": "Here's a new pond. Catch a letter and tell me its name! (26 lowercase cards.)",
+      "lookFor": "Names 15 or more of the 26 lowercase letters.",
+      "ifNotYet": "Repeat each missed letter's own lesson; b d p q mix-ups: k2-u07-l03; big and little matching: k2-u05-l04, then k2-u08-l02.",
+      "standards": ["RF.K.1.d"],
+      "milestone": "names 15 or more lowercase letters in mixed order"
+    },
+    {
+      "id": "k2-exit-03",
+      "prompt": "You caught s! What sound does it make?",
+      "lookFor": "Gives the common sound for 10 or more letters.",
+      "ifNotYet": "Repeat k2-u01-l02, k2-u01-l03, k2-u02-l02 and k2-u02-l03 (m s a t p i n c), then the lessons for other missed letters; say the letter of the day's sound daily.",
+      "standards": ["RF.K.3.a"],
+      "milestone": "gives the sound for 10 to 15 letters"
+    },
+    {
+      "id": "k2-exit-04",
+      "prompt": "Let's count all the way to 20 and then blast off!",
+      "lookFor": "Counts 1 to 20 without help.",
+      "ifNotYet": "Repeat k2-u01-l05 and count to 20 on the number path in the daily calendar routine.",
+      "standards": ["K.CC.A.1"],
+      "milestone": "counts aloud to 20"
+    },
+    {
+      "id": "k2-exit-05",
+      "prompt": "How much treasure is in this line? Count it. So how many? And how many in this pile?",
+      "lookFor": "One number per object and answers how many with the last number, for the line and the scattered pile.",
+      "ifNotYet": "Skips or double-counts: repeat k2-u01-l05 and k2-u04-l05, moving each object as it is counted. Counts again to answer how many: repeat k2-u01-l07.",
+      "standards": ["K.CC.B.4.a", "K.CC.B.4.b", "K.CC.B.5"],
+      "milestone": "counts 10 objects in a line and 10 scattered and says how many"
+    },
+    {
+      "id": "k2-exit-06",
+      "prompt": "I'd like to buy 7 treasures, please. Put them in my hand.",
+      "lookFor": "Counts out exactly 7 and stops.",
+      "ifNotYet": "Repeat k2-u02-l05 (Give Me Some) starting with 3 and 5; five frames from k2-u03-l05 help (5 and 2 more).",
+      "standards": ["K.CC.B.5"],
+      "milestone": "counts out 7 from a pile"
+    },
+    {
+      "id": "k2-exit-07",
+      "prompt": "Cat. Tell me a word that rhymes with cat. Silly words count! (Then log, bee, pan, king.)",
+      "lookFor": "Makes a rhyming word, real or silly, for 4 of 5.",
+      "ifNotYet": "Repeat k2-u02-l01; if the child can't yet judge rhymes, k2-u01-l01 first; daily poems and nursery rhymes (k2-u07-l04).",
+      "standards": ["RF.K.2.a"],
+      "milestone": "makes a rhyme for a word"
+    },
+    {
+      "id": "k2-exit-08",
+      "prompt": "What's the first sound in sun? fish? moon? dog? pig?",
+      "lookFor": "Says the first sound for 4 of 5.",
+      "ifNotYet": "Repeat k2-u03-l01, then its Day 2 game daily for a week.",
+      "standards": ["RF.K.2.d"],
+      "milestone": "says the first sound of a spoken word"
+    },
+    {
+      "id": "k2-exit-09",
+      "prompt": "/k/... at. Slide it together! (Then /s/... un, /m/... op, /p/... ig.)",
+      "lookFor": "Says the word for 3 of 4.",
+      "ifNotYet": "Repeat k2-u05-l01; if hard, syllable blending from k2-u04-l01 for a week first.",
+      "standards": ["RF.K.2.c"],
+      "milestone": "blends onset and rime"
+    },
+    {
+      "id": "k2-exit-10",
+      "prompt": "Robot Bug says: sss... uuu... nnn. Which picture? (Then map, dog, bus, and b... ee.)",
+      "lookFor": "Picks the right picture for 4 of 5.",
+      "ifNotYet": "Repeat k2-u07-l01; if even that is hard, onset-rime blending (k2-u05-l01) for a week first.",
+      "standards": ["RF.K.2.d"],
+      "milestone": "blends 2 or 3 spoken sounds into a word, choosing from pictures"
+    },
+    {
+      "id": "k2-exit-11",
+      "prompt": "How many dots? No counting, just look!",
+      "lookFor": "Says the number without counting one by one for 6 of 7 flashes.",
+      "ifNotYet": "Repeat k2-u01-l06 and k2-u03-l06; add 2 dot-card flashes to the daily routine.",
+      "standards": ["K.CC.B.4.b"],
+      "milestone": "sees 1 to 5 instantly"
+    },
+    {
+      "id": "k2-exit-12",
+      "prompt": "Park in space 7! Now park in space 0...",
+      "lookFor": "Finds and names all of 0 to 10.",
+      "ifNotYet": "0 to 5 missed: k2-u02-l06. 6 to 10 missed: k2-u04-l06. Zero missed: k2-u05-l05.",
+      "standards": ["K.CC.A.3"],
+      "milestone": "reads numerals 0 to 10"
+    },
+    {
+      "id": "k2-exit-13",
+      "prompt": "Welcome! Please sign in with your name.",
+      "lookFor": "Writes all letters of the first name in order, readable.",
+      "ifNotYet": "Repeat k2-u05-l04 with the name card, and k2-u01-l04 if the name's letters are not yet known; write the name freehand often.",
+      "standards": ["L.K.1.a"],
+      "milestone": "writes first name correctly or nearly"
+    },
+    {
+      "id": "k2-exit-14",
+      "prompt": "This is a kite. What sound does kite start with? Write that letter on the label. (Then sun, map.)",
+      "lookFor": "Writes a matching first-sound letter for 2 of 3 (K or C for kite both count).",
+      "ifNotYet": "If the first sound is hard, play k2-u03-l01 for a week first; otherwise repeat k2-u06-l04 with its Day 2 house labels and make a labeled book as in k2-u08-l04.",
+      "standards": ["L.K.2.c"],
+      "milestone": "writes a first-sound letter for a word (K for kite)"
+    },
+    {
+      "id": "k2-exit-15",
+      "prompt": "Watch me draw a plus sign. Can you make one just like it? Now a box with 4 corners.",
+      "lookFor": "A cross with lines crossing near the middle and a square with 4 sides and 4 corners.",
+      "ifNotYet": "No lesson to repeat: draw a cross and a square 5 minutes a day for 2 to 3 weeks in the daily draw-and-write routine, big first; for the square, count corners as in k2-u02-l07.",
+      "standards": ["PK.MOTOR", "K.G.B.5"],
+      "milestone": "copies a cross and a square"
+    },
+    {
+      "id": "k2-exit-16",
+      "prompt": "Tell the story back to me. What happened first? Then what? How did it end?",
+      "lookFor": "Tells 2 or 3 events from the story in the right order.",
+      "ifNotYet": "Repeat k2-u04-l04; if characters and setting are hard too, k2-u03-l04 first; reread the same book 3 times in a week.",
+      "standards": ["RL.K.2"],
+      "milestone": "retells 2 or 3 events of a story in order"
+    },
+    {
+      "id": "k2-exit-17",
+      "prompt": "2 bears are at the picnic. 2 more come. Show me with the bears. How many now?",
+      "lookFor": "4 of 5 mixed stories right by acting them out.",
+      "ifNotYet": "Repeat k2-u06-l06, then k2-u06-l07, one kind at a time, then k2-u08-l06.",
+      "standards": ["K.OA.A.1", "K.OA.A.2"],
+      "milestone": "acts out add-to and take-from stories within 5 with objects"
+    },
+    {
+      "id": "k2-exit-18",
+      "prompt": "Which plate has more? How do you know? (4 cars spread wide vs 6 buttons bunched; 5 vs 5; 3 vs 6.)",
+      "lookFor": "All three right by counting or matching, including 6 small buttons as more and 5 and 5 as the same.",
+      "ifNotYet": "Repeat k2-u03-l07 lining groups up one to one, then k2-u07-l06.",
+      "standards": ["K.CC.C.6"],
+      "milestone": "compares groups to 6 by counting, even when the smaller group has bigger things"
+    },
+    {
+      "id": "k2-exit-19",
+      "prompt": "Find me a triangle. Find another triangle that looks different. Is this one a triangle? Find a circle, a square, a rectangle.",
+      "lookFor": "Finds triangles of any size or turn and names circle, square and rectangle even when turned.",
+      "ifNotYet": "Repeat k2-u02-l07 counting sides and corners, then k2-u05-l07.",
+      "standards": ["K.G.A.2"],
+      "milestone": "names triangles and other flat shapes in any turn"
+    },
+    {
+      "id": "k2-exit-20",
+      "prompt": "What comes next? And next? Keep it going! (red-blue, then star-heart-heart)",
+      "lookFor": "Extends AB and ABB correctly by at least 3 more tiles.",
+      "ifNotYet": "Repeat k2-u02-l08, then k2-u05-l08; clap and say patterns aloud while building.",
+      "standards": ["MP7", "MP8"],
+      "milestone": "extends AB and ABB patterns"
+    },
+    {
+      "id": "k2-exit-21",
+      "prompt": "Which one is longer? Show me how you can check.",
+      "lookFor": "Lines up the ends on one side, then says which is longer and which is shorter.",
+      "ifNotYet": "Repeat k2-u04-l08, always starting both things at the same line.",
+      "standards": ["K.MD.A.2"],
+      "milestone": "compares length by lining up ends"
+    },
+    {
+      "id": "k2-mix-01",
+      "prompt": "Hand your child a picture book they don't know yet, upside down and back to front. Put numeral cards 0 to 10 nearby. Say: Can you get this book ready to read? Where's the title? Who wrote it, and who drew the pictures? Is it a story, a poem book or a fact book? How many animals are on the cover? Find that number.\n\nYou need: a new picture book, numeral cards 0 to 10",
+      "lookFor": "Turns the book the right way and opens at the front, points to the title, says the author writes the words and the illustrator draws the pictures, makes a sensible guess about the kind of book, and counts and finds the right numeral.",
+      "ifNotYet": "Before each bedtime book this week, let your child find the title and tell who drew the pictures. Repeat k2-u06-l04 if the author and illustrator mix-up stays.",
+      "standards": ["RF.K.1.a", "RL.K.5", "RL.K.6", "K.CC.B.5", "K.CC.A.3"],
+      "milestone": "gets a book ready, names its parts and who made it, and counts and finds a numeral on the cover",
+      "skills": [
+        "print-book-handling",
+        "rc-author-illustrator",
+        "rc-text-types",
+        "cc-how-many",
+        "cc-numeral-recognize"
+      ],
+      "lessons": ["k2-u01-l04", "k2-u06-l04", "k2-u07-l04", "k2-u04-l06"]
+    },
+    {
+      "id": "k2-mix-02",
+      "prompt": "Read the book from the Book Walk together, with lots of talk. Pick one new word in it before you start. Say: Who is in the story? What happened first? What happened last? What does this word mean? How do you know? Show me the picture that goes with these words.\n\nYou need: the same book",
+      "lookFor": "Answers who, tells a first and a last event in order, gives a meaning that fits (from the picture or the sentence), and points to the matching picture.",
+      "ifNotYet": "Ask one \"What happened first?\" and one \"What does that word mean?\" at every story this week. Repeat k2-u04-l04 for retelling.",
+      "standards": ["RL.K.1", "RL.K.2", "RL.K.4", "RL.K.7"],
+      "milestone": "answers questions about a story, tells what happened first and last, explains a new word and says how a picture goes with the words",
+      "skills": [
+        "rc-ask-answer-details",
+        "rc-retell",
+        "cc-ordinal",
+        "rc-unknown-words",
+        "rc-illustrations"
+      ],
+      "lessons": ["k2-u04-l04", "k2-u07-l04", "k2-u02-l09", "k2-u03-l09"]
+    },
+    {
+      "id": "k2-mix-03",
+      "prompt": "Put the new book next to a book your child knows well. Say: Does this story remind you of something that happened to you? Is it like our other book? Let's talk: you tell me one thing, then I'll tell you one. Which book is taller? Show me how you can check.\n\nYou need: the new book and a familiar book",
+      "lookFor": "Makes a real connection (\"I have a dog too\"), names one way the books are alike or different, takes 2 or more turns that stay on the topic, and lines up the bottoms to compare heights.",
+      "ifNotYet": "Use the talking stick from k2-u06-l10 at dinner, and ask \"What does this remind you of?\" at stories.",
+      "standards": ["RL.K.9", "SL.K.1.a", "SL.K.1.b", "SL.K.2", "K.MD.A.2"],
+      "milestone": "connects a book to their own life and to another book in a turn-taking talk, then compares two books by height",
+      "skills": [
+        "rc-connections",
+        "rc-compare-stories",
+        "sl-conversation-turns",
+        "md-compare-direct"
+      ],
+      "lessons": ["k2-u01-l09", "k2-u06-l10", "k2-u04-l08"]
+    },
+    {
+      "id": "k2-mix-04",
+      "prompt": "Mix 10 lowercase letter cards on a towel pond: m, s, t, p, n, c, d, g, f, b. Say: Catch a letter. What's its name? What sound does it make? (Letters your child knows go in one pile, the rest in a \"still growing\" pile, without comment.) Which pile has more? How do you know?\n\nYou need: 10 lowercase letter cards, a towel",
+      "lookFor": "Names and sounds 7 or more of the 10, and says which pile has more by counting or matching.",
+      "ifNotYet": "Play Letter Pond with the still-growing letters each day; repeat each letter's own lesson. Repeat k2-u07-l06 if comparing is hard.",
+      "standards": ["RF.K.1.d", "RF.K.3.a", "K.CC.B.4.b", "K.CC.C.6"],
+      "milestone": "names letters and gives their sounds, then compares the two piles",
+      "skills": [
+        "abc-letter-names-lower",
+        "ph-consonant-sounds",
+        "cc-compare-groups",
+        "cc-cardinality"
+      ],
+      "lessons": ["k2-u08-l02", "k2-u07-l06"]
+    },
+    {
+      "id": "k2-mix-05",
+      "prompt": "A pile of about 15 small things (buttons or cereal). Say: Slide it together: /f/... ive. What number is it? Count out that many for me. (Then /s/... ix and /t/... en.)\n\nYou need: about 15 small things",
+      "lookFor": "Blends five, six and ten, and counts out exactly that many each time, touching each once.",
+      "ifNotYet": "Play Sound Slide with number words in the car, and Give Me Some at snack time. Repeat k2-u05-l01 if blending is hard.",
+      "standards": ["RF.K.2.c", "K.CC.B.5", "K.CC.B.4.a"],
+      "milestone": "blends a number word from its parts, then counts out that many",
+      "skills": ["pa-onset-rime", "cc-count-out", "cc-one-to-one"],
+      "lessons": ["k2-u05-l01", "k2-u02-l05"]
+    },
+    {
+      "id": "k2-mix-06",
+      "prompt": "Walk around one room together. Say: Find me something shaped like a rectangle. Where is it? Find something round. Is it flat like a circle or solid like a ball? Tell me all about one thing you found.\n\nYou need: none (a room to walk around)",
+      "lookFor": "Finds and names 2 shapes, tells where they are (\"on the wall, next to the door\"), sorts flat from solid, and describes one thing with 2 or more details.",
+      "ifNotYet": "Go on a shape walk each day this week. Repeat k2-u07-l07 for flat and solid shapes.",
+      "standards": ["K.G.A.1", "K.G.A.2", "K.G.A.3", "L.K.1.e", "SL.K.4"],
+      "milestone": "finds flat and solid shapes in the room, names them, tells where they are and describes one",
+      "skills": [
+        "geo-shapes-in-world",
+        "geo-shapes-2d-name",
+        "geo-flat-solid",
+        "geo-position-words",
+        "lv-prepositions",
+        "sl-describe"
+      ],
+      "lessons": ["k2-u03-l08", "k2-u05-l07", "k2-u07-l07", "k2-u05-l09"]
+    },
+    {
+      "id": "k2-mix-07",
+      "prompt": "Paper shapes (2 triangles, a square, a rectangle), paper and crayons. Say: Make a house with these shapes. Now draw your house and tell me about it. Write the first sound of house on a label. (Then ask one friendly question about the picture.) Can you add that?\n\nYou need: paper shapes (2 triangles, a square, a rectangle), paper and crayons",
+      "lookFor": "Puts shapes together to make a house, draws it, tells one fact, writes h (or a letter for the first sound), and adds a detail after your question.",
+      "ifNotYet": "Make shape pictures with snacks, and label drawings with first-sound letters this week. Repeat k2-u08-l09 for adding details.",
+      "standards": ["K.G.B.6", "W.K.2", "L.K.2.c", "W.K.5", "SL.K.5"],
+      "milestone": "builds a picture from shapes, draws it, labels it with first-sound letters and adds a detail after a question",
+      "skills": [
+        "geo-compose-shapes",
+        "wr-informative",
+        "wr-invented-spelling",
+        "wr-add-details",
+        "sl-add-visuals"
+      ],
+      "lessons": ["k2-u07-l08", "k2-u06-l04", "k2-u08-l09"]
+    },
+    {
+      "id": "k2-mix-08",
+      "prompt": "Toy animals or two kinds of blocks. Say: The parade goes bear, duck, duck, bear, duck, duck. What comes next? Keep it going. Now 3 ducks are walking and 2 go home for a nap. How many ducks are still walking? Show me.\n\nYou need: toy animals or two kinds of blocks",
+      "lookFor": "Keeps the ABB pattern going for 3 more and acts out the story to say 1.",
+      "ifNotYet": "Clap and stomp ABB patterns, and act out a story problem with toys each day. Repeat k2-u08-l06 for stories.",
+      "standards": ["MP7", "K.OA.A.1", "K.OA.A.2"],
+      "milestone": "extends a pattern, then solves a story problem about the parade",
+      "skills": ["pat-extend", "oa-word-problems"],
+      "lessons": ["k2-u05-l08", "k2-u08-l06"]
+    },
+    {
+      "id": "k2-mix-09",
+      "prompt": "A graph mat (or paper with 3 columns), and up to 6 each of 3 snacks. Say: Sort the snacks and put them on the graph, one in each box, starting at the bottom. Which has the most? Which is your favorite, and why?\n\nYou need: a graph mat or paper with 3 columns, up to 6 each of 3 snacks",
+      "lookFor": "Sorts into 3 groups, one per box from the bottom, names the most and gives a favorite with a reason (\"because it's crunchy\").",
+      "ifNotYet": "Graph the laundry or toys once this week, and ask \"Why?\" about favorites at meals.",
+      "standards": ["K.MD.B.3", "K.CC.C.6", "W.K.1"],
+      "milestone": "sorts snacks, makes a picture graph, tells which has more and gives an opinion with a reason",
+      "skills": ["md-sort-classify", "md-data-represent", "wr-opinion"],
+      "lessons": ["k2-u08-l07", "k2-u04-l09"]
+    },
+    {
+      "id": "k2-mix-10",
+      "prompt": "Nothing to gather. Say: Count to 20 and blast off! Now start at 6 and count on to 12. What rhymes with two? With four? With ten?\n\nYou need: none",
+      "lookFor": "Counts to 20, counts on from 6 without going back to 1, and makes a rhyme (real or silly) for 2 of 3 number words.",
+      "ifNotYet": "Count on from a number on the stairs each day, and play Silly Rhyme Names with number words.",
+      "standards": ["K.CC.A.1", "K.CC.A.2", "RF.K.2.a"],
+      "milestone": "counts to 20, counts on from a number and makes rhymes for number words",
+      "skills": ["cc-rote-count", "cc-count-on", "pa-rhyme-produce"],
+      "lessons": ["k2-u06-l05", "k2-u08-l05", "k2-u02-l01"]
+    },
+    {
+      "id": "k2-mix-11",
+      "prompt": "A library fact book about bugs or animals with photos. Say: Our question: how many legs does a spider have? Let's find out in the book. What is this book all about? Count the legs in the photo. Is a spider like an ant? How is it different?\n\nYou need: a fact book about bugs or animals with photos",
+      "lookFor": "Helps look for the answer, says the topic, counts 8 legs touching each once, and tells one way the spider and ant are different (\"more legs\").",
+      "ifNotYet": "Ask a \"Let's find out\" question each week and look it up together. Repeat k2-u07-l09.",
+      "standards": ["RI.K.1", "RI.K.2", "RI.K.3", "W.K.7", "W.K.8", "K.CC.B.5"],
+      "milestone": "finds out the answer to a question with a fact book, tells the main topic and a detail, and counts to check",
+      "skills": [
+        "rc-ask-answer-details",
+        "rc-compare-info-texts",
+        "wr-shared-research",
+        "wr-recall-gather",
+        "cc-how-many"
+      ],
+      "lessons": ["k2-u07-l09", "k2-u06-l05"]
+    },
+    {
+      "id": "k2-mix-12",
+      "prompt": "A bag with one hidden thing (a spoon), and a heavier thing (a can). Say: Something is hiding in my bag. Ask me questions to find out what it is. (Answer only yes or no, or one word.) Now hold the bag and the can. Which is heavier?\n\nYou need: a bag, a spoon, a can",
+      "lookFor": "Asks 2 or more real questions with question words (\"What color?\", \"Is it for eating?\"), uses the answers to guess, and says the can is heavier after holding both.",
+      "ifNotYet": "Play Mystery Bag at home and in the car with \"I'm thinking of...\". Repeat k2-u06-l09.",
+      "standards": ["SL.K.3", "L.K.1.d", "K.MD.A.1", "K.MD.A.2"],
+      "milestone": "asks questions to find out what is hidden and compares weights",
+      "skills": ["sl-ask-questions", "lv-question-words", "md-compare-direct"],
+      "lessons": ["k2-u06-l09", "k2-u06-l08"]
+    },
+    {
+      "id": "k2-mix-13",
+      "prompt": "3 small pages stapled together, crayons and a pencil. Say: Make a little book about something you did: first, next, last. Write your name on the cover and the numbers 1, 2, 3 on the pages. Now read it to me.\n\nYou need: 3 stapled pages, crayons, a pencil",
+      "lookFor": "Draws 3 pages that go in order, writes their name (nearly right counts), writes 1, 2, 3 (reversed is fine), and \"reads\" the pages in order from the pictures.",
+      "ifNotYet": "Make a 3-page book each week and let your child read it to family. Repeat k2-u08-l04.",
+      "standards": ["W.K.3", "L.K.1.a", "K.CC.A.3", "RF.K.4"],
+      "milestone": "draws and tells a story in order, writes their name and numbers the pages, then reads it back",
+      "skills": ["wr-narrative", "wr-own-name", "ph-emergent-reading", "cc-numeral-write"],
+      "lessons": ["k2-u08-l04", "k2-u05-l04", "k2-u07-l05"]
+    },
+    {
+      "id": "k2-mix-14",
+      "prompt": "6 picture cards from this year's books: 3 animals (whale, crab, ant) and 3 foods (carrot, apple, bread). Say: Tell me what this one is and something about it. Now sort them: animals here, food there. How many in each group?\n\nYou need: 6 picture cards: whale, crab, ant, carrot, apple, bread",
+      "lookFor": "Uses a book word for each (\"a crab has claws\"), sorts into animals and food, and counts 3 and 3, saying they are the same.",
+      "ifNotYet": "Use one new book word each day in talk, and sort picture cards into groups.",
+      "standards": ["L.K.6", "L.K.5.a", "K.MD.B.3"],
+      "milestone": "explains words from books, sorts word pictures into groups and counts each group",
+      "skills": ["lv-vocabulary-growth", "md-sort-classify", "cc-how-many"],
+      "lessons": ["k2-u07-l04", "k2-u07-l09", "k2-u08-l07"]
+    },
+    {
+      "id": "k2-mix-15",
+      "prompt": "A teddy across the room. You are the robot, and you do exactly what you are told. Say: Tell the robot how to get to the teddy, one step at a time. How many steps did the robot take? Tell the robot what you think of its walk in a whole sentence.\n\nYou need: a teddy",
+      "lookFor": "Gives steps with words like forward, next to and behind that reach the teddy, counts the steps, and says a clear sentence (\"You walked to the teddy and stopped next to it\").",
+      "ifNotYet": "Play Robot Walk once a day this week. Repeat k2-u09-l01.",
+      "standards": ["PK.CS", "K.G.A.1", "K.CC.B.4.a", "SL.K.6"],
+      "milestone": "gives a pretend robot step-by-step directions with position words, counts the steps and says what they think in a whole sentence",
+      "skills": ["cs-steps-in-order", "geo-position-words", "cc-one-to-one"],
+      "lessons": ["k2-u09-l01", "k2-u03-l08"]
+    }
+  ]
+}

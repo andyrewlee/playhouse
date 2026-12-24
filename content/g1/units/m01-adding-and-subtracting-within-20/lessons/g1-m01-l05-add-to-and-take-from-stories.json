@@ -1,0 +1,197 @@
+{
+  "id": "g1-m01-l05",
+  "order": 5,
+  "title": "Add to and take from stories",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["1.OA.A.1", "MP4"],
+  "objective": "Your child solves story problems within 20 where something is added to a group or taken from it, with the unknown in any place: the end (7 birds, 5 more come, how many now?), the change (9 ducks, some come, now 13, how many came?) or the start (some cookies, 5 more added, now 11, how many at first?). They act out, draw and write an equation with a symbol for the unknown.",
+  "objectiveChild": "I can solve add-to and take-from story problems, even when the start or the change is missing.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A shoebox",
+    "20 small toys to be bus riders",
+    "A stuffed animal",
+    "A dish towel",
+    "Paper",
+    "A pencil",
+    "Crayons",
+    "A sock",
+    "20 dried beans"
+  ],
+  "vocabulary": [
+    {"word": "story problem", "meaning": "A short story with a math question at the end."},
+    {"word": "unknown", "meaning": "The number the story doesn't tell you, the one you need to find."},
+    {"word": "equation", "meaning": "A number sentence with an equal sign, like 9 + ? = 13."}
+  ],
+  "prerequisites": ["g1-m01-l04", "k3-m07-l07"],
+  "checks": [
+    {
+      "id": "g1-m01-l05-c1",
+      "prompt": "Say: '7 birds sit on a fence. 5 more birds come. How many birds now? Write an equation.'",
+      "lookFor": "12, with an equation such as 7 + 5 = 12.",
+      "ifNotYet": "Act out three add-to stories a day with toys for a week, then draw them.",
+      "standards": ["1.OA.A.1"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g1-m01-l05-c2",
+      "prompt": "Say: '9 ducks are in a pond. Some more ducks swim over. Now there are 13. How many swam over?'",
+      "lookFor": "4, with a reason such as '9 + 4 = 13' or counting up from 9 to 13.",
+      "ifNotYet": "Act it out with the cup: 9 toys showing, add toys one at a time until there are 13, and count only the added ones.",
+      "standards": ["1.OA.A.1"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g1-m01-l05-c3",
+      "prompt": "Say: 'Some kids are at the park. 3 go home. Now 9 are left. How many kids were there at first?'",
+      "lookFor": "12, with a reason such as 'put the 3 back: 9 + 3 = 12'.",
+      "ifNotYet": "Act out start-unknown stories with the start group hidden under the cup, then lift the cup to check.",
+      "standards": ["1.OA.A.1"],
+      "milestone": "3 of 3 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-m01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Add to and take from stories",
+        "instructions_parent": "Read each story aloud. Your child writes an equation with a ? for the unknown on the line, then solves it and writes the answer in the box. Have the toy riders on hand; they can also draw in the work space.",
+        "items": [
+          {"type": "problem", "text": "Leilani has 8 shells in her bucket. She finds 4 more. How many shells now?\nEquation: ______________", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "15 kids are at the pool. 6 go home for lunch. How many are still at the pool?\nEquation: ______________", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "10 bees are on a flower. Some fly away. Now 7 are left. How many flew away?\nEquation: ______________", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "6 boats are at the dock. Some more come in. Now there are 14. How many came in?\nEquation: ______________", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Chidi's apple tree has 17 apples. The wind blows 9 off. How many are left on the tree?\nEquation: ______________", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Some fish are in a tank. 4 more are put in. Now there are 12. How many were there at first?\nEquation: ______________", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Some books are on a shelf. Yusuf takes 5 to read. Now 8 are left. How many were there at first?\nEquation: ______________", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "9 cars are parked at the store. Some drive away. Now 2 are left. How many drove away?\nEquation: ______________", "answer": "box", "work": 0.6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "In these stories, something gets added or taken away. Listen for what is missing.", "show": {"text": "? + 5 = 11"}},
+      {
+        "type": "equation",
+        "say": "7 birds sit on a fence. 5 more birds come. How many birds now?",
+        "a": 7,
+        "b": 5,
+        "op": "+",
+        "options": [11, 12, 13],
+        "answer": 12,
+        "picture": "bird",
+        "hints": [
+          "Does the group get bigger or smaller?",
+          "7 needs 3 to make 10. Break the 5 into 3 and 2. What is 10 and 2?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "14 apples are in a bowl. The family eats 6. How many apples are left?",
+        "a": 14,
+        "b": 6,
+        "op": "-",
+        "options": [7, 8, 9],
+        "answer": 8,
+        "picture": "apple",
+        "hints": [
+          "Does the group get bigger or smaller?",
+          "Think addition: 6 plus what makes 14?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "9 ducks are in a pond. Some more ducks swim over. Now there are 13 ducks. How many swam over?",
+        "a": 9,
+        "b": 4,
+        "op": "+",
+        "unknown": "b",
+        "options": [3, 4, 5],
+        "answer": 4,
+        "picture": "duck",
+        "hints": [
+          "Which number is at the start of the story? Which is at the end?",
+          "Say 9, then put up a finger for each number up to 13. How many fingers?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "12 balloons float at a party. Some pop. Now 8 are left. How many popped?",
+        "a": 12,
+        "b": 4,
+        "op": "-",
+        "unknown": "b",
+        "options": [3, 4, 5],
+        "answer": 4,
+        "picture": "balloon",
+        "hints": [
+          "Did the group get bigger or smaller? So the popped ones are the part that went away.",
+          "Say 8, then count up to 12. How many numbers did you say after 8?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Some cookies are on a plate. Dad adds 5 more. Now there are 11. How many cookies were there at the start?",
+        "a": 6,
+        "b": 5,
+        "op": "+",
+        "unknown": "a",
+        "options": [5, 6, 7],
+        "answer": 6,
+        "picture": "cookie",
+        "hints": [
+          "What do you know: how many were added, and how many at the end?",
+          "Think: 5 plus what makes 11? Count up from 5."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Some kids are at the park. 3 kids go home. Now 9 kids are left. How many kids were there at first?",
+        "a": 12,
+        "b": 3,
+        "op": "-",
+        "unknown": "a",
+        "options": [11, 12, 13],
+        "answer": 12,
+        "picture": "kid",
+        "hints": [
+          "If the 3 kids came back, would there be more kids or fewer?",
+          "Put 9 in your head and count on 3."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "16 shells are on the sand. A wave takes 7 away. How many shells are left?",
+        "a": 16,
+        "b": 7,
+        "op": "-",
+        "options": [8, 9, 10],
+        "answer": 9,
+        "picture": "shell",
+        "hints": [
+          "Does the group get bigger or smaller?",
+          "Think addition: 7 plus what makes 16?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tess had 8 stickers and got some more. Now Tess has 15. Which equation fits the story?",
+        "options": [{"text": "8 + ? = 15"}, {"text": "15 + 8 = ?"}, {"text": "8 - ? = 15"}],
+        "answer": 0,
+        "hints": [
+          "Did Tess start with 8 or end with 8?",
+          "Tess got more. Is that plus or take away? What is missing, the start, the change or the end?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You solved story problems with the missing number in any place.",
+        "offscreen": "Tell a story problem to your grown-up with toys, and hide the start under a cup. Can they solve it?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,299 @@
+# End-of-Grade 7 readiness check
+
+## What this is for
+
+At the end of Grade 7, this check answers one question: is your child ready for 8th grade, and if a few things are still wobbly, what should you go back to? It looks at all 113 Common Core Grade 7 standards (37 math, 66 English language arts and 10 for reading in science and technical subjects) in 148 short items, done one-on-one over 7 days. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
+
+**When:** after the last units, or whenever your child has finished Grade 7. Spread the 7 days over two weeks or so, one day of the check at a time. If you need another day or two, take it.
+
+## How to split it
+
+Today gives this check 7 days: 3 for the math, after the last math unit, and 4 for the English, after the last English unit. Most items at this grade take 2 to 4 minutes, because your child shows how they know, so plan on about an hour a day. If that is too long, stop after 40 minutes and finish that day's items the next day.
+
+- **Math day 1:** items 1 to 20 (unit rates, percents, and positive and negative numbers).
+- **Math day 2:** items 21 to 37 (expressions, equations, inequalities and geometry).
+- **Math day 3:** items 38 to 58 (samples, probability and mixed items).
+- **English day 1:** items 59 to 68 and 114 to 121 (a story, a sonnet, a film plan, a history, and language).
+- **English day 2:** items 69 to 86, 122 to 127, 134 and 135 (articles, opinion pieces, mixed items and word meanings).
+- **English day 3:** items 87 to 105 (writing and research).
+- **English day 4:** items 106 to 113, 128 to 133 and 136 to 148 (speaking, listening, polishing the writing, and science reading).
+
+Do the English days in order, because later days use texts and writing from earlier ones. Item 106 asks your child to reread the day before, so tell them at the end of English day 3.
+
+The longer writing for English day 3 (items 87, 90, 94, 101, 103 and 104: an argument, a piece explaining how the telegraph worked and what it changed, a story, a short research project and two written analyses) can be done ahead of time, during your usual writing time, and looked at afterward. The telegraph piece is meant to take two days, and your child types it in item 100.
+
+Some items are mixed (49 to 58, 79 to 86, 128 to 137 and 148). They put skills from different lessons together, such as finding the scale of a plan and then the area of a circle on it, or reading a table and working out a percent change from it, the way 8th grade will ask your child to.
+
+## What you need
+
+- **Math days:** paper and a pencil, grid paper, a ruler, a protractor, strips of paper or straws cut to 3, 4, 5, 6, 8 and 9 cm, modeling clay with dental floss or a plastic knife, a number line drawn from −10 to 10, and 7 slips of paper in a bag.
+- **English, reading:** the texts at the end of this page, copied out or printed (with the diagram drawn as described and the lines of the sonnet numbered); paper and a pencil; a pencil to tap for the radio program.
+- **English, any day (writing, speaking and language):** paper and a pencil; a computer or tablet with a keyboard and a writing program; a dictionary and a thesaurus, in print or online; a library book or two about the Pony Express or the telegraph, if you can get them; a voice recorder on a phone or tablet that works without the internet; note cards; the texts from English days 1 and 2.
+- **English day 4:** Tap It Out (with its code chart) and Morse Code Today, copied out or printed; How the Wire Talked and its diagram from English day 2; a stopwatch or a phone timer; two slips of paper; paper and a pencil.
+
+## How to run it
+
+- Call each day a review day, never a test. Sit side by side, with a snack and water nearby.
+- Read each prompt in your own warm voice. You can repeat it once. Wait about 10 seconds before helping.
+- Give at most one small hint, then mark the item and move on. Never say "wrong"; say "Thanks. Let's try another."
+- Praise what your child did ("You checked that answer by putting it back into the equation"), not "smart".
+- Mark each item **Got it** (right with no help), **Getting there** (right after one hint, or partly right) or **Not yet**. The level page of the lessons app has a Readiness check button that keeps your marks on this device, and the teacher's guide PDF for Grade 7 prints a record sheet with every item.
+- Item 107 (rules and roles in a discussion) is partly something you watch for during the whole check, and item 105 (writing over short and long stretches) looks at all the writing. Mark both at the end.
+- If your child searches online in items 101 and 102, sit beside them and choose the sites together. If you use a shared online document in item 100, set it up yourself through your own account and share it only with family you choose.
+- **Stop rule:** stop the moment your child is tired, frustrated or upset, even in the middle. A tired child shows you less than they know.
+
+## What the results mean
+
+- **Ready on a standard:** Got it on its items here, and you have seen your child do it on another day too (in a unit check, a lesson or everyday life).
+- **Getting there:** some items marked Got it or Getting there, or Got it only today. Keep it in the summer plan and look again in 2 to 3 weeks.
+- **Not yet:** most of its items marked Not yet. This is information, not a verdict. Each item's "If not yet" names the Grade 7 unit and lesson to go back to and a short activity to try. Use it for 15 to 20 minutes, 3 or 4 days a week, for 2 or 3 weeks, then try just those items again on a new day.
+
+Your child is ready for 8th grade when most standards are ready and the rest are getting there. A few Not yet marks don't mean waiting: start 8th grade and keep a short daily practice for those skills beside it. Proportional relationships and percents (items 1 to 9), positive and negative numbers (items 10 to 20) and solving equations (items 21 to 28) are worth a few minutes every day until they are smooth, because 8th grade's slope, linear equations and functions are built on them.
+
+## The texts
+
+These are written for this check, so you don't need any other books. Cutter's Wash, Willow Bend, Nell, Wes, Pa, Mr. Abernathy, the radio program and the two opinion writers are made up. The Pony Express, the telegraph and the people named in the history and the article are real, and the facts about them, and about Morse code today, are true. Copy or print the texts in large type.
+
+### The Last Mochila
+
+*Your child reads this story (items 59 to 63, 66 to 68, 79 to 83 and 86, and it comes up again in items 103, 113, 114, 116, 117, 119, 120, 122, 126 and 137). Part 1 is 533 words long and part 2 is 548. It is historical fiction, set in the fall of 1861 at a made-up Pony Express station in Nevada Territory.*
+
+#### Part 1: Nell
+
+The telegraph poles came across the flats in the first week of October, one every few hundred feet, marching toward our station like a line of thin gray soldiers. Every morning I climbed the corral fence to count the new ones. By Friday I could count thirty-one without turning my head.
+
+"Every pole they plant is a nail in our coffin," Pa said, and spat into the dust.
+
+Pa keeps Cutter's Wash Station for the Pony Express: one stone hut, one corral, six horses, and more alkali dust than a person could sweep out in a lifetime. When the wire reaches California, Pa says, news will cross the country in minutes, and nobody will pay good money to send a letter on a horse. Then the company won't need the station, or the horses, or us.
+
+I didn't feel like a nail in a coffin. I felt like something enormous was coming toward us, and I wanted to see it. The line men let me hold a glass insulator, cool and green as creek water. One of them, a tall man named Mr. Abernathy, tapped out my name on a little brass key so I could hear it, a rattle of clicks as quick as rain on a tin roof. Lightning that could talk.
+
+Wes Haddon didn't care about any of it. Wes is our rider from the east, seventeen years old and thin as a fence rail. Twice a week he gallops in, swings the mochila off his tired horse and onto a fresh one, and is gone again in two minutes, while I am still saying hello. Last week, when Mr. Abernathy waved to him from the top of a pole, Wes didn't even turn his head. He kicked his horse and rode straight past the poles as if they were gravestones. Proud, I thought. Too proud to look at the thing that's beating him.
+
+On Thursday afternoon the sky in the west turned the color of a bruise. By four o'clock the wind was screaming across the flats, and the dust came with it, so thick I could not see the corral from the door of the hut. Wes was due at half past four.
+
+Smoke was the fresh horse that day. She is a gray mare, the fastest we have and the most nervous, and when the storm hit she reared and kicked at the rails until I thought she would splinter them. Pa couldn't get near her. I could. I pulled an empty feed sack over her eyes, leaned my whole weight against her neck and hummed the song Ma used to sing, low and steady, until her trembling slowed.
+
+That is how I was standing when Wes came out of the brown air like a ghost. His face was caked with dust, and his horse was blowing hard. He didn't say a word. He threw the mochila over Smoke's saddle, swung up and took the reins out of my hands.
+
+"You can't go out in this!" I shouted. "You'll lose the trail!"
+
+He looked down at me for one second. Then he pulled the sack off Smoke's eyes, turned her west, and the storm swallowed them both.
+
+#### Part 2: Wes
+
+Nell Tolliver thinks I hate the wire. I could see it in her face every time I rode past those poles. She thinks I'm too proud to look at them.
+
+The truth is, I couldn't stand to look at them. Every new pole was one less day I'd be a rider.
+
+I answered the advertisement in a Missouri newspaper the spring I turned sixteen. Wanted: young, skinny, wiry fellows, not over eighteen. Must be expert riders. Orphans preferred. I was every one of those things. Riding was the first work anybody ever paid me for, and the only thing I have ever been good at. So what does a rider do when the mail goes by lightning?
+
+Ten minutes west of Cutter's Wash, I found out what it means to be lost. The dust took the whole world: the sky, the ground, the ears of my own horse. Smoke stopped dead and shook under me. My heart was pounding so hard I could feel it in my teeth. I have ridden through snow up to a horse's chest and through nights so black I steered by the sound of a creek, but I had never been blind before.
+
+Then the wind dropped for half a breath, and I saw it. A pole. Gray and straight, ten feet off to my right. And past it, faint as a pencil line, another. The line men had set their poles beside the trail, because the trail was the easiest way to haul them.
+
+So I rode from pole to pole, twelve miles to Willow Bend Station, counting them out loud the way Nell counts them from her fence. Two hundred and one. Two hundred and two. My voice was hoarse by the end. The thing that was taking my work away was the thing that brought me in alive.
+
+I didn't tell anybody that. Not then.
+
+Two weeks later the news came the way all news would come from now on: down the wire. Mr. Abernathy read it off the clicks at the line camp and walked over to the station with his hat in his hand. The two ends of the line had met in Salt Lake City. The Pony Express was finished.
+
+Pa Tolliver shook my hand without a word. Nell stood by the corral gate, and for once she didn't say anything either. So I told her the truth. I told her I'd been scared of those poles for a month. I told her about the storm, and the counting, and how I'd said "two hundred and two" to a pole like it was an old friend. She laughed so hard she had to sit down in the dust, and then I was laughing too.
+
+Mr. Abernathy says the company needs men who know this country to ride the line and mend the wire when storms knock it down. I start on Monday. I'll still be riding. I'll just be riding beside the poles instead of past them.
+
+Pa let Nell keep the last mochila. She hung it on a nail by the door, all four pockets empty. I used to think that wire meant the end of everything I knew. Maybe it did. But a thing can be an ending and a road at the same time.
+
+### The Singing Wire
+
+*A sonnet in Wes's voice, as if Wes wrote it many years later. Your child reads it (items 64, 65, 83 and 84). Number the lines 1 to 14 in the margin.*
+
+When I was young, the riders burned like flame  
+across the salt, the sage, the sun-cracked stone,  
+and every hoofbeat drummed a rider's name  
+into the dark, where each one rode alone.  
+Then came the poles, all gray and grim and tall,  
+and strung between them, thinner than a hair,  
+a wire that hummed and sang and carried all  
+our words like lightning through the empty air.  
+But on the day the dust put out the sun  
+and every road I knew was swept away,  
+the poles I cursed stood steady, every one,  
+and led me, gray on gray, the whole long way.  
+So let the wire sing on. I understand:  
+an ending, too, can take you by the hand.
+
+### The Storm Scene on Film
+
+*A filmmaker's plan for the storm scene in a short film of The Last Mochila, shot by shot. Your child reads it (item 67).*
+
+1. **Wide shot.** The stone hut looks tiny under a huge, churning brown sky. The only sound is the wind, a roar that keeps getting louder. No music.
+2. **Close-up.** Smoke's eye, ringed with white, rolling in fear. Hooves crack against wooden rails.
+3. **Medium shot.** Nell, lit only by a lantern swinging on the corral post, pulls a feed sack over Smoke's eyes. Under the wind we can just hear her humming.
+4. **Slow motion.** A dark shape grows out of the dust: Wes and his horse. A single low fiddle note begins and holds.
+5. **Low angle, from Nell's height.** Wes on Smoke, his face in shadow, staring down. He says nothing.
+6. **Cut away from the station.** The screen is almost all brown. We hear Wes's fast breathing, close, as if we are inside his head. A gray pole slides out of the dust, then another. Wes whispers, "One. Two."
+7. **Back at the station.** Nell stands alone at the gate, the empty sack whipping in her hand. The camera pulls slowly back and up until she disappears into the storm.
+
+### The Pony Express: Eighteen Months on the Trail
+
+*A historical account of the time the story is set in. Your child reads it (items 68, 79, 85 and 86, and it comes up again in items 87, 88, 103, 106, 108 and 123).*
+
+In 1860, the United States stretched from the Atlantic Ocean to the Pacific, but the telegraph and the railroad stopped far short of California. A letter from the East to California usually took weeks, by stagecoach over land or by ship. Business owners and newspapers wanted news faster.
+
+On April 3, 1860, the Pony Express began. That day, a rider galloped west out of St. Joseph, Missouri, and mail started east from California. The idea was a relay. Stations stood along the route, often 10 to 15 miles apart, across nearly 2,000 miles of prairie, mountains and desert in what are now eight states. At each station, a rider jumped onto a fresh horse, often in about two minutes, and raced on. After about 75 to 100 miles, he passed the mail to the next rider. Riding day and night, the relay could carry a letter from Missouri to California in about 10 days.
+
+The mail rode in a mochila, a leather cover that fit over the saddle, with four pockets called cantinas. Every ounce mattered, so letters were written on thin paper. At first, sending a letter cost $5 for each half ounce; later the price dropped to $1.
+
+Riders were chosen for being small and light, and many were teenagers. Books about the Pony Express often print a newspaper advertisement that asked for "young, skinny, wiry fellows" and said "orphans preferred." No one has found that advertisement in a newspaper from 1860, though, and many historians believe it was written years later.
+
+The Pony Express carried important news, including word of Abraham Lincoln's election in November 1860, and it kept California in touch with the rest of the country when the Civil War began in April 1861. But it lost money from the start. And it was racing a wire. In the summer of 1861, crews began building a telegraph line across the West from both directions, following much of the Pony Express route across the desert. On October 24, 1861, the two lines met in Salt Lake City. Messages could now cross the continent in minutes. Within days, the Pony Express announced that it would close.
+
+It had lasted about eighteen months. Its owners lost a fortune. But the riders and their fast horses became one of the best-known stories of the American West, told and retold, and sometimes made bigger, ever since.
+
+### How the Wire Talked
+
+*Your child reads this science and history article (items 69 to 75, 81, 82 and 84, and it comes up again in items 90, 91, 100, 109 and 132). Write the headings and the bold words darker, and draw the diagram where it says Diagram.*
+
+In 1860, the fastest way to send a letter across the United States was a relay of horses. Less than two years later, a message could make the same trip in minutes. The machine that made the difference was the electric telegraph, and the idea behind it was surprisingly simple: turn words into a code, and send the code as pulses of electricity along a wire.
+
+#### Lightning in a Wire
+
+A telegraph needs three main parts: a battery, a key and a sounder, joined by wire into a loop called a **circuit**. Electric current can flow only when the circuit is closed, with no gaps. The **key** is a switch. When the operator presses it, the circuit closes and current flows; when the operator lets go, the current stops. At the far end of the wire, the current runs through an **electromagnet**, a coil of wire that becomes a magnet only while current flows through it. Each time the current starts, the magnet pulls down a small metal bar with a sharp click. When the current stops, a spring snaps the bar back up. That clicking machine is the **sounder**.
+
+#### A Code of Clicks
+
+A click by itself means nothing. The meaning comes from timing. In the code that Samuel Morse and his partner Alfred Vail worked out in the late 1830s and early 1840s, each letter is a pattern of short and long signals, called dots and dashes. The patterns were not chosen at random. E, the most common letter in English, got the shortest code of all, a single dot, so that everyday messages could be sent as quickly as possible. In 1844, Morse sent one of the first long-distance messages, from Washington, D.C., to Baltimore, about 40 miles away. Skilled operators soon stopped counting dots altogether. They heard whole words in the rhythm of the clicks, the way you hear words in speech.
+
+#### Relays: Passing the Message Along
+
+Electric current grows weaker as it travels through a long wire, the way a shout fades across a field. Over hundreds of miles, the signal became too weak to move a sounder. The answer was the **relay**. A relay is an electromagnet that works as a switch: even a weak current can pull its small bar closed, and that closes a second circuit with its own fresh battery, which sends a strong copy of the signal down the next stretch of wire. Placed along the line, relays passed each message forward, station to station, much as Pony Express riders passed the mochila.
+
+#### Coast to Coast
+
+In 1861, crews raced to build a telegraph line across the West, working from both directions and following much of the Pony Express route across the desert. On October 24, 1861, the two lines met in Salt Lake City. One of the first messages to cross the whole country went from Stephen J. Field, the chief justice of California, to President Abraham Lincoln. It promised that California would stay loyal to the Union in the Civil War. Within days, the Pony Express announced that it would close.
+
+#### A Smaller Country
+
+The telegraph changed how people lived with distance. Newspapers could print yesterday's events from a thousand miles away. Businesses could check prices in other cities the same day. Families could send urgent news in a telegram, though they kept it short, because every word cost money. A country that took weeks to cross by mail now seemed, for news at least, almost as small as a town. Today's computers still send messages as patterns of on and off signals, the 1s and 0s of binary code, and long cables still use repeaters to boost the signal along the way. The telegraph's simple idea is still at work.
+
+**Diagram: A Telegraph Line.** *Draw a key on the left, joined by wire to a battery. Draw the wire running a long way to a relay in the middle, which has its own battery. From the relay, draw a second wire running on to a sounder on the right. Add arrows along the wire to show the current, and label the key, the batteries, the relay, the sounder and the circuit.*
+
+### Wires and Wonders: The Wire That Beat the Horses
+
+*A made-up radio program about the same subject. You perform it for your child (item 75, and again in item 109). Tap a pencil quickly on the table for the clicks and drum your fingers for the hoofbeats. Use a different voice for the guest, and pause where it says pause.*
+
+*(Clicks, fast, then silence.)*
+
+HOST: Hear that? In the fall of 1861, that clicking was the fastest sound in America. Welcome to Wires and Wonders.
+
+*(Hoofbeats.)*
+
+HOST: For eighteen months, the fastest way to get a letter to California was this: a relay of riders, galloping day and night. About ten days, Missouri to California. People called it a miracle. Then, in October 1861, a wire made the same trip in minutes. *(Pause.)* Minutes.
+
+GUEST, A MUSEUM GUIDE: People think the telegraph is complicated. It isn't. Press the key: the circuit closes, and current flows. Let go: it stops. On, off. On, off. That's all it is. Everything else is the code.
+
+HOST: On, off. The same idea that's inside the phone in your pocket.
+
+GUEST: Exactly. And here's my favorite part. To send a signal hundreds of miles, the line used relays: little switches that passed the message along, fresh and strong, station after station. A relay of riders, beaten by a relay of magnets.
+
+HOST: A relay beaten by a relay. *(Pause.)* That's history for you.
+
+*(One last click.)*
+
+### Two Views of the Pony Express
+
+*Two opinion pieces by made-up writers. Your child reads both (items 76 to 78, 80 and 85, and they come up again in items 87, 88, 104, 106, 108, 130 and 136).*
+
+#### A Costly Failure
+
+*by Ruth Calloway*
+
+People love the Pony Express. They picture brave boys galloping through the night, and they call it one of the great successes of the Old West. I disagree. Judged by what it set out to do, the Pony Express was a failure.
+
+First, it never paid for itself. Its owners hoped the Pony Express would prove that their route was the best one and win them a valuable government contract to carry the mail. Instead, it lost money from beginning to end, and within months of its closing, their company was sold off to pay its debts.
+
+Second, it served only a few. At $5 for every half ounce, a single letter cost more than many workers earned in several days. Ordinary families could not afford it. It mostly carried messages for banks, businesses, newspapers and the government.
+
+Third, it was over almost before it began. It lasted only eighteen months, and the telegraph put it out of business within days of the wire's completion.
+
+Some people argue that the Pony Express carried important news, such as Lincoln's election. That is true, but the telegraph would soon have carried the same news faster and for less money.
+
+Anyone who still calls it a success is simply in love with cowboy movies. A business that loses money, serves the few and disappears in a year and a half is not a success, however good the story.
+
+#### A Bridge Across a Continent
+
+*by Jonah Pruett*
+
+Was the Pony Express a failure? Only if you judge it like a store. Judge it by what it did, and it was a remarkable success.
+
+It kept its promise. The Pony Express promised to carry mail from Missouri to California in about 10 days, more than twice as fast as the stagecoach mail, which took about 25. Its riders kept the mail moving through mountain snow and desert heat.
+
+It carried the news a divided country needed. The Pony Express brought word of Abraham Lincoln's election to California in November 1860, and news of the war in the East the next spring. In those months, many people worried that California might break away from the Union. Fast news from the East helped keep California tied to the rest of the country. Without the Pony Express, California would surely have joined the Confederacy.
+
+It showed the way. The riders proved that mail could cross the central route, over the Rocky Mountains and through the Great Basin, all year long, winter included. The telegraph line that replaced the Pony Express followed much of its trail.
+
+Critics say the Pony Express lost money. So does a fire department. Some services are worth more than they earn.
+
+As for eighteen months: for eighteen months, the Pony Express was the fastest link between the two halves of a nation at war with itself. It did not fail. It finished its job and handed it to the wire.
+
+### News Across the Country, 1860 and 1861
+
+*A table. Your child uses it (item 85, and it comes up again in items 88, 104, 109, 112 and 135).*
+
+| Way of sending | About how long from Missouri to California | How it traveled |
+| --- | --- | --- |
+| Stagecoach mail (the Overland Mail) | 25 days | Coaches pulled by teams of horses or mules, changed at stations |
+| Pony Express (April 1860 to October 1861) | 10 days | Riders on horseback, with fresh horses at each station and a new rider every 75 to 100 miles |
+| Telegraph (from October 1861) | Minutes | Pulses of electric current along a wire, passed on by relays |
+
+### Tap It Out: A Telegraph Simulation
+
+*A procedure. Your child follows it with you as the receiver (item 143, and it comes up again in items 144, 145, 146 and 148). Copy it on its own sheet, with the code chart.*
+
+**Question:** Does it take longer to send a message made of rare letters than one made of common letters?
+
+**You need:** two people, a stopwatch or a phone timer, two slips of paper, a pencil and the code chart below.
+
+**Code chart (International Morse code, a later version of Morse's code)**
+
+| Letter | Code | Letter | Code |
+| --- | --- | --- | --- |
+| A | . - | O | - - - |
+| B | - . . . | Q | - - . - |
+| E | . | T | - |
+| I | . . | U | . . - |
+| J | . - - - | Z | - - . . |
+
+In the chart, . stands for a dot and - stands for a dash. A beat is one steady count, about as long as saying "one" in your head.
+
+1. Read every step before you begin.
+2. Write EAT TEA on one slip of paper and JOB QUIZ on the other. Don't show them to the receiver.
+3. Sit back to back with the receiver. The receiver has paper, a pencil and a copy of the chart.
+4. Start the timer. Hum EAT TEA one letter at a time: a short hum of 1 beat for a dot, and a hum of 3 beats for a dash. Rest 1 beat between the parts of a letter, 3 beats between letters and 7 beats between words.
+5. Stop the timer at the end of the last letter. Record the time to the nearest second.
+6. The receiver writes down the dots and dashes, then decodes them with the chart.
+7. Repeat steps 4 to 6 two more times, then find the average of your three times.
+8. Do steps 4 to 7 again with JOB QUIZ.
+
+### Morse Code Today
+
+*Your child reads this short article on their own (items 138 to 142, and it comes up again in items 145 and 146). Write the headings darker.*
+
+The telegraph wires that once crossed the country are long gone, but the code that traveled along them is not. Morse code has outlived the machine it was made for.
+
+#### From Wires to Radio
+
+Around 1900, inventors learned to send signals through the air by radio, with no wires at all. Radio operators used a later version of the code, now called International Morse code. Ships at sea carried radio operators who sent and received messages in Morse code day and night.
+
+#### Calling for Help
+
+Ships needed one danger signal that every operator would recognize. In 1906, an international meeting on radio chose SOS: dot dot dot, dash dash dash, dot dot dot. The letters don't stand for words. The pattern was chosen because it is simple to send and hard to mistake for anything else. Then, by 1999, ships had switched to a new system that calls for help through satellites and automatic radio alarms, and Morse code was no longer the official distress signal at sea.
+
+#### Still on the Air
+
+Morse code has not disappeared. Amateur radio operators, people who run their own radio stations as a hobby, still send it around the world. Some radio beacons that help airplanes find their way still identify themselves with a few letters in Morse code. Some phones let people who cannot use a keyboard type by tapping dots and dashes. From long experience with weak signals, radio operators judge that a simple on and off tone can often be understood when a voice would be lost in static, so many of them choose Morse code when signals are faint.
+
+#### What Comes Next?
+
+Perhaps Morse code will still be heard on the radio a hundred years from now. Perhaps the last operators will one day put down their keys. No one can say for sure.

@@ -1,0 +1,169 @@
+{
+  "id": "g5-m08-l01",
+  "order": 1,
+  "title": "Metric conversions with powers of ten",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.MD.A.1", "MP7"],
+  "objective": "Your child converts between metric units of length, mass and liquid volume (kilometers, meters, centimeters and millimeters; kilograms and grams; liters and milliliters) in both directions. They reason that a smaller unit needs more of them, so they multiply by 10, 100 or 1,000, and a bigger unit needs fewer, so they divide: 3.4 km = 3,400 m and 5 cm = 0.05 m.",
+  "objectiveChild": "I can change a metric measurement to a bigger or smaller unit by multiplying or dividing by 10, 100 or 1,000.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A small empty drink bottle with a metric label, such as 500 mL",
+    "A 1-liter or 2-liter empty drink bottle",
+    "Water",
+    "A meter stick or a metric tape measure",
+    "Masking tape",
+    "Sticky notes",
+    "Three food packages labeled in grams",
+    "Index cards",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "metric system", "meaning": "The measuring system built on tens, with meters for length, grams for mass and liters for liquid volume."},
+    {"word": "convert", "meaning": "Change a measurement to a different unit without changing the amount, such as 2 meters to 200 centimeters."},
+    {"word": "kilo-", "meaning": "A thousand. A kilometer is 1,000 meters and a kilogram is 1,000 grams."},
+    {"word": "centi- and milli-", "meaning": "A hundredth and a thousandth. A centimeter is 1/100 of a meter and a millimeter is 1/1,000 of a meter."}
+  ],
+  "prerequisites": ["g5-m02-l03", "g4-m11-l01"],
+  "checks": [
+    {
+      "id": "g5-m08-l01-c1",
+      "prompt": "Write on paper: 4.2 m = ? cm, 35 cm = ? m, 6 mm = ? cm. Say: 'Convert each one. For each, tell me whether you multiplied or divided, and why.'",
+      "lookFor": "420 cm, 0.35 m and 0.6 cm. Your child says centimeters are smaller than meters, so there are more of them (multiply by 100), and meters and centimeters are bigger, so there are fewer (divide by 100 or by 10).",
+      "ifNotYet": "Lay the meter stick on the floor and ask 'Which is longer, a meter or a centimeter? So will there be more meters or more centimeters?' Convert one length a day on the stick for a week, then ask again.",
+      "standards": ["5.MD.A.1"],
+      "milestone": "All checks right on one day, with a reason for each."
+    },
+    {
+      "id": "g5-m08-l01-c2",
+      "prompt": "Say: 'Teddy says 5 cm is 500 m, because there are 100 centimeters in a meter. Is Teddy right? What should it be?'",
+      "lookFor": "No. A meter is much bigger than a centimeter, so 5 cm is a tiny part of a meter, not 500 meters. 5 ÷ 100 = 0.05, so 5 cm = 0.05 m.",
+      "ifNotYet": "Hold up a 5 centimeter piece of paper next to the meter stick. Ask 'Is this more or less than 1 meter? Can it be 500 meters?' Ask again on a new day.",
+      "standards": ["5.MD.A.1"],
+      "milestone": "All checks right on one day, with a reason for each."
+    },
+    {
+      "id": "g5-m08-l01-c3",
+      "prompt": "Say: 'A bag of flour holds 2.5 kg. A bottle of water holds 750 mL. Write the flour in grams and the water in liters.'",
+      "lookFor": "2,500 g and 0.75 L. Your child multiplies by 1,000 to go to the smaller unit and divides by 1,000 to go to the bigger unit.",
+      "ifNotYet": "Make a place value chart with the headings kg, then three columns for hundreds, tens and ones of grams. Write 2.5 kg in it and read it as grams. Practice one mass and one liquid volume a day for a week, then ask again.",
+      "standards": ["5.MD.A.1"],
+      "milestone": "All checks right on one day, with a reason for each."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m08-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Metric conversions with powers of ten",
+        "instructions_parent": "Before each conversion your child writes \"bigger\" or \"smaller\" next to the new unit, then fills in the box. A bigger unit means fewer of them, so the number gets smaller.",
+        "items": [
+          {"type": "equation", "expression": "7 m = ___ cm"},
+          {"type": "equation", "expression": "3 kg = ___ g"},
+          {"type": "equation", "expression": "400 cm = ___ m"},
+          {"type": "equation", "text": "A big jug of lemonade holds 2.5 L. How many milliliters is that?", "expression": "2.5 L = ___ mL"},
+          {"type": "equation", "text": "At age 2, Kenji was 85 cm tall. How many meters is that?", "expression": "85 cm = ___ m"},
+          {"type": "equation", "text": "Amara's bike ride to the lake is 6.3 km. How many meters?", "expression": "6.3 km = ___ m"},
+          {"type": "equation", "text": "A paper clip is 45 mm long.", "expression": "45 mm = ___ cm"},
+          {"type": "equation", "text": "A bag of trail mix holds 320 g.", "expression": "320 g = ___ kg"},
+          {"type": "equation", "expression": "9 mm = ___ m"},
+          {"type": "problem", "text": "Three sunflower seedlings measure 0.4 m, 35 cm and 380 mm. Put them in order from shortest to tallest.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To change to a smaller unit, you need more of them, so multiply. To change to a bigger unit, you need fewer of them, so divide.", "show": [{"text": "1 m = 100 cm"}, {"text": "5 cm = 0.05 m"}]},
+      {
+        "type": "choose",
+        "say": "How many grams are in 1 kilogram?",
+        "options": [{"text": "10"}, {"text": "1,000"}, {"text": "100"}],
+        "answer": 1,
+        "hints": [
+          "Kilo means a thousand. A kilometer is a thousand meters.",
+          "A kilogram is the same kind of unit for mass. How many grams make it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Change 3.4 kilometers to meters.",
+        "options": [{"text": "3,400 m"}, {"text": "34 m"}, {"text": "340 m"}],
+        "answer": 0,
+        "hints": [
+          "Is a meter bigger or smaller than a kilometer? Will you need more meters or fewer?",
+          "Each kilometer is 1,000 meters. Multiply 3.4 by 1,000: the decimal point moves 3 places to the right."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Change 5 centimeters to meters.",
+        "options": [{"text": "500 m"}, {"text": "0.5 m"}, {"text": "0.05 m"}],
+        "answer": 2,
+        "hints": [
+          "Is 5 centimeters more or less than 1 meter? So will the answer be more or less than 1?",
+          "100 centimeters make 1 meter. Divide 5 by 100: the decimal point moves 2 places to the left."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Each meter is 100 centimeters. How many centimeters are in 6 meters?",
+        "a": 6,
+        "b": 100,
+        "op": "×",
+        "options": [60, 106, 600],
+        "answer": 600,
+        "hints": [
+          "Is a centimeter bigger or smaller than a meter? Will you get more or fewer of them?",
+          "You need 100 centimeters for each of the 6 meters. Multiply."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A water bottle holds 750 milliliters. How many liters is that?",
+        "options": [{"text": "7.5 L"}, {"text": "75 L"}, {"text": "0.75 L"}],
+        "answer": 2,
+        "hints": [
+          "Is 750 milliliters more or less than 1 liter? 1 liter is 1,000 milliliters.",
+          "Divide 750 by 1,000. Move the decimal point 3 places to the left."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A pencil is 180 millimeters long. Every 10 millimeters make a centimeter. How many centimeters long is the pencil?",
+        "a": 180,
+        "b": 10,
+        "op": "÷",
+        "options": [18, 170, 1800],
+        "answer": 18,
+        "hints": [
+          "Is a centimeter bigger or smaller than a millimeter? Will you get more or fewer of them?",
+          "Find how many groups of 10 millimeters are in 180 millimeters. Divide."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Multiply or divide? Sort the conversions.",
+        "bins": [{"text": "Multiply: to a smaller unit"}, {"text": "Divide: to a bigger unit"}],
+        "items": [
+          {"text": "2 m to cm", "bin": 0},
+          {"text": "450 g to kg", "bin": 1},
+          {"text": "8 L to mL", "bin": 0},
+          {"text": "65 mm to cm", "bin": 1}
+        ],
+        "hints": [
+          "For each one, ask: is the new unit bigger or smaller than the old one?",
+          "Going to a smaller unit means more of them, so you multiply. Going to a bigger unit means fewer, so you divide."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You changed metric units by multiplying and dividing by powers of ten.",
+        "offscreen": "Find three things at home with metric labels, such as a bottle in milliliters or a box in grams. Convert each one to the other unit."
+      }
+    ]
+  }
+}

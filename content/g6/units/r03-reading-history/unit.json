@@ -1,0 +1,214 @@
+{
+  "id": "g6-r03",
+  "number": 32,
+  "title": "Reading history",
+  "theme": "Primary and secondary sources, central ideas and objective summaries of a source, the steps of a process, history words, how a history text is organized, loaded language and left-out facts, fact, opinion and reasoned judgment, maps and tables with text, and reading history independently with a reading log, through original articles about the Transcontinental Railroad, the Silk Road, how a bill becomes a law, the printing press, the Boston Massacre, Lewis and Clark and women's right to vote.",
+  "lessons": [
+    "g6-r03-l01",
+    "g6-r03-l02",
+    "g6-r03-l03",
+    "g6-r03-l04",
+    "g6-r03-l05",
+    "g6-r03-l06",
+    "g6-r03-l07"
+  ],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g6-r03-check-01",
+      "prompt": "Read the worker's letter together. \"Is the letter written as a primary or a secondary source? Quote two clues.\"",
+      "lookFor": "Primary. Clues such as \"Dear Mother,\" \"Each day we dig,\" \"Last week the ground gave way under a crew near ours\" or \"I sleep behind screens\": the writer is there, at the time, telling what they see and do.",
+      "ifNotYet": "Revisit g6-r03-l01 and g6-r03-l06. After each history text this week, ask \"Who made this, and when?\" and have your child copy the exact words that prove it, checking them word by word. Then redo this standard's items on a new day.",
+      "standards": ["RH.6-8.1"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r03-l01", "g6-r03-l06"]
+    },
+    {
+      "id": "g6-r03-check-02",
+      "prompt": "\"What is the central idea of the article?\"",
+      "lookFor": "For example: after the French failed, the United States built the Panama Canal by changing the plan, defeating disease and relying on thousands of unequally treated workers, and the canal it controlled was eventually handed to Panama.",
+      "ifNotYet": "Revisit g6-r03-l02. Play Summary Squeeze with a page of your child's history book, then have them say its central idea in one sentence with no opinion words. Then redo this standard's items on a new day.",
+      "standards": ["RH.6-8.2"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r03-l02"]
+    },
+    {
+      "id": "g6-r03-check-03",
+      "prompt": "\"According to Handing it over, what are the steps for making a treaty, and how did they happen for the canal?\"",
+      "lookFor": "Leaders agree on the terms and sign (Carter and Torrijos, 1977); two-thirds of the senators present must approve (68 to 32 in 1978; Panama's people also approved in a national vote); then the treaty is carried out (the handover over more than twenty years, ending December 31, 1999).",
+      "ifNotYet": "Revisit g6-r03-l03. Write the steps of a process from a history text on index cards, shuffle them, and have your child put them in order and quote the text for each. Then redo this standard's items on a new day.",
+      "standards": ["RH.6-8.3"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r03-l03"]
+    },
+    {
+      "id": "g6-r03-check-04",
+      "prompt": "\"What do isthmus and treaty mean in the article? Which words helped?\"",
+      "lookFor": "Isthmus: a narrow strip of land joining two larger pieces of land (\"a narrow strip of land that joins two larger pieces of land\"). Treaty: a formal agreement between countries (\"a formal agreement between countries\").",
+      "ifNotYet": "Revisit g6-r03-l03 and g6-r03-l04. For each new history word, have your child reread the whole sentence and look for a meaning right after a comma, a dash or the word or. Then redo this standard's items on a new day.",
+      "standards": ["RH.6-8.4"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r03-l03", "g6-r03-l04"]
+    },
+    {
+      "id": "g6-r03-check-05",
+      "prompt": "\"How is the section Two tries organized? Which words show it?\"",
+      "lookFor": "As a comparison of the French and American attempts (and partly in time order): \"tried first,\" \"tried next,\" \"Instead of,\" \"But Panama was nothing like.\" The French dug to sea level with no locks and failed; the Americans built a lake and locks.",
+      "ifNotYet": "Revisit g6-r03-l04. Play Shape Shout, then have your child map one section of a history article as a timeline, a T-chart or a chain of causes. Then redo this standard's items on a new day.",
+      "standards": ["RH.6-8.5"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r03-l04"]
+    },
+    {
+      "id": "g6-r03-check-06",
+      "prompt": "Read the magazine column together. \"What are the writer's point of view and purpose? Which loaded words and which left-out facts show them?\"",
+      "lookFor": "An American proud of the canal, writing to make readers proud of the United States. Loaded words such as \"mighty,\" \"timid,\" \"genius,\" \"grit,\" \"triumphed,\" \"conquered,\" \"the greatest nation on earth.\" It leaves out the Caribbean workers, the thousands of deaths, the unequal pay and Panama's people.",
+      "ifNotYet": "Revisit g6-r03-l05. Play Spin It, and have your child list which facts each of two accounts of an event includes and leaves out. Then redo this standard's items on a new day.",
+      "standards": ["RH.6-8.6"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r03-l05"]
+    },
+    {
+      "id": "g6-r03-check-07",
+      "prompt": "Look at the diagram. \"Using the diagram and the article, why does the canal need locks? How many lock steps does a ship climb from the Atlantic, and to where?\"",
+      "lookFor": "The Americans did not dig to sea level; they made Gatun Lake about 85 feet above sea level, so ships must be lifted up to it and lowered down again. Three steps up, at the Gatun Locks, to Gatun Lake.",
+      "ifNotYet": "Revisit g6-r03-l06. Play Where Am I, Captain? with a map or table from your child's history book, answering one question with the visual and the words together. Then redo this standard's items on a new day.",
+      "standards": ["RH.6-8.7"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r03-l06"]
+    },
+    {
+      "id": "g6-r03-check-08",
+      "prompt": "\"Fact, opinion or reasoned judgment? (a) On August 15, 1914, the ship Ancon made the first official trip through the canal. (b) Nothing in all of history can match the mighty ditch at Panama. (c) Since disease had helped defeat the French, Gorgas's work was probably as important to the canal's success as any machine.\"",
+      "lookFor": "(a) fact; (b) opinion; (c) reasoned judgment: a conclusion drawn from the evidence that disease helped defeat the French.",
+      "ifNotYet": "Revisit g6-r03-l05. Sort ten sentences from a history article into fact, opinion and reasoned judgment, asking \"Could someone check it? Are reasons shown?\" Then redo this standard's items on a new day.",
+      "standards": ["RH.6-8.8"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r03-l05"]
+    },
+    {
+      "id": "g6-r03-check-09",
+      "prompt": "\"How does the worker's letter relate to the article? Where do they agree, and what does each add?\"",
+      "lookFor": "They agree on the gold and silver pay, the landslides in the Culebra Cut, deaths and the screens against mosquitoes. The letter adds the feeling of daily life (the mountain sliding back each night, two men buried, sending money home). The article adds the whole story and the numbers: why the French failed, Gorgas, tens of thousands of workers, the opening in 1914 and the handover.",
+      "ifNotYet": "Revisit g6-r03-l01 and g6-r03-l07. Set a primary source beside an article about it and fill in a T-chart: where they agree, and what each one adds. Then redo this standard's items on a new day.",
+      "standards": ["RH.6-8.9"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r03-l01", "g6-r03-l07"]
+    },
+    {
+      "id": "g6-r03-check-10",
+      "prompt": "Your child reads Fighting the mosquito aloud on their own, then explains it.",
+      "lookFor": "No more than two or three words of help, and your child explains that once scientists knew mosquitoes spread the diseases, Gorgas's workers destroyed their breeding places, so yellow fever disappeared and malaria deaths dropped.",
+      "ifNotYet": "Revisit g6-r03-l02 and g6-r03-l07. Keep the History reading log going three days a week with the read-alone routine card. Then redo this standard's items on a new day.",
+      "standards": ["RH.6-8.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r03-l02", "g6-r03-l07"]
+    },
+    {
+      "id": "g6-r03-check-11",
+      "prompt": "\"Prove that the Caribbean workers were treated unfairly. Quote the article and the letter.\"",
+      "lookFor": "Article: \"Most Black workers from the Caribbean were paid less, in silver, and lived in crowded camps.\" Letter: \"the American men are paid in gold and we in silver for the same sweat.\" Word for word.",
+      "ifNotYet": "Revisit g6-r03-l01 and g6-r03-l06. After each history text this week, ask \"Who made this, and when?\" and have your child copy the exact words that prove it, checking them word by word. Then redo this standard's items on a new day.",
+      "standards": ["RH.6-8.1"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r03-l01", "g6-r03-l06"]
+    },
+    {
+      "id": "g6-r03-check-12",
+      "prompt": "\"Summarize the article in four or five sentences, without your opinions.\"",
+      "lookFor": "For example: A French company tried to dig a sea-level canal across Panama in the 1880s but failed because of the land, disease and money. The United States built a lake and locks instead, and Gorgas's fight against mosquitoes ended yellow fever there. Tens of thousands of workers, most from the Caribbean and paid less than white Americans, dug the canal, which opened in 1914. The United States controlled a Canal Zone after helping Panama break away from Colombia, but treaties signed in 1977 handed the canal to Panama in 1999. Central idea, key points, own words, no opinions or outside facts.",
+      "ifNotYet": "Revisit g6-r03-l02. Play Summary Squeeze with a page of your child's history book, then have them say its central idea in one sentence with no opinion words. Then redo this standard's items on a new day.",
+      "standards": ["RH.6-8.2"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r03-l02"]
+    },
+    {
+      "id": "g6-r03-check-13",
+      "prompt": "\"According to A canal and a country, what were the steps that gave the United States its Canal Zone?\"",
+      "lookFor": "Colombia turned down a canal treaty in 1903; Panama declared independence with help from the United States; the new nation signed a treaty giving the United States control of the Canal Zone.",
+      "ifNotYet": "Revisit g6-r03-l03. Write the steps of a process from a history text on index cards, shuffle them, and have your child put them in order and quote the text for each. Then redo this standard's items on a new day.",
+      "standards": ["RH.6-8.3"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r03-l03"]
+    },
+    {
+      "id": "g6-r03-check-14",
+      "prompt": "\"What does cut mean in the Culebra Cut? What does resent mean in A canal and a country?\"",
+      "lookFor": "Cut: a channel blasted through the mountains (\"a channel blasted through the mountains\"), not a wound. Resent: to feel angry about something you think is unfair; the sentence is about Panamanians and foreign control of their country.",
+      "ifNotYet": "Revisit g6-r03-l03 and g6-r03-l04. For each new history word, have your child reread the whole sentence and look for a meaning right after a comma, a dash or the word or. Then redo this standard's items on a new day.",
+      "standards": ["RH.6-8.4"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r03-l03", "g6-r03-l04"]
+    },
+    {
+      "id": "g6-r03-check-15",
+      "prompt": "\"How is Fighting the mosquito organized? Name two signal words.\"",
+      "lookFor": "Cause and effect: \"Because of this\" and \"As a result.\" Learning that mosquitoes spread disease led to Gorgas's work, which led to the end of yellow fever.",
+      "ifNotYet": "Revisit g6-r03-l04. Play Shape Shout, then have your child map one section of a history article as a timeline, a T-chart or a chain of causes. Then redo this standard's items on a new day.",
+      "standards": ["RH.6-8.5"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r03-l04"]
+    },
+    {
+      "id": "g6-r03-check-16",
+      "prompt": "\"How do the worker's letter and the magazine column show different points of view about the same work?\"",
+      "lookFor": "The column celebrates \"American genius\" and calls the canal \"a monument to the greatest nation on earth,\" leaving out the workers who dug it. The letter is from a worker who digs, sees men die and notices the unequal pay (\"gold\" and \"silver for the same sweat\"); its purpose is to tell a family the news, not to praise.",
+      "ifNotYet": "Revisit g6-r03-l05. Play Spin It, and have your child list which facts each of two accounts of an event includes and leaves out. Then redo this standard's items on a new day.",
+      "standards": ["RH.6-8.6"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r03-l05"]
+    },
+    {
+      "id": "g6-r03-check-17",
+      "prompt": "Look at the table. \"How many miles shorter is the trip from New York to San Francisco through the canal? Which sentence of the article does the table help explain?\"",
+      "lookFor": "About 7,800 miles shorter (13,000 minus 5,200). It explains the first sentence: before the canal, ships \"had to go all the way around the southern tip of South America.\"",
+      "ifNotYet": "Revisit g6-r03-l06. Play Where Am I, Captain? with a map or table from your child's history book, answering one question with the visual and the words together. Then redo this standard's items on a new day.",
+      "standards": ["RH.6-8.7"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r03-l06"]
+    },
+    {
+      "id": "g6-r03-check-18",
+      "prompt": "\"Find one more fact and one more opinion in the magazine column, and say how you know.\"",
+      "lookFor": "Fact: the French failed (the article confirms the company gave up in 1889), or the canal split a continent in two. Opinion: \"timid French,\" \"American genius,\" or \"the greatest nation on earth,\" which can't be proved.",
+      "ifNotYet": "Revisit g6-r03-l05. Sort ten sentences from a history article into fact, opinion and reasoned judgment, asking \"Could someone check it? Are reasons shown?\" Then redo this standard's items on a new day.",
+      "standards": ["RH.6-8.8"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r03-l05"]
+    },
+    {
+      "id": "g6-r03-check-19",
+      "prompt": "\"The column says Americans 'conquered disease.' What do the article and the letter add to that claim?\"",
+      "lookFor": "The article explains how: Gorgas's workers drained swamps, oiled water and put up screens after scientists learned mosquitoes spread disease. The letter shows it in daily life (\"The doctors are strict about the mosquito, and I sleep behind screens\"). But the article and letter also show deaths from landslides that the column leaves out.",
+      "ifNotYet": "Revisit g6-r03-l01 and g6-r03-l07. Set a primary source beside an article about it and fill in a T-chart: where they agree, and what each one adds. Then redo this standard's items on a new day.",
+      "standards": ["RH.6-8.9"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r03-l01", "g6-r03-l07"]
+    },
+    {
+      "id": "g6-r03-check-20",
+      "prompt": "Your child reads Handing it over aloud on their own, then explains it, and shows two lines of their History reading log.",
+      "lookFor": "No more than two or three words of help; explains that leaders signed treaties in 1977, the Senate approved them 68 to 32 in 1978 and the canal became Panama's at the end of 1999. Two complete log lines from the unit.",
+      "ifNotYet": "Revisit g6-r03-l02 and g6-r03-l07. Keep the History reading log going three days a week with the read-alone routine card. Then redo this standard's items on a new day.",
+      "standards": ["RH.6-8.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r03-l02", "g6-r03-l07"]
+    },
+    {
+      "id": "g6-r03-check-m1",
+      "prompt": "\"Compare how the magazine column and the worker's letter present the building of the canal. Use the article to decide which one to trust on the workers, and why.\"",
+      "lookFor": "The column praises American engineers in loaded words and leaves the workers out; the letter, a primary source, shows hard work, danger and unequal pay. The article agrees with the letter (most workers came from the Caribbean, were paid less, thousands died), so the letter is more trustworthy about the workers.",
+      "ifNotYet": "Revisit g6-r03-l05 and g6-r03-l07. Read two accounts of one event, mark loaded words and missing facts in each, then check them against a third source. Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["RH.6-8.6", "RH.6-8.9"],
+      "lessons": ["g6-r03-l05", "g6-r03-l07"]
+    },
+    {
+      "id": "g6-r03-check-m2",
+      "prompt": "\"Using the diagram, the table and the article, summarize in three sentences how the canal works and why it mattered.\"",
+      "lookFor": "For example: Locks lift ships about 85 feet from the Atlantic up to Gatun Lake and lower them back to the Pacific. The canal opened in 1914 after the French failed and the Americans defeated disease. It cut the trip from New York to San Francisco from about 13,000 miles to about 5,200.",
+      "ifNotYet": "Revisit g6-r03-l02 and g6-r03-l06. Summarize a history article that has a map or a table, putting one fact from the visual in the summary. Practice this for about a week, then try the mixed item again on a new day.",
+      "standards": ["RH.6-8.7", "RH.6-8.2"],
+      "lessons": ["g6-r03-l02", "g6-r03-l06"]
+    }
+  ]
+}

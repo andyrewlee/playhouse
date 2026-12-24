@@ -1,0 +1,139 @@
+{
+  "id": "g3-l01-l05",
+  "order": 5,
+  "title": "Conjunctions and simple, compound and complex sentences",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.3.1.h", "L.3.1.i"],
+  "objective": "Your child uses coordinating conjunctions (and, but, or, so, yet) to join two complete sentences, and subordinating conjunctions (because, when, if, after, before, while, although, unless) to add a part that can't stand alone. Your child writes and tells apart simple, compound and complex sentences, with a comma before the joining word in a compound sentence and after the opening part of a complex sentence.",
+  "objectiveChild": "I can join ideas with words like but, so, because and when, and write simple, compound and complex sentences.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "20 paper strips",
+    "30 sticky notes or index cards in two colors",
+    "Six clothespins or large paper clips",
+    "Scissors",
+    "Tape",
+    "A marker",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "conjunction", "meaning": "A joining word that connects words, ideas or sentences, like and, but, because or when."},
+    {"word": "coordinating conjunction", "meaning": "A joining word that links two equal parts, each a complete sentence: and, but, or, so, yet."},
+    {"word": "subordinating conjunction", "meaning": "A joining word that starts a part that can't stand alone and tells why, when or if: because, when, if, after, before, unless."},
+    {"word": "simple sentence", "meaning": "A sentence with one subject and verb that tells one complete thought: The cat slept."},
+    {"word": "compound sentence", "meaning": "Two simple sentences joined by a comma and a word like and, but or so: The cat slept, and the dog played."},
+    {"word": "complex sentence", "meaning": "A sentence with a complete part and a part that can't stand alone, joined by a word like because or when: The cat slept while the dog played."}
+  ],
+  "prerequisites": ["g3-l01-l04", "g2-l01-l04"],
+  "checks": [
+    {
+      "id": "g3-l01-l05-c1",
+      "prompt": "Say: 'Join these two sentences two ways, once with but, or or so, and once with because or when: Maya was hungry. She made a sandwich.'",
+      "lookFor": "Maya was hungry, so she made a sandwich. And: Maya made a sandwich because she was hungry, or When Maya was hungry, she made a sandwich. Commas in the right places.",
+      "ifNotYet": "Play Sentence glue for a few days with one pair of sentences a day, trying one coordinating and one subordinating joining word.",
+      "standards": ["L.3.1.h", "L.3.1.i"],
+      "milestone": "Secure: two correct sentences, each joining word fitting the meaning."
+    },
+    {
+      "id": "g3-l01-l05-c2",
+      "prompt": "Write three sentences: 'The cat slept.' 'The cat slept, and the dog played.' 'The cat slept while the dog played.' Ask: 'Which is simple, which is compound and which is complex? How do you know?'",
+      "lookFor": "simple; compound (two sentences joined by and); complex (while the dog played can't stand alone).",
+      "ifNotYet": "Play Clause match for a few days, testing each part with 'Can it stand alone?'",
+      "standards": ["L.3.1.i"],
+      "milestone": "Secure: all three named, with a reason for the complex sentence."
+    },
+    {
+      "id": "g3-l01-l05-c3",
+      "prompt": "Say: 'Pick the joining word that fits. I was tired, ___ I kept reading (but or so). We will play outside ___ it rains (unless or because).'",
+      "lookFor": "but; unless.",
+      "ifNotYet": "Say a pair of sentences at dinner for a few days and ask, 'Does the second part add, surprise, give a choice or give a result?'",
+      "standards": ["L.3.1.h"],
+      "milestone": "Secure: both right, with a reason for one."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-l01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Conjunctions and simple, compound and complex sentences",
+        "instructions_parent": "Read the items aloud if that helps. Your child writes each joined sentence on the line, circles the answers for 6 to 8 and adds the comma right in sentence 9.",
+        "items": [
+          {"type": "problem", "text": "Join with but: Hana likes soccer. Her brother likes basketball.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Join with so: The power went out. We lit a candle.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Join with or: We can walk to the library. We can ride our bikes.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Join with because: Malik was happy. He found his lost kite.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Join with when, putting the when part first: The movie ended. Everyone clapped.", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Pick the joining word: You can't go outside ___ you finish your chores.", "choices": ["unless", "because"]},
+          {"type": "choice", "text": "Simple, compound or complex? The baby cried because she was hungry.", "choices": ["simple", "compound", "complex"]},
+          {"type": "choice", "text": "Simple, compound or complex? The puppy and the kitten slept on the rug.", "choices": ["simple", "compound", "complex"]},
+          {"type": "problem", "text": "Add the comma: Before we ate Grandma Lin's dumplings we washed our hands.", "answer": "none"},
+          {"type": "problem", "text": "Write one complex sentence about the weather today.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Simple: I ran. Compound: I ran, and Ana walked. Complex: I ran because I was late.", "show": {"text": "I ran because I was late."}},
+      {
+        "type": "choose",
+        "say": "Which word joins these into a compound sentence? I wanted to swim, ___ the pool was closed.",
+        "options": [{"text": "but"}, {"text": "so"}, {"text": "or"}],
+        "answer": 0,
+        "hints": ["Does the second part go along with the first, or does it get in the way?", "Which joining word shows a surprise or a problem?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word fits? We stayed inside ___ it was raining.",
+        "options": [{"text": "so"}, {"text": "because"}, {"text": "or"}],
+        "answer": 1,
+        "hints": ["Which part is the reason: staying inside, or the rain?", "Which word comes right before a reason and means for this reason?"]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the joining words.",
+        "bins": [{"text": "Joins two equal sentences"}, {"text": "Starts a part that can't stand alone"}],
+        "items": [{"text": "and", "bin": 0}, {"text": "because", "bin": 1}, {"text": "but", "bin": 0}, {"text": "when", "bin": 1}, {"text": "so", "bin": 0}, {"text": "although", "bin": 1}],
+        "hints": ["Try each word at the start of a sentence: Because it rained. Does that sound finished?", "The words that tell why or when start a part that can't stand alone. Which ones are those?"]
+      },
+      {
+        "type": "choose",
+        "say": "What kind of sentence is this? The bell rang, so we lined up.",
+        "options": [{"text": "simple"}, {"text": "compound"}, {"text": "complex"}],
+        "answer": 1,
+        "hints": ["Cover the comma and the word so. How many complete sentences are left?", "Two sentences that could each stand alone, joined by so. What do we call that kind?"]
+      },
+      {
+        "type": "choose",
+        "say": "What kind of sentence is this? After the game ended, we ate pizza.",
+        "options": [{"text": "simple"}, {"text": "compound"}, {"text": "complex"}],
+        "answer": 2,
+        "hints": ["Read just the first part: After the game ended. Can it stand alone as a sentence?", "One part stands alone and one part starts with after and can't. What do we call that kind?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is a complete simple sentence?",
+        "options": [{"text": "Because the dog barked."}, {"text": "The dog barked at the mail carrier."}, {"text": "When the bus came."}],
+        "answer": 1,
+        "hints": ["Read each one aloud. Which one leaves you waiting for more?", "A part that starts with because or when can't stand alone. Which one doesn't start that way?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which compound sentence has its comma in the right place?",
+        "options": [{"text": "I like apples, but my sister likes pears."}, {"text": "I like apples but, my sister likes pears."}],
+        "answer": 0,
+        "hints": ["Find the joining word. Is the comma before it or after it?", "In a compound sentence, the comma goes right before the joining word."]
+      },
+      {
+        "type": "order",
+        "say": "Put the parts in order to make a complex sentence that starts with when.",
+        "items": [{"text": "When the sun set,"}, {"text": "the owls"}, {"text": "began to hoot."}],
+        "hints": ["Which part has a capital letter to start the sentence?", "Which part has the period that ends it?"]
+      },
+      {"type": "done", "say": "You joined sentences in three different ways. Excellent!", "offscreen": "Tell someone in your family about your day in one compound sentence and one complex sentence."}
+    ]
+  }
+}

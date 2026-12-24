@@ -1,0 +1,45 @@
+# Unit check: Adding and subtracting with tens
+
+## How to run the check
+
+Do the check after lesson 6, on a day when your child is rested. It takes about 15 minutes, one-on-one, and can be split over two days.
+
+- Call it a game: "Let's see all the things you can do with tens now."
+- Have the bundles of ten, loose sticks, rubber bands, the 120 chart (face down until an item needs it), paper and a pencil on the table. Your child may use the sticks or a drawing for any item unless it asks for an answer in their head.
+- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
+- Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or right answer but no reason when a reason is asked) or **Not yet**.
+- Don't say "wrong". Say "Thanks, next one!" and keep going. Write down what your child says about how they solved it; that tells you more than the score.
+- Play the items in the order below. It mixes the skills on purpose.
+- **Ready to move on:** 8 or more of 10 marked Got it, and no standard with two of its items marked Not yet. For any standard that is not there yet, use the "if not yet" game in that item for about a week, then check just that standard again on a new day.
+
+## The check
+
+1. **10 more and 10 less (1.NBT.C.5).** Write 46. "What is 10 more than 46? What is 10 less? How do you know?" **Answer:** 56 and 36; one ten more or less, and the ones stay
+2. **Add tens (1.NBT.C.4).** Write 34 + 20. "Solve it. Show me with bundles or a drawing." **Answer:** 54
+3. **Subtract tens (1.NBT.C.6).** Write 80 - 50. "Solve it. Show me how you know." **Answer:** 30
+4. **Add ones (1.NBT.C.4).** Write 52 + 6. "Solve it. Which digits did you add?" **Answer:** 58; the 6 and the 2 ones
+5. **10 more and 10 less at the edges (1.NBT.C.5).** "What is 10 more than 90? What is 10 less than 17?" **Answer:** 100 and 7
+6. **Make a new ten (1.NBT.C.4).** Write 47 + 5. "Solve it. Did you make a new ten?" **Answer:** 52; yes
+7. **Subtract tens, with zero (1.NBT.C.6).** "What is 60 - 60? What is 90 - 20?" **Answer:** 0 and 70
+8. **Add tens and explain (1.NBT.C.4).** Write 38 + 40. "Solve it. Show me with a drawing and tell me what you did." **Answer:** 78; 3 tens and 4 tens is 7 tens, and the 8 ones stay
+9. **Mixed: 10 more, then a new ten (1.NBT.C.5, 1.NBT.C.4).** "Start at 25. Add 10. Then add 7. What number do you have now? Tell me how." **Answer:** 35, then 42
+10. **Mixed: subtract tens, then 10 more (1.NBT.C.6, 1.NBT.C.5).** Write 90 - 30 = ___. "Solve it. Then, in your head, what is 10 more than your answer? How do you know?" **Answer:** 60, then 70
+
+## Record sheet
+
+Date: ____________
+
+| Item | Standard | Answer | Got it, Almost or Not yet | Notes |
+| --- | --- | --- | --- | --- |
+| 1 | 1.NBT.C.5 | 56 and 36 | | |
+| 2 | 1.NBT.C.4 | 54 | | |
+| 3 | 1.NBT.C.6 | 30 | | |
+| 4 | 1.NBT.C.4 | 58 | | |
+| 5 | 1.NBT.C.5 | 100 and 7 | | |
+| 6 | 1.NBT.C.4 | 52 | | |
+| 7 | 1.NBT.C.6 | 0 and 70 | | |
+| 8 | 1.NBT.C.4 | 78 | | |
+| 9 | 1.NBT.C.5, 1.NBT.C.4 | 35, then 42 | | |
+| 10 | 1.NBT.C.6, 1.NBT.C.5 | 60, then 70 | | |
+
+**Total Got it:** ______ of 10

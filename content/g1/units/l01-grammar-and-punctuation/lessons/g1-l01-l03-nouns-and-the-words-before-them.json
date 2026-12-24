@@ -1,0 +1,129 @@
+{
+  "id": "g1-l01-l03",
+  "order": 3,
+  "title": "Nouns and the words before them",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.1.1.b", "L.1.1.h"],
+  "objective": "Your child uses nouns, the naming words for people, places, animals and things: common nouns (girl, park), proper nouns that name one special one and start with a capital (Maya, Oak Park), and possessive nouns that show who owns something (Maya's hat). Your child chooses the little words that come before nouns: a for any one, the for a certain one, this for something near and that for something far.",
+  "objectiveChild": "I can use naming words and the little words like a, the, this and that.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "4 index cards",
+    "Sticky notes",
+    "A marker",
+    "3 things that belong to different family members, such as a mug, slippers and a pet bowl",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "noun", "meaning": "A naming word for a person, place, animal or thing, like girl, park, cat or cup."},
+    {"word": "proper noun", "meaning": "The special name of one person, place or pet, like Maya, Texas or Rex. It starts with a capital letter."},
+    {"word": "possessive", "meaning": "A naming word with 's added to show who owns something, like Rex's bone."},
+    {"word": "a and the", "meaning": "Little words before a noun. A means any one; the means a certain one we both know about."},
+    {"word": "this and that", "meaning": "This points to something near you; that points to something farther away."}
+  ],
+  "prerequisites": ["g1-l01-l02"],
+  "checks": [
+    {
+      "id": "g1-l01-l03-c1",
+      "prompt": "Say: 'Tell me a noun for a person and then a proper noun, the real name of a person you know.' Then: 'The bone belongs to Rex. Write that in two words.'",
+      "lookFor": "A common noun (girl, baby), a name with a capital, and Rex's bone written with an apostrophe and s.",
+      "ifNotYet": "Play Whose Is It? for a few days: put family members' things in a pile and your child says and then writes whose each one is (Dad's shoe).",
+      "standards": ["L.1.1.b"],
+      "milestone": "Secure: common and proper nouns named, and the possessive written with 's."
+    },
+    {
+      "id": "g1-l01-l03-c2",
+      "prompt": "Hold a spoon in your hand and point to a cup across the room. Say: 'Tell me one sentence about the spoon and one about the cup, using this or that.'",
+      "lookFor": "'This spoon...' for the near spoon and 'That cup...' for the far cup.",
+      "ifNotYet": "Play Near and Far: your child touches something and says this, then points across the room and says that. Do 5 a day for a few days.",
+      "standards": ["L.1.1.h"],
+      "milestone": "Secure: this for near and that for far, in full sentences."
+    },
+    {
+      "id": "g1-l01-l03-c3",
+      "prompt": "Say: 'Fill in a or the. There is only one sun. ___ sun is hot. Any crayon is fine. Can I have ___ crayon?'",
+      "lookFor": "The sun; a crayon.",
+      "ifNotYet": "Ask, 'Is there only one, or would any one do?' before each blank. Practice with things at the table: 'Pass me a napkin' (any one) and 'Pass me the salt' (the only one).",
+      "standards": ["L.1.1.h"],
+      "milestone": "Secure: both right, and your child can say why."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-l01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Nouns and the words before them",
+        "instructions_parent": "Read each item aloud. Your child circles, writes on the line, or fills in the blank. Help with spelling if they ask; capitals and the apostrophe are what count.",
+        "items": [
+          {"type": "choice", "text": "Is **cat** a common noun or a proper noun?", "choices": ["common noun", "proper noun"]},
+          {"type": "problem", "text": "Write the proper noun with a capital: My puppy is called pip.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write two words to show the ball belongs to Aisha.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write two words to show the coat belongs to Mom.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fill in a or the: I saw ___ moon last night.", "answer": "none"},
+          {"type": "problem", "text": "Fill in a or the: Any grape is fine. May I have ___ grape?", "answer": "none"},
+          {"type": "problem", "text": "You are holding a pencil. Fill in this or that: ___ pencil is sharp.", "answer": "none"},
+          {"type": "problem", "text": "A plane is high in the sky. Fill in this or that: Look at ___ plane!", "answer": "none"},
+          {"type": "problem", "text": "Fix the sentence: we walked to maple park with nikos dog.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Nouns are naming words. Maya is a proper noun, so it has a capital. Maya's dog shows the dog belongs to Maya.", "show": {"text": "Maya's dog ran to the park."}},
+      {
+        "type": "sort",
+        "say": "Sort the nouns. Is it a common noun or the special name of one person, place or pet?",
+        "bins": [{"text": "Common noun"}, {"text": "Proper noun"}],
+        "items": [{"text": "girl", "bin": 0}, {"text": "Maya", "bin": 1}, {"text": "city", "bin": 0}, {"text": "Texas", "bin": 1}, {"text": "dog", "bin": 0}, {"text": "Rex", "bin": 1}],
+        "hints": ["Does the word name any girl, city or dog, or one special one?", "Proper nouns start with a capital letter. Which words have a capital?"]
+      },
+      {
+        "type": "choose",
+        "say": "The bone belongs to Rex. Which words show that?",
+        "options": [{"text": "Rex's bone"}, {"text": "Rex bone"}, {"text": "Rexs bone"}],
+        "answer": 0,
+        "hints": ["To show who owns something, what do we add to the owner's name?", "We add a little mark and an s. Which choice has the mark before the s?"]
+      },
+      {
+        "type": "choose",
+        "say": "The hat belongs to Dad. Which words show that?",
+        "options": [{"text": "Dads hat"}, {"text": "Dad hat's"}, {"text": "Dad's hat"}],
+        "answer": 2,
+        "hints": ["Who owns the hat? That word gets the 's. Which word should it be on?", "Which choice puts the little mark and s on Dad?"]
+      },
+      {
+        "type": "choose",
+        "say": "You are holding a cookie in your hand. Which word fits: I want ___ cookie.",
+        "options": [{"text": "that"}, {"text": "this"}],
+        "answer": 1,
+        "hints": ["Is the cookie near you or far away?", "Which word do we use for something close to us?"]
+      },
+      {
+        "type": "choose",
+        "say": "A bird sits far away, up in a tall tree. Which word fits: Look at ___ bird.",
+        "options": [{"text": "this"}, {"text": "that"}],
+        "answer": 1,
+        "hints": ["Is the bird near you or far away?", "Which word do we use for something we point to across the room or yard?"]
+      },
+      {
+        "type": "choose",
+        "say": "There is only one sun in our sky. Which word fits: ___ sun is hot.",
+        "options": [{"text": "The"}, {"text": "A"}],
+        "answer": 0,
+        "hints": ["Is there only one sun, or are there lots to pick from?", "Which word do we use for one certain thing we all know about?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence writes the name of the park the right way?",
+        "options": [{"text": "We play at Oak Park."}, {"text": "We play at oak park."}],
+        "answer": 0,
+        "hints": ["Is Oak Park any park or the name of one special park?", "Special names are proper nouns. How do proper nouns start?"]
+      },
+      {"type": "done", "say": "You used nouns and the little words in front of them! Let's find some at home.", "offscreen": "Whose is it? Pile up a few things that belong to people in the family. Your child picks one and says whose it is, like Mom's key or Leo's sock."}
+    ]
+  }
+}

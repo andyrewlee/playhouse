@@ -1,0 +1,153 @@
+{
+  "id": "g8-l02-l05",
+  "order": 5,
+  "title": "Verbal irony and puns",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.8.5.a"],
+  "objective": "Your child interprets verbal irony and puns in context. They notice when a speaker says one thing and means something different, often the opposite, and name the clue (the situation, exaggeration, tone or a reaction), including sarcasm and understatement, and they tell verbal irony apart from situational irony. They explain both meanings at work in a pun and talk about why a writer or character uses irony or a pun.",
+  "objectiveChild": "I can tell when someone means something different from what they say, explain the two meanings in a pun, and say why a writer used them.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Index cards",
+    "A marker",
+    "Paper folded into three columns",
+    "Paper and a pencil",
+    "A comic strip, joke book or funny chapter book, if you have one"
+  ],
+  "vocabulary": [
+    {"word": "verbal irony", "meaning": "Saying one thing but meaning something different, often the opposite, as when someone says 'Lovely weather' in a storm."},
+    {"word": "sarcasm", "meaning": "Verbal irony used to mock or criticize, often in a sharp tone."},
+    {"word": "understatement", "meaning": "Making something sound much smaller or less serious than it really is, often for humor or effect."},
+    {"word": "situational irony", "meaning": "When events turn out the opposite of what you would expect, such as a fire station burning down."},
+    {"word": "pun", "meaning": "A joke that plays on a word with two meanings, or on two words that sound alike."},
+    {"word": "homophone", "meaning": "A word that sounds like another word but has a different meaning and often a different spelling, such as too and two, or tide and tied."}
+  ],
+  "prerequisites": ["g8-l02-l01"],
+  "checks": [
+    {
+      "id": "g8-l02-l05-c1",
+      "prompt": "Say: 'It was the fifth day of rain, and water was creeping into the basement. Dad looked out the window and said, Another perfect beach day. What does Dad really mean? What clue tells you he is being ironic?'",
+      "lookFor": "He means the opposite: the weather is terrible and nobody can go to the beach. The clue is the situation: five days of rain and a flooding basement contradict his words.",
+      "ifNotYet": "Ask, 'What is the weather really like? Do Dad's words match it? When words and the situation don't match, what is the speaker doing?' Then try two more lines with clear situations from the Day 2 practice.",
+      "standards": ["L.8.5.a"],
+      "milestone": "Secure: the real meaning and the clue named, with no hint."
+    },
+    {
+      "id": "g8-l02-l05-c2",
+      "prompt": "Say: 'I'm reading a book about anti-gravity. It's impossible to put down. Explain the pun. What two meanings make it work?'",
+      "lookFor": "Put down means to stop reading because a book is so interesting, and it also means to set something down, which you couldn't do if the book floated because of anti-gravity. Your child names both meanings and says why they fit together.",
+      "ifNotYet": "Ask, 'What do people mean when they say a good book is hard to put down? What would happen if you tried to set down a book about anti-gravity?' Then play Pun pairs from the hands-on activities.",
+      "standards": ["L.8.5.a"],
+      "milestone": "Secure: both meanings explained, with no hint."
+    },
+    {
+      "id": "g8-l02-l05-c3",
+      "prompt": "Say: 'After the hurricane knocked down three trees and flooded the garage, Aunt Lou said, We've had a bit of weather. What kind of verbal irony is this? What does it tell you about the storm and about Aunt Lou?'",
+      "lookFor": "Understatement: she makes a huge storm sound small. It shows the storm was serious, and it shows Aunt Lou is calm, tough or dryly funny in a hard moment.",
+      "ifNotYet": "Ask, 'Is a bit of weather bigger or smaller than what really happened? Why might a person talk about a disaster that way?' Then try one more understatement, such as calling a broken leg a scratch.",
+      "standards": ["L.8.5.a"],
+      "milestone": "Secure: understatement named, with what it shows about the event and the speaker, with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-l02-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Verbal irony and puns",
+        "instructions_parent": "Your child works through the page and writes each answer on the lines. For irony items, your child says what the speaker means and the clue; for pun items, both meanings.",
+        "items": [
+          {"type": "problem", "text": "The bus was forty minutes late, and it was raining. \"Fantastic,\" said Kwame, \"I always wanted to be a sponge.\" What does Kwame mean, and what is the clue?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why did the student eat his homework? Because the teacher said it was a piece of cake. Explain the pun.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "After failing her driving test for the third time, Ingrid said, \"I'm not exactly a natural.\" What kind of verbal irony is this, and what does it show?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The new phone claimed to be unbreakable. It cracked the first time it fell off a table. Is this verbal irony or situational irony? Why?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The dentist's favorite job is filling in for other dentists. Explain the pun.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "\"Oh, sure, let's play outside,\" said Rosa, as the thunder boomed and the lights flickered. What does Rosa mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "I tried to write with a broken pencil, but it was pointless. Explain the pun.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Mr. Grant looked at the report that was three weeks late and missing two pages. \"Excellent timing, as always,\" he said. Is this sarcasm? How do you know?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Explain the pun in this line: The math teacher called the class average mean.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write one sentence of verbal irony and one pun about a pet, a sport or school. Then explain each.", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Verbal irony says one thing and means another. A pun uses one word to mean two things at once. Look at the situation, and listen for the double meaning.", "show": {"text": "Irony: do the words match the situation? Pun: which word has two meanings, or sounds like another word?"}},
+      {
+        "type": "choose",
+        "say": "Rain poured onto the picnic tables, and the hot dogs floated in their buns. What lovely weather for a picnic, Dev said. What does Dev really mean?",
+        "options": [{"text": "He loves picnics in the rain."}, {"text": "The weather is terrible for a picnic."}, {"text": "He wants more hot dogs."}],
+        "answer": 1,
+        "hints": ["What is the weather really like?", "Floating hot dogs and pouring rain. Do Dev's words match the situation?"],
+        "praise": "Yes. His words say the opposite of the situation. That's verbal irony."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is a pun?",
+        "options": [{"text": "The baker quit because he couldn't make enough dough."}, {"text": "The baker woke at four every morning to make bread."}, {"text": "The bread was as hard as a brick."}],
+        "answer": 0,
+        "hints": ["Look for one word that could mean two things at once.", "Dough is what bread is made from. What else do people call dough?"],
+        "praise": "Right. Dough means bread mix and, as slang, money."
+      },
+      {
+        "type": "choose",
+        "say": "I used to be a banker, but I lost interest. What two meanings of interest make this a pun?",
+        "options": [{"text": "a bank's building and a bank's workers"}, {"text": "a hobby and a sport"}, {"text": "money a bank pays on savings, and the feeling of wanting to know more"}],
+        "answer": 2,
+        "hints": ["What does a bank pay you for keeping your money there?", "Lost interest also means stopped caring. Which choice gives both meanings?"],
+        "praise": "Yes. The pun works because both meanings fit a banker."
+      },
+      {
+        "type": "sort",
+        "say": "Sort each line: verbal irony, a pun, or a literal statement that means exactly what it says.",
+        "bins": [{"text": "Verbal irony"}, {"text": "Pun"}, {"text": "Literal statement"}],
+        "items": [
+          {"text": "Great, another flat tire, Mom sighed.", "bin": 0},
+          {"text": "After the 7 to 0 loss, the coach said, Well, that went smoothly.", "bin": 0},
+          {"text": "The scarecrow won an award because he was outstanding in his field.", "bin": 1},
+          {"text": "A bicycle can't stand on its own because it is two-tired.", "bin": 1},
+          {"text": "The tire was flat, so Mom called a tow truck.", "bin": 2},
+          {"text": "The scarecrow stood in the middle of the cornfield.", "bin": 2}
+        ],
+        "hints": ["Is the speaker unhappy but saying something nice? That is irony. Is a word doing double duty? That is a pun.", "Two-tired sounds like too tired. Outstanding in his field is both excellent and standing out in a field."],
+        "praise": "Great sorting. You heard the irony and the double meanings."
+      },
+      {
+        "type": "choose",
+        "say": "The tornado tore the roof off the barn and flipped the tractor. Grandpa looked around and said, Bit of a breeze last night. Why does Grandpa say it this way?",
+        "options": [{"text": "He uses understatement, making a disaster sound tiny, which shows how big it was and how calm he is."}, {"text": "He thinks the storm was small."}, {"text": "He did not see the damage."}],
+        "answer": 0,
+        "hints": ["Is a breeze bigger or smaller than a tornado?", "Grandpa can see the roof and the tractor. So is he serious, or making it sound smaller on purpose?"],
+        "praise": "Right. Understatement is a kind of verbal irony."
+      },
+      {
+        "type": "choose",
+        "say": "In Romeo and Juliet, Mercutio has just been badly wounded. He says: Ask for me tomorrow, and you shall find me a grave man. What is the pun?",
+        "options": [{"text": "There is no pun; he means he will be serious tomorrow."}, {"text": "Grave means serious, and a grave is where a dead person is buried."}, {"text": "Grave means very tall."}],
+        "answer": 1,
+        "hints": ["Mercutio is badly hurt. What might happen to him by tomorrow?", "A grave man is a serious man. Where else might Mercutio be tomorrow?"],
+        "praise": "Yes. Even while dying, Mercutio makes a joke with two meanings."
+      },
+      {
+        "type": "choose",
+        "say": "Which one is verbal irony, not situational irony?",
+        "options": [{"text": "The fire station burned down."}, {"text": "The spelling bee trophy had a spelling mistake on it."}, {"text": "Looking at the messy room, Dad said, I see you've been cleaning all day."}],
+        "answer": 2,
+        "hints": ["Verbal irony is something a person says. Situational irony is something that happens.", "Which choice has a person speaking words that don't match what they see?"],
+        "praise": "Right. Dad's words are verbal irony; the other two are events."
+      },
+      {
+        "type": "choose",
+        "say": "Mia texts: Oh sure, I LOVE waiting an hour for the bus in the snow. How can you tell Mia is being ironic?",
+        "options": [{"text": "She always likes the snow."}, {"text": "Waiting an hour in the snow is miserable, and the capital letters exaggerate, so love means the opposite."}, {"text": "She asked a question."}],
+        "answer": 1,
+        "hints": ["Would most people enjoy waiting an hour in the snow?", "Look at the capital letters and the words oh sure. Do they make love sound sincere or exaggerated?"],
+        "praise": "Yes. The situation and the exaggeration give the irony away."
+      },
+      {"type": "done", "say": "You caught the irony and explained the double meanings!", "offscreen": "Listen for one ironic comment or pun at home or on TV today, and explain what it really means."}
+    ]
+  }
+}

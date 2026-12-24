@@ -1,0 +1,122 @@
+{
+  "id": "g5-m09",
+  "number": 9,
+  "title": "Volume",
+  "theme": "See volume as the space a solid takes up, measure it by packing unit cubes in cubic centimeters, inches, feet and made-up units, turn layers of cubes into the formulas V = l × w × h and V = b × h, and add the volumes of two boxes that make one solid.",
+  "lessons": ["g5-m09-l01", "g5-m09-l02", "g5-m09-l03", "g5-m09-l04", "g5-m09-l05", "g5-m09-l06"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g5-m09-check-01",
+      "prompt": "Hand your child a paper unit cube. Say: 'What makes this a unit cube? What is its volume, and what does that mean?'",
+      "lookFor": "Every edge is 1 unit long, so it is a unit cube. Its volume is 1 cubic unit: the amount of space one unit cube fills, which we use to measure other solids.",
+      "ifNotYet": "Revisit g5-m09-l01. Play Square or Cube? (in lesson 1) for a week, measuring the edges of a cube each time, then ask again on a new day.",
+      "standards": ["5.MD.C.3.a"],
+      "lessons": ["g5-m09-l01"]
+    },
+    {
+      "id": "g5-m09-check-02",
+      "prompt": "Build a solid that is 3 layers high with 5 cubes in each layer. Say: 'What is the volume of this solid? How did you count?'",
+      "lookFor": "15 cubic units, counted by layers (5, 10, 15) or cube by cube, with the cubic unit.",
+      "ifNotYet": "Revisit g5-m09-l02. Play Layer Count Race (in lesson 2) for a week, lifting off each layer to count it, then ask again on a new day.",
+      "standards": ["5.MD.C.3.b"],
+      "lessons": ["g5-m09-l02"]
+    },
+    {
+      "id": "g5-m09-check-03",
+      "prompt": "Say: 'A box is packed with 2 layers, with 12 centimeter cubes in each layer. Write its volume with the unit. If I fill the same box with bigger cubes, will I need more cubes or fewer?'",
+      "lookFor": "24 cm³ (24 cubic centimeters). Fewer, because each bigger cube takes up more space.",
+      "ifNotYet": "Revisit g5-m09-l03. Play Two-Cube Box Swap (in lesson 3) for a week, writing every volume with its unit, then ask again on a new day.",
+      "standards": ["5.MD.C.4"],
+      "lessons": ["g5-m09-l03"]
+    },
+    {
+      "id": "g5-m09-check-04",
+      "prompt": "Build a box 4 cubes long, 2 cubes wide and 3 cubes high. Say: 'Show me how the cubes match 4 × 2 × 3, and how they match base area × height.'",
+      "lookFor": "24 cubic units. Your child points to the bottom layer for 4 × 2 = 8 (the base area) and to the 3 layers for × 3, so 8 × 3 = 24 = 4 × 2 × 3.",
+      "ifNotYet": "Revisit g5-m09-l04. Play Layer Cake (in lesson 4) for a week, saying the base area before stacking each time, then ask again on a new day.",
+      "standards": ["5.MD.C.5.a"],
+      "lessons": ["g5-m09-l04"]
+    },
+    {
+      "id": "g5-m09-check-05",
+      "prompt": "Say: 'A fish tank is 30 inches long, 12 inches wide and 15 inches high. Use a formula to find how much water it holds.'",
+      "lookFor": "V = l × w × h = 30 × 12 × 15 = 5,400 cubic inches.",
+      "ifNotYet": "Revisit g5-m09-l05. Solve one Formula Card (in lesson 5) a day for a week, finding the base area first, then ask again on a new day.",
+      "standards": ["5.MD.C.5.b"],
+      "lessons": ["g5-m09-l05"]
+    },
+    {
+      "id": "g5-m09-check-06",
+      "prompt": "Draw an L-shaped solid made of a box 5 by 4 by 2 units beside a box 3 by 4 by 2 units. Say: 'What is the volume of the whole solid?'",
+      "lookFor": "5 × 4 × 2 = 40 and 3 × 4 × 2 = 24, so 40 + 24 = 64 cubic units.",
+      "ifNotYet": "Revisit g5-m09-l06. Play Box Builders (in lesson 6) for a week with cubes in two colors, then ask again on a new day.",
+      "standards": ["5.MD.C.5.c"],
+      "lessons": ["g5-m09-l06"]
+    },
+    {
+      "id": "g5-m09-check-07",
+      "prompt": "Say: 'Teddy says a cube with 3-inch edges is a unit cube when we measure in inches. Is Teddy right? Explain.'",
+      "lookFor": "No. A unit cube for inches has every edge 1 inch long. Teddy's cube is bigger than 1 cubic inch.",
+      "ifNotYet": "Revisit g5-m09-l01. Measure the edges of cubes around the house for a week, deciding each time whether it could be a cubic inch, then ask again on a new day.",
+      "standards": ["5.MD.C.3.a"],
+      "lessons": ["g5-m09-l01"]
+    },
+    {
+      "id": "g5-m09-check-08",
+      "prompt": "Put 8 cubes loosely in a small box, with gaps. Say: 'Is the volume of the inside of this box 8 cubic units? Why or why not?'",
+      "lookFor": "No. The gaps are empty space inside the box too, so it holds more than 8 cubic units. To measure it, the cubes must be packed with no gaps and no overlaps.",
+      "ifNotYet": "Revisit g5-m09-l02. Pack boxes tight with cubes for a week, comparing a loose count with a packed count, then ask again on a new day.",
+      "standards": ["5.MD.C.3.b"],
+      "lessons": ["g5-m09-l02"]
+    },
+    {
+      "id": "g5-m09-check-09",
+      "prompt": "Say: 'A shoebox holds 40 dice packed tight. Someone else packed the same box with 10 blocks. Who measured it right? And which unit would you use for a closet: cubic centimeters, cubic inches or cubic feet?'",
+      "lookFor": "Both measured it right, in different units; the blocks are bigger, so fewer fit. Cubic feet for a closet, because it is big.",
+      "ifNotYet": "Revisit g5-m09-l03. Play Cubic Foot Hunt (in lesson 3) for a week, choosing a unit for each space, then ask again on a new day.",
+      "standards": ["5.MD.C.4"],
+      "lessons": ["g5-m09-l03"]
+    },
+    {
+      "id": "g5-m09-check-10",
+      "prompt": "Write (2 × 5) × 3 and 2 × (5 × 3). Say: 'Both give the volume of a box 2 by 5 by 3. Explain with layers or slices of cubes why they are equal.'",
+      "lookFor": "Both are 30 cubic units. (2 × 5) × 3 counts layers of 10 cubes, 3 layers high; 2 × (5 × 3) counts 2 slices of 15 cubes. The same cubes are counted either way.",
+      "ifNotYet": "Revisit g5-m09-l04. Build a small box each day for a week and count it two ways, by layers and by slices, then ask again on a new day.",
+      "standards": ["5.MD.C.5.a"],
+      "lessons": ["g5-m09-l04"]
+    },
+    {
+      "id": "g5-m09-check-11",
+      "prompt": "Say: 'A garden bed has a base area of 24 square feet and is 3 feet deep. How many cubic feet of soil fill it? Which formula did you use?'",
+      "lookFor": "V = b × h = 24 × 3 = 72 cubic feet, using V = b × h because the base area is given.",
+      "ifNotYet": "Revisit g5-m09-l05. Play Kitchen Box Measure-Off (in lesson 5) for a week, checking each box with V = b × h too, then ask again on a new day.",
+      "standards": ["5.MD.C.5.b"],
+      "lessons": ["g5-m09-l05"]
+    },
+    {
+      "id": "g5-m09-check-12",
+      "prompt": "Say: 'A pool has a deep part 12 feet long, 8 feet wide and 6 feet deep, and a shallow part 12 feet long, 8 feet wide and 3 feet deep. How much water fills the whole pool?'",
+      "lookFor": "Deep part 12 × 8 × 6 = 576 cubic feet, shallow part 12 × 8 × 3 = 288 cubic feet, total 864 cubic feet.",
+      "ifNotYet": "Revisit g5-m09-l06. Sketch one two-box shape a day for a week (Real Shapes Hunt in lesson 6), labeling each part before adding, then ask again on a new day.",
+      "standards": ["5.MD.C.5.c"],
+      "lessons": ["g5-m09-l06"]
+    },
+    {
+      "id": "g5-m09-check-m1",
+      "prompt": "Say: 'A box is 5 cm long, 4 cm wide and 3 cm high. How many cubes with 1 cm edges would pack it? What is its volume, and why do we call the unit a cubic centimeter?'",
+      "lookFor": "60 cubes, so 60 cm³, from V = 5 × 4 × 3. Each cube with 1 cm edges is a unit cube with a volume of 1 cubic centimeter, so 60 of them make 60 cubic centimeters.",
+      "ifNotYet": "Revisit g5-m09-l01 and g5-m09-l05. For a week, name the unit cube before solving each formula problem. Try the item again in a week.",
+      "standards": ["5.MD.C.3.a", "5.MD.C.5.b"],
+      "lessons": ["g5-m09-l01", "g5-m09-l05"]
+    },
+    {
+      "id": "g5-m09-check-m2",
+      "prompt": "Say: 'An L-shaped bench is packed with foot cubes. One part holds 2 layers, with 6 foot cubes in each layer and the other part holds 2 layers, with 3 foot cubes in each layer. What is its volume? Would cubic inches be a sensible unit for the bench?'",
+      "lookFor": "12 + 6 = 18 cubic feet. Cubic inches would work but would give a very large number, so cubic feet suits the bench better.",
+      "ifNotYet": "Revisit g5-m09-l03 and g5-m09-l06. Build two-part shapes from cubes for a week, naming the unit each time before adding. Try the item again in a week.",
+      "standards": ["5.MD.C.4", "5.MD.C.5.c"],
+      "lessons": ["g5-m09-l03", "g5-m09-l06"]
+    }
+  ]
+}

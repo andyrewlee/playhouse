@@ -1,0 +1,118 @@
+{
+  "id": "g1-h01-l02",
+  "order": 2,
+  "title": "Fair and equal",
+  "strand": "history",
+  "domain": "Civics",
+  "standards": ["D2.Civ.8.K-2"],
+  "objective": "Your child tests rules that treat everyone the same and sorts cases by what would be fair. They describe equality, fairness and respect for rules and the people whose job is to keep them, and explain why a fair rule is for everyone.",
+  "objectiveChild": "I can tell what is equal, what is fair, and why a rule should be for everyone.",
+  "durationMin": 22,
+  "sessions": 3,
+  "materials": [
+    "One big shoe",
+    "A sticky note",
+    "A step stool or a firm, low box",
+    "5 slips of paper",
+    "6 dry beans, 4 pieces of dry pasta and 2 buttons",
+    "Paper, a pencil and crayons"
+  ],
+  "vocabulary": [
+    { "word": "equal", "meaning": "The same for each one. Each person counts the same." },
+    { "word": "fair", "meaning": "Right for everyone, so that each person has a real chance." },
+    { "word": "rule", "meaning": "Something that tells people what they may or may not do." },
+    { "word": "authority", "meaning": "The right to decide, because it is your job." },
+    { "word": "curb", "meaning": "The step at the edge of a sidewalk." }
+  ],
+  "prerequisites": ["g1-h01-l01"],
+  "checks": [
+    {
+      "id": "g1-h01-l02-c1",
+      "prompt": "Say: 'Tell me about a time when fair means everyone gets the same. Then tell me about a time when it doesn't. Why is each one fair?'",
+      "lookFor": "One case such as votes or turns, one such as medicine or a ramp, and a reason for each.",
+      "ifNotYet": "Bring out the big shoe again, then ask about one real choice each day: 'The same, or what each one needs?'",
+      "standards": ["D2.Civ.8.K-2"],
+      "milestone": "Describes equality, fairness and respect for fair rules, with examples."
+    },
+    {
+      "id": "g1-h01-l02-c2",
+      "prompt": "Say: 'A crossing guard holds up a stop sign. The mayor's car comes, and the mayor is late. What should the mayor do? Why?'",
+      "lookFor": "Stop. The guard has the job of keeping people safe there, and the rule is for everyone.",
+      "ifNotYet": "Play crossing guard with toy cars. Let your child be the guard and stop the king, the mayor and the baby.",
+      "standards": ["D2.Civ.8.K-2"],
+      "milestone": "Describes equality, fairness and respect for fair rules, with examples."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-h01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Fair and equal",
+        "instructions_parent": "Read each question aloud. Several have more than one good answer, so listen for the reason. In 5, both children should be able to use something.",
+        "items": [
+          { "type": "problem", "text": "What does equal mean?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Four friends vote for a game. How many votes does each friend get? Why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Tell about a time when fair does not mean exactly the same.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What was the problem with the tall curbs?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Draw a playground that is fair for a child who walks and a child who uses a wheelchair.", "answer": "space", "space": 1.8 },
+          { "type": "problem", "text": "The umpire says you are out. You don't like it. What should you do? Why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A coach makes a rule: \"No one may be late, except me.\" Is that a fair rule? Tell why.", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Equal and fair are not always the same. Let's think about both.", "show": [{ "text": "equal" }, { "text": "fair" }] },
+      {
+        "type": "choose",
+        "say": "Five kids vote on a game. How should the votes work?",
+        "options": [{ "text": "The oldest gets two votes." }, { "text": "Each kid gets one vote." }, { "text": "The loudest kid picks." }],
+        "answer": 1,
+        "hints": ["Does each kid count the same?", "If one kid gets more votes, would the others like the rule?"]
+      },
+      {
+        "type": "choose",
+        "say": "Max is sick. Lily is well. Who should get medicine?",
+        "options": [{ "text": "both, to be equal" }, { "text": "nobody" }, { "text": "only Max" }],
+        "answer": 2,
+        "hints": ["What is medicine for?", "Does Lily need it?"]
+      },
+      {
+        "type": "sort",
+        "say": "What is fair here: the same for all, or what each one needs?",
+        "bins": [{ "text": "The same" }, { "text": "What each needs" }],
+        "items": [
+          { "text": "turns on a slide", "bin": 0 },
+          { "text": "glasses", "bin": 1 },
+          { "text": "votes", "bin": 0 },
+          { "text": "shoe size", "bin": 1 }
+        ],
+        "hints": ["Would the very same one work for everyone?", "Think of a big foot and a small foot. Now think of a line for the slide."]
+      },
+      {
+        "type": "choose",
+        "say": "A step stops wheelchairs from getting into the library. What makes it fair?",
+        "options": [{ "text": "a ramp" }, { "text": "a taller step" }, { "text": "a sign that says 'Same step for all'" }],
+        "answer": 0,
+        "hints": ["What does a person need, to get in?", "Wheels can't climb a step. What can they roll on?"]
+      },
+      {
+        "type": "choose",
+        "say": "The teacher makes a rule: no running in the hall. Who should walk?",
+        "options": [{ "text": "only the little kids" }, { "text": "everyone, the teacher too" }, { "text": "only kids who like the rule" }],
+        "answer": 1,
+        "hints": ["What is the rule for?", "Could a teacher who runs bump into someone?"]
+      },
+      {
+        "type": "choose",
+        "say": "You think a rule is unfair. What is a good way to change it?",
+        "options": [{ "text": "Break it when no one looks." }, { "text": "Yell until it changes." }, { "text": "Tell the person in charge why." }],
+        "answer": 2,
+        "hints": ["Who can change the rule?", "How will they know what is wrong with it?"]
+      },
+      { "type": "done", "say": "You can tell equal from fair, and that takes real thinking!", "offscreen": "Split a snack with someone. One of you cuts, and the other one picks." }
+    ]
+  }
+}

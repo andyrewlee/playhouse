@@ -1,0 +1,124 @@
+{
+  "id": "g6-l01-l02",
+  "order": 2,
+  "title": "Intensive pronouns: myself, ourselves and themselves",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.6.1.b"],
+  "objective": "Your child uses intensive pronouns (myself, yourself, himself, herself, itself, ourselves, yourselves, themselves) to emphasize a noun or pronoun, as in The mayor herself cut the ribbon. They tell intensive pronouns from reflexive ones with the removal test, match each -self word to its antecedent, and fix common slips such as Jordan and myself went, theirselves and hisself.",
+  "objectiveChild": "I can use words like myself and ourselves to add emphasis, and tell when a -self word is used correctly.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "15 plastic or paper cups",
+    "Index cards",
+    "A marker",
+    "Sticky notes",
+    "A flashlight",
+    "Lined paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "intensive pronoun", "meaning": "A -self or -selves word that adds emphasis to a noun or pronoun already in the sentence. You can take it out and the sentence still works: The chef herself served us."},
+    {"word": "reflexive pronoun", "meaning": "The same -self or -selves word used when the action turns back on the subject. The sentence needs it: Kai taught himself to juggle."},
+    {"word": "antecedent", "meaning": "The noun or pronoun that a -self word points back to. In We ourselves were surprised, the antecedent of ourselves is we."},
+    {"word": "emphasis", "meaning": "Extra attention or importance given to a word or idea."}
+  ],
+  "prerequisites": ["g6-l01-l01"],
+  "checks": [
+    {
+      "id": "g6-l01-l02-c1",
+      "prompt": "Write: 'The coach herself carried the water jugs.' 'The puppy saw itself in the mirror.' 'We built the shed ourselves.' Ask: 'Is each -self word intensive or reflexive? Prove it.'",
+      "lookFor": "Intensive, reflexive, intensive. Your child takes each -self word out: The coach carried the water jugs and We built the shed still work, so those are intensive; The puppy saw in the mirror is broken, so itself is reflexive.",
+      "ifNotYet": "Play Spotlight for a few days with four sentences a day, doing the removal test out loud on each one.",
+      "standards": ["L.6.1.b"],
+      "milestone": "Secure: all three right with the removal test as proof."
+    },
+    {
+      "id": "g6-l01-l02-c2",
+      "prompt": "Write: 'Jordan and myself cleaned the garage.' 'The twins painted the mural theirselves.' 'If you have questions, ask Ms. Park or myself.' Ask your child to fix each sentence and explain the fix.",
+      "lookFor": "Jordan and I cleaned the garage (no antecedent for myself; the subject needs I). The twins painted the mural themselves (theirselves is not standard). Ask Ms. Park or me (no antecedent; the object needs me).",
+      "ifNotYet": "For a few days, write one sentence a day with a -self word and ask, 'Who is the antecedent? Is it in this sentence?'",
+      "standards": ["L.6.1.b"],
+      "milestone": "Secure: all three fixed with a reason."
+    },
+    {
+      "id": "g6-l01-l02-c3",
+      "prompt": "Say: 'Write two sentences about something your family did without help, each using an intensive pronoun for emphasis. Then underline the antecedent of each one.'",
+      "lookFor": "Two sentences with a correct intensive pronoun that matches its antecedent and could be removed, such as My dad himself fixed the leak. We ourselves planted all twelve trees. The antecedent is underlined in each.",
+      "ifNotYet": "For a few days, take one sentence from your child's writing and add an intensive pronoun together, then read it with and without the pronoun and talk about the difference.",
+      "standards": ["L.6.1.b"],
+      "milestone": "Secure: two correct sentences with the antecedents marked."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-l01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Intensive pronouns: myself, ourselves and themselves",
+        "instructions_parent": "Read each sentence aloud with your child. They mark, circle, fill in or rewrite as each item asks.",
+        "items": [
+          {"type": "problem", "text": "Underline the intensive pronoun and circle its antecedent: The astronaut herself answered the letter our class sent to the space station.", "answer": "none"},
+          {"type": "choice", "text": "Intensive or reflexive? The kittens saw themselves in the window.", "choices": ["intensive", "reflexive"]},
+          {"type": "choice", "text": "Intensive or reflexive? You yourself said the trail was easy.", "choices": ["intensive", "reflexive"]},
+          {"type": "problem", "text": "Fill in the right -self word: Dalia and I planned the whole surprise party ___.", "answer": "none"},
+          {"type": "problem", "text": "Fill in the right -self word: The city ___ paid for the new playground.", "answer": "none"},
+          {"type": "problem", "text": "Fix: My brother and myself will set the table.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fix: After the blizzard, the Nakamuras shoveled the whole sidewalk theirselves.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fix: If you need help, ask Coach Lindqvist or myself.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Rewrite with an intensive pronoun for emphasis: The captain of the robotics team wrote the rules.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a sentence where myself is correct, and one where it is wrong, and explain the difference.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "An intensive pronoun adds emphasis. Take it out, and the sentence still works.", "show": {"text": "The mayor herself cut the ribbon."}},
+      {
+        "type": "choose",
+        "say": "Which sentence uses an intensive pronoun?",
+        "options": [{"text": "Mateo taught himself to knit."}, {"text": "Mateo himself knitted the scarf."}, {"text": "Mateo gave himself a break."}],
+        "answer": 1,
+        "hints": ["Take the -self word out of each sentence. Which sentence still makes complete sense?", "An intensive pronoun only adds emphasis, so the sentence is whole without it."]
+      },
+      {
+        "type": "choose",
+        "say": "Pick the pronoun for the blank. The players ___ voted to wear purple jerseys.",
+        "options": [{"text": "themselves"}, {"text": "theirselves"}, {"text": "themself"}],
+        "answer": 0,
+        "hints": ["The antecedent is players. Is that one person or more than one?", "The plural -selves words are ourselves, yourselves and one more that starts with them."]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the sentences. Does the -self word add emphasis, or does the sentence need it?",
+        "bins": [{"text": "Intensive: adds emphasis"}, {"text": "Reflexive: needed"}],
+        "items": [{"text": "I myself saw the comet.", "bin": 0}, {"text": "She hurt herself on the stairs.", "bin": 1}, {"text": "The chef cooked the meal himself.", "bin": 0}, {"text": "They introduced themselves.", "bin": 1}],
+        "hints": ["Read each sentence without its -self word. Is it still complete?", "If the sentence breaks without the word, the word is reflexive."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is correct in standard English?",
+        "options": [{"text": "Lily and myself fed the horses."}, {"text": "Lily and me fed the horses."}, {"text": "Lily and I fed the horses."}],
+        "answer": 2,
+        "hints": ["Cover Lily and. Which pronoun could be the subject alone?", "A -self word needs an antecedent earlier in the sentence. Here there is none."]
+      },
+      {
+        "type": "choose",
+        "say": "Pick the pronoun for the blank. You and your sister should check the map ___.",
+        "options": [{"text": "yourself"}, {"text": "yourselves"}, {"text": "themselves"}],
+        "answer": 1,
+        "hints": ["Who is the antecedent: one person or two?", "You and your sister are two people being spoken to, so the -self word must be plural and match you."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence needs a fix?",
+        "options": [{"text": "Send your questions to Mr. Ortiz or myself."}, {"text": "I wrote the speech myself."}, {"text": "We ourselves were surprised."}],
+        "answer": 0,
+        "hints": ["In each sentence, find the antecedent of the -self word. Is it there?", "In one sentence, the -self word has no I earlier in the sentence to point back to."]
+      },
+      {"type": "done", "say": "You used -self words for emphasis and caught the ones with no antecedent.", "offscreen": "Tell a grown-up one thing you did yourself this week, using an intensive pronoun."}
+    ]
+  }
+}

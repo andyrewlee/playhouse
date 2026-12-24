@@ -1,0 +1,78 @@
+{
+  "id": "g2-s04-l04",
+  "order": 4,
+  "title": "Hold back the water",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["2-ESS2-1", "K-2-ETS1-2"],
+  "objective": "Your child draws two different plans to protect a model house from a flood, builds and tests both, and explains how the shape of each part helps. They compare the plans and choose one with evidence.",
+  "objectiveChild": "I can draw, test and compare two plans to stop a flood, and tell how the shape helps.",
+  "durationMin": 25,
+  "sessions": 3,
+  "materials": [
+    "A deep tray or tub and damp sand or soil",
+    "A small house made from a block or box",
+    "Modeling clay, pebbles, craft sticks, foil and straws",
+    "A spoon for digging",
+    "A jug and a measuring cup",
+    "A die and 12 coins",
+    "Colored pencils and paper"
+  ],
+  "vocabulary": [
+    { "word": "flood", "meaning": "Water spreading over land that is usually dry." },
+    { "word": "dike", "meaning": "A long, high bank that keeps water out. It is also called a levee." },
+    { "word": "channel", "meaning": "A path that water runs along." },
+    { "word": "plan", "meaning": "A drawing that shows how something will be made and how it will work." }
+  ],
+  "prerequisites": ["g2-s04-l03"],
+  "checks": [
+    {
+      "id": "g2-s04-l04-c1",
+      "prompt": "Say: 'A stream floods the path to our door. Draw me a plan to fix it. Label the parts, and tell me how the shape of one part helps.'",
+      "lookFor": "A drawing with labeled parts, showing where the water goes, and a reason about shape, such as 'It's curved so that it sends the water around.'",
+      "ifNotYet": "Draw together from something you've already built. Point to each part and ask, 'What if it were flat? What if it were thin?'",
+      "standards": ["K-2-ETS1-2"],
+      "milestone": "Draws a plan and explains how a shape helps it work."
+    },
+    {
+      "id": "g2-s04-l04-c2",
+      "prompt": "Say: 'One town built a high wall by its river. Another town dug a second path for the water. Compare them. What's good and bad about each?'",
+      "lookFor": "The wall keeps water out and takes little space, but it could break or send water to others. The channel gives the water room, but it uses land and is a big job.",
+      "ifNotYet": "Test a wall and a channel side by side with the same flood, and fill in one good and one bad point for each.",
+      "standards": ["2-ESS2-1"],
+      "milestone": "Compares ways to keep wind or water from changing the land."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-s04-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Hold back the water",
+        "instructions_parent": "Put the plans away first. In 7, look for labels and one reason about shape. There is more than one good answer to 8, so listen for the reason.",
+        "items": [
+          { "type": "problem", "text": "What is a flood?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Name two different ways to protect a house from a river.", "answer": "lines", "lines": 1 },
+          { "type": "choice", "text": "Which wall is harder for water to push over?", "choices": ["one that's wide at the bottom", "one that's the same thin width all the way up"] },
+          { "type": "problem", "text": "Why is it a good idea to draw a plan before you build it?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Plan A kept the floor dry in a 2-cup flood, but broke in a 3-cup flood. Plan B let the floor get a bit wet both times, and never broke. Tell one good point and one bad point of each.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "In Nijmegen, people moved the dike back. How did that help? What was hard about it?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a river with a house beside it. Add a plan to protect the house. Label the parts, and write how one shape helps.", "answer": "space", "space": 2.2 },
+          { "type": "problem", "text": "A town builds a high wall on its side of the river. What might happen to the town across from it in the next flood?", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "A river is rising beside a little house. How could you help?", "show": [{ "picture": "house" }, { "picture": "wave" }] },
+      { "type": "sort", "say": "Does it keep the water out, or give it somewhere to go?", "bins": [{ "text": "Keeps it out" }, { "text": "Gives it somewhere to go" }], "items": [{ "text": "a high dike", "bin": 0 }, { "text": "a side channel", "bin": 1 }, { "text": "a row of sandbags", "bin": 0 }, { "text": "a pond that can fill up", "bin": 1 }], "hints": ["Does it block the water or make space for it?", "Which ones could hold water inside them?"] },
+      { "type": "choose", "say": "Which shape makes the strongest wall against water?", "options": [{ "text": "wide at the bottom" }, { "text": "thin and very tall" }, { "text": "wide at the top, thin at the bottom" }], "answer": 0, "hints": ["Which one would be the hardest to tip over?", "The water pushes hardest near the bottom. Where should the wall be thick?"] },
+      { "type": "order", "say": "What is a good order for solving a problem?", "items": [{ "text": "Look closely at the problem" }, { "text": "Draw a plan" }, { "text": "Build it and test it" }, { "text": "Change one thing and test again" }], "hints": ["What do you need to know before you can plan?", "Can you improve it before you've tried it?"] },
+      { "type": "choose", "say": "Why do builders draw a plan first?", "options": [{ "text": "So that it looks pretty" }, { "text": "So that they never have to test" }, { "text": "So that they can find problems early" }], "answer": 2, "hints": ["Is it easier to change a drawing or a wall?", "What could somebody else notice on your drawing?"] },
+      { "type": "choose", "say": "A river gets narrow in a city, and it floods there. Which plan gives the river more room?", "options": [{ "text": "making the dike higher" }, { "text": "digging a second channel" }, { "text": "painting the bridge" }], "answer": 1, "hints": ["Think of a crowd at one small door. What would help?", "Which plan makes another path for the water?"] },
+      { "type": "choose", "say": "Two plans both worked in a small flood. How can you find out which is stronger?", "options": [{ "text": "Test both with the same bigger flood" }, { "text": "Pick your favorite" }, { "text": "Give one a big flood and one a small flood" }], "answer": 0, "hints": ["Would it be fair if the floods were different?", "What should you change, and what must stay the same?"] },
+      { "type": "done", "say": "You plan, test and compare like an engineer!", "offscreen": "Look for a drain or a ditch near your home. Where does it send the water?" }
+    ]
+  }
+}

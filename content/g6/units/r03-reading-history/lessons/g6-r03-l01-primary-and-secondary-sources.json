@@ -1,0 +1,178 @@
+{
+  "id": "g6-r03-l01",
+  "order": 1,
+  "title": "Primary and secondary sources",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RH.6-8.1", "RH.6-8.9"],
+  "objective": "Your child tells primary sources (made at the time by someone who was there) from secondary sources (written later), and cites exact words from each to support an analysis of them. Reading an article about the first transcontinental railroad and a letter in the style of a reporter at the last spike, they analyze how the two sources relate: where they agree, what each adds, and what the later writer knows that the eyewitness could not.",
+  "objectiveChild": "I can tell a primary source from a secondary source, quote both, and explain how they fit together.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The article Joining a Continent and the reporter's letter, printed in large type",
+    "An old family object, such as a birthday card, a ticket stub or a printed photo",
+    "8 index cards for the sorting step",
+    "16 index cards for the game Then or Later",
+    "A sheet of paper for a T-chart",
+    "A pencil",
+    "A phone timer"
+  ],
+  "vocabulary": [
+    {"word": "primary source", "meaning": "Something made at the time by a person who was there, such as a letter, a diary, a photo, a record or an object."},
+    {"word": "secondary source", "meaning": "A text written later by someone who studied the past, using other sources, such as a history book or an article."},
+    {"word": "eyewitness", "meaning": "A person who saw an event with their own eyes."},
+    {"word": "cite", "meaning": "To point to or quote the exact words in a text that support what you say."},
+    {"word": "transcontinental", "meaning": "Crossing a whole continent, from one coast to the other."},
+    {"word": "strike", "meaning": "When workers stop working together to demand better pay or conditions."}
+  ],
+  "prerequisites": ["g6-r02-l01", "g6-r02-l07"],
+  "checks": [
+    {
+      "id": "g6-r03-l01-c1",
+      "prompt": "Ask: 'Is the reporter's letter written as a primary or a secondary source? Prove it with words from the letter.'",
+      "lookFor": "Primary, with evidence such as the date and place line \"Promontory Summit, Utah Territory, May 10, 1869\" or \"I have just seen history made.\"",
+      "ifNotYet": "Ask 'When was it written? Was the writer there?' and have your child find the date and one sentence that shows the writer saw the event. Then sort four more sources together.",
+      "standards": ["RH.6-8.1"],
+      "milestone": "Tells primary from secondary sources and cites evidence for it."
+    },
+    {
+      "id": "g6-r03-l01-c2",
+      "prompt": "Ask: 'What does the article tell about the Chinese workers that the letter does not? Quote the article.'",
+      "lookFor": "That they were most of the Central Pacific's workers, were \"paid less than white workers for the same work\" and went on strike in 1867, and that they are hard to find in Russell's photograph. The letter only says the reporter \"did not see them.\"",
+      "ifNotYet": "Lay the two texts side by side and highlight every mention of the Chinese workers in each, in two colors. Then ask 'Which text says more? Why could the later writer know more?'",
+      "standards": ["RH.6-8.9", "RH.6-8.1"],
+      "milestone": "Analyzes how a primary and a secondary source on the same topic relate."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-r03-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Primary and secondary sources",
+        "instructions_parent": "Your child reads The last spike and the letter aloud on their own first. Then read each question aloud; your child writes the answers on the lines, quoting the texts word for word where a question asks for it.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Is the article Joining a Continent a primary or a secondary source? Quote the words that tell you.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Farida says the reporter's letter is a secondary source, because it was written for this lesson. Is Farida right about how to read it? Give two clues from the letter.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Diego's little brother asks why the railroad hired so many workers from China. Quote the sentence from the article that answers him.", "answer": "lines", "lines": 2},
+          {"type": "choice", "text": "Kenji's class is setting up a railroad corner with these three things. Circle every primary source.", "choices": ["a museum sign from 2019", "a rice bowl from a workers' camp", "a pay record from 1867"]},
+          {"type": "problem", "text": "According to the article, why did the two companies race each other? Cite the text.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name two facts that both sources agree on, with a quote from each.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What does the letter tell that the article does not? Quote one detail.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name two things the article includes that the letter leaves out.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Amara read only the reporter's letter, which says, \"I can think of no greater work in all the world.\" What would you show her in the article to give a fuller picture of the railroad? Use evidence from it.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Ms. Okafor, a museum curator, wants an exhibit about the lives of the Chinese railroad workers. Why is that hard, according to the article, and which sources would she use instead?", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Joining a Continent and the reporter's letter together before this game. Your child sorts sources into made at the time and made later, picks the quote that proves a claim, and decides what the article adds to the eyewitness letter.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A primary source was made at the time by someone who was there. A secondary source was written later by someone who studied the past.",
+        "show": {"text": "Then: primary. Later: secondary."}
+      },
+      {
+        "type": "sort",
+        "say": "Was each source made at the time of the railroad, or later?",
+        "bins": [{"text": "Primary: made at the time"}, {"text": "Secondary: made later"}],
+        "items": [
+          {"text": "A Central Pacific pay record from 1867", "bin": 0},
+          {"text": "Russell's photograph of the last spike", "bin": 0},
+          {"text": "A rice bowl dug up at a workers' camp", "bin": 0},
+          {"text": "A schoolbook chapter about the railroad written in the 1950s", "bin": 1},
+          {"text": "The article Joining a Continent", "bin": 1}
+        ],
+        "hints": [
+          "For each one, ask: was the maker there, in the 1860s?",
+          "An old book can still be secondary. Objects and photos can be primary."
+        ],
+        "praise": "Nice sorting. You asked who made each source and when, not just how old it looks."
+      },
+      {
+        "type": "choose",
+        "say": "Which quote from the letter shows that the reporter did not see everything?",
+        "options": [
+          {"text": "I have just seen history made."},
+          {"text": "I did not see them, for I was pressed close to the speeches."},
+          {"text": "A band played."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Which sentence talks about something the reporter missed?",
+          "Look in the paragraph about the Chinese crew."
+        ],
+        "praise": "Yes. An eyewitness sees only part of an event, and this sentence admits it."
+      },
+      {
+        "type": "choose",
+        "say": "Which quote from the article best supports the claim that the Chinese workers were treated unfairly?",
+        "options": [
+          {"text": "The company had trouble finding enough workers."},
+          {"text": "Workers blasted tunnels through solid rock."},
+          {"text": "They were paid less than white workers for the same work."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Unfair means some people got worse treatment than others. Which quote compares two groups?",
+          "Look for the sentence about pay."
+        ],
+        "praise": "Right. That quote compares the pay of two groups doing the same work."
+      },
+      {
+        "type": "choose",
+        "say": "What does the article add that the reporter's letter leaves out?",
+        "options": [
+          {"text": "The 1867 strike and the Native nations who never agreed to the railroad"},
+          {"text": "The word DONE sent by telegraph"},
+          {"text": "A trip across the country of about a week"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Two of these are in both texts. Check each one in the letter.",
+          "Does the letter say anything about a strike or about Native nations?"
+        ],
+        "praise": "Exactly. The later writer could study many sources and show the costs as well as the cheering."
+      },
+      {
+        "type": "order",
+        "say": "Put these events in the order the article tells them.",
+        "items": [
+          {"text": "Lincoln signs the Pacific Railway Act."},
+          {"text": "Chinese workers on the Central Pacific go on strike."},
+          {"text": "The two lines meet at Promontory Summit."},
+          {"text": "The bison herds are nearly gone."}
+        ],
+        "hints": [
+          "Find the year next to each event in the article.",
+          "1862 comes first. The last one happened over the next few decades."
+        ],
+        "praise": "Well done. You used the dates in the text to put the events in order."
+      },
+      {
+        "type": "choose",
+        "say": "How do the letter and the article relate to each other?",
+        "options": [
+          {"text": "They disagree about the date of the last spike."},
+          {"text": "The letter gives the feeling of the day, and the article checks it against other sources and adds what the eyewitness missed."},
+          {"text": "The article copies the letter word for word."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Do the two texts give the same date?",
+          "What does each text give that the other one can't?"
+        ],
+        "praise": "Yes. A primary source and a secondary source work best together."
+      },
+      {
+        "type": "done",
+        "say": "You read like a historian: who made it, when, and what it can and can't tell you!",
+        "offscreen": "Find one primary source in your house and tell your grown-up what a historian could learn from it, and what they couldn't."
+      }
+    ]
+  }
+}

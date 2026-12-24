@@ -1,0 +1,252 @@
+{
+  "id": "k3-m02-l05",
+  "order": 5,
+  "title": "Counting in lines, arrays and circles",
+  "strand": "math",
+  "domain": "Math",
+  "week": 5,
+  "standards": ["K.CC.B.5"],
+  "objective": "Your child counts up to 20 objects arranged in a line, an array (rows) or a circle, and up to 10 scattered objects, choosing a way to keep track for each: left to right for a line, row by row for an array, marking the start for a circle, and moving or crossing off for a scattered group.",
+  "objectiveChild": "I can count things in a line, in rows, in a circle, or all mixed up, and tell how many.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "A 12-cup muffin tin",
+    "35 crackers, cereal pieces or buttons",
+    "A raisin or one different-colored button to mark a start",
+    "A plate",
+    "A dish towel",
+    "Double ten frame mat (to 20)",
+    "Paper and a pencil"
+  ],
+  "manipulatives": ["k3-pr-double-ten-frame", "k3-pr-dot-cards"],
+  "vocabulary": [
+    {"word": "row", "meaning": "Things side by side in a line, going across."},
+    {"word": "circle", "meaning": "Things around in a ring."},
+    {"word": "keep track", "meaning": "Remember which ones you already counted."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m02-l05-c1",
+      "prompt": "Line up 16 blocks. 'How many?'",
+      "lookFor": "16",
+      "ifNotYet": "Spend 2 more days on whichever arrangement was hard, using objects your child can move. Keep lines to 10 until teen counting is steady.",
+      "standards": ["K.CC.B.5"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m02-l05-c2",
+      "prompt": "Make 3 rows of 3 buttons. 'How many?'",
+      "lookFor": "9, counted row by row",
+      "ifNotYet": "Spend 2 more days on whichever arrangement was hard, using objects your child can move. Keep lines to 10 until teen counting is steady.",
+      "standards": ["K.CC.B.5"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m02-l05-c3",
+      "prompt": "Put 10 toys in a circle. 'How many?'",
+      "lookFor": "10, with a start mark or a remembered start",
+      "ifNotYet": "Spend 2 more days on whichever arrangement was hard, using objects your child can move. Keep lines to 10 until teen counting is steady.",
+      "standards": ["K.CC.B.5"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m02-l05-c4",
+      "prompt": "Scatter 8 objects. 'How many? How did you keep track?'",
+      "lookFor": "8; your child moved them or marked them",
+      "ifNotYet": "Spend 2 more days on whichever arrangement was hard, using objects your child can move. Keep lines to 10 until teen counting is steady.",
+      "standards": ["K.CC.B.5"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m02-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Count Every Way",
+        "instructions_parent": "Read each line to your child. Before they count, ask 'What's your plan to keep track?' They cross off each picture as they count, then write or circle how many. Help them start the teen numerals if they need it (1 then the second digit).",
+        "items": [
+          {"type": "count-write", "picture": "duck", "count": 12},
+          {"type": "count-circle", "picture": "cookie", "count": 15, "choices": [14, 15, 16]},
+          {"type": "count-write", "picture": "flower", "count": 9},
+          {"type": "count-circle", "picture": "ladybug", "count": 10, "choices": [9, 10, 11]},
+          {"type": "count-write", "picture": "star", "count": 17},
+          {
+            "type": "draw-box",
+            "prompt": "Draw 8 dots in a circle. Put an X on the one where you start counting.",
+            "lines": 0
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-double-ten-frame", "k3-pr-dot-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "count",
+        "say": "Count the line from left to right. How many?",
+        "picture": "duck",
+        "count": 12,
+        "options": [11, 12, 13],
+        "answer": 12,
+        "arrangement": "line",
+        "hints": [
+          "Start at the first one on the left. Touch each one once as you count. Did you skip any?",
+          "Count again slowly and stop on the last one. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count the line from left to right. How many?",
+        "picture": "car",
+        "count": 15,
+        "options": [14, 15, 16],
+        "answer": 15,
+        "arrangement": "line",
+        "hints": [
+          "Start at the first one on the left. Touch each one once as you count. Did you skip any?",
+          "Count again slowly and stop on the last one. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count the line from left to right. How many?",
+        "picture": "star",
+        "count": 18,
+        "options": [17, 18, 20],
+        "answer": 18,
+        "arrangement": "line",
+        "hints": [
+          "Start at the first one on the left. Touch each one once as you count. Did you skip any?",
+          "Count again slowly and stop on the last one. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count the rows like reading a book. How many?",
+        "picture": "cookie",
+        "count": 6,
+        "options": [5, 6, 8],
+        "answer": 6,
+        "arrangement": "array",
+        "columns": 3,
+        "hints": [
+          "Count one row at a time, like reading a book. How many are in the top row?",
+          "Keep counting into the next row. What number do you say on the very last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count the rows like reading a book. How many?",
+        "picture": "egg",
+        "count": 12,
+        "options": [10, 12, 13],
+        "answer": 12,
+        "arrangement": "array",
+        "columns": 4,
+        "hints": [
+          "Count one row at a time, like reading a book. How many are in the top row?",
+          "Keep counting into the next row. What number do you say on the very last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count the rows like reading a book. How many?",
+        "picture": "cookie",
+        "count": 15,
+        "options": [14, 15, 16],
+        "answer": 15,
+        "arrangement": "array",
+        "columns": 5,
+        "hints": [
+          "Count one row at a time, like reading a book. How many are in the top row?",
+          "Keep counting into the next row. What number do you say on the very last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count around the circle. Remember where you started! How many?",
+        "picture": "flower",
+        "count": 7,
+        "options": [6, 7, 8],
+        "answer": 7,
+        "arrangement": "circle",
+        "hints": [
+          "Pick one to start on and remember it. Where will you stop?",
+          "Count around until you get back to your first one. What was the last number you said?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count around the circle. Remember where you started! How many?",
+        "picture": "teddy",
+        "count": 9,
+        "options": [8, 9, 10],
+        "answer": 9,
+        "arrangement": "circle",
+        "hints": [
+          "Pick one to start on and remember it. Where will you stop?",
+          "Count around until you get back to your first one. What was the last number you said?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count around the circle. Remember where you started! How many?",
+        "picture": "flower",
+        "count": 12,
+        "options": [11, 12, 13],
+        "answer": 12,
+        "arrangement": "circle",
+        "hints": [
+          "Pick one to start on and remember it. Where will you stop?",
+          "Count around until you get back to your first one. What was the last number you said?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "These are all mixed up. Tap each one once. How many?",
+        "picture": "ladybug",
+        "count": 8,
+        "options": [7, 8, 9],
+        "answer": 8,
+        "arrangement": "scatter",
+        "hints": [
+          "Touch each one once. Count the ones on this side first. How many so far?",
+          "Now count the rest, one touch for each. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "These are all mixed up. Tap each one once. How many?",
+        "picture": "fish",
+        "count": 10,
+        "options": [9, 10, 11],
+        "answer": 10,
+        "arrangement": "scatter",
+        "hints": [
+          "Touch each one once. Count the ones on this side first. How many so far?",
+          "Now count the rest, one touch for each. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "These are all mixed up. Tap each one once. How many?",
+        "picture": "ladybug",
+        "count": 9,
+        "options": [8, 9, 10],
+        "answer": 9,
+        "arrangement": "scatter",
+        "hints": [
+          "Touch each one once. Count the ones on this side first. How many so far?",
+          "Now count the rest, one touch for each. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Arrangement Challenge: Take turns: one person arranges some objects (a line, rows, a circle or a pile) and the other counts with a keep-track plan. The arranger checks by counting too."
+      }
+    ]
+  }
+}

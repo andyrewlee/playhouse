@@ -1,0 +1,173 @@
+{
+  "id": "g2-r02-l02",
+  "order": 2,
+  "title": "Main topic, paragraph focus and the author's purpose",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.2.2", "RI.2.6"],
+  "objective": "Your child names the main topic of a text with several paragraphs and the focus of each paragraph, in a text about how an octopus stays safe. They also name the author's main purpose: what the author wants to answer, explain or describe.",
+  "objectiveChild": "I can tell what a whole text is about, what each paragraph is about, and why the author wrote it.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The text How Does an Octopus Stay Safe? in this lesson",
+    "An umbrella",
+    "Four strips of paper",
+    "Eight index cards or paper squares",
+    "Sticky notes",
+    "A marker",
+    "A pencil",
+    "Six books or printed texts from home, such as a cookbook and a game's rules"
+  ],
+  "vocabulary": [
+    {"word": "main topic", "meaning": "What a whole text is mostly about."},
+    {"word": "paragraph", "meaning": "A group of sentences about one idea. A new paragraph starts on a new line."},
+    {"word": "focus", "meaning": "The one idea a paragraph is mostly about."},
+    {"word": "author's purpose", "meaning": "The reason the author wrote the text: to answer a question, explain how, or describe something."},
+    {"word": "enemy", "meaning": "An animal that wants to hurt or eat another animal."}
+  ],
+  "prerequisites": ["g2-r02-l01"],
+  "checks": [
+    {
+      "id": "g2-r02-l02-c1",
+      "prompt": "Ask: 'What is this whole text mostly about? Now point to the third paragraph. What is that paragraph mostly about?'",
+      "lookFor": "The whole text: how an octopus stays safe. The third paragraph: squeezing into tiny spaces because it has no bones. Your child names the paragraph's focus, not just one detail.",
+      "ifNotYet": "Put the umbrella over the topic card and read one paragraph at a time. After each, ask 'Which trick is this paragraph about?' Then ask the question again.",
+      "standards": ["RI.2.2"],
+      "milestone": "Names the main topic and the focus of a given paragraph without help."
+    },
+    {
+      "id": "g2-r02-l02-c2",
+      "prompt": "Ask: 'Why did the author write this text? What did the author want to answer, explain or describe? How do you know?'",
+      "lookFor": "To answer the question How does an octopus stay safe?, with a clue such as the title is a question, or every paragraph gives one answer.",
+      "ifNotYet": "Point to the title and the question mark. Ask 'Is the title a question? Does the text answer it?' Then ask about the purpose again.",
+      "standards": ["RI.2.6"],
+      "milestone": "Names the author's main purpose and gives a clue from the text."
+    },
+    {
+      "id": "g2-r02-l02-c3",
+      "prompt": "Read the three purpose cards from Day 2 aloud. Ask: 'Which card answers a question, which explains how to do something, and which describes something?'",
+      "lookFor": "Why Is Snow White? answers a question; How to Feed a Goldfish explains how; The Old Oak Tree describes something.",
+      "ifNotYet": "Read one card at a time and ask 'Does it ask a question in the title? Does it give steps? Does it tell what something is like?'",
+      "standards": ["RI.2.6"],
+      "milestone": "Sorts short texts by the author's purpose."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-r02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Main topic, paragraph focus and the author's purpose",
+        "instructions_parent": "Your child reads paragraphs 2 and 4 of How Does an Octopus Stay Safe? aloud. Read each task aloud. Your child writes a few words on the line or circles a purpose card, using the cards printed before problem 7.",
+        "items": [
+          {"type": "passage", "part": "How Does an Octopus Stay Safe?"},
+          {"type": "problem", "text": "What is the main topic of How Does an Octopus Stay Safe?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What is paragraph 3 mostly about?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Wanjiru says paragraph 5 is mostly about suckers. Is that the whole focus? What is paragraph 5 mostly about?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Tomás watched a video where a fish swam right past an octopus. Which paragraph explains why?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "\"An octopus shoots away by pushing water out of its body.\" Which paragraph is this detail in, and what is that paragraph's focus?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why did the author write this text?", "answer": "lines", "lines": 1},
+          {"type": "info", "title": "Purpose cards", "visual": [{"kind": "card", "title": "Why Is Snow White?", "text": "Snow is made of tiny ice crystals. Light bounces off all their sides, so a pile of snow looks white."}, {"kind": "card", "title": "How to Feed a Goldfish", "text": "First, take a tiny pinch of fish food. Next, sprinkle it on top of the water. Then watch your fish eat. Feed it once or twice a day."}, {"kind": "card", "title": "The Old Oak Tree", "text": "The old oak tree in the park is taller than a house. Its bark is rough and gray, and its branches spread out wide like long arms."}]},
+          {"type": "choice", "text": "Read the three purpose cards. Which one answers a question?", "choices": ["Snow card", "Goldfish card", "Oak Tree card"]},
+          {"type": "choice", "text": "Which purpose card explains how to do something?", "choices": ["Snow card", "Goldfish card", "Oak Tree card"]},
+          {"type": "choice", "text": "Which purpose card describes something?", "choices": ["Snow card", "Goldfish card", "Oak Tree card"]},
+          {"type": "problem", "text": "Ife wants to write a text that describes her pet rabbit. Make up a title she could use.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read How Does an Octopus Stay Safe? together before this game. Your child names the main topic, the focus of each paragraph and the author's purpose.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "The main topic is what a whole text is about. Each paragraph has its own focus. And every author has a purpose: to answer, explain or describe.",
+        "show": {"picture": "octopus"}
+      },
+      {
+        "type": "choose",
+        "say": "What is the main topic of the whole text?",
+        "options": [{"text": "How octopuses squirt ink"}, {"text": "How an octopus stays safe"}, {"text": "Sharks and seals"}],
+        "answer": 1,
+        "hints": [
+          "The main topic fits over every paragraph, like an umbrella. Does ink fit over the paragraph about changing color?",
+          "Look at the title. What question does the whole text answer?"
+        ],
+        "praise": "Yes. Every paragraph tells one way an octopus stays safe."
+      },
+      {
+        "type": "choose",
+        "say": "What is the second paragraph mostly about?",
+        "options": [{"text": "Changing color to hide"}, {"text": "Squeezing into tiny spaces"}, {"text": "Grabbing food with suckers"}],
+        "answer": 0,
+        "hints": [
+          "The second paragraph starts with the word First. What trick does it tell about?",
+          "It says the skin can turn sandy brown or dark and bumpy. What is the skin doing?"
+        ],
+        "praise": "Right. That paragraph is all about changing color to hide in plain sight."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence belongs in the paragraph about ink?",
+        "options": [
+          {"text": "The dark cloud hides the octopus from its enemy."},
+          {"text": "An octopus has no bones at all."},
+          {"text": "Each arm is covered with suckers."}
+        ],
+        "answer": 0,
+        "hints": [
+          "The ink paragraph is about making a cloud. Which sentence is about a cloud?",
+          "No bones goes with squeezing, and suckers go with arms. Which one is left?"
+        ],
+        "praise": "Yes. A detail about the ink cloud fits the ink paragraph's focus."
+      },
+      {
+        "type": "order",
+        "say": "Put the octopus tricks in the order the paragraphs tell them.",
+        "items": [{"text": "Change color"}, {"text": "Squeeze into tiny spaces"}, {"text": "Squirt ink"}, {"text": "Use its arms"}],
+        "hints": [
+          "The paragraphs start with First, Second, Third and Last. What comes first?",
+          "First is color and Last is arms. Which comes second, squeezing or ink?"
+        ],
+        "praise": "You found the order of the paragraphs, one focus at a time."
+      },
+      {
+        "type": "choose",
+        "say": "What is the author's main purpose?",
+        "options": [
+          {"text": "To explain how to catch an octopus"},
+          {"text": "To describe what the ocean looks like"},
+          {"text": "To answer the question: how does an octopus stay safe?"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Look at the title. What kind of sentence is it?",
+          "The title asks a question, and every paragraph gives an answer. So what did the author want to do?"
+        ],
+        "praise": "Yes. The author wrote it to answer the question in the title."
+      },
+      {
+        "type": "sort",
+        "say": "Why did each author write? Sort the titles.",
+        "bins": [{"text": "To answer a question"}, {"text": "To explain how to do something"}],
+        "items": [
+          {"text": "Why Do Cats Purr?", "bin": 0},
+          {"text": "How to Make a Paper Boat", "bin": 1},
+          {"text": "Where Do Penguins Live?", "bin": 0},
+          {"text": "Steps to Plant a Seed", "bin": 1}
+        ],
+        "hints": [
+          "Does the title end with a question mark? Then the author wants to answer it.",
+          "Titles that start How to or Steps to teach you to do something."
+        ],
+        "praise": "Nice sorting. The title is a big clue to the author's purpose."
+      },
+      {
+        "type": "done",
+        "say": "You found the main topic, the focus of each paragraph and the author's purpose!",
+        "offscreen": "Pick an information book. Read one page and tell your grown-up what that paragraph is mostly about."
+      }
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "id": "g4-m07",
+  "number": 7,
+  "title": "Equal fractions and comparing fractions",
+  "theme": "Explain with drawings why multiplying the numerator and denominator by the same number makes an equivalent fraction, make and recognize equivalent fractions, then compare fractions with different numerators and denominators by using 1/2, a common denominator or a common numerator, always as parts of the same whole.",
+  "lessons": ["g4-m07-l01", "g4-m07-l02", "g4-m07-l03", "g4-m07-l04", "g4-m07-l05", "g4-m07-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g4-m07-check-01",
+      "prompt": "Draw a rectangle split into fifths with 3 shaded. Say: 'Use the drawing to show why 3/5 = 6/10. Then write the equation with the multiplying in it.'",
+      "lookFor": "Each fifth split into 2 pieces: 10 pieces with 6 shaded, the shaded amount unchanged, and 3/5 = (2 × 3)/(2 × 5) = 6/10.",
+      "ifNotYet": "Revisit g4-m07-l01. Play Fold and Write (in lesson 1) for a week, saying 'every part split, so both numbers multiply', then ask this item again on a new day.",
+      "standards": ["4.NF.A.1"],
+      "lessons": ["g4-m07-l01"]
+    },
+    {
+      "id": "g4-m07-check-02",
+      "prompt": "Write 3/8 and 5/6 on paper. Say: 'Which is greater? Write it with >, = or <, and explain it using 1/2.'",
+      "lookFor": "3/8 < 5/6, because 3/8 is less than half (half of 8 is 4) and 5/6 is more than half (half of 6 is 3).",
+      "ifNotYet": "Revisit g4-m07-l03. Play Closer to What? (in this unit's activities) for a week, then ask again.",
+      "standards": ["4.NF.A.2"],
+      "lessons": ["g4-m07-l03"]
+    },
+    {
+      "id": "g4-m07-check-03",
+      "prompt": "Write 2/3 = ?/12 and 3/4 = 75/? on paper. Say: 'Fill in the missing numbers. What did you multiply by?'",
+      "lookFor": "8 (multiply by 4) and 100 (multiply by 25).",
+      "ifNotYet": "Revisit g4-m07-l02. Play Equivalent Fraction Dominoes (in this unit's activities) for a week, naming the factor for every match, then ask again.",
+      "standards": ["4.NF.A.1"],
+      "lessons": ["g4-m07-l02"]
+    },
+    {
+      "id": "g4-m07-check-04",
+      "prompt": "Write 5/6 and 7/12 on paper. Say: 'Compare them with a common denominator. Write the comparison with a sign.'",
+      "lookFor": "5/6 = 10/12, and 10/12 > 7/12, so 5/6 > 7/12.",
+      "ifNotYet": "Revisit g4-m07-l04. Play Fraction War (in lesson 4) for a week, saying the common denominator for every win, then ask again.",
+      "standards": ["4.NF.A.2"],
+      "lessons": ["g4-m07-l04"]
+    },
+    {
+      "id": "g4-m07-check-05",
+      "prompt": "Say: 'Write three fractions that are equivalent to 1/4. Tell me how you made each one.'",
+      "lookFor": "Any three, such as 2/8, 3/12 and 25/100, each made by multiplying the top and the bottom by the same number.",
+      "ifNotYet": "Revisit g4-m07-l02. Make one chain of equivalent fractions a day for a week, starting from 1/2, 1/4 or 3/4, then ask again.",
+      "standards": ["4.NF.A.1"],
+      "lessons": ["g4-m07-l02"]
+    },
+    {
+      "id": "g4-m07-check-06",
+      "prompt": "Write 3/4 and 3/10 on paper. Say: 'Which is greater? Explain it with the size of the pieces.'",
+      "lookFor": "3/4 > 3/10. Both have 3 pieces, and fourths are much bigger pieces than tenths.",
+      "ifNotYet": "Revisit g4-m07-l05. Lay 1/4 and 1/10 strips side by side every day for a week and compare same-numerator pairs, then ask again.",
+      "standards": ["4.NF.A.2"],
+      "lessons": ["g4-m07-l05"]
+    },
+    {
+      "id": "g4-m07-check-07",
+      "prompt": "Write 8/12 on paper. Say: 'Is 8/12 equivalent to 2/3? Prove it with multiplication, and then with a drawing.'",
+      "lookFor": "Yes: 2/3 = (4 × 2)/(4 × 3) = 8/12, and a drawing of 2/3 with each third split into 4 pieces, or twelfths grouped in fours.",
+      "ifNotYet": "Revisit g4-m07-l01 and g4-m07-l02. Draw one pair a day for a week, circling groups of small pieces to make the bigger ones, then ask again.",
+      "standards": ["4.NF.A.1"],
+      "lessons": ["g4-m07-l01", "g4-m07-l02"]
+    },
+    {
+      "id": "g4-m07-check-08",
+      "prompt": "Say: 'Dev says 1/3 of a big pizza is more than 1/2 of a small pizza, so 1/3 > 1/2. Is Dev right?'",
+      "lookFor": "The first part can be true, because the big pizza is bigger, but 1/3 > 1/2 is not. Comparing the fractions only works when they are parts of the same whole, and for the same whole 1/3 < 1/2.",
+      "ifNotYet": "Revisit g4-m07-l06. Play Paper Pizza Shop (in lesson 6) for a week, comparing pieces of same-size and different-size circles, then ask again.",
+      "standards": ["4.NF.A.2"],
+      "lessons": ["g4-m07-l06"]
+    },
+    {
+      "id": "g4-m07-check-09",
+      "prompt": "Say: 'Lin walked 2/5 of a trail. Max walked 3/10 of the same trail. Who walked farther? Write the comparison with a sign.'",
+      "lookFor": "Lin. 2/5 = 4/10, and 4/10 > 3/10, so 2/5 > 3/10.",
+      "ifNotYet": "Revisit g4-m07-l04 and g4-m07-l06. Solve one comparison story a day for a week, drawing both fractions on same-length strips, then ask again.",
+      "standards": ["4.NF.A.2"],
+      "lessons": ["g4-m07-l04", "g4-m07-l06"]
+    },
+    {
+      "id": "g4-m07-check-10",
+      "prompt": "Say: 'Teddy says 2/4 = 4/6 because Teddy added 2 to the top and 2 to the bottom. Is Teddy right? Show me why.'",
+      "lookFor": "No. Adding the same number changes the amount: 2/4 is exactly half and 4/6 is more than half. Multiplying keeps the amount: 2/4 = (2 × 2)/(2 × 4) = 4/8.",
+      "ifNotYet": "Revisit g4-m07-l01. Draw 2/4 and 4/6 on same-size rectangles and compare, then split 2/4 to make an equivalent fraction. Ask again on a new day.",
+      "standards": ["4.NF.A.1"],
+      "lessons": ["g4-m07-l01"]
+    },
+    {
+      "id": "g4-m07-check-m1",
+      "prompt": "Write 7/10 and 68/100 on paper. Say: 'Write 7/10 as hundredths. Then tell me which is greater, with a sign.'",
+      "lookFor": "7/10 = 70/100, and 70/100 > 68/100, so 7/10 > 68/100. Does your child make the equivalent fraction first and then compare?",
+      "ifNotYet": "Revisit g4-m07-l02 and g4-m07-l04. Shade 7 columns on a 10 by 10 grid and count the squares, then shade 68. Do one tenths-and-hundredths pair a day for a week, then ask again.",
+      "standards": ["4.NF.A.1", "4.NF.A.2"],
+      "lessons": ["g4-m07-l02", "g4-m07-l04"]
+    },
+    {
+      "id": "g4-m07-check-m2",
+      "prompt": "Say: 'Two gardens are the same size. One is split into 4 equal beds, and 3 have carrots. The other is split into 12 equal beds, and 8 have beans. Draw both. Which crop covers more of its garden? Show why with your drawing and a sign.'",
+      "lookFor": "Carrots. The drawing splits each fourth into 3 beds, showing 3/4 = 9/12, and 9/12 > 8/12, so 3/4 > 8/12. Your child notes the gardens are the same size, so the comparison is fair.",
+      "ifNotYet": "Revisit g4-m07-l01 and g4-m07-l06. Draw two same-size rectangles together and split the first one's fourths into thirds. Tell one 'same whole' story a day for a week, then ask again.",
+      "standards": ["4.NF.A.1", "4.NF.A.2"],
+      "lessons": ["g4-m07-l01", "g4-m07-l06"]
+    }
+  ]
+}

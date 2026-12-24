@@ -1,0 +1,167 @@
+{
+  "id": "g8-l02-l04",
+  "order": 4,
+  "title": "Testing first guesses and learning academic words",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.8.4.d", "L.8.6"],
+  "objective": "Your child treats a first guess at a word's meaning as a hypothesis: they rate how sure they are, test the guess in the sentence, everywhere the word appears and in a dictionary, and keep, adjust or replace it. Through a history passage about how scholars learned to read Egyptian hieroglyphs, they learn and use general academic words such as hypothesis, assumption, corroborate and significant and subject words such as inscription, script and phonetic, and they keep adding words they choose themselves to a word log.",
+  "objectiveChild": "I can test my first guess at a word's meaning and change it when the evidence says so, and I can learn and use academic words on my own.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The reading passage from this lesson, printed or copied",
+    "About 30 dried beans or coins",
+    "Two highlighters in different colors",
+    "A student dictionary",
+    "A small notebook for a word log",
+    "Index cards",
+    "A marker",
+    "Colored pencils",
+    "A timer",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "hypothesis", "meaning": "An idea that might explain something and can be tested to see if it is true."},
+    {"word": "assumption", "meaning": "Something a person believes is true without checking or proving it."},
+    {"word": "corroborate", "meaning": "To support or confirm an idea with new evidence."},
+    {"word": "inscription", "meaning": "Words carved or written on something hard, such as stone, metal or a coin."},
+    {"word": "script", "meaning": "A system of written signs for a language; also the written lines of a play or movie."},
+    {"word": "phonetic", "meaning": "Standing for a sound of speech."}
+  ],
+  "prerequisites": ["g8-l02-l01", "g8-l02-l03"],
+  "checks": [
+    {
+      "id": "g8-l02-l04-c1",
+      "prompt": "Say: 'Your first guess for decree is a degree, like the degrees in an angle. Test it in this sentence from the passage: The Greek text explained that the message was a decree, an official order, issued by a council of priests. What went wrong, and what does decree mean?'",
+      "lookFor": "Your child sees that the guess fails in the sentence (priests don't issue an angle) and that decree was misread as the look-alike degree. The restatement after the comma gives the meaning: an official order from a ruler or a group in power. A dictionary check confirms it.",
+      "ifNotYet": "Ask your child to point to each letter of decree and of degree and say both slowly. Then ask, 'What does the sentence say right after the comma?' Practice with one more look-alike pair from the passage, such as inscription and description.",
+      "standards": ["L.8.4.d"],
+      "milestone": "Secure: the failed guess explained and a correct meaning given, with no hint."
+    },
+    {
+      "id": "g8-l02-l04-c2",
+      "prompt": "Say: 'Tell me how Champollion learned to read hieroglyphs. Use the words hypothesis, assumption and corroborate.'",
+      "lookFor": "All three words used correctly, for example: Scholars had a wrong assumption that every hieroglyph stood for an idea. Champollion's hypothesis was that the signs in royal names stood for sounds. When the signs for p, o and l appeared in both Ptolemy and Cleopatra, the match corroborated his hypothesis.",
+      "ifNotYet": "Ask about one word at a time: 'What did scholars believe without checking? That's their assumption. What idea did Champollion test? That's his hypothesis. What evidence supported it?' Then play Academic word talk show from the hands-on activities.",
+      "standards": ["L.8.6"],
+      "milestone": "Secure: all three words used correctly in an accurate explanation, with no hint."
+    },
+    {
+      "id": "g8-l02-l04-c3",
+      "prompt": "Say: 'Elaborate shows up twice this week. Scholars invented elaborate meanings for the signs. Your teacher asks you to elaborate on your answer. Give a first guess for each, with a number for how sure you are, then test both. Is it the same job and the same meaning?'",
+      "lookFor": "In the first sentence it describes meanings, an adjective: detailed and complicated. In the second it comes after to, a verb: to add more details or explain more fully. Your child tests each guess in its own sentence and may notice the different endings when spoken (ih-LAB-er-it, ih-LAB-uh-rayt).",
+      "ifNotYet": "Ask, 'In the first sentence, what is elaborate describing? In the second, what is it telling you to do?' Then look up elaborate in the dictionary together and match each meaning to its sentence.",
+      "standards": ["L.8.4.d"],
+      "milestone": "Secure: both jobs and meanings, tested in their sentences, with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-l02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Testing first guesses and learning academic words",
+        "instructions_parent": "Your child rereads the passage first. For 1 to 5, they write a first guess, a number from 1 to 5 for how sure they are, the test and a final meaning. In item 8, G means a general word used in many subjects and S a word used mostly in one subject.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "info", "text": "For 1 to 5, write a first guess, how sure you are from 1 to 5, the test, and a final meaning."},
+          {"type": "problem", "text": "The museum displays artifacts from the ancient city, including clay pots, coins and a bronze mirror. Your first guess for artifacts is paintings. Test it.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "The inscription on the old bell gave the year it was made and the name of the town. Your first guess for inscription is a doctor's note for medicine. What went wrong, and what does inscription mean?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Because so many people tried and failed, the decipherment of the stone took more than twenty years after it was found. Your first guess for decipherment is the act of breaking something. Test it.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "The scientist's hypothesis was that the plants given more light would grow faster. After six weeks, the measurements corroborated it. Make and test a guess for corroborated.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Scholars could not check the elaborate meanings they invented for the signs. Your first guess for elaborate is simple. Test it.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Use hypothesis and assumption in one or two sentences about a detective solving a mystery.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a word family for signify: three or more related words.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Mark each word G or S: conclusion, cartouche, significant, papyrus, evidence, pharaoh.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Use significant in a sentence about a sports team and in a sentence about science.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Explain, in three or four sentences, why the Rosetta Stone was the key to reading hieroglyphs. Use at least three of these words correctly: inscription, script, decipher, hypothesis, corroborate, significant.", "answer": "lines", "lines": 5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "A first guess is a hypothesis. Rate how sure you are, test it in the sentence and everywhere the word appears, check a reference, then decide.", "show": {"text": "Guess. Rate it from 1 to 5. Test in the sentence. Test everywhere the word appears. Check a reference. Keep, adjust or replace."}},
+      {
+        "type": "order",
+        "say": "Put the steps for testing a first guess in order.",
+        "items": [
+          {"text": "Make a first guess from clues and rate how sure you are."},
+          {"text": "Put the guess in the sentence and reread."},
+          {"text": "Try the guess everywhere the word appears."},
+          {"text": "Check a dictionary or glossary."},
+          {"text": "Keep, adjust or replace your meaning."}
+        ],
+        "hints": ["You need a guess before you can test it. What comes first?", "Test in the text before you open the dictionary, and decide only at the end."],
+        "praise": "Yes. Guess, test in the text, check a reference, then decide."
+      },
+      {
+        "type": "choose",
+        "say": "Rafi knows script as the lines an actor reads. Then he reads: The stone's message was carved in three scripts: hieroglyphs, Demotic and Greek. Which meaning fits here?",
+        "options": [{"text": "the lines that actors learn for a play"}, {"text": "a system of written signs, a way of writing"}, {"text": "a set of instructions for a computer"}],
+        "answer": 1,
+        "hints": ["Put the actor meaning in the sentence. Were actors carving lines into a stone?", "Hieroglyphs, Demotic and Greek are three ways of writing. Which choice says that?"],
+        "praise": "Right. You tested the meaning you knew and found a better one."
+      },
+      {
+        "type": "choose",
+        "say": "Maya guessed that decipher means to destroy. Test it: For more than 1,400 years, no one could decipher hieroglyphs, though scholars studied the signs closely. What went wrong?",
+        "options": [{"text": "Destroy doesn't fit. Scholars were studying the signs, so decipher means to work out the meaning of a code or hard writing."}, {"text": "Destroy fits, because the stone was broken at the corners."}, {"text": "The guess was right, because scholars wanted to get rid of the signs."}],
+        "answer": 0,
+        "hints": ["Put destroy in the sentence. Were scholars trying to destroy the signs?", "Scholars studied the signs closely but couldn't read them. What were they trying to do?"],
+        "praise": "Yes. The guess failed the test, so you replaced it."
+      },
+      {
+        "type": "choose",
+        "say": "If Champollion was right, the names Ptolemy and Cleopatra should share the signs for p, o and l. They did, and the match corroborated his idea. What does corroborated mean?",
+        "options": [{"text": "proved wrong"}, {"text": "kept secret"}, {"text": "supported or confirmed"}],
+        "answer": 2,
+        "hints": ["Was the match good news or bad news for Champollion's idea?", "The signs matched, just as he predicted. What does evidence that matches a prediction do?"],
+        "praise": "Right. The matching signs supported his hypothesis."
+      },
+      {
+        "type": "sort",
+        "say": "Some academic words are useful in many subjects. Others belong mostly to one. Sort them.",
+        "bins": [{"text": "Useful in many subjects"}, {"text": "Mostly one subject"}],
+        "items": [
+          {"text": "hypothesis", "bin": 0},
+          {"text": "assumption", "bin": 0},
+          {"text": "significant", "bin": 0},
+          {"text": "corroborate", "bin": 0},
+          {"text": "hieroglyph", "bin": 1},
+          {"text": "cartouche", "bin": 1},
+          {"text": "pharaoh", "bin": 1},
+          {"text": "papyrus", "bin": 1}
+        ],
+        "hints": ["Could you use the word in science, history and English class? Then it is useful in many subjects.", "Hieroglyph, cartouche, pharaoh and papyrus are mostly about ancient Egypt."],
+        "praise": "Great sorting. General words travel; subject words stay mostly at home."
+      },
+      {
+        "type": "choose",
+        "say": "For centuries, scholars made a mistaken assumption: that every hieroglyph was a picture of an idea and never stood for a sound. What is an assumption?",
+        "options": [{"text": "something believed to be true without proof"}, {"text": "a fact that has been carefully proved"}, {"text": "a kind of ancient alphabet"}],
+        "answer": 0,
+        "hints": ["Was the scholars' belief right or wrong? Had they checked it?", "They believed it for centuries without proving it. Which choice describes that?"],
+        "praise": "Yes. An assumption is believed without being checked, and this one was wrong."
+      },
+      {
+        "type": "choose",
+        "say": "Champollion showed that many hieroglyphs are phonetic. In Ptolemy's name, the sign of a lion stood for the sound l. What does phonetic mean?",
+        "options": [{"text": "showing an animal"}, {"text": "standing for a sound of speech"}, {"text": "very old and hard to read"}],
+        "answer": 1,
+        "hints": ["What did the lion sign stand for in the name?", "The lion stood for the sound l. Phon means sound, as in telephone."],
+        "praise": "Right. Phonetic signs stand for sounds."
+      },
+      {
+        "type": "choose",
+        "say": "Your first guess for significant is large in size. Test it: The decipherment was significant, because scholars could at last read thousands of Egyptian texts. Which meaning passes the test?",
+        "options": [{"text": "large in size"}, {"text": "made of stone"}, {"text": "important, with a big effect"}],
+        "answer": 2,
+        "hints": ["Was the decipherment big like a building, or big in what it led to?", "It let scholars read thousands of texts. What does that make it?"],
+        "praise": "Yes. You adjusted your guess: significant means important."
+      },
+      {"type": "done", "say": "You tested your guesses like a scientist and used academic words like a historian!", "offscreen": "Add two words to the word log this week that your child chose on their own, each marked G or S, with a word family and a new sentence."}
+    ]
+  }
+}

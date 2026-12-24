@@ -1,0 +1,56 @@
+# Learn it yourself first
+
+Fold a sheet of paper in half 42 times, if you could, and it would be thick enough to reach the Moon. Doubling is that powerful. Exponents are how we write down growth like that without running out of paper.
+
+## The big idea in plain words
+
+An exponent counts how many times a number is used as a factor. 2⁵ is 2 × 2 × 2 × 2 × 2. The 2 is the **base**, and the 5 is the **exponent**.
+
+People memorize rules for these and then mix them up. You don't need to memorize them. **Write out the factors and count.**
+
+- 2³ × 2⁴ is three 2s and then four more. That's seven: 2⁷. Multiply powers with the same base and you add the exponents.
+- 5⁶ ÷ 5⁴ is six 5s with four of them cancelled. Two are left: 5². Divide and you subtract.
+- (3²)⁴ is a pair of 3s, four times over. That's eight: 3⁸. Here you multiply.
+
+Now for the odd ones. What could 2⁰ mean? Look at the pattern 8, 4, 2, which is 2³, 2², 2¹. Each step divides by 2. The next step gives 1, so 2⁰ = 1. Keep going: 2⁻¹ = 1/2 and 2⁻² = 1/4. A **negative exponent** doesn't make a negative number. It makes a small one, a fraction.
+
+A **root** goes the other way. If x² = 49, then x is 7 or −7. If x³ = 64, then x is 4. Only one answer this time, because a negative cubed stays negative.
+
+Last comes **scientific notation**, which is made for enormous and tiny numbers. You write a number from 1 up to 10, times a power of 10. So 45,000 is 4.5 × 10⁴, and 0.003 is 3 × 10⁻³. The exponent tells you the size at a glance. That's why scientists read it first.
+
+## See it worked
+
+**6² ÷ 6⁵.** "Two 6s on top, five on the bottom. Two pairs cancel, and three 6s are left on the bottom. So it's 1/6³, or 1/216. With the rule: 2 − 5 = −3, and 6⁻³ is the same thing. Good, they agree."
+
+**(3 × 10⁵) × (4 × 10³).** "I can multiply in any order. 3 × 4 = 12. And 10⁵ × 10³ = 10⁸. That's 12 × 10⁸. But 12 is too big for the front, since it has to be less than 10. 12 is 1.2 × 10, so one more 10 joins the others: 1.2 × 10⁹."
+
+**(6 × 10⁴) + (5 × 10³).** "Adding is different. These are 6 ten-thousands and 5 thousands, like 6 dimes and 5 pennies. I need one kind of coin. 6 × 10⁴ is 60 × 10³. So 60 + 5 = 65 thousands, which is 6.5 × 10⁴. Check: 60,000 + 5,000 = 65,000. Yes."
+
+## Words you'll hear
+
+- **power**: a number written with a base and an exponent, such as 2⁵
+- **base and exponent**: the number being multiplied, and how many times
+- **reciprocal**: one over a number; the reciprocal of 8 is 1/8
+- **square root and cube root**: the number used twice, or three times, to make a given number
+- **scientific notation**: a number from 1 up to (not including) 10, times a power of 10
+- **coefficient**: the front part in scientific notation
+- **standard form**: the number written out with all its digits
+- **E notation**: how calculators show it; 4.8E7 means 4.8 × 10⁷
+
+## What children get wrong, and why
+
+- **Making the answer negative.** They read 2⁻³ as −8. A minus sign has always meant "below zero", so it's a fair guess. Go down the pattern 4, 2, 1, 1/2, 1/4: it shrinks and never crosses zero.
+- **Multiplying the bases as well.** 3² × 3⁴ becomes 9⁶. It looks like a multiplication, so everything gets multiplied. Write out the 3s. There are six of them, and they're still 3s.
+- **Adding exponents in an addition problem.** The rule about adding exponents is for *multiplying*. Ask them to write both numbers out in full and see.
+
+## Try it yourself
+
+1. What is 2³ × 2², as a power and as a plain number?
+2. What is 4⁻²?
+3. How many times as large is 8 × 10⁷ as 2 × 10³?
+
+**Answers:** 1. 2⁵, which is 32. Check: 8 × 4 = 32. 2. 1/16. 3. Divide: 8 ÷ 2 = 4 and 10⁷ ÷ 10³ = 10⁴. So 4 × 10⁴, or 40,000 times as large.
+
+## Where this fits
+
+Your child used small exponents and powers of 10 in Grades 5 and 6. Square roots come back this year with right triangles, and the exponent rules come back in high school algebra. If a rule slips, don't recite it. Try it with tiny numbers, such as 2² × 2³, and count.

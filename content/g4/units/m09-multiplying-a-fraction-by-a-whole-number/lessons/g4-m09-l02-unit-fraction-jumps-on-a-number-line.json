@@ -1,0 +1,160 @@
+{
+  "id": "g4-m09-l02",
+  "order": 2,
+  "title": "Unit fraction jumps on a number line",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NF.B.4.a", "MP2"],
+  "objective": "Your child shows a fraction as equal jumps of a unit fraction on a number line: 7 jumps of 1/3 from 0 land on 7/3, so 7/3 = 7 × 1/3. They find which jumps land on whole numbers (6/3 = 6 × 1/3 = 2), how many jumps reach a whole number, and which two whole numbers a fraction greater than 1 lies between.",
+  "objectiveChild": "I can jump by a unit fraction on a number line and write where I land as a multiplication.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Painter's tape or a long paper strip",
+    "A tape measure or meter stick",
+    "A marker",
+    "A small toy for each player",
+    "A sticky note",
+    "Two dice",
+    "A ruler marked in quarter inches",
+    "Index cards",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "number line", "meaning": "A line with numbers in order, evenly spaced, where every point stands for a number."},
+    {"word": "unit fraction", "meaning": "A fraction with 1 on top, such as 1/3. On a number line it is the length of one small jump."},
+    {"word": "whole number", "meaning": "A counting number or zero: 0, 1, 2, 3 and so on."},
+    {"word": "between", "meaning": "In the space after one number and before the next. 7/3 is between 2 and 3."}
+  ],
+  "prerequisites": ["g4-m09-l01"],
+  "checks": [
+    {
+      "id": "g4-m09-l02-c1",
+      "prompt": "Draw a number line from 0 to 3 with every third marked. Say: 'Start at 0 and jump 1/3 seven times. Where do you land? Write it as a multiplication, and tell me which two whole numbers it is between.'",
+      "lookFor": "7/3 = 7 × 1/3, between 2 and 3.",
+      "ifNotYet": "Jump a toy along the line together, saying '1 third, 2 thirds, 3 thirds is 1...'. Write the fraction at every mark. Ask again on a new day with 5 jumps of 1/4.",
+      "standards": ["4.NF.B.4.a"],
+      "milestone": "All checks right on one day, with the multiplication written."
+    },
+    {
+      "id": "g4-m09-l02-c2",
+      "prompt": "Say: 'How many jumps of 1/5 does it take to get from 0 to 2? Write where you land as a fraction and as a multiplication.'",
+      "lookFor": "10 jumps: 10/5 = 10 × 1/5 = 2, because 5 fifths make each whole.",
+      "ifNotYet": "Draw 0 to 2 and mark fifths together. Count the jumps to 1 first, then on to 2. Ask again with 1/4 jumps to 3.",
+      "standards": ["4.NF.B.4.a"],
+      "milestone": "All checks right on one day, with the multiplication written."
+    },
+    {
+      "id": "g4-m09-l02-c3",
+      "prompt": "Write 9/4 on paper. Say: 'Which two whole numbers is 9/4 between? How do you know?'",
+      "lookFor": "Between 2 and 3: 8/4 = 2, so 9/4 is one fourth past 2.",
+      "ifNotYet": "Mark fourths on a line from 0 to 3 and jump 9 fourths together, writing each landing. Ask 'Which landings are whole numbers?' Ask again on a new day with 11/4.",
+      "standards": ["4.NF.B.4.a"],
+      "milestone": "All checks right on one day, with the multiplication written."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m09-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Unit fraction jumps on a number line",
+        "instructions_parent": "Your child draws the jumps on each number line, then writes the answer in the box or on the line. The tick marks are already in place, so they count jumps from 0.",
+        "items": [
+          {"type": "problem", "text": "A frog hops 1/4 of a meter each jump. It starts at 0 and jumps three times. Where does it land? Write it as a multiplication.", "answer": "box", "box_width": 1.8, "visual": {"kind": "number-line", "from": 0, "to": 1, "denominator": 4, "labels": "wholes"}},
+          {"type": "problem", "text": "Start at 0 and jump 1/6 five times. Where do you land?", "answer": "box", "visual": {"kind": "number-line", "from": 0, "to": 1, "denominator": 6, "labels": "wholes"}},
+          {"type": "problem", "text": "Tariq's pencil mark is at 7/8 of an inch on a ruler marked in eighths. How many jumps of 1/8 from 0 is that?", "answer": "box", "visual": {"kind": "number-line", "from": 0, "to": 1, "denominator": 8, "labels": "wholes", "marks": [0.875]}},
+          {"type": "problem", "text": "How many jumps of 1/3 reach 2? Write where you land as a fraction.", "answer": "box", "box_width": 1.8, "visual": {"kind": "number-line", "from": 0, "to": 2, "denominator": 3, "labels": "wholes"}},
+          {"type": "problem", "text": "Each lap of a pool is 1/10 of a kilometer. How many laps make 1 kilometer?", "answer": "box", "visual": {"kind": "number-line", "from": 0, "to": 1, "denominator": 10, "labels": "wholes"}},
+          {"type": "problem", "text": "Write where 9 jumps of 1/4 land, as a multiplication. Which two whole numbers is it between?", "answer": "lines", "lines": 1, "visual": {"kind": "number-line", "from": 0, "to": 3, "denominator": 4, "labels": "wholes"}},
+          {"type": "problem", "text": "Which two whole numbers is 13/5 between?", "answer": "box", "box_width": 1.8, "visual": {"kind": "number-line", "from": 0, "to": 3, "denominator": 5, "labels": "wholes"}},
+          {"type": "problem", "text": "Which of these land on a whole number: 9/3, 10/3, 12/4, 7/2?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Lucía walks a 3 meter balance beam in steps of 1/6 of a meter. How many steps does it take?", "answer": "box", "visual": {"kind": "number-line", "from": 0, "to": 3, "denominator": 6, "labels": "wholes"}},
+          {"type": "problem", "text": "Omar says 11 jumps of 1/4 land between 11 and 12. Is Omar right? Explain.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Start at 0 and jump 1/3 at a time. After 7 jumps you land on 7/3. So 7/3 = 7 × 1/3, and 6/3 is the whole number 2.", "show": [{"text": "0, 1/3, 2/3, 3/3, 4/3, 5/3, 6/3, 7/3"}, {"text": "7/3 = 7 × 1/3"}]},
+      {
+        "type": "choose",
+        "say": "Start at 0 and make 5 jumps of 1/4. Where do you land?",
+        "options": [{"text": "5/4"}, {"text": "4/5"}, {"text": "1/20"}],
+        "answer": 0,
+        "hints": [
+          "Each jump is one fourth. Count the jumps in fourths.",
+          "1 fourth, 2 fourths, 3 fourths... What fraction do you say on the fifth jump?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You land on 8/6. How many jumps of 1/6 did you make?",
+        "options": [{"text": "6"}, {"text": "8"}, {"text": "14"}],
+        "answer": 1,
+        "hints": [
+          "Each jump adds one sixth. How many sixths are in 8/6?",
+          "The numerator counts the jumps. Read the top number."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "There are 4 fourths in each whole. How many jumps of a fourth reach 3 wholes?",
+        "a": 3,
+        "b": 4,
+        "op": "×",
+        "options": [7, 12, 16],
+        "answer": 12,
+        "hints": [
+          "How many jumps of one fourth reach 1 whole?",
+          "Count by 4s, once for each whole."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "7/3 is between which two whole numbers?",
+        "options": [{"text": "7 and 8"}, {"text": "1 and 2"}, {"text": "2 and 3"}],
+        "answer": 2,
+        "hints": [
+          "How many thirds make 1? How many make 2?",
+          "6/3 is the whole number 2. Is 7/3 a little more or a little less?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which fraction lands exactly on the whole number 2?",
+        "options": [{"text": "6/4"}, {"text": "8/4"}, {"text": "2/4"}],
+        "answer": 1,
+        "hints": [
+          "How many fourths make 1 whole?",
+          "4 fourths make 1. How many fourths make two wholes?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which multiplication tells where 11 jumps of 1/8 land?",
+        "options": [{"text": "11 × 1/8"}, {"text": "8 × 1/11"}, {"text": "11 × 8"}],
+        "answer": 0,
+        "hints": [
+          "How many jumps? What size is each jump?",
+          "Write the number of jumps times the size of one jump."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these landing spots in order from least to greatest.",
+        "items": [{"text": "3/8"}, {"text": "5/8"}, {"text": "9/8"}, {"text": "12/8"}],
+        "hints": [
+          "All of them are eighths. Which one takes the fewest jumps of 1/8?",
+          "The more jumps of one eighth, the farther along the line. Order them by the numerators."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You jumped by unit fractions and wrote where you landed as a multiplication.",
+        "offscreen": "Draw a number line from 0 to 2 in sixths. Ask a grown-up to pick a number of jumps, then tell them where they land."
+      }
+    ]
+  }
+}

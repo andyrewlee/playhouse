@@ -1,0 +1,218 @@
+{
+  "id": "g1-r02",
+  "number": 31,
+  "title": "Reading to learn",
+  "theme": "Asking questions about facts, main topics and key details, how ideas connect, new words, text features, pictures and words, an author's reasons, and comparing two texts on one topic.",
+  "lessons": [
+    "g1-r02-l01",
+    "g1-r02-l02",
+    "g1-r02-l03",
+    "g1-r02-l04",
+    "g1-r02-l05",
+    "g1-r02-l06",
+    "g1-r02-l07"
+  ],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g1-r02-check-01",
+      "prompt": "Read All About Snails together. Then ask: 'What is this whole text mostly about? How do you know?'",
+      "lookFor": "Snails, with a reason such as 'every part tells about snails' or 'the title and headings are all about snails'.",
+      "ifNotYet": "Revisit g1-r02-l02. After each information book this week, ask 'What was it mostly about?' and check each page together. Then redo this standard's items on a new day.",
+      "standards": ["RI.1.2"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r02-l02"]
+    },
+    {
+      "id": "g1-r02-check-02",
+      "prompt": "Ask: 'Use the contents. Which part would tell you what snails eat? What page is it on?'",
+      "lookFor": "What Snails Eat, page 3; your child goes straight to the contents.",
+      "ifNotYet": "Revisit g1-r02-l05. Play Library feature hunt with a few information books. Then redo this standard's items on a new day.",
+      "standards": ["RI.1.5"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r02-l05"]
+    },
+    {
+      "id": "g1-r02-check-03",
+      "prompt": "Ask: 'When does a snail pull its body into its shell? Show me the words that tell you.'",
+      "lookFor": "When it is scared or when the air is too dry; your child points to that sentence.",
+      "ifNotYet": "Revisit g1-r02-l01. After each information text this week, ask one when and one why question and look back for the answer together. Then redo this standard's items on a new day.",
+      "standards": ["RI.1.1"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r02-l01", "g1-r02-l02"]
+    },
+    {
+      "id": "g1-r02-check-04",
+      "prompt": "Show the check picture. Ask: 'Use the picture and the words to tell me about a snail's feelers.'",
+      "lookFor": "A snail has four feelers on its head, and its eyes are on the tips of the two long ones (the dots in the picture); your child uses both the picture and the words.",
+      "ifNotYet": "Revisit g1-r02-l06. Before reading each page of an information book, talk about the picture, then read the words and put the two together. Then redo this standard's items on a new day.",
+      "standards": ["RI.1.7"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r02-l06"]
+    },
+    {
+      "id": "g1-r02-check-05",
+      "prompt": "Point to the word damp in the part Slow and Slimy. Ask: 'What does damp mean? How did you figure it out?'",
+      "lookFor": "A little bit wet, with a clue such as 'you see more snails after it rains' or the glossary.",
+      "ifNotYet": "Revisit g1-r02-l04. Play the blorp game with made-up words, then look for clue words in real sentences. Then redo this standard's items on a new day.",
+      "standards": ["RI.1.4"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r02-l04"]
+    },
+    {
+      "id": "g1-r02-check-06",
+      "prompt": "Ask: 'How is a snail's slime connected to the way it moves?'",
+      "lookFor": "The snail's foot makes slime, and the slime helps it slide along the ground.",
+      "ifNotYet": "Revisit g1-r02-l03. Play the Because and so chain game, then find because and so in a short information text. Then redo this standard's items on a new day.",
+      "standards": ["RI.1.3"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r02-l03"]
+    },
+    {
+      "id": "g1-r02-check-07",
+      "prompt": "Ask: 'The author says a shell is a very good home for a snail. What reasons does the author give?'",
+      "lookFor": "Two of: it keeps the snail safe from birds; it keeps the snail's soft body from drying out; the snail carries it everywhere, so it never has to leave home.",
+      "ifNotYet": "Revisit g1-r02-l07. Read the shell paragraph again and ask 'Does this sentence tell why a shell is a good home?' for each sentence. Then redo this standard's items on a new day.",
+      "standards": ["RI.1.8"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r02-l07"]
+    },
+    {
+      "id": "g1-r02-check-08",
+      "prompt": "Ask: 'What does the picture show you that the words don't tell? What do the words tell you that the picture can't show?'",
+      "lookFor": "From the picture: the brown striped shell, the green leaf, the shiny trail or the raindrops. From the words: what snails eat, that they have tiny teeth, or that they hide when it is too dry.",
+      "ifNotYet": "Revisit g1-r02-l06. Play Camera robot, word robot with any picture book page. Then redo this standard's items on a new day.",
+      "standards": ["RI.1.6"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r02-l06"]
+    },
+    {
+      "id": "g1-r02-check-09",
+      "prompt": "Read How to Watch a Snail together. Ask: 'How are All About Snails and How to Watch a Snail the same? How are they different?'",
+      "lookFor": "Same: both are about snails. Different: All About Snails gives facts under headings; How to Watch a Snail gives numbered steps to follow and a You need list.",
+      "ifNotYet": "Revisit g1-r02-l07. Compare two books on one topic with the same and different circles. Then redo this standard's items on a new day.",
+      "standards": ["RI.1.9"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r02-l07"]
+    },
+    {
+      "id": "g1-r02-check-10",
+      "prompt": "Ask your child to read the part A Home on Its Back aloud.",
+      "lookFor": "Reads the part with your help on no more than a few words, and the reading makes sense.",
+      "ifNotYet": "Revisit g1-r02-l01 and g1-r02-l04. Take turns reading paragraphs of a short information text every day this week. Then redo this standard's items on a new day.",
+      "standards": ["RI.1.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r02-l01", "g1-r02-l04"]
+    },
+    {
+      "id": "g1-r02-check-11",
+      "prompt": "Ask: 'What do most snails eat?'",
+      "lookFor": "Plants: leaves, flowers and fruit.",
+      "ifNotYet": "Revisit g1-r02-l01. Use the question cards with an information book and look back for each answer. Then redo this standard's items on a new day.",
+      "standards": ["RI.1.1"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r02-l01", "g1-r02-l02"]
+    },
+    {
+      "id": "g1-r02-check-12",
+      "prompt": "Say: 'Retell All About Snails. Tell me the main topic and three key details.'",
+      "lookFor": "Snails, and three key details such as: they carry a shell home; they move on one foot that makes slime; they like damp places; they have feelers with eyes; they eat plants.",
+      "ifNotYet": "Revisit g1-r02-l02. Use the topic umbrella and detail cards to retell an information text each day. Then redo this standard's items on a new day.",
+      "standards": ["RI.1.2"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r02-l02"]
+    },
+    {
+      "id": "g1-r02-check-13",
+      "prompt": "Point to the bold word slime. Ask: 'Where can you look to find what slime means? What does it say?'",
+      "lookFor": "The glossary at the end: a wet, slippery goo.",
+      "ifNotYet": "Revisit g1-r02-l05. Find bold words in an information book and look each one up in its glossary together. Then redo this standard's items on a new day.",
+      "standards": ["RI.1.5"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r02-l05"]
+    },
+    {
+      "id": "g1-r02-check-14",
+      "prompt": "Ask: 'Why do you see more snails after it rains? How are the rain and the snails connected?'",
+      "lookFor": "Snails like damp places, and rain makes the ground damp, so more snails come out.",
+      "ifNotYet": "Revisit g1-r02-l03. Make a two-card chain (rain, snails) and ask what links them, then find the sentence together. Then redo this standard's items on a new day.",
+      "standards": ["RI.1.3"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r02-l03"]
+    },
+    {
+      "id": "g1-r02-check-15",
+      "prompt": "Point to 'They munch on leaves'. Ask: 'What does munch mean? What question could you ask to figure it out?'",
+      "lookFor": "Eat or chew, with a question such as 'What is this part about?' (what snails eat) or 'What words are near it?'",
+      "ifNotYet": "Revisit g1-r02-l04. When you meet a new word in any book, ask 'What words are near it?' together. Then redo this standard's items on a new day.",
+      "standards": ["RI.1.4"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r02-l04"]
+    },
+    {
+      "id": "g1-r02-check-16",
+      "prompt": "Ask: 'Where did you learn that snails have tiny teeth: from the picture or the words? Where did you learn what color this snail's shell is?'",
+      "lookFor": "Teeth from the words; the shell's color from the picture.",
+      "ifNotYet": "Revisit g1-r02-l06. Cover the pictures of an information book page, read the words, then uncover the picture and talk about what it added. Then redo this standard's items on a new day.",
+      "standards": ["RI.1.6"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r02-l06"]
+    },
+    {
+      "id": "g1-r02-check-17",
+      "prompt": "Ask: 'Use the picture and the words to tell me how a snail moves.'",
+      "lookFor": "It moves on one big flat foot that makes slime and slides along (words), leaving a shiny trail behind it (picture).",
+      "ifNotYet": "Revisit g1-r02-l06. Make the Life cycle wheel or describe any information book picture using one picture fact and one word fact. Then redo this standard's items on a new day.",
+      "standards": ["RI.1.7"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r02-l06"]
+    },
+    {
+      "id": "g1-r02-check-18",
+      "prompt": "Ask: 'In How to Watch a Snail, the author says to put the snail back where you found it. What reasons does the author give?'",
+      "lookFor": "It is the snail's home, and the snail can find food and damp places there.",
+      "ifNotYet": "Revisit g1-r02-l07. Read a short sign or note together and ask 'What does it want us to do? Why?' Then redo this standard's items on a new day.",
+      "standards": ["RI.1.8"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r02-l07"]
+    },
+    {
+      "id": "g1-r02-check-19",
+      "prompt": "Ask: 'Both snail texts talk about rain. What does each one say about it?'",
+      "lookFor": "All About Snails says snails like damp places, so you see more after it rains; How to Watch a Snail says to look for a snail after a rain.",
+      "ifNotYet": "Revisit g1-r02-l07. Put two texts side by side and look for the same word in each, then talk about what each one says. Then redo this standard's items on a new day.",
+      "standards": ["RI.1.9"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r02-l07"]
+    },
+    {
+      "id": "g1-r02-check-20",
+      "prompt": "Ask your child to read the steps of How to Watch a Snail aloud.",
+      "lookFor": "Reads the six steps with your help on no more than a few words, and the reading makes sense.",
+      "ifNotYet": "Revisit g1-r02-l01 and g1-r02-l04. Read a recipe or a set of steps together each day this week, taking turns. Then redo this standard's items on a new day.",
+      "standards": ["RI.1.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r02-l01", "g1-r02-l04"]
+    },
+    {
+      "id": "g1-r02-check-m1",
+      "prompt": "Cover the text and show only the headings and the contents. Ask: 'Just from these, what do you think the whole text is about? Now uncover one part and tell me its key detail.'",
+      "lookFor": "Snails, because every heading is about a snail; then a key detail from the part your child picks, such as 'a snail moves on one foot that makes slime'. Watch for: does your child use the headings to name the main topic?",
+      "ifNotYet": "Revisit g1-r02-l02 and g1-r02-l05. With any information book, read only the contents and headings first and guess the main topic, then check with the words. Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["RI.1.2", "RI.1.5"],
+      "lessons": ["g1-r02-l02", "g1-r02-l05"]
+    },
+    {
+      "id": "g1-r02-check-m2",
+      "prompt": "Point to the word feeler in the text and to the feelers in the picture. Ask: 'Use the words near it and the picture to tell me what a feeler is.'",
+      "lookFor": "A soft, bendy part on a snail's head; the snail has four, with eyes on the tips of the two long ones. Watch for: does your child use both the clue words and the picture?",
+      "ifNotYet": "Revisit g1-r02-l04 and g1-r02-l06. When you meet a new word in an information book, look for clues in the sentence and in the picture. Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["RI.1.4", "RI.1.7"],
+      "lessons": ["g1-r02-l04", "g1-r02-l06"]
+    }
+  ]
+}

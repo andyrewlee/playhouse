@@ -1,0 +1,86 @@
+{
+  "id": "g8-s01",
+  "number": 60,
+  "title": "Earth in space",
+  "theme": "Where are we? Model the sun, Earth and moon to explain phases, eclipses and seasons, find out how gravity keeps everything in orbit, and shrink the solar system with real data until you can walk it.",
+  "lessons": ["g8-s01-l01", "g8-s01-l02", "g8-s01-l03", "g8-s01-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g8-s01-check-01",
+      "prompt": "Say: 'It's a first quarter moon tonight, so half of it looks lit. Draw the sun, Earth and moon from above and show me why.'",
+      "lookFor": "The moon is a quarter of the way around from the line between Earth and the sun. The half facing the sun is lit, and from Earth we see half of that lit part.",
+      "ifNotYet": "Revisit g8-s01-l01. Go around once with the ball and lamp each evening, stopping only at the four main phases and drawing one from above each time.",
+      "standards": ["MS-ESS1-1"],
+      "lessons": ["g8-s01-l01"]
+    },
+    {
+      "id": "g8-s01-check-02",
+      "prompt": "Say: 'Someone tells you it's hot in July because Earth is close to the sun then. Give me two facts that show they're wrong, and then the real reason.'",
+      "lookFor": "Two facts such as: Earth is farthest from the sun in July, and Australia has winter in July. The reason is tilt: the sun is higher, so its light is less spread out, and the days are longer.",
+      "ifNotYet": "Revisit g8-s01-l02. Trace the straight and slanted beams again, work out the light for each square, and have your child explain it to someone new.",
+      "standards": ["MS-ESS1-1"],
+      "lessons": ["g8-s01-l02"]
+    },
+    {
+      "id": "g8-s01-check-03",
+      "prompt": "Say: 'A moon goes around a planet in a circle. At this exact moment, the planet vanishes. Draw where the moon goes, and tell me why.'",
+      "lookFor": "A straight line in the direction it was moving. Gravity was bending its path, and now nothing does.",
+      "ifNotYet": "Revisit g8-s01-l03. Roll the marble around the cut plate and draw its path after the gap, once a day for three days.",
+      "standards": ["MS-ESS1-2"],
+      "lessons": ["g8-s01-l03"]
+    },
+    {
+      "id": "g8-s01-check-04",
+      "prompt": "Say: 'I'm building a model where 1 centimeter stands for 5,000 kilometers. Mars is about 6,800 kilometers across and the sun is about 1,392,000. How wide is each one in my model?'",
+      "lookFor": "Mars is about 1.4 centimeters (6,800 ÷ 5,000 = 1.36) and the sun is about 278 centimeters, nearly 3 meters.",
+      "ifNotYet": "Revisit g8-s01-l04. Pick a new scale each day and shrink just one object, asking 'how many of these fit in it?' before dividing.",
+      "standards": ["MS-ESS1-3"],
+      "lessons": ["g8-s01-l04"]
+    },
+    {
+      "id": "g8-s01-check-05",
+      "prompt": "Say: 'There's a new moon every month. Why isn't there a solar eclipse every month? Show me with a ball.'",
+      "lookFor": "The moon's path is tilted, so at most new moons its shadow passes above or below Earth. Moves the ball past the light a little too high or too low.",
+      "ifNotYet": "Revisit g8-s01-l01. Hold the ball level with your child's eyes and then a hand higher, and ask each time where its shadow lands.",
+      "standards": ["MS-ESS1-1"],
+      "lessons": ["g8-s01-l01"]
+    },
+    {
+      "id": "g8-s01-check-06",
+      "prompt": "Show this: Planet A is 100 million km from its star and moves at 36 km each second. Planet B is 900 million km away and moves at 12 km each second. Say: 'Why can B go so much more slowly without falling in?'",
+      "lookFor": "Its star's pull is much weaker out there, so a slow sideways speed is enough to keep missing the star. At A's speed it would fly away.",
+      "ifNotYet": "Revisit g8-s01-l03. Put Mercury, Earth and Neptune in order by distance and by speed, and say the reason aloud: farther out, weaker pull, slower planet.",
+      "standards": ["MS-ESS1-2"],
+      "lessons": ["g8-s01-l03"]
+    },
+    {
+      "id": "g8-s01-check-07",
+      "prompt": "Say: 'Uranus is about 2,900 million kilometers from the sun, and Earth is about 150 million. If I put Earth 1 meter from my model sun, how far away do I put Uranus?'",
+      "lookFor": "About 19 meters, because Uranus is about 19 times as far away (2,900 ÷ 150).",
+      "ifNotYet": "Revisit g8-s01-l04. Compare pairs of distances with 'how many times as far?' and pace out the answers with one step for Earth.",
+      "standards": ["MS-ESS1-3"],
+      "lessons": ["g8-s01-l04"]
+    },
+    {
+      "id": "g8-s01-check-m1",
+      "prompt": "Say: 'A textbook drawing shows Earth, the moon and the sun close together, with an eclipse. What does the drawing explain well? What two things does it get wrong about size and distance? What keeps the moon there at all?'",
+      "lookFor": "It shows the line-up and the shadow well. The sun should be far bigger and much farther away, and the moon should be 30 Earth widths from Earth. Gravity bends the moon's sideways motion into an orbit.",
+      "ifNotYet": "Revisit g8-s01-l01, g8-s01-l03 and g8-s01-l04. Find a drawing in a book and give it a warning label together.",
+      "standards": ["MS-ESS1-1", "MS-ESS1-2", "MS-ESS1-3"],
+      "lessons": ["g8-s01-l01", "g8-s01-l03", "g8-s01-l04"]
+    },
+    {
+      "id": "g8-s01-check-m2",
+      "prompt": "Say: 'You discover a planet around another star. Its axis leans 60 degrees, and it is far from its star. What would its seasons be like? Would it move quickly or slowly along its path? Tell me why.'",
+      "lookFor": "Strong seasons, because a big tilt makes a big change in the height of the sun and the length of the day. It moves slowly, because the star's pull is weak far away.",
+      "ifNotYet": "Revisit g8-s01-l02 and g8-s01-l03. Tip the orange much farther over, carry it around the lamp, and talk through what a year would be like at a dot near the top.",
+      "standards": ["MS-ESS1-1", "MS-ESS1-2"],
+      "lessons": ["g8-s01-l02", "g8-s01-l03"]
+    }
+  ]
+}

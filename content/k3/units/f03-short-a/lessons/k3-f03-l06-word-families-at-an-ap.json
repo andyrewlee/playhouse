@@ -1,0 +1,287 @@
+{
+  "id": "k3-f03-l06",
+  "order": 6,
+  "title": "Word families: -at, -an, -ap",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 9,
+  "standards": ["RF.K.2.c", "RF.K.3.b"],
+  "objective": "Your child blends and segments onset and rime with print: they change the first letter in front of a family ending to read new words (c + at = cat, h + at = hat), sorts words into the -at, -an and -ap families by their endings, and reads and builds words from each family, including made-up words. All three families use short a (RF.K.3b).",
+  "objectiveChild": "I can read and make words in the -at, -an and -ap families, like cat, man and map.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Letter tiles: a, t, n, p, plus c, h, m, s, r, b, f, v, l, g",
+    "Word cards (F03 word families: -at, -an, -ap)",
+    "Picture cards (short a)",
+    "3 bowls or the sorting mat (3 groups)",
+    "Sticky notes",
+    "3 paper strips",
+    "Small paper squares for first letters",
+    "12 blocks",
+    "2 paper plates",
+    "A brad fastener",
+    "A marker",
+    "Scissors"
+  ],
+  "manipulatives": ["k3-pr-letter-tiles", "k3-pr-word-cards", "k3-pr-sorting-mats"],
+  "vocabulary": [
+    {"word": "word family", "meaning": "Words that end the same way, like cat, hat and mat."},
+    {"word": "ending", "meaning": "The last part of a word. The -at family all end with a-t."},
+    {"word": "rhyme", "meaning": "Words that sound the same at the end. Word families rhyme!"}
+  ],
+  "checks": [
+    {
+      "id": "k3-f03-l06-c1",
+      "prompt": "Show 'bat'. 'Read it. Which family?'",
+      "lookFor": "bat, -at family",
+      "ifNotYet": "Practice the flip-strip for 3 minutes daily with one family at a time, and keep mixed sorts with just two families. Before starting F04, your child should read short a CVC words reliably. If they don't yet, spend a few extra days rereading 'The Fat Cat' and doing word chains from lesson 2.",
+      "standards": ["RF.K.2.c", "RF.K.3.b"],
+      "milestone": "4 of 5 correct, including the made-up word."
+    },
+    {
+      "id": "k3-f03-l06-c2",
+      "prompt": "Show 'pan'. 'Read it. Which family?'",
+      "lookFor": "pan, -an family",
+      "ifNotYet": "Practice the flip-strip for 3 minutes daily with one family at a time, and keep mixed sorts with just two families. Before starting F04, your child should read short a CVC words reliably. If they don't yet, spend a few extra days rereading 'The Fat Cat' and doing word chains from lesson 2.",
+      "standards": ["RF.K.2.c", "RF.K.3.b"],
+      "milestone": "4 of 5 correct, including the made-up word."
+    },
+    {
+      "id": "k3-f03-l06-c3",
+      "prompt": "Show 'lap'. 'Read it. Which family?'",
+      "lookFor": "lap, -ap family",
+      "ifNotYet": "Practice the flip-strip for 3 minutes daily with one family at a time, and keep mixed sorts with just two families. Before starting F04, your child should read short a CVC words reliably. If they don't yet, spend a few extra days rereading 'The Fat Cat' and doing word chains from lesson 2.",
+      "standards": ["RF.K.2.c", "RF.K.3.b"],
+      "milestone": "4 of 5 correct, including the made-up word."
+    },
+    {
+      "id": "k3-f03-l06-c4",
+      "prompt": "Show the made-up word 'zan'. 'Read this silly word.'",
+      "lookFor": "zan (rhymes with man)",
+      "ifNotYet": "Practice the flip-strip for 3 minutes daily with one family at a time, and keep mixed sorts with just two families. Before starting F04, your child should read short a CVC words reliably. If they don't yet, spend a few extra days rereading 'The Fat Cat' and doing word chains from lesson 2.",
+      "standards": ["RF.K.2.c", "RF.K.3.b"],
+      "milestone": "4 of 5 correct, including the made-up word."
+    },
+    {
+      "id": "k3-f03-l06-c5",
+      "prompt": "'Build a word in the -ap family with tiles.'",
+      "lookFor": "Any -ap word: cap, map, nap, tap, lap, gap (or a made-up one, read correctly)",
+      "ifNotYet": "Practice the flip-strip for 3 minutes daily with one family at a time, and keep mixed sorts with just two families. Before starting F04, your child should read short a CVC words reliably. If they don't yet, spend a few extra days rereading 'The Fat Cat' and doing word chains from lesson 2.",
+      "standards": ["RF.K.2.c", "RF.K.3.b"],
+      "milestone": "4 of 5 correct, including the made-up word."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f03-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Word Families: -at, -an, -ap",
+        "instructions_parent": "Your child reads every word themselves. For the cut and sort, they cut out the word cards, read each one aloud, and glue it in its family's column (read the three family headings to them once: 'at', 'an', 'ap'). For matching, they read each word and draw a line to its picture. For the sentences, they read and draw. In the last box, they write any word from the -an family, real or silly, and read it to you.",
+        "items": [
+          {
+            "type": "cut-sort",
+            "prompt": "Cut out the words. Read each one. Glue it in its family.",
+            "categories": ["-at", "-an", "-ap"],
+            "cards": [
+              {"text": "hat"},
+              {"text": "can"},
+              {"text": "map"},
+              {"text": "sat"},
+              {"text": "fan"},
+              {"text": "nap"}
+            ]
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Read the word. Draw a line to its picture.",
+            "left": ["van", "bat", "cap"],
+            "right": ["pic:cap", "pic:van", "pic:bat"]
+          },
+          {"type": "read-sentence", "sentence": "The man ran.", "prompt": "Read it. Draw it."},
+          {"type": "read-sentence", "sentence": "I see a cat nap.", "prompt": "Read it. Draw it."},
+          {"type": "draw-box", "prompt": "Write a word in the -an family. Draw it.", "lines": 1}
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-letter-tiles", "k3-pr-word-cards", "k3-pr-sorting-mats"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Read a word from the book. Tap its picture.",
+        "word": "rat",
+        "options": [{"picture": "rat"}, {"picture": "cat"}, {"picture": "bat"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read a word from the book. Tap its picture.",
+        "word": "nap",
+        "options": [{"picture": "map"}, {"picture": "cap"}, {"picture": "nap"}],
+        "answer": 2,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Say the picture name. Build the word. Which family is it in? Make the word bat.",
+        "word": "bat",
+        "letters": ["b", "a", "t", "n"],
+        "hints": [
+          "Say bat slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of bat? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word van.",
+        "word": "van",
+        "letters": ["v", "a", "n", "p"],
+        "hints": [
+          "Say van slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of van? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word cap.",
+        "word": "cap",
+        "letters": ["c", "a", "p", "t"],
+        "hints": [
+          "Say cap slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of cap? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word pan.",
+        "word": "pan",
+        "letters": ["p", "a", "n", "t"],
+        "hints": [
+          "Say pan slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of pan? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word nap.",
+        "word": "nap",
+        "letters": ["n", "a", "p", "m"],
+        "hints": [
+          "Say nap slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of nap? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Read each word. Put it in its family's house.",
+        "bins": [{"text": "-at"}, {"text": "-an"}, {"text": "-ap"}],
+        "items": [
+          {"text": "cat", "bin": 0},
+          {"text": "man", "bin": 1},
+          {"text": "map", "bin": 2},
+          {"text": "hat", "bin": 0},
+          {"text": "fan", "bin": 1},
+          {"text": "cap", "bin": 2}
+        ],
+        "hints": ["Cover the first letter. What ending is left?", "Which house has that ending?"]
+      },
+      {
+        "type": "sort",
+        "say": "Read each word. Put it in its family's house.",
+        "bins": [{"text": "-at"}, {"text": "-an"}, {"text": "-ap"}],
+        "items": [
+          {"text": "sat", "bin": 0},
+          {"text": "van", "bin": 1},
+          {"text": "nap", "bin": 2},
+          {"text": "rat", "bin": 0},
+          {"text": "can", "bin": 1},
+          {"text": "tap", "bin": 2}
+        ],
+        "hints": ["Cover the first letter. What ending is left?", "Which house has that ending?"]
+      },
+      {
+        "type": "sort",
+        "say": "Read each word. Put it in its family's house.",
+        "bins": [{"text": "-at"}, {"text": "-an"}, {"text": "-ap"}],
+        "items": [
+          {"text": "bat", "bin": 0},
+          {"text": "ran", "bin": 1},
+          {"text": "lap", "bin": 2},
+          {"text": "mat", "bin": 0},
+          {"text": "pan", "bin": 1},
+          {"text": "gap", "bin": 2}
+        ],
+        "hints": ["Cover the first letter. What ending is left?", "Which house has that ending?"]
+      },
+      {
+        "type": "read-word",
+        "say": "Read it. Check the first letter and the ending. Tap its picture.",
+        "word": "can",
+        "options": [{"picture": "can"}, {"picture": "cap"}, {"picture": "cat"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read it. Check the first letter and the ending. Tap its picture.",
+        "word": "rat",
+        "options": [{"picture": "bat"}, {"picture": "rat"}, {"picture": "hat"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read it. Check the first letter and the ending. Tap its picture.",
+        "word": "map",
+        "options": [{"picture": "man"}, {"picture": "cap"}, {"picture": "map"}],
+        "answer": 2,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Quick check: read it. Check the first letter and the ending. Tap its picture.",
+        "word": "fan",
+        "options": [{"picture": "fan"}, {"picture": "van"}, {"picture": "pan"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Quick check: read it. Check the first letter and the ending. Tap its picture.",
+        "word": "cap",
+        "options": [{"picture": "cat"}, {"picture": "cap"}, {"picture": "can"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Word wheel: Write 'at' on the top plate next to a cut-out window. Write first letters around the bottom plate. Your child turns the wheel and reads each new word: c-at, h-at, m-at. Make another wheel for -an or -ap."
+      }
+    ]
+  }
+}

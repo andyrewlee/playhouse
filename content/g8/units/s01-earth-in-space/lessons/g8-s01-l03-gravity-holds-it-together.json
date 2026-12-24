@@ -1,0 +1,115 @@
+{
+  "id": "g8-s01-l03",
+  "order": 3,
+  "title": "Gravity holds it together",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-ESS1-2"],
+  "objective": "Your child rolls a marble around a plate with a gap and finds that it leaves in a straight line, so something must keep bending the path of anything in orbit. They use planet data to see that the sun's pull fades with distance, and apply the same idea to moons, planets and the galaxy.",
+  "objectiveChild": "I can explain how gravity and sideways motion keep moons, planets and stars in orbit.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A paper plate with a raised rim",
+    "Scissors",
+    "Two marbles or small round beads",
+    "A ruler, a book and a towel",
+    "A large bowl or round cake pan",
+    "A bottle cap",
+    "Graph paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "orbit", "meaning": "The curved path of something that keeps falling around a bigger thing without hitting it." },
+    { "word": "gravity", "meaning": "The pull between any two things that have mass." },
+    { "word": "mass", "meaning": "The amount of matter in something." },
+    { "word": "galaxy", "meaning": "A huge group of stars, gas and dust held together by gravity. Ours is the Milky Way." },
+    { "word": "model", "meaning": "A drawing, an object or a calculation that helps explain how something works, and that is never perfect." }
+  ],
+  "prerequisites": ["g6-s03-l04", "g8-s01-l02"],
+  "checks": [
+    {
+      "id": "g8-s01-l03-c1",
+      "prompt": "Say: 'Draw Earth going around the sun. Add an arrow for the way it's moving and one for the pull. Now show where it would go if the pull stopped.'",
+      "lookFor": "The motion arrow points straight ahead along the path, the pull arrow points at the sun, and the new path is a straight line in the direction of motion.",
+      "ifNotYet": "Roll the marble around the cut plate and draw both arrows at the gap. Do it once a day for three days, then ask again without the plate.",
+      "standards": ["MS-ESS1-2"],
+      "milestone": "Models how gravity shapes motion in the solar system and galaxies."
+    },
+    {
+      "id": "g8-s01-l03-c2",
+      "prompt": "Say: 'What do the moon going around Earth, Earth going around the sun and the sun going around the galaxy have in common?'",
+      "lookFor": "In each one, something is moving sideways while gravity bends its path. Says that more mass pulls harder, or that the pull is weaker farther away.",
+      "ifNotYet": "Fill in the three-row table again together, asking 'What goes around? What pulls it?' for each row, then cover it and ask again.",
+      "standards": ["MS-ESS1-2"],
+      "milestone": "Models how gravity shapes motion in the solar system and galaxies."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-s01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Gravity holds it together",
+        "instructions_parent": "No notes for the first try. In 3, ask why the marble goes that way. In 5, look for an explanation of the floating, not only a yes or no to Tessa.",
+        "items": [
+          { "type": "problem", "text": "What two things does an object need to stay in orbit?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "What two things decide how strong the pull of gravity is between two objects?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "A marble rolls around the inside of a plate and comes to a gap. Draw its path after the gap.", "answer": "space", "space": 1.5 },
+          { "type": "problem", "text": "Saturn is about 1,430 million kilometers from the sun. Use what you know about the planets' speeds: does it move faster or slower than Earth, and why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "An astronaut lets go of a wrench on the space station and it floats. Tessa says, \"That's because there is no gravity up there.\" Explain what is really going on.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "What would happen to the moon if Earth's gravity suddenly stopped? What would happen if the moon stopped moving sideways?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "How did people know that Neptune was there before anyone had recognized it?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "An astronomer sees a star going around and around a spot that looks empty. What could they conclude? What would you want to measure next?", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "The moon is falling right now. So why doesn't it land? Let's find out what you remember.", "show": [{ "text": "moon" }, { "text": "Earth" }] },
+      {
+        "type": "choose",
+        "say": "A marble rolls around a plate and reaches a gap in the rim. Which way does it go?",
+        "options": [{ "text": "it keeps curving around" }, { "text": "it shoots outward from the middle" }, { "text": "straight ahead, the way it was moving" }],
+        "answer": 2,
+        "hints": ["What was turning the marble before the gap?", "With no rim to push it, nothing changes its direction."]
+      },
+      {
+        "type": "choose",
+        "say": "What would happen to Earth if it stopped moving sideways?",
+        "options": [{ "text": "It would fall into the sun" }, { "text": "It would float in place" }, { "text": "It would fly away" }],
+        "answer": 0,
+        "hints": ["Is the sun's pull still there?", "The pull points at the sun. With no sideways motion, where does it take you?"]
+      },
+      {
+        "type": "order",
+        "say": "Order these planets from fastest to slowest.",
+        "items": [{ "text": "Mercury" }, { "text": "Earth" }, { "text": "Jupiter" }, { "text": "Neptune" }],
+        "hints": ["Where is the sun's pull strongest?", "The closer to the sun, the faster the planet has to move."]
+      },
+      {
+        "type": "choose",
+        "say": "Why do astronauts float on the space station?",
+        "options": [{ "text": "There is no gravity there" }, { "text": "They and the station are falling together" }, { "text": "The air holds them up" }],
+        "answer": 1,
+        "hints": ["What keeps the station from flying away?", "Gravity up there is about 90 percent as strong as here. What would you feel in a falling elevator?"]
+      },
+      {
+        "type": "place",
+        "say": "Match each one to what it goes around.",
+        "items": [{ "text": "the moon" }, { "text": "Mars" }, { "text": "the sun" }],
+        "spots": [{ "text": "around the middle of the Milky Way" }, { "text": "around Earth" }, { "text": "around the sun" }],
+        "answer": [1, 2, 0],
+        "hints": ["Which one is our own natural satellite?", "Mars is a planet. The sun is a star in a galaxy."]
+      },
+      {
+        "type": "choose",
+        "say": "A planet drifts off its predicted path. What is the best first question?",
+        "options": [{ "text": "Is something we can't see pulling on it?" }, { "text": "Is the planet tired?" }, { "text": "Did gravity switch off?" }],
+        "answer": 0,
+        "hints": ["What can change the motion of a planet?", "This is how Neptune was found."]
+      },
+      { "type": "done", "say": "You can explain why the moon never lands.", "offscreen": "Tell someone that the moon is falling. See if you can convince them." }
+    ]
+  }
+}

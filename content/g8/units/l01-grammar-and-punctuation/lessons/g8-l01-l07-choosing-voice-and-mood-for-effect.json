@@ -1,0 +1,130 @@
+{
+  "id": "g8-l01-l07",
+  "order": 7,
+  "title": "Choosing voice and mood for effect",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.8.3.a"],
+  "objective": "Your child chooses verb voice and mood on purpose for a particular effect: the active voice to stress who did something (The designers chose a thin deck), the passive voice to stress the action or the thing it happened to, or when the doer is unknown or unimportant (The bridge was closed to traffic), the conditional to express uncertainty (The storm might reach the coast), and the subjunctive to describe a state contrary to fact (If the deck had been deeper, the bridge might have survived) or to make a firm demand. They analyze these choices in an original article about the 1940 collapse of the Tacoma Narrows Bridge, then revise writing for different purposes.",
+  "objectiveChild": "I can choose active or passive voice and the conditional or subjunctive mood to create the effect I want.",
+  "durationMin": 45,
+  "sessions": 2,
+  "materials": [
+    "A strip of paper",
+    "Two stacks of books",
+    "Tape",
+    "A hair dryer or a fan",
+    "The article The Bridge That Danced in the Wind, copied or printed",
+    "Highlighters in three colors",
+    "Index cards",
+    "Lined paper",
+    "A pencil",
+    "A timer"
+  ],
+  "vocabulary": [
+    {"word": "effect", "meaning": "What a choice does to the reader: the feeling, focus or meaning it creates."},
+    {"word": "emphasis", "meaning": "Special importance given to one part of a sentence. Voice decides whether the doer or the action gets the emphasis."},
+    {"word": "accountability", "meaning": "Being clearly responsible for something. Active voice that names the doer shows accountability."},
+    {"word": "contrary to fact", "meaning": "Describing something that is not true or did not happen: If I were taller... If the deck had been stiffer..."},
+    {"word": "uncertainty", "meaning": "Not being sure. The conditional words might, could and would can show that something is possible but not certain."},
+    {"word": "flutter", "meaning": "A twisting motion in which wind pushes a structure so that each twist grows bigger, as happened to the Tacoma Narrows Bridge."}
+  ],
+  "prerequisites": ["g8-l01-l04", "g8-l01-l03"],
+  "checks": [
+    {
+      "id": "g8-l01-l07-c1",
+      "prompt": "Write: 'The bridge was closed to traffic that morning.' and 'The designers chose a thin, shallow deck to save money.' Ask: 'Why might the article's writer use the passive voice in the first sentence and the active voice in the second?'",
+      "lookFor": "In the first, the bridge is the topic and who closed it is unimportant (or unknown), so the passive keeps the focus on the bridge. In the second, the active voice names the designers, stressing who made the choice and who was responsible.",
+      "ifNotYet": "For a few days, your child reads one news headline a day and asks, 'Is the doer named? Why or why not?'",
+      "standards": ["L.8.3.a"],
+      "milestone": "Secure: both choices explained by the effect, focus or responsibility."
+    },
+    {
+      "id": "g8-l01-l07-c2",
+      "prompt": "Write: 'Mistakes were made in the design.' Say: 'Rewrite it twice: once for an investigation report that holds someone responsible, and once to show that the cause is still uncertain.'",
+      "lookFor": "Responsible: an active sentence that names a doer, such as The engineers made mistakes in the design. Uncertain: a sentence with the conditional, such as The design might have contained mistakes, or Mistakes in the design could have caused the collapse.",
+      "ifNotYet": "Play Spin doctor for a few days with one event a day, writing it once to hide the doer and once to name the doer.",
+      "standards": ["L.8.3.a"],
+      "milestone": "Secure: one active sentence naming a doer and one conditional sentence showing uncertainty."
+    },
+    {
+      "id": "g8-l01-l07-c3",
+      "prompt": "Say: 'Write two sentences about the Tacoma Narrows Bridge: one that uses the subjunctive to describe something contrary to fact, and one that uses the subjunctive to make a demand.'",
+      "lookFor": "Contrary to fact: a sentence such as If the deck had been deeper, the wind would have passed through it, or If engineers had tested a model first, the bridge might have survived. Demand: a sentence such as Engineers insist that every long bridge be tested in a wind tunnel.",
+      "ifNotYet": "For a few days, your child writes one if ... had sentence about something that went wrong in a story or movie, and one rule using insist that or require that with the plain verb.",
+      "standards": ["L.8.3.a"],
+      "milestone": "Secure: two correct subjunctive sentences, one of each kind."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-l01-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Choosing voice and mood for effect",
+        "instructions_parent": "Your child reads the article first; items 8 and 9 send them back to it. Then they write each answer on the lines.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Why might a writer choose the passive in \"The pyramids were built more than 4,000 years ago\"?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why might a writer choose the active in \"The mayor cut the library's budget by half\"?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Rewrite to hide the doer: \"Coach Adeyemi canceled practice.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Rewrite to stress the doer: \"The school's trophy case was broken on Friday.\" (Invent a doer.)", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Rewrite to show uncertainty: \"The fire started in the kitchen.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Rewrite as contrary to fact: \"The bridge did not have open trusses, so it twisted.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Rewrite as a firm demand with the subjunctive: \"Visitors should stay on the trail.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "In the article, find one passive sentence and explain why the writer chose it.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "In the article, find the sentence that imagines a different past, and name its mood.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "A phone company writes: \"Errors were made, and customers may have been affected.\" Rewrite it as a clear, responsible apology.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Writers choose voice and mood on purpose. The active voice stresses the doer. The passive stresses the action. The conditional shows uncertainty, and the subjunctive shows what is not true.", "show": {"text": "Active: The engineers chose a thin deck. Passive: The bridge was closed at 10 a.m. Conditional: The wind might twist the deck. Subjunctive: If the deck had been deeper, the bridge might have survived."}},
+      {
+        "type": "choose",
+        "say": "A report wants to make clear who is responsible. Which sentence does that?",
+        "options": [{"text": "Three safety warnings were ignored."}, {"text": "The company ignored three safety warnings."}, {"text": "Safety warnings were not followed."}],
+        "answer": 1,
+        "hints": ["Which sentence names who did the ignoring?", "The passive voice can leave the doer out. The active voice puts the doer first."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence uses the passive voice well, because who did the action is unknown or unimportant?",
+        "options": [{"text": "The ball was kicked by Ana."}, {"text": "The museum was built in 1889."}, {"text": "A song was sung by me at the party."}],
+        "answer": 1,
+        "hints": ["In two of these, the doer is named and important. Which sentence is really about the thing, not the doer?", "Do readers need to know which workers built the museum, or just when it was built?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence expresses uncertainty?",
+        "options": [{"text": "The storm reached the coast on Friday."}, {"text": "Track the storm on the map."}, {"text": "The storm might reach the coast by Friday."}],
+        "answer": 2,
+        "hints": ["Which sentence says something is possible but not sure?", "Look for might, could or would."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence describes a state contrary to fact, something that did not happen?",
+        "options": [{"text": "If the deck had been deeper, the bridge might have survived."}, {"text": "The deck was shallow, and the bridge fell."}, {"text": "Was the deck too shallow?"}],
+        "answer": 0,
+        "hints": ["Which sentence imagines a different past from the real one?", "Look for if with had been, followed by might have."]
+      },
+      {
+        "type": "choose",
+        "say": "Which revision stresses who did the action? The window was broken during recess.",
+        "options": [{"text": "During recess, the window was broken."}, {"text": "Two fourth graders broke the window during recess."}, {"text": "The window had been broken at recess."}],
+        "answer": 1,
+        "hints": ["To stress the doer, which voice do you need?", "The active voice makes the doer the subject. Which choice names a doer first?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence uses the subjunctive to make a firm demand?",
+        "options": [{"text": "Every bridge is inspected each year."}, {"text": "Is every bridge inspected each year?"}, {"text": "The law requires that every bridge be inspected each year."}],
+        "answer": 2,
+        "hints": ["A demand often comes after words like require that or insist that. Which sentence has one?", "After require that, the subjunctive uses the plain verb be."]
+      },
+      {"type": "done", "say": "You chose voice and mood for their effect: stressing the doer or the action, showing uncertainty, and imagining what did not happen.", "offscreen": "Tell someone about something that went wrong today two ways: once naming who did it, and once without."}
+    ]
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "id": "g6-s02-l02",
+  "order": 2,
+  "title": "Atoms are never lost",
+  "strand": "science",
+  "domain": "Science",
+  "standards": [
+    "MS-PS1-5"
+  ],
+  "objective": "Your child weighs baking soda and vinegar in an open bowl before and after they react, then catches the gas in a balloon to see what left. They model a reaction with dough atoms and explain that mass is conserved because atoms are regrouped, never made or destroyed.",
+  "objectiveChild": "I can use a model to explain why mass stays the same in a chemical reaction.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A wide mixing bowl and a small paper cup",
+    "A clean 16-ounce plastic water bottle, a balloon and a funnel",
+    "White vinegar, 1 1/2 cups",
+    "Baking soda, about 4 teaspoons",
+    "A digital kitchen scale that reads to 1 gram",
+    "Safety glasses",
+    "A towel",
+    "Dough in three colors and toothpicks",
+    "Beans in three colors and 8 cards"
+  ],
+  "vocabulary": [
+    {
+      "word": "mass",
+      "meaning": "How much matter is in something. You measure it on a scale."
+    },
+    {
+      "word": "conservation of mass",
+      "meaning": "The rule that total mass is the same before and after a reaction."
+    },
+    {
+      "word": "reactant",
+      "meaning": "A substance you have before a reaction."
+    },
+    {
+      "word": "product",
+      "meaning": "A substance made by a reaction."
+    },
+    {
+      "word": "balanced",
+      "meaning": "Having the same number of each kind of atom on both sides."
+    }
+  ],
+  "prerequisites": [
+    "g6-s02-l01",
+    "g6-s01-l01"
+  ],
+  "checks": [
+    {
+      "id": "g6-s02-l02-c1",
+      "prompt": "Say: 'A 10 gram candle stub burns until only 2 grams of wax are left. A friend says 8 grams of matter are gone from the world. What do you tell them?'",
+      "lookFor": "The wax reacted with oxygen and left as gases, mostly carbon dioxide and water vapor. The atoms are still there; if you caught the gases they'd have mass.",
+      "ifNotYet": "Repeat the open bowl test, or tell its story from the two numbers. Ask 'What crossed the line?' and draw a box around everything that was weighed.",
+      "standards": [
+        "MS-PS1-5"
+      ],
+      "milestone": "Models a reaction with every atom kept and explains why mass doesn't change."
+    },
+    {
+      "id": "g6-s02-l02-c2",
+      "prompt": "Put out dough or beans. Say: 'Hydrogen and oxygen make water: 2 H2 and 1 O2. Model it. What do you get, and how do you know that no mass was lost?'",
+      "lookFor": "2 H2O. There are 4 hydrogens and 2 oxygens before and after, so the mass is the same.",
+      "ifNotYet": "Take the models apart on a tray with sides, count the atoms, and rebuild. Do one balance card from Atom Accountant a day for a week.",
+      "standards": [
+        "MS-PS1-5"
+      ],
+      "milestone": "Models a reaction with every atom kept and explains why mass doesn't change."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g6-s02-l02.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Atoms are never lost",
+        "instructions_parent": "Your child may use beans, dough or pencil dots for any problem. In 4 the atoms must match kind by kind, not only in total.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "What does *conservation of mass* mean?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "In a sealed container, 12 grams of one substance reacts with 30 grams of another. What is the total mass afterward?",
+            "answer": "box",
+            "box_width": 1.4
+          },
+          {
+            "type": "problem",
+            "text": "The same reaction is done in an open bowl, and the bowl's contents weigh 35 grams at the end. What most likely happened to the other 7 grams?",
+            "answer": "lines",
+            "lines": 1
+          },
+          {
+            "type": "problem",
+            "text": "Count the atoms: 2 H2O2 → 2 H2O + O2. Hydrogen: ___ before and ___ after. Oxygen: ___ before and ___ after.",
+            "answer": "none"
+          },
+          {
+            "type": "problem",
+            "text": "Draw a model with circles that shows C + O2 → CO2. Use a key.",
+            "answer": "space",
+            "space": 1.5
+          },
+          {
+            "type": "problem",
+            "text": "A clean iron nail has a mass of 5.0 grams. After a month outside it is rusty and has a mass of 5.4 grams. Where did the extra mass come from?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Jonah says, \"We burned 3 bags of leaves, so now there are 3 bags less stuff in the world.\" Write a reply that would change his mind.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Plan a test, with things from a kitchen, to show that when a fizzing tablet dissolves in water, the gas has mass. What would you weigh, and when?",
+            "answer": "lines",
+            "lines": 4
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {
+        "type": "show",
+        "say": "A reaction regroups atoms. It never makes or destroys them.",
+        "show": [
+          {
+            "text": "before"
+          },
+          {
+            "text": "same atoms"
+          },
+          {
+            "text": "after"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In a sealed jar, 20 grams of one thing reacts with 15 grams of another. What is the mass at the end?",
+        "options": [
+          {
+            "text": "5 grams"
+          },
+          {
+            "text": "more than 35 grams"
+          },
+          {
+            "text": "35 grams"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Did anything get in or out of the jar?",
+          "The atoms are all still inside. Add the two masses."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Baking soda and vinegar react in an open cup, and the mass goes down. Why?",
+        "options": [
+          {
+            "text": "Some atoms were destroyed"
+          },
+          {
+            "text": "A gas left the cup"
+          },
+          {
+            "text": "The scale is broken"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "What did you see and hear?",
+          "The bubbles are full of gas, and gas has mass."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A nail rusts outside and gets heavier. Where did the extra mass come from?",
+        "options": [
+          {
+            "text": "Oxygen from the air joined the iron"
+          },
+          {
+            "text": "The iron atoms grew"
+          },
+          {
+            "text": "Rust is wetter"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "What does iron react with when it rusts?",
+          "Atoms don't grow. Something must have been added."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many molecules of water do you get from 2 H2 and 1 O2?",
+        "options": [
+          {
+            "text": "1"
+          },
+          {
+            "text": "4"
+          },
+          {
+            "text": "2"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "How many hydrogen atoms do you have in all?",
+          "Each water needs 2 hydrogens and 1 oxygen. You have 4 and 2."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is the count of atoms the same on both sides?",
+        "bins": [
+          {
+            "text": "Balanced"
+          },
+          {
+            "text": "Not balanced"
+          }
+        ],
+        "items": [
+          {
+            "text": "C + O2 → CO2",
+            "bin": 0
+          },
+          {
+            "text": "H2 + O2 → H2O",
+            "bin": 1
+          },
+          {
+            "text": "2 H2 + O2 → 2 H2O",
+            "bin": 0
+          },
+          {
+            "text": "N2 + H2 → NH3",
+            "bin": 1
+          }
+        ],
+        "hints": [
+          "Count one kind of atom at a time.",
+          "Try the oxygens or the nitrogens first."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A log burns down to a little ash. Where are most of its atoms now?",
+        "options": [
+          {
+            "text": "Nowhere; they burned up"
+          },
+          {
+            "text": "In the air, in gases such as carbon dioxide"
+          },
+          {
+            "text": "Squeezed inside the ash"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "What went up the chimney?",
+          "Smoke and gases carry atoms away."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You know where the missing mass goes!",
+        "offscreen": "Next time something burns, rots or fizzes, ask: where are its atoms now?"
+      }
+    ]
+  }
+}

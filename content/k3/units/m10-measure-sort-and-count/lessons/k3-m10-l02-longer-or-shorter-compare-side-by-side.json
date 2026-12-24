@@ -1,0 +1,247 @@
+{
+  "id": "k3-m10-l02",
+  "order": 2,
+  "title": "Longer or shorter? Compare side by side",
+  "strand": "math",
+  "domain": "Math",
+  "week": 31,
+  "standards": ["K.MD.A.2"],
+  "objective": "Your child compares the length or height of two objects directly by lining up their ends on a starting line (or standing them on the same floor), and says which is longer, shorter or taller, or that they are the same.",
+  "objectiveChild": "I can line up two things side by side to see which is longer or shorter, or which is taller.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Measure and compare cards (paper strips)",
+    "Painter's tape for a starting line",
+    "Two pencils the same length",
+    "A teaspoon",
+    "A wooden spoon",
+    "A fork",
+    "A toothbrush",
+    "A crayon",
+    "A sock",
+    "A straw",
+    "A marker",
+    "A stuffed toy",
+    "A sturdy chair",
+    "Paper",
+    "Sticky notes",
+    "A piece of string",
+    "Two small toys",
+    "A book"
+  ],
+  "manipulatives": ["k3-pr-measure-cards"],
+  "vocabulary": [
+    {"word": "longer", "meaning": "Goes farther from end to end."},
+    {"word": "shorter", "meaning": "Does not go as far."},
+    {"word": "taller", "meaning": "Goes higher from the floor."},
+    {"word": "starting line", "meaning": "Where both things begin, so the comparing is fair."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m10-l02-c1",
+      "prompt": "Give a spoon and a fork, ends not lined up. 'Which is longer?'",
+      "lookFor": "Your child lines up the ends first and names the longer one",
+      "ifNotYet": "Play the trick question game a few more times, then do one more day of pairs on the starting line.",
+      "standards": ["K.MD.A.2"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction. Lining up the ends without a reminder is the key thing to see."
+    },
+    {
+      "id": "k3-m10-l02-c2",
+      "prompt": "'Which is shorter?' (same pair)",
+      "lookFor": "The other one",
+      "ifNotYet": "Play the trick question game a few more times, then do one more day of pairs on the starting line.",
+      "standards": ["K.MD.A.2"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction. Lining up the ends without a reminder is the key thing to see."
+    },
+    {
+      "id": "k3-m10-l02-c3",
+      "prompt": "Stand two cups on the table. 'Which is taller?'",
+      "lookFor": "The taller cup",
+      "ifNotYet": "Play the trick question game a few more times, then do one more day of pairs on the starting line.",
+      "standards": ["K.MD.A.2"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction. Lining up the ends without a reminder is the key thing to see."
+    },
+    {
+      "id": "k3-m10-l02-c4",
+      "prompt": "'Why do we line up the ends?'",
+      "lookFor": "So it's fair / so we start at the same place",
+      "ifNotYet": "Play the trick question game a few more times, then do one more day of pairs on the starting line.",
+      "standards": ["K.MD.A.2"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction. Lining up the ends without a reminder is the key thing to see."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m10-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Longer and Shorter",
+        "instructions_parent": "Read each line to your child and name the pictures. They use what they know about the real things. For the drawing boxes, check that their drawings start at the same left edge.",
+        "items": [
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the one that is longer in real life.",
+            "pictures": ["train", "bike"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the one that is taller in real life.",
+            "pictures": ["mouse", "tree"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the one that is shorter in real life.",
+            "pictures": ["snake", "ant"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Start at the left side. Draw a short line. Under it, starting at the same side, draw a long line.",
+            "lines": 0
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw yourself and a grown-up standing on the same floor. Who is taller?",
+            "lines": 0
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-measure-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Listen. Think about the real things. Tap your answer. A pencil and a crayon are lined up at the starting line. Which one is longer? Which is longer?",
+        "options": [{"picture": "pencil"}, {"picture": "crayon"}],
+        "answer": 0,
+        "hints": [
+          "Picture the two real things lined up on the start line. Which goes farther?",
+          "Which one would you have to stretch your arms wider to hold?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A train and a car are lined up at the starting line. Which one is longer? Which is longer?",
+        "options": [{"picture": "car"}, {"picture": "train"}],
+        "answer": 1,
+        "hints": [
+          "Picture the two real things lined up on the start line. Which goes farther?",
+          "Which one would you have to stretch your arms wider to hold?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A giraffe and a horse stand side by side. Which one is taller? Which is taller?",
+        "options": [{"picture": "giraffe"}, {"picture": "horse"}],
+        "answer": 0,
+        "hints": [
+          "Picture the two real things lined up on the start line. Which goes farther?",
+          "Which one would you have to stretch your arms wider to hold?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A worm and a snake are lined up. Which one is shorter? Which is shorter?",
+        "options": [{"picture": "snake"}, {"picture": "worm"}],
+        "answer": 1,
+        "hints": [
+          "Picture the two real things lined up on the start line. Which goes farther?",
+          "Which one would you have to stretch your arms wider to hold?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How do we compare fairly? Two crayons. One sticks out past the other, but their starting ends are not lined up. What should we do?",
+        "options": [
+          {"text": "Pick the one that sticks out"},
+          {"text": "Line up the ends first"},
+          {"text": "Guess"}
+        ],
+        "answer": 1,
+        "hints": [
+          "To be fair, where should both things start?",
+          "Is anything curled or standing higher up? How can we make it fair?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "To see who is taller, where should you both stand?",
+        "options": [
+          {"text": "On the same floor"},
+          {"text": "One on a chair"},
+          {"text": "One on the stairs"}
+        ],
+        "answer": 0,
+        "hints": [
+          "To be fair, where should both things start?",
+          "Is anything curled or standing higher up? How can we make it fair?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A sock is all curled up. How do we compare its length?",
+        "options": [
+          {"text": "Leave it curled"},
+          {"text": "Fold it in half"},
+          {"text": "Stretch it out straight"}
+        ],
+        "answer": 2,
+        "hints": [
+          "To be fair, where should both things start?",
+          "Is anything curled or standing higher up? How can we make it fair?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is it longer or shorter than a spoon? Sort the pictures.",
+        "bins": [{"text": "Longer than a spoon"}, {"text": "Shorter than a spoon"}],
+        "items": [
+          {"picture": "bus", "bin": 0},
+          {"picture": "ant", "bin": 1},
+          {"picture": "ladder", "bin": 0},
+          {"picture": "coin", "bin": 1}
+        ],
+        "hints": [
+          "Picture a spoon next to the thing. Does it stick out past the spoon?",
+          "Would it fit in your hand like a spoon, or is it much bigger?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is it longer or shorter than a spoon? Sort the pictures.",
+        "bins": [{"text": "Longer than a spoon"}, {"text": "Shorter than a spoon"}],
+        "items": [
+          {"picture": "car", "bin": 0},
+          {"picture": "key", "bin": 1},
+          {"picture": "snake", "bin": 0},
+          {"picture": "bee", "bin": 1}
+        ],
+        "hints": [
+          "Picture a spoon next to the thing. Does it stick out past the spoon?",
+          "Would it fit in your hand like a spoon, or is it much bigger?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is it longer or shorter than a spoon? Sort the pictures.",
+        "bins": [{"text": "Longer than a spoon"}, {"text": "Shorter than a spoon"}],
+        "items": [
+          {"picture": "bed", "bin": 0},
+          {"picture": "ring", "bin": 1},
+          {"picture": "boat", "bin": 0},
+          {"picture": "nut", "bin": 1}
+        ],
+        "hints": [
+          "Picture a spoon next to the thing. Does it stick out past the spoon?",
+          "Would it fit in your hand like a spoon, or is it much bigger?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Longer Than My Strip: Your child carries their strip around the house. For each thing they find, they line up its end with the end of their strip and decide: longer, shorter or about the same? Make piles or a list."
+      }
+    ]
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "id": "k3-m10-l04",
+  "order": 4,
+  "title": "Sort into groups",
+  "strand": "math",
+  "domain": "Math",
+  "week": 32,
+  "standards": ["K.MD.B.3", "PK.CS"],
+  "objective": "Your child sorts objects or picture cards into given categories (by kind, color, size or shape), puts each item in exactly one group, and explains the sorting rule. They can also re-sort the same things a different way.",
+  "objectiveChild": "I can sort things into groups and tell my sorting rule.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Sorting mats and sorting cards",
+    "A plate",
+    "A metal spoon",
+    "A red apple",
+    "A red block",
+    "A red crayon",
+    "A basket",
+    "3 toy animals",
+    "3 spoons or forks",
+    "3 blocks",
+    "3 crayons",
+    "3 bowls",
+    "Sticky notes",
+    "A pencil",
+    "A basket of clean laundry",
+    "A sheet of paper",
+    "Crayons"
+  ],
+  "manipulatives": ["k3-pr-sorting-mats"],
+  "vocabulary": [
+    {"word": "sort", "meaning": "Put things that are alike in the same group."},
+    {"word": "group", "meaning": "Things that go together."},
+    {"word": "rule", "meaning": "The reason things go together, like 'all red' or 'all animals'."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m10-l04-c1",
+      "prompt": "Give 6 cards (3 animals, 3 food). 'Sort these: animals and food.'",
+      "lookFor": "Each card in the right group",
+      "ifNotYet": "Sort real things every day this week (toys at clean-up, cutlery from the dishwasher) and say the rule together.",
+      "standards": ["K.MD.B.3"],
+      "milestone": "Your rule sorted with no more than one card misplaced, and a second sort with a stated rule."
+    },
+    {
+      "id": "k3-m10-l04-c2",
+      "prompt": "Point to a sort your child made. 'What's your rule?'",
+      "lookFor": "A clear rule, like 'red and blue' or 'big and small'",
+      "ifNotYet": "Sort real things every day this week (toys at clean-up, cutlery from the dishwasher) and say the rule together.",
+      "standards": ["K.MD.B.3"],
+      "milestone": "Your rule sorted with no more than one card misplaced, and a second sort with a stated rule."
+    },
+    {
+      "id": "k3-m10-l04-c3",
+      "prompt": "'Can you sort these same things a different way?'",
+      "lookFor": "A second sort with a different rule",
+      "ifNotYet": "Sort real things every day this week (toys at clean-up, cutlery from the dishwasher) and say the rule together.",
+      "standards": ["K.MD.B.3"],
+      "milestone": "Your rule sorted with no more than one card misplaced, and a second sort with a stated rule."
+    },
+    {
+      "id": "k3-m10-l04-c4",
+      "prompt": "Hold up a red animal toy. Say: 'A robot put this with the food because it is red. Is the robot right?'",
+      "lookFor": "No. Your child says it is an animal, so it goes with animals, and color is not the rule.",
+      "ifNotYet": "Sort real things every day this week (toys at clean-up, cutlery from the dishwasher) and say the rule together.",
+      "standards": ["PK.CS", "K.MD.B.3"],
+      "milestone": "Your rule sorted with no more than one card misplaced, and a second sort with a stated rule."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m10-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Sort It Out",
+        "instructions_parent": "Read each line to your child and name the pictures. For the cut-and-sort, they cut out the cards (help as needed) and glue each one under the right group. For the other items, they circle or draw.",
+        "items": [
+          {
+            "type": "cut-sort",
+            "prompt": "Cut out the pictures. Glue each one in the right group.",
+            "categories": ["Animals", "Food"],
+            "cards": [
+              {"picture": "pig"},
+              {"picture": "cheese"},
+              {"picture": "rabbit"},
+              {"picture": "bread"},
+              {"picture": "frog"},
+              {"picture": "cookie"}
+            ]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle all the things that go.",
+            "pictures": ["bus", "tree", "bike", "boat", "house"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the one that doesn't belong.",
+            "pictures": ["sock", "shirt", "apple", "hat"]
+          },
+          {"type": "draw-box", "prompt": "Draw 3 things that are all the same color.", "lines": 0}
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-sorting-mats"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "sort",
+        "say": "Sort the pictures into the right group.",
+        "bins": [{"text": "Animals"}, {"text": "Food"}],
+        "items": [
+          {"picture": "dog", "bin": 0},
+          {"picture": "banana", "bin": 1},
+          {"picture": "cow", "bin": 0},
+          {"picture": "carrot", "bin": 1},
+          {"picture": "pizza", "bin": 1},
+          {"picture": "duck", "bin": 0}
+        ],
+        "hints": [
+          "Say the two group names out loud. For each card, ask: which group is it?",
+          "Does the card fit the rule for the first group? If not, try the other group."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the pictures into the right group.",
+        "bins": [{"text": "Lives in water"}, {"text": "Lives on land"}],
+        "items": [
+          {"picture": "fish", "bin": 0},
+          {"picture": "horse", "bin": 1},
+          {"picture": "whale", "bin": 0},
+          {"picture": "octopus", "bin": 0},
+          {"picture": "sheep", "bin": 1},
+          {"picture": "lion", "bin": 1}
+        ],
+        "hints": [
+          "Say the two group names out loud. For each card, ask: which group is it?",
+          "Does the card fit the rule for the first group? If not, try the other group."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the pictures into the right group.",
+        "bins": [{"text": "Red"}, {"text": "Yellow"}],
+        "items": [
+          {"picture": "apple", "bin": 0},
+          {"picture": "lemon", "bin": 1},
+          {"picture": "strawberry", "bin": 0},
+          {"picture": "banana", "bin": 1},
+          {"picture": "cherry", "bin": 0},
+          {"picture": "corn", "bin": 1}
+        ],
+        "hints": [
+          "Say the two group names out loud. For each card, ask: which group is it?",
+          "Does the card fit the rule for the first group? If not, try the other group."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the pictures. Listen to the group names.",
+        "bins": [{"text": "Things that go"}, {"text": "Clothes"}, {"text": "Fruit"}],
+        "items": [
+          {"picture": "car", "bin": 0},
+          {"picture": "sock", "bin": 1},
+          {"picture": "grapes", "bin": 2},
+          {"picture": "airplane", "bin": 0},
+          {"picture": "shirt", "bin": 1},
+          {"picture": "pear", "bin": 2}
+        ],
+        "hints": [
+          "Say each group name. What is the thing on the card?",
+          "Which group has things like this one? Put it there."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the pictures. Listen to the group names.",
+        "bins": [{"text": "Hot"}, {"text": "Cold"}],
+        "items": [
+          {"picture": "fire", "bin": 0},
+          {"picture": "snowman", "bin": 1},
+          {"picture": "sun", "bin": 0},
+          {"picture": "snowflake", "bin": 1},
+          {"picture": "cup-tea", "bin": 0},
+          {"picture": "ice", "bin": 1}
+        ],
+        "hints": [
+          "Say each group name. What is the thing on the card?",
+          "Which group has things like this one? Put it there."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the pictures. Listen to the group names.",
+        "bins": [{"text": "Big animals"}, {"text": "Small animals"}],
+        "items": [
+          {"picture": "elephant", "bin": 0},
+          {"picture": "ant", "bin": 1},
+          {"picture": "giraffe", "bin": 0},
+          {"picture": "mouse", "bin": 1},
+          {"picture": "bee", "bin": 1},
+          {"picture": "whale", "bin": 0}
+        ],
+        "hints": [
+          "Say each group name. What is the thing on the card?",
+          "Which group has things like this one? Put it there."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one doesn't belong? Which one is not an animal?",
+        "options": [{"picture": "cat"}, {"picture": "dog"}, {"picture": "car"}],
+        "answer": 2,
+        "hints": [
+          "Say what each picture is. What are most of them?",
+          "Which one is not like the others? Why?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is not a fruit?",
+        "options": [{"picture": "apple"}, {"picture": "shoe"}, {"picture": "banana"}],
+        "answer": 1,
+        "hints": [
+          "Say what each picture is. What are most of them?",
+          "Which one is not like the others? Why?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one does not live in water?",
+        "options": [{"picture": "cow"}, {"picture": "fish"}, {"picture": "crab"}],
+        "answer": 0,
+        "hints": [
+          "Say what each picture is. What are most of them?",
+          "Which one is not like the others? Why?"
+        ]
+      },
+      {
+        "type": "teach-robot",
+        "say": "Teach the robot to sort food and animals. Show it examples first. Teach the robot: food or animal?",
+        "groups": [{"picture": "apple", "text": "Food"}, {"picture": "dog", "text": "Animals"}],
+        "examples": [
+          {"picture": "apple", "group": 0, "looks": ["red", "round"], "name": "apple"},
+          {"picture": "dog", "group": 1, "looks": ["brown", "four legs"], "name": "dog"},
+          {"picture": "banana", "group": 0, "looks": ["yellow", "long"], "name": "banana"},
+          {"picture": "cow", "group": 1, "looks": ["black and white", "four legs"], "name": "cow"}
+        ],
+        "tests": [
+          {"picture": "strawberry", "group": 0, "looks": ["red", "small"], "name": "strawberry"},
+          {"picture": "ladybug", "group": 1, "looks": ["red", "round", "small"], "name": "ladybug"},
+          {"picture": "lemon", "group": 0, "looks": ["yellow", "round"], "name": "lemon"},
+          {"picture": "pig", "group": 1, "looks": ["pink", "four legs"], "name": "pig"}
+        ],
+        "hints": [
+          "Is it something we eat, or is it alive and moving? Which group is that?",
+          "The robot looked at the color. Does red mean food? What should it look at instead?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Laundry Sort: Sort laundry together: first by kind (socks, shirts, pants), then by whose it is. Match sock pairs at the end. Ask your child to say the rule each time."
+      }
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "id": "k3-s01-l01",
+  "order": 1,
+  "title": "Push it, pull it",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["K-PS2-1"],
+  "objective": "Your child finds that things start to move when something pushes or pulls them. They tell a push from a pull by which way the thing goes, and point to where a ball will roll before they push it.",
+  "objectiveChild": "I can tell a push from a pull and say which way a thing will go.",
+  "durationMin": 18,
+  "sessions": 2,
+  "materials": [
+    "A stuffed animal",
+    "A bath towel",
+    "A ball that rolls well",
+    "Two small boxes, each with a string taped to the front",
+    "A coin",
+    "Tape",
+    "Paper and crayons"
+  ],
+  "vocabulary": [
+    { "word": "push", "meaning": "To make something move away from you." },
+    { "word": "pull", "meaning": "To make something move toward you." },
+    { "word": "force", "meaning": "A push or a pull." }
+  ],
+  "prerequisites": ["k3-r01-l01"],
+  "checks": [
+    {
+      "id": "k3-s01-l01-c1",
+      "prompt": "Put a small box with a string on the floor. Say: 'Show me a push. Now show me a pull. How are they different?'",
+      "lookFor": "Pushes the box away and pulls it closer, and says or shows that one goes away and one comes to them.",
+      "ifNotYet": "Hold hands and rock back and forth, saying 'to me' and 'away from me'. Do it with the box the next day, then ask again.",
+      "standards": ["K-PS2-1"],
+      "milestone": "Shows a push and a pull and says which way things go."
+    },
+    {
+      "id": "k3-s01-l01-c2",
+      "prompt": "Put a ball between you. Say: 'Point to where it will go if you push from there. Now go to the other side. Where will it go this time?'",
+      "lookFor": "Points away from where they are standing both times, before pushing.",
+      "ifNotYet": "Push the ball from each side and leave a toy where it goes. Look at the toys together, then ask your child to guess one more.",
+      "standards": ["K-PS2-1"],
+      "milestone": "Shows a push and a pull and says which way things go."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-s01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Push it, pull it",
+        "instructions_parent": "Read each one aloud. Have the box with the string ready for number 1. Your child does, circles or draws, and you can write any words they say.",
+        "items": [
+          { "type": "oral", "text": "Use the box. Show me a push. Now show me a pull." },
+          { "type": "choice", "text": "A hand is opening a drawer. Is it a push or a pull?", "choices": ["push", "pull"], "visual": { "kind": "figure", "width": 6, "height": 1.3, "shapes": [
+            { "rect": [1.2, 0.1, 1.6, 1.1], "fill": "wood" }, { "rect": [2.8, 0.45, 0.9, 0.45], "fill": "wood" }, { "circle": [3.8, 0.68, 0.09], "fill": "dark" },
+            { "line": [4.05, 0.68, 5.1, 0.68], "arrow": "end", "width": 3 } ] } },
+          { "type": "problem", "text": "The hand pushes the ball. Draw an arrow to show which way the ball will go.", "answer": "none", "visual": { "kind": "figure", "width": 6, "height": 1.2, "shapes": [
+            { "rect": [0.2, 0.42, 0.9, 0.36], "fill": "light" }, { "rect": [1.1, 0.25, 0.22, 0.7], "fill": "light" }, { "text": "hand", "at": [0.35, 0.1], "size": 12 },
+            { "circle": [1.75, 0.6, 0.38], "fill": "yellow" }, { "line": [0.1, 0.02, 5.9, 0.02] } ] } },
+          { "type": "problem", "text": "Draw something you pull at home.", "answer": "space", "space": 1.5 },
+          { "type": "choice", "text": "Ben walks in front of his sled and holds the rope. Is he pushing it or pulling it? Point: which way will the sled go?", "choices": ["pushing", "pulling"], "visual": { "kind": "figure", "width": 6, "height": 1.35, "shapes": [
+            { "rect": [0.8, 0.25, 1.5, 0.18], "fill": "wood" }, { "line": [0.7, 0.05, 2.5, 0.05, 2.7, 0.2], "width": 2.5 }, { "line": [1.0, 0.25, 1.0, 0.05] }, { "line": [2.1, 0.25, 2.1, 0.05] },
+            { "line": [2.3, 0.34, 4.0, 0.7] }, { "circle": [4.4, 1.15, 0.17], "fill": "light" }, { "line": [4.4, 0.98, 4.4, 0.45], "width": 3 }, { "line": [4.4, 0.8, 4.0, 0.7], "width": 3 },
+            { "line": [4.2, 0.02, 4.4, 0.45, 4.65, 0.02], "width": 3 } ] } }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 5,
+    "screens": [
+      { "type": "show", "say": "A push makes things go away from you. A pull brings things closer.", "show": [{ "picture": "kick" }, { "picture": "sled" }] },
+      {
+        "type": "choose",
+        "say": "You want a sled to follow you up the hill. What do you do with the rope?",
+        "options": [{ "text": "push" }, { "text": "pull" }],
+        "answer": 1,
+        "hints": ["Is the sled coming with you, or going away?", "The sled comes closer to you. Which one brings things closer?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is getting a push?",
+        "options": [{ "picture": "kick" }, { "picture": "rock" }, { "picture": "bench" }],
+        "answer": 0,
+        "hints": ["Which one has something moving away?", "A foot can push too. Look for a foot."]
+      },
+      {
+        "type": "choose",
+        "say": "A ball sits still on flat ground. Nobody touches it, and there is no wind. What will it do?",
+        "options": [{ "text": "roll away" }, { "text": "stay" }],
+        "answer": 1,
+        "hints": ["What makes a ball start to roll?", "It needs a push or a pull. Did it get one?"]
+      },
+      {
+        "type": "choose",
+        "say": "No hands and no engine! What pushes this kite across the sky?",
+        "options": [{ "picture": "sun" }, { "picture": "tree" }, { "picture": "wind" }],
+        "answer": 2,
+        "hints": ["What do you feel on your face on a kite day?", "It is moving air. Which picture shows moving air?"]
+      },
+      {
+        "type": "sort",
+        "say": "Push or pull? Listen to each one, then put it where it goes.",
+        "bins": [{ "text": "Push" }, { "text": "Pull" }],
+        "items": [
+          { "text": "kick a ball", "bin": 0 },
+          { "text": "tug a rope", "bin": 1 },
+          { "text": "press a button", "bin": 0 },
+          { "text": "take off a sock", "bin": 1 }
+        ],
+        "hints": ["Does it go away from you, or come to you?", "Act it out with your hands. Away is a push. Closer is a pull."]
+      },
+      {
+        "type": "choose",
+        "say": "You stand by the tree and push a toy car away from you, to the house. Where does the car go?",
+        "options": [{ "picture": "house" }, { "picture": "tree" }],
+        "answer": 0,
+        "hints": ["Does a push send things closer to you or away?", "You are at the tree. Away from the tree is..."]
+      },
+      { "type": "done", "say": "You know your pushes and pulls!", "offscreen": "Find one thing in the kitchen that you push and one thing that you pull." }
+    ]
+  }
+}

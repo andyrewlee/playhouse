@@ -1,0 +1,143 @@
+{
+  "id": "g2-m06-l02",
+  "order": 2,
+  "title": "Choose the right tool",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.MD.A.1", "MP5"],
+  "objective": "Your child picks the right tool for a measuring job and uses it well: a ruler for small things, a yardstick or a meter stick for long straight things, and a measuring tape for very long or curved things. They learn that a ruler is often 1 foot (12 inches), a yardstick is 1 yard (3 feet, or 36 inches) and a meter stick is 1 meter (100 centimeters), and they measure something longer than the tool by marking where it ends and moving it along.",
+  "objectiveChild": "I can choose a ruler, a yardstick, a meter stick or a measuring tape to fit the job.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A 12-inch ruler",
+    "A measuring tape",
+    "A yardstick or a meter stick",
+    "A ball or an orange",
+    "Painter's tape",
+    "A jar",
+    "A spoon",
+    "An index card",
+    "Paper and a pencil",
+    "Sticky notes"
+  ],
+  "vocabulary": [
+    {"word": "foot", "meaning": "A unit of length that is 12 inches. Many rulers are 1 foot long."},
+    {"word": "yard", "meaning": "A unit of length that is 3 feet, or 36 inches. A yardstick is 1 yard long."},
+    {"word": "meter", "meaning": "A unit of length that is 100 centimeters. A meter stick is 1 meter long, a little longer than a yardstick."},
+    {"word": "measuring tape", "meaning": "A long tool for measuring that can bend around round things."},
+    {"word": "tool", "meaning": "Something you use to do a job. Rulers and tapes are measuring tools."}
+  ],
+  "prerequisites": ["g2-m06-l01"],
+  "checks": [
+    {
+      "id": "g2-m06-l02-c1",
+      "prompt": "Put out a ruler, a yardstick or meter stick, and a measuring tape. Say: 'Which tool would you use to measure a paper clip? A doorway? All the way around a jar? Why?'",
+      "lookFor": "The ruler for the paper clip, the yardstick, meter stick or tape for the doorway, and the tape for around the jar, with a reason about size or bending.",
+      "ifNotYet": "Try the wrong tool on purpose: measure around a jar with a ruler. 'What went wrong? Which tool can bend?' Then pick tools for 3 jobs a day for a week.",
+      "standards": ["2.MD.A.1"],
+      "milestone": "All checks right on one day, with a reason for each tool."
+    },
+    {
+      "id": "g2-m06-l02-c2",
+      "prompt": "Say: 'Measure how long this table is with the ruler. It's longer than the ruler, so how will you do it?'",
+      "lookFor": "Your child marks where the ruler ends, moves the ruler so it starts right at the mark with no gap or overlap, and adds the lengths, such as 12 inches and 12 inches and 9 inches.",
+      "ifNotYet": "Use a sticky note at each place the ruler ends, and count each full ruler as 12 inches. Then show the same table with the yardstick or tape: one tool, no moving.",
+      "standards": ["2.MD.A.1"],
+      "milestone": "All checks right on one day, with a reason for each tool."
+    },
+    {
+      "id": "g2-m06-l02-c3",
+      "prompt": "Hand your child a measuring tape. Say: 'Measure how wide the door is. Tell me the number and the unit.'",
+      "lookFor": "The tape pulled straight from one side to the other, the start of the tape at the edge, the number read at the other side, and a unit said with it.",
+      "ifNotYet": "Hold one end of the tape for your child at first, and show where the tape's 0 is (often at the metal hook). Measure one long thing a day with the tape.",
+      "standards": ["2.MD.A.1"],
+      "milestone": "All checks right on one day, with a reason for each tool."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m06-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Choose the right tool",
+        "instructions_parent": "Have a ruler, a yardstick or meter stick, and a measuring tape on hand. Read each problem aloud if needed. Your child answers in words or numbers, and measures for real in problems 8 and 10.",
+        "items": [
+          {"type": "problem", "text": "Which tool would you use to measure a pencil?", "answer": "box", "box_width": 2.2},
+          {"type": "problem", "text": "Nadia is knitting a winter hat. Which tool should Nadia use to measure around a head?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "How many inches long is a 1-foot ruler?", "answer": "box"},
+          {"type": "problem", "text": "How many feet are in 1 yard? ___ feet\nHow many inches are in 1 yard? ___ inches", "answer": "none"},
+          {"type": "problem", "text": "How many centimeters long is a meter stick?", "answer": "box"},
+          {"type": "choice", "text": "Which is longer? Circle it.", "choices": ["a yardstick", "a meter stick"]},
+          {"type": "problem", "text": "Tomasz measures a rug with a 12-inch ruler. Tomasz lays it down 2 full times, then measures 5 more inches. How long is the rug?", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "Will a new dresser fit through your bedroom door? Measure the width of the doorway with a measuring tape. Write the number and the unit.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Haruto says, \"I'll measure the soccer field with my ruler.\" What would you tell Haruto?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Choose a tool and measure the longest thing you can find in your bedroom. Write what you measured, the tool and the length with its unit.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Pick the tool that fits the job. Small things, long things and round things need different tools.", "show": [{"text": "ruler: 1 foot"}, {"text": "yardstick: 1 yard"}, {"text": "meter stick: 1 meter"}, {"text": "measuring tape: bends"}]},
+      {
+        "type": "choose",
+        "say": "You want to measure all the way around a ball. Which tool should you use?",
+        "options": [{"text": "a measuring tape"}, {"text": "a ruler"}, {"text": "a yardstick"}],
+        "answer": 0,
+        "hints": [
+          "Can a stiff stick wrap around something round?",
+          "Which tool can bend?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You want to measure a crayon. Which tool fits the job best?",
+        "options": [{"text": "a meter stick"}, {"text": "a long measuring tape"}, {"text": "a ruler"}],
+        "answer": 2,
+        "hints": [
+          "Is a crayon small or long?",
+          "Which tool is small and easy to hold right beside a crayon?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A table is longer than a 12-inch ruler. Max lays the ruler down, marks its end, then lays it down again right after the mark. How many inches has he measured so far?",
+        "a": 12,
+        "b": 12,
+        "op": "+",
+        "options": [13, 24, 36],
+        "answer": 24,
+        "hints": [
+          "How many inches long is the ruler each time?",
+          "12 inches and 12 inches more. Add the tens, then the ones."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Nell wants to measure how long the kitchen table is in centimeters. Which tool should she use?",
+        "options": [{"text": "a ruler with only inches"}, {"text": "a meter stick"}],
+        "answer": 1,
+        "hints": [
+          "Which unit does Nell want: inches or centimeters?",
+          "Which tool is marked in centimeters, and is long enough for a table?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is longer, a yardstick or a meter stick?",
+        "options": [{"text": "a yardstick"}, {"text": "a meter stick"}, {"text": "They are the same length."}],
+        "answer": 1,
+        "hints": [
+          "A yardstick is 36 inches. A meter stick is 100 centimeters. Can you compare them side by side at home?",
+          "A meter is about 39 inches. Which is more inches, 36 or 39?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You picked tools that fit the job and measured long things too.",
+        "offscreen": "Use a measuring tape to find how long your bed is. Which unit did you use?"
+      }
+    ]
+  }
+}

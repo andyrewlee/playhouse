@@ -1,0 +1,150 @@
+{
+  "id": "g8-m03-l01",
+  "order": 1,
+  "title": "The unit rate is the slope",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.EE.B.5", "MP4"],
+  "objective": "Your child graphs a proportional relationship from a table, an equation or a description, and reads its unit rate as the slope of the line: how far the line rises for every 1 unit it runs to the right. They find the slope from any two points as rise ÷ run, see that a steeper line on the same grid means a greater unit rate, and say what the slope means with its units, such as 3.5 meters per second for a climbing drone.",
+  "objectiveChild": "I can graph a proportional relationship and read its unit rate as the slope of the line.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "20 pennies",
+    "10 nickels",
+    "A ruler marked in millimeters",
+    "A mug or a can",
+    "Grid paper",
+    "Colored pencils",
+    "A pencil",
+    "A calculator for checking",
+    "Two dice",
+    "Index cards",
+    "A phone stopwatch"
+  ],
+  "vocabulary": [
+    {"word": "slope", "meaning": "How steep a line is: how far it goes up (or down) for every 1 unit it goes to the right. It is the rise divided by the run."},
+    {"word": "rise", "meaning": "How far up (or down) you move between two points on a line."},
+    {"word": "run", "meaning": "How far to the right you move between two points on a line."},
+    {"word": "unit rate", "meaning": "The amount of y for exactly 1 of x, such as 3.5 meters per second. On the graph of a proportional relationship it is the slope."}
+  ],
+  "prerequisites": ["g7-m01-l05", "g7-m01-l03"],
+  "checks": [
+    {
+      "id": "g8-m03-l01-c1",
+      "prompt": "Write a table: hours 2, 5, 8 and kilometers cycled 9, 22.5, 36. Say: 'Graph this with hours on the x-axis. What is the slope of your line, and what does it mean?'",
+      "lookFor": "A straight line through (0, 0), (2, 9), (5, 22.5) and (8, 36). The slope is 4.5: from (2, 9) to (8, 36) the line rises 27 for a run of 6, and 27 ÷ 6 = 4.5. It means the cyclist rides 4.5 kilometers per hour, the unit rate.",
+      "ifNotYet": "Add rows for 0 hours and 1 hour (0 and 4.5 kilometers) and plot those first. Trace the run from x = 1 to x = 2 with a finger, then the rise. Graph one table a day for a week, then ask again.",
+      "standards": ["8.EE.B.5"],
+      "milestone": "All checks right on one day, with the slope said as a unit rate with its units."
+    },
+    {
+      "id": "g8-m03-l01-c2",
+      "prompt": "Say: 'A bathtub fills at a steady rate shown by y = 1.5x, where x is minutes and y is liters. Graph it for 0 to 6 minutes. Show me the slope on your graph in two different ways.'",
+      "lookFor": "A line through (0, 0), (2, 3), (4, 6) and (6, 9). Your child shows a run of 1 with a rise of 1.5, and a run of 2 with a rise of 3, and says both mean 1.5 liters per minute.",
+      "ifNotYet": "Make a table for x = 0, 1, 2, 3 first, then plot. Draw the run in one color and the rise in another. Graph one equation a day for a week, then ask again.",
+      "standards": ["8.EE.B.5"],
+      "milestone": "All checks right on one day, with the slope said as a unit rate with its units."
+    },
+    {
+      "id": "g8-m03-l01-c3",
+      "prompt": "On one grid, with hours on the x-axis and dollars earned on the y-axis, draw line A from (0, 0) through (2, 30) and line B from (0, 0) through (3, 30). Say: 'Which line is steeper? Which person earns more per hour? Are those the same question?'",
+      "lookFor": "Line A is steeper, with a slope of 15 ($15 per hour); line B has a slope of 10 ($10 per hour). Yes: on the same axes and scales, the steeper line has the greater unit rate.",
+      "ifNotYet": "Put a finger on x = 1 and slide up to each line to read the dollars for 1 hour. Then compare. Compare two lines a day for a week, then ask again.",
+      "standards": ["8.EE.B.5", "MP4"],
+      "milestone": "All checks right on one day, with the slope said as a unit rate with its units."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m03-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The unit rate is the slope",
+        "instructions_parent": "Read the problems aloud if that helps. Your child graphs y = 3x on the grid in problem 4, uses the work spaces for the others, and gives each slope with its units when the problem has units.",
+        "items": [
+          {"type": "problem", "text": "A table shows the hours Amara babysits, 1, 2 and 3, and the dollars earned, 12, 24 and 36. What is the slope of its graph?", "answer": "box", "box_width": 1.6, "visual": {"kind": "table", "rows": [["Hours", "1", "2", "3"], ["Dollars earned", "12", "24", "36"]]}},
+          {"type": "problem", "text": "A proportional line goes through (0, 0) and (4, 10). What is its slope?", "answer": "box", "box_width": 1.3, "work": 0.5},
+          {"type": "problem", "text": "A proportional line goes through (0, 0) and (6, 4). What is its slope?", "answer": "box", "box_width": 1.3, "work": 0.5},
+          {"type": "problem", "text": "Graph y = 3x for x from 0 to 4. Name three points on the line.", "answer": "lines", "lines": 1, "visual": {"kind": "coordinate", "size": 12}},
+          {"type": "problem", "text": "A rain gauge collects 6 millimeters every 2 hours at a steady rate. Name three points on its graph and give the slope.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A proportional line goes through (2, 5) and (6, 15). Find its slope from those two points.", "answer": "box", "box_width": 1.3, "work": 0.6},
+          {"type": "problem", "text": "Which line is steeper: the line from (0, 0) through (5, 8), or the line from (0, 0) through (8, 5)?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A drone climbs 2.5 meters per second. What point on its graph has x = 4?", "answer": "box", "box_width": 1.3, "work": 0.5},
+          {"type": "problem", "text": "Kofi says the slope of the line through (0, 0) and (3, 12) is 1/4, because 3 ÷ 12 = 1/4. What did Kofi do, and what is the slope?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Two cyclists are graphed on one grid with minutes on the x-axis and kilometers on the y-axis. Cyclist A's line goes through (0, 0) and (10, 4). Cyclist B's line goes through (0, 0) and (10, 3). Who is faster, and by how much each minute?", "answer": "lines", "lines": 2, "visual": {"kind": "coordinate", "size": 10, "points": [{"x": 10, "y": 4, "label": "A"}, {"x": 10, "y": 3, "label": "B"}], "segments": [{"x1": 0, "y1": 0, "x2": 10, "y2": 4}, {"x1": 0, "y1": 0, "x2": 10, "y2": 3}]}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "On the graph of a proportional relationship, the slope is the unit rate: how far the line rises each time it runs 1 to the right.", "show": [{"text": "slope = rise ÷ run"}, {"text": "slope = unit rate"}, {"text": "steeper line, greater rate"}]},
+      {
+        "type": "choose",
+        "say": "A drone climbs at a steady rate. After 2, 4 and 6 seconds it is 7, 14 and 21 meters up. With seconds on the x-axis, what is the slope of its graph?",
+        "options": [{"text": "7 meters per second"}, {"text": "3.5 meters per second"}, {"text": "2/7 meter per second"}],
+        "answer": 1,
+        "hints": [
+          "The slope is rise ÷ run. Is the rise in meters or in seconds?",
+          "Divide the meters by the seconds in any one row."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A proportional line goes through (0, 0) and (5, 20), with minutes on the x-axis and liters on the y-axis. When the line runs 1 to the right, how far does it rise?",
+        "options": [{"text": "5"}, {"text": "20"}, {"text": "4"}],
+        "answer": 2,
+        "hints": [
+          "From (0, 0) to (5, 20), what is the run, and what is the rise?",
+          "Share the rise equally over each step of the run."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A tank fills with 36 liters in 4 minutes. How many liters each minute? That is the slope of its graph.",
+        "a": 36,
+        "b": 4,
+        "op": "÷",
+        "options": [9, 32, 40],
+        "answer": 9,
+        "hints": [
+          "The slope is liters divided by minutes.",
+          "How many 4s make 36?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two lines go through (0, 0) on the same grid, with minutes on the x-axis and meters on the y-axis: y = 3x and y = 5x. Which line is steeper?",
+        "options": [{"text": "y = 5x"}, {"text": "y = 3x"}, {"text": "They are equally steep."}],
+        "answer": 0,
+        "hints": [
+          "What is the slope of each line?",
+          "For a run of 1, which line rises more?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Every line here goes through (0, 0), on the same grid. Sort them: steeper than y = 2x, or less steep?",
+        "bins": [{"text": "Steeper than y = 2x"}, {"text": "Less steep than y = 2x"}],
+        "items": [
+          {"text": "y = 3x", "bin": 0},
+          {"text": "y = 0.5x", "bin": 1},
+          {"text": "Line through (3, 9)", "bin": 0},
+          {"text": "Line through (4, 4)", "bin": 1},
+          {"text": "Table: x 2, y 5", "bin": 0},
+          {"text": "Table: x 10, y 15", "bin": 1}
+        ],
+        "hints": [
+          "Find the slope of each one: y ÷ x, or the number in front of x.",
+          "Is that slope bigger than 2 or smaller than 2?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You graphed proportional relationships and read each unit rate as the slope of the line.",
+        "offscreen": "Time how many seconds it takes to fill a measuring cup from the tap. Graph cups against seconds. What is the slope, and what does it mean?"
+      }
+    ]
+  }
+}

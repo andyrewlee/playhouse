@@ -1,0 +1,77 @@
+{
+  "id": "g2-s01-l03",
+  "order": 3,
+  "title": "Take it apart, make it new",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["2-PS1-3"],
+  "objective": "Your child builds two different things from the same 12 pieces and counts the pieces each time. They explain that the pieces stayed the same and only the way they were put together changed.",
+  "objectiveChild": "I can take something apart, make something new from the pieces, and explain what changed.",
+  "durationMin": 25,
+  "sessions": 3,
+  "materials": [
+    "12 building bricks or blocks of a few shapes",
+    "A second matching set, if you have one",
+    "A cup",
+    "An old click pen that comes apart",
+    "A plate",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "piece", "meaning": "One of the parts that make up a thing." },
+    { "word": "arrange", "meaning": "To put things in place in a certain way." },
+    { "word": "take apart", "meaning": "To separate a thing into its pieces." },
+    { "word": "frame", "meaning": "The strong inside part that holds something up." }
+  ],
+  "prerequisites": ["g2-s01-l02"],
+  "checks": [
+    {
+      "id": "g2-s01-l03-c1",
+      "prompt": "Give your child 8 blocks. Say: 'Make something with all of them. Now take it apart and make something new with all of them. What changed? What stayed the same?'",
+      "lookFor": "Two different things. The pieces and how many there are stayed the same; the way they are put together changed.",
+      "ifNotYet": "Go down to 5 pieces, each a different color. Name each piece's place in the first thing and then in the second, and count aloud both times.",
+      "standards": ["2-PS1-3"],
+      "milestone": "Explains how the same small pieces can make different things."
+    },
+    {
+      "id": "g2-s01-l03-c2",
+      "prompt": "Build a flat square of 9 blocks, then spread the same 9 into a long line while your child watches. Say: 'Which one had more blocks? How could you prove it?'",
+      "lookFor": "Neither. It is the same 9 blocks, and counting them proves it.",
+      "ifNotYet": "Let your child do the moving themselves, one block at a time, and stop halfway to count how many there are altogether.",
+      "standards": ["2-PS1-3"],
+      "milestone": "Explains how the same small pieces can make different things."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-s01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Take it apart, make it new",
+        "instructions_parent": "Put the bricks away until 8, then hand over 6 blocks or paper shapes. There are two good answers to 6. Look for the reason.",
+        "items": [
+          { "type": "problem", "text": "You build a robot with 9 blocks, take it apart and use every block to build a bed. How many blocks are in the bed?", "answer": "box" },
+          { "type": "problem", "text": "What changed when the robot turned into the bed? What stayed the same?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Tia's long wall and Ben's small tower each have 10 bricks. Ben says Tia has more. Is he right? How could they check?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Before a big thing is moved in pieces, why might workers number each piece?", "answer": "lines", "lines": 1 },
+          { "type": "choice", "text": "Which of these is making something new from the same pieces?", "choices": ["melting a candle", "turning a block house into a block truck", "eating an apple"] },
+          { "type": "problem", "text": "The parts of a bike are lying in a pile. Is it a bike? Explain what you think.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name something at home that is made of small pieces. What else could the same pieces make?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Take 6 blocks or paper shapes. Draw two different things you can make with the same 6.", "answer": "space", "space": 1.8 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 5,
+    "screens": [
+      { "type": "show", "say": "The same blocks can be a tower today and a train tomorrow. Let's think about pieces.", "show": [{ "picture": "blocks" }, { "picture": "train" }] },
+      { "type": "choose", "say": "A tower has 7 blocks. You take it apart and use all of them to make a dog. How many blocks are in the dog?", "options": [{ "text": "4" }, { "text": "7" }, { "text": "14" }], "answer": 1, "hints": ["Did you add any blocks or leave any out?", "All the tower's blocks went into the dog. How many did the tower have?"] },
+      { "type": "choose", "say": "The blocks were a house. Now they are a truck. What changed?", "options": [{ "text": "how they are put together" }, { "text": "what the blocks are made of" }, { "text": "how many there are" }], "answer": 0, "hints": ["Pick up one block. Is it a different block now?", "Same blocks, same number. So what is new?"] },
+      { "type": "sort", "say": "You take a brick castle apart and build a boat from every brick. Same or different?", "bins": [{ "text": "Stays the same" }, { "text": "Is different" }], "items": [{ "text": "the number of bricks", "bin": 0 }, { "text": "the shape of the whole thing", "bin": 1 }, { "text": "what each brick is made of", "bin": 0 }, { "text": "what it can be used for", "bin": 1 }], "hints": ["Think about one brick, then about the whole thing.", "Bricks don't change when you move them. What about the thing they make?"] },
+      { "type": "order", "say": "Put the steps in order to turn an old toy into a new one.", "items": [{ "text": "Look at the old toy" }, { "text": "Take it apart" }, { "text": "Plan with the loose pieces" }, { "text": "Put them together a new way" }], "hints": ["What must happen before you can use the pieces?", "You can't plan with loose pieces until the toy is apart."] },
+      { "type": "choose", "say": "Kai's 10 bricks make a long line. Mia's 10 bricks make a small box. Who has more bricks?", "options": [{ "text": "Kai" }, { "text": "Mia" }, { "text": "They have the same" }], "answer": 2, "hints": ["Does being longer mean having more pieces?", "Count each one's bricks. What do you get?"] },
+      { "type": "choose", "say": "Workers move a bridge to a new place, stone by stone. What will help them the most?", "options": [{ "text": "washing each stone" }, { "text": "putting a number on each stone" }, { "text": "breaking the stones up small" }], "answer": 1, "hints": ["What will be hard when they rebuild it?", "How could they know where each stone goes?"] },
+      { "type": "done", "say": "Same pieces, new things. You've got it!", "offscreen": "Take 10 pieces of anything. How many different animals can you make before dinner?" }
+    ]
+  }
+}

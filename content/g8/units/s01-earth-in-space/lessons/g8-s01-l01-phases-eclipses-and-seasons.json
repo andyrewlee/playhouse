@@ -1,0 +1,118 @@
+{
+  "id": "g8-s01-l01",
+  "order": 1,
+  "title": "Phases, eclipses and seasons",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-ESS1-1"],
+  "objective": "Your child models the sun, Earth and moon with a lamp, a ball and their own head. They use the model to explain that phases are changing views of the moon's lit half, that eclipses need a straight line and a shadow, and that Earth's steady tilt gives each half of the world its turn toward the sun.",
+  "objectiveChild": "I can use a model to explain why the moon has phases, why eclipses are rare, and what Earth's tilt does.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A lamp with the shade off",
+    "A light-colored ball 2 to 4 inches across, on a pencil",
+    "An orange with a pencil or skewer through it",
+    "A pen",
+    "Slips of paper and a timer",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "phase", "meaning": "How much of the moon's lit half we can see from Earth." },
+    { "word": "solar eclipse", "meaning": "When the moon passes between the sun and Earth and its shadow falls on Earth." },
+    { "word": "lunar eclipse", "meaning": "When Earth passes between the sun and the moon and Earth's shadow falls on the moon." },
+    { "word": "orbit", "meaning": "The path one object takes around another in space." },
+    { "word": "axis", "meaning": "The line through a planet that it spins around. Earth's leans about 23.5 degrees." }
+  ],
+  "prerequisites": ["g5-s04-l04"],
+  "checks": [
+    {
+      "id": "g8-s01-l01-c1",
+      "prompt": "With the lamp and ball, say: 'Show me a first quarter moon, then a full moon. What is lit, and what do you see from Earth?'",
+      "lookFor": "Holds the ball a quarter turn from the lamp, then with their back to it. Says half the moon is lit both times, and only the view changes.",
+      "ifNotYet": "Color half of the ball and keep that half facing the lamp. Walk around it together, naming each phase, once a day until your child can place the ball themselves.",
+      "standards": ["MS-ESS1-1"],
+      "milestone": "Models the sun, Earth and moon to explain phases, eclipses and seasons."
+    },
+    {
+      "id": "g8-s01-l01-c2",
+      "prompt": "Say: 'A friend says there should be a solar eclipse at every new moon. What would you show them?'",
+      "lookFor": "Moves the ball past the lamp a little too high or too low, and explains that the moon's path is tilted, so the shadow usually misses Earth.",
+      "ifNotYet": "Hold the ball at eye level and then a hand higher, and ask each time where its shadow falls. Then have your child explain the difference.",
+      "standards": ["MS-ESS1-1"],
+      "milestone": "Models the sun, Earth and moon to explain phases, eclipses and seasons."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-s01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Phases, eclipses and seasons",
+        "instructions_parent": "Put the reading and the drawings away first. When the page is finished, let your child check 4 and 8 with the ball and lamp. In 6, look for evidence, not just a rule.",
+        "items": [
+          { "type": "problem", "text": "How much of the moon is lit by the sun at any moment? Why don't we always see all of that part?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Put these in order for one trip around Earth, starting with new moon: full moon, first quarter, third quarter.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "In which phase can a solar eclipse happen? In which phase can a lunar eclipse happen?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw the sun, Earth and moon during a lunar eclipse. Label them and shade Earth's shadow.", "answer": "space", "space": 1.6 },
+          { "type": "problem", "text": "Why isn't there an eclipse every month?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Priya sees a half moon and says, \"Earth's shadow is covering the other half.\" Write what you would tell her, with one piece of evidence.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Earth's axis points the same way all year. What does that mean for the northern half of the world in June and in December?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Imagine you are standing on the side of the moon that faces Earth on the night of a full moon here. Where is the sun in your sky, and what does Earth look like? Explain.", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "The sun, Earth and moon are always moving. Let's see what your model can explain.", "show": [{ "text": "sun" }, { "text": "Earth" }, { "text": "moon" }] },
+      {
+        "type": "choose",
+        "say": "You see a crescent moon. Why is the rest of the moon dark?",
+        "options": [{ "text": "Earth's shadow is on it" }, { "text": "It is the moon's own night side" }, { "text": "Clouds are covering it" }],
+        "answer": 1,
+        "hints": ["Is anything between the sun and the moon?", "The sun lights only the side that faces it. What about the other side?"]
+      },
+      {
+        "type": "order",
+        "say": "Put the phases in order, starting with new moon.",
+        "items": [{ "text": "new moon" }, { "text": "first quarter" }, { "text": "full moon" }, { "text": "third quarter" }],
+        "hints": ["The lit part grows first, then shrinks.", "First quarter comes a quarter of the way around. Full moon is halfway."]
+      },
+      {
+        "type": "choose",
+        "say": "It is a full moon. Where is Earth?",
+        "options": [{ "text": "off to one side" }, { "text": "behind the moon" }, { "text": "between the sun and the moon" }],
+        "answer": 2,
+        "hints": ["In the model, where was your back when you saw a full moon?", "To see the whole lit side, you stand between the light and the ball."]
+      },
+      {
+        "type": "sort",
+        "say": "What causes each one?",
+        "bins": [{ "text": "Our view changes" }, { "text": "A shadow falls" }],
+        "items": [
+          { "text": "crescent moon", "bin": 0 },
+          { "text": "solar eclipse", "bin": 1 },
+          { "text": "half moon", "bin": 0 },
+          { "text": "lunar eclipse", "bin": 1 }
+        ],
+        "hints": ["Which ones happen every single month?", "Eclipses need a shadow. Phases don't."]
+      },
+      {
+        "type": "choose",
+        "say": "Why isn't there an eclipse every month?",
+        "options": [{ "text": "The moon's path is tilted" }, { "text": "The moon stops moving" }, { "text": "The sun is too bright" }],
+        "answer": 0,
+        "hints": ["In the model, what happened when you held the ball a bit high?", "The shadow usually passes above or below Earth. What makes it miss?"]
+      },
+      {
+        "type": "choose",
+        "say": "In December, which way does the northern half of Earth lean?",
+        "options": [{ "text": "toward the sun" }, { "text": "away from the sun" }, { "text": "it stands straight up" }],
+        "answer": 1,
+        "hints": ["Is December a warm or a cold month in the north?", "The axis points the same way all year. In June the north leans toward the sun."]
+      },
+      { "type": "done", "say": "You can explain the sky with a lamp and a ball.", "offscreen": "Find the moon this week. Point to where the sun must be." }
+    ]
+  }
+}

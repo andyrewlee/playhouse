@@ -1,0 +1,153 @@
+{
+  "id": "g4-m11-l01",
+  "order": 1,
+  "title": "Metric units and conversion tables",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.MD.A.1", "MP7"],
+  "objective": "Your child learns how big the metric units are compared with each other: a kilometer is 1,000 meters, a meter is 100 centimeters, a kilogram is 1,000 grams and a liter is 1,000 milliliters. They convert a larger unit into a smaller one by multiplying (4 m = 400 cm) and record the equivalents in a two-column table. Real objects give each unit a size your child can picture.",
+  "objectiveChild": "I can change kilometers, meters, kilograms and liters into smaller units and show them in a table.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "An empty 1-liter bottle",
+    "A measuring cup with milliliter marks",
+    "A meter stick or a tape measure with centimeters",
+    "5 socks",
+    "A ruler with centimeters",
+    "A few paper clips",
+    "A kitchen scale, if you have one",
+    "Scrap paper",
+    "An index card",
+    "A sticky note",
+    "A die for each player",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "metric system", "meaning": "A set of units where each unit is 10, 100 or 1,000 times another, like meters and centimeters."},
+    {"word": "convert", "meaning": "Change a measurement into a different unit without changing how long, heavy or full it is."},
+    {"word": "equivalent", "meaning": "Worth the same. 1 m and 100 cm are equivalent."},
+    {"word": "conversion table", "meaning": "A two-column table that shows the same amounts in two units."}
+  ],
+  "prerequisites": ["g4-m05-l01", "g3-m07-l04"],
+  "checks": [
+    {
+      "id": "g4-m11-l01-c1",
+      "prompt": "Say: 'Which is bigger, a kilometer or a meter? How many meters make a kilometer? Name something about a meter long.'",
+      "lookFor": "A kilometer is bigger; 1 km = 1,000 m; something like a baseball bat, a big step for a grown-up or the height of a kitchen counter.",
+      "ifNotYet": "Walk a kilometer together one day and count your steps for the first 100 meters on a measured path or track. Each day for a week, say one metric fact out loud on a walk, then ask again.",
+      "standards": ["4.MD.A.1"],
+      "milestone": "All checks right on one day."
+    },
+    {
+      "id": "g4-m11-l01-c2",
+      "prompt": "Say: 'Make a two-column table with meters on the left and centimeters on the right, for 1 to 5 meters.'",
+      "lookFor": "1 and 100, 2 and 200, 3 and 300, 4 and 400, 5 and 500, with the columns labeled m and cm.",
+      "ifNotYet": "Lay the meter stick down and mark each meter with a sock. Count the centimeters by 100s as you walk. Fill in one row at a time, then try the table again on a new day.",
+      "standards": ["4.MD.A.1", "MP7"],
+      "milestone": "All checks right on one day."
+    },
+    {
+      "id": "g4-m11-l01-c3",
+      "prompt": "Say: 'How many grams are in 6 kilograms? How many milliliters are in 4 liters?'",
+      "lookFor": "6,000 g and 4,000 mL, with 'each one is 1,000, so I multiply by 1,000'.",
+      "ifNotYet": "Start a table for kilograms and grams together: 1 and 1,000, 2 and 2,000. 'What changes from row to row?' Practice one table a day for a week.",
+      "standards": ["4.MD.A.1"],
+      "milestone": "All checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m11-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Metric units and conversion tables",
+        "instructions_parent": "Your child writes each answer with its unit, in the box or on the line, and fills in the table for problem 7. A meter stick and a liter bottle make the units real.",
+        "items": [
+          {"type": "equation", "expression": "1 m = ___ cm"},
+          {"type": "equation", "expression": "6 m = ___ cm", "text": "A garden hose is 6 m long."},
+          {"type": "equation", "expression": "1 kg = ___ g"},
+          {"type": "equation", "expression": "8 kg = ___ g", "text": "A bag of dog food holds 8 kg."},
+          {"type": "equation", "expression": "9 L = ___ mL"},
+          {"type": "equation", "expression": "3 km = ___ m", "text": "A charity fun run is 3 km long."},
+          {"type": "problem", "answer": "none", "text": "Fill in this table.", "visual": {"kind": "table", "rows": [["km", "m"], ["1", ""], ["2", ""], ["5", ""], ["10", ""]]}},
+          {"type": "problem", "text": "Mei's jump rope is 250 cm long. Lucía's is 3 m long. Whose rope is longer? Show how you know.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Kwame says 7 L = 700 mL. Fix Kwame's work.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A bike trail is 12 km long. How many meters is that?", "answer": "box", "box_width": 1.8}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Each metric unit is 10, 100 or 1000 times another. To change a big unit into a small one, multiply.", "show": [{"text": "1 km = 1,000 m"}, {"text": "1 m = 100 cm"}, {"text": "1 kg = 1,000 g"}, {"text": "1 L = 1,000 mL"}]},
+      {
+        "type": "choose",
+        "say": "Which unit is best for the length of a pencil?",
+        "options": [{"text": "kilometers"}, {"text": "meters"}, {"text": "centimeters"}],
+        "answer": 2,
+        "hints": [
+          "A pencil fits in your hand. Is it longer or shorter than a meter stick?",
+          "Kilometers are for long walks. Which unit is smaller than a meter?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A meter is 100 centimeters. How many centimeters are in 4 meters?",
+        "a": 4,
+        "b": 100,
+        "op": "×",
+        "options": [40, 104, 400],
+        "answer": 400,
+        "hints": [
+          "Each meter is 100 centimeters. How many groups of 100 do you need?",
+          "What is 4 groups of 100? Count by hundreds."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many grams are in 3 kilograms?",
+        "options": [{"text": "30 g"}, {"text": "300 g"}, {"text": "3,000 g"}],
+        "answer": 2,
+        "hints": [
+          "A kilogram is 1,000 grams. How many groups of 1,000 do you need?",
+          "What is 3 × 1,000? Think 3 thousands."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A table says 1 L is 1,000 mL and 2 L is 2,000 mL. What goes next to 5 L?",
+        "options": [{"text": "500 mL"}, {"text": "5,000 mL"}, {"text": "6,000 mL"}],
+        "answer": 1,
+        "hints": [
+          "How much does the mL column grow each time the L column grows by 1?",
+          "Each liter adds 1,000 mL. What is 5 × 1,000?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these lengths in order from shortest to longest.",
+        "items": [{"text": "60 cm"}, {"text": "300 cm"}, {"text": "4 m"}, {"text": "1 km"}],
+        "hints": [
+          "Change the meters into centimeters so they all use the same unit.",
+          "4 m is 4 groups of 100 cm. Is that more or less than 300 cm?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the same length as 7 meters?",
+        "options": [{"text": "70 cm"}, {"text": "700 cm"}, {"text": "7,000 cm"}],
+        "answer": 1,
+        "hints": [
+          "How many centimeters are in each meter?",
+          "7 groups of 100. Count by hundreds 7 times."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You changed big units into small ones and kept the amount the same.",
+        "offscreen": "Find a package in the kitchen that shows grams or milliliters. Is it more or less than a kilogram or a liter?"
+      }
+    ]
+  }
+}

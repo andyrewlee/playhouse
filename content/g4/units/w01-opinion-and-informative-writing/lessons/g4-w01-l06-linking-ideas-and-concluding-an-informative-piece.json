@@ -1,0 +1,167 @@
+{
+  "id": "g4-w01-l06",
+  "order": 6,
+  "title": "Linking ideas and concluding an informative piece",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.4.2.c", "W.4.2.e"],
+  "objective": "Your child links the ideas inside each section of an informative piece with words and phrases such as another, for example, also, because, in addition and especially. Your child ends the piece with a concluding statement or section that wraps up the information from every section, and finishes a whole informative piece from introduction to conclusion.",
+  "objectiveChild": "I can link the ideas in each section with words like another, for example, also and because, and end my informative piece with a conclusion that wraps up the information.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The two model pieces in this lesson, Nora's first draft and Camels: Made for the Desert, copied or printed in large type",
+    "6 index cards",
+    "A marker",
+    "5 strips of paper",
+    "A few paper clips",
+    "3 sheets of paper",
+    "Tape",
+    "A grocery list",
+    "A highlighter or colored pencil",
+    "Lined paper",
+    "A pencil",
+    "Your child's informative piece from lessons 4 and 5"
+  ],
+  "vocabulary": [
+    {"word": "another", "meaning": "A linking word that brings in one more example or way of the same kind, as in another way."},
+    {"word": "for example", "meaning": "A phrase that gives an example of the idea just before it."},
+    {"word": "also", "meaning": "A linking word that adds one more fact of the same kind."},
+    {"word": "because", "meaning": "A linking word that tells why something happens or is true."},
+    {"word": "especially", "meaning": "A word that points to the most important or most true example, as in especially at night."},
+    {"word": "concluding section", "meaning": "The last part of a piece. In an informative piece it wraps up the information from every section, without an opinion or new facts."}
+  ],
+  "prerequisites": ["g4-w01-l05", "g4-w01-l03"],
+  "checks": [
+    {
+      "id": "g4-w01-l06-c1",
+      "prompt": "Write this section on paper: 'Staying Cool in the Desert. Many desert animals hide from the hot sun. Some sleep in burrows underground during the day. Fennec foxes have very big ears. Their ears let heat leave their bodies. Lizards rest in the shade of rocks.' Say: 'Rewrite it so the ideas are linked. Use at least three of these: another, for example, also, because, in addition, especially.'",
+      "lookFor": "The facts stay in the section and are joined with fitting linking words, each doing its job. For example: 'Many desert animals hide from the hot sun, especially in the middle of the day. For example, some sleep in burrows underground. Lizards also rest in the shade of rocks. Another way to stay cool is to lose heat. Fennec foxes have very big ears, because their ears let heat leave their bodies.'",
+      "ifNotYet": "Lay out the six linking word cards with their jobs written underneath. For each pair of sentences, ask 'Is this one more of the same, an example, a reason why, or the most important case?' Your child picks the card that does that job.",
+      "standards": ["W.4.2.c"],
+      "milestone": "Links the ideas in a section with at least three linking words, each used for its job."
+    },
+    {
+      "id": "g4-w01-l06-c2",
+      "prompt": "Read aloud Honeybees: A Busy Team from lesson 4 without its last paragraph. Say: 'Write a new concluding section that wraps up the information from all three sections. No opinions and no new facts.'",
+      "lookFor": "A concluding statement or section that touches all three sections (life in the hive, a worker's jobs, pollination) and adds no new facts or opinions. A closing thought for the reader is a plus.",
+      "ifNotYet": "List the three headings on paper. Your child writes a few words under each heading, then joins them into one or two sentences that start with a wrap-up phrase such as 'From ___ to ___' or 'Whether ___ or ___.'",
+      "standards": ["W.4.2.e"],
+      "milestone": "Writes a conclusion that wraps up every section with no new facts or opinions."
+    },
+    {
+      "id": "g4-w01-l06-c3",
+      "prompt": "Say: 'Finish your informative piece from lessons 4 and 5. Every section needs linking words that connect its ideas, and the piece needs a concluding section.'",
+      "lookFor": "A complete piece: an introduction, sections with headings and paragraphs, facts developed with definitions and details, ideas linked with at least three different linking words, and a concluding statement or section that wraps up every section.",
+      "ifNotYet": "Finish one section a day. Before writing the conclusion, your child says the main idea of each section aloud while touching its heading.",
+      "standards": ["W.4.2.c", "W.4.2.e"],
+      "milestone": "Completes an informative piece with linked ideas in each section and a concluding section, without help."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-w01-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Linking ideas and concluding an informative piece",
+        "instructions_parent": "Read each item aloud if it helps. Your child circles an answer or writes on the lines, as the item says. For problem 9, your child continues their own informative piece from Day 1; extra lined paper may help.",
+        "items": [
+          {"type": "choice", "text": "Which word tells why?", "choices": ["also", "because"]},
+          {"type": "problem", "text": "Fill the blank: \"Owls hunt at night. They ___ have soft feathers that make their flight almost silent.\"", "answer": "none"},
+          {"type": "problem", "text": "Fill the blank: \"Many birds fly south in the fall. ___, geese fly south in big V shapes.\"", "answer": "none"},
+          {"type": "problem", "text": "Wren is making a pond guide for a little brother. Fill the blank: \"One way frogs stay safe is by hiding. ___ way is by jumping away fast.\"", "answer": "none"},
+          {"type": "problem", "text": "Fill the blank: \"Penguins can't fly, ___ their wings are shaped like flippers for swimming.\" (Choose because or another.)", "answer": "none"},
+          {"type": "problem", "text": "Fill the blank: \"Cactus plants store water, ___ in their thick stems.\"", "answer": "none"},
+          {"type": "choice", "text": "Bodhi's owl piece has the sections Where Owls Live, What Owls Eat and How Owls Hunt. Which is the stronger conclusion?", "choices": ["(a) \"Owls are my favorite bird.\"", "(b) \"Whether they live in a forest or a barn, owls are skilled night hunters that catch mice and insects with sharp eyes and silent wings.\""]},
+          {"type": "problem", "text": "Ingrid jotted these facts for a report on bears. Link them into one smooth section with at least three linking words: \"Bears eat many foods. Bears eat berries. Bears eat fish. Bears eat a lot in the fall. They need fat to rest through the winter.\"", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Finish the other sections of your informative piece, with at least one linking word in each.", "answer": "lines", "lines": 8}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read both camel pieces together before this game. Your child picks the linking word that fits each pair of camel facts, sorts what belongs in a conclusion and chooses the best concluding statement.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Inside a section, linking words connect ideas. Also adds. Another brings one more. For example gives an example. Because tells why.",
+        "show": {"text": "also   another   for example   because"}
+      },
+      {
+        "type": "choose",
+        "say": "A camel has long eyelashes that keep out sand. It can ___ close its nostrils. Which word fits?",
+        "options": [{"text": "because"}, {"text": "also"}, {"text": "another"}],
+        "answer": 1,
+        "hints": [
+          "Closing its nostrils is one more way of keeping out sand. Which word adds one more of the same?",
+          "Read the sentence with each word. Which one sounds right before close?"
+        ],
+        "praise": "Yes! Also adds one more fact of the same kind."
+      },
+      {
+        "type": "choose",
+        "say": "Camels have many ways to handle sand. ___ way is their wide, padded feet. Which word fits?",
+        "options": [{"text": "Another"}, {"text": "Because"}, {"text": "Also"}],
+        "answer": 0,
+        "hints": [
+          "The writer is giving one more way. Which word can go right before the word way?",
+          "Which word means one more of the same kind?"
+        ],
+        "praise": "Right. Another brings in one more way."
+      },
+      {
+        "type": "choose",
+        "say": "A camel's feet don't sink into the sand ___ they are wide and spread out. Which word fits?",
+        "options": [{"text": "another"}, {"text": "for example"}, {"text": "because"}],
+        "answer": 2,
+        "hints": [
+          "The second part tells why the feet don't sink. Which word tells why?",
+          "Ask: why don't the feet sink? Which word starts the answer?"
+        ],
+        "praise": "Yes. Because tells the reason."
+      },
+      {
+        "type": "choose",
+        "say": "Camels can eat tough desert plants. ___, they can chew thorny branches that many animals avoid. Which phrase fits?",
+        "options": [{"text": "Because"}, {"text": "For example"}, {"text": "Another"}],
+        "answer": 1,
+        "hints": [
+          "Thorny branches are one kind of tough plant. Is the second sentence a reason, or an example?",
+          "Which phrase brings in an example?"
+        ],
+        "praise": "Right! Thorny branches are an example of a tough plant."
+      },
+      {
+        "type": "sort",
+        "say": "Which sentences belong in the conclusion of the camel piece?",
+        "bins": [{"text": "Wraps up the information"}, {"text": "Doesn't belong there"}],
+        "items": [
+          {"text": "From their humps to their padded feet, camels are built for desert life.", "bin": 0},
+          {"text": "For thousands of years, these desert experts have helped people travel.", "bin": 0},
+          {"text": "Also, camels can make loud groaning sounds.", "bin": 1},
+          {"text": "I think everyone should own a camel.", "bin": 1}
+        ],
+        "hints": [
+          "An informative conclusion wraps up what the piece taught. Is the sentence new, or an opinion?",
+          "A new fact belongs in a section. An opinion doesn't belong in an informative piece."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the best concluding statement for the camel piece?",
+        "options": [{"text": "Camels have humps."}, {"text": "I want a pet camel someday."}, {"text": "With fat-filled humps, sand-proof eyes and feet and the power to go days without water, camels are made for the desert."}],
+        "answer": 2,
+        "hints": [
+          "A concluding statement wraps up the whole piece. Which one mentions more than one section?",
+          "Which one sums up without an opinion or a brand-new fact?"
+        ],
+        "praise": "Yes. It wraps up the body, food and water sections in one sentence."
+      },
+      {
+        "type": "done",
+        "say": "You linked ideas inside sections and wrapped up an informative piece!",
+        "offscreen": "Teach a grown-up two facts about an animal, linked with also or because, and end with a wrap-up sentence."
+      }
+    ]
+  }
+}

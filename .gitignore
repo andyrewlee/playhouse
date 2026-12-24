@@ -1,0 +1,19 @@
+node_modules
+dist
+out
+.turbo
+*.log
+.DS_Store
+learner.local.json
+progress.local.json
+*.local.json
+*.local.md
+packages/content/generated/
+.alchemy/
+.env
+.env.*
+!.env.example
+
+# build output of the single-file lessons app (bun run --cwd apps/app build:single)
+apps/app/dist-single/
+__pycache__/

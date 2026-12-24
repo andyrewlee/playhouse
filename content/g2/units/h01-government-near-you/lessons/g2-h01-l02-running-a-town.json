@@ -1,0 +1,78 @@
+{
+  "id": "g2-h01-l02",
+  "order": 2,
+  "title": "Running a town",
+  "strand": "history",
+  "domain": "Civics",
+  "standards": ["D2.Civ.6.K-2"],
+  "objective": "Your child decides where one snowplow should go, then splits the job into deciding, managing, doing and speaking up. They describe what voters, a council, a manager and workers are each responsible for.",
+  "objectiveChild": "I can say who does what to run a town, and why each job matters.",
+  "durationMin": 25,
+  "sessions": 3,
+  "materials": [
+    "A large sheet of paper and a marker",
+    "A toy truck or small box",
+    "Cotton balls or paper scraps for snow",
+    "6 small labels",
+    "Paper and a pencil",
+    "A die"
+  ],
+  "vocabulary": [
+    { "word": "voter", "meaning": "A person who helps choose leaders by voting." },
+    { "word": "council", "meaning": "A small group chosen to make decisions for a town." },
+    { "word": "mayor", "meaning": "A leader of a town or city." },
+    { "word": "responsibility", "meaning": "A job that other people are counting on you to do." },
+    { "word": "resident", "meaning": "A person who lives in a place." }
+  ],
+  "prerequisites": ["g2-h01-l01"],
+  "checks": [
+    {
+      "id": "g2-h01-l02-c1",
+      "prompt": "Say: 'A town wants to build a skate park. Tell me what the voters, the council and the builders each do.'",
+      "lookFor": "Voters choose the council and can say what they want. The council decides whether to build it and spend the money. The builders do the work.",
+      "ifNotYet": "Play the snowplow map with three jobs, council, driver and resident. Stop now and then to ask 'Who picks? Who drives? Who tells?'",
+      "standards": ["D2.Civ.6.K-2"],
+      "milestone": "Describes who decides, who works and who speaks up in a town."
+    },
+    {
+      "id": "g2-h01-l02-c2",
+      "prompt": "Say: 'It snowed all night. What is the city responsible for, and what might a family be responsible for? What happens if one of them doesn't do it?'",
+      "lookFor": "The city clears the streets and a family clears its own sidewalk. If either one doesn't, people get stuck or slip.",
+      "ifNotYet": "List three jobs at home and who is counting on each one. Then make the same list for a town, one person a day.",
+      "standards": ["D2.Civ.6.K-2"],
+      "milestone": "Explains that shared work depends on each person's responsibility."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-h01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Running a town",
+        "instructions_parent": "Put the map and passage away first. In 6, the reason counts as much as the choice.",
+        "items": [
+          { "type": "problem", "text": "Who chooses the city council?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "What does a city council do?", "answer": "lines", "lines": 2 },
+          { "type": "choice", "text": "Who does the work of clearing the roads?", "choices": ["the council", "the snow crew"] },
+          { "type": "problem", "text": "What is a responsibility?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Name something residents, not city workers, may have to do after it snows.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "A town has one plow and a big storm. Should it clear the street to the hospital or the street to the ice cream shop first? Why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw three people who help run a town. Label each one with their job.", "answer": "space", "space": 1.8 },
+          { "type": "problem", "text": "The playground in Lakeside is full of broken glass. Write what a resident could do, what the council could do and what a worker could do.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Snow fell all night! It takes a lot of people to get a town moving.", "show": [{ "picture": "snowflake" }, { "picture": "truck" }] },
+      { "type": "place", "say": "Give each person their job.", "items": [{ "text": "council" }, { "text": "snow crew" }, { "text": "voter" }], "spots": [{ "text": "clears the roads" }, { "text": "picks the leaders" }, { "text": "makes big decisions" }], "answer": [2, 0, 1], "hints": ["Who is out in the storm?", "One group works outside. One group meets and decides. Who is left?"] },
+      { "type": "choose", "say": "Who picks the people on a city council?", "options": [{ "text": "the plow drivers" }, { "text": "the president" }, { "text": "the voters who live there" }], "answer": 2, "hints": ["Who has to live with what the council decides?", "People in the town choose them on election day."] },
+      { "type": "choose", "say": "There is money for a new plow or a new swing set. Who decides for the town?", "options": [{ "text": "the city council" }, { "text": "the plow driver" }, { "text": "the first person to ask" }], "answer": 0, "hints": ["Whose job is it to make big choices?", "It is a small group that meets and votes."] },
+      { "type": "sort", "say": "Do they get chosen by voters, or hired for a skill?", "bins": [{ "text": "Chosen by voters" }, { "text": "Hired" }], "items": [{ "text": "a council member", "bin": 0 }, { "text": "a plow driver", "bin": 1 }, { "text": "a town librarian", "bin": 1 }], "hints": ["Who makes decisions for everybody?", "Workers who need a special skill are usually hired."] },
+      { "type": "choose", "say": "One plow, three streets. Which street should it clear first?", "options": [{ "text": "the street to the toy store" }, { "text": "the street to the hospital" }, { "text": "the mayor's own street" }], "answer": 1, "hints": ["Who might need help in a hurry?", "Think about where an ambulance has to go."] },
+      { "type": "choose", "say": "Ana tells the town about a broken slide. What is Ana's part?", "options": [{ "text": "speaking up as a resident" }, { "text": "fixing the slide" }, { "text": "making a law" }], "answer": 0, "hints": ["Did she decide, fix or tell?", "People who live in a town help by saying what is wrong."] },
+      { "type": "done", "say": "You could help run a town!", "offscreen": "Name one job you are responsible for at home. Who is counting on you?" }
+    ]
+  }
+}

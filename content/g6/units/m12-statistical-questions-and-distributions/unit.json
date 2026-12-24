@@ -1,0 +1,106 @@
+{
+  "id": "g6-m12",
+  "number": 12,
+  "title": "Statistical questions and distributions",
+  "theme": "Tell statistical questions from questions with one answer, organize data in dot plots and describe each distribution by its center, spread and shape (symmetric, skewed, clusters, gaps and outliers), sum up data with one number for the center (mean and median), and describe its variation with one number (the range).",
+  "lessons": ["g6-m12-l01", "g6-m12-l02", "g6-m12-l03", "g6-m12-l04", "g6-m12-l05"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g6-m12-check-01",
+      "prompt": "Write four questions on cards: 'How many minutes long is this movie?', 'How long are the movies in our collection?', 'How many hours of daylight did our town get each day this month?' and 'How many wheels does a bicycle have?' Say: 'Which of these are statistical questions? Tell me why for each one.'",
+      "lookFor": "Statistical: the lengths of the movies in our collection and the hours of daylight each day this month (both expect values that vary). Not statistical: the length of one movie and the wheels on a bicycle (each has one answer). Your child explains each one by whether the answers would vary.",
+      "ifNotYet": "Revisit g6-m12-l01. For each card, ask 'Would we write down one number or a list of different numbers?' Play Statistical or Not from the unit's activities a few times a week, then ask again.",
+      "standards": ["6.SP.A.1"],
+      "lessons": ["g6-m12-l01"]
+    },
+    {
+      "id": "g6-m12-check-02",
+      "prompt": "Show the minutes 11 kids took to finish a puzzle: 16, 12, 18, 15, 30, 16, 14, 17, 15, 18, 16. Say: 'Make a dot plot. Then describe the distribution: its center, its spread and its shape.'",
+      "lookFor": "Center about 16 minutes (the middle value in order). Spread from 12 to 30 minutes, with most kids from 14 to 18. Shape: a peak at 16 (3 dots), the dots pile up from 14 to 18, and one value, 30, is far out on the right as an outlier.",
+      "ifNotYet": "Revisit g6-m12-l02. Ask one question at a time: 'What is typical?', 'What is the least and the greatest?', 'Where do the dots pile up? Is anything far away?' Describe one small dot plot a day for a week, then ask again.",
+      "standards": ["6.SP.A.2", "6.SP.B.4"],
+      "lessons": ["g6-m12-l02"]
+    },
+    {
+      "id": "g6-m12-check-03",
+      "prompt": "Write 7, 2, 9, 4, 3. Say: 'Find the mean and the median. Show how you found each one.'",
+      "lookFor": "Mean 5: 7 + 2 + 9 + 4 + 3 = 25 and 25 ÷ 5 = 5. Median 4: in order 2, 3, 4, 7, 9, the middle value is 4.",
+      "ifNotYet": "Revisit g6-m12-l04. Build the values as stacks of cubes and level them off for the mean, then line the stacks up in order for the median. Play Level the Stacks from that lesson for a week, then ask again.",
+      "standards": ["6.SP.A.3"],
+      "lessons": ["g6-m12-l04"]
+    },
+    {
+      "id": "g6-m12-check-04",
+      "prompt": "Say: 'Pat ran a mile five times, in 9, 9, 10, 10 and 12 minutes. Lee ran a mile five times, in 7, 8, 10, 12 and 13 minutes. Both have a mean of 10 minutes. Find each range. Who is the more consistent runner?'",
+      "lookFor": "Pat's range is 12 - 9 = 3 minutes and Lee's range is 13 - 7 = 6 minutes. Pat is more consistent: the same mean, but less variation.",
+      "ifNotYet": "Revisit g6-m12-l05. Plot both runners on one number line in two colors and ask 'Whose times are closer together?' before subtracting. Play Same Center, Different Spread from the unit's activities for a week, then ask again.",
+      "standards": ["6.SP.A.3"],
+      "lessons": ["g6-m12-l05"]
+    },
+    {
+      "id": "g6-m12-check-05",
+      "prompt": "Say: 'How many hours did you sleep last night? That question has one answer. Change it into a statistical question. Then tell me what data you would collect, how you would collect it and in what units.'",
+      "lookFor": "Any question that expects values that vary, such as 'How many hours did I sleep each night for the last two weeks?' or 'How many hours do the people in our family sleep on a school night?' Your child names the data (hours of sleep for each night or each person), how to collect it (a sleep log or asking each person) and the units (hours).",
+      "ifNotYet": "Revisit g6-m12-l01. Ask 'What could change to make the answers vary: more people, or more nights?' Rewrite one one-answer question a day for a week, then ask again.",
+      "standards": ["6.SP.A.1", "MP6"],
+      "lessons": ["g6-m12-l01"]
+    },
+    {
+      "id": "g6-m12-check-06",
+      "prompt": "Show the heights in inches of 12 people at a family reunion: 36, 38, 40, 41, 43, 44, 62, 64, 65, 66, 68, 70. Say: 'Make a dot plot from 30 to 75 and describe its shape. What might explain it?'",
+      "lookFor": "Two clusters, 36 to 44 inches and 62 to 70 inches, with a big gap between 44 and 62. The first cluster is probably children and the second adults.",
+      "ifNotYet": "Revisit g6-m12-l03. Point to the empty stretch and ask 'Why is no one this tall?' Then circle each group and ask 'Who could these people be?' Play Shape Charades from that lesson for a week, then ask again.",
+      "standards": ["6.SP.A.2", "MP3"],
+      "lessons": ["g6-m12-l03"]
+    },
+    {
+      "id": "g6-m12-check-07",
+      "prompt": "Say: 'Five friends get weekly allowances of $4, $5, $5, $6 and $30. Find the mean and the median. Which one better describes a typical friend's allowance? Why?'",
+      "lookFor": "Mean $50 ÷ 5 = $10. Median $5 (the middle of 4, 5, 5, 6, 30). The median is better: four friends get $4 to $6, and the $30 is an outlier that pulls the mean up above what four of the five friends get.",
+      "ifNotYet": "Revisit g6-m12-l04. Plot the allowances on a number line and mark both the mean and the median. Ask 'How many friends get close to $10? Close to $5?' Find the mean and median of one data set with an outlier a day for a week, then ask again.",
+      "standards": ["6.SP.A.3", "MP2"],
+      "lessons": ["g6-m12-l04"]
+    },
+    {
+      "id": "g6-m12-check-08",
+      "prompt": "Say: 'Group A's plants grew 10, 11, 12, 13 and 14 cm. Group B's plants grew 4, 8, 12, 16 and 20 cm. How are the two distributions alike, and how are they different?'",
+      "lookFor": "Alike: both have a center of 12 cm (the middle value and the mean of each). Different: Group A is spread from 10 to 14 cm, close together, and Group B from 4 to 20 cm, much more spread out. Your child uses the words center and spread.",
+      "ifNotYet": "Revisit g6-m12-l02. Plot both groups on one number line, one above the other, and ask 'Where is the middle of each? Which one is wider?' Compare one pair of small data sets a day for a week, then ask again.",
+      "standards": ["6.SP.A.2", "MP4"],
+      "lessons": ["g6-m12-l02"]
+    },
+    {
+      "id": "g6-m12-check-09",
+      "prompt": "Show the minutes 12 patients waited at a doctor's office: 5, 5, 6, 6, 7, 7, 8, 9, 12, 15, 22, 35. Say: 'Make a dot plot. Is the shape symmetric, skewed left or skewed right? Why might waits look like this?'",
+      "lookFor": "Skewed right: the dots pile up from 5 to 9 minutes and a long tail stretches right toward 35. Most waits are short, a few are much longer, and no wait can be less than 0.",
+      "ifNotYet": "Revisit g6-m12-l03. Trace the outline of the dots with a finger and ask 'Which way does the long, thin tail stretch?' Remind your child that skews are named for the tail. Plot one skewed data set a day for a week, then ask again.",
+      "standards": ["6.SP.A.2"],
+      "lessons": ["g6-m12-l03"]
+    },
+    {
+      "id": "g6-m12-check-10",
+      "prompt": "Write 5, 7, 7, 9, 12. Say: 'Give me one measure of center and one measure of variation for this data. Tell me what each one describes.'",
+      "lookFor": "A measure of center: the mean 8 (40 ÷ 5) or the median 7. A measure of variation: the range 12 - 5 = 7. The center sums up all the values with one typical number; the variation describes with one number how much the values vary.",
+      "ifNotYet": "Revisit g6-m12-l04 and g6-m12-l05. Keep a card on the table with two columns, 'Center: mean, median' and 'Variation: range', and have your child point to a column before finding each number. Practice with one small data set a day for a week, then ask again.",
+      "standards": ["6.SP.A.3"],
+      "lessons": ["g6-m12-l04", "g6-m12-l05"]
+    },
+    {
+      "id": "g6-m12-check-m1",
+      "prompt": "Say: 'Jada asked: How many minutes does it take me to walk the dog? Is that a statistical question? Here is the data from 9 days: 20, 15, 22, 40, 18, 21, 24, 20, 22. Make a dot plot and describe the distribution.'",
+      "lookFor": "Yes, it is statistical: it is about one person, but the walks take different times on different days. Center about 21 minutes (the middle value in order). Spread from 15 to 40 minutes, with most walks from 18 to 24. Shape: the dots pile up from 18 to 24, and 40 is an outlier far to the right (maybe a long walk or a day the dog wouldn't come home). Does your child connect the variety in the data to the question being statistical?",
+      "ifNotYet": "Revisit g6-m12-l01 and g6-m12-l02. For a week, collect one family statistical question a day, write down a few values, and describe the center, spread and shape together. Then try the item again.",
+      "standards": ["6.SP.A.1", "6.SP.A.2", "6.SP.B.4"],
+      "lessons": ["g6-m12-l01", "g6-m12-l02"]
+    },
+    {
+      "id": "g6-m12-check-m2",
+      "prompt": "Show the weights in pounds of 8 pumpkins: 8, 9, 9, 10, 10, 11, 12, 31. Say: 'Describe the shape of this distribution. Then find the mean and the median. Which one better describes a typical pumpkin, and how does the shape tell you?'",
+      "lookFor": "Shape: most pumpkins are in one cluster from 8 to 12 pounds, and 31 is an outlier far to the right. Mean 100 ÷ 8 = 12.5 pounds. Median 10 pounds (halfway between the two middle values, 10 and 10). The median is better, because the outlier pulls the mean above all but one pumpkin. Does your child use the outlier they found in the shape to choose the measure?",
+      "ifNotYet": "Revisit g6-m12-l03 and g6-m12-l04. For a week, plot one small data set a day, name its shape first, then find the mean and median and say whether the shape explains why they differ. Then try the item again.",
+      "standards": ["6.SP.A.2", "6.SP.A.3", "MP3"],
+      "lessons": ["g6-m12-l03", "g6-m12-l04"]
+    }
+  ]
+}

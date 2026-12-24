@@ -1,0 +1,170 @@
+{
+  "id": "g6-w02",
+  "number": 41,
+  "title": "Narrative writing and the writing process",
+  "theme": "Real and imagined narratives that engage and orient the reader with a context, a narrator chosen on purpose and characters, and organize events so they unfold naturally and logically; develop experiences, events and characters with dialogue, pacing and description; use varied transition words, phrases and clauses to show sequence and signal shifts in time frame and setting, including flashbacks; convey experiences with precise words, relevant details and sensory language; and end with a conclusion that follows from the events. Each story is shaped for a task, purpose, audience and style, strengthened through planning, feedback, revising, rewriting, trying a new approach and editing, typed at least three pages at a sitting, published and shared online safely and kindly, with quick writes and a weeks-long story along the way.",
+  "lessons": ["g6-w02-l01", "g6-w02-l02", "g6-w02-l03", "g6-w02-l04", "g6-w02-l05", "g6-w02-l06"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g6-w02-check-01",
+      "prompt": "Say: 'A kid is in charge of a younger cousin at a crowded county fair, and the cousin disappears near the Ferris wheel. Plan a narrative about it on a story arc. Choose a narrator and tell me why, name your characters, say what the main character wants, plant one early detail that matters later, and plan the problem, at least three events that follow from each other and how it turns out. Then write the first paragraph so it engages and orients the reader.'",
+      "lookFor": "A plan with a narrator chosen for a reason, named characters, a want, a planted detail (such as the cousin's habit of following anything with balloons), a problem, at least three events that each lead to the next with so or but, and an outcome that grows out of them; and a first paragraph with a hook that slips in who is there, where and when, and what is going on.",
+      "ifNotYet": "Revisit g6-w02-l01. Play the So or But chain and Narrator swap on most days this week, then plan one story on the arc and write its opening two ways. Then redo this standard's items on a new day.",
+      "standards": ["W.6.3.a"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-w02-l01"]
+    },
+    {
+      "id": "g6-w02-check-02",
+      "prompt": "Read aloud: 'Jamal walked onto the stage for the spelling bee final. He was nervous. The word was hard. His friend Tess said good luck. He spelled it right. He was relieved.' Say: 'Rewrite this so the reader experiences it and gets to know Jamal and Tess. Summarize the walk onto the stage, slow down the spelling, use at least two lines of dialogue that do a job, and show the feelings without the words nervous and relieved.'",
+      "lookFor": "The walk summarized in a sentence, the spelling slowed down over several sentences with actions, a sensory detail and a thought, at least two lines of correctly punctuated dialogue that reveal a character or move the moment, and nerves and relief shown, not named. Tess and Jamal come across as two different people.",
+      "ifNotYet": "Revisit g6-w02-l02. Play Freeze frame and Same moment, two responses on most days this week, and draw a pacing line before writing. Then redo this standard's items on a new day.",
+      "standards": ["W.6.3.b"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-w02-l02"]
+    },
+    {
+      "id": "g6-w02-check-03",
+      "prompt": "Say: 'Write these events as a short narrative with a different transition for each one. Use at least two transition clauses, and clearly signal the jump back in time, the return to the present and the change of setting. Marisol is about to speak at the town council meeting about a new crosswalk. She remembers the day two years earlier when her little brother was almost hit by a car on that corner. At the same time, across town, her mom is stuck in traffic trying to get there. Marisol steps up to the microphone. A week later, workers paint the crosswalk.'",
+      "lookFor": "Five or more different, fitting transitions with at least two clauses (such as 'As Marisol gripped her notes' or 'When her brother was six'), a clear signal into the flashback (such as 'Two years earlier, on that same corner') and back out (such as 'Back in the council room'), a clear shift of setting at the same time (such as 'Meanwhile, across town'), and a time jump forward (such as 'A week later'), with the order easy to follow.",
+      "ifNotYet": "Revisit g6-w02-l04. Play the Transition relay with the three piles of cards on most days this week, and draw the story as a timeline with the flashback as a loop. Then redo this standard's items on a new day.",
+      "standards": ["W.6.3.c"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-w02-l04"]
+    },
+    {
+      "id": "g6-w02-check-04",
+      "prompt": "Write this on paper: 'We went to the county fair. It was really crowded. There was a lot of food. Some of the rides were cool. Then something weird happened near the animal barn.' Say: 'Rewrite it with precise words, relevant details and sensory language so a reader experiences exactly what it was like. Use at least three senses and two precise verbs, and replace every vague word.'",
+      "lookFor": "Every vague word replaced: went with a precise verb, crowded, a lot of food and cool with exact details, weird with a concrete event (such as a goat escaping its pen). At least three senses that fit a fair, two precise verbs, and details a person there would really notice, not a pile of adjectives.",
+      "ifNotYet": "Revisit g6-w02-l03. Play the Vague word swap race and take a Five senses walk on most days this week. Then redo this standard's items on a new day.",
+      "standards": ["W.6.3.d"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-w02-l03"]
+    },
+    {
+      "id": "g6-w02-check-05",
+      "prompt": "Say: 'Here are two writing jobs: instructions for a babysitter on how to put your little brother to bed, and a funny story about a bedtime disaster for a friend your age. For each one, tell me the task, the audience, the purpose and the style. Then write the first three or four sentences of each.'",
+      "lookFor": "Instructions: task instructions, audience the babysitter, purpose to explain clearly, a clear and fairly formal style; numbered steps in time order with exact details (times, names of stuffed animals). Story: task a narrative, audience a friend, purpose to make them laugh, informal style; a hook and something funny right away. Each piece's development, organization and style fit its reader and purpose.",
+      "ifNotYet": "Revisit g6-w02-l05. Pull jobs from the Writing job jar on most days this week, and say the TAP and style aloud before writing. Then redo this standard's items on a new day.",
+      "standards": ["W.6.4"],
+      "milestone": "Secure: 2 of 2 items done with only the guidance and support the standard expects. Developing: 1 of 2, or both with a lot of help. Not yet: 0 of 2.",
+      "lessons": ["g6-w02-l05"]
+    },
+    {
+      "id": "g6-w02-check-06",
+      "prompt": "Sit beside your child at the computer or tablet, with a 12-point font and double spacing. Say: 'In one sitting, type at least three pages of your finished story from items 9 to 12. Start on the home row, use both hands, Shift for capitals and Enter only for new paragraphs, and save the file with a clear name.'",
+      "lookFor": "At least three full pages (about 750 words) typed in a single sitting, fingers starting on the home row and both hands used, capitals with Shift, spaces, end marks and dialogue punctuation, Enter only for new paragraphs and speakers, and the file saved with a clear name.",
+      "ifNotYet": "Revisit g6-w02-l06. Do Paper keyboard practice and 5 minutes of home row words on most days this week, typing 5 minutes longer each day and noting the word count. Then redo this standard's items on a new day.",
+      "standards": ["W.6.6"],
+      "milestone": "Secure: 2 of 2 items done with only the guidance and support the standard expects. Developing: 1 of 2, or both with a lot of help. Not yet: 0 of 2.",
+      "lessons": ["g6-w02-l06"]
+    },
+    {
+      "id": "g6-w02-check-07",
+      "prompt": "Set a timer for 20 minutes. Say: 'Pull a job from the writing job jar. Write the TAP at the top, then write the piece in one sitting. Keep your pencil moving and don't stop to fix spelling.'",
+      "lookFor": "Your child writes the TAP, starts within a minute, writes steadily for the full 20 minutes and finishes a short, complete piece that fits the job.",
+      "ifNotYet": "Revisit g6-w02-l03. Do a quick write on most days this week, starting at 10 minutes and adding a couple of minutes each day, and mark each one on the calendar. Then redo this standard's items on a new day.",
+      "standards": ["W.6.10"],
+      "milestone": "Secure: 2 of 2 items for this standard done without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-w02-l03"]
+    },
+    {
+      "id": "g6-w02-check-08",
+      "prompt": "Read aloud Blackout from lesson 1, stopping after 'The thunder rolled away toward the next town, and neither of us noticed when it stopped.' Say: 'Write a new conclusion for Sam's story that follows from the events. No dream, no rescue from nowhere and no brand-new problem.' Then ask: 'How does your conclusion tie back to the beginning?'",
+      "lookFor": "A conclusion that grows out of the events: it ties back to Sam wanting to be trusted, Dad's line about stories or the cardboard animals Sam called babyish, shows how the night ends in a way that fits, and shows how Sam has changed. Your child explains the tie-back. Answers vary.",
+      "ifNotYet": "Revisit g6-w02-l04. Play Ending court with two or three favorite books this week, asking the three ending questions for each ending. Then redo this standard's items on a new day.",
+      "standards": ["W.6.3.e"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-w02-l04"]
+    },
+    {
+      "id": "g6-w02-check-09",
+      "prompt": "Your child writes the draft of the story planned in item 1. Say: 'Follow your plan. Engage and orient the reader in your opening, keep the same narrator, let the events follow from each other, speed through the parts that don't matter, and at the most important moment slow down and show how your characters respond with dialogue and description.'",
+      "lookFor": "A draft that follows the plan with one narrator throughout, an opening that hooks and orients, events that unfold logically, the planted detail paying off, quick summaries of unimportant time, and at the most important moment a slowed-down passage with at least three lines of dialogue and actions, faces or thoughts that show how two characters respond differently.",
+      "ifNotYet": "Revisit g6-w02-l01 and g6-w02-l02. Tell the story aloud from the plan first, draw a pacing line, then play Freeze frame at the most important moment. Then redo these standards' items on a new day.",
+      "standards": ["W.6.3.a", "W.6.3.b"],
+      "milestone": "Secure: 2 of 2 items for each standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-w02-l01", "g6-w02-l02"]
+    },
+    {
+      "id": "g6-w02-check-10",
+      "prompt": "Your child finishes the story from item 9. Say: 'Use at least six different transitions, including two clauses and at least one shift to another time frame or setting, such as a short flashback or a switch to somewhere else at the same time. End with a conclusion that follows from your events.'",
+      "lookFor": "The whole story in a clear order with at least six different transitions (not only then and next), two transition clauses, at least one clearly signaled shift in time frame or setting with a way back, and a conclusion that ties back to the character's want, shows how things turned out because of the events and shows what changed.",
+      "ifNotYet": "Revisit g6-w02-l04. Highlight every then in the draft and swap it for a transition card, add one signaled shift, and ask the three ending questions. Then redo these standards' items on a new day.",
+      "standards": ["W.6.3.c", "W.6.3.e"],
+      "milestone": "Secure: 2 of 2 items for each standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-w02-l04"]
+    },
+    {
+      "id": "g6-w02-check-11",
+      "prompt": "Say: 'Find the most important moment in your story from items 9 and 10. Zoom in: revise it in colored pencil with at least four precise words in place of vague ones and details from at least three senses that your character would really notice right then. Cross out any detail that isn't relevant.'",
+      "lookFor": "At least four vague words swapped for precise nouns and verbs at the important moment, details from three senses that fit the moment and the character's state of mind, and at least one detail cut or kept with a reason about relevance.",
+      "ifNotYet": "Revisit g6-w02-l03. Fill a five senses chart for the moment first, then choose the three details the character would notice, asking 'Would they notice this right now?' Then redo this standard's items on a new day.",
+      "standards": ["W.6.3.d"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-w02-l03"]
+    },
+    {
+      "id": "g6-w02-check-12",
+      "prompt": "Your child reads you the story from items 9 to 11, or reads it to a writing partner. Give a praise, a question and a polish. Say: 'Revise your story to answer the question and the polish, using add, remove, move or substitute. Then rewrite one scene with a new approach, and choose which version to keep. Then edit with the checklist, one pass at a time.'",
+      "lookFor": "At least two revisions in one color, one answering the question and one the polish; one scene rewritten in a genuinely different way and a choice with a reason about the reader; then capitals, usage, punctuation (including dialogue), spelling of known words and complete sentences fixed in a second color.",
+      "ifNotYet": "Revisit g6-w02-l05. Hold an Author's chair once or twice this week and revise for one piece of feedback at a time; offer two new approaches to choose from for the rewrite. Then redo this standard's items on a new day.",
+      "standards": ["W.6.5"],
+      "milestone": "Secure: 2 of 2 items done with only the guidance and support the standard expects. Developing: 1 of 2, or both with a lot of help. Not yet: 0 of 2.",
+      "lessons": ["g6-w02-l05", "g6-w02-l01"]
+    },
+    {
+      "id": "g6-w02-check-13",
+      "prompt": "Write this on paper and hand it over: 'on tuesday my grandma and me baked bread for the school bake sale. we forgot the yeast so it didnt rise. what happened to this loaf asked grandma. we laughed for ten minutes it looked like a brick.' Say: 'Edit it with the checklist, one pass at a time.'",
+      "lookFor": "'On Tuesday, my grandma and I baked bread for the school bake sale. We forgot the yeast, so it didn't rise. \"What happened to this loaf?\" asked Grandma. We laughed for ten minutes. It looked like a brick.' Capitals on On, Tuesday, both sentences that start with We, What, Grandma (used as a name) and It; my grandma and I; didn't; quotation marks and a question mark for the dialogue; the run-on split into two sentences (or joined with because).",
+      "ifNotYet": "Revisit g6-w02-l05. Edit one short paragraph a day this week, telling your child how many mistakes are hiding and doing one checklist pass at a time. Then redo this standard's items on a new day.",
+      "standards": ["W.6.5"],
+      "milestone": "Secure: 2 of 2 items done with only the guidance and support the standard expects. Developing: 1 of 2, or both with a lot of help. Not yet: 0 of 2.",
+      "lessons": ["g6-w02-l05"]
+    },
+    {
+      "id": "g6-w02-check-14",
+      "prompt": "Say: 'Something happened: during a storm, a big branch fell on the community garden fence and flattened the pumpkin patch. Write it two ways: a short formal email to the garden's organizer reporting what happened, and the opening paragraph of a suspenseful story about the storm for a classmate.' Then ask: 'What is different about the style, the details and the order of the two pieces, and why?'",
+      "lookFor": "An email with a greeting, the facts in a clear order (what, where, when, what was damaged), a formal style with no slang and a closing with your child's first name; and a story opening with a hook, suspense and sensory details in an informal style. Each piece is clear and coherent, and your child explains that the reader and purpose decided the differences.",
+      "ifNotYet": "Revisit g6-w02-l05. Fill in the TAP card with the style line for each piece, play the Writing job jar with two very different audiences this week, and read each sentence asking 'Does this fit my reader and purpose?' Then redo this standard's items on a new day.",
+      "standards": ["W.6.4"],
+      "milestone": "Secure: 2 of 2 items done with only the guidance and support the standard expects. Developing: 1 of 2, or both with a lot of help. Not yet: 0 of 2.",
+      "lessons": ["g6-w02-l05"]
+    },
+    {
+      "id": "g6-w02-check-15",
+      "prompt": "Ask: 'You and a cousin are writing a story together in a shared online document that I set up. How do you suggest a change to their part without deleting their words? Show me a comment you would leave on their part. What would you never type in the story or a comment? What do you do if a comment appears from someone you don't know, with a link? Who decides who can see the document, and what do you do when you finish?'",
+      "lookFor": "Suggesting mode or a comment instead of deleting; a kind, specific comment (a praise, a question or a polish); no last names, address, school, phone number, birthday or passwords; not clicking or replying to a stranger and telling a grown-up; a grown-up controls the sharing; saving and logging off.",
+      "ifNotYet": "Revisit g6-w02-l06. Write a Round-robin family story this week, naming each step aloud, and do a privacy scan of each part together. Then redo this standard's items on a new day.",
+      "standards": ["W.6.6"],
+      "milestone": "Secure: 2 of 2 items done with only the guidance and support the standard expects. Developing: 1 of 2, or both with a lot of help. Not yet: 0 of 2.",
+      "lessons": ["g6-w02-l06"]
+    },
+    {
+      "id": "g6-w02-check-16",
+      "prompt": "Over two or three days, your child publishes the typed story from item 6 with a cover or title page and their first name, and shares it with a chosen reader through you. Then open the writing folder and the quick write notebook together and ask: 'Which pieces did you write in one sitting? Which took weeks? What could you do in the long one that you couldn't do in a quick write? Who was each piece for, and why did you write it?'",
+      "lookFor": "A finished, published story worked on over several weeks, and an explanation that quick writes take one sitting while the long story had time for planning, feedback, reflection, rewriting and revision, with a reader and a purpose named for at least three pieces.",
+      "ifNotYet": "Revisit g6-w02-l06. Put each publishing step on its own day on the writing calendar, and lay out the drafts in order to talk through each step. Then redo this standard's items on a new day.",
+      "standards": ["W.6.10"],
+      "milestone": "Secure: 2 of 2 items for this standard done without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-w02-l06", "g6-w02-l03"]
+    },
+    {
+      "id": "g6-w02-check-m1",
+      "prompt": "Set a timer for 20 minutes. Say: 'In one sitting, write a quick scene: two characters find out that the school trip they've been looking forward to all year has been canceled the night before. Speed up the lead-in, slow down the moment they find out, and show how each one responds differently with dialogue and description.'",
+      "lookFor": "Steady writing for the whole 20 minutes and a short, complete scene with a quick lead-in, a slowed-down moment of finding out, and two characters responding in different ways, each shown with at least one line of dialogue and an action, face or thought. Watch for: does your child keep the pacing and the different responses even when writing fast in one sitting?",
+      "ifNotYet": "Revisit g6-w02-l02 and g6-w02-l03. Play Same moment, two responses, then try it as a 10-minute quick write and build up to 20 minutes. Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["W.6.3.b", "W.6.10"],
+      "lessons": ["g6-w02-l02", "g6-w02-l03"]
+    },
+    {
+      "id": "g6-w02-check-m2",
+      "prompt": "Sit beside your child at the computer or tablet. Say: 'Type a short story for a younger child you know. Make the story and its style fit that reader, add a title page with your first name, check it for private information and get it ready for me to send.' Don't send it until your child has checked the page with you.",
+      "lookFor": "A typed story with short sentences, simple words and something fun for a young reader, organized with a clear beginning, middle and end; a title page with the title and your child's first name only; good keyboarding habits; and a privacy check before a grown-up sends it. Watch for: does your child shape the story for the young reader while also handling the typing and the safety check?",
+      "ifNotYet": "Revisit g6-w02-l05 and g6-w02-l06. Fill in the TAP card and write the story on paper first, then type it a little each day and do a privacy scan together before sending. Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["W.6.4", "W.6.6"],
+      "lessons": ["g6-w02-l05", "g6-w02-l06"]
+    }
+  ]
+}

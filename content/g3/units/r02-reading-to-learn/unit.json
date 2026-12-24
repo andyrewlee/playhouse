@@ -1,0 +1,246 @@
+{
+  "id": "g3-r02",
+  "number": 31,
+  "title": "Reading to learn",
+  "theme": "Asking and answering questions with proof, main ideas and key details, how events, steps and ideas connect, how sentences and paragraphs connect, science words, text features, search tools, maps and photos, and points of view and two texts on one topic, and a year of reading across every kind of text with a reading log, and a writing routine of quick and longer pieces.",
+  "lessons": ["g3-r02-l01", "g3-r02-l02", "g3-r02-l03", "g3-r02-l04", "g3-r02-l05", "g3-r02-l06", "g3-r02-l07", "g3-r02-l08"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g3-r02-check-01",
+      "prompt": "Read Penguins: Birds of the Southern Seas together. Then ask: 'Why do emperor penguins huddle? Show me the words that tell you.'",
+      "lookFor": "To stay warm when winter storms blow; they take turns moving from the cold outside edge to the warm middle. Your child points to the sentences in Staying Warm.",
+      "ifNotYet": "Revisit g3-r02-l01. After each information text this week, ask one why question and find the proof together. Then redo this standard's items on a new day.",
+      "standards": ["RI.3.1"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r02-l01", "g3-r02-l02"]
+    },
+    {
+      "id": "g3-r02-check-02",
+      "prompt": "Point to the part Staying Warm. Ask: 'What is the main idea of this part? Which key details support it?'",
+      "lookFor": "Emperor penguins have several ways to stay warm in Antarctica: blubber, tightly packed feathers and huddling. Your child names at least two details and links them to the main idea.",
+      "ifNotYet": "Revisit g3-r02-l02. Play Main idea table with one part of any information book. Then redo this standard's items on a new day.",
+      "standards": ["RI.3.2"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r02-l02", "g3-r02-l07"]
+    },
+    {
+      "id": "g3-r02-check-03",
+      "prompt": "Ask: 'Tell me how an emperor penguin chick comes to be, step by step. Use words like first, then and finally.'",
+      "lookFor": "First the mother lays one egg and passes it to the father, then she walks to the sea to eat; the father keeps the egg warm on his feet under a fold of skin for about two months without eating; finally the chick hatches and the mother comes back with food.",
+      "ifNotYet": "Revisit g3-r02-l03. Lay the steps out on cards, link them with yarn and say a time word at each link. Then redo this standard's items on a new day.",
+      "standards": ["RI.3.3"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r02-l03", "g3-r02-l04"]
+    },
+    {
+      "id": "g3-r02-check-04",
+      "prompt": "Point to the bold word blubber. Ask: 'What does blubber mean? What clue helped you?'",
+      "lookFor": "A thick layer of fat under the skin; the clue is 'a thick layer of fat called blubber', or the glossary.",
+      "ifNotYet": "Revisit g3-r02-l05. Play Clue sentence swap, then look for called and or near new words in real books. Then redo this standard's items on a new day.",
+      "standards": ["RI.3.4"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r02-l05"]
+    },
+    {
+      "id": "g3-r02-check-05",
+      "prompt": "Set a timer for 30 seconds. Ask: 'How tall is the smallest kind of penguin? Find it fast, and tell me which part of the page you used.'",
+      "lookFor": "About 1 foot tall, the little penguin, found in the Fast Facts sidebar without reading the whole page.",
+      "ifNotYet": "Revisit g3-r02-l06. Play speed hunts with the sidebar, headings and bold words of any information book or kids' web page a grown-up picks. Then redo this standard's items on a new day.",
+      "standards": ["RI.3.5"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r02-l06"]
+    },
+    {
+      "id": "g3-r02-check-06",
+      "prompt": "Read Penguins in Warm Places aloud. Ask: 'What does this author think about warm-weather penguins? What do you think? Give a reason.'",
+      "lookFor": "The author thinks warm-weather penguins are the most surprising birds on Earth. Your child states their own view separately, such as 'The author thinks..., but I think...', with a reason.",
+      "ifNotYet": "Revisit g3-r02-l07. Use the author plate and I think plate with any review or article. Then redo this standard's items on a new day.",
+      "standards": ["RI.3.6"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r02-l07"]
+    },
+    {
+      "id": "g3-r02-check-07",
+      "prompt": "Show the check map. Ask: 'Use the map and the words. Where do emperor penguins live, and where do Galápagos penguins live? How are those places different?'",
+      "lookFor": "Emperor penguins live in Antarctica, at the very bottom of the map, the coldest place on Earth; Galápagos penguins live on islands right by the equator, where the sun is hot. Your child points to both places on the map.",
+      "ifNotYet": "Revisit g3-r02-l06. With any map in a book, put a finger on each place the words name and ask 'What does the map show that the words don't?' Then redo this standard's items on a new day.",
+      "standards": ["RI.3.7"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r02-l06"]
+    },
+    {
+      "id": "g3-r02-check-08",
+      "prompt": "Point to the part Staying Warm. Ask: 'How are the sentences in this part connected? Which signal words show you?'",
+      "lookFor": "In order, by first, second and third, listing the ways penguins stay warm; there is also cause and effect (feathers packed tightly, so cold water and wind can't get through).",
+      "ifNotYet": "Revisit g3-r02-l04. Color signal words in any information paragraph: compare, cause and effect, or order. Then redo this standard's items on a new day.",
+      "standards": ["RI.3.8"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r02-l04"]
+    },
+    {
+      "id": "g3-r02-check-09",
+      "prompt": "Ask: 'What is the most important point of each penguin text? How are the two texts alike? How are they different?'",
+      "lookFor": "Birds of the Southern Seas: penguins are swimming birds, and emperor penguins have special ways to stay warm and raise chicks in Antarctica. Penguins in Warm Places: many penguins live where it is warm and have ways to stay cool. Alike: both are about penguins and how their bodies and habits fit where they live. Different: cold and staying warm against warm and staying cool.",
+      "ifNotYet": "Revisit g3-r02-l07. Make a hoop chart of two texts on one topic, with each text's most important point at the top. Then redo this standard's items on a new day.",
+      "standards": ["RI.3.9"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r02-l07"]
+    },
+    {
+      "id": "g3-r02-check-10",
+      "prompt": "Ask your child to read the part Staying Warm aloud on their own.",
+      "lookFor": "Reads it with no more than two or three words of help, and can tell you two ways emperor penguins stay warm.",
+      "ifNotYet": "Revisit g3-r02-l01 and g3-r02-l05. Take turns reading paragraphs of a short science or history text every day this week. Then redo this standard's items on a new day.",
+      "standards": ["RI.3.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r02-l01", "g3-r02-l05"]
+    },
+    {
+      "id": "g3-r02-check-11",
+      "prompt": "Ask: 'Who keeps the emperor penguin egg warm, and what does he not do for about two months? Show me the proof.'",
+      "lookFor": "The father; he eats nothing at all. Your child points to the sentence in An Egg on Dad's Feet.",
+      "ifNotYet": "Revisit g3-r02-l01. Ask who and what questions about any information text and find the proof sentence together. Then redo this standard's items on a new day.",
+      "standards": ["RI.3.1"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r02-l01", "g3-r02-l02"]
+    },
+    {
+      "id": "g3-r02-check-12",
+      "prompt": "Ask: 'What is the main idea of the whole text Penguins: Birds of the Southern Seas? Say it in one sentence.'",
+      "lookFor": "For example: penguins are birds that swim instead of fly, and emperor penguins have special ways to stay warm and raise their chicks in icy Antarctica. A full sentence that covers the parts, not one detail.",
+      "ifNotYet": "Revisit g3-r02-l02. Write a headline for each part of a text, then one headline for the whole. Then redo this standard's items on a new day.",
+      "standards": ["RI.3.2"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r02-l02", "g3-r02-l07"]
+    },
+    {
+      "id": "g3-r02-check-13",
+      "prompt": "Ask: 'In Penguins in Warm Places, why are African penguins in danger? Tell me the cause and the effect.'",
+      "lookFor": "Cause: people catch many of the small fish African penguins eat. Effect: the penguins have less food, and their numbers have dropped, so they are endangered. Your child uses because, so or as a result.",
+      "ifNotYet": "Revisit g3-r02-l03. Make a cause and effect chain of cards for a news story or science fact, and say because or so at each link. Then redo this standard's items on a new day.",
+      "standards": ["RI.3.3"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r02-l03", "g3-r02-l04"]
+    },
+    {
+      "id": "g3-r02-check-14",
+      "prompt": "Point to 'hundreds or thousands of penguins huddle, or crowd closely together.' Ask: 'What does huddle mean? What is the equator? How did you figure them out?'",
+      "lookFor": "Huddle: crowd closely together, with the clue after or. Equator: an imaginary line around the middle of Earth, with the meaning after the comma, or from the glossary.",
+      "ifNotYet": "Revisit g3-r02-l05. Keep a meaning box for a new word and change it after each clue. Then redo this standard's items on a new day.",
+      "standards": ["RI.3.4"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r02-l05"]
+    },
+    {
+      "id": "g3-r02-check-15",
+      "prompt": "Ask: 'You want to watch penguins huddle. Which hyperlink would you click? And what three key words would you type to find out what African penguins eat?'",
+      "lookFor": "The hyperlink Watch a penguin huddle; key words such as 'African penguin food'. Your child explains that a short search finds the fact faster than a whole sentence.",
+      "ifNotYet": "Revisit g3-r02-l06. Practice cutting questions down to three key words, and find the links and sidebar on a kids' web page with a grown-up. Then redo this standard's items on a new day.",
+      "standards": ["RI.3.5"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r02-l06"]
+    },
+    {
+      "id": "g3-r02-check-16",
+      "prompt": "Ask: 'In Penguins: Birds of the Southern Seas, does the author tell their own opinion, or mostly facts? How is that different from the author of Penguins in Warm Places?'",
+      "lookFor": "The first text gives mostly facts, with no I think sentence; the second author tells their own view (I used to picture..., I think these warm-weather penguins are the most surprising birds). Your child adds their own view as a separate sentence.",
+      "ifNotYet": "Revisit g3-r02-l07. Sort sentences from any two articles into facts and opinions, then say your own view. Then redo this standard's items on a new day.",
+      "standards": ["RI.3.6"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r02-l07"]
+    },
+    {
+      "id": "g3-r02-check-17",
+      "prompt": "Show the photo sketch and read its caption. Ask: 'What does this photo show about huddling that the words don't?'",
+      "lookFor": "How tightly packed the penguins are, how many there are, and the snow blowing around them; your child connects it to the words about staying warm.",
+      "ifNotYet": "Revisit g3-r02-l06. With photos in any book, cover the caption and ask 'What does this show? Now read the caption: what does it add?' Then redo this standard's items on a new day.",
+      "standards": ["RI.3.7"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r02-l06"]
+    },
+    {
+      "id": "g3-r02-check-18",
+      "prompt": "Read: 'Penguins are birds, but they cannot fly. Instead, their wings work like stiff flippers.' Ask: 'How are these sentences connected? Which words show it?'",
+      "lookFor": "Contrast: penguins are birds, but unlike most birds they can't fly, and instead they swim with their wings; the signal words are but and instead.",
+      "ifNotYet": "Revisit g3-r02-l04. Play Signal word relay with any information text. Then redo this standard's items on a new day.",
+      "standards": ["RI.3.8"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r02-l04"]
+    },
+    {
+      "id": "g3-r02-check-19",
+      "prompt": "Ask: 'Both texts tell how penguins handle the temperature where they live. What does each text say about it?'",
+      "lookFor": "Birds of the Southern Seas: emperor penguins stay warm with blubber, tightly packed feathers and huddling. Penguins in Warm Places: warm-weather penguins stay cool by swimming in cool water, resting in shade and holding their flippers out.",
+      "ifNotYet": "Revisit g3-r02-l07. Put two texts side by side, find the same idea in each, and say what each one says about it. Then redo this standard's items on a new day.",
+      "standards": ["RI.3.9"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r02-l07"]
+    },
+    {
+      "id": "g3-r02-check-20",
+      "prompt": "Ask your child to read Penguins in Warm Places aloud on their own.",
+      "lookFor": "Reads it with no more than two or three words of help, and the reading makes sense.",
+      "ifNotYet": "Revisit g3-r02-l01 and g3-r02-l05. Read a short science or history text together each day this week, taking turns by paragraph. Then redo this standard's items on a new day.",
+      "standards": ["RI.3.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r02-l01", "g3-r02-l05"]
+    },
+    {
+      "id": "g3-r02-check-21",
+      "prompt": "Hand your child a storybook, play or chapter book from home that they haven't read. Ask them to do the one-page test, then read for 15 minutes on their own and tell you what happened.",
+      "lookFor": "Uses the test to judge the book (a stretch: 2 to 4 unknown words on a page and they can still tell it). Reads alone, uses a fix-up from the Stuck card at least once, and retells the events in order with a page that proves it.",
+      "ifNotYet": "Revisit g3-r02-l08. Read the first chapter together taking turns by page, then let your child read the next alone with a stop-and-say after each page. Keep the reading log every day this week. Then redo this standard's items on a new day.",
+      "standards": ["RL.3.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r02-l08"]
+    },
+    {
+      "id": "g3-r02-check-22",
+      "prompt": "Ask your child to read the check poem The Garden Hose aloud on their own. Then ask: 'What is the hose compared to at the start? What happens when April comes?'",
+      "lookFor": "Reads it with no more than two or three words of help. The rolled-up hose is like a sleeping green snake curled in loops; in April someone turns it on, it sputters, then sprays high and makes a rainbow, and the children run through the spray until Dad tells them to stop.",
+      "ifNotYet": "Revisit g3-r02-l08. Read a short poem together each day this week, then have your child read it alone and say what each pair of lines shows. Then redo this standard's items on a new day.",
+      "standards": ["RL.3.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r02-l08"]
+    },
+    {
+      "id": "g3-r02-check-23",
+      "prompt": "Set a timer for 15 minutes. Ask your child to write, in one sitting, a note to a kindergartner explaining how emperor penguins keep warm, using the check text.",
+      "lookFor": "A finished note in one sitting with at least two facts from Staying Warm (blubber, packed feathers, huddling), written in short, easy words for a young reader.",
+      "ifNotYet": "Revisit g3-r02-l08. Do a 5-minute quick write three times this week, each for a different reader, and read each one aloud to the person it was for. Then redo this standard's items on a new day.",
+      "standards": ["W.3.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r02-l08"]
+    },
+    {
+      "id": "g3-r02-check-24",
+      "prompt": "Ask: 'Show me your writing calendar and your Rain Report, or another piece that took a week or more. What did you do on the research day, the reflection day and the revision day? Who is it for, and why?'",
+      "lookFor": "Names what they did on each kind of day, shows one real change made while revising, and names a reader and a reason. The calendar also shows at least two one-sitting pieces of different kinds.",
+      "ifNotYet": "Revisit g3-r02-l08. Plan one long piece on the calendar together, with a short job for each day, and sit beside your child on the revision day. Then redo this standard's items on a new day.",
+      "standards": ["W.3.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r02-l08"]
+    },
+    {
+      "id": "g3-r02-check-m1",
+      "prompt": "Ask: 'Find the word colony on the page. Which feature tells you what it means? Then use the words around it to tell me why emperor penguins in a colony can stay warmer than one penguin alone.'",
+      "lookFor": "The glossary or the Fast Facts sidebar: a group of penguins that live together. A colony can huddle, crowding closely together and taking turns in the warm middle. Watch for: does your child use a text feature to find the word and then the clues in the text to explain it?",
+      "ifNotYet": "Revisit g3-r02-l05 and g3-r02-l06. In any information book, find a new word with the glossary or index, then read the sentences around it for more clues. Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["RI.3.5", "RI.3.4"],
+      "lessons": ["g3-r02-l05", "g3-r02-l06"]
+    },
+    {
+      "id": "g3-r02-check-m2",
+      "prompt": "Show the check map. Ask: 'Use the map to explain why the two penguin texts make such different important points.'",
+      "lookFor": "The map shows emperor penguins in Antarctica, far from the equator, and Galápagos penguins right at the equator, so one text is about staying warm in the cold and the other about staying cool in the heat. Watch for: does your child connect the places on the map to the main point of each text?",
+      "ifNotYet": "Revisit g3-r02-l06 and g3-r02-l07. When two texts are about the same animal, look at a map together and ask 'Where does each text take place? How does that change what it says?' Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["RI.3.7", "RI.3.9"],
+      "lessons": ["g3-r02-l06", "g3-r02-l07"]
+    }
+  ]
+}

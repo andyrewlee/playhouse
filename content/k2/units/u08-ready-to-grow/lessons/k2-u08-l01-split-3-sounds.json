@@ -1,0 +1,142 @@
+{
+  "id": "k2-u08-l01",
+  "order": 1,
+  "title": "Split 3 Sounds: Tap It Out",
+  "strand": "literacy",
+  "domain": "phonological-awareness",
+  "standards": ["RF.K.2.d"],
+  "skills": ["pa-phoneme-segment"],
+  "foundations": ["ELOF P-LIT 1", "CA PLF Reading 2.2"],
+  "objective": "I can take a word apart into its 3 sounds and tap one for each sound.",
+  "objectiveChild": "I can take a word apart into its 3 sounds and tap one for each sound.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "Robot Bug toy or puppet from Unit 7 (any toy)",
+    "sound box mat (3-box and 2-box) with 3 tokens (pennies or buttons work)",
+    "picture cards sun fan map net nut van cat cup dog pig bus bed hen sock",
+    "a small bag or pillowcase",
+    "masking tape or 3 sheets of paper for floor boxes on Day 2"
+  ],
+  "manipulatives": ["sound-boxes", "picture-cards"],
+  "vocabulary": [
+    "split / take apart",
+    "blend / push together",
+    "sound",
+    "first, middle, last",
+    "stretch",
+    "robot talk"
+  ],
+  "review": ["k2-u07-l01", "k2-u06-l01", "k2-u05-l01", "k2-u03-l01"],
+  "checks": [
+    {
+      "id": "k2-u08-l01-check",
+      "prompt": "During the You do round or on Day 2, give 5 picture words: sun, map, net, dog, bus. Your child splits each with tokens or taps.",
+      "lookFor": "3 separate sounds, one token or tap for each, for 4 of 5 words, with little help.",
+      "ifNotYet": "Almost: first and last sounds are right but the middle sound needs your help, or 3 of 5 words. This is a typical end-of-K2 picture.\nNot yet: says the word whole, or only the first sound. Go back to two-part splitting (k2-u06-l01) for a week, then try again.",
+      "standards": ["RF.K.2.d"],
+      "ifEasy": "Middle sound detective: \"What sound is in the middle of cat? Of pig? Of sun?\" Middle sounds are a K3 skill, so this is a stretch goal.",
+      "milestone": "Splits a 3-sound word into its 3 sounds, pushing or tapping one for each sound, for 4 of 5 picture words on 2 different days, in 2 formats (sound boxes and arm taps or floor hops). Needing help with the middle vowel still counts as almost; secure middle sounds are a K3 goal."
+    }
+  ],
+  "printablePdfs": ["printables/u08/k2-u08-l01.pdf"],
+  "printableSpec": {
+    "page_title": "Tap It Out!",
+    "instructions_for_parent": "Say each picture word. Your child says it in robot talk, one sound at a time, and touches a dot for each sound. Say stop sounds (t, p, k, b, d, g) short and crisp with no 'uh'. Do the circling rows together and praise every try.",
+    "sections": [
+      {"type": "text", "text": "Robot talk: sun is sss... uuu... nnn. 3 sounds!"},
+      {
+        "type": "dot_card_row",
+        "prompt": "Split each word. Touch one dot for each sound. Card 1: sun. Card 2: map. Card 3: dog.",
+        "cards": [3, 3, 3]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Circle the pictures that start with the sound sss.",
+        "pictures": ["sun", "fan", "sock", "seal"],
+        "answer": ["sun", "sock", "seal"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Circle the pictures that end with the sound t.",
+        "pictures": ["cat", "sun", "hat", "net"],
+        "answer": ["cat", "hat", "net"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Together: circle the pictures with aaa in the middle.",
+        "pictures": ["cat", "map", "dog", "fan"],
+        "answer": ["cat", "map", "fan"]
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Draw something with 3 sounds, like a cat, a bug or a pig. Tap out its sounds for a grown-up.",
+        "lines": 0
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Robot Bug is back! Today we take words apart. Sun. Sss, uuu, nnn. Sun has 3 sounds!",
+        "show": {"picture": "sun"}
+      },
+      {
+        "type": "blend",
+        "say": "Warm-up! Listen: mmm, aaa, p. Which one is it?",
+        "parts": ["m", "a", "p"],
+        "options": [{"picture": "map"}, {"picture": "dog"}],
+        "answer": 0
+      },
+      {
+        "type": "listen",
+        "say": "Now you split. Say fan in robot talk with me: fff, aaa, nnn. Fan!",
+        "word": "fan"
+      },
+      {
+        "type": "choose",
+        "say": "Fan. Tap the letter for the first sound, fff.",
+        "phoneme": "f",
+        "options": [{"letter": "f"}, {"letter": "m"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Cat: k, aaa, t. How many sounds? Tap the dots.",
+        "options": [{"dots": 2}, {"dots": 3}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Which one ends with the sound t? Listen: cat, sun.",
+        "phoneme": "t",
+        "options": [{"picture": "cat"}, {"picture": "sun"}],
+        "answer": 0
+      },
+      {"type": "listen", "say": "Split dog with me: d, ooo, g. Dog!", "word": "dog"},
+      {
+        "type": "choose",
+        "say": "Dog: d, ooo, g. How many sounds? Tap the dots.",
+        "options": [{"dots": 2}, {"dots": 3}, {"dots": 4}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Map or pig: which has aaa in the middle?",
+        "phoneme": "a",
+        "options": [{"picture": "map"}, {"picture": "pig"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Bus: b, uuu, sss. Which letter says the last sound?",
+        "phoneme": "s",
+        "options": [{"letter": "t"}, {"letter": "s"}, {"letter": "m"}],
+        "answer": 1
+      },
+      {"type": "done", "say": "Beep boop! You split words into sounds. That is what writers do!"}
+    ]
+  }
+}

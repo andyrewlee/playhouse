@@ -1,0 +1,163 @@
+{
+  "id": "g6-r01-l02",
+  "order": 2,
+  "title": "Theme and an objective summary",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.6.2"],
+  "objective": "Your child states a theme of a story as a full sentence about life and explains how particular details, such as a character's choices, another character's words and the ending, convey it. They also write an objective summary: the key events in order, in their own words, with no opinions or judgments.",
+  "objectiveChild": "I can state a story's theme, show how details build it, and summarize the story without my opinions.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The story The Wall on Gaines Street, printed in large type",
+    "Four index cards for the odd-one-out sentences",
+    "Six paper strips",
+    "Index cards",
+    "String or yarn",
+    "Scissors",
+    "Tape",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "topic", "meaning": "What a story is about, in a word or two, such as friendship or art."},
+    {"word": "theme", "meaning": "What a story says about life, written as a full sentence that could be true for anyone."},
+    {"word": "convey", "meaning": "To carry or get across an idea, the way details carry a theme to the reader."},
+    {"word": "summary", "meaning": "A short retelling of the key events in order, in your own words."},
+    {"word": "objective", "meaning": "Based on what the text says, without your own opinions or judgments."}
+  ],
+  "prerequisites": ["g6-r01-l01"],
+  "checks": [
+    {
+      "id": "g6-r01-l02-c1",
+      "prompt": "Ask: 'What is a theme of The Wall on Gaines Street? Say it as a full sentence, then explain how two details from the story convey it.'",
+      "lookFor": "A full-sentence theme, such as \"Something made together can mean more than something perfect.\" Two details explained, such as Mrs. Ortiz's wall where \"None of it matches\" but she \"wouldn't trade a single piece,\" Hana's own childhood drawing on that wall, the fish with \"no two of them the same,\" or \"It's not mine. Not anymore.\"",
+      "ifNotYet": "Ask 'What did Hana want at the start? At the end? What changed her mind?' Then turn the answer into a sentence that would be true for anyone, and look for the details on Mrs. Ortiz's wall together.",
+      "standards": ["RL.6.2"],
+      "milestone": "States a theme and explains how particular details convey it."
+    },
+    {
+      "id": "g6-r01-l02-c2",
+      "prompt": "Ask: 'Summarize the story in four to six sentences, with no opinions.'",
+      "lookFor": "The key events in order: Hana's mural design is chosen; she refuses to let Jonah help; she paints over his purple sun; Mrs. Ortiz shows her the wall of mismatched gifts and Hana's own childhood drawing; Hana lets the kids paint fish; she says the mural isn't only hers. No opinion words such as mean, selfish, sweet or great.",
+      "ifNotYet": "Give your child the starters First, When, Then, Later and At the end. After they finish, read it back and circle any word that tells what they think instead of what happened.",
+      "standards": ["RL.6.2"],
+      "milestone": "Writes an objective summary without personal opinions or judgments."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-r01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Theme and an objective summary",
+        "instructions_parent": "Your child reads Mrs. Ortiz's speech and the rest of the story aloud alone, then answers on the printed page.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "What is the topic of the story, in one or two words?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "State a theme of the story as a full sentence.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why does Mrs. Ortiz say \"It's going to be big\" when Hana says \"perfect\"? How does that line connect to the theme?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Your classmate Tomasz says the purple sun is just a funny part that doesn't matter. Is Tomasz right? Explain how the purple sun moves the story toward its theme.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Why is Hana's childhood drawing important to the theme?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What does \"none of them in the plan, and no two of them the same\" show?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Adaeze wrote this sentence for a summary: \"Hana was really rude to Jonah, but she made up for it later.\" Rewrite it for Adaeze so it belongs in an objective summary.", "answer": "lines", "lines": 2},
+          {"type": "write", "text": "The library's book club asked Yuki for a summary for kids who haven't read the story. Write Yuki's objective summary in four to six sentences.", "lines": 6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read The Wall on Gaines Street together before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A theme is what a story says about life, in a full sentence. An objective summary tells the key events in order, with no opinions.",
+        "show": {"text": "Topic: a word. Theme: a sentence about life."}
+      },
+      {
+        "type": "choose",
+        "say": "Which is a theme of The Wall on Gaines Street?",
+        "options": [
+          {"text": "Hana paints a mural on a laundromat wall."},
+          {"text": "Murals"},
+          {"text": "Something made together can mean more than something perfect."}
+        ],
+        "answer": 2,
+        "hints": [
+          "A theme is a full sentence about life. Which ones only tell what happens or name a topic?",
+          "Which one would still be true for people who have never been to Gaines Street?"
+        ],
+        "praise": "Yes. That sentence says something about life, not just about Hana."
+      },
+      {
+        "type": "choose",
+        "say": "Which detail does the most to convey that theme?",
+        "options": [
+          {"text": "Hana measured the wall with her father's tape measure."},
+          {"text": "Mrs. Ortiz's wall is full of things that don't match, and she wouldn't trade any of them."},
+          {"text": "The arts council picked Hana's design."}
+        ],
+        "answer": 1,
+        "hints": [
+          "The theme is about things made together that aren't perfect. Which detail is about that?",
+          "Which detail changes how Hana thinks about Jonah's purple sun?"
+        ],
+        "praise": "Right. The mismatched wall shows the theme, and it changes Hana's mind."
+      },
+      {
+        "type": "sort",
+        "say": "Does each sentence belong in an objective summary, or is it an opinion?",
+        "bins": [{"text": "Summary"}, {"text": "Opinion"}],
+        "items": [
+          {"text": "Hana paints over Jonah's purple sun.", "bin": 0},
+          {"text": "Hana was mean to poor Jonah.", "bin": 1},
+          {"text": "Mrs. Ortiz shows Hana a wall of mismatched gifts.", "bin": 0},
+          {"text": "The fish were the best part of the mural.", "bin": 1},
+          {"text": "Hana lets the kids paint fish in the river.", "bin": 0}
+        ],
+        "hints": [
+          "Ask of each sentence: did this happen, or is this what someone thinks?",
+          "Look for judging words like mean, poor and best."
+        ],
+        "praise": "Yes. You kept the events and filtered out the opinions."
+      },
+      {
+        "type": "order",
+        "say": "Put the key events in order for a summary.",
+        "items": [
+          {"text": "Hana's mural design is chosen."},
+          {"text": "Hana tells Jonah the mural has to match the plan."},
+          {"text": "Hana paints over Jonah's purple sun."},
+          {"text": "Mrs. Ortiz shows Hana her wall of mismatched gifts."},
+          {"text": "The kids paint fish in the river."},
+          {"text": "Hana won't pose alone at the unveiling."}
+        ],
+        "hints": [
+          "Which event has to happen before anyone can paint at all?",
+          "Hana changes her mind in the laundromat. Which events come before that, and which after?"
+        ],
+        "praise": "Right. A summary keeps the key events in the order they happen."
+      },
+      {
+        "type": "choose",
+        "say": "Which is the best objective summary of the ending?",
+        "options": [
+          {"text": "Hana invites the kids to paint fish, and at the unveiling she says the mural is not only hers."},
+          {"text": "Hana finally learns her lesson and becomes a much nicer person."},
+          {"text": "The mural ends up messy but cute, which is better anyway."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Which ones judge Hana or the mural instead of telling what happens?",
+          "Which one tells two things Hana does, with no opinion words?"
+        ],
+        "praise": "Yes. It reports what happens and leaves the judging out."
+      },
+      {
+        "type": "done",
+        "say": "You found a theme, showed how details build it, and summarized without opinions!",
+        "offscreen": "Summarize a show or a book chapter for someone at home in three sentences. Ask them to catch any opinion words."
+      }
+    ]
+  }
+}

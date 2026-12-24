@@ -1,0 +1,304 @@
+{
+  "id": "k3-f01-l03",
+  "order": 3,
+  "title": "Letter sounds: short vowels",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 2,
+  "standards": ["RF.K.3.b"],
+  "objective": "Your child says the short sound for each vowel letter (a as in apple, e as in egg, i as in itch, o as in octopus, u as in up) when they see the letter, and hear which short vowel a word starts with. They also know that vowels have a second, long sound that says the letter's name.",
+  "objectiveChild": "I can say the short sound for a, e, i, o and u.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Lowercase vowel cards a, e, i, o, u (red if you have them)",
+    "6 consonant cards from lesson 2",
+    "Picture cards for sounds (vowel group)",
+    "A real apple",
+    "An egg in its carton",
+    "An umbrella",
+    "A banana",
+    "A hand mirror",
+    "Music to dance to",
+    "An empty egg carton"
+  ],
+  "manipulatives": ["k3-pr-letter-cards", "k3-pr-alphabet-chart", "k3-pr-picture-cards"],
+  "vocabulary": [
+    {
+      "word": "vowel",
+      "meaning": "The special letters a, e, i, o and u. Almost every word needs one."
+    },
+    {
+      "word": "short sound",
+      "meaning": "The quick sound a vowel makes in words like cat, bed and sit."
+    },
+    {"word": "long sound", "meaning": "When a vowel says its own name, like a in acorn."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f01-l03-c1",
+      "prompt": "Show the letter a. 'What short sound does it make?'",
+      "lookFor": "/a/ as in apple",
+      "ifNotYet": "Needs more time: if your child knows 3 or fewer, add the vowel dance and 'vowel freeze' every day for the rest of F01 and F02. Short a must be secure before F03 starts in week 7, because all F03 words use it; the other vowels have until their own units (F04 to F07).",
+      "standards": ["RF.K.3.b"],
+      "milestone": "4 of 5 correct, given as short sounds. Short a must be one of the correct ones before F03."
+    },
+    {
+      "id": "k3-f01-l03-c2",
+      "prompt": "Show the letter e. 'What short sound?'",
+      "lookFor": "/e/ as in egg",
+      "ifNotYet": "Needs more time: if your child knows 3 or fewer, add the vowel dance and 'vowel freeze' every day for the rest of F01 and F02. Short a must be secure before F03 starts in week 7, because all F03 words use it; the other vowels have until their own units (F04 to F07).",
+      "standards": ["RF.K.3.b"],
+      "milestone": "4 of 5 correct, given as short sounds. Short a must be one of the correct ones before F03."
+    },
+    {
+      "id": "k3-f01-l03-c3",
+      "prompt": "Show the letter i. 'What short sound?'",
+      "lookFor": "/i/ as in itch",
+      "ifNotYet": "Needs more time: if your child knows 3 or fewer, add the vowel dance and 'vowel freeze' every day for the rest of F01 and F02. Short a must be secure before F03 starts in week 7, because all F03 words use it; the other vowels have until their own units (F04 to F07).",
+      "standards": ["RF.K.3.b"],
+      "milestone": "4 of 5 correct, given as short sounds. Short a must be one of the correct ones before F03."
+    },
+    {
+      "id": "k3-f01-l03-c4",
+      "prompt": "'What is the first sound in octopus?'",
+      "lookFor": "/o/",
+      "ifNotYet": "Needs more time: if your child knows 3 or fewer, add the vowel dance and 'vowel freeze' every day for the rest of F01 and F02. Short a must be secure before F03 starts in week 7, because all F03 words use it; the other vowels have until their own units (F04 to F07).",
+      "standards": ["RF.K.3.b"],
+      "milestone": "4 of 5 correct, given as short sounds. Short a must be one of the correct ones before F03."
+    },
+    {
+      "id": "k3-f01-l03-c5",
+      "prompt": "'What is the first sound in up?'",
+      "lookFor": "/u/",
+      "ifNotYet": "Needs more time: if your child knows 3 or fewer, add the vowel dance and 'vowel freeze' every day for the rest of F01 and F02. Short a must be secure before F03 starts in week 7, because all F03 words use it; the other vowels have until their own units (F04 to F07).",
+      "standards": ["RF.K.3.b"],
+      "milestone": "4 of 5 correct, given as short sounds. Short a must be one of the correct ones before F03."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Vowel Sounds",
+        "instructions_parent": "Do the vowel dance first. Read each direction aloud and name every picture so your child knows what it is. They trace each vowel while saying its short sound, circle the pictures that start with the sound you name, and draw lines from vowels to pictures.",
+        "items": [
+          {
+            "type": "trace-write",
+            "glyphs": ["a", "e", "i", "o", "u"],
+            "prompt": "Trace each vowel and say its short sound."
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the pictures that start with /a/, like apple.",
+            "pictures": ["ant", "egg", "alligator", "octopus", "apple"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the pictures that start with /e/, like egg.",
+            "pictures": ["elephant", "umbrella", "egg", "ant", "elf"]
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Draw a line from each vowel to a picture that starts with its short sound.",
+            "left": ["a", "e", "o", "u"],
+            "right": ["pic:umbrella", "pic:octopus", "pic:apple", "pic:egg"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw something that starts with /a/. Write the letter a.",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-letter-cards", "k3-pr-alphabet-chart", "k3-pr-picture-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Listen to the sound. Tap the picture that starts with that sound. /sss/ Which picture starts with /s/?",
+        "options": [{"picture": "sun"}, {"picture": "map"}, {"picture": "dog"}],
+        "answer": 0,
+        "phoneme": "s",
+        "hints": [
+          "Say each picture name slowly. What sound do you hear first?",
+          "Say the sound again, then say each picture name. Which one starts the same way?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/mmm/ Which picture starts with /m/?",
+        "options": [{"picture": "moon"}, {"picture": "lion"}, {"picture": "pig"}],
+        "answer": 0,
+        "phoneme": "m",
+        "hints": [
+          "Say each picture name slowly. What sound do you hear first?",
+          "Say the sound again, then say each picture name. Which one starts the same way?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/h/ Which picture starts with /h/?",
+        "options": [{"picture": "web"}, {"picture": "hat"}, {"picture": "nose"}],
+        "answer": 1,
+        "phoneme": "h",
+        "hints": [
+          "Say each picture name slowly. What sound do you hear first?",
+          "Say the sound again, then say each picture name. Which one starts the same way?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to the sound. Tap the picture that starts with it. /a/ Which picture starts with /a/?",
+        "options": [{"picture": "apple"}, {"picture": "egg"}, {"picture": "octopus"}],
+        "answer": 0,
+        "phoneme": "a",
+        "hints": [
+          "Say each picture name slowly. What sound do you hear first?",
+          "Say the sound again, then say each picture name. Which one starts the same way?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/e/ Which picture starts with /e/?",
+        "options": [{"picture": "umbrella"}, {"picture": "elephant"}, {"picture": "ant"}],
+        "answer": 1,
+        "phoneme": "e",
+        "hints": [
+          "Say each picture name slowly. What sound do you hear first?",
+          "Say the sound again, then say each picture name. Which one starts the same way?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/o/ Which picture starts with /o/?",
+        "options": [{"picture": "octopus"}, {"picture": "apple"}, {"picture": "egg"}],
+        "answer": 0,
+        "phoneme": "o",
+        "hints": [
+          "Say each picture name slowly. What sound do you hear first?",
+          "Say the sound again, then say each picture name. Which one starts the same way?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/u/ Which picture starts with /u/?",
+        "options": [{"picture": "elephant"}, {"picture": "alligator"}, {"picture": "umbrella"}],
+        "answer": 2,
+        "phoneme": "u",
+        "hints": [
+          "Say each picture name slowly. What sound do you hear first?",
+          "Say the sound again, then say each picture name. Which one starts the same way?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/a/ Which picture starts with /a/?",
+        "options": [{"picture": "octopus"}, {"picture": "ant"}, {"picture": "egg"}],
+        "answer": 1,
+        "phoneme": "a",
+        "hints": [
+          "Say each picture name slowly. What sound do you hear first?",
+          "Say the sound again, then say each picture name. Which one starts the same way?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Match each vowel to the picture that starts with its short sound.",
+        "bins": [
+          {"picture": "apple"},
+          {"picture": "egg"},
+          {"picture": "octopus"},
+          {"picture": "umbrella"}
+        ],
+        "items": [
+          {"letter": "a", "bin": 0},
+          {"letter": "e", "bin": 1},
+          {"letter": "o", "bin": 2},
+          {"letter": "u", "bin": 3}
+        ],
+        "hints": [
+          "Say the picture name. What sound do you hear first?",
+          "Which letter makes that first sound?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Match each vowel to the picture that starts with its short sound.",
+        "bins": [{"picture": "alligator"}, {"picture": "elephant"}, {"picture": "up"}],
+        "items": [{"letter": "a", "bin": 0}, {"letter": "e", "bin": 1}, {"letter": "u", "bin": 2}],
+        "hints": [
+          "Say the picture name. What sound do you hear first?",
+          "Which letter makes that first sound?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Match each vowel to the picture that starts with its short sound.",
+        "bins": [{"picture": "elf"}, {"picture": "ant"}, {"picture": "octopus"}],
+        "items": [{"letter": "e", "bin": 0}, {"letter": "a", "bin": 1}, {"letter": "o", "bin": 2}],
+        "hints": [
+          "Say the picture name. What sound do you hear first?",
+          "Which letter makes that first sound?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to the short vowel sound. Tap the letter that makes it. Which letter says /a/, like apple?",
+        "options": [{"letter": "a"}, {"letter": "o"}, {"letter": "e"}],
+        "answer": 0,
+        "hints": [
+          "Say the sound. What word starts with that sound?",
+          "Which letter starts that word?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which letter says /i/, like itch?",
+        "options": [{"letter": "e"}, {"letter": "i"}, {"letter": "u"}],
+        "answer": 1,
+        "hints": [
+          "Say the sound. What word starts with that sound?",
+          "Which letter starts that word?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which letter says /o/, like octopus?",
+        "options": [{"letter": "u"}, {"letter": "a"}, {"letter": "o"}],
+        "answer": 2,
+        "hints": [
+          "Say the sound. What word starts with that sound?",
+          "Which letter starts that word?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Quick check: listen to the vowel sound and tap its letter. Which letter says /e/, like egg?",
+        "options": [{"letter": "i"}, {"letter": "e"}, {"letter": "a"}],
+        "answer": 1,
+        "hints": [
+          "Say the sound. What word starts with that sound?",
+          "Which letter starts that word?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which letter says /u/, like up?",
+        "options": [{"letter": "u"}, {"letter": "o"}, {"letter": "i"}],
+        "answer": 0,
+        "hints": [
+          "Say the sound. What word starts with that sound?",
+          "Which letter starts that word?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Vowel freeze: Your child dances. When you stop and say a short vowel sound, they freeze in that vowel's motion (chomp, crack, scratch, open wide, umbrella up). Then they call a sound for you."
+      }
+    ]
+  }
+}

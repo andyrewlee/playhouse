@@ -1,0 +1,94 @@
+{
+  "id": "g3-h01",
+  "number": 70,
+  "title": "Reading the world",
+  "theme": "What can a map tell you that words can't? Build a world map on a grid, choose the right scale for a question, read real pictures taken from space, and explain why places on one planet are so different.",
+  "lessons": ["g3-h01-l01", "g3-h01-l02", "g3-h01-l03", "g3-h01-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g3-h01-check-01",
+      "prompt": "Give your child a blank grid with 0° in the middle and lines every 30°. Say: 'Put a boat at 30°S, 30°W and a tent at 60°N, 120°E.'",
+      "lookFor": "The boat is one line down and one line left of the middle. The tent is two lines up and four lines right.",
+      "ifNotYet": "Revisit g3-h01-l01. Play Treasure Under the Sea twice in a week, then try two new addresses.",
+      "standards": ["D2.Geo.1.3-5"],
+      "lessons": ["g3-h01-l01"]
+    },
+    {
+      "id": "g3-h01-check-02",
+      "prompt": "Say: 'Draw a quick map of the world. Label the equator, four continents and two oceans.'",
+      "lookFor": "Rough shapes in sensible places, with the equator across the middle and six correct labels.",
+      "ifNotYet": "Revisit g3-h01-l01. Play Continent Hop for five minutes a day, then draw it again.",
+      "standards": ["D2.Geo.1.3-5"],
+      "lessons": ["g3-h01-l01"]
+    },
+    {
+      "id": "g3-h01-check-03",
+      "prompt": "Say: 'I need to find a dentist in a new town, and I need to know if the town is near the mountains. What two maps should I use, and what will each one leave out?'",
+      "lookFor": "A zoomed-in town map for the dentist, which leaves out the mountains far away. A zoomed-out map for the mountains, which leaves out small streets and buildings.",
+      "ifNotYet": "Revisit g3-h01-l02. Play Pack the Right Map, and ask after each round what the map couldn't show.",
+      "standards": ["D2.Geo.3.3-5"],
+      "lessons": ["g3-h01-l02"]
+    },
+    {
+      "id": "g3-h01-check-04",
+      "prompt": "Open an atlas or online map of one country. Say: 'Tell me where the capital is, using one thing nature made and one thing people made.'",
+      "lookFor": "A true description such as 'It's on a river, close to the border.' The river is from nature and the border from people.",
+      "ifNotYet": "Revisit g3-h01-l02. Choose a country a day and fill in 'It is near ____, which nature made, and ____, which people made.'",
+      "standards": ["D2.Geo.3.3-5"],
+      "lessons": ["g3-h01-l02"]
+    },
+    {
+      "id": "g3-h01-check-05",
+      "prompt": "Say: 'At night from space, Egypt is mostly dark with one thin, bright line. What is the line, and why are people there and not in the dark part?'",
+      "lookFor": "Lights along the Nile. People need its water to drink and farm, and the rest is desert.",
+      "ifNotYet": "Revisit g3-h01-l03. Look at the night picture and the daytime view together and trace the green edge.",
+      "standards": ["D2.Geo.2.3-5"],
+      "lessons": ["g3-h01-l03"]
+    },
+    {
+      "id": "g3-h01-check-06",
+      "prompt": "Say: 'A photo from above shows green circles in brown sand. What can you work out from the photo? What can't it tell you?'",
+      "lookFor": "People are farming there and bringing water. The photo can't say where the water comes from or how long it will last.",
+      "ifNotYet": "Revisit g3-h01-l03. Read one place from above a day with 'I see, it is next to, so maybe', then add 'I can't tell'.",
+      "standards": ["D2.Geo.2.3-5"],
+      "lessons": ["g3-h01-l03"]
+    },
+    {
+      "id": "g3-h01-check-07",
+      "prompt": "Say: 'How can one country on the equator have a hot beach and a mountain with ice on it?'",
+      "lookFor": "The air gets colder as you go up, so a very high place is cold even on the equator.",
+      "ifNotYet": "Revisit g3-h01-l04. Draw the mountain again and take away 18 degrees for each 5,000 feet.",
+      "standards": ["D2.Geo.10.3-5"],
+      "lessons": ["g3-h01-l04"]
+    },
+    {
+      "id": "g3-h01-check-08",
+      "prompt": "Say: 'Wind blows off the sea and over a mountain range. What is the land like on each side, and why?'",
+      "lookFor": "Wet on the sea side, because the air rises, cools and drops its rain. Dry on the far side, because little water is left.",
+      "ifNotYet": "Revisit g3-h01-l04. Do the sponge mountain, with your child explaining every squeeze.",
+      "standards": ["D2.Geo.10.3-5"],
+      "lessons": ["g3-h01-l04"]
+    },
+    {
+      "id": "g3-h01-check-m1",
+      "prompt": "Say: 'Mystery Town is at 60°N, right beside the sea. What do you know about it from that? What would a zoomed-in map tell you that the address can't?'",
+      "lookFor": "It is far north, so likely cool or cold. A zoomed-in map would show its streets, harbor and buildings.",
+      "ifNotYet": "Revisit g3-h01-l02 and g3-h01-l04. Pick a spot on a globe each day, guess what it's like, then zoom in and see.",
+      "standards": ["D2.Geo.10.3-5", "D2.Geo.3.3-5"],
+      "lessons": ["g3-h01-l02", "g3-h01-l04"]
+    },
+    {
+      "id": "g3-h01-check-m2",
+      "prompt": "Say: 'From space, one side of a mountain range is green with many lights. The other side is brown with few. Draw it, and explain both the colors and the lights.'",
+      "lookFor": "Rain falls on the green side, where the sea wind rises. Crops grow and more people live there. The brown side is in the rain shadow. The drawing shows the mountains between.",
+      "ifNotYet": "Revisit g3-h01-l03 and g3-h01-l04. Do the sponge mountain and then add paper 'lights' where your child thinks people would live.",
+      "standards": ["D2.Geo.2.3-5", "D2.Geo.10.3-5", "D2.Geo.1.3-5"],
+      "lessons": ["g3-h01-l03", "g3-h01-l04"]
+    }
+  ]
+}

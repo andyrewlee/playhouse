@@ -1,0 +1,365 @@
+{
+  "id": "k3-m08-l01",
+  "order": 1,
+  "title": "Count to 30 by ones",
+  "strand": "math",
+  "domain": "Math",
+  "week": 25,
+  "standards": [
+    "K.CC.A.1"
+  ],
+  "objective": "Your child counts aloud by ones from 1 to 30 in the right order, crossing the tricky spots (19 to 20 and 29 to 30) without help, and can say what comes next after any number up to 29.",
+  "objectiveChild": "I can count out loud from 1 to 30 without skipping a number.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "30 pieces of dry pasta or beans",
+    "A small bowl",
+    "Hundred chart, folded to show only 1 to 30",
+    "6 plastic cups or empty toilet paper rolls",
+    "A soft ball",
+    "Two coins"
+  ],
+  "manipulatives": [
+    "k3-pr-hundred-chart",
+    "k3-pr-number-line-0-20"
+  ],
+  "vocabulary": [
+    {
+      "word": "next",
+      "meaning": "The number that comes right after."
+    },
+    {
+      "word": "twenty",
+      "meaning": "Two tens. It comes after 19."
+    },
+    {
+      "word": "thirty",
+      "meaning": "Three tens. It comes after 29."
+    }
+  ],
+  "checks": [
+    {
+      "id": "k3-m08-l01-c1",
+      "prompt": "'Count from 1 to 30 for me.'",
+      "lookFor": "1, 2, 3 ... 30 in order",
+      "ifNotYet": "Count to 30 every day this week at a routine time (brushing teeth, waiting in the car). Move on to the next lesson anyway; counting by tens will help the twenties make sense.",
+      "standards": [
+        "K.CC.A.1"
+      ],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m08-l01-c2",
+      "prompt": "'What number comes after 29?'",
+      "lookFor": "30",
+      "ifNotYet": "Count to 30 every day this week at a routine time (brushing teeth, waiting in the car). Move on to the next lesson anyway; counting by tens will help the twenties make sense.",
+      "standards": [
+        "K.CC.A.1"
+      ],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m08-l01-c3",
+      "prompt": "'I'll say 21, 22, 23. You keep going to 27.'",
+      "lookFor": "24, 25, 26, 27",
+      "ifNotYet": "Count to 30 every day this week at a routine time (brushing teeth, waiting in the car). Move on to the next lesson anyway; counting by tens will help the twenties make sense.",
+      "standards": [
+        "K.CC.A.1"
+      ],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m08-l01-c4",
+      "prompt": "'What comes after 19?'",
+      "lookFor": "20",
+      "ifNotYet": "Count to 30 every day this week at a routine time (brushing teeth, waiting in the car). Move on to the next lesson anyway; counting by tens will help the twenties make sense.",
+      "standards": [
+        "K.CC.A.1"
+      ],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/k3-m08-l01.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Counting to 30",
+        "instructions_parent": "Read each line to your child. For the missing numbers, have them count aloud from the first number and write the one that is missing. They may look at the hundred chart to see how to write a number.",
+        "items": [
+          {
+            "type": "missing-number",
+            "sequence": [
+              18,
+              19,
+              null,
+              21
+            ],
+            "prompt": "Write the missing number."
+          },
+          {
+            "type": "missing-number",
+            "sequence": [
+              24,
+              null,
+              26,
+              27
+            ],
+            "prompt": "Write the missing number."
+          },
+          {
+            "type": "missing-number",
+            "sequence": [
+              27,
+              28,
+              29,
+              null
+            ],
+            "prompt": "Write the missing number."
+          },
+          {
+            "type": "number-line",
+            "from": 20,
+            "to": 30,
+            "prompt": "Point and count from 20 to 30. Color the 30."
+          },
+          {
+            "type": "free-text",
+            "text": "Grown-up: your child points to the top three rows of the hundred chart and counts from 1 to 30 out loud. Check when done: [ ]"
+          }
+        ]
+      }
+    ],
+    "manipulatives": [
+      "k3-pr-hundred-chart",
+      "k3-pr-number-line-0-20"
+    ]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "number-line",
+        "say": "Which number is missing? Count and find it.",
+        "from": 19,
+        "to": 22,
+        "missing": [
+          20
+        ],
+        "options": [
+          19,
+          20,
+          21
+        ],
+        "hints": [
+          "Point to each number and count along out loud. What do you say in the gap?",
+          "What comes just after 19? Say 19, then the next number."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Which number is missing? Count and find it.",
+        "from": 23,
+        "to": 26,
+        "missing": [
+          25
+        ],
+        "options": [
+          24,
+          25,
+          26
+        ],
+        "hints": [
+          "Point to each number and count along out loud. What do you say in the gap?",
+          "What comes just after 24? Say 24, then the next number."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Which number is missing? Count and find it.",
+        "from": 27,
+        "to": 30,
+        "missing": [
+          30
+        ],
+        "options": [
+          29,
+          30,
+          31
+        ],
+        "hints": [
+          "Point to each number and count along out loud. What do you say in the gap?",
+          "What comes just after 29? Say 29, then the next number."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Which number is missing? Count and find it.",
+        "from": 20,
+        "to": 23,
+        "missing": [
+          23
+        ],
+        "options": [
+          22,
+          23,
+          24
+        ],
+        "hints": [
+          "Point to each number and count along out loud. What do you say in the gap?",
+          "What comes just after 22? Say 22, then the next number."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Which number is missing? Count and find it.",
+        "from": 26,
+        "to": 29,
+        "missing": [
+          26
+        ],
+        "options": [
+          25,
+          26,
+          27
+        ],
+        "hints": [
+          "Read the numbers out loud. What number comes just before them?",
+          "Count up to 27. What did you say just before 27?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Hop the frog forward. Where does it land? Start on 20. Hop 3 forward.",
+        "from": 20,
+        "to": 30,
+        "missing": [
+          23
+        ],
+        "options": [
+          22,
+          23,
+          24
+        ],
+        "hints": [
+          "Put your finger on 20. Don't count 20 again. Hop forward one space at a time. How many hops will you make?",
+          "Count the hops out loud as you go: one, two... Which number are you on after 3 hops?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Start on 24. Hop 2 forward.",
+        "from": 20,
+        "to": 30,
+        "missing": [
+          26
+        ],
+        "options": [
+          25,
+          26,
+          27
+        ],
+        "hints": [
+          "Put your finger on 24. Don't count 24 again. Hop forward one space at a time. How many hops will you make?",
+          "Count the hops out loud as you go: one, two... Which number are you on after 2 hops?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Start on 27. Hop 3 forward.",
+        "from": 20,
+        "to": 30,
+        "missing": [
+          30
+        ],
+        "options": [
+          28,
+          29,
+          30
+        ],
+        "hints": [
+          "Put your finger on 27. Don't count 27 again. Hop forward one space at a time. How many hops will you make?",
+          "Count the hops out loud as you go: one, two... Which number are you on after 3 hops?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What number comes next? What comes after 29?",
+        "options": [
+          {
+            "numeral": 20
+          },
+          {
+            "numeral": 30
+          },
+          {
+            "numeral": 40
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Say the number in the question out loud, then keep counting. What do you say next?",
+          "Find the number on the chart with your finger. Which number is right after it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What comes after 19?",
+        "options": [
+          {
+            "numeral": 20
+          },
+          {
+            "numeral": 10
+          },
+          {
+            "numeral": 21
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Say the number in the question out loud, then keep counting. What do you say next?",
+          "Find the number on the chart with your finger. Which number is right after it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What comes after 24?",
+        "options": [
+          {
+            "numeral": 23
+          },
+          {
+            "numeral": 26
+          },
+          {
+            "numeral": 25
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Say the number in the question out loud, then keep counting. What do you say next?",
+          "Find the number on the chart with your finger. Which number is right after it?"
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Show me your best counting! Count from 1 all the way to 30."
+      },
+      {
+        "type": "say-aloud",
+        "say": "Start at 20 and count to 30."
+      },
+      {
+        "type": "say-aloud",
+        "say": "Count from 25 to 30 in a tiny mouse voice."
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Hide and Seek Count: Your child covers their eyes and counts to 30 while you hide (or a toy hides). Switch: you count to 30 and make one mistake on purpose. Can they catch it?"
+      }
+    ]
+  }
+}

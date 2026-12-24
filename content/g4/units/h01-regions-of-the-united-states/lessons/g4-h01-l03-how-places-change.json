@@ -1,0 +1,140 @@
+{
+  "id": "g4-h01-l03",
+  "order": 3,
+  "title": "How places change",
+  "strand": "history",
+  "domain": "Geography",
+  "standards": ["D2.Geo.5.3-5"],
+  "objective": "Your child draws the place where Pittsburgh's rivers meet at four different times and marks what changed in the environment and in how people lived. They explain what caused the changes, and see that one change can help some people and hurt others.",
+  "objectiveChild": "I can explain how a place changed over time, and what caused it.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "5 sheets of thin or tracing paper",
+    "Crayons or colored pencils",
+    "Tape",
+    "A window with daylight",
+    "An old photo of your town",
+    "20 building bricks or blocks",
+    "12 coins",
+    "A die"
+  ],
+  "vocabulary": [
+    { "word": "environmental characteristic", "meaning": "Something about a place's land, water, air, plants or animals." },
+    { "word": "cultural characteristic", "meaning": "Something about how people in a place live, such as language, buildings, jobs or food." },
+    { "word": "industry", "meaning": "A kind of work that makes or does one main thing, such as making steel." },
+    { "word": "pollution", "meaning": "Harmful waste in the air, water or soil." }
+  ],
+  "prerequisites": ["g4-h01-l02"],
+  "checks": [
+    {
+      "id": "g4-h01-l03-c1",
+      "prompt": "Say: 'Tell me how Pittsburgh changed from the 1940s until now. Give me one change in its environment and one in how people live there.'",
+      "lookFor": "Environment: clearer air, or cleaner rivers with more fish. People: steel jobs gone, more work in hospitals and universities.",
+      "ifNotYet": "Lay the 1940 sheet beside the sheet for today. Find one difference a day, and ask 'Did the land change, or did people's lives change?'",
+      "standards": ["D2.Geo.5.3-5"],
+      "milestone": "Explains how a place's environment and culture change over time."
+    },
+    {
+      "id": "g4-h01-l03-c2",
+      "prompt": "Say: 'A lake town had many fishing boats. Then a paper factory opened, and later most of the fish were gone. What changed, and what might have caused what?'",
+      "lookFor": "Links the factory to dirtier water and fewer fish, and to a change in people's work, such as fishing families taking factory jobs.",
+      "ifNotYet": "Draw each part on its own card and join them with 'so'. Try it with one change in your own town before asking again.",
+      "standards": ["D2.Geo.5.3-5"],
+      "milestone": "Explains how a place's environment and culture change over time."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-h01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How places change",
+        "instructions_parent": "Put the four drawings away first. In 5, look for someone on each side. In 7 and 8, look for a cause and a result that really link up.",
+        "items": [
+          { "type": "problem", "text": "What is the difference between an environmental characteristic and a cultural characteristic of a place?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Sort these: a river, a language, a hill, a festival, clean air.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why were Pittsburgh's streetlights sometimes on at noon?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Name two changes that made Pittsburgh's air or water cleaner.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "\"The mills closed.\" Who or what was better off? Who was worse off?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw one made-up place at two different times. Label one environmental change and one cultural change.", "answer": "space", "space": 2 },
+          { "type": "problem", "text": "Ana says, \"People change the land, but the land doesn't change people.\" Give an example that shows she is wrong.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A fishing village has a beautiful beach. A bridge is built to it from a big city. Predict one environmental change and one cultural change, and say how they are linked.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "The same place can look very different a hundred years apart. Think back to the city where three rivers meet.", "show": [{ "text": "land" }, { "text": "people" }, { "text": "time" }] },
+      {
+        "type": "sort",
+        "say": "Is it part of the environment, or part of how people live?",
+        "bins": [{ "text": "Environment" }, { "text": "How people live" }],
+        "items": [
+          { "text": "a hill", "bin": 0 },
+          { "text": "a music festival", "bin": 1 },
+          { "text": "river water", "bin": 0 },
+          { "text": "jobs in a hospital", "bin": 1 }
+        ],
+        "hints": ["Was it there before any people came?", "Land, air, water and living things are the environment. What people make and do is culture."]
+      },
+      {
+        "type": "order",
+        "say": "Put Pittsburgh's story in order.",
+        "items": [
+          { "text": "Native towns by the rivers" },
+          { "text": "A small town with coal mines" },
+          { "text": "Steel mills and dark skies" },
+          { "text": "Hospitals, robots and more fish" }
+        ],
+        "hints": ["Which one needed only the woods and rivers?", "Big mills need mines first. What came after the mills closed?"]
+      },
+      {
+        "type": "choose",
+        "say": "Why were streetlights sometimes on in the daytime?",
+        "options": [
+          { "text": "The hills blocked the sun" },
+          { "text": "Coal smoke blocked the daylight" },
+          { "text": "Workers wanted to save power" }
+        ],
+        "answer": 1,
+        "hints": ["What did homes, trains and mills all burn?", "The hills are still there, and noon is bright now. So what went away?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which is an example of people changing the environment?",
+        "options": [
+          { "text": "A river floods a street" },
+          { "text": "A family moves for a job" },
+          { "text": "A mill's waste kills fish" }
+        ],
+        "answer": 2,
+        "hints": ["Look for something people did first, and then a change in land, water or air.", "In a flood, which one is doing the changing: the river or the people?"]
+      },
+      {
+        "type": "choose",
+        "say": "Many mills closed. The air got cleaner, and thousands lost their jobs. What is the fairest thing to say?",
+        "options": [
+          { "text": "It helped in one way and hurt in another" },
+          { "text": "It was good for everybody" },
+          { "text": "It was bad for everybody" }
+        ],
+        "answer": 0,
+        "hints": ["Who could breathe better? Who couldn't pay the rent?", "One change can have two kinds of results."]
+      },
+      {
+        "type": "choose",
+        "say": "What made the smoke start to clear?",
+        "options": [
+          { "text": "It cleared by itself" },
+          { "text": "The rivers washed it away" },
+          { "text": "People made a law and changed fuels" }
+        ],
+        "answer": 2,
+        "hints": ["Who was tired of the soot?", "A doctor, an editor and a councilman worked for something. What was it?"]
+      },
+      { "type": "done", "say": "You can tell the story of how a place changed.", "offscreen": "Ask someone older: what used to be here that isn't anymore?" }
+    ]
+  }
+}

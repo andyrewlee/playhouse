@@ -1,0 +1,226 @@
+{
+  "id": "k3-m04-l07",
+  "order": 7,
+  "title": "Build and draw shapes",
+  "strand": "math",
+  "domain": "Math",
+  "week": 13,
+  "standards": ["K.G.B.5"],
+  "objective": "Your child builds a triangle, square, rectangle and hexagon from sticks (sides) and clay balls (corners), choosing the right number and lengths of sticks, and draws each shape closed with straight sides. With help, they try building a cube.",
+  "objectiveChild": "I can build shapes with sticks and clay and draw shapes with straight sides and corners.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "About 22 drinking straws or cotton swabs, some cut shorter",
+    "Playdough, modeling clay or mini marshmallows for the corners",
+    "2D shape cards to copy from",
+    "A die",
+    "Paper",
+    "A pencil",
+    "Crayons",
+    "Sidewalk chalk or a tray of flour"
+  ],
+  "manipulatives": ["k3-pr-shape-cards"],
+  "vocabulary": [
+    {
+      "word": "side",
+      "meaning": "A straight line on the edge of a shape. Today the sticks are the sides."
+    },
+    {"word": "corner", "meaning": "Where two sides meet. Today the clay balls are the corners."},
+    {"word": "closed", "meaning": "All the sides join up, with no gaps."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m04-l07-c1",
+      "prompt": "'How many sticks do you need to build a square?'",
+      "lookFor": "4, all the same length",
+      "ifNotYet": "Build on top of the shape cards for one more day, then try again without the cards.",
+      "standards": ["K.G.B.5"],
+      "milestone": "4 of 4 correct, or 3 of 4 with the built triangle and drawn rectangle both correct."
+    },
+    {
+      "id": "k3-m04-l07-c2",
+      "prompt": "'Build me a triangle.'",
+      "lookFor": "3 sticks and 3 corners, closed",
+      "ifNotYet": "Build on top of the shape cards for one more day, then try again without the cards.",
+      "standards": ["K.G.B.5"],
+      "milestone": "4 of 4 correct, or 3 of 4 with the built triangle and drawn rectangle both correct."
+    },
+    {
+      "id": "k3-m04-l07-c3",
+      "prompt": "'Draw a rectangle.'",
+      "lookFor": "A closed 4-sided shape with 2 long and 2 short sides and square-ish corners",
+      "ifNotYet": "Build on top of the shape cards for one more day, then try again without the cards.",
+      "standards": ["K.G.B.5"],
+      "milestone": "4 of 4 correct, or 3 of 4 with the built triangle and drawn rectangle both correct."
+    },
+    {
+      "id": "k3-m04-l07-c4",
+      "prompt": "'Why can't we build a circle with straight sticks?'",
+      "lookFor": "A circle is round and has no straight sides or corners.",
+      "ifNotYet": "Build on top of the shape cards for one more day, then try again without the cards.",
+      "standards": ["K.G.B.5"],
+      "milestone": "4 of 4 correct, or 3 of 4 with the built triangle and drawn rectangle both correct."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m04-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Build It, Draw It",
+        "instructions_parent": "Read each line to your child. For the first row, they trace the gray shapes with their finger and then with a crayon. For the drawing boxes, remind them of the dots trick: corners first, then straight lines, then close it up.",
+        "items": [
+          {
+            "type": "shapes",
+            "prompt": "Trace each shape with a crayon. Count its sides.",
+            "shapes": [
+              {"shape": "triangle", "rotation": 0, "size": "medium"},
+              {"shape": "square", "rotation": 0, "size": "medium"},
+              {"shape": "rectangle", "rotation": 0, "size": "medium"},
+              {"shape": "hexagon", "rotation": 0, "size": "medium"}
+            ]
+          },
+          {"type": "draw-box", "prompt": "Draw a triangle. Make one big and one tiny.", "lines": 0},
+          {
+            "type": "draw-box",
+            "prompt": "Draw a square. Then draw a rectangle next to it.",
+            "lines": 0
+          },
+          {"type": "draw-box", "prompt": "Draw a hexagon. Count: 6 sides?", "lines": 0},
+          {
+            "type": "draw-box",
+            "prompt": "Draw the shape you built with sticks and clay. How many sticks did you use?",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-shape-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Listen to the sticks. Which shape could you build? I have 3 sticks. Tap the shape I can build.",
+        "options": [
+          {"shape": "square", "size": 0.75},
+          {"shape": "triangle", "size": 0.75},
+          {"shape": "hexagon", "size": 0.75}
+        ],
+        "answer": 1,
+        "hints": [
+          "How many sticks did you hear? Each stick is one side.",
+          "Which shape has that many sides? Count the sides on each one."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "I have 4 sticks that are all the same length. Tap the shape I can build.",
+        "options": [
+          {"shape": "square", "rotate": 45, "size": 0.75},
+          {"shape": "rectangle", "size": 0.75},
+          {"shape": "triangle", "rotate": 180, "size": 0.75}
+        ],
+        "answer": 0,
+        "hints": [
+          "How many sticks did you hear? Each stick is one side.",
+          "Which shape has that many sides? Count the sides on each one."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "I have 2 long sticks and 2 short sticks. Tap the shape I can build.",
+        "options": [
+          {"shape": "triangle", "size": 1},
+          {"shape": "circle", "size": 0.75},
+          {"shape": "rectangle", "rotate": 90, "size": 0.75}
+        ],
+        "answer": 2,
+        "hints": [
+          "How many sticks did you hear? Each stick is one side.",
+          "Which shape has that many sides? Count the sides on each one."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "I have 6 sticks. Tap the shape I can build.",
+        "options": [
+          {"shape": "hexagon", "rotate": 30, "size": 0.75},
+          {"shape": "trapezoid", "size": 0.75},
+          {"shape": "square", "size": 0.5}
+        ],
+        "answer": 0,
+        "hints": [
+          "How many sticks did you hear? Each stick is one side.",
+          "Which shape has that many sides? Count the sides on each one."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which shape can I NOT build with straight sticks?",
+        "options": [
+          {"shape": "triangle", "rotate": 90, "size": 0.75},
+          {"shape": "circle", "size": 0.75},
+          {"shape": "rectangle", "size": 0.75}
+        ],
+        "answer": 1,
+        "hints": [
+          "How many sticks did you hear? Each stick is one side.",
+          "Which shape has that many sides? Count the sides on each one."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many do you need? Listen and choose. How many sticks do I need to build a triangle?",
+        "options": [{"numeral": 3}, {"numeral": 4}, {"numeral": 6}],
+        "answer": 0,
+        "hints": [
+          "Picture the shape. How many sides or corners does it have?",
+          "Each side needs one stick, and each corner needs one clay ball. How many does that make?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many clay balls do I need for the corners of a square?",
+        "options": [{"numeral": 3}, {"numeral": 4}, {"numeral": 5}],
+        "answer": 1,
+        "hints": [
+          "Picture the shape. How many sides or corners does it have?",
+          "Each side needs one stick, and each corner needs one clay ball. How many does that make?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many sticks do I need to build a hexagon?",
+        "options": [{"numeral": 4}, {"numeral": 5}, {"numeral": 6}],
+        "answer": 2,
+        "hints": [
+          "Picture the shape. How many sides or corners does it have?",
+          "Each side needs one stick, and each corner needs one clay ball. How many does that make?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "My shape has a gap, so the sides don't all join. Is it a closed shape?",
+        "options": [{"text": "yes"}, {"text": "no"}],
+        "answer": 1,
+        "hints": [
+          "Picture the shape. How many sides or corners does it have?",
+          "Each side needs one stick, and each corner needs one clay ball. How many does that make?"
+        ]
+      },
+      {
+        "type": "draw",
+        "say": "Draw the shape. Dots for corners, then straight lines. Draw a triangle."
+      },
+      {"type": "draw", "say": "Draw a square."},
+      {"type": "draw", "say": "Draw a long rectangle."},
+      {"type": "draw", "say": "Draw a triangle that points down."},
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Stick and clay shapes: Build a triangle, square, rectangle and hexagon. For each, count sides (sticks) and corners (balls). On day 2, build a cube from two squares joined by 4 more sticks."
+      }
+    ]
+  }
+}

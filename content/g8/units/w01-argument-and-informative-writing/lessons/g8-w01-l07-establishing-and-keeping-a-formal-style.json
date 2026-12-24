@@ -1,0 +1,175 @@
+{
+  "id": "g8-w01-l07",
+  "order": 7,
+  "title": "Establishing and keeping a formal style",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.8.1.d", "W.8.2.e"],
+  "objective": "Your child establishes a formal style in argument and informative writing and keeps it from the first sentence to the last: no slang, contractions, text-speak, sarcasm or exaggeration, a respectful tone toward people who disagree, and an objective voice with no I, you or opinion in informative writing. Your child also learns that formal means respectful, exact and clear, not stiff or wordy.",
+  "objectiveChild": "I can write in a formal style and keep it all the way through, staying respectful in arguments and objective in informative writing, with plain, exact words.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A short email you write on paper that starts formal and slips at the end",
+    "Two copies of Sofia's first draft and one of Sofia's revised letter in this lesson, printed in large type",
+    "Scissors",
+    "Index cards",
+    "Three sheets of paper for sorting",
+    "An index card for the formal style checklist",
+    "A red pencil",
+    "A phone timer",
+    "One die",
+    "A short news article or encyclopedia entry",
+    "Lined paper",
+    "A pencil",
+    "Your child's argument from lessons 1 to 3",
+    "Your child's informative piece from lessons 4 to 6"
+  ],
+  "vocabulary": [
+    {"word": "formal style", "meaning": "A way of writing for readers who don't know you or who make decisions: complete sentences, no slang or contractions, calm and respectful, with reasons instead of feelings."},
+    {"word": "objective", "meaning": "Based on facts rather than the writer's feelings. Objective informative writing has no I, no you and no opinion."},
+    {"word": "tone", "meaning": "The attitude a piece of writing shows toward its topic and its readers, such as respectful, angry or sarcastic."},
+    {"word": "absolute", "meaning": "A word that allows no exceptions, such as always, never, everyone or nobody. Absolutes are rarely exactly true."},
+    {"word": "loaded word", "meaning": "A word that carries strong feeling or judgment, such as ruin, disaster or clueless, and makes a reader feel instead of think."},
+    {"word": "register", "meaning": "How formal or casual language is, chosen to fit the reader and the situation."}
+  ],
+  "prerequisites": ["g8-w01-l03", "g8-w01-l06"],
+  "checks": [
+    {
+      "id": "g8-w01-l07-c1",
+      "prompt": "Write this on paper: 'Ok so the city wants to cut the library's Saturday hours which is beyond dumb. Literally everyone uses the library on weekends!! Whoever came up with this clearly doesn't read.' Say: 'Rewrite this as the opening of a formal letter to the city council. Keep the claim, treat the people who proposed the cut with respect, and give a reason instead of a feeling.'",
+      "lookFor": "The claim kept and every slip fixed: no slang (ok so, beyond dumb, literally), no absolutes (everyone), no shouting punctuation, no insult, and a reason in place of a feeling. For example: 'Dear Members of the City Council: I am writing to ask the council to keep the public library open on Saturdays. I understand that the city must reduce its budget. However, many students and working families can visit the library only on weekends.'",
+      "ifNotYet": "Highlight each slip by kind with the checklist card. For the insult, ask 'How would the people who proposed the cut explain it themselves?' and write that instead.",
+      "standards": ["W.8.1.d"],
+      "milestone": "Rewrites an argument in a formal, respectful style."
+    },
+    {
+      "id": "g8-w01-l07-c2",
+      "prompt": "Write this on paper: 'You might not know this, but octopuses are seriously the smartest animals ever. They can open jars and stuff, which is insane. I think they're way cooler than dolphins.' Say: 'Rewrite this as a formal, objective paragraph for an informative report.'",
+      "lookFor": "A formal, objective paragraph with no you, no I, no opinion, no slang (seriously, stuff, insane, way cooler) and no absolute (smartest animals ever), with precise wording such as 'Octopuses are among the most intelligent invertebrates. In laboratory studies, octopuses have learned to unscrew the lids of jars to reach food inside.' Check facts together.",
+      "ifNotYet": "Circle every I, you and feeling word with the red pencil. For each one, ask 'What fact could replace this?' and find it in a nonfiction source.",
+      "standards": ["W.8.2.e"],
+      "milestone": "Rewrites informative writing in a formal, objective style."
+    },
+    {
+      "id": "g8-w01-l07-c3",
+      "prompt": "Say: 'Read me the first and last paragraphs of your argument and of your informative piece. Show me that each piece keeps its formal style all the way through.'",
+      "lookFor": "Both pieces free of slang, contractions, text-speak, sarcasm and absolutes from the first sentence to the last; the other side described respectfully in the argument; no I, you or opinion in the informative piece; and plain, exact words rather than show-off words.",
+      "ifNotYet": "Read each last paragraph aloud first, with the checklist card beside it, and fix every slip. Then read the whole piece once more, slowly, aloud.",
+      "standards": ["W.8.1.d", "W.8.2.e"],
+      "milestone": "Keeps a formal style through both kinds of writing, without help."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-w01-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Establishing and keeping a formal style",
+        "instructions_parent": "Your child works through the page and writes each answer on the lines. Read any item aloud if it helps. Item 9 is done on your child's own two pieces; tick Done when both are revised.",
+        "items": [
+          {"type": "problem", "text": "Rewrite formally for the student council's report to the principal: \"The new schedule is a total disaster and nobody likes it.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Rewrite Rahim's note to the principal formally: \"Kids can't focus 'cause lunch is at like 10:30.\"", "answer": "lines", "lines": 2},
+          {"type": "choice", "text": "Which sentence keeps a respectful, formal tone toward the other side?", "choices": ["(a) \"Anyone who wants to cut art classes clearly hates creativity.\"", "(b) \"Some board members believe art classes cost too much, and the budget is a serious concern.\"", "(c) \"The people who want to cut art are just wrong, period.\""]},
+          {"type": "problem", "text": "Find the slip in this informative sentence and fix it: \"Owls can turn their heads about 270 degrees, which is honestly pretty creepy.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Find the slips in this informative sentence and fix them: \"You'd be surprised how far monarch butterflies fly. I think it's amazing.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Rewrite in plain formal words: \"It is imperative that all individuals endeavor to commence the assignment at the earliest juncture.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "This paragraph from Lucía's library newsletter drifts. Find where and fix it: \"Our library offers free homework help on weekday afternoons. Volunteers assist students in math, science and writing. Honestly, it's the best thing ever, and you'd be crazy not to go.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Write the first two sentences of a formal email to Coach Okafor asking to move your Wednesday practice because of your cousin's wedding.", "answer": "lines", "lines": 3},
+          {"type": "oral", "text": "Finish revising both of your pieces with the checklist. Then read the last paragraph of each aloud and confirm it is as formal as the first."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read both of Sofia's drafts together before this game. Your child picks formal sentences, sorts formal and informal sentences, finds where a paragraph drifts, chooses a respectful way to describe the other side and picks the plain formal version of a wordy sentence.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Formal writing is respectful, exact and clear, and it stays formal from the first sentence to the last.",
+        "show": {"text": "Respectful   |   Exact   |   Clear   |   All the way through"}
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is the formal version of Sofia's idea?",
+        "options": [
+          {"text": "Nobody learns anything from staring at a screen for an hour lol."},
+          {"text": "A video can show a vote, but it cannot give students the experience of watching their representatives decide."},
+          {"text": "Virtual tours are literally the worst."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Look for slang, text-speak and words like nobody or worst. Which sentences have them?",
+          "Which sentence makes the point with a reason instead of a feeling?"
+        ],
+        "praise": "Yes! It keeps Sofia's strong point and states it with a reason, in a formal style."
+      },
+      {
+        "type": "sort",
+        "say": "Is each sentence formal or informal?",
+        "bins": [{"text": "Formal"}, {"text": "Informal"}],
+        "items": [
+          {"text": "I urge the board to keep the trip.", "bin": 0},
+          {"text": "Please don't ruin this for us!!!", "bin": 1},
+          {"text": "These are reasonable points.", "bin": 0},
+          {"text": "I get that buses cost money or whatever.", "bin": 1},
+          {"text": "Seventy-one of 160 students had never visited the state capital.", "bin": 0}
+        ],
+        "hints": [
+          "Check each one against the checklist: contractions, slang, extra punctuation, feelings instead of reasons.",
+          "Don't, whatever and three exclamation points are signs of informal writing."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "This paragraph starts formal and then drifts. Which sentence is the slip?",
+        "options": [
+          {"text": "The town collects recycling every other Tuesday."},
+          {"text": "Residents place sorted materials at the curb by 7 a.m."},
+          {"text": "Unfortunately, a lot of people totally mess this up, which is so annoying."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Read each sentence against the checklist. Which one has slang or a feeling word?",
+          "Slips often appear at the end. Look for totally and annoying."
+        ],
+        "praise": "Right. The last sentence drifts into slang and feelings, so it needs fixing."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence describes the other side respectfully?",
+        "options": [
+          {"text": "The people who think a video is just as good obviously never went on the trip."},
+          {"text": "Anyone who wants a virtual tour is clueless."},
+          {"text": "I recognize that a virtual tour would cost less and would include students who cannot travel."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Respectful writing states the other side's real reasons. Which sentences mock or insult instead?",
+          "Which sentence would a board member who supports the virtual tour agree describes their view fairly?"
+        ],
+        "praise": "Yes. It states the other side's real reasons, the way they would state them."
+      },
+      {
+        "type": "choose",
+        "say": "Which is the plain, formal way to say 'Residents should utilize the aforementioned receptacles in order to facilitate expeditious collection'?",
+        "options": [
+          {"text": "Residents should use these bins so that recycling can be collected quickly."},
+          {"text": "Ppl should use the bins so stuff gets picked up fast."},
+          {"text": "Residents must utilize said receptacles expeditiously."}
+        ],
+        "answer": 0,
+        "hints": [
+          "One choice is too casual, and one is still stuffed with long words. Which is left?",
+          "Formal writing is exact and clear. Which sentence would any reader understand at once?"
+        ],
+        "praise": "Right. Formal doesn't mean fancy: plain, exact words are clearer and still formal."
+      },
+      {
+        "type": "done",
+        "say": "You kept a formal style all the way through, stayed respectful and chose clear words over fancy ones!",
+        "offscreen": "Write a short formal email or note to a teacher, coach or relative. Read the last sentence aloud and check it against the formal style checklist."
+      }
+    ]
+  }
+}

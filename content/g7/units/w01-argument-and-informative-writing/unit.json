@@ -1,0 +1,174 @@
+{
+  "id": "g7-w01",
+  "number": 40,
+  "title": "Argument and informative writing",
+  "theme": "Arguments that introduce a claim, acknowledge opposing and alternate claims fairly and answer them, organize reasons and evidence in a logical order, support each reason with logical reasoning and relevant evidence from accurate, credible sources, link claims, reasons, evidence and the other side with words, phrases and clauses, keep a formal, respectful style and end with a conclusion that follows from the argument; and informative pieces that introduce a topic and preview what is to follow, organize it by definition, classification, comparison and contrast, and cause and effect, with formatting, graphics and multimedia that help, develop it with relevant facts, definitions, concrete details, quotations and examples in precise, subject-specific words, link ideas with fitting transitions, keep a formal, objective style and end with a conclusion that follows from the information.",
+  "lessons": ["g7-w01-l01", "g7-w01-l02", "g7-w01-l03", "g7-w01-l04", "g7-w01-l05", "g7-w01-l06", "g7-w01-l07"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g7-w01-check-01",
+      "prompt": "Say: 'Our topic is homework on weekends. Make a claim about it. Tell me the strongest opposing claim and one alternate claim. Then plan an outline with three reasons, the evidence you could find for each, and the place where you'll answer the other side, and explain that order. Then write the introduction.'",
+      "lookFor": "A claim that is arguable, specific and supportable. A fair opposing claim with a real reason (such as 'Weekend homework helps students remember what they learned during the week') and an alternate claim (such as 'Teachers should assign only optional reading on weekends'). An outline with each reason above its own planned evidence, an answer to the other side placed where your child can explain, and an introduction with background, the claim, a nod to the other side and a preview.",
+      "ifNotYet": "Revisit g7-w01-l01. Play Strongest objection and Where does it go? on most days this week. Then redo this standard's items on a new day.",
+      "standards": ["W.7.1.a"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g7-w01-l01"]
+    },
+    {
+      "id": "g7-w01-check-02",
+      "prompt": "Write these facts on cards: 'A glacier is a huge, slow-moving mass of ice that forms over many years as snow piles up and is pressed into ice.' 'There are two main kinds of glaciers: mountain glaciers, which flow down valleys, and ice sheets, which cover huge areas of land such as Antarctica and Greenland.' 'Like a river, a glacier flows downhill, but far more slowly, often only a few centimeters to a few meters a day.' 'As glaciers move, they scrape and carve the land, and ice sheets helped carve the basins of the Great Lakes.' 'My aunt hiked on a glacier in Alaska.' Say: 'Write an introduction for a report on glaciers with a preview of what is to follow. Sort the cards into sections with headings that match your preview, name each section's strategy, set aside any card that doesn't belong, and tell me one graphic or piece of multimedia that would help, and where it goes.'",
+      "lookFor": "An introduction with a hook, the topic and a preview that names the sections in the order of the headings, with no opinion. Sections such as What Is a Glacier? (definition), Kinds of Glaciers (classification), Glaciers and Rivers (comparison and contrast) and How Glaciers Shape the Land (cause and effect). The aunt card set aside. A graphic or media idea with a reason and a place, such as a time-lapse video of a moving glacier or a map of the world's ice sheets.",
+      "ifNotYet": "Revisit g7-w01-l04. Play Strategy scavenger hunt and Graphic makeover this week. Then redo this standard's items on a new day.",
+      "standards": ["W.7.2.a"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g7-w01-l04"]
+    },
+    {
+      "id": "g7-w01-check-03",
+      "prompt": "Say: 'The claim is: Our library should add bike racks. The reason is: Many visitors arrive by bike and have nowhere safe to lock up. Which evidence would you use? What is the problem with each of the others?' Read: (a) 'On four Saturdays, library staff counted an average of 14 bikes locked to railings, signs and trees.' (b) 'Everyone I know rides a bike, so everyone in town needs bike racks.' (c) 'A company that sells bike racks says every building needs at least ten.' (d) 'The library added a reading garden last year, and then more people started riding bikes, so the garden made people ride bikes.' Then say: 'Write the evidence you chose into a sentence that names its source, and add a sentence that explains how it proves the reason.'",
+      "lookFor": "(a): the library staff counted carefully and want to inform, and the count proves visitors have nowhere to lock up. (b) stretches the people your child knows to everyone, (c) comes from a seller with a reason to say so, and (d) is a false cause. A sentence such as 'On four Saturdays, library staff counted an average of 14 bikes locked to railings, signs and trees,' followed by an explanation such as 'This shows that riders are already coming to the library and have no safe place to leave their bikes.'",
+      "ifNotYet": "Revisit g7-w01-l02. Play Trap spotter and Fact check race on most days this week. Then redo this standard's items on a new day.",
+      "standards": ["W.7.1.b"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g7-w01-l02"]
+    },
+    {
+      "id": "g7-w01-check-04",
+      "prompt": "Write this section on paper: 'Lightning. Lightning is really cool. It's electricity. It's super hot. My dog hides under the bed during storms.' Say: 'Develop this section for a report. Cut anything that doesn't teach about lightning, and add a definition, a concrete detail, an example and a quotation from a book or credible website, in quotation marks with the source named.'",
+      "lookFor": "'Really cool' and the dog sentence cut. A definition (such as 'Lightning is a giant spark of electricity in the atmosphere, between clouds or between a cloud and the ground'), a concrete detail (such as the air around a bolt heating to about 50,000 degrees Fahrenheit, hotter than the surface of the sun), an example (such as a tall building that is struck many times a year) and an exact quotation with its source named. Check any fact you aren't sure of together.",
+      "ifNotYet": "Revisit g7-w01-l05. Play Five-card section with a nonfiction book this week and fill the five labeled cards before writing. Then redo this standard's items on a new day.",
+      "standards": ["W.7.2.b"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g7-w01-l05"]
+    },
+    {
+      "id": "g7-w01-check-05",
+      "prompt": "Say these sentences and ask your child to fill each blank with as a result, for example, it is true that or even so, and to name each one's job: 'Our school should begin each day with 20 minutes of free reading. Many students say they have no time to read for fun at home. ___, they rarely finish a book they chose themselves.' 'Free reading could include many kinds of books. ___, a student could read a graphic novel, a biography or a book about sharks.' '___ twenty minutes would come out of the school day.' '___, students would gain reading practice that helps in every subject.' Then say: 'Join two of these sentences into one with a clause that starts with although or because.'",
+      "lookFor": "As a result (a result), For example (an example), It is true that (granting the other side a point), Even so (answering it), in that order, and a joined sentence such as 'Although twenty minutes would come out of the school day, students would gain reading practice that helps in every subject.'",
+      "ifNotYet": "Revisit g7-w01-l03. Play Link it on most days this week, naming each link's job before using it. Then redo this standard's items on a new day.",
+      "standards": ["W.7.1.c"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g7-w01-l03"]
+    },
+    {
+      "id": "g7-w01-check-06",
+      "prompt": "Write these sentences on paper: 'Sharks are fish. Dolphins are mammals. Sharks get oxygen from water through their gills. Dolphins breathe air through a blowhole on top of their heads. Sharks swing their tails from side to side. Dolphins move their tails up and down. Both are fast, powerful swimmers.' Say: 'Rewrite this so the ideas hold together, with at least four transitions of at least two kinds.'",
+      "lookFor": "At least four fitting transitions of two or more kinds, such as 'Sharks are fish. In contrast, dolphins are mammals. Because sharks are fish, they get oxygen from water through their gills, while dolphins breathe air through a blowhole on top of their heads. The two animals also swim differently: unlike sharks, which swing their tails from side to side, dolphins move their tails up and down. Even so, both are fast, powerful swimmers.' Your child can name each one's job.",
+      "ifNotYet": "Revisit g7-w01-l06. Play Process chain with a comparison this week, drawing from the comparison and contrast pile. Then redo this standard's items on a new day.",
+      "standards": ["W.7.2.c"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g7-w01-l06"]
+    },
+    {
+      "id": "g7-w01-check-07",
+      "prompt": "Write this on paper: 'Okay so our town SERIOUSLY needs a dog park. Dogs are going crazy cooped up in apartments!! The people complaining about barking need to chill, it's not that deep.' Say: 'Rewrite this in a formal style for the town council. Keep the claim, answer the people who worry about barking with respect, and give a reason instead of a feeling.'",
+      "lookFor": "The claim kept and every slip fixed: no slang (seriously, going crazy, chill, not that deep), no contractions, no capital letters for shouting or extra punctuation, no insult toward neighbors, and a reason in place of a feeling. For example: 'Our town should build a fenced dog park. Many dogs in apartments have no yard where they can run off a leash. Some neighbors may worry about barking, and that is a fair concern. However, the park could be placed away from homes and open only during daytime hours.'",
+      "ifNotYet": "Revisit g7-w01-l07. Play Style switch on most days this week and keep the formal style checklist beside every piece. Then redo this standard's items on a new day.",
+      "standards": ["W.7.1.d"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g7-w01-l07"]
+    },
+    {
+      "id": "g7-w01-check-08",
+      "prompt": "Write this on paper: 'Plants make their food using stuff from the sun. They take in a gas from the air and water from the ground and make sugar. Then they let out a different gas.' Say: 'Rewrite this with precise words a scientist would use, and explain each expert word for the reader where it first appears.'",
+      "lookFor": "Vague words replaced and expert words explained, such as 'Plants make their food through photosynthesis, the process of using light energy to make sugar. Chlorophyll, the green pigment in leaves, captures energy from sunlight. The plant combines carbon dioxide, a gas from the air, with water from the soil to make glucose, a kind of sugar, and releases oxygen.'",
+      "ifNotYet": "Revisit g7-w01-l05. Play Expert word swap and make a vague-to-precise chart together for the topic this week. Then redo this standard's items on a new day.",
+      "standards": ["W.7.2.d"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g7-w01-l05"]
+    },
+    {
+      "id": "g7-w01-check-09",
+      "prompt": "Read aloud Every Seventh Grader Should Learn CPR from lesson 2 without its last paragraph. Say: 'Write a new concluding section for Marcus's argument.'",
+      "lookFor": "A concluding section that follows from the argument: the claim in new words, all three reasons wrapped up (quick to teach, emergencies at home, saves lives), the answer to the worry that students are too young briefly recalled, and a call to action, with no new reason, evidence or overblown promise.",
+      "ifNotYet": "Revisit g7-w01-l03. Play Ending swap with a short argument this week. Then redo this standard's items on a new day.",
+      "standards": ["W.7.1.e"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g7-w01-l03"]
+    },
+    {
+      "id": "g7-w01-check-10",
+      "prompt": "Write this on paper: 'So the Wright brothers were these two bike shop guys who basically invented the airplane, which is wild. Their first flight was super short, like barely a few seconds, but honestly it changed everything lol.' Say: 'Rewrite this as a formal, objective paragraph for an informative report.'",
+      "lookFor": "A formal, objective paragraph with no slang (guys, basically, wild, super, like, lol), no chatty opener, no opinion and precise wording, such as 'On December 17, 1903, near Kitty Hawk, North Carolina, Orville and Wilbur Wright, brothers who ran a bicycle business in Dayton, Ohio, made the first controlled, sustained flight in a powered airplane. The first flight lasted 12 seconds and covered 120 feet.' Check the facts together.",
+      "ifNotYet": "Revisit g7-w01-l07. Play Tone detectives with real nonfiction this week, and highlight feeling words before rewriting. Then redo this standard's items on a new day.",
+      "standards": ["W.7.2.e"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g7-w01-l07"]
+    },
+    {
+      "id": "g7-w01-check-11",
+      "prompt": "Read aloud Hurricanes: Giant Engines of Wind and Water from lesson 4 without its last paragraph. Say: 'Write a new concluding section for Samir's report. No opinions and no new facts.'",
+      "lookFor": "A concluding section that touches all five sections (what a hurricane is, how one forms, the five categories, hurricanes, typhoons and cyclones, and landfall), may say why the topic matters, and adds no new facts and no opinion.",
+      "ifNotYet": "Revisit g7-w01-l06. Play Last look with a nonfiction book this week. Then redo this standard's items on a new day.",
+      "standards": ["W.7.2.f"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g7-w01-l06"]
+    },
+    {
+      "id": "g7-w01-check-12",
+      "prompt": "Help your child find one or two credible sources on a topic they choose. Say: 'Choose a claim about a change at home, at school or in our town that real people disagree about. Write the introduction, two body paragraphs and a paragraph that answers the other side. Each body paragraph gives a reason with accurate evidence from a credible source or your own careful data, with the source named and a logical explanation.'",
+      "lookFor": "An introduction with background, an arguable claim, a nod to the other side and a preview; body paragraphs in the previewed order, each with one reason, relevant evidence from a named credible source (checked in a second source where possible) and a logical explanation; and a paragraph that states the strongest opposing claim fairly, grants what is reasonable and answers it, placed where your child can explain.",
+      "ifNotYet": "Revisit g7-w01-l01 and g7-w01-l02. Plan the outline on index cards first, with the source written on each evidence card and the opposing claim on its own card, then write. Then redo these standards' items on a new day.",
+      "standards": ["W.7.1.a", "W.7.1.b"],
+      "milestone": "Secure: 2 of 2 items for each standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g7-w01-l01", "g7-w01-l02"]
+    },
+    {
+      "id": "g7-w01-check-13",
+      "prompt": "Help your child find a credible source on a science, history or technology topic they choose. Say: 'Write an informative piece: an introduction with a hook, the topic and a preview of what is to follow; three sections with headings that match the preview, each organized with a strategy that fits; one graphic that teaches; and in each section at least three kinds of relevant information, such as facts, definitions, concrete details, quotations and examples.'",
+      "lookFor": "An introduction with no opinion and a preview that matches the headings in order; sections that each use a fitting strategy (definition, classification, comparison and contrast, or cause and effect); a labeled graphic placed in the section it helps; and at least three kinds of relevant information in each section, with any quotation exact and its source named.",
+      "ifNotYet": "Revisit g7-w01-l04 and g7-w01-l05. Plan with the four strategy cards and the five labeled information cards before writing. Then redo these standards' items on a new day.",
+      "standards": ["W.7.2.a", "W.7.2.b"],
+      "milestone": "Secure: 2 of 2 items for each standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g7-w01-l04", "g7-w01-l05"]
+    },
+    {
+      "id": "g7-w01-check-14",
+      "prompt": "Your child rereads the argument from item 12. Say: 'Finish it. Link your claim, reasons, evidence and the other side with at least four links, including one clause and one link into your answer to the other side. Keep a formal, respectful style from the first sentence to the last, and end with a concluding section.'",
+      "lookFor": "At least four links that fit their relationships, one a clause starting with although, because, since or which, and a concession word such as admittedly before the opposing claim; no slang, contractions, exaggeration, sarcasm or insults anywhere; and a concluding section that restates the claim in new words, wraps up the reasons, recalls the answer to the other side and adds nothing new.",
+      "ifNotYet": "Revisit g7-w01-l03 and g7-w01-l07. Mark a star where ideas meet and write the job above it before choosing links, and read the piece aloud with the formal style checklist. Then redo these standards' items on a new day.",
+      "standards": ["W.7.1.c", "W.7.1.d", "W.7.1.e"],
+      "milestone": "Secure: 2 of 2 items for each standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g7-w01-l03", "g7-w01-l07"]
+    },
+    {
+      "id": "g7-w01-check-15",
+      "prompt": "Your child rereads the informative piece from item 13. Say: 'Revise it with at least five transitions of at least three kinds, including one that links two sections. Then write a concluding section that follows from the information.'",
+      "lookFor": "At least five fitting transitions of three or more kinds (sequence, cause and effect, comparison and contrast, example and restatement), one linking two sections, and a concluding section that touches every section, may say why the topic matters and adds no new facts and no opinion.",
+      "ifNotYet": "Revisit g7-w01-l06. Lay the transition cards beside each section, sorted by job, and touch each heading before writing the conclusion. Then redo these standards' items on a new day.",
+      "standards": ["W.7.2.c", "W.7.2.f"],
+      "milestone": "Secure: 2 of 2 items for each standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g7-w01-l06"]
+    },
+    {
+      "id": "g7-w01-check-16",
+      "prompt": "Your child rereads the informative piece from items 13 and 15. Say: 'Circle three vague words and replace each with a precise one. Underline two words an expert on your topic would use, and make sure each is explained where it first appears. Then fix every slip from a formal, objective style.'",
+      "lookFor": "Three vague words (such as thing, stuff, a lot, big) replaced with precise ones, two subject-specific words used correctly and explained where they first appear, and a piece that is formal and objective from beginning to end.",
+      "ifNotYet": "Revisit g7-w01-l05 and g7-w01-l07. Make a word bank for the topic and keep the formal style checklist beside the piece while revising. Then redo these standards' items on a new day.",
+      "standards": ["W.7.2.d", "W.7.2.e"],
+      "milestone": "Secure: 2 of 2 items for each standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g7-w01-l05", "g7-w01-l07"]
+    },
+    {
+      "id": "g7-w01-check-m1",
+      "prompt": "Say these sentences about street trees: 'Our town should plant 500 new trees along its streets.' 'The Environmental Protection Agency reports that shaded surfaces can be 20 to 45 degrees Fahrenheit cooler than the peak temperatures of unshaded ones.' 'Transpiration is the process by which plants release water vapor through tiny openings in their leaves.' 'As water evaporates from leaves, it cools the air around the tree.' 'Last July, the sidewalk in front of our house was too hot to walk on barefoot.' Ask: 'Which sentences would you use in an argument for more street trees, and which in an informative piece called How Trees Cool Cities? Which could go in both, and how would each piece use it?'",
+      "lookFor": "Argument: the claim and the sidewalk detail (as your child's own example for a reason, not the only proof). Informative piece: the transpiration definition and the evaporation fact. The EPA fact fits both: as credible evidence for a reason in the argument, and as information that teaches in the report. Watch for: does your child explain that the same fact proves a reason in one piece and teaches the reader in the other?",
+      "ifNotYet": "Revisit g7-w01-l02 and g7-w01-l05. Play Both sides, then mine with one topic this week, sorting sentence cards into Argument and Informative before writing. Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["W.7.1.b", "W.7.2.b"],
+      "lessons": ["g7-w01-l02", "g7-w01-l05"]
+    },
+    {
+      "id": "g7-w01-check-m2",
+      "prompt": "Say: 'Our topic is the four-day school week, where students go to school on four longer days instead of five. Write two introductions. The first is for an argument: take a side, acknowledge the opposing claim and preview your reasons. The second is for an informative piece with the sections What a Four-Day Week Is, Why Some Schools Choose It and What Supporters and Critics Say: introduce the topic and preview the sections without taking a side.'",
+      "lookFor": "The argument introduction has background, a clear claim, a fair nod to the other side and a preview of reasons. The informative introduction has a hook, the topic and a preview that matches the three sections, with no claim and no opinion, even though one section reports what both sides say. Watch for: can your child explain that the argument answers the other side to win the reader over, while the informative piece reports both sides to help the reader understand?",
+      "ifNotYet": "Revisit g7-w01-l01 and g7-w01-l04. Read Priya's and Samir's introductions side by side, then play Both sides, then mine. Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["W.7.1.a", "W.7.2.a"],
+      "lessons": ["g7-w01-l01", "g7-w01-l04"]
+    }
+  ]
+}

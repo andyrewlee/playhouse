@@ -1,0 +1,141 @@
+{
+  "id": "g4-h02-l03",
+  "order": 3,
+  "title": "Slavery in the colonies",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.His.4.3-5", "D2.His.10.3-5"],
+  "objective": "Your child compares a 1625 list, a 1662 law and the words of Olaudah Equiano to learn what slavery meant for the people who lived it. They say what each source tells and leaves out, and explain why people in the same years saw slavery so differently.",
+  "objectiveChild": "I can compare sources about slavery and explain why people at the time saw it differently.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "3 sheets of paper for the sources",
+    "Paper, a pencil and a ruler",
+    "A world map or globe",
+    "String about 2 meters long",
+    "Clothespins or tape",
+    "7 index cards",
+    "A tape measure",
+    "Tracing paper or a sticky note"
+  ],
+  "vocabulary": [
+    { "word": "slavery", "meaning": "When the law lets one person own another, and make them work without pay." },
+    { "word": "enslaved person", "meaning": "A person who was forced into slavery by someone else." },
+    { "word": "source", "meaning": "Something that tells us about the past, such as a list, a letter, a law or an object." },
+    { "word": "perspective", "meaning": "How someone sees something because of who they are and what has happened to them." },
+    { "word": "protest", "meaning": "To say or show strongly that something is wrong." }
+  ],
+  "prerequisites": ["g4-h02-l02"],
+  "checks": [
+    {
+      "id": "g4-h02-l03-c1",
+      "prompt": "Say: 'In 1688 some people in Pennsylvania wrote that slavery was wrong, while lawmakers in Virginia were writing laws to protect it. Why did they see it so differently?'",
+      "lookFor": "Names a reason for each side: planters and lawmakers gained money from enslaved people's work; the protesters believed you should treat others as you want to be treated.",
+      "ifNotYet": "Write each person's name on a page and ask 'What did they gain? What did they believe?' Talk about one person a day, then ask again.",
+      "standards": ["D2.His.4.3-5"],
+      "milestone": "Explains why people in the same period saw things differently."
+    },
+    {
+      "id": "g4-h02-l03-c2",
+      "prompt": "Say: 'Virginia's 1625 list has one line about Angela. Olaudah Equiano wrote a whole book about his life. What can each one tell us? What does each leave out?'",
+      "lookFor": "The list proves she lived, where and when, but not what she thought. The book tells what slavery was like for one person, but not about everybody.",
+      "ifNotYet": "Go back to the three-column table. Fill in one source a day with 'It tells us ____, it leaves out ____', then compare two of them again.",
+      "standards": ["D2.His.10.3-5"],
+      "milestone": "Compares what different historical sources tell about the past."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-h02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Slavery in the colonies",
+        "instructions_parent": "Read the questions together first, then give your child quiet time. Talking an answer through before writing it is fine. In 6 and 8, look for a reason or a piece of evidence, not only a feeling, and make room for the feeling too.",
+        "items": [
+          { "type": "problem", "text": "What did slavery mean in the colonies? How was it different from being an indentured servant?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "By the time of the American Revolution, in how many of the thirteen colonies was slavery legal?", "answer": "box" },
+          { "type": "problem", "text": "What did Virginia's law of 1662 say about children? Who gained from it?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What can a list of names tell a historian? What can't it tell?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Make a small timeline with these three dates and write what happened at each: 1619, 1662, 1688.", "answer": "space", "space": 1.7 },
+          { "type": "problem", "text": "Why did a planter and the men who wrote the Germantown protest see slavery differently?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A museum has a bill of sale for an enslaved man, and a letter his daughter wrote years later about him. What might you learn from each one?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Lena says, \"Nobody back then knew slavery was wrong.\" Use two pieces of evidence to answer her.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "People were enslaved in the thirteen colonies. Let's think about how we know what happened, and who tells us.", "show": [{ "text": "a list" }, { "text": "a law" }, { "text": "a book" }] },
+      {
+        "type": "choose",
+        "say": "How was slavery different from an indentured servant's contract?",
+        "options": [
+          { "text": "It lasted seven years" },
+          { "text": "It was for life, and passed to children" },
+          { "text": "People signed up for it" }
+        ],
+        "answer": 1,
+        "hints": ["Which one had an end date?", "Think of the 1662 law about mothers and children."]
+      },
+      {
+        "type": "choose",
+        "say": "You want to know how it felt to be taken from your family. Which source would help most?",
+        "options": [
+          { "text": "a list of names" },
+          { "text": "a law" },
+          { "text": "a book by someone it happened to" }
+        ],
+        "answer": 2,
+        "hints": ["Which one was made by a person who lived through it?", "Lists and laws were usually written by the people in charge."]
+      },
+      {
+        "type": "sort",
+        "say": "Could a one-line list from 1625 tell you this?",
+        "bins": [{ "text": "Yes" }, { "text": "No" }],
+        "items": [
+          { "text": "what ship she came on", "bin": 0 },
+          { "text": "what she missed most", "bin": 1 },
+          { "text": "whose house she lived in", "bin": 0 },
+          { "text": "what made her laugh", "bin": 1 }
+        ],
+        "hints": ["What would a clerk have cared about writing down?", "A clerk counts people and places. Would he ask about feelings?"]
+      },
+      {
+        "type": "choose",
+        "say": "Why did many planters defend slavery, even when others said it was wrong?",
+        "options": [
+          { "text": "They made money from it" },
+          { "text": "Nobody had ever told them it was wrong" },
+          { "text": "Enslaved people had agreed to it" }
+        ],
+        "answer": 0,
+        "hints": ["What did planters get without paying for it?", "People did object, in writing, as early as 1688. So what else could the reason be?"]
+      },
+      {
+        "type": "choose",
+        "say": "In 1680 Virginia said enslaved people needed a written pass to leave a plantation. What does that suggest?",
+        "options": [
+          { "text": "People liked to travel" },
+          { "text": "Everyone could read" },
+          { "text": "People had been getting away" }
+        ],
+        "answer": 2,
+        "hints": ["Why do people make a rule against something?", "Would you need the law if everybody stayed?"]
+      },
+      {
+        "type": "order",
+        "say": "Put these in order, from first to last.",
+        "items": [
+          { "text": "Captive Africans are sold in Virginia" },
+          { "text": "A law says children of enslaved mothers are enslaved" },
+          { "text": "Four men in Germantown protest" },
+          { "text": "Equiano publishes his book" }
+        ],
+        "hints": ["Which one happened in 1619?", "The law came in 1662. The protest came 26 years after it."]
+      },
+      { "type": "done", "say": "You compared sources to learn about real people's lives.", "offscreen": "Tell someone about Angela. What do we know about her, and what would you want to ask?" }
+    ]
+  }
+}

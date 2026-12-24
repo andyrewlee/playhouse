@@ -1,0 +1,252 @@
+{
+  "id": "k3-m03-l05",
+  "order": 5,
+  "title": "Number path game: greater and less",
+  "strand": "math",
+  "domain": "Math",
+  "week": 9,
+  "standards": ["K.CC.C.7", "K.CC.A.2"],
+  "objective": "Playing a linear 1 to 10 (then 1 to 20) number path game, your child moves their pawn by counting on from the number they are on, saying the square numbers aloud ('6... 7, 8'), not '1, 2'. They compare the two pawns' numbers to say who is ahead (greater) and who is behind (less), and count forward from a given number without starting at 1.",
+  "objectiveChild": "I can count on from any number on the path and tell who is ahead with the greater number.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "10 sticky notes numbered 1 to 10",
+    "Stairs, or 10 sheets of paper and tape",
+    "A small stuffed animal",
+    "Number path board games (1-10 and 1-20)",
+    "Spinners (use the 1-3 spinner)",
+    "A pencil and paper clip for the spinner",
+    "Four small buttons or toys as pawns"
+  ],
+  "manipulatives": ["k3-pr-number-path-game", "k3-pr-spinners", "k3-pr-number-line-0-10"],
+  "vocabulary": [
+    {"word": "count on", "meaning": "Start at a number and keep counting from there."},
+    {"word": "ahead", "meaning": "Farther along the path, on a greater number."},
+    {"word": "behind", "meaning": "Not as far along, on a number that is less."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m03-l05-c1",
+      "prompt": "'Start at 6 and count to 10.'",
+      "lookFor": "6, 7, 8, 9, 10 (not starting at 1)",
+      "ifNotYet": "Play the 1 to 10 race 2 or 3 more times this week with only the 1 and 2 of the spinner. Short, repeated plays are what make this game work.",
+      "standards": ["K.CC.C.7", "K.CC.A.2"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m03-l05-c2",
+      "prompt": "Your child's pawn is on 4. They spin 3. 'Move and say the numbers.'",
+      "lookFor": "5, 6, 7; your child lands on 7",
+      "ifNotYet": "Play the 1 to 10 race 2 or 3 more times this week with only the 1 and 2 of the spinner. Short, repeated plays are what make this game work.",
+      "standards": ["K.CC.C.7", "K.CC.A.2"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m03-l05-c3",
+      "prompt": "Pawns on 5 and 9. 'Who is ahead? Which number is greater?'",
+      "lookFor": "The pawn on 9; 9 is greater than 5",
+      "ifNotYet": "Play the 1 to 10 race 2 or 3 more times this week with only the 1 and 2 of the spinner. Short, repeated plays are what make this game work.",
+      "standards": ["K.CC.C.7", "K.CC.A.2"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m03-l05-c4",
+      "prompt": "'Which is less, 3 or 6?'",
+      "lookFor": "3",
+      "ifNotYet": "Play the 1 to 10 race 2 or 3 more times this week with only the 1 and 2 of the spinner. Short, repeated plays are what make this game work.",
+      "standards": ["K.CC.C.7", "K.CC.A.2"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m03-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Number Path",
+        "instructions_parent": "Read each line to your child. For the number line, they put their finger on the start number and hop forward, saying the numbers, then color where they land. For the missing numbers, they count on from the first number. For the pairs, they circle the greater number (the pawn that is ahead).",
+        "items": [
+          {
+            "type": "number-line",
+            "from": 0,
+            "to": 10,
+            "prompt": "Start on 5. Hop 3 times. Color where you land."
+          },
+          {
+            "type": "missing-number",
+            "sequence": [5, 6, null, 8],
+            "prompt": "Count on. Write the missing number."
+          },
+          {
+            "type": "missing-number",
+            "sequence": [7, 8, 9, null],
+            "prompt": "Count on. Write the missing number."
+          },
+          {
+            "type": "missing-number",
+            "sequence": [11, 12, null, 14],
+            "prompt": "Count on. Write the missing number."
+          },
+          {
+            "type": "compare-numbers",
+            "left": 6,
+            "right": 9,
+            "prompt": "Circle the pawn that is ahead (the greater number)."
+          },
+          {
+            "type": "compare-numbers",
+            "left": 8,
+            "right": 3,
+            "prompt": "Circle the pawn that is behind (the number that is less)."
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-number-path-game", "k3-pr-spinners", "k3-pr-number-line-0-10"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "number-line",
+        "say": "Start on the number. Hop and count. Where are you? Start on 3. Hop 2 forward.",
+        "from": 0,
+        "to": 10,
+        "missing": [5],
+        "options": [4, 5, 6],
+        "hints": [
+          "Put your finger on 3. Don't count 3 again. Hop forward one space at a time. How many hops will you make?",
+          "Count the hops out loud as you go: one, two... Which number are you on after 2 hops?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Start on 5. Hop 3 forward.",
+        "from": 0,
+        "to": 10,
+        "missing": [8],
+        "options": [7, 8, 9],
+        "hints": [
+          "Put your finger on 5. Don't count 5 again. Hop forward one space at a time. How many hops will you make?",
+          "Count the hops out loud as you go: one, two... Which number are you on after 3 hops?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Start on 7. Hop 3 forward.",
+        "from": 0,
+        "to": 10,
+        "missing": [10],
+        "options": [8, 9, 10],
+        "hints": [
+          "Put your finger on 7. Don't count 7 again. Hop forward one space at a time. How many hops will you make?",
+          "Count the hops out loud as you go: one, two... Which number are you on after 3 hops?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Start on 12. Hop 2 forward.",
+        "from": 0,
+        "to": 20,
+        "missing": [14],
+        "options": [13, 14, 15],
+        "hints": [
+          "Put your finger on 12. Don't count 12 again. Hop forward one space at a time. How many hops will you make?",
+          "Count the hops out loud as you go: one, two... Which number are you on after 2 hops?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Count on from the first number. What's missing?",
+        "from": 4,
+        "to": 7,
+        "missing": [7],
+        "options": [6, 7, 8],
+        "hints": [
+          "Point to each number and count along out loud. What do you say in the gap?",
+          "What comes just after 6? Say 6, then the next number."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Count on from the first number. What's missing?",
+        "from": 6,
+        "to": 9,
+        "missing": [8],
+        "options": [7, 8, 9],
+        "hints": [
+          "Point to each number and count along out loud. What do you say in the gap?",
+          "What comes just after 7? Say 7, then the next number."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Count on from the first number. What's missing?",
+        "from": 8,
+        "to": 11,
+        "missing": [9],
+        "options": [8, 9, 10],
+        "hints": [
+          "Point to each number and count along out loud. What do you say in the gap?",
+          "What comes just after 8? Say 8, then the next number."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Count on from the first number. What's missing?",
+        "from": 15,
+        "to": 18,
+        "missing": [18],
+        "options": [17, 18, 19],
+        "hints": [
+          "Point to each number and count along out loud. What do you say in the gap?",
+          "What comes just after 17? Say 17, then the next number."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two pawns race. Tap the number of the pawn ahead.",
+        "options": [{"numeral": 4}, {"numeral": 7}],
+        "answer": 1,
+        "hints": [
+          "Count up from 1. Which do you say later, 4 or 7?",
+          "Picture 4 counters and 7 counters. Which group would have more?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two pawns race. Tap the number of the pawn ahead.",
+        "options": [{"numeral": 9}, {"numeral": 6}],
+        "answer": 0,
+        "hints": [
+          "Count up from 1. Which do you say later, 9 or 6?",
+          "Picture 9 counters and 6 counters. Which group would have more?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two pawns race. Tap the number of the pawn ahead.",
+        "options": [{"numeral": 3}, {"numeral": 2}],
+        "answer": 0,
+        "hints": [
+          "Count up from 1. Which do you say later, 3 or 2?",
+          "Picture 3 counters and 2 counters. Which group would have more?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two pawns race. Tap the number of the pawn ahead.",
+        "options": [{"numeral": 8}, {"numeral": 10}],
+        "answer": 1,
+        "hints": [
+          "Count up from 1. Which do you say later, 8 or 10?",
+          "The number we say later when we count is greater. Which one is that?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Number Path Race: Take turns spinning and moving, always saying the square numbers as you move. After each turn, the player who is ahead says '___ is greater than ___.' First to 10 wins. Play again on the 1 to 20 path when ready."
+      }
+    ]
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "id": "k1-u03",
+  "number": 3,
+  "title": "Animal Friends",
+  "weeks": [9, 10, 11, 12],
+  "lessons": [
+    "k1-u03-l1",
+    "k1-u03-l2",
+    "k1-u03-l3",
+    "k1-u03-l4",
+    "k1-u03-m1",
+    "k1-u03-m2",
+    "k1-u03-m3",
+    "k1-u03-m4",
+    "k1-u03-m5"
+  ],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "README.md"
+  ],
+  "checks": [
+    {
+      "id": "k1-u03-check-k1-u03-l1",
+      "prompt": "Game: Animal parade. Clap your child's name together first. Say: \"Here comes the... tiger! Your turn to clap it.\"",
+      "lookFor": "On their own: 4 of 5 words with the right number of claps. A little help: 4 of 5 after you say the parts slowly (\"mon... key\") without clapping.",
+      "ifNotYet": "Not yet looks like: one clap for every word, or many fast claps, even with slow parts. Secure: clap names at meals. Not yet twice: clap with your child, stomp or jump the parts, and use only names they know best. Syllables come back in Units 6 and 8.",
+      "milestone": "Claps the syllables in 1- and 2-syllable animal names.",
+      "skills": ["pa-syllable-count"],
+      "standards": ["RF.K.2.b"],
+      "lessons": ["k1-u03-l1"]
+    },
+    {
+      "id": "k1-u03-check-k1-u03-m1",
+      "prompt": "Game: Three pointy corners. 1. Say: \"Show me the triangle. Three sides, three pointy corners.\" Your child points.",
+      "lookFor": "On their own: 2 of 2 finds and names it once (usual position, as the K1 benchmark asks). A little help: right after you touch the corners with your child.",
+      "ifNotYet": "Not yet looks like: picks any shape, or calls every pointy shape \"triangle\". Secure: hunt triangles in all turns on walks. Not yet twice: run your child's finger along 3 sides and count corners; use only 2 cards.",
+      "milestone": "Finds and names triangles, big and small, pointing up or tipped over, and says why a not-triangle is not one.",
+      "skills": ["geo-shapes-2d-name"],
+      "standards": ["K.G.A.2"],
+      "lessons": ["k1-u03-m1"]
+    },
+    {
+      "id": "k1-u03-check-k1-u03-l2",
+      "prompt": "Game: Name puzzle. Say your child's first letter as name, sound and keyword in play (\"M, /mmm/, moon\"). Only the letter name is noted. Say: \"This is the first letter in your name. What's it called?\"",
+      "lookFor": "On their own: names your child's first letter and builds their name in order with the model beside them. Fixes they make themselves count. A little help: names it after you say \"It starts like... \" with the sound, or builds it after you place the first tile.",
+      "ifNotYet": "Not yet looks like: no letter name yet, or tiles in any order even with help. Secure: let your child find their letter in print. Not yet twice: build only the first 2 or 3 letters, and name their letter whenever you see it. Their first letter comes back in Unit 6.",
+      "milestone": "Names the first letter of own name and builds own name with letter tiles from a model.",
+      "skills": ["abc-letter-names-upper", "print-own-name", "ph-letter-sound-concept"],
+      "standards": ["RF.K.1.d"],
+      "lessons": ["k1-u03-l2"]
+    },
+    {
+      "id": "k1-u03-check-k1-u03-m2",
+      "prompt": "Game: Papa bear, baby bear. 1. Say: \"Which spoon is for Papa Bear? The bigger one!\" Your child picks it.",
+      "lookFor": "On their own: 2 of 2 right, and your child says \"big\" or \"little\" themselves once. A little help: right after you hold the two side by side for them.",
+      "ifNotYet": "Not yet looks like: picks one at random or always the same one. Secure: use big and little all day. Not yet twice: use pairs with a huge size difference (a teddy and a tiny toy).",
+      "milestone": "Compares two objects and says which is bigger and which is littler.",
+      "skills": ["md-attributes-describe", "md-compare-direct", "md-order-objects", "lv-opposites"],
+      "standards": ["K.MD.A.1", "K.MD.A.2"],
+      "lessons": ["k1-u03-m2"]
+    },
+    {
+      "id": "k1-u03-check-k1-u03-l3",
+      "prompt": "Game: Story detective. Read as usual. On busy pages: Say: \"Who is this?\"",
+      "lookFor": "On their own: 3 of 4 answered with words or by pointing. A little help: 3 of 4 when you offer a choice (\"In the forest or in the bath?\").",
+      "ifNotYet": "Not yet looks like: answers a different question or wants to turn the page, even with a choice. \"Where\" is often harder than \"who\". Secure: ask one who and one where at every story. Not yet twice: answer one yourself first, then ask (\"I see the bear in the forest. Where's the bird?\"). Dialogic reading helps most at this age.",
+      "milestone": "Answers who and where questions about a story's pictures.",
+      "skills": ["rc-ask-answer-details", "rc-story-elements", "lv-question-words"],
+      "standards": ["RL.K.1", "RL.K.3", "SL.K.2"],
+      "lessons": ["k1-u03-l3"]
+    },
+    {
+      "id": "k1-u03-check-k1-u03-m3",
+      "prompt": "Game: Flash and say. 1. Say: \"Quick! How many dots?\" Flash, then hide. Three!",
+      "lookFor": "On their own: 3 of 3 right without counting aloud. A little help: right after you show the card a second time.",
+      "ifNotYet": "Not yet looks like: guesses, or has to touch and count every time. Secure: flash fingers at meals. Not yet twice: leave the card up longer, and use 1 and 2 only for a few days.",
+      "milestone": "Names dot groups of 1, 2 and 3 at a glance without counting.",
+      "skills": ["cc-subitize"],
+      "standards": ["K.CC.B.4.b", "K.CC.B.5"],
+      "lessons": ["k1-u03-m3"]
+    },
+    {
+      "id": "k1-u03-check-k1-u03-m5",
+      "prompt": "Game: Copy my tower, then fix the picture. 1. Build a 3-block model: for example red on top of blue, with yellow next to them. Say: \"Can you make one just like mine?\"",
+      "lookFor": "On their own: your child's model matches yours (same colors in the same places) and they finish the puzzle; turning pieces to try is part of doing it themselves. A little help: gets there after you point (\"What's on top in mine?\") or place one or two puzzle pieces. Help turning one piece still counts as on their own.",
+      "ifNotYet": "Not yet looks like: builds their own tower, or the puzzle stays apart even with help. Free building is still great play: note what they made. Secure: let them build models for you to copy. Not yet twice: use 2 blocks and a 3 or 4 piece puzzle. Block play at age 3 is linked to later math.",
+      "milestone": "Copies a 3-block model and does a 4 to 6 piece puzzle, using on top, next to and under.",
+      "skills": ["geo-spatial-puzzles", "geo-position-words"],
+      "standards": ["K.G.A.1", "K.G.B.6"],
+      "lessons": ["k1-u03-m5"]
+    },
+    {
+      "id": "k1-u03-check-k1-u03-l4",
+      "prompt": "Game: Draw me a ball. Big movement first: arms make big circles in the air. Then a finger around the ball card. Then the crayon. Say: \"Round and round, back home. Can you draw a ball?\"",
+      "lookFor": "On their own: 2 of 3 circles closed: the line comes back to about where it started. Lumpy and oval count. CDC lists drawing a circle when shown how as a typical age 3 skill. A little help: a closed circle after a finger trace on the card first.",
+      "ifNotYet": "Not yet looks like: spirals or scribbles that don't close. Secure: keep a sample in your child's folder. Not yet twice: big circles in the air, in sand and with a finger on a steamy window.",
+      "milestone": "Draws a closed circle after watching an adult draw one.",
+      "skills": ["pmp-fine-motor", "wr-grip-posture"],
+      "standards": ["L.K.1.a"],
+      "lessons": ["k1-u03-l4"]
+    },
+    {
+      "id": "k1-u03-check-k1-u03-m4",
+      "prompt": "Game: Animals on the bus. 1. Put 4 animals in a line on the mat. Say: \"Count the animals on the bus. Touch each one.\"",
+      "lookFor": "On their own: touches each animal once with one number per touch, 2 of 2 lines. If your child also says \"five\" when you ask \"how many?\", note it. A little help: right after you slow down and count the first two with them.",
+      "ifNotYet": "Not yet looks like: skips or double-touches even with help. Saying the words faster than your child touches is common. Secure: count to 5 in daily life. Not yet twice: one animal in each circle, and move each one as they count it.",
+      "milestone": "Counts a line of up to 5 animals, touching each one once.",
+      "skills": ["cc-one-to-one", "cc-cardinality"],
+      "standards": ["K.CC.B.4.a", "K.CC.B.4.b"],
+      "lessons": ["k1-u03-m4"]
+    },
+    {
+      "id": "k1-u03-check-x1",
+      "prompt": "Game: Animal parade line-up. 1. Line up the 4 animals. Say: \"Count the animals in the parade. Touch each one.\"",
+      "lookFor": "On their own: touches each once, says \"four\" without recounting, and picks the bigger one. A little help: right after you slow your child's hand, or after you hold the two side by side.",
+      "ifNotYet": "Not yet looks like: skips animals, or picks big and little at random, even with help. Secure alone but not mixed: count-then-compare once a day with bath toys. Not yet: count only, then compare only, for a week.",
+      "milestone": "Counts a line of 4 toy animals, says how many, then picks the bigger of two of them.",
+      "skills": ["cc-one-to-one", "cc-cardinality", "md-compare-direct"],
+      "standards": ["K.CC.B.4.a", "K.CC.B.4.b", "K.MD.A.1"]
+    },
+    {
+      "id": "k1-u03-check-x2",
+      "prompt": "Game: Story clap. Read as usual. On a page with an animal: Say: \"Who is this?\"",
+      "lookFor": "On their own: names both characters and claps both names right. A little help: names them with a choice of two, or claps after you say the parts slowly.",
+      "ifNotYet": "Not yet looks like: no name even with a choice, or one clap for every word. Secure alone but not mixed: clap one character's name at every story this week. Not yet: answer who, then clap animal cards, on different days.",
+      "milestone": "Answers \"Who is this?\" about a story picture, then claps the character's name.",
+      "skills": ["rc-story-elements", "pa-syllable-count"],
+      "standards": ["RL.K.3", "RF.K.2.b"]
+    }
+  ],
+  "manipulativePdfs": [
+    "manipulatives/big-little-cards.pdf",
+    "manipulatives/counters.pdf",
+    "manipulatives/counting-mats.pdf",
+    "manipulatives/dot-cards.pdf",
+    "manipulatives/letter-cards.pdf",
+    "manipulatives/letter-tiles.pdf",
+    "manipulatives/name-cards.pdf",
+    "manipulatives/playdough-mats.pdf",
+    "manipulatives/position-cards.pdf",
+    "manipulatives/shape-cards.pdf",
+    "manipulatives/stroke-cards.pdf",
+    "manipulatives/syllable-cards.pdf"
+  ],
+  "extra": {
+    "movementGame": "Red Light, Green Light with big red and green cards",
+    "feelingFocus": "mad"
+  }
+}

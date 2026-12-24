@@ -1,0 +1,78 @@
+{
+  "id": "g2-h04-l04",
+  "order": 4,
+  "title": "Banks, money and a storm",
+  "strand": "history",
+  "domain": "Economics",
+  "standards": ["D2.Eco.9.K-2", "D2.Geo.12.K-2"],
+  "objective": "Your child runs a bank in a jar with savers and a borrower, then follows how a storm affects homes, roads, power, stores and jobs. They tell what banks do and how one bank helped after Hurricane Katrina.",
+  "objectiveChild": "I can tell what a bank does and how a big storm changes people's lives.",
+  "durationMin": 25,
+  "sessions": 3,
+  "materials": [
+    "A clear jar and 30 coins or buttons",
+    "5 paper cups",
+    "A tray, blocks, paper and string for a small town",
+    "A cup of water and a towel",
+    "A die, paper and a pencil",
+    "A flashlight, water and snacks for a ready box"
+  ],
+  "vocabulary": [
+    { "word": "bank", "meaning": "A business that keeps people's money safe and lends money." },
+    { "word": "deposit", "meaning": "Money you put into a bank." },
+    { "word": "loan", "meaning": "Money you borrow and have to pay back." },
+    { "word": "interest", "meaning": "A little extra money paid for using someone's money." },
+    { "word": "hurricane", "meaning": "A giant storm from the sea with strong wind and a lot of rain." }
+  ],
+  "prerequisites": ["g2-h04-l03"],
+  "checks": [
+    {
+      "id": "g2-h04-l04-c1",
+      "prompt": "Say: 'Use the jar and cups to show me what a bank does. Tell me about each coin that moves.'",
+      "lookFor": "Savers put coins in, the bank keeps some and lends some, and the borrower pays them back with a little extra.",
+      "ifNotYet": "Use one saver and one borrower. After each move, ask 'Whose turn is it to use the money?'",
+      "standards": ["D2.Eco.9.K-2"],
+      "milestone": "Describes how a bank keeps and lends money."
+    },
+    {
+      "id": "g2-h04-l04-c2",
+      "prompt": "Say: 'A big flood comes to a town. Tell me four different things that could change for the people there.'",
+      "lookFor": "Four effects of different kinds, such as homes, roads, power, stores, jobs, school or having to move away.",
+      "ifNotYet": "Take turns with 'The storm came, so...' and see how long a chain you can make.",
+      "standards": ["D2.Geo.12.K-2"],
+      "milestone": "Names several ways a disaster can affect people."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-h04-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Banks, money and a storm",
+        "instructions_parent": "Put the jar, tray and passage away first. If storms are a worry, do 1 to 4 and leave the others for another day. In 7, any opinion with a reason is right.",
+        "items": [
+          { "type": "problem", "text": "Name two things that a bank does.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Where does a bank get the money that it lends?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Mr. Ruiz borrows money from a bank to buy a truck for his work. What does he have to do later?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "A bank jar has 12 coins. The bank lends 7. How many are left in the jar?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Name three ways that a hurricane can change people's lives.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why was it hard to buy food after the storm, even at stores that were still standing?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What did Hancock Bank do that was unusual? Do you think it was a good idea? Why?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A flood washes out the only bridge into a town. Draw the town. Show two things that people can't do now, and one way that somebody could help.", "answer": "space", "space": 2.0 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "A bank keeps money safe. It also lends money to people who need it.", "show": [{ "picture": "coin" }, { "picture": "home" }] },
+      { "type": "choose", "say": "You put $5 in a bank. What is that called?", "options": [{ "text": "a storm" }, { "text": "a deposit" }, { "text": "a loan" }], "answer": 1, "hints": ["Are you putting money in or borrowing it?", "It starts with D."] },
+      { "type": "order", "say": "Put the baker's loan in order.", "items": [{ "text": "People put money in the bank" }, { "text": "The bank lends some to the baker" }, { "text": "The baker buys an oven and sells bread" }, { "text": "The baker pays the bank back" }], "hints": ["The bank needs money before it can lend any.", "How does the baker earn the money to pay back?"] },
+      { "type": "choose", "say": "The jar has 10 coins. The bank lends 6. How many are left in the jar?", "options": [{ "text": "4" }, { "text": "6" }, { "text": "16" }], "answer": 0, "hints": ["Lending takes coins out.", "Start at 10 and count back 6."] },
+      { "type": "sort", "say": "After a hurricane, what is a problem, and what is help?", "bins": [{ "text": "Problem" }, { "text": "Help" }], "items": [{ "text": "The road is under water", "bin": 0 }, { "text": "Neighbors share food", "bin": 1 }, { "text": "The lights are out", "bin": 0 }, { "text": "A bank opens at a card table", "bin": 1 }], "hints": ["Does it make the day harder or easier?", "Which ones are people doing for each other?"] },
+      { "type": "choose", "say": "The power is out in the whole town. What stops working at the store?", "options": [{ "text": "the bread" }, { "text": "the front steps" }, { "text": "the card machine" }], "answer": 2, "hints": ["Which one needs electricity?", "That's why people needed cash after the storm."] },
+      { "type": "choose", "say": "Why did bank workers put money in washing machines?", "options": [{ "text": "to make it bigger" }, { "text": "it was muddy from the flood" }, { "text": "to hide it" }], "answer": 1, "hints": ["What had the storm brought into the bank?", "Flood water is full of dirt."] },
+      { "type": "done", "say": "You know how banks help, and how people do!", "offscreen": "Ask a grown-up: What would we do if the lights went out? Find the flashlight together." }
+    ]
+  }
+}

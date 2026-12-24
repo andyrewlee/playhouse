@@ -1,0 +1,290 @@
+{
+  "id": "k3-m04-l05",
+  "order": 5,
+  "title": "Solid shapes: cube, cone, cylinder, sphere",
+  "strand": "math",
+  "domain": "Math",
+  "week": 12,
+  "standards": ["K.G.A.2", "K.G.A.1"],
+  "objective": "Your child names cubes, cones, cylinders and spheres whether they are big or small, standing up, lying down or upside down; they find real objects with those shapes; and they describe where they are with position words ('The can is next to the ball').",
+  "objectiveChild": "I can name a cube, a cone, a cylinder and a sphere, and tell where things are.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "A grocery bag",
+    "An orange or a ball (sphere)",
+    "A die or a square block (cube)",
+    "A can of soup (cylinder)",
+    "A party hat or ice cream cone (cone)",
+    "A cereal box",
+    "3D shape picture cards (from the shape nets page)",
+    "Scissors",
+    "A sticky note",
+    "A pencil",
+    "A pillowcase",
+    "A second set of solids for the feely game"
+  ],
+  "manipulatives": ["k3-pr-shape-nets"],
+  "vocabulary": [
+    {"word": "sphere", "meaning": "A solid shape that is round all over, like a ball."},
+    {
+      "word": "cube",
+      "meaning": "A solid shape like a block or a die. All of its faces are squares."
+    },
+    {
+      "word": "cylinder",
+      "meaning": "A solid shape like a can. It has a circle on each end and rolls on its side."
+    },
+    {
+      "word": "cone",
+      "meaning": "A solid shape like an ice cream cone or party hat. It has one circle and a point."
+    }
+  ],
+  "checks": [
+    {
+      "id": "k3-m04-l05-c1",
+      "prompt": "Hold up a can on its side. 'What solid shape is this?'",
+      "lookFor": "Cylinder",
+      "ifNotYet": "Spend one more day with the Feely Bag and rolling test, using only two or three solids at a time, before the next lesson.",
+      "standards": ["K.G.A.2", "K.G.A.1"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m04-l05-c2",
+      "prompt": "Hold up a cone upside down. 'What solid shape is this?'",
+      "lookFor": "Cone",
+      "ifNotYet": "Spend one more day with the Feely Bag and rolling test, using only two or three solids at a time, before the next lesson.",
+      "standards": ["K.G.A.2", "K.G.A.1"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m04-l05-c3",
+      "prompt": "'Show me something that is a sphere.'",
+      "lookFor": "A ball, an orange or another round-all-over object",
+      "ifNotYet": "Spend one more day with the Feely Bag and rolling test, using only two or three solids at a time, before the next lesson.",
+      "standards": ["K.G.A.2", "K.G.A.1"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m04-l05-c4",
+      "prompt": "Put a cube behind a sphere. 'Tell me where the cube is.'",
+      "lookFor": "'The cube is behind the sphere' (or the ball).",
+      "ifNotYet": "Spend one more day with the Feely Bag and rolling test, using only two or three solids at a time, before the next lesson.",
+      "standards": ["K.G.A.2", "K.G.A.1"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m04-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Solid Shape Hunt",
+        "instructions_parent": "Read each line to your child. Let them hold real objects while they work if that helps. For the matching row, read the shape names aloud and point to each one.",
+        "items": [
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the things shaped like a sphere.",
+            "pictures": ["ball", "dice", "orange", "can", "globe"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the things shaped like a cylinder.",
+            "pictures": ["can", "cone", "drum", "candle", "gift"]
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Draw a line from each shape name to a thing with that shape.",
+            "left": ["sphere", "cube", "cylinder", "cone"],
+            "right": ["pic:dice", "pic:cone", "pic:ball", "pic:can"]
+          },
+          {
+            "type": "shapes",
+            "prompt": "Color the cones orange. Color the cubes green.",
+            "shapes": [
+              {"shape": "cone", "rotation": 0, "size": "medium"},
+              {"shape": "cube", "rotation": 0, "size": "small"},
+              {"shape": "cone", "rotation": 180, "size": "small"},
+              {"shape": "cylinder", "rotation": 90, "size": "medium"},
+              {"shape": "cube", "rotation": 20, "size": "large"}
+            ]
+          },
+          {"type": "draw-box", "prompt": "Draw a ball above a box.", "lines": 0}
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-shape-nets"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Find the solid shape. It might be tipped over or upside down. Tap the sphere.",
+        "options": [
+          {"shape": "cube", "size": 0.75},
+          {"shape": "sphere", "size": 0.5},
+          {"shape": "cylinder", "size": 0.75}
+        ],
+        "answer": 1,
+        "hints": [
+          "Think about what each solid has: a point, flat circles, or squares all over. Which part does yours have?",
+          "Turn it in your head. Does turning it change its name?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the cylinder.",
+        "options": [
+          {"shape": "cone", "size": 0.75},
+          {"shape": "rectangular-prism", "size": 0.75},
+          {"shape": "cylinder", "rotate": 90, "size": 1}
+        ],
+        "answer": 2,
+        "hints": [
+          "Think about what each solid has: a point, flat circles, or squares all over. Which part does yours have?",
+          "Turn it in your head. Does turning it change its name?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the cone.",
+        "options": [
+          {"shape": "cone", "rotate": 180, "size": 0.75},
+          {"shape": "cylinder", "size": 0.5},
+          {"shape": "sphere", "size": 1}
+        ],
+        "answer": 0,
+        "hints": [
+          "Think about what each solid has: a point, flat circles, or squares all over. Which part does yours have?",
+          "Turn it in your head. Does turning it change its name?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the cube.",
+        "options": [
+          {"shape": "sphere", "size": 0.75},
+          {"shape": "cube", "rotate": 30, "size": 1},
+          {"shape": "cone", "rotate": 90, "size": 0.75}
+        ],
+        "answer": 1,
+        "hints": [
+          "Think about what each solid has: a point, flat circles, or squares all over. Which part does yours have?",
+          "Turn it in your head. Does turning it change its name?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the cone.",
+        "options": [
+          {"shape": "triangle", "size": 0.75},
+          {"shape": "cylinder", "rotate": 90, "size": 0.75},
+          {"shape": "cone", "rotate": 90, "size": 0.5}
+        ],
+        "answer": 2,
+        "hints": [
+          "Think about what each solid has: a point, flat circles, or squares all over. Which part does yours have?",
+          "Turn it in your head. Does turning it change its name?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "What solid shape is each thing? Put it in the right group.",
+        "bins": [{"text": "sphere"}, {"text": "cube"}],
+        "items": [
+          {"picture": "ball", "bin": 0},
+          {"picture": "dice", "bin": 1},
+          {"picture": "orange", "bin": 0},
+          {"picture": "ice", "bin": 1}
+        ],
+        "hints": [
+          "Picture the real thing. Does it roll all over like a ball, have square sides like a box, or circles on the ends like a can?",
+          "Which shape name goes with that? Put it in that group."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "What solid shape is each thing? Put it in the right group.",
+        "bins": [{"text": "cylinder"}, {"text": "cone"}],
+        "items": [
+          {"picture": "can", "bin": 0},
+          {"picture": "cone", "bin": 1},
+          {"picture": "drum", "bin": 0},
+          {"picture": "candle", "bin": 0}
+        ],
+        "hints": [
+          "Picture the real thing. Does it roll all over like a ball, have square sides like a box, or circles on the ends like a can?",
+          "Which shape name goes with that? Put it in that group."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "What solid shape is each thing? Put it in the right group.",
+        "bins": [{"text": "sphere"}, {"text": "cube"}, {"text": "cylinder"}, {"text": "cone"}],
+        "items": [
+          {"picture": "globe", "bin": 0},
+          {"picture": "dice", "bin": 1},
+          {"picture": "can", "bin": 2},
+          {"picture": "cone", "bin": 3}
+        ],
+        "hints": [
+          "Picture the real thing. Does it roll all over like a ball, have square sides like a box, or circles on the ends like a can?",
+          "Which shape name goes with that? Put it in that group."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen and choose. Which one is shaped like a cylinder?",
+        "options": [{"picture": "ball"}, {"picture": "can"}, {"picture": "dice"}],
+        "answer": 1,
+        "hints": [
+          "Picture holding each thing. Does it have a point, flat circles or square faces?",
+          "Which shape has that part?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is shaped like a cone?",
+        "options": [{"picture": "cone"}, {"picture": "box"}, {"picture": "orange"}],
+        "answer": 0,
+        "hints": [
+          "Picture holding each thing. Does it have a point, flat circles or square faces?",
+          "Which shape has that part?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is shaped like a sphere?",
+        "options": [{"picture": "drum"}, {"picture": "gift"}, {"picture": "orange"}],
+        "answer": 2,
+        "hints": [
+          "Picture holding each thing. Does it have a point, flat circles or square faces?",
+          "Which shape has that part?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which shape has a point at the top and a circle at the bottom?",
+        "options": [{"text": "cube"}, {"text": "cone"}, {"text": "sphere"}],
+        "answer": 1,
+        "hints": [
+          "Picture holding each thing. Does it have a point, flat circles or square faces?",
+          "Which shape has that part?"
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Put your solid shapes on the table. Tell where they are. Put the sphere next to the cube. Tell where the sphere is."
+      },
+      {"type": "say-aloud", "say": "Put the cone behind the cylinder. Tell where the cone is."},
+      {
+        "type": "say-aloud",
+        "say": "Find a cylinder in your kitchen. Tell what it is and where it is."
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Feely Bag: Your child reaches in without looking, describes what they feel ('it's round all over'), names the solid, then pulls it out to check. Take turns."
+      }
+    ]
+  }
+}

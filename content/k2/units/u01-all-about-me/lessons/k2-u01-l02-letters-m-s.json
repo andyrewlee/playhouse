@@ -1,0 +1,151 @@
+{
+  "id": "k2-u01-l02",
+  "order": 2,
+  "title": "Meet M and S",
+  "strand": "literacy",
+  "domain": "letters-sounds",
+  "standards": ["RF.K.1.d", "RF.K.3.a", "RF.K.2.d", "L.K.1.a"],
+  "skills": ["abc-letter-names-upper", "abc-letter-names-lower", "ph-consonant-sounds"],
+  "items": [
+    "abc-letter-names-upper.M",
+    "abc-letter-names-upper.S",
+    "abc-letter-names-lower.m",
+    "abc-letter-names-lower.s",
+    "ph-consonant-sounds.m",
+    "ph-consonant-sounds.s"
+  ],
+  "foundations": ["ELOF P-LIT 3", "CA PLF Reading 3.2", "CA PLF Reading 3.3"],
+  "objective": "I can name M and S, say their sounds, and find pictures that start with them.",
+  "objectiveChild": "I can name M and S, say their sounds, and find pictures that start with them.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "letter cards M m S s",
+    "picture cards for m (moon, mouse, monkey, mitten, map, milk) and s (sun, sock, seal, soap, saw, seed)",
+    "a hand mirror",
+    "a paper bag",
+    "4 to 6 small things from home that start with m or s (mitten, mug, marker, sock, soap, salt shaker)",
+    "playdough or a tray of salt for Day 2"
+  ],
+  "manipulatives": ["letter-cards", "picture-cards", "alphabet-chart"],
+  "vocabulary": [
+    "letter",
+    "uppercase (big) and lowercase (little)",
+    "sound",
+    "starts with",
+    "lips together / teeth together"
+  ],
+  "review": ["k2-u01-l01"],
+  "checks": [
+    {
+      "id": "k2-u01-l02-check",
+      "prompt": "Lay out M, m, S, s mixed up. Say: \"Point to little s.\" \"What's this letter's name?\" (point to M) \"What sound does it make?\" Then hold up two pictures: \"Which one starts with sss? Sun or moon?\"",
+      "lookFor": "names all 4 cards, says /m/ and /s/ with a pure sound, and picks the right picture, on 2 different days.",
+      "ifNotYet": "Almost: knows the names and one sound, or needs you to stretch the word before choosing the picture.\nNot yet: names big M or S but not the sounds yet.",
+      "standards": ["RF.K.1.d", "RF.K.3.a", "RF.K.2.d"],
+      "ifEasy": "Ending sounds for fun: \"Listen: drum. Do you hear mmm at the end? Bus. Do you hear sss at the end?\" (Exposure only; first sounds are the goal.)",
+      "milestone": "Names M, m, S and s and gives /m/ and /s/ when shown each card, and picks the picture that starts with /m/ or /s/ from 2, on 2 different days, in 2 formats (cards and the Day 2 story game or the app)."
+    }
+  ],
+  "printablePdfs": ["printables/u01/k2-u01-l02.pdf"],
+  "printableSpec": {
+    "page_title": "M and S",
+    "instructions_for_parent": "Read each line aloud. Say the pictures' names and stretch the first sound (mmmoon, sssun). Say the letter's name and sound together: M says mmm, S says sss. Circling, pointing or telling you the answer all count.",
+    "sections": [
+      {
+        "type": "letter_find",
+        "prompt": "Find little m. Circle every m. Say 'mmm' each time.",
+        "target": "m",
+        "letters": "msmatmsmtamm"
+      },
+      {
+        "type": "letter_find",
+        "prompt": "Find little s. Circle every s. Hiss 'sss' each time.",
+        "target": "s",
+        "letters": "sasmstsmtsas"
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Circle the pictures that start with /m/, mmm.",
+        "pictures": ["moon", "sun", "mouse", "sock"],
+        "answer": ["moon", "mouse"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Circle the pictures that start with /s/, sss.",
+        "pictures": ["seal", "map", "soap"],
+        "answer": ["seal", "soap"]
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Draw something that starts with mmm or sss. Make a big M or S next to it, your own way.",
+        "lines": 0
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "This is the letter M. Big M, little m. M says mmm.",
+        "phoneme": "m",
+        "show": {"letter": "M m"}
+      },
+      {"type": "listen", "say": "Put your lips together and hum with me: mmm.", "phoneme": "m"},
+      {
+        "type": "choose",
+        "say": "Tap the letter that says mmm.",
+        "phoneme": "m",
+        "options": [{"letter": "m"}, {"letter": "t"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Which one starts with mmm?",
+        "phoneme": "m",
+        "options": [{"picture": "sun"}, {"picture": "moon"}],
+        "answer": 1
+      },
+      {
+        "type": "show",
+        "say": "This is the letter S. Big S, little s. S says sss, like a snake.",
+        "phoneme": "s",
+        "show": {"letter": "S s"}
+      },
+      {"type": "listen", "say": "Teeth together. Hiss with me: sss.", "phoneme": "s"},
+      {
+        "type": "choose",
+        "say": "Tap the letter that says sss.",
+        "phoneme": "s",
+        "options": [{"letter": "m"}, {"letter": "s"}, {"letter": "t"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Which one starts with sss?",
+        "phoneme": "s",
+        "options": [{"picture": "mouse"}, {"picture": "sock"}, {"picture": "cat"}],
+        "answer": 1
+      },
+      {
+        "type": "sort",
+        "say": "Mmm pictures go to M. Sss pictures go to S.",
+        "bins": [{"letter": "m"}, {"letter": "s"}],
+        "items": [
+          {"picture": "moon", "bin": 0},
+          {"picture": "sun", "bin": 1},
+          {"picture": "mitten", "bin": 0},
+          {"picture": "soap", "bin": 1}
+        ]
+      },
+      {
+        "type": "trace",
+        "say": "Draw little s with your finger. Sss, like a snake.",
+        "glyph": "s",
+        "case": "lower"
+      },
+      {"type": "done", "say": "You said mmm and sss and found M and S!"}
+    ]
+  }
+}

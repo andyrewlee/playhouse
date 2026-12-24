@@ -1,0 +1,174 @@
+{
+  "id": "g1-m01-l03",
+  "order": 3,
+  "title": "Turn it around and group it",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["1.OA.B.3", "1.OA.C.6"],
+  "objective": "Your child learns that adding two numbers in either order gives the same total (if 3 + 9 = 12, then 9 + 3 = 12), and uses it to count on from the bigger number. They also learn that when adding three numbers they can add any two first, and look for a pair that makes 10 (7 + 5 + 3 is 10 + 5). No formal names are needed.",
+  "objectiveChild": "I can change the order of numbers I add to make adding easier.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "An index card",
+    "Three small bowls",
+    "About 25 pieces of O-shaped cereal or dried beans",
+    "Paper",
+    "A pencil",
+    "A deck of playing cards"
+  ],
+  "vocabulary": [
+    {"word": "turn around", "meaning": "Switch the order of the numbers you add, like 3 + 9 and 9 + 3."},
+    {"word": "group", "meaning": "Choose which two numbers to add first."},
+    {"word": "total", "meaning": "How many there are when you add everything."}
+  ],
+  "prerequisites": ["g1-m01-l02"],
+  "checks": [
+    {
+      "id": "g1-m01-l03-c1",
+      "prompt": "Say: '4 + 9 is 13. What is 9 + 4? How do you know?'",
+      "lookFor": "13 right away, with a reason like 'it's the same numbers, just turned around'. No counting.",
+      "ifNotYet": "Spend two more days on Kitchen Drawer Totals (in this lesson's hands-on activities), adding the groups in both orders.",
+      "standards": ["1.OA.B.3"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g1-m01-l03-c2",
+      "prompt": "Say: 'What is 2 + 8 + 6? Which two did you add first?'",
+      "lookFor": "16, adding 2 + 8 first to make 10, then 6 more.",
+      "ifNotYet": "Write three numbers on cards and have your child slide the two that make 10 together before adding.",
+      "standards": ["1.OA.B.3", "1.OA.C.6"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g1-m01-l03-c3",
+      "prompt": "Say: 'What is 3 + 8? Which number did you start from?'",
+      "lookFor": "11, counting on 3 from 8.",
+      "ifNotYet": "Before each fact, ask 'Which number is bigger?' and have your child put a finger on it first.",
+      "standards": ["1.OA.B.3", "1.OA.C.6"],
+      "milestone": "3 of 3 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-m01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Turn it around and group it",
+        "instructions_parent": "For 1 to 3, your child writes the turn-around fact's answer. For 4 to 6, they say which number they start from, then write the answer. For 7 to 10, they circle the two numbers they add first, then write the total.",
+        "items": [
+          {"type": "equation", "expression": "2 + 9 = 11, so 9 + 2 = ___"},
+          {"type": "equation", "expression": "5 + 8 = 13, so 8 + 5 = ___"},
+          {"type": "equation", "text": "Fatima knows 6 + 7 = 13. What is 7 + 6?", "expression": "7 + 6 = ___"},
+          {"type": "equation", "text": "Hugo has 3 blue marbles and 9 green marbles. How many marbles?", "expression": "3 + 9 = ___"},
+          {"type": "equation", "expression": "2 + 8 = ___"},
+          {"type": "equation", "text": "Aiko has 1 sticker on her lunchbox and 14 on her notebook. How many stickers?", "expression": "1 + 14 = ___"},
+          {"type": "equation", "text": "Kwame packs 8 grapes, 4 crackers and 2 cheese cubes. How many snacks?", "expression": "8 + 4 + 2 = ___"},
+          {"type": "equation", "expression": "3 + 6 + 7 = ___"},
+          {"type": "equation", "text": "Zara added 5 + 9 + 5 from left to right. Circle a pair that makes it faster, then add.", "expression": "5 + 9 + 5 = ___"},
+          {"type": "equation", "expression": "1 + 8 + 9 = ___"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Adding in either order gives the same total.", "show": [{"text": "3 + 9"}, {"text": "9 + 3"}]},
+      {
+        "type": "choose",
+        "say": "3 plus 9 is 12. So what is 9 plus 3?",
+        "options": [{"numeral": 12}, {"numeral": 6}, {"numeral": 13}],
+        "answer": 0,
+        "hints": [
+          "Are 3 + 9 and 9 + 3 made of the same two numbers?",
+          "If you turn a plate of counters around, does the number of counters change?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Start with the bigger number. 2 plus 9?",
+        "a": 2,
+        "b": 9,
+        "op": "+",
+        "options": [10, 11, 12],
+        "answer": 11,
+        "hints": [
+          "Which number is bigger, 2 or 9? Put that number in your head.",
+          "Now count on 2 from 9. Where do you stop?"
+        ],
+        "praise": "You started with the bigger number, so you only had to count on 2."
+      },
+      {
+        "type": "equation",
+        "say": "4 plus 9? Turn it around if it helps.",
+        "a": 4,
+        "b": 9,
+        "op": "+",
+        "options": [12, 13, 14],
+        "answer": 13,
+        "hints": [
+          "Which number is bigger? Start there.",
+          "9 needs 1 to make 10. Take 1 from the 4. What do you add to 10?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the same as 6 + 9?",
+        "options": [{"text": "6 + 6"}, {"text": "9 + 6"}, {"text": "9 + 9"}],
+        "answer": 1,
+        "hints": [
+          "Turning it around keeps the same two numbers. Which choice keeps both numbers?",
+          "Look at each choice. Does it have a 6 and a 9?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which pair makes 10? Add those first: 7 + 5 + 3.",
+        "options": [{"text": "7 + 5"}, {"text": "5 + 3"}, {"text": "7 + 3"}],
+        "answer": 2,
+        "hints": [
+          "Ten partners are two numbers that make 10. Which numbers here are ten partners?",
+          "7 needs how many more to make 10? Is that number in the problem?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 6 + 5 + 4? Find the ten first.",
+        "options": [{"numeral": 14}, {"numeral": 16}, {"numeral": 15}],
+        "answer": 2,
+        "hints": [
+          "Which two numbers make 10?",
+          "6 and 4 make 10. Then add the 5. What is 10 and 5 more?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 2 + 7 + 8? Find the ten first.",
+        "options": [{"numeral": 15}, {"numeral": 17}, {"numeral": 16}],
+        "answer": 1,
+        "hints": [
+          "Which two numbers make 10?",
+          "2 and 8 make 10. Then add the 7. What is 10 and 7 more?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "3 plus 8? Start with the bigger number.",
+        "a": 3,
+        "b": 8,
+        "op": "+",
+        "options": [10, 11, 12],
+        "answer": 11,
+        "hints": [
+          "Which is bigger, 3 or 8? Put it in your head.",
+          "Count on 3 from 8, with a finger up for each number."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You turned numbers around and found tens. Great thinking.",
+        "offscreen": "Roll or draw three number cards. Find two that make 10 if you can, add them first, then add the last one."
+      }
+    ]
+  }
+}

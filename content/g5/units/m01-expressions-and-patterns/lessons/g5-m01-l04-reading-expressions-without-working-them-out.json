@@ -1,0 +1,147 @@
+{
+  "id": "g5-m01-l04",
+  "order": 4,
+  "title": "Reading expressions without working them out",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.OA.A.2", "MP7"],
+  "objective": "Your child interprets numerical expressions without evaluating them. They see that 3 × (18,932 + 921) is three times as large as 18,932 + 921, that (472 + 89) ÷ 2 is half of 472 + 89, and compare two expressions by what is the same and what is different in them.",
+  "objectiveChild": "I can tell how two expressions compare by looking at how they are built, without working them out.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Four mugs you can't see into",
+    "About 45 pieces of dried pasta",
+    "Sticky notes",
+    "A marker",
+    "16 index cards",
+    "A timer",
+    "A store flyer or menu",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "interpret", "meaning": "To explain what something means. Interpreting an expression means telling what it does without working it out."},
+    {"word": "times as large", "meaning": "A comparison by multiplying. 4 × 9 is 4 times as large as 9."},
+    {"word": "half as large", "meaning": "A comparison by dividing by 2. (30 + 6) ÷ 2 is half as large as 30 + 6."},
+    {"word": "structure", "meaning": "How an expression is built: which parts are grouped and what is done to them."}
+  ],
+  "prerequisites": ["g5-m01-l03"],
+  "checks": [
+    {
+      "id": "g5-m01-l04-c1",
+      "prompt": "Write 5 × (1,267 + 384) and 1,267 + 384 on paper. Say: 'Without working them out, how does the first compare with the second? How do you know?'",
+      "lookFor": "The first is 5 times as large. Your child says it is 5 groups of the same sum, and does not add or multiply.",
+      "ifNotYet": "Put some beans in a cup to stand for the sum in parentheses. Show 5 cups like it for 5 × (...). Ask 'How many times as many beans?' Do one a day for a week, then ask again.",
+      "standards": ["5.OA.A.2"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g5-m01-l04-c2",
+      "prompt": "Write 9 × 214 and 9 × 216 on paper. Say: 'Which is greater, and by how much? Don't work them out.'",
+      "lookFor": "9 × 216 is greater, by 18, because it is 9 groups of a number that is 2 more, so 9 × 2 more. Saying 'greater, because 216 is more than 214' without the amount is Almost.",
+      "ifNotYet": "Model it with 9 cups: each cup gets 2 more beans in the second expression. Ask 'How many extra beans in all?' Do one a day for a week, then ask again.",
+      "standards": ["5.OA.A.2"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Reading expressions without working them out",
+        "instructions_parent": "Read each question aloud. Your child answers without working the expressions out and writes a short reason, such as \"4 times as large\". Ask them to tell you how they know.",
+        "items": [
+          {"type": "problem", "text": "Rosa's comic book has 63 pages of story and 19 pages of extras. Her book club buys 4 copies. How does 4 × (63 + 19) compare with 63 + 19?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "How does (528 - 96) ÷ 3 compare with 528 - 96?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which is greater: 9 × (146 + 37) or 7 × (146 + 37)?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A bike costs $349 at one shop and $351 at another. A club needs 8 bikes. Which total is greater, 8 × 349 or 8 × 351? By how much?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Dev has $250 and earns $40 a week for 6 weeks. Dev's cousin has $250 and earns $41 a week for 6 weeks. Which is greater, 250 + (6 × 40) or 250 + (6 × 41)? By how much?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write an expression that is 5 times as large as 732 + 418.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write an expression that is half as large as 1,394 - 278.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Teddy says 3 × (20 + 5) is 3 more than 20 + 5. Is Teddy right? Explain.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "You can read an expression without working it out. 3 × (18,932 + 921) is 3 times as large as 18,932 + 921, because it is 3 groups of that sum.", "show": {"text": "3 × (18,932 + 921)"}},
+      {
+        "type": "choose",
+        "say": "Without working it out: how does 5 × (36 + 8) compare with 36 + 8?",
+        "options": [{"text": "5 more"}, {"text": "5 times as large"}, {"text": "the same"}],
+        "answer": 1,
+        "hints": [
+          "What does 5 × something mean?",
+          "5 × (36 + 8) is 5 groups of (36 + 8). Is that 5 more, or 5 times as much?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which expression is half as large as 472 + 89?",
+        "options": [{"text": "2 × (472 + 89)"}, {"text": "472 + 89 ÷ 2"}, {"text": "(472 + 89) ÷ 2"}],
+        "answer": 2,
+        "hints": [
+          "Half means splitting into 2 equal parts. Which sign splits?",
+          "Which expression divides the whole sum by 2, not just one of the numbers?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Without working them out: which is greater, 4 × (25 - 9) or 2 × (25 - 9)?",
+        "options": [{"text": "4 × (25 - 9)"}, {"text": "2 × (25 - 9)"}, {"text": "They are equal"}],
+        "answer": 0,
+        "hints": [
+          "Both have the same (25 - 9) inside. What is different?",
+          "Is 4 groups or 2 groups of the same amount more?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Without working them out: compare 6 × 1,247 and 6 × 1,250.",
+        "options": [{"text": "6 × 1,247 is greater"}, {"text": "6 × 1,250 is greater"}, {"text": "They are equal"}],
+        "answer": 1,
+        "hints": [
+          "Both multiply by 6. Which number being multiplied is bigger?",
+          "6 groups of a bigger number make more. Is 1,247 or 1,250 bigger?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How much greater is 100 + (7 × 13) than 100 + (7 × 12)? Don't work them out.",
+        "options": [{"numeral": 7}, {"numeral": 13}, {"numeral": 1}],
+        "answer": 0,
+        "hints": [
+          "What is the same in both expressions, and what is different?",
+          "7 × 13 is one more group of 7 than 7 × 12. How much does one more group of 7 add?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which words describe 2 × (15 + 40) without working it out?",
+        "options": [{"text": "2 more than 15 + 40"}, {"text": "twice as large as 15 + 40"}, {"text": "half as large as 15 + 40"}],
+        "answer": 1,
+        "hints": [
+          "Is the 2 added, or does it multiply?",
+          "Multiplying by 2 makes 2 groups of the same amount. What word means 2 times?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ava saved 48 dollars in June and 26 dollars in July. Her brother saved 3 times as much as Ava in all. Which expression shows what her brother saved?",
+        "options": [{"text": "3 × 48 + 26"}, {"text": "48 + 26 + 3"}, {"text": "3 × (48 + 26)"}],
+        "answer": 2,
+        "hints": [
+          "What did Ava save in all? Write it as a sum.",
+          "3 times as much as the whole sum. Which expression multiplies the whole sum by 3?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You compared expressions by how they are built, without working them out. That is how mathematicians save time.",
+        "offscreen": "Write two expressions for your grown-up, like 4 × (50 + 7) and 50 + 7, and ask how they compare without working them out."
+      }
+    ]
+  }
+}

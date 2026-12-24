@@ -1,0 +1,102 @@
+{
+  "id": "g3-m10",
+  "number": 10,
+  "title": "Perimeter and shapes",
+  "theme": "Find perimeters and missing sides, compare rectangles with the same perimeter or the same area, sort quadrilaterals by their sides and corners, and split shapes into equal areas named with unit fractions.",
+  "lessons": ["g3-m10-l01", "g3-m10-l02", "g3-m10-l03", "g3-m10-l04", "g3-m10-l05", "g3-m10-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g3-m10-check-01",
+      "prompt": "Draw a four-sided shape and label its sides 7 cm, 4 cm, 5 cm and 8 cm. Say: 'What is the perimeter of this shape? How did you find it?'",
+      "lookFor": "24 cm, by adding all four sides and saying the unit.",
+      "ifNotYet": "Revisit g3-m10-l01. Trace each shape with a finger and tick each side as it's added. Play Perimeter Hunt for a week, then ask again on a new day.",
+      "standards": ["3.MD.D.8"],
+      "lessons": ["g3-m10-l01"]
+    },
+    {
+      "id": "g3-m10-check-02",
+      "prompt": "Hold up a paper square. Say: 'Is this a rhombus? Is it a rectangle? Explain how you know.'",
+      "lookFor": "Yes to both: it has 4 equal sides, so it's a rhombus, and 4 square corners, so it's a rectangle. It's also a quadrilateral.",
+      "ifNotYet": "Revisit g3-m10-l04. Play Rule Cards with the paper shapes for a week, testing sides with a ruler and corners with an index card, then ask again on a new day.",
+      "standards": ["3.G.A.1"],
+      "lessons": ["g3-m10-l04"]
+    },
+    {
+      "id": "g3-m10-check-03",
+      "prompt": "Hand your child grid paper. Say: 'Draw a rectangle 3 squares by 4 squares. Split it into 4 parts with equal areas. How many squares are in each part? What fraction of the area is each part?'",
+      "lookFor": "3 squares in each part, and each part is 1/4 of the area, with the squares counted as proof.",
+      "ifNotYet": "Revisit g3-m10-l06. Share the squares with counters first, then color the parts. Play Fair or Not Fair Cuts for a week, then ask again on a new day.",
+      "standards": ["3.G.A.2"],
+      "lessons": ["g3-m10-l06"]
+    },
+    {
+      "id": "g3-m10-check-04",
+      "prompt": "Say: 'A rectangle has a perimeter of 26 inches. It is 9 inches long. How wide is it? Show me how you know.'",
+      "lookFor": "4 inches: the long sides use 18 inches, 26 - 18 = 8 inches is left for the two short sides, and 8 ÷ 2 = 4. A check that 9 + 4 + 9 + 4 = 26 is a strong sign.",
+      "ifNotYet": "Revisit g3-m10-l02. Build rectangles from a string loop and play Mystery Side for a week, then ask again on a new day.",
+      "standards": ["3.MD.D.8"],
+      "lessons": ["g3-m10-l02"]
+    },
+    {
+      "id": "g3-m10-check-05",
+      "prompt": "Hand your child dot paper and a ruler. Say: 'Draw a quadrilateral that is not a rhombus, not a rectangle and not a square. Tell me why it isn't any of them.'",
+      "lookFor": "A closed shape with 4 straight sides whose sides are not all equal and whose corners are not all square, with a reason that names both.",
+      "ifNotYet": "Revisit g3-m10-l05. Play One-Dot Change for a week, naming the shape after each move, then ask again on a new day.",
+      "standards": ["3.G.A.1"],
+      "lessons": ["g3-m10-l05"]
+    },
+    {
+      "id": "g3-m10-check-06",
+      "prompt": "Hand your child grid paper. Say: 'Draw two different rectangles that both have a perimeter of 14 units. Find the area of each one. Are the areas the same?'",
+      "lookFor": "Two of 1 by 6 (area 6), 2 by 5 (area 10) and 3 by 4 (area 12), with the answer that the areas are different.",
+      "ifNotYet": "Revisit g3-m10-l03. Build rectangles from 14 toothpicks and fill them with tiles. Play Toothpick Pens for a week, then ask again on a new day.",
+      "standards": ["3.MD.D.8"],
+      "lessons": ["g3-m10-l03"]
+    },
+    {
+      "id": "g3-m10-check-07",
+      "prompt": "Draw a 4 by 4 square on grid paper split into a 4 by 2 rectangle and two 2 by 2 squares. Say: 'Is each part 1/3 of the area? Why or why not?'",
+      "lookFor": "No: the parts cover 8, 4 and 4 squares, so the areas are not equal, and they can't be thirds.",
+      "ifNotYet": "Revisit g3-m10-l06. Count and write the number of squares inside every part before naming a fraction. Practice with Snack Splitter for a week, then ask again on a new day.",
+      "standards": ["3.G.A.2"],
+      "lessons": ["g3-m10-l06"]
+    },
+    {
+      "id": "g3-m10-check-08",
+      "prompt": "Hand your child 16 tiles. Say: 'A 2 by 8 rectangle and a 4 by 4 square both use 16 tiles. Which one has the longer perimeter? How much longer?'",
+      "lookFor": "The 2 by 8 rectangle: its perimeter is 20 units and the square's is 16, so it's 4 units longer. Same area, different perimeters.",
+      "ifNotYet": "Revisit g3-m10-l03. Build both rectangles with tiles and count the outside edges with pencil dots. Play Tile Patios for a week, then ask again on a new day.",
+      "standards": ["3.MD.D.8"],
+      "lessons": ["g3-m10-l03"]
+    },
+    {
+      "id": "g3-m10-check-09",
+      "prompt": "Lay out a rhombus with no square corners, a rectangle that is not a square, and a quadrilateral with 4 different side lengths. Say: 'What attribute do all three share? What is the name of the big group they all belong to?'",
+      "lookFor": "They all have 4 straight sides, so they are all quadrilaterals.",
+      "ifNotYet": "Revisit g3-m10-l04. Count the sides of each shape together and test the corners. Sort shapes by one rule a day for a week, then ask again on a new day.",
+      "standards": ["3.G.A.1"],
+      "lessons": ["g3-m10-l04"]
+    },
+    {
+      "id": "g3-m10-check-m1",
+      "prompt": "Say: 'A rhombus has one side that is 7 cm long. What is its perimeter? How do you know without measuring the other sides?'",
+      "lookFor": "28 cm, because a rhombus has 4 equal sides, so every side is 7 cm and 4 × 7 = 28.",
+      "ifNotYet": "Revisit g3-m10-l01 and g3-m10-l04. Ask 'What is the rule for a rhombus? So how long are the other sides?' Find the perimeter of one rhombus, square or rectangle a day for a week, using its rule to fill in the missing sides. Try the item again in a week.",
+      "standards": ["3.MD.D.8", "3.G.A.1"],
+      "lessons": ["g3-m10-l01", "g3-m10-l04"]
+    },
+    {
+      "id": "g3-m10-check-m2",
+      "prompt": "Say: 'A square garden is 6 meters on each side. How much fence goes around it? Then draw it and split it into 4 parts with equal areas. What fraction of the garden is each part?'",
+      "lookFor": "24 meters of fence (4 × 6 or 6 + 6 + 6 + 6), and a drawing in 4 parts with equal areas, each part 1/4 of the garden.",
+      "ifNotYet": "Revisit g3-m10-l01 and g3-m10-l06. Draw the garden on grid paper, trace the fence in one color and split the inside in another. Practice one 'fence and fair share' problem a day for a week. Try the item again in a week.",
+      "standards": ["3.MD.D.8", "3.G.A.2"],
+      "lessons": ["g3-m10-l01", "g3-m10-l06"]
+    }
+  ]
+}

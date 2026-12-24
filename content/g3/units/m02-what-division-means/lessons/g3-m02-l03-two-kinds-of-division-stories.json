@@ -1,0 +1,149 @@
+{
+  "id": "g3-m02-l03",
+  "order": 3,
+  "title": "Two kinds of division stories",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.OA.A.2", "MP4"],
+  "objective": "Your child learns that one division, such as 56 ÷ 8 = 7, can tell two kinds of story: 8 equal groups with 7 in each, or groups of 8 making 7 groups. They tell which kind a story is, match a story to its division, and make up both kinds of story for a given division.",
+  "objectiveChild": "I can tell two kinds of story for a division and say what the answer means in each.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "20 grapes, raisins or other small snacks",
+    "40 counters, such as buttons or dried beans",
+    "5 small bowls",
+    "5 cups",
+    "2 sticky notes",
+    "Two sheets of paper labeled We know how many groups and We know how many in each group",
+    "24 index cards for the story cards and the Story Swap game",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "sharing story", "meaning": "A division story where you know the number of groups and find how many in each."},
+    {"word": "grouping story", "meaning": "A division story where you know how many go in each group and find the number of groups."},
+    {"word": "context", "meaning": "The real-life story or situation that a number sentence describes."}
+  ],
+  "prerequisites": ["g3-m02-l02", "g3-m02-l01"],
+  "checks": [
+    {
+      "id": "g3-m02-l03-c1",
+      "prompt": "Say: '30 kids are split into 5 equal teams. How many kids are on each team?' Then: '30 kids make teams of 5. How many teams?' Ask: 'Which division fits each? What does the answer mean in each one?'",
+      "lookFor": "Both are 30 ÷ 5 = 6. In the first, 6 is the number of kids on each team; in the second, 6 is the number of teams.",
+      "ifNotYet": "Act out both with counters, using bowls for the first and cups filled with 5 for the second. Sort two story cards a day onto the How many in each? and How many groups? sheets for a week.",
+      "standards": ["3.OA.A.2"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g3-m02-l03-c2",
+      "prompt": "Write 21 ÷ 3 = 7. Say: 'Tell me a sharing story and a grouping story for this division.'",
+      "lookFor": "A sharing story (21 things shared among 3, 7 each) and a grouping story (21 things in groups of 3, making 7 groups), each with the 7 named correctly.",
+      "ifNotYet": "Give a story frame for each: '21 ___ shared by 3 ___. Each gets ___.' and '21 ___ in groups of 3. That makes ___ groups.' Fill in one pair a day for a week.",
+      "standards": ["3.OA.A.2"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Two kinds of division stories",
+        "instructions_parent": "Read each story aloud. For 1 to 5, your child writes \"sharing\" or \"grouping\", the division and the answer on the line. For 6 and 7 they write their own stories, and for 8 they circle the story that does not fit and tell you why.",
+        "items": [
+          {"type": "problem", "text": "Hana shares 16 crayons equally among 4 friends. How many crayons does each friend get? **Sharing or grouping?**", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "16 crayons go in boxes of 4. How many boxes? **Sharing or grouping?**", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Tariq puts 27 marbles in bags of 3. How many bags? **Sharing or grouping?**", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "36 seeds are planted in 6 equal rows in the garden. How many seeds are in each row? **Sharing or grouping?**", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "48 cards are dealt equally to 8 players. How many cards does each player get? **Sharing or grouping?**", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write a sharing story for 30 ÷ 6.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a grouping story for 30 ÷ 6.", "answer": "lines", "lines": 2},
+          {"type": "choice", "text": "Which story does not fit 35 ÷ 7? Circle it. Then tell why.", "choices": ["35 kids in 7 equal teams", "35 kids in teams of 7", "35 kids and 7 go home"]}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {
+        "type": "show",
+        "say": "56 ÷ 8 = 7 can tell two stories. 56 shared into 8 groups is 7 in each group. 56 in groups of 8 makes 7 groups.",
+        "show": {"text": "56 ÷ 8 = 7"}
+      },
+      {
+        "type": "sort",
+        "say": "What does each story ask for? Sort them.",
+        "bins": [{"text": "How many in each group?"}, {"text": "How many groups?"}],
+        "items": [
+          {"text": "12 cookies shared equally on 3 plates", "bin": 0},
+          {"text": "12 cookies, 3 on each plate", "bin": 1},
+          {"text": "20 kids in 4 equal teams", "bin": 0},
+          {"text": "20 kids in teams of 4", "bin": 1}
+        ],
+        "hints": [
+          "Does the story tell how many go in each group, or how many groups there are?",
+          "If a story gives the number of groups, it asks how many in each. If it gives how many go in each group, it asks how many groups."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Both stories fit 18 ÷ 2. Which story asks for the number of groups?",
+        "options": [{"text": "18 socks are shared by 2 kids. How many does each kid get?"}, {"text": "18 socks are put in pairs. How many pairs?"}],
+        "answer": 1,
+        "hints": [
+          "In each story, is the 2 the size of a group or the number of groups?",
+          "A pair is a group of 2. Which story asks you to count the groups?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Pat says 24 ÷ 6 can mean 24 cards shared among 6 friends. What is each friend's share?",
+        "options": [{"numeral": 4}, {"numeral": 6}, {"numeral": 18}],
+        "answer": 0,
+        "hints": [
+          "Give each of the 6 friends 3 cards. That uses 18 cards. Are there cards left over?",
+          "Give each friend one more card. Are all 24 cards used now?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A baker puts 45 muffins in boxes of 5. Which number sentence fits the story?",
+        "options": [{"text": "45 × 5"}, {"text": "45 - 5"}, {"text": "45 ÷ 5"}],
+        "answer": 2,
+        "hints": [
+          "Does the baker start with all the muffins, or with the boxes?",
+          "The baker splits 45 muffins into equal groups of 5. Which sign splits a total into equal groups?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "42 chairs are set out in 6 equal rows. How many chairs are in each row?",
+        "a": 42,
+        "b": 6,
+        "op": "÷",
+        "options": [6, 7, 8],
+        "answer": 7,
+        "picture": "chair",
+        "hints": [
+          "Try 5 chairs in each row. 6 rows of 5 is 30. Are there chairs left over?",
+          "Try 6 chairs in each row. 6 rows of 6 is 36. How many chairs are still not in a row?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "35 stamps fill pages of 7 stamps each. For this story, which question does 35 ÷ 7 = 5 answer?",
+        "options": [{"text": "How many stamps on each page?"}, {"text": "How many pages?"}],
+        "answer": 1,
+        "hints": [
+          "The story already tells you how many stamps go on a page. What is that number?",
+          "So what does the 5 count: stamps or pages?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You told sharing stories and grouping stories, and said what each answer means.",
+        "offscreen": "Pick a division, like 16 ÷ 4. Make up a sharing story and a grouping story for it and tell them at dinner."
+      }
+    ]
+  }
+}

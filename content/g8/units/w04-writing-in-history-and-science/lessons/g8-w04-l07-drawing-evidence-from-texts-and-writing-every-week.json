@@ -1,0 +1,167 @@
+{
+  "id": "g8-w04-l07",
+  "order": 7,
+  "title": "Drawing evidence from texts and writing every week",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["WHST.6-8.9", "WHST.6-8.10"],
+  "objective": "Your child reads an informational text about the 1854 cholera outbreak in London and draws evidence from it to support analysis, reflection and research. Then they set up a writing routine for history and science that mixes shorter time frames (a single sitting or a day or two) with an extended piece written over a week with time for reflection and revision, for a range of discipline-specific tasks, purposes and audiences.",
+  "objectiveChild": "I can draw evidence from an informational text to analyze, reflect and research, and keep a routine of short and long writing for history and science.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The reading passage about the Broad Street outbreak, copied or printed",
+    "A map for the hook that you draw on a sheet of paper",
+    "Highlighters in two colors",
+    "Lined paper",
+    "A pencil",
+    "A timer",
+    "A wall calendar or a paper two-week calendar",
+    "A folder or notebook for a writing log",
+    "10 index cards for claim cards",
+    "A bell, or a spoon and a cup"
+  ],
+  "vocabulary": [
+    {"word": "informational text", "meaning": "Writing that gives facts and explains a real topic, such as an article, a textbook chapter or a report."},
+    {"word": "evidence", "meaning": "A detail from a text that helps prove or disprove an idea."},
+    {"word": "analysis", "meaning": "Writing that explains how something works, such as how a piece of evidence supports a claim."},
+    {"word": "reflection", "meaning": "Writing that says what something means to you or what you now think about it."},
+    {"word": "extended time frame", "meaning": "Writing done over several days or weeks, with time to reflect and revise."},
+    {"word": "epidemiology", "meaning": "The science of how diseases spread through a population."},
+    {"word": "miasma", "meaning": "An old, mistaken idea that diseases spread through poisonous bad air."},
+    {"word": "cholera", "meaning": "A disease spread by water polluted with waste, which causes sudden, severe loss of water from the body."}
+  ],
+  "prerequisites": ["g8-w04-l06", "g8-r02-l01", "g8-w02-l03"],
+  "checks": [
+    {
+      "id": "g8-w04-l07-c1",
+      "prompt": "Say: 'In one paragraph, explain how Snow's evidence supported his claim that cholera spread through water. Use at least two pieces of evidence from the text. Then write one reflection sentence and one research question, each tied to a detail in the text.'",
+      "lookFor": "An analysis that uses specific evidence from the text (deaths crowded around the Broad Street pump though the whole area smelled the same; brewery and workhouse with their own wells had very few cases; the woman in Hampstead who drank Broad Street water) and explains why each supports the water idea; a reflection tied to a detail; and a research question that grows out of a sentence in the text.",
+      "ifNotYet": "Read one paragraph at a time and ask 'What did Snow find here?' Use the frame 'Snow found ___. This supports his claim because ___.' For the research question, ask 'Which sentence made you wonder?'",
+      "standards": ["WHST.6-8.9"],
+      "milestone": "Draws evidence from informational texts to support analysis, reflection and research."
+    },
+    {
+      "id": "g8-w04-l07-c2",
+      "prompt": "After two weeks, lay out the writing log and the calendar. Say: 'Show me your short pieces and your long piece. For each, tell me its task, purpose and audience, and show me what you changed in the long piece between the draft and the final copy.'",
+      "lookFor": "Several short pieces written in a single sitting or a day or two and one extended piece written over about a week, across history and science; different tasks, purposes and audiences (to record, explain, inform, argue; for self, a sibling, a grandparent, a teacher); and real revisions in the long piece after reflection or feedback.",
+      "ifNotYet": "Plan one week only: two short pieces and one longer piece due Friday, with days marked for notes, draft and revision. Look at the log together each Friday.",
+      "standards": ["WHST.6-8.10"],
+      "milestone": "Writes routinely over extended and shorter time frames for a range of discipline-specific tasks, purposes and audiences."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-w04-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Drawing evidence from texts and writing every week",
+        "instructions_parent": "Keep the passage beside your child. Items 1 to 6 draw evidence from the text; items 7 and 8 plan the writing routine. Afterward, your child starts the first piece on their calendar.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Name two pieces of evidence that support Snow's claim, and one detail from the text that the bad air idea could seem to explain.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Why did the brewery workers matter to Snow's argument? Use evidence from the text.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Nadia's history essay says: \"Removing the pump handle proved Snow was right.\" Use evidence from the text to explain why this is not strong evidence.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "More than 500 people died in about ten days. On average, about how many people died each day? Write a sentence that uses this number as evidence for how serious the outbreak was.", "answer": "lines", "lines": 2, "work": 0.5},
+          {"type": "problem", "text": "Write a two-sentence reflection: what does the story of Henry Whitehead show about how people should treat evidence that goes against what they believe?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Write one research question the passage raises but doesn't answer, and quote the detail that made you wonder.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Here is Tariq's writing for the next two weeks. Sort it into short tasks (one sitting or a day or two) and extended tasks (a week or more, with revision):\n(a) a quick write about a news article\n(b) a research report on how cities clean water\n(c) a lab notebook entry\n(d) a history essay with two drafts\n(e) an exit note after a science video", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write the plan for the long piece on your calendar: its task, purpose and audience, and what you will do on each day.", "answer": "lines", "lines": 2, "visual": {"kind": "table", "rows": [["Day", "What I will do"], ["1", ""], ["2", ""], ["3", ""], ["4", ""], ["5", ""]]}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read the passage about the Broad Street outbreak together before this game. Your child sorts details by which idea they support, picks the strongest evidence, catches weak evidence, matches writing to its purpose and sorts tasks into short and extended.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Evidence from a text can support an analysis, a reflection or a research question. And writers get better by writing often: short pieces, and longer ones with time to revise.",
+        "show": {"text": "Draw the evidence. Analyze, reflect, research. Write every week."}
+      },
+      {
+        "type": "sort",
+        "say": "Does each detail support the idea that cholera spread through water, or could it seem to fit the bad air idea?",
+        "bins": [{"text": "Supports water"}, {"text": "Could seem to fit bad air"}],
+        "items": [
+          {"text": "Deaths crowded around the Broad Street pump.", "bin": 0},
+          {"text": "London was full of foul smells.", "bin": 1},
+          {"text": "Brewery workers with their own well almost never caught cholera.", "bin": 0},
+          {"text": "A woman miles away drank Broad Street water and died.", "bin": 0},
+          {"text": "Garbage and sewage rotted in the streets.", "bin": 1},
+          {"text": "The workhouse with its own well had very few deaths.", "bin": 0}
+        ],
+        "hints": [
+          "Ask: does this detail connect the deaths to water, or only to smells?",
+          "The pump, the wells and the woman who drank the water point to water. Smells and rotting garbage are what the bad air idea pointed to."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which evidence most strongly supports Snow's claim?",
+        "options": [
+          {"text": "Snow disagreed with most doctors."},
+          {"text": "Brewery workers breathed the same air near the pump but drank from their own well, and almost none caught cholera."},
+          {"text": "Soho is a neighborhood in London."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Evidence is something found, not something believed. Which detail tests the two ideas against each other?",
+          "One choice is a belief and one is just a fact about the place. Which one shows same air, different water, different result?"
+        ],
+        "praise": "Yes. Same air, different water, almost no cholera: it separates the two ideas."
+      },
+      {
+        "type": "choose",
+        "say": "Why is the removal of the pump handle weak evidence on its own?",
+        "options": [
+          {"text": "Because the text says new cases were already falling, partly because people had fled."},
+          {"text": "Because pumps don't have handles."},
+          {"text": "Because Snow was not a real doctor."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Look at what the text says about the number of cases by then.",
+          "If cases were already dropping, could they have kept dropping anyway?"
+        ],
+        "praise": "Right. A drop that had already started can't prove the handle stopped it."
+      },
+      {
+        "type": "sort",
+        "say": "Is each piece of writing an analysis, or a reflection?",
+        "bins": [{"text": "Analysis"}, {"text": "Reflection"}],
+        "items": [
+          {"text": "The map shows deaths clustered around one pump, which bad air cannot explain.", "bin": 0},
+          {"text": "If I had been an official, the woman in Hampstead would have convinced me.", "bin": 1},
+          {"text": "The workhouse's own well explains why it had so few deaths.", "bin": 0},
+          {"text": "Whitehead's story makes me want to test my own ideas more honestly.", "bin": 1}
+        ],
+        "hints": [
+          "An analysis explains how the evidence works. A reflection says what it means to you.",
+          "Sentences with I, me or my about your own thinking are reflections. Sentences that explain the evidence are analysis."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Short task, or extended task with time to revise?",
+        "bins": [{"text": "Short: one sitting or a day or two"}, {"text": "Extended: a week or more"}],
+        "items": [
+          {"text": "A 10-minute quick write about the map", "bin": 0},
+          {"text": "A history essay with two drafts and feedback", "bin": 1},
+          {"text": "A lab notebook entry", "bin": 0},
+          {"text": "A research report on how cities clean water", "bin": 1},
+          {"text": "An exit note after a science video", "bin": 0}
+        ],
+        "hints": [
+          "Does the piece need time to come back, reread and revise?",
+          "Quick writes, notebook entries and exit notes are done in one sitting. Essays and reports with drafts take a week or more."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You drew evidence from a text for three kinds of writing and planned a real writing routine!",
+        "offscreen": "Write a three-sentence quick write about something you read today, with one piece of evidence from it. Put it in your writing log."
+      }
+    ]
+  }
+}

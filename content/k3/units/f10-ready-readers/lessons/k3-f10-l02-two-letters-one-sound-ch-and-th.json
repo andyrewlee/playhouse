@@ -1,0 +1,260 @@
+{
+  "id": "k3-f10-l02",
+  "order": 2,
+  "title": "Two letters, one sound: ch and th",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 30,
+  "standards": ["RF.K.1.b"],
+  "objective": "Your child meets two more letter teams: c and h together say /ch/ (chin, chip, chop, chat, much, such), and t and h together say /th/ (this, that, then, them, bath, math, path, moth, with). They hear where the team sound is in a word, map each team to one sound box, sorts pictures by sh, ch or th, and read simple sentences with these words. Like sh, this is a gentle 1st grade preview.",
+  "objectiveChild": "I can read ch and th words like chin, chip, bath and moth.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Letter tiles, including the sh, ch and th tiles",
+    "Sound boxes",
+    "Word cards: ship, fish, shop, dish, chin, chip, chop, much, bath, math, path, moth, thin, then, with",
+    "A small hand mirror",
+    "A toy dog",
+    "A second small toy",
+    "A mixing bowl",
+    "Ten pennies",
+    "A die"
+  ],
+  "manipulatives": [
+    "k3-pr-letter-tiles",
+    "k3-pr-sound-boxes",
+    "k3-pr-picture-cards",
+    "k3-pr-word-cards"
+  ],
+  "vocabulary": [
+    {"word": "ch", "meaning": "The train sound: ch-ch-ch, like in chin."},
+    {"word": "th", "meaning": "The sound you make with your tongue peeking out, like in bath."},
+    {"word": "digraph", "meaning": "Two letters that team up to make one sound."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f10-l02-c1",
+      "prompt": "Show the ch tile. 'What sound do these letters make together?'",
+      "lookFor": "/ch/",
+      "ifNotYet": "Move on; the book in this unit uses sh, ch and th and gives more practice. Play Train, Shh or Tongue for a minute a day.",
+      "standards": ["RF.K.1.b"],
+      "milestone": "3 of 4 correct. This is a 1st grade preview; move on even if your child is still shaky."
+    },
+    {
+      "id": "k3-f10-l02-c2",
+      "prompt": "Show the th tile. 'What sound?'",
+      "lookFor": "/th/ (buzzing or not; both are fine)",
+      "ifNotYet": "Move on; the book in this unit uses sh, ch and th and gives more practice. Play Train, Shh or Tongue for a minute a day.",
+      "standards": ["RF.K.1.b"],
+      "milestone": "3 of 4 correct. This is a 1st grade preview; move on even if your child is still shaky."
+    },
+    {
+      "id": "k3-f10-l02-c3",
+      "prompt": "Show chin. 'Read it.'",
+      "lookFor": "chin",
+      "ifNotYet": "Move on; the book in this unit uses sh, ch and th and gives more practice. Play Train, Shh or Tongue for a minute a day.",
+      "standards": ["RF.K.1.b"],
+      "milestone": "3 of 4 correct. This is a 1st grade preview; move on even if your child is still shaky."
+    },
+    {
+      "id": "k3-f10-l02-c4",
+      "prompt": "Show bath. 'Read it.'",
+      "lookFor": "bath",
+      "ifNotYet": "Move on; the book in this unit uses sh, ch and th and gives more practice. Play Train, Shh or Tongue for a minute a day.",
+      "standards": ["RF.K.1.b"],
+      "milestone": "3 of 4 correct. This is a 1st grade preview; move on even if your child is still shaky."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f10-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Two Letters, One Sound: ch and th",
+        "instructions_parent": "Read each direction to your child. For the sound boxes, they say the word slowly and write one sound in each box; the letter team goes together in one box. For the cut and sort, cut the pictures apart; they say each picture's name and glue it under sh, ch or th. For the sentence, they read it themselves.",
+        "items": [
+          {
+            "type": "trace-write",
+            "glyphs": ["ch", "ch", "th", "th"],
+            "prompt": "Trace and write. Say /ch/ and /th/."
+          },
+          {"type": "word-boxes", "picture": "chin", "boxes": 3},
+          {"type": "word-boxes", "picture": "bath", "boxes": 3},
+          {
+            "type": "cut-sort",
+            "prompt": "Say the picture's name. Glue it under the team you hear.",
+            "categories": ["sh", "ch", "th"],
+            "cards": [
+              {"picture": "ship"},
+              {"picture": "fish"},
+              {"picture": "chin"},
+              {"picture": "cheese"},
+              {"picture": "thumb"},
+              {"picture": "moth"}
+            ]
+          },
+          {"type": "read-sentence", "sentence": "Chip had a bath.", "prompt": "Read it. Draw it."}
+        ]
+      }
+    ],
+    "manipulatives": [
+      "k3-pr-letter-tiles",
+      "k3-pr-sound-boxes",
+      "k3-pr-picture-cards",
+      "k3-pr-word-cards"
+    ]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Read the word. Tap its picture.",
+        "word": "ship",
+        "options": [{"picture": "ship"}, {"picture": "sit"}, {"picture": "shell"}],
+        "answer": 0,
+        "hints": [
+          "Find the letter team first. What one sound do those two letters make?",
+          "Now slide the rest of the sounds after it. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Tap its picture.",
+        "word": "fish",
+        "options": [{"picture": "fin"}, {"picture": "fish"}, {"picture": "dish"}],
+        "answer": 1,
+        "hints": [
+          "Find the letter team first. What one sound do those two letters make?",
+          "Now slide the rest of the sounds after it. Which picture is it?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Say the word. Which team do you hear?",
+        "bins": [{"text": "sh"}, {"text": "ch"}, {"text": "th"}],
+        "items": [
+          {"picture": "ship", "bin": 0},
+          {"picture": "chin", "bin": 1},
+          {"picture": "bath", "bin": 2},
+          {"picture": "fish", "bin": 0},
+          {"picture": "chair", "bin": 1},
+          {"picture": "moth", "bin": 2}
+        ],
+        "hints": [
+          "Say the picture name. Which team do you hear: shh, a choo-choo train or a tongue peek?",
+          "Say it again slowly and feel your mouth. Which team is it?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Say the word. Which team do you hear?",
+        "bins": [{"text": "sh"}, {"text": "ch"}, {"text": "th"}],
+        "items": [
+          {"picture": "sheep", "bin": 0},
+          {"picture": "cheese", "bin": 1},
+          {"picture": "thumb", "bin": 2},
+          {"picture": "shoe", "bin": 0},
+          {"picture": "chick", "bin": 1},
+          {"picture": "teeth", "bin": 2}
+        ],
+        "hints": [
+          "Say the picture name. Which team do you hear: shh, a choo-choo train or a tongue peek?",
+          "Say it again slowly and feel your mouth. Which team is it?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the sounds. Tap the word.",
+        "parts": ["ch", "i", "n"],
+        "options": [{"picture": "chin"}, {"picture": "fin"}, {"picture": "pin"}],
+        "answer": 0,
+        "hints": [
+          "Listen again. What sound do you hear first? Which pictures start that way?",
+          "Now say the sounds faster and faster, with no stops. Which word do they make?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the sounds. Tap the word.",
+        "parts": ["b", "a", "th"],
+        "options": [{"picture": "bat"}, {"picture": "bath"}, {"picture": "bag"}],
+        "answer": 1,
+        "hints": [
+          "Listen again. What sound do you hear first? Which pictures start that way?",
+          "Now say the sounds faster and faster, with no stops. Which word do they make?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the sounds. Tap the word.",
+        "parts": ["m", "o", "th"],
+        "options": [{"picture": "mop"}, {"picture": "moth"}, {"picture": "math"}],
+        "answer": 1,
+        "hints": [
+          "Listen again. What sound do you hear first? Which pictures start that way?",
+          "Now say the sounds faster and faster, with no stops. Which word do they make?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the sounds. Tap the word.",
+        "parts": ["p", "a", "th"],
+        "options": [{"picture": "path"}, {"picture": "pan"}, {"picture": "bath"}],
+        "answer": 0,
+        "hints": [
+          "Listen again. What sound do you hear first? Which pictures start that way?",
+          "Now say the sounds faster and faster, with no stops. Which word do they make?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Tap its picture.",
+        "word": "chin",
+        "options": [{"picture": "chin"}, {"picture": "thumb"}, {"picture": "ship"}],
+        "answer": 0,
+        "hints": [
+          "Find the letter team first. What one sound do those two letters make?",
+          "Now slide the rest of the sounds after it. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Tap its picture.",
+        "word": "bath",
+        "options": [{"picture": "path"}, {"picture": "bath"}, {"picture": "moth"}],
+        "answer": 1,
+        "hints": [
+          "Find the letter team first. What one sound do those two letters make?",
+          "Now slide the rest of the sounds after it. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Quick check: find the letter team first. Read the word and tap its picture.",
+        "word": "moth",
+        "options": [{"picture": "math"}, {"picture": "fish"}, {"picture": "moth"}],
+        "answer": 2,
+        "hints": [
+          "Find the letter team first. What one sound do those two letters make?",
+          "Now slide the rest of the sounds after it. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Quick check: find the letter team first. Read the word and tap its picture.",
+        "word": "math",
+        "options": [{"picture": "math"}, {"picture": "moth"}, {"picture": "chin"}],
+        "answer": 0,
+        "hints": [
+          "Find the letter team first. What one sound do those two letters make?",
+          "Now slide the rest of the sounds after it. Which picture is it?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Train, Shh or Tongue: Say a word: chip, ship, thin, chop, shop, bath, much, fish. If your child hears /ch/, they chug their arms like a train. If they hear /sh/, they put a finger to their lips. If they hear /th/, they stick their tongue out. Speed up as they get good. Then let them call out words for you."
+      }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "id": "g4-m10",
+  "number": 10,
+  "title": "Decimals",
+  "theme": "Rename tenths as hundredths and add them, write tenths and hundredths as decimals and find them on a number line, then compare decimals by reasoning about their size, always as parts of the same whole.",
+  "lessons": ["g4-m10-l01", "g4-m10-l02", "g4-m10-l03", "g4-m10-l04", "g4-m10-l05", "g4-m10-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g4-m10-check-01",
+      "prompt": "Write 7/10 = ?/100 and ?/10 = 30/100 on paper. Say: 'Fill in the missing numbers. Show me why with a grid or coins.'",
+      "lookFor": "70 and 3, with a reason: each tenth is 10 hundredths (7 dimes are 70 pennies, or 7 columns are 70 small squares), and 30 hundredths make 3 tenths.",
+      "ifNotYet": "Revisit g4-m10-l01. Play Dime Trader (in lesson 1) for a week, saying 'one tenth is ten hundredths' at every trade, then ask this item again on a new day.",
+      "standards": ["4.NF.C.5"],
+      "lessons": ["g4-m10-l01"]
+    },
+    {
+      "id": "g4-m10-check-02",
+      "prompt": "Write 48/100, 4/10 and 4/100 on paper. Say: 'Write each one as a decimal and read it to me.'",
+      "lookFor": "0.48 (forty-eight hundredths), 0.4 (four tenths) and 0.04 (four hundredths), with each digit in the right place.",
+      "ifNotYet": "Revisit g4-m10-l03. Fill in the place value chart with coins before writing each decimal. Play Coin Chart (in lesson 3) for a week, then ask again on a new day.",
+      "standards": ["4.NF.C.6"],
+      "lessons": ["g4-m10-l03"]
+    },
+    {
+      "id": "g4-m10-check-03",
+      "prompt": "Write 0.6 and 0.52 on paper. Say: 'Write >, = or < between them, and explain how you know.'",
+      "lookFor": "0.6 > 0.52, because 0.6 has 6 tenths and 0.52 has 5 tenths, or because 0.6 = 0.60 and 60 hundredths is more than 52.",
+      "ifNotYet": "Revisit g4-m10-l05. Shade both decimals on hundredths grids side by side. Play Decimal War (in this unit's activities) for a week, then ask again on a new day.",
+      "standards": ["4.NF.C.7"],
+      "lessons": ["g4-m10-l05"]
+    },
+    {
+      "id": "g4-m10-check-04",
+      "prompt": "Write 4/10 + 35/100 on paper. Say: 'What is the sum, as one fraction? Show me your renaming step.'",
+      "lookFor": "75/100, from 4/10 = 40/100 and 40/100 + 35/100 = 75/100, with the bottom number kept at 100.",
+      "ifNotYet": "Revisit g4-m10-l02. Build the sum with dimes and pennies, then trade the dimes for pennies and count. Play Coin Grab (in lesson 2) for a week, then ask again on a new day.",
+      "standards": ["4.NF.C.5"],
+      "lessons": ["g4-m10-l02"]
+    },
+    {
+      "id": "g4-m10-check-05",
+      "prompt": "Draw a line from 0 to 1 split into tenths, and a second line from 0.2 to 0.3 split into 10 equal parts. Say: 'Put a dot at 0.7 and at 0.35 on the first line. On the second line, what decimal is at the fourth tick mark after 0.2?'",
+      "lookFor": "0.7 at the seventh tick mark, 0.35 halfway between 0.3 and 0.4, and 0.24 on the second line.",
+      "ifNotYet": "Revisit g4-m10-l04. Find each decimal on the meter stick first (70 cm, 35 cm, 24 cm), then on the paper line. Play Decimal Hop (in lesson 4) for a week, then ask again on a new day.",
+      "standards": ["4.NF.C.6"],
+      "lessons": ["g4-m10-l04"]
+    },
+    {
+      "id": "g4-m10-check-06",
+      "prompt": "Say: 'Lee ate 0.5 of a small box of crackers. Pat ate 0.4 of a big box of crackers. Lee says, I ate more, because 0.5 is greater than 0.4. Is Lee right?'",
+      "lookFor": "You can't tell from the decimals alone: the boxes are different sizes, so the decimals are parts of different wholes. Pat may have eaten more.",
+      "ifNotYet": "Revisit g4-m10-l06. Play Pizza Proof (in lesson 6), cutting slices from circles of two sizes, and ask 'What's the whole?' before every comparison for a week. Ask again on a new day.",
+      "standards": ["4.NF.C.7"],
+      "lessons": ["g4-m10-l06"]
+    },
+    {
+      "id": "g4-m10-check-07",
+      "prompt": "Say: 'A snail crawled 6/10 of a meter in the morning and 25/100 of a meter in the afternoon. How far did it crawl in all?'",
+      "lookFor": "85/100 of a meter, from 6/10 = 60/100 and 60/100 + 25/100 = 85/100, with the unit said.",
+      "ifNotYet": "Revisit g4-m10-l02. Shade the two crawls in two colors on one hundredths grid, or measure them on the meter stick (60 cm, then 25 cm more). Solve one story a day for a week, then ask again on a new day.",
+      "standards": ["4.NF.C.5"],
+      "lessons": ["g4-m10-l02"]
+    },
+    {
+      "id": "g4-m10-check-08",
+      "prompt": "Hand your child a meter stick. Say: 'A bead is 7 centimeters wide. Write its width in meters as a decimal. Then point to that decimal on the meter stick, and to 0.7 meter.'",
+      "lookFor": "0.07 meter, pointed to at 7 cm, and 0.7 meter at 70 cm, with a reason such as '7 centimeters is 7 hundredths of a meter.'",
+      "ifNotYet": "Revisit g4-m10-l03 and g4-m10-l04. Write the width as 7/100 of a meter first, then as a decimal. Play Meter Stick Match (in lesson 3) for a week, then ask again on a new day.",
+      "standards": ["4.NF.C.6"],
+      "lessons": ["g4-m10-l03", "g4-m10-l04"]
+    },
+    {
+      "id": "g4-m10-check-09",
+      "prompt": "Write 0.4, 0.04, 0.44 and 0.14 on cards. Say: 'Put these in order from least to greatest. Explain the hardest step.'",
+      "lookFor": "0.04, 0.14, 0.4, 0.44, comparing the tenths first and then the hundredths (0.4 = 0.40 < 0.44).",
+      "ifNotYet": "Revisit g4-m10-l05. Mark each decimal on the number line from 0 to 1, then read the order off the line. Order one set of four decimals a day for a week, then ask again on a new day.",
+      "standards": ["4.NF.C.7"],
+      "lessons": ["g4-m10-l05"]
+    },
+    {
+      "id": "g4-m10-check-m1",
+      "prompt": "Put down 3 dimes and 6 pennies. Say: 'Write this part of a dollar as tenths plus hundredths, then as one fraction, then as a decimal.'",
+      "lookFor": "3/10 + 6/100 = 30/100 + 6/100 = 36/100 = 0.36.",
+      "ifNotYet": "Revisit g4-m10-l02 and g4-m10-l03. Put the coins on the place value chart, rename the dimes as pennies, and write each step under the coins. Practice one handful of coins a day for a week. Try the item again in a week.",
+      "standards": ["4.NF.C.5", "4.NF.C.6"],
+      "lessons": ["g4-m10-l02", "g4-m10-l03"]
+    },
+    {
+      "id": "g4-m10-check-m2",
+      "prompt": "Say: 'Mia has 4/10 of a dollar and 5/100 of a dollar more. Ben has 0.5 of a dollar. Who has more money? Write it with >, = or < and explain.'",
+      "lookFor": "Ben: Mia has 4/10 + 5/100 = 45/100 = 0.45 of a dollar, and 0.45 < 0.5 because 0.5 = 0.50. Both amounts are parts of a dollar, so they can be compared.",
+      "ifNotYet": "Revisit g4-m10-l02 and g4-m10-l05. Build both amounts with dimes and pennies, write each as a decimal and compare. Practice one 'who has more' money story a day for a week. Try the item again in a week.",
+      "standards": ["4.NF.C.5", "4.NF.C.6", "4.NF.C.7"],
+      "lessons": ["g4-m10-l02", "g4-m10-l05"]
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "id": "g6-m02-l05",
+  "order": 5,
+  "title": "Keeping track of units when multiplying and dividing",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.RP.A.3.d", "MP2"],
+  "objective": "Your child keeps the units with the numbers when multiplying and dividing quantities. 50 miles per hour × 3 hours = 150 miles, because the hours cancel; 36 miles ÷ 3 hours = 12 miles per hour; 3 feet × 6 feet = 18 square feet. They convert rates from one unit to another (5 meters per second is 300 meters per minute; 60 miles per hour is 88 feet per second) and learn why 1 square yard is 9 square feet, not 3.",
+  "objectiveChild": "I can keep track of units when I multiply and divide, and change a rate into new units.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Painter's tape",
+    "A tape measure",
+    "A 12-inch ruler",
+    "A stopwatch or a phone timer",
+    "A calculator",
+    "Index cards and a marker",
+    "Two sizes of the same product, or a store flyer",
+    "Colored pencils",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "rate", "meaning": "A ratio that compares two quantities with different units, such as 50 miles per hour or $1.20 per pound."},
+    {"word": "per", "meaning": "For each. 50 miles per hour means 50 miles for each hour."},
+    {"word": "cancel", "meaning": "When a unit is on the top and the bottom, it divides out. Miles per hour × hours leaves just miles."},
+    {"word": "square unit", "meaning": "A unit of area: a square 1 unit on each side. 3 feet × 6 feet = 18 square feet."}
+  ],
+  "prerequisites": ["g6-m02-l04"],
+  "checks": [
+    {
+      "id": "g6-m02-l05-c1",
+      "prompt": "Say: 'A train travels at 80 kilometers per hour for 2.5 hours. How far does it go? Write the units at every step.'",
+      "lookFor": "200 kilometers. 80 km/h × 2.5 h = 200 km, and your child explains that the hours cancel, leaving kilometers.",
+      "ifNotYet": "Make a table: 1 hour and 80 km, 2 hours and 160 km, half an hour and 40 km. Ask 'What does 2.5 hours line up with?' Do one distance problem a day for a week, then ask again.",
+      "standards": ["6.RP.A.3.d", "MP2"],
+      "milestone": "All checks right on one day, with units written on every number."
+    },
+    {
+      "id": "g6-m02-l05-c2",
+      "prompt": "Say: 'A garden is 12 feet long and 9 feet wide. What is its area in square feet? In square yards?'",
+      "lookFor": "108 square feet and 12 square yards. 12 feet is 4 yards and 9 feet is 3 yards, so 4 × 3 = 12 square yards. Or 1 square yard is 3 × 3 = 9 square feet, and 108 ÷ 9 = 12.",
+      "ifNotYet": "Mark a square yard on the floor with tape and lay a ruler along it to show 3 feet by 3 feet. Ask 'How many square feet fit inside?' Ask again on a new day.",
+      "standards": ["6.RP.A.3.d"],
+      "milestone": "All checks right on one day, with units written on every number."
+    },
+    {
+      "id": "g6-m02-l05-c3",
+      "prompt": "Say: 'A cheetah can run about 30 meters per second. How many meters is that per minute? How many kilometers per hour?'",
+      "lookFor": "1,800 meters per minute (30 × 60) and 108 kilometers per hour (1,800 × 60 = 108,000 meters per hour, which is 108 kilometers).",
+      "ifNotYet": "Do one step at a time with a table: 1 second and 30 meters, 60 seconds and how many? Then 1 minute and 1,800 meters, 60 minutes and how many? Ask again on a new day.",
+      "standards": ["6.RP.A.3.d", "MP2"],
+      "milestone": "All checks right on one day, with units written on every number."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m02-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Keeping track of units when multiplying and dividing",
+        "instructions_parent": "Your child writes the units with every number and says the unit of the answer before working it out. The facts in the box are there for the problems that change units.",
+        "items": [
+          {"type": "info", "visual": {"kind": "card", "title": "Facts you may need", "text": "1 minute = 60 seconds  ·  1 hour = 60 minutes  ·  1 mile = 5,280 feet\n1 yard = 3 feet  ·  1 square yard = 9 square feet  ·  1 liter = 1,000 milliliters"}},
+          {"type": "problem", "text": "Kalani's family drives at 45 miles per hour for 4 hours. How far do they go?", "answer": "box", "box_width": 1.8, "work": 0.5},
+          {"type": "problem", "text": "A car goes 300 kilometers in 5 hours at a steady speed. What is its speed?", "answer": "box", "box_width": 1.8, "work": 0.5},
+          {"type": "problem", "text": "Gas costs $3.50 per gallon. What do 8 gallons cost?", "answer": "box", "box_width": 1.8, "work": 0.5},
+          {"type": "problem", "text": "Bilal types 96 words in 2 minutes. How many words per minute is that?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "A runner keeps a pace of 5 meters per second. How many meters per minute is that?", "answer": "box", "box_width": 1.8, "work": 0.5},
+          {"type": "problem", "text": "A toy car rolls 240 feet per minute. How many feet per second is that?", "answer": "box", "box_width": 1.8, "work": 0.5},
+          {"type": "problem", "text": "A rug is 9 feet by 6 feet. Noor says its area is 18 square yards. Find the area in square feet and in square yards.", "answer": "lines", "lines": 1, "visual": {"kind": "grid", "rows": 6, "cols": 9, "cell": 0.25, "label": "Each square is 1 square foot."}},
+          {"type": "problem", "text": "Arturo fills a washtub with a hose at 4 liters per minute. How many minutes does it take to fill 50 liters?", "answer": "box", "box_width": 1.8, "work": 0.5},
+          {"type": "problem", "text": "A faucet drips 2 milliliters every second. How many liters is that per hour?", "answer": "box", "box_width": 1.8, "work": 0.8},
+          {"type": "problem", "text": "Change 75 miles per hour to feet per second.", "answer": "box", "box_width": 1.8, "work": 1.0}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Units travel with the numbers. 50 miles per hour × 3 hours = 150 miles. The hours cancel and the answer is in miles.", "show": [{"text": "50 mi/h × 3 h"}, {"text": "= 150 mi"}]},
+      {
+        "type": "equation",
+        "say": "A car goes 50 miles each hour for 3 hours. How many miles does it go?",
+        "a": 50,
+        "b": 3,
+        "op": "×",
+        "options": [53, 150, 1500],
+        "answer": 150,
+        "hints": [
+          "Each hour adds 50 miles. How many hours are there?",
+          "3 groups of 50 miles. Count 50, 100, then one more 50."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A cyclist rides 36 miles in 3 hours at a steady speed. How many miles does the cyclist ride each hour?",
+        "a": 36,
+        "b": 3,
+        "op": "÷",
+        "options": [12, 39, 108],
+        "answer": 12,
+        "hints": [
+          "Share the 36 miles equally among the 3 hours.",
+          "What times 3 makes 36?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A worker earns 8 dollars per hour for 5 hours. What unit does the answer have?",
+        "options": [{"text": "hours"}, {"text": "dollars"}, {"text": "dollars per hour"}],
+        "answer": 1,
+        "hints": [
+          "Write it out: dollars per hour × hours. Which unit is on the top and the bottom?",
+          "The hours cancel. What unit is left?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Apples cost $1.20 per pound. What do 5 pounds of apples cost?",
+        "options": [{"text": "$6.00"}, {"text": "$6.20"}, {"text": "$4.17"}],
+        "answer": 0,
+        "hints": [
+          "Dollars per pound × pounds gives dollars. Multiply 1.20 by 5.",
+          "5 dollars and 5 groups of 20 cents. 5 × 20 cents is 100 cents, which is $1.00."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A rug is 3 feet wide and 6 feet long. What is its area?",
+        "options": [{"text": "18 feet"}, {"text": "9 square feet"}, {"text": "18 square feet"}],
+        "answer": 2,
+        "hints": [
+          "Area is length × width. What is 3 × 6?",
+          "Feet × feet makes square feet, a unit of area."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A square yard is a square 3 feet on each side. How many square feet are in 1 square yard?",
+        "options": [{"text": "3 square feet"}, {"text": "9 square feet"}, {"text": "6 square feet"}],
+        "answer": 1,
+        "hints": [
+          "Picture the square. How many 1-foot squares fit along each side?",
+          "3 rows of 3 squares. What is 3 × 3?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which speed is faster: 1 mile per minute or 50 miles per hour?",
+        "options": [{"text": "1 mile per minute"}, {"text": "50 miles per hour"}],
+        "answer": 0,
+        "hints": [
+          "Change 1 mile per minute to miles per hour. How many minutes are in an hour?",
+          "1 mile each minute for 60 minutes is 60 miles per hour. Compare 60 with 50."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You kept track of units: rates times time give distance, and feet times feet give square feet.",
+        "offscreen": "Time yourself walking 10 meters. Work out your speed in meters per second, then in meters per minute."
+      }
+    ]
+  }
+}

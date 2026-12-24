@@ -1,0 +1,136 @@
+{
+  "id": "k1-u06-m3",
+  "order": 3,
+  "title": "Same Number?",
+  "strand": "math",
+  "domain": "comparing",
+  "week": 23,
+  "standards": ["K.CC.C.6"],
+  "skills": ["cc-compare-groups"],
+  "foundations": ["P-MATH 4"],
+  "objective": "Picks the group with more when groups clearly differ, and matches one to one with your help to check.",
+  "objectiveChild": "Which garage has more cars? Let's look, then match them up to check!",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "6 toy cars or counters (to print)",
+    "more-fewer cards (to print)",
+    "6 paper \"garages\"",
+    "5 counters or buttons for stars",
+    "a sheet of paper",
+    "4 feeling faces",
+    "the Cars and Garages page (to print)"
+  ],
+  "manipulatives": ["counters", "more-fewer-cards"],
+  "vocabulary": ["more", "fewer", "same", "match", "left over"],
+  "review": ["k1-u04-m2"],
+  "prerequisites": ["k1-u04-m2"],
+  "checks": [
+    {
+      "id": "k1-u06-m3-check",
+      "prompt": "In a review session next week, set out three pairs of groups: 2 and 5, 6 and 2, 1 and 4. For each, ask Which has more?",
+      "lookFor": "your child points to the group with more in at least 2 of the 3 pairs, with no help.",
+      "ifNotYet": "Not yet looks like: your child picks at random or always picks the same side. If not yet, play Parking Night with huge differences (1 and 5) for a few days. The skill is secure only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.",
+      "standards": ["K.CC.C.6"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u06-m3.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Cars and Garages",
+        "skill_ids": ["cc-compare-groups"],
+        "instruction_for_parent": "Ask: Which side has more cars? Your child points. Then put one counter on each car and slide each into a garage together. No writing.",
+        "layout": "pairs",
+        "items": [
+          {
+            "pictures": ["car", "car"],
+            "counts": [2, 5],
+            "answer": "5",
+            "task": "point to more, then match together"
+          },
+          {
+            "pictures": ["bus", "bus"],
+            "counts": [6, 2],
+            "answer": "6",
+            "task": "point to more, then match together"
+          },
+          {
+            "pictures": ["boat", "boat"],
+            "counts": [1, 4],
+            "answer": "4",
+            "task": "point to more, then match together"
+          },
+          {
+            "pictures": ["truck", "truck"],
+            "counts": [3, 3],
+            "answer": "same",
+            "task": "match together: same!"
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. Today: which group has more? Show their 2 cars and 5 cars first.",
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Which has more cars?",
+        "hints": [
+          "Hmm, let's look again.",
+          "Look at both groups. Which has lots?",
+          "This group has more. Tap it."
+        ],
+        "praise": "You found the group with more cars.",
+        "parentCard": "Ask: How do you know?",
+        "options": [{"picture": "cars-5"}, {"picture": "cars-2"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Which has more boats?",
+        "hints": [
+          "Hmm, let's look again.",
+          "One boat here. Lots of boats there.",
+          "These boats are more. Tap them."
+        ],
+        "praise": "More boats! You looked carefully.",
+        "parentCard": "Ask: Which one has fewer?",
+        "options": [{"picture": "boats-1"}, {"picture": "boats-4"}],
+        "answer": 1
+      },
+      {
+        "type": "show",
+        "say": "One car in each garage. Look, empty garages!",
+        "hints": [
+          "Let's watch again.",
+          "Each car gets one garage.",
+          "Empty garages mean fewer cars."
+        ],
+        "praise": "Matching shows which has more.",
+        "parentCard": "Point to each car and its garage.",
+        "show": {"picture": "cars-garages-match"}
+      },
+      {
+        "type": "choose",
+        "say": "Help park the car in its garage.",
+        "hints": [
+          "Hmm, where does the car sleep?",
+          "The garage is right here.",
+          "Drag the car here, into the garage."
+        ],
+        "praise": "One car, one garage. You parked it.",
+        "parentCard": "Say together: one car in each garage.",
+        "options": [{"picture": "car"}, {"picture": "garage"}],
+        "answer": 1
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's park real cars in garages.",
+        "offscreen": "Parking Night"
+      }
+    ]
+  }
+}

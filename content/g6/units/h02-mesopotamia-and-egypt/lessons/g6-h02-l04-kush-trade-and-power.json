@@ -1,0 +1,133 @@
+{
+  "id": "g6-h02-l04",
+  "order": 4,
+  "title": "Kush, trade and power",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.Geo.11.6-8", "D2.His.4.6-8"],
+  "objective": "Your child maps what Egypt, Kush and their neighbors had and wanted, explains how the land shaped trade along the Nile, and compares how Egyptians and Kushites saw the same events.",
+  "objectiveChild": "I can explain how land shapes trade, and why two peoples can tell the same story differently.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A large sheet of paper and colored pencils",
+    "5 name cards and 12 goods cards",
+    "20 small counters or coins",
+    "A die",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "Kush", "meaning": "An African kingdom on the Nile, south of Egypt, in what is now Sudan." },
+    { "word": "cataract", "meaning": "A stretch of rocks and rapids where boats can't easily pass." },
+    { "word": "trade", "meaning": "Swapping goods or services, or buying and selling them." },
+    { "word": "perspective", "meaning": "How a person sees things, shaped by where they stand, what they believe and what they want." },
+    { "word": "siege", "meaning": "Surrounding a city with an army until it gives in." }
+  ],
+  "prerequisites": ["g6-h02-l03"],
+  "checks": [
+    {
+      "id": "g6-h02-l04-c1",
+      "prompt": "Say: 'Egypt sent grain and linen south, and gold and ivory came north. What does the land have to do with that? What would happen if a second road went round Kush?'",
+      "lookFor": "Links goods to land, such as river mud for grain and flax, and gold in Kush's desert, and sees that Kush would lose some of its power as the go-between.",
+      "ifNotYet": "Take three foods from the cupboard and ask what kind of land each one needs. Then lay out the name cards and draw two arrows.",
+      "standards": ["D2.Geo.11.6-8"],
+      "milestone": "Explains trade between places by what each land provides."
+    },
+    {
+      "id": "g6-h02-l04-c2",
+      "prompt": "Say: 'Tell me about Piye's march north as he saw it, then as a baker in a city he surrounded might have. What shaped each view?'",
+      "lookFor": "Piye: chosen by Amun, putting Egypt right. Baker: hunger, fear, a foreign army. Names more than one thing that shaped each view, such as belief, job, land or loss.",
+      "ifNotYet": "Pick a family event and tell it as two different people. List what each one gained, lost and cared about.",
+      "standards": ["D2.His.4.6-8"],
+      "milestone": "Explains several things that shaped a person's view in the past."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-h02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Kush, trade and power",
+        "instructions_parent": "Put the map, the two voices and the passage away first. In 7, check that every arrow says what is moving.",
+        "items": [
+          { "type": "problem", "text": "Where was Kush? What is a cataract?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name two things that Egypt wanted from Kush or from beyond it. Why couldn't Egypt get them at home?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Why do places with different land often trade more than places with the same land?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Number these from first (1) to last (4):\n___ Piye rules in Egypt\n___ Egypt burns Kerma\n___ Kush and Egypt trade in the pyramid age\n___ Kush fights Rome", "answer": "none" },
+          { "type": "problem", "text": "An Egyptian king's stone says that \"not one\" of the people of Kush was left. What evidence shows that this was boasting? Why might he say it?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Give two different things that may have shaped how Piye saw Egypt.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "The made-up island of Vell has the only salt for 300 km. Its neighbors are Brun, with fish and no fuel, and Hask, with forests and hungry people. Draw a trade map with labeled arrows. Then say what might happen to Vell if Hask finds its own salt.", "answer": "space", "space": 2.4 },
+          { "type": "problem", "text": "The Romans wrote about their war with Kush. The people of Kush buried the emperor's head under a step. Which tells us more about how Kush saw Rome? Explain.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "South of Egypt, past the rapids, lay the kingdom of Kush. What do you remember about it?", "show": [{ "text": "gold" }, { "text": "ivory" }, { "text": "the Nile" }] },
+      {
+        "type": "choose",
+        "say": "Why could Kush grow rich from ivory, even if most of the elephants lived farther south?",
+        "options": [
+          { "text": "It painted the ivory gold" },
+          { "text": "Goods from the south passed through its land" },
+          { "text": "Egypt gave it ivory for free" }
+        ],
+        "answer": 1,
+        "hints": ["Where did Kush lie between the southern lands and Egypt?", "Being in the middle of a route can be worth as much as owning the goods."]
+      },
+      {
+        "type": "sort",
+        "say": "Which way did most of these goods move along the Nile?",
+        "bins": [{ "text": "North to Egypt" }, { "text": "South to Kush" }],
+        "items": [
+          { "text": "gold", "bin": 0 },
+          { "text": "linen cloth", "bin": 1 },
+          { "text": "ebony wood", "bin": 0 },
+          { "text": "papyrus", "bin": 1 }
+        ],
+        "hints": ["Which of these come from Egypt's wet river land?", "Flax for linen and papyrus grew by the river in Egypt. Gold and ebony came from the south."]
+      },
+      {
+        "type": "order",
+        "say": "Put these in order, earliest first.",
+        "items": [{ "text": "Kerma trades with Egypt" }, { "text": "Egypt conquers Kush" }, { "text": "Kings of Kush rule Egypt" }],
+        "hints": ["Would Egypt know about Kush's gold before or after they traded?", "First partners, then conquered, then Piye turned the story round."]
+      },
+      {
+        "type": "choose",
+        "say": "A king's stone says he wiped out all his enemies, but they were still there 700 years later. What does the stone tell us best?",
+        "options": [
+          { "text": "How the king wanted to be seen" },
+          { "text": "Exactly how many people died" },
+          { "text": "What his enemies thought" }
+        ],
+        "answer": 0,
+        "hints": ["Who paid for the stone?", "Kings used stones to look mighty. Check the numbers somewhere else."]
+      },
+      {
+        "type": "choose",
+        "say": "Two islands both have fish, salt and nothing else. A third has only timber. Which trade is most likely?",
+        "options": [
+          { "text": "Fish for fish, between the first two" },
+          { "text": "Nobody will trade" },
+          { "text": "Fish and salt for timber" }
+        ],
+        "answer": 2,
+        "hints": ["Would you swap something for the very same thing?", "Trade follows differences. Who has what the others lack?"]
+      },
+      {
+        "type": "choose",
+        "say": "People in Kush buried a Roman emperor's bronze head beneath a doorstep. What did that most likely say?",
+        "options": [
+          { "text": "We trample on your power" },
+          { "text": "We worship you" },
+          { "text": "Please send more statues" }
+        ],
+        "answer": 0,
+        "hints": ["What happens to a doorstep all day long?", "Everyone who came in walked over him."]
+      },
+      { "type": "done", "say": "You can hear two sides of a story, and one of them was told in stone!", "offscreen": "Find where three things in your kitchen came from. What did each place have that yours doesn't?" }
+    ]
+  }
+}

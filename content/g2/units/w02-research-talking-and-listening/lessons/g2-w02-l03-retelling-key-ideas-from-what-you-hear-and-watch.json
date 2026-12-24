@@ -1,0 +1,167 @@
+{
+  "id": "g2-w02-l03",
+  "order": 3,
+  "title": "Retelling key ideas from what you hear and watch",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["SL.2.2", "SL.2.3"],
+  "objective": "Your child listens to a text read aloud and to information that comes another way, such as an audio guide or a short video, and retells or describes the key ideas and the details that go with them, in order and in their own words. Your child also asks the speaker questions to clear up a point, gather more information or understand the topic more deeply.",
+  "objectiveChild": "I can tell back the big ideas and important details from something I heard or watched, and ask questions to learn more.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The text The Clever Octopus in this lesson, copied or printed",
+    "The question cards from lesson 2",
+    "5 sticky notes",
+    "A pencil",
+    "A kitchen timer or a phone timer",
+    "A phone or tablet for a short nature video you choose, or the audio guide script in this lesson"
+  ],
+  "vocabulary": [
+    {"word": "key idea", "meaning": "The big, most important point a text or speaker is making."},
+    {"word": "detail", "meaning": "A smaller piece of information that tells more about the key idea."},
+    {"word": "retell", "meaning": "To tell back the important parts in your own words, in order."},
+    {"word": "media", "meaning": "Ways information comes to us besides a book, like videos, audio, radio and pictures."},
+    {"word": "sucker", "meaning": "A round, sticky cup on an octopus's arm that holds on to things."}
+  ],
+  "prerequisites": ["g2-w02-l02", "g2-r02-l01"],
+  "checks": [
+    {
+      "id": "g2-w02-l03-c1",
+      "prompt": "After reading The Clever Octopus aloud once, say: 'Retell it for someone who didn't hear it. What is the big idea, and what details tell about it?'",
+      "lookFor": "The key idea (an octopus's body helps it hide, escape and find food) and at least three details from the text, such as changing color, squirting ink and using suckers, in the child's own words.",
+      "ifNotYet": "Read one paragraph at a time and let your child put a sticky note with one or two words after each, then retell from the notes.",
+      "standards": ["SL.2.2"],
+      "milestone": "Retells the key idea and three details of a text read aloud."
+    },
+    {
+      "id": "g2-w02-l03-c2",
+      "prompt": "Read the sea otter audio guide aloud, or watch a short nature video you chose together. Ask: 'What did you learn? Tell me the key ideas.'",
+      "lookFor": "Two or more key ideas or details from the audio or video, such as thick fur keeps sea otters warm and they crack shells with a rock, told in order and in sentences.",
+      "ifNotYet": "Watch or listen again in two short parts, and after each part ask 'What was that part about?' before you go on.",
+      "standards": ["SL.2.2"],
+      "milestone": "Describes key ideas and details from information presented by audio or video."
+    },
+    {
+      "id": "g2-w02-l03-c3",
+      "prompt": "Be the octopus expert. Say: 'An octopus has three hearts and blue blood.' Ask: 'What questions do you have?' Answer each one briefly, then ask: 'What is one thing you learned from my answers?'",
+      "lookFor": "At least two questions that gather more information or go deeper, such as 'Why does it need three hearts?' or 'Why is its blood blue?', and one new fact told back.",
+      "ifNotYet": "Hand your child the find-out-more and go-deeper cards and start the questions together: 'Why...?' 'How...?'",
+      "standards": ["SL.2.3"],
+      "milestone": "Asks a speaker questions to learn more and tells back what was learned."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-w02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Retelling key ideas from what you hear and watch",
+        "instructions_parent": "Read The Clever Octopus aloud again first from your guide; your child listens without the text. Read each item aloud and let your child answer out loud, then tick Done.",
+        "items": [
+          {"type": "oral", "text": "What is The Clever Octopus mostly about?"},
+          {"type": "oral", "text": "Why can an octopus squeeze into small spaces?"},
+          {"type": "oral", "text": "What do the suckers do? Name two things."},
+          {"type": "oral", "text": "Tell the octopus's escape in order, from first to last."},
+          {"type": "oral", "text": "Name one surprise about the inside of an octopus."},
+          {"type": "oral", "text": "Retell the whole text in your own words, without the sticky notes. Start with the key idea."},
+          {"type": "oral", "text": "Your cousin Hana missed the aquarium visit. Listen to the sea otter guide again, then tell Hana the key idea and two details."},
+          {"type": "oral", "text": "I'm the sea otter guide. Ask me one question that would help you understand sea otters better."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read The Clever Octopus aloud before this game. Your child finds the key idea, answers questions about details, puts events in order, and listens to an audio guide.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "When you retell, you tell the key idea first, then the important details, in your own words.",
+        "show": {"picture": "octopus"}
+      },
+      {
+        "type": "story",
+        "say": "Listen to some facts about octopuses.",
+        "pages": [
+          {"say": "An octopus has a soft body, eight arms and no bones, so it can squeeze into tiny spaces.", "picture": "octopus"},
+          {"say": "To hide, an octopus can change the color of its skin to match the rocks.", "picture": "rock"},
+          {"say": "It uses the suckers on its arms to grab food, like a crab.", "picture": "crab"}
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is the text The Clever Octopus mostly about?",
+        "options": [{"text": "How an octopus's body helps it hide, escape and find food"}, {"text": "How people catch fish"}, {"text": "Why the sea is salty"}],
+        "answer": 0,
+        "hints": [
+          "The key idea is the big point. What did every part of the text tell about?",
+          "Every part was about the octopus's body. Which choice talks about that?"
+        ],
+        "praise": "Yes. That is the key idea. The details all tell about it."
+      },
+      {
+        "type": "choose",
+        "say": "How does an octopus hide from a hungry fish?",
+        "options": [{"text": "It builds a nest of sticks."}, {"text": "It changes the color of its skin."}, {"text": "It climbs a tree."}],
+        "answer": 1,
+        "hints": [
+          "Think about the part about hiding.",
+          "It matches the rocks around it. How could it do that?"
+        ],
+        "praise": "Right. It changes color to match what is around it."
+      },
+      {
+        "type": "order",
+        "say": "Put the octopus's escape in order, the way the text told it.",
+        "items": [
+          {"text": "A hungry fish swims close."},
+          {"text": "The octopus changes color to hide."},
+          {"text": "The fish still finds it."},
+          {"text": "The octopus squirts ink and jets away."}
+        ],
+        "hints": [
+          "What has to happen before the octopus needs to hide?",
+          "The ink is the octopus's last trick. Where does it go?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "An audio guide says, 'Sea otters have very thick fur. It keeps them warm in cold ocean water.' What key detail did you hear?",
+        "options": [{"text": "Sea otters live in warm ponds."}, {"text": "Sea otters have no fur."}, {"text": "Thick fur keeps sea otters warm in cold water."}],
+        "answer": 2,
+        "hints": [
+          "What did the guide say about the fur?",
+          "The guide said the water is cold. What keeps the otters warm?"
+        ],
+        "praise": "Yes. You listened for the key detail in the audio guide."
+      },
+      {
+        "type": "choose",
+        "say": "The octopus expert says, 'An octopus has three hearts.' Which question would help you understand more?",
+        "options": [{"text": "Why does an octopus need three hearts?"}, {"text": "Do you like the color green?"}, {"text": "Can we go home now?"}],
+        "answer": 0,
+        "hints": [
+          "Your question should be about what the expert just said.",
+          "Which question asks why about the hearts?"
+        ],
+        "praise": "Great question. It digs deeper into what the speaker said."
+      },
+      {
+        "type": "choose",
+        "say": "Your friend missed the octopus text. Which retelling is best?",
+        "options": [{"text": "Octopuses are cool. The end."}, {"text": "An octopus's body helps it survive. It changes color to hide, squirts ink to escape and grabs food with its suckers."}, {"text": "There was a fish, and something happened, and it was blue."}],
+        "answer": 1,
+        "hints": [
+          "A good retelling has the key idea and details.",
+          "Which one names three things the octopus does?"
+        ],
+        "praise": "Yes. It has the key idea and three details, in your own words."
+      },
+      {
+        "type": "done",
+        "say": "You retold key ideas and asked questions to learn more!",
+        "offscreen": "Watch a short nature video with a grown-up, then retell the key idea and two details."
+      }
+    ]
+  }
+}

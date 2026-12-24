@@ -1,0 +1,146 @@
+{
+  "id": "g3-w03-l07",
+  "order": 7,
+  "title": "Recording a reading with pictures",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["SL.3.5", "SL.3.4"],
+  "objective": "With your help, your child makes an engaging audio recording of a poem or a story, reading it smoothly, with expression and at a pace listeners can follow, and adds a visual display, such as drawings or a chart, where it helps show important facts or details. Your child also records their research report from lesson 6 with a picture or chart that makes its facts clearer, and keeps private information out of the recording.",
+  "objectiveChild": "I can record a poem, a story or my report, reading smoothly at a good pace, and add pictures that help my listeners.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The poem The Rain Parade in this lesson, copied or printed in large type",
+    "A phone, tablet or computer that can record sound, used with a grown-up",
+    "A pencil",
+    "Drawing paper",
+    "Colored pencils or markers",
+    "Your child's research report cards from lesson 6",
+    "A quiet room",
+    "A story your child wrote in an earlier unit, or a favorite short poem, for day 2"
+  ],
+  "vocabulary": [
+    {"word": "recording", "meaning": "Sound saved on a device so people can listen to it later."},
+    {"word": "fluent", "meaning": "Reading smoothly, without stopping and starting, so it sounds like talking."},
+    {"word": "expression", "meaning": "Changing your voice to show feelings and meaning, such as soft, loud, excited or slow."},
+    {"word": "engaging", "meaning": "Interesting enough that people want to keep listening."},
+    {"word": "visual display", "meaning": "Pictures, drawings, charts or photos that you show along with what you say."},
+    {"word": "private information", "meaning": "Things about you that strangers shouldn't know, such as your full name, address, school or passwords."}
+  ],
+  "prerequisites": ["g3-w03-l06", "g3-f01-l07"],
+  "checks": [
+    {
+      "id": "g3-w03-l07-c1",
+      "prompt": "Say: 'Choose a short poem or a story you wrote. Practice it, then record it with me. Make two or three pictures to show while people listen.' Listen to the recording together.",
+      "lookFor": "A recording read smoothly with few stops, with expression that fits the words, at a pace a listener can follow; pictures that show something important from the poem or story; and no private information in the recording.",
+      "ifNotYet": "Practice one stanza or paragraph at a time, reading it three times before recording. Echo read: you read a line with expression, and your child reads it back the same way. Record one part at a time.",
+      "standards": ["SL.3.5"],
+      "milestone": "Records a poem or story fluently at an understandable pace, with a visual display that helps."
+    },
+    {
+      "id": "g3-w03-l07-c2",
+      "prompt": "Say: 'Record your research report. Choose one picture or chart that makes your most important fact clearer, and say when to look at it.' Listen to the recording together.",
+      "lookFor": "A recorded report that names the topic, shares facts and descriptive details that fit, and sums up, spoken clearly at a steady pace; and a visual, such as a labeled drawing or a chart, that matches what is said and is named in the recording ('Look at my chart').",
+      "ifNotYet": "Record the opening and one card first. Listen together and ask 'Could a listener who has never met you understand this?' Choose the visual by asking 'Which fact is easier to show than to say?'",
+      "standards": ["SL.3.4", "SL.3.5"],
+      "milestone": "Records the report clearly at an understandable pace with a visual display that emphasizes a key fact."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-w03-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Recording a reading with pictures",
+        "instructions_parent": "Reread The Rain Parade together. Your child writes short answers for 1 to 4; for 5 to 8 they need a recording device, paper for two pictures and their report from lesson 6, and you listen with them.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Aroha wants her recording to be fun to listen to. Name three things that help.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why should you practice reading aloud before you record?", "answer": "lines", "lines": 2},
+          {"type": "choice", "text": "Yuki is recording The Rain Parade for her grandpa. Which picture should she hold up? Why?", "choices": ["(a) puddles with a robin hiding", "(b) a snowman"]},
+          {"type": "problem", "text": "Hemi is about to record a poem for his aunt. What should he say at the start? What should he leave out?", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "Choose a story you wrote in an earlier unit or a favorite short poem. Practice it aloud three times, then record it."},
+          {"type": "oral", "text": "Make two pictures to show with the recording, and say when to show each one."},
+          {"type": "oral", "text": "Record your research report from lesson 6. Choose one picture or chart that makes your most important fact clearer, and say \"Look at my chart\" (or picture) at the right moment."},
+          {"type": "oral", "text": "Listen to both recordings. Tell one thing you did well and one thing you'd change next time."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "parentIntro": "Read The Rain Parade together before this game. Your child picks what makes a recording engaging, how to get ready, a visual that helps, what to say at the start of a recording, and sorts things that help or hurt a recording.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A great recording is read smoothly, with expression, at a pace listeners can follow. Pictures can help listeners see the important parts.",
+        "show": {"text": "Smooth. Expression. Steady pace. Pictures."}
+      },
+      {
+        "type": "choose",
+        "say": "Which reading would make the most engaging recording of a poem?",
+        "options": [{"text": "Reading every word in the same flat voice"}, {"text": "Reading as fast as you can"}, {"text": "Reading smoothly, with expression, at a pace listeners can follow"}],
+        "answer": 2,
+        "hints": [
+          "Engaging means listeners want to keep listening. Which reading sounds alive?",
+          "One is too flat and one is too fast. Which one is smooth and just right?"
+        ],
+        "praise": "Yes! Smooth reading with expression keeps listeners listening."
+      },
+      {
+        "type": "choose",
+        "say": "What should you do before you record a poem?",
+        "options": [{"text": "Practice reading it aloud two or three times."}, {"text": "Record it without looking at it first."}, {"text": "Read it silently once and start."}],
+        "answer": 0,
+        "hints": [
+          "Reading smoothly takes practice. Which choice gets your voice ready?",
+          "Which one has you read it out loud more than once?"
+        ],
+        "praise": "Right. Practice out loud is how readers get smooth and sure."
+      },
+      {
+        "type": "choose",
+        "say": "Your recorded report says how many tomatoes, bowls of beans and carrots a garden grew. Which visual display would help listeners most?",
+        "options": [{"text": "A chart or bar graph of what the family picked"}, {"text": "A picture of a race car"}, {"text": "A blank page"}],
+        "answer": 0,
+        "hints": [
+          "A visual display should show something from the report. What is the report about?",
+          "Numbers are easier to see than to hear. Which choice shows the numbers?"
+        ],
+        "praise": "Yes. A chart lets listeners see the numbers they hear."
+      },
+      {
+        "type": "choose",
+        "say": "Your recording will be shared with family. What should you say at the start?",
+        "options": [{"text": "Your full name, your school and your street address"}, {"text": "Your first name and the title of your poem"}, {"text": "Your password"}],
+        "answer": 1,
+        "hints": [
+          "Recordings can be passed on to other people. Which choice keeps private information private?",
+          "Full names, addresses, schools and passwords are private. Which one has none of those?"
+        ],
+        "praise": "Right. Your first name and the title are plenty, and a grown-up decides who hears it."
+      },
+      {
+        "type": "sort",
+        "say": "Does it help a recording, or hurt it?",
+        "bins": [{"text": "Helps"}, {"text": "Hurts"}],
+        "items": [
+          {"text": "Reading at a steady pace", "bin": 0},
+          {"text": "Recording in a quiet room", "bin": 0},
+          {"text": "Practicing first", "bin": 0},
+          {"text": "The TV on in the background", "bin": 1},
+          {"text": "Mumbling the hard words", "bin": 1},
+          {"text": "Rushing to the end", "bin": 1}
+        ],
+        "hints": [
+          "Would it make the recording easier or harder for a listener to hear and follow?",
+          "Noise, mumbling and rushing make words hard to hear. What about the others?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You know how to make a recording that people will love to hear!",
+        "offscreen": "Read one stanza of a poem aloud three times, a little smoother each time."
+      }
+    ]
+  }
+}

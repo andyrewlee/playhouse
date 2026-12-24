@@ -1,0 +1,124 @@
+{
+  "id": "k3-s02-l01",
+  "order": 1,
+  "title": "Our weather chart",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["K-ESS2-1"],
+  "objective": "Your child checks the sky, the air, the wind and the ground, records the day's weather with a picture, and adds to the chart every day for two weeks. They use it to say what came most often and to notice a pattern.",
+  "objectiveChild": "I can find out what the weather is, put it on a chart and tell what I notice.",
+  "durationMin": 19,
+  "sessions": 2,
+  "materials": [
+    "A big sheet of paper with 14 boxes",
+    "Crayons",
+    "A strip of ribbon or tissue paper",
+    "A spoon or stick",
+    "Tape",
+    "A stuffed animal",
+    "A few clothes that are wrong for today's weather",
+    "A die"
+  ],
+  "vocabulary": [
+    { "word": "weather", "meaning": "What the air outside is like right now." },
+    { "word": "chart", "meaning": "A picture that keeps track of things in order." },
+    { "word": "pattern", "meaning": "Something that happens again and again." }
+  ],
+  "prerequisites": ["k3-s01-l02"],
+  "checks": [
+    {
+      "id": "k3-s02-l01-c1",
+      "prompt": "Open the door together. Say: 'You're the weather reporter. Tell me about today's weather. How do you know?'",
+      "lookFor": "Tells at least two things, such as cold and windy, and says what they saw or felt.",
+      "ifNotYet": "Ask about one sense at a time: 'What do your cheeks feel? What is the ribbon doing?' Do it at the same time every day for a week.",
+      "standards": ["K-ESS2-1"],
+      "milestone": "Watches and records the weather and finds a pattern."
+    },
+    {
+      "id": "k3-s02-l01-c2",
+      "prompt": "After at least a week of boxes, stand at the chart. Say: 'What kind of weather did we have most? What else do you notice?'",
+      "lookFor": "Counts or compares and names the one that came most, or finds another pattern, such as rain two days in a row.",
+      "ifNotYet": "Put a button on every sunny box, then a bean on every cloudy one. Line up the buttons and beans side by side and ask which has more.",
+      "standards": ["K-ESS2-1"],
+      "milestone": "Watches and records the weather and finds a pattern."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-s02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Our weather chart",
+        "instructions_parent": "Read each one aloud. For numbers 2 and 3, read the days with your child first, pointing to each box. Look out of the window together before number 4.",
+        "items": [
+          { "type": "oral", "text": "Tell me three things we can check to find out the weather." },
+          { "type": "choice", "text": "Look at Mia's chart. Which kind of weather came the most?", "choices": ["sunny", "cloudy", "rainy"], "visual": { "kind": "figure", "width": 6, "height": 1.55, "shapes": [
+            { "rect": [0.1, 0.05, 1.12, 1.1] }, { "rect": [1.22, 0.05, 1.12, 1.1] }, { "rect": [2.34, 0.05, 1.12, 1.1] }, { "rect": [3.46, 0.05, 1.12, 1.1] }, { "rect": [4.58, 0.05, 1.12, 1.1] },
+            { "text": "Mon", "at": [0.66, 1.27], "size": 13, "align": "center" }, { "text": "Tue", "at": [1.78, 1.27], "size": 13, "align": "center" }, { "text": "Wed", "at": [2.9, 1.27], "size": 13, "align": "center" }, { "text": "Thu", "at": [4.02, 1.27], "size": 13, "align": "center" }, { "text": "Fri", "at": [5.14, 1.27], "size": 13, "align": "center" },
+            { "line": [0.66, 0.15, 0.66, 1.05], "width": 2 }, { "line": [0.21, 0.6, 1.11, 0.6], "width": 2 }, { "line": [0.35, 0.29, 0.97, 0.91], "width": 2 }, { "line": [0.35, 0.91, 0.97, 0.29], "width": 2 }, { "circle": [0.66, 0.6, 0.25], "fill": "yellow" },
+            { "line": [1.78, 0.15, 1.78, 1.05], "width": 2 }, { "line": [1.33, 0.6, 2.23, 0.6], "width": 2 }, { "line": [1.47, 0.29, 2.09, 0.91], "width": 2 }, { "line": [1.47, 0.91, 2.09, 0.29], "width": 2 }, { "circle": [1.78, 0.6, 0.25], "fill": "yellow" },
+            { "circle": [2.65, 0.72, 0.17], "fill": "gray" }, { "circle": [2.9, 0.79, 0.22], "fill": "gray" }, { "circle": [3.15, 0.72, 0.17], "fill": "gray" }, { "line": [2.65, 0.45, 2.6, 0.2], "width": 2.5 }, { "line": [2.9, 0.45, 2.85, 0.2], "width": 2.5 }, { "line": [3.15, 0.45, 3.1, 0.2], "width": 2.5 },
+            { "circle": [3.77, 0.55, 0.19], "fill": "light" }, { "circle": [4.02, 0.63, 0.25], "fill": "light" }, { "circle": [4.27, 0.55, 0.19], "fill": "light" },
+            { "line": [5.14, 0.15, 5.14, 1.05], "width": 2 }, { "line": [4.69, 0.6, 5.59, 0.6], "width": 2 }, { "line": [4.83, 0.29, 5.45, 0.91], "width": 2 }, { "line": [4.83, 0.91, 5.45, 0.29], "width": 2 }, { "circle": [5.14, 0.6, 0.25], "fill": "yellow" } ] } },
+          { "type": "problem", "text": "How many rainy days did Mia have?", "answer": "box" },
+          { "type": "problem", "text": "Draw today's weather. Draw yourself in the right clothes for it.", "answer": "space", "space": 1.6 },
+          { "type": "choice", "text": "On Monday, Tuesday and Wednesday it was cold in the morning and warmer in the afternoon. What do you think Thursday afternoon will be like? Why?", "choices": ["warmer than the morning", "colder than the morning"] }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 5,
+    "screens": [
+      { "type": "show", "say": "Weather is what the air outside is like today.", "show": [{ "picture": "sun" }, { "picture": "cloud" }, { "picture": "rain" }, { "picture": "wind" }] },
+      {
+        "type": "choose",
+        "say": "The ribbon is flying out sideways. What is the weather doing?",
+        "options": [{ "picture": "sun" }, { "picture": "snowflake" }, { "picture": "wind" }],
+        "answer": 2,
+        "hints": ["What can push a ribbon?", "Moving air pushed it. Which picture shows moving air?"]
+      },
+      {
+        "type": "choose",
+        "say": "It is cold and snow is falling. Which hat should you wear?",
+        "options": [{ "picture": "hat-winter" }, { "picture": "crown" }, { "picture": "chef" }],
+        "answer": 0,
+        "hints": ["Which one keeps your ears warm?", "Look for the warm, woolly hat."]
+      },
+      {
+        "type": "choose",
+        "say": "Here is a weather chart: sun, sun, rain, sun. Which weather came the most?",
+        "options": [{ "picture": "rain" }, { "picture": "sun" }],
+        "answer": 1,
+        "hints": ["How many rainy days were there? How many sunny days?", "One rain and three suns. Which is more?"]
+      },
+      {
+        "type": "choose",
+        "say": "You guessed sunny, but it rained. What do you draw on your weather chart?",
+        "options": [{ "picture": "rain" }, { "picture": "sun" }],
+        "answer": 0,
+        "hints": ["Does the chart show what you guessed or what happened?", "What really came down from the sky?"]
+      },
+      {
+        "type": "choose",
+        "say": "Most days, when is it warmer outside?",
+        "options": [{ "text": "early in the morning" }, { "text": "in the afternoon" }],
+        "answer": 1,
+        "hints": ["When has the sun been shining longer?", "Think of a day when you took off your jacket. Was it early or later?"]
+      },
+      {
+        "type": "sort",
+        "say": "Is it about the weather, or not?",
+        "bins": [{ "text": "Weather" }, { "text": "Not weather" }],
+        "items": [
+          { "picture": "rain", "bin": 0 },
+          { "picture": "bike", "bin": 1 },
+          { "picture": "wind", "bin": 0 },
+          { "picture": "pizza", "bin": 1 },
+          { "picture": "snowflake", "bin": 0 }
+        ],
+        "hints": ["Does it tell what the air outside is like?", "Weather comes from the sky and the air. Which ones do?"]
+      },
+      { "type": "done", "say": "Good reporting, weather watcher!", "offscreen": "Go to the door and tell someone two things about the weather right now." }
+    ]
+  }
+}

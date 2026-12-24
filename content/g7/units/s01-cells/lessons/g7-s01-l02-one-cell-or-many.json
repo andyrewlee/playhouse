@@ -1,0 +1,141 @@
+{
+  "id": "g7-s01-l02",
+  "order": 2,
+  "title": "One cell or many?",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-LS1-1"],
+  "objective": "Your child runs a fair test with baker's yeast and uses the measurements to argue that a single cell can be a whole living thing. They compare that with a body of specialized cells that depend on one another.",
+  "objectiveChild": "I can show that one cell can be a whole living thing, and explain what a body of many cells can do that one cell can't.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A packet of dry baker's yeast (about 2 teaspoons)",
+    "Sugar, a teaspoon and a measuring cup",
+    "Two identical small bottles and two balloons (or sandwich bags and rubber bands)",
+    "Warm water and a bowl",
+    "String and a ruler",
+    "24 coins or dry beans and a die",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "unicellular", "meaning": "Made of a single cell." },
+    { "word": "multicellular", "meaning": "Made of many cells that live and work together." },
+    { "word": "specialized cell", "meaning": "A cell that is built to do one kind of job and depends on others for the rest." },
+    { "word": "yeast", "meaning": "A single-celled fungus that feeds on sugar and gives off carbon dioxide." },
+    { "word": "control", "meaning": "The part of a test left without the change, so that you have something to compare with." }
+  ],
+  "prerequisites": ["g7-s01-l01"],
+  "checks": [
+    {
+      "id": "g7-s01-l02-c1",
+      "prompt": "Say: 'Someone tells you yeast is just a powder, like baking soda. How would you show them it's alive? What would you compare it with?'",
+      "lookFor": "Give yeast warm water and sugar and watch for gas, with a second bottle that has yeast and water but no sugar. Yeast needs food, gives off waste gas, and can go on growing.",
+      "ifNotYet": "Set up the two bottles again, and before you start ask 'What is the only difference?' Then have your child explain the result to someone else at home.",
+      "standards": ["MS-LS1-1"],
+      "milestone": "Investigates to show that a living thing can be one cell or many."
+    },
+    {
+      "id": "g7-s01-l02-c2",
+      "prompt": "Say: 'A yeast cell can live alone. One of your muscle cells can't. Why the difference?'",
+      "lookFor": "The yeast cell does every job itself. The muscle cell is specialized: it pulls well, but it depends on other cells to bring food and oxygen and take away waste.",
+      "ifNotYet": "Play Hermits and Cities, and after each roll ask 'Who does that job in your body?' Then ask again.",
+      "standards": ["MS-LS1-1"],
+      "milestone": "Investigates to show that a living thing can be one cell or many."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-s01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "One cell or many?",
+        "instructions_parent": "Put away the table and the reading. In 7 and 8 the reason matters more than the yes or no.",
+        "items": [
+          { "type": "problem", "text": "What do unicellular and multicellular mean? Give one example of each.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "In our test, what one thing was different between the bottles? Why did it have to be only one?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What gas filled the balloon, and where did it come from?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Here are the results from another family. The numbers are centimeters around each balloon. What claim does this support? Use two numbers.", "visual": { "kind": "table", "rows": [["Bottle", "Start", "20 min", "40 min"], ["sugar", "0", "12", "21"], ["no sugar", "0", "0", "2"]] }, "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Name two kinds of cell in your body and the job each one does. Why can't either live alone?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Draw one large square cell, and next to it the same area cut into four small cells. Mark every edge where food could get in. Which has more edge?", "answer": "space", "space": 1.8 },
+          { "type": "problem", "text": "Luis says, \"A yeast cell is just a piece of a living thing, like a skin cell.\" Do you agree? Explain.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A scientist finds a new pond creature made of 16 cells that all look alike and all do the same jobs. If you separate them, each one lives and makes a new group of 16. Is it more like yeast or more like you? Give a reason for each side.", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Some living things are one cell. Some are trillions of cells. Let's think about both.", "show": [{ "text": "1 cell" }, { "text": "30 trillion cells" }] },
+      {
+        "type": "sort",
+        "say": "One cell, or many cells?",
+        "bins": [{ "text": "One cell" }, { "text": "Many cells" }],
+        "items": [
+          { "text": "a yeast", "bin": 0 },
+          { "text": "an oak tree", "bin": 1 },
+          { "text": "a bacterium", "bin": 0 },
+          { "text": "a mushroom", "bin": 1 },
+          { "text": "a housefly", "bin": 1 }
+        ],
+        "hints": ["Which ones have different parts for different jobs?", "Yeast and bacteria are single cells. The others are built from many."]
+      },
+      {
+        "type": "choose",
+        "say": "Bottle A has yeast, warm water and sugar. What should bottle B have, to test whether yeast needs sugar?",
+        "options": [
+          { "text": "Sugar and warm water" },
+          { "text": "Yeast, cold water and salt" },
+          { "text": "Yeast and warm water" }
+        ],
+        "answer": 2,
+        "hints": ["How many things should be different between A and B?", "Keep everything the same except the sugar."]
+      },
+      {
+        "type": "choose",
+        "say": "Why does the balloon on the sugar bottle fill up?",
+        "options": [
+          { "text": "The yeast uses the sugar and gives off carbon dioxide" },
+          { "text": "Warm water always blows up balloons" },
+          { "text": "Sugar turns into air when it gets wet" }
+        ],
+        "answer": 0,
+        "hints": ["What was in the bottle that could feed?", "The bottle with no sugar had warm water too, and its balloon stayed nearly flat."]
+      },
+      {
+        "type": "choose",
+        "say": "Why can't one of your muscle cells live alone in a pond, when a yeast cell can?",
+        "options": [
+          { "text": "Muscle cells aren't really alive" },
+          { "text": "A muscle cell does one job and relies on other cells for the rest" },
+          { "text": "Muscle cells are too heavy" }
+        ],
+        "answer": 1,
+        "hints": ["Who brings the muscle cell its food?", "It is specialized, like a baker in a city who needs farmers and builders."]
+      },
+      {
+        "type": "choose",
+        "say": "A cell grows to twice as wide. What is its problem?",
+        "options": [
+          { "text": "It has too much surface" },
+          { "text": "It has no problem, bigger is always better" },
+          { "text": "Its inside has grown faster than its surface, so it's harder to feed" }
+        ],
+        "answer": 2,
+        "hints": ["How does food get into a cell?", "Twice as wide means 4 times the surface but 8 times the inside."]
+      },
+      {
+        "type": "choose",
+        "say": "A living thing is one cell. Which of these is still true?",
+        "options": [
+          { "text": "It takes in food and gets rid of waste" },
+          { "text": "It is part of a bigger animal" },
+          { "text": "It has a heart, only smaller" }
+        ],
+        "answer": 0,
+        "hints": ["What does every living thing have to do?", "A heart is made of many cells, so one cell can't have one."]
+      },
+      { "type": "done", "say": "You know why one cell can be a whole life!", "offscreen": "Cut a slice of bread and look at the holes. Explain to someone who made them." }
+    ]
+  }
+}

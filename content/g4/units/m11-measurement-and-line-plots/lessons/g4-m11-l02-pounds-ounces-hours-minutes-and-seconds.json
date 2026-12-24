@@ -1,0 +1,148 @@
+{
+  "id": "g4-m11-l02",
+  "order": 2,
+  "title": "Pounds, ounces, hours, minutes and seconds",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.MD.A.1", "MP7"],
+  "objective": "Your child learns that 1 pound is 16 ounces, 1 hour is 60 minutes and 1 minute is 60 seconds, and converts larger units into smaller ones by multiplying: 3 lb = 48 oz, 5 hr = 300 min. They record equivalents in two-column tables and convert mixed measurements such as 2 hr 15 min into minutes. Unlike the metric units, these units don't go by 10s, so your child learns to check which number to multiply by.",
+  "objectiveChild": "I can change pounds into ounces and hours into minutes and seconds, and show them in a table.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "2 or 3 food packages that show their weight in pounds and ounces",
+    "A clock or watch with a second hand, or a timer",
+    "16 index cards",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "pound (lb)", "meaning": "A unit of weight. A loaf of bread often weighs about a pound."},
+    {"word": "ounce (oz)", "meaning": "A small unit of weight. 16 ounces make 1 pound."},
+    {"word": "mixed measurement", "meaning": "An amount written with two units, like 2 hours 15 minutes or 3 lb 4 oz."}
+  ],
+  "prerequisites": ["g4-m11-l01", "g3-m07-l02"],
+  "checks": [
+    {
+      "id": "g4-m11-l02-c1",
+      "prompt": "Say: 'How many ounces are in 1 pound? In 4 pounds? Make a table for 1 to 4 pounds.'",
+      "lookFor": "16 oz; 64 oz; a table with 16, 32, 48, 64 and the columns labeled lb and oz.",
+      "ifNotYet": "Count by 16s together, writing each number as you go (16, 32, 48, 64). Read the weight on a different package each day for a week and convert it, then ask again.",
+      "standards": ["4.MD.A.1", "MP7"],
+      "milestone": "All checks right on one day."
+    },
+    {
+      "id": "g4-m11-l02-c2",
+      "prompt": "Say: 'How many minutes are in 3 hours? How many seconds are in 5 minutes?'",
+      "lookFor": "180 minutes and 300 seconds, with 'each hour is 60 minutes, so 3 × 60' and 'each minute is 60 seconds, so 5 × 60'.",
+      "ifNotYet": "Make an hours and minutes table with a clock beside it, moving the hour hand one hour for each row. Practice one row a day for a week.",
+      "standards": ["4.MD.A.1"],
+      "milestone": "All checks right on one day."
+    },
+    {
+      "id": "g4-m11-l02-c3",
+      "prompt": "Say: 'A movie is 1 hour 50 minutes long. How many minutes is that? Is it longer or shorter than 2 hours?'",
+      "lookFor": "110 minutes (60 + 50); shorter than 2 hours, which is 120 minutes.",
+      "ifNotYet": "Draw the hour and the extra minutes as two parts of a bar: 60 and 50. Add them. Do one mixed time a day for a week, using real TV shows or trips.",
+      "standards": ["4.MD.A.1"],
+      "milestone": "All checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m11-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Pounds, ounces, hours, minutes and seconds",
+        "instructions_parent": "Your child writes each answer with its unit, in the box or on the line, and fills in the table for problem 5.",
+        "items": [
+          {"type": "equation", "expression": "2 lb = ___ oz", "text": "A bag of apples weighs 2 lb."},
+          {"type": "equation", "expression": "3 hr = ___ min"},
+          {"type": "equation", "expression": "2 min = ___ sec", "text": "Brush your teeth for 2 minutes."},
+          {"type": "equation", "expression": "6 lb = ___ oz"},
+          {"type": "problem", "answer": "none", "text": "Fill in this table.", "visual": {"kind": "table", "rows": [["hr", "min"], ["1", ""], ["2", ""], ["4", ""], ["6", ""]]}},
+          {"type": "equation", "expression": "10 min = ___ sec"},
+          {"type": "equation", "expression": "3 hr 20 min = ___ min", "text": "The drive to Grandpa's house takes 3 hr 20 min."},
+          {"type": "problem", "text": "Hana's kitten weighs 5 lb. Arjun's puppy weighs 75 oz. Which pet is heavier? Show how you know.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Tomasz says 4 lb = 400 oz. Fix Tomasz's work.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A bus ride takes 1 hour 45 minutes. How many minutes is that? How many seconds are in just the 45 minutes?", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "These units don't go by tens. Check the number before you multiply.", "show": [{"text": "1 lb = 16 oz"}, {"text": "1 hr = 60 min"}, {"text": "1 min = 60 sec"}]},
+      {
+        "type": "equation",
+        "say": "A pound is 16 ounces. How many ounces are in 3 pounds?",
+        "a": 3,
+        "b": 16,
+        "op": "×",
+        "options": [19, 48, 316],
+        "answer": 48,
+        "hints": [
+          "Each pound is 16 ounces. How many 16s do you need?",
+          "Add 16 three times. Start with 16 + 16."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "An hour is 60 minutes. How many minutes are in 5 hours?",
+        "a": 5,
+        "b": 60,
+        "op": "×",
+        "options": [65, 300, 500],
+        "answer": 300,
+        "hints": [
+          "Each hour is 60 minutes. How many groups of 60?",
+          "60 is 6 tens. What is 5 times 6 tens?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many seconds are in 4 minutes?",
+        "options": [{"text": "64 seconds"}, {"text": "240 seconds"}, {"text": "400 seconds"}],
+        "answer": 1,
+        "hints": [
+          "A minute is 60 seconds, not 100. How many groups of 60?",
+          "What is 4 × 6 tens?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is longer, 2 hours or 100 minutes?",
+        "options": [{"text": "2 hours"}, {"text": "100 minutes"}, {"text": "They are the same"}],
+        "answer": 0,
+        "hints": [
+          "Change 2 hours into minutes so both use the same unit.",
+          "2 groups of 60 minutes. Is that more or less than 100?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A pounds and ounces table goes 1 and 16, 2 and 32, 3 and 48. What goes next to 5 pounds?",
+        "options": [{"text": "21 oz"}, {"text": "50 oz"}, {"text": "80 oz"}],
+        "answer": 2,
+        "hints": [
+          "How much does the ounces column grow for each pound?",
+          "What goes next to 4 pounds? Then add one more 16."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many minutes are in 2 hours 15 minutes?",
+        "options": [{"text": "35 minutes"}, {"text": "135 minutes"}, {"text": "215 minutes"}],
+        "answer": 1,
+        "hints": [
+          "First change the 2 hours into minutes. How many?",
+          "Now add the 15 extra minutes to the minutes in 2 hours."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You checked which number to use and changed big units into small ones.",
+        "offscreen": "Time how many seconds it takes to brush your teeth. Is it more or less than 2 minutes?"
+      }
+    ]
+  }
+}

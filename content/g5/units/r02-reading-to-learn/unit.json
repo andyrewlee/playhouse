@@ -1,0 +1,242 @@
+{
+  "id": "g5-r02",
+  "number": 31,
+  "title": "Reading to learn",
+  "theme": "Quoting accurately to explain and infer, two or more main ideas and summaries, science words and academic words, comparing how texts are built, how events and ideas connect in history, several accounts and their points of view, combining several texts, reasons and evidence for each point, and solving problems quickly with several sources, and reading the hardest grade 5 texts alone with a reading log and a writing schedule.",
+  "lessons": ["g5-r02-l01", "g5-r02-l02", "g5-r02-l03", "g5-r02-l04", "g5-r02-l05", "g5-r02-l06", "g5-r02-l07", "g5-r02-l08"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g5-r02-check-01",
+      "prompt": "Read Beavers: Builders of the Wetland together. Ask: 'Why do predators have trouble getting into a beaver lodge? Quote the text.'",
+      "lookFor": "Your child quotes word for word: \"The lodge has underwater entrances, so predators such as wolves and coyotes have trouble getting in.\"",
+      "ifNotYet": "Revisit g5-r02-l01. After each information text this week, ask one question the text answers outright and copy the exact sentence onto a card, checking it word by word. Then redo this standard's items on a new day.",
+      "standards": ["RI.5.1"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r02-l01", "g5-r02-l02"]
+    },
+    {
+      "id": "g5-r02-check-02",
+      "prompt": "Ask: 'What are two main ideas of Beavers: Builders of the Wetland? Give a key detail for each.'",
+      "lookFor": "Any two: beavers build dams, ponds and lodges (they pile branches, rocks and mud across a stream); beaver ponds make wetlands that help wildlife and water (frogs, ducks and fish move in; the wetland soaks up floodwater); beaver dams can cause problems for people, and pond levelers can solve them (a pipe keeps the pond at a safe level).",
+      "ifNotYet": "Revisit g5-r02-l02. Write a headline for each part of an article, then sort detail cards under the headlines. Then redo this standard's items on a new day.",
+      "standards": ["RI.5.2"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r02-l02"]
+    },
+    {
+      "id": "g5-r02-check-03",
+      "prompt": "Ask: 'Explain how a beaver dam leads to more frogs, ducks and fish. Use the text.'",
+      "lookFor": "The dam slows the water, so the stream spreads out into a wetland, and as a result frogs, ducks, fish, herons and insects move in.",
+      "ifNotYet": "Revisit g5-r02-l05. Build a paper chain of causes and effects for a science or history text and say because or so at each link. Then redo this standard's items on a new day.",
+      "standards": ["RI.5.3"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r02-l05"]
+    },
+    {
+      "id": "g5-r02-check-04",
+      "prompt": "Point to wetland and lodge. Ask: 'What do these words mean? Which clues helped you?'",
+      "lookFor": "Wetland: an area of land soaked with water for much of the year. Lodge: a beaver's dome-shaped home of sticks and mud. For both, the definition after the comma.",
+      "ifNotYet": "Revisit g5-r02-l03. Play Clue sort with any science book, naming the clue each time. Then redo this standard's items on a new day.",
+      "standards": ["RI.5.4"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r02-l03"]
+    },
+    {
+      "id": "g5-r02-check-05",
+      "prompt": "Ask: 'Compare how How a Beaver Pond Is Made and Why the Pond Matters are built. Show me the signal words.'",
+      "lookFor": "How a Beaver Pond Is Made is time order (first, next, then, as, finally). Why the Pond Matters is cause and effect (because, as a result, which can, which helps).",
+      "ifNotYet": "Revisit g5-r02-l04. Play Structure sort with recipes, articles and book pages, and compare two texts on different cards. Then redo this standard's items on a new day.",
+      "standards": ["RI.5.5"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r02-l04"]
+    },
+    {
+      "id": "g5-r02-check-06",
+      "prompt": "Read A Farmer's View and From Theo's Nature Journal together. Ask: 'How are Rosa's and Theo's points of view different? Why?'",
+      "lookFor": "Rosa sees the beaver pond as a problem because it flooded the corner of her hay field and her tractor got stuck; Theo sees it as the best place in town to see wildlife because he watches the birds and beavers there.",
+      "ifNotYet": "Revisit g5-r02-l06. With accounts of a family event or a news story, ask 'Who is telling this? What do they care about? What do they stand to gain or lose?' Then redo this standard's items on a new day.",
+      "standards": ["RI.5.6"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r02-l06"]
+    },
+    {
+      "id": "g5-r02-check-07",
+      "prompt": "Show the three sources. Ask: 'How many more kinds of birds did the club count at the pond than along the creek with no pond? When and where is the town meeting? Which sources did you use?'",
+      "lookFor": "9 more kinds (14 minus 5), from the bird count table; Tuesday at 7 p.m. in the Town Library, Room B, from the town notice. Your child goes straight to the right source for each question.",
+      "ifNotYet": "Revisit g5-r02-l07. Play the Source scavenger hunt, naming the source and the feature before looking. Then redo this standard's items on a new day.",
+      "standards": ["RI.5.7"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r02-l07"]
+    },
+    {
+      "id": "g5-r02-check-08",
+      "prompt": "Point to Let the Beavers Stay. Ask: 'What is the author's point? Which evidence supports which reason?'",
+      "lookFor": "Point: put in a pond leveler instead of removing the beavers. Good for wildlife: 14 kinds of birds at the pond, only 5 without. Pond levelers work: Riverton's road hasn't flooded in the three years since it put one in. Saves money: trapping is paid for again each time new beavers move in.",
+      "ifNotYet": "Revisit g5-r02-l07. Draw an argument tree for an ad or letter, with reasons as branches and evidence as leaves. Then redo this standard's items on a new day.",
+      "standards": ["RI.5.8"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r02-l07"]
+    },
+    {
+      "id": "g5-r02-check-09",
+      "prompt": "Ask: 'Why did Theo see so many kinds of birds at the pond? Use the article and Theo's journal.'",
+      "lookFor": "The dam turned the stream into a wetland, and as a result ducks, herons, fish, frogs and insects moved in (article); Theo saw a great blue heron and wood ducks, and the club counted 14 kinds of birds (journal). Your child joins information from both texts.",
+      "ifNotYet": "Revisit g5-r02-l06. Make two columns, one per text, and find part of the answer in each before saying it together. Then redo this standard's items on a new day.",
+      "standards": ["RI.5.9"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r02-l06"]
+    },
+    {
+      "id": "g5-r02-check-10",
+      "prompt": "Ask your child to read Why the Pond Matters aloud on their own.",
+      "lookFor": "Reads it with help on no more than two or three words and can tell how the wetland works like a sponge.",
+      "ifNotYet": "Revisit g5-r02-l01 and g5-r02-l03. Take turns reading paragraphs of a science or history text every day this week. Then redo this standard's items on a new day.",
+      "standards": ["RI.5.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r02-l01", "g5-r02-l03"]
+    },
+    {
+      "id": "g5-r02-check-11",
+      "prompt": "Ask: 'Why might it matter that a beaver's front teeth never stop growing? The text doesn't say. Give an inference and two quotes.'",
+      "lookFor": "Cutting down trees wears the teeth down, so they need to keep growing. Quotes, word for word: \"they have front teeth that never stop growing\" and \"the beavers cut down small trees with their teeth.\"",
+      "ifNotYet": "Revisit g5-r02-l01. Ask 'What do beavers use their teeth for? What would that do to teeth?' and build an inference ladder with the two quotes. Then redo this standard's items on a new day.",
+      "standards": ["RI.5.1"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r02-l01", "g5-r02-l02"]
+    },
+    {
+      "id": "g5-r02-check-12",
+      "prompt": "Ask: 'Summarize Beavers: Builders of the Wetland in three or four sentences of your own.'",
+      "lookFor": "For example: Beavers build dams of branches, rocks and mud across streams, which make ponds where they build lodges. The ponds turn into wetlands where many animals live, and the wetlands soak up floodwater and keep streams flowing. Beaver ponds can flood roads and fields, but a pond leveler can keep the water at a safe level. The main ideas with key details, own words, no opinions.",
+      "ifNotYet": "Revisit g5-r02-l02. Use headline cards for each part and join them into a summary. Then redo this standard's items on a new day.",
+      "standards": ["RI.5.2"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r02-l02"]
+    },
+    {
+      "id": "g5-r02-check-13",
+      "prompt": "Ask: 'Why does a pond leveler often work when tearing out the dam doesn't? Use the text.'",
+      "lookFor": "Beavers often rebuilt a torn-out dam within days, or new beavers moved in. A pond leveler keeps the pond at a safe level while the dam stays, and because the beavers can't hear or feel the water flowing into the pipe's protected opening, they leave it alone.",
+      "ifNotYet": "Revisit g5-r02-l05. Lay the two solutions side by side on cards and ask 'What happened next each time? Why?' Then redo this standard's items on a new day.",
+      "standards": ["RI.5.3"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r02-l05"]
+    },
+    {
+      "id": "g5-r02-check-14",
+      "prompt": "Point to lessen in Why the Pond Matters and predators in How a Beaver Pond Is Made. Ask: 'What do these words mean? How did you figure them out?'",
+      "lookFor": "Lessen: make smaller or less, from the sense of the sentence (the wetland soaks up extra water, so there is less flooding). Predators: animals that hunt other animals, from the examples wolves and coyotes trying to get into the lodge.",
+      "ifNotYet": "Revisit g5-r02-l03. Try a meaning in place of the word and read the sentence aloud to see if it still makes sense. Then redo this standard's items on a new day.",
+      "standards": ["RI.5.4"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r02-l03"]
+    },
+    {
+      "id": "g5-r02-check-15",
+      "prompt": "Point to Beavers and People. Ask: 'How is this part built? How is that different from How a Beaver Pond Is Made?'",
+      "lookFor": "Problem and solution (problems, the usual solution, a different solution): flooding, then trapping and tearing out the dam, then pond levelers. How a Beaver Pond Is Made is time order: the steps of building in order.",
+      "ifNotYet": "Revisit g5-r02-l04. Highlight signal words in three colors in any article and decide which structure each part mostly uses. Then redo this standard's items on a new day.",
+      "standards": ["RI.5.5"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r02-l04"]
+    },
+    {
+      "id": "g5-r02-check-16",
+      "prompt": "Ask: 'What do Rosa and Theo agree on? How is the point of view of the first four parts of the article different from both?'",
+      "lookFor": "Both enjoy beavers in some way: Rosa's grandkids love to watch them swim, and Theo loves the pond. The first four parts of the article are secondhand and explain both the good and the problems calmly, without saying I or taking a side.",
+      "ifNotYet": "Revisit g5-r02-l06. Star one thing two accounts share, and look for I and my in each text. Then redo this standard's items on a new day.",
+      "standards": ["RI.5.6"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r02-l06"]
+    },
+    {
+      "id": "g5-r02-check-17",
+      "prompt": "Ask: 'You want to find out what beavers eat. Where would you look first, and why?'",
+      "lookFor": "The Wetland Animals index, page 12, because the article doesn't say what beavers eat and the index lists food under Beaver.",
+      "ifNotYet": "Revisit g5-r02-l07. Ask 'Does the article say what beavers eat? Which source lists topics with page numbers?' Then redo this standard's items on a new day.",
+      "standards": ["RI.5.7"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r02-l07"]
+    },
+    {
+      "id": "g5-r02-check-18",
+      "prompt": "Read: 'Beavers are the hardest-working animals on the planet.' Ask: 'What evidence does the author give for this? Which reason in the letter has the weakest evidence?'",
+      "lookFor": "None; it is a claim no one could check, and it doesn't support the point. The weakest reason is that a pond leveler would save money: the letter gives no numbers for what trapping or a pond leveler costs.",
+      "ifNotYet": "Revisit g5-r02-l07. After each sentence of an ad or letter, ask 'How do they know? Could someone check it?' Then redo this standard's items on a new day.",
+      "standards": ["RI.5.8"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r02-l07"]
+    },
+    {
+      "id": "g5-r02-check-19",
+      "prompt": "Ask your child to write or tell a short paragraph: 'How could the town solve the Miller Creek problem so that both Rosa and the nature club are happy?' using at least three of the texts.",
+      "lookFor": "For example: put in a pond leveler (article), which keeps the pond at a safe level so the water stays off Rosa's field (Rosa), while the pond stays for the birds and beavers Theo watches (Theo); Riverton's road hasn't flooded in three years with one (letter). Information from at least three texts.",
+      "ifNotYet": "Revisit g5-r02-l06. List what each text says that helps, then join the lists into one paragraph together. Then redo this standard's items on a new day.",
+      "standards": ["RI.5.9"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r02-l06"]
+    },
+    {
+      "id": "g5-r02-check-20",
+      "prompt": "Ask your child to read Beavers and People aloud on their own.",
+      "lookFor": "Reads it with help on no more than two or three words, and the reading sounds like talking.",
+      "ifNotYet": "Revisit g5-r02-l01 and g5-r02-l03. Read a short science or history text together each day this week, taking turns by paragraph. Then redo this standard's items on a new day.",
+      "standards": ["RI.5.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r02-l01", "g5-r02-l03"]
+    },
+    {
+      "id": "g5-r02-check-21",
+      "prompt": "Hand your child a novel, play or book of poems from home that they haven't read. Ask them to rate a page on the text-o-meter, then read for 20 minutes on their own and explain what happened, quoting one line that shows something the text never says outright.",
+      "lookFor": "A rating with a reason for each part, 20 minutes of reading alone with at least one fix-up from the menu, an accurate account of what happened, and a word-for-word quote that supports an inference.",
+      "ifNotYet": "Revisit g5-r02-l08. Read the first chapter together, paraphrasing the hardest sentence on each page, then let your child read on alone with the menu. Keep the log every day this week. Then redo this standard's items on a new day.",
+      "standards": ["RL.5.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r02-l08"]
+    },
+    {
+      "id": "g5-r02-check-22",
+      "prompt": "Ask your child to read the check poem The Old Bridge aloud on their own. Then ask: 'How does the poet make the bridge seem like a person? How has its job changed, and how does the poem feel about that?'",
+      "lookFor": "Reads it with no more than two or three words of help. The bridge carried wagons, trucks and bikes for ninety years and \"never learned to speak,\" like a quiet, patient worker. Now a new bridge does its job and it carries only moss and kids who hide there; the feeling is a little sad but gentle, because it is still useful and loved.",
+      "ifNotYet": "Revisit g5-r02-l08. Read a short poem each day this week, first together and then alone, and ask what each stanza shows that it doesn't say. Then redo this standard's items on a new day.",
+      "standards": ["RL.5.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r02-l08"]
+    },
+    {
+      "id": "g5-r02-check-23",
+      "prompt": "Set a timer for 20 minutes. Ask your child to write, in one sitting, an explanation for a second grader of how beavers change a stream, using the check text.",
+      "lookFor": "A finished explanation in one sitting with at least three accurate facts from the check text in order, written in words and sentences a second grader can follow.",
+      "ifNotYet": "Revisit g5-r02-l08. Do three timed quick writes this week, each for a different reader and purpose, and read each one aloud to someone. Then redo this standard's items on a new day.",
+      "standards": ["W.5.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r02-l08"]
+    },
+    {
+      "id": "g5-r02-check-24",
+      "prompt": "Ask: 'Show me your writing schedule and your Then and Now piece, or another piece you worked on for two weeks. What did you do in the research, reflection and revision sessions? Who is it for, and why?'",
+      "lookFor": "Names a source used for research, a question thought about in reflection and a real change made in revision, plus a reader and a reason. The schedule also shows several one-sitting pieces of different kinds.",
+      "ifNotYet": "Revisit g5-r02-l08. Plan the next extended piece together with one short job per session, and sit with your child for the revision session. Then redo this standard's items on a new day.",
+      "standards": ["W.5.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-r02-l08"]
+    },
+    {
+      "id": "g5-r02-check-m1",
+      "prompt": "Point to 'As a result, frogs, ducks, fish, herons and insects move in.' Ask: 'What does as a result mean here? How does that phrase help you know how Why the Pond Matters is organized?'",
+      "lookFor": "As a result means because of that, so. It is a cause and effect signal phrase, so it shows the part explains what the dam causes. Watch for: does your child work out the phrase from its sentence and then connect it to the structure?",
+      "ifNotYet": "Revisit g5-r02-l03 and g5-r02-l04. In any information text, find one signal word or phrase, work out its meaning from the sentence, then say which structure it signals. Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["RI.5.4", "RI.5.5"],
+      "lessons": ["g5-r02-l03", "g5-r02-l04"]
+    },
+    {
+      "id": "g5-r02-check-m2",
+      "prompt": "Ask: 'Could Theo's journal be used as evidence for the first reason in Let the Beavers Stay? Does Rosa's account weaken any part of the argument?'",
+      "lookFor": "Yes: Theo's heron, wood ducks and the 14 kinds of birds support the reason that the beaver pond is good for wildlife, though it is one person's view. Rosa's account shows the pond also causes real harm, which the letter doesn't mention, though a pond leveler might fix her problem too. Watch for: does your child connect a point of view to the strength of an argument?",
+      "ifNotYet": "Revisit g5-r02-l06 and g5-r02-l07. When you read an argument, look for a firsthand account of the same topic and ask 'Does what this person says support or question the author's reasons?' Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["RI.5.6", "RI.5.8"],
+      "lessons": ["g5-r02-l06", "g5-r02-l07"]
+    }
+  ]
+}

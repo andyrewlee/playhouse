@@ -1,0 +1,319 @@
+/**
+ * School records: the days and hours of the school year by subject, what was taught, and everything the
+ * family marked done, ready to print. Most states that ask homeschoolers for records ask for some of these.
+ * It comes from the log that ticking Today keeps (engine/log.ts); a family adds what else they did here.
+ */
+import {
+	entryName as nameOfEntry,
+	hoursOf,
+	LEVEL_IDS,
+	LEVEL_NAMES,
+	schoolYearOf,
+	SUBJECT_IDS,
+	SUBJECT_NAMES,
+	subjectOf,
+	YEAR_DAYS,
+	type LogEntry,
+	type SubjectId,
+} from "@playhouse/curriculum"
+import { Button } from "@playhouse/uicontext/Button"
+import { FormField, Input, Select } from "@playhouse/uicontext/FormControls"
+import { PageHeader } from "@playhouse/uicontext/PageHeader"
+import { Table } from "@playhouse/uicontext/Table"
+import * as stylex from "@stylexjs/stylex"
+import { Effect, Schema } from "effect"
+import { Command, Component, UiSchema } from "effect/ui"
+import { Html } from "effect/ui/html"
+import { ps } from "../../components/parentStyles"
+import { COURSE, courseLesson, courseUnit } from "../../course/data"
+import { fillText } from "../../course/personalize"
+import { MASTERY_LABEL } from "../../engine/mastery"
+import { masteryMap } from "../../parent/plan"
+import { duration, strandOfId } from "../../parent/year"
+import { Attempts, Log, Settings, ToggleLog } from "../atoms"
+import { sx } from "../sx"
+
+const Draft = Schema.Struct({
+	/** A day in the school year on show, when it isn't this one. */
+	yearOf: Schema.NullOr(Schema.String),
+	title: Schema.String,
+	subject: Schema.Literals(SUBJECT_IDS),
+	minutes: Schema.String,
+	day: Schema.String,
+})
+
+export const RecordsPageMessage = UiSchema.TaggedEnum({
+	PickedYear: { from: Schema.String },
+	ChangedTitle: { value: Schema.String },
+	PickedSubject: { value: Schema.Literals(SUBJECT_IDS) },
+	ChangedMinutes: { value: Schema.String },
+	ChangedDay: { value: Schema.String },
+	SubmittedAdd: {},
+	ClickedRemove: { day: Schema.String, key: Schema.String },
+	ClickedPrint: {},
+})
+
+/** Opens the browser's own print window for the page. */
+export class PrintPage extends Command.Service<PrintPage>()("records/PrintPage") {
+	static readonly layer = this.toLayer(Effect.succeed(() => Effect.sync(() => window.print())))
+}
+
+const PRINT = "@media print"
+
+const styles = stylex.create({
+	noPrint: { display: { default: null, [PRINT]: "none" } },
+	year: { maxWidth: 220, marginBlock: 12 },
+	numbers: { display: "flex", flexWrap: "wrap", columnGap: 40, rowGap: 12, marginBlock: 16 },
+	number: { fontSize: 26, fontWeight: 600, display: "block", lineHeight: 1.2 },
+	form: {
+		display: "grid",
+		gridTemplateColumns: { default: "2fr 1fr 1fr 1fr", "@media (max-width: 720px)": "1fr" },
+		gap: 12,
+		alignItems: "end",
+		marginBottom: 12,
+	},
+})
+
+/** What a log entry was, in words. */
+export const entryName = (e: LogEntry, name = ""): string =>
+	fillText(nameOfEntry(e, COURSE.lessons, COURSE.units), name)
+
+const isSubject = (value: string): value is SubjectId =>
+	(SUBJECT_IDS as readonly string[]).includes(value)
+
+export const RecordsPageNoDeps = Html.component({
+	name: "RecordsPage",
+	props: Schema.Struct({ today: Schema.String }),
+	model: Draft,
+	message: RecordsPageMessage,
+	reads: { settings: Settings, attempts: Attempts, log: Log },
+}).make({
+	init: ($) => ({
+		yearOf: null,
+		title: "",
+		subject: "other" as const,
+		minutes: "60",
+		day: $.props.today,
+	}),
+	update: {
+		PickedYear: ($, { from }) => $.evolve({ yearOf: from }),
+		ChangedTitle: ($, { value }) => $.evolve({ title: value }),
+		PickedSubject: ($, { value }) => $.evolve({ subject: value }),
+		ChangedMinutes: ($, { value }) => $.evolve({ minutes: value }),
+		ChangedDay: ($, { value }) => $.evolve({ day: value }),
+		SubmittedAdd: ($) => {
+			const { title, subject, day } = $.model
+			const minutes = Math.round(Number($.model.minutes))
+			if (!title.trim() || !(minutes > 0) || !/^\d{4}-\d{2}-\d{2}$/.test(day)) return $
+			const key = `other:${title.trim().toLowerCase()}`
+			// The same thing twice on one day is one thing.
+			if ($.reads.log.some((e) => e.day === day && e.key === key)) return $
+			return $.evolve({ title: "" }).run(
+				ToggleLog.set({ day, key, minutes: Math.min(minutes, 960), title: title.trim(), subject }),
+			)
+		},
+		ClickedRemove: ($, { day, key }) => $.run(ToggleLog.set({ day, key, minutes: 0 })),
+		ClickedPrint: ($) => $.run(PrintPage.make()),
+	},
+	view: (h, model) => {
+		const { settings, attempts, log } = h.reads
+		const name = settings.name.trim()
+		const year = schoolYearOf(model.yearOf ?? h.props.today)
+		// Every school year with something in it, and this one: the record of the whole journey.
+		const years = [
+			...new Map(
+				[h.props.today, ...log.map((e) => e.day)].map((day) => {
+					const y = schoolYearOf(day)
+					return [y.from, y] as const
+				}),
+			).values(),
+		].sort((a, b) => (a.from < b.from ? 1 : -1))
+		const mine = log.filter((e) => e.day >= year.from && e.day <= year.to)
+		const hours = hoursOf(mine, year.from, year.to, strandOfId)
+		// Each unit with anything done in it this year, and how its lessons stand.
+		const units = new Map<string, Set<string>>()
+		for (const e of mine) {
+			const lesson = courseLesson(e.key.split(":")[0]!)
+			if (lesson) units.set(lesson.unitId, (units.get(lesson.unitId) ?? new Set()).add(lesson.id))
+		}
+		const taught = [...units].flatMap(([id, lessons]) => {
+			const unit = courseUnit(id)
+			if (!unit) return []
+			const mastery = masteryMap(unit.lessons, attempts)
+			const secure = unit.lessons.filter((l) => mastery.get(l.id) === "secure").length
+			return [{ id, unit, lessons: lessons.size, secure }]
+		})
+		// What they were taught that year, not what they are taught now.
+		const levels = new Set(
+			LEVEL_IDS.filter((id) => taught.some((t) => t.unit.level === id)).map(
+				(id) => LEVEL_NAMES[id],
+			),
+		)
+		const when = (day: string) =>
+			new Date(`${day}T12:00:00`).toLocaleDateString(undefined, { month: "short", day: "numeric" })
+		return sx(h.div, undefined, ps.page).children(
+			PageHeader(h, {
+				title: "School records",
+				description: `${name ? `${name}, ` : ""}${[...levels].join(" and ") || LEVEL_NAMES[settings.current.level]}. School year ${year.name}.`,
+				actions: Button(h, { tone: "neutral", emphasis: "soft", style: styles.noPrint })
+					.on("click", RecordsPageMessage.ClickedPrint())
+					.children("Print or save as PDF"),
+			}),
+			years.length > 1
+				? sx(h.div, undefined, styles.year, styles.noPrint)
+						.key("year")
+						.children(
+							FormField(h, { id: "record-year", label: "School year" }, (attrs) =>
+								Select(h)
+									.attrs(attrs)
+									.value(year.from)
+									.on("change", ({ value }) => RecordsPageMessage.PickedYear({ from: value }))
+									.children(
+										years.map((y) => h.option.key(y.from).attr("value", y.from).children(y.name)),
+									),
+							),
+						)
+				: null,
+			sx(h.div, undefined, styles.numbers).children(
+				h.div
+					.key("days")
+					.children(
+						sx(h.b, undefined, styles.number).children(String(hours.days)),
+						`days of ${YEAR_DAYS}`,
+					),
+				h.div
+					.key("hours")
+					.children(
+						sx(h.b, undefined, styles.number).children(String(Math.round(hours.minutes / 60))),
+						"hours",
+					),
+			),
+			sx(h.p, undefined, ps.small, ps.muted, styles.noPrint).children(
+				"Ticking things on Today fills this in. 180 days is what many public schools do. Your state's rule may be different, or it may have none: ",
+				h.a.attr("href", "#/help?at=help-law").children("how to find your state's rules"),
+				".",
+			),
+			sx(h.h2, undefined, ps.sectionTitle).children("Hours by subject"),
+			Table(h, {
+				label: "Hours by subject",
+				empty: "Nothing marked done yet this school year.",
+				density: "compact",
+				rows: SUBJECT_IDS.filter((s) => hours.bySubject[s] > 0),
+				rowKey: (s) => s,
+				columns: [
+					{ key: "subject", heading: "Subject", rowHeader: true, cell: (s) => SUBJECT_NAMES[s] },
+					{
+						key: "time",
+						heading: "Time",
+						numeric: true,
+						cell: (s) => duration(hours.bySubject[s]),
+					},
+				],
+			}),
+			sx(h.h2, undefined, ps.sectionTitle).children("What was taught"),
+			Table(h, {
+				label: "What was taught",
+				empty: "Units show here once a lesson in them is marked done.",
+				density: "compact",
+				rows: taught,
+				rowKey: (r) => r.id,
+				columns: [
+					{
+						key: "unit",
+						heading: "Unit",
+						rowHeader: true,
+						cell: (r) => fillText(r.unit.title, name),
+					},
+					{
+						key: "subject",
+						heading: "Subject",
+						optional: true,
+						cell: (r) => SUBJECT_NAMES[subjectOf({ day: "", key: r.id, minutes: 0 }, strandOfId)],
+					},
+					{
+						key: "lessons",
+						heading: "Lessons done",
+						numeric: true,
+						cell: (r) => `${r.lessons} of ${r.unit.lessons.length}`,
+					},
+					{
+						key: "secure",
+						heading: MASTERY_LABEL.secure,
+						numeric: true,
+						cell: (r) => String(r.secure),
+					},
+				],
+			}),
+			sx(h.div, undefined, styles.noPrint).children(
+				sx(h.h2, undefined, ps.sectionTitle).children("Add something you did"),
+				sx(h.form, undefined, styles.form)
+					.on("submit", RecordsPageMessage.SubmittedAdd())
+					.children(
+						FormField(h, { id: "record-title", label: "What" }, (attrs) =>
+							Input(h)
+								.attrs({ ...attrs, maxlength: "120", placeholder: "A trip to the museum" })
+								.value(model.title)
+								.on("input", ({ value }) => RecordsPageMessage.ChangedTitle({ value })),
+						),
+						FormField(h, { id: "record-subject", label: "Subject" }, (attrs) =>
+							Select(h)
+								.attrs(attrs)
+								.value(model.subject)
+								.on("change", ({ value }) =>
+									isSubject(value) ? RecordsPageMessage.PickedSubject({ value }) : undefined,
+								)
+								.children(
+									SUBJECT_IDS.map((s) =>
+										h.option.key(s).attr("value", s).children(SUBJECT_NAMES[s]),
+									),
+								),
+						),
+						FormField(h, { id: "record-minutes", label: "Minutes" }, (attrs) =>
+							Input(h)
+								.attrs({ ...attrs, type: "number", min: "1", max: "960" })
+								.value(model.minutes)
+								.on("input", ({ value }) => RecordsPageMessage.ChangedMinutes({ value })),
+						),
+						FormField(h, { id: "record-day", label: "Day" }, (attrs) =>
+							Input(h)
+								.attrs({ ...attrs, type: "date", max: h.props.today })
+								.value(model.day)
+								.on("input", ({ value }) => RecordsPageMessage.ChangedDay({ value })),
+						),
+						Button(h, { tone: "primary", type: "submit" }).children("Add"),
+					),
+			),
+			sx(h.h2, undefined, ps.sectionTitle).children("Day by day"),
+			Table(h, {
+				label: "Day by day",
+				empty: "Nothing yet.",
+				density: "compact",
+				rows: [...mine].reverse(),
+				rowKey: (e) => `${e.day} ${e.key}`,
+				columns: [
+					{ key: "day", heading: "Day", nowrap: true, cell: (e) => when(e.day) },
+					{ key: "what", heading: "What", rowHeader: true, cell: (e) => entryName(e, name) },
+					{
+						key: "subject",
+						heading: "Subject",
+						optional: true,
+						cell: (e) => SUBJECT_NAMES[subjectOf(e, strandOfId)],
+					},
+					{ key: "minutes", heading: "Minutes", numeric: true, cell: (e) => String(e.minutes) },
+					{
+						key: "remove",
+						heading: "",
+						style: styles.noPrint,
+						cell: (e) =>
+							Button(h, { tone: "neutral", emphasis: "ghost", size: "sm" })
+								.attr("aria-label", `Remove ${entryName(e, name)}, ${when(e.day)}`)
+								.on("click", RecordsPageMessage.ClickedRemove({ day: e.day, key: e.key }))
+								.children("Remove"),
+					},
+				],
+			}),
+		)
+	},
+})
+
+export const RecordsPage = RecordsPageNoDeps.pipe(Component.provide(PrintPage.layer))

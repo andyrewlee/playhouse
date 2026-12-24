@@ -1,0 +1,223 @@
+{
+  "id": "k3-m02-l02",
+  "order": 2,
+  "title": "Numerals 6 to 10: read and write",
+  "strand": "math",
+  "domain": "Math",
+  "week": 4,
+  "standards": ["K.CC.A.3"],
+  "objective": "Your child reads the numerals 0 to 10 in any order, writes 6 to 10 starting at the top with the same strokes each time, tells 6 and 9 apart, and labels a group of 6 to 10 objects with its numeral.",
+  "objectiveChild": "I can read and write the numbers 6, 7, 8, 9 and 10.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Number cards 0 to 20 (use 0 to 10)",
+    "An egg carton trimmed to 2 rows of 5 cups",
+    "Ten frame mat",
+    "20 grapes or pieces of dry pasta",
+    "A baking tray with a thin layer of salt",
+    "Crayons",
+    "Pencil and paper"
+  ],
+  "manipulatives": ["k3-pr-number-writing", "k3-pr-number-cards-0-20", "k3-pr-ten-frame"],
+  "vocabulary": [
+    {"word": "numeral", "meaning": "The written sign for a number, like 8."},
+    {
+      "word": "digit",
+      "meaning": "One of the signs 0 to 9. Ten is written with two digits: 1 and 0."
+    }
+  ],
+  "checks": [
+    {
+      "id": "k3-m02-l02-c1",
+      "prompt": "Show cards in this order: 9, 6, 10, 7, 8. 'What number is this?'",
+      "lookFor": "Nine, six, ten, seven, eight",
+      "ifNotYet": "Keep a 2-minute card flash and salt-tray warm-up going for the rest of this unit. Move on; the next lessons use these numerals every day.",
+      "standards": ["K.CC.A.3"],
+      "milestone": "4 of 4 correct; a reversed numeral counts if your child fixes it when comparing with a number strip."
+    },
+    {
+      "id": "k3-m02-l02-c2",
+      "prompt": "'Write the number 9.'",
+      "lookFor": "A recognizable 9 (not a 6)",
+      "ifNotYet": "Keep a 2-minute card flash and salt-tray warm-up going for the rest of this unit. Move on; the next lessons use these numerals every day.",
+      "standards": ["K.CC.A.3"],
+      "milestone": "4 of 4 correct; a reversed numeral counts if your child fixes it when comparing with a number strip."
+    },
+    {
+      "id": "k3-m02-l02-c3",
+      "prompt": "'Write the number 10.'",
+      "lookFor": "1 then 0, side by side",
+      "ifNotYet": "Keep a 2-minute card flash and salt-tray warm-up going for the rest of this unit. Move on; the next lessons use these numerals every day.",
+      "standards": ["K.CC.A.3"],
+      "milestone": "4 of 4 correct; a reversed numeral counts if your child fixes it when comparing with a number strip."
+    },
+    {
+      "id": "k3-m02-l02-c4",
+      "prompt": "Show 7 counters on a ten frame. 'Write how many.'",
+      "lookFor": "7",
+      "ifNotYet": "Keep a 2-minute card flash and salt-tray warm-up going for the rest of this unit. Move on; the next lessons use these numerals every day.",
+      "standards": ["K.CC.A.3"],
+      "milestone": "4 of 4 correct; a reversed numeral counts if your child fixes it when comparing with a number strip."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Write 6 to 10",
+        "instructions_parent": "Say the stroke chant as your child traces the gray numerals, then they write their own, starting at the top. For the counting rows, they count the pictures (crossing each off) and write how many. For the frame, they color the boxes. Stop after a few careful tries if their hand is tired.",
+        "items": [
+          {
+            "type": "trace-write",
+            "glyphs": ["6", "6", "6", "7", "7", "7"],
+            "prompt": "Trace, then write. Start at the top."
+          },
+          {
+            "type": "trace-write",
+            "glyphs": ["8", "8", "8", "9", "9", "9"],
+            "prompt": "Trace, then write."
+          },
+          {
+            "type": "trace-write",
+            "glyphs": ["10", "10", "10"],
+            "prompt": "Write a 1, then a 0 beside it."
+          },
+          {"type": "count-write", "picture": "fish", "count": 7},
+          {"type": "count-write", "picture": "star", "count": 9},
+          {
+            "type": "fill-frame",
+            "number": 6,
+            "frame": "ten",
+            "prompt": "Color 6 boxes. Write 6 under the frame."
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-number-writing", "k3-pr-number-cards-0-20", "k3-pr-ten-frame"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "trace",
+        "say": "Trace the number with your finger. Start at the green dot. Trace 6.",
+        "glyph": "6"
+      },
+      {"type": "trace", "say": "Trace 7.", "glyph": "7"},
+      {"type": "trace", "say": "Trace 8.", "glyph": "8"},
+      {"type": "trace", "say": "Trace 9.", "glyph": "9"},
+      {"type": "trace", "say": "Ten is a 1 and a 0. Trace the 1.", "glyph": "1"},
+      {"type": "trace", "say": "Now trace the 0. You wrote 10.", "glyph": "0"},
+      {
+        "type": "choose",
+        "say": "Listen and tap the number. Tap the 9.",
+        "options": [{"numeral": 6}, {"numeral": 9}, {"numeral": 8}],
+        "answer": 1,
+        "hints": [
+          "Look at each number. Which one has the shape you heard? Is it one digit or two?",
+          "Say the number. Count up to it on your fingers. Which number looks like your card?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the 6.",
+        "options": [{"numeral": 6}, {"numeral": 9}, {"numeral": 7}],
+        "answer": 0,
+        "hints": [
+          "Look at each number. Which one has the shape you heard? Is it one digit or two?",
+          "Say the number. Count up to it on your fingers. Which number looks like your card?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the 10.",
+        "options": [{"numeral": 1}, {"numeral": 0}, {"numeral": 10}],
+        "answer": 2,
+        "hints": [
+          "Look at each number. Which one has the shape you heard? Is it one digit or two?",
+          "Say the number. Count up to it on your fingers. Which number looks like your card?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the 7.",
+        "options": [{"numeral": 1}, {"numeral": 7}, {"numeral": 4}],
+        "answer": 1,
+        "hints": [
+          "Look at each number. Which one has the shape you heard? Is it one digit or two?",
+          "Say the number. Count up to it on your fingers. Which number looks like your card?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count the ten frame. Tap the number that tells how many.",
+        "picture": "apple",
+        "count": 6,
+        "options": [6, 7, 9],
+        "answer": 6,
+        "arrangement": "ten-frame",
+        "hints": [
+          "Look at the top row. Is it full? A full row is 5.",
+          "Start at 5 and count on the ones in the bottom row. What number do you land on?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count the ten frame. Tap the number that tells how many.",
+        "picture": "apple",
+        "count": 8,
+        "options": [7, 8, 10],
+        "answer": 8,
+        "arrangement": "ten-frame",
+        "hints": [
+          "Look at the top row. Is it full? A full row is 5.",
+          "Start at 5 and count on the ones in the bottom row. What number do you land on?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count the ten frame. Tap the number that tells how many.",
+        "picture": "apple",
+        "count": 10,
+        "options": [8, 9, 10],
+        "answer": 10,
+        "arrangement": "ten-frame",
+        "hints": [
+          "Look at the top row. Is it full? A full row is 5.",
+          "Start at 5 and count on the ones in the bottom row. What number do you land on?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count the ten frame. Tap the number that tells how many.",
+        "picture": "apple",
+        "count": 9,
+        "options": [6, 9, 10],
+        "answer": 9,
+        "arrangement": "ten-frame",
+        "hints": [
+          "Look at the top row. Is it full? A full row is 5.",
+          "Start at 5 and count on the ones in the bottom row. What number do you land on?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count the ten frame. Tap the number that tells how many.",
+        "picture": "apple",
+        "count": 7,
+        "options": [7, 8, 1],
+        "answer": 7,
+        "arrangement": "ten-frame",
+        "hints": [
+          "Look at the top row. Is it full? A full row is 5.",
+          "Start at 5 and count on the ones in the bottom row. What number do you land on?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Ten Frame Flip: Flip a card. Your child builds that number on the ten frame, then says it as '5 and some more'. Take turns; they check your frame."
+      }
+    ]
+  }
+}

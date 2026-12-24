@@ -1,0 +1,306 @@
+{
+  "id": "g6-s01-l02",
+  "order": 2,
+  "title": "Solids, liquids and gases",
+  "strand": "science",
+  "domain": "Science",
+  "standards": [
+    "MS-PS1-4"
+  ],
+  "objective": "Your child tests how air and water squeeze, how color spreads in hot and cold water, and how trapped air swells when it is warmed. They model the particles in a solid, a liquid and a gas and use the model to explain what they saw.",
+  "objectiveChild": "I can explain what solids, liquids and gases do by saying how their particles move.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "Three empty plastic drink bottles of the same kind, two with caps",
+    "Two clear glasses",
+    "Food coloring",
+    "Ice water and hot tap water",
+    "A balloon",
+    "Two bowls",
+    "A baking tray with sides",
+    "About 60 dried beans or beads",
+    "A die",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {
+      "word": "particle",
+      "meaning": "A tiny piece of matter: an atom or a molecule."
+    },
+    {
+      "word": "solid",
+      "meaning": "Matter whose particles jiggle in place, so it keeps its shape."
+    },
+    {
+      "word": "liquid",
+      "meaning": "Matter whose particles touch but slide past each other, so it flows."
+    },
+    {
+      "word": "gas",
+      "meaning": "Matter whose particles fly around far apart, so it fills its container."
+    },
+    {
+      "word": "temperature",
+      "meaning": "A measure of how fast particles are moving, on average."
+    },
+    {
+      "word": "viscous",
+      "meaning": "Thick and slow to flow, like honey or pitch."
+    }
+  ],
+  "prerequisites": [
+    "g6-s01-l01"
+  ],
+  "checks": [
+    {
+      "id": "g6-s01-l02-c1",
+      "prompt": "Put a capped, empty plastic bottle on the table. Say: 'I'm going to put this in the freezer for an hour. Predict what it will look like, and explain it with particles.'",
+      "lookFor": "The sides will pull in a little. No air leaves; the particles slow down, hit the sides less hard and take up less room.",
+      "ifNotYet": "Do it for real, then stand the bottle in warm water and watch it pop back. Have your child say what the particles are doing at each moment. Ask again with a balloon.",
+      "standards": [
+        "MS-PS1-4"
+      ],
+      "milestone": "Explains the states of matter by how particles move."
+    },
+    {
+      "id": "g6-s01-l02-c2",
+      "prompt": "Say: 'Draw ice, water and steam as if you could see ten molecules of each. Then tell me what is the same in all three drawings.'",
+      "lookFor": "Ice in fixed places and close together, water close together but jumbled, steam far apart. The molecules are the same size and the same kind in all three.",
+      "ifNotYet": "Shake the bean tray gently, harder, and then flat with few beans. After each one your child draws what they saw, tracing the same bean for every dot.",
+      "standards": [
+        "MS-PS1-4"
+      ],
+      "milestone": "Explains the states of matter by how particles move."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g6-s01-l02.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Solids, liquids and gases",
+        "instructions_parent": "Your child works from memory. Let them draw particles beside any answer. In 4, compare the size, number and spacing of the dots with the answer key. In 5, look for a reason that uses particles.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "What are the particles in a solid doing? Name one thing they are *not* doing.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "A full water bottle is hard to squash and a bottle of air is easy. Explain why, using particles.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "What does a thermometer really tell you about the particles in your soup?",
+            "answer": "lines",
+            "lines": 1
+          },
+          {
+            "type": "problem",
+            "text": "Draw the same 8 particles twice: once as a solid and once as a gas in the same size box.",
+            "answer": "space",
+            "space": 1.4
+          },
+          {
+            "type": "problem",
+            "text": "Marisol lets the air out of a hot car tire until the gauge reads just right. What will the gauge read the next cold morning: the same, higher or lower? Why?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Kofi says, \"When a metal bridge gets hot it grows longer because its atoms get bigger.\" Fix his explanation.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "A drop of ink spreads through cold water in about 20 minutes. Give two ways to make it spread faster without touching the ink, and say how each one works.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Glass, butter, sand, toothpaste: choose one that is hard to call a solid or a liquid. Say which you would choose and what test you would do to back up your answer.",
+            "answer": "lines",
+            "lines": 3
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {
+        "type": "show",
+        "say": "The particles in everything are always moving. How they move makes a solid, a liquid or a gas.",
+        "show": [
+          {
+            "text": "solid"
+          },
+          {
+            "text": "liquid"
+          },
+          {
+            "text": "gas"
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which kind of matter is it?",
+        "bins": [
+          {
+            "text": "Solid"
+          },
+          {
+            "text": "Liquid"
+          },
+          {
+            "text": "Gas"
+          }
+        ],
+        "items": [
+          {
+            "text": "particles jiggle in place",
+            "bin": 0
+          },
+          {
+            "text": "particles slide past each other",
+            "bin": 1
+          },
+          {
+            "text": "particles fly far apart",
+            "bin": 2
+          },
+          {
+            "text": "fills any container",
+            "bin": 2
+          },
+          {
+            "text": "keeps its own shape",
+            "bin": 0
+          }
+        ],
+        "hints": [
+          "Do the particles keep the same neighbors?",
+          "Close and in place, close and sliding, or far apart?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why can you squash a bottle of air but not a bottle of water?",
+        "options": [
+          {
+            "text": "Water is stronger than air"
+          },
+          {
+            "text": "Air particles are softer"
+          },
+          {
+            "text": "There is a lot of empty space between air particles"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Which one has room for its particles to move closer?",
+          "In water the particles are already touching."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A sealed balloon is moved from a warm room to a cold porch. What happens?",
+        "options": [
+          {
+            "text": "It shrinks, because the particles get smaller"
+          },
+          {
+            "text": "It shrinks, because the particles slow down"
+          },
+          {
+            "text": "It grows, because cold air is heavy"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Does the number of particles change? Does their size?",
+          "Slower particles hit the rubber less hard."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A drop of color goes into cold water and another into hot. Nobody stirs. Which spreads faster?",
+        "options": [
+          {
+            "text": "The hot one"
+          },
+          {
+            "text": "The cold one"
+          },
+          {
+            "text": "Both the same"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "In which glass are the water molecules moving faster?",
+          "Faster molecules bump the color around more."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these in order, from the slowest particles to the fastest.",
+        "items": [
+          {
+            "text": "water ice from the freezer"
+          },
+          {
+            "text": "cold tap water"
+          },
+          {
+            "text": "hot tea"
+          },
+          {
+            "text": "steam from a kettle"
+          }
+        ],
+        "hints": [
+          "Which one is coldest?",
+          "Temperature tells you how fast the particles move. Go from cold to hot."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Pitch cracks when you hit it, but over years it drips. What is it?",
+        "options": [
+          {
+            "text": "A solid, because it cracks"
+          },
+          {
+            "text": "A very thick liquid, because its particles slowly slide past each other"
+          },
+          {
+            "text": "A gas that got stuck"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Do its particles ever trade places?",
+          "Anything that flows, even very slowly, has particles that slip past each other."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You can explain matter by its moving particles!",
+        "offscreen": "Smell something from across a room. Tell someone how its particles reached your nose."
+      }
+    ]
+  }
+}

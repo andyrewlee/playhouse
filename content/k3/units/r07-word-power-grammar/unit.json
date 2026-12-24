@@ -1,0 +1,201 @@
+{
+  "id": "k3-r07",
+  "number": 27,
+  "title": "Word Power: Grammar",
+  "theme": "Reading, Writing, Speaking and Language",
+  "weeks": [24, 25, 26, 27],
+  "lessons": ["k3-r07-l01", "k3-r07-l02", "k3-r07-l03", "k3-r07-l04", "k3-r07-l05", "k3-r07-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "k3-r07-check-01",
+      "prompt": "Mix 6 cards: dog, ball, apple, jump, run, swim. 'Sort them: naming words (things) and action words (things you do).'",
+      "lookFor": "Things: dog, ball, apple. Actions: jump, run, swim.",
+      "ifNotYet": "Revisit k3-r07-l01. Play: Naming and action words: you name a thing (ball), your child says what it can do (bounce). Noun/verb cards (k3-pr-word-meaning-cards): sort into 'things' and 'actions'. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.1.b"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r07-l01"]
+    },
+    {
+      "id": "k3-r07-check-03",
+      "prompt": "'One hat, two...? One dish, two...? One fox, two...?'",
+      "lookFor": "Hats, dishes, foxes.",
+      "ifNotYet": "Revisit k3-r07-l02, k3-f10-l05. Play: One and more: 'One cat, two...?' with toys; include -es words (box, boxes; dish, dishes). Plural I-spy: 'I spy two ___.' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.1.c"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r07-l02"]
+    },
+    {
+      "id": "k3-r07-check-05",
+      "prompt": "'If I say cats, is it one cat or more than one? What part of the word told you?'",
+      "lookFor": "More than one; the /s/ at the end.",
+      "ifNotYet": "Revisit k3-r07-l02, k3-f10-l05. Play: Word part play: happy/unhappy, tie/untie, do/redo, help/helpful, fear/fearless; 'What does the part change?' -s and -ed listening: 'Is it one or more? Now or yesterday?' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.4.b"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r07-l02"]
+    },
+    {
+      "id": "k3-r07-check-07",
+      "prompt": "Show a picture. 'Ask me a where question about it.' Then a 'who' question.",
+      "lookFor": "'Where is the dog?', 'Who is that?'",
+      "ifNotYet": "Revisit k3-r07-l03. Play: Question word cards (k3-pr-question-word-cards): pick a card and ask a question about a picture using that word. Twenty questions with who, what and where. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.1.d"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r07-l03"]
+    },
+    {
+      "id": "k3-r07-check-09",
+      "prompt": "Give a fuzzy direction: 'Put it over there.' (Don't say what or where.)",
+      "lookFor": "'Put what? Where?'",
+      "ifNotYet": "Revisit k3-r07-l03, k3-r01-l05, k3-r06-l05. Play: Give a fuzzy direction on purpose ('Bring me the thing'); praise your child for asking 'Which thing?' Practice phrases: 'Can you help me?', 'What does ___ mean?', 'Can you say it again?' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["SL.K.3"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r07-l03"]
+    },
+    {
+      "id": "k3-r07-check-11",
+      "prompt": "'Put the teddy in the box. Now on the box. Take it off the box. Take the spoon out of the cup.'",
+      "lookFor": "In, on, off, out: all correct.",
+      "ifNotYet": "Revisit k3-r07-l04. Play: Simon says with position words: put the spoon in the cup, on the plate, off the table. Position word cards (k3-pr-position-cards): act out each card. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.1.e"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r07-l04"]
+    },
+    {
+      "id": "k3-r07-check-13",
+      "prompt": "Show a picture of a cat sleeping (or any action). 'Tell me about it in a whole sentence.'",
+      "lookFor": "'The cat is sleeping.'",
+      "ifNotYet": "Revisit k3-r07-l05, k3-r04-l04, k3-r06-l02. Play: Sentence stretch: start with 'The dog runs.' and add who, where, when: 'The big dog runs in the park.' Sentence builder strips (k3-pr-sentence-builder): build a sentence and make it longer. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.1.f"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r07-l05"]
+    },
+    {
+      "id": "k3-r07-check-15",
+      "prompt": "Mini show and tell: your child shows one toy and tells about it.",
+      "lookFor": "Clear and loud enough.",
+      "ifNotYet": "Revisit k3-r07-l05, k3-r04-l05, k3-r05-l05. Play: Speaker of the day: your child tells the family about their day standing up, in a big clear voice. Feelings check-in: 'I feel ___ because ___.' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["SL.K.6"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r07-l05"]
+    },
+    {
+      "id": "k3-r07-check-17",
+      "prompt": "Say 6 letters, one at a time, and your child writes each on lined paper without the chart: big D, big R, big G, big E, big Q, big S.",
+      "lookFor": "D R G E Q S, each readable, started at the top and reaching from the top line to the bottom line.",
+      "ifNotYet": "Revisit k3-r07-l06. Play: Big or Small?: flip a letter card and write its big form for 1 point or its small form for 2 points. Salt tray letters: say a letter name, your child writes it in the salt starting at the top. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.1.a"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r07-l06"]
+    },
+    {
+      "id": "k3-r07-check-02",
+      "prompt": "'What can you do with a ball? Tell me in a sentence.'",
+      "lookFor": "'I can kick the ball.' (any sentence with a fitting verb).",
+      "ifNotYet": "Revisit k3-r07-l01. Play: Naming and action words: you name a thing (ball), your child says what it can do (bounce). Noun/verb cards (k3-pr-word-meaning-cards): sort into 'things' and 'actions'. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.1.b"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r07-l01"]
+    },
+    {
+      "id": "k3-r07-check-04",
+      "prompt": "Hold up 3 spoons. 'What are these?' Then 3 boxes or toy buses.",
+      "lookFor": "Spoons; boxes or buses.",
+      "ifNotYet": "Revisit k3-r07-l02, k3-f10-l05. Play: One and more: 'One cat, two...?' with toys; include -es words (box, boxes; dish, dishes). Plural I-spy: 'I spy two ___.' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.1.c"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r07-l02"]
+    },
+    {
+      "id": "k3-r07-check-06",
+      "prompt": "'Listen: two foxes. How many foxes? What sound at the end tells you?'",
+      "lookFor": "More than one (two); the /ez/ ending.",
+      "ifNotYet": "Revisit k3-r07-l02, k3-f10-l05. Play: Word part play: happy/unhappy, tie/untie, do/redo, help/helpful, fear/fearless; 'What does the part change?' -s and -ed listening: 'Is it one or more? Now or yesterday?' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.4.b"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r07-l02"]
+    },
+    {
+      "id": "k3-r07-check-08",
+      "prompt": "'Which question word do I use if I want to know the time something happens? If I want to know the person?'",
+      "lookFor": "When; who.",
+      "ifNotYet": "Revisit k3-r07-l03. Play: Question word cards (k3-pr-question-word-cards): pick a card and ask a question about a picture using that word. Twenty questions with who, what and where. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.1.d"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r07-l03"]
+    },
+    {
+      "id": "k3-r07-check-10",
+      "prompt": "'I know a new game. Ask me questions to find out how to play it.'",
+      "lookFor": "'How do you play?', 'What do I do first?'",
+      "ifNotYet": "Revisit k3-r07-l03, k3-r01-l05, k3-r06-l05. Play: Give a fuzzy direction on purpose ('Bring me the thing'); praise your child for asking 'Which thing?' Practice phrases: 'Can you help me?', 'What does ___ mean?', 'Can you say it again?' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["SL.K.3"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r07-l03"]
+    },
+    {
+      "id": "k3-r07-check-12",
+      "prompt": "Place the spoon by the cup, then give the teddy to your child from you. 'Where is the spoon? Who did the teddy come from?'",
+      "lookFor": "By (next to) the cup; from you.",
+      "ifNotYet": "Revisit k3-r07-l04. Play: Simon says with position words: put the spoon in the cup, on the plate, off the table. Position word cards (k3-pr-position-cards): act out each card. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.1.e"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r07-l04"]
+    },
+    {
+      "id": "k3-r07-check-14",
+      "prompt": "'The dog runs. Make it bigger: where? how?'",
+      "lookFor": "'The dog runs fast in the park.'",
+      "ifNotYet": "Revisit k3-r07-l05, k3-r04-l04, k3-r06-l02. Play: Sentence stretch: start with 'The dog runs.' and add who, where, when: 'The big dog runs in the park.' Sentence builder strips (k3-pr-sentence-builder): build a sentence and make it longer. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.1.f"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r07-l05"]
+    },
+    {
+      "id": "k3-r07-check-16",
+      "prompt": "'How do you feel when it's your birthday? Why?'",
+      "lookFor": "A clear sentence with a feeling and reason.",
+      "ifNotYet": "Revisit k3-r07-l05, k3-r04-l05, k3-r05-l05. Play: Speaker of the day: your child tells the family about their day standing up, in a big clear voice. Feelings check-in: 'I feel ___ because ___.' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["SL.K.6"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r07-l05"]
+    },
+    {
+      "id": "k3-r07-check-18",
+      "prompt": "Say 6 small letters, one at a time: small b, small a, small y, small h, small e, small g. Your child writes each one on lined paper.",
+      "lookFor": "b a y h e g, each started at the top: b and h tall, a and e under the dashed line, y and g with tails below the bottom line.",
+      "ifNotYet": "Revisit k3-r07-l06. Play: Big or Small?: flip a letter card and write its big form for 1 point or its small form for 2 points. Salt tray letters: say a letter name, your child writes it in the salt starting at the top. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.1.a"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r07-l06"]
+    },
+    {
+      "id": "k3-r07-check-m1",
+      "prompt": "'Put two spoons in the cup. Now tell me where the spoons are.'",
+      "lookFor": "'The spoons are in the cup.' Does your child say spoons with the s on the end?",
+      "ifNotYet": "Revisit k3-r07-l02, k3-r07-l04. Play: Where are the toys: put two of the same toy somewhere and your child tells you where they are in a sentence. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["L.K.1.e", "L.K.1.c"],
+      "lessons": ["k3-r07-l02", "k3-r07-l04"]
+    },
+    {
+      "id": "k3-r07-check-m2",
+      "prompt": "'Ask me a question that starts with when.' Answer it. 'Now tell me something you did today in a whole sentence.'",
+      "lookFor": "A real when question; a complete sentence about your child's day. Is their question a real question, not a statement?",
+      "ifNotYet": "Revisit k3-r07-l03, k3-r07-l05. Play: Question ping-pong: take turns asking who, what, where and when questions, and answer in whole sentences. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["L.K.1.d", "L.K.1.f"],
+      "lessons": ["k3-r07-l03", "k3-r07-l05"]
+    }
+  ],
+  "manipulativePdfs": [
+    "printables/pdf/k3-pr-word-meaning-cards.pdf",
+    "printables/pdf/k3-pr-sorting-mats.pdf",
+    "printables/pdf/k3-pr-picture-cards.pdf",
+    "printables/pdf/k3-pr-question-word-cards.pdf",
+    "printables/pdf/k3-pr-position-cards.pdf",
+    "printables/pdf/k3-pr-sentence-builder.pdf"
+  ]
+}

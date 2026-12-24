@@ -1,0 +1,178 @@
+{
+  "id": "g4-r02-l04",
+  "order": 4,
+  "title": "How a text is built",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.4.5"],
+  "objective": "Your child describes how the information in a text about the Moon is organized: time order, comparison, cause and effect, or problem and solution. They use signal words and the author's purpose to tell the four structures apart, and explain how knowing the structure helps them follow and remember the information.",
+  "objectiveChild": "I can tell how a text or part of a text is organized: time order, comparison, cause and effect, or problem and solution.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The text Our Moon, printed in large type",
+    "Four index cards",
+    "Highlighters or crayons in four colors",
+    "A flashlight",
+    "An orange or a ball",
+    "Six to eight short texts from home, like recipes and articles",
+    "Paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "text structure", "meaning": "The way an author organizes the information in a text or part of a text."},
+    {"word": "time order", "meaning": "Events or steps told in the order they happen."},
+    {"word": "comparison", "meaning": "Telling how two or more things are alike and different."},
+    {"word": "cause and effect", "meaning": "Telling what happens and why it happens."},
+    {"word": "problem and solution", "meaning": "Telling about a problem and how people solved it or could solve it."},
+    {"word": "signal words", "meaning": "Words such as first, but, because and solution that show how ideas connect."}
+  ],
+  "prerequisites": ["g4-r02-l03", "g4-r02-l02"],
+  "checks": [
+    {
+      "id": "g4-r02-l04-c1",
+      "prompt": "Point to A Month of Moon Shapes and Earth and the Moon. Ask: 'How is each part organized? Show me two signal words in each, and tell me why the author chose that structure.'",
+      "lookFor": "A Month of Moon Shapes: time order (over the next few nights, about a week after, then, until). Earth and the Moon: comparison (but, while, both, however, different). Your child says time order fits a change over a month and comparison fits two different worlds.",
+      "ifNotYet": "Highlight the signal words together first, one color per part. Ask 'Is this part telling things in order, or how two things are alike and different?'",
+      "standards": ["RI.4.5"],
+      "milestone": "Names the structure of two parts of a text, with signal words and a reason."
+    },
+    {
+      "id": "g4-r02-l04-c2",
+      "prompt": "Point to Visiting a World Without Air. Ask: 'How is this part organized? What is the problem, and what is the solution?'",
+      "lookFor": "Problem and solution. Problem: the Moon has no air to breathe and its temperatures can be deadly. Solution: the spacesuit, with a backpack that gives oxygen and cooling water, many layers and a gold-coated visor.",
+      "ifNotYet": "Fold a paper in half and label the halves Problem and Solution. Read the part together and sort its sentences onto the two halves.",
+      "standards": ["RI.4.5"],
+      "milestone": "Describes a problem and solution structure, naming the problem and the solution."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-r02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How a text is built",
+        "instructions_parent": "Your child reads Why the Moon Seems to Change and Visiting a World Without Air alone. Read each question aloud; your child answers out loud, pointing to the words in the text, then writes a short answer on the lines.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "How is A Month of Moon Shapes organized? Name two signal words.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "How is Why the Moon Seems to Change organized? What is the cause, and what is the effect?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "How is Earth and the Moon organized? Name two ways Earth and the Moon are different and one way they are alike.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "How is Visiting a World Without Air organized? What is the problem? What is the solution?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Emeka is writing instructions for a younger cousin on how to plant a bean seed in a cup. Which structure fits best?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Lina's backyard pond froze solid overnight, and Lina wants to write about why. Which structure fits best?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Kai is writing a report on how frogs and toads are alike and different. Which structure fits best?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Earth and the Moon has the word because in it. Why is it still mostly a comparison?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Freya sees no Moon at all tonight: it's a new moon. About how long until the full moon? Which part told you?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Pick one part and rewrite its first sentence so it fits a different structure. Tell which one.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Our Moon together before this game. Your child names how each part is organized and uses signal words to tell the structures apart.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Authors build information texts in different ways. Four common structures are time order, comparison, cause and effect, and problem and solution.",
+        "show": {"text": "Time order. Comparison. Cause and effect. Problem and solution."}
+      },
+      {
+        "type": "choose",
+        "say": "How is the part A Month of Moon Shapes organized?",
+        "options": [
+          {"text": "Time order"},
+          {"text": "Comparison"},
+          {"text": "Problem and solution"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Look at the signal words: over the next few nights, about a week later, then, until.",
+          "Do those words tell when things happen, or how two things are different?"
+        ],
+        "praise": "Yes. The Moon's shapes are told night by night, in order."
+      },
+      {
+        "type": "choose",
+        "say": "How is the part Earth and the Moon organized?",
+        "options": [
+          {"text": "Time order"},
+          {"text": "Problem and solution"},
+          {"text": "Comparison"}
+        ],
+        "answer": 2,
+        "hints": [
+          "The part talks about two worlds.",
+          "Look for the words but, while, both and however. Are they showing alike and different?"
+        ],
+        "praise": "Right. The author compares two worlds."
+      },
+      {
+        "type": "sort",
+        "say": "Does each signal word usually show cause and effect, or comparison?",
+        "bins": [{"text": "Cause and effect"}, {"text": "Comparison"}],
+        "items": [
+          {"text": "because", "bin": 0},
+          {"text": "as a result", "bin": 0},
+          {"text": "while", "bin": 1},
+          {"text": "both", "bin": 1}
+        ],
+        "hints": [
+          "Cause and effect words tell why. Comparison words tell alike or different.",
+          "Which words could start the answer to a why question?"
+        ],
+        "praise": "Good sorting. Signal words are clues to a text's structure."
+      },
+      {
+        "type": "choose",
+        "say": "Why does the Moon's shape seem to change? Use the cause and effect part.",
+        "options": [
+          {"text": "We see different amounts of the Moon's sunlit half as it travels around Earth."},
+          {"text": "Earth's shadow covers part of the Moon every night."},
+          {"text": "The Moon grows bigger and then smaller each month."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Read Why the Moon Seems to Change. What always lights up half of the Moon?",
+          "As the Moon travels around Earth, what changes: the Moon, or how much of its lit half we see?"
+        ],
+        "praise": "Yes. You followed the cause to the effect."
+      },
+      {
+        "type": "choose",
+        "say": "How is the part Visiting a World Without Air organized?",
+        "options": [
+          {"text": "Comparison"},
+          {"text": "Problem and solution"},
+          {"text": "Time order"}
+        ],
+        "answer": 1,
+        "hints": [
+          "The part says the astronauts had to solve something.",
+          "Find the words problem and solution. What do they tell you?"
+        ],
+        "praise": "Right. No air and deadly temperatures were the problem, and the spacesuit was the solution."
+      },
+      {
+        "type": "order",
+        "say": "Use the time order part. Put the Moon's shapes in order, starting at the new moon.",
+        "items": [
+          {"text": "New moon: no Moon in the sky"},
+          {"text": "A thin crescent"},
+          {"text": "First quarter: half of the face is bright"},
+          {"text": "Full moon: the whole face is bright"}
+        ],
+        "hints": [
+          "Each night after the new moon, the lit part grows a little.",
+          "Which comes about a week after the new moon, and which about a week after that?"
+        ],
+        "praise": "You used the time order to follow the whole pattern."
+      },
+      {
+        "type": "done",
+        "say": "You can tell how a text is built, and that helps you follow it!",
+        "offscreen": "Look at the Moon tonight with your grown-up, if you can see it. Which shape is it? Use time order words to say what it will look like next week."
+      }
+    ]
+  }
+}

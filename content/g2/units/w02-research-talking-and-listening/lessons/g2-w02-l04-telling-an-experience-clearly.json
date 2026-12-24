@@ -1,0 +1,161 @@
+{
+  "id": "g2-w02-l04",
+  "order": 4,
+  "title": "Telling an experience clearly",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["SL.2.4", "SL.2.6"],
+  "objective": "Your child tells a story or recounts an experience in order, with facts that belong and describing details, speaking loudly and clearly enough to be heard, in sentences that connect. When a listener asks for more detail or for something to be made clear, your child answers in complete sentences, and learns when a short answer is fine and when a full sentence is needed.",
+  "objectiveChild": "I can tell about something that happened, in order, with details that fit, in a clear voice and complete sentences.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The two recounts Our Trip to the Apple Orchard in this lesson, copied or printed",
+    "Paper and a pencil",
+    "A marker",
+    "A small object from a recent outing, such as a ticket, a leaf or a photo, if you have one"
+  ],
+  "vocabulary": [
+    {"word": "recount", "meaning": "To tell about something that really happened, in order."},
+    {"word": "relevant", "meaning": "Fits with what you are telling about. A detail about your cousin's bike is not relevant to a story about apples."},
+    {"word": "describing details", "meaning": "Words that help listeners see, hear, smell, taste or feel what happened."},
+    {"word": "audible", "meaning": "Loud and clear enough for listeners to hear."},
+    {"word": "complete sentence", "meaning": "A group of words that tells who or what, and what they did or are, and makes sense on its own."}
+  ],
+  "prerequisites": ["g2-w02-l03", "g2-w01-l03"],
+  "checks": [
+    {
+      "id": "g2-w02-l04-c1",
+      "prompt": "Say: 'Stand up and tell the family about something fun you did this month. Tell who was there and where, what happened in order, and how it felt.'",
+      "lookFor": "Who and where at the start, three or more events in order joined with time words (first, next, then, at the end), only details that fit, at least two describing details, a voice everyone can hear, and sentences that connect.",
+      "ifNotYet": "Plan on the recount hand first, one finger at a time, and practice telling it to a stuffed animal across the room before telling the family.",
+      "standards": ["SL.2.4"],
+      "milestone": "Recounts an experience in order with relevant facts, describing details and a clear, audible voice."
+    },
+    {
+      "id": "g2-w02-l04-c2",
+      "prompt": "While your child tells about the outing, ask two questions that need more detail or clearing up: 'Wait, who is Max?' and 'What did the goat do, exactly?'",
+      "lookFor": "Each answer is a complete sentence that gives the detail asked for, such as 'Max is my friend from soccer.' and 'The goat grabbed my paper bag and ate it!'",
+      "ifNotYet": "Play Full sentence please this week: answer short questions in one word, then say them again as a complete sentence together.",
+      "standards": ["SL.2.6"],
+      "milestone": "Answers requests for detail or clarification in complete sentences."
+    },
+    {
+      "id": "g2-w02-l04-c3",
+      "prompt": "Ask: 'If I ask, Do you want milk?, do you need a whole sentence? If Grandpa asks on the phone, How was your trip?, what kind of answer should you give?'",
+      "lookFor": "A short answer like 'Yes, please' is fine for a quick question, but Grandpa's question needs complete sentences with details, because he wasn't there.",
+      "ifNotYet": "Sort pretend questions into short answer and full sentence answer together, and talk about who is asking and why.",
+      "standards": ["SL.2.6"],
+      "milestone": "Explains when complete sentences are needed to give detail or make something clear."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-w02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Telling an experience clearly",
+        "instructions_parent": "Read each item aloud and let your child answer out loud, then tick Done. Items 8 and 9 are told standing up, in a voice you can hear from across the room.",
+        "items": [
+          {"type": "oral", "text": "Say the parts of the recount hand."},
+          {"type": "oral", "text": "Thumbs up or down: in Chidi's story about his birthday party, which details fit? \"We ate chocolate cake.\" \"My shoe is untied.\" \"We played freeze dance.\" \"Dogs have four legs.\""},
+          {"type": "oral", "text": "Make this sentence more describing: \"The beach was nice.\""},
+          {"type": "oral", "text": "Rosa's family went on a picnic. Put her story in order: \"We ate our sandwiches by the water.\" \"We packed sandwiches.\" \"We drove to the lake.\" \"We cleaned up and went home.\""},
+          {"type": "oral", "text": "Is \"At the store.\" a complete sentence? Make it one."},
+          {"type": "oral", "text": "Your neighbor Mr. Petrov asks, \"Who did you play with today?\" Answer in a complete sentence."},
+          {"type": "oral", "text": "I say, \"I'm confused. Which park do you mean?\" Answer in a complete sentence that makes it clear."},
+          {"type": "oral", "text": "Tell a story you know well, such as The Three Little Pigs, using the recount hand, in a voice I can hear from across the room."},
+          {"type": "oral", "text": "Recount your morning today, with two describing details. Stand up and tell it to the family."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Play after reading the two orchard recounts together. Your child picks relevant and describing details, puts a recount in order, sorts complete sentences and chooses a clear way to speak.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A clear recount tells who, where, what happened in order, and how it felt, in complete sentences.",
+        "show": {"text": "Who and where. First, next, then, last. How it felt."}
+      },
+      {
+        "type": "choose",
+        "say": "Leo is telling about picking apples at the orchard. Which detail belongs in his story?",
+        "options": [{"text": "My cousin has a red bike at home."}, {"text": "My favorite show is about trucks."}, {"text": "My bag got so heavy with apples that it pulled on my arm."}],
+        "answer": 2,
+        "hints": [
+          "A relevant detail is about the orchard trip.",
+          "Which detail is about picking apples?"
+        ],
+        "praise": "Yes. That detail fits the story and helps us picture it."
+      },
+      {
+        "type": "order",
+        "say": "Put Leo's recount in order.",
+        "items": [
+          {"text": "We drove to the apple orchard."},
+          {"text": "We got a basket at the gate."},
+          {"text": "We picked apples from the trees."},
+          {"text": "We drank apple cider before we went home."}
+        ],
+        "hints": [
+          "What had to happen before they could get to the trees?",
+          "Going home is the end. What happened just before that?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort them. Which ones are complete sentences?",
+        "bins": [{"text": "Complete sentence"}, {"text": "Not a complete sentence"}],
+        "items": [
+          {"text": "We picked apples on Saturday.", "bin": 0},
+          {"text": "At the orchard.", "bin": 1},
+          {"text": "My dad lifted me up to the high branches.", "bin": 0},
+          {"text": "Red and shiny.", "bin": 1}
+        ],
+        "hints": [
+          "A complete sentence tells who or what, and what they did.",
+          "Does 'At the orchard' tell who did something? Does 'Red and shiny'?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Grandma asks, 'What did you do at the orchard?' Which answer gives her the detail she asked for?",
+        "options": [{"text": "Stuff."}, {"text": "We picked a whole basket of apples, and we fed the goats."}, {"text": "Apples."}],
+        "answer": 1,
+        "hints": [
+          "Grandma wasn't there. Which answer tells her what you did?",
+          "Look for the answer that is a complete sentence."
+        ],
+        "praise": "Right. A complete sentence gives Grandma the details she asked for."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence has the best describing details?",
+        "options": [{"text": "The apple was cold, crunchy and so juicy that it dripped down my chin."}, {"text": "The apple was good."}, {"text": "I had an apple."}],
+        "answer": 0,
+        "hints": [
+          "Describing details tell how something looked, felt, tasted or sounded.",
+          "Which sentence lets you taste and feel the apple?"
+        ],
+        "praise": "Yes. Now we can almost taste that apple."
+      },
+      {
+        "type": "choose",
+        "say": "You are telling your story to the family at dinner. How should you speak?",
+        "options": [{"text": "Loud enough for everyone to hear, clearly and not too fast"}, {"text": "In a whisper, looking at the floor"}, {"text": "As fast as you can"}],
+        "answer": 0,
+        "hints": [
+          "Your listeners need to hear every word.",
+          "Which choice helps the people at the far end of the table?"
+        ],
+        "praise": "Yes. A clear voice lets everyone enjoy your story."
+      },
+      {
+        "type": "done",
+        "say": "You told a clear recount with details that fit!",
+        "offscreen": "Tell a grown-up about your day in order, with two describing details."
+      }
+    ]
+  }
+}

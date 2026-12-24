@@ -1,0 +1,202 @@
+{
+  "id": "g5-r02-l07",
+  "order": 7,
+  "title": "Reasons, evidence and several sources",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.5.8", "RI.5.7"],
+  "objective": "Your child explains how the authors of a letter about a school milkweed garden use reasons and evidence to support two points, saying which reasons and evidence support which point, and catches a claim with no evidence. Then they draw on several print sources, a planting guide, a seed packet, a book index and search results, to solve a garden problem quickly.",
+  "objectiveChild": "I can show which reasons and evidence support each of an author's points, and use several sources to find an answer quickly.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The letter Let's Plant a Milkweed Garden and Sources A to D, printed in large type",
+    "A toothpaste box, sunscreen bottle or junk-mail flyer",
+    "A large sheet of paper",
+    "Sticky notes in two colors",
+    "A pencil",
+    "A timer",
+    "Index cards",
+    "A red pencil",
+    "Markers"
+  ],
+  "vocabulary": [
+    {"word": "point", "meaning": "An idea an author wants readers to believe."},
+    {"word": "reason", "meaning": "A statement that tells why an author's point is true."},
+    {"word": "evidence", "meaning": "Facts, numbers or examples that prove a reason and that someone could check."},
+    {"word": "claim", "meaning": "Something a person says is true, which may or may not have evidence behind it."},
+    {"word": "source", "meaning": "Any place information comes from, such as a book, a chart, a label or a website."},
+    {"word": "index", "meaning": "An alphabetical list at the back of a book that tells which pages each topic is on."}
+  ],
+  "prerequisites": ["g5-r02-l06", "g5-r02-l01"],
+  "checks": [
+    {
+      "id": "g5-r02-l07-c1",
+      "prompt": "Ask: 'What are the two points in Let's Plant a Milkweed Garden? Tell me which reasons and evidence support each one.'",
+      "lookFor": "Point 1, monarchs need more milkweed: caterpillars can eat only milkweed; milkweed has disappeared (fields and roadsides plowed, paved or mowed; monarchs cover much less forest in Mexico than in the 1990s). Point 2, the school is a good place to help: a small garden makes a difference (Oak Hill counted 38 caterpillars); it helps students learn (watching, measuring, records for science); it is easy (comes back every year).",
+      "ifNotYet": "Find 'Our first point is' and 'Our second point is' together and draw two boxes. Sort the reason and evidence notes one at a time, asking 'Which point does this help prove?'",
+      "standards": ["RI.5.8"],
+      "milestone": "Explains which reasons and evidence support which points."
+    },
+    {
+      "id": "g5-r02-l07-c2",
+      "prompt": "Ask: 'Which sentence in the letter has no evidence? Which reason has the strongest evidence, and why?'",
+      "lookFor": "\"Everybody knows butterflies are the most loved insects in the world\" has no evidence and supports neither point. Strongest: for example, milkweed disappearing, backed by the shrinking forest area measured by scientists, or the Oak Hill count of 38 caterpillars, because both are facts someone could check.",
+      "ifNotYet": "After each sentence, ask 'How do they know? Could someone check it?' Mark checkable facts with a check mark and the rest with a question mark.",
+      "standards": ["RI.5.8"],
+      "milestone": "Evaluates reasons and evidence, and identifies an unsupported claim."
+    },
+    {
+      "id": "g5-r02-l07-c3",
+      "prompt": "Ask: 'The club wants to plant milkweed seeds in a wet, sunny corner. Which kind, and when? Use the sources, and tell me which ones you used and how you found the answers fast.'",
+      "lookFor": "Swamp milkweed, from the Soil column of the planting guide. Plant the seeds in late fall, or keep them in a damp paper towel in the refrigerator for 30 days and plant in spring, from the seed packet. Your child goes straight to the right source and feature instead of reading everything.",
+      "ifNotYet": "Ask 'What two things do you need to know?' Write them down, then ask 'Which source is a table about kinds of milkweed? Which one is about one kind of seed?'",
+      "standards": ["RI.5.7"],
+      "milestone": "Draws on several sources to solve a problem efficiently."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-r02-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Reasons, evidence and several sources",
+        "instructions_parent": "Reread the letter and the sources together, with your child reading the letter alone. Then read each task aloud and let your child write the answers.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "What is the authors' first point?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Name the two reasons the authors give for their first point.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What evidence supports the reason that milkweed has disappeared?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What is the authors' second point?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which evidence supports the reason that even a small garden can make a difference?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Which sentence in the letter has no evidence? Why doesn't it help the argument?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Principal Okafor isn't convinced yet. Which reason in the letter do you think has the weakest evidence? What evidence could make it stronger?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Kenji wants orange flowers in his butterfly garden. Which source tells what color butterfly weed flowers are? What is the answer?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Rania borrowed Backyard Butterflies from the library. On which pages should she look to learn how to plant milkweed?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Esi, a garden club member, wants to plant swamp milkweed seeds in April. Using the sources, what should Esi do first, and when can Esi expect flowers?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Let's Plant a Milkweed Garden and Sources A to D together before this game. Your child matches reasons and evidence to points, catches an unsupported claim and uses the sources to solve a problem.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Authors support each point with reasons, and each reason with evidence. When you need an answer fast, pick the right source and use its features.",
+        "show": {"text": "Point -> reasons -> evidence"}
+      },
+      {
+        "type": "choose",
+        "say": "What is the first point in the letter?",
+        "options": [
+          {"text": "Butterflies are pretty."},
+          {"text": "Monarch butterflies need more milkweed."},
+          {"text": "Oak Hill School has a garden."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Find the sentence that starts 'Our first point is.'",
+          "A point is what the authors want you to believe. Which choice is a big idea, not one fact?"
+        ],
+        "praise": "Yes. The rest of that paragraph supports this point."
+      },
+      {
+        "type": "sort",
+        "say": "Which point does each reason or piece of evidence support?",
+        "bins": [{"text": "Monarchs need more milkweed"}, {"text": "Our school is a good place to help"}],
+        "items": [
+          {"text": "Monarch caterpillars can eat only milkweed.", "bin": 0},
+          {"text": "Fields and roadsides have been plowed, paved or mowed.", "bin": 0},
+          {"text": "Oak Hill students counted 38 caterpillars in their garden.", "bin": 1},
+          {"text": "Milkweed comes back every year on its own.", "bin": 1}
+        ],
+        "hints": [
+          "Is it about why monarchs are in trouble, or about why a school garden would work?",
+          "Look at which paragraph each sentence comes from."
+        ],
+        "praise": "Nice work. You matched each reason and piece of evidence to its point."
+      },
+      {
+        "type": "choose",
+        "say": "Which evidence supports the reason that milkweed has disappeared?",
+        "options": [
+          {"text": "Monarchs cover much less forest in their winter home than in the 1990s."},
+          {"text": "A garden fits with science lessons."},
+          {"text": "Milkweed comes back every year."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Which choice is about monarchs being in trouble?",
+          "Which choice is something scientists measure?"
+        ],
+        "praise": "Right. That measurement backs up the reason."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence from the letter has no evidence behind it?",
+        "options": [
+          {"text": "Oak Hill students counted 38 monarch caterpillars."},
+          {"text": "Monarch caterpillars can eat only milkweed."},
+          {"text": "Everybody knows butterflies are the most loved insects in the world."}
+        ],
+        "answer": 2,
+        "hints": [
+          "For each sentence, ask: how do they know? Could someone check it?",
+          "Watch out for words like everybody knows."
+        ],
+        "praise": "Good catch. A claim with no evidence doesn't help the argument."
+      },
+      {
+        "type": "choose",
+        "say": "Which source would answer fastest: which milkweed grows in wet soil?",
+        "options": [
+          {"text": "Source A, the planting guide"},
+          {"text": "Source C, the book index"},
+          {"text": "Source D, the search results"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Which source compares different kinds of milkweed?",
+          "Which source has a column about soil?"
+        ],
+        "praise": "Yes. The table answers it in one look."
+      },
+      {
+        "type": "choose",
+        "say": "Which milkweed should the club plant in the wet, sunny corner?",
+        "options": [
+          {"text": "Butterfly weed"},
+          {"text": "Swamp milkweed"},
+          {"text": "Any kind; it doesn't matter."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Look at the Soil column of the planting guide.",
+          "Which row says wet soil?"
+        ],
+        "praise": "Right. You used the source to solve the problem."
+      },
+      {
+        "type": "choose",
+        "say": "You want more help growing milkweed. Which search result should you open first?",
+        "options": [
+          {"text": "The ad selling seeds at 50% off"},
+          {"text": "The post in capital letters with no author's name"},
+          {"text": "The state university's garden help page"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which result is trying to sell you something?",
+          "Which result tells you who made it, and are they people who teach about plants?"
+        ],
+        "praise": "Yes. You chose a source you can trust."
+      },
+      {
+        "type": "done",
+        "say": "You matched reasons and evidence to points and used several sources to solve a problem!",
+        "offscreen": "Find an ad or a package that tries to convince you. Tell your grown-up its point and whether it gives real evidence."
+      }
+    ]
+  }
+}

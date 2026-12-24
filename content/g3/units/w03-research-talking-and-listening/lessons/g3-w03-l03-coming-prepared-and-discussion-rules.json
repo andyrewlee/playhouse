@@ -1,0 +1,144 @@
+{
+  "id": "g3-w03-l03",
+  "order": 3,
+  "title": "Coming prepared and discussion rules",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["SL.3.1.a", "SL.3.1.b"],
+  "objective": "Your child gets ready for a discussion by reading the material first, marking important parts and writing a question and a thought to bring, then uses that preparation to explore ideas in the discussion. Together you agree on discussion rules, and your child follows them: gaining the floor respectfully, listening with care, speaking one at a time and keeping to the topic.",
+  "objectiveChild": "I can come to a discussion prepared and follow our rules for talking and listening.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The story The Cracked Pot in this lesson, copied or printed in large type",
+    "Sticky notes",
+    "A pencil",
+    "A large sheet of paper for a rules poster",
+    "A marker",
+    "A small object to pass as a talking token, such as a spoon or a smooth stone",
+    "A phone timer",
+    "A second short story or article for day 2"
+  ],
+  "vocabulary": [
+    {"word": "discussion", "meaning": "A talk where people share ideas about one topic and listen to each other."},
+    {"word": "prepared", "meaning": "Ready ahead of time, because you read, looked or thought about it first."},
+    {"word": "evidence", "meaning": "A part of the text that shows why you think something."},
+    {"word": "gain the floor", "meaning": "Get your turn to speak in a polite way, such as waiting for a pause or raising your hand."},
+    {"word": "on topic", "meaning": "About the thing everyone is talking about right now."}
+  ],
+  "prerequisites": ["g3-w03-l02"],
+  "checks": [
+    {
+      "id": "g3-w03-l03-c1",
+      "prompt": "Give your child a short story or article the day before. Say: 'Tomorrow we'll discuss this. Get ready: read it, mark two important parts with sticky notes and write one question and one thought to bring.' The next day, hold a 5 minute discussion.",
+      "lookFor": "The text is read before the discussion, two marked parts, a written question and a thought, and in the discussion your child points to a marked part or reads it aloud to explain an idea.",
+      "ifNotYet": "Prepare together the first time: read one page, ask 'What part stuck with you?' and put a sticky note there, then say a question aloud and write it on a note.",
+      "standards": ["SL.3.1.a"],
+      "milestone": "Comes to the discussion prepared and uses the marked parts to explore the ideas."
+    },
+    {
+      "id": "g3-w03-l03-c2",
+      "prompt": "During a family discussion at a meal, watch your child for 5 minutes without reminders. Afterward ask: 'What were our discussion rules? Which did you follow, and how do you get a turn to talk politely?'",
+      "lookFor": "Your child waits for a pause or raises a hand before speaking, looks at the speaker, speaks one at a time and stays on the topic, and can name the rules and a polite way to gain the floor, such as 'Can I add something?'",
+      "ifNotYet": "Use the talking token for a week of meals. Before each discussion, read the rules poster aloud together and choose one rule to practice.",
+      "standards": ["SL.3.1.b"],
+      "milestone": "Follows the agreed rules without reminders and names how to gain the floor respectfully."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-w03-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Coming prepared and discussion rules",
+        "instructions_parent": "Your child reads a second short story or article the evening before and marks it with sticky notes. Read each item aloud; they write short answers for 1 to 5 and do 6 to 8 out loud with you, with a talking token for the discussion.",
+        "items": [
+          {"type": "problem", "text": "What are three things you do to come to a discussion prepared?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name two of our discussion rules.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Amara's grandpa is telling the family about his fishing trip, and Amara has a great idea to add. What should she do?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Your sister Nadia just said June was brave. Say it politely: you want to add to what Nadia said.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "In a talk about The Cracked Pot, your cousin Hiroshi starts talking about a movie he saw. What could you say?", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "Show me the parts you marked in today's text. Why did you mark each one?"},
+          {"type": "oral", "text": "Hold a 5 minute discussion about today's text with the talking token. Use at least one of your marked parts as evidence."},
+          {"type": "oral", "text": "After the discussion, tell me one rule you followed well and one you want to work on."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read The Cracked Pot together before this game. Your child picks what coming prepared looks like, chooses a respectful way to get a turn, sorts actions that follow or break discussion rules and finds comments that stay on topic.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A good discussion starts before it begins: you read and get ready. Then everyone follows the rules.",
+        "show": {"text": "Read first. Mark it. Bring a question."}
+      },
+      {
+        "type": "choose",
+        "say": "Your family will discuss a story tonight. Which shows you came prepared?",
+        "options": [{"text": "You read the story this afternoon and wrote a question on a sticky note."}, {"text": "You see the story for the first time at dinner."}, {"text": "You bring a toy to show everyone."}],
+        "answer": 0,
+        "hints": [
+          "Prepared means ready ahead of time. Which one did something before the discussion?",
+          "Which one read the story and has something to bring to the talk?"
+        ],
+        "praise": "Yes! Reading first and bringing a question means you have ideas to share."
+      },
+      {
+        "type": "choose",
+        "say": "You want to speak, but Dad is in the middle of a sentence. What is the respectful way to get a turn?",
+        "options": [{"text": "Talk louder than Dad."}, {"text": "Wait for him to finish, then say: Can I add something?"}, {"text": "Leave the table."}],
+        "answer": 1,
+        "hints": [
+          "Our rules say one person speaks at a time. What should you do while someone is talking?",
+          "Which way lets Dad finish and still gets you a turn?"
+        ],
+        "praise": "Right. Waiting for a pause and asking politely is how you gain the floor."
+      },
+      {
+        "type": "sort",
+        "say": "Does it follow our discussion rules, or break one?",
+        "bins": [{"text": "Follows the rules"}, {"text": "Breaks a rule"}],
+        "items": [
+          {"text": "Looking at the person who is talking", "bin": 0},
+          {"text": "Talking at the same time as someone else", "bin": 1},
+          {"text": "Waiting for a pause before you speak", "bin": 0},
+          {"text": "Changing the topic to a video game", "bin": 1},
+          {"text": "Holding up a sticky note to show a part of the story", "bin": 0},
+          {"text": "Playing with a toy while someone talks", "bin": 1}
+        ],
+        "hints": [
+          "Does it help everyone listen and take turns, or does it get in the way?",
+          "Listening with care, one speaker at a time and staying on topic follow the rules. What about the others?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The topic is: Should Theo have told June that the pot cracked? Which comment stays on topic?",
+        "options": [{"text": "I think Theo was brave, because he told June even though he was scared."}, {"text": "My favorite color is green."}, {"text": "Can we have pizza tonight?"}],
+        "answer": 0,
+        "hints": [
+          "On topic means it is about the question everyone is talking about. Which one is about Theo and June?",
+          "Two comments are about something else. Which one answers the question about telling the truth?"
+        ],
+        "praise": "Yes. It is about the topic and gives a reason."
+      },
+      {
+        "type": "choose",
+        "say": "You put a sticky note on the part where Theo almost hides the pot. How can you use it in the discussion?",
+        "options": [{"text": "Keep the note a secret."}, {"text": "Read that part aloud to show why Theo was tempted."}, {"text": "Throw the note away before the talk."}],
+        "answer": 1,
+        "hints": [
+          "Why did you mark the part in the first place?",
+          "Which choice shares your marked part so it helps the talk?"
+        ],
+        "praise": "Right. Your preparation becomes evidence that helps everyone explore the idea."
+      },
+      {
+        "type": "done",
+        "say": "You know how to come prepared and follow discussion rules!",
+        "offscreen": "At your next meal, ask one question about something you read today, and wait for each person to finish before you talk."
+      }
+    ]
+  }
+}

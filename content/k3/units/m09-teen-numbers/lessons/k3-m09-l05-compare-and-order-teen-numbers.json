@@ -1,0 +1,235 @@
+{
+  "id": "k3-m09-l05",
+  "order": 5,
+  "title": "Compare and order teen numbers",
+  "strand": "math",
+  "domain": "Math",
+  "week": 30,
+  "standards": ["K.NBT.A.1", "K.CC.C.6"],
+  "objective": "Your child compares two teen numbers by looking at the extra ones (both have one ten, so the one with more ones is greater), puts 3 or 4 teen numbers in order, and says whether one group is greater than, less than or equal to another by matching or counting.",
+  "objectiveChild": "I can tell which teen number is bigger and put teen numbers in order.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Four sticky notes",
+    "Double ten frame mats (two copies)",
+    "40 two-color counters",
+    "Two sets of number cards 11 to 19",
+    "Number line 0 to 20",
+    "A bowl of crackers, raisins or cereal pieces",
+    "Two napkins"
+  ],
+  "manipulatives": [
+    "k3-pr-double-ten-frame",
+    "k3-pr-teen-cards",
+    "k3-pr-number-cards-0-20",
+    "k3-pr-counters",
+    "k3-pr-number-line-0-20"
+  ],
+  "vocabulary": [
+    {"word": "greater", "meaning": "More. 15 is greater than 12."},
+    {"word": "less", "meaning": "Fewer. 12 is less than 15."},
+    {"word": "equal", "meaning": "The same amount."},
+    {"word": "order", "meaning": "Put in a line from smallest to biggest."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m09-l05-c1",
+      "prompt": "'Which is greater, 13 or 18?'",
+      "lookFor": "18",
+      "ifNotYet": "Keep building both numbers on frames before comparing, and play Teen Battle for a few more days.",
+      "standards": ["K.NBT.A.1", "K.CC.C.6"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m09-l05-c2",
+      "prompt": "'Which is less, 16 or 12?'",
+      "lookFor": "12",
+      "ifNotYet": "Keep building both numbers on frames before comparing, and play Teen Battle for a few more days.",
+      "standards": ["K.NBT.A.1", "K.CC.C.6"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m09-l05-c3",
+      "prompt": "Give cards 15, 11, 19. 'Put them in order, smallest first.'",
+      "lookFor": "11, 15, 19",
+      "ifNotYet": "Keep building both numbers on frames before comparing, and play Teen Battle for a few more days.",
+      "standards": ["K.NBT.A.1", "K.CC.C.6"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m09-l05-c4",
+      "prompt": "Show 7 counters and 7 counters in two rows. 'Which row has more?'",
+      "lookFor": "They are equal (the same)",
+      "ifNotYet": "Keep building both numbers on frames before comparing, and play Teen Battle for a few more days.",
+      "standards": ["K.NBT.A.1", "K.CC.C.6"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m09-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Which Is Greater?",
+        "instructions_parent": "Read each line to your child. For the number pairs, they circle the greater number (they can build them on ten frames first). For the groups, they count and circle the one that has more.",
+        "items": [
+          {
+            "type": "compare-numbers",
+            "left": 12,
+            "right": 18,
+            "prompt": "Circle the greater number."
+          },
+          {
+            "type": "compare-numbers",
+            "left": 17,
+            "right": 14,
+            "prompt": "Circle the greater number."
+          },
+          {
+            "type": "compare-numbers",
+            "left": 16,
+            "right": 19,
+            "prompt": "Circle the number that is less."
+          },
+          {
+            "type": "missing-number",
+            "sequence": [11, 12, null, 14, 15],
+            "prompt": "Write the missing number."
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw 6 circles in the top row and 4 circles in the bottom row. Draw lines to match them. Which row has more?",
+            "lines": 0
+          }
+        ]
+      }
+    ],
+    "manipulatives": [
+      "k3-pr-double-ten-frame",
+      "k3-pr-teen-cards",
+      "k3-pr-number-cards-0-20",
+      "k3-pr-counters",
+      "k3-pr-number-line-0-20"
+    ]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Which number is greater?",
+        "options": [{"numeral": 13}, {"numeral": 17}],
+        "answer": 1,
+        "hints": [
+          "Count up from 1. Which do you say later, 13 or 17?",
+          "Picture 13 counters and 17 counters. Which group would have more?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number is greater?",
+        "options": [{"numeral": 19}, {"numeral": 12}],
+        "answer": 0,
+        "hints": [
+          "Count up from 1. Which do you say later, 19 or 12?",
+          "Picture 19 counters and 12 counters. Which group would have more?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number is greater?",
+        "options": [{"numeral": 15}, {"numeral": 16}],
+        "answer": 1,
+        "hints": [
+          "Count up from 1. Which do you say later, 15 or 16?",
+          "Picture 15 counters and 16 counters. Which group would have more?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number is less?",
+        "options": [{"numeral": 18}, {"numeral": 11}],
+        "answer": 1,
+        "hints": [
+          "Count up from 1. Which do you say first, 18 or 11?",
+          "The number we say first when we count is less. Which one is that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Look at both groups. Answer the question. Which group has more?",
+        "options": [{"picture": "frog", "dots": 6}, {"picture": "frog", "dots": 9}],
+        "answer": 1,
+        "hints": [
+          "Match them up in your head: one from this side, one from that side. Which side has some left over?",
+          "Count each group. Which number comes later when you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which group has fewer?",
+        "options": [{"picture": "bird", "dots": 8}, {"picture": "bird", "dots": 5}],
+        "answer": 1,
+        "hints": [
+          "Match them up in your head: one from this side, one from that side. Which side runs out first?",
+          "Count each group. Which number comes first when you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Are they the same? Tap 'the same', or the group with more.",
+        "options": [
+          {"picture": "cake", "dots": 7},
+          {"picture": "cake", "dots": 7},
+          {"text": "the same"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Count each group. Did you get the same number both times?",
+          "Match them up, one from each side. Are any left over? Where?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which group has more?",
+        "options": [{"picture": "star", "dots": 14}, {"picture": "star", "dots": 18}],
+        "answer": 1,
+        "hints": [
+          "Match them up in your head: one from this side, one from that side. Which side has some left over?",
+          "Count each group. Which number comes later when you count?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the numbers in order from smallest to biggest.",
+        "items": [{"numeral": 11}, {"numeral": 13}, {"numeral": 15}],
+        "hints": [
+          "Every number has one ten. Look at the second digit. Which one has the fewest extras?",
+          "Count from 10 out loud. Which card do you say first?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the numbers in order from smallest to biggest.",
+        "items": [{"numeral": 12}, {"numeral": 14}, {"numeral": 16}, {"numeral": 19}],
+        "hints": [
+          "Every number has one ten. Look at the second digit. Which one has the fewest extras?",
+          "Count from 10 out loud. Which card do you say first?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the numbers in order from smallest to biggest.",
+        "items": [{"numeral": 17}, {"numeral": 18}, {"numeral": 20}],
+        "hints": [
+          "Every number has one ten. Look at the second digit. Which one has the fewest extras?",
+          "Count from 10 out loud. Which card do you say first?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Teen Battle: Split the cards. Each flips one at the same time; the greater number wins both cards. If they're equal, flip again. Ask your child to explain who won using the extra ones."
+      }
+    ]
+  }
+}

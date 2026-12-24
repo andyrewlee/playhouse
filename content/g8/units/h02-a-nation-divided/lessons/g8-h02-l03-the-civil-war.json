@@ -1,0 +1,115 @@
+{
+  "id": "g8-h02-l03",
+  "order": 3,
+  "title": "The Civil War",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.His.15.6-8", "D2.His.17.6-8"],
+  "objective": "Your child weighs the causes of the Civil War with the words of the seceding states and Lincoln, and explains why slavery lies under the others. They compare the arguments of two historians about whether the war could have been avoided and defend a view of their own.",
+  "objectiveChild": "I can rank the causes of the Civil War with evidence, and compare two historians who disagree about it.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "40 dried beans or coins",
+    "About 12 slips of paper or cards",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "secede", "meaning": "To leave a country formally and claim to be separate from it." },
+    { "word": "Confederacy", "meaning": "The states that seceded and formed their own government in 1861." },
+    { "word": "emancipation", "meaning": "Being set free from slavery." },
+    { "word": "territory", "meaning": "Land held by a country that is not yet a state." },
+    { "word": "historian's argument", "meaning": "The main point a historian makes about the past, backed by evidence." }
+  ],
+  "prerequisites": ["g8-h02-l02"],
+  "checks": [
+    {
+      "id": "g8-h02-l03-c1",
+      "prompt": "Give your child 10 coins. Say: 'Share these between slavery, Lincoln's election and leaders who wouldn't compromise. Defend your choice with evidence.'",
+      "lookFor": "Gives slavery the most, explains that it lay under the others, and uses a document such as Mississippi's declaration. Can say why the other two still matter.",
+      "ifNotYet": "Do the take-it-away test for one cause a day: what happens to the others when it's gone?",
+      "standards": ["D2.His.15.6-8"],
+      "milestone": "Weighs causes with evidence and compares historians' arguments."
+    },
+    {
+      "id": "g8-h02-l03-c2",
+      "prompt": "Say: 'One historian writes that the war came from bad leadership. Another writes that it came from a moral question that couldn't be dodged. What would each say about the Crittenden plan?'",
+      "lookFor": "The first would see a lost chance for peace. The second would say it only protected slavery and put off the choice.",
+      "ifNotYet": "Boil each view down to one sentence. Then take any event and ask, 'What would historian one say? Historian two?'",
+      "standards": ["D2.His.17.6-8"],
+      "milestone": "Weighs causes with evidence and compares historians' arguments."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-h02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The Civil War",
+        "instructions_parent": "Cards and cause map away. In 6, ask your child to explain two of the arrows. In 7, look for the main point of each historian, not details of their lives.",
+        "items": [
+          { "type": "problem", "text": "What does secede mean? What event led the first states to do it?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What did Lincoln say in 1861 that he would not do? What did he refuse to allow?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Give one piece of evidence, from the people who seceded, that slavery was the main cause.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "How did enslaved people help change what the war was about?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What did the Emancipation Proclamation do, and what did it leave out?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a cause map for the war with at least four causes. Make the deepest cause the largest, and use arrows to show what feeds what.", "answer": "space", "space": 1.8 },
+          { "type": "problem", "text": "What was James G. Randall's main argument about the war? What was Arthur Schlesinger's? What is the biggest difference?", "answer": "lines", "lines": 4 },
+          { "type": "problem", "text": "Two friends stop speaking after an argument over who pays for a broken phone. For months before that, one had been borrowing money and not paying it back. Which is the spark, and which is the deeper cause? Explain how you would test your answer.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Every war has sparks and deeper causes. Can you tell them apart?", "show": [{ "text": "spark" }, { "text": "deeper cause" }] },
+      {
+        "type": "choose",
+        "say": "What did Mississippi's declaration say its position was identified with?",
+        "options": [{ "text": "high taxes" }, { "text": "slavery" }, { "text": "trade with France" }],
+        "answer": 1,
+        "hints": ["What produced the cotton that made planters rich?", "It said so in its second sentence: the institution of slavery."]
+      },
+      {
+        "type": "choose",
+        "say": "When Lincoln became president in 1861, what was his policy on slavery?",
+        "options": [{ "text": "Free everyone at once" }, { "text": "Let it spread anywhere" }, { "text": "Leave it where it was, but stop it from spreading" }],
+        "answer": 2,
+        "hints": ["He made a promise about the western territories.", "He said he had no purpose to interfere with slavery where it existed."]
+      },
+      {
+        "type": "sort",
+        "say": "Is this a deeper cause of the war, or a spark?",
+        "bins": [{ "text": "Deeper cause" }, { "text": "Spark" }],
+        "items": [
+          { "text": "millions held in slavery", "bin": 0 },
+          { "text": "guns fired on Fort Sumter", "bin": 1 },
+          { "text": "decades of fights over new territories", "bin": 0 },
+          { "text": "the election of 1860", "bin": 1 }
+        ],
+        "hints": ["Did it build up for years, or happen at one moment?", "Take it away. Would the quarrel still be there?"]
+      },
+      {
+        "type": "choose",
+        "say": "Someone says the war was only about states' rights. What is the best reply?",
+        "options": [{ "text": "A state's right to do what?" }, { "text": "States have no rights" }, { "text": "Nobody knows anything about it" }],
+        "answer": 0,
+        "hints": ["What were the seceding states trying to protect?", "Their own declarations answer the question."]
+      },
+      {
+        "type": "choose",
+        "say": "A historian writes that better leaders could have prevented the war. What is a strong objection?",
+        "options": [{ "text": "Historians shouldn't have opinions" }, { "text": "There were no leaders then" }, { "text": "The deal on offer would have kept people in slavery" }],
+        "answer": 2,
+        "hints": ["Who would have paid for the compromise?", "Crittenden's plan protected slavery for good in part of the country."]
+      },
+      {
+        "type": "order",
+        "say": "Put these in order, first to last.",
+        "items": [{ "text": "Lincoln is elected" }, { "text": "South Carolina secedes" }, { "text": "Fort Sumter is attacked" }, { "text": "Emancipation Proclamation" }],
+        "hints": ["Which one frightened the slave states into leaving?", "The war had gone on for more than a year and a half before the Proclamation."]
+      },
+      { "type": "done", "say": "You weighed the causes instead of just listing them.", "offscreen": "Think of an argument you had. What was the spark, and what was it really about?" }
+    ]
+  }
+}

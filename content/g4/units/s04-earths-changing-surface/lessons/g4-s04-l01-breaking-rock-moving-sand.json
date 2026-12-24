@@ -1,0 +1,122 @@
+{
+  "id": "g4-s04-l01",
+  "order": 1,
+  "title": "Breaking rock, moving sand",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["4-ESS2-1"],
+  "objective": "Your child rains on a bare hill and a planted hill, measures the soil each one loses, and explains how weathering breaks rock and erosion carries it away.",
+  "objectiveChild": "I can measure how water moves land, and explain what breaks rock and what carries it away.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "A small plastic bottle of water, frozen the day before (never glass)",
+    "Two shallow trays or foil baking pans of the same size",
+    "Damp sand or garden soil",
+    "A handful of grass, moss or leaves, and 10 toothpicks",
+    "A paper cup with 8 small holes in the bottom",
+    "Two books of the same thickness, two containers and a measuring cup",
+    "A spoon and a ruler",
+    "Pebbles, craft sticks and 20 coins for the game",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "weathering", "meaning": "The breaking down of rock by water, ice, wind, plants or chemicals." },
+    { "word": "erosion", "meaning": "The carrying away of broken rock and soil." },
+    { "word": "deposition", "meaning": "The dropping of sand, soil or rock in a new place." },
+    { "word": "glacier", "meaning": "A huge, slow river of ice." },
+    { "word": "gully", "meaning": "A small channel cut by running water." }
+  ],
+  "prerequisites": ["g2-s04-l03"],
+  "checks": [
+    {
+      "id": "g4-s04-l01-c1",
+      "prompt": "Put soil in a tray, propped up, and hand your child the rain cup. Say: 'Show me erosion. Then show me one way to slow it down, and tell me how you'd measure whether it worked.'",
+      "lookFor": "Rains on the hill and points to soil being carried off. Suggests plants, a gentler slope or a barrier, and measures the soil lost or the length of the gully with the same rain each time.",
+      "ifNotYet": "Rain on a bare hill, count the spoonfuls lost, then smooth it, add grass and rain again. Ask 'What did we change? What did it do?'",
+      "standards": ["4-ESS2-1"],
+      "milestone": "Observes and measures how water, ice, wind or plants wear away and move land."
+    },
+    {
+      "id": "g4-s04-l01-c2",
+      "prompt": "Say: 'There's a crack in a big rock on a mountain, and a pile of sand beside a river far below. Tell me how the rock could become the sand.'",
+      "lookFor": "Water freezes in the crack and widens it, or roots or rain break the rock (weathering). Pieces fall or are washed down, getting smaller (erosion), and are dropped where the water slows (deposition).",
+      "ifNotYet": "Tell it as the diary of one grain of sand, with a line for each step. Ask 'Broken, carried or dropped?' after each line.",
+      "standards": ["4-ESS2-1"],
+      "milestone": "Observes and measures how water, ice, wind or plants wear away and move land."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-s04-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Breaking rock, moving sand",
+        "instructions_parent": "Your child works from memory. In 1 and 5, check that the two words haven't been swapped. In 8, each idea needs a reason.",
+        "items": [
+          { "type": "problem", "text": "What is the difference between weathering and erosion?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Water gets into a crack in a rock and freezes. What happens, and why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name two things in nature that can carry broken rock or soil away.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "In our test, both hills had the same soil, the same slope and the same rain. Why was that important?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a rocky cliff beside the sea. Label one place for weathering, one for erosion and one for deposition.", "answer": "space", "space": 2 },
+          { "type": "problem", "text": "Here are Mina's results. What did she change? What did she find out?", "answer": "lines", "lines": 2, "visual": { "kind": "table", "header": true, "rows": [["Hill", "Plants", "Soil lost"], ["steep", "none", "9 spoonfuls"], ["gentle", "none", "3 spoonfuls"]] } },
+          { "type": "problem", "text": "Kofi says, \"Plants are bad for rocks, because roots crack them, so we should pull up the plants on our hillside.\" What would you tell him?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A town wants to build a path along a steep, sandy hill that gets a lot of rain. Give two ideas that would help the path last, and explain how each one works.", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Mountains break, and the pieces travel. Let's see what you remember about how.", "show": [{ "text": "break" }, { "text": "carry" }, { "text": "drop" }] },
+      {
+        "type": "sort",
+        "say": "Is the rock being broken, or are the pieces being carried away?",
+        "bins": [{ "text": "Weathering: breaking" }, { "text": "Erosion: carrying" }],
+        "items": [
+          { "text": "ice splits a boulder", "bin": 0 },
+          { "text": "a river moves gravel", "bin": 1 },
+          { "text": "a root cracks a stone wall", "bin": 0 },
+          { "text": "wind blows sand off a dune", "bin": 1 },
+          { "text": "rain washes soil downhill", "bin": 1 }
+        ],
+        "hints": ["Did the pieces go somewhere, or did something only come apart?", "Splitting and cracking are breaking. Moving, blowing and washing are carrying."]
+      },
+      {
+        "type": "choose",
+        "say": "Why does ice widen a crack in a rock?",
+        "options": [{ "text": "Ice is sharp" }, { "text": "Ice is heavier than rock" }, { "text": "Water takes up more room when it freezes" }],
+        "answer": 2,
+        "hints": ["What happened to the full bottle in the freezer?", "The bottle's sides were pushed out. What did the pushing?"]
+      },
+      {
+        "type": "choose",
+        "say": "The same rain falls on two hills. Which one loses the most soil?",
+        "options": [{ "text": "A steep, bare hill" }, { "text": "A steep hill covered with grass" }, { "text": "A gentle hill covered with grass" }],
+        "answer": 0,
+        "hints": ["What do roots do to soil? Which hill has none?", "Water runs faster on a steep slope, and nothing is holding the soil."]
+      },
+      {
+        "type": "order",
+        "say": "How does a mountain rock become beach sand? Put it in order.",
+        "items": [{ "text": "Water freezes in a crack" }, { "text": "A piece of rock breaks off" }, { "text": "A river rolls it and wears it smaller" }, { "text": "The sand is dropped at the shore" }],
+        "hints": ["What must happen before anything can be carried?", "Break, then carry, then drop."]
+      },
+      {
+        "type": "choose",
+        "say": "You want to know if grass slows erosion. What should be different about your two hills?",
+        "options": [{ "text": "The slope and the grass" }, { "text": "Only the grass" }, { "text": "The grass and the amount of rain" }],
+        "answer": 1,
+        "hints": ["How many things may change in a fair test?", "Keep the soil, the slope and the rain the same."]
+      },
+      {
+        "type": "choose",
+        "say": "A river slows down where it meets a lake. What happens to the sand it was carrying?",
+        "options": [{ "text": "It drops and piles up" }, { "text": "It speeds up" }, { "text": "It turns into rock right away" }],
+        "answer": 0,
+        "hints": ["Can slow water hold up as much as fast water?", "Think of the pile at the low end of your tray."]
+      },
+      { "type": "done", "say": "You can read the marks that water leaves!", "offscreen": "Find a crack, a worn place or a pile of grit outside. What broke it, moved it or dropped it?" }
+    ]
+  }
+}

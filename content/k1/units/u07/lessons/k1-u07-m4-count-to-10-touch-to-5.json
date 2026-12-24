@@ -1,0 +1,154 @@
+{
+  "id": "k1-u07-m4",
+  "order": 4,
+  "title": "Count to 10, Touch to 5",
+  "strand": "math",
+  "domain": "counting",
+  "week": 28,
+  "standards": ["K.CC.A.1", "K.CC.B.5"],
+  "skills": ["cc-rote-count", "cc-one-to-one"],
+  "foundations": ["P-MATH 1", "P-MATH 3"],
+  "objective": "Says 1 to 10 in order and touch-counts up to 5 or 6 objects; 7 to 10 objects with you.",
+  "objectiveChild": "Let's say the numbers all the way to 10. Then we touch and count our garden row!",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "Counting mats with 5 and 10 circles (to print)",
+    "apple counters (to print)",
+    "10 toy blocks or big pinecones",
+    "a small pot or bucket",
+    "feelings faces (to print)",
+    "music and pose cards (to print)",
+    "crayons"
+  ],
+  "manipulatives": ["counting-mats", "counters", "pose-cards", "feelings-faces"],
+  "vocabulary": ["count", "touch", "how many", "ten", "row"],
+  "review": ["k1-u03-m4", "k1-u02-m4", "k1-u06-m2"],
+  "prerequisites": ["k1-u01-m4", "k1-u03-m4", "k1-u06-m2"],
+  "checks": [
+    {
+      "id": "k1-u07-m4-check",
+      "prompt": "Run it during play on a review day. Line up 5 small toys. Say: \"Can you count these for me? Touch each one.\" Then: \"How many?\" Another time, ask your child to count out loud to 10.",
+      "lookFor": "on their own, they touch each of the 5 once, say the words in order and answer \"five\" without recounting. Or they say 1 to 10 in order, with at most one slip they fix themselves.",
+      "ifNotYet": "Not yet looks like: your child skips, double-touches, recounts to answer, or loses the order after 5. Play \"pick up and plant\" with rows of 3 to 5 and sing to 10 for a week. Score each skill on its own. Counting 7 to 10 objects is not scored. Keep both in review at 1, 3, 7 and 14 days.",
+      "standards": ["K.CC.A.1", "K.CC.B.5"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u07-m4.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Garden Rows",
+        "skill_ids": ["cc-one-to-one", "cc-rote-count"],
+        "instruction_for_parent": "Row 1: your child touches each ladybug and counts to 5, then says how many. Row 2: count the 10 flowers together as they color each one. No writing.",
+        "layout": "sequence",
+        "items": [
+          {
+            "pictures": ["ladybug", "ladybug", "ladybug", "ladybug", "ladybug"],
+            "task": "touch and count, say how many"
+          },
+          {
+            "pictures": [
+              "flower",
+              "flower",
+              "flower",
+              "flower",
+              "flower",
+              "flower",
+              "flower",
+              "flower",
+              "flower",
+              "flower"
+            ],
+            "task": "color each flower as you count together to 10"
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. Today: say 1 to 10, and touch-count 5. Count out loud to 10 together first.",
+    "screens": [
+      {
+        "type": "say-aloud",
+        "say": "Count to ten with your grown-up.",
+        "hints": [
+          "Let's start. One...",
+          "One, two, three. What comes next?",
+          "One to ten together. Now you say it."
+        ],
+        "praise": "You said the numbers all the way to ten!",
+        "parentCard": "Tap thumbs-up when your child says 1 to 10 in order."
+      },
+      {
+        "type": "count",
+        "say": "Touch each ladybug and count.",
+        "hints": [
+          "Did you touch each ladybug once?",
+          "Start at this end. One, two... what comes next?",
+          "One, two, three, four, five. Five ladybugs! Tap 5."
+        ],
+        "praise": "You touched each ladybug once. Five ladybugs!",
+        "parentCard": "Tap thumbs-up when your child counts 5 and says five.",
+        "picture": "ladybug",
+        "count": 5,
+        "arrangement": "line",
+        "options": [4, 5, 6],
+        "answer": 5
+      },
+      {
+        "type": "place",
+        "say": "Put one apple in the empty spot.",
+        "hints": [
+          "Hmm, let's try again.",
+          "Find the spot with no apple. It's glowing.",
+          "Watch. One apple, one spot. Now you slide it."
+        ],
+        "praise": "You put one apple in the empty spot. One in each!",
+        "parentCard": "Ask: Does every spot have one apple now?",
+        "items": [{"picture": "apple", "name": "the apple"}],
+        "spots": [{"empty": true, "name": "the empty spot"}],
+        "answer": [0]
+      },
+      {
+        "type": "show",
+        "say": "Let's count ten flowers together.",
+        "hints": ["Let's count again.", "Count with me, slowly.", "One to ten. Ten flowers!"],
+        "praise": "We counted ten flowers together.",
+        "parentCard": "Count along, your finger on your child's. Not scored.",
+        "show": [
+          {"picture": "flower"},
+          {"picture": "flower"},
+          {"picture": "flower"},
+          {"picture": "flower"},
+          {"picture": "flower"},
+          {"picture": "flower"},
+          {"picture": "flower"},
+          {"picture": "flower"},
+          {"picture": "flower"},
+          {"picture": "flower"}
+        ]
+      },
+      {
+        "type": "build",
+        "say": "Plant 5 apples on the plate. Count as you go!",
+        "hints": [
+          "How many are on the plate so far?",
+          "Say one number for each apple. What comes after three?",
+          "One, two, three, four, five. Stop! Now you try."
+        ],
+        "praise": "You counted out five and stopped!",
+        "parentCard": "Ask: How do you know there are five?",
+        "target": 5,
+        "container": "plate",
+        "item": "apple"
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's plant a garden row.",
+        "offscreen": "Plant a long row"
+      }
+    ]
+  }
+}

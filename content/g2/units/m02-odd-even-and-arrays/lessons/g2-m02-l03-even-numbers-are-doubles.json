@@ -1,0 +1,169 @@
+{
+  "id": "g2-m02-l03",
+  "order": 3,
+  "title": "Even numbers are doubles",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.OA.C.3", "MP7"],
+  "objective": "Your child writes an even number up to 20 as a sum of two equal addends, such as 14 = 7 + 7 and 18 = 9 + 9, by sharing a group into two equal teams. They see that an odd number cannot be shared into two equal teams without one left over, which is another way to tell odd from even.",
+  "objectiveChild": "I can write an even number as a double, like 14 = 7 + 7.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "20 crackers, grapes or dry cereal pieces",
+    "Two small plates",
+    "A sheet with 8, 11, 14 and 20 written large",
+    "Number cards 1 to 20",
+    "Buttons for checking doubles",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "double", "meaning": "A number added to itself, like 6 + 6."},
+    {"word": "addend", "meaning": "A number you add. In 7 + 7 = 14, each 7 is an addend."},
+    {"word": "equal addends", "meaning": "Two addends that are the same number."}
+  ],
+  "prerequisites": ["g2-m02-l02", "g2-m02-l01"],
+  "checks": [
+    {
+      "id": "g2-m02-l03-c1",
+      "prompt": "Give your child 16 counters and two plates. Say: 'Share these into two equal teams. Write 16 as a sum of two equal addends.'",
+      "lookFor": "8 on each plate and 16 = 8 + 8 (or 8 + 8 = 16).",
+      "ifNotYet": "Deal the counters one to each plate, back and forth, until none are left, then count one plate. Do this with 6, 10 and 12 for a week before going back to 16.",
+      "standards": ["2.OA.C.3"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g2-m02-l03-c2",
+      "prompt": "Write 18 = __ + __. Say: 'Fill in two equal addends.'",
+      "lookFor": "18 = 9 + 9, found from a known double (10 + 10 is 20, so one less on each side) or by sharing counters.",
+      "ifNotYet": "Practice the doubles to 10 + 10 with a quick chant each day, then ask which double makes each even number.",
+      "standards": ["2.OA.C.3"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g2-m02-l03-c3",
+      "prompt": "Say: 'Can 11 be shared into two equal teams? Show me, and tell me if 11 is odd or even.'",
+      "lookFor": "No. 5 and 5 with 1 left over, so 11 is odd.",
+      "ifNotYet": "Share 10 and then 11 onto two plates and compare. Ask what happens to the extra counter.",
+      "standards": ["2.OA.C.3"],
+      "milestone": "3 of 3 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Even numbers are doubles",
+        "instructions_parent": "Your child writes each even number as two equal addends, sharing counters onto two plates if they need to. For problems 7 to 9 they also write odd or even. Have counters and two small plates on hand.",
+        "items": [
+          {"type": "equation", "expression": "4 = ___ + ___"},
+          {"type": "equation", "expression": "8 = ___ + ___"},
+          {"type": "equation", "text": "Two kids share 10 crayons equally.", "expression": "10 = ___ + ___"},
+          {"type": "equation", "text": "Kemal splits 14 marbles into two equal bags.", "expression": "14 = ___ + ___"},
+          {"type": "equation", "expression": "20 = ___ + ___"},
+          {"type": "equation", "text": "18 players make two equal teams.", "expression": "18 = ___ + ___"},
+          {"type": "problem", "text": "Can 9 kids split into two equal teams? Odd or even?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Can two friends share 16 cherries equally? Write it as a double.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Rosa says 17 = 8 + 9 shows equal addends. Is Rosa right? Is 17 odd or even?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write every even number from 2 to 20 as a double. Write the double under each number.", "answer": "none", "visual": [{"kind": "table", "size": 18, "min_cell": 1.2, "rows": [["2", "4", "6", "8", "10"], ["", "", "", "", ""]]}, {"kind": "table", "size": 18, "min_cell": 1.2, "rows": [["12", "14", "16", "18", "20"], ["", "", "", "", ""]]}]}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {
+        "type": "show",
+        "say": "An even number splits into two equal groups. 12 is 6 and 6, so 12 = 6 + 6.",
+        "show": {"text": "12 = 6 + 6"}
+      },
+      {
+        "type": "equation",
+        "say": "Add the double: 9 plus 9.",
+        "a": 9,
+        "b": 9,
+        "op": "+",
+        "options": [16, 18, 19],
+        "answer": 18,
+        "picture": "apple",
+        "hints": [
+          "Think of 10 + 10 first. Is 9 + 9 more or less?",
+          "Each 9 is 1 less than 10. Take 2 away from 20."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "14 is even. Which sum shows 14 as two equal addends?",
+        "options": [{"text": "7 + 7"}, {"text": "6 + 8"}, {"text": "8 + 8"}],
+        "answer": 0,
+        "hints": [
+          "Equal addends are the same number. Which sums add a number to itself?",
+          "8 + 8 is 16. Which double makes 14?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ana and Ben share 16 counters fairly, with none left over. How many counters does each child get?",
+        "options": [{"numeral": 6}, {"numeral": 8}, {"numeral": 9}],
+        "answer": 1,
+        "hints": [
+          "Deal the counters one to Ana, one to Ben, back and forth.",
+          "Try 7 + 7. Is that 16, or too few?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number cannot be shared into two equal teams?",
+        "options": [{"numeral": 10}, {"numeral": 20}, {"numeral": 15}],
+        "answer": 2,
+        "hints": [
+          "Try sharing each number. Which one has a counter left over?",
+          "10 is 5 + 5 and 20 is 10 + 10. What about the other number?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which equation shows 18 as a sum of two equal addends?",
+        "options": [{"text": "18 = 9 + 9"}, {"text": "18 = 10 + 8"}, {"text": "18 = 8 + 8"}],
+        "answer": 0,
+        "hints": [
+          "Equal addends are the same number. Which equations add a number to itself?",
+          "8 + 8 makes 16, not 18. Check the other double."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the sums. Equal addends use the same number twice.",
+        "bins": [{"text": "Equal addends"}, {"text": "Not equal"}],
+        "items": [
+          {"text": "5 + 5", "bin": 0},
+          {"text": "4 + 6", "bin": 1},
+          {"text": "8 + 8", "bin": 0},
+          {"text": "7 + 9", "bin": 1},
+          {"text": "3 + 3", "bin": 0},
+          {"text": "9 + 8", "bin": 1}
+        ],
+        "hints": [
+          "Look at both numbers in each sum. Are they the same?",
+          "5 + 5 uses 5 twice. Does 4 + 6 use one number twice?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "6 + 6 = 12. Is 12 odd or even?",
+        "options": [{"text": "Odd"}, {"text": "Even"}],
+        "answer": 1,
+        "hints": [
+          "6 + 6 is two equal teams of 6. Is a counter left over?",
+          "What do we call a number that shares into two equal teams with none left over?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You wrote even numbers as doubles with equal addends.",
+        "offscreen": "Share a handful of crackers onto two plates. Are the plates equal, or is one left over? Write the double."
+      }
+    ]
+  }
+}

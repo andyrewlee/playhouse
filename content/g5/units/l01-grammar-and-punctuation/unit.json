@@ -1,0 +1,242 @@
+{
+  "id": "g5-l01",
+  "number": 50,
+  "title": "Grammar and punctuation",
+  "theme": "Conjunctions, prepositions and interjections, correlative pairs, the perfect tenses, using tense for time and conditions and fixing tense shifts, commas for lists, openers, yes and no, tag questions and names, titles of works and checking spelling, and sentence style with the varieties of English characters speak.",
+  "lessons": ["g5-l01-l01", "g5-l01-l02", "g5-l01-l03", "g5-l01-l04", "g5-l01-l05", "g5-l01-l06", "g5-l01-l07"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g5-l01-check-01",
+      "prompt": "Write: 'Hooray, we finished the puzzle before dinner, so we celebrated.' Ask: 'Find the interjection, the preposition and the conjunction, and tell me what each one does in this sentence.'",
+      "lookFor": "Hooray is the interjection and shows joy; before is the preposition and links dinner to finished to tell when; so is the conjunction and joins two ideas, showing that celebrating was the result.",
+      "ifNotYet": "Revisit g5-l01-l01. Play Word job interview with three cards a day for about a week, asking 'Does it join, link a noun, or show a feeling?', then redo this standard's items on a new day.",
+      "standards": ["L.5.1.a"],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": ["g5-l01-l01"]
+    },
+    {
+      "id": "g5-l01-check-02",
+      "prompt": "Say these sentences twice and your child writes them: 'When the rain stopped we raced outside.' Then: 'Luckily the bus waited for us.'",
+      "lookFor": "When the rain stopped, we raced outside. Luckily, the bus waited for us. A comma after each opener.",
+      "ifNotYet": "Revisit g5-l01-l05. Play Comma beans with two opener sentences a day for about a week, finding where the main sentence starts, then redo this standard's items on a new day.",
+      "standards": ["L.5.2.b"],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": ["g5-l01-l05"]
+    },
+    {
+      "id": "g5-l01-check-03",
+      "prompt": "Say: 'Use eat in each sentence. By the time Dad got home, we ___ dinner. I ___ sushi three times. By tomorrow night, we ___ all the leftovers.'",
+      "lookFor": "had eaten; have eaten; will have eaten.",
+      "ifNotYet": "Revisit g5-l01-l03. Use the paper timeline with two events a day for about a week, saying each sentence with had, have or will have, then redo this standard's items on a new day.",
+      "standards": ["L.5.1.b"],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": ["g5-l01-l03"]
+    },
+    {
+      "id": "g5-l01-check-04",
+      "prompt": "Show the play The Trail Map from lesson 7. Ask: 'Compare how Grandpa Earl and Ranger Diaz talk. Give one example from each and tell me what their words show about them.'",
+      "lookFor": "Grandpa uses his dialect (y'all, I reckon, fixing to, might could), which shows where he grew up and that he's relaxed with family; the ranger uses formal standard English (Good morning, Please stay on the trail), which fits a job talking to visitors.",
+      "ifNotYet": "Revisit g5-l01-l07. Read one page of dialogue from a book each day for about a week and ask, 'Where might this character be from, and how formal are they being?', then redo this standard's items on a new day.",
+      "standards": ["L.5.3.b"],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": ["g5-l01-l07"]
+    },
+    {
+      "id": "g5-l01-check-05",
+      "prompt": "Say: 'Finish the pair: Neither the bus ___ the train was on time. Then fix this one: Either we eat now nor we eat later.'",
+      "lookFor": "nor; Either we eat now or we eat later.",
+      "ifNotYet": "Revisit g5-l01-l02. Play Find my partner with the pair cards for about a week, saying a sentence with each pair, then redo this standard's items on a new day.",
+      "standards": ["L.5.1.e"],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": ["g5-l01-l02"]
+    },
+    {
+      "id": "g5-l01-check-06",
+      "prompt": "Say: 'By hand, write the title of a novel called The Secret Garden Gate, a song called Morning Bells, and a magazine article called Why Leaves Change Color.'",
+      "lookFor": "The Secret Garden Gate underlined; \"Morning Bells\" and \"Why Leaves Change Color\" in quotation marks, with capitals on the first, last and important words.",
+      "ifNotYet": "Revisit g5-l01-l06. Play Long or short with four real titles from around the house a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.5.2.d"],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": ["g5-l01-l06"]
+    },
+    {
+      "id": "g5-l01-check-07",
+      "prompt": "Write: 'On Monday our class visited the aquarium. We see a shark, and a diver feeds the fish. Then we ate lunch by the dolphin tank.' Ask your child to find and fix the tense shifts.",
+      "lookFor": "see becomes saw and feeds becomes fed, so the whole paragraph stays in the past.",
+      "ifNotYet": "Revisit g5-l01-l04. Highlight every verb in one short paragraph a day for about a week and check each one against the time of the first verb, then redo this standard's items on a new day.",
+      "standards": ["L.5.1.d"],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": ["g5-l01-l04"]
+    },
+    {
+      "id": "g5-l01-check-08",
+      "prompt": "Say this twice and your child writes it: 'For the bake sale we made brownies lemon bars oatmeal cookies and banana bread.'",
+      "lookFor": "For the bake sale, we made brownies, lemon bars, oatmeal cookies, and banana bread. Commas between the four items (the comma before and may be left out if your child is consistent). The comma after sale is a bonus here.",
+      "ifNotYet": "Revisit g5-l01-l05. Write one list sentence a day for about a week, counting the items aloud and placing a bean for each comma, then redo this standard's items on a new day.",
+      "standards": ["L.5.2.a"],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": ["g5-l01-l05"]
+    },
+    {
+      "id": "g5-l01-check-09",
+      "prompt": "Say: 'Combine: Our neighbor grows tomatoes. Our neighbor grows peppers. Then shorten: Due to the fact that I was tired, I went to bed at an early time.'",
+      "lookFor": "A combined sentence such as Our neighbor grows both tomatoes and peppers; a shortened sentence such as Because I was tired, I went to bed early.",
+      "ifNotYet": "Revisit g5-l01-l02 and g5-l01-l07. Play Sentence stretch and squeeze with one pair to join and one wordy sentence to trim each day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.5.3.a"],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": ["g5-l01-l02", "g5-l01-l07"]
+    },
+    {
+      "id": "g5-l01-check-10",
+      "prompt": "Say: 'Finish each sentence. If the library is open tomorrow, we ___ (go). If I were a dolphin, I ___ (swim) all day. When we got to the beach, the tide ___ (come) in.'",
+      "lookFor": "will go (a real possibility); would swim (imagined); had come (finished before we got there).",
+      "ifNotYet": "Revisit g5-l01-l04. Play If machine with two if-sentences a day, one real and one imagined, for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.5.1.c"],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": ["g5-l01-l04"]
+    },
+    {
+      "id": "g5-l01-check-11",
+      "prompt": "Say each word, then a sentence with it, and your child writes it: separate, definitely, environment, hopping, restaurant.",
+      "lookFor": "separate, definitely, environment, hopping, restaurant: 4 or 5 of 5.",
+      "ifNotYet": "Revisit g5-l01-l06. Add each missed word to the spelling notebook with a memory trick and practice two a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.5.2.e"],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": ["g5-l01-l06"]
+    },
+    {
+      "id": "g5-l01-check-12",
+      "prompt": "Say these twice and your child writes them: 'No Grandpa I didn't eat the last pickle.' Then: 'You believe me don't you?'",
+      "lookFor": "No, Grandpa, I didn't eat the last pickle. You believe me, don't you?",
+      "ifNotYet": "Revisit g5-l01-l05. Write one short note a day for about a week that starts with yes or no and the name of the person, and check each comma, then redo this standard's items on a new day.",
+      "standards": ["L.5.2.c"],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": ["g5-l01-l05"]
+    },
+    {
+      "id": "g5-l01-check-13",
+      "prompt": "Write: 'We have lived here since spring.' and 'We have been busy since we moved here.' Ask: 'Is since a preposition or a conjunction in each one? How do you know?'",
+      "lookFor": "A preposition in the first (followed by the noun spring); a conjunction in the second (followed by the subject and verb we moved).",
+      "ifNotYet": "Revisit g5-l01-l01. Cover the word after, before or since in one sentence a day for about a week and check what follows it: just a noun, or a subject and a verb, then redo this standard's items on a new day.",
+      "standards": ["L.5.1.a"],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": ["g5-l01-l01"]
+    },
+    {
+      "id": "g5-l01-check-14",
+      "prompt": "Say: 'Fix the verb in each sentence. I have already took my vitamins. The geese had flew south before the first snow. By June she will have wrote her whole book.'",
+      "lookFor": "have taken; had flown; will have written.",
+      "ifNotYet": "Revisit g5-l01-l03. Play Participle match with four irregular verbs a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.5.1.b"],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": ["g5-l01-l03"]
+    },
+    {
+      "id": "g5-l01-check-15",
+      "prompt": "Write: 'Last night I read the poem The Lonely Moon in the book Poems for Every Season.' Ask your child to rewrite it by hand with the titles shown correctly.",
+      "lookFor": "Last night I read the poem \"The Lonely Moon\" in the book Poems for Every Season (underlined). The poem gets quotation marks; the book is underlined.",
+      "ifNotYet": "Revisit g5-l01-l06. Write one sentence a day for about a week that names a whole work and a part of it, such as a book and a chapter, then redo this standard's items on a new day.",
+      "standards": ["L.5.2.d"],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": ["g5-l01-l06"]
+    },
+    {
+      "id": "g5-l01-check-16",
+      "prompt": "Show The Trail Map. Ask: 'Tess speaks one way to Milo and another way to the ranger. Compare the two with an example of each, and explain why she changes.'",
+      "lookFor": "With Milo: everyday words such as No way, so cool, gonna, Race you. With the ranger: formal words such as Yes, ma'am, We would like, Could you please. She changes register to be respectful to an adult she has just met.",
+      "ifNotYet": "Revisit g5-l01-l07. Say one piece of news a day two ways, to a friend and to a teacher, for about a week, and name what changed, then redo this standard's items on a new day.",
+      "standards": ["L.5.3.b"],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": ["g5-l01-l07"]
+    },
+    {
+      "id": "g5-l01-check-17",
+      "prompt": "Say: 'Combine each pair with a pair of joining words. The museum was free. The museum was open late. And: Nico didn't bring a pencil. Nico didn't bring a notebook.'",
+      "lookFor": "The museum was not only free but also open late (or both free and open late). Nico brought neither a pencil nor a notebook.",
+      "ifNotYet": "Revisit g5-l01-l02. Cut and tape one pair of repeated sentences a day with a correlative pair for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.5.1.e", "L.5.3.a"],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": ["g5-l01-l02"]
+    },
+    {
+      "id": "g5-l01-check-18",
+      "prompt": "Write: 'I packed, a toothbrush, pajamas, and a book, for the sleepover. I like cats, and dogs.' Ask your child to fix the commas and explain each change.",
+      "lookFor": "I packed a toothbrush, pajamas, and a book for the sleepover. I like cats and dogs. No comma before the list starts or after the last item, and no comma between only two items.",
+      "ifNotYet": "Revisit g5-l01-l05. Fix one list sentence a day for about a week, counting the items first, then redo this standard's items on a new day.",
+      "standards": ["L.5.2.a"],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": ["g5-l01-l05"]
+    },
+    {
+      "id": "g5-l01-check-19",
+      "prompt": "Say: 'Pick the better verb and tell me why. I (know, am knowing) the answer. This jacket (belongs, is belonging) to Rosa. Then tell me what you would do if you had a free day tomorrow.'",
+      "lookFor": "know and belongs, because they are states, not actions in progress; and a sentence with would, such as If I had a free day tomorrow, I would build a fort.",
+      "ifNotYet": "Revisit g5-l01-l04. Sort verbs into actions and states for about a week, and say one if-sentence a day with would, then redo this standard's items on a new day.",
+      "standards": ["L.5.1.c"],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": ["g5-l01-l04"]
+    },
+    {
+      "id": "g5-l01-check-20",
+      "prompt": "Write 'enviroment' and 'Febuary' on paper. Say: 'Check both in the dictionary and fix them.' Then ask your child to write hurry plus -ing and hurry plus -ed.",
+      "lookFor": "environment and February, found in the dictionary; hurrying and hurried (keep the y before -ing, change it to i before -ed).",
+      "ifNotYet": "Revisit g5-l01-l06. Do one dictionary look-up a day for about a week, saying the guide words aloud before finding the word, then redo this standard's items on a new day.",
+      "standards": ["L.5.2.e"],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": ["g5-l01-l06"]
+    },
+    {
+      "id": "g5-l01-check-21",
+      "prompt": "Write: 'Kai is coming with us.' and 'Kai come with us.' Ask: 'Which one needs a comma, and why? Then add a tag question to this: The soup is hot.'",
+      "lookFor": "Kai, come with us. needs the comma because we are talking to Kai; in the first, Kai is only talked about. The soup is hot, isn't it?",
+      "ifNotYet": "Revisit g5-l01-l05. Read one no-comma sentence a day for about a week and ask, 'Talking to, or talking about?', then redo this standard's items on a new day.",
+      "standards": ["L.5.2.c"],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": ["g5-l01-l05"]
+    },
+    {
+      "id": "g5-l01-check-22",
+      "prompt": "Write: 'Grandma grew up on a farm, and now she lives in the city.' and 'The puppy chewed my shoe and hides under the bed.' Ask: 'Which tense change is fine, and which one is a mistake? Fix the mistake.'",
+      "lookFor": "The first is fine because the time really changes (grew up, now). The second is a slip: The puppy chewed my shoe and hid under the bed.",
+      "ifNotYet": "Revisit g5-l01-l04. Read one pair of sentences a day for about a week and ask, 'Did the time really change?', then redo this standard's items on a new day.",
+      "standards": ["L.5.1.d"],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": ["g5-l01-l04"]
+    },
+    {
+      "id": "g5-l01-check-23",
+      "prompt": "Write: 'The wind blew.' Say: 'Expand this sentence so a reader can picture when, where and how.'",
+      "lookFor": "A sentence with at least two added details that tell when, where or how, such as All night, the icy wind blew hard against our windows.",
+      "ifNotYet": "Revisit g5-l01-l07. Stretch one tiny sentence a day for about a week by adding a strip for when, where or how, then redo this standard's items on a new day.",
+      "standards": ["L.5.3.a"],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": ["g5-l01-l07"]
+    },
+    {
+      "id": "g5-l01-check-24",
+      "prompt": "Say: 'Write two sentences: one that starts with the word However, and one that starts with a phrase that tells when, such as After the game.'",
+      "lookFor": "Two sentences with a comma after the opener, such as However, we still had fun. After the game, we got pizza.",
+      "ifNotYet": "Revisit g5-l01-l05. Write one sentence a day for about a week that starts with an opener, and check the comma before the main part, then redo this standard's items on a new day.",
+      "standards": ["L.5.2.b"],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": ["g5-l01-l05"]
+    },
+    {
+      "id": "g5-l01-check-m1",
+      "prompt": "Say: 'Write three lines of conversation between you and a friend about a trip. Use one perfect tense verb such as have visited or had packed, the friend's name with a comma, and one opener with a comma.'",
+      "lookFor": "Three lines with a perfect tense verb formed correctly, a name set off by commas, and an opener followed by a comma, such as \"Maya, have you ever visited a cave?\" I asked. \"Yes, I have explored two caves,\" she said. \"Before we went in, we had packed flashlights.\"",
+      "ifNotYet": "Revisit g5-l01-l03 and g5-l01-l05. For a few weeks, your child writes a short comic-strip conversation once a week and checks every helping verb, participle and comma before sharing it. Then try the mixed item again on a new day.",
+      "standards": ["L.5.1.b", "L.5.2.c", "L.5.2.b"],
+      "lessons": ["g5-l01-l03", "g5-l01-l05"]
+    },
+    {
+      "id": "g5-l01-check-m2",
+      "prompt": "Say: 'Write one sentence about two books or movies you like, using a pair of joining words such as both and and or neither and nor, with both titles shown correctly by hand.'",
+      "lookFor": "A sentence with a correct, balanced pair and both titles underlined, such as I love both Charlotte's Web and Space Pups (each title underlined).",
+      "ifNotYet": "Revisit g5-l01-l02 and g5-l01-l06. For a few weeks, your child writes one book or movie recommendation a week that uses a correlative pair and checks each title. Then try the mixed item again on a new day.",
+      "standards": ["L.5.1.e", "L.5.2.d"],
+      "lessons": ["g5-l01-l02", "g5-l01-l06"]
+    }
+  ]
+}

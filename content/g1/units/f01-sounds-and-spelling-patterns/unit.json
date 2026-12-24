@@ -1,0 +1,156 @@
+{
+  "id": "g1-f01",
+  "number": 20,
+  "title": "Sounds and spelling patterns",
+  "theme": "Hearing every sound in a word, long and short vowels, blends, letter teams and reading first sentences",
+  "lessons": ["g1-f01-l01", "g1-f01-l02", "g1-f01-l03", "g1-f01-l04", "g1-f01-l05", "g1-f01-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g1-f01-check-01",
+      "prompt": "Say: 'Listen: rug. What is the first sound? The middle sound? The last sound?'",
+      "lookFor": "/r/, /u/, /g/, said as sounds.",
+      "ifNotYet": "Revisit g1-f01-l01. Play Sound I Spy (ends with /p/, has /o/ in the middle) for about a week, 5 minutes on most days, then redo this standard's items on a new day.",
+      "standards": ["RF.1.2.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-f01-l01"]
+    },
+    {
+      "id": "g1-f01-check-02",
+      "prompt": "Say: 'Listen: cap, cape. Which word has a long vowel, a vowel that says its name?'",
+      "lookFor": "Cape.",
+      "ifNotYet": "Revisit g1-f01-l02. Play Long or Short plates with word pairs (kit, kite; tub, tube) for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.1.2.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-f01-l02"]
+    },
+    {
+      "id": "g1-f01-check-03",
+      "prompt": "Show four cards, mixed up: th, sh, wh, ch. 'What sound does each team make?'",
+      "lookFor": "/th/, /sh/, /w/ (or /hw/), /ch/.",
+      "ifNotYet": "Revisit g1-f01-l05. Play Team flip with the four cards and their actions for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.1.3.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-f01-l05"]
+    },
+    {
+      "id": "g1-f01-check-04",
+      "prompt": "Say the sounds with short pauses: '/s/ /l/ /e/ /d/. What word?'",
+      "lookFor": "Sled, with the /l/ kept.",
+      "ifNotYet": "Revisit g1-f01-l03. Play Robot Talk with blend words (frog, jump, swim) for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.1.2.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-f01-l03"]
+    },
+    {
+      "id": "g1-f01-check-05",
+      "prompt": "Say: 'Say frog one sound at a time. Tap the table for each sound.'",
+      "lookFor": "/f/ /r/ /o/ /g/, four taps.",
+      "ifNotYet": "Revisit g1-f01-l04. Play Button boxes with blend words for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.1.2.d"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-f01-l04"]
+    },
+    {
+      "id": "g1-f01-check-06",
+      "prompt": "Write in a column: crab, shop, nest, chin, when. 'Read these words to me.'",
+      "lookFor": "Reads 4 or 5 of 5 by blending.",
+      "ifNotYet": "Revisit g1-f01-l05 and g1-f01-l06. Read 4 words a day from the story Beth and Chad at the Pond, finding the blend or team first, for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.1.3.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-f01-l05", "g1-f01-l06"]
+    },
+    {
+      "id": "g1-f01-check-07",
+      "prompt": "Write 'the dog can run' with no capital and no end mark. 'What does this sentence need? Fix it.'",
+      "lookFor": "A capital T and a period.",
+      "ifNotYet": "Revisit g1-f01-l06. Play Sentence Doctor for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.1.1.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-f01-l06"]
+    },
+    {
+      "id": "g1-f01-check-08",
+      "prompt": "Say: 'Listen: fish. What is the last sound? Listen: bed. What is the middle sound?'",
+      "lookFor": "/sh/ and /e/.",
+      "ifNotYet": "Revisit g1-f01-l01. Use the three sound boxes and a coin with short words for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.1.2.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-f01-l01"]
+    },
+    {
+      "id": "g1-f01-check-09",
+      "prompt": "Say four words, one at a time: kite, sun, goat, bed. 'Thumbs up if the vowel is long, thumbs down if it is short.'",
+      "lookFor": "Up, down, up, down.",
+      "ifNotYet": "Revisit g1-f01-l02. Work with one vowel at a time (cat, cake, man, rake) for a few days, then mix vowels, then redo this standard's items on a new day.",
+      "standards": ["RF.1.2.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-f01-l02"]
+    },
+    {
+      "id": "g1-f01-check-10",
+      "prompt": "Say: 'Write the letter team you hear at the start of each word: chop, ship, thin.'",
+      "lookFor": "ch, sh, th.",
+      "ifNotYet": "Revisit g1-f01-l05. Spell team words with the team cards in the sound boxes for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.1.3.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-f01-l05"]
+    },
+    {
+      "id": "g1-f01-check-11",
+      "prompt": "Say the sounds with short pauses: '/p/ /l/ /a/ /n/ /t/. What word?'",
+      "lookFor": "Plant.",
+      "ifNotYet": "Revisit g1-f01-l03. Roll a toy car along the sound road while blending end-blend words (nest, lamp, hand) for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.1.2.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-f01-l03"]
+    },
+    {
+      "id": "g1-f01-check-12",
+      "prompt": "Say: 'How many sounds are in brush? Say them.'",
+      "lookFor": "Four: /b/ /r/ /u/ /sh/.",
+      "ifNotYet": "Revisit g1-f01-l04. Practice letter team words in the sound boxes (ship, bath, chin), one button for each team, for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.1.2.d"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-f01-l04"]
+    },
+    {
+      "id": "g1-f01-check-13",
+      "prompt": "Write: 'Chad and Beth jump in the pond.' 'Read this sentence to me.'",
+      "lookFor": "Every word read correctly, with blends and teams blended.",
+      "ifNotYet": "Revisit g1-f01-l06. Reread the story Beth and Chad at the Pond together, one line each, for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.1.3.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-f01-l05", "g1-f01-l06"]
+    },
+    {
+      "id": "g1-f01-check-14",
+      "prompt": "Show the sentence from the last item. 'Point to the first word. How do you know it is first? What is at the end?'",
+      "lookFor": "Points to Chad, says it starts with a capital letter, and names the period.",
+      "ifNotYet": "Revisit g1-f01-l06. Play Scrambled sentences with the capital and end mark as clues for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.1.1.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-f01-l06"]
+    },
+    {
+      "id": "g1-f01-check-m1",
+      "prompt": "Say: 'Listen: ship, sheep. Which word has a long vowel? Now write the letter team that both words start with.'",
+      "lookFor": "Sheep has the long vowel; your child writes sh.",
+      "ifNotYet": "Revisit g1-f01-l02 and g1-f01-l05. Say pairs that start with a team, like chip and cheap or shin and shine: your child says long or short, then names the team. Play for about a week, then try the mixed item again on a new day.",
+      "standards": ["RF.1.2.a", "RF.1.3.a"],
+      "lessons": ["g1-f01-l02", "g1-f01-l05"]
+    },
+    {
+      "id": "g1-f01-check-m2",
+      "prompt": "Say: 'Write this sentence: The crab is wet.' Say it twice. Your child says each word's sounds and writes the sentence.",
+      "lookFor": "The crab is wet. Every sound in crab and wet has a letter, the first word starts with a capital, and the sentence ends with a period.",
+      "ifNotYet": "Revisit g1-f01-l04 and g1-f01-l06. Say a short sentence a day for your child to write, segmenting each word into the sound boxes first, then checking for the capital and the end mark. Play for about a week, then try the mixed item again on a new day.",
+      "standards": ["RF.1.2.d", "RF.1.1.a"],
+      "lessons": ["g1-f01-l04", "g1-f01-l06"]
+    }
+  ]
+}

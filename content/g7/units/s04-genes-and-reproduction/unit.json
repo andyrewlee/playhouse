@@ -1,0 +1,78 @@
+{
+  "id": "g7-s04",
+  "number": 63,
+  "title": "Genes and reproduction",
+  "theme": "Why are you like your family, but not the same? Flip coins for a family of zibs, spell a protein one bead at a time, grow the same seeds in two places, and breed a sweeter strawberry.",
+  "lessons": ["g7-s04-l01", "g7-s04-l02", "g7-s04-l03", "g7-s04-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g7-s04-check-01",
+      "prompt": "Say: 'In guinea pigs, R, rough fur, wins over r, smooth fur. Both parents are Rr. Show me what the young could be, and the chances. Then tell me what a plant grown from a cutting would get.'",
+      "lookFor": "RR, Rr, Rr, rr: 3 in 4 rough, 1 in 4 smooth. The cutting has one parent, so it gets all the same genes.",
+      "ifNotYet": "Revisit g7-s04-l01. Flip for ten young with two marked coins, then fill in the square and compare.",
+      "standards": ["MS-LS3-2"],
+      "lessons": ["g7-s04-l01"]
+    },
+    {
+      "id": "g7-s04-check-02",
+      "prompt": "Say: 'Some orchids look like a female bee. Some birds dance. Some fish guard a nest full of eggs. Pick two and argue how each one raises the chance of having young. What evidence would convince a doubter?'",
+      "lookFor": "Links each to a step: pollen gets carried, a mate is won, more eggs live. Evidence is a count with and without the feature.",
+      "ifNotYet": "Revisit g7-s04-l01. Use the bee and fruit numbers, and ask of each feature 'What would happen without it?'",
+      "standards": ["MS-LS1-4"],
+      "lessons": ["g7-s04-l01"]
+    },
+    {
+      "id": "g7-s04-check-03",
+      "prompt": "Show CAT GAG CCT and the code table. Say: 'Build the chain. Now the last G of GAG turns into A. What changes? Now it's the A in GAG that turns into T instead. What changes, and what might it do to the protein?'",
+      "lookFor": "Histidine, glutamic acid, proline. GAA still means glutamic acid, so nothing changes. GTG means valine: one bead differs, so the shape and the job may change.",
+      "ifNotYet": "Revisit g7-s04-l02. Build the chain with beads, make each change, and say the steps from letter to job.",
+      "standards": ["MS-LS3-1"],
+      "lessons": ["g7-s04-l02"]
+    },
+    {
+      "id": "g7-s04-check-04",
+      "prompt": "Say: 'Two identical twin calves go to two farms. A year later one weighs 60 kilograms more. Explain it. Then give me a case where two cows on the same farm differ because of genes.'",
+      "lookFor": "Identical twins have the same genes, so food, health or space made the difference. Two breeds in one field with the same food differ mostly because of genes.",
+      "ifNotYet": "Revisit g7-s04-l03. Compare the four cups two at a time, and name what is the same in each pair.",
+      "standards": ["MS-LS1-5"],
+      "lessons": ["g7-s04-l03"]
+    },
+    {
+      "id": "g7-s04-check-05",
+      "prompt": "Say: 'Tell me three ways that people can end up with a tomato that doesn't rot fast. How does each work? What would you ask before you trusted a web page about it?'",
+      "lookFor": "Breeding from slow-rotting plants, adding a gene, editing a gene, each explained in a sentence. Asks who wrote the page, what the evidence is, and what they gain.",
+      "ifNotYet": "Revisit g7-s04-l04. Fill in the table of three ways again, and check one page together for who, how and why.",
+      "standards": ["MS-LS4-5"],
+      "lessons": ["g7-s04-l04"]
+    },
+    {
+      "id": "g7-s04-check-06",
+      "prompt": "Say: 'A village says, We need better rice. Turn that into a clear problem. What must the rice do, and what are the limits?'",
+      "lookFor": "Asks what's wrong with the rice now. At least two criteria that can be measured, such as living through a week under water, and a constraint such as the price of seed or time.",
+      "ifNotYet": "Revisit g7-s04-l04. Rewrite three vague wishes with a number in each.",
+      "standards": ["MS-ETS1-1"],
+      "lessons": ["g7-s04-l04"]
+    },
+    {
+      "id": "g7-s04-check-m1",
+      "prompt": "Say: 'A white moth turns up in a family of gray moths. Both of its parents are gray. Give me two different explanations, one with alleles and one with a mutation. Could the place it grew up in explain it too? How would you find out?'",
+      "lookFor": "Both parents carried a white allele, 1 in 4 chance; or a letter changed so that the protein for color doesn't work. Raise its young, or its brothers and sisters, in the same place to see if white is passed on.",
+      "ifNotYet": "Take one explanation at a time and draw it: a Punnett square, then a chain from letter to color, then two cups in two places.",
+      "standards": ["MS-LS3-1", "MS-LS3-2", "MS-LS1-5"],
+      "lessons": ["g7-s04-l01", "g7-s04-l02", "g7-s04-l03"]
+    },
+    {
+      "id": "g7-s04-check-m2",
+      "prompt": "Say: 'A fruit farm has 500 apple trees, all copies of one tree. Fewer bees come each year, and a new disease is two valleys away. Set out the farm's problem with criteria and limits, and suggest what breeding could and couldn't do.'",
+      "lookFor": "Copies share one weakness; fewer bees means fewer fruits. Criteria such as fruit on 8 of 10 flowers and trees alive after the disease; limits of money and time. Breeding needs variety and takes years.",
+      "ifNotYet": "Split it in two: first the copies and the disease, with the zib cards, then the bees and the fruit. Write one criterion for each.",
+      "standards": ["MS-LS1-4", "MS-LS4-5", "MS-ETS1-1"],
+      "lessons": ["g7-s04-l01", "g7-s04-l04"]
+    }
+  ]
+}

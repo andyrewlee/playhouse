@@ -1,0 +1,161 @@
+{
+  "id": "g8-m03-l03",
+  "order": 3,
+  "title": "Slope triangles and similar triangles",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.EE.B.6", "MP7"],
+  "objective": "Your child draws slope triangles between pairs of points on a line and uses similar triangles to explain why every slope triangle on the same non-vertical line gives the same rise ÷ run. They find the slope between any two points, including negative slopes for lines that go down to the right and a slope of 0 for flat lines, and explain why a vertical line has no slope.",
+  "objectiveChild": "I can use similar slope triangles to explain why a line has the same slope between any two of its points.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A stack of books about 12 centimeters tall",
+    "A long straight board such as a yardstick or a cutting board",
+    "Two rulers",
+    "Masking tape",
+    "Grid paper",
+    "Colored pencils",
+    "Scissors",
+    "A tape measure",
+    "Index cards",
+    "A marker",
+    "A pencil",
+    "A calculator for checking"
+  ],
+  "vocabulary": [
+    {"word": "slope triangle", "meaning": "A right triangle drawn between two points on a line. Its flat side is the run and its upright side is the rise."},
+    {"word": "similar triangles", "meaning": "Triangles with the same angles. One is a scaled copy of the other, so their matching sides are in the same ratio."},
+    {"word": "corresponding sides", "meaning": "Sides in the same position in two similar triangles, such as the two runs or the two rises."},
+    {"word": "negative slope", "meaning": "The slope of a line that goes down from left to right. Its rise is negative."}
+  ],
+  "prerequisites": ["g8-m03-l02", "g8-m03-l01"],
+  "checks": [
+    {
+      "id": "g8-m03-l03-c1",
+      "prompt": "On grid paper, draw the line through (2, 1) and (6, 7). Say: 'Draw two different slope triangles on this line, one small and one big. Find the slope from each. What do you notice?'",
+      "lookFor": "Every triangle gives 3/2 (1.5). For example, (2, 1) to (4, 4) has a rise of 3 and a run of 2, and (2, 1) to (6, 7) has a rise of 6 and a run of 4. The big triangle is the small one scaled by 2, so the ratio is the same.",
+      "ifNotYet": "Draw each triangle's run in one color and its rise in another, and write the numbers on the sides. Find the slope from two triangles on one line a day for a week, then ask again.",
+      "standards": ["8.EE.B.6"],
+      "milestone": "All checks right on one day, with the similar-triangle reason said in words."
+    },
+    {
+      "id": "g8-m03-l03-c2",
+      "prompt": "Say: 'Why must every slope triangle on the same line give the same slope? Convince me with the angles of the triangles.'",
+      "lookFor": "Each slope triangle has a right angle. The angle where the line meets the flat side is the same in every triangle, because all the flat sides are parallel and the line crosses them at the same angle. Two matching angles make the triangles similar, so the rise ÷ run is the same ratio in each.",
+      "ifNotYet": "Cut two slope triangles from the same line out of grid paper and lay the small one on the big one, matching the corners where the line meets the flat side. Ask 'Which angles match? What does that make the triangles?' Explain one pair a day for a week, then ask again.",
+      "standards": ["8.EE.B.6"],
+      "milestone": "All checks right on one day, with the similar-triangle reason said in words."
+    },
+    {
+      "id": "g8-m03-l03-c3",
+      "prompt": "Say: 'Find the slope of the line through (−2, 5) and (4, −4). Sam got 3/2. What did Sam miss?'",
+      "lookFor": "The slope is −3/2 (−1.5). From (−2, 5) to (4, −4) the run is 4 − (−2) = 6 and the rise is −4 − 5 = −9, because the line goes down 9. Sam forgot that the line goes down, so the rise is negative.",
+      "ifNotYet": "Sketch the two points first and ask 'Does the line go up or down from left to right?' Write the sign of the slope before any arithmetic. Find one slope that goes down a day for a week, then ask again.",
+      "standards": ["8.EE.B.6", "MP7"],
+      "milestone": "All checks right on one day, with the similar-triangle reason said in words."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m03-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Slope triangles and similar triangles",
+        "instructions_parent": "Read the problems aloud if that helps. In each work space your child sketches the points and says whether the line goes up, down or flat before working out the slope.",
+        "items": [
+          {"type": "problem", "text": "What is the slope of the line through (1, 1) and (3, 7)?", "answer": "box", "box_width": 1.3, "work": 0.8},
+          {"type": "problem", "text": "A hiking app's elevation graph has kilometers on the x-axis and hundreds of meters on the y-axis. The trail passes (0, 4) and (6, 7). What is the slope of that part of the trail?", "answer": "box", "box_width": 1.3, "work": 0.8},
+          {"type": "problem", "text": "What is the slope of the line through (−3, −1) and (1, 7)?", "answer": "box", "box_width": 1.3, "work": 0.8},
+          {"type": "problem", "text": "A candle is 9 centimeters tall after burning for 2 hours and 3 centimeters tall after 5 hours. What is the slope of the line through (2, 9) and (5, 3)?", "answer": "box", "box_width": 1.3, "work": 0.8},
+          {"type": "problem", "text": "What is the slope of the line through (−4, 2) and (4, −4)?", "answer": "box", "box_width": 1.3, "work": 0.8},
+          {"type": "problem", "text": "A temperature graph has hours after noon on the x-axis and degrees Celsius on the y-axis. It passes (−5, 3) and (2, 3). What is its slope?", "answer": "box", "box_width": 1.3, "work": 0.8},
+          {"type": "problem", "text": "Near the gutter, a roof rises 2 feet over a run of 3 feet. Along the same straight roof line, how much does it rise over a run of 12 feet?", "answer": "box", "box_width": 1.3, "work": 0.6},
+          {"type": "problem", "text": "A ski run drops steadily, with a slope of −2/5. A slope triangle on it has a run of 10 meters. What is its rise?", "answer": "box", "box_width": 1.3, "work": 0.6},
+          {"type": "problem", "text": "What is the slope of the line through (3, 1) and (3, 6)?", "answer": "lines", "lines": 1, "work": 0.8},
+          {"type": "problem", "text": "Farah worked out the slope from (1, 4) to (5, 6) as (6 − 4) ÷ (1 − 5) = −1/2. What went wrong, and what is the slope?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "A slope triangle joins two points on a line. Its rise divided by its run is the slope, and every slope triangle on the same line is similar, so they all give the same slope.", "show": [{"text": "slope = rise ÷ run"}, {"text": "rise = change in y"}, {"text": "run = change in x"}]},
+      {
+        "type": "choose",
+        "say": "What is the slope of the line through (1, 2) and (5, 8)?",
+        "options": [{"text": "2/3"}, {"text": "3/2"}, {"text": "6"}],
+        "answer": 1,
+        "hints": [
+          "How far right is it from the first point to the second? How far up?",
+          "Divide the rise by the run and simplify."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A slope triangle on a line has a run of 2 and a rise of 3. A bigger slope triangle on the same line has a run of 8. What is its rise?",
+        "options": [{"text": "12"}, {"text": "9"}, {"text": "11"}],
+        "answer": 0,
+        "hints": [
+          "The two triangles are similar. How many times longer is the new run than the old run?",
+          "Multiply the old rise by that same scale factor."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why are two slope triangles on the same line similar?",
+        "options": [{"text": "Their sides are the same lengths."}, {"text": "They both touch the origin."}, {"text": "Their angles match: each has a right angle and the same angle where it meets the line."}],
+        "answer": 2,
+        "hints": [
+          "Similar triangles are scaled copies. Do the sides have to be equal, or the angles?",
+          "Every slope triangle has a square corner. Which other angle do the triangles share?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A slope triangle has a rise of 12 and a run of 4. What is the slope?",
+        "a": 12,
+        "b": 4,
+        "op": "÷",
+        "options": [3, 8, 16],
+        "answer": 3,
+        "hints": [
+          "The slope is rise divided by run.",
+          "How many 4s make 12?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is the slope of the line through (−2, 5) and (4, −4)?",
+        "options": [{"text": "3/2"}, {"text": "−3/2"}, {"text": "−2/3"}],
+        "answer": 1,
+        "hints": [
+          "Picture the two points. Does the line go up or down from left to right?",
+          "Find the change in y and the change in x, then divide the change in y by the change in x."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each line by its slope: positive, negative or zero. Each line goes through the two points shown.",
+        "bins": [{"text": "Positive"}, {"text": "Negative"}, {"text": "Zero"}],
+        "items": [
+          {"text": "(1, 2) and (3, 6)", "bin": 0},
+          {"text": "(0, 5) and (5, 0)", "bin": 1},
+          {"text": "(−3, 4) and (2, 4)", "bin": 2},
+          {"text": "(−1, −1) and (2, 5)", "bin": 0},
+          {"text": "(2, 7) and (6, 3)", "bin": 1},
+          {"text": "(−4, −2) and (3, −2)", "bin": 2}
+        ],
+        "hints": [
+          "Read the points from left to right. Does y go up, go down or stay the same?",
+          "If y stays the same, the rise is 0. What is 0 divided by the run?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You used similar slope triangles to show that a line has the same slope everywhere, going up, going down or flat.",
+        "offscreen": "Measure one step of a staircase: how high it rises and how far it runs. What is the slope of the stairs? Is it the same on every step?"
+      }
+    ]
+  }
+}

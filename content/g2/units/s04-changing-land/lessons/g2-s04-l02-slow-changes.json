@@ -1,0 +1,79 @@
+{
+  "id": "g2-s04-l02",
+  "order": 2,
+  "title": "Slow changes",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["2-ESS1-1"],
+  "objective": "Your child shakes sugar cubes in a jar to model how rocks wear down, bit by bit. They use the test, real stones and a passage as sources to show that some changes to land take thousands or millions of years, and compare them with fast ones.",
+  "objectiveChild": "I can use more than one source to show that some changes to the land are very slow.",
+  "durationMin": 25,
+  "sessions": 3,
+  "materials": [
+    "8 sugar cubes or pieces of chalk",
+    "A plastic jar with a tight lid",
+    "A dark plate",
+    "Two or three stones, some smooth and some sharp",
+    "A long strip of paper",
+    "20 blocks or coins for each player",
+    "A die",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "weathering", "meaning": "The breaking and wearing down of rock." },
+    { "word": "erosion", "meaning": "The carrying away of bits of rock and soil by water, wind or ice." },
+    { "word": "evidence", "meaning": "What you saw or found out that shows something is true." },
+    { "word": "layer", "meaning": "One flat sheet of rock on top of another." }
+  ],
+  "prerequisites": ["g2-s04-l01"],
+  "checks": [
+    {
+      "id": "g2-s04-l02-c1",
+      "prompt": "Say: 'Here are four changes: an earthquake, a river cutting a canyon, a rock fall, a stone getting smooth. Sort them into fast and slow. For one of them, tell me how you know.'",
+      "lookFor": "Fast: earthquake, rock fall. Slow: canyon, smooth stone. One reason that comes from a test, a passage or a stone.",
+      "ifNotYet": "Take two cards, 'while I watch' and 'longer than my whole life'. Sort two new events a day, and name where the fact came from.",
+      "standards": ["2-ESS1-1"],
+      "milestone": "Uses sources to show that some changes to land are fast and some are slow."
+    },
+    {
+      "id": "g2-s04-l02-c2",
+      "prompt": "Show a new sugar cube and a well-shaken one. Say: 'How is this like what happens to rocks? What's different about the real thing?'",
+      "lookFor": "Small knocks wear off the corners a bit at a time. Real rocks are much harder, so it takes thousands of years or more.",
+      "ifNotYet": "Shake a new cube with your child counting, and stop every 25 to lay it next to a fresh one.",
+      "standards": ["2-ESS1-1"],
+      "milestone": "Uses sources to show that some changes to land are fast and some are slow."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-s04-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Slow changes",
+        "instructions_parent": "Put the cubes and the table away first. For 6, a small drawing is as good as words. In 8, look for a question that asks for evidence.",
+        "items": [
+          { "type": "problem", "text": "Name one slow change to land.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "A rock has sharp corners. After thousands of years in a river, what will it look like? Draw both.", "answer": "space", "space": 1.3 },
+          { "type": "choice", "text": "Which takes the longest?", "choices": ["a landslide", "a volcano growing in a field", "a river cutting a deep canyon"] },
+          { "type": "problem", "text": "Why can't you see a mountain wearing away?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "In our test, what did the jar stand for? What did the sugar cubes stand for?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "The rock at the top of Niagara Falls is hard, and the rock under it is soft. How does that make the falls move?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Sort these into fast and slow: an earthquake, a mountain being worn down, a rock fall, a pebble getting smooth.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Ana says, \"This canyon must have been made by a giant earthquake, because it's so big.\" What else could have made it? What would you ask her?", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Some changes are so slow that nobody can see them happen. How do we know they do?", "show": [{ "picture": "rock" }, { "picture": "wave" }] },
+      { "type": "sort", "say": "Is this change fast or very slow?", "bins": [{ "text": "Fast" }, { "text": "Very slow" }], "items": [{ "text": "a landslide", "bin": 0 }, { "text": "a river cutting a canyon", "bin": 1 }, { "text": "an earthquake", "bin": 0 }, { "text": "a mountain wearing down", "bin": 1 }], "hints": ["Could you watch the whole thing happen?", "Does it take minutes, or much longer than a person's life?"] },
+      { "type": "choose", "say": "You find a smooth, round stone in a river. What probably made it smooth?", "options": [{ "text": "It was born that way" }, { "text": "Somebody painted it" }, { "text": "It was knocked and rubbed for a very long time" }], "answer": 2, "hints": ["What happened to the sugar cubes in the jar?", "The river rolls stones along the bottom. What happens to their corners?"] },
+      { "type": "order", "say": "Put these in order, from the shortest time to the longest.", "items": [{ "text": "an earthquake" }, { "text": "a volcano that erupts for nine years" }, { "text": "a river cutting a deep canyon" }], "hints": ["Which one is over in minutes?", "Which one takes millions of years?"] },
+      { "type": "choose", "say": "Ten shakes hardly changed the sugar cubes. What does that tell us?", "options": [{ "text": "Small changes take time to add up" }, { "text": "Nothing happened at all" }, { "text": "The jar was broken" }], "answer": 0, "hints": ["Were there any crumbs at all?", "What did the cubes look like after 200?"] },
+      { "type": "choose", "say": "At a waterfall, soft rock wears away under a ledge of hard rock. What happens next?", "options": [{ "text": "The ledge grows longer" }, { "text": "The ledge breaks off and falls" }, { "text": "The river stops" }], "answer": 1, "hints": ["What is holding up the ledge now?", "Think of a book pushed out over the edge of a table."] },
+      { "type": "choose", "say": "Nobody was there when a canyon started to form. How can scientists learn about it?", "options": [{ "text": "They can't" }, { "text": "They make up a story" }, { "text": "They study the rocks and measure how it changes now" }], "answer": 2, "hints": ["What did we look at to work out a stone's story?", "Rocks are like clues. What do detectives do?"] },
+      { "type": "done", "say": "You can see what slow changes do!", "offscreen": "Find something at home that has been worn down. How long do you think it took?" }
+    ]
+  }
+}

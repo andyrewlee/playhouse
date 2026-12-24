@@ -1,0 +1,150 @@
+{
+  "id": "g6-m09-l02",
+  "order": 2,
+  "title": "Variables that stand for numbers",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.EE.B.6", "MP2"],
+  "objective": "Your child uses a letter to stand for a number in a real-world problem and writes expressions with it, such as 0.35p for the cost of p pencils at $0.35 each. They say exactly what the letter stands for, with its units, and tell the two jobs a variable can do: stand for one unknown number (b in b + 6 = 14) or for any number in a set (t in 9t, the cost of t tickets).",
+  "objectiveChild": "I can use a letter to stand for a number in a problem, say what it stands for, and write an expression with it.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A paper plate",
+    "About 10 dry beans or cereal pieces",
+    "Index cards",
+    "A marker",
+    "Paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "variable", "meaning": "A letter that stands for a number in a problem. It can be one number we don't know yet, or any number from a set."},
+    {"word": "expression", "meaning": "Numbers, letters and operation signs with no equal sign, such as 9t or r - 1.5."},
+    {"word": "define a variable", "meaning": "Say exactly what the letter stands for, with units, such as 'Let t be the number of tickets.'"},
+    {"word": "unknown", "meaning": "A number that has one right value we haven't found yet."}
+  ],
+  "prerequisites": ["g6-m09-l01"],
+  "checks": [
+    {
+      "id": "g6-m09-l02-c1",
+      "prompt": "Say: 'Gas costs $3.50 a gallon. Write an expression for the cost of g gallons. What numbers can g stand for?'",
+      "lookFor": "3.5g dollars (or 3.50 × g). g can be any number from 0 up, including decimals like 8.4, because a pump measures parts of a gallon.",
+      "ifNotYet": "Make a table for 1, 2 and 10 gallons first, then ask 'What do you do to the gallons each time?' Write one cost expression a day for a week, then ask again.",
+      "standards": ["6.EE.B.6"],
+      "milestone": "All checks right on one day, with the variable defined in words each time."
+    },
+    {
+      "id": "g6-m09-l02-c2",
+      "prompt": "Say: 'Kai is k years old. Kai's sister is 3 years younger. Write an expression for the sister's age. Now the sister is 9. Write an equation. Is k one number now, or many?'",
+      "lookFor": "k - 3 for the sister's age. Then k - 3 = 9, and k is now one unknown number, 12. Your child explains that the extra fact pinned k down.",
+      "ifNotYet": "Try it with real ages first: 'If Kai were 10, how old would the sister be? If Kai were 15?' Then ask what stays the same. Do one pair like this a day for a week, then ask again.",
+      "standards": ["6.EE.B.6"],
+      "milestone": "All checks right on one day, with the variable defined in words each time."
+    },
+    {
+      "id": "g6-m09-l02-c3",
+      "prompt": "Say: 'Which is a better definition: \"w = water\" or \"Let w be the number of liters of water in the tank\"? Why?'",
+      "lookFor": "The second. A variable stands for a number, so the definition says what is being counted or measured and the unit (liters).",
+      "ifNotYet": "Ask 'Can water be 4? Can the number of liters of water be 4?' Rewrite two weak definitions together each day for a few days, then ask again.",
+      "standards": ["6.EE.B.6"],
+      "milestone": "All checks right on one day, with the variable defined in words each time."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m09-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Variables that stand for numbers",
+        "instructions_parent": "Before writing each expression, your child says what the letter stands for. Trying a real number first (such as 3 tickets) is a good way in when they are stuck.",
+        "items": [
+          {"type": "problem", "text": "Movie tickets cost $9 each. Write an expression for the cost of t tickets.", "answer": "box"},
+          {"type": "problem", "text": "In problem 1, can t be 2.5? Can it be 0? Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A rope is r meters long and 1.5 meters are cut off. Write an expression for the length left.", "answer": "box"},
+          {"type": "problem", "text": "24 students split into g equal groups. Write an expression for the number in each group.", "answer": "box"},
+          {"type": "problem", "text": "Haruto has saved s dollars and saves $12 more each week. Write an expression for Haruto's savings after 5 weeks.", "answer": "box"},
+          {"type": "problem", "text": "Write an expression for 3/4 of a number m.", "answer": "box"},
+          {"type": "problem", "text": "Is the letter one unknown number or any number in a set?\n(a) n + 7 = 20\n(b) the perimeter of a square with side s is 4s.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A gym charges $25 to join plus $15 a month. Write an expression for the cost of m months, then find the cost for 6 months.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Write an expression for 5 less than twice a number n, and work it out when n = 4.5.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Write a story that matches the expression 2.5h.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A letter can stand for a number. If tickets cost $9 each, then t tickets cost 9t dollars, where t is the number of tickets.", "show": [{"text": "t = number of tickets"}, {"text": "cost = 9t"}]},
+      {
+        "type": "choose",
+        "say": "Pencils cost $0.35 each. Which expression is the cost, in dollars, of p pencils?",
+        "options": [{"text": "p + 0.35"}, {"text": "0.35p"}, {"text": "p ÷ 0.35"}],
+        "answer": 1,
+        "hints": [
+          "What would 2 pencils cost? What would 3 pencils cost? What did you do each time?",
+          "You multiplied the price by the number of pencils. Which expression multiplies?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A rope is r meters long. You cut off 1.5 meters. Which expression is the length left?",
+        "options": [{"text": "1.5 - r"}, {"text": "1.5r"}, {"text": "r - 1.5"}],
+        "answer": 2,
+        "hints": [
+          "If the rope were 10 meters long, how much would be left? What did you do?",
+          "You start with the whole rope and take away 1.5. Which expression starts with r?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "24 students split into g equal groups. Which expression is the number of students in each group?",
+        "options": [{"text": "24 ÷ g"}, {"text": "g ÷ 24"}, {"text": "24 - g"}],
+        "answer": 0,
+        "hints": [
+          "If there were 4 groups, how many students would be in each? What did you do?",
+          "You shared 24 students among the groups. Which number gets divided?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "In each one, is the letter one unknown number, or can it be any number in a set?",
+        "bins": [{"text": "One unknown number"}, {"text": "Any number in a set"}],
+        "items": [
+          {"text": "b + 6 = 14", "bin": 0},
+          {"text": "Perimeter of a square: 4s", "bin": 1},
+          {"text": "3n = 21", "bin": 0},
+          {"text": "Cost of t tickets: 9t", "bin": 1}
+        ],
+        "hints": [
+          "Is there an equal sign with a number on the other side? Then can you find the letter's value?",
+          "Can a square have many different side lengths? Can you buy different numbers of tickets?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which expression means 5 less than twice a number n?",
+        "options": [{"text": "5 - 2n"}, {"text": "2n - 5"}, {"text": "2(n - 5)"}],
+        "answer": 1,
+        "hints": [
+          "Twice a number n is 2n. Do you take 5 away from it, or take it away from 5?",
+          "Try n = 10. Twice 10 is 20, and 5 less than that is 15. Which expression gives 15?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A gym costs $25 to join and $15 for each month. Which expression is the total cost for m months?",
+        "options": [{"text": "25m + 15"}, {"text": "40m"}, {"text": "25 + 15m"}],
+        "answer": 2,
+        "hints": [
+          "Which amount is paid once, and which is paid every month?",
+          "Test m = 2. You pay 25 once and 15 twice. Which expression gives that total?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You used letters to stand for numbers, said what each one means, and wrote expressions for real problems.",
+        "offscreen": "Look at a receipt or a menu. Pick one item and write an expression for the cost of n of them."
+      }
+    ]
+  }
+}

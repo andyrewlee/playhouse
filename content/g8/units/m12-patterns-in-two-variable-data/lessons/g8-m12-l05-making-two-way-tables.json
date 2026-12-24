@@ -1,0 +1,160 @@
+{
+  "id": "g8-m12-l05",
+  "order": 5,
+  "title": "Making two-way tables",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.SP.A.4", "MP6"],
+  "objective": "Your child tells categorical data (yes or no, a type, a group) from numerical data, and organizes two categorical variables for the same people into a two-way table of frequencies: tallying each person into the one cell that matches both answers, adding row and column totals, and checking that both ways add up to the grand total. They read any cell or total in words and fill in missing cells from the totals.",
+  "objectiveChild": "I can build a two-way table from survey answers, find its totals, and fill in missing cells.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Masking tape",
+    "Sticky notes",
+    "The family's shoes",
+    "Index cards and a marker",
+    "Colored pencils",
+    "A calculator",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "categorical data", "meaning": "Data that put each person or thing in a group, such as yes or no, or a type, instead of giving a measurement."},
+    {"word": "two-way table", "meaning": "A table that sorts the same people by two categorical variables at once: one variable's groups are the rows and the other's are the columns."},
+    {"word": "frequency", "meaning": "How many people or things fall in a cell or group: a count."},
+    {"word": "row total and column total", "meaning": "The sum of the cells across one row, or down one column. They are also called marginal totals because they sit in the margins."},
+    {"word": "grand total", "meaning": "The total number of people in the table. The row totals and the column totals each add up to it."}
+  ],
+  "prerequisites": ["g8-m12-l01", "g7-m10-l05"],
+  "checks": [
+    {
+      "id": "g8-m12-l05-c1",
+      "prompt": "Write these 10 answers to 'Do you play an instrument? Do you sing in a choir?': YY, YN, NN, YY, NN, NY, YY, NN, YN, NN (first letter: instrument; second letter: choir). Say: 'Make a two-way table with totals.'",
+      "lookFor": "Rows Instrument yes and no, columns Choir yes and no (or the other way round). Instrument and choir 3, instrument only 2, choir only 1, neither 4. Row totals 5 and 5, column totals 4 and 6, grand total 10, and both ways add to 10.",
+      "ifNotYet": "Draw the empty table with the four cells labeled in words first ('instrument and choir', 'instrument, no choir' and so on). Read each answer aloud and tally it in the one cell that matches both letters.",
+      "standards": ["8.SP.A.4"],
+      "milestone": "Places every answer in the right cell and checks that the totals agree."
+    },
+    {
+      "id": "g8-m12-l05-c2",
+      "prompt": "Draw this table. Rows: Lives within 1 mile, Lives over 1 mile, Total. Columns: Walks or bikes, Car or bus, Total. Cells: within 1 mile 24, ?, 30; over 1 mile ?, 42, ?; Total 32, ?, 80. Say: 'Fill in the missing numbers and tell me how you found each one.'",
+      "lookFor": "Within 1 mile, car or bus: 30 − 24 = 6. Over 1 mile, walks or bikes: 32 − 24 = 8. Over 1 mile total: 8 + 42 = 50 (or 80 − 30). Car or bus total: 6 + 42 = 48 (or 80 − 32). Check: 30 + 50 = 80 and 32 + 48 = 80.",
+      "ifNotYet": "Point to each blank and ask 'Is there a row or column where this is the only number missing?' Fill the easiest one first, then look again.",
+      "standards": ["8.SP.A.4", "MP6"],
+      "milestone": "Uses row and column totals to fill in every missing cell and checks both ways."
+    },
+    {
+      "id": "g8-m12-l05-c3",
+      "prompt": "Say: 'In the dog and walking table, what does the 9 mean? What does the 11 at the end of the Dog row mean? Can you tell from the counts alone whether dog owners walk more than other people?'",
+      "lookFor": "9: nine adults have a dog and walk at least 30 minutes most days. 11: eleven adults have a dog. Comparing counts alone is risky, because the groups are different sizes (11 dog owners and 9 others), so the next step is to compare each group's share: 9 of 11 against 2 of 9.",
+      "ifNotYet": "Put one finger on the row label and one on the column label of the cell, and say both out loud: 'Has a dog... and walks.' Then ask 'How many people are in each row? Are the rows the same size?'",
+      "standards": ["8.SP.A.4"],
+      "milestone": "Reads a cell and a total in words and sees why counts need comparing as shares."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m12-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Making two-way tables",
+        "instructions_parent": "Your child fills in the tables on the page, checking that each row and each column adds to its total. For problem 9 they write their questions on the lines and draw the table in the work space.",
+        "items": [
+          {"type": "problem", "text": "Categorical or numerical? (a) favorite sport (b) number of push-ups in a minute (c) whether someone wears glasses (d) shoe size (e) eye color", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Hana asked twelve classmates \"Do you have a brother or sister?\" and \"Do you have a pet?\" (sibling, pet): yes yes, yes no, yes yes, no no, no yes, yes yes, yes no, no no, yes yes, no yes, yes yes, yes no. Make a two-way table with totals.", "answer": "none", "visual": {"kind": "table", "rows": [["", "Pet", "No pet", "Total"], ["Sibling", "", "", ""], ["No sibling", "", "", ""], ["Total", "", "", ""]], "header": true, "min_cell": 0.9}},
+          {"type": "problem", "text": "Fill in the distance table: within 1 mile 24, blank, 30; over 1 mile blank, 42, blank; total 32, blank, 80.", "answer": "none", "visual": {"kind": "table", "rows": [["", "Walks or bikes", "Car or bus", "Total"], ["Lives within 1 mile", "24", "", "30"], ["Lives over 1 mile", "", "42", ""], ["Total", "32", "", "80"]], "header": true, "min_cell": 0.9}},
+          {"type": "problem", "text": "Lunch at a middle school. Grade 6: 18 bring lunch, 22 buy lunch. Grade 7: 15 bring, 20 buy. Grade 8: 12 bring, 33 buy. Make the table with all its totals.", "answer": "none", "visual": {"kind": "table", "rows": [["", "Bring lunch", "Buy lunch", "Total"], ["Grade 6", "", "", ""], ["Grade 7", "", "", ""], ["Grade 8", "", "", ""], ["Total", "", "", ""]], "header": true, "min_cell": 0.9}},
+          {"type": "problem", "text": "In the lunch table, how many eighth graders buy lunch? How many students in all bring lunch? How many seventh graders were asked?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fill in this table. Rows: Phone in the bedroom at night, No phone, Total. Columns: Sleeps 8 or more hours, Sleeps less, Total. Phone: blank, 28, 40. No phone: 30, blank, blank. Total: blank, blank, 80.", "answer": "none", "visual": {"kind": "table", "rows": [["", "Sleeps 8 or more hours", "Sleeps less", "Total"], ["Phone in the bedroom at night", "", "28", "40"], ["No phone", "30", "", ""], ["Total", "", "", "80"]], "header": true, "min_cell": 0.9}},
+          {"type": "info", "title": "The dog table from Day 1", "visual": {"kind": "table", "rows": [["", "Walks most days", "Doesn't", "Total"], ["Has a dog", "9", "2", "11"], ["No dog", "2", "7", "9"], ["Total", "11", "9", "20"]], "header": true, "min_cell": 0.9}},
+          {"type": "problem", "text": "Rafael says: \"The dog table has 9 dog owners who walk and only 2 others who walk, so dog owners are 4 or 5 times as likely to walk.\" What would you tell Rafael?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why must each person be in exactly one cell? What should you do with a survey card where someone answered only one of the two questions?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Make up two yes or no questions you'd like to ask your family. Draw the empty two-way table you would use, with all its labels.", "answer": "lines", "lines": 2, "work": 0.9}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A two-way table sorts the same people by two categorical variables. Each person goes in exactly one cell. Row totals and column totals each add up to the grand total.", "show": [{"text": "Rows: one variable's groups"}, {"text": "Columns: the other variable's groups"}, {"text": "Each person in exactly one cell"}, {"text": "Rows and columns both add to the grand total"}]},
+      {
+        "type": "sort",
+        "say": "Sort these survey questions: does the answer give categorical data or numerical data?",
+        "bins": [{"text": "Categorical"}, {"text": "Numerical"}],
+        "items": [
+          {"text": "Do you have a dog?", "bin": 0},
+          {"text": "How many minutes did you walk today?", "bin": 1},
+          {"text": "How do you get to school: walk, bike, car or bus?", "bin": 0},
+          {"text": "How tall are you in cm?", "bin": 1},
+          {"text": "Do you play an instrument?", "bin": 0},
+          {"text": "How many books did you read this year?", "bin": 1}
+        ],
+        "hints": [
+          "Does the answer put the person in a group, or give a number you could average?",
+          "Yes or no and a choice of types are groups. Minutes, heights and counts are numbers."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In the table of adults on one street, the cell in the Has a dog row and the Walks most days column says 9. What does it mean?",
+        "options": [{"text": "9 adults have a dog"}, {"text": "9 adults have a dog and walk at least 30 minutes most days"}, {"text": "9 adults walk most days"}],
+        "answer": 1,
+        "hints": [
+          "A cell is where a row and a column meet. Does it count people who fit one description, or both?",
+          "Read the row label and the column label together. The cell counts people who fit both."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "In the row for students who live close to school, 24 students walk or bike and the row total is 30. How many students in that row ride in a car or bus?",
+        "a": 30,
+        "b": 24,
+        "op": "-",
+        "options": [6, 16, 54],
+        "answer": 6,
+        "hints": [
+          "Every student in the row either walks or bikes, or rides. The row total counts both groups. What's missing?",
+          "Take the walkers and bikers away from the row total."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "In the Has a dog row, 9 adults walk most days and 2 adults don't. What is the row total?",
+        "a": 9,
+        "b": 2,
+        "op": "+",
+        "options": [7, 11, 18],
+        "answer": 11,
+        "hints": [
+          "The row total counts everyone in the row. Which cells are in the row?",
+          "Add the two cells in the row."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A table of 80 students has row totals of 30 and 50, and column totals of 32 and 48. How can you check the table?",
+        "options": [{"text": "All four totals should add up to 80"}, {"text": "Each row total should equal a column total"}, {"text": "The row totals and the column totals should each add up to 80"}],
+        "answer": 2,
+        "hints": [
+          "Each student is counted once in a row total and once in a column total. What should each set of totals add up to?",
+          "Try it: add the two row totals, then add the two column totals. What do you get each time?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The table shows 9 dog owners who walk most days and only 2 people without dogs who walk most days. There are 11 dog owners and 9 people without dogs. Why can't you compare the 9 and the 2 by themselves?",
+        "options": [{"text": "The two groups are different sizes, so you need to compare shares of each group"}, {"text": "You can: 9 is bigger, so that's the whole story"}, {"text": "Two-way tables can't show anything about walking"}],
+        "answer": 0,
+        "hints": [
+          "Are there the same number of dog owners as people without dogs?",
+          "A fair comparison asks what part of each group walks, such as 9 out of 11 against 2 out of 9."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You built two-way tables, found their totals and filled in missing cells.",
+        "offscreen": "Ask 10 family members or friends two yes or no questions, such as 'Do you drink coffee?' and 'Are you a morning person?' Make a two-way table with totals."
+      }
+    ]
+  }
+}

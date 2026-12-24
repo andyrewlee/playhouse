@@ -1,0 +1,159 @@
+{
+  "id": "k2-u07-l02",
+  "order": 2,
+  "title": "Meet Q and X",
+  "strand": "literacy",
+  "domain": "letters-sounds",
+  "standards": ["RF.K.1.d", "RF.K.3.a", "L.K.1.a", "PK.MOTOR"],
+  "skills": ["abc-letter-names-upper", "abc-letter-names-lower", "ph-consonant-sounds"],
+  "items": [
+    "abc-letter-names-upper.Q",
+    "abc-letter-names-upper.X",
+    "abc-letter-names-lower.q",
+    "abc-letter-names-lower.x",
+    "ph-consonant-sounds.q",
+    "ph-consonant-sounds.x"
+  ],
+  "foundations": ["ELOF P-LIT 3", "CA PLF Reading 3.2", "CA PLF Reading 3.3"],
+  "objective": "I can name Q and X. Q and U together say /kw/. X at the end of a word says /ks/.",
+  "objectiveChild": "I can name Q and X. Q and U together say /kw/. X at the end of a word says /ks/.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "letter cards Q q U u X x",
+    "picture cards queen question quiet fox box ax ox",
+    "a shoebox or any small box",
+    "a toy fox or a drawing of one",
+    "handwriting paper",
+    "crayon"
+  ],
+  "manipulatives": ["letter-cards", "picture-cards", "alphabet-chart", "handwriting-paper"],
+  "vocabulary": [
+    "letter name / letter sound",
+    "uppercase (big) / lowercase (little)",
+    "best friends",
+    "at the end",
+    "quick, quiet, queen, quack"
+  ],
+  "review": ["k2-u07-l01", "k2-u06-l03", "k2-u06-l01", "k2-u01-l02"],
+  "checks": [
+    {
+      "id": "k2-u07-l02-check",
+      "prompt": "During the sort or the Day 2 hunt, ask about 4 cards: \"What's this letter? What does it say?\" for Q (with U next to it) and X, then \"Which one ends with ksss: fox, cup, or bed?\"",
+      "lookFor": "names Q, q, X and x; says /kw/ for qu and /ks/ for x; picks fox.",
+      "ifNotYet": "Almost: names the letters but needs the picture (queen, fox) to remember the sounds.\nNot yet: mixes up the names. Keep the queen and fox cards out on the table and play the hunt again next week.",
+      "standards": ["RF.K.1.d", "RF.K.3.a"],
+      "ifEasy": "Rhyme with x: fox, box, sox (socks!), lox. Make up a silly line: \"A fox in socks sat on a box.\"",
+      "milestone": "Names Q, q, X and x; says /kw/ for qu and /ks/ for x; picks a picture that ends in /ks/ from 3 choices; on 2 different days, in 2 formats."
+    }
+  ],
+  "printablePdfs": ["printables/u07/k2-u07-l02.pdf"],
+  "printableSpec": {
+    "page_title": "Q and X",
+    "instructions_for_parent": "Read each line to your child. Q almost always comes with u and they say /kw/ (a crisp 'kw'). X at the end of a word says /ks/ ('ksss'), as in fox. Wobbly letters are fine; praise every try.",
+    "sections": [
+      {
+        "type": "draw_box",
+        "prompt": "Make a big Q and a little q all by yourself, as big as you like. Then color them in.",
+        "lines": 0
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Make a big X and a little x all by yourself, as big as you like. Then color them in.",
+        "lines": 0
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Q and U say /kw/. Circle the picture that starts with /kw/.",
+        "pictures": ["queen", "fish", "dog"],
+        "answer": ["queen"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "X says /ks/ at the END. Circle the pictures that end with ksss.",
+        "pictures": ["fox", "sun", "box", "ax"],
+        "answer": ["fox", "box", "ax"]
+      },
+      {
+        "type": "letter_find",
+        "prompt": "Find every x. Circle it and say ksss.",
+        "target": "x",
+        "letters": "xsxzmxaxtkxo"
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "This is the letter Q. Q almost always holds hands with its best friend U. Together they say kw, like queen.",
+        "phoneme": "kw",
+        "show": {"letter": "Q q"}
+      },
+      {
+        "type": "choose",
+        "say": "Which picture starts with the sound kw?",
+        "phoneme": "kw",
+        "options": [{"picture": "queen"}, {"picture": "sun"}],
+        "answer": 0
+      },
+      {
+        "type": "trace",
+        "say": "Trace little q. Like c, close it, straight down.",
+        "glyph": "q",
+        "case": "lower"
+      },
+      {
+        "type": "show",
+        "say": "This is the letter X. Its name is ex. X says ks. X likes the end of words, like fox.",
+        "phoneme": "ks",
+        "show": {"letter": "X x"}
+      },
+      {
+        "type": "choose",
+        "say": "Which one ends with the sound ks?",
+        "phoneme": "ks",
+        "options": [{"picture": "cat"}, {"picture": "fox"}],
+        "answer": 1
+      },
+      {
+        "type": "trace",
+        "say": "Trace little x. Slide down one way, then the other.",
+        "glyph": "x",
+        "case": "lower"
+      },
+      {
+        "type": "choose",
+        "say": "Tap the letter X.",
+        "options": [{"letter": "x"}, {"letter": "s"}, {"letter": "z"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Tap the letter Q.",
+        "options": [{"letter": "m"}, {"letter": "q"}, {"letter": "t"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Which one ends with ks? Listen to the end.",
+        "phoneme": "ks",
+        "options": [{"picture": "bed"}, {"picture": "cup"}, {"picture": "box"}],
+        "answer": 2
+      },
+      {
+        "type": "sort",
+        "say": "Put kw pictures with Q and ks pictures with X.",
+        "bins": [{"letter": "q"}, {"letter": "x"}],
+        "items": [
+          {"picture": "queen", "bin": 0},
+          {"picture": "fox", "bin": 1},
+          {"picture": "question", "bin": 0},
+          {"picture": "box", "bin": 1}
+        ]
+      },
+      {"type": "done", "say": "You know Q and X! Now you have met all the letters of the alphabet!"}
+    ]
+  }
+}

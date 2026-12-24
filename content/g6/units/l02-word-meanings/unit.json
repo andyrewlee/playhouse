@@ -1,0 +1,170 @@
+{
+  "id": "g6-l02",
+  "number": 51,
+  "title": "Word meanings",
+  "theme": "Context clues from the overall meaning of a paragraph and a word's job in the sentence, Greek and Latin affixes and roots, dictionaries, glossaries and thesauruses in print and online, checking a first guess, academic words from a history and science passage about cholera and London's sewers, personification and other figures of speech, cause and effect, part and whole and item and category relationships, and the connotations of words with similar meanings.",
+  "lessons": ["g6-l02-l01", "g6-l02-l02", "g6-l02-l03", "g6-l02-l04", "g6-l02-l05", "g6-l02-l06", "g6-l02-l07"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g6-l02-check-01",
+      "prompt": "Say: 'The explorers were famished. For three days they had eaten nothing but a handful of crackers, and when they finally reached the village, they finished every bowl of stew in sight. What does famished mean? Which sentence gave you the clue?'",
+      "lookFor": "Extremely hungry. The clue is in the second sentence: they had almost no food for three days and then ate everything. Your child explains that the clue came from the overall meaning of the paragraph, not the first sentence.",
+      "ifNotYet": "Revisit g6-l02-l01. Play Clue map from that lesson with one paragraph a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.6.4.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g6-l02-l01"]
+    },
+    {
+      "id": "g6-l02-check-02",
+      "prompt": "Say: 'The old radiator hissed and complained all night, but by morning our room was finally warm. What is personified? What human action is it given, and what really happened?'",
+      "lookFor": "The radiator is personified: it hissed and complained like a grumpy person. Really, it made hissing and clanking or banging noises while it heated up the room.",
+      "ifNotYet": "Revisit g6-l02-l05. Use the three questions from that lesson (What is it about? What human action is it given? What does it really mean here?) on one example a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.6.5.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g6-l02-l05"]
+    },
+    {
+      "id": "g6-l02-check-03",
+      "prompt": "Say: 'Spect means look and retro- means back. What does it mean when someone says, In retrospect, I should have studied more? Then tell me what a spectator does.'",
+      "lookFor": "Looking back on something that already happened, so: thinking about it now, I should have studied more. A spectator looks at or watches an event, such as a game. Your child uses the meaning of each part.",
+      "ifNotYet": "Revisit g6-l02-l02. Play Root builders from that lesson for about a week, 5 minutes on most days, then redo this standard's items on a new day.",
+      "standards": ["L.6.4.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g6-l02-l02"]
+    },
+    {
+      "id": "g6-l02-check-04",
+      "prompt": "Say: 'Stingy, scrimping, economical, unwasteful and thrifty all describe not spending much. Which one would you use to praise your grandmother for saving money? Which one would hurt her feelings? Why?'",
+      "lookFor": "Thrifty to praise her, because it means wise and careful with money. Stingy would hurt, because it means unwilling to spend or share even when you should. Your child explains that the words share a denotation but have different connotations.",
+      "ifNotYet": "Revisit g6-l02-l07. Play Word line showdown from that lesson for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.6.5.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g6-l02-l07"]
+    },
+    {
+      "id": "g6-l02-check-05",
+      "prompt": "Show the dictionary entry for minute from lesson g6-l02-l03. Say: 'The detective noticed a minute scratch on the window lock. How do you say minute in this sentence, what part of speech is it, and what does it mean?'",
+      "lookFor": "my-NOOT, an adjective, because it describes the scratch. It means extremely small.",
+      "ifNotYet": "Revisit g6-l02-l03. Each day for about a week, look up one word with two pronunciations or several meanings (record, object, conduct, content), decide its part of speech from a sentence and choose the meaning, then redo this standard's items on a new day.",
+      "standards": ["L.6.4.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g6-l02-l03"]
+    },
+    {
+      "id": "g6-l02-check-06",
+      "prompt": "Say: 'Tell me how each pair is related, with a test sentence: virus and illness; spoke and wheel; basil and herb.'",
+      "lookFor": "Virus and illness: cause and effect (a virus can cause an illness). Spoke and wheel: part and whole (a spoke is part of a wheel). Basil and herb: item and category (basil is a kind of herb).",
+      "ifNotYet": "Revisit g6-l02-l06. Play Analogy builders from that lesson for about a week, always saying the test sentence aloud, then redo this standard's items on a new day.",
+      "standards": ["L.6.5.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g6-l02-l06"]
+    },
+    {
+      "id": "g6-l02-check-07",
+      "prompt": "Show the passage The Summer London Held Its Nose from lesson g6-l02-l04. Say: 'Snow persuaded local officials to remove the pump's handle. Suppose your first guess for persuaded is forced. How would you check it? What is a better meaning?'",
+      "lookFor": "Your child puts forced in the sentence and thinks about it: Snow was a doctor, not a boss, so he couldn't force officials. He convinced them with his evidence. A better meaning is convinced someone to do something by giving reasons. A dictionary check confirms it.",
+      "ifNotYet": "Revisit g6-l02-l04. Use the guess-and-check chart from that lesson with two new words a week from your child's reading, then redo this standard's items on a new day.",
+      "standards": ["L.6.4.d"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g6-l02-l04"]
+    },
+    {
+      "id": "g6-l02-check-08",
+      "prompt": "Say: 'Explain why the Great Stink led London to build new sewers, and why that helped people stay healthy. Use the words infrastructure, sanitation and epidemic.'",
+      "lookFor": "The river was full of sewage and smelled terrible, so Parliament paid for new infrastructure: huge sewer tunnels that carried waste away from the city. Better sanitation kept waste out of the water in the city, so cholera epidemics, which spread through contaminated water, stopped. All three words are used correctly.",
+      "ifNotYet": "Revisit g6-l02-l04. Play Academic word talk show from that lesson for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.6.6"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g6-l02-l04"]
+    },
+    {
+      "id": "g6-l02-check-09",
+      "prompt": "Say: 'Our team will capitalize on every mistake the other team makes. Last game, we scored right after each of their two fumbles. What job does capitalize do in the first sentence, and what does it mean here?'",
+      "lookFor": "It is a verb: it comes after will and tells what the team will do. Here it means take advantage of something, using it to help yourself, shown by scoring right after each mistake. It doesn't mean using capital letters.",
+      "ifNotYet": "Revisit g6-l02-l01. Play Nonsense news from that lesson for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.6.4.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g6-l02-l01"]
+    },
+    {
+      "id": "g6-l02-check-10",
+      "prompt": "Say: 'Compare: The waves kissed the shore. The waves attacked the shore. What is each sentence really saying about the waves? How does the human action change the mood?'",
+      "lookFor": "Kissed shows small, gentle waves softly touching the sand, with a calm, peaceful mood. Attacked shows big, powerful waves crashing hard against the shore, with a dangerous, stormy mood.",
+      "ifNotYet": "Revisit g6-l02-l05. Play Personification charades from that lesson for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.6.5.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g6-l02-l05"]
+    },
+    {
+      "id": "g6-l02-check-11",
+      "prompt": "Say: 'Chron means time. The doctor said Leo has a chronic cough. What does chronic mean? Then tell me what chronological order means in a history book.'",
+      "lookFor": "Chronic means lasting a long time or coming back again and again, so Leo has had the cough for a long time. Chronological order is the order in which things happened in time, from first to last.",
+      "ifNotYet": "Revisit g6-l02-l02. Make one word web a day for a root (chron, spect, port, dict, rupt) for about a week, checking that each word's meaning fits, then redo this standard's items on a new day.",
+      "standards": ["L.6.4.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g6-l02-l02"]
+    },
+    {
+      "id": "g6-l02-check-12",
+      "prompt": "Say: 'One letter to the newspaper calls the new library plan costly. Another calls it an investment. Do the two words share any meaning? What does each writer want readers to feel about the plan?'",
+      "lookFor": "Both words say the plan will cost a lot of money (a similar denotation). Costly has a negative connotation, so that writer wants readers to think the money is wasted. Investment has a positive connotation, so that writer wants readers to think the money will bring good things later.",
+      "ifNotYet": "Revisit g6-l02-l07. Play Ad agency from that lesson for about a week, naming the plain word under each chosen word, then redo this standard's items on a new day.",
+      "standards": ["L.6.5.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g6-l02-l07"]
+    },
+    {
+      "id": "g6-l02-check-13",
+      "prompt": "Show the thesaurus entry for important from lesson g6-l02-l03. Say: 'Choose the most exact word: Winning this last game is ___; if we lose, we're out of the tournament. Then find that word in the dictionary and tell me its part of speech and how to say it.'",
+      "lookFor": "Crucial, because it means deciding whether something succeeds or fails. Your child finds crucial, names it as an adjective and reads the respelling with the stress on the first syllable (KROO-shuhl).",
+      "ifNotYet": "Revisit g6-l02-l03. Play Upgrade my sentence from that lesson for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.6.4.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g6-l02-l03"]
+    },
+    {
+      "id": "g6-l02-check-14",
+      "prompt": "Say: 'Finish this analogy and name the relationship: Pitcher is to baseball team as violinist is to ___. Then put these in order from most general to most specific: vehicle, motor vehicle, truck, fire truck.'",
+      "lookFor": "Orchestra, because a pitcher is part of a baseball team and a violinist is part of an orchestra (part and whole). The order is vehicle, motor vehicle, truck, fire truck.",
+      "ifNotYet": "Revisit g6-l02-l06. Play Category ladder race from that lesson for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.6.5.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g6-l02-l06"]
+    },
+    {
+      "id": "g6-l02-check-15",
+      "prompt": "Say: 'The inventor had a novel idea that no one had ever tried before. Your first guess for novel is a long book. Does it fit? Check it, and give a better meaning.'",
+      "lookFor": "No: put a long book in the sentence and it doesn't make sense, because an idea isn't a book. Novel is an adjective here, describing the idea, and the clue no one had ever tried it shows it means new and original. A dictionary lists this as a separate adjective meaning.",
+      "ifNotYet": "Revisit g6-l02-l04. Each day for about a week, choose one word from your child's reading, write a first guess and test it in the sentence and in the dictionary, then redo this standard's items on a new day.",
+      "standards": ["L.6.4.d"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g6-l02-l04"]
+    },
+    {
+      "id": "g6-l02-check-16",
+      "prompt": "Say: 'Tell me about a small mystery or experiment from your own life, like a missing snack or a plant that wilted. Use the words hypothesis, evidence and conclusion. Then show me one word you added to your word log on your own, and use it in a sentence.'",
+      "lookFor": "A short account that uses all three words correctly (for example: my hypothesis was that the dog took the sandwich; the crumbs by the dog bed were evidence; my conclusion was that the dog did it), plus a word from the log your child chose and used correctly.",
+      "ifNotYet": "Revisit g6-l02-l04. Play Word log hunt from that lesson for about two weeks, then redo this standard's items on a new day.",
+      "standards": ["L.6.6"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g6-l02-l04"]
+    },
+    {
+      "id": "g6-l02-check-m1",
+      "prompt": "Say: 'Therm means heat and -al means having to do with. The hikers packed thermal jackets because the temperature in the mountains drops below freezing at night. What is a thermal jacket? Which clues helped you: the word parts, the sentence, or both?'",
+      "lookFor": "A jacket made to hold in heat and keep you warm. Your child uses both: therm means heat, and the sentence says it gets below freezing at night, so the hikers needed warmth.",
+      "ifNotYet": "Revisit g6-l02-l01 and g6-l02-l02. Each day for about a week, find one long word in reading and use both a word part and a sentence clue to explain it. Then try the mixed item again on a new day.",
+      "standards": ["L.6.4.a", "L.6.4.b"],
+      "lessons": ["g6-l02-l01", "g6-l02-l02"]
+    },
+    {
+      "id": "g6-l02-check-m2",
+      "prompt": "Say: 'An ad for an old house says: This charming cottage welcomes you with open arms. A review of the same house says: The old cottage sags and groans with every step. Explain what each personification really means, and how the words make you feel about the house.'",
+      "lookFor": "Welcomes you with open arms means the house feels friendly and inviting; charming and welcomes have positive connotations, so readers want to visit. Sags and groans means the house is drooping and the floors creak loudly; those words have negative connotations, so the house sounds old and falling apart.",
+      "ifNotYet": "Revisit g6-l02-l05 and g6-l02-l07. Each day for about a week, describe one thing at home with personification twice, once positive and once negative, and explain both. Then try the mixed item again on a new day.",
+      "standards": ["L.6.5.a", "L.6.5.c"],
+      "lessons": ["g6-l02-l05", "g6-l02-l07"]
+    }
+  ]
+}

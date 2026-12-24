@@ -1,0 +1,309 @@
+{
+  "id": "k3-m05-l04",
+  "order": 4,
+  "title": "Breaking apart 9 and 10",
+  "strand": "math",
+  "domain": "Math",
+  "week": 16,
+  "standards": ["K.OA.A.3"],
+  "objective": "Your child splits 9 and 10 objects into two parts in several different ways (for 10: 10 and 0, 9 and 1, 8 and 2, 7 and 3, 6 and 4, 5 and 5, and the turn-arounds), finds a missing part when they know the whole, and record each split with a drawing or an equation such as 10 = 6 + 4.",
+  "objectiveChild": "I can break 9 and 10 into two parts in different ways.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "10 plastic cups or empty plastic bottles",
+    "A soft ball or rolled-up socks",
+    "Ten frame mat",
+    "10 counters",
+    "A pencil",
+    "Paper with three empty ten frames drawn on it",
+    "Red and yellow crayons",
+    "10 LEGO bricks or linking cubes",
+    "10 pennies for points",
+    "A blanket",
+    "9 small toys and a bowl"
+  ],
+  "manipulatives": ["k3-pr-ten-frame", "k3-pr-counters", "k3-pr-number-bond-mat"],
+  "vocabulary": [
+    {"word": "part", "meaning": "Some of the whole group."},
+    {"word": "whole", "meaning": "All of them together."},
+    {
+      "word": "missing part",
+      "meaning": "The part we can't see yet. We can figure it out from the whole and the other part."
+    }
+  ],
+  "checks": [
+    {
+      "id": "k3-m05-l04-c1",
+      "prompt": "Show 10 counters. Cover 4. 'How many are under my hand?'",
+      "lookFor": "4 (your child sees 6 and knows 6 and 4 make 10)",
+      "ifNotYet": "Spend one more day on splitting a full ten frame with a pencil and Snap the Train before the number bonds lesson.",
+      "standards": ["K.OA.A.3"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-m05-l04-c2",
+      "prompt": "'Tell me two numbers that make 10.'",
+      "lookFor": "Any of 0+10, 1+9, 2+8, 3+7, 4+6, 5+5 (or turn-arounds)",
+      "ifNotYet": "Spend one more day on splitting a full ten frame with a pencil and Snap the Train before the number bonds lesson.",
+      "standards": ["K.OA.A.3"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-m05-l04-c3",
+      "prompt": "Point to 9 = 6 + __ written on paper. 'What goes here?'",
+      "lookFor": "3",
+      "ifNotYet": "Spend one more day on splitting a full ten frame with a pencil and Snap the Train before the number bonds lesson.",
+      "standards": ["K.OA.A.3"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-m05-l04-c4",
+      "prompt": "'Show me another way to make 9.'",
+      "lookFor": "Any correct split of 9 different from 6 and 3",
+      "ifNotYet": "Spend one more day on splitting a full ten frame with a pencil and Snap the Train before the number bonds lesson.",
+      "standards": ["K.OA.A.3"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m05-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Ways to Make 9 and 10",
+        "instructions_parent": "Read each line to your child. On the ten frames, they color some dots red and the rest yellow and write the two parts; ask for a different way each time. For the equations, read them aloud: 'ten equals six plus what?'",
+        "items": [
+          {
+            "type": "fill-frame",
+            "number": 10,
+            "frame": "ten",
+            "prompt": "Color some red and the rest yellow. 10 = __ + __"
+          },
+          {
+            "type": "fill-frame",
+            "number": 10,
+            "frame": "ten",
+            "prompt": "Find a different way. 10 = __ + __"
+          },
+          {
+            "type": "fill-frame",
+            "number": 9,
+            "frame": "ten",
+            "prompt": "Color some red and the rest yellow. 9 = __ + __"
+          },
+          {"type": "equation-blanks", "expression": "10 = 7 + __", "picture": "star"},
+          {"type": "equation-blanks", "expression": "9 = __ + 5", "picture": "star"},
+          {
+            "type": "draw-box",
+            "prompt": "Draw 10 balloons. Color some red and some blue. Write: 10 = __ + __",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-ten-frame", "k3-pr-counters", "k3-pr-number-bond-mat"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "build",
+        "say": "Fill the frame, some red, some yellow. Say your two parts. Make 10.",
+        "target": 10,
+        "container": "ten-frame",
+        "item": "counter",
+        "twoColor": true,
+        "hints": [
+          "Put some red counters in first and count them. How many red did you put?",
+          "Now add yellow and count on from your red ones. Stop when you say 10. How many in all?"
+        ]
+      },
+      {
+        "type": "build",
+        "say": "Make 9.",
+        "target": 9,
+        "container": "ten-frame",
+        "item": "counter",
+        "twoColor": true,
+        "hints": [
+          "Put some red counters in first and count them. How many red did you put?",
+          "Now add yellow and count on from your red ones. Stop when you say 9. How many in all?"
+        ]
+      },
+      {
+        "type": "build",
+        "say": "Make 10.",
+        "target": 10,
+        "container": "ten-frame",
+        "item": "counter",
+        "twoColor": true,
+        "hints": [
+          "Put some red counters in first and count them. How many red did you put?",
+          "Now add yellow and count on from your red ones. Stop when you say 10. How many in all?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "How many are hiding? Listen for the whole.",
+        "a": 6,
+        "b": 4,
+        "op": "+",
+        "options": [3, 4, 5],
+        "answer": 4,
+        "unknown": "b",
+        "resultFirst": true,
+        "picture": "teddy",
+        "hints": [
+          "Picture a ten frame with 6 filled. How many boxes are still empty?",
+          "Count on from 6 up to 10 and put up a finger for each number. How many fingers?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "How many are hiding? Listen for the whole.",
+        "a": 8,
+        "b": 2,
+        "op": "+",
+        "options": [1, 2, 3],
+        "answer": 2,
+        "unknown": "b",
+        "resultFirst": true,
+        "picture": "teddy",
+        "hints": [
+          "Picture a ten frame with 8 filled. How many boxes are still empty?",
+          "Count on from 8 up to 10 and put up a finger for each number. How many fingers?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "How many are hiding? Listen for the whole.",
+        "a": 5,
+        "b": 4,
+        "op": "+",
+        "options": [3, 4, 5],
+        "answer": 4,
+        "unknown": "b",
+        "resultFirst": true,
+        "picture": "teddy",
+        "hints": [
+          "The whole is 9. One part is 5. Hold up 5 fingers. How many more fingers make 9?",
+          "Count on from 5 up to 9, one finger for each number. How many fingers did you put up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "How many are hiding? Listen for the whole.",
+        "a": 7,
+        "b": 2,
+        "op": "+",
+        "options": [1, 2, 3],
+        "answer": 2,
+        "unknown": "b",
+        "resultFirst": true,
+        "picture": "teddy",
+        "hints": [
+          "The whole is 9. One part is 7. Hold up 7 fingers. How many more fingers make 9?",
+          "Count on from 7 up to 9, one finger for each number. How many fingers did you put up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "How many are hiding? Listen for the whole.",
+        "a": 5,
+        "b": 5,
+        "op": "+",
+        "options": [4, 5, 6],
+        "answer": 5,
+        "unknown": "b",
+        "resultFirst": true,
+        "picture": "teddy",
+        "hints": [
+          "Picture a ten frame with 5 filled. How many boxes are still empty?",
+          "Count on from 5 up to 10 and put up a finger for each number. How many fingers?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Listen to the story. Use your fingers if you want. There are 10 birds. 7 birds are in the tree. The rest are on the ground. How many birds are on the ground?",
+        "a": 7,
+        "b": 3,
+        "op": "+",
+        "options": [2, 3, 4],
+        "answer": 3,
+        "unknown": "b",
+        "resultFirst": true,
+        "picture": "bird",
+        "hints": [
+          "Picture a ten frame with 7 filled. How many boxes are still empty?",
+          "Count on from 7 up to 10 and put up a finger for each number. How many fingers?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "9 fish swim in two groups. 6 fish are big. The rest are little. How many fish are little?",
+        "a": 6,
+        "b": 3,
+        "op": "+",
+        "options": [2, 3, 4],
+        "answer": 3,
+        "unknown": "b",
+        "resultFirst": true,
+        "picture": "fish",
+        "hints": [
+          "The whole is 9. One part is 6. Hold up 6 fingers. How many more fingers make 9?",
+          "Count on from 6 up to 9, one finger for each number. How many fingers did you put up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "10 cookies are on a plate. 1 cookie is chocolate. The rest are plain. How many are plain?",
+        "a": 1,
+        "b": 9,
+        "op": "+",
+        "options": [8, 9, 10],
+        "answer": 9,
+        "unknown": "b",
+        "resultFirst": true,
+        "picture": "cookie",
+        "hints": [
+          "Picture a ten frame with 1 filled. How many boxes are still empty?",
+          "Count on from 1 up to 10 and put up a finger for each number. How many fingers?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which two parts make the number? Which pair makes 10?",
+        "options": [{"text": "6 and 3"}, {"text": "6 and 4"}, {"text": "5 and 4"}],
+        "answer": 1,
+        "hints": [
+          "Hold up the first number and then the second on your fingers. How many fingers are up?",
+          "Is that the number in the question? Try each pair."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which pair makes 9?",
+        "options": [{"text": "5 and 4"}, {"text": "5 and 5"}, {"text": "7 and 1"}],
+        "answer": 0,
+        "hints": [
+          "Hold up the first number and then the second on your fingers. How many fingers are up?",
+          "Is that the number in the question? Try each pair."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which pair makes 10?",
+        "options": [{"text": "8 and 1"}, {"text": "7 and 2"}, {"text": "8 and 2"}],
+        "answer": 2,
+        "hints": [
+          "Hold up the first number and then the second on your fingers. How many fingers are up?",
+          "Is that the number in the question? Try each pair."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Bowling for 10: Set up 10 pins. Your child rolls the ball and you both count how many fell and how many are standing. Say it: '6 down and 4 up make 10.' Set up and go again."
+      }
+    ]
+  }
+}

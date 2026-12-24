@@ -1,0 +1,151 @@
+{
+  "id": "g6-s02",
+  "number": 61,
+  "title": "Chemical reactions",
+  "theme": "How do you know something new was made? Compare properties before and after, weigh a reaction to show that no atoms are lost, then use a reaction to design a warmer or a cooler, test it, and combine the best parts into a better one.",
+  "lessons": [
+    "g6-s02-l01",
+    "g6-s02-l02",
+    "g6-s02-l03",
+    "g6-s02-l04"
+  ],
+  "guide": [
+    {
+      "heading": "Learn it yourself first",
+      "file": "parent-guide.md",
+      "nest": true
+    },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g6-s02-check-01",
+      "prompt": "Say: 'In one pan I melt sugar gently and let it harden again. In the other I heat sugar until it's black and smells burned. Which is a chemical reaction? Give me two pieces of evidence.'",
+      "lookFor": "The burned one. New color, new smell, new taste, and it doesn't go back to sugar. The melted one is still sweet and still sugar.",
+      "ifNotYet": "Revisit g6-s02-l01. Play New or Same? Kitchen Safari at dinner for a week, and ask for a property from before and one from after.",
+      "standards": [
+        "MS-PS1-2"
+      ],
+      "lessons": [
+        "g6-s02-l01"
+      ]
+    },
+    {
+      "id": "g6-s02-check-02",
+      "prompt": "Show these facts. Before: liquid P is clear and has no smell, and liquid Q is clear and has no smell. After mixing: a blue solid sinks, the liquid above it is clear, and it's 4 °C warmer. Say: 'Was there a reaction? Which fact is your best evidence, and which would you trust least?'",
+      "lookFor": "Yes. The blue solid is the best, because neither liquid had it and it can be collected and tested. The small rise in temperature or the clear liquid is weaker.",
+      "ifNotYet": "Revisit g6-s02-l01. Go through your table of mixtures again and have your child put the evidence in order, from strongest to weakest, for each one.",
+      "standards": [
+        "MS-PS1-2"
+      ],
+      "lessons": [
+        "g6-s02-l01"
+      ]
+    },
+    {
+      "id": "g6-s02-check-03",
+      "prompt": "Say: 'A jar with its lid on has 50 grams of stuff reacting in it, and gas is bubbling off. What will the mass be at the end? What if the lid had been off?'",
+      "lookFor": "50 grams with the lid on, because nothing got out. Less with the lid off, because the gas would leave.",
+      "ifNotYet": "Revisit g6-s02-l02. Do the open bowl test again, or retell it from its two numbers, and draw a line around everything that was on the scale.",
+      "standards": [
+        "MS-PS1-5"
+      ],
+      "lessons": [
+        "g6-s02-l02"
+      ]
+    },
+    {
+      "id": "g6-s02-check-04",
+      "prompt": "Write: 2 CO + O2 → 1 CO2. Say: 'Someone modeled this. Count the atoms on each side. What did they get wrong, and how would you fix it?'",
+      "lookFor": "Before: 2 carbons and 4 oxygens. After: 1 carbon and 2 oxygens. It should be 2 CO2.",
+      "ifNotYet": "Revisit g6-s02-l02. Build both sides from dough on a tray and use up every ball. Do one card from Atom Accountant a day.",
+      "standards": [
+        "MS-PS1-5"
+      ],
+      "lessons": [
+        "g6-s02-l02"
+      ]
+    },
+    {
+      "id": "g6-s02-check-05",
+      "prompt": "Show this table: A goes from 20 °C to 26 °C, B from 20 °C to 9 °C, C from 20 °C to 19 °C. Say: 'You're designing a cooler for a bottle of medicine. Which mixture would you begin with? Which way does the heat move? Tell me two things the cooler must do, with numbers.'",
+      "lookFor": "B. Heat moves from the medicine into the mixture. Two criteria that could be measured, such as staying below 10 °C for 2 hours and weighing less than 1 kilogram.",
+      "ifNotYet": "Revisit g6-s02-l03. Run the warm and the cold mixtures again, draw heat arrows for both, and rewrite the brief with a number in every line.",
+      "standards": [
+        "MS-PS1-6"
+      ],
+      "lessons": [
+        "g6-s02-l03"
+      ]
+    },
+    {
+      "id": "g6-s02-check-06",
+      "prompt": "Say: 'A hand warmer gets hot at once, then is cold again in two minutes. Give me two different changes you could test, and say what you expect each one to do.'",
+      "lookFor": "Two single changes with a reason, such as wrapping it to slow the heat getting out, using more of the ingredients so that it lasts longer, or adding the powder a little at a time.",
+      "ifNotYet": "Revisit g6-s02-l04. Test one change to your own device and finish the sentence 'I changed ___, and it ___, because ___.'",
+      "standards": [
+        "MS-PS1-6"
+      ],
+      "lessons": [
+        "g6-s02-l04"
+      ]
+    },
+    {
+      "id": "g6-s02-check-07",
+      "prompt": "Show this table. Boat 1: holds 10 coins, no leaks. Boat 2 (wider): holds 18 coins, no leaks. Boat 3 (taller sides, same width as boat 1): holds 14 coins, no leaks. Say: 'Design boat 4. Why? What would you do before you told everyone it's the best?'",
+      "lookFor": "Wider with taller sides, because each change helped by itself. Then build it and test it more than once.",
+      "ifNotYet": "Revisit g6-s02-l04. Play Best Parts Airplanes from that lesson and say aloud what each change did before you copy it.",
+      "standards": [
+        "MS-ETS1-3"
+      ],
+      "lessons": [
+        "g6-s02-l04"
+      ]
+    },
+    {
+      "id": "g6-s02-check-08",
+      "prompt": "Say: 'A judge tried four sunscreen bottles once each, and gave the prize to the one that poured fastest. The brief said: easy to open with wet hands, doesn't leak in a bag, and pours well. What would you tell the judge?'",
+      "lookFor": "Test every criterion, not just one. Test each bottle more than once. Perhaps combine the best lid with the best pouring shape.",
+      "ifNotYet": "Revisit g6-s02-l04. Take any three pens in the house, agree on three criteria, test each, and describe a fourth pen made from the best parts.",
+      "standards": [
+        "MS-ETS1-3"
+      ],
+      "lessons": [
+        "g6-s02-l04"
+      ]
+    },
+    {
+      "id": "g6-s02-check-m1",
+      "prompt": "Say: 'Wood burns in a campfire. Tell me three things: how you know new substances were made, where the wood's atoms went, and whether the process is exothermic or endothermic.'",
+      "lookFor": "Ash, smoke and gases have different properties from wood. The atoms joined with oxygen and went into the air as gases, with some left in the ash. It gives off heat, so it's exothermic.",
+      "ifNotYet": "Revisit g6-s02-l01 to g6-s02-l03. Light a candle with an adult and answer the same three questions about it, one each night.",
+      "standards": [
+        "MS-PS1-2",
+        "MS-PS1-5",
+        "MS-PS1-6"
+      ],
+      "lessons": [
+        "g6-s02-l01",
+        "g6-s02-l02",
+        "g6-s02-l03"
+      ]
+    },
+    {
+      "id": "g6-s02-check-m2",
+      "prompt": "Say: 'Show me your warmer or cooler, or draw it. What is happening to the atoms? Which way does the heat go? Which part came from which version, and what were the numbers?'",
+      "lookFor": "Atoms regroup into new substances and none are lost. A correct heat arrow. At least one feature traced to a test, with its numbers.",
+      "ifNotYet": "Revisit g6-s02-l04. Redraw the family tree of versions with a number on every arrow, and practice explaining it to someone new.",
+      "standards": [
+        "MS-PS1-5",
+        "MS-PS1-6",
+        "MS-ETS1-3"
+      ],
+      "lessons": [
+        "g6-s02-l02",
+        "g6-s02-l03",
+        "g6-s02-l04"
+      ]
+    }
+  ]
+}

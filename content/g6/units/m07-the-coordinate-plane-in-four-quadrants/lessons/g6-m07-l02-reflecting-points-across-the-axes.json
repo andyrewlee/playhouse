@@ -1,0 +1,155 @@
+{
+  "id": "g6-m07-l02",
+  "order": 2,
+  "title": "Reflecting points across the axes",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.NS.C.6.b", "MP7"],
+  "objective": "Your child sees that two points whose coordinates differ only in their signs are mirror images. Changing the sign of the y-coordinate reflects a point across the x-axis ((3, 5) and (3, −5)), changing the sign of the x-coordinate reflects it across the y-axis ((3, 5) and (−3, 5)), and changing both reflects it across both axes ((3, 5) and (−3, −5)). They check each reflection by folding paper and predict which quadrant a reflected point lands in.",
+  "objectiveChild": "I can reflect a point across one or both axes and tell how two points with opposite signs are related.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Thin graph paper you can see through when folded",
+    "A sharp pencil",
+    "A ruler",
+    "Colored pencils",
+    "A small mirror",
+    "A paper snowflake or a sheet of paper and scissors",
+    "Index cards",
+    "A marker"
+  ],
+  "vocabulary": [
+    {"word": "reflection", "meaning": "A flip over a line, like a mirror image. Each point and its image are the same distance from the line, on opposite sides."},
+    {"word": "line of reflection", "meaning": "The mirror line a point is flipped over. In this lesson it is the x-axis or the y-axis."},
+    {"word": "image", "meaning": "The new point you get after a reflection."},
+    {"word": "opposite", "meaning": "The number the same distance from 0 on the other side, such as 5 and −5."}
+  ],
+  "prerequisites": ["g6-m07-l01"],
+  "checks": [
+    {
+      "id": "g6-m07-l02-c1",
+      "prompt": "Say: 'Reflect (−2, 6) across the x-axis. What are the new coordinates, and which quadrant is the image in? Fold the paper to check.'",
+      "lookFor": "(−2, −6), in quadrant III. Your child keeps the x-coordinate, changes the sign of the y-coordinate, and the fold lands the two points on top of each other.",
+      "ifNotYet": "Ask 'The x-axis is the mirror. Does the point move left and right, or up and down?' Fold along the axis every time for a week, plotting the point, its image and both ordered pairs, then ask again.",
+      "standards": ["6.NS.C.6.b"],
+      "milestone": "All checks right on one day, with the fold or a reason about the signs."
+    },
+    {
+      "id": "g6-m07-l02-c2",
+      "prompt": "Write (4, −1) and (−4, −1). Say: 'How are these two points related? How can you tell from the numbers alone?'",
+      "lookFor": "They are reflections of each other across the y-axis. The y-coordinates are the same and the x-coordinates are opposites, so they are the same height and the same distance from the y-axis on opposite sides.",
+      "ifNotYet": "Plot both points, then stand the mirror on each axis in turn and ask 'Which mirror shows one point as the image of the other?' Do one pair a day for a week, then ask again.",
+      "standards": ["6.NS.C.6.b"],
+      "milestone": "All checks right on one day, with the fold or a reason about the signs."
+    },
+    {
+      "id": "g6-m07-l02-c3",
+      "prompt": "Say: 'Reflect (5, 3) across both axes. Where does it land? Show me with two folds.'",
+      "lookFor": "(−5, −3), in quadrant III. Folding on one axis and then the other gives the same point, and both signs change.",
+      "ifNotYet": "Do it in two steps: first across the y-axis to (−5, 3), then across the x-axis to (−5, −3). Write each step. Practice one two-step reflection a day for a week.",
+      "standards": ["6.NS.C.6.b"],
+      "milestone": "All checks right on one day, with the fold or a reason about the signs."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m07-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Reflecting points across the axes",
+        "instructions_parent": "Your child writes each image as an ordered pair. They can plot points on the grid at the top, or fold it along an axis, to check any answer.",
+        "items": [
+          {"type": "info", "text": "Use this grid to check any problem.", "visual": {"kind": "coordinate", "min": -7, "size": 7}},
+          {"type": "problem", "text": "Reflect (2, 7) across the x-axis.", "answer": "box"},
+          {"type": "problem", "text": "Nadia draws a kite that matches on both sides of the y-axis. One tip is at (2, 7). Where is the matching tip?", "answer": "box"},
+          {"type": "problem", "text": "Reflect (2, 7) across both axes.", "answer": "box"},
+          {"type": "problem", "text": "In a video game, a ghost copies Tariq's moves as a mirror image across the y-axis. Tariq is at (−4, −3). Where is the ghost?", "answer": "box"},
+          {"type": "problem", "text": "Reflect (−4, −3) across the x-axis.", "answer": "box"},
+          {"type": "problem", "text": "A treetop is at (6, 1), and its reflection in a still pond is at (6, −1). Which axis is the water line?", "answer": "box"},
+          {"type": "problem", "text": "(−2.5, 4) and (2.5, −4) are mirror images. Across which axis or axes?", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "Reflect (0, −5) across the y-axis.", "answer": "box"},
+          {"type": "problem", "text": "A point in quadrant II is reflected across the x-axis. Which quadrant does its image land in?", "answer": "box"},
+          {"type": "problem", "text": "Mei folds paper along the y-axis and pokes one hole. When she unfolds it, one hole is at (−7, 2). Where is the other hole?", "answer": "box"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Change one sign or both, and the point flips across an axis.", "show": [{"text": "(3, 5)"}, {"text": "Across the x-axis: (3, −5)"}, {"text": "Across the y-axis: (−3, 5)"}, {"text": "Across both axes: (−3, −5)"}]},
+      {
+        "type": "choose",
+        "say": "Reflect (4, 2) across the x-axis. Where does the image land?",
+        "options": [{"text": "(−4, 2)"}, {"text": "(−4, −2)"}, {"text": "(4, −2)"}],
+        "answer": 2,
+        "hints": [
+          "The x-axis is the mirror. Does the point flip up and down, or left and right?",
+          "Flipping up and down changes only the up-and-down number. Which coordinate is that, and what happens to its sign?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Reflect (−5, 1) across the y-axis. Where does the image land?",
+        "options": [{"text": "(5, 1)"}, {"text": "(−5, −1)"}, {"text": "(5, −1)"}],
+        "answer": 0,
+        "hints": [
+          "The y-axis is the mirror. Does the point flip left and right, or up and down?",
+          "A left-and-right flip changes only the x-coordinate's sign. The height stays the same."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "(−3, −6) and (3, 6) are reflections of each other. Across which axis?",
+        "options": [{"text": "The x-axis"}, {"text": "Both axes"}, {"text": "The y-axis"}],
+        "answer": 1,
+        "hints": [
+          "Compare the x-coordinates. Did their sign change? Now compare the y-coordinates.",
+          "If only the y changes, the mirror is the x-axis. If only the x changes, the mirror is the y-axis. What if both change?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Each pair of points is a reflection. Sort the pairs by their mirror.",
+        "bins": [{"text": "Across the x-axis"}, {"text": "Across the y-axis"}, {"text": "Across both axes"}],
+        "items": [
+          {"text": "(1, 4) and (1, −4)", "bin": 0},
+          {"text": "(−7, 2) and (7, 2)", "bin": 1},
+          {"text": "(5, −3) and (−5, 3)", "bin": 2},
+          {"text": "(−2, −6) and (−2, 6)", "bin": 0},
+          {"text": "(0.5, −8) and (−0.5, −8)", "bin": 1},
+          {"text": "(−1.5, 2.5) and (1.5, −2.5)", "bin": 2}
+        ],
+        "hints": [
+          "For each pair, ask: which coordinate changed its sign, the first, the second or both?",
+          "A changed y-coordinate means an up-and-down flip, across the x-axis. A changed x-coordinate means a left-and-right flip, across the y-axis."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A point in quadrant II is reflected across the x-axis. Which quadrant is its image in?",
+        "options": [{"text": "Quadrant I"}, {"text": "Quadrant III"}, {"text": "Quadrant II"}, {"text": "Quadrant IV"}],
+        "answer": 1,
+        "hints": [
+          "Quadrant II is top left. Flipping across the x-axis moves a point from top to bottom, or bottom to top. Does it stay on the left?",
+          "Which quadrant is bottom left?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which point stays exactly where it is when it is reflected across the x-axis?",
+        "options": [{"text": "(6, 0)"}, {"text": "(0, 6)"}, {"text": "(6, 6)"}],
+        "answer": 0,
+        "hints": [
+          "A point that is on the mirror line doesn't move when you flip. Which points are on the x-axis?",
+          "Points on the x-axis have no height at all. Which y-coordinate means no height?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You flipped points across the axes by changing signs, and you matched each pair of points to its mirror.",
+        "offscreen": "Plot a small shape, like a triangle, in quadrant I. Reflect each corner across the y-axis and draw the mirror image. Hold a mirror on the axis to check."
+      }
+    ]
+  }
+}

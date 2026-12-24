@@ -1,0 +1,165 @@
+{
+  "id": "g6-m05-l04",
+  "order": 4,
+  "title": "The distributive property",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.NS.B.4", "MP7"],
+  "objective": "Your child uses the distributive property, a × (b + c) = a × b + a × c, to multiply in their head (7 × 23 = 7 × 20 + 7 × 3 = 161) and shows why it works with an area model split into two rectangles. They also run it backward, seeing that 36 + 8 is 4 × 9 + 4 × 2, which is 4 × (9 + 2), the first step toward factoring a sum.",
+  "objectiveChild": "I can use the distributive property to split a multiplication into easier parts and put it back together.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "14 dimes",
+    "21 pennies",
+    "Grid paper or paper with a grid drawn on it",
+    "Colored pencils in two colors",
+    "Scissors",
+    "Tape",
+    "Index cards and a marker",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "distributive property", "meaning": "Multiplying a sum is the same as multiplying each part and adding: 4 × (9 + 2) = 4 × 9 + 4 × 2."},
+    {"word": "area model", "meaning": "A rectangle split into smaller rectangles, used to show a multiplication in parts."},
+    {"word": "expand", "meaning": "To rewrite a product like 4 × (9 + 2) as a sum like 36 + 8."},
+    {"word": "parentheses", "meaning": "The marks ( ) that group numbers together. Work inside them first, or multiply the number outside by every part inside."}
+  ],
+  "prerequisites": ["g6-m05-l02", "g5-m03-l02"],
+  "checks": [
+    {
+      "id": "g6-m05-l04-c1",
+      "prompt": "Say: 'Work out 7 × 23 in your head using the distributive property. Then draw an area model that shows why it works.'",
+      "lookFor": "161. 7 × 23 = 7 × (20 + 3) = 7 × 20 + 7 × 3 = 140 + 21 = 161. The area model is a rectangle 7 tall split into a 7 by 20 part and a 7 by 3 part.",
+      "ifNotYet": "Draw the rectangle on grid paper first and shade the two parts in two colors. Ask 'What is the area of the big part? The small part? Together?' Do one product a day for a week, then ask again.",
+      "standards": ["6.NS.B.4", "MP7"],
+      "milestone": "All checks right on one day, with the parts written out for each."
+    },
+    {
+      "id": "g6-m05-l04-c2",
+      "prompt": "Write 3 × (4 + 5) = 3 × 4 + 5 = 17. Say: 'Leo wrote this. Is Leo right? What would you tell Leo?'",
+      "lookFor": "No. 3 × (4 + 5) = 3 × 9 = 27. The 3 multiplies both parts, so it is 3 × 4 + 3 × 5 = 12 + 15 = 27. Your child checks both ways and explains that every part inside the parentheses gets multiplied.",
+      "ifNotYet": "Draw 3 rows of 4 dots and 3 rows of 5 dots side by side and count. Ask 'Did the 5 get multiplied by 3 too?' Check one of Leo's mistakes a day for a week, then ask again.",
+      "standards": ["6.NS.B.4"],
+      "milestone": "All checks right on one day, with the parts written out for each."
+    },
+    {
+      "id": "g6-m05-l04-c3",
+      "prompt": "Write 36 + 8. Say: 'Both numbers are multiples of 4. Write the sum as 4 times something.'",
+      "lookFor": "36 + 8 = 4 × 9 + 4 × 2 = 4 × (9 + 2). Your child checks that 4 × 11 = 44 and 36 + 8 = 44.",
+      "ifNotYet": "Ask '4 times what is 36? 4 times what is 8?' and write each as a product before grouping. Do one sum a day for a week, then ask again.",
+      "standards": ["6.NS.B.4", "MP7"],
+      "milestone": "All checks right on one day, with the parts written out for each."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m05-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The distributive property",
+        "instructions_parent": "Your child splits each product into easy parts and writes them in the boxes, for example 4 × 58 = 200 + 32 = 232. Have grid paper and the dimes and pennies from Day 1 on hand.",
+        "items": [
+          {"type": "problem", "text": "Science museum tickets cost $13 each. Zara's family buys 5, so the cost is 5 × (10 + 3). Work it out two ways.", "answer": "lines", "lines": 1},
+          {"type": "equation", "expression": "4 × 58 = ___ + ___ = ___"},
+          {"type": "equation", "expression": "9 × 34 = ___ + ___ = ___"},
+          {"type": "equation", "expression": "7 × 46 = ___ + ___ = ___"},
+          {"type": "equation", "expression": "12 × 15 = ___ + ___ = ___"},
+          {"type": "problem", "text": "A hotel room costs $198 a night. What do 3 nights cost? (Hint: 198 is close to 200.)", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Tomasz's garden bed is 8 feet wide and 26 feet long. Draw an area model and find its area.", "answer": "space", "space": 1.3},
+          {"type": "problem", "text": "Fill in the blank: 5 × (12 + 8) = 5 × 12 + 5 × ___. Check that both sides are equal.", "answer": "none", "work": 0.4},
+          {"type": "problem", "text": "Write 42 + 18 as 6 × (___ + ___).", "answer": "none"},
+          {"type": "problem", "text": "45 stickers and 20 pencils are shared equally by 5 kids. Write 45 + 20 as 5 × (___ + ___).", "answer": "none"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "The distributive property: 4 × (9 + 2) is 4 × 9 plus 4 × 2. Both ways give 44.", "show": [{"text": "4 × (9 + 2)"}, {"text": "4 × 9 + 4 × 2"}, {"text": "36 + 8 = 44"}]},
+      {
+        "type": "choose",
+        "say": "Which is the same as 6 × (40 + 7)?",
+        "options": [{"text": "6 × 40 + 6 × 7"}, {"text": "6 × 40 + 7"}, {"text": "6 + 40 + 7"}],
+        "answer": 0,
+        "hints": [
+          "The 6 multiplies everything inside the parentheses. How many parts are inside?",
+          "Is the 7 multiplied by 6 in every choice? Which choice multiplies both the 40 and the 7?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "An area model splits a rectangle into two parts: 240 square units and 42 square units. What is the total area?",
+        "a": 240,
+        "b": 42,
+        "op": "+",
+        "options": [272, 282, 292],
+        "answer": 282,
+        "hints": [
+          "Add the tens first: 240 + 40. Then add the last 2.",
+          "240 + 40 is 280. What is 2 more?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A rectangle is 8 units tall. It is split into a part 30 units long and a part 4 units long. What is its total area in square units?",
+        "options": [{"text": "244"}, {"text": "272"}, {"text": "42"}],
+        "answer": 1,
+        "hints": [
+          "Find the area of each part: 8 × 30 and 8 × 4.",
+          "The parts are 240 and 32 square units. Add them."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the same as 8 × 99?",
+        "options": [{"text": "8 × 100 − 1"}, {"text": "8 × 9 + 8 × 9"}, {"text": "8 × 100 − 8 × 1"}],
+        "answer": 2,
+        "hints": [
+          "99 is 100 − 1. The 8 multiplies both the 100 and the 1.",
+          "8 × 9 + 8 × 9 is 8 × 18, not 8 × 99. Which choice takes away 8 groups of 1?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps for 7 × 23 in order, from the problem to the answer.",
+        "items": [
+          {"text": "7 × 23"},
+          {"text": "7 × (20 + 3)"},
+          {"text": "7 × 20 + 7 × 3"},
+          {"text": "140 + 21"},
+          {"text": "161"}
+        ],
+        "hints": [
+          "First split 23 into tens and ones. Which step does that?",
+          "Then multiply each part by 7, then add. Which step has the answer?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Leo says 3 × (4 + 5) = 3 × 4 + 5 = 17. What is 3 × (4 + 5) really?",
+        "options": [{"text": "17"}, {"text": "27"}, {"text": "60"}],
+        "answer": 1,
+        "hints": [
+          "Work out the parentheses first. What is 4 + 5? Now multiply by 3.",
+          "Check with the distributive property: what is 3 × 4 + 3 × 5?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Run it backward. Which is the same as 36 + 8?",
+        "options": [{"text": "4 × (9 + 2)"}, {"text": "4 × (9 + 8)"}, {"text": "4 + (9 + 2)"}],
+        "answer": 0,
+        "hints": [
+          "4 times what is 36? 4 times what is 8?",
+          "36 is 4 × 9 and 8 is 4 × 2. Which choice puts the 9 and the 2 inside the parentheses?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You split hard multiplications into easy parts, and you put sums back together as one multiplication.",
+        "offscreen": "At the store, work out the cost of 4 items at 99 cents each in your head, as 4 dollars minus 4 cents."
+      }
+    ]
+  }
+}

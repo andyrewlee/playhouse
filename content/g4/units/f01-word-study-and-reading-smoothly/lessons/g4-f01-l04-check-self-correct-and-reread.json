@@ -1,0 +1,127 @@
+{
+  "id": "g4-f01-l04",
+  "order": 4,
+  "title": "Check, self-correct and reread",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.4.4.c", "RF.4.4.a"],
+  "objective": "Your child checks their own reading as they go with three questions: Does it make sense? Does it look right? Does it sound right? Your child uses the sentence to confirm or fix a word, including words that are spelled the same but said two ways (wind, wound, tear, lead, minute), and rereads a part when understanding breaks down. Reading the story Storm at Gull Point, your child stops to check, fixes mistakes and can tell what happened.",
+  "objectiveChild": "I can notice when my reading doesn't make sense, go back and fix it.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A copy of Storm at Gull Point, below",
+    "Sticky notes",
+    "Index cards for two-way word flip cards, about 8",
+    "Paper and a pencil",
+    "A chapter book your child is reading"
+  ],
+  "vocabulary": [
+    {"word": "self-correct", "meaning": "To notice your own mistake while reading and fix it without anyone telling you."},
+    {"word": "reread", "meaning": "To go back and read a part again, to fix a word or understand it better."},
+    {"word": "heteronym", "meaning": "A word spelled the same as another but said differently, with a different meaning, like wind (the air) and wind (a clock)."}
+  ],
+  "prerequisites": ["g4-f01-l03"],
+  "checks": [
+    {
+      "id": "g4-f01-l04-c1",
+      "prompt": "Write and have your child read: 'The bandage covered the wound.' 'Sam wound the string around the stick.' 'Wait a minute!' 'A minute ant crawled across the leaf.' Then ask: 'How did you know how to say wound and minute each time?'",
+      "lookFor": "Each word said the right way: wound rhyming with spooned, then with round; MIN-it, then my-NOOT. Your child explains that the rest of the sentence showed which word it was.",
+      "ifNotYet": "Make two-way word cards with a picture clue on each side. Read one pair of sentences a day for about a week, and have your child point to the words that gave the clue.",
+      "standards": ["RF.4.4.c"],
+      "milestone": "Secure: all four said correctly, with a reason, without a hint."
+    },
+    {
+      "id": "g4-f01-l04-c2",
+      "prompt": "Your child reads the first half of Storm at Gull Point aloud, up to 'Can you keep going?' Follow along and make a light mark at each misread word. Afterward ask: 'Was there a place where you went back? Why?' and 'What did Grandma Ruth say had to be done every night?'",
+      "lookFor": "Your child fixes most mistakes that change the meaning, alone, often by rereading the sentence. Your child answers that the clock in the lighthouse tower had to be wound.",
+      "ifNotYet": "Read one page a day together. At the end of each sentence for the first few days, ask 'Did that make sense?' Then ask only at the end of each paragraph. Do this for about a week.",
+      "standards": ["RF.4.4.c", "RF.4.4.a"],
+      "milestone": "Secure: most meaning-changing mistakes fixed without help, and the question answered correctly."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-f01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Check, self-correct and reread",
+        "instructions_parent": "Your child rereads Storm at Gull Point first. For 1 to 4 they read each pair aloud, saying the two-way word the right way each time. For 5 to 7, read the sentence aloud with one word wrong (socks, tear, cried); your child writes the right word.",
+        "items": [
+          {"type": "passage"},
+          {"type": "oral", "text": "\"The wind is cold at the bus stop.\" \"Diego, please wind the yarn into a ball.\""},
+          {"type": "oral", "text": "\"Don't tear the paper.\" \"A tear rolled down his cheek.\""},
+          {"type": "oral", "text": "\"This old pipe is made of lead.\" \"Farida's coach said, 'You lead, and the team will follow.'\""},
+          {"type": "oral", "text": "\"I live on Elm Street.\" \"We watched a live show on stage.\""},
+          {"type": "problem", "answer": "box", "text": "Listen, then fix the word your grown-up reads wrong: \"The waves crashed against the rocks.\""},
+          {"type": "problem", "answer": "box", "text": "Listen, then fix the word your grown-up reads wrong: \"Theo turned the key until it would turn no more.\""},
+          {"type": "problem", "answer": "box", "text": "Listen, then fix the word your grown-up reads wrong: \"A narrow staircase curled up and up.\""},
+          {"type": "problem", "text": "Reread the part where Theo falls. The word tear appears twice. What does each one mean, and how did you know?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Why did Grandma Ruth say \"You did that\"?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Good readers check as they read. Does it make sense? Does it look right? Does it sound right? If not, go back and fix it.", "show": [{"text": "makes sense?"}, {"text": "looks right?"}, {"text": "sounds right?"}]},
+      {
+        "type": "choose",
+        "say": "Read: The wind blew the leaves off the trees. How do you say wind in this sentence?",
+        "options": [{"text": "wind, like turning a key in a clock"}, {"text": "wind, like the air that blows"}],
+        "answer": 1,
+        "hints": ["What is the wind doing in this sentence?", "Something that blows leaves off trees is moving air. Which way of saying it means that?"]
+      },
+      {
+        "type": "choose",
+        "say": "Read: Grandma had to wind the old clock every night. How do you say wind in this sentence?",
+        "options": [{"text": "wind, like turning a key in a clock"}, {"text": "wind, like the air that blows"}],
+        "answer": 0,
+        "hints": ["What does Grandma do to the clock?", "To wind a clock, you turn its key. Which way of saying it means that?"]
+      },
+      {
+        "type": "choose",
+        "say": "A reader read: Halfway up the hill, Theo slipped on a wet stove. Which word doesn't make sense?",
+        "options": [{"text": "slipped"}, {"text": "wet"}, {"text": "stove"}],
+        "answer": 2,
+        "hints": ["Picture the sentence. Theo is on a path up a hill. What would he slip on?", "Look at the letters of the last word again: s, t, o, n, e. What word is it really?"]
+      },
+      {
+        "type": "choose",
+        "say": "A reader read: The boat turned its bow toward the harbor, and said bow like the bow in your hair. What should the reader do?",
+        "options": [{"text": "Reread it. A boat's bow is its front, said to rhyme with cow."}, {"text": "Keep going. It makes sense already."}],
+        "answer": 0,
+        "hints": ["Can a boat turn a hair bow toward the harbor?", "Bow can be said two ways. Which way means the front of a boat?"]
+      },
+      {
+        "type": "sort",
+        "say": "Which of these are signals to stop and reread?",
+        "bins": [{"text": "Stop and reread"}, {"text": "Keep reading"}],
+        "items": [
+          {"text": "I can't tell who is talking.", "bin": 0},
+          {"text": "A word I read doesn't make sense.", "bin": 0},
+          {"text": "I can't say what that page was about.", "bin": 0},
+          {"text": "I can picture what is happening.", "bin": 1},
+          {"text": "I can tell what just happened.", "bin": 1},
+          {"text": "The words fit together.", "bin": 1}
+        ],
+        "hints": ["For each one, ask: is the reading working, or has it broken down?", "When you are confused or a word doesn't fit, that is the signal. When you understand, keep going."]
+      },
+      {
+        "type": "choose",
+        "say": "In Storm at Gull Point, why did Theo and Grandma Ruth go out in the storm?",
+        "options": [{"text": "to catch fish for dinner"}, {"text": "to fix Theo's torn pants"}, {"text": "to wind the clock that turns the light"}],
+        "answer": 2,
+        "hints": ["Think about what Grandma Ruth said had to be done every night.", "What happens to the lighthouse lamp if the clock stops?"]
+      },
+      {
+        "type": "choose",
+        "say": "Read: A tear rolled down Theo's cheek. How do you say tear here?",
+        "options": [{"text": "tear, rhyming with bear: a rip"}, {"text": "tear, rhyming with deer: a drop from your eye"}],
+        "answer": 1,
+        "hints": ["What rolls down a cheek?", "A rip can't roll. Which way of saying it means a drop of water from your eye?"]
+      },
+      {"type": "done", "say": "You can check your reading and fix it! Now let's play away from the screen.", "offscreen": "Reading detective: read two pages of your book. Put a sticky note anywhere you went back to fix a word or reread a part."}
+    ]
+  }
+}

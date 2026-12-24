@@ -1,0 +1,135 @@
+{
+  "id": "g6-h01-l02",
+  "order": 2,
+  "title": "People spread across the world",
+  "strand": "history",
+  "domain": "Geography",
+  "standards": ["D2.Geo.7.6-8", "D2.Geo.8.6-8"],
+  "objective": "Your child maps the spread of people from Africa to every large land but Antarctica, explains how lower seas and new technology such as boats opened the way, and describes how travel carried ideas as well as people.",
+  "objectiveChild": "I can explain what made it possible for people to reach new lands, and what traveled with them.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A clear baking dish, modeling clay and water",
+    "A spoon, a cup and a towel",
+    "A world map to draw on, and a globe if you have one",
+    "7 slips of paper for the place cards",
+    "Two colored pencils and a ruler",
+    "9 sheets of paper, sticky notes in two colors, a die and 24 beans",
+    "A string about 3 meters long and clothespins"
+  ],
+  "vocabulary": [
+    { "word": "migration", "meaning": "The movement of people from one place to live in another." },
+    { "word": "Beringia", "meaning": "The wide land that joined Siberia and Alaska when the sea was lower." },
+    { "word": "diffusion", "meaning": "The spreading of ideas, skills and customs from one group of people to another." },
+    { "word": "obsidian", "meaning": "Black volcanic glass that makes very sharp blades." },
+    { "word": "generation", "meaning": "All the people born at about the same time, roughly 25 years apart from their children." }
+  ],
+  "prerequisites": ["g6-h01-l01"],
+  "checks": [
+    {
+      "id": "g6-h01-l02-c1",
+      "prompt": "Say: 'Pick two places people reached long ago. For each one, tell me what in the land, sea or climate helped them get there or held them back.'",
+      "lookFor": "Two places with a real link, such as low seas that opened Beringia, coasts full of food on the way to Australia, or the cold that made Siberia hard to live in.",
+      "ifNotYet": "Run the dish again. Lower the water, then raise it, and each time ask 'Where could a family go now? Where are they stuck?'",
+      "standards": ["D2.Geo.8.6-8"],
+      "milestone": "Explains how the environment opened or closed the way to new lands."
+    },
+    {
+      "id": "g6-h01-l02-c2",
+      "prompt": "Say: 'A cave on the Greek mainland had stone from an island. What does that prove about travel? What else could have crossed that we can't see?'",
+      "lookFor": "People had some kind of boat and crossed more than once or traded. Words, stories, skills and beliefs could have crossed as well.",
+      "ifNotYet": "Hold up something in your home from another country. Ask who carried it, how, and what recipe, word or idea came by the same road.",
+      "standards": ["D2.Geo.7.6-8"],
+      "milestone": "Explains how a way of traveling links places and spreads ideas."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-h01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "People spread across the world",
+        "instructions_parent": "Put the map and passage away first, but keep a globe or blank map nearby for 2. In 7, any change that could really follow from the canoes is right, as long as one is an idea or a custom.",
+        "items": [
+          { "type": "problem", "text": "Where are the oldest fossils of people like us found?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Put these in order from first reached to last: New Zealand, Australia, Europe. Which is the surprise, and why?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "During the ice age, why was the sea lower? What did that do to the land between Siberia and Alaska?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "How do we know that ancient people crossed the sea to Melos, when no boat has been found?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Scientists dated the White Sands footprints in three different ways. Why wasn't one enough?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a coast twice: once in an ice age and once after the ice melts. Mark a camp that would be hard for archaeologists to find today, and say why.", "answer": "space", "space": 2.2 },
+          { "type": "problem", "text": "An invented island has a rare red stone and no clay. A shore 40 km away has clay and no red stone. Then the people on the shore build the first good canoes. Name three things that might change in the next 200 years, and one of them must be an idea or a custom.", "answer": "lines", "lines": 4 },
+          { "type": "problem", "text": "Kai says, \"Tens of thousands of years ago, a group set out from Africa to find Australia.\" What would you tell Kai?", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "People reached almost every land on Earth on foot or in small boats. What made it possible?", "show": [{ "text": "sea" }, { "text": "ice" }, { "text": "boats" }] },
+      {
+        "type": "order",
+        "say": "Which did people reach first? Put them in order, earliest first.",
+        "items": [{ "text": "Australia" }, { "text": "Europe" }, { "text": "New Zealand" }],
+        "hints": ["Which one is far from everything, across a huge ocean?", "New Zealand was last, only about 700 years ago. Australia was the surprise: more than 50,000 years ago."]
+      },
+      {
+        "type": "choose",
+        "say": "In the ice age, why could people live on land between Siberia and Alaska?",
+        "options": [
+          { "text": "They built a bridge of ice" },
+          { "text": "The sea was lower, so the land was dry" },
+          { "text": "The continents were closer together" }
+        ],
+        "answer": 1,
+        "hints": ["Where was a lot of the world's water at that time?", "Water frozen into ice on land isn't in the sea."]
+      },
+      {
+        "type": "choose",
+        "say": "Blades in a mainland cave are made of stone from an island. What does that prove?",
+        "options": [
+          { "text": "Someone crossed the water" },
+          { "text": "The island had a city" },
+          { "text": "The stone floated over" }
+        ],
+        "answer": 0,
+        "hints": ["How could a heavy stone get from an island to a cave?", "You don't need to find the boat to know there was a crossing."]
+      },
+      {
+        "type": "choose",
+        "say": "Which of these is the best example of diffusion?",
+        "options": [
+          { "text": "A river floods a village" },
+          { "text": "A family stays in one valley" },
+          { "text": "Traders bring a new way to weave, and others copy it" }
+        ],
+        "answer": 2,
+        "hints": ["Diffusion is about ideas and skills. In which one does a skill move?", "Look for something that starts with one group and is taken up by another."]
+      },
+      {
+        "type": "sort",
+        "say": "What helped people move: a feature of the environment, or a technology?",
+        "bins": [{ "text": "Environment" }, { "text": "Technology" }],
+        "items": [
+          { "text": "lower seas", "bin": 0 },
+          { "text": "sewn clothing", "bin": 1 },
+          { "text": "a coast full of shellfish", "bin": 0 },
+          { "text": "a voyaging canoe", "bin": 1 }
+        ],
+        "hints": ["Did somebody have to make it?", "Technology is something people invent. The environment is what is there already."]
+      },
+      {
+        "type": "choose",
+        "say": "Two very different tests give nearly the same date for a footprint. What should we think?",
+        "options": [
+          { "text": "The date is proved for ever" },
+          { "text": "We can be more sure, and should keep checking" },
+          { "text": "Both tests must be broken" }
+        ],
+        "answer": 1,
+        "hints": ["Would two separate mistakes be likely to give the same answer?", "Agreement makes a date stronger. It doesn't end the questions."]
+      },
+      { "type": "done", "say": "You can explain how people filled a whole planet, a little at a time!", "offscreen": "Pick one food in your kitchen. Find out where the plant first grew, and guess how it traveled to you." }
+    ]
+  }
+}

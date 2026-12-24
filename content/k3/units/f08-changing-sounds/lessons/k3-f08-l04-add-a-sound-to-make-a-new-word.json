@@ -1,0 +1,289 @@
+{
+  "id": "k3-f08-l04",
+  "order": 4,
+  "title": "Add a sound to make a new word",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 24,
+  "standards": ["RF.K.2.e"],
+  "objective": "Orally, your child adds a sound to the beginning of a short word to make a new word ('Say at. Add /k/ to the start.' cat; 'Say up. Add /p/.' pup), and adds a sound to the end of a word ('Say bee. Add /t/ to the end.' beet). With letter tiles they add a letter to the front of a two-letter word (at, an, in, it, up, ox) and read the new three-letter word.",
+  "objectiveChild": "I can add a sound to a word to make a new word.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Letter tiles",
+    "Picture cards: cat, bat, rat",
+    "A towel to hide the picture cards",
+    "Word cards: at, an, in, it, up, ox and matching CVC words",
+    "Five shoes, toy train cars or blocks, as sound cars",
+    "A paper bag for the game tiles",
+    "Paper and crayons"
+  ],
+  "manipulatives": [
+    "k3-pr-letter-tiles",
+    "k3-pr-sound-boxes",
+    "k3-pr-picture-cards",
+    "k3-pr-word-cards"
+  ],
+  "vocabulary": [
+    {"word": "add", "meaning": "Put one more on."},
+    {"word": "beginning", "meaning": "The start."},
+    {"word": "end", "meaning": "The very last part."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f08-l04-c1",
+      "prompt": "'Say at. Add /s/ to the start.'",
+      "lookFor": "sat",
+      "ifNotYet": "Practice front-adds with the train cars for a few more days before trying end-adds again. End-adds can stay a stretch goal for now.",
+      "standards": ["RF.K.2.e"],
+      "milestone": "3 of 4 correct, with both front-add oral items correct."
+    },
+    {
+      "id": "k3-f08-l04-c2",
+      "prompt": "'Say an. Add /m/ to the start.'",
+      "lookFor": "man",
+      "ifNotYet": "Practice front-adds with the train cars for a few more days before trying end-adds again. End-adds can stay a stretch goal for now.",
+      "standards": ["RF.K.2.e"],
+      "milestone": "3 of 4 correct, with both front-add oral items correct."
+    },
+    {
+      "id": "k3-f08-l04-c3",
+      "prompt": "'Say bee. Add /t/ to the end.'",
+      "lookFor": "beet",
+      "ifNotYet": "Practice front-adds with the train cars for a few more days before trying end-adds again. End-adds can stay a stretch goal for now.",
+      "standards": ["RF.K.2.e"],
+      "milestone": "3 of 4 correct, with both front-add oral items correct."
+    },
+    {
+      "id": "k3-f08-l04-c4",
+      "prompt": "Show tiles u, p. 'Add a letter to make cup.'",
+      "lookFor": "Your child puts c at the front and reads cup.",
+      "ifNotYet": "Practice front-adds with the train cars for a few more days before trying end-adds again. End-adds can stay a stretch goal for now.",
+      "standards": ["RF.K.2.e"],
+      "milestone": "3 of 4 correct, with both front-add oral items correct."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f08-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Add a Sound",
+        "instructions_parent": "Read each line to your child. For the circle rows, say the instruction aloud ('Say at. Add /b/ to the start.') and they circle the new word's picture. For the matching, they read the short word on the left and the new word on the right, and draw a line between the pair. For the sound boxes, say the word; they write one letter per box. They read the sentence themselves.",
+        "items": [
+          {
+            "type": "circle-picture",
+            "prompt": "Say at. Add /b/ to the start. Circle the new word.",
+            "pictures": ["bat", "bag", "cat"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Say ox. Add /b/ to the start. Circle the new word.",
+            "pictures": ["fox", "box", "bus"]
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Read the short word. Find the new word with one more letter at the front.",
+            "left": ["an", "up", "it"],
+            "right": ["sit", "fan", "cup"]
+          },
+          {"type": "word-boxes", "picture": "pup", "boxes": 3},
+          {"type": "word-boxes", "picture": "fin", "boxes": 3},
+          {
+            "type": "read-sentence",
+            "sentence": "A pup sat in a big box.",
+            "prompt": "Read it. Draw it."
+          }
+        ]
+      }
+    ],
+    "manipulatives": [
+      "k3-pr-letter-tiles",
+      "k3-pr-sound-boxes",
+      "k3-pr-picture-cards",
+      "k3-pr-word-cards"
+    ]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Read the word chain: cat, hat, hot, hop, top. Tap each picture.",
+        "word": "cat",
+        "options": [{"picture": "cat"}, {"picture": "hat"}, {"picture": "cap"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word chain: cat, hat, hot, hop, top. Tap each picture.",
+        "word": "hat",
+        "options": [{"picture": "hot"}, {"picture": "hat"}, {"picture": "cat"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen. Add the sound to the start. Tap the new word's picture. Say at. Add /h/ to the start. What is the new word?",
+        "options": [{"picture": "hat"}, {"picture": "hot"}, {"picture": "cat"}],
+        "answer": 0,
+        "phoneme": "h",
+        "hints": [
+          "What is the short word?",
+          "Now say the new sound first and the short word right after it, fast. Which picture is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Say an. Add /v/ to the start. What is the new word?",
+        "options": [{"picture": "fan"}, {"picture": "van"}, {"picture": "vet"}],
+        "answer": 1,
+        "phoneme": "v",
+        "hints": [
+          "What is the short word?",
+          "Now say the new sound first and the short word right after it, fast. Which picture is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Say up. Add /p/ to the start. What is the new word?",
+        "options": [{"picture": "cup"}, {"picture": "pig"}, {"picture": "pup"}],
+        "answer": 2,
+        "phoneme": "p",
+        "hints": [
+          "What is the short word?",
+          "Now say the new sound first and the short word right after it, fast. Which picture is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Say ox. Add /f/ to the start. What is the new word?",
+        "options": [{"picture": "fox"}, {"picture": "box"}, {"picture": "fan"}],
+        "answer": 0,
+        "phoneme": "f",
+        "hints": [
+          "What is the short word?",
+          "Now say the new sound first and the short word right after it, fast. Which picture is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Say in. Add /f/ to the start. What is the new word?",
+        "options": [{"picture": "pin"}, {"picture": "fin"}, {"picture": "fan"}],
+        "answer": 1,
+        "phoneme": "f",
+        "hints": [
+          "What is the short word?",
+          "Now say the new sound first and the short word right after it, fast. Which picture is it?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Add one letter to the front. Make the picture's word. Make the word cat.",
+        "word": "cat",
+        "letters": ["c", "a", "t", "h"],
+        "hints": [
+          "Say cat slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of cat? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word pan.",
+        "word": "pan",
+        "letters": ["p", "a", "n", "f"],
+        "hints": [
+          "Say pan slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of pan? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word cup.",
+        "word": "cup",
+        "letters": ["c", "u", "p", "b"],
+        "hints": [
+          "Say cup slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of cup? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word box.",
+        "word": "box",
+        "letters": ["b", "o", "x", "f"],
+        "hints": [
+          "Say box slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of box? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Add a letter to the front. Match it to the new word.",
+        "bins": [{"text": "bat"}, {"text": "pin"}, {"text": "pup"}, {"text": "fox"}],
+        "items": [
+          {"text": "at", "bin": 0},
+          {"text": "in", "bin": 1},
+          {"text": "up", "bin": 2},
+          {"text": "ox", "bin": 3}
+        ],
+        "hints": ["What is the short word?", "Which longer word ends with those same letters?"]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the new word. Tap its picture.",
+        "word": "sit",
+        "options": [{"picture": "sit"}, {"picture": "kit"}, {"picture": "six"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the new word. Tap its picture.",
+        "word": "kit",
+        "options": [{"picture": "kid"}, {"picture": "kit"}, {"picture": "sit"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Quick check: read the new word. Tap its picture.",
+        "word": "rat",
+        "options": [{"picture": "rat"}, {"picture": "bat"}, {"picture": "ram"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Quick check: read the new word. Tap its picture.",
+        "word": "man",
+        "options": [{"picture": "map"}, {"picture": "van"}, {"picture": "man"}],
+        "answer": 2,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Sound Train: Say a short word (at) and your child makes one car for each sound. You call out a new sound and say 'front' or 'back'. They hook a new car on that end and say the new word (at + /m/ front = mat; bee + /t/ back = beet). Then they run the train around the room."
+      }
+    ]
+  }
+}

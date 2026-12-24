@@ -1,0 +1,110 @@
+{
+  "id": "g8-h01",
+  "number": 70,
+  "title": "Making the United States",
+  "theme": "What makes a government legitimate? Test the first rulebook of the United States until it breaks, work out the bargains of 1787 with real numbers, find who can stop a president, and judge cases about students your age.",
+  "lessons": ["g8-h01-l01", "g8-h01-l02", "g8-h01-l03", "g8-h01-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g8-h01-check-01",
+      "prompt": "Say: 'How are these three connected: debts from the war, closed courthouses in Massachusetts, and a meeting in Philadelphia?'",
+      "lookFor": "Massachusetts taxed people to pay war debts, farmers who couldn't pay stopped the courts, and the revolt alarmed leaders who already wanted to fix the Articles.",
+      "ifNotYet": "Revisit g8-h01-l01. Rebuild the chain of 'so' boxes with one missing each day, then ask again.",
+      "standards": ["D2.His.1.6-8"],
+      "lessons": ["g8-h01-l01"]
+    },
+    {
+      "id": "g8-h01-check-02",
+      "prompt": "Say: 'What were the Articles of Confederation for, and what did they lead to?'",
+      "lookFor": "To let the states work together while each kept its own power, with no strong ruler. Congress couldn't tax or change its own rules, and that led to the convention.",
+      "ifNotYet": "Revisit g8-h01-l01. Take the five problems again and find the clause that decides each one.",
+      "standards": ["D2.Civ.3.6-8"],
+      "lessons": ["g8-h01-l01"]
+    },
+    {
+      "id": "g8-h01-check-03",
+      "prompt": "Say: 'Wyoming and California have the same number of senators but not the same number of representatives. Explain how that came about.'",
+      "lookFor": "Small states wanted equal votes and large states wanted votes by population. The compromise used one rule for each house.",
+      "ifNotYet": "Revisit g8-h01-l02. Share seats between two made-up states, once by people and once by state, and ask who likes each.",
+      "standards": ["D2.Civ.5.6-8"],
+      "lessons": ["g8-h01-l02"]
+    },
+    {
+      "id": "g8-h01-check-04",
+      "prompt": "Say: 'Madison said the deepest split was between states with and without slavery. What would make a delegate from South Carolina see things differently from one from Pennsylvania?'",
+      "lookFor": "South Carolina's wealth and its seats in the House depended on slavery. Pennsylvania had few enslaved people and would lose power if they were counted. Belief about right and wrong mattered as well.",
+      "ifNotYet": "Revisit g8-h01-l02. Fill in the who, what and why table again for two speakers.",
+      "standards": ["D2.His.4.6-8"],
+      "lessons": ["g8-h01-l02"]
+    },
+    {
+      "id": "g8-h01-check-05",
+      "prompt": "Say: 'Congress passes a bill. Tell me everything that could still stop it.'",
+      "lookFor": "A president's veto, unless two thirds of each house override it, and a court ruling that it breaks the Constitution. May add that a later Congress can repeal it.",
+      "ifNotYet": "Revisit g8-h01-l03. Put one bill in the middle of the triangle and draw an arrow for each thing that can stop it.",
+      "standards": ["D2.Civ.4.6-8"],
+      "lessons": ["g8-h01-l03"]
+    },
+    {
+      "id": "g8-h01-check-06",
+      "prompt": "Say: 'Explain the rule of law, and give one example from history and one from today.'",
+      "lookFor": "Leaders must obey the law too. History: such as Truman giving back the steel mills. Today: any real example of an official held to the same law as everybody else.",
+      "ifNotYet": "Revisit g8-h01-l03. Read the end of the steel passage and ask 'He had the army. Why did he stop?'",
+      "standards": ["D2.Civ.8.6-8"],
+      "lessons": ["g8-h01-l03"]
+    },
+    {
+      "id": "g8-h01-check-07",
+      "prompt": "Say: 'A city bans all dogs from every park because of a mess on one path. Judge the rule.'",
+      "lookFor": "Names the problem, says the ban goes far beyond it, thinks of who gains and loses, and suggests a smaller rule such as fines or bags on that path.",
+      "ifNotYet": "Revisit g8-h01-l04. Do one real rule a day in the four boxes.",
+      "standards": ["D2.Civ.12.6-8"],
+      "lessons": ["g8-h01-l04"]
+    },
+    {
+      "id": "g8-h01-check-08",
+      "prompt": "Say: 'In the armband case, what was the school's interest, what was the students' interest, and which principle did the Court use to choose?'",
+      "lookFor": "The school wanted order and feared trouble. The students wanted to speak out about a war. The Court used freedom of speech, which can be limited only for real disruption.",
+      "ifNotYet": "Revisit g8-h01-l04. Draw the balance scale for a case and write the principle on the post in the middle.",
+      "standards": ["D2.Civ.10.6-8"],
+      "lessons": ["g8-h01-l04"]
+    },
+    {
+      "id": "g8-h01-check-m1",
+      "prompt": "Say: 'The Articles needed every state to agree to a change. The Constitution needed nine of thirteen to begin, and three quarters of the states to change it today. What experience made them pick a different number? What does the new number risk?'",
+      "lookFor": "One state had blocked a tax that the others wanted, so needing everybody froze the country. The risk is that some states are ruled by a change they voted against.",
+      "ifNotYet": "Revisit g8-h01-l01 and g8-h01-l02. Play Thirteen Votes again and compare the three rules.",
+      "standards": ["D2.His.1.6-8", "D2.Civ.5.6-8"],
+      "lessons": ["g8-h01-l01", "g8-h01-l02"]
+    },
+    {
+      "id": "g8-h01-check-m2",
+      "prompt": "Say: 'A president says there is an emergency and orders all newspapers to stop printing for a month. Use two things from this unit to say what is wrong with that.'",
+      "lookFor": "The First Amendment protects the press. A president's power must come from the Constitution or a law, even in an emergency. Courts could stop it.",
+      "ifNotYet": "Revisit g8-h01-l03 and g8-h01-l04. Make up one overreach a day and ask 'Which words stop this? Who enforces them?'",
+      "standards": ["D2.Civ.4.6-8", "D2.Civ.12.6-8"],
+      "lessons": ["g8-h01-l03", "g8-h01-l04"]
+    },
+    {
+      "id": "g8-h01-check-m3",
+      "prompt": "Say: 'The Declaration says governments get their powers from the consent of the governed. In 1787, who was asked for consent and who wasn't? Why did the delegates not all see that as a problem?'",
+      "lookFor": "Mostly white men with property chose delegates and approved the plan. Enslaved people, women and Native nations weren't asked. Delegates' own position, wealth and the beliefs of their time shaped what they noticed.",
+      "ifNotYet": "Revisit g8-h01-l02 and g8-h01-l03. Look at the fourth row of the speakers table beside the words from the Declaration.",
+      "standards": ["D2.Civ.8.6-8", "D2.His.4.6-8"],
+      "lessons": ["g8-h01-l02", "g8-h01-l03"]
+    },
+    {
+      "id": "g8-h01-check-m4",
+      "prompt": "Say: 'Many people wouldn't support the Constitution without a bill of rights. Others said it wasn't needed. What was each side worried about, and what has having one changed?'",
+      "lookFor": "One side feared a strong government would trample people's rights, as Britain's had. The other thought the Constitution already limited it. Having one lets people like Gideon or Tinker go to court and win.",
+      "ifNotYet": "Revisit g8-h01-l01 and g8-h01-l04. Go back to your child's own list of powers they'd refuse a new government.",
+      "standards": ["D2.Civ.3.6-8", "D2.Civ.10.6-8"],
+      "lessons": ["g8-h01-l01", "g8-h01-l04"]
+    }
+  ]
+}

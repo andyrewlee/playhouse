@@ -1,0 +1,161 @@
+{
+  "id": "g8-r01-l04",
+  "order": 4,
+  "title": "Word choice, tone, analogy and allusion",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.8.4", "RL.8.10"],
+  "objective": "Your child works out the figurative and connotative meanings of words and phrases in a story and a poem, and analyzes how word choices create and change the tone. They explain what an analogy compares and how allusions to older stories, such as David and Goliath and the myth of Sisyphus, add meaning. They also read a grade 8 poem aloud on their own with expression that fits its tone.",
+  "objectiveChild": "I can explain how an author's word choices, analogies and allusions shape a text's meaning and tone.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The story Goliath and the poem Sisyphus at the Laundromat, printed in large type",
+    "Index cards",
+    "Sticky notes",
+    "A staircase or masking tape",
+    "Two highlighters in different colors",
+    "A coin",
+    "Paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "connotation", "meaning": "The feeling or idea a word carries beyond its dictionary meaning, such as thrifty sounding good and cheap sounding bad."},
+    {"word": "denotation", "meaning": "A word's dictionary meaning."},
+    {"word": "tone", "meaning": "The writer's attitude toward the subject, which you hear in the words they choose, such as proud, weary or mocking."},
+    {"word": "allusion", "meaning": "A short reference to a famous story, person or work that brings that story's meaning along with it."},
+    {"word": "analogy", "meaning": "A comparison that explains something new by showing how it works like something familiar."},
+    {"word": "figurative language", "meaning": "Words used in a way that goes beyond their literal meaning, such as similes and metaphors."}
+  ],
+  "prerequisites": ["g8-r01-l03"],
+  "checks": [
+    {
+      "id": "g8-r01-l04-c1",
+      "prompt": "Ask: 'Find two allusions in Goliath. For each, name the story it points to and explain what it adds. Then explain Grandpa's analogy about the debt.'",
+      "lookFor": "Two allusions explained, such as Goliath (the Bible story of young David beating a giant, so the hill is a giant and the small narrator an underdog), the tortoise and the hare (slow and steady wins, so Marcus is the hare who burns out) or Achilles' heel (a hero's one weak spot, so the third block is the place that beats her). The analogy: climbing the hill is like paying off a debt, a little every day, which is why she adds ten, then twenty pedal strokes.",
+      "ifNotYet": "Tell the story behind one allusion in two sentences, then ask 'So if the hill is Goliath, who is the narrator? What does that make you expect?'",
+      "standards": ["RL.8.4"],
+      "milestone": "Analyzes how analogies and allusions to other texts add to meaning."
+    },
+    {
+      "id": "g8-r01-l04-c2",
+      "prompt": "Ask: 'How does the tone of Sisyphus at the Laundromat change? Name the words that change it.' Then have your child read the poem aloud.",
+      "lookFor": "From weary to warm and admiring: lines 1 to 9 use \"rolls the stone,\" \"heavy as wet sand\" and the stone that \"will roll back down\"; at line 11, \"I don't have to imagine,\" the tone turns warm, with gentle images such as \"like small prayers,\" \"the way you'd calm a dog\" and \"hum.\" Your child reads all 16 lines with help on no more than two words and softens the voice from line 11 on.",
+      "ifNotYet": "Read lines 1 and 2, then lines 14 and 15, aloud. Ask 'Which sounds tired? Which sounds loving? Where does it switch?'",
+      "standards": ["RL.8.4", "RL.8.10"],
+      "milestone": "Analyzes how word choice affects tone and reads a poem aloud with matching expression."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-r01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Word choice, tone, analogy and allusion",
+        "instructions_parent": "Your child reads the poem aloud alone, then reads the story silently. Then read each task aloud and let your child answer in writing, citing words and a paragraph or line number each time.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "What is the connotation of *blasted* in paragraph 4? Why is it a better choice than *rode*?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Grandpa calls the bike *a classic* and Andre calls it *a fossil* (paragraph 3). What does each word show about how the speaker feels?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Marcus \"would burn out like a firework\" (paragraph 4). What does this simile mean, and how does it connect to the allusion in paragraph 5?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "What is the narrator's Achilles' heel, and what does the allusion add that \"weak spot\" alone would not?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Explain the analogy in paragraph 8. What two things are compared, and how does it change the way the narrator climbs?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "How does the tone of the last two paragraphs differ from the tone of paragraph 4? Name two word choices that create the change.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "In the poem, what does \"rolls the stone\" (line 1) mean? Why does the speaker allude to Sisyphus instead of just saying laundry is hard?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "The quarters \"drop in like small prayers\" (line 6). What does this word choice add to the poem's tone? Then write a paragraph explaining how lines 10 and 11 change the meaning of the allusion.", "answer": "lines", "lines": 6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Goliath and Sisyphus at the Laundromat together before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Words carry feelings as well as meanings. And one name from an old story, like Goliath, can bring that whole story along with it.",
+        "show": {"text": "Connotation + allusion + analogy = meaning and tone"}
+      },
+      {
+        "type": "sort",
+        "say": "Does each word give a positive or a negative feeling?",
+        "bins": [{"text": "Positive"}, {"text": "Negative"}],
+        "items": [
+          {"text": "classic", "bin": 0},
+          {"text": "thrifty", "bin": 0},
+          {"text": "fossil", "bin": 1},
+          {"text": "nosy", "bin": 1}
+        ],
+        "hints": [
+          "Would you like to be called this word?",
+          "What did Grandpa call the bike, and what did Andre call it?"
+        ],
+        "praise": "Right. Words with the same meaning can carry very different feelings."
+      },
+      {
+        "type": "choose",
+        "say": "The narrator calls the third block her Achilles' heel. What does this allusion mean?",
+        "options": [
+          {"text": "It is the fastest part of the hill."},
+          {"text": "It is her one weak spot, the place that defeats her."},
+          {"text": "It is where she hurt her foot."}
+        ],
+        "answer": 1,
+        "hints": [
+          "In the Greek myth, where was the hero Achilles able to be hurt?",
+          "What happens to the narrator's legs at the crack shaped like a Y?"
+        ],
+        "praise": "Yes. Achilles was strong everywhere except his heel, so the allusion means one weak spot."
+      },
+      {
+        "type": "choose",
+        "say": "Grandpa says climbing Goliath is like paying off a debt. What does this analogy teach the narrator?",
+        "options": [
+          {"text": "To climb a little farther each day instead of trying to beat the whole hill at once."},
+          {"text": "To borrow a lighter bike from Marcus."},
+          {"text": "That the hill will cost money to climb."}
+        ],
+        "answer": 0,
+        "hints": [
+          "How do you pay off a big debt if you can't pay it all at once?",
+          "What does the narrator do the next day: ten more pedal strokes, then what?"
+        ],
+        "praise": "Right. Small payments every day add up, and so do small climbs."
+      },
+      {
+        "type": "choose",
+        "say": "Which words at the end of Goliath change the tone to calm and proud?",
+        "options": [
+          {"text": "wheezing, my legs shaking like a newborn deer's"},
+          {"text": "the hill won"},
+          {"text": "turning, steady as a clock"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which phrase comes from the last Saturday in August?",
+          "Which one sounds calm instead of struggling?"
+        ],
+        "praise": "Yes. Steady as a clock sounds calm and in control."
+      },
+      {
+        "type": "choose",
+        "say": "Why does the poem allude to Sisyphus, who rolled a stone up a hill forever?",
+        "options": [
+          {"text": "To show that the laundromat is on a hill."},
+          {"text": "To show the mother's work never ends, and then that she finds happiness in it anyway."},
+          {"text": "To show that the mother is being punished by the gods."}
+        ],
+        "answer": 1,
+        "hints": [
+          "What happens to the hamper by Monday?",
+          "What does the speaker say after Someone once wrote that we must imagine Sisyphus happy?"
+        ],
+        "praise": "Right. The allusion shows endless work, and then the poem shows love inside it."
+      },
+      {
+        "type": "done",
+        "say": "You found the feelings inside words and the stories behind allusions!",
+        "offscreen": "Spot one word in an ad or a headline that was chosen to make you feel something. Tell a grown-up a plainer word that means the same thing."
+      }
+    ]
+  }
+}

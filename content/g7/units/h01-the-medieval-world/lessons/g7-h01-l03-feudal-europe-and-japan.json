@@ -1,0 +1,121 @@
+{
+  "id": "g7-h01-l03",
+  "order": 3,
+  "title": "Feudal Europe and Japan",
+  "strand": "history",
+  "domain": "Civics",
+  "standards": ["D2.Civ.6.6-8", "D2.Geo.5.6-8"],
+  "objective": "Your child designs a bargain for defending a valley without money, then compares it with real feudal bargains in Flanders and Japan. They explain what rulers, religious houses and guilds did in people's lives, and why the two places were both alike and different.",
+  "objectiveChild": "I can compare feudal Europe and Japan, and explain how rulers, religion and work groups shaped people's lives.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "12 slips of paper",
+    "Two long loops of string",
+    "A map that shows Europe and Japan",
+    "40 dried beans and two bowls",
+    "A die",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "feudalism", "meaning": "A name historians use for a way of ruling in which land was given in return for loyalty and service." },
+    { "word": "vassal", "meaning": "Someone who promised loyalty and service to a lord in return for land or income." },
+    { "word": "serf", "meaning": "A farmer who was bound to the land and had to work for its lord." },
+    { "word": "shogun", "meaning": "The military commander who held the real power in Japan from the 1190s on, for most of the time until 1868." },
+    { "word": "samurai", "meaning": "A Japanese warrior who served a lord." },
+    { "word": "guild", "meaning": "A group of people in one craft who set its rules, trained the young and checked quality." }
+  ],
+  "prerequisites": ["g7-h01-l02"],
+  "checks": [
+    {
+      "id": "g7-h01-l03-c1",
+      "prompt": "Say: 'It's the year 1250 and you live in a village in France. Tell me one way the lord shapes your life, one way the church does, and one way a guild in the town does.'",
+      "lookFor": "Such as: the lord takes days of work and settles quarrels; the church marks births, helps the poor and takes a tenth of the harvest; the guild decides who can learn and practice a craft.",
+      "ifNotYet": "Make the table again with rows for government, religion and work, and columns for gave and took. Fill in one row a day.",
+      "standards": ["D2.Civ.6.6-8"],
+      "milestone": "Describes how political, religious and economic groups shape people's lives."
+    },
+    {
+      "id": "g7-h01-l03-c2",
+      "prompt": "Say: 'Feudal Japan and feudal Europe were on opposite sides of the world. Tell me one thing they shared and one thing that was different. Use the land, religion or government to explain why.'",
+      "lookFor": "Both rewarded mounted fighters with land or its income. A difference comes with a reason, such as rice paddies in a mountainous, rainy land, or oaths on Christian relics.",
+      "ifNotYet": "Lay the two loops down again with only six cards. For each one ask 'What about this place made it so?'",
+      "standards": ["D2.Geo.5.6-8"],
+      "milestone": "Compares two places using both culture and environment."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-h01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Feudal Europe and Japan",
+        "instructions_parent": "Put the loops, the cards and the passage away first. Your child writes from memory. In 4, look for two facts in each part. In 5, look for a help and a limit. In 8, any bargain is fine if both sides give something.",
+        "items": [
+          { "type": "problem", "text": "In a feudal bargain, what does the lord give, and what does the vassal give?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "How was a serf's life different from an enslaved person's, and what freedoms did a serf still not have?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Who held the real power in Japan after 1192, and who reigned?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Draw two overlapping circles for Europe and Japan. Put at least two facts in each of the three parts.", "answer": "space", "space": 2.8 },
+          { "type": "problem", "text": "Choose one: the church or temple, or the guild. Say one way it helped ordinary people and one way it limited them.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "How did mountains and rice make a Japanese estate different from a European one?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why did Suenaga need the shogun to *know* about his bravery?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A group settles on an empty planet with rich farmland, no money and some dangerous neighbors. Predict what kind of bargain might grow there, and give one way they could protect the farmers from it.", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "You rule a valley with good land, no money and raiders on the way. How will you get people to defend it?", "show": [{ "text": "land" }, { "text": "loyalty" }] },
+      {
+        "type": "choose",
+        "say": "Why did lords give fighters land instead of wages?",
+        "options": [{ "text": "Land was worthless" }, { "text": "Fighters didn't like money" }, { "text": "They had plenty of land and little cash" }],
+        "answer": 2,
+        "hints": ["What did a lord have a lot of?", "Horses and armor are costly. What could pay for them year after year?"]
+      },
+      {
+        "type": "sort",
+        "say": "Feudal Europe or feudal Japan?",
+        "bins": [{ "text": "Europe" }, { "text": "Japan" }],
+        "items": [
+          { "text": "a shogun gives the orders", "bin": 1 },
+          { "text": "the pope stands up to kings", "bin": 0 },
+          { "text": "rice in flooded fields", "bin": 1 },
+          { "text": "oaths sworn on saints' relics", "bin": 0 }
+        ],
+        "hints": ["Which place was Christian?", "One place had an emperor who reigned while a general ruled."]
+      },
+      {
+        "type": "choose",
+        "say": "Which was true of a serf?",
+        "options": [{ "text": "They could not leave without permission" }, { "text": "They were free to move to a city" }, { "text": "They owned the lord's fields" }],
+        "answer": 0,
+        "hints": ["Who decided where a serf lived and worked?", "Serfs were bound to something. What was it?"]
+      },
+      {
+        "type": "place",
+        "say": "Who would you turn to? Put each need with the group that dealt with it.",
+        "items": [{ "text": "A neighbor took my field" }, { "text": "I want to bury my father" }, { "text": "I want to learn to make shoes" }],
+        "spots": [{ "text": "the guild" }, { "text": "the lord's court" }, { "text": "the church or temple" }],
+        "answer": [1, 2, 0],
+        "hints": ["Which group judged quarrels?", "Guilds were about crafts. Religious houses were about birth, death and prayer."]
+      },
+      {
+        "type": "choose",
+        "say": "Japan and Europe had similar bargains but no contact. What is the best explanation?",
+        "options": [{ "text": "One of them must have copied" }, { "text": "Both faced similar problems" }, { "text": "It was only luck" }],
+        "answer": 1,
+        "hints": ["What did rulers in both places lack?", "Two people who never met can both think of an umbrella. Why?"]
+      },
+      {
+        "type": "choose",
+        "say": "The shogun has no new land left to give to his fighters. What is likely to happen?",
+        "options": [{ "text": "Their loyalty weakens" }, { "text": "They pay him instead" }, { "text": "Nothing changes" }],
+        "answer": 0,
+        "hints": ["What was the fighters' side of the bargain in return for?", "If one side stops paying, how long does the other keep its promise?"]
+      },
+      { "type": "done", "say": "You can compare two feudal worlds and say why they were alike.", "offscreen": "Find a promise in your own life where each side gives something. Is it a fair one?" }
+    ]
+  }
+}

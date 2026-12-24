@@ -1,0 +1,154 @@
+{
+  "id": "g2-m06-l01",
+  "order": 1,
+  "title": "Measure with a ruler",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.MD.A.1", "MP5"],
+  "objective": "Your child measures things with a ruler in inches and in centimeters: they line up one end of the object with the 0 mark, read the number where the object ends, and say the length with its unit (the crayon is 4 inches long). They measure to the nearest whole unit, and they see that a ruler is just equal units laid end to end with no gaps, like the paper clips of grade 1.",
+  "objectiveChild": "I can measure with a ruler: start at 0, read the end and say the unit.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A 12-inch ruler with inches on one edge and centimeters on the other",
+    "About 15 paper clips of the same size",
+    "A strip of thin card about 12 inches long and 2 inches wide",
+    "A crayon",
+    "A pencil",
+    "A spoon",
+    "A toy car",
+    "A book",
+    "Paper",
+    "8 small slips of paper and a cup",
+    "Sticky notes"
+  ],
+  "vocabulary": [
+    {"word": "ruler", "meaning": "A strip with equal units marked on it, all lined up end to end, for measuring."},
+    {"word": "inch", "meaning": "A small unit of length. Many rulers are 12 inches long."},
+    {"word": "centimeter", "meaning": "A smaller unit of length than an inch. About 2 and a half centimeters make 1 inch."},
+    {"word": "length", "meaning": "How long something is from one end to the other."},
+    {"word": "zero mark", "meaning": "The line on a ruler where measuring starts."}
+  ],
+  "prerequisites": ["g1-m05-l03"],
+  "checks": [
+    {
+      "id": "g2-m06-l01-c1",
+      "prompt": "Hand your child a crayon and a ruler. Say: 'How long is this crayon in inches? Show me how you measured.'",
+      "lookFor": "One end of the crayon on the 0 mark, the number read at the other end, and the length said with its unit, such as 'about 4 inches'.",
+      "ifNotYet": "Lay paper clips along the crayon first, then lay the ruler beside the clips. 'The ruler's inches are like clips already lined up. Where does the first one start?' Measure one thing a day this way for a week.",
+      "standards": ["2.MD.A.1"],
+      "milestone": "All checks right on one day, with the unit said every time."
+    },
+    {
+      "id": "g2-m06-l01-c2",
+      "prompt": "Lay a pencil on the ruler so it starts at the 1-inch mark and ends at the 7-inch mark. Say: 'Teddy says this pencil is 7 inches long. Is Teddy right? How do you know?'",
+      "lookFor": "No, it is 6 inches, because it starts at 1, not 0. Your child slides it to 0 to check, or counts the 6 inch spaces from 1 to 7.",
+      "ifNotYet": "Count the spaces between marks with a finger, one jump at a time, from where the pencil starts to where it ends. Then slide the pencil to 0 and read again.",
+      "standards": ["2.MD.A.1"],
+      "milestone": "All checks right on one day, with the unit said every time."
+    },
+    {
+      "id": "g2-m06-l01-c3",
+      "prompt": "Give your child a spoon. Say: 'Measure this spoon in centimeters, to the nearest centimeter.'",
+      "lookFor": "The centimeter edge of the ruler is used, the spoon starts at 0, and the length is the whole number of centimeters closest to the end, said with the unit.",
+      "ifNotYet": "Point to the two numbers on either side of the end. 'Is the end closer to this one or that one?' Practice with 3 things a day that end between two marks.",
+      "standards": ["2.MD.A.1"],
+      "milestone": "All checks right on one day, with the unit said every time."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m06-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Measure with a ruler",
+        "instructions_parent": "Have a real ruler with inches and centimeters and a crayon on hand for problems 1, 2 and 9. For the pictures, your child reads where the object starts and ends; on the number lines the two dots are the start and the end. Every answer needs a unit.",
+        "items": [
+          {"type": "problem", "text": "Measure a crayon in inches. How long is it?", "answer": "box", "box_width": 2.4},
+          {"type": "problem", "text": "Measure the same crayon in centimeters. How long is it?", "answer": "box", "box_width": 2.4},
+          {"type": "problem", "text": "A hair ribbon starts at 0 and ends at the 5-inch mark. How long is the ribbon?", "answer": "box", "box_width": 1.8, "visual": {"kind": "ruler", "length": 5, "unit": "in"}},
+          {"type": "problem", "text": "A twig from the yard starts at the 0 and ends between the 3 and the 4, closer to the 3. About how long is it?", "answer": "box", "box_width": 1.8, "visual": {"kind": "ruler", "length": 3.3, "unit": "in"}},
+          {"type": "problem", "text": "Kofi's pencil starts at the 1 and ends at the 7. How long is Kofi's pencil?", "answer": "box", "box_width": 1.8, "visual": {"kind": "number-line", "from": 0, "to": 8, "step": 1, "labels": "all", "marks": [1, 7]}},
+          {"type": "problem", "text": "Mei found a shell at the beach. It starts at the 2-centimeter mark and ends at the 11-centimeter mark. How long is the shell?", "answer": "box", "box_width": 1.8, "visual": {"kind": "number-line", "from": 0, "to": 12, "step": 1, "labels": "all", "marks": [2, 11]}},
+          {"type": "problem", "text": "Omar says, \"My eraser is 3.\" What is missing from Omar's answer?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A toy car starts at the 4 and ends at the 9 on an inch ruler. Wanjiru says it is 9 inches long. Is Wanjiru right? Why?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Use the ruler to draw a line exactly 5 inches long. Then draw a line 10 centimeters long. Which line is longer? ___", "answer": "space", "space": 1.0},
+          {"type": "problem", "text": "An earthworm on the sidewalk stretches from the 3 to the 10 on a centimeter ruler. How long is the worm?", "answer": "box", "box_width": 1.8, "visual": {"kind": "number-line", "from": 0, "to": 12, "step": 1, "labels": "all", "marks": [3, 10]}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "A ruler is equal units lined up end to end. Start at 0. Read the number at the end. Say the unit.", "show": [{"text": "start at 0"}, {"text": "read the end"}, {"text": "say the unit"}]},
+      {
+        "type": "choose",
+        "say": "A crayon starts at 0 on an inch ruler and ends at the 4. How long is the crayon?",
+        "options": [{"text": "5 inches"}, {"text": "4 centimeters"}, {"text": "4 inches"}],
+        "answer": 2,
+        "hints": [
+          "Where does the crayon start? Where does it end?",
+          "The ruler is marked in inches. Which number is right at the end, and which unit goes with it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A spoon starts at the 2 on a ruler and ends at the 8. How long is the spoon?",
+        "options": [{"text": "8 inches"}, {"text": "6 inches"}, {"text": "10 inches"}],
+        "answer": 1,
+        "hints": [
+          "Did the spoon start at the zero mark?",
+          "Count the inch spaces from the 2 to the 8, one jump at a time."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A key starts at the 3-inch mark and ends at the 7-inch mark. How many inches long is the key?",
+        "a": 7,
+        "b": 3,
+        "op": "-",
+        "options": [4, 7, 10],
+        "answer": 4,
+        "hints": [
+          "The key did not start at 0. Where did it start?",
+          "Count the spaces from 3 up to 7, or take 3 from 7."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ana is about to measure a pencil with a ruler. What should she do first?",
+        "options": [{"text": "Line up one end with the 0 mark"}, {"text": "Leave a gap before the 0"}, {"text": "Start the pencil at the 1"}],
+        "answer": 0,
+        "hints": [
+          "Where do the inches on a ruler start counting from?",
+          "If the pencil starts somewhere else, will the number at the end tell its length?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A leaf starts at 0 and ends between the 5 and the 6, much closer to the 6. About how long is the leaf, to the nearest inch?",
+        "options": [{"text": "about 5 inches"}, {"text": "about 6 inches"}, {"text": "about 11 inches"}],
+        "answer": 1,
+        "hints": [
+          "The end is between two marks. Which two?",
+          "Nearest means the mark the end is closer to. Which mark is that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Look at both edges of a ruler. Which unit is shorter?",
+        "options": [{"text": "1 centimeter"}, {"text": "1 inch"}],
+        "answer": 0,
+        "hints": [
+          "On which edge are the marks closer together?",
+          "The centimeter edge has more marks in the same space. Are those spaces big or small?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You measured with a ruler: start at 0, read the end, say the unit.",
+        "offscreen": "Measure 3 things in your room in inches and write each length with its unit."
+      }
+    ]
+  }
+}

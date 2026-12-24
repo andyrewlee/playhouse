@@ -1,0 +1,190 @@
+{
+  "id": "g8-w02-l01",
+  "order": 1,
+  "title": "Point of view, context and events that unfold naturally and logically",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.8.3.a", "W.8.5"],
+  "objective": "Your child plans a narrative before drafting it. The plan sets up a context the reader can step into, chooses a point of view and a narrator on purpose, including whether the narrator tells it in the moment or looks back from later, and organizes events so each one unfolds naturally and logically from a cause already set up or a character's choice while the stakes rise. Your child then tries a new approach by writing the opening two ways and choosing one for the reader.",
+  "objectiveChild": "I can plan a narrative that engages and orients my reader, choose a point of view and a narrator's distance on purpose, organize events that unfold naturally and raise the stakes, and try a new approach to my opening.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The model story Swarm in this lesson, printed in large type",
+    "A house key",
+    "A phone",
+    "Sticky notes",
+    "8 index cards",
+    "A kitchen timer",
+    "A sheet of paper with a story arc drawn on it",
+    "3 colored pencils",
+    "Lined paper",
+    "A pencil",
+    "A folder for the unit's writing",
+    "Dried beans"
+  ],
+  "vocabulary": [
+    {"word": "context", "meaning": "The situation around a story's events: the place, the time, the people, what led up to now and what the main character wants."},
+    {"word": "point of view", "meaning": "The window the reader looks through: whose eyes the story is told through, which decides what the reader can and can't know."},
+    {"word": "narrative distance", "meaning": "How far from the events the narrator is when telling them: right in the moment, or looking back from later."},
+    {"word": "looking-back narrator", "meaning": "A narrator who tells a story after it is over, knows how it turned out and can reflect on what it meant."},
+    {"word": "stakes", "meaning": "What a character could win or lose; rising stakes mean each event makes the problem bigger or more urgent."},
+    {"word": "setup and payoff", "meaning": "A detail placed early (the setup) that matters later (the payoff), so a later event feels earned instead of lucky."}
+  ],
+  "prerequisites": ["g7-w02-l01"],
+  "checks": [
+    {
+      "id": "g8-w02-l01-c1",
+      "prompt": "Say: 'An eighth grader is in charge of the school's recycling drive, and on collection morning the truck driver calls to say the truck won't come until next week. Plan a narrative about it on a story arc. Choose a point of view and a distance, in the moment or looking back, and tell me why. Name the characters, say what the main character wants and fears, name the clock, plan at least three events that raise the stakes and come from causes or choices, and plant two setups that pay off later.'",
+      "lookFor": "A context (who, where, when, what is going on), a want and a fear, a point of view and distance chosen with a reason (such as 'first person looking back, so the narrator can admit they had ignored the driver's earlier email'), named characters, a real clock (such as bins that must be cleared before the gym is needed at noon), at least three events joined by so, but, because or therefore that raise the stakes, and two setups that pay off without luck.",
+      "ifNotYet": "Plan out loud first, one question at a time: 'Who is there? What do they want? What are they afraid of? What goes wrong? What happens if they wait? What do they choose to do first? Therefore what happens? But what gets in the way?' Write each answer on a sticky note on the arc. Then ask 'Is your narrator telling this while it happens or later? What does that let them say?' Try again the next day.",
+      "standards": ["W.8.3.a", "W.8.5"],
+      "milestone": "Plans a whole narrative with a context, a point of view and distance chosen on purpose, a clock, setups and events that unfold naturally and raise the stakes, without help."
+    },
+    {
+      "id": "g8-w02-l01-c2",
+      "prompt": "Read aloud: 'Point of view: first person, in the moment. I grip the handlebars and look down the hill. My stomach drops. This was the day I would finally learn that my cousin had loosened the brakes as a joke.' Ask: 'Where does the point of view slip? Fix it so the narrator stays in the moment, and say what the fix does for the reader.'",
+      "lookFor": "Your child names the last sentence, explains that a narrator in the moment can't know what they 'would finally learn', and rewrites it as something the narrator notices right now (such as 'When I squeeze the brake, the lever slaps all the way to the grip.'), explaining that the reader now discovers the problem at the same moment as the narrator.",
+      "ifNotYet": "Point to each sentence and ask 'Could the narrator know this right now, at the top of the hill?' When you reach the last sentence, ask 'How could the narrator find out, right in the moment? What would they feel or see?' Try the fix together, then try another passage the next day.",
+      "standards": ["W.8.3.a"],
+      "milestone": "Finds a slip in narrative distance, explains it and fixes it so the narrator stays consistent."
+    },
+    {
+      "id": "g8-w02-l01-c3",
+      "prompt": "Say: 'Write the opening paragraph of your story two different ways. Change the approach each time: change the distance, change the narrator, or start in the middle of the trouble. Read both to me.' Then ask: 'What does each opening tell the reader about the context? Which one will you keep for your reader, and why? What does the other one do better, and can you keep that part?'",
+      "lookFor": "Two genuinely different openings that each engage the reader and orient them (who, where, when, what is going on), a choice with a reason that names the effect on the reader, and one strength of the other version that your child plans to keep, such as 'The in-the-moment one, because the generator dying in the first line grabs you, but I'll move my brother's warning from the other version into paragraph two.'",
+      "ifNotYet": "Show the real opening of Swarm and the in-the-moment opening from Step 5 side by side. Your child points to where the reader learns who, where, when and what is going on in each, and what each version gives up. Then try just the first sentence of each new approach.",
+      "standards": ["W.8.5", "W.8.3.a"],
+      "milestone": "Writes an opening two different ways and chooses one with a reason about the reader, with only the guidance the standard expects."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-w02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Point of view, context and events that unfold naturally and logically",
+        "instructions_parent": "Your child works through the page and writes each answer on the lines. Read any item aloud if it helps. For item 9, your child fills the plan chart in short notes; item 10 uses that plan.",
+        "items": [
+          {"type": "problem", "text": "What are the two parts of point of view in this lesson? Say what each one decides.", "answer": "lines", "lines": 3},
+          {"type": "choice", "text": "In the moment or looking back? \"Years later, I would learn that the coach had already picked the team before tryouts even started.\"", "choices": ["In the moment", "Looking back"]},
+          {"type": "choice", "text": "In the moment or looking back? \"The bus doors fold shut. I still don't see Wiremu anywhere, and my phone says 7:41.\"", "choices": ["In the moment", "Looking back"]},
+          {"type": "choice", "text": "Which opening engages and orients the reader better?", "choices": ["(a) \"I want to tell you about the time I got lost, which was a very scary experience for me.\"", "(b) \"Two stops past the aquarium, I realized the subway map in my pocket was for a different city, and the train was still speeding north.\""]},
+          {"type": "problem", "text": "Join these events with so, but, because or therefore, and name the clock: \"Imani's band is supposed to play at the school dance at 8:00. At 7:15, the drummer texts that he's sick. Imani's little brother knows every song. He has never played in front of anyone.\"", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Find the event that doesn't unfold naturally, and fix it: \"Problem: Ravi's model rocket keeps tipping over on the launch pad. Event 1: Ravi notices one fin is glued on crooked. Event 2: A rainbow appears over the park. Event 3: Ravi re-glues the fin using a paper guide and tests the rocket again.\"", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "This event solves the problem with luck: \"Mara has lost the key to her bike lock and the library is closing in ten minutes. Suddenly a stranger walks by with bolt cutters.\" Plant something earlier that makes a solution believable, or rewrite it so Mara's own choice solves it.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Two friends each secretly plan to quit their after-school job. Should one friend tell it looking back, in first person, or should it be third person omniscient? Choose and explain in two sentences what the reader would and wouldn't know.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Plan a story from this idea: \"An eighth grader babysits twin four-year-olds for the first time.\" Write the point of view and distance and why, the want and fear, the clock, three linked events that raise the stakes, two setups with their payoffs, and one fact to check.", "answer": "none", "visual": {"kind": "table", "rows": [["Point of view and distance, and why", "                                              "], ["Want and fear", ""], ["The clock", ""], ["Event 1", ""], ["Event 2 (so, but, because, therefore)", ""], ["Event 3 (so, but, because, therefore)", ""], ["Setup 1 and its payoff", ""], ["Setup 2 and its payoff", ""], ["One fact to check", ""]], "header": false, "size": 15}},
+          {"type": "problem", "text": "Write the opening of your plan from item 9 two different ways, changing either the distance or the narrator. Circle the one you would keep and write one sentence explaining what it does for the reader.", "answer": "lines", "lines": 7}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Swarm together before this game. Your child picks an opening that engages and orients the reader, sorts passages by window and distance, puts Kai's events in a logical order, finds the setup that makes Kai's calm believable, spots an event that doesn't unfold naturally and picks a real new approach.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A strong narrative opening sets up a context and a point of view. The reader knows who, where, when and what is going on, whose window they are looking through, and whether the narrator is telling it in the moment or looking back.",
+        "show": {"text": "Context: who, where, when, what's wrong, what they want. Point of view: whose window, and from how far away?"}
+      },
+      {
+        "type": "choose",
+        "say": "Which opening both engages and orients the reader?",
+        "options": [
+          {"text": "Friendship is one of the most important things in life, and this story will show why."},
+          {"text": "There was once a girl, and one day she went somewhere and had a big problem."},
+          {"text": "Ten minutes before the regional spelling bee, in a hallway that smelled like floor wax, my best friend told me she had quit and I would be going on alone."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Orienting means telling who, where, when and what is going on. Which opening tells all of that?",
+          "Which opening drops the reader into a problem with a real person in a real place, with time running out?"
+        ],
+        "praise": "Yes! We know who, where and when (the hallway, ten minutes before the bee) and what just went wrong, and the clock is already ticking."
+      },
+      {
+        "type": "sort",
+        "say": "Whose window, and from how far away? Sort each passage.",
+        "bins": [{"text": "First person, in the moment"}, {"text": "First person, looking back"}, {"text": "Third person limited"}],
+        "items": [
+          {"text": "The whistle blows. I can't feel my legs, and the ball is already coming at me.", "bin": 0},
+          {"text": "My phone buzzes again. It's Mom, and I still haven't told her where I am.", "bin": 0},
+          {"text": "I was twelve, and I believed the coach when he said nobody would remember the game.", "bin": 1},
+          {"text": "Years later, I still can't drive past that bridge without thinking about the canoe.", "bin": 1},
+          {"text": "Kai held the branch with both hands. One hard shake, Kai thought. Don't swat.", "bin": 2},
+          {"text": "Priya stared at the empty stage and wondered if anyone in the audience could hear her heart.", "bin": 2}
+        ],
+        "hints": [
+          "First person uses I outside of quotation marks. Third person uses names and he, she or they and follows one character's thoughts.",
+          "For first person, look for clues about when the narrator is telling it. Present tense and no hindsight means in the moment. Words like 'I was twelve' or 'years later' mean looking back."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the events of Swarm in an order where each one leads logically to the next.",
+        "items": [
+          {"text": "Nana writes that Hive 2 is crowded and she will add a box on Saturday."},
+          {"text": "With Nana in town, the crowded hive swarms and the bees cluster on the plum tree."},
+          {"text": "Nana doesn't answer, and Mr. Dale threatens to spray the bees."},
+          {"text": "Kai sets the spare box under the branch and shakes it."},
+          {"text": "Fanning bees signal that the queen is in, and the swarm marches into the box."}
+        ],
+        "hints": [
+          "Which event explains why the bees swarm in the first place?",
+          "Each event happens because of the one before. What has to happen before Kai can shake the branch?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In Swarm, which early detail is set up so that Kai standing still in the cloud of bees feels earned, not lucky?",
+        "options": [
+          {"text": "Nana says the bees can tell when you're scared, because scared people swat."},
+          {"text": "Nana keeps three white hives at the bottom of her garden."},
+          {"text": "Mr. Dale's grandkids are coming at five."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Which early detail is about how to act around bees?",
+          "When Kai makes the choice not to swat, which line from the first morning is Kai remembering?"
+        ],
+        "praise": "Right. Nana's warning about swatting is planted on the first morning, so when Kai stands still, the reader sees a choice, not luck."
+      },
+      {
+        "type": "choose",
+        "say": "Problem: Lena has to finish recording her history podcast by Friday, but her laptop microphone makes every word sound hollow. Which event does NOT unfold naturally?",
+        "options": [
+          {"text": "Lena records in her closet full of winter coats, because her cousin once said soft things soak up echoes."},
+          {"text": "Lena's neighbor adopts a new puppy."},
+          {"text": "But the closet recording picks up the furnace, so Lena has to finish before it turns on at six."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Put so, but, because or therefore in front of each event. Which one has nothing to do with the hollow sound?",
+          "Does the puppy come from a choice about the podcast, or does it raise the stakes for Lena?"
+        ],
+        "praise": "Yes. The puppy isn't caused by the problem, doesn't come from a choice about it and doesn't change the stakes, so it doesn't belong in this chain."
+      },
+      {
+        "type": "choose",
+        "say": "Your writing partner says your opening explains too much and there's no suspense left. Which choice is trying a new approach?",
+        "options": [
+          {"text": "Fix the spelling in the first paragraph."},
+          {"text": "Retell the opening in the moment, so the narrator doesn't know yet how it ends."},
+          {"text": "Change the font to something that looks more exciting."}
+        ],
+        "answer": 1,
+        "hints": [
+          "A new approach changes how the writing works for the reader, not just how it looks. Which choice does that?",
+          "Which choice changes what the narrator knows while telling the story?"
+        ],
+        "praise": "Yes. Moving the narrator into the moment is a whole new approach, and it answers your partner's worry: the narrator can't give away what they don't know yet."
+      },
+      {
+        "type": "done",
+        "say": "You planned like a real narrative writer!",
+        "offscreen": "Tell a grown-up your story plan using so, but, because and therefore, name your point of view and distance and why, and name your clock."
+      }
+    ]
+  }
+}

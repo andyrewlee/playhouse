@@ -1,0 +1,155 @@
+{
+  "id": "g6-l02-l02",
+  "order": 2,
+  "title": "Greek and Latin affixes and roots",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.6.4.b"],
+  "objective": "Your child uses common Greek and Latin roots, prefixes and suffixes as clues to a word's meaning. They learn root families (audience, auditory, audible), notice how a prefix changes the meaning and a suffix changes the job, build the meaning of long science and history words from their parts, and check the result against the sentence, because a prefix such as in- does not always mean not.",
+  "objectiveChild": "I can use Greek and Latin roots, prefixes and suffixes to work out what a word means, and check that the meaning fits.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Index cards in three colors, or white cards and three colored markers",
+    "Paper strips",
+    "Scissors",
+    "A large sheet of paper for a word web",
+    "Paper and a pencil",
+    "A timer",
+    "A student dictionary",
+    "Food boxes, cleaning bottles and medicine labels"
+  ],
+  "vocabulary": [
+    {"word": "root", "meaning": "The main part of a word that carries its core meaning, often from Greek or Latin, such as aud (hear) or spect (look)."},
+    {"word": "prefix", "meaning": "A word part added to the front of a root that changes its meaning, such as re- (again) or inter- (between)."},
+    {"word": "suffix", "meaning": "A word part added to the end that often changes the word's job, such as -ion (making a noun) or -ible (can be)."},
+    {"word": "affix", "meaning": "A prefix or a suffix: any part fixed to the front or end of a root."},
+    {"word": "word family", "meaning": "A group of words that share a root and so share part of their meaning, such as audience, audio and audible."},
+    {"word": "auditory", "meaning": "Having to do with hearing."}
+  ],
+  "prerequisites": ["g6-l02-l01"],
+  "checks": [
+    {
+      "id": "g6-l02-l02-c1",
+      "prompt": "Say: 'Audience, auditory, audible and audition all share one root. What is the root, and what does it mean? Now tell me what each word means.'",
+      "lookFor": "Aud, meaning hear. An audience is a group that listens or watches; auditory means having to do with hearing; audible means loud enough to be heard; an audition is a tryout where someone listens to you perform.",
+      "ifNotYet": "Write the four words in a column and have your child circle the same letters in each. Ask, 'What do all four have to do with your ears?' Then make one word web for spect (look) together.",
+      "standards": ["L.6.4.b"],
+      "milestone": "Secure: the root and its meaning, and at least three of the four words explained, with no hint."
+    },
+    {
+      "id": "g6-l02-l02-c2",
+      "prompt": "Say: 'Rupt means break, e- means out, and dis- means apart. What happens when a volcano erupts? What is a disruption in a class?'",
+      "lookFor": "When a volcano erupts, lava and gas break out of it. A disruption is something that breaks a class apart, such as a loud noise that stops the lesson. Your child uses each part's meaning.",
+      "ifNotYet": "Split erupt into e- and rupt on paper and ask, 'Break, out. Put them together.' Then do the same with interrupt (inter- means between).",
+      "standards": ["L.6.4.b"],
+      "milestone": "Secure: both words explained from their parts, with no hint."
+    },
+    {
+      "id": "g6-l02-l02-c3",
+      "prompt": "Say: 'In- often means not. Does invaluable mean not valuable? Read this and decide: Grandma's advice was invaluable; it helped me through my first week at the new school.'",
+      "lookFor": "No. Invaluable means so valuable that you can't put a value on it. The sentence shows the advice helped a lot, so not valuable doesn't fit. Your child explains that word parts give a guess that must be checked against the sentence.",
+      "ifNotYet": "Ask, 'Did the advice help or not? Does not valuable fit that?' Then look up invaluable together in a dictionary and read the meaning aloud.",
+      "standards": ["L.6.4.b"],
+      "milestone": "Secure: the right meaning, with the sentence used as the check, with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-l02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Greek and Latin affixes and roots",
+        "instructions_parent": "Read each item aloud with your child. Your child splits each word, names the meaning of each part, then writes the meaning of the whole word.",
+        "items": [
+          {"type": "problem", "text": "Kofi's weather app predicts rain for Saturday. Dict means say and pre- means before. What does predict mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Struct means build. What does a construction crew do, and what is the structure they finish?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Ingrid holds a magnet over a pile of paperclips, and it attracts them. Tract means pull and at- means toward. What does attract mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Vis means see. Is a ghost in a story usually visible or invisible? What do the two words mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Bio means life and graph means write. What is a biography? What is an autobiography (auto- means self)?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Tele- means far and scope means look at. What does a telescope do?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Lucía's family rode a subterranean train across the city. Sub- means under and terr means earth. Where does the train run?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Bene means good and -fit comes from a Latin word for make or do. What is one benefit of riding a bike to school?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The word hydrant has hydr (water). Name another hydr word and say what it means.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Read: \"My answer to the riddle was incorrect, so I tried again.\" Split incorrect, give its meaning, and check that the meaning fits the sentence.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Many English words are built from Greek and Latin parts. Find the root, then the prefix and the suffix, put their meanings together, and check it in the sentence.", "show": {"text": "aud = hear: audience, auditory, audible. spect = look. port = carry. rupt = break. graph = write. chron = time. -ible = can be. -ion = the act of. -ist = one who."}},
+      {
+        "type": "choose",
+        "say": "Aud means hear, and the suffix -ible means can be. What does audible mean?",
+        "options": [{"text": "loud enough to be heard"}, {"text": "easy to see"}, {"text": "full of music"}],
+        "answer": 0,
+        "hints": ["Start with the root. What does aud have to do with?", "Can be plus heard. Put the two parts together."],
+        "praise": "Yes. Can be heard: audible. You put the root and the suffix together."
+      },
+      {
+        "type": "choose",
+        "say": "Spect means look, and intro- means inward. After losing the championship, the team captain became introspective. What does introspective mean?",
+        "options": [{"text": "looking inward at your own thoughts and feelings"}, {"text": "inspecting the other team's players"}, {"text": "unable to see clearly"}],
+        "answer": 0,
+        "hints": ["Spect is about looking. Intro- tells which way the looking goes. Which way?", "Looking inward, after a loss. What would the captain be looking at?"],
+        "praise": "Right. Looking inward, at your own thoughts."
+      },
+      {
+        "type": "sort",
+        "say": "Sort each word by the meaning of its root.",
+        "bins": [{"text": "carry (port)"}, {"text": "write (scrib, script, graph)"}, {"text": "break (rupt)"}],
+        "items": [
+          {"text": "transport", "bin": 0},
+          {"text": "portable", "bin": 0},
+          {"text": "inscription", "bin": 1},
+          {"text": "autograph", "bin": 1},
+          {"text": "erupt", "bin": 2},
+          {"text": "interrupt", "bin": 2}
+        ],
+        "hints": ["Find the root letters inside each word: port, scrip, graph or rupt.", "Ins-crip-tion has scrip in the middle, and auto-graph ends with graph. Where does writing go?"],
+        "praise": "Great sorting. You found the root hiding inside longer words."
+      },
+      {
+        "type": "choose",
+        "say": "Geo means earth, -logy means the study of, and -ist means one who. Which word names a person who studies the earth's rocks and layers?",
+        "options": [{"text": "geography"}, {"text": "biologist"}, {"text": "geologist"}],
+        "answer": 2,
+        "hints": ["You need geo for earth. Which choices start with geo?", "You want a person, so look for the suffix that means one who."],
+        "praise": "Yes. Geo plus logy plus ist: one who studies the earth."
+      },
+      {
+        "type": "order",
+        "say": "Put the parts of the word transportation in order.",
+        "items": [{"text": "trans- (across)"}, {"text": "port (carry)"}, {"text": "-ation (the act of)"}],
+        "hints": ["Say the word slowly: trans, port, ation. Which part comes first?", "The suffix always goes last. What sits between the prefix and the suffix?"],
+        "praise": "Right. The act of carrying across: transportation."
+      },
+      {
+        "type": "choose",
+        "say": "The volunteers' help was invaluable; we could never have finished the playground without them. What does invaluable mean here?",
+        "options": [{"text": "worth nothing at all"}, {"text": "worth more than anyone could measure"}, {"text": "not finished yet"}],
+        "answer": 1,
+        "hints": ["In- often means not, but check the sentence. Did the help matter?", "They could never have finished without it. Would help like that be worth nothing?"],
+        "praise": "Yes. You checked the parts against the sentence. In- doesn't always mean not."
+      },
+      {
+        "type": "choose",
+        "say": "Mal means bad. When the dishwasher had a malfunction, water spilled across the kitchen floor. What is a malfunction?",
+        "options": [{"text": "a new setting that works faster"}, {"text": "a failure to work the right way"}, {"text": "a kind of soap"}],
+        "answer": 1,
+        "hints": ["Mal means bad. A function is the job something does. What is a bad function?", "Water spilled on the floor. Did the dishwasher do its job well?"],
+        "praise": "Right. A bad function: the machine didn't work the right way."
+      },
+      {
+        "type": "choose",
+        "say": "Chron means time and syn- means together. The swimmers synchronize their kicks. What does synchronize mean?",
+        "options": [{"text": "make things happen at the same time"}, {"text": "move very slowly"}, {"text": "write down a list"}],
+        "answer": 0,
+        "hints": ["Find the two parts: syn and chron. What does each mean?", "Together plus time. What would the swimmers do with their kicks?"],
+        "praise": "Yes. Together in time: synchronize."
+      },
+      {"type": "done", "say": "You took long words apart and put their meanings back together!", "offscreen": "Pick one root, like spect, port or graph. List as many words with it as you can find in five minutes, then check two of them in the dictionary."}
+    ]
+  }
+}

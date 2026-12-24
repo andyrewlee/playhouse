@@ -1,0 +1,134 @@
+{
+  "id": "g2-f02-l06",
+  "order": 6,
+  "title": "Tricky words for second grade",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.2.3.f"],
+  "objective": "Your child learns to recognize and read ten common second grade words that are irregularly spelled: could, would, should, does, been, friend, again, because, once and laugh. Your child sounds out the regular part of each word, learns the tricky part by heart, and reads the words in a short story that also uses the prefixes, suffixes and two-sound spellings from this unit.",
+  "objectiveChild": "I can read tricky words like could, friend and because without sounding them out.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A sheet of paper with Grandma's rained-on note written on it",
+    "10 index cards, one for each tricky word: could, would, should, does, been, friend, again, because, once, laugh",
+    "8 index cards with the first grade tricky words: said, was, of, they, have, come, one, there",
+    "A red crayon or marker for drawing hearts",
+    "The reading passage in this lesson, copied out in big print",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "tricky word", "meaning": "A word with a part that doesn't follow the sound rules, so you learn that part by heart."},
+    {"word": "heart part", "meaning": "The part of a tricky word we learn by heart. We draw a heart over it."}
+  ],
+  "prerequisites": ["g2-f02-l05"],
+  "checks": [
+    {
+      "id": "g2-f02-l06-c1",
+      "prompt": "Show the ten tricky word cards, mixed up: could, would, should, does, been, friend, again, because, once, laugh. 'Read these words to me.'",
+      "lookFor": "Reads 9 or 10 of 10 quickly, without sounding out letter by letter.",
+      "ifNotYet": "Pick the two or three words that were slow. Read them each morning, trace them with a finger while saying them, and use them in a sentence, for a few days.",
+      "standards": ["RF.2.3.f"],
+      "milestone": "Secure: 9 of 10 read within about 3 seconds each."
+    },
+    {
+      "id": "g2-f02-l06-c2",
+      "prompt": "Write: 'My friend laughed again because he could not stop.' 'Read this sentence to me.'",
+      "lookFor": "Reads every word correctly and smoothly, including laughed with its -ed ending.",
+      "ifNotYet": "Read the sentence together, then have your child read it alone. Write a new sentence with two tricky words each day.",
+      "standards": ["RF.2.3.f"],
+      "milestone": "Secure: reads the whole sentence without help."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-f02-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Tricky words for second grade",
+        "instructions_parent": "First your child rereads the story from the lesson. Then they read each word aloud and underline the heart part, the part to know by heart. For 5 to 8, read the start of the line aloud; your child reads only the word in bold. For 9 and 10 they read the sentence aloud and point to the tricky words.",
+        "items": [
+          {"type": "problem", "text": "could", "big": true, "answer": "none"},
+          {"type": "problem", "text": "friend", "big": true, "answer": "none"},
+          {"type": "problem", "text": "does", "big": true, "answer": "none"},
+          {"type": "problem", "text": "again", "big": true, "answer": "none"},
+          {"type": "problem", "text": "Obi has never **been** to the beach", "big": true, "answer": "none"},
+          {"type": "problem", "text": "Lucía's joke made us **laugh**", "big": true, "answer": "none"},
+          {"type": "problem", "text": "Why Obi wore boots: **because** it rained", "big": true, "answer": "none"},
+          {"type": "problem", "text": "The first word of Lucía's story: **Once**", "big": true, "answer": "none"},
+          {"type": "oral", "text": "Obi, would you like to come with my friend?", "big": true},
+          {"type": "oral", "text": "Once, Lucía laughed because the dog should not have been in the bath.", "big": true}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Could is a tricky word. The c and the d follow the rules. The o, u and l say the sound in book. That part we learn by heart.", "show": {"text": "could"}},
+      {
+        "type": "choose",
+        "say": "Which word says could?",
+        "options": [{"text": "cold"}, {"text": "could"}, {"text": "cloud"}],
+        "answer": 1,
+        "hints": ["Could starts with c and ends with d. All three do. Look at the middle.", "Could has the tricky part o, u, l in the middle."]
+      },
+      {
+        "type": "choose",
+        "say": "Which word has the same tricky part as could?",
+        "options": [{"text": "cold"}, {"text": "cloud"}, {"text": "should"}],
+        "answer": 2,
+        "hints": ["The tricky part in could is o, u, l, d. Look for those four letters at the end.", "Cold has o, l, d and cloud has o, u, d. Which word has all four?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word says friend?",
+        "options": [{"text": "friend"}, {"text": "fried"}, {"text": "find"}],
+        "answer": 0,
+        "hints": ["Friend ends with n and d. Which words end with n, d?", "Friend has the tricky part i, e in the middle, saying short e."]
+      },
+      {
+        "type": "choose",
+        "say": "Which word says does?",
+        "options": [{"text": "dose"}, {"text": "does"}, {"text": "goes"}],
+        "answer": 1,
+        "hints": ["Does starts with d. Which words start with d?", "Does has o, e in the middle, saying /u/, and ends with s."]
+      },
+      {
+        "type": "sort",
+        "say": "Read each word. Does it follow the sound rules, or is it a tricky word?",
+        "bins": [{"text": "Follows the rules"}, {"text": "Tricky word"}],
+        "items": [
+          {"text": "unlock", "bin": 0},
+          {"text": "once", "bin": 1},
+          {"text": "helpful", "bin": 0},
+          {"text": "laugh", "bin": 1},
+          {"text": "city", "bin": 0},
+          {"text": "been", "bin": 1}
+        ],
+        "hints": ["Sound out the word. Does it come out right?", "Laugh would sound like /law/ /g/ /h/ by the rules. Is that how we say it?"]
+      },
+      {
+        "type": "build-word",
+        "say": "Spell laugh. The a and u say short a, and the g and h say /f/.",
+        "word": "laugh",
+        "letters": ["l", "a", "u", "g", "h", "f"],
+        "hints": ["Laugh starts with l, then the tricky a, u.", "The /f/ at the end is spelled with two letters, g and h."]
+      },
+      {
+        "type": "choose",
+        "say": "Read each sentence. Which one is spelled the right way?",
+        "options": [{"text": "My friend could come again."}, {"text": "My frend could come agen."}, {"text": "My friend cud come again."}],
+        "answer": 0,
+        "hints": ["Look at friend in each sentence. It has an i before the e.", "Now check could and again. Could has o, u, l, and again has a, i."]
+      },
+      {
+        "type": "choose",
+        "say": "Which word says once?",
+        "options": [{"text": "one"}, {"text": "ounce"}, {"text": "once"}],
+        "answer": 2,
+        "hints": ["Once starts like one. Which words start with o, n?", "Once ends with c, e, and the c says /s/."]
+      },
+      {"type": "done", "say": "You can read second grade tricky words! Now let's play away from the screen.", "offscreen": "Heart word hide and seek: hide the ten tricky word cards around the room. Your child finds each one and reads it out loud."}
+    ]
+  }
+}

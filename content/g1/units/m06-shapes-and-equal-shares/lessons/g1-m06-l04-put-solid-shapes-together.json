@@ -1,0 +1,150 @@
+{
+  "id": "g1-m06-l04",
+  "order": 4,
+  "title": "Put solid shapes together",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["1.G.A.2", "MP7"],
+  "objective": "Your child names cubes, rectangular prisms, cones and cylinders, puts them together to make a new solid shape (2 cubes in a row make a rectangular prism; a cone on a cylinder makes a rocket), and then builds a bigger shape out of the shape they made.",
+  "objectiveChild": "I can put solid shapes together to build something new.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "8 cube blocks, dice or sugar cubes",
+    "Small boxes, such as a tea box or a toothpaste box",
+    "Cylinders, such as cans, paper towel tubes or a glue stick",
+    "Cones, such as a party hat, an ice cream cone or a paper cone",
+    "A pillowcase",
+    "Tape",
+    "Crayons",
+    "Sticky notes",
+    "20 pennies or dried beans",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "cube", "meaning": "A solid shape with 6 flat faces that are all squares, like a die."},
+    {"word": "rectangular prism", "meaning": "A solid shape with 6 flat faces that are rectangles, like a cereal box."},
+    {"word": "cylinder", "meaning": "A solid shape with two flat circle ends and a curved side, like a can."},
+    {"word": "cone", "meaning": "A solid shape with one flat circle end and a point at the other end, like a party hat."},
+    {"word": "face", "meaning": "A flat side of a solid shape."}
+  ],
+  "prerequisites": ["g1-m06-l03", "k3-m04-l05"],
+  "checks": [
+    {
+      "id": "g1-m06-l04-c1",
+      "prompt": "Give your child 2 cube blocks. Say: 'Put them together in a row. What solid shape did you make?'",
+      "lookFor": "A rectangular prism (a box shape), and your child points to faces that are rectangles, not squares.",
+      "ifNotYet": "Hold the 2 cubes next to a small box. 'Are these the same shape? Count the faces on each.' Then try with 3 cubes in a row.",
+      "standards": ["1.G.A.2"],
+      "milestone": "Both checks right on one day, naming the solids used and the new solid."
+    },
+    {
+      "id": "g1-m06-l04-c2",
+      "prompt": "Say: 'Build a rocket or a tower with a cylinder and a cone. Then add to it to make something new. Tell me every solid shape you used.'",
+      "lookFor": "A cone on top of a cylinder, then more solids added, and each one named correctly.",
+      "ifNotYet": "Play Solid Shape Builders (in this unit's activities) for a few days, naming each piece before it goes on.",
+      "standards": ["1.G.A.2"],
+      "milestone": "Both checks right on one day, naming the solids used and the new solid."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-m06-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Put solid shapes together",
+        "instructions_parent": "Keep blocks, boxes, cans and cones nearby. Read each problem aloud; your child builds or points, then writes or circles the answer. Help with spelling the shape names.",
+        "items": [
+          {"type": "problem", "text": "Chidi rolls a die in a board game. A die is a cube. How many faces does it have?", "answer": "box"},
+          {"type": "problem", "text": "A soup can is a cylinder. What shape are its two flat ends?", "answer": "box", "box_width": 2.2},
+          {"type": "problem", "text": "Leilani wears a party hat at her birthday. What solid shape is the hat?", "answer": "box"},
+          {"type": "problem", "text": "Put 2 cubes in a row. What solid shape do they make?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Chidi puts a cone on top of a paper towel tube. What did Chidi build?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Build a tower from 3 cubes. Build another one just like it. How many cubes did you use?", "answer": "box"},
+          {"type": "problem", "text": "Put your 2 towers side by side, touching. What solid shape is the new block?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which solids have a curved part? Circle them.", "answer": "none", "visual": {"kind": "shapes", "size": 1.15, "shapes": [{"name": "cube", "label": "cube"}, {"name": "cylinder", "label": "cylinder"}, {"name": "cone", "label": "cone"}, {"name": "rectangular-prism", "label": "rectangular prism"}]}},
+          {"type": "problem", "text": "Why is a cone a good shape for the top of a tower?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Build something new from at least 5 solids and name every solid you used.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Solid shapes can go together too. A cone on top of a cylinder makes a rocket.", "show": [{"shape": "cone"}, {"shape": "cylinder"}, {"picture": "rocket"}]},
+      {
+        "type": "choose",
+        "say": "Tap the cube.",
+        "options": [{"shape": "cylinder"}, {"shape": "cube"}, {"shape": "cone"}],
+        "answer": 1,
+        "hints": [
+          "A cube has 6 flat faces, and every face is a square.",
+          "Which shape looks like a die? It has no curved parts."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A rocket is a cone on top of a cylinder. Which shape goes on top?",
+        "options": [{"shape": "cone"}, {"shape": "cube"}, {"shape": "cylinder"}],
+        "answer": 0,
+        "hints": [
+          "The top of a rocket comes to a point.",
+          "Which solid has a point, like a party hat?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Put 2 cubes together in a row. What solid shape do they make?",
+        "options": [{"shape": "cone"}, {"text": "a rectangular prism"}, {"shape": "cylinder"}],
+        "answer": 1,
+        "hints": [
+          "Two cubes in a row make a long box shape. Does it have any curved parts?",
+          "A cereal box is a long box shape with flat faces. What is that shape called?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A castle tower is a cone on top of a tall can shape. Which solid is the bottom part?",
+        "options": [{"shape": "cube"}, {"shape": "cone"}, {"shape": "cylinder"}],
+        "answer": 2,
+        "hints": [
+          "A can has two flat circle ends and a curved side.",
+          "The cone is on top. Which solid looks like a can?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Raj builds a tower from 3 cubes. Then Raj builds a second tower just like it. How many cubes in all?",
+        "a": 3,
+        "b": 3,
+        "op": "+",
+        "options": [5, 6, 7],
+        "answer": 6,
+        "hints": [
+          "One tower is 3 cubes. The second tower is 3 more cubes.",
+          "Start at 3 and count on 3 more: 4, 5 and what?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the solid shapes: flat faces only, or a curved part.",
+        "bins": [{"text": "Flat faces only"}, {"text": "Has a curved part"}],
+        "items": [
+          {"shape": "cube", "bin": 0},
+          {"shape": "cylinder", "bin": 1},
+          {"shape": "cone", "bin": 1},
+          {"picture": "box", "bin": 0}
+        ],
+        "hints": [
+          "Run your finger over each shape in your mind. Does any part bend round?",
+          "A can and a party hat both have a curved part. Which shapes are they?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You put solid shapes together to build new shapes.",
+        "offscreen": "Build a tower, a car or a castle from boxes, cans and blocks. Tell a grown-up each solid shape you used."
+      }
+    ]
+  }
+}

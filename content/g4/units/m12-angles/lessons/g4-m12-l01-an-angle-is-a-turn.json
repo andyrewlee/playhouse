@@ -1,0 +1,141 @@
+{
+  "id": "g4-m12-l01",
+  "order": 1,
+  "title": "An angle is a turn",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.MD.C.5.a", "MP6"],
+  "objective": "Your child learns that an angle is made of two rays that share an endpoint, the vertex, and that we measure an angle by how much of a circle it turns through, with the circle centered at the vertex. They name angles as fractions of a full turn (a quarter turn, a half turn, an eighth of a turn) and learn that a one-degree angle turns through 1/360 of a circle.",
+  "objectiveChild": "I can explain that an angle measures a turn, as a part of a circle centered at its vertex.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Two pencils",
+    "A dinner plate to trace, or a paper plate",
+    "A mug or small bowl to trace",
+    "Paper",
+    "Scissors",
+    "Crayons in three colors",
+    "A ruler",
+    "12 index cards",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "ray", "meaning": "A straight path that starts at a point and goes on forever in one direction."},
+    {"word": "vertex", "meaning": "The point where the two rays of an angle meet."},
+    {"word": "angle", "meaning": "Two rays that share the same starting point. Its size tells how far one ray turns away from the other."},
+    {"word": "full turn", "meaning": "Turning all the way around a circle until you face where you started."},
+    {"word": "one-degree angle", "meaning": "A tiny turn: 1/360 of a full circle."}
+  ],
+  "prerequisites": ["g4-m07-l01"],
+  "checks": [
+    {
+      "id": "g4-m12-l01-c1",
+      "prompt": "Hold two pencils with their ends touching. Open them a quarter turn apart. Say: 'This is an angle. Show me the rays and the vertex. How much of a circle does it turn through?'",
+      "lookFor": "Your child points to the two pencils as the rays and the touching ends as the vertex, and says 'a quarter of a circle' or 'a quarter turn'. They can trace the circle with a finger around the vertex.",
+      "ifNotYet": "Lay a paper plate under the pencils with the touching ends on the center. Turn one pencil slowly from the other and shade the part of the plate it sweeps. 'What fraction of the plate did we shade?' Do one turn a day for a week, then ask again.",
+      "standards": ["4.MD.C.5.a"],
+      "milestone": "Both checks right on one day, with the circle centered at the vertex."
+    },
+    {
+      "id": "g4-m12-l01-c2",
+      "prompt": "Draw two angles that both turn a quarter turn, one with rays 1 inch long and one with rays 5 inches long. Say: 'Which angle is bigger? How do you know?' Then: 'What is a one-degree angle?'",
+      "lookFor": "'They are the same size, because they both turn through a quarter of a circle. Long rays don't make a bigger turn.' And 'a one-degree angle turns through 1/360 of a circle'.",
+      "ifNotYet": "Put each angle's vertex on the center of a paper circle and shade the turn. Both shade a quarter. Then fold a paper circle into quarters and say together: 'Mathematicians split a full turn into 360 tiny equal turns. Each one is a one-degree angle.' Ask again on a new day.",
+      "standards": ["4.MD.C.5.a"],
+      "milestone": "Both checks right on one day, with the circle centered at the vertex."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m12-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "An angle is a turn",
+        "instructions_parent": "Read the problems aloud if it helps. Your child writes each answer on the page and shows problem 10 to you with two pencils. Keep the dotted plate circle and two pencils on hand for testing turns.",
+        "items": [
+          {"type": "problem", "text": "Draw an angle. Label the vertex and the two rays.", "answer": "space", "space": 1.1},
+          {"type": "problem", "text": "Kofi's soccer practice starts when the minute hand points to 12 and ends when it points to 6. What fraction of a full turn did the minute hand make?", "answer": "box", "visual": {"kind": "clock", "size": 1.0}},
+          {"type": "problem", "text": "The minute hand turns from 12 to 9 while Mei's muffins bake. What fraction of a full turn is that?", "answer": "box", "visual": {"kind": "clock", "size": 1.0}},
+          {"type": "problem", "text": "Kofi sits on a spinning desk chair facing the window and spins until facing the window again. What turn did Kofi make?", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "A big pizza and a small pizza are each cut into 8 equal slices. Which slice has the bigger angle at its point?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Where do you put the center of the circle to measure an angle?", "answer": "box"},
+          {"type": "problem", "text": "How many quarter turns make a full turn? How many eighth turns?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What fraction of a circle does a one-degree angle turn through?", "answer": "box"},
+          {"type": "problem", "text": "A circle is split into 360 equal tiny turns. An angle turns through 2 of them. What fraction of a circle is that?", "answer": "box"},
+          {"type": "oral", "text": "Mei says a half turn is the same as 2 quarter turns. Is Mei right? Show it with two pencils."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "An angle is two rays that meet at a point called the vertex. We measure an angle by how much of a circle it turns through, with the circle centered at the vertex.", "show": [{"text": "ray"}, {"text": "vertex"}, {"text": "turn"}]},
+      {
+        "type": "choose",
+        "say": "The minute hand turns from 12 to 3 on a clock face. What fraction of a full turn is that?",
+        "options": [{"text": "1/4"}, {"text": "1/2"}, {"text": "3/4"}],
+        "answer": 0,
+        "hints": [
+          "How many jumps as big as 12 to 3 go all the way around the clock?",
+          "12 to 3, then 3 to 6, then 6 to 9, then 9 to 12. If a full turn is that many jumps, what fraction is just the first jump?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two angles both turn a quarter turn. One has rays 2 inches long. The other has rays 6 inches long. Which angle is bigger?",
+        "options": [{"text": "The angle with short rays"}, {"text": "The angle with long rays"}, {"text": "They are the same size"}],
+        "answer": 2,
+        "hints": [
+          "Does an angle measure how long its rays are, or how far it turns?",
+          "Put each vertex on the center of a circle. What fraction of the circle does each angle turn through?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Where is the circle that measures an angle centered?",
+        "options": [{"text": "At the vertex"}, {"text": "At the end of a ray"}, {"text": "Anywhere on the paper"}],
+        "answer": 0,
+        "hints": [
+          "An angle turns around a point. Which point stays still while a ray turns?",
+          "The point where the two rays meet has a name. Put the middle of the circle there."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mia faces the door, then turns until she faces the opposite way. What part of a full turn did she make?",
+        "options": [{"text": "A quarter turn"}, {"text": "A half turn"}, {"text": "A full turn"}],
+        "answer": 1,
+        "hints": [
+          "If Mia kept going and turned the same amount again, where would she face?",
+          "Facing the opposite way is halfway around. Which turn goes halfway around a circle?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A full turn is split into 360 equal tiny turns. Each tiny turn is a one-degree angle. What fraction of a circle is a one-degree angle?",
+        "options": [{"text": "1/360"}, {"text": "1/100"}, {"text": "1/10"}],
+        "answer": 0,
+        "hints": [
+          "How many equal tiny turns make a full circle?",
+          "If a circle is split into that many equal parts, a single part is 1 over what number?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A paper circle is folded in half, then in half again, then in half again. A wedge is cut out along the folds. What fraction of a full turn is the wedge's angle?",
+        "options": [{"text": "1/4"}, {"text": "1/6"}, {"text": "1/8"}],
+        "answer": 2,
+        "hints": [
+          "After the first fold there are 2 parts. After the second fold, how many?",
+          "Each fold doubles the parts: 2, then 4, then how many after the third fold?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You measured angles as turns around a circle centered at the vertex.",
+        "offscreen": "Open a door a quarter turn, a book a half turn, and a pair of scissors a little turn. Show your grown-up the vertex each time."
+      }
+    ]
+  }
+}

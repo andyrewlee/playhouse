@@ -1,0 +1,265 @@
+{
+  "id": "g8-m09-l01",
+  "order": 1,
+  "title": "What makes figures similar",
+  "strand": "math",
+  "domain": "Math",
+  "standards": [
+    "8.G.A.4",
+    "MP6"
+  ],
+  "objective": "Your child learns that two figures are similar when a sequence of rotations, reflections, translations and dilations turns one into the other. They dilate figures on a coordinate grid, see that a dilation multiplies every length by the scale factor and leaves every angle the same, and use that to decide whether two figures are similar: matching angles and one scale factor for every pair of matching sides.",
+  "objectiveChild": "I can explain what makes two figures similar and decide whether two figures are similar by checking their angles and the scale factor of their sides.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Two rubber bands of the same size",
+    "Grid paper",
+    "A ruler",
+    "A protractor",
+    "Scissors",
+    "Colored pencils",
+    "A 4 by 6 photo or index card",
+    "Index cards",
+    "A calculator",
+    "A flashlight",
+    "Tape",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {
+      "word": "dilation",
+      "meaning": "A transformation that stretches or shrinks a figure from a fixed point, the center, by multiplying every distance from the center by the same number."
+    },
+    {
+      "word": "scale factor",
+      "meaning": "The number a dilation multiplies lengths by. More than 1 makes a figure bigger, between 0 and 1 makes it smaller."
+    },
+    {
+      "word": "center of dilation",
+      "meaning": "The fixed point a dilation stretches or shrinks from. It is the one point that doesn't move."
+    },
+    {
+      "word": "similar figures",
+      "meaning": "Figures where a sequence of rotations, reflections, translations and dilations turns one into the other. They have the same shape but not always the same size."
+    },
+    {
+      "word": "corresponding parts",
+      "meaning": "The sides and angles that match up when one figure is moved onto another."
+    }
+  ],
+  "prerequisites": [
+    "g7-m07-l01"
+  ],
+  "checks": [
+    {
+      "id": "g8-m09-l01-c1",
+      "prompt": "On grid paper, draw a triangle with vertices (0, 0), (2, 0) and (0, 3). Say: 'Dilate it about the origin with a scale factor of 3. Give the new vertices. Which measurements changed, and which stayed the same?'",
+      "lookFor": "(0, 0), (6, 0) and (0, 9). The sides of 2 and 3 become 6 and 9 (every length is 3 times as long), and the right angle at the origin and the other two angles stay the same.",
+      "ifNotYet": "Dilate one point at a time with the rule (x, y) to (3x, 3y), and draw a ray from the origin through each point to see it slide out along the ray. Dilate one small triangle a day for a week, measuring one angle before and after, then ask again.",
+      "standards": [
+        "8.G.A.4",
+        "MP6"
+      ],
+      "milestone": "Both checks right on one day, with the reason given in terms of angles and scale factor."
+    },
+    {
+      "id": "g8-m09-l01-c2",
+      "prompt": "Say: 'Is a 3 by 5 rectangle similar to a 6 by 8 rectangle? Convince me. Then name a rectangle that is similar to the 3 by 5 one.'",
+      "lookFor": "No. All the angles are 90 degrees, but 3 to 6 is a scale factor of 2 while 5 to 8 is a scale factor of 1.6, so no single dilation turns one into the other. Any rectangle that is k times 3 by k times 5 works, such as 6 by 10 or 9 by 15.",
+      "ifNotYet": "Cut both rectangles out of grid paper, line up their bottom left corners, and lay a ruler along the diagonal of the small one: it misses the far corner of the big one. Compare two rectangles a day for a week by dividing matching sides, then ask again.",
+      "standards": [
+        "8.G.A.4"
+      ],
+      "milestone": "Both checks right on one day, with the reason given in terms of angles and scale factor."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m09-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "What makes figures similar",
+        "instructions_parent": "Your child says the scale factor in every answer and may draw the image for problem 3 on the grid. Grid paper helps for sketching the others.",
+        "items": [
+          {"type": "problem", "text": "Dilate the point (3, 5) about the origin with a scale factor of 4.", "answer": "box"},
+          {"type": "problem", "text": "Dilate the point (−6, 8) about the origin with a scale factor of 1/2.", "answer": "box"},
+          {"type": "problem", "text": "A triangle has vertices (1, 0), (3, 0) and (1, 2). Dilate it about the origin with a scale factor of 3. How long is the image of the side from (1, 0) to (3, 0)?", "answer": "lines", "lines": 1, "visual": {"kind": "coordinate", "size": 10, "segments": [{"x1": 1, "y1": 0, "x2": 3, "y2": 0}, {"x1": 3, "y1": 0, "x2": 1, "y2": 2}, {"x1": 1, "y1": 2, "x2": 1, "y2": 0}], "points": [{"x": 1, "y": 0, "label": ""}, {"x": 3, "y": 0, "label": ""}, {"x": 1, "y": 2, "label": ""}]}},
+          {"type": "problem", "text": "Aiyana enlarges a drawing on a copy machine. A 10 cm line in the drawing comes out 25 cm long on the copy. What scale factor did the copier use?", "answer": "box"},
+          {"type": "problem", "text": "A quadrilateral has angles of 70°, 110°, 85° and 95°. It is dilated with a scale factor of 0.4. What are the angles of the image?", "answer": "box", "box_width": 2.6},
+          {"type": "problem", "text": "Hiroshi designed a poster 5 inches by 12 inches. Can the print shop make it 15 by 36 inches without stretching it? What about 10 by 22 inches? Explain both.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "A tent maker cuts triangle panels. The small tent's panel has sides of 4, 5 and 7 feet. The big tent's panel has sides of 6, 7.5 and 10.5 feet. Could a dilation and some rigid motions turn the small panel into the big one? What scale factor?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Are all squares similar to each other? Are all rectangles? Explain.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "A dilation has a scale factor of 1. What does it do to a figure?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Farida copies a sticker design with the copier set to a scale factor of 3. Then Farida copies the copy with a scale factor of 1/2. What single scale factor turns the first design into the last copy? A side of the first design is 4 cm. How long is that side on the last copy?", "answer": "lines", "lines": 1, "work": 0.5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "A dilation multiplies every length by the scale factor and keeps every angle the same. Two figures are similar when rotations, reflections, translations and dilations turn one into the other.",
+        "show": [
+          {
+            "text": "dilation about the origin: (x, y) to (kx, ky)"
+          },
+          {
+            "text": "lengths: times k"
+          },
+          {
+            "text": "angles: the same"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A triangle has a 40 degree angle and a side of 5 cm. It is dilated with a scale factor of 3. What happens to that angle and that side?",
+        "options": [
+          {
+            "text": "angle becomes 120°, side becomes 15 cm"
+          },
+          {
+            "text": "angle stays 40°, side becomes 8 cm"
+          },
+          {
+            "text": "angle stays 40°, side becomes 15 cm"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "A dilation changes the size, not the shape. Which measurement tells you the shape?",
+          "Angles stay the same. Lengths are multiplied by the scale factor, not added to."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The point (4, 6) is dilated about the origin with a scale factor of 1/2. Where does it land?",
+        "options": [
+          {
+            "text": "(8, 12)"
+          },
+          {
+            "text": "(2, 3)"
+          },
+          {
+            "text": "(4.5, 6.5)"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "A dilation about the origin multiplies both coordinates by the scale factor. What do you multiply by here?",
+          "Take half of the x coordinate and half of the y coordinate."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each rectangle: is it similar to a 4 by 6 rectangle or not?",
+        "bins": [
+          {
+            "text": "similar to 4 by 6"
+          },
+          {
+            "text": "not similar"
+          }
+        ],
+        "items": [
+          {
+            "text": "2 by 3",
+            "bin": 0
+          },
+          {
+            "text": "6 by 9",
+            "bin": 0
+          },
+          {
+            "text": "10 by 15",
+            "bin": 0
+          },
+          {
+            "text": "5 by 7",
+            "bin": 1
+          },
+          {
+            "text": "6 by 8",
+            "bin": 1
+          },
+          {
+            "text": "4 by 4",
+            "bin": 1
+          }
+        ],
+        "hints": [
+          "Every rectangle has four right angles, so the angles always match. What else has to match?",
+          "Divide the long side by the short side. A 4 by 6 rectangle gives 1.5. Which others give 1.5?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Triangle P has sides of 6, 8 and 10 cm. Triangle Q is a dilation of P with a scale factor of 2.5. What are the sides of Q?",
+        "options": [
+          {
+            "text": "15, 20 and 25 cm"
+          },
+          {
+            "text": "8.5, 10.5 and 12.5 cm"
+          },
+          {
+            "text": "12, 16 and 20 cm"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Does a dilation add the scale factor or multiply by it?",
+          "Multiply each side by 2.5. Half of 6 is 3, so 2.5 times 6 is 12 plus 3."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A square and a rhombus both have sides of 5 cm. The rhombus has a 60 degree angle. Are they similar?",
+        "options": [
+          {
+            "text": "Yes: all their sides are equal"
+          },
+          {
+            "text": "Yes: the scale factor is 1"
+          },
+          {
+            "text": "No: their angles don't match"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Can a dilation, a turn, a flip or a slide change a 90 degree angle into a 60 degree angle?",
+          "Similar figures need matching angles as well as matching side ratios. Check the angles."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A dilation turns a 12 cm segment into a 9 cm segment. What is the scale factor?",
+        "options": [
+          {
+            "text": "4/3"
+          },
+          {
+            "text": "3/4"
+          },
+          {
+            "text": "3"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "The segment got shorter. Is the scale factor more than 1 or less than 1?",
+          "Divide the new length by the original length: image over original."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You dilated figures, found scale factors and decided which figures are similar by checking angles and side ratios.",
+        "offscreen": "Find two things at home that look like the same shape in different sizes, such as two photos, two plates or two books. Measure two matching sides of each and divide to see whether they could be similar."
+      }
+    ]
+  }
+}

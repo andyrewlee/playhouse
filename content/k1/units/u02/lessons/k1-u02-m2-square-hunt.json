@@ -1,0 +1,120 @@
+{
+  "id": "k1-u02-m2",
+  "order": 2,
+  "title": "Square Hunt",
+  "strand": "math",
+  "domain": "shapes",
+  "week": 6,
+  "standards": ["K.G.A.2", "K.G.B.4"],
+  "skills": ["geo-shapes-2d-name", "geo-shapes-in-world"],
+  "foundations": ["P-MATH 9"],
+  "objective": "Finds and names squares and tells them apart from circles.",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "music for freeze dance",
+    "4 feeling faces drawn on a card",
+    "a square cracker or square napkin",
+    "a plate or jar lid",
+    "shape cards (to print)",
+    "Square Hunt pages (to print)",
+    "crayons"
+  ],
+  "manipulatives": ["shape-cards"],
+  "vocabulary": ["square", "corner", "straight", "circle"],
+  "review": ["k1-u02-m1", "k1-u01-m2"],
+  "prerequisites": ["k1-u02-m1"],
+  "checks": [
+    {
+      "id": "k1-u02-m2-check",
+      "prompt": "on a review day, during play, put out 2 upright squares and 2 circles of different sizes. Say: Give me a square. Now give me a circle. Then point to a square: Say: What shape is this?",
+      "lookFor": "on their own, they give the square and the circle when asked and name a square.",
+      "ifNotYet": "Not yet looks like: your child mixes them up or can point but not name. Not yet goes back to real objects and the Scaffold moves on review days.",
+      "standards": ["K.G.A.2", "K.G.B.4"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u02-m2.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Shape Houses",
+        "skill_ids": ["geo-shapes-2d-name"],
+        "instruction_for_parent": "Lay this mat on the table with the square and circle shape cards. Your child names each card and puts it in its house.",
+        "layout": "mat",
+        "items": [
+          {"shapes": ["circle"], "label": "circle house", "task": "put the circles here"},
+          {"shapes": ["square"], "label": "square house", "task": "put the squares here"}
+        ]
+      },
+      {
+        "title": "Find the Square",
+        "skill_ids": ["geo-shapes-2d-name", "geo-shapes-in-world"],
+        "instruction_for_parent": "Point to each pair. Ask: Which one is the square? Your child colors the square. The tipped square is still a square. The long rectangle is not.",
+        "layout": "pairs",
+        "items": [
+          {"shapes": ["square", "circle"], "sizes": ["large", "large"], "task": "color the square"},
+          {"shapes": ["circle", "square-turned"], "task": "color the square"},
+          {"shapes": ["rectangle", "square-small"], "task": "color the square"},
+          {"pictures": ["clock", "window"], "task": "color the one that is a square"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 3,
+    "parentIntro": "Sit beside your child. Squares have straight sides and pointy corners. Circles are round.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A square. Watch it turn. Still a square!",
+        "parentCard": "Trace a square in the air with your child: straight, corner.",
+        "show": {"token": "square-turning"}
+      },
+      {
+        "type": "choose",
+        "say": "Tap the square.",
+        "hints": [
+          "Hmm, let's look again. Tap the square.",
+          "Which one has pointy corners?",
+          "This one is the square. See the corners? Tap it."
+        ],
+        "praise": "You found the square. It has corners!",
+        "parentCard": "Ask: How do you know it's a square?",
+        "options": [{"shape": "circle"}, {"shape": "square"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Now tap the circle.",
+        "hints": [
+          "Hmm, let's look again. Tap the circle.",
+          "Which one is round, with no corners?",
+          "This one is the circle. Round and round. Tap it."
+        ],
+        "praise": "You found the circle. Round, no corners!",
+        "parentCard": "Say both names with your child: circle, square.",
+        "options": [{"shape": "circle"}, {"token": "square-small"}],
+        "answer": 0
+      },
+      {
+        "type": "place",
+        "say": "Take the square to the square house.",
+        "hints": [
+          "Hmm, let's look again. Where do squares live?",
+          "Find the house with the square on it.",
+          "This is the square house. Drag it here."
+        ],
+        "praise": "The square is home with the squares!",
+        "parentCard": "Name it as your child drags: square.",
+        "items": [{"shape": "square", "name": "the square"}],
+        "spots": [{"picture": "house", "name": "the square house"}],
+        "answer": [0]
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's hunt for squares at home.",
+        "offscreen": "Shape Houses and Square Hunt"
+      }
+    ]
+  }
+}

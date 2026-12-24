@@ -1,0 +1,124 @@
+{
+  "id": "g7-s05-l01",
+  "order": 1,
+  "title": "The fossil record",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-LS4-1"],
+  "objective": "Your child builds a scaled timeline of life, puts fossil layers from several cliffs in order, and uses the patterns to explain how life has changed and to predict where a fossil should be found.",
+  "objectiveChild": "I can read the order of fossils in rock and use the pattern to explain how life has changed.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A string 4 and a half meters long and a meter stick",
+    "About 45 small cards or paper strips, and tape",
+    "20 coins",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "fossil", "meaning": "What is left in rock of something that lived long ago, such as a bone, a shell or a footprint." },
+    { "word": "fossil record", "meaning": "All the fossils ever found, with the layers they came from." },
+    { "word": "extinct", "meaning": "No longer living anywhere." },
+    { "word": "layer", "meaning": "One sheet of rock in a stack, laid down at one time." },
+    { "word": "trilobite", "meaning": "A sea animal with a jointed shell that lived long before dinosaurs." }
+  ],
+  "prerequisites": ["g7-s04-l04", "g7-m02-l04"],
+  "checks": [
+    {
+      "id": "g7-s05-l01-c1",
+      "prompt": "Say: 'One hill has, from the bottom, corals, ammonites, birds. Another has worms, corals, ammonites. Put them all in order. Then tell me what you'd expect to find in a layer below the worms.'",
+      "lookFor": "Worms, corals, ammonites, birds. Below the worms, simpler and smaller life, such as bacteria, or nothing that left a trace.",
+      "ifNotYet": "Lay the two hills out as strips side by side and slide them until corals match. Read up from the bottom.",
+      "standards": ["MS-LS4-1"],
+      "milestone": "Analyzes patterns in the fossil record to explain how life has changed."
+    },
+    {
+      "id": "g7-s05-l01-c2",
+      "prompt": "Say: 'A friend tells you that the fossil record is full of holes, so it can't tell us anything. What would you say?'",
+      "lookFor": "Agrees that there are gaps and says why. Explains that the order is still the same everywhere, and that it lets people predict, as with Tiktaalik.",
+      "ifNotYet": "Take two strips away from the cliff puzzle and ask what can still be said for sure. Then reread how the team chose where to dig.",
+      "standards": ["MS-LS4-1"],
+      "milestone": "Analyzes patterns in the fossil record to explain how life has changed."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-s05-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The fossil record",
+        "instructions_parent": "Pack away the string and the strips. A ruler is fine for 3.",
+        "items": [
+          { "type": "problem", "text": "In a stack of flat layers, which is the oldest? Name one thing that could upset this rule.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Here are two cliffs. Write one order, from oldest to youngest, for all four fossils.", "visual": { "kind": "table", "rows": [["", "Cliff A", "Cliff B"], ["top", "sharks", "turtles"], ["middle", "crabs", "sharks"], ["bottom", "snails", "crabs"]] }, "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "On a string where 1 millimeter is 1 million years, how far from today are the last big dinosaurs, 66 million years ago? How far is the oldest fossil, 3,500 million years ago, in meters?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "The Earth is 4,500 million years old. Animals with hard parts go back 540 million. What percent of Earth's history is that?", "answer": "space", "space": 1.0 },
+          { "type": "problem", "text": "Give two reasons why most living things never become fossils.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What did Shubin and Daeschler know before they dug? List three things.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Rosa finds a layer with no fossils in it. She says, \"Nothing was alive then.\" Is she right? Explain.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A scientist claims to have found a horse in rock that's 500 million years old. What questions should other scientists ask? If it proved true, what would it do to the pattern?", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Rock layers are like a stack of old newspapers. The bottom is usually the oldest.", "show": [{ "text": "top: youngest" }, { "text": "bottom: oldest" }] },
+      {
+        "type": "order",
+        "say": "Put these in order, from oldest to youngest.",
+        "items": [
+          { "text": "bacteria" },
+          { "text": "animals with hard parts" },
+          { "text": "four-legged animals" },
+          { "text": "dinosaurs" },
+          { "text": "people" }
+        ],
+        "hints": ["For most of the string, life was too small to see.", "Dinosaurs had four limbs, so four-legged animals came before them."]
+      },
+      {
+        "type": "choose",
+        "say": "Cliff 1 has trilobites under fish. Cliff 2 has fish under ferns. Which is the oldest?",
+        "options": [{ "text": "Ferns" }, { "text": "Fish" }, { "text": "Trilobites" }],
+        "answer": 2,
+        "hints": ["Line up the fish in both cliffs.", "What's under the fish?"]
+      },
+      {
+        "type": "choose",
+        "say": "Earth's history is a string 4,500 millimeters long. Where are the last big dinosaurs?",
+        "options": [
+          { "text": "Around the middle" },
+          { "text": "66 millimeters from the end" },
+          { "text": "At the beginning" }
+        ],
+        "answer": 1,
+        "hints": ["One millimeter is a million years.", "They died out 66 million years ago."]
+      },
+      {
+        "type": "sort",
+        "say": "Is it something the fossil record can show, or something it can hardly ever show?",
+        "bins": [{ "text": "Can show" }, { "text": "Hardly ever" }],
+        "items": [
+          { "text": "which kind came first", "bin": 0 },
+          { "text": "what sound it made", "bin": 1 },
+          { "text": "the shape of its teeth", "bin": 0 },
+          { "text": "that a kind died out", "bin": 0 },
+          { "text": "all the soft worms that ever lived", "bin": 1 }
+        ],
+        "hints": ["Hard parts and order are kept.", "Sounds leave nothing behind, and soft bodies rarely do."]
+      },
+      {
+        "type": "choose",
+        "say": "Why did scientists look for Tiktaalik in rocks about 375 million years old?",
+        "options": [
+          { "text": "Those are between rocks with only fish and rocks with four-legged animals" },
+          { "text": "Those rocks are the easiest to reach" },
+          { "text": "A map showed where the fossil was" }
+        ],
+        "answer": 0,
+        "hints": ["What came before, and what came after?", "They wanted something in the middle."]
+      },
+      { "type": "done", "say": "You can read time in a wall of rock!", "offscreen": "Make a stack of five things on a table, one each hour. Ask someone to tell you which came first, and how they know." }
+    ]
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "id": "g3-s01-l03",
+  "order": 3,
+  "title": "Forces that don't touch",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["3-PS2-3"],
+  "objective": "Your child sees a magnet hold up a paper clip across a gap and a rubbed balloon pull tissue off a table. They change one thing at a time to see what it does to the pull, and write their own cause and effect questions that could be tested.",
+  "objectiveChild": "I can ask a question about a force that works without touching, and test it.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "Two hard fridge magnets, too big to swallow",
+    "Steel paper clips",
+    "Thread and tape",
+    "A wooden or plastic ruler, and books to prop it up",
+    "A playing card and kitchen foil",
+    "A steel jar lid",
+    "Two balloons, or a balloon and a plastic comb",
+    "Something woolen or fleecy",
+    "A paper tissue",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "magnetic force", "meaning": "The push or pull of a magnet. It can reach across a gap." },
+    { "word": "pole", "meaning": "One of the two ends of a magnet, where its force is strongest." },
+    { "word": "electric charge", "meaning": "What can build up on things when they are rubbed. Matching charges push apart; opposite charges pull together." },
+    { "word": "static electricity", "meaning": "Electric charge that has built up on something." },
+    { "word": "cause and effect", "meaning": "The cause is what makes something happen. The effect is what happens." }
+  ],
+  "prerequisites": ["g3-s01-l02"],
+  "checks": [
+    {
+      "id": "g3-s01-l03-c1",
+      "prompt": "Put a magnet, a paper clip and some paper on the table. Say: 'Ask me a question that starts with \"What happens if\" about the magnet and the clip. Then show me how to find the answer.'",
+      "lookFor": "A question that changes one thing, such as the distance or the sheets of paper between, and a test that watches what the clip does.",
+      "ifNotYet": "Offer half a question: 'What happens to the clip if I...?' Let your child finish it by pointing to something on the table. Test one a day for a week.",
+      "standards": ["3-PS2-3"],
+      "milestone": "Asks cause and effect questions about forces that act without touching."
+    },
+    {
+      "id": "g3-s01-l03-c2",
+      "prompt": "Hold a balloon over bits of tissue, then rub it on wool and hold it there again. Say: 'What was the cause? What was the effect? Did anything have to touch?'",
+      "lookFor": "Rubbing put charge on the balloon (the cause), the bits jumped up (the effect), and the pull worked across the gap.",
+      "ifNotYet": "Let your child do the rubbing and count the bits after 0, 5 and 25 rubs. Ask 'What did you do? What did it do?' each time.",
+      "standards": ["3-PS2-3"],
+      "milestone": "Asks cause and effect questions about forces that act without touching."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-s01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Forces that don't touch",
+        "instructions_parent": "Clear away the magnets and balloons first. Your child writes from memory. Afterward, let them bring the things back and check any answer they doubt.",
+        "items": [
+          { "type": "problem", "text": "Name two forces that can push or pull without touching.", "answer": "lines", "lines": 1 },
+          { "type": "choice", "text": "A magnet is near these three things. Which one will it pull?", "choices": ["a steel paper clip", "an aluminum soda can", "a wooden spoon"] },
+          { "type": "problem", "text": "Kai holds a paper clip in his closed hand. He puts a strong magnet against the back of his hand, and the clip doesn't fall when he opens his fingers. Why not?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Sofia holds a balloon over bits of tissue and nothing happens. She rubs the balloon on her sweater and tries again. Now the bits jump. What caused the change?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a magnet and a paper clip that are not touching. Use an arrow to show the pull on the clip. Then show where you would move the magnet to make the pull weaker.", "answer": "space", "space": 1.5 },
+          { "type": "choice", "text": "Which question could you test at your kitchen table?", "choices": ["Are magnets good?", "Does a magnet pull a clip through 10 sheets of paper?", "Who had the first magnet ever?"] },
+          { "type": "problem", "text": "Two rubbed balloons hang side by side on strings, and they push away from each other. What does that tell you about their charges?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "A toy train car rolls away whenever another car comes near its back end, before they touch. Write a \"What happens if\" question you could test to find out why.", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Some forces can reach across a gap. Let's see what you remember about magnets and electric charge.", "show": [{ "text": "magnet" }, { "text": "balloon" }] },
+      {
+        "type": "sort",
+        "say": "Will a fridge magnet pull it?",
+        "bins": [{ "text": "Yes" }, { "text": "No" }],
+        "items": [
+          { "text": "a steel paper clip", "bin": 0 },
+          { "text": "an aluminum soda can", "bin": 1 },
+          { "text": "an iron nail", "bin": 0 },
+          { "text": "a plastic spoon", "bin": 1 }
+        ],
+        "hints": ["Is it made of metal? If it is, which metal?", "Magnets pull iron and steel, but not aluminum."]
+      },
+      {
+        "type": "choose",
+        "say": "A magnet holds up a paper clip with a gap between them. You slide a playing card into the gap. What happens?",
+        "options": [{ "text": "The card blocks the pull and the clip falls" }, { "text": "The clip sticks to the card forever" }, { "text": "The clip stays up" }],
+        "answer": 2,
+        "hints": ["Can a magnet hold a drawing on the fridge? What is in between?", "A magnet's pull goes right through paper and card."]
+      },
+      {
+        "type": "choose",
+        "say": "You slide a magnet away from a paper clip. What happens to its pull on the clip?",
+        "options": [{ "text": "It gets weaker" }, { "text": "It stays the same" }, { "text": "It gets stronger" }],
+        "answer": 0,
+        "hints": ["When does a clip jump to a magnet: when it is near or far?", "Far away, the clip doesn't move at all."]
+      },
+      {
+        "type": "choose",
+        "say": "A balloon won't pick up bits of tissue. What should you do first?",
+        "options": [{ "text": "Hold it near a magnet" }, { "text": "Rub it on wool" }, { "text": "Wet it" }],
+        "answer": 1,
+        "hints": ["What does the balloon need more of?", "Rubbing moves electric charge onto the balloon."]
+      },
+      {
+        "type": "choose",
+        "say": "Two balloons are rubbed on the same sweater and hung close together. What will they do?",
+        "options": [{ "text": "Push apart" }, { "text": "Pull together" }, { "text": "Hang as if nothing happened" }],
+        "answer": 0,
+        "hints": ["Do the two balloons have the same kind of charge, or different kinds?", "Matching charges push each other away."]
+      },
+      {
+        "type": "choose",
+        "say": "Which question could you test with a magnet and some paper clips?",
+        "options": [{ "text": "Why do people like magnets?" }, { "text": "Do two magnets pull from farther away than one?" }, { "text": "Which is the best magnet in the world?" }],
+        "answer": 1,
+        "hints": ["Which one tells you what to change?", "Look for something you could change and something you could measure."]
+      },
+      { "type": "done", "say": "You can ask questions a scientist could test!", "offscreen": "Find three metal things at home that a magnet won't pull. Keep magnets away from phones, computers and bank cards." }
+    ]
+  }
+}

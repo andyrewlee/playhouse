@@ -1,0 +1,133 @@
+{
+  "id": "g2-l02-l01",
+  "order": 1,
+  "title": "Clues in the sentence",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.2.4.a", "L.2.6"],
+  "objective": "Your child uses the rest of a sentence as a clue to the meaning of a new word or phrase: a meaning tucked into the sentence, an example, a word that means the opposite, or what happens next (fragile, frantic, exhausted, a piece of cake). Your child then uses the new words in their own sentences, adding describing words to make them clear.",
+  "objectiveChild": "I can use the other words in a sentence to figure out a new word or phrase, and then use it myself.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "10 index cards",
+    "A marker",
+    "A pad of sticky notes",
+    "A highlighter",
+    "A pencil",
+    "Paper",
+    "A clean jar"
+  ],
+  "vocabulary": [
+    {"word": "context clue", "meaning": "Other words in a sentence that help you figure out a new word."},
+    {"word": "fragile", "meaning": "Easy to break, like an egg or a glass."},
+    {"word": "frantic", "meaning": "Rushing around in a scared, worried way."},
+    {"word": "exhausted", "meaning": "So tired you can hardly move."},
+    {"word": "lopsided", "meaning": "Higher or bigger on one side than the other."},
+    {"word": "a piece of cake", "meaning": "Very easy. It has nothing to do with real cake."}
+  ],
+  "prerequisites": ["g2-r02-l04"],
+  "checks": [
+    {
+      "id": "g2-l02-l01-c1",
+      "prompt": "Say: 'Leo was frantic, but his sister stayed calm. What does frantic mean? Which word helped you?'",
+      "lookFor": "Rushed and worried, or the opposite of calm. Your child names the clue word but, or calm.",
+      "ifNotYet": "For a few days, say one sentence with an opposite clue (but, not, instead of) and ask, 'What is the new word the opposite of?'",
+      "standards": ["L.2.4.a"],
+      "milestone": "Secure: the right meaning and the clue word, with no hint."
+    },
+    {
+      "id": "g2-l02-l01-c2",
+      "prompt": "Say: 'The math page was a piece of cake. I finished it in two minutes. What does a piece of cake mean here?'",
+      "lookFor": "Very easy, with the clue finished it in two minutes. Your child knows there is no real cake.",
+      "ifNotYet": "Say one phrase a day with a strong clue (a piece of cake, hit the hay, in hot water) and ask, 'Could that really happen? So what does it mean?'",
+      "standards": ["L.2.4.a"],
+      "milestone": "Secure: explains the phrase and names the clue, with no hint."
+    },
+    {
+      "id": "g2-l02-l01-c3",
+      "prompt": "Say: 'Tell me a sentence about something fragile. Use a describing word too.'",
+      "lookFor": "Fragile used to mean easy to break, with a describing word, such as I carried the thin glass bowl carefully because it is fragile.",
+      "ifNotYet": "Each day, pick one new word from your read-aloud and both use it at dinner in a sentence with a describing word.",
+      "standards": ["L.2.6"],
+      "milestone": "Secure: uses the new word with its right meaning, plus a describing word."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-l02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Clues in the sentence",
+        "instructions_parent": "Read each sentence aloud with your child, or let them read it. Your child underlines the clue in the sentence, then says or writes what the word means.",
+        "items": [
+          {"type": "problem", "text": "The kitten was tiny, so small that it fit in my hand. What does tiny mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "We ate juicy fruits such as peaches, oranges and watermelon. What does juicy mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The ice at the skating rink was slippery, and Tariq fell down twice. What does slippery mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Keiko was nervous before her piano recital, but after she played the first song she felt calm. What does nervous mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The giant sunflower towered over the fence, much taller than anything in the garden. What does towered mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Grandma said, \"It's late. Time to hit the hay.\" What does hit the hay mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Rosa's room was so cluttered that toys, books and socks covered every inch of the floor. What does cluttered mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The old dog was sluggish in the heat and moved slowly from shady spot to shady spot. What does sluggish mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Use towered in a sentence of your own.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Use cluttered in a sentence with a describing word.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Context clues are the other words in a sentence. They help you figure out a new word.", "show": {"text": "Eggs are fragile, so carry them with both hands or they will crack."}},
+      {
+        "type": "choose",
+        "say": "Eggs are fragile, so carry them with both hands or they will crack. What does fragile mean?",
+        "options": [{"text": "easy to break"}, {"text": "very heavy"}, {"text": "bright white"}],
+        "answer": 0,
+        "hints": ["What will happen to the eggs if you are not careful?", "What kind of thing cracks when you drop it?"]
+      },
+      {
+        "type": "choose",
+        "say": "After the long hike, Dad was exhausted and fell asleep on the couch. What does exhausted mean?",
+        "options": [{"text": "very hungry"}, {"text": "very tired"}, {"text": "very fast"}],
+        "answer": 1,
+        "hints": ["What did Dad do right after the hike?", "How do you feel after a long walk, just before you fall asleep?"]
+      },
+      {
+        "type": "choose",
+        "say": "Leo was frantic, but his sister stayed calm. What does frantic mean?",
+        "options": [{"text": "sleepy and slow"}, {"text": "calm and quiet"}, {"text": "rushed and worried"}],
+        "answer": 2,
+        "hints": ["The word but tells you Leo was the opposite of his sister. How was his sister?", "What is the opposite of calm?"]
+      },
+      {
+        "type": "choose",
+        "say": "The soup was scalding, so hot that it burned my tongue. Which words are the clue for scalding?",
+        "options": [{"text": "The soup was"}, {"text": "so hot that it burned my tongue"}],
+        "answer": 1,
+        "hints": ["Which words tell you more about how the soup was?", "Which part tells what the soup did to my tongue?"]
+      },
+      {
+        "type": "choose",
+        "say": "The spelling test was a piece of cake. I knew every word. What does a piece of cake mean here?",
+        "options": [{"text": "a dessert"}, {"text": "very easy"}, {"text": "very hard"}],
+        "answer": 1,
+        "hints": ["Was there any real cake at the test?", "If you knew every word, was the test easy or hard?"]
+      },
+      {
+        "type": "choose",
+        "say": "The cake came out lopsided, taller on one side than the other. What does lopsided mean?",
+        "options": [{"text": "uneven, higher on one side"}, {"text": "burnt on top"}, {"text": "perfectly flat"}],
+        "answer": 0,
+        "hints": ["Read the words after the comma. What do they tell you?", "If one side is taller than the other, is it even or uneven?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence uses the word fragile the right way?",
+        "options": [{"text": "My fragile boots kept my feet dry in the mud."}, {"text": "We wrapped the fragile glass bird in a soft towel."}, {"text": "The fragile rock was too heavy to lift."}],
+        "answer": 1,
+        "hints": ["Fragile means easy to break. Which thing could break easily?", "Would you wrap boots or rocks in a soft towel to keep them safe?"]
+      },
+      {"type": "done", "say": "You used context clues like a word detective!", "offscreen": "At story time, stop at one new word. Read the whole sentence again, find the clue and guess the meaning together."}
+    ]
+  }
+}

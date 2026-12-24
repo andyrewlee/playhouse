@@ -1,0 +1,163 @@
+{
+  "id": "g6-m08-l05",
+  "order": 5,
+  "title": "Evaluating expressions and formulas",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.EE.A.2.c", "MP4"],
+  "objective": "Your child evaluates expressions by putting in values for the variables and following the order of operations: 3x + 4 is 19 when x = 5, and a² − 2b is 26 when a = 6 and b = 5. They use real formulas the same way, including V = s³ and A = 6s² for the volume and surface area of a cube with sides of 1/2 inch (1/8 cubic inch and 1 1/2 square inches).",
+  "objectiveChild": "I can find the value of an expression or a formula when I know the values of its variables.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "27 small cubes, such as sugar cubes or building blocks",
+    "A pad of sticky notes",
+    "Index cards and a marker",
+    "A die",
+    "A ruler",
+    "A phone with a weather app",
+    "A calculator for checking",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "evaluate", "meaning": "To find the value of an expression. For an expression with variables, you first put in a number for each variable."},
+    {"word": "substitute", "meaning": "To put a number in place of a variable. Substituting 5 for x in 3x + 4 gives 3(5) + 4."},
+    {"word": "formula", "meaning": "A rule written with variables that tells how to find an amount, such as V = s³ for the volume of a cube."},
+    {"word": "surface area", "meaning": "The total area of all the faces of a solid. A cube has 6 square faces, so A = 6s²."}
+  ],
+  "prerequisites": ["g6-m08-l04", "g6-m08-l02"],
+  "checks": [
+    {
+      "id": "g6-m08-l05-c1",
+      "prompt": "Write 5n − 3. Say: 'Evaluate this when n = 4. Show the step where you put the 4 in.'",
+      "lookFor": "17. Your child writes 5(4) − 3, then 20 − 3, then 17. They do not write 54 − 3.",
+      "ifNotYet": "Have your child rewrite the expression with an empty pair of parentheses where each variable was, 5( ) − 3, and then write the number inside. Evaluate one expression this way each day for a week, then ask again.",
+      "standards": ["6.EE.A.2.c"],
+      "milestone": "All checks right on one day, with the substituted line written out."
+    },
+    {
+      "id": "g6-m08-l05-c2",
+      "prompt": "Write 2x². Say: 'Evaluate this when x = 3. Someone got 36. Explain what they did and what the right value is.'",
+      "lookFor": "18. 2(3)² = 2 × 9 = 18, because the exponent belongs only to x. The other person squared 2 × 3 = 6 to get 36.",
+      "ifNotYet": "Go back to the order of operations card from lesson 2: exponents come before multiplying. Work one expression with a coefficient and an exponent each day for a week, then ask again.",
+      "standards": ["6.EE.A.2.c"],
+      "milestone": "All checks right on one day, with the substituted line written out."
+    },
+    {
+      "id": "g6-m08-l05-c3",
+      "prompt": "Say: 'A cube has sides of 1/3 foot. Use V = s³ to find its volume and A = 6s² to find its surface area.'",
+      "lookFor": "V = (1/3)³ = 1/27 cubic foot. A = 6 × (1/3)² = 6 × 1/9 = 6/9 = 2/3 square foot. Your child squares or cubes before multiplying by 6.",
+      "ifNotYet": "Write each power out: (1/3)³ = 1/3 × 1/3 × 1/3. Then use the small cubes to build a cube of 2 by 2 by 2 and talk about what fraction of it one small cube is. Do one formula a day for a week, then ask again.",
+      "standards": ["6.EE.A.2.c", "MP4"],
+      "milestone": "All checks right on one day, with the substituted line written out."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m08-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Evaluating expressions and formulas",
+        "instructions_parent": "Your child writes the substitution line in the work space (for example 3 × 12 − 5) before finding the value. For problems 9 and 10 they find both the volume and the surface area.",
+        "items": [
+          {"type": "problem", "text": "Evaluate 7 + y when y = 9.", "answer": "box", "work": 0.45},
+          {"type": "problem", "text": "Snacks at the movies cost 6k dollars for k kids. Find the cost for 7 kids.", "answer": "box", "work": 0.45},
+          {"type": "problem", "text": "Evaluate 3x − 5 when x = 12.", "answer": "box", "work": 0.45},
+          {"type": "problem", "text": "Evaluate m² + 1 when m = 5.", "answer": "box", "work": 0.45},
+          {"type": "problem", "text": "Evaluate 2(p + 3) when p = 4.", "answer": "box", "work": 0.45},
+          {"type": "problem", "text": "Evaluate a² − 2b when a = 5 and b = 4.", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Evaluate 10 − x/2 when x = 8.", "answer": "box", "work": 0.45},
+          {"type": "problem", "text": "Oskar frames a photo that is 6.5 cm long and 3 cm wide. Use P = 2l + 2w to find the length of frame strip needed.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "A wooden puzzle cube has sides of 3 inches. Use V = s³ and A = 6s² to find its volume and surface area.", "answer": "none", "work": 0.7, "visual": {"kind": "table", "header": false, "min_cell": 1.6, "rows": [["V =", ""], ["A =", ""]]}},
+          {"type": "problem", "text": "Farah's cube-shaped bead has sides of 1/4 inch. Use V = s³ and A = 6s² to find its volume and surface area.", "answer": "none", "work": 0.8, "visual": {"kind": "table", "header": false, "min_cell": 1.6, "rows": [["V =", ""], ["A =", ""]]}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "To evaluate 3x + 4 when x = 5, put 5 in place of x. Then 3(5) + 4 = 15 + 4 = 19.", "show": [{"text": "3x + 4"}, {"text": "3(5) + 4"}, {"text": "15 + 4 = 19"}]},
+      {
+        "type": "equation",
+        "say": "Evaluate 6k when k = 8. 6k means 6 times k.",
+        "a": 6,
+        "b": 8,
+        "op": "×",
+        "options": [14, 48, 68],
+        "answer": 48,
+        "hints": [
+          "Put 8 in place of k. Is 6k adding or multiplying?",
+          "5 × 8 is 40. Add one more 8."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Evaluate 3x − 5 when x = 9.",
+        "options": [{"text": "34"}, {"text": "22"}, {"text": "4"}],
+        "answer": 1,
+        "hints": [
+          "Write 3(9) − 5. Which do you do first, the multiplying or the subtracting?",
+          "3 × 9 is 27. Now take away the 5."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Evaluate m² + 1 when m = 4.",
+        "options": [{"text": "17"}, {"text": "9"}, {"text": "25"}],
+        "answer": 0,
+        "hints": [
+          "m² means m × m, not m × 2. What is 4 × 4?",
+          "Square first, then add the 1."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Evaluate a² − 2b when a = 6 and b = 5.",
+        "options": [{"text": "2"}, {"text": "11"}, {"text": "26"}],
+        "answer": 2,
+        "hints": [
+          "a² is 6 × 6. What is 2b when b is 5?",
+          "6 × 6 is 36 and 2 × 5 is 10. Subtract the second from the first."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A cube has sides of 1/2 inch. Use V = s³. What is its volume?",
+        "options": [{"text": "3/2 cubic inches"}, {"text": "1/6 cubic inch"}, {"text": "1/8 cubic inch"}],
+        "answer": 2,
+        "hints": [
+          "V = (1/2) × (1/2) × (1/2). What is half of a half?",
+          "1/2 × 1/2 is 1/4. What is half of 1/4?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Use A = 6s² to find the surface area of the same cube, with sides of 1/2 inch.",
+        "options": [{"text": "9 square inches"}, {"text": "1 1/2 square inches"}, {"text": "3 square inches"}],
+        "answer": 1,
+        "hints": [
+          "Square first: what is (1/2)²?",
+          "(1/2)² is 1/4, the area of one face. There are 6 faces. What is 6 × 1/4?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "These are the values of 4n + 1 for n = 0, 1, 2, 3, 4 and 5. Which numbers are missing?",
+        "from": 1,
+        "to": 21,
+        "step": 4,
+        "missing": [9, 17],
+        "options": [9, 11, 17],
+        "hints": [
+          "Each time n goes up by 1, how much does 4n + 1 go up?",
+          "Evaluate 4n + 1 when n = 2, then keep going up the line."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You put numbers in for variables and found the values of expressions and formulas.",
+        "offscreen": "Measure a box with a ruler. Use V = l × w × h to find its volume, then check by estimating how many small cubes would fit inside."
+      }
+    ]
+  }
+}

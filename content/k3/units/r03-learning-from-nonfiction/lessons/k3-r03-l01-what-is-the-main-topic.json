@@ -1,0 +1,241 @@
+{
+  "id": "k3-r03-l01",
+  "order": 1,
+  "title": "What is the main topic?",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 9,
+  "standards": ["RI.K.2", "RI.K.10"],
+  "objective": "After hearing a short nonfiction text, your child names the main topic in a word or short phrase ('penguins') and tells how they know ('it kept talking about penguins'). During the read-aloud they listen with a purpose: they point, answer questions and notice when a part is or is not about the topic.",
+  "objectiveChild": "I can tell what a true book is mostly about.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "The read-aloud 'All About Penguins' (in this lesson)",
+    "A pillowcase",
+    "4 bath things, such as a toothbrush, soap, a washcloth and a rubber duck",
+    "A sheet of paper for the umbrella drawing",
+    "A crayon",
+    "A nonfiction book with real photos (for day 2)",
+    "A second bag or pillowcase for Guess It Early"
+  ],
+  "manipulatives": ["k3-pr-picture-cards", "k3-pr-sorting-mats"],
+  "vocabulary": [
+    {"word": "nonfiction", "meaning": "A true book. It teaches us facts about real things."},
+    {"word": "topic", "meaning": "What a book is all about."},
+    {"word": "main", "meaning": "The biggest, most important one."},
+    {"word": "fact", "meaning": "Something true that we can check."}
+  ],
+  "checks": [
+    {
+      "id": "k3-r03-l01-c1",
+      "prompt": "'Listen: They have long ears. They hop. They like to eat carrots. What is it mostly about?'",
+      "lookFor": "Rabbits (bunnies)",
+      "ifNotYet": "Do one more day of mystery topics using objects in a bag (things for the bath, things for drawing) and two-choice questions before moving to key details.",
+      "standards": ["RI.K.2", "RI.K.10"],
+      "milestone": "3 of 4 correct, including the third item (telling the topic from a detail)."
+    },
+    {
+      "id": "k3-r03-l01-c2",
+      "prompt": "'Listen: It is hot and bright. It is in the sky in the day. It helps plants grow. What is the topic?'",
+      "lookFor": "The sun",
+      "ifNotYet": "Do one more day of mystery topics using objects in a bag (things for the bath, things for drawing) and two-choice questions before moving to key details.",
+      "standards": ["RI.K.2", "RI.K.10"],
+      "milestone": "3 of 4 correct, including the third item (telling the topic from a detail)."
+    },
+    {
+      "id": "k3-r03-l01-c3",
+      "prompt": "'Our book said penguins eat fish. Is fish the main topic of our book?'",
+      "lookFor": "No. Fish is one fact; the topic is penguins.",
+      "ifNotYet": "Do one more day of mystery topics using objects in a bag (things for the bath, things for drawing) and two-choice questions before moving to key details.",
+      "standards": ["RI.K.2", "RI.K.10"],
+      "milestone": "3 of 4 correct, including the third item (telling the topic from a detail)."
+    },
+    {
+      "id": "k3-r03-l01-c4",
+      "prompt": "'How can you tell what a true book is mostly about?'",
+      "lookFor": "Any sensible reason: it keeps talking about it, all the pages are about it, the cover shows it.",
+      "ifNotYet": "Do one more day of mystery topics using objects in a bag (things for the bath, things for drawing) and two-choice questions before moving to key details.",
+      "standards": ["RI.K.2", "RI.K.10"],
+      "milestone": "3 of 4 correct, including the third item (telling the topic from a detail)."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r03-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "What Is It Mostly About?",
+        "instructions_parent": "Read each set of clues to your child, then point to the pictures in that row. They circle the picture that tells the main topic. For the match, read the pictures with them and they draw a line from each topic to a fact that fits in its book. For the last box, they draw and you write the words they tell you.",
+        "items": [
+          {
+            "type": "circle-picture",
+            "prompt": "Clues: It has a very long neck. It eats leaves from tall trees. It has brown spots. Circle the main topic.",
+            "pictures": ["giraffe", "tree", "leaf"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Clues: It is cold and white. It falls from the clouds in winter. Every one has six points. Circle the main topic.",
+            "pictures": ["cloud", "snowflake", "snowman"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Clues: It has eight legs. It spins a web. It catches bugs in the web. Circle the main topic.",
+            "pictures": ["spider", "web", "bug"]
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Draw a line from each topic to a picture that belongs in its book.",
+            "left": ["pic:penguin", "pic:bee", "pic:tree"],
+            "right": ["pic:flower", "pic:leaf", "pic:fish"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw the main topic of our book: penguins. Add one fact you learned. Tell me your fact and I will write it.",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-picture-cards", "k3-pr-sorting-mats"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Listen to the clues. Tap what it is mostly about. They buzz from flower to flower. They make honey. They live in a hive. What is it mostly about?",
+        "options": [{"picture": "flower"}, {"picture": "bee"}, {"picture": "tree"}],
+        "answer": 1,
+        "hints": [
+          "Listen again. What word did you hear in every clue?",
+          "Which picture could do all of those things?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "It shines in the night sky. It can look round or like a thin smile. Astronauts have walked on it. What is it mostly about?",
+        "options": [{"picture": "star"}, {"picture": "sun"}, {"picture": "moon"}],
+        "answer": 2,
+        "hints": [
+          "Listen again. What word did you hear in every clue?",
+          "Which picture could do all of those things?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "It is the biggest animal in the ocean. It breathes air through a blowhole. It sings songs under the water. What is it mostly about?",
+        "options": [{"picture": "fish"}, {"picture": "whale"}, {"picture": "boat"}],
+        "answer": 1,
+        "hints": [
+          "Listen again. What word did you hear in every clue?",
+          "Which picture could do all of those things?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "It starts as a tadpole. It has long legs for jumping. It catches bugs with its sticky tongue. What is it mostly about?",
+        "options": [{"picture": "frog"}, {"picture": "bug"}, {"picture": "duck"}],
+        "answer": 0,
+        "hints": [
+          "Listen again. What word did you hear in every clue?",
+          "Which picture could do all of those things?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which pictures belong in a book about this topic? Sort them.",
+        "bins": [{"text": "Penguin book"}, {"text": "Not in a penguin book"}],
+        "items": [
+          {"picture": "penguin", "bin": 0},
+          {"picture": "fish", "bin": 0},
+          {"picture": "egg", "bin": 0},
+          {"picture": "snowflake", "bin": 0},
+          {"picture": "pizza", "bin": 1},
+          {"picture": "guitar", "bin": 1},
+          {"picture": "car", "bin": 1}
+        ],
+        "hints": [
+          "Would you find that in a true book about penguins?",
+          "Do penguins eat it, live on it or come from it?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which pictures belong in a book about this topic? Sort them.",
+        "bins": [{"text": "Bee book"}, {"text": "Not in a bee book"}],
+        "items": [
+          {"picture": "bee", "bin": 0},
+          {"picture": "flower", "bin": 0},
+          {"picture": "hive", "bin": 0},
+          {"picture": "bee-honey", "bin": 0},
+          {"picture": "tractor", "bin": 1},
+          {"picture": "shark", "bin": 1}
+        ],
+        "hints": [
+          "Would you find that in a true book about penguins?",
+          "Do penguins eat it, live on it or come from it?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which pictures belong in a book about this topic? Sort them.",
+        "bins": [{"text": "Tree book"}, {"text": "Not in a tree book"}],
+        "items": [
+          {"picture": "tree", "bin": 0},
+          {"picture": "leaf", "bin": 0},
+          {"picture": "seed", "bin": 0},
+          {"picture": "apple", "bin": 0},
+          {"picture": "rocket", "bin": 1},
+          {"picture": "cheese", "bin": 1}
+        ],
+        "hints": [
+          "Would you find that in a true book about penguins?",
+          "Do penguins eat it, live on it or come from it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Look at the pictures from a book. What is the main topic? A book shows a big gray animal with a long trunk, its huge ears and its baby. What is the main topic?",
+        "options": [{"picture": "elephant"}, {"picture": "tree"}, {"picture": "water"}],
+        "answer": 0,
+        "hints": [
+          "Which picture fits every part of the book?",
+          "Is the book about one small part, or the whole thing?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A book shows a red fire truck, a fire hose and a firefighter's ladder. What is the main topic?",
+        "options": [{"picture": "school"}, {"picture": "firetruck"}, {"picture": "cloud"}],
+        "answer": 1,
+        "hints": [
+          "Which picture fits every part of the book?",
+          "Is the book about one small part, or the whole thing?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A book shows a seed, a sprout and a sunflower. What is the main topic?",
+        "options": [{"picture": "car"}, {"picture": "dog"}, {"picture": "plant"}],
+        "answer": 2,
+        "hints": [
+          "Which picture fits every part of the book?",
+          "Is the book about one small part, or the whole thing?"
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Tell what you learned. Then listen to yourself. What was our penguin book mostly about?"
+      },
+      {"type": "say-aloud", "say": "Tell one fact you learned about penguins."},
+      {
+        "type": "say-aloud",
+        "say": "Make up a mystery: give three clues about an animal you know, and let your grown-up guess the topic."
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Topic Bag: Pull things out one at a time. After each one your child may guess the topic. When they get it, they say how they knew. Then they fill the bag for you to guess. Add one thing that does not fit and see if they catch it."
+      }
+    ]
+  }
+}

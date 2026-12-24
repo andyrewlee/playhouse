@@ -1,0 +1,153 @@
+{
+  "id": "g5-m06-l05",
+  "order": 5,
+  "title": "Multiplying as scaling",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.NF.B.5.a", "5.NF.B.5.b", "MP7"],
+  "objective": "Your child predicts the size of a product from one factor without multiplying: 3/4 × 20 is less than 20, 1 × 20 is 20, and 5/4 × 20 is more than 20. They explain why multiplying by a fraction greater than 1 makes a number bigger and by a fraction less than 1 makes it smaller, and see that making an equivalent fraction (3/5 = 12/20) is multiplying by a fraction equal to 1 (4/4).",
+  "objectiveChild": "I can tell if a product will be bigger, smaller or the same as a number without multiplying, and explain why.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A ball of string or yarn",
+    "Scissors",
+    "A ruler",
+    "Index cards and a marker",
+    "A paper strip split into fifths",
+    "Colored pencils",
+    "A die",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "scaling", "meaning": "Making a number bigger or smaller by multiplying it. Times 2 stretches it; times 1/2 shrinks it."},
+    {"word": "factor", "meaning": "A number being multiplied. In 3/4 × 20, both 3/4 and 20 are factors."},
+    {"word": "greater than 1", "meaning": "More than one whole. A fraction is greater than 1 when its top number is bigger than its bottom number, such as 5/4."},
+    {"word": "equivalent fractions", "meaning": "Fractions that name the same amount, such as 3/5 and 12/20."}
+  ],
+  "prerequisites": ["g5-m06-l04", "g5-m06-l02"],
+  "checks": [
+    {
+      "id": "g5-m06-l05-c1",
+      "prompt": "Write 5/6 × 48, 7/5 × 48 and 6/6 × 48 on three cards. Say: 'Without multiplying, sort these into less than 48, equal to 48 and more than 48. How do you know?'",
+      "lookFor": "5/6 × 48 is less than 48, 6/6 × 48 equals 48 and 7/5 × 48 is more than 48. Your child compares each fraction to 1 and does not work out the products.",
+      "ifNotYet": "Ask about each fraction alone first: 'Is 5/6 less than 1, equal to 1, or more than 1?' Then mark 48 on a paper number line and point to where each product lands. Sort one set of cards a day for a week.",
+      "standards": ["5.NF.B.5.a"],
+      "milestone": "All checks right on one day, with a reason for each."
+    },
+    {
+      "id": "g5-m06-l05-c2",
+      "prompt": "Say: 'Explain why 7/4 × 20 is more than 20, but 4/7 × 20 is less than 20.'",
+      "lookFor": "7/4 is more than 1, so 7/4 × 20 is all of 20 plus 3/4 of 20 more. 4/7 is less than 1, so 4/7 × 20 is only part of 20.",
+      "ifNotYet": "Split 7/4 into 4/4 and 3/4 on fraction strips and ask 'What is 4/4 of 20? Then what do you add?' Talk through one pair a day for a week.",
+      "standards": ["5.NF.B.5.b"],
+      "milestone": "All checks right on one day, with a reason for each."
+    },
+    {
+      "id": "g5-m06-l05-c3",
+      "prompt": "Write 3/5 = 12/20. Say: 'These fractions are equal. What did we multiply 3/5 by, and why doesn't that change its value?'",
+      "lookFor": "3/5 × 4/4 = 12/20. 4/4 is equal to 1, and multiplying by 1 keeps a number the same.",
+      "ifNotYet": "Shade 3/5 on a strip, then fold each fifth into 4 parts and count twentieths. Ask 'Did the shaded amount change? What is 4/4 as a whole number?' Do one pair a day for a week.",
+      "standards": ["5.NF.B.5.b"],
+      "milestone": "All checks right on one day, with a reason for each."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m06-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Multiplying as scaling",
+        "instructions_parent": "For problems 1 to 6 your child answers without multiplying and writes a short reason, such as \"less, because 3/4 is less than 1\". From problem 7 on they multiply and explain.",
+        "items": [
+          {"type": "problem", "text": "A big bag of dog food weighs 16 pounds. A smaller bag weighs 3/4 as much. Without multiplying, is the smaller bag less than, equal to, or more than 16 pounds?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Noor's puppy weighs 16 pounds. Its mother weighs 7/4 as much. Is the mother less than, equal to, or more than 16 pounds?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Is 8/8 × 16 less than, equal to, or more than 16?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Bjorn biked 30 miles last month. This month Bjorn biked 1 1/2 times as far. Is that less than, equal to, or more than 30 miles?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Put in order from least to greatest: 2/3 × 12, 3/2 × 12, 12.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which is greater, 6 × 1/5 or 6 × 4/5?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Now multiply to check problems 1 and 2.", "answer": "box", "box_width": 2.6},
+          {"type": "problem", "text": "Explain why 5/3 × 9 is more than 9.", "answer": "lines", "lines": 2},
+          {"type": "equation", "expression": "2/5 × ___ = 6/15", "text": "Show that 2/5 = 6/15 by multiplying 2/5 by a fraction equal to 1."},
+          {"type": "problem", "text": "Keoni says multiplying always makes a number bigger. Give an example that shows Keoni is wrong.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Multiplying by a fraction less than 1 shrinks a number. Multiplying by 1 keeps it the same. Multiplying by a fraction greater than 1 stretches it.", "show": [{"text": "3/4 × 20 < 20"}, {"text": "1 × 20 = 20"}, {"text": "5/4 × 20 > 20"}]},
+      {
+        "type": "sort",
+        "say": "Without multiplying, sort each product: less than 48, equal to 48 or more than 48.",
+        "bins": [{"text": "Less than 48"}, {"text": "Equal to 48"}, {"text": "More than 48"}],
+        "items": [
+          {"text": "5/6 × 48", "bin": 0},
+          {"text": "7/5 × 48", "bin": 2},
+          {"text": "6/6 × 48", "bin": 1},
+          {"text": "1/2 × 48", "bin": 0},
+          {"text": "2 1/4 × 48", "bin": 2}
+        ],
+        "hints": [
+          "Look only at the fraction in each card. Is it less than 1, equal to 1, or more than 1?",
+          "A fraction is more than 1 when its top number is bigger than its bottom number. A fraction with the same top and bottom equals 1."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Without multiplying, is 3/8 × 50 less than 50, equal to 50 or more than 50?",
+        "options": [{"text": "Equal to 50"}, {"text": "Less than 50"}, {"text": "More than 50"}],
+        "answer": 1,
+        "hints": [
+          "Is 3/8 less than 1 whole or more than 1 whole?",
+          "3/8 of something is only part of it. Is part of 50 less or more than 50?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Without multiplying, which product is closer to 30?",
+        "options": [{"text": "9/10 × 30, because 9/10 is close to 1"}, {"text": "1/10 × 30, because 1/10 is small"}, {"text": "They are the same distance from 30"}],
+        "answer": 0,
+        "hints": [
+          "Which fraction is closer to 1, 9/10 or 1/10?",
+          "Multiplying by a number close to 1 keeps 30 nearly the same. Which fraction is that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why is 5/4 × 20 more than 20?",
+        "options": [{"text": "Multiplying always makes a number bigger."}, {"text": "5 is more than 4, so you add 5 to 20."}, {"text": "5/4 is more than 1, so it is all of 20 and 1/4 of 20 more."}],
+        "answer": 2,
+        "hints": [
+          "Is 5/4 more or less than 1 whole? How much more?",
+          "5/4 is 4/4 and 1/4 more. What is 4/4 of 20?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Kai says 2/3 × 15 = 20. Without working it out, how do you know Kai is wrong?",
+        "options": [{"text": "2/3 is less than 1, so the product must be less than 15."}, {"text": "20 is an even number."}, {"text": "2/3 × 15 must be more than 15."}],
+        "answer": 0,
+        "hints": [
+          "Is 2/3 less than 1 or more than 1?",
+          "When you multiply 15 by a fraction less than 1, does it get bigger or smaller than 15?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "3/5 = 12/20. What did we multiply 3/5 by to get 12/20?",
+        "options": [{"text": "4, so it got 4 times bigger"}, {"text": "4/4, which is equal to 1"}, {"text": "4/5"}],
+        "answer": 1,
+        "hints": [
+          "What times 3 is 12? What times 5 is 20?",
+          "We multiplied the top and the bottom by the same number. What fraction has that number on top and bottom, and what is it equal to?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You predicted products without multiplying: less than 1 shrinks, 1 keeps it the same, more than 1 stretches.",
+        "offscreen": "Look at a recipe. If you made 3/4 of it, would you need more or less of each thing? What about 1 1/2 times the recipe?"
+      }
+    ]
+  }
+}

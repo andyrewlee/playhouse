@@ -1,0 +1,113 @@
+{
+  "id": "g1-s02-l04",
+  "order": 4,
+  "title": "Make it better",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["1-PS4-4", "K-2-ETS1-2"],
+  "objective": "Your child builds a paper cone that helps a quiet voice carry, tests it, changes one thing about its shape and tests again. They make a sketch that shows how the shape sends the sound where it should go.",
+  "objectiveChild": "I can test my tool, make it better, and show how its shape helps.",
+  "durationMin": 25,
+  "sessions": 3,
+  "materials": [
+    "4 sheets of stiff paper",
+    "Tape and scissors",
+    "A fan or running water for noise",
+    "3 socks to mark places",
+    "A list of 10 short words",
+    "Scrap cardboard",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "cone", "meaning": "A shape like a party hat: wide at one end and small at the other." },
+    { "word": "test", "meaning": "To try something out and see what happens." },
+    { "word": "improve", "meaning": "To make something better at its job." },
+    { "word": "sketch", "meaning": "A quick drawing that shows an idea." }
+  ],
+  "prerequisites": ["g1-s02-l03", "g1-s02-l02"],
+  "checks": [
+    {
+      "id": "g1-s02-l04-c1",
+      "prompt": "Say: 'Pick one thing we made to send messages: the cup phone, the light code or the cone. Make one change so that it works better, and show me it does.'",
+      "lookFor": "Names the problem, changes one thing, and tests before and after in the same way.",
+      "ifNotYet": "Choose the cone. Ask 'What is the matter with it?' and offer two changes to pick from. Do the sock test before and after.",
+      "standards": ["1-PS4-4"],
+      "milestone": "Improves a message tool and can show that it works better."
+    },
+    {
+      "id": "g1-s02-l04-c2",
+      "prompt": "Say: 'Draw your cone for someone who has never seen one. Show them how its shape helps the sound.'",
+      "lookFor": "A cone with a small end at the mouth and a wide end, and arrows that show the sound going out the front and not to the sides.",
+      "ifNotYet": "Trace the inside of the cone with a finger from the mouth to the wide end and say what the sides do. Then draw it together.",
+      "standards": ["K-2-ETS1-2"],
+      "milestone": "Sketches an object and tells how its shape helps it do its job."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-s02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Make it better",
+        "instructions_parent": "Read each question aloud. Write down your child's words if they get tired. In 3, ask your child to tell you about the arrows. In 7, many ideas can be right: ask how Mr. Diaz would notice it.",
+        "items": [
+          { "type": "problem", "text": "Why does a paper cone help your voice get to someone far away?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "You made a new cone. How can you find out if it is better than the old one?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Draw a cone and a mouth. Use arrows to show where the sound goes.", "answer": "space", "space": 1.4 },
+          { "type": "problem", "text": "Ella tests one cone with a soft voice and the other with a loud voice. Is that a fair test? Why?", "answer": "lines", "lines": 2 },
+          { "type": "choice", "text": "Which change could help a cone do its job?", "choices": ["painting it blue", "putting a star on it", "making it longer"] },
+          { "type": "problem", "text": "Look at a spoon. What shape is it, and how does that shape help it do its job?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Mr. Diaz can't hear his doorbell. How could you make the doorbell better for him? Draw or tell your idea.", "answer": "space", "space": 1.8 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Makers test a thing, change it, and test again. Let's make things better!", "show": [{ "text": "make" }, { "text": "test" }, { "text": "change" }] },
+      {
+        "type": "choose",
+        "say": "You talk through a paper cone. What does the cone do?",
+        "options": [{ "text": "It sends more sound one way." }, { "text": "It makes new words." }, { "text": "It stops the sound." }],
+        "answer": 0,
+        "hints": ["Without a cone, the sound goes out all around you. What do the sides of the cone do?", "It works like a funnel for sound."]
+      },
+      {
+        "type": "order",
+        "say": "You want to make a better tool. Put the steps in order.",
+        "items": [{ "text": "Test the tool." }, { "text": "See what went wrong." }, { "text": "Change one thing." }, { "text": "Test it again." }],
+        "hints": ["How do you find out what is wrong?", "The last step tells you if your change helped."]
+      },
+      {
+        "type": "choose",
+        "say": "You want to know which of two cones is best. What should stay the same?",
+        "options": [{ "text": "the cones" }, { "text": "nothing" }, { "text": "how loud you talk" }],
+        "answer": 2,
+        "hints": ["You want to test the cones. So what must not change?", "If you talk louder with one, is that fair?"]
+      },
+      {
+        "type": "choose",
+        "say": "A man can't hear his alarm clock. Which change would help him?",
+        "options": [{ "text": "Paint it red." }, { "text": "Make it shake the bed." }, { "text": "Make it smaller." }],
+        "answer": 1,
+        "hints": ["He can't use his ears. What else could tell him to wake up?", "Which one could he feel?"]
+      },
+      {
+        "type": "place",
+        "say": "Put each shape with its job.",
+        "items": [{ "text": "a bowl shape" }, { "text": "a hook" }, { "text": "an arrow" }],
+        "spots": [{ "text": "holds a coat" }, { "text": "points the way" }, { "text": "holds soup" }],
+        "answer": [2, 0, 1],
+        "hints": ["Think of a real thing with that shape.", "What would fall out if the shape was flat?"]
+      },
+      {
+        "type": "choose",
+        "say": "At the crossing, the button has an arrow that sticks up. Who does that shape help the most?",
+        "options": [{ "text": "someone who drives a bus" }, { "text": "someone who is tall" }, { "text": "someone who can't see" }],
+        "answer": 2,
+        "hints": ["You can feel it with your hand. Who would need that?", "Some people can't use the light to know which way to go."]
+      },
+      { "type": "done", "say": "You are a maker who makes things better!", "offscreen": "Find a tool in the kitchen. How does its shape help it do its job?" }
+    ]
+  }
+}

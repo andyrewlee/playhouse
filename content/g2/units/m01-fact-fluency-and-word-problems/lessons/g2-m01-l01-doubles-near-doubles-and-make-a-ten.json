@@ -1,0 +1,172 @@
+{
+  "id": "g2-m01-l01",
+  "order": 1,
+  "title": "Doubles, near doubles and make a ten",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.OA.B.2", "MP7"],
+  "objective": "Your child adds any two numbers within 20 in their head with a quick strategy instead of counting by ones: doubles (6 + 6 = 12), near doubles (6 + 7 is double 6 and 1 more) and making a ten (8 + 5 is 10 + 3). They look at the numbers, pick the strategy that fits, and explain it.",
+  "objectiveChild": "I can add facts to 20 in my head with doubles, near doubles and making a ten.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "10 pennies",
+    "10 dried beans",
+    "Two ten frames drawn side by side on paper",
+    "Number cards 1 to 9 on index cards, or ace to 9 from a deck of cards",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "double", "meaning": "A fact that adds a number to itself, like 7 + 7."},
+    {"word": "near double", "meaning": "A fact with two numbers next to each other, like 7 + 8. It is a double and 1 more."},
+    {"word": "make a ten", "meaning": "Move part of one number over to fill the other up to 10, then add the rest."},
+    {"word": "strategy", "meaning": "A smart way to work something out without counting by ones."}
+  ],
+  "prerequisites": ["g1-m01-l02", "g1-m01-l03"],
+  "checks": [
+    {
+      "id": "g2-m01-l01-c1",
+      "prompt": "Say: 'What is 6 + 7? How do you know?'",
+      "lookFor": "13, with a near double ('6 + 6 is 12, and 1 more') or a make-a-ten reason ('7 and 3 is 10, and 3 more'). No counting by ones.",
+      "ifNotYet": "Build 6 + 7 on the ten frames in two colors and find the double inside it. Play Double Trouble for a few days, then ask again.",
+      "standards": ["2.OA.B.2"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g2-m01-l01-c2",
+      "prompt": "Say: 'What is 9 + 5? Don't count. Tell me your trick.'",
+      "lookFor": "14, by making a ten: 9 and 1 make 10, and 4 more is 14.",
+      "ifNotYet": "Build 9 + 5 on the ten frames and slide 1 counter over to fill the first frame. Do three of these a day for a week with 9 and 8 as the first number.",
+      "standards": ["2.OA.B.2"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g2-m01-l01-c3",
+      "prompt": "Say these doubles quickly, one at a time: '7 + 7, 8 + 8, 9 + 9.'",
+      "lookFor": "14, 16, 18, each within about 3 seconds.",
+      "ifNotYet": "Say the doubles 1 + 1 to 9 + 9 together as a chant each morning for a week, then ask again.",
+      "standards": ["2.OA.B.2"],
+      "milestone": "3 of 3 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Doubles, near doubles and make a ten",
+        "instructions_parent": "Read each problem aloud if that helps. Your child writes the answer and tells you the trick they used: a double, a near double or make a ten. Keep the ten frames and beans nearby, but no counting by ones.",
+        "items": [
+          {"type": "equation", "expression": "5 + 5 = ___"},
+          {"type": "equation", "expression": "6 + 6 = ___"},
+          {"type": "equation", "expression": "9 + 9 = ___"},
+          {"type": "equation", "text": "Amara has 5 red beads and 6 blue beads on a bracelet. How many beads in all?", "expression": "5 + 6 = ___"},
+          {"type": "equation", "text": "Nikhil says 8 + 9 is 16, because 8 + 8 is 16. What is 8 + 9 really? Tell Nikhil how you know.", "expression": "8 + 9 = ___"},
+          {"type": "equation", "expression": "9 + 4 = ___"},
+          {"type": "equation", "text": "Hiro's soccer team scored 8 goals in March and 6 in April. How many goals in all?", "expression": "8 + 6 = ___"},
+          {"type": "equation", "expression": "7 + 5 = ___"},
+          {"type": "equation", "text": "There are 6 apples in the bowl and 9 apples in the bag. How many apples?", "expression": "6 + 9 = ___"},
+          {"type": "equation", "text": "Zuri read 8 pages before dinner and 7 pages at bedtime. How many pages did Zuri read?", "expression": "8 + 7 = ___"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Today you add without counting by ones. Use a double or make a ten.", "show": [{"text": "7 + 7 = 14"}, {"text": "9 + 1 = 10"}]},
+      {
+        "type": "equation",
+        "say": "What is 8 + 8?",
+        "a": 8,
+        "b": 8,
+        "op": "+",
+        "options": [15, 16, 17],
+        "answer": 16,
+        "hints": [
+          "This is a double. What is 4 + 4? Now think bigger.",
+          "Think of 8 + 8 as 8 + 2 + 6. What is 8 + 2? Then add 6."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 7 + 8?",
+        "a": 7,
+        "b": 8,
+        "op": "+",
+        "options": [14, 15, 16],
+        "answer": 15,
+        "hints": [
+          "Is there a double close by? What is 7 + 7?",
+          "7 + 8 is 7 + 7 and 1 more. What is 1 more than 14?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 9 + 6?",
+        "a": 9,
+        "b": 6,
+        "op": "+",
+        "options": [14, 15, 16],
+        "answer": 15,
+        "hints": [
+          "How many does 9 need to make 10?",
+          "Take 1 from the 6 to fill the ten. What is 10 + 5?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which double helps you find 6 + 7?",
+        "options": [{"text": "5 + 5"}, {"text": "6 + 6"}, {"text": "8 + 8"}],
+        "answer": 1,
+        "hints": [
+          "Which numbers are in 6 + 7?",
+          "A double uses the same number twice. Which double uses a 6 or a 7?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 8 + 5?",
+        "a": 8,
+        "b": 5,
+        "op": "+",
+        "options": [12, 13, 14],
+        "answer": 13,
+        "hints": [
+          "How many does 8 need to make 10?",
+          "Break the 5 into 2 and 3. What is 10 + 3?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 7 + 9?",
+        "a": 7,
+        "b": 9,
+        "op": "+",
+        "options": [15, 16, 17],
+        "answer": 16,
+        "hints": [
+          "Can you make a ten? How many does 9 need?",
+          "Take 1 from the 7 to fill the ten. What is 10 + 6?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 6 + 5?",
+        "a": 6,
+        "b": 5,
+        "op": "+",
+        "options": [10, 11, 12],
+        "answer": 11,
+        "hints": [
+          "Is there a double close by? What is 5 + 5?",
+          "6 + 5 is 5 + 5 and 1 more. What is 1 more than 10?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You added without counting by ones. Doubles and tens are your tools.",
+        "offscreen": "Ask your grown-up for a fact, like 8 + 7, and tell them your trick for it."
+      }
+    ]
+  }
+}

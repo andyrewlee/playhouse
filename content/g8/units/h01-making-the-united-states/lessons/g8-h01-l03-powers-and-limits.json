@@ -1,0 +1,125 @@
+{
+  "id": "g8-h01-l03",
+  "order": 3,
+  "title": "Powers and limits",
+  "strand": "history",
+  "domain": "Civics",
+  "standards": ["D2.Civ.4.6-8", "D2.Civ.8.6-8"],
+  "objective": "Your child searches the text of the Constitution to find who holds a power and who can stop them. They explain separation of powers, federalism and the rule of law, and use the 1952 steel case to show how a limit on a president really worked.",
+  "objectiveChild": "I can find who has a power in the Constitution, and say who can stop them.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "The text of the Constitution, printed or on a screen",
+    "Three colored pencils",
+    "About 26 slips of paper",
+    "A timer",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "separation of powers", "meaning": "Splitting government into branches that each do a different job." },
+    { "word": "checks and balances", "meaning": "Ways each branch can limit the others." },
+    { "word": "federalism", "meaning": "Sharing power between a national government and state governments." },
+    { "word": "rule of law", "meaning": "The idea that everyone, leaders too, must obey the law." },
+    { "word": "bureaucracy", "meaning": "The agencies and workers that carry out laws day to day." },
+    { "word": "veto", "meaning": "To refuse to sign a bill, which stops it unless Congress overrides." }
+  ],
+  "prerequisites": ["g8-h01-l02"],
+  "checks": [
+    {
+      "id": "g8-h01-l03-c1",
+      "prompt": "Say: 'The president wants to spend money on something Congress has refused to pay for. What can the president do, what can't the president do, and who could step in?'",
+      "lookFor": "The president can ask, persuade or veto other bills, but can't spend without Congress. Congress can refuse, and someone affected could bring a case to a court.",
+      "ifNotYet": "Draw the triangle again. For one power a day, find who holds it in the text and add an arrow for who can check it.",
+      "standards": ["D2.Civ.4.6-8"],
+      "milestone": "Explains who holds a power, what limits it, and the principle behind the limit."
+    },
+    {
+      "id": "g8-h01-l03-c2",
+      "prompt": "Read aloud: 'Governments get their just powers from the consent of the governed.' Say: 'Where does that idea come from, and where can you see it working in the United States today?'",
+      "lookFor": "It is from the Declaration of Independence. Gives a real example, such as elections, juries, changing the Constitution, or officials who have to leave when they lose.",
+      "ifNotYet": "Take the four ideas from Day 2, one a day, and find an example of each in the news or in your town.",
+      "standards": ["D2.Civ.8.6-8"],
+      "milestone": "Explains who holds a power, what limits it, and the principle behind the limit."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-h01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Powers and limits",
+        "instructions_parent": "Constitution closed. When they finish, open it and let your child check their own answers against the text. In 4, ask your child to check that their number really is enough.",
+        "items": [
+          { "type": "problem", "text": "Name the three branches, and give the main job of each.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Give one way Congress can check the president, and one way the president can check Congress.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What is federalism? Give one example of something a state does and one that the national government does.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A bill has 100 senators voting on whether to override a veto. All vote. How many yes votes does it need in the Senate?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Draw a diagram that shows how a person becomes a Supreme Court justice, with the two branches involved.", "answer": "space", "space": 1.3 },
+          { "type": "problem", "text": "Explain in your own words why the Court stopped President Truman in 1952.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "An agency that inspects food wants to start running public schools. What limits it?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "In Britain the prime minister usually leads the party with the most members in the House of Commons. Give one advantage and one danger of joining the two jobs like that, compared with the United States.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Three branches, and each can stop the others. How well do you know them?", "show": [{ "text": "Congress" }, { "text": "President" }, { "text": "Courts" }] },
+      {
+        "type": "sort",
+        "say": "Which branch does this?",
+        "bins": [{ "text": "Congress" }, { "text": "President" }, { "text": "Courts" }],
+        "items": [
+          { "text": "vote on a bill", "bin": 0 },
+          { "text": "sign or veto a bill", "bin": 1 },
+          { "text": "decide what a law means in a case", "bin": 2 },
+          { "text": "approve the budget", "bin": 0 },
+          { "text": "command the army", "bin": 1 }
+        ],
+        "hints": ["Which branch votes on bills?", "Judges settle cases. The president runs the agencies that put laws to work."]
+      },
+      {
+        "type": "choose",
+        "say": "Who has the power to declare war?",
+        "options": [{ "text": "The president" }, { "text": "The Supreme Court" }, { "text": "Congress" }],
+        "answer": 2,
+        "hints": ["It isn't the one who commands the army.", "The power was given to the branch with the most people in it."]
+      },
+      {
+        "type": "choose",
+        "say": "The president vetoes a bill. How can it still become law?",
+        "options": [{ "text": "Two thirds of each house vote for it" }, { "text": "The Supreme Court signs it" }, { "text": "It can't, ever" }],
+        "answer": 0,
+        "hints": ["Which branch wrote the bill?", "Congress can override, but it needs more than a simple majority."]
+      },
+      {
+        "type": "sort",
+        "say": "Which level of government usually does this?",
+        "bins": [{ "text": "National" }, { "text": "State" }],
+        "items": [
+          { "text": "print money", "bin": 0 },
+          { "text": "issue driver's licenses", "bin": 1 },
+          { "text": "make treaties", "bin": 0 },
+          { "text": "run elections", "bin": 1 }
+        ],
+        "hints": ["Whose name is printed on it?", "Dealing with other countries is national. Licenses and polling places are run by states."]
+      },
+      {
+        "type": "choose",
+        "say": "In 1952, why did the Court say the president couldn't take over steel mills?",
+        "options": [{ "text": "Steel wasn't important" }, { "text": "No law and no part of the Constitution gave him that power" }, { "text": "The war was over" }],
+        "answer": 1,
+        "hints": ["Where does a president's power have to come from?", "It must come from the Constitution or from a law passed by Congress."]
+      },
+      {
+        "type": "choose",
+        "say": "A governor breaks a law and has to go to court like anyone else. Which idea is that?",
+        "options": [{ "text": "federalism" }, { "text": "veto" }, { "text": "rule of law" }],
+        "answer": 2,
+        "hints": ["Is this about levels of government, or about who must obey?", "It is the idea that leaders are under the law too."]
+      },
+      { "type": "done", "say": "You can tell who has the power, and who can say no.", "offscreen": "Find a headline about a leader. Ask: can they do that alone?" }
+    ]
+  }
+}

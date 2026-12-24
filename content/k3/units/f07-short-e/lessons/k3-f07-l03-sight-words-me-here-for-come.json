@@ -1,0 +1,244 @@
+{
+  "id": "k3-f07-l03",
+  "order": 3,
+  "title": "Sight words: me, here, for, come",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 21,
+  "standards": ["RF.K.3.c"],
+  "objective": "Your child reads the high-frequency words me, here, for and come quickly (in about 3 seconds) on cards and in short sentences, mixed with the sight words they already know, and can point to the 'heart part' of each word that does not follow the sounds they have learned yet.",
+  "objectiveChild": "I can read the words me, here, for and come by sight.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "4 index cards and a red crayon",
+    "An envelope and a slip of paper",
+    "8 sight word cards your child knows (you, said, look, have, the, is, see, and)",
+    "Letter tiles",
+    "Teddy or another small stuffed animal",
+    "Paper and a marker",
+    "10 buttons in two colors",
+    "4 sticky notes",
+    "A small treat"
+  ],
+  "manipulatives": ["k3-pr-sight-word-cards", "k3-pr-letter-tiles", "k3-pr-sentence-builder"],
+  "vocabulary": [
+    {"word": "heart word", "meaning": "A word with a tricky part we learn by heart."},
+    {"word": "sight word", "meaning": "A word we read so often we know it right away."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f07-l03-c1",
+      "prompt": "Show the card come.",
+      "lookFor": "come (within about 3 seconds)",
+      "ifNotYet": "Keep the words your child missed on top of their practice pile and review them for one minute a day for a few days. Move on with the next lesson; spaced review will do the rest.",
+      "standards": ["RF.K.3.c"],
+      "milestone": "5 of 5 correct, or 4 of 5 with a quick self-correction, on two different days."
+    },
+    {
+      "id": "k3-f07-l03-c2",
+      "prompt": "Show the card here.",
+      "lookFor": "here",
+      "ifNotYet": "Keep the words your child missed on top of their practice pile and review them for one minute a day for a few days. Move on with the next lesson; spaced review will do the rest.",
+      "standards": ["RF.K.3.c"],
+      "milestone": "5 of 5 correct, or 4 of 5 with a quick self-correction, on two different days."
+    },
+    {
+      "id": "k3-f07-l03-c3",
+      "prompt": "Show the card for.",
+      "lookFor": "for",
+      "ifNotYet": "Keep the words your child missed on top of their practice pile and review them for one minute a day for a few days. Move on with the next lesson; spaced review will do the rest.",
+      "standards": ["RF.K.3.c"],
+      "milestone": "5 of 5 correct, or 4 of 5 with a quick self-correction, on two different days."
+    },
+    {
+      "id": "k3-f07-l03-c4",
+      "prompt": "Show the card me.",
+      "lookFor": "me",
+      "ifNotYet": "Keep the words your child missed on top of their practice pile and review them for one minute a day for a few days. Move on with the next lesson; spaced review will do the rest.",
+      "standards": ["RF.K.3.c"],
+      "milestone": "5 of 5 correct, or 4 of 5 with a quick self-correction, on two different days."
+    },
+    {
+      "id": "k3-f07-l03-c5",
+      "prompt": "Show the strip 'It is for me.' 'Read it.'",
+      "lookFor": "It is for me.",
+      "ifNotYet": "Keep the words your child missed on top of their practice pile and review them for one minute a day for a few days. Move on with the next lesson; spaced review will do the rest.",
+      "standards": ["RF.K.3.c"],
+      "milestone": "5 of 5 correct, or 4 of 5 with a quick self-correction, on two different days."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f07-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Heart Words: me, here, for, come",
+        "instructions_parent": "Read each line to your child. For each trace row, they say the letter names while they trace, then read the word. They can draw a small heart over the tricky part. For the sentences, they read them themselves, pointing under each word, then draw a picture.",
+        "items": [
+          {
+            "type": "trace-write",
+            "glyphs": ["me", "me", "me"],
+            "prompt": "Trace and write me. Put a heart over the e."
+          },
+          {"type": "trace-write", "glyphs": ["here", "here"], "prompt": "Trace and write here."},
+          {"type": "trace-write", "glyphs": ["for", "for", "for"], "prompt": "Trace and write for."},
+          {"type": "trace-write", "glyphs": ["come", "come"], "prompt": "Trace and write come."},
+          {"type": "read-sentence", "sentence": "Come and see me.", "prompt": "Read it. Draw it."},
+          {
+            "type": "read-sentence",
+            "sentence": "The red hat is for me.",
+            "prompt": "Read it. Draw it."
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-sight-word-cards", "k3-pr-letter-tiles", "k3-pr-sentence-builder"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Listen. Tap the word I say. Tap the word: you.",
+        "word": "you",
+        "options": [{"text": "my"}, {"text": "you"}, {"text": "to"}],
+        "answer": 1,
+        "hints": [
+          "Look at the first letter of each word. you starts with y. Which words start with y?",
+          "Now look at the last letter. you ends with u. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: said.",
+        "word": "said",
+        "options": [{"text": "said"}, {"text": "sad"}, {"text": "see"}],
+        "answer": 0,
+        "hints": [
+          "Look at the first letter of each word. said starts with s. Which words start with s?",
+          "Now check every letter, one at a time: s, a, i, d. Which word has all of them?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Listen to the word. Tap it. Tap the word: me.",
+        "word": "me",
+        "options": [{"text": "me"}, {"text": "my"}, {"text": "we"}, {"text": "see"}],
+        "answer": 0,
+        "hints": [
+          "Look at the first letter of each word. me starts with m. Which words start with m?",
+          "Now look at the last letter. me ends with e. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: here.",
+        "word": "here",
+        "options": [{"text": "here"}, {"text": "have"}, {"text": "the"}, {"text": "said"}],
+        "answer": 0,
+        "hints": [
+          "Look at the first letter of each word. here starts with h. Which words start with h?",
+          "Now check every letter, one at a time: h, e, r, e. Which word has all of them?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: for.",
+        "word": "for",
+        "options": [{"text": "to"}, {"text": "for"}, {"text": "go"}, {"text": "look"}],
+        "answer": 1,
+        "hints": [
+          "Look at the first letter of each word. for starts with f. Which words start with f?",
+          "Now look at the last letter. for ends with r. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: come.",
+        "word": "come",
+        "options": [{"text": "come"}, {"text": "can"}, {"text": "like"}, {"text": "you"}],
+        "answer": 0,
+        "hints": [
+          "Look at the first letter of each word. come starts with c. Which words start with c?",
+          "Now look at the last letter. come ends with e. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Match the words that are the same.",
+        "bins": [{"text": "me"}, {"text": "here"}, {"text": "for"}, {"text": "come"}],
+        "items": [
+          {"text": "me", "bin": 0},
+          {"text": "here", "bin": 1},
+          {"text": "for", "bin": 2},
+          {"text": "come", "bin": 3}
+        ],
+        "hints": [
+          "What is the first letter of the word?",
+          "Which word starts the same way? Do all the other letters match too?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Read the sentence. Tap the picture that matches. Read: Come and see the cat.",
+        "options": [{"picture": "cat"}, {"picture": "dog"}, {"picture": "hen"}],
+        "answer": 0,
+        "hints": [
+          "Point to each word and read it. Which word names an animal or a thing?",
+          "Read that word again, sound by sound. Which picture shows it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Read: The pen is for me.",
+        "options": [{"picture": "pig"}, {"picture": "pen"}, {"picture": "cup"}],
+        "answer": 1,
+        "hints": [
+          "Point to each word and read it. Which word names an animal or a thing?",
+          "Read that word again, sound by sound. Which picture shows it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Read: Look here! It is a bug.",
+        "options": [{"picture": "sun"}, {"picture": "bed"}, {"picture": "bug"}],
+        "answer": 2,
+        "hints": [
+          "Point to each word and read it. Which word names an animal or a thing?",
+          "Read that word again, sound by sound. Which picture shows it?"
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Read these words out loud, then listen to yourself. Read the words: come, here, for, me."
+      },
+      {"type": "say-aloud", "say": "Read the sentence: Come and see me."},
+      {
+        "type": "read-word",
+        "say": "Quick check: listen. Tap the word I say. Tap the word: come.",
+        "word": "come",
+        "options": [{"text": "come"}, {"text": "me"}, {"text": "here"}, {"text": "for"}],
+        "answer": 0,
+        "hints": [
+          "Look at the first letter of each word. come starts with c. Which words start with c?",
+          "Now look at the last letter. come ends with e. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: me.",
+        "word": "me",
+        "options": [{"text": "me"}, {"text": "here"}, {"text": "come"}, {"text": "for"}],
+        "answer": 0,
+        "hints": [
+          "Look at the first letter of each word. me starts with m. Which words start with m?",
+          "Now look at the last letter. me ends with e. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Heart Word Hide and Seek: Hide the cards around one room. When your child finds a card, they run back and read it to you. If it is a new heart word, they do a happy dance. For 'come' they can call 'Come here!' to you, and you have to come."
+      }
+    ]
+  }
+}

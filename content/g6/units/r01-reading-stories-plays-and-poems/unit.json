@@ -1,0 +1,196 @@
+{
+  "id": "g6-r01",
+  "number": 30,
+  "title": "Reading stories, plays and poems",
+  "theme": "Citing the strongest evidence for what a story says outright and what it suggests, stating a theme and showing how details build it, objective summaries, how a plot unfolds in episodes and how characters change, figurative language, connotation and tone, how a scene fits the structure of a play, reading a play compared with watching it performed, how an author builds a narrator's or speaker's point of view, and comparing a story and a poem that share a theme.",
+  "lessons": [
+    "g6-r01-l01",
+    "g6-r01-l02",
+    "g6-r01-l03",
+    "g6-r01-l04",
+    "g6-r01-l05",
+    "g6-r01-l06",
+    "g6-r01-l07"
+  ],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g6-r01-check-01",
+      "prompt": "Read Middle C together. Ask: 'How does Mei feel backstage? The story never names the feeling. Give your inference and cite two pieces of evidence.'",
+      "lookFor": "Terrified, very nervous. Evidence cited from Part 1, such as \"my sheet music rolled into a tube so tight it would never lie flat again,\" \"My hands were two blocks of ice,\" \"I hated him a little, for no reason at all,\" or \"My legs carried me out there without asking my permission.\" Each is quoted or closely paraphrased with where it is.",
+      "ifNotYet": "Revisit g6-r01-l01. After each chapter you read together this week, ask one question the text only suggests, and have your child answer with an inference and their two strongest pieces of evidence. Then redo this standard's items on a new day.",
+      "standards": ["RL.6.1"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r01-l01", "g6-r01-l03"]
+    },
+    {
+      "id": "g6-r01-check-02",
+      "prompt": "Ask: 'Describe how the plot of Middle C unfolds, episode by episode, from backstage to the end.'",
+      "lookFor": "Backstage, Mei waits, terrified, while Elijah plays (setup and rising action). Onstage, she starts well, then plays a wrong note and stops (rising tension). Her brother calls out \"You got this, Mei!\" and she really looks at the audience (climax, the turning point). She finds middle C and finishes (falling action). Backstage, Ms. Abara hugs her and she doesn't mind the curled music (resolution). Your child shows how one episode leads to the next.",
+      "ifNotYet": "Revisit g6-r01-l03. Build a plot mountain for a movie or a chapter book this week, and ask 'What does this episode lead to?' for each sticky note. Then redo this standard's items on a new day.",
+      "standards": ["RL.6.3"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r01-l03"]
+    },
+    {
+      "id": "g6-r01-check-03",
+      "prompt": "Ask: 'Mei says, My hands were two blocks of ice, and the piano sat in the middle of the stage like a huge black animal, waiting. What do these comparisons mean, and what feeling do they create?'",
+      "lookFor": "Her hands are cold, stiff and hard to move, a metaphor for her fear. The piano feels threatening, as if it might attack her, a simile. Together they create a tense, frightening tone and show how scared Mei is.",
+      "ifNotYet": "Revisit g6-r01-l04. Collect three comparisons from a book this week, and for each ask 'What two things are compared? What do they share? How does it make you feel?' Then redo this standard's items on a new day.",
+      "standards": ["RL.6.4"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r01-l04"]
+    },
+    {
+      "id": "g6-r01-check-04",
+      "prompt": "Ask: 'What is a theme of Middle C? Say it as a full sentence and explain how two details convey it.'",
+      "lookFor": "A full-sentence theme, such as \"Courage means making a mistake and keeping going\" or \"Fear makes us imagine others are judging us when they are really on our side.\" Two details explained, such as Ms. Abara's words \"You made a mistake, and you kept going,\" the audience Mei sees when she \"really looked,\" her brother's shout or the applause that now sounds \"like rain on a warm night.\"",
+      "ifNotYet": "Revisit g6-r01-l02. After each story or show this week, ask 'Topic or theme?' and 'Which two details build that theme?' Then redo this standard's items on a new day.",
+      "standards": ["RL.6.2"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r01-l02", "g6-r01-l07"]
+    },
+    {
+      "id": "g6-r01-check-05",
+      "prompt": "Ask: 'How does the author develop Mei's point of view about the audience? How does it change?'",
+      "lookFor": "At first, fear shapes what Mei sees: faces \"stared up, judging every note,\" and after the mistake she \"could feel three hundred people deciding I was a failure,\" though she hasn't looked at anyone. The author then has her \"really look\" and notice details: the old man nodding, the girl gripping her program, her mother's hands. Her view changes to \"Nobody was judging. They were waiting.\" The author shows the change through what Mei notices and the words she uses.",
+      "ifNotYet": "Revisit g6-r01-l06. When you read a first-person book this week, ask 'What does this narrator believe? Which words show it? What might the narrator be missing?' Then redo this standard's items on a new day.",
+      "standards": ["RL.6.6"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r01-l06"]
+    },
+    {
+      "id": "g6-r01-check-06",
+      "prompt": "Ask: 'How does the moment when Mei's brother calls out You got this, Mei! fit into the structure of the story?'",
+      "lookFor": "It is the turning point. It comes right after the silence of her mistake, at the moment of greatest tension, and it makes her look at the audience for the first time. Everything after it, seeing the friendly faces, finding middle C and finishing, follows from it. It also brings back the brother from Part 1, who begged her to learn a new song.",
+      "ifNotYet": "Revisit g6-r01-l05. Give each chapter or scene of a book or show a one-line job this week, and ask 'What would be lost without this part?' Then redo this standard's items on a new day.",
+      "standards": ["RL.6.5"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r01-l05"]
+    },
+    {
+      "id": "g6-r01-check-07",
+      "prompt": "Ask your child to read Part 1 of Middle C aloud.",
+      "lookFor": "Reads Part 1 on their own with help on no more than three words, pauses at the end of sentences and reads in a way that shows Mei's nerves.",
+      "ifNotYet": "Revisit g6-r01-l01 and g6-r01-l04. Take turns reading paragraphs of a chapter book every day this week, then let your child read a whole page alone. Then redo this standard's items on a new day.",
+      "standards": ["RL.6.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r01-l01", "g6-r01-l04"]
+    },
+    {
+      "id": "g6-r01-check-08",
+      "prompt": "Ask: 'Mei never says outright that she is proud of herself at the end. What is your inference, and what is the strongest evidence for it?'",
+      "lookFor": "She is proud, calm or at peace with how she did. Strongest evidence: the music \"wouldn't lie flat. I decided I didn't mind,\" which answers the first paragraph's tightly rolled music; also the applause \"sounded like rain on a warm night\" and she \"played the rest without looking up once.\" Your child explains why their chosen evidence is strongest.",
+      "ifNotYet": "Revisit g6-r01-l01. Lay three pieces of evidence for one claim about a character on the table this week and rank them strongest to weakest together. Then redo this standard's items on a new day.",
+      "standards": ["RL.6.1"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r01-l01", "g6-r01-l03"]
+    },
+    {
+      "id": "g6-r01-check-09",
+      "prompt": "Ask: 'How does Mei respond to her mistake, and how is she different by the end of the story? Cite evidence.'",
+      "lookFor": "At first she freezes: \"I stopped,\" \"My face burned,\" and she imagines everyone \"deciding I was a failure.\" After her brother's shout she looks at the audience, finds middle C and starts the run again, then plays \"without looking up once.\" She changes from frozen and sure she is being judged to calm and confident, and she no longer minds that the music won't lie flat.",
+      "ifNotYet": "Revisit g6-r01-l03. Fill a start and end chart for a main character in a book this week, with one quote in each column. Then redo this standard's items on a new day.",
+      "standards": ["RL.6.3"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r01-l03"]
+    },
+    {
+      "id": "g6-r01-check-10",
+      "prompt": "Ask: 'Before Mei plays, the applause sounds like a hailstorm on a tin roof. After she plays, it sounds like rain on a warm night. How does that change in word choice affect the tone?'",
+      "lookFor": "Both describe the same sound, clapping, but a hailstorm on a tin roof is loud, harsh and battering, so it feels threatening and tense; rain on a warm night is gentle and comforting, so it feels calm and happy. The change in words shows Mei's change in feeling.",
+      "ifNotYet": "Revisit g6-r01-l04. Place hailstorm, applause and rain on a connotation line together, and describe one sound at home two ways, grumpy and happy. Then redo this standard's items on a new day.",
+      "standards": ["RL.6.4"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r01-l04"]
+    },
+    {
+      "id": "g6-r01-check-11",
+      "prompt": "Ask: 'Summarize Middle C in four to six sentences, with no opinions.'",
+      "lookFor": "Key events in order: Mei waits backstage, very nervous, before her piano recital. She starts well but plays a wrong note and stops. Her brother calls out from the audience, and when she looks she sees people are on her side. She finds middle C, starts the run again and finishes. Ms. Abara tells her the hardest thing is to keep going after a mistake. No opinion words such as amazing, brave or embarrassing.",
+      "ifNotYet": "Revisit g6-r01-l02. Summarize a chapter each day this week in five sentences and circle any opinion words together. Then redo this standard's items on a new day.",
+      "standards": ["RL.6.2"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r01-l02", "g6-r01-l07"]
+    },
+    {
+      "id": "g6-r01-check-12",
+      "prompt": "Have your child read the poem The High Dive silently and tell you what they picture. Then perform it aloud yourself, as described in How to run the check. Ask: 'What did you picture when you read it? What did you notice when you heard it that you didn't get from reading it?'",
+      "lookFor": "Your child names what they pictured (the height, the tiny pool, the line of kids) and what the performance added or changed, such as the long silence before \"But I would,\" the way the speed changed in the last stanza, or how the repeated \"see? see? see?\" sounded. They compare specifically, not just \"it was better.\"",
+      "ifNotYet": "Revisit g6-r01-l05. Listen to a poem or a chapter read aloud this week after reading it yourselves, and ask 'What did the voice decide that the page didn't?' Then redo this standard's items on a new day.",
+      "standards": ["RL.6.7"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r01-l05"]
+    },
+    {
+      "id": "g6-r01-check-13",
+      "prompt": "Ask: 'The third stanza of The High Dive is only three words long: But I would. How does that stanza fit into the structure of the poem?'",
+      "lookFor": "It is the turning point. The first two stanzas build reasons to climb back down, ending with \"Nobody would remember by Tuesday.\" The short stanza answers that: the speaker would remember. After it, the speaker walks to the end of the board and jumps. Setting it alone makes the reader pause and feel the decision.",
+      "ifNotYet": "Revisit g6-r01-l05. Give each stanza of a short poem a one-line job this week and ask 'What changes from this stanza to the next?' Then redo this standard's items on a new day.",
+      "standards": ["RL.6.5"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r01-l05"]
+    },
+    {
+      "id": "g6-r01-check-14",
+      "prompt": "Ask: 'Who is the speaker of The High Dive? How does the poet show what the speaker is thinking and feeling?'",
+      "lookFor": "Someone at the top of a high diving board, afraid to jump. The poet shows it through the speaker's own thoughts in I statements and images: the world \"gets thin,\" the pool looks like a tiny \"blue coin,\" \"My knees vote no. My stomach votes no,\" the speaker arguing with themselves (\"I could climb back down\" and \"But I would\") and the pool seeming to say \"see? see? see?\"",
+      "ifNotYet": "Revisit g6-r01-l06. Read a poem with an I in it this week and ask 'Who is talking? What do they notice? Which words show how they feel?' Then redo this standard's items on a new day.",
+      "standards": ["RL.6.6"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r01-l06"]
+    },
+    {
+      "id": "g6-r01-check-15",
+      "prompt": "Ask: 'Middle C is a story and The High Dive is a poem. Both are about facing a fear. How does each one approach that theme?'",
+      "lookFor": "Shared theme: courage means acting while you are still afraid. The story shows it through a plot with a mistake, other characters (the brother, the audience, Ms. Abara) and dialogue, and Ms. Abara states the lesson. The poem uses one speaker's inner argument, images and short stanzas, with no other characters speaking, and compresses the whole decision into a few lines, ending with the jump itself.",
+      "ifNotYet": "Revisit g6-r01-l07. Fill a Venn diagram for the two texts with Story only, Both and Poem only, then ask 'How does each one get the idea across?' Then redo this standard's items on a new day.",
+      "standards": ["RL.6.9"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r01-l07"]
+    },
+    {
+      "id": "g6-r01-check-16",
+      "prompt": "Have your child read Part 2 of Middle C silently from 'I stopped' to 'They wanted me to keep going.' Then read that part aloud yourself as described in How to run the check. Ask: 'How was hearing it different from reading it? What did the reading choose that the page left to you?'",
+      "lookFor": "Your child compares specifically: the real silence after \"I stopped\" felt long and uncomfortable, the brother's small voice sounded different from how they imagined, the soft laugh changed the feeling, or slowing down on \"Nobody was judging\" made the change clear. They notice that whoever reads an audio version makes choices about timing and voice.",
+      "ifNotYet": "Revisit g6-r01-l05. Listen to a few minutes of an audiobook of a book you've read together this week and ask 'Did the narrator's voice match how you pictured it?' Then redo this standard's items on a new day.",
+      "standards": ["RL.6.7"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r01-l05"]
+    },
+    {
+      "id": "g6-r01-check-17",
+      "prompt": "Remind your child of Three Mornings at Cutter's Landing from lesson 3. Ask: 'Caleb's story and the poem The High Dive both show someone facing a fear at the water. How do they approach it differently?'",
+      "lookFor": "Both show that courage means acting while still afraid. The story unfolds over three days, with a cause for the fear (the canoe at camp), practice (Thursday) and a reason to be brave (the drifting girl); others help Caleb change. The poem takes place in a few seconds at the top of the board, inside one speaker's head, and the push to be brave comes from within (\"But I would\"). The story shows the change; the poem compresses it into images and short stanzas.",
+      "ifNotYet": "Revisit g6-r01-l07. Make a two-column chart for the two texts: Where and how long? Who helps? What makes them brave? How does it end? Then redo this standard's items on a new day.",
+      "standards": ["RL.6.9"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r01-l07"]
+    },
+    {
+      "id": "g6-r01-check-18",
+      "prompt": "Ask your child to read the poem The High Dive aloud.",
+      "lookFor": "Reads all five stanzas on their own with help on no more than two words, pauses between stanzas, gives the short stanza \"But I would.\" its own weight and reads the last stanza in a way that fits the jump.",
+      "ifNotYet": "Revisit g6-r01-l01 and g6-r01-l04. Echo read a short poem each day this week: you read a stanza, your child reads it back, then your child reads the whole poem alone. Then redo this standard's items on a new day.",
+      "standards": ["RL.6.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g6-r01-l01", "g6-r01-l04"]
+    },
+    {
+      "id": "g6-r01-check-m1",
+      "prompt": "Ask: 'Before her mistake, Mei describes faces that stared up, judging, and a piano like a huge black animal, waiting. After she really looks, she describes an old man nodding and a girl gripping her program. How do the author's word choices show Mei's point of view, and how it changes?'",
+      "lookFor": "The early words (\"stared,\" \"judging,\" \"huge black animal\") carry negative, threatening connotations because Mei is afraid, so her fear colors everything she describes. After she looks, the words are gentle and specific (\"nodding,\" \"wanted the hero to win,\" \"hands pressed together\"), which shows her point of view has changed: the audience is on her side. The word choices are how the author builds and changes her point of view.",
+      "ifNotYet": "Revisit g6-r01-l04 and g6-r01-l06. When a narrator describes something in a book this week, ask 'What feeling do these words carry? Why would this narrator choose them?' Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["RL.6.4", "RL.6.6"],
+      "lessons": ["g6-r01-l04", "g6-r01-l06"]
+    },
+    {
+      "id": "g6-r01-check-m2",
+      "prompt": "Ask: 'The story begins and ends with Mei's rolled-up sheet music, and Ms. Abara's advice Find home first comes back when Mei restarts. How do these pieces fit the story's structure, and what do they show about how Mei changes?'",
+      "lookFor": "The opening music, rolled so tight \"it would never lie flat again,\" shows her fear; the ending, \"It wouldn't lie flat. I decided I didn't mind,\" answers it and shows she has accepted that things don't have to be perfect. \"Find home first\" is introduced as she sits down and returns when she finds middle C after the mistake, so it sets up how she recovers. Together they frame the plot and mark her change from fear to calm confidence.",
+      "ifNotYet": "Revisit g6-r01-l03 and g6-r01-l05. In a book with chapters this week, compare the first and last paragraphs and ask 'What came back? What does it show about how the character changed?' Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["RL.6.3", "RL.6.5"],
+      "lessons": ["g6-r01-l03", "g6-r01-l05"]
+    }
+  ]
+}

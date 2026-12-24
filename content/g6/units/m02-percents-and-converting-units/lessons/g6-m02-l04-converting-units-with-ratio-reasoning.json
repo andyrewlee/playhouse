@@ -1,0 +1,171 @@
+{
+  "id": "g6-m02-l04",
+  "order": 4,
+  "title": "Converting units with ratio reasoning",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.RP.A.3.d", "MP6"],
+  "objective": "Your child treats a unit conversion as a ratio: 12 inches to 1 foot, 1,000 grams to 1 kilogram, 2.54 centimeters to 1 inch. They use ratio tables, double number lines and unit rates to convert in both directions (7 feet is 84 inches; 90 inches is 7.5 feet), decide whether to multiply or divide by asking whether the new unit is bigger or smaller, chain two conversions (quarts to pints to cups), and convert between customary and metric units.",
+  "objectiveChild": "I can use a ratio to change a measurement from one unit to another.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A tape measure with inches and centimeters",
+    "A sticky note",
+    "A bottle or box with two units on its label",
+    "Index cards and a marker",
+    "A calculator",
+    "A 1-cup measuring cup",
+    "A pitcher of water",
+    "A 1-quart container or a 2-liter bottle",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "conversion ratio", "meaning": "A ratio that tells how two units compare, such as 12 inches to 1 foot or 1,000 milliliters to 1 liter."},
+    {"word": "unit rate", "meaning": "How many of one unit go with exactly 1 of the other unit, such as 12 inches per foot."},
+    {"word": "customary units", "meaning": "Units used every day in the United States, such as inches, feet, miles, cups and pounds."},
+    {"word": "metric units", "meaning": "Units based on powers of 10, such as centimeters, meters, grams and liters, used in science and in most countries."}
+  ],
+  "prerequisites": ["g6-m02-l01", "g5-m08-l02"],
+  "checks": [
+    {
+      "id": "g6-m02-l04-c1",
+      "prompt": "Say: 'Make a ratio table for feet and inches. Use it to change 4.5 feet to inches, and 102 inches to feet.'",
+      "lookFor": "54 inches and 8.5 feet. The table has rows such as 1 and 12, 4 and 48, 0.5 and 6, 8 and 96. 4.5 feet is 48 + 6 = 54 inches. 102 inches is 96 + 6, which is 8 feet and half a foot.",
+      "ifNotYet": "Start the table with 1 foot and 12 inches and add one row at a time. Ask 'Half a foot is how many inches?' Fill in one ratio table a day for a week, then ask again.",
+      "standards": ["6.RP.A.3.d", "MP6"],
+      "milestone": "All checks right on one day, with the units written on every number."
+    },
+    {
+      "id": "g6-m02-l04-c2",
+      "prompt": "Say: 'There are 2 cups in a pint and 2 pints in a quart. How many cups are in 3 quarts?'",
+      "lookFor": "12 cups. 3 quarts is 6 pints, and 6 pints is 12 cups. Or 1 quart is 4 cups, so 3 quarts is 12 cups.",
+      "ifNotYet": "Pour water to see it: fill a 1-cup measure twice for a pint, then two pints for a quart. Ask 'How many cups in 1 quart? In 3?' Ask again on a new day.",
+      "standards": ["6.RP.A.3.d"],
+      "milestone": "All checks right on one day, with the units written on every number."
+    },
+    {
+      "id": "g6-m02-l04-c3",
+      "prompt": "Say: 'Someone changes 6 meters to centimeters and gets 0.06 centimeters. What would you say to them?'",
+      "lookFor": "Centimeters are much smaller than meters, so there should be many more of them, not fewer. 1 meter is 100 centimeters, so 6 meters is 600 centimeters.",
+      "ifNotYet": "Hold a meter stick or tape measure next to a single centimeter mark. Ask 'Which unit is smaller? Will you need more of the small unit or fewer?' Ask again on a new day.",
+      "standards": ["6.RP.A.3.d", "MP6"],
+      "milestone": "All checks right on one day, with the units written on every number."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Converting units with ratio reasoning",
+        "instructions_parent": "Before each problem, your child points to the bigger unit on the conversion card and says \"more\" or \"fewer\", then writes the answer with its unit. The card at the top of the page has every fact they need.",
+        "items": [
+          {"type": "info", "visual": {"kind": "card", "title": "Conversion card", "text": "1 ft = 12 in  ·  1 yd = 3 ft  ·  1 mi = 5,280 ft  ·  1 in = 2.54 cm\n1 lb = 16 oz  ·  1 c = 8 fl oz  ·  1 pt = 2 c  ·  1 qt = 2 pt  ·  1 gal = 4 qt\n1 hr = 60 min  ·  1 m = 100 cm  ·  1 km = 1,000 m\n1 kg = 1,000 g  ·  1 L = 1,000 mL"}},
+          {"type": "problem", "text": "6 feet = ______ inches", "answer": "none", "big": true, "work": 0.45},
+          {"type": "problem", "text": "4 yards = ______ feet", "answer": "none", "big": true, "work": 0.45},
+          {"type": "problem", "text": "48 inches = ______ feet", "answer": "none", "big": true, "work": 0.45},
+          {"type": "problem", "text": "The drive to the lake takes 3.5 hours. That is ______ minutes.", "answer": "none", "work": 0.45},
+          {"type": "problem", "text": "A big jug holds 4,500 milliliters of lemonade. That is ______ liters.", "answer": "none", "work": 0.45},
+          {"type": "problem", "text": "Yaw's walk to school is 2.3 kilometers. That is ______ meters.", "answer": "none", "work": 0.45},
+          {"type": "problem", "text": "A bag of dog food weighs 40 ounces. That is ______ pounds.", "answer": "none", "work": 0.45},
+          {"type": "problem", "text": "Tomás says 10 quarts is 40 gallons. Fix it: 10 quarts = ______ gallons.", "answer": "none", "work": 0.45},
+          {"type": "problem", "text": "Gabriela's bookshelf board is 5 feet long. How long is it in centimeters? (1 in = 2.54 cm)", "answer": "box", "box_width": 1.8, "work": 0.8},
+          {"type": "problem", "text": "Mei's pancake recipe needs 3 cups of milk, and there is a full 1 quart carton in the fridge. Is that enough? How much is left over?", "answer": "lines", "lines": 1, "work": 0.5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "12 inches to 1 foot is a ratio. 5 feet is 5 groups of 12 inches, which is 60 inches. 30 inches is 30 ÷ 12, which is 2.5 feet.", "show": [{"text": "1 ft : 12 in"}, {"text": "5 ft = 60 in"}, {"text": "30 in = 2.5 ft"}]},
+      {
+        "type": "equation",
+        "say": "How many inches are in 7 feet? Each foot is 12 inches.",
+        "a": 7,
+        "b": 12,
+        "op": "×",
+        "options": [19, 74, 84],
+        "answer": 84,
+        "hints": [
+          "Inches are smaller than feet, so you need more of them. Multiply or divide?",
+          "7 groups of 12 inches. What is 7 × 12?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A rope is 15 feet long. Every 3 feet make a yard. How many yards long is the rope?",
+        "a": 15,
+        "b": 3,
+        "op": "÷",
+        "options": [5, 12, 45],
+        "answer": 5,
+        "hints": [
+          "Yards are bigger than feet, so you need fewer of them. Multiply or divide?",
+          "How many groups of 3 feet fit in 15 feet?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A board is 90 inches long. How many feet is that?",
+        "options": [{"text": "1,080 feet"}, {"text": "9 feet"}, {"text": "7.5 feet"}],
+        "answer": 2,
+        "hints": [
+          "Feet are bigger than inches, so the number of feet will be smaller. Divide 90 by what?",
+          "84 inches is 7 feet. 6 inches more is half a foot."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "To change the first unit to the second unit, do you multiply or divide?",
+        "bins": [{"text": "Multiply"}, {"text": "Divide"}],
+        "items": [
+          {"text": "feet to inches", "bin": 0},
+          {"text": "grams to kilograms", "bin": 1},
+          {"text": "hours to minutes", "bin": 0},
+          {"text": "ounces to pounds", "bin": 1},
+          {"text": "liters to milliliters", "bin": 0},
+          {"text": "inches to yards", "bin": 1}
+        ],
+        "hints": [
+          "Is the new unit smaller or bigger? A smaller unit means you need more of them.",
+          "Going to a smaller unit, multiply. Going to a bigger unit, divide. A minute is smaller than an hour, and a pound is bigger than an ounce."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "1 inch is exactly 2.54 centimeters. How many centimeters is 10 inches?",
+        "options": [{"text": "25.4 cm"}, {"text": "3.94 cm"}, {"text": "12.54 cm"}],
+        "answer": 0,
+        "hints": [
+          "Centimeters are smaller than inches, so there will be more centimeters than inches.",
+          "Each inch is 2.54 centimeters. 10 inches is 10 × 2.54."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these lengths in order from shortest to longest.",
+        "items": [{"text": "30 inches"}, {"text": "1 yard"}, {"text": "1 meter"}, {"text": "3.5 feet"}],
+        "hints": [
+          "Change them all to inches. 1 yard is 3 feet, which is 36 inches. 3.5 feet is 42 inches.",
+          "1 meter is 100 centimeters, and 100 ÷ 2.54 is a little more than 39 inches."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A running track is 400 meters around. How many laps make 2 kilometers?",
+        "options": [{"text": "50 laps"}, {"text": "5 laps"}, {"text": "800 laps"}],
+        "answer": 1,
+        "hints": [
+          "1 kilometer is 1,000 meters. How many meters is 2 kilometers?",
+          "2,000 meters ÷ 400 meters for each lap. How many 400s fit in 2,000?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You changed units with ratios: multiply to get a smaller unit, divide to get a bigger one.",
+        "offscreen": "Measure your height in inches. Then change it to feet and to centimeters."
+      }
+    ]
+  }
+}

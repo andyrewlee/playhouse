@@ -1,0 +1,78 @@
+{
+  "id": "k3-s01",
+  "number": 60,
+  "title": "Pushes and pulls",
+  "theme": "What makes things start, stop and turn? Hunt for pushes and pulls, compare little pushes with big ones, send a ball around a corner, and build a ball run that does its job.",
+  "lessons": ["k3-s01-l01", "k3-s01-l02", "k3-s01-l03", "k3-s01-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "k3-s01-check-01",
+      "prompt": "Put a toy on a scarf, out of reach. Say: 'Bring the toy to you without getting up. Was that a push or a pull? How do you know?'",
+      "lookFor": "Pulls the scarf and says it was a pull because the toy came closer.",
+      "ifNotYet": "Revisit k3-s01-l01. Name one push and one pull at each meal for a week, asking 'to me or away from me?', then ask again with something new.",
+      "standards": ["K-PS2-1"],
+      "lessons": ["k3-s01-l01"]
+    },
+    {
+      "id": "k3-s01-check-02",
+      "prompt": "Put a cup on the floor, off to one side. Say: 'I'm going to roll this ball straight. Use this book to make it go to the cup.' Roll three times.",
+      "lookFor": "Slants the book so that the ball turns toward the cup, and moves the book if it misses.",
+      "ifNotYet": "Revisit k3-s01-l03. Roll a ball at a slanted book for five minutes a day, with your child pointing to the new path before each roll.",
+      "standards": ["K-PS2-2"],
+      "lessons": ["k3-s01-l03"]
+    },
+    {
+      "id": "k3-s01-check-03",
+      "prompt": "Say: 'The cat keeps knocking over her water bowl. Before we build something, what would you ask? What must the new bowl do?'",
+      "lookFor": "A question about the problem, such as 'How does she knock it over?', and a must, such as 'It must not tip'.",
+      "ifNotYet": "Revisit k3-s01-l04. Pick one small problem a day and take turns finishing the sentence 'It must...', then ask again with a new problem.",
+      "standards": ["K-2-ETS1-1"],
+      "lessons": ["k3-s01-l04"]
+    },
+    {
+      "id": "k3-s01-check-04",
+      "prompt": "Put a toy car on a line. Say: 'Make it stop close to the line. Now make it go far. What was different?'",
+      "lookFor": "A little push, then a big push, and says that a bigger push makes it go farther or faster.",
+      "ifNotYet": "Revisit k3-s01-l02. Do one tiny and one giant push a day with the same car, stand at both stopping places, then ask again.",
+      "standards": ["K-PS2-1"],
+      "lessons": ["k3-s01-l02"]
+    },
+    {
+      "id": "k3-s01-check-05",
+      "prompt": "Draw a row of 5 smiles, then a row of 2 smiles and 3 lines. Say: 'Two ramps were built to send a ball to a cup. A smile is a hit. Which ramp does its job better? How can you tell?'",
+      "lookFor": "Picks the row with 5 smiles because it hit every time, or more times.",
+      "ifNotYet": "Revisit k3-s01-l03. Mark hits and misses for any throwing game this week, and ask which way of throwing works better and how the marks show it.",
+      "standards": ["K-PS2-2"],
+      "lessons": ["k3-s01-l03", "k3-s01-l04"]
+    },
+    {
+      "id": "k3-s01-check-06",
+      "prompt": "Say: 'I want to make something to carry five eggs to Grandma's house. Which of these is a must: it is pink, it has a bow, or the eggs don't break? Tell me one more must.'",
+      "lookFor": "The eggs don't break, and another real must, such as 'it holds five' or 'I can carry it'.",
+      "ifNotYet": "Revisit k3-s01-l04. Look at two things in the kitchen and ask, 'What must this do? What is just nice?', then ask again.",
+      "standards": ["K-2-ETS1-1"],
+      "lessons": ["k3-s01-l04"]
+    },
+    {
+      "id": "k3-s01-check-m1",
+      "prompt": "Put a ball between you, and a toy to one side. Say: 'Push the ball gently to me. Now push it to me faster. Now make it go to the toy instead of to me. Tell me what you changed each time.'",
+      "lookFor": "A little push, a bigger push, then a push in a new direction or a bumper, and says what was different.",
+      "ifNotYet": "Revisit k3-s01-l02 and k3-s01-l03. Play Call the Shot from the unit activities a few times, then ask again.",
+      "standards": ["K-PS2-1", "K-PS2-2"],
+      "lessons": ["k3-s01-l02", "k3-s01-l03"]
+    },
+    {
+      "id": "k3-s01-check-m2",
+      "prompt": "Give your child a book, a cardboard channel and some blocks. Say: 'This car must get down from the chair and stop at the pillow. What must your ramp do? Build it, test it twice, and tell me if it works.'",
+      "lookFor": "Says what it must do, builds a slope, tests it, and uses what happened to say yes, no or what to change.",
+      "ifNotYet": "Revisit k3-s01-l04. Rebuild the ball run one piece at a time over a few days, asking 'Did it do what it must do?' after each test.",
+      "standards": ["K-PS2-2", "K-2-ETS1-1"],
+      "lessons": ["k3-s01-l04"]
+    }
+  ]
+}

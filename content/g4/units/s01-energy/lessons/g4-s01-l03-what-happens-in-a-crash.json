@@ -1,0 +1,120 @@
+{
+  "id": "g4-s01-l03",
+  "order": 3,
+  "title": "What happens in a crash?",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["4-PS3-3"],
+  "objective": "Your child asks questions about collisions, predicts and tests where the energy goes when coins, clay and balls hit, and explains that it is passed on or changed into sound, heat and bending.",
+  "objectiveChild": "I can ask a question about a crash, predict where the energy will go, and test it.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "8 coins, all nickels or all quarters (plus 4 of another kind for the game)",
+    "A ruler or a straight book edge",
+    "Soft modeling clay or play dough",
+    "A small ball that bounces",
+    "A toy car and a book for a ramp",
+    "Sticky tape",
+    "Paper, a pencil and 6 paper slips"
+  ],
+  "vocabulary": [
+    { "word": "collision", "meaning": "When two things bump into each other." },
+    { "word": "predict", "meaning": "To say what you think will happen, and why, before you see it." },
+    { "word": "crumple zone", "meaning": "The part of a car that is built to fold up in a crash, so that it takes energy away from the people." },
+    { "word": "engineer", "meaning": "A person who uses science to design things that solve problems." }
+  ],
+  "prerequisites": ["g4-s01-l01", "g4-s01-l02"],
+  "checks": [
+    {
+      "id": "g4-s01-l03-c1",
+      "prompt": "Put 4 touching coins in a row with a lump of clay in the middle, two coins on each side. Say: 'I'm going to slide a coin into this end. Predict what will happen at the other end, and tell me where the energy will go.'",
+      "lookFor": "The far coin will move little or not at all, because much of the energy goes into squashing the clay, and some into sound.",
+      "ifNotYet": "Run it without the clay and then with it, and look at the dent together. Ask 'What did it take to make that dent?' Then try a crinkled ball of paper instead of clay.",
+      "standards": ["4-PS3-3"],
+      "milestone": "Predicts where the energy goes in a collision and asks a question that can be tested."
+    },
+    {
+      "id": "g4-s01-l03-c2",
+      "prompt": "Give your child a ball. Say: 'Ask me a question about what happens to the energy when this ball hits something. Then tell me how we could find out.'",
+      "lookFor": "A question with one thing to change (height, surface or ball) and one thing to watch (bounce, sound or dent), and a sensible way to test it.",
+      "ifNotYet": "Start the question for them: 'What happens to the bounce if...' Test one a day and have your child write the next one.",
+      "standards": ["4-PS3-3"],
+      "milestone": "Predicts where the energy goes in a collision and asks a question that can be tested."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-s01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "What happens in a crash?",
+        "instructions_parent": "Put the drawings and passage away. Your child answers from memory. In 6, compare the shading in the three pictures. In 7, any question they could really test is right.",
+        "items": [
+          { "type": "problem", "text": "What is a collision? Give an example from today.", "answer": "lines", "lines": 2 },
+          { "type": "choice", "text": "A row of 4 coins is touching. You slide 2 more coins into one end. How many will leave the other end?", "choices": ["1", "2", "4", "6"] },
+          { "type": "problem", "text": "In a collision, the energy of motion can go to different places. Name three.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A ball of clay lands on the floor and doesn't bounce. Dana says, \"Its energy disappeared.\" What really happened to it?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Two toy cars roll into the same wall. One makes a soft tap and the other a loud bang. Which one was probably going faster? How can you tell?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a moving marble hitting a still marble of the same size: before, during and after. Shade the marble that has motion energy in each picture.", "answer": "space", "space": 1.5 },
+          { "type": "problem", "text": "Write a question about collisions that you could test with a ball and a table. What would you change, and what would you watch?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "You must pack a glass ornament to mail. Predict what will happen in a drop if you pack it in a tight metal box, and in a box full of crumpled paper. Use **energy** in your answer.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "When things crash, energy gets passed on or changed. Let's predict some crashes.", "show": [{ "text": "before" }, { "text": "crash!" }, { "text": "after" }] },
+      {
+        "type": "choose",
+        "say": "Five coins touch in a row. You slide one coin into the left end. What happens?",
+        "options": [{ "text": "The coin on the right end shoots off" }, { "text": "The first coin in the row shoots off" }, { "text": "The coin you slid jumps over the row" }],
+        "answer": 0,
+        "hints": ["Which coin has nothing beside it to pass the energy to?", "The energy runs through the row. Which coin gets it last?"]
+      },
+      {
+        "type": "choose",
+        "say": "A rolling marble hits a still marble and stops. Where did most of its motion energy go?",
+        "options": [{ "text": "It disappeared" }, { "text": "It stayed inside the first marble" }, { "text": "It went to the second marble" }],
+        "answer": 2,
+        "hints": ["What is the second marble doing now?", "Something started to move. It needed energy to do that."]
+      },
+      {
+        "type": "choose",
+        "say": "You drop a lump of clay. It lands with a thud and stays there. What did its energy do?",
+        "options": [{ "text": "Ran out before it landed" }, { "text": "Squashed the clay and made sound and a little heat" }, { "text": "Nothing, because clay has no energy" }],
+        "answer": 1,
+        "hints": ["What does the clay look like after it lands?", "You heard a thud and you can see a flat side. Both took energy."]
+      },
+      {
+        "type": "sort",
+        "say": "What is each one made to do with energy in a crash?",
+        "bins": [{ "text": "Pass it on" }, { "text": "Soak it up" }],
+        "items": [
+          { "text": "a cue ball in pool", "bin": 0 },
+          { "text": "foam in a bike helmet", "bin": 1 },
+          { "text": "a bat hitting a baseball", "bin": 0 },
+          { "text": "a crumple zone", "bin": 1 },
+          { "text": "a gym mat", "bin": 1 }
+        ],
+        "hints": ["Does it get squashed, or does it send something flying?", "Soft or folding things take in energy. Hard ones pass it along."]
+      },
+      {
+        "type": "choose",
+        "say": "Which question about a crash could you test at your table?",
+        "options": [{ "text": "Are crashes bad?" }, { "text": "Why is the ball red?" }, { "text": "Does the ball bounce higher if I drop it from higher?" }],
+        "answer": 2,
+        "hints": ["Which one has something you can change and something you can measure?", "You could change the drop height. What would you watch?"]
+      },
+      {
+        "type": "choose",
+        "say": "Why do engineers build the front of a car to fold up?",
+        "options": [{ "text": "Folding metal takes energy, so less reaches the people" }, { "text": "It costs less to fix" }, { "text": "It makes the car go faster" }],
+        "answer": 0,
+        "hints": ["The car's energy has to go somewhere. Where do you not want it to go?", "Think of the clay in the row of coins. What happened to the coin behind it?"]
+      },
+      { "type": "done", "say": "You can follow the energy through a crash!", "offscreen": "Find three things at home that are made to be squashed. What does each one protect?" }
+    ]
+  }
+}

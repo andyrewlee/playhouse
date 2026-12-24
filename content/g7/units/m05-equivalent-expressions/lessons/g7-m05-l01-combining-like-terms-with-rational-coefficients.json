@@ -1,0 +1,162 @@
+{
+  "id": "g7-m05-l01",
+  "order": 1,
+  "title": "Combining like terms with rational coefficients",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.EE.A.1", "MP7"],
+  "objective": "Your child adds and subtracts linear expressions by combining like terms when the coefficients are negative numbers, fractions and decimals. They first rewrite each subtraction as adding the opposite, so every term keeps its sign, then collect like terms: 3x − 5 + 2x + 9 = 5x + 4, 4n − 7n = −3n, −2.5y + 6 + 1.5y − 8 = −y − 2 and (1/2)a + (1/3)a = (5/6)a. They check a simplified expression by testing a value.",
+  "objectiveChild": "I can combine like terms with negative, fraction and decimal coefficients to write a simpler equivalent expression.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "6 quarters",
+    "12 pennies or dried beans",
+    "12 small paper slips for IOUs",
+    "A 1-cup measure",
+    "A 1/2-cup measure",
+    "A 1/3-cup measure",
+    "A 1/4-cup measure",
+    "A bowl of dry rice",
+    "Colored pencils in two colors",
+    "Index cards and a marker",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "term", "meaning": "One part of an expression that is added. In 3x − 5 + 2x, the terms are 3x, −5 and 2x, each with the sign in front of it."},
+    {"word": "coefficient", "meaning": "The number multiplied by the variable in a term. In −2.5y the coefficient is −2.5, and in x it is 1."},
+    {"word": "like terms", "meaning": "Terms with exactly the same variable part, such as 4n and −7n, or 6 and −8. They can be combined into one term."},
+    {"word": "constant", "meaning": "A term with no variable, such as 9 or −5. Its value never changes."},
+    {"word": "simplify", "meaning": "To rewrite an expression in an equivalent way with fewer terms, by combining like terms."}
+  ],
+  "prerequisites": ["g6-m08-l06", "g7-m03-l04"],
+  "checks": [
+    {
+      "id": "g7-m05-l01-c1",
+      "prompt": "Write 7k − 4 − 10k + 9. Say: 'Simplify this. Then check your answer with k = 1.'",
+      "lookFor": "−3k + 5 (or 5 − 3k). The check: 7 − 4 − 10 + 9 = 2, and −3 + 5 = 2. Your child keeps the minus sign with the 10k.",
+      "ifNotYet": "Rewrite every subtraction as adding the opposite first (7k + (−4) + (−10k) + 9), then color the k terms in one color and the constants in another. Simplify one expression a day for a week, then ask again.",
+      "standards": ["7.EE.A.1"],
+      "milestone": "All checks right on one day, with one answer checked by a test value."
+    },
+    {
+      "id": "g7-m05-l01-c2",
+      "prompt": "Write 0.6m + 2 − 1.4m − 3.5. Say: 'Write this with as few terms as you can.'",
+      "lookFor": "−0.8m − 1.5. Your child finds 0.6 + (−1.4) = −0.8 and 2 + (−3.5) = −1.5.",
+      "ifNotYet": "Have your child combine the coefficients on their own first, as a plain sum of signed decimals (0.6 + (−1.4)), using a number line if needed. Then put the m back. Do one a day for a week, then ask again.",
+      "standards": ["7.EE.A.1"],
+      "milestone": "All checks right on one day, with one answer checked by a test value."
+    },
+    {
+      "id": "g7-m05-l01-c3",
+      "prompt": "Say: 'Add the expressions (2/3)x − 1 and (1/6)x + 4. Write the sum as simply as you can.'",
+      "lookFor": "(5/6)x + 3. Your child rewrites 2/3 as 4/6 to add the coefficients, and combines −1 + 4 = 3.",
+      "ifNotYet": "Draw a fraction bar split into sixths and shade 2/3 and then 1/6 more. Ask 'How many sixths of an x is that?' Do one fraction sum a day for a week, then ask again.",
+      "standards": ["7.EE.A.1", "MP7"],
+      "milestone": "All checks right on one day, with one answer checked by a test value."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m05-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Combining like terms with rational coefficients",
+        "instructions_parent": "Your child simplifies each expression and writes the simplest form in the box. The work space is for grouping like terms.",
+        "items": [
+          {"type": "problem", "text": "**6x + 4x**", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "**9y − 12y**", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "**5a + 7 − 2a − 3**", "answer": "box", "box_width": 2.0, "work": 0.45},
+          {"type": "problem", "text": "**−4n + 6 + n − 10**", "answer": "box", "box_width": 2.0, "work": 0.45},
+          {"type": "problem", "text": "Tomás earns d dollars an hour. On Saturday, Tomás works 2.5 hours and spends $4 on a smoothie. On Sunday, Tomás works 1.5 hours and finds 50 cents. Simplify 2.5d − 4 + 1.5d + 0.5 to show how the money changed.", "answer": "box", "box_width": 2.0, "work": 0.45},
+          {"type": "problem", "text": "A watermelon weighs x pounds, and the rind is 0.3x pounds. Write the weight of the part you can eat, x − 0.3x, as one term.", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "A track is w meters around. Oluwaseun runs 1/4 of a lap, rests, then runs 1/2 of a lap. Write (1/4)w + (1/2)w as one term.", "answer": "box", "box_width": 2.0, "work": 0.45},
+          {"type": "problem", "text": "**(2/3)c − 5 − (1/6)c + 2**", "answer": "box", "box_width": 2.0, "work": 0.6},
+          {"type": "problem", "text": "In a board game, Hana scores 3x − 8 points in round one and −5x + 2 points in round two, where x is the number of gems found. Add the two rounds and simplify.", "answer": "box", "box_width": 2.0, "work": 0.45},
+          {"type": "problem", "text": "Rafael says 4x − x = 4. Is Rafael right? Test with x = 2, then explain.", "answer": "lines", "lines": 2, "work": 0.5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Turn the subtraction into adding the opposite, so each term keeps its sign. Then put like terms together: 3x and 2x make 5x, and negative 5 and 9 make 4.", "show": [{"text": "3x − 5 + 2x + 9"}, {"text": "3x + 2x + (−5) + 9"}, {"text": "5x + 4"}]},
+      {
+        "type": "choose",
+        "say": "Which expression is equivalent to 4n − 7n?",
+        "options": [{"text": "3n"}, {"text": "−11n"}, {"text": "−3n"}],
+        "answer": 2,
+        "hints": [
+          "4n − 7n is 4n plus negative 7n. What is 4 + (−7)?",
+          "4 + (−7) is negative 3, so you have negative 3 n's."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which expression is equivalent to −2.5y + 6 + 1.5y − 8?",
+        "options": [{"text": "−y − 2"}, {"text": "y − 2"}, {"text": "−4y + 14"}],
+        "answer": 0,
+        "hints": [
+          "Put the y terms together first. What is negative 2.5 plus 1.5?",
+          "Negative 2.5 plus 1.5 is negative 1, so that's negative y. Now find 6 + (−8)."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which expression is equivalent to (1/2)a + (1/3)a?",
+        "options": [{"text": "(2/5)a"}, {"text": "(5/6)a"}, {"text": "(1/6)a"}],
+        "answer": 1,
+        "hints": [
+          "Add the coefficients 1/2 and 1/3. What common denominator works for both?",
+          "1/2 is 3/6 and 1/3 is 2/6. How many sixths is that altogether?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the terms: which ones are like terms with 3x, and which are not?",
+        "bins": [{"text": "Like terms with 3x"}, {"text": "Not like terms with 3x"}],
+        "items": [
+          {"text": "−x", "bin": 0},
+          {"text": "0.5x", "bin": 0},
+          {"text": "(2/3)x", "bin": 0},
+          {"text": "3", "bin": 1},
+          {"text": "3y", "bin": 1},
+          {"text": "−3", "bin": 1}
+        ],
+        "hints": [
+          "Like terms have exactly the same variable part. Does the term have an x, and nothing else?",
+          "The number in front can be anything, even negative or a fraction. A term with no x, or with a y, is not like 3x."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps for simplifying 6 − 2x + 5x − 10 in order, from the first line to the last.",
+        "items": [
+          {"text": "6 − 2x + 5x − 10"},
+          {"text": "6 + (−2x) + 5x + (−10)"},
+          {"text": "(−2x + 5x) + (6 + (−10))"},
+          {"text": "3x − 4"}
+        ],
+        "hints": [
+          "The first line is the problem as it was written. What do you do to every subtraction next?",
+          "After rewriting the subtractions, group the like terms. The last line has only two terms."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Kai says 5x + 3 is the same as 8x. Is Kai right?",
+        "options": [{"text": "Yes. 5 + 3 is 8."}, {"text": "No. It is 15x."}, {"text": "No. 5x and 3 are not like terms."}],
+        "answer": 2,
+        "hints": [
+          "Is 3 a number of x's, or just a number?",
+          "Try x = 2. 5 times 2 plus 3 is 13, but 8 times 2 is 16. Do they match?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You turned subtractions into adding opposites and combined like terms, even with negative, fraction and decimal coefficients.",
+        "offscreen": "Write a long expression with x terms and plain numbers, like 2x − 7 + 0.5x + 3 − x. Ask someone at home to simplify it while you do too, then check both answers with x = 2."
+      }
+    ]
+  }
+}

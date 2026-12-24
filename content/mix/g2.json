@@ -1,0 +1,3131 @@
+{
+	"level": "g2",
+	"weeks": [
+		{
+			"problems": [
+				{
+					"ask": "You have 16 blueberries. You eat 6, then you eat 3 more. How many are left?",
+					"answer": "7 blueberries",
+					"from": "g2-m01-l02",
+					"how": "16 - 6 is 10. Then 10 - 3 is 7.",
+					"check": "16-6-3 = 7"
+				},
+				{
+					"ask": "Kiri picks 5 plums, then 5 more, then 3 more. How many plums is that?",
+					"answer": "13 plums",
+					"from": "g2-m01-l01",
+					"how": "Start with the double: 5 + 5 is 10. Then 3 more is 13.",
+					"check": "5+5+3 = 13"
+				},
+				{
+					"ask": "A ladybug has 6 legs. How many legs do 2 ladybugs have?",
+					"answer": "12 legs",
+					"from": "g2-m01-l01",
+					"check": "6+6 = 12"
+				},
+				{
+					"ask": "A hen house has 12 eggs in it. Amina carries 5 to the kitchen. How many eggs are still there?",
+					"answer": "7 eggs",
+					"from": "g2-m01-l02",
+					"check": "12-5 = 7"
+				},
+				{
+					"ask": "6 + 7 = ? Say which double helped you.",
+					"answer": "13",
+					"from": "g2-m01-l01",
+					"how": "6 + 6 is 12, and 1 more is 13.",
+					"check": "6+7 = 13"
+				},
+				{
+					"ask": "17 - 9 = ?",
+					"answer": "8",
+					"from": "g2-m01-l02",
+					"how": "Count up: 9 and 1 is 10, and 7 more is 17. That is 8 in all.",
+					"check": "17-9 = 8"
+				},
+				{
+					"ask": "A spider has 8 legs and an ant has 6. How many legs do they have together?",
+					"answer": "14 legs",
+					"from": "g2-m01-l01",
+					"how": "8 + 2 is 10, and 4 more is 14.",
+					"check": "8+6 = 14"
+				},
+				{
+					"ask": "Which adding fact proves that 13 - 8 = 5? Say how it proves it.",
+					"answer": "5 + 8 = 13 (or 8 + 5 = 13). Put back the 8 you took and you have 13 again.",
+					"from": "g2-m01-l02",
+					"how": "Taking away and adding back undo each other.",
+					"check": "5+8 = 13"
+				},
+				{
+					"ask": "Beto says 9 + 8 is 16 because 8 + 8 is 16. What should Beto do next?",
+					"answer": "Add 1 more. 9 + 8 = 17.",
+					"from": "g2-m01-l01",
+					"how": "9 is 1 more than 8, so the total is 1 more than the double.",
+					"check": "9+8 = 17"
+				},
+				{
+					"ask": "14 - 6 = ?",
+					"answer": "8",
+					"from": "g2-m01-l02",
+					"how": "14 - 4 is 10, then 2 more back is 8.",
+					"check": "14-6 = 8"
+				},
+				{
+					"ask": "9 + 5 = ? Fill the ten first.",
+					"answer": "14",
+					"from": "g2-m01-l01",
+					"how": "9 takes 1 from the 5 to make 10. 4 are left, so 14.",
+					"check": "9+5 = 14"
+				},
+				{
+					"ask": "Pim blows up 15 balloons. 7 of them pop! How many are left?",
+					"answer": "8 balloons",
+					"from": "g2-m01-l02",
+					"how": "7 + 8 = 15, so 8 are left.",
+					"check": "15-7 = 8"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "4 + 9 = ?",
+					"answer": "13",
+					"from": "g2-m01-l03",
+					"how": "Turn it around if that is easier: 9 + 4.",
+					"check": "4+9 = 13"
+				},
+				{
+					"ask": "A squirrel hides 14 acorns. It digs up 4 and eats them, then digs up 5 more. How many are still hidden?",
+					"answer": "5 acorns",
+					"from": "g2-m01-l02",
+					"how": "14 - 4 is 10. Then 10 - 5 is 5.",
+					"check": "14-4-5 = 5"
+				},
+				{
+					"ask": "6 + 5 = 11. Write two take-away facts from the same family.",
+					"answer": "11 - 5 = 6 and 11 - 6 = 5",
+					"from": "g2-m01-l03",
+					"how": "The family uses only 5, 6 and 11.",
+					"check": "11-5 = 6"
+				},
+				{
+					"ask": "At a bowling alley, Nia knocks down 7 pins, then 3, then 6. How many pins in all?",
+					"answer": "16 pins",
+					"from": "g2-m01-l01",
+					"how": "7 + 3 makes 10. Then 6 more is 16.",
+					"check": "7+3+6 = 16"
+				},
+				{
+					"ask": "A story says: \"Some bees were in a flower bed. 10 more came. Now there are 28.\" Lev adds 28 + 10. Is that right? Say why.",
+					"answer": "No. 28 is the whole, so take away: 28 - 10 = 18 bees at first.",
+					"from": "g2-m01-l04",
+					"how": "The word \"more\" does not always mean add. Ask whether the ? is the whole or a part.",
+					"check": "28-10 = 18"
+				},
+				{
+					"ask": "8 + 7 = ? Try it from memory.",
+					"answer": "15",
+					"from": "g2-m01-l03",
+					"check": "8+7 = 15"
+				},
+				{
+					"ask": "Jun had 12 toy dinosaurs. An uncle gave Jun some more. Now Jun has 18. How many did the uncle give?",
+					"answer": "6 dinosaurs",
+					"from": "g2-m01-l04",
+					"how": "Write 12 + ? = 18 and count up from 12.",
+					"check": "18-12 = 6"
+				},
+				{
+					"ask": "Suri writes this fact family for 7, 8 and 15: 7 + 8 = 15, 8 + 7 = 15, 15 - 7 = 8, 15 - 5 = 10. Which fact does not belong? What should it be?",
+					"answer": "15 - 5 = 10 does not belong. It should be 15 - 8 = 7.",
+					"from": "g2-m01-l03",
+					"how": "A fact family uses the same three numbers every time.",
+					"check": "15-8 = 7"
+				},
+				{
+					"ask": "34 geese are eating grass. 5 more geese land beside them. How many geese are there now?",
+					"answer": "39 geese",
+					"from": "g2-m01-l04",
+					"check": "34+5 = 39"
+				},
+				{
+					"ask": "8 + 4 = ?",
+					"answer": "12",
+					"from": "g2-m01-l01",
+					"check": "8+4 = 12"
+				},
+				{
+					"ask": "11 - 8 = ?",
+					"answer": "3",
+					"from": "g2-m01-l02",
+					"check": "11-8 = 3"
+				},
+				{
+					"ask": "Some frogs sat on a log. 6 jumped into the pond. Now 11 frogs are on the log. How many were there at first?",
+					"answer": "17 frogs",
+					"from": "g2-m01-l04",
+					"how": "? - 6 = 11. The start is the whole, so put the 6 back with the 11.",
+					"check": "11+6 = 17"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "9 + 9 = ?",
+					"answer": "18",
+					"from": "g2-m01-l03",
+					"check": "9+9 = 18"
+				},
+				{
+					"ask": "\"Ana has 9 pens. Ana has 3 fewer pens than Bo.\" Do you add or take away to find Bo's pens? Say why.",
+					"answer": "Add. Bo has more than Ana, so 9 + 3 = 12 pens.",
+					"from": "g2-m01-l05",
+					"how": "Ask \"Who has more?\" first. Ana has fewer, so Bo has more.",
+					"check": "9+3 = 12"
+				},
+				{
+					"ask": "A baker has 50 rolls. Some are sold. Now 30 are left. How many were sold?",
+					"answer": "20 rolls",
+					"from": "g2-m01-l04",
+					"how": "50 - ? = 30. 5 tens take away 2 tens is 3 tens.",
+					"check": "50-30 = 20"
+				},
+				{
+					"ask": "18 - 9 = ?",
+					"answer": "9",
+					"from": "g2-m01-l02",
+					"check": "18-9 = 9"
+				},
+				{
+					"ask": "A juggler has 5 red balls and 4 blue balls. She loses 2 of them. How many balls are left?",
+					"answer": "7 balls",
+					"from": "g2-m01-l06",
+					"how": "First find all the balls: 5 + 4 = 9. Then take away the 2 lost ones.",
+					"check": "5+4-2 = 7"
+				},
+				{
+					"ask": "16 - 7 = ? Use a fact you know.",
+					"answer": "9",
+					"from": "g2-m01-l03",
+					"how": "7 + 9 = 16.",
+					"check": "16-7 = 9"
+				},
+				{
+					"ask": "Tala's dog has 13 toys. Tala's cat has 9 fewer toys than the dog. How many toys does the cat have?",
+					"answer": "4 toys",
+					"from": "g2-m01-l05",
+					"check": "13-9 = 4"
+				},
+				{
+					"ask": "7 + 4 = ?",
+					"answer": "11",
+					"from": "g2-m01-l01",
+					"check": "7+4 = 11"
+				},
+				{
+					"ask": "A soccer team has 11 players on the field. A basketball team has 5. How many more players does the soccer team have?",
+					"answer": "6 players",
+					"from": "g2-m01-l05",
+					"how": "Draw two bars that start at the same edge. The extra piece is the answer.",
+					"check": "11-5 = 6"
+				},
+				{
+					"ask": "20 penguins stand on the ice. 6 dive in. Then 4 climb back out. How many penguins are on the ice now?",
+					"answer": "18 penguins",
+					"from": "g2-m01-l06",
+					"how": "First 20 - 6 = 14. Then 14 + 4 = 18.",
+					"check": "20-6+4 = 18"
+				},
+				{
+					"ask": "Ravi has 25 stamps. That is 5 more stamps than Meg has. How many stamps does Meg have?",
+					"answer": "20 stamps",
+					"from": "g2-m01-l05",
+					"how": "Ravi has more, so Meg has less: 25 - 5.",
+					"check": "25-5 = 20"
+				},
+				{
+					"ask": "\"12 crows are in a tree. 3 fly away, then 6 more fly away.\" Lena says 9 are left. What did Lena forget?",
+					"answer": "The second step. 12 - 3 = 9, then 9 - 6 = 3 crows are left.",
+					"from": "g2-m01-l06",
+					"how": "Lena stopped after the first step. Read the story again to see if everything has happened.",
+					"check": "12-3-6 = 3"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "7 + 9 = ?",
+					"answer": "16",
+					"from": "g2-m01-l03",
+					"check": "7+9 = 16"
+				},
+				{
+					"ask": "12 - 4 = ?",
+					"answer": "8",
+					"from": "g2-m01-l02",
+					"check": "12-4 = 8"
+				},
+				{
+					"ask": "Draw 15 dots and circle them in pairs. How many pairs? Is 15 odd or even?",
+					"answer": "7 pairs and 1 left over, so 15 is odd",
+					"from": "g2-m02-l01",
+					"how": "Even means everyone has a partner. Odd means one is left over.",
+					"check": "7*2+1 = 15"
+				},
+				{
+					"ask": "A shelf has 18 library books. 9 are borrowed. Then 5 come back. How many books are on the shelf?",
+					"answer": "14 books",
+					"from": "g2-m01-l06",
+					"how": "18 - 9 = 9, then 9 + 5 = 14.",
+					"check": "18-9+5 = 14"
+				},
+				{
+					"ask": "Is 9 odd or even? Say how many pairs and what is left over.",
+					"answer": "Odd: 4 pairs and 1 left over",
+					"from": "g2-m02-l01",
+					"check": "4*2+1 = 9"
+				},
+				{
+					"ask": "Ivy found 6 white stones and 7 gray stones. Gus found 16 stones. How many more stones did Gus find than Ivy?",
+					"answer": "3 stones",
+					"from": "g2-m01-l06",
+					"how": "The hidden question is how many Ivy found: 6 + 7 = 13. Then 16 - 13 = 3.",
+					"check": "16-(6+7) = 3"
+				},
+				{
+					"ask": "Make up a story for 14 - ? = 8. Then find the missing number.",
+					"answer": "A good story starts with 14 of something, loses some, and ends with 8. The missing number is 6.",
+					"from": "g2-m01-l04",
+					"how": "The unknown is how many went away, so the story ends by telling you 8 are left.",
+					"check": "14-8 = 6"
+				},
+				{
+					"ask": "Mika says 19 is even because it is a big number. What would you tell Mika?",
+					"answer": "Size does not matter. 19 makes 9 pairs with 1 left over, so it is odd.",
+					"from": "g2-m02-l01",
+					"how": "Make pairs or draw them to prove it.",
+					"check": "9*2+1 = 19"
+				},
+				{
+					"ask": "Zeke jumped rope 30 times. Hope jumped 8 more times than Zeke. How many times did Hope jump?",
+					"answer": "38 times",
+					"from": "g2-m01-l05",
+					"check": "30+8 = 38"
+				},
+				{
+					"ask": "Oren baked 24 muffins. 8 have seeds on top and the rest are plain. How many are plain?",
+					"answer": "16 muffins",
+					"from": "g2-m01-l04",
+					"how": "24 - 4 is 20, then 4 more back is 16.",
+					"check": "24-8 = 16"
+				},
+				{
+					"ask": "12 dancers want to dance in pairs. Does everyone get a partner? How many pairs?",
+					"answer": "Yes, 6 pairs. 12 is even.",
+					"from": "g2-m02-l01",
+					"check": "12/2 = 6"
+				},
+				{
+					"ask": "An ostrich egg weighs about as much as 24 hen eggs. A goose egg weighs about as much as 3 hen eggs. How many more hen eggs is that for the ostrich egg?",
+					"answer": "21 hen eggs",
+					"from": "g2-m01-l05",
+					"check": "24-3 = 21"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "Is 17 odd or even? Do you say it when you count by 2s from 0?",
+					"answer": "Odd. You skip it: 16, 18.",
+					"from": "g2-m02-l02",
+					"check": "8*2+1 = 17"
+				},
+				{
+					"ask": "8 + 9 = ?",
+					"answer": "17",
+					"from": "g2-m01-l01",
+					"check": "8+9 = 17"
+				},
+				{
+					"ask": "Count by 2s and fill in the blanks: 6, 8, __, 12, __, 16.",
+					"answer": "10 and 14",
+					"from": "g2-m02-l02",
+					"check": "12+2 = 14"
+				},
+				{
+					"ask": "Mars has 2 moons. Neptune has 16 known moons. How many fewer moons does Mars have?",
+					"answer": "14 moons",
+					"from": "g2-m01-l05",
+					"check": "16-2 = 14"
+				},
+				{
+					"ask": "Can 11 kids make two equal tug-of-war teams? Say how you know.",
+					"answer": "No. 5 and 5 make 10, with 1 kid left over. 11 is odd.",
+					"from": "g2-m02-l03",
+					"how": "Only even numbers are doubles.",
+					"check": "5+5+1 = 11"
+				},
+				{
+					"ask": "Some ants were on a crumb. 4 more came. Then 6 left. Now there are 10 ants. How many were there at first?",
+					"answer": "12 ants",
+					"from": "g2-m01-l06",
+					"how": "Work backward. Put the 6 back: 16. Take away the 4 that came: 12.",
+					"check": "10+6-4 = 12"
+				},
+				{
+					"ask": "Two puppies share 16 treats equally. How many does each puppy get?",
+					"answer": "8 treats",
+					"from": "g2-m02-l03",
+					"how": "16 = 8 + 8.",
+					"check": "16/2 = 8"
+				},
+				{
+					"ask": "40 people are on a ferry. 10 get off at the first island and 5 get off at the next. How many are still on the ferry?",
+					"answer": "25 people",
+					"from": "g2-m01-l06",
+					"how": "40 - 10 = 30, then 30 - 5 = 25.",
+					"check": "40-10-5 = 25"
+				},
+				{
+					"ask": "Write 12 as a double: 12 = __ + __.",
+					"answer": "12 = 6 + 6",
+					"from": "g2-m02-l03",
+					"check": "6+6 = 12"
+				},
+				{
+					"ask": "Bea counts 13 socks in the wash. Can every sock have a partner?",
+					"answer": "No. 6 pairs and 1 sock is left over.",
+					"from": "g2-m02-l01",
+					"check": "6*2+1 = 13"
+				},
+				{
+					"ask": "Mittens hang on a line in pairs. Count by 2s: how many mittens are in 7 pairs?",
+					"answer": "14 mittens",
+					"from": "g2-m02-l02",
+					"how": "2, 4, 6, 8, 10, 12, 14.",
+					"check": "7*2 = 14"
+				},
+				{
+					"ask": "Dario counts back for 12 - 3 like this: \"12, 11, 10.\" Dario says 10. What went wrong?",
+					"answer": "Dario counted 12 as a hop. The hops land on 11, 10, 9, so 12 - 3 = 9.",
+					"from": "g2-m01-l02",
+					"how": "The start number is not a hop. Or think 9 + 3 = 12.",
+					"check": "12-3 = 9"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "An array has 2 rows of 5. Write one sum for the rows and one for the columns.",
+					"answer": "Rows: 5 + 5 = 10. Columns: 2 + 2 + 2 + 2 + 2 = 10.",
+					"from": "g2-m02-l05",
+					"how": "Columns go up and down. There are 5 of them with 2 in each.",
+					"check": "2+2+2+2+2 = 10"
+				},
+				{
+					"ask": "Tuan finds 4 rows of 3 by adding 4 + 3 = 7. What mistake is that?",
+					"answer": "Tuan added the rows to the number in a row. It should be 3 + 3 + 3 + 3 = 12.",
+					"from": "g2-m02-l04",
+					"how": "Draw it: 4 rows with 3 dots in each. Then count one row at a time.",
+					"check": "3+3+3+3 = 12"
+				},
+				{
+					"ask": "Two cousins each blow 8 bubbles. 10 of the bubbles pop. How many bubbles are left?",
+					"answer": "6 bubbles",
+					"from": "g2-m01-l06",
+					"how": "Two cousins, so 8 + 8 = 16 bubbles first. Then 16 - 10 = 6.",
+					"check": "8+8-10 = 6"
+				},
+				{
+					"ask": "A shoe shelf has 10 shoes. Is that an even number of shoes? How many pairs?",
+					"answer": "Yes, it is even: 5 pairs",
+					"from": "g2-m02-l01",
+					"check": "10/2 = 5"
+				},
+				{
+					"ask": "Write the even number that comes right after 12, and the odd number that comes right after 12.",
+					"answer": "14 is even and 13 is odd",
+					"from": "g2-m02-l02",
+					"check": "12+2 = 14"
+				},
+				{
+					"ask": "A cow drinks 30 gallons of water on a hot day. A horse drinks 10 gallons. How many fewer gallons does the horse drink?",
+					"answer": "20 gallons",
+					"from": "g2-m01-l05",
+					"check": "30-10 = 20"
+				},
+				{
+					"ask": "You turn an array of 4 rows of 3 on its side. Does the total change? Say why.",
+					"answer": "No, it is still 12. No dots were added or taken away. It is now 3 rows of 4.",
+					"from": "g2-m02-l05",
+					"how": "Turning swaps the rows and the columns but keeps every dot.",
+					"check": "4+4+4 = 12"
+				},
+				{
+					"ask": "A game board has 5 rows of 4 squares. How many squares?",
+					"answer": "20 squares",
+					"from": "g2-m02-l04",
+					"how": "Add the same number once for each row.",
+					"check": "4+4+4+4+4 = 20"
+				},
+				{
+					"ask": "A pizza shop makes 15 pizzas. It sells 7, then 4 more. How many pizzas are left?",
+					"answer": "4 pizzas",
+					"from": "g2-m01-l06",
+					"how": "15 - 7 = 8, then 8 - 4 = 4.",
+					"check": "15-7-4 = 4"
+				},
+				{
+					"ask": "Which double makes 18?",
+					"answer": "9 + 9",
+					"from": "g2-m02-l03",
+					"check": "9+9 = 18"
+				},
+				{
+					"ask": "Paloma has some seeds. She plants 20 of them and 15 are left. How many seeds did she have at first?",
+					"answer": "35 seeds",
+					"from": "g2-m01-l04",
+					"how": "? - 20 = 15. Put the planted seeds back.",
+					"check": "15+20 = 35"
+				},
+				{
+					"ask": "Draw an array with 3 rows of 2. Write a sum for the rows.",
+					"answer": "2 + 2 + 2 = 6",
+					"from": "g2-m02-l04",
+					"check": "3*2 = 6"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "An array's rows add 2 + 2 + 2 + 2. What sum adds its columns?",
+					"answer": "4 + 4 = 8",
+					"from": "g2-m02-l05",
+					"how": "4 rows of 2 has 2 columns with 4 in each.",
+					"check": "4+4 = 8"
+				},
+				{
+					"ask": "13 - 9 = ?",
+					"answer": "4",
+					"from": "g2-m01-l03",
+					"how": "9 + 4 = 13.",
+					"check": "13-9 = 4"
+				},
+				{
+					"ask": "An egg box has 2 rows of 3 eggs. How many eggs?",
+					"answer": "6 eggs",
+					"from": "g2-m02-l04",
+					"check": "3+3 = 6"
+				},
+				{
+					"ask": "A marching band stands in 5 rows with 3 players in each row. How many players?",
+					"answer": "15 players",
+					"from": "g2-m02-l06",
+					"check": "3+3+3+3+3 = 15"
+				},
+				{
+					"ask": "What number is 4 hundreds, 6 tens and 1 one?",
+					"answer": "461",
+					"from": "g2-m03-l01",
+					"check": "4*100+6*10+1 = 461"
+				},
+				{
+					"ask": "How many pairs can you make from 20 buttons? Is 20 odd or even?",
+					"answer": "10 pairs, even",
+					"from": "g2-m02-l01",
+					"check": "20/2 = 10"
+				},
+				{
+					"ask": "In 735, what does the 3 mean?",
+					"answer": "3 tens, or 30",
+					"from": "g2-m03-l01",
+					"check": "3*10 = 30"
+				},
+				{
+					"ask": "Imani plants 2 rows of 5 beans. Jack plants 3 rows of 3 beans. Who plants more? How many more?",
+					"answer": "Imani, by 1. She has 10 and Jack has 9.",
+					"from": "g2-m02-l06",
+					"how": "Find both totals first: 5 + 5 = 10 and 3 + 3 + 3 = 9. Then compare.",
+					"check": "(5+5)-(3+3+3) = 1"
+				},
+				{
+					"ask": "Yaw has 9 marbles in one pocket and 6 in the other. He gives 8 to his sister. How many does Yaw have now?",
+					"answer": "7 marbles",
+					"from": "g2-m01-l06",
+					"how": "9 + 6 = 15, then 15 - 8 = 7.",
+					"check": "9+6-8 = 7"
+				},
+				{
+					"ask": "Solomon writes 7 hundreds and 2 ones as 72. What did Solomon forget?",
+					"answer": "The 0 for no tens. It should be 702.",
+					"from": "g2-m03-l01",
+					"how": "Each place needs a digit. A 0 holds the empty tens place.",
+					"check": "700+2 = 702"
+				},
+				{
+					"ask": "A baker sets out 4 rows of 5 buns. How many buns? Write the sum.",
+					"answer": "5 + 5 + 5 + 5 = 20 buns",
+					"from": "g2-m02-l06",
+					"check": "5+5+5+5 = 20"
+				},
+				{
+					"ask": "Write the number with 5 ones, 2 hundreds and 9 tens. Look out: the order is mixed up!",
+					"answer": "295",
+					"from": "g2-m03-l01",
+					"how": "Put hundreds first, then tens, then ones.",
+					"check": "200+90+5 = 295"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "What number is 6 hundreds, 0 tens and 0 ones?",
+					"answer": "600",
+					"from": "g2-m03-l02",
+					"check": "6*100 = 600"
+				},
+				{
+					"ask": "Count by 10s: 270, 280, 290, __, __.",
+					"answer": "300 and 310",
+					"from": "g2-m03-l03",
+					"how": "After 29 tens come 30 tens, and that is 300.",
+					"check": "290+20 = 310"
+				},
+				{
+					"ask": "A tray has 5 rows of 2 ice pops. How many ice pops?",
+					"answer": "10 ice pops",
+					"from": "g2-m02-l06",
+					"check": "2+2+2+2+2 = 10"
+				},
+				{
+					"ask": "A step counter shows 598 steps. You take 4 more steps. Say each number you see.",
+					"answer": "599, 600, 601, 602",
+					"from": "g2-m03-l03",
+					"check": "598+4 = 602"
+				},
+				{
+					"ask": "A wall has 3 rows of 5 hooks. Coats hang on 7 hooks. How many hooks are empty?",
+					"answer": "8 hooks",
+					"from": "g2-m02-l06",
+					"how": "First 5 + 5 + 5 = 15 hooks. Then 15 - 7 = 8.",
+					"check": "5+5+5-7 = 8"
+				},
+				{
+					"ask": "Count by 5s: 385, 390, 395, __, __.",
+					"answer": "400 and 405",
+					"from": "g2-m03-l03",
+					"check": "395+10 = 405"
+				},
+				{
+					"ask": "A puppy weighs 7 pounds. It gains 4 pounds in June and 5 pounds in July. How much does it weigh now?",
+					"answer": "16 pounds",
+					"from": "g2-m01-l06",
+					"how": "7 + 4 = 11, then 11 + 5 = 16.",
+					"check": "7+4+5 = 16"
+				},
+				{
+					"ask": "A box holds 100 paper cups. How many cups are in 5 boxes?",
+					"answer": "500 cups",
+					"from": "g2-m03-l02",
+					"check": "5*100 = 500"
+				},
+				{
+					"ask": "20 = __ + __. Use two equal numbers.",
+					"answer": "10 + 10",
+					"from": "g2-m02-l03",
+					"check": "10+10 = 20"
+				},
+				{
+					"ask": "Hugo says 400 has 4 tens in it, because of the 4. What would you tell Hugo?",
+					"answer": "The 4 means 4 hundreds. Each hundred is 10 tens, so 400 is 40 tens.",
+					"from": "g2-m03-l02",
+					"how": "Count the tens: 10 tens make 100, 20 make 200, 30 make 300, 40 make 400.",
+					"check": "400/10 = 40"
+				},
+				{
+					"ask": "Sana had 45 beads. She used some to make a necklace. Now she has 40. How many did she use?",
+					"answer": "5 beads",
+					"from": "g2-m01-l04",
+					"check": "45-40 = 5"
+				},
+				{
+					"ask": "How many hundreds, tens and ones are in 850?",
+					"answer": "8 hundreds, 5 tens, 0 ones",
+					"from": "g2-m03-l01",
+					"check": "8*100+5*10 = 850"
+				}
+			]
+		},
+		{
+			"timed": 25,
+			"problems": [
+				{
+					"ask": "Write 586 in expanded form.",
+					"answer": "500 + 80 + 6",
+					"from": "g2-m03-l05",
+					"check": "500+80+6 = 586"
+				},
+				{
+					"ask": "Count back by 1s: 702, 701, __, __.",
+					"answer": "700 and 699",
+					"from": "g2-m03-l03",
+					"check": "701-2 = 699"
+				},
+				{
+					"ask": "900 + 40 = ?",
+					"answer": "940",
+					"from": "g2-m03-l05",
+					"check": "900+40 = 940"
+				},
+				{
+					"ask": "A kangaroo hops 25 feet in one hop. A frog hops 7 feet. How many more feet does the kangaroo hop?",
+					"answer": "18 feet",
+					"from": "g2-m01-l05",
+					"how": "25 - 5 is 20, then 2 more back is 18.",
+					"check": "25-7 = 18"
+				},
+				{
+					"ask": "Which one is 407 in expanded form: 400 + 70, or 400 + 7? Say why.",
+					"answer": "400 + 7. The 7 is in the ones place, and there are 0 tens.",
+					"from": "g2-m03-l05",
+					"how": "400 + 70 would be 470.",
+					"check": "400+7 = 407"
+				},
+				{
+					"ask": "Which of these numbers are odd: 6, 11, 14, 19?",
+					"answer": "11 and 19",
+					"from": "g2-m02-l02",
+					"how": "You skip odd numbers when you count by 2s.",
+					"check": "9*2+1 = 19"
+				},
+				{
+					"ask": "What number is 3 + 700 + 20?",
+					"answer": "723",
+					"from": "g2-m03-l05",
+					"how": "Find the hundreds first, then the tens, then the ones.",
+					"check": "3+700+20 = 723"
+				},
+				{
+					"ask": "There are 17 kids at the pool. 8 go home. Then 10 more kids come. How many kids are at the pool now?",
+					"answer": "19 kids",
+					"from": "g2-m01-l06",
+					"how": "17 - 8 = 9, then 9 + 10 = 19.",
+					"check": "17-8+10 = 19"
+				},
+				{
+					"ask": "A truck has 8 crates with 100 oranges in each. How many oranges?",
+					"answer": "800 oranges",
+					"from": "g2-m03-l02",
+					"check": "8*100 = 800"
+				},
+				{
+					"ask": "A band sits in 4 rows of 4 chairs. How many chairs?",
+					"answer": "16 chairs",
+					"from": "g2-m02-l06",
+					"check": "4+4+4+4 = 16"
+				},
+				{
+					"ask": "Write 904 in words.",
+					"answer": "nine hundred four",
+					"from": "g2-m03-l04",
+					"check": "900+4 = 904"
+				},
+				{
+					"ask": "Count by 100s: 240, 340, 440, __, __.",
+					"answer": "540 and 640",
+					"from": "g2-m03-l03",
+					"check": "440+200 = 640"
+				},
+				{
+					"ask": "Write three hundred eighteen in digits.",
+					"answer": "318",
+					"from": "g2-m03-l04",
+					"check": "300+18 = 318"
+				},
+				{
+					"ask": "Twins share 14 grapes equally. How many grapes does each twin get?",
+					"answer": "7 grapes",
+					"from": "g2-m02-l03",
+					"check": "14/2 = 7"
+				},
+				{
+					"ask": "Kofi scored 6 goals and Ada scored 9 goals. Their team needs 20 goals to win a prize. How many more goals do they need?",
+					"answer": "5 goals",
+					"from": "g2-m01-l06",
+					"how": "6 + 9 = 15. Then 15 + ? = 20.",
+					"check": "20-(6+9) = 5"
+				},
+				{
+					"ask": "Which digit is in the tens place in 641?",
+					"answer": "4",
+					"from": "g2-m03-l01",
+					"check": "600+4*10+1 = 641"
+				},
+				{
+					"ask": "An array has 3 rows of 4. Which sum adds its columns: 4 + 4 + 4, or 3 + 3 + 3 + 3?",
+					"answer": "3 + 3 + 3 + 3 (both sums make 12)",
+					"from": "g2-m02-l05",
+					"how": "There are 4 columns with 3 in each.",
+					"check": "3+3+3+3 = 12"
+				},
+				{
+					"ask": "Pilar writes \"six hundred twelve\" as 60012. What is the right way? What went wrong?",
+					"answer": "612. Pilar wrote every part she heard: 600 and then 12.",
+					"from": "g2-m03-l04",
+					"how": "The 12 sits in the tens and ones places, where the two zeros are.",
+					"check": "600+12 = 612"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "Put these in order from smallest to greatest: 540, 504, 450.",
+					"answer": "450, 504, 540",
+					"from": "g2-m03-l06",
+					"how": "450 has the fewest hundreds. Then 504 has 0 tens and 540 has 4 tens.",
+					"check": "540-504 = 36"
+				},
+				{
+					"ask": "200 + 5 = ?",
+					"answer": "205",
+					"from": "g2-m03-l05",
+					"check": "200+5 = 205"
+				},
+				{
+					"ask": "A cat has 5 toes on each front paw. It has 4 toes on each back paw. How many toes is that in all?",
+					"answer": "18 toes",
+					"from": "g2-m01-l06",
+					"how": "Front paws: 5 + 5 = 10. Back paws: 4 + 4 = 8. Then 10 + 8 = 18.",
+					"check": "5+5+4+4 = 18"
+				},
+				{
+					"ask": "You save nickels in a jar and count by 5s. You are at 290. What do you say after 3 more nickels?",
+					"answer": "305",
+					"from": "g2-m03-l03",
+					"how": "295, 300, 305.",
+					"check": "290+3*5 = 305"
+				},
+				{
+					"ask": "Which sign goes in the blank: 382 __ 328?",
+					"answer": "382 > 328",
+					"from": "g2-m03-l06",
+					"how": "Same hundreds. 8 tens is more than 2 tens.",
+					"check": "382-328 = 54"
+				},
+				{
+					"ask": "Write 760 in words.",
+					"answer": "seven hundred sixty",
+					"from": "g2-m03-l04",
+					"check": "700+60 = 760"
+				},
+				{
+					"ask": "Wes has 8 crayons. Tia has 4 more crayons than Wes. How many crayons do they have together?",
+					"answer": "20 crayons",
+					"from": "g2-m01-l05",
+					"how": "First find Tia's crayons: 8 + 4 = 12. Then add both: 8 + 12 = 20.",
+					"check": "8+(8+4) = 20"
+				},
+				{
+					"ask": "Chidi says 298 is greater than 401 because it has a 9 and an 8. What would you tell Chidi?",
+					"answer": "Look at the hundreds first. 4 hundreds is more than 2 hundreds, so 401 is greater.",
+					"from": "g2-m03-l06",
+					"how": "The biggest place decides. Big digits in small places cannot make up a hundred.",
+					"check": "401-298 = 103"
+				},
+				{
+					"ask": "Draw 5 rows of 5 dots. Count by 5s to find how many.",
+					"answer": "25",
+					"from": "g2-m02-l04",
+					"check": "5+5+5+5+5 = 25"
+				},
+				{
+					"ask": "Lake Trail is 675 steps long and Hill Trail is 657 steps long. Which trail is longer?",
+					"answer": "Lake Trail, because 675 > 657",
+					"from": "g2-m03-l06",
+					"how": "The hundreds match, so look at the tens.",
+					"check": "675-657 = 18"
+				},
+				{
+					"ask": "Is this always, sometimes or never true? \"If you add 1 to an even number, you get an odd number.\"",
+					"answer": "Always. The new one has no partner, so it is left over.",
+					"from": "g2-m02-l01",
+					"how": "Try 8: it makes 4 pairs. One more dot has nobody to pair with.",
+					"check": "8+1 = 9"
+				},
+				{
+					"ask": "A game has 100-point stars, 10-point coins and 1-point beans. Noa has 3 stars, 6 coins and 2 beans. How many points?",
+					"answer": "362 points",
+					"from": "g2-m03-l05",
+					"check": "3*100+6*10+2 = 362"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "32 + 46 = ?",
+					"answer": "78",
+					"from": "g2-m04-l01",
+					"how": "3 tens and 4 tens is 7 tens. 2 ones and 6 ones is 8 ones.",
+					"check": "32+46 = 78"
+				},
+				{
+					"ask": "Which sign goes in the blank: 799 __ 801?",
+					"answer": "799 < 801",
+					"from": "g2-m03-l06",
+					"how": "7 hundreds is less than 8 hundreds, even with all those 9s.",
+					"check": "801-799 = 2"
+				},
+				{
+					"ask": "54 + 40 = ?",
+					"answer": "94",
+					"from": "g2-m04-l01",
+					"check": "54+40 = 94"
+				},
+				{
+					"ask": "37 + 28 = ?",
+					"answer": "65",
+					"from": "g2-m04-l02",
+					"how": "30 + 20 = 50 and 7 + 8 = 15. Then 50 + 15 = 65.",
+					"check": "37+28 = 65"
+				},
+				{
+					"ask": "15 - 8 = ?",
+					"answer": "7",
+					"from": "g2-m01-l02",
+					"check": "15-8 = 7"
+				},
+				{
+					"ask": "A piano has 52 white keys and 36 black keys. How many keys does it have?",
+					"answer": "88 keys",
+					"from": "g2-m04-l01",
+					"how": "50 + 30 = 80, and 2 + 6 = 8.",
+					"check": "52+36 = 88"
+				},
+				{
+					"ask": "A farmer plants 4 rows of 3 pumpkins and 2 rows of 4 squash. How many plants in all?",
+					"answer": "20 plants",
+					"from": "g2-m02-l06",
+					"how": "Pumpkins: 12. Squash: 8. Then 12 + 8 = 20.",
+					"check": "(3+3+3+3)+(4+4) = 20"
+				},
+				{
+					"ask": "How many tens make 200?",
+					"answer": "20 tens",
+					"from": "g2-m03-l02",
+					"how": "10 tens make each hundred.",
+					"check": "200/10 = 20"
+				},
+				{
+					"ask": "Rosalind sold 46 cups of lemonade on Saturday and 35 cups on Sunday. How many cups?",
+					"answer": "81 cups",
+					"from": "g2-m04-l02",
+					"how": "6 + 5 makes a new ten and 1 one.",
+					"check": "46+35 = 81"
+				},
+				{
+					"ask": "Use the digits 2, 7 and 5 once each. What is the greatest number you can make? How do you know?",
+					"answer": "752. The biggest digit goes in the hundreds place, then the next biggest in the tens.",
+					"from": "g2-m03-l06",
+					"how": "Hundreds are worth the most, so spend the biggest digit there.",
+					"check": "700+50+2 = 752"
+				},
+				{
+					"ask": "Dina is 7. Her sister is 5 years older. How old will her sister be in 2 years?",
+					"answer": "14",
+					"from": "g2-m01-l05",
+					"how": "Her sister is 7 + 5 = 12 now. In 2 years she will be 14.",
+					"check": "7+5+2 = 14"
+				},
+				{
+					"ask": "Deshi says 29 + 44 = 63. What did Deshi forget?",
+					"answer": "The new ten. 9 + 4 = 13, so there are 7 tens and 3 ones: 73.",
+					"from": "g2-m04-l02",
+					"how": "20 + 40 = 60, and 60 + 13 = 73.",
+					"check": "29+44 = 73"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "90 - 63 = ?",
+					"answer": "27",
+					"from": "g2-m04-l04",
+					"how": "Break a ten first: 8 tens and 10 ones.",
+					"check": "90-63 = 27"
+				},
+				{
+					"ask": "Write eight hundred seventy-one in digits.",
+					"answer": "871",
+					"from": "g2-m03-l04",
+					"check": "800+71 = 871"
+				},
+				{
+					"ask": "A dog has 42 teeth when it is grown. A cat has 30. How many more teeth does the dog have?",
+					"answer": "12 teeth",
+					"from": "g2-m04-l03",
+					"check": "42-30 = 12"
+				},
+				{
+					"ask": "Lotte says 82 - 37 = 55. Check by adding. Then fix it.",
+					"answer": "55 + 37 = 92, not 82. The answer is 45.",
+					"from": "g2-m04-l04",
+					"how": "Either Lotte flipped the ones or kept all 8 tens. Break a ten: 7 tens and 12 ones.",
+					"check": "82-37 = 45"
+				},
+				{
+					"ask": "58 + 17 = ?",
+					"answer": "75",
+					"from": "g2-m04-l02",
+					"check": "58+17 = 75"
+				},
+				{
+					"ask": "A kite shop had 73 kites. A windy week came and 48 were sold. How many kites are left?",
+					"answer": "25 kites",
+					"from": "g2-m04-l04",
+					"how": "13 - 8 = 5 ones, and 6 tens - 4 tens = 2 tens.",
+					"check": "73-48 = 25"
+				},
+				{
+					"ask": "Mei counts by 10s: \"480, 490, 4100.\" What should she say after 490? Why?",
+					"answer": "500. 49 tens and 1 more ten is 50 tens, which is 500.",
+					"from": "g2-m03-l03",
+					"how": "Ten tens always bundle into a new hundred.",
+					"check": "490+10 = 500"
+				},
+				{
+					"ask": "61 - 25 = ? Say \"snip\" or \"skip\" first.",
+					"answer": "Snip. 36.",
+					"from": "g2-m04-l04",
+					"how": "Break a ten: 61 is 5 tens and 11 ones. 11 - 5 = 6 and 5 tens - 2 tens = 3 tens.",
+					"check": "61-25 = 36"
+				},
+				{
+					"ask": "A bike rack has 6 bikes with 2 wheels each. One more wheel leans on the wall. How many wheels? Is that odd or even?",
+					"answer": "13 wheels, odd",
+					"from": "g2-m02-l02",
+					"how": "Count by 2s to 12, then 1 more. The extra wheel has no partner.",
+					"check": "6*2+1 = 13"
+				},
+				{
+					"ask": "A bus has 24 people on it. 18 get on at the zoo. Then 10 get off at the park. How many are on the bus now?",
+					"answer": "32 people",
+					"from": "g2-m04-l02",
+					"how": "24 + 18 = 42, then 42 - 10 = 32.",
+					"check": "24+18-10 = 32"
+				},
+				{
+					"ask": "A card game has 41 animal cards and 27 plant cards. How many cards is that?",
+					"answer": "68 cards",
+					"from": "g2-m04-l01",
+					"check": "41+27 = 68"
+				},
+				{
+					"ask": "87 - 34 = ?",
+					"answer": "53",
+					"from": "g2-m04-l03",
+					"how": "8 tens take away 3 tens is 5 tens. 7 ones take away 4 ones is 3 ones.",
+					"check": "87-34 = 53"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "47 + __ = 83",
+					"answer": "36",
+					"from": "g2-m04-l05",
+					"how": "47 + 3 = 50, and 50 + 33 = 83. So 3 + 33 = 36.",
+					"check": "83-47 = 36"
+				},
+				{
+					"ask": "17 + 28 + 33 = ? Circle the two you add first.",
+					"answer": "78, adding 17 + 33 = 50 first",
+					"from": "g2-m04-l06",
+					"how": "7 and 3 make a ten, so 17 + 33 is easy.",
+					"check": "17+28+33 = 78"
+				},
+				{
+					"ask": "Can an array with 5 rows of 2 and an array with 2 rows of 5 have the same total? Say why.",
+					"answer": "Yes, both are 10. One is the other turned on its side.",
+					"from": "g2-m02-l05",
+					"how": "The rows of one are the columns of the other.",
+					"check": "2+2+2+2+2 = 10"
+				},
+				{
+					"ask": "71 - 68 = ? Count up.",
+					"answer": "3",
+					"from": "g2-m04-l05",
+					"how": "From 68: 69, 70, 71. That is 3 hops.",
+					"check": "71-68 = 3"
+				},
+				{
+					"ask": "A parking garage has 80 spots. 53 are taken. How many are empty?",
+					"answer": "27 spots",
+					"from": "g2-m04-l04",
+					"how": "Break a ten: 7 tens and 10 ones.",
+					"check": "80-53 = 27"
+				},
+				{
+					"ask": "Theo has 27 crayons. Mabel has 16 more than Theo. How many crayons do they have together?",
+					"answer": "70 crayons",
+					"from": "g2-m04-l02",
+					"how": "Mabel has 27 + 16 = 43. Then 27 + 43 = 70.",
+					"check": "27+(27+16) = 70"
+				},
+				{
+					"ask": "Grandma is 64 and Uncle Teo is 39. How many years older is Grandma?",
+					"answer": "25 years",
+					"from": "g2-m04-l05",
+					"how": "Count up: 39 + 1 = 40, and 40 + 24 = 64.",
+					"check": "64-39 = 25"
+				},
+				{
+					"ask": "A chess set has 16 white pieces and 16 black pieces. 5 pieces are lost. How many are left?",
+					"answer": "27 pieces",
+					"from": "g2-m01-l06",
+					"how": "16 + 16 = 32. Then 32 - 5 = 27.",
+					"check": "16+16-5 = 27"
+				},
+				{
+					"ask": "Bram says 92 - 57 = 45. How can adding show if Bram is right?",
+					"answer": "45 + 57 = 102, not 92, so Bram is wrong. The answer is 35.",
+					"from": "g2-m04-l05",
+					"how": "Add the answer and the part taken away. You should land back on 92.",
+					"check": "92-57 = 35"
+				},
+				{
+					"ask": "300 + 70 + 8 = ?",
+					"answer": "378",
+					"from": "g2-m03-l05",
+					"check": "300+70+8 = 378"
+				},
+				{
+					"ask": "96 - 45 = ?",
+					"answer": "51",
+					"from": "g2-m04-l03",
+					"check": "96-45 = 51"
+				},
+				{
+					"ask": "A snack mix has 25 nuts, 36 raisins and 15 seeds. How many pieces are in it?",
+					"answer": "76 pieces",
+					"from": "g2-m04-l06",
+					"how": "25 + 15 = 40 first, then 40 + 36.",
+					"check": "25+36+15 = 76"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "74 - 39 = ?",
+					"answer": "35",
+					"from": "g2-m04-l04",
+					"check": "74-39 = 35"
+				},
+				{
+					"ask": "Priya buys 12 apples and 8 pears. She uses 11 of the fruits in a pie. How many fruits are left?",
+					"answer": "9 fruits",
+					"from": "g2-m01-l06",
+					"how": "12 + 8 = 20, then 20 - 11 = 9.",
+					"check": "12+8-11 = 9"
+				},
+				{
+					"ask": "A video has 806 views. The next one has 10 fewer. How many views does the next one have?",
+					"answer": "796 views",
+					"from": "g2-m05-l01",
+					"how": "80 tens take away 1 ten is 79 tens. Keep the 6 ones.",
+					"check": "806-10 = 796"
+				},
+				{
+					"ask": "Ezra adds 13 + 26 + 17 + 34 and gets 70. What did Ezra forget?",
+					"answer": "The new tens from the ones. The tens make 70 and the ones make 20, so it is 90.",
+					"from": "g2-m04-l07",
+					"how": "3 + 6 + 7 + 4 = 20, which is 2 more tens.",
+					"check": "13+26+17+34 = 90"
+				},
+				{
+					"ask": "A maple farm collects 142 gallons of sap on Monday and 124 gallons on Tuesday. On which day does it collect more?",
+					"answer": "Monday, because 142 > 124",
+					"from": "g2-m03-l06",
+					"how": "Same hundreds. 4 tens beats 2 tens.",
+					"check": "142-124 = 18"
+				},
+				{
+					"ask": "44 + 23 + 16 = ?",
+					"answer": "83",
+					"from": "g2-m04-l06",
+					"how": "44 + 16 = 60, then 23 more.",
+					"check": "44+23+16 = 83"
+				},
+				{
+					"ask": "Pick any two odd numbers up to 9 and add them. Is the total odd or even? Why does that happen?",
+					"answer": "Even, such as 7 + 5 = 12. Each has 1 left over, and the two leftovers make a pair.",
+					"from": "g2-m02-l01",
+					"how": "Use buttons. Pair up each number, then pair the two buttons left over.",
+					"check": "7+5 = 12"
+				},
+				{
+					"ask": "22 + 31 + 18 + 9 = ?",
+					"answer": "80",
+					"from": "g2-m04-l07",
+					"how": "22 + 18 = 40 and 31 + 9 = 40. Two 40s are 80.",
+					"check": "22+31+18+9 = 80"
+				},
+				{
+					"ask": "390 + 10 = ?",
+					"answer": "400",
+					"from": "g2-m05-l01",
+					"how": "39 tens and 1 more is 40 tens.",
+					"check": "390+10 = 400"
+				},
+				{
+					"ask": "A movie is 95 minutes long. You have watched 78 minutes. How many minutes are left?",
+					"answer": "17 minutes",
+					"from": "g2-m04-l05",
+					"how": "78 + 2 = 80, and 80 + 15 = 95.",
+					"check": "95-78 = 17"
+				},
+				{
+					"ask": "524 + 100 = ?",
+					"answer": "624",
+					"from": "g2-m05-l01",
+					"how": "Only the hundreds digit goes up.",
+					"check": "524+100 = 624"
+				},
+				{
+					"ask": "In a relay race, four friends run 24, 35, 16 and 15 steps. How many steps in all?",
+					"answer": "90 steps",
+					"from": "g2-m04-l07",
+					"how": "24 + 16 = 40 and 35 + 15 = 50.",
+					"check": "24+35+16+15 = 90"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "718 - 100 = ?",
+					"answer": "618",
+					"from": "g2-m05-l01",
+					"check": "718-100 = 618"
+				},
+				{
+					"ask": "Rosa writes 418 as \"four hundred eighty-one\". What did Rosa mix up?",
+					"answer": "The tens and ones. 418 is four hundred eighteen.",
+					"from": "g2-m03-l04",
+					"how": "Eighteen is 1 ten and 8 ones. Eighty-one is 8 tens and 1 one.",
+					"check": "400+18 = 418"
+				},
+				{
+					"ask": "Ollie says 526 + 31 = 836. What went wrong?",
+					"answer": "The 3 in 31 is 3 tens, not 3 hundreds. 526 + 31 = 557.",
+					"from": "g2-m05-l02",
+					"how": "Line up ones with ones and tens with tens.",
+					"check": "526+31 = 557"
+				},
+				{
+					"ask": "Count by 100s: 165, 265, 365, __, __.",
+					"answer": "465 and 565",
+					"from": "g2-m03-l03",
+					"check": "365+200 = 565"
+				},
+				{
+					"ask": "347 + 229 = ?",
+					"answer": "576",
+					"from": "g2-m05-l03",
+					"how": "7 + 9 = 16, so there is a new ten.",
+					"check": "347+229 = 576"
+				},
+				{
+					"ask": "Some birds were at a feeder. 8 flew off, then 5 flew off. Now there are 9 birds. How many were there at first?",
+					"answer": "22 birds",
+					"from": "g2-m01-l06",
+					"how": "Work backward and put both groups back: 9 + 5 = 14, and 14 + 8 = 22.",
+					"check": "9+5+8 = 22"
+				},
+				{
+					"ask": "A farm has 324 hens and 163 ducks. How many birds is that?",
+					"answer": "487 birds",
+					"from": "g2-m05-l02",
+					"how": "400 + 80 + 7.",
+					"check": "324+163 = 487"
+				},
+				{
+					"ask": "A comic book fair sells 178 comics in the morning and 254 in the afternoon. How many comics?",
+					"answer": "432 comics",
+					"from": "g2-m05-l03",
+					"how": "300 + 120 + 12.",
+					"check": "178+254 = 432"
+				},
+				{
+					"ask": "Three trees are 18, 27 and 32 feet tall. If you stack them end to end, are they taller than an 80-foot building?",
+					"answer": "No. 18 + 32 + 27 = 77 feet, which is 3 feet short.",
+					"from": "g2-m04-l06",
+					"how": "18 + 32 = 50, then 27 more is 77.",
+					"check": "80-(18+32+27) = 3"
+				},
+				{
+					"ask": "413 + 256 = ?",
+					"answer": "669",
+					"from": "g2-m05-l02",
+					"how": "600 + 60 + 9.",
+					"check": "413+256 = 669"
+				},
+				{
+					"ask": "35 + 12 + 25 + 21 = ?",
+					"answer": "93",
+					"from": "g2-m04-l07",
+					"how": "35 + 25 = 60 and 12 + 21 = 33.",
+					"check": "35+12+25+21 = 93"
+				},
+				{
+					"ask": "281 + 365 = ?",
+					"answer": "646",
+					"from": "g2-m05-l03",
+					"how": "8 tens and 6 tens is 14 tens: a new hundred and 4 tens.",
+					"check": "281+365 = 646"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "685 - 432 = ?",
+					"answer": "253",
+					"from": "g2-m05-l04",
+					"check": "685-432 = 253"
+				},
+				{
+					"ask": "264 + 320 = ? Jump by hundreds, then tens.",
+					"answer": "584",
+					"from": "g2-m05-l05",
+					"how": "264, 364, 464, 564, then 2 tens to 584.",
+					"check": "264+320 = 584"
+				},
+				{
+					"ask": "753 - 326 = ?",
+					"answer": "427",
+					"from": "g2-m05-l04",
+					"how": "Break a ten: 13 - 6 = 7. Then 4 tens - 2 tens.",
+					"check": "753-326 = 427"
+				},
+				{
+					"ask": "A lighthouse has 402 steps. Nadia has climbed 295. How many more steps to the top?",
+					"answer": "107 steps",
+					"from": "g2-m05-l05",
+					"how": "Count up: 5 to 300, 100 to 400, 2 to 402.",
+					"check": "402-295 = 107"
+				},
+				{
+					"ask": "63 + 25 = ?",
+					"answer": "88",
+					"from": "g2-m04-l01",
+					"check": "63+25 = 88"
+				},
+				{
+					"ask": "A jumbo jet has 416 seats. 285 people are sitting down. How many seats are empty?",
+					"answer": "131 seats",
+					"from": "g2-m05-l04",
+					"how": "Break a hundred: 11 tens - 8 tens = 3 tens.",
+					"check": "416-285 = 131"
+				},
+				{
+					"ask": "196 + 308 = ?",
+					"answer": "504",
+					"from": "g2-m05-l03",
+					"check": "196+308 = 504"
+				},
+				{
+					"ask": "604 - 597 = ?",
+					"answer": "7",
+					"from": "g2-m05-l05",
+					"how": "They are close, so count up: 3 to 600, then 4 more.",
+					"check": "604-597 = 7"
+				},
+				{
+					"ask": "Ayo has 52 cards. Ayo gives 17 to Lin and 8 to Sam. Ayo says, \"I can take away 25 all at once.\" Is that right? How many cards are left?",
+					"answer": "Yes. 17 + 8 = 25, and 52 - 25 = 27 cards are left.",
+					"from": "g2-m04-l04",
+					"how": "Taking away 17 and then 8 takes away 25 in all.",
+					"check": "52-17-8 = 27"
+				},
+				{
+					"ask": "A bakery makes 210 loaves, 150 rolls and 30 pies. How many things does it make?",
+					"answer": "390 things",
+					"from": "g2-m05-l02",
+					"how": "210 + 150 = 360. Then 360 + 30 = 390.",
+					"check": "210+150+30 = 390"
+				},
+				{
+					"ask": "A drawer has 3 rows of 3 spoons. How many spoons?",
+					"answer": "9 spoons",
+					"from": "g2-m02-l06",
+					"check": "3+3+3 = 9"
+				},
+				{
+					"ask": "Finn says 600 - 145 = 545. Check by adding. Is Finn right?",
+					"answer": "No. 545 + 145 = 690, not 600. The answer is 455.",
+					"from": "g2-m05-l04",
+					"how": "Break a hundred into tens and one of the tens into ones: 5 hundreds, 9 tens, 10 ones.",
+					"check": "600-145 = 455"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "Make 299 + 164 easier first. What is it?",
+					"answer": "463",
+					"from": "g2-m05-l06",
+					"how": "Move 1 from 164 to 299: 300 + 163.",
+					"check": "299+164 = 463"
+				},
+				{
+					"ask": "100 - 64 = ?",
+					"answer": "36",
+					"from": "g2-m04-l05",
+					"how": "64 + 6 = 70, and 70 + 30 = 100.",
+					"check": "100-64 = 36"
+				},
+				{
+					"ask": "A hot air balloon is 730 feet up. It comes down 250 feet. How high is it now?",
+					"answer": "480 feet",
+					"from": "g2-m05-l05",
+					"how": "730, 630, 530, then 5 tens back to 480.",
+					"check": "730-250 = 480"
+				},
+				{
+					"ask": "508 - 263 = ?",
+					"answer": "245",
+					"from": "g2-m05-l04",
+					"how": "Break a hundred: 10 tens - 6 tens = 4 tens.",
+					"check": "508-263 = 245"
+				},
+				{
+					"ask": "Why is 401 - 198 the same as 403 - 200?",
+					"answer": "Both numbers moved up by 2, so they are still the same distance apart: 203.",
+					"from": "g2-m05-l06",
+					"how": "Think of two marks on a number line sliding together.",
+					"check": "401-198 = 203"
+				},
+				{
+					"ask": "A tree has 310 oranges. A worker picks 100 of them. How many are still on the tree?",
+					"answer": "210 oranges",
+					"from": "g2-m05-l01",
+					"check": "310-100 = 210"
+				},
+				{
+					"ask": "355 + 170 + 145 = ? Which two will you add first?",
+					"answer": "670, adding 355 + 145 = 500 first",
+					"from": "g2-m05-l06",
+					"how": "55 and 45 make 100.",
+					"check": "355+170+145 = 670"
+				},
+				{
+					"ask": "467 + 85 = ?",
+					"answer": "552",
+					"from": "g2-m05-l03",
+					"how": "7 + 5 = 12 and 6 tens + 8 tens + 1 ten = 15 tens.",
+					"check": "467+85 = 552"
+				},
+				{
+					"ask": "Write a number that is greater than 689 and less than 700.",
+					"answer": "Any number from 690 to 699",
+					"from": "g2-m03-l06",
+					"how": "After 689 comes 690.",
+					"check": "700-689 = 11"
+				},
+				{
+					"ask": "Gita says 498 + 230 = 500 + 232. What did Gita do wrong?",
+					"answer": "If you give 2 to 498, you must take 2 from 230. It is 500 + 228 = 728.",
+					"from": "g2-m05-l06",
+					"how": "In a sum you can move an amount across, but you cannot add extra.",
+					"check": "498+230 = 728"
+				},
+				{
+					"ask": "A knight in a story has 30 gold coins. He pays 12 for a horse and 9 for a saddle. How many coins are left?",
+					"answer": "9 coins",
+					"from": "g2-m01-l06",
+					"how": "12 + 9 = 21 coins spent. 30 - 21 = 9.",
+					"check": "30-12-9 = 9"
+				},
+				{
+					"ask": "A museum has 365 visitors in the morning and 280 in the afternoon. 124 of the visitors are children. How many are grown-ups?",
+					"answer": "521 grown-ups",
+					"from": "g2-m05-l04",
+					"how": "First find all the visitors: 365 + 280 = 645. Then 645 - 124 = 521.",
+					"check": "365+280-124 = 521"
+				}
+			]
+		},
+		{
+			"timed": 25,
+			"problems": [
+				{
+					"ask": "400 - 183 = ?",
+					"answer": "217",
+					"from": "g2-m05-l04",
+					"how": "Think of 400 as 3 hundreds, 9 tens and 10 ones.",
+					"check": "400-183 = 217"
+				},
+				{
+					"ask": "A caterpillar lies along a ruler. It starts at 0 and ends at the 4-centimeter mark. How long is it?",
+					"answer": "4 centimeters",
+					"from": "g2-m06-l01",
+					"check": "4-0 = 4"
+				},
+				{
+					"ask": "How many dots are in an array with 4 rows of 5?",
+					"answer": "20",
+					"from": "g2-m02-l05",
+					"check": "5+5+5+5 = 20"
+				},
+				{
+					"ask": "600 + 299 = ?",
+					"answer": "899",
+					"from": "g2-m05-l02",
+					"check": "600+299 = 899"
+				},
+				{
+					"ask": "Some kids are on a climbing wall. 14 more kids join. Now there are 20. How many were on the wall at first?",
+					"answer": "6 kids",
+					"from": "g2-m01-l04",
+					"how": "? + 14 = 20.",
+					"check": "20-14 = 6"
+				},
+				{
+					"ask": "A fire engine is 31 feet long. A pickup truck is 18 feet long. How many feet longer is the fire engine?",
+					"answer": "13 feet",
+					"from": "g2-m04-l04",
+					"check": "31-18 = 13"
+				},
+				{
+					"ask": "A choir prints 550 song sheets and hands out 275. How many are left?",
+					"answer": "275 song sheets",
+					"from": "g2-m05-l04",
+					"check": "550-275 = 275"
+				},
+				{
+					"ask": "How many inches are in 1 foot? How many feet are in 1 yard?",
+					"answer": "12 inches in 1 foot, 3 feet in 1 yard",
+					"from": "g2-m06-l02",
+					"how": "A yardstick is 3 rulers long, so it is 36 inches.",
+					"check": "12+12+12 = 36"
+				},
+				{
+					"ask": "What is 10 more than 795?",
+					"answer": "805",
+					"from": "g2-m05-l01",
+					"how": "79 tens and 1 more is 80 tens.",
+					"check": "795+10 = 805"
+				},
+				{
+					"ask": "Tess lines up her comb with the 1 on the ruler. It ends at the 6. Tess says it is 6 inches long. Is that right?",
+					"answer": "No. It started at 1, so it is 5 inches long.",
+					"from": "g2-m06-l01",
+					"how": "Start at 0, or take away the number where it starts.",
+					"check": "6-1 = 5"
+				},
+				{
+					"ask": "548 + 130 = ?",
+					"answer": "678",
+					"from": "g2-m05-l05",
+					"check": "548+130 = 678"
+				},
+				{
+					"ask": "Which number is 600 + 9: 69, 609 or 690?",
+					"answer": "609",
+					"from": "g2-m03-l05",
+					"check": "600+9 = 609"
+				},
+				{
+					"ask": "A shelf is 3 rulers and 4 more inches long. Each ruler is 12 inches. How many inches is the shelf?",
+					"answer": "40 inches",
+					"from": "g2-m06-l02",
+					"how": "3 rulers is 36 inches. Then add the 4 extra inches.",
+					"check": "12+12+12+4 = 40"
+				},
+				{
+					"ask": "Is 725 - 350 = 375 right? Show how to check it by adding.",
+					"answer": "Yes. 375 + 350 = 725.",
+					"from": "g2-m05-l06",
+					"how": "Add back the part you took away. You land on the start.",
+					"check": "375+350 = 725"
+				},
+				{
+					"ask": "A toy boat starts at the 3 and ends at the 8 on an inch ruler. How long is it?",
+					"answer": "5 inches",
+					"from": "g2-m06-l01",
+					"how": "It does not start at 0, so count the spaces from 3 to 8.",
+					"check": "8-3 = 5"
+				},
+				{
+					"ask": "A snowball stand sells 14 cherry, 23 lemon, 16 grape and 27 mint cones. How many cones?",
+					"answer": "80 cones",
+					"from": "g2-m04-l07",
+					"how": "14 + 16 = 30 and 23 + 27 = 50.",
+					"check": "14+23+16+27 = 80"
+				},
+				{
+					"ask": "279 + 453 = ?",
+					"answer": "732",
+					"from": "g2-m05-l03",
+					"how": "600 + 120 + 12.",
+					"check": "279+453 = 732"
+				},
+				{
+					"ask": "Which tool is best for measuring around a pumpkin: a ruler, a yardstick or a measuring tape?",
+					"answer": "A measuring tape, because it bends",
+					"from": "g2-m06-l02"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "Which is the best guess for the length of a real car: 15 inches, 15 feet or 15 yards?",
+					"answer": "15 feet",
+					"from": "g2-m06-l04",
+					"how": "15 inches is about as long as a big book. 15 yards is longer than a bus."
+				},
+				{
+					"ask": "A button starts at the 5 and ends at the 7 on a centimeter ruler. How wide is it?",
+					"answer": "2 centimeters",
+					"from": "g2-m06-l01",
+					"check": "7-5 = 2"
+				},
+				{
+					"ask": "500 - 199 = ? Make it easier first.",
+					"answer": "301",
+					"from": "g2-m05-l06",
+					"how": "Move both numbers up 1: 501 - 200.",
+					"check": "500-199 = 301"
+				},
+				{
+					"ask": "Max's belt is 26 inches long. Cleo's belt is 66 centimeters long. Max says Cleo's must be much longer because 66 is more. What is wrong with that?",
+					"answer": "The units are different. Centimeters are smaller, so it takes more of them. The belts are about the same length.",
+					"from": "g2-m06-l03",
+					"how": "You can only compare the numbers when the units match."
+				},
+				{
+					"ask": "Is 15 a double? Say how you know.",
+					"answer": "No. 7 + 7 = 14 and 8 + 8 = 16, so 15 is odd.",
+					"from": "g2-m02-l03",
+					"check": "7+8 = 15"
+				},
+				{
+					"ask": "Kwesi guesses a leaf is 9 centimeters long. It measures 12 centimeters. How far off was the guess?",
+					"answer": "3 centimeters",
+					"from": "g2-m06-l04",
+					"check": "12-9 = 3"
+				},
+				{
+					"ask": "\"I measured the couch. It is 6 rulers, so it is 6 inches.\" What is wrong?",
+					"answer": "They counted rulers. Each ruler is 12 inches, which is 1 foot, so the couch is 6 feet long.",
+					"from": "g2-m06-l02",
+					"how": "6 rulers is 6 feet, or 72 inches.",
+					"check": "12*6 = 72"
+				},
+				{
+					"ask": "A sticker roll has 900 stickers. 350 go to the art club and 125 go to the library. How many are left?",
+					"answer": "425 stickers",
+					"from": "g2-m05-l04",
+					"how": "900 - 350 = 550. Then 550 - 125 = 425.",
+					"check": "900-350-125 = 425"
+				},
+				{
+					"ask": "A table is 5 feet long. You measure it again in inches. Will the number be more than 5 or less than 5?",
+					"answer": "More than 5, because inches are smaller than feet",
+					"from": "g2-m06-l03",
+					"how": "The smaller the unit, the more of them it takes. It would be 60 inches.",
+					"check": "5*12 = 60"
+				},
+				{
+					"ask": "Write 612 in words.",
+					"answer": "six hundred twelve",
+					"from": "g2-m03-l04",
+					"check": "600+12 = 612"
+				},
+				{
+					"ask": "A garden path is 3 yards long. How many feet is that?",
+					"answer": "9 feet",
+					"from": "g2-m06-l03",
+					"how": "Each yard is 3 feet.",
+					"check": "3+3+3 = 9"
+				},
+				{
+					"ask": "A hiker walks 13 miles on Friday, 18 on Saturday and 17 on Sunday. The whole trail is 60 miles. How many miles are left?",
+					"answer": "12 miles",
+					"from": "g2-m04-l06",
+					"how": "13 + 17 = 30, then 18 more is 48. 60 - 48 = 12.",
+					"check": "60-(13+18+17) = 12"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "You measure a bed with a big book and then with a small book. Which count is bigger?",
+					"answer": "The count of small books, because it takes more of them",
+					"from": "g2-m06-l03"
+				},
+				{
+					"ask": "A bean plant was 28 centimeters tall. It grew 35 more centimeters. How tall is it now?",
+					"answer": "63 centimeters",
+					"from": "g2-m06-l06",
+					"check": "28+35 = 63"
+				},
+				{
+					"ask": "812 - 340 = ?",
+					"answer": "472",
+					"from": "g2-m05-l05",
+					"how": "812, 712, 612, 512, then 4 tens back to 472.",
+					"check": "812-340 = 472"
+				},
+				{
+					"ask": "A goose spreads its wings 60 inches wide. A crow spreads its wings 36 inches wide. How much wider are the goose's wings?",
+					"answer": "24 inches",
+					"from": "g2-m06-l05",
+					"how": "36 + 4 = 40, and 40 + 20 = 60.",
+					"check": "60-36 = 24"
+				},
+				{
+					"ask": "An album page has 2 rows of 3 photos. How many photos are on 1 page?",
+					"answer": "6 photos",
+					"from": "g2-m02-l06",
+					"check": "3+3 = 6"
+				},
+				{
+					"ask": "A train set has three pieces of track, 25, 38 and 15 inches long. The table is 84 inches long. How much table is left past the track?",
+					"answer": "6 inches",
+					"from": "g2-m06-l06",
+					"how": "25 + 15 = 40, then 38 more is 78. 84 - 78 = 6.",
+					"check": "84-(25+38+15) = 6"
+				},
+				{
+					"ask": "A spoon is 17 centimeters long. A fork is 21 centimeters long. How much longer is the fork?",
+					"answer": "4 centimeters",
+					"from": "g2-m06-l05",
+					"check": "21-17 = 4"
+				},
+				{
+					"ask": "Rui has 145 shells. Isla has 75 more shells than Rui. How many shells do they have together?",
+					"answer": "365 shells",
+					"from": "g2-m05-l03",
+					"how": "Isla has 145 + 75 = 220. Then 145 + 220 = 365.",
+					"check": "145+(145+75) = 365"
+				},
+				{
+					"ask": "Would you guess the height of a tree in centimeters or in meters?",
+					"answer": "Meters, because a tree is tall",
+					"from": "g2-m06-l04",
+					"how": "Pick the unit that keeps the number easy to picture."
+				},
+				{
+					"ask": "Always, sometimes or never: a number made only of hundreds, like 500, ends in 0. Say why.",
+					"answer": "Always. It has no ones, so the ones digit is 0.",
+					"from": "g2-m03-l02",
+					"how": "The tens digit is 0 too, because there are no extra tens.",
+					"check": "5*100 = 500"
+				},
+				{
+					"ask": "A kite tail was 92 inches long. Some of it tore off. Now it is 57 inches long. How much tore off?",
+					"answer": "35 inches",
+					"from": "g2-m06-l06",
+					"how": "92 - ? = 57. Count up from 57 to 92.",
+					"check": "92-57 = 35"
+				},
+				{
+					"ask": "A stick is 12 inches long and a rope is 3 feet long. Ari says the stick is 9 longer. What is wrong?",
+					"answer": "You need the same unit first. 3 feet is 36 inches, so the rope is 24 inches longer.",
+					"from": "g2-m06-l05",
+					"how": "Change feet to inches before you compare: 12 + 12 + 12 = 36.",
+					"check": "12*3-12 = 24"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "A number line counts by 5s. What number is halfway between 20 and 30?",
+					"answer": "25",
+					"from": "g2-m06-l07",
+					"check": "20+5 = 25"
+				},
+				{
+					"ask": "2 feet is the same as how many inches?",
+					"answer": "24 inches",
+					"from": "g2-m06-l03",
+					"check": "12+12 = 24"
+				},
+				{
+					"ask": "397 + 205 = ?",
+					"answer": "602",
+					"from": "g2-m05-l06",
+					"how": "Move 3 across: 400 + 202.",
+					"check": "397+205 = 602"
+				},
+				{
+					"ask": "A rope is 75 feet long. Emil cuts off 20 feet for a swing and 18 feet for a dog leash. How long is the rope now?",
+					"answer": "37 feet",
+					"from": "g2-m06-l06",
+					"how": "75 - 20 = 55. Then 55 - 18 = 37.",
+					"check": "75-20-18 = 37"
+				},
+				{
+					"ask": "The short hand is almost at 6 and the long hand points to 10. Vera says it is 6:50. Is she right?",
+					"answer": "No, it is 5:50. The short hand has not reached 6 yet.",
+					"from": "g2-m07-l01",
+					"how": "In 10 minutes it will be 6:00.",
+					"check": "10*5 = 50"
+				},
+				{
+					"ask": "Sol counts the marks on a number line from 0 to 6 and says, \"There are 7, so 6 is 7 long.\" What did Sol count?",
+					"answer": "The marks. Count the spaces between them: there are 6.",
+					"from": "g2-m06-l07",
+					"how": "A length is made of spaces. The first mark is 0.",
+					"check": "7-1 = 6"
+				},
+				{
+					"ask": "The short hand is between 8 and 9. The long hand points to 7. What time is it?",
+					"answer": "8:35",
+					"from": "g2-m07-l01",
+					"how": "Between 8 and 9 means it is still 8 something.",
+					"check": "7*5 = 35"
+				},
+				{
+					"ask": "A turtle is at the 18-meter mark. The pond is at the 45-meter mark. How far does the turtle have to walk?",
+					"answer": "27 meters",
+					"from": "g2-m06-l07",
+					"how": "18 + 2 = 20, and 20 + 25 = 45.",
+					"check": "45-18 = 27"
+				},
+				{
+					"ask": "A family of four picks 21, 34, 19 and 26 cherries. They eat 40 of them. How many are left?",
+					"answer": "60 cherries",
+					"from": "g2-m04-l07",
+					"how": "21 + 19 = 40 and 34 + 26 = 60, so 100. Then 100 - 40 = 60.",
+					"check": "21+34+19+26-40 = 60"
+				},
+				{
+					"ask": "You start at 34 on a number line and jump ahead 27. Where do you land?",
+					"answer": "61",
+					"from": "g2-m06-l07",
+					"how": "34, 44, 54, then 7 more: 6 to 60 and 1 to 61.",
+					"check": "34+27 = 61"
+				},
+				{
+					"ask": "The short hand is just past 4. The long hand points to 2. What time is it?",
+					"answer": "4:10",
+					"from": "g2-m07-l01",
+					"how": "Count by 5s to the long hand: 5, 10.",
+					"check": "2*5 = 10"
+				},
+				{
+					"ask": "An adult giraffe's tongue is about 18 inches long. A cow's tongue is about 12 inches long. About how much longer is the giraffe's?",
+					"answer": "About 6 inches",
+					"from": "g2-m06-l05",
+					"check": "18-12 = 6"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "You brush your teeth before school at 7:45. Is that a.m. or p.m.?",
+					"answer": "a.m.",
+					"from": "g2-m07-l02",
+					"how": "Midnight to noon is a.m."
+				},
+				{
+					"ask": "A squirrel has 24 nuts in one tree, 39 in another and 16 in a log. It eats 9. How many nuts are left?",
+					"answer": "70 nuts",
+					"from": "g2-m04-l06",
+					"how": "24 + 16 = 40, then 39 more is 79. 79 - 9 = 70.",
+					"check": "24+39+16-9 = 70"
+				},
+				{
+					"ask": "How much are 2 quarters, 2 dimes and 1 nickel?",
+					"answer": "75¢",
+					"from": "g2-m07-l03",
+					"how": "25, 50, 60, 70, 75.",
+					"check": "25*2+10*2+5 = 75"
+				},
+				{
+					"ask": "Two ribbons are 48 inches and 25 inches long. You need 75 inches. Is that enough if you put them end to end?",
+					"answer": "No. 48 + 25 = 73 inches, so you are 2 inches short.",
+					"from": "g2-m06-l06",
+					"how": "Add the lengths first. Then compare the total with 75.",
+					"check": "75-(48+25) = 2"
+				},
+				{
+					"ask": "How much are 1 quarter, 1 dime and 4 pennies?",
+					"answer": "39¢",
+					"from": "g2-m07-l03",
+					"how": "25, 35, 36, 37, 38, 39.",
+					"check": "25+10+4 = 39"
+				},
+				{
+					"ask": "Where do the hands point at 9:25?",
+					"answer": "The long hand points to 5. The short hand is between 9 and 10.",
+					"from": "g2-m07-l01",
+					"how": "Count by 5s to 25.",
+					"check": "5*5 = 25"
+				},
+				{
+					"ask": "Put these in order from earliest to latest: 1:05 p.m., 11:20 a.m., 7:30 p.m., 5:55 a.m.",
+					"answer": "5:55 a.m., 11:20 a.m., 1:05 p.m., 7:30 p.m.",
+					"from": "g2-m07-l02",
+					"how": "All the a.m. times come before the p.m. times."
+				},
+				{
+					"ask": "A drum kit costs 640 dollars. A shop takes 135 dollars off the price. What does it cost now?",
+					"answer": "505 dollars",
+					"from": "g2-m05-l04",
+					"check": "640-135 = 505"
+				},
+				{
+					"ask": "An owl hoots at 2:00 in the dark. Abe says that is p.m. because it is night. Is Abe right?",
+					"answer": "No. 2:00 in the dark is after midnight, so it is a.m.",
+					"from": "g2-m07-l02",
+					"how": "A new day starts at midnight, and a.m. lasts until noon."
+				},
+				{
+					"ask": "Dee has 7 pennies. Van has 1 dime. Dee says, \"I have more money because I have more coins.\" Is Dee right?",
+					"answer": "No. 7 pennies is 7¢ and 1 dime is 10¢. Van has 3¢ more.",
+					"from": "g2-m07-l03",
+					"how": "Count what the coins are worth, not how many there are.",
+					"check": "10-7 = 3"
+				},
+				{
+					"ask": "Jump back 36 from 80. Where do you land?",
+					"answer": "44",
+					"from": "g2-m06-l07",
+					"how": "80, 70, 60, 50, then 6 back to 44.",
+					"check": "80-36 = 44"
+				},
+				{
+					"ask": "Milo finds 3 nickels and 8 pennies in his coat. How much did he find?",
+					"answer": "23¢",
+					"from": "g2-m07-l03",
+					"check": "3*5+8 = 23"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "Some worms measure 6, 8, 8, 9, 8 and 6 centimeters. You make a line plot. How many X's go above 8?",
+					"answer": "3",
+					"from": "g2-m07-l05",
+					"how": "One X for each worm that is 8 centimeters long.",
+					"check": "1+1+1 = 3"
+				},
+				{
+					"ask": "384 + 316 = ?",
+					"answer": "700",
+					"from": "g2-m05-l03",
+					"how": "600 + 90 + 10.",
+					"check": "384+316 = 700"
+				},
+				{
+					"ask": "It is getting dark. The short hand is between 7 and 8 and the long hand points to 3. Write the time with a.m. or p.m.",
+					"answer": "7:15 p.m.",
+					"from": "g2-m07-l02",
+					"check": "3*5 = 15"
+				},
+				{
+					"ask": "Make 36¢ with the fewest coins you can.",
+					"answer": "1 quarter, 1 dime and 1 penny (3 coins)",
+					"from": "g2-m07-l03",
+					"how": "Start with the coin that is worth the most.",
+					"check": "25+10+1 = 36"
+				},
+				{
+					"ask": "Saanvi has $20. She buys a ball for $7 and a jump rope for $6. How much money does she have left?",
+					"answer": "$7",
+					"from": "g2-m07-l04",
+					"how": "$7 + $6 = $13. Then $20 - $13 = $7.",
+					"check": "20-7-6 = 7"
+				},
+				{
+					"ask": "A line plot has 1 X above 4, 3 X's above 5, 0 above 6 and 2 above 7. How many things were measured?",
+					"answer": "6",
+					"from": "g2-m07-l05",
+					"how": "Count X's, not the numbers on the line.",
+					"check": "1+3+0+2 = 6"
+				},
+				{
+					"ask": "You pay for a 55¢ stamp with $1. How much change do you get?",
+					"answer": "45¢",
+					"from": "g2-m07-l04",
+					"how": "$1 is 100¢. Count up: 55 + 5 = 60, and 60 + 40 = 100.",
+					"check": "100-55 = 45"
+				},
+				{
+					"ask": "A beetle starts at 0 on a number line. It crawls ahead 42, then back 15. Where is it now?",
+					"answer": "27",
+					"from": "g2-m06-l07",
+					"how": "Ahead means add. Back means take away.",
+					"check": "42-15 = 27"
+				},
+				{
+					"ask": "Soup is ready when the long hand gets to 9. How many minutes after the hour is that?",
+					"answer": "45 minutes",
+					"from": "g2-m07-l01",
+					"check": "9*5 = 45"
+				},
+				{
+					"ask": "A peach costs 35¢ and a fig costs 28¢. How much do they cost together?",
+					"answer": "63¢",
+					"from": "g2-m07-l04",
+					"check": "35+28 = 63"
+				},
+				{
+					"ask": "Lengths of feathers in inches: 3, 4, 4, 7. June leaves 5 and 6 off the number line because no feather is that long. Why should they be there?",
+					"answer": "A number line needs every number, evenly spaced. The empty spots show the gap.",
+					"from": "g2-m07-l05",
+					"how": "If 5 and 6 are missing, 7 looks right next to 4.",
+					"check": "7-3 = 4"
+				},
+				{
+					"ask": "Ned writes \"$80\" for the price of an 80¢ banana. Why does that matter?",
+					"answer": "$80 means eighty dollars! Eighty cents is written 80¢.",
+					"from": "g2-m07-l04",
+					"how": "$1 is 100¢, so 80¢ is less than one dollar."
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "A bar graph shows how many stories each child wrote: Amal 6, Bree 13, Cody 9. How many more did Bree write than Amal?",
+					"answer": "7 stories",
+					"from": "g2-m07-l07",
+					"how": "6 + ? = 13.",
+					"check": "13-6 = 7"
+				},
+				{
+					"ask": "A tally chart of pets seen on a walk shows dogs 8, cats 3, rabbits 1 and birds 6. How many pets in all?",
+					"answer": "18 pets",
+					"from": "g2-m07-l06",
+					"check": "8+3+1+6 = 18"
+				},
+				{
+					"ask": "A toy car costs $1. Luz has 3 quarters. How much more money does she need?",
+					"answer": "25¢",
+					"from": "g2-m07-l04",
+					"how": "3 quarters is 75¢ and $1 is 100¢.",
+					"check": "100-3*25 = 25"
+				},
+				{
+					"ask": "Which sign goes in the blank: 560 __ 506 + 54?",
+					"answer": "560 = 560, so the sign is =",
+					"from": "g2-m03-l06",
+					"how": "Work out 506 + 54 first.",
+					"check": "506+54 = 560"
+				},
+				{
+					"ask": "20 friends voted for beach or forest. The beach bar stops at 13. How high is the forest bar?",
+					"answer": "7",
+					"from": "g2-m07-l07",
+					"how": "13 + ? = 20.",
+					"check": "20-13 = 7"
+				},
+				{
+					"ask": "Ruby starts her bar graph at 3 instead of 0. Why is that a problem?",
+					"answer": "The bars look the wrong size. A bar for 6 should be twice as tall as a bar for 3.",
+					"from": "g2-m07-l06",
+					"how": "A bar has to show the whole amount, so it starts at 0.",
+					"check": "3+3 = 6"
+				},
+				{
+					"ask": "299 + 401 = ?",
+					"answer": "700",
+					"from": "g2-m05-l05",
+					"check": "299+401 = 700"
+				},
+				{
+					"ask": "A bar graph of fruit eaten in a week shows grapes 12, bananas 7 and melons 4. How many more grapes were eaten than bananas and melons together?",
+					"answer": "1 more",
+					"from": "g2-m07-l07",
+					"how": "7 + 4 = 11 first. Then compare 12 and 11.",
+					"check": "12-(7+4) = 1"
+				},
+				{
+					"ask": "A pool noodle is 1 yard and 1 foot long. How many feet is that? How many inches?",
+					"answer": "4 feet, 48 inches",
+					"from": "g2-m06-l02",
+					"how": "A yard is 3 feet, so 3 + 1 = 4 feet. Each foot is 12 inches.",
+					"check": "12*(3+1) = 48"
+				},
+				{
+					"ask": "The longest worm on a line plot is 14 centimeters and the shortest is 6 centimeters. How much longer is the longest?",
+					"answer": "8 centimeters",
+					"from": "g2-m07-l05",
+					"check": "14-6 = 8"
+				},
+				{
+					"ask": "A graph shows red 9 and blue 4. Omar says red has 13 more than blue. What did Omar do?",
+					"answer": "Omar added. To compare, take away: 9 - 4 = 5 more.",
+					"from": "g2-m07-l07",
+					"how": "\"How many more\" asks for the difference between the bars.",
+					"check": "9-4 = 5"
+				},
+				{
+					"ask": "You draw a bar graph for this data: soccer 7, tennis 4, chess 9. How high must the numbers up the side go? Where do they start?",
+					"answer": "They start at 0 and go up to at least 9",
+					"from": "g2-m07-l06",
+					"how": "The tallest bar has to fit."
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "The short hand is just past 11 and the long hand points to 1. What time is it?",
+					"answer": "11:05",
+					"from": "g2-m07-l01",
+					"how": "One jump of 5 is written 05.",
+					"check": "1*5 = 5"
+				},
+				{
+					"ask": "How many straws do you need to make 2 triangles and 1 pentagon that do not share any straws?",
+					"answer": "11 straws",
+					"from": "g2-m08-l01",
+					"how": "Each triangle takes 3, so 6. The pentagon takes 5 more.",
+					"check": "3+3+5 = 11"
+				},
+				{
+					"ask": "In a picture graph, each picture stands for 1 thing. Ten birds were seen, and 4 were robins. The rest were jays. How many pictures go in the jays row?",
+					"answer": "6 pictures",
+					"from": "g2-m07-l06",
+					"check": "10-4 = 6"
+				},
+				{
+					"ask": "A shape has 5 straight sides and 5 angles. What is it called?",
+					"answer": "A pentagon",
+					"from": "g2-m08-l01"
+				},
+				{
+					"ask": "A bar graph shows baskets made in a game: Kemi 8, Luca 5, Mei 11. Their goal was 30 baskets. How many more did they need?",
+					"answer": "6 baskets",
+					"from": "g2-m07-l07",
+					"how": "Add the three bars: 24. Then 24 + ? = 30.",
+					"check": "30-(8+5+11) = 6"
+				},
+				{
+					"ask": "Tilly tips a square onto its corner and says, \"Now it is not a quadrilateral.\" Is Tilly right?",
+					"answer": "No. It still has 4 straight sides and 4 angles. Turning a shape does not change its name.",
+					"from": "g2-m08-l01",
+					"how": "Count the sides, not the way it leans."
+				},
+				{
+					"ask": "Two bus tickets cost 40¢ and 25¢. You pay with 3 quarters. How much change do you get?",
+					"answer": "10¢",
+					"from": "g2-m07-l04",
+					"how": "The tickets cost 65¢ and 3 quarters is 75¢.",
+					"check": "3*25-(40+25) = 10"
+				},
+				{
+					"ask": "Kai adds 254 + 38 and gets 634. Without working it out, how can you tell it is too big?",
+					"answer": "38 is less than 100, so the answer must be less than 354. It is 292.",
+					"from": "g2-m05-l03",
+					"how": "Kai lined up 38 with the hundreds and tens.",
+					"check": "254+38 = 292"
+				},
+				{
+					"ask": "A bar graph has two bars, 14 and 9. How many fewer does the short bar show?",
+					"answer": "5 fewer",
+					"from": "g2-m07-l07",
+					"check": "14-9 = 5"
+				},
+				{
+					"ask": "A bee makes wax cells with 6 sides each. What is that shape called? How many angles does each cell have?",
+					"answer": "A hexagon, 6 angles",
+					"from": "g2-m08-l01"
+				},
+				{
+					"ask": "78 - 26 = ?",
+					"answer": "52",
+					"from": "g2-m04-l03",
+					"check": "78-26 = 52"
+				},
+				{
+					"ask": "Sticks measure 9, 10, 10, 12 and 10 inches. Which length has the most X's on a line plot?",
+					"answer": "10 inches",
+					"from": "g2-m07-l05"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "How many faces does a cube have? What shape are they?",
+					"answer": "6 faces, all squares of the same size",
+					"from": "g2-m08-l03"
+				},
+				{
+					"ask": "Which has more angles, a hexagon or a quadrilateral? How many more?",
+					"answer": "A hexagon has 2 more",
+					"from": "g2-m08-l01",
+					"check": "6-4 = 2"
+				},
+				{
+					"ask": "Draw a triangle with no two sides the same length. How can you check?",
+					"answer": "Measure all 3 sides with a ruler. The 3 numbers should be different.",
+					"from": "g2-m08-l02"
+				},
+				{
+					"ask": "The parade starts at noon. You get there at 11:55. Is that a.m. or p.m.?",
+					"answer": "a.m.",
+					"from": "g2-m07-l02",
+					"how": "It is still before noon."
+				},
+				{
+					"ask": "Draw a quadrilateral that is not a square. What must every quadrilateral have?",
+					"answer": "Any closed shape with 4 straight sides that is not a square. Every quadrilateral has 4 sides and 4 angles.",
+					"from": "g2-m08-l02"
+				},
+				{
+					"ask": "921 - 508 = ?",
+					"answer": "413",
+					"from": "g2-m05-l04",
+					"how": "Break a ten: 11 - 8 = 3.",
+					"check": "921-508 = 413"
+				},
+				{
+					"ask": "A plank is 96 inches long. Hector saws off two pieces that are 30 inches each. How long is the plank now?",
+					"answer": "36 inches",
+					"from": "g2-m06-l06",
+					"how": "The two pieces are 60 inches together. 96 - 60 = 36.",
+					"check": "96-30-30 = 36"
+				},
+				{
+					"ask": "The clue says: \"I have 4 equal sides.\" Pablo draws a square. Anya draws a leaning diamond. Who is right?",
+					"answer": "Both, if all 4 sides are the same length. The clue says nothing about the corners.",
+					"from": "g2-m08-l02",
+					"how": "Check the drawing against each part of the clue, and only the clue."
+				},
+				{
+					"ask": "A bar graph shows snow days: December 3, January 7, February 6. How many more snow days did January and February have together than December?",
+					"answer": "10 more",
+					"from": "g2-m07-l07",
+					"how": "7 + 6 = 13 first. Then 13 - 3 = 10.",
+					"check": "7+6-3 = 10"
+				},
+				{
+					"ask": "A tissue box has 2 square faces and 4 faces that are long rectangles. Is it a cube? Say why.",
+					"answer": "No. All 6 faces of a cube are squares of the same size.",
+					"from": "g2-m08-l03",
+					"how": "Having 6 faces is not enough. They all have to match.",
+					"check": "2+4 = 6"
+				},
+				{
+					"ask": "A tally chart shows two bundles of 5 and 2 more marks. How many is that?",
+					"answer": "12",
+					"from": "g2-m07-l06",
+					"check": "5+5+2 = 12"
+				},
+				{
+					"ask": "You put a sticker on every face of 2 number cubes. How many stickers do you use?",
+					"answer": "12 stickers",
+					"from": "g2-m08-l03",
+					"check": "6+6 = 12"
+				}
+			]
+		},
+		{
+			"timed": 25,
+			"problems": [
+				{
+					"ask": "The short hand is almost at 3 and the long hand points to 11. Is it 2:55 or 3:55?",
+					"answer": "2:55",
+					"from": "g2-m07-l01",
+					"check": "11*5 = 55"
+				},
+				{
+					"ask": "A quilt has 4 columns with 3 square patches in each. How many patches?",
+					"answer": "12 patches",
+					"from": "g2-m08-l04",
+					"check": "3+3+3+3 = 12"
+				},
+				{
+					"ask": "695 + 208 = ? Make it easier first.",
+					"answer": "903",
+					"from": "g2-m05-l06",
+					"how": "Move 5 across: 700 + 203.",
+					"check": "695+208 = 903"
+				},
+				{
+					"ask": "Which one could be a cube: a cereal box, a die or a soup can?",
+					"answer": "A die",
+					"from": "g2-m08-l03"
+				},
+				{
+					"ask": "A bar graph shows medals: gold 6, silver 9, bronze 5. How many medals in all?",
+					"answer": "20 medals",
+					"from": "g2-m07-l07",
+					"check": "6+9+5 = 20"
+				},
+				{
+					"ask": "A circle is split into 3 equal shares. What is each share called? How many make the whole circle?",
+					"answer": "A third. 3 thirds make the whole.",
+					"from": "g2-m08-l05"
+				},
+				{
+					"ask": "20 eggs go into two equal baskets. How many eggs are in each basket?",
+					"answer": "10 eggs",
+					"from": "g2-m02-l03",
+					"check": "20/2 = 10"
+				},
+				{
+					"ask": "Bodhi cuts a melon into fourths and eats 2 fourths. How many fourths are left?",
+					"answer": "2 fourths, which is a half",
+					"from": "g2-m08-l05",
+					"check": "4-2 = 2"
+				},
+				{
+					"ask": "A brush is 8 inches long and a broom is 52 inches long. How much longer is the broom?",
+					"answer": "44 inches",
+					"from": "g2-m06-l05",
+					"check": "52-8 = 44"
+				},
+				{
+					"ask": "Draw two different rectangles that each hold 6 same-size squares. How do you know both are right?",
+					"answer": "2 rows of 3 and 1 row of 6 (or either one turned). Each has 6 equal squares in even rows.",
+					"from": "g2-m08-l04",
+					"how": "Count the squares, and check that every row has the same number.",
+					"check": "3+3 = 6"
+				},
+				{
+					"ask": "How much are 3 dimes, 2 nickels and 1 penny?",
+					"answer": "41¢",
+					"from": "g2-m07-l03",
+					"check": "3*10+2*5+1 = 41"
+				},
+				{
+					"ask": "Write 830 in expanded form.",
+					"answer": "800 + 30",
+					"from": "g2-m03-l05",
+					"check": "800+30 = 830"
+				},
+				{
+					"ask": "Which shape has 3 angles: a pentagon, a triangle or a hexagon?",
+					"answer": "A triangle",
+					"from": "g2-m08-l02"
+				},
+				{
+					"ask": "Alma says a fourth of a pie is bigger than a half because 4 is more than 2. What would you tell Alma?",
+					"answer": "A fourth is smaller. Cutting a pie into 4 equal shares makes smaller shares than cutting it into 2.",
+					"from": "g2-m08-l05",
+					"how": "More shares means less in each share."
+				},
+				{
+					"ask": "850 - 275 = ?",
+					"answer": "575",
+					"from": "g2-m05-l04",
+					"how": "Break a ten and a hundred, or count up from 275.",
+					"check": "850-275 = 575"
+				},
+				{
+					"ask": "A rectangle is split into 3 rows of 5 same-size squares. How many squares?",
+					"answer": "15 squares",
+					"from": "g2-m08-l04",
+					"check": "5+5+5 = 15"
+				},
+				{
+					"ask": "You have one $10 bill and one $5 bill. You buy a hat for $8. How much money is left?",
+					"answer": "$7",
+					"from": "g2-m07-l04",
+					"how": "$10 and $5 is $15. Then $15 - $8 = $7.",
+					"check": "10+5-8 = 7"
+				},
+				{
+					"ask": "A stadium sells 325 hot dogs and 190 pretzels. The cooks made 600 snacks. How many snacks were not sold?",
+					"answer": "85 snacks",
+					"from": "g2-m05-l03",
+					"how": "325 + 190 = 515. Then 600 - 515 = 85.",
+					"check": "600-(325+190) = 85"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "How many corners does a cube have?",
+					"answer": "8 corners",
+					"from": "g2-m08-l03",
+					"how": "4 on the top and 4 on the bottom.",
+					"check": "4+4 = 8"
+				},
+				{
+					"ask": "A pilot must fly 90 miles. The plane has gone 25 miles, then 38 more. How many miles are left?",
+					"answer": "27 miles",
+					"from": "g2-m04-l05",
+					"how": "25 + 38 = 63. Then count up from 63 to 90.",
+					"check": "90-(25+38) = 27"
+				},
+				{
+					"ask": "Two paper squares are the same size. One is folded into 2 long strips. One is folded into 2 triangles. Is a strip the same amount of paper as a triangle?",
+					"answer": "Yes. Each one is half of a same-size square.",
+					"from": "g2-m08-l06",
+					"how": "Equal shares can have different shapes."
+				},
+				{
+					"ask": "A rectangle has 2 rows of 4 same-size squares. How many more squares do you need to add one more row?",
+					"answer": "4 more, to make 12",
+					"from": "g2-m08-l04",
+					"check": "3*4-2*4 = 4"
+				},
+				{
+					"ask": "A game starts you with 500 points. You win 120 points and then lose 45. How many points do you have?",
+					"answer": "575 points",
+					"from": "g2-m05-l05",
+					"how": "500 + 120 = 620. Then 620 - 45 = 575.",
+					"check": "500+120-45 = 575"
+				},
+				{
+					"ask": "Write the time that is \"ten past six\" the way a digital clock shows it.",
+					"answer": "6:10",
+					"from": "g2-m07-l01"
+				},
+				{
+					"ask": "A tray of 12 same-size fudge squares is shared equally by 4 people. How many squares are in each fourth?",
+					"answer": "3 squares",
+					"from": "g2-m08-l06",
+					"how": "Deal them out one at a time to 4 people.",
+					"check": "12/4 = 3"
+				},
+				{
+					"ask": "On a number line, how far is it from 26 to 90?",
+					"answer": "64",
+					"from": "g2-m06-l07",
+					"how": "26 + 4 = 30, and 30 + 60 = 90.",
+					"check": "90-26 = 64"
+				},
+				{
+					"ask": "Vik eats a half of a tiny cookie. Uma eats a half of a giant cookie. Vik says they ate the same. Is that right?",
+					"answer": "No. The cookies are different sizes, so their halves are different sizes.",
+					"from": "g2-m08-l06",
+					"how": "You can only match shares when the wholes are the same size."
+				},
+				{
+					"ask": "Which is the biggest share of the same pan: a half, a third or a fourth?",
+					"answer": "A half",
+					"from": "g2-m08-l05",
+					"how": "The fewer the equal shares, the bigger each one is."
+				},
+				{
+					"ask": "A shelter has 28 cats, 32 dogs, 11 rabbits and 9 birds. How many animals?",
+					"answer": "80 animals",
+					"from": "g2-m04-l07",
+					"how": "28 + 32 = 60 and 11 + 9 = 20.",
+					"check": "28+32+11+9 = 80"
+				},
+				{
+					"ask": "A rectangle has 2 rows of 5 small squares. How many small squares are in each half?",
+					"answer": "5 squares",
+					"from": "g2-m08-l06",
+					"check": "2*5/2 = 5"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "Count by 10s: 575, 585, 595, __, __.",
+					"answer": "605 and 615",
+					"from": "g2-m03-l03",
+					"check": "595+20 = 615"
+				},
+				{
+					"ask": "A mosaic has 5 rows and 5 columns of tiles. How many tiles?",
+					"answer": "25 tiles",
+					"from": "g2-m08-l04",
+					"check": "5+5+5+5+5 = 25"
+				},
+				{
+					"ask": "A paint shop mixes 231 cans of blue and 145 cans of green. It sells 206 cans. How many are left?",
+					"answer": "170 cans",
+					"from": "g2-m05-l02",
+					"how": "231 + 145 = 376. Then 376 - 206 = 170.",
+					"check": "231+145-206 = 170"
+				},
+				{
+					"ask": "A sandwich is cut into fourths. Nico eats 1 fourth and Remy eats 1 fourth. How much is left? Say it two ways.",
+					"answer": "2 fourths, or a half",
+					"from": "g2-m08-l05",
+					"how": "4 fourths make the whole. Take away 2 of them.",
+					"check": "4-1-1 = 2"
+				},
+				{
+					"ask": "602 - 299 = ?",
+					"answer": "303",
+					"from": "g2-m05-l06",
+					"how": "Move both up 1: 603 - 300.",
+					"check": "602-299 = 303"
+				},
+				{
+					"ask": "Draw a hexagon with one very long side. How do you know it is still a hexagon?",
+					"answer": "It is closed and has 6 straight sides and 6 angles.",
+					"from": "g2-m08-l02"
+				},
+				{
+					"ask": "\"The door is 2 inches tall,\" says Bix. What did Bix mix up? Give a better guess.",
+					"answer": "The unit. A door is about 2 meters tall (a little less than 7 feet).",
+					"from": "g2-m06-l04",
+					"how": "Hold your fingers 2 inches apart. A door is much taller than that."
+				},
+				{
+					"ask": "49 + 36 = ?",
+					"answer": "85",
+					"from": "g2-m04-l02",
+					"how": "Move 1 across: 50 + 35.",
+					"check": "49+36 = 85"
+				},
+				{
+					"ask": "Three shapes have 15 sides in all. One is a hexagon and one is a pentagon. What is the third shape?",
+					"answer": "A quadrilateral, with 4 sides",
+					"from": "g2-m08-l01",
+					"how": "Take away 6 and 5 from 15. A shape with 4 sides is a quadrilateral.",
+					"check": "15-6-5 = 4"
+				},
+				{
+					"ask": "A line plot of pencil lengths runs from 11 to 16 centimeters. How much longer is the longest pencil than the shortest?",
+					"answer": "5 centimeters",
+					"from": "g2-m07-l05",
+					"check": "16-11 = 5"
+				},
+				{
+					"ask": "A bar of 6 squares is split between 3 friends. Liv gets 3 squares, Ed gets 2 and Joy gets 1. Are these thirds? Fix it.",
+					"answer": "No, the shares are not equal. Each third should be 2 squares.",
+					"from": "g2-m08-l06",
+					"how": "Thirds means 3 equal shares, not just 3 shares.",
+					"check": "6/3 = 2"
+				},
+				{
+					"ask": "A gum machine takes only dimes and nickels. A ball of gum costs 25¢. Show two ways to pay.",
+					"answer": "Any two, such as 2 dimes and 1 nickel, or 5 nickels",
+					"from": "g2-m07-l03",
+					"how": "Also 1 dime and 3 nickels.",
+					"check": "2*10+5 = 25"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "How many edges does a cube have?",
+					"answer": "12 edges",
+					"from": "g2-m08-l03",
+					"how": "4 on top, 4 on the bottom and 4 going up.",
+					"check": "4+4+4 = 12"
+				},
+				{
+					"ask": "A chocolate box has 3 rows of 4. Your family ate one row. How many are left?",
+					"answer": "8 chocolates",
+					"from": "g2-m02-l06",
+					"check": "4+4+4-4 = 8"
+				},
+				{
+					"ask": "A swimmer does 275 kicks on Monday and 268 on Tuesday. How many kicks?",
+					"answer": "543 kicks",
+					"from": "g2-m05-l03",
+					"how": "400 + 130 + 13.",
+					"check": "275+268 = 543"
+				},
+				{
+					"ask": "A 3 by 4 rectangle of small squares is split into thirds. How many small squares are in each third?",
+					"answer": "4 squares",
+					"from": "g2-m08-l06",
+					"check": "3*4/3 = 4"
+				},
+				{
+					"ask": "83 - 47 = ?",
+					"answer": "36",
+					"from": "g2-m04-l04",
+					"check": "83-47 = 36"
+				},
+				{
+					"ask": "Make up a story where the answer is \"8 fewer.\" Use the numbers 23 and 15.",
+					"answer": "A good story compares two amounts, 23 and 15, and asks how many fewer.",
+					"from": "g2-m01-l05",
+					"how": "Start with \"I have 23 ... My friend has 15 ...\" The question has to ask about the difference.",
+					"check": "23-15 = 8"
+				},
+				{
+					"ask": "Which one is closer to midnight: 11:30 a.m. or 11:30 p.m.?",
+					"answer": "11:30 p.m.",
+					"from": "g2-m07-l02",
+					"how": "11:30 a.m. is close to noon."
+				},
+				{
+					"ask": "How many hundreds, tens and ones are in 706?",
+					"answer": "7 hundreds, 0 tens, 6 ones",
+					"from": "g2-m03-l01",
+					"check": "7*100+6 = 706"
+				},
+				{
+					"ask": "A notebook costs 65¢. Hattie has 4 dimes. How much more does she need?",
+					"answer": "25¢",
+					"from": "g2-m07-l04",
+					"check": "65-4*10 = 25"
+				},
+				{
+					"ask": "Skye's jump was 41 inches. Dov's was 9 inches shorter than that. How far did they jump altogether?",
+					"answer": "73 inches",
+					"from": "g2-m06-l06",
+					"how": "Dov jumped 41 - 9 = 32. Then 41 + 32 = 73.",
+					"check": "41+(41-9) = 73"
+				},
+				{
+					"ask": "Three bridges are 389, 398 and 390 feet long. Put them in order from shortest to longest.",
+					"answer": "389, 390, 398",
+					"from": "g2-m03-l06",
+					"how": "The hundreds all match, so look at the tens and then the ones.",
+					"check": "398-389 = 9"
+				},
+				{
+					"ask": "Can you put 13 counters in 2 equal rows? What about 3 equal rows? Say why.",
+					"answer": "No to both. 2 rows of 6 leaves 1 over, and 3 rows of 4 leaves 1 over.",
+					"from": "g2-m02-l04",
+					"how": "Rows in an array must all have the same number.",
+					"check": "3*4+1 = 13"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "Which tool would you use to measure the length of a bus: a 12-inch ruler or a long measuring tape?",
+					"answer": "A long measuring tape",
+					"from": "g2-m06-l02"
+				},
+				{
+					"ask": "An array has 3 rows and 5 columns. Write a sum for the columns.",
+					"answer": "3 + 3 + 3 + 3 + 3 = 15",
+					"from": "g2-m02-l05",
+					"how": "5 columns with 3 in each.",
+					"check": "3+3+3+3+3 = 15"
+				},
+				{
+					"ask": "For 703 - 695, would you jump back 695 or count up? Why?",
+					"answer": "Count up. They are only 8 apart: 5 to 700, then 3 more.",
+					"from": "g2-m05-l05",
+					"how": "When two numbers are close, the gap between them is quick to count.",
+					"check": "703-695 = 8"
+				},
+				{
+					"ask": "At a yard sale, Mr. Osei sells a lamp for 42 dollars, a chair for 26 dollars and a rug for 18 dollars. How much is that?",
+					"answer": "86 dollars",
+					"from": "g2-m04-l06",
+					"how": "42 + 18 = 60, then 26 more.",
+					"check": "42+26+18 = 86"
+				},
+				{
+					"ask": "What is 100 less than 1,000?",
+					"answer": "900",
+					"from": "g2-m05-l01",
+					"how": "10 hundreds take away 1 hundred.",
+					"check": "1000-100 = 900"
+				},
+				{
+					"ask": "Which is greater: 500 + 9, or 400 + 90 + 9? How can you tell without adding?",
+					"answer": "500 + 9. It has 5 hundreds, and the other has only 4 hundreds.",
+					"from": "g2-m03-l05",
+					"how": "90 + 9 is still less than one more hundred.",
+					"check": "509-499 = 10"
+				},
+				{
+					"ask": "A puzzle has 750 pieces. Ama puts in 180 pieces and her dad puts in 220. How many are left?",
+					"answer": "350 pieces",
+					"from": "g2-m05-l04",
+					"how": "180 + 220 = 400. Then 750 - 400 = 350.",
+					"check": "750-180-220 = 350"
+				},
+				{
+					"ask": "Six leaves measure 5, 7, 6, 7, 7 and 9 centimeters. Which number on the line plot has no X?",
+					"answer": "8",
+					"from": "g2-m07-l05"
+				},
+				{
+					"ask": "A string is 4 feet long. How many inches is that?",
+					"answer": "48 inches",
+					"from": "g2-m06-l03",
+					"check": "12+12+12+12 = 48"
+				},
+				{
+					"ask": "A magician pulls 15 scarves from a hat, then 7 more. 4 of them are red, and the rest are blue. How many are blue?",
+					"answer": "18 scarves",
+					"from": "g2-m01-l06",
+					"how": "15 + 7 = 22 scarves. Take away the 4 red ones.",
+					"check": "15+7-4 = 18"
+				},
+				{
+					"ask": "A bar graph shows hats: blue 4, green 7, black 4. Which two bars are the same height? How many hats in all?",
+					"answer": "Blue and black, 15 hats",
+					"from": "g2-m07-l06",
+					"check": "4+7+4 = 15"
+				},
+				{
+					"ask": "How many halves make 1 whole? How many fourths make 1 whole?",
+					"answer": "2 halves, 4 fourths",
+					"from": "g2-m08-l05"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "A rectangle has 5 rows of 4 same-size squares. How many columns does it have?",
+					"answer": "4 columns",
+					"from": "g2-m08-l04",
+					"how": "Each row has 4 squares, one in each column.",
+					"check": "5*4/5 = 4"
+				},
+				{
+					"ask": "A lizard sits on a ruler from the 6 to the 15 on the centimeter side. How long is the lizard?",
+					"answer": "9 centimeters",
+					"from": "g2-m06-l01",
+					"check": "15-6 = 9"
+				},
+				{
+					"ask": "The long hand points to 4. How many minutes after the hour is that? In 5 more minutes, where will it point?",
+					"answer": "20 minutes, then it points to 5",
+					"from": "g2-m07-l01",
+					"check": "4*5 = 20"
+				},
+				{
+					"ask": "A camel train has some camels. 9 camels lie down to rest and 33 are still walking. How many camels are there?",
+					"answer": "42 camels",
+					"from": "g2-m01-l04",
+					"how": "? - 9 = 33. Put the resting camels back in.",
+					"check": "33+9 = 42"
+				},
+				{
+					"ask": "Milk costs $4 and bread costs $3. You pay with a $20 bill. How much change do you get?",
+					"answer": "$13",
+					"from": "g2-m07-l04",
+					"how": "$4 + $3 = $7. Then $20 - $7 = $13.",
+					"check": "20-(4+3) = 13"
+				},
+				{
+					"ask": "For which one do you break a ten: 65 - 23 or 65 - 28? How do you know? Then solve both.",
+					"answer": "65 - 28, because 5 ones is not enough to take away 8. The answers are 42 and 37.",
+					"from": "g2-m04-l04",
+					"how": "Look at the ones first.",
+					"check": "65-28 = 37"
+				},
+				{
+					"ask": "587 + 236 = ?",
+					"answer": "823",
+					"from": "g2-m05-l03",
+					"how": "700 + 110 + 13.",
+					"check": "587+236 = 823"
+				},
+				{
+					"ask": "Four hens lay 23, 27, 19 and 21 eggs. A cook uses 60 of them. How many eggs are left?",
+					"answer": "30 eggs",
+					"from": "g2-m04-l07",
+					"how": "23 + 27 = 50 and 19 + 21 = 40, so 90 eggs. 90 - 60 = 30.",
+					"check": "23+27+19+21-60 = 30"
+				},
+				{
+					"ask": "Always, sometimes or never: when you count by 2s from 0, you say an odd number.",
+					"answer": "Never. You start at 0 and skip every odd number.",
+					"from": "g2-m02-l02",
+					"how": "0, 2, 4, 6, 8 all make pairs with nothing left over.",
+					"check": "0+2+2 = 4"
+				},
+				{
+					"ask": "Write one thousand in digits. How many hundreds is that?",
+					"answer": "1,000, which is 10 hundreds",
+					"from": "g2-m03-l04",
+					"check": "10*100 = 1000"
+				},
+				{
+					"ask": "26 + 53 = ?",
+					"answer": "79",
+					"from": "g2-m04-l01",
+					"check": "26+53 = 79"
+				},
+				{
+					"ask": "A bar graph shows laps: Ines 16, Joel 9. How many laps does Joel need to catch up with Ines?",
+					"answer": "7 laps",
+					"from": "g2-m07-l07",
+					"check": "16-9 = 7"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "Count back by 1s: 503, 502, 501, __, __.",
+					"answer": "500 and 499",
+					"from": "g2-m03-l03",
+					"check": "501-2 = 499"
+				},
+				{
+					"ask": "Yusra has 2 quarters and 3 nickels. She gives her brother 20¢. How much does she have left?",
+					"answer": "45¢",
+					"from": "g2-m07-l03",
+					"how": "50¢ and 15¢ is 65¢. Then 65¢ - 20¢ = 45¢.",
+					"check": "2*25+3*5-20 = 45"
+				},
+				{
+					"ask": "What do we call a flat shape with 3 straight sides?",
+					"answer": "A triangle",
+					"from": "g2-m08-l01"
+				},
+				{
+					"ask": "14 - 9 = ?",
+					"answer": "5",
+					"from": "g2-m01-l03",
+					"check": "14-9 = 5"
+				},
+				{
+					"ask": "Pick any number from 1 to 10 and add it to itself. Is the answer odd or even? Will that always happen?",
+					"answer": "Even, always. Both parts match, so every one in the first part has a partner in the second.",
+					"from": "g2-m02-l03",
+					"how": "For example, 7 + 7 = 14. Line up the two sevens and pair them.",
+					"check": "7+7 = 14"
+				},
+				{
+					"ask": "703 + 194 = ?",
+					"answer": "897",
+					"from": "g2-m05-l02",
+					"check": "703+194 = 897"
+				},
+				{
+					"ask": "The short hand is just past 10 and the long hand points to 2. You are asleep in bed. Write the time with a.m. or p.m.",
+					"answer": "10:10 p.m.",
+					"from": "g2-m07-l02",
+					"check": "2*5 = 10"
+				},
+				{
+					"ask": "On a number line, start at 62. Jump back 25. Where do you land?",
+					"answer": "37",
+					"from": "g2-m06-l07",
+					"check": "62-25 = 37"
+				},
+				{
+					"ask": "Explain why 199 + 199 is 2 less than 400.",
+					"answer": "Each 199 is 1 less than 200. Two of them are 2 less than 400, so 398.",
+					"from": "g2-m05-l06",
+					"how": "200 + 200 = 400. Then take away the 2 extra.",
+					"check": "199+199 = 398"
+				},
+				{
+					"ask": "Team A scores 210 points, then 45 more. Team B scores 265 points in one go. Which team has more? How many more?",
+					"answer": "Team B, by 10 points",
+					"from": "g2-m03-l06",
+					"how": "Team A has 210 + 45 = 255. 265 is greater than 255.",
+					"check": "265-(210+45) = 10"
+				},
+				{
+					"ask": "A tortoise is 97 years old. Its keeper is 58. How many years older is the tortoise?",
+					"answer": "39 years",
+					"from": "g2-m04-l05",
+					"how": "58 + 2 = 60, and 60 + 37 = 97.",
+					"check": "97-58 = 39"
+				},
+				{
+					"ask": "A hallway is about as long as 9 floor tiles. Each tile is about 1 foot long. About how long is the hallway?",
+					"answer": "About 9 feet",
+					"from": "g2-m06-l04",
+					"check": "9*1 = 9"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "5 + 8 = ?",
+					"answer": "13",
+					"from": "g2-m01-l01",
+					"check": "5+8 = 13"
+				},
+				{
+					"ask": "A mountain hut is 930 steps up. You have climbed 365. How many steps are left?",
+					"answer": "565 steps",
+					"from": "g2-m05-l04",
+					"check": "930-365 = 565"
+				},
+				{
+					"ask": "A rug is 60 inches long. A bench is 14 inches shorter than the rug. Will the bench and a 40-inch table fit along a 90-inch wall?",
+					"answer": "Yes. The bench is 46 inches, and 46 + 40 = 86.",
+					"from": "g2-m06-l06",
+					"how": "Find the bench first: 60 - 14 = 46. Then add the table and compare with 90.",
+					"check": "60-14+40 = 86"
+				},
+				{
+					"ask": "A bar graph has a title and 4 bars, but no words under the bars. What is missing?",
+					"answer": "Labels that say what each bar shows",
+					"from": "g2-m07-l06"
+				},
+				{
+					"ask": "64 + 29 = ?",
+					"answer": "93",
+					"from": "g2-m04-l02",
+					"how": "Move 1 across: 63 + 30.",
+					"check": "64+29 = 93"
+				},
+				{
+					"ask": "A square has 4 rows of 4 small squares. How many small squares are in one half?",
+					"answer": "8 squares",
+					"from": "g2-m08-l06",
+					"check": "4*4/2 = 8"
+				},
+				{
+					"ask": "17 kids go on a two-seat roller coaster. Each full car takes 2 kids. How many cars are full? Who is left?",
+					"answer": "8 cars are full and 1 kid is left",
+					"from": "g2-m02-l01",
+					"check": "8*2+1 = 17"
+				},
+				{
+					"ask": "Draw a shape with 5 angles that has two sides the same length. What is it called?",
+					"answer": "Any pentagon with two matching sides",
+					"from": "g2-m08-l02"
+				},
+				{
+					"ask": "Is 30 tens the same as 300? Prove it.",
+					"answer": "Yes. 10 tens make 100, so 30 tens make 3 hundreds.",
+					"from": "g2-m03-l02",
+					"how": "Count by hundreds, 10 tens each time: 100, 200, 300.",
+					"check": "30*10 = 300"
+				},
+				{
+					"ask": "You buy 2 stickers for 15¢ each and a pen for 50¢. How much do you spend?",
+					"answer": "80¢",
+					"from": "g2-m07-l04",
+					"how": "15¢ + 15¢ = 30¢. Then 30¢ + 50¢ = 80¢.",
+					"check": "15+15+50 = 80"
+				},
+				{
+					"ask": "Lagos the parrot knows 32 words. Pepper the parrot knows 9 fewer. How many words does Pepper know?",
+					"answer": "23 words",
+					"from": "g2-m01-l05",
+					"check": "32-9 = 23"
+				},
+				{
+					"ask": "Write a sum of two three-digit numbers that makes a new ten but not a new hundred.",
+					"answer": "Any that works, such as 126 + 247 = 373",
+					"from": "g2-m05-l03",
+					"how": "The ones must add to 10 or more, and the tens must stay under 10 with the new ten.",
+					"check": "126+247 = 373"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "A pancake is split into 4 equal shares. You eat 3 of them. What did you eat? What is left?",
+					"answer": "You ate 3 fourths and 1 fourth is left",
+					"from": "g2-m08-l05",
+					"check": "4-3 = 1"
+				},
+				{
+					"ask": "A line plot of sunflower heights has 2 X's above 5 feet, 4 above 6 feet and 3 above 7 feet. How many sunflowers are 6 feet or taller?",
+					"answer": "7 sunflowers",
+					"from": "g2-m07-l05",
+					"check": "4+3 = 7"
+				},
+				{
+					"ask": "13 - 7 = ?",
+					"answer": "6",
+					"from": "g2-m01-l02",
+					"check": "13-7 = 6"
+				},
+				{
+					"ask": "Draw a square and a cube. How are they different?",
+					"answer": "A square is flat with 4 sides. A cube is solid, with 6 square faces.",
+					"from": "g2-m08-l03",
+					"how": "A square is one face of a cube."
+				},
+				{
+					"ask": "Write a sum for 4 rows of 4.",
+					"answer": "4 + 4 + 4 + 4 = 16",
+					"from": "g2-m02-l04",
+					"check": "4+4+4+4 = 16"
+				},
+				{
+					"ask": "356 + 440 = ?",
+					"answer": "796",
+					"from": "g2-m05-l05",
+					"check": "356+440 = 796"
+				},
+				{
+					"ask": "A blue ribbon is 80 centimeters long. A red one is 65 centimeters. Flor cuts the blue one to match the red one, then says she cut off 25. Is she right?",
+					"answer": "No. 80 - 65 = 15, so she cut off 15 centimeters.",
+					"from": "g2-m06-l05",
+					"how": "Check: 65 + 15 = 80, but 65 + 25 = 90.",
+					"check": "80-65 = 15"
+				},
+				{
+					"ask": "A theater has 500 seats. 235 people sit downstairs and 148 sit upstairs. How many seats are empty?",
+					"answer": "117 seats",
+					"from": "g2-m05-l04",
+					"how": "235 + 148 = 383. Then count up from 383 to 500.",
+					"check": "500-(235+148) = 117"
+				},
+				{
+					"ask": "A bead kit has 4 bags of 100, 7 loose beads and no tens. How many beads?",
+					"answer": "407 beads",
+					"from": "g2-m03-l05",
+					"check": "4*100+7 = 407"
+				},
+				{
+					"ask": "Dex adds 35 + 48 + 15 by starting with 35 + 48. Is that wrong? Is there an easier way?",
+					"answer": "It is not wrong. But 35 + 15 = 50 is easier, and 50 + 48 = 98.",
+					"from": "g2-m04-l06",
+					"how": "You can add in any order, so look for ones that make 10.",
+					"check": "35+48+15 = 98"
+				},
+				{
+					"ask": "A bar graph shows 11 lions, 8 zebras and 6 rhinos. How many more zebras than rhinos?",
+					"answer": "2 more",
+					"from": "g2-m07-l07",
+					"check": "8-6 = 2"
+				},
+				{
+					"ask": "A picnic table has 68 grapes on it. Ants carry off 24. How many grapes are left?",
+					"answer": "44 grapes",
+					"from": "g2-m04-l03",
+					"check": "68-24 = 44"
+				}
+			]
+		},
+		{
+			"timed": 25,
+			"problems": [
+				{
+					"ask": "16 + 42 + 24 + 8 = ?",
+					"answer": "90",
+					"from": "g2-m04-l07",
+					"how": "16 + 24 = 40 and 42 + 8 = 50.",
+					"check": "16+42+24+8 = 90"
+				},
+				{
+					"ask": "Which is worth more: 3 quarters or 7 dimes? How much more?",
+					"answer": "3 quarters, by 5¢",
+					"from": "g2-m07-l03",
+					"check": "3*25-7*10 = 5"
+				},
+				{
+					"ask": "A bus has 45 people. 20 get off and 6 get on. How many people are on the bus?",
+					"answer": "31 people",
+					"from": "g2-m01-l06",
+					"how": "45 - 20 = 25, then 25 + 6 = 31.",
+					"check": "45-20+6 = 31"
+				},
+				{
+					"ask": "A pin starts at the 2 and ends at the 5 on a centimeter ruler. How long is it?",
+					"answer": "3 centimeters",
+					"from": "g2-m06-l01",
+					"check": "5-2 = 3"
+				},
+				{
+					"ask": "How many sides do a hexagon and a triangle have altogether?",
+					"answer": "9 sides",
+					"from": "g2-m08-l01",
+					"check": "6+3 = 9"
+				},
+				{
+					"ask": "Which one is five hundred thirty: 503, 513 or 530?",
+					"answer": "530",
+					"from": "g2-m03-l04",
+					"check": "500+30 = 530"
+				},
+				{
+					"ask": "604 - 10 = ?",
+					"answer": "594",
+					"from": "g2-m05-l01",
+					"how": "60 tens take away 1 ten is 59 tens.",
+					"check": "604-10 = 594"
+				},
+				{
+					"ask": "70 - 28 = ?",
+					"answer": "42",
+					"from": "g2-m04-l04",
+					"check": "70-28 = 42"
+				},
+				{
+					"ask": "A hose is 50 feet long. A second hose is 25 feet long. The garden is 90 feet away. How many more feet of hose do you need?",
+					"answer": "15 feet",
+					"from": "g2-m06-l06",
+					"how": "50 + 25 = 75. Then 75 + ? = 90.",
+					"check": "90-(50+25) = 15"
+				},
+				{
+					"ask": "703 - 456 = ?",
+					"answer": "247",
+					"from": "g2-m05-l04",
+					"how": "703 is 6 hundreds, 9 tens and 13 ones.",
+					"check": "703-456 = 247"
+				},
+				{
+					"ask": "A ride costs $12. You have a $5 bill. How much more do you need?",
+					"answer": "$7",
+					"from": "g2-m07-l04",
+					"check": "12-5 = 7"
+				},
+				{
+					"ask": "Shay says 402 - 197 is the same as 400 - 195. Is that right? How do you know?",
+					"answer": "Yes. Both numbers went down by 2, so the difference stays the same: 205.",
+					"from": "g2-m05-l06",
+					"how": "Check the other one: 400 - 195 = 205.",
+					"check": "402-197 = 205"
+				},
+				{
+					"ask": "A bar graph shows votes for a pet's name: Biscuit 10, Rocket 7, Noodle 9. How many votes in all?",
+					"answer": "26 votes",
+					"from": "g2-m07-l07",
+					"check": "10+7+9 = 26"
+				},
+				{
+					"ask": "Write >, = or < in the blank: 919 __ 991.",
+					"answer": "919 < 991",
+					"from": "g2-m03-l06",
+					"how": "The hundreds match. 1 ten is less than 9 tens.",
+					"check": "991-919 = 72"
+				},
+				{
+					"ask": "A greenhouse has 5 rows with 4 pots in each. How many pots?",
+					"answer": "20 pots",
+					"from": "g2-m02-l06",
+					"check": "4+4+4+4+4 = 20"
+				},
+				{
+					"ask": "A town plants 385 trees in spring and 240 in the fall. How many trees?",
+					"answer": "625 trees",
+					"from": "g2-m05-l03",
+					"check": "385+240 = 625"
+				},
+				{
+					"ask": "A rectangle is split into 2 shares. One is a triangle and one is not, and they are different sizes. Are they halves? Why?",
+					"answer": "No. Halves have to be equal amounts. Different shapes are fine, but different sizes are not.",
+					"from": "g2-m08-l06",
+					"how": "Lay one share on the other, or count squares."
+				},
+				{
+					"ask": "The short hand is between 12 and 1. The long hand points to 8. What time is it?",
+					"answer": "12:40",
+					"from": "g2-m07-l01",
+					"check": "8*5 = 40"
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,158 @@
+{
+  "id": "g8-l02-l01",
+  "order": 1,
+  "title": "Context clues in challenging texts",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.8.4.a"],
+  "objective": "Your child works out unfamiliar words in challenging texts by naming the kind of clue the writer left: a restatement, a contrast, a list of examples, or a cause and its effect. When no single clue gives the meaning away, they infer it from the overall meaning of the paragraph. They also use a word's position and function in the sentence to choose between meanings, as when exploit names a daring deed in one sentence and an unfair action in the next.",
+  "objectiveChild": "I can name the kind of context clue a writer gives and use a word's position and job in the sentence to work out what it means.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Five paper cups or small bowls",
+    "Index cards",
+    "A marker",
+    "Two highlighters in different colors",
+    "Sticky notes",
+    "Paper and a pencil",
+    "A nonfiction book or article your child is reading"
+  ],
+  "vocabulary": [
+    {"word": "context", "meaning": "The words, sentences and situation around a word, which help show what it means."},
+    {"word": "restatement clue", "meaning": "A clue that says the word's meaning again in other words, often after a comma, a dash, or the word or, as in an impasse, a point where no one could move forward."},
+    {"word": "contrast clue", "meaning": "A clue that shows a word means something different from or opposite to another idea, often signaled by unlike, by contrast, on the other hand or however."},
+    {"word": "example clue", "meaning": "A list of examples, often after such as, including or a colon, that shows what kind of thing a word means."},
+    {"word": "function", "meaning": "The job a word does in a sentence, such as naming a thing (noun), showing an action (verb) or describing (adjective)."},
+    {"word": "verbose", "meaning": "Using many more words than are needed."}
+  ],
+  "prerequisites": ["g7-l02-l01"],
+  "checks": [
+    {
+      "id": "g8-l02-l01-c1",
+      "prompt": "Say: 'Most of the houses on our street are plain and gray. The Lins' house, on the other hand, is flamboyant: purple shutters, a gold front door and a yard full of plastic pink flamingos. What does flamboyant mean? What kinds of clues helped you?'",
+      "lookFor": "Bold, bright and showy, made to get attention. Your child names two clues: the contrast signal on the other hand (unlike the plain gray houses) and the examples after the colon (purple shutters, a gold door, flamingos).",
+      "ifNotYet": "Ask, 'What are most houses like? What does on the other hand tell you about the Lins' house? Now read the list after the colon.' Then try two more short paragraphs with a contrast signal and a list of examples.",
+      "standards": ["L.8.4.a"],
+      "milestone": "Secure: a fitting meaning and both kinds of clue named, with no hint."
+    },
+    {
+      "id": "g8-l02-l01-c2",
+      "prompt": "Say: 'Centuries later, the knight's greatest exploit was still told in songs. Then: Some companies exploit young workers by paying them almost nothing. What job does exploit do in each sentence, how do you know, and what does it mean each time?'",
+      "lookFor": "In the first sentence it is a noun, because it comes after the knight's greatest and names a thing; it means a bold or daring deed. In the second it is a verb, because it follows the subject, some companies, and tells what they do; it means to use someone unfairly for your own gain. Your child may notice the stress moves too: EK-sploit for the noun, ek-SPLOIT for the verb.",
+      "ifNotYet": "Cover exploit and ask, 'The knight's greatest blank. Is the missing word a thing or an action?' Then, 'Some companies blank young workers. Thing or action?' Then play Same word, new job from the hands-on activities.",
+      "standards": ["L.8.4.a"],
+      "milestone": "Secure: both jobs named with a reason from position, and both meanings, with no hint."
+    },
+    {
+      "id": "g8-l02-l01-c3",
+      "prompt": "Say: 'The talks had reached an impasse. The workers would not accept a raise smaller than 5 percent, the owners would not offer more than 2 percent, and neither side would budge. What is an impasse? There is no one clue word here, so how did you work it out?'",
+      "lookFor": "A point where no progress can be made, a deadlock. Your child explains that they inferred it from the overall meaning: the two numbers don't meet and neither side moves, so the talks are stuck.",
+      "ifNotYet": "Ask, 'What does each side want? Can both happen at once? So what has happened to the talks?' Then read one more paragraph where the meaning comes only from the whole situation.",
+      "standards": ["L.8.4.a"],
+      "milestone": "Secure: a fitting meaning, explained from the whole paragraph, with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-l02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Context clues in challenging texts",
+        "instructions_parent": "Your child works through the page and writes each answer on the lines. For each one, your child gives the meaning and names the clue with its letter code from the box at the top.",
+        "items": [
+          {"type": "info", "text": "For each one, give the meaning and name the clue: R (restatement), C (contrast), E (examples), CE (cause and effect), W (whole paragraph) or J (the word's job)."},
+          {"type": "problem", "text": "The hikers reached the summit, the highest point of the mountain, just after noon. What does summit mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Unlike her cautious older brother, Yuki was impetuous. She signed up for the skydiving class without reading the details and bought a puppy on the way home. What does impetuous mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The old map was full of archaic words, such as thee, thou and ye, that people no longer use. What does archaic mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Since the bridge had been neglected for years, its steel beams corroded, turning orange and flaky until some crumbled. What does corroded mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The plan seemed simple at first. Then the costs tripled, the builders quit, and the city sued. By the end, everyone called the project a debacle. What does debacle mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The scientists will monitor the volcano day and night. What job does monitor do here, how do you know, and what does it mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The museum guard watched the screen on the security monitor. What job does monitor do here, and what does it mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Lena felt a pang of guilt when she saw the cookie crumbs on her shirt, a sharp, sudden feeling that came and went. What does pang mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The ceasefire was tenuous. Both armies kept their soldiers at the border, and a single shot could have started the fighting again. What does tenuous mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a short paragraph of two or three sentences that gives a contrast clue for the word frugal (careful not to waste money). Use a contrast signal and put the clue in a different sentence from the word.", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Writers leave different kinds of clues. Name the clue, then check the word's job in the sentence.", "show": {"text": "Restatement, contrast, examples, cause and effect, or the whole paragraph. Then ask: is the word naming, doing or describing?"}},
+      {
+        "type": "choose",
+        "say": "Most people at the meeting spoke briefly. Mr. Okafor, by contrast, was verbose: he talked for twenty minutes, repeated each point three times and read aloud from four reports. What does verbose mean?",
+        "options": [{"text": "using far more words than needed"}, {"text": "speaking too quietly to hear"}, {"text": "angry and rude"}],
+        "answer": 0,
+        "hints": ["By contrast is a signal. How did most people speak?", "Twenty minutes, every point three times, four reports. Is that brief or long-winded?"],
+        "praise": "Yes. You used the contrast signal and the examples after the colon."
+      },
+      {
+        "type": "choose",
+        "say": "The museum shows ephemeral art, such as sand drawings the tide washes away, ice sculptures, and chalk murals that vanish in the first rain. What does ephemeral mean?",
+        "options": [{"text": "made by famous artists"}, {"text": "lasting only a short time"}, {"text": "very large and heavy"}],
+        "answer": 1,
+        "hints": ["Such as starts a list of examples. What happens to each one?", "The tide, melting, the rain. What do all three examples have in common?"],
+        "praise": "Right. The examples all disappear, so ephemeral means short-lived."
+      },
+      {
+        "type": "choose",
+        "say": "Because factories dumped waste into the river for decades, the fish population dwindled until only a few remained. What does dwindled mean?",
+        "options": [{"text": "grew larger each year"}, {"text": "moved to a new place"}, {"text": "became smaller little by little"}],
+        "answer": 2,
+        "hints": ["Because shows a cause. What was the effect on the fish?", "Until only a few remained. Did the number go up or down, and fast or slowly?"],
+        "praise": "Yes. You followed the cause to its effect."
+      },
+      {
+        "type": "sort",
+        "say": "The same word can do two jobs. Sort each use by its job in the sentence.",
+        "bins": [{"text": "Noun (names a thing or idea)"}, {"text": "Verb (shows an action)"}],
+        "items": [
+          {"text": "harbor: Fishing boats rocked in the harbor.", "bin": 0},
+          {"text": "exploit: The knight's greatest exploit was told in songs.", "bin": 0},
+          {"text": "resolve: Her resolve never weakened during the long race.", "bin": 0},
+          {"text": "champion: Last year's champion lost in the first round.", "bin": 0},
+          {"text": "harbor: Try not to harbor a grudge against your sister.", "bin": 1},
+          {"text": "exploit: Some companies exploit workers by paying them too little.", "bin": 1},
+          {"text": "resolve: We resolve to finish the project by Friday.", "bin": 1},
+          {"text": "champion: The senator will champion the new library.", "bin": 1}
+        ],
+        "hints": ["Look at the word just before it. After the, a or a word like greatest, a word usually names something.", "After to, will, try not to or a subject such as we, the word is usually an action."],
+        "praise": "Great sorting. You read each word's job from its position."
+      },
+      {
+        "type": "choose",
+        "say": "Nothing could temper Jalen's excitement, not even the long wait in the rain. What does temper mean in this sentence?",
+        "options": [{"text": "a habit of getting angry quickly"}, {"text": "to make something less strong"}, {"text": "how hot or cold the air is"}],
+        "answer": 1,
+        "hints": ["Temper comes after could. Is it naming a thing or showing an action here?", "Two choices name things. Which action could the rain fail to do to Jalen's excitement?"],
+        "praise": "Yes. As a verb, temper means to soften or weaken."
+      },
+      {
+        "type": "choose",
+        "say": "The council's decision drew widespread disapprobation. Angry letters filled the newspaper, a crowd booed at the next meeting, and two members apologized. What does disapprobation mean?",
+        "options": [{"text": "strong disapproval"}, {"text": "great excitement"}, {"text": "complete silence"}],
+        "answer": 0,
+        "hints": ["There is no one clue word. What did people do after the decision?", "Angry letters, booing, apologies. How did people feel about the decision?"],
+        "praise": "Right. You inferred the meaning from the whole paragraph."
+      },
+      {
+        "type": "choose",
+        "say": "After the flood, the family's savings were found wanting. They covered only a small part of the repairs. What does found wanting mean here?",
+        "options": [{"text": "wished for by everyone"}, {"text": "lost and then found again"}, {"text": "not good enough for what was needed"}],
+        "answer": 2,
+        "hints": ["Read the next sentence. Were the savings enough?", "They covered only a small part. So the savings fell short. Which choice says that?"],
+        "praise": "Yes. Here wanting describes the savings: lacking, not enough."
+      },
+      {
+        "type": "choose",
+        "say": "The new rule was ambiguous, or open to more than one meaning, so the players argued about what it allowed. What kind of clue explained ambiguous?",
+        "options": [{"text": "a restatement after the word or"}, {"text": "a list of examples"}, {"text": "a contrast with an opposite idea"}],
+        "answer": 0,
+        "hints": ["Look right after the word. What small word comes next?", "Or open to more than one meaning says the same idea again in plainer words. What is that kind of clue called?"],
+        "praise": "Right. The writer restated the meaning right after the word."
+      },
+      {"type": "done", "say": "You named the clues and read each word's job like an expert reader!", "offscreen": "In tonight's reading, your child marks one hard word with a sticky note and writes the kind of clue: R, C, E, CE or W for the whole paragraph."}
+    ]
+  }
+}

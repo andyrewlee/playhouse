@@ -1,0 +1,164 @@
+{
+  "id": "g1-w02-l05",
+  "order": 5,
+  "title": "Finding answers to a question",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.1.8", "SL.1.2"],
+  "objective": "With your guidance, your child answers a question by remembering something they did or saw, or by gathering information from a source you give them: a short text, a picture or a person. Your child listens for key details in what a text or a person tells them and says where the answer came from.",
+  "objectiveChild": "I can answer a question by remembering or by looking in a source.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The text From Egg to Frog in this lesson, copied or printed",
+    "Paper",
+    "Index cards",
+    "Sticky notes",
+    "A pencil",
+    "Crayons",
+    "A phone to call a family member, used by a grown-up",
+    "A jar",
+    "3 cups",
+    "A few dry beans",
+    "2 paper plates",
+    "A brass fastener",
+    "Scissors for the grown-up"
+  ],
+  "vocabulary": [
+    {"word": "question", "meaning": "Something you want to find out."},
+    {"word": "source", "meaning": "A place where you find information, like a book, a picture or a person who knows."},
+    {"word": "remember", "meaning": "Think back to something you did, saw or heard before."},
+    {"word": "tadpole", "meaning": "A baby frog that lives in water and has a tail."}
+  ],
+  "prerequisites": ["g1-w02-l04", "g1-w02-l03"],
+  "checks": [
+    {
+      "id": "g1-w02-l05-c1",
+      "prompt": "Ask: 'What did we see on our last walk or outing? Tell me two things.'",
+      "lookFor": "Your child thinks back and names two true things from the outing, and says 'I remember...' rather than guessing.",
+      "ifNotYet": "Help your child remember with a narrower question: 'Where did we go first? What did you see there?'",
+      "standards": ["W.1.8"],
+      "milestone": "Recalls two details from an experience to answer a question."
+    },
+    {
+      "id": "g1-w02-l05-c2",
+      "prompt": "Hand over From Egg to Frog. Ask: 'How does a tadpole breathe? Find the answer in this source, then tell me where you found it.'",
+      "lookFor": "Your child listens to or reads the text, finds the part about gills, answers 'with gills, like a fish' and points to where it says so.",
+      "ifNotYet": "Read the text aloud one part at a time and ask after each part: 'Did this part answer our question?'",
+      "standards": ["W.1.8", "SL.1.2"],
+      "milestone": "Gathers an answer to a question from a given source and points to it."
+    },
+    {
+      "id": "g1-w02-l05-c3",
+      "prompt": "Help your child phone a relative to ask one question, such as 'What was your favorite game when you were little?'. After the call, ask: 'What did they say? Tell me the key details.'",
+      "lookFor": "Your child tells back the key details of the answer, such as the game's name and how it was played.",
+      "ifNotYet": "Stay close during the call and repeat the answer together right after: 'So Grandpa said...'",
+      "standards": ["SL.1.2"],
+      "milestone": "Tells back the key details of information a person shared."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-w02-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Finding answers to a question",
+        "instructions_parent": "Read each item aloud. Your child circles the answer for 1 to 3, then answers out loud using From Egg to Frog for 4 to 6, and you tick Done. For 8, help them ask a family member.",
+        "items": [
+          {"type": "passage"},
+          {"type": "choice", "text": "Your sister Nadia asks, \"What did you play with yesterday?\" Remember it or look it up?", "choices": ["Remember it", "Look it up"]},
+          {"type": "choice", "text": "Ravi asks, \"How tall is a giraffe?\" Remember it or look it up?", "choices": ["Remember it", "Look it up"]},
+          {"type": "choice", "text": "Zuri wants to know \"What do frogs eat?\" Which source would help?", "choices": ["(a) a book about frogs", "(b) a cookbook"]},
+          {"type": "oral", "text": "Use From Egg to Frog: Where does a frog start life?"},
+          {"type": "oral", "text": "Use From Egg to Frog: Which legs grow first on a tadpole?"},
+          {"type": "oral", "text": "Use From Egg to Frog: What happens to the tadpole's tail?"},
+          {"type": "oral", "text": "Remember: tell me two things you did this morning, in order."},
+          {"type": "oral", "text": "Pick a question about someone in our family, such as \"What was your first job?\". Ask them, then tell me the key details of the answer and who your source was."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read From Egg to Frog together before this game. Your child decides how to find answers and answers questions from the text.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "To answer a question, you can remember something you did, or look in a source, like a book or a person who knows.",
+        "show": {"text": "Remember it, or look it up?"}
+      },
+      {
+        "type": "sort",
+        "say": "Sort the questions. Can you remember the answer, or do you need to look it up?",
+        "bins": [{"text": "Remember it"}, {"text": "Look it up"}],
+        "items": [
+          {"text": "What did you eat for breakfast today?", "bin": 0},
+          {"text": "How long is a blue whale?", "bin": 1},
+          {"text": "Where did you play yesterday?", "bin": 0},
+          {"text": "What do pandas eat in the wild?", "bin": 1}
+        ],
+        "hints": [
+          "Did you do it or see it yourself?",
+          "Things that happened to you, you can remember. Facts about far-away animals, you look up."
+        ]
+      },
+      {
+        "type": "story",
+        "say": "Listen to a source about frogs.",
+        "pages": [
+          {"say": "A frog starts life as a tiny egg in a pond.", "picture": "egg"},
+          {"say": "The egg hatches into a tadpole. A tadpole lives in the water and swims with its tail.", "picture": "water"},
+          {"say": "The tadpole grows legs, and its tail goes away. Now it is a frog that can live on land and in water.", "picture": "frog"}
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Question: Where does a tadpole live?",
+        "options": [{"text": "in a tree"}, {"text": "in the water"}, {"text": "in the sand"}],
+        "answer": 1,
+        "hints": [
+          "Listen to the second part of the source again.",
+          "The tadpole swims with its tail. Where do you swim?"
+        ],
+        "praise": "Yes. The source says a tadpole lives in the water."
+      },
+      {
+        "type": "choose",
+        "say": "Question: What does a tadpole grow into?",
+        "options": [{"text": "a frog"}, {"text": "a fish"}, {"text": "a duck"}],
+        "answer": 0,
+        "hints": [
+          "Listen to the last part of the source.",
+          "It grows legs and lives on land and in water."
+        ],
+        "praise": "Right. A tadpole grows into a frog."
+      },
+      {
+        "type": "choose",
+        "say": "Question: What do frogs eat? Which source would help you find out?",
+        "options": [{"text": "a cookbook for pancakes"}, {"text": "a map of the city"}, {"text": "a book about frogs"}],
+        "answer": 2,
+        "hints": [
+          "The question is about frogs.",
+          "Which source is all about frogs?"
+        ],
+        "praise": "Yes. A frog book is a good source for a frog question."
+      },
+      {
+        "type": "choose",
+        "say": "You want to look up an answer on a tablet. What should you do first?",
+        "options": [{"text": "Ask a grown-up to help you."}, {"text": "Type in your home address."}, {"text": "Believe the first thing you see."}],
+        "answer": 0,
+        "hints": [
+          "Looking things up online is a job we do with someone we trust.",
+          "Your address is private, and the first thing you see could be wrong."
+        ],
+        "praise": "Right. A grown-up helps you look, and you check that it's true."
+      },
+      {
+        "type": "done",
+        "say": "You found answers by remembering and by looking in a source!",
+        "offscreen": "Think of one question you wonder about, and find the answer with a grown-up."
+      }
+    ]
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "id": "k3-f02-l03",
+  "order": 3,
+  "title": "Spaces between words",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 4,
+  "standards": ["RF.K.1.c"],
+  "objective": "Your child knows that a space on the page shows where one word ends and the next begins. They count the words in a printed sentence by looking for the spaces, tell a sentence with spaces from one with none, and leave a 'finger space' between words when they build or write.",
+  "objectiveChild": "I can find the spaces between words and count the words in a sentence.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Sentence builder strips, or paper strips and a marker",
+    "Primary writing paper",
+    "A craft stick with a face drawn on it, the space stick",
+    "About 10 LEGO bricks or small blocks",
+    "Letter cards c, s, d and r",
+    "A bowl of cereal pieces",
+    "Crayons"
+  ],
+  "manipulatives": ["k3-pr-sentence-builder", "k3-pr-writing-paper"],
+  "vocabulary": [
+    {"word": "space", "meaning": "An empty spot between words, like a little rest."},
+    {
+      "word": "finger space",
+      "meaning": "Putting a finger down after a word so the next word doesn't bump into it."
+    }
+  ],
+  "checks": [
+    {
+      "id": "k3-f02-l03-c1",
+      "prompt": "Show 'I can hop.' 'How many words?'",
+      "lookFor": "3",
+      "ifNotYet": "Needs more time: keep 3-word sentences and block sentences daily for a few more days, color-coding words. Your child can start lesson 4 at the same time, since onset and rime is listening work. Recheck spaces when they build words in F03.",
+      "standards": ["RF.K.1.c"],
+      "milestone": "4 of 4, or 3 of 4 with both counting items correct."
+    },
+    {
+      "id": "k3-f02-l03-c2",
+      "prompt": "Show 'My cat is big.' 'How many words?'",
+      "lookFor": "4",
+      "ifNotYet": "Needs more time: keep 3-word sentences and block sentences daily for a few more days, color-coding words. Your child can start lesson 4 at the same time, since onset and rime is listening work. Recheck spaces when they build words in F03.",
+      "standards": ["RF.K.1.c"],
+      "milestone": "4 of 4, or 3 of 4 with both counting items correct."
+    },
+    {
+      "id": "k3-f02-l03-c3",
+      "prompt": "Show 'Icanhop.' 'What's wrong with this sentence?'",
+      "lookFor": "There are no spaces between the words.",
+      "ifNotYet": "Needs more time: keep 3-word sentences and block sentences daily for a few more days, color-coding words. Your child can start lesson 4 at the same time, since onset and rime is listening work. Recheck spaces when they build words in F03.",
+      "standards": ["RF.K.1.c"],
+      "milestone": "4 of 4, or 3 of 4 with both counting items correct."
+    },
+    {
+      "id": "k3-f02-l03-c4",
+      "prompt": "'Point to a space in this sentence.' (use 'My cat is big.')",
+      "lookFor": "Your child points to any gap between two words.",
+      "ifNotYet": "Needs more time: keep 3-word sentences and block sentences daily for a few more days, color-coding words. Your child can start lesson 4 at the same time, since onset and rime is listening work. Recheck spaces when they build words in F03.",
+      "standards": ["RF.K.1.c"],
+      "milestone": "4 of 4, or 3 of 4 with both counting items correct."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Space Detective",
+        "instructions_parent": "Read each sentence aloud to your child, pointing to each word. They color each space with a crayon dot (or draw a small star in it), then count the words and you write the number next to the sentence. On the last part, write a short sentence about them on the lines with them ('[Name] can jump.'): they write their name and make a finger space, and you write the rest.",
+        "items": [
+          {"type": "free-text", "text": "I see a cat.    (How many words? ___)"},
+          {"type": "free-text", "text": "The dog can run.    (How many words? ___)"},
+          {"type": "free-text", "text": "We like the big red bus.    (How many words? ___)"},
+          {
+            "type": "free-text",
+            "text": "Uh oh! No spaces: Icanhop.  Draw a line where each space should go."
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw yourself doing something. Write your name, then a finger space.",
+            "lines": 2
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-sentence-builder", "k3-pr-writing-paper"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Listen to the sound. Tap the picture that starts with that sound. /sss/ Which picture starts with /s/?",
+        "options": [{"picture": "sun"}, {"picture": "map"}, {"picture": "dog"}],
+        "answer": 0,
+        "phoneme": "s",
+        "hints": [
+          "Say each picture name slowly. What sound do you hear first?",
+          "Say the sound again, then say each picture name. Which one starts the same way?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/mmm/ Which picture starts with /m/?",
+        "options": [{"picture": "moon"}, {"picture": "lion"}, {"picture": "pig"}],
+        "answer": 0,
+        "phoneme": "m",
+        "hints": [
+          "Say each picture name slowly. What sound do you hear first?",
+          "Say the sound again, then say each picture name. Which one starts the same way?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence has spaces between the words? Tap it. Which one has spaces?",
+        "options": [{"text": "Iseeacat."}, {"text": "I see a cat."}],
+        "answer": 1,
+        "hints": [
+          "Which one lets you see where each word stops?",
+          "Put your finger in each gap. Which one has gaps?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one has spaces?",
+        "options": [{"text": "My dog is big."}, {"text": "Mydogisbig."}],
+        "answer": 0,
+        "hints": [
+          "Which one lets you see where each word stops?",
+          "Put your finger in each gap. Which one has gaps?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one has spaces?",
+        "options": [{"text": "Wecanrun."}, {"text": "We can run."}],
+        "answer": 1,
+        "hints": [
+          "Which one lets you see where each word stops?",
+          "Put your finger in each gap. Which one has gaps?"
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Make up a sentence and say it to your grown-up. Say a sentence about your favorite toy. Hold up one finger for each word."
+      },
+      {
+        "type": "say-aloud",
+        "say": "Say a sentence about what you ate today. How many words did you say?"
+      },
+      {"type": "say-aloud", "say": "Say a really short sentence. Then a really long one!"},
+      {
+        "type": "choose",
+        "say": "Look at the sentence. Count the words. Spaces help you. How many words? 'I see a cat.'",
+        "options": [{"numeral": 3}, {"numeral": 4}, {"numeral": 5}],
+        "answer": 1,
+        "hints": [
+          "Touch each word as you read it. How many did you touch?",
+          "Count the spaces between the words, then add one. How many words?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many words? 'I can hop.'",
+        "options": [{"numeral": 3}, {"numeral": 2}, {"numeral": 4}],
+        "answer": 0,
+        "hints": [
+          "Touch each word as you read it. How many did you touch?",
+          "Count the spaces between the words, then add one. How many words?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Quick check: count the words. Spaces help you. How many words? 'The big dog can run.'",
+        "options": [{"numeral": 4}, {"numeral": 6}, {"numeral": 5}],
+        "answer": 2,
+        "hints": [
+          "Touch each word as you read it. How many did you touch?",
+          "Count the spaces between the words, then add one. How many words?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many words? 'Go!'",
+        "options": [{"numeral": 1}, {"numeral": 2}, {"numeral": 3}],
+        "answer": 0,
+        "hints": [
+          "Touch each word as you read it. How many did you touch?",
+          "Count the spaces between the words, then add one. How many words?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Cracker sentences: Say a sentence. Your child lays one cracker per word with gaps between them. Count the crackers (words), then eat one word at a time."
+      }
+    ]
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "id": "g8-m12-l01",
+  "order": 1,
+  "title": "Making and reading scatter plots",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.SP.A.1", "MP6"],
+  "objective": "Your child makes a scatter plot from a table of paired measurements, choosing which variable goes on each axis and a sensible scale, and explains what any one point means in the situation. They describe the overall pattern as a positive association, a negative association or no association, using the words \"tend to\" because a pattern in data is a trend, not a rule every point obeys.",
+  "objectiveChild": "I can make a scatter plot from paired data, say what a point means, and describe the association as positive, negative or none.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Graph paper",
+    "A ruler",
+    "Colored pencils",
+    "Index cards and a marker",
+    "A bouncy ball",
+    "A tape measure",
+    "Masking tape",
+    "Coins or buttons",
+    "Cans and jars from the pantry",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "two-variable data", "meaning": "Data where each person or thing gives two measurements, such as a day's temperature and the ice pops sold that day."},
+    {"word": "scatter plot", "meaning": "A graph with one dot for each pair of measurements: the first measurement tells how far right, the second how far up."},
+    {"word": "positive association", "meaning": "A pattern where larger values of one variable tend to go with larger values of the other, so the dots tend to rise from left to right."},
+    {"word": "negative association", "meaning": "A pattern where larger values of one variable tend to go with smaller values of the other, so the dots tend to fall from left to right."},
+    {"word": "no association", "meaning": "No clear pattern: knowing one variable doesn't help you guess the other, and the dots look like a shapeless cloud."}
+  ],
+  "prerequisites": ["g7-m01-l05", "g7-m09-l05"],
+  "checks": [
+    {
+      "id": "g8-m12-l01-c1",
+      "prompt": "Write this table: Hours studied 0, 1, 1, 2, 3, 3, 4, 5 and Quiz score 55, 60, 68, 70, 74, 80, 85, 90 (one student per column). Say: 'Make a scatter plot. Which variable did you put on the horizontal axis, and why? Describe the association.'",
+      "lookFor": "Eight dots, with hours on the horizontal axis (it's the variable that might help explain the score) and both axes labeled with a steady scale. Two dots sit above 1 hour and two above 3 hours. The association is positive: students who studied more tended to score higher. Your child says \"tended to\", not \"always\".",
+      "ifNotYet": "Plot the first three pairs together, saying each time 'Go right to the hours, then up to the score.' Then let your child plot the rest. Make one small scatter plot a day for a week from a table you write.",
+      "standards": ["8.SP.A.1", "MP6"],
+      "milestone": "Plots the pairs on labeled, evenly scaled axes and names the association with tend to."
+    },
+    {
+      "id": "g8-m12-l01-c2",
+      "prompt": "Say: 'On the ice pop scatter plot, there is a dot at (86, 36). What does that dot mean? Is there anything strange about the dots at (84, 38) and (86, 36)?'",
+      "lookFor": "On a day when it was 86°F, the snack bar sold 36 ice pops. The 86° day sold fewer pops than the cooler 84° day, which is fine: the association is a trend, and single days can go against it (maybe it rained in the afternoon).",
+      "ifNotYet": "Put a finger on the dot, slide it straight down to the horizontal axis and read the temperature, then straight left to the vertical axis and read the pops. Ask 'So what happened on that day?'",
+      "standards": ["8.SP.A.1"],
+      "milestone": "Reads a point as one day's pair of measurements and explains that a trend allows exceptions."
+    },
+    {
+      "id": "g8-m12-l01-c3",
+      "prompt": "Say: 'For each pair, predict positive, negative or no association, and convince me: the number of people in a household and the weekly grocery bill; the outdoor temperature in winter and a home's heating bill; a person's height and the last digit of their phone number.'",
+      "lookFor": "Groceries: positive, since more people tend to eat more food. Heating: negative, since colder days need more heat, so higher temperatures go with lower bills. Phone digit: no association, since the last digit is chosen without regard to height.",
+      "ifNotYet": "For each pair, ask 'If the first one goes up, what do you expect the second one to do: go up, go down, or nothing in particular?' Then sketch the cloud of dots that would match.",
+      "standards": ["8.SP.A.1"],
+      "milestone": "Predicts the direction of association from the situation and explains why."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m12-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Making and reading scatter plots",
+        "instructions_parent": "The ice pop and mountain morning cards are printed at the top, and the ice pop scatter plot is printed with problem 1. Your child makes the scatter plots for problems 3, 4 and 9 on the grids, which have their scales and axis titles printed: one dot for each pair.",
+        "items": [
+          {"type": "info", "title": "Ice pops card", "visual": {"kind": "table", "rows": [["Temperature (°F)", "70", "74", "78", "80", "84", "86", "90", "94", "96", "100"], ["Ice pops sold", "22", "25", "31", "30", "38", "36", "45", "48", "52", "55"]], "header": false, "min_cell": 0.4}},
+          {"type": "info", "title": "Mountain morning card", "visual": {"kind": "table", "rows": [["Elevation (feet)", "1,000", "2,000", "3,000", "4,000", "5,000", "6,000", "7,000", "8,000"], ["Temperature (°F)", "68", "66", "62", "59", "55", "52", "49", "45"]], "header": false, "min_cell": 0.4}},
+          {"type": "problem", "text": "On the ice pop scatter plot, how many ice pops were sold on the 90° day? What point is that?", "answer": "box", "box_width": 2.0, "visual": {"kind": "coordinate", "size": 16, "x_start": 68, "x_step": 2, "y_step": 5, "label_every": 2, "x_label": "Temperature (°F)", "y_label": "Ice pops sold", "points": [{"x": 70, "y": 22}, {"x": 74, "y": 25}, {"x": 78, "y": 31}, {"x": 80, "y": 30}, {"x": 84, "y": 38}, {"x": 86, "y": 36}, {"x": 90, "y": 45}, {"x": 94, "y": 48}, {"x": 96, "y": 52}, {"x": 100, "y": 55}]}},
+          {"type": "problem", "text": "Kwame is tracking a phone's hours of use since charging and the percent of battery left. Which variable goes on the horizontal axis? Why?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Ms. Haddad's eight students reported hours studied 0, 1, 1, 2, 3, 3, 4, 5 and quiz scores 55, 60, 68, 70, 74, 80, 85, 90 (one student per column). Make a scatter plot. Describe the association.", "answer": "lines", "lines": 2, "visual": [{"kind": "table", "rows": [["Hours studied", "0", "1", "1", "2", "3", "3", "4", "5"], ["Quiz score", "55", "60", "68", "70", "74", "80", "85", "90"]], "header": false, "min_cell": 0.4}, {"kind": "coordinate", "size": 10, "x_step": 0.5, "y_step": 10, "x_label": "Hours studied", "y_label": "Quiz score", "label_every": 2}]},
+          {"type": "problem", "text": "Mei is shopping for a used car and lists ages (years) 1, 2, 3, 4, 5, 6, 7, 8 and values (thousands of dollars) 26, 23, 21, 18, 17, 14, 12, 11. Make a scatter plot. Describe the association.", "answer": "lines", "lines": 2, "visual": [{"kind": "table", "rows": [["Age of a car (years)", "1", "2", "3", "4", "5", "6", "7", "8"], ["Value (thousands of dollars)", "26", "23", "21", "18", "17", "14", "12", "11"]], "header": false, "min_cell": 0.4}, {"kind": "coordinate", "size": 10, "x_step": 1, "y_step": 3, "x_label": "Age of the car (years)", "y_label": "Value (thousands of dollars)"}]},
+          {"type": "problem", "text": "In problem 3, two dots sit straight above 1 hour. What do they mean? Is that allowed?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Predict positive, negative or no association, and explain: (a) the number of people in a household and the weekly grocery bill; (b) the outdoor temperature in winter and a home's heating bill; (c) shoe size and the number of letters in a person's first name.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Ines says: \"The ice pop scatter plot proves that every hotter day sells more ice pops.\" Find two pairs of days in the data that show Ines is wrong.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Look again at the mountain morning card. About how many degrees colder did it get for each 1,000 feet of climbing, on average?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Write a table of 5 pairs that would make a negative association, and plot it.", "answer": "none", "visual": [{"kind": "table", "rows": [["First number", "", "", "", "", ""], ["Second number", "", "", "", "", ""]], "header": false, "min_cell": 0.7}, {"kind": "coordinate", "size": 10, "x_step": 1, "y_step": 2, "x_label": "First number", "y_label": "Second number"}]},
+          {"type": "problem", "text": "Ravi notices that players who spend more minutes on a video game tend to reach higher levels. Does that prove that playing longer makes you reach higher levels? What else could be going on?", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A scatter plot shows paired data: one dot for each pair. If the dots tend to rise from left to right, the association is positive. If they tend to fall, it is negative. A shapeless cloud means no association.", "show": [{"text": "One dot for each pair (x, y)"}, {"text": "Dots tend to rise: positive"}, {"text": "Dots tend to fall: negative"}, {"text": "Shapeless cloud: no association"}]},
+      {
+        "type": "choose",
+        "say": "On a scatter plot of daily temperature and ice pops sold, there is a dot at (86, 36). What does it mean?",
+        "options": [{"text": "On a 36°F day, the snack bar sold 86 ice pops"}, {"text": "The snack bar sold 86 ice pops in 36 days"}, {"text": "On an 86°F day, the snack bar sold 36 ice pops"}],
+        "answer": 2,
+        "hints": [
+          "The first number tells how far right the dot is. Which variable is on the horizontal axis?",
+          "The temperature is on the horizontal axis and the ice pops are on the vertical axis. Read the pair in that order."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Here are five pairs: (1, 30), (2, 26), (3, 25), (4, 20), (5, 17). What kind of association do they show?",
+        "options": [{"text": "Positive association"}, {"text": "Negative association"}, {"text": "No association"}],
+        "answer": 1,
+        "hints": [
+          "Read the second numbers from left to right. Do they mostly go up, mostly go down, or jump around?",
+          "As the first number grows, the second number shrinks. Which word names that kind of pattern?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each pair of variables by the association you would expect.",
+        "bins": [{"text": "Positive"}, {"text": "Negative"}, {"text": "None"}],
+        "items": [
+          {"text": "Hours of typing practice and typing speed", "bin": 0},
+          {"text": "A car's age and its resale value", "bin": 1},
+          {"text": "Shoe size and birth month", "bin": 2},
+          {"text": "Outdoor temperature in winter and the heating bill", "bin": 1},
+          {"text": "Number of people in a family and the weekly grocery bill", "bin": 0},
+          {"text": "Height and the last digit of a phone number", "bin": 2}
+        ],
+        "hints": [
+          "For each pair, ask: when the first one goes up, does the second tend to go up, go down, or do nothing in particular?",
+          "Older cars are worth less, and colder days need more heat. Birth months and phone digits have nothing to do with size."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The temperature and ice pop data show a positive association. Which sentence describes it correctly?",
+        "options": [{"text": "On hotter days, the snack bar tended to sell more ice pops"}, {"text": "Every hotter day sold more ice pops than every cooler day"}, {"text": "Selling ice pops makes the weather hotter"}],
+        "answer": 0,
+        "hints": [
+          "Look for a day that broke the pattern: the 84° day sold 38 pops and the 86° day sold 36. Can the pattern say every?",
+          "An association describes what tends to happen. It doesn't promise every case, and it doesn't say which one causes the other."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "On a cool day the snack bar sold 25 ice pops, and on a hot day it sold 48. How many more did it sell on the hot day?",
+        "a": 48,
+        "b": 25,
+        "op": "-",
+        "options": [13, 23, 73],
+        "answer": 23,
+        "hints": [
+          "To find how many more, do you add the two amounts or find the difference?",
+          "Subtract the smaller number of pops from the larger number."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two students both studied for 1 hour, and one scored 60 while the other scored 68. How do they show up on a scatter plot of hours and scores?",
+        "options": [{"text": "As one dot halfway between them"}, {"text": "They can't both be shown, so one must be left out"}, {"text": "As two dots, one straight above the other"}],
+        "answer": 2,
+        "hints": [
+          "Each student is one pair, and each pair gets its own dot. Where does each of these dots go across?",
+          "Both dots are at the same place across, but at different heights."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You read points on a scatter plot and named positive, negative and no association.",
+        "offscreen": "Drop a bouncy ball from 5 different heights and measure each bounce. Make a scatter plot of drop height and bounce height. What association do you see?"
+      }
+    ]
+  }
+}

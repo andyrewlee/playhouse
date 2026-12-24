@@ -1,0 +1,168 @@
+{
+  "id": "g2-m01-l03",
+  "order": 3,
+  "title": "Know your facts by heart",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.OA.B.2", "MP7"],
+  "objective": "Your child works toward knowing every sum of two one-digit numbers (0 + 0 to 9 + 9) from memory, the Grade 2 goal for the end of the year. They sort fact cards into facts they know right away and facts that still need a strategy, practice the hard ones a few minutes a day, and use each sum they know to answer the take-away facts in its family.",
+  "objectiveChild": "I can say sums like 7 + 8 and 9 + 6 from memory, and use them to take away.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "About 30 index cards for fact cards",
+    "Two small boxes, envelopes or zip bags",
+    "A marker",
+    "Scrap paper",
+    "A sheet of paper for a 28-box thermometer chart",
+    "Crayons",
+    "Dried beans or coins for markers",
+    "Tape"
+  ],
+  "vocabulary": [
+    {"word": "from memory", "meaning": "You just know it, without counting or working it out."},
+    {"word": "sum", "meaning": "The answer when you add. In 6 + 7 = 13, the sum is 13."},
+    {"word": "turn-around fact", "meaning": "The same numbers added in the other order, like 4 + 9 and 9 + 4. The sum is the same."},
+    {"word": "fact family", "meaning": "The four facts made from the same three numbers, like 6 + 8 = 14, 8 + 6 = 14, 14 - 8 = 6 and 14 - 6 = 8."}
+  ],
+  "prerequisites": ["g2-m01-l01", "g2-m01-l02"],
+  "checks": [
+    {
+      "id": "g2-m01-l03-c1",
+      "prompt": "Show each fact card for about 3 seconds and ask for the sum: 9 + 8, 6 + 7, 8 + 4, 7 + 9, 6 + 5.",
+      "lookFor": "17, 13, 12, 16, 11, each said within about 3 seconds, without fingers or counting.",
+      "ifNotYet": "Put any fact that took longer into the Learning box and practice it with its strategy for 2 minutes a day. Ask these five again in a week.",
+      "standards": ["2.OA.B.2"],
+      "milestone": "2 of 2 checks right on one day, and again on a later day."
+    },
+    {
+      "id": "g2-m01-l03-c2",
+      "prompt": "Say: '8 + 6 = 14. Tell me the other three facts in its family.'",
+      "lookFor": "6 + 8 = 14, 14 - 8 = 6 and 14 - 6 = 8.",
+      "ifNotYet": "Build 14 with 8 red and 6 yellow counters. Turn the line around, then cover each color in turn and say the fact. Do one family a day for a week.",
+      "standards": ["2.OA.B.2"],
+      "milestone": "2 of 2 checks right on one day, and again on a later day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Know your facts by heart",
+        "instructions_parent": "Start with 2 minutes of flash and helper facts. Then your child writes each answer from memory, or with a trick if they need one. Put a dot by any fact that needed a trick, to practice again tomorrow.",
+        "items": [
+          {"type": "equation", "expression": "4 + 5 = ___"},
+          {"type": "equation", "text": "Esi has 3 goldfish and 8 guppies in her tank. How many fish?", "expression": "3 + 8 = ___"},
+          {"type": "equation", "expression": "7 + 7 = ___"},
+          {"type": "equation", "expression": "9 + 3 = ___"},
+          {"type": "equation", "text": "Mohammed packs 6 forks and 8 spoons for a picnic. How many pieces does he pack?", "expression": "6 + 8 = ___"},
+          {"type": "equation", "expression": "5 + 7 = ___"},
+          {"type": "equation", "expression": "9 + 8 = ___"},
+          {"type": "equation", "text": "Freya is 7. Her brother is 4 years older. How old is her brother?", "expression": "7 + 4 = ___"},
+          {"type": "equation", "expression": "6 + 9 = ___"},
+          {"type": "equation", "text": "Arjun knows 8 + 5 = 13. There are 13 muffins on a tray and 8 get eaten. How many are left?", "expression": "13 - 8 = ___"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {"type": "show", "say": "Some facts you just know. Let's see how fast they come.", "show": [{"text": "9 + 8"}, {"text": "6 + 7"}]},
+      {
+        "type": "equation",
+        "say": "What is 9 + 8?",
+        "a": 9,
+        "b": 8,
+        "op": "+",
+        "options": [16, 17, 18],
+        "answer": 17,
+        "hints": [
+          "Make a ten: 9 needs 1. What is left of the 8?",
+          "10 + 7 is the same as 9 + 8. What is 10 + 7?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 6 + 7?",
+        "a": 6,
+        "b": 7,
+        "op": "+",
+        "options": [12, 13, 14],
+        "answer": 13,
+        "hints": [
+          "Which double is close by, 6 + 6 or 7 + 7?",
+          "6 + 6 is 12. Add 1 more."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 4 + 8?",
+        "a": 4,
+        "b": 8,
+        "op": "+",
+        "options": [11, 12, 13],
+        "answer": 12,
+        "hints": [
+          "Turn it around and start from the 8.",
+          "8 needs 2 to make 10. How many are left of the 4?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 5 + 9?",
+        "a": 5,
+        "b": 9,
+        "op": "+",
+        "options": [13, 14, 15],
+        "answer": 14,
+        "hints": [
+          "9 needs 1 to make 10.",
+          "Take 1 from the 5. What is 10 + 4?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 8 + 7?",
+        "a": 8,
+        "b": 7,
+        "op": "+",
+        "options": [14, 15, 16],
+        "answer": 15,
+        "hints": [
+          "Which double is close by?",
+          "7 + 7 is 14, and 8 is 1 more than 7."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "6 + 8 = 14. Which take-away fact is in the same family?",
+        "options": [{"text": "14 - 6 = 8"}, {"text": "14 - 4 = 10"}, {"text": "8 - 6 = 2"}],
+        "answer": 0,
+        "hints": [
+          "A fact family uses the same three numbers. What are they?",
+          "The numbers are 6, 8 and 14. Which fact uses only those?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Find the missing number: 8 + ? = 17.",
+        "a": 8,
+        "b": 9,
+        "op": "+",
+        "unknown": "b",
+        "options": [8, 9, 10],
+        "answer": 9,
+        "hints": [
+          "What goes with 8 to make 17? Try a double first.",
+          "8 + 8 is 16. You need 1 more than that."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "Those facts are getting faster. Keep the hard ones in your Learning box.",
+        "offscreen": "Say the doubles from 1 + 1 to 9 + 9 with your grown-up while you brush your teeth."
+      }
+    ]
+  }
+}

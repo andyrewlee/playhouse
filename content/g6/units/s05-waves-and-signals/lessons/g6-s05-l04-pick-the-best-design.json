@@ -1,0 +1,308 @@
+{
+  "id": "g6-s05-l04",
+  "order": 4,
+  "title": "Pick the best design",
+  "strand": "science",
+  "domain": "Science",
+  "standards": [
+    "MS-PS4-2",
+    "MS-ETS1-2"
+  ],
+  "objective": "Your child builds and tests four ways to send a flashlight's light across a room. They score each one with criteria and weights chosen beforehand, and explain what the winning design does to the light by reflecting, absorbing or passing it through.",
+  "objectiveChild": "I can use a fair scoring table to choose the best design, and explain how it works with light.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A small flashlight or phone light",
+    "Wax paper and tape",
+    "Foil and white paper",
+    "A bowl about 15 centimeters wide",
+    "A clear round glass of water",
+    "A magnifying glass, if you have one",
+    "20 sheets of plain white paper, cut in half",
+    "Dried beans"
+  ],
+  "vocabulary": [
+    {
+      "word": "criterion",
+      "meaning": "One thing that a design has to do well. More than one are called criteria."
+    },
+    {
+      "word": "weight",
+      "meaning": "In a scoring table, a number that says how much a criterion matters."
+    },
+    {
+      "word": "lens",
+      "meaning": "A curved piece of clear material that bends light."
+    },
+    {
+      "word": "reflector",
+      "meaning": "A shiny surface that sends light back."
+    },
+    {
+      "word": "trade-off",
+      "meaning": "Giving up some of one good thing to get more of another."
+    }
+  ],
+  "prerequisites": [
+    "g6-s05-l02",
+    "g6-s02-l04"
+  ],
+  "checks": [
+    {
+      "id": "g6-s05-l04-c1",
+      "prompt": "Say: 'We need a new family water bottle. Before we look at any, help me set up a fair way to choose. What are the steps?'",
+      "lookFor": "Choose criteria, give each a weight, test every bottle the same way, score, multiply and add, then check that the result makes sense.",
+      "ifNotYet": "Make one tiny table a day about a real choice with two options and two criteria. Always write the weights first.",
+      "standards": [
+        "MS-ETS1-2"
+      ],
+      "milestone": "Judges competing designs with criteria, weights and fair tests."
+    },
+    {
+      "id": "g6-s05-l04-c2",
+      "prompt": "Say: 'Two reading lamps use the same bulb. One has a white shade and the other a black shade lined with foil. What does each one do to the light? Which would you pick for reading?'",
+      "lookFor": "The white shade reflects some light in all directions and lets some through. The foil reflects light downward, and the black outside absorbs what would get out. The foil one sends more light to the page.",
+      "ifNotYet": "Hold foil, white paper and black paper behind the flashlight in turn, and count the sheets of paper that the light gets through.",
+      "standards": [
+        "MS-PS4-2"
+      ],
+      "milestone": "Judges competing designs with criteria, weights and fair tests."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g6-s05-l04.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Pick the best design",
+        "instructions_parent": "Your child does all the adding. For 8, there are many fair answers. Check that the weights came first and that the totals are right.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "Put these in order: score the designs, choose the criteria, pick the winner, give each criterion a weight.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Why should you choose the weights *before* you test?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "A flashlight has a shiny cup around the bulb. What does the cup do to the light? What would happen if it were painted black?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Two bike lights are scored from 1 to 4. Multiply each score by its weight. Find both totals. Which one wins?",
+            "answer": "box",
+            "box_width": 3,
+            "work": 0.9,
+            "visual": {
+              "kind": "table",
+              "rows": [
+                [
+                  "",
+                  "Weight",
+                  "Light A",
+                  "Light B"
+                ],
+                [
+                  "Bright",
+                  "2",
+                  "4",
+                  "2"
+                ],
+                [
+                  "Battery life",
+                  "3",
+                  "1",
+                  "4"
+                ]
+              ]
+            }
+          },
+          {
+            "type": "problem",
+            "text": "In problem 4, somebody who rides only on dark country roads sets the weights at bright 3, battery life 1. Which one wins now? Is one of the riders wrong?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Why did the thick glass lenses make lighthouses dimmer? Use the word *absorb*.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Draw a bulb, a curved reflector and a lens so that as much light as possible goes to the right. Use arrows.",
+            "answer": "space",
+            "space": 1.8
+          },
+          {
+            "type": "problem",
+            "text": "Three curtains are tested for a baby's bedroom. P stops 95 percent of the light, costs $60 and doesn't change the noise. Q stops 80 percent, costs $25 and cuts the noise a little. R stops 90 percent, costs $40 and cuts the noise a lot. Choose criteria and weights, score them and give your ruling with an \"even though\".",
+            "answer": "space",
+            "space": 3
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Decide how you'll decide before you look at the choices.",
+        "show": [
+          {
+            "text": "criteria"
+          },
+          {
+            "text": "weights"
+          },
+          {
+            "text": "test"
+          },
+          {
+            "text": "score"
+          }
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps in order.",
+        "items": [
+          {
+            "text": "choose the criteria"
+          },
+          {
+            "text": "give each one a weight"
+          },
+          {
+            "text": "test and score every design"
+          },
+          {
+            "text": "multiply, add up and compare"
+          }
+        ],
+        "hints": [
+          "What do you need before you can score anything?",
+          "The weights come before the tests."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Safety has weight 3 and price has weight 1. Design X scores 2 for safety and 4 for price. What is its total?",
+        "options": [
+          {
+            "text": "6"
+          },
+          {
+            "text": "10"
+          },
+          {
+            "text": "14"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Multiply each score by its weight first.",
+          "2 × 3 and 4 × 1. Then add."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why shouldn't you change the weights after the test?",
+        "options": [
+          {
+            "text": "You might do it to make your favorite win"
+          },
+          {
+            "text": "It takes too long"
+          },
+          {
+            "text": "Numbers can't be changed"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Would it still be a fair choice?",
+          "Setting the weights first keeps you honest."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A mirror behind a lamp makes the beam brighter. How?",
+        "options": [
+          {
+            "text": "It makes extra light"
+          },
+          {
+            "text": "It absorbs the light"
+          },
+          {
+            "text": "It reflects light that was going the wrong way"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Where was that light going before?",
+          "The light is moved, not made."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why did very thick lenses make old lighthouses dimmer?",
+        "options": [
+          {
+            "text": "The poor, thick glass absorbed a lot of the light"
+          },
+          {
+            "text": "They were too shiny"
+          },
+          {
+            "text": "They made the lamp smaller"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "What can happen to light inside thick, cloudy glass?",
+          "Light that is absorbed never gets to the ship."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two people score the same designs and choose different winners. How can both be fair?",
+        "options": [
+          {
+            "text": "One of them must be cheating"
+          },
+          {
+            "text": "They gave the criteria different weights"
+          },
+          {
+            "text": "Scores never matter"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Do a captain and a shopkeeper care about the same things?",
+          "Different jobs can need different weights."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You can be a fair judge!",
+        "offscreen": "Pick a real choice at home. List what matters and give each thing a weight."
+      }
+    ]
+  }
+}

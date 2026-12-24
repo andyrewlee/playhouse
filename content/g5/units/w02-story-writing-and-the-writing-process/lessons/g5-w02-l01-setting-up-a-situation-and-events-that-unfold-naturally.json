@@ -1,0 +1,182 @@
+{
+  "id": "g5-w02-l01",
+  "order": 1,
+  "title": "Setting up a situation and events that unfold naturally",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.5.3.a", "W.5.5"],
+  "objective": "Your child plans a story before drafting it: they set up a situation with a character who wants something, choose a narrator, introduce the characters and arrange the events so each one is caused by the one before or gets in its way. They plant an early detail that matters later, then try a new approach by writing the opening two ways and choosing the stronger one with your guidance.",
+  "objectiveChild": "I can plan a story with a situation, a narrator, characters and events that unfold naturally, and try a new approach to my opening.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The model story Two Hours to Judging in this lesson, printed in large type",
+    "A sheet of paper with a story arc drawn on it",
+    "An index card",
+    "Sticky notes",
+    "3 colored pencils",
+    "Lined paper",
+    "A pencil",
+    "A folder for the unit's writing"
+  ],
+  "vocabulary": [
+    {"word": "situation", "meaning": "What is going on when a story starts: who is there, where and when it is, and what the main character wants."},
+    {"word": "narrator", "meaning": "The voice telling the story. A first-person narrator is a character who says I. A third-person narrator stays outside the story and uses names, he, she or they."},
+    {"word": "unfold naturally", "meaning": "When each event happens because of the one before it, or gets in the way of what a character wants, so the story makes sense without the writer explaining."},
+    {"word": "plant", "meaning": "A small detail a writer puts in early that turns out to matter later, so a later event feels fair instead of out of nowhere."},
+    {"word": "new approach", "meaning": "A different way to try a piece of writing, such as starting in the middle of the action, when the first way isn't working."}
+  ],
+  "prerequisites": ["g5-r01-l06", "g5-w01-l01"],
+  "checks": [
+    {
+      "id": "g5-w02-l01-c1",
+      "prompt": "Say: 'Two cousins are put in charge of a neighbor's garden for a week, and on day three they find the tomato plants knocked flat. Plan a story about it on a story arc. Choose your narrator, name your characters, say what the main character wants, plant one early detail that matters later, and plan a problem, three events joined by so or but, and how it turns out.'",
+      "lookFor": "A situation (who, where, when, what is going on and what the main character wants), a named narrator and point of view, named characters, an early detail that pays off later, three events that each happen because of the one before or get in its way, and an outcome that grows out of those events.",
+      "ifNotYet": "Plan out loud first, one question at a time: 'Who is there? What do they want? What goes wrong? What do they try first? So what happens? But what gets in the way?' Write each answer on a sticky note on the arc, then ask 'What could we show early so the problem makes sense later?' Try again the next day.",
+      "standards": ["W.5.3.a", "W.5.5"],
+      "milestone": "Plans a whole story with a situation, a narrator, characters, a planted detail and events that unfold naturally, without help."
+    },
+    {
+      "id": "g5-w02-l01-c2",
+      "prompt": "Read aloud this plan: 'Problem: Ava's choir solo is tomorrow and she has lost her voice. Event 1: Ava drinks warm water with honey, but by dinner she can still only whisper. Event 2: Ava's family talks about painting the living room. Event 3: So Ava asks her choir teacher whether her friend Jun can sing the solo with her.' Ask: 'Which event doesn't unfold naturally? Fix it so every event is joined by so or but.'",
+      "lookFor": "Your child names event 2, explains that painting the living room has nothing to do with the lost voice and can't be joined with so or but, and replaces it with an event that is, such as 'So Ava practices the solo in her head, but she still can't hit the high note.'",
+      "ifNotYet": "Read each pair of events aloud with so or but between them: 'Ava can only whisper, so her family talks about painting.' Ask 'Does that make sense?' Do each pair, then fix the one that doesn't fit.",
+      "standards": ["W.5.3.a"],
+      "milestone": "Finds the event that doesn't unfold naturally and replaces it with one that is caused by the event before."
+    },
+    {
+      "id": "g5-w02-l01-c3",
+      "prompt": "Say: 'Write the opening of your story two ways. In one, start at the very beginning. In the other, start right at the moment the problem hits, and slip the background in afterward. Read both to me.' Then ask: 'Which one pulls a reader in faster? Which will you keep, and why?'",
+      "lookFor": "Two different openings that each set up the situation and introduce the narrator and characters, and a choice with a reason that names the reader, such as 'The second one, because the reader finds out about the flat tomatoes right away and wants to know who did it.'",
+      "ifNotYet": "Show both openings of Two Hours to Judging from the lesson side by side. Your child points to where the problem first appears in each. Then try just the first sentence of each new approach.",
+      "standards": ["W.5.5", "W.5.3.a"],
+      "milestone": "Writes an opening two ways and chooses one with a reason, with only the guidance the standard expects."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-w02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Setting up a situation and events that unfold naturally",
+        "instructions_parent": "Read each item aloud with your child. They circle or write the answers. Problems 8 and 9 plan a brand new story, so give them time to think before they write.",
+        "items": [
+          {"type": "problem", "text": "What five things does a story's situation tell the reader?", "answer": "lines", "lines": 2},
+          {"type": "choice", "text": "Is it first person or third person? \"I pressed my ear to the door and held my breath.\"", "choices": ["first person", "third person"]},
+          {"type": "problem", "text": "Rewrite item 2 with a third-person narrator. Give the character a name.", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Which opening sets up the situation better?", "choices": ["(a) This is a story about a race. I hope you like it.", "(b) Ten minutes before the town fun run, Amara's left shoelace snapped in her hands."]},
+          {"type": "problem", "text": "Join these events with so or but: \"Hiro wants to see the meteor shower. Clouds cover the sky. Hiro and his mom drive to a hill outside town.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Find the event that doesn't fit, and fix it: \"Lila's kite is stuck in a tall tree. (1) She tugs the string gently. (2) Her class learns about volcanoes. (3) A gust shakes the branch, and the kite drifts down.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "This ending comes from nowhere: \"Desmond wants to see the eagle nest, but the trail is closed. Suddenly he finds a secret tunnel to it.\" Write a plant for scene one that makes it believable, or change the ending.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Plan a story from this idea: \"A kid finds a wallet on the bus.\" Write the narrator, what the character wants and one planted detail.", "answer": "lines", "lines": 5},
+          {"type": "problem", "text": "Write the opening of your plan two ways: from the beginning, and from the moment the problem hits. Circle the one you would keep and tell why.", "answer": "lines", "lines": 7}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read Two Hours to Judging together before this game. Your child picks an opening that sets up a situation, sorts narrators, puts Ruby's plan in order, finds a planted detail and an event that doesn't belong, and picks a real new approach.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Before writers draft a story, they plan it. The plan sets up the situation, chooses a narrator and lines up events so each one causes the next.",
+        "show": {"text": "Who? Where and when? What does the character want? So... But..."}
+      },
+      {
+        "type": "choose",
+        "say": "Which opening sets up a situation for the reader?",
+        "options": [
+          {"text": "This story is about a camping trip. It has a good ending."},
+          {"text": "Camping is a fun thing that many families do in the summer."},
+          {"text": "Marcus had begged for a week to sleep in the tent by himself, and now, at midnight, something was scratching at the zipper."}
+        ],
+        "answer": 2,
+        "hints": [
+          "A situation tells who, where and when, what is going on and what the character wants. Which opening tells those things?",
+          "Which opening names a character and puts them in a place with a problem?"
+        ],
+        "praise": "Yes! We know who (Marcus), where and when (the tent at midnight), what he wanted and what just went wrong."
+      },
+      {
+        "type": "sort",
+        "say": "Who is telling it? Sort each sentence: first-person narrator or third-person narrator.",
+        "bins": [{"text": "First person (I, me, we)"}, {"text": "Third person (names, he, she, they)"}],
+        "items": [
+          {"text": "I grabbed the recipe card and read it again.", "bin": 0},
+          {"text": "Ruby grabbed the recipe card and read it again.", "bin": 1},
+          {"text": "We set the pie on the table at 11:56.", "bin": 0},
+          {"text": "They set the pie on the table at 11:56.", "bin": 1}
+        ],
+        "hints": [
+          "A first-person narrator is a character in the story who says I or we.",
+          "Look for I or we. If one is there, the narrator is first person."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put Ruby's story plan in an order where each event leads to the next.",
+        "items": [
+          {"text": "Grandpa asks Ruby to bake his prize pie and warns her to read the card twice."},
+          {"text": "Ruby reads the card once, so she puts in a tablespoon of salt instead of a teaspoon."},
+          {"text": "Ruby tastes the filling, but the pie is already in the oven."},
+          {"text": "So Ruby and Grandpa start over with two hours left."},
+          {"text": "The new pie wins third place, and Ruby learns to read a recipe twice."}
+        ],
+        "hints": [
+          "Which part sets up who is there and what Ruby wants?",
+          "Each event happens because of the one before. What happens because Ruby read the card only once?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In Two Hours to Judging, which early detail is planted so the salt mistake makes sense later?",
+        "options": [
+          {"text": "Grandpa says his writing has gotten shaky, so Ruby should read the card twice."},
+          {"text": "The kitchen smells like cinnamon and butter."},
+          {"text": "The fair is in a town called Millbrook."}
+        ],
+        "answer": 0,
+        "hints": [
+          "The mistake happens because Ruby misreads the card. Which early detail is about reading the card?",
+          "Which detail makes a reader think, 'Oh, that's why!' when the salt goes in?"
+        ],
+        "praise": "Right. The shaky writing is planted early, so when Ruby misreads the t, the reader believes it."
+      },
+      {
+        "type": "choose",
+        "say": "Problem: Hana's model bridge cracks the night before the science fair. Which event does NOT unfold naturally?",
+        "options": [
+          {"text": "Hana tests it with a stack of books, but it sags in the middle."},
+          {"text": "Hana's uncle tells everyone about his trip to the beach."},
+          {"text": "So Hana glues a second layer of craft sticks underneath."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Put so or but in front of each event. Which one has nothing to do with the cracked bridge?",
+          "Does a beach trip help Hana or get in her way?"
+        ],
+        "praise": "Yes. The beach trip isn't caused by the crack and doesn't block Hana, so it doesn't belong."
+      },
+      {
+        "type": "choose",
+        "say": "Your opening feels slow, and your grown-up agrees. Which choice is trying a new approach?",
+        "options": [
+          {"text": "Fix the spelling in the first sentence."},
+          {"text": "Make the title bigger."},
+          {"text": "Start at the moment the problem hits, and put the background after."}
+        ],
+        "answer": 2,
+        "hints": [
+          "A new approach changes how the writing works, not just how it looks. Which choice does that?",
+          "Which choice would change what the reader meets first?"
+        ],
+        "praise": "Yes. Starting in the middle of the action is a whole new approach, and it can wake up a slow opening."
+      },
+      {
+        "type": "done",
+        "say": "You planned like a real story writer!",
+        "offscreen": "Tell a grown-up a story plan using so and but, and name one detail you'll plant early."
+      }
+    ]
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "id": "g8-m03-l05",
+  "order": 5,
+  "title": "Lines that cross the y-axis at b",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.EE.B.6", "MP2"],
+  "objective": "Your child derives the equation of a line with slope m that crosses the y-axis at (0, b): a slope triangle from (0, b) to any point (x, y) on the line has a run of x and a rise of y − b, so (y − b) ÷ x = m, which gives y = mx + b. They read m and b from a graph, write the equation of a line from its graph or from its y-intercept and one more point, test points, and see y = mx + b as the line y = mx moved up or down by b.",
+  "objectiveChild": "I can explain why a line with slope m that crosses the y-axis at b has the equation y = mx + b, and use it.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A tall glass or jar with straight sides",
+    "A ruler",
+    "Tape",
+    "A 1/4-cup measure",
+    "Water",
+    "A dish towel",
+    "Grid paper",
+    "Tracing paper or baking paper",
+    "Colored pencils",
+    "A pencil",
+    "Index cards",
+    "A marker",
+    "A calculator for checking"
+  ],
+  "vocabulary": [
+    {"word": "y-intercept", "meaning": "The y-value where a line crosses the y-axis. The line goes through the point (0, b)."},
+    {"word": "b", "meaning": "The letter for the y-intercept in y = mx + b."},
+    {"word": "parallel lines", "meaning": "Lines on a flat surface that never meet. Lines with the same slope are parallel."},
+    {"word": "translate", "meaning": "Slide a whole graph up, down, left or right without turning it."}
+  ],
+  "prerequisites": ["g8-m03-l04", "g8-m03-l03"],
+  "checks": [
+    {
+      "id": "g8-m03-l05-c1",
+      "prompt": "Draw the line through (0, −3) and (2, 5). Say: 'What is its slope? Where does it cross the y-axis? Write its equation.'",
+      "lookFor": "The slope is (5 − (−3)) ÷ 2 = 8 ÷ 2 = 4. It crosses the y-axis at (0, −3), so b = −3. The equation is y = 4x − 3.",
+      "ifNotYet": "Circle the point where the line crosses the y-axis first and write 'b = ' beside it, sign and all. Then draw one slope triangle from that point. Write one equation from a graph a day for a week, then ask again.",
+      "standards": ["8.EE.B.6"],
+      "milestone": "All checks right on one day, with the slope triangle reason said in words."
+    },
+    {
+      "id": "g8-m03-l05-c2",
+      "prompt": "Say: 'A line has a slope of 2 and crosses the y-axis at (0, 5). Take any point (x, y) on it. Use a slope triangle from (0, 5) to explain why the equation is y = 2x + 5.'",
+      "lookFor": "The slope triangle from (0, 5) to (x, y) has a run of x and a rise of y − 5. Its slope must be 2, so (y − 5) ÷ x = 2. Multiplying by x gives y − 5 = 2x, and adding 5 gives y = 2x + 5.",
+      "ifNotYet": "Draw the triangle to a real point first, such as (3, 11): 'run 3, rise 11 − 5 = 6, slope 6 ÷ 3 = 2.' Then label a point (x, y) and say the same sentence. Derive one equation a day for a week, then ask again.",
+      "standards": ["8.EE.B.6", "MP2"],
+      "milestone": "All checks right on one day, with the slope triangle reason said in words."
+    },
+    {
+      "id": "g8-m03-l05-c3",
+      "prompt": "Say: 'Is (6, 2) on the line y = −0.5x + 5? Graph y = −0.5x + 5 and y = −0.5x on one grid. How are the two lines alike, and how are they different?'",
+      "lookFor": "Yes: −0.5 × 6 + 5 = −3 + 5 = 2. The two lines are parallel, because both have a slope of −0.5. The first crosses the y-axis at (0, 5) and the second at (0, 0), so the first is the second moved up 5.",
+      "ifNotYet": "Make a small table for each line at x = 0, 2 and 4 and compare the y-values row by row. Ask 'How much higher is the first line at every x?' Compare one pair of lines a day for a week, then ask again.",
+      "standards": ["8.EE.B.6"],
+      "milestone": "All checks right on one day, with the slope triangle reason said in words."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m03-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Lines that cross the y-axis at b",
+        "instructions_parent": "Read the problems aloud if that helps. Your child uses the work spaces to find slopes, test points and sketch lines, and writes each equation in the box.",
+        "items": [
+          {"type": "problem", "text": "What are the slope and the y-intercept of y = 5x − 2?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A bean seedling is 1 centimeter tall when you start measuring and 7 centimeters tall 2 weeks later, growing steadily. Write the equation of the line through (0, 1) and (2, 7).", "answer": "box", "box_width": 1.8, "work": 0.6},
+          {"type": "problem", "text": "A sink holds 6 centimeters of water and drains steadily until it is empty after 3 minutes. Write the equation of the line through (0, 6) and (3, 0).", "answer": "box", "box_width": 1.8, "work": 0.6},
+          {"type": "problem", "text": "Write the equation of the line through (0, −2) and (4, 0).", "answer": "box", "box_width": 1.8, "work": 0.6},
+          {"type": "problem", "text": "Kai's phone battery is at 80% at noon and drops 5% each hour. Write the equation for the battery y after x hours, and find y when x is 6.", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "Is (3, 10) on the line y = 4x − 2?", "answer": "lines", "lines": 1, "work": 0.4},
+          {"type": "problem", "text": "Is (−2, 1) on the line y = −x + 3?", "answer": "lines", "lines": 1, "work": 0.4},
+          {"type": "problem", "text": "Write the equation of the line y = 2x moved up 3 units. Then write the equation of y = 2x moved down 5 units.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Zainab's rain barrel holds 20 liters and gains 6 liters every minute. Write the equation for the liters y after x minutes, and find the liters after 7 minutes.", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "Fill in the blanks for a line with slope −2 that crosses the y-axis at (0, 3): \"(y − ___) ÷ x = ___, so y − 3 = ___, so y = ___.\"", "answer": "none"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "A line with slope m that crosses the y-axis at (0, b) has the equation y = mx + b. A slope triangle from (0, b) to (x, y) has a run of x and a rise of y minus b.", "show": [{"text": "rise = y − b, run = x"}, {"text": "(y − b) ÷ x = m"}, {"text": "y = mx + b"}]},
+      {
+        "type": "choose",
+        "say": "A slope triangle goes from (0, b) to a point (x, y) on a line. What is its rise?",
+        "options": [{"text": "y − b"}, {"text": "y"}, {"text": "x − b"}],
+        "answer": 0,
+        "hints": [
+          "The rise is the change in y. Where does the triangle start, and where does it end?",
+          "Subtract the starting y-value from the ending y-value."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A line goes through (0, 2) and (3, 8). What is its equation?",
+        "options": [{"text": "y = 3x + 2"}, {"text": "y = 2x + 2"}, {"text": "y = 2x + 3"}],
+        "answer": 1,
+        "hints": [
+          "Where does the line cross the y-axis? That is b.",
+          "Find the slope from (0, 2) to (3, 8): rise divided by run."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In the equation y = −3x + 7, what are the slope and the y-intercept?",
+        "options": [{"text": "Slope 7, y-intercept −3"}, {"text": "Slope 3, y-intercept 7"}, {"text": "Slope −3, y-intercept 7"}],
+        "answer": 2,
+        "hints": [
+          "In y = mx + b, m is the number multiplying x. Watch its sign.",
+          "b is the number added on by itself. What is y when x is 0?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the points: on the line y = 2x − 1, or not on it?",
+        "bins": [{"text": "On the line"}, {"text": "Not on the line"}],
+        "items": [
+          {"text": "(0, −1)", "bin": 0},
+          {"text": "(3, 5)", "bin": 0},
+          {"text": "(−2, −5)", "bin": 0},
+          {"text": "(1, 2)", "bin": 1},
+          {"text": "(4, 9)", "bin": 1},
+          {"text": "(2, 3)", "bin": 0}
+        ],
+        "hints": [
+          "For each point, multiply x by 2, then subtract 1.",
+          "Does the answer equal the point's y-value?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A line crosses the y-axis at (0, 5) and goes through (4, 3). What is its equation?",
+        "options": [{"text": "y = −0.5x + 5"}, {"text": "y = 0.5x + 5"}, {"text": "y = −2x + 5"}],
+        "answer": 0,
+        "hints": [
+          "From (0, 5) to (4, 3), does the line go up or down?",
+          "The rise is 3 − 5 and the run is 4. Divide."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which line is parallel to y = 4x − 1?",
+        "options": [{"text": "y = −4x − 1"}, {"text": "y = x − 1"}, {"text": "y = 4x + 6"}],
+        "answer": 2,
+        "hints": [
+          "Parallel lines never meet. What must be the same about them?",
+          "Find the line with the same slope as y = 4x − 1."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You derived y = mx + b with a slope triangle from (0, b), and used it to read and write equations of lines.",
+        "offscreen": "Think of something that starts at an amount and grows steadily, like a jar with 10 coins that gets 3 more each day. Write its equation as y = mx + b."
+      }
+    ]
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "id": "g5-s04-l01",
+  "order": 1,
+  "title": "Which way is down?",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["5-PS2-1"],
+  "objective": "Your child draws where falling balls go all around the Earth, tests which way a hanging weight points, builds a model with an orange and toothpicks, and argues that gravity pulls things toward the center of the Earth.",
+  "objectiveChild": "I can use evidence to argue that gravity pulls things toward the center of the Earth.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "Paper with a circle the size of a saucer",
+    "An orange or a ball of clay",
+    "6 toothpicks and tape",
+    "6 small paper people",
+    "String with a washer or key tied to it",
+    "A small ball and a cup of water",
+    "A lump of clay or dough",
+    "A small cup, 6 coins and a chair",
+    "A globe or world map, if you have one"
+  ],
+  "vocabulary": [
+    {
+      "word": "gravity",
+      "meaning": "The pull between things. Earth's gravity pulls everything toward the center of the Earth."
+    },
+    { "word": "center", "meaning": "The very middle." },
+    { "word": "down", "meaning": "Toward the center of the Earth." },
+    { "word": "sphere", "meaning": "The shape of a ball." }
+  ],
+  "prerequisites": ["g5-s03-l01"],
+  "checks": [
+    {
+      "id": "g5-s04-l01-c1",
+      "prompt": "Draw a circle for the Earth with a stick person at the bottom. Say: 'She drops an apple. Draw where it goes, and prove it to me.'",
+      "lookFor": "The apple goes to her feet, toward the center. Evidence such as things falling straight to the ground everywhere, or the toothpicks that all point to the middle.",
+      "ifNotYet": "Turn the paper until she is on top and have your child drop the apple. Turn it back and ask 'Did the apple change its mind?'",
+      "standards": ["5-PS2-1"],
+      "milestone": "Argues that gravity pulls toward the center of the Earth."
+    },
+    {
+      "id": "g5-s04-l01-c2",
+      "prompt": "Say: 'Somebody says there's a top and a bottom to the Earth, and people at the bottom hang on. Give me two reasons why that's wrong.'",
+      "lookFor": "Down means toward the center, so everyone's feet are down; space has no top or bottom; people there stand, pour and drop things just as we do.",
+      "ifNotYet": "Stand a toothpick person on an orange and turn it so that a new person is on top each time. Ask 'Who's upside down now?'",
+      "standards": ["5-PS2-1"],
+      "milestone": "Argues that gravity pulls toward the center of the Earth."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-s04-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Which way is down?",
+        "instructions_parent": "Put the orange and the drawings away. Your child may turn the paper around while they work. In question 3, check each arrow against the answer key, and ask why it points that way.",
+        "items": [
+          { "type": "problem", "text": "What does gravity do to things near the Earth?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Which way is \"down\", for anybody on Earth?", "answer": "lines", "lines": 1 },
+          {
+            "type": "problem",
+            "text": "Draw the Earth with a person at the top, one at the bottom and one at the side. Each drops a ball. Draw arrows for the way the balls go.",
+            "answer": "space",
+            "space": 2.4
+          },
+          {
+            "type": "problem",
+            "text": "A girl at the South Pole holds a string with a weight on it. Where does the string point?",
+            "answer": "lines",
+            "lines": 1
+          },
+          {
+            "type": "problem",
+            "text": "Drew says, \"In Australia, rain falls up.\" What would you tell Drew?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Why are planets round, when small asteroids can be any shape?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Suppose there were a tunnel through the Earth. You drop a ball in at your end. Which way is it pulled at first? What happens to the pull when it reaches the very middle?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "A builder hangs a weight on a string to check that a wall is straight. Use gravity to explain why that works, and why it would work in any country.",
+            "answer": "lines",
+            "lines": 3
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Everyone on Earth can point down. But are they all pointing the same way?",
+        "show": [{"text": "here"}, {"text": "Australia"}]
+      },
+      {
+        "type": "choose",
+        "say": "A boy in Australia drops a ball. Where does it go?",
+        "options": [{"text": "into space"}, {"text": "to the ground at his feet"}, {"text": "sideways"}],
+        "answer": 1,
+        "hints": [
+          "What does gravity pull the ball toward?",
+          "Down means toward the center of the Earth, and the ground is in the way."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What do all the 'downs' on Earth have in common?",
+        "options": [
+          { "text": "They point to the South Pole" },
+          { "text": "They point to the bottom of the map" },
+          { "text": "They point to the center of the Earth" }
+        ],
+        "answer": 2,
+        "hints": ["Where did all the toothpicks in the orange meet?", "They all aim for the very middle."]
+      },
+      {
+        "type": "sort",
+        "say": "Is it true for a person at the South Pole?",
+        "bins": [{"text": "True"}, {"text": "Not true"}],
+        "items": [
+          { "text": "Their feet point to the Earth's center", "bin": 0 },
+          { "text": "They feel upside down", "bin": 1 },
+          { "text": "Rain falls toward their feet", "bin": 0 },
+          { "text": "Water falls out of their cup into the sky", "bin": 1 }
+        ],
+        "hints": ["Which way is down for them?", "It's just like here: gravity pulls to the center, and the sky is up."]
+      },
+      {
+        "type": "choose",
+        "say": "Why is the Earth shaped like a ball?",
+        "options": [
+          { "text": "Gravity pulled it in toward the center from every side" },
+          { "text": "Wind wore off the corners" },
+          { "text": "It rolled around" }
+        ],
+        "answer": 0,
+        "hints": [
+          "What pulls on every part of a planet?",
+          "When everything is as close to the middle as it can get, you have a ball."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why can a small asteroid look like a potato?",
+        "options": [
+          { "text": "It is very old" },
+          { "text": "Its gravity is too weak to pull it round" },
+          { "text": "It has no color" }
+        ],
+        "answer": 1,
+        "hints": ["Does a small rock pull hard or gently?", "Only a big thing has enough pull to flatten its own corners."]
+      },
+      {
+        "type": "choose",
+        "say": "A string with a weight hangs still over a sloping floor. Where does it point?",
+        "options": [
+          { "text": "straight out from the floor" },
+          { "text": "along the slope" },
+          { "text": "toward the center of the Earth" }
+        ],
+        "answer": 2,
+        "hints": ["Did tilting the book change the string?", "Gravity doesn't care which way the floor leans."]
+      },
+      {
+        "type": "done",
+        "say": "You know which way is down, everywhere!",
+        "offscreen": "Hang a key from a string. Tell somebody what it is pointing at."
+      }
+    ]
+  }
+}

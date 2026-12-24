@@ -1,0 +1,118 @@
+{
+  "id": "g8-s01-l02",
+  "order": 2,
+  "title": "Seasons are not about distance",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-ESS1-1"],
+  "objective": "Your child checks the idea that summer comes from being closer to the sun against real distances, and finds that it fails. They measure how a slanted beam spreads over more squares, compare hours of daylight, and write an explanation of the seasons that uses Earth's tilt.",
+  "objectiveChild": "I can explain why we have seasons, and prove that it isn't because we get closer to the sun.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A flashlight with a clear round beam",
+    "Two sheets of graph paper with 1 centimeter squares",
+    "A ruler or tape measure",
+    "An orange on a skewer",
+    "A lamp with the shade off",
+    "12 coins and a die",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "tilt", "meaning": "How far something leans. Earth's axis leans about 23.5 degrees." },
+    { "word": "hemisphere", "meaning": "Half of the Earth, such as the half north of the equator." },
+    { "word": "angle of sunlight", "meaning": "How steeply the sun's light hits the ground. A steep angle packs the light close together." },
+    { "word": "solstice", "meaning": "One of the two days a year when the noon sun is at its highest or lowest." }
+  ],
+  "prerequisites": ["g8-s01-l01"],
+  "checks": [
+    {
+      "id": "g8-s01-l02-c1",
+      "prompt": "Say: 'Earth is about 5 million kilometers closer to the sun in January than in July. So why is January cold in Canada?'",
+      "lookFor": "The northern half leans away from the sun in January, so sunlight comes in low and spread out and the days are short. The change in distance is small.",
+      "ifNotYet": "Trace the straight and slanted beams on graph paper again, and work out the light for each square. Then ask about Australia in January.",
+      "standards": ["MS-ESS1-1"],
+      "milestone": "Explains the seasons with tilt, light angle and day length."
+    },
+    {
+      "id": "g8-s01-l02-c2",
+      "prompt": "Hand over the orange and lamp. Say: 'Show me a place where the sun doesn't set for weeks, and tell me what month it could be.'",
+      "lookFor": "Leans the top toward the lamp, spins the orange and shows a dot near the top that stays lit. Names June or a month near it for the north, or December for the south.",
+      "ifNotYet": "Put a dot near the top and one near the middle. Spin slowly and have your child say 'day' or 'night' for each dot, first leaning in and then leaning away.",
+      "standards": ["MS-ESS1-1"],
+      "milestone": "Explains the seasons with tilt, light angle and day length."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-s01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Seasons are not about distance",
+        "instructions_parent": "Clear away notes and tables first. Your child may sketch or use their hands to think. In 5, check that the axis is drawn both times and summer is marked.",
+        "items": [
+          { "type": "problem", "text": "In which month is Earth closest to the sun? What season is it then in North America?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "What does it mean to say that Earth's axis is tilted?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Give two reasons why summer is warmer than winter.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A flashlight gives 600 units of light. It lights 30 squares when it points straight down and 75 squares when it is slanted. How much does each square get each time?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw Earth in June and in December, with the sun in between. Show the axis both times and mark where it is summer.", "answer": "space", "space": 1.7 },
+          { "type": "problem", "text": "Chile is in the southern half of the world. Which way is it leaning in December, and what season does it have?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Mateo says, \"In June the North Pole has sunlight all day, so it must be the warmest place on Earth.\" What has he forgotten?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Imagine a planet with no tilt at all, on a perfectly round path. Would it have seasons? Would its equator and its poles have the same temperature? Explain both answers.", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Summer is warm and winter is cold. Let's see if you remember why.", "show": [{ "text": "summer" }, { "text": "winter" }] },
+      {
+        "type": "choose",
+        "say": "When is Earth closest to the sun?",
+        "options": [{ "text": "early January" }, { "text": "early April" }, { "text": "early July" }],
+        "answer": 0,
+        "hints": ["It is the opposite of what most people expect.", "It happens in the middle of winter in the north."]
+      },
+      {
+        "type": "choose",
+        "say": "A flashlight lights 40 squares straight down and 80 squares on a slant. What does each square get on the slant?",
+        "options": [{ "text": "twice as much light" }, { "text": "the same light" }, { "text": "half as much light" }],
+        "answer": 2,
+        "hints": ["Did the flashlight get any brighter?", "The same light is shared by twice as many squares."]
+      },
+      {
+        "type": "choose",
+        "say": "What makes summer warmer in the north?",
+        "options": [{ "text": "Earth moves closer to the sun" }, { "text": "The sun is higher and the days are longer" }, { "text": "The sun gives out more light" }],
+        "answer": 1,
+        "hints": ["Think about where the noon sun is, and when it gets dark.", "Tilt changes two things: the angle of the light, and one more."]
+      },
+      {
+        "type": "sort",
+        "say": "It is December. What season is it in each place?",
+        "bins": [{ "text": "Summer" }, { "text": "Winter" }],
+        "items": [
+          { "text": "Australia", "bin": 0 },
+          { "text": "Canada", "bin": 1 },
+          { "text": "Chile", "bin": 0 },
+          { "text": "Germany", "bin": 1 }
+        ],
+        "hints": ["Which places are south of the equator?", "In December the southern half leans toward the sun."]
+      },
+      {
+        "type": "order",
+        "say": "Order these places in June, from the shortest day to the longest day.",
+        "items": [{ "text": "southern Chile" }, { "text": "the equator" }, { "text": "Florida" }, { "text": "northern Norway" }],
+        "hints": ["In June, which half of the world leans toward the sun?", "Going north in June, the days keep getting longer."]
+      },
+      {
+        "type": "choose",
+        "say": "What would happen to the seasons if Earth stood straight up?",
+        "options": [{ "text": "They would be stronger" }, { "text": "There would be almost none" }, { "text": "They would stay the same" }],
+        "answer": 1,
+        "hints": ["What changes the height of the sun through the year?", "With no tilt, neither half would ever lean toward the sun."]
+      },
+      { "type": "done", "say": "You can explain the seasons better than most grown-ups.", "offscreen": "Ask someone why summer is warmer. Then show them with a flashlight." }
+    ]
+  }
+}

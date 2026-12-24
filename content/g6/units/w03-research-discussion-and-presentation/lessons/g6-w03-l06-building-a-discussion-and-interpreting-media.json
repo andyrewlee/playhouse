@@ -1,0 +1,179 @@
+{
+  "id": "g6-w03-l06",
+  "order": 6,
+  "title": "Building a discussion and interpreting media",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["SL.6.1.c", "SL.6.1.d", "SL.6.2"],
+  "objective": "Your child interprets information in different formats (a spoken podcast, a table of numbers and a diagram) and explains what each one adds to the topic. In discussion, they pose specific questions, answer with elaboration and detail, and make comments that add to the topic; at the end they review the key ideas and paraphrase several points of view fairly, including ones they disagree with.",
+  "objectiveChild": "I can explain what information in words, numbers and pictures adds to a topic, ask and answer specific questions with detail, and sum up the key ideas and other people's points of view in my own words.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The podcast transcript Where Did the Stars Go? in this lesson, for you to read aloud",
+    "The table Stars Counted in Orion, copied onto paper",
+    "A flashlight",
+    "A paper cup with the bottom cut out, or a sheet of foil",
+    "Four talk move cards made from index cards",
+    "Sticky notes",
+    "Lined paper",
+    "A pencil",
+    "A timer",
+    "A short news video, a news article with a chart or map, or a museum sign"
+  ],
+  "vocabulary": [
+    {"word": "format", "meaning": "The form information comes in, such as spoken words, a table of numbers, a diagram, a map or a video."},
+    {"word": "interpret", "meaning": "To work out what information means and what it shows."},
+    {"word": "elaborate", "meaning": "To add reasons, examples or details to an answer so it says more."},
+    {"word": "point of view", "meaning": "How one person sees an issue, and why."},
+    {"word": "paraphrase", "meaning": "To say someone else's idea in your own words, fairly."},
+    {"word": "light pollution", "meaning": "Artificial light shining where it isn't needed, especially up into the night sky."}
+  ],
+  "prerequisites": ["g6-w03-l05", "g5-w03-l06"],
+  "checks": [
+    {
+      "id": "g6-w03-l06-c1",
+      "prompt": "Read Where Did the Stars Go? aloud, then show the table and the diagram. Ask: 'What does each format add to the topic of light pollution? What does the table prove that the podcast only tells us?'",
+      "lookFor": "The podcast named for explanations, effects on animals and the disagreement about safety; the table for evidence in numbers (4, 11 and 37 stars, more stars farther from bright lights); the diagram for showing in one look how a shielded light sends all its light down; and a clear point that the table backs up what Dr. Haddad says.",
+      "ifNotYet": "Cover all but one format at a time and ask 'If we only had this, what would we know? What would we be missing?' Then play Three formats, one topic this week.",
+      "standards": ["SL.6.2"],
+      "milestone": "Interprets information in different media and formats and explains how it adds to the topic."
+    },
+    {
+      "id": "g6-w03-l06-c2",
+      "prompt": "Discuss for 8 minutes: 'Should our town switch to shielded streetlights and turn off some lights late at night?' Take Mr. Fisher's side at first, and once say something vague, such as 'Dark streets are just bad.' At the end ask: 'Review our key ideas, and put each point of view in your own words.'",
+      "lookFor": "At least two specific questions (such as 'What do you mean by bad?'), answers with reasons, examples or detail, and comments that add something new; then a review of the key ideas and fair paraphrases of at least two points of view, including the one your child disagrees with.",
+      "ifNotYet": "Play Paraphrase relay this week, and use one talk move card at a time in short discussions at meals.",
+      "standards": ["SL.6.1.c", "SL.6.1.d"],
+      "milestone": "Poses and answers specific questions with elaboration, adds to the discussion, and reviews key ideas while paraphrasing several points of view."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-w03-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Building a discussion and interpreting media",
+        "instructions_parent": "Reread the podcast and the table together, and sketch the three streetlights from the description if you didn't on day 1. Then read each item aloud; your child writes the answers. For item 8, use the video, article with a chart or map, or museum sign you found.",
+        "items": [
+          {"type": "passage", "numbered": true, "figures": {"Three Streetlights": {"kind": "figure", "width": 6, "height": 2.6, "shapes": [{"rect": [0, 0.55, 6, 0.12], "fill": "stone", "stroke": "none"}, {"line": [0, 0.67, 6, 0.67], "width": 1}, {"line": [1.0, 0.67, 1.0, 1.75], "width": 3.2}, {"circle": [1.0, 1.9, 0.15], "fill": "yellow", "stroke": "dark", "width": 1}, {"line": [1.0, 2.12, 1.0, 2.45], "arrow": "end", "width": 1.4, "stroke": "#c48a00"}, {"line": [1.156, 2.056, 1.389, 2.289], "arrow": "end", "width": 1.4, "stroke": "#c48a00"}, {"line": [0.844, 2.056, 0.611, 2.289], "arrow": "end", "width": 1.4, "stroke": "#c48a00"}, {"line": [1.22, 1.9, 1.55, 1.9], "arrow": "end", "width": 1.4, "stroke": "#c48a00"}, {"line": [0.78, 1.9, 0.45, 1.9], "arrow": "end", "width": 1.4, "stroke": "#c48a00"}, {"line": [1.156, 1.744, 1.389, 1.511], "arrow": "end", "width": 1.4, "stroke": "#c48a00"}, {"line": [0.844, 1.744, 0.611, 1.511], "arrow": "end", "width": 1.4, "stroke": "#c48a00"}, {"line": [1.057, 1.687, 1.246, 0.982], "arrow": "end", "width": 1.4, "stroke": "#c48a00"}, {"line": [0.943, 1.687, 0.754, 0.982], "arrow": "end", "width": 1.4, "stroke": "#c48a00"}, {"text": "Unshielded:\nlight goes everywhere", "at": [1.0, 0.32], "align": "center", "bold": true, "size": 9.5}, {"line": [3.0, 0.67, 3.0, 1.75], "width": 3.2}, {"circle": [3.0, 1.9, 0.15], "fill": "yellow", "stroke": "dark", "width": 1}, {"poly": [2.78, 2.0, 3.22, 2.0, 3.12, 2.1399999999999997, 2.88, 2.1399999999999997], "fill": "dark", "stroke": "dark"}, {"line": [3.22, 1.9, 3.55, 1.9], "arrow": "end", "width": 1.4, "stroke": "#c48a00"}, {"line": [2.78, 1.9, 2.45, 1.9], "arrow": "end", "width": 1.4, "stroke": "#c48a00"}, {"line": [3.191, 1.79, 3.476, 1.625], "arrow": "end", "width": 1.4, "stroke": "#c48a00"}, {"line": [2.809, 1.79, 2.524, 1.625], "arrow": "end", "width": 1.4, "stroke": "#c48a00"}, {"line": [3.11, 1.709, 3.4, 1.207], "arrow": "end", "width": 1.4, "stroke": "#c48a00"}, {"line": [2.89, 1.709, 2.6, 1.207], "arrow": "end", "width": 1.4, "stroke": "#c48a00"}, {"line": [3.046, 1.685, 3.198, 0.971], "arrow": "end", "width": 1.4, "stroke": "#c48a00"}, {"line": [2.954, 1.685, 2.802, 0.971], "arrow": "end", "width": 1.4, "stroke": "#c48a00"}, {"text": "Partly shielded", "at": [3.0, 0.32], "align": "center", "bold": true, "size": 9.5}, {"line": [5.0, 0.67, 5.0, 1.75], "width": 3.2}, {"circle": [5.0, 1.9, 0.15], "fill": "yellow", "stroke": "dark", "width": 1}, {"poly": [4.74, 1.73, 4.78, 2.02, 4.9, 2.12, 5.1, 2.12, 5.22, 2.02, 5.26, 1.73, 5.19, 1.73, 5.16, 1.97, 5.08, 2.04, 4.92, 2.04, 4.84, 1.97, 4.81, 1.73], "fill": "dark", "stroke": "dark"}, {"line": [4.8, 1.66, 4.8, 0.85], "arrow": "end", "width": 1.4, "stroke": "#c48a00"}, {"line": [4.92, 1.66, 4.92, 0.85], "arrow": "end", "width": 1.4, "stroke": "#c48a00"}, {"line": [5.08, 1.66, 5.08, 0.85], "arrow": "end", "width": 1.4, "stroke": "#c48a00"}, {"line": [5.2, 1.66, 5.2, 0.85], "arrow": "end", "width": 1.4, "stroke": "#c48a00"}, {"text": "Fully shielded: all the light\ngoes where it's needed", "at": [5.0, 0.32], "align": "center", "bold": true, "size": 9.5}]}}},
+          {"type": "problem", "text": "Marisol asks at dinner, \"Is light pollution bad?\" Make Marisol's question specific.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Answer this question with elaboration and detail: \"Why should a town care about light pollution?\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "How many more stars did the student count on the farm than in the city center? Than at the edge of town?", "answer": "lines", "lines": 1, "work": 0.8},
+          {"type": "problem", "text": "What does the table add that the podcast doesn't? What does the podcast add that the table doesn't?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Explain how the diagram helps answer Mr. Fisher's worry.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Paraphrase Mr. Fisher's point of view in one sentence, fairly.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Kwame says \"Shielded lights send their light down.\" Write a comment that builds on Kwame's and adds something new.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Watch or read the media you found. What does each format in it (words, numbers, pictures, sound) add to the topic? Then discuss a question about it for 5 minutes, and end by reviewing the key ideas and paraphrasing two points of view.", "answer": "none", "visual": {"kind": "table", "rows": [["Format", "What it adds to the topic"], ["Words", ""], ["Numbers", ""], ["Pictures", ""], ["Sound", ""]], "size": 14, "min_cell": 3.3}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read the podcast aloud and look at the table and diagram together before this game. Your child picks a specific question, picks an answer with elaboration, sorts information by format, explains what the table adds, picks a fair paraphrase of a point of view and picks a comment that builds on another.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Words, numbers and pictures each add something different. In discussion, ask specific questions, answer with detail, and put other people's views in your own words.",
+        "show": {"text": "Spoken. Numbers. Pictures. What does each add?"}
+      },
+      {
+        "type": "choose",
+        "say": "Which question is the most specific?",
+        "options": [
+          {"text": "Do you like stars?"},
+          {"text": "Would a shielded streetlight still light the sidewalk well enough for someone walking a dog at night?"},
+          {"text": "What do you think?"}
+        ],
+        "answer": 1,
+        "hints": [
+          "A specific question names exactly what you want to know.",
+          "Two choices could be about anything. Which one names a kind of light, a place and a person?"
+        ],
+        "praise": "Yes. It names exactly what you want to know, so the answer will be detailed too."
+      },
+      {
+        "type": "choose",
+        "say": "Someone asks: why does light pollution matter for animals? Which answer elaborates with detail?",
+        "options": [
+          {"text": "It's bad for them."},
+          {"text": "Animals are important."},
+          {"text": "Many birds migrate at night, and city lights pull them off course so they crash into buildings. Baby sea turtles crawl toward streetlights instead of the sea."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Elaborating means adding reasons and examples, not just an opinion.",
+          "Which answer names specific animals and what happens to them?"
+        ],
+        "praise": "Right. Two examples with details make the answer convincing."
+      },
+      {
+        "type": "sort",
+        "say": "Which format does each piece of information come from?",
+        "bins": [{"text": "Podcast"}, {"text": "Table"}, {"text": "Diagram"}],
+        "items": [
+          {"text": "37 stars counted on the farm", "bin": 1},
+          {"text": "An astronomer explaining why birds get lost", "bin": 0},
+          {"text": "Arrows going up and sideways from an unshielded lamp", "bin": 2},
+          {"text": "4 stars counted in the city center", "bin": 1},
+          {"text": "The host describing a neighbor's worry about safety", "bin": 0},
+          {"text": "A covered lamp with every arrow pointing down", "bin": 2}
+        ],
+        "hints": [
+          "The podcast is people talking, the table is numbers, and the diagram is a picture with arrows.",
+          "Star counts are in the table. Arrows and lamps are in the diagram. Explaining and describing someone's worry are in the podcast."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What does the table add that the podcast does not?",
+        "options": [
+          {"text": "Numbers that show how many more stars you can see the farther you are from bright lights."},
+          {"text": "An expert's explanation of skyglow."},
+          {"text": "A picture of how a shielded light works."}
+        ],
+        "answer": 0,
+        "hints": [
+          "The table has only places and numbers. What can numbers prove?",
+          "The explanation is in the podcast and the picture is in the diagram."
+        ],
+        "praise": "Yes. The podcast tells us light hides stars, and the table shows it with evidence."
+      },
+      {
+        "type": "choose",
+        "say": "Which is a fair paraphrase of Mr. Fisher's point of view?",
+        "options": [
+          {"text": "Mr. Fisher hates the stars and doesn't care about birds."},
+          {"text": "Mr. Fisher worries that dimmer or shielded lights will make it harder and less safe to walk at night."},
+          {"text": "Mr. Fisher agrees with everything Dr. Haddad says."}
+        ],
+        "answer": 1,
+        "hints": [
+          "A fair paraphrase says what the person really thinks, in a way they would agree with.",
+          "Mr. Fisher walks his dog late at night. What is he worried about?"
+        ],
+        "praise": "Right. Mr. Fisher would say yes, that's my worry. That is what makes it fair."
+      },
+      {
+        "type": "choose",
+        "say": "Your partner says shielded lights send their light down. Which comment builds on that and adds something new?",
+        "options": [
+          {"text": "Yeah."},
+          {"text": "I like sea turtles."},
+          {"text": "Building on that, if all the light goes down, a town could use dimmer bulbs and still light the sidewalk, which would save electricity too."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Building on a comment means connecting to it and adding a new idea.",
+          "One choice only agrees, and one changes the subject. Which one connects and adds?"
+        ],
+        "praise": "Yes. You connected to your partner's idea and moved it forward."
+      },
+      {
+        "type": "done",
+        "say": "You interpreted words, numbers and pictures, and you built a real discussion!",
+        "offscreen": "Tonight, find Orion if the sky is clear, count the stars inside it and compare your number with the table."
+      }
+    ]
+  }
+}

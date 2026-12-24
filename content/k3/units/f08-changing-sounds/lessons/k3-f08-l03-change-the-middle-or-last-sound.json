@@ -1,0 +1,322 @@
+{
+  "id": "k3-f08-l03",
+  "order": 3,
+  "title": "Change the middle or last sound",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 24,
+  "standards": ["RF.K.2.e", "RF.K.3.d"],
+  "objective": "Orally first, your child changes the middle (vowel) sound or the last sound of a spoken CVC word to make a new word ('Say hat. Change /a/ to /o/.' hot; 'Say hot. Change /t/ to /p/.' hop). With letter tiles they build the chain cat, hat, hot, hop, top, and for pairs of similar words (cap and cup, hot and hop) they name the letter that is different and the sound it makes.",
+  "objectiveChild": "I can change the middle or last sound to make a new word, and tell which letter changed.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Letter tiles (vowels in red)",
+    "A baseball cap and a cup",
+    "A pan and a pen",
+    "Four building bricks, three of one color and one of another",
+    "Word cards: cat, hat, hot, hop, top, cap, cup, bus, bun",
+    "Word cards: pin, pan, pen, pet, pot, pop",
+    "A paper strip with the chain written as a ladder",
+    "10 buttons for points",
+    "6 couch cushions or pillows"
+  ],
+  "manipulatives": [
+    "k3-pr-letter-tiles",
+    "k3-pr-sound-boxes",
+    "k3-pr-word-cards",
+    "k3-pr-picture-cards"
+  ],
+  "vocabulary": [
+    {"word": "middle sound", "meaning": "The sound in between, usually the vowel."},
+    {"word": "last sound", "meaning": "The sound at the very end of a word."},
+    {"word": "different", "meaning": "Not the same."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f08-l03-c1",
+      "prompt": "'Say mop. Change /o/ to /a/.'",
+      "lookFor": "map",
+      "ifNotYet": "Practice middle changes only for a few days with the sound boxes and two choices. Keep the cat, hat, hot, hop, top chain as a daily warm-up.",
+      "standards": ["RF.K.2.e", "RF.K.3.d"],
+      "milestone": "4 of 5 correct, including the word-pair item (RF.K.3d)."
+    },
+    {
+      "id": "k3-f08-l03-c2",
+      "prompt": "'Say bed. Change /d/ to /t/.'",
+      "lookFor": "bet",
+      "ifNotYet": "Practice middle changes only for a few days with the sound boxes and two choices. Keep the cat, hat, hot, hop, top chain as a daily warm-up.",
+      "standards": ["RF.K.2.e", "RF.K.3.d"],
+      "milestone": "4 of 5 correct, including the word-pair item (RF.K.3d)."
+    },
+    {
+      "id": "k3-f08-l03-c3",
+      "prompt": "'Say hut. Change /t/ to /g/.'",
+      "lookFor": "hug",
+      "ifNotYet": "Practice middle changes only for a few days with the sound boxes and two choices. Keep the cat, hat, hot, hop, top chain as a daily warm-up.",
+      "standards": ["RF.K.2.e", "RF.K.3.d"],
+      "milestone": "4 of 5 correct, including the word-pair item (RF.K.3d)."
+    },
+    {
+      "id": "k3-f08-l03-c4",
+      "prompt": "Show word cards bus and bun. 'Which letter is different? What sound does it make in each word?'",
+      "lookFor": "s and n; bus ends with /s/, bun ends with /n/",
+      "ifNotYet": "Practice middle changes only for a few days with the sound boxes and two choices. Keep the cat, hat, hot, hop, top chain as a daily warm-up.",
+      "standards": ["RF.K.2.e", "RF.K.3.d"],
+      "milestone": "4 of 5 correct, including the word-pair item (RF.K.3d)."
+    },
+    {
+      "id": "k3-f08-l03-c5",
+      "prompt": "Build hot with tiles. 'Make it say hop.'",
+      "lookFor": "Your child swaps t for p and reads hop.",
+      "ifNotYet": "Practice middle changes only for a few days with the sound boxes and two choices. Keep the cat, hat, hot, hop, top chain as a daily warm-up.",
+      "standards": ["RF.K.2.e", "RF.K.3.d"],
+      "milestone": "4 of 5 correct, including the word-pair item (RF.K.3d)."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f08-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Change the Middle, Change the End",
+        "instructions_parent": "Read each line to your child. For the circle rows, read the instruction aloud and they circle the picture of the new word. For the matching, they read each word and draw a line to its picture; tell them to look at every letter because the words are alike. For the sound boxes, say the word; they write a letter per box. They read the sentence themselves.",
+        "items": [
+          {
+            "type": "circle-picture",
+            "prompt": "Say hat. Change /a/ to /o/. Circle the new word.",
+            "pictures": ["hut", "hot", "hat"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Say cat. Change /t/ to /p/. Circle the new word.",
+            "pictures": ["cap", "cat", "cup"]
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Read the word. Look at every letter. Draw a line to the picture.",
+            "left": ["pan", "pen", "pin"],
+            "right": ["pic:pen", "pic:pin", "pic:pan"]
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Read the word. Draw a line to the picture.",
+            "left": ["hop", "hot", "top"],
+            "right": ["pic:top", "pic:hop", "pic:hot"]
+          },
+          {"type": "word-boxes", "picture": "cup", "boxes": 3},
+          {
+            "type": "read-sentence",
+            "sentence": "The pup is in a cup.",
+            "prompt": "Read it. Draw it."
+          }
+        ]
+      }
+    ],
+    "manipulatives": [
+      "k3-pr-letter-tiles",
+      "k3-pr-sound-boxes",
+      "k3-pr-word-cards",
+      "k3-pr-picture-cards"
+    ]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Read the word chain. Only the first letter changes. Tap the picture.",
+        "word": "can",
+        "options": [{"picture": "can"}, {"picture": "fan"}, {"picture": "van"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word chain. Only the first letter changes. Tap the picture.",
+        "word": "fan",
+        "options": [{"picture": "can"}, {"picture": "fan"}, {"picture": "man"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen. Change one sound. Tap the new word's picture. Say hat. Change /a/ to /o/. What is the new word?",
+        "options": [{"picture": "hut"}, {"picture": "hot"}, {"picture": "hat"}],
+        "answer": 1,
+        "phoneme": "a",
+        "hints": [
+          "Say the first word. Which sound do we take out?",
+          "Put the new sound in that spot and say the word. Which picture is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Say hot. Change /t/ to /p/. What is the new word?",
+        "options": [{"picture": "hop"}, {"picture": "top"}, {"picture": "pot"}],
+        "answer": 0,
+        "phoneme": "t",
+        "hints": [
+          "Say the first word. Which sound do we take out?",
+          "Put the new sound in that spot and say the word. Which picture is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Say pin. Change /i/ to /e/. What is the new word?",
+        "options": [{"picture": "pan"}, {"picture": "pin"}, {"picture": "pen"}],
+        "answer": 2,
+        "phoneme": "i",
+        "hints": [
+          "Say the first word. Which sound do we take out?",
+          "Put the new sound in that spot and say the word. Which picture is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Say cap. Change /a/ to /u/. What is the new word?",
+        "options": [{"picture": "cup"}, {"picture": "cap"}, {"picture": "can"}],
+        "answer": 0,
+        "phoneme": "a",
+        "hints": [
+          "Say the first word. Which sound do we take out?",
+          "Put the new sound in that spot and say the word. Which picture is it?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Build the word. Check the middle and the last letter! Make the word pot.",
+        "word": "pot",
+        "letters": ["p", "o", "t", "e", "g"],
+        "hints": [
+          "Say pot slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of pot? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word can.",
+        "word": "can",
+        "letters": ["c", "a", "n", "p", "u"],
+        "hints": [
+          "Say can slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of can? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word pop.",
+        "word": "pop",
+        "letters": ["p", "o", "p", "t", "a"],
+        "hints": [
+          "Say pop slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of pop? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word chain: cat, hat, hot, hop, top. Tap each picture.",
+        "word": "cat",
+        "options": [{"picture": "cat"}, {"picture": "hat"}, {"picture": "cap"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word chain: cat, hat, hot, hop, top. Tap each picture.",
+        "word": "hat",
+        "options": [{"picture": "hot"}, {"picture": "hat"}, {"picture": "cat"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word chain: cat, hat, hot, hop, top. Tap each picture.",
+        "word": "hot",
+        "options": [{"picture": "hat"}, {"picture": "hop"}, {"picture": "hot"}],
+        "answer": 2,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word chain: cat, hat, hot, hop, top. Tap each picture.",
+        "word": "hop",
+        "options": [{"picture": "hop"}, {"picture": "top"}, {"picture": "hot"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word chain: cat, hat, hot, hop, top. Tap each picture.",
+        "word": "top",
+        "options": [{"picture": "pot"}, {"picture": "top"}, {"picture": "hop"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "These words look almost the same. Listen to the word. Tap it. Tap the word: cup.",
+        "options": [{"text": "cap"}, {"text": "cup"}],
+        "answer": 1,
+        "hints": [
+          "Listen to the word again. What sound does it start with?",
+          "Now listen to the middle sound. Which word has the right letter there?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the word: hop.",
+        "options": [{"text": "hop"}, {"text": "hot"}],
+        "answer": 0,
+        "hints": [
+          "Listen to the word again. What sound does it start with?",
+          "Now listen to the middle sound. Which word has the right letter there?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the word: bag.",
+        "options": [{"text": "bat"}, {"text": "bag"}],
+        "answer": 1,
+        "hints": [
+          "Listen to the word again. What sound does it start with?",
+          "Now listen to the middle sound. Which word has the right letter there?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the word: pen.",
+        "options": [{"text": "pen"}, {"text": "pin"}],
+        "answer": 0,
+        "hints": [
+          "Listen to the word again. What sound does it start with?",
+          "Now listen to the middle sound. Which word has the right letter there?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Mystery Letter: Build a word your child can read (cat). They close their eyes. You change one letter (cot). They open their eyes, find the letter that changed, say its sound, and read the new word. Then they change a letter and you guess. Mix first, middle and last changes."
+      }
+    ]
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "id": "g3-l02-l02",
+  "order": 2,
+  "title": "Prefixes and suffixes on words you know",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.3.4.b"],
+  "objective": "Your child works out the meaning of a new word made by adding a known prefix or suffix to a known word, such as heat and preheat or agreeable and disagreeable. They split the word into its parts, say what each part means, and put the meanings together, then check the meaning in a sentence.",
+  "objectiveChild": "I can use a prefix or suffix I know to work out what a new word means.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A food box or bag that says preheat",
+    "Index cards in three colors, or white cards and three colored markers",
+    "A clear jar",
+    "A spoonful of salt",
+    "A sticky note",
+    "A cup of water",
+    "A shoe with a lace",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "prefix", "meaning": "A word part added to the beginning of a word that changes its meaning, like re in reread."},
+    {"word": "suffix", "meaning": "A word part added to the end of a word that changes its meaning or how it is used, like ful in careful."},
+    {"word": "base word", "meaning": "The word you start with before a prefix or suffix is added, like heat in preheat."},
+    {"word": "preheat", "meaning": "To heat before, like heating the oven before the food goes in."},
+    {"word": "disagreeable", "meaning": "Not pleasant or not easy to get along with; the opposite of agreeable."}
+  ],
+  "prerequisites": ["g3-l02-l01", "g3-f01-l02"],
+  "checks": [
+    {
+      "id": "g3-l02-l02-c1",
+      "prompt": "Say: 'You know heat. What does preheat mean? You know agreeable means pleasant and easy to get along with. What does disagreeable mean?'",
+      "lookFor": "Preheat means heat before; disagreeable means not pleasant or not easy to get along with. Your child names pre as before and dis as not.",
+      "ifNotYet": "Split each word on a card with scissors and ask, 'What does this part mean? And this part? Put them together.' Play Prefix flip for a few days.",
+      "standards": ["L.3.4.b"],
+      "milestone": "Secure: both meanings right, with the prefix meaning named, and no hint."
+    },
+    {
+      "id": "g3-l02-l02-c2",
+      "prompt": "Say: 'The jar was mislabeled. It said sugar, but it was full of salt. What does mislabeled mean? Which part helped?'",
+      "lookFor": "Labeled wrongly, with mis meaning wrongly or badly, and the sentence clue about salt.",
+      "ifNotYet": "Make three mis words together (misspell, misread, misplace) and act each one out. Then try mislabeled again.",
+      "standards": ["L.3.4.b"],
+      "milestone": "Secure: the meaning and the prefix's job, with no hint."
+    },
+    {
+      "id": "g3-l02-l02-c3",
+      "prompt": "Say: 'Build a word that means cannot be broken. Now build a word that means without fear.'",
+      "lookFor": "unbreakable (un, break, able) and fearless (fear, less). Your child says what each part does.",
+      "ifNotYet": "Lay out the part cards and build one word at a time with your child, saying the meaning of each card as it goes down.",
+      "standards": ["L.3.4.b"],
+      "milestone": "Secure: both words built and explained, with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-l02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Prefixes and suffixes on words you know",
+        "instructions_parent": "Read each item aloud if that helps. Your child names the parts out loud and writes what each word means on the line.",
+        "items": [
+          {"type": "problem", "text": "The frozen pizza box says, \"Preheat the oven to 425 degrees.\" What does preheat mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fatima's little brother said he ate one cookie, but there were crumbs from three. That was dishonest. What does dishonest mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Dmitri's water bottle was empty after the hike, so he refilled it at the fountain. What does refill mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Grandpa misplaced his glasses, and Haruto found them in the fridge. What does misplace mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What does hopeless mean? What does hopeful mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The train to the city runs nonstop, so the ride takes only 40 minutes. What does nonstop mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The tag on this raincoat says washable. What does washable mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "agree, agreeable, disagreeable: Put the three words in a sentence that shows what disagreeable means.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Build a word that means not able to be broken.", "answer": "box", "box_width": 2.4},
+          {"type": "problem", "text": "Is uncle made of the prefix un and a base word? How do you know?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A prefix goes at the start of a word. A suffix goes at the end. If you know the base word and the part, you can work out the new word.", "show": {"text": "pre + heat = preheat: heat before"}},
+      {
+        "type": "choose",
+        "say": "Mom said to preheat the oven before we put in the bread. What does preheat mean?",
+        "options": [{"text": "heat before"}, {"text": "heat again"}, {"text": "not heat"}],
+        "answer": 0,
+        "hints": ["Pre is a prefix. Think of preschool: the school you go to before kindergarten.", "Pre means before. So preheat means heat..."],
+        "praise": "Yes. Pre means before, so preheat means heat before."
+      },
+      {
+        "type": "choose",
+        "say": "Agreeable means pleasant and easy to get along with. What does disagreeable mean?",
+        "options": [{"text": "very pleasant"}, {"text": "pleasant again"}, {"text": "not pleasant, hard to get along with"}],
+        "answer": 2,
+        "hints": ["Dis is a prefix, like in dishonest and dislike.", "Dis means not or the opposite. What is the opposite of pleasant?"],
+        "praise": "Right. Dis turned agreeable into its opposite."
+      },
+      {
+        "type": "sort",
+        "say": "Sort the words by what the prefix means.",
+        "bins": [{"text": "not or opposite"}, {"text": "again"}],
+        "items": [
+          {"text": "unkind", "bin": 0},
+          {"text": "rebuild", "bin": 1},
+          {"text": "dishonest", "bin": 0},
+          {"text": "refill", "bin": 1},
+          {"text": "unlock", "bin": 0}
+        ],
+        "hints": ["Look at the first part of each word: un, re or dis.", "Re means again. Un and dis mean not, or undo."],
+        "praise": "Nice sorting. You know what un, dis and re do."
+      },
+      {
+        "type": "choose",
+        "say": "Which word means to put something in the wrong place?",
+        "options": [{"text": "replace"}, {"text": "misplace"}, {"text": "placement"}],
+        "answer": 1,
+        "hints": ["Which prefix means wrongly or badly: re or mis?", "Think of misspell: to spell wrongly."],
+        "praise": "Yes. Mis means wrongly."
+      },
+      {
+        "type": "choose",
+        "say": "This cup is unbreakable. What does that mean?",
+        "options": [{"text": "It is already broken."}, {"text": "It breaks very easily."}, {"text": "It cannot be broken."}],
+        "answer": 2,
+        "hints": ["Find the base word in the middle: break. Then look at the start and the end.", "Able means can be. Un means not. So unbreakable means not able to be..."],
+        "praise": "Right. A prefix and a suffix can both join the same word."
+      },
+      {
+        "type": "choose",
+        "say": "The firefighter was fearless. What does fearless mean?",
+        "options": [{"text": "without fear"}, {"text": "full of fear"}, {"text": "afraid again"}],
+        "answer": 0,
+        "hints": ["Less is a suffix, like in careless and helpless.", "Less means without. So fearless means..."],
+        "praise": "Yes. Less means without, so fearless means without fear."
+      },
+      {
+        "type": "choose",
+        "say": "Which word means to read wrongly?",
+        "options": [{"text": "reread"}, {"text": "misread"}, {"text": "reader"}],
+        "answer": 1,
+        "hints": ["Reread means read again. Is that the same as reading wrongly?", "Which prefix means wrongly?"],
+        "praise": "Right. Misread means read wrongly. Reread means read again."
+      },
+      {"type": "done", "say": "You took words apart and put the meanings together!", "offscreen": "Find a word with a prefix or suffix on a cereal box, a sign or a label. Say the base word, the part, and what the whole word means."}
+    ]
+  }
+}

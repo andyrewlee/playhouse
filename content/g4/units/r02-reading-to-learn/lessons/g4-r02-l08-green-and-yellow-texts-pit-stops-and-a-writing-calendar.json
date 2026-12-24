@@ -1,0 +1,171 @@
+{
+  "id": "g4-r02-l08",
+  "order": 8,
+  "title": "Green and yellow texts, pit stops and a writing calendar",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.4.10", "RI.4.10", "W.4.10"],
+  "objective": "Your child sorts texts into green, yellow (the high end of the grades 4 and 5 range for them) and red, then reads a yellow story and a yellow science text with a pit-stop card: their own fix-ups first, then one exact question or a read-along when the meaning still breaks down. They show they understood by inferring what the story never says and using the article to explain it. They plan a year of reading across stories, plays, poems, history, science and technical texts, log the help each text needed, and start a writing calendar of quick pieces in several subjects and a two-week guide built with research, reflection, a test run and revision.",
+  "objectiveChild": "I can tell when a story, poem or true text is a stretch for me, fix the hard parts myself before I ask for a little help, and write both quick pieces and long ones I research and revise.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The texts Two Chairs and Talking in Light in this lesson, printed or copied",
+    "An index card for the pit-stop card",
+    "A reading log sheet",
+    "A two-week calendar page for the writing calendar",
+    "Three books from home: one easy, one about right and one hard",
+    "A flashlight",
+    "A timer",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "text complexity", "meaning": "How hard a text is to read, because of its words, how easy it is to follow and how much you need to know already."},
+    {"word": "scaffolding", "meaning": "A little help from someone else, such as one question answered or one paragraph read aloud, that lets you read a text you can't yet read all alone."},
+    {"word": "fix-up strategy", "meaning": "Something a reader does on their own to get back on track, such as rereading or saying a sentence in their own words."},
+    {"word": "bioluminescence", "meaning": "Light made by a living thing, such as a firefly."},
+    {"word": "technical text", "meaning": "A true text that tells how to do, make or use something, often in numbered steps."},
+    {"word": "extended", "meaning": "Spread over a longer time, such as a piece of writing worked on for two weeks."}
+  ],
+  "prerequisites": ["g4-r02-l07", "g4-r01-l05"],
+  "checks": [
+    {
+      "id": "g4-r02-l08-c1",
+      "prompt": "Your child picks a story, play or poem from home that they haven't read, asks the three questions about one page and names its light. If it is yellow, they read for 15 minutes alone with the pit-stop card, then tell you what happened and one thing the text never says outright.",
+      "lookFor": "A light with a reason, driver fixes tried before any crew call, an accurate account of what happened, and an inference with a detail from the text.",
+      "ifNotYet": "Read the first two pages together, stopping at each hard sentence to choose a driver fix, then hand the reading over a page at a time. Keep the log every day this week.",
+      "standards": ["RL.4.10"],
+      "milestone": "Reads stories, plays and poems in the grades 4 and 5 range well, with a little help at the high end."
+    },
+    {
+      "id": "g4-r02-l08-c2",
+      "prompt": "Your child reads a yellow section of a science, history or how-to text alone with the card, then explains it in their own words and names any pit stop or crew call they used.",
+      "lookFor": "An accurate explanation, an exact question rather than 'I don't get it' for any crew call, and a pit stop they can name.",
+      "ifNotYet": "Have your child say each paragraph in their own words before reading the next, then try the whole section again the next day.",
+      "standards": ["RI.4.10"],
+      "milestone": "Reads grade 4 history, science and technical texts well, with a little help at the high end."
+    },
+    {
+      "id": "g4-r02-l08-c3",
+      "prompt": "Ask: 'Show me your writing calendar. Which pieces took one sitting or a day or two, and in which subjects? What did you do in the research, reflection and revision sessions of your guide? Who is each piece for?'",
+      "lookFor": "Several quick pieces in at least two subjects, a long-haul piece with a source, a reflection, a test run and a real change in revision, and a reader for each.",
+      "ifNotYet": "Plan the next two weeks together with one small job per session, and sit with your child for the test run and the revision session.",
+      "standards": ["W.4.10"],
+      "milestone": "Writes routinely in one sitting and over longer times, for different subjects, purposes and readers."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-r02-l08.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Green and yellow texts, pit stops and a writing calendar",
+        "instructions_parent": "Your child rereads both texts on their own with the pit-stop card beside them, then writes the answers on the lines. Ask them to use the texts' own words where they can.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Ask the three questions about Talking in Light. Write yes or not sure for each, then give the text a light and say why.", "answer": "none", "visual": {"kind": "table", "rows": [["Words", "Following", "Knowing", "Light", "Why"], ["", "", "", "", ""]]}},
+          {"type": "problem", "text": "Why does Grandpa sit outside every night? What does the story never say outright? Use two details.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What does Grandma's name for the field, \"the town that only comes out at night,\" mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Grandpa says, \"She answered him.\" Use the article to explain who answered and how.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Why are there two chairs on the step at the end? What has changed between the narrator and Grandpa?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Why is a firefly's light called cold light? Use the article.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Say this sentence in your own words: \"When a female sees the flash pattern of her kind, she flashes back after a short pause.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "In How to Count Fireflies, why do the steps say to use the same spot each time and to turn off porch lights?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Write Q for quick or L for long haul beside each: a note to a neighbor about a porch light ___; a guide for a younger kid, researched, tested and revised ___; tonight's firefly count in a science journal ___; a short play you revise after your family reads it aloud ___.", "answer": "none"},
+          {"type": "problem", "text": "Plan your long-haul guide: who it is for, why you are writing it, and what you will do in your research, reflection and revision sessions.", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Two Chairs and Talking in Light together before this game. Your child gives a text a light, chooses the right pit stop, infers what Grandpa never says, uses the article to explain a line in the story and sorts writing jobs by how long they take.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Green texts are easy. Yellow texts are a stretch: read them with your own fixes first, then one small bit of help. Red texts wait for now.",
+        "show": {"text": "Words? Following? Knowing?"}
+      },
+      {
+        "type": "choose",
+        "say": "Theo can read every word of a book about volcanoes, but he has never heard of magma or a crater. What light is the book for Theo?",
+        "options": [
+          {"text": "Green: he can read every word."},
+          {"text": "Yellow: he can read it, but he doesn't know enough about the topic yet."},
+          {"text": "Red: he should never read it."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Which of the three questions would Theo answer not sure?",
+          "One not sure answer makes a text a stretch, not impossible."
+        ],
+        "praise": "Yes. Not knowing the topic makes a text yellow, even when the words are easy to say."
+      },
+      {
+        "type": "choose",
+        "say": "You lose track in this sentence: There, a chemical called luciferin mixes with oxygen, helped along by another chemical called luciferase. What should you try first?",
+        "options": [
+          {"text": "Back up, reread it slowly, and say it plain: two chemicals and oxygen mix to make light."},
+          {"text": "Ask a grown-up to read the whole article to you."},
+          {"text": "Skip the whole section."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Driver fixes come before crew calls.",
+          "Which choice keeps the reading in your hands?"
+        ],
+        "praise": "Right. You fixed it yourself, so you saved your crew call for something harder."
+      },
+      {
+        "type": "choose",
+        "say": "In Two Chairs, why does Grandpa sit alone on the step every night?",
+        "options": [
+          {"text": "He is grumpy and doesn't like his family."},
+          {"text": "He is waiting for a delivery."},
+          {"text": "He misses the farm and the fireflies there, and maybe Grandma too."}
+        ],
+        "answer": 2,
+        "hints": [
+          "What did Grandpa sell in the spring?",
+          "What did Grandma call the bottom field?"
+        ],
+        "praise": "Yes. The story never says he's lonely, but the details show it."
+      },
+      {
+        "type": "choose",
+        "say": "Grandpa says, She answered him. Use the article. Who answered?",
+        "options": [
+          {"text": "Grandma, calling from the house."},
+          {"text": "A firefly answering Grandpa's flashlight code."},
+          {"text": "A female firefly on the grass, flashing back at a male in the air."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Reread Signals in the dark. Where do the females wait?",
+          "Grandpa said the fireflies weren't talking to him."
+        ],
+        "praise": "Right. The article unlocked a line in the story."
+      },
+      {
+        "type": "sort",
+        "say": "Is each writing job quick, or is it a long haul?",
+        "bins": [{"text": "Quick: one sitting or a day or two"}, {"text": "Long haul: weeks, with research and revision"}],
+        "items": [
+          {"text": "A note to a neighbor about a porch light", "bin": 0},
+          {"text": "Tonight's firefly count in a science journal", "bin": 0},
+          {"text": "A guide for a younger kid, researched, tested and revised", "bin": 1},
+          {"text": "A short play you revise after your family reads it aloud", "bin": 1}
+        ],
+        "hints": [
+          "Does the job need research, a tryout or time to revise?",
+          "Testing a guide and revising a play both take more than one sitting."
+        ],
+        "praise": "Good sorting. A writing calendar needs both kinds."
+      },
+      {
+        "type": "done",
+        "say": "You gave texts a light, fixed hard parts and planned your writing!",
+        "offscreen": "Pick a yellow book from home. Read one chapter with the pit-stop card and write your first log line with your tallies."
+      }
+    ]
+  }
+}

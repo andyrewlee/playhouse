@@ -1,0 +1,155 @@
+{
+  "id": "g6-m06-l04",
+  "order": 4,
+  "title": "Comparing and ordering rational numbers",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.NS.C.7.a", "6.NS.C.7.b", "MP3"],
+  "objective": "Your child reads an inequality as a statement about where two numbers sit on a number line: −3 > −7 because −3 is to the right of −7. They write, read and explain order statements in real situations (−3 °C > −7 °C means −3 °C is warmer; −10 feet > −25 feet means −10 feet is higher) and put lists of positive and negative fractions and decimals in order.",
+  "objectiveChild": "I can compare and order positive and negative numbers using a number line and explain what the comparison means in a real situation.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Masking tape",
+    "A ruler",
+    "A marker",
+    "Index cards",
+    "Sticky notes",
+    "A deck of playing cards",
+    "A coin",
+    "A weather app or a newspaper weather page",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "inequality", "meaning": "A statement that two numbers are not equal, using < (is less than) or > (is greater than), such as −3 > −7."},
+    {"word": "greater than", "meaning": "Farther right on a horizontal number line, or higher on a vertical one. −2 is greater than −5."},
+    {"word": "less than", "meaning": "Farther left on a horizontal number line, or lower on a vertical one. −8 is less than −1."},
+    {"word": "order", "meaning": "To list numbers from least to greatest or from greatest to least, the way they sit on the number line."}
+  ],
+  "prerequisites": ["g6-m06-l03"],
+  "checks": [
+    {
+      "id": "g6-m06-l04-c1",
+      "prompt": "Write −3 ? −7. Say: 'Put in the right sign, < or >, and explain it using the number line.'",
+      "lookFor": "−3 > −7, because −3 is to the right of −7 on the number line (or higher on a vertical one). Your child explains with position, not with the size of 3 and 7.",
+      "ifNotYet": "Put a coin on each number on the paper number line and ask 'Which coin is farther right?' Compare two pairs a day, saying the position out loud, for a week.",
+      "standards": ["6.NS.C.7.a"],
+      "milestone": "All checks right on one day, each explained with the number line or the situation."
+    },
+    {
+      "id": "g6-m06-l04-c2",
+      "prompt": "Say: 'At 6 a.m. it was −8 °C. At noon it was −2.5 °C. Write an inequality that compares them, and tell me what it means about the weather.'",
+      "lookFor": "−2.5 > −8 (or −8 < −2.5). It was warmer at noon than at 6 a.m.",
+      "ifNotYet": "Mark both temperatures on the wall thermometer and ask 'Which is higher? Which is warmer?' Write one weather comparison a day from a forecast for a week.",
+      "standards": ["6.NS.C.7.b"],
+      "milestone": "All checks right on one day, each explained with the number line or the situation."
+    },
+    {
+      "id": "g6-m06-l04-c3",
+      "prompt": "Write −1.2, 0.5, −3/4, −2 and −1/4 on cards. Say: 'Put these in order from least to greatest and tell me how you checked.'",
+      "lookFor": "−2, −1.2, −3/4, −1/4, 0.5. Your child places them on a number line or compares their distances from 0 on the negative side.",
+      "ifNotYet": "Place the cards on the paper number line first, then read them from left to right. Order one set of four cards a day for a week.",
+      "standards": ["6.NS.C.7.a", "MP3"],
+      "milestone": "All checks right on one day, each explained with the number line or the situation."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m06-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Comparing and ordering rational numbers",
+        "instructions_parent": "Your child writes < or > in each box for problems 1 to 4 and uses the number line at the top whenever it helps: the number farther to the right is greater.",
+        "items": [
+          {"type": "info", "text": "Use this number line for any problem.", "visual": {"kind": "number-line", "from": -10, "to": 10, "step": 1, "label_every": 2}},
+          {"type": "equation", "expression": "−8 ___ −3"},
+          {"type": "equation", "expression": "0 ___ −0.5"},
+          {"type": "equation", "expression": "−2.25 ___ −2.5"},
+          {"type": "equation", "expression": "−1/3 ___ −2/3"},
+          {"type": "problem", "text": "Five winter mornings in Reykjavik were 3 °C, −5 °C, 0 °C, −1.5 °C and −4 °C. Order them from coldest to warmest.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Order from greatest to least: −0.8, −0.08, −1, 0.1.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "It is −6 °C in one city and −11 °C in another. Write an inequality and say which city is colder.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A hiker is at −20 meters (in a canyon below sea level) and a friend is at −35 meters. Write an inequality and say who is higher.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Farah's bank balance is −15 dollars and Diego's is −40 dollars. Write an inequality. Whose balance is lower?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Mei says \"−3/4 > −1/2 because 3 > 1.\" Is Mei right? Explain.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "On a number line, the number farther right is greater. Negative 3 is to the right of negative 7, so negative 3 is greater than negative 7.", "show": [{"text": "−7"}, {"text": "−3"}, {"text": "−3 > −7"}]},
+      {
+        "type": "choose",
+        "say": "Which statement is true?",
+        "options": [{"text": "−5 < −2"}, {"text": "−5 > −2"}, {"text": "−5 = −2"}],
+        "answer": 0,
+        "hints": [
+          "On a number line, is negative 5 to the left or to the right of negative 2?",
+          "The number farther left is less. Which sign means is less than?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "It is negative 4 degrees at the cabin and negative 9 degrees at the lake. Which statement is true?",
+        "options": [{"text": "−9 °C > −4 °C, so the lake is warmer"}, {"text": "−4 °C < −9 °C, so the cabin is colder"}, {"text": "−4 °C > −9 °C, so the cabin is warmer"}],
+        "answer": 2,
+        "hints": [
+          "On a thermometer, which temperature is higher up?",
+          "Higher on a thermometer means greater and warmer. Which place is higher?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these numbers in order from least to greatest.",
+        "items": [{"text": "−6"}, {"text": "−2.5"}, {"text": "−1/2"}, {"text": "0"}, {"text": "1.75"}],
+        "hints": [
+          "Find the number farthest left on the number line. That is the least.",
+          "For two negative numbers, the one farther from 0 is farther left, so it is less."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each statement into true or false.",
+        "bins": [{"text": "True"}, {"text": "False"}],
+        "items": [
+          {"text": "−8 < −3", "bin": 0},
+          {"text": "−1 > 0", "bin": 1},
+          {"text": "−4.5 > −4", "bin": 1},
+          {"text": "−2 > −20", "bin": 0},
+          {"text": "−3/4 < −1/4", "bin": 0},
+          {"text": "−10 > 1", "bin": 1}
+        ],
+        "hints": [
+          "Picture both numbers on a number line. Which one is farther right?",
+          "The sign must point to the number that is farther left, the smaller one. Does it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "One diver is at negative 30 feet and another is at negative 45 feet. Which sentence is true?",
+        "options": [{"text": "−45 > −30, so the second diver is higher"}, {"text": "−30 > −45, so the first diver is closer to the surface"}, {"text": "−30 < −45, so the first diver is deeper"}],
+        "answer": 1,
+        "hints": [
+          "Draw a vertical line with 0 at the surface. Which diver's point is higher?",
+          "Higher on a vertical line means greater. Which diver is higher, and so closer to the surface?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Jordan says negative 8 is greater than negative 6 because 8 is greater than 6. What would you tell Jordan?",
+        "options": [{"text": "−8 is to the left of −6, so −8 < −6"}, {"text": "Jordan is right, because 8 is greater than 6"}, {"text": "They are equal, because both are negative"}],
+        "answer": 0,
+        "hints": [
+          "Put both numbers on a number line. Which one is farther left?",
+          "Think of temperatures. Is negative 8 degrees warmer or colder than negative 6 degrees?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You compared and ordered negative numbers by where they sit on the number line, and said what each comparison means.",
+        "offscreen": "Check a weather map that shows cold places. Pick two temperatures below zero and say which is warmer, as an inequality."
+      }
+    ]
+  }
+}

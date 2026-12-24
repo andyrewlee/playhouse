@@ -1,0 +1,134 @@
+{
+  "id": "g6-h03-l03",
+  "order": 3,
+  "title": "Dynasties and big ideas in China",
+  "strand": "history",
+  "domain": "Civics",
+  "standards": ["D2.Civ.6.6-8", "D2.His.2.6-8"],
+  "objective": "Your child places four dynasties on a scaled line, tells Confucian, Daoist and Legalist advice apart, explains what offices, families and teachers did for the state, and sorts what changed and what continued from Qin to Han.",
+  "objectiveChild": "I can explain three ideas about good government in China, and say what changed and what lasted between dynasties.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "String or tape, 1 m long",
+    "4 sticky notes and a ruler",
+    "9 sayings and 12 problems on slips of paper",
+    "A coin",
+    "Two different mugs, a measuring cup and rice or dry beans"
+  ],
+  "vocabulary": [
+    { "word": "dynasty", "meaning": "A line of rulers from the same family." },
+    { "word": "Mandate of Heaven", "meaning": "The belief that heaven gives a good ruler the right to rule, and can take it away." },
+    { "word": "Confucianism", "meaning": "A way of thought that builds order on good example, duty, respect and learning." },
+    { "word": "Daoism", "meaning": "A way of thought and belief about living in harmony with the Way, the natural course of things." },
+    { "word": "Legalism", "meaning": "The idea that strict, written laws, rewards and punishments keep order." },
+    { "word": "continuity", "meaning": "What stays the same while other things change." }
+  ],
+  "prerequisites": ["g6-h03-l02"],
+  "checks": [
+    {
+      "id": "g6-h03-l03-c1",
+      "prompt": "Say: 'Besides the emperor, who kept order in Qin and Han China? Tell me what an office, a family and a teacher each did.'",
+      "lookFor": "Offices passed on orders, collected taxes and kept records; families taught duty and respect; teachers trained people, and later officials, in Confucian learning.",
+      "ifNotYet": "Draw five circles for emperor, office, village, family and teacher. Cover one a day and ask what would stop working.",
+      "standards": ["D2.Civ.6.6-8"],
+      "milestone": "Describes what different organizations do to shape people's lives."
+    },
+    {
+      "id": "g6-h03-l03-c2",
+      "prompt": "Say: 'Qin lasted 15 years. Tell me one thing that ended with it and two that went on. Why might the Han have kept them?'",
+      "lookFor": "Ended: the ruling family or the harshest laws. Went on: such as one emperor, standard writing, officials. A reason such as that they worked and helped to hold a large country together.",
+      "ifNotYet": "Draw the broken line and the unbroken line again, and place one card from the table on them each day.",
+      "standards": ["D2.His.2.6-8"],
+      "milestone": "Tells change and continuity apart across a period of history."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-h03-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Dynasties and big ideas in China",
+        "instructions_parent": "Put the string, slips and table away first. Your child may ask for dates. For 8, any scale is fine if it's used all the way along.",
+        "items": [
+          { "type": "problem", "text": "Put these in order: Han, Shang, Qin, Zhou.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "What was the Mandate of Heaven? How could it help a king, and how could it hurt him?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Which school of thought would say each?\n(a) \"A ruler should set a good example.\"\n(b) \"Strict laws and rewards keep order.\"\n(c) \"Don't force things. Follow the Way.\"", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Name one thing that changed and one that continued from Qin to Han.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What did the county office at Qianling do for the emperor? Give two jobs.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A family rules for 300 years. Floods come, taxes rise and rebels win. How would people who believed in the Mandate of Heaven explain it?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A new principal takes over a school. She keeps the schedule and the uniforms. She replaces detention with talks about respect. Which adviser is she closest to? What has changed, and what has continued?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Draw a time line to scale for Shang (550 years), Zhou (790 years), Qin (15 years) and Han (425 years). Write what scale you used.", "answer": "space", "space": 1.8 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "In China one ruling family followed another. Thinkers argued about what holds people together.", "show": [{ "text": "good example" }, { "text": "the Way" }, { "text": "strict law" }] },
+      {
+        "type": "order",
+        "say": "Put the dynasties in order, earliest first.",
+        "items": [{ "text": "Shang" }, { "text": "Zhou" }, { "text": "Qin" }, { "text": "Han" }],
+        "hints": ["The Zhou overthrew the Shang.", "Qin was the short one, just before Han."]
+      },
+      {
+        "type": "sort",
+        "say": "Who would give this advice?",
+        "bins": [{ "text": "Legalist" }, { "text": "Confucian" }, { "text": "Daoist" }],
+        "items": [
+          { "text": "Be a good example, and people will follow", "bin": 1 },
+          { "text": "Don't force it. Follow the natural way", "bin": 2 },
+          { "text": "Write strict laws and punish every thief", "bin": 0 }
+        ],
+        "hints": ["Which word has 'legal' in it?", "Confucius cared about duty and example. Daoists look to the Way."]
+      },
+      {
+        "type": "choose",
+        "say": "Rebels win and start a new dynasty. How would the Mandate of Heaven explain it?",
+        "options": [
+          { "text": "Heaven made a mistake" },
+          { "text": "Nobody should ever rule" },
+          { "text": "The old rulers had lost heaven's approval" }
+        ],
+        "answer": 2,
+        "hints": ["What kind of ruler does heaven support, in this belief?", "If a ruler is bad, the right to rule can pass to someone else."]
+      },
+      {
+        "type": "sort",
+        "say": "From Qin to Han, what continued and what changed?",
+        "bins": [{ "text": "Continued" }, { "text": "Changed" }],
+        "items": [
+          { "text": "the ruling family", "bin": 1 },
+          { "text": "one way of writing", "bin": 0 },
+          { "text": "an emperor at the top", "bin": 0 },
+          { "text": "very harsh laws", "bin": 1 }
+        ],
+        "hints": ["The Han eased one of these.", "A new dynasty means a new family. But useful tools were kept."]
+      },
+      {
+        "type": "choose",
+        "say": "Why would the clerks of a small county need to know that nine nines are eighty-one?",
+        "options": [
+          { "text": "To work out the size of fields for tax" },
+          { "text": "To write poems" },
+          { "text": "To live forever" }
+        ],
+        "answer": 0,
+        "hints": ["How do you find the area of a square field?", "Taxes depended on land, so somebody had to multiply."]
+      },
+      {
+        "type": "choose",
+        "say": "A dynasty lasts only 15 years. What is the best thing to say about it?",
+        "options": [
+          { "text": "It can't have mattered" },
+          { "text": "Look at what lasted after it" },
+          { "text": "It must have been the best" }
+        ],
+        "answer": 1,
+        "hints": ["Think of Qin's writing standard.", "How long something lasts and how much it changes are two different things."]
+      },
+      { "type": "done", "say": "You can see what breaks and what carries on!", "offscreen": "Name a rule at home. Is it kept by example, by habit or by what happens if you break it?" }
+    ]
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "id": "g1-r01",
+  "number": 30,
+  "title": "Reading stories",
+  "theme": "Asking questions, describing characters and settings, retelling, feeling and sense words, who is telling, stories and information books, and comparing adventures.",
+  "lessons": [
+    "g1-r01-l01",
+    "g1-r01-l02",
+    "g1-r01-l03",
+    "g1-r01-l04",
+    "g1-r01-l05",
+    "g1-r01-l06",
+    "g1-r01-l07"
+  ],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g1-r01-check-01",
+      "prompt": "Read Bo and the Paper Boat together. Then ask: 'Who helped Bo make the boat?'",
+      "lookFor": "Grandma.",
+      "ifNotYet": "Revisit g1-r01-l01. After each bedtime story this week, ask one who and one where question and have your child point to the words that answer it. Then redo this standard's items on a new day.",
+      "standards": ["RL.1.1"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r01-l01", "g1-r01-l03", "g1-r01-l05"]
+    },
+    {
+      "id": "g1-r01-check-02",
+      "prompt": "Ask: 'Where and when does Bo's story happen?'",
+      "lookFor": "In the garden (by the path with the little stream), on a rainy Saturday morning.",
+      "ifNotYet": "Revisit g1-r01-l02. With each read-aloud this week, ask 'Where are they? When is it?' and look for the clue words together. Then redo this standard's items on a new day.",
+      "standards": ["RL.1.3"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r01-l02", "g1-r01-l07"]
+    },
+    {
+      "id": "g1-r01-check-03",
+      "prompt": "Ask: 'Who is telling Bo's story? How do you know?'",
+      "lookFor": "Bo is telling it: it says 'My name is Bo' and uses I and my.",
+      "ifNotYet": "Revisit g1-r01-l05. Read the first line of a few books together and decide whether a character (I) or a narrator is telling. Then redo this standard's items on a new day.",
+      "standards": ["RL.1.6"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r01-l05"]
+    },
+    {
+      "id": "g1-r01-check-04",
+      "prompt": "Show the picture you drew for the check. Ask: 'What does the picture tell you about the weather that day?'",
+      "lookFor": "It is rainy: Bo has a raincoat with a hood, Grandma holds an umbrella and there are puddles.",
+      "ifNotYet": "Revisit g1-r01-l02. Play Picture detectives: cover the words on a page of a picture book and talk about what the picture shows. Then redo this standard's items on a new day.",
+      "standards": ["RL.1.7"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r01-l02"]
+    },
+    {
+      "id": "g1-r01-check-05",
+      "prompt": "Read the poem Rain together. Ask: 'Find two words in the poem that help you hear, smell or touch the rain.'",
+      "lookFor": "Two of: tip, tap (hear); cool, tickle (touch); fresh, grass and mud (smell).",
+      "ifNotYet": "Revisit g1-r01-l04. Play the five senses game at meals: one word for each sense about the food. Then redo this standard's items on a new day.",
+      "standards": ["RL.1.4"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r01-l04"]
+    },
+    {
+      "id": "g1-r01-check-06",
+      "prompt": "Say: 'Retell Bo's story from the beginning to the end.'",
+      "lookFor": "In order: Bo and Grandma make a paper boat on a rainy day; it floats away, gets stuck on leaves and sinks; Bo cries; they make a stronger boat with two layers, and it floats to the end of the stream.",
+      "ifNotYet": "Revisit g1-r01-l03. Retell a short story every day this week with the folded beginning, middle and end paper. Then redo this standard's items on a new day.",
+      "standards": ["RL.1.2"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r01-l03"]
+    },
+    {
+      "id": "g1-r01-check-07",
+      "prompt": "Hand your child 4 books, 2 stories and 2 information books. Ask: 'Sort these into stories and information books. How can you tell?'",
+      "lookFor": "All 4 sorted correctly, with a clue such as a character with a problem, or headings, photos and true facts.",
+      "ifNotYet": "Revisit g1-r01-l06. Play Library sort with books at home or at the library. Then redo this standard's items on a new day.",
+      "standards": ["RL.1.5"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r01-l06"]
+    },
+    {
+      "id": "g1-r01-check-08",
+      "prompt": "Ask: 'Think about Jack in Jack and the Sand Castle. How is Bo's adventure the same as Jack's? How is it different?'",
+      "lookFor": "Same: both made something, water took it away, they were upset and a grown-up helped. Different: Bo made a paper boat in the rain and Jack a sand castle at the beach; Bo made a new boat, Jack drew a picture.",
+      "ifNotYet": "Revisit g1-r01-l07. After two bedtime stories, fill in a small same and different chart about the two main characters. Then redo this standard's items on a new day.",
+      "standards": ["RL.1.9"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r01-l07"]
+    },
+    {
+      "id": "g1-r01-check-09",
+      "prompt": "Ask your child to read the poem Rain aloud.",
+      "lookFor": "Reads the four lines with your help on no more than a few words.",
+      "ifNotYet": "Revisit g1-r01-l04. Echo read a short poem each day: you read a line, your child reads it back, then read it together. Then redo this standard's items on a new day.",
+      "standards": ["RL.1.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r01-l01", "g1-r01-l04"]
+    },
+    {
+      "id": "g1-r01-check-10",
+      "prompt": "Ask: 'Why did the first boat sink? Show me the words that tell you.'",
+      "lookFor": "It got stuck on a pile of leaves; your child points to that sentence.",
+      "ifNotYet": "Revisit g1-r01-l01. After each bedtime story this week, ask one why question and look back for the answer together. Then redo this standard's items on a new day.",
+      "standards": ["RL.1.1"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r01-l01", "g1-r01-l03", "g1-r01-l05"]
+    },
+    {
+      "id": "g1-r01-check-11",
+      "prompt": "Ask: 'Tell me about Grandma. What is she like? What does she do that shows it?'",
+      "lookFor": "A describing word with a detail, such as 'helpful, she showed Bo how to make a stronger boat' or 'kind, she helped fold the boat.'",
+      "ifNotYet": "Revisit g1-r01-l02. When you read together, ask 'What is this character like? What did they do that shows it?' Then redo this standard's items on a new day.",
+      "standards": ["RL.1.3"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r01-l02", "g1-r01-l07"]
+    },
+    {
+      "id": "g1-r01-check-12",
+      "prompt": "Point to: 'Let's see if it floats,' said Grandma. Ask: 'Who is talking here? What tells you?'",
+      "lookFor": "Grandma, because the words 'said Grandma' come after the quotation marks.",
+      "ifNotYet": "Revisit g1-r01-l05. Play Quote catchers with a picture book: stop at each quotation and say who is talking. Then redo this standard's items on a new day.",
+      "standards": ["RL.1.6"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r01-l05"]
+    },
+    {
+      "id": "g1-r01-check-13",
+      "prompt": "Point to the boat in your picture. Ask: 'Use the words and the picture to tell me about Bo's first boat.'",
+      "lookFor": "It is made of paper, with a star drawn on its side; your child uses both the picture and the words.",
+      "ifNotYet": "Revisit g1-r01-l02. Before reading each page of a picture book, ask your child to tell what the picture shows, then read the words to check. Then redo this standard's items on a new day.",
+      "standards": ["RL.1.7"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r01-l02"]
+    },
+    {
+      "id": "g1-r01-check-14",
+      "prompt": "Ask: 'Find the words in Bo's story that show Bo was sad when the boat sank.'",
+      "lookFor": "'My boat!' I cried, or 'My eyes stung with tears.'",
+      "ifNotYet": "Revisit g1-r01-l04. Play Feelings charades, then find the words in a story that show a character's feeling. Then redo this standard's items on a new day.",
+      "standards": ["RL.1.4"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r01-l04"]
+    },
+    {
+      "id": "g1-r01-check-15",
+      "prompt": "Ask: 'What lesson does Bo's story teach? How do you know?'",
+      "lookFor": "Don't give up, or try again a new way: Bo made a stronger boat after the first one sank.",
+      "ifNotYet": "Revisit g1-r01-l03. After each read-aloud this week, ask 'What is the lesson?' and 'What happened that shows it?' Then redo this standard's items on a new day.",
+      "standards": ["RL.1.2"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r01-l03"]
+    },
+    {
+      "id": "g1-r01-check-16",
+      "prompt": "Ask: 'Is Bo and the Paper Boat a story or an information text? How do you know? What might an information book about rain have in it?'",
+      "lookFor": "A story: Bo is a character with a problem and an ending. An information book would have true facts, headings, photos or labels.",
+      "ifNotYet": "Revisit g1-r01-l06. Compare one story and one information book side by side with the Story and Information chart. Then redo this standard's items on a new day.",
+      "standards": ["RL.1.5"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r01-l06"]
+    },
+    {
+      "id": "g1-r01-check-17",
+      "prompt": "Ask: 'Think about Sam in Sam's Tall Tower. How is Bo's experience like Sam's? How is it different?'",
+      "lookFor": "Same: both made something that failed, felt upset, got help and tried again a new way. Different: Sam built a block tower inside, Bo made a paper boat outside in the rain; Sam got help from a cousin, Bo from Grandma.",
+      "ifNotYet": "Revisit g1-r01-l07. Use both and but sentences to compare two characters from stories you know. Then redo this standard's items on a new day.",
+      "standards": ["RL.1.9"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r01-l07"]
+    },
+    {
+      "id": "g1-r01-check-18",
+      "prompt": "Ask your child to read the last two paragraphs of Bo and the Paper Boat aloud, from 'Grandma handed me' to the end.",
+      "lookFor": "Reads the part with your help on no more than a few words, and the reading makes sense.",
+      "ifNotYet": "Revisit g1-r01-l01. Take turns reading paragraphs of a short story every day this week. Then redo this standard's items on a new day.",
+      "standards": ["RL.1.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g1-r01-l01", "g1-r01-l04"]
+    },
+    {
+      "id": "g1-r01-check-m1",
+      "prompt": "Ask: 'Retell Bo's story the way Grandma would tell it. Start with I.'",
+      "lookFor": "A retell in order, told as Grandma: 'I helped Bo fold a paper boat. It sank on some leaves, so I showed Bo how to make a stronger one.' Watch for: does your child keep the key events and switch who the I is?",
+      "ifNotYet": "Revisit g1-r01-l03 and g1-r01-l05. Play Sock puppet tellers with a story you know: retell it, then retell it again as a different character. Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["RL.1.2", "RL.1.6"],
+      "lessons": ["g1-r01-l03", "g1-r01-l05"]
+    },
+    {
+      "id": "g1-r01-check-m2",
+      "prompt": "Ask: 'How did Bo feel when the boat sank, and how did Bo feel at the end? What words show each feeling? What does that tell you about Bo?'",
+      "lookFor": "Sad at first ('cried', 'eyes stung with tears'), then happy or proud at the end ('cheered so loud'), and a describing word for Bo, such as 'Bo doesn't give up.'",
+      "ifNotYet": "Revisit g1-r01-l02 and g1-r01-l04. With each read-aloud, find one feeling word at the start and one at the end, and ask what the character is like. Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["RL.1.4", "RL.1.3"],
+      "lessons": ["g1-r01-l02", "g1-r01-l04", "g1-r01-l07"]
+    }
+  ]
+}

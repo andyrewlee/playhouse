@@ -1,0 +1,292 @@
+{
+  "id": "g6-s04-l04",
+  "order": 4,
+  "title": "Heat, mass and temperature",
+  "strand": "science",
+  "domain": "Science",
+  "standards": [
+    "MS-PS3-4"
+  ],
+  "objective": "Your child mixes warm and cool water in equal and unequal amounts and compares warm steel with warm water. They plan their own test and explain that a change in temperature depends on the energy added, the mass and the kind of matter.",
+  "objectiveChild": "I can plan a test to show how the amount and kind of matter change how much something warms up.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "3 foam cups or mugs",
+    "A measuring cup or a kitchen scale",
+    "A kitchen thermometer",
+    "Warm tap water at about 45 °C and cool tap water",
+    "About 200 grams of clean steel bolts, nails or spoons, tied with string",
+    "A metal spoon and a wooden spoon",
+    "4 small jars, sand, oil and coins",
+    "Dried beans"
+  ],
+  "vocabulary": [
+    {
+      "word": "temperature",
+      "meaning": "How fast the particles in something are moving, on average."
+    },
+    {
+      "word": "heat",
+      "meaning": "Energy that is moving from something warmer to something cooler."
+    },
+    {
+      "word": "average",
+      "meaning": "The middle value when everything is shared out evenly."
+    },
+    {
+      "word": "mass",
+      "meaning": "How much matter is in something."
+    },
+    {
+      "word": "investigation",
+      "meaning": "A planned test that answers a question."
+    }
+  ],
+  "prerequisites": [
+    "g6-s04-l03",
+    "g6-s01-l02"
+  ],
+  "checks": [
+    {
+      "id": "g6-s04-l04-c1",
+      "prompt": "Say: 'I pour a cup of water at 60 °C into three cups of water at 20 °C. About what temperature will it be? Why isn't it 40?'",
+      "lookFor": "About 30 °C. There is three times as much cool water, so the energy is shared among more particles.",
+      "ifNotYet": "Share 12 beans among 2 cups, then 4 cups. Then predict a real mix at the sink each day and check it.",
+      "standards": [
+        "MS-PS3-4"
+      ],
+      "milestone": "Plans tests of how energy, mass and kind of matter affect temperature change."
+    },
+    {
+      "id": "g6-s04-l04-c2",
+      "prompt": "Say: 'Plan a test: does oil or water warm up faster? I'll do just what you say.'",
+      "lookFor": "Same mass, same container, same heat for the same time and the same starting temperature. Measures the temperature change of each, more than once.",
+      "ifNotYet": "Give your child a plan with one mistake in it and let them catch it. Then ask them to write their own.",
+      "standards": [
+        "MS-PS3-4"
+      ],
+      "milestone": "Plans tests of how energy, mass and kind of matter affect temperature change."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g6-s04-l04.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Heat, mass and temperature",
+        "instructions_parent": "Calculators are fine. In 6, look for everything that is unfair about the test, and a plan that fixes it. In 7, check both the number of dots and the length of the arrows.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "What is the difference between heat and temperature?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Equal amounts of water at 60 °C and 20 °C are mixed. What temperature would you expect?",
+            "answer": "box",
+            "work": 0.4
+          },
+          {
+            "type": "problem",
+            "text": "A cup of water at 80 °C is poured into a full bathtub at 20 °C. Will the bathtub end up near 20, 50 or 80 °C? Why?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "The same burner heats two pots for 3 minutes. Pot A has 1 liter of water, and pot B has 3 liters. Pot A warms by 30 °C. About how much does pot B warm?",
+            "answer": "box",
+            "work": 0.6
+          },
+          {
+            "type": "problem",
+            "text": "Equal masses of water, sand and iron all take in the same energy. The water warms by 2 °C. Put the three in order, from the one that warms least to the one that warms most.",
+            "answer": "lines",
+            "lines": 1
+          },
+          {
+            "type": "problem",
+            "text": "Kofi tests whether salt water heats faster than plain water. He uses 200 grams of salt water in a black pot and 300 grams of plain water in a silver one. List what's wrong and write a better plan.",
+            "answer": "lines",
+            "lines": 4
+          },
+          {
+            "type": "problem",
+            "text": "Draw two cups with the same temperature, one large and one small. Use dots and arrows for the particles and their speed. Which cup has more energy? How does your drawing show it?",
+            "answer": "space",
+            "space": 2
+          },
+          {
+            "type": "problem",
+            "text": "An astronaut's camp on the Moon needs something to store the day's warmth for the night. Would you choose 100 kilograms of water or 100 kilograms of iron? Explain, and give one problem with your choice.",
+            "answer": "lines",
+            "lines": 4
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {
+        "type": "show",
+        "say": "How much something warms up depends on three things.",
+        "show": [
+          {
+            "text": "how much energy"
+          },
+          {
+            "text": "how much matter"
+          },
+          {
+            "text": "what kind of matter"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You mix equal amounts of water at 50 and 10 degrees. What do you get?",
+        "options": [
+          {
+            "text": "About 30 degrees"
+          },
+          {
+            "text": "About 60 degrees"
+          },
+          {
+            "text": "About 10 degrees"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Could mixing make it hotter than the hot one?",
+          "Equal amounts meet halfway."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The same heat goes into a cup and a bucket of water. Which gets warmer?",
+        "options": [
+          {
+            "text": "The bucket"
+          },
+          {
+            "text": "They are the same"
+          },
+          {
+            "text": "The cup"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Which has fewer particles to share the energy?",
+          "Less matter means a bigger change."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A metal spoon and a wooden spoon have been in the drawer all day. Which one is colder?",
+        "options": [
+          {
+            "text": "The metal one"
+          },
+          {
+            "text": "They are the same temperature"
+          },
+          {
+            "text": "The wooden one"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "What did the thermometer say?",
+          "Metal feels colder because it takes heat from your hand faster."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Water and iron, the same mass, get the same energy. Which warms up more?",
+        "options": [
+          {
+            "text": "Water"
+          },
+          {
+            "text": "Iron"
+          },
+          {
+            "text": "Neither"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Which one is stubborn?",
+          "Water needs about 9 times as much energy for each degree."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "You're testing if the amount of water changes how fast it warms. Change it or keep it the same?",
+        "bins": [
+          {
+            "text": "Change"
+          },
+          {
+            "text": "Keep the same"
+          }
+        ],
+        "items": [
+          {
+            "text": "the amount of water",
+            "bin": 0
+          },
+          {
+            "text": "the pot",
+            "bin": 1
+          },
+          {
+            "text": "the burner",
+            "bin": 1
+          },
+          {
+            "text": "the starting temperature",
+            "bin": 1
+          }
+        ],
+        "hints": [
+          "What is the question about?",
+          "Everything else has to stay the same."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why does a town by the sea have a milder winter?",
+        "options": [
+          {
+            "text": "The sea makes its own heat"
+          },
+          {
+            "text": "Salt is warm"
+          },
+          {
+            "text": "The sea stored energy all summer and gives it back slowly"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Which cools more slowly, the sea or the land?",
+          "Water takes in a lot of energy and is slow to give it up."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You can tell heat from temperature!",
+        "offscreen": "At bath time, guess the temperature before and after you add cold water."
+      }
+    ]
+  }
+}

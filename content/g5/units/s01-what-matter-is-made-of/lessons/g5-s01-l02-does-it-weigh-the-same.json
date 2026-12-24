@@ -1,0 +1,187 @@
+{
+  "id": "g5-s01-l02",
+  "order": 2,
+  "title": "Does it weigh the same?",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["5-PS1-2"],
+  "objective": "Your child weighs salt and water before and after dissolving, and ice before and after melting, and graphs the results. They explain that the total weight stays the same when nothing gets in or out.",
+  "objectiveChild": "I can measure and graph to show that weight stays the same when things melt, dissolve or mix.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "A kitchen scale that shows grams",
+    "A cup, a spoon and a small paper cup",
+    "Salt, about 20 grams",
+    "4 or 5 ice cubes",
+    "A zip bag with a good seal",
+    "A bowl of warm tap water and a dry towel",
+    "Graph paper, a ruler and a pencil",
+    "Dried pasta or beans, a big bowl and a die"
+  ],
+  "vocabulary": [
+    { "word": "dissolve", "meaning": "To spread out in a liquid as particles too small to see." },
+    {
+      "word": "conservation of matter",
+      "meaning": "The rule that matter isn't made or destroyed when it changes. It can only move or join up differently."
+    },
+    { "word": "total", "meaning": "Everything added together." },
+    { "word": "oxygen", "meaning": "The part of the air that things join with when they burn or rust." }
+  ],
+  "prerequisites": ["g5-s01-l01"],
+  "checks": [
+    {
+      "id": "g5-s01-l02-c1",
+      "prompt": "Weigh a cup of water and 10 grams of salt together. Say: 'I'm going to stir in the salt. What will the scale say then? How do you know?'",
+      "lookFor": "The same number, because all the salt is still in the cup and nothing got in or out.",
+      "ifNotYet": "Weigh 10 building bricks as a tower and then as a pile. Ask 'What changed? What didn't?' Then go back to the salt.",
+      "standards": ["5-PS1-2"],
+      "milestone": "Shows with numbers that total weight stays the same."
+    },
+    {
+      "id": "g5-s01-l02-c2",
+      "prompt": "Say: 'A sealed bag of ice weighs 130 grams. Draw a bar graph that shows its weight before and after it melts. Then tell me what would have to happen for the second bar to be shorter.'",
+      "lookFor": "Two equal bars at 130 with even steps and labels, and the idea that water would have to leak or escape.",
+      "ifNotYet": "Melt one ice cube in a sealed bag together, weigh it both ways, and graph the real numbers on squared paper.",
+      "standards": ["5-PS1-2"],
+      "milestone": "Shows with numbers that total weight stays the same."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-s01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Does it weigh the same?",
+        "instructions_parent": "Your child works without the graph from Day 1. In question 4, look for even steps up the side, labels, and bars that match the numbers.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "You stir 15 grams of sugar into 200 grams of water, and nothing spills. What does the sugar water weigh?",
+            "answer": "lines",
+            "lines": 1
+          },
+          {
+            "type": "problem",
+            "text": "A sealed bag with an ice pop in it weighs 85 grams. The pop melts. What does the bag weigh now? How do you know?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Why is it important to put the spoon on the scale both before and after?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Draw a bar graph of these weights: juice before freezing 120 grams, juice after freezing 120 grams, soup before cooling 300 grams, soup after cooling 300 grams.",
+            "answer": "lines",
+            "lines": 1,
+            "visual": { "kind": "grid", "rows": 8, "cols": 16, "cell": 0.3 }
+          },
+          {
+            "type": "problem",
+            "text": "Lavoisier heated tin in the open air and it got heavier. What had been added to it?",
+            "answer": "lines",
+            "lines": 1
+          },
+          {
+            "type": "problem",
+            "text": "A log burns and leaves a small pile of ash. Kai says, \"Most of the wood was destroyed.\" What would you tell Kai?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Use particles to explain why salt still has weight after it dissolves.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "A pot of soup weighed 900 grams. After it simmered for an hour with no lid, it weighed 780 grams. How much was lost, and where is it?",
+            "answer": "lines",
+            "lines": 2
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "When something changes, does its weight change too? Think like a scientist with a scale.",
+        "show": [{"text": "before"}, {"text": "after"}]
+      },
+      {
+        "type": "choose",
+        "say": "You stir 10 grams of sugar into 100 grams of water. What does the mix weigh?",
+        "options": [{"text": "100 grams"}, {"text": "105 grams"}, {"text": "110 grams"}],
+        "answer": 2,
+        "hints": ["Did any sugar leave the cup?", "All the water and all the sugar are still there. Add them."]
+      },
+      {
+        "type": "choose",
+        "say": "Ice melts inside a sealed bag. What happens to the weight?",
+        "options": [{"text": "It goes up"}, {"text": "It goes down"}, {"text": "It stays the same"}],
+        "answer": 2,
+        "hints": ["Could anything get in or out of the bag?", "Melting only lets the same particles slide around."]
+      },
+      {
+        "type": "sort",
+        "say": "Will the reading on the scale change?",
+        "bins": [{"text": "Same weight"}, {"text": "Weight changes"}],
+        "items": [
+          { "text": "clay is squashed flat", "bin": 0 },
+          { "text": "soup boils with no lid", "bin": 1 },
+          { "text": "juice freezes in a sealed bottle", "bin": 0 },
+          { "text": "a sponge dries out", "bin": 1 }
+        ],
+        "hints": ["Did anything leave or get in?", "Steam and drying water go off into the air, so the scale loses them."]
+      },
+      {
+        "type": "choose",
+        "say": "Tin heated in open air got heavier. Why?",
+        "options": [
+          { "text": "Heat has weight" },
+          { "text": "Part of the air joined with it" },
+          { "text": "The scale was wrong every time" }
+        ],
+        "answer": 1,
+        "hints": ["What was all around the tin?", "Oxygen from the air joined with the metal and added its weight."]
+      },
+      {
+        "type": "choose",
+        "say": "A log burns to a little ash. Where is the rest of the wood?",
+        "options": [
+          { "text": "It was destroyed" },
+          { "text": "It went off as gas and smoke" },
+          { "text": "It is squeezed into the ash" }
+        ],
+        "answer": 1,
+        "hints": ["What did you see going up the chimney?", "Matter isn't destroyed. Most of it left as gas."]
+      },
+      {
+        "type": "choose",
+        "say": "The scale says 2 grams less than before. What is the best first question?",
+        "options": [
+          { "text": "What got out, or wasn't weighed?" },
+          { "text": "Which part was destroyed?" },
+          { "text": "Is the rule wrong?" }
+        ],
+        "answer": 0,
+        "hints": [
+          "Do scientists first think that matter vanished?",
+          "Look for a drip, a spoon that was left off, or gas that got away."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You keep track of every gram!",
+        "offscreen": "Weigh a slice of bread, tear it into tiny bits, and weigh all the bits. What do you expect?"
+      }
+    ]
+  }
+}

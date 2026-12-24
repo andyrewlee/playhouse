@@ -1,0 +1,165 @@
+{
+  "id": "g4-m04-l04",
+  "order": 4,
+  "title": "Subtract across zeros",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NBT.B.4", "MP8"],
+  "objective": "Your child subtracts from numbers with zeros in them, such as 4,000 - 1,265 and 600,205 - 138,467, with the standard algorithm. They regroup across several zeros at once by renaming the number (4,000 as 3 thousands, 9 hundreds, 9 tens and 10 ones), and notice the repeated pattern of 9s that this makes.",
+  "objectiveChild": "I can subtract from numbers with zeros by regrouping across the zeros.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Play bills from lesson 3",
+    "Grid paper",
+    "A pencil",
+    "Colored pencils",
+    "A scrap of paper",
+    "Index cards",
+    "A die",
+    "A sheet of paper"
+  ],
+  "vocabulary": [
+    {"word": "regroup across zeros", "meaning": "Break 1 from the first place to the left that isn't zero, and pass it down through the zero places until it reaches the place that needs it."},
+    {"word": "rename", "meaning": "Write the same number in a different way, such as 4,000 as 3 thousands, 9 hundreds, 9 tens and 10 ones."},
+    {"word": "difference", "meaning": "The answer when you subtract."}
+  ],
+  "prerequisites": ["g4-m04-l03"],
+  "checks": [
+    {
+      "id": "g4-m04-l04-c1",
+      "prompt": "Say: 'Subtract 8,000 - 3,457. Show me how you renamed 8,000.'",
+      "lookFor": "4,543, with 8,000 renamed as 7 thousands, 9 hundreds, 9 tens and 10 ones (the 8 crossed out to 7, each 0 crossed out to 9, and 10 in the ones).",
+      "ifNotYet": "Build 8,000 with 8 thousand disks. Trade 1 thousand for 10 hundreds, 1 hundred for 10 tens and 1 ten for 10 ones, writing each trade. Count what's left in each place: 7, 9, 9 and 10. Rename one round number this way each day for a week, then try again.",
+      "standards": ["4.NBT.B.4", "MP8"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g4-m04-l04-c2",
+      "prompt": "Say: 'Subtract 400,060 - 123,485.'",
+      "lookFor": "276,575. The ones regroup from the 6 tens. The tens need to regroup across the zeros in the hundreds, thousands and ten thousands, from the 4 hundred thousands.",
+      "ifNotYet": "Practice problems with only one group of zeros (such as 7,003 - 2,456) for a few days, then problems with zeros in two different places. Have your child say 'Which place can lend?' before each regrouping.",
+      "standards": ["4.NBT.B.4", "MP8"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m04-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Subtract across zeros",
+        "instructions_parent": "Your child subtracts each problem in columns, renaming the top number when there are zeros. For the story problems they write the columns in the work space and the answer, with its label, on the line.",
+        "items": [
+          {"type": "problem", "text": "A craft store had 5,000 stickers and sold 2,346 of them. How many stickers are left?", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "vertical", "numbers": ["6,040", "1,725"], "op": "-"},
+          {"type": "vertical", "numbers": ["8,004", "3,267"], "op": "-"},
+          {"type": "problem", "text": "A charity bike ride wants to raise 20,000 dollars. The riders have raised 7,384 dollars so far. How much more do they need?", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "vertical", "numbers": ["40,300", "18,526"], "op": "-"},
+          {"type": "vertical", "numbers": ["70,005", "26,348"], "op": "-"},
+          {"type": "problem", "text": "A puzzle game ends at 300,000 points. Mei has 145,672 points. How many more points until the end?", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "vertical", "numbers": ["805,020", "367,458"], "op": "-"},
+          {"type": "problem", "text": "A science museum is waiting for its 1,000,000th visitor. So far 482,615 visitors have come. How many more visitors until the millionth one?", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "problem", "text": "Yusuf says 6,000 - 2,748 = 4,748. Is Yusuf right? Fix it.", "answer": "lines", "lines": 2, "work": 0.9}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {
+        "type": "show",
+        "say": "When the places to the left are zeros, go to the first place that isn't zero and regroup across the zeros. 4,000 becomes 3 thousands, 9 hundreds, 9 tens and 10 ones.",
+        "show": [{"text": "4,000"}, {"text": "="}, {"text": "3,000 + 900 + 90 + 10"}]
+      },
+      {
+        "type": "choose",
+        "say": "You need ones to subtract from 5,000. Which is the same as 5,000, ready to subtract?",
+        "options": [{"text": "4 thousands, 9 hundreds, 9 tens, 10 ones"}, {"text": "4 thousands, 10 hundreds, 10 tens, 10 ones"}, {"text": "5 thousands, 9 hundreds, 9 tens, 9 ones"}],
+        "answer": 0,
+        "hints": [
+          "The hundreds and tens are zero, so they can't lend yet. Which place do you break first?",
+          "Break 1 thousand into 10 hundreds. Then break 1 of those hundreds into 10 tens, and 1 of those tens into 10 ones. What is left in each place?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Subtract. Regroup across the zeros first.",
+        "a": 4000,
+        "b": 1265,
+        "op": "-",
+        "options": [2735, 3265, 2845],
+        "answer": 2735,
+        "hints": [
+          "Rename the top number as 3 thousands, 9 hundreds, 9 tens and 10 ones. What is 10 ones take away 5 ones?",
+          "Now the tens: 9 take away 6. The hundreds: 9 take away 2. The thousands: 3 take away 1."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Subtract. The zeros are in the middle this time.",
+        "a": 7003,
+        "b": 2456,
+        "op": "-",
+        "options": [4547, 5453, 4657],
+        "answer": 4547,
+        "hints": [
+          "You need more ones. The tens and hundreds are zero. Which place can lend?",
+          "Rename the top number as 6 thousands, 9 hundreds, 9 tens and 13 ones. Now subtract each place."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Subtract. Regroup across all the zeros.",
+        "a": 30000,
+        "b": 14572,
+        "op": "-",
+        "options": [15428, 24572, 16428],
+        "answer": 15428,
+        "hints": [
+          "Rename the top number: 2 ten thousands, then 9 thousands, 9 hundreds, 9 tens and 10 ones.",
+          "Ones: 10 take away 2. Tens: 9 take away 7. Keep going left. In the ten thousands, how many are left after lending?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Subtract. There are zeros in different places, so you will regroup across zeros more than once.",
+        "a": 600205,
+        "b": 138467,
+        "op": "-",
+        "options": [461738, 538262, 462738],
+        "answer": 461738,
+        "hints": [
+          "Ones: 5 take away 7. The tens are zero, so regroup from the hundreds. What are the hundreds, tens and ones now?",
+          "Later, the hundreds need to regroup too. The thousands and ten thousands are zero, so regroup from the hundred thousands. How many hundred thousands are left?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A shortcut: 10,000 - 3,857 is 1 more than 9,999 - 3,857. What is 9,999 - 3,857?",
+        "options": [{"text": "6,143"}, {"text": "6,142"}, {"text": "7,142"}],
+        "answer": 1,
+        "hints": [
+          "Every top digit is 9, so no place needs to regroup. What is 9 take away 7 in the ones?",
+          "Subtract each place: 9 take away 7, 9 take away 5, 9 take away 8, 9 take away 3."
+        ],
+        "praise": "No regrouping needed. Now add 1 and you have 10,000 - 3,857."
+      },
+      {
+        "type": "choose",
+        "say": "What is 1,000,000 - 356,218?",
+        "options": [{"text": "743,782"}, {"text": "653,882"}, {"text": "643,782"}],
+        "answer": 2,
+        "hints": [
+          "Rename 1,000,000 as 9 hundred thousands, 9 ten thousands, 9 thousands, 9 hundreds, 9 tens and 10 ones.",
+          "Or use the shortcut: find 999,999 - 356,218 with no regrouping, then add 1."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You regrouped across zeros and found the pattern of nines.",
+        "offscreen": "Ask your grown-up how much change you would get from 10,000 if something cost 2,468. Use the 9,999 shortcut, then check by adding."
+      }
+    ]
+  }
+}

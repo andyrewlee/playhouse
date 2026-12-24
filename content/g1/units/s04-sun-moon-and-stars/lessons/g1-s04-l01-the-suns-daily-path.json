@@ -1,0 +1,117 @@
+{
+  "id": "g1-s04-l01",
+  "order": 1,
+  "title": "The sun's daily path",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["1-ESS1-1"],
+  "objective": "Your child traces their shadow in the morning, at midday and in the late afternoon and finds the pattern: long, short, long. They use it to describe the sun's path from east to west and to predict where the sun and shadows will be tomorrow.",
+  "objectiveChild": "I can tell where the sun will be next by looking at shadows.",
+  "durationMin": 22,
+  "sessions": 3,
+  "materials": [
+    "Chalk, or a stick and some stones",
+    "A sunny place to stand",
+    "A tape measure",
+    "A flashlight",
+    "A cup",
+    "6 stones or coins",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "shadow", "meaning": "A dark place where something blocks the light." },
+    { "word": "east", "meaning": "The side of the sky where the sun comes up." },
+    { "word": "west", "meaning": "The side of the sky where the sun goes down." },
+    { "word": "pattern", "meaning": "Something that goes the same way again and again." },
+    { "word": "predict", "meaning": "To say what you think will happen next." }
+  ],
+  "prerequisites": ["g1-s01-l04", "k3-s02-l03"],
+  "checks": [
+    {
+      "id": "g1-s04-l01-c1",
+      "prompt": "On a sunny morning, stand outdoors together. Say: 'Don't look up. Where is the sun, and how do you know? Where will your shadow be at the end of the day?'",
+      "lookFor": "Points to the side away from the shadow. Says that the shadow will be on the other side later.",
+      "ifNotYet": "Trace a shadow in the morning and in the evening for two days. Each time put a stone down first as a guess.",
+      "standards": ["1-ESS1-1"],
+      "milestone": "Describes the sun's daily path and predicts it from the pattern."
+    },
+    {
+      "id": "g1-s04-l01-c2",
+      "prompt": "Say: 'I traced a shadow at breakfast, at lunch and at supper, and I mixed up the papers. One is short and two are long. Which is which? Can you be sure about all of them?'",
+      "lookFor": "The short one is lunch, when the sun is high. The two long ones are breakfast and supper, and you need to know which way they pointed.",
+      "ifNotYet": "Act it out with a flashlight and a cup: low on one side, high, low on the other side. Look at the shadow each time.",
+      "standards": ["1-ESS1-1"],
+      "milestone": "Describes the sun's daily path and predicts it from the pattern."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-s04-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The sun's daily path",
+        "instructions_parent": "Read each question aloud. In 4, ask your child why the shadow goes where they drew it, and why it is that long.",
+        "items": [
+          { "type": "choice", "text": "When is your shadow long?", "choices": ["early in the morning", "in the middle of the day"] },
+          { "type": "problem", "text": "The sun is behind you. Where is your shadow?", "answer": "lines", "lines": 1 },
+          { "type": "choice", "text": "Where does the sun come up?", "choices": ["in the east", "in the west", "straight over your head"] },
+          { "type": "problem", "text": "Draw a tree with the sun low on one side. Now draw the tree's shadow.", "answer": "space", "space": 1.6 },
+          { "type": "problem", "text": "Dana traced her shadow three times in one day. One tracing was very short. What time of day was it?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "It's a sunny morning, and you want to have a picnic in the shade of a wall at the end of the day. Will the shade be in the same place then? Why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What will the sun do tomorrow? How can you be so sure?", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "The sun makes the same trip each day. Never look right at it. Your shadow can tell you where it is!", "show": [{ "picture": "sun" }, { "picture": "tree" }] },
+      {
+        "type": "order",
+        "say": "What does the sun do in a day? Put it in order.",
+        "items": [{ "text": "It comes up in the east." }, { "text": "It is high in the sky." }, { "text": "It goes down in the west." }],
+        "hints": ["What does the sun do when you wake up?", "When is it high, at lunch or at bedtime?"]
+      },
+      {
+        "type": "choose",
+        "say": "The sun is low in the sky. What is your shadow like?",
+        "options": [{ "text": "long" }, { "text": "short" }, { "text": "gone" }],
+        "answer": 0,
+        "hints": ["Think of a flashlight held low by a cup.", "Early and late in the day, do you look like a giant?"]
+      },
+      {
+        "type": "choose",
+        "say": "Your shadow is right in front of you. Where is the sun?",
+        "options": [{ "text": "in front of me" }, { "text": "under me" }, { "text": "behind me" }],
+        "answer": 2,
+        "hints": ["Your body blocks the light. Which side is the light coming from?", "A shadow is always on the side away from the sun."]
+      },
+      {
+        "type": "choose",
+        "say": "When is your shadow the shortest?",
+        "options": [{ "text": "just after sunrise" }, { "text": "in the middle of the day" }, { "text": "just before sunset" }],
+        "answer": 1,
+        "hints": ["When is the sun the highest?", "A high sun makes a short shadow."]
+      },
+      {
+        "type": "sort",
+        "say": "Is it a long shadow or a short shadow?",
+        "bins": [{ "text": "Long" }, { "text": "Short" }],
+        "items": [
+          { "text": "early morning", "bin": 0 },
+          { "text": "one o'clock in summer", "bin": 1 },
+          { "text": "just before sunset", "bin": 0 }
+        ],
+        "hints": ["Is the sun high or low at that time?", "Low sun, long shadow."]
+      },
+      {
+        "type": "choose",
+        "say": "Today the sun came up on the east side. Where will it come up tomorrow?",
+        "options": [{ "text": "on the west side" }, { "text": "on the east side" }, { "text": "No one can know." }],
+        "answer": 1,
+        "hints": ["Does the sun do the same thing each day?", "It is a pattern, so you can predict it."]
+      },
+      { "type": "done", "say": "You can follow the sun with your shadow!", "offscreen": "Stand in one spot in the morning and at lunch. How did your shadow change?" }
+    ]
+  }
+}

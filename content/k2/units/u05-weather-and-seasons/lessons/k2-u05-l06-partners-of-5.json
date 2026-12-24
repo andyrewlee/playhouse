@@ -1,0 +1,141 @@
+{
+  "id": "k2-u05-l06",
+  "order": 6,
+  "title": "Partners of 5",
+  "strand": "math",
+  "domain": "operations",
+  "standards": ["K.OA.A.3"],
+  "skills": ["oa-decompose"],
+  "foundations": ["ELOF P-MATH 6", "CA PLF Number Sense 2.3"],
+  "objective": "I can break 5 into two parts, like 3 and 2, and put them back together to make 5.",
+  "objectiveChild": "I can break 5 into two parts, like 3 and 2, and put them back together to make 5.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "5 two-color counters (or 5 coins or beans with one side marked)",
+    "a cup",
+    "part-whole mat",
+    "five frame",
+    "crayons (red and yellow)",
+    "a dish towel or tray",
+    "5 cotton balls (Day 2)",
+    "2 small bowls or hats (Day 2)"
+  ],
+  "manipulatives": ["part-whole-mat", "counters", "five-frame", "dot-cards"],
+  "vocabulary": [
+    "partners",
+    "part",
+    "whole",
+    "make",
+    "and",
+    "all together",
+    "hiding",
+    "missing",
+    "five",
+    "zero",
+    "the same total"
+  ],
+  "review": ["k2-u05-l05", "k2-u03-l05", "k2-u01-l06"],
+  "checks": [
+    {
+      "id": "k2-u05-l06-check",
+      "prompt": "During shake and spill or the snowball hide, notice: does your child say pairs that make 5? Can they find a hidden part?",
+      "lookFor": "says at least 3 different pairs (like 4 and 1, 3 and 2, 5 and 0) and finds the hidden part for 4 of 5 tries, with or without fingers.",
+      "ifNotYet": "Almost: says pairs only after counting each part, or finds the hidden part only with fingers. That's on track; keep playing.\nNot yet: can't say the two parts or loses track of the whole. Go back to partners of 3 and 4 on the five frame.",
+      "standards": ["K.OA.A.3"],
+      "ifEasy": "Find them all. \"How many different ways can we make 5?\" Make a list with colored dots: 5-0, 4-1, 3-2, 2-3, 1-4, 0-5. Notice the \"flip\" pairs (3 and 2, 2 and 3).",
+      "milestone": "Shows and says at least 3 different partner pairs for 5 (for example 4 and 1, 3 and 2, 5 and 0) with counters or fingers, and tells the missing partner when shown one part, for 4 of 5 tries, on 2 different days, in 2 formats."
+    }
+  ],
+  "printablePdfs": ["printables/u05/k2-u05-l06.pdf"],
+  "printableSpec": {
+    "page_title": "Partners of 5",
+    "instructions_for_parent": "Read each line aloud. In the frames, your child draws more dots to fill the frame, then says the partners (for example '4 and 1 make 5'). In the dot cards, they say how many more make 5 and show it with fingers. Finish with one shake and spill, drawn in red and yellow.",
+    "sections": [
+      {
+        "type": "ten_frame",
+        "prompt": "Each frame needs 5. Draw dots to fill it. Say the partners: 4 and 1 make 5.",
+        "frames": [
+          {"filled": 4, "size": 5},
+          {"filled": 3, "size": 5},
+          {"filled": 2, "size": 5},
+          {"filled": 1, "size": 5}
+        ]
+      },
+      {
+        "type": "dot_card_row",
+        "prompt": "How many more make 5? Show it with your fingers.",
+        "cards": [3, 1, 4, 2]
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Shake and spill 5 counters. Draw them here. Color some red and some yellow. Tell your grown-up the partners.",
+        "lines": 0
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Five can be split into two parts. 3 and 2 make 5. They are partners of 5!",
+        "show": {"dots": 5}
+      },
+      {
+        "type": "build",
+        "say": "Put 5 snowflakes in the five frame. Fill it up.",
+        "target": 5,
+        "container": "five-frame",
+        "item": "snowflake"
+      },
+      {
+        "type": "flash",
+        "say": "Quick look! How many dots?",
+        "dots": 5,
+        "layout": "dice",
+        "flashMs": 2000,
+        "options": [5, 3],
+        "answer": 5
+      },
+      {
+        "type": "choose",
+        "say": "4 are in the frame. How many more make 5?",
+        "options": [{"dots": 1}, {"dots": 3}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "3 counters are red. How many yellow ones make 5?",
+        "options": [{"numeral": "2"}, {"numeral": "4"}],
+        "answer": 0
+      },
+      {
+        "type": "say-aloud",
+        "say": "There are 5 snowballs. 1 is in this hat. The rest are in the other hat."
+      },
+      {
+        "type": "choose",
+        "say": "How many are in the other hat?",
+        "options": [{"numeral": "3"}, {"numeral": "4"}, {"numeral": "5"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "All 5 are red. How many are yellow?",
+        "options": [{"numeral": "5"}, {"numeral": "1"}, {"numeral": "0"}],
+        "answer": 2
+      },
+      {
+        "type": "choose",
+        "say": "2 and 3 are partners. How many all together?",
+        "options": [{"dots": 4}, {"dots": 5}, {"dots": 6}],
+        "answer": 1
+      },
+      {
+        "type": "done",
+        "say": "You found the partners of 5. Now go shake and spill with your grown-up."
+      }
+    ]
+  }
+}

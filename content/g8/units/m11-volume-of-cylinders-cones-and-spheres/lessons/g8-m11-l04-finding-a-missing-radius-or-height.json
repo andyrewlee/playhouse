@@ -1,0 +1,142 @@
+{
+  "id": "g8-m11-l04",
+  "order": 4,
+  "title": "Finding a missing radius or height",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.G.C.9", "MP2"],
+  "objective": "Your child works backward from a volume. They write the volume formula with the known numbers, solve it for a missing height, use a square root to find a missing radius of a cylinder or cone and a cube root to find the radius of a sphere, and work from volumes given as decimals by dividing by 3.14 first. They also reason about scale: doubling a radius makes a cylinder or cone 4 times as big and a sphere 8 times as big.",
+  "objectiveChild": "I can work backward from the volume of a cylinder, cone or sphere to find a missing height or radius, and predict how the volume changes when the size changes.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Index cards",
+    "A drinking glass with straight sides and a flat bottom",
+    "A measuring jug marked in milliliters",
+    "Water",
+    "8 sugar cubes or LEGO bricks of one size",
+    "A ruler marked in centimeters",
+    "Paper and a pencil",
+    "A calculator"
+  ],
+  "vocabulary": [
+    {"word": "solve for", "meaning": "Find the value of one letter in a formula when you know all the others."},
+    {"word": "square root", "meaning": "The number that times itself makes a given number. The square root of 49 is 7."},
+    {"word": "cube root", "meaning": "The number that times itself three times makes a given number. The cube root of 64 is 4."},
+    {"word": "scale factor", "meaning": "The number every length is multiplied by to make a bigger or smaller copy of a shape."},
+    {"word": "inverse operation", "meaning": "An operation that undoes another, such as dividing to undo multiplying."}
+  ],
+  "prerequisites": ["g8-m11-l03", "g8-m11-l01"],
+  "checks": [
+    {
+      "id": "g8-m11-l04-c1",
+      "prompt": "Say: 'A cylindrical can holds 400π cubic cm and has a radius of 5 cm. How tall is it? Show the equation you solved.'",
+      "lookFor": "25π × h = 400π, so 25h = 400 and h = 16 cm. Your child writes the formula with the numbers in place before dividing, and checks: 25π × 16 = 400π.",
+      "ifNotYet": "Cover the h in V = πr²h with a sticky note and fill in every other number first. Ask 'What times 25 makes 400?' Do one missing height a day for a week, then ask again.",
+      "standards": ["8.G.C.9", "MP2"],
+      "milestone": "Both checks right on one day, with the equation written and the answer checked."
+    },
+    {
+      "id": "g8-m11-l04-c2",
+      "prompt": "Say: 'A ball holds 36π cubic inches. What is its radius? A second ball has twice that radius. How much does it hold?'",
+      "lookFor": "4/3 × r³ = 36, so r³ = 27 and r = 3 inches. Twice the radius is 6, and 4/3 × 216π = 288π, which is 8 times 36π.",
+      "ifNotYet": "Write the cubes 1, 8, 27, 64, 125 and 216 on a card. Undo the 4/3 by multiplying by 3/4 first, then look for the cube on the card. Do one sphere a day for a week, then ask again.",
+      "standards": ["8.G.C.9"],
+      "milestone": "Both checks right on one day, with the equation written and the answer checked."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m11-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Finding a missing radius or height",
+        "instructions_parent": "Your child writes the formula in the work space, fills in the numbers, solves, and checks by putting the answer back in.",
+        "items": [
+          {"type": "problem", "text": "Rahul's pencil cup holds 90π cubic cm and has a radius of 3 cm. How tall is it?", "answer": "box", "box_width": 1.8, "work": 0.7},
+          {"type": "problem", "text": "Aiyana's popcorn tin holds 160π cubic inches and is 10 in tall. What is its radius?", "answer": "box", "box_width": 1.8, "work": 0.7},
+          {"type": "problem", "text": "A cone holds 50π cubic cm and has a radius of 5 cm. How tall is it?", "answer": "box", "box_width": 1.8, "work": 0.7},
+          {"type": "problem", "text": "A cone holds 12π cubic m and is 4 m tall. What is its radius?", "answer": "box", "box_width": 1.8, "work": 0.7},
+          {"type": "problem", "text": "A sphere holds 288π cubic cm. What is its radius?", "answer": "box", "box_width": 1.8, "work": 0.7},
+          {"type": "problem", "text": "Kofi's softball holds about 33.49 cubic inches. Use 3.14 for π. What is its radius, to the nearest whole inch?", "answer": "box", "box_width": 1.8, "work": 0.7},
+          {"type": "problem", "text": "Mariam's big can of tomatoes holds 785 cubic cm and has a radius of 5 cm. Use 3.14 for π. How tall is it?", "answer": "box", "box_width": 1.8, "work": 0.7},
+          {"type": "problem", "text": "A cylindrical water tank holds 1,570 liters and has a radius of 0.5 m. How tall is it? (1 cubic meter is 1,000 liters.)", "answer": "box", "box_width": 1.8, "work": 0.7},
+          {"type": "problem", "text": "A cone holds 15π cubic cm. Its radius and height are both doubled. How much does the new cone hold?", "answer": "box", "box_width": 1.8, "work": 0.7},
+          {"type": "problem", "text": "A sphere holds 36π cubic cm. Its radius is tripled. How many times as big is the new sphere, and how much does it hold?", "answer": "box", "box_width": 1.8, "work": 0.7}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To work backward, put every number you know into the formula, then undo the steps to find the missing one.", "show": [{"text": "V = πr²h"}, {"text": "200π = π × 25 × h"}, {"text": "h = 8"}]},
+      {
+        "type": "equation",
+        "say": "A cylinder holds 360 cubic centimeters and its base area is 40 square centimeters. How tall is it, in centimeters?",
+        "a": 40,
+        "b": 9,
+        "op": "×",
+        "unknown": "b",
+        "options": [9, 320, 400],
+        "answer": 9,
+        "hints": [
+          "Volume is base area times height. What number times the base area makes the volume?",
+          "Divide the volume by the base area."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A cylinder holds 98π cubic units and has a radius of 7 units. How tall is it?",
+        "options": [{"text": "height 14 units"}, {"text": "height 7 units"}, {"text": "height 2 units"}],
+        "answer": 2,
+        "hints": [
+          "Write the formula with the numbers: π times 7 times 7 times h makes 98π. What is 7 times 7?",
+          "So 49 times h makes 98. Divide to find h."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A sphere holds 288π cubic units. What is its radius?",
+        "options": [{"text": "radius 216 units"}, {"text": "radius 6 units"}, {"text": "radius 12 units"}],
+        "answer": 1,
+        "hints": [
+          "4/3 times r cubed makes 288. Undo the 4/3 first: multiply 288 by 3/4.",
+          "r cubed is 216. What number times itself three times makes 216?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A cone holds 75π cubic units and has a radius of 5 units. How tall is it?",
+        "options": [{"text": "height 9 units"}, {"text": "height 3 units"}, {"text": "height 15 units"}],
+        "answer": 0,
+        "hints": [
+          "Write it out: one third times 25π times h makes 75π. Which part do you undo first?",
+          "Multiply 75 by 3 to undo the third. Then divide by 25."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "How many times as big does the volume get?",
+        "bins": [{"text": "2 times as big"}, {"text": "4 times as big"}, {"text": "8 times as big"}],
+        "items": [
+          {"text": "a cylinder with its height doubled", "bin": 0},
+          {"text": "a cone with its height doubled", "bin": 0},
+          {"text": "a cylinder with its radius doubled", "bin": 1},
+          {"text": "a cone with its radius doubled", "bin": 1},
+          {"text": "a sphere with its radius doubled", "bin": 2},
+          {"text": "a cylinder with its radius and height doubled", "bin": 2},
+          {"text": "a ball with its diameter doubled", "bin": 2}
+        ],
+        "hints": [
+          "Count how many times the doubled length appears in the formula. The radius appears twice in a cylinder.",
+          "Each doubled length multiplies the volume by 2. A sphere uses the radius three times: 2 × 2 × 2."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You worked backward from volumes to find heights and radii, and predicted how volume grows when a solid gets bigger.",
+        "offscreen": "Read the volume on a can or bottle label in milliliters, measure its radius, and work out how tall the liquid inside should be. Then measure to check."
+      }
+    ]
+  }
+}

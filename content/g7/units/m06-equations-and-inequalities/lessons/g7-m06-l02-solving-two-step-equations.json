@@ -1,0 +1,158 @@
+{
+  "id": "g7-m06-l02",
+  "order": 2,
+  "title": "Solving two-step equations",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.EE.B.4.a", "MP7"],
+  "objective": "Your child solves equations of the form px + q = r, such as 3x + 7 = 25, 2.5x + 4 = 19, (2/3)x − 5 = 7 and −4x + 9 = −11, where p, q and r can be positive or negative fractions, decimals or integers. They undo the operations in reverse order (first the adding or subtracting, then the multiplying), show the steps with a balance and a tape diagram, and check every solution by substitution.",
+  "objectiveChild": "I can solve an equation like px + q = r by undoing the steps in reverse order, and check my answer.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Four envelopes",
+    "About 40 paper clips or dry beans",
+    "Long paper strips",
+    "Index cards and a marker",
+    "Sticky notes",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "two-step equation", "meaning": "An equation that takes two steps to solve, such as 3x + 7 = 25: one to undo the adding and one to undo the multiplying."},
+    {"word": "coefficient", "meaning": "The number multiplied by the variable, such as 3 in 3x or −4 in −4x."},
+    {"word": "constant term", "meaning": "A number on its own, with no variable, such as 7 in 3x + 7."},
+    {"word": "inverse operations", "meaning": "Operations that undo each other: subtracting undoes adding, and dividing undoes multiplying."},
+    {"word": "solution", "meaning": "The value of the variable that makes the equation true."}
+  ],
+  "prerequisites": ["g7-m06-l01", "g6-m09-l04"],
+  "checks": [
+    {
+      "id": "g7-m06-l02-c1",
+      "prompt": "Say: 'Solve −3x + 5 = 23. Then check your answer by substitution.'",
+      "lookFor": "x = −6. Your child subtracts 5 from both sides (−3x = 18), divides both sides by −3 (x = −6) and checks: −3 × (−6) + 5 = 18 + 5 = 23.",
+      "ifNotYet": "Cover the −3x with a sticky note and ask 'What plus 5 makes 23?' Then lift the note: '−3 times what is 18?' Do one equation with a negative coefficient a day for a week.",
+      "standards": ["7.EE.B.4.a"],
+      "milestone": "All checks right on one day, each checked by substitution."
+    },
+    {
+      "id": "g7-m06-l02-c2",
+      "prompt": "Say: 'Solve (2/3)n − 4 = 6. Show it with a tape diagram or with equations.'",
+      "lookFor": "n = 15. Adding 4 to both sides gives (2/3)n = 10, so each third is 5 and the whole is 15. Check: 2/3 of 15 is 10, and 10 − 4 = 6.",
+      "ifNotYet": "Solve the first step alone ('What minus 4 is 6?'), then draw a bar in 3 equal parts with 2 parts labeled 10. Do one fraction equation a day for a week.",
+      "standards": ["7.EE.B.4.a"],
+      "milestone": "All checks right on one day, each checked by substitution."
+    },
+    {
+      "id": "g7-m06-l02-c3",
+      "prompt": "Say: 'Solve 1.2y + 3.6 = 9.6. Then solve it a second way and tell me which way you liked better.'",
+      "lookFor": "y = 5. One way: subtract 3.6 (1.2y = 6), then divide by 1.2 (y = 5). Another way: divide every term by 1.2 first (y + 3 = 8), then subtract 3. Both give 5, and 1.2 × 5 + 3.6 = 9.6.",
+      "ifNotYet": "Solve the usual way first. Then ask 'What is 3.6 ÷ 1.2? What is 9.6 ÷ 1.2?' and write y + 3 = 8 together. Try one equation both ways each day for a week.",
+      "standards": ["7.EE.B.4.a", "MP7"],
+      "milestone": "All checks right on one day, each checked by substitution."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m06-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Solving two-step equations",
+        "instructions_parent": "Before each equation, your child predicts whether the answer is positive or negative. They write each step in the work space, put the solution in the box, and check it by substituting it back into the equation.",
+        "items": [
+          {"type": "problem", "text": "Kenji buys 5 packs of stickers and an $8 sketchbook and pays $43. Solve 5x + 8 = 43 to find the price of one pack.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "3n − 11 = 16", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "A bus card costs $2.50 to set up plus $1.50 a ride. Nia was charged $13 in all. Solve 1.5y + 2.5 = 13 to find the number of rides.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "(3/4)k + 2 = 11", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "−6m + 4 = 34", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "0.2p − 1.4 = −3", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "A ribbon is cut in half, and 3/4 foot is trimmed off one half, leaving 2 feet. Solve (1/2)w − 3/4 = 2 to find the whole ribbon's length.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "−(2/5)t + 6 = −4", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "12 = 4 − 2x", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Lucía says that to solve 2x + 7 = 19 you divide both sides by 2 and get x + 7 = 9.5. Is Lucía right? Explain, then solve it.", "answer": "lines", "lines": 2, "work": 0.6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To solve 3x + 7 = 25, undo the steps in reverse order. Subtract 7 from both sides, then divide both sides by 3.", "show": [{"text": "3x + 7 = 25"}, {"text": "3x = 18"}, {"text": "x = 6"}]},
+      {
+        "type": "equation",
+        "say": "You solved part of an equation and now have 5x = 35. Divide both sides by 5. What is x?",
+        "a": 5,
+        "b": 7,
+        "op": "×",
+        "unknown": "b",
+        "options": [6, 7, 30],
+        "answer": 7,
+        "hints": [
+          "5 times what number makes 35?",
+          "Count by 5s until you reach 35. How many 5s did you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solve 2.5x + 4 = 19.",
+        "options": [{"text": "x = 9.2"}, {"text": "x = 6"}, {"text": "x = 15"}, {"text": "x = 3.6"}],
+        "answer": 1,
+        "hints": [
+          "First undo the plus 4. What is 2.5x after you subtract 4 from both sides?",
+          "2.5x = 15. How many groups of 2.5 make 15?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solve (2/3)x − 5 = 7.",
+        "options": [{"text": "x = 8"}, {"text": "x = 3"}, {"text": "x = 18"}, {"text": "x = 4/3"}],
+        "answer": 2,
+        "hints": [
+          "Undo the minus 5 first. What do you add to both sides?",
+          "(2/3)x = 12. If 2 of 3 equal parts make 12, how much is 1 part, and how much are all 3?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solve −4x + 9 = −11.",
+        "options": [{"text": "x = 5"}, {"text": "x = −5"}, {"text": "x = 0.5"}, {"text": "x = −0.5"}],
+        "answer": 0,
+        "hints": [
+          "Subtract 9 from both sides. What is negative 11 minus 9?",
+          "−4x = −20. Dividing a negative by a negative gives a positive or a negative?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps for solving 0.5x − 3.5 = −8 in order.",
+        "items": [
+          {"text": "0.5x − 3.5 = −8"},
+          {"text": "Add 3.5 to both sides: 0.5x = −4.5"},
+          {"text": "Divide both sides by 0.5: x = −9"},
+          {"text": "Check: 0.5 × (−9) − 3.5 = −4.5 − 3.5 = −8"}
+        ],
+        "hints": [
+          "Which operation is done last to x in the equation? That is the one you undo first.",
+          "The check always comes at the end, after you have a value for x."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy solved 4x + 12 = 36 like this: 36 ÷ 4 = 9, then 9 − 12 = −3, so x = −3. What went wrong?",
+        "options": [
+          {"text": "Nothing. x = −3 is right."},
+          {"text": "Teddy divided only 36 by 4. Dividing both sides divides every term, so it should be x + 3 = 9, and x = 6."},
+          {"text": "Teddy should have added 12 to get x = 21."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Check Teddy's answer: what is 4 times −3, plus 12? Is it 36?",
+          "If you divide both sides by 4, what happens to the 12 on the left side?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You solved two-step equations with fractions, decimals and negative numbers, and checked each one.",
+        "offscreen": "Play I'm Thinking of a Number: you multiply a secret number by something, then add or subtract, and say the result. A grown-up writes the equation and solves it. Then swap."
+      }
+    ]
+  }
+}

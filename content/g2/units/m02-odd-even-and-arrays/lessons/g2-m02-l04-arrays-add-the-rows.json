@@ -1,0 +1,163 @@
+{
+  "id": "g2-m02-l04",
+  "order": 4,
+  "title": "Arrays: add the rows",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.OA.C.4", "MP7"],
+  "objective": "Your child learns that an array is objects set out in equal rows and columns, with up to 5 rows and up to 5 columns. They find the total by adding the rows and write it as a sum of equal addends: 3 rows of 4 is 4 + 4 + 4 = 12.",
+  "objectiveChild": "I can add the rows of an array to find how many in all.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A 12-cup muffin pan, or 3 rows of 4 circles drawn on paper",
+    "25 buttons or dried beans",
+    "Two 5 by 5 grids drawn on paper",
+    "Two dice",
+    "Crayons",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "array", "meaning": "Things set out in equal rows and columns."},
+    {"word": "row", "meaning": "A line of things going across, left to right."},
+    {"word": "column", "meaning": "A line of things going up and down."},
+    {"word": "equal addends", "meaning": "Addends that are all the same number, like 4 + 4 + 4."}
+  ],
+  "prerequisites": ["g2-m02-l03", "g1-m02-l02"],
+  "checks": [
+    {
+      "id": "g2-m02-l04-c1",
+      "prompt": "Build an array of 3 rows of 5 counters. Say: 'How many rows? How many in each row? Write an addition to find how many in all.'",
+      "lookFor": "3 rows of 5, written as 5 + 5 + 5 = 15.",
+      "ifNotYet": "Point to one row at a time and say its number out loud while your child writes it. Build two small arrays a day (2 rows of 3, 3 rows of 2) for a week.",
+      "standards": ["2.OA.C.4"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g2-m02-l04-c2",
+      "prompt": "Draw an array of 4 rows of 4 dots. Say: 'Write the total as a sum of equal addends.'",
+      "lookFor": "4 + 4 + 4 + 4 = 16, with one 4 for each row.",
+      "ifNotYet": "Cover all but the top row with paper, then slide the paper down one row at a time while your child writes a 4 for each row they see.",
+      "standards": ["2.OA.C.4"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Arrays: add the rows",
+        "instructions_parent": "Your child looks at each array, writes the sum of the rows as equal addends and the total, like 3 + 3 + 3 = 9. For problems 9 and 10 they can draw the array as dots in the work space first.",
+        "items": [
+          {"type": "problem", "text": "2 rows of 2:   ________ = ___", "answer": "none", "visual": {"kind": "array", "rows": 2, "cols": 2}},
+          {"type": "problem", "text": "Yogurt cups, 2 rows of 4:\n________ = ___", "answer": "none", "visual": {"kind": "array", "rows": 2, "cols": 4}},
+          {"type": "problem", "text": "3 rows of 3:   ________ = ___", "answer": "none", "visual": {"kind": "array", "rows": 3, "cols": 3}},
+          {"type": "problem", "text": "3 rows of 5:   ________ = ___", "answer": "none", "visual": {"kind": "array", "rows": 3, "cols": 5}},
+          {"type": "problem", "text": "4 rows of 2:   ________ = ___", "answer": "none", "visual": {"kind": "array", "rows": 4, "cols": 2}},
+          {"type": "problem", "text": "A waffle, 4 rows of 4:\n________ = ___", "answer": "none", "visual": {"kind": "array", "rows": 4, "cols": 4}},
+          {"type": "problem", "text": "5 rows of 3:   ________ = ___", "answer": "none", "visual": {"kind": "array", "rows": 5, "cols": 3}},
+          {"type": "problem", "text": "Puppet show chairs, 4 rows of 5:\n________ = ___", "answer": "none", "visual": {"kind": "array", "rows": 4, "cols": 5}},
+          {"type": "problem", "text": "A muffin pan has 3 rows of 4 cups. How many cups?", "answer": "box", "box_width": 3.2, "work": 0.7},
+          {"type": "problem", "text": "A sticker sheet has 5 rows of 5 stickers. How many stickers?", "answer": "box", "box_width": 3.2, "work": 0.7}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "An array has equal rows. 3 rows of 4 is 4 + 4 + 4 = 12.",
+        "show": {"text": "4 + 4 + 4 = 12"}
+      },
+      {
+        "type": "count",
+        "say": "How many stars? Add the rows.",
+        "picture": "star",
+        "count": 12,
+        "arrangement": "array",
+        "columns": 4,
+        "options": [7, 12, 16],
+        "answer": 12,
+        "hints": [
+          "How many stars are in one row? How many rows are there?",
+          "Add one row at a time: 4, then 4 more, then 4 more."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "An array has 3 rows of 5. Which addition fits it?",
+        "options": [{"text": "3 + 5"}, {"text": "5 + 5 + 5"}, {"text": "3 + 3 + 3"}],
+        "answer": 1,
+        "hints": [
+          "Each row has the same number. How many are in one row?",
+          "Write that number once for every row. How many rows are there?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "How many apples? Add the rows.",
+        "picture": "apple",
+        "count": 10,
+        "arrangement": "array",
+        "columns": 5,
+        "options": [7, 10, 15],
+        "answer": 10,
+        "hints": [
+          "How many rows are there? How many apples in each row?",
+          "Add the two rows: 5 + 5."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A class sets out chairs in an array: 4 rows, with 3 chairs in each row. What is the total number of chairs?",
+        "options": [{"numeral": 12}, {"numeral": 7}, {"numeral": 15}],
+        "answer": 0,
+        "hints": [
+          "Write one 3 for each row: 3 + 3 + 3 + 3.",
+          "3 + 3 is 6. Add the other two rows of 3."
+        ]
+      },
+      {
+        "type": "count",
+        "say": "How many eggs? Add the rows.",
+        "picture": "egg",
+        "count": 20,
+        "arrangement": "array",
+        "columns": 5,
+        "options": [9, 15, 20],
+        "answer": 20,
+        "hints": [
+          "How many eggs in one row? How many rows?",
+          "5 + 5 is 10. Now add the other two rows of 5."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A floor has 5 rows of 5 tiles. Which sum gives the total?",
+        "options": [{"text": "5 + 5 + 5 + 5"}, {"text": "5 + 5"}, {"text": "5 + 5 + 5 + 5 + 5"}],
+        "answer": 2,
+        "hints": [
+          "Write one 5 for each row. How many rows are there?",
+          "Count the 5s in each sum. Which one has a 5 for every row?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 5 + 5 + 5 + 5 + 5?",
+        "options": [{"numeral": 25}, {"numeral": 20}, {"numeral": 30}],
+        "answer": 0,
+        "hints": [
+          "Count by 5s, one 5 at a time.",
+          "5, 10, 15. Keep going until you have counted every 5."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You added the rows of arrays to find how many in all.",
+        "offscreen": "Find an array at home, like a muffin pan, a window with panes or a sheet of stickers. Add the rows to find the total."
+      }
+    ]
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "id": "k2-u08-l05",
+  "order": 5,
+  "title": "Number Order and One Less",
+  "strand": "math",
+  "domain": "counting-cardinality",
+  "standards": ["K.CC.A.2", "K.CC.B.4.c", "K.CC.A.3"],
+  "skills": ["cc-count-on", "cc-one-more", "cc-numeral-recognize"],
+  "foundations": ["ELOF P-MATH 1", "ELOF P-MATH 3", "CA PLF Number Sense 2.2"],
+  "objective": "I can start counting from any number, and I know one less is the number just before.",
+  "objectiveChild": "I can start counting from any number, and I know one less is the number just before.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "15 blocks or stacking cups (or LEGO bricks)",
+    "numeral cards 0-10",
+    "the 1-20 number path",
+    "a small toy frog or any small toy",
+    "10 counters or pieces of cereal",
+    "a cup"
+  ],
+  "manipulatives": ["number-path", "numeral-cards", "ten-frame", "counters"],
+  "vocabulary": [
+    "count on",
+    "one more / one less",
+    "before / after",
+    "in order",
+    "staircase / step"
+  ],
+  "review": ["k2-u06-l05", "k2-u05-l05", "k2-u04-l06", "k2-u07-l06"],
+  "checks": [
+    {
+      "id": "k2-u08-l05-check",
+      "prompt": "\"Start at 5 and count to 10.\" Then: \"Here is a tower of 7. I take one off. How many now?\"",
+      "lookFor": "counts on from 5 without restarting at 1, and says 6 for one less than 7 (checking by counting is fine).",
+      "ifNotYet": "Almost: needs a whisper count from 1, or finds one less only by recounting all the blocks.\nNot yet: cannot start from 5, or says 8 for one less than 7. Go back to one more (k2-u05-l05) and the staircase with towers 1 to 5.",
+      "standards": ["K.CC.A.2", "K.CC.B.4.c"],
+      "ifEasy": "Count on past 10. Start on 12 on the number path and count on to 20.",
+      "milestone": "Starting from a number you name (2 to 9), counts on to at least 10 without going back to 1; puts numeral cards 0-10 in order; and says the number that is one less for numbers 1 to 10, checking with objects, on 2 different days in 2 formats (staircase and number path, or countdown game)."
+    }
+  ],
+  "printablePdfs": ["printables/u08/k2-u08-l05.pdf"],
+  "printableSpec": {
+    "page_title": "Number Order and One Less",
+    "instructions_for_parent": "Read each line aloud. For the number path, your child says the missing numbers; they can write the ones they know and you can write the rest while they watch. Use real counters for the ten frames if that helps.",
+    "sections": [
+      {"type": "text", "text": "Count on from 4: fourrr... 5, 6, 7, 8, 9, 10!"},
+      {
+        "type": "number_line",
+        "prompt": "Say the missing numbers on the number path. Write the ones you can.",
+        "from": 1,
+        "to": 10,
+        "blanks": [3, 5, 8]
+      },
+      {
+        "type": "ten_frame",
+        "prompt": "Count the dots. Cross out one dot. How many now? Say: one less!",
+        "frames": [
+          {"filled": 5, "size": 10},
+          {"filled": 8, "size": 10},
+          {"filled": 3, "size": 10},
+          {"filled": 10, "size": 10}
+        ]
+      },
+      {
+        "type": "count_and_circle",
+        "prompt": "Count the blocks in each tower. Circle the number.",
+        "items": [
+          {"picture": "blocks", "count": 4, "choices": [3, 4, 5]},
+          {"picture": "blocks", "count": 5, "choices": [4, 5, 6]},
+          {"picture": "blocks", "count": 6, "choices": [5, 6, 7]}
+        ]
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Draw a number staircase: a tower of 1, then 2, then 3, then 4, then 5.",
+        "lines": 0
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Let's build a number staircase! Each step is one more: 1, 2, 3, 4, 5.",
+        "show": {"numeral": "5"}
+      },
+      {
+        "type": "count",
+        "say": "Count the blocks in this tower.",
+        "picture": "blocks",
+        "count": 4,
+        "arrangement": "line",
+        "options": [3, 4, 5],
+        "answer": 4
+      },
+      {
+        "type": "choose",
+        "say": "What number comes right after 4?",
+        "options": [{"numeral": "5"}, {"numeral": "3"}],
+        "answer": 0
+      },
+      {
+        "type": "show",
+        "say": "You don't have to start at 1! Put 6 in your head. Sixxx... 7, 8, 9, 10!",
+        "show": {"numeral": "6"}
+      },
+      {
+        "type": "choose",
+        "say": "Start at 7. Sevennn... what comes next?",
+        "options": [{"numeral": "6"}, {"numeral": "8"}, {"numeral": "9"}],
+        "answer": 1
+      },
+      {
+        "type": "show",
+        "say": "Going down the stairs is one less. One less than 5 is 4, the number just before.",
+        "show": {"dots": 4}
+      },
+      {
+        "type": "count",
+        "say": "6 frogs. One hopped away. Count the frogs now.",
+        "picture": "frog",
+        "count": 5,
+        "arrangement": "line",
+        "options": [5, 6, 7],
+        "answer": 5
+      },
+      {
+        "type": "choose",
+        "say": "What is one less than 3? The number just before.",
+        "options": [{"numeral": "4"}, {"numeral": "2"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Rocket count back! 10, 9, 8... what comes next?",
+        "options": [{"numeral": "9"}, {"numeral": "7"}, {"numeral": "6"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "What is one less than 10?",
+        "options": [{"numeral": "9"}, {"numeral": "11"}, {"numeral": "8"}],
+        "answer": 0
+      },
+      {"type": "done", "say": "You counted on and found one less! Blast off!"}
+    ]
+  }
+}

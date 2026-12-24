@@ -1,0 +1,158 @@
+{
+  "id": "g2-m02-l06",
+  "order": 6,
+  "title": "Array stories",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.OA.C.4", "MP4"],
+  "objective": "Your child solves story problems about things set out in rows, with up to 5 rows and 5 in each row (a muffin pan with 3 rows of 4, a garden with 5 rows of 3 carrots). They draw the array, write the total as a sum of equal addends, and answer the question in a sentence.",
+  "objectiveChild": "I can draw an array for a story and write a sum of equal addends to solve it.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "12 stuffed animals, toy cars or cushions",
+    "25 buttons or dried beans",
+    "6 index cards for order cards",
+    "A die",
+    "Grid paper or plain paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "array", "meaning": "Things set out in equal rows and columns."},
+    {"word": "equation", "meaning": "A number sentence with an equal sign, like 4 + 4 + 4 = 12."},
+    {"word": "in all", "meaning": "All of them counted together."}
+  ],
+  "prerequisites": ["g2-m02-l05", "g2-m02-l04"],
+  "checks": [
+    {
+      "id": "g2-m02-l06-c1",
+      "prompt": "Say: 'A garden has 5 rows of carrots with 3 carrots in each row. How many carrots are there? Draw the array and write an equation.'",
+      "lookFor": "An array of 5 rows of 3 and 3 + 3 + 3 + 3 + 3 = 15 (or 5 + 5 + 5 = 15 for the columns). Answer: 15 carrots.",
+      "ifNotYet": "Act the story out with counters first, one row at a time, saying 'this row has 3'. Then draw it. Do one array story a day for a week.",
+      "standards": ["2.OA.C.4"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g2-m02-l06-c2",
+      "prompt": "Say: 'Ana sets out 2 rows of 5 chairs. Ben sets out 4 rows of 3 chairs. Who sets out more chairs? Show me how you know.'",
+      "lookFor": "Ana: 5 + 5 = 10. Ben: 3 + 3 + 3 + 3 = 12. Ben sets out more.",
+      "ifNotYet": "Build both arrays side by side with counters and write each sum under its array before comparing.",
+      "standards": ["2.OA.C.4"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m02-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Array stories",
+        "instructions_parent": "Read each story aloud. In the work space your child draws the array as dots. In the box they write the sum of equal addends and the answer with its label, like 2 + 2 = 4 panes. Then have them say the answer as a full sentence.",
+        "items": [
+          {"type": "problem", "text": "A window has 2 rows of 2 panes. How many panes?", "answer": "box", "work": 0.7, "box_width": 2.6},
+          {"type": "problem", "text": "A tray has 2 rows of 4 cookies. How many cookies?", "answer": "box", "work": 0.7, "box_width": 2.6},
+          {"type": "problem", "text": "An egg box has 3 rows of 3 eggs. How many eggs?", "answer": "box", "work": 0.7, "box_width": 2.6},
+          {"type": "problem", "text": "A choir stands in 3 rows of 5 singers. How many singers?", "answer": "box", "work": 0.7, "box_width": 2.6},
+          {"type": "problem", "text": "Grandpa Luis plants 4 rows of 2 beans. How many beans?", "answer": "box", "work": 0.7, "box_width": 2.6},
+          {"type": "problem", "text": "A box of chocolates has 4 rows of 4. How many chocolates?", "answer": "box", "work": 0.7, "box_width": 3.2},
+          {"type": "problem", "text": "A parking lot has 5 rows of 4 cars. How many cars?", "answer": "box", "work": 0.7, "box_width": 3.2},
+          {"type": "problem", "text": "A quilt has 5 rows of 5 squares. How many squares?", "answer": "box", "work": 0.7, "box_width": 3.2},
+          {"type": "problem", "text": "Wen puts 3 rows of 4 photos on a wall. Tariq puts 2 rows of 5 photos. Who puts up more photos?", "answer": "box", "work": 0.7, "box_width": 2.6},
+          {"type": "problem", "text": "Write your own array story for 2 + 2 + 2 + 2 + 2 and solve it.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "In an array story, find how many rows and how many in each row. Then add the equal addends.",
+        "show": {"text": "3 rows of 4 muffins: 4 + 4 + 4 = 12"}
+      },
+      {
+        "type": "choose",
+        "say": "A muffin pan has 3 rows. Each row holds 4 muffins. How many muffins fit in the pan?",
+        "options": [{"numeral": 12}, {"numeral": 7}, {"numeral": 16}],
+        "answer": 0,
+        "hints": [
+          "How many rows are there? How many muffins in each row?",
+          "Write a 4 for each row: 4 + 4 + 4."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sam plants 5 rows of carrots with 3 carrots in each row. Which equation fits the story?",
+        "options": [{"text": "5 + 3 = 8"}, {"text": "3 + 3 + 3 = 9"}, {"text": "3 + 3 + 3 + 3 + 3 = 15"}],
+        "answer": 2,
+        "hints": [
+          "How many rows did Sam plant? Each row needs its own addend.",
+          "Each row has 3 carrots. Which equation has a 3 for every row?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "A box holds crayons in rows. How many crayons are in the box?",
+        "picture": "crayon",
+        "count": 10,
+        "arrangement": "array",
+        "columns": 5,
+        "options": [7, 10, 12],
+        "answer": 10,
+        "hints": [
+          "How many rows of crayons? How many in each row?",
+          "Add the rows: 5 + 5."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Lee puts stickers on a page in 4 rows of 4. How many stickers are on the page?",
+        "options": [{"numeral": 8}, {"numeral": 16}, {"numeral": 12}],
+        "answer": 1,
+        "hints": [
+          "Write a 4 for each row. How many 4s?",
+          "4 + 4 is 8. Two more rows of 4 make another 8."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ana sets out 2 rows of 5 chairs. Ben sets out 5 rows of 2 chairs. Who sets out more chairs?",
+        "options": [{"text": "They set out the same number"}, {"text": "Ana"}, {"text": "Ben"}],
+        "answer": 0,
+        "hints": [
+          "Add Ana's rows: 5 + 5.",
+          "Now add Ben's rows: 2 + 2 + 2 + 2 + 2. Compare the two totals."
+        ]
+      },
+      {
+        "type": "count",
+        "say": "A baker sets cupcakes on a tray in rows. How many cupcakes are on the tray?",
+        "picture": "cupcake",
+        "count": 16,
+        "arrangement": "array",
+        "columns": 4,
+        "options": [12, 16, 20],
+        "answer": 16,
+        "hints": [
+          "How many cupcakes in one row? How many rows?",
+          "4 + 4 is 8. Add the other two rows."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A garden has 4 rows of 5 tulips. How many tulips are in the garden?",
+        "options": [{"numeral": 9}, {"numeral": 25}, {"numeral": 20}],
+        "answer": 2,
+        "hints": [
+          "Write a 5 for each row: 5 + 5 + 5 + 5.",
+          "Count by 5s, once for each row."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You solved array stories with sums of equal addends.",
+        "offscreen": "Make up an array story about your toys. Set them out in rows and ask your grown-up how many in all."
+      }
+    ]
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "id": "k1-u02-l3",
+  "order": 3,
+  "title": "Clap the Words",
+  "strand": "literacy",
+  "domain": "phonological",
+  "week": 7,
+  "standards": ["RF.K.2.b"],
+  "skills": ["pa-word-awareness"],
+  "foundations": ["P-LIT 1", "P-LIT 2"],
+  "objective": "Claps along to each word in a short chant with you (exposure).",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "music for freeze dance",
+    "4 feeling faces drawn on a card",
+    "a stuffed bear or other soft toy",
+    "Word Train mat and family picture cards (to print)",
+    "3 counters (to print)"
+  ],
+  "manipulatives": ["counters"],
+  "vocabulary": ["word", "clap"],
+  "review": ["k1-u02-l1"],
+  "prerequisites": ["k1-u02-l1"],
+  "checks": [
+    {
+      "id": "k1-u02-l3-check",
+      "prompt": "this lesson is exposure, so nothing is scored. During a meal or a car ride on a review day, clap the family chant together and just notice.",
+      "lookFor": "your child claps along with you, about one clap per word, in a 2- or 3-word chant.",
+      "ifNotYet": "Not yet looks like: your child claps freely or watches. That is fine at 3. Keep chanting in daily routines on review days.",
+      "standards": ["RF.K.2.b"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u02-l3.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Word Train",
+        "skill_ids": ["pa-word-awareness"],
+        "instruction_for_parent": "Say a short sentence slowly. Push one counter into a train car for each word, starting at the green dot. Then clap it together.",
+        "layout": "mat",
+        "items": [
+          {"pictures": ["train"], "boxes": 3, "task": "push one counter in a car for each word"}
+        ]
+      },
+      {
+        "title": "Family Picture Cards",
+        "skill_ids": ["pa-word-awareness"],
+        "instruction_for_parent": "Cut apart. Your child picks a card. You say a short sentence about it: Mom hugs me. Dad sings. Cat naps. Dog says woof.",
+        "layout": "cut-out",
+        "items": [
+          {"pictures": ["mom"], "task": "say a sentence and clap the words"},
+          {"pictures": ["dad"], "task": "say a sentence and clap the words"},
+          {"pictures": ["cat"], "task": "say a sentence and clap the words"},
+          {"pictures": ["dog"], "task": "say a sentence and clap the words"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 3,
+    "parentIntro": "Sit beside your child. Bear claps once for each word. Clap along together. Nothing is scored.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Watch Bear clap. Hi, Mom.",
+        "parentCard": "Clap with Bear: Hi (clap) Mom (clap).",
+        "show": {"picture": "teddy"}
+      },
+      {
+        "type": "show",
+        "say": "Clap with me. I love you.",
+        "praise": "You clapped along. I love you!",
+        "parentCard": "Clap together slowly. Tap thumbs up when done.",
+        "show": {"shape": "heart"}
+      },
+      {
+        "type": "show",
+        "say": "Clap with me. Cow says moo.",
+        "praise": "You clapped with the cow. Moo!",
+        "parentCard": "Clap together slowly. Tap thumbs up when done.",
+        "show": {"picture": "cow"}
+      },
+      {
+        "type": "choose",
+        "say": "I love you. How many claps? Tap the dots.",
+        "hints": [
+          "Let's clap it slowly. I... love... you. How many?",
+          "Count your claps on your fingers. One for I, one for love...",
+          "I, love, you. Three claps! Tap three dots."
+        ],
+        "praise": "Three words, three claps!",
+        "parentCard": "Clap it again together and count the claps.",
+        "options": [{"dots": 1}, {"dots": 3}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Hi, Mom. How many claps?",
+        "hints": [
+          "Say it slowly. Hi... Mom. How many words?",
+          "Clap once for hi. Clap once for Mom. How many claps?",
+          "Hi, Mom. Two claps! Tap two dots."
+        ],
+        "praise": "Two words, two claps!",
+        "parentCard": "Ask: How do you know it was two?",
+        "options": [{"dots": 2}, {"dots": 4}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Cow says moo. How many claps?",
+        "hints": [
+          "Say it like a robot. Cow... says... moo. How many?",
+          "Clap and count: cow is one, says is two...",
+          "Cow, says, moo. Three claps! Tap three dots."
+        ],
+        "praise": "You clapped each word: three!",
+        "parentCard": "Let your child clap it for Bear.",
+        "options": [{"dots": 3}, {"dots": 2}],
+        "answer": 0
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's clap our chant at dinner.",
+        "offscreen": "Family Word Train"
+      }
+    ]
+  }
+}

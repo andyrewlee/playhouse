@@ -1,0 +1,17 @@
+{
+	"$schema": "https://turbo.build/schema.json",
+	"extends": ["//"],
+	"tasks": {
+		"build": {
+			"inputs": ["$TURBO_DEFAULT$", "$TURBO_ROOT$/content/**"],
+			"outputs": ["generated/**"]
+		},
+		"test": {
+			"inputs": [
+				"$TURBO_DEFAULT$",
+				"$TURBO_ROOT$/content/**",
+				"$TURBO_ROOT$/apps/app/src/engine/meta.ts"
+			]
+		}
+	}
+}

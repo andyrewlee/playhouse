@@ -1,0 +1,191 @@
+{
+  "id": "g3-r01-l03",
+  "order": 3,
+  "title": "Fables, folktales and myths: the central message",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.3.2", "RL.3.1"],
+  "objective": "Your child recounts a fable from India, a folktale from Nigeria and a myth from ancient Greece in order, with the key details. They explain each tale's central message, lesson or moral, and show which key details in the tale convey it.",
+  "objectiveChild": "I can retell a fable, folktale or myth and explain its lesson using the key details.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The three tales in this lesson",
+    "A map or globe",
+    "A feather",
+    "A small stone",
+    "A piece of fruit",
+    "A gold-colored coin or button",
+    "A tray",
+    "A dish towel",
+    "Five paper strips",
+    "Six index cards",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "recount", "meaning": "Tell the important events of a story in order, in your own words."},
+    {"word": "central message", "meaning": "The big lesson or idea a story teaches."},
+    {"word": "moral", "meaning": "The lesson of a fable."},
+    {"word": "key detail", "meaning": "An important event or fact that the story needs."},
+    {"word": "fable", "meaning": "A short story, often with talking animals, that teaches a lesson."},
+    {"word": "folktale", "meaning": "A story people told aloud for a long time before it was written down."},
+    {"word": "myth", "meaning": "A very old story about gods or heroes, often explaining something about the world."}
+  ],
+  "prerequisites": ["g3-r01-l02", "g2-r01-l06"],
+  "checks": [
+    {
+      "id": "g3-r01-l03-c1",
+      "prompt": "Ask: 'Recount The Monkey and the Crocodile in four or five sentences.'",
+      "lookFor": "The key events in order: the monkey shares fruit with his crocodile friend; the crocodile's wife wants the monkey's heart; the crocodile carries the monkey into the river and tells him; the monkey says his heart is in the tree; the crocodile swims back and the monkey escapes up the tree. Small details are left out.",
+      "ifNotYet": "Write the events on five paper strips and mix them up. Your child puts them in order and retells from the strips, then tries again without them.",
+      "standards": ["RL.3.2"],
+      "milestone": "Recounts a tale in order with the key details and without extra small ones."
+    },
+    {
+      "id": "g3-r01-l03-c2",
+      "prompt": "Ask: 'What is the central message of How Tortoise Got His Cracked Shell? Which key details show it?'",
+      "lookFor": "Greed and tricks come back to hurt you. Details: Tortoise tricked the birds by calling himself All of You and ate most of the feast; the angry birds took back their feathers; he fell and his shell cracked.",
+      "ifNotYet": "Ask 'What did Tortoise do wrong? What happened to him because of it?' Then ask 'So what is the tale warning us about?'",
+      "standards": ["RL.3.2", "RL.3.1"],
+      "milestone": "States the central message and names two key details that convey it."
+    },
+    {
+      "id": "g3-r01-l03-c3",
+      "prompt": "Ask: 'Why did King Midas beg to have his gift taken away? Show me the words.'",
+      "lookFor": "His food and water turned to gold, so he could not eat or drink and grew hungry and thirsty. Your child points to those sentences.",
+      "ifNotYet": "Reread the paragraph about dinner. Ask 'What happened when he touched his bread? His cup?'",
+      "standards": ["RL.3.1"],
+      "milestone": "Answers a why question with proof from the text."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-r01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Fables, folktales and myths: the central message",
+        "instructions_parent": "Reread the three tales together; your child reads the Midas myth aloud. Read each task aloud. Your child can tell you the retellings in 3 and 6 out loud and writes short answers for the rest.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Which tale comes from India? Nigeria? Greece?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Why did the crocodile's wife want the monkey's heart?", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "Recount The Monkey and the Crocodile in four or five sentences."},
+          {"type": "problem", "text": "What is the central message of The Monkey and the Crocodile? Name a key detail that shows it.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Why did Tortoise call himself All of You?", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "Recount How Tortoise Got His Cracked Shell in four or five sentences."},
+          {"type": "problem", "text": "What is the central message of the Tortoise folktale? Name two key details that show it.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Why was the golden touch a good gift at first and a terrible gift later?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What is the central message of King Midas and the Golden Touch? Name a key detail that shows it.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "The Tortoise tale and the Midas myth both explain something about the world. What does each one explain?", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read the three tales together before this game, and keep them nearby.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Fables, folktales and myths come from all over the world. Each one teaches a lesson. The key details show you what the lesson is.",
+        "show": {"text": "India. Nigeria. Greece."}
+      },
+      {
+        "type": "order",
+        "say": "Put the key events of The Monkey and the Crocodile in order.",
+        "items": [
+          {"text": "The monkey shares sweet fruit with his friend the crocodile."},
+          {"text": "The crocodile's wife wants to eat the monkey's heart."},
+          {"text": "In the middle of the river, the crocodile tells the truth."},
+          {"text": "The monkey says he left his heart in the tree."},
+          {"text": "The monkey leaps safely into the tree."}
+        ],
+        "hints": [
+          "What were the monkey and crocodile doing every day before the trouble started?",
+          "The monkey only thinks of his trick after he hears the truth. Which event comes first?"
+        ],
+        "praise": "Yes. Those are the key events, in order."
+      },
+      {
+        "type": "choose",
+        "say": "What is the central message of The Monkey and the Crocodile?",
+        "options": [
+          {"text": "Crocodiles are good swimmers."},
+          {"text": "When you are in danger, stay calm and think."},
+          {"text": "Always share your fruit."}
+        ],
+        "answer": 1,
+        "hints": [
+          "The monkey was in big trouble in the middle of the river. What did he do instead of panicking?",
+          "Which answer is a lesson for people, not just a fact about the story?"
+        ],
+        "praise": "Right. The monkey's quick, calm thinking saved him."
+      },
+      {
+        "type": "choose",
+        "say": "Which key detail best shows that Tortoise was greedy?",
+        "options": [
+          {"text": "He named himself All of You so he could eat most of the feast."},
+          {"text": "The birds lent him feathers."},
+          {"text": "His wife heard the parrot's message."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Greedy means wanting more than your share. Who took more than his share?",
+          "Why did Tortoise pick such a strange new name?"
+        ],
+        "praise": "Yes. His trick with the name shows his greed."
+      },
+      {
+        "type": "choose",
+        "say": "What is the central message of How Tortoise Got His Cracked Shell?",
+        "options": [
+          {"text": "Birds are better than tortoises."},
+          {"text": "It is fun to go to a feast in the sky."},
+          {"text": "Greed and tricks can come back to hurt you."}
+        ],
+        "answer": 2,
+        "hints": [
+          "What did Tortoise do to the birds? What did the birds do to him afterward?",
+          "His trick got him food at first. What did it get him in the end?"
+        ],
+        "praise": "Right. His trick came back to him, and he still has the cracks."
+      },
+      {
+        "type": "choose",
+        "say": "Which key detail shows that the golden touch was a terrible gift?",
+        "options": [
+          {"text": "Midas turned a twig and a stone into gold."},
+          {"text": "His bread and his water turned to gold, so he could not eat or drink."},
+          {"text": "Midas lived in a great palace."}
+        ],
+        "answer": 1,
+        "hints": [
+          "At first Midas loved his gift. When did it start to go wrong?",
+          "What happened at dinnertime?"
+        ],
+        "praise": "Yes. That detail shows why the gift was really a problem."
+      },
+      {
+        "type": "sort",
+        "say": "Which tale does each lesson go with?",
+        "bins": [{"text": "Monkey and Crocodile"}, {"text": "Tortoise"}, {"text": "King Midas"}],
+        "items": [
+          {"text": "Stay calm and think in danger.", "bin": 0},
+          {"text": "Greedy tricks come back to you.", "bin": 1},
+          {"text": "Some things matter more than gold.", "bin": 2},
+          {"text": "Be careful what you wish for.", "bin": 2}
+        ],
+        "hints": [
+          "Which character used quick thinking? Which one tricked his friends? Which one made a wish?",
+          "Two of the lessons fit the same tale, the one about a wish that went wrong."
+        ],
+        "praise": "Nice. Each tale's details lead to its lesson."
+      },
+      {
+        "type": "done",
+        "say": "You recounted three tales from three parts of the world and found their lessons!",
+        "offscreen": "Tell one of the tales to someone at home, then ask them what lesson they think it teaches."
+      }
+    ]
+  }
+}

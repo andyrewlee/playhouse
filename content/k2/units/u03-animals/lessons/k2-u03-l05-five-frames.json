@@ -1,0 +1,150 @@
+{
+  "id": "k2-u03-l05",
+  "order": 5,
+  "title": "Five Frames",
+  "strand": "math",
+  "domain": "counting-cardinality",
+  "standards": ["K.CC.B.4.a", "K.CC.B.4.b", "K.CC.B.5", "K.CC.A.3"],
+  "skills": ["nbt-ten-frame", "cc-subitize", "cc-how-many"],
+  "foundations": [
+    "ELOF P-MATH 2",
+    "ELOF P-MATH 3",
+    "CA PLF Number Sense 1.3",
+    "CA PLF Number Sense 1.4"
+  ],
+  "objective": "I can fill a five frame and tell how many without counting every one.",
+  "objectiveChild": "I can fill a five frame and tell how many without counting every one.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "five-frame mat",
+    "10 small counters or animal crackers or toy animals",
+    "numeral cards 0-5",
+    "a sheet of paper to cover the frame",
+    "an egg carton cut to 5 cups for Day 2 (optional)"
+  ],
+  "manipulatives": ["five-frame", "counters", "numeral-cards", "dot-cards"],
+  "vocabulary": [
+    "five frame",
+    "box",
+    "full",
+    "empty",
+    "filled",
+    "how many",
+    "how many more",
+    "in a row",
+    "zero",
+    "five",
+    "one less than five"
+  ],
+  "review": ["k2-u02-l05", "k2-u02-l06", "k2-u01-l06"],
+  "checks": [
+    {
+      "id": "k2-u03-l05-check",
+      "prompt": "In Barn Doors or the egg-carton game, show 3, 5, 4 and 1 for about 2 seconds each. Say: \"How many? How many empty?\" Then Say: \"Show me 4 on the five frame.\"",
+      "lookFor": "Says how many for 3 of 4 flashes without counting one by one, knows full is 5, and builds 4 from the left in order.",
+      "ifNotYet": "Almost: Gets the right answers by counting each counter, or needs a longer look. Builds correctly.\nNot yet: Builds with skipped boxes, or answers wrong even after counting.",
+      "standards": ["K.CC.B.4.a", "K.CC.B.4.b", "K.CC.B.5"],
+      "ifEasy": "Two colors: Build 5 with 3 red and 2 yellow counters. \"3 and 2 make 5.\" (A peek at partners of 5, Unit 5.)",
+      "milestone": "Builds any number 0-5 on a five frame and says how many filled and how many empty, without counting one by one, on 2 different days in 2 formats (mat and egg carton or song)."
+    }
+  ],
+  "printablePdfs": ["printables/u03/k2-u03-l05.pdf"],
+  "printableSpec": {
+    "page_title": "Animals in the Barn",
+    "instructions_for_parent": "Each five frame is a barn with 5 stalls. Read each line aloud. Let your child look first and say how many before touching to count. Draw counters as dots or circles, filling from the left.",
+    "sections": [
+      {
+        "type": "ten_frame",
+        "prompt": "Look at each barn. How many animals? How many empty stalls? Say both.",
+        "frames": [
+          {"filled": 3, "size": 5},
+          {"filled": 5, "size": 5},
+          {"filled": 1, "size": 5},
+          {"filled": 4, "size": 5}
+        ]
+      },
+      {
+        "type": "ten_frame",
+        "prompt": "Draw animals in the barns: 2 in the first barn and 5 in the second barn. Start at the left.",
+        "frames": [{"filled": 0, "size": 5}, {"filled": 0, "size": 5}]
+      },
+      {
+        "type": "count_and_circle",
+        "prompt": "Count the animals. Circle the number that tells how many.",
+        "items": [
+          {"picture": "duck", "count": 4, "choices": [3, 4, 5]},
+          {"picture": "pig", "count": 2, "choices": [2, 5, 1]},
+          {"picture": "cow", "count": 5, "choices": [4, 3, 5]}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "This is a five frame. It's like a barn with 5 stalls. One animal goes in each stall.",
+        "show": {"dots": 5}
+      },
+      {
+        "type": "build",
+        "say": "Put 3 ducks in the barn. Start at the left.",
+        "target": 3,
+        "container": "five-frame",
+        "item": "duck"
+      },
+      {
+        "type": "count",
+        "say": "Tap each pig as you count. How many pigs?",
+        "picture": "pig",
+        "count": 4,
+        "arrangement": "ten-frame",
+        "options": [3, 4, 5],
+        "answer": 4
+      },
+      {
+        "type": "flash",
+        "say": "Quick look! The barn is full. How many?",
+        "dots": 5,
+        "layout": "ten-frame",
+        "flashMs": 2000,
+        "options": [5, 3],
+        "answer": 5
+      },
+      {
+        "type": "flash",
+        "say": "Quick look! One stall is empty. How many animals?",
+        "dots": 4,
+        "layout": "ten-frame",
+        "flashMs": 2000,
+        "options": [2, 4, 5],
+        "answer": 4
+      },
+      {
+        "type": "flash",
+        "say": "Quick look! How many?",
+        "dots": 2,
+        "layout": "ten-frame",
+        "flashMs": 2000,
+        "options": [2, 4, 1],
+        "answer": 2
+      },
+      {
+        "type": "build",
+        "say": "Fill the barn with cows. How many make it full?",
+        "target": 5,
+        "container": "five-frame",
+        "item": "cow"
+      },
+      {
+        "type": "choose",
+        "say": "Which number shows a full five frame?",
+        "options": [{"numeral": "3"}, {"numeral": "5"}, {"numeral": "1"}],
+        "answer": 1
+      },
+      {"type": "done", "say": "You filled the barn! A full five frame is always 5."}
+    ]
+  }
+}

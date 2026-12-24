@@ -1,0 +1,185 @@
+{
+  "id": "g5-w02-l03",
+  "order": 3,
+  "title": "Concrete words, sensory details and quick writes",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.5.3.d", "W.5.10"],
+  "objective": "Your child uses concrete words and phrases and sensory details to tell experiences and events precisely: they swap vague words for exact nouns and precise verbs and choose details from the five senses that fit the moment. They also start a routine of short quick writes done in a single sitting, alongside the unit story that takes weeks.",
+  "objectiveChild": "I can use exact words and sensory details so a reader knows exactly what happened, and I can write a quick piece in one sitting.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Your child's draft of the unit story from lesson 2",
+    "The model story Two Hours to Judging from lesson 1",
+    "A paper bag",
+    "4 kitchen things with a strong smell, sound or feel, such as a lemon, a cinnamon stick, a small box of rice and a dry sponge",
+    "A sheet of paper with a vague paragraph written on it",
+    "8 index cards",
+    "A notebook for quick writes",
+    "A timer",
+    "A colored pencil",
+    "Lined paper"
+  ],
+  "vocabulary": [
+    {"word": "concrete", "meaning": "Exact and real enough to picture or take a photo of, like 'a cracked blue mug' instead of 'a thing'."},
+    {"word": "vague", "meaning": "Not clear or exact, like nice, good, stuff or things. Vague words make a reader guess."},
+    {"word": "precise verb", "meaning": "An action word that shows exactly how something happened, like skidded, tiptoed or snatched instead of went or got."},
+    {"word": "sensory details", "meaning": "Details of what you see, hear, smell, taste and touch."},
+    {"word": "quick write", "meaning": "A short piece written in one sitting, often with a timer, without stopping to fix things."}
+  ],
+  "prerequisites": ["g5-w02-l02"],
+  "checks": [
+    {
+      "id": "g5-w02-l03-c1",
+      "prompt": "Write this on paper: 'We went to the beach. It was nice. There was a lot of stuff to see. The water was cold. Then something happened with a wave.' Say: 'Rewrite it with concrete words and sensory details so a reader knows exactly what it was like. Use at least three senses and two precise verbs.'",
+      "lookFor": "Went, nice, stuff and something replaced with exact words (for example raced, a jellyfish washed up on the sand, a wave knocked over our cooler), at least two precise verbs and details from at least three senses that fit a beach.",
+      "ifNotYet": "Underline each vague word together. For each one, ask 'What exactly? Could I take a photo of it?' Then fill a five senses chart for the beach and pick the best detail from three rows.",
+      "standards": ["W.5.3.d"],
+      "milestone": "Replaces vague words with concrete ones and adds fitting sensory details from three senses, without help."
+    },
+    {
+      "id": "g5-w02-l03-c2",
+      "prompt": "Set a timer for 15 minutes. Say: 'In one sitting, write about one room in our home for a reader who has never been here, so they could walk in and know where they are with their eyes closed. Keep your pencil moving and don't stop to fix spelling.'",
+      "lookFor": "Your child starts within a minute, writes steadily for 15 minutes and finishes a short, complete piece with concrete details and at least three senses that fit the room.",
+      "ifNotYet": "Start with 8 minutes and let your child list sounds, smells and textures for 2 minutes first. Add a minute or two each day this week.",
+      "standards": ["W.5.10", "W.5.3.d"],
+      "milestone": "Finishes a quick write in one sitting with steady writing and concrete details."
+    },
+    {
+      "id": "g5-w02-l03-c3",
+      "prompt": "Say: 'Find the most important moment in your unit story. Zoom in: revise it in colored pencil with at least four concrete words or precise verbs and details from at least three senses that fit what is happening.'",
+      "lookFor": "At least four vague words swapped for concrete words or precise verbs at the important moment, and details from three senses that fit the mood of the moment, without piling details into unimportant parts.",
+      "ifNotYet": "Fill a five senses chart for the moment first, then choose the three best details. Ask 'Which detail would your character really notice right then?'",
+      "standards": ["W.5.3.d"],
+      "milestone": "Revises a key moment with concrete words and fitting sensory details."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-w02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Concrete words, sensory details and quick writes",
+        "instructions_parent": "Read each item aloud with your child. They circle or write the answers. Have a timer and a sheet of lined paper ready for the 10-minute quick write in problem 8. Problem 9 uses the unit story in their writing folder.",
+        "items": [
+          {"type": "choice", "text": "Is it vague or concrete? \"a bunch of things\"", "choices": ["vague", "concrete"]},
+          {"type": "choice", "text": "Is it vague or concrete? \"a muddy soccer cleat\"", "choices": ["vague", "concrete"]},
+          {"type": "problem", "text": "Swap the vague verb for a precise verb: \"The cat went onto the shelf.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Name the sense in each detail: (a) the creak of the stairs, (b) the scratchy wool blanket, (c) the smell of chlorine.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Rewrite with concrete words: \"The party was fun. There was good food and lots of stuff to do.\"", "answer": "lines", "lines": 2},
+          {"type": "choice", "text": "A character is hiding during hide-and-seek, trying not to be found. Which detail fits best?", "choices": ["(a) the hum of the refrigerator and their own breathing", "(b) the color of the wallpaper in another room", "(c) what they ate for lunch last week"]},
+          {"type": "problem", "text": "Write three sensory details from three different senses for this moment: the first snowfall of the year, stepping outside in the morning.", "answer": "lines", "lines": 3},
+          {"type": "oral", "text": "Quick write: set a timer for 10 minutes and, in one sitting, write about your favorite place to sit at home for a reader who has never been there."},
+          {"type": "oral", "text": "In the unit story, find one more vague word anywhere in the draft and swap it. Then read the zoomed-in moment aloud."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Do this game after the mystery bag. Your child picks the most concrete sentence, sorts vague and concrete words, chooses precise verbs and fitting sensory details, and thinks about quick writes and longer pieces.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Concrete words and sensory details let a reader see, hear, smell, taste and feel exactly what happened.",
+        "show": {"text": "a thing  →  a cracked blue mug"}
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence uses the most concrete words?",
+        "options": [
+          {"text": "The kitchen had a lot of nice stuff in it."},
+          {"text": "Cinnamon and melting butter filled the kitchen, and flour dusted the counter like snow."},
+          {"text": "The kitchen was a really good place to be."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Concrete words are things you could picture or take a photo of. Which sentence has them?",
+          "Find the vague words: stuff, nice, good. Which sentence has none of them?"
+        ],
+        "praise": "Yes! Cinnamon, butter and flour are exact, and you can almost smell them."
+      },
+      {
+        "type": "sort",
+        "say": "Sort each word or phrase: vague or concrete?",
+        "bins": [{"text": "Vague"}, {"text": "Concrete"}],
+        "items": [
+          {"text": "stuff", "bin": 0},
+          {"text": "a dented tin box", "bin": 1},
+          {"text": "nice", "bin": 0},
+          {"text": "sticky apple filling", "bin": 1},
+          {"text": "a lot of things", "bin": 0}
+        ],
+        "hints": [
+          "Could you take a photo of it? Then it is concrete.",
+          "Vague words make the reader guess what you mean. Which ones would make you ask 'What exactly?'"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Pick the precise verb. The dog ___ across the wet kitchen floor.",
+        "options": [
+          {"text": "went"},
+          {"text": "skidded"},
+          {"text": "moved"}
+        ],
+        "answer": 1,
+        "hints": [
+          "A precise verb shows exactly how something happened. Which one shows how a dog moves on a wet floor?",
+          "Which word makes you picture paws sliding?"
+        ],
+        "praise": "Right. Skidded shows the slipping. Went and moved could mean anything."
+      },
+      {
+        "type": "choose",
+        "say": "Ruby tastes the filling and finds out it's full of salt. Which sensory detail fits that moment best?",
+        "options": [
+          {"text": "Birds chirped happily outside the window."},
+          {"text": "The kitchen curtains were yellow."},
+          {"text": "It tasted like a mouthful of seawater."}
+        ],
+        "answer": 2,
+        "hints": [
+          "The best detail is one the character would really notice right then. What is Ruby noticing?",
+          "Which detail is about the taste in Ruby's mouth?"
+        ],
+        "praise": "Yes. Seawater is exactly what Ruby notices, and it shows how bad the mistake is."
+      },
+      {
+        "type": "choose",
+        "say": "You have 10 minutes to do a quick write in one sitting. What should you do?",
+        "options": [
+          {"text": "Keep your pencil moving and fix spelling another time."},
+          {"text": "Erase and fix every sentence before you write the next one."},
+          {"text": "Wait until you think of a perfect idea."}
+        ],
+        "answer": 0,
+        "hints": [
+          "A quick write has to be finished in one sitting. Which choice gets the most writing done?",
+          "When does a writer fix spelling: during a quick write, or later?"
+        ],
+        "praise": "Right. A quick write is for getting ideas down fast. Fixing comes later, if you keep the piece."
+      },
+      {
+        "type": "choose",
+        "say": "Which writing job needs many days, not one sitting?",
+        "options": [
+          {"text": "A list of five sounds you hear right now"},
+          {"text": "A thank-you note to a neighbor"},
+          {"text": "A two-page story you plan, draft, revise and type"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which job has the most steps?",
+          "Planning, drafting, revising and typing each take time. Which job needs all of them?"
+        ],
+        "praise": "Yes. A long story needs time to plan, write, think, get feedback and revise. That's why the unit story takes weeks."
+      },
+      {
+        "type": "done",
+        "say": "You made your words exact and wrote fast in one sitting!",
+        "offscreen": "Close your eyes for one minute and listen. Tell a grown-up three exact sounds you heard."
+      }
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "g4-m13",
+  "number": 13,
+  "title": "Lines, shapes and symmetry",
+  "theme": "Draw and name points, lines, segments, rays and angles, find parallel and perpendicular lines, sort shapes by their sides and angles, spot right triangles, and find every line of symmetry.",
+  "lessons": ["g4-m13-l01", "g4-m13-l02", "g4-m13-l03", "g4-m13-l04", "g4-m13-l05", "g4-m13-l06", "g4-m13-l07"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g4-m13-check-01",
+      "prompt": "Give your child paper, a pencil and a ruler. Say: 'Draw and label line AB, line segment CD and ray EF. How many endpoints does each one have?'",
+      "lookFor": "A line through A and B with arrows on both ends (no endpoints), a segment from C to D with no arrows (2 endpoints), and a ray starting at E, going through F, with one arrow past F (1 endpoint).",
+      "ifNotYet": "Revisit g4-m13-l01. Play the Segment Count Challenge for a week, saying the endpoint rule for each drawing, then ask again on a new day.",
+      "standards": ["4.G.A.1"],
+      "lessons": ["g4-m13-l01"]
+    },
+    {
+      "id": "g4-m13-check-02",
+      "prompt": "Cut out a paper heart. Write the capital letters A, F and E. Say: 'Draw a line of symmetry on each figure that has one. Which figure has none?'",
+      "lookFor": "A line down the middle of the heart and of A, a line across the middle of E, and F with no line.",
+      "ifNotYet": "Revisit g4-m13-l06. Fold one paper shape or traced letter a day for a week, holding it to the light before creasing, then ask again.",
+      "standards": ["4.G.A.3"],
+      "lessons": ["g4-m13-l06"]
+    },
+    {
+      "id": "g4-m13-check-03",
+      "prompt": "Lay out paper shapes: a square, a triangle with no right angle, a leaning rhombus and a regular hexagon. Say: 'Sort these into has parallel sides and no parallel sides. How did you check?'",
+      "lookFor": "The square, rhombus and hexagon in has parallel sides, the triangle in no parallel sides, with a ruler laid along opposite sides to check.",
+      "ifNotYet": "Revisit g4-m13-l04. Play Guess My Rule with parallel sides as the rule for a week, then ask again on a new day.",
+      "standards": ["4.G.A.2"],
+      "lessons": ["g4-m13-l04"]
+    },
+    {
+      "id": "g4-m13-check-04",
+      "prompt": "Give your child paper, a ruler and an index card. Say: 'Draw an acute angle, a right angle and an obtuse angle. Show me how you checked each one.'",
+      "lookFor": "Three angles labeled correctly, each checked with the card's corner at the vertex.",
+      "ifNotYet": "Revisit g4-m13-l02. Play Body Angles and the Angle Bingo Hunt for a week, then ask again on a new day.",
+      "standards": ["4.G.A.1"],
+      "lessons": ["g4-m13-l02"]
+    },
+    {
+      "id": "g4-m13-check-05",
+      "prompt": "Draw four triangles: a right triangle with its square corner at the bottom, a right triangle turned so its square corner is at the top, an acute triangle and an obtuse triangle. Say: 'Which are right triangles? How do you know?'",
+      "lookFor": "Both right triangles, including the turned one, with the card fitting exactly in one corner of each.",
+      "ifNotYet": "Revisit g4-m13-l05. Play the Triangle Sort Race for a week, testing every corner of every card, then ask again on a new day.",
+      "standards": ["4.G.A.2"],
+      "lessons": ["g4-m13-l05"]
+    },
+    {
+      "id": "g4-m13-check-06",
+      "prompt": "Write the capital letters E, L, N and V with a ruler. Say: 'Find a pair of parallel segments and a pair of perpendicular segments. Which letter has neither?'",
+      "lookFor": "Parallel segments in E or N, perpendicular segments in E or L, and V as the letter with neither.",
+      "ifNotYet": "Revisit g4-m13-l03. Play Parallel or Perpendicular Spy for a week, testing corners with the card, then ask again on a new day.",
+      "standards": ["4.G.A.1"],
+      "lessons": ["g4-m13-l03"]
+    },
+    {
+      "id": "g4-m13-check-07",
+      "prompt": "Give your child a paper square and a paper rectangle that is not a square. Say: 'Draw every line of symmetry on each shape. How do you know you found them all?'",
+      "lookFor": "4 lines on the square and 2 on the rectangle, with the rectangle's corner-to-corner fold tested and rejected.",
+      "ifNotYet": "Revisit g4-m13-l07. Run the fold checklist on one paper shape a day for a week, then ask again on a new day.",
+      "standards": ["4.G.A.3"],
+      "lessons": ["g4-m13-l07"]
+    },
+    {
+      "id": "g4-m13-check-08",
+      "prompt": "Say: 'Draw a shape that has a right angle but no parallel sides. Then draw a shape that has parallel sides but no right angles.'",
+      "lookFor": "For example a right triangle for the first and a leaning rhombus or parallelogram for the second, each checked with the card and a ruler.",
+      "ifNotYet": "Revisit g4-m13-l04. Play Shape Riddles for a week, drawing each answer, then ask again on a new day.",
+      "standards": ["4.G.A.2"],
+      "lessons": ["g4-m13-l04"]
+    },
+    {
+      "id": "g4-m13-check-m1",
+      "prompt": "Say: 'Draw a right triangle and mark its right angle. Which two sides are perpendicular? Could this triangle have a second right angle? Why or why not?'",
+      "lookFor": "A triangle with one corner marked as a square corner, the two sides that make it named as perpendicular, and 'No, the two sides from the square corners would be parallel and never meet.'",
+      "ifNotYet": "Revisit g4-m13-l03 and g4-m13-l05. Draw two perpendicular lines, then join them with a slanted segment to make a right triangle, once a day for a week. Try the item again in a week.",
+      "standards": ["4.G.A.1", "4.G.A.2"],
+      "lessons": ["g4-m13-l03", "g4-m13-l05"]
+    },
+    {
+      "id": "g4-m13-check-m2",
+      "prompt": "Lay out paper shapes: a square, a long rectangle, a leaning rhombus and a leaning parallelogram with two longer sides. Say: 'Which of these have 2 pairs of parallel sides? Now find every line of symmetry on each one.'",
+      "lookFor": "All four have 2 pairs of parallel sides. Lines of symmetry: square 4, rectangle 2, rhombus 2 (corner to corner), parallelogram none.",
+      "ifNotYet": "Revisit g4-m13-l04 and g4-m13-l07. Use the Symmetry Sorting Mat with these four shapes, saying their parallel sides each time, for a week. Try the item again in a week.",
+      "standards": ["4.G.A.2", "4.G.A.3"],
+      "lessons": ["g4-m13-l04", "g4-m13-l07"]
+    }
+  ]
+}

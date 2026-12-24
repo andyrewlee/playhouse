@@ -1,0 +1,140 @@
+{
+  "id": "g2-l02-l06",
+  "order": 6,
+  "title": "Words in real life",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.2.5.a", "L.2.6"],
+  "objective": "Your child connects describing words to real things and experiences: foods that are spicy, juicy, crunchy, chewy, sour or creamy, and things at home that are smooth, prickly, sticky or fuzzy. Your child then uses these words, and adverbs that tell how (slowly, carefully, quickly), to describe things clearly in their own talk and writing, including words picked up from a story.",
+  "objectiveChild": "I can connect describing words to real things and use them to describe what I taste, touch and see.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A lemon wedge",
+    "4 or 5 small tastes of food, such as an orange slice, a cracker, a raisin, a pickle slice and yogurt",
+    "A small plate",
+    "A napkin",
+    "A paper bag",
+    "Small things to touch, such as a cotton ball, a pinecone, a smooth stone and a piece of tape",
+    "28 index cards",
+    "A marker",
+    "Tape",
+    "A timer",
+    "Paper",
+    "A pencil",
+    "Crayons"
+  ],
+  "vocabulary": [
+    {"word": "juicy", "meaning": "Full of juice, so it drips when you bite it, like a peach."},
+    {"word": "spicy", "meaning": "Hot in your mouth, with a strong tingly taste, like salsa with peppers."},
+    {"word": "chewy", "meaning": "You have to chew it a lot, like a bagel or a raisin."},
+    {"word": "tangy", "meaning": "A sharp, a little sour taste, like lemonade."},
+    {"word": "prickly", "meaning": "Covered with sharp little points, like a pinecone or a cactus."},
+    {"word": "adverb", "meaning": "A word that tells how something is done, like slowly or carefully."}
+  ],
+  "prerequisites": ["g2-l02-l05", "g2-l01-l03"],
+  "checks": [
+    {
+      "id": "g2-l02-l06-c1",
+      "prompt": "Say: 'Name a food that is juicy, a food that is crunchy and a food that is chewy. Tell me why each one fits.'",
+      "lookFor": "Three fitting foods with reasons, such as a peach is juicy because it drips, a carrot is crunchy because it makes noise, a bagel is chewy because you chew it a lot.",
+      "ifNotYet": "Play Mystery taste at snack time for a few days with one describing word at a time, and ask, 'What else is like this?'",
+      "standards": ["L.2.5.a"],
+      "milestone": "Secure: three fitting foods with reasons, no hint."
+    },
+    {
+      "id": "g2-l02-l06-c2",
+      "prompt": "Put a pinecone, or another prickly thing, in a bag. Your child feels it without looking. Say: 'Describe it to me in a sentence, with a describing word and a word that tells how you touched it.'",
+      "lookFor": "A sentence with a fitting describing word and an adverb, such as It feels prickly and bumpy, so I touched it gently.",
+      "ifNotYet": "Each day, describe one thing together at a meal or on a walk with one describing word and one -ly word.",
+      "standards": ["L.2.6"],
+      "milestone": "Secure: a fitting describing word and an adverb, with no hint."
+    },
+    {
+      "id": "g2-l02-l06-c3",
+      "prompt": "Say: 'Tell me a place in our home that is noisy, and something in the kitchen that is sticky.'",
+      "lookFor": "Fitting answers, such as the laundry room when the dryer is on, and honey or jam.",
+      "ifNotYet": "Go on a word walk around the home for a few days with one word card at a time (noisy, sticky, smooth, cozy).",
+      "standards": ["L.2.5.a"],
+      "milestone": "Secure: two fitting real-life answers with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-l02-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Words in real life",
+        "instructions_parent": "Read each question aloud. Your child writes or circles each answer, naming real things they have eaten or touched. For 7 they look back at Saturday at the Market, printed here.",
+        "items": [
+          {"type": "passage", "part": "Saturday at the Market"},
+          {"type": "problem", "text": "Yusuf wants a **crunchy** snack in his lunchbox. Name a food he could pack. ____________", "answer": "none"},
+          {"type": "problem", "text": "Name a food that is **juicy**. ____________", "answer": "none"},
+          {"type": "choice", "text": "Which is **chewy**?", "choices": ["a bagel", "a bowl of soup"]},
+          {"type": "problem", "text": "Name something in our home that is **soft**. ____________", "answer": "none"},
+          {"type": "problem", "text": "Marisol touched something **prickly** at the park. Name something it could have been. ____________", "answer": "none"},
+          {"type": "choice", "text": "Which is **sticky**?", "choices": ["tape", "a sock"]},
+          {"type": "problem", "text": "In Saturday at the Market, which food was **spicy**?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Finish the sentence with a describing word: At the movies, the ____________ popcorn crunched in Kai's mouth.", "answer": "none"},
+          {"type": "problem", "text": "Finish the sentence with a word that tells how: The baby slept ____________ in the crib.", "answer": "none"},
+          {"type": "problem", "text": "Describe your favorite food in one sentence, with a describing word and a word that tells how you eat it.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Describing words connect to real things. A peach is juicy. It drips when you bite it.", "show": {"text": "juicy, crunchy, chewy, spicy, sticky"}},
+      {
+        "type": "choose",
+        "say": "Which food is juicy?",
+        "options": [{"text": "a cracker"}, {"text": "an orange"}, {"text": "toast"}],
+        "answer": 1,
+        "hints": ["Juicy means full of juice. Which one drips when you bite it?", "Which one do people squeeze to make a drink?"]
+      },
+      {
+        "type": "choose",
+        "say": "Salsa made with hot peppers makes your mouth feel warm and tingly. What word describes it?",
+        "options": [{"text": "spicy"}, {"text": "chewy"}, {"text": "frozen"}],
+        "answer": 0,
+        "hints": ["Hot peppers make food taste hot. Which word means that?", "Is warm and tingly about how hard you chew, or about the taste?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is crunchy?",
+        "options": [{"text": "pudding"}, {"text": "soup"}, {"text": "a carrot stick"}],
+        "answer": 2,
+        "hints": ["Crunchy food makes a noise when you bite it.", "Can you crunch soup or pudding?"]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the foods. Are they chewy or crunchy?",
+        "bins": [{"text": "chewy"}, {"text": "crunchy"}],
+        "items": [{"text": "raisins", "bin": 0}, {"text": "popcorn", "bin": 1}, {"text": "a bagel", "bin": 0}, {"text": "pretzels", "bin": 1}, {"text": "gummy bears", "bin": 0}, {"text": "celery", "bin": 1}],
+        "hints": ["Does it snap and make a noise, or do you chew and chew?", "Celery and pretzels snap. Raisins and gummy bears stretch."]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is sticky?",
+        "options": [{"text": "a dry leaf"}, {"text": "honey"}, {"text": "a pillow"}],
+        "answer": 1,
+        "hints": ["Sticky things stay on your fingers.", "Which one would you need to wash off your hands?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which place is noisy?",
+        "options": [{"text": "a library"}, {"text": "a bedroom at night"}, {"text": "a busy playground"}],
+        "answer": 2,
+        "hints": ["Noisy means full of loud sounds.", "Where do lots of kids shout and laugh?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence describes the best, so you can picture it?",
+        "options": [{"text": "The dog ate."}, {"text": "The hungry dog gobbled its food quickly."}, {"text": "The dog ate food."}],
+        "answer": 1,
+        "hints": ["Which sentence has a describing word and a word that tells how?", "Look for hungry and quickly."]
+      },
+      {"type": "done", "say": "You matched words to real things and used them to describe!", "offscreen": "At your next meal, each person describes one food with a word from today, such as crunchy, juicy, chewy or creamy."}
+    ]
+  }
+}

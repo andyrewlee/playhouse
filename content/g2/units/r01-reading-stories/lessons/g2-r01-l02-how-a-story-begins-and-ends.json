@@ -1,0 +1,186 @@
+{
+  "id": "g2-r01-l02",
+  "order": 2,
+  "title": "How a story begins and ends",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.2.5", "RL.2.1"],
+  "objective": "Your child describes the overall structure of a story: how the beginning introduces the characters, setting and what a character wants, what happens in the middle, and how the ending concludes the action. They use details from the text to show how they know.",
+  "objectiveChild": "I can tell how a story's beginning sets it up and how its ending wraps it up.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The story The Crumble Cups in this lesson",
+    "Four paper plates",
+    "Sticky notes",
+    "A pencil",
+    "Crayons",
+    "Three or four picture books from home"
+  ],
+  "vocabulary": [
+    {"word": "beginning", "meaning": "The first part of a story. It tells who is in it, where and when it happens, and what a character wants."},
+    {"word": "middle", "meaning": "The part where the problem happens and the characters try to fix it."},
+    {"word": "ending", "meaning": "The last part. It finishes the action and shows how things turn out."},
+    {"word": "structure", "meaning": "How the parts of a story are put together, from beginning to end."}
+  ],
+  "prerequisites": ["g2-r01-l01", "g1-r01-l03"],
+  "checks": [
+    {
+      "id": "g2-r01-l02-c1",
+      "prompt": "Ask: 'What does the beginning of The Crumble Cups tell us? Read me the sentences that tell it.'",
+      "lookFor": "Who (Jada and her dad), where (the kitchen), when (Saturday morning) and what Jada wants (to bring twenty-four muffins to the bake sale on Monday to raise money for class library books), read from the first paragraph.",
+      "ifNotYet": "Read only the first paragraph and ask one question at a time: 'Who is here? Where are they? When is it? What does Jada want?'",
+      "standards": ["RL.2.5", "RL.2.1"],
+      "milestone": "Names who, where, when and the goal from the beginning, with the sentences that tell them."
+    },
+    {
+      "id": "g2-r01-l02-c2",
+      "prompt": "Ask: 'How does the ending wrap up the story? What turns out all right?'",
+      "lookFor": "Every crumble cup sells, the class gets money for six new books, and Jada says a mess can be the start of a new idea, so the problem of having only twelve muffins is solved.",
+      "ifNotYet": "Ask: 'At the start, Jada wanted to help buy books. At the end, did that happen? How do you know?'",
+      "standards": ["RL.2.5"],
+      "milestone": "Explains how the ending finishes the action and connects it to the goal from the beginning."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-r01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How a story begins and ends",
+        "instructions_parent": "Reread The Crumble Cups together, taking turns by paragraph. Then read each task aloud. Your child answers out loud and writes a few words on the line.",
+        "items": [
+          {"type": "passage", "part": "The Crumble Cups"},
+          {"type": "problem", "text": "Who are the characters at the beginning?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Omar says the story begins at the bake sale. Is Omar right? Where and when does it really begin?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What does Jada want at the beginning, and why?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Lucía missed the middle of the story. Tell Lucía what goes wrong.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "How does Jada feel when the muffins break? What words show it?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What idea does Jada have?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "How does the ending show that the problem is solved?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "How is Jada different at the ending from how she was in the middle?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Read me the last sentence. Why is it a good way to end the story?"},
+          {"type": "oral", "text": "Your little cousin starts every story with \"And then.\" Make up a beginning sentence your cousin could use, with who, where and when. Then tell me an ending that wraps it up."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read The Crumble Cups together before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A story's beginning tells who, where, when and what a character wants. The ending finishes the action and shows how things turn out.",
+        "show": {"text": "Beginning. Middle. Ending."}
+      },
+      {
+        "type": "choose",
+        "say": "What does the beginning of Jada's story tell us?",
+        "options": [
+          {"text": "Jada and her dad are baking muffins for a bake sale."},
+          {"text": "Every crumble cup is sold by lunchtime."},
+          {"text": "Mr. Ortiz asks who invented crumble cups."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Read the very first paragraph again. What are Jada and Dad doing?",
+          "Two of these happen on Monday at school. Which one happens on Saturday morning?"
+        ],
+        "praise": "Yes. The beginning tells who, where and what they are doing."
+      },
+      {
+        "type": "choose",
+        "say": "What does Jada want at the beginning of the story?",
+        "options": [{"text": "To win a baking contest"}, {"text": "To bring twenty-four muffins to the bake sale"}, {"text": "To go to the park"}],
+        "answer": 1,
+        "hints": [
+          "What did Jada promise to bring?",
+          "Jada said, 'Twenty-four perfect muffins.' Why did she need so many?"
+        ],
+        "praise": "Right. The beginning tells us her goal."
+      },
+      {
+        "type": "sort",
+        "say": "Is it from the beginning or the ending? Sort each sentence.",
+        "bins": [{"text": "Beginning"}, {"text": "Ending"}],
+        "items": [
+          {"text": "On Saturday morning, Jada's kitchen smelled like blueberries.", "bin": 0},
+          {"text": "Jada had promised to bring twenty-four muffins.", "bin": 0},
+          {"text": "By lunchtime every cup was gone.", "bin": 1},
+          {"text": "'Sometimes a mess is the start of a new idea.'", "bin": 1}
+        ],
+        "hints": [
+          "Which sentences set up the story, and which ones finish it?",
+          "Saturday is when the baking starts. Monday is the bake sale. Which day is the ending?"
+        ],
+        "praise": "Nice sorting. You can tell a setting-up sentence from a wrapping-up sentence."
+      },
+      {
+        "type": "order",
+        "say": "Put Jada's story in order, from beginning to ending.",
+        "items": [
+          {"text": "Jada and Dad bake blueberry muffins."},
+          {"text": "The hot tray tips and the muffins break into crumbs."},
+          {"text": "Jada has the idea of putting crumbs on yogurt."},
+          {"text": "They make twelve crumble cups."},
+          {"text": "Every cup sells at the bake sale."}
+        ],
+        "hints": [
+          "What happened first, before anything went wrong?",
+          "Jada had her idea after the muffins broke. What did they make next?"
+        ],
+        "praise": "Yes! Beginning, middle and ending, in order."
+      },
+      {
+        "type": "choose",
+        "say": "How does the ending finish the story's action?",
+        "options": [
+          {"text": "The tray tips over."},
+          {"text": "Jada ties on her apron."},
+          {"text": "The cups sell out and the class gets money for new books."}
+        ],
+        "answer": 2,
+        "hints": [
+          "At the beginning, the bake sale was to raise money. Did that happen?",
+          "Which sentence tells how things turned out on Monday?"
+        ],
+        "praise": "Right. The ending shows the goal was reached."
+      },
+      {
+        "type": "choose",
+        "say": "A new story begins: Omar wanted to see a real owl. Every night he looked out his window, but he never saw one. Which is the best ending?",
+        "options": [
+          {"text": "Omar ate a sandwich."},
+          {"text": "One night, an owl landed on the fence. Omar smiled and whispered, 'Finally!'"},
+          {"text": "Omar's sister likes cats."}
+        ],
+        "answer": 1,
+        "hints": [
+          "What did Omar want at the beginning?",
+          "A good ending finishes what the beginning started. Which one tells if Omar saw an owl?"
+        ],
+        "praise": "Yes. That ending answers what the beginning set up."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence would make the best beginning for a story?",
+        "options": [
+          {"text": "And that is why Lena always keeps a towel by the door."},
+          {"text": "The kitten was dry and happy at last."},
+          {"text": "One rainy morning, Lena found a tiny kitten shivering on her porch."}
+        ],
+        "answer": 2,
+        "hints": [
+          "A beginning tells who, where and when. Which sentence tells all three?",
+          "Two of these sound like the story is already finished. Which one sounds like it is just starting?"
+        ],
+        "praise": "Yes. It tells who, where and when, and gives us a problem."
+      },
+      {
+        "type": "done",
+        "say": "You know how stories begin and end!",
+        "offscreen": "Read the first page and the last page of a picture book with your grown-up. What did the beginning set up, and how did the ending wrap it up?"
+      }
+    ]
+  }
+}

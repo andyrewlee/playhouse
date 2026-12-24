@@ -1,0 +1,147 @@
+{
+  "id": "g6-s01",
+  "number": 60,
+  "title": "Particles and matter",
+  "theme": "What is matter, up close? Build molecules and crystals, explain solids, liquids and gases by the way their particles move, find out why melting ice won't warm up, and trace plastic back to the ground it came from.",
+  "lessons": [
+    "g6-s01-l01",
+    "g6-s01-l02",
+    "g6-s01-l03",
+    "g6-s01-l04"
+  ],
+  "guide": [
+    {
+      "heading": "Learn it yourself first",
+      "file": "parent-guide.md",
+      "nest": true
+    },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g6-s01-check-01",
+      "prompt": "Say: 'Here is C2H6. It's a gas called ethane. What atoms are in one molecule, and how many altogether? Build or draw it. Join the carbons to each other first.'",
+      "lookFor": "2 carbons and 6 hydrogens, 8 atoms in all. The model has the carbons joined, with 3 hydrogens on each.",
+      "ifNotYet": "Revisit g6-s01-l01. Play Molecule Market from that lesson, and say each formula aloud, letter by letter, before you score it. Then ask again with C3H8.",
+      "standards": [
+        "MS-PS1-1"
+      ],
+      "lessons": [
+        "g6-s01-l01"
+      ]
+    },
+    {
+      "id": "g6-s01-check-02",
+      "prompt": "Say: 'Ice melts into water molecules. When salt melts, there are no salt molecules in it. Explain how that can be, and draw a bit of each.'",
+      "lookFor": "Water comes in groups of 3 atoms that stay together. Salt is sodium and chlorine in turns with no separate groups. Both drawings show the difference.",
+      "ifNotYet": "Revisit g6-s01-l01. Build the salt square and a few water molecules side by side, and have your child try to lift out one whole unit of each.",
+      "standards": [
+        "MS-PS1-1"
+      ],
+      "lessons": [
+        "g6-s01-l01"
+      ]
+    },
+    {
+      "id": "g6-s01-check-03",
+      "prompt": "Show a capped, empty bottle. Say: 'I leave this on a sunny windowsill and it feels tight. That night it feels soft. No air got in or out. What did the particles do?'",
+      "lookFor": "In the sun they moved faster and hit the sides harder. At night they slowed down and hit less hard. The number and size of the particles didn't change.",
+      "ifNotYet": "Revisit g6-s01-l02. Repeat the balloon and bottle in warm and cold water, and have your child explain it first with beans and then with a drawing.",
+      "standards": [
+        "MS-PS1-4"
+      ],
+      "lessons": [
+        "g6-s01-l02"
+      ]
+    },
+    {
+      "id": "g6-s01-check-04",
+      "prompt": "Show this list: minute 0, 10 °C; minute 2, 32 °C; minute 4, 44 °C; minute 6, 44 °C; minute 8, 44 °C; minute 10, 58 °C. Say: 'A solid was heated steadily. Sketch the graph. What happened at 44 degrees, and what were the particles doing?'",
+      "lookFor": "A graph that rises, goes flat at 44 °C and rises again. It was melting; the heat was pulling particles out of place instead of speeding them up.",
+      "ifNotYet": "Revisit g6-s01-l03. Plot the ice numbers again from your table, and put the words 'speeding up' and 'breaking loose' on it. Then try a made-up set of numbers.",
+      "standards": [
+        "MS-PS1-4"
+      ],
+      "lessons": [
+        "g6-s01-l03"
+      ]
+    },
+    {
+      "id": "g6-s01-check-05",
+      "prompt": "Say: 'Choose something plastic in this room. Take me from the natural resource to the finished thing, and tell me what a polymer has to do with it.'",
+      "lookFor": "Natural gas, oil or a plant; small molecules made from it; those linked into a long chain, the polymer; shaped into the object.",
+      "ifNotYet": "Revisit g6-s01-l04. Play Back to the Ground from that lesson a few times a week, and make the paper clip chain again while telling the story.",
+      "standards": [
+        "MS-PS1-3"
+      ],
+      "lessons": [
+        "g6-s01-l04"
+      ]
+    },
+    {
+      "id": "g6-s01-check-06",
+      "prompt": "Say: 'Hospitals use a lot of throwaway plastic. Give me the best reason for it and the best reason against it. Where would you look to check your facts?'",
+      "lookFor": "For: it's clean, so germs aren't passed on. Against: it becomes waste that doesn't rot, or it uses oil and gas. A source with nothing to sell, or two sources compared.",
+      "ifNotYet": "Revisit g6-s01-l04. Pick one household plastic and make a two-column list, good and harm, with one looked-up fact in each column.",
+      "standards": [
+        "MS-PS1-3"
+      ],
+      "lessons": [
+        "g6-s01-l04"
+      ]
+    },
+    {
+      "id": "g6-s01-check-07",
+      "prompt": "Say: 'Onions are frying. You smell them in the next room before you hear them. Would you smell them sooner or later if the house were very cold? Explain with particles.'",
+      "lookFor": "Later. Particles from the onions spread through the air by moving and bumping, and in cold air they move more slowly.",
+      "ifNotYet": "Revisit g6-s01-l02. Race the color drops in hot and cold water again, then open a jar of something smelly and time how long it takes to reach the other side of the room.",
+      "standards": [
+        "MS-PS1-4"
+      ],
+      "lessons": [
+        "g6-s01-l02"
+      ]
+    },
+    {
+      "id": "g6-s01-check-08",
+      "prompt": "Draw a circle with 6 big dots spread out for 'hot water', and one with 6 tiny dots squeezed together for 'cold water'. Say: 'Someone drew these. What did they get right, and what would you fix?'",
+      "lookFor": "Right: hot particles tend to spread out a little. Fix: the dots should be the same size, liquid particles should nearly touch in both, and the hot ones need to show faster motion.",
+      "ifNotYet": "Revisit g6-s01-l02. Trace one bean for every dot, and draw the same ten particles cold, warm and hot, changing only the motion lines and the gaps.",
+      "standards": [
+        "MS-PS1-4"
+      ],
+      "lessons": [
+        "g6-s01-l02"
+      ]
+    },
+    {
+      "id": "g6-s01-check-m1",
+      "prompt": "Say: 'Butter goes in a warm pan. It melts, then it browns and smells nutty. In which part do the molecules stay the same? In which part might new ones be forming? How do you know?'",
+      "lookFor": "Melting keeps the same molecules, which only slide apart. Browning likely makes new ones, because the color and smell are new and it doesn't go back when it cools.",
+      "ifNotYet": "Revisit g6-s01-l01 and g6-s01-l03. Melt and harden a bit of butter, then ask whether toast can be turned back into bread. Compare 'moved apart' with 'made into something else'.",
+      "standards": [
+        "MS-PS1-1",
+        "MS-PS1-4"
+      ],
+      "lessons": [
+        "g6-s01-l01",
+        "g6-s01-l03"
+      ]
+    },
+    {
+      "id": "g6-s01-check-m2",
+      "prompt": "Say: 'A company sells a plastic pack filled with gel that melts at 5 °C, to keep medicine cool. Why does melting help? And what would you want to know about the plastic?'",
+      "lookFor": "While the gel melts it takes in heat and stays near 5 °C, so the medicine does too. A sensible question about the plastic, such as what it's made from, whether it leaks or what happens to it afterward.",
+      "ifNotYet": "Revisit g6-s01-l03 and g6-s01-l04. Look at the flat part of the ice graph and ask what it could be useful for, then trace the pack's plastic back to its source.",
+      "standards": [
+        "MS-PS1-4",
+        "MS-PS1-3"
+      ],
+      "lessons": [
+        "g6-s01-l03",
+        "g6-s01-l04"
+      ]
+    }
+  ]
+}

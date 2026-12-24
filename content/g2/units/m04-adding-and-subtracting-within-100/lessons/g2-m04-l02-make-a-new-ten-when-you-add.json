@@ -1,0 +1,149 @@
+{
+  "id": "g2-m04-l02",
+  "order": 2,
+  "title": "Make a new ten when you add",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.NBT.B.5", "MP5"],
+  "objective": "Your child adds two two-digit numbers when the ones make 10 or more, such as 38 + 45. They add the tens and the ones, trade 10 ones for a new ten, or make the next ten first (38 + 2 = 40, then 40 + 43 = 83), and explain which way they chose.",
+  "objectiveChild": "I can add two-digit numbers and make a new ten when the ones fill up.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "Paper tens strips and ones squares",
+    "A place-value mat: a sheet of paper with two columns labeled Tens and Ones",
+    "An egg carton cut down to 10 cups",
+    "Index cards",
+    "Paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "regroup", "meaning": "Trade 10 ones for 1 ten. The number stays the same, it is just grouped a new way."},
+    {"word": "new ten", "meaning": "The ten you make when the ones add up to 10 or more."},
+    {"word": "friendly number", "meaning": "A number that is easy to add, like a tens number. 40 is friendlier than 38."}
+  ],
+  "prerequisites": ["g2-m04-l01", "g2-m01-l01"],
+  "checks": [
+    {
+      "id": "g2-m04-l02-c1",
+      "prompt": "Write 47 + 36. Say: 'Solve it. Did you make a new ten? Show me where it went.'",
+      "lookFor": "83. Your child adds 40 + 30 = 70 and 7 + 6 = 13, then 70 + 13 = 83, or trades 10 ones squares for a tens strip.",
+      "ifNotYet": "Play Full Carton (in this lesson's hands-on activities) for a week, trading 10 ones for a ten each time the ones fill up. Then ask again.",
+      "standards": ["2.NBT.B.5"],
+      "milestone": "Both checks right on one day, with the new ten explained."
+    },
+    {
+      "id": "g2-m04-l02-c2",
+      "prompt": "Write 28 + 57. Say: 'Solve it a different way from last time. Tell me your steps.'",
+      "lookFor": "85, by a second strategy, such as '28 + 2 is 30, and 57 - 2 is 55, 30 + 55 is 85' or jumps on a number line through 80.",
+      "ifNotYet": "Each day for a week, solve one problem two ways side by side, breaking apart and making the next ten. Ask 'Did both ways get the same sum?'",
+      "standards": ["2.NBT.B.5"],
+      "milestone": "Both checks right on one day, with the new ten explained."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m04-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Make a new ten when you add",
+        "instructions_parent": "Before each problem your child peeks at the ones and says \"new ten\" or \"no new ten.\" They write each answer, using strips, the ten-cup carton, a friendly number or a number line. Read the stories in problems 2, 5, 8 and 10 aloud.",
+        "items": [
+          {"type": "equation", "expression": "27 + 15 = ___"},
+          {"type": "equation", "text": "Nia's family picked 38 strawberries on Saturday and 24 on Sunday. How many strawberries in all?", "expression": "38 + 24 = ___"},
+          {"type": "equation", "expression": "45 + 37 = ___"},
+          {"type": "equation", "expression": "19 + 46 = ___"},
+          {"type": "equation", "text": "Hiroshi has 56 building bricks and gets a set with 28 more. How many bricks now?", "expression": "56 + 28 = ___"},
+          {"type": "equation", "text": "Solve. How did you know there would be a new ten?", "expression": "67 + 25 = ___"},
+          {"type": "equation", "expression": "34 + 59 = ___"},
+          {"type": "problem", "text": "Zainab has 48 marbles. Her cousin gives her 35 more. How many marbles does Zainab have now?", "answer": "box", "work": 0.9},
+          {"type": "equation", "expression": "51 + 37 = ___"},
+          {"type": "equation", "text": "Diego has 28 cents. The pencil costs 63 cents. How much more does Diego need?", "expression": "28 + ___ = 63"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "38 plus 45. The tens make 70. The ones make 13, that is a new ten and 3. 70 and 13 make 83.", "show": {"text": "38 + 45 = 83"}},
+      {
+        "type": "equation",
+        "say": "47 plus 35 is what number?",
+        "a": 47,
+        "b": 35,
+        "op": "+",
+        "options": [72, 82, 712],
+        "answer": 82,
+        "hints": [
+          "Add the tens. 40 and 30 make how many?",
+          "7 ones and 5 ones make 12. That is a new ten and 2 ones. Add 70 and 12."
+        ],
+        "praise": "You made a new ten."
+      },
+      {
+        "type": "choose",
+        "say": "Does 56 plus 27 make a new ten?",
+        "options": [{"text": "Yes"}, {"text": "No"}],
+        "answer": 0,
+        "hints": [
+          "How many ones do 6 and 7 make?",
+          "Is that 10 or more?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "29 plus 54 is what number?",
+        "a": 29,
+        "b": 54,
+        "op": "+",
+        "options": [73, 83, 713],
+        "answer": 83,
+        "hints": [
+          "29 is close to 30. How many more does it need?",
+          "Move 1 from 54 over to 29. Now add 30 and 53."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy says 46 plus 38 is 74. What did Teddy forget?",
+        "options": [{"text": "the new ten"}, {"text": "the 3 tens"}, {"text": "nothing, Teddy is right"}],
+        "answer": 0,
+        "hints": [
+          "6 ones and 8 ones make how many ones?",
+          "14 ones is 1 ten and 4 ones. Did Teddy add that ten to the tens?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "65 plus 28 is what number?",
+        "a": 65,
+        "b": 28,
+        "op": "+",
+        "options": [83, 93, 813],
+        "answer": 93,
+        "hints": [
+          "60 and 20 make how many?",
+          "5 ones and 8 ones make 13. Add 80 and 13."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "19 plus 66 is what number?",
+        "a": 19,
+        "b": 66,
+        "op": "+",
+        "options": [75, 85, 715],
+        "answer": 85,
+        "hints": [
+          "Make 19 into 20 by taking 1 from 66. What is left of 66?",
+          "Now add 20 and 65."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You made new tens when the ones filled up.",
+        "offscreen": "Roll a die four times to make two numbers. Add them. Did you make a new ten?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "id": "g8-m02-l02",
+  "order": 2,
+  "title": "Zero and negative exponents",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.EE.A.1", "MP7"],
+  "objective": "Your child works out what a zero or negative exponent must mean, from a pattern (each step down divides by the base) and from the dividing rule (5³ ÷ 5³ = 5⁰ = 1, and 3² ÷ 3⁵ = 3⁻³ = 1/27). They then use all the properties of integer exponents to write equivalent numerical expressions, such as 3² × 3⁻⁵ = 3⁻³ = 1/27 and 10⁻² × 10⁵ = 10³.",
+  "objectiveChild": "I can explain what zero and negative exponents mean and use the exponent rules with them.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A strip of printer paper 16 centimeters long",
+    "Scissors",
+    "A ruler",
+    "A calculator with a power key",
+    "Index cards",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "zero exponent", "meaning": "Any nonzero number to the power 0 equals 1, such as 7⁰ = 1. It is the result of dividing a power by itself."},
+    {"word": "negative exponent", "meaning": "A negative exponent means the reciprocal of the positive power: 2⁻³ = 1/2³ = 1/8. It is not a negative number."},
+    {"word": "reciprocal", "meaning": "The number you multiply by to get 1. The reciprocal of 8 is 1/8, and the reciprocal of 2/3 is 3/2."},
+    {"word": "integer exponent", "meaning": "An exponent that is a whole number or its opposite: ..., −2, −1, 0, 1, 2, ..."}
+  ],
+  "prerequisites": ["g8-m02-l01"],
+  "checks": [
+    {
+      "id": "g8-m02-l02-c1",
+      "prompt": "Write 6⁰, 4⁻², 10⁻³ and (1/2)⁻³. Say: 'Find the value of each one.'",
+      "lookFor": "1, 1/16, 0.001 (or 1/1,000) and 8. None of them is negative. For (1/2)⁻³, your child takes the reciprocal, 2, and cubes it.",
+      "ifNotYet": "Build the pattern ladder again for the base: start at the cube and divide by the base on each step down, saying each value out loud. Do one base a day for a week.",
+      "standards": ["8.EE.A.1"],
+      "milestone": "All checks right on one day, with a reason given for at least one."
+    },
+    {
+      "id": "g8-m02-l02-c2",
+      "prompt": "Write 3² × 3⁻⁵ and 7⁴ ÷ 7⁶. Say: 'Write each one as a single power, and then as a fraction.'",
+      "lookFor": "3⁻³ = 1/27 and 7⁻² = 1/49. Your child adds the exponents for the product (2 + (−5)) and subtracts them for the quotient (4 − 6).",
+      "ifNotYet": "Write 7⁴ ÷ 7⁶ as a fraction with the factors written out and cross out matching pairs: two 7s stay on the bottom, so it is 1/7², which is 7⁻². Do one problem a day this way for a week.",
+      "standards": ["8.EE.A.1", "MP7"],
+      "milestone": "All checks right on one day, with a reason given for at least one."
+    },
+    {
+      "id": "g8-m02-l02-c3",
+      "prompt": "Say: 'Noor says 5⁰ is 0, because there are no 5s. Convince Noor that 5⁰ must be 1.'",
+      "lookFor": "A real argument: 5² ÷ 5² is 25 ÷ 25 = 1, and by the dividing rule it is also 5⁰, so 5⁰ = 1. Or the pattern 5² = 25, 5¹ = 5, so dividing by 5 again gives 5⁰ = 1.",
+      "ifNotYet": "Have your child find 5³ ÷ 5³ two ways: as 125 ÷ 125, and with the subtracting rule. Ask 'Both ways must agree. So what has to be true about 5⁰?' Come back to it after a few days.",
+      "standards": ["8.EE.A.1", "MP7"],
+      "milestone": "All checks right on one day, with a reason given for at least one."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Zero and negative exponents",
+        "instructions_parent": "Your child finds each value and writes it in the box, as a fraction or a decimal as it fits. For any they doubt, they build a short ladder in the work space.",
+        "items": [
+          {"type": "problem", "text": "4⁰", "answer": "box", "box_width": 1.3},
+          {"type": "problem", "text": "3⁻²", "answer": "box", "box_width": 1.3},
+          {"type": "problem", "text": "A sheet of paper is about 10⁻⁴ meters thick. Write 10⁻⁴ as a decimal.", "answer": "box", "box_width": 1.5},
+          {"type": "problem", "text": "Aroha halves a 1-meter ribbon 5 times, keeping one piece each time. The piece is 2⁻⁵ meters long. What fraction of a meter is that?", "answer": "box", "box_width": 1.3},
+          {"type": "problem", "text": "6² × 6⁻⁵ (as one power, then as a fraction)", "answer": "box", "box_width": 1.8, "work": 0.6},
+          {"type": "problem", "text": "7⁴ ÷ 7⁶ (as one power, then as a fraction)", "answer": "box", "box_width": 1.8, "work": 0.6},
+          {"type": "problem", "text": "Dmitri shrinks a photo to 1/5 of its width, then shrinks that to 1/5 again: (5⁻¹)². Write it as one power and as a fraction.", "answer": "box", "box_width": 1.5, "work": 0.6},
+          {"type": "problem", "text": "A cookie recipe is doubled 5 times, then halved 5 times: 2⁵ × 2⁻⁵. How many times the original recipe is it?", "answer": "box", "box_width": 1.5, "work": 0.5},
+          {"type": "problem", "text": "(2/5)⁻²", "answer": "box", "box_width": 1.5, "work": 0.6},
+          {"type": "problem", "text": "10⁻² × 10⁵ ÷ 10⁻¹ (as one power, then as a whole number)", "answer": "box", "box_width": 1.8, "work": 0.7}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Each step down the ladder divides by 2. So 2⁰ is 1, and 2⁻¹ is one half.", "show": [{"text": "2² = 4"}, {"text": "2¹ = 2"}, {"text": "2⁰ = 1"}, {"text": "2⁻¹ = 1/2"}]},
+      {
+        "type": "choose",
+        "say": "What is 2⁻³?",
+        "options": [{"text": "−8"}, {"text": "−6"}, {"text": "1/8"}, {"text": "8"}],
+        "answer": 2,
+        "hints": [
+          "Follow the ladder: 2⁰ is 1, and each step down divides by 2 again.",
+          "2⁻¹ is 1/2 and 2⁻² is 1/4. Divide by 2 one more time."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 7⁰?",
+        "options": [{"text": "1"}, {"text": "0"}, {"text": "7"}],
+        "answer": 0,
+        "hints": [
+          "Think of 7² ÷ 7². What is any number, except 0, divided by itself?",
+          "The dividing rule says 7² ÷ 7² is 7 to the 2 minus 2. What is 49 ÷ 49?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Write 3² × 3⁻⁵ as one power.",
+        "options": [{"text": "3⁻¹⁰"}, {"text": "3⁷"}, {"text": "9⁻³"}, {"text": "3⁻³"}],
+        "answer": 3,
+        "hints": [
+          "The bases match, so add the exponents. What is 2 + (−5)?",
+          "The base stays 3. Only the exponent changes."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 3⁻³ as a fraction?",
+        "options": [{"text": "−27"}, {"text": "1/27"}, {"text": "−9"}, {"text": "1/9"}],
+        "answer": 1,
+        "hints": [
+          "A negative exponent means the reciprocal of the positive power. What is 3³?",
+          "3 × 3 × 3 is 27. Now take its reciprocal."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is each value less than 1, equal to 1, or greater than 1?",
+        "bins": [{"text": "Less than 1"}, {"text": "Equal to 1"}, {"text": "Greater than 1"}],
+        "items": [
+          {"text": "2⁻¹", "bin": 0},
+          {"text": "10⁻²", "bin": 0},
+          {"text": "6⁻²", "bin": 0},
+          {"text": "5⁰", "bin": 1},
+          {"text": "4³ × 4⁻³", "bin": 1},
+          {"text": "(1/2)⁻²", "bin": 2},
+          {"text": "3⁵ ÷ 3²", "bin": 2}
+        ],
+        "hints": [
+          "Turn each one into a single power first. A positive exponent on a number bigger than 1 makes it bigger; a negative exponent makes a fraction.",
+          "(1/2)⁻² means the reciprocal of (1/2)², and the reciprocal of 1/4 is 4. And 4³ × 4⁻³ is 4 to the 3 + (−3)."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these in order from least to greatest.",
+        "items": [{"text": "10⁻²"}, {"text": "2⁻³"}, {"text": "3⁻¹"}, {"text": "2⁰"}, {"text": "(1/2)⁻²"}],
+        "hints": [
+          "Write each one as a fraction or a decimal: 10⁻² is 1/100 and 2⁻³ is 1/8.",
+          "3⁻¹ is 1/3, 2⁰ is 1 and (1/2)⁻² is 2². Compare all five."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which power of 10 equals 0.001?",
+        "options": [{"text": "10³"}, {"text": "−10³"}, {"text": "10⁻²"}, {"text": "10⁻³"}],
+        "answer": 3,
+        "hints": [
+          "0.001 is one thousandth, which is 1/1,000. Write 1,000 as a power of 10.",
+          "One over a power of 10 has a negative exponent."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You explained what zero and negative exponents mean and used them with the exponent rules.",
+        "offscreen": "Look at a ruler marked in millimeters. A millimeter is 10⁻³ meters. What power of 10 is a centimeter?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "id": "k2-u01-l07",
+  "order": 7,
+  "title": "The Last Number Tells How Many",
+  "strand": "math",
+  "domain": "counting-cardinality",
+  "standards": ["K.CC.B.4.b", "K.CC.B.5"],
+  "skills": ["cc-cardinality", "cc-how-many"],
+  "foundations": ["ELOF P-MATH 3", "CA PLF Number Sense 1.5"],
+  "objective": "I can count a group and tell how many. The last number I say tells how many.",
+  "objectiveChild": "I can count a group and tell how many. The last number I say tells how many.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "10 small toys (cars animals blocks)",
+    "a dish towel or cloth",
+    "a stuffed animal or puppet",
+    "a basket or bowl",
+    "dot cards 1 to 4 for the warm-up"
+  ],
+  "manipulatives": ["counters", "dot-cards"],
+  "vocabulary": ["how many", "the last number", "so there are", "the same", "altogether / in all"],
+  "review": ["k2-u01-l05", "k2-u01-l06"],
+  "checks": [
+    {
+      "id": "k2-u01-l07-check",
+      "prompt": "During play, your child counts 6 to 10 objects. Say: \"So how many?\" Then cover them: \"How many are under the towel?\" Then spread out another group your child has counted: \"Are there more now, or the same?\"",
+      "lookFor": "answers with the last number without counting again, even when hidden; says it's the same when spread out (or counts to check and says \"same\"); on 2 different days.",
+      "ifNotYet": "Almost: answers with the last number for groups up to 5, but recounts for bigger groups; or thinks spread-out groups are \"more.\"\nNot yet: counts again every time, or answers with a random number.",
+      "standards": ["K.CC.B.4.b"],
+      "ifEasy": "Give me some. \"Can you give me 6 cars?\" Your child counts out exactly 6 from a bigger pile and stops. (This is Unit 2's lesson; try it as a game.)",
+      "milestone": "After counting a group of up to 10, answers 'How many?' with the last number counted without counting again, even when the group is hidden, and says the amount stays the same when the group is spread out or counted from the other end, on 2 different days, in 2 formats (Hide and Tell, and the Day 2 snack shop or the app)."
+    }
+  ],
+  "printablePdfs": ["printables/u01/k2-u01-l07.pdf"],
+  "printableSpec": {
+    "page_title": "How Many?",
+    "instructions_for_parent": "Read each line aloud. Your child touches and counts each picture. After counting, ask 'So how many?' and listen for the last number, without counting again. Read numbers to your child if they don't know them yet. You can write the number your child says.",
+    "sections": [
+      {
+        "type": "count_and_circle",
+        "prompt": "Count. The last number you say tells how many. Circle how many.",
+        "items": [
+          {"picture": "car", "count": 5, "choices": [4, 5, 6]},
+          {"picture": "duck", "count": 3, "choices": [1, 3, 5]},
+          {"picture": "cupcake", "count": 4, "choices": [2, 4, 5]}
+        ]
+      },
+      {
+        "type": "count_and_write",
+        "prompt": "Count each group. Say 'So there are ___!' Write the number or draw that many dots.",
+        "items": [{"picture": "star", "count": 7}, {"picture": "heart", "count": 9}]
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Trace around your hand. Count your fingers. How many? Say it!",
+        "lines": 0
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "When we count, the last number we say tells how many. One, two, three. Three!",
+        "show": {"dots": 3}
+      },
+      {
+        "type": "count",
+        "say": "Tap each duck as you count. How many ducks?",
+        "picture": "duck",
+        "count": 3,
+        "arrangement": "line",
+        "options": [3, 2],
+        "answer": 3
+      },
+      {
+        "type": "choose",
+        "say": "Bear counted: one, two, three, four. How many cookies?",
+        "options": [{"numeral": "1"}, {"numeral": "4"}],
+        "answer": 1
+      },
+      {
+        "type": "count",
+        "say": "Tap each car as you count. How many cars?",
+        "picture": "car",
+        "count": 5,
+        "arrangement": "line",
+        "options": [4, 5, 6],
+        "answer": 5
+      },
+      {
+        "type": "choose",
+        "say": "You counted: one, two, three, four, five. How many?",
+        "options": [{"numeral": "1"}, {"numeral": "3"}, {"numeral": "5"}],
+        "answer": 2
+      },
+      {
+        "type": "count",
+        "say": "These balls are spread out. Count them. How many?",
+        "picture": "ball",
+        "count": 4,
+        "arrangement": "scatter",
+        "options": [4, 5, 3],
+        "answer": 4
+      },
+      {
+        "type": "build",
+        "say": "Put 7 cookies on the plate. Then say how many.",
+        "target": 7,
+        "container": "plate",
+        "item": "cookie"
+      },
+      {
+        "type": "count",
+        "say": "Count the stars in the circle. How many?",
+        "picture": "star",
+        "count": 5,
+        "arrangement": "circle",
+        "options": [5, 4],
+        "answer": 5
+      },
+      {
+        "type": "show",
+        "say": "Now play Hide and Tell with your grown-up. Count, hide, and tell how many!",
+        "show": {"picture": "teddy bear"}
+      },
+      {"type": "done", "say": "You used the last number to tell how many!"}
+    ]
+  }
+}

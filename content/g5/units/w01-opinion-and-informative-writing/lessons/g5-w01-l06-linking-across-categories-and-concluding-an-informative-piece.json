@@ -1,0 +1,171 @@
+{
+  "id": "g5-w01-l06",
+  "order": 6,
+  "title": "Linking across categories and concluding an informative piece",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.5.2.c", "W.5.2.e"],
+  "objective": "Your child links ideas within a section and across sections, or categories of information, with words, phrases and clauses such as especially, in contrast, similarly, on the other hand, while and just as. Your child ends with a concluding statement or section related to the information that wraps up every section without adding new facts or opinions, and finishes a whole informative piece.",
+  "objectiveChild": "I can link ideas inside and across my sections with words like in contrast, especially and similarly, and end with a conclusion that wraps up all my information.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The model piece Two Ways to Fly: Birds and Bats in this lesson, copied or printed in large type",
+    "An umbrella",
+    "A feather or a picture of a bird's wing",
+    "About 20 index cards",
+    "A marker",
+    "Three sheets of paper",
+    "Sticky notes",
+    "Highlighters in two colors",
+    "Lined paper",
+    "A pencil",
+    "Your child's informative piece from lessons 4 and 5",
+    "Two objects from around the house, such as a spoon and a fork",
+    "A short nonfiction book with headings",
+    "A timer"
+  ],
+  "vocabulary": [
+    {"word": "category", "meaning": "A group of related information, such as one section of a piece or one of two things being compared."},
+    {"word": "in contrast", "meaning": "A phrase that shows a difference between two ideas or two categories."},
+    {"word": "similarly", "meaning": "A word that shows a likeness: this idea is like the one before."},
+    {"word": "especially", "meaning": "A word that points to one example that stands out the most."},
+    {"word": "on the other hand", "meaning": "A phrase that turns to a different side or a different thing."},
+    {"word": "concluding section", "meaning": "The last part of a piece. In an informative piece it wraps up the information from every section, with no new facts and no opinion."}
+  ],
+  "prerequisites": ["g5-w01-l05"],
+  "checks": [
+    {
+      "id": "g5-w01-l06-c1",
+      "prompt": "Say these sentences and ask your child to fill each blank with in contrast, especially, similarly or while: 'Frogs have smooth, wet skin. ___, toads have dry, bumpy skin.' 'Many frogs are good jumpers. Tree frogs, ___, can leap from branch to branch.' 'Frogs lay their eggs in water. ___, most toads lay their eggs in water too.' '___ frogs have long back legs for leaping, toads have shorter legs for hopping and walking.'",
+      "lookFor": "In contrast, especially, Similarly, While, in that order, with your child able to name the job of each: a difference, a standout example, a likeness, a difference inside one sentence.",
+      "ifNotYet": "Write the four links on cards with their jobs underneath: difference, stands out, same, difference in one sentence. For each blank, ask 'Are these two ideas alike or different? Is one example standing out?' and let your child choose the card.",
+      "standards": ["W.5.2.c"],
+      "milestone": "Links ideas within and across categories with words, phrases and clauses chosen for their job."
+    },
+    {
+      "id": "g5-w01-l06-c2",
+      "prompt": "Read aloud Rivers of Ice: How Glaciers Shape the Land from lesson 5 without its last sentence. Say: 'Write a new concluding section that wraps up all three sections. No opinions and no new facts.'",
+      "lookFor": "A concluding statement or section that touches all three sections (how a glacier forms, how it moves, how it changes the land), adds no new facts and gives no opinion. A closing thought for the reader, such as noticing U-shaped valleys, is a plus.",
+      "ifNotYet": "Your child touches each heading and says one key idea from it, then joins the three ideas into one or two sentences. Ask 'Is anything here new? Is anything an opinion?'",
+      "standards": ["W.5.2.e"],
+      "milestone": "Writes a conclusion that wraps up every section of an informative piece with nothing new."
+    },
+    {
+      "id": "g5-w01-l06-c3",
+      "prompt": "Say: 'Finish your informative piece from lessons 4 and 5. Link ideas inside each section and between sections with at least three different linking words, phrases or clauses, and end with a concluding section.'",
+      "lookFor": "A complete informative piece: the introduction, sections with headings and varied evidence, at least three different links (with at least one that connects two sections or two things being compared) and a concluding section that wraps up every section with no new facts and no opinion.",
+      "ifNotYet": "Before revising, your child writes one linking word or phrase on a sticky note at the start of each new section, and one inside each section. Write the conclusion last, touching each heading.",
+      "standards": ["W.5.2.c", "W.5.2.e"],
+      "milestone": "Completes an informative piece with linked ideas and a concluding section, without help."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-w01-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Linking across categories and concluding an informative piece",
+        "instructions_parent": "Read each item aloud with your child. They circle or write the answers. Problem 9 finishes the informative piece in their writing folder; tick Done when they have reread it.",
+        "items": [
+          {"type": "choice", "text": "Which link shows a difference?", "choices": ["similarly", "in contrast"]},
+          {"type": "choice", "text": "Which link points to the example that stands out the most?", "choices": ["especially", "on the other hand"]},
+          {"type": "problem", "text": "Kofi is comparing seasons. Fill the blank: \"Summer days are long. ___, winter days are short.\"", "answer": "none"},
+          {"type": "problem", "text": "Noor is writing about fruit. Fill the blank: \"Many fruits are sweet. Mangoes, ___, are full of natural sugar.\"", "answer": "none"},
+          {"type": "problem", "text": "Fill the blank: \"Cats clean themselves with their tongues. ___, many birds clean their feathers with their beaks.\"", "answer": "none"},
+          {"type": "problem", "text": "Sven's bird report has two choppy sentences. Join them with while: \"Owls hunt at night. Hawks hunt during the day.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write a sentence that links the end of a section called A Penguin's Body to the start of a section called How Penguins Raise Chicks.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "This conclusion has two problems: \"Glaciers form from snow and move slowly. They are the most amazing thing on Earth. Also, some glaciers are blue.\" What are they, and how would you fix it?", "answer": "lines", "lines": 3},
+          {"type": "oral", "text": "Finish your informative piece and reread it, making sure there is a link inside each section, a link into each new section and a conclusion that wraps up every section."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Two Ways to Fly: Birds and Bats together before this game. Your child picks links that show differences, likenesses and standout examples, sorts linking words by job and chooses the best informative conclusion.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Linking words join ideas inside a section and across sections. In contrast shows a difference. Similarly shows a likeness. Especially points to a standout example.",
+        "show": {"text": "in contrast   similarly   especially   while   on the other hand"}
+      },
+      {
+        "type": "choose",
+        "say": "A bird's wing is covered in feathers. ___, a bat's wing is made of thin skin. Which phrase fits?",
+        "options": [{"text": "Similarly"}, {"text": "In contrast"}, {"text": "Especially"}],
+        "answer": 1,
+        "hints": [
+          "Feathers and skin are different. Is this a likeness or a difference?",
+          "Which phrase shows a difference between two things?"
+        ],
+        "praise": "Yes! Feathers and skin are different, so in contrast fits."
+      },
+      {
+        "type": "choose",
+        "say": "Many birds have sharp eyesight. Hawks, ___, can spot a mouse from high in the sky. Which word fits?",
+        "options": [{"text": "especially"}, {"text": "in contrast"}, {"text": "similarly"}],
+        "answer": 0,
+        "hints": [
+          "Hawks are one bird that stands out for its eyesight. Is that a difference, a likeness or a standout example?",
+          "Which word points to the example that stands out the most?"
+        ],
+        "praise": "Right. Hawks stand out among sharp-eyed birds, so especially fits."
+      },
+      {
+        "type": "choose",
+        "say": "Many bats find food by listening for echoes. ___, dolphins use echoes to find fish under water. Which word fits?",
+        "options": [{"text": "In contrast"}, {"text": "Especially"}, {"text": "Similarly"}],
+        "answer": 2,
+        "hints": [
+          "Bats and dolphins both use echoes. Is that a likeness or a difference?",
+          "Which word shows that two things are alike?"
+        ],
+        "praise": "Yes. Bats and dolphins both use echoes, so similarly fits."
+      },
+      {
+        "type": "sort",
+        "say": "Sort the links: does each one show a difference or a likeness?",
+        "bins": [{"text": "Shows a difference"}, {"text": "Shows a likeness"}],
+        "items": [
+          {"text": "in contrast", "bin": 0},
+          {"text": "on the other hand", "bin": 0},
+          {"text": "while birds use their eyes", "bin": 0},
+          {"text": "similarly", "bin": 1},
+          {"text": "just as birds do", "bin": 1},
+          {"text": "both", "bin": 1}
+        ],
+        "hints": [
+          "Ask: would this link go between two things that are the same, or two things that are different?",
+          "In contrast and on the other hand turn to something different. Similarly and both point to something the same."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the best concluding section for Jonah's piece?",
+        "options": [{"text": "Bats are creepier than birds, if you ask me."}, {"text": "Birds and bats are both expert fliers, but a bird flies on feathered wings and finds food with its eyes, while a bat flies on wings of skin and often finds food with sound."}, {"text": "Also, some birds can swim under water."}],
+        "answer": 1,
+        "hints": [
+          "An informative conclusion has no opinion and no new facts. Which choice gives an opinion?",
+          "Which choice wraps up the wings, the bodies and finding food?"
+        ],
+        "praise": "Yes. It wraps up the sections with no opinion and nothing new."
+      },
+      {
+        "type": "choose",
+        "say": "Jonah starts his Finding Food section with: Their bodies are not the only difference. Birds and bats also find food in different ways. What does that sentence do?",
+        "options": [{"text": "It links the last section to the new one."}, {"text": "It gives an opinion."}, {"text": "It ends the piece."}],
+        "answer": 0,
+        "hints": [
+          "The sentence mentions bodies, from the section before, and food, from the new section. What is it joining?",
+          "Is it inside one section, or does it connect two sections?"
+        ],
+        "praise": "Right. It links two categories of information, the bodies section and the food section."
+      },
+      {
+        "type": "done",
+        "say": "You linked ideas inside and across sections and chose a strong informative conclusion!",
+        "offscreen": "Tell a grown-up one way cats and dogs are different, using in contrast, and one way they are alike, using similarly."
+      }
+    ]
+  }
+}

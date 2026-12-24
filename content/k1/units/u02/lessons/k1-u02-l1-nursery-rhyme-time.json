@@ -1,0 +1,124 @@
+{
+  "id": "k1-u02-l1",
+  "order": 1,
+  "title": "Nursery Rhyme Time",
+  "strand": "literacy",
+  "domain": "phonological",
+  "week": 5,
+  "standards": ["RF.K.2.a", "RL.K.10", "PK.CS"],
+  "skills": ["pa-rhyme-produce", "rc-engage-read-aloud", "cs-next-word"],
+  "foundations": ["P-LIT 1", "P-LIT 5"],
+  "objective": "Joins in familiar nursery rhymes and fills in a missing rhyming word.",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "music for freeze dance",
+    "4 feeling faces drawn on a card",
+    "a small toy mouse or any small toy",
+    "a clock",
+    "an egg or a ball",
+    "Rhyme picture cards (to print)",
+    "crayons",
+    "a clean sock"
+  ],
+  "vocabulary": ["rhyme"],
+  "review": ["k1-u01-l2"],
+  "prerequisites": ["k1-u01-l2"],
+  "checks": [
+    {
+      "id": "k1-u02-l1-check",
+      "prompt": "in normal play on a review day (car, bath, Rhyme Pick), say two rhymes and pause at 3 rhyming words.",
+      "lookFor": "your child fills in the rhyming word at 2 of 3 pauses on their own.",
+      "ifNotYet": "Not yet looks like: your child joins some words but not at the pause, or stays quiet. Not yet goes back to the Scaffold moves on review days.",
+      "standards": ["RF.K.2.a", "RL.K.10", "PK.CS"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u02-l1.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Rhyme Picture Cards",
+        "skill_ids": ["pa-rhyme-produce", "rc-engage-read-aloud"],
+        "instruction_for_parent": "Cut the 4 cards apart. Your child turns one over and you say that rhyme together. Say it again and pause so they fill in the rhyming word. Then they color the card.",
+        "layout": "cut-out",
+        "items": [
+          {
+            "pictures": ["star"],
+            "label": "Twinkle, Twinkle, Little Star",
+            "task": "say the rhyme, then color"
+          },
+          {
+            "pictures": ["clock", "mouse"],
+            "label": "Hickory Dickory Dock",
+            "task": "say the rhyme, then color"
+          },
+          {"pictures": ["egg"], "label": "Humpty Dumpty", "task": "say the rhyme, then color"},
+          {"pictures": ["cake"], "label": "Pat-a-Cake", "task": "say the rhyme, then color"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 3,
+    "parentIntro": "Sit beside your child. They fill in the last word of nursery rhymes. Say the lines with the app.",
+    "screens": [
+      {
+        "type": "choose",
+        "say": "The mouse ran up the...",
+        "hints": [
+          "Hmm, let's listen again. The mouse ran up the...",
+          "Dock, dock... cl... Which one?",
+          "Clock! Dock, clock. Tap the clock."
+        ],
+        "praise": "You said clock. Dock and clock rhyme!",
+        "parentCard": "Wait. Let your child say clock before they tap.",
+        "options": [{"picture": "clock"}, {"picture": "shoe"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Twinkle, twinkle, little...",
+        "hints": [
+          "Hmm, let's listen again. Twinkle, twinkle, little...",
+          "Up in the sky. St... Which one?",
+          "Star! Star and are rhyme. Tap the star."
+        ],
+        "praise": "You finished it. Little star!",
+        "parentCard": "Twinkle your fingers while your child listens.",
+        "options": [{"picture": "cake"}, {"shape": "star"}],
+        "answer": 1
+      },
+      {
+        "type": "show",
+        "say": "Humpty Dumpty had a great...",
+        "hints": [
+          "Let's listen again. Humpty Dumpty had a great...",
+          "He sat on a wall. He had a great f...",
+          "Fall! Wall, fall. You say it: fall."
+        ],
+        "praise": "You said fall. Wall, fall!",
+        "parentCard": "Thumbs up when your child says fall, with or without help.",
+        "show": {"picture": "egg"}
+      },
+      {
+        "type": "next-word",
+        "say": "Jack and Jill went up the... what comes next?",
+        "hints": [
+          "Say it with me: Jack and Jill went up the...",
+          "It sounds like Jill. Jill, h...?",
+          "Hill! Jack and Jill went up the hill. Tap the hill."
+        ],
+        "praise": "You guessed the next word from the words before it.",
+        "parentCard": "Ask: How did you know it was hill?",
+        "words": "Jack and Jill went up the",
+        "options": [{"picture": "hill"}, {"picture": "bus"}],
+        "answer": 0
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's say rhymes at bath time and bedtime.",
+        "offscreen": "Rhyme Pick with the picture cards"
+      }
+    ]
+  }
+}

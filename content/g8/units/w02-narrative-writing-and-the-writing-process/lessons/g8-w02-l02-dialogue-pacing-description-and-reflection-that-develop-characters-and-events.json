@@ -1,0 +1,184 @@
+{
+  "id": "g8-w02-l02",
+  "order": 2,
+  "title": "Dialogue, pacing, description and reflection that develop characters and events",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.8.3.b"],
+  "objective": "Your child develops the experiences, events and characters of a narrative with four tools: dialogue that does a job and often carries subtext, pacing that shrinks unimportant time and stretches the moments that matter, description that shows how characters respond, and short reflection that shows what a moment means to a character. Your child then drafts the unit story from the lesson 1 plan.",
+  "objectiveChild": "I can use dialogue, pacing, description and reflection to develop the characters and events in my narrative, and show what a moment means without turning it into a lecture.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The model story Inventory in this lesson, printed in large type",
+    "An old keepsake from a drawer or closet",
+    "A shoebox with a lid",
+    "A ruler",
+    "A strip of paper about 30 centimeters long",
+    "A phone stopwatch",
+    "Highlighters or colored pencils in four colors",
+    "Index cards",
+    "The story plan and openings from lesson 1",
+    "Lined paper",
+    "A pencil",
+    "A coin"
+  ],
+  "vocabulary": [
+    {"word": "subtext", "meaning": "What a character really means underneath the words they say."},
+    {"word": "beat", "meaning": "A small action, look or detail written beside a line of dialogue that shows how it is said or what it means."},
+    {"word": "pacing", "meaning": "How fast or slow a story moves: summarizing unimportant time and slowing down at the moments that matter."},
+    {"word": "reflection", "meaning": "A short moment where a character or narrator thinks about what an experience means, using details from the story."},
+    {"word": "lecture", "meaning": "A general lesson stated outright that could fit any story, such as 'family matters most'; reflection is specific, a lecture is not."},
+    {"word": "scene", "meaning": "A stretch of a story told moment by moment, with action and dialogue, as opposed to a quick summary."}
+  ],
+  "prerequisites": ["g8-w02-l01"],
+  "checks": [
+    {
+      "id": "g8-w02-l02-c1",
+      "prompt": "Read aloud: 'Marcus and his dad drove to the airport to pick up Marcus's older sister, who had been away for a year. Traffic was bad. Marcus was excited. His dad was nervous. She came out of the gate. They hugged.' Say: 'Rewrite this so the reader experiences it and gets to know Marcus and his dad. Shrink the drive into a sentence, stretch the moment she comes through the gate, use at least three lines of dialogue that do a job with at least one line of subtext, and add one or two sentences of reflection.'",
+      "lookFor": "The drive summarized in a sentence; the arrival stretched with short sentences or paragraphs; at least three lines of correctly punctuated dialogue, new paragraph for each speaker; one line with subtext shown by a beat (such as the dad saying 'She's probably tired' while checking the arrivals board for the fourth time); feelings shown, not named; two characters responding differently; and short reflection that uses a detail from the scene, not a general moral.",
+      "ifNotYet": "Act out the gate moment together first. Ask 'What does Marcus do with his hands? What does his dad say, and what does he mean?' Draw a pacing line, then write the stretched moment alone before the rest. Offer the starter 'He had thought ___. Maybe ___.' for the reflection. Try again the next day.",
+      "standards": ["W.8.3.b"],
+      "milestone": "Uses dialogue with subtext, pacing, description of responses and short reflection to develop a scene, without help."
+    },
+    {
+      "id": "g8-w02-l02-c2",
+      "prompt": "Read aloud: 'Ella finally finished the puzzle her grandfather had started before he moved away. She felt proud. The most important lesson she learned is that you should always finish what you start, because hard work pays off in life.' Ask: 'What is wrong with the reflection? Rewrite the last two sentences so Ella reflects in a way that belongs only to this story.'",
+      "lookFor": "Your child explains that 'She felt proud' names a feeling and the last sentence is a lecture that could end any story, then rewrites it with a detail from this moment, such as 'She pressed the last piece of sky into place. Grandpa had always saved the sky for last because it was the hardest part, and she finally understood that he had been saving it for her.'",
+      "ifNotYet": "Ask 'Could that last sentence end a story about a soccer team? A science project? If so, it's a lecture.' Then ask 'What detail is only in this story? What does Ella understand about her grandfather right now?' Write the reflection together, then try a new one alone the next day.",
+      "standards": ["W.8.3.b"],
+      "milestone": "Tells reflection from a lecture and rewrites a lecture as reflection that uses the story's own details."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-w02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Dialogue, pacing, description and reflection that develop characters and events",
+        "instructions_parent": "Your child works through the page and writes each answer on the lines. Read any item aloud if it helps. For item 10, have your child's unit story draft at hand; they write the new reflection on the lines, then read the moment aloud to you both ways.",
+        "items": [
+          {"type": "problem", "text": "Name the four tools from this lesson and say in a few words what each one does for a narrative.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "What does the speaker mean? \"'Great,' Theo said, staring at the flat tire. 'This is just great.'\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Add a beat that gives this line subtext: \"'Congratulations,' Maya said.\"", "answer": "lines", "lines": 2},
+          {"type": "choice", "text": "Shrink or stretch? \"Over the next three weeks, they practiced every afternoon in the garage.\"", "choices": ["Shrink", "Stretch"]},
+          {"type": "choice", "text": "Shrink or stretch? \"The envelope tore. Inside was one sheet of paper. Jada read the first word. Then she read it again.\"", "choices": ["Shrink", "Stretch"]},
+          {"type": "problem", "text": "Rewrite this telling as showing, with description of how the character responds: \"Omar was nervous before his speech.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Reflection or lecture? \"Everyone should learn to forgive their friends, because life is too short.\" Then rewrite it as reflection for a character who has just forgiven a friend for reading her diary.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Write three lines of dialogue between two friends after one gets into the advanced orchestra and the other doesn't. Make the two characters respond differently, and give one line subtext.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Shrink this into one sentence: \"We got up. We ate breakfast. We brushed our teeth. We found our shoes. We walked to the bus stop. We waited. The bus came.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Take the most important moment of your unit story draft and add one or two sentences of reflection that use a detail from your story. Read the moment aloud with and without the reflection, and say which works better and why.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Inventory together before this game. Your child finds the subtext in Gran's words, sorts lines from the story into dialogue, description and reflection, sorts lines that shrink time from lines that stretch it, picks reflection that belongs, orders the story's events and picks description that shows a character's response.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Four tools develop characters and events: dialogue that does a job, pacing that shrinks and stretches time, description that shows responses, and reflection that shows what a moment means.",
+        "show": {"text": "Dialogue. Pacing. Description. Reflection."}
+      },
+      {
+        "type": "choose",
+        "say": "Gran says brightly, 'Take whatever you want. I won't need any of it,' and leaves before anyone can answer. What does she probably mean underneath?",
+        "options": [
+          {"text": "She is glad to finally get rid of clutter."},
+          {"text": "She wants the children to hurry up because she's busy."},
+          {"text": "Giving up her sewing things is harder than she wants to admit."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Look at what she does, not just what she says. Why would she leave so quickly?",
+          "Gran says she can't sew with these hands anymore. How might someone feel about giving up something they loved?"
+        ],
+        "praise": "Yes. The bright voice and the quick exit hide sadness. That gap between the words and the meaning is subtext."
+      },
+      {
+        "type": "sort",
+        "say": "Sort these lines from Inventory by the tool each one mostly uses.",
+        "bins": [{"text": "Dialogue"}, {"text": "Description of a response"}, {"text": "Reflection"}],
+        "items": [
+          {"text": "\"Keep, donate, trash. That's the whole system. Don't think about it.\"", "bin": 0},
+          {"text": "\"I can't believe she kept that costume. You cried the whole time you wore it.\"", "bin": 0},
+          {"text": "He set the bag down very carefully, as if something inside it might break.", "bin": 1},
+          {"text": "Nadia sat down on the floor.", "bin": 1},
+          {"text": "She had thought this whole day was about getting rid of things.", "bin": 2},
+          {"text": "Maybe it was really about deciding who would carry them.", "bin": 2}
+        ],
+        "hints": [
+          "Dialogue is in quotation marks. Description shows what a character does. Reflection shows what a character thinks something means.",
+          "Ask of each line: Is someone speaking? Is someone acting? Or is someone thinking about what the day means?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Does each line shrink time or stretch it?",
+        "bins": [{"text": "Shrinks time"}, {"text": "Stretches time"}],
+        "items": [
+          {"text": "They spent the first two hours on the easy things.", "bin": 0},
+          {"text": "For the rest of the winter, the sled stayed in the garage.", "bin": 0},
+          {"text": "By Friday, the whole class had heard the rumor.", "bin": 0},
+          {"text": "He typed something, deleted it, typed again.", "bin": 1},
+          {"text": "The envelope tore. One sheet. She read the first word, then read it again.", "bin": 1},
+          {"text": "Her hand stopped on the doorknob. She listened. Nothing.", "bin": 1}
+        ],
+        "hints": [
+          "A line that shrinks time covers hours, days or weeks in a few words. A line that stretches time slows one moment down.",
+          "How much time passes in each line? A season, or a few seconds?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A character has just found her little brother's lost hearing aid in the sandbox after an hour of searching. Which reflection belongs in this story?",
+        "options": [
+          {"text": "She had spent the whole hour annoyed at him for losing it. Now, holding it, she couldn't remember why that had seemed to matter."},
+          {"text": "The moral is that you should never give up, no matter what."},
+          {"text": "She was happy."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Which option could end any story at all? That one is a lecture.",
+          "Which option shows what this character understands right now, using what happened in the hour before?"
+        ],
+        "praise": "Right. It is short, it uses this story's details, and it shows a change in how she sees her brother."
+      },
+      {
+        "type": "order",
+        "say": "Put the events of Inventory in order.",
+        "items": [
+          {"text": "Nadia and Sam pack the easy things for two hours."},
+          {"text": "Gran brings lemonade and says she won't need any of it."},
+          {"text": "Nadia finds the half-finished quilt in the closet."},
+          {"text": "Sam and Nadia laugh and cry about the duck costume."},
+          {"text": "Sam texts that he'll be late, and they carry the quilt to Gran."}
+        ],
+        "hints": [
+          "The story starts with the quick, summarized part. What were they doing first?",
+          "What has to happen before they can talk about the duck costume?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence shows how Sam responds to the quilt instead of telling it?",
+        "options": [
+          {"text": "Sam felt very emotional when he saw the quilt."},
+          {"text": "For a long moment he said nothing. Then he set the bag down very carefully."},
+          {"text": "Sam was surprised and also a little sad."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Which sentence names a feeling, and which one shows an action?",
+          "Which sentence would a camera be able to film?"
+        ],
+        "praise": "Yes. Silence and a careful action let the reader feel what Sam won't say."
+      },
+      {
+        "type": "done",
+        "say": "You developed characters like a real writer!",
+        "offscreen": "Tell a grown-up one line from your draft that means more than it says, and one sentence where your character reflects."
+      }
+    ]
+  }
+}

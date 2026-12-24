@@ -1,0 +1,121 @@
+{
+  "id": "g1-s04-l04",
+  "order": 4,
+  "title": "Long days and short days",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["1-ESS1-2"],
+  "objective": "Your child colors the hours of daylight on strips for December, March, June and September and compares them. They tell that summer days have more daylight and winter days have less, that the change is slow and repeats each year, and use it to predict.",
+  "objectiveChild": "I can compare how much daylight there is in summer and in winter.",
+  "durationMin": 24,
+  "sessions": 3,
+  "materials": [
+    "4 paper strips with 24 boxes each",
+    "A yellow crayon",
+    "A dark blue crayon",
+    "Scissors and tape",
+    "4 buttons",
+    "A calendar",
+    "2 dice",
+    "A summer photo and a winter photo"
+  ],
+  "vocabulary": [
+    { "word": "daylight", "meaning": "The light from the sun in the day." },
+    { "word": "sunrise", "meaning": "When the sun comes up." },
+    { "word": "sunset", "meaning": "When the sun goes down." },
+    { "word": "season", "meaning": "One of the four parts of the year: spring, summer, fall and winter." }
+  ],
+  "prerequisites": ["g1-s04-l01", "g1-m05-l04"],
+  "checks": [
+    {
+      "id": "g1-s04-l04-c1",
+      "prompt": "Show two strips, one with 15 yellow boxes and one with 9. Say: 'These are two days in the same town. What can you tell me about them?'",
+      "lookFor": "One has more daylight and one has more dark. The long one is summer, and the short one is winter. Both have 24 hours.",
+      "ifNotYet": "Color a new pair of strips together, and lay them one under the other. Ask 'Which one can you play out in after supper?'",
+      "standards": ["1-ESS1-2"],
+      "milestone": "Compares the amount of daylight at different times of the year."
+    },
+    {
+      "id": "g1-s04-l04-c2",
+      "prompt": "Say: 'It's getting dark earlier each week. What time of year could it be? What will happen in the next few weeks?'",
+      "lookFor": "Between the start of summer and the start of winter, such as fall. The days will keep getting shorter until late December.",
+      "ifNotYet": "Hang up the strips in order and slide a button along the year. At each stop ask 'Is the yellow growing or shrinking?'",
+      "standards": ["1-ESS1-2"],
+      "milestone": "Compares the amount of daylight at different times of the year."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-s04-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Long days and short days",
+        "instructions_parent": "Read each question aloud. In 4, count the boxes together if that helps. In 7, let your child explain it to Gus in their own words.",
+        "items": [
+          { "type": "choice", "text": "Which has more daylight?", "choices": ["a day in June", "a day in December"] },
+          { "type": "problem", "text": "How many hours are there in a whole day and night? Does that number change?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "On a day in March, it is light for 12 hours. How many hours are dark?", "answer": "box" },
+          { "type": "problem", "text": "Look at the two strips. The white boxes are light, and the gray boxes are dark. Which one is winter? How do you know?", "answer": "lines", "lines": 1, "visual": [
+            { "kind": "grid", "rows": 1, "cols": 24, "shaded": 9, "cell": 0.24, "label": "Strip A" },
+            { "kind": "grid", "rows": 1, "cols": 24, "shaded": 15, "cell": 0.24, "label": "Strip B" }
+          ] },
+          { "type": "problem", "text": "It is June 21, the longest day. What will happen to the days after that?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Draw what you might do outside at seven in the evening in summer, and what the same place looks like at seven in the evening in winter.", "answer": "space", "space": 1.8 },
+          { "type": "problem", "text": "Gus says, \"Winter days have fewer hours than summer days.\" What would you tell Gus?", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Some days have lots of light. Some have just a little. When is it which?", "show": [{ "picture": "sun" }, { "picture": "snowflake" }] },
+      {
+        "type": "choose",
+        "say": "When do we get the most daylight?",
+        "options": [{ "text": "in winter" }, { "text": "in summer" }, { "text": "It is the same all year." }],
+        "answer": 1,
+        "hints": ["When can you play out after supper?", "Think of July and January."]
+      },
+      {
+        "type": "sort",
+        "say": "Is this a summer day or a winter day?",
+        "bins": [{ "text": "Summer" }, { "text": "Winter" }],
+        "items": [
+          { "text": "It is dark at supper.", "bin": 1 },
+          { "text": "It is light at bedtime.", "bin": 0 },
+          { "text": "It has 15 hours of light.", "bin": 0 },
+          { "text": "It has 9 hours of light.", "bin": 1 }
+        ],
+        "hints": ["Is there a lot of light or just a little?", "More light means summer."]
+      },
+      {
+        "type": "order",
+        "say": "Start with the shortest day in December. Put the year in order.",
+        "items": [{ "text": "December: 9 hours of light" }, { "text": "March: 12 hours of light" }, { "text": "June: 15 hours of light" }],
+        "hints": ["After December, do the days grow or shrink?", "Go from the least light to the most light."]
+      },
+      {
+        "type": "choose",
+        "say": "A day has 9 hours of light. What are the rest of the 24 hours?",
+        "options": [{ "text": "lost" }, { "text": "more light" }, { "text": "dark" }],
+        "answer": 2,
+        "hints": ["Every day and night has 24 hours in all.", "If it is not light, what is it?"]
+      },
+      {
+        "type": "choose",
+        "say": "Today is the longest day of the year. What will happen after today?",
+        "options": [{ "text": "The days slowly get shorter." }, { "text": "The days keep getting longer." }, { "text": "It will be dark tomorrow." }],
+        "answer": 0,
+        "hints": ["If this is the longest one, can the next one be longer?", "The change is slow, just a bit each day."]
+      },
+      {
+        "type": "choose",
+        "say": "In one town far up north, the sun does not set for more than 80 days. When is that?",
+        "options": [{ "text": "in the winter" }, { "text": "in the summer" }, { "text": "at noon" }],
+        "answer": 1,
+        "hints": ["When are your own days the longest?", "It is the same time of year up there."]
+      },
+      { "type": "done", "say": "You know how daylight changes in a year!", "offscreen": "What is the sky like at supper today? Look again in four weeks. What do you think will change?" }
+    ]
+  }
+}

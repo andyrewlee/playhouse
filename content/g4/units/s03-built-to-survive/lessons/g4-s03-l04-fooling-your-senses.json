@@ -1,0 +1,121 @@
+{
+  "id": "g4-s03-l04",
+  "order": 4,
+  "title": "Fooling your senses",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["4-LS1-2"],
+  "objective": "Your child tests illusions of temperature and sight, and uses the path from sense to brain to action to explain how a brain can be fooled while the senses still work.",
+  "objectiveChild": "I can explain how my brain gets fooled, even when my senses are working.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "Three bowls big enough for a hand",
+    "Ice, and warm water from the tap",
+    "A towel and a timer",
+    "3 or more blank index cards",
+    "A black marker and a ruler",
+    "A blindfold and two spoons",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "illusion", "meaning": "Something that seems real or true but isn't, because of how the brain works." },
+    { "word": "blind spot", "meaning": "A place at the back of the eye with no light receptors, where the nerve leaves." },
+    { "word": "adapt", "meaning": "To get used to something, so that you notice it less." },
+    { "word": "echo", "meaning": "Sound that has bounced off something and come back." },
+    { "word": "jam", "meaning": "To mix up a signal so that it can't be read." }
+  ],
+  "prerequisites": ["g4-s03-l03"],
+  "checks": [
+    {
+      "id": "g4-s03-l04-c1",
+      "prompt": "Say: 'You come in from playing in the snow and wash your hands in cool water, and it feels hot. Your sister says it's cold. Use the message's trip to explain who is right.'",
+      "lookFor": "Skin reports that the water is warmer than the cold hands were. The brain takes that as hot. Neither person's skin is broken, and a thermometer would settle it.",
+      "ifNotYet": "Do the three bowls again and have your child say 'My hand noticed ___, so my brain guessed ___' for each hand.",
+      "standards": ["4-LS1-2"],
+      "milestone": "Models how animals sense, process and respond to information."
+    },
+    {
+      "id": "g4-s03-l04-c2",
+      "prompt": "Say: 'A moth that looks exactly like bark sits on a tree. A hungry bird looks right at it and flies away. What did the bird's eyes do? What did its brain do?'",
+      "lookFor": "The eyes sensed the light from the moth. The brain matched the pattern with bark and decided that it wasn't food, so the bird did not act.",
+      "ifNotYet": "Hide a brown button on a wooden floor or table and look for it together. Ask 'Did the light from it reach your eyes the whole time? So what took so long?'",
+      "standards": ["4-LS1-2"],
+      "milestone": "Models how animals sense, process and respond to information."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-s03-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Fooling your senses",
+        "instructions_parent": "Your child works from memory. Ask for the reason each time. In 5, ask why the mark is where it is.",
+        "items": [
+          { "type": "problem", "text": "What is an illusion?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "One hand has been in ice water and the other in warm water. Both go into the same bowl. What will each hand feel?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why does everybody have a blind spot in each eye?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "When the dot vanished, you didn't see a hole. What did you see, and why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw the trip of a message for a bat hunting a moth. Mark the place where the clicking causes a problem.", "answer": "space", "space": 2 },
+          { "type": "problem", "text": "Scientists silenced some of the clicking moths, and bats caught nearly all of them. What does this tell us?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "You walk out of a dark movie theater, and the street seems painfully bright. An hour later it looks normal. Did the street change? Explain.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A harmless fly has yellow and black stripes like a wasp. How could that help it survive? Use **senses** and **brain** in your answer.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Your brain makes good guesses from what your senses send. Sometimes it can be fooled.", "show": [{ "text": "sense" }, { "text": "guess" }] },
+      {
+        "type": "choose",
+        "say": "Your hand was in ice water. Now you put it in cool water. How will it feel?",
+        "options": [{ "text": "Even colder" }, { "text": "Warm" }, { "text": "You will feel nothing" }],
+        "answer": 1,
+        "hints": ["What is your skin comparing it with?", "The cool water is warmer than the ice was. Skin notices the change."]
+      },
+      {
+        "type": "choose",
+        "say": "Why is there a blind spot in your eye?",
+        "options": [{ "text": "There are no light receptors where the nerve leaves" }, { "text": "Your eye gets tired" }, { "text": "Something is stuck in it" }],
+        "answer": 0,
+        "hints": ["What catches light at the back of the eye?", "One small place has no room for them. What goes out through it?"]
+      },
+      {
+        "type": "choose",
+        "say": "A dot on a yellow card falls in your blind spot. What do you see there?",
+        "options": [{ "text": "a black hole" }, { "text": "a white patch" }, { "text": "plain yellow" }],
+        "answer": 2,
+        "hints": ["Does your brain leave a gap, or fill it?", "It copies what is around the gap. What is around it?"]
+      },
+      {
+        "type": "sort",
+        "say": "Who did each job: the senses or the brain?",
+        "bins": [{ "text": "Senses" }, { "text": "Brain" }],
+        "items": [
+          { "text": "catching light", "bin": 0 },
+          { "text": "filling in a gap", "bin": 1 },
+          { "text": "picking up a sound", "bin": 0 },
+          { "text": "deciding it's a wasp", "bin": 1 },
+          { "text": "remembering that wasps sting", "bin": 1 }
+        ],
+        "hints": ["Is it collecting something, or working out what it means?", "Eyes, ears and skin only collect. Guessing, deciding and remembering happen in the brain."]
+      },
+      {
+        "type": "choose",
+        "say": "A moth clicks as a bat swoops in, and the bat misses. Why?",
+        "options": [{ "text": "The clicks mix with the echoes and spoil the bat's timing" }, { "text": "The bat goes deaf" }, { "text": "The moth turns invisible" }],
+        "answer": 0,
+        "hints": ["What is the bat listening for as it gets close?", "The bat's ears work fine. What can't its brain sort out?"]
+      },
+      {
+        "type": "choose",
+        "say": "You know how an illusion works. What happens when you look again?",
+        "options": [{ "text": "It never works again" }, { "text": "It hurts your eyes" }, { "text": "It usually still works" }],
+        "answer": 2,
+        "hints": ["Did the dot still vanish the second time?", "The guess happens on its own, before you think about it."]
+      },
+      { "type": "done", "say": "You caught your brain guessing!", "offscreen": "Show someone the vanishing dot. Tell them what their eye missed and what their brain did." }
+    ]
+  }
+}

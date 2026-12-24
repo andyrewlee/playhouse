@@ -1,0 +1,152 @@
+{
+  "id": "k1-u07-m3",
+  "order": 3,
+  "title": "Sort and Count",
+  "strand": "math",
+  "domain": "sorting",
+  "week": 27,
+  "standards": ["K.MD.B.3", "PK.CS"],
+  "skills": ["md-sort-classify", "md-data-represent", "cs-teach-robot"],
+  "foundations": ["P-MATH 3", "P-MATH 4", "P-SCI 3"],
+  "objective": "Sorts objects into 2 groups, counts each group and says which has more.",
+  "objectiveChild": "Leaves go here, rocks go there. Then we count them. Which bowl has more?",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "Counters (to print)",
+    "counting mats (to print)",
+    "2 small baskets or bowls",
+    "up to 5 leaves and 5 big rocks (or apple and star counters)",
+    "a cloth bag or pillowcase",
+    "feelings faces (to print)",
+    "music and pose cards (to print)",
+    "crayons"
+  ],
+  "manipulatives": ["counters", "counting-mats", "pose-cards", "feelings-faces"],
+  "vocabulary": ["sort", "group", "same", "count", "how many", "more"],
+  "review": ["k1-u01-m2", "k1-u04-m2", "k1-u06-m3"],
+  "prerequisites": ["k1-u01-m2", "k1-u04-m2", "k1-u03-m4", "k1-u06-m3"],
+  "checks": [
+    {
+      "id": "k1-u07-m3-check",
+      "prompt": "Run it during play on a review day. Give your child a mixed pile of two kinds, like 2 spoons and 5 cups. Say: \"Sort them, count each group and tell me which has more.\"",
+      "lookFor": "on their own, they sort by one rule, count each group touching each one once, and name the group with more.",
+      "ifNotYet": "Not yet looks like: your child mixes the rule, miscounts or guesses. Use 1 and 5 on the mats for a week, sorting first. Keep sorting in review at 1, 3, 7 and 14 days, with groups up to 5.",
+      "standards": ["K.MD.B.3", "PK.CS"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u07-m3.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Garden Sort",
+        "skill_ids": ["md-sort-classify", "md-data-represent"],
+        "instruction_for_parent": "Point to each picture. Your child colors the flowers red and the ladybugs blue. Count each color together. They circle the group with more.",
+        "layout": "mat",
+        "items": [
+          {
+            "pictures": ["flower", "ladybug", "flower", "flower", "ladybug", "flower", "flower"],
+            "task": "color flowers red and ladybugs blue, count each color, circle the color with more"
+          }
+        ]
+      },
+      {
+        "title": "Leaf or Rock?",
+        "skill_ids": ["md-sort-classify", "md-data-represent"],
+        "instruction_for_parent": "You cut out the cards. Your child sorts them onto the two baskets, counts each basket and tells you which has more.",
+        "layout": "cut-out",
+        "items": [
+          {
+            "pictures": ["leaf", "leaf", "leaf", "rock"],
+            "task": "cut out, sort into leaves and rocks, count each, say which has more"
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. Today we sort, count and find which has more. Mix up a few leaves and rocks first.",
+    "screens": [
+      {
+        "type": "place",
+        "say": "Put the leaf with the leaves.",
+        "hints": [
+          "Hmm, let's try again.",
+          "Which basket has leaves in it? Look there.",
+          "Watch. Leaf goes with leaves. Now you slide it."
+        ],
+        "praise": "You sorted the leaf with the other leaves.",
+        "parentCard": "Ask: Why does it go there?",
+        "items": [{"picture": "leaf", "name": "the leaf"}],
+        "spots": [{"picture": "leaf", "dots": 3, "name": "the leaves"}],
+        "answer": [0]
+      },
+      {
+        "type": "place",
+        "say": "Put the rock with the rocks.",
+        "hints": [
+          "Hmm, let's try again.",
+          "Which basket has rocks in it? Look there.",
+          "Watch. Rock goes with rocks. Now you slide it."
+        ],
+        "praise": "You sorted the rock with the rocks.",
+        "parentCard": "Sort a real leaf and rock now.",
+        "items": [{"picture": "rock", "name": "the rock"}],
+        "spots": [{"picture": "rock", "dots": 3, "name": "the rocks"}],
+        "answer": [0]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Count the flowers. Touch each one.",
+        "hints": [
+          "One touch, one number.",
+          "Start here. Touch each flower once.",
+          "One, two, three, four. Four flowers! Now you count."
+        ],
+        "praise": "You touched each flower once and counted.",
+        "parentCard": "Tap thumbs-up when your child counts 4 and says four."
+      },
+      {
+        "type": "choose",
+        "say": "Which basket has more?",
+        "hints": [
+          "Hmm, let's look again.",
+          "Five flowers, two ladybugs. Which basket is fuller?",
+          "Five is more. Tap the flower basket."
+        ],
+        "praise": "You found more. Five flowers is more than two ladybugs.",
+        "parentCard": "Ask: How do you know?",
+        "options": [{"picture": "basket-5-flowers"}, {"picture": "basket-2-ladybugs"}],
+        "answer": 0
+      },
+      {
+        "type": "teach-robot",
+        "say": "Teach the robot: flowers or bugs?",
+        "hints": [
+          "Is it a flower or a bug? Look at it.",
+          "Does it have petals or wings?",
+          "A sunflower is a flower. Show the robot."
+        ],
+        "praise": "You taught the robot. More examples helped it learn!",
+        "parentCard": "Ask: Why did the robot get the sunflower wrong?",
+        "groups": [{"picture": "flower", "text": "Flowers"}, {"picture": "bee", "text": "Bugs"}],
+        "examples": [
+          {"picture": "flower", "group": 0, "looks": ["red", "petals"]},
+          {"picture": "bee", "group": 1, "looks": ["yellow", "wings"]},
+          {"picture": "rose", "group": 0, "looks": ["red", "petals"]},
+          {"picture": "ladybug", "group": 1, "looks": ["red", "spots"]}
+        ],
+        "tests": [
+          {"picture": "sunflower", "group": 0, "looks": ["yellow", "big"]},
+          {"picture": "butterfly", "group": 1, "looks": ["yellow", "wings"]}
+        ]
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's sort treasures from outside.",
+        "offscreen": "Nature walk sort"
+      }
+    ]
+  }
+}

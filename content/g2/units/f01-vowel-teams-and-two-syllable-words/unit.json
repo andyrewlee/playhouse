@@ -1,0 +1,111 @@
+{
+  "id": "g2-f01",
+  "number": 20,
+  "title": "Vowel teams and two-syllable words",
+  "theme": "Telling long vowels from short by their spelling, the rest of the common vowel teams, and reading two-syllable words with long vowels",
+  "lessons": ["g2-f01-l01", "g2-f01-l02", "g2-f01-l03", "g2-f01-l04", "g2-f01-l05", "g2-f01-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g2-f01-check-01",
+      "prompt": "Write in a column: plan, plane, got, go. 'Read these words to me. Which ones have a long vowel?'",
+      "lookFor": "All four read correctly; plane and go named as the long vowel words.",
+      "ifNotYet": "Revisit g2-f01-l01. Play Open the door with a sticky note (go and got, hi and him, she and shed) for about a week, 5 minutes on most days, then redo this standard's items on a new day.",
+      "standards": ["RF.2.3.a"],
+      "milestone": "Secure: all three items right without a hint. Developing: two right, or right after a hint. Not yet: one or none right.",
+      "lessons": ["g2-f01-l01"]
+    },
+    {
+      "id": "g2-f01-check-02",
+      "prompt": "Write in a column: night, snow, blue, chew. 'Read these words to me.'",
+      "lookFor": "All four read with the long vowel: night, snow, blue, chew.",
+      "ifNotYet": "Revisit g2-f01-l02. Play Team flip with the igh, ie, ow, oe, ue and ew cards for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.2.3.b"],
+      "milestone": "Secure: all three items right without a hint. Developing: two right, or right after a hint. Not yet: one or none right.",
+      "lessons": ["g2-f01-l02"]
+    },
+    {
+      "id": "g2-f01-check-03",
+      "prompt": "Write in a column: sailboat, mistake, inside. 'Read these words to me.'",
+      "lookFor": "All three read correctly, with the long vowel in the right part: sail-boat, mis-take, in-side.",
+      "ifNotYet": "Revisit g2-f01-l05. Play Word part match with cut-up words (rain and bow, mis and take, in and side) for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.2.3.c"],
+      "milestone": "Secure: all three items right without a hint. Developing: two right, or right after a hint. Not yet: one or none right.",
+      "lessons": ["g2-f01-l05"]
+    },
+    {
+      "id": "g2-f01-check-04",
+      "prompt": "Write in a column: book, food, saw, haul. 'Read these words to me.'",
+      "lookFor": "All four read correctly: oo as in book, oo as in moon, and the /aw/ sound in saw and haul.",
+      "ifNotYet": "Revisit g2-f01-l03. Play Spoon or book with oo word cards, and read two au and two aw words a day, for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.2.3.b"],
+      "milestone": "Secure: all three items right without a hint. Developing: two right, or right after a hint. Not yet: one or none right.",
+      "lessons": ["g2-f01-l03"]
+    },
+    {
+      "id": "g2-f01-check-05",
+      "prompt": "Write: stripe, shelf, she, grain. 'Read each word. Is the vowel long or short? What is your clue?'",
+      "lookFor": "Stripe long (silent e), shelf short (closed in by consonants), she long (open, at the end), grain long (vowel team).",
+      "ifNotYet": "Revisit g2-f01-l01. Play Long and short plates, saying the clue for each card, for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.2.3.a"],
+      "milestone": "Secure: all three items right without a hint. Developing: two right, or right after a hint. Not yet: one or none right.",
+      "lessons": ["g2-f01-l01"]
+    },
+    {
+      "id": "g2-f01-check-06",
+      "prompt": "Write in a column: robot, tiger, paper. 'Read these words to me.'",
+      "lookFor": "All three read with a long first vowel: ro-bot, ti-ger, pa-per.",
+      "ifNotYet": "Revisit g2-f01-l06. Play Flex it with the sticky note door, and reread The Paper Robot, for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.2.3.c"],
+      "milestone": "Secure: all three items right without a hint. Developing: two right, or right after a hint. Not yet: one or none right.",
+      "lessons": ["g2-f01-l06"]
+    },
+    {
+      "id": "g2-f01-check-07",
+      "prompt": "Say: 'Write these words: coin, boy, cloud.' Say each word twice.",
+      "lookFor": "coin with oi in the middle, boy with oy at the end, cloud with ou.",
+      "ifNotYet": "Revisit g2-f01-l04. Play Cow or boy and spell three words a day, deciding first whether the sound is in the middle or at the end, for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.2.3.b"],
+      "milestone": "Secure: all three items right without a hint. Developing: two right, or right after a hint. Not yet: one or none right.",
+      "lessons": ["g2-f01-l04"]
+    },
+    {
+      "id": "g2-f01-check-08",
+      "prompt": "Write in a column: hi, him, cute, cut, boat, bat. 'Point to each word with a long vowel and read it.'",
+      "lookFor": "Points to and reads hi, cute and boat.",
+      "ifNotYet": "Revisit g2-f01-l01. Read three word pairs a day, covering and uncovering the clue letter (cut and cute, bat and boat), for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.2.3.a"],
+      "milestone": "Secure: all three items right without a hint. Developing: two right, or right after a hint. Not yet: one or none right.",
+      "lessons": ["g2-f01-l01"]
+    },
+    {
+      "id": "g2-f01-check-09",
+      "prompt": "Write: highway, explain, music. 'Draw a line where each word splits. Then read it.'",
+      "lookFor": "high | way, ex | plain, mu | sic, each read correctly.",
+      "ifNotYet": "Revisit g2-f01-l05 and g2-f01-l06. Climb the Long word ladder with five new words each day for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.2.3.c"],
+      "milestone": "Secure: all three items right without a hint. Developing: two right, or right after a hint. Not yet: one or none right.",
+      "lessons": ["g2-f01-l05", "g2-f01-l06"]
+    },
+    {
+      "id": "g2-f01-check-m1",
+      "prompt": "Write: tie, tip, toe, top. 'Read each word. Which ones have a long vowel? What vowel team makes each one long?'",
+      "lookFor": "Reads all four. Tie and toe are long; tie has the ie team and toe has the oe team. Tip and top are short because a consonant closes the vowel in.",
+      "ifNotYet": "Revisit g2-f01-l01 and g2-f01-l02. Make pairs of a short word and a team word (tip and tie, top and toe, bet and beet) and read one pair a day, naming the clue each time. Play for about a week, then try the mixed item again on a new day.",
+      "standards": ["RF.2.3.a", "RF.2.3.b"],
+      "lessons": ["g2-f01-l01", "g2-f01-l02"]
+    },
+    {
+      "id": "g2-f01-check-m2",
+      "prompt": "Write: playground, toothbrush, highway. 'Read each word. Then show me the vowel team in each part.'",
+      "lookFor": "Reads all three. Names ay and ou in playground, oo in toothbrush (and no team in brush), igh and ay in highway.",
+      "ifNotYet": "Revisit g2-f01-l02, g2-f01-l03, g2-f01-l04 and g2-f01-l05. Color the teams in two compound words a day before splitting and reading them. Play for about a week, then try the mixed item again on a new day.",
+      "standards": ["RF.2.3.b", "RF.2.3.c"],
+      "lessons": ["g2-f01-l02", "g2-f01-l03", "g2-f01-l04", "g2-f01-l05"]
+    }
+  ]
+}

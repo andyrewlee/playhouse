@@ -1,0 +1,296 @@
+{
+  "id": "g6-s05-l01",
+  "order": 1,
+  "title": "Describing a wave",
+  "strand": "science",
+  "domain": "Science",
+  "standards": [
+    "MS-PS4-1"
+  ],
+  "objective": "Your child makes waves on a rope and draws them on moving strips of paper, then measures amplitude, wavelength and frequency. They work out the speed and explain that twice the amplitude carries four times the energy.",
+  "objectiveChild": "I can use numbers to describe a wave and say how its amplitude is linked to its energy.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A rope, clothesline or Slinky, 3 to 5 meters long",
+    "A ribbon",
+    "Long strips of paper or a roll of receipt paper",
+    "A marker, a ruler and a timer",
+    "A baking dish of water and a cork",
+    "A blindfold"
+  ],
+  "vocabulary": [
+    {
+      "word": "wave",
+      "meaning": "A repeating pattern that carries energy from place to place."
+    },
+    {
+      "word": "amplitude",
+      "meaning": "How far a wave rises above its resting line."
+    },
+    {
+      "word": "wavelength",
+      "meaning": "The distance from one crest to the next."
+    },
+    {
+      "word": "frequency",
+      "meaning": "How many waves pass in one second."
+    },
+    {
+      "word": "hertz",
+      "meaning": "The unit for frequency. 1 hertz is one wave a second."
+    },
+    {
+      "word": "crest",
+      "meaning": "The highest point of a wave."
+    }
+  ],
+  "prerequisites": [
+    "g6-s04-l01"
+  ],
+  "checks": [
+    {
+      "id": "g6-s05-l01-c1",
+      "prompt": "Draw a wave with a middle line. Say: 'Show me the amplitude and the wavelength. If 3 of these go by each second and each one is 2 meters long, how fast is the wave?'",
+      "lookFor": "Amplitude from the middle line to a crest, wavelength from crest to crest. 6 meters a second.",
+      "ifNotYet": "Make a new paper strip each day and have your child label it. For speed, lay out one second's worth of waves nose to tail.",
+      "standards": [
+        "MS-PS4-1"
+      ],
+      "milestone": "Describes a wave with amplitude, wavelength and frequency, and links amplitude to energy."
+    },
+    {
+      "id": "g6-s05-l01-c2",
+      "prompt": "Say: 'One day the waves at a beach have an amplitude of half a meter. The next day it's 1 meter. A friend says there's twice as much energy. What do you say?'",
+      "lookFor": "4 times as much, because the energy goes with the amplitude multiplied by itself.",
+      "ifNotYet": "Go back to the squares from the energy unit: 1 by 1, 2 by 2, 3 by 3. Match each one with a wave drawn at that height.",
+      "standards": [
+        "MS-PS4-1"
+      ],
+      "milestone": "Describes a wave with amplitude, wavelength and frequency, and links amplitude to energy."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g6-s05-l01.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Describing a wave",
+        "instructions_parent": "Your child will need a ruler for 2. In 3, ask where the resting line would be. Check that every number has its unit.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "What does a wave carry from place to place? What does it *not* carry?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Draw a wave with two full wavelengths. Label the amplitude and the wavelength.",
+            "answer": "space",
+            "space": 1.8
+          },
+          {
+            "type": "problem",
+            "text": "A wave is 20 centimeters from its lowest point to its highest. What is its amplitude?",
+            "answer": "box",
+            "box_width": 2,
+            "work": 0.3
+          },
+          {
+            "type": "problem",
+            "text": "Waves on a lake are 4 meters long, and one passes every 2 seconds. What is the frequency? What is the speed?",
+            "answer": "box",
+            "box_width": 2.6,
+            "work": 0.6
+          },
+          {
+            "type": "problem",
+            "text": "Wave A has an amplitude of 2 centimeters. Wave B is just the same, but its amplitude is 6 centimeters. How many times as much energy does B carry?",
+            "answer": "box",
+            "work": 0.4
+          },
+          {
+            "type": "problem",
+            "text": "You turn up the volume on the same song. Which changes, the amplitude or the frequency? What would the other one change?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Waves on a rope always travel at 6 meters a second. If you shake it at 2 waves a second, how long is each wave? What if you shake it at 3?",
+            "answer": "box",
+            "box_width": 2.6,
+            "work": 0.6
+          },
+          {
+            "type": "problem",
+            "text": "A harbor wall was built for waves with an amplitude of 1 meter. The builders say, \"Storms may bring waves twice as high, so let's make it twice as strong.\" What would you tell them?",
+            "answer": "lines",
+            "lines": 3
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Three numbers describe a wave.",
+        "show": [
+          {
+            "text": "amplitude: how tall"
+          },
+          {
+            "text": "wavelength: how long"
+          },
+          {
+            "text": "frequency: how often"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Waves are 4 meters long and 2 pass each second. How fast are they going?",
+        "options": [
+          {
+            "text": "2 meters a second"
+          },
+          {
+            "text": "6 meters a second"
+          },
+          {
+            "text": "8 meters a second"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "How much wave goes by in one second?",
+          "Multiply the wavelength by the frequency."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A song gets louder. What has changed in the sound wave?",
+        "options": [
+          {
+            "text": "The amplitude"
+          },
+          {
+            "text": "The frequency"
+          },
+          {
+            "text": "The speed"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Did the notes get higher, or just stronger?",
+          "Louder means that the wave is taller."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "What does it change?",
+        "bins": [
+          {
+            "text": "Amplitude"
+          },
+          {
+            "text": "Frequency"
+          }
+        ],
+        "items": [
+          {
+            "text": "turning up the volume",
+            "bin": 0
+          },
+          {
+            "text": "singing a higher note",
+            "bin": 1
+          },
+          {
+            "text": "making a light brighter",
+            "bin": 0
+          },
+          {
+            "text": "shaking a rope more often",
+            "bin": 1
+          }
+        ],
+        "hints": [
+          "Is the wave taller, or are there more waves each second?",
+          "Loud and bright go with tall. High notes go with often."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "One wave has 3 times the amplitude of another. How much more energy does it carry?",
+        "options": [
+          {
+            "text": "3 times"
+          },
+          {
+            "text": "6 times"
+          },
+          {
+            "text": "9 times"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Amplitude counts twice, like speed did.",
+          "Work out 3 × 3."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A wave passes under a floating gull. What does the gull do?",
+        "options": [
+          {
+            "text": "Rides the wave to shore"
+          },
+          {
+            "text": "Bobs up and down and stays near the same place"
+          },
+          {
+            "text": "Sinks"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "What did the ribbon on the rope do?",
+          "The wave carries energy, not the water."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A wave measures 10 centimeters from lowest to highest. What is its amplitude?",
+        "options": [
+          {
+            "text": "5 centimeters"
+          },
+          {
+            "text": "10 centimeters"
+          },
+          {
+            "text": "20 centimeters"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Where is the resting line?",
+          "Amplitude goes from the middle to the top, so take half."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You can describe a wave with numbers!",
+        "offscreen": "Make waves in a sink or on a rope. Change just one thing: the height or the beat."
+      }
+    ]
+  }
+}

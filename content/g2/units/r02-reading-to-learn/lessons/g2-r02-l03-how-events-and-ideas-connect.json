@@ -1,0 +1,177 @@
+{
+  "id": "g2-r02-l03",
+  "order": 3,
+  "title": "How events and ideas connect",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.2.3"],
+  "objective": "Your child describes how a series of scientific ideas connect, in a text about the water cycle, and how a series of historical events connect, in a text about the Pony Express. They use connecting words such as first, then, because, so and as a result to explain why each step leads to the next.",
+  "objectiveChild": "I can explain how events and ideas in a science or history text connect, using words like because, so and then.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The texts Water on the Move and Mail on Horseback in this lesson",
+    "24 index cards or paper squares",
+    "A marker",
+    "A long piece of yarn or string",
+    "Tape",
+    "A clear glass",
+    "Ice cubes",
+    "A dish towel",
+    "A clear jar",
+    "A small plate"
+  ],
+  "vocabulary": [
+    {"word": "cycle", "meaning": "A set of steps that happen in order, again and again, like a circle."},
+    {"word": "evaporate", "meaning": "To change from a liquid, like water, into a gas you can't see."},
+    {"word": "condense", "meaning": "To change from a gas back into tiny drops of liquid."},
+    {"word": "telegraph", "meaning": "An old machine that sent messages along a wire as clicks of electricity."},
+    {"word": "as a result", "meaning": "Words that tell what happened because of something else."}
+  ],
+  "prerequisites": ["g2-r02-l02"],
+  "checks": [
+    {
+      "id": "g2-r02-l03-c1",
+      "prompt": "Ask: 'Tell me how water gets from a puddle up into a cloud and back down again. Use words like then, because and so.'",
+      "lookFor": "The sun warms the water, so it evaporates into water vapor; the vapor rises and cools, so it condenses into tiny drops that make a cloud; the drops join and get heavy, so they fall as rain or snow. Your child links each step with a connecting word.",
+      "ifNotYet": "Lay the water cycle cards in a circle and ask about one link at a time: 'What does the sun do to the water? Then what happens to the vapor when it gets cold?'",
+      "standards": ["RI.2.3"],
+      "milestone": "Describes the steps of a science idea in order and says how each leads to the next."
+    },
+    {
+      "id": "g2-r02-l03-c2",
+      "prompt": "Ask: 'Why did the Pony Express close after only about a year and a half? How are the telegraph and the Pony Express connected?'",
+      "lookFor": "A telegraph line was finished across the country, and it sent messages in minutes instead of days, so people stopped needing riders to carry news.",
+      "ifNotYet": "Reread the last paragraph of Mail on Horseback. Ask 'Which was faster, the telegraph or the horses? So what happened to the Pony Express?'",
+      "standards": ["RI.2.3"],
+      "milestone": "Explains how one historical event caused another, using because or so."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-r02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How events and ideas connect",
+        "instructions_parent": "Your child reads the third paragraph of each text aloud. Read each task aloud. Your child writes a few words on the line and draws the water cycle in the box at the end.",
+        "items": [
+          {"type": "passage", "part": "Water on the Move"},
+          {"type": "passage", "part": "Mail on Horseback"},
+          {"type": "problem", "text": "Lars leaves a bowl of water on the porch on a sunny day. By evening, some of the water is gone. What did the sun do?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What is water vapor?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Hiroshi sees drops on the outside of a cold juice bottle. Which step of the water cycle is that, and why does it happen?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why do the drops in a cloud fall?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Finish the sentence: The air is very cold, so the drops fall as ____________.", "answer": "none"},
+          {"type": "problem", "text": "Why did a company start the Pony Express?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "How did riders keep the mail moving day and night?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Zainab's grandpa says the telegraph put the Pony Express out of business. What did the telegraph do that the Pony Express couldn't?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Finish the sentence: Because the telegraph was so much faster, ...", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Draw the water cycle as a circle of four or five pictures with arrows, and write a connecting word on each arrow.", "answer": "space", "space": 2.6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read Water on the Move and Mail on Horseback together before this game. Your child puts steps in order and explains how they connect.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "In science and history texts, one thing leads to the next. Words like then, because and so show how they connect.",
+        "show": {"text": "first, then, next, because, so, as a result"}
+      },
+      {
+        "type": "order",
+        "say": "Put the steps of the water cycle in order.",
+        "items": [
+          {"text": "The sun warms water in a lake."},
+          {"text": "The water evaporates into water vapor."},
+          {"text": "The vapor cools and condenses into tiny drops."},
+          {"text": "The drops make a cloud."},
+          {"text": "Heavy drops fall as rain."}
+        ],
+        "hints": [
+          "The text says it all starts with the sun. What does the sun do?",
+          "Water has to become vapor before it can cool into drops, and the drops make a cloud before rain can fall. What comes after the cloud?"
+        ],
+        "praise": "Yes. Each step leads to the next one, all the way around the cycle."
+      },
+      {
+        "type": "choose",
+        "say": "What happens to water vapor when it cools high in the sky?",
+        "options": [
+          {"text": "It condenses into tiny drops of water."},
+          {"text": "It turns into ice right away and melts."},
+          {"text": "It goes back into the lake."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Find the paragraph that says the air is cold high in the sky.",
+          "The text says the vapor turns back into something. Into what?"
+        ],
+        "praise": "Right. Cooling makes the vapor condense, and the drops make a cloud."
+      },
+      {
+        "type": "choose",
+        "say": "Why do the drops in a cloud fall as rain?",
+        "options": [
+          {"text": "The sun pushes them down."},
+          {"text": "They join and grow too heavy for the air to hold up."},
+          {"text": "The wind blows them away."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Look at the paragraph that starts 'Inside the cloud'. What happens to the drops?",
+          "The drops bump and join. What happens when they get bigger and heavier?"
+        ],
+        "praise": "Yes. Because they get too heavy, they fall. You found the cause."
+      },
+      {
+        "type": "order",
+        "say": "Put the events of Mail on Horseback in order.",
+        "items": [
+          {"text": "Mail took weeks to cross the country by stagecoach."},
+          {"text": "A company started the Pony Express."},
+          {"text": "Riders on fast horses carried mail in about ten days."},
+          {"text": "Workers finished a telegraph line."},
+          {"text": "The Pony Express closed."}
+        ],
+        "hints": [
+          "What was the problem before the Pony Express started?",
+          "The Pony Express had to start before it could close. What happened just before it closed?"
+        ],
+        "praise": "You lined up the history in order, from the problem to the end."
+      },
+      {
+        "type": "choose",
+        "say": "Why did the Pony Express close?",
+        "options": [
+          {"text": "The horses got too tired."},
+          {"text": "People stopped writing letters."},
+          {"text": "The telegraph sent messages much faster."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Look at the last paragraph. What new thing did workers finish?",
+          "The telegraph sent messages in minutes. The horses took days. So what did people stop needing?"
+        ],
+        "praise": "Yes. A faster way to send news meant the riders weren't needed."
+      },
+      {
+        "type": "choose",
+        "say": "Which word best joins these: Riders changed to fresh horses. The mail kept moving fast.",
+        "options": [{"text": "so"}, {"text": "but"}, {"text": "or"}],
+        "answer": 0,
+        "hints": [
+          "Does the first part cause the second part?",
+          "When one thing makes another thing happen, which word shows that?"
+        ],
+        "praise": "Right. Riders changed horses, so the mail kept moving fast."
+      },
+      {
+        "type": "done",
+        "say": "You explained how ideas and events connect!",
+        "offscreen": "Next time it rains, tell your grown-up where the rain came from, step by step."
+      }
+    ]
+  }
+}

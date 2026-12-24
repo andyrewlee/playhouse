@@ -1,0 +1,169 @@
+{
+  "id": "g7-w01-l04",
+  "order": 4,
+  "title": "Introducing, previewing and organizing an informative topic",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.7.2.a"],
+  "objective": "Your child introduces an informative topic clearly and previews what is to follow, with a preview that matches the headings section by section. Your child organizes the sections with strategies such as definition, classification, comparison and contrast, and cause and effect, and adds formatting, graphics and multimedia only where they help a reader understand.",
+  "objectiveChild": "I can introduce a topic, tell my reader what is coming, organize my sections with clear strategies and add headings, graphics and media that help.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "An instruction booklet from home, such as an appliance or toy manual",
+    "The model piece Hurricanes: Giant Engines of Wind and Water in this lesson, copied or printed in large type",
+    "Index cards",
+    "A marker",
+    "Colored pencils",
+    "Lined paper",
+    "A pencil",
+    "A ruler",
+    "A nonfiction book, encyclopedia article or credible web page on your child's informative topic"
+  ],
+  "vocabulary": [
+    {"word": "informative writing", "meaning": "Writing that teaches a reader about a topic with facts and explanations, without arguing for a side."},
+    {"word": "preview", "meaning": "A sentence in the introduction that tells the reader what the sections will cover, in order."},
+    {"word": "definition", "meaning": "A strategy that explains what something is and what its parts are."},
+    {"word": "classification", "meaning": "A strategy that sorts things into groups or categories and explains each group."},
+    {"word": "comparison and contrast", "meaning": "A strategy that shows how two or more things are alike and how they are different."},
+    {"word": "cause and effect", "meaning": "A strategy that explains why something happens and what happens because of it."},
+    {"word": "multimedia", "meaning": "Sound, video or animation added to a piece, such as a satellite video or a recording, to help the reader understand."}
+  ],
+  "prerequisites": ["g7-w01-l01"],
+  "checks": [
+    {
+      "id": "g7-w01-l04-c1",
+      "prompt": "Say each question and ask your child which strategy a section answering it would use: 'What is a glacier?' 'What kinds of clouds are there?' 'How is a frog different from a toad?' 'Why do leaves change color in fall?' 'What happens to a town when its river floods?'",
+      "lookFor": "Definition, classification, comparison and contrast, cause and effect, and cause and effect (or effects), with your child able to explain each choice by the kind of question it answers.",
+      "ifNotYet": "Make four strategy cards with a question on each: What is it? (definition) What kinds are there? (classification) How are they alike and different? (comparison and contrast) Why does it happen, and what happens next? (cause and effect). Match each new question to a card.",
+      "standards": ["W.7.2.a"],
+      "milestone": "Matches a section's question to the organizing strategy that answers it."
+    },
+    {
+      "id": "g7-w01-l04-c2",
+      "prompt": "Say: 'A report on the human skeleton has these headings: What the Skeleton Does, Kinds of Bones, How Bones Heal After a Break. Write an introduction with a hook, the topic and a preview that matches the headings.'",
+      "lookFor": "A hook (a surprising fact, a question or a scene), a clear statement of the topic, and a preview that names the three sections in the same order as the headings, with no opinion.",
+      "ifNotYet": "Write the three headings on cards in a column. Your child touches each one and says it in a few words, then writes a preview sentence that names them in that order: 'This report explains..., ... and ....'",
+      "standards": ["W.7.2.a"],
+      "milestone": "Writes an introduction whose preview matches the headings, in order."
+    },
+    {
+      "id": "g7-w01-l04-c3",
+      "prompt": "Say: 'Show me the plan for your own informative piece. Read me your preview, then tell me each section's heading, its strategy and one graphic or piece of multimedia that would help, and where it goes.'",
+      "lookFor": "Three or four sections with clear headings in the order the preview promises, each with a strategy that fits its question, and a graphic or multimedia idea placed in the section it helps, with a reason it helps.",
+      "ifNotYet": "Plan with the four strategy cards: your child writes the question each section answers, picks the strategy card that fits it and then writes the heading. For the graphic, ask 'What would a reader understand faster with a picture, a table or a clip?'",
+      "standards": ["W.7.2.a"],
+      "milestone": "Plans an informative piece with a matching preview, organized sections and a graphic that helps."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-w01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Introducing, previewing and organizing an informative topic",
+        "instructions_parent": "Your child writes each answer on the page; read the items aloud if that helps. Item 9 works on your child's own informative piece from Day 1, so have that draft on the table, and let them sketch the graphic in the box.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Name the four organizing strategies and the question each one answers.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Which strategy fits a section called \"Three Kinds of Rock\"?", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "Which strategy fits a section called \"Why the Titanic Sank\"?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which strategy fits a section called \"Alligators and Crocodiles\"?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A report on tornadoes has the headings What Is a Tornado?, How Tornadoes Form and How Tornadoes Are Rated. Write a preview sentence that matches.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Farah began a report like this. What is wrong with it as an introduction to an informative piece? \"Rainforests are the coolest places on Earth, and I think we all need to save them right now.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "For a report on the solar system with a section called \"Comparing the Planets,\" which graphic would help most: a table of the planets' sizes and distances from the sun, a photo of a telescope, or a drawing of a smiling sun? Explain.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Mei's report on volcanoes will be shown on a screen at the library's science night. Name one piece of multimedia that would help and the section it belongs in.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Finish the introduction and plan for your own piece if you didn't on day 1. Make sure the preview matches your headings in order, and add one graphic.", "answer": "space", "space": 2.6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Hurricanes: Giant Engines of Wind and Water together before this game. Your child names a section's strategy, sorts signal words, chooses a preview that matches the headings, orders how a hurricane forms and picks a graphic and a video that would help.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "An informative piece tells the reader what is coming, then delivers it section by section.",
+        "show": {"text": "Introduction with a preview  →  Heading  →  Heading  →  Heading  →  Conclusion"}
+      },
+      {
+        "type": "choose",
+        "say": "The section Measuring a Hurricane's Strength sorts storms into five categories by wind speed. Which strategy is that?",
+        "options": [{"text": "Classification"}, {"text": "Comparison and contrast"}, {"text": "Definition"}],
+        "answer": 0,
+        "hints": [
+          "Does the section explain what one thing is, how two things differ, or which group each storm belongs to?",
+          "Sorting into categories has a name that sounds like class, as in a group."
+        ],
+        "praise": "Yes. Classification sorts things into groups: Categories 1 through 5."
+      },
+      {
+        "type": "sort",
+        "say": "Do these signal words usually show comparison and contrast, or cause and effect?",
+        "bins": [{"text": "Compare and contrast"}, {"text": "Cause and effect"}],
+        "items": [
+          {"text": "the only difference is", "bin": 0},
+          {"text": "like", "bin": 0},
+          {"text": "because", "bin": 1},
+          {"text": "as a result", "bin": 1}
+        ],
+        "hints": [
+          "Which words show how things are alike or different, and which show why something happens?",
+          "Samir wrote: Because Earth spins, the incoming air curves. Is that about a difference or a reason?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Samir's report has five sections: what a hurricane is, how one forms, measuring strength, comparing hurricanes with typhoons and cyclones, and landfall. Which preview matches?",
+        "options": [{"text": "This report is about hurricanes."}, {"text": "This report explains what a hurricane is, how one forms, how scientists measure its strength, how hurricanes compare with typhoons and cyclones, and what happens when one reaches land."}, {"text": "Hurricanes are the scariest thing in nature, and everyone should fear them."}],
+        "answer": 1,
+        "hints": [
+          "A preview tells the reader what each section will cover, in order.",
+          "Which choice names five things, and is there an opinion in any of them?"
+        ],
+        "praise": "Right. It names every section in order, with no opinion."
+      },
+      {
+        "type": "order",
+        "say": "Put the steps of how a hurricane forms in order.",
+        "items": [
+          {"text": "Warm ocean water heats the air above it and adds moisture."},
+          {"text": "The warm, moist air rises and cools."},
+          {"text": "Water vapor condenses into clouds and releases heat, so the air rises faster."},
+          {"text": "More air rushes in, and Earth's spin turns the storm."}
+        ],
+        "hints": [
+          "Where does the storm get its energy before anything rises?",
+          "Clouds form when rising air cools. What happens after the clouds release heat?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which graphic would help a reader most in the section on measuring a hurricane's strength?",
+        "options": [{"text": "A table of the five categories with their wind speeds"}, {"text": "Clip art of a smiling rain cloud"}, {"text": "A photo of Samir's school"}],
+        "answer": 0,
+        "hints": [
+          "A helpful graphic teaches something faster than words can.",
+          "Which one lets a reader compare five categories at a glance?"
+        ],
+        "praise": "Yes. A table lines up the categories so a reader can compare them in seconds."
+      },
+      {
+        "type": "choose",
+        "say": "Which piece of multimedia would help a reader understand how a hurricane spins around its eye?",
+        "options": [{"text": "A song about rainy days"}, {"text": "A list of hurricane names"}, {"text": "A short satellite video of a hurricane turning over the ocean"}],
+        "answer": 2,
+        "hints": [
+          "Multimedia should show something that still words and pictures can't.",
+          "Which one lets the reader watch the storm move?"
+        ],
+        "praise": "Right. A satellite video shows the spinning motion that a still picture can't."
+      },
+      {
+        "type": "done",
+        "say": "You matched a preview to the headings, named the strategies and chose graphics that teach!",
+        "offscreen": "Pick a topic you know well. Tell a grown-up four headings for a report on it and say which strategy each section would use."
+      }
+    ]
+  }
+}

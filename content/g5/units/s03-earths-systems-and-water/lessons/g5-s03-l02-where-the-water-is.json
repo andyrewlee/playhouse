@@ -1,0 +1,163 @@
+{
+  "id": "g5-s03-l02",
+  "order": 2,
+  "title": "Where the water is",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["5-ESS2-2"],
+  "objective": "Your child measures a one-liter model of all Earth's water, shares out the fresh water among ice, groundwater and everything else, and graphs the amounts and percentages.",
+  "objectiveChild": "I can graph how much of Earth's water is salty and fresh, and say where the fresh water is.",
+  "durationMin": 36,
+  "sessions": 3,
+  "materials": [
+    "A clear pitcher or jar that holds 1 liter",
+    "Water and salt",
+    "A teaspoon and an ice cube tray or small cup",
+    "2 other small clear cups, a small plate and a dropper",
+    "A clear jar of sand or gravel",
+    "Graph paper, a ruler and colored pencils",
+    "20 slips of paper, a die and 20 beans"
+  ],
+  "vocabulary": [
+    { "word": "fresh water", "meaning": "Water with very little salt in it." },
+    { "word": "glacier", "meaning": "A huge, slow river of ice on land." },
+    { "word": "groundwater", "meaning": "Water that fills the gaps in sand, gravel and rock under the ground." },
+    { "word": "aquifer", "meaning": "A layer of sand, gravel or rock that holds groundwater." },
+    { "word": "percent", "meaning": "Out of 100." }
+  ],
+  "prerequisites": ["g5-s03-l01"],
+  "checks": [
+    {
+      "id": "g5-s03-l02-c1",
+      "prompt": "Give your child squared paper. Say: 'Out of 100 parts of Earth's water, about 97 are salty and 3 are fresh. Graph it. Then tell me where most of the fresh water is.'",
+      "lookFor": "Two bars or colored squares that match the numbers, with a title and labels, and 'in ice' for most of the fresh water.",
+      "ifNotYet": "Measure out the pitcher model again and color a square on the graph each time a part is poured.",
+      "standards": ["5-ESS2-2"],
+      "milestone": "Graphs and explains where Earth's water is."
+    },
+    {
+      "id": "g5-s03-l02-c2",
+      "prompt": "Say: 'Earth is mostly covered with water. So why do some places run short?'",
+      "lookFor": "Nearly all of it is salty, and most of the fresh water is frozen or underground. Rivers and lakes hold only a tiny part.",
+      "ifNotYet": "Put 5 teaspoons of water next to a full pitcher. Take away the ice, then the groundwater, and ask what's left.",
+      "standards": ["5-ESS2-2"],
+      "milestone": "Graphs and explains where Earth's water is."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-s03-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Where the water is",
+        "instructions_parent": "Your child needs a ruler and a colored pencil. In question 4, look for a title, labels, even steps up the side, and bars that match the numbers.",
+        "items": [
+          { "type": "choice", "text": "Is most of Earth's water salty or fresh?", "choices": ["salty", "fresh"] },
+          { "type": "problem", "text": "Where is most of Earth's fresh water?", "answer": "lines", "lines": 1 },
+          {
+            "type": "problem",
+            "text": "What is groundwater? Draw what it looks like under the ground.",
+            "answer": "space",
+            "space": 1.4
+          },
+          {
+            "type": "problem",
+            "text": "Draw a bar graph of Earth's fresh water: ice 69 percent, groundwater 30 percent, everything else 1 percent.",
+            "answer": "lines",
+            "lines": 1,
+            "visual": { "kind": "grid", "rows": 10, "cols": 12, "cell": 0.28 }
+          },
+          {
+            "type": "problem",
+            "text": "Tim's graph says that 69 percent of all the water on Earth is ice. What mistake did he make?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "A town by the ocean has no rivers and very little rain. Why can't it use the ocean like a giant well? Where else might it look?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "A well gets 3 feet of water back each year from rain, and people pump out 5 feet. The water in it is 30 feet deep. How many years until it's dry?",
+            "answer": "lines",
+            "lines": 1
+          },
+          {
+            "type": "problem",
+            "text": "If you had to protect just one, would you choose the world's rivers or its groundwater? Give reasons, using what you know about how much there is of each and who uses it.",
+            "answer": "lines",
+            "lines": 4
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Picture all of Earth's water in one pitcher. How much of it could you drink?",
+        "show": [{"text": "all the water"}, {"text": "fresh water"}]
+      },
+      {
+        "type": "choose",
+        "say": "About how many out of 100 parts of Earth's water are fresh?",
+        "options": [{"text": "about 3"}, {"text": "about 30"}, {"text": "about 70"}],
+        "answer": 0,
+        "hints": ["In our pitcher, was it a cup or a few teaspoons?", "Nearly all of it is salty ocean."]
+      },
+      {
+        "type": "choose",
+        "say": "Where is most of Earth's fresh water?",
+        "options": [{"text": "in rivers"}, {"text": "in ice"}, {"text": "in clouds"}],
+        "answer": 1,
+        "hints": ["Think of Antarctica.", "It is frozen in glaciers and ice sheets."]
+      },
+      {
+        "type": "order",
+        "say": "Order these from the most water to the least.",
+        "items": [{"text": "oceans"}, {"text": "ice"}, {"text": "groundwater"}, {"text": "rivers"}],
+        "hints": [
+          "Which one is salty and covers most of the Earth?",
+          "After the oceans comes ice, then water under the ground."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What does groundwater look like?",
+        "options": [
+          { "text": "a lake in a cave" },
+          { "text": "a river in a tunnel" },
+          { "text": "water in the gaps between sand and rock" }
+        ],
+        "answer": 2,
+        "hints": [
+          "What happened when you poured water into the jar of sand?",
+          "It fills the tiny spaces, like water in a sponge."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Pumps take out 5 feet of water a year, and rain puts back 1. What happens to the well?",
+        "options": [{"text": "It drops 4 feet a year"}, {"text": "It rises 4 feet a year"}, {"text": "It stays the same"}],
+        "answer": 0,
+        "hints": ["Is more going out or coming in?", "5 out and 1 in leaves it 4 lower."]
+      },
+      {
+        "type": "choose",
+        "say": "A graph says ice is 69 percent. What is it 69 percent of?",
+        "options": [{"text": "all of Earth's water"}, {"text": "Earth's fresh water"}, {"text": "the ocean"}],
+        "answer": 1,
+        "hints": ["Could ice be more than half of all the water on Earth?", "It's the biggest part of the small fresh part."]
+      },
+      {
+        "type": "done",
+        "say": "You know where the water is!",
+        "offscreen": "Fill a big jar with water and show somebody the fresh part with a teaspoon."
+      }
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+/** The math tools: every one a child sets can be set right, by touch and by buttons, and drawn. */
+import { describe, expect, test } from "bun:test"
+import {
+	blankModel,
+	modelArt,
+	modelLabel,
+	modelMatches,
+	modelProblem,
+	modelSpots,
+	modelSteps,
+	type Model,
+} from "../src/index"
+
+const TOOLS: Model[] = [
+	{ kind: "fraction", parts: 12, shaded: 7, as: "circle" },
+	{ kind: "fraction", parts: 8, shaded: 3 },
+	{ kind: "fraction", parts: 4, shaded: 3, as: "circle" },
+	{ kind: "number-line", from: 0, to: 2, parts: 3, point: 4 / 3 },
+	{ kind: "number-line", from: -5, to: 5, point: -2 },
+	{ kind: "array", rows: 3, columns: 6 },
+	{
+		kind: "coordinate-plane",
+		max: 6,
+		points: [
+			{ x: 2, y: 5 },
+			{ x: 4, y: 0 },
+		],
+	},
+	{ kind: "clock", hour: 9, minute: 45 },
+	{ kind: "base-ten", hundreds: 1, tens: 3, ones: 4 },
+]
+
+/** The next move that gets nearer: a touch when there is one that does, else a button. */
+function reach(asked: Model): number {
+	let set = blankModel(asked)
+	const seen = new Set<string>()
+	let edge: { model: Model; moves: number }[] = [{ model: set, moves: 0 }]
+	while (edge.length > 0 && seen.size < 20000) {
+		const next: typeof edge = []
+		for (const { model, moves } of edge) {
+			if (modelMatches(model, asked)) return moves
+			for (const to of [
+				...modelSpots(model).map((spot) => spot.next),
+				...modelSteps(model).flatMap((step) => step.next ?? []),
+			]) {
+				const key = JSON.stringify(to)
+				if (seen.has(key)) continue
+				seen.add(key)
+				next.push({ model: to, moves: moves + 1 })
+			}
+		}
+		edge = next
+	}
+	return Infinity
+}
+
+describe("math tools", () => {
+	test("each can be set to what is asked in a few moves, and doesn't start there", () => {
+		for (const tool of TOOLS) {
+			expect(modelProblem(tool)).toBeUndefined()
+			const moves = reach(tool)
+			expect([tool.kind, moves > 0 && moves <= 12]).toEqual([tool.kind, true])
+		}
+	})
+
+	test("each is drawn inside its box, with nothing that isn't a number", () => {
+		for (const tool of [...TOOLS, { kind: "angle", degrees: 120 } as const]) {
+			const art = modelArt(tool)
+			expect(JSON.stringify(art)).not.toContain("null")
+			expect(JSON.stringify(art)).not.toContain("NaN")
+			for (const text of art.texts) {
+				expect(text.x).toBeGreaterThanOrEqual(0)
+				expect(text.x).toBeLessThanOrEqual(art.w)
+				expect(text.y).toBeLessThanOrEqual(art.h)
+			}
+			expect(modelLabel(tool).length).toBeGreaterThan(5)
+		}
+	})
+
+	test("what can't be drawn is said", () => {
+		expect(modelProblem({ kind: "fraction", parts: 4, shaded: 5 })).toContain("shaded")
+		expect(modelProblem({ kind: "number-line", from: 0, to: 1, parts: 3, point: 0.5 })).toContain(
+			"tick",
+		)
+		expect(modelProblem({ kind: "number-line", from: 0, to: 100, point: 5 })).toContain("40")
+		expect(modelProblem({ kind: "coordinate-plane", max: 5, points: [{ x: 6, y: 1 }] })).toContain(
+			"grid",
+		)
+	})
+
+	test("blocks count by what they are worth: 12 ones are a ten and 2", () => {
+		expect(
+			modelMatches({ kind: "base-ten", tens: 0, ones: 12 }, { kind: "base-ten", tens: 1, ones: 2 }),
+		).toBe(true)
+	})
+})

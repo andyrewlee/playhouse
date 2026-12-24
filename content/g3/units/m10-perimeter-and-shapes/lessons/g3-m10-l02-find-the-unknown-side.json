@@ -1,0 +1,144 @@
+{
+  "id": "g3-m10-l02",
+  "order": 2,
+  "title": "Find the unknown side",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.MD.D.8", "MP1"],
+  "objective": "Your child uses what they know about perimeter to work backward. When the perimeter and all but one side are known, they add the known sides and find what is missing. For rectangles and squares, they use the fact that matching sides are equal: a square with a perimeter of 28 cm has sides of 28 ÷ 4 = 7 cm, and a rectangle with a perimeter of 20 cm and a length of 6 cm is 4 cm wide.",
+  "objectiveChild": "I can find a missing side when I know the perimeter.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A piece of string about 30 cm long, tied into a 24 cm loop",
+    "A ruler with centimeters",
+    "A few sticky notes",
+    "Paper and a pencil",
+    "2 meters of yarn or ribbon",
+    "Tape"
+  ],
+  "vocabulary": [
+    {"word": "perimeter", "meaning": "The distance all the way around the outside of a flat shape."},
+    {"word": "unknown", "meaning": "A number we don't know yet. We can write it as a letter or a ?."},
+    {"word": "length", "meaning": "How long the long side of a rectangle is."},
+    {"word": "width", "meaning": "How long the short side of a rectangle is, from one side across to the other."}
+  ],
+  "prerequisites": ["g3-m10-l01", "g3-m04-l03"],
+  "checks": [
+    {
+      "id": "g3-m10-l02-c1",
+      "prompt": "Draw a four-sided shape and label three sides 5 cm, 9 cm and 6 cm, with a ? on the fourth. Say: 'The perimeter is 27 cm. How long is the side with the question mark? Write an equation.'",
+      "lookFor": "7 cm, with an equation such as 5 + 9 + 6 + ? = 27, found by adding the known sides (20) and subtracting from 27.",
+      "ifNotYet": "Cover the ? side with a sticky note. Ask 'How far around is it without this side? How much more to get to 27?' Solve one missing-side shape a day for a week, then ask again.",
+      "standards": ["3.MD.D.8"],
+      "milestone": "Both checks right on one day, with an equation or a clear way to explain the steps."
+    },
+    {
+      "id": "g3-m10-l02-c2",
+      "prompt": "Say: 'A rectangle has a perimeter of 24 inches. It is 8 inches long. How wide is it? Draw it and show me how you know.'",
+      "lookFor": "4 inches: the two long sides use 16 inches, 24 - 16 = 8 inches is left for the two short sides, and 8 ÷ 2 = 4.",
+      "ifNotYet": "Draw the rectangle and write 8 on both long sides. Ask 'How much of the 24 do the long sides use? What's left? How many short sides share it?' Practice with string rectangles from this lesson for a week, then ask again.",
+      "standards": ["3.MD.D.8"],
+      "milestone": "Both checks right on one day, with an equation or a clear way to explain the steps."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m10-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Find the unknown side",
+        "instructions_parent": "Read the problems aloud if that helps. In each work space your child sketches and labels the shape and writes an equation with a letter or ? for the unknown, then writes the answer with its unit in the box and checks it by adding all the sides.",
+        "items": [
+          {"type": "problem", "text": "A triangle has a perimeter of 15 cm. Two sides are 4 cm and 5 cm. How long is the third side?", "answer": "box", "work": 0.65},
+          {"type": "problem", "text": "A square coaster has a perimeter of 20 inches. How long is each side?", "answer": "box", "work": 0.65},
+          {"type": "problem", "text": "A shape has 4 sides: 9 m, 6 m, 5 m and an unknown side. The perimeter is 26 m. How long is the unknown side?", "answer": "box", "work": 0.65},
+          {"type": "problem", "text": "A square photo frame has a perimeter of 36 cm. How long is each side?", "answer": "box", "work": 0.65},
+          {"type": "problem", "text": "A rectangle has a perimeter of 16 cm. It is 5 cm long. How wide is it?", "answer": "box", "work": 0.65},
+          {"type": "problem", "text": "A rectangle dog run has a perimeter of 30 feet. It is 9 feet long. How wide is it?", "answer": "box", "work": 0.65},
+          {"type": "problem", "text": "A shape has 5 sides. Four of them are 3 cm, 6 cm, 4 cm and 7 cm. The perimeter is 27 cm. How long is the fifth side?", "answer": "box", "work": 0.65},
+          {"type": "problem", "text": "Ingrid has 40 meters of fence for a rectangle garden and wants it to be 12 meters long. How wide will it be?", "answer": "box", "work": 0.65},
+          {"type": "problem", "text": "A shape with 6 equal sides has a perimeter of 42 cm. How long is each side?", "answer": "box", "work": 0.65},
+          {"type": "problem", "text": "A rectangle has a perimeter of 18 cm. Find two different lengths and widths it could have.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "If you know the perimeter, you can find a missing side. Add the sides you know, then find how much is left.", "show": [{"text": "8 + 7 + 6 + ? = 30"}]},
+      {
+        "type": "choose",
+        "say": "A shape has 4 sides. Three sides are 8 cm, 7 cm and 6 cm. The perimeter is 30 cm. How long is the fourth side?",
+        "options": [{"text": "21 cm"}, {"text": "51 cm"}, {"text": "9 cm"}],
+        "answer": 2,
+        "hints": [
+          "Add the three sides you know. How far around is that?",
+          "How much more do you need to get from that number up to 30?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A square has a perimeter of 28 cm. All 4 sides are equal. How long is each side? 28 divided by 4.",
+        "a": 28,
+        "b": 4,
+        "op": "÷",
+        "options": [7, 24, 32],
+        "answer": 7,
+        "hints": [
+          "The perimeter is shared equally by how many sides?",
+          "What number times 4 makes 28?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A rectangle has a perimeter of 20 inches. It is 6 inches long. How wide is it?",
+        "options": [{"text": "8 inches"}, {"text": "4 inches"}, {"text": "14 inches"}],
+        "answer": 1,
+        "hints": [
+          "A rectangle has two long sides of 6 inches. How much of the 20 do they use together?",
+          "What is left is shared by the two short sides. Split it in half."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A rectangle has a perimeter of 30 cm. Its long sides add up to 18 cm. What do its short sides add up to?",
+        "a": 18,
+        "b": 12,
+        "op": "+",
+        "unknown": "b",
+        "options": [6, 12, 48],
+        "answer": 12,
+        "hints": [
+          "The long sides and the short sides together make the whole perimeter.",
+          "Count up from 18 to 30. How far is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A triangle has a perimeter of 24 cm. Two sides are 10 cm and 6 cm. How long is the third side?",
+        "options": [{"text": "8 cm"}, {"text": "16 cm"}, {"text": "40 cm"}],
+        "answer": 0,
+        "hints": [
+          "Add the two sides you know first.",
+          "Now take that away from 24. What is left for the third side?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A rectangle is 7 m long and 5 m wide. Which one finds its perimeter?",
+        "options": [{"text": "7 + 5"}, {"text": "7 + 5 + 7 + 5"}, {"text": "7 × 5"}],
+        "answer": 1,
+        "hints": [
+          "How many sides does a rectangle have?",
+          "Which way adds every side once?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You worked backward from the perimeter to find the missing side.",
+        "offscreen": "Make a rectangle from a 24 cm piece of string. How long and how wide can it be?"
+      }
+    ]
+  }
+}

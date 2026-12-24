@@ -1,0 +1,82 @@
+{
+  "id": "g5-m02",
+  "number": 2,
+  "title": "Place value and powers of ten",
+  "theme": "See that each place is worth 10 times the place to its right and 1/10 of the place to its left, multiply and divide by powers of 10 with exponents, then read, write, compare and round decimals to thousandths.",
+  "lessons": ["g5-m02-l01", "g5-m02-l02", "g5-m02-l03", "g5-m02-l04", "g5-m02-l05", "g5-m02-l06"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g5-m02-check-01",
+      "prompt": "Write 5,555.555. Point to the 5 in the tens place. Say: 'What is this 5 worth? Which 5 is worth 1/10 of it? Which 5 is worth 10 times as much?'",
+      "lookFor": "The 5 in the tens place is worth 50. The 5 in the ones place (5) is 1/10 of it, and the 5 in the hundreds place (500) is 10 times as much.",
+      "ifNotYet": "Revisit g5-m02-l01. Play Slide the Digit for a week, saying '10 times' or '1/10' at every slide, then ask this item again on a new day.",
+      "standards": ["5.NBT.A.1"],
+      "lessons": ["g5-m02-l01"]
+    },
+    {
+      "id": "g5-m02-check-02",
+      "prompt": "Say: 'Write two hundred six and forty-five thousandths as a numeral. Then write it in expanded form.'",
+      "lookFor": "206.045, with a 0 in the tens and a 0 in the tenths. 2 × 100 + 6 × 1 + 4 × (1/100) + 5 × (1/1000), or 200 + 6 + 0.04 + 0.005.",
+      "ifNotYet": "Revisit g5-m02-l04. Play Three Ways Memory for a week and do one dictation a day, filling an empty place value chart from the words, then ask again.",
+      "standards": ["5.NBT.A.3.a"],
+      "lessons": ["g5-m02-l04"]
+    },
+    {
+      "id": "g5-m02-check-03",
+      "prompt": "Say: 'Write 10⁴ as a number. Then tell me 38 × 10³ and explain where the zeros come from.'",
+      "lookFor": "10,000. 38 × 10³ = 38,000, because multiplying by 10³ moves each digit three places left and 0s hold the three empty places.",
+      "ifNotYet": "Revisit g5-m02-l02. Build the column of powers from 10¹ to 10⁶ again and play Power Race for a week, then ask again.",
+      "standards": ["5.NBT.A.2"],
+      "lessons": ["g5-m02-l02"]
+    },
+    {
+      "id": "g5-m02-check-04",
+      "prompt": "Say: 'Round 7.465 to the nearest hundredth, the nearest tenth and the nearest whole number.'",
+      "lookFor": "7.47 (exactly halfway, so it rounds up), 7.5 and 7. For each, your child can name the two choices.",
+      "ifNotYet": "Revisit g5-m02-l06. Draw a number line for each place and mark the halfway point. Play Roll and Round for a week, then ask again.",
+      "standards": ["5.NBT.A.4"],
+      "lessons": ["g5-m02-l06"]
+    },
+    {
+      "id": "g5-m02-check-05",
+      "prompt": "Write 0.62 and 0.602, then 1.9 and 1.900. Say: 'Write >, = or < between each pair and explain.'",
+      "lookFor": "0.62 > 0.602, because both have 6 tenths and 0.62 has 2 hundredths while 0.602 has 0. 1.9 = 1.900, because zeros at the end add nothing.",
+      "ifNotYet": "Revisit g5-m02-l05. Write each pair one above the other with the points lined up and zeros added. Play Decimal War for a week, then ask again.",
+      "standards": ["5.NBT.A.3.b"],
+      "lessons": ["g5-m02-l05"]
+    },
+    {
+      "id": "g5-m02-check-06",
+      "prompt": "Say: 'What is 0.53 × 100? What is 46 ÷ 10³? Explain where the decimal point ends up each time.'",
+      "lookFor": "53, because the digits move two places left. 0.046, because the digits move three places right and a 0 holds the tenths place.",
+      "ifNotYet": "Revisit g5-m02-l03. Slide digit cards on the chart with a fixed coin for the decimal point. Play Decimal Point Dash for a week, then ask again.",
+      "standards": ["5.NBT.A.2"],
+      "lessons": ["g5-m02-l03"]
+    },
+    {
+      "id": "g5-m02-check-m1",
+      "prompt": "Say: 'Start with 2.07. Multiply it by 10. Write the answer as a numeral, in words and in expanded form.'",
+      "lookFor": "20.7, twenty and seven tenths, and 2 × 10 + 7 × (1/10). The 2 moves from the ones to the tens and the 7 from the hundredths to the tenths.",
+      "ifNotYet": "Revisit g5-m02-l03 and g5-m02-l04. Build 2.07 on the chart, slide the digits one place left, and read the new number the full way. Do one number a day for a week, then try the item again.",
+      "standards": ["5.NBT.A.2", "5.NBT.A.3.a"],
+      "lessons": ["g5-m02-l03", "g5-m02-l04"]
+    },
+    {
+      "id": "g5-m02-check-m2",
+      "prompt": "Write 3.649 and 3.65. Say: 'Which is greater? Now round both to the nearest tenth. What do you notice?'",
+      "lookFor": "3.65 > 3.649, because both have 6 tenths and 3.65 has 5 hundredths while 3.649 has only 4. Rounded to the nearest tenth, 3.649 is 3.6 and 3.65 is 3.7. They are very close, but 3.65 is exactly halfway and rounds up, while 3.649 is just before halfway.",
+      "ifNotYet": "Revisit g5-m02-l05 and g5-m02-l06. Draw a number line from 3.6 to 3.7, mark 3.65 as halfway, and place 3.649 just before it. Practice with one pair a day for a week, then try the item again.",
+      "standards": ["5.NBT.A.3.b", "5.NBT.A.4"],
+      "lessons": ["g5-m02-l05", "g5-m02-l06"]
+    },
+    {
+      "id": "g5-m02-check-m3",
+      "prompt": "Say: 'In 0.44, compare the two 4s. Then tell me which is greater, 0.404 or 0.44, and use the values of the digits to explain.'",
+      "lookFor": "In 0.44, the 4 in the tenths is 10 times the 4 in the hundredths. 0.44 > 0.404: both have 4 tenths, and then 0.44 has 4 hundredths while 0.404 has 0 hundredths and only 4 thousandths, which is 1/10 of 4 hundredths.",
+      "ifNotYet": "Revisit g5-m02-l01 and g5-m02-l05. Build both numbers with the paper wholes, strips, squares and slivers and compare them piece by piece. Practice with one pair a day for a week, then try the item again.",
+      "standards": ["5.NBT.A.1", "5.NBT.A.3.b"],
+      "lessons": ["g5-m02-l01", "g5-m02-l05"]
+    }
+  ]
+}

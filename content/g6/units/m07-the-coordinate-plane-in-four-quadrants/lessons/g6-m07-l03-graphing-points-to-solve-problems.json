@@ -1,0 +1,156 @@
+{
+  "id": "g6-m07-l03",
+  "order": 3,
+  "title": "Graphing points to solve problems",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.NS.C.8", "MP4"],
+  "objective": "Your child uses the four-quadrant plane as a model of real places. With town hall at the origin and east and north positive, they turn directions into coordinates and coordinates back into directions, follow moves from one point to another, find a missing corner of a rectangle, and read what a negative coordinate means in a story (30 meters below sea level, 3 blocks west).",
+  "objectiveChild": "I can graph points in all four quadrants to solve map and story problems.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A flattened cardboard box or a poster board",
+    "Sticky notes",
+    "6 small household objects such as a salt shaker, a cup and a book",
+    "A toy car",
+    "Graph paper",
+    "A ruler",
+    "Colored pencils",
+    "Index cards",
+    "5 small coins or buttons",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "coordinates", "meaning": "The two numbers in an ordered pair. Together they name one exact point."},
+    {"word": "model", "meaning": "A drawing or math picture that stands for something real, like a graph that stands for a town."},
+    {"word": "scale", "meaning": "How much one unit on the graph stands for in real life, such as 1 block or 10 meters."},
+    {"word": "vertex", "meaning": "A corner of a shape. More than one vertex are called vertices."}
+  ],
+  "prerequisites": ["g6-m07-l01"],
+  "checks": [
+    {
+      "id": "g6-m07-l03-c1",
+      "prompt": "Say: 'On a map, the library is at the origin. Each unit is 1 block, and east and north are positive. The school is 3 blocks west and 5 blocks south of the library. What are its coordinates, and which quadrant is it in?'",
+      "lookFor": "(−3, −5), in quadrant III. West is the negative x direction and south is the negative y direction.",
+      "ifNotYet": "Label the four ends of the axes N, S, E and W on graph paper with sticky notes. Have your child move the marker along the directions before writing the pair. Do two map points a day for a week, then ask again.",
+      "standards": ["6.NS.C.8"],
+      "milestone": "All checks right on one day, with a plotted point or a drawing for each."
+    },
+    {
+      "id": "g6-m07-l03-c2",
+      "prompt": "Say: 'Three corners of a rectangle are (−4, 3), (2, 3) and (2, −1). Plot them and find the fourth corner.'",
+      "lookFor": "(−4, −1). Your child sees that the fourth corner must line up with (−4, 3) vertically and with (2, −1) horizontally, so it takes the x of one and the y of the other.",
+      "ifNotYet": "Plot the three points and use a ruler to draw the two sides you know. Ask 'Which way does the missing side go from (−4, 3)? How far down is (2, −1)?' Do one rectangle a day for a week.",
+      "standards": ["6.NS.C.8"],
+      "milestone": "All checks right on one day, with a plotted point or a drawing for each."
+    },
+    {
+      "id": "g6-m07-l03-c3",
+      "prompt": "Say: 'Start at (−2, 4). Move 6 units down and 3 units right. Where are you?'",
+      "lookFor": "(1, −2). Down 6 from a y of 4 is −2, and right 3 from an x of −2 is 1. Your child may count on the graph or think of a number line.",
+      "ifNotYet": "Do one move at a time with the marker on the graph paper, writing the new point after each move. Ask 'Which coordinate changes when you move down? When you move right?' Do one trip a day for a week.",
+      "standards": ["6.NS.C.8"],
+      "milestone": "All checks right on one day, with a plotted point or a drawing for each."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m07-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Graphing points to solve problems",
+        "instructions_parent": "Problems 1 to 5 use the town map: town hall is at the origin, each square is 1 block, and north is up, so east and north are positive. For problems 6 and 7 your child finishes the shape on the grid to find the missing corner.",
+        "items": [
+          {"type": "info", "text": "Town hall is at the origin. Each square is 1 block. North is up, east is right.", "title": "Town map for problems 1 to 5", "visual": {"kind": "coordinate", "min": -7, "size": 7, "points": [{"x": 0, "y": 0, "label": "Town hall"}, {"x": 4, "y": 3, "label": "Library"}, {"x": -5, "y": 2, "label": "Pool"}, {"x": -3, "y": -4, "label": "Market"}, {"x": 6, "y": -2, "label": "Bakery"}, {"x": 0, "y": -5, "label": "Bus stop"}]}},
+          {"type": "problem", "text": "Describe where the pool is from town hall, in words.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which places are south of town hall?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which places are west of town hall?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Oksana is standing at (−5, −4). Which place is directly north of her, and how many blocks away?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Start at the library. Walk 7 blocks west and then 7 blocks south. Where are you?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Three corners of a rectangle are (−4, 3), (2, 3) and (2, −1). Find the fourth.", "answer": "box", "visual": {"kind": "coordinate", "min": -5, "size": 5, "points": [{"x": -4, "y": 3}, {"x": 2, "y": 3}, {"x": 2, "y": -1}]}},
+          {"type": "problem", "text": "Three corners of a square are (−1, −1), (−1, 3) and (3, 3). Find the fourth.", "answer": "box", "visual": {"kind": "coordinate", "min": -5, "size": 5, "points": [{"x": -1, "y": -1}, {"x": -1, "y": 3}, {"x": 3, "y": 3}]}},
+          {"type": "problem", "text": "On the sea-level graph, a gull is at (2, 15) and a diver at (2, −12). Who is under water, and how do you know?", "answer": "lines", "lines": 2, "visual": {"kind": "coordinate", "min": -3, "size": 3, "y_step": 5, "x_label": "Kilometers east of the dock", "y_label": "Meters above sea level", "points": [{"x": 2, "y": 15, "label": "Gull"}, {"x": 2, "y": -12, "label": "Diver"}]}},
+          {"type": "problem", "text": "On a campground map with the ranger station at the origin, Rohan's tent is at (−2.5, 1.5) and Lupe's tent is at (1.5, −2.5). Whose tent is farther west?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Draw a map of your home with the front door at the origin and plot 3 places. Write each one's coordinates and directions.", "answer": "lines", "lines": 2, "visual": {"kind": "coordinate", "min": -6, "size": 6}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "On this map, town hall is at the origin. Each unit is 1 block.", "show": [{"text": "Town hall (0, 0)"}, {"text": "East is +x, west is −x"}, {"text": "North is +y, south is −y"}]},
+      {
+        "type": "choose",
+        "say": "The library is 4 blocks east and 3 blocks south of town hall. What are its coordinates?",
+        "options": [{"text": "(4, −3)"}, {"text": "(−4, 3)"}, {"text": "(−3, 4)"}],
+        "answer": 0,
+        "hints": [
+          "East or west tells the x-coordinate. Is east positive or negative?",
+          "North or south tells the y-coordinate. Is south positive or negative?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Start at (−2, 4). Move 6 units down. Where are you now?",
+        "options": [{"text": "(4, 4)"}, {"text": "(−2, 10)"}, {"text": "(−2, −2)"}],
+        "answer": 2,
+        "hints": [
+          "Moving down doesn't change how far left or right you are. Which coordinate stays the same?",
+          "On the y-axis, start at 4 and count down 6. You pass 0 on the way."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Three corners of a rectangle are (−4, 3), (2, 3) and (2, −1). Where is the fourth corner?",
+        "options": [{"text": "(−1, −4)"}, {"text": "(−4, −1)"}, {"text": "(4, −1)"}],
+        "answer": 1,
+        "hints": [
+          "The missing corner is straight below (−4, 3). Which coordinate does it share with that point?",
+          "It is also straight across from (2, −1). Which coordinate does it share with that point?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is each place north or south of town hall?",
+        "bins": [{"text": "North of town hall"}, {"text": "South of town hall"}],
+        "items": [
+          {"text": "(5, 2)", "bin": 0},
+          {"text": "(−3, −4)", "bin": 1},
+          {"text": "(−6, 1)", "bin": 0},
+          {"text": "(2, −7)", "bin": 1},
+          {"text": "(0.5, 3.5)", "bin": 0},
+          {"text": "(−1, −0.5)", "bin": 1}
+        ],
+        "hints": [
+          "Only one coordinate tells north or south. Is it the first number or the second?",
+          "A positive y-coordinate is above the x-axis, which is north on this map."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A gull is at (2, 15) and a diver is at (2, −12). The x-coordinate is kilometers east of the dock, and the y-coordinate is meters above sea level. Which is true?",
+        "options": [{"text": "The diver is directly below the gull"}, {"text": "The diver is east of the gull"}, {"text": "The gull is below sea level"}],
+        "answer": 0,
+        "hints": [
+          "Compare the x-coordinates. Are the gull and the diver the same distance east of the dock?",
+          "A negative height means below sea level. Which one has a negative y-coordinate?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the points in order from farthest west to farthest east.",
+        "items": [{"text": "(−6, 1)"}, {"text": "(−2.5, −4)"}, {"text": "(0, 3)"}, {"text": "(1.5, −2)"}, {"text": "(4, 4)"}],
+        "hints": [
+          "Only the x-coordinate tells east or west. Cover the y-coordinates.",
+          "Put the x-coordinates on a number line. West is left, so the smallest x comes first."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You turned directions into coordinates and used the plane to solve map problems.",
+        "offscreen": "Draw a map of your home or street with the front door at the origin. Plot 4 places and write each one's coordinates and directions."
+      }
+    ]
+  }
+}

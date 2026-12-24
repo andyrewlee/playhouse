@@ -1,0 +1,24 @@
+{
+  "id": "k3-book-f10",
+  "unit": "k3-f10",
+  "title": "The Ship",
+  "decodable_patterns": ["CVC words with all five short vowels (big, red, Bud, Mom, sun, hid)", "Digraphs as a 1st-grade preview: sh (ship, fish), ch (chips), th (This, Then, them)", "The -s ending (ships, chips)", "Silent e: a_e (lake, wave, came, Jake), o_e (home)"],
+  "sight_words": ["a", "and", "can", "do", "I", "is", "like", "the", "they", "three", "where", "with", "you"],
+  "pages": [
+    {"text": "This is a big ship. It is red.", "picture_idea": "The big red ship by the dock on the lake.", "picture": "ship"},
+    {"text": "Where is the ship? It is on the lake.", "picture_idea": "The ship sailing out on the blue lake.", "picture": "lake"},
+    {"text": "Bud and Mom get on the ship. Jake and Dot get on with them.", "picture_idea": "Bud, Mom, Jake the fox and Dot the dog stepping onto the ship."},
+    {"text": "Then Pat, Nat, Meg and Big Pig get on.", "picture_idea": "Pat the cat, Nat in the tan hat, Meg the hen and Big Pig squeezing on board."},
+    {"text": "Mom and Bud fish. Bud got a fish!", "picture_idea": "Bud holding up a shiny fish on a line, Mom cheering.", "picture": "fish"},
+    {"text": "Then a big wave came. The ship can tip!", "picture_idea": "A big wave rocking the ship. Everyone holds on.", "picture": "wave"},
+    {"text": "Pat did not like the wave. Pat hid in a box with the fish!", "picture_idea": "Pat the cat hiding in a box, hugging the fish.", "picture": "box"},
+    {"text": "Then the sun came. The ship did not tip.", "picture_idea": "The sun out again over calm water.", "picture": "sun"},
+    {"text": "They had fish and chips. Nat had three chips!", "picture_idea": "Everyone eating fish and chips on deck. Nat holds up three chips."},
+    {"text": "The ship is home. Do you like ships? I do!", "picture_idea": "All the friends waving from the dock as the sun sets, Nat's tan hat up in the air.", "picture": "home"}
+  ],
+  "questions": [
+    "Who got on the ship? Where did the ship go?",
+    "What did Pat do when the big wave came? Why do you think Pat hid?",
+    "What did they eat at the end? How many chips did Nat get?"
+  ]
+}

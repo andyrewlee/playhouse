@@ -1,0 +1,79 @@
+{
+  "id": "g2-s03-l03",
+  "order": 3,
+  "title": "Solid water, liquid water",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["2-ESS2-3"],
+  "objective": "Your child floats a block of ice, measures how much is above and below the water, and sees that water takes up more room when it freezes. They mark where Earth's water is solid and where it is liquid on a map.",
+  "objectiveChild": "I can tell where Earth's water is solid and where it is liquid, and show how ice floats.",
+  "durationMin": 25,
+  "sessions": 3,
+  "materials": [
+    "A small plastic tub of colored water, frozen the night before",
+    "A small plastic bottle, half full and frozen with the cap off",
+    "A big clear bowl or a sink of cold water",
+    "A ruler",
+    "A globe or world map",
+    "Two ice cubes",
+    "Colored pencils and paper"
+  ],
+  "vocabulary": [
+    { "word": "solid", "meaning": "Something that keeps its own shape, such as ice." },
+    { "word": "liquid", "meaning": "Something that pours, such as water." },
+    { "word": "iceberg", "meaning": "A huge piece of ice that floats in the sea." },
+    { "word": "glacier", "meaning": "A thick sheet or river of ice that moves very slowly over land." },
+    { "word": "pole", "meaning": "One of the two places at the very top and bottom of the globe, where it is very cold." }
+  ],
+  "prerequisites": ["g2-s03-l02"],
+  "checks": [
+    {
+      "id": "g2-s03-l03-c1",
+      "prompt": "Give your child a globe or map. Say: 'Show me two places where water is solid nearly all the time, and two where it's liquid. Why is it solid there?'",
+      "lookFor": "Solid at the poles, in Greenland or on high mountains, because it's so cold there. Liquid in oceans, rivers and lakes.",
+      "ifNotYet": "Look at the globe for two minutes a day. Find one white place and one blue place, and say 'solid' or 'liquid' and 'cold' or 'warmer'.",
+      "standards": ["2-ESS2-3"],
+      "milestone": "Tells where water on Earth is solid and where it is liquid."
+    },
+    {
+      "id": "g2-s03-l03-c2",
+      "prompt": "Say: 'It's winter, and there's ice on the lake. Draw the lake from the side, as if you could cut it open. Label solid and liquid.'",
+      "lookFor": "A layer of ice on the top, with liquid water under it, both labeled.",
+      "ifNotYet": "Put a cup of water in the freezer until it has a skin of ice, poke through it, and look from the side together.",
+      "standards": ["2-ESS2-3"],
+      "milestone": "Tells where water on Earth is solid and where it is liquid."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-s03-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Solid water, liquid water",
+        "instructions_parent": "Put the map and drawings away first. In 3, look at how much ice is above the water and how much is below, and ask your child why they drew it that way.",
+        "items": [
+          { "type": "problem", "text": "Water on Earth can be a liquid. What else can it be? Give an example of each.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name two places on Earth where there is ice all year.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Draw an iceberg in the sea. Show how much is above the water and how much is below.", "answer": "space", "space": 1.7 },
+          { "type": "problem", "text": "Meg filled a plastic bottle to the very top with water, screwed on the cap and froze it. In the morning, it had split. Why?", "answer": "lines", "lines": 2 },
+          { "type": "choice", "text": "Which one is solid water?", "choices": ["rain", "a glacier", "a river"] },
+          { "type": "problem", "text": "Why can fish live in a lake that has ice on the top?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A mountain in a hot country has snow on its peak all year. How can that be?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "In March the ice on a lake is 10 inches thick. The ice road needs 29 inches. Should the truck go? Tell the driver why.", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 5,
+    "screens": [
+      { "type": "show", "say": "Water can be as hard as a rock. Where on Earth does that happen?", "show": [{ "picture": "ice" }, { "picture": "penguin" }, { "picture": "wave" }] },
+      { "type": "sort", "say": "Is this water solid or liquid?", "bins": [{ "text": "Solid" }, { "text": "Liquid" }], "items": [{ "text": "an iceberg", "bin": 0 }, { "text": "a river", "bin": 1 }, { "text": "snow on a mountain", "bin": 0 }, { "text": "rain", "bin": 1 }], "hints": ["Could you pour it, or could you hold it like a stone?", "Solid water is frozen. Which ones are frozen?"] },
+      { "type": "choose", "say": "Where would you look for water that is frozen all year?", "options": [{ "text": "near the South Pole" }, { "text": "on a warm beach" }, { "text": "in a duck pond" }], "answer": 0, "hints": ["What does water need to stay solid?", "Which place is very cold, all year long?"] },
+      { "type": "choose", "say": "A sailor sees a small bit of ice sticking up out of the sea. What is under the water?", "options": [{ "text": "nothing" }, { "text": "a piece of the same size" }, { "text": "a much bigger piece" }], "answer": 2, "hints": ["How did our block of ice float?", "Only a thin slice was above the water. So where was the rest?"] },
+      { "type": "choose", "say": "What happens to water when it freezes?", "options": [{ "text": "It takes up less room" }, { "text": "It takes up more room" }, { "text": "It turns into glass" }], "answer": 1, "hints": ["Think about the line on the bottle. Was the ice above it or below it?", "Why might a full bottle split in the freezer?"] },
+      { "type": "choose", "say": "It's a very cold winter. Where are the fish in a frozen lake?", "options": [{ "text": "in the water under the ice" }, { "text": "inside the ice" }, { "text": "on top of the ice" }], "answer": 0, "hints": ["Does a lake freeze from the top or from the bottom?", "The ice is like a roof. What is under it?"] },
+      { "type": "choose", "say": "Snow stays on the top of a tall mountain all year. Why?", "options": [{ "text": "It is closer to the sun" }, { "text": "The snow there is made of salt" }, { "text": "The air is colder up high" }], "answer": 2, "hints": ["Would you take a coat to climb a high mountain?", "What must the air be like for snow not to melt?"] },
+      { "type": "done", "say": "You know Earth's solid water and its liquid water!", "offscreen": "Put an ice cube in a clear glass of water. Look from the side. How much is hiding?" }
+    ]
+  }
+}

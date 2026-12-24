@@ -1,0 +1,193 @@
+{
+  "id": "k3-r08-l03",
+  "order": 3,
+  "title": "Words in real life",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 29,
+  "standards": ["L.K.5.c", "L.K.6"],
+  "objective": "Your child connects describing words to real things and places in their own life (finds places at home that are colorful, cozy, noisy or quiet; names people who are helpful), explains their choice, and uses new words from books and conversation in their own sentences during the week.",
+  "objectiveChild": "I can find real things that match a word, like something colorful or something cozy, and use new words when I talk.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Read-aloud 'The Noticing Walk' (in this lesson)",
+    "A jar or small box for a word jar",
+    "Paper slips",
+    "A clipboard or a hard book",
+    "Paper",
+    "A pencil",
+    "Crayons",
+    "A timer",
+    "Primary writing paper with a picture box",
+    "Optional picture book: The Listening Walk by Paul Showers"
+  ],
+  "manipulatives": ["k3-pr-writing-paper"],
+  "vocabulary": [
+    {"word": "colorful", "meaning": "Full of lots of bright colors."},
+    {"word": "cozy", "meaning": "Warm, soft and comfy, a place where you feel snug."},
+    {"word": "noisy", "meaning": "Full of loud sounds."},
+    {"word": "helpful", "meaning": "Doing things that help other people."},
+    {"word": "gentle", "meaning": "Soft and careful, so nothing gets hurt."}
+  ],
+  "checks": [
+    {
+      "id": "k3-r08-l03-c1",
+      "prompt": "'Tell me a place at home that is colorful. Why?'",
+      "lookFor": "A real place with a reason about its many colors.",
+      "ifNotYet": "Do one more Word Hunt with just two words, and keep using the words in your own talk all week before the next lesson.",
+      "standards": ["L.K.5.c", "L.K.6"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-r08-l03-c2",
+      "prompt": "'Tell me something that is noisy.'",
+      "lookFor": "Any real noisy thing or place, such as the vacuum or the street.",
+      "ifNotYet": "Do one more Word Hunt with just two words, and keep using the words in your own talk all week before the next lesson.",
+      "standards": ["L.K.5.c", "L.K.6"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-r08-l03-c3",
+      "prompt": "'Who is helpful? What do they do?'",
+      "lookFor": "A real person and a helping action.",
+      "ifNotYet": "Do one more Word Hunt with just two words, and keep using the words in your own talk all week before the next lesson.",
+      "standards": ["L.K.5.c", "L.K.6"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-r08-l03-c4",
+      "prompt": "'What does gentle mean? When do you need to be gentle?'",
+      "lookFor": "Soft and careful, such as with a baby, a pet or an egg.",
+      "ifNotYet": "Do one more Word Hunt with just two words, and keep using the words in your own talk all week before the next lesson.",
+      "standards": ["L.K.5.c", "L.K.6"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r08-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "My Word Hunt",
+        "instructions_parent": "Read each direction and name every picture first. For the circling items, your child circles all the pictures that fit the word and tells you why for one of them. For the drawing boxes, they draw a real place or person from their own life, not just any picture, and tell you a sentence that uses the word. Write their sentence on the lines as they say it.",
+        "items": [
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the things that are colorful.",
+            "pictures": ["rainbow", "crayon", "rock", "balloon", "milk"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the things that are noisy.",
+            "pictures": ["drum", "feather", "firetruck", "book", "bell-ring"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw a cozy place in our home. Tell me why it is cozy.",
+            "lines": 2
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw a helpful person you know. What do they do to help?",
+            "lines": 2
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-writing-paper"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "sort",
+        "say": "Noisy or quiet? Soft or hard? Sort each picture.",
+        "bins": [{"text": "noisy"}, {"text": "quiet"}],
+        "items": [
+          {"picture": "drum", "text": "drum", "bin": 0},
+          {"picture": "book", "text": "book", "bin": 1},
+          {"picture": "firetruck", "text": "fire truck", "bin": 0},
+          {"picture": "feather", "text": "feather", "bin": 1}
+        ],
+        "hints": [
+          "Close your eyes. Would it make a lot of sound or a little?",
+          "Is it loud like a drum, or quiet like a book?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Noisy or quiet? Soft or hard? Sort each picture.",
+        "bins": [{"text": "noisy"}, {"text": "quiet"}],
+        "items": [
+          {"picture": "bell-ring", "text": "bell", "bin": 0},
+          {"picture": "sleep", "text": "sleeping baby", "bin": 1},
+          {"picture": "guitar", "text": "guitar", "bin": 0},
+          {"picture": "snail", "text": "snail", "bin": 1}
+        ],
+        "hints": [
+          "Close your eyes. Would it make a lot of sound or a little?",
+          "Is it loud like a drum, or quiet like a book?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Noisy or quiet? Soft or hard? Sort each picture.",
+        "bins": [{"text": "soft"}, {"text": "hard"}],
+        "items": [
+          {"picture": "teddy", "text": "teddy bear", "bin": 0},
+          {"picture": "rock", "text": "rock", "bin": 1},
+          {"picture": "feather", "text": "feather", "bin": 0},
+          {"picture": "block", "text": "block", "bin": 1},
+          {"picture": "scarf", "text": "scarf", "bin": 0},
+          {"picture": "key", "text": "key", "bin": 1}
+        ],
+        "hints": [
+          "Close your eyes. Would it make a lot of sound or a little?",
+          "Is it loud like a drum, or quiet like a book?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to the word. Tap the picture that matches it. Which one is colorful?",
+        "options": [{"picture": "rainbow"}, {"picture": "rock"}, {"picture": "milk"}],
+        "answer": 0,
+        "hints": ["Say the word. What does it mean?", "Which picture shows that?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is cozy?",
+        "options": [{"picture": "cactus"}, {"picture": "bed"}, {"picture": "ice"}],
+        "answer": 1,
+        "hints": ["Say the word. What does it mean?", "Which picture shows that?"]
+      },
+      {
+        "type": "choose",
+        "say": "Who is being helpful?",
+        "options": [{"picture": "doctor"}, {"picture": "sleep"}, {"picture": "angry"}],
+        "answer": 0,
+        "hints": ["Say the word. What does it mean?", "Which picture shows that?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one needs gentle hands?",
+        "options": [{"picture": "rock"}, {"picture": "egg"}, {"picture": "block"}],
+        "answer": 1,
+        "hints": ["Say the word. What does it mean?", "Which picture shows that?"]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Tell about your own world. Use the word in a sentence. Tell me a place in our house that is cozy. Why is it cozy?"
+      },
+      {"type": "say-aloud", "say": "Tell me about a time you were helpful."},
+      {"type": "say-aloud", "say": "Tell me something colorful you saw today."},
+      {"type": "say-aloud", "say": "Pick a word from the word jar and use it in a sentence."},
+      {"type": "draw", "say": "Draw a picture of the word. Draw a colorful place."},
+      {"type": "draw", "say": "Draw a noisy place."},
+      {"type": "draw", "say": "Draw someone being gentle."},
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Noticing Walk: Take a short walk around the block, the yard or a store. Bring a list of the word-jar words. For each word, stop when your child finds something that fits and draw a tiny picture or tally next to it. At home, they tell someone about the walk using at least three of the words."
+      }
+    ]
+  }
+}

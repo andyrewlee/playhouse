@@ -1,0 +1,298 @@
+{
+  "id": "g5-h01-l01",
+  "order": 1,
+  "title": "Maya cities and the calendar",
+  "strand": "history",
+  "domain": "History",
+  "standards": [
+    "D2.His.1.3-5",
+    "D2.Geo.7.3-5"
+  ],
+  "objective": "Your child decodes Maya numbers, tests with two rings why two calendars take 52 years to line up, and places Tikal on a timeline beside the rest of the world. They explain how land and ideas moved goods and people in and out of the city.",
+  "objectiveChild": "I can put Tikal on a timeline with the rest of the world, and explain what moved in and out of the city.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "Paper, a pencil and a ruler",
+    "4 number cards",
+    "10 sticky notes or slips, and 2 coins",
+    "About 170 centimeters of string or taped paper, with clothespins or tape",
+    "8 slips for the timeline",
+    "A map showing Mexico and Guatemala",
+    "24 dry beans and 12 craft sticks",
+    "A die",
+    "A bowl, a tray, a measuring cup and a towel"
+  ],
+  "vocabulary": [
+    {
+      "word": "city-state",
+      "meaning": "A city that rules itself and the land around it."
+    },
+    {
+      "word": "reservoir",
+      "meaning": "A place built to store water."
+    },
+    {
+      "word": "scribe",
+      "meaning": "A person whose job is writing and keeping records."
+    },
+    {
+      "word": "obsidian",
+      "meaning": "Black glass made by volcanoes. It can be chipped into very sharp blades."
+    },
+    {
+      "word": "drought",
+      "meaning": "A long time with too little rain."
+    },
+    {
+      "word": "daykeeper",
+      "meaning": "A Maya person whose job is to keep count of the 260-day calendar."
+    }
+  ],
+  "prerequisites": [
+    "g4-h02-l04"
+  ],
+  "checks": [
+    {
+      "id": "g5-h01-l01-c1",
+      "prompt": "Take down the timeline. Say: 'Tell me two things that happened at Tikal in order. Now tell me something that was happening somewhere else at about the same time.'",
+      "lookFor": "Puts the temple (about 730) before the last monument (869), and names something such as the founding of Baghdad (762) or Charlemagne's crowning (800) as happening in between.",
+      "ifNotYet": "Hang only four cards again. Each day, slide a finger along and stop somewhere: 'What do you see above the string? Below it?'",
+      "standards": [
+        "D2.His.1.3-5"
+      ],
+      "milestone": "Uses a timeline to compare events that happened at the same time in different places."
+    },
+    {
+      "id": "g5-h01-l01-c2",
+      "prompt": "Say: 'You run Tikal. What do you have to bring in, and why? What might make your people leave?'",
+      "lookFor": "Names something brought in with a reason that fits the land or what people valued, such as filter sand, obsidian or jade, and a cause for leaving, such as drought or war.",
+      "ifNotYet": "Draw Tikal with an empty circle around it. Add one arrow a day, in or out, and write its reason on it.",
+      "standards": [
+        "D2.Geo.7.3-5"
+      ],
+      "milestone": "Explains how land and culture move goods and people."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g5-h01-l01.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Maya cities and the calendar",
+        "instructions_parent": "Take down the timeline and put the reading away first. In 5, the order matters more than exact years. In 7 and 8, look for a reason, not only a fact.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "What number is two bars with four dots above them? Write 8 the Maya way.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Tikal had no river. How did its people get water all year?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Name one thing that was carried to Tikal, and say why people there wanted it.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "One ring has 3 days and another has 5. They start together. After how many days will they start together again?",
+            "answer": "box"
+          },
+          {
+            "type": "problem",
+            "text": "Put these in order on a timeline: Tikal's last dated monument, Baghdad is founded, Tikal's great temple is finished, the last Roman emperor in the west loses his throne.",
+            "answer": "space",
+            "space": 1.6
+          },
+          {
+            "type": "problem",
+            "text": "Which of those events happened in the 700s? What does that tell you about Tikal and Baghdad?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Give two reasons people may have left Tikal in the 800s.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Ben says, \"The Maya disappeared, and nobody knows why.\" What would you tell him?",
+            "answer": "lines",
+            "lines": 3
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "A Maya scribe used a dot for 1 and a bar for 5. Let's see what you remember about the Maya.",
+        "show": [
+          {
+            "text": "dot = 1"
+          },
+          {
+            "text": "bar = 5"
+          },
+          {
+            "text": "shell = 0"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A scribe draws 2 bars and 3 dots. What number is it?",
+        "options": [
+          {
+            "text": "5"
+          },
+          {
+            "text": "13"
+          },
+          {
+            "text": "23"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "What is each bar worth?",
+          "Two bars make 10. Now add the dots."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "One ring has 4 days and another has 10. They start together. When do they next start together?",
+        "options": [
+          {
+            "text": "on day 20"
+          },
+          {
+            "text": "on day 40"
+          },
+          {
+            "text": "on day 14"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Count by tens. Which of those numbers can you also reach by fours?",
+          "10 isn't in the fours. Is the next ten?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tikal had no river. What did its people do for water?",
+        "options": [
+          {
+            "text": "They traded jade for it"
+          },
+          {
+            "text": "They moved out every summer"
+          },
+          {
+            "text": "They stored rain in reservoirs"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "What falls on a rainforest for part of the year?",
+          "They caught it and kept it for the dry months."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these in order, from first to last.",
+        "items": [
+          {
+            "text": "The last Roman emperor in the west falls"
+          },
+          {
+            "text": "Tikal's great temple is finished"
+          },
+          {
+            "text": "Tikal's last dated monument"
+          },
+          {
+            "text": "The Mexica build Tenochtitlan"
+          }
+        ],
+        "hints": [
+          "Rome's fall in the west came first, in 476.",
+          "The temple was built when Tikal was strong. The last monument came near its end."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Why was it carried to Tikal?",
+        "bins": [
+          {
+            "text": "Because it was useful"
+          },
+          {
+            "text": "Because it showed importance"
+          }
+        ],
+        "items": [
+          {
+            "text": "filter sand",
+            "bin": 0
+          },
+          {
+            "text": "jade beads",
+            "bin": 1
+          },
+          {
+            "text": "obsidian for blades",
+            "bin": 0
+          },
+          {
+            "text": "ornaments for a king",
+            "bin": 1
+          }
+        ],
+        "hints": [
+          "Could you cut, clean or drink with it?",
+          "If it is for show, it tells people who is important."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is true about the Maya?",
+        "options": [
+          {
+            "text": "They vanished around the year 900"
+          },
+          {
+            "text": "Millions of Maya people live today"
+          },
+          {
+            "text": "One Maya king ruled every city"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Who still counts the 260-day calendar in Guatemala?",
+          "People left some cities. Did they stop existing?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You read numbers more than a thousand years old!",
+        "offscreen": "Write your age, and the age of someone you love, in Maya numbers."
+      }
+    ]
+  }
+}

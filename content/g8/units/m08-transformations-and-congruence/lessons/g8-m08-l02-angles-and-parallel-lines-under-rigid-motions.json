@@ -1,0 +1,166 @@
+{
+  "id": "g8-m08-l02",
+  "order": 2,
+  "title": "Angles and parallel lines under rigid motions",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.G.A.1.b", "8.G.A.1.c", "MP3"],
+  "objective": "Your child checks by experiment that translations, reflections and rotations take every angle to an angle of the same measure and take parallel lines to parallel lines. They measure angles and gaps before and after each move, notice what can change (where the figure is, which way it points, and for reflections which way it faces), and argue from what they already know why a slide, flip or turn can't change an angle.",
+  "objectiveChild": "I can show that rigid motions keep angle measures the same and keep parallel lines parallel, and explain why.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Two pencils",
+    "Tape",
+    "Plain paper",
+    "Grid paper",
+    "A ruler with two straight parallel edges",
+    "A protractor",
+    "Tracing paper or baking parchment, cut into squares about 15 cm across",
+    "A pushpin",
+    "A piece of cardboard to pin into",
+    "Colored pencils",
+    "Index cards",
+    "A marker",
+    "Card stock",
+    "Scissors",
+    "A large sheet of paper"
+  ],
+  "vocabulary": [
+    {"word": "parallel lines", "meaning": "Lines in the same flat surface that never meet. The gap between them is the same everywhere."},
+    {"word": "perpendicular lines", "meaning": "Lines that meet at a right angle, 90°."},
+    {"word": "vertex", "meaning": "The corner point where the two rays of an angle meet."},
+    {"word": "orientation", "meaning": "Which way a figure faces: whether its labeled corners read clockwise or counterclockwise. A reflection reverses it."},
+    {"word": "property", "meaning": "A fact about a figure, such as a side length, an angle measure or which sides are parallel."}
+  ],
+  "prerequisites": ["g8-m08-l01", "g7-m08-l04"],
+  "checks": [
+    {
+      "id": "g8-m08-l02-c1",
+      "prompt": "Have your child draw an angle of 35°. Say: 'Rotate it 90° clockwise around a point outside the angle, then reflect the image across any line. Measure. A classmate says the rotation made it a 125° angle, because 35 + 90 = 125. What would you say?'",
+      "lookFor": "The image measures 35° after both moves. Your child explains that the whole angle turns as one piece: both rays turn by 90°, so the opening between them doesn't change.",
+      "ifNotYet": "Make the angle from two pencils held together at the ends and turn the pair as one piece. Ask 'Did the gap between the pencils open up?' Then measure with tracing paper. Move and measure one angle a day for a week, then ask again.",
+      "standards": ["8.G.A.1.b", "MP3"],
+      "milestone": "All checks right on one day, with every angle measured and the parallel lines tested at two places."
+    },
+    {
+      "id": "g8-m08-l02-c2",
+      "prompt": "Have your child draw two parallel lines along both edges of a ruler. Say: 'Rotate both lines 90° around a point between them with tracing paper. Are the images parallel to each other? Are they parallel to the original lines? How can you check?'",
+      "lookFor": "The images are parallel to each other: the gap between them is the same at both ends, and it equals the ruler's width. They are not parallel to the originals: each image crosses the original lines at a right angle.",
+      "ifNotYet": "Measure the gap between the images at two places far apart, and lay the ruler along both images to see that its edges fit. Do one move with parallel lines a day for a week, then ask again.",
+      "standards": ["8.G.A.1.c"],
+      "milestone": "All checks right on one day, with every angle measured and the parallel lines tested at two places."
+    },
+    {
+      "id": "g8-m08-l02-c3",
+      "prompt": "Draw a parallelogram with angles of 70° and 110°. Say: 'Reflect it across a line. Is the image still a parallelogram? What are its angles? Convince me.'",
+      "lookFor": "Yes. Each pair of opposite sides was parallel, and a reflection takes parallel lines to parallel lines, so they stay parallel. The angles are still 70° and 110°, because reflections keep angle measures.",
+      "ifNotYet": "Color each pair of parallel sides a different color before reflecting, then check each pair of images with the ruler's two edges. Reflect one four-sided figure a day for a week, measuring angles, then ask again.",
+      "standards": ["8.G.A.1.b", "8.G.A.1.c", "MP3"],
+      "milestone": "All checks right on one day, with every angle measured and the parallel lines tested at two places."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m08-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Angles and parallel lines under rigid motions",
+        "instructions_parent": "Your child predicts each answer first, then may check with tracing paper, a protractor and a ruler. Ask them to say which measures a move keeps and why.",
+        "items": [
+          {"type": "problem", "text": "An angle of 125° is reflected across a line. What does its image measure?", "answer": "box"},
+          {"type": "problem", "text": "A corner shelf is a triangle with angles of 25°, 65° and 90°. Tariq turns it upside down, a 180° rotation, to fit a different corner. What are the angles of the shelf now?", "answer": "box", "box_width": 2.2},
+          {"type": "problem", "text": "Angle ABC is 35°, with ray BC turned 35° counterclockwise from ray BA. Rotate the angle 35° counterclockwise around B. Where does the image of ray BA land? What does the image angle measure?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Ingrid slides a straight piece of toy train track 4 cm sideways across the floor. Are its two rails still parallel to each other? Is each rail parallel to where it was?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A line is rotated 180° around a point that is not on the line. How does the image compare with the original?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A line is rotated 90° around a point. How does the image compare with the original?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Parallelogram ABCD has angle A = 75° and angle B = 105°. It is reflected across a line. What are angles A' and B'? Is the image a parallelogram? Why?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "On a map app, Oak Street and Elm Street are parallel. You turn the phone and the map rotates 30°. Are the streets on the screen still parallel? Did the angle where Main Street crosses Oak Street change?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Wanjiru draws a square, rotates it 45° and says, \"Now it's a diamond, so its angles aren't right angles anymore.\" What would you say?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Convince me: explain why the images of two parallel lines after a reflection can't meet.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Translations, reflections and rotations keep every length and every angle measure the same, and they take parallel lines to parallel lines.", "show": [{"text": "lengths stay the same"}, {"text": "angle measures stay the same"}, {"text": "parallel lines stay parallel"}]},
+      {
+        "type": "choose",
+        "say": "An angle of 48° is rotated 90° counterclockwise around a point. What is the measure of its image?",
+        "options": [{"text": "138°"}, {"text": "42°"}, {"text": "48°"}],
+        "answer": 2,
+        "hints": [
+          "Did the opening between the two rays change, or did the whole angle just turn?",
+          "Both rays turn by the same amount. What happens to the gap between them?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "After a rigid motion, which properties always stay the same, and which can change?",
+        "bins": [{"text": "Always stays the same"}, {"text": "Can change"}],
+        "items": [
+          {"text": "the length of a side", "bin": 0},
+          {"text": "the measure of an angle", "bin": 0},
+          {"text": "whether two sides are parallel", "bin": 0},
+          {"text": "the area of the figure", "bin": 0},
+          {"text": "where the figure is", "bin": 1},
+          {"text": "which way the figure points", "bin": 1}
+        ],
+        "hints": [
+          "Picture sliding and turning a paper triangle on a table. What about it changed?",
+          "Rigid motions don't stretch or bend. Which properties come from the figure's size and shape, and which from its position?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two lines are parallel. Both are reflected across the same line. What is true about the two images?",
+        "options": [{"text": "They are parallel to each other."}, {"text": "They cross each other at one point."}, {"text": "They meet on the line of reflection."}],
+        "answer": 0,
+        "hints": [
+          "If the images met at a point, which point of the original lines would have to land there?",
+          "The original lines share no point. Can their images share one?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two parallel lines are rotated 90° around a point. How do the images compare with the original lines?",
+        "options": [{"text": "The images are parallel to the originals but not to each other."}, {"text": "The images are parallel to each other and cross the originals at right angles."}, {"text": "The images bend where they cross the originals."}],
+        "answer": 1,
+        "hints": [
+          "Turn a ruler a quarter turn. Are its two edges still parallel to each other?",
+          "Each line turns a quarter turn. What angle does a line make with where it started?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A triangle has angles of 30°, 60° and 90°. It is reflected across a line, then translated. What are the angles of the final image?",
+        "options": [{"text": "150°, 120° and 90°"}, {"text": "It depends on where the line of reflection is."}, {"text": "30°, 60° and 90°"}],
+        "answer": 2,
+        "hints": [
+          "Does a reflection change any angle measure? Does a translation?",
+          "The image is flipped and moved, but is it a different shape?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps of the parallel lines experiment in order.",
+        "items": [
+          {"text": "Draw two lines along both edges of a ruler."},
+          {"text": "Trace both lines on tracing paper."},
+          {"text": "Do the move and press both lines through."},
+          {"text": "Measure the gap between the images at two places far apart."}
+        ],
+        "hints": [
+          "You can't move the lines until they are on the tracing paper. What comes before tracing?",
+          "Why measure the gap at two places? When can you do that?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You showed that slides, flips and turns keep angles the same and keep parallel lines parallel.",
+        "offscreen": "Find parallel lines at home, such as the edges of a door, the rungs of a ladder or the lines on notebook paper. Turn the notebook around. Are the lines still parallel? Did any corner change?"
+      }
+    ]
+  }
+}

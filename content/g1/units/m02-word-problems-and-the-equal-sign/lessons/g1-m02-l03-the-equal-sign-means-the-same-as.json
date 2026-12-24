@@ -1,0 +1,155 @@
+{
+  "id": "g1-m02-l03",
+  "order": 3,
+  "title": "The equal sign means the same as",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["1.OA.D.7", "MP6"],
+  "objective": "Your child learns that the equal sign means \"is the same amount as\", not \"the answer comes next\". Using a homemade balance and counters, they see that 4 + 2 = 6, 6 = 4 + 2, 6 = 6 and 4 + 2 = 3 + 3 are all true, because both sides hold the same amount.",
+  "objectiveChild": "I can tell what the equal sign means: both sides are the same amount.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A coat hanger",
+    "Two paper cups",
+    "String or tape",
+    "30 pennies or other small things that weigh the same",
+    "Index cards and a marker",
+    "Paper and a pencil",
+    "Two dice"
+  ],
+  "vocabulary": [
+    {"word": "equal sign", "meaning": "The = sign. It means both sides are the same amount."},
+    {"word": "the same as", "meaning": "Just as many, no more and no less."},
+    {"word": "balance", "meaning": "When both sides weigh the same, so neither side goes down."}
+  ],
+  "prerequisites": ["g1-m02-l02"],
+  "checks": [
+    {
+      "id": "g1-m02-l03-c1",
+      "prompt": "Write 7 = 4 + 3. Say: 'What does the equal sign mean? Is this equation true?'",
+      "lookFor": "Your child says the equal sign means 'the same as' (or 'both sides are the same amount') and that it is true, because 4 + 3 is 7.",
+      "ifNotYet": "Put 7 pennies in one cup of the balance and 4 and 3 in the other. Ask 'Is it level? So are the two sides the same?' Do this with a new fact each day for a week.",
+      "standards": ["1.OA.D.7"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g1-m02-l03-c2",
+      "prompt": "Write 4 + 2 = 3 + 3. Say: 'There's no answer by itself after the equal sign. Can this still be true? How do you know?'",
+      "lookFor": "Yes, because 4 + 2 is 6 and 3 + 3 is 6, so both sides are the same amount.",
+      "ifNotYet": "Build both sides with counters on two plates and count each plate. Then try 5 + 1 = 2 + 4 the same way.",
+      "standards": ["1.OA.D.7"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g1-m02-l03-c3",
+      "prompt": "Say: 'Tell me something that is the same as 8, using a plus or a minus.'",
+      "lookFor": "Any true one, such as 4 + 4, 5 + 3, 10 - 2 or 9 - 1.",
+      "ifNotYet": "Put 8 counters on a plate and split them into two groups in different ways. Write each way with an equal sign: 8 = 5 + 3.",
+      "standards": ["1.OA.D.7"],
+      "milestone": "3 of 3 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-m02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The equal sign means the same as",
+        "instructions_parent": "Your child reads each equation aloud with \"is the same as\" for the = sign and circles true or false. Have pennies or counters on hand to prove it. For 9 and 10 they write numbers that make it true.",
+        "items": [
+          {"type": "choice", "text": "Kofi has 5 crayons and Ama has 5 crayons. **5 = 5**", "choices": ["true", "false"]},
+          {"type": "choice", "text": "**2 + 3 = 5**", "choices": ["true", "false"]},
+          {"type": "choice", "text": "**5 = 2 + 3**", "choices": ["true", "false"]},
+          {"type": "choice", "text": "Yuki has 4 red beads and 4 blue beads. **4 + 4 = 9**", "choices": ["true", "false"]},
+          {"type": "choice", "text": "**10 = 7 + 3**", "choices": ["true", "false"]},
+          {"type": "choice", "text": "Tomás has 6 grapes and 1 orange slice. Halima has 5 grapes and 2 orange slices. **6 + 1 = 5 + 2**", "choices": ["true", "false"]},
+          {"type": "choice", "text": "Freya stacks 3 cups and 3 more. Siosaia stacks 4 cups and 3 more. **3 + 3 = 4 + 3**", "choices": ["true", "false"]},
+          {"type": "choice", "text": "**8 = 8 + 0**", "choices": ["true", "false"]},
+          {"type": "equation", "expression": "9 = ___ + ___", "text": "Write something with a plus that is the same as 9."},
+          {"type": "equation", "expression": "4 = ___ - ___", "text": "Write something with a minus that is the same as 4."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {
+        "type": "show",
+        "say": "The equal sign means the same as. Both sides have the same amount.",
+        "show": [{"text": "4 + 2"}, {"text": "="}, {"text": "6"}]
+      },
+      {
+        "type": "choose",
+        "say": "Look for the same amount as 7. Which choice has it?",
+        "options": [{"text": "5 + 3"}, {"text": "5 + 2"}, {"text": "9 - 1"}],
+        "answer": 1,
+        "hints": [
+          "Work out each choice. What is 5 + 3? What is 9 - 1?",
+          "You need a choice that makes exactly 7. Count on from 5 for each plus."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Is this equation true or false? 6 = 6",
+        "options": [{"text": "True"}, {"text": "False"}],
+        "answer": 0,
+        "hints": [
+          "What is on the left of the equal sign? What is on the right?",
+          "The equal sign asks: are both sides the same amount? Are they?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which equation is true?",
+        "options": [{"text": "8 = 4 + 5"}, {"text": "9 = 4 + 4"}, {"text": "8 = 4 + 4"}],
+        "answer": 2,
+        "hints": [
+          "Work out the plus side of each one first.",
+          "4 + 4 is a double. Which equation puts the right number with it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Is this equation true or false? 4 + 2 = 3 + 3",
+        "options": [{"text": "True"}, {"text": "False"}],
+        "answer": 0,
+        "hints": [
+          "Work out the left side. Then work out the right side.",
+          "Is 4 + 2 the same amount as 3 + 3?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Look for the same amount as 5 + 4. Which choice has it?",
+        "options": [{"text": "5 + 5"}, {"text": "10 - 2"}, {"text": "10 - 1"}],
+        "answer": 2,
+        "hints": [
+          "First work out 5 + 4.",
+          "Now work out each choice. Which one makes the same number?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the equations. True ones go in the first box. False ones go in the second box.",
+        "bins": [{"text": "True"}, {"text": "False"}],
+        "items": [
+          {"text": "3 + 2 = 5", "bin": 0},
+          {"text": "5 = 3 + 2", "bin": 0},
+          {"text": "3 + 2 = 6", "bin": 1},
+          {"text": "7 = 7", "bin": 0},
+          {"text": "7 = 6", "bin": 1}
+        ],
+        "hints": [
+          "For each one, work out both sides of the equal sign.",
+          "Same amount on both sides means true. Different amounts means false."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You know what the equal sign means: the same as.",
+        "offscreen": "Put some spoons on one side of the table. Make the same amount on the other side in a new way, and say it with is the same as."
+      }
+    ]
+  }
+}

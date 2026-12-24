@@ -1,0 +1,134 @@
+{
+  "id": "g6-l01-l06",
+  "order": 6,
+  "title": "Spelling correctly: suffix rules, tricky words and homophones",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.6.2.b"],
+  "objective": "Your child spells grade-level words correctly by using suffix rules (doubling the final consonant when the last syllable is stressed, as in beginning but opened; dropping a silent e before a vowel suffix; changing y to i), the ie and ei pattern, and prefixes that keep both letters (unnecessary, misspell). They choose the right homophone in context (their, there, they're; principal, principle), learn memory tricks for commonly misspelled words such as separate and necessary, and check spelling in a dictionary because spell checkers miss real words used in the wrong place.",
+  "objectiveChild": "I can spell grade 6 words correctly using rules, memory tricks and a dictionary, and catch the mistakes a spell checker misses.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Index cards",
+    "A marker",
+    "Sticky notes",
+    "A shoebox",
+    "Lined paper",
+    "A pencil",
+    "A dictionary",
+    "A small notebook for a personal spelling list",
+    "A timer"
+  ],
+  "vocabulary": [
+    {"word": "suffix", "meaning": "A word part added to the end of a word, such as -ing, -ed, -ful or -ness."},
+    {"word": "prefix", "meaning": "A word part added to the beginning of a word, such as un-, mis- or dis-."},
+    {"word": "stressed syllable", "meaning": "The part of a word said with the most force, as in be-GIN or O-pen."},
+    {"word": "homophones", "meaning": "Words that sound the same but have different meanings and spellings, such as their, there and they're."},
+    {"word": "vowel suffix", "meaning": "A suffix that starts with a vowel, such as -ing, -ed, -able or -er."}
+  ],
+  "prerequisites": ["g6-l01-l05"],
+  "checks": [
+    {
+      "id": "g6-l01-l06-c1",
+      "prompt": "Say: 'Add the suffix and spell the new word: begin plus ing, open plus ed, hope plus ing, hope plus ful, carry plus ed, carry plus ing, notice plus able.'",
+      "lookFor": "beginning, opened, hoping, hopeful, carried, carrying, noticeable: 6 or 7 of 7, with the rule named for at least two.",
+      "ifNotYet": "Play Suffix machine for a few days with five base words a day, saying the rule aloud before writing each new word.",
+      "standards": ["L.6.2.b"],
+      "milestone": "Secure: 6 or 7 of 7 without a hint."
+    },
+    {
+      "id": "g6-l01-l06-c2",
+      "prompt": "Say this twice and your child writes it: 'They're going to separate the necessary supplies before their trip in February.'",
+      "lookFor": "They're, separate, necessary, their and February all spelled correctly: 4 or 5 of 5.",
+      "ifNotYet": "Add each missed word to the personal spelling list with a memory trick, and practice two words a day for about a week.",
+      "standards": ["L.6.2.b"],
+      "milestone": "Secure: 4 or 5 of 5 words correct."
+    },
+    {
+      "id": "g6-l01-l06-c3",
+      "prompt": "Write: 'The principle said its to early too leave.' Say: 'A spell checker found nothing wrong here. Find and fix every spelling mistake, and explain why the spell checker missed them.'",
+      "lookFor": "The principal said it's too early to leave. Four fixes: principal, it's, too, to. Spell checkers only check whether a word exists, not whether it is the right word for the meaning.",
+      "ifNotYet": "Play Homophone hunt for a few days with one sentence a day that has two wrong homophones in it.",
+      "standards": ["L.6.2.b"],
+      "milestone": "Secure: all four fixed with the reason the checker missed them."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-l01-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Spelling correctly: suffix rules, tricky words and homophones",
+        "instructions_parent": "Your child writes each answer. For the dictation in item 9, read the sentence from item 9 of the lesson guide aloud twice, without showing it, while your child writes it.",
+        "items": [
+          {"type": "problem", "text": "Add the suffix: plan + ing, admit + ed, visit + ed, forget + ful.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Add the suffix: hope + ing, hope + less, use + able, courage + ous.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Add the suffix: happy + ness, carry + ing, enjoy + ed, beauty + ful.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Add the prefix: mis + spell, un + natural, dis + appear.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fill in their, there or they're: The Ochoas say ___ dog is over ___ by the creek, and ___ bringing a leash.", "answer": "none"},
+          {"type": "problem", "text": "Fill in accept or except: Zainab will ___ every sleepover invitation ___ the ones on school nights.", "answer": "none"},
+          {"type": "problem", "text": "Fill in affect or effect: The early frost will ___ Grandpa's tomato plants. The ___ was worse than anyone expected.", "answer": "none"},
+          {"type": "problem", "text": "Fix the spelling: I definately beleive we should seperate the reycling.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Dictation: listen to the sentence twice, then write it.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write two words that break the ie rule and check them in the dictionary.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Spelling rules tell you what happens when you add a suffix.", "show": {"text": "begin + ing = beginning. open + ed = opened. hope + ing = hoping. carry + ed = carried."}},
+      {
+        "type": "choose",
+        "say": "Pick the correct spelling of begin plus ing.",
+        "options": [{"text": "begining"}, {"text": "beginning"}, {"text": "beggining"}],
+        "answer": 1,
+        "hints": ["Say begin slowly. Which part is stressed: be or gin?", "When the stressed last syllable ends in one vowel and one consonant, double that consonant before -ing."]
+      },
+      {
+        "type": "choose",
+        "say": "Pick the correct spelling of open plus ed.",
+        "options": [{"text": "opened"}, {"text": "openned"}, {"text": "opend"}],
+        "answer": 0,
+        "hints": ["Say open slowly. Which part is stressed: o or pen?", "The stress is on the first syllable, so the n does not double."]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the words by the rule used to spell them.",
+        "bins": [{"text": "Drop the e"}, {"text": "Change y to i"}, {"text": "Double the consonant"}],
+        "items": [{"text": "hoping", "bin": 0}, {"text": "happiness", "bin": 1}, {"text": "stopped", "bin": 2}, {"text": "creative", "bin": 0}, {"text": "carried", "bin": 1}, {"text": "admitted", "bin": 2}],
+        "hints": ["Say each base word: hope, happy, stop, create, carry, admit. How did each one change?", "Look at the end of each base word: a silent e, a y, or one vowel and one consonant."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is spelled correctly?",
+        "options": [{"text": "They're bringing their tent over there."}, {"text": "Their bringing they're tent over there."}, {"text": "There bringing their tent over they're."}],
+        "answer": 0,
+        "hints": ["Test each word: which one means they are, which shows ownership, and which names a place?", "They're means they are. Their shows that something belongs to them. There is a place."]
+      },
+      {
+        "type": "choose",
+        "say": "Which word is spelled correctly?",
+        "options": [{"text": "recieve"}, {"text": "receive"}, {"text": "receeve"}],
+        "answer": 1,
+        "hints": ["What letter comes right before the ie or ei sound in this word?", "Use i before e, except after c."]
+      },
+      {
+        "type": "choose",
+        "say": "A spell checker found no errors in this sentence, but one word is wrong. The principle gave us a quiz. Which word?",
+        "options": [{"text": "principle"}, {"text": "gave"}, {"text": "quiz"}],
+        "answer": 0,
+        "hints": ["Which word sounds like another word with a different meaning?", "The person who runs a school is spelled with pal at the end. A rule or belief ends with ple."]
+      },
+      {
+        "type": "choose",
+        "say": "Pick the correct spelling of un plus necessary.",
+        "options": [{"text": "unecessary"}, {"text": "unnecessary"}, {"text": "unneccessary"}],
+        "answer": 1,
+        "hints": ["A prefix doesn't change the base word. How is necessary spelled?", "Keep every letter of un and every letter of necessary, which has one c and two s's."]
+      },
+      {"type": "done", "say": "You used spelling rules, memory tricks and your ear for homophones.", "offscreen": "Add one tricky word from today to your personal spelling list, with a memory trick to remember it."}
+    ]
+  }
+}

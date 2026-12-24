@@ -1,0 +1,77 @@
+{
+  "id": "g2-h01-l01",
+  "order": 1,
+  "title": "What is a government?",
+  "strand": "history",
+  "domain": "Civics",
+  "standards": ["D2.Civ.5.K-2"],
+  "objective": "Your child runs a toy town that loses its bridge, sorts problems one family can handle from problems a whole town must, and finds a fair way to choose who decides. They explain what a government is and name some of its jobs.",
+  "objectiveChild": "I can say what a government is and name some jobs it does for everybody.",
+  "durationMin": 25,
+  "sessions": 3,
+  "materials": [
+    "10 small toys or buttons",
+    "A blanket or rug and a scarf for a river",
+    "A flat book or box lid for a bridge",
+    "Slips of paper, paper and a pencil",
+    "Crayons",
+    "12 coins or beans and a die"
+  ],
+  "vocabulary": [
+    { "word": "government", "meaning": "The people who make decisions and rules for a place and see that shared jobs get done." },
+    { "word": "law", "meaning": "A rule made by a government for everyone in a place." },
+    { "word": "vote", "meaning": "To choose. In a vote, each person gets a say." },
+    { "word": "department", "meaning": "A part of a government with its own job, such as fighting fires." }
+  ],
+  "prerequisites": ["g1-h01-l01"],
+  "checks": [
+    {
+      "id": "g2-h01-l01-c1",
+      "prompt": "Say: 'A new family has moved here from far away. Their child asks you what a government is. What do you say?'",
+      "lookFor": "A group of people who make decisions and rules for a place and get shared jobs done. It is more than one person.",
+      "ifNotYet": "Bring back the rug town. Give it one shared problem a day and ask 'Who decides for everybody?' until your child uses the word government on their own.",
+      "standards": ["D2.Civ.5.K-2"],
+      "milestone": "Explains what a government is in their own words."
+    },
+    {
+      "id": "g2-h01-l01-c2",
+      "prompt": "Say: 'Which of these is a job for a government, and why: a hole in the road, what to eat for lunch, a rule about how fast cars can go?'",
+      "lookFor": "The hole and the speed rule, because everybody uses the road and one family can't settle it. Lunch is up to each family.",
+      "ifNotYet": "On a walk, name things you see and take turns saying 'one family' or 'the whole town', with a reason each time.",
+      "standards": ["D2.Civ.5.K-2"],
+      "milestone": "Names jobs a government does and says why they are shared."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-h01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "What is a government?",
+        "instructions_parent": "Put the passage away first. Your child writes from memory; read a question aloud if that helps. In 6, look for who decides and what they do.",
+        "items": [
+          { "type": "problem", "text": "What is a government?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name two jobs a government does for everybody.", "answer": "lines", "lines": 2 },
+          { "type": "choice", "text": "Which one needs a whole town to decide?", "choices": ["a broken street light", "a messy bedroom"] },
+          { "type": "problem", "text": "Before Philadelphia had a city fire department, how did fires get put out?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "How is a town's government different from a club?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A big tree falls across the only road into town. Everybody says, \"Somebody should move that.\" What should happen next?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw your street. Circle something you think a government takes care of, and write what it is.", "answer": "space", "space": 1.8 },
+          { "type": "problem", "text": "Omar says, \"The president fixes the holes in our street.\" What would you tell Omar?", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Roads, laws, fire trucks. Who takes care of things that everybody shares?", "show": [{ "picture": "home" }, { "picture": "truck" }] },
+      { "type": "choose", "say": "What is a government?", "options": [{ "text": "one boss who owns the town" }, { "text": "people who decide for a place and get shared jobs done" }, { "text": "a club you pay to join" }], "answer": 1, "hints": ["Is it one person, or a group?", "It works for a whole place, even for people who never joined."] },
+      { "type": "sort", "say": "Who should handle it: one family or the whole town?", "bins": [{ "text": "One family" }, { "text": "Whole town" }], "items": [{ "text": "a broken bridge", "bin": 1 }, { "text": "a messy bedroom", "bin": 0 }, { "text": "a dark street light", "bin": 1 }, { "text": "what to cook tonight", "bin": 0 }], "hints": ["Who needs it: one home, or everybody?", "If lots of families use it, it is a shared job."] },
+      { "type": "choose", "say": "A chess club says you must be quiet at its games. Who has to follow that rule?", "options": [{ "text": "everyone in the country" }, { "text": "everyone in the town" }, { "text": "people at the club" }], "answer": 2, "hints": ["Did the whole town join the club?", "A club's rules are for the people who take part in it."] },
+      { "type": "choose", "say": "A town makes a law: stop at red lights. Who has to follow it?", "options": [{ "text": "everyone who drives there" }, { "text": "only people who like the law" }, { "text": "only the mayor" }], "answer": 0, "hints": ["What would happen if some drivers skipped it?", "A law is for everyone in the place."] },
+      { "type": "choose", "say": "The road to your house has a big hole. Who is the best one to tell?", "options": [{ "text": "the president" }, { "text": "your town or county" }, { "text": "a store" }], "answer": 1, "hints": ["Who is closest to your street?", "Local governments usually look after local roads."] },
+      { "type": "order", "say": "A bridge breaks. Put the steps in order.", "items": [{ "text": "People tell the town" }, { "text": "The town decides to fix it" }, { "text": "Workers build it" }, { "text": "Everyone crosses" }], "hints": ["What has to happen before anyone can decide?", "First someone tells. Then someone decides. What comes after that?"] },
+      { "type": "done", "say": "You know what a government is for!", "offscreen": "Look out a window. Find one thing a government takes care of and tell someone about it." }
+    ]
+  }
+}

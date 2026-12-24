@@ -1,0 +1,162 @@
+{
+  "id": "g5-m06-l02",
+  "order": 2,
+  "title": "A fraction of a whole number",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.NF.B.4.a", "MP4"],
+  "objective": "Your child multiplies a whole number by a fraction. (2/3) × 12 means split 12 into 3 equal parts and take 2 of them, which is 8. They see that this is the same as 2 × 12 ÷ 3, use it when the parts don't come out even ((2/3) × 4 = 8/3 = 2 2/3), and tell a story that matches a product.",
+  "objectiveChild": "I can find a fraction of a whole number and tell a story to match.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "24 small crackers, cereal pieces or dry beans",
+    "4 small bowls or cups",
+    "4 paper strips marked in thirds",
+    "Index cards and a marker",
+    "Colored pencils",
+    "Paper and a pencil",
+    "Packages with a count on the label, such as a carton of eggs"
+  ],
+  "vocabulary": [
+    {"word": "factor", "meaning": "A number being multiplied. In (2/3) × 12, the factors are 2/3 and 12."},
+    {"word": "product", "meaning": "The answer to a multiplication. In (2/3) × 12 = 8, the product is 8."},
+    {"word": "of", "meaning": "In math, 2/3 of 12 means (2/3) × 12."},
+    {"word": "unit fraction", "meaning": "A fraction with 1 on top, such as 1/3. It is one of the equal parts."}
+  ],
+  "prerequisites": ["g5-m06-l01", "g4-m09-l04"],
+  "checks": [
+    {
+      "id": "g5-m06-l02-c1",
+      "prompt": "Give your child 12 beans. Say: 'Use the beans to find (2/3) × 12. Tell me what you did.'",
+      "lookFor": "8. Your child splits 12 into 3 equal groups of 4 and takes 2 of the groups.",
+      "ifNotYet": "Ask 'How many equal groups does the bottom number tell you to make? How many groups does the top number tell you to take?' Do one with beans each day for a week, then ask again.",
+      "standards": ["5.NF.B.4.a"],
+      "milestone": "All checks right on one day, with a model or a story for each."
+    },
+    {
+      "id": "g5-m06-l02-c2",
+      "prompt": "Say: 'Draw a picture to find (2/3) × 4. Write the answer as a fraction and as a mixed number.'",
+      "lookFor": "8/3 = 2 2/3. The drawing shows 4 bars split into thirds with 2 thirds of each bar shaded, 8 thirds in all, or 4 ÷ 3 = 4/3 in each part and 2 parts.",
+      "ifNotYet": "Draw 4 bars together and split each into thirds. Ask 'How many thirds do you take from each bar? How many from all 4?' Do one drawing a day for a week.",
+      "standards": ["5.NF.B.4.a"],
+      "milestone": "All checks right on one day, with a model or a story for each."
+    },
+    {
+      "id": "g5-m06-l02-c3",
+      "prompt": "Write (3/4) × 8. Say: 'Tell me a story that this multiplication answers, and solve it.'",
+      "lookFor": "A story such as 'There are 8 cookies and we eat 3/4 of them', with the answer 6.",
+      "ifNotYet": "Read it as '3/4 of 8' and ask 'What could the 8 things be? What happens to 3/4 of them?' Make up one story together each day for a week.",
+      "standards": ["5.NF.B.4.a"],
+      "milestone": "All checks right on one day, with a model or a story for each."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m06-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "A fraction of a whole number",
+        "instructions_parent": "Your child finds each fraction of a whole number and writes it in the box, as a mixed number when it is more than 1. They can sketch crackers in bowls or shaded bars beside a problem or on the back of the page.",
+        "items": [
+          {"type": "equation", "expression": "(1/4) × 20 = ___"},
+          {"type": "equation", "text": "Kwame's soccer team ate 3/4 of a box of 20 granola bars. How many bars did they eat?", "expression": "(3/4) × 20 = ___"},
+          {"type": "equation", "expression": "(2/5) × 10 = ___"},
+          {"type": "equation", "expression": "(2/3) × 9 = ___"},
+          {"type": "equation", "expression": "(1/3) × 5 = ___"},
+          {"type": "equation", "text": "Ravi's family eats 3/4 of each of 3 granola bars. How many bars do they eat in all?", "expression": "(3/4) × 3 = ___"},
+          {"type": "equation", "expression": "(3/5) × 4 = ___"},
+          {"type": "equation", "text": "A tray holds 30 eggs. Ingrid uses 5/6 of them for a pancake breakfast. How many eggs does Ingrid use?", "expression": "(5/6) × 30 = ___"},
+          {"type": "problem", "text": "A bike trail is 10 miles long. Esi rode 3/4 of it. How far did Esi ride?", "answer": "box", "work": 0.8},
+          {"type": "problem", "text": "Write a story for (2/5) × 3 and solve it.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "(2/3) × 6 means split 6 into 3 equal parts and take 2 of them. Each part is 2, so 2 parts make 4.", "show": [{"text": "(2/3) × 6"}, {"text": "6 ÷ 3 = 2"}, {"text": "2 × 2 = 4"}]},
+      {
+        "type": "equation",
+        "say": "12 beans are split into 3 equal groups. How many beans are in each group?",
+        "a": 12,
+        "b": 3,
+        "op": "÷",
+        "options": [3, 4, 9],
+        "answer": 4,
+        "hints": [
+          "Deal the beans one at a time into 3 groups. How many land in each group?",
+          "What times 3 makes 12?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Now take 2 of those groups of 4 beans. How many beans is that?",
+        "a": 2,
+        "b": 4,
+        "op": "×",
+        "options": [6, 8, 12],
+        "answer": 8,
+        "hints": [
+          "How many beans are in each group? How many groups are you taking?",
+          "Count one group of 4, then keep counting the next group of 4."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "So what is (2/3) × 12?",
+        "options": [{"text": "18"}, {"text": "8"}, {"text": "4"}],
+        "answer": 1,
+        "hints": [
+          "Split 12 into 3 equal parts. How big is each part?",
+          "You take 2 of those parts. How much is that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is (2/3) × 4?",
+        "options": [{"text": "8/3"}, {"text": "8/12"}, {"text": "2/7"}],
+        "answer": 0,
+        "hints": [
+          "Draw 4 bars and split each bar into thirds. How many thirds do you take from each bar?",
+          "Count all the thirds you took from the 4 bars. Each piece is a third."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which way gives the same answer as (3/4) × 5?",
+        "options": [{"text": "3 × 4 ÷ 5"}, {"text": "5 ÷ 3 × 4"}, {"text": "3 × 5 ÷ 4"}],
+        "answer": 2,
+        "hints": [
+          "The bottom number says how many equal parts. Which number do you divide by?",
+          "The top number says how many parts you take. Which number do you multiply 5 by?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "(3/4) × 5 = 15/4. What is 15/4 as a mixed number?",
+        "options": [{"text": "3 3/4"}, {"text": "2 3/4"}, {"text": "3 1/5"}],
+        "answer": 0,
+        "hints": [
+          "4 fourths make 1 whole. How many wholes can you make from 15 fourths?",
+          "12 fourths make 3 wholes. How many fourths are left over?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Leo has 18 stickers and gives away 5/6 of them. How many stickers does Leo give away?",
+        "options": [{"text": "3 stickers"}, {"text": "15 stickers"}, {"text": "90 stickers"}],
+        "answer": 1,
+        "hints": [
+          "Split 18 into 6 equal parts. How many stickers are in each part?",
+          "Leo gives away 5 of those parts. How many stickers is that?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found fractions of whole numbers: split into equal parts, then take some of the parts.",
+        "offscreen": "Count the eggs, crackers or grapes in a package. Find 1/2, 1/3 or 3/4 of them, then check by sharing them into equal groups."
+      }
+    ]
+  }
+}

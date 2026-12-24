@@ -1,0 +1,160 @@
+{
+  "id": "g5-m02-l01",
+  "order": 1,
+  "title": "Ten times and one tenth",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.NBT.A.1", "MP7"],
+  "objective": "Your child learns that in any multi-digit number, a digit is worth 10 times what it would be worth one place to its right, and 1/10 of what it would be worth one place to its left. They use this rule on whole numbers and on decimals to thousandths, comparing the same digit in different places, such as the 4 in 400 and the 4 in 40, or the 6 in 0.6 and the 6 in 0.06.",
+  "objectiveChild": "I can explain that a digit is worth 10 times as much one place to the left and 1/10 as much one place to the right.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A dime and a penny",
+    "A place value chart drawn on a long strip of paper, from thousands to thousandths",
+    "Index cards with the digits 0 to 9",
+    "Three more index cards with a 5",
+    "Two squares of grid paper, 10 small squares on a side",
+    "Scissors",
+    "A timer",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "digit", "meaning": "One of the ten symbols 0 to 9 that we use to write every number."},
+    {"word": "place value", "meaning": "What a digit is worth because of where it sits in a number. The 3 in 300 is worth 3 hundreds."},
+    {"word": "tenth", "meaning": "One of 10 equal parts of a whole. Written 0.1 or 1/10."},
+    {"word": "hundredth", "meaning": "One of 100 equal parts of a whole, or one tenth of a tenth. Written 0.01 or 1/100."},
+    {"word": "thousandth", "meaning": "One of 1,000 equal parts of a whole, or one tenth of a hundredth. Written 0.001 or 1/1000."}
+  ],
+  "prerequisites": ["g4-m03-l02", "g4-m10-l03"],
+  "checks": [
+    {
+      "id": "g5-m02-l01-c1",
+      "prompt": "Write 777. Point to the middle 7. Say: 'What is this 7 worth? How does it compare with the 7 on its right, and with the 7 on its left?'",
+      "lookFor": "The middle 7 is worth 70. It is 10 times the 7 on its right (7) and 1/10 of the 7 on its left (700).",
+      "ifNotYet": "Put 7 digit cards in a place value chart and say the value of each one out loud. Ask 'How many 7s make 70? How many 70s make 700?' Practice with a new digit each day for a week, then ask again.",
+      "standards": ["5.NBT.A.1"],
+      "milestone": "Explains both directions, 10 times and 1/10, without help."
+    },
+    {
+      "id": "g5-m02-l01-c2",
+      "prompt": "Write 4.44. Say: 'Compare the 4 in the tenths place with the 4 in the ones place. Now compare it with the 4 in the hundredths place.'",
+      "lookFor": "The 4 in the tenths place is worth 0.4 (4 tenths). It is 1/10 of the 4 in the ones place and 10 times the 4 in the hundredths place (0.04).",
+      "ifNotYet": "Cut a grid paper square into 10 strips and one strip into 10 small squares. Show 4 wholes, 4 strips and 4 small squares and compare them. Repeat with other digits for a week, then ask again.",
+      "standards": ["5.NBT.A.1"],
+      "milestone": "Right on decimals as well as whole numbers."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Ten times and one tenth",
+        "instructions_parent": "Your child answers each question in the box or on the lines. A place value chart drawn on scrap paper (thousands to thousandths) can help if they get stuck.",
+        "items": [
+          {"type": "problem", "text": "The school library has 385 books. What is the 8 in 385 worth?", "answer": "box"},
+          {"type": "problem", "text": "In 333, the 3 in the hundreds place is how many times the 3 in the tens place?", "answer": "box"},
+          {"type": "problem", "text": "A bag of grapes costs $2.06. What is the 6 worth?", "answer": "box"},
+          {"type": "problem", "text": "In 1.11, the 1 in the tenths place is what part of the 1 in the ones place?", "answer": "box"},
+          {"type": "problem", "text": "Write a number in which a 4 is worth 10 times the 4 in 0.04.", "answer": "box"},
+          {"type": "problem", "text": "Write a number in which a 9 is worth 1/10 of the 9 in 900.", "answer": "box"},
+          {"type": "problem", "text": "In 5.55, compare the 5 in the hundredths place with the 5 in the tenths place. Write two sentences.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The trip meter in Grandpa's car reads 8,008 miles. How many times the 8 in the ones place is the 8 in the thousands place?", "answer": "box"},
+          {"type": "problem", "text": "Keiko says the 7 in 0.007 is worth 10 times the 7 in 0.07 because it has more zeros in front. Is Keiko right? Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Tariq's bean sprout was 0.3 centimeters tall. A month later it was 100 times as tall. How tall was it?", "answer": "box"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "In 555, every 5 is worth 10 times the 5 on its right. Going the other way, each 5 is worth 1/10 of the 5 on its left.",
+        "show": [{"text": "500"}, {"text": "50"}, {"text": "5"}]
+      },
+      {
+        "type": "choose",
+        "say": "In 4,440, the 4 in the hundreds place is worth how much compared with the 4 in the tens place?",
+        "options": [{"text": "10 times as much"}, {"text": "100 times as much"}, {"text": "1/10 as much"}],
+        "answer": 0,
+        "hints": [
+          "What is the 4 in the hundreds place worth? What is the 4 in the tens place worth?",
+          "How many forties do you need to make four hundred?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In 6.66, the 6 in the tenths place is worth how much compared with the 6 in the ones place?",
+        "options": [{"text": "10 times as much"}, {"text": "1/10 as much"}, {"text": "1/100 as much"}],
+        "answer": 1,
+        "hints": [
+          "Is the tenths place to the left or to the right of the ones place?",
+          "Moving one place to the right makes a digit worth less. How much less?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The 3 in 0.03 is worth 1/10 of the 3 in which number?",
+        "options": [{"text": "0.3"}, {"text": "0.003"}, {"text": "30"}],
+        "answer": 0,
+        "hints": [
+          "The 3 in 0.03 is 3 hundredths. Which place is one step to its left?",
+          "Find the number with a 3 in the tenths place."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number has a 9 that is worth 10 times the 9 in 4.09?",
+        "options": [{"text": "9.4"}, {"text": "0.94"}, {"text": "4.009"}],
+        "answer": 1,
+        "hints": [
+          "The 9 in 4.09 is in the hundredths place. Which place is worth 10 times a hundredth?",
+          "Look for the number with a 9 in the tenths place."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Moving a digit left makes it worth 10 times as much. What is 200 × 10?",
+        "a": 200,
+        "b": 10,
+        "op": "×",
+        "options": [210, 2000, 20000],
+        "answer": 2000,
+        "hints": [
+          "What is 2 × 10? Now think of it as 2 hundreds × 10.",
+          "Which place is just to the left of the hundreds place?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Moving a digit right divides what it is worth by 10. What is 6000 ÷ 10?",
+        "a": 6000,
+        "b": 10,
+        "op": "÷",
+        "options": [60, 600, 5990],
+        "answer": 600,
+        "hints": [
+          "Taking 1/10 of a number is the same as dividing it by 10.",
+          "Which place is just to the right of the thousands place?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap every number where the 5 is worth 1/10 of 5 ones.",
+        "options": [{"text": "3.5"}, {"text": "5.3"}, {"text": "0.53"}, {"text": "35"}],
+        "answer": [0, 2],
+        "hints": [
+          "1/10 of 5 ones is 5 tenths. Where is the tenths place?",
+          "Look at the first digit after the decimal point in each number."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You compared digits in different places: 10 times going left, 1/10 going right.",
+        "offscreen": "Find a number on a box or a receipt with the same digit in two places. Tell a grown-up how many times bigger one is."
+      }
+    ]
+  }
+}

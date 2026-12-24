@@ -1,0 +1,126 @@
+{
+  "id": "g3-h01-l01",
+  "order": 1,
+  "title": "Continents, oceans and the grid",
+  "strand": "history",
+  "domain": "Geography",
+  "standards": ["D2.Geo.1.3-5"],
+  "objective": "Your child finds out why a round Earth needs lines, uses latitude and longitude to give places an address, and builds a world map with seven continents and five oceans.",
+  "objectiveChild": "I can make a map of the world and find a place by its latitude and longitude.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "2 oranges or other fruit with peel",
+    "2 small stickers",
+    "A pen that writes on the peel",
+    "A large sheet of paper with a grid 12 squares by 6",
+    "A globe or world map",
+    "Crayons and pencils"
+  ],
+  "vocabulary": [
+    { "word": "equator", "meaning": "The line around the middle of the Earth, halfway between the poles." },
+    { "word": "prime meridian", "meaning": "The line from pole to pole, through Greenwich in England, where we start counting east and west." },
+    { "word": "latitude", "meaning": "How far north or south of the equator a place is, in degrees." },
+    { "word": "longitude", "meaning": "How far east or west of the prime meridian a place is, in degrees." },
+    { "word": "continent", "meaning": "One of the seven very large areas of land on Earth." }
+  ],
+  "prerequisites": ["g1-h02-l01"],
+  "checks": [
+    {
+      "id": "g3-h01-l01-c1",
+      "prompt": "Draw a blank grid with 0° in the middle and lines every 30°. Say: 'Put a dot at 30°N, 60°W and one at 60°S, 90°E. How did you know where to go?'",
+      "lookFor": "The first dot is one line up and two lines left of the middle. The second is two lines down and three lines right. Uses N, S, E and W, not only the numbers.",
+      "ifNotYet": "Play one direction at a time for a day, then both. Start every trip with a finger on 0°, 0° and ask 'Which letter? So which way?'",
+      "standards": ["D2.Geo.1.3-5"],
+      "milestone": "Builds a map on a grid and uses latitude and longitude to place things on it."
+    },
+    {
+      "id": "g3-h01-l01-c2",
+      "prompt": "Say: 'Sketch a quick map of the world from memory. Put in the equator and label the continents and oceans you can.'",
+      "lookFor": "Rough shapes in sensible places on either side of the equator, with at least five continents and three oceans labeled.",
+      "ifNotYet": "Lay seven sheets of paper on the floor as continents and hop between them for five minutes a day. Then sketch the map again.",
+      "standards": ["D2.Geo.1.3-5"],
+      "milestone": "Builds a map on a grid and uses latitude and longitude to place things on it."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-h01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Continents, oceans and the grid",
+        "instructions_parent": "Put the map and globe away first. Problems 4 and 5 use the grid. In 8, the numbers on the island's grid can be anything, as long as the address of the well matches the drawing.",
+        "items": [
+          { "type": "problem", "text": "Name as many of the seven continents as you can.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Name the five oceans.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What is the equator, and what does latitude tell you about a place?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Look at the grid. Write the address of the star.", "answer": "lines", "lines": 1, "visual": {"kind": "figure", "width": 6.9, "height": 3.4, "shapes": [{"rect": [0.75, 0.35, 5.76, 2.88], "fill": "light"}, {"line": [0.75, 0.35, 0.75, 3.23], "stroke": "soft", "width": 0.7}, {"line": [1.23, 0.35, 1.23, 3.23], "stroke": "soft", "width": 0.7}, {"line": [1.71, 0.35, 1.71, 3.23], "stroke": "soft", "width": 0.7}, {"line": [2.19, 0.35, 2.19, 3.23], "stroke": "soft", "width": 0.7}, {"line": [2.67, 0.35, 2.67, 3.23], "stroke": "soft", "width": 0.7}, {"line": [3.15, 0.35, 3.15, 3.23], "stroke": "soft", "width": 0.7}, {"line": [3.63, 0.35, 3.63, 3.23], "stroke": "color", "width": 2}, {"line": [4.11, 0.35, 4.11, 3.23], "stroke": "soft", "width": 0.7}, {"line": [4.59, 0.35, 4.59, 3.23], "stroke": "soft", "width": 0.7}, {"line": [5.07, 0.35, 5.07, 3.23], "stroke": "soft", "width": 0.7}, {"line": [5.55, 0.35, 5.55, 3.23], "stroke": "soft", "width": 0.7}, {"line": [6.03, 0.35, 6.03, 3.23], "stroke": "soft", "width": 0.7}, {"line": [6.51, 0.35, 6.51, 3.23], "stroke": "soft", "width": 0.7}, {"line": [0.75, 0.35, 6.51, 0.35], "stroke": "soft", "width": 0.7}, {"line": [0.75, 0.83, 6.51, 0.83], "stroke": "soft", "width": 0.7}, {"line": [0.75, 1.31, 6.51, 1.31], "stroke": "soft", "width": 0.7}, {"line": [0.75, 1.79, 6.51, 1.79], "stroke": "color", "width": 2}, {"line": [0.75, 2.27, 6.51, 2.27], "stroke": "soft", "width": 0.7}, {"line": [0.75, 2.75, 6.51, 2.75], "stroke": "soft", "width": 0.7}, {"line": [0.75, 3.23, 6.51, 3.23], "stroke": "soft", "width": 0.7}, {"text": "90°S", "at": [0.4, 0.3], "size": 9, "align": "center"}, {"text": "60°S", "at": [0.4, 0.78], "size": 9, "align": "center"}, {"text": "30°S", "at": [0.4, 1.26], "size": 9, "align": "center"}, {"text": "0°", "at": [0.4, 1.74], "size": 9, "align": "center"}, {"text": "30°N", "at": [0.4, 2.22], "size": 9, "align": "center"}, {"text": "60°N", "at": [0.4, 2.7], "size": 9, "align": "center"}, {"text": "90°N", "at": [0.4, 3.18], "size": 9, "align": "center"}, {"text": "180°W", "at": [0.75, 0.12], "size": 8, "align": "center"}, {"text": "150°W", "at": [1.23, 0.12], "size": 8, "align": "center"}, {"text": "120°W", "at": [1.71, 0.12], "size": 8, "align": "center"}, {"text": "90°W", "at": [2.19, 0.12], "size": 8, "align": "center"}, {"text": "60°W", "at": [2.67, 0.12], "size": 8, "align": "center"}, {"text": "30°W", "at": [3.15, 0.12], "size": 8, "align": "center"}, {"text": "0°", "at": [3.63, 0.12], "size": 8, "align": "center"}, {"text": "30°E", "at": [4.11, 0.12], "size": 8, "align": "center"}, {"text": "60°E", "at": [4.59, 0.12], "size": 8, "align": "center"}, {"text": "90°E", "at": [5.07, 0.12], "size": 8, "align": "center"}, {"text": "120°E", "at": [5.55, 0.12], "size": 8, "align": "center"}, {"text": "150°E", "at": [6.03, 0.12], "size": 8, "align": "center"}, {"text": "180°E", "at": [6.51, 0.12], "size": 8, "align": "center"}, {"poly": [5.55, 2.4, 5.518, 2.314, 5.426, 2.31, 5.498, 2.253, 5.474, 2.165, 5.55, 2.215, 5.626, 2.165, 5.602, 2.253, 5.674, 2.31, 5.582, 2.314], "fill": "dark"}]} },
+          { "type": "problem", "text": "On the same grid, draw a circle at 30°S, 60°E and a triangle at 60°N, 90°W.", "answer": "none" },
+          { "type": "problem", "text": "A fishing boat sends for help and gives only \"40° north\". Why can't the rescue ship find it?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why does a flat map of the world always stretch or tear something?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a map of a small island you make up, on a grid with your own numbers. Put on it a beach, a hill and a well. Then write the address of the well.", "answer": "space", "space": 2.6 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "Every place on Earth has an address made of two numbers. Let's see how well you can find your way.", "show": [{ "text": "latitude: north or south" }, { "text": "longitude: east or west" }] },
+      {
+        "type": "sort",
+        "say": "Is it a continent or an ocean?",
+        "bins": [{ "text": "Continent" }, { "text": "Ocean" }],
+        "items": [
+          { "text": "Asia", "bin": 0 },
+          { "text": "Pacific", "bin": 1 },
+          { "text": "Antarctica", "bin": 0 },
+          { "text": "Indian", "bin": 1 },
+          { "text": "Africa", "bin": 0 },
+          { "text": "Arctic", "bin": 1 }
+        ],
+        "hints": ["Could you walk across it, or would you need a ship?", "The Arctic is icy water around the North Pole. Antarctica is icy land around the South Pole."]
+      },
+      {
+        "type": "choose",
+        "say": "You start at the equator and walk to 30 degrees north. Which way did you go?",
+        "options": [{ "text": "toward the South Pole" }, { "text": "toward the North Pole" }, { "text": "around the equator" }],
+        "answer": 1,
+        "hints": ["What does the N after the number stand for?", "The equator is in the middle. Which pole is north of it?"]
+      },
+      {
+        "type": "choose",
+        "say": "A sailor radios, 'I am at 20 degrees south.' What does the rescue boat still need?",
+        "options": [{ "text": "the longitude" }, { "text": "the time of day" }, { "text": "the latitude" }],
+        "answer": 0,
+        "hints": ["South tells how far down from the equator. Is that one spot, or a whole line?", "They need to know how far east or west to go along that line."]
+      },
+      {
+        "type": "place",
+        "say": "Send each address to the right part of the world map.",
+        "items": [{ "text": "30°N, 90°W" }, { "text": "30°S, 135°E" }, { "text": "15°S, 60°W" }],
+        "spots": [{ "text": "bottom left" }, { "text": "top left" }, { "text": "bottom right" }],
+        "answer": [1, 2, 0],
+        "hints": ["N is the top half of the map and S is the bottom half.", "W is the left half and E is the right half. Put both letters together."]
+      },
+      {
+        "type": "choose",
+        "say": "Why does a flat world map make some places look too big?",
+        "options": [
+          { "text": "The mapmaker made a careless mistake" },
+          { "text": "Those places have grown since then" },
+          { "text": "A round Earth can't be flattened without stretching" }
+        ],
+        "answer": 2,
+        "hints": ["What happened to the orange peel when we pressed it flat?", "To close the gaps, a mapmaker has to pull some parts wider."]
+      },
+      {
+        "type": "choose",
+        "say": "Which place is on the equator?",
+        "options": [{ "text": "45°N, 0°" }, { "text": "0°, 15°E" }, { "text": "90°S" }],
+        "answer": 1,
+        "hints": ["The first number tells how far a place is from the equator.", "How far from the equator is the equator?"]
+      },
+      { "type": "done", "say": "You can find any place on Earth with two numbers.", "offscreen": "Hide something at home. Draw a grid of the room and give someone its address." }
+    ]
+  }
+}

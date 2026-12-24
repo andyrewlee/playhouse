@@ -1,0 +1,158 @@
+{
+  "id": "g6-l02-l06",
+  "order": 6,
+  "title": "Word relationships: cause, part and category",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.6.5.b"],
+  "objective": "Your child uses the relationship between two words to understand each word better. They name three relationships with a test sentence for each (A can cause B; A is part of B; A is a kind of B), tell part and whole apart from item and category, use a known word's relationship to work out a new one, complete analogies, and build category ladders from general to specific.",
+  "objectiveChild": "I can tell how two words are related, as cause and effect, part and whole, or item and category, and use that to understand both words.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Index cards in two colors, or white cards and two colored markers",
+    "A marker",
+    "Three sticky notes",
+    "A long strip of paper for a category ladder",
+    "Paper strips",
+    "Paper and a pencil",
+    "A timer",
+    "A pen with its cap",
+    "An apple and a bowl of fruit",
+    "An ice cube on a small plate",
+    "A science or history book your child is reading"
+  ],
+  "vocabulary": [
+    {"word": "cause and effect", "meaning": "A relationship where one thing makes another happen, such as a flood and damage."},
+    {"word": "part and whole", "meaning": "A relationship where one thing is a piece of another, such as a lens and a camera."},
+    {"word": "item and category", "meaning": "A relationship where one thing is a kind or member of a larger group, such as a falcon and a bird."},
+    {"word": "analogy", "meaning": "A comparison that shows two pairs of words are related in the same way, such as page is to book as petal is to flower."},
+    {"word": "general", "meaning": "Covering a large group of things, such as animal."},
+    {"word": "specific", "meaning": "Naming one exact kind of thing, such as peregrine falcon."}
+  ],
+  "prerequisites": ["g6-l02-l01", "g6-l02-l04"],
+  "checks": [
+    {
+      "id": "g6-l02-l06-c1",
+      "prompt": "Say: 'Tell me how each pair is related, and say the test sentence that proves it: earthquake and tsunami; keyboard and laptop; granite and rock.'",
+      "lookFor": "Earthquake and tsunami: cause and effect (an earthquake under the ocean can cause a tsunami). Keyboard and laptop: part and whole (a keyboard is part of a laptop). Granite and rock: item and category (granite is a kind of rock).",
+      "ifNotYet": "Lay out the three sticky notes with the test sentences and have your child try each sentence with the pair until one makes sense. Then sort six more pairs with the cards from Day 1.",
+      "standards": ["L.6.5.b"],
+      "milestone": "Secure: all three relationships named with a test sentence, with no hint."
+    },
+    {
+      "id": "g6-l02-l06-c2",
+      "prompt": "Say: 'Finish each analogy and name the relationship: Chapter is to novel as scene is to ___. Drought is to crop failure as a long fever is to ___.'",
+      "lookFor": "Scene is to play (or movie): part and whole. A long fever is to dehydration or weakness (any sensible effect): cause and effect.",
+      "ifNotYet": "Say the first pair as a test sentence ('A chapter is part of a novel'), then use the same sentence for the second pair ('A scene is part of a ___'). Practice with three more analogies.",
+      "standards": ["L.6.5.b"],
+      "milestone": "Secure: both analogies completed with the relationship named, with no hint."
+    },
+    {
+      "id": "g6-l02-l06-c3",
+      "prompt": "Say: 'A sitar is a stringed instrument from India, in the same family as the guitar. What relationship does this sentence give you? How does it help you picture a sitar?'",
+      "lookFor": "Item and category: a sitar is a kind of stringed instrument. So it has strings that are plucked to make music, a neck and a body, like a guitar. Your child uses the category to describe the new word.",
+      "ifNotYet": "Ask, 'What is a sitar a kind of? What do you know about every instrument in that group?' Then try one more: 'A kumquat is a citrus fruit.'",
+      "standards": ["L.6.5.b"],
+      "milestone": "Secure: the relationship named and used to describe the new word, with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-l02-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Word relationships: cause, part and category",
+        "instructions_parent": "Read each item aloud with your child. They write the relationship in the box (cause and effect, part and whole, or item and category), fill the blanks and write the answers.",
+        "items": [
+          {"type": "problem", "text": "Name the relationship: smoke and smoke alarm going off.", "answer": "box", "box_width": 2.6},
+          {"type": "problem", "text": "Name the relationship: crust and pizza.", "answer": "box", "box_width": 2.6},
+          {"type": "problem", "text": "Name the relationship: Saturn and planet.", "answer": "box", "box_width": 2.6},
+          {"type": "problem", "text": "Name the relationship: nucleus and cell.", "answer": "box", "box_width": 2.6},
+          {"type": "problem", "text": "Finish the analogy and name the relationship: Hammer is to tool as hamster is to ___.", "answer": "box", "box_width": 2.6},
+          {"type": "problem", "text": "Yusuf overwatered his basil. Finish: Overwatering is to root rot as studying is to ___.", "answer": "none"},
+          {"type": "problem", "text": "Finish the analogy: Verse is to song as stanza is to ___.", "answer": "none"},
+          {"type": "problem", "text": "Build a category ladder with at least four steps that ends with your favorite food.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Read: \"The Constitution's Bill of Rights is made up of the first ten amendments.\" What relationship links amendment and Bill of Rights? What does that tell you about an amendment?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Find a sentence in your science or history book that shows one of the three relationships. Copy it, name the relationship and explain how it helps you understand one of the words.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Words are related in different ways. Try a test sentence to find out how.", "show": {"text": "Cause and effect: A can cause B. Part and whole: A is part of B. Item and category: A is a kind of B."}},
+      {
+        "type": "choose",
+        "say": "How are pollen and sneezing related?",
+        "options": [{"text": "cause and effect"}, {"text": "part and whole"}, {"text": "item and category"}],
+        "answer": 0,
+        "hints": ["Try the test sentences. Is sneezing a kind of pollen? Is pollen part of a sneeze?", "Try: Pollen can cause sneezing. Does that sentence make sense?"],
+        "praise": "Yes. Pollen can cause sneezing: cause and effect."
+      },
+      {
+        "type": "choose",
+        "say": "How are a lens and a camera related?",
+        "options": [{"text": "cause and effect"}, {"text": "part and whole"}, {"text": "item and category"}],
+        "answer": 1,
+        "hints": ["Is a lens a kind of camera? Does a lens make a camera happen?", "Try: A lens is part of a camera. Does that fit?"],
+        "praise": "Right. A lens is one piece of the whole camera."
+      },
+      {
+        "type": "sort",
+        "say": "Sort each pair by how the words are related.",
+        "bins": [{"text": "Cause and effect"}, {"text": "Part and whole"}, {"text": "Item and category"}],
+        "items": [
+          {"text": "flood and damage", "bin": 0},
+          {"text": "practice and improvement", "bin": 0},
+          {"text": "chapter and novel", "bin": 1},
+          {"text": "petal and flower", "bin": 1},
+          {"text": "falcon and bird", "bin": 2},
+          {"text": "trumpet and brass instrument", "bin": 2}
+        ],
+        "hints": ["Say each test sentence with the pair: can cause, is part of, is a kind of.", "A falcon is not a piece of a bird. Which test sentence fits a falcon and a bird?"],
+        "praise": "Great sorting. Your test sentences did the work."
+      },
+      {
+        "type": "choose",
+        "say": "A molar is a kind of tooth. Enamel is the hard outer layer of a tooth. Which pair shows item and category?",
+        "options": [{"text": "enamel and tooth"}, {"text": "molar and tooth"}],
+        "answer": 1,
+        "hints": ["Item and category uses the test sentence is a kind of. Which word is a kind of tooth?", "Enamel is a layer that covers a tooth. Is that a kind of tooth, or part of one?"],
+        "praise": "Yes. A molar is a kind of tooth; enamel is part of a tooth."
+      },
+      {
+        "type": "order",
+        "say": "Build a category ladder. Put these in order from the most general to the most specific.",
+        "items": [{"text": "living thing"}, {"text": "animal"}, {"text": "bird"}, {"text": "bird of prey"}, {"text": "falcon"}],
+        "hints": ["Which word covers the most things of all? Start there.", "Each step down is a kind of the step above. A falcon is a kind of bird of prey."],
+        "praise": "Right. Each word is a kind of the one above it."
+      },
+      {
+        "type": "choose",
+        "say": "Page is to book as petal is to what?",
+        "options": [{"text": "bee"}, {"text": "flower"}, {"text": "garden"}],
+        "answer": 1,
+        "hints": ["First say how page and book are related, using a test sentence.", "A page is part of a book. A petal is part of what?"],
+        "praise": "Yes. Both pairs are part and whole."
+      },
+      {
+        "type": "choose",
+        "say": "Hurricane is to destruction as exercise is to what?",
+        "options": [{"text": "sneakers"}, {"text": "gym"}, {"text": "strength"}],
+        "answer": 2,
+        "hints": ["How is a hurricane related to destruction? Try the test sentences.", "A hurricane can cause destruction. What can exercise cause?"],
+        "praise": "Right. Both pairs are cause and effect."
+      },
+      {
+        "type": "choose",
+        "say": "In some farming regions, a drought that lasts two years can cause famine. Using cause and effect, what is famine most likely?",
+        "options": [{"text": "a serious shortage of food"}, {"text": "too much rain"}, {"text": "a kind of crop"}],
+        "answer": 0,
+        "hints": ["What happens to crops when there is no rain for two years?", "If crops fail on farms for two years, what would people run short of?"],
+        "praise": "Yes. You used the cause to understand the effect."
+      },
+      {"type": "done", "say": "You used word relationships to understand both words in a pair!", "offscreen": "At dinner, name something on the table and ask: what is it a kind of, what is it part of, and what can it cause?"}
+    ]
+  }
+}

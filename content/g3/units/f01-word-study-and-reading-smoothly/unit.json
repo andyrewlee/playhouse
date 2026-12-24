@@ -1,0 +1,156 @@
+{
+  "id": "g3-f01",
+  "number": 20,
+  "title": "Word study and reading smoothly",
+  "theme": "Knowing what prefixes and suffixes mean, decoding Latin suffixes, long words and tricky words, and reading with purpose, accuracy and expression",
+  "lessons": ["g3-f01-l01", "g3-f01-l02", "g3-f01-l03", "g3-f01-l04", "g3-f01-l05", "g3-f01-l06", "g3-f01-l07"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g3-f01-check-01",
+      "prompt": "Write in a column: unsafe, preheat, misbehave, underwater. 'Read each word. Show me the prefix and tell me what the word means.'",
+      "lookFor": "All four read correctly, with the meaning built from the prefix: not safe, heat before, behave wrongly, under or below the water.",
+      "ifNotYet": "Revisit g3-f01-l01. Play Prefix rummy with the meaning side of the prefix cards showing, about 5 minutes on most days for a week, then redo this standard's items on a new day.",
+      "standards": ["RF.3.3.a"],
+      "milestone": "Secure: both items for this standard right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-f01-l01"]
+    },
+    {
+      "id": "g3-f01-check-02",
+      "prompt": "Write in a column: vacation, television, mission, famous, washable. 'Read these words to me.'",
+      "lookFor": "All five read correctly, with each ending read as one chunk: tion as shun, sion as zhun in television and shun in mission, ous as us, able as uh-bul.",
+      "ifNotYet": "Revisit g3-f01-l03. Play Chunk slap with the ending cards for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.3.3.b"],
+      "milestone": "Secure: both items for this standard right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-f01-l03"]
+    },
+    {
+      "id": "g3-f01-check-03",
+      "prompt": "Write in a column: September, hospital, invitation, remarkable. 'Read these words to me.'",
+      "lookFor": "All four read correctly. Your child may whisper the parts before saying each whole word.",
+      "ifNotYet": "Revisit g3-f01-l04. Play Syllable scramble with three new long words a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.3.3.c"],
+      "milestone": "Secure: both items for this standard right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-f01-l04"]
+    },
+    {
+      "id": "g3-f01-check-04",
+      "prompt": "Show six cards one at a time: although, through, enough, people, island, ocean. 'Read each card.'",
+      "lookFor": "Each word read correctly within about three seconds, without sounding out the tricky part.",
+      "ifNotYet": "Revisit g3-f01-l05. Play Tricky word go fish and read the missed words three times a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.3.3.d"],
+      "milestone": "Secure: both items for this standard right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-f01-l05"]
+    },
+    {
+      "id": "g3-f01-check-05",
+      "prompt": "Show the passage Beaver Builders (in check.md). Say: 'Read to find out: why does a beaver build a dam?' After your child reads silently or aloud, ask for the answer and the proof.",
+      "lookFor": "Your child answers that the dam holds back the water to make a deep pond where the beavers build their lodge, and points to the sentences that say so.",
+      "ifNotYet": "Revisit g3-f01-l06. Before each reading for a week, write a purpose question on a sticky note together and stop after each paragraph to ask whether it helped, then redo this standard's items on a new day.",
+      "standards": ["RF.3.4.a"],
+      "milestone": "Secure: both items for this standard right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-f01-l06"]
+    },
+    {
+      "id": "g3-f01-check-06",
+      "prompt": "After the purpose question, your child reads Beaver Builders aloud a second time, to you, as if reading it on the radio.",
+      "lookFor": "Almost every word right, at a talking speed, in phrases, with pauses at commas and periods and a voice that shows interest in the facts.",
+      "ifNotYet": "Revisit g3-f01-l07. Do echo reading with one paragraph a day: you read, your child copies your phrasing, then reads it alone. Practice for a week, then redo this standard's items on a new day.",
+      "standards": ["RF.3.4.b"],
+      "milestone": "Secure: both items for this standard right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-f01-l07"]
+    },
+    {
+      "id": "g3-f01-check-07",
+      "prompt": "Write and have your child read: 'Please close the door.' 'We live close to the park.' 'I will record a song.' 'This is a record of my reading.' Then ask: 'How did you know how to say close and record each time?'",
+      "lookFor": "Each word said the right way: close with a z sound, then close with an s sound; re-CORD, then REC-ord. Your child explains that the rest of the sentence showed which word it was.",
+      "ifNotYet": "Revisit g3-f01-l05 and g3-f01-l06. Play Silly sentence switch and read one pair of two-way words a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.3.4.c"],
+      "milestone": "Secure: both items for this standard right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-f01-l05", "g3-f01-l06"]
+    },
+    {
+      "id": "g3-f01-check-08",
+      "prompt": "Write in a column: careless, kindness, sailor, joyous. 'Read each word. Show me the suffix and tell me what the word means.'",
+      "lookFor": "All four read and explained: without care, being kind, a person who sails, full of joy.",
+      "ifNotYet": "Revisit g3-f01-l02 and g3-f01-l03. Build Word family towers with one base word a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.3.3.a"],
+      "milestone": "Secure: both items for this standard right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-f01-l02", "g3-f01-l03"]
+    },
+    {
+      "id": "g3-f01-check-09",
+      "prompt": "Write in a column: decision, movement, comfortable, nervous, direction. 'Read each word. Then draw a line just before its Latin suffix.'",
+      "lookFor": "All five read correctly, with lines before sion, ment, able, ous and tion.",
+      "ifNotYet": "Revisit g3-f01-l03. Play Build-a-word factory with three base words a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.3.3.b"],
+      "milestone": "Secure: both items for this standard right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-f01-l03", "g3-f01-l04"]
+    },
+    {
+      "id": "g3-f01-check-10",
+      "prompt": "Write: uncomfortable, disappointment, celebration. 'Show me how you break each word into parts. Then read it.'",
+      "lookFor": "Your child peels off the prefix and suffix, splits the middle, and reads all three words correctly.",
+      "ifNotYet": "Revisit g3-f01-l02 and g3-f01-l04. Highlight prefixes and suffixes in two colors before reading, two long words a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.3.3.c"],
+      "milestone": "Secure: both items for this standard right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-f01-l02", "g3-f01-l04"]
+    },
+    {
+      "id": "g3-f01-check-11",
+      "prompt": "Write: 'Although the island was busy, we thought there was enough room for all the people.' 'Read this sentence to me.'",
+      "lookFor": "Read smoothly and correctly, with although, island, busy, thought, enough and people read at a glance.",
+      "ifNotYet": "Revisit g3-f01-l05. Reread The Island Picnic once a day and read the tricky word cards with a timer, for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.3.3.d"],
+      "milestone": "Secure: both items for this standard right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-f01-l05"]
+    },
+    {
+      "id": "g3-f01-check-12",
+      "prompt": "Show the poem Rain on the Roof (in check.md). Your child reads it once quietly, then aloud to you.",
+      "lookFor": "On the second reading: accurate, with the rhythm of the poem, carrying on from line 3 to line 4 where the sentence keeps going, and a voice that shows the poem's playful feeling.",
+      "ifNotYet": "Revisit g3-f01-l07. Read one stanza of The Night Train a day as echo reading, drawing arrows where sentences run on, for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.3.4.b"],
+      "milestone": "Secure: both items for this standard right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-f01-l07"]
+    },
+    {
+      "id": "g3-f01-check-13",
+      "prompt": "After reading Rain on the Roof, ask: 'What is the poem about? What did the rain leave behind, and how does the speaker feel about it?'",
+      "lookFor": "Your child says it is about rain falling all night and a big puddle in the morning, and that the speaker is happy or excited about the puddle, with words from the poem as proof.",
+      "ifNotYet": "Revisit g3-f01-l06 and g3-f01-l07. After every reading for a week, ask for a two-sentence retell before anything else, then redo this standard's items on a new day.",
+      "standards": ["RF.3.4.a"],
+      "milestone": "Secure: both items for this standard right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-f01-l06", "g3-f01-l07"]
+    },
+    {
+      "id": "g3-f01-check-14",
+      "prompt": "Point to lodge in Beaver Builders. 'What does lodge mean? Which words helped you?' Then read this sentence aloud with one word wrong: 'The loud smack warms the other beavers to dive.' 'Did that make sense? Fix it.'",
+      "lookFor": "Lodge is a beaver's home of sticks and mud, and your child points to the words around it. Your child catches warms, rereads and fixes it to warns.",
+      "ifNotYet": "Revisit g3-f01-l06. Play Silly sentence switch for about a week, and ask what one new word means on each page you read together, then redo this standard's items on a new day.",
+      "standards": ["RF.3.4.c"],
+      "milestone": "Secure: both items for this standard right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-f01-l06"]
+    },
+    {
+      "id": "g3-f01-check-m1",
+      "prompt": "Write: 'Her invention was so comfortable that everyone wanted one.' Your child reads it. Then read it back with one word wrong: 'Her invitation was so comfortable that everyone wanted one.' 'Did that make sense? Which word did I read wrong, and how do you know?'",
+      "lookFor": "Your child reads invention and comfortable correctly, with the tion and able chunks, and says that invitation doesn't fit, because an invitation can't be comfortable. Your child points to the letters ven in invention.",
+      "ifNotYet": "Revisit g3-f01-l03 and g3-f01-l06. Read one sentence a day with a Latin suffix word, and read it back with that word switched for a look-alike for your child to catch. Play for about a week, then try the mixed item again on a new day.",
+      "standards": ["RF.3.3.b", "RF.3.4.c"],
+      "lessons": ["g3-f01-l03", "g3-f01-l06"]
+    },
+    {
+      "id": "g3-f01-check-m2",
+      "prompt": "Write: 'The unbelievable celebration lasted until midnight!' Your child reads it once to work out the words, then a second time with expression, as if telling a friend.",
+      "lookFor": "Unbelievable and celebration read correctly part by part the first time, and the second reading is smooth and excited, with the voice rising to the exclamation point.",
+      "ifNotYet": "Revisit g3-f01-l04 and g3-f01-l07. Each day, write one sentence with a long word. Your child breaks the word apart, then reads the whole sentence twice: once to get it right and once with feeling. Play for about a week, then try the mixed item again on a new day.",
+      "standards": ["RF.3.3.c", "RF.3.4.b"],
+      "lessons": ["g3-f01-l04", "g3-f01-l07"]
+    }
+  ]
+}

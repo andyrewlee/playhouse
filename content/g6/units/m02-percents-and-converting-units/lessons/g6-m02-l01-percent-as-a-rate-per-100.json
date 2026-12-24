@@ -1,0 +1,154 @@
+{
+  "id": "g6-m02-l01",
+  "order": 1,
+  "title": "Percent as a rate per 100",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.RP.A.3.c", "MP7"],
+  "objective": "Your child learns that a percent is a rate per 100: 37% means 37 for every 100, which is 37/100 or 0.37. They shade hundred grids, rename fractions and decimals as percents (3/5 = 60/100 = 60%), find what percent a part is when the whole is not 100 (18 out of 25 is 72%), and use benchmark percents such as 1%, 10%, 25%, 50% and 100% to compare amounts, including percents greater than 100%.",
+  "objectiveChild": "I can explain what a percent means and write a fraction or a decimal as a percent.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "100 pennies or 100 dried beans",
+    "A baking sheet or tray",
+    "Paper with three 10 by 10 grids drawn on it",
+    "A ruler",
+    "A sticky note",
+    "Index cards and a marker",
+    "Colored pencils",
+    "A pencil",
+    "A calculator for checking, if you have one"
+  ],
+  "vocabulary": [
+    {"word": "percent", "meaning": "A rate per 100. The sign % means \"out of every 100\", so 45% means 45 for every 100."},
+    {"word": "rate per 100", "meaning": "How many of something there are for every 100 of the whole."},
+    {"word": "benchmark percent", "meaning": "An easy percent to picture and use to estimate, such as 10%, 25%, 50% or 100%."},
+    {"word": "equivalent", "meaning": "Equal in value, even if written differently. 3/5, 0.6 and 60% are equivalent."}
+  ],
+  "prerequisites": ["g5-m06-l02", "g5-m02-l04"],
+  "checks": [
+    {
+      "id": "g6-m02-l01-c1",
+      "prompt": "Say: 'Write 3/5 as a percent. Convince me it is right, with a grid or with numbers.'",
+      "lookFor": "60%. Your child renames 3/5 as 60/100 (5 × 20 = 100, so 3 × 20 = 60), or shades a 10 by 10 grid in 5 equal strips of 20 squares and shades 3 strips, which is 60 squares.",
+      "ifNotYet": "Ask 'How many hundredths make one fifth of the grid?' Shade one fifth first, then three fifths. Do one fraction with a grid each day for a week, then ask again.",
+      "standards": ["6.RP.A.3.c"],
+      "milestone": "All checks right on one day, with a reason for each."
+    },
+    {
+      "id": "g6-m02-l01-c2",
+      "prompt": "Say: 'A bag has 50 marbles and 17 of them are blue. What percent of the marbles are blue?'",
+      "lookFor": "34%. Your child doubles both numbers to get a rate per 100: 17 out of 50 is 34 out of 100.",
+      "ifNotYet": "Make a two-column table with 17 and 50 in the first row. Ask 'What can we multiply 50 by to get 100? Do the same to 17.' Do one table like this a day for a week, then ask again.",
+      "standards": ["6.RP.A.3.c"],
+      "milestone": "All checks right on one day, with a reason for each."
+    },
+    {
+      "id": "g6-m02-l01-c3",
+      "prompt": "Say: 'Someone says 0.5% is the same as one half. What would you say to them?'",
+      "lookFor": "One half is 50%, or 50 out of 100. 0.5% is half of one percent, only half a square on a hundred grid, which is 0.005 as a decimal.",
+      "ifNotYet": "Shade half of a hundred grid, then shade half of one small square on another grid. Ask 'Which one is 50%? Which one is half of 1%?' Ask again on a new day.",
+      "standards": ["6.RP.A.3.c", "MP7"],
+      "milestone": "All checks right on one day, with a reason for each."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Percent as a rate per 100",
+        "instructions_parent": "Your child writes each answer in the box. The hundred grid in problem 1 and the number line in problem 9 are there to shade and mark; for the others they can lay out pennies, sketch a grid or rename the fraction out of 100.",
+        "items": [
+          {"type": "problem", "text": "Write 23% as a fraction and as a decimal.", "answer": "box", "box_width": 2.0, "visual": {"kind": "grid", "rows": 10, "cols": 10, "cell": 0.17}},
+          {"type": "problem", "text": "Nia's water bottle is 0.8 full. What percent full is it?", "answer": "box"},
+          {"type": "problem", "text": "Write 1/4 as a percent.", "answer": "box"},
+          {"type": "problem", "text": "Write 3/10 as a percent.", "answer": "box"},
+          {"type": "problem", "text": "Hana baked 20 cupcakes for a bake sale, and 9 of them are chocolate. What percent are chocolate?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Dev says 0.07 is 70%. Is Dev right? Write 0.07 as a percent.", "answer": "box"},
+          {"type": "problem", "text": "Kwame counted 50 trees in the park, and 14 of them were maples. What percent were maples?", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Ines planted 25 bean seeds, and 21 of them sprouted. What percent sprouted?", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Put in order from least to greatest: 0.6, 6%, 2/5, 65%.", "answer": "lines", "lines": 1, "visual": {"kind": "number-line", "from": 0, "to": 1, "step": 0.1, "labels": "all"}},
+          {"type": "problem", "text": "Oskar's puppy now weighs 1.5 times what it weighed in spring. Its weight now is what percent of its spring weight?", "answer": "box", "work": 0.5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Percent means per 100. 37% means 37 out of every 100, which is the fraction 37/100 and the decimal 0.37.", "show": [{"text": "37%"}, {"text": "37/100"}, {"text": "0.37"}]},
+      {
+        "type": "choose",
+        "say": "Which is the same as 45%?",
+        "options": [{"text": "45/10"}, {"text": "45/100"}, {"text": "4.5"}],
+        "answer": 1,
+        "hints": [
+          "Percent means out of every 100. 45% is 45 out of how many?",
+          "Write 45 out of 100 as a fraction. Which option matches?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "On a grid of 100 squares, 72 squares are shaded. What percent of the grid is shaded?",
+        "options": [{"text": "72%"}, {"text": "28%"}, {"text": "0.72%"}],
+        "answer": 0,
+        "hints": [
+          "How many squares are in the whole grid? How many are shaded?",
+          "72 out of 100 is a rate per 100. Write it with the percent sign."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these in order from least to greatest.",
+        "items": [{"text": "3%"}, {"text": "0.1"}, {"text": "1/4"}, {"text": "50%"}, {"text": "4/5"}],
+        "hints": [
+          "Write each one as a percent. 0.1 is one tenth. How many hundredths is that?",
+          "1/4 is 25 out of 100 and 4/5 is 80 out of 100. Now compare 3%, 10%, 25%, 50% and 80%."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A class has 25 students, and 18 of them ride the bus. What percent of the class rides the bus?",
+        "options": [{"text": "18%"}, {"text": "43%"}, {"text": "72%"}],
+        "answer": 2,
+        "hints": [
+          "Percent is a rate per 100. What do you multiply 25 by to get 100?",
+          "Multiply 25 by 4 to get 100, and multiply 18 by 4 too. 18 out of 25 is how many out of 100?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each number: is it less than 50% or more than 50%?",
+        "bins": [{"text": "Less than 50%"}, {"text": "More than 50%"}],
+        "items": [
+          {"text": "3/5", "bin": 1},
+          {"text": "0.4", "bin": 0},
+          {"text": "7/20", "bin": 0},
+          {"text": "0.55", "bin": 1},
+          {"text": "9/25", "bin": 0},
+          {"text": "0.9", "bin": 1}
+        ],
+        "hints": [
+          "50% is one half. Is each number more or less than one half?",
+          "Rename each one out of 100: 3/5 is 60/100, 7/20 is 35/100 and 9/25 is 36/100. Compare each with 50/100."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A plant grew until it was 1.3 times as tall as it was in May. Which is the same as 1.3?",
+        "options": [{"text": "130%"}, {"text": "13%"}, {"text": "1.3%"}],
+        "answer": 0,
+        "hints": [
+          "1 whole is 100%. Is 1.3 more or less than 1 whole?",
+          "1.3 is 1 whole and 3 tenths. 1 whole is 100% and 3 tenths is 30%. Add them."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You read percents as rates per 100 and wrote fractions and decimals as percents.",
+        "offscreen": "Find three percents at home or in a store, such as on a juice label, a phone battery or a sale sign. For each one, say what it means out of 100."
+      }
+    ]
+  }
+}

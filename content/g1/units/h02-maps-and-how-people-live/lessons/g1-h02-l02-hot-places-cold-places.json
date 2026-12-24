@@ -1,0 +1,119 @@
+{
+  "id": "g1-h02-l02",
+  "order": 2,
+  "title": "Hot places, cold places",
+  "strand": "history",
+  "domain": "Geography",
+  "standards": ["D2.Geo.4.K-2"],
+  "objective": "Your child tests how a wrapping slows melting, then compares two towns with very different climates. They explain how hot and cold climates affect the homes people build, what they wear and how they spend their days.",
+  "objectiveChild": "I can tell how the weather in a place changes how people live there.",
+  "durationMin": 22,
+  "sessions": 3,
+  "materials": [
+    "2 ice cubes of the same size",
+    "2 small plates",
+    "A thick, dry sock",
+    "A backpack",
+    "8 things to pack, or pictures of them",
+    "16 slips of paper",
+    "A coin",
+    "Paper, a pencil and crayons"
+  ],
+  "vocabulary": [
+    { "word": "weather", "meaning": "What it is like outside today." },
+    { "word": "climate", "meaning": "What the weather in a place is usually like, year after year." },
+    { "word": "desert", "meaning": "A place where very little rain falls." },
+    { "word": "melt", "meaning": "To turn from ice into water." }
+  ],
+  "prerequisites": ["g1-h02-l01"],
+  "checks": [
+    {
+      "id": "g1-h02-l02-c1",
+      "prompt": "Say: 'Tell me about a town where it is very hot and a town where it is very cold. What is different about the homes? Why?'",
+      "lookFor": "One home that fits each climate, with a reason, such as rock that keeps the heat out or posts that keep the frozen ground from melting.",
+      "ifNotYet": "Build one town a day with blocks and a blanket. Ask first what the trouble is, and then what the home does about it.",
+      "standards": ["D2.Geo.4.K-2"],
+      "milestone": "Explains how climate affects the way people live in a place."
+    },
+    {
+      "id": "g1-h02-l02-c2",
+      "prompt": "Say: 'It is windy and rainy almost every day in a place. What would people there wear, build and do? Why?'",
+      "lookFor": "At least two sensible effects on daily life, each with a because.",
+      "ifNotYet": "Use your own weather. Each day ask, 'What did we do today because of the weather?'",
+      "standards": ["D2.Geo.4.K-2"],
+      "milestone": "Explains how climate affects the way people live in a place."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-h02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Hot places, cold places",
+        "instructions_parent": "Read each question aloud. The reason counts as much as the answer. In 5, ask your child to tell you what each labeled part does about the rain.",
+        "items": [
+          { "type": "problem", "text": "What does climate mean?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "In Coober Pedy, why do many people live under the ground?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "In Utqiagvik, why do homes stand on posts?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Two ice cubes: one in a thick sock, one on a plate. Which one lasts longer? Why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "It rains almost every day in a town. Draw a home that would work well there. Label two parts.", "answer": "space", "space": 1.9 },
+          { "type": "problem", "text": "What is one thing that people in hot towns and cold towns both need?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Rosa's family is moving from a snowy place to a hot, sunny one. Name something they can leave behind and something new they'll need. Why?", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Some places are very hot, and some are very cold. People find ways to live in both.", "show": [{ "picture": "sun" }, { "picture": "snowflake" }] },
+      {
+        "type": "choose",
+        "say": "One ice cube is in a thick sock. One is on a plate. Which one melts first?",
+        "options": [{ "text": "the one in the sock" }, { "text": "the one on the plate" }],
+        "answer": 1,
+        "hints": ["Where is the warm air: in the sock, or all around it?", "The sock slows the warm air down. What slows it down on the plate?"]
+      },
+      {
+        "type": "choose",
+        "say": "In a very hot desert town, many homes are dug into the rock. Why?",
+        "options": [{ "text": "to stay cool" }, { "text": "to hide from rain" }, { "text": "to be near the fish" }],
+        "answer": 0,
+        "hints": ["What is the big trouble in that town?", "Is it hotter in the sun, or deep in the rock?"]
+      },
+      {
+        "type": "choose",
+        "say": "In the far north, the ground is frozen. Why do homes there stand on posts?",
+        "options": [{ "text": "so that people can see the sea" }, { "text": "to be closer to the sun" }, { "text": "so that the warm house won't melt the ground" }],
+        "answer": 2,
+        "hints": ["What does something warm do to ice?", "If the ground turns soft, what happens to the house?"]
+      },
+      {
+        "type": "sort",
+        "say": "Is it about today's weather, or about the climate?",
+        "bins": [{ "text": "Weather today" }, { "text": "Climate" }],
+        "items": [
+          { "text": "It is raining right now.", "bin": 0 },
+          { "text": "Winters here are always snowy.", "bin": 1 },
+          { "text": "This morning was foggy.", "bin": 0 },
+          { "text": "It is hot here every summer.", "bin": 1 }
+        ],
+        "hints": ["Is it about one day, or about year after year?", "Listen for 'always' and 'every'."]
+      },
+      {
+        "type": "choose",
+        "say": "A town gets deep snow each winter. What would people there most likely own?",
+        "options": [{ "text": "a snow shovel" }, { "text": "a camel" }, { "text": "a beach umbrella" }],
+        "answer": 0,
+        "hints": ["What will be in front of the door in January?", "How do they get out of the house?"]
+      },
+      {
+        "type": "choose",
+        "say": "What is true about people in hot places and people in cold places?",
+        "options": [{ "text": "They have nothing in common." }, { "text": "Only one of them needs a home." }, { "text": "They need the same things and find different ways to get them." }],
+        "answer": 2,
+        "hints": ["Do both get hungry? Do both sleep?", "The need is the same. What about the answer?"]
+      },
+      { "type": "done", "say": "You can read a home like a weather report!", "offscreen": "Find one thing in your home that is there because of the weather." }
+    ]
+  }
+}

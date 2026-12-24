@@ -1,0 +1,153 @@
+{
+  "id": "g6-m11-l03",
+  "order": 3,
+  "title": "Area of trapezoids and other polygons",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.G.A.1", "MP1"],
+  "objective": "Your child finds the area of trapezoids and of polygons made of several pieces by breaking them into rectangles and triangles and adding, or by drawing a rectangle around them and subtracting the pieces that aren't there. They see why two copies of a trapezoid make a parallelogram, so its area is half of the sum of the parallel sides times the height, and they use these strategies on real floor plans, gardens and signs.",
+  "objectiveChild": "I can find the area of a trapezoid or any polygon by breaking it into shapes I know, or by subtracting from a rectangle around it.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Grid paper with large squares, or plain paper with a grid drawn on it",
+    "Plain paper",
+    "Scissors",
+    "Tape",
+    "A ruler",
+    "Colored pencils",
+    "An index card and a marker",
+    "Two dice",
+    "A tape measure",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "trapezoid", "meaning": "A four-sided shape with at least one pair of parallel sides."},
+    {"word": "parallel", "meaning": "Running side by side the same distance apart and never meeting, like train rails."},
+    {"word": "polygon", "meaning": "A flat, closed shape made of straight sides."},
+    {"word": "compose", "meaning": "Put shapes together to make a bigger shape."},
+    {"word": "composite shape", "meaning": "A shape made of several simpler shapes, such as an L-shaped room."}
+  ],
+  "prerequisites": ["g6-m11-l02"],
+  "checks": [
+    {
+      "id": "g6-m11-l03-c1",
+      "prompt": "Draw a trapezoid with parallel sides of 5 m and 11 m and a height of 6 m. Say: 'Find the area two different ways and show me that they agree.'",
+      "lookFor": "48 square meters. For example: a 5 by 6 rectangle (30) plus two triangles whose bases add to 6 with a height of 6 (18), or two copies make a parallelogram with a base of 16 and a height of 6 (96), and half is 48.",
+      "ifNotYet": "Draw the trapezoid on grid paper and shade the rectangle in the middle first, then the triangles at the ends. Find one trapezoid area a day for a week by cutting it up, then ask again.",
+      "standards": ["6.G.A.1", "MP1"],
+      "milestone": "Both checks right on one day, with each piece labeled and the two methods agreeing."
+    },
+    {
+      "id": "g6-m11-l03-c2",
+      "prompt": "Draw an L-shaped room: a 12 ft by 10 ft rectangle with a 4 ft by 5 ft corner missing. Label every side. Say: 'How many square feet of carpet does the room need? Check with a second method.'",
+      "lookFor": "100 square feet. Subtracting: 120 − 20 = 100. Adding: a 12 by 5 strip (60) plus an 8 by 5 strip (40) = 100. Your child finds the missing side lengths from the ones labeled.",
+      "ifNotYet": "Trace the room on grid paper and color the two rectangles you split it into in two colors. Ask 'How long is this side if the whole side is 12 and this part is 4?' Do one floor plan a day for a week, then ask again.",
+      "standards": ["6.G.A.1"],
+      "milestone": "Both checks right on one day, with each piece labeled and the two methods agreeing."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m11-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Area of trapezoids and other polygons",
+        "instructions_parent": "In each work space your child sketches the shape, labels every piece and shows their work; for problems 5 and 9 they find the area two ways. The shaded drawings for problems 5, 6 and 9 are to scale, so squares can be counted to check. They draw problem 10 on the grid.",
+        "items": [
+          {"type": "problem", "text": "A trapezoid with parallel sides of 4 cm and 8 cm and a height of 3 cm.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Each side of a paper lantern Rafael is making is a trapezoid with parallel sides of 7 in and 13 in and a height of 5 in. Find the area of one side.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "The end wall of a barn is a rectangle 9 m wide and 6 m tall with a triangle on top: base 9 m, height 4 m. Find its area.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "A right trapezoid (it has two square corners) with parallel sides of 5 ft and 9 ft and a height of 6 ft.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Abena's family builds an L-shaped deck: a 14 ft by 10 ft rectangle with a 6 ft by 4 ft corner missing. How many square feet of boards cover it?", "answer": "box", "work": 0.45, "visual": {"kind": "grid", "rows": 10, "cols": 14, "cells": [[0, 0], [0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [0, 6], [0, 7], [1, 0], [1, 1], [1, 2], [1, 3], [1, 4], [1, 5], [1, 6], [1, 7], [2, 0], [2, 1], [2, 2], [2, 3], [2, 4], [2, 5], [2, 6], [2, 7], [3, 0], [3, 1], [3, 2], [3, 3], [3, 4], [3, 5], [3, 6], [3, 7], [4, 0], [4, 1], [4, 2], [4, 3], [4, 4], [4, 5], [4, 6], [4, 7], [4, 8], [4, 9], [4, 10], [4, 11], [4, 12], [4, 13], [5, 0], [5, 1], [5, 2], [5, 3], [5, 4], [5, 5], [5, 6], [5, 7], [5, 8], [5, 9], [5, 10], [5, 11], [5, 12], [5, 13], [6, 0], [6, 1], [6, 2], [6, 3], [6, 4], [6, 5], [6, 6], [6, 7], [6, 8], [6, 9], [6, 10], [6, 11], [6, 12], [6, 13], [7, 0], [7, 1], [7, 2], [7, 3], [7, 4], [7, 5], [7, 6], [7, 7], [7, 8], [7, 9], [7, 10], [7, 11], [7, 12], [7, 13], [8, 0], [8, 1], [8, 2], [8, 3], [8, 4], [8, 5], [8, 6], [8, 7], [8, 8], [8, 9], [8, 10], [8, 11], [8, 12], [8, 13], [9, 0], [9, 1], [9, 2], [9, 3], [9, 4], [9, 5], [9, 6], [9, 7], [9, 8], [9, 9], [9, 10], [9, 11], [9, 12], [9, 13]], "cell": 0.12, "label": "Each square is 1 foot on a side."}},
+          {"type": "problem", "text": "A rectangular lawn 20 m by 12 m with a square flower bed 3 m on each side in the middle. How much lawn is there?", "answer": "box", "work": 0.45, "visual": {"kind": "grid", "rows": 12, "cols": 20, "cells": [[0, 0], [0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [0, 6], [0, 7], [0, 8], [0, 9], [0, 10], [0, 11], [0, 12], [0, 13], [0, 14], [0, 15], [0, 16], [0, 17], [0, 18], [0, 19], [1, 0], [1, 1], [1, 2], [1, 3], [1, 4], [1, 5], [1, 6], [1, 7], [1, 8], [1, 9], [1, 10], [1, 11], [1, 12], [1, 13], [1, 14], [1, 15], [1, 16], [1, 17], [1, 18], [1, 19], [2, 0], [2, 1], [2, 2], [2, 3], [2, 4], [2, 5], [2, 6], [2, 7], [2, 8], [2, 9], [2, 10], [2, 11], [2, 12], [2, 13], [2, 14], [2, 15], [2, 16], [2, 17], [2, 18], [2, 19], [3, 0], [3, 1], [3, 2], [3, 3], [3, 4], [3, 5], [3, 6], [3, 7], [3, 8], [3, 9], [3, 10], [3, 11], [3, 12], [3, 13], [3, 14], [3, 15], [3, 16], [3, 17], [3, 18], [3, 19], [4, 0], [4, 1], [4, 2], [4, 3], [4, 4], [4, 5], [4, 6], [4, 7], [4, 11], [4, 12], [4, 13], [4, 14], [4, 15], [4, 16], [4, 17], [4, 18], [4, 19], [5, 0], [5, 1], [5, 2], [5, 3], [5, 4], [5, 5], [5, 6], [5, 7], [5, 11], [5, 12], [5, 13], [5, 14], [5, 15], [5, 16], [5, 17], [5, 18], [5, 19], [6, 0], [6, 1], [6, 2], [6, 3], [6, 4], [6, 5], [6, 6], [6, 7], [6, 11], [6, 12], [6, 13], [6, 14], [6, 15], [6, 16], [6, 17], [6, 18], [6, 19], [7, 0], [7, 1], [7, 2], [7, 3], [7, 4], [7, 5], [7, 6], [7, 7], [7, 8], [7, 9], [7, 10], [7, 11], [7, 12], [7, 13], [7, 14], [7, 15], [7, 16], [7, 17], [7, 18], [7, 19], [8, 0], [8, 1], [8, 2], [8, 3], [8, 4], [8, 5], [8, 6], [8, 7], [8, 8], [8, 9], [8, 10], [8, 11], [8, 12], [8, 13], [8, 14], [8, 15], [8, 16], [8, 17], [8, 18], [8, 19], [9, 0], [9, 1], [9, 2], [9, 3], [9, 4], [9, 5], [9, 6], [9, 7], [9, 8], [9, 9], [9, 10], [9, 11], [9, 12], [9, 13], [9, 14], [9, 15], [9, 16], [9, 17], [9, 18], [9, 19], [10, 0], [10, 1], [10, 2], [10, 3], [10, 4], [10, 5], [10, 6], [10, 7], [10, 8], [10, 9], [10, 10], [10, 11], [10, 12], [10, 13], [10, 14], [10, 15], [10, 16], [10, 17], [10, 18], [10, 19], [11, 0], [11, 1], [11, 2], [11, 3], [11, 4], [11, 5], [11, 6], [11, 7], [11, 8], [11, 9], [11, 10], [11, 11], [11, 12], [11, 13], [11, 14], [11, 15], [11, 16], [11, 17], [11, 18], [11, 19]], "cell": 0.1, "label": "Shaded: lawn. Each square is 1 meter on a side."}},
+          {"type": "problem", "text": "A kite made of two triangles that share a base of 10 in. One triangle has a height of 4 in and the other a height of 8 in.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "A trapezoid with parallel sides of 2 1/2 yd and 4 1/2 yd and a height of 2 yd.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "A T shape: a 10 by 2 bar across the top and a 2 by 6 stem hanging down from its middle.", "answer": "box", "work": 0.45, "visual": {"kind": "grid", "rows": 8, "cols": 10, "cells": [[0, 0], [0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [0, 6], [0, 7], [0, 8], [0, 9], [1, 0], [1, 1], [1, 2], [1, 3], [1, 4], [1, 5], [1, 6], [1, 7], [1, 8], [1, 9], [2, 4], [2, 5], [3, 4], [3, 5], [4, 4], [4, 5], [5, 4], [5, 5], [6, 4], [6, 5], [7, 4], [7, 5]], "cell": 0.15, "label": "Each square is 1 unit on a side."}},
+          {"type": "problem", "text": "Draw a pentagon on grid paper and find its area by breaking it into rectangles and triangles.", "answer": "box", "visual": {"kind": "grid", "rows": 8, "cols": 18, "cell": 0.25}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To find the area of a new shape, break it into rectangles and triangles and add, or draw a rectangle around it and take away the extra pieces.", "show": [{"text": "Break it apart, or fill it in and subtract"}]},
+      {
+        "type": "equation",
+        "say": "An L-shaped garden splits into a rectangle of 50 square meters and a rectangle of 18 square meters. What is the total area in square meters?",
+        "a": 50,
+        "b": 18,
+        "op": "+",
+        "options": [32, 68, 900],
+        "answer": 68,
+        "hints": [
+          "The two rectangles cover the whole garden with no overlap. What do you do with their areas?",
+          "Add the two areas."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A rectangular patio of 80 square feet has a corner of 15 square feet cut out for a flower bed. How many square feet of patio are left?",
+        "a": 80,
+        "b": 15,
+        "op": "-",
+        "options": [65, 75, 95],
+        "answer": 65,
+        "hints": [
+          "Is the patio the whole rectangle, or the rectangle without the corner?",
+          "Start with the whole rectangle and take away the corner's area."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A trapezoid has parallel sides of 6 centimeters and 10 centimeters and a height of 4 centimeters. What is its area?",
+        "options": [{"text": "64 square centimeters"}, {"text": "40 square centimeters"}, {"text": "32 square centimeters"}],
+        "answer": 2,
+        "hints": [
+          "Two copies of the trapezoid, one turned upside down, make a parallelogram. How long is its base?",
+          "The parallelogram's base is 6 + 10 and its height is 4. Find its area, then take half."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A sign is a square 6 feet on each side with a triangle on top. The triangle has a base of 6 feet and a height of 4 feet. What is the sign's total area?",
+        "options": [{"text": "60 square feet"}, {"text": "48 square feet"}, {"text": "40 square feet"}],
+        "answer": 1,
+        "hints": [
+          "Find the square's area and the triangle's area separately.",
+          "Don't forget the one half for the triangle. Then add the two areas."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps in order to find the area of a shape made of a rectangle and a triangle.",
+        "items": [
+          {"text": "Draw a line to split the shape into a rectangle and a triangle"},
+          {"text": "Label the length, width, base and height of the pieces"},
+          {"text": "Find the area of each piece"},
+          {"text": "Add the areas of the pieces"},
+          {"text": "Check that the total is less than a rectangle drawn around the whole shape"}
+        ],
+        "hints": [
+          "What do you need before you can find any area?",
+          "You can only add the areas after you have found them. Checking comes at the end."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sam finds the area of a trapezoid with parallel sides of 4 meters and 8 meters and a height of 5 meters by multiplying 4 × 8 × 5. What should Sam do instead?",
+        "options": [{"text": "Add the parallel sides, multiply by the height and take half: 30 square meters"}, {"text": "Multiply only the parallel sides: 32 square meters"}, {"text": "Add all three numbers: 17 square meters"}],
+        "answer": 0,
+        "hints": [
+          "Picture two copies of the trapezoid making a parallelogram. Which lengths make up its base?",
+          "The parallelogram's base is 4 + 8. Multiply by the height, then take half for one trapezoid."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You broke shapes into pieces you know, and added or subtracted to find their areas.",
+        "offscreen": "Sketch the floor plan of one room in your home. Measure it with a tape measure in feet, split it into rectangles and find its area."
+      }
+    ]
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "id": "g7-m03-l06",
+  "order": 6,
+  "title": "Using properties to add and subtract",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.NS.A.1.d", "MP7"],
+  "objective": "Your child learns to use the properties of operations as strategies for adding and subtracting rational numbers. They first rewrite each subtraction as adding the opposite, then use the commutative and associative properties to reorder and regroup, looking for opposites that make 0 and numbers that make friendly totals: −8 + 13 + 8 = (−8 + 8) + 13 = 13, and 2.7 − 5 + 0.3 = (2.7 + 0.3) + (−5) = −2. They explain why 6 − 9 and 9 − 6 are different, while 6 + (−9) and −9 + 6 are the same.",
+  "objectiveChild": "I can use properties to reorder and group numbers so long sums and differences are easier to work out, and explain each step.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Index cards and a marker",
+    "Paper clips",
+    "A grocery receipt",
+    "The + and − paper tiles",
+    "Colored pencils in two colors",
+    "The paper number line from −10 to 10",
+    "A phone timer",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "commutative property of addition", "meaning": "You can add two numbers in either order and get the same sum: a + b = b + a."},
+    {"word": "associative property of addition", "meaning": "When adding three numbers, you can group them either way: (a + b) + c = a + (b + c)."},
+    {"word": "additive identity", "meaning": "Adding 0 does not change a number: a + 0 = a."},
+    {"word": "additive inverse property", "meaning": "A number plus its opposite is 0: a + (−a) = 0."}
+  ],
+  "prerequisites": ["g7-m03-l03", "g7-m03-l04"],
+  "checks": [
+    {
+      "id": "g7-m03-l06-c1",
+      "prompt": "Write −17 + 46 + 17 − 6. Say: 'Find the value the easiest way you can, and tell me which property lets you do each step.'",
+      "lookFor": "40. Your child rewrites − 6 as + (−6), uses the commutative property to bring −17 and 17 together, makes 0 with the additive inverse property, and finds 46 + (−6) = 40.",
+      "ifNotYet": "Have your child circle each number with the sign in front of it in one color, then hunt for opposites in the other color. Do one long sum a day for a week.",
+      "standards": ["7.NS.A.1.d", "MP7"],
+      "milestone": "All checks right on one day, each step named or explained."
+    },
+    {
+      "id": "g7-m03-l06-c2",
+      "prompt": "Say: 'Is 12 − 20 equal to 20 − 12? Then rewrite 12 − 20 + 8 so that you can add in any order, and find its value.'",
+      "lookFor": "No: 12 − 20 = −8 and 20 − 12 = 8. Subtraction is not commutative. 12 + (−20) + 8 = (12 + 8) + (−20) = 0.",
+      "ifNotYet": "Work both subtractions on the number line to see they land in different places. Then rewrite with + and the opposite, and use tiles to show the order doesn't matter for addition. Try again in a few days.",
+      "standards": ["7.NS.A.1.d"],
+      "milestone": "All checks right on one day, each step named or explained."
+    },
+    {
+      "id": "g7-m03-l06-c3",
+      "prompt": "Write −3/4 + 5 − 1/4 and 4.75 − 8 + 0.25 − 2. Say: 'Find each value. Show me how you grouped the numbers.'",
+      "lookFor": "(−3/4 + (−1/4)) + 5 = −1 + 5 = 4, and (4.75 + 0.25) + (−8 + (−2)) = 5 + (−10) = −5. Your child groups the parts that make whole numbers first.",
+      "ifNotYet": "Ask 'Which two numbers make a whole number together?' and draw a loop around them. Do one fraction and one decimal problem a day for a week.",
+      "standards": ["7.NS.A.1.d", "MP7"],
+      "milestone": "All checks right on one day, each step named or explained."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m03-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Using properties to add and subtract",
+        "instructions_parent": "Your child finds each value the easiest way they can, using the work space to regroup, and says which numbers they grouped.",
+        "items": [
+          {"type": "problem", "text": "**−9 + 14 + 9**", "answer": "box", "box_width": 1.4, "work": 0.55},
+          {"type": "problem", "text": "Bilal finds 3.60 dollars in a coat pocket, spends 5 dollars on a sandwich, and gets 1.40 dollars back from a friend: 3.6 + (−5) + 1.4. What is Bilal's total change?", "answer": "box", "box_width": 1.4, "work": 0.55},
+          {"type": "problem", "text": "**−2/3 + 7 + (−1/3)**", "answer": "box", "box_width": 1.4, "work": 0.55},
+          {"type": "problem", "text": "**18 − 25 + 12**", "answer": "box", "box_width": 1.4, "work": 0.55},
+          {"type": "problem", "text": "In a video game, Aiyana loses 45 points, gains 17, wins back 45 and then loses 17: −45 + 17 + 45 − 17. What is the total?", "answer": "box", "box_width": 1.4, "work": 0.55},
+          {"type": "problem", "text": "The temperature changes +4.75, −8, +0.25 and −2 degrees over one afternoon: 4.75 − 8 + 0.25 − 2. What is the total change?", "answer": "box", "box_width": 1.4, "work": 0.55},
+          {"type": "problem", "text": "**−1 1/2 + 3 3/4 − 2 1/2**", "answer": "box", "box_width": 1.4, "work": 0.55},
+          {"type": "problem", "text": "**38 − 49 + 62 − 51**", "answer": "box", "box_width": 1.4, "work": 0.55},
+          {"type": "problem", "text": "True or false: 10 − 4 = 4 − 10. Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A day at Aiyana's family bakery: sales of 120 dollars, a refund of 35 dollars, sales of 80 dollars and supplies costing 65 dollars. Write a sum with signed numbers and find the total.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "First change subtraction to adding the opposite. Then you can move and group the numbers to find opposites and friendly totals.", "show": [{"text": "−8 + 13 + 8 = (−8 + 8) + 13 = 13"}]},
+      {
+        "type": "choose",
+        "say": "What is negative 8 plus 13 plus 8? Look for opposites first.",
+        "options": [{"text": "−3"}, {"text": "29"}, {"text": "13"}, {"text": "3"}],
+        "answer": 2,
+        "hints": [
+          "Negative 8 and 8 are opposites. What do they add to?",
+          "Move the 8 next to the negative 8. Then 0 plus 13 is what?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which grouping makes 2.7 minus 5 plus 0.3 easy and gives the right value?",
+        "options": [
+          {"text": "(2.7 + 0.3) + (−5)"},
+          {"text": "2.7 − (5 + 0.3)"},
+          {"text": "(2.7 − 0.3) + 5"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Rewrite the problem as 2.7 + (−5) + 0.3 first. Which numbers stay positive and which stays negative?",
+          "2.7 and 0.3 are both added, and 5 is subtracted. Which grouping keeps every sign the same?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 25 minus 37 plus 75 minus 63?",
+        "options": [{"text": "−100"}, {"text": "200"}, {"text": "50"}, {"text": "0"}],
+        "answer": 3,
+        "hints": [
+          "Rewrite it as 25 + (−37) + 75 + (−63). Group the positives and group the negatives.",
+          "25 + 75 is 100. What is −37 + (−63)?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the expressions. Which ones have the same value as negative 12 plus 7?",
+        "bins": [{"text": "Same value as −12 + 7"}, {"text": "Different value"}],
+        "items": [
+          {"text": "7 + (−12)", "bin": 0},
+          {"text": "7 − 12", "bin": 0},
+          {"text": "−(12 − 7)", "bin": 0},
+          {"text": "12 − 7", "bin": 1},
+          {"text": "−12 − 7", "bin": 1},
+          {"text": "−7 + 12", "bin": 1}
+        ],
+        "hints": [
+          "−12 + 7 is negative 5. Work out each card and compare it to negative 5.",
+          "Switching the order of an addition keeps the value. Switching the order of a subtraction does not."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ana says 6 minus 9 is the same as 9 minus 6, because you can switch the numbers when you add. Is Ana right?",
+        "options": [
+          {"text": "Yes. Subtraction can be done in any order"},
+          {"text": "No. 6 − 9 = −3 and 9 − 6 = 3. You can switch only after rewriting it as 6 + (−9)"},
+          {"text": "Yes. Both are equal to 3"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Work out 6 − 9 and 9 − 6 on the number line. Do they land in the same place?",
+          "The commutative property is about adding. What do you need to do to a subtraction before you can switch the order?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is negative 3/4 plus 5 minus 1/4?",
+        "options": [{"text": "6"}, {"text": "−4"}, {"text": "4"}, {"text": "5 1/2"}],
+        "answer": 2,
+        "hints": [
+          "Rewrite it as −3/4 + 5 + (−1/4). Which two numbers make a whole number together?",
+          "−3/4 + (−1/4) is negative 1. What is negative 1 plus 5?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You reordered and grouped numbers to find opposites and friendly totals, and you explained why that is allowed.",
+        "offscreen": "Next time you add up a list of prices with a discount or a refund, look for numbers that make a whole dollar or cancel out before you add."
+      }
+    ]
+  }
+}

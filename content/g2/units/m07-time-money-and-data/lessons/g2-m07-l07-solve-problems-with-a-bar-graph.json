@@ -1,0 +1,172 @@
+{
+  "id": "g2-m07-l07",
+  "order": 7,
+  "title": "Solve problems with a bar graph",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.MD.D.10", "MP2"],
+  "objective": "Your child reads a bar graph with up to four categories and a scale that counts by ones, and uses it to solve put-together problems (how many in two bars together, or in all), take-apart problems (the total is known and one bar is missing) and compare problems (how many more or fewer). They write an equation with a ? for each problem and explain which bars they used.",
+  "objectiveChild": "I can use a bar graph to solve put-together, take-apart and compare problems.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The bar graphs your child made in lesson 6",
+    "Graph paper or paper with a grid drawn on it",
+    "Crayons",
+    "About 30 round cereal pieces or dried beans",
+    "A ruler or a strip of paper to line up the tops of bars",
+    "Index cards",
+    "About 48 blocks in two colors, or squares to color on grid paper",
+    "A die",
+    "Sticky notes",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "put together", "meaning": "Join groups to find how many in all. Usually you add."},
+    {"word": "take apart", "meaning": "You know the total and one part, and you find the other part."},
+    {"word": "compare", "meaning": "Find how many more or how many fewer one group has than another."},
+    {"word": "difference", "meaning": "How much bigger one number is than another."}
+  ],
+  "prerequisites": ["g2-m07-l06", "g2-m01-l05"],
+  "checks": [
+    {
+      "id": "g2-m07-l07-c1",
+      "prompt": "Draw a bar graph titled 'Our Favorite Games': tag 7, cards 4, puzzles 9, ball 6. Say: 'How many more children chose puzzles than cards? Write an equation.'",
+      "lookFor": "5, with 9 - 4 = ? or 4 + ? = 9, found by lining up the tops of the two bars or counting up from 4.",
+      "ifNotYet": "Play Line Up the Tops (in this lesson's hands-on activities) for a few days, then ask again with a new graph.",
+      "standards": ["2.MD.D.10"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g2-m07-l07-c2",
+      "prompt": "Using the same graph, say: 'How many children chose tag or ball? How many children answered in all?'",
+      "lookFor": "13 (7 + 6), and 26 in all (7 + 4 + 9 + 6), for example by making tens: 4 + 6 and 7 + 9.",
+      "ifNotYet": "Write the number at the top of each bar before adding, and practice adding three and four numbers for a few days.",
+      "standards": ["2.MD.D.10"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g2-m07-l07-c3",
+      "prompt": "Draw a bar graph with only two bars: red 8 and blue with no bar drawn. Say: '15 children answered. Only red and blue were chosen. How tall should the blue bar be?'",
+      "lookFor": "7, from 8 + ? = 15 or 15 - 8 = ?, and your child draws the blue bar to 7.",
+      "ifNotYet": "Act it out with 15 blocks: put 8 in the red pile and the rest in the blue pile, then count the blue pile. Try a new total on a new day.",
+      "standards": ["2.MD.D.10"],
+      "milestone": "3 of 3 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m07-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Solve problems with a bar graph",
+        "instructions_parent": "Read each problem aloud. In each box your child writes an equation with a ? and the answer, like 8 + 5 = ?, 13.",
+        "items": [
+          {"type": "info", "visual": {"kind": "bar-graph", "labels": ["Aiko", "Femi", "Rosa", "Dmitri"], "values": [8, 12, 5, 10], "max": 12, "step": 1, "title": "Books We Read"}},
+          {"type": "problem", "text": "How many books did Femi read?", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "How many books did Aiko and Rosa read together?", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "How many more books did Femi read than Aiko?", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "How many fewer books did Rosa read than Dmitri?", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "Who read 3 more books than Rosa?", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "How many books did all four read in all?", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "Next month, Rosa wants to read as many as Femi did this month. How many more books is that than Rosa read this month?", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "A second graph shows 20 books read by two children. Wren read 11. How many did the other child read?", "answer": "box", "box_width": 2.0}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A bar graph can answer questions. Put bars together to find how many in all. Line up the tops to compare.", "show": [{"text": "Put together: add the bars"}, {"text": "Compare: how many more?"}]},
+      {
+        "type": "equation",
+        "say": "The bar graph shows 7 children chose tag and 8 chose hide-and-seek. How many children chose tag or hide-and-seek?",
+        "a": 7,
+        "b": 8,
+        "op": "+",
+        "options": [1, 15, 16],
+        "answer": 15,
+        "hints": [
+          "Both groups count, so put the two bars together. Add or subtract?",
+          "Make a ten: 7 needs 3 from the 8. What is left of the 8?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "The soccer bar stops at 12 and the swimming bar stops at 5. How many more children chose soccer than swimming?",
+        "a": 12,
+        "b": 5,
+        "op": "-",
+        "options": [7, 8, 17],
+        "answer": 7,
+        "hints": [
+          "Line up the top of the swimming bar with the soccer bar. How much of the soccer bar sticks up above it?",
+          "Count up from 5 to 10, then from 10 to 12. Put the jumps together."
+        ],
+        "praise": "You found the difference between the bars. That's comparing."
+      },
+      {
+        "type": "equation",
+        "say": "16 children chose a fruit. The apple bar stops at 9. The only other bar is pears. How tall is the pear bar?",
+        "a": 9,
+        "b": 7,
+        "op": "+",
+        "unknown": "b",
+        "options": [6, 7, 25],
+        "answer": 7,
+        "hints": [
+          "All the answers together make 16. The apple bar is one part. What goes with 9 to make 16?",
+          "Count up from 9 to 10, then from 10 to 16. Put the jumps together."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "The weather graph shows 14 sunny days and 6 rainy days. How many fewer rainy days were there than sunny days?",
+        "a": 14,
+        "b": 6,
+        "op": "-",
+        "options": [8, 9, 20],
+        "answer": 8,
+        "hints": [
+          "Fewer means compare. Which bar is shorter, and by how much?",
+          "Count up from 6 to 10, then from 10 to 14. Put the jumps together."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A bar graph shows red 6, blue 9, green 4 and yellow 9. Which two colors have the same number?",
+        "options": [{"text": "blue and yellow"}, {"text": "red and green"}, {"text": "red and yellow"}],
+        "answer": 0,
+        "hints": [
+          "Bars with the same number stop at the same height.",
+          "Find the number that comes up twice in the list."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A bar graph shows cats 5, dogs 8 and fish 3. Which question has the answer 3?",
+        "options": [{"text": "How many cats and fish together?"}, {"text": "How many more dogs than cats?"}, {"text": "How many pets in all?"}],
+        "answer": 1,
+        "hints": [
+          "Work out the answer to each question, one at a time.",
+          "For more than, compare two bars. From 5 up to 8 is how many?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A bar graph shows apples 6, pears 4, plums 3 and peaches 7. How many pieces of fruit in all?",
+        "options": [{"numeral": 19}, {"numeral": 21}, {"numeral": 20}],
+        "answer": 2,
+        "hints": [
+          "Add all four bars. Look for two bars that make 10.",
+          "6 and 4 make 10. Which two other bars make 10? Then add the tens."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You solved problems with bar graphs: putting together, taking apart and comparing.",
+        "offscreen": "Make a bar graph of the toys on one shelf, sorted into up to four kinds. Ask your grown-up a how-many-more question about it."
+      }
+    ]
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "id": "g8-s02-l03",
+  "order": 3,
+  "title": "The case for moving plates",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-ESS2-3"],
+  "objective": "Your child acts as the jury on whether continents move. They weigh coastlines, fossils, rocks and signs of ice, build a paper seafloor that spreads from a crack, and use the ages of real seafloor to work out how fast the Atlantic is opening.",
+  "objectiveChild": "I can use fossils, rocks and the seafloor to argue that Earth's plates have moved, and work out how fast.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A world map or globe to trace",
+    "Thin paper, scissors and tape",
+    "Two books of the same height",
+    "Markers in 4 colors",
+    "A ruler and a calculator",
+    "An old newspaper page",
+    "Slips of paper, a coin and a timer"
+  ],
+  "vocabulary": [
+    { "word": "plate", "meaning": "One of the huge slabs that make up Earth's outer shell. Each carries land, seafloor or both." },
+    { "word": "mid-ocean ridge", "meaning": "A long underwater mountain range where new seafloor is made." },
+    { "word": "seafloor spreading", "meaning": "New rock forming at a ridge and moving away on both sides." },
+    { "word": "trench", "meaning": "A deep valley in the seafloor where one plate dives under another." },
+    { "word": "evidence", "meaning": "Something seen or measured that helps show whether an idea is true." }
+  ],
+  "prerequisites": ["g8-s02-l02"],
+  "checks": [
+    {
+      "id": "g8-s02-l03-c1",
+      "prompt": "Say: 'A friend says the coastlines fitting is just luck. Give them two more kinds of evidence, and tell them which one you find strongest.'",
+      "lookFor": "Two others, such as fossils of Mesosaurus on both sides, matching rocks, glacier scratches in hot places, or seafloor that gets older away from the ridge, with a reason for the choice.",
+      "ifNotYet": "Do the newspaper tear again and match the lines of print. Then name one real clue a day and ask what it shows and what it leaves open.",
+      "standards": ["MS-ESS2-3"],
+      "milestone": "Uses several kinds of evidence to argue that plates have moved."
+    },
+    {
+      "id": "g8-s02-l03-c2",
+      "prompt": "Show: 40 km from the ridge, 2 million years old; 80 km, 4 million; 200 km, 10 million. Say: 'What is this seafloor doing, and how fast?'",
+      "lookFor": "It is moving away from the ridge at 20 km in a million years, which is 2 centimeters a year.",
+      "ifNotYet": "Pull the paper seafloor and write ages on the stripes. Then work out one speed together, changing kilometers to centimeters step by step.",
+      "standards": ["MS-ESS2-3"],
+      "milestone": "Uses several kinds of evidence to argue that plates have moved."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-s02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The case for moving plates",
+        "instructions_parent": "The paper models stay away until your child wants to check. A calculator is fine for 5. In 8, look for a reason as well as an answer.",
+        "items": [
+          { "type": "problem", "text": "What is a tectonic plate?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name three kinds of evidence that Africa and South America were once joined.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Where in the Atlantic is the seafloor youngest? Why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw the seafloor on both sides of a ridge. Use four stripes on each side to show how its age changes, and label the oldest and the youngest.", "answer": "space", "space": 1.7 },
+          { "type": "problem", "text": "A stretch of seafloor 300 kilometers from a ridge is 10 million years old. How many centimeters a year has it moved?", "answer": "box", "work": 0.8 },
+          { "type": "problem", "text": "Why did many geologists reject Wegener's idea, even though some of his evidence was good?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Rafael says, \"The oldest rock on the continents is about 4 billion years old, so the oldest seafloor must be too.\" The oldest large areas of seafloor are less than 200 million years old. Explain why.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Fossils of the same land snail are found on two islands 800 kilometers apart. Does this prove the islands were once joined? What else would you want to know?", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Africa and South America look like two pieces of a puzzle. Let's go through the case again.", "show": [{ "text": "Africa" }, { "text": "South America" }] },
+      {
+        "type": "choose",
+        "say": "Where is the youngest seafloor in the Atlantic?",
+        "options": [{ "text": "along the coast of Africa" }, { "text": "along the coast of Brazil" }, { "text": "at the ridge in the middle" }],
+        "answer": 2,
+        "hints": ["Where did new paper come up in your model?", "New rock wells up in the crack and then moves away."]
+      },
+      {
+        "type": "sort",
+        "say": "Is this evidence that the continents moved?",
+        "bins": [{ "text": "Yes, it helps the case" }, { "text": "No, it doesn't help" }],
+        "items": [
+          { "text": "the same reptile fossils on two continents", "bin": 0 },
+          { "text": "both continents have rivers", "bin": 1 },
+          { "text": "bands of rock that line up across an ocean", "bin": 0 },
+          { "text": "both continents have mountains", "bin": 1 }
+        ],
+        "hints": ["Would you expect to see it even if they had never been joined?", "Every continent has rivers and mountains. Matching details are what count."]
+      },
+      {
+        "type": "choose",
+        "say": "Seafloor 50 kilometers from a ridge is 5 million years old. How fast is it moving?",
+        "options": [{ "text": "1 centimeter a year" }, { "text": "10 centimeters a year" }, { "text": "1 meter a year" }],
+        "answer": 0,
+        "hints": ["How many kilometers does it move in one million years?", "10 kilometers is 1,000,000 centimeters. Share that over 1,000,000 years."]
+      },
+      {
+        "type": "choose",
+        "say": "Why did geologists in the 1920s doubt Wegener?",
+        "options": [{ "text": "The coastlines don't fit at all" }, { "text": "He couldn't say what moved the continents" }, { "text": "No fossils had been found yet" }],
+        "answer": 1,
+        "hints": ["He had fossils, rocks and coastlines. What was missing?", "They asked how a continent could push through solid rock."]
+      },
+      {
+        "type": "order",
+        "say": "Order the seafloor from youngest to oldest.",
+        "items": [{ "text": "in the crack of the ridge" }, { "text": "100 kilometers from the ridge" }, { "text": "800 kilometers from the ridge" }, { "text": "right beside the continent" }],
+        "hints": ["Where is new floor made?", "The farther it has traveled from the ridge, the older it is."]
+      },
+      {
+        "type": "choose",
+        "say": "If new seafloor is always being made, why doesn't Earth get bigger?",
+        "options": [{ "text": "Old seafloor sinks back in at trenches" }, { "text": "The new rock is very light" }, { "text": "The ocean squeezes it flat" }],
+        "answer": 0,
+        "hints": ["Where does the old floor go?", "In some places, one plate dives under another."]
+      },
+      { "type": "done", "say": "The jury has heard the evidence. So have you.", "offscreen": "Cut a strip of paper 2.5 centimeters long. That is one year of the Atlantic." }
+    ]
+  }
+}

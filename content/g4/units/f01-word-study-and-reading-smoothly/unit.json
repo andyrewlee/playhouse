@@ -1,0 +1,111 @@
+{
+  "id": "g4-f01",
+  "number": 20,
+  "title": "Word study and reading smoothly",
+  "theme": "Reading unfamiliar long words with syllable types, roots and affixes, checking and rereading, reading with a purpose, and reading prose and poetry aloud smoothly",
+  "lessons": ["g4-f01-l01", "g4-f01-l02", "g4-f01-l03", "g4-f01-l04", "g4-f01-l05", "g4-f01-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g4-f01-check-01",
+      "prompt": "Write in a column: tremble, vacant, cartwheel, entertain, hibernate. 'Read each word and draw lines between its syllables.'",
+      "lookFor": "All five read correctly and split as trem | ble, va | cant, cart | wheel, en | ter | tain, hi | ber | nate. Your child may try a vowel two ways before landing on the real word.",
+      "ifNotYet": "Revisit g4-f01-l01. Play Syllable type bingo and sort five syllable cards a day onto the six plates, about 5 minutes on most days for a week, then redo this standard's items on a new day.",
+      "standards": ["RF.4.3.a"],
+      "milestone": "Secure: all three items for this standard right without a hint. Developing: two right, or right after a hint. Not yet: one or none right.",
+      "lessons": ["g4-f01-l01"]
+    },
+    {
+      "id": "g4-f01-check-02",
+      "prompt": "Show the passage Hummingbirds (in check.md). Say: 'Read to find out: how can a hummingbird stay in one place in the air?' After your child reads, ask for the answer and the proof.",
+      "lookFor": "Your child answers that the hummingbird hovers by moving its wings back and forth in a sideways figure eight, which lifts it on the way forward and on the way back, and points to the sentences that say so.",
+      "ifNotYet": "Revisit g4-f01-l05. Before each nonfiction reading for a week, write a purpose question on a sticky note together and stop after each paragraph to ask whether it helped, then redo this standard's items on a new day.",
+      "standards": ["RF.4.4.a"],
+      "milestone": "Secure: both items for this standard right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-f01-l05"]
+    },
+    {
+      "id": "g4-f01-check-03",
+      "prompt": "Write and have your child read: 'The nurse put a bandage on the wound.' 'The kitten wound the yarn around the chair.' 'There was a tear in the old map.' 'The tour guide will lead the group.' Then ask: 'How did you know how to say wound and tear?'",
+      "lookFor": "Each word said the right way: wound rhyming with spooned, then with round; tear rhyming with bear; lead rhyming with seed. Your child explains that the rest of the sentence showed which word it was.",
+      "ifNotYet": "Revisit g4-f01-l04. Play Two-way word charades and read one pair of two-way words a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.4.4.c"],
+      "milestone": "Secure: both items for this standard right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-f01-l04"]
+    },
+    {
+      "id": "g4-f01-check-04",
+      "prompt": "After the purpose question, your child reads Hummingbirds aloud twice, the second time to you, as if reading it on the radio.",
+      "lookFor": "On the second reading: almost every word right, at a talking pace, in phrases, with pauses at commas and periods and a voice that shows interest in the facts.",
+      "ifNotYet": "Revisit g4-f01-l06. Do echo reading with one paragraph a day: you read, your child copies your phrasing, then reads it alone. Practice for a week, then redo this standard's items on a new day.",
+      "standards": ["RF.4.4.b"],
+      "milestone": "Secure: both items for this standard right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-f01-l06"]
+    },
+    {
+      "id": "g4-f01-check-05",
+      "prompt": "Write in a column: export, disrupt, instructor, inspection, attraction, telegraph. 'Read each word. Then draw a box around a root.'",
+      "lookFor": "All six read correctly, with port, rupt, struct, spect, tract and tele or graph boxed. Each root is read as one chunk.",
+      "ifNotYet": "Revisit g4-f01-l02. Play Root family go fish with two families a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.4.3.a"],
+      "milestone": "Secure: all three items for this standard right without a hint. Developing: two right, or right after a hint. Not yet: one or none right.",
+      "lessons": ["g4-f01-l02"]
+    },
+    {
+      "id": "g4-f01-check-06",
+      "prompt": "Read this sentence from Hummingbirds aloud with one word wrong while your child follows along: 'They can fly forward, up, down and even backpack.' Ask: 'Did that make sense? Fix it.' Then ask: 'Was there a part of the passage you went back and reread? Why?'",
+      "lookFor": "Your child catches backpack, looks at the letters and fixes it to backward. Your child names a place they reread, or explains that they would go back when a part stops making sense.",
+      "ifNotYet": "Revisit g4-f01-l04 and g4-f01-l05. Play Catch me if you can with a chapter book for about a week, and ask what each section was about before going on, then redo this standard's items on a new day.",
+      "standards": ["RF.4.4.c"],
+      "milestone": "Secure: both items for this standard right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-f01-l04", "g4-f01-l05"]
+    },
+    {
+      "id": "g4-f01-check-07",
+      "prompt": "Write: 'The musician gave an unforgettable performance at the international festival.' 'Read this sentence to me.'",
+      "lookFor": "Read smoothly and correctly, with musician, unforgettable, performance and international read the first time or after a quick self-correction.",
+      "ifNotYet": "Revisit g4-f01-l03. Play Long word relay with three new words a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.4.3.a"],
+      "milestone": "Secure: all three items for this standard right without a hint. Developing: two right, or right after a hint. Not yet: one or none right.",
+      "lessons": ["g4-f01-l03"]
+    },
+    {
+      "id": "g4-f01-check-08",
+      "prompt": "Show the poem Snow Day (in check.md). Your child reads it once quietly, then aloud to you twice.",
+      "lookFor": "On the last reading: accurate, with the poem's rhythm, carrying on where a sentence runs to the next line (after night, and after head), excited in the second stanza and slower and tired at the end.",
+      "ifNotYet": "Revisit g4-f01-l06. Read one stanza of The Thunderstorm a day as echo reading, drawing arrows where sentences run on, for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.4.4.b"],
+      "milestone": "Secure: both items for this standard right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-f01-l06"]
+    },
+    {
+      "id": "g4-f01-check-09",
+      "prompt": "After reading Snow Day, ask: 'What is the poem about? How does the speaker feel in each stanza, and which words show it?'",
+      "lookFor": "Your child says it is about waking to snow, playing outside all day and coming home tired. The speaker is amazed at the quiet, white world, then excited (No school today! race away), then tired and happy (cheeks are red, tired and slow).",
+      "ifNotYet": "Revisit g4-f01-l06. After every reading for a week, ask for a two-sentence retell and one feeling word with proof before anything else, then redo this standard's items on a new day.",
+      "standards": ["RF.4.4.a"],
+      "milestone": "Secure: both items for this standard right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-f01-l06"]
+    },
+    {
+      "id": "g4-f01-check-m1",
+      "prompt": "Write: 'The extraordinary acrobat leaped across the trampoline, and the audience went wild!' Your child reads it once to work out the words, then a second time with expression, as if telling a friend.",
+      "lookFor": "Extraordinary, acrobat, trampoline and audience read correctly part by part the first time, and the second reading is smooth and excited, rising to the exclamation point.",
+      "ifNotYet": "Revisit g4-f01-l03 and g4-f01-l06. Each day, write one sentence with a long word. Your child breaks the word apart, then reads the whole sentence twice: once to get it right and once with feeling. Play for about a week, then try the mixed item again on a new day.",
+      "standards": ["RF.4.3.a", "RF.4.4.b"],
+      "lessons": ["g4-f01-l03", "g4-f01-l06"]
+    },
+    {
+      "id": "g4-f01-check-m2",
+      "prompt": "Point to constructs in Hummingbirds. 'Read this word and its sentence. What root do you see, and what does it tell you the mother bird does? Then answer: what is the nest made of, and why does it need to stretch?'",
+      "lookFor": "Your child reads constructs correctly, names the root struct (build), and says the mother builds the nest. The nest is made of soft bits of plants held together with spider silk, which stretches so the nest can grow as the chicks grow, with the sentences as proof.",
+      "ifNotYet": "Revisit g4-f01-l02 and g4-f01-l05. In each nonfiction reading for a week, find one word with a root you know, read it, and use it to answer a question about that part. Then try the mixed item again on a new day.",
+      "standards": ["RF.4.3.a", "RF.4.4.a"],
+      "lessons": ["g4-f01-l02", "g4-f01-l05"]
+    }
+  ]
+}

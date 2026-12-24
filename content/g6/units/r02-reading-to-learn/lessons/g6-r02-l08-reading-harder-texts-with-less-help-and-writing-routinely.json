@@ -1,0 +1,171 @@
+{
+  "id": "g6-r02-l08",
+  "order": 8,
+  "title": "Reading harder texts with less help, and writing routinely",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.6.10", "RI.6.10", "W.6.10"],
+  "objective": "Your child reads a short story and a personal essay from the grades 6 to 8 range, names what makes each complex (words and sentences, meaning and structure, reader and task), and uses a scaffold ladder to take the least help that lets them understand, proving it by inferring what each text never says outright. They plan a year of reading across stories, plays, poems and literary nonfiction, log the help each text needed, and set up a writing routine of one-sitting pieces in several subjects and an extended personal essay built over weeks with research, reflection and revision.",
+  "objectiveChild": "I can read hard stories, poems and true essays with just the help I need, show I understood what they never say outright, and write both quick pieces and long ones I research and revise.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The texts The Second Chair and Learning the Dark in this lesson, printed or copied",
+    "An index card for the scaffold ladder",
+    "A reading log sheet",
+    "A notebook to use as a writer's notebook",
+    "A three-week calendar page",
+    "Highlighters in two colors",
+    "A timer",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "text complexity", "meaning": "How demanding a text is, because of its words and sentences, how its meaning is hidden or built, and what the reader needs to know and do."},
+    {"word": "scaffold", "meaning": "Temporary help that lets a reader handle a text they couldn't yet read alone, taken away as they grow."},
+    {"word": "literary nonfiction", "meaning": "True writing that uses the tools of stories, such as scenes, dialogue and figurative language: memoirs, biographies, personal essays and speeches."},
+    {"word": "personal essay", "meaning": "A short true piece in which a writer thinks through an experience and what it means."},
+    {"word": "infer", "meaning": "To work out something the text doesn't say outright, using its details as evidence."},
+    {"word": "extended", "meaning": "Spread over a longer time, with sessions for research, reflection and revision."}
+  ],
+  "prerequisites": ["g6-r02-l07", "g6-r01-l04"],
+  "checks": [
+    {
+      "id": "g6-r02-l08-c1",
+      "prompt": "Your child chooses a novel, play or poetry collection from home that they haven't read and that looks hard. They read for 25 minutes starting on rung 1, then tell you the rung they ended on and one thing the text never says outright, with a quote as evidence.",
+      "lookFor": "A low rung for the text's difficulty, a sound inference about a character, feeling or theme, and an exact quote that supports it.",
+      "ifNotYet": "Read the first chapter on rung 4 or 5 together, then have your child read the next chapter one rung lower. Keep the Rung column going every day this week.",
+      "standards": ["RL.6.10"],
+      "milestone": "Reads literature in the grades 6 to 8 range proficiently, taking help only as needed at the high end."
+    },
+    {
+      "id": "g6-r02-l08-c2",
+      "prompt": "Your child reads a chapter of a memoir or biography, or a personal essay or speech, then explains its central idea and one thing the author suggests without stating it.",
+      "lookFor": "An accurate central idea in their own words, an inference with evidence, and a named rung.",
+      "ifNotYet": "Have your child chunk the text (rung 4), writing a one-line gist for each section before saying the central idea.",
+      "standards": ["RI.6.10"],
+      "milestone": "Reads literary nonfiction in the grades 6 to 8 range proficiently, taking help only as needed at the high end."
+    },
+    {
+      "id": "g6-r02-l08-c3",
+      "prompt": "Ask: 'Show me your writer's notebook and calendar from the last three weeks. Which pieces did you write in one sitting, and in which subjects? What did you do in the research, reflection and revision sessions of your extended piece? Who is each piece for?'",
+      "lookFor": "Several quick pieces across at least two subjects, an extended piece with a research step, a reflection, a real revision after feedback, and a reader and purpose for each.",
+      "ifNotYet": "Plan the next three weeks together with one small job per session, and sit with your child for the feedback and revision sessions.",
+      "standards": ["W.6.10"],
+      "milestone": "Writes routinely over extended and short time frames for a range of tasks, purposes and audiences."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-r02-l08.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Reading harder texts with less help, and writing routinely",
+        "instructions_parent": "Your child rereads both texts on their own, starting on rung 1 of the scaffold ladder, then writes the answers on the lines. Ask them to quote the texts where they can.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Rate each text from 1 to 10 after reading. Which of the three kinds of complexity made each one hard? Give an example from each text.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Mara says she quit \"because of the hours.\" What is the rest of the truth? Quote two details that support your answer.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "What does the comparison \"the way footprints soften in sand after a tide\" tell you about Mara and the cello?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why doesn't Mara take the bow at the end? What does \"Play it again\" show about how she has changed?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "In Learning the Dark, why does the author's aunt hand over a red flashlight? Use the essay's explanation.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What is the central idea of the essay's last paragraph? How does it go beyond stars?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Kai reads the first page of a hard biography and loses the meaning twice. Which rung should Kai try next, and why not jump to rung 6?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Write one log line for something you read this week.", "answer": "none", "visual": {"kind": "table", "rows": [["Date", "Title", "Kind", "Minutes", "Rung", "What it never says outright"], ["", "", "", "", "", ""]]}},
+          {"type": "problem", "text": "Sort these into quick (one sitting or a day or two) and extended (weeks, with research, reflection and revision): a lab observation of ice melting; a personal essay about a family move, built from interviews; a paragraph answering a history question; a speech for a club, revised after a practice run.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Plan your extended personal essay: the reader, the purpose, one research step, one reflection question and when you will revise.", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read The Second Chair and Learning the Dark before this game. Your child names what makes a text complex, chooses the right rung of the scaffold ladder, infers what the story never says, finds the essay's central idea and sorts writing by its time frame.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A text can be hard because of its words and sentences, because of how its meaning is hidden or built, or because of what the reader needs to know. Good readers take the least help that works.",
+        "show": {"text": "Rung 1: alone. Rung 6: together. Start low."}
+      },
+      {
+        "type": "choose",
+        "say": "The Second Chair has short, everyday words. Why can it still be hard?",
+        "options": [
+          {"text": "Its meaning is hidden in what Mara feels but never says."},
+          {"text": "It is full of rare music words."},
+          {"text": "It has very long sentences on every line."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Did the words slow you down, or was it something else?",
+          "Does the story ever tell you outright why Mara quit?"
+        ],
+        "praise": "Yes. The hardest part of a story is often what it leaves unsaid."
+      },
+      {
+        "type": "choose",
+        "say": "Mara says she quit because of the hours. What is the rest of the truth the story suggests?",
+        "options": [
+          {"text": "She was afraid of the hard climb, and maybe of playing it in front of people."},
+          {"text": "Her brother wanted the cello."},
+          {"text": "The cello was broken."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Find the line about the kind of true that is easiest to say out loud.",
+          "What does the story say the long climb always did to her hands?"
+        ],
+        "praise": "Right. You used two details to infer what Mara never admits."
+      },
+      {
+        "type": "choose",
+        "say": "Kai is reading a hard biography and loses the meaning twice on the first page. What should Kai try next?",
+        "options": [
+          {"text": "Ask a grown-up to read the whole book aloud."},
+          {"text": "Move up one rung: read the first and last paragraphs, predict, then try again."},
+          {"text": "Give up on the book."}
+        ],
+        "answer": 1,
+        "hints": [
+          "The ladder says to take the least help that works.",
+          "Which choice is only one rung up from reading alone?"
+        ],
+        "praise": "Yes. One rung at a time keeps most of the work in Kai's hands."
+      },
+      {
+        "type": "choose",
+        "say": "What is the central idea of Learning the Dark?",
+        "options": [
+          {"text": "City lights are bright."},
+          {"text": "Some things can only be seen or understood if you give them time."},
+          {"text": "Astronomers use red flashlights."}
+        ],
+        "answer": 1,
+        "hints": [
+          "A central idea covers the whole essay, not one fact.",
+          "Reread the last paragraph. What is the author really talking about?"
+        ],
+        "praise": "Right. The stars are the example; patience is the idea."
+      },
+      {
+        "type": "sort",
+        "say": "Is each writing job quick or extended?",
+        "bins": [{"text": "Quick: one sitting or a day or two"}, {"text": "Extended: weeks, with research and revision"}],
+        "items": [
+          {"text": "A lab observation of ice melting", "bin": 0},
+          {"text": "A paragraph answering a history question", "bin": 0},
+          {"text": "A personal essay about a family move, built from interviews", "bin": 1},
+          {"text": "A speech for a club, revised after a practice run", "bin": 1}
+        ],
+        "hints": [
+          "Does the job need interviews, research or a practice run first?",
+          "The essay needs interviews and the speech needs a practice run. What about the other two?"
+        ],
+        "praise": "Good sorting. A writing routine needs both kinds every week."
+      },
+      {
+        "type": "done",
+        "say": "You matched the help to the text and planned your writing!",
+        "offscreen": "Choose a hard book for this week. Start on rung 1 and write down the rung you end on in your log."
+      }
+    ]
+  }
+}

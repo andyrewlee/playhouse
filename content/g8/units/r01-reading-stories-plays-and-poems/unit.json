@@ -1,0 +1,290 @@
+{
+  "id": "g8-r01",
+  "number": 30,
+  "title": "Reading stories, plays and poems",
+  "theme": "Citing the evidence that most strongly supports an analysis of what a story says outright and what it suggests, how a theme develops through setting, characters and plot and objective summaries, how lines of dialogue and events move the action, reveal character and lead to decisions, connotation, tone, analogies and allusions to older stories, comparing the structures of a story told in notes and a circular poem, how dramatic irony creates humor and suspense and how faithfully a filmed production follows its script, and how a modern story borrows a Greek myth and makes it new.",
+  "lessons": [
+    "g8-r01-l01",
+    "g8-r01-l02",
+    "g8-r01-l03",
+    "g8-r01-l04",
+    "g8-r01-l05",
+    "g8-r01-l06",
+    "g8-r01-l07"
+  ],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g8-r01-check-01",
+      "prompt": "Read The Blue Moon together. Ask: 'The story never says outright why the diner is for sale. What is your inference, and which single piece of evidence most strongly supports it? Why is it stronger than the others?'",
+      "lookFor": "Customers stopped coming after the new interstate opened. Strongest: \"not since the new interstate opened twenty miles north. Some days her grandfather counted eleven\" (paragraph 1), because it names the cause and shows how few cars come. Your child explains why the FOR SALE sign or \"Last snow we'll see from this window\" (paragraph 2) is weaker: they show the family is leaving, not why.",
+      "ifNotYet": "Revisit g8-r01-l01. After each chapter you read together this week, ask for one inference and three pieces of evidence, rank them from weaker to stronger and defend the top pick. Then redo this standard's items on a new day.",
+      "standards": [
+        "RL.8.1"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r01-l01",
+        "g8-r01-l03"
+      ]
+    },
+    {
+      "id": "g8-r01-check-02",
+      "prompt": "Ask: 'What does the bus driver's arrival and speech in paragraph 5 do for the story, and what does Grandma Ruth's reply, \"Don't let the snow in,\" reveal about her?'",
+      "lookFor": "The driver's speech moves the action forward: it brings thirty-eight people to the diner, creates the problem of feeding them with one pot and tells us the motel turned them away, which sets up Vance. Ruth's reply reveals that she says yes at once, without a speech, as if welcoming strangers is obvious, and with dry humor.",
+      "ifNotYet": "Revisit g8-r01-l03. Pause a show this week after an important line and ask 'What happens because of it? What does it show about the person who said it?' Then redo this standard's items on a new day.",
+      "standards": [
+        "RL.8.3"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r01-l03"
+      ]
+    },
+    {
+      "id": "g8-r01-check-03",
+      "prompt": "Ask: 'Grandma Ruth says, \"Then it's loaves and fishes in here tonight.\" What is she alluding to, and what does the allusion add?'",
+      "lookFor": "The Bible story in which Jesus feeds a crowd of thousands with five loaves of bread and two fish. It shows that a little food must feed a crowd, adds humor and a sense of wonder, and hints that the pot will stretch, which it does.",
+      "ifNotYet": "Revisit g8-r01-l04. Hunt for allusions in headlines, songs and shows this week, and for each one ask 'What story is behind it? What does it bring with it?' Then redo this standard's items on a new day.",
+      "standards": [
+        "RL.8.4"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r01-l04"
+      ]
+    },
+    {
+      "id": "g8-r01-check-04",
+      "prompt": "Ask: 'What is a theme of The Blue Moon? Show how it develops through the beginning, middle and end, and how the setting and characters help build it.'",
+      "lookFor": "A full-sentence theme, such as \"Generosity, even when you have little, can change other people.\" Beginning: with one pot and a struggling diner in a snowstorm, Ruth says \"Don't let the snow in.\" Middle: the travelers add food so the pot \"never seemed to get lower,\" and Ruth shares the anniversary pie (\"It still is. We're just sharing it\"). End: Vance, who refused the travelers, washes the dishes and offers breakfast for his guests, and the sign comes down.",
+      "ifNotYet": "Revisit g8-r01-l02. After each story or show this week, fill a theme table with setting, characters and plot for the beginning, middle and end. Then redo this standard's items on a new day.",
+      "standards": [
+        "RL.8.2"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r01-l02",
+        "g8-r01-l07"
+      ]
+    },
+    {
+      "id": "g8-r01-check-05",
+      "prompt": "Have your child read the myth Baucis and Philemon aloud. Ask: 'How does The Blue Moon draw on this myth? Name at least three things it borrows.'",
+      "lookFor": "Any three: an old, poor couple who welcome strangers that others turned away; neighbors who shut their doors (the thousand houses and the motel); food that never runs out (the wine bowl and the pot); a treasured thing offered to the guests (the goose and the anniversary pie); a guest whose true identity is revealed (the gods and Vance); a reward for the couple; the ending image of two trees growing from the same ground.",
+      "ifNotYet": "Revisit g8-r01-l07. Read a myth or fable together this week, find a movie or book that borrows it and fill the Kept column. Then redo this standard's items on a new day.",
+      "standards": [
+        "RL.8.9"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r01-l07"
+      ]
+    },
+    {
+      "id": "g8-r01-check-06",
+      "prompt": "Read Recipe for Storm Chili together. Ask: 'Compare how The Blue Moon and Recipe for Storm Chili are built. How does each structure add to its meaning or style?'",
+      "lookFor": "The story is a narrative in three parts, in time order, with scenes, dialogue and June's point of view, building to a surprise when the card reveals who the man was. The poem is built as a recipe: an ingredient list, short commands and a serving line, with no names and no suspense. The recipe shape makes generosity sound like a method anyone could follow, the style is short and witty, and \"Serves: everyone who comes in\" states the theme.",
+      "ifNotYet": "Revisit g8-r01-l05. Tell one family event this week as notes, as a recipe or list poem and as a paragraph, and ask 'What does each shape show best?' Then redo this standard's items on a new day.",
+      "standards": [
+        "RL.8.5"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r01-l05"
+      ]
+    },
+    {
+      "id": "g8-r01-check-07",
+      "prompt": "Ask your child to read Part 1 of The Blue Moon aloud.",
+      "lookFor": "Reads Part 1 on their own with help on no more than three words, pauses at the ends of sentences, and sets apart Hal's wistful line, Ruth's dry humor and the bus driver's urgent speech.",
+      "ifNotYet": "Revisit g8-r01-l01 and g8-r01-l04. Take turns reading paragraphs of a chapter book every day this week, then let your child read a whole page alone. Then redo this standard's items on a new day.",
+      "standards": [
+        "RL.8.10"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r01-l01",
+        "g8-r01-l04"
+      ]
+    },
+    {
+      "id": "g8-r01-check-08",
+      "prompt": "Ask: 'What does the story say outright about what the man in the gray coat does at two in the morning? Why does he do it? Give your inference and the strongest evidence, and say why it is the strongest.'",
+      "lookFor": "Said outright: June finds him \"at the kitchen sink, his sleeves rolled up, washing every bowl and every spoon\" (paragraph 18). Inference: he is ashamed of turning the travelers away and wants to make up for it. Strongest evidence: his card, \"You were right about the manners\" (paragraph 20), because it shows him admitting Hal was right. Looking down at his coffee (paragraph 16) is weaker, because it could mean many things.",
+      "ifNotYet": "Revisit g8-r01-l01. With a chapter you read together this week, ask one question the text answers outright and one it only suggests, and have your child defend the strongest evidence for each. Then redo this standard's items on a new day.",
+      "standards": [
+        "RL.8.1"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r01-l01",
+        "g8-r01-l03"
+      ]
+    },
+    {
+      "id": "g8-r01-check-09",
+      "prompt": "Ask: 'How does Grandpa Hal's conversation with the man in the gray coat move the story toward its ending? Cite the line that matters most.'",
+      "lookFor": "Hal, not knowing who the man is, tells Vance to his face how his refusal looks (\"Man's got a heart like a parking lot\") and answers his excuse with \"Reasons are what people have instead of manners\" (paragraph 17). That line provokes Vance's change: he washes the dishes, and his card repeats it (\"You were right about the manners\") and offers the breakfast deal that saves the diner.",
+      "ifNotYet": "Revisit g8-r01-l03. Draw a cause and effect chain for a scene in a book this week, starting from one line of dialogue. Then redo this standard's items on a new day.",
+      "standards": [
+        "RL.8.3"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r01-l03"
+      ]
+    },
+    {
+      "id": "g8-r01-check-10",
+      "prompt": "Ask: 'Reread the last paragraph. What does the simile about the two old trees mean, what tone does it create, and what might it allude to?'",
+      "lookFor": "After fifty years, Hal and Ruth are as joined as tree roots that grew in the same ground: inseparable and steady. The tone is tender, peaceful and quietly happy. It alludes to the end of the myth, when Baucis and Philemon become an oak and a linden growing side by side from the same ground.",
+      "ifNotYet": "Revisit g8-r01-l04. Read the last paragraph of a few stories or poems this week and ask 'What feeling do these words leave you with? Which words do it?' Then redo this standard's items on a new day.",
+      "standards": [
+        "RL.8.4"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r01-l04"
+      ]
+    },
+    {
+      "id": "g8-r01-check-11",
+      "prompt": "Ask: 'Summarize The Blue Moon in five or six sentences, with no opinions.'",
+      "lookFor": "The key events in order: in a snowstorm, an old couple's struggling diner takes in thirty-eight bus passengers turned away from the motel across the road; they share one pot of chili, which other travelers add to, and the couple's anniversary pie; a quiet man in a gray coat listens as Hal criticizes the motel's owner and later washes the dishes; in the morning his card shows he is Walter Vance, the owner; he promises to pay for his guests' breakfasts at the diner, and Hal takes down the FOR SALE sign. No opinion words such as kind, selfish or finally.",
+      "ifNotYet": "Revisit g8-r01-l02. Summarize a chapter each day this week in five sentences and hunt together for any word that judges. Then redo this standard's items on a new day.",
+      "standards": [
+        "RL.8.2"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r01-l02",
+        "g8-r01-l07"
+      ]
+    },
+    {
+      "id": "g8-r01-check-12",
+      "prompt": "Read the scene The Man in the Gray Coat together, with your child reading Hal. Ask: 'Why is Hal's line \"Man's got a heart like a parking lot\" funny to the audience?'",
+      "lookFor": "The audience knows from the opening phone call that the man in the booth is Vance, but Hal doesn't, so Hal insults Vance to his face while making friendly conversation. The gap between what the audience knows and what Hal knows is dramatic irony, and it turns an insult into a joke.",
+      "ifNotYet": "Revisit g8-r01-l06. While watching a show this week, ask 'What do we know that the character doesn't? Why does that make this funny?' Then redo this standard's items on a new day.",
+      "standards": [
+        "RL.8.6"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r01-l06"
+      ]
+    },
+    {
+      "id": "g8-r01-check-13",
+      "prompt": "Read the production notes together. Ask: 'Which of the Ridgeline Community Theater's choices are faithful to the script, and which change it? Judge two of them.'",
+      "lookFor": "Faithful: the phone call's words, and the pause on \"Walt,\" which follows the script's \"(a pause)\" and strengthens it. Changed: the added wind, the added wink and the cut of June's line. Two choices judged with reasons, such as: the tired voice keeps every word and is a good choice because it prepares the audience for Vance's change; cutting June's line loses a funny moment of irony, since Hal doesn't know the man he is talking to.",
+      "ifNotYet": "Revisit g8-r01-l06. Read a scene from a book or play this week, then watch a filmed version of it, and judge one choice for faithfulness and one for quality. Then redo this standard's items on a new day.",
+      "standards": [
+        "RL.8.7"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r01-l06"
+      ]
+    },
+    {
+      "id": "g8-r01-check-14",
+      "prompt": "Ask: 'What did the author of The Blue Moon change from the myth to make it new? Explain why one change matters.'",
+      "lookFor": "Any two changes, with one explained: there are no gods or magic, so the food stretches because the guests share; the disguised guest is not a god but the selfish neighbor himself; instead of a flood punishing the neighbor, the neighbor changes; the reward is a human business deal, not a temple; the trees are only a simile. For example, letting Vance change instead of being punished makes the theme about generosity changing people.",
+      "ifNotYet": "Revisit g8-r01-l07. Fill the Changed and Why columns for a movie or book that borrows a myth or fable this week, and ask 'Why might the author have done that?' Then redo this standard's items on a new day.",
+      "standards": [
+        "RL.8.9"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r01-l07"
+      ]
+    },
+    {
+      "id": "g8-r01-check-15",
+      "prompt": "Ask: 'Where in the play scene is there suspense, and how does what the audience knows create it?'",
+      "lookFor": "When Hal asks \"What'd you say your name was?\" and Vance pauses before saying \"Walt.\" The audience knows he is Vance and wonders whether he will admit it and what Hal will do if he does. Also accept June's \"Grandpa, you don't even know him\" or Vance walking into the kitchen, with a clear explanation.",
+      "ifNotYet": "Revisit g8-r01-l06. During a tense scene in a show this week, pause and ask 'What do we know that makes us nervous? What doesn't the character know?' Then redo this standard's items on a new day.",
+      "standards": [
+        "RL.8.6"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r01-l06"
+      ]
+    },
+    {
+      "id": "g8-r01-check-16",
+      "prompt": "Ask: 'Evaluate the choice to have the actor playing Hal wink at the audience. Is it faithful? Is it a good choice?'",
+      "lookFor": "It is not in the script. A strong answer judges it with a reason, usually that it is a poor choice: the wink suggests Hal knows who Walt is, which destroys the dramatic irony, makes Hal seem mean instead of honest and confuses the ending. A child who defends it explains what it adds, such as letting the audience share the joke with Hal.",
+      "ifNotYet": "Revisit g8-r01-l06. Act out one moment from a play two ways, once as written and once with an added gesture, and ask 'What did the change do?' Then redo this standard's items on a new day.",
+      "standards": [
+        "RL.8.7"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r01-l06"
+      ]
+    },
+    {
+      "id": "g8-r01-check-17",
+      "prompt": "Ask: 'Compare how the play scene and the story tell the same midnight conversation. How does each structure change the effect?'",
+      "lookFor": "The play opens with Vance's phone call, so the audience knows who he is from the start; it is all dialogue and stage directions, so the conversation is funny and tense. The story is told through June, who hears only \"pieces,\" so the reader doesn't learn who the man is until the card in Part 3; the conversation feels ordinary and the ending is a surprise.",
+      "ifNotYet": "Revisit g8-r01-l05. Compare a chapter of a book with the same moment in its movie or play this week, and ask 'When does each version let us know the secret? What does that change?' Then redo this standard's items on a new day.",
+      "standards": [
+        "RL.8.5"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r01-l05"
+      ]
+    },
+    {
+      "id": "g8-r01-check-18",
+      "prompt": "Ask your child to read the poem Recipe for Storm Chili aloud.",
+      "lookFor": "Reads the whole poem on their own with help on no more than two words, reads the ingredients like a list and the directions like commands, and slows down for \"let him\" and the last line.",
+      "ifNotYet": "Revisit g8-r01-l01 and g8-r01-l04. Echo read a short poem each day this week: you read a few lines, your child reads them back, then your child reads the whole poem alone. Then redo this standard's items on a new day.",
+      "standards": [
+        "RL.8.10"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r01-l01",
+        "g8-r01-l04"
+      ]
+    },
+    {
+      "id": "g8-r01-check-m1",
+      "prompt": "Ask: 'How do the word choices in Recipe for Storm Chili work with its recipe structure to create its tone and meaning?'",
+      "lookFor": "A recipe is usually exact and measured, but the poem's ingredients are people and feelings (\"Two old people who have forgotten how to say no,\" \"cold to the bone,\" \"origin unknown\"), which makes the tone warm and funny. The directions break recipe rules on purpose: \"Don't count\" and \"as thin as love allows\" say generosity isn't measured. The serving line uses recipe language to state the theme: \"everyone who comes in.\"",
+      "ifNotYet": "Revisit g8-r01-l04 and g8-r01-l05. With a poem built in an unusual shape (a list, a recipe, a letter), ask 'Which words fit the shape, and which break it on purpose?' Play this for about a week, then try the mixed item again on a new day.",
+      "standards": [
+        "RL.8.4",
+        "RL.8.5"
+      ],
+      "lessons": [
+        "g8-r01-l04",
+        "g8-r01-l05"
+      ]
+    },
+    {
+      "id": "g8-r01-check-m2",
+      "prompt": "Ask: 'In the play scene, what does Vance's line \"Maybe he had his reasons\" reveal about him, and how does dramatic irony change what the line means?'",
+      "lookFor": "To Hal, it is a stranger being fair to someone he doesn't know. The audience knows Vance is defending himself, so the line reveals that he feels uncomfortable or guilty about his choice. It also provokes Hal's answer, \"Reasons are what people have instead of manners,\" which pushes Vance toward his decision to wash the dishes and, in the story, to make up for what he did.",
+      "ifNotYet": "Revisit g8-r01-l03 and g8-r01-l06. In a show with dramatic irony, pause after a line and ask 'What does this line mean to the character, and what does it mean to us?' Play this for about a week, then try the mixed item again on a new day.",
+      "standards": [
+        "RL.8.3",
+        "RL.8.6"
+      ],
+      "lessons": [
+        "g8-r01-l03",
+        "g8-r01-l06"
+      ]
+    }
+  ]
+}

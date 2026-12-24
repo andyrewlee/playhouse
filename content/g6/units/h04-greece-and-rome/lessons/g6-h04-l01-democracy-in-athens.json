@@ -1,0 +1,139 @@
+{
+  "id": "g6-h04-l01",
+  "order": 1,
+  "title": "Democracy in Athens",
+  "strand": "history",
+  "domain": "Civics",
+  "standards": ["D2.Civ.5.6-8", "D2.Civ.11.6-8"],
+  "objective": "Your child explains how Athens governed itself and who was left out, compares it with the United States, and judges when voting, drawing lots or choosing an expert is the better way to decide.",
+  "objectiveChild": "I can explain how democracy worked in Athens and compare different ways of making decisions.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "Graph paper and colored pencils",
+    "About 30 slips of paper",
+    "Scraps of card, or bits of a broken flowerpot with sanded edges",
+    "A cup with a small hole in the bottom, water and a bowl"
+  ],
+  "vocabulary": [
+    { "word": "democracy", "meaning": "Rule by the people." },
+    { "word": "direct democracy", "meaning": "A government where citizens vote on the laws themselves." },
+    { "word": "republic", "meaning": "A government where people choose others to make decisions for them." },
+    { "word": "lot", "meaning": "A way of choosing by chance, such as drawing names." },
+    { "word": "ostracism", "meaning": "In Athens, a vote to send a person away for ten years." },
+    { "word": "metic", "meaning": "A foreigner who lived in Athens and wasn't a citizen." }
+  ],
+  "prerequisites": ["g6-h03-l03"],
+  "checks": [
+    {
+      "id": "g6-h04-l01-c1",
+      "prompt": "Say: 'Tell me how Athens was governed. Name one thing that the United States has in common with it and one that is very different.'",
+      "lookFor": "Citizens voted on laws themselves, and many offices were filled by lot. In common: such as voting or juries. Different: such as elected lawmakers, a constitution or who may vote. Says that most people were left out.",
+      "ifNotYet": "Color the grid again and fill in one row a day of the table 'Athens' and 'the United States today'.",
+      "standards": ["D2.Civ.5.6-8"],
+      "milestone": "Compares the structure of a government in the past with that of the United States."
+    },
+    {
+      "id": "g6-h04-l01-c2",
+      "prompt": "Say: 'A sports club has to pick a new rule, a team to clean up and a coach. Would you use a vote, a lottery or an expert for each? Why?'",
+      "lookFor": "Chooses with reasons that fit, such as a vote for a rule that touches everybody, lots for a chore, and skill or experience for a coach, and names one danger.",
+      "ifNotYet": "Make one small decision a day by a different method. Ask who was pleased, who wasn't and whether it worked.",
+      "standards": ["D2.Civ.11.6-8"],
+      "milestone": "Tells different decision-making procedures apart and says when each fits."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-h04-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Democracy in Athens",
+        "instructions_parent": "Put the grid, slips and table away first. In 7, a different choice is fine if the reason fits the job.",
+        "items": [
+          { "type": "problem", "text": "What does the word **democracy** mean? What is a direct democracy?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name three groups of people in Athens who couldn't vote.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why did Athenians choose many officials by lot?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What was ostracism? Give one reason for it and one danger.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Name one way that the government of the United States is like that of Athens and one way it's different.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "190 pieces of pot carry the same name, but only 14 kinds of handwriting. What are two possible explanations?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "The made-up town of Fennick has 200 adults. It needs (a) a rule about noise at night, (b) five people to check the town's accounts each year, and (c) a doctor. Choose a way of deciding for each and say why.", "answer": "lines", "lines": 4 },
+          { "type": "problem", "text": "Draw a diagram that shows how a citizen of Athens could take part in government in two different ways.", "answer": "space", "space": 2.2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "In Athens, citizens met on a hill to vote on the laws themselves. But not everybody was a citizen.", "show": [{ "text": "hands" }, { "text": "lots" }, { "text": "broken pots" }] },
+      {
+        "type": "sort",
+        "say": "Who could vote in ancient Athens?",
+        "bins": [{ "text": "Could vote" }, { "text": "Couldn't vote" }],
+        "items": [
+          { "text": "a citizen's wife", "bin": 1 },
+          { "text": "a poor man who was a citizen", "bin": 0 },
+          { "text": "an enslaved miner", "bin": 1 },
+          { "text": "a rich trader from another city", "bin": 1 }
+        ],
+        "hints": ["You had to be a man, free, and from an Athenian family.", "Being rich didn't help a foreigner. Being poor didn't stop a citizen."]
+      },
+      {
+        "type": "choose",
+        "say": "In a direct democracy, who votes on a new law?",
+        "options": [
+          { "text": "One king" },
+          { "text": "A congress that people elected" },
+          { "text": "The citizens themselves" }
+        ],
+        "answer": 2,
+        "hints": ["Direct means that nobody stands in between.", "The people don't pick someone to vote for them."]
+      },
+      {
+        "type": "choose",
+        "say": "Why did Athens draw names by lot for many jobs?",
+        "options": [
+          { "text": "So that each citizen had an equal chance" },
+          { "text": "So that the best general would win" },
+          { "text": "So that kings could choose" }
+        ],
+        "answer": 0,
+        "hints": ["Does a hat care who is rich?", "In elections the famous often win. In a lottery anyone can."]
+      },
+      {
+        "type": "sort",
+        "say": "Which way fits best?",
+        "bins": [{ "text": "Draw lots" }, { "text": "Choose for skill" }],
+        "items": [
+          { "text": "who takes the first turn", "bin": 0 },
+          { "text": "who flies the plane", "bin": 1 },
+          { "text": "whose name is called for a jury", "bin": 0 },
+          { "text": "who sets a broken arm", "bin": 1 }
+        ],
+        "hints": ["Would you mind if anybody at all did it?", "When training matters, chance is a bad way to pick."]
+      },
+      {
+        "type": "choose",
+        "say": "What happened to an Athenian who was ostracized?",
+        "options": [
+          { "text": "He became king" },
+          { "text": "He had to leave for ten years" },
+          { "text": "He lost his house forever" }
+        ],
+        "answer": 1,
+        "hints": ["Names were scratched on bits of pot.", "He kept his property, but he couldn't stay."]
+      },
+      {
+        "type": "choose",
+        "say": "Which part of life in the United States today is most like Athens?",
+        "options": [
+          { "text": "The president serves for four years" },
+          { "text": "Jurors are called by chance" },
+          { "text": "Congress has two houses" }
+        ],
+        "answer": 1,
+        "hints": ["Look for something done by lot.", "In both, ordinary people can be drawn to judge a case."]
+      },
+      { "type": "done", "say": "You can weigh up different ways to decide. That's what citizens do!", "offscreen": "Make one family decision today by lot and one by vote. Which felt fairer?" }
+    ]
+  }
+}

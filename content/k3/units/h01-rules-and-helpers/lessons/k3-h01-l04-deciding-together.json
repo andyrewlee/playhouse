@@ -1,0 +1,103 @@
+{
+  "id": "k3-h01-l04",
+  "order": 4,
+  "title": "Deciding together",
+  "strand": "history",
+  "domain": "Civics",
+  "standards": ["D2.Civ.9.K-2", "D2.Civ.11.K-2"],
+  "objective": "Your child follows simple talking rules, listens and says back what someone else thinks, and helps a group make a real choice. They explain ways that people can decide together, such as voting, taking turns or finding a new idea.",
+  "objectiveChild": "I can listen to others and help us decide together.",
+  "durationMin": 18,
+  "sessions": 2,
+  "materials": ["A wooden spoon", "Three paper cups", "A handful of dry beans", "Paper and crayons"],
+  "vocabulary": [
+    { "word": "decide", "meaning": "To choose what to do." },
+    { "word": "vote", "meaning": "Each person picks one, and the one with the most picks wins." },
+    { "word": "tie", "meaning": "When two choices get the same number of votes." }
+  ],
+  "prerequisites": ["k3-h01-l03"],
+  "checks": [
+    {
+      "id": "k3-h01-l04-c1",
+      "prompt": "Hold the talking spoon and say: 'I'd like to go to the park, because I want to see the ducks.' Then ask: 'What did I say, and why?' Give your child the spoon.",
+      "lookFor": "Waits until you finish, says back both the idea and the reason, and then gives their own.",
+      "ifNotYet": "Play 'Say it back' with one silly sentence at each meal, until it's easy. Then try it with real opinions.",
+      "standards": ["D2.Civ.9.K-2"],
+      "milestone": "Takes turns to talk and says back what someone else thinks."
+    },
+    {
+      "id": "k3-h01-l04-c2",
+      "prompt": "Say: 'Five children have one hour and want to do different things. How could they decide together? Tell me two ways.'",
+      "lookFor": "Tells two ways, such as voting, taking turns, doing some of each or finding something they all like.",
+      "ifNotYet": "Make one real choice a day together, and name the way you used: 'We voted' or 'We took turns.' Ask again in a week.",
+      "standards": ["D2.Civ.11.K-2"],
+      "milestone": "Explains ways that a group can decide."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-h01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Deciding together",
+        "instructions_parent": "Read each one aloud, and pass the talking spoon as you go. Your child shows, circles, tells or draws, and you can write down their words.",
+        "items": [
+          { "type": "oral", "text": "When someone else is holding the talking spoon, what should you do? Show me." },
+          { "type": "problem", "text": "Each dot is one vote. Circle the cup that won.", "answer": "none", "visual": { "kind": "figure", "width": 6, "height": 1.5, "shapes": [
+            { "poly": [0.65, 0.1, 1.55, 0.1, 1.75, 1.3, 0.45, 1.3], "fill": "light" }, { "poly": [2.55, 0.1, 3.45, 0.1, 3.65, 1.3, 2.35, 1.3], "fill": "light" }, { "poly": [4.45, 0.1, 5.35, 0.1, 5.55, 1.3, 4.25, 1.3], "fill": "light" },
+            { "circle": [0.9, 0.7, 0.1], "fill": "dark" }, { "circle": [1.3, 0.7, 0.1], "fill": "dark" },
+            { "circle": [2.8, 0.95, 0.1], "fill": "dark" }, { "circle": [3.2, 0.95, 0.1], "fill": "dark" }, { "circle": [2.8, 0.45, 0.1], "fill": "dark" }, { "circle": [3.2, 0.45, 0.1], "fill": "dark" },
+            { "circle": [4.7, 0.9, 0.1], "fill": "dark" }, { "circle": [5.1, 0.9, 0.1], "fill": "dark" }, { "circle": [4.9, 0.45, 0.1], "fill": "dark" } ] } },
+          { "type": "oral", "text": "Two friends vote. One picks the swings and one picks the slide. It's a tie! What could they do?" },
+          { "type": "problem", "text": "Draw your family deciding something together.", "answer": "space", "space": 2.0 },
+          { "type": "oral", "text": "Four children are choosing a game. Lena talks the whole time, and Sam hasn't said a word. What should the group do before they vote? Why?" }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 5,
+    "screens": [
+      { "type": "show", "say": "When people share, they have to decide things together. Let's see how.", "show": [{ "picture": "family" }, { "picture": "spoon" }] },
+      {
+        "type": "choose",
+        "say": "Your friend is telling you an idea. What do you do?",
+        "options": [{ "text": "Talk louder" }, { "text": "Listen until the end" }, { "text": "Walk off" }],
+        "answer": 1,
+        "hints": ["How will you find out what the idea is?", "One person talks. What does the other one do?"]
+      },
+      {
+        "type": "choose",
+        "say": "Four people vote. Three vote for the apple, and one votes for the banana. Which one wins?",
+        "options": [{ "picture": "banana" }, { "picture": "apple" }],
+        "answer": 1,
+        "hints": ["Which one got more votes?", "Three is more than one. What did three people pick?"]
+      },
+      {
+        "type": "choose",
+        "say": "Two people vote. One picks soccer and one picks swimming. What happened?",
+        "options": [{ "text": "It's a tie" }, { "text": "Soccer won" }, { "text": "Swimming won" }],
+        "answer": 0,
+        "hints": ["How many votes did each one get?", "One and one are the same. What is that called?"]
+      },
+      {
+        "type": "sort",
+        "say": "Is this a fair way for friends to decide?",
+        "bins": [{ "text": "Fair" }, { "text": "Not fair" }],
+        "items": [
+          { "text": "Everyone gets one vote", "bin": 0 },
+          { "text": "The loudest one picks", "bin": 1 },
+          { "text": "Yours today, mine tomorrow", "bin": 0 },
+          { "text": "Nobody asks Sam", "bin": 1 }
+        ],
+        "hints": ["Does everyone get to have a say?", "It's not fair if someone is left out or shouted over."]
+      },
+      {
+        "type": "order",
+        "say": "A family is choosing a park. What comes first, next and last?",
+        "items": [{ "text": "Everyone says what they think" }, { "text": "Everyone votes" }, { "text": "They count the votes" }],
+        "hints": ["Would you want to vote before you heard the ideas?", "Talk and listen first. You can't count votes until people have voted."]
+      },
+      { "type": "done", "say": "You know how to decide together!", "offscreen": "Ask everyone at home which song to sing tonight. Count the votes!" }
+    ]
+  }
+}

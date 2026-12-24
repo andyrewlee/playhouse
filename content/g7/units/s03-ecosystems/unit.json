@@ -1,0 +1,78 @@
+{
+  "id": "g7-s03",
+  "number": 62,
+  "title": "Ecosystems",
+  "theme": "How does an ecosystem stay in balance? Catch a leaf making oxygen, pour energy up a food chain, run a population on a tabletop, and find out what happens when one piece goes missing.",
+  "lessons": ["g7-s03-l01", "g7-s03-l02", "g7-s03-l03", "g7-s03-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g7-s03-check-01",
+      "prompt": "Hold up a piece of wood. Say: 'This was a tree. Where did its matter come from? Where did the energy in it come from? What is your evidence that plants need light to do this?'",
+      "lookFor": "Matter: carbon dioxide from air, and water. Energy: light. Evidence: leaf circles in the light made gas and floated, and those in the dark didn't.",
+      "ifNotYet": "Revisit g7-s03-l01. Build sugar from carbon dioxide and water with beans, rice and pasta, naming where each piece came from.",
+      "standards": ["MS-LS1-6"],
+      "lessons": ["g7-s03-l01"]
+    },
+    {
+      "id": "g7-s03-check-02",
+      "prompt": "Say: 'Draw a lake with the sun, water plants, small fish, a big fish and bacteria on the bottom. Use one color for matter and one for energy.'",
+      "lookFor": "Matter loops, with arrows back from bacteria and breathing. Energy comes from the sun, goes along the chain and leaves each living thing as heat, with no arrow back to the plants.",
+      "ifNotYet": "Revisit g7-s03-l02. Move one bean around the ring and pour one glass of water up the chain, then draw again.",
+      "standards": ["MS-LS2-3"],
+      "lessons": ["g7-s03-l02"]
+    },
+    {
+      "id": "g7-s03-check-03",
+      "prompt": "Show this table: year 1, 10 geese; year 3, 35; year 5, 80; year 7, 96; year 9, 98. Say: 'What's going on? What will year 11 look like? What if half the grass is mowed for parking?'",
+      "lookFor": "Growing fast, then leveling off near 100, the carrying capacity. About the same in year 11. With less grass it falls to a lower number.",
+      "ifNotYet": "Revisit g7-s03-l03. Run the meadow with a new amount of food each day, and predict where the number will settle.",
+      "standards": ["MS-LS2-1"],
+      "lessons": ["g7-s03-l03"]
+    },
+    {
+      "id": "g7-s03-check-04",
+      "prompt": "Say: 'Name the pattern and tell me who gains and who loses: a hawk and a snake; two kinds of barnacle on one rock; a fig tree and the wasp that pollinates it. Now give me one from another ecosystem for each.'",
+      "lookFor": "Predation (hawk gains, snake loses), competition (both lose), mutualism (both gain), with a matching new example for each.",
+      "ifNotYet": "Revisit g7-s03-l03. Sort ten pairs by plus and minus signs before naming the pattern.",
+      "standards": ["MS-LS2-2"],
+      "lessons": ["g7-s03-l03"]
+    },
+    {
+      "id": "g7-s03-check-05",
+      "prompt": "Say: 'A river is dammed, and the water below gets warmer and slower. Trout need cold, fast water. Carp don't mind. Argue what will happen to three populations, and say what counts would test your idea.'",
+      "lookFor": "Trout fall, carp may rise, and a third follows with a reason, such as birds that eat trout or insects that need fast water. Tests with counts before and after, or a river with no dam.",
+      "ifNotYet": "Revisit g7-s03-l04. Trace one change through three links aloud, asking 'And because of that?' each time.",
+      "standards": ["MS-LS2-4"],
+      "lessons": ["g7-s03-l04"]
+    },
+    {
+      "id": "g7-s03-check-06",
+      "prompt": "Say: 'A beach is losing its dunes. Plan A builds a stone wall for 2 million dollars, done in a year. Plan B plants dune grass for 200,000 and needs 5 years and a fence. Compare them, then choose.'",
+      "lookFor": "At least two criteria (stops the loss, home for wildlife, lasts) and a constraint (cost, time), a strength and weakness of each, and a choice that follows from them.",
+      "ifNotYet": "Revisit g7-s03-l04. Fill in a comparison table one box at a time, then ask which column should count double and why.",
+      "standards": ["MS-LS2-5"],
+      "lessons": ["g7-s03-l04"]
+    },
+    {
+      "id": "g7-s03-check-m1",
+      "prompt": "Say: 'A thick cloud of ash blocks half the sunlight for a year over an island with grass, rabbits and foxes. Tell the story of that year. Use matter, energy and population.'",
+      "lookFor": "Less light, so less photosynthesis, so less sugar and grass; fewer rabbits can be fed, then fewer foxes; decomposers have more dead matter at first. Atoms stay, energy coming in is halved.",
+      "ifNotYet": "Take the story one level at a time: light, grass, rabbits, foxes. At each ask 'What do they need, and how much is there now?'",
+      "standards": ["MS-LS1-6", "MS-LS2-1", "MS-LS2-3", "MS-LS2-4"],
+      "lessons": ["g7-s03-l01", "g7-s03-l02", "g7-s03-l04"]
+    },
+    {
+      "id": "g7-s03-check-m2",
+      "prompt": "Say: 'Farmers near a wood lose crops to insects. Bats in the wood eat those insects. Somebody wants to cut down the old trees where the bats sleep. Which interactions matter here, what is the wood doing for the farmers, and what could everyone agree on?'",
+      "lookFor": "Predation (bats and insects), insects competing with people for the crop, and a service (pest control). A plan with a criterion and a limit, such as leaving some old trees or putting up bat boxes and counting insects.",
+      "ifNotYet": "Lay out cards for tree, bat, insect, crop and farmer, join them with labeled strips, and take one away.",
+      "standards": ["MS-LS2-2", "MS-LS2-5"],
+      "lessons": ["g7-s03-l03", "g7-s03-l04"]
+    }
+  ]
+}

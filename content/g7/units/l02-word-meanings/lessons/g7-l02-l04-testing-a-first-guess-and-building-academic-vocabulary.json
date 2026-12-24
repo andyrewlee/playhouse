@@ -1,0 +1,170 @@
+{
+  "id": "g7-l02-l04",
+  "order": 4,
+  "title": "Testing a first guess and building academic vocabulary",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.7.4.d", "L.7.6"],
+  "objective": "Your child makes a first guess at a word's meaning, rates how sure they are, and tests it: in its sentence, everywhere the word or its family appears, and in a dictionary or glossary, adjusting it when it fails. Through a history and science passage about the Dust Bowl, they learn and use general academic words (factor, consequence, severe, ultimately) and subject words (erosion, topsoil, conservation, sustainable), and grow a word log on their own with word families.",
+  "objectiveChild": "I can test my first guess at a word's meaning, and I can learn and use academic words in my own talk and writing.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The reading passage from this lesson, printed or copied",
+    "Two plates",
+    "Dry dirt from outside, or flour",
+    "Grass clippings or lettuce leaves",
+    "Two drinking straws",
+    "Ten pennies, dried beans or buttons",
+    "Index cards",
+    "A marker",
+    "Two highlighters in different colors",
+    "A small notebook for a word log",
+    "A student dictionary",
+    "A ruler",
+    "Paper",
+    "A pencil",
+    "A wooden spoon"
+  ],
+  "vocabulary": [
+    {"word": "first guess", "meaning": "The meaning you work out from clues before you are sure; it still needs testing."},
+    {"word": "factor", "meaning": "One of the things that helps cause a result. (In math, a factor is a number multiplied by another.)"},
+    {"word": "consequence", "meaning": "A result that follows from an action or event, good or bad."},
+    {"word": "erosion", "meaning": "The wearing away and carrying off of soil or rock by wind or water."},
+    {"word": "conservation", "meaning": "The careful protection of natural resources, such as soil, water and forests, so that they last."},
+    {"word": "sustainable", "meaning": "Able to go on for a long time without using up or ruining what it depends on."}
+  ],
+  "prerequisites": ["g7-l02-l01", "g7-l02-l03"],
+  "checks": [
+    {
+      "id": "g7-l02-l04-c1",
+      "prompt": "Say: 'From the passage: It was a disaster that unfolded over most of the 1930s. Suppose your first guess for unfolded is opened up like a map. How would you test that guess? What is a better meaning?'",
+      "lookFor": "Your child puts opened up like a map in the sentence and rereads, notices that a disaster isn't a piece of paper and that the passage describes events happening year after year, so the guess fails, and adjusts it: developed or happened bit by bit over time. A strong answer also checks a dictionary or another use, such as the story unfolded slowly.",
+      "ifNotYet": "Ask, 'Did the Dust Bowl happen in one day, or over years? What does that tell you about unfolded?' Then walk through the testing steps on the chart from Day 1 with one more word, such as withered.",
+      "standards": ["L.7.4.d"],
+      "milestone": "Secure: the guess tested in the sentence, rejected for a reason and adjusted, with no hint."
+    },
+    {
+      "id": "g7-l02-l04-c2",
+      "prompt": "Say: 'In your own words, tell me what caused the Dust Bowl and what people did about it. Use the words drought, erosion and conservation.'",
+      "lookFor": "Farmers plowed up the grasses that held the soil, then a long drought killed the crops, and wind erosion carried the bare topsoil away in dust storms. The government's conservation methods, such as contour plowing, cover crops and shelterbelts, protected the soil. All three words are used correctly and naturally.",
+      "ifNotYet": "Reread the paragraphs about the drought and Hugh Hammond Bennett together. Have your child say one sentence for each word, then put the three sentences together.",
+      "standards": ["L.7.6"],
+      "milestone": "Secure: all three words used correctly in a clear explanation, with no hint."
+    },
+    {
+      "id": "g7-l02-l04-c3",
+      "prompt": "Say: 'Show me your word log. Pick one word you added this week from your own reading. How sure were you at first, and how did you test it? What is in its word family? Now use it in a sentence about something different.'",
+      "lookFor": "A word your child chose without being told, with a first guess and confidence number, a test in context or a reference, at least one family member, and a new sentence that uses the word correctly on a different topic.",
+      "ifNotYet": "Read together for ten minutes and have your child stop at the first word they aren't sure of. Fill in one log row with them, then ask them to add one more on their own tomorrow.",
+      "standards": ["L.7.6"],
+      "milestone": "Secure: a self-chosen word, tested and used correctly in a new sentence."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-l02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Testing a first guess and building academic vocabulary",
+        "instructions_parent": "Talk through items 1 to 5 aloud and tick Done; your child writes 6 to 10. Keep the passage handy so your child can look back at it. For 10, your child writes the five parts of the word log row on the five lines.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "oral", "text": "Your friend's first guess is that withered means grew taller. Find withered in the passage. Does the guess pass? What is a better meaning?"},
+          {"type": "oral", "text": "Your first guess for stubble is \"short hair on a man's chin.\" Test it in the sentence about old crops. What does stubble mean there, and what do the two meanings share?"},
+          {"type": "oral", "text": "You know factor from math. Is the math meaning right in \"several factors that worked together to cause it\"? Explain."},
+          {"type": "oral", "text": "Name four words or phrases that the passage explains right in the sentence where they appear."},
+          {"type": "oral", "text": "Sort these into \"many subjects\" or \"mostly Earth science and farming\": factor, erosion, consequence, topsoil, severe, drought, ultimately, contour plowing."},
+          {"type": "problem", "text": "Write two sentences about the Dust Bowl using erosion and conservation.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Write a sentence about something in your own life that uses consequence correctly, without the idea of punishment.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a sentence that uses factor in its general meaning, about a sport, a game or a decision.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Explain how contour plowing helps a farm. Use the words erosion and sustainable.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Choose one new word from a book you are reading. Fill in a word log row: the word and where you found it, your first guess, how you checked it, its word family and a sentence of your own. Mark it G or S.", "answer": "lines", "lines": 5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "A first guess is a hypothesis. Rate how sure you are, test it in the sentence and everywhere the word appears, check a reference, then decide.", "show": {"text": "1. Guess and rate how sure you are. 2. Test it in the sentence. 3. Test it everywhere the word appears. 4. Look it up. 5. Keep, adjust or replace it."}},
+      {
+        "type": "order",
+        "say": "Put the steps for testing a first guess in order.",
+        "items": [
+          {"text": "Make a first guess from clues and rate how sure you are."},
+          {"text": "Put the guess in the sentence and reread."},
+          {"text": "Try the guess everywhere the word or its family appears."},
+          {"text": "Look the word up in a dictionary or glossary and compare."},
+          {"text": "Keep, adjust or replace your meaning."}
+        ],
+        "hints": ["You can't test a guess until you have one. What comes first?", "Test in the text before you go to a reference. The last step is deciding."],
+        "praise": "Right. Guess, test it in the text, check a reference, then decide."
+      },
+      {
+        "type": "choose",
+        "say": "Yusra knows factor from math: a number you multiply. Then she reads: Historians point to several factors that worked together to cause the Dust Bowl. Which meaning fits here?",
+        "options": [{"text": "numbers multiplied together"}, {"text": "farm machines"}, {"text": "things that help cause a result"}],
+        "answer": 2,
+        "hints": ["Put numbers multiplied together in the sentence. Does it make sense in a history passage?", "The factors worked together to cause something. Which choice is about causing a result?"],
+        "praise": "Yes. You noticed that a word from math has a different meaning in history."
+      },
+      {
+        "type": "choose",
+        "say": "Kenji read: In 1935, the government created the Soil Conservation Service. He guessed it was a group that holds conversations about soil. What went wrong?",
+        "options": [{"text": "Nothing; the group talked to farmers, so his guess is right."}, {"text": "He misread conservation as conversation; conservation means protecting natural resources."}, {"text": "He should have guessed that soil means dirt on clothes."}],
+        "answer": 1,
+        "hints": ["Point to each letter. Is the word conversation or conservation?", "The passage says what conservation is. What does the service protect?"],
+        "praise": "Right. Reading a word carefully is part of testing a guess."
+      },
+      {
+        "type": "choose",
+        "say": "Their thick, deep roots anchored the soil, holding it in place through dry years and fierce winds. What does anchored mean here?",
+        "options": [{"text": "held firmly in place"}, {"text": "stopped a ship"}, {"text": "dug up and carried away"}],
+        "answer": 0,
+        "hints": ["Is there a ship in this sentence? Test that guess.", "Read the words right after anchored the soil. What did the roots do to the soil?"],
+        "praise": "Yes. A familiar noun showed up as a verb with a new meaning."
+      },
+      {
+        "type": "choose",
+        "say": "Jo guessed that consequences means punishments. Then Jo read: The consequences were severe. Dust buried fences and farm machines, and many families lost their farms. Does the guess pass the test?",
+        "options": [{"text": "Yes. The dust was punishing the farmers."}, {"text": "No. Consequences are results of an event, and nobody was being punished."}],
+        "answer": 1,
+        "hints": ["Put punishments in the sentence. Who would be doing the punishing?", "Buried fences and lost farms happened because of the dust storms. Are those punishments or results?"],
+        "praise": "Right. The guess failed the test, so you adjusted it."
+      },
+      {
+        "type": "sort",
+        "say": "Some academic words are useful in many subjects. Others belong mostly to one. Sort them.",
+        "bins": [{"text": "Useful in many subjects"}, {"text": "Mostly Earth science and farming"}],
+        "items": [
+          {"text": "factor", "bin": 0},
+          {"text": "consequence", "bin": 0},
+          {"text": "ultimately", "bin": 0},
+          {"text": "severe", "bin": 0},
+          {"text": "erosion", "bin": 1},
+          {"text": "topsoil", "bin": 1},
+          {"text": "contour plowing", "bin": 1}
+        ],
+        "hints": ["Could you use the word in a history report, a science report and a book review?", "Factor, consequence and ultimately fit any subject. Which words are about soil and farms?"],
+        "praise": "Great sorting. General words travel across every subject."
+      },
+      {
+        "type": "choose",
+        "say": "Contour plowing and cover crops let farmers use the same land year after year without ruining the soil. Which word describes farming like that?",
+        "options": [{"text": "severe"}, {"text": "sporadic"}, {"text": "sustainable"}],
+        "answer": 2,
+        "hints": ["Which word means able to go on for a long time without using up what it depends on?", "Farming that can continue for years without ruining the soil. Which word has sustain inside it?"],
+        "praise": "Yes. Sustainable farming can go on for years."
+      },
+      {
+        "type": "choose",
+        "say": "Your first guess for severe is strict, like a severe teacher. Test it: The consequences were severe. Dust buried fences, cattle died, and families lost their farms. What does severe mean here?",
+        "options": [{"text": "very serious and harmful"}, {"text": "strict about rules"}, {"text": "small and easy to fix"}],
+        "answer": 0,
+        "hints": ["Can consequences be strict about rules? Put strict in the sentence.", "Cattle died and families lost farms. How bad were the consequences?"],
+        "praise": "Right. You tested the guess and chose the meaning that fits this sentence."
+      },
+      {"type": "done", "say": "You tested your guesses and used academic words like a scientist!", "offscreen": "This week, your child adds three words from their own reading to the word log, each with a word family and a G or S."}
+    ]
+  }
+}

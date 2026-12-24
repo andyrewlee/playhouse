@@ -1,0 +1,78 @@
+{
+  "id": "g8-s05",
+  "number": 64,
+  "title": "People and the planet",
+  "theme": "What is our effect, and what can we do? Read the evidence that Earth is warming, question the suspects, measure one thing your own family does, and design something that makes it better.",
+  "lessons": ["g8-s05-l01", "g8-s05-l02", "g8-s05-l03", "g8-s05-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g8-s05-check-01",
+      "prompt": "Say: 'Someone shows you a graph of world temperature that covers only eight years. What would you ask them, and why?'",
+      "lookFor": "Asks what came before and after, why it starts there, who measured it and whether other clues agree. Explains that a few years can't show the trend.",
+      "ifNotYet": "Revisit g8-s05-l01. Put the short table and the long graph side by side, and write one question a day.",
+      "standards": ["MS-ESS3-5"],
+      "lessons": ["g8-s05-l01"]
+    },
+    {
+      "id": "g8-s05-check-02",
+      "prompt": "Say: 'What has caused most of the warming in the past century? Tell me how you know that it isn't volcanoes or the sun.'",
+      "lookFor": "Carbon dioxide from burning fuel. The sun hasn't grown brighter and the high air has cooled. Volcanoes release far less carbon dioxide than people do.",
+      "ifNotYet": "Revisit g8-s05-l02. Take one suspect a day and find the card that clears it.",
+      "standards": ["MS-ESS3-5"],
+      "lessons": ["g8-s05-l02"]
+    },
+    {
+      "id": "g8-s05-check-03",
+      "prompt": "Say: 'A school wants to stop wasting paper. Turn that wish into a design problem.'",
+      "lookFor": "A number and a date, such as from 20 boxes to 12 by spring, at least two limits, and something about why it matters or what could go wrong.",
+      "ifNotYet": "Revisit g8-s05-l03. Sharpen one wish a day with the frame 'from ___ to ___ by ___ without ___'.",
+      "standards": ["MS-ETS1-1"],
+      "lessons": ["g8-s05-l03"]
+    },
+    {
+      "id": "g8-s05-check-04",
+      "prompt": "Say: 'A town spreads salt on icy roads, and some washes into a pond. Plan how to find out if it's harming the pond, and name one thing the town could try.'",
+      "lookFor": "Measures salt or living things in the pond in the same way, before, during and after winter, with a baseline. Suggests a change such as less salt or sand, and measures again.",
+      "ifNotYet": "Revisit g8-s05-l03. Find the baseline, the measuring and the change in the ozone story, then in the pond.",
+      "standards": ["MS-ESS3-3"],
+      "lessons": ["g8-s05-l03", "g8-s05-l04"]
+    },
+    {
+      "id": "g8-s05-check-05",
+      "prompt": "Copy this out: a bird-safe window, tested in a model. Version 1: 12 of 20 test balls turned away. Version 2, with wider stripes: 15 of 20. Version 3, with wider stripes and a new color: 9 of 20. Say: 'What does the data tell you? What would you do next?'",
+      "lookFor": "60, 75 and 45 percent. Wider stripes helped and the new color made it worse. Go back to version 2 and change one other thing, tested in the same way.",
+      "ifNotYet": "Revisit g8-s05-l04. Do three versions of a paper airplane with a log, one change each time.",
+      "standards": ["MS-ETS1-4"],
+      "lessons": ["g8-s05-l04"]
+    },
+    {
+      "id": "g8-s05-check-06",
+      "prompt": "Say: 'Why would you build a model of a flood wall in a pan before you built a real one? What can't the model tell you?'",
+      "lookFor": "It's cheap and safe to test, and gives data to improve the design many times. It leaves things out, such as real weight, storms, mud and time.",
+      "ifNotYet": "Revisit g8-s05-l04. List what your pan had and what a real river has, and circle the differences that matter.",
+      "standards": ["MS-ETS1-4"],
+      "lessons": ["g8-s05-l04"]
+    },
+    {
+      "id": "g8-s05-check-m1",
+      "prompt": "Say: 'A family wants to put less carbon dioxide into the air. Explain why that matters. Then define their problem precisely, and tell me how they'll measure it.'",
+      "lookFor": "Carbon dioxide slows heat on its way out, so the planet warms. A goal with a number and date, limits, and a measure such as units of electricity or miles driven, with a baseline.",
+      "ifNotYet": "Revisit g8-s05-l02 and g8-s05-l03. Explain the bottle in one minute, then sharpen one wish about energy.",
+      "standards": ["MS-ESS3-5", "MS-ESS3-3", "MS-ETS1-1"],
+      "lessons": ["g8-s05-l02", "g8-s05-l03"]
+    },
+    {
+      "id": "g8-s05-check-m2",
+      "prompt": "Say: 'A trash trap in a stream caught 70 percent of the litter, but fish were getting stuck. Rewrite the design problem so that it includes the fish. Then tell me how you would improve the trap, step by step.'",
+      "lookFor": "Adds a goal or limit for fish, with a number. Changes one thing, tests in the same way, compares both numbers, and goes round again. Mentions the trade-off.",
+      "ifNotYet": "Revisit g8-s05-l04. Set up the pan again with rice for fish, and write down both numbers for each pour.",
+      "standards": ["MS-ESS3-3", "MS-ETS1-1", "MS-ETS1-4"],
+      "lessons": ["g8-s05-l03", "g8-s05-l04"]
+    }
+  ]
+}

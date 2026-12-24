@@ -1,0 +1,157 @@
+{
+  "id": "g7-m10-l02",
+  "order": 2,
+  "title": "Equally likely outcomes",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.SP.C.7.a", "MP4"],
+  "objective": "Your child builds a uniform probability model: a list of all the outcomes of a chance process, each with the same probability, 1 divided by the number of outcomes. They use the model to find the probability of an event by counting the outcomes in it (the chance of rolling an even number is 3/6, the chance that a girl is picked from a class of 12 girls and 18 boys is 12/30), and they tell when outcomes are not equally likely.",
+  "objectiveChild": "I can find a probability when every outcome is equally likely by counting the outcomes that fit.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Index cards cut into small tiles",
+    "A marker",
+    "Two paper bags",
+    "A paper plate",
+    "A paper clip",
+    "Crayons or colored pencils",
+    "A number cube",
+    "A bowl",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "sample space", "meaning": "The list of every possible outcome of a chance process. Rolling a number cube has the sample space 1, 2, 3, 4, 5, 6."},
+    {"word": "equally likely", "meaning": "Having the same chance. Each face of a fair number cube is equally likely."},
+    {"word": "probability model", "meaning": "A list of the outcomes of a chance process together with the probability of each one."},
+    {"word": "uniform probability model", "meaning": "A probability model in which every outcome has the same probability."},
+    {"word": "at random", "meaning": "Chosen by chance, so that no outcome is favored, like drawing a name from a hat without looking."},
+    {"word": "fair", "meaning": "Not weighted or tricked, so the model's chances are right. A fair coin lands heads up half the time in the long run."}
+  ],
+  "prerequisites": ["g7-m10-l01"],
+  "checks": [
+    {
+      "id": "g7-m10-l02-c1",
+      "prompt": "Say: 'You roll a fair number cube. What is the sample space? What is the probability of rolling a number greater than 4? Of rolling an even number?'",
+      "lookFor": "The sample space is 1, 2, 3, 4, 5, 6, each with probability 1/6. Greater than 4 is 5 or 6, so 2/6 = 1/3. Even is 2, 4 or 6, so 3/6 = 1/2. Your child names the outcomes before counting them.",
+      "ifNotYet": "Write the six outcomes on six index cards, then put a check on each card that fits the event and count the checks. Do one number cube event a day for a week, then ask again.",
+      "standards": ["7.SP.C.7.a"],
+      "milestone": "All checks right on one day, with the outcomes listed before counting."
+    },
+    {
+      "id": "g7-m10-l02-c2",
+      "prompt": "Say: 'A class has 25 students: 14 girls and 11 boys. The teacher picks one student at random to lead the line. What is the probability that Jada, one of the girls, is picked? That a girl is picked? That a boy is picked?'",
+      "lookFor": "Jada: 1/25, because each of the 25 students is an equally likely outcome. A girl: 14/25. A boy: 11/25. The last two add to 25/25 = 1.",
+      "ifNotYet": "Make 25 name cards (14 marked G and 11 marked B), put them in a bag and ask 'How many cards are there? How many of them are Jada? How many are girls?' Do one 'pick a person' question a day for a week.",
+      "standards": ["7.SP.C.7.a"],
+      "milestone": "All checks right on one day, with the outcomes listed before counting."
+    },
+    {
+      "id": "g7-m10-l02-c3",
+      "prompt": "Say: 'Letter tiles spelling PROBABILITY go into a bag, one tile for each letter. You pull one tile at random. What is the probability of pulling a B? Of pulling a B or an I? Your friend says each letter P, R, O, B, A, I, L, T, Y has a 1/9 chance. Is that right?'",
+      "lookFor": "There are 11 tiles. B: 2/11. B or I: 4/11. The friend is wrong: the 11 tiles are equally likely, but the 9 letters are not, because B and I each have two tiles.",
+      "ifNotYet": "Make the 11 tiles on index cards and pull them yourselves. Ask 'What is equally likely here, the tiles or the letters?' Do one letter-tile bag a day for a week, then ask again.",
+      "standards": ["7.SP.C.7.a"],
+      "milestone": "All checks right on one day, with the outcomes listed before counting."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m10-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Equally likely outcomes",
+        "instructions_parent": "For every problem, your child first writes the equally likely outcomes (or says how many there are) in the work space, then writes the probability as a fraction in the box.",
+        "items": [
+          {"type": "info", "text": "A game spinner at a school fair has 10 equal sections numbered 1 to 10. Use it for problems 1 to 4.", "visual": {"kind": "spinner", "size": 1.8, "sections": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"]}},
+          {"type": "problem", "text": "What is the probability of spinning a 7?", "answer": "box", "work": 0.3},
+          {"type": "problem", "text": "What is the probability of spinning an even number?", "answer": "box", "work": 0.4},
+          {"type": "problem", "text": "What is the probability of spinning a number greater than 7?", "answer": "box", "work": 0.4},
+          {"type": "problem", "text": "What is the probability of spinning an 11?", "answer": "box", "work": 0.3},
+          {"type": "problem", "text": "A class has 13 girls and 15 boys. One student is chosen at random. What is the probability that Diego, one of the boys, is chosen? That a boy is chosen?", "answer": "box", "work": 0.4, "box_width": 2.2},
+          {"type": "problem", "text": "Letter tiles for TENNESSEE go into a bag, one tile for each letter. What is the probability of pulling an E? Of pulling an N or an S?", "answer": "box", "work": 0.5, "box_width": 2.2},
+          {"type": "problem", "text": "You roll a fair number cube. What is the probability of rolling a multiple of 3?", "answer": "box", "work": 0.4},
+          {"type": "problem", "text": "A family writes the 7 days of the week on slips and draws one to pick pizza night. Write a uniform probability model. Then find the probability of a day whose name starts with T.", "answer": "lines", "lines": 2, "work": 0.5},
+          {"type": "problem", "text": "A gumball machine has 4 red, 6 yellow and 10 green gumballs. You get one at random. What is the probability it is red? That it is not green?", "answer": "box", "work": 0.4, "box_width": 2.2},
+          {"type": "problem", "text": "A spinner has a red section that covers half the plate and a blue and a yellow section that each cover a quarter. Yuki says the chance of red is 1/3 because there are 3 sections. What is the mistake, and what is the right probability?", "answer": "lines", "lines": 2, "visual": {"kind": "spinner", "size": 1.4, "sections": [{"label": "red", "size": 2}, {"label": "blue"}, {"label": "yellow"}]}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "When every outcome is equally likely, each one has probability 1 divided by the number of outcomes. The probability of an event is the number of outcomes in it divided by the number of outcomes in all.", "show": [{"text": "Number cube: 1, 2, 3, 4, 5, 6"}, {"text": "Each outcome: 1/6"}, {"text": "Even: 3 out of 6 = 1/2"}]},
+      {
+        "type": "choose",
+        "say": "A spinner has 8 equal sections numbered 1 to 8. What is the probability of spinning a 3?",
+        "options": [{"text": "3/8"}, {"text": "1/8"}, {"text": "1/3"}],
+        "answer": 1,
+        "hints": [
+          "How many sections are there in all? Are they all the same size?",
+          "How many of the sections show the number we want?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Same spinner, 8 equal sections numbered 1 to 8. What is the probability of spinning a number less than 4?",
+        "options": [{"text": "3/8"}, {"text": "4/8"}, {"text": "1/4"}],
+        "answer": 0,
+        "hints": [
+          "List the numbers on the spinner that are less than 4. Is 4 itself less than 4?",
+          "How many outcomes are in your list, out of how many in all?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A class has 12 girls and 18 boys. One student is picked at random. What is the probability that a boy is picked?",
+        "options": [{"text": "2/5"}, {"text": "18/12"}, {"text": "3/5"}],
+        "answer": 2,
+        "hints": [
+          "How many students are in the class in all?",
+          "Boys out of all the students: what fraction is that, in simplest form?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Does each chance process have equally likely outcomes?",
+        "bins": [{"text": "Equally likely outcomes"}, {"text": "Not equally likely"}],
+        "items": [
+          {"text": "Rolling a fair number cube", "bin": 0},
+          {"text": "Drawing one name from a hat with each name on one slip", "bin": 0},
+          {"text": "A spinner with one half section and two quarter sections", "bin": 1},
+          {"text": "Flipping a fair coin", "bin": 0},
+          {"text": "Guessing the color of the next car that drives by", "bin": 1}
+        ],
+        "hints": [
+          "For each one, ask: does any outcome have more room, more copies or more of a reason to come up?",
+          "Is the half section of the spinner the same size as a quarter section? Are all car colors equally common?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The letter tiles for MATHEMATICS go into a bag, one tile for each letter. What is the probability of pulling an M?",
+        "options": [{"text": "1/11"}, {"text": "2/11"}, {"text": "2/9"}],
+        "answer": 1,
+        "hints": [
+          "How many tiles are in the bag? Count every letter of the word, even the repeats.",
+          "How many of the tiles are M?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You roll a fair number cube. Which event has a probability of 1/2?",
+        "options": [{"text": "Rolling a 6"}, {"text": "Rolling a number less than 3"}, {"text": "Rolling an odd number"}],
+        "answer": 2,
+        "hints": [
+          "For each event, list the faces that fit it.",
+          "Which event has half of the six faces in it?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You listed equally likely outcomes and counted the ones in each event.",
+        "offscreen": "Write the names of everyone in your family on slips of paper. What is the chance of picking you? Of picking a grown-up?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "id": "g8-r01-l07",
+  "order": 7,
+  "title": "Old stories made new: myths in modern fiction",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.8.9", "RL.8.2"],
+  "objective": "Your child analyzes how a modern story draws on the Greek myth of Daedalus and Icarus, borrowing its theme, its pattern of events and its character types, and how the author makes the old material new by changing the ending, the blame and the point of view. They also state each text's theme and trace how the modern story's theme develops from beginning to end.",
+  "objectiveChild": "I can explain how a modern story borrows from a myth and makes it new, and how its theme develops.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The myth Daedalus and Icarus and the story Ninety-Two, printed in large type",
+    "A feather or a drawing of one",
+    "A baseball or any ball",
+    "Index cards",
+    "A large sheet of paper for a three-column chart",
+    "Paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "myth", "meaning": "A very old traditional story, often about gods and heroes, that a people told to explain the world or teach a lesson."},
+    {"word": "character type", "meaning": "A kind of character that shows up in many stories, such as the clever inventor or the young person who ignores a warning."},
+    {"word": "pattern of events", "meaning": "A shape of story that repeats, such as a warning, a rise and a fall."},
+    {"word": "retelling", "meaning": "A new version of an old story, told in different words or a different setting."},
+    {"word": "theme", "meaning": "A message or big idea about life that a story shows, said as a full sentence."},
+    {"word": "ligament", "meaning": "A tough band in the body that holds bones together at a joint, such as the elbow."}
+  ],
+  "prerequisites": ["g8-r01-l04", "g8-r01-l02"],
+  "checks": [
+    {
+      "id": "g8-r01-l07-c1",
+      "prompt": "Ask: 'How does Ninety-Two draw on the myth of Daedalus and Icarus? Name what it keeps and two things it changes, and explain why the changes matter.'",
+      "lookFor": "Kept: the maker father (Dad \"built my brother's arm,\" \"I built the wings\"), the warned son who goes too high (Kai), the warning about a limit (the middle path and the seventy-five pitch rule), the rise toward the sun (the radar guns and scouts) and the fall (the torn ligament). Changed: Kai survives and learns; the blame is shared by Dad, Coach Dale and the scouts; a sister narrates; Kai chooses the limit himself at the end. Why: the story becomes about learning limits and the responsibility of the adults, not only punishment for pride.",
+      "ifNotYet": "Fill three rows of the chart together: Icarus, Daedalus, the sun. Then ask 'How does the myth end? How does Ninety-Two end? Why might the author change that?'",
+      "standards": ["RL.8.9"],
+      "milestone": "Analyzes how a modern story draws on a myth and makes the material new."
+    },
+    {
+      "id": "g8-r01-l07-c2",
+      "prompt": "Ask: 'What is a theme of Ninety-Two, and how does it develop from beginning to end? How is it different from the myth's theme?'",
+      "lookFor": "A full-sentence theme, such as \"Talent needs limits, and the people who give us our gifts must also teach us when to stop.\" Beginning: Dad's rules and \"Knowing when to stop is the hard part.\" Middle: Kai sees Dad stand up but chooses the radar guns and is hurt. End: Kai leaves the radar gun in the backpack and throws a pitch \"nobody measured.\" The myth's theme is closer to a warning that ignoring wise limits destroys you, with no second chance.",
+      "ifNotYet": "Read paragraph 3 and the last paragraph of Ninety-Two aloud. Ask 'What did Kai learn between these two moments? Say it as a lesson for anyone.'",
+      "standards": ["RL.8.2", "RL.8.9"],
+      "milestone": "Traces how a theme develops and compares it with the theme of a source myth."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-r01-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Old stories made new: myths in modern fiction",
+        "instructions_parent": "Your child reads the myth aloud alone, then reads Ninety-Two silently. Then read each task aloud and let your child answer in writing, citing words and a paragraph number from each text.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "What warning does Daedalus give Icarus? Quote it.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Which rule in the modern story most closely matches Daedalus's warning? Explain the match.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "What plays the part of the sun in Ninety-Two? Give two pieces of evidence.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Find two character types from the myth in the modern story and explain each match.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "How is the ending of Ninety-Two different from the ending of the myth? Why might the author have made this change?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Coach Dale has no match in the myth. Why might the author have added him? What does he add to the story's meaning?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "What does Kai mean by \"That's the point\" in the last paragraph? How does this ending show the theme?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Write a paragraph analyzing how Ninety-Two draws on the myth of Icarus and makes it new. Include one thing kept, two things changed and how the changes affect the story's theme.", "answer": "lines", "lines": 5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Daedalus and Icarus and Ninety-Two together before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Writers have borrowed from myths for thousands of years. The question is always: what did the new author keep, and what did they change?",
+        "show": {"text": "Old myth + new setting + changes = a story made new"}
+      },
+      {
+        "type": "choose",
+        "say": "In Ninety-Two, what plays the part of the sun that Icarus flew toward?",
+        "options": [
+          {"text": "The radar guns and the scouts behind home plate"},
+          {"text": "The clicker that counts pitches"},
+          {"text": "The garage where Kai does his exercises"}
+        ],
+        "answer": 0,
+        "hints": [
+          "What does Kai keep climbing toward, pitch after pitch?",
+          "Kai says he liked something better than his dad's rules. What was it?"
+        ],
+        "praise": "Yes. Kai climbs toward the numbers the way Icarus climbs toward the sun."
+      },
+      {
+        "type": "choose",
+        "say": "Which rule in Ninety-Two matches Daedalus's warning to fly the middle path?",
+        "options": [
+          {"text": "Kai made the travel team at fifteen."},
+          {"text": "No more than seventy-five pitches in a game."},
+          {"text": "The narrator's job is the clicker."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Daedalus's warning is a limit. Which choice is a limit?",
+          "Which one did Dad set to keep Kai safe?"
+        ],
+        "praise": "Right. Both are limits set by the father who made the wings."
+      },
+      {
+        "type": "sort",
+        "say": "Did Ninety-Two keep each detail from the myth, or change it?",
+        "bins": [{"text": "Kept"}, {"text": "Changed"}],
+        "items": [
+          {"text": "A father who is a skilled maker gives his son a warning.", "bin": 0},
+          {"text": "The son goes too high and falls.", "bin": 0},
+          {"text": "The son survives and gets a second chance.", "bin": 1},
+          {"text": "A coach and scouts share the blame.", "bin": 1}
+        ],
+        "hints": [
+          "For each one, does it happen in the myth too?",
+          "What happens to Icarus at the end of the myth?"
+        ],
+        "praise": "Right. The pattern stays, but the ending and the blame are new."
+      },
+      {
+        "type": "choose",
+        "say": "Why might the author let Kai survive instead of following the myth's ending?",
+        "options": [
+          {"text": "Because baseball is less dangerous than flying."},
+          {"text": "So that Coach Dale can be the hero."},
+          {"text": "So the story can be about learning limits, not only being punished for ignoring them."}
+        ],
+        "answer": 2,
+        "hints": [
+          "What does Kai do with the radar gun at the end?",
+          "Can Icarus learn anything after his fall?"
+        ],
+        "praise": "Yes. The second chance lets Kai choose the middle path himself."
+      },
+      {
+        "type": "order",
+        "say": "Put these moments in the order the theme develops in Ninety-Two.",
+        "items": [
+          {"text": "Dad says knowing when to stop is the hard part."},
+          {"text": "Kai sees Dad stand up and turns back to the radar guns."},
+          {"text": "Kai says he heard Dad but liked the numbers better."},
+          {"text": "Kai leaves the radar gun in the backpack and throws a pitch nobody measures."}
+        ],
+        "hints": [
+          "Which moment sets up the lesson before anything goes wrong?",
+          "Which moment happens in the car after the doctor?"
+        ],
+        "praise": "Right. The theme grows from a warning, to a mistake, to a choice."
+      },
+      {
+        "type": "done",
+        "say": "You found an ancient myth inside a modern story and explained what made it new!",
+        "offscreen": "Think of a movie or book that borrows an old story, like Cinderella or the tortoise and the hare. Tell a grown-up one thing it kept and one thing it changed."
+      }
+    ]
+  }
+}

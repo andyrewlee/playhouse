@@ -1,0 +1,101 @@
+{
+  "id": "k3-h02-l02",
+  "order": 2,
+  "title": "My street and my town",
+  "strand": "history",
+  "domain": "Geography",
+  "standards": ["D2.Geo.1.K-2"],
+  "objective": "Your child walks along your street, notes things that stay put, and makes a map that shows them in order. They show that home is on a street, and that the street is in a town.",
+  "objectiveChild": "I can make a map of my street and tell what comes next.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": ["Paper on a clipboard or stiff book", "A pencil and crayons", "About a meter of string or tape", "8 blocks or small boxes", "2 toy cars", "A small toy person", "A die"],
+  "vocabulary": [
+    { "word": "street", "meaning": "A road with homes or other buildings along it." },
+    { "word": "town", "meaning": "A place with many streets where people live and work." },
+    { "word": "landmark", "meaning": "Something easy to see that stays put and helps you find your way." },
+    { "word": "address", "meaning": "The number, street and town that tell where a home is." }
+  ],
+  "prerequisites": ["k3-h02-l01"],
+  "checks": [
+    {
+      "id": "k3-h02-l02-c1",
+      "prompt": "Give your child paper. Say: 'Draw a map that shows a friend how to walk from the corner to our door. What will they see on the way?'",
+      "lookFor": "A line for the street, your home and at least two landmarks in the right order.",
+      "ifNotYet": "Walk it again and take a photo of three landmarks. Put the photos in order along a string, then draw.",
+      "standards": ["D2.Geo.1.K-2"],
+      "milestone": "Makes a map of a familiar street with things in order."
+    },
+    {
+      "id": "k3-h02-l02-c2",
+      "prompt": "Give your child three sheets of paper: small, medium and large. Say: 'Which one is our home, which is our street and which is our town? Show me how they go together.'",
+      "lookFor": "Puts home on the street and the street on the town, and says that home is in both.",
+      "ifNotYet": "Nest three bowls and name them home, street and town. Ask 'Where are you now?' each time you come in the door.",
+      "standards": ["D2.Geo.1.K-2"],
+      "milestone": "Makes a map of a familiar street with things in order."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-h02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "My street and my town",
+        "instructions_parent": "Read each one aloud. Your child tells you the words for number 4, and you write them or help. Order is what to look for in the maps, not size.",
+        "items": [
+          { "type": "oral", "text": "Tell me three things we would pass on our street, in order." },
+          { "type": "choice", "text": "Which would help someone find a house?", "choices": ["a big tree", "a parked car", "a bird"] },
+          { "type": "problem", "text": "Sam walks from his house to the school. Draw his path. What does he pass?", "answer": "none", "visual": { "kind": "figure", "width": 6, "height": 1.7, "shapes": [
+            { "rect": [0.1, 0.3, 5.8, 0.4], "fill": "gray" },
+            { "rect": [0.3, 0.75, 0.7, 0.5], "fill": "yellow" }, { "poly": [0.2, 1.25, 1.1, 1.25, 0.65, 1.62], "fill": "wood" }, { "text": "house", "at": [0.4, 0.06], "size": 13 },
+            { "rect": [1.95, 0.75, 0.14, 0.4], "fill": "wood" }, { "circle": [2.02, 1.32, 0.3], "fill": "grass" }, { "text": "tree", "at": [1.85, 0.06], "size": 13 },
+            { "rect": [3.0, 0.75, 0.95, 0.65], "fill": "water" }, { "text": "store", "at": [3.25, 0.06], "size": 13 },
+            { "rect": [4.6, 0.75, 1.2, 0.8], "fill": "stone" }, { "rect": [5.08, 0.75, 0.24, 0.35], "fill": "wood" }, { "text": "school", "at": [4.95, 0.06], "size": 13 } ] } },
+          { "type": "problem", "text": "I live on ______________________.\nMy town is ______________________.", "answer": "none" },
+          { "type": "problem", "text": "Draw a map of a make-believe street with a house, a tree and a store. Put the tree in the middle.", "answer": "space", "space": 1.15 },
+          { "type": "oral", "text": "Now the store on your street moves to a new place. What should you do to your map? Why?" }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "A street map shows what you pass, in order. Let's find our way!", "show": [{ "picture": "house" }, { "picture": "tree" }, { "picture": "school" }] },
+      {
+        "type": "choose",
+        "say": "You tell a friend how to find a house. Which one helps?",
+        "options": [{ "picture": "cat" }, { "picture": "tree" }, { "picture": "cloud" }],
+        "answer": 1,
+        "hints": ["Which one will still be there tomorrow?", "Cats walk off and clouds blow away. What stays put?"]
+      },
+      {
+        "type": "choose",
+        "say": "On this street there is a house, then a tree, then a school. You leave the house and walk to the school. What do you pass?",
+        "options": [{ "picture": "tree" }, { "picture": "lake" }, { "picture": "farm" }],
+        "answer": 0,
+        "hints": ["What did I say between the house and the school?", "Say it in order: house, then what?"]
+      },
+      {
+        "type": "order",
+        "say": "Put them in order from smallest to biggest.",
+        "items": [{ "text": "my room" }, { "text": "my home" }, { "text": "my street" }, { "text": "my town" }],
+        "hints": ["Which one fits inside all the others?", "Your room is in your home. What is your home on?"]
+      },
+      {
+        "type": "choose",
+        "say": "You're at home, in your kitchen. Are you in your town?",
+        "options": [{ "text": "No, only when I go out" }, { "text": "Yes, my home is in my town" }],
+        "answer": 1,
+        "hints": ["Think of the three papers. What was the little one on top of?", "Your home is on a street. Where is the street?"]
+      },
+      {
+        "type": "choose",
+        "say": "You walk from the corner past a mailbox, then a tree, to your door. Now you walk back to the corner. What do you pass first?",
+        "options": [{ "text": "the mailbox" }, { "text": "the tree" }],
+        "answer": 1,
+        "hints": ["You're at your door now. Which one is right next to it?", "The way back goes in the opposite order. What came last before?"]
+      },
+      { "type": "done", "say": "You could guide the pizza home!", "offscreen": "Next time you go home, tell the grown-up when to turn." }
+    ]
+  }
+}

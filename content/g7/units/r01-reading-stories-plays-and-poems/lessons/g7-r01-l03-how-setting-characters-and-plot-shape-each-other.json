@@ -1,0 +1,166 @@
+{
+  "id": "g7-r01-l03",
+  "order": 3,
+  "title": "How setting, characters and plot shape each other",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.7.3", "RL.7.1"],
+  "objective": "Your child analyzes how the elements of a story interact: how the setting shapes the characters, how the setting and the characters' choices drive the plot, and how the events change the characters in return. They support each link with several pieces of cited evidence.",
+  "objectiveChild": "I can explain how a story's setting, characters and plot shape each other, and prove it with evidence.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The story Low Tide at Crane Point, printed in large type with numbered paragraphs",
+    "A baking sheet or a gray towel",
+    "A strip of blue paper or a ribbon",
+    "A handful of dried black beans or dark pebbles",
+    "A salt shaker and a pepper shaker",
+    "A mug",
+    "A cup and a spoon",
+    "A tissue",
+    "A large sheet of paper and a marker",
+    "Index cards",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "setting", "meaning": "Where and when a story takes place, including the weather, the land and the way people live there."},
+    {"word": "story elements", "meaning": "The parts that make up a story: setting, characters, plot, conflict and theme."},
+    {"word": "interact", "meaning": "To act on each other, so that a change in one causes a change in another."},
+    {"word": "conflict", "meaning": "The problem or struggle that drives a story, such as a person against nature or against another person."},
+    {"word": "causeway", "meaning": "A road built across water or marsh, which can flood at high tide."}
+  ],
+  "prerequisites": ["g7-r01-l02"],
+  "checks": [
+    {
+      "id": "g7-r01-l03-c1",
+      "prompt": "Ask: 'How does the island setting shape Junie and Aunt Ro? Cite at least two pieces of evidence for each.'",
+      "lookFor": "Aunt Ro plans her day \"around a number like 11:42,\" insists on \"Not eleven-oh-five. Eleven\" and talks \"fast and without wasting any,\" because the tide rules island life. Junie checks the tide card, knows the bell buoy is \"on the left side of the channel,\" knows \"Mussels grow on the high ground\" and listens carefully, because growing up there taught her to pay attention.",
+      "ifNotYet": "Ask about one character at a time: 'What does Junie notice that Eli doesn't? Where could she have learned that?' Find the paragraph together, then ask 'Would someone from Boston know this?'",
+      "standards": ["RL.7.3", "RL.7.1"],
+      "milestone": "Analyzes how a setting shapes characters, with several pieces of cited evidence."
+    },
+    {
+      "id": "g7-r01-l03-c2",
+      "prompt": "Ask: 'Explain how the setting and the characters' choices together cause the danger and the rescue, and how those events change Eli.'",
+      "lookFor": "The fog and the rising tide (setting) plus Eli forgetting the time (character) cause the danger; Junie's island knowledge of the bell buoy and the mussel ridge (character shaped by setting) gets them home, while Eli's phone \"could not tell him where the water was going.\" Afterward Eli copies the tide times \"right under his friends' phone numbers\" and asks what else the island would tell him, a change from \"Roads don't have schedules.\"",
+      "ifNotYet": "Draw two arrows on the story web together: one from Setting to Plot and one from Characters to Plot. Ask 'Would the danger happen without the fog? Without Eli forgetting the time?' Then draw the arrow from Plot back to Eli.",
+      "standards": ["RL.7.3"],
+      "milestone": "Analyzes how setting, characters and plot interact."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-r01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How setting, characters and plot shape each other",
+        "instructions_parent": "Reread the story together; your child reads from \"He looked. The mainland was gone.\" to \"Stay on the black.\" alone. Your child answers each task in writing and cites evidence each time.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "A tourist asks why tide times are posted all over Crane Point. Name three ways the tide shapes daily life there. Cite the text.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "How does Aunt Ro's way of talking fit the place she grew up? Give two pieces of evidence.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "What does Eli's comment \"Roads don't have schedules\" show about how his old setting shaped him?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name two things Junie knows that only someone who grew up on the island would know.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Which choice of Eli's helps put them in danger? Cite it.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Eli's friend Tomasz texts: \"Why didn't you just use your phone?\" Answer with the line that explains it.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Nkechi says the fog didn't matter, since they just walked home. How does the fog change the plot? What can't the characters do once it arrives?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "How does Aunt Ro feel when they come back, and how do you know? She never says it. Give two pieces of evidence.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "How has Eli changed by the end? Give evidence from the beginning and from the end.", "answer": "lines", "lines": 4},
+          {"type": "write", "text": "For the library's reading contest, write one paragraph on how the setting, characters and plot of this story shape each other, with at least three pieces of cited evidence.", "lines": 6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Low Tide at Crane Point together and draw the story web before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "In a good story, the setting shapes the characters, the characters' choices drive the plot, and the plot changes the characters.",
+        "show": {"text": "Setting shapes characters. Setting and choices drive the plot. The plot changes the characters."}
+      },
+      {
+        "type": "choose",
+        "say": "How has the island setting shaped Aunt Ro?",
+        "options": [
+          {"text": "She is afraid of the water and never goes near it."},
+          {"text": "She plans her day by the tide and insists on exact times."},
+          {"text": "She wishes she lived in Boston."}
+        ],
+        "answer": 1,
+        "hints": [
+          "What does Aunt Ro say about when the kids must be back?",
+          "Why would a few minutes matter so much on an island where the road floods?"
+        ],
+        "praise": "Yes. Living by the tide made her exact about time."
+      },
+      {
+        "type": "sort",
+        "say": "Was each event caused mostly by the setting, or mostly by a character's choice?",
+        "bins": [{"text": "Caused by the setting"}, {"text": "Caused by a character's choice"}],
+        "items": [
+          {"text": "Fog swallows the steeple and the pier.", "bin": 0},
+          {"text": "The channel fills until it is knee-deep.", "bin": 0},
+          {"text": "Eli keeps raking long after his own bucket is full.", "bin": 1},
+          {"text": "They walk toward the bell, not the way Eli's phone points.", "bin": 1}
+        ],
+        "hints": [
+          "Which of these would happen even if nobody were on the flats at all?",
+          "Which ones happen because of something Eli or Junie decides to do?"
+        ],
+        "praise": "Right. The danger comes from the place and from a choice, working together."
+      },
+      {
+        "type": "choose",
+        "say": "Why can't Eli's phone get them home?",
+        "options": [
+          {"text": "It shows where he is but not where the water is going."},
+          {"text": "The battery dies in the cold."},
+          {"text": "Junie takes it away from him."}
+        ],
+        "answer": 0,
+        "hints": [
+          "What does the map show when Eli looks at it?",
+          "On the flats, what matters more than where you are standing right now?"
+        ],
+        "praise": "Yes. A tool from his old setting doesn't fit the danger of this one."
+      },
+      {
+        "type": "choose",
+        "say": "Which details show that growing up on the island shaped Junie? Choose all that fit.",
+        "options": [
+          {"text": "She knows which side of the channel the bell buoy is on."},
+          {"text": "She knows mussels grow on the high ground."},
+          {"text": "She checks the tide card before they start digging."},
+          {"text": "She eats cereal at breakfast."}
+        ],
+        "answer": [0, 1, 2],
+        "hints": [
+          "For each one, ask: would a kid from a city know or do this?",
+          "Which one could be true of anyone, anywhere?"
+        ],
+        "praise": "Right. Three pieces of evidence that the place taught her what to notice."
+      },
+      {
+        "type": "choose",
+        "say": "How do the events of the story change Eli?",
+        "options": [
+          {"text": "He decides to move back to Boston as soon as he can."},
+          {"text": "He stops talking to Junie because she was right."},
+          {"text": "He copies the tide times into his notebook and asks Junie what else the island can tell him."}
+        ],
+        "answer": 2,
+        "hints": [
+          "At the start, what does Eli say about roads and schedules?",
+          "Where does Eli write the tide times, and what is written right above them?"
+        ],
+        "praise": "Yes. The plot changed how Eli sees the place he lives."
+      },
+      {
+        "type": "done",
+        "say": "You showed how setting, characters and plot shape each other, with evidence!",
+        "offscreen": "Think of a movie your family likes. Tell a grown-up one way its setting shaped a character and one event that happened because of where they were."
+      }
+    ]
+  }
+}

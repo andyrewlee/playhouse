@@ -1,0 +1,149 @@
+{
+  "id": "g4-m10-l02",
+  "order": 2,
+  "title": "Add tenths and hundredths",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NF.C.5", "MP2"],
+  "objective": "Your child adds a fraction with denominator 10 to a fraction with denominator 100 by first renaming the tenths as hundredths, so both have pieces of the same size: 3/10 + 4/100 = 30/100 + 4/100 = 34/100. They model it with dimes and pennies and on a hundredths grid, and solve short word problems about money and length.",
+  "objectiveChild": "I can add tenths and hundredths by renaming the tenths as hundredths first.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A plastic cup",
+    "10 dimes",
+    "30 pennies",
+    "Index cards",
+    "Paper hundredths grids",
+    "Colored pencils in two colors",
+    "A stuffed animal to play Teddy",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "rename", "meaning": "Write the same amount a different way, such as writing 3/10 as 30/100."},
+    {"word": "like denominators", "meaning": "Fractions with the same bottom number, so their pieces are the same size and can be added straight away."},
+    {"word": "sum", "meaning": "The answer when you add."}
+  ],
+  "prerequisites": ["g4-m10-l01"],
+  "checks": [
+    {
+      "id": "g4-m10-l02-c1",
+      "prompt": "Write 3/10 + 4/100 on paper. Say: 'Show me this with coins or a grid, then write the sum as one fraction.'",
+      "lookFor": "3 dimes and 4 pennies (or 3 columns and 4 squares), the tenths renamed as 30/100, and 30/100 + 4/100 = 34/100.",
+      "ifNotYet": "Trade the 3 dimes for pennies first, then count all the pennies. Write each step under the coins. Add one tenths-and-hundredths pair with coins each day for a week, then ask again.",
+      "standards": ["4.NF.C.5"],
+      "milestone": "All checks right on one day, with the tenths renamed before adding."
+    },
+    {
+      "id": "g4-m10-l02-c2",
+      "prompt": "Say: 'Ana walked 5/10 of a mile to the park and then 25/100 of a mile to the library. How far did Ana walk in all?'",
+      "lookFor": "75/100 of a mile, from 5/10 = 50/100 and 50/100 + 25/100 = 75/100, with the unit said.",
+      "ifNotYet": "Shade the two walks in two colors on one hundredths grid, then count the colored squares. Ask 'What is the whole here?' Solve one story a day for a week, then ask again.",
+      "standards": ["4.NF.C.5"],
+      "milestone": "All checks right on one day, with the tenths renamed before adding."
+    },
+    {
+      "id": "g4-m10-l02-c3",
+      "prompt": "Say: 'Teddy says 2/10 + 3/100 = 5/110. Is Teddy right? What should it be?'",
+      "lookFor": "No. Tenths and hundredths are different-size pieces and denominators are never added. 2/10 = 20/100, so the sum is 23/100.",
+      "ifNotYet": "Build 2 dimes and 3 pennies and ask 'Is this 5 of anything?' Then trade the dimes for pennies and count. Ask again with 4/10 + 6/100 on a new day.",
+      "standards": ["4.NF.C.5"],
+      "milestone": "All checks right on one day, with the tenths renamed before adding."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m10-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Add tenths and hundredths",
+        "instructions_parent": "Your child renames the tenths as hundredths, writes the step small beside each sum, and writes the answer in the box. Dimes and pennies help on any problem.",
+        "items": [
+          {"type": "equation", "expression": "1/10 + 2/100 = ___"},
+          {"type": "equation", "expression": "4/10 + 6/100 = ___"},
+          {"type": "equation", "expression": "7/10 + 3/100 = ___"},
+          {"type": "equation", "expression": "2/10 + 45/100 = ___"},
+          {"type": "equation", "expression": "5/100 + 3/10 = ___", "text": "Watch the order."},
+          {"type": "problem", "text": "Amara empties a coat pocket and finds 6 dimes and 8 pennies. What fraction of a dollar is that?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Rafael biked 3/10 of a kilometer to the pool, then 15/100 of a kilometer more to the library. How far did Rafael bike?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Teddy says 5/10 + 4/100 = 9/100. Is Teddy right? Explain.", "answer": "lines", "lines": 2},
+          {"type": "equation", "expression": "8/10 + 12/100 = ___", "text": "Dalia's pitcher has 8/10 of a liter of lemonade. Dalia pours in 12/100 of a liter more. How much lemonade is in the pitcher?"},
+          {"type": "problem", "text": "A sticker costs 56 cents. Show two different ways to pay with dimes and pennies, and write each as tenths plus hundredths of a dollar.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To add tenths and hundredths, rename the tenths as hundredths first. Then the pieces are the same size and you can add them.", "show": [{"text": "3/10 + 4/100"}, {"text": "="}, {"text": "30/100 + 4/100"}, {"text": "="}, {"text": "34/100"}]},
+      {
+        "type": "choose",
+        "say": "What is 2/10 + 5/100?",
+        "options": [{"text": "25/100"}, {"text": "7/100"}, {"text": "7/110"}],
+        "answer": 0,
+        "hints": [
+          "Rename 2/10 as hundredths first. How many hundredths is it?",
+          "Now both fractions are hundredths. Add the top numbers and keep 100 on the bottom."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A jar has 60 hundredths of a dollar in dimes. You put in 25 hundredths more in pennies. How many hundredths of a dollar are in the jar in all?",
+        "a": 60,
+        "b": 25,
+        "op": "+",
+        "options": [31, 85, 850],
+        "answer": 85,
+        "hints": [
+          "Both amounts are in hundredths, so you can add them straight away.",
+          "Add the tens first, then the ones."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You have 3 dimes and 7 pennies. What fraction of a dollar is that?",
+        "options": [{"text": "10/100"}, {"text": "37/10"}, {"text": "37/100"}],
+        "answer": 2,
+        "hints": [
+          "How many pennies is 1 dime worth? So how many is 3 dimes worth?",
+          "A dollar is 100 pennies. Add the pennies to what the dimes are worth."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy says 4/10 + 3/100 = 7/100. What did Teddy forget?",
+        "options": [{"text": "Nothing, Teddy is right"}, {"text": "To rename 4/10 as 40/100"}, {"text": "To add the bottom numbers"}],
+        "answer": 1,
+        "hints": [
+          "Are tenths and hundredths the same size pieces?",
+          "Which fraction has to be renamed before the two can be added?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sum is equal to 52/100?",
+        "options": [{"text": "5/100 + 2/10"}, {"text": "5/10 + 2/100"}, {"text": "5/10 + 2/10"}],
+        "answer": 1,
+        "hints": [
+          "Rename the tenths in each sum as hundredths, then add.",
+          "52 hundredths is 5 tenths and 2 hundredths. Which sum has 5 tenths?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ana ran 4/10 of a mile, then 35/100 of a mile more. How far did Ana run in all?",
+        "options": [{"text": "39/100 of a mile"}, {"text": "39/110 of a mile"}, {"text": "75/100 of a mile"}],
+        "answer": 2,
+        "hints": [
+          "Rename 4/10 as hundredths. How many hundredths is it?",
+          "Add the hundredths from the first run to the hundredths from the second run."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You added tenths and hundredths by making the pieces the same size.",
+        "offscreen": "Grab a handful of dimes and pennies. Write what part of a dollar you have as tenths plus hundredths, then as one fraction."
+      }
+    ]
+  }
+}

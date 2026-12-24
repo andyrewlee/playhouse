@@ -1,0 +1,147 @@
+{
+  "id": "g1-l02-l04",
+  "order": 4,
+  "title": "Word groups and definitions",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.1.5.a", "L.1.5.b"],
+  "objective": "With your help, your child sorts words into groups such as colors, clothing, food and animals, and talks about what makes something belong in a group. Your child then defines a word by its group and one or two key features: a duck is a bird that swims; a tiger is a large cat with stripes.",
+  "objectiveChild": "I can sort words into groups and tell what a word means by its group and what makes it special.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "9 index cards or paper squares",
+    "A marker",
+    "4 bowls, baskets or sheets of paper to sort into",
+    "A banana",
+    "A yellow sock",
+    "A spoon",
+    "A crayon",
+    "A basket of about 12 mixed things from around the house",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "group", "meaning": "Things that belong together because they are alike in some way, like colors or clothing."},
+    {"word": "sort", "meaning": "To put things into groups."},
+    {"word": "feature", "meaning": "Something special about a thing that helps tell it apart, like stripes on a tiger."},
+    {"word": "define", "meaning": "To tell what a word means."}
+  ],
+  "prerequisites": ["g1-l02-l03"],
+  "checks": [
+    {
+      "id": "g1-l02-l04-c1",
+      "prompt": "Mix up word cards: red, sock, blue, hat, green, coat. Say: 'Sort these into two groups. What is each group?'",
+      "lookFor": "Colors (red, blue, green) and clothing (sock, hat, coat), with the group names said.",
+      "ifNotYet": "Play Group it at clean-up time for a few days: sort real things (socks and toys, spoons and cups) and name each group.",
+      "standards": ["L.1.5.a"],
+      "milestone": "Secure: both groups right and named, with your help only to start."
+    },
+    {
+      "id": "g1-l02-l04-c2",
+      "prompt": "Say: 'Tell me what a cow is. Say its group and one thing that makes it special.'",
+      "lookFor": "A group and a feature, such as A cow is an animal that gives milk, or A cow is a farm animal that says moo.",
+      "ifNotYet": "Use the sentence frame A ___ is a ___ that ___ with one animal or thing each day for a week.",
+      "standards": ["L.1.5.b"],
+      "milestone": "Secure: a group and at least one key feature."
+    },
+    {
+      "id": "g1-l02-l04-c3",
+      "prompt": "Say: 'Which one does not belong: apple, banana, carrot, pear? Why?'",
+      "lookFor": "Carrot, because it is a vegetable and the others are fruits. A different reason that makes sense also counts.",
+      "ifNotYet": "Play Odd one out at snack time with real food for a few days.",
+      "standards": ["L.1.5.a"],
+      "milestone": "Secure: picks one and gives a reason about groups."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-l02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Word groups and definitions",
+        "instructions_parent": "Read each item aloud. Your child writes the group names at the top of the table for 1, circles the odd one out for 2 and 3, and writes on the lines. For 9 and 10 they tell you their answers.",
+        "items": [
+          {"type": "problem", "text": "Zara's lunch box and gym bag spilled on the floor: shirt, pear, sock, grape. Sort these into two groups and name them.", "answer": "none", "visual": {"kind": "table", "rows": [["Group: ", "Group: "], ["", ""], ["", ""]], "min_cell": 2.6}},
+          {"type": "choice", "text": "Lena's toy farm has these. Which one does not belong?", "choices": ["cat", "dog", "horse", "chair"]},
+          {"type": "choice", "text": "Which one does not belong?", "choices": ["pink", "purple", "orange", "pencil"]},
+          {"type": "problem", "text": "On the way to school, Omar counts a car, a bus, a truck and a train. What group are these in?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Name three things in the group furniture.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Finish it: A fish is an animal that...", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Finish it: A banana is a fruit that...", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Finish it: A bed is a thing that...", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Hiro saw a zebra at the zoo. Tell what a zebra is, with its group and a feature."},
+          {"type": "oral", "text": "Pick any group and name four things in it. Then tell me a word that does not belong."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Words can go in groups. A sock and a hat are both clothing.", "show": [{"picture": "sock"}, {"picture": "hat"}]},
+      {
+        "type": "sort",
+        "say": "Is it clothing or food? Sort them.",
+        "bins": [{"text": "Clothing"}, {"text": "Food"}],
+        "items": [
+          {"picture": "sock", "bin": 0},
+          {"picture": "apple", "bin": 1},
+          {"picture": "shirt", "bin": 0},
+          {"picture": "bread", "bin": 1},
+          {"picture": "boot", "bin": 0},
+          {"picture": "cheese", "bin": 1}
+        ],
+        "hints": ["Can you wear it or can you eat it?", "Clothing goes on your body. Food goes in your mouth. Try each one."]
+      },
+      {
+        "type": "choose",
+        "say": "Which word does not belong: red, blue, dog, green?",
+        "options": [{"text": "red"}, {"text": "blue"}, {"text": "dog"}, {"text": "green"}],
+        "answer": 2,
+        "hints": ["What group are most of these words in?", "Red, blue and green are colors. Is every word a color?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which group do these go in: hammer, saw, shovel?",
+        "options": [{"text": "tools"}, {"text": "fruits"}, {"text": "colors"}],
+        "answer": 0,
+        "hints": ["What do you do with a hammer?", "Are these things you eat, things you see, or things you use to do a job?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is a large cat with stripes?",
+        "options": [{"picture": "lion"}, {"picture": "tiger"}, {"picture": "zebra"}],
+        "answer": 1,
+        "hints": ["Which of these are big cats?", "Of the two cats, which one has stripes?"]
+      },
+      {
+        "type": "choose",
+        "say": "A duck is a bird that...",
+        "options": [{"text": "swims"}, {"text": "barks"}, {"text": "has stripes"}],
+        "answer": 0,
+        "hints": ["What does a duck do in a pond?", "Which one is true of a duck but not of most birds?"]
+      },
+      {
+        "type": "sort",
+        "say": "Does this animal fly or swim? Sort them.",
+        "bins": [{"text": "Flies"}, {"text": "Swims"}],
+        "items": [
+          {"picture": "bird", "bin": 0},
+          {"picture": "fish", "bin": 1},
+          {"picture": "butterfly", "bin": 0},
+          {"picture": "whale", "bin": 1},
+          {"picture": "bee", "bin": 0},
+          {"picture": "octopus", "bin": 1}
+        ],
+        "hints": ["Does it live in the sky or in the water?", "Which ones have wings?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one tells best what an apple is?",
+        "options": [{"text": "An apple is a thing."}, {"text": "An apple is a fruit that is round and crunchy."}, {"text": "An apple is red."}],
+        "answer": 1,
+        "hints": ["Which one tells the group an apple is in?", "Which one tells the group and something special about it too?"]
+      },
+      {"type": "done", "say": "You sorted words into groups and told what words mean!", "offscreen": "What am I? Give three clues about something at home: its group, then a feature, then another feature. Your child guesses, then gives you three clues."}
+    ]
+  }
+}

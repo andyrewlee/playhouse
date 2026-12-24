@@ -1,0 +1,168 @@
+{
+  "id": "g4-m03-l02",
+  "order": 2,
+  "title": "Each place is worth ten times more",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NBT.A.1", "MP7"],
+  "objective": "Your child sees that a digit in one place is worth ten times what it would be worth in the place to its right: the 7 in 700 is worth ten times the 7 in 70. They trade 10 of one unit for 1 of the next, all the way to a million, and use the pattern to find 600 × 10, 7,000 ÷ 10 and 700 ÷ 70.",
+  "objectiveChild": "I can explain why a digit is worth ten times more each time it moves one place to the left.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The place-value chart from lesson 1",
+    "Paper place-value disks: about 12 circles each labeled 1, 10, 100, 1,000, 10,000 and 100,000",
+    "Digit cards from 0 to 9",
+    "A one-dollar bill",
+    "10 dimes",
+    "Two dice",
+    "10 pennies",
+    "A ruler",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "value", "meaning": "How much a digit is worth in its place. In 4,000 the 4 has a value of 4,000."},
+    {"word": "ten times", "meaning": "Ten groups of the same amount. Ten times 300 is 3,000."},
+    {"word": "regroup", "meaning": "Trade 10 of one unit for 1 of the next bigger unit, or 1 for 10 going back."}
+  ],
+  "prerequisites": ["g4-m03-l01", "g3-m03-l05"],
+  "checks": [
+    {
+      "id": "g4-m03-l02-c1",
+      "prompt": "Write 3,300. Point to each 3. Say: 'What is each 3 worth? How many times as much is the left 3 worth as the right 3?'",
+      "lookFor": "The left 3 is worth 3,000 and the right 3 is worth 300. The left 3 is worth ten times as much, because ten 300s make 3,000.",
+      "ifNotYet": "Build both values with place-value disks: 3 hundreds disks, then trade 10 hundreds for a thousands disk to see 3,000 as ten groups of 300. Do one pair of digits a day for a week, then ask again.",
+      "standards": ["4.NBT.A.1"],
+      "milestone": "All checks right on one day, each explained with ten times."
+    },
+    {
+      "id": "g4-m03-l02-c2",
+      "prompt": "Say: 'What is 400 × 10? What is 9,000 ÷ 10? What is 800 ÷ 80?'",
+      "lookFor": "4,000, because each digit moves one place to the left; 900, because each digit moves one place to the right; and 10, because 8 hundreds is ten times 8 tens.",
+      "ifNotYet": "Play Times Ten Slide from this unit's activities for a week, sliding the digit cards on the chart and saying the new value each time. Then ask again.",
+      "standards": ["4.NBT.A.1"],
+      "milestone": "All checks right on one day, each explained with ten times."
+    },
+    {
+      "id": "g4-m03-l02-c3",
+      "prompt": "Say: 'How many ten thousands make 100,000? How many hundred thousands make 1,000,000?'",
+      "lookFor": "10 and 10. Your child says that every place is made of ten of the place to its right.",
+      "ifNotYet": "Count by ten thousands with the disks up to 100,000 and trade, then count by hundred thousands up to a million. Then ask again on a new day.",
+      "standards": ["4.NBT.A.1"],
+      "milestone": "All checks right on one day, each explained with ten times."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m03-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Each place is worth ten times more",
+        "instructions_parent": "Your child writes each answer in the box or on the lines. A place value chart drawn on scrap paper helps if they get stuck.",
+        "items": [
+          {"type": "problem", "text": "A movie theater sold 3,512 tickets in one week. What is the value of the 3?", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "A school library has 35,120 books. What is the value of the 3 in 35,120?", "answer": "box", "box_width": 1.6},
+          {"type": "equation", "expression": "80 × 10 = ___"},
+          {"type": "equation", "expression": "900 × 10 = ___"},
+          {"type": "equation", "expression": "5,000 ÷ 10 = ___"},
+          {"type": "equation", "expression": "60,000 ÷ 10 = ___"},
+          {"type": "problem", "text": "A used car costs $22,000. In 22,000, the left 2 is worth how many times as much as the right 2?", "answer": "lines", "lines": 1},
+          {"type": "equation", "expression": "900 ÷ 90 = ___"},
+          {"type": "problem", "text": "A factory packs pencils in boxes of 1,000. How many boxes hold 10,000 pencils? How many crates of 10,000 pencils make 100,000?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Amara says the 4 in 40,000 is worth 4 times as much as the 4 in 4,000. Is Amara right? Explain.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Each place is worth ten times the place to its right. Ten ones make a ten, ten tens make a hundred, and ten hundreds make a thousand.", "show": [{"text": "10 ones = 1 ten"}, {"text": "10 tens = 1 hundred"}, {"text": "10 hundreds = 1 thousand"}]},
+      {
+        "type": "equation",
+        "say": "What is 600 × 10?",
+        "a": 600,
+        "b": 10,
+        "op": "×",
+        "options": [610, 6000, 60000],
+        "answer": 6000,
+        "hints": [
+          "600 is 6 hundreds. Ten groups of 6 hundreds is how many hundreds?",
+          "Each digit moves one place to the left. The 6 moves from the hundreds place to which place?"
+        ],
+        "praise": "You moved each digit one place to the left."
+      },
+      {
+        "type": "equation",
+        "say": "What is 7000 ÷ 10?",
+        "a": 7000,
+        "b": 10,
+        "op": "÷",
+        "options": [70, 700, 6990],
+        "answer": 700,
+        "hints": [
+          "7000 is 7 thousands. Each thousand is made of ten of which smaller unit?",
+          "Dividing by 10 moves the 7 one place to the right, from the thousands place to the next place. What is that place?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is the value of the 4 in 248,315?",
+        "options": [{"text": "4,000"}, {"text": "40,000"}, {"text": "400"}],
+        "answer": 1,
+        "hints": [
+          "Name the place of each digit, starting with the ones on the right.",
+          "The 4 is in the middle of the three digits before the comma. What is that place called?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In 55,000, the first 5 is worth how many times as much as the second 5?",
+        "options": [{"text": "5 times as much"}, {"text": "100 times as much"}, {"text": "10 times as much"}],
+        "answer": 2,
+        "hints": [
+          "What place is the first 5 in? What place is the second 5 in?",
+          "The first 5 is worth 50,000 and the second 5 is worth 5,000. How many 5,000s make 50,000?"
+        ],
+        "praise": "One place to the left means ten times as much."
+      },
+      {
+        "type": "equation",
+        "say": "What is 700 ÷ 70?",
+        "a": 700,
+        "b": 70,
+        "op": "÷",
+        "options": [7, 10, 100],
+        "answer": 10,
+        "hints": [
+          "70 is 7 tens and 700 is 7 hundreds. Is the hundreds place worth more or less than the tens place?",
+          "Think of 7 tens and 7 hundreds. How many tens are in each hundred?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A digit moves one place to the left. What happens to its value?",
+        "options": [{"text": "It is worth ten times as much"}, {"text": "It is worth one more"}, {"text": "It stays the same"}],
+        "answer": 0,
+        "hints": [
+          "Think of the 3 in 30 and the 3 in 300. Which is worth more?",
+          "How many 30s make 300?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many hundred thousands make one million?",
+        "options": [{"text": "10"}, {"text": "100"}, {"text": "1,000"}],
+        "answer": 0,
+        "hints": [
+          "Count by hundred thousands: 100,000, 200,000, 300,000. Keep going. When do you reach 1,000,000?",
+          "The millions place is the next place to the left of the hundred thousands. How many of one place make one of the next place?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found that each place is worth ten times the place to its right.",
+        "offscreen": "Ask your grown-up how many dimes make a dollar and how many dollars make ten dollars. Is it the same pattern?"
+      }
+    ]
+  }
+}

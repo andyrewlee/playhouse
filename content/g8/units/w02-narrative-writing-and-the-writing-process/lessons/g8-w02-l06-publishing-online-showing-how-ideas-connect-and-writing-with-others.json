@@ -1,0 +1,190 @@
+{
+  "id": "g8-w02-l06",
+  "order": 6,
+  "title": "Publishing online, showing how ideas connect, and writing with others",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.8.6", "W.8.10"],
+  "objective": "Your child uses technology to produce and publish the unit story, presenting the relationships between information and ideas efficiently with the right tool for each job: a timeline for order, a table for comparison and links on descriptive words for sources, with checked facts and citations. Your child works with family in a shared online document kindly and safely, and looks back at how quick writes and a weeks-long story differ.",
+  "objectiveChild": "I can publish my story with technology, show how ideas connect with the clearest tool, cite and link my sources, work with others online safely and kindly, and explain how short and long writing differ.",
+  "durationMin": 45,
+  "sessions": 2,
+  "materials": [
+    "2 index cards",
+    "A phone stopwatch",
+    "A computer or tablet with a simple writing program",
+    "A shared online document that you set up",
+    "The revised and edited unit story",
+    "The story plan from lesson 1",
+    "The writing folder",
+    "The quick write notebook",
+    "A calendar page",
+    "Paper",
+    "Pencils",
+    "A ruler"
+  ],
+  "vocabulary": [
+    {"word": "publish", "meaning": "To share a finished piece of writing with its readers, in print or online."},
+    {"word": "efficiently", "meaning": "In the clearest, fastest way for the reader, without extra words or extra steps."},
+    {"word": "timeline", "meaning": "A line that shows events in time order, useful for a story with flashbacks or several time frames."},
+    {"word": "citation", "meaning": "The information that tells a reader exactly where a fact came from: author or organization, title, website, date and link."},
+    {"word": "alt text", "meaning": "A short written description of an image, read aloud by screen readers for people who can't see it."},
+    {"word": "version history", "meaning": "A record a shared document keeps of earlier versions, so a lost or changed part can be brought back."}
+  ],
+  "prerequisites": ["g8-w02-l05", "g8-w02-l03"],
+  "checks": [
+    {
+      "id": "g8-w02-l06-c1",
+      "prompt": "Sit beside your child at the computer or tablet. Say: 'Publish your unit story. Check the real fact it depends on in two reliable sources. Add a title and your first name only, an author's note, one table or timeline that shows a relationship efficiently, at least one link on words that say where it leads and a citation for each source. Save it with a clear name.'",
+      "lookFor": "The story typed with a title and first name only; two reliable sources that agree on the fact; an author's note that separates the invented story from the real facts; a table or timeline that a reader understands at a glance and that shows a real relationship (real and invented, or order of events); a descriptive link; complete citations; and a clear file name.",
+      "ifNotYet": "Split the job across several days: the fact check one day, the author's note and citation the next, the table or timeline on paper the day after, then the typing. Ask 'What relationship does your graphic show? Could a reader get it in five seconds?' Then try again.",
+      "standards": ["W.8.6"],
+      "milestone": "Publishes a story with technology, showing a relationship between ideas efficiently and linking to and citing reliable sources, with only the guidance the standard expects."
+    },
+    {
+      "id": "g8-w02-l06-c2",
+      "prompt": "Ask: 'You and a cousin are building a family story collection in a shared document that I set up. How do you split up the jobs? How do you suggest a change to their story without erasing their words? What do you do if their story disappears? What would you never type in the collection? What do you do if a stranger leaves a comment with a link?'",
+      "lookFor": "A shared task list with each person's job; suggesting mode or a kind, specific comment instead of deleting; version history to restore the story; no last names, address, school, phone numbers, birthdays, passwords or photos that show where you live; not clicking or replying to a stranger and telling a grown-up, who controls the sharing.",
+      "ifNotYet": "Open the shared document together and practice each step once: add a task, leave a comment, make a suggestion, restore a version and do a privacy scan. Name each step aloud. Then ask the questions again the next day.",
+      "standards": ["W.8.6"],
+      "milestone": "Explains and shows how to work with others in a shared document kindly, efficiently and safely."
+    },
+    {
+      "id": "g8-w02-l06-c3",
+      "prompt": "With the writing folder and quick write notebook open, ask: 'Which pieces did you write in one sitting, and which took weeks? Which subjects did your quick writes cover? What could you do in the long story that you couldn't do in a quick write? Who was each piece for?'",
+      "lookFor": "Your child explains that quick writes take one sitting and cover different subjects, tasks and readers, while the unit story took weeks with time for planning, feedback, fact checking, rewriting and editing, and names a reader and a purpose for at least three pieces.",
+      "ifNotYet": "Lay the unit story's drafts in order and point to each one: 'What did you do on this day?' Then sort the quick writes by subject together. Ask the questions again after the next quick write.",
+      "standards": ["W.8.10"],
+      "milestone": "Explains how routine short writing and long projects differ, with readers and purposes for several pieces."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-w02-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Publishing online, showing how ideas connect, and writing with others",
+        "instructions_parent": "Your child works through the page and writes each answer on the lines. Read any item aloud if it helps. Item 7 asks about Inventory, the model story from lesson 2, and item 10 uses your child's writing folder and quick write notebook.",
+        "items": [
+          {"type": "problem", "text": "Name three tools for showing how ideas connect, and the kind of relationship each one shows best.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Which tool would show it most efficiently? \"How the queen, worker and drone honeybee compare in size, job and lifespan.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which tool would show it most efficiently? \"The order of events in a story that jumps between 1975 and today.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Rewrite this link text so it tells the reader where it leads: \"To learn more about how swarms find a new home, click here.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Which source is most reliable for a fact about bees, and why?\n(a) a pest-control company's ad\n(b) a university's agriculture extension page\n(c) an anonymous comment on a video", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Put the five parts of a citation in order, using this made-up source: the date 2023, the organization Northfield Science Museum, the link, the title \"How Bees Talk,\" the website Northfield Science Museum.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Make a small table for Inventory with two columns, \"Object\" and \"What it shows about a character,\" with at least three rows.", "answer": "none", "visual": {"kind": "table", "rows": [["Object", "What it shows about a character"], ["", ""], ["", ""], ["", ""]], "size": 15, "min_cell": 3.2}},
+          {"type": "problem", "text": "Your cousin wrote, in your shared story, that \"honeybees die after one sting no matter what they sting.\" Write a kind, specific comment that names the problem and points to a reliable source.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "List five kinds of information you would never put in a shared document or a published story.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Look back at your writing folder and quick write notebook. Write three sentences comparing your quick writes with your unit story: how long each took, who each was for and what the long story let you do.", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Do this game after the Day 1 lesson. Your child picks the most efficient way to show a relationship, sorts jobs to a timeline, a table or a link, picks descriptive link text and a reliable source, orders the steps to publish and picks the right way to fix a writing partner's mistake.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Publishing means choosing the clearest way to show how ideas connect: a timeline for order, a table for comparing, and a link for where a fact came from.",
+        "show": {"text": "Order: timeline. Compare: table. Source: link."}
+      },
+      {
+        "type": "choose",
+        "say": "A reader wants to see the order of Kai's afternoon, from the swarm at 2:15 to Nana's return at 3:50, at a glance. Which is most efficient?",
+        "options": [
+          {"text": "A timeline with each time and event marked on a line"},
+          {"text": "A photo of a honeybee"},
+          {"text": "A long paragraph that lists every minute"}
+        ],
+        "answer": 0,
+        "hints": [
+          "The relationship here is order in time. Which tool is built for order?",
+          "Which choice lets a reader see the whole afternoon in a few seconds?"
+        ],
+        "praise": "Yes. A timeline shows order at a glance, which is exactly the relationship the reader wants."
+      },
+      {
+        "type": "sort",
+        "say": "Which tool shows each relationship best?",
+        "bins": [{"text": "Timeline"}, {"text": "Table"}, {"text": "Link"}],
+        "items": [
+          {"text": "The order of events in a story that jumps between 1975 and today", "bin": 0},
+          {"text": "When each part of the unit story was written, from plan to published", "bin": 0},
+          {"text": "Which parts of the story are real and which are invented", "bin": 1},
+          {"text": "How the queen, worker and drone bee compare in size and job", "bin": 1},
+          {"text": "Where a reader can learn more about why bees swarm", "bin": 2},
+          {"text": "The source of the fact about fanning bees", "bin": 2}
+        ],
+        "hints": [
+          "Ask of each one: is it about when things happened, how things compare, or where an idea came from?",
+          "Order in time goes on a timeline. Comparisons go in columns. Sources a reader can visit go behind a link."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which link text is best for a reader and for a screen reader?",
+        "options": [
+          {"text": "Click here"},
+          {"text": "how scout bees choose a new home"},
+          {"text": "Link"}
+        ],
+        "answer": 1,
+        "hints": [
+          "A screen reader can read just the links aloud. Which one would still make sense?",
+          "Which link text tells the reader where the link goes before they click it?"
+        ],
+        "praise": "Right. Descriptive link text tells every reader where it leads, even when it is read aloud."
+      },
+      {
+        "type": "choose",
+        "say": "Which source is most reliable for a fact about why bees swarm?",
+        "options": [
+          {"text": "A pest-control company's ad offering to remove swarms"},
+          {"text": "An anonymous comment under a video"},
+          {"text": "A university agriculture extension page written by bee scientists"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Ask of each source: who made it, how do they know, and why did they write it?",
+          "Which source is written by experts whose job is to teach, not to sell?"
+        ],
+        "praise": "Yes. Experts teaching the public, with a name and an organization behind them, make a reliable source."
+      },
+      {
+        "type": "order",
+        "say": "Put the steps for publishing the unit story in order.",
+        "items": [
+          {"text": "Draft the story from the plan."},
+          {"text": "Revise and edit it for the reader."},
+          {"text": "Check its real fact in two reliable sources."},
+          {"text": "Type it with an author's note, a table or timeline, a link and citations."},
+          {"text": "Do a privacy scan with a grown-up, who then shares it."}
+        ],
+        "hints": [
+          "What has to exist before you can revise anything?",
+          "What should happen right before anything is shared with a reader?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In your shared family story collection, your cousin wrote that swarms are at their angriest when they leave the hive. What do you do?",
+        "options": [
+          {"text": "Delete the sentence and write the right fact."},
+          {"text": "Leave a kind comment that names the fact and links to a reliable source, and suggest a fix in suggesting mode."},
+          {"text": "Ignore it, because it's their story."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Which choice fixes the fact without erasing your cousin's work?",
+          "Which choice lets your cousin see the problem, check the source and decide?"
+        ],
+        "praise": "Yes. A kind comment with a source and a suggestion helps the story and respects your cousin's words."
+      },
+      {
+        "type": "done",
+        "say": "You published like a real author!",
+        "offscreen": "Show a grown-up your table or timeline and ask them to tell you, in five seconds, what it shows."
+      }
+    ]
+  }
+}

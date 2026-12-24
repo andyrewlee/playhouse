@@ -1,0 +1,110 @@
+{
+  "id": "g8-h02",
+  "number": 71,
+  "title": "A nation divided",
+  "theme": "Could the Civil War have been avoided? Graph a state remade by removal and slavery, read one woman's life in two opposite sources, weigh the causes of the war against two historians, and argue about the promise that came after.",
+  "lessons": ["g8-h02-l01", "g8-h02-l02", "g8-h02-l03", "g8-h02-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g8-h02-check-01",
+      "prompt": "Say: 'After gold was found, San Francisco went from about 1,000 people to 25,000 in under two years. What would that do to the land around it, and to the people already there?'",
+      "lookFor": "Fields and open land turn into houses, docks, farms and mines. Mexican landowners lost land in long court cases, and Native people were driven out or killed.",
+      "ifNotYet": "Revisit g8-h02-l01. Fill in the California row of the table again: who came, who was forced out, what the land became.",
+      "standards": ["D2.Geo.12.6-8"],
+      "lessons": ["g8-h02-l01"]
+    },
+    {
+      "id": "g8-h02-check-02",
+      "prompt": "Say: 'A town wants a plaque for either a railroad owner or the workers who laid the track. What questions would you ask before choosing?'",
+      "lookFor": "Asks about effect and meaning, such as what changed because of each, for how many, for how long, and whose story hasn't been told. Uses an answer to choose.",
+      "ifNotYet": "Revisit g8-h02-l01. Rank the four people from Day 1 again, using a different test each day.",
+      "standards": ["D2.His.3.6-8"],
+      "lessons": ["g8-h02-l01"]
+    },
+    {
+      "id": "g8-h02-check-03",
+      "prompt": "Say: 'James Norcom's advertisement and Harriet Jacobs's book are about the same escape. Why are they so different?'",
+      "lookFor": "Norcom wanted her caught and himself to look respectable, so he said there was no cause. Jacobs wanted readers to know what slavery did, and changed names to protect people.",
+      "ifNotYet": "Revisit g8-h02-l02. Redo the silence chart's last column for each source.",
+      "standards": ["D2.His.6.6-8"],
+      "lessons": ["g8-h02-l02"]
+    },
+    {
+      "id": "g8-h02-check-04",
+      "prompt": "Say: 'Tell me two ways abolitionists tried to end slavery, and what people might use now for the same kind of job.'",
+      "lookFor": "Two real methods, such as newspapers, narratives, petitions, speeches, court cases or helping people escape, each with a fair modern match and one difference.",
+      "ifNotYet": "Revisit g8-h02-l02. Go through the six cards, one a day: what did it risk, and who was it meant to move?",
+      "standards": ["D2.Civ.14.6-8"],
+      "lessons": ["g8-h02-l02"]
+    },
+    {
+      "id": "g8-h02-check-05",
+      "prompt": "Say: 'Rank these causes of the Civil War: Lincoln's election, slavery and its spread, leaders who failed to compromise. Defend your order.'",
+      "lookFor": "Puts slavery first, and shows it lies under the other two. Uses a document or the take-it-away test.",
+      "ifNotYet": "Revisit g8-h02-l03. Share out the beans again after rereading one card.",
+      "standards": ["D2.His.15.6-8"],
+      "lessons": ["g8-h02-l03"]
+    },
+    {
+      "id": "g8-h02-check-06",
+      "prompt": "Say: 'Randall and Schlesinger both wrote about the causes of the Civil War. What did each argue, and what would they say to each other?'",
+      "lookFor": "Randall: blundering leaders made a needless war. Schlesinger: slavery was a moral conflict that couldn't be talked away. Each gives a fair objection to the other.",
+      "ifNotYet": "Revisit g8-h02-l03. Turn each argument into one text message, then write the reply.",
+      "standards": ["D2.His.17.6-8"],
+      "lessons": ["g8-h02-l03"]
+    },
+    {
+      "id": "g8-h02-check-07",
+      "prompt": "Say: 'Sharecropping began after slavery ended. Is it a change or a continuity?'",
+      "lookFor": "Argues for both: people couldn't be sold and could leave or marry, but they still worked the same owners' land, poor and in debt.",
+      "ifNotYet": "Revisit g8-h02-l04. Sort three cards a day into change, same or both, with a reason.",
+      "standards": ["D2.His.2.6-8"],
+      "lessons": ["g8-h02-l04"]
+    },
+    {
+      "id": "g8-h02-check-08",
+      "prompt": "Say: 'Was Reconstruction a failure, or a broken promise? Make your case in about a minute.'",
+      "lookFor": "States a claim, gives at least two facts in a sensible order, says what they show, and answers one point from the other side.",
+      "ifNotYet": "Revisit g8-h02-l04. Lay out the four sheets and practice moving from evidence to 'and that shows'.",
+      "standards": ["D2.His.16.6-8"],
+      "lessons": ["g8-h02-l04"]
+    },
+    {
+      "id": "g8-h02-check-m1",
+      "prompt": "Say: 'The country kept adding land in the West. Use that fact to explain why the Civil War came when it did, and say how important it was compared with other causes.'",
+      "lookFor": "New land filled with new farms and settlers, and each territory raised the question of slavery's spread. It made the deeper cause, slavery, harder to avoid.",
+      "ifNotYet": "Revisit g8-h02-l01 and g8-h02-l03. Add 'new territory' to the cause map and draw its arrows.",
+      "standards": ["D2.Geo.12.6-8", "D2.His.15.6-8"],
+      "lessons": ["g8-h02-l01", "g8-h02-l03"]
+    },
+    {
+      "id": "g8-h02-check-m2",
+      "prompt": "Say: 'For years, many history books said enslaved people played little part in ending slavery. Which sources were those writers probably using? What sources would you give them?'",
+      "lookFor": "They leaned on papers by enslavers, officials and white leaders. Offers narratives, letters such as the one from Edisto Island, or army records of people escaping and enlisting, and says how the argument would change.",
+      "ifNotYet": "Revisit g8-h02-l02 and g8-h02-l03. Ask of any account, 'What did this writer read, and what didn't they?'",
+      "standards": ["D2.His.6.6-8", "D2.His.17.6-8"],
+      "lessons": ["g8-h02-l02", "g8-h02-l03"]
+    },
+    {
+      "id": "g8-h02-check-m3",
+      "prompt": "Say: 'Black voters in Louisiana fell from 130,344 to 5,320 between 1896 and 1900, though the Fifteenth Amendment hadn't changed. Make an argument about what a law needs in order to work.'",
+      "lookFor": "Claims that a law needs enforcement. Uses the numbers, and the new tests judged by white officials or the soldiers' leaving, as evidence, and may compare with a law today.",
+      "ifNotYet": "Revisit g8-h02-l04. Look at the two bars again and tell the story between them in four sentences.",
+      "standards": ["D2.His.16.6-8", "D2.Civ.14.6-8"],
+      "lessons": ["g8-h02-l04", "g8-h02-l02"]
+    },
+    {
+      "id": "g8-h02-check-m4",
+      "prompt": "Say: 'Think about Robert Smalls and Mariano Vallejo. What changed in each man's lifetime, and what stayed the same? Which one would you put in a textbook if you had room for only one?'",
+      "lookFor": "Names a change and a continuity for each, such as freedom and office for Smalls but ongoing violence, and a new country for Vallejo while Native people kept losing land. Chooses with a reason about significance.",
+      "ifNotYet": "Revisit g8-h02-l01 and g8-h02-l04. Draw a rising and falling line for one man's life, and label it.",
+      "standards": ["D2.His.2.6-8", "D2.His.3.6-8"],
+      "lessons": ["g8-h02-l01", "g8-h02-l04"]
+    }
+  ]
+}

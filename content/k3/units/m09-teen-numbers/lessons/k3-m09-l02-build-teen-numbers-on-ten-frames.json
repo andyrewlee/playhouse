@@ -1,0 +1,249 @@
+{
+  "id": "k3-m09-l02",
+  "order": 2,
+  "title": "Build teen numbers on ten frames",
+  "strand": "math",
+  "domain": "Math",
+  "week": 29,
+  "standards": ["K.NBT.A.1"],
+  "objective": "Your child builds 11 to 19 on a double ten frame by filling the top frame (ten) and putting the extra ones on the bottom frame, and reads a double ten frame quickly as 'ten and ___' without counting every dot.",
+  "objectiveChild": "I can build any teen number on two ten frames.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Double ten frame mats, one for each player",
+    "About 40 two-color counters, beans or buttons",
+    "Number cards 11 to 19",
+    "A dish towel",
+    "A sheet of paper to cover the frame",
+    "Paper and a crayon",
+    "A die",
+    "An egg carton with 2 cups cut off",
+    "Small snacks"
+  ],
+  "manipulatives": [
+    "k3-pr-double-ten-frame",
+    "k3-pr-counters",
+    "k3-pr-number-cards-0-20",
+    "k3-pr-dot-cards"
+  ],
+  "vocabulary": [
+    {"word": "full", "meaning": "Every box has a counter. A full ten frame is 10."},
+    {"word": "extra", "meaning": "The ones left over after we make a ten."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m09-l02-c1",
+      "prompt": "Flash a double ten frame showing 13 for 2 seconds. 'How many?'",
+      "lookFor": "13",
+      "ifNotYet": "Play Teen Frame Race for a few more days and give longer looks (3 to 4 seconds).",
+      "standards": ["K.NBT.A.1"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m09-l02-c2",
+      "prompt": "'Build 17 on the frames.'",
+      "lookFor": "Full top frame plus 7 on the bottom",
+      "ifNotYet": "Play Teen Frame Race for a few more days and give longer looks (3 to 4 seconds).",
+      "standards": ["K.NBT.A.1"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m09-l02-c3",
+      "prompt": "Flash 19. 'How many? How did you know?'",
+      "lookFor": "19; ten and 9, or one less than 20",
+      "ifNotYet": "Play Teen Frame Race for a few more days and give longer looks (3 to 4 seconds).",
+      "standards": ["K.NBT.A.1"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m09-l02-c4",
+      "prompt": "'Is 16 ten and 6, or ten and 1?'",
+      "lookFor": "Ten and 6",
+      "ifNotYet": "Play Teen Frame Race for a few more days and give longer looks (3 to 4 seconds).",
+      "standards": ["K.NBT.A.1"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m09-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Teen Numbers on Ten Frames",
+        "instructions_parent": "Read each line to your child. They color the top frame full in one color first, then color the extras in the bottom frame with another color, and write the missing numbers.",
+        "items": [
+          {
+            "type": "fill-frame",
+            "number": 11,
+            "frame": "double-ten",
+            "prompt": "Color 11. Ten and __."
+          },
+          {
+            "type": "fill-frame",
+            "number": 15,
+            "frame": "double-ten",
+            "prompt": "Color 15. Ten and __."
+          },
+          {
+            "type": "fill-frame",
+            "number": 18,
+            "frame": "double-ten",
+            "prompt": "Color 18. Ten and __."
+          },
+          {
+            "type": "fill-frame",
+            "number": 20,
+            "frame": "double-ten",
+            "prompt": "Color 20. Ten and __."
+          },
+          {"type": "count-circle", "picture": "strawberry", "count": 13, "choices": [3, 13, 31]}
+        ]
+      }
+    ],
+    "manipulatives": [
+      "k3-pr-double-ten-frame",
+      "k3-pr-counters",
+      "k3-pr-number-cards-0-20",
+      "k3-pr-dot-cards"
+    ]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "build",
+        "say": "Build the number. Fill the top ten frame first. Make 11.",
+        "target": 11,
+        "container": "double-ten-frame",
+        "item": "counter",
+        "twoColor": true,
+        "hints": [
+          "Fill the top frame first. How many make a full frame?",
+          "Now count on from ten as you put the extras on the bottom frame. Stop when you say 11. Did you stop there?"
+        ]
+      },
+      {
+        "type": "build",
+        "say": "Make 14.",
+        "target": 14,
+        "container": "double-ten-frame",
+        "item": "counter",
+        "twoColor": true,
+        "hints": [
+          "Fill the top frame first. How many make a full frame?",
+          "Now count on from ten as you put the extras on the bottom frame. Stop when you say 14. Did you stop there?"
+        ]
+      },
+      {
+        "type": "build",
+        "say": "Make 16.",
+        "target": 16,
+        "container": "double-ten-frame",
+        "item": "counter",
+        "twoColor": true,
+        "hints": [
+          "Fill the top frame first. How many make a full frame?",
+          "Now count on from ten as you put the extras on the bottom frame. Stop when you say 16. Did you stop there?"
+        ]
+      },
+      {
+        "type": "build",
+        "say": "Make 19.",
+        "target": 19,
+        "container": "double-ten-frame",
+        "item": "counter",
+        "twoColor": true,
+        "hints": [
+          "Fill the top frame first. How many make a full frame?",
+          "Now count on from ten as you put the extras on the bottom frame. Stop when you say 19. Did you stop there?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Quick look! How many?",
+        "picture": "star",
+        "count": 15,
+        "options": [15, 5, 50],
+        "answer": 15,
+        "arrangement": "ten-frame",
+        "hints": [
+          "Is the first frame full? A full frame is 10.",
+          "Start at ten and count on, one number for each extra. What number do you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Quick look! How many?",
+        "picture": "heart",
+        "count": 12,
+        "options": [21, 12, 2],
+        "answer": 12,
+        "arrangement": "ten-frame",
+        "hints": [
+          "Is the first frame full? A full frame is 10.",
+          "Start at ten and count on, one number for each extra. What number do you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Quick look! How many?",
+        "picture": "ball",
+        "count": 19,
+        "options": [19, 9, 20],
+        "answer": 19,
+        "arrangement": "ten-frame",
+        "hints": [
+          "Is the first frame full? A full frame is 10.",
+          "Start at ten and count on, one number for each extra. What number do you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Quick look! How many?",
+        "picture": "apple",
+        "count": 17,
+        "options": [16, 71, 17],
+        "answer": 17,
+        "arrangement": "ten-frame",
+        "hints": [
+          "Is the first frame full? A full frame is 10.",
+          "Start at ten and count on, one number for each extra. What number do you say on the last one?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Match each number to ten and some more.",
+        "bins": [{"text": "10 and 3"}, {"text": "10 and 8"}, {"text": "10 and 1"}],
+        "items": [{"numeral": 13, "bin": 0}, {"numeral": 18, "bin": 1}, {"numeral": 11, "bin": 2}],
+        "hints": [
+          "Read the number. The 1 means one ten. What does the other digit tell you?",
+          "Count on from ten to the number. How many extras did you count?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Match each number to ten and some more.",
+        "bins": [{"text": "10 and 5"}, {"text": "10 and 2"}, {"text": "10 and 9"}],
+        "items": [{"numeral": 15, "bin": 0}, {"numeral": 12, "bin": 1}, {"numeral": 19, "bin": 2}],
+        "hints": [
+          "Read the number. The 1 means one ten. What does the other digit tell you?",
+          "Count on from ten to the number. How many extras did you count?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Match each number to ten and some more.",
+        "bins": [{"text": "10 and 4"}, {"text": "10 and 7"}, {"text": "10 and 6"}],
+        "items": [{"numeral": 14, "bin": 0}, {"numeral": 17, "bin": 1}, {"numeral": 16, "bin": 2}],
+        "hints": [
+          "Read the number. The 1 means one ten. What does the other digit tell you?",
+          "Count on from ten to the number. How many extras did you count?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Teen Frame Race: Each player has a double ten frame. Flip a card; both race to build it. The first to build it correctly AND say 'ten and ___' gets the card. Let your child win sometimes, but make sure the top frame is full."
+      }
+    ]
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "id": "g6-m01-l01",
+  "order": 1,
+  "title": "What a ratio is",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.RP.A.1", "MP2"],
+  "objective": "Your child learns that a ratio compares two quantities and describes one three ways: 6:4, 6 to 4, and 'for every 6 apples there are 4 bananas'. They keep the order of the numbers straight, tell part-to-part ratios (apples to bananas) from part-to-whole ratios (apples to all the fruit), and see that 6:4 can also be said as 'for every 3 apples there are 2 bananas'.",
+  "objectiveChild": "I can use ratio language to describe how two amounts compare.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "About 40 dry beans or buttons in two colors",
+    "A bowl",
+    "Four paper plates",
+    "Index cards",
+    "A marker",
+    "Colored pencils",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "ratio", "meaning": "A way to compare two amounts. 6 apples and 4 bananas give the ratio 6:4, read '6 to 4'."},
+    {"word": "quantity", "meaning": "An amount of something that can be counted or measured, such as 6 apples or 3 cups."},
+    {"word": "part-to-part ratio", "meaning": "A ratio that compares one part of a group to another part, such as apples to bananas."},
+    {"word": "part-to-whole ratio", "meaning": "A ratio that compares one part of a group to the whole group, such as apples to all the fruit."},
+    {"word": "for every", "meaning": "Ratio words that say how the amounts go together: for every 2 wings there is 1 beak."}
+  ],
+  "prerequisites": ["g5-m01-l05", "g5-m06-l01"],
+  "checks": [
+    {
+      "id": "g6-m01-l01-c1",
+      "prompt": "Put 6 red beans and 9 white beans on a plate. Say: 'Tell me the ratio of red beans to white beans three ways. Then tell me the ratio of white beans to all the beans.'",
+      "lookFor": "6:9, 6 to 9, and 'for every 6 red beans there are 9 white beans' (or 'for every 2 red beans there are 3 white beans'). White beans to all the beans is 9:15.",
+      "ifNotYet": "Point to each color as you name it and ask 'Which color did I say first? So which number goes first?' Count the whole plate before any part-to-whole ratio. Do one plate of beans a day for a week, then ask again.",
+      "standards": ["6.RP.A.1"],
+      "milestone": "All checks right on one day, with the order of the numbers explained."
+    },
+    {
+      "id": "g6-m01-l01-c2",
+      "prompt": "Say: 'In a parking lot there are 3 cars for every 1 bicycle. Is the ratio of bicycles to cars 3:1 or 1:3? Convince me.'",
+      "lookFor": "1:3. Bicycles are named first, so the bicycle number goes first: there is 1 bicycle for every 3 cars.",
+      "ifNotYet": "Draw 3 cars and 1 bicycle and label each number. Say the ratio sentence with the words in both orders and ask which one matches the drawing. Do one 'which order?' question a day for a week.",
+      "standards": ["6.RP.A.1"],
+      "milestone": "All checks right on one day, with the order of the numbers explained."
+    },
+    {
+      "id": "g6-m01-l01-c3",
+      "prompt": "Say: 'A soccer team won 7 games and lost 5. No game was a tie. Write one part-to-part ratio and one part-to-whole ratio about the season, and tell me what each one means.'",
+      "lookFor": "Part to part: wins to losses is 7:5 (or losses to wins, 5:7). Part to whole: wins to games played is 7:12 (or losses to games played, 5:12). Your child says what each number stands for.",
+      "ifNotYet": "Make the season with beans: 7 of one color for wins and 5 of another for losses. Ask 'Are we comparing one color to the other color, or one color to the whole pile?' Do one sports or class example a day for a week.",
+      "standards": ["6.RP.A.1"],
+      "milestone": "All checks right on one day, with the order of the numbers explained."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "What a ratio is",
+        "instructions_parent": "Your child writes each ratio in the box or on the lines, and says it out loud with \"for every\" when it helps. Problems 1 to 4 use the bag of grapes in the box. Keep a plate of beans nearby for checking.",
+        "items": [
+          {"type": "info", "title": "For problems 1 to 4", "text": "Amara's lunch bag has 8 green grapes and 12 red grapes."},
+          {"type": "problem", "text": "Write the ratio of green grapes to red grapes with a colon.", "answer": "box"},
+          {"type": "problem", "text": "Write the ratio of red grapes to green grapes with the word \"to\".", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Write the ratio of green grapes to all the grapes.", "answer": "box"},
+          {"type": "problem", "text": "Finish the sentence with smaller numbers: \"For every 2 green grapes there are ___ red grapes.\"", "answer": "none"},
+          {"type": "problem", "text": "In Mr. Okafor's class, 14 students walk to school and 10 ride the bus. Every student does one or the other. What is the ratio of bus riders to all the students?", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Hiro's rice cooker recipe uses 2 cups of rice for every 3 cups of water. Is \"rice to water\" part to part or part to whole? What is the ratio of rice to the whole mixture?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A zoo has 1 zookeeper for every 6 penguins. Write the ratio of penguins to zookeepers.", "answer": "box"},
+          {"type": "problem", "text": "At a duck pond, the ratio of feet to beaks is 2:1. If there are 10 ducks, how many feet and how many beaks are there? Does the ratio change?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Leilani's trail mix has 3 cups of peanuts, 2 cups of raisins and 1 cup of chocolate chips. Write the ratio of peanuts to raisins to chips. What is the ratio of chips to the whole mix?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Tomás says: \"The ratio of boys to girls in my chess club is 4:5, so there are 4 boys in the club.\" Is Tomás right? Explain.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A ratio compares two amounts. A bowl has 6 apples and 4 bananas. The ratio of apples to bananas is 6 to 4, written 6:4. For every 6 apples there are 4 bananas.", "show": [{"text": "6 apples and 4 bananas"}, {"text": "6:4"}, {"text": "6 to 4"}]},
+      {
+        "type": "choose",
+        "say": "A class has 12 girls and 15 boys. What is the ratio of boys to girls?",
+        "options": [{"text": "12:15"}, {"text": "15:12"}, {"text": "15:27"}],
+        "answer": 1,
+        "hints": [
+          "Which group is named first in the question, boys or girls?",
+          "The first number in a ratio goes with the first thing named. How many boys are there?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In a bird house, the ratio of wings to beaks is 2:1. Which sentence means the same thing?",
+        "options": [{"text": "For every 2 wings there is 1 beak."}, {"text": "For every 2 beaks there is 1 wing."}, {"text": "There are exactly 2 wings and 1 beak in the whole bird house."}],
+        "answer": 0,
+        "hints": [
+          "Which comes first in the ratio, wings or beaks?",
+          "A ratio tells how the amounts go together, not how many there are in all. How many wings go with each beak?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "A bag has 5 red marbles and 3 blue marbles. Is each ratio part to part, or part to whole?",
+        "bins": [{"text": "Part to part"}, {"text": "Part to whole"}],
+        "items": [
+          {"text": "red to blue, 5:3", "bin": 0},
+          {"text": "red to all marbles, 5:8", "bin": 1},
+          {"text": "blue to red, 3:5", "bin": 0},
+          {"text": "blue to all marbles, 3:8", "bin": 1}
+        ],
+        "hints": [
+          "Does the ratio compare one color to the other color, or one color to the whole bag?",
+          "How many marbles are in the whole bag? A ratio that uses that number compares a part to the whole."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A team won 8 games and lost 5. There were no ties. What is the ratio of wins to games played?",
+        "options": [{"text": "8:5"}, {"text": "5:13"}, {"text": "8:13"}],
+        "answer": 2,
+        "hints": [
+          "How many games did the team play in all?",
+          "Wins go first. Then which number stands for all the games?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A juice is 1 cup of orange juice to 4 cups of water. Tom says the ratio of water to juice is 1:4. Is Tom right?",
+        "options": [{"text": "Yes. The numbers are the same, so the order doesn't matter."}, {"text": "No. Water to juice is 4:1, because water is named first."}, {"text": "No. Water to juice is 4:5."}],
+        "answer": 1,
+        "hints": [
+          "Which is named first in 'water to juice'? How many cups of water are there?",
+          "Does 1:4 say 1 cup of water for every 4 cups of juice, or the other way round?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A box has 10 blue pens and 15 black pens. Which sentence gives the same ratio of blue pens to black pens with smaller numbers?",
+        "options": [{"text": "For every 2 blue pens there are 3 black pens."}, {"text": "For every 3 blue pens there are 2 black pens."}, {"text": "For every 5 blue pens there are 10 black pens."}],
+        "answer": 0,
+        "hints": [
+          "Can you split all the pens into equal groups, each with the same mix of blue and black?",
+          "10 and 15 both split into 5 equal groups. How many of each color is in one group?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You described ratios three ways and kept the order of the numbers straight.",
+        "offscreen": "Count two kinds of things at home, such as forks and spoons in a drawer. Say the ratio both ways, and as a 'for every' sentence."
+      }
+    ]
+  }
+}

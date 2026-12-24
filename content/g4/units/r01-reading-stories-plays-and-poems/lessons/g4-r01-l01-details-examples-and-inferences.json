@@ -1,0 +1,171 @@
+{
+  "id": "g4-r01-l01",
+  "order": 1,
+  "title": "Details, examples and inferences",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.4.1", "RL.4.10"],
+  "objective": "Your child explains what a story says directly and what it only hints at, and backs up every answer with specific details and examples from the text. They read a grade 4 story aloud, taking turns with you, and keep track of clues as they go.",
+  "objectiveChild": "I can explain what a story says and what I can infer from it, and point to the details that prove it.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The story The Brass Key, printed in large type",
+    "A tote bag",
+    "A sandy sock",
+    "A bus ticket",
+    "Half a granola bar in its wrapper",
+    "An adhesive bandage",
+    "Yellow sticky notes",
+    "Pink sticky notes",
+    "A pencil",
+    "A highlighter",
+    "An index card",
+    "Slips of paper",
+    "A strip of masking tape"
+  ],
+  "vocabulary": [
+    {"word": "detail", "meaning": "A small, specific piece of information in the text, like a word, an action or a fact."},
+    {"word": "explicit", "meaning": "Said straight out in the words of the text."},
+    {"word": "infer", "meaning": "Work something out by putting clues from the text together with what you already know."},
+    {"word": "inference", "meaning": "An idea you work out from clues, which the text does not say straight out."},
+    {"word": "evidence", "meaning": "The words in the text that prove your answer."}
+  ],
+  "prerequisites": ["g3-r01-l01"],
+  "checks": [
+    {
+      "id": "g4-r01-l01-c1",
+      "prompt": "Ask: 'What does the brass key open? Show me the details that tell you.'",
+      "lookFor": "The lighthouse door. The tag says TOWER, Grandma Lou looks toward the lighthouse when she talks about it, and the key sticks in the lighthouse door when they use it. Your child points to at least two of these.",
+      "ifNotYet": "Ask 'What word is written on the tag? Where do they go with the key?' Highlight each clue together, then ask the question again.",
+      "standards": ["RL.4.1"],
+      "milestone": "Answers a question the text states directly and points to two details as evidence."
+    },
+    {
+      "id": "g4-r01-l01-c2",
+      "prompt": "Ask: 'How does Grandma Lou feel when Nora holds up the key? The story never says. How do you know?'",
+      "lookFor": "Surprised and full of feeling, maybe sad or moved by memories. Evidence: she stops pouring, the kitchen goes very quiet, she sets the pot down carefully and asks softly where Nora found it, then rubs the ribbon between her fingers.",
+      "ifNotYet": "Act out her actions together: stop pouring, set the pot down slowly, speak softly. Ask 'When do people move like this? What might she be feeling?' Then find those sentences in the story.",
+      "standards": ["RL.4.1"],
+      "milestone": "Makes an inference and explains it with two details from the text."
+    },
+    {
+      "id": "g4-r01-l01-c3",
+      "prompt": "Ask your child to read The Brass Key aloud from 'The path to the point was muddy' to the end.",
+      "lookFor": "Reads the part with help on no more than a few words, pauses at the ends of sentences, and the reading sounds like talking.",
+      "ifNotYet": "Read each paragraph aloud first, then have your child read the same paragraph back to you. Try the whole part alone on another day.",
+      "standards": ["RL.4.10"],
+      "milestone": "Reads a grade 4 story passage aloud accurately and smoothly."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-r01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Details, examples and inferences",
+        "instructions_parent": "Your child rereads The Brass Key first, reading the second half alone from \"The path to the point was muddy\". Read each question aloud; your child answers out loud, pointing to the words in the text, then writes a short answer on the lines.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Where is Nora staying, and why is she inside on the fourth morning?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What is written on the tag tied to the brass key?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "How many steps are in the lighthouse? How does Grandma Lou know?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Read this: \"Ms. Okafor checked the clock for the fifth time and tapped her foot. The bus was twenty minutes late.\" What is stated? What can you infer about how Ms. Okafor feels?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Is Nora excited to sort the drawer at first? Stated or inferred? What's your evidence?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What can you infer about how Grandma Lou feels when she sees the key? Give two details.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "\"But nobody ever asked me for the key.\" What does this line tell you about Grandma Lou?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Kofi comes home from his soccer game, drops his cleats by the door without a word and goes straight to his room. What can you infer? Which clue tells you the most?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What can you infer from the blue sky opening over the water at the end?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write one inference of your own about Grandma Lou or Nora, with two details as evidence.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read The Brass Key together before this game, and keep it nearby so your child can look back for evidence.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Some answers are right there in the words. Others you infer: you put clues from the story together with what you already know.",
+        "show": {"text": "Clues in the text + what I know = an inference"}
+      },
+      {
+        "type": "choose",
+        "say": "What did the tag on the brass key say?",
+        "options": [{"text": "LIGHT"}, {"text": "DOOR"}, {"text": "TOWER"}],
+        "answer": 2,
+        "hints": [
+          "This answer is stated directly. Look back at the paragraph where Nora finds the key.",
+          "The tag was tied on with a faded red ribbon. What was written on it in neat old handwriting?"
+        ],
+        "praise": "Yes. The story says it straight out, so you found it right there in the words."
+      },
+      {
+        "type": "choose",
+        "say": "Grandma Lou stops pouring and sets the coffee pot down carefully. What can you infer?",
+        "options": [
+          {"text": "The coffee is too hot to drink."},
+          {"text": "Seeing the key surprises her and stirs up strong feelings."},
+          {"text": "She wants Nora to finish the drawer faster."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Think about when people suddenly stop what they are doing and go quiet.",
+          "Right after this, she asks softly where Nora found it. Does she sound upset about coffee, or moved by the key?"
+        ],
+        "praise": "Right. You put her actions together with what you know about people to infer her feelings."
+      },
+      {
+        "type": "choose",
+        "say": "Which detail best supports the inference that the lighthouse matters a lot to Grandma Lou?",
+        "options": [
+          {"text": "The drawer held rubber bands and dead batteries."},
+          {"text": "The path to the point was muddy."},
+          {"text": "She remembers climbing the stairs every night as a child and counting every step."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Evidence for this inference has to be about Grandma Lou and the lighthouse.",
+          "Which detail shows a memory she has kept for many years?"
+        ],
+        "praise": "Yes. Remembering the exact number of steps shows how much those nights meant to her."
+      },
+      {
+        "type": "sort",
+        "say": "Is each answer stated directly in the story, or do you infer it?",
+        "bins": [{"text": "Stated directly"}, {"text": "Inferred"}],
+        "items": [
+          {"text": "The town closed the lighthouse when a new automatic light went in.", "bin": 0},
+          {"text": "Grandma Lou is nervous as she starts up the stairs.", "bin": 1},
+          {"text": "Nora's great-grandfather kept the light for many years.", "bin": 0},
+          {"text": "Grandma Lou wants Nora to carry on her old habit.", "bin": 1}
+        ],
+        "hints": [
+          "For each one, ask: can I point to a sentence that says this?",
+          "Her hand shook a little on the rail, and she told Nora to count. Does the story say nervous, or show it?"
+        ],
+        "praise": "Nice sorting. Some answers you can point to, and some you build from clues."
+      },
+      {
+        "type": "choose",
+        "say": "Why do you think Grandma Lou lets Nora go first this time and tells her to count?",
+        "options": [
+          {"text": "She wants to share her memory and pass it on to Nora."},
+          {"text": "Nora knows the way better than she does."},
+          {"text": "She wants Nora to check that the stairs are safe."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Who used to count the steps every night, long ago?",
+          "Look at the words This time. What is different about this climb?"
+        ],
+        "praise": "Yes. She is handing her old habit to her granddaughter, so Nora can count the steps just as she did."
+      },
+      {
+        "type": "done",
+        "say": "You found what the story says and what it hints at, and you proved both with details!",
+        "offscreen": "At dinner, ask someone at home a question about their day that they have to answer with a detail, like a detective."
+      }
+    ]
+  }
+}

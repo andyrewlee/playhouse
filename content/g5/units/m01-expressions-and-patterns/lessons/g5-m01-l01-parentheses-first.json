@@ -1,0 +1,138 @@
+{
+  "id": "g5-m01-l01",
+  "order": 1,
+  "title": "Parentheses first",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.OA.A.1", "MP6"],
+  "objective": "Your child evaluates numerical expressions that use parentheses, doing the part inside the parentheses first and then following the order of operations. They also place parentheses in an expression to make it equal a given number, and explain why the same numbers can give different values.",
+  "objectiveChild": "I can evaluate an expression with parentheses and put parentheses where they make an expression true.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Three small cups or sandwich bags",
+    "30 pennies or pieces of dried pasta",
+    "A sticky note",
+    "Crayons in two colors",
+    "Paper and a pencil",
+    "A deck of playing cards",
+    "A grocery or restaurant receipt"
+  ],
+  "vocabulary": [
+    {"word": "expression", "meaning": "A calculation written with numbers and signs, like 3 × (5 + 2). It has no equal sign."},
+    {"word": "evaluate", "meaning": "To work out what an expression equals."},
+    {"word": "parentheses", "meaning": "The curved marks ( ) that group part of an expression so you do that part first."},
+    {"word": "order of operations", "meaning": "The rule for what to do first: parentheses, then multiply and divide from left to right, then add and subtract from left to right."}
+  ],
+  "prerequisites": ["g4-m01-l04"],
+  "checks": [
+    {
+      "id": "g5-m01-l01-c1",
+      "prompt": "Write 6 × (7 - 3) and 6 × 7 - 3 on paper. Say: 'Evaluate both. Why are the answers different?'",
+      "lookFor": "24 and 39. Your child says the parentheses make 7 - 3 happen first in the first one, and in the second one the multiplying comes first.",
+      "ifNotYet": "Color the part inside the parentheses and work it out first, writing the new, shorter expression underneath. Do one pair like this each day for a week, then ask again.",
+      "standards": ["5.OA.A.1"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g5-m01-l01-c2",
+      "prompt": "Write 4 + 8 ÷ 2 on paper. Say: 'What does this equal as it is? Now put in parentheses so it equals 6.'",
+      "lookFor": "8 as written (divide first: 4 + 4). With parentheses, (4 + 8) ÷ 2 = 12 ÷ 2 = 6.",
+      "ifNotYet": "Write the expression on two cards with each place the parentheses could go, and work out each card. Ask 'Which one makes 6?' Play Parentheses Puzzle for a week, then ask again.",
+      "standards": ["5.OA.A.1"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Parentheses first",
+        "instructions_parent": "Your child works out each expression and writes the value in the box, doing the part in parentheses first. For problems 8 and 9 they draw the parentheses right on the printed expression.",
+        "items": [
+          {"type": "equation", "expression": "4 × (3 + 2) = ___", "text": "Amara packs 4 snack bags, each with 3 crackers and 2 grapes. How many snacks?"},
+          {"type": "equation", "expression": "4 × 3 + 2 = ___", "text": "Hiroshi buys 4 stickers for $3 each and one pencil for $2. How much does Hiroshi pay?"},
+          {"type": "equation", "expression": "30 - (10 - 4) = ___"},
+          {"type": "equation", "expression": "30 - 10 - 4 = ___"},
+          {"type": "equation", "expression": "(18 + 6) ÷ 4 = ___", "text": "18 red markers and 6 blue markers are shared equally by 4 kids. How many does each kid get?"},
+          {"type": "equation", "expression": "18 + 6 ÷ 3 = ___"},
+          {"type": "equation", "expression": "5 × (12 - 7) + 3 = ___"},
+          {"type": "equation", "expression": "2 × 5 + 3 = 16", "text": "Put parentheses in so it equals 16."},
+          {"type": "equation", "expression": "36 ÷ 4 + 5 = 4", "text": "36 cookies are shared equally by 4 kids and 5 grown-ups. Put parentheses in so it shows that, and equals 4."},
+          {"type": "problem", "text": "Use 3, 4 and 5 in that order with + and ×. Write two expressions with different parentheses and evaluate both.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Parentheses group part of an expression. Work out the part inside first. (6 + 4) × 2 is 10 × 2, which is 20.", "show": {"text": "(6 + 4) × 2 = 20"}},
+      {
+        "type": "choose",
+        "say": "Evaluate 3 × (5 + 2).",
+        "options": [{"numeral": 17}, {"numeral": 21}, {"numeral": 30}],
+        "answer": 1,
+        "hints": [
+          "What do the parentheses tell you to do first?",
+          "Find 5 + 2 first. Then multiply by 3."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Evaluate 3 × 5 + 2. There are no parentheses this time.",
+        "options": [{"numeral": 21}, {"numeral": 17}, {"numeral": 25}],
+        "answer": 1,
+        "hints": [
+          "With no parentheses, which comes first, times or plus?",
+          "Find 3 × 5 first. Then add 2."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Evaluate 20 - (4 + 6).",
+        "options": [{"numeral": 10}, {"numeral": 22}, {"numeral": 2}],
+        "answer": 0,
+        "hints": [
+          "What is inside the parentheses?",
+          "Find 4 + 6 first. Then take that away from 20."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Evaluate 36 ÷ (2 + 4) × 3.",
+        "options": [{"numeral": 2}, {"numeral": 30}, {"numeral": 18}],
+        "answer": 2,
+        "hints": [
+          "What do you work out first?",
+          "After the parentheses, divide and multiply from left to right. What is 36 ÷ 6? Then multiply that by 3."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Where do the parentheses go to make 6 + 4 × 2 equal 20?",
+        "options": [{"text": "6 + (4 × 2)"}, {"text": "(6 + 4) × 2"}],
+        "answer": 1,
+        "hints": [
+          "Work out 6 + (4 × 2). Does it make 20?",
+          "To get 20, you need 10 × 2. Which grouping adds 6 and 4 first?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which expression has a value of 24?",
+        "options": [{"text": "2 + 6 × 3"}, {"text": "2 × (6 + 3)"}, {"text": "(2 + 6) × 3"}],
+        "answer": 2,
+        "hints": [
+          "Work out each one. In 2 + 6 × 3, which part comes first?",
+          "Which expression adds 2 and 6 first, then multiplies by 3?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You worked out the parentheses first every time. The same numbers can make different values when the grouping changes.",
+        "offscreen": "Roll three dice and write the numbers with + and ×. Where do the parentheses go to make the biggest value?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "id": "g1-r02-l03",
+  "order": 3,
+  "title": "How ideas connect",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.1.3"],
+  "objective": "Your child describes how two events or pieces of information in a text are connected: what comes before and after, and what makes something else happen. They use connecting words such as first, next, because and so to explain how a pumpkin grows from a seed.",
+  "objectiveChild": "I can tell how two facts in a text are connected.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The text From Seed to Pumpkin in this lesson, copied or printed in large type",
+    "7 index cards",
+    "Crayons",
+    "A pencil",
+    "A piece of yarn or string about as long as your arm",
+    "Scissors",
+    "About 20 dried beans or paper clips",
+    "A seed from an apple, a squash or a pumpkin, if you have one",
+    "An apple, a pepper or a small squash",
+    "A knife for the grown-up",
+    "A plate"
+  ],
+  "vocabulary": [
+    {"word": "connect", "meaning": "Join two things, or show how they go together."},
+    {"word": "because", "meaning": "A word that tells why something happened."},
+    {"word": "vine", "meaning": "A long stem that creeps along the ground or climbs."},
+    {"word": "pollen", "meaning": "A yellow dust in flowers that helps a plant make fruit and seeds."}
+  ],
+  "prerequisites": ["g1-r02-l02"],
+  "checks": [
+    {
+      "id": "g1-r02-l03-c1",
+      "prompt": "After reading From Seed to Pumpkin, ask: 'How are the bees connected to the pumpkins? Use the word because.'",
+      "lookFor": "A tiny pumpkin can start to grow because bees carry pollen from flower to flower.",
+      "ifNotYet": "Reread the flower paragraph and ask a narrower question: 'What do the bees carry? What can start to grow after that?' Then ask for the because sentence again.",
+      "standards": ["RI.1.3"],
+      "milestone": "Explains the link between two pieces of information with a connecting word."
+    },
+    {
+      "id": "g1-r02-l03-c2",
+      "prompt": "Lay 4 picture cards out of order (seed, vine with leaves, yellow flower, orange pumpkin). Ask: 'Put these in order and tell me how each one leads to the next.'",
+      "lookFor": "The right order, with linking words, such as 'First the seed sprouts, then it grows a vine, next flowers open, and after the bees visit, a pumpkin grows and turns orange.'",
+      "ifNotYet": "Ask about two cards at a time: 'Which comes first, the flower or the pumpkin? How do you know?' Then add the next card.",
+      "standards": ["RI.1.3"],
+      "milestone": "Orders 4 steps and links each to the next."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-r02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How ideas connect",
+        "instructions_parent": "Reread From Seed to Pumpkin together, taking turns by paragraph. Then read each item aloud. Your child writes a few words on the line, or tells you and you write it. Item 9 is answered out loud.",
+        "items": [
+          {"type": "passage", "part": "From Seed to Pumpkin"},
+          {"type": "problem", "text": "What does a pumpkin start as?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Tariq plants a pumpkin seed in late spring. What two things in the text help the seed sprout?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What grows after the seed sprouts?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "How do the leaves help the plant?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Why do bees fly to the flowers?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Mei's grandpa had lots of yellow pumpkin flowers, but almost no bees came. Finish his sentence: \"We got only a few pumpkins because...\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "In August, Esperanza finds a pumpkin on the vine that is still green. Is it ready to pick? How do you know?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Finish the sentence: \"In the fall, the pumpkin turns orange, so...\"", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "How is the end of the text connected to the beginning?"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read From Seed to Pumpkin together before this game. Your child puts the steps in order and explains what makes each one happen.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Facts in a text are connected. One thing comes first, and one thing can make another thing happen.",
+        "show": [{"picture": "seed"}, {"picture": "sprout"}, {"picture": "pumpkin"}]
+      },
+      {
+        "type": "order",
+        "say": "Put the pumpkin's life in order.",
+        "items": [
+          {"picture": "seed"},
+          {"picture": "sprout"},
+          {"picture": "flower"},
+          {"picture": "pumpkin"}
+        ],
+        "hints": [
+          "Everything starts small, in the soil. Which picture goes first?",
+          "The pumpkin grows at the bottom of a flower. So which comes first, the flower or the pumpkin?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What made the seed sprout?",
+        "options": [
+          {"text": "A bee sat on it."},
+          {"text": "Warm soil and rain"},
+          {"text": "It turned orange."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Look at the first paragraph. What warmed the soil, and what soaked it?",
+          "Bees and orange pumpkins come much later. What happened to the soil right before the seed sprouted?"
+        ],
+        "praise": "Yes. The sun warmed the soil and the rain soaked it, so the seed sprouted."
+      },
+      {
+        "type": "choose",
+        "say": "Why can a tiny pumpkin start to grow?",
+        "options": [
+          {"text": "Because the farmer painted it"},
+          {"text": "Because the vine was long"},
+          {"text": "Because bees carried pollen"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Who flies from flower to flower in the text?",
+          "What yellow dust do they carry from one flower to another?"
+        ],
+        "praise": "Right. The bees carried pollen, and that helps a pumpkin start to grow."
+      },
+      {
+        "type": "choose",
+        "say": "What happens right after the yellow flowers open?",
+        "options": [
+          {"text": "Bees visit the flowers."},
+          {"text": "The pumpkin is picked."},
+          {"text": "A seed is planted."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Find the sentence about the flowers. Read the very next sentence.",
+          "Who comes to drink nectar from the flowers?"
+        ],
+        "praise": "Yes. The flowers open, then the bees come."
+      },
+      {
+        "type": "choose",
+        "say": "Pick the word that connects the ideas. The pumpkin turned orange, ___ it was ready to pick.",
+        "options": [{"text": "but"}, {"text": "or"}, {"text": "so"}],
+        "answer": 2,
+        "hints": [
+          "Turning orange tells you something. Does it make the pumpkin ready?",
+          "Which word means 'and that is why'?"
+        ],
+        "praise": "So! Turning orange is why it was ready to pick."
+      },
+      {
+        "type": "choose",
+        "say": "How are the seeds inside the pumpkin connected to the start of the text?",
+        "options": [
+          {"text": "They are food for the bees."},
+          {"text": "They can be planted and grow a new pumpkin."},
+          {"text": "They turn into flowers right away."}
+        ],
+        "answer": 1,
+        "hints": [
+          "How did the text start? What was planted?",
+          "If you plant one of those seeds, what can happen?"
+        ],
+        "praise": "Yes. The end leads back to the beginning, and it all starts again."
+      },
+      {
+        "type": "done",
+        "say": "You connected the ideas from seed to pumpkin!",
+        "offscreen": "Tell a grown-up two things that happen in your morning, and use because or so to connect them."
+      }
+    ]
+  }
+}

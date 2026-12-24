@@ -1,0 +1,275 @@
+{
+  "id": "k3-f01-l01",
+  "order": 1,
+  "title": "Letter names: uppercase and lowercase",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 1,
+  "standards": ["RF.K.1.d"],
+  "objective": "Your child names all 26 uppercase and 26 lowercase letters when they are shown out of order, and matches each uppercase letter to its lowercase partner. On day 1 you also run a quick letter-name and letter-sound check so you know where they are starting K3 and which letters to practice.",
+  "objectiveChild": "I can name uppercase and lowercase letters and match each big letter to its small partner.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Letter cards, uppercase and lowercase",
+    "Alphabet and sound chart",
+    "An envelope",
+    "A marker",
+    "A pencil to make small marks on the chart during the check",
+    "Two cereal or cracker boxes",
+    "Two crayons",
+    "A sand timer or phone timer"
+  ],
+  "manipulatives": ["k3-pr-letter-cards", "k3-pr-alphabet-chart"],
+  "vocabulary": [
+    {
+      "word": "letter",
+      "meaning": "A mark we use to write words. Each letter has a name and a sound."
+    },
+    {"word": "uppercase", "meaning": "The big letter, like the B at the start of a name."},
+    {"word": "lowercase", "meaning": "The small letter we use most of the time, like b."},
+    {"word": "partner", "meaning": "Two letters that go together, like B and b."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f01-l01-c1",
+      "prompt": "Show the lowercase card b. 'What letter is this?'",
+      "lookFor": "b",
+      "ifNotYet": "Needs more time: if your child named fewer than 40 letters, or many lowercase letters were missed, stay in F01 an extra week. Each day, play 5 minutes of Memory or a letter hunt with 3 to 5 unknown letters at a time, and keep going with the other F01 lessons in between. Recheck the whole set in two weeks. Their letter-sound results from the check also tell you whether to spend longer on lessons 2 and 3.",
+      "standards": ["RF.K.1.d"],
+      "milestone": "4 of 5 correct, each within about 3 seconds. Count the full day-1 check too: 50 or more of 52 letter names means your child can move faster through F01."
+    },
+    {
+      "id": "k3-f01-l01-c2",
+      "prompt": "Show the lowercase card g. 'What letter is this?'",
+      "lookFor": "g",
+      "ifNotYet": "Needs more time: if your child named fewer than 40 letters, or many lowercase letters were missed, stay in F01 an extra week. Each day, play 5 minutes of Memory or a letter hunt with 3 to 5 unknown letters at a time, and keep going with the other F01 lessons in between. Recheck the whole set in two weeks. Their letter-sound results from the check also tell you whether to spend longer on lessons 2 and 3.",
+      "standards": ["RF.K.1.d"],
+      "milestone": "4 of 5 correct, each within about 3 seconds. Count the full day-1 check too: 50 or more of 52 letter names means your child can move faster through F01."
+    },
+    {
+      "id": "k3-f01-l01-c3",
+      "prompt": "Show uppercase A, then lay out a, d and o. 'Which one is the small partner of A?'",
+      "lookFor": "a",
+      "ifNotYet": "Needs more time: if your child named fewer than 40 letters, or many lowercase letters were missed, stay in F01 an extra week. Each day, play 5 minutes of Memory or a letter hunt with 3 to 5 unknown letters at a time, and keep going with the other F01 lessons in between. Recheck the whole set in two weeks. Their letter-sound results from the check also tell you whether to spend longer on lessons 2 and 3.",
+      "standards": ["RF.K.1.d"],
+      "milestone": "4 of 5 correct, each within about 3 seconds. Count the full day-1 check too: 50 or more of 52 letter names means your child can move faster through F01."
+    },
+    {
+      "id": "k3-f01-l01-c4",
+      "prompt": "Show uppercase R, then lay out n, r and p. 'Find small r.'",
+      "lookFor": "r",
+      "ifNotYet": "Needs more time: if your child named fewer than 40 letters, or many lowercase letters were missed, stay in F01 an extra week. Each day, play 5 minutes of Memory or a letter hunt with 3 to 5 unknown letters at a time, and keep going with the other F01 lessons in between. Recheck the whole set in two weeks. Their letter-sound results from the check also tell you whether to spend longer on lessons 2 and 3.",
+      "standards": ["RF.K.1.d"],
+      "milestone": "4 of 5 correct, each within about 3 seconds. Count the full day-1 check too: 50 or more of 52 letter names means your child can move faster through F01."
+    },
+    {
+      "id": "k3-f01-l01-c5",
+      "prompt": "Show lowercase q. 'What letter is this?'",
+      "lookFor": "q",
+      "ifNotYet": "Needs more time: if your child named fewer than 40 letters, or many lowercase letters were missed, stay in F01 an extra week. Each day, play 5 minutes of Memory or a letter hunt with 3 to 5 unknown letters at a time, and keep going with the other F01 lessons in between. Recheck the whole set in two weeks. Their letter-sound results from the check also tell you whether to spend longer on lessons 2 and 3.",
+      "standards": ["RF.K.1.d"],
+      "milestone": "4 of 5 correct, each within about 3 seconds. Count the full day-1 check too: 50 or more of 52 letter names means your child can move faster through F01."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Letter Partners",
+        "instructions_parent": "Say each letter name aloud as your child works. For the matching rows, they draw a line from each big letter to its small partner. For the tracing row, they trace the gray letters and say each name. For the sort, they cut out the letter cards and glue them under 'big' or 'small' (read the two headings to them).",
+        "items": [
+          {
+            "type": "match-lines",
+            "prompt": "Draw a line from each big letter to its small partner.",
+            "left": ["A", "B", "D", "G", "R"],
+            "right": ["d", "r", "a", "g", "b"]
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Draw a line from each big letter to its small partner.",
+            "left": ["E", "H", "N", "Q", "T"],
+            "right": ["n", "t", "q", "e", "h"]
+          },
+          {
+            "type": "trace-write",
+            "glyphs": ["b", "d", "p", "q"],
+            "prompt": "Trace each letter and say its name."
+          },
+          {
+            "type": "cut-sort",
+            "prompt": "Cut out the letters. Glue big letters on one side and small letters on the other.",
+            "categories": ["Big (uppercase)", "Small (lowercase)"],
+            "cards": [
+              {"text": "M"},
+              {"text": "m"},
+              {"text": "S"},
+              {"text": "f"},
+              {"text": "K"},
+              {"text": "y"}
+            ]
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-letter-cards", "k3-pr-alphabet-chart"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Listen to the letter name. Tap that letter. Tap small b.",
+        "options": [{"letter": "d"}, {"letter": "b"}, {"letter": "p"}],
+        "answer": 1,
+        "hints": [
+          "Look closely at each letter. Which ones could it be?",
+          "Trace each one in the air and say its name. Which one is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap small q.",
+        "options": [{"letter": "q"}, {"letter": "p"}, {"letter": "g"}],
+        "answer": 0,
+        "hints": [
+          "Look closely at each letter. Which ones could it be?",
+          "Trace each one in the air and say its name. Which one is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap small n.",
+        "options": [{"letter": "m"}, {"letter": "u"}, {"letter": "n"}],
+        "answer": 2,
+        "hints": [
+          "Look closely at each letter. Which ones could it be?",
+          "Trace each one in the air and say its name. Which one is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap big G.",
+        "options": [{"letter": "C"}, {"letter": "G"}, {"letter": "O"}],
+        "answer": 1,
+        "hints": [
+          "Look closely at each letter. Which ones could it be?",
+          "Trace each one in the air and say its name. Which one is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap small e.",
+        "options": [{"letter": "a"}, {"letter": "o"}, {"letter": "e"}],
+        "answer": 2,
+        "hints": [
+          "Look closely at each letter. Which ones could it be?",
+          "Trace each one in the air and say its name. Which one is it?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Match each big letter to its small partner.",
+        "bins": [{"letter": "a"}, {"letter": "b"}, {"letter": "d"}, {"letter": "e"}],
+        "items": [
+          {"letter": "A", "bin": 0},
+          {"letter": "B", "bin": 1},
+          {"letter": "D", "bin": 2},
+          {"letter": "E", "bin": 3}
+        ],
+        "hints": ["What is the big letter's name?", "Which small letter has the same name?"]
+      },
+      {
+        "type": "sort",
+        "say": "Match each big letter to its small partner.",
+        "bins": [{"letter": "g"}, {"letter": "h"}, {"letter": "m"}, {"letter": "r"}],
+        "items": [
+          {"letter": "G", "bin": 0},
+          {"letter": "H", "bin": 1},
+          {"letter": "M", "bin": 2},
+          {"letter": "R", "bin": 3}
+        ],
+        "hints": ["What is the big letter's name?", "Which small letter has the same name?"]
+      },
+      {
+        "type": "sort",
+        "say": "Match each big letter to its small partner.",
+        "bins": [{"letter": "n"}, {"letter": "q"}, {"letter": "t"}, {"letter": "l"}],
+        "items": [
+          {"letter": "N", "bin": 0},
+          {"letter": "Q", "bin": 1},
+          {"letter": "T", "bin": 2},
+          {"letter": "L", "bin": 3}
+        ],
+        "hints": ["What is the big letter's name?", "Which small letter has the same name?"]
+      },
+      {
+        "type": "sort",
+        "say": "Match each big letter to its small partner.",
+        "bins": [{"letter": "p"}, {"letter": "f"}, {"letter": "y"}, {"letter": "j"}],
+        "items": [
+          {"letter": "P", "bin": 0},
+          {"letter": "F", "bin": 1},
+          {"letter": "Y", "bin": 2},
+          {"letter": "J", "bin": 3}
+        ],
+        "hints": ["What is the big letter's name?", "Which small letter has the same name?"]
+      },
+      {
+        "type": "sort",
+        "say": "Is it a big letter or a small letter? Sort it.",
+        "bins": [{"text": "uppercase"}, {"text": "lowercase"}],
+        "items": [
+          {"letter": "M", "bin": 0},
+          {"letter": "a", "bin": 1},
+          {"letter": "R", "bin": 0},
+          {"letter": "t", "bin": 1},
+          {"letter": "E", "bin": 0},
+          {"letter": "g", "bin": 1}
+        ],
+        "hints": [
+          "Look at the letter. Is it the big one or the small one of its pair?",
+          "Think of its partner. Is this one taller and bigger, or the small one?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is it a big letter or a small letter? Sort it.",
+        "bins": [{"text": "uppercase"}, {"text": "lowercase"}],
+        "items": [
+          {"letter": "h", "bin": 1},
+          {"letter": "D", "bin": 0},
+          {"letter": "b", "bin": 1},
+          {"letter": "Q", "bin": 0},
+          {"letter": "f", "bin": 1},
+          {"letter": "N", "bin": 0}
+        ],
+        "hints": [
+          "Look at the letter. Is it the big one or the small one of its pair?",
+          "Think of its partner. Is this one taller and bigger, or the small one?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is it a big letter or a small letter? Sort it.",
+        "bins": [{"text": "uppercase"}, {"text": "lowercase"}],
+        "items": [
+          {"letter": "y", "bin": 1},
+          {"letter": "A", "bin": 0},
+          {"letter": "r", "bin": 1},
+          {"letter": "L", "bin": 0},
+          {"letter": "d", "bin": 1},
+          {"letter": "B", "bin": 0}
+        ],
+        "hints": [
+          "Look at the letter. Is it the big one or the small one of its pair?",
+          "Think of its partner. Is this one taller and bigger, or the small one?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Partner Memory: Lay the cards face down in rows. Take turns flipping two. If they are partners (G and g), name them and keep them. If not, name them and flip them back. Include 2 or 3 letters from your child's 'not yet' list."
+      }
+    ]
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "id": "g4-f01-l03",
+  "order": 3,
+  "title": "Long words in a list and in a sentence",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.4.3.a", "RF.4.4.c"],
+  "objective": "Your child puts everything together in one long word plan: find the parts you know (prefixes, suffixes and roots, including new ones such as ir, il, semi, inter, super, cian and ity), split the rest by syllable type, read the parts, then check. Your child reads unfamiliar words of three to six syllables accurately in a list, where only the letters help, and in a sentence, where the sentence also shows whether the word was read right. When a word doesn't make sense in the sentence, your child goes back and fixes it.",
+  "objectiveChild": "I can read a long word I've never seen, by itself or in a sentence, and check that it makes sense.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Index cards for word part and long word cards, about 25",
+    "Strips of paper for long words and sentences",
+    "Paper and a pencil",
+    "A timer"
+  ],
+  "vocabulary": [
+    {"word": "multisyllable word", "meaning": "A word with more than one syllable, like independence, which has four."},
+    {"word": "context", "meaning": "The words and sentences around a word, which help show whether you read it right."},
+    {"word": "flex", "meaning": "To try a part of a word another way, such as a different vowel sound, until it makes a real word that fits."}
+  ],
+  "prerequisites": ["g4-f01-l02"],
+  "checks": [
+    {
+      "id": "g4-f01-l03-c1",
+      "prompt": "Write in a column: irregular, semicircle, electrician, interactive, possibility, independence. 'Read these words to me.'",
+      "lookFor": "All six read correctly: ir-reg-u-lar, sem-i-cir-cle, e-lec-tri-cian, in-ter-ac-tive, pos-si-bil-i-ty, in-de-pen-dence. Your child may whisper parts first, then say the whole word.",
+      "ifNotYet": "Highlight the prefix and suffix in two colors before reading, then read the middle, then the whole word. Practice three long words a day for about a week.",
+      "standards": ["RF.4.3.a"],
+      "milestone": "Secure: 6 of 6, or 5 of 6 with a quick self-correction."
+    },
+    {
+      "id": "g4-f01-l03-c2",
+      "prompt": "Write: 'The transportation museum has an interactive exhibit about antique trains.' Your child reads it aloud. Then read it back with one word wrong: 'The transportation museum has an interesting exhibit about antique trains.' Ask: 'Is that what it says? How do you know?'",
+      "lookFor": "Your child reads transportation, interactive and antique correctly (self-correcting a misread word is fine), then catches that you read interesting instead of interactive by looking back at the letters, not just the meaning.",
+      "ifNotYet": "Each day, write one sentence with a long word. Your child reads it, then you read it back with a look-alike word switched in for your child to catch. Do this for about a week.",
+      "standards": ["RF.4.3.a", "RF.4.4.c"],
+      "milestone": "Secure: all three long words read correctly and the switched word caught without a hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-f01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Long words in a list and in a sentence",
+        "instructions_parent": "For Part A, your child reads each word aloud and draws lines between its parts. For Part B, they read each sentence aloud to you and underline the longest word.",
+        "items": [
+          {"type": "info", "title": "Part A: words alone"},
+          {"type": "problem", "text": "impossible", "answer": "none", "big": true},
+          {"type": "problem", "text": "illegal", "answer": "none", "big": true},
+          {"type": "problem", "text": "supermarket", "answer": "none", "big": true},
+          {"type": "problem", "text": "musician", "answer": "none", "big": true},
+          {"type": "problem", "text": "semicircle", "answer": "none", "big": true},
+          {"type": "info", "title": "Part B: words in sentences"},
+          {"type": "oral", "text": "\"The class put on an interactive play about the solar system.\""},
+          {"type": "oral", "text": "\"At Nadia's birthday party, the magician made the coin disappear.\""},
+          {"type": "oral", "text": "\"We celebrated our town's two hundredth birthday with fireworks.\""},
+          {"type": "oral", "text": "\"Kwame's weather app says there's a strong possibility of snow tomorrow.\""},
+          {"type": "oral", "text": "\"The engineers were surprised by the bridge's irregular shape.\""}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "The long word plan: find the parts you know, split the rest, read the parts, then check that it's a real word that makes sense.", "show": [{"text": "find parts"}, {"text": "split"}, {"text": "read"}, {"text": "check"}]},
+      {
+        "type": "choose",
+        "say": "Read the word irregular. What is its prefix?",
+        "options": [{"text": "ir"}, {"text": "irr"}, {"text": "irreg"}],
+        "answer": 0,
+        "hints": ["Regular is a word you know. Cover it. What letters are left at the front?", "The prefix in, meaning not, changes to ir before an r, as in irregular and irresistible."]
+      },
+      {
+        "type": "order",
+        "say": "Put the parts of electrician in order.",
+        "items": [{"text": "e"}, {"text": "lec"}, {"text": "tri"}, {"text": "cian"}],
+        "hints": ["Electric is a word you know. Which parts spell it?", "The suffix cian means a person who, and it comes at the end. It sounds like shun."]
+      },
+      {
+        "type": "choose",
+        "say": "How many syllables does interactive have?",
+        "options": [{"text": "3"}, {"text": "4"}, {"text": "5"}],
+        "answer": 1,
+        "hints": ["Find the parts you know first: inter, act and ive.", "Inter has two syllables, in and ter. Act and ive each have one. Add them up."]
+      },
+      {
+        "type": "sort",
+        "say": "Does the word start with a real prefix? Cover the start and check what is left.",
+        "bins": [{"text": "Real prefix"}, {"text": "Not a prefix"}],
+        "items": [
+          {"text": "reheat", "bin": 0},
+          {"text": "unfair", "bin": 0},
+          {"text": "disagree", "bin": 0},
+          {"text": "ready", "bin": 1},
+          {"text": "uncle", "bin": 1},
+          {"text": "dishes", "bin": 1}
+        ],
+        "hints": ["Cover the first two or three letters. Is what is left a word you know?", "In uncle, cover un. Cle is not a word, so un is not a prefix there."]
+      },
+      {
+        "type": "choose",
+        "say": "Read: The superhero flew over the city to save the day. A reader said super-hair-o. That isn't a word. What should the reader do?",
+        "options": [{"text": "keep going, because it doesn't matter"}, {"text": "skip the whole sentence"}, {"text": "flex the vowel and try super-hero, which fits"}],
+        "answer": 2,
+        "hints": ["Does super-hair-o make sense with flew over the city?", "When a word isn't real, a good reader tries the vowel another way and checks it against the sentence."]
+      },
+      {
+        "type": "choose",
+        "say": "A reader read: There is a strong possible of snow. The sentence says possibility. What went wrong?",
+        "options": [{"text": "The reader left off the end of the word."}, {"text": "The reader read the prefix wrong."}],
+        "answer": 0,
+        "hints": ["Compare possible and possibility. Which part is missing?", "Possibility has the suffix ity at the end. Did the reader say it?"]
+      },
+      {
+        "type": "build-word",
+        "say": "Spell independent, one part at a time.",
+        "word": "independent",
+        "letters": ["i", "n", "d", "e", "p", "e", "n", "d", "e", "n", "t", "a"],
+        "hints": ["Split it into parts: in, de, pen, dent.", "Spell the parts in order. The last part, dent, is spelled just as it sounds."]
+      },
+      {"type": "done", "say": "You can read long words in a list and in a sentence, and check them! Now let's play away from the screen.", "offscreen": "Long word hunt: find the longest word on one page of your book. Read it by itself, then read its whole sentence and check that it makes sense."}
+    ]
+  }
+}

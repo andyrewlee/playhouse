@@ -1,0 +1,565 @@
+{
+  "level": "g5",
+  "together": [
+    {
+      "title": "The Hobbit",
+      "by": "J. R. R. Tolkien",
+      "year": 1937,
+      "kind": "story",
+      "why": "Bilbo likes breakfast and dislikes adventures, until thirteen dwarves come to tea and he runs off without his hat.",
+      "care": "Some good characters die in the battle at the end."
+    },
+    {
+      "title": "Bud, Not Buddy",
+      "by": "Christopher Paul Curtis",
+      "year": 1999,
+      "kind": "story",
+      "why": "Bud has a suitcase, a list of rules for having a funnier life, and an idea about who his father is.",
+      "easy": true,
+      "care": "His mother has died, and a foster family treats him badly."
+    },
+    {
+      "title": "Esperanza Rising",
+      "by": "Pam Muñoz Ryan",
+      "year": 2000,
+      "kind": "story",
+      "why": "A rich girl from Mexico loses everything and has to learn to sweep, pick crops and start again in California.",
+      "care": "Her father is murdered near the beginning."
+    },
+    {
+      "title": "A Wrinkle in Time",
+      "by": "Madeleine L'Engle",
+      "year": 1962,
+      "kind": "story",
+      "why": "Meg, her odd little brother and a friend cross the universe to find her father, with three strange ladies.",
+      "care": "A frightening mind takes over people, including Meg's little brother."
+    },
+    {
+      "title": "The Westing Game",
+      "by": "Ellen Raskin",
+      "year": 1978,
+      "kind": "story",
+      "why": "Sixteen people are named in a dead millionaire's will, and the one who solves the puzzle gets it all.",
+      "easy": true,
+      "care": "Some dated remarks about a Chinese family and a disabled boy."
+    },
+    {
+      "title": "The Girl Who Drank the Moon",
+      "by": "Kelly Barnhill",
+      "year": 2016,
+      "kind": "story",
+      "why": "A witch feeds a baby moonlight by mistake, and now there's a girl with far too much magic in her.",
+      "care": "Babies are left in a forest, and a mother is locked in a tower."
+    },
+    {
+      "title": "The War That Saved My Life",
+      "by": "Kimberly Brubaker Bradley",
+      "year": 2015,
+      "kind": "story",
+      "why": "Ada has never been allowed outside, so when London's children are sent to the country she sneaks along.",
+      "care": "Her mother is cruel to her, and there are bombs."
+    },
+    {
+      "title": "Inside Out & Back Again",
+      "by": "Thanhha Lai",
+      "year": 2011,
+      "kind": "poems",
+      "why": "A girl from Saigon lands in Alabama, where nothing tastes right and the words won't behave.",
+      "care": "War, a missing father, and bullying."
+    },
+    {
+      "title": "Merci Suárez Changes Gears",
+      "by": "Meg Medina",
+      "year": 2018,
+      "kind": "story",
+      "why": "Merci is starting sixth grade as a scholarship kid just when her grandfather Lolo begins to forget things.",
+      "care": "A grandfather with Alzheimer's."
+    },
+    {
+      "title": "The Season of Styx Malone",
+      "by": "Kekla Magoon",
+      "year": 2018,
+      "kind": "story",
+      "why": "Two brothers trade their baby sister for a bag of fireworks, and then meet a boy who makes it worse.",
+      "easy": true
+    },
+    {
+      "title": "Elijah of Buxton",
+      "by": "Christopher Paul Curtis",
+      "year": 2007,
+      "kind": "story",
+      "why": "Elijah is the first child born free in a town of people who escaped slavery, and he throws up on a famous man.",
+      "care": "The last part shows people in chains, and it is very hard."
+    },
+    {
+      "title": "The Evolution of Calpurnia Tate",
+      "by": "Jacqueline Kelly",
+      "year": 2009,
+      "kind": "story",
+      "why": "It's 1899 in Texas, and Callie would rather collect beetles with her grandfather than learn to knit."
+    },
+    {
+      "title": "Tristan Strong Punches a Hole in the Sky",
+      "by": "Kwame Mbalia",
+      "year": 2019,
+      "kind": "story",
+      "why": "Tristan hits a bottle tree and falls into a world where John Henry and Brer Rabbit are real and in trouble.",
+      "care": "His best friend has died, and he blames himself."
+    },
+    {
+      "title": "When You Trap a Tiger",
+      "by": "Tae Keller",
+      "year": 2020,
+      "kind": "story",
+      "why": "A tiger from Halmoni's Korean stories offers Lily a trade: give back what was stolen and her grandmother gets well.",
+      "care": "The grandmother is dying."
+    },
+    {
+      "title": "The Arrival",
+      "by": "Shaun Tan",
+      "year": 2006,
+      "kind": "comic",
+      "why": "A man lands in a city where everything is strange, and since there are no words you are just as lost.",
+      "easy": true,
+      "care": "Eerie pictures of people fleeing war and danger."
+    },
+    {
+      "title": "We Are the Ship: The Story of Negro League Baseball",
+      "by": "Kadir Nelson",
+      "year": 2008,
+      "kind": "true",
+      "why": "An old player tells you how they lived, traveled and won, beside paintings you could hang on a wall.",
+      "care": "Segregation, told plainly, with the words of the time."
+    },
+    {
+      "title": "Voice of Freedom: Fannie Lou Hamer",
+      "by": "Carole Boston Weatherford, pictures by Ekua Holmes",
+      "year": 2015,
+      "kind": "poems",
+      "why": "The youngest of twenty children stood up in Mississippi to vote, and then to make the whole country listen.",
+      "care": "She is badly beaten in jail, and a doctor operates so she can't have children without asking her."
+    },
+    {
+      "title": "The Wall: Growing Up Behind the Iron Curtain",
+      "by": "Peter Sís",
+      "year": 2007,
+      "kind": "true",
+      "why": "A boy who loved to draw was told what to draw, and then he heard the Beatles.",
+      "care": "Police, tanks and fear, in small drawings."
+    },
+    {
+      "title": "Boxes for Katje",
+      "by": "Candace Fleming, pictures by Stacey Dressen-McQueen",
+      "year": 2003,
+      "kind": "story",
+      "why": "After the war an Indiana girl mails soap, socks and chocolate to Holland, and one box turns into hundreds.",
+      "care": "A Dutch town is cold and hungry after a war."
+    },
+    {
+      "title": "Moonshot: The Flight of Apollo 11",
+      "by": "Brian Floca",
+      "year": 2009,
+      "kind": "true",
+      "why": "Every click, hum and roar from the launchpad to the Moon and home again, best read slowly and out loud.",
+      "easy": true
+    },
+    {
+      "title": "The People Could Fly: American Black Folktales",
+      "by": "Virginia Hamilton, pictures by Leo and Diane Dillon",
+      "year": 1985,
+      "kind": "folktale",
+      "why": "Animal tricks, ghost stories and the one about people who remembered how to fly away from slavery.",
+      "care": "Some cruelty and some frightening tales."
+    },
+    {
+      "title": "Out of Wonder: Poems Celebrating Poets",
+      "by": "Kwame Alexander, Chris Colderley and Marjory Wentworth, pictures by Ekua Holmes",
+      "year": 2017,
+      "kind": "poems",
+      "why": "Twenty new poems written in the manner of great poets, so you meet them by way of a friend."
+    },
+    {
+      "title": "Bard of Avon: The Story of William Shakespeare",
+      "by": "Diane Stanley and Peter Vennema, pictures by Diane Stanley",
+      "year": 1992,
+      "kind": "true",
+      "why": "How a glove maker's son became the man who wrote the plays, and what it was like to stand and watch."
+    },
+    {
+      "title": "On a Beam of Light: A Story of Albert Einstein",
+      "by": "Jennifer Berne, pictures by Vladimir Radunsky",
+      "year": 2013,
+      "kind": "true",
+      "why": "He hardly spoke as a little boy, and then he rode his bicycle and wondered about racing a beam of light.",
+      "easy": true
+    },
+    {
+      "title": "The Undefeated",
+      "by": "Kwame Alexander, pictures by Kadir Nelson",
+      "year": 2019,
+      "kind": "poems",
+      "why": "One short poem for the ones who ran, sang, marched and survived, and for the ones who didn't.",
+      "care": "Slavery and killings by racists are named and pictured with care."
+    },
+    {
+      "title": "Sir Gawain and the Green Knight",
+      "by": "Selina Hastings, pictures by Juan Wijngaard",
+      "year": 1981,
+      "kind": "folktale",
+      "why": "A green stranger invites a knight to chop off his head, and to come and get the same in a year.",
+      "care": "The beheading is as odd as it sounds, with a little blood."
+    }
+  ],
+  "alone": [
+    {
+      "title": "Smile",
+      "by": "Raina Telgemeier",
+      "year": 2010,
+      "kind": "comic",
+      "why": "Raina falls and knocks out two front teeth, and then there are braces, headgear and sixth grade.",
+      "easy": true,
+      "care": "A bad fall knocks out her front teeth, and her friends are unkind."
+    },
+    {
+      "title": "Roller Girl",
+      "by": "Victoria Jamieson",
+      "year": 2015,
+      "kind": "comic",
+      "why": "Astrid falls in love with roller derby, and falls down a great deal, while her best friend picks ballet.",
+      "easy": true
+    },
+    {
+      "title": "New Kid",
+      "by": "Jerry Craft",
+      "year": 2019,
+      "kind": "comic",
+      "why": "Jordan wants to go to art school and gets a fancy private school instead, so he draws what he sees there.",
+      "easy": true,
+      "care": "Many small daily moments of racism, told with humor."
+    },
+    {
+      "title": "When Stars Are Scattered",
+      "by": "Victoria Jamieson and Omar Mohamed",
+      "year": 2020,
+      "kind": "comic",
+      "why": "Omar looks after his little brother in a refugee camp in Kenya, and has to decide whether to go to school.",
+      "care": "A true story of war, hunger and waiting."
+    },
+    {
+      "title": "Wonder",
+      "by": "R. J. Palacio",
+      "year": 2012,
+      "kind": "story",
+      "why": "Auggie's face makes people stare, and fifth grade is his first time at school, told by him and by others.",
+      "care": "Bullying, and the family dog dies."
+    },
+    {
+      "title": "Ghost",
+      "by": "Jason Reynolds",
+      "year": 2016,
+      "kind": "story",
+      "why": "Ghost can outrun anybody, and a coach who drives a taxi thinks he should find out why he's running.",
+      "easy": true,
+      "care": "His father shot at him and his mother, told as a memory."
+    },
+    {
+      "title": "Holes",
+      "by": "Louis Sachar",
+      "year": 1998,
+      "kind": "story",
+      "why": "Boys at a camp with no lake dig one hole every day, and it isn't really to build character.",
+      "care": "Some violence in the old story inside the story."
+    },
+    {
+      "title": "The Dragonet Prophecy",
+      "by": "Tui T. Sutherland",
+      "year": 2012,
+      "kind": "story",
+      "why": "Five young dragons were raised in a cave to end a war, and nobody has asked them about it.",
+      "care": "Dragons fight and kill each other, quite bloodily."
+    },
+    {
+      "title": "Among the Hidden",
+      "by": "Margaret Peterson Haddix",
+      "year": 1998,
+      "kind": "story",
+      "why": "Third children are against the law, so Luke stays inside, until he sees a face in the house next door.",
+      "care": "A friend is killed, off the page."
+    },
+    {
+      "title": "The City of Ember",
+      "by": "Jeanne DuPrau",
+      "year": 2003,
+      "kind": "story",
+      "why": "The city's lights are beginning to go out, and two twelve-year-olds find a torn page that might be the way out.",
+      "care": "Lina's parents are dead, and her grandmother dies during the story."
+    },
+    {
+      "title": "City Spies",
+      "by": "James Ponti",
+      "year": 2020,
+      "kind": "story",
+      "why": "Sara hacks a court computer to get out of trouble and is recruited by British spies with a castle in Scotland.",
+      "easy": true
+    },
+    {
+      "title": "The Parker Inheritance",
+      "by": "Varian Johnson",
+      "year": 2018,
+      "kind": "story",
+      "why": "A letter in her grandmother's attic sends Candice and a friend after a puzzle, and a wrong done long ago.",
+      "care": "Racist violence in the 1950s."
+    },
+    {
+      "title": "Chasing Vermeer",
+      "by": "Blue Balliett, pictures by Brett Helquist",
+      "year": 2004,
+      "kind": "story",
+      "why": "A painting vanishes, and two kids in Chicago notice patterns that adults call coincidence, with a code in the pictures."
+    },
+    {
+      "title": "Pie in the Sky",
+      "by": "Remy Lai",
+      "year": 2019,
+      "kind": "story",
+      "why": "Jingwen can't speak English yet, so at night he and his annoying brother secretly bake their father's cakes.",
+      "care": "Their father died in a car accident."
+    },
+    {
+      "title": "Locomotion",
+      "by": "Jacqueline Woodson",
+      "year": 2003,
+      "kind": "poems",
+      "why": "Lonnie has a lot going on inside his head, and a teacher who tells him to write it down.",
+      "care": "His parents died in a fire."
+    },
+    {
+      "title": "Three Times Lucky",
+      "by": "Sheila Turnage",
+      "year": 2012,
+      "kind": "story",
+      "why": "Mo washed ashore as a baby in a hurricane, and now there's a murder in her very small town.",
+      "care": "A murder, handled with a lot of humor."
+    },
+    {
+      "title": "The Way Things Work",
+      "by": "David Macaulay",
+      "year": 1988,
+      "kind": "true",
+      "why": "How a zipper, a lock and a piano do it, with drawings full of gears and a few confused mammoths."
+    },
+    {
+      "title": "The Tarantula Scientist",
+      "by": "Sy Montgomery, pictures by Nic Bishop",
+      "year": 2004,
+      "kind": "true",
+      "why": "Go into the rain forest with a man who is delighted to be flicked with hairs by enormous spiders."
+    },
+    {
+      "title": "Kakapo Rescue: Saving the World's Strangest Parrot",
+      "by": "Sy Montgomery, pictures by Nic Bishop",
+      "year": 2010,
+      "kind": "true",
+      "why": "When this was written only about ninety of these fat, flightless parrots were left, and people slept in tents to guard their eggs.",
+      "care": "Some chicks die."
+    },
+    {
+      "title": "Team Moon: How 400,000 People Landed Apollo 11 on the Moon",
+      "by": "Catherine Thimmesh",
+      "year": 2006,
+      "kind": "true",
+      "why": "The seamstresses, engineers and cooks behind one landing, and how close it came to going wrong."
+    },
+    {
+      "title": "How They Croaked: The Awful Ends of the Awfully Famous",
+      "by": "Georgia Bragg, pictures by Kevin O'Malley",
+      "year": 2011,
+      "kind": "true",
+      "why": "What really finished off King Tut, Mozart and others, for a reader who likes to say eww.",
+      "easy": true,
+      "care": "Gory medical detail, played for laughs."
+    },
+    {
+      "title": "The Story of Salt",
+      "by": "Mark Kurlansky, pictures by S. D. Schindler",
+      "year": 2006,
+      "kind": "true",
+      "why": "People have fought wars, dug cities and been paid over the white stuff in your kitchen shaker."
+    },
+    {
+      "title": "Drowned City: Hurricane Katrina & New Orleans",
+      "by": "Don Brown",
+      "year": 2015,
+      "kind": "comic",
+      "why": "What happened when the water came and help didn't, drawn quietly and with great care.",
+      "care": "People die, and some pictures show bodies."
+    },
+    {
+      "title": "Stella by Starlight",
+      "by": "Sharon M. Draper",
+      "year": 2015,
+      "kind": "story",
+      "why": "Stella sees the Klan burning a cross across the pond, and her town has to decide what to do.",
+      "care": "The Klan, a burned house, and a doctor who refuses to help."
+    }
+  ],
+  "units": [
+    {
+      "unit": "g5-s01",
+      "books": [
+        {
+          "title": "Nano: The Spectacular Science of the Very (Very) Small",
+          "by": "Jess Wade, pictures by Melissa Castrillón",
+          "year": 2021,
+          "kind": "true",
+          "why": "Everything is built from bits too small to see, and scientists are now building new things out of them."
+        },
+        {
+          "title": "What's Smaller Than a Pygmy Shrew?",
+          "by": "Robert E. Wells",
+          "year": 1995,
+          "kind": "true",
+          "why": "Go from a tiny shrew to a ladybug to a living cell to an atom, and keep on going down."
+        }
+      ]
+    },
+    {
+      "unit": "g5-s02",
+      "books": [
+        {
+          "title": "Living Sunlight: How Plants Bring the Earth to Life",
+          "by": "Molly Bang and Penny Chisholm, pictures by Molly Bang",
+          "year": 2009,
+          "kind": "true",
+          "why": "The sun talks to you and explains how its light ends up inside a leaf, a lunch and your own warm hand."
+        },
+        {
+          "title": "Rotten! Vultures, Beetles, Slime, and Nature's Other Decomposers",
+          "by": "Anita Sanchez, pictures by Gilbert Ford",
+          "year": 2019,
+          "kind": "true",
+          "why": "Without dung beetles, maggots and mold we'd be up to our necks, so here is their side of it."
+        }
+      ]
+    },
+    {
+      "unit": "g5-s03",
+      "books": [
+        {
+          "title": "A Drop of Water",
+          "by": "Walter Wick",
+          "year": 1997,
+          "kind": "true",
+          "why": "Photographs stop a drop as it splashes, freezes, clings and floats, and you can do most of it at the sink."
+        },
+        {
+          "title": "One Well: The Story of Water on Earth",
+          "by": "Rochelle Strauss, pictures by Rosemary Woods",
+          "year": 2007,
+          "kind": "true",
+          "why": "Think of all the water there is as one well that everybody and everything has to share."
+        }
+      ]
+    },
+    {
+      "unit": "g5-s04",
+      "books": [
+        {
+          "title": "Gravity",
+          "by": "Jason Chin",
+          "year": 2014,
+          "kind": "true",
+          "why": "What would drift away if nothing held it down? A banana, a toy spaceman and then the Moon."
+        },
+        {
+          "title": "Find the Constellations",
+          "by": "H. A. Rey",
+          "year": 1954,
+          "kind": "true",
+          "why": "The man who drew Curious George shows how to find a real lion and a real bear in the dots."
+        }
+      ]
+    },
+    {
+      "unit": "g5-h01",
+      "books": [
+        {
+          "title": "Before Columbus: The Americas of 1491",
+          "by": "Charles C. Mann",
+          "year": 2009,
+          "kind": "true",
+          "why": "There were cities bigger than Paris, floating farms and a corn invented by people, long before any ships came.",
+          "care": "Epidemics and conquest."
+        },
+        {
+          "title": "Aztec, Inca & Maya",
+          "by": "Elizabeth Baquedano",
+          "year": 1993,
+          "kind": "true",
+          "why": "Photographs of real masks, toys, knives and knotted cords, with a few lines on how each was used.",
+          "care": "Human sacrifice is covered."
+        }
+      ]
+    },
+    {
+      "unit": "g5-h02",
+      "books": [
+        {
+          "title": "How I Became a Ghost: A Choctaw Trail of Tears Story",
+          "by": "Tim Tingle",
+          "year": 2013,
+          "kind": "story",
+          "why": "Isaac tells you at the start that he'll be a ghost soon, and then how he helps his people walk on.",
+          "care": "Isaac and others die, with humor and sadness side by side."
+        },
+        {
+          "title": "Ten Mile Day and the Building of the Transcontinental Railroad",
+          "by": "Mary Ann Fraser",
+          "year": 1993,
+          "kind": "true",
+          "why": "In one day in 1869, Chinese and Irish crews laid ten miles of track to win a bet."
+        }
+      ]
+    },
+    {
+      "unit": "g5-h03",
+      "books": [
+        {
+          "title": "Heart and Soul: The Story of America and African Americans",
+          "by": "Kadir Nelson",
+          "year": 2011,
+          "kind": "true",
+          "why": "An old woman tells the country's story as her family lived it, with a painting on every spread.",
+          "care": "Slavery, war and lynching are told honestly."
+        },
+        {
+          "title": "Pink and Say",
+          "by": "Patricia Polacco",
+          "year": 1994,
+          "kind": "story",
+          "why": "Two young Union soldiers, one Black and one white, hide with a mother who feeds them and teaches one to read.",
+          "care": "The mother is shot, and one boy is hanged. Read it first."
+        }
+      ]
+    },
+    {
+      "unit": "g5-h04",
+      "books": [
+        {
+          "title": "The Toothpaste Millionaire",
+          "by": "Jean Merrill, pictures by Jan Palmer",
+          "year": 1972,
+          "kind": "story",
+          "why": "Rufus thinks toothpaste costs too much, so he makes his own and works out every cent as the business grows."
+        },
+        {
+          "title": "Show Me the Money: How to Make Cents of Economics",
+          "by": "Alvin Hall",
+          "year": 2008,
+          "kind": "true",
+          "why": "Where money came from, what a price really is and why banks pay you, with bright pictures and short pages."
+        }
+      ]
+    }
+  ]
+}

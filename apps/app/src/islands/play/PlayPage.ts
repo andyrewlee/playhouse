@@ -1,0 +1,845 @@
+/**
+ * A moving game on the whole screen: any `PlaySpec` (curriculum play.ts), whatever its mix of blocks.
+ *
+ * Three moments: before (what to do, and whether to play by touch or with the camera), the game, and
+ * the end. The game itself runs in the Stage mount (src/play/stage.ts), which says what is there now
+ * (`Drew`) and what happened (`Happened`); this page draws the one and says the other aloud. It never
+ * asks which game it is: a new mix of blocks needs nothing here.
+ */
+import type { Holder, Move, PlayPlace, PlaySpec } from "@playhouse/curriculum"
+import * as stylex from "@stylexjs/stylex"
+import { Layer, Schema } from "effect"
+import { Component, Mount, Subscription, UiSchema } from "effect/ui"
+import { Html } from "effect/ui/html"
+import { courseLesson } from "../../course/data"
+import { askFrom } from "../../course/movinggames"
+import { ofLesson } from "../../course/practice"
+import type { Visual } from "../../engine/types"
+import type { PlayEvent } from "../../play/engine"
+import { questionsFor, type Question } from "../../play/questions"
+import { Snap, Stage, type StageReport } from "../../play/stage"
+import { MarkDone } from "../atoms"
+import {
+	hushOnClose,
+	PlayCue,
+	SayLine,
+	StopSpeaking,
+	UnlockAudio,
+	Voice,
+	VoiceCommands,
+} from "../child/LessonPlayerPage"
+import { kidFocus } from "../child/Kid"
+import { Art } from "../shared/Art"
+import { HoldButton } from "../shared/HoldButton"
+import { PictureArt } from "../shared/Pic"
+import { sx } from "../sx"
+
+export const PlayProps = Schema.Struct({
+	spec: Schema.Unknown as unknown as Schema.Codec<PlaySpec>,
+	/** The lesson whose questions are asked, when the spec asks a lesson's. */
+	lesson: Schema.NullOr(Schema.String),
+	seed: Schema.Finite,
+	back: Schema.String,
+	name: Schema.String,
+	rate: Schema.Finite,
+	pace: Schema.Literals(["gentle", "steady", "stretch"]),
+	sound: Schema.Boolean,
+	/** The practice game's key, which counts as played at the end. */
+	done: Schema.NullOr(Schema.String),
+})
+export type PlayProps = typeof PlayProps.Type
+
+export const PlayModel = Schema.Struct({
+	at: Schema.Literals(["ready", "playing", "over"]),
+	seed: Schema.Finite,
+	camera: Schema.Boolean,
+	/** With the camera: whether anybody has been seen yet, and is seen now. */
+	seen: Schema.NullOr(Schema.Boolean),
+	snap: Schema.NullOr(Snap),
+	/** What was said back, also shown. */
+	caption: Schema.String,
+	/** Why the camera didn't start. */
+	trouble: Schema.String,
+	/** Each right answer flies out from where it was. */
+	bursts: Schema.Array(
+		Schema.Struct({
+			n: Schema.Finite,
+			x: Schema.Finite,
+			y: Schema.Finite,
+			label: Schema.String,
+		}),
+	),
+	count: Schema.Finite,
+	firsts: Schema.Finite,
+	total: Schema.Finite,
+})
+type PlayModel = typeof PlayModel.Type
+
+export const PlayMessage = UiSchema.TaggedEnum({
+	ClickedPlay: { camera: Schema.Boolean },
+	Reported: { report: Schema.Unknown as unknown as Schema.Codec<StageReport> },
+	ClickedSayAgain: {},
+	ClickedPlayAgain: {},
+	ClickedLeave: {},
+})
+type PlayMessage = typeof PlayMessage.Type
+type H = Html.H<PlayMessage>
+
+export const PlayEvents = UiSchema.TaggedEnum({ RequestedPage: { path: Schema.String } })
+
+const asked = new Map<string, readonly Question[]>()
+
+/** The game's questions: the same game and seed always ask the same. */
+export function playQuestions(props: PlayProps, seed: number): readonly Question[] {
+	const key = JSON.stringify([props.spec, props.lesson, props.pace, seed])
+	const hit = asked.get(key)
+	if (hit) return hit
+	const lesson = props.lesson === null ? undefined : courseLesson(props.lesson)
+	const spec = lesson ? (ofLesson(props.spec, lesson) as PlaySpec) : props.spec
+	const questions = questionsFor(spec, askFrom(seed, props.pace))
+	if (asked.size > 8) asked.clear()
+	asked.set(key, questions)
+	return questions
+}
+
+const MOVE_WORDS: Readonly<Record<Move, string>> = {
+	left: "Step left",
+	right: "Step right",
+	jump: "Jump",
+	squat: "Squat",
+	"hands-up": "Hands up",
+	clap: "Clap",
+}
+const MOVE_SIGNS: Readonly<Record<Move, string>> = {
+	left: "⬅️",
+	right: "➡️",
+	jump: "⬆️",
+	squat: "⬇️",
+	"hands-up": "🙌",
+	clap: "👏",
+}
+
+/** What to do, by touch and in front of the camera, from the blocks. */
+export function howTo(spec: PlaySpec): { readonly touch: string; readonly camera: string } {
+	switch (spec.you) {
+		case "hands": {
+			const does = spec.do ?? "touch"
+			return does === "slice"
+				? { touch: "Swipe through the right one.", camera: "Swing your arm through the right one." }
+				: does === "hold"
+					? {
+							touch: "Press the right one and hold.",
+							camera: "Put a hand on the right one and freeze.",
+						}
+					: { touch: "Tap the right one.", camera: "Reach out and touch the right one." }
+		}
+		case "slide":
+			return {
+				touch: "Slide your finger to move, or use the arrow keys. Get under the right one.",
+				camera: "Step side to side to get under the right one.",
+			}
+		case "steer":
+			return {
+				touch: "Slide your finger to fly, or use the arrow keys. Fly to the right one.",
+				camera: "Step to the side to fly across. Raise your arms to fly up.",
+			}
+		case "hop":
+			return {
+				touch: "Tap to jump when the right one is overhead.",
+				camera: "Jump when the right one is overhead.",
+			}
+		case "body":
+			return {
+				touch: "Do the move with your body, then tap it. Or use the arrow keys.",
+				camera: "Do the move for the right answer.",
+			}
+	}
+}
+
+const TROUBLE = {
+	no: "The camera is off for this site. You can turn it on in the browser's settings, or play by touch.",
+	none: "There's no camera to use here. You can play by touch.",
+	slow: "The camera game couldn't start here. You can play by touch.",
+} as const
+
+const fresh = (seed: number): PlayModel => ({
+	at: "ready",
+	seed,
+	camera: false,
+	seen: null,
+	snap: null,
+	caption: "",
+	trouble: "",
+	bursts: [],
+	count: 0,
+	firsts: 0,
+	total: 0,
+})
+
+/** What an event says aloud and shows, or nothing. */
+const wordsFor = (event: PlayEvent): string => {
+	switch (event.t) {
+		case "asked":
+			return [event.say, event.label].filter(Boolean).join(" ")
+		case "right":
+			return event.say
+		case "wrong":
+			return `That's ${event.label}. ${event.say || "Try again!"}`
+		case "over":
+		case "nudge":
+			return event.say
+		case "round":
+		case "done":
+			return ""
+	}
+}
+
+export const PlayPageNoDeps = Html.component({
+	name: "PlayPage",
+	props: PlayProps,
+	model: PlayModel,
+	message: PlayMessage,
+	events: PlayEvents,
+}).make({
+	init: ($) => fresh($.props.seed),
+	update: {
+		ClickedPlay: ($, { camera }) =>
+			$.evolve({ at: "playing", camera, trouble: "" }).run(UnlockAudio.make()),
+		Reported: ($, { report }) => {
+			const { props, model } = $
+			const say = (text: string) => SayLine.make({ text, rate: props.rate })
+			switch (report._tag) {
+				case "Drew":
+					return $.evolve({ snap: report.snap })
+				case "Saw":
+					return $.evolve({ seen: report.anybody })
+				case "Trouble":
+					return $.set({ ...fresh(model.seed), trouble: TROUBLE[report.trouble] })
+				case "Happened": {
+					const { event } = report
+					if (event.t === "done") {
+						const name = props.name.trim()
+						const over = $.evolve({
+							at: "over",
+							snap: null,
+							bursts: [],
+							firsts: event.firsts,
+							total: event.total,
+						}).run(say(`All done${name ? `, ${name}` : ""}! You played ${props.spec.title}.`))
+						return props.done === null ? over : over.run(MarkDone.set(props.done))
+					}
+					if (event.t === "round")
+						return props.sound ? $.run(PlayCue.make({ cue: "yay", step: 0 })) : $.model
+					const words = wordsFor(event)
+					if (event.t !== "right")
+						return $.evolve({ caption: event.t === "asked" ? "" : words }).run(say(words))
+					const count = model.count + 1
+					const step = $.evolve({
+						caption: words,
+						count,
+						bursts: [
+							...model.bursts.slice(-3),
+							{ n: count, x: event.x, y: event.y, label: event.label },
+						],
+					}).run(say(words))
+					return props.sound ? step.run(PlayCue.make({ cue: "pop", step: count % 8 })) : step
+				}
+			}
+		},
+		ClickedSayAgain: ($) =>
+			$.model.snap ? $.run(SayLine.make({ text: $.model.snap.say, rate: $.props.rate })) : $.model,
+		ClickedPlayAgain: ($) =>
+			$.set({ ...fresh($.model.seed + 1), at: "playing", camera: $.model.camera }),
+		ClickedLeave: ($) =>
+			$.run(StopSpeaking.make()).emit(PlayEvents.RequestedPage({ path: $.props.back })),
+	},
+	subscriptions: () => [Subscription.make("hush", hushOnClose)],
+	view: (h, model) => {
+		const { props } = h
+		const questions = playQuestions(props, model.seed)
+		if (questions.length === 0) return Nothing(h)
+		if (model.at === "ready") return Ready(h, props, model)
+		if (model.at === "over") return Over(h, props, model)
+		return Game(h, props, model, questions)
+	},
+})
+
+const big = (h: H, text: string, message: PlayMessage, soft = false) =>
+	h.button
+		.class("btn btn-big", soft && "btn-soft")
+		.attr("type", "button")
+		.on("click", message)
+		.children(text)
+
+const Nothing = (h: H) =>
+	h.div
+		.class("celebrate")
+		.children(
+			h.h1("Nothing to ask yet"),
+			h.p
+				.class("muted")
+				.children("This lesson has no questions a moving game can ask. Try another lesson."),
+			h.div.class("celebrate-actions").children(big(h, "Go back", PlayMessage.ClickedLeave())),
+		)
+
+function Ready(h: H, props: PlayProps, model: PlayModel) {
+	const { spec } = props
+	const how = howTo(spec)
+	return h.div
+		.class("celebrate")
+		.children(
+			spec.look?.hero &&
+				sx(h.div, undefined, s.readyHero)
+					.attr("aria-hidden", "true")
+					.children(PictureArt(h, spec.look.hero)),
+			h.h1(spec.title),
+			sx(h.p, undefined, s.how).children(how.touch),
+			model.trouble !== "" &&
+				h.p.class("parent-note").attr("role", "alert").children(model.trouble),
+			h.div
+				.class("celebrate-actions")
+				.children(
+					big(h, "Play", PlayMessage.ClickedPlay({ camera: false })),
+					big(h, "Play with the camera", PlayMessage.ClickedPlay({ camera: true }), true),
+				),
+			h.p
+				.class("parent-note")
+				.children(
+					`With the camera: ${how.camera} Stand back so your whole body shows, with room around you. The picture is never recorded or sent anywhere.`,
+				),
+			h.div
+				.class("celebrate-actions")
+				.children(
+					h.button
+						.class("btn btn-soft")
+						.attr("type", "button")
+						.on("click", PlayMessage.ClickedLeave())
+						.children("Back"),
+				),
+		)
+}
+
+const Over = (h: H, props: PlayProps, model: PlayModel) =>
+	h.div
+		.class("celebrate")
+		.attr("role", "status")
+		.children(
+			h.div.class("calm-mark").attr("aria-hidden", "true").children("🌿"),
+			h.h1(`All done${props.name.trim() ? `, ${props.name.trim()}` : ""}!`),
+			h.p
+				.class("parent-note")
+				.children(`For grown-ups: ${model.firsts} of ${model.total} right with no misses.`),
+			h.div
+				.class("celebrate-actions")
+				.children(
+					big(h, "Play again", PlayMessage.ClickedPlayAgain()),
+					big(h, "All done", PlayMessage.ClickedLeave(), true),
+				),
+		)
+
+/** The words of a thing that is only words, or null when it has a picture. */
+function wordsOf(visual: Visual): string | null {
+	if (visual.t === "text") return visual.text
+	if (visual.t !== "course") return null
+	const { v } = visual
+	if (v.picture || v.dots !== undefined || v.shape || v.token || v.model) return null
+	return String(v.letter ?? v.numeral ?? v.text ?? "") || null
+}
+
+/** Words as big as the thing they are in allows. */
+const fit = (words: string) => {
+	const longest = Math.max(...words.split(/\s+/).map((word) => word.length))
+	const across = Math.max(longest, Math.sqrt(words.length * 2.4))
+	return Math.min(0.95, 2.5 / across).toFixed(3)
+}
+
+const Face = (h: H, visual: Visual, unit = "var(--r)") => {
+	const words = wordsOf(visual)
+	return words === null
+		? sx(h.span, undefined, s.picture).children(Art(h, visual, { place: "choice" }))
+		: sx(h.span, undefined, s.words)
+				.style({ fontSize: `calc(${unit} * ${fit(words)})` })
+				.children(words)
+}
+
+function Game(h: H, props: PlayProps, model: PlayModel, questions: readonly Question[]) {
+	const { spec } = props
+	const { snap } = model
+	const look = spec.look ?? {}
+	const on: Holder = look.on ?? "card"
+	const place: PlayPlace = look.place ?? "sky"
+	const waiting = model.camera && model.seen !== true
+	return sx(h.div, "play", s.page).children(
+		sx(h.div, undefined, s.top).children(
+			HoldButton(h, {
+				label: "Leave the game",
+				look: "btn btn-icon player-back kid-hold",
+				text: "←",
+				onHold: PlayMessage.ClickedLeave(),
+			}),
+			sx(h.div, undefined, s.ask).children(
+				sx(h.p, "prompt-text", s.prompt)
+					.attr("role", "status")
+					.children(snap?.say ?? spec.title),
+				snap &&
+					snap.need > 1 &&
+					sx(h.p, undefined, s.tally).children(
+						snap.aim === "make"
+							? `${Number(snap.got.toFixed(3))} so far`
+							: `${snap.got} of ${snap.need}`,
+					),
+			),
+			snap &&
+				sx(h.span, undefined, s.rounds)
+					.attr("aria-label", `Question ${snap.index + 1} of ${snap.total}`)
+					.attr("role", "img")
+					.children(`${snap.index + 1}/${snap.total}`),
+			sx(h.button, undefined, s.voice, kidFocus.ring)
+				.attrs({ type: "button", "aria-label": "Say it again" })
+				.on("click", PlayMessage.ClickedSayAgain())
+				.children("🔊"),
+		),
+		snap?.show &&
+			sx(h.div, "play-show", s.show)
+				.key(`show-${snap.index}-${snap.got}`)
+				.children(Face(h, snap.show, "4.6rem")),
+		sx(h.div, "play-stage", s.stage, places[place])
+			.key(`stage-${model.seed}-${model.camera}`)
+			.attrs({ role: "group", "aria-label": spec.title })
+			.onMount(
+				Stage({
+					spec,
+					questions,
+					seed: model.seed,
+					calm: props.pace === "gentle",
+					camera: model.camera,
+				}).pipe(Mount.map((report) => PlayMessage.Reported({ report }))),
+			)
+			.children(
+				// behind the game, so nothing to find is ever under it
+				model.camera &&
+					h.video
+						.key("camera")
+						.attrs({ "data-camera": "", muted: "", playsinline: "", "aria-hidden": "true" })
+						.class(stylex.props(s.mirror).className ?? ""),
+				look.decor?.map((name, i) =>
+					sx(h.span, undefined, s.decor)
+						.key(`decor-${i}`)
+						.attr("aria-hidden", "true")
+						.style(DECOR[i % DECOR.length]!)
+						.children(PictureArt(h, name)),
+				),
+				snap?.bins.map((bin) =>
+					sx(h.button, "play-bin", s.bin, kidFocus.ring)
+						.key(bin.key)
+						.attrs({ type: "button", "data-act": bin.key, "aria-label": `Put it in ${bin.label}` })
+						.style({ left: `${bin.left * 100}%`, width: `${bin.width * 100}%` })
+						.children(Face(h, bin.visual, "4.4vh")),
+				),
+				snap && snap.options.length > 0 && Options(h, snap),
+				snap?.things.map((thing) =>
+					sx(
+						h.button,
+						"play-thing",
+						s.thing,
+						holders[on],
+						thing.wrong && s.wrong,
+						(thing.glow || thing.picked) && s.glow,
+						kidFocus.ring,
+					)
+						.key(thing.key)
+						.attrs({
+							type: "button",
+							"data-thing": thing.key,
+							"data-act": thing.key,
+							"aria-label": thing.label,
+							"aria-pressed": thing.picked ? "true" : undefined,
+						})
+						.children(
+							sx(h.span, undefined, s.face, on === "star" && s.faceInStar).children(
+								Face(h, thing.visual),
+							),
+						),
+				),
+				snap?.heroes.map((player) =>
+					sx(h.span, "play-hero", s.hero)
+						.key(`hero-${player}`)
+						.attrs({ "data-hero": String(player), "aria-hidden": "true" })
+						.children(
+							PictureArt(h, look.hero ?? "robot"),
+							player > 0 && sx(h.span, undefined, s.player).children(String(player + 1)),
+						),
+				),
+				model.bursts.map((burst) =>
+					sx(h.span, undefined, s.burst)
+						.key(`burst-${burst.n}`)
+						.attr("aria-hidden", "true")
+						.style({ left: `calc(${burst.x / 1000} * 100cqh)`, top: `${burst.y / 10}%` })
+						.children(look.burst ? PictureArt(h, look.burst) : "✨", h.b(burst.label)),
+				),
+				model.camera &&
+					spec.you === "hands" &&
+					Array.from({ length: 8 }, (_, i) =>
+						sx(h.span, undefined, s.hand)
+							.key(`hand-${i}`)
+							.attrs({ "data-hand": "", "aria-hidden": "true" })
+							.children("🖐️"),
+					),
+				waiting &&
+					sx(h.p, undefined, s.waiting)
+						.attr("role", "status")
+						.children(
+							model.seen === null
+								? "Getting the camera ready..."
+								: "Step back until your whole body shows.",
+						),
+			),
+		sx(h.p, "play-caption", s.caption).attr("role", "status").children(model.caption),
+		spec.you === "hop" &&
+			sx(h.p, undefined, s.under).children("Tap anywhere, or press the up arrow, to jump."),
+	)
+}
+
+/** The answers of a whole-body game: each a card with its move, which can be tapped too. */
+const Options = (h: H, snap: Snap) =>
+	sx(h.div, undefined, s.options).children(
+		snap.options.map((option) =>
+			sx(
+				h.button,
+				"play-option",
+				s.option,
+				option.wrong && s.wrong,
+				option.glow && s.glow,
+				kidFocus.ring,
+			)
+				.key(option.key)
+				.attrs({
+					type: "button",
+					"data-move": option.move,
+					"aria-label": `${option.label}: ${MOVE_WORDS[option.move as Move]}`,
+				})
+				.children(
+					sx(h.span, undefined, s.optionFace).children(Face(h, option.visual, "4.4rem")),
+					sx(h.span, undefined, s.moveSign)
+						.attr("aria-hidden", "true")
+						.children(`${MOVE_SIGNS[option.move as Move]} ${MOVE_WORDS[option.move as Move]}`),
+				),
+		),
+	)
+
+/** Where the pictures behind the game sit. */
+const DECOR = [
+	{ left: "4%", bottom: "4%" },
+	{ right: "4%", bottom: "6%" },
+	{ left: "22%", top: "6%" },
+	{ right: "20%", top: "10%" },
+	{ left: "44%", bottom: "2%" },
+	{ left: "60%", top: "3%" },
+] as const
+
+const fly = stylex.keyframes({
+	"0%": { opacity: 0, transform: "translate(-50%, -50%) scale(0.6)" },
+	"20%": { opacity: 1, transform: "translate(-50%, -60%) scale(1.15)" },
+	"100%": { opacity: 0, transform: "translate(-50%, -170%) scale(1)" },
+})
+const shake = stylex.keyframes({
+	"0%": { rotate: "0deg" },
+	"25%": { rotate: "-8deg" },
+	"75%": { rotate: "8deg" },
+	"100%": { rotate: "0deg" },
+})
+
+const s = stylex.create({
+	page: {
+		display: "flex",
+		flexDirection: "column",
+		height: "100dvh",
+		padding: 10,
+		gap: 8,
+		boxSizing: "border-box",
+		touchAction: "none",
+		userSelect: "none",
+	},
+	top: { display: "flex", alignItems: "center", gap: 10 },
+	ask: { flexGrow: 1, flexBasis: 0, minWidth: 0, textAlign: "center" },
+	prompt: {
+		margin: 0,
+		fontSize: "clamp(1.1rem, 3.4vw, 1.9rem)",
+		fontWeight: 800,
+		lineHeight: 1.2,
+		color: "var(--foreground)",
+	},
+	tally: { margin: 0, fontWeight: 700, color: "var(--kid-purple)" },
+	rounds: { fontWeight: 700, color: "var(--muted-foreground)" },
+	voice: {
+		width: 60,
+		height: 60,
+		flexShrink: 0,
+		padding: 0,
+		fontSize: "1.6rem",
+		backgroundColor: "#fff",
+		borderWidth: 2,
+		borderStyle: "solid",
+		borderColor: "var(--border)",
+		borderRadius: 999,
+		cursor: "pointer",
+	},
+	show: {
+		display: "flex",
+		justifyContent: "center",
+		alignItems: "center",
+		height: "clamp(70px, 15vh, 130px)",
+		"--r": "4rem",
+	},
+	stage: {
+		position: "relative",
+		flexGrow: 1,
+		minHeight: 0,
+		overflow: "hidden",
+		borderRadius: 28,
+		containerType: "size",
+		touchAction: "none",
+		cursor: "pointer",
+	},
+	thing: {
+		position: "absolute",
+		left: 0,
+		top: 0,
+		visibility: "hidden",
+		width: "calc(var(--r) * 2)",
+		height: "calc(var(--r) * 2)",
+		padding: 0,
+		borderWidth: 0,
+		borderRadius: "50%",
+		backgroundColor: "transparent",
+		display: "grid",
+		placeItems: "center",
+		color: "#1f2b2d",
+		cursor: "pointer",
+		willChange: "transform",
+		// a hold fills it up
+		boxShadow: "0 0 0 calc(var(--held, 0) * 14px) rgba(255, 209, 63, 0.9)",
+		"--tap": "calc(var(--r) * 1.3)",
+	},
+	face: {
+		width: "76%",
+		height: "76%",
+		display: "grid",
+		placeItems: "center",
+		pointerEvents: "none",
+		overflow: "hidden",
+	},
+	faceInStar: { width: "56%", height: "50%" },
+	picture: { width: "100%", height: "100%", display: "grid", placeItems: "center" },
+	words: {
+		fontWeight: 800,
+		lineHeight: 1.05,
+		textAlign: "center",
+		color: "#1f2b2d",
+	},
+	wrong: {
+		opacity: 0.55,
+		animationName: shake,
+		animationDuration: "0.18s",
+		animationIterationCount: 3,
+	},
+	glow: {
+		outlineWidth: 8,
+		outlineStyle: "solid",
+		outlineColor: "var(--kid-yellow)",
+		outlineOffset: 3,
+	},
+	bin: {
+		position: "absolute",
+		bottom: "1.5%",
+		height: "18%",
+		borderWidth: 5,
+		borderStyle: "dashed",
+		borderColor: "rgba(31, 43, 45, 0.55)",
+		borderRadius: 24,
+		backgroundColor: "rgba(255, 255, 255, 0.88)",
+		display: "grid",
+		placeItems: "center",
+		cursor: "pointer",
+		overflow: "hidden",
+		"--r": "7vh",
+		"--tap": "10vh",
+	},
+	hero: {
+		position: "absolute",
+		left: 0,
+		top: 0,
+		visibility: "hidden",
+		width: "17cqh",
+		height: "17cqh",
+		display: "grid",
+		placeItems: "center",
+		pointerEvents: "none",
+		"--tap": "17cqh",
+	},
+	player: {
+		position: "absolute",
+		top: 0,
+		right: 0,
+		backgroundColor: "#fff",
+		borderRadius: "50%",
+		width: 30,
+		height: 30,
+		display: "grid",
+		placeItems: "center",
+		fontWeight: 800,
+	},
+	burst: {
+		position: "absolute",
+		display: "grid",
+		placeItems: "center",
+		fontSize: "2.4rem",
+		color: "#1f2b2d",
+		textShadow: "0 0 8px #fff, 0 0 8px #fff",
+		pointerEvents: "none",
+		opacity: 0,
+		"--tap": "70px",
+		maxWidth: 240,
+		transform: "translate(-50%, -50%)",
+		animationName: fly,
+		animationDuration: "1.1s",
+		animationTimingFunction: "ease-out",
+	},
+	decor: {
+		position: "absolute",
+		width: "14cqh",
+		height: "14cqh",
+		opacity: 0.55,
+		pointerEvents: "none",
+		"--tap": "14cqh",
+	},
+	options: {
+		position: "absolute",
+		inset: 0,
+		padding: 16,
+		display: "flex",
+		flexWrap: "wrap",
+		gap: 16,
+		alignItems: "center",
+		justifyContent: "center",
+	},
+	option: {
+		flexGrow: 1,
+		flexShrink: 1,
+		flexBasis: 150,
+		maxWidth: 340,
+		minHeight: "min(46%, 260px)",
+		borderWidth: 0,
+		borderRadius: 28,
+		padding: 14,
+		backgroundColor: "#fff",
+		boxShadow: "0 6px 0 rgba(0, 0, 0, 0.14)",
+		display: "flex",
+		flexDirection: "column",
+		alignItems: "center",
+		justifyContent: "space-between",
+		gap: 10,
+		cursor: "pointer",
+		color: "#1f2b2d",
+		"--r": "4.4rem",
+	},
+	optionFace: { flexGrow: 1, width: "100%", minHeight: 0, display: "grid", placeItems: "center" },
+	moveSign: { fontSize: "1.3rem", fontWeight: 800 },
+	mirror: {
+		position: "absolute",
+		left: 10,
+		bottom: 10,
+		height: "24%",
+		borderRadius: 16,
+		transform: "scaleX(-1)",
+		opacity: 0.8,
+		pointerEvents: "none",
+	},
+	hand: {
+		position: "absolute",
+		left: 0,
+		top: 0,
+		visibility: "hidden",
+		fontSize: "9cqh",
+		pointerEvents: "none",
+	},
+	waiting: {
+		position: "absolute",
+		inset: 0,
+		margin: "auto",
+		height: "fit-content",
+		width: "fit-content",
+		maxWidth: "80%",
+		padding: 22,
+		borderRadius: 24,
+		backgroundColor: "#fff",
+		color: "#1f2b2d",
+		fontSize: "1.5rem",
+		fontWeight: 800,
+		textAlign: "center",
+		pointerEvents: "none",
+	},
+	caption: {
+		margin: 0,
+		minHeight: "1.5em",
+		textAlign: "center",
+		fontWeight: 700,
+		color: "var(--foreground)",
+	},
+	under: { margin: 0, textAlign: "center", color: "var(--muted-foreground)" },
+	readyHero: { width: 140, height: 140, "--tap": "140px" },
+	how: { fontSize: "1.3rem", maxWidth: "30ch" },
+})
+
+/** What a thing rides in: a look, and nothing else. */
+const holders = stylex.create({
+	bubble: {
+		backgroundImage:
+			"radial-gradient(circle at 32% 28%, #ffffff 0 9%, rgba(255,255,255,0.86) 22%, rgba(214,240,255,0.9) 68%, rgba(140,205,245,0.95) 100%)",
+	},
+	balloon: {
+		backgroundImage: "radial-gradient(circle at 34% 28%, #fff6e8 0 30%, #ffd9a8 74%, #ffb870 100%)",
+	},
+	card: {
+		backgroundColor: "#fff",
+		borderRadius: "22%",
+		borderWidth: 4,
+		borderStyle: "solid",
+		borderColor: "rgba(31, 43, 45, 0.16)",
+	},
+	cloud: {
+		backgroundColor: "#fff",
+		borderRadius: "46% 54% 48% 52% / 58% 56% 44% 42%",
+		borderWidth: 4,
+		borderStyle: "solid",
+		borderColor: "rgba(140, 180, 210, 0.5)",
+	},
+	star: {
+		backgroundColor: "#ffe27a",
+		borderRadius: 0,
+		clipPath:
+			"polygon(50% 0, 63% 24%, 90% 16%, 84% 43%, 100% 62%, 76% 70%, 70% 98%, 50% 80%, 30% 98%, 24% 70%, 0 62%, 16% 43%, 10% 16%, 37% 24%)",
+	},
+	ball: {
+		backgroundColor: "#fff",
+		borderWidth: 7,
+		borderStyle: "solid",
+		borderColor: "#5b8def",
+	},
+	none: { backgroundColor: "transparent" },
+})
+
+/** Where the game is. */
+const places = stylex.create({
+	meadow: { backgroundImage: "linear-gradient(#bfe6ff 0 62%, #a5dc8a 62% 100%)" },
+	sky: { backgroundImage: "linear-gradient(#8fcbf5, #e4f5ff)" },
+	space: { backgroundImage: "radial-gradient(circle at 30% 20%, #4a4a9c, #20224f 70%)" },
+	sea: { backgroundImage: "linear-gradient(#a9ecf0, #3f9fc9)" },
+	snow: { backgroundImage: "linear-gradient(#dbeafc 0 66%, #ffffff 66% 100%)" },
+	night: { backgroundImage: "linear-gradient(#2b3a73, #6a5fa8)" },
+	paper: { backgroundColor: "#fdf4e3" },
+})
+
+export const PlayPage = PlayPageNoDeps.pipe(
+	Component.provide(VoiceCommands.pipe(Layer.provideMerge(Voice.layer))),
+)

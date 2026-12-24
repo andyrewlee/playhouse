@@ -1,0 +1,164 @@
+{
+  "id": "g6-r01-l05",
+  "order": 5,
+  "title": "How a scene fits a play, on the page and on stage",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.6.5", "RL.6.7"],
+  "objective": "Your child analyzes how each scene of a short play fits into the whole, what job it does and how it develops the plot, setting and theme. They also compare reading the script with watching and hearing it performed, explaining what they pictured on the page and what they noticed in a live performance.",
+  "objectiveChild": "I can explain how a scene fits into a play and compare reading a play with watching it performed.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Two copies of the play Lights Out, printed in large type",
+    "Scissors",
+    "Sticky notes",
+    "A flashlight",
+    "A deck of playing cards",
+    "A phone stopwatch",
+    "Plain paper and a pencil for sketching",
+    "A die"
+  ],
+  "vocabulary": [
+    {"word": "scene", "meaning": "One part of a play that happens in one place and time."},
+    {"word": "stage directions", "meaning": "The words in a script, often in italics or parentheses, that tell actors what to do and describe the setting, sound and light."},
+    {"word": "structure", "meaning": "How the parts of a text are arranged and fit together to make the whole."},
+    {"word": "turning point", "meaning": "The moment when a story or play changes direction."},
+    {"word": "interpretation", "meaning": "One way of understanding or performing a text, such as an actor's choice of how to say a line."}
+  ],
+  "prerequisites": ["g6-r01-l04"],
+  "checks": [
+    {
+      "id": "g6-r01-l05-c1",
+      "prompt": "Ask: 'How does Scene 2 fit into the whole play? What does it do for the plot and the theme, and what would the play lose without it?'",
+      "lookFor": "Scene 2 is the turning point: the blackout takes away the screens, so the family finally listens to Grandpa Oscar and learns about the eleven-day winter. It develops the theme, for example in \"Nobody asks old men things,\" and sets up Scene 3, where Noah chooses the dark. Without it, nothing would change the family.",
+      "ifNotYet": "Lay the three cut-apart scenes in a row and ask 'What are people holding in Scene 1? In Scene 2? What can happen once the screens are gone?' Then try reading Scenes 1 and 3 without Scene 2.",
+      "standards": ["RL.6.5"],
+      "milestone": "Analyzes how a scene fits into the overall structure of a text and develops its plot and theme."
+    },
+    {
+      "id": "g6-r01-l05-c2",
+      "prompt": "After performing Scene 2 together, ask: 'What did you picture when you read this scene alone? What did you notice in the performance that the page didn't fully give you?'",
+      "lookFor": "Your child compares specific things: what they pictured (faces, the room, how a line sounded) and what they perceived in the performance, such as how long the pauses really felt, the slap of the cards, the tone of \"You never asked,\" or how the dim light made voices quieter. They say the performance made choices the script left open.",
+      "ifNotYet": "Perform just the lines from \"You never told me that\" to Ava putting down her phone, twice, with a short pause and then a long one. Ask 'Which felt different? Did the script tell you exactly how long to wait?'",
+      "standards": ["RL.6.7"],
+      "milestone": "Compares reading a drama with watching or hearing it performed."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-r01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How a scene fits a play, on the page and on stage",
+        "instructions_parent": "Your child reads all of Grandpa Oscar's lines aloud, then answers on the printed page.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Give each scene a one-line job.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "What does the setting of Scene 1 tell you about the family before anyone speaks?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "How does the last stage direction of Scene 1 create suspense and lead into Scene 2?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Why is Scene 2 the turning point of the play?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Which line in Scene 2 best expresses the theme? Explain.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "How does Noah switching the lights off in Scene 3 connect back to Scenes 1 and 2?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "A theater club in Nadia's town has time for only two scenes and wants to cut Scene 3. What would the play lose without it?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name two things you noticed when we performed Scene 2 that you didn't get as strongly from reading it.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Kenji only listened to a recording of the play. Name one thing you pictured when reading that a performance might change or leave out.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Amaru is directing the play at a community center. How should Grandpa Oscar say \"Best winter of my life\"? Explain why.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Lights Out together and perform Scene 2 before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Every scene in a play has a job in the whole. And a play read on the page is not the same as a play performed.",
+        "show": {"text": "Scene 1: set up. Scene 2: turn. Scene 3: resolve."}
+      },
+      {
+        "type": "choose",
+        "say": "What job does Scene 1 do in Lights Out?",
+        "options": [
+          {"text": "It is the turning point, when everyone starts talking."},
+          {"text": "It sets up the problem: nobody listens to Grandpa Oscar."},
+          {"text": "It shows how the family's evening ends."}
+        ],
+        "answer": 1,
+        "hints": [
+          "What is everyone doing when Grandpa asks his first question?",
+          "Does anything change for the family yet, or is the problem just starting?"
+        ],
+        "praise": "Yes. Scene 1 shows the problem the rest of the play works on."
+      },
+      {
+        "type": "choose",
+        "say": "Why is Scene 2 the turning point of the play?",
+        "options": [
+          {"text": "The power comes back on and the TV blares."},
+          {"text": "Mom finishes her work for the night."},
+          {"text": "The blackout takes away the screens, and the family finally listens to Grandpa."}
+        ],
+        "answer": 2,
+        "hints": [
+          "What can the family do in Scene 2 that they couldn't in Scene 1?",
+          "What does Ava do with her phone near the end of Scene 2?"
+        ],
+        "praise": "Right. Scene 2 is where the family changes direction."
+      },
+      {
+        "type": "order",
+        "say": "Put these moments of the play in order.",
+        "items": [
+          {"text": "Grandpa offers to teach a card game, and nobody looks up."},
+          {"text": "Thunder cracks and the stage goes dark."},
+          {"text": "Grandpa tells about the winter the power was out for eleven days."},
+          {"text": "Ava asks Grandpa what else they don't know."},
+          {"text": "The lights come back on."},
+          {"text": "Noah switches the lights off again."}
+        ],
+        "hints": [
+          "Which moments are in Scene 1, which in Scene 2 and which in Scene 3?",
+          "In Scene 2, does Ava ask her question before or after Grandpa tells about the long winter?"
+        ],
+        "praise": "Yes. You followed how the scenes build on each other."
+      },
+      {
+        "type": "choose",
+        "say": "At the end, Noah switches the lights off. How does that fit the structure of the play?",
+        "options": [
+          {"text": "It echoes the blackout: now the family chooses the dark that the storm forced on them."},
+          {"text": "It shows Noah is afraid of bright light."},
+          {"text": "It warns that the power is about to go out again."}
+        ],
+        "answer": 0,
+        "hints": [
+          "When else in the play was the room dark? Who chose it then?",
+          "What did the darkness lead to in Scene 2? Why would Noah want that again?"
+        ],
+        "praise": "Right. The last action answers the middle of the play and shows the change lasts."
+      },
+      {
+        "type": "sort",
+        "say": "Which do you only get from the script on the page, and which only from a performance?",
+        "bins": [{"text": "Only on the page"}, {"text": "Only in a performance"}],
+        "items": [
+          {"text": "The cast list telling you Grandpa Oscar is Mom's father", "bin": 0},
+          {"text": "The written setting in italics at the start of each scene", "bin": 0},
+          {"text": "The real slap of a card on the table", "bin": 1},
+          {"text": "How many seconds the silence in the dark actually lasts", "bin": 1}
+        ],
+        "hints": [
+          "An audience never sees the printed script. What would they miss?",
+          "A reader can't hear sounds or time a pause. What do they have to imagine?"
+        ],
+        "praise": "Yes. Reading and watching each give you something the other can't."
+      },
+      {
+        "type": "done",
+        "say": "You explained how each scene builds the play and compared reading it with performing it!",
+        "offscreen": "Pick a scene from a book you're reading. Perform it for someone at home, then talk about what changed from how you pictured it."
+      }
+    ]
+  }
+}

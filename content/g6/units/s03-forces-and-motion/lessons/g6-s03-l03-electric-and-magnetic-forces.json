@@ -1,0 +1,321 @@
+{
+  "id": "g6-s03-l03",
+  "order": 3,
+  "title": "Electric and magnetic forces",
+  "strand": "science",
+  "domain": "Science",
+  "standards": [
+    "MS-PS2-3",
+    "MS-PS2-5"
+  ],
+  "objective": "Your child maps the field around a magnet with a compass, then tests how the number of turns changes the strength of an electromagnet. They ask new questions about the data and judge how far the investigation can be trusted.",
+  "objectiveChild": "I can show that magnets push and pull without touching, and ask questions about what makes the force stronger.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A bar magnet or a strong fridge magnet",
+    "A small compass",
+    "A long iron nail or bolt",
+    "2 meters of thin insulated copper wire with bare ends",
+    "One new 1.5 volt AA or D battery",
+    "About 30 small steel paper clips",
+    "A balloon or a plastic comb",
+    "Large sheets of paper and tape"
+  ],
+  "vocabulary": [
+    {
+      "word": "field",
+      "meaning": "The space around a magnet or a charge where it can push or pull without touching."
+    },
+    {
+      "word": "pole",
+      "meaning": "One of the two ends of a magnet, where its force is strongest."
+    },
+    {
+      "word": "electric charge",
+      "meaning": "What makes a rubbed balloon push or pull. It can be positive or negative."
+    },
+    {
+      "word": "electromagnet",
+      "meaning": "A coil of wire that is a magnet only while current flows."
+    },
+    {
+      "word": "current",
+      "meaning": "Electric charge that is moving."
+    },
+    {
+      "word": "insulated",
+      "meaning": "Covered with something, such as plastic, that current can't get through."
+    }
+  ],
+  "prerequisites": [
+    "g6-s03-l02"
+  ],
+  "checks": [
+    {
+      "id": "g6-s03-l03-c1",
+      "prompt": "Say: 'Here are some results. Magnet 1 card away: 12 clips. 5 cards away: 6 clips. 10 cards away: 2 clips. What do they tell you? Ask two questions we could test next.'",
+      "lookFor": "The pull gets weaker with distance. Two questions that could be tested, such as 'What happens to the number of clips if we use two magnets?'",
+      "ifNotYet": "Write 'What happens to ___ if ___?' on a card. Fill it in about anything in the house, once a day, and test the best one.",
+      "standards": [
+        "MS-PS2-3"
+      ],
+      "milestone": "Investigates what affects electric and magnetic forces, and judges the evidence for fields."
+    },
+    {
+      "id": "g6-s03-l03-c2",
+      "prompt": "Say: 'How would you prove to a doubter that a magnet acts without touching? Then tell me one weak spot in your test and how you'd fix it.'",
+      "lookFor": "A compass or a hanging clip that moves with a gap in between, compared with no magnet. A real weakness, such as only one try, or metal nearby, and a way to fix it.",
+      "ifNotYet": "Hang a clip on a thread and pull it sideways with a magnet through paper. Ask 'What else could explain this?' and rule out one idea at a time.",
+      "standards": [
+        "MS-PS2-5"
+      ],
+      "milestone": "Investigates what affects electric and magnetic forces, and judges the evidence for fields."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g6-s03-l03.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Electric and magnetic forces",
+        "instructions_parent": "Put the map and the nail away first. In 7, check the direction of the arrows, and where they are darkest, against the answer key.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "What is a field?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Name three kinds of force that can act without touching.",
+            "answer": "lines",
+            "lines": 1
+          },
+          {
+            "type": "problem",
+            "text": "Two balloons are both rubbed on the same sweater and hung close together. What will they do? Why?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Here are the results for an electromagnet. What pattern do you see? About how many clips would you expect with 25 turns?",
+            "answer": "lines",
+            "lines": 2,
+            "visual": {
+              "kind": "table",
+              "rows": [
+                [
+                  "Turns of wire",
+                  "Clips lifted"
+                ],
+                [
+                  "10",
+                  "3"
+                ],
+                [
+                  "20",
+                  "7"
+                ],
+                [
+                  "30",
+                  "10"
+                ]
+              ]
+            }
+          },
+          {
+            "type": "problem",
+            "text": "Look at the numbers in problem 4. Write one question, starting with \"What happens to...\", that you could test next.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Lena tests whether a bigger battery makes a stronger electromagnet. She uses a small battery with 15 turns and a big battery with 40 turns, once each. Give two reasons not to trust her result.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Draw a bar magnet and show with arrows what small compasses would do at four spots around it. Make the arrows darker where the field is stronger.",
+            "answer": "space",
+            "space": 2.2
+          },
+          {
+            "type": "problem",
+            "text": "A scrapyard crane uses an electromagnet instead of an ordinary magnet to move cars. Why? What would happen in a power cut, and how would you design for that?",
+            "answer": "lines",
+            "lines": 4
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {
+        "type": "show",
+        "say": "A magnet has a field around it. Things in the field can feel a push or a pull with no touching.",
+        "show": [
+          {
+            "text": "magnet"
+          },
+          {
+            "text": "field"
+          },
+          {
+            "text": "paper clip"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two rubbed balloons hang side by side. What do they do?",
+        "options": [
+          {
+            "text": "Pull together"
+          },
+          {
+            "text": "Push apart"
+          },
+          {
+            "text": "Nothing"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Do they have the same kind of charge or different kinds?",
+          "The same kind of charge pushes apart."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How can you make an electromagnet stronger?",
+        "options": [
+          {
+            "text": "Paint the nail"
+          },
+          {
+            "text": "Use a wooden core"
+          },
+          {
+            "text": "Use more turns of wire"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "What did your clip table show?",
+          "Every turn adds its own bit of field."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Will a magnet pull it?",
+        "bins": [
+          {
+            "text": "Yes"
+          },
+          {
+            "text": "No"
+          }
+        ],
+        "items": [
+          {
+            "text": "an iron nail",
+            "bin": 0
+          },
+          {
+            "text": "foil",
+            "bin": 1
+          },
+          {
+            "text": "a steel paper clip",
+            "bin": 0
+          },
+          {
+            "text": "a copper wire",
+            "bin": 1
+          },
+          {
+            "text": "a plastic cup",
+            "bin": 1
+          }
+        ],
+        "hints": [
+          "Is there iron in it?",
+          "Aluminum, copper and plastic aren't pulled."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which of these is a question you can test?",
+        "options": [
+          {
+            "text": "What happens to the number of clips if I use two batteries?"
+          },
+          {
+            "text": "Why do magnets like iron?"
+          },
+          {
+            "text": "Are magnets fun?"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Which one tells you what to change and what to count?",
+          "It should say what changes and what you measure."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The bees chose charged flowers. Then the charge was switched off, and they went back to guessing. What does that show?",
+        "options": [
+          {
+            "text": "They were tired"
+          },
+          {
+            "text": "They were using the electric field"
+          },
+          {
+            "text": "They could smell the sugar"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "What was the only thing that changed?",
+          "If they'd used smell, switching off the charge wouldn't matter."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You lifted 7 clips, once. What should you do before you trust it?",
+        "options": [
+          {
+            "text": "Round it up to 10"
+          },
+          {
+            "text": "Tell everyone"
+          },
+          {
+            "text": "Repeat it a few times"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Could it have been luck?",
+          "If you get about the same number again, you can trust it more."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You can find a force that nobody can see!",
+        "offscreen": "Move a magnet under a table and make something on top follow it."
+      }
+    ]
+  }
+}

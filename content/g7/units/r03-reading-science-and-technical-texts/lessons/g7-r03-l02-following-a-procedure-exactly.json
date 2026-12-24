@@ -1,0 +1,167 @@
+{
+  "id": "g7-r03-l02",
+  "order": 2,
+  "title": "Following a procedure exactly",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RST.6-8.3"],
+  "objective": "Your child follows a multistep lab procedure precisely to carry out a kitchen-table experiment with yeast, sugar and balloons, measuring water, temperature, time and balloon size exactly as written. They follow a second procedure to measure their resting heart rate, and explain how skipping or changing a step would change the results.",
+  "objectiveChild": "I can follow a science procedure exactly, step by step, and take careful measurements.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Lab cards 1 and 2, printed in large type",
+    "2 clean, empty plastic bottles of the same size",
+    "2 round balloons of the same size",
+    "2 packets of active dry yeast",
+    "1 tablespoon of sugar",
+    "A measuring cup",
+    "Measuring spoons",
+    "A funnel or a sheet of paper",
+    "Masking tape and a marker",
+    "A piece of string about 60 cm long",
+    "A ruler marked in centimeters",
+    "A timer",
+    "A kitchen thermometer, if you have one",
+    "Two sets of 10 building bricks or coins"
+  ],
+  "vocabulary": [
+    {"word": "procedure", "meaning": "Numbered steps that tell exactly how to do an experiment or a task."},
+    {"word": "control", "meaning": "The part of an experiment that is kept the same, without the thing being tested, so you can compare."},
+    {"word": "variable", "meaning": "Something that can change in an experiment. A fair test changes only one on purpose."},
+    {"word": "precise", "meaning": "Exact, down to the amount, the unit and the time."},
+    {"word": "dormant", "meaning": "Alive but resting, waiting for the right conditions to become active."},
+    {"word": "level tablespoon", "meaning": "A spoonful with the top swept flat, so it holds exactly one tablespoon."}
+  ],
+  "prerequisites": ["g7-r03-l01"],
+  "checks": [
+    {
+      "id": "g7-r03-l02-c1",
+      "prompt": "Give your child a short procedure they haven't seen, such as one from a recipe or a kit. Ask: 'Read it all first, then do it exactly, telling me each amount and time as you go.'",
+      "lookFor": "Reads the whole procedure before starting, does the steps in order, uses each exact amount and time (level measures, the right units), and stops to ask when a step is unclear rather than guessing.",
+      "ifNotYet": "Have your child box every number and underline words like only and immediately before starting, then read each step aloud right before doing it and tick it off.",
+      "standards": ["RST.6-8.3"],
+      "milestone": "Follows a multistep procedure precisely when doing a task."
+    },
+    {
+      "id": "g7-r03-l02-c2",
+      "prompt": "Ask: 'In the yeast experiment, what would go wrong if bottle B got hotter water than bottle A, or if you measured B five minutes later? Then take your pulse with lab card 2.'",
+      "lookFor": "Explains that then the sugar would not be the only difference, so the result couldn't be trusted (hot water could kill the yeast; a later measurement gives more time to grow). Follows lab card 2 precisely: sits 5 minutes, uses two fingers, counts 15 seconds, multiplies by 4, three times, and averages.",
+      "ifNotYet": "Set up two cups of water and change one thing at a time, asking each time 'Now what's different between them?' Then do lab card 2 side by side, counting aloud together.",
+      "standards": ["RST.6-8.3"],
+      "milestone": "Takes measurements exactly as a procedure says and explains why each condition matters."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-r03-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Following a procedure exactly",
+        "instructions_parent": "Your child rereads both lab cards on their own, then answers. The data table at the top is for day 1's yeast readings. For question 10 your child needs a timer and a quiet chair.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "info", "title": "Data table for lab card 1", "text": "Measure each balloon with the string and the ruler, to the nearest half centimeter.", "visual": {"kind": "table", "rows": [["Time (minutes)", "Bottle A: sugar (cm)", "Bottle B: no sugar (cm)"], ["10", "", ""], ["20", "", ""], ["30", "", ""], ["40", "", ""]]}},
+          {"type": "problem", "text": "Why does lab card 1 tell you to read every step before you begin? Which later step shows why?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Which bottle is the control? Why does it get no sugar?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "How much warm water goes into each bottle? Give the amount in cups and in milliliters.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Rafael fills his bottles with water from the kettle to \"speed things up.\" Predict what happens, and quote the card to explain.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Lena measures bottle A at 10 minutes and bottle B at 15 minutes. Why does that make her results hard to trust?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "The string around a balloon reaches a point between 23 and 24 centimeters, closer to the middle. What should you record, and which words in step 10 tell you?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Kai follows lab card 2 and counts 18, 19 and 20 beats in his three 15-second counts. Find each heart rate and his average.", "answer": "lines", "lines": 3, "work": 1},
+          {"type": "problem", "text": "Owen runs up the stairs, sits down and takes his pulse right away. Which step did he skip, and how will it change his result?", "answer": "lines", "lines": 3},
+          {"type": "write", "text": "Write a procedure of five to seven steps for a technical task at home, such as making a cup of cocoa or setting an alarm. Include at least two exact amounts or times. Then have your grown-up follow it exactly as written.", "lines": 8},
+          {"type": "problem", "text": "Follow lab card 2 yourself, step by step. Write your three counts, your three heart rates and your average.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Do the yeast experiment from lab card 1 first. Your child puts the setup steps in order, spots vague instructions, predicts what a changed step does and works out a heart rate the way lab card 2 says.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A procedure is a text you read with your hands. Every number and every small word matters.",
+        "show": {"text": "Read it, do it, tick it"}
+      },
+      {
+        "type": "order",
+        "say": "Put these steps from lab card 1 in the right order.",
+        "items": [
+          {"text": "Pour 1 packet of yeast into each bottle."},
+          {"text": "Add 1 level tablespoon of sugar to bottle A only."},
+          {"text": "Pour 1 cup of warm water into each bottle."},
+          {"text": "Swirl each bottle gently for 10 seconds."},
+          {"text": "Immediately stretch a balloon over each bottle and start the timer."}
+        ],
+        "hints": [
+          "The yeast and sugar go in before the water. Which comes first?",
+          "The balloon goes on last, right after mixing. Why can't it go on before the water?"
+        ],
+        "praise": "Right. You followed the card's order, which keeps the gas from escaping."
+      },
+      {
+        "type": "sort",
+        "say": "Which instructions are precise enough to follow exactly, and which are too vague?",
+        "bins": [{"text": "Precise"}, {"text": "Too vague"}],
+        "items": [
+          {"text": "Add 1 level tablespoon of sugar to bottle A only.", "bin": 0},
+          {"text": "Count the beats for exactly 15 seconds.", "bin": 0},
+          {"text": "Add some warm water.", "bin": 1},
+          {"text": "Measure the balloons every so often.", "bin": 1}
+        ],
+        "hints": [
+          "Ask of each one: how much, how long, or how hot?",
+          "Some and every so often don't give a number. Which ones do?"
+        ],
+        "praise": "Nice. Precise steps give an amount, a unit and a time."
+      },
+      {
+        "type": "choose",
+        "say": "Rafael used water straight from the kettle. What does lab card 1 tell you will happen?",
+        "options": [
+          {"text": "The yeast dies, so little or no gas is made and the balloon stays flat."},
+          {"text": "The balloon fills faster because yeast likes heat."},
+          {"text": "Nothing changes, because the water cools down."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Find the Safety section. What does it say about water hotter than 140°F?",
+          "If the yeast is killed, can it make carbon dioxide?"
+        ],
+        "praise": "Yes. The card warns that very hot water kills yeast, so the procedure's temperature really matters."
+      },
+      {
+        "type": "choose",
+        "say": "Why does bottle B get no sugar?",
+        "options": [
+          {"text": "Because there was only enough sugar for one bottle."},
+          {"text": "So we can see what yeast does without sugar, with everything else the same."},
+          {"text": "So bottle B's balloon will pop."}
+        ],
+        "answer": 1,
+        "hints": [
+          "The card's question is: does yeast need sugar to make gas?",
+          "To know the sugar made the difference, what do you compare bottle A to?"
+        ],
+        "praise": "Exactly. Bottle B is the control."
+      },
+      {
+        "type": "choose",
+        "say": "Following lab card 2, you count 17 beats in 15 seconds. What is your heart rate?",
+        "options": [{"text": "17 beats per minute"}, {"text": "32 beats per minute"}, {"text": "68 beats per minute"}],
+        "answer": 2,
+        "hints": [
+          "Step 5 says what to do with your count. What is it?",
+          "17 × 4 = ?"
+        ],
+        "praise": "Right. 17 × 4 = 68 beats per minute, just as step 5 says."
+      },
+      {
+        "type": "done",
+        "say": "You read with your hands and followed every step exactly!",
+        "offscreen": "Find a recipe at home. Read it all first, box every amount and time, then make it with your grown-up following the steps exactly."
+      }
+    ]
+  }
+}

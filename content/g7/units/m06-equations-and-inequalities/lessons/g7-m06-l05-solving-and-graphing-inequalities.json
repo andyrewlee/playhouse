@@ -1,0 +1,160 @@
+{
+  "id": "g7-m06-l05",
+  "order": 5,
+  "title": "Solving and graphing inequalities",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.EE.B.4.b", "MP6"],
+  "objective": "Your child solves inequalities of the form px + q > r and px + q < r, such as 3x + 4 > 19 and −4x + 10 > −6, with the same steps as an equation, and discovers why the inequality sign must be reversed when both sides are multiplied or divided by a negative number. They graph each solution set on a number line with an open or closed circle and an arrow, and test a value from the graph in the original inequality to check the direction.",
+  "objectiveChild": "I can solve an inequality like px + q > r, flip the sign when I multiply or divide by a negative, and graph the solutions on a number line.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Masking tape or a long paper strip",
+    "A marker",
+    "Index cards",
+    "A coin and a paper ring for circle markers",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "inequality", "meaning": "A math sentence that compares two amounts with <, >, ≤ or ≥, such as 3x + 4 > 19."},
+    {"word": "solution set", "meaning": "All the values that make an inequality true. For x > 5 it is every number greater than 5."},
+    {"word": "open circle", "meaning": "A hollow dot on a number line graph that shows the edge number is not a solution, used for < and >."},
+    {"word": "closed circle", "meaning": "A filled dot that shows the edge number is a solution, used for ≤ (less than or equal to) and ≥ (greater than or equal to)."},
+    {"word": "reverse the inequality", "meaning": "Turn < into > (or > into <) because both sides were multiplied or divided by a negative number."}
+  ],
+  "prerequisites": ["g7-m06-l02", "g6-m09-l06"],
+  "checks": [
+    {
+      "id": "g7-m06-l05-c1",
+      "prompt": "Say: 'Solve 3x − 5 > 16 and graph the solutions on a number line. Then test one number from your graph.'",
+      "lookFor": "x > 7, with an open circle at 7 and an arrow to the right. A test such as x = 10: 3 × 10 − 5 = 25, and 25 > 16 is true.",
+      "ifNotYet": "Solve 3x − 5 = 16 first as an equation (x = 7) to find the edge, then test 6 and 8 to see which side works. Do one inequality a day for a week, then ask again.",
+      "standards": ["7.EE.B.4.b"],
+      "milestone": "All checks right on one day, with a test value checked for each."
+    },
+    {
+      "id": "g7-m06-l05-c2",
+      "prompt": "Say: 'Solve −4y + 3 < 23 and graph it. Test a value to check the direction of your answer.'",
+      "lookFor": "Subtracting 3 gives −4y < 20, and dividing by −4 reverses the sign: y > −5. Open circle at −5 and an arrow to the right. A test such as y = 0: 3 < 23 is true, and 0 is in y > −5.",
+      "ifNotYet": "Have your child test y = 0 and y = −10 in the original inequality before deciding which way the arrow goes. Then compare with what dividing by −4 gave. Do one inequality with a negative coefficient a day for a week.",
+      "standards": ["7.EE.B.4.b"],
+      "milestone": "All checks right on one day, with a test value checked for each."
+    },
+    {
+      "id": "g7-m06-l05-c3",
+      "prompt": "Say: 'Why does −2x < 6 give x > −3, and not x < −3? Convince me with numbers.'",
+      "lookFor": "Your child tests a value: x = 0 makes −2 × 0 = 0 < 6 true, and 0 is greater than −3; x = −5 makes −2 × (−5) = 10, which is not less than 6. They explain that multiplying or dividing by a negative flips the order of numbers on the number line, as 2 < 5 but −2 > −5.",
+      "ifNotYet": "Mark 2 and 5 on a number line, then their opposites −2 and −5, and ask 'Which is bigger now?' Do one flip and one test value a day for a week.",
+      "standards": ["7.EE.B.4.b", "MP6"],
+      "milestone": "All checks right on one day, with a test value checked for each."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m06-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Solving and graphing inequalities",
+        "instructions_parent": "Your child solves each inequality in the work space, writes the solution in the box, and graphs it on the number line with an open or closed circle and an arrow. Then they test one value from the graph in the original inequality.",
+        "items": [
+          {"type": "problem", "text": "Yusuf's game gives 4 points for each coin plus a 3-point bonus. Yusuf needs more than 23 points. Solve 4x + 3 > 23 to find how many coins.", "answer": "box", "visual": {"kind": "number-line", "from": -10, "to": 10, "step": 1}, "work": 0.4},
+          {"type": "problem", "text": "5n − 8 < 12", "answer": "box", "visual": {"kind": "number-line", "from": -10, "to": 10, "step": 1}, "work": 0.4},
+          {"type": "problem", "text": "A bean plant is 2 cm tall and grows 1.5 cm a week. Solve 1.5y + 2 ≥ 11 to find when it is at least 11 cm tall.", "answer": "box", "visual": {"kind": "number-line", "from": -10, "to": 10, "step": 1}, "work": 0.4},
+          {"type": "problem", "text": "(1/4)k − 3 < −1", "answer": "box", "visual": {"kind": "number-line", "from": -10, "to": 10, "step": 1}, "work": 0.4},
+          {"type": "problem", "text": "−3m + 2 > 14", "answer": "box", "visual": {"kind": "number-line", "from": -10, "to": 10, "step": 1}, "work": 0.4},
+          {"type": "problem", "text": "−2p − 5 ≤ 9", "answer": "box", "visual": {"kind": "number-line", "from": -10, "to": 10, "step": 1}, "work": 0.4},
+          {"type": "problem", "text": "Rosa has $12 on a lunch card, and each lunch costs $4. Solve 12 − 4x > 0 to find how many lunches still leave money on the card.", "answer": "box", "visual": {"kind": "number-line", "from": -10, "to": 10, "step": 1}, "work": 0.4},
+          {"type": "problem", "text": "A candle 3 inches tall burns down 0.5 inch an hour. Solve −0.5w + 3 < 1 to find when it is shorter than 1 inch.", "answer": "box", "visual": {"kind": "number-line", "from": -10, "to": 10, "step": 1}, "work": 0.4},
+          {"type": "problem", "text": "Teddy solved −6x + 1 < 19 and got x < −3. Test x = 0 to decide whether Teddy is right, then fix the answer.", "answer": "lines", "lines": 2, "work": 0.4},
+          {"type": "problem", "text": "Write an inequality of the form px + q > r whose solutions are x < 2.", "answer": "lines", "lines": 1, "work": 0.4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Solve 3x + 4 > 19 like an equation: subtract 4, then divide by 3. The solutions are every number greater than 5. On a number line, draw an open circle at 5 and an arrow to the right.", "show": [{"text": "3x + 4 > 19"}, {"text": "3x > 15"}, {"text": "x > 5"}]},
+      {
+        "type": "choose",
+        "say": "Solve 2x − 7 < 5.",
+        "options": [{"text": "x < 6"}, {"text": "x > 6"}, {"text": "x < −1"}],
+        "answer": 0,
+        "hints": [
+          "Add 7 to both sides first. What is 5 plus 7?",
+          "2x < 12. You are dividing by a positive number, so does the sign stay the same?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Does this step keep the inequality sign or reverse it?",
+        "bins": [{"text": "Reverse the sign"}, {"text": "Keep the sign"}],
+        "items": [
+          {"text": "Divide both sides by −3", "bin": 0},
+          {"text": "Multiply both sides by −1/2", "bin": 0},
+          {"text": "Subtract 7 from both sides", "bin": 1},
+          {"text": "Divide both sides by 4", "bin": 1},
+          {"text": "Add −5 to both sides", "bin": 1}
+        ],
+        "hints": [
+          "Only one kind of step reverses the sign. Is it adding, subtracting, multiplying or dividing, and by what kind of number?",
+          "Multiplying or dividing by a negative number reverses the sign. Adding or subtracting any number never does."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solve −2x < 6.",
+        "options": [{"text": "x < −3"}, {"text": "x > 3"}, {"text": "x > −3"}, {"text": "x < 3"}],
+        "answer": 2,
+        "hints": [
+          "Divide both sides by −2. What happens to the sign when you divide by a negative number?",
+          "Test x = 0: is −2 times 0 less than 6? Which answer includes 0?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solve −4x + 10 > −6.",
+        "options": [{"text": "x > 4"}, {"text": "x < 4"}, {"text": "x < −4"}, {"text": "x > −4"}],
+        "answer": 1,
+        "hints": [
+          "Subtract 10 from both sides first. What is −6 minus 10?",
+          "−4x > −16. Divide by −4 and reverse the sign. Then test x = 0 in the original."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which graph shows the solutions of 0.5x + 1.5 ≥ 4?",
+        "options": [
+          {"text": "Open circle at 5, arrow to the right"},
+          {"text": "Closed circle at 5, arrow to the left"},
+          {"text": "Closed circle at 5, arrow to the right"},
+          {"text": "Closed circle at 2.5, arrow to the right"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Solve it first: subtract 1.5, then divide by 0.5. Where is the edge?",
+          "The sign is greater than or equal to. Is the edge number a solution? Which way are the bigger numbers?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy solved −6x + 1 < 19 and got x < −3. Test x = 0 in the original inequality. Is Teddy right?",
+        "options": [
+          {"text": "Yes. −6x < 18, so x < −3."},
+          {"text": "No. x = 0 works in the original, but 0 is not less than −3. The answer is x > −3."},
+          {"text": "No. The answer is x < 3."}
+        ],
+        "answer": 1,
+        "hints": [
+          "What is −6 times 0, plus 1? Is that less than 19?",
+          "So 0 is a solution. Is 0 in Teddy's answer, x < −3?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You solved inequalities, reversed the sign when you divided by a negative, and checked with test values.",
+        "offscreen": "Write 2 < 5 on a card. Multiply both sides by −1 and write the new numbers. Which sign makes it true now? Try it with two other numbers."
+      }
+    ]
+  }
+}

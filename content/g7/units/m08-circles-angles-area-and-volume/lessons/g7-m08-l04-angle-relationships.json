@@ -1,0 +1,146 @@
+{
+  "id": "g7-m08-l04",
+  "order": 4,
+  "title": "Angle relationships",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.G.B.5", "MP6"],
+  "objective": "Your child learns the four angle relationships by name: adjacent angles, complementary angles (adding to 90 degrees), supplementary angles (adding to 180 degrees) and vertical angles (the opposite angles where two lines cross, which are always equal). They explain why vertical angles are equal, and use the facts that angles add to 90 degrees in a right angle, 180 degrees along a straight line and 360 degrees around a point to find unknown angles in figures, sometimes in more than one step.",
+  "objectiveChild": "I can name adjacent, complementary, supplementary and vertical angles and use what I know about them to find an unknown angle.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Two strands of uncooked spaghetti or two pencils",
+    "A protractor",
+    "A pair of scissors that open wide",
+    "An index card with a square corner",
+    "A ruler",
+    "Colored pencils",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "adjacent angles", "meaning": "Two angles that share a corner (vertex) and a side, and don't overlap. They sit side by side."},
+    {"word": "complementary angles", "meaning": "Two angles whose measures add to 90 degrees."},
+    {"word": "supplementary angles", "meaning": "Two angles whose measures add to 180 degrees."},
+    {"word": "vertical angles", "meaning": "The two angles across from each other where two straight lines cross. They are always equal."},
+    {"word": "straight angle", "meaning": "The angle along a straight line, 180 degrees."}
+  ],
+  "prerequisites": ["g7-m08-l03"],
+  "checks": [
+    {
+      "id": "g7-m08-l04-c1",
+      "prompt": "Say: 'What is the complement of a 28 degree angle? What is the supplement of a 115 degree angle? Can an angle of 100 degrees have a complement? Why or why not?'",
+      "lookFor": "62 degrees and 65 degrees. No: a complement would have to be 90 − 100, which is less than 0, so an angle bigger than 90 degrees has no complement.",
+      "ifNotYet": "Write 'C for corner, 90' and 'S for straight, 180' on a card, and draw a right angle and a straight line with a ray cutting each. Find one complement and one supplement a day for a week, then ask again.",
+      "standards": ["7.G.B.5", "MP6"],
+      "milestone": "Both checks right on one day, with each relationship named correctly."
+    },
+    {
+      "id": "g7-m08-l04-c2",
+      "prompt": "Draw two straight lines that cross and label one angle 72 degrees. Say: 'Find the other three angles. Convince me that the angle across from 72 degrees must also be 72 degrees.'",
+      "lookFor": "108, 72 and 108 degrees. The explanation: each angle next to the 72 makes a straight line with it, so it is 108; the angle across from 72 also makes a straight line with that 108, so it is 180 − 108 = 72.",
+      "ifNotYet": "Cross two pencils and turn one slowly, watching the opposite angles grow and shrink together. Then label one angle and fill in the others using 'next door adds to 180.' Do one crossing a day for a week, then ask again.",
+      "standards": ["7.G.B.5"],
+      "milestone": "Both checks right on one day, with each relationship named correctly."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m08-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Angle relationships",
+        "instructions_parent": "Your child draws a quick sketch for each problem in the work space (or labels the picture) and names the fact they use: complementary, supplementary, vertical angles, or angles around a point.",
+        "items": [
+          {"type": "problem", "text": "What is the complement of 37 degrees?", "answer": "box", "work": 0.4},
+          {"type": "problem", "text": "Yusuf pushes a door open until it makes a 112 degree angle with the wall on one side of the hinge. What angle does the door make with the wall on the other side?", "answer": "box", "work": 0.4},
+          {"type": "problem", "text": "Two straight paths cross in Talia's park. One angle where they cross is 65 degrees. Find the other three angles.", "answer": "box", "visual": {"kind": "shapes", "size": 1.4, "shapes": ["intersecting"]}, "box_width": 2.4},
+          {"type": "problem", "text": "Three angles sit side by side along a straight line: 48°, x and 90°. Find x.", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "Four angles go all the way around a point: 120°, 95°, x and 60°. Find x.", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "Kwame's shelf bracket makes a right angle. A diagonal brace splits it into two angles, and one of them is 27 degrees. Find the other.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Two complementary angles are equal. How big is each one?", "answer": "box", "work": 0.4},
+          {"type": "problem", "text": "True or false: supplementary angles must be adjacent. Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Two streets cross at Siobhan's corner, and one angle is 90 degrees. What are the other three angles?", "answer": "box", "visual": {"kind": "shapes", "size": 1.2, "shapes": ["perpendicular"]}, "box_width": 2.4},
+          {"type": "problem", "text": "Three straight lines cross at one point, making six angles around it. Three of the angles sit side by side along one of the lines: 50°, x and 60°. Find x, then find all six angles.", "answer": "lines", "lines": 1, "work": 1.1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Complementary angles add to 90 degrees. Supplementary angles add to 180 degrees. Where two lines cross, the angles across from each other are equal.", "show": [{"text": "complementary: a + b = 90°"}, {"text": "supplementary: a + b = 180°"}, {"text": "vertical angles are equal"}]},
+      {
+        "type": "choose",
+        "say": "What is the complement of a 35 degree angle?",
+        "options": [{"text": "145°"}, {"text": "325°"}, {"text": "55°"}],
+        "answer": 2,
+        "hints": [
+          "Complementary angles fit together to make what kind of angle?",
+          "They add to 90 degrees. What do you add to 35 to make 90?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is the supplement of a 35 degree angle?",
+        "options": [{"text": "55°"}, {"text": "145°"}, {"text": "325°"}],
+        "answer": 1,
+        "hints": [
+          "Supplementary angles fit together to make a straight line. How many degrees is that?",
+          "What do you add to 35 to make 180?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two straight lines cross. One of the angles is 70 degrees. What is the angle across from it?",
+        "options": [{"text": "70°"}, {"text": "110°"}, {"text": "20°"}],
+        "answer": 0,
+        "hints": [
+          "The angles across from each other where two lines cross are called vertical angles. What do we know about them?",
+          "Vertical angles are always equal to each other."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each pair of angles.",
+        "bins": [{"text": "complementary: adds to 90°"}, {"text": "supplementary: adds to 180°"}, {"text": "neither"}],
+        "items": [
+          {"text": "25° and 65°", "bin": 0},
+          {"text": "40° and 50°", "bin": 0},
+          {"text": "100° and 80°", "bin": 1},
+          {"text": "135° and 45°", "bin": 1},
+          {"text": "60° and 60°", "bin": 2},
+          {"text": "90° and 45°", "bin": 2}
+        ],
+        "hints": [
+          "Add the two angles in each pair. What totals are you looking for?",
+          "A total of 90 is complementary, a total of 180 is supplementary, and any other total is neither."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Three angles sit side by side along a straight line: 40°, x and 75°. What is x?",
+        "options": [{"text": "115°"}, {"text": "65°"}, {"text": "145°"}],
+        "answer": 1,
+        "hints": [
+          "Angles along a straight line add to how many degrees?",
+          "Add the two angles you know, then subtract that from 180."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Four angles go all the way around a point: 120°, 95°, 60° and x. What is x?",
+        "options": [{"text": "275°"}, {"text": "5°"}, {"text": "85°"}],
+        "answer": 2,
+        "hints": [
+          "All the way around a point is a full turn. How many degrees is that?",
+          "Add the three angles you know, then subtract from 360."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You named adjacent, complementary, supplementary and vertical angles and used them to find unknown angles.",
+        "offscreen": "Look for two straight lines that cross at home, such as the frame of a window, a crossed pair of chopsticks or the lines on a tiled floor. Name a pair of vertical angles and a pair of supplementary angles."
+      }
+    ]
+  }
+}

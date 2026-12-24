@@ -1,0 +1,259 @@
+{
+  "id": "k3-m04-l04",
+  "order": 4,
+  "title": "Flat or solid?",
+  "strand": "math",
+  "domain": "Math",
+  "week": 11,
+  "standards": ["K.G.A.3"],
+  "objective": "Your child sorts shapes into flat (two-dimensional: circle, square, triangle, rectangle, hexagon) and solid (three-dimensional: ball, block, can, cone, box), explains the difference in their own words ('you can pick up a solid; a flat shape lies on the paper'), and notices that solids have flat shapes on them.",
+  "objectiveChild": "I can tell if a shape is flat or solid.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "A shoebox with a thin slot cut in the lid",
+    "2D shape cards",
+    "3D shape picture cards (from the shape nets page)",
+    "A ball",
+    "A block or a die",
+    "A can",
+    "A small box",
+    "A party hat or ice cream cone",
+    "A cup",
+    "A pillowcase",
+    "Two-group sorting mat",
+    "Washable paint or an ink pad",
+    "Paper",
+    "A pencil"
+  ],
+  "manipulatives": ["k3-pr-shape-cards", "k3-pr-shape-nets", "k3-pr-sorting-mats"],
+  "vocabulary": [
+    {"word": "flat", "meaning": "A shape you can draw on paper. It lies flat and has no thickness."},
+    {
+      "word": "solid",
+      "meaning": "A shape you can hold in your hand. It is thick and takes up space."
+    },
+    {"word": "face", "meaning": "A flat side on a solid shape."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m04-l04-c1",
+      "prompt": "Hold up a can. 'Flat or solid?'",
+      "lookFor": "Solid",
+      "ifNotYet": "Spend one more day with the printing game and the feel-it pairs (circle and ball, square and block) before the solid shapes lesson.",
+      "standards": ["K.G.A.3"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m04-l04-c2",
+      "prompt": "Point to a triangle drawn on paper. 'Flat or solid?'",
+      "lookFor": "Flat",
+      "ifNotYet": "Spend one more day with the printing game and the feel-it pairs (circle and ball, square and block) before the solid shapes lesson.",
+      "standards": ["K.G.A.3"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m04-l04-c3",
+      "prompt": "'Tell me how you know if something is solid.'",
+      "lookFor": "You can hold it all the way around; it is thick or takes up space.",
+      "ifNotYet": "Spend one more day with the printing game and the feel-it pairs (circle and ball, square and block) before the solid shapes lesson.",
+      "standards": ["K.G.A.3"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m04-l04-c4",
+      "prompt": "Hold up a block. 'What flat shape can you find on it?'",
+      "lookFor": "Square (or rectangle, for a long block)",
+      "ifNotYet": "Spend one more day with the printing game and the feel-it pairs (circle and ball, square and block) before the solid shapes lesson.",
+      "standards": ["K.G.A.3"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m04-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Flat or Solid?",
+        "instructions_parent": "Read each line to your child. If they aren't sure, ask 'Could you pick this up and hold it all the way around, or is it a drawing that lies flat?'",
+        "items": [
+          {
+            "type": "shapes",
+            "prompt": "Color the flat shapes blue.",
+            "shapes": [
+              {"shape": "circle", "rotation": 0, "size": "medium"},
+              {"shape": "cube", "rotation": 0, "size": "medium"},
+              {"shape": "triangle", "rotation": 180, "size": "medium"},
+              {"shape": "sphere", "rotation": 0, "size": "medium"},
+              {"shape": "rectangle", "rotation": 0, "size": "medium"}
+            ]
+          },
+          {
+            "type": "shapes",
+            "prompt": "Color the solid shapes red.",
+            "shapes": [
+              {"shape": "cylinder", "rotation": 0, "size": "medium"},
+              {"shape": "square", "rotation": 45, "size": "medium"},
+              {"shape": "cone", "rotation": 0, "size": "medium"},
+              {"shape": "hexagon", "rotation": 0, "size": "small"},
+              {"shape": "rectangular-prism", "rotation": 0, "size": "medium"}
+            ]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "These are all solid things. Circle the ones with a flat face you could print with paint.",
+            "pictures": ["ball", "dice", "can", "box", "globe"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Trace around the bottom of a can or cup. What flat shape did you draw?",
+            "lines": 1
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Trace around one face of a block or box. What flat shape did you draw?",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-shape-cards", "k3-pr-shape-nets", "k3-pr-sorting-mats"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Tap the solid shape, the one you could hold. Tap the solid shape.",
+        "options": [
+          {"shape": "circle", "size": 0.75},
+          {"shape": "sphere", "size": 0.75},
+          {"shape": "square", "size": 0.75}
+        ],
+        "answer": 1,
+        "hints": [
+          "Which one could you pick up and hold all the way around?",
+          "Which one looks thick, like a real thing, not a drawing?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the solid shape.",
+        "options": [
+          {"shape": "square", "rotate": 45, "size": 1},
+          {"shape": "triangle", "size": 0.75},
+          {"shape": "cube", "size": 0.5}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which one could you pick up and hold all the way around?",
+          "Which one looks thick, like a real thing, not a drawing?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the solid shape.",
+        "options": [
+          {"shape": "cylinder", "rotate": 90, "size": 1},
+          {"shape": "rectangle", "size": 1},
+          {"shape": "hexagon", "size": 0.75}
+        ],
+        "answer": 0,
+        "hints": [
+          "Which one could you pick up and hold all the way around?",
+          "Which one looks thick, like a real thing, not a drawing?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the solid shape.",
+        "options": [
+          {"shape": "triangle", "rotate": 180, "size": 0.75},
+          {"shape": "circle", "size": 0.5},
+          {"shape": "cone", "size": 0.75}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which one could you pick up and hold all the way around?",
+          "Which one looks thick, like a real thing, not a drawing?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Now tap the flat shape, the one you could draw on paper. Tap the flat shape.",
+        "options": [
+          {"shape": "cube", "size": 0.75},
+          {"shape": "rectangle", "rotate": 90, "size": 0.75},
+          {"shape": "sphere", "size": 0.75}
+        ],
+        "answer": 1,
+        "hints": ["Which one could you draw on paper?", "Which one lies flat, with no thickness?"]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the flat shape.",
+        "options": [
+          {"shape": "circle", "size": 1},
+          {"shape": "cylinder", "size": 0.5},
+          {"shape": "cone", "rotate": 180, "size": 0.75}
+        ],
+        "answer": 0,
+        "hints": ["Which one could you draw on paper?", "Which one lies flat, with no thickness?"]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the flat shape.",
+        "options": [
+          {"shape": "rectangular-prism", "size": 1},
+          {"shape": "sphere", "size": 0.5},
+          {"shape": "triangle", "rotate": 90, "size": 0.5}
+        ],
+        "answer": 2,
+        "hints": ["Which one could you draw on paper?", "Which one lies flat, with no thickness?"]
+      },
+      {
+        "type": "choose",
+        "say": "Listen and choose flat or solid. A ball. Is it flat or solid?",
+        "options": [{"text": "flat"}, {"picture": "ball", "text": "solid"}],
+        "answer": 1,
+        "hints": [
+          "Picture holding the real thing. Can you hold it all the way around?",
+          "If it is a drawing or lies flat on paper, it is flat. Which word fits?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A square drawn on paper. Is it flat or solid?",
+        "options": [{"text": "flat"}, {"text": "solid"}],
+        "answer": 0,
+        "hints": [
+          "Picture holding the real thing. Can you hold it all the way around?",
+          "If it is a drawing or lies flat on paper, it is flat. Which word fits?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A box of crayons. Is it flat or solid?",
+        "options": [{"text": "flat"}, {"picture": "box", "text": "solid"}],
+        "answer": 1,
+        "hints": [
+          "Picture holding the real thing. Can you hold it all the way around?",
+          "If it is a drawing or lies flat on paper, it is flat. Which word fits?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "I press a block into paint and stamp it on paper. What shape is the print?",
+        "options": [{"text": "a square"}, {"text": "a circle"}, {"text": "a triangle"}],
+        "answer": 0,
+        "hints": [
+          "Picture holding the real thing. Can you hold it all the way around?",
+          "If it is a drawing or lies flat on paper, it is flat. Which word fits?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Shape prints: Your child stamps faces of solids onto paper and names the flat shape each one prints. Try to print a ball too, and talk about why it only makes a dot."
+      }
+    ]
+  }
+}

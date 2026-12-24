@@ -1,0 +1,155 @@
+{
+  "id": "g4-m04-l05",
+  "order": 5,
+  "title": "Check your work two ways",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NBT.B.4", "MP3"],
+  "objective": "Your child checks big sums and differences two ways: with the opposite operation (add to check subtraction, subtract to check addition) and with an estimate made by rounding. They decide whether an answer is reasonable, find the mistake in someone else's work, explain it and fix it.",
+  "objectiveChild": "I can check my adding and subtracting by doing the opposite and by estimating.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A long strip of paper",
+    "Grid paper",
+    "A pencil",
+    "A red pencil or crayon",
+    "A green pencil or crayon",
+    "A sheet of paper",
+    "Index cards"
+  ],
+  "vocabulary": [
+    {"word": "inverse operation", "meaning": "The opposite operation, which undoes the first one. Adding and subtracting undo each other."},
+    {"word": "estimate", "meaning": "A close answer you find with rounded numbers, to see about how big the real answer should be."},
+    {"word": "reasonable", "meaning": "An answer that makes sense because it is close to the estimate."}
+  ],
+  "prerequisites": ["g4-m04-l04", "g4-m03-l06"],
+  "checks": [
+    {
+      "id": "g4-m04-l05-c1",
+      "prompt": "Write 71,046 - 28,379 = 52,667. Say: 'Eva says this is right. Check it with addition and with an estimate. If Eva is wrong, find the right answer.'",
+      "lookFor": "Your child adds 52,667 + 28,379 = 81,046, which is not 71,046, and estimates 71,000 - 28,000 = 43,000, which is far from 52,667. Eva is wrong; the right answer is 42,667. Eva regrouped 1 ten thousand but didn't take it away from the 7.",
+      "ifNotYet": "Practice the addition check alone for a few days: solve one subtraction a day and add the answer to the number taken away. Then add the estimate as a second check.",
+      "standards": ["4.NBT.B.4", "MP3"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g4-m04-l05-c2",
+      "prompt": "Write 7,846 + 5,379 = 13,225. Say: 'Write a subtraction that checks this, and do it. Does it check?'",
+      "lookFor": "13,225 - 5,379 = 7,846 (or 13,225 - 7,846 = 5,379). Yes, it checks, because subtracting one addend from the sum gives back the other addend.",
+      "ifNotYet": "Draw a bar model: one long bar for 13,225 split into parts of 7,846 and 5,379. Ask 'If you know the whole and one part, how do you find the other part?' Write the three related facts for one addition each day for a week.",
+      "standards": ["4.NBT.B.4", "MP3"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m04-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Check your work two ways",
+        "instructions_parent": "For 1, 2 and 4, your child solves in the work space and checks with the opposite operation. For 3 and 5 to 8, they check the answer given, fix it if it's wrong and name the check they used.",
+        "items": [
+          {"type": "problem", "text": "A bakery sold 3,527 rolls in May and 4,681 rolls in June. How many rolls did it sell in the two months? Check with subtraction.", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "problem", "answer": "none", "text": "9,250 - 3,764 = ___", "work": 0.9},
+          {"type": "problem", "text": "Is 6,425 + 2,918 = 9,343 right? Check with subtraction.", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "A water park had 52,306 visitors this summer. 17,849 of them had season passes. How many visitors did not have season passes? Check with addition.", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "problem", "text": "Two towns have 38,612 people and 49,275 people. Estimate how many people live in both by rounding to the nearest thousand. Then find the exact total. Is it reasonable?", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "Haruto says 80,000 - 24,618 = 65,382. Check with an estimate and with addition.", "answer": "lines", "lines": 2, "work": 0.8},
+          {"type": "problem", "text": "Zuri says 405,718 + 296,483 = 602,201. Check it two ways.", "answer": "lines", "lines": 2, "work": 0.8},
+          {"type": "problem", "text": "Kofi says 8,563 - 3,427 = 5,146. Which check catches the mistake, the estimate or addition? Why?", "answer": "lines", "lines": 2, "work": 0.6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Adding and subtracting undo each other. To check a subtraction, add the answer to the number you took away. You should get back the number you started with.",
+        "show": [{"text": "82,014 - 35,678 = 46,336"}, {"text": "46,336 + 35,678 = 82,014"}]
+      },
+      {
+        "type": "equation",
+        "say": "Check a subtraction by adding. Add the answer and the number that was taken away. What is the sum?",
+        "a": 46336,
+        "b": 35678,
+        "op": "+",
+        "options": [82014, 81014, 82024],
+        "answer": 82014,
+        "hints": [
+          "Add in columns from the ones: 6 and 8. What do you write and what do you carry?",
+          "Keep carrying. The thousands make 6, 5 and a carried 1. How many ten thousands do you carry?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which subtraction checks 47,385 + 28,946 = 76,331?",
+        "options": [{"text": "47,385 - 28,946"}, {"text": "76,331 - 28,946"}, {"text": "76,331 + 28,946"}],
+        "answer": 1,
+        "hints": [
+          "To undo adding, you subtract. Which number is the whole, the biggest one?",
+          "Start with the sum and take away one addend. Which choice starts with the sum?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Now check the addition by subtracting. Do you get back the other addend?",
+        "a": 76331,
+        "b": 28946,
+        "op": "-",
+        "options": [47385, 48615, 47395],
+        "answer": 47385,
+        "hints": [
+          "You can't take 6 ones from 1 one. Regroup. Which other places need to regroup?",
+          "If the check works, the answer is the addend that isn't in the problem. Which addend was that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Leo says 58,213 + 26,894 = 75,107. Round each number to the nearest thousand and estimate. Is Leo's answer reasonable?",
+        "options": [{"text": "No, the estimate is about 85,000"}, {"text": "Yes, it is close to the estimate"}],
+        "answer": 0,
+        "hints": [
+          "Round 58,213 to the nearest thousand. Then round 26,894.",
+          "58,000 + 27,000 is about what? How far is that from 75,107?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ana says 304,526 - 187,349 = 117,177. Check with addition. Is Ana right?",
+        "options": [{"text": "Yes, the check gives back 304,526"}, {"text": "No, the check gives a different number"}],
+        "answer": 0,
+        "hints": [
+          "Add 117,177 and 187,349 in columns. Start with the ones.",
+          "Does your sum match the number Ana started with?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Estimate 693,480 - 412,705 by rounding each number to the nearest hundred thousand.",
+        "options": [{"text": "200,000"}, {"text": "1,100,000"}, {"text": "300,000"}],
+        "answer": 2,
+        "hints": [
+          "Is 693,480 closer to 600,000 or 700,000? Is 412,705 closer to 400,000 or 500,000?",
+          "Subtract the rounded numbers. Should a difference be bigger than the number you started with?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ben says 54,302 - 18,745 = 45,667. The estimate is 54,000 - 19,000 = 35,000. What should Ben do?",
+        "options": [{"text": "Nothing, the answer is close enough"}, {"text": "Check the work, because the answer is far from the estimate"}],
+        "answer": 1,
+        "hints": [
+          "How far apart are 45,667 and 35,000? Is that close?",
+          "An answer about 10,000 away from the estimate is a warning sign. What should you do when you see one?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You checked answers by undoing them and by estimating.",
+        "offscreen": "Solve one big addition or subtraction with your grown-up. Then check it both ways: undo it with the opposite operation, and estimate."
+      }
+    ]
+  }
+}

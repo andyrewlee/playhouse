@@ -1,0 +1,142 @@
+{
+  "id": "g1-f01-l01",
+  "order": 1,
+  "title": "First, middle and last sounds",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.1.2.c"],
+  "objective": "Your child listens to a spoken one-syllable word and says its first sound, its middle vowel sound and its last sound. The words include letter teams and short vowels, such as ship and duck, so your child listens for sounds, not letters.",
+  "objectiveChild": "I can hear and say the first, middle and last sounds in a word.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "3 sticky notes or small cups in a row (sound boxes)",
+    "A coin or button to slide",
+    "A clean sock",
+    "A mug",
+    "A lid",
+    "A pen",
+    "A cup",
+    "A small bowl of buttons or dry beans",
+    "3 sheets of paper",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "sound", "meaning": "What you hear when you say a word. Letters are what you see; sounds are what you hear."},
+    {"word": "first sound", "meaning": "The sound at the very start of a word."},
+    {"word": "middle sound", "meaning": "The sound in the middle of a short word. It is usually a vowel."},
+    {"word": "last sound", "meaning": "The sound at the very end of a word."},
+    {"word": "vowel", "meaning": "One of the open-mouth sounds: a, e, i, o and u. Every word has one."}
+  ],
+  "prerequisites": ["k3-f02-l05", "k3-f08-l01"],
+  "checks": [
+    {
+      "id": "g1-f01-l01-c1",
+      "prompt": "Say: 'Listen: mop. What is the first sound in mop? The middle sound? The last sound?'",
+      "lookFor": "/m/, /o/, /p/, said as sounds, not as letter names.",
+      "ifNotYet": "Go back to the three sound boxes with short words like sun, map and pig. Slide the coin into each box as you stretch the word together, then let your child slide it alone.",
+      "standards": ["RF.1.2.c"],
+      "milestone": "Secure: all three sounds right without a hint, on two different days."
+    },
+    {
+      "id": "g1-f01-l01-c2",
+      "prompt": "Say: 'Listen: ship. Tell me the first sound and the last sound.'",
+      "lookFor": "/sh/ first and /p/ last. Your child says /sh/ as one sound, not /s/ and then /h/.",
+      "ifNotYet": "Play I Spy with first sounds only for a few days, using words that start with sh and ch. Then add last sounds.",
+      "standards": ["RF.1.2.c"],
+      "milestone": "Secure: first and last sounds right in a word with a letter team."
+    },
+    {
+      "id": "g1-f01-l01-c3",
+      "prompt": "Say: 'Listen: bug, bed, big. Which word has /e/ in the middle?'",
+      "lookFor": "Bed. Your child may stretch each word to hear the middle.",
+      "ifNotYet": "Practice middle sounds alone: say a word, and your child says only the middle sound. Start with words that have a, then i, then mix them.",
+      "standards": ["RF.1.2.c"],
+      "milestone": "Secure: picks the right middle vowel in two of two tries."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-f01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "First, middle and last sounds",
+        "instructions_parent": "Read each question aloud. Your child listens and says the sound out loud, then you tick Done. No letters or writing needed today.",
+        "items": [
+          {"type": "oral", "text": "Kofi packs a map for a hike. What is the first sound in map?"},
+          {"type": "oral", "text": "What is the last sound in map?"},
+          {"type": "oral", "text": "Mei hops on one leg. What is the first sound in leg?"},
+          {"type": "oral", "text": "What is the middle sound in leg?"},
+          {"type": "oral", "text": "A duck swims past Kofi's canoe. What is the last sound in duck?"},
+          {"type": "oral", "text": "Grandpa Tunde blows on his soup because it is hot. What is the middle sound in hot?"},
+          {"type": "oral", "text": "Mei's aunt drives to the shop for milk. What is the first sound in shop?"},
+          {"type": "oral", "text": "It's bath night. What is the last sound in bath?"},
+          {"type": "oral", "text": "Listen: pin, pan, pen. Mei's dad needs the one you cook eggs in. Which word has /a/ in the middle?"},
+          {"type": "oral", "text": "Listen: bus, bud, bun. Which word ends with /d/?"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {"type": "show", "say": "Every word is made of sounds. Listen: sun. The first sound is /s/, the middle sound is /u/ and the last sound is /n/.", "show": {"picture": "sun"}},
+      {
+        "type": "choose",
+        "say": "Which one starts with /m/?",
+        "options": [{"picture": "mop"}, {"picture": "sock"}, {"picture": "cat"}],
+        "answer": 0,
+        "hints": ["Say each picture name slowly. Listen to the very first sound.", "The /m/ sound is a hum with your lips closed. Which name starts with a hum?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one starts with /sh/?",
+        "options": [{"picture": "chick"}, {"picture": "ship"}, {"picture": "sock"}],
+        "answer": 1,
+        "hints": ["Say each name. Is the first sound a quiet shh, a train's choo or a snake's sss?", "Put a finger to your lips and say shh. Which name starts that way?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one ends with /g/?",
+        "options": [{"picture": "pen"}, {"picture": "pin"}, {"picture": "pig"}],
+        "answer": 2,
+        "hints": ["Say each name and stop on the very last sound. What do you hear?", "Two of these end the same way. Which one ends differently?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one ends with /k/?",
+        "options": [{"picture": "duck"}, {"picture": "bus"}, {"picture": "cup"}],
+        "answer": 0,
+        "hints": ["Say each name slowly. Listen to the end, not the start.", "The /k/ sound is made at the back of your mouth. Which name ends with it?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one has /i/ in the middle?",
+        "options": [{"picture": "mop"}, {"picture": "lid"}, {"picture": "rug"}],
+        "answer": 1,
+        "hints": ["Say each name slowly and stop in the middle. Which vowel do you hear?", "The /i/ sound is the start of itch. Which name has itch in the middle?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one has /e/ in the middle?",
+        "options": [{"picture": "cup"}, {"picture": "cat"}, {"picture": "bed"}],
+        "answer": 2,
+        "hints": ["Stretch each name like a rubber band. What sound is in the middle?", "The /e/ sound is the start of egg. Which name has it?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one has /u/ in the middle?",
+        "options": [{"picture": "hut"}, {"picture": "net"}, {"picture": "map"}],
+        "answer": 0,
+        "hints": ["Say each name slowly. What vowel sound is in the middle?", "The /u/ sound is the start of up. Which name has up in the middle?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one ends with /sh/?",
+        "options": [{"picture": "fin"}, {"picture": "fan"}, {"picture": "fish"}],
+        "answer": 2,
+        "hints": ["These all start the same. Listen only to the end.", "Which name ends with a quiet shh?"]
+      },
+      {"type": "done", "say": "You heard first, middle and last sounds! Now let's play away from the screen.", "offscreen": "Sound I Spy: say 'I spy something that ends with /p/' (a cup) or 'I spy something with /o/ in the middle' (a sock). Take turns, so your child gives you clues too."}
+    ]
+  }
+}

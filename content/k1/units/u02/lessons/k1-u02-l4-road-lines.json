@@ -1,0 +1,137 @@
+{
+  "id": "k1-u02-l4",
+  "order": 4,
+  "title": "Road Lines",
+  "strand": "literacy",
+  "domain": "prewriting",
+  "week": 8,
+  "standards": ["L.K.1.a"],
+  "skills": ["pmp-fine-motor", "wr-grip-posture"],
+  "foundations": ["P-PMP 3", "P-LIT 6"],
+  "objective": "Makes side-to-side horizontal lines with a crayon.",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "music for freeze dance",
+    "4 feeling faces drawn on a card",
+    "a toy car",
+    "a stuffed animal",
+    "a shoebox",
+    "masking tape",
+    "a tray with a little flour or salt",
+    "Road Trip page (to print)",
+    "road stroke card (to print)",
+    "short chunky crayons",
+    "big paper"
+  ],
+  "manipulatives": ["stroke-cards"],
+  "vocabulary": ["road", "across", "side to side", "start"],
+  "review": ["k1-u01-l4"],
+  "prerequisites": ["k1-u01-l4"],
+  "checks": [
+    {
+      "id": "k1-u02-l4-check",
+      "prompt": "on a review day, while your child plays with cars, draw one horizontal road on big paper and hand them the crayon. Say: Can you make a road like mine?",
+      "lookFor": "on their own, they make a mostly side-to-side line about as long as yours.",
+      "ifNotYet": "Not yet looks like: your child's line goes up and down, curls, or they scribble. Not yet goes back to arm sweeps, tape roads and flour for a few review days.",
+      "standards": ["L.K.1.a"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u02-l4.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Road Trip",
+        "skill_ids": ["pmp-fine-motor", "wr-grip-posture"],
+        "instruction_for_parent": "Your child draws a road from the green dot across to the house, then drives a toy car on it. Rows 1 and 2 have a dotted road. Rows 3 and 4 have only the dot and the house.",
+        "layout": "trace",
+        "items": [
+          {
+            "pictures": ["car", "house"],
+            "stroke": "horizontal",
+            "guide": "dotted",
+            "task": "draw the road from the green dot"
+          },
+          {
+            "pictures": ["bus", "grandma"],
+            "stroke": "horizontal",
+            "guide": "dotted",
+            "task": "draw the road from the green dot"
+          },
+          {
+            "pictures": ["truck", "house"],
+            "stroke": "horizontal",
+            "guide": "start-dot-only",
+            "task": "draw the road from the green dot"
+          },
+          {
+            "pictures": ["bike", "grandpa"],
+            "stroke": "horizontal",
+            "guide": "start-dot-only",
+            "task": "draw the road from the green dot"
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 3,
+    "parentIntro": "Sit beside your child. They drive side-to-side roads with their finger. Say: start at the dot, zoom across.",
+    "screens": [
+      {
+        "type": "place",
+        "say": "Drive the car to the house.",
+        "hints": [
+          "Hmm, let's try again. Drive to the house.",
+          "Start at the green dot. Go across.",
+          "Zoom across, like this. Now you drive."
+        ],
+        "praise": "You drove all the way across. The car is home!",
+        "parentCard": "Your child's finger stays on the car from the dot to the house.",
+        "items": [{"picture": "car", "name": "the car"}],
+        "spots": [{"picture": "house", "name": "the house"}],
+        "answer": [0]
+      },
+      {
+        "type": "place",
+        "say": "Drive the bus to Grandma.",
+        "hints": [
+          "Hmm, let's try again. Drive to Grandma.",
+          "Start at the green dot. Go across.",
+          "Zoom across, like this. Now you drive."
+        ],
+        "praise": "You made a road to Grandma. Side to side!",
+        "parentCard": "Say it with your child: start at the dot, zoom across.",
+        "items": [{"picture": "bus", "name": "the bus"}],
+        "spots": [{"picture": "grandma", "name": "Grandma"}],
+        "answer": [0]
+      },
+      {
+        "type": "show",
+        "say": "Make a road in the air with your arm.",
+        "praise": "Your arm went side to side, like a road!",
+        "parentCard": "Do it with your child. Tap thumbs up when they sweep across.",
+        "show": {"picture": "truck"}
+      },
+      {
+        "type": "place",
+        "say": "Ride the bike across to the park.",
+        "hints": [
+          "Where does the road start?",
+          "Put your finger on the bike. Which way is the park?",
+          "Watch. Zoom across. Now you drive it!"
+        ],
+        "praise": "You rode all the way across to the park.",
+        "parentCard": "Ask: Did your road go across or down?",
+        "items": [{"picture": "bike", "name": "the bike"}],
+        "spots": [{"picture": "park", "name": "the park"}],
+        "answer": [0]
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's draw roads for your cars.",
+        "offscreen": "Finger and crayon roads"
+      }
+    ]
+  }
+}

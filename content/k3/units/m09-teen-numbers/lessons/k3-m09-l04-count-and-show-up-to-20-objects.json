@@ -1,0 +1,225 @@
+{
+  "id": "k3-m09-l04",
+  "order": 4,
+  "title": "Count and show up to 20 objects",
+  "strand": "math",
+  "domain": "Math",
+  "week": 30,
+  "standards": ["K.CC.B.5", "K.CC.A.3"],
+  "objective": "Your child counts up to 20 objects arranged in a line, array or circle (and up to 10 scattered), says how many and writes the numeral; and given a number from 1 to 20, they count out exactly that many and stops.",
+  "objectiveChild": "I can count up to 20 things and tell how many, and I can count out a number of things.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "About 50 fish-shaped crackers or small blocks",
+    "A plate and a bowl",
+    "A spoon to mark the start",
+    "An egg carton or muffin tin",
+    "Double ten frame mat",
+    "A cup",
+    "A paper bag",
+    "Number cards 11 to 20",
+    "Sticky notes and a pencil"
+  ],
+  "manipulatives": ["k3-pr-double-ten-frame", "k3-pr-number-cards-0-20"],
+  "vocabulary": [
+    {"word": "how many", "meaning": "The last number we say when we count tells how many."},
+    {"word": "count out", "meaning": "Take exactly the number someone asks for, and stop."},
+    {"word": "array", "meaning": "Things lined up in neat rows."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m09-l04-c1",
+      "prompt": "Line up 19 blocks. 'How many?'",
+      "lookFor": "19",
+      "ifNotYet": "Keep counting real collections every day: socks in the laundry, spoons in the drawer, steps to the car. Use the ten frame to organize.",
+      "standards": ["K.CC.B.5", "K.CC.A.3"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m09-l04-c2",
+      "prompt": "Scatter 8 buttons. 'How many?'",
+      "lookFor": "8",
+      "ifNotYet": "Keep counting real collections every day: socks in the laundry, spoons in the drawer, steps to the car. Use the ten frame to organize.",
+      "standards": ["K.CC.B.5", "K.CC.A.3"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m09-l04-c3",
+      "prompt": "'Put 16 blocks in the cup.'",
+      "lookFor": "Exactly 16, and your child stops",
+      "ifNotYet": "Keep counting real collections every day: socks in the laundry, spoons in the drawer, steps to the car. Use the ten frame to organize.",
+      "standards": ["K.CC.B.5", "K.CC.A.3"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m09-l04-c4",
+      "prompt": "Arrange 12 in a circle. 'How many?'",
+      "lookFor": "12, without counting any twice",
+      "ifNotYet": "Keep counting real collections every day: socks in the laundry, spoons in the drawer, steps to the car. Use the ten frame to organize.",
+      "standards": ["K.CC.B.5", "K.CC.A.3"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m09-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Count to 20",
+        "instructions_parent": "Read each line to your child. Show them how to cross off or dot each picture as they count it so they don't count any twice. They write how many in the box.",
+        "items": [
+          {"type": "count-write", "picture": "fish", "count": 16},
+          {"type": "count-write", "picture": "star", "count": 20},
+          {"type": "count-write", "picture": "bee", "count": 9},
+          {"type": "count-write", "picture": "apple", "count": 13},
+          {"type": "draw-box", "prompt": "Draw 12 dots. Count them to check.", "lines": 0},
+          {"type": "count-circle", "picture": "heart", "count": 18, "choices": [17, 18, 81]}
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-double-ten-frame", "k3-pr-number-cards-0-20"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "count",
+        "say": "Count. Tap how many.",
+        "picture": "ladybug",
+        "count": 17,
+        "options": [16, 17, 18],
+        "answer": 17,
+        "arrangement": "line",
+        "hints": [
+          "Start at the first one on the left. Touch each one once as you count. Did you skip any?",
+          "Count again slowly and stop on the last one. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count. Tap how many.",
+        "picture": "flower",
+        "count": 15,
+        "options": [15, 12, 50],
+        "answer": 15,
+        "arrangement": "array",
+        "columns": 5,
+        "hints": [
+          "Count one row at a time, like reading a book. How many are in the top row?",
+          "Keep counting into the next row. What number do you say on the very last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count. Tap how many.",
+        "picture": "fish",
+        "count": 14,
+        "options": [13, 14, 41],
+        "answer": 14,
+        "arrangement": "circle",
+        "hints": [
+          "Pick one to start on and remember it. Where will you stop?",
+          "Count around until you get back to your first one. What was the last number you said?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count. Tap how many.",
+        "picture": "star",
+        "count": 9,
+        "options": [8, 9, 10],
+        "answer": 9,
+        "arrangement": "scatter",
+        "hints": [
+          "Touch each one once. Count the ones on this side first. How many so far?",
+          "Now count the rest, one touch for each. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count. Tap how many.",
+        "picture": "cookie",
+        "count": 20,
+        "options": [12, 20, 19],
+        "answer": 20,
+        "arrangement": "array",
+        "columns": 5,
+        "hints": [
+          "Count one row at a time, like reading a book. How many are in the top row?",
+          "Keep counting into the next row. What number do you say on the very last one?"
+        ]
+      },
+      {
+        "type": "build",
+        "say": "Count out this many. Put them on the frames. Make 13.",
+        "target": 13,
+        "container": "double-ten-frame",
+        "item": "counter",
+        "hints": [
+          "Fill the top frame first. How many make a full frame?",
+          "Now count on from ten as you put the extras on the bottom frame. Stop when you say 13. Did you stop there?"
+        ]
+      },
+      {
+        "type": "build",
+        "say": "Make 18.",
+        "target": 18,
+        "container": "double-ten-frame",
+        "item": "counter",
+        "hints": [
+          "Fill the top frame first. How many make a full frame?",
+          "Now count on from ten as you put the extras on the bottom frame. Stop when you say 18. Did you stop there?"
+        ]
+      },
+      {
+        "type": "build",
+        "say": "Make 20.",
+        "target": 20,
+        "container": "double-ten-frame",
+        "item": "counter",
+        "hints": [
+          "Fill the top frame first. How many make a full frame?",
+          "Now count on from ten as you put the extras on the bottom frame. Stop when you say 20. Did you stop there?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Count both groups. Which has more?",
+        "options": [{"picture": "apple", "dots": 12}, {"picture": "apple", "dots": 16}],
+        "answer": 1,
+        "hints": [
+          "Match them up in your head: one from this side, one from that side. Which side has some left over?",
+          "Count each group. Which number comes later when you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Count both groups. Which has more?",
+        "options": [{"picture": "car", "dots": 19}, {"picture": "car", "dots": 14}],
+        "answer": 0,
+        "hints": [
+          "Match them up in your head: one from this side, one from that side. Which side has some left over?",
+          "Count each group. Which number comes later when you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Are they the same? Tap 'the same', or the group with more.",
+        "options": [
+          {"picture": "balloon", "dots": 15},
+          {"picture": "balloon", "dots": 15},
+          {"text": "the same"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Count each group. Did you get the same number both times?",
+          "Match them up, one from each side. Are any left over? Where?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Shop Keeper: Your child runs a shop. Hand them a number card as your order. They count out exactly that many into a bag. Count together to check before you 'pay' with a hug. Switch roles so they order from you."
+      }
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "id": "g6-w01-l02",
+  "order": 2,
+  "title": "Supporting a claim with reasons and credible evidence",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.6.1.b"],
+  "objective": "Your child supports a claim with clear reasons and relevant evidence: facts, numbers, examples and experts' words that prove the reason they sit under. Your child judges whether a source is credible by asking who wrote it, how they know, why they published it and when, names the source in the paragraph, and explains how each piece of evidence proves its reason.",
+  "objectiveChild": "I can back up each reason with relevant evidence from a credible source and explain how the evidence proves my point.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The model piece Ridgeview Middle School Should Start at 8:30 in this lesson, printed in large type",
+    "A food package with a claim printed on the front, such as a cereal box",
+    "Index cards",
+    "A marker",
+    "Highlighters in three colors",
+    "Lined paper",
+    "A pencil",
+    "Your child's introduction and plan from lesson 1",
+    "One or two credible sources on your child's topic, such as a library book, a news article or a government or university web page"
+  ],
+  "vocabulary": [
+    {"word": "relevant", "meaning": "Closely connected to the point you are making. Relevant evidence proves the reason it sits under."},
+    {"word": "credible", "meaning": "Worth believing, because it comes from someone who knows the subject and has evidence."},
+    {"word": "source", "meaning": "Where a piece of information comes from: a book, an article, a website, a study or a person."},
+    {"word": "expert", "meaning": "A person or group who has studied a subject deeply, such as doctors writing about health."},
+    {"word": "statistic", "meaning": "A fact given as a number, such as 34 minutes more sleep or 9 to 12 hours a night."},
+    {"word": "bias", "meaning": "Leaning toward one side, often because the source wants something, such as to sell a product."}
+  ],
+  "prerequisites": ["g6-w01-l01"],
+  "checks": [
+    {
+      "id": "g6-w01-l02-c1",
+      "prompt": "Say: 'The claim is: Our town should build protected bike lanes on Center Street. Which two of these sources are credible, and why aren't the other two?' Then read: (a) 'A report from the state transportation department that counts bike crashes on our town's streets over five years.' (b) 'A flyer from a bike shop that says protected lanes will make everyone want to buy a new bike.' (c) 'A post from an account called bikefan99 with no name and no sources.' (d) 'A newspaper article that interviews a traffic engineer and cites crash numbers.'",
+      "lookFor": "(a) and (d) are credible: experts or a government agency, real data, and a purpose of informing. (b) is biased because the shop wants to sell bikes. (c) has no known author and no evidence. Your child uses at least two of the source questions: who wrote it, how they know, why they published it and when.",
+      "ifNotYet": "Write the four source questions on a card (Who? How do they know? Why did they publish it? When?). Ask them out loud about one source at a time and let your child answer before deciding.",
+      "standards": ["W.6.1.b"],
+      "milestone": "Judges whether a source is credible using who, how they know, why and when."
+    },
+    {
+      "id": "g6-w01-l02-c2",
+      "prompt": "Say: 'The reason is: Protected bike lanes would make Center Street safer for riders. Which piece of evidence is relevant, and why not the others?' Read: 'In the town's crash report, 11 of the 14 bike crashes on Center Street happened where there is no bike lane.' 'Biking is good exercise.' 'The town hall has a bike rack.' Then say: 'Write one sentence that explains how the relevant evidence proves the reason.'",
+      "lookFor": "The crash report is relevant. Exercise is true but supports a different reason (health), and the bike rack proves nothing about safety. An explaining sentence such as 'This shows that most crashes happen where riders have no protected space, so adding lanes would remove the most dangerous spots.'",
+      "ifNotYet": "Read the reason and each piece of evidence together as one sentence: 'Bike lanes would make the street safer, because biking is good exercise.' Ask 'Does that because make sense?' Then give the frame 'This shows that ___, so ___.'",
+      "standards": ["W.6.1.b"],
+      "milestone": "Chooses evidence that proves the reason and explains the connection in their own words."
+    },
+    {
+      "id": "g6-w01-l02-c3",
+      "prompt": "Say: 'Write one body paragraph for your own argument: state a reason, give evidence from a credible source and name the source, then explain how the evidence proves the reason.'",
+      "lookFor": "A paragraph that opens with a clear reason, gives at least one relevant fact, number, example or expert's words, names where it came from ('According to...'), and ends with a sentence that explains the connection in your child's own words.",
+      "ifNotYet": "Make a three-row plan first: Reason, Evidence (with source), This shows that... Your child fills each row in a few words, says the paragraph aloud and then writes it.",
+      "standards": ["W.6.1.b"],
+      "milestone": "Writes a body paragraph with a clear reason, credible relevant evidence and an explanation, without help."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-w01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Supporting a claim with reasons and credible evidence",
+        "instructions_parent": "Read each item aloud with your child; they write the answers on the lines. Item 9 is done on their own argument draft, so have it at hand.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Name the four source questions.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Is a sneaker company's ad a credible source for the claim that its sneakers make you run faster? Why or why not?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Mei wants a fact about how many birds visit backyard feeders in winter. Which source is more credible: a bird-watching organization that collects counts from thousands of volunteers, or a bird seed company's website? Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The reason is \"Our town should add more recycling bins downtown because people would litter less.\" Is this evidence relevant? \"Downtown has 12 trash cans but only 2 recycling bins.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Is this evidence relevant to the reason in item 4? \"Recycling bins come in blue and green.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a sentence that names the source for this fact: \"Children ages 6 to 12 need 9 to 12 hours of sleep.\" The source is the American Academy of Sleep Medicine.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write an explaining sentence for Rohan's evidence. Reason: \"Students need a longer lunch.\" Evidence: \"In Rohan's survey of our class, 18 of 24 students said they could not finish their lunch in 20 minutes.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Zainab's paragraph has a problem. Find it and fix it: \"Kids should learn to swim. My cousin can swim. Swimming pools are fun. Everyone knows swimming is great.\"", "answer": "lines", "lines": 4},
+          {"type": "oral", "text": "Add one more piece of evidence from a credible source to your own argument, in the paragraph where it fits, with the source named and an explaining sentence."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Ridgeview Middle School Should Start at 8:30 together before this game. Your child picks the most credible source, sorts credible from not credible and relevant from not relevant, chooses a sentence that explains evidence and puts the parts of a body paragraph in order.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Strong evidence is relevant to the reason it supports and comes from a credible source.",
+        "show": {"text": "Relevant + Credible = Strong evidence"}
+      },
+      {
+        "type": "choose",
+        "say": "Which source is most credible for a fact about how much sleep children need?",
+        "options": [{"text": "An ad for an energy drink"}, {"text": "A comment under a video, posted with no name"}, {"text": "A group of doctors and scientists who study sleep"}],
+        "answer": 2,
+        "hints": [
+          "Ask who wrote it. Which one comes from people who have studied sleep?",
+          "Ask why it was written. Is the energy drink company trying to inform you or to sell you something?"
+        ],
+        "praise": "Yes. Sleep doctors and scientists are experts, and their purpose is to inform."
+      },
+      {
+        "type": "sort",
+        "say": "Is each source credible, or not credible?",
+        "bins": [{"text": "Credible"}, {"text": "Not credible"}],
+        "items": [
+          {"text": "A study by university researchers who measured students' sleep", "bin": 0},
+          {"text": "A website selling sleep pills that says its pills are the only answer", "bin": 1},
+          {"text": "A report from a government health agency", "bin": 0},
+          {"text": "A post from an account with no name and no sources", "bin": 1}
+        ],
+        "hints": [
+          "Use the source questions: Who wrote it? How do they know? Why did they publish it?",
+          "A seller wants your money, and a nameless post can't be checked. Researchers and health agencies use data."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Maya's reason is: students need more sleep than an early start allows. Is each fact relevant to that reason, or not?",
+        "bins": [{"text": "Relevant"}, {"text": "Not relevant"}],
+        "items": [
+          {"text": "Doctors recommend 9 to 12 hours of sleep a night for children ages 6 to 12.", "bin": 0},
+          {"text": "Many teens have trouble falling asleep before about 11 p.m.", "bin": 0},
+          {"text": "The school cafeteria serves pancakes on Fridays.", "bin": 1},
+          {"text": "The school buses were painted last summer.", "bin": 1}
+        ],
+        "hints": [
+          "Read the reason, then the fact, with because in between. Does it make sense?",
+          "Which facts are about sleep, and which are about something else at school?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Maya writes that Seattle students slept a median of 34 minutes more after school started later. Which sentence best explains how that evidence supports her reason?",
+        "options": [{"text": "Seattle is a city in Washington."}, {"text": "This shows that a later start can give students more sleep, not just later bedtimes."}, {"text": "Sleep is very important."}],
+        "answer": 1,
+        "hints": [
+          "An explanation connects the evidence back to the reason. Which sentence talks about the 34 minutes?",
+          "Which sentence tells the reader what the study proves?"
+        ],
+        "praise": "Right. 'This shows that' turns a number into proof of the reason."
+      },
+      {
+        "type": "order",
+        "say": "Put the parts of a strong body paragraph in order.",
+        "items": [
+          {"text": "State the reason: Most middle schoolers don't get the sleep they need."},
+          {"text": "Give evidence and name the source: Sleep doctors recommend 9 to 12 hours for ages 6 to 12."},
+          {"text": "Explain: This shows that a 6:15 wake-up makes the recommended sleep hard to get."}
+        ],
+        "hints": [
+          "The reader needs to know the point of the paragraph before seeing the proof.",
+          "The explanation tells what the evidence means, so it comes after the evidence."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is a clear reason for the claim: our school should start at 8:30?",
+        "options": [{"text": "Students would get closer to the amount of sleep doctors recommend."}, {"text": "Mornings are the worst."}, {"text": "8:30 is a nice, round time."}],
+        "answer": 0,
+        "hints": [
+          "A clear reason could be proven with evidence. Could anyone prove mornings are the worst?",
+          "Which reason connects to something doctors have studied?"
+        ],
+        "praise": "Yes. That reason is clear, and Maya proves it with evidence from sleep experts."
+      },
+      {
+        "type": "done",
+        "say": "You judged sources, chose relevant evidence and explained how it proves a reason!",
+        "offscreen": "Next time you hear a surprising fact, ask a grown-up the source questions together: who said it, how do they know, why did they say it and when?"
+      }
+    ]
+  }
+}

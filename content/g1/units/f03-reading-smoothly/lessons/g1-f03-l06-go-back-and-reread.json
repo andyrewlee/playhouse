@@ -1,0 +1,125 @@
+{
+  "id": "g1-f03-l06",
+  "order": 6,
+  "title": "Go back and reread",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.1.4.c", "RF.1.4.a"],
+  "objective": "Your child learns to notice when they are mixed up about what they read and to fix it by going back and rereading. Your child also uses the words around a word to work out how to say it and what it means here, such as lead in 'The drips will lead us to the cake.' The lesson ends the unit with a story your child reads with purpose, accuracy and expression.",
+  "objectiveChild": "I can go back and reread when I am mixed up, and use the other words to help me.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The reading passage in this lesson, copied out in big print",
+    "6 small circles of red paper or red stickers",
+    "A small snack to hide",
+    "A sheet of paper",
+    "Crayons",
+    "A pencil",
+    "8 sticky notes",
+    "About 12 dried beans or buttons"
+  ],
+  "vocabulary": [
+    {"word": "mixed up", "meaning": "When something you read doesn't fit together in your head, so you're not sure what happened."},
+    {"word": "context", "meaning": "The other words and sentences around a word. They help you work out the word and what it means."},
+    {"word": "clue", "meaning": "A small thing that helps you work something out, like the drips of jam in the story."}
+  ],
+  "prerequisites": ["g1-f03-l05", "g1-f03-l02"],
+  "checks": [
+    {
+      "id": "g1-f03-l06-c1",
+      "prompt": "After your child reads The Missing Cake, ask: 'How did Jade find the cake?' If your child is not sure, ask only: 'Where could you find out?'",
+      "lookFor": "Your child answers that Jade followed the drips of jam, or goes back to the page on their own, rereads the part about the drips and then answers.",
+      "ifNotYet": "Put a sticky note with a question mark beside the part of the story that answers the question. Your child rereads just that part and answers. Do the same with one question about a bedtime story each night.",
+      "standards": ["RF.1.4.c", "RF.1.4.a"],
+      "milestone": "Secure: answers correctly, going back to reread without being told where to look."
+    },
+    {
+      "id": "g1-f03-l06-c2",
+      "prompt": "Write: 'The drips will lead us to the cake.' 'Read this to me. How did you know how to say lead?'",
+      "lookFor": "Reads lead with a long e and explains from the sentence: the drips show the way, so it is lead, not led.",
+      "ifNotYet": "Read the sentence both ways, lead and led, and ask, 'Which one makes sense with the drips and the cake?' Try one more word with two ways to say it, such as read in 'I will read' and 'I read it yesterday.'",
+      "standards": ["RF.1.4.c"],
+      "milestone": "Secure: reads it right and gives a reason from the sentence."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-f03-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Go back and reread",
+        "instructions_parent": "Your child reads The Missing Cake aloud first. For 1 to 6, they go back to find the sentence that tells, underline it, and read it aloud; the answer counts when they point to that sentence. For 7 and 8 they write what the word means.",
+        "items": [
+          {"type": "passage", "part": "The Missing Cake"},
+          {"type": "oral", "text": "Where did Gran set the cake?"},
+          {"type": "oral", "text": "What did Gran say about the cake?"},
+          {"type": "oral", "text": "Where did Jade see the first drip of jam?"},
+          {"type": "oral", "text": "Where else were drips?"},
+          {"type": "oral", "text": "Who had the cake?"},
+          {"type": "oral", "text": "Why did Pete have jam on his chin?"},
+          {"type": "problem", "text": "Read: \"Abdul spotted his cat on the shed.\" What does spotted mean here?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Read: \"Bilal will lead the team up the path.\" How do you say lead? What does it mean here?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Read the whole story one more time to someone at home, like a mystery, with a surprised voice for \"Pete!\""}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "If you get mixed up, go back and reread. The other words in the story are clues.", "show": {"text": "Mixed up? Go back and reread!"}},
+      {
+        "type": "choose",
+        "say": "You are mixed up about where the cake went. What should you do?",
+        "options": [{"text": "Guess and keep going."}, {"text": "Skip to the end."}, {"text": "Go back and reread that part."}],
+        "answer": 2,
+        "hints": ["If you guess, will you know what really happened?", "The answer is in the words you already read. Where should you look?"]
+      },
+      {
+        "type": "choose",
+        "say": "Read: Jade spotted a red drip of jam. What does spotted mean here?",
+        "options": [{"text": "saw"}, {"text": "painted dots on"}, {"text": "lost"}],
+        "answer": 0,
+        "hints": ["Jade looked on the steps. What happened when she looked?", "Try each one in the sentence: Jade blank a red drip of jam. Which one makes sense?"]
+      },
+      {
+        "type": "choose",
+        "say": "Read: The drips will lead us to the cake. What does lead mean here?",
+        "options": [{"text": "go to sleep"}, {"text": "show the way"}, {"text": "bake a cake"}],
+        "answer": 1,
+        "hints": ["Jade wants to find the cake. What can the drips do for her?", "The drips go up the path to the cake. Do they help Jade know where to go?"]
+      },
+      {
+        "type": "choose",
+        "say": "Pete said: I did not eat it. I just had a lick. Did Pete eat the cake?",
+        "options": [{"text": "Yes, he ate it all."}, {"text": "No, he just had a lick."}],
+        "answer": 1,
+        "hints": ["Go back and reread the first thing Pete said.", "Is the cake still there for the picnic at the end?"]
+      },
+      {
+        "type": "order",
+        "say": "Put the story in order, first to last.",
+        "items": [
+          {"text": "Gran set the cake on the deck."},
+          {"text": "The cake was not on the deck!"},
+          {"text": "Jade spotted drips of jam."},
+          {"text": "Pete sat with the cake on his lap."}
+        ],
+        "hints": ["Where was the cake at the very start?", "Did Jade see the drips before or after she found Pete?"]
+      },
+      {
+        "type": "sort",
+        "say": "Which sentences are clues that help Jade find the cake?",
+        "bins": [{"text": "A clue"}, {"text": "Not a clue"}],
+        "items": [
+          {"text": "She spotted a red drip of jam.", "bin": 0},
+          {"text": "There was a drip on the path.", "bin": 0},
+          {"text": "Gran and Jade made a cake.", "bin": 1},
+          {"text": "It is for the picnic.", "bin": 1}
+        ],
+        "hints": ["A clue tells where the cake went. Does this sentence tell where?", "Jade followed something to find Pete. Which sentences tell about it?"]
+      },
+      {"type": "done", "say": "You went back, reread and used the clues! Now let's read away from the screen.", "offscreen": "Clue hunt: a grown-up asks a question about The Missing Cake. You find the sentence with the answer and read it out loud."}
+    ]
+  }
+}

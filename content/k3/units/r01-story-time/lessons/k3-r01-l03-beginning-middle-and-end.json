@@ -1,0 +1,226 @@
+{
+  "id": "k3-r01-l03",
+  "order": 3,
+  "title": "Beginning, middle and end",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 2,
+  "standards": ["RL.K.3", "RL.K.2", "PK.CS"],
+  "objective": "With prompting, your child identifies the major events of a story and places them in the beginning (who, where, what someone wants), the middle (the problem and what the characters try) and the end (how it works out). They put three picture cards of a story in order and explain each one.",
+  "objectiveChild": "I can tell what happened at the beginning, middle and end of a story.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "The read-aloud story in this lesson, Poppy Bakes a Cake",
+    "A mixing bowl",
+    "A wooden spoon",
+    "A pinch of flour or sugar",
+    "An egg carton with one cup empty",
+    "A sticky note",
+    "A pencil",
+    "Story map (beginning, middle, end boxes)",
+    "3 index cards with quick drawings of the cake story",
+    "9 index cards for Fix-It Story Race",
+    "Writing paper with picture boxes, or 3 sheets of plain paper",
+    "Crayons",
+    "A simple snack to make, such as toast with jam",
+    "Optional: one of the suggested picture books from the library"
+  ],
+  "manipulatives": ["k3-pr-story-map", "k3-pr-writing-paper"],
+  "vocabulary": [
+    {"word": "beginning", "meaning": "The first part of a story, where we meet the characters."},
+    {"word": "middle", "meaning": "The part in between, where the problem happens."},
+    {"word": "end", "meaning": "The last part, where the problem gets fixed."},
+    {"word": "problem", "meaning": "Something that goes wrong."}
+  ],
+  "checks": [
+    {
+      "id": "k3-r01-l03-c1",
+      "prompt": "'What did Poppy want to do at the beginning?'",
+      "lookFor": "Bake a surprise cake for Grandma's birthday",
+      "ifNotYet": "Practice with a very familiar story (such as Goldilocks or a favorite book) for two more short sessions, using only two cards (problem, fixed) and then three.",
+      "standards": ["RL.K.3", "RL.K.2", "PK.CS"],
+      "milestone": "3 of 4 correct, including the problem and the ending."
+    },
+    {
+      "id": "k3-r01-l03-c2",
+      "prompt": "'What was the problem in the middle?'",
+      "lookFor": "Your child dropped the eggs / made a big mess",
+      "ifNotYet": "Practice with a very familiar story (such as Goldilocks or a favorite book) for two more short sessions, using only two cards (problem, fixed) and then three.",
+      "standards": ["RL.K.3", "RL.K.2", "PK.CS"],
+      "milestone": "3 of 4 correct, including the problem and the ending."
+    },
+    {
+      "id": "k3-r01-l03-c3",
+      "prompt": "'How did the problem get fixed?'",
+      "lookFor": "Ollie helped clean up and brought new eggs; Poppy went slowly",
+      "ifNotYet": "Practice with a very familiar story (such as Goldilocks or a favorite book) for two more short sessions, using only two cards (problem, fixed) and then three.",
+      "standards": ["RL.K.3", "RL.K.2", "PK.CS"],
+      "milestone": "3 of 4 correct, including the problem and the ending."
+    },
+    {
+      "id": "k3-r01-l03-c4",
+      "prompt": "'How did the story end?'",
+      "lookFor": "Grandma came home, got the surprise and said it was the best cake",
+      "ifNotYet": "Practice with a very familiar story (such as Goldilocks or a favorite book) for two more short sessions, using only two cards (problem, fixed) and then three.",
+      "standards": ["RL.K.3", "RL.K.2", "PK.CS"],
+      "milestone": "3 of 4 correct, including the problem and the ending."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Poppy's Cake: Beginning, Middle, End",
+        "instructions_parent": "Read each box to your child. They draw a picture for each part. Write any words they tell you on the line, or let them write a first sound. For the last item, cut out the three cards and they glue each one under Beginning, Middle or End.",
+        "items": [
+          {"type": "draw-box", "prompt": "Beginning: What did Poppy want to do?", "lines": 1},
+          {"type": "draw-box", "prompt": "Middle: What went wrong?", "lines": 1},
+          {"type": "draw-box", "prompt": "End: How did the story end?", "lines": 1},
+          {
+            "type": "cut-sort",
+            "prompt": "Cut out the cards. Glue each one under Beginning, Middle or End.",
+            "categories": ["Beginning", "Middle", "End"],
+            "cards": [
+              {"text": "Splat! The eggs fall.", "picture": "egg"},
+              {"text": "Grandma loves the cake.", "picture": "cake"},
+              {"text": "Poppy has a big idea.", "picture": "rabbit"}
+            ]
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-story-map", "k3-pr-writing-paper"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "order",
+        "say": "Put the story in order. What happened first, next and last?",
+        "items": [
+          {"picture": "rabbit", "text": "Poppy wants to bake a surprise cake."},
+          {"picture": "egg", "text": "The eggs fall and go splat."},
+          {"picture": "cake", "text": "Grandma eats the cake and loves it."}
+        ],
+        "hints": [
+          "Which card happened first in the story? Touch it.",
+          "Which card shows the problem? Does it go before or after that one?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the story in order. What happened first, next and last?",
+        "items": [
+          {"picture": "egg", "text": "The eggs go splat."},
+          {"picture": "owl", "text": "Ollie brings new eggs."},
+          {"picture": "cake", "text": "The cake goes in the oven."}
+        ],
+        "hints": [
+          "Which card happened first in the story? Touch it.",
+          "Which card shows the problem? Does it go before or after that one?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the story in order. What happened first, next and last?",
+        "items": [
+          {"picture": "sled", "text": "Poppy takes her sled up the snowy hill."},
+          {"picture": "snowflake", "text": "They zoom down and land in the snow."},
+          {"picture": "fire", "text": "The friends drink cocoa by the fire."}
+        ],
+        "hints": [
+          "Which card happened first in the story? Touch it.",
+          "Which card shows the problem? Does it go before or after that one?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Think about Poppy Bakes a Cake. What happened at the beginning?",
+        "options": [
+          {"picture": "candle", "text": "Grandma blew out the candle"},
+          {"picture": "bowl", "text": "Poppy wanted to bake a cake"},
+          {"picture": "egg", "text": "The eggs went splat"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Is that part the start, the problem or how it ended?",
+          "Did that happen before the eggs fell or after?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What was the problem in the middle?",
+        "options": [
+          {"picture": "egg", "text": "The eggs fell on the floor"},
+          {"picture": "gift", "text": "Grandma had a party"},
+          {"picture": "snowflake", "text": "It was snowing"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Is that part the start, the problem or how it ended?",
+          "Did that happen before the eggs fell or after?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How did the story end?",
+        "options": [
+          {"picture": "sleep", "text": "Poppy went to sleep"},
+          {"picture": "owl", "text": "Ollie flew away"},
+          {"picture": "cake", "text": "Grandma loved her surprise cake"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Is that part the start, the problem or how it ended?",
+          "Did that happen before the eggs fell or after?"
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Tell the story in your own words. Your grown-up will listen. What happened at the beginning of Poppy Bakes a Cake?"
+      },
+      {
+        "type": "say-aloud",
+        "say": "What was the problem in the middle? What did Poppy and Ollie do?"
+      },
+      {"type": "say-aloud", "say": "How did the story end? How did Grandma feel?"},
+      {
+        "type": "debug",
+        "say": "Teddy retold Poppy Bakes a Cake. One part is wrong. Tap it.",
+        "steps": [
+          {"picture": "rabbit", "name": "Poppy wants to bake Grandma a cake."},
+          {"picture": "egg", "name": "The eggs fall and go splat."},
+          {"picture": "pizza", "name": "Poppy buys a pizza instead."},
+          {"picture": "cake", "name": "Grandma eats the cake and loves it."}
+        ],
+        "wrong": 2,
+        "fix": {"picture": "owl", "name": "Ollie helps, and Poppy tries again."},
+        "hints": [
+          "Did Poppy buy anything in the story?",
+          "Who knocked on the window after the eggs fell?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "Teddy told it again. This time one part is in the wrong place. Tap it.",
+        "steps": [
+          {"picture": "candle", "name": "Grandma blows out the candle."},
+          {"picture": "egg", "name": "The eggs fall and go splat."},
+          {"picture": "owl", "name": "Ollie helps, and Poppy tries again."},
+          {"picture": "cake", "name": "The cake bakes in the oven."}
+        ],
+        "wrong": 0,
+        "fix": {"picture": "rabbit", "name": "Poppy wants to bake Grandma a cake."},
+        "hints": [
+          "How does the story start?",
+          "Can Grandma blow out the candle before there is a cake?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Bake a mini story: Make a snack together, then tell it as a story: 'In the beginning, we were hungry. In the middle, the jam was stuck! At the end, we opened it and ate.' Let your child tell it back to another family member."
+      }
+    ]
+  }
+}

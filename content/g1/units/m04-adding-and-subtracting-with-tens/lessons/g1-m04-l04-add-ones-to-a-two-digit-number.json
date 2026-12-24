@@ -1,0 +1,157 @@
+{
+  "id": "g1-m04-l04",
+  "order": 4,
+  "title": "Add ones to a two-digit number",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["1.NBT.C.4", "MP7"],
+  "objective": "Your child adds a one-digit number to a two-digit number when the ones stay under 10, such as 42 + 5 or 3 + 64. They add ones to ones and keep the tens the same, using bundles, a drawing or the 120 chart, and use a fact they know (2 + 5 = 7) to add bigger numbers.",
+  "objectiveChild": "I can add ones to a two-digit number by adding ones to ones.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The bundles of ten and loose sticks",
+    "A tens and ones mat: a sheet of paper with two columns labeled Tens and Ones",
+    "A 120 chart on paper: 12 rows of 10 boxes, numbered 1 to 120",
+    "A small toy to hop along the chart",
+    "A die",
+    "A teddy bear or other stuffed toy",
+    "Sticky notes",
+    "Index cards",
+    "Paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "ones digit", "meaning": "The right digit of a two-digit number. It tells how many loose ones."},
+    {"word": "one-digit number", "meaning": "A number from 0 to 9, written with one digit."},
+    {"word": "sum", "meaning": "The answer when you add. The sum of 42 and 5 is 47."}
+  ],
+  "prerequisites": ["g1-m04-l02", "g1-m01-l01"],
+  "checks": [
+    {
+      "id": "g1-m04-l04-c1",
+      "prompt": "Write 53 + 4. Say: 'Solve it. Which digits did you add?'",
+      "lookFor": "57, with a reason such as '3 ones and 4 ones is 7 ones, and the 5 tens stay'.",
+      "ifNotYet": "Play Roll and Add (in this lesson's hands-on activities) with the mat for a week, putting the new sticks on the Ones side each time.",
+      "standards": ["1.NBT.C.4"],
+      "milestone": "Both checks right on one day, adding ones to ones."
+    },
+    {
+      "id": "g1-m04-l04-c2",
+      "prompt": "Write 6 + 81. Say: 'Solve it and show me with sticks or a drawing.'",
+      "lookFor": "87, starting from the bigger number or adding 6 ones to the 1 one, and never 141.",
+      "ifNotYet": "For a week, build the two-digit number first and then add the small number as loose sticks. Say 'ones go with ones' each time.",
+      "standards": ["1.NBT.C.4"],
+      "milestone": "Both checks right on one day, adding ones to ones."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-m04-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Add ones to a two-digit number",
+        "instructions_parent": "Your child writes each answer in the box. Bundles, the hundred chart or a drawing are all fine. Read problem 9 aloud if needed.",
+        "items": [
+          {"type": "equation", "expression": "22 + 4 = ___", "text": "Wen has 22 crayons. She finds 4 more under the couch. How many crayons now?"},
+          {"type": "equation", "expression": "51 + 3 = ___"},
+          {"type": "equation", "expression": "35 + 2 = ___"},
+          {"type": "equation", "expression": "6 + 43 = ___"},
+          {"type": "equation", "expression": "70 + 8 = ___"},
+          {"type": "equation", "expression": "84 + 5 = ___"},
+          {"type": "equation", "expression": "2 + 96 = ___"},
+          {"type": "equation", "expression": "61 + 7 + 1 = ___", "text": "Malik reads 61 pages, then 7 more, then 1 more. How many pages in all?"},
+          {"type": "problem", "text": "Malik has 44 marbles. He wins 5 more. How many marbles does he have now?", "answer": "box", "work": 0.6},
+          {"type": "equation", "expression": "73 + ___ = 79", "text": "Wen is on page 73. How many more pages until page 79?"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "42 plus 5. Add ones to ones: 2 and 5 make 7. The tens stay.", "show": {"text": "42 + 5 = 47"}},
+      {
+        "type": "equation",
+        "say": "42 plus 5 is what number?",
+        "a": 42,
+        "b": 5,
+        "op": "+",
+        "options": [45, 47, 92],
+        "answer": 47,
+        "hints": [
+          "Which digit of 42 tells the ones?",
+          "Add the 5 to the 2 ones. Do the 4 tens change?"
+        ],
+        "praise": "Ones with ones. The tens stayed the same."
+      },
+      {
+        "type": "equation",
+        "say": "63 plus 4 is what number?",
+        "a": 63,
+        "b": 4,
+        "op": "+",
+        "options": [67, 64, 103],
+        "answer": 67,
+        "hints": [
+          "4 is only ones. Which part of 63 is ones?",
+          "3 ones and 4 ones make how many ones? Keep the 6 tens."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "3 plus 75 is what number?",
+        "a": 3,
+        "b": 75,
+        "op": "+",
+        "options": [76, 78, 105],
+        "answer": 78,
+        "hints": [
+          "Turn it around and start at the bigger number.",
+          "Start at 75 and count on 3 ones."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ben says 34 plus 5 is 84. What did Ben do?",
+        "options": [{"text": "Added the 5 to the tens"}, {"text": "Added the 5 to the ones"}, {"text": "Took 5 away"}],
+        "answer": 0,
+        "hints": [
+          "34 and 5 more should be just a little more than 34. Is 84 just a little more?",
+          "Look at the digits of 84. Which digit grew by 5?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "54 plus what number makes 59?",
+        "a": 54,
+        "b": 5,
+        "op": "+",
+        "unknown": "b",
+        "options": [5, 9, 50],
+        "answer": 5,
+        "hints": [
+          "Do the tens change from 54 to 59?",
+          "How many ones do you add to 4 ones to get 9 ones?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "81 plus 7 is what number?",
+        "a": 81,
+        "b": 7,
+        "op": "+",
+        "options": [88, 151, 87],
+        "answer": 88,
+        "hints": [
+          "7 is ones. How many ones does 81 have?",
+          "1 one and 7 ones make how many ones? The 8 tens stay."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You added ones to ones.",
+        "offscreen": "Look at a calendar. Pick a date, such as the 12th. What date is it 5 days later?"
+      }
+    ]
+  }
+}

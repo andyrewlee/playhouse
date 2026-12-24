@@ -1,0 +1,141 @@
+{
+  "id": "g2-w02-l02",
+  "order": 2,
+  "title": "Asking questions to clear things up and learn more",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["SL.2.1.c", "SL.2.3"],
+  "objective": "Your child asks for clarification and further explanation when something in a talk or a text is confusing, such as 'What do you mean by knead?' Your child also asks and answers questions about what a speaker says, to clear up a point, to gather more information and to understand the topic more deeply.",
+  "objectiveChild": "I can ask questions when something is confusing, ask a speaker to tell me more, and answer questions about what a speaker said.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The Baker's Talk in this lesson, copied or printed",
+    "3 index cards for the question cards",
+    "A marker",
+    "An apron or a hat for playing the baker",
+    "A slice of bread or a bread roll",
+    "A small object to hide, such as a spoon"
+  ],
+  "vocabulary": [
+    {"word": "clarify", "meaning": "To make something clear, so it is not confusing anymore."},
+    {"word": "explanation", "meaning": "Words that tell how or why something happens."},
+    {"word": "speaker", "meaning": "The person who is talking to a group, like a guide, a teacher or a visitor."},
+    {"word": "knead", "meaning": "To press, fold and push dough with your hands."},
+    {"word": "yeast", "meaning": "Tiny living things that bakers put in dough to make it puff up."}
+  ],
+  "prerequisites": ["g2-w02-l01"],
+  "checks": [
+    {
+      "id": "g2-w02-l02-c1",
+      "prompt": "Say in a normal voice, as if it were clear: 'The baker let the dough proof in a warm spot, and then she shaped it.' Then wait and say nothing.",
+      "lookFor": "Your child asks for clarification about the confusing word, such as 'What does proof mean?', and then uses your answer (rest so it can puff up) to say what happened to the dough.",
+      "ifNotYet": "Play Fuzzy directions this week, and when reading together stop at a hard word and wait. Praise every clear-up question by name.",
+      "standards": ["SL.2.1.c"],
+      "milestone": "Asks for clarification without being prompted, and uses the answer."
+    },
+    {
+      "id": "g2-w02-l02-c2",
+      "prompt": "Be the speaker. Say only: 'Next month we are going on a special trip to see some animals.' Ask: 'What questions could you ask me?' Answer each one in a sentence. Then ask: 'Where are we going? What will we see?'",
+      "lookFor": "At least three questions: one that gathers more information (Where? When? Who?), and one that goes deeper (Why? How?). Then your child answers your questions correctly from what you said.",
+      "ifNotYet": "Lay out the three question cards and ask one kind at a time: 'Ask me a find-out-more question.' Do the Interview a family member activity this week.",
+      "standards": ["SL.2.3"],
+      "milestone": "Asks a speaker questions of more than one kind, and answers questions about what the speaker said."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-w02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Asking questions to clear things up and learn more",
+        "instructions_parent": "Read The Baker's Talk aloud again first from your guide; your child listens without the text. Read each item aloud and let your child answer out loud. For item 8 you can swap in any word your child may not know.",
+        "items": [
+          {"type": "oral", "text": "Say the three kinds of questions."},
+          {"type": "oral", "text": "I say, \"The baker kneads the dough.\" Ask me a clear-up question."},
+          {"type": "oral", "text": "I say, \"The baker makes bread every morning.\" Ask me a find-out-more question."},
+          {"type": "oral", "text": "I say, \"The dough rises in a warm place.\" Ask me a go-deeper question."},
+          {"type": "oral", "text": "What makes the dough get bigger?"},
+          {"type": "oral", "text": "Why are there little holes in a slice of bread?"},
+          {"type": "oral", "text": "I say, \"Auntie Wanjiru is coming on the 4 o'clock train with a surprise for you.\" Ask me two questions to find out more, then tell me what you found out."},
+          {"type": "oral", "text": "Coach Haruto tells the team, \"Bring your shin guards to the scrimmage.\" What do you ask?"},
+          {"type": "oral", "text": "Be the speaker: tell me how you make your favorite snack. I'll ask you questions, and you answer them."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Play after The Baker's Talk. Your child picks questions that clear up confusion, find out more and go deeper, and answers questions about what the baker said.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Good listeners ask questions to clear things up, to find out more and to go deeper.",
+        "show": {"text": "Clear it up. Find out more. Go deeper."}
+      },
+      {
+        "type": "choose",
+        "say": "The baker says, 'Now we knead the dough.' You don't know what knead means. What can you ask?",
+        "options": [{"text": "Can I have a snack?"}, {"text": "What does knead mean?"}, {"text": "I don't ask. I just nod."}],
+        "answer": 1,
+        "hints": [
+          "You need to clear up one word. Which question is about that word?",
+          "Look for the question that says 'What does it mean?'"
+        ],
+        "praise": "Yes. Asking what a word means clears it up."
+      },
+      {
+        "type": "sort",
+        "say": "Sort the questions. Does it clear something up, or find out more?",
+        "bins": [{"text": "Clears it up"}, {"text": "Finds out more"}],
+        "items": [
+          {"text": "What do you mean by rise?", "bin": 0},
+          {"text": "How long does the bread bake?", "bin": 1},
+          {"text": "Could you say that another way?", "bin": 0},
+          {"text": "What other kinds of bread do you make?", "bin": 1}
+        ],
+        "hints": [
+          "A clear-up question is about something you heard but didn't understand.",
+          "'What do you mean' and 'say it another way' are clear-up questions."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The baker says, 'Yeast makes tiny gas bubbles in the dough.' Which question goes deeper?",
+        "options": [{"text": "What color is your apron?"}, {"text": "Is it lunch time?"}, {"text": "How do the bubbles make the bread puff up?"}],
+        "answer": 2,
+        "hints": [
+          "A go-deeper question asks how or why something works.",
+          "Which question is about the bubbles?"
+        ],
+        "praise": "Great question. It asks how it works, so you understand more."
+      },
+      {
+        "type": "choose",
+        "say": "The baker says, 'Put the dough in a warm place for about an hour.' Your cousin asks, 'How long does the dough rest?' What do you answer?",
+        "options": [{"text": "About a minute."}, {"text": "About an hour."}, {"text": "About a week."}],
+        "answer": 1,
+        "hints": [
+          "Think back to what the baker said about the warm place.",
+          "The baker said longer than a minute, but much shorter than a week."
+        ],
+        "praise": "Right. You listened and answered from what the speaker said."
+      },
+      {
+        "type": "choose",
+        "say": "Your friend says, 'Meet me by the big thing at the park.' What is the best question to ask?",
+        "options": [{"text": "Which big thing do you mean?"}, {"text": "Do you like ice cream?"}, {"text": "Okay, see you there!"}],
+        "answer": 0,
+        "hints": [
+          "Is anything your friend said confusing?",
+          "The park has lots of big things. Which question asks which one?"
+        ],
+        "praise": "Yes. Now you know where to meet."
+      },
+      {
+        "type": "done",
+        "say": "You asked great questions and answered from what the speaker said!",
+        "offscreen": "Ask a grown-up about their work: one clear-up question, one find-out-more question and one why question."
+      }
+    ]
+  }
+}

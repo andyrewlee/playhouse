@@ -1,0 +1,130 @@
+{
+  "id": "k1-u07-l2",
+  "order": 2,
+  "title": "Letter Hunt",
+  "strand": "literacy",
+  "domain": "letters",
+  "week": 26,
+  "standards": ["RF.K.1.b", "RF.K.1.d"],
+  "skills": ["abc-letter-names-upper", "print-meaning"],
+  "foundations": ["P-LIT 3", "P-LIT 2"],
+  "objective": "Finds letters your child knows on signs, boxes and books.",
+  "objectiveChild": "Letters are hiding on boxes and signs. Let's be letter detectives!",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "Letter cards (to print)",
+    "name cards (to print)",
+    "2 or 3 food boxes or plant labels with big print",
+    "a favorite picture book",
+    "a toilet-paper tube spyglass",
+    "feelings faces (to print)",
+    "music and pose cards (to print)",
+    "crayons"
+  ],
+  "manipulatives": ["letter-cards", "name-cards", "pose-cards", "feelings-faces"],
+  "vocabulary": ["letter", "hunt", "sign", "label", "same", "find"],
+  "review": ["k1-u03-l2", "k1-u04-l2", "k1-u05-l2", "k1-u06-l2"],
+  "prerequisites": ["k1-u03-l2", "k1-u04-l2", "k1-u05-l2", "k1-u06-l2"],
+  "checks": [
+    {
+      "id": "k1-u07-l2-check",
+      "prompt": "Run it during play on a review day. Give your child a box and one card at a time: their first initial, then another K1 letter. Say: \"Can you find this letter on the box?\"",
+      "lookFor": "your child finds both letters on their own, without your finger leading.",
+      "ifNotYet": "Not yet looks like: your child points at random or needs you to show them. Hunt only their first initial, card beside the print, for a week. Keep the letters in review on the schedule (1, 3, 7, then 14 days).",
+      "standards": ["RF.K.1.b", "RF.K.1.d"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u07-l2.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Letter Detective in the Garden",
+        "skill_ids": ["abc-letter-names-upper", "print-meaning"],
+        "instruction_for_parent": "Show your child the matching letter card for each row. Say the letter, its sound and keyword. They color every letter that matches. No writing.",
+        "layout": "grid",
+        "items": [
+          {
+            "pictures": ["box"],
+            "letters": ["{{name_letters}}"],
+            "task": "color the letters from your child's name on the box"
+          },
+          {
+            "pictures": ["flower"],
+            "letters": ["S", "M", "S"],
+            "task": "color every S on the flower sign"
+          },
+          {"pictures": ["bucket"], "letters": ["A", "T", "I"], "task": "color the A on the bucket"},
+          {
+            "pictures": ["sun"],
+            "letters": ["P", "I", "P"],
+            "task": "color every P on the garden sign"
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. Today we hunt for letters they know. Hold up their name card first.",
+    "screens": [
+      {
+        "type": "choose",
+        "say": "S, {sound:s}, sun. Find S on the box.",
+        "hints": [
+          "Hmm, let's look again.",
+          "Look at the card. Which one looks the same?",
+          "This one is S. Same as the card. Tap S."
+        ],
+        "praise": "You matched S to the card.",
+        "parentCard": "Ask: How did you know it was S?",
+        "options": [{"letter": "S"}, {"letter": "T"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "M, {sound:m}, moon. Find M.",
+        "hints": [
+          "Hmm, let's look again.",
+          "M has two tall mountains. Which one?",
+          "This one is M. Tap M."
+        ],
+        "praise": "You found M. Two tall lines and a V.",
+        "parentCard": "Find an M on a real box next.",
+        "options": [{"letter": "I"}, {"letter": "M"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Find your letter on the sign.",
+        "hints": [
+          "Hmm, let's look again.",
+          "Look at your name card. Which one matches?",
+          "This is your letter. Tap it."
+        ],
+        "praise": "You found your very own letter.",
+        "parentCard": "Say: That letter starts {{child_name}}!",
+        "options": [{"picture": "letter-first-initial"}, {"letter": "P"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Which part has the letters?",
+        "hints": [
+          "Hmm, let's look again.",
+          "Letters make words. Which part has letters?",
+          "Here are the letters. They tell us words. Tap them."
+        ],
+        "praise": "You found the letters. Letters tell us words.",
+        "parentCard": "Read the sign to your child, pointing to each word.",
+        "options": [{"picture": "sign-letters"}, {"picture": "flower"}],
+        "answer": 0
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's hunt for letters at home.",
+        "offscreen": "House letter hunt"
+      }
+    ]
+  }
+}

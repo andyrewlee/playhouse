@@ -1,0 +1,120 @@
+{
+  "id": "g1-s01-l01",
+  "order": 1,
+  "title": "Shake makes sound",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["1-PS4-1"],
+  "objective": "Your child feels, sees and stops the shaking in a throat, a rubber band and a ringing pot lid. They explain that something has to vibrate to make a sound, and that when the shaking stops, the sound stops.",
+  "objectiveChild": "I can find what is shaking when I hear a sound.",
+  "durationMin": 20,
+  "sessions": 3,
+  "materials": [
+    "A metal pot lid with a knob",
+    "A wooden spoon",
+    "3 rubber bands of different widths",
+    "An empty box or loaf pan with no lid",
+    "A ruler",
+    "A comb",
+    "A drinking glass",
+    "10 dried beans",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "vibration", "meaning": "A very fast shake, back and forth." },
+    { "word": "sound", "meaning": "What you hear when a shaking thing makes the air shake too." },
+    { "word": "pluck", "meaning": "To pull a string a little and let it go." },
+    { "word": "cricket", "meaning": "A small jumping bug that sings with its wings." }
+  ],
+  "prerequisites": ["k3-s01-l01"],
+  "checks": [
+    {
+      "id": "g1-s01-l01-c1",
+      "prompt": "Hold a pot lid by the knob and tap it. While it rings, say: 'What is making that sound? Now make it stop with your hand. Why did that work?'",
+      "lookFor": "The lid is shaking. Holding it stops the shaking, so the sound stops.",
+      "ifNotYet": "Use a rubber band on a box, where the shaking is easy to see. Pluck it, look, touch it, and say what happened. Try the lid again in a few days.",
+      "standards": ["1-PS4-1"],
+      "milestone": "Says that a shaking thing makes sound and shows how to stop it."
+    },
+    {
+      "id": "g1-s01-l01-c2",
+      "prompt": "Say: 'Make any sound you like. Show me what is shaking, and tell me how you know.'",
+      "lookFor": "Makes a sound and names the part that shakes, with a reason such as 'I can feel it' or 'it looks fuzzy'.",
+      "ifNotYet": "Hum together with your fingers on your throats, then stop together. Ask 'What did your fingers feel?' and try one new sound a day.",
+      "standards": ["1-PS4-1"],
+      "milestone": "Says that a shaking thing makes sound and shows how to stop it."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-s01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Shake makes sound",
+        "instructions_parent": "Read each question aloud. Your child may write a word or two, draw, or tell you while you write. In 3 and 6, listen for a reason.",
+        "items": [
+          { "type": "oral", "text": "What is a vibration? Show it with your hand, then tell it." },
+          { "type": "choice", "text": "Nora hums. Which part of her is shaking?", "choices": ["her throat", "her hair", "her feet"] },
+          { "type": "problem", "text": "A drum is making a loud boom. Ben lays his hand flat on it. What happens to the sound? Why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a guitar string that is making a sound. Then draw one that is silent.", "answer": "space", "space": 1.4 },
+          { "type": "problem", "text": "What part of a cricket shakes to make its chirp?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Mia hits a bell. She takes the stick away, but the bell still rings. What is making the sound now?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "You have a box, a rubber band and a spoon. Tell two ways you could make a sound. What will shake each time?", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Every sound starts with something that shakes. Let's find the shaking!", "show": [{ "picture": "drum" }, { "picture": "guitar" }, { "picture": "bell" }] },
+      {
+        "type": "choose",
+        "say": "A guitar string is making a sound. What is the string doing?",
+        "options": [{ "text": "resting" }, { "text": "shaking" }, { "text": "melting" }],
+        "answer": 1,
+        "hints": ["What does a string look like just after you pluck it?", "It looks fuzzy because it goes back and forth very fast."]
+      },
+      {
+        "type": "choose",
+        "say": "A bell is ringing. You hold it tight with your hand. What happens?",
+        "options": [{ "text": "It gets quiet." }, { "text": "It gets louder." }, { "text": "It rings the same." }],
+        "answer": 0,
+        "hints": ["Can the bell still shake if you hold it tight?", "No shaking means no sound."]
+      },
+      {
+        "type": "choose",
+        "say": "You hum with your lips shut. Where can you feel the shaking best?",
+        "options": [{ "text": "in my knee" }, { "text": "in my hair" }, { "text": "in my throat" }],
+        "answer": 2,
+        "hints": ["Try it! Hum, and feel with your fingers.", "It is a part of your neck."]
+      },
+      {
+        "type": "sort",
+        "say": "Is it shaking, or is it still?",
+        "bins": [{ "text": "Shaking" }, { "text": "Still" }],
+        "items": [
+          { "text": "a ringing bell", "bin": 0 },
+          { "text": "a silent drum", "bin": 1 },
+          { "text": "a humming fridge", "bin": 0 },
+          { "text": "a guitar in its case", "bin": 1 }
+        ],
+        "hints": ["Is it making a sound right now?", "If it makes a sound, some part of it is shaking."]
+      },
+      {
+        "type": "choose",
+        "say": "You tap a pot with a spoon and take the spoon away. The pot still rings. What makes the sound now?",
+        "options": [{ "text": "the spoon" }, { "text": "the pot" }, { "text": "nothing" }],
+        "answer": 1,
+        "hints": ["The spoon is gone. What is left?", "Something is still shaking. Which thing could you grab to stop the sound?"]
+      },
+      {
+        "type": "choose",
+        "say": "How does a cricket make its chirp?",
+        "options": [{ "text": "It sings with its mouth." }, { "text": "It stamps its feet." }, { "text": "It rubs its wings." }],
+        "answer": 2,
+        "hints": ["Think of a nail on a comb. Which parts of a cricket could rub like that?", "It uses the same parts that a bird flaps."]
+      },
+      { "type": "done", "say": "You can find the shake in any sound!", "offscreen": "Find something at home that hums. Put your hand on it. Can you feel it shake?" }
+    ]
+  }
+}

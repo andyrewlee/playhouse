@@ -1,0 +1,169 @@
+{
+  "id": "k2-u01-l08",
+  "order": 8,
+  "title": "Sort It, Count It",
+  "strand": "math",
+  "domain": "measurement-data",
+  "standards": ["K.MD.B.3", "PK.CS", "K.CC.C.6", "L.K.5.a"],
+  "skills": ["md-sort-classify", "cc-how-many", "cc-compare-groups"],
+  "foundations": ["ELOF P-LC 7", "CA PLF Algebra and Functions 1.1"],
+  "objective": "I can sort things into groups and count how many are in each group.",
+  "objectiveChild": "I can sort things into groups and count how many are in each group.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "a basket with a mix of 4 socks and 3 mittens (or other clothes)",
+    "10 to 12 toys of 2 kinds (cars and animals)",
+    "12 blocks or buttons in 3 colors",
+    "the 2-circle and 3-circle sort mats or yarn loops",
+    "picture counters",
+    "clean laundry or family shoes for Day 2"
+  ],
+  "manipulatives": ["sort-mats", "counters", "dot-cards"],
+  "vocabulary": [
+    "sort, group",
+    "the same, alike, different",
+    "rule",
+    "more, fewer, most",
+    "how many in each group"
+  ],
+  "review": ["k2-u01-l05", "k2-u01-l06", "k2-u01-l07"],
+  "checks": [
+    {
+      "id": "k2-u01-l08-check",
+      "prompt": "During clean-up or play, pour out 10 to 12 mixed things. Say: \"Can you sort these? What's your rule?\" Then: \"How many are in this group? And this one?\" \"Which group has more?\"",
+      "lookFor": "sorts by one rule without mixing, says the rule, counts each group correctly (up to 10), and tells which has more; on 2 different days.",
+      "ifNotYet": "Almost: sorts correctly but can't yet say the rule, or counts each group with help, or needs to line up groups to tell which has more.\nNot yet: mixes rules, or puts things in groups without a reason. Keep sorting with very different things and give the rule.",
+      "standards": ["K.MD.B.3", "K.CC.C.6"],
+      "ifEasy": "Three groups and switching rules. Sort by color, then mix and sort by size, then by kind.",
+      "milestone": "Sorts up to 12 objects into 2 or 3 groups by one rule, says the rule, counts each group (up to 10) and tells which group has more, on 2 different days, in 2 formats (toys on the sort mat, and the Day 2 laundry or shoe sort)."
+    }
+  ],
+  "printablePdfs": ["printables/u01/k2-u01-l08.pdf"],
+  "printableSpec": {
+    "page_title": "Sort It, Count It",
+    "instructions_for_parent": "Read each line aloud. In part 1, your child counts each group (touch each picture). In part 3, an adult cuts out the pictures at the bottom; your child sorts them and glues them under the right picture, then counts each group. Say the sorting rule together: animals here, things that go there.",
+    "sections": [
+      {
+        "type": "compare_groups",
+        "prompt": "Count the socks. Count the mittens. Circle the group that has more.",
+        "left": {"picture": "sock", "count": 4},
+        "right": {"picture": "mitten", "count": 3},
+        "ask": "more"
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Three of these are food. Which one does not belong? Circle it.",
+        "pictures": ["apple", "banana", "car", "grapes"],
+        "answer": ["car"]
+      },
+      {
+        "type": "sort_mat",
+        "prompt": "Cut out the pictures. Glue animals under the dog and things that go under the car. How many in each group?",
+        "categories": ["dog", "car"],
+        "pictures": ["cat", "bus", "cow", "truck", "duck", "train", "pig"]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Sorting means putting things that are the same together. Let's sort!",
+        "show": {"picture": "sock"}
+      },
+      {
+        "type": "sort",
+        "say": "Socks go with the sock. Mittens go with the mitten.",
+        "bins": [{"picture": "sock"}, {"picture": "mitten"}],
+        "items": [
+          {"picture": "sock", "bin": 0},
+          {"picture": "mitten", "bin": 1},
+          {"picture": "sock", "bin": 0},
+          {"picture": "mitten", "bin": 1},
+          {"picture": "sock", "bin": 0}
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count the socks. How many socks?",
+        "picture": "sock",
+        "count": 3,
+        "arrangement": "line",
+        "options": [2, 3],
+        "answer": 3
+      },
+      {
+        "type": "count",
+        "say": "Count the mittens. How many mittens?",
+        "picture": "mitten",
+        "count": 2,
+        "arrangement": "line",
+        "options": [2, 3],
+        "answer": 2
+      },
+      {
+        "type": "choose",
+        "say": "Three socks, two mittens. Which group has more?",
+        "options": [{"picture": "sock"}, {"picture": "mitten"}],
+        "answer": 0
+      },
+      {
+        "type": "sort",
+        "say": "Animals to the dog. Things that go to the car.",
+        "bins": [{"picture": "dog"}, {"picture": "car"}],
+        "items": [
+          {"picture": "cat", "bin": 0},
+          {"picture": "bus", "bin": 1},
+          {"picture": "cow", "bin": 0},
+          {"picture": "truck", "bin": 1},
+          {"picture": "duck", "bin": 0},
+          {"picture": "train", "bin": 1}
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one does not belong?",
+        "options": [
+          {"picture": "apple"},
+          {"picture": "banana"},
+          {"picture": "grapes"},
+          {"picture": "car"}
+        ],
+        "answer": 3
+      },
+      {
+        "type": "sort",
+        "say": "Red things to the apple. Yellow things to the banana.",
+        "bins": [{"picture": "apple"}, {"picture": "banana"}],
+        "items": [
+          {"picture": "strawberry", "bin": 0},
+          {"picture": "lemon", "bin": 1},
+          {"picture": "cherry", "bin": 0},
+          {"picture": "sun", "bin": 1}
+        ]
+      },
+      {
+        "type": "show",
+        "say": "Now sort real things at home with your grown-up, and count each group!",
+        "show": {"picture": "teddy bear"}
+      },
+      {
+        "type": "teach-robot",
+        "say": "Teach the robot: feet or hands?",
+        "groups": [{"picture": "foot", "text": "Feet"}, {"picture": "hand", "text": "Hands"}],
+        "examples": [
+          {"picture": "shoe", "group": 0, "looks": ["laces", "small"]},
+          {"picture": "glove", "group": 1, "looks": ["fingers", "warm"]},
+          {"picture": "boot", "group": 0, "looks": ["tall", "warm"]}
+        ],
+        "tests": [
+          {"picture": "sock", "group": 0, "looks": ["small", "soft"]},
+          {"picture": "mitten", "group": 1, "looks": ["warm", "soft", "small"]}
+        ]
+      },
+      {"type": "done", "say": "You sorted into groups and counted each group!"}
+    ]
+  }
+}

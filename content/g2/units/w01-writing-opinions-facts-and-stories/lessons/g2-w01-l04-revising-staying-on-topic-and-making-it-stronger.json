@@ -1,0 +1,152 @@
+{
+  "id": "g2-w01-l04",
+  "order": 4,
+  "title": "Revising: staying on topic and making it stronger",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.2.5", "W.2.3"],
+  "objective": "With your guidance and a reader's questions, your child revises a true story: keeps it focused on its topic, takes out what doesn't belong, adds actions, thoughts and feelings, and swaps weak words such as 'and then' for time words. Your child also learns the difference between revising (changing what the writing says) and editing (fixing how it is written).",
+  "objectiveChild": "I can listen to a reader's questions and make my story stronger by adding, taking out, moving and swapping.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "8 paper strips for the lake sentences and the four changes to sort",
+    "The two versions of The Snow Fort in this lesson, copied or printed in large type",
+    "Your child's true story from lesson 3",
+    "4 index cards",
+    "A marker",
+    "Sticky notes",
+    "A colored pencil for revising",
+    "Scissors",
+    "Tape",
+    "A blank sheet of paper"
+  ],
+  "vocabulary": [
+    {"word": "draft", "meaning": "A first try at a piece of writing. Writers expect to change it."},
+    {"word": "revise", "meaning": "To change what your writing says to make it better: add, take out, move or swap words and sentences."},
+    {"word": "edit", "meaning": "To fix how the writing looks and reads: capital letters, end marks and spelling."},
+    {"word": "focus", "meaning": "Staying on one topic so every sentence belongs."},
+    {"word": "suggestion", "meaning": "An idea someone gives you to make your work better. You get to decide whether to use it."}
+  ],
+  "prerequisites": ["g2-w01-l03"],
+  "checks": [
+    {
+      "id": "g2-w01-l04-c1",
+      "prompt": "Your child reads you the true story from lesson 3. Ask two questions, such as 'What were you thinking when that happened?' and 'What did it look like?' Say: 'Revise your story to answer one of my questions.'",
+      "lookFor": "Your child adds a sentence that answers a question, in a sensible place, with a colored pencil, a caret or a sticky note, and the story still stays on its one moment.",
+      "ifNotYet": "Ask one question at a time and let your child say the answer aloud. Write it on a sticky note together and decide where it goes. Try again the next day with a different question.",
+      "standards": ["W.2.5", "W.2.3"],
+      "milestone": "Adds a fitting detail that answers a reader's question, with only your questions as support."
+    },
+    {
+      "id": "g2-w01-l04-c2",
+      "prompt": "Read aloud: 'We went apple picking. And then I climbed a ladder. My cousin likes trucks. And then I picked a huge red apple. It was fun.' Ask: 'Which sentence is off the topic? What would you change to make this stronger?'",
+      "lookFor": "'My cousin likes trucks' comes out, 'And then' is swapped for time words, and the ending gets a thought or feeling instead of 'It was fun.'",
+      "ifNotYet": "Ask about each sentence: 'Is this about apple picking?' Then hand your child the time word list and ask 'Which word could replace And then?' Play Topic train and try again another day.",
+      "standards": ["W.2.5"],
+      "milestone": "Finds the off-topic sentence and makes two other revisions."
+    },
+    {
+      "id": "g2-w01-l04-c3",
+      "prompt": "Ask: 'Is adding a feeling revising or editing? Is fixing a capital letter revising or editing? How do you know?'",
+      "lookFor": "Adding a feeling is revising because it changes what the story says; fixing a capital is editing because it fixes how it is written.",
+      "ifNotYet": "Hold up two cards, Revising: change what it says, and Editing: fix how it is written. Sort five changes together and try again the next day.",
+      "standards": ["W.2.5"],
+      "milestone": "Sorts both and explains the difference."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-w01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Revising: staying on topic and making it stronger",
+        "instructions_parent": "Read each item aloud. Your child circles or writes an answer, revises the short draft on the lines, then reads their lesson 3 story to someone in the family and revises it on that page.",
+        "items": [
+          {"type": "choice", "text": "Noor adds a sentence about the thunder she heard. Revising or editing?", "choices": ["Revising", "Editing"]},
+          {"type": "choice", "text": "Felix fixes the spelling of \"stawberry\" to \"strawberry.\" Revising or editing?", "choices": ["Revising", "Editing"]},
+          {"type": "choice", "text": "Felix's story is about his soccer game. Which sentence is off the topic?", "choices": ["\"I kicked the ball into the net.\"", "\"My sister got new shoes.\"", "\"The crowd cheered.\""]},
+          {"type": "problem", "text": "Swap And then for a time word: \"And then we ate the cake.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Add a feeling after this sentence: \"The lights went out during the storm.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Grandma reads Ikaika's deer story and asks, \"Where were you when you saw the deer?\" Write a sentence that answers her question.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Revise the draft: \"We went to the park. And then I went on the swings. It was fun.\" Add a thought, swap And then, and write a better ending.", "answer": "lines", "lines": 4},
+          {"type": "oral", "text": "Read your lesson 3 story to someone in the family. Ask them for one question and one suggestion, then revise."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read both versions of The Snow Fort together before this game. Your child finds off-topic sentences, answers a reader's question and tells revising from editing.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Writers revise to make writing stronger. Add, take out, move or swap.",
+        "show": {"text": "Add   Take out   Move   Swap"}
+      },
+      {
+        "type": "choose",
+        "say": "This story is about building a snow fort. Which sentence is off the topic?",
+        "options": [{"text": "We rolled three giant snowballs."}, {"text": "My friend has a new puppy."}, {"text": "My brother dug a little door."}],
+        "answer": 1,
+        "hints": [
+          "Every sentence should be about the snow fort. Which one is about something else?",
+          "Is a puppy part of building a fort?"
+        ],
+        "praise": "Yes! The puppy is off the topic, so it comes out."
+      },
+      {
+        "type": "choose",
+        "say": "A reader asked: How did you feel when the fort was done? Which sentence answers the question?",
+        "options": [{"text": "I felt so proud that I wanted to show the whole street."}, {"text": "The snow was white."}, {"text": "We used a shovel."}],
+        "answer": 0,
+        "hints": [
+          "The reader wants to know about a feeling. Which sentence tells a feeling?",
+          "Look for the word felt."
+        ],
+        "praise": "Right. Adding that sentence answers the reader's question."
+      },
+      {
+        "type": "choose",
+        "say": "Swap out And then. Which revision tells the order best?",
+        "options": [{"text": "And then and then we made a door."}, {"text": "After that, my brother dug out a little door."}, {"text": "We made a door and then."}],
+        "answer": 1,
+        "hints": [
+          "A time word tells when something happened. Which choice starts with one?",
+          "Look for After that."
+        ],
+        "praise": "Yes. After that is a clear time word, and dug out a little door shows the action."
+      },
+      {
+        "type": "sort",
+        "say": "Sort the changes. Is it revising or editing?",
+        "bins": [{"text": "Revising"}, {"text": "Editing"}],
+        "items": [
+          {"text": "Add a sentence about how you felt.", "bin": 0},
+          {"text": "Take out a sentence that is off the topic.", "bin": 0},
+          {"text": "Put a capital letter on a name.", "bin": 1},
+          {"text": "Add a period at the end of a sentence.", "bin": 1}
+        ],
+        "hints": [
+          "Revising changes what the writing says. Editing fixes capitals, end marks and spelling.",
+          "Does this change the ideas, or only fix how the words look?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is a kind and helpful suggestion from a reader?",
+        "options": [{"text": "This is boring."}, {"text": "Write it all again."}, {"text": "I want to know what it looked like inside the fort. Maybe add that?"}],
+        "answer": 2,
+        "hints": [
+          "A helpful suggestion tells the writer exactly what to add or change. Which one does?",
+          "Which one is kind and asks about the fort?"
+        ],
+        "praise": "Yes. It is kind, and it tells the writer exactly what to add."
+      },
+      {
+        "type": "done",
+        "say": "You revised like a real writer!",
+        "offscreen": "Read a grown-up one sentence you wrote and ask them for one question. Add the answer."
+      }
+    ]
+  }
+}

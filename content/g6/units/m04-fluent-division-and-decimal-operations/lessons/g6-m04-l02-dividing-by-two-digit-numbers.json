@@ -1,0 +1,163 @@
+{
+  "id": "g6-m04-l02",
+  "order": 2,
+  "title": "Dividing by two-digit numbers",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.NS.B.2", "MP1"],
+  "objective": "Your child uses long division with two-digit divisors, such as 7,488 ÷ 24 = 312. They estimate each digit of the quotient by rounding the divisor, notice when a guess is too big (the product is more than what they have) or too small (what is left is not less than the divisor) and fix it, and decide what a remainder means in a story: round up, keep only the whole number, or report what is left.",
+  "objectiveChild": "I can divide by a two-digit number, fix a quotient digit that is too big or too small, and decide what the remainder means in a story.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Grid paper",
+    "A pencil",
+    "100 dried beans or pieces of dry pasta",
+    "A muffin tin or 8 small cups",
+    "A long strip of paper",
+    "Index cards",
+    "A marker",
+    "The sticky note of the four steps from the last lesson",
+    "A die",
+    "A timer"
+  ],
+  "vocabulary": [
+    {"word": "estimate", "meaning": "A close guess made with friendly numbers, such as 296 ÷ 50 to guess 296 ÷ 47."},
+    {"word": "multiple", "meaning": "What you get when you multiply a number by a whole number. 24, 48, 72 and 96 are multiples of 24."},
+    {"word": "interpret a remainder", "meaning": "Decide what the leftover means in a real problem: round up, leave it off, or give it as the answer."}
+  ],
+  "prerequisites": ["g6-m04-l01"],
+  "checks": [
+    {
+      "id": "g6-m04-l02-c1",
+      "prompt": "Say: 'Divide 5,712 ÷ 68. Tell me how you guessed each digit of the quotient.'",
+      "lookFor": "84. For 571 ÷ 68, your child thinks 571 ÷ 70 is about 8 and checks 68 × 8 = 544. Then 272 ÷ 68 = 4, because 68 × 4 = 272.",
+      "ifNotYet": "Write the multiples of 68 down the side (68, 136, 204, 272, 340 and so on) and let your child read each digit from the list. After a few days, have them round to 70 instead of using the list. Do one problem a day for a week, then ask again.",
+      "standards": ["6.NS.B.2"],
+      "milestone": "All checks right on one day, without a list of multiples."
+    },
+    {
+      "id": "g6-m04-l02-c2",
+      "prompt": "Say: '1,000 students are going on a trip. Each bus holds 48 students. How many buses do they need? Why isn't the answer 20?'",
+      "lookFor": "21 buses. 1,000 ÷ 48 = 20 remainder 40, and the 40 students left over still need a bus, so the quotient rounds up.",
+      "ifNotYet": "Act it out with smaller numbers: 10 toys, boxes that hold 4. Ask 'Can 2 toys stay out of a box?' Then return to the buses. Talk through one remainder story a day for a week, then ask again.",
+      "standards": ["6.NS.B.2", "MP1"],
+      "milestone": "All checks right on one day, without a list of multiples."
+    },
+    {
+      "id": "g6-m04-l02-c3",
+      "prompt": "Write 6,365 ÷ 19 = 35. Say: 'Ari wrote this. Without dividing, how can you tell it is wrong? Then find the right answer.'",
+      "lookFor": "6,365 ÷ 19 is close to 6,000 ÷ 20 = 300, so 35 is far too small (19 × 35 is only 665). The answer is 335.",
+      "ifNotYet": "Practice estimating with friendly numbers: round the divisor to a ten and the dividend to a number that divides easily. Have your child estimate before every division for a week, then ask again.",
+      "standards": ["6.NS.B.2"],
+      "milestone": "All checks right on one day, without a list of multiples."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m04-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Dividing by two-digit numbers",
+        "instructions_parent": "Your child estimates first, divides in the shared grid below each group of problems (one digit to a square, the problems side by side), writes the quotient in the box, and checks it by multiplying. For the stories, they also say what the remainder means.",
+        "items": [
+          {"type": "problem", "text": "936 ÷ 12", "answer": "box", "big": true, "box_width": 1.8},
+          {"type": "problem", "text": "1,488 ÷ 31", "answer": "box", "big": true, "box_width": 1.8},
+          {"type": "problem", "text": "4,592 ÷ 56", "answer": "box", "big": true, "box_width": 1.8, "visual": {"kind": "grid", "rows": 9, "cols": 36, "cell": 0.2, "label": "Work space for problems 1, 2 and 3"}},
+          {"type": "problem", "text": "Nadia's dog eats 45 grams of food a day. How many days does a 7,830-gram bag of dog food last?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "9,212 ÷ 49", "answer": "box", "big": true, "box_width": 1.8},
+          {"type": "problem", "text": "26,312 ÷ 26", "answer": "box", "big": true, "box_width": 1.8, "visual": {"kind": "grid", "rows": 12, "cols": 36, "cell": 0.2, "label": "Work space for problems 4, 5 and 6"}},
+          {"type": "problem", "text": "A copy shop has 5,000 sheets of paper. Each booklet uses 64 sheets. How many complete booklets can it make, and how many sheets are left?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "37,856 ÷ 32", "answer": "box", "big": true, "box_width": 1.8},
+          {"type": "problem", "text": "615 people are going to a game. Each van holds 14 people. How many vans do they need?", "answer": "lines", "lines": 1, "visual": {"kind": "grid", "rows": 10, "cols": 36, "cell": 0.2, "label": "Work space for problems 7, 8 and 9"}},
+          {"type": "problem", "text": "Oksana cuts 3,000 cm of ribbon into pieces 72 cm long for a craft fair. How many whole pieces are there, and how much ribbon is left over?", "answer": "lines", "lines": 1, "visual": {"kind": "grid", "rows": 7, "cols": 18, "cell": 0.2}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "To divide by 24, estimate each digit with a friendly number, then check it with a multiple of 24.", "show": [{"text": "7,488 ÷ 24"}, {"text": "24, 48, 72, 96, 120"}]},
+      {
+        "type": "equation",
+        "say": "Use long division. What is the quotient?",
+        "a": 7488,
+        "b": 24,
+        "op": "÷",
+        "options": [31, 312, 321],
+        "answer": 312,
+        "hints": [
+          "How many 24s fit in 74 hundreds? Think of 75 ÷ 25.",
+          "After the first digit, what is left? Bring down the next digit and divide again."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "To start 4,067 ÷ 83, you guess that 83 fits in 406 five times. But 5 × 83 = 415. What should you do?",
+        "options": [
+          {"text": "Try a bigger digit, because the guess is too small."},
+          {"text": "Keep the guess and subtract anyway."},
+          {"text": "Try a smaller digit, because 415 is more than 406."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Can you take 415 away from 406 and stay at zero or more?",
+          "If the product is more than what you have, did 83 fit that many times?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Use long division. Fix any guess that is too big or too small.",
+        "a": 4067,
+        "b": 83,
+        "op": "÷",
+        "options": [48, 49, 59],
+        "answer": 49,
+        "hints": [
+          "Round 83 to 80. About how many 80s fit in 406? Check that guess with 83.",
+          "After the first digit, bring down the 7. How many 83s fit in what you have now?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "1,000 students ride buses that hold 48 each. 1,000 ÷ 48 = 20 remainder 40. How many buses do they need?",
+        "options": [{"text": "21"}, {"text": "20"}, {"text": "40"}],
+        "answer": 0,
+        "hints": [
+          "If they take 20 buses, how many students are still waiting?",
+          "Can those students stay home? What do they need?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the stories. Does the quotient round up, or do you keep just the whole number?",
+        "bins": [{"text": "Round up"}, {"text": "Keep the whole number"}],
+        "items": [
+          {"text": "Vans for 615 people, 14 seats in each van", "bin": 0},
+          {"text": "Whole 72 cm pieces cut from 3,000 cm of ribbon", "bin": 1},
+          {"text": "Shelves to hold 390 books, 16 books on each shelf", "bin": 0},
+          {"text": "Full packs of 8 made from 100 pens", "bin": 1}
+        ],
+        "hints": [
+          "For each story, ask: does the leftover still need somewhere to go?",
+          "A piece of ribbon that is too short is not a whole piece. A person without a seat still needs a van. Which stories are like each?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ari says 6,365 ÷ 19 = 35. Which estimate shows that Ari is wrong?",
+        "options": [{"text": "6,000 ÷ 20 = 30"}, {"text": "6,000 ÷ 20 = 300"}, {"text": "60 ÷ 20 = 3"}],
+        "answer": 1,
+        "hints": [
+          "Round 19 to 20. Round 6,365 to a number that 20 divides easily.",
+          "What is 6 thousand ÷ 2 tens? Check it: is 20 × 30 close to 6,000?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You divided by two-digit numbers, fixed guesses that were too big or too small, and decided what remainders mean.",
+        "offscreen": "Find out how many minutes are in a week (10,080). Divide by 60 to find the hours, then by 24 to find the days, and check each answer by multiplying."
+      }
+    ]
+  }
+}

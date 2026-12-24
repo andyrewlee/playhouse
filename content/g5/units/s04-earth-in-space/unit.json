@@ -1,0 +1,90 @@
+{
+  "id": "g5-s04",
+  "number": 63,
+  "title": "Earth in space",
+  "theme": "Why does the sky change? Argue that gravity pulls toward the center of the Earth and that distance makes the sun look so bright, graph how shadows change through a day, and explain why each season has its own stars.",
+  "lessons": ["g5-s04-l01", "g5-s04-l02", "g5-s04-l03", "g5-s04-l04"],
+  "guide": [{"heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true}, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g5-s04-check-01",
+      "prompt": "Draw a circle for the Earth. Say: 'A scientist at the South Pole throws a snowball straight up. Draw her, and draw the snowball going up and coming back. Which way is it pulled, and how do you know?'",
+      "lookFor": "The scientist stands with her feet to the circle. The snowball goes away from the Earth and comes back to her, pulled toward the Earth's center, as things are everywhere.",
+      "ifNotYet": "Revisit g5-s04-l01. Stand one toothpick person in a new place on the orange each day and drop a pretend ball.",
+      "standards": ["5-PS2-1"],
+      "lessons": ["g5-s04-l01"]
+    },
+    {
+      "id": "g5-s04-check-02",
+      "prompt": "Say: 'Is the sun the brightest star there is? Why does it look that way? Give me evidence.'",
+      "lookFor": "No. It looks brightest because it's far closer than the others. Evidence such as matching flashlights that look different at different distances.",
+      "ifNotYet": "Revisit g5-s04-l02. Do the hallway test again with your child holding the far light.",
+      "standards": ["5-ESS1-1"],
+      "lessons": ["g5-s04-l02"]
+    },
+    {
+      "id": "g5-s04-check-03",
+      "prompt": "Say: 'A fence post has these shadows: 9:00, 40 inches; 11:00, 22; 1:00, 20; 3:00, 34. Graph them. About when was the shadow shortest? How do you know?'",
+      "lookFor": "A correct graph, with the lowest point between 11:00 and 1:00, a little nearer to 1:00 (about 12:15 is fine).",
+      "ifNotYet": "Revisit g5-s04-l03. Mark a shadow at the same three times on three days, and graph each day.",
+      "standards": ["5-ESS1-2"],
+      "lessons": ["g5-s04-l03"]
+    },
+    {
+      "id": "g5-s04-check-04",
+      "prompt": "Say: 'Your friend is worried because Orion has disappeared from the evening sky in June. What would you tell your friend?'",
+      "lookFor": "Orion is still there, but the Earth has moved around the sun, so Orion is now in the daytime sky. It'll be back in winter.",
+      "ifNotYet": "Revisit g5-s04-l04. Walk the year around the lamp and say what is hidden at each stop.",
+      "standards": ["5-ESS1-2"],
+      "lessons": ["g5-s04-l04"]
+    },
+    {
+      "id": "g5-s04-check-05",
+      "prompt": "Say: 'Gravity made the Earth round. Explain how. What does that tell you about which way gravity pulls?'",
+      "lookFor": "It pulled everything toward the center from all sides, and that makes a ball. It pulls toward the center.",
+      "ifNotYet": "Revisit g5-s04-l01. Press clay from all sides toward the middle again and talk about corners.",
+      "standards": ["5-PS2-1"],
+      "lessons": ["g5-s04-l01"]
+    },
+    {
+      "id": "g5-s04-check-06",
+      "prompt": "Say: 'Star R and Star S look equally bright. Star R is 10 times as far away. What can you say about Star R?'",
+      "lookFor": "Star R must give out much more light than Star S.",
+      "ifNotYet": "Revisit g5-s04-l02. Set a weak light close and a strong one far away until they look the same.",
+      "standards": ["5-ESS1-1"],
+      "lessons": ["g5-s04-l02"]
+    },
+    {
+      "id": "g5-s04-check-07",
+      "prompt": "Give your child the ball with the toothpick, and the lamp. Say: 'Make it sunrise for the toothpick, then noon, then midnight. How long does that take in real life, all the way around?'",
+      "lookFor": "Turns the ball and not the lamp. The toothpick comes into the light, faces it, and is on the dark side. 24 hours for one full turn.",
+      "ifNotYet": "Revisit g5-s04-l03. Let your child be the Earth, turning on the spot and calling out the time.",
+      "standards": ["5-ESS1-2"],
+      "lessons": ["g5-s04-l03"]
+    },
+    {
+      "id": "g5-s04-check-08",
+      "prompt": "Say: 'Pegasus is best seen in the evening from September to November. Where in the sky is it in the spring, and when can I see it in the evening again?'",
+      "lookFor": "It's in the daytime sky, in the sun's direction. Next fall.",
+      "ifNotYet": "Revisit g5-s04-l04. Play Star Tour and say both patterns, seen and hidden, at each stop.",
+      "standards": ["5-ESS1-2"],
+      "lessons": ["g5-s04-l04"]
+    },
+    {
+      "id": "g5-s04-check-m1",
+      "prompt": "Show the table: noon shadow of a 10 inch stick: June, 3 inches; September, 8; December, 20. Say: 'What pattern do you see? What would you predict for next June? And if I hang a weight on a string beside the stick, where does it point in June, and in December?'",
+      "lookFor": "The noon shadow is shortest in June and longest in December. Next June, about 3 inches again. The string points to the center of the Earth in every month.",
+      "ifNotYet": "Revisit g5-s04-l01 and g5-s04-l03. Measure one noon shadow a week with a string and weight beside it, and see what changes and what doesn't.",
+      "standards": ["5-ESS1-2", "5-PS2-1"],
+      "lessons": ["g5-s04-l01", "g5-s04-l03"]
+    },
+    {
+      "id": "g5-s04-check-m2",
+      "prompt": "Say: 'You live on a planet that goes around a star far from here. You look for our sun. What does it look like, and why? On your planet, some stars show only in one part of your year. What does that tell you about your planet?'",
+      "lookFor": "The sun is one small dot, because it's so far away. The planet must travel around its star, so its night side faces different stars at different times.",
+      "ifNotYet": "Revisit g5-s04-l02 and g5-s04-l04. Walk around the lamp, stop, and ask what our sun would be on that wall.",
+      "standards": ["5-ESS1-1", "5-ESS1-2"],
+      "lessons": ["g5-s04-l02", "g5-s04-l04"]
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "id": "g2-r02-l06",
+  "order": 6,
+  "title": "How a diagram helps explain a machine",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.2.7", "RI.2.3"],
+  "objective": "Your child explains how a labeled diagram of a flagpole pulley adds to and clarifies a text about how a pulley works: the labels name the parts, and the arrows show which way the rope and flag move. They also follow and explain the steps of a technical procedure for making a spool pulley, saying why each step comes where it does.",
+  "objectiveChild": "I can explain how a diagram helps me understand a text, and how the steps for making something connect.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The texts How a Pulley Works and Make a Spool Pulley in this lesson",
+    "The flagpole diagram in this lesson, drawn on a sheet of paper",
+    "An empty thread spool",
+    "A pencil",
+    "Two pieces of string, each about 3 feet long",
+    "A small paper cup",
+    "A few coins",
+    "A mug",
+    "A kitchen chair",
+    "A red crayon",
+    "A blue crayon",
+    "A few books or toy boxes with diagrams"
+  ],
+  "vocabulary": [
+    {"word": "diagram", "meaning": "A drawing with labels that shows the parts of something or how it works."},
+    {"word": "label", "meaning": "A word or two on a diagram that names a part, often with a line pointing to it."},
+    {"word": "pulley", "meaning": "A simple machine: a wheel with a groove that a rope moves over."},
+    {"word": "groove", "meaning": "A long, narrow dip that something fits into, like the track around a pulley wheel."},
+    {"word": "load", "meaning": "The thing a machine lifts or moves."}
+  ],
+  "prerequisites": ["g2-r02-l05", "g2-r02-l03"],
+  "checks": [
+    {
+      "id": "g2-r02-l06-c1",
+      "prompt": "Show the flagpole diagram. Ask: 'What does this diagram show you that helps you understand the words? Point to the parts as you tell me.'",
+      "lookFor": "Two or more of: the label shows the pulley is at the very top of the pole; the rope goes up one side, over the wheel and down the other side; the arrows show you pull down on one side and the flag moves up on the other. Your child points to labels and arrows.",
+      "ifNotYet": "Cover the diagram and read the second paragraph. Ask 'Can you picture where the rope goes?' Uncover it and trace the rope together with a finger. Then ask again.",
+      "standards": ["RI.2.7"],
+      "milestone": "Explains what a diagram adds to a text, pointing to labels and arrows."
+    },
+    {
+      "id": "g2-r02-l06-c2",
+      "prompt": "Ask: 'In Make a Spool Pulley, why do you push the pencil through the spool before you put the string over it? Why do you lay the string over the spool before you pull?'",
+      "lookFor": "The spool has to be on the pencil so it can turn like a pulley wheel; the string has to run over the spool so that pulling down on one end lifts the cup on the other. Your child explains how each step sets up the next.",
+      "ifNotYet": "Do the steps together slowly with the real spool. After each step, ask 'What does this step get ready for?'",
+      "standards": ["RI.2.3"],
+      "milestone": "Explains how the steps of a technical procedure connect."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-r02-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How a diagram helps explain a machine",
+        "instructions_parent": "Lay the flagpole diagram you drew on day 1 beside the page. Your child reads the third paragraph of How a Pulley Works aloud. Read each task aloud. Your child writes a few words on the line and draws their spool pulley diagram in the box at the end.",
+        "items": [
+          {"type": "passage", "part": "How a Pulley Works"},
+          {"type": "info", "title": "Make a Spool Pulley", "text": "You need: an empty thread spool, a pencil, a piece of string about 3 feet long, a small paper cup with a hole near the rim, a few coins and a grown-up.\n\n1. Push the pencil through the hole in the spool. Spin the spool to make sure it turns easily.\n2. Tie one end of the string through the hole in the cup.\n3. Ask a grown-up to hold the pencil by both ends, up high.\n4. Lay the string over the spool, so it rests between the spool's edges. The cup hangs down on one side.\n5. Put a few coins in the cup.\n6. Pull down on the free end of the string. Watch the cup go up!"},
+          {"type": "problem", "text": "What is a pulley?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Where is the pulley on a flagpole? Did you learn that from the words, the diagram, or both?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Trace the rope on the diagram with your finger and tell where it goes."},
+          {"type": "problem", "text": "What do the two arrows on the diagram show?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which label shows the load? What is the load on a flagpole?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Ravi says pulling a rope down is easier than lifting a flag up. Is Ravi right? What reason does the text give?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "In Make a Spool Pulley, what is step 1, and why does it come first?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Elena put the coins in first, and the cup spilled. Why should the string go over the spool before the coins go in?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Kalani pulls the string, but the cup won't go up. The string has slipped off the spool. Which step does Kalani need to do again?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Draw a diagram of your spool pulley with three labels and two arrows, and write a caption under it.", "answer": "space", "space": 2.0}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read How a Pulley Works with the flagpole diagram, and build the spool pulley if you can, before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A diagram is a drawing with labels. It can show the parts of a machine and how it moves, so the words are easier to understand.",
+        "show": {"text": "Diagram: labels name the parts. Arrows show the moves."}
+      },
+      {
+        "type": "choose",
+        "say": "In the flagpole diagram, where is the pulley?",
+        "options": [{"text": "At the bottom of the pole"}, {"text": "At the very top of the pole"}, {"text": "In the middle of the flag"}],
+        "answer": 1,
+        "hints": [
+          "Find the label that says pulley. Where does its line point?",
+          "The text says the pulley is fixed to the very... what part of the pole?"
+        ],
+        "praise": "Yes. The label shows the pulley at the very top, just like the text says."
+      },
+      {
+        "type": "choose",
+        "say": "In the diagram, one arrow points down on the side where you pull. Which way does the other arrow point, on the flag's side?",
+        "options": [{"text": "Up"}, {"text": "Down"}, {"text": "Sideways"}],
+        "answer": 0,
+        "hints": [
+          "You pull down on one side. Does the flag go up or down the pole?",
+          "The text says a pulley changes the direction of a pull. You pull down, and the load goes..."
+        ],
+        "praise": "Right. Pull down, and the flag goes up. The arrows show the direction."
+      },
+      {
+        "type": "choose",
+        "say": "What does the diagram help you understand better than the words alone?",
+        "options": [
+          {"text": "Why flags have stars"},
+          {"text": "How tall a flagpole is"},
+          {"text": "The path the rope takes over the wheel"}
+        ],
+        "answer": 2,
+        "hints": [
+          "The words say the rope goes up, over the wheel and back down. What does the drawing let you see?",
+          "Does the diagram show anything about stars, or about the pole's height in feet?"
+        ],
+        "praise": "Yes. Seeing the rope's path makes the words much clearer."
+      },
+      {
+        "type": "order",
+        "say": "Put the steps for making a spool pulley in order.",
+        "items": [
+          {"text": "Push the pencil through the spool."},
+          {"text": "Tie the string to the cup."},
+          {"text": "Lay the string over the spool."},
+          {"text": "Put the coins in the cup."},
+          {"text": "Pull down on the free end of the string."}
+        ],
+        "hints": [
+          "The spool has to be ready to turn first. What do you put through it?",
+          "You can't lift the cup until the string is tied to it and lying over the spool. What is the very last step?"
+        ],
+        "praise": "Yes. Each step gets things ready for the next one."
+      },
+      {
+        "type": "choose",
+        "say": "Why must the spool turn easily on the pencil?",
+        "options": [
+          {"text": "So the string can slide over it as the wheel turns"},
+          {"text": "So the coins stay dry"},
+          {"text": "So the cup looks nice"}
+        ],
+        "answer": 0,
+        "hints": [
+          "In the flagpole text, what does the wheel do when you pull the rope?",
+          "The wheel turns and the rope slides over it. What would happen if the spool were stuck?"
+        ],
+        "praise": "Right. The turning wheel lets the string slide, just like the flagpole."
+      },
+      {
+        "type": "choose",
+        "say": "Why is pulling down on a rope easier than lifting a load straight up?",
+        "options": [
+          {"text": "The rope is lighter than the flag."},
+          {"text": "You can use your body's weight to help."},
+          {"text": "The wheel pushes the flag by itself."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Find the sentence in the text that says pulling down is easier.",
+          "The text says it's easier because you can use something to help. What?"
+        ],
+        "praise": "Yes. The text gives the reason: your body's weight helps you pull down."
+      },
+      {
+        "type": "done",
+        "say": "You used a diagram and steps to understand how a pulley works!",
+        "offscreen": "Look for a pulley this week: on a flagpole, a set of blinds or a sailboat. Draw a diagram of it with labels."
+      }
+    ]
+  }
+}

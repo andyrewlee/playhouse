@@ -1,0 +1,117 @@
+{
+  "id": "g4-s01-l02",
+  "order": 2,
+  "title": "Energy on the move",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["4-PS3-2"],
+  "objective": "Your child observes energy moving by sound, light, heat and electric current at four small stations, and for each one says where it came from, how it traveled and what it changed.",
+  "objectiveChild": "I can track energy as it moves by sound, light, heat and electric current.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "A bowl, plastic wrap and a rubber band",
+    "A pinch of dry rice",
+    "A metal pot and a wooden spoon",
+    "One sheet of black paper and one of white",
+    "A mug and hot water from the tap",
+    "A metal spoon, a wooden spoon and a plastic spoon of about the same length",
+    "A battery flashlight that opens",
+    "Two ice cubes and two saucers",
+    "Tape, paper, a pencil and a coin"
+  ],
+  "vocabulary": [
+    { "word": "transfer", "meaning": "To move from one place or thing to another." },
+    { "word": "electric current", "meaning": "Moving electric charge. It carries energy around a complete loop." },
+    { "word": "heat", "meaning": "Energy moving from a warmer thing to a cooler thing." },
+    { "word": "absorb", "meaning": "To soak something up, as dark paper soaks up light." },
+    { "word": "duct", "meaning": "A tube or channel that air moves through in a building." }
+  ],
+  "prerequisites": ["g4-s01-l01"],
+  "checks": [
+    {
+      "id": "g4-s01-l02-c1",
+      "prompt": "Stretch plastic wrap over a bowl with a few grains of rice on top, and bang a pot nearby. Say: 'Where did the energy start? How did it travel? How do you know it arrived?'",
+      "lookFor": "It started with the shaking pot, traveled through the air as sound, and made the rice jump.",
+      "ifNotYet": "Do it again with a finger on the pot, so your child feels the shaking. Say 'from, by, to' together, then try it with a different noise tomorrow.",
+      "standards": ["4-PS3-2"],
+      "milestone": "Traces energy as it moves by sound, light, heat or electric current."
+    },
+    {
+      "id": "g4-s01-l02-c2",
+      "prompt": "Hand your child a flashlight. Say: 'Find two ways energy moves when I switch this on. Then tell me one way energy could reach a cold spoon.'",
+      "lookFor": "Current carries energy from the battery to the bulb, and light carries it from the bulb outward. A spoon warms when heat moves into it from something hotter, such as soup or a hand.",
+      "ifNotYet": "Take out a battery and trace the path with a finger, battery to bulb to wall. Then hold a spoon in a closed fist for a minute and ask which way the energy went.",
+      "standards": ["4-PS3-2"],
+      "milestone": "Traces energy as it moves by sound, light, heat or electric current."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-s01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Energy on the move",
+        "instructions_parent": "Your child works from memory. In 5, check which way each arrow points, and that both have labels. In 8, any three true ways count.",
+        "items": [
+          { "type": "problem", "text": "Name four ways that energy can move from one place to another.", "answer": "lines", "lines": 2 },
+          { "type": "choice", "text": "A drum is hit and a curtain near it trembles. What carried the energy to the curtain?", "choices": ["light", "sound", "electric current"] },
+          { "type": "choice", "text": "A metal spoon stands in hot soup. Which way does the energy move?", "choices": ["from the soup to the spoon", "from the spoon to the soup"] },
+          { "type": "problem", "text": "What carries the energy from a flashlight's battery to its bulb? What happens if the switch is open?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw the sun, a black car seat and a person who sits down on it. Use two arrows to show how the energy moves. Label each arrow.", "answer": "space", "space": 1.8 },
+          { "type": "problem", "text": "Luz puts ice in her juice and says, \"The cold went into the juice.\" What would you tell her?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "In the Dover Sun House, why were the panels black? Why did the house need salt as well as windows?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A phone rings in another room and its screen lights up. It is plugged in to charge. Find at least three ways energy is moving.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Energy can travel by sound, light, heat and electric current. Let's follow it.", "show": [{ "text": "sound" }, { "text": "light" }, { "text": "heat" }, { "text": "current" }] },
+      {
+        "type": "place",
+        "say": "How does the energy travel in each story? Put each one in its place.",
+        "items": [{ "text": "Thunder rattles a window" }, { "text": "The sun shines on a rock" }, { "text": "A mug warms your hands" }, { "text": "A battery runs a toy" }],
+        "spots": [{ "text": "electric current" }, { "text": "sound" }, { "text": "heat" }, { "text": "light" }],
+        "answer": [1, 3, 2, 0],
+        "hints": ["Do the one you are surest of first.", "Ask how the energy got there. Did you hear it, see it, feel it, or did it go through a wire?"]
+      },
+      {
+        "type": "choose",
+        "say": "You drop ice into warm lemonade. Which way does the energy move?",
+        "options": [{ "text": "Cold moves from the ice to the lemonade" }, { "text": "Energy moves from the lemonade to the ice" }, { "text": "Nothing moves" }],
+        "answer": 1,
+        "hints": ["What happens to the ice? What does it need for that?", "Energy goes from the warmer thing to the cooler thing."]
+      },
+      {
+        "type": "choose",
+        "say": "Which spoon handle gets warm soonest in hot soup?",
+        "options": [{ "text": "metal" }, { "text": "wood" }, { "text": "plastic" }],
+        "answer": 0,
+        "hints": ["Why do many pans have wooden or plastic handles?", "Energy passes along some things quickly. Which one would you not want to hold?"]
+      },
+      {
+        "type": "choose",
+        "say": "You open a flashlight's switch, and the bulb goes dark. Why?",
+        "options": [{ "text": "The battery is empty" }, { "text": "The bulb is broken" }, { "text": "The loop is broken, so no current flows" }],
+        "answer": 2,
+        "hints": ["Would it light again if you closed the switch?", "Current needs a complete path all the way around."]
+      },
+      {
+        "type": "choose",
+        "say": "Two shirts lie in the sun, one black and one white. Which gets warmer, and why?",
+        "options": [{ "text": "Black, because it soaks up more light" }, { "text": "White, because it is brighter" }, { "text": "The same, because it is the same sun" }],
+        "answer": 0,
+        "hints": ["Which color car seat is hottest in summer?", "White sends most of the light away. What does black do with it?"]
+      },
+      {
+        "type": "order",
+        "say": "A house is heated by the sun. Put the energy's trip in order.",
+        "items": [{ "text": "Light leaves the sun" }, { "text": "A black panel gets hot" }, { "text": "The panel warms the air" }, { "text": "A fan blows warm air into a room" }],
+        "hints": ["Where does all of this energy begin?", "The panel has to get hot before it can warm anything else."]
+      },
+      { "type": "done", "say": "You can follow energy wherever it goes!", "offscreen": "Pick something warm in your home. Trace its energy back as many steps as you can." }
+    ]
+  }
+}

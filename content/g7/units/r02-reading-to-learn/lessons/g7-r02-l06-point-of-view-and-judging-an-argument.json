@@ -1,0 +1,176 @@
+{
+  "id": "g7-r02-l06",
+  "order": 6,
+  "title": "Point of view and judging an argument",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.7.6", "RI.7.8"],
+  "objective": "Your child determines the point of view and purpose of a retired science teacher writing an opinion piece about light pollution, and analyzes how she sets her position apart from the positions of others. They trace her argument claim by claim and evaluate whether the reasoning is sound and the evidence is relevant and sufficient to support each claim.",
+  "objectiveChild": "I can explain an author's point of view and purpose, show how the author sets their position apart from others, and judge whether an argument's evidence is relevant and enough.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The opinion piece Let the Night Be Dark Again, printed in large type",
+    "A flashlight",
+    "A paper cup with its bottom cut out",
+    "Masking tape or string",
+    "Sticky notes",
+    "Index cards",
+    "A red pencil",
+    "A pencil",
+    "A coat hanger",
+    "Two paper cups",
+    "Two clothespins",
+    "Coins",
+    "A timer"
+  ],
+  "vocabulary": [
+    {"word": "point of view", "meaning": "Where an author stands on a topic: who they are and what they care about."},
+    {"word": "purpose", "meaning": "Why an author writes, such as to inform or to persuade readers to do something."},
+    {"word": "counterargument", "meaning": "A view that disagrees with the author's, which a good arguer names and answers."},
+    {"word": "relevant", "meaning": "Connected to the exact point being made. Relevant evidence proves this claim, not something nearby."},
+    {"word": "sufficient", "meaning": "Enough. Sufficient evidence is enough to make a claim convincing."},
+    {"word": "sound reasoning", "meaning": "Thinking that makes sense, where each step really follows from the one before."}
+  ],
+  "prerequisites": ["g7-r02-l05", "g6-r02-l06"],
+  "checks": [
+    {
+      "id": "g7-r02-l06-c1",
+      "prompt": "Ask: 'What is Ruth Okafor's point of view and purpose, and how does she set her position apart from other people's positions?'",
+      "lookFor": "Point of view: a retired science teacher and stargazer who grew up seeing the Milky Way in Millbrook. Purpose: to persuade the council and residents to choose fully shielded, dimmable LED lights. She names people who want the brightest lights and stargazers who want lights switched off, writes \"I disagree with both\" and argues for \"smarter light,\" not darkness, and answers neighbors worried about safety.",
+      "ifNotYet": "Reread the line under the title and the sentence that begins 'I urge.' Then reread the second paragraph and ask 'Who are the two groups? What does she want instead?'",
+      "standards": ["RI.7.6"],
+      "milestone": "Determines an author's point of view and purpose and analyzes how the author distinguishes their position from others'."
+    },
+    {
+      "id": "g7-r02-l06-c2",
+      "prompt": "Ask: 'Trace the argument. What is the claim, what are the reasons, and is the evidence for each reason relevant and sufficient?'",
+      "lookFor": "Claim: choose shielded, dimmable LED lights. Reason 1 (money): the town energy report, relevant and fairly strong. Reason 2 (wildlife): the bird statistic is about crashing into buildings, so only partly relevant and not sufficient. Reason 3 (night sky): the 80 percent study is relevant and strong; the pyramids are not relevant.",
+      "ifNotYet": "Fill in the argument map together, then for each card ask 'Is this about Millbrook's streetlights? Is there enough of it?'",
+      "standards": ["RI.7.8"],
+      "milestone": "Traces an argument and judges whether its evidence is relevant and sufficient."
+    },
+    {
+      "id": "g7-r02-l06-c3",
+      "prompt": "Ask: 'Is her reasoning about safety sound? Which claim there is not supported?'",
+      "lookFor": "The point that shielded lights aim light at the ground is reasonable, but \"Brighter lights do nothing to stop crime\" is a sweeping claim supported only by her own feeling of safety over forty years, which is not sufficient evidence.",
+      "ifNotYet": "Ask 'How many people's experience is in that paragraph? Could someone else feel differently? What evidence would prove the claim?'",
+      "standards": ["RI.7.8"],
+      "milestone": "Judges whether reasoning is sound and identifies claims without sufficient support."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-r02-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Point of view and judging an argument",
+        "instructions_parent": "Reread the piece, with your child reading it aloud. Then read each question aloud and let your child answer in writing.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Who is the author? Name two details that show her point of view.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "What is her purpose? Quote the sentence that states what she wants the council to do.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What two other positions does she describe, and how does she set her position apart from both?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "What is her claim? List her three reasons.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What evidence supports her first reason? Is it relevant and sufficient? Explain.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Gabriela's bird club wants to quote the bird statistic on a flyer about streetlights. Does it prove that streetlights harm birds? Why or why not?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Which piece of evidence in the paragraph about the night sky (the one that begins 'My third reason') is strongest, and which is not relevant? Explain.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "How does she answer neighbors who worry about safety? Which part of her answer is reasoning, and which part is weak? Why?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Rashid shares the piece online with the caption \"Finally, proof that bright lights don't stop crime!\" Is that proven? Find two sentences in the piece that sound convincing but are not supported at all.", "answer": "lines", "lines": 3},
+          {"type": "write", "text": "Write a paragraph to the Millbrook town council judging the whole argument: name its strongest part and its weakest part, and suggest one piece of evidence that would make the weakest part stronger.", "lines": 6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Let the Night Be Dark Again together before this game. Your child names the author's purpose, finds how she sets her position apart, sorts evidence into relevant and not relevant and judges which claims lack sufficient support.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A true fact can still be the wrong evidence. Today you'll judge whether evidence fits the claim and whether there is enough of it.",
+        "show": {"text": "Relevant? Sufficient? Sound?"}
+      },
+      {
+        "type": "choose",
+        "say": "What is Ruth Okafor's main purpose in writing this piece?",
+        "options": [
+          {"text": "To explain how LED lights are made."},
+          {"text": "To persuade the council and residents to choose shielded, dimmable streetlights."},
+          {"text": "To tell the history of the Millbrook Astronomy Club."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Find the sentences that begin with I urge.",
+          "What does she want the council to vote for?"
+        ],
+        "praise": "Yes. She writes to persuade, and she says exactly what she wants."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence shows how she sets her position apart from both other groups?",
+        "options": [
+          {"text": "I am not asking for darkness. I am asking for smarter light."},
+          {"text": "The stars did not go anywhere."},
+          {"text": "That is money we could spend on our library and our parks."}
+        ],
+        "answer": 0,
+        "hints": [
+          "One group wants the brightest lights. The other wants lights off. Which sentence answers both?",
+          "Look in the second paragraph, right after I disagree with both."
+        ],
+        "praise": "Right. She places herself between the two other positions."
+      },
+      {
+        "type": "sort",
+        "say": "Is this evidence relevant to her argument about Millbrook's streetlights?",
+        "bins": [{"text": "Relevant"}, {"text": "Not relevant"}],
+        "items": [
+          {"text": "The town's energy report on savings from shielded lights", "bin": 0},
+          {"text": "Light pollution hides the Milky Way from nearly 80 percent of North Americans", "bin": 0},
+          {"text": "The ancient Egyptians lined up their pyramids with the stars", "bin": 1},
+          {"text": "Anyone who has seen the Milky Way will agree with me", "bin": 1}
+        ],
+        "hints": [
+          "For each one, ask: does this help prove that Millbrook should choose shielded, dimmable lights?",
+          "Is one of them a fact about the past that says nothing about lights? Is one of them not evidence at all?"
+        ],
+        "praise": "Nice judging. A true fact about pyramids still doesn't prove anything about streetlights."
+      },
+      {
+        "type": "choose",
+        "say": "Why is the bird statistic not sufficient to prove that Millbrook's streetlights harm birds?",
+        "options": [
+          {"text": "Because it is about birds in other countries."},
+          {"text": "Because it is about birds crashing into buildings, not about streetlights."},
+          {"text": "Because birds do not migrate at night."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Reread the last sentence of the second reason. What do the birds crash into?",
+          "Does the statistic say anything about streetlights at all?"
+        ],
+        "praise": "Exactly. The evidence is true but proves something a little different from the claim."
+      },
+      {
+        "type": "choose",
+        "say": "Which claim in the safety paragraph has the least support?",
+        "options": [
+          {"text": "Shielded lights aim their light at the ground."},
+          {"text": "Some neighbors worry that dimmer lights will make streets less safe."},
+          {"text": "Brighter lights do nothing to stop crime."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which choice is a fact about how the lights are built? Which just reports what neighbors think?",
+          "Which choice is a sweeping claim backed only by one person's feelings?"
+        ],
+        "praise": "Yes. A big claim needs more than one person's experience to support it."
+      },
+      {
+        "type": "done",
+        "say": "You judged an argument like a careful council member: who wrote it, what they want and whether the evidence holds up!",
+        "offscreen": "Find an ad at home. Tell your grown-up what it wants you to do, and whether its evidence really proves its claim."
+      }
+    ]
+  }
+}

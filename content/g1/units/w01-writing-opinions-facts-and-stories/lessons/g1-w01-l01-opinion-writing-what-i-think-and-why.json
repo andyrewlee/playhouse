@@ -1,0 +1,165 @@
+{
+  "id": "g1-w01-l01",
+  "order": 1,
+  "title": "Opinion writing: what I think and why",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.1.1"],
+  "objective": "Your child writes a short opinion piece that names a topic or a book, states an opinion, gives a reason for it and ends with a closing sentence. They also learn to tell an opinion, what someone thinks, from a fact.",
+  "objectiveChild": "I can write what I think about something, tell why, and end my writing.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "Two snacks your child likes",
+    "The model piece Rainy Days Are the Best in this lesson, copied or printed in large type",
+    "4 index cards",
+    "A marker",
+    "Lined paper",
+    "A pencil",
+    "Crayons",
+    "A fridge magnet or tape",
+    "A favorite picture book",
+    "2 sheets of paper",
+    "Small paper slips"
+  ],
+  "vocabulary": [
+    {"word": "opinion", "meaning": "What you think or feel about something. Other people might think something different."},
+    {"word": "reason", "meaning": "Why you think what you think. It often starts with because."},
+    {"word": "topic", "meaning": "What a piece of writing is about."},
+    {"word": "closing", "meaning": "The last sentence. It wraps up the writing so the reader knows it is the end."}
+  ],
+  "prerequisites": ["k3-r04-l03"],
+  "checks": [
+    {
+      "id": "g1-w01-l01-c1",
+      "prompt": "Say: 'Write an opinion piece about the best season. Tell what you think, tell why, and end it.'",
+      "lookFor": "A piece that names the season, says the opinion (I think summer is the best season), gives a reason that fits with because, and ends with a closing sentence.",
+      "ifNotYet": "Lay out the Topic, Opinion, Reason and Closing cards and let your child say each part out loud before writing it. Try again the next day with a new topic.",
+      "standards": ["W.1.1"],
+      "milestone": "Writes all four parts without help, and the reason fits the opinion."
+    },
+    {
+      "id": "g1-w01-l01-c2",
+      "prompt": "Hand your child a favorite book. Say: 'Write what you think about this book and why.'",
+      "lookFor": "The piece names the book, gives an opinion about it, gives a reason about the book (a part, a character or the pictures), and has a closing.",
+      "ifNotYet": "Talk about the book first: 'What did you like? Which part?' Write that part on a sticky note, and have your child use it as the reason.",
+      "standards": ["W.1.1"],
+      "milestone": "Names the book, states an opinion and gives a reason about the book, with a closing."
+    },
+    {
+      "id": "g1-w01-l01-c3",
+      "prompt": "Say three sentences and ask 'Fact or opinion?' after each: 'Cats have whiskers.' 'Cats are the cutest pets.' 'Pizza is the best lunch.'",
+      "lookFor": "Fact, opinion, opinion, and your child can say why: an opinion is what someone thinks, and someone else might think something different.",
+      "ifNotYet": "Ask 'Could someone else think something different?' after each sentence. If yes, it's an opinion. Play Opinion corners and try again another day.",
+      "standards": ["W.1.1"],
+      "milestone": "Sorts 3 of 3 sentences and explains one."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-w01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Opinion writing: what I think and why",
+        "instructions_parent": "Read each item aloud. Your child circles the answer, says the out-loud ones while you tick Done, and writes the opinion piece for 8 (help with spelling if they ask). Have their favorite picture book ready for 7 and 8.",
+        "items": [
+          {"type": "choice", "text": "Fact or opinion?\n\"Dogs have four legs.\"", "choices": ["Fact", "Opinion"]},
+          {"type": "choice", "text": "Fact or opinion?\n\"Dogs are the best pets.\"", "choices": ["Fact", "Opinion"]},
+          {"type": "choice", "text": "Fact or opinion?\n\"Summer is more fun than winter.\"", "choices": ["Fact", "Opinion"]},
+          {"type": "oral", "text": "Kenji wants apples in the lunch box this week. Finish Kenji's reason out loud: \"I think apples are a great snack because...\""},
+          {"type": "choice", "text": "Amara is writing a note to ask for a pet cat. Which reason fits? \"I think cats are great pets because...\"", "choices": ["(a) they purr and cuddle", "(b) the sky is blue"]},
+          {"type": "choice", "text": "Rafael is writing about recess for the class newsletter. Which is the better closing?", "choices": ["(a) \"That is why recess is my favorite part of the day!\"", "(b) \"I have a red bike.\""]},
+          {"type": "oral", "text": "Hold up your favorite book. Say its name, what you think of it, and one reason."},
+          {"type": "problem", "text": "Write an opinion piece about that book: name the book, tell your opinion, give a reason, and write a closing.", "answer": "lines", "lines": 5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read Rainy Days Are the Best together before this game. Your child finds opinions, reasons and closings.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "An opinion tells what you think. A reason tells why. A closing tells the reader you are done.",
+        "show": {"text": "I think ... because ..."}
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence tells an opinion?",
+        "options": [{"text": "Pizza has cheese on it."}, {"text": "Pizza comes in a box."}, {"text": "Pizza is the best lunch."}],
+        "answer": 2,
+        "hints": [
+          "An opinion is what someone thinks. Could someone think something different about this sentence?",
+          "Look for a word like best. Which sentence has it?"
+        ],
+        "praise": "Yes! Best tells what someone thinks. That is an opinion."
+      },
+      {
+        "type": "choose",
+        "say": "I think winter is the best season because... Which reason fits?",
+        "options": [{"text": "my shoes are blue."}, {"text": "I love sledding in the snow."}, {"text": "dogs can bark."}],
+        "answer": 1,
+        "hints": [
+          "A reason tells why winter is the best. Which one is about winter?",
+          "What can you do in winter that is fun?"
+        ],
+        "praise": "Right. Sledding is a reason about winter."
+      },
+      {
+        "type": "sort",
+        "say": "Sort the sentences. Opinion or fact?",
+        "bins": [{"text": "Opinion"}, {"text": "Fact"}],
+        "items": [
+          {"text": "Cats are the cutest pets.", "bin": 0},
+          {"text": "Cats have whiskers.", "bin": 1},
+          {"text": "Rainy days are the best.", "bin": 0},
+          {"text": "Rain falls from clouds.", "bin": 1}
+        ],
+        "hints": [
+          "Could someone think something different? Then it is an opinion.",
+          "Is it true for everyone, every time? Then it is a fact."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "I think the park is the best place to play. The slide is so fast! Which sentence makes a good closing?",
+        "options": [{"text": "That is why the park is my favorite place!"}, {"text": "The slide is fast."}, {"text": "I ate eggs."}],
+        "answer": 0,
+        "hints": [
+          "A closing wraps up the writing. Which one goes back to the opinion about the park?",
+          "Look for the words That is why."
+        ],
+        "praise": "Yes. That closing tells the reader the opinion one more time."
+      },
+      {
+        "type": "order",
+        "say": "Put the opinion piece in order: opinion, reason, closing.",
+        "items": [
+          {"text": "I think dogs are the best pets."},
+          {"text": "I like them because they play fetch."},
+          {"text": "That is why dogs are the best!"}
+        ],
+        "hints": [
+          "Which sentence tells what the writer thinks? That one goes first.",
+          "Which sentence starts with That is why? That one goes last."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence names a book and tells an opinion about it?",
+        "options": [{"text": "I think the bear book is so funny."}, {"text": "The book has 20 pages."}, {"text": "The book is on the shelf."}],
+        "answer": 0,
+        "hints": [
+          "Which sentence tells what someone thinks about the book?",
+          "Look for the words I think."
+        ],
+        "praise": "Right. It names the book and says it is funny. That is an opinion."
+      },
+      {
+        "type": "done",
+        "say": "You wrote opinions with reasons and closings!",
+        "offscreen": "Tell a grown-up your opinion about today's lunch, with a reason."
+      }
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "id": "g5-f01-l02",
+  "order": 2,
+  "title": "Greek and Latin roots in science and history words",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.5.3.a"],
+  "objective": "Your child learns sixteen roots that fill science and history books: ten from Greek (bio, geo, therm, hydr, chron, log, meter, micro, scope, photo) and six from Latin (ject, scrib or script, duc or duct, mit or miss, vert or vers, cred). Your child reads unfamiliar words built from one, two or three of these parts, such as thermometer, chronological, manuscript and incredible, by finding each part, reading it as a chunk and putting the word back together. Your child also learns the sound habits of Greek words: ch says /k/, ph says /f/, and y often works as a vowel.",
+  "objectiveChild": "I can find Greek and Latin roots in a long word and use them to read the whole word.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Index cards for root cards and word cards, about 40",
+    "Two colors of highlighter or crayon",
+    "Paper and a pencil",
+    "Scissors",
+    "A science or history book, or a children's encyclopedia",
+    "A large sheet of paper and markers"
+  ],
+  "vocabulary": [
+    {"word": "root", "meaning": "The main part of a word, which carries its meaning. Therm, meaning heat, is the root of thermometer."},
+    {"word": "Greek root", "meaning": "A root that came into English from ancient Greek, like bio (life) and geo (earth). Many science words are built from them."},
+    {"word": "Latin root", "meaning": "A root that came into English from Latin, the language of ancient Rome, like ject (throw) and script (write)."},
+    {"word": "combining form", "meaning": "A Greek part that joins with another part to build a word, often with an o between them, as in thermometer and biology."}
+  ],
+  "prerequisites": ["g5-f01-l01", "g4-f01-l02"],
+  "checks": [
+    {
+      "id": "g5-f01-l02-c1",
+      "prompt": "Write in a column: geology, hydrant, microscope, projector, describe, transmission, convert, incredible. 'Read each word. Then draw a box around each Greek or Latin root you see.'",
+      "lookFor": "All eight read correctly, with geo and log, hydr, micro and scope, ject, scrib, miss, vert and cred boxed. Your child reads each root as one chunk, not letter by letter.",
+      "ifNotYet": "Highlight the roots before reading, read each root alone, then read the whole word. Practice with two root families a day for about a week.",
+      "standards": ["RF.5.3.a"],
+      "milestone": "Secure: all eight read correctly and at least seven roots boxed without a hint."
+    },
+    {
+      "id": "g5-f01-l02-c2",
+      "prompt": "Write: 'The biologist put the thermometer in the water and wrote the readings in chronological order.' 'Read this sentence to me.'",
+      "lookFor": "Read smoothly, with biologist, thermometer and chronological read correctly the first time or after a quick self-correction. The ch in chronological is said /k/.",
+      "ifNotYet": "Write one sentence a day with two root words in it. Your child boxes the roots first, then reads the sentence twice. Do this for about a week.",
+      "standards": ["RF.5.3.a"],
+      "milestone": "Secure: all three long words read correctly in the sentence without a hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-f01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Greek and Latin roots in science and history words",
+        "instructions_parent": "Your child reads each word or sentence aloud and draws a box around every root from today's lesson, such as graph in biography. Tick Done when each long word is read right and every root is boxed.",
+        "items": [
+          {"type": "oral", "text": "thermos", "big": true},
+          {"type": "oral", "text": "eject", "big": true},
+          {"type": "oral", "text": "Nadia checks out a biography of a famous inventor."},
+          {"type": "oral", "text": "geography", "big": true},
+          {"type": "oral", "text": "The truck began to hydroplane on the wet highway, so Mr. Osei slowed down."},
+          {"type": "oral", "text": "Tomás reads the inscription on the old park bench."},
+          {"type": "oral", "text": "reversible", "big": true},
+          {"type": "oral", "text": "chronicle", "big": true},
+          {"type": "oral", "text": "microscopic", "big": true},
+          {"type": "oral", "text": "Ms. Haddad's class learns that leaves make food from sunlight by photosynthesis."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Many science words are built from Greek roots. Bio means life, and logy means study of. Put them together: biology, the study of life.", "show": [{"text": "bio"}, {"text": "logy"}]},
+      {
+        "type": "choose",
+        "say": "Which part of thermometer means heat?",
+        "options": [{"text": "o"}, {"text": "therm"}, {"text": "meter"}],
+        "answer": 1,
+        "hints": ["A thermometer measures how hot or cold something is. Which part means measure?", "Meter means measure, and o is the little joining letter. What is left?"]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the words by their Latin root.",
+        "bins": [{"text": "ject: throw"}, {"text": "scrib or script: write"}],
+        "items": [
+          {"text": "inject", "bin": 0},
+          {"text": "eject", "bin": 0},
+          {"text": "projector", "bin": 0},
+          {"text": "describe", "bin": 1},
+          {"text": "manuscript", "bin": 1},
+          {"text": "prescription", "bin": 1}
+        ],
+        "hints": ["Look inside each word for the letters j, e, c, t or s, c, r, i.", "Cover the prefix and the suffix. The root that is left tells you the bin."]
+      },
+      {
+        "type": "choose",
+        "say": "In chronological, the letters c and h make one sound together. Which sound?",
+        "options": [{"text": "/ch/ as in chin"}, {"text": "/sh/ as in ship"}, {"text": "/k/ as in kite"}],
+        "answer": 2,
+        "hints": ["Chron is a Greek root. Think of other Greek words with ch, like chorus or character.", "In chorus and character, how does the ch sound? Chron works the same way."]
+      },
+      {
+        "type": "order",
+        "say": "Build the word incredible. Put its parts in order.",
+        "items": [{"text": "in"}, {"text": "cred"}, {"text": "i"}, {"text": "ble"}],
+        "hints": ["Find the root first. Which part means believe?", "In is a prefix, so it goes at the front. The ending ble goes last."]
+      },
+      {
+        "type": "choose",
+        "say": "Which word is built on the root duct, meaning lead?",
+        "options": [{"text": "conductor"}, {"text": "construction"}, {"text": "contract"}],
+        "answer": 0,
+        "hints": ["Look for the letters d, u, c, t side by side.", "Two of the words have roots you learned last year: struct and tract. Which word is left?"]
+      },
+      {
+        "type": "choose",
+        "say": "Read hydrant. In the root hydr, what sound does the y make?",
+        "options": [{"text": "/y/, as in yes"}, {"text": "long e, as in see"}, {"text": "long i, as in kite"}],
+        "answer": 2,
+        "hints": ["In Greek words, y often works as a vowel, like an i.", "The syllable hy is open, with no consonant after the vowel. What does an open i say?"]
+      },
+      {
+        "type": "build-word",
+        "say": "Spell transmit. Spell the prefix, then the root.",
+        "word": "transmit",
+        "letters": ["t", "r", "a", "n", "s", "m", "i", "t", "e"],
+        "hints": ["The prefix is trans, meaning across.", "The root means send. You hear it in submit and mission."]
+      },
+      {
+        "type": "choose",
+        "say": "Read: The geologist used a microscope to look at tiny bits of rock. Geo means earth, and logy means study of. What does a geologist study?",
+        "options": [{"text": "living things"}, {"text": "the earth and its rocks"}, {"text": "the weather"}],
+        "answer": 1,
+        "hints": ["Find the root geo in geologist. What does it mean?", "The sentence also tells you what the geologist was looking at. Do the two clues agree?"]
+      },
+      {"type": "done", "say": "You can use Greek and Latin roots to read long science words! Now let's play away from the screen.", "offscreen": "Root hunt: open a science or history book and find three words with a root from today. Read each one and box its roots."}
+    ]
+  }
+}

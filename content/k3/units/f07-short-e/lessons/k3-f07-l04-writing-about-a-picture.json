@@ -1,0 +1,220 @@
+{
+  "id": "k3-f07-l04",
+  "order": 4,
+  "title": "Writing about a picture",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 21,
+  "standards": ["L.K.2.c", "L.K.2.d", "L.K.2.a"],
+  "objective": "Your child draws a picture, says a sentence about it, and writes the sentence themselves: a capital letter at the start, a capital I when they write about themselves, a letter for each sound they hear in each word (spelling by sound, so 'bs' or 'bus' for bus is fine), spaces between words, and a period at the end.",
+  "objectiveChild": "I can draw a picture and write a sentence about it by stretching the sounds.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "A family photo",
+    "Sticky notes",
+    "Primary writing paper (picture box on top, lines below)",
+    "Alphabet and sound chart",
+    "Two sentence strips",
+    "Crayons and a pencil",
+    "Sound boxes mat and buttons (for extra support)",
+    "Paper strips for Sneaky Sentences",
+    "10 buttons for points"
+  ],
+  "manipulatives": [
+    "k3-pr-writing-paper",
+    "k3-pr-sound-boxes",
+    "k3-pr-alphabet-chart",
+    "k3-pr-sentence-builder"
+  ],
+  "vocabulary": [
+    {"word": "sentence", "meaning": "A group of words that tells a whole idea."},
+    {
+      "word": "capital letter",
+      "meaning": "The big letter we use to start a sentence and to write I."
+    },
+    {"word": "period", "meaning": "The dot at the end of a sentence that says 'stop'."},
+    {"word": "stretch", "meaning": "Say a word slowly so you can hear every sound."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f07-l04-c1",
+      "prompt": "'What goes at the start of every sentence?'",
+      "lookFor": "A capital letter",
+      "ifNotYet": "Spend another day or two with a sentence starter ('I see a ___.') and the sound boxes before your child writes a whole sentence alone. Keep writing a little each day.",
+      "standards": ["L.K.2.c", "L.K.2.d", "L.K.2.a"],
+      "milestone": "4 of 4, judging spelling by sounds captured, not book spelling. 3 of 4 is fine if the missing piece is a period your child adds when asked to check."
+    },
+    {
+      "id": "k3-f07-l04-c2",
+      "prompt": "'What goes at the end of a telling sentence?'",
+      "lookFor": "A period (a dot)",
+      "ifNotYet": "Spend another day or two with a sentence starter ('I see a ___.') and the sound boxes before your child writes a whole sentence alone. Keep writing a little each day.",
+      "standards": ["L.K.2.c", "L.K.2.d", "L.K.2.a"],
+      "milestone": "4 of 4, judging spelling by sounds captured, not book spelling. 3 of 4 is fine if the missing piece is a period your child adds when asked to check."
+    },
+    {
+      "id": "k3-f07-l04-c3",
+      "prompt": "'Write the word pet.' (say it slowly once)",
+      "lookFor": "pet, with a letter for each of the three sounds. If your child writes 'pt', they missed the vowel: stretch it again together.",
+      "ifNotYet": "Spend another day or two with a sentence starter ('I see a ___.') and the sound boxes before your child writes a whole sentence alone. Keep writing a little each day.",
+      "standards": ["L.K.2.c", "L.K.2.d", "L.K.2.a"],
+      "milestone": "4 of 4, judging spelling by sounds captured, not book spelling. 3 of 4 is fine if the missing piece is a period your child adds when asked to check."
+    },
+    {
+      "id": "k3-f07-l04-c4",
+      "prompt": "'Write: I can hop.'",
+      "lookFor": "A capital I, letters for the sounds in can and hop, spaces, and a period",
+      "ifNotYet": "Spend another day or two with a sentence starter ('I see a ___.') and the sound boxes before your child writes a whole sentence alone. Keep writing a little each day.",
+      "standards": ["L.K.2.c", "L.K.2.d", "L.K.2.a"],
+      "milestone": "4 of 4, judging spelling by sounds captured, not book spelling. 3 of 4 is fine if the missing piece is a period your child adds when asked to check."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f07-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Write About It",
+        "instructions_parent": "Read each line to your child. For the sound boxes, say the picture's name slowly; they write one letter per box. For the trace row, they trace capital T, capital I and a period, and you remind them when we use each. For the drawing boxes, they draw first, say their sentence to you, then write it on the lines, stretching each word. Accept spelling by sound.",
+        "items": [
+          {"type": "word-boxes", "picture": "cat", "boxes": 3},
+          {"type": "word-boxes", "picture": "hen", "boxes": 3},
+          {
+            "type": "trace-write",
+            "glyphs": ["T", "I", ".", "I", "."],
+            "prompt": "Trace: a capital starts a sentence, I is always a capital, a period ends it."
+          },
+          {"type": "draw-box", "prompt": "Draw a pet. Write: I see a ___.", "lines": 1},
+          {
+            "type": "draw-box",
+            "prompt": "Draw anything you like. Write a sentence about it.",
+            "lines": 2
+          },
+          {
+            "type": "free-text",
+            "text": "Check it: Capital at the start? Spaces between words? Period at the end?"
+          }
+        ]
+      }
+    ],
+    "manipulatives": [
+      "k3-pr-writing-paper",
+      "k3-pr-sound-boxes",
+      "k3-pr-alphabet-chart",
+      "k3-pr-sentence-builder"
+    ]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Read the word. Then tap its picture.",
+        "word": "net",
+        "options": [{"picture": "nut"}, {"picture": "net"}, {"picture": "ten"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Then tap its picture.",
+        "word": "leg",
+        "options": [{"picture": "leg"}, {"picture": "log"}, {"picture": "egg"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Say the word slowly. Put a letter for each sound you hear. Make the word bed.",
+        "word": "bed",
+        "letters": ["b", "e", "d", "i"],
+        "hints": [
+          "Say bed slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of bed? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word sun.",
+        "word": "sun",
+        "letters": ["s", "u", "n", "a"],
+        "hints": [
+          "Say sun slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of sun? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "draw",
+        "say": "Draw a picture of something you like. Then tell a grown-up a sentence about it."
+      },
+      {
+        "type": "say-aloud",
+        "say": "Say your sentence about your picture out loud. Say one sentence about your picture. Then listen to it and count the words."
+      },
+      {
+        "type": "choose",
+        "say": "Tap the sentence with a capital first and a period last. Which one is right?",
+        "options": [
+          {"text": "the hen is red."},
+          {"text": "The hen is red."},
+          {"text": "The hen is red"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Look at the very first letter of each one. Is it a capital?",
+          "Now look at the very end. Is there a period?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is right?",
+        "options": [{"text": "I see a cat."}, {"text": "i see a cat."}, {"text": "I see a cat"}],
+        "answer": 0,
+        "hints": [
+          "Look at the very first letter of each one. Is it a capital?",
+          "Now look at the very end. Is there a period?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is right?",
+        "options": [{"text": "I can hop"}, {"text": "i can hop."}, {"text": "I can hop."}],
+        "answer": 2,
+        "hints": [
+          "Look at the very first letter of each one. Is it a capital?",
+          "Now look at the very end. Is there a period?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Quick check: say the word slowly. Put a letter for each sound you hear. Make the word pig.",
+        "word": "pig",
+        "letters": ["p", "i", "g", "e"],
+        "hints": [
+          "Say pig slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of pig? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word web.",
+        "word": "web",
+        "letters": ["w", "e", "b", "d", "o"],
+        "hints": [
+          "Say web slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of web? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Photo Captions: Your child picks a photo, tells you what is happening, and writes a short caption on a sticky note (I can see Mom., The dog is wet.). Stick it on the photo and read it to someone else in the family."
+      }
+    ]
+  }
+}

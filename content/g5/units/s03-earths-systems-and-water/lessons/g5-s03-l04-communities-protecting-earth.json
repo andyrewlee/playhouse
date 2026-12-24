@@ -1,0 +1,184 @@
+{
+  "id": "g5-s03-l04",
+  "order": 4,
+  "title": "Communities protecting Earth",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["5-ESS3-1"],
+  "objective": "Your child measures how much water a drip wastes, gathers information from two sources about their own community's water, and explains how people used science to bring a river back to life.",
+  "objectiveChild": "I can gather information from more than one source about how communities protect Earth.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "A faucet, a measuring cup marked in milliliters, and a clock",
+    "Food coloring",
+    "Two sources about your community's water",
+    "A calculator",
+    "Coins and paper for the game",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {
+      "word": "community",
+      "meaning": "A group of people who live in the same place or share something, such as a town or a tribe."
+    },
+    {
+      "word": "source",
+      "meaning": "Where a piece of information comes from: a person, a book, a website, a measurement."
+    },
+    { "word": "restore", "meaning": "To bring something back to good health." },
+    { "word": "dam", "meaning": "A wall built across a river." },
+    { "word": "hatchery", "meaning": "A place where fish are raised from eggs." }
+  ],
+  "prerequisites": ["g5-s03-l03"],
+  "checks": [
+    {
+      "id": "g5-s03-l04-c1",
+      "prompt": "Say: 'Tell me about one community that used science to protect its land, water or wildlife. What did they notice, measure, try and check?'",
+      "lookFor": "A true example, such as the Elwha River, with something under each of the four steps.",
+      "ifNotYet": "Write the four steps on cards. Read the river passage again and put one fact under each card.",
+      "standards": ["5-ESS3-1"],
+      "milestone": "Gathers and combines information about how communities protect Earth."
+    },
+    {
+      "id": "g5-s03-l04-c2",
+      "prompt": "Say: 'You want to know whether the creek near us is clean. Name two sources you would use. Why two?'",
+      "lookFor": "Two that don't depend on each other, such as state water tests and a person who studies or uses the creek, so that one can check the other.",
+      "ifNotYet": "Pick one small question about your town. Find two answers together, and ask of each one 'Who says so? How would they know?'",
+      "standards": ["5-ESS3-1"],
+      "milestone": "Gathers and combines information about how communities protect Earth."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-s03-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Communities protecting Earth",
+        "instructions_parent": "A calculator is fine for question 1. For 6 and 8, listen for reasons and for what they would want to check.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "A faucet drips 60 milliliters in 5 minutes. How much is that in an hour? In a day?",
+            "answer": "lines",
+            "lines": 2
+          },
+          { "type": "problem", "text": "Why should you use more than one source?", "answer": "lines", "lines": 2 },
+          {
+            "type": "problem",
+            "text": "How did the dams on the Elwha harm the salmon? Give two ways.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Who worked to bring the river back? Name at least two groups and something each one did.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Why do scientists still count fish in the Elwha every year?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "A sign says, \"Our lake is cleaner than ever!\" and the company that made the sign owns a factory on the lake. What would you want to check, and where would you look?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Draw a four-step cartoon of how a community could solve this problem: a beach is covered in plastic after every storm. Use notice, measure, try, check.",
+            "answer": "space",
+            "space": 2.6
+          },
+          {
+            "type": "problem",
+            "text": "A town could build a dam that makes clean electricity but blocks a river where fish lay their eggs. Give one reason for it and one against it. What would you want to know before you vote?",
+            "answer": "lines",
+            "lines": 4
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "All over the world, people notice a problem and work together on it. How do they do it?",
+        "show": [{"text": "notice"}, {"text": "measure"}, {"text": "try"}, {"text": "check"}]
+      },
+      {
+        "type": "order",
+        "say": "Put the four steps in order.",
+        "items": [
+          { "text": "notice a problem" },
+          { "text": "measure it" },
+          { "text": "try something" },
+          { "text": "check if it worked" }
+        ],
+        "hints": ["What has to happen before you can try to fix it?", "Checking comes last, and it means measuring again."]
+      },
+      {
+        "type": "choose",
+        "say": "A faucet drips 80 milliliters in 5 minutes. How much is that in an hour?",
+        "options": [{"text": "400 milliliters"}, {"text": "960 milliliters"}, {"text": "85 milliliters"}],
+        "answer": 1,
+        "hints": ["How many 5-minute pieces are in an hour?", "There are 12, so work out 12 times 80."]
+      },
+      {
+        "type": "choose",
+        "say": "How did the dams on the Elwha River hurt salmon?",
+        "options": [
+          { "text": "They made the river too fast" },
+          { "text": "They added too many salmon" },
+          { "text": "They blocked the way to where salmon lay eggs" }
+        ],
+        "answer": 2,
+        "hints": ["Where do salmon go to lay their eggs?", "The fish swim up the river, and a wall was in the way."]
+      },
+      {
+        "type": "sort",
+        "say": "Would this source help you find out whether a lake is clean?",
+        "bins": [{"text": "Good evidence"}, {"text": "Not much help"}],
+        "items": [
+          { "text": "water tests from the state", "bin": 0 },
+          { "text": "an ad for a lake resort", "bin": 1 },
+          { "text": "ten years of fish counts", "bin": 0 },
+          { "text": "a rumor at school", "bin": 1 }
+        ],
+        "hints": ["Did somebody measure something?", "Ask who says so and how they would know."]
+      },
+      {
+        "type": "choose",
+        "say": "Two sources disagree. What is the best next step?",
+        "options": [
+          { "text": "Pick the one you like" },
+          { "text": "Give up" },
+          { "text": "Look for a third source and see who measured" }
+        ],
+        "answer": 2,
+        "hints": ["Would your favorite always be right?", "More evidence helps you decide between them."]
+      },
+      {
+        "type": "choose",
+        "say": "The dams are gone. Why do scientists still count the fish?",
+        "options": [
+          { "text": "To find out if the plan is working" },
+          { "text": "Because they forgot to stop" },
+          { "text": "To catch them all" }
+        ],
+        "answer": 0,
+        "hints": ["Which of the four steps is counting again?", "Hoping it worked isn't the same as checking."]
+      },
+      {
+        "type": "done",
+        "say": "You know how people protect a place!",
+        "offscreen": "Find one sign near home that somebody is looking after a place. Who are they?"
+      }
+    ]
+  }
+}

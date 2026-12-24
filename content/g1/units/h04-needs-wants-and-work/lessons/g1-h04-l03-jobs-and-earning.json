@@ -1,0 +1,119 @@
+{
+  "id": "g1-h04-l03",
+  "order": 3,
+  "title": "Jobs and earning",
+  "strand": "history",
+  "domain": "Economics",
+  "standards": ["D2.Eco.6.K-2", "D2.Eco.3.K-2"],
+  "objective": "Your child makes something to sell and does a small job for pretend pay. They tell goods from services, describe ways that people earn money, and name the skills and knowledge that a job takes.",
+  "objectiveChild": "I can tell how people earn money, and what they have to learn to do their job.",
+  "durationMin": 22,
+  "sessions": 3,
+  "materials": [
+    "10 coins or buttons",
+    "Child-safe scissors and tape",
+    "6 glasses or jars and a spoon",
+    "A jug of water",
+    "16 slips of paper",
+    "Paper, a pencil and crayons"
+  ],
+  "vocabulary": [
+    { "word": "earn", "meaning": "To get money for work that you do." },
+    { "word": "goods", "meaning": "Things that people make or grow, and that you can hold." },
+    { "word": "service", "meaning": "Something useful that a person does for someone else." },
+    { "word": "skill", "meaning": "Something you have learned to do well." },
+    { "word": "wages", "meaning": "Money that a worker is paid for doing a job." }
+  ],
+  "prerequisites": ["g1-h04-l02", "g1-h02-l04"],
+  "checks": [
+    {
+      "id": "g1-h04-l03-c1",
+      "prompt": "Say: 'Think of three grown-ups you know or have met. How does each one earn money, or what work do they do?'",
+      "lookFor": "At least two different ways, such as selling goods, being paid wages, or doing a service for each customer. Unpaid work counts as work.",
+      "ifNotYet": "Look for one worker a day when you're out, and ask, 'Who pays them, and for what?'",
+      "standards": ["D2.Eco.6.K-2"],
+      "milestone": "Describes ways that people earn money."
+    },
+    {
+      "id": "g1-h04-l03-c2",
+      "prompt": "Say: 'Choose a job that you might like. What would you have to know? What would you have to learn to do?'",
+      "lookFor": "One thing to know and one thing to be able to do, and both fit the job.",
+      "ifNotYet": "Act out the job. Do it badly on purpose, and let your child tell you what you should have learned.",
+      "standards": ["D2.Eco.3.K-2"],
+      "milestone": "Names skills and knowledge that a job needs."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-h04-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Jobs and earning",
+        "instructions_parent": "Read each question aloud. In 4 and 5, look for something the worker knows or has learned to do, not only \"works hard\".",
+        "items": [
+          { "type": "problem", "text": "What is the difference between a good and a service?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Is a haircut a good or a service? How do you know?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Name two different ways that people earn money.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What did the piano tuner have to know, or be able to do?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Draw someone doing a job. Write one skill they need.", "answer": "space", "space": 1.8 },
+          { "type": "problem", "text": "Jo bakes bread and sells it at a stall. Sam drives a bus for the city. How does each one earn money?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Mina says, \"Anyone can be a cook. You don't have to learn anything.\" What would you tell her?", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "People earn money by making things, or by doing things for others.", "show": [{ "text": "goods" }, { "text": "services" }] },
+      {
+        "type": "sort",
+        "say": "Is it a good or a service?",
+        "bins": [{ "text": "Good" }, { "text": "Service" }],
+        "items": [
+          { "text": "a loaf of bread", "bin": 0 },
+          { "text": "a haircut", "bin": 1 },
+          { "text": "a wooden chair", "bin": 0 },
+          { "text": "a bus ride", "bin": 1 }
+        ],
+        "hints": ["Could you carry it home in a bag?", "Is it a thing, or is it something a person does for you?"]
+      },
+      {
+        "type": "choose",
+        "say": "How does a farmer with a fruit stand earn money?",
+        "options": [{ "text": "by selling fruit" }, { "text": "by finding coins" }, { "text": "by buying fruit" }],
+        "answer": 0,
+        "hints": ["What do people give the farmer? What do they get for it?", "Think of your bookmark shop."]
+      },
+      {
+        "type": "place",
+        "say": "What does each worker need to know about? Put each one in its place.",
+        "items": [{ "text": "teeth" }, { "text": "animals" }, { "text": "plants" }],
+        "spots": [{ "text": "vet" }, { "text": "dentist" }, { "text": "gardener" }],
+        "answer": [1, 0, 2],
+        "hints": ["Who looks in your mouth?", "Who would you call for a sick cat?"]
+      },
+      {
+        "type": "choose",
+        "say": "How does someone get good at tuning pianos?",
+        "options": [{ "text": "They are born knowing how." }, { "text": "They buy a bigger bag." }, { "text": "They learn and practice." }],
+        "answer": 2,
+        "hints": ["Did it take Ms. Reed a short time or a long time?", "How did your ears get better with the glasses?"]
+      },
+      {
+        "type": "choose",
+        "say": "A bus driver works for the city each week. How does the driver earn money?",
+        "options": [{ "text": "The driver sells the bus." }, { "text": "The city pays wages." }, { "text": "The driver prints it." }],
+        "answer": 1,
+        "hints": ["Who does the driver work for?", "What do we call the pay for doing a job?"]
+      },
+      {
+        "type": "choose",
+        "say": "A family pays someone to fix the sink. What did they buy?",
+        "options": [{ "text": "a service" }, { "text": "a toy" }, { "text": "nothing" }],
+        "answer": 0,
+        "hints": ["Did the worker do something for them?", "The sink works now. Was that worth paying for?"]
+      },
+      { "type": "done", "say": "You know how people earn, and that every job takes skill!", "offscreen": "Ask a worker you know: what was the hardest thing to learn?" }
+    ]
+  }
+}

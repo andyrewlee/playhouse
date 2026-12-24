@@ -1,0 +1,183 @@
+{
+  "id": "g5-m10-l05",
+  "order": 5,
+  "title": "Shape families: properties pass down",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.G.B.3", "MP3"],
+  "objective": "Your child learns the families of four-sided shapes (quadrilaterals, trapezoids, parallelograms, rectangles, rhombuses and squares) by their defining properties. They understand that a property shared by every shape in a family belongs to every shape in each smaller family inside it: all rectangles have four right angles, and squares are rectangles, so all squares have four right angles. They also learn that properties do not pass back up, and argue each case with a drawing.",
+  "objectiveChild": "I can explain why a shape gets every property of the bigger family it belongs to, like why every square has four right angles.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A stuffed animal",
+    "A square sticky note",
+    "A square cracker or coaster",
+    "A hardcover book",
+    "An envelope",
+    "A playing card",
+    "Plain paper or a cereal box",
+    "Index cards",
+    "Scissors",
+    "A ruler",
+    "An index card with square corners",
+    "A piece of string",
+    "Sticky notes",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {
+      "word": "property",
+      "meaning": "Something that is always true about every shape in a group, such as having 4 right angles."
+    },
+    {
+      "word": "category",
+      "meaning": "A family of shapes that all share certain properties, such as rectangles."
+    },
+    {
+      "word": "subcategory",
+      "meaning": "A smaller family inside a bigger one. Squares are a subcategory of rectangles."
+    },
+    {"word": "parallelogram", "meaning": "A quadrilateral with 2 pairs of parallel sides."},
+    {
+      "word": "trapezoid",
+      "meaning": "In this program, a quadrilateral with at least one pair of parallel sides."
+    },
+    {"word": "rhombus", "meaning": "A parallelogram with all 4 sides the same length."},
+    {
+      "word": "diagonal",
+      "meaning": "A straight line joining two corners of a shape that are not next to each other."
+    }
+  ],
+  "prerequisites": ["g5-m10-l02", "g4-m13-l04"],
+  "checks": [
+    {
+      "id": "g5-m10-l05-c1",
+      "prompt": "Say: 'The two diagonals of every rectangle are the same length. A square is a rectangle. What can you say about the diagonals of a square, before you measure? Now draw a square and measure to check.'",
+      "lookFor": "The diagonals of every square are the same length, because a square is a rectangle and every rectangle's diagonals are equal. The measurement agrees.",
+      "ifNotYet": "Lay a square card on top of a rectangle card and list out loud what the rectangle has. Say 'a square is a rectangle, so it gets all of that' before each property. Practice with one property a day for a week, then ask again.",
+      "standards": ["5.G.B.3"],
+      "milestone": "Both checks right on one day, each with a reason that names the bigger family."
+    },
+    {
+      "id": "g5-m10-l05-c2",
+      "prompt": "Say: 'Teddy says: every rhombus has 4 equal sides, and every rhombus is a parallelogram, so every parallelogram has 4 equal sides. Is Teddy right? Draw a shape to show me.'",
+      "lookFor": "No. Properties pass down from a family to the families inside it, not up. Your child draws a parallelogram with two long sides and two short sides.",
+      "ifNotYet": "Draw the two families as a big circle (parallelograms) with a small circle inside (rhombuses). Ask 'Is every shape in the big circle also in the small one?' Practice one 'up or down?' question a day for a week, then ask again.",
+      "standards": ["5.G.B.3"],
+      "milestone": "Both checks right on one day, each with a reason that names the bigger family."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m10-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Shape families: properties pass down",
+        "instructions_parent": "Your child answers each one and gives a short reason on the line, using the shape families at the top to help. For problem 10 they draw in the space.",
+        "items": [
+          {"type": "info", "title": "The quadrilateral families", "visual": [{"kind": "shapes", "shapes": [{"name": "quadrilateral", "label": "quadrilateral"}, {"name": "trapezoid", "label": "trapezoid"}, {"name": "parallelogram", "label": "parallelogram"}], "size": 1.1}, {"kind": "shapes", "shapes": [{"name": "rectangle", "label": "rectangle"}, {"name": "rhombus", "label": "rhombus"}, {"name": "square", "label": "square"}], "size": 1.1}]},
+          {"type": "problem", "text": "Kalani's bathroom floor tiles are squares. True or false: every square, like each tile, is a rectangle.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Kalani's bathroom door is a rectangle. True or false: every rectangle, like the door, is a square.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A rhombus has 2 pairs of parallel sides: always or not always?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A parallelogram has 4 right angles: always or not always?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Every parallelogram has opposite sides the same length. Name three other families that must have this property.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Each square on a chessboard has 4 right angles. Which family does a square get that property from?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Yusuf measures the diagonals of a rectangular picture frame, and they match. Must a square's diagonals be the same length? Must a rhombus's be?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Every quadrilateral has 4 angles. Does every trapezoid? Why?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Teddy says: \"My shape has 4 right angles, so it must be a square.\" Is Teddy right?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Draw a quadrilateral that is a trapezoid but not a parallelogram.", "answer": "space", "space": 1.3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Shapes come in families inside families. Squares are rectangles, rectangles are parallelograms and parallelograms are quadrilaterals. Anything true of every rectangle is true of every square too.",
+        "show": [
+          {"text": "Quadrilaterals"},
+          {"text": "Parallelograms"},
+          {"text": "Rectangles"},
+          {"text": "Squares"}
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "All rectangles have 4 right angles. A square is a rectangle. What must be true about every square?",
+        "options": [
+          {"text": "It has exactly 2 right angles"},
+          {"text": "It has 4 right angles"},
+          {"text": "It has no right angles"}
+        ],
+        "answer": 1,
+        "hints": [
+          "A square belongs to the rectangle family. Does it get the properties of that family?",
+          "Every rectangle has 4 right angles. Is a square left out of every rectangle?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In every parallelogram, opposite sides are the same length. Which shape must also have opposite sides the same length?",
+        "options": [
+          {"text": "Every quadrilateral"},
+          {"text": "Every trapezoid"},
+          {"text": "Every rhombus"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which of these families sits inside the parallelogram family?",
+          "Properties pass from a family down to the smaller families inside it. Which choice names a smaller family inside the parallelograms?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "All rhombuses have 4 equal sides, and every rhombus is a parallelogram. Does every parallelogram have 4 equal sides?",
+        "options": [
+          {"text": "No. Rhombuses are parallelograms, but not every parallelogram is a rhombus"},
+          {"text": "Yes. Properties pass up from rhombuses to parallelograms"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Can you picture a parallelogram with two long sides and two short sides?",
+          "Properties pass from a big family down to a smaller family inside it. Is the parallelogram family bigger or smaller than the rhombus family?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy says a rectangle has 4 right angles, so it can't be a parallelogram. Is Teddy right?",
+        "options": [
+          {"text": "No. A rectangle has 2 pairs of parallel sides, so it is a parallelogram"},
+          {"text": "Yes. Parallelograms never have right angles"}
+        ],
+        "answer": 0,
+        "hints": [
+          "What does a shape need to be a parallelogram? Does a rectangle have that?",
+          "Look at a door or a sheet of paper. Are its opposite sides parallel?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each sentence: always true, or not always true.",
+        "bins": [{"text": "Always true"}, {"text": "Not always true"}],
+        "items": [
+          {"text": "A square has 2 pairs of parallel sides", "bin": 0},
+          {"text": "A rectangle has 4 equal sides", "bin": 1},
+          {"text": "A rhombus has opposite sides that are parallel", "bin": 0},
+          {"text": "A parallelogram has 4 right angles", "bin": 1},
+          {"text": "A square's diagonals are the same length", "bin": 0}
+        ],
+        "hints": [
+          "For each sentence, ask: which family is the shape in, and does that whole family have this property?",
+          "If the property belongs to a bigger family the shape is in, it is always true. If you can draw one shape in the family without it, it is not always true."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You showed how properties pass down through shape families.",
+        "offscreen": "Find a rectangle at home, like a book or a door. Name three properties it must have because it is a parallelogram."
+      }
+    ]
+  }
+}

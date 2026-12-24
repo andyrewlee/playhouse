@@ -1,0 +1,158 @@
+{
+  "id": "g8-m04-l05",
+  "order": 5,
+  "title": "Writing and solving equations for real situations",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.EE.C.7.b", "MP4"],
+  "objective": "Your child models real comparisons with a linear equation that has the variable on both sides, such as two bike rental shops (12 + 4.5h = 6h), two savings plans (140 + 15w = 65 + 20w) and two candles burning down (24 − 1.5h = 18 − 0.75h). They define the variable, write each side from the story, solve with rational coefficients, check in the story, and explain what the answer means, including when the algebra shows the two amounts are never equal.",
+  "objectiveChild": "I can write an equation for when two amounts in a story are equal, solve it, and explain what my answer means in the story.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Two clear jars or cups",
+    "About 70 pennies, buttons or dry beans",
+    "Index cards and a marker",
+    "Two paper strips",
+    "A ruler",
+    "Scissors",
+    "One die",
+    "Paper and a pencil",
+    "A calculator, for checking answers only"
+  ],
+  "vocabulary": [
+    {"word": "define a variable", "meaning": "Say exactly what the letter stands for, with units, such as 'Let h be the number of hours.'"},
+    {"word": "rate", "meaning": "How much something changes for each one unit of something else, such as $4.50 an hour or 0.75 cm an hour."},
+    {"word": "starting amount", "meaning": "The amount before anything changes, such as a $12 fee or a 24 cm candle."},
+    {"word": "break-even point", "meaning": "The value where two plans cost the same. Before or after it, one plan is cheaper."},
+    {"word": "model", "meaning": "An equation, table or graph that describes a real situation so you can answer questions about it."}
+  ],
+  "prerequisites": ["g8-m04-l03", "g8-m04-l04"],
+  "checks": [
+    {
+      "id": "g8-m04-l05-c1",
+      "prompt": "Say: 'Maya has $140 and saves $15 a week. Jon has $65 and saves $20 a week. Define a variable, write an equation for when they have the same amount, solve it, and tell me what the answer means.'",
+      "lookFor": "Let w be the number of weeks. 140 + 15w = 65 + 20w, so 75 = 5w and w = 15. After 15 weeks they both have $365 (140 + 225 and 65 + 300). Your child adds that after that, Jon has more.",
+      "ifNotYet": "Make a table for weeks 0, 5, 10 and 15 with both amounts, then write each side of the equation from one column of the table. Do one 'when are they equal?' story a day for a week.",
+      "standards": ["8.EE.C.7.b", "MP4"],
+      "milestone": "All checks right on one day, each answer checked in the story."
+    },
+    {
+      "id": "g8-m04-l05-c2",
+      "prompt": "Say: 'Ride A costs $4 plus $1.50 a mile. Ride B costs $2.50 plus $1.80 a mile. For how many miles do they cost the same? Which ride is cheaper for a 10-mile trip?'",
+      "lookFor": "4 + 1.5m = 2.5 + 1.8m, so 1.5 = 0.3m and m = 5 miles, where both cost $11.50. For 10 miles, Ride A costs $19 and Ride B costs $20.50, so Ride A is cheaper. Your child may clear the decimals first (40 + 15m = 25 + 18m).",
+      "ifNotYet": "Work in cents: 400 + 150m = 250 + 180m. Then find the costs at 4, 5 and 6 miles to see the break-even point. Do one two-price story a day for a week.",
+      "standards": ["8.EE.C.7.b"],
+      "milestone": "All checks right on one day, each answer checked in the story."
+    },
+    {
+      "id": "g8-m04-l05-c3",
+      "prompt": "Say: 'One pool has 1,200 liters of water and drains at 40 liters a minute. Another has 300 liters and fills at 50 liters a minute. When do they hold the same amount?'",
+      "lookFor": "Let t be the number of minutes. 1,200 − 40t = 300 + 50t, so 900 = 90t and t = 10 minutes. Both hold 800 liters. Your child notices the draining pool's rate is subtracted.",
+      "ifNotYet": "Ask 'Is the first pool going up or down? So do we add or subtract 40 each minute?' Make a table for 0, 5 and 10 minutes before writing the equation. Do one filling-and-draining story a day for a week.",
+      "standards": ["8.EE.C.7.b", "MP4"],
+      "milestone": "All checks right on one day, each answer checked in the story."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m04-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Writing and solving equations for real situations",
+        "instructions_parent": "Read the problems aloud if that helps. In each work space your child defines the variable, writes an equation, solves it and checks in the story, then says what the answer means on the line.",
+        "items": [
+          {"type": "problem", "text": "Three times a number, minus 7, equals the number plus 9. Find the number.", "answer": "lines", "lines": 1, "work": 0.8},
+          {"type": "problem", "text": "Kai has 45 stickers and gets 5 more each day. Lena has 9 stickers and gets 8 more each day. After how many days do they have the same number?", "answer": "lines", "lines": 1, "work": 0.8},
+          {"type": "problem", "text": "A rectangle's length is 5 cm more than its width, and its perimeter is 46 cm. Find the width and the length.", "answer": "lines", "lines": 1, "work": 0.8},
+          {"type": "problem", "text": "Taxi A charges $3.50 plus $1.75 a mile. Taxi B charges $2 plus $2.25 a mile. For what distance do they cost the same?", "answer": "lines", "lines": 1, "work": 0.8},
+          {"type": "problem", "text": "Printer A has printed 120 pages and prints 15 pages a minute. Printer B has printed 30 pages and prints 24 pages a minute. When have they printed the same number of pages?", "answer": "lines", "lines": 1, "work": 0.8},
+          {"type": "problem", "text": "Tank A holds 500 liters and drains 12 liters a minute. Tank B holds 200 liters and fills 8 liters a minute. When do they hold the same amount?", "answer": "lines", "lines": 1, "work": 0.8},
+          {"type": "problem", "text": "Site A sells concert tickets for $42 each plus a $6 order fee. Site B sells them for $43 each with no fee. For how many tickets do the sites cost the same?", "answer": "lines", "lines": 1, "work": 0.8},
+          {"type": "problem", "text": "Text plan A costs $25 plus $0.10 a text. Text plan B costs $15 plus $0.15 a text. For how many texts do they cost the same?", "answer": "lines", "lines": 1, "work": 0.8},
+          {"type": "problem", "text": "Club A costs $40 to join plus $12 a month. Club B costs $25 to join plus $12 a month. When do they cost the same?", "answer": "lines", "lines": 2, "work": 0.8},
+          {"type": "problem", "text": "Marisol is 4 times as old as a cousin. In 6 years, Marisol will be twice as old as the cousin. How old are they now?", "answer": "lines", "lines": 1, "work": 1.0}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Shop A charges $12 plus $4.50 an hour. Shop B charges $6 an hour. Set the two costs equal to find when they match.", "show": [{"text": "12 + 4.5h = 6h"}, {"text": "12 = 1.5h"}, {"text": "h = 8 hours"}]},
+      {
+        "type": "choose",
+        "say": "Maya has $140 and saves $15 a week. Jon has $65 and saves $20 a week. Which equation says they have the same amount after w weeks?",
+        "options": [{"text": "140w + 15 = 65w + 20"}, {"text": "140 + 20w = 65 + 15w"}, {"text": "155w = 85w"}, {"text": "140 + 15w = 65 + 20w"}],
+        "answer": 3,
+        "hints": [
+          "What gets multiplied by the number of weeks: the starting amount or the weekly savings?",
+          "Maya's amount after w weeks is 140 + 15w. What is Jon's?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solve 140 + 15w = 65 + 20w.",
+        "options": [{"text": "w = 15"}, {"text": "w = −15"}, {"text": "w = 75"}, {"text": "w = 5"}],
+        "answer": 0,
+        "hints": [
+          "Subtract 15w from both sides and subtract 65 from both sides. What is left?",
+          "75 = 5w. 5 times what is 75?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Candle A is 24 cm tall and burns 1.5 cm an hour. Candle B is 18 cm tall and burns 0.75 cm an hour. After how many hours are they the same height?",
+        "options": [{"text": "4 hours"}, {"text": "8 hours"}, {"text": "6 hours"}, {"text": "12 hours"}],
+        "answer": 1,
+        "hints": [
+          "The candles get shorter, so subtract: 24 − 1.5h = 18 − 0.75h. What do you add to both sides to collect the h terms?",
+          "6 = 0.75h. How many 0.75s make 6?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Plan A costs $20 plus $8 a month. Plan B costs $35 plus $8 a month. When do they cost the same?",
+        "options": [{"text": "After 15 months"}, {"text": "After 2 months"}, {"text": "Never. Plan A always costs $15 less."}, {"text": "Every month"}],
+        "answer": 2,
+        "hints": [
+          "Write it: 20 + 8m = 35 + 8m. Subtract 8m from both sides. What is left?",
+          "20 = 35 is false. What does a false statement tell you about the solutions?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "The water tanks problem simplified to 20t = 300. How many minutes is t?",
+        "a": 20,
+        "b": 15,
+        "op": "×",
+        "unknown": "b",
+        "options": [12, 15, 280],
+        "answer": 15,
+        "hints": [
+          "20 times what number makes 300?",
+          "20 times 10 is 200. How many more 20s make 300?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps for the bike rental problem in order.",
+        "items": [
+          {"text": "Let h be the number of hours."},
+          {"text": "Write the equation: 12 + 4.5h = 6h"},
+          {"text": "Subtract 4.5h from both sides: 12 = 1.5h"},
+          {"text": "Divide both sides by 1.5: h = 8"},
+          {"text": "Check: 12 + 4.5 × 8 = 48 and 6 × 8 = 48, so both cost $48."}
+        ],
+        "hints": [
+          "Before you can write an equation, what do you have to say about the letter?",
+          "Solve one step at a time, and check in the story last."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You wrote equations for real stories, solved them, and explained what the answers mean.",
+        "offscreen": "Compare two real prices with a grown-up, such as two phone plans or two ways to get to the same place, and find out when they cost the same."
+      }
+    ]
+  }
+}

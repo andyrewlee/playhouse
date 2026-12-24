@@ -1,0 +1,94 @@
+{
+  "id": "g2-h01",
+  "number": 70,
+  "title": "Government near you",
+  "theme": "What does government do for us? Run a toy town that has lost its bridge, send out one snowplow, spend a jar of pennies for ten families, and learn how ordinary people made their towns better.",
+  "lessons": ["g2-h01-l01", "g2-h01-l02", "g2-h01-l03", "g2-h01-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g2-h01-check-01",
+      "prompt": "Say: 'A puppet from the moon asks you, \"What is a government?\" What do you say?'",
+      "lookFor": "People who make decisions and rules for a place and get shared jobs done.",
+      "ifNotYet": "Revisit g2-h01-l01. Bring back the rug town, give it one shared problem a day and ask who decides for everybody.",
+      "standards": ["D2.Civ.5.K-2"],
+      "lessons": ["g2-h01-l01"]
+    },
+    {
+      "id": "g2-h01-check-02",
+      "prompt": "Say: 'A town needs a new bus. What does the council do? What does the bus driver do?'",
+      "lookFor": "The council decides to buy it. The driver drives it safely.",
+      "ifNotYet": "Revisit g2-h01-l02. Play the snowplow map with a council and a driver, and swap jobs each round.",
+      "standards": ["D2.Civ.6.K-2"],
+      "lessons": ["g2-h01-l02"]
+    },
+    {
+      "id": "g2-h01-check-03",
+      "prompt": "Say: 'Tell me two things you can touch and two kinds of work that a government might provide.'",
+      "lookFor": "Two goods, such as swings and stop signs, and two services, such as teaching and putting out fires.",
+      "ifNotYet": "Revisit g2-h01-l03. On a walk, point at things and call out 'thing' or 'work', then say who paid.",
+      "standards": ["D2.Eco.12.K-2"],
+      "lessons": ["g2-h01-l03"]
+    },
+    {
+      "id": "g2-h01-check-04",
+      "prompt": "Say: 'Tell me about a time when people saw a problem in their town and changed it.'",
+      "lookFor": "Any true story from the unit, with the problem and what people did about it.",
+      "ifNotYet": "Revisit g2-h01-l04. Draw one story a day in three boxes: the problem, the people, the change.",
+      "standards": ["D2.Civ.14.K-2"],
+      "lessons": ["g2-h01-l04"]
+    },
+    {
+      "id": "g2-h01-check-05",
+      "prompt": "Say: 'Which is a job for a government: washing your dishes or fixing a broken bridge? Why?'",
+      "lookFor": "The bridge, because everybody uses it and one family can't fix it alone.",
+      "ifNotYet": "Revisit g2-h01-l01. Sort five new problems into 'one family' and 'the whole town', with a reason for each.",
+      "standards": ["D2.Civ.5.K-2"],
+      "lessons": ["g2-h01-l01"]
+    },
+    {
+      "id": "g2-h01-check-06",
+      "prompt": "Say: 'What might happen if the plow driver stayed home? What if nobody voted for a council?'",
+      "lookFor": "Streets stay blocked, and there is nobody chosen to decide for the town.",
+      "ifNotYet": "Revisit g2-h01-l02. Take one job away from the chart each day and ask what goes wrong.",
+      "standards": ["D2.Civ.6.K-2"],
+      "lessons": ["g2-h01-l02"]
+    },
+    {
+      "id": "g2-h01-check-07",
+      "prompt": "Say: 'Ben says the park is free, so nobody paid. What would you tell Ben?'",
+      "lookFor": "It doesn't cost anything to go in, but people paid for it together with taxes.",
+      "ifNotYet": "Revisit g2-h01-l03. Collect the pennies from the ten button families again and buy a park with them.",
+      "standards": ["D2.Eco.12.K-2"],
+      "lessons": ["g2-h01-l03"]
+    },
+    {
+      "id": "g2-h01-check-08",
+      "prompt": "Say: 'Franklin's neighbors and the students in Berkeley lived long years apart. What did both groups do?'",
+      "lookFor": "They noticed a problem, got together and did something about it.",
+      "ifNotYet": "Revisit g2-h01-l04. Put the three date cards in order and say the problem and the action for each.",
+      "standards": ["D2.Civ.14.K-2"],
+      "lessons": ["g2-h01-l04"]
+    },
+    {
+      "id": "g2-h01-check-m1",
+      "prompt": "Put out 10 pennies. Say: 'You're the council. A fire truck costs 7, a fountain costs 4 and a crossing guard costs 3. What will you buy? Who will be cross, and what will you say?'",
+      "lookFor": "Choices that cost 10 pennies or less, with a reason, and an answer to someone who is left out.",
+      "ifNotYet": "Revisit g2-h01-l02 and g2-h01-l03. Play a small budget each day with three cards, and have a toy complain about the choice.",
+      "standards": ["D2.Eco.12.K-2", "D2.Civ.6.K-2"],
+      "lessons": ["g2-h01-l02", "g2-h01-l03"]
+    },
+    {
+      "id": "g2-h01-check-m2",
+      "prompt": "Say: 'The path to the school is all mud, and a child with crutches can't use it. What could people do? What could the government do?'",
+      "lookFor": "People could get together and tell the town. The town could decide to pave it and send workers.",
+      "ifNotYet": "Revisit g2-h01-l01 and g2-h01-l04. Pick a small problem near home and answer: who is it hard for, who can we tell, who can fix it?",
+      "standards": ["D2.Civ.14.K-2", "D2.Civ.5.K-2"],
+      "lessons": ["g2-h01-l01", "g2-h01-l04"]
+    }
+  ]
+}

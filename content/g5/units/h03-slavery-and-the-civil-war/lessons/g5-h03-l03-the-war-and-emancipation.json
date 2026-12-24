@@ -1,0 +1,295 @@
+{
+  "id": "g5-h03-l03",
+  "order": 3,
+  "title": "The war and emancipation",
+  "strand": "history",
+  "domain": "History",
+  "standards": [
+    "D2.His.13.3-5",
+    "D2.His.16.3-5"
+  ],
+  "objective": "Your child ranks five sources by how useful they are for different questions, reads how Robert Smalls sailed sixteen people to freedom, and uses evidence to build a claim about how slavery ended. They learn what the Emancipation Proclamation did and didn't do.",
+  "objectiveChild": "I can choose the best source for a question, and use evidence to make a claim about how slavery ended.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "Five sheets with the sources",
+    "20 coins or counters",
+    "The unit timeline and 5 slips",
+    "6 slips for new questions",
+    "Paper, a pencil and colored pencils",
+    "A map of Charleston Harbor from an atlas or online"
+  ],
+  "vocabulary": [
+    {
+      "word": "emancipation",
+      "meaning": "Being set free from slavery."
+    },
+    {
+      "word": "proclamation",
+      "meaning": "An official public announcement."
+    },
+    {
+      "word": "Juneteenth",
+      "meaning": "June 19, the day that celebrates the end of slavery."
+    },
+    {
+      "word": "Union",
+      "meaning": "The United States, and the side that fought to keep it together."
+    },
+    {
+      "word": "pilot",
+      "meaning": "Someone who steers ships through a harbor."
+    },
+    {
+      "word": "evidence",
+      "meaning": "Facts that show a claim is true."
+    }
+  ],
+  "prerequisites": [
+    "g5-h03-l02"
+  ],
+  "checks": [
+    {
+      "id": "g5-h03-l03-c1",
+      "prompt": "Say: 'I want to find out how a town celebrated the end of the war. Here are three sources: a girl's diary, a map of the roads, and a newspaper from that week. Which would you use, and what might each miss?'",
+      "lookFor": "Picks the diary and the newspaper and explains what each could show. Says that the map helps little with this question.",
+      "ifNotYet": "Change the question and rank the same three sources again. Do this with one new question a day.",
+      "standards": [
+        "D2.His.13.3-5"
+      ],
+      "milestone": "Judges how useful a source is for a question."
+    },
+    {
+      "id": "g5-h03-l03-c2",
+      "prompt": "Say: 'Some people say one man ended slavery. What do you say? Give me at least two pieces of evidence.'",
+      "lookFor": "Makes a claim of their own and backs it up with two true facts, such as Smalls's escape, Black soldiers and sailors, or the 13th Amendment.",
+      "ifNotYet": "Put one fact on a slip each day. Then ask, 'What do all these show?' and write that on top.",
+      "standards": [
+        "D2.His.16.3-5"
+      ],
+      "milestone": "Uses evidence to build a claim about the past."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g5-h03-l03.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The war and emancipation",
+        "instructions_parent": "Take the sources away before you begin. In 3 and 4, the reason matters most. In 8, count only facts that support the claim.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "What did the Emancipation Proclamation do? Name one thing that it did not do.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "How did the Proclamation change who could fight in the Union army?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "You want to know how soldiers' mothers felt. Which would help more: Hannah Johnson's letter, or a list of army pay? Why?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "You want to know how many Black men served in the Navy. Would Hannah Johnson's letter help? What would you look for?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "What did Robert Smalls know that made his escape possible?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Work out the difference. A white private was paid $13 a month and a Black private $7. How much less did the Black private get in 10 months?",
+            "answer": "box"
+          },
+          {
+            "type": "problem",
+            "text": "What is Juneteenth, and why did it come so long after the Proclamation?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "\"Enslaved people helped to end slavery.\" Give two pieces of evidence for this claim.",
+            "answer": "lines",
+            "lines": 4
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Many people helped to end slavery. What evidence do we have?",
+        "show": [
+          {
+            "text": "a proclamation"
+          },
+          {
+            "text": "a letter"
+          },
+          {
+            "text": "a ship"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What did the Emancipation Proclamation do in 1863?",
+        "options": [
+          {
+            "text": "It ended the war"
+          },
+          {
+            "text": "It declared people free in the areas still in rebellion"
+          },
+          {
+            "text": "It freed every person in every state"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Did it cover the slave states that stayed in the Union?",
+          "The war went on for two more years."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You want to know how many men served. Which source is best?",
+        "options": [
+          {
+            "text": "A mother's letter"
+          },
+          {
+            "text": "A song"
+          },
+          {
+            "text": "Army and Navy records"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Which one counts people?",
+          "A letter tells you about one family."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You want to know what a soldier's mother feared. Which source is best?",
+        "options": [
+          {
+            "text": "A letter she wrote to the president"
+          },
+          {
+            "text": "A list of ships"
+          },
+          {
+            "text": "A map of forts"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Whose thoughts are you looking for?",
+          "Which one was written by a mother?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these in order, from first to last.",
+        "items": [
+          {
+            "text": "Robert Smalls takes the Planter"
+          },
+          {
+            "text": "The Emancipation Proclamation"
+          },
+          {
+            "text": "Black and white soldiers get equal pay"
+          },
+          {
+            "text": "Juneteenth"
+          }
+        ],
+        "hints": [
+          "Smalls did not wait for the Proclamation.",
+          "Juneteenth was in 1865, after the war was over."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Does this support the claim that enslaved people helped to end slavery?",
+        "bins": [
+          {
+            "text": "Supports it"
+          },
+          {
+            "text": "Doesn't help"
+          }
+        ],
+        "items": [
+          {
+            "text": "Smalls told the Navy about the harbor",
+            "bin": 0
+          },
+          {
+            "text": "The Planter was a ship",
+            "bin": 1
+          },
+          {
+            "text": "Thousands left and worked for the Union",
+            "bin": 0
+          },
+          {
+            "text": "Charleston is by the sea",
+            "bin": 1
+          }
+        ],
+        "hints": [
+          "Does the fact show people doing something about slavery?",
+          "Something can be true and still not support the claim."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why did Juneteenth come so long after the Proclamation?",
+        "options": [
+          {
+            "text": "The Proclamation got lost in the mail"
+          },
+          {
+            "text": "Texas had never had slavery"
+          },
+          {
+            "text": "It could be carried out only where the Union army reached"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Who was in charge in Texas during the war?",
+          "What arrived in Texas in June 1865?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You chose your sources well and built a claim.",
+        "offscreen": "Tell someone the story of the captain's hat, and why its date matters."
+      }
+    ]
+  }
+}

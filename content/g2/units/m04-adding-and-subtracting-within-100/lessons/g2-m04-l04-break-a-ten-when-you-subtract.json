@@ -1,0 +1,150 @@
+{
+  "id": "g2-m04-l04",
+  "order": 4,
+  "title": "Break a ten when you subtract",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.NBT.B.5", "MP3"],
+  "objective": "Your child subtracts two-digit numbers when there are not enough ones to take away, such as 52 - 27. They break a ten into 10 ones (52 is 4 tens and 12 ones) and then take away tens and ones, or jump back on a number line through a tens number. They spot and explain the common mistake of taking the smaller ones digit from the bigger one.",
+  "objectiveChild": "I can break a ten when I need more ones to subtract.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "Paper tens strips and ones squares",
+    "A place-value mat: a sheet of paper with two columns labeled Tens and Ones",
+    "Scissors",
+    "A stuffed animal to be Teddy",
+    "Index cards",
+    "A calendar",
+    "Paper for open number lines",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "break a ten", "meaning": "Trade 1 ten for 10 ones so you have enough ones to take away."},
+    {"word": "regroup", "meaning": "Change how a number is grouped without changing how much it is. 52 can be 5 tens and 2 ones, or 4 tens and 12 ones."}
+  ],
+  "prerequisites": ["g2-m04-l03", "g2-m03-l01"],
+  "checks": [
+    {
+      "id": "g2-m04-l04-c1",
+      "prompt": "Write 54 - 28. Say: 'Solve it. Did you need to break a ten? Show me.'",
+      "lookFor": "26. Your child says there are not enough ones (4 is less than 8), breaks a ten so 54 is 4 tens and 14 ones, and takes away to get 2 tens and 6 ones.",
+      "ifNotYet": "Play Snip for Two (in this lesson's hands-on activities) for a week, cutting or trading a tens strip every time the ones run short. Then ask again.",
+      "standards": ["2.NBT.B.5"],
+      "milestone": "Both checks right on one day, with the broken ten explained."
+    },
+    {
+      "id": "g2-m04-l04-c2",
+      "prompt": "Write 63 - 29 = 46. Say: 'Teddy wrote this. Is Teddy right? How do you know?'",
+      "lookFor": "No. Teddy took 3 from 9 instead of 9 from 3. Your child finds 34 and checks: 34 + 29 = 63.",
+      "ifNotYet": "Each day for a week, show one Teddy mistake like this and have your child check it by adding back before fixing it.",
+      "standards": ["2.NBT.B.5"],
+      "milestone": "Both checks right on one day, with the broken ten explained."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m04-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Break a ten when you subtract",
+        "instructions_parent": "Before each problem your child says \"snip\" (break a ten) or \"skip.\" They write each answer, using pieces, a number line or tens and ones drawn in the margin, and check two by adding. Read the stories in problems 3, 5, 7 and 8 aloud.",
+        "items": [
+          {"type": "equation", "expression": "42 - 17 = ___"},
+          {"type": "equation", "expression": "53 - 26 = ___"},
+          {"type": "equation", "text": "Esperanza had 70 cents and bought a ruler for 34 cents. How much does she have left?", "expression": "70 - 34 = ___"},
+          {"type": "equation", "expression": "64 - 35 = ___"},
+          {"type": "equation", "text": "Kwame's book has 81 pages, and he has read 47. How many pages are left?", "expression": "81 - 47 = ___"},
+          {"type": "equation", "expression": "56 - 29 = ___"},
+          {"type": "equation", "text": "A bakery made 90 rolls and sold 52 by noon. How many rolls are left?", "expression": "90 - 52 = ___"},
+          {"type": "problem", "text": "A bus has 75 seats. 48 people get on. How many seats are still empty?", "answer": "box", "work": 0.9},
+          {"type": "equation", "expression": "62 - 45 = ___"},
+          {"type": "problem", "text": "Teddy says 84 - 56 = 32. Is Teddy right? Fix it.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "52 minus 27. There are not enough ones, so break a ten. 52 is 4 tens and 12 ones. 12 minus 7 is 5. 4 tens minus 2 tens is 2 tens. 25.", "show": {"text": "52 - 27 = 25"}},
+      {
+        "type": "choose",
+        "say": "Do you need to break a ten for 63 minus 28?",
+        "options": [{"text": "Yes"}, {"text": "No"}],
+        "answer": 0,
+        "hints": [
+          "Look at the ones. Is 3 more or less than 8?",
+          "Can you take 8 ones away from 3 ones?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "61 minus 34 is what number?",
+        "a": 61,
+        "b": 34,
+        "op": "-",
+        "options": [27, 33, 37],
+        "answer": 27,
+        "hints": [
+          "Can you take 4 ones from 1 one? Break a ten: 61 is 5 tens and 11 ones.",
+          "11 minus 4 is how many ones? 5 tens minus 3 tens is how many tens?"
+        ],
+        "praise": "You broke a ten to get enough ones."
+      },
+      {
+        "type": "equation",
+        "say": "80 minus 46 is what number?",
+        "a": 80,
+        "b": 46,
+        "op": "-",
+        "options": [34, 44, 46],
+        "answer": 34,
+        "hints": [
+          "80 has 0 ones. Break a ten: 80 is 7 tens and 10 ones.",
+          "10 minus 6 is how many ones? 7 tens minus 4 tens is how many tens?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy says 72 minus 38 is 46. Is Teddy right?",
+        "options": [{"text": "Yes"}, {"text": "No"}],
+        "answer": 1,
+        "hints": [
+          "Teddy took 2 away from 8. Is that what 72 minus 38 asks?",
+          "Check by adding: does 46 plus 38 come back to 72?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "93 minus 57 is what number?",
+        "a": 93,
+        "b": 57,
+        "op": "-",
+        "options": [36, 44, 46],
+        "answer": 36,
+        "hints": [
+          "Break a ten: 93 is 8 tens and 13 ones.",
+          "13 minus 7 is how many ones? 8 tens minus 5 tens is how many tens?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "45 minus 19 is what number?",
+        "a": 45,
+        "b": 19,
+        "op": "-",
+        "options": [26, 34, 36],
+        "answer": 26,
+        "hints": [
+          "19 is close to 20. What is 45 minus 20?",
+          "Taking away 20 took 1 too many. Add 1 back to 25."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You broke tens when the ones ran short.",
+        "offscreen": "Ask a grown-up for a subtraction with too few ones, like 42 minus 17. Show it with pieces."
+      }
+    ]
+  }
+}

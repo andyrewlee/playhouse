@@ -1,0 +1,90 @@
+{
+  "id": "g5-m05",
+  "number": 5,
+  "title": "Adding and subtracting fractions",
+  "theme": "Rewrite fractions with a common denominator, add and subtract fractions and mixed numbers with unlike denominators (trading a whole when needed), estimate with the benchmark fractions 0, 1/2 and 1 to judge whether an answer is reasonable, and solve story problems about fractions of the same whole with models and equations.",
+  "lessons": ["g5-m05-l01", "g5-m05-l02", "g5-m05-l03", "g5-m05-l04", "g5-m05-l05", "g5-m05-l06"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g5-m05-check-01",
+      "prompt": "Say: 'Rewrite 5/6 and 3/8 so they have the same denominator. Can you find one smaller than 48?'",
+      "lookFor": "24: 5/6 = 20/24 and 3/8 = 9/24. Your child may first write 40/48 and 18/48, which is right too; 24 is smaller because 24 is a multiple of both 6 and 8.",
+      "ifNotYet": "Revisit g5-m05-l01. List the multiples of the bigger denominator and stop at the first one the smaller denominator goes into. Do one pair a day for a week, then ask again.",
+      "standards": ["5.NF.A.1", "MP7"],
+      "lessons": ["g5-m05-l01"]
+    },
+    {
+      "id": "g5-m05-check-02",
+      "prompt": "Say: 'Without finding the exact answer, tell me whether 3/5 + 1/2 = 4/7 can be right.'",
+      "lookFor": "No. 3/5 is more than 1/2, so 3/5 + 1/2 is more than 1. But 4/7 is less than 1. Your child gives a benchmark reason without adding exactly (the sum is 1 1/10).",
+      "ifNotYet": "Revisit g5-m05-l05. Play Benchmark Line-Up from this unit's activities a few times a week, and ask 'Is each part more or less than 1/2?' before every sum. Then ask again.",
+      "standards": ["5.NF.A.2", "MP3"],
+      "lessons": ["g5-m05-l05"]
+    },
+    {
+      "id": "g5-m05-check-03",
+      "prompt": "Say: 'What is 2/3 + 5/4? Write the answer as a mixed number.'",
+      "lookFor": "8/12 + 15/12 = 23/12 = 1 11/12. Both fractions are renamed in twelfths before adding.",
+      "ifNotYet": "Revisit g5-m05-l02. Write the renamed fractions on their own line before adding, for one sum a day for a week. Then ask again.",
+      "standards": ["5.NF.A.1", "MP2"],
+      "lessons": ["g5-m05-l02"]
+    },
+    {
+      "id": "g5-m05-check-04",
+      "prompt": "Say: 'What is 5/6 - 3/8?'",
+      "lookFor": "11/24, from 20/24 - 9/24. Any correct common denominator counts (40/48 - 18/48 = 22/48 is the same amount).",
+      "ifNotYet": "Revisit g5-m05-l02. Practice one difference a day with denominators that need a new common denominator (3/4 - 1/6, 5/8 - 1/3) for a week. Then ask again.",
+      "standards": ["5.NF.A.1"],
+      "lessons": ["g5-m05-l02"]
+    },
+    {
+      "id": "g5-m05-check-05",
+      "prompt": "Say: 'What is 3 3/4 + 1 5/6? Write it so the fraction part is less than 1.'",
+      "lookFor": "3 9/12 + 1 10/12 = 4 19/12 = 5 7/12. Your child makes a new whole from 19/12.",
+      "ifNotYet": "Revisit g5-m05-l03. Use the Wholes and Fractions table for one sum a day for a week, and ask 'Is the fraction part 1 or more?' before writing the answer. Then ask again.",
+      "standards": ["5.NF.A.1", "MP7"],
+      "lessons": ["g5-m05-l03"]
+    },
+    {
+      "id": "g5-m05-check-06",
+      "prompt": "Say: 'A trail is 2 1/2 miles long. Zoe has hiked 1 3/5 miles. How far does Zoe have left? Estimate first, then write an equation and solve.'",
+      "lookFor": "An estimate of about 1 mile, a little less. An equation such as 2 1/2 - 1 3/5 = ? or 1 3/5 + ? = 2 1/2. Exactly 2 5/10 - 1 6/10 = 1 15/10 - 1 6/10 = 9/10 mile.",
+      "ifNotYet": "Revisit g5-m05-l06. Draw a bar model for one 'how much is left' story a day for a week, writing the estimate in the corner first. Then ask again.",
+      "standards": ["5.NF.A.2", "MP4"],
+      "lessons": ["g5-m05-l06"]
+    },
+    {
+      "id": "g5-m05-check-07",
+      "prompt": "Say: 'What is 4 1/6 - 1 3/4? Check your answer by adding.'",
+      "lookFor": "4 2/12 - 1 9/12 = 3 14/12 - 1 9/12 = 2 5/12. The check is 2 5/12 + 1 9/12 = 3 14/12 = 4 2/12.",
+      "ifNotYet": "Revisit g5-m05-l04. Play Trade or No Trade from that lesson, and write the trade on its own line for one problem a day for a week. Then ask again.",
+      "standards": ["5.NF.A.1", "MP1"],
+      "lessons": ["g5-m05-l04"]
+    },
+    {
+      "id": "g5-m05-check-08",
+      "prompt": "Say: 'Estimate 7/8 + 4/5. Is it more or less than 1? More or less than 2? Then find it exactly.'",
+      "lookFor": "More than 1 and less than 2, close to 2, because both fractions are a little less than 1. Exactly 35/40 + 32/40 = 67/40 = 1 27/40.",
+      "ifNotYet": "Revisit g5-m05-l05. Place both fractions on a paper number line before estimating, for one sum a day for a week. Then ask again.",
+      "standards": ["5.NF.A.2", "MP3"],
+      "lessons": ["g5-m05-l05"]
+    },
+    {
+      "id": "g5-m05-check-m1",
+      "prompt": "Say: 'Gus says 5 1/3 - 2 3/4 = 3 5/12. Use a benchmark to decide whether that is reasonable. Then find the exact answer.'",
+      "lookFor": "Not reasonable. 2 3/4 is almost 3, so the answer should be about 5 1/3 - 3, a little more than 2, not more than 3. Exactly 5 4/12 - 2 9/12 = 4 16/12 - 2 9/12 = 2 7/12. Your child may spot that Gus took 4/12 from 9/12 instead of trading.",
+      "ifNotYet": "Revisit g5-m05-l04 and g5-m05-l05. For a week, write an estimate before every mixed number subtraction and circle the number being taken away. Then try the item again.",
+      "standards": ["5.NF.A.1", "5.NF.A.2", "MP1", "MP3"],
+      "lessons": ["g5-m05-l04", "g5-m05-l05"]
+    },
+    {
+      "id": "g5-m05-check-m2",
+      "prompt": "Say: 'Ana painted 1/3 of a fence on Saturday and 2/5 of the same fence on Sunday. How much of the fence is painted? How much is left to paint? Is your answer reasonable?'",
+      "lookFor": "5/15 + 6/15 = 11/15 painted, and 15/15 - 11/15 = 4/15 left. Reasonable: 1/3 and 2/5 are each a bit less than 1/2, so the painted part is a bit less than 1, and the part left is small.",
+      "ifNotYet": "Revisit g5-m05-l02 and g5-m05-l06. Draw a bar cut into fifteenths and shade each day's part in a different color. Do one two-step story a day for a week, then try the item again.",
+      "standards": ["5.NF.A.1", "5.NF.A.2", "MP4"],
+      "lessons": ["g5-m05-l02", "g5-m05-l06"]
+    }
+  ]
+}

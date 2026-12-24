@@ -1,0 +1,121 @@
+{
+  "id": "g1-h02-l04",
+  "order": 4,
+  "title": "Work that fits the land",
+  "strand": "history",
+  "domain": "Geography",
+  "standards": ["D2.Geo.9.K-2"],
+  "objective": "Your child builds a small land with mountains, a river, a plain and a coast, and places jobs where they fit. They describe how land, water and weather are linked to the work people do, and what people have to add.",
+  "objectiveChild": "I can tell why some kinds of work fit some places.",
+  "durationMin": 23,
+  "sessions": 3,
+  "materials": [
+    "A blanket and 2 pillows",
+    "A blue scarf or blue paper",
+    "Cotton balls or white paper",
+    "8 slips of paper",
+    "16 dry beans",
+    "A die",
+    "4 sheets of paper",
+    "A pencil and crayons"
+  ],
+  "vocabulary": [
+    { "word": "land", "meaning": "The ground of a place, such as hills, fields and woods." },
+    { "word": "coast", "meaning": "The land beside the sea." },
+    { "word": "plain", "meaning": "Wide, open land that is mostly flat." },
+    { "word": "sap", "meaning": "The watery juice inside a tree or plant." },
+    { "word": "natural resource", "meaning": "Something from nature that people can use." }
+  ],
+  "prerequisites": ["g1-h02-l02", "g1-h02-l03"],
+  "checks": [
+    {
+      "id": "g1-h02-l04-c1",
+      "prompt": "Say: 'Here is a place with a cold sea, a safe harbor and rocky hills. What work might people do there? What in the land or water makes you think so?'",
+      "lookFor": "Work that fits, such as fishing, building boats or raising sheep, tied to something in the place.",
+      "ifNotYet": "Build a small land on a tray and place one job a day. Ask, 'What does it need? Is it here?'",
+      "standards": ["D2.Geo.9.K-2"],
+      "milestone": "Links the work people do to the land, water and weather of a place."
+    },
+    {
+      "id": "g1-h02-l04-c2",
+      "prompt": "Say: 'Could you make maple syrup in a hot desert? Why not? What do people have to do that the trees can't?'",
+      "lookFor": "No: no maple trees and no freezing nights. People collect the sap and boil it.",
+      "ifNotYet": "Make two lists for one job, 'the land gives' and 'people do', and add one thing to each side.",
+      "standards": ["D2.Geo.9.K-2"],
+      "milestone": "Links the work people do to the land, water and weather of a place."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-h02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Work that fits the land",
+        "instructions_parent": "Read each question aloud. Many answers can be right. Ask, \"What in the land or water makes that work fit?\"",
+        "items": [
+          { "type": "problem", "text": "Name two things that a wheat farmer needs from the land.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "What makes maple sap run?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Why would you not open a ski school in a hot desert?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Draw a town by the sea, with two kinds of work people do there. Label them.", "answer": "space", "space": 1.9 },
+          { "type": "problem", "text": "The land gives sap. What do people have to do to turn it into syrup?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "A town lives by catching fish. One year there are very few fish. What could people there do?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "You see a photo of a place with thick woods, a wide river and a sawmill. What work do people do there? How do you know?", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "The land gives people some things to work with. What people do with them is up to them!", "show": [{ "text": "land" }, { "text": "work" }] },
+      {
+        "type": "place",
+        "say": "Put each worker in the place that fits.",
+        "items": [{ "text": "lobster catcher" }, { "text": "ski teacher" }, { "text": "wheat farmer" }],
+        "spots": [{ "text": "snowy mountain" }, { "text": "wide, open land" }, { "text": "rocky coast" }],
+        "answer": [2, 0, 1],
+        "hints": ["What does each worker need under their feet or their boat?", "Start with the one who needs snow."]
+      },
+      {
+        "type": "choose",
+        "say": "When does maple sap run?",
+        "options": [{ "text": "on hot summer days" }, { "text": "when nights freeze and days warm up" }, { "text": "when it is freezing all day and all night" }],
+        "answer": 1,
+        "hints": ["It needs a change between night and day. What kind?", "Think of the end of winter."]
+      },
+      {
+        "type": "choose",
+        "say": "Which job could fit almost anywhere?",
+        "options": [{ "text": "catching crabs" }, { "text": "teaching skiing" }, { "text": "being a nurse" }],
+        "answer": 2,
+        "hints": ["Which one doesn't need the sea or the snow?", "What do people in every kind of place need?"]
+      },
+      {
+        "type": "sort",
+        "say": "Does the land give it, or do people do it?",
+        "bins": [{ "text": "The land gives it" }, { "text": "People do it" }],
+        "items": [
+          { "text": "good soil", "bin": 0 },
+          { "text": "planting the seeds", "bin": 1 },
+          { "text": "fish in the river", "bin": 0 },
+          { "text": "mending the net", "bin": 1 }
+        ],
+        "hints": ["Would it be there if there were no people?", "Does it take hands to do it?"]
+      },
+      {
+        "type": "choose",
+        "say": "It does not snow all winter in a ski town. Who needs a new plan first?",
+        "options": [{ "text": "the ski teacher" }, { "text": "the dentist" }, { "text": "the bus driver" }],
+        "answer": 0,
+        "hints": ["Whose work needs snow?", "Can you ski on grass?"]
+      },
+      {
+        "type": "choose",
+        "say": "You see many boats, nets and gulls in a photo. What work do people do there?",
+        "options": [{ "text": "grow wheat" }, { "text": "catch fish" }, { "text": "dig for gold" }],
+        "answer": 1,
+        "hints": ["What is a net for?", "What do gulls hope to steal?"]
+      },
+      { "type": "done", "say": "You can look at the land and guess the work!", "offscreen": "Ask a grown-up: could you do your job anywhere, or does it need this place?" }
+    ]
+  }
+}

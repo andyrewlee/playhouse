@@ -1,0 +1,172 @@
+{
+  "id": "g7-w02-l05",
+  "order": 5,
+  "title": "Writing for task, purpose and audience, and revising for the reader",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.7.4", "W.7.5"],
+  "objective": "Your child names the task, audience and purpose of a piece of writing and shapes its development, organization and style to fit, so it is clear and coherent for its reader. With guidance and feedback from a writing partner, your child strengthens the unit story by checking how well it serves its purpose and audience: revising, rewriting a scene with a new approach and editing for conventions one pass at a time.",
+  "objectiveChild": "I can shape my writing for its task, purpose and audience, and revise, rewrite and edit it with feedback so it does its job for my reader.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The unit story draft from the writing folder",
+    "Sticky notes in three colors for Praise, Question and Polish",
+    "Two index cards for a TAP card and an editing checklist",
+    "Two colored pencils in different colors",
+    "A ruler or a strip of paper for editing line by line",
+    "A jar and slips of paper for a writing job jar",
+    "Lined paper",
+    "A pencil",
+    "A writing partner: a brother or sister, a cousin, a friend or you"
+  ],
+  "vocabulary": [
+    {"word": "task", "meaning": "The kind of writing you are doing, such as a story, a report, an email or instructions."},
+    {"word": "audience", "meaning": "The real person or group who will read the writing."},
+    {"word": "purpose", "meaning": "What the writing is meant to do for its reader: entertain, explain, persuade, comfort, make them laugh."},
+    {"word": "style", "meaning": "How the writing sounds: formal or informal, plain or playful, with short or long sentences, chosen to fit the reader and purpose."},
+    {"word": "revise", "meaning": "To change what the writing says or how it is shaped so it does its job better for the reader: add, remove, move or substitute."},
+    {"word": "misplaced modifier", "meaning": "A describing word or phrase in the wrong spot, so it seems to describe the wrong thing, as in 'Covered in sprinkles, Dad handed me the cupcake.'"}
+  ],
+  "prerequisites": ["g7-w02-l04"],
+  "checks": [
+    {
+      "id": "g7-w02-l05-c1",
+      "prompt": "Say: 'Here are two writing jobs about the same event, the day the class hamster escaped: a short report for the principal about what happened and what the class will do to keep it from happening again, and a funny story about it for your cousin, who is eight. For each one, tell me the task, audience, purpose and style. Then write the first four or five sentences of each.'",
+      "lookFor": "Report: formal style, facts in time order (when, what happened, how the hamster was found), a clear plan, no jokes or slang. Story: informal style, a hook, a funny detail right away, words an eight-year-old knows and suspense about where the hamster is. Each piece's details, order and style fit its reader and purpose, and your child can say why.",
+      "ifNotYet": "Fill in a TAP card for each job aloud first. Then ask 'What would the principal need to know first? What would make your cousin laugh first?' Write only the first sentence of each, compare them, and then continue. Try again the next day.",
+      "standards": ["W.7.4"],
+      "milestone": "Shapes the development, organization and style of two pieces to fit different tasks, purposes and audiences."
+    },
+    {
+      "id": "g7-w02-l05-c2",
+      "prompt": "Your child reads the unit story aloud to you or a writing partner after naming the audience. Give a praise, a question and a polish, and say what you felt at the end. Say: 'Compare what I felt with your TAP card. Revise to make the story do its job for your reader, using add, remove, move or substitute. Then rewrite one scene with a new approach and choose which version to keep.'",
+      "lookFor": "At least three revisions in one color, each aimed at the reader (answering the question, the polish and one place where the purpose or audience wasn't served); one scene rewritten in a genuinely different way; and a choice with a reason about the reader and purpose.",
+      "ifNotYet": "Revise for one sticky note at a time. For each, ask 'Is this about your purpose or your reader? Which move fixes it?' Offer two new approaches for the scene and let your child pick one to try.",
+      "standards": ["W.7.5"],
+      "milestone": "Revises and rewrites with feedback, focusing on how well the writing serves its purpose and audience, with the guidance the standard expects."
+    },
+    {
+      "id": "g7-w02-l05-c3",
+      "prompt": "Write this on paper and hand it over: 'last summer me and my cousin built a treehouse in her backyard. Hammering nails all afternoon, the sun burned our necks. it was a hot sticky day but we finished the floor. does anyone want lemonade called my aunt we raced to the porch.' Say: 'Edit it with the checklist, one pass at a time.'",
+      "lookFor": "'Last summer, my cousin and I built a treehouse in her backyard. As we hammered nails all afternoon, the sun burned our necks. It was a hot, sticky day, but we finished the floor. \"Does anyone want lemonade?\" called my aunt. We raced to the porch.' Capitals on Last, It, Does and We; my cousin and I; the misplaced modifier fixed (the sun wasn't hammering); a comma between hot and sticky and before but; quotation marks and a question mark for the dialogue; the run-on split.",
+      "ifNotYet": "Tell your child how many mistakes are hiding (about ten). Do one pass at a time together with the ruler under each line, and for the second sentence ask 'Who was hammering? Is that who the sentence says?'",
+      "standards": ["W.7.5"],
+      "milestone": "Edits for capitals, usage, modifiers, punctuation and spelling one pass at a time."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-w02-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Writing for task, purpose and audience, and revising for the reader",
+        "instructions_parent": "Your child writes each answer on the page; read the items aloud if that helps. For 10, have their unit story draft on the table.",
+        "items": [
+          {"type": "problem", "text": "What do task, audience and purpose decide about a piece of writing? Name three things.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Formal or informal? \"I am writing to request a change to Thursday's practice time.\"", "answer": "box"},
+          {"type": "problem", "text": "Rewrite in a formal style for a librarian: \"hey can i keep the book another week, not done lol\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name the task, audience, purpose and style for this job: \"A note to your neighbor explaining that your soccer ball broke their flowerpot and offering to replace it.\"", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Your reader says, \"I didn't feel scared at all, and you said it was a scary story.\" Name one revision move (add, remove, move or substitute) and say exactly what you would do.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Revising or editing? \"Cutting a funny scene because the story is for a sad goodbye card.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Revising or editing? \"Moving 'covered in mud' so it describes the dog and not the owner.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Fix the misplaced modifier: \"Running for the bus, my backpack fell open.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Edit, one pass at a time: \"on friday my sister and me found a small shy kitten under the porch. hiding behind the steps we heard it meow. can we keep it i asked my mom.\"", "answer": "lines", "lines": 5},
+          {"type": "write", "text": "Rewrite the opening of your unit story for a completely different audience (for example a five-year-old, or readers of a newspaper), and list three things you changed and why each fits the new reader.", "lines": 8}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Your child picks the opening that fits a formal report, sorts formal and informal style, picks feedback about purpose and audience, sorts revising from editing and picks the fix for a misplaced modifier.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Before you write, name the task, audience and purpose. When you revise, ask: is this doing its job for my reader?",
+        "show": {"text": "Task. Audience. Purpose. Style. Then revise: is it working for my reader?"}
+      },
+      {
+        "type": "choose",
+        "say": "Jonah is writing a report for the library's program director about what happened at the tide pools. Which opening fits that task, audience and purpose?",
+        "options": [
+          {"text": "You will NOT believe what happened at the beach. It was wild!"},
+          {"text": "On Saturday at about 10:55 a.m., a six-year-old participant walked out to the far ledge at Gull Point while the tide was rising. This report explains what happened and how she was brought back safely."},
+          {"text": "The water bit at my ankles like a hungry animal as I ran."}
+        ],
+        "answer": 1,
+        "hints": [
+          "The reader is a director, and the purpose is to explain clearly. Which opening is formal and gives the facts first?",
+          "Which opening tells when, where and what happened, and what the report is for?"
+        ],
+        "praise": "Yes! It is formal, clear and in time order, and it tells the director right away what the report is about."
+      },
+      {
+        "type": "sort",
+        "say": "Sort each sentence by its style: formal or informal.",
+        "bins": [{"text": "Formal"}, {"text": "Informal"}],
+        "items": [
+          {"text": "I would like to request an extension on the science project.", "bin": 0},
+          {"text": "The participants were returned to the stairs within two minutes.", "bin": 0},
+          {"text": "Ugh, the science project is so not happening by Friday.", "bin": 1},
+          {"text": "Honestly, the whole beach thing was kind of a mess.", "bin": 1}
+        ],
+        "hints": [
+          "Formal writing uses careful, complete sentences and no slang. Informal sounds like talking with a friend.",
+          "Look for words like ugh, so not, honestly and kind of. Those are informal."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Your story is meant to make your eight-year-old cousin laugh. Which feedback helps you most with your purpose and audience?",
+        "options": [
+          {"text": "The joke about the tax forms went over my head, and I think an eight-year-old would get lost there too. The part with the dog in the bathtub made me laugh out loud."},
+          {"text": "Nice job. I liked it."},
+          {"text": "You should use a bigger font."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Helpful feedback tells you how the reader experienced the writing. Which one talks about the reader and the purpose?",
+          "Which feedback tells you where the story worked and where it didn't for an eight-year-old?"
+        ],
+        "praise": "Right. It points to one place that worked and one that didn't for this reader, so you know exactly what to keep and what to change."
+      },
+      {
+        "type": "sort",
+        "say": "Is it revising (changing what the writing says or how it's shaped for the reader) or editing (fixing conventions)?",
+        "bins": [{"text": "Revising"}, {"text": "Editing"}],
+        "items": [
+          {"text": "Cut a scary scene because the story is for a five-year-old.", "bin": 0},
+          {"text": "Retell the opening from a different point of view.", "bin": 0},
+          {"text": "Add a line of dialogue so the reader understands why the character is angry.", "bin": 0},
+          {"text": "Add a comma between long and tiring in 'a long tiring day'.", "bin": 1},
+          {"text": "Capitalize the name of the food pantry.", "bin": 1},
+          {"text": "Change 'me and my friend went' to 'my friend and I went'.", "bin": 1}
+        ],
+        "hints": [
+          "Revising changes the content, order or approach. Editing fixes capitals, usage, punctuation and spelling.",
+          "Would the change make the reader experience the story differently, or just make it correct?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence fixes the misplaced modifier in 'Barking at the mail carrier, I found our dog by the window'?",
+        "options": [
+          {"text": "Barking at the mail carrier, I found our dog by the window."},
+          {"text": "I found, barking, our dog by the window at the mail carrier."},
+          {"text": "I found our dog by the window, barking at the mail carrier."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Who is barking at the mail carrier: the narrator or the dog?",
+          "Put the describing phrase right next to the one doing the barking."
+        ],
+        "praise": "Yes. Now the barking phrase sits right next to the dog, so it's clear who is barking."
+      },
+      {
+        "type": "done",
+        "say": "You revised like a writer who knows exactly who they're writing for!",
+        "offscreen": "Tell a grown-up who your unit story is for and one change you made because of that reader."
+      }
+    ]
+  }
+}

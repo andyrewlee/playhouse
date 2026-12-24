@@ -1,0 +1,186 @@
+{
+  "id": "g3-r02-l02",
+  "order": 2,
+  "title": "Main idea and key details",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.3.2", "RI.3.1"],
+  "objective": "Your child finds the main idea of a science text about fall leaves and of each of its paragraphs, recounts the key details, and explains how each detail supports the main idea. They learn the difference between the topic (what the text is about) and the main idea (what the author says about it).",
+  "objectiveChild": "I can find the main idea of a text, tell the key details and explain how they support the main idea.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The text Why Leaves Change Color in this lesson, printed or copied in large type",
+    "Two leaves, one green and one colored, or a photo of a tree in fall",
+    "4 paper cups",
+    "A small hardcover book",
+    "Index cards",
+    "Sticky notes",
+    "A marker",
+    "A pencil",
+    "Strips of paper"
+  ],
+  "vocabulary": [
+    {"word": "topic", "meaning": "What a text is about, in a word or two, such as fall leaves."},
+    {"word": "main idea", "meaning": "The most important point the author makes about the topic, said in one sentence."},
+    {"word": "key detail", "meaning": "A fact that helps prove or explain the main idea."},
+    {"word": "chlorophyll", "meaning": "The green material in leaves that uses sunlight to make food for the plant."},
+    {"word": "recount", "meaning": "To tell the important parts again in your own words, in order."}
+  ],
+  "prerequisites": ["g3-r02-l01"],
+  "checks": [
+    {
+      "id": "g3-r02-l02-c1",
+      "prompt": "Ask: 'What is the topic of Why Leaves Change Color? What is the main idea? Say the main idea in one sentence.'",
+      "lookFor": "Topic: fall leaves, or why leaves change color. Main idea: leaves change color and fall because the tree stops making green chlorophyll and gets ready for winter. Your child says a full sentence, not just a word.",
+      "ifNotYet": "Ask 'What is the text about?' for the topic. Then ask 'What does the author want you to know about fall leaves?' and help your child start with 'Leaves change color because...'",
+      "standards": ["RI.3.2"],
+      "milestone": "States the topic and the main idea of a science text in one clear sentence, without help."
+    },
+    {
+      "id": "g3-r02-l02-c2",
+      "prompt": "Ask: 'Tell me three key details, and explain how each one supports the main idea.'",
+      "lookFor": "Three of: the tree stops making chlorophyll when days get shorter; yellow and orange were hidden under the green; some trees make new red colors; a layer cuts the leaf off the branch; dropping leaves saves water in winter. Each is linked to the main idea with because or so.",
+      "ifNotYet": "Play Main idea table: put the main idea card on top and ask your child to find one sentence in each paragraph that holds it up.",
+      "standards": ["RI.3.2", "RI.3.1"],
+      "milestone": "Recounts three key details and explains how each supports the main idea."
+    },
+    {
+      "id": "g3-r02-l02-c3",
+      "prompt": "Ask: 'What is the main idea of the paragraph that starts Red and purple are different?'",
+      "lookFor": "Some trees, such as many maples, make new red colors in fall, and sunny days and cool nights make the reds brightest.",
+      "ifNotYet": "Reread the paragraph and ask 'What is every sentence here talking about?' Then help your child say it in one sentence.",
+      "standards": ["RI.3.2"],
+      "milestone": "Names the main idea of one paragraph in a longer text."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-r02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Main idea and key details",
+        "instructions_parent": "Reread the text, with your child reading paragraphs 3 and 5 on their own. Read each task aloud; your child writes the answers on the lines and circles the choice in problem 8, then tells you why.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Your cousin Rosa asks what the article is about. In a few words, what is its topic?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What is the main idea of the whole text? Write it in one sentence.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What is the main idea of paragraph 2?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What is the main idea of paragraph 3?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What is the main idea of paragraph 6?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Hiroko's birch tree turns yellow every October. Which key detail explains where the yellow comes from?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "How does the detail about the thin layer of cells support the main idea?", "answer": "lines", "lines": 2},
+          {"type": "choice", "text": "Which of these is NOT a key detail? Why?", "choices": ["Sunny days and cool nights make brighter reds", "Leaves are fun to collect"]},
+          {"type": "problem", "text": "Your grandma lives where leaves never change color. Recount the text for her in three or four sentences, in order, using the key details.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Tariq says the main idea is \"Maple leaves are red.\" Explain why that is a detail, not the main idea.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read Why Leaves Change Color together before this game. Your child picks main ideas, sorts key details and spots a detail that doesn't support the main idea.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "The topic is what a text is about. The main idea is the big point the author makes about it. Key details hold the main idea up, like legs hold up a table.",
+        "show": {"text": "Topic: bats. Main idea: bats are flying mammals that find food at night by echolocation."}
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is the main idea of the whole text?",
+        "options": [
+          {"text": "Maple leaves can turn bright red."},
+          {"text": "Leaves change color and fall because the tree is getting ready for winter."},
+          {"text": "Leaves are green in summer."}
+        ],
+        "answer": 1,
+        "hints": [
+          "The main idea is bigger than one fact. It covers every paragraph.",
+          "Which sentence could be true about the shorter days, the colors and the falling leaves all at once?"
+        ],
+        "praise": "Yes. That sentence covers the whole text. The others are details."
+      },
+      {
+        "type": "choose",
+        "say": "Which is the topic, not the main idea?",
+        "options": [
+          {"text": "Fall leaves"},
+          {"text": "Trees stop making chlorophyll in fall."},
+          {"text": "Dropping leaves helps a tree save water in winter."}
+        ],
+        "answer": 0,
+        "hints": [
+          "A topic is short, often just a word or two.",
+          "Which one names what the text is about without saying anything about it?"
+        ],
+        "praise": "Right. The topic is just what the text is about. The main idea says something about it."
+      },
+      {
+        "type": "choose",
+        "say": "What is the main idea of the paragraph that says a leaf works like a tiny food factory?",
+        "options": [
+          {"text": "Trees need water from their roots."},
+          {"text": "Leaves fall when the wind blows."},
+          {"text": "In summer, green chlorophyll makes food for the tree and hides the other colors."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Read that paragraph again. What is every sentence talking about?",
+          "The paragraph talks about a green material and what it does in summer. Which choice says that?"
+        ],
+        "praise": "Yes. You found the main idea of one paragraph."
+      },
+      {
+        "type": "sort",
+        "say": "Main idea: trees change their leaves to get ready for winter. Does each detail support it?",
+        "bins": [{"text": "Supports the main idea"}, {"text": "Does not support it"}],
+        "items": [
+          {"text": "With less sunlight, the tree stops making chlorophyll.", "bin": 0},
+          {"text": "A thin layer cuts the leaf off from the branch.", "bin": 0},
+          {"text": "Some people like to jump in piles of leaves.", "bin": 1},
+          {"text": "Bats hang upside down in hollow trees.", "bin": 1}
+        ],
+        "hints": [
+          "Ask about each one: does it help explain how a tree gets ready for winter?",
+          "Two of these are not even in the leaf text. Which two?"
+        ],
+        "praise": "Good sorting. Only details that help prove the main idea are key details."
+      },
+      {
+        "type": "choose",
+        "say": "Which key detail explains WHY a tree drops its leaves?",
+        "options": [
+          {"text": "Birch leaves turn yellow."},
+          {"text": "New leaves open in spring."},
+          {"text": "Leaves lose water into the air, and frozen ground gives roots little water."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Find the paragraph that asks why a tree would drop its leaves.",
+          "What does a tree need to save in winter?"
+        ],
+        "praise": "Yes. A bare tree loses less water, so it can rest safely all winter."
+      },
+      {
+        "type": "choose",
+        "say": "Why does the author tell us yellow was in the leaf all summer?",
+        "options": [
+          {"text": "To show that the yellow appears when the green fades away."},
+          {"text": "To tell us yellow is the author's favorite color."},
+          {"text": "To explain why leaves fall off."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Find the sentence about colors that were in the leaf all along.",
+          "What happens to the green in fall? What can you see then?"
+        ],
+        "praise": "Right. That detail supports the main idea by explaining where the colors come from."
+      },
+      {
+        "type": "done",
+        "say": "You found main ideas and the details that hold them up!",
+        "offscreen": "Pick up a leaf outside or look at a tree out the window. Tell your grown-up the main idea of the leaf text in one sentence and two details that prove it."
+      }
+    ]
+  }
+}

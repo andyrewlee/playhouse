@@ -1,0 +1,153 @@
+{
+  "id": "g7-m01-l01",
+  "order": 1,
+  "title": "Unit rates with fractions",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.RP.A.1", "MP6"],
+  "objective": "Your child finds unit rates when one or both quantities are fractions, such as walking 1/2 mile every 1/4 hour, which is (1/2) ÷ (1/4) = 2 miles per hour. They work with lengths, areas, recipes in like units and rates in different units, write the rate as a fraction divided by a fraction, divide by multiplying by the reciprocal, and always name the units of the answer.",
+  "objectiveChild": "I can find a unit rate when the amounts are fractions, and say what the 1 is.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Measuring cups: 1/4 cup, 1/2 cup and 1 cup",
+    "About 3 cups of dry rice",
+    "Two cereal bowls",
+    "A baking sheet",
+    "Sticky notes or scrap paper for labels",
+    "An index card and a marker",
+    "A ruler",
+    "Paper and a pencil",
+    "A calculator for checking"
+  ],
+  "vocabulary": [
+    {"word": "rate", "meaning": "A ratio that compares two quantities with different units, such as miles and hours."},
+    {"word": "unit rate", "meaning": "How much of one quantity goes with exactly 1 of the other, such as 2 miles per hour."},
+    {"word": "complex fraction", "meaning": "A fraction with a fraction in its top, its bottom or both, such as (1/2) ÷ (1/4) written as one fraction bar over another."},
+    {"word": "reciprocal", "meaning": "The number you get by flipping a fraction upside down. The reciprocal of 3/4 is 4/3, and a number times its reciprocal is 1."}
+  ],
+  "prerequisites": ["g6-m01-l02", "g6-m03-l04"],
+  "checks": [
+    {
+      "id": "g7-m01-l01-c1",
+      "prompt": "Say: 'Ana walks 1/2 mile every 1/4 hour. What is her speed in miles per hour? Show me two ways: with a double number line and with division.'",
+      "lookFor": "2 miles per hour. On the double number line, four quarter hours make 1 hour and four halves of a mile make 2 miles. With division, (1/2) ÷ (1/4) = 1/2 × 4 = 2. Your child says the units.",
+      "ifNotYet": "Draw a double number line with hours on top marked 0, 1/4, 2/4, 3/4 and 1, and miles below. Fill in 1/2 mile under each new quarter hour, one at a time. Do one fraction rate a day this way for a week, then ask again.",
+      "standards": ["7.RP.A.1"],
+      "milestone": "All checks right on one day, with the units named."
+    },
+    {
+      "id": "g7-m01-l01-c2",
+      "prompt": "Say: 'Lee paints 1 1/2 square meters of wall in 3/4 of an hour. How many square meters does Lee paint per hour? How many hours does 1 square meter take?'",
+      "lookFor": "2 square meters per hour, because (3/2) ÷ (3/4) = 3/2 × 4/3 = 2. The other unit rate is 1/2 hour per square meter. Your child changes 1 1/2 to 3/2 before dividing.",
+      "ifNotYet": "Write 1 1/2 as 3/2 first and say 'square meters on top, hours on the bottom'. Ask 'How many 3/4 hours are in 1 hour?' Find one area rate a day for a week, then ask again.",
+      "standards": ["7.RP.A.1"],
+      "milestone": "All checks right on one day, with the units named."
+    },
+    {
+      "id": "g7-m01-l01-c3",
+      "prompt": "Say: 'A punch recipe uses 2/3 cup of juice for every 1/4 cup of syrup. How many cups of juice go with 1 cup of syrup?'",
+      "lookFor": "2 2/3 cups of juice per cup of syrup: (2/3) ÷ (1/4) = 2/3 × 4 = 8/3. Your child may also reason that 4 quarter cups of syrup need 4 × 2/3 = 8/3 cups of juice.",
+      "ifNotYet": "Fill a 1/4 cup four times to make 1 cup and say '2/3 cup of juice for each one'. Write 2/3 + 2/3 + 2/3 + 2/3, then 4 × 2/3. Do one recipe rate a day for a week, then ask again.",
+      "standards": ["7.RP.A.1", "MP6"],
+      "milestone": "All checks right on one day, with the units named."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Unit rates with fractions",
+        "instructions_parent": "Your child shows the division for each problem in the work space and writes the answer with its units. A calculator is for checking only.",
+        "items": [
+          {"type": "problem", "text": "A hiking group covers 12 miles in 3 hours. What is its speed in miles per hour?", "answer": "box", "work": 0.5, "box_width": 2.0},
+          {"type": "problem", "text": "Amara walks the dog 1/2 mile every 1/4 hour. What is the speed in miles per hour?", "answer": "box", "work": 0.7, "box_width": 2.0},
+          {"type": "problem", "text": "A snail crawls 1/4 foot in 1/2 minute. What is its speed in feet per minute?", "answer": "box", "work": 0.7, "box_width": 2.0},
+          {"type": "problem", "text": "Nadia's muffin recipe uses 3/4 cup of oats for every 1/2 cup of yogurt. How many cups of oats go with 1 cup of yogurt?", "answer": "box", "work": 0.7, "box_width": 2.0},
+          {"type": "problem", "text": "Hyun-woo tiles 1 1/2 square meters of floor in 3/4 hour. How many square meters per hour? How many hours per square meter?", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "problem", "text": "A canoe drifting on a lazy river goes 2/5 mile in 2/3 hour. What is its speed in miles per hour?", "answer": "box", "work": 0.7, "box_width": 2.0},
+          {"type": "problem", "text": "Rosa mows 5/6 of an acre in 1 1/4 hours. How many acres does Rosa mow per hour?", "answer": "box", "work": 0.7, "box_width": 2.0},
+          {"type": "problem", "text": "Aiyana jogs 2/3 mile in 1/6 hour. Tomás jogs 3/4 mile in 1/4 hour. Who is faster, and by how much?", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "problem", "text": "Hamid says (1/2) ÷ (1/4) = 1/8. Explain the mistake and give the right answer.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Walking 1/2 mile every 1/4 hour: four quarter hours make an hour, so that is 2 miles in 1 hour. Dividing gives the same unit rate.", "show": [{"text": "(1/2) ÷ (1/4)"}, {"text": "= 1/2 × 4"}, {"text": "= 2 miles per hour"}]},
+      {
+        "type": "choose",
+        "say": "Ana walks 1/2 mile every 1/4 hour. What is her speed in miles per hour?",
+        "options": [{"text": "1/8 mile per hour"}, {"text": "1/2 mile per hour"}, {"text": "2 miles per hour"}],
+        "answer": 2,
+        "hints": [
+          "How many quarter hours fit in 1 hour?",
+          "She walks 1/2 mile in each of those quarter hours. Add up all the halves."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A recipe uses 3/4 cup of flour for every 1/2 cup of milk. How many cups of flour go with 1 cup of milk?",
+        "options": [{"text": "3/8 cup of flour"}, {"text": "1 1/2 cups of flour"}, {"text": "2/3 cup of flour"}],
+        "answer": 1,
+        "hints": [
+          "How many half cups of milk make 1 cup?",
+          "Each half cup of milk needs 3/4 cup of flour. What is 3/4 + 3/4?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Lee paints 1 1/2 square meters of wall in 3/4 hour. What is the unit rate in square meters per hour?",
+        "options": [{"text": "2 square meters per hour"}, {"text": "1 1/8 square meters per hour"}, {"text": "1/2 square meter per hour"}],
+        "answer": 0,
+        "hints": [
+          "Write 1 1/2 as an improper fraction. Then which number goes on top: square meters or hours?",
+          "Divide 3/2 by 3/4 by multiplying 3/2 by the reciprocal of 3/4."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these walkers in order of speed, from slowest to fastest.",
+        "items": [{"text": "1/3 mile in 1/2 hour"}, {"text": "1/2 mile in 1/2 hour"}, {"text": "1/2 mile in 1/4 hour"}, {"text": "3/4 mile in 1/4 hour"}],
+        "hints": [
+          "Find each unit rate: miles divided by hours.",
+          "The speeds are 1, 2/3, 3 and 2 miles per hour, but not in that order. Which is smallest?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each rate: is it 2 miles per hour or not?",
+        "bins": [{"text": "2 miles per hour"}, {"text": "Not 2 miles per hour"}],
+        "items": [
+          {"text": "1/2 mile in 1/4 hour", "bin": 0},
+          {"text": "1 mile in 1/2 hour", "bin": 0},
+          {"text": "1/4 mile in 1/8 hour", "bin": 0},
+          {"text": "1/2 mile in 1/2 hour", "bin": 1},
+          {"text": "1/4 mile in 1/2 hour", "bin": 1},
+          {"text": "2/3 mile in 1/6 hour", "bin": 1}
+        ],
+        "hints": [
+          "For each rate, divide the miles by the hours.",
+          "A speed of 2 miles per hour means the miles are always twice the hours. Is each mile amount twice its hour amount?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ben says (1/2) ÷ (1/4) is 1/8. What went wrong?",
+        "options": [{"text": "Nothing. Ben is right."}, {"text": "He should have flipped 1/2 instead of 1/4."}, {"text": "He multiplied instead of dividing. The answer is 2."}],
+        "answer": 2,
+        "hints": [
+          "What is 1/2 × 1/4? Is that what Ben got?",
+          "Dividing by 1/4 is the same as multiplying by its reciprocal. What is the reciprocal of 1/4?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found unit rates with fractions by dividing, and you named the units every time.",
+        "offscreen": "Time yourself walking across a room or a yard. Use a fraction of a minute and a fraction of the distance to find your speed per minute."
+      }
+    ]
+  }
+}

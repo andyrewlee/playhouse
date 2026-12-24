@@ -1,0 +1,168 @@
+{
+  "id": "g8-w04-l05",
+  "order": 5,
+  "title": "Writing for an audience, revising and publishing",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["WHST.6-8.4", "WHST.6-8.5", "WHST.6-8.6"],
+  "objective": "Your child writes about how railroads created standard time zones in 1883, producing clear and coherent writing whose development, organization and style fit a chosen task, purpose and audience. With guidance and support from you, they develop and strengthen it by planning, revising, editing, rewriting or trying a new approach, focusing on how well the purpose and audience are served. Then they use technology, including the internet with you in charge of sharing, to produce and publish it, with a table that presents how the information relates clearly and efficiently.",
+  "objectiveChild": "I can write so a piece fits its task, purpose and reader, use feedback to revise it or try a new approach, and publish it on a computer with a table that shows how the facts connect.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The background and the three drafts in this lesson, copied or printed",
+    "A globe or a ball",
+    "A flashlight",
+    "A computer, laptop or tablet with a writing program that makes tables",
+    "A printer, if you have one",
+    "An index card for the feedback questions",
+    "Six index cards for audience cards",
+    "Sticky notes",
+    "Lined paper",
+    "A pencil",
+    "A red pen",
+    "A timer"
+  ],
+  "vocabulary": [
+    {"word": "task", "meaning": "The kind of writing you are making, such as a museum label, a lab report or a picture book page."},
+    {"word": "purpose", "meaning": "What a piece of writing is for: to inform, explain, persuade or entertain."},
+    {"word": "audience", "meaning": "The people who will read the writing, and what they already know."},
+    {"word": "development", "meaning": "How much a piece explains, and with which facts and examples."},
+    {"word": "revise", "meaning": "To change what a piece says or how it is organized so it works better for its reader."},
+    {"word": "edit", "meaning": "To fix spelling, punctuation and grammar, usually after revising."},
+    {"word": "publish", "meaning": "To produce a finished copy for readers, such as a printed page or a saved file."},
+    {"word": "standard time", "meaning": "One clock time shared by every place in a time zone, instead of each town's own time by the Sun."}
+  ],
+  "prerequisites": ["g8-w04-l04", "g8-w02-l05", "g8-w02-l06"],
+  "checks": [
+    {
+      "id": "g8-w04-l05-c1",
+      "prompt": "Say: 'Tell me the task, purpose and audience of your piece in one sentence. Then show me one thing you explained, one thing you put first and one word you chose because of that reader.'",
+      "lookFor": "A clear sentence naming the task (such as a science fair panel), the purpose (to explain why towns had different times) and the audience (judges who know science but not this history); and choices of development, organization and style that fit, such as explaining 15 degrees an hour for judges, opening with the problem for museum visitors, or short everyday words for a young child.",
+      "ifNotYet": "Read Draft A and Draft B side by side and ask 'Which sentence would be wrong in the other one, and why?' Then have your child say their own reader aloud before writing again.",
+      "standards": ["WHST.6-8.4"],
+      "milestone": "Produces clear and coherent writing in which the development, organization and style are appropriate to task, purpose and audience."
+    },
+    {
+      "id": "g8-w04-l05-c2",
+      "prompt": "Put the first draft and the published piece side by side. Say: 'Show me two changes you made because of feedback and one new approach you tried, and tell me how each helps your reader. Then show me how your table shows the relationship between the cities and their times.'",
+      "lookFor": "At least two changes to content or order (not only spelling) tied to a feedback question about purpose or audience, a new approach tried (such as questions and answers or a table), and a typed, saved or printed piece with a heading and a table placed where it helps, explained as showing every city against the same noon at a glance.",
+      "ifNotYet": "Ask one feedback question at a time and revise after each. At the computer, start from a document with the heading and an empty table already made.",
+      "standards": ["WHST.6-8.5", "WHST.6-8.6"],
+      "milestone": "With support, develops and strengthens writing by revising or trying a new approach, and uses technology to produce and publish writing that presents relationships between ideas clearly."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-w04-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Writing for an audience, revising and publishing",
+        "instructions_parent": "Keep the background and your child's typed piece nearby. Items 6 to 8 are about other topics. Item 8 needs a computer: sit with your child, and send or share the piece yourself if you choose to.",
+        "items": [
+          {"type": "passage", "part": "Background: how railroads changed the clocks (written for this lesson)"},
+          {"type": "problem", "text": "Name the task, purpose and audience of Draft A.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Rewrite Draft C so a 7-year-old could understand it.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "A friend read Haruto's science fair panel on time zones and wrote: \"A judge won't know why 15 degrees matters.\" Write one sentence you could add to fix it.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The Earth turns 1 degree every 4 minutes. Philadelphia is about 2 degrees east of Washington, D.C. About what time was it in Philadelphia when it was noon in Washington? Explain in one sentence.", "answer": "lines", "lines": 2, "work": 0.5},
+          {"type": "problem", "text": "Which is the better way to show the four time zones and one city in each: a paragraph, a table or a map? Explain your choice.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Your homeschool group is making signs about why we have leap years (the Earth takes about 365 and a quarter days to go around the Sun). Write one sentence for a museum label for adults and one for a 7-year-old.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Ingrid's first draft for the history fair, on the Pony Express, is a list of 12 facts with no order. A friend says \"I couldn't tell what your main point was.\" Name two ways to revise it, including one new approach.", "answer": "lines", "lines": 3},
+          {"type": "write", "text": "Choose a reader (a younger cousin, a grandparent or a museum visitor) and write a short explanation of why your area is in the time zone it is in. Then type it on a computer with a grown-up, with a heading and a table or a picture, and print it or save it.", "lines": 8}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read the background and the three drafts together before this game. Your child matches drafts to their readers, picks the sentence that fits an audience, picks a revision that answers feedback, picks a new approach and picks the tool that shows a relationship best.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Write for a task, a purpose and a reader. Use feedback to revise, or try a new approach. Then publish it with a table or picture that shows how the facts connect.",
+        "show": {"text": "Who is it for? What is it for? Revise. Publish."}
+      },
+      {
+        "type": "sort",
+        "say": "Which sentence fits which reader?",
+        "bins": [{"text": "A 7-year-old"}, {"text": "A science fair judge"}],
+        "items": [
+          {"text": "The Sun is high in different places at different times.", "bin": 0},
+          {"text": "The Earth turns 15 degrees of longitude every hour.", "bin": 1},
+          {"text": "Trains got very mixed up.", "bin": 0},
+          {"text": "Towns 1 degree apart kept clocks about 4 minutes apart.", "bin": 1},
+          {"text": "Everyone in one part sets their clocks the same.", "bin": 0},
+          {"text": "In 1883, railroads adopted four standard time zones.", "bin": 1}
+        ],
+        "hints": [
+          "Think about what each reader already knows, and which words they can read.",
+          "Short sentences with everyday words fit a young child. Degrees, longitude and dates fit a judge."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Draft C was meant for 7-year-olds. What is wrong with it?",
+        "options": [
+          {"text": "Its facts are wrong."},
+          {"text": "It is too short."},
+          {"text": "Its facts are right, but its words and sentences are far too hard for that reader."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Check the facts against the background. Then imagine reading it to a 7-year-old.",
+          "Synchronization and municipalities are true but hard. Is the problem the facts or the fit?"
+        ],
+        "praise": "Yes. Writing can be accurate and still miss its audience."
+      },
+      {
+        "type": "choose",
+        "say": "Feedback on a museum handout says: Visitors won't know what longitude is. Which revision responds to it best?",
+        "options": [
+          {"text": "Add: Longitude measures how far east or west a place is, in degrees."},
+          {"text": "Fix the spelling of every word."},
+          {"text": "Make the title bigger."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Good revision answers what the reader needs.",
+          "Spelling and a bigger title don't explain anything. Which choice gives the visitor what was missing?"
+        ],
+        "praise": "Right. You changed the content to meet the reader's need, which is what revising means."
+      },
+      {
+        "type": "choose",
+        "say": "A history fair draft is a list of 12 facts with no order, and a reader couldn't find the main point. Which is a new approach, not just a small fix?",
+        "options": [
+          {"text": "Change one word in fact 7."},
+          {"text": "Rebuild it as a timeline poster with a main point at the top."},
+          {"text": "Add an exclamation mark."}
+        ],
+        "answer": 1,
+        "hints": [
+          "A new approach changes the shape of the whole piece.",
+          "One word and one punctuation mark leave the list as it was. Which choice rebuilds it?"
+        ],
+        "praise": "Exactly. Sometimes rewriting in a new shape works better than patching the old one."
+      },
+      {
+        "type": "choose",
+        "say": "You want readers to compare the local time in five cities when it was noon in Washington. Which shows that relationship most clearly and efficiently?",
+        "options": [
+          {"text": "A photo of an old train"},
+          {"text": "A long paragraph listing the times"},
+          {"text": "A table with each city and its local time"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which tool lines the cities up side by side?",
+          "A photo shows no times, and a paragraph makes the reader dig. Which one shows the pattern at a glance?"
+        ],
+        "praise": "Yes. A table puts every city against the same noon, so the pattern shows at once."
+      },
+      {
+        "type": "done",
+        "say": "You wrote for a real reader, revised with feedback and published your work!",
+        "offscreen": "Explain time zones to someone in your family in three sentences. Ask them one question afterward to check what they understood."
+      }
+    ]
+  }
+}

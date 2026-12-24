@@ -1,0 +1,136 @@
+{
+  "id": "g8-l01-l03",
+  "order": 3,
+  "title": "Verb moods: indicative, imperative, interrogative, conditional and subjunctive",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.8.1.c"],
+  "objective": "Your child forms and uses verbs in the five moods, which show the speaker's attitude toward an action: the indicative states a fact or opinion (The museum opens at ten), the imperative gives a command or request (Meet me at the museum), the interrogative asks (When does the museum open?), the conditional uses would, could or might for what would happen under a condition (We would go if we had time), and the subjunctive expresses wishes, demands and things contrary to fact (I wish the museum were open late; The guide asks that every visitor stay together). They name the mood of a sentence and form the subjunctive correctly with were and with the plain form of the verb.",
+  "objectiveChild": "I can name and use the five verb moods, including the subjunctive with were.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Five slips of paper",
+    "Five paper cups",
+    "Sticky notes",
+    "Index cards",
+    "A marker",
+    "Lined paper",
+    "A pencil",
+    "A phone for sending a text",
+    "A die"
+  ],
+  "vocabulary": [
+    {"word": "mood", "meaning": "The form of a verb that shows how the speaker means a sentence: as a fact, a command, a question, a possibility or a wish."},
+    {"word": "indicative mood", "meaning": "States a fact or an opinion: The bus leaves at noon. Most sentences are indicative."},
+    {"word": "imperative mood", "meaning": "Gives a command or makes a request. The subject you is understood: Close the gate."},
+    {"word": "interrogative mood", "meaning": "Asks a question: Did the bus leave?"},
+    {"word": "conditional mood", "meaning": "Says what would, could or might happen if something else were true: We would win if Jo played."},
+    {"word": "subjunctive mood", "meaning": "Expresses a wish, a demand or something that is not true. It uses were (If I were taller) or the plain verb after words like insist that (The coach insists that he be on time)."}
+  ],
+  "prerequisites": ["g8-l01-l02"],
+  "checks": [
+    {
+      "id": "g8-l01-l03-c1",
+      "prompt": "Write these five sentences: 'Bring a jacket.' 'If I were you, I would bring a jacket.' 'Did you bring a jacket?' 'You might need a jacket.' 'I brought a jacket.' Ask your child to name the mood of each and give a clue word or mark for each.",
+      "lookFor": "Bring a jacket: imperative (a command, you understood). If I were you, I would bring a jacket: subjunctive in the if clause (were, not true) and conditional in the main clause (would). Did you bring a jacket?: interrogative (a question). You might need a jacket: conditional (might). I brought a jacket: indicative (a statement of fact).",
+      "ifNotYet": "Play Mood roll for a few days, rolling the die and writing one sentence about a family member in the mood that comes up.",
+      "standards": ["L.8.1.c"],
+      "milestone": "Secure: all five named with a clue for each."
+    },
+    {
+      "id": "g8-l01-l03-c2",
+      "prompt": "Write: 'If I was the principal, I would make lunch longer.' and 'The doctor recommends that Grandpa rests every afternoon.' Ask your child to fix the verb in each and explain why.",
+      "lookFor": "If I were the principal (subjunctive were, because it is not true). The doctor recommends that Grandpa rest every afternoon (subjunctive: the plain form rest after recommends that, with no -s).",
+      "ifNotYet": "For a few days, your child writes one wish (I wish ... were) and one recommendation (It is important that ... plus the plain verb) and checks the verb against the rule card.",
+      "standards": ["L.8.1.c"],
+      "milestone": "Secure: both verbs fixed with the reason."
+    },
+    {
+      "id": "g8-l01-l03-c3",
+      "prompt": "Say: 'Write three sentences about the weekend: one in the conditional mood, one with the subjunctive to describe something that isn't true, and one in the imperative.'",
+      "lookFor": "Three correct sentences, such as We could go hiking on Saturday. If it were summer, we would swim in the lake. Pack the snacks tonight. The subjunctive sentence uses were (or the plain verb after a demand) for something not true.",
+      "ifNotYet": "For a few days, your child turns one ordinary statement a day into all five moods (The dog walks. Walk the dog. Does the dog walk? The dog would walk if... I wish the dog were...).",
+      "standards": ["L.8.1.c"],
+      "milestone": "Secure: three correct sentences in the moods asked."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-l01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Verb moods: indicative, imperative, interrogative, conditional and subjunctive",
+        "instructions_parent": "Your child works through the page and writes each answer on the lines. For 1 to 5, your child writes the mood in the box.",
+        "items": [
+          {"type": "info", "text": "For 1 to 5, name the mood: indicative, imperative, interrogative, conditional or subjunctive."},
+          {"type": "problem", "text": "Please turn off the porch light.", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "Turn off the lights before you leave the garage.", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "The lights were left on all night.", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "I would turn them off if I could reach the switch.", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "Why are the lights still on at two in the morning?", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "Fix: If Marcus was here, he would know the answer to the trivia question.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fix: Ms. Oyelaran requires that every student turns in a draft by Friday.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fix or explain why it is right: If the corner store is open until nine, we will buy milk.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a sentence in the subjunctive about an animal you are not.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write one sentence that is both subjunctive and conditional.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "A verb's mood shows how you mean the sentence: as a fact, a command, a question, a possibility or a wish.", "show": {"text": "Indicative: The museum opens at ten. Imperative: Meet me at the museum. Interrogative: When does the museum open? Conditional: We would go if we had time. Subjunctive: I wish the museum were open late."}},
+      {
+        "type": "choose",
+        "say": "Which sentence is in the imperative mood?",
+        "options": [{"text": "The gate is closed."}, {"text": "Close the gate behind you."}, {"text": "Is the gate closed?"}],
+        "answer": 1,
+        "hints": ["The imperative tells someone to do something. Which sentence gives an order?", "In a command, the subject you is not said out loud. Which sentence starts right with the verb?"]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the sentences by mood.",
+        "bins": [{"text": "Indicative: states"}, {"text": "Interrogative: asks"}, {"text": "Conditional: would, could or might"}],
+        "items": [
+          {"text": "The bus leaves at noon.", "bin": 0},
+          {"text": "I finished the essay.", "bin": 0},
+          {"text": "Did you finish the essay?", "bin": 1},
+          {"text": "Who left the door open?", "bin": 1},
+          {"text": "I would call, but my phone died.", "bin": 2},
+          {"text": "We might win if Jo plays.", "bin": 2}
+        ],
+        "hints": ["First look for a question mark. Then look for would, could or might.", "Sentences that just tell a fact, with no question and no would, could or might, are indicative."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence uses the subjunctive correctly?",
+        "options": [{"text": "If I was the coach, I would rest the starters."}, {"text": "If I am the coach, I would rest the starters."}, {"text": "If I were the coach, I would rest the starters."}],
+        "answer": 2,
+        "hints": ["The speaker isn't really the coach. What form of be goes with something untrue?", "For a wish or an untrue if, the subjunctive uses one form of be for every subject, even I."]
+      },
+      {
+        "type": "choose",
+        "say": "Which verb completes it? The rules require that every hiker ___ a whistle.",
+        "options": [{"text": "carry"}, {"text": "carries"}, {"text": "carried"}],
+        "answer": 0,
+        "hints": ["After words like require that, insist that or recommend that, the verb is in the subjunctive. Does it take an -s?", "The subjunctive uses the plain form of the verb, the form you would put after to."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence describes something contrary to fact, something that is not true?",
+        "options": [{"text": "If the river were deeper, boats could reach the town."}, {"text": "The river is deep enough for boats."}, {"text": "Can boats reach the town?"}],
+        "answer": 0,
+        "hints": ["Which sentence imagines a different world from the real one?", "Look for the subjunctive were in an if clause."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is in the interrogative mood?",
+        "options": [{"text": "The package has arrived."}, {"text": "Check whether the package has arrived."}, {"text": "Has the package arrived?"}],
+        "answer": 2,
+        "hints": ["The interrogative asks a direct question. Which one ends with a question mark?", "Check whether... gives a command, so it is imperative, even though it is about a question."]
+      },
+      {"type": "done", "say": "You named the five moods and used the subjunctive with were and the plain verb.", "offscreen": "Make one wish out loud with I wish ... were. Then give one polite command."}
+    ]
+  }
+}

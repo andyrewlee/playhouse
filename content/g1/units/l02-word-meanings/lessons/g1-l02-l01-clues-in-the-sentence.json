@@ -1,0 +1,127 @@
+{
+  "id": "g1-l02-l01",
+  "order": 1,
+  "title": "Clues in the sentence",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.1.4.a", "L.1.6"],
+  "objective": "Your child uses the other words in a sentence as clues to work out what a new word or phrase means (drowsy, soggy, all ears). Your child then tries the new words out loud in their own sentences, using because to tell why.",
+  "objectiveChild": "I can use the words around a new word to figure out what it means.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "8 index cards",
+    "A marker",
+    "Sticky notes",
+    "A cereal bowl",
+    "A spoon",
+    "A napkin",
+    "A magnifying glass or a paper tube for a pretend one",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "clue", "meaning": "A hint that helps you figure something out."},
+    {"word": "meaning", "meaning": "What a word tells us, or what it is about."},
+    {"word": "drowsy", "meaning": "Sleepy, like when your eyes want to close."},
+    {"word": "soggy", "meaning": "Wet and soft, like cereal left in milk too long."},
+    {"word": "all ears", "meaning": "Listening very closely."},
+    {"word": "because", "meaning": "A joining word that tells why: I was drowsy because I stayed up late."}
+  ],
+  "prerequisites": ["g1-l01-l06"],
+  "checks": [
+    {
+      "id": "g1-l02-l01-c1",
+      "prompt": "Say: 'It was chilly outside, so I put on my hat and gloves. What does chilly mean? Which words helped you know?'",
+      "lookFor": "Cold, and your child points to a clue such as hat and gloves.",
+      "ifNotYet": "Play Word detective at story time for a few days: stop at one new word, read the whole sentence again, and ask, 'What else does the sentence tell us?'",
+      "standards": ["L.1.4.a"],
+      "milestone": "Secure: the right meaning and a clue from the sentence, with no hint."
+    },
+    {
+      "id": "g1-l02-l01-c2",
+      "prompt": "Say: 'We were all ears when Grandpa told the story. What does all ears mean?'",
+      "lookFor": "Listening closely. Your child knows we did not really grow more ears.",
+      "ifNotYet": "Say one phrase a day in a sentence with a strong clue (all ears, give me a hand, in a jam) and ask what it really means.",
+      "standards": ["L.1.4.a"],
+      "milestone": "Secure: explains the phrase from the clue in the sentence."
+    },
+    {
+      "id": "g1-l02-l01-c3",
+      "prompt": "Say: 'Use the word drowsy in a sentence with because.'",
+      "lookFor": "A sentence that uses drowsy to mean sleepy and gives a reason with because, such as I was drowsy because I woke up early.",
+      "ifNotYet": "Use one new word from your read-aloud at dinner each day, and ask why questions your child answers with because.",
+      "standards": ["L.1.6"],
+      "milestone": "Secure: uses the new word correctly and gives a reason with because."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-l02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Clues in the sentence",
+        "instructions_parent": "Read each sentence aloud. Your child underlines the clue words, then tells you or writes what the word means. You can write their words on the line for them. For 10 they tell you a sentence.",
+        "items": [
+          {"type": "problem", "text": "Kofi was so hungry that he gobbled his whole lunch in one minute. What does gobbled mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Mei's cereal got soggy because she left it in the milk while she tied her shoes. What does soggy mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The sky got dark and gloomy, and then rain fell on our picnic. What does gloomy mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The kitten Aisha found was so tiny that it fit in her hand. What does tiny mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The pumpkin Tomás grew was enormous; it was too heavy for two people to lift. What does enormous mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Dad said, \"Can you give me a hand with these heavy grocery bags?\" What does give me a hand mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The kitchen floor was slick after Ravi spilled his water, and he slipped. What does slick mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Finish it with because: I was drowsy because...", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Finish it with because: My socks were soggy because...", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Pick one word from today. Tell a sentence about yourself that uses it."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Clues are the other words in a sentence. They help you find what a new word means.", "show": {"text": "The puppy was drowsy, so it curled up and fell asleep."}},
+      {
+        "type": "choose",
+        "say": "The puppy was drowsy, so it curled up and fell asleep. What does drowsy mean?",
+        "options": [{"text": "sleepy"}, {"text": "hungry"}, {"text": "noisy"}],
+        "answer": 0,
+        "hints": ["What did the puppy do next?", "How do you feel just before you fall asleep?"]
+      },
+      {
+        "type": "choose",
+        "say": "My sandwich got soggy because it sat out in the rain. What does soggy mean?",
+        "options": [{"text": "hot and crunchy"}, {"text": "wet and soft"}, {"text": "big and round"}],
+        "answer": 1,
+        "hints": ["Where was the sandwich?", "What does rain do to bread?"]
+      },
+      {
+        "type": "choose",
+        "say": "It was chilly outside, so I put on my hat and gloves. What does chilly mean?",
+        "options": [{"text": "sunny"}, {"text": "loud"}, {"text": "cold"}],
+        "answer": 2,
+        "hints": ["Why would you put on a hat and gloves?", "On what kind of day do your hands need gloves?"]
+      },
+      {
+        "type": "choose",
+        "say": "The mouse scurried into its hole so the cat could not catch it. What does scurried mean?",
+        "options": [{"text": "sat still"}, {"text": "ran fast"}, {"text": "sang a song"}],
+        "answer": 1,
+        "hints": ["Was the mouse trying to get away from the cat?", "How would you move if a cat was after you?"]
+      },
+      {
+        "type": "choose",
+        "say": "We were all ears when Grandpa told the story. What does all ears mean?",
+        "options": [{"text": "listening closely"}, {"text": "having big ears"}, {"text": "falling asleep"}],
+        "answer": 0,
+        "hints": ["Was Grandpa telling a story or showing pictures?", "Can people really grow more ears? What do our ears help us do?"]
+      },
+      {
+        "type": "choose",
+        "say": "Finish it so it tells why: The cone was soggy because...",
+        "options": [{"text": "I like cones."}, {"text": "it is Tuesday."}, {"text": "the ice cream melted on it."}],
+        "answer": 2,
+        "hints": ["Soggy means wet and soft. Which ending tells how the cone got wet?", "Would liking cones make a cone wet?"]
+      },
+      {"type": "done", "say": "You were a word detective! Clues helped you every time.", "offscreen": "Word detective at story time: stop at one new word, read the whole sentence again and guess what the word means from the clues."}
+    ]
+  }
+}

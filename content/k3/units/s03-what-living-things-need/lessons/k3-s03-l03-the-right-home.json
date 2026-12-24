@@ -1,0 +1,121 @@
+{
+  "id": "k3-s03-l03",
+  "order": 3,
+  "title": "The right home",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["K-ESS3-1", "K-ESS2-2"],
+  "objective": "Your child matches living things to places that have what they need and shows it in a labeled drawing. They build a model stream and a beaver dam, and use what the water did as evidence that living things change the places where they live.",
+  "objectiveChild": "I can tell why an animal lives where it does, and how it changes its home.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A long baking pan or tray with sides",
+    "A book to prop it up",
+    "Modeling clay, playdough or thick mud",
+    "A handful of short twigs or craft sticks",
+    "A cup of water",
+    "A towel",
+    "Four sticky notes or scraps of paper",
+    "12 toy animals or drawings of living things",
+    "A bag",
+    "Paper and crayons"
+  ],
+  "vocabulary": [
+    { "word": "habitat", "meaning": "The place where a living thing gets all it needs." },
+    { "word": "shelter", "meaning": "A safe place to rest or hide." },
+    { "word": "dam", "meaning": "A wall across a stream that holds the water back." },
+    { "word": "model", "meaning": "A small copy that helps us see how something works." }
+  ],
+  "prerequisites": ["k3-s03-l02"],
+  "checks": [
+    {
+      "id": "k3-s03-l03-c1",
+      "prompt": "Say: 'Draw a place where a duck could live. Then show me where it gets each thing it needs.'",
+      "lookFor": "A pond or a lake with something to eat and somewhere to rest or hide, and points to each one.",
+      "ifNotYet": "List the duck's needs on three scraps of paper. Put each one on the drawing, and draw anything that's missing. Do it with a new animal the next day.",
+      "standards": ["K-ESS3-1"],
+      "milestone": "Matches a living thing's needs to the place where it lives."
+    },
+    {
+      "id": "k3-s03-l03-c2",
+      "prompt": "Point to the model, or a drawing of it. Say: 'Somebody tells you that animals can't change a place. What would you say? What did you see?'",
+      "lookFor": "Says that beavers do, and uses evidence: the water ran away before the dam, and made a pond after it.",
+      "ifNotYet": "Pour the water once without the dam and once with it. Ask, 'What was different? Who made it different?'",
+      "standards": ["K-ESS2-2"],
+      "milestone": "Uses what they saw to say that living things change places."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-s03-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The right home",
+        "instructions_parent": "Read each one aloud. For number 2, read all six words first, then let your child draw the lines. Write their words for number 5.",
+        "items": [
+          { "type": "oral", "text": "What does a beaver do to a stream? Show me with your hands." },
+          { "type": "match", "text": "Draw a line from each living thing to its home.", "left": ["fish", "squirrel", "camel"], "right": ["desert", "pond", "tree"] },
+          { "type": "oral", "text": "Why is a pond a good home for a frog? Tell me two things it gets there." },
+          { "type": "problem", "text": "Draw an animal in a place that has all the things it needs.", "answer": "space", "space": 2.2 },
+          { "type": "problem", "text": "People change places too. Tell me one thing that people changed. What did they need?", "answer": "lines", "lines": 1 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Living things live where they can get what they need.", "show": [{ "picture": "fish" }, { "picture": "lake" }] },
+      {
+        "type": "choose",
+        "say": "A fish needs water all around it. Where can it live?",
+        "options": [{ "picture": "nest" }, { "picture": "lake" }, { "picture": "hive" }],
+        "answer": 1,
+        "hints": ["Which place is full of water?", "Look for something blue and wet."]
+      },
+      {
+        "type": "place",
+        "say": "Take each one home. Where does it live?",
+        "items": [{ "picture": "bee" }, { "picture": "whale" }, { "picture": "spider" }],
+        "spots": [{ "picture": "hive" }, { "picture": "water" }, { "picture": "web" }],
+        "answer": [0, 1, 2],
+        "hints": ["Start with the one that swims. Where does it go?", "One makes honey, one swims and one spins. Which home fits each?"]
+      },
+      {
+        "type": "choose",
+        "say": "Beavers built a dam across a stream. What did the water do?",
+        "options": [{ "text": "It made a pond" }, { "text": "It turned into sand" }, { "text": "Nothing changed" }],
+        "answer": 0,
+        "hints": ["A dam is a wall. What happens to water behind a wall?", "The water can't run away, so it gets deep and wide."]
+      },
+      {
+        "type": "choose",
+        "say": "Who made this? An animal changed a place to keep its eggs safe.",
+        "options": [{ "picture": "cloud" }, { "picture": "rock" }, { "picture": "nest" }],
+        "answer": 2,
+        "hints": ["Which one was built?", "A bird carries twigs one by one. What does it make?"]
+      },
+      {
+        "type": "sort",
+        "say": "Did a living thing change the place, or did the weather do it?",
+        "bins": [{ "text": "A living thing" }, { "text": "The weather" }],
+        "items": [
+          { "text": "ants dig a hill", "bin": 0 },
+          { "text": "rain makes a puddle", "bin": 1 },
+          { "text": "people build a road", "bin": 0 },
+          { "text": "snow covers the grass", "bin": 1 },
+          { "text": "a beaver makes a dam", "bin": 0 }
+        ],
+        "hints": ["Who did it? Is it alive?", "Ants, people and beavers are alive. Rain and snow aren't."]
+      },
+      {
+        "type": "choose",
+        "say": "A squirrel eats nuts and hides up high. Which place has what it needs?",
+        "options": [{ "picture": "tree" }, { "picture": "beach" }, { "picture": "garage" }],
+        "answer": 0,
+        "hints": ["Where do nuts grow?", "It wants to climb. Which one can it climb?"]
+      },
+      { "type": "done", "say": "Everybody's home, right where they belong!", "offscreen": "Go and look for something an animal made, like a web, a nest or an anthill." }
+    ]
+  }
+}

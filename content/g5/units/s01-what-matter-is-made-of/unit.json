@@ -1,0 +1,90 @@
+{
+  "id": "g5-s01",
+  "number": 60,
+  "title": "What matter is made of",
+  "theme": "What is everything made of? Model matter as particles too small to see, show with a scale and a graph that weight isn't lost when things melt or dissolve, tell look-alike powders apart by their properties, and decide from evidence when mixing has made something new.",
+  "lessons": ["g5-s01-l01", "g5-s01-l02", "g5-s01-l03", "g5-s01-l04"],
+  "guide": [{"heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true}, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g5-s01-check-01",
+      "prompt": "Say: 'Sugar is stirred into tea until you can't see it. Draw what you would see if you could zoom in far enough, and explain it.'",
+      "lookFor": "Particles of tea water with sugar particles spread out among them. The sugar is still there, too small and spread out to see.",
+      "ifNotYet": "Revisit g5-s01-l01. Build it with beans and lentils on a plate, then draw it, a different drink each day.",
+      "standards": ["5-PS1-1"],
+      "lessons": ["g5-s01-l01"]
+    },
+    {
+      "id": "g5-s01-check-02",
+      "prompt": "Say: 'A cup of water weighs 240 grams. I stir in 25 grams of salt until it's all dissolved. What does it weigh now? Why?'",
+      "lookFor": "265 grams, because all the salt is still in the cup.",
+      "ifNotYet": "Revisit g5-s01-l02. Weigh salt and water before and after stirring, with new amounts each time, and have your child say the total first.",
+      "standards": ["5-PS1-2"],
+      "lessons": ["g5-s01-l02"]
+    },
+    {
+      "id": "g5-s01-check-03",
+      "prompt": "Hand over the unlabeled cornstarch, water and vinegar. Say: 'This is salt, baking soda or cornstarch. Find out which, and tell me what proves it.'",
+      "lookFor": "Cornstarch: it makes water milky and doesn't dissolve, and it doesn't fizz in vinegar.",
+      "ifNotYet": "Revisit g5-s01-l03. Play Five Tokens with only three powders, and have your child say what each result rules out.",
+      "standards": ["5-PS1-3"],
+      "lessons": ["g5-s01-l03"]
+    },
+    {
+      "id": "g5-s01-check-04",
+      "prompt": "Say: 'I mix pepper into salt. I fry an egg. Which one makes something new? What is your evidence?'",
+      "lookFor": "The egg: it changes color, gets firm and can't be turned back. Salt and pepper are still both there and could be picked apart.",
+      "ifNotYet": "Revisit g5-s01-l04. Sort three changes a day into 'new' and 'mixed', with one piece of evidence for each.",
+      "standards": ["5-PS1-4"],
+      "lessons": ["g5-s01-l04"]
+    },
+    {
+      "id": "g5-s01-check-05",
+      "prompt": "Say: 'A bottle with only air in it is closed tight. You squeeze it, and it pushes back. Use particles to explain that.'",
+      "lookFor": "Air is made of particles that take up space and bump against the sides. Squeezing crowds them together.",
+      "ifNotYet": "Revisit g5-s01-l01. Do Breath Lifter again and draw the zoomed-in air in a flat bag and a full one.",
+      "standards": ["5-PS1-1"],
+      "lessons": ["g5-s01-l01"]
+    },
+    {
+      "id": "g5-s01-check-06",
+      "prompt": "Say: 'A sealed bag of ice weighs 150 grams. After an hour it is all water. Draw a bar graph of before and after. Then tell me why somebody's second bar might come out at 146.'",
+      "lookFor": "Two equal bars at 150 with labels and even steps. A lower number would mean that some water leaked out or wasn't weighed.",
+      "ifNotYet": "Revisit g5-s01-l02. Melt ice in a sealed bag again, and graph the real numbers together.",
+      "standards": ["5-PS1-2"],
+      "lessons": ["g5-s01-l02"]
+    },
+    {
+      "id": "g5-s01-check-07",
+      "prompt": "Say: 'Two glasses hold clear liquids. One is plain water and one is very salty water. Nobody may taste them. What property could you test?'",
+      "lookFor": "Let a little of each dry on a plate and look for crystals, or weigh the same amount of each, or see how much more salt will dissolve.",
+      "ifNotYet": "Revisit g5-s01-l03. Do Twin Hunt with one pair a day, and ask what test would tell them apart.",
+      "standards": ["5-PS1-3"],
+      "lessons": ["g5-s01-l03"]
+    },
+    {
+      "id": "g5-s01-check-08",
+      "prompt": "Say: 'Ana opens a soda and it fizzes. She drops an antacid tablet in water and it fizzes. She says both made a new substance. What would you tell her?'",
+      "lookFor": "The soda let out gas that was already in it. The tablet reacted and made a new gas, and the tablet is gone. Bubbles alone don't prove it.",
+      "ifNotYet": "Revisit g5-s01-l04. Compare seltzer with baking soda and vinegar, and test each leftover liquid.",
+      "standards": ["5-PS1-4"],
+      "lessons": ["g5-s01-l04"]
+    },
+    {
+      "id": "g5-s01-check-m1",
+      "prompt": "Mix 1 teaspoon of baking soda and 2 tablespoons of vinegar in a sealed gallon bag, over the sink and with safety glasses on. Say: 'What is pushing the bag out? Did we make something new? If nothing leaked, how does the weight now compare with before?'",
+      "lookFor": "Gas particles push the bag out. Yes, a new gas was made. The weight is the same, because nothing got out.",
+      "ifNotYet": "Revisit g5-s01-l02 and g5-s01-l04. Do the bag again and ask only one of the three questions each day.",
+      "standards": ["5-PS1-1", "5-PS1-2", "5-PS1-4"],
+      "lessons": ["g5-s01-l01", "g5-s01-l02", "g5-s01-l04"]
+    },
+    {
+      "id": "g5-s01-check-m2",
+      "prompt": "Say: 'Somebody poured white powder from a jar into water. It got warm, turned pink, and would not dry back into a white powder. What can you say for sure? What would you test next, and on what?'",
+      "lookFor": "A new substance was probably made: heat, a new color, and the powder didn't come back. A next step is to test the pink stuff and the white powder in the same way and compare their properties.",
+      "ifNotYet": "Revisit g5-s01-l03 and g5-s01-l04. Test a powder before and after a change with the same three tests, and compare.",
+      "standards": ["5-PS1-3", "5-PS1-4"],
+      "lessons": ["g5-s01-l03", "g5-s01-l04"]
+    }
+  ]
+}

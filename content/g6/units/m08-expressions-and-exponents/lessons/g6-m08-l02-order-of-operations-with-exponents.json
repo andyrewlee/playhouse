@@ -1,0 +1,162 @@
+{
+  "id": "g6-m08-l02",
+  "order": 2,
+  "title": "Order of operations with exponents",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.EE.A.1", "MP6"],
+  "objective": "Your child evaluates numerical expressions that mix exponents with the four operations and grouping symbols, using the order of operations: grouping symbols, then exponents, then multiplying and dividing from left to right, then adding and subtracting from left to right. They see that 5 × 2² = 20 but (5 × 2)² = 100, and they write expressions with exponents from words, such as 'the square of the sum of 4 and 5', (4 + 5)².",
+  "objectiveChild": "I can find the value of an expression with exponents by following the order of operations.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "About 40 pennies or other small counters",
+    "Index cards and a marker",
+    "Grid paper",
+    "Highlighters or colored pencils in three colors",
+    "A phone calculator",
+    "Two dice",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "numerical expression", "meaning": "A group of numbers and operation signs with no equals sign, such as 4 + 3 × 2³. It names one number."},
+    {"word": "evaluate", "meaning": "To find the one number an expression is equal to."},
+    {"word": "order of operations", "meaning": "The agreed order for working out an expression: grouping symbols, exponents, multiply and divide from left to right, then add and subtract from left to right."},
+    {"word": "grouping symbols", "meaning": "Parentheses ( ), brackets [ ] and braces { }. They mark a part to work out first."}
+  ],
+  "prerequisites": ["g6-m08-l01", "g5-m01-l02"],
+  "checks": [
+    {
+      "id": "g6-m08-l02-c1",
+      "prompt": "Write 2 + 3 × 4² on paper. Say: 'Evaluate this. Rewrite the expression after every step.'",
+      "lookFor": "50. 2 + 3 × 16, then 2 + 48, then 50. Your child does the exponent first, then the multiplication, then the addition.",
+      "ifNotYet": "Have your child highlight the exponent in one color, the multiplication in another and the addition in a third before doing anything, then work the colors in order. Do one expression a day for a week, then ask again.",
+      "standards": ["6.EE.A.1"],
+      "milestone": "All checks right on one day, with each step written on a new line."
+    },
+    {
+      "id": "g6-m08-l02-c2",
+      "prompt": "Write 2 × 3² and (2 × 3)². Say: 'Are these equal? Convince me.'",
+      "lookFor": "No. 2 × 3² = 2 × 9 = 18, because the exponent belongs only to the 3. (2 × 3)² = 6² = 36, because the parentheses come first and the whole 6 is squared.",
+      "ifNotYet": "Ask 'What number is right under the exponent? That is the only number it squares, unless parentheses are there.' Work one pair with and without parentheses each day for a week, then ask again.",
+      "standards": ["6.EE.A.1"],
+      "milestone": "All checks right on one day, with each step written on a new line."
+    },
+    {
+      "id": "g6-m08-l02-c3",
+      "prompt": "Say: 'Write an expression for the cube of the difference of 9 and 7. Then evaluate it.'",
+      "lookFor": "(9 − 7)³ = 2³ = 8. The difference goes in parentheses so the whole difference is cubed.",
+      "ifNotYet": "Underline the last word in the phrase that names a result ('cube of ... the difference') and ask 'What do you do last? What do you do first?' Turn one phrase into an expression each day for a week, then ask again.",
+      "standards": ["6.EE.A.1"],
+      "milestone": "All checks right on one day, with each step written on a new line."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m08-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Order of operations with exponents",
+        "instructions_parent": "Your child rewrites the expression after every step in the work space (grouping symbols, then exponents, then multiply and divide from left to right, then add and subtract) and writes the value in the box. For the story problems, they write the expression first.",
+        "items": [
+          {"type": "problem", "text": "6 + 3²", "answer": "box", "big": true, "work": 0.5},
+          {"type": "problem", "text": "A square quilt has 6 blue squares plus 3 white squares along each side. How many little squares are in the whole quilt? Write an expression with an exponent and evaluate it.", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Diego hangs 2 square photo walls, each 5 photos across and 5 photos down. How many photos? Write an expression with an exponent and evaluate it.", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "(2 × 5)²", "answer": "box", "big": true, "work": 0.5},
+          {"type": "problem", "text": "20 − 2⁴ ÷ 4", "answer": "box", "big": true, "work": 0.7},
+          {"type": "problem", "text": "Wanjiru plants 3 square garden beds. Each side is 2 feet of flowers plus 4 feet of beans. Write an expression for the total area and evaluate it.", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "72 ÷ 3² × 4", "answer": "box", "big": true, "work": 0.7},
+          {"type": "problem", "text": "A bakery starts the day with 10³ cookies and sells 5 trays of 4² cookies each. Write an expression for the cookies left and evaluate it.", "answer": "box", "work": 0.8},
+          {"type": "problem", "text": "(1/2)² × 20", "answer": "box", "big": true, "work": 0.7},
+          {"type": "problem", "text": "Write and evaluate an expression for \"the square of the sum of 3 and 7\", then for \"the sum of the squares of 3 and 7\".", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "The order of operations: grouping symbols first, then exponents, then multiply and divide from left to right, then add and subtract from left to right.", "show": [{"text": "1. ( ) [ ] { }"}, {"text": "2. Exponents"}, {"text": "3. × and ÷, left to right"}, {"text": "4. + and −, left to right"}]},
+      {
+        "type": "choose",
+        "say": "What is 3 + 2⁴?",
+        "options": [{"text": "625"}, {"text": "19"}, {"text": "11"}],
+        "answer": 1,
+        "hints": [
+          "Which comes first in the order of operations, the exponent or the adding?",
+          "2⁴ is 2 × 2 × 2 × 2, which is 16. Now add the 3."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is (3 + 2)²?",
+        "options": [{"text": "13"}, {"text": "10"}, {"text": "25"}],
+        "answer": 2,
+        "hints": [
+          "What do the parentheses tell you to do first?",
+          "3 + 2 is 5. Now square the 5: what is 5 × 5?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 5 × 2²?",
+        "options": [{"text": "20"}, {"text": "100"}, {"text": "14"}],
+        "answer": 0,
+        "hints": [
+          "The exponent belongs only to the number right under it. Which number is squared?",
+          "2² is 4. Now multiply: 5 times that."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 48 ÷ 2² × 3?",
+        "options": [{"text": "4"}, {"text": "36"}, {"text": "72"}],
+        "answer": 1,
+        "hints": [
+          "Find 2² first. Then do the dividing and multiplying from left to right.",
+          "48 ÷ 4 is 12. What is 12 × 3?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps for evaluating 4 + 3 × 2³ in the right order.",
+        "items": [{"text": "4 + 3 × 8"}, {"text": "4 + 24"}, {"text": "28"}],
+        "hints": [
+          "What is the first thing to work out: the exponent, the times or the plus?",
+          "After 2³ becomes 8, the multiplication comes before the addition."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which expression means the square of the sum of 4 and 5?",
+        "options": [{"text": "(4 + 5)²"}, {"text": "4² + 5²"}, {"text": "4 + 5²"}],
+        "answer": 0,
+        "hints": [
+          "What is being squared: each number, or their sum?",
+          "To square the whole sum, the sum has to be done first. What keeps it together?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort these expressions: which ones equal 100?",
+        "bins": [{"text": "Equals 100"}, {"text": "Does not equal 100"}],
+        "items": [
+          {"text": "(5 × 2)²", "bin": 0},
+          {"text": "10²", "bin": 0},
+          {"text": "(6 + 4)²", "bin": 0},
+          {"text": "4 × 5²", "bin": 0},
+          {"text": "5 × 2²", "bin": 1},
+          {"text": "6² + 4²", "bin": 1}
+        ],
+        "hints": [
+          "Evaluate each one: parentheses first, then the exponent.",
+          "In 5 × 2², only the 2 is squared. In 6² + 4², each number is squared before you add."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You followed the order of operations with exponents and saw how parentheses change the answer.",
+        "offscreen": "Roll two dice and use both numbers, any operations and one exponent to make the biggest number you can. Then try for the smallest."
+      }
+    ]
+  }
+}

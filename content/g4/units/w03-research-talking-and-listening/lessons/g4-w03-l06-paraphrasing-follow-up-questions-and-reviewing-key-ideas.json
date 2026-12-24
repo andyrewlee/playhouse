@@ -1,0 +1,159 @@
+{
+  "id": "g4-w03-l06",
+  "order": 6,
+  "title": "Paraphrasing, follow-up questions and reviewing key ideas",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["SL.4.2", "SL.4.1.c", "SL.4.1.d"],
+  "objective": "Your child paraphrases parts of a talk read aloud and the information in a chart with numbers, putting what they heard and saw into their own words. In a discussion of the talk, they ask specific questions to clarify or follow up, make comments that add to the discussion and link to what others said, and at the end review the key ideas and explain how their own thinking changed or grew.",
+  "objectiveChild": "I can put what I hear and see into my own words, ask questions that clear things up, add to what others say, and sum up what I think after a discussion.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Today's kitchen trash bag, tied",
+    "A bathroom scale",
+    "The talk What's in Our Trash? in this lesson, for you to read aloud",
+    "The trash chart from the talk, copied in large print on a sheet of paper",
+    "Index cards",
+    "Sticky notes",
+    "A pencil",
+    "7 index cards for talk move cards",
+    "A short kids' video, news chart or map to look at together for day 2"
+  ],
+  "vocabulary": [
+    {"word": "paraphrase", "meaning": "To say what someone said or showed in your own words, keeping the meaning the same."},
+    {"word": "clarify", "meaning": "To make something clear by asking about the part you don't understand."},
+    {"word": "follow up", "meaning": "To ask a second question that digs deeper into what someone just said."},
+    {"word": "link", "meaning": "To connect your comment to what someone else said, such as 'Building on what you said...'"},
+    {"word": "key ideas", "meaning": "The most important ideas a group talked about."},
+    {"word": "compost", "meaning": "Food scraps and plant waste that break down into rich soil for gardens."}
+  ],
+  "prerequisites": ["g4-w03-l05", "g4-r02-l02"],
+  "checks": [
+    {
+      "id": "g4-w03-l06-c1",
+      "prompt": "Read aloud once: 'Our class grew bean plants in two groups. Ten plants sat by the sunny window, and ten sat in a dark closet. After two weeks, the sunny plants were green and about 8 inches tall. The closet plants were pale and thin and leaned in every direction.' Then draw a quick chart: Window, 8 inches, green; Closet, pale and thin. Say: 'Tell me in your own words what the class found, using the talk and the chart.'",
+      "lookFor": "A paraphrase in your child's own words, not a word-for-word repeat, that keeps the meaning: the plants in sunlight grew taller and greener than the plants in the dark. A number or detail from the chart may be included.",
+      "ifNotYet": "Read it again one sentence at a time. After each, ask 'What did that tell us? Say it your way.' Then ask 'What's the whole thing in one sentence?'",
+      "standards": ["SL.4.2"],
+      "milestone": "Paraphrases information heard aloud and shown in a chart, keeping the meaning."
+    },
+    {
+      "id": "g4-w03-l06-c2",
+      "prompt": "Hold a 6 minute discussion about 'How could our family make less trash?' Say one thing that is a little unclear, such as 'We should go zero on the kitchen stuff.' At the end, say: 'Sum up our key ideas. What do you think now, and what in our discussion helped you think it?'",
+      "lookFor": "A specific question that clarifies, such as 'What do you mean by zero on the kitchen stuff?', at least one follow-up question, two comments that add something and link to what you said ('Building on that...', 'I see it differently because...'), and at the end a summary of two or three key ideas and an explanation such as 'At first I thought ___, but after you said ___, I think ___.'",
+      "ifNotYet": "Lay out the talk move cards and use them for a 3 minute practice discussion: your child picks a card before each turn. Then review together: 'What were our two biggest ideas? Did anything change your mind?'",
+      "standards": ["SL.4.1.c", "SL.4.1.d"],
+      "milestone": "Asks clarifying and follow-up questions, links comments to others, and reviews key ideas while explaining their own thinking in light of the discussion."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-w03-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Paraphrasing, follow-up questions and reviewing key ideas",
+        "instructions_parent": "Your child rereads Sam's talk and chart for 1 to 6. For 7 and 8, choose a short kids' video, chart or map to watch or look at together, then talk about it with the talk move cards.",
+        "items": [
+          {"type": "info", "title": "What's in Our Trash? (a talk to read aloud, with a chart)", "text": "Hi, I'm Sam. Last month my family did an experiment. For one week, before we threw anything away, we sorted it into four bags. At the end of the week, I stood on our bathroom scale holding each bag, and then I subtracted my own weight to find out how heavy each bag was.\n\nHere is what we found.", "visual": {"kind": "table", "rows": [["Kind of trash", "Weight in one week"], ["Food scraps", "8 pounds"], ["Paper and cardboard", "6 pounds"], ["Plastic", "4 pounds"], ["Glass and metal", "2 pounds"]]}},
+          {"type": "info", "text": "All together, our family threw away 20 pounds of trash in one week.\n\nThe biggest surprise was food. Food scraps were the heaviest bag, 8 of the 20 pounds. Most of the food scraps were vegetable peels, apple cores and leftovers that sat in the fridge too long. The second heaviest was paper and cardboard, mostly boxes from things we ordered and old mail.\n\nHere's why this matters. Many towns recycle paper, cardboard, glass and metal, so those things can be made into new products. Food scraps can be turned into compost, which becomes rich soil for gardens. If we composted our food scraps and recycled our paper, cardboard, glass and metal, we would keep 16 pounds out of the garbage every week. That would leave only the 4 pounds of plastic, and we're working on that too.\n\nSo our family made two changes. We started a compost pile in the backyard, and we put a recycling bin right next to the kitchen trash can. Next month we're going to weigh our trash again to see what changed. Thanks for listening."},
+          {"type": "problem", "text": "Paraphrase this sentence: \"Food scraps can be turned into compost, which becomes rich soil for gardens.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Paraphrase the chart in one sentence that compares paper and cardboard with plastic.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Sam's family threw away 20 pounds of trash. If they compost the 8 pounds of food scraps, how many pounds are left?", "answer": "box"},
+          {"type": "problem", "text": "At lunch, Hana says, \"We should go green with our lunches.\" Write a question that clarifies what she means.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Omar says, \"We could reuse boxes.\" Write a follow-up question for him.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write a comment that links to this one and adds a new idea: \"Mom said we should buy bigger packages so there's less wrapping.\"", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "Watch a short kids' video, or look at a chart or map together. Paraphrase the main part out loud in three or four sentences, including something you saw, not just heard."},
+          {"type": "oral", "text": "Hold a 6 minute discussion about something in the video, chart or map with the talk move cards. At the end, review two key ideas and explain what you think now and why."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read the talk What's in Our Trash? aloud and show its chart before this game. Your child picks paraphrases of the talk and the chart, chooses clarifying and linking moves, sorts questions from comments and picks a review that explains changed thinking.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Paraphrase what you hear and see. Ask questions to clear things up. Link your comments to others. Then sum up what you learned.",
+        "show": {"text": "Paraphrase. Ask. Link. Review."}
+      },
+      {
+        "type": "choose",
+        "say": "Sam said: Most of the food scraps were vegetable peels, apple cores and leftovers that sat in the fridge too long. Which is the best paraphrase?",
+        "options": [{"text": "Most of the food scraps were vegetable peels, apple cores and leftovers that sat in the fridge too long."}, {"text": "A lot of the food they threw away was peels, cores and old leftovers."}, {"text": "Sam likes apples."}],
+        "answer": 1,
+        "hints": [
+          "A paraphrase uses your own words but keeps the meaning. Which one is not a copy?",
+          "One repeats every word, and one changes the meaning. Which one says the same thing a new way?"
+        ],
+        "praise": "Yes! Same meaning, your own words. That's a paraphrase."
+      },
+      {
+        "type": "choose",
+        "say": "Sam's chart says: food scraps 8 pounds, paper and cardboard 6, plastic 4, glass and metal 2. Which sentence paraphrases what the chart shows?",
+        "options": [{"text": "Food scraps were the heaviest part of the family's trash."}, {"text": "Plastic was the heaviest part of the family's trash."}, {"text": "Every kind of trash weighed the same."}],
+        "answer": 0,
+        "hints": [
+          "Which kind of trash has the biggest number?",
+          "Compare the numbers: 8, 6, 4 and 2. Which kind goes with 8?"
+        ],
+        "praise": "Right. You turned the numbers into a sentence that tells what they mean."
+      },
+      {
+        "type": "choose",
+        "say": "Dad says: We should start a compost pile. You aren't sure what that means. Which question clarifies?",
+        "options": [{"text": "Can we have pizza tonight?"}, {"text": "That's wrong."}, {"text": "What do you mean by a compost pile? What goes in it?"}],
+        "answer": 2,
+        "hints": [
+          "A clarifying question asks about the part you don't understand. Which one asks about compost?",
+          "One is off topic and one isn't a question. Which one asks Dad to explain?"
+        ],
+        "praise": "Yes. A specific question clears up the confusing part so everyone understands."
+      },
+      {
+        "type": "sort",
+        "say": "Sort the talk moves. Is each one a question that clarifies or follows up, or a comment that links to what someone said?",
+        "bins": [{"text": "Clarify or follow up"}, {"text": "Link a comment"}],
+        "items": [
+          {"text": "What do you mean by less packaging?", "bin": 0},
+          {"text": "How would we remember to use the compost bin?", "bin": 0},
+          {"text": "Building on what Mom said, we could also reuse the boxes.", "bin": 1},
+          {"text": "I see it differently than Dad, because plastic was only 4 pounds.", "bin": 1},
+          {"text": "Can you give an example?", "bin": 0},
+          {"text": "I agree with Sam's idea, and I would add a bin for cans.", "bin": 1}
+        ],
+        "hints": [
+          "Is it asking someone to explain more, or is it adding your own idea to someone else's?",
+          "Questions that start with what, how or can you are asking. Comments that name someone's idea and add to it are linking."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which comment adds to the discussion and links to what someone else said?",
+        "options": [{"text": "Trash is gross."}, {"text": "I like soccer."}, {"text": "You said food was the biggest part, so maybe we should buy only what we will eat this week."}],
+        "answer": 2,
+        "hints": [
+          "A linking comment starts from what another person said. Which one names someone's idea?",
+          "Which comment takes the food idea and adds something new to it?"
+        ],
+        "praise": "Right. You built on someone's idea and moved the discussion forward."
+      },
+      {
+        "type": "choose",
+        "say": "At the end of the discussion, which sentence reviews a key idea and explains how your thinking changed?",
+        "options": [{"text": "I don't know."}, {"text": "I thought recycling was all we needed, but since food was 8 of our 20 pounds, I now think composting matters most."}, {"text": "The end."}],
+        "answer": 1,
+        "hints": [
+          "Look for a sentence with what you used to think and what you think now.",
+          "Which sentence uses something from the discussion to explain the new thinking?"
+        ],
+        "praise": "Yes. You named a key idea and explained your thinking in light of the discussion."
+      },
+      {
+        "type": "done",
+        "say": "You paraphrased a talk and a chart, asked good questions, linked your ideas and summed up your thinking!",
+        "offscreen": "Ask a grown-up about something they read today, then say it back in your own words and ask one follow-up question."
+      }
+    ]
+  }
+}

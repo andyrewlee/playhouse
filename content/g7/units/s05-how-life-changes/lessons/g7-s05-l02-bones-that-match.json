@@ -1,0 +1,126 @@
+{
+  "id": "g7-s05-l02",
+  "order": 2,
+  "title": "Bones that match",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-LS4-2", "MS-LS4-3"],
+  "objective": "Your child compares limb bones in living animals and fossils, and pictures of embryos, and uses the patterns to explain how species are related.",
+  "objectiveChild": "I can use matching bones, fossils and embryos to explain which living things are related.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "2 whole chicken wings, cooked and cleaned by an adult",
+    "Dark paper, white pencil or chalk, glue or tape",
+    "Pencils in four colors",
+    "The dolphin embryo pictures from the second link in Sources",
+    "16 cards"
+  ],
+  "vocabulary": [
+    { "word": "ancestor", "meaning": "A living thing from long ago that later ones are descended from." },
+    { "word": "homologous", "meaning": "Matching because it came from the same ancestor, like your arm and a whale's flipper." },
+    { "word": "embryo", "meaning": "A very young living thing before birth or hatching." },
+    { "word": "descended", "meaning": "Coming from, through parents, grandparents and so on, back in time." }
+  ],
+  "prerequisites": ["g7-s05-l01", "g7-s02-l01"],
+  "checks": [
+    {
+      "id": "g7-s05-l02-c1",
+      "prompt": "Say: 'A penguin's flipper, a seal's flipper and a trout's fin all push water. Which two are closer family? What would you want to see inside?'",
+      "lookFor": "Penguin and seal, because both have one bone, two bones, many and digits, which a trout's fin doesn't. Says that the same job isn't enough.",
+      "ifNotYet": "Color the four parts of the plan on sketches of a bird's wing and a human arm, then ask which of the three would match.",
+      "standards": ["MS-LS4-2"],
+      "milestone": "Uses anatomy of living and fossil species to explain relationships."
+    },
+    {
+      "id": "g7-s05-l02-c2",
+      "prompt": "Show the dolphin embryo pictures, early and late. Say: 'What do you see early on that isn't there later? What does it tell you that you couldn't get from a grown dolphin?'",
+      "lookFor": "Back limb buds appear and then vanish. A grown dolphin shows no back legs, so the embryo is a clue that its ancestors had them, as other mammals do.",
+      "ifNotYet": "Cover all but one picture and list what's there. Do the next, and put the two lists side by side.",
+      "standards": ["MS-LS4-3"],
+      "milestone": "Compares pictures of embryos to find relationships not seen in adults."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-s05-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Bones that match",
+        "instructions_parent": "Bones and pictures away. Looking at their own arm is fine.",
+        "items": [
+          { "type": "problem", "text": "Name the parts of the shared limb plan in order, from shoulder to tip.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What does homologous mean? Give a pair of body parts as an example.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A shark's fin and a dolphin's flipper look alike. Inside the shark's there are no arm bones. Which is better evidence of a close relationship: that they look alike, or what's inside? Explain.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Here are three living animals and some features. Which two are the most closely related? Say why.", "visual": { "kind": "table", "rows": [["", "Lizard", "Bat", "Cat"], ["Backbone", "yes", "yes", "yes"], ["Four limbs", "yes", "yes", "yes"], ["Hair", "no", "yes", "yes"], ["Milk for young", "no", "yes", "yes"]] }, "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Basilosaurus had tiny back legs that it couldn't walk on. What is the best explanation?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "In an early embryo, a dolphin has four limb buds. Later it has two flippers and no back legs. What does this suggest about its ancestors?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Leo says, \"Humans came from chimpanzees.\" Correct him, using the idea of cousins.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "You find a fossil with feathers, claws on its wings, teeth and a long, bony tail. Which living and extinct groups does it match? What would you say it is evidence of?", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "One bone, two bones, many bones, digits. Where have you seen that before?", "show": [{ "text": "your arm" }, { "text": "a wing" }, { "text": "a flipper" }] },
+      {
+        "type": "order",
+        "say": "Put the limb plan in order, from shoulder to tip.",
+        "items": [
+          { "text": "one upper bone" },
+          { "text": "two lower bones" },
+          { "text": "many small wrist bones" },
+          { "text": "digits" }
+        ],
+        "hints": ["Start at your shoulder and feel your way down.", "Your wrist comes just before your hand."]
+      },
+      {
+        "type": "sort",
+        "say": "Do they share the same plan, or only the same job?",
+        "bins": [{ "text": "Same plan" }, { "text": "Same job only" }],
+        "items": [
+          { "text": "bat's wing and human arm", "bin": 0 },
+          { "text": "bird's wing and butterfly's wing", "bin": 1 },
+          { "text": "whale's flipper and horse's front leg", "bin": 0 },
+          { "text": "shark's fin and dolphin's flipper", "bin": 1 }
+        ],
+        "hints": ["Look inside. Are there arm bones in both?", "A butterfly has no bones. A shark's fin has no arm bones."]
+      },
+      {
+        "type": "choose",
+        "say": "Why does a whale's flipper have finger bones?",
+        "options": [
+          { "text": "Whales use their fingers to hold food" },
+          { "text": "Every flat paddle needs them" },
+          { "text": "Whales inherited them from ancestors with hands or feet" }
+        ],
+        "answer": 2,
+        "hints": ["Does a shark's fin have them? It swims well.", "Think of the cousins and the lasagna."]
+      },
+      {
+        "type": "choose",
+        "say": "A dolphin embryo grows back limb buds, and then they shrink. What does this tell us?",
+        "options": [
+          { "text": "Its ancestors had back legs" },
+          { "text": "The dolphin was going to be a dog" },
+          { "text": "Something went wrong" }
+        ],
+        "answer": 0,
+        "hints": ["It happens in every dolphin.", "Fossil whales have small back legs. How does that fit?"]
+      },
+      {
+        "type": "choose",
+        "say": "How are people and chimpanzees related?",
+        "options": [
+          { "text": "People came from chimpanzees" },
+          { "text": "They share an ancestor, like cousins share grandparents" },
+          { "text": "They aren't related at all" }
+        ],
+        "answer": 1,
+        "hints": ["Chimpanzees are alive today, just as we are.", "Is your cousin your grandparent?"]
+      },
+      { "type": "done", "say": "You can find a family in the bones!", "offscreen": "Find the elbow, wrist and heel on a pet, or on a picture of a horse." }
+    ]
+  }
+}

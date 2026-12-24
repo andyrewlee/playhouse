@@ -1,0 +1,295 @@
+{
+  "id": "g5-h03-l04",
+  "order": 4,
+  "title": "Rebuilding, and broken promises",
+  "strand": "history",
+  "domain": "Civics",
+  "standards": [
+    "D2.His.16.3-5",
+    "D2.Civ.14.3-5"
+  ],
+  "objective": "Your child works out Jourdon Anderson's bill for unpaid work, matches three amendments to their promises, and learns what newly free people built and how it was broken. They defend a claim about Reconstruction with evidence, and compare ways of making change then and now.",
+  "objectiveChild": "I can use evidence to say whether Reconstruction worked, and compare how people made change then and now.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "A sheet with lines from Jourdon Anderson's letter",
+    "A calculator for checking",
+    "The unit timeline and 8 slips",
+    "12 small slips",
+    "3 sheets of paper to fold",
+    "A newspaper or news website for children",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {
+      "word": "Reconstruction",
+      "meaning": "The years of rebuilding after the Civil War."
+    },
+    {
+      "word": "amendment",
+      "meaning": "A change added to the Constitution."
+    },
+    {
+      "word": "sharecropping",
+      "meaning": "Farming someone else's land for a share of the crop."
+    },
+    {
+      "word": "segregation",
+      "meaning": "Keeping people apart by race, by law or custom."
+    },
+    {
+      "word": "boycott",
+      "meaning": "Refusing to buy or use something, together, until it changes."
+    },
+    {
+      "word": "enforce",
+      "meaning": "To make sure a rule is followed."
+    }
+  ],
+  "prerequisites": [
+    "g5-h03-l03"
+  ],
+  "checks": [
+    {
+      "id": "g5-h03-l04-c1",
+      "prompt": "Say: 'Here is a claim: Reconstruction showed what was possible. Do you agree? Give me three facts for or against.'",
+      "lookFor": "Takes a side and backs it with true facts, such as schools, Black lawmakers and voting, or violence and unfair voting rules.",
+      "ifNotYet": "Look at the timeline and ask at each card, 'Does this help my claim or hurt it?' Do two cards a day.",
+      "standards": [
+        "D2.His.16.3-5"
+      ],
+      "milestone": "Backs up a claim about the past with evidence."
+    },
+    {
+      "id": "g5-h03-l04-c2",
+      "prompt": "Say: 'In the 1860s Black people in Philadelphia protested, year after year, until the streetcars were opened to them. How do people push for change now? What is the same?'",
+      "lookFor": "Names a way used today, such as marching, voting, petitions or posting online, and says what they share, such as many people acting together.",
+      "ifNotYet": "Look for one story of people asking for change each day. Ask who they want to persuade, and how.",
+      "standards": [
+        "D2.Civ.14.3-5"
+      ],
+      "milestone": "Compares ways of changing society in the past and today."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g5-h03-l04.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Rebuilding, and broken promises",
+        "instructions_parent": "Your child may check 2 with a calculator after working it out. In 7, both parts of the claim need evidence. In 8, ask what the two ways share.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "Match each amendment to its promise: 13th, 14th, 15th; citizenship and equal protection, ending slavery, voting without regard to race.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Jourdon Anderson asked for $25 a month for 32 years. How much is that? Show your work.",
+            "answer": "box"
+          },
+          {
+            "type": "problem",
+            "text": "Why do you think he sent that bill?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "A family's crop sells for $400. The landowner takes half. The family owes the store $230. What do they have at the end of the year?",
+            "answer": "box"
+          },
+          {
+            "type": "problem",
+            "text": "Name two things that newly free people built or did during Reconstruction.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Name two ways that people were kept from voting after Reconstruction.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "\"Reconstruction was working until it was broken on purpose.\" Give two pieces of evidence for this claim.",
+            "answer": "lines",
+            "lines": 4
+          },
+          {
+            "type": "problem",
+            "text": "Describe one way that people tried to change things in the 1800s and one way that people do it today. What is the same about them?",
+            "answer": "lines",
+            "lines": 4
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "After the war came promises. Let's see which were kept.",
+        "show": [
+          {
+            "text": "13th"
+          },
+          {
+            "text": "14th"
+          },
+          {
+            "text": "15th"
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is this something people built during Reconstruction, or a way that it was broken?",
+        "bins": [
+          {
+            "text": "Built"
+          },
+          {
+            "text": "Broken"
+          }
+        ],
+        "items": [
+          {
+            "text": "new public schools",
+            "bin": 0
+          },
+          {
+            "text": "threats at the polls",
+            "bin": 1
+          },
+          {
+            "text": "Black senators and lawmakers",
+            "bin": 0
+          },
+          {
+            "text": "unfair reading tests for voters",
+            "bin": 1
+          }
+        ],
+        "hints": [
+          "Did it open a door, or shut one?",
+          "Who was kept out by a test that wasn't fair?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which amendment says no one can be kept from voting because of race?",
+        "options": [
+          {
+            "text": "The 13th"
+          },
+          {
+            "text": "The 14th"
+          },
+          {
+            "text": "The 15th"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "The 13th ended slavery. Which came last?",
+          "It was passed in 1870, the year Revels became a senator."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mandy Anderson was owed $2 a week for 20 years. Using 52 weeks a year, how much is that?",
+        "options": [
+          {
+            "text": "$2,080"
+          },
+          {
+            "text": "$1,040"
+          },
+          {
+            "text": "$480"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "How many weeks in 20 years? 20 × 52.",
+          "1,040 weeks. Now 2 dollars for each one."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these in order, from first to last.",
+        "items": [
+          {
+            "text": "The 13th Amendment ends slavery"
+          },
+          {
+            "text": "Hiram Revels becomes a senator"
+          },
+          {
+            "text": "The Supreme Court allows separate railroad cars"
+          },
+          {
+            "text": "The Voting Rights Act"
+          }
+        ],
+        "hints": [
+          "Which one came the year the war ended?",
+          "Plessy was in 1896. The Voting Rights Act was in 1965."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which fact best supports the claim that Reconstruction was broken on purpose?",
+        "options": [
+          {
+            "text": "Revels was a minister"
+          },
+          {
+            "text": "Armed men threatened voters in 1875"
+          },
+          {
+            "text": "Mississippi has a long river"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Which one shows people trying to stop it?",
+          "On purpose means that somebody meant to."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What do a boycott in the 1860s and a march today have in common?",
+        "options": [
+          {
+            "text": "They only work with one person"
+          },
+          {
+            "text": "They both need a computer"
+          },
+          {
+            "text": "Many people act together to get something changed"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "What would happen if only one person stopped riding?",
+          "Which answer is true of both, then and now?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You used evidence to defend a claim.",
+        "offscreen": "Ask an adult what they remember, or were told, about 1965. Add it to your timeline."
+      }
+    ]
+  }
+}

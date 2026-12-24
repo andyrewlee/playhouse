@@ -1,0 +1,164 @@
+{
+  "id": "g7-m04-l03",
+  "order": 3,
+  "title": "Dividing signed numbers",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.NS.A.2.b", "MP2"],
+  "objective": "Your child learns to divide positive and negative numbers by undoing multiplication (−24 ÷ 6 = −4 because 6 × (−4) = −24), so the sign rules for division match the ones for multiplication. They learn why dividing by 0 has no answer, that every quotient of integers is a rational number (−7 ÷ 2 = −7/2 = −3.5), that −(3/4), (−3)/4 and 3/(−4) are the same number, and they explain quotients with stories about rates, shared debts and depths.",
+  "objectiveChild": "I can divide signed numbers, explain the sign of the quotient, write a negative fraction three ways and tell why I can't divide by 0.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "24 scraps of paper for IOU slips",
+    "Four cups or bowls",
+    "Scissors",
+    "Index cards",
+    "A marker",
+    "A deck of playing cards",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "quotient", "meaning": "The answer to a division. In −24 ÷ 6 = −4, the quotient is −4."},
+    {"word": "dividend and divisor", "meaning": "In a ÷ b, a is the dividend (the number being divided) and b is the divisor (the number you divide by)."},
+    {"word": "undefined", "meaning": "Has no answer. Dividing by 0 is undefined, because no number times 0 gives a number that is not 0."},
+    {"word": "rational number", "meaning": "A number that can be written as a fraction of two integers with a divisor that is not 0, such as −7/2, 0.25 or 5."},
+    {"word": "rate", "meaning": "How much one amount changes for each one of another, such as −15 meters per minute."}
+  ],
+  "prerequisites": ["g7-m04-l02"],
+  "checks": [
+    {
+      "id": "g7-m04-l03-c1",
+      "prompt": "Write −42 ÷ 6, 42 ÷ (−7) and −42 ÷ (−6). Say: 'Find each quotient, and check one of them with multiplication.'",
+      "lookFor": "−7, −6 and 7. A check such as 6 × (−7) = −42. Your child says the quotient is negative when the signs differ and positive when they match.",
+      "ifNotYet": "Write the multiplication fact first (6 × 7 = 42), then build the four signed facts from it with the sign rules, and read each one backward as a division. Do one fact family a day for a week, then ask again.",
+      "standards": ["7.NS.A.2.b"],
+      "milestone": "All checks right on one day, with at least one quotient checked by multiplying."
+    },
+    {
+      "id": "g7-m04-l03-c2",
+      "prompt": "Say: 'Write −(5/8) in two other ways. Is (−5)/(−8) the same number? Then tell me what 9 ÷ 0 is.'",
+      "lookFor": "(−5)/8 and 5/(−8). (−5)/(−8) is not the same: it equals 5/8, which is positive. 9 ÷ 0 is undefined, because no number times 0 is 9.",
+      "ifNotYet": "Work each fraction as a division: −5 ÷ 8, 5 ÷ (−8) and −5 ÷ (−8), and say the sign of each quotient. For 9 ÷ 0, ask 'What times 0 makes 9?' Do two of these a day for a week.",
+      "standards": ["7.NS.A.2.b"],
+      "milestone": "All checks right on one day, with at least one quotient checked by multiplying."
+    },
+    {
+      "id": "g7-m04-l03-c3",
+      "prompt": "Say: 'A submarine changes depth by −90 meters in 6 minutes at a steady rate. Write a division and find the change each minute. What does the sign mean?'",
+      "lookFor": "−90 ÷ 6 = −15. The submarine goes 15 meters deeper every minute.",
+      "ifNotYet": "Draw a vertical line with the surface at 0 and split the drop of 90 meters into 6 equal jumps. Ask 'How big is each jump, and which way?' Do one rate story a day for a week.",
+      "standards": ["7.NS.A.2.b", "MP2"],
+      "milestone": "All checks right on one day, with at least one quotient checked by multiplying."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m04-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Dividing signed numbers",
+        "instructions_parent": "Your child finds each quotient and checks at least three answers by multiplying.",
+        "items": [
+          {"type": "equation", "text": "A pond's level changed by −36 mm over 9 days at a steady rate. What was the change each day?", "expression": "−36 ÷ 9 = ___"},
+          {"type": "equation", "expression": "48 ÷ (−6) = ___"},
+          {"type": "equation", "text": "Farah's lunch card changes by −7 dollars every school lunch. How many lunches make a change of −56 dollars?", "expression": "−56 ÷ (−7) = ___"},
+          {"type": "equation", "expression": "0 ÷ (−5) = ___"},
+          {"type": "problem", "text": "Four cousins split a 15-dollar debt equally. Find each share, −15 ÷ 4, as a fraction and as a decimal.", "answer": "box", "box_width": 2.4},
+          {"type": "problem", "text": "Write −(2/5) in two other ways.", "answer": "box", "box_width": 2.4},
+          {"type": "problem", "text": "Is (−9)/(−10) positive or negative? Write it with no negative signs.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What is −7 ÷ 0? Explain.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A submarine changes depth by −84 meters in 6 minutes at a steady rate. What is its change in depth each minute?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Kwame owes 52.50 dollars and pays back 7.50 dollars at a time, so each payment changes the balance by −7.50 dollars. Write a division of signed numbers to find how many payments it takes, and find it.", "answer": "lines", "lines": 1, "work": 0.6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Division undoes multiplication. 6 times negative 4 is negative 24, so negative 24 divided by 6 is negative 4.", "show": [{"text": "6 × (−4) = −24"}, {"text": "−24 ÷ 6 = −4"}]},
+      {
+        "type": "choose",
+        "say": "What is −35 ÷ 7?",
+        "options": [{"text": "5"}, {"text": "−28"}, {"text": "−5"}],
+        "answer": 2,
+        "hints": [
+          "What number times 7 gives negative 35?",
+          "7 × 5 is 35. To get negative 35, the missing factor must be negative."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is −48 ÷ (−8)?",
+        "options": [{"text": "6"}, {"text": "−6"}, {"text": "−40"}],
+        "answer": 0,
+        "hints": [
+          "What number times negative 8 gives negative 48?",
+          "First find what times 8 makes 48. Same signs give a positive quotient, so keep that number positive."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is each quotient positive, negative, zero, or undefined?",
+        "bins": [{"text": "Positive"}, {"text": "Negative"}, {"text": "Zero"}, {"text": "Undefined"}],
+        "items": [
+          {"text": "−20 ÷ 4", "bin": 1},
+          {"text": "18 ÷ (−3)", "bin": 1},
+          {"text": "−30 ÷ (−5)", "bin": 0},
+          {"text": "0 ÷ (−6)", "bin": 2},
+          {"text": "9 ÷ 0", "bin": 3},
+          {"text": "−4.5 ÷ (−1.5)", "bin": 0}
+        ],
+        "hints": [
+          "Check the divisor first. Dividing by 0 has no answer, but dividing 0 by a number is 0.",
+          "Same signs give a positive quotient. Different signs give a negative quotient."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is NOT equal to −(3/4)?",
+        "options": [{"text": "(−3)/4"}, {"text": "(−3)/(−4)"}, {"text": "3/(−4)"}, {"text": "−0.75"}],
+        "answer": 1,
+        "hints": [
+          "Read each fraction as a division. What is the sign of each quotient?",
+          "Negative 3 divided by negative 4 has two negative signs. Is that quotient positive or negative?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is −7 ÷ 2 written as a decimal?",
+        "options": [{"text": "3.5"}, {"text": "−0.35"}, {"text": "−3.5"}, {"text": "−2.7"}],
+        "answer": 2,
+        "hints": [
+          "Different signs give a negative quotient. Now, what is 7 ÷ 2?",
+          "7 ÷ 2 is 3 and a half. Write a half as a decimal."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A submarine changes depth by −96 meters in 8 minutes at a steady rate. What is the change in depth each minute?",
+        "options": [{"text": "−12 meters"}, {"text": "12 meters"}, {"text": "−88 meters"}, {"text": "−768 meters"}],
+        "answer": 0,
+        "hints": [
+          "Split the change of negative 96 meters into 8 equal parts. Which operation is that?",
+          "96 ÷ 8 is 12. Is the submarine going up or down each minute?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Lena says 6 ÷ 0 is 0. Is Lena right?",
+        "options": [{"text": "Yes. Dividing by 0 always gives 0."}, {"text": "No. No number times 0 makes 6, so 6 ÷ 0 has no answer."}, {"text": "No. 6 ÷ 0 is 6."}],
+        "answer": 1,
+        "hints": [
+          "Turn it into a multiplication: 0 times what number gives 6?",
+          "0 times any number is 0, never 6. So is there any answer at all?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You divided signed numbers, wrote negative fractions three ways and explained why you can't divide by 0.",
+        "offscreen": "Find a weather report with a temperature drop over a few hours and work out the average change per hour, with its sign."
+      }
+    ]
+  }
+}

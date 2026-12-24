@@ -1,0 +1,175 @@
+{
+  "id": "g3-m03-l02",
+  "order": 2,
+  "title": "Double and add on: 3s, 4s, 6s and 8s",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.OA.C.7", "MP7"],
+  "objective": "Your child finds the 3s, 4s, 6s and 8s facts from facts they already know: a 4s fact is double the 2s fact, an 8s fact is double the 4s fact, a 3s fact is the 2s fact and one more group, and a 6s fact is the 5s fact and one more group. They use the same facts to divide, such as 32 ÷ 4 = 8 because 4 × 8 = 32.",
+  "objectiveChild": "I can use a fact I know to find a 3s, 4s, 6s or 8s fact, and use it to divide.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "An empty egg carton that holds 12",
+    "About 60 dried beans or other counters",
+    "The 2s and 5s fact cards from lesson 1",
+    "Index cards for new fact cards",
+    "The times table chart from lesson 1",
+    "A colored pencil",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "strategy", "meaning": "A smart way to find an answer. Doubling a 2s fact to get a 4s fact is a strategy."},
+    {"word": "known fact", "meaning": "A fact you already know fast, like 2 × 7 = 14 or 5 × 6 = 30, that you can use to find a new one."},
+    {"word": "one more group", "meaning": "Adding the size of one group to a product. 5 × 7 is 35, and one more group of 7 makes 6 × 7 = 42."}
+  ],
+  "prerequisites": ["g3-m03-l01"],
+  "checks": [
+    {
+      "id": "g3-m03-l02-c1",
+      "prompt": "Say: 'What is 4 × 7? Show me how a 2s fact helps.'",
+      "lookFor": "28. Your child says 2 × 7 is 14 and double 14 is 28, or draws 2 groups of 7 twice.",
+      "ifNotYet": "Build 2 rows of 7 with counters, then copy it to make 4 rows. Do one 4s fact this way each day for a week, then ask again.",
+      "standards": ["3.OA.C.7"],
+      "milestone": "All checks right on one day, using a strategy when the answer is not yet from memory."
+    },
+    {
+      "id": "g3-m03-l02-c2",
+      "prompt": "Write 6 × 8 = ?. Say: 'Find it from a fact you know. Then what is 48 ÷ 6?'",
+      "lookFor": "48, from 5 × 8 = 40 and one more 8, or from double 3 × 8 = 24. Then 48 ÷ 6 = 8 because 6 × 8 = 48.",
+      "ifNotYet": "Play Build Up a Fact (in this lesson's hands-on activities) for a week, writing the division under each new fact. Then ask again.",
+      "standards": ["3.OA.C.7"],
+      "milestone": "All checks right on one day, using a strategy when the answer is not yet from memory."
+    },
+    {
+      "id": "g3-m03-l02-c3",
+      "prompt": "Say: 'What is 3 × 9? What is 8 × 6?'",
+      "lookFor": "27 and 48, in a few seconds. Your child may say a quick strategy, such as '2 × 9 is 18 and 9 more is 27'.",
+      "ifNotYet": "Practice the 3s and 8s cards from this lesson for a few minutes a day, saying the strategy aloud for each slow one. Then ask again.",
+      "standards": ["3.OA.C.7"],
+      "milestone": "All checks right on one day, using a strategy when the answer is not yet from memory."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m03-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Double and add on: 3s, 4s, 6s and 8s",
+        "instructions_parent": "Read the story problems aloud if that helps. For 1 to 6, your child fills in the product and the fact they already know that they started from (like 2 × 5 = 10 for 4 × 5). For the divisions, they fill in the times fact that gives the answer.",
+        "items": [
+          {"type": "equation", "text": "Tomás buys 4 packs of juice boxes with 5 in each pack.", "expressions": ["4 × 5 = ___", "I know: ___ × ___ = ___"]},
+          {"type": "equation", "text": "A tricycle has 3 wheels. How many wheels on 7 tricycles?", "expressions": ["3 × 7 = ___", "I know: ___ × ___ = ___"]},
+          {"type": "equation", "expressions": ["4 × 8 = ___", "I know: ___ × ___ = ___"]},
+          {"type": "equation", "text": "Fatima bakes 6 trays of rolls with 6 rolls on each tray.", "expressions": ["6 × 6 = ___", "I know: ___ × ___ = ___"]},
+          {"type": "equation", "expressions": ["8 × 8 = ___", "I know: ___ × ___ = ___"]},
+          {"type": "equation", "expressions": ["6 × 9 = ___", "I know: ___ × ___ = ___"]},
+          {"type": "equation", "text": "27 crayons are shared equally by 3 cousins. How many does each get?", "expressions": ["27 ÷ 3 = ___", "3 × ___ = 27"]},
+          {"type": "equation", "expressions": ["36 ÷ 4 = ___", "4 × ___ = 36"]},
+          {"type": "equation", "text": "Wei counts 56 spider legs. A spider has 8 legs. How many spiders?", "expressions": ["56 ÷ 8 = ___", "8 × ___ = 56"]},
+          {"type": "problem", "text": "Nadia says 6 × 8 = 40 + 6 = 46. Is Nadia right? Fix it and tell how you know.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To find 4 × 7, double 2 × 7. 2 × 7 is 14, and double 14 is 28.", "show": {"text": "2 × 7 = 14, so 4 × 7 = 28"}},
+      {
+        "type": "equation",
+        "say": "What is 4 × 6?",
+        "a": 4,
+        "b": 6,
+        "op": "×",
+        "options": [10, 24, 26],
+        "answer": 24,
+        "hints": [
+          "What is 2 × 6? 4 groups is double 2 groups.",
+          "2 × 6 is 12. What is 12 and 12?"
+        ],
+        "praise": "You doubled a 2s fact to find a 4s fact."
+      },
+      {
+        "type": "equation",
+        "say": "What is 8 × 6?",
+        "a": 8,
+        "b": 6,
+        "op": "×",
+        "options": [42, 48, 54],
+        "answer": 48,
+        "hints": [
+          "8 is double 4. What is 4 × 6?",
+          "4 × 6 is 24. What is double 24?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 3 × 8?",
+        "a": 3,
+        "b": 8,
+        "op": "×",
+        "options": [11, 24, 32],
+        "answer": 24,
+        "hints": [
+          "What is 2 × 8? 3 groups is 2 groups and one more group.",
+          "2 × 8 is 16. Count on 8 more from 16."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 6 × 7?",
+        "a": 6,
+        "b": 7,
+        "op": "×",
+        "options": [36, 42, 48],
+        "answer": 42,
+        "hints": [
+          "What is 5 × 7? 6 groups is 5 groups and one more group.",
+          "5 × 7 is 35. Count on 7 more from 35."
+        ],
+        "praise": "You built a 6s fact from a 5s fact and one more group."
+      },
+      {
+        "type": "choose",
+        "say": "Which way helps you find 8 × 9?",
+        "options": [{"text": "Find 4 × 9, then double it."}, {"text": "Find 8 + 9."}, {"text": "Find 4 × 9, then add 4."}],
+        "answer": 0,
+        "hints": [
+          "8 is double 4. What do you do to 4 groups of 9 to get 8 groups of 9?",
+          "8 groups of 9 is two sets of 4 groups of 9. Which way makes two sets?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "32 ÷ 4 = ? Think: 4 times what makes 32?",
+        "a": 32,
+        "b": 4,
+        "op": "÷",
+        "options": [6, 8, 28],
+        "answer": 8,
+        "hints": [
+          "Count by 4s to 32, and keep track of how many 4s you say.",
+          "4 × 7 is 28. Add one more 4. Do you have 32 now?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "54 ÷ 6 = ? Think: 6 times what makes 54?",
+        "a": 54,
+        "b": 6,
+        "op": "÷",
+        "options": [7, 8, 9],
+        "answer": 9,
+        "hints": [
+          "Start from a fact you know: 6 × 10 is 60. Is that too many or too few?",
+          "60 is one 6 more than 54. Take away one 6 from 10 groups. How many groups are left?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You doubled and added on to find new facts, and used them to divide.",
+        "offscreen": "Fill in the 3s, 4s, 6s and 8s rows on your times table chart. Which squares are still empty?"
+      }
+    ]
+  }
+}

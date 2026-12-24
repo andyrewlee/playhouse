@@ -1,0 +1,161 @@
+{
+  "id": "g8-m12-l02",
+  "order": 2,
+  "title": "Clusters, outliers and curved patterns",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.SP.A.1", "MP7"],
+  "objective": "Your child describes a scatter plot fully: its direction (positive, negative or none), its form (linear, like a straight band, or nonlinear, like a curve), its strength (dots close to a line or spread far from it), and any clusters or outliers. They explain what a cluster or an outlier might mean in the situation, and check whether a pattern is linear by looking at how much the second variable changes for equal steps in the first.",
+  "objectiveChild": "I can describe a scatter plot's direction, form and strength, and point out clusters and outliers.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Graph paper",
+    "A ruler",
+    "Colored pencils",
+    "Index cards and a marker",
+    "Uncooked spaghetti",
+    "About 30 pennies or buttons",
+    "A calculator",
+    "A tape measure",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "cluster", "meaning": "A group of dots bunched close together on a scatter plot, with a gap between it and the other dots."},
+    {"word": "outlier", "meaning": "A dot far away from the overall pattern of the other dots."},
+    {"word": "linear association", "meaning": "A pattern whose dots fall in a band around a straight line."},
+    {"word": "nonlinear association", "meaning": "A pattern whose dots follow a curve instead of a straight line."},
+    {"word": "strength", "meaning": "How close the dots sit to the pattern: tightly packed is strong, loosely scattered is weak."}
+  ],
+  "prerequisites": ["g8-m12-l01"],
+  "checks": [
+    {
+      "id": "g8-m12-l02-c1",
+      "prompt": "Write Distance from school (miles) 0.5, 1, 1.5, 2, 2, 3, 3.5, 4, 5, 6 and Commute time (minutes) 5, 8, 10, 12, 40, 16, 18, 20, 24, 27. Say: 'Make a scatter plot and describe it fully: direction, form, strength, and anything unusual.'",
+      "lookFor": "Positive, linear and strong: students who live farther away tend to take longer, at roughly 4 more minutes per mile, and nine dots sit close to a straight band. The dot at (2, 40) is an outlier: a student 2 miles away who takes 40 minutes, perhaps on a bus with many stops. Your child doesn't delete it just because it is unusual.",
+      "ifNotYet": "Lay a strand of spaghetti along the dots and ask 'Which dot is far from the spaghetti?' Then go through the checklist card one word at a time: direction, form, strength, clusters, outliers.",
+      "standards": ["8.SP.A.1"],
+      "milestone": "Gives direction, form and strength and names the outlier with a possible reason."
+    },
+    {
+      "id": "g8-m12-l02-c2",
+      "prompt": "Write Speed (mph) 10, 20, 30, 40, 50, 60 and Braking distance (feet) 5, 20, 45, 80, 125, 180. Say: 'Is this association linear or nonlinear? How can you tell from the numbers, even before you plot them?'",
+      "lookFor": "Nonlinear. The speed goes up by the same 10 mph each time, but the braking distance goes up by 15, 25, 35, 45 and 55 feet: more each time, so the dots curve upward instead of lying along a straight line.",
+      "ifNotYet": "Write the differences between the distances under the table. Ask 'If the dots were on a straight line, would the jumps be the same or different?' Compare with the mountain morning card, whose jumps are all about the same.",
+      "standards": ["8.SP.A.1", "MP7"],
+      "milestone": "Uses equal steps in x and the changes in y to tell linear from nonlinear."
+    },
+    {
+      "id": "g8-m12-l02-c3",
+      "prompt": "Say: 'A park ranger plots how long each eruption of a geyser lasted and how long people waited for the next one. The dots form two clumps: short eruptions near (2, 55) and long eruptions near (4.3, 85). Describe the plot. How could a ranger use it?'",
+      "lookFor": "Two clusters, with a positive association overall: eruptions of about 2 minutes tend to be followed by waits of about 55 minutes, and eruptions of about 4 to 5 minutes by waits of about 75 to 90 minutes. A ranger can time the eruption that just ended and use the right cluster to tell visitors roughly when the next one will come.",
+      "ifNotYet": "Sketch the two clumps with your child and circle each one. Ask 'If an eruption just lasted 4 minutes, which clump is it in? So about how long until the next?'",
+      "standards": ["8.SP.A.1"],
+      "milestone": "Names the clusters and explains what they mean in the situation."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m12-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Clusters, outliers and curved patterns",
+        "instructions_parent": "The geyser and commute plots are printed with the problems, and the ice pop and sleep and quizzes plots with problem 6; keep your child's plots from Day 1 nearby too. Your child plots on graph paper where it helps and sketches problem 10 in the work space.",
+        "items": [
+          {"type": "info", "title": "Geyser plot (12 eruptions)", "visual": {"kind": "coordinate", "size": 10, "x_step": 0.5, "y_step": 10, "x_label": "Eruption length (minutes)", "y_label": "Wait until the next (minutes)", "label_every": 2, "points": [{"x": 1.8, "y": 54}, {"x": 1.9, "y": 50}, {"x": 2.0, "y": 52}, {"x": 2.1, "y": 57}, {"x": 2.3, "y": 55}, {"x": 3.9, "y": 79}, {"x": 4.0, "y": 76}, {"x": 4.1, "y": 84}, {"x": 4.3, "y": 81}, {"x": 4.4, "y": 88}, {"x": 4.6, "y": 86}, {"x": 4.7, "y": 91}]}},
+          {"type": "problem", "text": "Use the geyser plot. An eruption just ended after 2.2 minutes. About how long until the next one?", "answer": "box"},
+          {"type": "problem", "text": "An eruption just ended after 4.5 minutes. About how long until the next one?", "answer": "box"},
+          {"type": "info", "title": "Commute plot", "text": "Checklist: Direction. Form. Strength. Clusters. Outliers.", "visual": {"kind": "coordinate", "size": 12, "x_step": 0.5, "y_step": 5, "x_label": "Distance from school (miles)", "y_label": "Commute time (minutes)", "label_every": 2, "points": [{"x": 0.5, "y": 5}, {"x": 1, "y": 8}, {"x": 1.5, "y": 10}, {"x": 2, "y": 12}, {"x": 2, "y": 40}, {"x": 3, "y": 16}, {"x": 3.5, "y": 18}, {"x": 4, "y": 20}, {"x": 5, "y": 24}, {"x": 6, "y": 27}]}},
+          {"type": "problem", "text": "Describe the commute plot fully, using all five checklist words.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Square tiles with sides of 1, 2, 3, 4 and 5 cm have areas of 1, 4, 9, 16 and 25 square cm. Is the association linear or nonlinear? Show how you know.", "answer": "lines", "lines": 2, "work": 0.3},
+          {"type": "problem", "text": "On a road trip, Tomás logged 62 miles after 1 hour, 121 miles after 2 hours, 184 after 3, 239 after 4 and 301 after 5. Describe the association.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Which plot shows a stronger association: the ice pop plot or the sleep and quizzes plot? Explain.", "answer": "lines", "lines": 2, "visual": [{"kind": "coordinate", "size": 12, "x_start": 70, "x_step": 2.5, "y_step": 5, "label_every": 2, "x_label": "Temperature (°F)", "y_label": "Ice pops sold", "points": [{"x": 70, "y": 22}, {"x": 74, "y": 25}, {"x": 78, "y": 31}, {"x": 80, "y": 30}, {"x": 84, "y": 38}, {"x": 86, "y": 36}, {"x": 90, "y": 45}, {"x": 94, "y": 48}, {"x": 96, "y": 52}, {"x": 100, "y": 55}]}, {"kind": "coordinate", "size": 10, "x_start": 5, "x_step": 0.5, "y_start": 50, "y_step": 5, "label_every": 2, "x_label": "Hours of sleep", "y_label": "Quiz score", "points": [{"x": 6, "y": 70}, {"x": 6.5, "y": 85}, {"x": 7, "y": 62}, {"x": 7, "y": 78}, {"x": 7.5, "y": 90}, {"x": 8, "y": 72}, {"x": 8, "y": 88}, {"x": 8.5, "y": 80}, {"x": 9, "y": 93}, {"x": 9, "y": 75}]}]},
+          {"type": "problem", "text": "Find the outlier: (1, 12), (2, 15), (3, 17), (4, 21), (5, 4), (6, 27).", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Aisha's phone showed 100% battery at 0 hours of use, then 88% after 1 hour, 75% after 2, 64% after 3, 51% after 4 and 39% after 5. Describe the association fully.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Dev says: \"The 40-minute commute doesn't fit, so we should erase it before we study the data.\" What would you tell Dev?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Sketch a scatter plot with two clusters and a negative association overall. Then make up a situation it could show.", "answer": "lines", "lines": 1, "work": 1.0}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To describe a scatter plot, give its direction, its form, its strength, and any clusters or outliers. A linear pattern changes by about the same amount for each equal step; a curved one doesn't.", "show": [{"text": "Direction: positive, negative or none"}, {"text": "Form: linear or nonlinear"}, {"text": "Strength: strong or weak"}, {"text": "Unusual: clusters and outliers"}]},
+      {
+        "type": "choose",
+        "say": "These pairs show a strong positive pattern except for one point: (1, 12), (2, 15), (3, 17), (4, 21), (5, 4), (6, 27). Which point is the outlier?",
+        "options": [{"text": "(5, 4)"}, {"text": "(6, 27)"}, {"text": "(1, 12)"}],
+        "answer": 0,
+        "hints": [
+          "The second numbers go up by about 3 each time. Which one breaks that steady climb?",
+          "Between the point at 4 and the point at 6, the second number should be about 24. Which point is far from that?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Each list gives the second numbers for the first numbers 1, 2, 3, 4 and 5. Sort them: linear or nonlinear?",
+        "bins": [{"text": "Linear"}, {"text": "Nonlinear"}],
+        "items": [
+          {"text": "3, 5, 7, 9, 11", "bin": 0},
+          {"text": "2, 4, 8, 16, 32", "bin": 1},
+          {"text": "1, 4, 9, 16, 25", "bin": 1},
+          {"text": "40, 35, 30, 25, 20", "bin": 0},
+          {"text": "10, 13, 16, 19, 22", "bin": 0},
+          {"text": "96, 48, 24, 12, 6", "bin": 1}
+        ],
+        "hints": [
+          "Find how much each list changes from one number to the next. Are the jumps the same each time?",
+          "Same jump every time, up or down, means linear. Jumps that grow or shrink mean nonlinear."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A geyser's plot has two clusters: short eruptions with waits near 55 minutes, and long eruptions with waits near 85 minutes. An eruption that lasted 4 and a half minutes just ended. What wait should a ranger predict?",
+        "options": [{"text": "About 55 minutes"}, {"text": "About 20 minutes"}, {"text": "About 85 minutes"}],
+        "answer": 2,
+        "hints": [
+          "Is a 4 and a half minute eruption a short one or a long one?",
+          "Long eruptions belong to the cluster on the right. What waits does that cluster have?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Plot A's dots all sit within 1 unit of a straight line. Plot B's dots rise overall but sit up to 10 units away from the line. Which sentence is right?",
+        "options": [{"text": "Plot B shows a stronger association than plot A"}, {"text": "Plot A shows a stronger association than plot B"}, {"text": "Both are equally strong because both rise"}],
+        "answer": 1,
+        "hints": [
+          "Strength is about how close the dots are to the pattern. Which plot's dots hug the line?",
+          "Dots packed tightly around a line make a strong association. Dots scattered far away make a weak one."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A student lives 2 miles from school, but the commute takes 40 minutes, far above everyone else. What should you do with that point?",
+        "options": [{"text": "Erase it, because it doesn't fit the pattern"}, {"text": "Move it closer to the other dots"}, {"text": "Keep it, point it out as an outlier, and look for a reason"}],
+        "answer": 2,
+        "hints": [
+          "Is the point a real student's real commute? What might explain it?",
+          "An outlier is information. Only fix a point if you find it was recorded wrongly."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Braking from a slower speed takes about 20 feet, and braking from a faster speed takes about 45 feet. How many more feet does the faster stop take?",
+        "a": 45,
+        "b": 20,
+        "op": "-",
+        "options": [15, 25, 65],
+        "answer": 25,
+        "hints": [
+          "To compare the two braking distances, do you add them or find the difference?",
+          "Subtract the shorter distance from the longer one."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You described scatter plots by their direction, form and strength, and found clusters and outliers.",
+        "offscreen": "Look at the braking distances: 5, 20, 45, 80, 125 and 180 feet for speeds of 10 to 60 mph. Find each jump. Why do the jumps keep growing?"
+      }
+    ]
+  }
+}

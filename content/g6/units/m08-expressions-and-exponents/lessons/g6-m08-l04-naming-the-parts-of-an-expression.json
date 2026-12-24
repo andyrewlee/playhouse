@@ -1,0 +1,154 @@
+{
+  "id": "g6-m08-l04",
+  "order": 4,
+  "title": "Naming the parts of an expression",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.EE.A.2.b", "MP7"],
+  "objective": "Your child names the parts of an expression with the words term, coefficient, constant, factor, sum, product and quotient. In 3x + 5y + 2 they find three terms, the coefficient 3 on x and the constant 2. They also see one part as a single quantity: 2(8 + 7) is a product of two factors, and (8 + 7) is both one quantity, 15, and a sum of two terms.",
+  "objectiveChild": "I can name the parts of an expression and see a group in parentheses as one quantity.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Printer paper cut into long strips",
+    "Scissors",
+    "Index cards and a marker",
+    "A timer",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "term", "meaning": "One of the parts of an expression joined by plus or minus signs that are not inside parentheses. 3x + 5y + 2 has three terms: 3x, 5y and 2."},
+    {"word": "coefficient", "meaning": "The number multiplied by a variable in a term. In 5y the coefficient is 5. In y alone the coefficient is 1."},
+    {"word": "constant", "meaning": "A term that is just a number, with no variable, such as the 2 in 3x + 5y + 2. Its value doesn't change."},
+    {"word": "factor", "meaning": "One of the things multiplied together. In 2(8 + 7) the factors are 2 and (8 + 7)."},
+    {"word": "sum", "meaning": "The result of adding, or an expression that adds terms, such as 8 + 7."},
+    {"word": "product", "meaning": "The result of multiplying, or an expression that multiplies factors, such as 2(8 + 7) or 7ab."},
+    {"word": "quotient", "meaning": "The result of dividing, or an expression that divides, such as (n + 6)/3."}
+  ],
+  "prerequisites": ["g6-m08-l03", "g5-m01-l04"],
+  "checks": [
+    {
+      "id": "g6-m08-l04-c1",
+      "prompt": "Write 8x + 3y + 10. Say: 'Name the terms. What is the coefficient of each variable? Which term is the constant?'",
+      "lookFor": "Three terms: 8x, 3y and 10. The coefficient of x is 8 and of y is 3. The constant is 10.",
+      "ifNotYet": "Have your child circle each plus sign and draw a box around each part between them. Ask 'Which box has no letter?' Name the parts of one expression a day for a week, then ask again.",
+      "standards": ["6.EE.A.2.b"],
+      "milestone": "All checks right on one day, using the words term, coefficient and factor correctly."
+    },
+    {
+      "id": "g6-m08-l04-c2",
+      "prompt": "Write 4(m + 6). Say: 'Is this a sum or a product? Name its factors. Then describe the part in parentheses.'",
+      "lookFor": "A product of two factors, 4 and (m + 6). The part in parentheses is one quantity and also a sum of two terms, m and 6. In words: 4 times the sum of m and 6.",
+      "ifNotYet": "Cover the parentheses with a sticky note or a card and ask 'What is 4 being multiplied by?' Then lift the card and ask 'What is inside?' Do one a day for a week, then ask again.",
+      "standards": ["6.EE.A.2.b"],
+      "milestone": "All checks right on one day, using the words term, coefficient and factor correctly."
+    },
+    {
+      "id": "g6-m08-l04-c3",
+      "prompt": "Say: 'Write an expression with exactly two terms, where one term is a product of 5 and a sum.'",
+      "lookFor": "Any expression such as 5(x + 1) + 2 or 3y + 5(a + b). One term has 5 times a group in parentheses, and exactly one plus or minus sign sits outside the parentheses.",
+      "ifNotYet": "Build it in pieces: write a sum, put parentheses around it, put a 5 in front, then add one more term. Build one expression from a description each day for a week, then ask again.",
+      "standards": ["6.EE.A.2.b", "MP7"],
+      "milestone": "All checks right on one day, using the words term, coefficient and factor correctly."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m08-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Naming the parts of an expression",
+        "instructions_parent": "Your child writes each answer in the box or on the lines. If a word like term, coefficient or factor is shaky, look back at the Day 1 examples together.",
+        "items": [
+          {"type": "problem", "text": "A bowling alley's price for a family is 6x + 2y + 9, where x is games bowled and y is pairs of shoes rented. How many terms are in the expression?", "answer": "box"},
+          {"type": "problem", "text": "In the bowling price 6x + 2y + 9, what is the coefficient of x, and what does it mean?", "answer": "box", "box_width": 1.9},
+          {"type": "problem", "text": "What is the constant in the bowling price, and what could it stand for?", "answer": "box", "box_width": 1.9},
+          {"type": "problem", "text": "Mei has saved m + 10 dollars after m weeks. What is the coefficient of m?", "answer": "box"},
+          {"type": "problem", "text": "Name the two factors of 8(a + 3).", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Is 8(a + 3) a sum or a product?", "answer": "box"},
+          {"type": "problem", "text": "How many terms are in 4(x + 5) + 2x?", "answer": "box"},
+          {"type": "problem", "text": "Describe (k + 4)/9 in words, using \"quotient\" and \"sum\".", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write an expression with three terms where the coefficient of y is 7 and the constant is 4.", "answer": "box", "box_width": 1.9},
+          {"type": "problem", "text": "Write a product of two factors where one factor is a sum of two terms.", "answer": "box", "box_width": 1.9}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "In 3x + 5y + 2, the terms are 3x, 5y and 2. The coefficient of x is 3, and the constant is 2.", "show": [{"text": "3x + 5y + 2"}, {"text": "terms: 3x, 5y, 2"}, {"text": "coefficient of x: 3"}]},
+      {
+        "type": "choose",
+        "say": "How many terms are in 4a + 7b + 1?",
+        "options": [{"text": "2"}, {"text": "3"}, {"text": "4"}],
+        "answer": 1,
+        "hints": [
+          "Terms are the parts joined by plus or minus signs. Point to each plus sign.",
+          "4a is one term and 7b is another. Is anything else added on?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is the coefficient of y in 9 + y?",
+        "options": [{"text": "1"}, {"text": "9"}, {"text": "0"}],
+        "answer": 0,
+        "hints": [
+          "The coefficient is the number that multiplies the variable. Is the 9 multiplying y, or added to it?",
+          "y on its own is how many groups of y?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which words describe 2(8 + 7)?",
+        "options": [{"text": "a sum of three terms"}, {"text": "a quotient of two numbers"}, {"text": "a product of two factors"}],
+        "answer": 2,
+        "hints": [
+          "Is there a plus sign outside the parentheses, or is the 2 multiplying the group?",
+          "The 2 multiplies the whole group (8 + 7). How many things are being multiplied?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many terms are in 5(n + 2) + 3n?",
+        "options": [{"text": "2"}, {"text": "3"}, {"text": "4"}],
+        "answer": 0,
+        "hints": [
+          "Only count plus or minus signs that are outside the parentheses.",
+          "Everything inside the parentheses belongs to one term together with the 5. What else is added to it?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is each expression a sum or a product? Sort them.",
+        "bins": [{"text": "A sum"}, {"text": "A product"}],
+        "items": [
+          {"text": "x + 9", "bin": 0},
+          {"text": "a + b + c", "bin": 0},
+          {"text": "2a + 5", "bin": 0},
+          {"text": "9x", "bin": 1},
+          {"text": "3(y + 1)", "bin": 1},
+          {"text": "7ab", "bin": 1}
+        ],
+        "hints": [
+          "Look at the last thing you would do to find the value. Is it adding or multiplying?",
+          "In 3(y + 1) you add inside first, but the last step is multiplying by 3."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which expression is a quotient whose top part is a sum?",
+        "options": [{"text": "n + 6/3"}, {"text": "3(n + 6)"}, {"text": "(n + 6)/3"}],
+        "answer": 2,
+        "hints": [
+          "A quotient is a division. Which expressions divide?",
+          "In n + 6/3, only the 6 is divided. Which one divides the whole sum?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You named terms, coefficients, factors, sums, products and quotients, and saw a group as one quantity.",
+        "offscreen": "Find a formula on a box, a sign or in a science book. Name its terms and its coefficients out loud."
+      }
+    ]
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "id": "g3-m10-l04",
+  "order": 4,
+  "title": "Quadrilaterals and what they share",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.G.A.1", "MP6"],
+  "objective": "Your child sorts shapes by their attributes: the number of sides, whether the sides are equal, and whether the corners are square corners. They learn that every shape with 4 straight sides is a quadrilateral, that a rhombus has 4 equal sides, a rectangle has 4 square corners, and a square has both. So a square is a rhombus and a rectangle too, and rhombuses, rectangles and squares all belong to the bigger group of quadrilaterals.",
+  "objectiveChild": "I can tell why rhombuses, rectangles and squares are all quadrilaterals, and why a square is also a rhombus and a rectangle.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Paper shapes cut from card stock or cereal boxes: 2 squares, 2 rectangles, 2 rhombuses, 2 other quadrilaterals, 1 triangle and 1 hexagon",
+    "An index card to use as a square-corner tester",
+    "A ruler with centimeters",
+    "Two pieces of yarn or string, each tied into a loop",
+    "Four rule cards written on paper",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "attribute", "meaning": "Something true about a shape that you can check, such as how many sides it has or whether its corners are square."},
+    {"word": "quadrilateral", "meaning": "Any flat, closed shape with exactly 4 straight sides."},
+    {"word": "square corner", "meaning": "A corner shaped like the corner of a sheet of paper. It is also called a right angle."},
+    {"word": "rhombus", "meaning": "A quadrilateral with 4 sides that are all the same length."},
+    {"word": "rectangle", "meaning": "A quadrilateral with 4 square corners."},
+    {"word": "square", "meaning": "A quadrilateral with 4 equal sides and 4 square corners."}
+  ],
+  "prerequisites": ["g3-m10-l03", "g2-m08-l01"],
+  "checks": [
+    {
+      "id": "g3-m10-l04-c1",
+      "prompt": "Hold up a paper square. Say: 'Is this a rhombus? Is it a rectangle? Is it a quadrilateral? Tell me how you know each one.'",
+      "lookFor": "Yes to all three: it has 4 equal sides (rhombus), 4 square corners (rectangle) and 4 sides (quadrilateral), checked with the ruler and the corner tester.",
+      "ifNotYet": "Write the rule for each name on a card. Test the square against one card at a time: 'Does it have 4 equal sides? Then it passes the rhombus rule.' Play Rule Cards from this lesson for a week, then ask again.",
+      "standards": ["3.G.A.1"],
+      "milestone": "Both checks right on one day, with each answer backed by a side or corner check."
+    },
+    {
+      "id": "g3-m10-l04-c2",
+      "prompt": "Lay out a rectangle, a rhombus with no square corners and a square. Say: 'What attribute do all three shapes share? What is the name for the big group they all belong to?'",
+      "lookFor": "They all have 4 straight sides, so they are all quadrilaterals. Watch for 'they are all squares' or 'they all have square corners', which aren't true for the rhombus.",
+      "ifNotYet": "Count the sides of each shape together, then test each corner with the index card. Ask 'Which attribute did every shape pass?' Sort shapes by one rule a day for a week, then ask again.",
+      "standards": ["3.G.A.1"],
+      "milestone": "Both checks right on one day, with each answer backed by a side or corner check."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m10-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Quadrilaterals and what they share",
+        "instructions_parent": "Read the questions aloud if that helps. Your child can use paper shapes, a ruler and a corner tester (any square corner, like a card), and writes the answers on the page.",
+        "items": [
+          {"type": "problem", "text": "How many sides does every quadrilateral have?", "answer": "box"},
+          {"type": "problem", "text": "A bookmark has 4 square corners, long sides of 15 cm and short sides of 5 cm. Name its shape.", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "A tile on Sione's kitchen wall has 4 sides, each 5 cm long, and no square corners. Name its shape.", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "Freya's coaster has 4 sides, each 10 cm long, and 4 square corners. Give three names for its shape.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Is every rectangle a square? Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Is every square a rhombus? Explain.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A sandwich cut from corner to corner makes pieces with 3 sides. Is each piece a quadrilateral? Why?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What attribute do a rhombus and a rectangle always share?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Find three things at home that are rectangles. Is any of them also a square?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Draw a rhombus that is not a square.", "answer": "space", "space": 1.3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A quadrilateral is any closed shape with 4 straight sides. All of these are quadrilaterals.", "show": [{"shape": "square"}, {"shape": "rectangle"}, {"shape": "diamond"}]},
+      {
+        "type": "choose",
+        "say": "Which shape is not a quadrilateral?",
+        "options": [{"shape": "square"}, {"shape": "diamond"}, {"shape": "triangle"}],
+        "answer": 2,
+        "hints": [
+          "Count the sides of each shape.",
+          "A quadrilateral has 4 sides. Which shape has a different number?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A shape has 4 sides that are all the same length, but none of its corners are square corners. What is it?",
+        "options": [{"text": "rectangle"}, {"text": "rhombus"}, {"text": "square"}],
+        "answer": 1,
+        "hints": [
+          "Which of these shapes must have square corners?",
+          "Which shape needs only 4 equal sides, and nothing about its corners?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Is every square also a rectangle?",
+        "options": [{"text": "Yes, it has 4 square corners"}, {"text": "No, its sides are all equal"}],
+        "answer": 0,
+        "hints": [
+          "What is the rule for a rectangle?",
+          "Does a square pass that rule? Check its corners."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which shapes are rhombuses? Tap every one that is.",
+        "options": [{"shape": "square"}, {"shape": "rectangle"}, {"shape": "diamond"}],
+        "answer": [0, 2],
+        "hints": [
+          "A rhombus needs 4 sides that are all the same length. Check the sides of each shape.",
+          "Does the square have 4 equal sides? Does the long rectangle?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Test each shape's corners. Sort them.",
+        "bins": [{"text": "4 square corners"}, {"text": "Not 4 square corners"}],
+        "items": [
+          {"shape": "square", "bin": 0},
+          {"shape": "rectangle", "bin": 0},
+          {"shape": "diamond", "bin": 1},
+          {"shape": "triangle", "bin": 1},
+          {"shape": "hexagon", "bin": 1}
+        ],
+        "hints": [
+          "A square corner looks like the corner of a sheet of paper.",
+          "Does the shape have 4 corners, and is every one of them square?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What do a rhombus, a rectangle and a square all have in common?",
+        "options": [{"text": "4 equal sides"}, {"text": "4 square corners"}, {"text": "4 sides"}],
+        "answer": 2,
+        "hints": [
+          "Does a rectangle always have 4 equal sides?",
+          "Does a rhombus always have square corners? What is left that all three share?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You sorted quadrilaterals by their sides and corners.",
+        "offscreen": "Hunt for quadrilaterals at home. Test the corners with an index card."
+      }
+    ]
+  }
+}

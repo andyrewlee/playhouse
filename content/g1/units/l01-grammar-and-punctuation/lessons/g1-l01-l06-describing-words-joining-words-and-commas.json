@@ -1,0 +1,139 @@
+{
+  "id": "g1-l01-l06",
+  "order": 6,
+  "title": "Describing words, joining words and commas",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.1.1.f", "L.1.1.g", "L.1.2.c"],
+  "objective": "Your child uses common adjectives, the describing words that tell what kind or how many (big, soft, red, three, happy). Your child uses the joining words and, but, or, so and because to put ideas together, and uses commas to separate single words in a list (red, blue, and green).",
+  "objectiveChild": "I can use describing words, joining words and commas in a list.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A scrap of paper for a shopping note",
+    "A backpack or picnic basket",
+    "6 picnic things, such as an apple, a water bottle, a hat, a napkin, a book and a spoon",
+    "4 paper clips or small paper scraps",
+    "5 index cards",
+    "A marker",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "adjective", "meaning": "A describing word that tells what kind or how many, like soft, red, tiny or two."},
+    {"word": "conjunction", "meaning": "A joining word that puts words or ideas together: and, but, or, so, because."},
+    {"word": "but", "meaning": "A joining word for an idea that is different or surprising: I wanted to swim, but the pool was closed."},
+    {"word": "so", "meaning": "A joining word that tells what happened next because of the first idea: I was hungry, so I ate."},
+    {"word": "because", "meaning": "A joining word that tells why: I wore a coat because it was cold."},
+    {"word": "comma", "meaning": "A little mark with a tail. In a list, it separates the words: apples, pears, and plums."}
+  ],
+  "prerequisites": ["g1-l01-l05"],
+  "checks": [
+    {
+      "id": "g1-l01-l06-c1",
+      "prompt": "Hand your child an apple (or any fruit). Say: 'Tell me three describing words for it, then use one in a sentence.'",
+      "lookFor": "Three adjectives such as red, round and shiny, and a sentence such as 'I have a shiny apple.'",
+      "ifNotYet": "Play Mystery Bag for a few days: your child feels something without looking and describes it with one word for its size, one for its shape and one for how it feels.",
+      "standards": ["L.1.1.f"],
+      "milestone": "Secure: three fitting adjectives and one used in a sentence."
+    },
+    {
+      "id": "g1-l01-l06-c2",
+      "prompt": "Say: 'Finish these: I was tired, so... I was tired, but... I was tired because...'",
+      "lookFor": "Endings that fit each joining word, such as 'so I took a nap', 'but I kept playing', 'because I ran a lot'.",
+      "ifNotYet": "Practice one joining word a day with the Finish my sentence game, starting with because, then so, then but.",
+      "standards": ["L.1.1.g"],
+      "milestone": "Secure: all three endings make sense."
+    },
+    {
+      "id": "g1-l01-l06-c3",
+      "prompt": "Say: 'Write this list: I packed a hat, a book and a snack.' Say it twice.",
+      "lookFor": "A comma after hat and after book (I packed a hat, a book, and a snack.). A list with no comma before and is fine too.",
+      "ifNotYet": "Write lists together for a week (a shopping list as a sentence, toys to pack). Your child says 'comma' out loud each time they write one.",
+      "standards": ["L.1.2.c"],
+      "milestone": "Secure: commas between the items in a three-item list."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-l01-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Describing words, joining words and commas",
+        "instructions_parent": "Read each item aloud. Your child writes in the box or blank, adds commas right in the sentence for 3 and 4, and writes on the lines for 9 and 10.",
+        "items": [
+          {"type": "problem", "text": "Name the describing word: At the zoo, the tall giraffe ate leaves.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Add a describing word: I ate a ___ cookie.", "answer": "none"},
+          {"type": "problem", "text": "Add commas: At the pond, Amara saw ducks geese and swans.", "answer": "none"},
+          {"type": "problem", "text": "Add commas: Tariq's lunch box has a sandwich a pear and a juice box.", "answer": "none"},
+          {"type": "problem", "text": "Fill in and or but: I have a cat ___ a dog.", "answer": "none"},
+          {"type": "problem", "text": "Fill in so or because: I put on my boots ___ it was muddy.", "answer": "none"},
+          {"type": "problem", "text": "Fill in so or or: It was dark, ___ we turned on the light.", "answer": "none"},
+          {"type": "problem", "text": "Fill in or or but: Would you like a red cup ___ a blue cup?", "answer": "none"},
+          {"type": "problem", "text": "Finish it: I was happy because...", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write a sentence about your bedroom with two describing words and a list with commas.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Describing words tell what kind. Commas keep the words in a list apart.", "show": {"text": "I have a big, soft, brown teddy bear."}},
+      {
+        "type": "choose",
+        "say": "Which word describes the dog: The fluffy dog barks.",
+        "options": [{"text": "fluffy"}, {"text": "dog"}, {"text": "barks"}],
+        "answer": 0,
+        "hints": ["Which word tells what kind of dog it is?", "Dog is the naming word and barks is the action. What's left?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which describing word fits: The soup is too ___ to eat yet.",
+        "options": [{"text": "spoon"}, {"text": "hot"}, {"text": "run"}],
+        "answer": 1,
+        "hints": ["Why might soup be too something to eat?", "Which choice tells what the soup is like?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence uses commas the right way?",
+        "options": [{"text": "I like red blue, and green."}, {"text": "I like red, blue, and green."}, {"text": "I like, red blue and green."}],
+        "answer": 1,
+        "hints": ["The colors are a list. Where do the commas go: between the list words, or somewhere else?", "Which sentence has a comma after red and after blue?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which joining word fits: I wanted to play outside, ___ it was raining.",
+        "options": [{"text": "but"}, {"text": "so"}, {"text": "or"}],
+        "answer": 0,
+        "hints": ["Does the rain help the plan or spoil it?", "Which joining word do we use when something different or surprising happens?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which joining word fits: I was hungry, ___ I ate a snack.",
+        "options": [{"text": "or"}, {"text": "but"}, {"text": "so"}],
+        "answer": 2,
+        "hints": ["Did being hungry make me eat a snack?", "Which joining word tells what happened next because of the first part?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which joining word fits: Do you want milk ___ juice?",
+        "options": [{"text": "or"}, {"text": "because"}, {"text": "so"}],
+        "answer": 0,
+        "hints": ["Are you being asked to pick one of two drinks?", "Which joining word do we use for a choice?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which joining word fits: I wore my coat ___ it was cold.",
+        "options": [{"text": "or"}, {"text": "because"}, {"text": "but"}],
+        "answer": 1,
+        "hints": ["The second part tells why I wore my coat. Which word tells why?", "Which joining word answers the question why?"]
+      },
+      {
+        "type": "order",
+        "say": "Put the list in order to make the sentence.",
+        "items": [{"text": "I saw a cat,"}, {"text": "a dog,"}, {"text": "and a duck."}],
+        "hints": ["Which part starts with a capital letter?", "Which part has the period, so it comes last?"]
+      },
+      {"type": "done", "say": "You described, joined and listed! Now let's play the mystery bag.", "offscreen": "Mystery bag: put a few things in a bag. Your child reaches in without looking and describes one thing with three describing words, then you guess what it is."}
+    ]
+  }
+}

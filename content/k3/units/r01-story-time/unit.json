@@ -1,0 +1,199 @@
+{
+  "id": "k3-r01",
+  "number": 21,
+  "title": "Story Time",
+  "theme": "Reading, Writing, Speaking and Language",
+  "weeks": [1, 2, 3, 4, 5],
+  "lessons": ["k3-r01-l01", "k3-r01-l02", "k3-r01-l03", "k3-r01-l04", "k3-r01-l05", "k3-r01-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "k3-r01-check-03",
+      "prompt": "While you read, notice how your child listens. Invite them to join the repeated line 'Drip, drop, rain, rain, stop!'",
+      "lookFor": "Listens through most of the story and joins in or comments.",
+      "ifNotYet": "Revisit k3-r01-l01. Play: A daily read-aloud with a purpose: 'Let's find out how the bear gets home.' Talk after. Let your child choose some books; invite them to join in repeated lines. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RL.K.10"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r01-l01"]
+    },
+    {
+      "id": "k3-r01-check-01",
+      "prompt": "After reading: 'Who helped Pip make the puppets?'",
+      "lookFor": "Grandma Owl.",
+      "ifNotYet": "Revisit k3-r01-l01. Play: During any read-aloud, pause once or twice: 'Who? What happened? Why?' Point to the page that shows the answer. Switch roles: your child asks you a question about the story and you answer. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RL.K.1"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r01-l01"]
+    },
+    {
+      "id": "k3-r01-check-04",
+      "prompt": "Remind your child of the purpose: 'We wanted to find out how Pip had fun on a rainy day. Did we find out? How?'",
+      "lookFor": "Yes: they made sock puppets and put on a show.",
+      "ifNotYet": "Revisit k3-r01-l01. Play: A daily read-aloud with a purpose: 'Let's find out how the bear gets home.' Talk after. Let your child choose some books; invite them to join in repeated lines. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RL.K.10"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r01-l01"]
+    },
+    {
+      "id": "k3-r01-check-05",
+      "prompt": "Book talk: 'I'll go first, then you.' Share your favorite part. Then: 'Your turn.'",
+      "lookFor": "Waits without interrupting, then shares.",
+      "ifNotYet": "Revisit k3-r01-l01, k3-r01-l05. Play: Talking stick at dinner: only the holder talks; others listen and then respond. Book talk turns: you say one idea, your child says one, back and forth. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["SL.K.1.a"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r01-l01", "k3-r01-l05"]
+    },
+    {
+      "id": "k3-r01-check-07",
+      "prompt": "'Who are the characters in this story?'",
+      "lookFor": "Pip and Grandma Owl.",
+      "ifNotYet": "Revisit k3-r01-l02, k3-r01-l03. Play: Story map (k3-pr-story-map): draw who, where and the big problem together after reading. 'Who's in the story?' guessing game: describe a character, your child names them. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RL.K.3"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r01-l02", "k3-r01-l03"]
+    },
+    {
+      "id": "k3-r01-check-09",
+      "prompt": "Use the retell finger cues. 'Tell me the story: what happened at the beginning, the middle and the end?'",
+      "lookFor": "Beginning: rain, Pip sad. Middle: sock puppets and a puppet show. End: rain stops, rainbow, rainy days are fun.",
+      "ifNotYet": "Revisit k3-r01-l03, k3-r01-l04. Play: Five-finger retell (k3-pr-story-map): beginning, middle, end on fingers after a favorite book. Retell with toys or puppets; your child tells, you act it out. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RL.K.2"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r01-l03", "k3-r01-l04"]
+    },
+    {
+      "id": "k3-r01-check-11",
+      "prompt": "Retell with a mistake on purpose: 'So Pip and Grandma made puppets out of paper bags, right?'",
+      "lookFor": "'No, socks!'",
+      "ifNotYet": "Revisit k3-r01-l04. Play: 'Did I get it right?': retell a story with a mistake; your child catches and fixes it. After reading, they ask you one question about the book. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["SL.K.2"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r01-l04"]
+    },
+    {
+      "id": "k3-r01-check-13",
+      "prompt": "'What would YOU make puppets out of?' Then keep the chat going with follow-ups like 'And then what?', 'Why?'",
+      "lookFor": "3 or more back-and-forth turns on the topic.",
+      "ifNotYet": "Revisit k3-r01-l05. Play: Keep-it-going chat: ask follow-up questions ('And then what?') to stretch a conversation to 3 or 4 turns. Phone-call pretend play with a toy phone. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["SL.K.1.b"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r01-l05"]
+    },
+    {
+      "id": "k3-r01-check-15",
+      "prompt": "Give a fuzzy direction on purpose: 'Can you bring me the... thing? Over there.'",
+      "lookFor": "'Which thing?' or 'What do you mean?'",
+      "ifNotYet": "Revisit k3-r01-l05. Play: Give a fuzzy direction on purpose ('Bring me the thing'); praise your child for asking 'Which thing?' Practice phrases: 'Can you help me?', 'What does ___ mean?', 'Can you say it again?' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["SL.K.3"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r01-l05"]
+    },
+    {
+      "id": "k3-r01-check-17",
+      "prompt": "Open the picture book your child knows to a busy picture. 'What does this picture show that the words don't say?'",
+      "lookFor": "Any detail from the picture not in the text (what a character feels, what's in the background).",
+      "ifNotYet": "Revisit k3-r01-l06. Play: Picture walk: look at the pictures before reading and guess what happens; check after. 'What does this picture show that the words don't say?' on one page per book. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RL.K.7"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r01-l06"]
+    },
+    {
+      "id": "k3-r01-check-02",
+      "prompt": "'What did they use to make the puppets?'",
+      "lookFor": "Old socks (and buttons, yarn).",
+      "ifNotYet": "Revisit k3-r01-l01. Play: During any read-aloud, pause once or twice: 'Who? What happened? Why?' Point to the page that shows the answer. Switch roles: your child asks you a question about the story and you answer. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RL.K.1"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r01-l01"]
+    },
+    {
+      "id": "k3-r01-check-06",
+      "prompt": "Pass a 'talking spoon' back and forth for 2 more turns about the story: only the holder talks.",
+      "lookFor": "Talks only when your child holds the spoon and listens otherwise.",
+      "ifNotYet": "Revisit k3-r01-l01, k3-r01-l05. Play: Talking stick at dinner: only the holder talks; others listen and then respond. Book talk turns: you say one idea, your child says one, back and forth. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["SL.K.1.a"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r01-l01", "k3-r01-l05"]
+    },
+    {
+      "id": "k3-r01-check-08",
+      "prompt": "'Where does the story happen? What was Pip's big problem?'",
+      "lookFor": "In Pip's burrow/home on a rainy day; the rain meant your child couldn't play outside.",
+      "ifNotYet": "Revisit k3-r01-l02, k3-r01-l03. Play: Story map (k3-pr-story-map): draw who, where and the big problem together after reading. 'Who's in the story?' guessing game: describe a character, your child names them. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RL.K.3"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r01-l02", "k3-r01-l03"]
+    },
+    {
+      "id": "k3-r01-check-10",
+      "prompt": "'How did the story end?'",
+      "lookFor": "The rain stopped, there was a rainbow, Pip said rainy days can be fun.",
+      "ifNotYet": "Revisit k3-r01-l03, k3-r01-l04. Play: Five-finger retell (k3-pr-story-map): beginning, middle, end on fingers after a favorite book. Retell with toys or puppets; your child tells, you act it out. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RL.K.2"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r01-l03", "k3-r01-l04"]
+    },
+    {
+      "id": "k3-r01-check-12",
+      "prompt": "'Ask me a question about the story. Anything you wondered about.'",
+      "lookFor": "Any real question about the story ('Why did the rain stop?', 'What was the bug story?').",
+      "ifNotYet": "Revisit k3-r01-l04. Play: 'Did I get it right?': retell a story with a mistake; your child catches and fixes it. After reading, they ask you one question about the book. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["SL.K.2"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r01-l04"]
+    },
+    {
+      "id": "k3-r01-check-14",
+      "prompt": "'Tell me about a rainy day you remember.' Follow up twice.",
+      "lookFor": "3 or more turns.",
+      "ifNotYet": "Revisit k3-r01-l05. Play: Keep-it-going chat: ask follow-up questions ('And then what?') to stretch a conversation to 3 or 4 turns. Phone-call pretend play with a toy phone. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["SL.K.1.b"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r01-l05"]
+    },
+    {
+      "id": "k3-r01-check-16",
+      "prompt": "'Ask me a question to find out my favorite part.'",
+      "lookFor": "'What was your favorite part?'",
+      "ifNotYet": "Revisit k3-r01-l05. Play: Give a fuzzy direction on purpose ('Bring me the thing'); praise your child for asking 'Which thing?' Practice phrases: 'Can you help me?', 'What does ___ mean?', 'Can you say it again?' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["SL.K.3"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r01-l05"]
+    },
+    {
+      "id": "k3-r01-check-18",
+      "prompt": "Read one sentence from another page aloud, without showing it. 'Find the picture that goes with what I just read.'",
+      "lookFor": "Turns to the matching picture.",
+      "ifNotYet": "Revisit k3-r01-l06. Play: Picture walk: look at the pictures before reading and guess what happens; check after. 'What does this picture show that the words don't say?' on one page per book. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RL.K.7"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r01-l06"]
+    },
+    {
+      "id": "k3-r01-check-m1",
+      "prompt": "Open the picture book your child knows to a picture of a character. 'Who is this, and where are they? What in the picture tells you?'",
+      "lookFor": "Names the character and the place, and points to a picture clue. Does your child point to something in the picture to back up their answer?",
+      "ifNotYet": "Revisit k3-r01-l02, k3-r01-l03, k3-r01-l06. Play: Picture walks: before you reread a book, ask who and where on each page and let your child show you in the picture. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["RL.K.7", "RL.K.3"],
+      "lessons": ["k3-r01-l02", "k3-r01-l03", "k3-r01-l06"]
+    },
+    {
+      "id": "k3-r01-check-m2",
+      "prompt": "'Tell me the story of Pip again, and I'll ask you questions as you go.' Ask 'And then what?' twice.",
+      "lookFor": "Beginning, middle and end, answering your questions. Does your child pick up the story again after each question?",
+      "ifNotYet": "Revisit k3-r01-l03, k3-r01-l04, k3-r01-l05. Play: Retell chats: at dinner, your child retells a story you read and you ask 'And then what?'. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["RL.K.2", "SL.K.1.b"],
+      "lessons": ["k3-r01-l03", "k3-r01-l04", "k3-r01-l05"]
+    }
+  ],
+  "manipulativePdfs": [
+    "printables/pdf/k3-pr-question-word-cards.pdf",
+    "printables/pdf/k3-pr-story-map.pdf",
+    "printables/pdf/k3-pr-sorting-mats.pdf",
+    "printables/pdf/k3-pr-writing-paper.pdf"
+  ]
+}

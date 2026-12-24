@@ -1,0 +1,121 @@
+{
+  "id": "k1-u01-m3",
+  "order": 3,
+  "title": "One and Two",
+  "strand": "math",
+  "domain": "subitizing",
+  "week": 3,
+  "standards": ["K.CC.B.4.b", "K.CC.B.5"],
+  "skills": ["cc-subitize", "cc-count-out"],
+  "foundations": ["P-MATH 2", "P-MATH 3"],
+  "objective": "Names groups of 1 and 2 at a glance and counts 2 objects.",
+  "objectiveChild": "One nose, two eyes! Can you tell one or two with a quick look?",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "dot cards 1 and 2 (to print)",
+    "counters (to print)",
+    "a small mirror",
+    "a paper plate",
+    "One or Two page (to print)",
+    "crayons",
+    "music for freeze dance"
+  ],
+  "manipulatives": ["dot-cards", "counters"],
+  "vocabulary": ["one", "two", "how many", "quick look", "both"],
+  "review": ["k1-u01-m1"],
+  "checks": [
+    {
+      "id": "k1-u01-m3-check",
+      "prompt": "during plate peek, flash 4 cards in mixed order (two 1s, two 2s). Then put out 2 counters. Say: Can you count these? How many?",
+      "lookFor": "your child names 3 or 4 flashes without counting aloud, and counts the 2 counters, saying \"two\" at the end.",
+      "ifNotYet": "Not yet looks like: your child guesses, or counts each dot one by one. If they got it, try new 2 arrangements. If not yet, play plate peek with real objects on review days.",
+      "standards": ["K.CC.B.4.b", "K.CC.B.5"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u01-m3.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "One or Two",
+        "skill_ids": ["cc-subitize"],
+        "instruction_for_parent": "Point to each box. Ask: How many? Your child says one or two and colors the pictures. Point to their own body: two hands, one nose.",
+        "layout": "grid",
+        "items": [
+          {"pictures": ["hand", "hand"], "count": 2, "task": "say how many and color"},
+          {"pictures": ["nose"], "count": 1, "task": "say how many and color"},
+          {"pictures": ["shoe", "shoe"], "count": 2, "task": "say how many and color"},
+          {"pictures": ["ball"], "count": 1, "task": "say how many and color"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. Today: seeing one or two with a quick look. Dots show for 2 seconds, then hide.",
+    "screens": [
+      {
+        "type": "flash",
+        "say": "Quick look! One or two?",
+        "hints": [
+          "Hmm, let's look again.",
+          "Here are the dots again. One, two.",
+          "Two dots! Tap two."
+        ],
+        "praise": "You saw two dots with a quick look!",
+        "parentCard": "Ask: How did you see it so fast?",
+        "dots": 2,
+        "layout": "dice",
+        "flashMs": 2000,
+        "options": [1, 2],
+        "answer": 2
+      },
+      {
+        "type": "flash",
+        "say": "Quick look! One or two?",
+        "hints": [
+          "Hmm, let's look again.",
+          "Here is the dot again. Just one?",
+          "Just one dot! Tap one."
+        ],
+        "praise": "One dot. You saw it right away!",
+        "parentCard": "Ask: What do you have one of? Your nose!",
+        "dots": 1,
+        "layout": "dice",
+        "flashMs": 2000,
+        "options": [1, 2],
+        "answer": 1
+      },
+      {
+        "type": "build",
+        "say": "Put two apples in the bowl.",
+        "hints": [
+          "Hmm, let's try again.",
+          "One apple is in. One more!",
+          "Watch: one, two. Now you put two in."
+        ],
+        "praise": "One, two. You put two apples in the bowl!",
+        "parentCard": "After your child drags, ask: How many apples?",
+        "target": 2,
+        "container": "plate",
+        "item": "apple"
+      },
+      {
+        "type": "say-aloud",
+        "say": "How many eyes do you have?",
+        "hints": [
+          "Let's look in the mirror again.",
+          "Touch your eyes. One or two?",
+          "One, two. Two eyes! Now you say it."
+        ],
+        "praise": "Two eyes! You knew with a quick look.",
+        "parentCard": "Hold up the mirror. Tap thumbs-up when your child says two."
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's play plate peek.",
+        "offscreen": "Plate peek with counters"
+      }
+    ]
+  }
+}

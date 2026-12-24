@@ -1,0 +1,136 @@
+{
+  "id": "g3-f01-l05",
+  "order": 5,
+  "title": "Tricky words for third grade",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.3.3.d", "RF.3.4.c"],
+  "objective": "Your child reads twelve common third grade words with irregular spellings: although, through, thought, enough, caught, people, answer, island, busy, ocean, special and guess. Your child sounds out the regular parts, learns the tricky part of each word by heart, and sorts the ough and augh words by their sound. Your child uses the rest of the sentence to tell look-alike words apart (though, through, thought) and to catch and fix a misread word.",
+  "objectiveChild": "I can read tricky third grade words, and use the sentence to check that I read them right.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Index cards for the 16 tricky word cards",
+    "A sticky note for the misspelled note",
+    "Four cups",
+    "Paper strips for three sentences",
+    "A red crayon",
+    "Paper and a pencil",
+    "A copy of the story The Island Picnic, below"
+  ],
+  "vocabulary": [
+    {"word": "tricky word", "meaning": "A word with a part that isn't spelled the way it sounds, so you learn that part by heart."},
+    {"word": "silent letter", "meaning": "A letter you see but don't say, like the s in island."},
+    {"word": "context", "meaning": "The words and sentences around a word that help you read it and understand it."}
+  ],
+  "prerequisites": ["g3-f01-l04", "g2-f02-l06"],
+  "checks": [
+    {
+      "id": "g3-f01-l05-c1",
+      "prompt": "Write the twelve words on cards and shuffle them: although, through, thought, enough, caught, people, answer, island, busy, ocean, special, guess. 'Read each card to me.'",
+      "lookFor": "Each word read correctly within about three seconds, without sounding out the tricky part.",
+      "ifNotYet": "Keep the words your child missed in a small pile. Each day, highlight the tricky part, read the word together, then your child reads it alone three times and writes it once. Add the word back to the main pile once it is read quickly two days in a row.",
+      "standards": ["RF.3.3.d"],
+      "milestone": "Secure: 11 or 12 of 12 read quickly and correctly."
+    },
+    {
+      "id": "g3-f01-l05-c2",
+      "prompt": "Write two sentences: 'We walked through the tall grass.' 'I thought it would rain today.' Your child reads them aloud. Then point to through and thought and ask, 'How did you know which word it was?'",
+      "lookFor": "Both sentences read correctly. If your child misreads one of the look-alike words, your child notices that it doesn't make sense, rereads and fixes it, and can explain that the rest of the sentence helped.",
+      "ifNotYet": "Write one look-alike word in three different sentences each day. Your child reads each sentence, and you ask, 'Does that make sense? How do you know?' Do this for a week.",
+      "standards": ["RF.3.4.c", "RF.3.3.d"],
+      "milestone": "Secure: both read correctly, or one fixed without a hint, with a reason."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-f01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Tricky words for third grade",
+        "instructions_parent": "For 1 to 6, your child reads each word to you and circles the tricky part. For 7 to 10, read the sentence aloud, saying \"blank\" for the line; your child circles the word that fits.",
+        "items": [
+          {"type": "oral", "text": "guess", "big": true},
+          {"type": "oral", "text": "busy", "big": true},
+          {"type": "oral", "text": "ocean", "big": true},
+          {"type": "oral", "text": "people", "big": true},
+          {"type": "oral", "text": "although", "big": true},
+          {"type": "oral", "text": "special", "big": true},
+          {"type": "choice", "text": "Hana's ferry sailed ___ the fog.", "choices": ["though", "through", "thought"]},
+          {"type": "choice", "text": "Yusuf ___ the bus just in time.", "choices": ["caught", "cough", "catch"]},
+          {"type": "choice", "text": "Ines told her grandma, \"I ___ you were at work.\"", "choices": ["taught", "thought", "through"]},
+          {"type": "choice", "text": "Do we have ___ chairs for all twelve cousins?", "choices": ["enough", "rough", "although"]}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Some words have a tricky part that isn't spelled the way it sounds. In island, the s is silent. Read the other parts by sound, and learn the tricky part by heart.", "show": [{"text": "island"}]},
+      {
+        "type": "choose",
+        "say": "Look at the word answer. Which letter do you see but not say?",
+        "options": [{"text": "a"}, {"text": "w"}, {"text": "r"}],
+        "answer": 1,
+        "hints": ["Say answer slowly, one sound at a time. Point to each letter as you say its sound.", "You can hear the a at the start and the r at the end. Look at the letters in the middle."]
+      },
+      {
+        "type": "choose",
+        "say": "We walked blank the dark tunnel. Which word fits in the blank?",
+        "options": [{"text": "though"}, {"text": "through"}, {"text": "thought"}],
+        "answer": 1,
+        "hints": ["Read the sentence with each word in the blank. Which one makes sense?", "You go in one end of a tunnel and come out the other. Which word means in one side and out the other?"]
+      },
+      {
+        "type": "choose",
+        "say": "Ava read: I though it would rain. That doesn't sound right. What should Ava do?",
+        "options": [{"text": "keep reading"}, {"text": "go back and fix the word"}, {"text": "skip the sentence"}],
+        "answer": 1,
+        "hints": ["When a sentence doesn't make sense, does a good reader keep going or stop?", "Ava needs a word that means had an idea. Should she look at it again?"]
+      },
+      {
+        "type": "sort",
+        "say": "Read each word. Does the tricky part say aw, as in saw, or long o, as in go?",
+        "bins": [{"text": "aw, as in saw"}, {"text": "long o, as in go"}],
+        "items": [
+          {"text": "thought", "bin": 0},
+          {"text": "caught", "bin": 0},
+          {"text": "bought", "bin": 0},
+          {"text": "although", "bin": 1},
+          {"text": "though", "bin": 1},
+          {"text": "dough", "bin": 1}
+        ],
+        "hints": ["Words with a t after ough or augh often say aw. Read each word out loud and listen.", "Thought rhymes with caught. Though rhymes with go. Which words sound like each one?"]
+      },
+      {
+        "type": "choose",
+        "say": "In which word do the letters c and e say sh?",
+        "options": [{"text": "ice"}, {"text": "dance"}, {"text": "ocean"}],
+        "answer": 2,
+        "hints": ["Read each word out loud. Listen for the sh sound.", "In ice and dance, the c says s. Which word is left?"]
+      },
+      {
+        "type": "choose",
+        "say": "Is there enough food for everyone? What does enough mean in this sentence?",
+        "options": [{"text": "as much as you need"}, {"text": "too little"}, {"text": "food for later"}],
+        "answer": 0,
+        "hints": ["The question asks whether everyone can eat. What would make the answer yes?", "If there is enough, nobody goes hungry. Which meaning fits that?"]
+      },
+      {
+        "type": "choose",
+        "say": "Ben blank the ball with both hands yesterday. Which word fits in the blank?",
+        "options": [{"text": "cough"}, {"text": "catch"}, {"text": "caught"}],
+        "answer": 2,
+        "hints": ["Read the sentence with each word. Which one makes sense?", "The sentence says yesterday, so it already happened. Catch is for now. Which word is for the past?"]
+      },
+      {
+        "type": "build-word",
+        "say": "Spell people. The tricky part is the e and o together.",
+        "word": "people",
+        "letters": ["p", "e", "o", "p", "l", "e", "a"],
+        "hints": ["People starts like pen, with p and e.", "After p, e comes the silent o. Then p, l, e."]
+      },
+      {"type": "done", "say": "You can read tricky words and check them with the sentence! Now let's play away from the screen.", "offscreen": "Tricky word spotter: listen for one of today's twelve words in a book, on TV or in a conversation. When you hear one, tell a grown-up which part is tricky."}
+    ]
+  }
+}

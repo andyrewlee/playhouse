@@ -1,0 +1,150 @@
+{
+  "id": "g2-m04-l05",
+  "order": 5,
+  "title": "Use addition to subtract",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.NBT.B.5", "MP7"],
+  "objective": "Your child uses the link between addition and subtraction to subtract within 100. They solve 63 - 48 by thinking 48 + ? = 63 and counting up through the next ten (48 + 2 = 50, 50 + 13 = 63, so 15), and they check any subtraction by adding.",
+  "objectiveChild": "I can count up to subtract and check my answer by adding.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A tape measure that reaches at least 100 inches",
+    "Masking tape",
+    "Sticky notes",
+    "Index cards",
+    "Paper for open number lines",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "count up", "meaning": "Start at the smaller number and add jumps until you reach the bigger one. The jumps together are the difference."},
+    {"word": "missing addend", "meaning": "The number you don't know in an addition, like the box in 48 + ☐ = 63."},
+    {"word": "related facts", "meaning": "An addition and a subtraction that use the same three numbers, like 48 + 15 = 63 and 63 - 48 = 15."}
+  ],
+  "prerequisites": ["g2-m04-l04", "g2-m04-l02"],
+  "checks": [
+    {
+      "id": "g2-m04-l05-c1",
+      "prompt": "Write 72 - 68. Say: 'Solve it in your head. How did you do it?'",
+      "lookFor": "4, by counting up from 68 (2 to 70, 2 more to 72), not by breaking a ten and taking away 68.",
+      "ifNotYet": "Each day for a week, solve two problems with numbers close together (51 - 47, 83 - 79) by counting up on an open number line. Then ask again.",
+      "standards": ["2.NBT.B.5"],
+      "milestone": "Both checks right on one day, counting up and checking without being told."
+    },
+    {
+      "id": "g2-m04-l05-c2",
+      "prompt": "Write 61 - 25 = 36. Say: 'Is this right? Check it by adding.'",
+      "lookFor": "Your child adds 36 + 25 = 61 and says it is right because the sum is the number they started with.",
+      "ifNotYet": "Play Squeeze the Gap (in this lesson's hands-on activities) for a week, adding back to check every answer. Then ask again.",
+      "standards": ["2.NBT.B.5"],
+      "milestone": "Both checks right on one day, counting up and checking without being told."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m04-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Use addition to subtract",
+        "instructions_parent": "Before each problem your child says \"count up\" or \"take away.\" They write each answer and check three by adding. Read the stories in problems 2, 5, 8 and 9 aloud.",
+        "items": [
+          {"type": "equation", "expression": "52 - 48 = ___"},
+          {"type": "equation", "text": "Aiyana is 55 inches tall. Her brother is 61 inches tall. How much taller is her brother?", "expression": "61 - 55 = ___"},
+          {"type": "equation", "expression": "70 - 46 = ___"},
+          {"type": "equation", "expression": "83 - 67 = ___"},
+          {"type": "equation", "text": "Yusuf has 38 cents. A comic book costs 100 cents. How much more does Yusuf need?", "expression": "100 - 38 = ___"},
+          {"type": "equation", "expression": "34 + ___ = 81"},
+          {"type": "equation", "expression": "95 - 59 = ___"},
+          {"type": "problem", "text": "Fatima's book has 90 pages. She has read 63 pages. How many pages are left?", "answer": "box", "work": 0.9},
+          {"type": "problem", "text": "Tomás says 74 - 28 = 56. Check it by adding. Is Tomás right?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "equation", "expression": "100 - 72 = ___"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "63 minus 48. Think: 48 plus what makes 63? 48 plus 2 is 50. 50 plus 13 is 63. 2 and 13 make 15.", "show": {"text": "48 + 15 = 63, so 63 - 48 = 15"}},
+      {
+        "type": "equation",
+        "say": "37 plus what number makes 54?",
+        "a": 37,
+        "b": 17,
+        "op": "+",
+        "unknown": "b",
+        "options": [17, 23, 27],
+        "answer": 17,
+        "hints": [
+          "How far is it from 37 to 40?",
+          "From 40 to 54 is how far? Add the two jumps."
+        ],
+        "praise": "You counted up through the next ten."
+      },
+      {
+        "type": "equation",
+        "say": "71 minus 66 is what number? Count up from 66.",
+        "a": 71,
+        "b": 66,
+        "op": "-",
+        "options": [5, 15, 25],
+        "answer": 5,
+        "hints": [
+          "How far is it from 66 to 70?",
+          "70 to 71 is 1 more. Add the jumps."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "100 minus 64 is what number?",
+        "a": 100,
+        "b": 64,
+        "op": "-",
+        "options": [36, 44, 46],
+        "answer": 36,
+        "hints": [
+          "Count up from 64. How far is it to 70?",
+          "How many tens from 70 to 100? Add that to your first jump."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which addition fact helps you find 82 minus 35?",
+        "options": [{"text": "35 + 47 = 82"}, {"text": "82 + 35 = 117"}, {"text": "35 + 45 = 80"}],
+        "answer": 0,
+        "hints": [
+          "In 82 minus 35, the whole is 82. In an addition fact, where does the whole go?",
+          "Find the fact where 35 and another number make 82."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A computer says 90 minus 27 is 73. Check it by adding. Is the computer right?",
+        "options": [{"text": "Yes"}, {"text": "No"}],
+        "answer": 1,
+        "hints": [
+          "Add the answer and the part taken away: 73 and 27. What do 3 ones and 7 ones make?",
+          "Does 73 plus 27 come back to 90?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "57 minus 29 is what number? Think 29 plus what makes 57.",
+        "a": 57,
+        "b": 29,
+        "op": "-",
+        "options": [28, 32, 38],
+        "answer": 28,
+        "hints": [
+          "29 plus 1 is 30. How far is it from 30 to 57?",
+          "Add the 1 to that jump."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You counted up to subtract and checked by adding.",
+        "offscreen": "Find out how many days are left until the end of the month by counting up from today's date."
+      }
+    ]
+  }
+}

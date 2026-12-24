@@ -1,0 +1,102 @@
+{
+  "id": "g1-m02",
+  "number": 2,
+  "title": "Word problems and the equal sign",
+  "theme": "Solve stories with three numbers, learn what the equal sign really means, and find missing numbers.",
+  "lessons": ["g1-m02-l01", "g1-m02-l02", "g1-m02-l03", "g1-m02-l04", "g1-m02-l05", "g1-m02-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g1-m02-check-01",
+      "prompt": "Say: 'There are 3 cats, 4 dogs and 2 rabbits at the pet shop. How many animals are there in all? Show me with counters or a drawing.'",
+      "lookFor": "9, with all three groups shown and counted, or the equation 3 + 4 + 2 = 9.",
+      "ifNotYet": "Revisit g1-m02-l01. Play Three Bowl Stories for a week, a few minutes most days, then ask this item again on a new day.",
+      "standards": ["1.OA.A.2"],
+      "lessons": ["g1-m02-l01"]
+    },
+    {
+      "id": "g1-m02-check-02",
+      "prompt": "Write 7 = 4 + 3. Say: 'What does the equal sign mean here? Is this equation true?'",
+      "lookFor": "The equal sign means 'is the same as' (both sides are the same amount), and it is true because 4 + 3 is 7.",
+      "ifNotYet": "Revisit g1-m02-l03. Play Hanger Balance for a week, then ask again on a new day.",
+      "standards": ["1.OA.D.7"],
+      "lessons": ["g1-m02-l03"]
+    },
+    {
+      "id": "g1-m02-check-03",
+      "prompt": "Write 8 + ? = 11. Say: 'What number makes this true?'",
+      "lookFor": "3, by counting on from 8 or making a ten. Your child reads 8 + 3 = 11 to check.",
+      "ifNotYet": "Revisit g1-m02-l05. Play Mystery Box Equations with addition for a week, then ask again on a new day.",
+      "standards": ["1.OA.D.8"],
+      "lessons": ["g1-m02-l05"]
+    },
+    {
+      "id": "g1-m02-check-04",
+      "prompt": "Say: 'Eli finds 7 acorns, 5 pinecones and 3 leaves. How many things does Eli find in all? Which two numbers did you add first?'",
+      "lookFor": "15, ideally adding 7 and 3 first to make 10, then 5 more.",
+      "ifNotYet": "Revisit g1-m02-l02. Play Ten Partner Hunt with three number cards for a week, then ask again on a new day.",
+      "standards": ["1.OA.A.2"],
+      "lessons": ["g1-m02-l02"]
+    },
+    {
+      "id": "g1-m02-check-05",
+      "prompt": "Write these one at a time: 5 + 2 = 2 + 5, then 4 + 1 = 5 + 2, then 8 = 10 - 2. For each, say: 'True or false?'",
+      "lookFor": "True, false, true, with both sides worked out each time (7 and 7; 5 and 7; 8 and 8).",
+      "ifNotYet": "Revisit g1-m02-l04. Play True or False Flip for a week, building each side on its own plate, then ask again on a new day.",
+      "standards": ["1.OA.D.7"],
+      "lessons": ["g1-m02-l04"]
+    },
+    {
+      "id": "g1-m02-check-06",
+      "prompt": "Write 5 = ? - 3. Say: 'What number goes in the box?'",
+      "lookFor": "8, because putting the 3 back gives 5 + 3 = 8. Not 2.",
+      "ifNotYet": "Revisit g1-m02-l06. Play Mystery Box Equations with take-aways, using the cup for the part taken away, then ask again on a new day.",
+      "standards": ["1.OA.D.8"],
+      "lessons": ["g1-m02-l06"]
+    },
+    {
+      "id": "g1-m02-check-07",
+      "prompt": "Say: '6 kids play tag. 6 more kids join. Then 4 more kids join. How many kids are playing now? Write an equation with a ? for the number you don't know.'",
+      "lookFor": "16, with 6 + 6 + 4 = ? (or a similar equation) and the ? solved as 16.",
+      "ifNotYet": "Revisit g1-m02-l01 and g1-m02-l02. Tell one three-group story a day and ask your child to write the equation before solving, for a week.",
+      "standards": ["1.OA.A.2"],
+      "lessons": ["g1-m02-l01", "g1-m02-l02"]
+    },
+    {
+      "id": "g1-m02-check-08",
+      "prompt": "Write 10 = 6 + 4 and 6 + 4 = 5 + 6. Say: 'True or false? How do you know?'",
+      "lookFor": "The first is true (10 and 10). The second is false (10 and 11).",
+      "ifNotYet": "Revisit g1-m02-l03 and g1-m02-l04. Use the balance or two plates for both sides for a week, then ask again.",
+      "standards": ["1.OA.D.7"],
+      "lessons": ["g1-m02-l03", "g1-m02-l04"]
+    },
+    {
+      "id": "g1-m02-check-09",
+      "prompt": "Write 6 + 6 = ? and 14 - ? = 6. Say: 'Find each missing number.'",
+      "lookFor": "12, then 8 (because 6 + 8 = 14).",
+      "ifNotYet": "Revisit g1-m02-l05 and g1-m02-l06. Do two missing-number equations a day with the cup for a week, then ask again.",
+      "standards": ["1.OA.D.8"],
+      "lessons": ["g1-m02-l05", "g1-m02-l06"]
+    },
+    {
+      "id": "g1-m02-check-m1",
+      "prompt": "Say: 'Jo has 3 red cars, 7 blue cars and 4 green cars.' Write 3 + 7 + 4 = 10 + 4. Say: 'Is this equation true? How many cars does Jo have?'",
+      "lookFor": "True, because 3 + 7 is 10 so both sides are 14. Jo has 14 cars. Does your child see that the right side shows the ten found first?",
+      "ifNotYet": "Revisit g1-m02-l02 and g1-m02-l04. Build the three groups with counters, make the ten, and put both sides on two plates to compare. Try the item again in a week.",
+      "standards": ["1.OA.A.2", "1.OA.D.7"],
+      "lessons": ["g1-m02-l02", "g1-m02-l04"]
+    },
+    {
+      "id": "g1-m02-check-m2",
+      "prompt": "Write 9 = ? + 4. Say: 'What number makes this true? Read the equation with your number in it and tell me why it is true.'",
+      "lookFor": "5. Your child reads '9 is the same as 5 + 4' and says both sides are 9.",
+      "ifNotYet": "Revisit g1-m02-l03 and g1-m02-l05. Put 9 pennies in one cup of the balance and 4 in the other, then add pennies until it is level. Try the item again in a week.",
+      "standards": ["1.OA.D.7", "1.OA.D.8"],
+      "lessons": ["g1-m02-l03", "g1-m02-l05"]
+    }
+  ]
+}

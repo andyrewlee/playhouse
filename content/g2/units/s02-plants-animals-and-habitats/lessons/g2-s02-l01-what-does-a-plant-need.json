@@ -1,0 +1,79 @@
+{
+  "id": "g2-s02-l01",
+  "order": 1,
+  "title": "What does a plant need?",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["2-LS2-1"],
+  "objective": "Your child plans and runs a test with three cups of seedlings to find out whether plants need light and water. They change one thing for each cup, keep a diary for a week, and use what they saw as evidence.",
+  "objectiveChild": "I can test what a plant needs by changing just one thing at a time.",
+  "durationMin": 25,
+  "sessions": 3,
+  "materials": [
+    "Radish, bean or cress seeds",
+    "Three clear cups",
+    "Damp cotton or potting soil",
+    "A tablespoon and water",
+    "A ruler with centimeters",
+    "A sunny windowsill and a dark cupboard",
+    "Tape, a marker, paper and a pencil",
+    "A strip of foil and a paper clip"
+  ],
+  "vocabulary": [
+    { "word": "seedling", "meaning": "A very young plant that has just come up from a seed." },
+    { "word": "sprout", "meaning": "To start to grow from a seed." },
+    { "word": "sunlight", "meaning": "Light from the sun. Plants use it to make their food." },
+    { "word": "minerals", "meaning": "Tiny amounts of useful stuff in soil and water that help a plant stay healthy." }
+  ],
+  "prerequisites": ["g1-s03-l01"],
+  "checks": [
+    {
+      "id": "g2-s02-l01-c1",
+      "prompt": "Say: 'I want to know if grass needs light. Tell me how to test it. What will you change? What will you keep the same?'",
+      "lookFor": "Changes only the light, such as covering one patch or putting one pot in the dark. Keeps the same grass, water and time.",
+      "ifNotYet": "Look at two of the cups at a time. Ask 'What's the same? What's the one thing that's different? So what does this pair tell us?'",
+      "standards": ["2-LS2-1"],
+      "milestone": "Plans a fair test of what a plant needs and reads the result."
+    },
+    {
+      "id": "g2-s02-l01-c2",
+      "prompt": "Show the light cup and the dark cup, or draw them: one short and green, one tall and pale. Say: 'Which is healthier? How can you tell? What does the other one need?'",
+      "lookFor": "The short green one. The tall one is pale and thin because it is stretching for light, and it needs light.",
+      "ifNotYet": "Move the pale plant to the window and look at it each day for a week. Name what changes.",
+      "standards": ["2-LS2-1"],
+      "milestone": "Plans a fair test of what a plant needs and reads the result."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-s02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "What does a plant need?",
+        "instructions_parent": "Put the plant diary away first. In 4 and 7, ask your child how they decided. In 8, any fair plan is right.",
+        "items": [
+          { "type": "problem", "text": "Name two things most plants need to grow well.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "In our test, why did two of the cups get the same amount of water?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "A seedling grows in a dark cupboard. Draw what it looks like after a week, and label two things about it.", "answer": "space", "space": 1.4 },
+          { "type": "choice", "text": "Kim grew three pots of beans. Which two pots show that beans need water?", "choices": ["A and B", "A and C", "B and C"], "visual": { "kind": "table", "rows": [["Pot", "Sun?", "Water?", "Height", "Color"], ["A", "yes", "yes", "12 cm", "green"], ["B", "no", "yes", "17 cm", "yellow"], ["C", "yes", "no", "3 cm", "brown"]] } },
+          { "type": "problem", "text": "Kim's brother says pot B did best because it is the tallest. What would you tell him?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Where does a plant get its food?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Leo puts one plant in the dark with no water. It dies. Does he know if it needed light? Why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "How could you test whether a plant needs soil? Say what you would change and what you would keep the same.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "A seed can become a tall plant. What does it need on the way?", "show": [{ "picture": "seed" }, { "picture": "sprout" }, { "picture": "sunflower" }] },
+      { "type": "choose", "say": "A green plant is kept in a dark closet with plenty of water. What will it look like after a week or two?", "options": [{ "text": "short and dark green" }, { "text": "thin and pale" }, { "text": "full of flowers" }], "answer": 1, "hints": ["What is the plant missing in there?", "It stretches to look for light, and it loses its green."] },
+      { "type": "choose", "say": "You want to know if beans need water. What should be different for your two pots?", "options": [{ "text": "the water" }, { "text": "the water and the light" }, { "text": "the kind of bean" }], "answer": 0, "hints": ["What is the one thing you're asking about?", "If two things are different, you can't tell which one mattered."] },
+      { "type": "choose", "say": "Where does a plant's food come from?", "options": [{ "text": "It eats soil" }, { "text": "It eats bugs in the ground" }, { "text": "It makes its own, using sunlight" }], "answer": 2, "hints": ["Can some plants grow with no soil at all?", "Leaves catch light. What do they do with it?"] },
+      { "type": "sort", "say": "Is it part of a fair test of light, or does it spoil the test?", "bins": [{ "text": "Fair" }, { "text": "Spoils it" }], "items": [{ "text": "same kind of plant", "bin": 0 }, { "text": "same amount of water", "bin": 0 }, { "text": "one has a bigger pot", "bin": 1 }, { "text": "one is watered more", "bin": 1 }], "hints": ["What should be the only thing that's different?", "In a test of light, everything else must match."] },
+      { "type": "order", "say": "Put a bean plant's life in order.", "items": [{ "text": "dry seed" }, { "text": "a root pokes out" }, { "text": "the first leaves open" }, { "text": "the plant makes its own food" }], "hints": ["What comes out of the seed first, before leaves?", "A plant needs leaves before it can make its food."] },
+      { "type": "choose", "say": "A seed sprouts deep in dark soil. How can it grow with no light?", "options": [{ "text": "It uses food packed inside the seed" }, { "text": "It can see in the dark" }, { "text": "It doesn't need anything" }], "answer": 0, "hints": ["Where does the baby plant get food before it has leaves?", "A seed is like a lunch box."] },
+      { "type": "done", "say": "You know how to ask a plant what it needs!", "offscreen": "Find a plant that is leaning. Which way does it lean, and why?" }
+    ]
+  }
+}

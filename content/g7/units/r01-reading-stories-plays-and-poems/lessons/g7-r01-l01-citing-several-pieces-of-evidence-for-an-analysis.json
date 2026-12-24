@@ -1,0 +1,172 @@
+{
+  "id": "g7-r01-l01",
+  "order": 1,
+  "title": "Citing several pieces of evidence for an analysis",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.7.1", "RL.7.10"],
+  "objective": "Your child cites several pieces of evidence from different parts of a story, quoting the text and saying where it is, to support an analysis of what the story says outright and of inferences it only suggests, and explains how the pieces add up. They read a grade 7 story aloud with you and finish with a long passage they read on their own.",
+  "objectiveChild": "I can cite several pieces of evidence from a story to support my analysis of what it says outright and what I infer from it.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The story Closing Inventory, printed in large type with numbered paragraphs",
+    "A grocery receipt",
+    "A coffee mug",
+    "A set of keys",
+    "Two sticky notes",
+    "Index cards",
+    "Two pencils",
+    "A paper bag",
+    "Four small household objects for the Mystery Bag game"
+  ],
+  "vocabulary": [
+    {"word": "cite", "meaning": "To point to the exact place in a text that supports your idea, by quoting or closely paraphrasing it and saying where it is."},
+    {"word": "evidence", "meaning": "Words or details from the text that support an answer."},
+    {"word": "explicit", "meaning": "Said outright, in the words of the text."},
+    {"word": "inference", "meaning": "A conclusion you work out from clues in the text and what you already know, which the text does not say outright."},
+    {"word": "analysis", "meaning": "Explaining how and why something in a text works, backed by evidence, not just retelling what happens."},
+    {"word": "ledger", "meaning": "A book of accounts that records what was bought and who still owes money."}
+  ],
+  "prerequisites": ["g6-r01-l01"],
+  "checks": [
+    {
+      "id": "g7-r01-l01-c1",
+      "prompt": "Ask: 'Why is Kessler Hardware closing, and how long has it been open? Cite what the story says outright.'",
+      "lookFor": "Both answers cited with where they are: \"The building's sold. The rent would have doubled\" and \"people buy their hammers online now\" (paragraph 9), and the bell \"had rung for forty-one years\" (paragraph 1).",
+      "ifNotYet": "Point to paragraphs 1 and 9. Ask 'What does this sentence tell you about the store?' and have your child copy the words onto a card with the paragraph number.",
+      "standards": ["RL.7.1"],
+      "milestone": "Cites evidence to support what a text says outright."
+    },
+    {
+      "id": "g7-r01-l01-c2",
+      "prompt": "Ask: 'What do the blue Paid notes in the ledgers mean? The story never says. Give your inference and cite at least three pieces of evidence from different parts of the story, and explain how they add up.'",
+      "lookFor": "Uncle Walt forgave the debts himself before closing. At least three cited pieces, such as the ink that \"looked new,\" every Paid \"exactly alike, as if they had all been written on the same night\" (paragraph 12); the pencil note \"Pay when you can\" (paragraph 13); \"You don't owe me anything, Marisol. Check the book\" (paragraph 15); and pushing the envelope back (paragraph 17). Your child explains what each piece adds, not just lists them.",
+      "ifNotYet": "Lay out paragraphs 12, 13 and 15 on three cards. Ask about each one 'What does this tell you about when the Paid notes were written, or why?' Then ask 'Put together, what do they mean?' and build the inference together.",
+      "standards": ["RL.7.1"],
+      "milestone": "Supports an inference with several pieces of cited evidence and explains how they connect."
+    },
+    {
+      "id": "g7-r01-l01-c3",
+      "prompt": "Ask your child to read Closing Inventory aloud from 'On Friday, Priya reached the last shelf' to the end.",
+      "lookFor": "Reads the passage on their own with help on no more than three words, pauses at the end of sentences, reads the ledger entries and Priya's last line in a way that sets them apart, and gives Uncle Walt's short lines a plain, quiet voice.",
+      "ifNotYet": "Read each paragraph aloud first, then have your child read it back. Try the whole passage alone on another day.",
+      "standards": ["RL.7.10"],
+      "milestone": "Reads a grade 7 story passage aloud accurately and with expression."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-r01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Citing several pieces of evidence for an analysis",
+        "instructions_parent": "Reread the story together; your child reads from \"On Friday, Priya reached the last shelf\" to \"Buy your grandson something\" alone. Your child writes each answer with words quoted from the story. The printed story has no paragraph numbers, so number the paragraphs in pencil together first.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "The new owners want the store's age on a plaque by the door. Quote the sentence that tells them how long the bell has rung.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What three things had Priya counted by Wednesday? Cite the text.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Does the story say outright why Priya is working at the store? Explain, with evidence.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Name two things Priya notices about Uncle Walt that \"were not on the clipboard.\" Cite them.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Your cousin Kwame read the story and says nobody in the neighborhood cared about the store; people only came for the sale. Is Kwame right? Answer him with three pieces of evidence from paragraph 7 or later.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Why does Uncle Walt say \"Never mind\" when Mrs. Ruiz asks \"What book?\" Give an inference and two pieces of evidence.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "What does Priya mean by \"Value: not countable\"? Give an inference and three pieces of evidence that show what she has figured out.", "answer": "lines", "lines": 4},
+          {"type": "write", "text": "Ilse is writing a short review of this story for the library newsletter and wants to explain why Uncle Walt gives Priya the bell. Write that paragraph for her with the evidence frame: an analysis, three cited pieces of evidence from different parts of the story, a sentence explaining each and a sentence saying what they show together.", "lines": 7}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Closing Inventory together before this game, and keep it nearby so your child can find the evidence.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "One clue is a hint. Several clues that point the same way make a case. Build your analysis from several pieces of cited evidence.",
+        "show": {"text": "Analysis + several pieces of evidence + where each one is = a strong case"}
+      },
+      {
+        "type": "choose",
+        "say": "Which of these does Closing Inventory say outright?",
+        "options": [
+          {"text": "The building was sold, and the rent would have doubled."},
+          {"text": "Uncle Walt wrote every Paid note on the same night."},
+          {"text": "Uncle Walt will miss the store."}
+        ],
+        "answer": 0,
+        "hints": [
+          "For each one, can you point to a sentence that says exactly that?",
+          "Look at what Uncle Walt says while they eat sandwiches in the back room."
+        ],
+        "praise": "Yes. Uncle Walt says that in his own words, so you can cite it directly."
+      },
+      {
+        "type": "sort",
+        "say": "Does the story say each one outright, or only suggest it?",
+        "bins": [{"text": "Says outright"}, {"text": "Suggests"}],
+        "items": [
+          {"text": "Priya wanted a summer job at the pool.", "bin": 0},
+          {"text": "Mrs. Ruiz offered money for her furnace filter.", "bin": 0},
+          {"text": "Uncle Walt forgave many customers' debts.", "bin": 1},
+          {"text": "Uncle Walt is hiding how sad he feels.", "bin": 1}
+        ],
+        "hints": [
+          "For each one, try to find a sentence that says exactly that.",
+          "Does the story ever say Uncle Walt is sad, or does it show him doing things?"
+        ],
+        "praise": "Right. You can tell what the text states from what you work out."
+      },
+      {
+        "type": "choose",
+        "say": "Which pieces of evidence together build the case that Uncle Walt forgave the debts? Choose all that fit.",
+        "options": [
+          {"text": "Every Paid note looks new and alike, as if written on the same night."},
+          {"text": "An old pencil note says: Pay when you can."},
+          {"text": "Uncle Walt adds prices in his head and is never wrong."},
+          {"text": "He tells Mrs. Ruiz: You don't owe me anything. Check the book."}
+        ],
+        "answer": [0, 1, 3],
+        "hints": [
+          "For each one, ask: does this tell me anything about money people owed?",
+          "Which one is about how good Walt is at math, not about the ledgers?"
+        ],
+        "praise": "Yes. Three pieces from three places, and each one adds something the others don't."
+      },
+      {
+        "type": "choose",
+        "say": "Uncle Walt says it's just a store three times, wipes a counter that's already clean and stands very still inside a hug. What inference do these support together?",
+        "options": [
+          {"text": "He is glad to be done with the store."},
+          {"text": "He is sadder about closing than he admits."},
+          {"text": "He is angry at Mrs. Ruiz for being late."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Why would someone keep saying something over and over?",
+          "What might a person be holding in if they stand very still while someone hugs them?"
+        ],
+        "praise": "Right. Each clue alone is small, but together they show what he won't say."
+      },
+      {
+        "type": "choose",
+        "say": "You are building a case that the store mattered to its neighborhood. Which piece does NOT belong in that case?",
+        "options": [
+          {"text": "Mr. Okafor comes every day and talks for half an hour."},
+          {"text": "A woman asks whether Walt will still be around to fix her lamp."},
+          {"text": "Priya counts thousands of wood screws."},
+          {"text": "A boy returns a borrowed ladder and says thanks for everything."}
+        ],
+        "answer": 2,
+        "hints": [
+          "For each one, ask: does this show what the store meant to people?",
+          "Which one is about the things on the shelves, not about the people who came in?"
+        ],
+        "praise": "Yes. Counting screws shows what the store held, not what it meant."
+      },
+      {
+        "type": "done",
+        "say": "You built cases from several pieces of cited evidence, and you knew which pieces belonged!",
+        "offscreen": "Make one claim about a character in a book you're reading. Find three pieces of evidence from the beginning, middle and end, and show a grown-up how they add up."
+      }
+    ]
+  }
+}

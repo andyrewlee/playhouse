@@ -1,0 +1,249 @@
+{
+  "id": "k3-r07-l02",
+  "order": 2,
+  "title": "One and more than one: -s and -es",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 25,
+  "standards": ["L.K.1.c", "L.K.4.b"],
+  "objective": "Your child says the plural of regular nouns out loud, adding a plain /s/ or /z/ sound (cat, cats; dog, dogs) or the extra-beat /ez/ ending after hissing and buzzing sounds (box, boxes; dish, dishes; bus, buses), and they use an -s or -es ending as a clue that a word, even a made-up one, mean more than one.",
+  "objectiveChild": "I can say words for more than one by adding -s or -es, like cats and boxes.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Read-aloud poem 'One and More' (in this lesson)",
+    "Picture cards (pick cat, dog, cup, hat, box, fox, bus, dish, watch, brush)",
+    "Sorting mat with two groups",
+    "4 spoons",
+    "A small box and a sock",
+    "Paper and a crayon",
+    "A bowl of 12 small snack pieces (crackers, grapes or cereal)",
+    "A die",
+    "A bag",
+    "Optional picture book: Caps for Sale by Esphyr Slobodkina"
+  ],
+  "manipulatives": ["k3-pr-picture-cards", "k3-pr-sorting-mats"],
+  "vocabulary": [
+    {"word": "one", "meaning": "Just a single one."},
+    {"word": "more than one", "meaning": "Two, three, or lots."},
+    {"word": "ending", "meaning": "The sound we add at the end of a word to change it."}
+  ],
+  "checks": [
+    {
+      "id": "k3-r07-l02-c1",
+      "prompt": "Hold up 1 crayon, then 3. 'One crayon, three...?'",
+      "lookFor": "crayons",
+      "ifNotYet": "Play the snake sort with real objects for one more session, tapping the beats every time, before the next lesson.",
+      "standards": ["L.K.1.c", "L.K.4.b"],
+      "milestone": "4 of 5 correct, including at least one -es word."
+    },
+    {
+      "id": "k3-r07-l02-c2",
+      "prompt": "'One bus, two...?'",
+      "lookFor": "buses (two beats)",
+      "ifNotYet": "Play the snake sort with real objects for one more session, tapping the beats every time, before the next lesson.",
+      "standards": ["L.K.1.c", "L.K.4.b"],
+      "milestone": "4 of 5 correct, including at least one -es word."
+    },
+    {
+      "id": "k3-r07-l02-c3",
+      "prompt": "'One wish, two...?'",
+      "lookFor": "wishes",
+      "ifNotYet": "Play the snake sort with real objects for one more session, tapping the beats every time, before the next lesson.",
+      "standards": ["L.K.1.c", "L.K.4.b"],
+      "milestone": "4 of 5 correct, including at least one -es word."
+    },
+    {
+      "id": "k3-r07-l02-c4",
+      "prompt": "'This is a mip. Now there are two. There are two...?'",
+      "lookFor": "mips",
+      "ifNotYet": "Play the snake sort with real objects for one more session, tapping the beats every time, before the next lesson.",
+      "standards": ["L.K.1.c", "L.K.4.b"],
+      "milestone": "4 of 5 correct, including at least one -es word."
+    },
+    {
+      "id": "k3-r07-l02-c5",
+      "prompt": "'I see the ducks. Is that one duck or more than one? How do you know?'",
+      "lookFor": "More than one; it ends in -s.",
+      "ifNotYet": "Play the snake sort with real objects for one more session, tapping the beats every time, before the next lesson.",
+      "standards": ["L.K.1.c", "L.K.4.b"],
+      "milestone": "4 of 5 correct, including at least one -es word."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r07-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "One or More?",
+        "instructions_parent": "Read each direction to your child. On the counting items, they circle or write how many and then say the whole phrase out loud with the right ending ('three foxes'). Listen for the extra beat on fox and dish. For the drawing, they draw one bus and then two buses, and you write 'bus' and 'buses' under their pictures while they say them.",
+        "items": [
+          {"type": "count-circle", "picture": "cat", "count": 3, "choices": [2, 3, 4]},
+          {"type": "count-circle", "picture": "fox", "count": 4, "choices": [3, 4, 5]},
+          {"type": "count-write", "picture": "dish", "count": 2},
+          {
+            "type": "cut-sort",
+            "prompt": "Cut and glue: little hiss (-s) or extra beat (-es)?",
+            "categories": ["-s like cats", "-es like boxes"],
+            "cards": [
+              {"picture": "dog", "text": "dog"},
+              {"picture": "brush", "text": "brush"},
+              {"picture": "hat", "text": "hat"},
+              {"picture": "dress", "text": "dress"}
+            ]
+          },
+          {"type": "draw-box", "prompt": "Draw one bus. Then draw two buses.", "lines": 1}
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-picture-cards", "k3-pr-sorting-mats"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "sort",
+        "say": "More than one: a hiss like cats, or a beat like boxes?",
+        "bins": [{"text": "add -s (cats)"}, {"text": "add -es, extra beat (boxes)"}],
+        "items": [
+          {"picture": "cat", "text": "cat", "bin": 0},
+          {"picture": "box", "text": "box", "bin": 1},
+          {"picture": "dog", "text": "dog", "bin": 0},
+          {"picture": "bus", "text": "bus", "bin": 1}
+        ],
+        "hints": [
+          "Say the word for more than one. Clap it. One beat or two?",
+          "Does the word end with a hiss, like box and dish?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "More than one: a hiss like cats, or a beat like boxes?",
+        "bins": [{"text": "add -s (cats)"}, {"text": "add -es, extra beat (boxes)"}],
+        "items": [
+          {"picture": "hat", "text": "hat", "bin": 0},
+          {"picture": "dish", "text": "dish", "bin": 1},
+          {"picture": "cup", "text": "cup", "bin": 0},
+          {"picture": "fox", "text": "fox", "bin": 1}
+        ],
+        "hints": [
+          "Say the word for more than one. Clap it. One beat or two?",
+          "Does the word end with a hiss, like box and dish?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "More than one: a hiss like cats, or a beat like boxes?",
+        "bins": [{"text": "add -s (cats)"}, {"text": "add -es, extra beat (boxes)"}],
+        "items": [
+          {"picture": "pig", "text": "pig", "bin": 0},
+          {"picture": "watch", "text": "watch", "bin": 1},
+          {"picture": "bed", "text": "bed", "bin": 0},
+          {"picture": "brush", "text": "brush", "bin": 1}
+        ],
+        "hints": [
+          "Say the word for more than one. Clap it. One beat or two?",
+          "Does the word end with a hiss, like box and dish?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count them. Say how many, like 'six frogs'.",
+        "picture": "dog",
+        "count": 4,
+        "options": [3, 4, 5],
+        "answer": 4,
+        "arrangement": "line",
+        "hints": [
+          "Can you touch each one as you count? How many are there?",
+          "Count again slowly. What number did you stop on?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count them. Say how many, like 'six frogs'.",
+        "picture": "fox",
+        "count": 3,
+        "options": [2, 3, 4],
+        "answer": 3,
+        "arrangement": "scatter",
+        "hints": [
+          "Can you touch each one as you count? How many are there?",
+          "Count again slowly. What number did you stop on?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count them. Say how many, like 'six frogs'.",
+        "picture": "bus",
+        "count": 2,
+        "options": [1, 2, 3],
+        "answer": 2,
+        "arrangement": "line",
+        "hints": [
+          "Can you touch each one as you count? How many are there?",
+          "Count again slowly. What number did you stop on?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count them. Say how many, like 'six frogs'.",
+        "picture": "watch",
+        "count": 5,
+        "options": [4, 5, 6],
+        "answer": 5,
+        "arrangement": "dice",
+        "hints": [
+          "Can you touch each one as you count? How many are there?",
+          "Count again slowly. What number did you stop on?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to both words. Tap the one that sounds right. I see two... which word?",
+        "options": [{"text": "boxs"}, {"text": "boxes"}],
+        "answer": 1,
+        "hints": [
+          "Say both words out loud. Which one sounds right?",
+          "Does the word end with a hiss? Then it gets an extra beat."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "I have three... which word?",
+        "options": [{"text": "cups"}, {"text": "cupes"}],
+        "answer": 0,
+        "hints": [
+          "Say both words out loud. Which one sounds right?",
+          "Does the word end with a hiss? Then it gets an extra beat."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "We washed the... which word?",
+        "options": [{"text": "dishs"}, {"text": "dishes"}],
+        "answer": 1,
+        "hints": [
+          "Say both words out loud. Which one sounds right?",
+          "Does the word end with a hiss? Then it gets an extra beat."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "This is a zib. Now there are two. There are two... which word?",
+        "options": [{"text": "zib"}, {"text": "zibs"}],
+        "answer": 1,
+        "hints": [
+          "Say both words out loud. Which one sounds right?",
+          "Does the word end with a hiss? Then it gets an extra beat."
+        ]
+      },
+      {"type": "say-aloud", "say": "Finish the sentence out loud. One brush. Two..."},
+      {"type": "say-aloud", "say": "One pig. Three..."},
+      {"type": "say-aloud", "say": "This is a lunch. Now there are two. There are two..."},
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "More Please: Give your child one piece. They ask for more using the right word: 'May I have three crackers, please?' Switch roles: they give you snacks and you ask, sometimes making a mistake ('two grape') for them to fix."
+      }
+    ]
+  }
+}

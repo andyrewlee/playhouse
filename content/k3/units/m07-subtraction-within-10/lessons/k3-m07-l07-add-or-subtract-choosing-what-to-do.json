@@ -1,0 +1,318 @@
+{
+  "id": "k3-m07-l07",
+  "order": 7,
+  "title": "Add or subtract? Choosing what to do",
+  "strand": "math",
+  "domain": "Math",
+  "week": 24,
+  "standards": ["K.OA.A.2", "K.OA.A.5"],
+  "objective": "Your child hears a mix of Kindergarten story types within 10 (add to, take from, put together with the total unknown, and take apart with both parts unknown), pictures what happens, and decides whether to add or subtract. They solve each with objects, a drawing or an equation and explain their choice ('more came, so I added'). They also mix quick addition and subtraction facts within 5 in a game.",
+  "objectiveChild": "I can listen to a story and decide if I need to add or subtract.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Four index cards with story pictures",
+    "10 small toys or counters",
+    "Equation symbol and number cards (+, -, =)",
+    "Spinners (1 to 3 face)",
+    "Number line 0 to 10",
+    "Six paper squares numbered 0 to 5",
+    "Paper and pencil",
+    "Two plates"
+  ],
+  "manipulatives": [
+    "k3-pr-story-mats",
+    "k3-pr-equation-cards",
+    "k3-pr-spinners",
+    "k3-pr-number-line-0-10"
+  ],
+  "vocabulary": [
+    {"word": "add", "meaning": "Put together or more come. The group gets bigger."},
+    {"word": "subtract", "meaning": "Take away. The group gets smaller."},
+    {"word": "picture it", "meaning": "Make a movie of the story in your head."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m07-l07-c1",
+      "prompt": "'4 bunnies are in the garden. 3 more hop in. Do you add or subtract? How many now?'",
+      "lookFor": "Add; 7",
+      "ifNotYet": "Spend another day with mixed add-to and take-from stories only, acted out with toys, and keep playing Pick Your Sign for a few minutes a day.",
+      "standards": ["K.OA.A.2", "K.OA.A.5"],
+      "milestone": "4 of 5 correct, including a reason based on what happens in the story."
+    },
+    {
+      "id": "k3-m07-l07-c2",
+      "prompt": "'8 crayons. 5 break. Do you add or subtract? How many are not broken?'",
+      "lookFor": "Subtract; 3",
+      "ifNotYet": "Spend another day with mixed add-to and take-from stories only, acted out with toys, and keep playing Pick Your Sign for a few minutes a day.",
+      "standards": ["K.OA.A.2", "K.OA.A.5"],
+      "milestone": "4 of 5 correct, including a reason based on what happens in the story."
+    },
+    {
+      "id": "k3-m07-l07-c3",
+      "prompt": "'There are 5 red apples and 4 green apples. How many apples in all?'",
+      "lookFor": "Add; 9",
+      "ifNotYet": "Spend another day with mixed add-to and take-from stories only, acted out with toys, and keep playing Pick Your Sign for a few minutes a day.",
+      "standards": ["K.OA.A.2", "K.OA.A.5"],
+      "milestone": "4 of 5 correct, including a reason based on what happens in the story."
+    },
+    {
+      "id": "k3-m07-l07-c4",
+      "prompt": "'What is 4 + 1? What is 5 - 1?'",
+      "lookFor": "5 and 4",
+      "ifNotYet": "Spend another day with mixed add-to and take-from stories only, acted out with toys, and keep playing Pick Your Sign for a few minutes a day.",
+      "standards": ["K.OA.A.2", "K.OA.A.5"],
+      "milestone": "4 of 5 correct, including a reason based on what happens in the story."
+    },
+    {
+      "id": "k3-m07-l07-c5",
+      "prompt": "'Tell me why you added in the bunny story.'",
+      "lookFor": "More came, so the group got bigger",
+      "ifNotYet": "Spend another day with mixed add-to and take-from stories only, acted out with toys, and keep playing Pick Your Sign for a few minutes a day.",
+      "standards": ["K.OA.A.2", "K.OA.A.5"],
+      "milestone": "4 of 5 correct, including a reason based on what happens in the story."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m07-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Add or Subtract?",
+        "instructions_parent": "Read each story to your child twice. They circle + or - in their equation (you can write both signs lightly for them to choose from), then solve it with counters or a drawing and write the answer. For the last box, any pair that makes 6 is correct.",
+        "items": [
+          {
+            "type": "free-text",
+            "text": "1. 4 fish are in a tank. 3 more fish are put in. How many fish now?   4 (+ or -) 3 = __"
+          },
+          {
+            "type": "free-text",
+            "text": "2. 7 bees are on a flower. 4 fly away. How many are left?   7 (+ or -) 4 = __"
+          },
+          {
+            "type": "free-text",
+            "text": "3. There are 2 cats and 6 dogs. How many pets in all?   2 (+ or -) 6 = __"
+          },
+          {"type": "equation-blanks", "expression": "5 - 4 = __"},
+          {"type": "equation-blanks", "expression": "3 + 1 = __"},
+          {
+            "type": "draw-box",
+            "prompt": "6 socks: some are white and some are blue. Draw one way. 6 = __ + __",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": [
+      "k3-pr-story-mats",
+      "k3-pr-equation-cards",
+      "k3-pr-spinners",
+      "k3-pr-number-line-0-10"
+    ]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "sort",
+        "say": "Listen. Do we add or subtract? Sort each story.",
+        "bins": [{"text": "add"}, {"text": "subtract"}],
+        "items": [
+          {"picture": "bird", "text": "5 birds, 2 more fly in", "bin": 0},
+          {"picture": "cookie", "text": "6 cookies, eat 3", "bin": 1},
+          {"picture": "car", "text": "3 red cars and 4 blue cars", "bin": 0},
+          {"picture": "balloon", "text": "8 balloons, 2 pop", "bin": 1},
+          {"picture": "frog", "text": "4 frogs, 1 hops away", "bin": 1},
+          {"picture": "gift", "text": "Mia had 2 left, then got 3 more", "bin": 0}
+        ],
+        "hints": [
+          "Picture the story. Is anything coming, or is something going away?",
+          "If the group gets bigger or two groups join, we add. If it gets smaller, we subtract. Which is it?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Listen. Do we add or subtract? Sort each story.",
+        "bins": [{"text": "add"}, {"text": "subtract"}],
+        "items": [
+          {"text": "2 kids, 3 more come to play", "bin": 0},
+          {"text": "7 bubbles, 4 pop", "bin": 1},
+          {"text": "4 cats and 2 dogs, how many pets?", "bin": 0},
+          {"text": "5 grapes, eat 2", "bin": 1},
+          {"text": "1 bird, 4 more land", "bin": 0}
+        ],
+        "hints": [
+          "Picture the story. Is anything coming, or is something going away?",
+          "If the group gets bigger or two groups join, we add. If it gets smaller, we subtract. Which is it?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Listen. Do we add or subtract? Sort each story.",
+        "bins": [{"text": "add"}, {"text": "subtract"}],
+        "items": [
+          {"text": "9 cars, 3 drive away", "bin": 1},
+          {"text": "3 red fish and 3 blue fish", "bin": 0},
+          {"text": "6 cookies, give 2 away", "bin": 1},
+          {"text": "Sam had 2 left, then found 2 more", "bin": 0},
+          {"text": "8 bees, 5 fly off", "bin": 1}
+        ],
+        "hints": [
+          "Picture the story. Is anything coming, or is something going away?",
+          "If the group gets bigger or two groups join, we add. If it gets smaller, we subtract. Which is it?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Picture the story. Add or subtract, then find the answer. 6 kids are on the bus. 2 more kids get on. How many kids are on the bus now?",
+        "a": 6,
+        "b": 2,
+        "op": "+",
+        "options": [7, 8, 9],
+        "answer": 8,
+        "picture": "bus",
+        "hints": [
+          "Count the pictures. How many are in the first group? Hold up 6 fingers.",
+          "Now put up 2 more and count on from 6. How many fingers are up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "9 apples are on a tree. 5 apples fall down. How many apples are still on the tree?",
+        "a": 9,
+        "b": 5,
+        "op": "-",
+        "options": [3, 4, 5],
+        "answer": 4,
+        "picture": "apple",
+        "hints": [
+          "Count the pictures. How many were there at the start? Hold up 9 fingers.",
+          "Now fold down 5 fingers. How many are still up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "There are 3 big dogs and 5 little dogs at the park. How many dogs in all?",
+        "a": 3,
+        "b": 5,
+        "op": "+",
+        "options": [7, 8, 9],
+        "answer": 8,
+        "picture": "dog",
+        "hints": [
+          "Count the pictures. How many are in the first group? Hold up 3 fingers.",
+          "Now put up 5 more and count on from 3. How many fingers are up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Mia had 3 stickers left. Then Grandma gave her 4 more. How many stickers does Mia have now?",
+        "a": 3,
+        "b": 4,
+        "op": "+",
+        "options": [6, 7, 8],
+        "answer": 7,
+        "picture": "star",
+        "hints": [
+          "Count the pictures. How many are in the first group? Hold up 3 fingers.",
+          "Now put up 4 more and count on from 3. How many fingers are up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "There were 10 bubbles. 7 popped. How many bubbles are left?",
+        "a": 10,
+        "b": 7,
+        "op": "-",
+        "options": [2, 3, 4],
+        "answer": 3,
+        "picture": "balloon",
+        "hints": [
+          "Count the pictures. How many were there at the start? Hold up 10 fingers.",
+          "Now fold down 7 fingers. How many are still up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Plus or minus? Look at the sign, then answer.",
+        "a": 3,
+        "b": 2,
+        "op": "+",
+        "options": [4, 5, 6],
+        "answer": 5,
+        "hints": [
+          "Use your fingers. How many are in the first group? Hold up 3 fingers.",
+          "Now put up 2 more and count on from 3. How many fingers are up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Plus or minus? Look at the sign, then answer.",
+        "a": 5,
+        "b": 2,
+        "op": "-",
+        "options": [2, 3, 4],
+        "answer": 3,
+        "hints": [
+          "Use your fingers. How many were there at the start? Hold up 5 fingers.",
+          "Now fold down 2 fingers. How many are still up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Plus or minus? Look at the sign, then answer.",
+        "a": 4,
+        "b": 1,
+        "op": "-",
+        "options": [2, 3, 4],
+        "answer": 3,
+        "hints": [
+          "Take away one means the number just before. Count up to the start number. What did you say just before it?",
+          "Hold up 4 fingers and fold down 1. How many are still up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Plus or minus? Look at the sign, then answer.",
+        "a": 1,
+        "b": 4,
+        "op": "+",
+        "options": [4, 5, 6],
+        "answer": 5,
+        "hints": [
+          "Use your fingers. How many are in the first group? Hold up 1 fingers.",
+          "Now put up 4 more and count on from 1. How many fingers are up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Plus or minus? Look at the sign, then answer.",
+        "a": 2,
+        "b": 2,
+        "op": "-",
+        "options": [0, 1, 2],
+        "answer": 0,
+        "hints": [
+          "Start with 2. If all 2 go away, are any left?",
+          "Hold up fingers for the start, then fold them all down. How many are still up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Plus or minus? Look at the sign, then answer.",
+        "a": 2,
+        "b": 2,
+        "op": "+",
+        "options": [3, 4, 5],
+        "answer": 4,
+        "hints": [
+          "This is a double: 2 and 2. Can you show 2 on each hand?",
+          "Now count all the fingers you are holding up. How many?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Story Sort: Put the + card on one side of the table and the - card on the other. Tell a story. Your child acts it out with toys, then moves the toys to the side with the matching sign and says the equation. Mix all kinds of stories, including one with a trap word."
+      }
+    ]
+  }
+}

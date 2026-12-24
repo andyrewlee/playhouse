@@ -1,0 +1,171 @@
+{
+  "id": "g8-w04-l04",
+  "order": 4,
+  "title": "Writing a lab report with precise language and transitions",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["WHST.6-8.2.c", "WHST.6-8.2.d", "WHST.6-8.2.e", "WHST.6-8.2.f"],
+  "objective": "Your child runs a safe experiment, filtering muddy water through gravel and sand, and writes it up as a lab report that narrates the procedure. They use appropriate and varied transitions to create cohesion and clarify how the steps and ideas relate, use precise language and domain-specific vocabulary, establish and maintain a formal style and objective tone, and provide a conclusion that follows from and supports the results.",
+  "objectiveChild": "I can write a lab report with varied transitions, precise science words, a formal and objective tone, and a conclusion that says what my data shows and no more.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A clean, clear plastic bottle with its bottom cut off by a grown-up",
+    "A tall glass or jar to hold the bottle upside down",
+    "About 1/2 cup of small gravel, such as aquarium gravel",
+    "About 1/2 cup of coarse sand",
+    "About 1/2 cup of fine sand, such as washed play sand",
+    "A coffee filter or a cotton ball",
+    "Two clear glasses or jars the same size",
+    "About 3 spoonfuls of garden soil and 3 cups of water",
+    "A measuring cup and a spoon",
+    "An index card made into a readability card",
+    "Newspaper or a tray, and paper towels",
+    "The background text and Sam's draft lab report in this lesson",
+    "12 index cards for the vague word game",
+    "Lined paper",
+    "A pencil and a pencil in a second color",
+    "A timer"
+  ],
+  "vocabulary": [
+    {"word": "transition", "meaning": "A word or phrase that shows how two steps or ideas relate: order, purpose, cause or contrast."},
+    {"word": "domain-specific vocabulary", "meaning": "The words a subject uses for its own ideas, such as sediment and filtrate in science."},
+    {"word": "objective tone", "meaning": "Reporting what happened and what was measured, not how the writer felt about it."},
+    {"word": "suspended particles", "meaning": "Tiny bits of solid that float in a liquid without dissolving, making it cloudy."},
+    {"word": "sediment", "meaning": "The layer of particles that sinks to the bottom of a liquid."},
+    {"word": "turbidity", "meaning": "How cloudy a liquid is because of suspended particles."},
+    {"word": "filtrate", "meaning": "The liquid that has passed through a filter."},
+    {"word": "pore", "meaning": "A tiny space in a material that liquid can pass through."}
+  ],
+  "prerequisites": ["g8-w04-l03", "g8-w01-l06"],
+  "checks": [
+    {
+      "id": "g8-w04-l04-c1",
+      "prompt": "Say: 'Rewrite the procedure from Sam's draft so a stranger could repeat it. Use at least three different transitions and the right science words.'",
+      "lookFor": "Varied transitions that show the real relationships (first or next for order, so that for purpose, as a result for effect, by contrast for comparison) instead of a string of thens; precise materials and amounts (a layer of fine sand, 2 cups of muddy water); and domain words used correctly (filtrate for the water that passed through, sediment, suspended particles, turbidity).",
+      "ifNotYet": "Circle each then and ask 'Is this order, purpose, cause or contrast?' Give a small transition bank. For the words, keep the vocabulary list on the table and check each one against its meaning.",
+      "standards": ["WHST.6-8.2.c", "WHST.6-8.2.d"],
+      "milestone": "Uses appropriate and varied transitions and precise, domain-specific language to explain a scientific procedure."
+    },
+    {
+      "id": "g8-w04-l04-c2",
+      "prompt": "Say: 'Rewrite Sam's results and conclusion in a formal style and an objective tone, using your own data. Then tell me one thing your test does not show.'",
+      "lookFor": "No slang and no feelings ('so cool', 'gross', 'awesome' gone); results reported as measurements (smallest readable row before and after each pass); a conclusion that answers the question with the data, notes that the filtrate was clearer but not as clear as tap water, and says the water is not safe to drink because filtration does not remove dissolved substances or reliably remove germs.",
+      "ifNotYet": "Underline each word that describes the writer instead of the water and ask 'What did you see or measure?' For the conclusion, use the frame: 'The filter ___. The data shows ___. It does not show ___.'",
+      "standards": ["WHST.6-8.2.e", "WHST.6-8.2.f"],
+      "milestone": "Establishes and maintains a formal style and objective tone and provides a conclusion that follows from and supports the information presented."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-w04-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Writing a lab report with precise language and transitions",
+        "instructions_parent": "Keep your child's data table from the filter test and the background text beside them. Items 6 and 7 use a different experiment; item 8 is the full lab report, which can take a second sitting.",
+        "items": [
+          {"type": "problem", "text": "Replace each vague phrase with a precise one:\n(a) put stuff in the bottle\n(b) the water was kind of dirty\n(c) it worked better the second time", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Write a sentence that uses \"sediment\" and \"suspended particles\" correctly.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Join these steps with three different transitions that show order, purpose and effect: \"The gravel went on top. It would catch the largest particles. The sand below stayed cleaner.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Siobhan's lab notebook says: \"It was honestly so cool to watch the gross water turn clear.\" Rewrite it in an objective tone.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Your unfiltered sample read row 1 and your second filtrate read row 5. How many rows did the clarity improve? Write a formal results sentence that reports this.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Kwame tested which of three paper towel brands absorbs the most water and wrote the steps joined only with \"then\": \"Then we cut squares. Then we dipped them. Then we squeezed them into cups. Then we measured.\" Rewrite them with varied transitions and precise words, including the size of the squares and what was measured.", "answer": "lines", "lines": 5},
+          {"type": "choice", "text": "Towel A held 18 milliliters, Towel B held 11 milliliters and Towel C held 25 milliliters. Which conclusion follows from Kwame's results?", "choices": ["Towel C is the best towel ever.", "In this test, Towel C absorbed the most water, more than twice as much as Towel B.", "Paper towels are bad for the environment."]},
+          {"type": "write", "text": "Write the full lab report for your filter test with these headings: Question, Materials, Procedure, Results (with your data table), Conclusion. Use varied transitions, precise words, a formal style and an objective tone, and a conclusion that states what your data does and does not show.", "lines": 14, "visual": {"kind": "table", "rows": [["Sample", "Smallest row read"], ["Unfiltered", ""], ["After 1 pass", ""], ["After 2 passes", ""], ["Tap water", ""]]}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Run the filter test and read Sam's draft together before this game. Your child sorts words into precise and vague, picks the transition that shows a cause, puts the steps of the procedure in order, picks the objective sentence and picks the conclusion the data supports.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A lab report lets someone repeat your work. Join the steps with transitions that show how they relate, use precise science words, keep a formal, objective tone, and conclude only what the data shows.",
+        "show": {"text": "Transitions. Precise words. Objective tone. A conclusion that fits the data."}
+      },
+      {
+        "type": "sort",
+        "say": "Precise enough for a lab report, or too vague?",
+        "bins": [{"text": "Precise"}, {"text": "Vague"}],
+        "items": [
+          {"text": "a layer of fine sand", "bin": 0},
+          {"text": "some stuff", "bin": 1},
+          {"text": "2 cups of muddy water", "bin": 0},
+          {"text": "kind of dirty", "bin": 1},
+          {"text": "the filtrate allowed row 3 to be read", "bin": 0},
+          {"text": "it came out a lot better", "bin": 1}
+        ],
+        "hints": [
+          "Could a stranger measure it or buy it from your words alone?",
+          "Amounts, names of materials and readability rows can be checked. Stuff, kind of and a lot better can't."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which transition shows that the second idea is an effect of the first? The sand trapped small particles. ___, the filtrate was clearer.",
+        "options": [
+          {"text": "As a result"},
+          {"text": "First"},
+          {"text": "By contrast"}
+        ],
+        "answer": 0,
+        "hints": [
+          "The clearer water happened because of the trapped particles. Which word signals cause and effect?",
+          "First shows order and By contrast shows a difference. Which one shows an effect?"
+        ],
+        "praise": "Yes. As a result tells the reader the clearer filtrate was caused by the sand."
+      },
+      {
+        "type": "order",
+        "say": "Put the steps of the filter procedure in order.",
+        "items": [
+          {"text": "Turn the cut bottle upside down in a tall glass."},
+          {"text": "Place a coffee filter in the neck."},
+          {"text": "Add layers of fine sand, then coarse sand, then gravel."},
+          {"text": "Pour 2 cups of muddy water in slowly."},
+          {"text": "Test the filtrate with the readability card."}
+        ],
+        "hints": [
+          "What has to be in place before anything goes into the bottle?",
+          "The filter goes in the neck first, the layers on top of it, then the water, then the test."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which results sentence has an objective tone?",
+        "options": [
+          {"text": "The water was super gross and then it was awesome."},
+          {"text": "After one pass through the filter, the smallest readable row improved from row 1 to row 3."},
+          {"text": "I was so happy that my filter worked."}
+        ],
+        "answer": 1,
+        "hints": [
+          "An objective sentence reports what was measured, not feelings.",
+          "Gross, awesome and so happy describe the writer. Which choice gives a measurement?"
+        ],
+        "praise": "Right. It reports a measurement anyone could check."
+      },
+      {
+        "type": "choose",
+        "say": "The filtrate read row 5, and tap water read row 6. Which conclusion follows from the data?",
+        "options": [
+          {"text": "The filtered water is clean and safe to drink."},
+          {"text": "Everyone should build a filter at home."},
+          {"text": "The filter made the water clearer, but it was still cloudier than tap water, and this test did not check for germs or dissolved substances."}
+        ],
+        "answer": 2,
+        "hints": [
+          "A conclusion says what the data shows and no more. Did the test measure safety?",
+          "The card measures only how clear the water looks. Which choice stays inside what was measured?"
+        ],
+        "praise": "Exactly. It reports the result and its limits, so no reader is misled."
+      },
+      {
+        "type": "done",
+        "say": "You wrote like a scientist: clear steps, precise words, an objective tone and an honest conclusion!",
+        "offscreen": "Read the steps on a recipe or a seed packet with a grown-up. Circle the transitions and one precise measurement."
+      }
+    ]
+  }
+}

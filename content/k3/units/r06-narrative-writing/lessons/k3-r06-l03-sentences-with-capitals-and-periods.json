@@ -1,0 +1,182 @@
+{
+  "id": "k3-r06-l03",
+  "order": 3,
+  "title": "Sentences with capitals and periods",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 22,
+  "standards": ["L.K.2.a", "L.K.2.b", "L.K.1.a"],
+  "objective": "Your child writes the sentences of their story under their sketches, starting each with a capital letter, writing the word I as a capital, leaving finger spaces, and ending with a period. They can name the period, question mark and exclamation point and tell what each one does. They form capital and lowercase letters correctly as they write.",
+  "objectiveChild": "I can start a sentence with a capital letter and end it with a period.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Sentence builder strips (word cards, capital letter cards, . ? ! cards)",
+    "A teddy bear or other stuffed animal",
+    "A note from Teddy written on paper with no capitals or periods",
+    "Primary writing paper or your child's narrative frame from lesson 2",
+    "Letter handwriting practice page for any capitals your child needs",
+    "Your child's story folder with sketches and sticky-note sentences",
+    "A red crayon (for 'Dot') and a green crayon (for 'Big Cap')",
+    "3 index cards with a big . ? and ! drawn on them",
+    "10 dry beans or buttons",
+    "Cereal boxes or junk-mail flyers",
+    "A highlighter",
+    "Optional: Yo! Yes? by Chris Raschka or Exclamation Mark by Amy Krouse Rosenthal (library)"
+  ],
+  "manipulatives": ["k3-pr-sentence-builder", "k3-pr-writing-paper", "k3-pr-handwriting"],
+  "vocabulary": [
+    {"word": "capital letter", "meaning": "A big letter. It starts a sentence and the word I."},
+    {"word": "period", "meaning": "A dot at the end of a telling sentence. It means stop."},
+    {"word": "question mark", "meaning": "The curly mark at the end of an asking sentence."},
+    {
+      "word": "exclamation point",
+      "meaning": "The line-and-dot mark for a sentence said with big feeling."
+    }
+  ],
+  "checks": [
+    {
+      "id": "k3-r06-l03-c1",
+      "prompt": "Show 'the cat is fat' written without a capital or period. 'What does this train need?'",
+      "lookFor": "A capital T at the start and a period at the end.",
+      "ifNotYet": "Do one 'train check' each day on a sentence you write together (morning message, a note on the fridge). The skill sticks with repetition, not with one lesson.",
+      "standards": ["L.K.2.a", "L.K.2.b", "L.K.1.a"],
+      "milestone": "3 of 4 correct, including the dictated sentence."
+    },
+    {
+      "id": "k3-r06-l03-c2",
+      "prompt": "Point to . then ? then ! 'What is each one called?'",
+      "lookFor": "Period, question mark, exclamation point (2 of 3 is a pass).",
+      "ifNotYet": "Do one 'train check' each day on a sentence you write together (morning message, a note on the fridge). The skill sticks with repetition, not with one lesson.",
+      "standards": ["L.K.2.a", "L.K.2.b", "L.K.1.a"],
+      "milestone": "3 of 4 correct, including the dictated sentence."
+    },
+    {
+      "id": "k3-r06-l03-c3",
+      "prompt": "'Write: I can go.'",
+      "lookFor": "Capital I, finger spaces, a period at the end (spelling of 'can' and 'go' may vary).",
+      "ifNotYet": "Do one 'train check' each day on a sentence you write together (morning message, a note on the fridge). The skill sticks with repetition, not with one lesson.",
+      "standards": ["L.K.2.a", "L.K.2.b", "L.K.1.a"],
+      "milestone": "3 of 4 correct, including the dictated sentence."
+    },
+    {
+      "id": "k3-r06-l03-c4",
+      "prompt": "'Show me the capital and the period in your story sentence.'",
+      "lookFor": "Points to the capital at the start and the period at the end.",
+      "ifNotYet": "Do one 'train check' each day on a sentence you write together (morning message, a note on the fridge). The skill sticks with repetition, not with one lesson.",
+      "standards": ["L.K.2.a", "L.K.2.b", "L.K.1.a"],
+      "milestone": "3 of 4 correct, including the dictated sentence."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r06-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Fix the Sentence Train",
+        "instructions_parent": "Your child reads the first two sentences themselves (all words are ones they have learned), circles the capital in green and the period in red, and draws a picture. For the 'fix it' lines, read them aloud; they fix the first letter and add a period. In the last box they write one sentence from their story and do the train check.",
+        "items": [
+          {
+            "type": "read-sentence",
+            "sentence": "I see a big pig.",
+            "prompt": "Read it. Circle the capital and the period. Draw it."
+          },
+          {
+            "type": "read-sentence",
+            "sentence": "We can go on the bus.",
+            "prompt": "Read it. Circle the capital and the period. Draw it."
+          },
+          {
+            "type": "free-text",
+            "text": "Fix it! Make the first letter a capital and add a period:   i like my cat"
+          },
+          {
+            "type": "free-text",
+            "text": "Fix it! Make the first letter a capital and add a period:   my dog can run"
+          },
+          {
+            "type": "trace-write",
+            "glyphs": ["I", "I", "I", "I"],
+            "prompt": "The word I is always a capital."
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Write a sentence from your story. Check: capital at the start, spaces, period at the end.",
+            "lines": 2
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-sentence-builder", "k3-pr-writing-paper", "k3-pr-handwriting"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Tap the sentence with a capital first and a period last. Which one is right?",
+        "options": [{"text": "i see a cat"}, {"text": "I see a cat."}, {"text": "I see a cat"}],
+        "answer": 1,
+        "hints": ["Does it start with a tall capital letter?", "Is there a dot at the end?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is right?",
+        "options": [{"text": "We can go."}, {"text": "we can go."}, {"text": "We can go"}],
+        "answer": 0,
+        "hints": ["Does it start with a tall capital letter?", "Is there a dot at the end?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is right?",
+        "options": [
+          {"text": "my dog is big"},
+          {"text": "My dog is big"},
+          {"text": "My dog is big."}
+        ],
+        "answer": 2,
+        "hints": ["Does it start with a tall capital letter?", "Is there a dot at the end?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is right?",
+        "options": [
+          {"text": "I like the sun."},
+          {"text": "i like the sun."},
+          {"text": "I like the sun"}
+        ],
+        "answer": 0,
+        "hints": ["Does it start with a tall capital letter?", "Is there a dot at the end?"]
+      },
+      {
+        "type": "sort",
+        "say": "Listen. Telling, asking, or big feeling? Sort it to its mark.",
+        "bins": [{"text": ". telling"}, {"text": "? asking"}, {"text": "! big feeling"}],
+        "items": [
+          {"text": "I see a pig", "bin": 0},
+          {"text": "Can you hop", "bin": 1},
+          {"text": "Wow, a big bug", "bin": 2},
+          {"text": "Is it a cat", "bin": 1},
+          {"text": "The dog is in the tub", "bin": 0},
+          {"text": "Run, run, run", "bin": 2}
+        ],
+        "hints": [
+          "Say it out loud. Is it telling, asking or a big feeling?",
+          "Does your voice go up at the end like a question?"
+        ]
+      },
+      {
+        "type": "trace",
+        "say": "Trace the capital letters. Start at the top! Trace I.",
+        "glyph": "I",
+        "case": "upper"
+      },
+      {"type": "trace", "say": "Trace T.", "glyph": "T", "case": "upper"},
+      {"type": "trace", "say": "Trace M.", "glyph": "M", "case": "upper"},
+      {"type": "trace", "say": "Trace W.", "glyph": "W", "case": "upper"},
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Period stomp: Read a page aloud while your child walks around the room. Every time you reach a period, they stomp and freeze. For a question mark they shrug; for an exclamation point they jump."
+      }
+    ]
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "id": "g1-s03-l01",
+  "order": 1,
+  "title": "Parts that do a job",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["1-LS1-1"],
+  "objective": "Your child tests three kitchen beaks on three foods and finds that the shape of a part fits its job. They name parts of animals and plants, tell how each one helps the living thing stay alive, and think of things people use that do the same job.",
+  "objectiveChild": "I can tell how a part helps an animal or a plant live.",
+  "durationMin": 22,
+  "sessions": 3,
+  "materials": [
+    "A spoon",
+    "A clothespin or tweezers",
+    "Drinking straws",
+    "Dry rice and a plate",
+    "10 raisins or dried beans",
+    "A towel",
+    "A narrow glass of clean water",
+    "2 cups",
+    "A plant to look at",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "beak", "meaning": "The hard mouth part of a bird." },
+    { "word": "root", "meaning": "The part of a plant that holds on in the ground and drinks water." },
+    { "word": "spine", "meaning": "A sharp point on a plant or an animal that keeps others away." },
+    { "word": "survive", "meaning": "To stay alive." }
+  ],
+  "prerequisites": ["k3-s03-l02", "g1-s02-l04"],
+  "checks": [
+    {
+      "id": "g1-s03-l01-c1",
+      "prompt": "Show your child any animal or a picture of one. Say: 'Pick two parts you can see. What job does each one do? What do people use that does the same job?'",
+      "lookFor": "Two parts with true jobs, and a tool that matches at least one, such as claws dig, like a shovel.",
+      "ifNotYet": "Use one part a day. Act out the job together first, then look for a thing at home that does it.",
+      "standards": ["1-LS1-1"],
+      "milestone": "Matches a part of a plant or animal to its job and to a tool people use."
+    },
+    {
+      "id": "g1-s03-l01-c2",
+      "prompt": "Say: 'A turtle has a hard shell. What does it do for the turtle? What do we wear or build that works like that?'",
+      "lookFor": "The shell keeps the turtle safe. A helmet, a hard hat or a house wall works like that.",
+      "ifNotYet": "Knock on a bike helmet and then on a soft hat. Ask 'Which one is like the shell? What does it do for your head?'",
+      "standards": ["1-LS1-1"],
+      "milestone": "Matches a part of a plant or animal to its job and to a tool people use."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-s03-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Parts that do a job",
+        "instructions_parent": "Read each question aloud. In 1 and 2, any true part and job is right. In 5, ask your child to tell you how the feet do the job.",
+        "items": [
+          { "type": "problem", "text": "Name one part of an animal and tell its job.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Name one part of a plant and tell its job.", "answer": "lines", "lines": 1 },
+          { "type": "choice", "text": "A bird eats bugs that hide deep in cracks. Which beak would help it most?", "choices": ["short and thick", "long and thin", "wide and flat"] },
+          { "type": "problem", "text": "How do the folds in a cactus's skin help it?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Draw an animal that has to dig. Give it feet that can do the job.", "answer": "space", "space": 1.5 },
+          { "type": "problem", "text": "A duck has skin between its toes, like a paddle. What do you think that helps it do?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Pia says, \"The spoon beak is the best beak.\" What would you ask Pia?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "A rose bush has sharp thorns. How could they help it?", "answer": "lines", "lines": 1 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Animals and plants have parts that do jobs. What is each part for?", "show": [{ "picture": "duck" }, { "picture": "cactus" }, { "picture": "elephant" }] },
+      {
+        "type": "choose",
+        "say": "A bird sips from deep flowers. Which beak fits the job?",
+        "options": [{ "text": "a short, thick beak" }, { "text": "a long, thin beak" }, { "text": "a wide, flat beak" }],
+        "answer": 1,
+        "hints": ["The sweet part is far down inside the flower. How can the beak get there?", "Think of a straw."]
+      },
+      {
+        "type": "choose",
+        "say": "How do spines help a cactus?",
+        "options": [{ "text": "They keep animals from biting it." }, { "text": "They help it walk." }, { "text": "They make it sing." }],
+        "answer": 0,
+        "hints": ["Would you like to bite something sharp?", "Spines work a bit like a fence."]
+      },
+      {
+        "type": "place",
+        "say": "Put each part with its job.",
+        "items": [{ "text": "roots" }, { "text": "wings" }, { "text": "a hard shell" }],
+        "spots": [{ "text": "keeps it safe" }, { "text": "drinks water" }, { "text": "helps it fly" }],
+        "answer": [1, 2, 0],
+        "hints": ["Start with the one you are sure of.", "Which of these is on a plant?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which beak is the best one?",
+        "options": [{ "text": "the biggest one" }, { "text": "the sharpest one" }, { "text": "It depends on the food." }],
+        "answer": 2,
+        "hints": ["Could one beak be good for soup and for nuts?", "A part is good when it fits its job."]
+      },
+      {
+        "type": "sort",
+        "say": "Does this part belong to a plant or an animal?",
+        "bins": [{ "text": "Plant" }, { "text": "Animal" }],
+        "items": [
+          { "text": "a stem", "bin": 0 },
+          { "text": "claws", "bin": 1 },
+          { "text": "a leaf", "bin": 0 },
+          { "text": "a tail", "bin": 1 }
+        ],
+        "hints": ["Think of a flower, and then think of a cat.", "Which one would you see on a cat?"]
+      },
+      {
+        "type": "choose",
+        "say": "A bike helmet does the same job as which part?",
+        "options": [{ "text": "a turtle's shell" }, { "text": "a bird's wing" }, { "text": "a plant's root" }],
+        "answer": 0,
+        "hints": ["What does a helmet do for your head?", "Which part is hard and keeps the animal safe?"]
+      },
+      { "type": "done", "say": "You can tell what a part is for!", "offscreen": "Find an animal or a plant. Pick one part. What job does it do?" }
+    ]
+  }
+}

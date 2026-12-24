@@ -1,0 +1,151 @@
+{
+  "id": "k2-u08-l06",
+  "order": 6,
+  "title": "Story Problems Within 5",
+  "strand": "math",
+  "domain": "operations",
+  "standards": ["K.OA.A.1", "K.OA.A.2"],
+  "skills": ["oa-word-problems", "oa-add-subtract-meaning", "mp-model"],
+  "foundations": ["ELOF P-MATH 6", "CA PLF Number Sense 2.2", "CA PLF Number Sense 2.4"],
+  "objective": "I can listen to a math story, act it out, and tell how many.",
+  "objectiveChild": "I can listen to a math story, act it out, and tell how many.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "5 small toys of one kind (toy animals, blocks or cars)",
+    "a blue towel or paper for a pond",
+    "a plate",
+    "5 counters or pieces of cereal",
+    "a five frame",
+    "paper and a crayon for Day 2"
+  ],
+  "manipulatives": ["counters", "five-frame", "part-whole-mat"],
+  "vocabulary": [
+    "story problem",
+    "more / fewer",
+    "add to / join",
+    "take from / take away / left",
+    "how many now? / how many left?",
+    "zero"
+  ],
+  "review": ["k2-u06-l06", "k2-u06-l07", "k2-u05-l06", "k2-u03-l05"],
+  "checks": [
+    {
+      "id": "k2-u08-l06-check",
+      "prompt": "During You do or on Day 2, tell 5 mixed stories (for example: Ducks, Apples, Frogs, Balloons, Birds). Your child uses toys, fingers or drawing.",
+      "lookFor": "4 of 5 right, says \"more\" or \"fewer\" correctly before acting, and tells a story of their own with a change in it.",
+      "ifNotYet": "Almost: right when acting out with toys but mixes up add and take when stories are mixed, or needs each story told twice.\nNot yet: adds every time, or answers with a number from the story. Go back to one kind at a time (k2-u06-l06, then k2-u06-l07).",
+      "standards": ["K.OA.A.1", "K.OA.A.2"],
+      "ifEasy": "No toys, just thinking. \"3 cars in the garage. 1 more drives in. How many?\" Your child answers, then checks with fingers.",
+      "milestone": "Acts out and solves mixed add-to and take-from story problems within 5 with toys, fingers or a drawing, says first whether there will be more or fewer, and answers with how many, for 4 of 5 stories on 2 different days; also tells one story of their own."
+    }
+  ],
+  "printablePdfs": ["printables/u08/k2-u08-l06.pdf"],
+  "printableSpec": {
+    "page_title": "Story Problems",
+    "instructions_for_parent": "Read each story aloud, slowly. Your child uses the pictures, their fingers or real objects. Ask 'More or fewer?' before they solve each one.",
+    "sections": [
+      {"type": "text", "text": "Listen. More or fewer? Act it out. How many?"},
+      {
+        "type": "count_and_circle",
+        "prompt": "3 ducks swim. 1 more duck comes. Count the ducks now. Circle the number.",
+        "items": [{"picture": "duck", "count": 4, "choices": [3, 4, 5]}]
+      },
+      {
+        "type": "ten_frame",
+        "prompt": "4 cookies are on the plate. You eat 1. Cross out 1. How many are left?",
+        "frames": [{"filled": 4, "size": 5}]
+      },
+      {
+        "type": "ten_frame",
+        "prompt": "2 bugs sit on a leaf. 2 more crawl up. Draw 2 more dots. How many bugs now?",
+        "frames": [{"filled": 2, "size": 5}]
+      },
+      {
+        "type": "draw_box",
+        "prompt": "5 balloons. 1 floats away. Draw 5 balloons and cross out 1. How many are left?",
+        "lines": 0
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Make up your own story! Draw it. Tell it to a grown-up.",
+        "lines": 1
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "story",
+        "say": "",
+        "pages": [
+          {"say": "Three ducks swim in the pond.", "picture": "duck"},
+          {"say": "One more duck comes to swim.", "picture": "duck"},
+          {
+            "say": "Are there more ducks now, or fewer? More! How many ducks now?",
+            "picture": "duck"
+          }
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count all the ducks in the pond.",
+        "picture": "duck",
+        "count": 4,
+        "arrangement": "line",
+        "options": [3, 4, 5],
+        "answer": 4
+      },
+      {
+        "type": "show",
+        "say": "Five apples are on a tree. Two apples fall down. Fewer apples are on the tree now.",
+        "show": {"picture": "apple"}
+      },
+      {
+        "type": "count",
+        "say": "Count the apples still on the tree.",
+        "picture": "apple",
+        "count": 3,
+        "arrangement": "line",
+        "options": [2, 3, 5],
+        "answer": 3
+      },
+      {"type": "say-aloud", "say": "Two bugs sit on a leaf. Two more bugs crawl up."},
+      {
+        "type": "build",
+        "say": "Show the story on the frame. How many bugs?",
+        "target": 4,
+        "container": "five-frame",
+        "item": "bug"
+      },
+      {
+        "type": "choose",
+        "say": "4 cookies. Eat 1. Yum! How many left? Use fingers!",
+        "options": [{"numeral": "3"}, {"numeral": "5"}],
+        "answer": 0
+      },
+      {
+        "type": "flash",
+        "say": "1 frog. 4 more hop on. Quick look! How many?",
+        "dots": 5,
+        "layout": "dice",
+        "flashMs": 2000,
+        "options": [4, 5, 6],
+        "answer": 5
+      },
+      {
+        "type": "choose",
+        "say": "3 birds on a fence. All fly away. How many?",
+        "options": [{"numeral": "0"}, {"numeral": "3"}, {"numeral": "1"}],
+        "answer": 0
+      },
+      {
+        "type": "show",
+        "say": "Now you tell a story to your grown-up! Start with some toys. Then more come, or some go away.",
+        "show": {"picture": "teddy bear"}
+      },
+      {"type": "done", "say": "You solved story problems like a math detective!"}
+    ]
+  }
+}

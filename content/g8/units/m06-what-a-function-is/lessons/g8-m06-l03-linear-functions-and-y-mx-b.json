@@ -1,0 +1,151 @@
+{
+  "id": "g8-m06-l03",
+  "order": 3,
+  "title": "Linear functions and y = mx + b",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.F.A.3", "MP7"],
+  "objective": "Your child learns that every equation of the form y = mx + b defines a linear function, a function whose graph is a straight line. They see why: each time x goes up by 1, y changes by the same amount, m, and the line crosses the y-axis at (0, b). They recognize linear functions in tables, where equal steps in x give equal changes in y, rewrite equations such as 2x + y = 7 in the form y = mx + b, and name m and b.",
+  "objectiveChild": "I can explain why y = mx + b makes a straight line, find m and b, and tell whether a table shows a linear function.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Six identical nesting cups",
+    "A ruler or tape measure in centimeters",
+    "Grid paper",
+    "Colored pencils in three colors",
+    "About 30 coins",
+    "Index cards",
+    "A marker",
+    "Paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "linear function", "meaning": "A function whose graph is a straight line. Its equation can be written as y = mx + b."},
+    {"word": "rate of change", "meaning": "How much y changes for each 1 that x goes up. In y = mx + b it is m, the slope of the line."},
+    {"word": "initial value", "meaning": "The output when the input is 0. In y = mx + b it is b, where the line crosses the y-axis."},
+    {"word": "y-intercept", "meaning": "The point where a graph crosses the y-axis, (0, b)."}
+  ],
+  "prerequisites": ["g8-m06-l02"],
+  "checks": [
+    {
+      "id": "g8-m06-l03-c1",
+      "prompt": "Say: 'For y = −2x + 5, what are m and b? Make a table for x = 0, 1, 2 and 3 and graph it. What happens to y each time x goes up by 1?'",
+      "lookFor": "m = −2 and b = 5. The outputs are 5, 3, 1 and −1, and the points make a straight line falling from (0, 5). Each time x goes up 1, y goes down 2. Your child connects the −2 in the equation to the steady change in the table.",
+      "ifNotYet": "Add a 'change' column beside the y column and fill it in row by row. Ask 'Where is that number in the equation?' Do one equation a day for a week, then ask again.",
+      "standards": ["8.F.A.3", "MP7"],
+      "milestone": "All checks right on one day, with a reason for each answer."
+    },
+    {
+      "id": "g8-m06-l03-c2",
+      "prompt": "Write two tables. Table A: x 0, 2, 4, 6 and y 3, 8, 13, 18. Table B: x 1, 2, 3, 4 and y 2, 5, 10, 17. Say: 'Which table could come from a linear function? Write its equation in the form y = mx + b.'",
+      "lookFor": "Table A: y goes up 5 every time x goes up 2, so m = 5 ÷ 2 = 2.5, and y = 3 when x = 0, so y = 2.5x + 3. Table B is not linear: y goes up 3, then 5, then 7 for equal steps in x.",
+      "ifNotYet": "Write the change in x and the change in y between each pair of rows, then divide. Ask 'Is it the same every time?' Test one table a day for a week, then ask again.",
+      "standards": ["8.F.A.3"],
+      "milestone": "All checks right on one day, with a reason for each answer."
+    },
+    {
+      "id": "g8-m06-l03-c3",
+      "prompt": "Say: 'Is 3x + y = 12 a linear function? Write it in the form y = mx + b. Is y = 4 a linear function?'",
+      "lookFor": "Yes: subtracting 3x from both sides gives y = −3x + 12, with m = −3 and b = 12. y = 4 is also linear: it is y = 0x + 4, a flat straight line with rate of change 0.",
+      "ifNotYet": "Solve for y one step at a time, writing what is done to both sides. For y = 4, make a table: every output is 4. Rewrite one equation a day for a week, then ask again.",
+      "standards": ["8.F.A.3"],
+      "milestone": "All checks right on one day, with a reason for each answer."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m06-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Linear functions and y = mx + b",
+        "instructions_parent": "Your child works each problem on the page. For the tables, a change column in the work space helps: write how much y changes each step.",
+        "items": [
+          {"type": "problem", "text": "What are m and b in y = 4x − 3?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "What are m and b in y = −x + 6?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "What are m and b in y = 0.5x?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "x 0, 1, 2, 3 and y 7, 4, 1, −2. Is it linear? If so, write y = mx + b.", "answer": "lines", "lines": 1, "work": 0.4, "visual": {"kind": "table", "rows": [["x", "0", "1", "2", "3"], ["y", "7", "4", "1", "−2"]], "min_cell": 0.6}},
+          {"type": "problem", "text": "Farah measures a bean plant: weeks 0, 2, 4, 6 and height 1, 4, 7, 10 cm. Is the height a linear function of the weeks? If so, write y = mx + b.", "answer": "lines", "lines": 1, "work": 0.4, "visual": {"kind": "table", "rows": [["Weeks", "0", "2", "4", "6"], ["Height (cm)", "1", "4", "7", "10"]], "min_cell": 0.6}},
+          {"type": "problem", "text": "Mihail's skateboard video had 300, 600, 1,200 and 2,400 views on days 1, 2, 3 and 4. Is the number of views a linear function of the day?", "answer": "lines", "lines": 1, "visual": {"kind": "table", "rows": [["Day", "1", "2", "3", "4"], ["Views", "300", "600", "1,200", "2,400"]], "min_cell": 0.6}},
+          {"type": "problem", "text": "Write 3x + y = 10 in the form y = mx + b.", "answer": "box", "box_width": 1.8, "work": 0.5},
+          {"type": "problem", "text": "Write y − 5 = 2x in the form y = mx + b.", "answer": "box", "box_width": 1.8, "work": 0.5},
+          {"type": "problem", "text": "A museum charges $8 to get in, however many hours you stay, so y = 8. Is it a linear function? What are m and b?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A ride costs $5, $9 and $13 for 0, 1 and 2 miles, and the cost is a linear function of the miles. Find the cost for 10 miles and for 25 miles.", "answer": "lines", "lines": 1, "work": 0.5, "visual": {"kind": "table", "rows": [["Miles", "0", "1", "2"], ["Cost ($)", "5", "9", "13"]], "min_cell": 0.6}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "In y = mx + b, m is the rate of change and b is the output at x = 0. Each step of 1 in x adds m to y, so the graph is a straight line.", "show": [{"text": "y = 3x + 1"}, {"text": "x: 0, 1, 2, 3"}, {"text": "y: 1, 4, 7, 10 (up 3 each time)"}]},
+      {
+        "type": "choose",
+        "say": "In y = −3x + 8, what are m and b?",
+        "options": [{"text": "m = 8 and b = −3"}, {"text": "m = −3 and b = 8"}, {"text": "m = 3 and b = 8"}],
+        "answer": 1,
+        "hints": [
+          "m is the number multiplied by x. Keep its sign.",
+          "b is the number added on by itself."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which table shows a linear function?",
+        "options": [{"text": "x: 0, 1, 2, 3 and y: 4, 7, 10, 13"}, {"text": "x: 0, 1, 2, 3 and y: 1, 2, 4, 8"}, {"text": "x: 0, 1, 2, 3 and y: 0, 1, 4, 9"}],
+        "answer": 0,
+        "hints": [
+          "In each table x goes up by 1 every time. Find how much y changes each time.",
+          "In which table is the change in y the same every time?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "The rule is y = 4x − 3. Its outputs for the inputs 1, 2, 3, 4 and 5 are on this line. Which outputs are missing?",
+        "from": 1,
+        "to": 17,
+        "step": 4,
+        "missing": [9, 13],
+        "options": [9, 11, 13],
+        "hints": [
+          "Put x = 3 into the rule: 4 times 3, then subtract 3.",
+          "Each time x goes up 1, the output goes up 4."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which equation is 2x + y = 7 written in the form y = mx + b?",
+        "options": [{"text": "y = 2x + 7"}, {"text": "y = 7x − 2"}, {"text": "y = −2x + 7"}],
+        "answer": 2,
+        "hints": [
+          "To get y alone, what do you take away from both sides?",
+          "Taking 2x away from the left side means taking 2x away from 7 too."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A linear function has the table x: 0, 1, 2 and y: 5, 9, 13. What is y when x is 6?",
+        "options": [{"text": "25"}, {"text": "30"}, {"text": "29"}],
+        "answer": 2,
+        "hints": [
+          "How much does y go up each time x goes up 1? What is y when x is 0?",
+          "Write the equation y = mx + b, then put in 6 for x."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Is y = 6 a linear function?",
+        "options": [{"text": "Yes. It is y = 0x + 6, a flat straight line."}, {"text": "No. It has no x, so it is not a function."}, {"text": "No. Its graph is an up-and-down line."}],
+        "answer": 0,
+        "hints": [
+          "Make a table: what is y when x is 1? When x is 2?",
+          "Does every input have one output? Do the points lie on a straight line?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found m and b, spotted linear tables and rewrote equations as y = mx + b.",
+        "offscreen": "Find a price with a starting fee and a cost per item, like a delivery fee plus a price per pizza. Write it as y = mx + b. What are m and b?"
+      }
+    ]
+  }
+}

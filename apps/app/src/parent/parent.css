@@ -1,0 +1,86 @@
+/*
+ * What is left of the grown-up pages' CSS: focus and scroll margins in #main, the practice
+ * pages' breadcrumbs and Progress. The rest is StyleX (components/parentStyles.ts).
+ * Phone first: one column, big tap targets (48 px), wider layouts from 640 px.
+ */
+@layer components {
+	#main:focus,
+	#main :is(h1, h2)[tabindex="-1"]:focus {
+		outline: none;
+	}
+	.crumbs a:focus-visible {
+		outline: 2px solid var(--ring);
+		outline-offset: 2px;
+		border-radius: 10px;
+	}
+	.crumbs [aria-current="page"] {
+		color: var(--foreground);
+		font-weight: 700;
+	}
+	/* Links a thumb aims at get a 44px-high target without changing how the line looks. */
+	.crumbs a {
+		display: inline-block;
+		padding-block: 10px;
+	}
+
+	/* Progress */
+	.glance-bar {
+		display: block;
+		height: 12px;
+		border-radius: 999px;
+		background: var(--muted);
+		overflow: hidden;
+	}
+	.glance-bar > span {
+		display: block;
+		height: 100%;
+		background: var(--kid-green);
+		border-radius: inherit;
+	}
+	.glance-counts {
+		list-style: none;
+		padding: 0;
+		margin: 6px 0 12px;
+		display: flex;
+		flex-wrap: wrap;
+		gap: 8px 16px;
+	}
+	.glance-columns {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+		gap: 10px;
+		margin: 12px 0;
+	}
+	.glance-columns .card {
+		display: flex;
+		flex-direction: column;
+		gap: 2px;
+	}
+	.glance-num {
+		font-size: 2rem;
+		font-weight: 800;
+	}
+
+	/* One-minute read */
+	.omr-card {
+		margin: 16px 0;
+		display: grid;
+		gap: 10px;
+		justify-items: start;
+	}
+	.growth-chart {
+		margin: 6px 0 0;
+		width: 100%;
+		max-width: 480px;
+		color: var(--foreground);
+	}
+	.growth-svg {
+		width: 100%;
+		height: auto;
+		display: block;
+	}
+	.growth-list {
+		margin: 6px 0 0;
+		padding-left: 1.2em;
+	}
+}

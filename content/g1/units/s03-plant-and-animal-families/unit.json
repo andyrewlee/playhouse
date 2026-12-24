@@ -1,0 +1,78 @@
+{
+  "id": "g1-s03",
+  "number": 62,
+  "title": "Plant and animal families",
+  "theme": "How do parts and parents help living things survive? Try on some beaks, borrow an idea from a duck, find out what baby animals say to their parents, and look for two leaves that are the same.",
+  "lessons": ["g1-s03-l01", "g1-s03-l02", "g1-s03-l03", "g1-s03-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g1-s03-check-01",
+      "prompt": "Say: 'A porcupine has sharp quills all over its back. What job do they do? What could a person make that works the same way?'",
+      "lookFor": "They keep other animals from biting it. A person could make a spiky fence or a guard.",
+      "ifNotYet": "Revisit g1-s03-l01. Name one part and its job for an animal each day, then add 'What do people use that works like that?'",
+      "standards": ["1-LS1-1"],
+      "lessons": ["g1-s03-l01"]
+    },
+    {
+      "id": "g1-s03-check-02",
+      "prompt": "Say: 'What does a baby bird do when it is hungry? What does its parent do? Now tell me about a different animal.'",
+      "lookFor": "The chick cheeps and opens its mouth, and the parent brings food. Then a second true pair.",
+      "ifNotYet": "Revisit g1-s03-l03. Play one baby-and-parent pair a day, and swap parts.",
+      "standards": ["1-LS1-2"],
+      "lessons": ["g1-s03-l03"]
+    },
+    {
+      "id": "g1-s03-check-03",
+      "prompt": "Put out four leaves from one plant. Say: 'How are these alike? How are they not the same? Did they come from the same kind of plant? How can you tell?'",
+      "lookFor": "Alike in shape, different in size, color or marks. The same shape shows it is the same kind of plant.",
+      "ifNotYet": "Revisit g1-s03-l04. Play 'one same, one different' with things from one plant for a few days.",
+      "standards": ["1-LS3-1"],
+      "lessons": ["g1-s03-l04"]
+    },
+    {
+      "id": "g1-s03-check-04",
+      "prompt": "Say: 'My groceries fall out of the bag when I carry it. Think of an animal with a part that holds on or carries. How could we copy it?'",
+      "lookFor": "A real part and its job, such as a kangaroo's pouch or a crab's claw, and an idea that copies how it works.",
+      "ifNotYet": "Revisit g1-s03-l02. Ask the three questions in order: 'What is the problem? Who already solves it? What do we copy?'",
+      "standards": ["1-LS1-1"],
+      "lessons": ["g1-s03-l02"]
+    },
+    {
+      "id": "g1-s03-check-05",
+      "prompt": "Say: 'I went for a walk and saw a fawn all alone. It didn't move. What was it doing? What was its mother doing? What should I do?'",
+      "lookFor": "It was hiding by lying still. Its mother was off feeding and will come back. Leave it alone.",
+      "ifNotYet": "Revisit g1-s03-l03. Act out the fawn under a blanket and the fox walking by, and ask why it holds still.",
+      "standards": ["1-LS1-2"],
+      "lessons": ["g1-s03-l03"]
+    },
+    {
+      "id": "g1-s03-check-06",
+      "prompt": "Say: 'A striped cat has three kittens. Draw them. Which things will be like hers for sure? Which things might not be?'",
+      "lookFor": "Kittens with four legs, whiskers and a tail like hers, and differences such as color or stripes.",
+      "ifNotYet": "Revisit g1-s03-l04. Play Family of Monsters and ask after each one, 'Alike? The same?'",
+      "standards": ["1-LS3-1"],
+      "lessons": ["g1-s03-l04"]
+    },
+    {
+      "id": "g1-s03-check-m1",
+      "prompt": "Say: 'A mother kangaroo has a pouch. How does that part help her baby? What does the baby do? What do people use that is like it?'",
+      "lookFor": "The pouch keeps the baby safe, warm and close to milk. The baby stays in it and drinks. People use a baby sling or a carrier.",
+      "ifNotYet": "Revisit g1-s03-l01 and g1-s03-l03. For one animal a day, ask first about the part and then about the baby.",
+      "standards": ["1-LS1-1", "1-LS1-2"],
+      "lessons": ["g1-s03-l01", "g1-s03-l03"]
+    },
+    {
+      "id": "g1-s03-check-m2",
+      "prompt": "Say: 'A duck has six ducklings. Tell me one way they are like her, one way they are not the same as each other, and one thing they do to stay alive.'",
+      "lookFor": "Alike: a bill, webbed feet, two legs. Different: size or markings. They follow her, or peep to her.",
+      "ifNotYet": "Revisit g1-s03-l03 and g1-s03-l04. Watch ducks, pigeons or a video together and look for one answer at a time.",
+      "standards": ["1-LS3-1", "1-LS1-2"],
+      "lessons": ["g1-s03-l03", "g1-s03-l04"]
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "g1-w01-l04",
+  "order": 4,
+  "title": "Adding details and a strong ending",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.1.3", "W.1.5"],
+  "objective": "Your child makes a true story stronger with details that tell who, where and what things looked, sounded or felt like. With your guidance, they answer a reader's questions by adding details, and replace a weak ending with one that tells how it turned out or how they felt.",
+  "objectiveChild": "I can answer a reader's questions and add details to make my story better.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The two beach stories in this lesson, copied or printed in large type",
+    "Your child's true story from lesson 3",
+    "4 index cards",
+    "Sticky notes",
+    "A pencil",
+    "A colored pencil",
+    "6 paper slips",
+    "A hat or bowl",
+    "A cloth bag or pillowcase",
+    "A few household objects to hide",
+    "A strip of paper folded into 4"
+  ],
+  "vocabulary": [
+    {"word": "detail", "meaning": "A small piece of information that helps the reader picture the story."},
+    {"word": "reader", "meaning": "The person who reads your writing."},
+    {"word": "revise", "meaning": "Go back and change your writing to make it better."},
+    {"word": "senses", "meaning": "How you know the world: seeing, hearing, smelling, tasting and touching."}
+  ],
+  "prerequisites": ["g1-w01-l03"],
+  "checks": [
+    {
+      "id": "g1-w01-l04-c1",
+      "prompt": "Your child reads you a true story they wrote. Ask two questions, such as 'Who was with you?' and 'How did you feel?' Say: 'Add the answers to your story.'",
+      "lookFor": "Two new details that answer your questions, put in the right places in the story.",
+      "ifNotYet": "Ask one question, write your child's spoken answer on a sticky note, and let your child stick it where it goes. Then add it with a ^ mark together.",
+      "standards": ["W.1.5", "W.1.3"],
+      "milestone": "Adds two details that answer a reader's questions, in the right places, with only a little help."
+    },
+    {
+      "id": "g1-w01-l04-c2",
+      "prompt": "Write: 'I went to the park. I went on the swing. The end.' Say: 'Make this story better with two details and a stronger ending.'",
+      "lookFor": "Two details, such as who was there or what the swing felt like, and an ending that tells how it turned out or how the writer felt instead of The end.",
+      "ifNotYet": "Use the details menu: Who? Where? Looks like? Sounds like? Feels like? Your child picks two, then finishes 'At the end, I felt...'",
+      "standards": ["W.1.3"],
+      "milestone": "Adds two fitting details and writes a closing sentence."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-w01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Adding details and a strong ending",
+        "instructions_parent": "Read each item aloud. Your child circles the stronger choice, fills in the blanks, and writes on the lines. For 8, use their story from lesson 3 (or a new one): ask two questions, and they add details and a strong ending.",
+        "items": [
+          {"type": "choice", "text": "Which sentence has more detail?", "choices": ["(a) \"I saw a dog.\"", "(b) \"I saw a fluffy brown dog chasing a ball.\""]},
+          {"type": "problem", "text": "Add a detail that tells what it looked like: \"I ate a snack.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Add a detail that tells where: \"We played tag ___.\"", "answer": "none"},
+          {"type": "problem", "text": "Add a detail that tells how you felt: \"When the balloon popped at Bilal's party, I ___.\"", "answer": "none"},
+          {"type": "choice", "text": "Which ending is stronger?", "choices": ["(a) \"The end.\"", "(b) \"I can't wait to go back to the lake!\""]},
+          {"type": "problem", "text": "Ines wrote \"I went to the zoo.\" Grandpa read it and asked, \"What animal did you see?\" Write a new sentence for Ines that answers the question.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Arjun wrote this story but forgot the ending. Write one: \"First, I found a caterpillar on a leaf. Next, I watched it munch and munch. Then I carried the leaf back to the bush.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Take your story from lesson 3 (or a new true story). Ask a grown-up to ask you two questions about it, add two details that answer them, and write a strong ending.", "answer": "lines", "lines": 5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read the two beach stories together before this game. Your child picks details and strong endings.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Details help the reader see, hear and feel your story.",
+        "show": {"text": "I saw a dog. I saw a fluffy dog with a red ball."}
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence has more details?",
+        "options": [{"text": "We ate cake."}, {"text": "We ate a big chocolate cake with candles."}],
+        "answer": 1,
+        "hints": [
+          "Which sentence tells you what the cake looked like?",
+          "Which sentence has the words big and chocolate?"
+        ],
+        "praise": "Yes! Big, chocolate and candles help you picture the cake."
+      },
+      {
+        "type": "choose",
+        "say": "Which detail tells how something sounded?",
+        "options": [{"text": "The drum was red."}, {"text": "I had a drum."}, {"text": "The drum went boom, boom!"}],
+        "answer": 2,
+        "hints": [
+          "A sound detail tells what you heard.",
+          "Which sentence has a sound word in it?"
+        ],
+        "praise": "Right. Boom, boom is what you would hear."
+      },
+      {
+        "type": "choose",
+        "say": "A reader asks: Who went with you? Which sentence answers the question?",
+        "options": [{"text": "My grandma came with me."}, {"text": "It was sunny."}, {"text": "We had fun."}],
+        "answer": 0,
+        "hints": [
+          "The question asks who. Which sentence names a person?",
+          "Look for a sentence with a person in it."
+        ],
+        "praise": "Yes. That detail answers the reader's question."
+      },
+      {
+        "type": "choose",
+        "say": "Maya's story is about a day at the beach. Which detail belongs in it?",
+        "options": [{"text": "The snow was deep and cold."}, {"text": "The sand was hot under my feet."}, {"text": "My bed is soft."}],
+        "answer": 1,
+        "hints": [
+          "Which detail is about the beach?",
+          "What do your feet touch at the beach?"
+        ],
+        "praise": "Right. Hot sand belongs in a beach story."
+      },
+      {
+        "type": "choose",
+        "say": "Which ending is the strongest?",
+        "options": [{"text": "The end."}, {"text": "First, I got my bike."}, {"text": "I will never forget the day I rode my bike by myself!"}],
+        "answer": 2,
+        "hints": [
+          "A strong ending tells how it turned out or how the writer felt.",
+          "Which one tells what the writer will remember?"
+        ],
+        "praise": "Yes. That ending tells the reader how much the day mattered."
+      },
+      {
+        "type": "done",
+        "say": "You found great details and strong endings!",
+        "offscreen": "Tell a grown-up about your lunch with a looks-like detail and a tastes-like detail."
+      }
+    ]
+  }
+}

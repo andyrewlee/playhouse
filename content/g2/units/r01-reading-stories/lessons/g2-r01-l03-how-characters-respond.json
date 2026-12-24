@@ -1,0 +1,188 @@
+{
+  "id": "g2-r01-l03",
+  "order": 3,
+  "title": "How characters respond to big events",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.2.3", "RL.2.7"],
+  "objective": "Your child describes how a character responds to a major event and a challenge: what the character feels, says and does, and how that changes through the story. They use both the words and the illustrations to show what they understand about the character, the setting and what happens.",
+  "objectiveChild": "I can tell how a character responds to a big event, using the words and the pictures.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The story Moving Day in this lesson",
+    "Three sheets of paper for the story pictures",
+    "Crayons",
+    "A cap or hat",
+    "Masking tape",
+    "Sticky notes",
+    "A pencil",
+    "A picture book your child hasn't read"
+  ],
+  "vocabulary": [
+    {"word": "respond", "meaning": "What a character feels, says or does when something happens."},
+    {"word": "major event", "meaning": "A big thing that happens in a story and changes things for a character."},
+    {"word": "challenge", "meaning": "Something hard that a character has to face or work through."},
+    {"word": "illustration", "meaning": "A picture in a book that helps tell the story."}
+  ],
+  "prerequisites": ["g2-r01-l02", "g1-r01-l02"],
+  "checks": [
+    {
+      "id": "g2-r01-l03-c1",
+      "prompt": "Ask: 'How did Theo respond to moving at first? How did he respond by the end? What changed?'",
+      "lookFor": "At first Theo is sad and misses his old home: he doesn't wave, squeezes his old team cap and won't unpack. By the end he is happy: he puts on his cap, unpacks a box and gets ready for Saturday baseball. Meeting Rosa and drawing together changed things.",
+      "ifNotYet": "Use two sticky notes, First and End. Reread the first paragraph and the last two, and ask 'What does Theo do here? How does he feel?' for each.",
+      "standards": ["RL.2.3"],
+      "milestone": "Describes the character's first response and later response with a detail for each, and says what made the change."
+    },
+    {
+      "id": "g2-r01-l03-c2",
+      "prompt": "Show picture 2. Ask: 'What does this picture tell you about Theo or his new street that the words do not?'",
+      "lookFor": "At least one detail only the picture gives, such as Rosa's dog on the porch or Theo's mom smiling on the porch, and what it means (the street feels friendly, Mom is glad Theo made a friend).",
+      "ifNotYet": "Cover the words and look only at the picture together. Ask 'What do you see that the story never says?' Then ask what that detail tells you.",
+      "standards": ["RL.2.7"],
+      "milestone": "Names a detail from the picture that the words don't give and explains what it shows about the characters, setting or events."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-r01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How characters respond to big events",
+        "instructions_parent": "Reread Moving Day together, taking turns by paragraph, with the two pictures you drew on day 1 beside the page. Then read each question aloud. Your child answers out loud and writes a few words on the line.",
+        "items": [
+          {"type": "passage", "part": "Moving Day"},
+          {"type": "problem", "text": "What major event happens to Theo?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What does Theo do when the truck pulls away?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Tariq thinks Theo squeezes his cap because he's angry at Mom. Is Tariq right? What does it show about how Theo feels?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Look at picture 1. What is the weather, and what time of day is it?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "In picture 1, why are all the boxes still taped shut?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What challenge does Theo face when he sees Rosa?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "How does Theo respond to that challenge?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Mei says picture 2 shows nothing new. Is Mei right? Name one thing it shows that the words never say.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "How does Theo feel at the end? What does he do that shows it?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "On Saturday morning, Rosa knocks on Theo's door. What do you think Theo will do? Why?", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Moving Day together and look at the two pictures you drew before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "When something big happens, a character responds with feelings and actions. The words and the pictures both show us how.",
+        "show": {"text": "Big event. How does the character respond?"}
+      },
+      {
+        "type": "choose",
+        "say": "What big event happens to Theo at the start of the story?",
+        "options": [{"text": "He wins a baseball game."}, {"text": "He moves to a new town."}, {"text": "He gets a new dog."}],
+        "answer": 1,
+        "hints": [
+          "What is the big truck carrying away?",
+          "Theo's bed and books are in the truck. Where are they going?"
+        ],
+        "praise": "Yes, Theo moves. That is the major event."
+      },
+      {
+        "type": "choose",
+        "say": "How does Theo respond when the truck pulls away?",
+        "options": [
+          {"text": "He waves and cheers."},
+          {"text": "He runs after the truck."},
+          {"text": "He doesn't wave, and he squeezes his old team cap."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Read the first paragraph again. Does Theo wave?",
+          "What is Theo holding tight, and what does that show about how he feels?"
+        ],
+        "praise": "Right. His actions show he is sad to leave."
+      },
+      {
+        "type": "choose",
+        "say": "In picture 1, Theo sits on a box by a rainy window, and every box in the room is still taped shut. What does the picture help you understand?",
+        "options": [
+          {"text": "Theo is not ready to feel at home yet."},
+          {"text": "Theo is excited to unpack."},
+          {"text": "It is a sunny morning."}
+        ],
+        "answer": 0,
+        "hints": [
+          "If the boxes are still taped shut, has Theo unpacked?",
+          "Theo told Mom, 'I liked our old house.' What does the picture add to that?"
+        ],
+        "praise": "Yes. The words and the picture together show Theo misses home."
+      },
+      {
+        "type": "choose",
+        "say": "Theo wanted to say hi to Rosa, but his words felt stuck. How did he respond to that challenge?",
+        "options": [
+          {"text": "He went back inside."},
+          {"text": "He drew a moon beside her rocket."},
+          {"text": "He asked Mom to say hi for him."}
+        ],
+        "answer": 1,
+        "hints": [
+          "What did Theo pick up from one of his boxes?",
+          "Rosa said, 'That's a good moon.' What had Theo just done?"
+        ],
+        "praise": "Yes. Theo found a brave new way to say hi."
+      },
+      {
+        "type": "order",
+        "say": "Put Theo's responses in order, from the start of the story to the end.",
+        "items": [
+          {"text": "Theo squeezes his cap and doesn't wave."},
+          {"text": "Theo won't unpack and watches the rain."},
+          {"text": "Theo draws a moon next to Rosa's rocket."},
+          {"text": "Theo puts on his Comets cap."},
+          {"text": "Theo unpacks his first box."}
+        ],
+        "hints": [
+          "Which response happens on moving day, before the drive?",
+          "Theo meets Rosa the next morning. What does he do after she tells him about baseball?"
+        ],
+        "praise": "Yes! You can see Theo change from sad to happy."
+      },
+      {
+        "type": "sort",
+        "say": "Where did we learn it? Sort each detail.",
+        "bins": [{"text": "The words tell us"}, {"text": "Only the picture shows us"}],
+        "items": [
+          {"text": "Rosa is drawing a rocket.", "bin": 0},
+          {"text": "Rosa has a dog on her porch.", "bin": 1},
+          {"text": "Theo's mom is smiling on the porch.", "bin": 1},
+          {"text": "Theo heard a scraping sound outside.", "bin": 0}
+        ],
+        "hints": [
+          "Look for each detail in the story. Can you find the words?",
+          "Does the story ever say anything about a dog, or about where Mom was in the morning?"
+        ],
+        "praise": "Great. You used the words and the picture."
+      },
+      {
+        "type": "choose",
+        "say": "At the end, Theo unpacks his first box and puts his glove by the door. What does that show?",
+        "options": [
+          {"text": "He wants to move back to his old house."},
+          {"text": "He is angry with Rosa."},
+          {"text": "He is starting to feel at home."}
+        ],
+        "answer": 2,
+        "hints": [
+          "At the start, Theo would not unpack. What is different now?",
+          "Why does Theo want his glove ready by the door for Saturday?"
+        ],
+        "praise": "Right. His actions show how he feels now."
+      },
+      {
+        "type": "done",
+        "say": "You told how Theo responded, with the words and the pictures!",
+        "offscreen": "Look at the pictures in a book with your grown-up. Find one face that shows how a character feels about something that just happened."
+      }
+    ]
+  }
+}

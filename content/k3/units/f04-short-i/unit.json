@@ -1,0 +1,206 @@
+{
+  "id": "k3-f04",
+  "number": 14,
+  "title": "Short i",
+  "theme": "Phonics and Word Reading",
+  "weeks": [10, 11, 12, 13],
+  "lessons": ["k3-f04-l01", "k3-f04-l02", "k3-f04-l03", "k3-f04-l04", "k3-f04-l05", "k3-f04-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "k3-f04-check-01",
+      "prompt": "Show the word cards one at a time. 'Read this word. You can say the sounds and then say it fast.'",
+      "lookFor": "pig, sit, fin.",
+      "ifNotYet": "Revisit k3-f04-l01, k3-f04-l02, k3-f04-l06, k3-f01-l03, k3-f03-l01, k3-f03-l02, k3-f03-l06. Play: Build and read words with letter tiles (k3-pr-letter-tiles), vowels in red; change only the vowel. Read word cards (k3-pr-word-cards) for the vowel that's wobbly, then match them to picture cards. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.3.b"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f04-l01", "k3-f04-l02", "k3-f04-l06"]
+    },
+    {
+      "id": "k3-f04-check-03",
+      "prompt": "'What's the middle sound in pin? In pan?'",
+      "lookFor": "/i/; /a/.",
+      "ifNotYet": "Revisit k3-f04-l01, k3-f02-l05, k3-f02-l06, k3-f03-l01. Play: Sound boxes (k3-pr-sound-boxes): push a counter into a box for each sound in cat, sun, pig. I-spy by sound: 'I spy something that ends with /p/.' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.2.d"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f04-l01"]
+    },
+    {
+      "id": "k3-f04-check-05",
+      "prompt": "Show pan and pin side by side. 'Read both words. Which letter is different? What sound does it make in each?'",
+      "lookFor": "pan, pin; the middle letter: a says /a/, i says /i/.",
+      "ifNotYet": "Revisit k3-f04-l02. Play: Word pairs: build cap, then change one tile to make cup; 'What letter changed? What sound?' Sort word cards (k3-pr-word-cards) that differ by one letter (pin, pan, pen). Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.3.d"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f04-l02"]
+    },
+    {
+      "id": "k3-f04-check-07",
+      "prompt": "Show the sight word cards one at a time, quickly. 'Read these snap words as fast as you can!'",
+      "lookFor": "like, is, to, and, the, see, I, a. Note any word your child misses or sounds out slowly; practice those.",
+      "ifNotYet": "Revisit k3-f04-l03, k3-f03-l03. Play: Sight word cards (k3-pr-sight-word-cards): 3 to 5 cards a day, look, say, spell, say again; play sight word bingo. Find the sight word on a book page; your child reads it every time it shows up. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.3.c"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f04-l03"]
+    },
+    {
+      "id": "k3-f04-check-09",
+      "prompt": "Write 'i like the pig.' with a lowercase i. 'Read my sentence. Uh oh, I made a mistake. Can you fix it?'",
+      "lookFor": "Changes i to I.",
+      "ifNotYet": "Revisit k3-f04-l04. Play: Capital detective: find capital letters at the start of sentences in a book. Your child writes one sentence a day starting with a capital, including 'I'. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.2.a"],
+      "milestone": "Secure (mastered): 2 or more of 2 points, with no item at 0 (about 80%). Developing: 1 to 1 points, or any item at 0. Not yet: fewer than 1 points.",
+      "lessons": ["k3-f04-l04"]
+    },
+    {
+      "id": "k3-f04-check-11",
+      "prompt": "'Write the vowel you hear in big. Now in map.'",
+      "lookFor": "i; a.",
+      "ifNotYet": "Revisit k3-f04-l04, k3-f03-l04. Play: Sound boxes (k3-pr-sound-boxes) then writing: say a word, tap each sound, write a letter for each. Label the house: your child writes the letters they hear on sticky notes (d for door, bd for bed). Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.2.c"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f04-l04"]
+    },
+    {
+      "id": "k3-f04-check-13",
+      "prompt": "'Let's write pig. Say it slowly and tap a sound on each box. Now write a letter for each sound.' Show the picture if you have it.",
+      "lookFor": "pig. A sensible sound spelling (such as k for c) earns 1.",
+      "ifNotYet": "Revisit k3-f04-l04, k3-f03-l04. Play: Daily spelling by sounds: one or two short words; praise every sound your child writes ('You heard /m/ and /p/!'). Write a shopping list together using sound spelling. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.2.d"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f04-l04"]
+    },
+    {
+      "id": "k3-f04-check-15",
+      "prompt": "Write 'I like the big pig.' 'Read it to me.' Then: 'What is the pig like?'",
+      "lookFor": "Reads it; 'big'.",
+      "ifNotYet": "Revisit k3-f04-l05, k3-f03-l05. Play: Reread the decodable mini-books (k3-pr-decodable-books): first to figure out the words, then again smoothly, then talk about the story. Read the same short page three days in a row; your child reads it to someone new each time. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.4"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f04-l05"]
+    },
+    {
+      "id": "k3-f04-check-17",
+      "prompt": "'Put the parts together: /w/ ... ig. /f/ ... in. /s/ ... it.'",
+      "lookFor": "Wig, fin, sit.",
+      "ifNotYet": "Revisit k3-f04-l06, k3-f02-l04, k3-f03-l06. Play: Onset-rime slide: say /m/ ... at and slide your hands together: 'mat!' Word family wheel: change the first sound to make new -at, -ig, -op words. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.2.c"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f04-l06"]
+    },
+    {
+      "id": "k3-f04-check-02",
+      "prompt": "Show the word cards one at a time. 'Read this word. You can say the sounds and then say it fast.'",
+      "lookFor": "dig, wig, zip.",
+      "ifNotYet": "Revisit k3-f04-l01, k3-f04-l02, k3-f04-l06, k3-f01-l03, k3-f03-l01, k3-f03-l02, k3-f03-l06. Play: Build and read words with letter tiles (k3-pr-letter-tiles), vowels in red; change only the vowel. Read word cards (k3-pr-word-cards) for the vowel that's wobbly, then match them to picture cards. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.3.b"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f04-l01", "k3-f04-l02", "k3-f04-l06"]
+    },
+    {
+      "id": "k3-f04-check-04",
+      "prompt": "'Push a counter for each sound in lip.'",
+      "lookFor": "/l/ /i/ /p/.",
+      "ifNotYet": "Revisit k3-f04-l01, k3-f02-l05, k3-f02-l06, k3-f03-l01. Play: Sound boxes (k3-pr-sound-boxes): push a counter into a box for each sound in cat, sun, pig. I-spy by sound: 'I spy something that ends with /p/.' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.2.d"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f04-l01"]
+    },
+    {
+      "id": "k3-f04-check-06",
+      "prompt": "Show hat and hit. 'Point to hit. How did you know?'",
+      "lookFor": "Points to hit: 'it has i, /i/.'",
+      "ifNotYet": "Revisit k3-f04-l02. Play: Word pairs: build cap, then change one tile to make cup; 'What letter changed? What sound?' Sort word cards (k3-pr-word-cards) that differ by one letter (pin, pan, pen). Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.3.d"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f04-l02"]
+    },
+    {
+      "id": "k3-f04-check-08",
+      "prompt": "Lay out the cards and, like, is. 'Point to the word ... and.'",
+      "lookFor": "and.",
+      "ifNotYet": "Revisit k3-f04-l03, k3-f03-l03. Play: Sight word cards (k3-pr-sight-word-cards): 3 to 5 cards a day, look, say, spell, say again; play sight word bingo. Find the sight word on a book page; your child reads it every time it shows up. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.3.c"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f04-l03"]
+    },
+    {
+      "id": "k3-f04-check-10",
+      "prompt": "'Write this sentence: I sit.' (Say it twice.)",
+      "lookFor": "I sit. (Score only the capital I.)",
+      "ifNotYet": "Revisit k3-f04-l04. Play: Capital detective: find capital letters at the start of sentences in a book. Your child writes one sentence a day starting with a capital, including 'I'. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.2.a"],
+      "milestone": "Secure (mastered): 2 or more of 2 points, with no item at 0 (about 80%). Developing: 1 to 1 points, or any item at 0. Not yet: fewer than 1 points.",
+      "lessons": ["k3-f04-l04"]
+    },
+    {
+      "id": "k3-f04-check-12",
+      "prompt": "'Write the first letter and the last letter you hear in fin.'",
+      "lookFor": "f and n.",
+      "ifNotYet": "Revisit k3-f04-l04, k3-f03-l04. Play: Sound boxes (k3-pr-sound-boxes) then writing: say a word, tap each sound, write a letter for each. Label the house: your child writes the letters they hear on sticky notes (d for door, bd for bed). Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.2.c"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f04-l04"]
+    },
+    {
+      "id": "k3-f04-check-14",
+      "prompt": "'Let's write sit. Say it slowly and tap a sound on each box. Now write a letter for each sound.' Show the picture if you have it.",
+      "lookFor": "sit. A sensible sound spelling (such as k for c) earns 1.",
+      "ifNotYet": "Revisit k3-f04-l04, k3-f03-l04. Play: Daily spelling by sounds: one or two short words; praise every sound your child writes ('You heard /m/ and /p/!'). Write a shopping list together using sound spelling. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.2.d"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f04-l04"]
+    },
+    {
+      "id": "k3-f04-check-16",
+      "prompt": "Write 'Tim is in the van.' 'Read it.' Then: 'Where is Tim?'",
+      "lookFor": "Reads it; 'in the van'.",
+      "ifNotYet": "Revisit k3-f04-l05, k3-f03-l05. Play: Reread the decodable mini-books (k3-pr-decodable-books): first to figure out the words, then again smoothly, then talk about the story. Read the same short page three days in a row; your child reads it to someone new each time. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.4"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f04-l05"]
+    },
+    {
+      "id": "k3-f04-check-18",
+      "prompt": "'Pin and fin are in the -in family. Tell me more -in words.'",
+      "lookFor": "tin, win, bin, kin, chin.",
+      "ifNotYet": "Revisit k3-f04-l06, k3-f02-l04, k3-f03-l06. Play: Onset-rime slide: say /m/ ... at and slide your hands together: 'mat!' Word family wheel: change the first sound to make new -at, -ig, -op words. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.2.c"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f04-l06"]
+    },
+    {
+      "id": "k3-f04-check-m1",
+      "prompt": "Write 'I like the pig. I like the bag.' 'Read both. Which words are different?'",
+      "lookFor": "Reads both; pig and bag are different (the middle letter). Does your child read like and the by sight both times?",
+      "ifNotYet": "Revisit k3-f04-l02, k3-f04-l03. Play: Twin sentences: write two sentences that differ in one short vowel word; your child reads them and finds the difference. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["RF.K.3.d", "RF.K.3.c"],
+      "lessons": ["k3-f04-l02", "k3-f04-l03"]
+    },
+    {
+      "id": "k3-f04-check-m2",
+      "prompt": "'Put these parts together: /f/ ... it.' Then: 'Write this sentence: I fit.' (Say it twice.)",
+      "lookFor": "fit; writes 'I fit.' with a capital I. Does your child start with a capital I without a reminder?",
+      "ifNotYet": "Revisit k3-f04-l04, k3-f04-l06. Play: Blend and write: blend a word from two parts, then write a two-word sentence with it, starting with a capital. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["L.K.2.a", "RF.K.2.c"],
+      "lessons": ["k3-f04-l04", "k3-f04-l06"]
+    }
+  ],
+  "manipulativePdfs": [
+    "printables/pdf/k3-pr-letter-tiles.pdf",
+    "printables/pdf/k3-pr-picture-cards.pdf",
+    "printables/pdf/k3-pr-alphabet-chart.pdf",
+    "printables/pdf/k3-pr-word-cards.pdf",
+    "printables/pdf/k3-pr-sorting-mats.pdf",
+    "printables/pdf/k3-pr-sight-word-cards.pdf",
+    "printables/pdf/k3-pr-sentence-builder.pdf",
+    "printables/pdf/k3-pr-writing-paper.pdf",
+    "printables/pdf/k3-pr-sound-boxes.pdf",
+    "printables/pdf/k3-pr-handwriting.pdf",
+    "printables/pdf/k3-pr-decodable-books.pdf"
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "id": "k2-u06-l10",
+  "order": 10,
+  "title": "Take Turns Talking",
+  "strand": "literacy",
+  "domain": "books-print",
+  "standards": ["SL.K.1.a", "SL.K.1.b"],
+  "skills": ["sl-discussion-rules", "sl-conversation-turns", "ef-impulse-control"],
+  "foundations": ["ELOF P-LC 4", "ELOF P-ATL 2", "CA PLF Listening and Speaking 1.2"],
+  "objective": "I can take turns talking: I listen when someone talks, I wait for my turn, and I say something about what they said.",
+  "objectiveChild": "I can take turns talking: I listen when someone talks, I wait for my turn, and I say something about what they said.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "a \"talking stick\" (a wooden spoon, a paper towel tube or a toy microphone)",
+    "a stuffed animal to be Teddy",
+    "3 or 4 picture cards or small toys to talk about",
+    "a sand timer or kitchen timer (optional)"
+  ],
+  "manipulatives": ["picture-cards", "story-cards"],
+  "vocabulary": ["turn", "listen", "wait", "talking stick", "conversation", "interrupt"],
+  "review": ["k2-u06-l09", "k2-u05-l09", "k2-u04-l04"],
+  "checks": [
+    {
+      "id": "k2-u06-l10-check",
+      "prompt": "Play the talking stick game with a picture your child picks. You start. Count the back-and-forth turns, and notice whether your child waits for the stick and stays on the topic. Once, start talking during your child's turn and see what your child does.",
+      "lookFor": "Waits for the stick without talking over, says something about what you said (an answer, a \"me too\" with a reason, or a question) for at least 3 back-and-forth turns, and reminds you of the rule when you interrupt.",
+      "ifNotYet": "Almost: Takes turns with one or two reminders, or keeps going for 2 turns, or changes the topic once.\nNot yet: Talks over you most turns or doesn't answer what you said, even with a starter.",
+      "standards": ["SL.K.1.a", "SL.K.1.b"],
+      "ifEasy": "Longer talks. Try for 5 back-and-forth turns about one topic.",
+      "milestone": "Waits for a turn without talking over, listens and then says something about what the other person said, for at least 3 back-and-forth turns, on 2 different days, in 2 formats (talking stick game, then a family dinner talk)."
+    }
+  ],
+  "printablePdfs": ["printables/u06/k2-u06-l10.pdf"],
+  "printableSpec": {
+    "page_title": "Take Turns Talking",
+    "instructions_for_parent": "Read each line aloud. For the turns, cut out the three cards and help your child put them in order: who talked first, next and last. For the circle row, talk about who you can have a talk with (a tree can't talk back!). For the drawing, your child draws your family taking turns at the table and tells you who talks first.",
+    "sections": [
+      {"type": "text", "text": "One person talks. Everyone listens. Then we take turns."},
+      {
+        "type": "sequence_cards",
+        "prompt": "Pip talked first, then Gus, then Duck. Put the turns in order.",
+        "steps": [
+          {"caption": "Pip talks", "picture": "rabbit"},
+          {"caption": "Gus listens, then talks", "picture": "goat"},
+          {"caption": "Duck listens, then talks", "picture": "duck"}
+        ]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Who can you have a talk with? Circle them.",
+        "pictures": ["mom", "grandpa", "teacher", "tree"],
+        "answer": ["mom", "grandpa", "teacher"]
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Draw your family taking turns talking. Who talks first?",
+        "lines": 1
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "In a good talk, one person talks and everyone else listens. Then we take turns.",
+        "show": {"picture": "family"}
+      },
+      {
+        "type": "choose",
+        "say": "Your friend is talking. What helps you listen?",
+        "hints": ["Which one is on the side of your head, for hearing?"],
+        "options": [{"picture": "ear"}, {"picture": "foot"}, {"picture": "nose"}],
+        "answer": 0
+      },
+      {
+        "type": "story",
+        "say": "",
+        "pages": [
+          {
+            "say": "Pip held the talking stick. Pip said, I saw a frog at the lake!",
+            "picture": "rabbit"
+          },
+          {
+            "say": "Gus waited and listened. Then Gus got the stick. Gus asked, What color was the frog?",
+            "picture": "goat"
+          },
+          {
+            "say": "Pip got the stick back. Pip said, Green! It went hop, hop, splash.",
+            "picture": "frog"
+          },
+          {
+            "say": "Then Duck got a turn. Duck said, I swim in that lake! The friends took turns.",
+            "picture": "duck"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Who talked first?",
+        "hints": ["Who held the talking stick at the very start?"],
+        "options": [{"picture": "rabbit"}, {"picture": "duck"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Pip was talking about a frog. What did Gus ask about?",
+        "hints": ["Did Gus ask about the same thing Pip saw?"],
+        "options": [{"picture": "cake"}, {"picture": "frog"}, {"picture": "car"}],
+        "answer": 1
+      },
+      {
+        "type": "order",
+        "say": "Put the turns in order. Who talked first, next and last?",
+        "hints": ["Who started the talk? Who had the very last turn?"],
+        "items": [
+          {"picture": "rabbit", "text": "Pip"},
+          {"picture": "goat", "text": "Gus"},
+          {"picture": "duck", "text": "Duck"}
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Gus is talking. What should Pip do: listen, or bang a drum?",
+        "hints": ["Can Pip hear Gus if Pip bangs a drum?"],
+        "options": [{"picture": "ear"}, {"picture": "drum"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Teddy talks and talks and never gives anyone a turn. Is Teddy right? Thumbs up for yes, stop sign for no.",
+        "hints": ["Does anyone else get to talk when Teddy never stops?"],
+        "options": [{"picture": "thumbs-up"}, {"picture": "no-sign"}],
+        "answer": 1
+      },
+      {
+        "type": "sort",
+        "say": "Good listening goes with the thumbs up. Not good listening goes with the stop sign.",
+        "hints": ["Does this help you hear your friend, or make it hard?"],
+        "bins": [{"picture": "thumbs-up"}, {"picture": "no-sign"}],
+        "items": [
+          {"picture": "ear", "bin": 0},
+          {"picture": "eye", "bin": 0},
+          {"picture": "drum", "bin": 1},
+          {"picture": "run", "bin": 1}
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Your turn! Get a spoon for a talking stick. Tell your grown-up about your day, then pass the stick.",
+        "parentCard": "Listen, then answer on the same topic and pass it back. Count the turns together."
+      },
+      {"type": "done", "say": "You listened, you waited and you took turns. That's a good talk!"}
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "k3-s03",
+  "number": 62,
+  "title": "What living things need",
+  "theme": "How do living things get what they need? Wake up a bean, find the pattern in what plants and animals need, build a beaver dam, and take care of the place you share.",
+  "lessons": ["k3-s03-l01", "k3-s03-l02", "k3-s03-l03", "k3-s03-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "k3-s03-check-01",
+      "prompt": "Say: 'A tree stands still and a toy train zooms around. Which one is alive? How do you know?'",
+      "lookFor": "The tree, because it grows, needs water and light, or makes seeds. Moving isn't enough.",
+      "ifNotYet": "Revisit k3-s03-l01. Ask the three questions (does it grow, does it need food or water, did it come from one like it?) about one thing a day, then ask again.",
+      "standards": ["K-LS1-1"],
+      "lessons": ["k3-s03-l01"]
+    },
+    {
+      "id": "k3-s03-check-02",
+      "prompt": "Say: 'Why does a frog live at a pond and not in a sandy desert? Tell me two things it gets there.'",
+      "lookFor": "Two needs that the pond meets, such as water, bugs to eat, wet skin or a place to hide.",
+      "ifNotYet": "Revisit k3-s03-l03. Play Move In! a few times, and ask, 'What does it get there?' for each animal.",
+      "standards": ["K-ESS3-1"],
+      "lessons": ["k3-s03-l03"]
+    },
+    {
+      "id": "k3-s03-check-03",
+      "prompt": "Say: 'There was a little stream here. Now there's a big pond, and a wall of sticks and mud. What do you think happened? How can you tell?'",
+      "lookFor": "Beavers built a dam. The wall of sticks and mud is the clue, and it holds the water back.",
+      "ifNotYet": "Revisit k3-s03-l03. Build the model dam again, and pour the water with the dam and without it.",
+      "standards": ["K-ESS2-2"],
+      "lessons": ["k3-s03-l03"]
+    },
+    {
+      "id": "k3-s03-check-04",
+      "prompt": "Say: 'Tell me one way to take care of the water and one way to take care of the birds near us.'",
+      "lookFor": "One real action for each, such as turning off the tap, and putting out water or leaving a bush for them.",
+      "ifNotYet": "Revisit k3-s03-l04. Do one kind thing for the land, water, air or an animal each day for a week, and say what it helps.",
+      "standards": ["K-ESS3-3"],
+      "lessons": ["k3-s03-l04"]
+    },
+    {
+      "id": "k3-s03-check-05",
+      "prompt": "Say: 'What do a rabbit and a bean plant both need? What does the rabbit need that the plant doesn't? What does the plant need that the rabbit can live without?'",
+      "lookFor": "Both need water (and air). The rabbit has to eat. The plant needs light.",
+      "ifNotYet": "Revisit k3-s03-l02. Fill in the needs chart again for one animal and one plant, a box at a time.",
+      "standards": ["K-LS1-1"],
+      "lessons": ["k3-s03-l02"]
+    },
+    {
+      "id": "k3-s03-check-06",
+      "prompt": "Give your child paper and crayons. Say: 'Draw a squirrel in a good home. Show me where it gets its food and where it's safe.'",
+      "lookFor": "A tree or a wood, with something to eat and a place to hide or sleep, and points to both.",
+      "ifNotYet": "Revisit k3-s03-l03. Draw each need on a scrap of paper, and find a place for each one in a new drawing.",
+      "standards": ["K-ESS3-1"],
+      "lessons": ["k3-s03-l03"]
+    },
+    {
+      "id": "k3-s03-check-07",
+      "prompt": "Say: 'Tell me one way that people change a place and one way that an animal changes a place. What did each of them need?'",
+      "lookFor": "A true change for each, with the need behind it, such as a road for getting around and a hole for sleeping in.",
+      "ifNotYet": "Revisit k3-s03-l03. On a walk, look for things that somebody made or dug, and ask, 'Who did this? What did they need?'",
+      "standards": ["K-ESS2-2"],
+      "lessons": ["k3-s03-l03"]
+    },
+    {
+      "id": "k3-s03-check-08",
+      "prompt": "Say: 'Your cousin drops a wrapper on the ground at the park. What could you say or do? Why does it matter?'",
+      "lookFor": "Picks it up or asks the cousin to, kindly, with a reason, such as that an animal could eat it or that it makes the park dirty.",
+      "ifNotYet": "Revisit k3-s03-l04. Take a bag on a short walk, pick up five bits of clean litter together, and talk about where each could have ended up.",
+      "standards": ["K-ESS3-3"],
+      "lessons": ["k3-s03-l04"]
+    },
+    {
+      "id": "k3-s03-check-m1",
+      "prompt": "Say: 'Here's a new pet: a snail. We have a clear box to keep it in for one day. What should we put in the box? Why each thing?'",
+      "lookFor": "Something to eat, such as a leaf, some water or damp soil, air, and a place to hide, with the need for each.",
+      "ifNotYet": "Revisit k3-s03-l02 and k3-s03-l03. Plan a box for a different animal each day on paper, one need at a time.",
+      "standards": ["K-LS1-1", "K-ESS3-1"],
+      "lessons": ["k3-s03-l02", "k3-s03-l03"]
+    },
+    {
+      "id": "k3-s03-check-m2",
+      "prompt": "Say: 'People want to build a playground where there are trees and birds' nests. How would that change the place? What could they do to be kind to the birds?'",
+      "lookFor": "Says that trees, nests or food could be lost, and gives one way to help, such as keeping some trees or building in the open part.",
+      "ifNotYet": "Revisit k3-s03-l03 and k3-s03-l04. Look at one thing people built near you. Ask, 'What was here before? Who lived here? What would help them now?'",
+      "standards": ["K-ESS2-2", "K-ESS3-3"],
+      "lessons": ["k3-s03-l03", "k3-s03-l04"]
+    }
+  ]
+}

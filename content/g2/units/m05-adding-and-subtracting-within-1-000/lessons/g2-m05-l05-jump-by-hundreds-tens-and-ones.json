@@ -1,0 +1,191 @@
+{
+  "id": "g2-m05-l05",
+  "order": 5,
+  "title": "Jump by hundreds, tens and ones",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.NBT.B.7", "2.NBT.B.8"],
+  "objective": "Your child adds and subtracts on an open number line by jumping in hundreds, then tens, then ones, saying each landing number in their head. They also subtract by counting up from the smaller number, such as 298 to 300 to 700 to 703 for 703 - 298, and learn to choose the way that fits the numbers.",
+  "objectiveChild": "I can add and take away by jumping hundreds, tens and ones on a number line.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "Masking tape or sheets of paper for a road on the floor",
+    "Two toy cars",
+    "Sticky notes",
+    "Two dice",
+    "Index cards with three-digit numbers",
+    "The paper place-value pieces",
+    "A pencil and paper"
+  ],
+  "vocabulary": [
+    {
+      "word": "open number line",
+      "meaning": "A line you draw yourself with only the numbers you need, and jumps between them."
+    },
+    {
+      "word": "jump",
+      "meaning": "One step along the number line, such as a jump of 100 or a jump of 10."
+    },
+    {
+      "word": "count up",
+      "meaning": "To find the difference by starting at the smaller number and jumping to the bigger one."
+    }
+  ],
+  "prerequisites": ["g2-m05-l04", "g2-m05-l01"],
+  "checks": [
+    {
+      "id": "g2-m05-l05-c1",
+      "prompt": "Draw an open number line. Say: 'Show me 356 + 230 with jumps. Say each number you land on.'",
+      "lookFor": "Two jumps of 100 (456, 556) and three jumps of 10 (566, 576, 586), or one jump of 30, landing on 586.",
+      "ifNotYet": "Play Toy Car Road Race (in this lesson's hands-on activities) for a week, jumping by hundreds only, then hundreds and tens.",
+      "standards": ["2.NBT.B.7", "2.NBT.B.8"],
+      "milestone": "All checks right on one day, without pieces."
+    },
+    {
+      "id": "g2-m05-l05-c2",
+      "prompt": "Say: 'Find 703 - 298 by counting up on a number line.'",
+      "lookFor": "A jump of 2 from 298 to 300, a jump of 400 from 300 to 700 and a jump of 3 from 700 to 703, then 2 + 400 + 3 = 405.",
+      "ifNotYet": "Count up from a number just below a hundred to a number just above one each day for a week, such as 198 to 203 and 497 to 602.",
+      "standards": ["2.NBT.B.7"],
+      "milestone": "All checks right on one day, without pieces."
+    },
+    {
+      "id": "g2-m05-l05-c3",
+      "prompt": "Say: 'Start at 523. Jump back 1 hundred, then 4 tens. Where do you land?'",
+      "lookFor": "423, then 413, 403, 393, 383. Your child crosses below 400 without stopping at a made-up number.",
+      "ifNotYet": "Count back by tens across a hundred each day for a week (412, 402, 392), building it with pieces when unsure.",
+      "standards": ["2.NBT.B.8"],
+      "milestone": "All checks right on one day, without pieces."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m05-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Jump by hundreds, tens and ones",
+        "instructions_parent": "In each work space your child draws an open number line, makes jumps of hundreds, tens and ones, and writes the answer in the blank. For 8 and 9 they count up from the smaller number.",
+        "items": [
+          {"type": "problem", "text": "245 + 300 = ___", "answer": "none", "work": 0.75},
+          {"type": "problem", "text": "A jar has 418 buttons. Aiko pours in 50 more. How many buttons? 418 + 50 = ___", "answer": "none", "work": 0.75},
+          {"type": "problem", "text": "356 + 230 = ___", "answer": "none", "work": 0.75},
+          {"type": "problem", "text": "Malik read 467 pages last month and 125 this month. How many pages? 467 + 125 = ___", "answer": "none", "work": 0.75},
+          {"type": "problem", "text": "680 - 200 = ___", "answer": "none", "work": 0.75},
+          {"type": "problem", "text": "523 - 140 = ___", "answer": "none", "work": 0.75},
+          {"type": "problem", "text": "A flight is 815 miles. 260 are done. How far is left? 815 - 260 = ___", "answer": "none", "work": 0.75},
+          {"type": "problem", "text": "703 - 298 = ___ (count up)", "answer": "none", "work": 0.75},
+          {"type": "problem", "text": "Sofía needs 602 points to win. She has 395. How many more? 602 - 395 = ___ (count up)", "answer": "none", "work": 0.75},
+          {"type": "problem", "text": "801 - 799 = ___. Would you jump back or count up? Why?", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "To add 230 to 356, jump 2 hundreds, then 3 tens. 456, 556, 566, 576, 586.",
+        "show": {"text": "356 + 230: 456, 556, 566, 576, 586"}
+      },
+      {
+        "type": "number-line",
+        "say": "Jump by hundreds from 245. Which numbers are missing?",
+        "from": 245,
+        "to": 745,
+        "step": 100,
+        "missing": [445, 645],
+        "options": [445, 455, 645, 654],
+        "hints": [
+          "Each jump adds 100. Only the hundreds digit changes.",
+          "The tens and ones stay 4 and 5 in every number. Which hundreds are not shown?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Count by tens from 672. Which numbers are missing?",
+        "from": 672,
+        "to": 732,
+        "step": 10,
+        "missing": [692, 712],
+        "options": [612, 692, 712, 721],
+        "hints": [
+          "Each jump adds 1 ten. The ones digit stays 2 the whole way.",
+          "Look at 702 on the line. What is 10 less than it? What is 10 more?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 356 plus 230?",
+        "a": 356,
+        "b": 230,
+        "op": "+",
+        "options": [576, 586, 596],
+        "answer": 586,
+        "hints": [
+          "Jump 2 hundreds from 356. Where do you land?",
+          "Now jump 3 tens from there, one ten at a time."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 523 take away 140?",
+        "a": 523,
+        "b": 140,
+        "op": "-",
+        "options": [383, 423, 483],
+        "answer": 383,
+        "hints": [
+          "Jump back 1 hundred from 523. Where do you land?",
+          "Now jump back 4 tens, one at a time. Be careful when you cross below a hundred."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 703 take away 298? Try counting up from 298.",
+        "a": 703,
+        "b": 298,
+        "op": "-",
+        "options": [405, 415, 505],
+        "answer": 405,
+        "hints": [
+          "Count up from 298. How far is it to 300?",
+          "From 300 to 700 is how many hundreds? Then how far from 700 to 703? Add your jumps."
+        ],
+        "praise": "Counting up made a hard take-away easy."
+      },
+      {
+        "type": "equation",
+        "say": "What is 905 take away 10?",
+        "a": 905,
+        "b": 10,
+        "op": "-",
+        "options": [805, 895, 904],
+        "answer": 895,
+        "hints": [
+          "905 has 0 tens. Break 1 hundred into 10 tens.",
+          "Now take away 1 ten. How many hundreds and tens are left?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "470 plus what makes 570?",
+        "a": 470,
+        "b": 100,
+        "op": "+",
+        "unknown": "b",
+        "options": [10, 100, 1000],
+        "answer": 100,
+        "hints": [
+          "Compare 470 and 570. Which digit changed?",
+          "The tens and ones stayed the same. Only the hundreds digit went up, by 1. What jump does that?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You jumped by hundreds, tens and ones to add and take away.",
+        "offscreen": "Draw an open number line and show how far it is from 395 to 602 by counting up."
+      }
+    ]
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "id": "g3-w02-l02",
+  "order": 2,
+  "title": "Bringing characters to life: dialogue, actions, thoughts and feelings",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.3.3.b"],
+  "objective": "Your child uses dialogue and descriptions of actions, thoughts and feelings to develop the events of a story and to show how characters respond to what happens, instead of only telling the reader. Your child drafts the unit story from the lesson 1 plan, slowing down at the most exciting part to show it.",
+  "objectiveChild": "I can use dialogue, actions, thoughts and feelings to show how my characters respond to what happens.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The two versions of The Bird on the Porch in this lesson, copied or printed in large type",
+    "Your child's story mountain plan from lesson 1",
+    "12 index cards",
+    "A marker",
+    "4 colored pencils",
+    "Lined paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "dialogue", "meaning": "The words characters say out loud to each other, written inside quotation marks."},
+    {"word": "respond", "meaning": "To react to something that happens: what a character says, does, thinks or feels because of it."},
+    {"word": "describe", "meaning": "To use words that help the reader see, hear and feel what is happening."},
+    {"word": "show, don't tell", "meaning": "Instead of writing 'Eli was excited', write what Eli said and did so the reader can tell he was excited."},
+    {"word": "quotation marks", "meaning": "The marks that go before and after the exact words a character says."}
+  ],
+  "prerequisites": ["g3-w02-l01"],
+  "checks": [
+    {
+      "id": "g3-w02-l02-c1",
+      "prompt": "Read aloud: 'Sam was nervous about the spelling bee. He spelled his word right. He was proud.' Say: 'Rewrite this so the reader can see how Sam responds. Use dialogue, an action, a thought and a feeling.'",
+      "lookFor": "The same events, now shown: at least one line of dialogue in quotation marks, an action (Sam's hands shake, he grips the microphone), a thought (Please let it be a word I know, Sam thought) and a feeling shown through the body or named in a fresh way (his face felt hot, a grin spread across his face).",
+      "ifNotYet": "Take one sentence at a time and ask the four questions: 'What did Sam say? What did he do? What did he think? How did his body feel?' Write each answer on a sticky note, then put them in the story together.",
+      "standards": ["W.3.3.b"],
+      "milestone": "Turns telling sentences into a scene with dialogue, an action, a thought and a feeling, without help."
+    },
+    {
+      "id": "g3-w02-l02-c2",
+      "prompt": "Your child drafts the unit story from the lesson 1 plan. Say: 'At the most exciting part, slow down. Show how your characters respond with dialogue, actions, thoughts and feelings.'",
+      "lookFor": "A draft that follows the plan, with at least two lines of dialogue in quotation marks, actions, at least one thought and one feeling, all clustered around the most exciting part, so the reader can tell how the characters respond.",
+      "ifNotYet": "Act out the most exciting part together and say 'Freeze!' in the middle. Ask what each character is saying, doing, thinking and feeling, and write those answers into the draft.",
+      "standards": ["W.3.3.b"],
+      "milestone": "Writes a draft in which the characters' responses are shown with all four tools."
+    },
+    {
+      "id": "g3-w02-l02-c3",
+      "prompt": "Ask: 'In The Bird on the Porch, how do Maya and Eli respond differently to the bird? Show me the words that tell you.'",
+      "lookFor": "Eli is excited and wants to hold and keep the bird ('Can I hold it? Can we keep it?', reaches out both hands); Maya is careful and worried ('Wait!', grabs his sleeve, her stomach twists, What if it's hurt?). Your child points to dialogue, actions, thoughts and feelings for each.",
+      "ifNotYet": "Make two columns, Eli and Maya. Read the story again and stop at each line of dialogue or action to ask 'Whose is this? What does it show about how they feel?'",
+      "standards": ["W.3.3.b"],
+      "milestone": "Explains how two characters respond differently, with words from the story as proof."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-w02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Bringing characters to life: dialogue, actions, thoughts and feelings",
+        "instructions_parent": "Read each item aloud if that helps. Your child circles the answers for 1 to 3 and writes the rest on the lines. Item 8 is their unit story draft, which they finish on their own paper.",
+        "items": [
+          {"type": "choice", "text": "Dialogue, action, thought or feeling? \"Jamal kicked a pebble all the way home from the bus stop.\"", "choices": ["dialogue", "action", "thought", "feeling"]},
+          {"type": "choice", "text": "Dialogue, action, thought or feeling? \"'I'll race you to the swings!' Mei shouted.\"", "choices": ["dialogue", "action", "thought", "feeling"]},
+          {"type": "choice", "text": "Dialogue, action, thought or feeling? \"I hope nobody saw me trip, Nora thought.\"", "choices": ["dialogue", "action", "thought", "feeling"]},
+          {"type": "problem", "text": "Show this feeling without naming it, in one sentence: \"Rafael was tired after his first day of soccer camp.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Add quotation marks to this sentence: Look at that rainbow! said Grandpa.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Two friends find a twenty-dollar bill on the sidewalk. Write one line of dialogue for each friend that shows they respond differently.", "answer": "lines", "lines": 2},
+          {"type": "write", "text": "Turn this into showing, using at least three of the four tools: \"Ingrid was nervous about her first swim race. She won. She was happy.\"", "lines": 5},
+          {"type": "oral", "text": "Finish your unit story draft. Make sure the most exciting part has dialogue, actions, a thought and a feeling."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read both versions of The Bird on the Porch together before this game. Your child tells dialogue from actions, finds thoughts and feelings that are shown, picks correctly written dialogue and turns telling into showing.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Writers show how characters respond with four tools: dialogue, actions, thoughts and feelings.",
+        "show": {"text": "Dialogue   Actions   Thoughts   Feelings"}
+      },
+      {
+        "type": "sort",
+        "say": "Sort the sentences. Does each one show what a character says, or what a character does?",
+        "bins": [{"text": "Says (dialogue)"}, {"text": "Does (action)"}],
+        "items": [
+          {"text": "\"Can I hold it?\" asked Eli.", "bin": 0},
+          {"text": "Eli reached out both hands.", "bin": 1},
+          {"text": "\"Wait!\" Maya said.", "bin": 0},
+          {"text": "Maya grabbed his sleeve.", "bin": 1}
+        ],
+        "hints": [
+          "Dialogue has quotation marks around the words someone says out loud.",
+          "Look for the quotation marks. No quotation marks means it is an action."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence shows a feeling instead of just naming it?",
+        "options": [
+          {"text": "Maya was worried."},
+          {"text": "Maya's stomach twisted into a knot."},
+          {"text": "Maya saw a bird."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Showing a feeling tells what happens in the body. Which sentence tells about Maya's body?",
+          "Which one lets you feel the worry without the word worried?"
+        ],
+        "praise": "Yes! A twisting stomach shows the worry without naming it."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence tells a character's thought?",
+        "options": [
+          {"text": "The bird let out a thin peep."},
+          {"text": "Grandma dried her hands on a towel."},
+          {"text": "What if it's hurt? Maya thought."}
+        ],
+        "answer": 2,
+        "hints": [
+          "A thought is what a character says inside their head. Which sentence shows that?",
+          "Look for the word thought."
+        ],
+        "praise": "Right. It lets the reader inside Maya's head."
+      },
+      {
+        "type": "choose",
+        "say": "Maya and Eli respond to the bird in different ways. Which sentence shows how Eli responds?",
+        "options": [
+          {"text": "Maya held her breath."},
+          {"text": "\"Can we keep it? I'll name it Pickles!\" Eli said, reaching out both hands."},
+          {"text": "The bird blinked its shiny black eyes."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Which sentence is about Eli?",
+          "What Eli says and does shows how excited he is. Which choice has both?"
+        ],
+        "praise": "Yes. Eli's words and his reaching hands show he is excited and wants the bird."
+      },
+      {
+        "type": "choose",
+        "say": "Which line of dialogue is written correctly?",
+        "options": [
+          {"text": "\"Come here,\" Maya whispered."},
+          {"text": "Come here, \"Maya whispered.\""},
+          {"text": "\"Come here, Maya whispered."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Quotation marks go only around the words Maya says out loud. What does she say?",
+          "Find the choice where Come here is inside the marks and Maya whispered is outside."
+        ],
+        "praise": "Right. The quotation marks hug just the words Maya says."
+      },
+      {
+        "type": "choose",
+        "say": "Telling: Theo was scared of the dark hallway. Which revision shows it best?",
+        "options": [
+          {"text": "Theo was very, very scared."},
+          {"text": "The hallway was dark."},
+          {"text": "Theo pressed his back against the wall. \"Is anybody there?\" he whispered, and his knees shook."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Showing uses what a character says and does. Which choice has dialogue and an action?",
+          "Which one lets you see Theo being scared without the word scared?"
+        ],
+        "praise": "Yes! Dialogue, an action and shaking knees show Theo's fear."
+      },
+      {
+        "type": "done",
+        "say": "You brought your characters to life!",
+        "offscreen": "Watch someone at home for one minute. Write one sentence that shows how they feel without naming the feeling."
+      }
+    ]
+  }
+}

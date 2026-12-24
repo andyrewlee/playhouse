@@ -1,0 +1,110 @@
+{
+  "id": "g2-h02",
+  "number": 71,
+  "title": "First peoples of North America",
+  "theme": "How did people live here first? Meet the Hopi, Makah, Lakota, Haudenosaunee, Taos Pueblo and Klallam by name, see how each home and meal fits its place, learn from objects and spoken stories, and follow a river into the present day.",
+  "lessons": ["g2-h02-l01", "g2-h02-l02", "g2-h02-l03", "g2-h02-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g2-h02-check-01",
+      "prompt": "Say: 'How does the dry weather change the way Hopi farmers plant?'",
+      "lookFor": "They plant deep, because the ground is damp only far down.",
+      "ifNotYet": "Revisit g2-h02-l01. Dig in the jar of sand again and find where the damp part begins.",
+      "standards": ["D2.Geo.4.K-2"],
+      "lessons": ["g2-h02-l01"]
+    },
+    {
+      "id": "g2-h02-check-02",
+      "prompt": "Say: 'How did Hopi and Makah families each get food from their place? How was that different?'",
+      "lookFor": "Hopi families grew corn in dry land. Makah families fished and hunted at sea.",
+      "ifNotYet": "Revisit g2-h02-l01. Add one drawing a day to each side of the folded page, then compare the sides.",
+      "standards": ["D2.Geo.8.K-2"],
+      "lessons": ["g2-h02-l01"]
+    },
+    {
+      "id": "g2-h02-check-03",
+      "prompt": "Say: 'Name three kinds of things that can tell us about long ago.'",
+      "lookFor": "Any three of objects, pictures, writing and spoken stories.",
+      "ifNotYet": "Revisit g2-h02-l03. Sort the four family things again and find one more of each kind at home.",
+      "standards": ["D2.His.9.K-2"],
+      "lessons": ["g2-h02-l03"]
+    },
+    {
+      "id": "g2-h02-check-04",
+      "prompt": "Hold up an odd old object. Say: 'Ask me three questions that would help us learn about the people who used this.'",
+      "lookFor": "Three real questions about who, how, why or when.",
+      "ifNotYet": "Revisit g2-h02-l03. Pull one thing from a drawer each day and take turns asking about it.",
+      "standards": ["D2.His.12.K-2"],
+      "lessons": ["g2-h02-l03"]
+    },
+    {
+      "id": "g2-h02-check-05",
+      "prompt": "Say: 'Tell me about Taos Pueblo: the land, and the homes.'",
+      "lookFor": "The land is dry and sunny. The homes are thick adobe, stacked up like steps.",
+      "ifNotYet": "Revisit g2-h02-l02. Read the third door of the passage again and draw it together.",
+      "standards": ["D2.Geo.6.K-2"],
+      "lessons": ["g2-h02-l02"]
+    },
+    {
+      "id": "g2-h02-check-06",
+      "prompt": "Say: 'How did a Haudenosaunee village change the forest around it?'",
+      "lookFor": "People cut trees for fields, homes and fires.",
+      "ifNotYet": "Revisit g2-h02-l02. Make a forest of blocks and take away what a village would use.",
+      "standards": ["D2.Geo.5.K-2"],
+      "lessons": ["g2-h02-l02"]
+    },
+    {
+      "id": "g2-h02-check-07",
+      "prompt": "Say: 'How did the Elwha River change when the dam was built, and when it was taken down?'",
+      "lookFor": "Salmon were blocked and land was flooded. Then the river ran free and the salmon came back.",
+      "ifNotYet": "Revisit g2-h02-l04. Run the tray river again with and without its dam.",
+      "standards": ["D2.Geo.10.K-2"],
+      "lessons": ["g2-h02-l04"]
+    },
+    {
+      "id": "g2-h02-check-08",
+      "prompt": "Say: 'How did many townspeople see the dam in 1913? How do many people see it now?'",
+      "lookFor": "Then, as light and progress. Now, as something that hurt the salmon and the Klallam.",
+      "ifNotYet": "Revisit g2-h02-l04. Fill in the two speech clouds again, one a day.",
+      "standards": ["D2.His.4.K-2"],
+      "lessons": ["g2-h02-l04"]
+    },
+    {
+      "id": "g2-h02-check-m1",
+      "prompt": "Say: 'Lakota families lived on windy grassland where the buffalo moved around. What was their home like, and why?'",
+      "lookFor": "A tipi. It could be moved with the herd, and its shape stood up to the wind.",
+      "ifNotYet": "Revisit g2-h02-l01 and g2-h02-l02. Build Bear's moving home once more and say what each part is for.",
+      "standards": ["D2.Geo.4.K-2", "D2.Geo.6.K-2"],
+      "lessons": ["g2-h02-l01", "g2-h02-l02"]
+    },
+    {
+      "id": "g2-h02-check-m2",
+      "prompt": "Say: 'Someone finds an old fishing net in mud, and an elder nearby knows a story about it. What are the two kinds of sources? What would you ask about each?'",
+      "lookFor": "An object and a spoken story, with one good question about each.",
+      "ifNotYet": "Revisit g2-h02-l03. Pair a family object with someone's story of it and ask one question of each.",
+      "standards": ["D2.His.9.K-2", "D2.His.12.K-2"],
+      "lessons": ["g2-h02-l03"]
+    },
+    {
+      "id": "g2-h02-check-m3",
+      "prompt": "Say: 'A forest is cleared for a field. Later everybody moves away. How does the place look at first, then, and long after?'",
+      "lookFor": "Trees, then a field, then the forest slowly grows back.",
+      "ifNotYet": "Revisit g2-h02-l02 and g2-h02-l04. Draw one place at three times and say who or what changed it.",
+      "standards": ["D2.Geo.5.K-2", "D2.Geo.10.K-2"],
+      "lessons": ["g2-h02-l02", "g2-h02-l04"]
+    },
+    {
+      "id": "g2-h02-check-m4",
+      "prompt": "Say: 'Klallam families needed the river in 1913, and so did the town. What did each use it for? Did both see it the same way?'",
+      "lookFor": "The Klallam for salmon, the town for electricity. No: one lost what the other gained.",
+      "ifNotYet": "Revisit g2-h02-l01 and g2-h02-l04. For each group ask 'What do they need from this place?', then 'What did they lose or gain?'",
+      "standards": ["D2.Geo.8.K-2", "D2.His.4.K-2"],
+      "lessons": ["g2-h02-l01", "g2-h02-l04"]
+    }
+  ]
+}

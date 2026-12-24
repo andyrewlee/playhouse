@@ -1,0 +1,135 @@
+{
+  "id": "g4-l01-l04",
+  "order": 4,
+  "title": "Adjective order and prepositional phrases",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.4.1.d", "L.4.1.e"],
+  "objective": "Your child puts two or more adjectives before a noun in the usual English order: how many, opinion, size, age, shape, color, where it is from, what it is made of, and what it is for (a small red bag, not a red small bag). Your child forms prepositional phrases, a preposition plus a noun and the words that go with it (under the old bridge), and uses them to tell where, when, how or which one.",
+  "objectiveChild": "I can put describing words in the usual order and add phrases like under the bridge or after lunch to give more detail.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "5 look-alike mugs, socks or spoons",
+    "A bowl",
+    "A book",
+    "A napkin",
+    "A strip of paper",
+    "52 index cards",
+    "Markers in two colors",
+    "A pencil",
+    "Lined paper",
+    "A small toy",
+    "A shoebox"
+  ],
+  "vocabulary": [
+    {"word": "adjective", "meaning": "A word that describes a noun: big, red, wooden, two."},
+    {"word": "adjective order", "meaning": "The usual order English speakers put describing words in: how many, opinion, size, age, shape, color, origin, material, purpose."},
+    {"word": "preposition", "meaning": "A word that shows how a noun is connected to the rest of the sentence, often by place or time: under, after, with, across, during."},
+    {"word": "prepositional phrase", "meaning": "A preposition plus the noun that follows it and any words that describe the noun: under the old bridge."},
+    {"word": "object of the preposition", "meaning": "The noun or pronoun at the end of a prepositional phrase: bridge in under the old bridge."}
+  ],
+  "prerequisites": ["g4-l01-l03", "g3-l01-l01"],
+  "checks": [
+    {
+      "id": "g4-l01-l04-c1",
+      "prompt": "Say: 'Put each set in the usual order: red, small, a, bag. And: wooden, old, an, chair. And: three, puppies, fluffy, little.'",
+      "lookFor": "a small red bag; an old wooden chair; three fluffy little puppies.",
+      "ifNotYet": "Play Adjective train for a few days, saying the order (how many, opinion, size, age, shape, color, origin, material, purpose) before building each train.",
+      "standards": ["L.4.1.d"],
+      "milestone": "Secure: all three in the usual order."
+    },
+    {
+      "id": "g4-l01-l04-c2",
+      "prompt": "Write: 'After lunch, the cat slept on the windowsill in the sunny kitchen.' Ask: 'Find each prepositional phrase. Which one tells when, and which tell where?'",
+      "lookFor": "after lunch (when); on the windowsill (where); in the sunny kitchen (where).",
+      "ifNotYet": "Play Toy in the box for a few days, saying a full prepositional phrase each time the toy moves.",
+      "standards": ["L.4.1.e"],
+      "milestone": "Secure: all three phrases found and the when phrase named."
+    },
+    {
+      "id": "g4-l01-l04-c3",
+      "prompt": "Say: 'Make this sentence better with two adjectives in the right order and one prepositional phrase: The dog ran.'",
+      "lookFor": "A sentence such as The big brown dog ran across the muddy field. Adjectives in the usual order and a phrase with a preposition and a noun.",
+      "ifNotYet": "For a few days, take one plain sentence from a book and add two adjectives and one prepositional phrase together, checking the order aloud.",
+      "standards": ["L.4.1.d", "L.4.1.e"],
+      "milestone": "Secure: adjectives in order and a complete prepositional phrase."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-l01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Adjective order and prepositional phrases",
+        "instructions_parent": "Read the directions aloud if it helps. Your child writes each answer on the line, underlines right on the page for 6 and 7, and circles the answer for 8.",
+        "items": [
+          {"type": "problem", "text": "Put in order: a, blue, big, kite", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Put in order: new, a, red, bicycle", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Put in order: three, cookies, delicious, round", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Put in order: an, Italian, old, painting", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fix the order: Kenji found a plastic green small bucket at the beach.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Underline the prepositional phrase: Lucia's keys are under the couch.", "answer": "none"},
+          {"type": "problem", "text": "Underline both phrases: Before breakfast, Zara walked along the river.", "answer": "none"},
+          {"type": "choice", "text": "Which phrase tells when?", "choices": ["during the play", "inside the tent"]},
+          {"type": "problem", "text": "Add a phrase that tells where: The squirrel buried an acorn ___.", "answer": "none"},
+          {"type": "problem", "text": "Write one sentence about an animal with two adjectives in order and one prepositional phrase.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Describing words go in a usual order: how many, opinion, size, age, shape, color, origin, material, purpose. A prepositional phrase tells where, when or how.", "show": {"text": "Two friendly little dogs napped under the old wooden porch."}},
+      {
+        "type": "choose",
+        "say": "Which one sounds right?",
+        "options": [{"text": "a small red bag"}, {"text": "a red small bag"}],
+        "answer": 0,
+        "hints": ["Read both aloud. Which one sounds like how people talk?", "Which comes first in the usual order, size or color?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one sounds right?",
+        "options": [{"text": "a wooden old chair"}, {"text": "an old wooden chair"}, {"text": "a chair old wooden"}],
+        "answer": 1,
+        "hints": ["Do the describing words come before or after the noun?", "Which comes first in the usual order, age or material?"]
+      },
+      {
+        "type": "order",
+        "say": "Put the words in the usual order.",
+        "items": [{"text": "two"}, {"text": "funny"}, {"text": "little"}, {"text": "brown"}, {"text": "puppies"}],
+        "hints": ["Which word tells how many? It goes first, and the noun goes last.", "After the number comes an opinion word, then size, then color. Which is the opinion word?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which words are the prepositional phrase? The cat slept under the warm blanket.",
+        "options": [{"text": "The cat slept"}, {"text": "warm"}, {"text": "under the warm blanket"}],
+        "answer": 2,
+        "hints": ["Find the word that shows where the cat slept. What is it?", "A prepositional phrase starts with a preposition and ends with a noun. Which choice does that?"]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the words: preposition or not a preposition?",
+        "bins": [{"text": "Preposition"}, {"text": "Not a preposition"}],
+        "items": [{"text": "under", "bin": 0}, {"text": "quickly", "bin": 1}, {"text": "during", "bin": 0}, {"text": "happy", "bin": 1}, {"text": "across", "bin": 0}, {"text": "jumped", "bin": 1}, {"text": "without", "bin": 0}],
+        "hints": ["Try putting each word before the box: under the box, quickly the box. Which ones make a phrase?", "Prepositions show place, time or how. Which words describe or show an action instead?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which prepositional phrase tells when?",
+        "options": [{"text": "behind the shed"}, {"text": "with a smile"}, {"text": "after the storm"}],
+        "answer": 2,
+        "hints": ["Which phrase could answer the question: When did it happen?", "Behind the shed tells where. With a smile tells how. What is left?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which phrase finishes the sentence by telling where? Grandpa hid the present ___.",
+        "options": [{"text": "yesterday"}, {"text": "in the hall closet"}, {"text": "very carefully"}],
+        "answer": 1,
+        "hints": ["Which choice names a place?", "Which choice starts with a preposition and ends with a noun?"]
+      },
+      {"type": "done", "say": "You lined up describing words and added phrases that tell where and when. Your sentences paint a clear picture.", "offscreen": "Describe one thing in your room with two adjectives in the usual order and a phrase that tells where it is."}
+    ]
+  }
+}

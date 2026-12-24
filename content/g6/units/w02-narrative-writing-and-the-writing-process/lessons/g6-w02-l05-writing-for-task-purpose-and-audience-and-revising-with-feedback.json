@@ -1,0 +1,173 @@
+{
+  "id": "g6-w02-l05",
+  "order": 5,
+  "title": "Writing for task, purpose and audience, and revising with feedback",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.6.4", "W.6.5"],
+  "objective": "Your child names the task, audience and purpose of a piece of writing and shapes its development, organization and style to fit, choosing a more formal or less formal style on purpose. With feedback from you or a writing partner, your child strengthens the unit story by revising (adding, removing, moving and substituting), rewriting a scene with a new approach and editing for conventions one pass at a time.",
+  "objectiveChild": "I can make my writing fit its task, purpose and audience, and I can strengthen it with feedback by revising, rewriting, trying a new approach and editing.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Four pieces of household writing, such as a bill, a card, a text message and a recipe",
+    "The unit story draft from the writing folder",
+    "Sticky notes in three colors for Praise, Question and Polish",
+    "Two index cards for a TAP card and an editing checklist",
+    "Two colored pencils in different colors",
+    "A ruler for editing line by line",
+    "A jar and slips of paper for a writing job jar",
+    "Lined paper",
+    "A pencil",
+    "A writing partner: a brother or sister, a cousin, a friend or you"
+  ],
+  "vocabulary": [
+    {"word": "task", "meaning": "The kind of writing you are doing, such as a story, a letter, a report or instructions."},
+    {"word": "audience", "meaning": "The person or people who will read your writing."},
+    {"word": "purpose", "meaning": "Why you are writing: to entertain, to inform, to persuade, to thank, to explain."},
+    {"word": "style", "meaning": "How the writing sounds: formal (careful, complete sentences, no slang) or informal (relaxed, like talking to a friend)."},
+    {"word": "revise", "meaning": "To change the content and shape of writing to make it stronger: add, remove, move or substitute words, sentences or whole parts."},
+    {"word": "edit", "meaning": "To fix the conventions: capitals, usage, punctuation and spelling."}
+  ],
+  "prerequisites": ["g6-w02-l04"],
+  "checks": [
+    {
+      "id": "g6-w02-l05-c1",
+      "prompt": "Say: 'Your class goldfish got loose from its tank during a cleaning and you rescued it from the floor. Write about it two ways: a short, formal note to the principal explaining what happened and what the class will do differently, and the opening of a funny story about it for a friend your age. Before each, tell me the task, audience, purpose and style.'",
+      "lookFor": "Note: task a note or report, audience the principal, purpose to inform and reassure, formal style; facts in order, complete sentences, no slang, a plan. Story: task a narrative, audience a friend, purpose to entertain, informal style; a hook, dialogue or humor, vivid details. The two differ in development, organization and style.",
+      "ifNotYet": "Fill in a TAP card for each piece first, with a fourth line for style. Read two sample first sentences aloud, one formal and one informal, and ask 'Which one sounds like it's for the principal? How can you tell?'",
+      "standards": ["W.6.4"],
+      "milestone": "Names the task, audience, purpose and style and shapes two pieces to fit them, with only the guidance the standard expects."
+    },
+    {
+      "id": "g6-w02-l05-c2",
+      "prompt": "Your child reads the unit story to you or a writing partner, who gives a praise, a question and a polish on sticky notes. Say: 'Choose at least two changes to make because of the feedback. Then rewrite one scene with a new approach, such as a different starting point, a different narrator or more dialogue. Tell me which version you'll keep and why.'",
+      "lookFor": "At least two revisions in one color that respond to the question and the polish, using add, remove, move or substitute; one scene rewritten in a genuinely different way; and a choice with a reason about the reader.",
+      "ifNotYet": "Take one sticky note at a time. Ask 'What would you add, remove, move or substitute to answer this?' For the new approach, offer two choices: 'Start the scene later, or tell it with more dialogue?'",
+      "standards": ["W.6.5"],
+      "milestone": "Uses feedback to revise and tries a new approach, with only the guidance and support the standard expects."
+    },
+    {
+      "id": "g6-w02-l05-c3",
+      "prompt": "Write this on paper and hand it over: 'me and my friend found a wallet at riverside park on saturday. we didnt know who's it was. should we take it to the police asked ana. we walked to the station it was only two blocks.' Say: 'Edit this with the checklist, one pass at a time. There are at least eight mistakes.'",
+      "lookFor": "'My friend and I found a wallet at Riverside Park on Saturday. We didn't know whose it was. \"Should we take it to the police?\" asked Ana. We walked to the station. It was only two blocks.' Fixes: My friend and I; capitals on My, Riverside Park, Saturday, We, Should, We; didn't; whose; quotation marks and a question mark; the run-on split.",
+      "ifNotYet": "Do one pass at a time with the ruler under each line: first capitals, then usage (me and my friend, who's), then punctuation, then spelling. Tell your child how many mistakes each pass should find.",
+      "standards": ["W.6.5"],
+      "milestone": "Edits for capitals, usage, punctuation and spelling, one pass at a time."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-w02-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Writing for task, purpose and audience, and revising with feedback",
+        "instructions_parent": "Read each item aloud with your child; they circle or write the answers. For item 9, have the writing job jar ready, and for item 10, their unit story.",
+        "items": [
+          {"type": "problem", "text": "What do T, A and P stand for, and what fourth thing does a grade 6 writer decide?", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Formal or informal? \"Please let me know if you have any questions about the schedule.\"", "choices": ["formal", "informal"]},
+          {"type": "problem", "text": "Rewrite in a formal style for a teacher: \"hey so I can't come to the thing tmrw cuz of my dentist.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name the TAP and style for this job: \"A note for a neighbor's door telling them their package was delivered to your house by mistake.\"", "answer": "none", "visual": {"kind": "table", "rows": [["", "For this job"], ["Task", ""], ["Audience", ""], ["Purpose", ""], ["Style", ""]], "size": 14, "min_cell": 3.3}},
+          {"type": "problem", "text": "Your partner's polish note says \"Your ending happens too fast.\" Name one revision move (add, remove, move or substitute) and say exactly what you would do.", "answer": "lines", "lines": 2},
+          {"type": "choice", "text": "Revising or editing? \"Changing who tells your camping story from you to your little sister.\"", "choices": ["revising", "editing"]},
+          {"type": "choice", "text": "Revising or editing? \"Adding a comma after 'On our first day'.\"", "choices": ["revising", "editing"]},
+          {"type": "problem", "text": "Edit, one pass at a time: \"yesterday my dad and me bought a puppy. its name is pepper and its tail never stops wagging. can we keep her forever i asked.\"", "answer": "lines", "lines": 3},
+          {"type": "write", "text": "Pull a job from the writing job jar. Write the TAP and style, then write the first three or four sentences.", "lines": 5},
+          {"type": "write", "text": "Rewrite the opening of your unit story for a completely different audience (for example a five-year-old or a newspaper), and list three things you changed.", "lines": 6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Your child picks the opening that fits a formal audience, sorts formal and informal style, picks useful feedback, sorts revising from editing and picks a correct edit.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Before you write, name your TAP: task, audience and purpose. They decide how you develop, organize and style your writing. Then feedback helps you make it stronger.",
+        "show": {"text": "Task. Audience. Purpose. Then style: formal or informal?"}
+      },
+      {
+        "type": "choose",
+        "say": "You are writing to the manager of the community pool to explain why a lifeguard chair was knocked over during your swim team practice. Which opening fits that task, audience and purpose?",
+        "options": [
+          {"text": "OMG you will NOT believe what happened at the pool yesterday lol."},
+          {"text": "The water glittered like a million diamonds as the chair began to tip."},
+          {"text": "Dear Ms. Romero, I am writing to explain how the lifeguard chair was knocked over during swim team practice on Tuesday."}
+        ],
+        "answer": 2,
+        "hints": [
+          "The reader is a manager, and the purpose is to explain. Which opening sounds formal and gets to the point?",
+          "Which opening has a greeting and says exactly what the letter is about?"
+        ],
+        "praise": "Yes! It's formal, polite and clear, and it tells the manager right away what the letter is about."
+      },
+      {
+        "type": "sort",
+        "say": "Sort each sentence by its style: formal or informal.",
+        "bins": [{"text": "Formal"}, {"text": "Informal"}],
+        "items": [
+          {"text": "Thank you for allowing our class to visit the science museum.", "bin": 0},
+          {"text": "The experiment did not work because the temperature was too low.", "bin": 0},
+          {"text": "Dude, that museum was seriously awesome.", "bin": 1},
+          {"text": "So yeah, the experiment kind of flopped.", "bin": 1}
+        ],
+        "hints": [
+          "Formal writing uses careful, complete sentences and no slang. Informal sounds like talking with a friend.",
+          "Look for words like dude, so yeah and kind of. Those are informal."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Your writing partner reads your story. Which feedback will help you revise the most?",
+        "options": [
+          {"text": "Why did Marco open the door if he knew the dog was outside? I got confused there."},
+          {"text": "It's good. I liked it."},
+          {"text": "You should make it longer."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Helpful feedback is specific: it points to one place and says what happened for the reader.",
+          "Which feedback tells you exactly where the reader got confused?"
+        ],
+        "praise": "Right. A specific question shows you exactly where to revise and why."
+      },
+      {
+        "type": "sort",
+        "say": "Is it revising (changing what the writing says or how it's shaped) or editing (fixing conventions)?",
+        "bins": [{"text": "Revising"}, {"text": "Editing"}],
+        "items": [
+          {"text": "Add a scene where Leo finds the shoebox.", "bin": 0},
+          {"text": "Move the flashback closer to the moment Sam needs it.", "bin": 0},
+          {"text": "Cut a paragraph that doesn't connect to the problem.", "bin": 0},
+          {"text": "Capitalize the name of the park.", "bin": 1},
+          {"text": "Add a question mark at the end of the dialogue.", "bin": 1},
+          {"text": "Fix the spelling of necessary.", "bin": 1}
+        ],
+        "hints": [
+          "Revising changes the content or the order. Editing fixes capitals, usage, punctuation and spelling.",
+          "Ask: would this change what happens in the story, or only how it looks on the page?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is edited correctly?",
+        "options": [
+          {"text": "Me and my sister walked to the library on saturday."},
+          {"text": "My sister and I walked to the library on Saturday."},
+          {"text": "My sister and me walked to the library on Saturday."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Days of the week start with a capital letter. Which choices have that right?",
+          "Take away my sister and read the rest: 'Me walked' or 'I walked'?"
+        ],
+        "praise": "Yes. My sister and I is the subject, and Saturday needs a capital."
+      },
+      {
+        "type": "done",
+        "say": "You revised like a real author!",
+        "offscreen": "Ask someone at home to read one paragraph of your story and give you a praise, a question and a polish."
+      }
+    ]
+  }
+}

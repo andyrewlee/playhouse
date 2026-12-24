@@ -1,0 +1,154 @@
+{
+  "id": "g1-m03-l06",
+  "order": 6,
+  "title": "Compare numbers: greater than, less than, equal to",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["1.NBT.B.3", "MP6"],
+  "objective": "Your child compares two two-digit numbers by looking at the tens first, and at the ones only when the tens are the same. They record the result with the signs > (is greater than), = (is equal to) and < (is less than) and read the comparison aloud.",
+  "objectiveChild": "I can compare two numbers using tens and ones and write >, = or <.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The bundles of ten and loose sticks",
+    "Index cards",
+    "Three sign cards: one each for >, = and <",
+    "The tens and ones mat",
+    "Paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "greater than", "meaning": "More. 52 > 47 says 52 is greater than 47."},
+    {"word": "less than", "meaning": "Fewer. 29 < 92 says 29 is less than 92."},
+    {"word": "equal to", "meaning": "The same amount. 45 = 45 says 45 is equal to 45."}
+  ],
+  "prerequisites": ["g1-m03-l05", "g1-m03-l04"],
+  "checks": [
+    {
+      "id": "g1-m03-l06-c1",
+      "prompt": "Write 74 and 47. Say: 'Which number is greater? How do you know?'",
+      "lookFor": "74, because it has 7 tens and 47 has only 4 tens.",
+      "ifNotYet": "Build both numbers with bundles side by side and compare the bundles first, every day for a week. Then try with written numbers only.",
+      "standards": ["1.NBT.B.3"],
+      "milestone": "All checks right on one day, with a reason that names the tens or the ones."
+    },
+    {
+      "id": "g1-m03-l06-c2",
+      "prompt": "Write 36 ___ 39. Say: 'Which sign goes in the blank? Read it to me.'",
+      "lookFor": "<, read as '36 is less than 39', because the tens are the same and 6 ones is less than 9 ones.",
+      "ifNotYet": "Play Sign Flip (in this lesson's hands-on activities) with pairs that have the same tens for a week.",
+      "standards": ["1.NBT.B.3"],
+      "milestone": "All checks right on one day, with a reason that names the tens or the ones."
+    },
+    {
+      "id": "g1-m03-l06-c3",
+      "prompt": "Write 82 ___ 28 and 50 ___ 50. Say: 'Fill in the signs and read each one.'",
+      "lookFor": "82 > 28 and 50 = 50, read as 'is greater than' and 'is equal to'.",
+      "ifNotYet": "Read every comparison aloud from left to right for a week, pointing to each sign as you say its words.",
+      "standards": ["1.NBT.B.3"],
+      "milestone": "All checks right on one day, with a reason that names the tens or the ones."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-m03-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Compare numbers: greater than, less than, equal to",
+        "instructions_parent": "Your child writes >, = or < in each box and reads the sentence aloud (\"40 is greater than 20\"). For 9 they write both numbers and a sign; for 10, any number greater than 64 is right.",
+        "items": [
+          {"type": "equation", "expression": "40 ___ 20", "text": "Hiro jumped rope 40 times. Amara jumped 20 times."},
+          {"type": "equation", "expression": "35 ___ 53", "text": "Amara has 35 stickers. Hiro has 53 stickers."},
+          {"type": "equation", "expression": "61 ___ 61"},
+          {"type": "equation", "expression": "87 ___ 78"},
+          {"type": "equation", "expression": "42 ___ 47"},
+          {"type": "equation", "expression": "90 ___ 19"},
+          {"type": "equation", "expression": "66 ___ 68"},
+          {"type": "equation", "expression": "73 ___ 73"},
+          {"type": "equation", "expression": "___ ___ ___", "text": "Amara's team scored 58 points and Hiro's team scored 85. Which is greater? Write it with a sign."},
+          {"type": "equation", "expression": "___ > 64", "text": "Hiro needs more than 64 tickets to win the big prize. Write a number of tickets that works."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To compare, look at the tens first. 47 is less than 52.", "show": {"text": "47 < 52"}},
+      {
+        "type": "choose",
+        "say": "Which number is greater, 47 or 52?",
+        "options": [{"text": "47"}, {"text": "52"}],
+        "answer": 1,
+        "hints": [
+          "Look at the tens first. How many tens does 47 have? How many does 52 have?",
+          "More tens means a greater number. Which one has more tens?"
+        ],
+        "praise": "You looked at the tens first."
+      },
+      {
+        "type": "choose",
+        "say": "Which sign goes between 63 and 36?",
+        "options": [{"text": ">"}, {"text": "="}, {"text": "<"}],
+        "answer": 0,
+        "hints": [
+          "Compare the tens. 63 has 6 tens. How many tens does 36 have?",
+          "The open side of the sign faces the greater number. Which number is greater, the first or the second?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sign goes between 29 and 92?",
+        "options": [{"text": ">"}, {"text": "="}, {"text": "<"}],
+        "answer": 2,
+        "hints": [
+          "Compare the tens. How many tens does 29 have? How many does 92 have?",
+          "The first number has fewer tens. Which sign says the first number is less?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sign goes between 45 and 45?",
+        "options": [{"text": ">"}, {"text": "="}, {"text": "<"}],
+        "answer": 1,
+        "hints": [
+          "Look at the tens in both numbers. Then look at the ones. Is anything different?",
+          "When two numbers are the same amount, which sign do we use?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number is less, 71 or 17?",
+        "options": [{"text": "71"}, {"text": "17"}],
+        "answer": 1,
+        "hints": [
+          "Look at the tens first. Which number has only 1 ten?",
+          "Fewer tens means a smaller number. Which one has fewer tens?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sign goes between 58 and 54?",
+        "options": [{"text": ">"}, {"text": "="}, {"text": "<"}],
+        "answer": 0,
+        "hints": [
+          "Both numbers have 5 tens. When the tens are the same, what do you look at next?",
+          "Which has more ones, the first number or the second? The open side faces that one."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these numbers in order, smallest first.",
+        "items": [{"numeral": 19}, {"numeral": 38}, {"numeral": 64}, {"numeral": 83}],
+        "hints": [
+          "Look at the tens digit of each number. Which has the fewest tens?",
+          "Now find the one with the next fewest tens, and keep going."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You compared numbers like a mathematician.",
+        "offscreen": "Compare two prices, ages or page numbers today. Say which is greater and how you know, using tens and ones."
+      }
+    ]
+  }
+}

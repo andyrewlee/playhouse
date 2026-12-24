@@ -1,0 +1,355 @@
+{
+  "id": "k3-m08-l03",
+  "order": 3,
+  "title": "The hundred chart",
+  "strand": "math",
+  "domain": "Math",
+  "week": 26,
+  "standards": [
+    "K.CC.A.1"
+  ],
+  "objective": "Your child uses the hundred chart to count by ones across a row and by tens down a column, and they notice patterns: across a row the last digit goes up by one, down a column the first digit goes up by one and the last digit stays the same.",
+  "objectiveChild": "I can find numbers on the hundred chart and tell what comes next across a row and down a column.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Two copies of the hundred chart, one cut into its 10 rows",
+    "Missing-numbers hundred chart",
+    "An envelope",
+    "Two crayons",
+    "Two small toys as pawns",
+    "A die",
+    "A handful of dried beans",
+    "Paper and a pencil"
+  ],
+  "manipulatives": [
+    "k3-pr-hundred-chart"
+  ],
+  "vocabulary": [
+    {
+      "word": "row",
+      "meaning": "A line of numbers that goes across, like reading."
+    },
+    {
+      "word": "column",
+      "meaning": "A line of numbers that goes straight down, like a tower."
+    },
+    {
+      "word": "pattern",
+      "meaning": "Something that repeats or changes the same way each time."
+    }
+  ],
+  "checks": [
+    {
+      "id": "k3-m08-l03-c1",
+      "prompt": "Cover 37 on the chart. 'What number is hiding?'",
+      "lookFor": "37",
+      "ifNotYet": "Play Bunny Hops each day for a few days. Saying the numbers your child lands on is the practice your child needs.",
+      "standards": [
+        "K.CC.A.1"
+      ],
+      "milestone": "3 of 3 correct, or 2 of 3 with a quick self-correction."
+    },
+    {
+      "id": "k3-m08-l03-c2",
+      "prompt": "'Put your finger on 50. What comes next?'",
+      "lookFor": "51 (your child moves to the start of the next row)",
+      "ifNotYet": "Play Bunny Hops each day for a few days. Saying the numbers your child lands on is the practice your child needs.",
+      "standards": [
+        "K.CC.A.1"
+      ],
+      "milestone": "3 of 3 correct, or 2 of 3 with a quick self-correction."
+    },
+    {
+      "id": "k3-m08-l03-c3",
+      "prompt": "Point to the column 4, 14, 24, 34. 'What do you notice?'",
+      "lookFor": "They all end in 4 (or they go up by ten)",
+      "ifNotYet": "Play Bunny Hops each day for a few days. Saying the numbers your child lands on is the practice your child needs.",
+      "standards": [
+        "K.CC.A.1"
+      ],
+      "milestone": "3 of 3 correct, or 2 of 3 with a quick self-correction."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/k3-m08-l03.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Hundred Chart Detective",
+        "instructions_parent": "Read each line to your child. They can use the full hundred chart to help. For the rows, they count from the first number; for the column, they count by tens.",
+        "items": [
+          {
+            "type": "missing-number",
+            "sequence": [
+              31,
+              32,
+              null,
+              34,
+              35
+            ],
+            "prompt": "This is a row. Write the missing number."
+          },
+          {
+            "type": "missing-number",
+            "sequence": [
+              76,
+              77,
+              78,
+              null,
+              80
+            ],
+            "prompt": "This is a row. Write the missing number."
+          },
+          {
+            "type": "missing-number",
+            "sequence": [
+              5,
+              15,
+              null,
+              35,
+              45
+            ],
+            "prompt": "This is a column. Write the missing number."
+          },
+          {
+            "type": "missing-number",
+            "sequence": [
+              96,
+              97,
+              98,
+              99,
+              null
+            ],
+            "prompt": "The last row! Write the missing number."
+          },
+          {
+            "type": "free-text",
+            "text": "Grown-up: point to any number on the hundred chart. Your child says its name and the number after it. Do 3 numbers."
+          }
+        ]
+      }
+    ],
+    "manipulatives": [
+      "k3-pr-hundred-chart"
+    ]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "number-line",
+        "say": "Here is a row from the hundred chart. Which number is missing?",
+        "from": 41,
+        "to": 44,
+        "missing": [
+          43
+        ],
+        "options": [
+          42,
+          43,
+          44
+        ],
+        "hints": [
+          "Point to each number and count along out loud. What do you say in the gap?",
+          "What comes just after 42? Say 42, then the next number."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Here is a row from the hundred chart. Which number is missing?",
+        "from": 66,
+        "to": 69,
+        "missing": [
+          67
+        ],
+        "options": [
+          66,
+          67,
+          68
+        ],
+        "hints": [
+          "Point to each number and count along out loud. What do you say in the gap?",
+          "What comes just after 66? Say 66, then the next number."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Here is a row from the hundred chart. Which number is missing?",
+        "from": 87,
+        "to": 90,
+        "missing": [
+          90
+        ],
+        "options": [
+          89,
+          90,
+          91
+        ],
+        "hints": [
+          "Point to each number and count along out loud. What do you say in the gap?",
+          "What comes just after 89? Say 89, then the next number."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Here is a row from the hundred chart. Which number is missing?",
+        "from": 51,
+        "to": 54,
+        "missing": [
+          51
+        ],
+        "options": [
+          50,
+          51,
+          52
+        ],
+        "hints": [
+          "Read the numbers out loud. What number comes just before them?",
+          "Count up to 52. What did you say just before 52?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Hundred chart numbers go down by tens. What is missing?",
+        "from": 3,
+        "to": 33,
+        "missing": [
+          23
+        ],
+        "step": 10,
+        "options": [
+          22,
+          23,
+          24
+        ],
+        "hints": [
+          "Each number is ten more than the one before. Read them out loud. What goes in the gap?",
+          "What is ten more than 13? Picture one more bundle of ten."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Hundred chart numbers go down by tens. What is missing?",
+        "from": 15,
+        "to": 45,
+        "missing": [
+          45
+        ],
+        "step": 10,
+        "options": [
+          45,
+          46,
+          55
+        ],
+        "hints": [
+          "Each number is ten more than the one before. Read them out loud. What goes in the gap?",
+          "What is ten more than 35? Picture one more bundle of ten."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Hundred chart numbers go down by tens. What is missing?",
+        "from": 40,
+        "to": 70,
+        "missing": [
+          50
+        ],
+        "step": 10,
+        "options": [
+          49,
+          50,
+          51
+        ],
+        "hints": [
+          "Each number is ten more than the one before. Read them out loud. What goes in the gap?",
+          "What is ten more than 40? Picture one more bundle of ten."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Hundred chart numbers go down by tens. What is missing?",
+        "from": 8,
+        "to": 38,
+        "missing": [
+          38
+        ],
+        "step": 10,
+        "options": [
+          38,
+          39,
+          48
+        ],
+        "hints": [
+          "Each number is ten more than the one before. Read them out loud. What goes in the gap?",
+          "What is ten more than 28? Picture one more bundle of ten."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Look at the hundred chart in your head. Which number comes right after 59?",
+        "options": [
+          {
+            "numeral": 50
+          },
+          {
+            "numeral": 60
+          },
+          {
+            "numeral": 69
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Picture the chart. Numbers go across a row by ones. Where is the number in the question?",
+          "Going down one row adds ten. Going across one box adds one. Which way does this question go?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number is right under 12 on the chart?",
+        "options": [
+          {
+            "numeral": 22
+          },
+          {
+            "numeral": 13
+          },
+          {
+            "numeral": 21
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Picture the chart. Numbers go across a row by ones. Where is the number in the question?",
+          "Going down one row adds ten. Going across one box adds one. Which way does this question go?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number is at the very end of the chart?",
+        "options": [
+          {
+            "numeral": 90
+          },
+          {
+            "numeral": 99
+          },
+          {
+            "numeral": 100
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Picture the chart. Numbers go across a row by ones. Where is the number in the question?",
+          "Going down one row adds ten. Going across one box adds one. Which way does this question go?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Bunny Hops: Take turns rolling and hopping your pawn forward along the chart, saying each number you land on aloud ('25, 26, 27'). First to 100 wins. Saying the numbers while moving is what makes this game work."
+      }
+    ]
+  }
+}

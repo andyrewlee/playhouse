@@ -1,0 +1,331 @@
+{
+  "id": "g6-s02-l01",
+  "order": 1,
+  "title": "Evidence of a reaction",
+  "strand": "science",
+  "domain": "Science",
+  "standards": [
+    "MS-PS1-2"
+  ],
+  "objective": "Your child compares the properties of several mixtures, and of clean and rusty steel wool, before and after a change. They use more than one piece of evidence to decide whether a new substance was made, and explain why bubbles or a new color alone don't prove it.",
+  "objectiveChild": "I can use properties before and after to decide whether a chemical reaction happened.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "Plain steel wool with no soap, half of it dipped in vinegar two days ahead",
+    "Baking soda, sugar and salt",
+    "White vinegar",
+    "A small bottle of plain soda water",
+    "Blue and yellow food coloring",
+    "5 clear cups and teaspoons",
+    "A kitchen thermometer",
+    "A magnet, if you have one",
+    "Paper slips and a coin"
+  ],
+  "vocabulary": [
+    {
+      "word": "property",
+      "meaning": "Something you can observe or measure about a substance, such as color, hardness or melting point."
+    },
+    {
+      "word": "substance",
+      "meaning": "One kind of stuff, with its own set of properties."
+    },
+    {
+      "word": "chemical reaction",
+      "meaning": "A change in which atoms regroup into new substances."
+    },
+    {
+      "word": "physical change",
+      "meaning": "A change of shape, size or state. The substance is still the same."
+    },
+    {
+      "word": "evidence",
+      "meaning": "What you saw or measured that supports an answer."
+    },
+    {
+      "word": "patina",
+      "meaning": "The thin green layer that forms on old copper."
+    }
+  ],
+  "prerequisites": [
+    "g6-s01-l04"
+  ],
+  "checks": [
+    {
+      "id": "g6-s02-l01-c1",
+      "prompt": "Say: 'I put a slice of apple out and it turned brown. I also put blue coloring in water and it turned blue. Which one is a chemical reaction? What evidence would you look for?'",
+      "lookFor": "The apple. A new brown substance formed, it tastes different and it can't be rinsed off. The coloring only spread out in the water.",
+      "ifNotYet": "Run cup B and cup C side by side again. For each, write three properties before and three after, and circle the ones that changed.",
+      "standards": [
+        "MS-PS1-2"
+      ],
+      "milestone": "Uses properties before and after to decide whether a reaction happened."
+    },
+    {
+      "id": "g6-s02-l01-c2",
+      "prompt": "Say: 'Someone mixed two liquids and saw bubbles, and says that proves a reaction. What would you say? What else should they check?'",
+      "lookFor": "Bubbles could be gas that was already dissolved. Check for other changes, such as temperature, a new solid or smell, and test whether the starting stuff is still there.",
+      "ifNotYet": "Open fresh soda water and compare it with baking soda in vinegar. Ask of each, 'Where was the gas before?' Then ask again another day with a color change.",
+      "standards": [
+        "MS-PS1-2"
+      ],
+      "milestone": "Uses properties before and after to decide whether a reaction happened."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g6-s02-l01.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Evidence of a reaction",
+        "instructions_parent": "Clear away the cups and the reading. In 6, ask whether every fact in the table helps. In 8, look for a test that could really be done and a result that would settle it.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "What happens to the atoms in a chemical reaction?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Name four properties you could use to compare two substances.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Ravi freezes orange juice into ice pops. Is this a chemical reaction? How do you know?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "A white powder is mixed with a clear liquid. It gets warm, a new smell appears and a yellow solid sinks to the bottom. Which is the strongest evidence of a new substance, and why?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Bubbles rise when you open a bottle of soda. Explain why this isn't proof of a chemical reaction.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Use the facts in the table. Could the mystery solid have come from iron by a chemical reaction? Explain.",
+            "answer": "lines",
+            "lines": 3,
+            "visual": {
+              "kind": "table",
+              "rows": [
+                [
+                  "",
+                  "Iron",
+                  "Mystery solid"
+                ],
+                [
+                  "Color",
+                  "gray",
+                  "yellow-orange"
+                ],
+                [
+                  "When you press it",
+                  "bends",
+                  "crumbles"
+                ],
+                [
+                  "Near a magnet",
+                  "pulled",
+                  "hardly pulled"
+                ],
+                [
+                  "In water",
+                  "doesn't dissolve",
+                  "doesn't dissolve"
+                ]
+              ]
+            }
+          },
+          {
+            "type": "problem",
+            "text": "Why does a copper roof last longer than an iron one that isn't painted?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "You find two clear liquids. One is plain water and the other is water with something dissolved in it. You mix them and nothing seems to happen. Design a test to find out if there was a reaction you couldn't see.",
+            "answer": "lines",
+            "lines": 4
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {
+        "type": "show",
+        "say": "In a chemical reaction, atoms regroup and something new is made. How can you tell?",
+        "show": [
+          {
+            "text": "before"
+          },
+          {
+            "text": "after"
+          },
+          {
+            "text": "compare"
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is something new made, or is it the same stuff?",
+        "bins": [
+          {
+            "text": "New substance"
+          },
+          {
+            "text": "Same substance"
+          }
+        ],
+        "items": [
+          {
+            "text": "iron rusting",
+            "bin": 0
+          },
+          {
+            "text": "ice melting",
+            "bin": 1
+          },
+          {
+            "text": "toast burning",
+            "bin": 0
+          },
+          {
+            "text": "sugar dissolving in tea",
+            "bin": 1
+          },
+          {
+            "text": "paper being torn",
+            "bin": 1
+          },
+          {
+            "text": "a log burning",
+            "bin": 0
+          }
+        ],
+        "hints": [
+          "Would it still have the same properties at the end?",
+          "Melting, dissolving and tearing keep the same molecules."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You open a soda and it fizzes. Why isn't that proof of a reaction?",
+        "options": [
+          {
+            "text": "Reactions never fizz"
+          },
+          {
+            "text": "Soda is only sugar"
+          },
+          {
+            "text": "The gas was already in the drink"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Where was the gas a minute ago?",
+          "Opening the bottle lets out gas that was dissolved."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the strongest evidence that something new was made?",
+        "options": [
+          {
+            "text": "The cup is fuller"
+          },
+          {
+            "text": "A solid appears with properties that nothing in the cup had before"
+          },
+          {
+            "text": "It looks prettier"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "What does it mean to be a new substance?",
+          "A new substance has its own set of properties."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Blue water and yellow water make green water. What happened?",
+        "options": [
+          {
+            "text": "The two colors are only mixed together"
+          },
+          {
+            "text": "A new green substance was made"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "If you could pick out the molecules, would any of them be green?",
+          "The blue bits and the yellow bits are both still there."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You add vinegar to baking soda until the fizzing stops. More vinegar does nothing. What does that tell you?",
+        "options": [
+          {
+            "text": "The vinegar has gone bad"
+          },
+          {
+            "text": "The baking soda has been used up"
+          },
+          {
+            "text": "The baking soda is resting"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "What does baking soda always do in vinegar?",
+          "If it were still there, it would still fizz."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why does the green layer on old copper protect the metal?",
+        "options": [
+          {
+            "text": "It sticks tightly and keeps out air and water"
+          },
+          {
+            "text": "It is painted on"
+          },
+          {
+            "text": "It is magnetic"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Rust flakes off iron. What is different about the green layer?",
+          "What do air and water need to reach before they can react?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You can build a case for a chemical reaction!",
+        "offscreen": "Find something that has rusted, browned or tarnished. Name two properties that changed."
+      }
+    ]
+  }
+}

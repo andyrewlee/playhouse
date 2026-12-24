@@ -1,0 +1,153 @@
+{
+  "id": "g5-m03-l01",
+  "order": 1,
+  "title": "Multiply by one digit with the standard algorithm",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.NBT.B.5", "MP7"],
+  "objective": "Your child moves from partial products to the standard algorithm for multiplying a number with up to four digits by a one-digit number. They multiply each place from right to left, write one digit in each place and carry the regrouped value to the next place, and they explain that each carried digit is part of a partial product written in a shorter way.",
+  "objectiveChild": "I can multiply a big number by one digit with the standard algorithm and explain what each carried digit means.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Play money, or paper slips marked $1, $10, $100 and $1,000",
+    "A large sheet of paper for the money mat",
+    "Grid paper, or lined paper turned sideways so the lines make columns",
+    "A colored pencil for the carried digits",
+    "A pencil",
+    "A sticky note",
+    "A deck of playing cards",
+    "An index card",
+    "Packages with a count on the label"
+  ],
+  "vocabulary": [
+    {"word": "standard algorithm", "meaning": "The usual written steps for multiplying, done the same way every time: one place at a time, from right to left."},
+    {"word": "partial product", "meaning": "The answer to one small part of a bigger multiplication, like 4 × 300 in 4 × 356."},
+    {"word": "regroup", "meaning": "Trade 10 of one unit for 1 of the next bigger unit. 24 ones is regrouped as 2 tens and 4 ones."},
+    {"word": "carry", "meaning": "Write a regrouped digit above the next place so you remember to add it there."}
+  ],
+  "prerequisites": ["g4-m05-l03"],
+  "checks": [
+    {
+      "id": "g5-m03-l01-c1",
+      "prompt": "Write 4 × 2,356 in a column. Say: 'Solve it with the standard algorithm. What does each carried digit stand for?'",
+      "lookFor": "9,424. Your child says, for example, that 4 × 6 = 24 ones, so 4 is written and 2 tens are carried, and the 2 above the hundreds stands for 2 hundreds from 22 tens.",
+      "ifNotYet": "Solve it with partial products beside the standard algorithm: 8,000 + 1,200 + 200 + 24. Point out where each carried digit shows up in the partial products. Do one a day for a week, then ask again.",
+      "standards": ["5.NBT.B.5"],
+      "milestone": "Both checks right on one day, without a hint, with the carried digits explained."
+    },
+    {
+      "id": "g5-m03-l01-c2",
+      "prompt": "Say: 'Solve 7 × 608 with the standard algorithm.'",
+      "lookFor": "4,256. Your child writes 6 and carries 5 from 7 × 8 = 56, then writes 0 + 5 = 5 in the tens place for 7 × 0 tens, and finishes with 7 × 6 = 42 hundreds.",
+      "ifNotYet": "Practice one multiplication with a 0 in the middle each day for a week, saying aloud 'times zero is zero, plus what I carried'. Then ask again.",
+      "standards": ["5.NBT.B.5"],
+      "milestone": "Both checks right on one day, without a hint, with the carried digits explained."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m03-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Multiply by one digit with the standard algorithm",
+        "instructions_parent": "Your child solves each problem with the standard algorithm, writing carried digits small above the top number. For problem 10 they find Tomasz's mistake and show the correct work.",
+        "items": [
+          {"type": "vertical", "numbers": ["143", "2"], "op": "×"},
+          {"type": "vertical", "numbers": ["126", "4"], "op": "×"},
+          {"type": "vertical", "numbers": ["258", "3"], "op": "×"},
+          {"type": "vertical", "numbers": ["  407", "6"], "op": "×"},
+          {"type": "vertical", "numbers": ["1,325", "7"], "op": "×"},
+          {"type": "vertical", "numbers": [" 2,468", "5"], "op": "×"},
+          {"type": "vertical", "numbers": [" 3,059", "8"], "op": "×"},
+          {"type": "vertical", "numbers": [" 6,784", "9"], "op": "×"},
+          {"type": "problem", "text": "Each of the 9 classrooms at Okafor Elementary uses about 1,275 sheets of paper a month. How many sheets is that in one month?", "answer": "box", "work": 0.9},
+          {"type": "problem", "text": "Tomasz worked out what 4 bikes at $538 each would cost and got $2,022. Find Tomasz's mistake and solve it correctly.", "answer": "lines", "lines": 2, "work": 0.9}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "The standard algorithm multiplies one place at a time, from right to left. Write the ones digit of each product in its place and carry the tens to the next place. Add the carried digit after you multiply.", "show": [{"text": "347 × 6"}, {"text": "6 × 7 ones = 42 ones: write 2, carry 4"}, {"text": "6 × 4 tens = 24 tens, + 4 = 28 tens: write 8, carry 2"}, {"text": "6 × 3 hundreds = 18 hundreds, + 2 = 20 hundreds"}, {"text": "347 × 6 = 2,082"}]},
+      {
+        "type": "choose",
+        "say": "In 6 × 347, the first step is 6 × 7 = 42. What do you write in the ones place, and what do you carry?",
+        "options": [{"text": "Write 4, carry 2 tens"}, {"text": "Write 2, carry 4 tens"}, {"text": "Write 42, carry nothing"}],
+        "answer": 1,
+        "hints": [
+          "42 is made of tens and ones. How many tens and how many ones?",
+          "Only ones can stay in the ones place. Where do the tens go?"
+        ],
+        "praise": "You kept the ones in the ones place and carried the tens."
+      },
+      {
+        "type": "equation",
+        "say": "What is 5 times 438?",
+        "a": 438,
+        "b": 5,
+        "op": "×",
+        "options": [2190, 2040, 21540],
+        "answer": 2190,
+        "hints": [
+          "Start with 5 × 8 ones. What do you write, and what do you carry?",
+          "5 × 3 tens is 15 tens. Did you add the tens you carried before you wrote the tens digit?"
+        ],
+        "praise": "You added every carried digit after multiplying."
+      },
+      {
+        "type": "equation",
+        "say": "What is 7 times 608?",
+        "a": 608,
+        "b": 7,
+        "op": "×",
+        "options": [4256, 4206, 42056],
+        "answer": 4256,
+        "hints": [
+          "7 × 8 = 56. Which digit do you write, and which do you carry to the tens?",
+          "7 × 0 tens is 0 tens. Now add the tens you carried. What goes in the tens place?"
+        ],
+        "praise": "Times zero is zero, plus what you carried. You kept the zero from tricking you."
+      },
+      {
+        "type": "choose",
+        "say": "Which partial products match 4 × 2,356?",
+        "options": [{"text": "8,000 + 120 + 20 + 24"}, {"text": "8 + 12 + 20 + 24"}, {"text": "8,000 + 1,200 + 200 + 24"}],
+        "answer": 2,
+        "hints": [
+          "What is the 3 in 2,356 worth? What is 4 times that?",
+          "4 × 3 hundreds is 12 hundreds. Which choice has 12 hundreds written as a number?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 9 times 3074?",
+        "a": 3074,
+        "b": 9,
+        "op": "×",
+        "options": [27666, 27606, 2766],
+        "answer": 27666,
+        "hints": [
+          "9 × 4 = 36: write 6 and carry 3. Then 9 × 7 tens is 63 tens, plus the 3 you carried. What do you write?",
+          "There is a 0 in the hundreds place. 9 × 0 is 0, but you still add the hundreds you carried."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ava solved 3 × 465 and got 1,285. What went wrong?",
+        "options": [{"text": "She forgot to add the carried digits"}, {"text": "She multiplied by 4 instead of 3"}, {"text": "Nothing, 1,285 is right"}],
+        "answer": 0,
+        "hints": [
+          "Solve it yourself, one place at a time. 3 × 5 = 15: what do you write and carry?",
+          "3 × 6 tens is 18 tens. Add the 1 ten you carried. Did Ava write 8 or 9 in the tens place?"
+        ],
+        "praise": "You checked each place and found the missing carried digits."
+      },
+      {
+        "type": "done",
+        "say": "You multiplied big numbers by one digit with the standard algorithm, and you know what every carried digit means.",
+        "offscreen": "Find a price at home or in a store, like a pack of 6 drinks, and multiply to find the cost of several packs with the standard algorithm."
+      }
+    ]
+  }
+}

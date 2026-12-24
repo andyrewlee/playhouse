@@ -1,0 +1,145 @@
+{
+  "id": "g4-m03-l04",
+  "order": 4,
+  "title": "Compare numbers to a million",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NBT.A.2", "MP6"],
+  "objective": "Your child compares two whole numbers up to 1,000,000 and writes the comparison with >, = or <. They line up the places, start at the greatest place and look for the first place where the digits differ, and they put several numbers in order from least to greatest.",
+  "objectiveChild": "I can compare big numbers by place value and write >, = or < between them.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The place-value chart and two sets of digit cards",
+    "Index cards with >, = and < written on them",
+    "Four index cards for town signs",
+    "A highlighter or colored pencil",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "greater than", "meaning": "Worth more. The sign > means greater than: 352,410 > 352,140."},
+    {"word": "less than", "meaning": "Worth less. The sign < means less than: 99,999 < 105,000."},
+    {"word": "equal to", "meaning": "Worth the same. The sign = means equal to: 300,000 + 40,000 + 5 = 340,005."},
+    {"word": "compare", "meaning": "Decide which of two numbers is greater, or whether they are equal."}
+  ],
+  "prerequisites": ["g4-m03-l03"],
+  "checks": [
+    {
+      "id": "g4-m03-l04-c1",
+      "prompt": "Write 409,512 ___ 410,000 and 72,350 ___ 72,305. Say: 'Write >, = or < in each blank. How do you know?'",
+      "lookFor": "409,512 < 410,000, because 0 ten thousands is less than 1 ten thousand. 72,350 > 72,305, because 5 tens is more than 0 tens. Your child names the place that decides.",
+      "ifNotYet": "Build both numbers on the chart, one under the other, and slide a finger from the left until a digit is different. Circle that pair. Compare two pairs a day for a week, then ask again.",
+      "standards": ["4.NBT.A.2"],
+      "milestone": "All checks right on one day, each with the deciding place named."
+    },
+    {
+      "id": "g4-m03-l04-c2",
+      "prompt": "Say: 'Put these in order from least to greatest: 45,302; 45,032; 54,203; 4,532.'",
+      "lookFor": "4,532; 45,032; 45,302; 54,203. Your child notices that 4,532 has the fewest digits.",
+      "ifNotYet": "Write each number on a card and line the cards up on the right edge. Sort first by how many digits, then compare from the left. Play Place Value Race from this unit's activities for a week, then ask again.",
+      "standards": ["4.NBT.A.2"],
+      "milestone": "All checks right on one day, each with the deciding place named."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m03-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Compare numbers to a million",
+        "instructions_parent": "Your child writes >, = or < in each blank for 1 to 6, then answers 7 to 9 on the page.",
+        "items": [
+          {"type": "equation", "expression": "6,512 ___ 6,215"},
+          {"type": "equation", "expression": "40,300 ___ 40,030"},
+          {"type": "equation", "expression": "87,999 ___ 101,000"},
+          {"type": "equation", "expression": "250,000 ___ 200,000 + 50,000"},
+          {"type": "equation", "expression": "619,284 ___ 619,824"},
+          {"type": "problem", "text": "72,005 ___ seventy-two thousand, fifty", "answer": "none"},
+          {"type": "problem", "text": "Four towns on a map have 45,302; 45,032; 54,203 and 4,532 people. Put them in order from least to greatest.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Folasade is thinking of a number greater than 398,000 and less than 399,000. Write a number she could be thinking of.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Omar wrote 9,876 > 10,000 because 9 is bigger than 1. Is Omar right? Fix it.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To compare, line up the places and start at the greatest place. The first place where the digits are different decides.", "show": [{"text": "352,140"}, {"text": "<"}, {"text": "352,410"}]},
+      {
+        "type": "choose",
+        "say": "Which sign makes this true? 68,214 ___ 68,241",
+        "options": [{"text": ">"}, {"text": "="}, {"text": "<"}],
+        "answer": 2,
+        "hints": [
+          "The first three digits are the same. Which place is the first one that is different?",
+          "Compare the tens: 1 ten or 4 tens. Which number has more?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sign makes this true? 105,000 ___ 99,999",
+        "options": [{"text": ">"}, {"text": "="}, {"text": "<"}],
+        "answer": 0,
+        "hints": [
+          "How many digits does each number have?",
+          "A six-digit number has a hundred thousands place. Does 99,999 have any hundred thousands?"
+        ],
+        "praise": "You saw that more places means a greater number."
+      },
+      {
+        "type": "choose",
+        "say": "Which number is the greatest?",
+        "options": [{"text": "430,098"}, {"text": "403,980"}, {"text": "430,089"}],
+        "answer": 0,
+        "hints": [
+          "All three have 4 hundred thousands. Compare the ten thousands next.",
+          "Two numbers start with 430. Which is the first place where those two are different?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the numbers in order from least to greatest.",
+        "items": [{"text": "98,765"}, {"text": "125,000"}, {"text": "152,000"}, {"text": "512,000"}],
+        "hints": [
+          "Which number has only five digits?",
+          "The six-digit numbers all have a different digit in the hundred thousands or ten thousands place. Compare those."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sign makes this true? 300,000 + 40,000 + 5 ___ 340,005",
+        "options": [{"text": ">"}, {"text": "="}, {"text": "<"}],
+        "answer": 1,
+        "hints": [
+          "Write the expanded form on the left as one number first.",
+          "Line the two numbers up place by place. Is any place different?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sam says 89,999 is greater than 98,000 because it has more 9s. Is Sam right?",
+        "options": [{"text": "Yes, Sam is right"}, {"text": "No, 98,000 is greater"}],
+        "answer": 1,
+        "hints": [
+          "Start at the greatest place. How many ten thousands does each number have?",
+          "8 ten thousands or 9 ten thousands: which is more?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number makes this true? 456,789 < ___",
+        "options": [{"text": "456,798"}, {"text": "456,700"}, {"text": "456,779"}],
+        "answer": 0,
+        "hints": [
+          "You need a number greater than 456,789. Which places are the same in all three choices?",
+          "Compare the tens and ones of each choice with 89."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You compared big numbers place by place.",
+        "offscreen": "Find two big numbers at home or in the car, such as two prices or two distances, and tell your grown-up which is greater and how you know."
+      }
+    ]
+  }
+}

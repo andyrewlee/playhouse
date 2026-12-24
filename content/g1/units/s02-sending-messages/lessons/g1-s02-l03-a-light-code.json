@@ -1,0 +1,118 @@
+{
+  "id": "g1-s02-l03",
+  "order": 3,
+  "title": "A light code",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["1-PS4-4"],
+  "objective": "Your child designs a code of short and long flashes for four messages, tests it across a dim room, and changes any signals that get mixed up. They learn how a lighthouse uses its own flash pattern to tell ships which light they see.",
+  "objectiveChild": "I can make a code with light and send a message across a room.",
+  "durationMin": 22,
+  "sessions": 3,
+  "materials": [
+    "A flashlight",
+    "A piece of cardboard",
+    "4 index cards",
+    "Crayons",
+    "2 pillows and some shoes",
+    "Tape",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "flash", "meaning": "A light that goes on and then off." },
+    { "word": "lighthouse", "meaning": "A tall building by the sea with a light on top to guide ships." },
+    { "word": "pattern", "meaning": "Something that goes the same way each time." },
+    { "word": "gap", "meaning": "An empty space or a short wait between two things." }
+  ],
+  "prerequisites": ["g1-s02-l01"],
+  "checks": [
+    {
+      "id": "g1-s02-l03-c1",
+      "prompt": "Give your child a flashlight. Say: 'Make a code for hello, yes and no. Show me the code, then send me one.'",
+      "lookFor": "Three signals that differ in number or length, sent slowly, with a gap when one is finished. You can read the message.",
+      "ifNotYet": "Use only 1, 2 and 3 flashes. Say 'on, off' together as you send, and have the receiver make a mark for each flash.",
+      "standards": ["1-PS4-4"],
+      "milestone": "Designs a light code, sends a message with it, and fixes what gets mixed up."
+    },
+    {
+      "id": "g1-s02-l03-c2",
+      "prompt": "Say: 'In my code, 5 flashes mean lunch and 6 flashes mean bath. I keep getting a bath when I want lunch. How can we make the code better?'",
+      "lookFor": "Changes a signal so that the two look different, such as 1 flash and 3 flashes, or a long one and a short one.",
+      "ifNotYet": "Send 5 and 6 flashes and let your child try to tell which is which. Then ask what would be easier to see.",
+      "standards": ["1-PS4-4"],
+      "milestone": "Designs a light code, sends a message with it, and fixes what gets mixed up."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-s02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "A light code",
+        "instructions_parent": "Read each question aloud. Your child may tap the flashes on the table. In 5, any two patterns that are easy to tell apart are right.",
+        "items": [
+          { "type": "problem", "text": "A flashlight can only be on or off. How can it send more than one message?", "answer": "lines", "lines": 2 },
+          { "type": "choice", "text": "In a code, 1 flash means yes and 2 flashes mean no. You see: flash, flash. What does it say?", "choices": ["yes", "no"] },
+          { "type": "problem", "text": "Jade sends 2 flashes and then 3 flashes with no gap. How many flashes will her friend think she sent?", "answer": "box" },
+          { "type": "problem", "text": "Why does each lighthouse need its own flash pattern?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Draw a flash code for \"stop\" and \"go.\" Use dots for short flashes and bars for long ones.", "answer": "space", "space": 1.3 },
+          { "type": "problem", "text": "Raj uses 7 flashes for \"come\" and 8 flashes for \"run.\" What is wrong with his code? How could he fix it?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "It's a foggy night, and ships can't see the lighthouse. What else could they use to send a warning? Why would it work?", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Flash, flash! A light can send a message. Let's read some codes.", "show": [{ "text": "flash" }, { "text": "flash flash" }] },
+      {
+        "type": "choose",
+        "say": "The code: 1 flash is yes, 2 flashes is no, 3 flashes is come. You see 3 flashes. What does it say?",
+        "options": [{ "text": "yes" }, { "text": "no" }, { "text": "come" }],
+        "answer": 2,
+        "hints": ["How many flashes did you see?", "Find 3 in the code."]
+      },
+      {
+        "type": "choose",
+        "say": "You send 2 flashes, then 1 flash, with no rest in between. What will your friend count?",
+        "options": [{ "text": "3 flashes" }, { "text": "2 flashes" }, { "text": "1 flash" }],
+        "answer": 0,
+        "hints": ["Without a gap, how will your friend know the first part is over?", "They will count all the flashes as one."]
+      },
+      {
+        "type": "choose",
+        "say": "Which code is the easiest to read?",
+        "options": [{ "text": "8 flashes and 9 flashes" }, { "text": "1 short flash and 1 long flash" }, { "text": "6 fast flashes and 7 fast flashes" }],
+        "answer": 1,
+        "hints": ["Which two look the most different?", "Big numbers are hard to count in the dark."]
+      },
+      {
+        "type": "choose",
+        "say": "Why does each lighthouse have its own flash?",
+        "options": [{ "text": "so it looks like a party" }, { "text": "so ships know which one it is" }, { "text": "so the keeper can read" }],
+        "answer": 1,
+        "hints": ["In the dark, two white lights look alike. What would a ship want to know?", "The flash is like the lighthouse's name."]
+      },
+      {
+        "type": "sort",
+        "say": "Would you use a light signal or a sound signal?",
+        "bins": [{ "text": "Light" }, { "text": "Sound" }],
+        "items": [
+          { "text": "The baby is asleep.", "bin": 0 },
+          { "text": "My friend is behind a wall.", "bin": 1 },
+          { "text": "My friend is far off on a clear night.", "bin": 0 },
+          { "text": "The fog is thick.", "bin": 1 }
+        ],
+        "hints": ["Can the light get there? Will the sound bother someone?", "Walls and fog stop light. Light makes no noise."]
+      },
+      {
+        "type": "choose",
+        "say": "Your friend can't read your flashes. What should you try first?",
+        "options": [{ "text": "flash faster" }, { "text": "make a longer code" }, { "text": "flash slowly, with gaps" }],
+        "answer": 2,
+        "hints": ["What makes flashes easy to count?", "Give your friend time to see each one."]
+      },
+      { "type": "done", "say": "You can talk with light!", "offscreen": "At bedtime, flash 1, then 4, then 3. Who in your family knows what it says?" }
+    ]
+  }
+}

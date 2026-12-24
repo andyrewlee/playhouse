@@ -1,0 +1,144 @@
+{
+  "id": "g3-m06-l06",
+  "order": 6,
+  "title": "Comparing fractions",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.NF.A.3.d", "MP3"],
+  "objective": "Your child compares two fractions that have the same denominator or the same numerator by thinking about the size of the parts. With the same denominator, the parts are the same size, so more parts is more (3/8 < 5/8). With the same numerator, there are the same number of parts, so bigger parts is more (3/4 > 3/6). They record comparisons with >, = and <, check them with a model, and explain that a comparison only works when the fractions are of the same whole.",
+  "objectiveChild": "I can compare fractions with the same top or bottom number and write >, = or <.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The fraction strips from lesson 1",
+    "The number lines from lesson 3",
+    "Index cards and a marker",
+    "A small paper circle, traced around a mug, and a large paper plate",
+    "Scissors",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "compare", "meaning": "Decide which amount is greater, which is less, or whether they are equal."},
+    {"word": "greater than", "meaning": "More than. The sign > means greater than: 5/8 > 3/8."},
+    {"word": "less than", "meaning": "Not as much as. The sign < means less than: 1/8 < 1/3."},
+    {"word": "same whole", "meaning": "Wholes that are the same size. We can only compare fractions of the same whole."}
+  ],
+  "prerequisites": ["g3-m06-l05", "g3-m06-l02"],
+  "checks": [
+    {
+      "id": "g3-m06-l06-c1",
+      "prompt": "Write 2/6 __ 5/6. Say: 'Which sign goes in the blank: >, = or <? How do you know without drawing?'",
+      "lookFor": "<, because sixths are the same size, and 2 sixths is fewer parts than 5 sixths.",
+      "ifNotYet": "Shade 2 sixths and 5 sixths on two copies of the sixths strip. 'The parts are the same size. Which has more parts?' Compare one same-denominator pair a day for a week, then ask again.",
+      "standards": ["3.NF.A.3.d"],
+      "milestone": "All checks right on one day, with a reason about the size or number of parts."
+    },
+    {
+      "id": "g3-m06-l06-c2",
+      "prompt": "Write 3/4 __ 3/8. Say: 'Which sign goes in the blank? Explain your thinking.'",
+      "lookFor": ">, because both have 3 parts, but fourths are bigger parts than eighths.",
+      "ifNotYet": "Lay the fourths strip over the eighths strip. 'Show me 3 parts of each. Which is longer? Why?' Compare one same-numerator pair a day for a week, then ask again.",
+      "standards": ["3.NF.A.3.d"],
+      "milestone": "All checks right on one day, with a reason about the size or number of parts."
+    },
+    {
+      "id": "g3-m06-l06-c3",
+      "prompt": "Show a small plate and a big plate. Say: 'Kim ate 1/2 of the small plate of rice. Leo ate 1/4 of the big plate. Kim says, I ate more because 1/2 > 1/4. Is that a fair way to compare?'",
+      "lookFor": "No, because the plates (the wholes) are different sizes. We can only compare fractions of the same whole.",
+      "ifNotYet": "Cut the small plate in half and the big plate in fourths. Hold up one half of the small plate and one fourth of the big plate. 'Is 1/2 always bigger?' Talk about it again with two different-sized sandwiches another day.",
+      "standards": ["3.NF.A.3.d"],
+      "milestone": "All checks right on one day, with a reason about the size or number of parts."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m06-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Comparing fractions",
+        "instructions_parent": "Your child writes >, = or < in each box and tells you a reason (\"same size parts\" or \"bigger parts\"). The wholes are the same size unless the problem says otherwise; fraction strips help.",
+        "items": [
+          {"type": "equation", "expression": "1/4 ___ 3/4"},
+          {"type": "equation", "expression": "5/6 ___ 2/6", "text": "Zainab read 5/6 of a chapter book. Her brother read 2/6 of the same book."},
+          {"type": "equation", "expression": "1/2 ___ 1/3"},
+          {"type": "equation", "expression": "1/8 ___ 1/6"},
+          {"type": "equation", "expression": "2/3 ___ 2/6"},
+          {"type": "equation", "expression": "4/8 ___ 4/6", "text": "Two same-size pizzas: one is cut into 8 slices and one into 6. Hiro eats 4 slices of the first and Lucia eats 4 slices of the second."},
+          {"type": "equation", "expression": "6/6 ___ 8/8"},
+          {"type": "problem", "text": "Which is greater, 3/8 or 3/4 of the same pan of brownies? Why?", "answer": "lines", "lines": 1},
+          {"type": "equation", "expression": "___ , ___ , ___ , ___", "text": "Four friends walked part of the same trail: 2/8, 7/8, 5/8 and 1/8 of the way. Put these in order from least to greatest."},
+          {"type": "problem", "text": "Nia drank 1/2 of a small glass of juice. Omar drank 1/3 of a large jug. Nia says, \"I drank more because 1/2 > 1/3.\" What is wrong with Nia's thinking?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To compare fractions, the wholes must be the same size. Then 3/8 < 5/8, because 3 eighths are fewer than 5 eighths.", "show": [{"text": "3/8 < 5/8"}, {"text": "same whole"}]},
+      {
+        "type": "choose",
+        "say": "Which sign makes it true? 2/6 ? 5/6",
+        "options": [{"text": "<"}, {"text": ">"}, {"text": "="}],
+        "answer": 0,
+        "hints": [
+          "Both fractions are sixths, so the parts are the same size. Which fraction has more parts?",
+          "The sign opens toward the greater amount. Which side is greater?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sign makes it true? 1/3 ? 1/8",
+        "options": [{"text": "<"}, {"text": "="}, {"text": ">"}],
+        "answer": 2,
+        "hints": [
+          "Both fractions are just one part. Which part is bigger, a third or an eighth of the same strip?",
+          "When a whole is cut into more parts, is each part bigger or smaller?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The wholes are the same size. Which is greater, 3/4 or 3/6?",
+        "options": [{"text": "3/6"}, {"text": "3/4"}, {"text": "They are equal"}],
+        "answer": 1,
+        "hints": [
+          "Both fractions have 3 parts. Are the parts the same size?",
+          "Which is the bigger part: a fourth or a sixth?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sign makes it true? 7/8 ? 4/8",
+        "options": [{"text": ">"}, {"text": "<"}, {"text": "="}],
+        "answer": 0,
+        "hints": [
+          "Both fractions are eighths. Which has more parts?",
+          "Does 7 eighths reach farther from 0 on the number line than 4 eighths?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sam ate 1/2 of a small pizza. Lee ate 1/4 of a large pizza. Sam says, I ate more because 1/2 > 1/4. Is that a fair way to compare?",
+        "options": [{"text": "Yes"}, {"text": "No, the pizzas are not the same size"}],
+        "answer": 1,
+        "hints": [
+          "What must be true about the wholes when we compare fractions?",
+          "Are the two pizzas the same size?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "The wholes are the same size. Put the fractions in order from least to greatest.",
+        "items": [{"text": "1/8"}, {"text": "1/6"}, {"text": "1/3"}, {"text": "1/2"}],
+        "hints": [
+          "All of these are one part. Which whole is cut into the most parts?",
+          "More parts in the whole means each part is smaller. Start with the smallest part."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You compared fractions by thinking about the size of the parts.",
+        "offscreen": "Cut two same-sized slices of bread, one into fourths and one into eighths. Is 2/4 or 2/8 more?"
+      }
+    ]
+  }
+}

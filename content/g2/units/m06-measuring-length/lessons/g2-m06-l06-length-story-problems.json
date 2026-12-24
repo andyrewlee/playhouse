@@ -1,0 +1,165 @@
+{
+  "id": "g2-m06-l06",
+  "order": 6,
+  "title": "Length story problems",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.MD.B.5", "MP4"],
+  "objective": "Your child solves story problems about lengths given in the same unit, adding and subtracting within 100: pieces joined end to end, pieces cut off, a missing part, and how much longer or shorter. They draw the story as a ruler or a bar, write an equation with a ? for the unknown number (45 - 18 = ?), solve it and answer with the unit.",
+  "objectiveChild": "I can draw a length story, write an equation with a ? and solve it with the unit.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "Yarn or string",
+    "Two ribbons",
+    "A measuring tape",
+    "Scissors",
+    "Tape",
+    "Sticky notes",
+    "Books for two short stacks",
+    "Index cards",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "equation", "meaning": "A number sentence with an equal sign, such as 24 + 35 = 59."},
+    {"word": "unknown", "meaning": "The number the story doesn't tell you, the one you have to find. We write it as ?."},
+    {"word": "end to end", "meaning": "One piece starts right where the other stops, so the lengths add up."},
+    {"word": "cut off", "meaning": "Take a piece away, so what is left is shorter."}
+  ],
+  "prerequisites": ["g2-m06-l05", "g2-m01-l04"],
+  "checks": [
+    {
+      "id": "g2-m06-l06-c1",
+      "prompt": "Say: 'A ribbon is 45 centimeters long. Mia cuts off 18 centimeters. How long is the ribbon now? Draw it and write an equation with a ? for the number you don't know.'",
+      "lookFor": "A bar or ruler drawing with 45 for the whole and 18 cut off, the equation 45 - 18 = ?, and the answer 27 centimeters.",
+      "ifNotYet": "Act it out with a real string: measure, cut off a piece, measure what is left. Then draw the string as a bar and write the equation together. Do one cut-off story a day for a week.",
+      "standards": ["2.MD.B.5"],
+      "milestone": "All checks right on one day, each with a drawing, an equation with a ? and a unit."
+    },
+    {
+      "id": "g2-m06-l06-c2",
+      "prompt": "Say: 'A path has two parts. One part is 36 feet long and the other is 29 feet long. How long is the whole path? Write the equation.'",
+      "lookFor": "36 + 29 = ? and the answer 65 feet, with a drawing of two parts end to end.",
+      "ifNotYet": "Tape two strips of paper end to end and measure each part, then the whole. 'Is the whole more or less than each part?' Then go back to the bigger numbers.",
+      "standards": ["2.MD.B.5"],
+      "milestone": "All checks right on one day, each with a drawing, an equation with a ? and a unit."
+    },
+    {
+      "id": "g2-m06-l06-c3",
+      "prompt": "Say: 'A red ribbon is 14 inches longer than a blue ribbon. The red ribbon is 50 inches long. How long is the blue ribbon?'",
+      "lookFor": "36 inches, with two bars where the red one is longer by 14, and an equation such as 50 - 14 = ? or ? + 14 = 50.",
+      "ifNotYet": "Before solving, ask 'Which ribbon is longer?' and draw that bar first. Do two compare stories a day where the word 'longer' means take away.",
+      "standards": ["2.MD.B.5"],
+      "milestone": "All checks right on one day, each with a drawing, an equation with a ? and a unit."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m06-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Length story problems",
+        "instructions_parent": "Read each story aloud. In the work space your child draws a bar or a ruler and writes an equation with a ? for the unknown. They write the answer with its unit in the box.",
+        "items": [
+          {"type": "problem", "text": "A toy train track is 26 inches long. Yusuf adds 30 more inches of track. How long is the track now?", "answer": "box", "box_width": 1.9, "work": 0.6},
+          {"type": "problem", "text": "A string is 64 centimeters long. Hana cuts off 20 centimeters. How long is the string now?", "answer": "box", "box_width": 1.9, "work": 0.6},
+          {"type": "problem", "text": "Nia jumped 38 inches. Bao jumped 47 inches. How much farther did Bao jump?", "answer": "box", "box_width": 1.9, "work": 0.6},
+          {"type": "problem", "text": "A kite string is 45 feet long. Ravi ties on 27 more feet. How long is the kite string now?", "answer": "box", "box_width": 1.9, "work": 0.6},
+          {"type": "problem", "text": "A board is 80 inches long. Olu cuts off a piece. Now the board is 55 inches long. How long was the piece Olu cut off?", "answer": "box", "box_width": 1.9, "work": 0.6},
+          {"type": "problem", "text": "A sunflower grew 18 inches this month. Now it is 63 inches tall. How tall was it at the start of the month?", "answer": "box", "box_width": 1.9, "work": 0.6},
+          {"type": "problem", "text": "A blue scarf is 12 inches shorter than a red scarf. The red scarf is 60 inches long. How long is the blue scarf?", "answer": "box", "box_width": 1.9, "work": 0.6},
+          {"type": "problem", "text": "A pencil was sharpened and got 4 centimeters shorter. Now it is 15 centimeters long. How long was it before?", "answer": "box", "box_width": 1.9, "work": 0.6},
+          {"type": "problem", "text": "Three pieces of tape, 20 centimeters, 25 centimeters and 30 centimeters, are stuck end to end. How long is the tape altogether?", "answer": "box", "box_width": 1.9, "work": 0.6},
+          {"type": "problem", "text": "Write your own length story for 70 - 25 = ?, and solve it.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Draw the story as a ruler or a bar. Write an equation with a ? for the number you don't know.", "show": [{"text": "24 in + 35 in = ? in"}]},
+      {
+        "type": "equation",
+        "say": "Mia tapes a 24-inch ribbon to a 35-inch ribbon, end to end. How long is the ribbon now?",
+        "a": 24,
+        "b": 35,
+        "op": "+",
+        "options": [49, 59, 69],
+        "answer": 59,
+        "hints": [
+          "Draw a bar for each ribbon, end to end. Does the whole get longer or shorter?",
+          "Add the tens: 20 and 30. Then add the ones: 4 and 5."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A rope is 72 centimeters long. Sam cuts off 28 centimeters. How long is the rope now?",
+        "a": 72,
+        "b": 28,
+        "op": "-",
+        "options": [44, 54, 100],
+        "answer": 44,
+        "hints": [
+          "Did the rope get longer or shorter?",
+          "Take 30 away from 72, then put 2 back."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A snail crawled 15 inches, stopped, then crawled some more. In all it crawled 41 inches. How far did it crawl after it stopped?",
+        "a": 15,
+        "b": 26,
+        "op": "+",
+        "unknown": "b",
+        "options": [26, 36, 56],
+        "answer": 26,
+        "hints": [
+          "Which do you know: the first part, the second part or the whole?",
+          "15 plus what makes 41? Jump to 20 first, then on to 41."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A green toy snake is 52 centimeters long. It is 17 centimeters longer than a blue toy snake. How long is the blue snake?",
+        "a": 52,
+        "b": 17,
+        "op": "-",
+        "options": [35, 45, 69],
+        "answer": 35,
+        "hints": [
+          "Which snake is longer, the green or the blue?",
+          "The blue snake is shorter by 17. Take away 10, then take away 7."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A board is 90 inches long. Jo cuts off a piece. Now the board is 65 inches long. Which equation finds the piece Jo cut off?",
+        "options": [{"text": "90 + 65 = ?"}, {"text": "90 - ? = 65"}, {"text": "65 - 90 = ?"}],
+        "answer": 1,
+        "hints": [
+          "What do you know: the board before, the piece, or the board after?",
+          "Start with the whole board, take away the piece you don't know, and what is left?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Jo's pencil got 6 centimeters shorter from sharpening. Now it is 13 centimeters long. How long was it before?",
+        "a": 19,
+        "b": 6,
+        "op": "-",
+        "unknown": "a",
+        "options": [7, 19, 20],
+        "answer": 19,
+        "hints": [
+          "Was the pencil longer or shorter before it was sharpened?",
+          "What number take away 6 leaves 13? Count on 6 from 13."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You drew length stories, wrote equations with a ? and solved them with units.",
+        "offscreen": "Tape two strings end to end. Measure each one and the whole. Does the equation match?"
+      }
+    ]
+  }
+}

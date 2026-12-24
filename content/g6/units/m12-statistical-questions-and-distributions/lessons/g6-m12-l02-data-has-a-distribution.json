@@ -1,0 +1,135 @@
+{
+  "id": "g6-m12-l02",
+  "order": 2,
+  "title": "Data has a distribution",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.SP.A.2", "6.SP.B.4", "MP4"],
+  "objective": "Your child organizes data collected for a statistical question in a dot plot and sees its distribution: which values happened and how often. They describe it three ways: its center (a typical value, such as about 35 minutes), its spread (from 20 to 60 minutes, with most days between 25 and 45) and its overall shape (one peak in the middle and one day far out). They see that two data sets can have the same center but a very different spread.",
+  "objectiveChild": "I can make a dot plot of data and describe its center, spread and shape.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A 30-centimeter ruler",
+    "A long strip of paper for a number line",
+    "About 20 coins or dried beans",
+    "A marker",
+    "An index card",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "distribution", "meaning": "How the values in a set of data are spread out: which values happened and how often."},
+    {"word": "dot plot", "meaning": "A number line with a dot above it for every value in the data. Dots stack up when a value happens more than once."},
+    {"word": "center", "meaning": "A value near the middle of the data that tells what is typical."},
+    {"word": "spread", "meaning": "How far apart the values are, from the least to the greatest, and where most of them fall."},
+    {"word": "shape", "meaning": "What the whole dot plot looks like: where the dots pile up, where they thin out, and any values far from the rest."}
+  ],
+  "prerequisites": ["g6-m12-l01", "g5-m08-l04"],
+  "checks": [
+    {
+      "id": "g6-m12-l02-c1",
+      "prompt": "Show this list of minutes Theo read on 15 days: 30, 35, 25, 40, 35, 20, 45, 30, 35, 60, 25, 40, 35, 30, 45. Say: 'Make a dot plot. Then describe the distribution: its center, its spread and its shape.'",
+      "lookFor": "A dot plot from 20 to 60 with 1, 2, 3, 4, 2, 2 dots at 20, 25, 30, 35, 40, 45 and 1 dot at 60. Center about 35 minutes. Spread from 20 to 60 minutes, with most days from 25 to 45. Shape: one peak at 35, the dots pile up in the middle and thin out on both sides, and one day far out at 60.",
+      "ifNotYet": "Ask one part at a time: 'If you had to pick one number for a typical day, what would it be?', 'What is the least and the greatest?', 'Where do most dots pile up? Is any dot far from the others?' Describe one small dot plot a day for a week.",
+      "standards": ["6.SP.A.2", "6.SP.B.4"],
+      "milestone": "Center, spread and shape all described from the dot plot, without prompting for each one."
+    },
+    {
+      "id": "g6-m12-l02-c2",
+      "prompt": "Show two lists of minutes read on 9 days. Kai: 34, 35, 35, 35, 35, 35, 35, 35, 36. Lin: 15, 20, 25, 30, 35, 40, 45, 50, 55. Say: 'How are these two distributions alike? How are they different?'",
+      "lookFor": "Alike: both have a center of 35 minutes (it is the middle value of each). Different: Kai's values are close together (34 to 36), while Lin's are spread far apart (15 to 55). Your child uses the words center and spread.",
+      "ifNotYet": "Draw both dot plots on the same number line, one above the other. Ask 'Where is the middle of each? Which one is wider?' Compare one pair a day for a week.",
+      "standards": ["6.SP.A.2", "MP4"],
+      "milestone": "Says both centers are the same and the spreads are different, with a reason."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m12-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Data has a distribution",
+        "instructions_parent": "Every problem uses the reading club data in the box. Your child draws the dot plot for problem 2 on the number line, crossing off each value in the box as they plot it.",
+        "items": [
+          {"type": "info", "text": "", "visual": {"kind": "card", "text": "The summer reading club at the Elm Park library asked \"How many books did each of our 16 members read over the summer?\" The answers were 5, 3, 8, 5, 4, 2, 6, 5, 14, 4, 5, 3, 7, 5, 6, 4.", "title": "Use this data for every problem."}},
+          {"type": "problem", "text": "Is \"How many books did each member read over the summer?\" a statistical question? Why?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Draw a dot plot of the data on a number line from 0 to 14.", "answer": "none", "visual": [{"kind": "array", "rows": 5, "cols": 0}, {"kind": "line-plot", "from": 0, "to": 14, "xs": []}]},
+          {"type": "problem", "text": "How many dots are on your dot plot? How do you know you got them all?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which value has the tallest stack, and how many dots does it have?", "answer": "box"},
+          {"type": "problem", "text": "What are the least and greatest values?", "answer": "box"},
+          {"type": "problem", "text": "Between which two values do most of the data fall?", "answer": "box"},
+          {"type": "problem", "text": "Put the values in order and find the middle. (With 16 values, there are two middle values.) What is a typical number of books?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Describe the shape of the distribution.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Suppose Wen, the member who read 14 books, had read 6 instead. Which would change more, the center or the spread? Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write three sentences that describe the distribution: one about its center, one about its spread and one about its shape.", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Data for a statistical question has a distribution. Describe it by its center, its spread and its shape.", "show": [{"text": "Center: a typical value"}, {"text": "Spread: how far apart the values are"}, {"text": "Shape: where the dots pile up"}]},
+      {
+        "type": "order",
+        "say": "Put the steps of a statistics project in order, first step first.",
+        "items": [{"text": "Ask a statistical question"}, {"text": "Collect the data"}, {"text": "Organize it in a dot plot"}, {"text": "Describe the center, spread and shape"}],
+        "hints": [
+          "What do you need before you know what data to collect?",
+          "You can't draw a dot plot until you have data, and you can't describe a dot plot until it is drawn."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Theo read these minutes on 15 days: 20, 25, 25, 30, 30, 30, 35, 35, 35, 35, 40, 40, 45, 45, 60. Which value best describes a typical day?",
+        "options": [{"text": "About 60 minutes"}, {"text": "About 35 minutes"}, {"text": "About 20 minutes"}],
+        "answer": 1,
+        "hints": [
+          "The values are already in order. Which value is in the middle of the list?",
+          "Where do most of the dots pile up on a dot plot of these values?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Theo's minutes again: 20, 25, 25, 30, 30, 30, 35, 35, 35, 35, 40, 40, 45, 45, 60. Which sentence describes the spread?",
+        "options": [{"text": "The values go from 20 to 60 minutes, and most days are from 25 to 45 minutes."}, {"text": "A typical day is about 35 minutes."}, {"text": "Theo read on 15 days."}],
+        "answer": 0,
+        "hints": [
+          "Spread is about how far apart the values are. Which sentence talks about the least and greatest values?",
+          "One sentence tells the center and one just counts the days. Which one is left?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Does each sentence describe the center, the spread or the shape of a distribution?",
+        "bins": [{"text": "Center"}, {"text": "Spread"}, {"text": "Shape"}],
+        "items": [
+          {"text": "A typical value is about 35.", "bin": 0},
+          {"text": "The values go from 20 to 60.", "bin": 1},
+          {"text": "The dots pile up in the middle and thin out on both sides.", "bin": 2},
+          {"text": "The middle value of the ordered list is 35.", "bin": 0},
+          {"text": "Most values are within 10 of each other.", "bin": 1},
+          {"text": "There is one value far away from all the others.", "bin": 2}
+        ],
+        "hints": [
+          "Center answers 'what is typical?' Spread answers 'how far apart?' Shape answers 'what does the whole plot look like?'",
+          "A sentence about the least and greatest values is about spread. A sentence about where the dots pile up or stand alone is about shape."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Kai read 34, 35, 35, 35, 35, 35, 35, 35, 36 minutes. Lin read 15, 20, 25, 30, 35, 40, 45, 50, 55 minutes. What is different about the two distributions?",
+        "options": [{"text": "The center: Kai's typical day is much longer than Lin's."}, {"text": "The number of days: Lin read on more days."}, {"text": "The spread: Kai's values are close together and Lin's are far apart."}],
+        "answer": 2,
+        "hints": [
+          "What is the middle value of each list? Is it the same or different?",
+          "Both lists have the same middle value and the same number of days. What else could be different?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You described a distribution by its center, its spread and its shape.",
+        "offscreen": "Collect data for your own statistical question this week, then make a dot plot of it."
+      }
+    ]
+  }
+}

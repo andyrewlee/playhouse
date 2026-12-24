@@ -1,0 +1,25 @@
+{
+	"name": "@playhouse/infra",
+	"version": "0.0.0",
+	"private": true,
+	"type": "module",
+	"exports": {
+		"./Compatibility": "./src/Compatibility.ts",
+		"./CustomDomain": "./src/CustomDomain.ts",
+		"./Protection": "./src/Protection.ts",
+		"./SecurityHeaders": "./src/SecurityHeaders.ts"
+	},
+	"scripts": {
+		"typecheck": "effect-tsgo tsc --noEmit",
+		"test": "bun test"
+	},
+	"dependencies": {
+		"@alchemy.run/cloudflare": "catalog:",
+		"alchemy": "catalog:",
+		"effect": "catalog:"
+	},
+	"devDependencies": {
+		"@types/bun": "catalog:",
+		"typescript": "catalog:"
+	}
+}

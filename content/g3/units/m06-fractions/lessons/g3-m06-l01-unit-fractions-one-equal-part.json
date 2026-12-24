@@ -1,0 +1,154 @@
+{
+  "id": "g3-m06-l01",
+  "order": 1,
+  "title": "Unit fractions: one equal part",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.NF.A.1", "MP6"],
+  "objective": "Your child learns that a fraction names equal parts of a whole. When a whole is split into b equal parts, one part is the unit fraction 1/b: one of 2 equal parts is 1/2, one of 8 equal parts is 1/8. They make paper fraction strips for halves, thirds, fourths, sixths and eighths, name one part of each, and explain why the parts must be equal.",
+  "objectiveChild": "I can name one equal part of a whole as a unit fraction, like 1/4 or 1/6.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A tortilla or a slice of bread",
+    "A butter knife",
+    "6 strips of paper, each 24 centimeters long and about 3 centimeters wide",
+    "A ruler with centimeters",
+    "Crayons or colored pencils",
+    "Scissors",
+    "An envelope to keep the strips in",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "whole", "meaning": "The full thing you are splitting up, such as a whole strip or a whole pizza."},
+    {"word": "equal parts", "meaning": "Parts that are exactly the same size."},
+    {"word": "fraction", "meaning": "A number that names equal parts of a whole, such as 1/4 or 3/4."},
+    {"word": "unit fraction", "meaning": "A fraction that names just one equal part, such as 1/3 or 1/8. Its top number is 1."},
+    {"word": "denominator", "meaning": "The bottom number of a fraction. It tells how many equal parts make the whole."}
+  ],
+  "prerequisites": ["g2-m08-l05", "g2-m08-l06"],
+  "checks": [
+    {
+      "id": "g3-m06-l01-c1",
+      "prompt": "Hand your child the sixths strip. Say: 'Point to one part. What fraction of the whole strip is it? How do you know?'",
+      "lookFor": "1/6, because the whole strip is split into 6 equal parts and this is one of them.",
+      "ifNotYet": "Count the parts together, touching each one. Then ask 'How many equal parts make the whole? So one part is one of how many?' Name one part of a different strip each day for a week, then ask again.",
+      "standards": ["3.NF.A.1"],
+      "milestone": "All checks right on one day, with a reason that names the equal parts."
+    },
+    {
+      "id": "g3-m06-l01-c2",
+      "prompt": "Draw a rectangle split into 3 parts of very different sizes. Say: 'Is each part 1/3 of the rectangle? Why or why not?'",
+      "lookFor": "No, because the parts are not equal. Each part is 1/3 only when all 3 parts are the same size.",
+      "ifNotYet": "Lay the thirds strip next to the drawing. 'Are these 3 parts the same size as each other? Are mine?' Play Fair Share or Not? from this lesson for a few days, then ask again.",
+      "standards": ["3.NF.A.1"],
+      "milestone": "All checks right on one day, with a reason that names the equal parts."
+    },
+    {
+      "id": "g3-m06-l01-c3",
+      "prompt": "Say: 'Which is bigger, 1/3 of this strip or 1/8 of this strip? Show me with your fraction strips.'",
+      "lookFor": "1/3, shown by laying the two strips side by side: the whole is split into fewer parts, so each part is bigger.",
+      "ifNotYet": "Put the thirds strip right above the eighths strip. Cover one part of each with a finger. 'Which part is longer? Which strip has more parts?' Compare one pair of unit fractions a day for a week.",
+      "standards": ["3.NF.A.1"],
+      "milestone": "All checks right on one day, with a reason that names the equal parts."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m06-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Unit fractions: one equal part",
+        "instructions_parent": "Read the problems aloud if that helps. Your child writes fractions in the boxes and draws in the spaces; fraction strips are handy for checking 7 to 9.",
+        "items": [
+          {"type": "problem", "text": "Ayesha snaps a granola bar into 2 equal pieces. What fraction of the bar is one piece?", "answer": "box", "visual": {"kind": "fraction", "shape": "bar", "parts": 2, "shaded": 1}},
+          {"type": "problem", "text": "A sheet has 8 equal stickers. Kenji peels off one sticker. What fraction of the sheet is one sticker?", "answer": "box", "visual": {"kind": "fraction", "shape": "bar", "parts": 8, "shaded": 1}},
+          {"type": "problem", "text": "A cake is cut into 6 equal pieces. What fraction of the cake is one piece?", "answer": "box", "visual": {"kind": "fraction", "shape": "circle", "parts": 6, "shaded": 1}},
+          {"type": "problem", "text": "Draw a rectangle and split it into thirds. Color 1/3.", "answer": "space", "space": 1.2},
+          {"type": "problem", "text": "Draw a circle and split it into fourths. Color 1/4.", "answer": "space", "space": 1.4},
+          {"type": "problem", "text": "Kai cut a sandwich into 2 parts: one big and one small. Kai says each part is 1/2. Is that right? Why?", "answer": "lines", "lines": 2},
+          {"type": "choice", "text": "Which is bigger, 1/4 or 1/6 of the same strip?", "choices": ["1/4", "1/6"]},
+          {"type": "choice", "text": "Which is smaller, 1/2 or 1/8 of the same pizza?", "choices": ["1/2", "1/8"]},
+          {"type": "equation", "expression": "___ , ___ , ___ , ___", "text": "Put these in order from smallest part to biggest part: 1/3, 1/8, 1/2, 1/6."},
+          {"type": "problem", "text": "A whole is split into equal parts, and one part is 1/6. How many equal parts make the whole?", "answer": "box"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "A fraction names equal parts of a whole. When a whole is split into 4 equal parts, one part is 1/4.", "show": [{"text": "1/4"}, {"text": "1 of 4 equal parts"}]},
+      {
+        "type": "choose",
+        "say": "A strip is cut into 6 equal parts. What fraction of the strip is one part?",
+        "options": [{"text": "6/1"}, {"text": "1/6"}, {"text": "1/5"}],
+        "answer": 1,
+        "hints": [
+          "How many equal parts make the whole strip? That number goes on the bottom.",
+          "You want just one of those parts. Which fraction has 1 on top and the number of parts on the bottom?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which strip shows fourths?",
+        "options": [{"text": "4 equal parts"}, {"text": "4 parts of different sizes"}, {"text": "3 equal parts"}],
+        "answer": 0,
+        "hints": [
+          "Fourths means the whole is split into how many parts?",
+          "Fraction parts must be fair. Do the parts have to be the same size?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A pizza is cut into 8 equal slices. Jo eats one slice. What fraction of the pizza did Jo eat?",
+        "options": [{"text": "1/7"}, {"text": "8/1"}, {"text": "1/8"}],
+        "answer": 2,
+        "hints": [
+          "How many equal slices make the whole pizza?",
+          "Jo ate one of those slices. Is the bottom number the slices left, or all the slices in the whole pizza?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ben cut a sandwich into 3 parts. One part is big and two parts are small. Is the big part 1/3 of the sandwich?",
+        "options": [{"text": "No, the parts are not equal"}, {"text": "Yes"}],
+        "answer": 0,
+        "hints": [
+          "What has to be true about the parts for each one to be a third?",
+          "Are Ben's parts all the same size?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The strips are all the same length. Which unit fraction is the biggest part?",
+        "options": [{"text": "1/8"}, {"text": "1/3"}, {"text": "1/6"}],
+        "answer": 1,
+        "hints": [
+          "Think of your fraction strips. Which strip was cut into the fewest parts?",
+          "When the same whole is cut into fewer equal parts, is each part bigger or smaller?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "A unit fraction names just one equal part. Sort the fractions.",
+        "bins": [{"text": "Unit fraction"}, {"text": "Not a unit fraction"}],
+        "items": [
+          {"text": "1/3", "bin": 0},
+          {"text": "2/3", "bin": 1},
+          {"text": "1/8", "bin": 0},
+          {"text": "5/6", "bin": 1},
+          {"text": "1/2", "bin": 0}
+        ],
+        "hints": [
+          "Look at the top number of each fraction. How many parts does it name?",
+          "A unit fraction has 1 on top. Which fractions have 1 on top?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You named one equal part of a whole with a unit fraction.",
+        "offscreen": "At snack time, cut something into equal parts and name one part: 1/2, 1/4 or 1/8."
+      }
+    ]
+  }
+}

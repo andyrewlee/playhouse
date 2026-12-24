@@ -1,0 +1,138 @@
+{
+  "id": "g6-h03-l01",
+  "order": 1,
+  "title": "Cities of the Indus",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.His.10.6-8", "D2.His.12.6-8"],
+  "objective": "Your child sorts what Indus finds show, suggest and can't tell us, names limits of the record, and writes questions that further sources might answer.",
+  "objectiveChild": "I can say what evidence shows, what it can't tell us, and what I would look for next.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "8 evidence cards copied from the lesson",
+    "Paper and a pencil",
+    "Ruler, scissors and cardboard",
+    "A bar of soap or modeling clay, and a toothpick",
+    "A bag with 8 small household objects"
+  ],
+  "vocabulary": [
+    { "word": "evidence", "meaning": "Facts or finds that help to show whether something is true." },
+    { "word": "seal", "meaning": "A carved stamp pressed into clay to mark something as yours." },
+    { "word": "script", "meaning": "A system of written signs." },
+    { "word": "undeciphered", "meaning": "Not yet worked out, so nobody can read it." },
+    { "word": "standard", "meaning": "A size, weight or rule that everybody agrees to use." }
+  ],
+  "prerequisites": ["g6-h02-l04"],
+  "checks": [
+    {
+      "id": "g6-h03-l01-c1",
+      "prompt": "Say: 'A book says that the Priest-King ruled Mohenjo-daro from his palace. What do you say to that? How far does the evidence really go?'",
+      "lookFor": "Says that the name is a guess, that no clear palace has been found and that the script can't be read, but still names something the finds do show.",
+      "ifNotYet": "Take one evidence card a day and say one thing it shows, one it suggests and one it can't tell us.",
+      "standards": ["D2.His.10.6-8"],
+      "milestone": "Explains the limits of what survives from the past."
+    },
+    {
+      "id": "g6-h03-l01-c2",
+      "prompt": "Say: 'Indus seals turned up in Mesopotamia. What new questions does that make you ask? Where would you look for answers?'",
+      "lookFor": "At least two questions that evidence could settle, each with a fitting source, such as Mesopotamian tablets, graves, goods or more seals.",
+      "ifNotYet": "Put two sources side by side and finish the sentence 'This one tells me ____, so now I want to know ____.'",
+      "standards": ["D2.His.12.6-8"],
+      "milestone": "Uses several sources to find the next question and the next source."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-h03-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Cities of the Indus",
+        "instructions_parent": "Turn the cards and sheets face down first. A calculator is fine for 3. In 4 and 7, look for words like shows, may and can't tell.",
+        "items": [
+          { "type": "problem", "text": "Where were the Indus cities? What two countries is that today?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Give two reasons why we know less about the Indus people than about Egypt.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "An Indus brick is 6 cm thick and follows the usual pattern. How wide and how long is it?", "answer": "space", "space": 1.0 },
+          { "type": "problem", "text": "\"The weights prove that one king ruled all the cities.\" What do the weights show? What can't they tell us?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Why is \"Great Granary\" a poor name for the building at Mohenjo-daro?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Write a question about the Indus seals that a new find might answer. What find would it be?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "In the year 4000, diggers find a room full of round metal disks with holes in the middle. They can't read the labels. They name it \"the Hall of Sun Worship\". Give a different explanation, and one more source that would help them decide.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Draw a seal with an animal and four made-up signs. Under it write one thing a finder could be sure of and one that they couldn't.", "answer": "space", "space": 2.2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "The Indus cities had drains, wells and straight streets, and a script that nobody can read. What can we still find out?", "show": [{ "text": "bricks" }, { "text": "weights" }, { "text": "seals" }] },
+      {
+        "type": "sort",
+        "say": "Which of these can diggers see, and which is somebody's idea?",
+        "bins": [{ "text": "We can see it" }, { "text": "It's an idea" }],
+        "items": [
+          { "text": "The drains were covered", "bin": 0 },
+          { "text": "The statue shows a king", "bin": 1 },
+          { "text": "The seal has five signs", "bin": 0 },
+          { "text": "The hall was for storing grain", "bin": 1 }
+        ],
+        "hints": ["Could you point to it with a finger?", "You can point to a drain or count signs. You can't point to 'king' on a broken statue."]
+      },
+      {
+        "type": "choose",
+        "say": "Indus bricks go 1 to 2 to 4. Which brick follows the pattern?",
+        "options": [
+          { "text": "5 cm, 10 cm, 15 cm" },
+          { "text": "8 cm, 10 cm, 12 cm" },
+          { "text": "8 cm, 16 cm, 32 cm" }
+        ],
+        "answer": 2,
+        "hints": ["Double the first number. Then double again.", "Twice 8 is 16. What is twice 16?"]
+      },
+      {
+        "type": "choose",
+        "say": "What would help most to crack the Indus script?",
+        "options": [
+          { "text": "The same message in the Indus script and in one we can read" },
+          { "text": "A prettier seal" },
+          { "text": "Another seal with two signs" }
+        ],
+        "answer": 0,
+        "hints": ["What helped people read Egyptian?", "The Rosetta Stone gave the same text in more than one script."]
+      },
+      {
+        "type": "choose",
+        "say": "No palace has been found at Mohenjo-daro. What can we fairly say?",
+        "options": [
+          { "text": "Everybody was equal" },
+          { "text": "We don't have clear evidence of a king" },
+          { "text": "There was certainly no ruler" }
+        ],
+        "answer": 1,
+        "hints": ["Has the whole city been dug up?", "Not finding something isn't the same as proving it wasn't there."]
+      },
+      {
+        "type": "sort",
+        "say": "What could help most to answer each question?",
+        "bins": [{ "text": "bones and seeds" }, { "text": "seals found abroad" }, { "text": "walls and bricks" }],
+        "items": [
+          { "text": "Did they trade far away?", "bin": 1 },
+          { "text": "How did they build?", "bin": 2 },
+          { "text": "What did they eat?", "bin": 0 }
+        ],
+        "hints": ["What is left over after a meal?", "Something from the Indus, found far away, must have been carried there."]
+      },
+      {
+        "type": "choose",
+        "say": "Which question could a new find really settle?",
+        "options": [
+          { "text": "Was it the best city ever?" },
+          { "text": "Were they nicer than us?" },
+          { "text": "Did they grow cotton?" }
+        ],
+        "answer": 2,
+        "hints": ["What could you hold in your hand as proof?", "Cotton threads or seeds can survive. 'Best' and 'nicer' can't be dug up."]
+      },
+      { "type": "done", "say": "You know how to say 'we don't know' like a scientist, and then ask the next question!", "offscreen": "Choose one thing from your room. What would it show about you, and what could it never tell?" }
+    ]
+  }
+}

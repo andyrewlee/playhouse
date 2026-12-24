@@ -1,0 +1,180 @@
+{
+  "id": "g6-w03-l03",
+  "order": 3,
+  "title": "Comparing a story and a poem",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.6.9.a"],
+  "objective": "Your child reads a short story and a poem that share a theme and writes an analysis comparing how the two genres approach it. They make a claim about both texts, support it with exact quotations from each, explain each piece of evidence, and show how the story's tools (characters, dialogue, events) and the poem's tools (images, repetition, line breaks) shape the message differently.",
+  "objectiveChild": "I can write about how a story and a poem approach the same theme, using evidence from both texts.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The story The Measuring Door and the poem Same Moon in this lesson, copied or printed in large type",
+    "Masking tape",
+    "A hardback book",
+    "Two place mats",
+    "Sticky notes",
+    "12 small cards",
+    "Two highlighters in different colors",
+    "Lined paper",
+    "A blank sheet of paper",
+    "A pencil",
+    "A book your child has read that also has a film, picture book, song or poem on a similar theme"
+  ],
+  "vocabulary": [
+    {"word": "theme", "meaning": "The big message or lesson about life that a text shows, not just what it is about."},
+    {"word": "genre", "meaning": "A kind of writing, such as a story, a poem, a play or an article."},
+    {"word": "stanza", "meaning": "A group of lines in a poem, like a paragraph in a story."},
+    {"word": "symbol", "meaning": "An object in a text that stands for a bigger idea, like the tape standing for Amara's memories."},
+    {"word": "image", "meaning": "Words that help you see, hear, taste, smell or feel something."},
+    {"word": "analysis", "meaning": "Writing that explains how and why a text works, with evidence."}
+  ],
+  "prerequisites": ["g6-w03-l02", "g5-w03-l03"],
+  "checks": [
+    {
+      "id": "g6-w03-l03-c1",
+      "prompt": "Say: 'Write a paragraph that compares how The Measuring Door and Same Moon approach the theme of moving. Make a claim about both, use at least one exact quotation from each, explain each one, and say how the story and the poem get there differently.'",
+      "lookFor": "A claim about both texts; at least one exact quotation from each, in quotation marks (with a slash for a poem line break); an explanation after each; and a sentence about form, such as the story using characters, dialogue and the tape while the poem uses images, repetition and a turn. A strong answer notes the small difference in message (carrying what matters versus things that are already there).",
+      "ifNotYet": "Fill the T-chart together one row at a time (the start, the change, the ending, the tools), then write the paragraph from the chart with the sentence frame from day 1, step 5.",
+      "standards": ["W.6.9.a"],
+      "milestone": "Writes an analysis that compares how texts in different genres approach a similar theme, with evidence from each."
+    },
+    {
+      "id": "g6-w03-l03-c2",
+      "prompt": "With a book your child has read and its film (or a picture book, song or poem on a similar theme), say: 'What theme do these share? Write a comparison paragraph with evidence from each and a sentence on how the two forms approach the theme differently.'",
+      "lookFor": "A shared theme stated as a message about life; specific evidence from each version (a quotation from the book and a described scene, line or image from the other); explanations; and a clear point about form, such as the film using music and actors' faces where the book uses a character's thoughts.",
+      "ifNotYet": "Play Book and film face-off with the T-chart, then write the paragraph together, one sentence for each part of the frame.",
+      "standards": ["W.6.9.a"],
+      "milestone": "Compares texts in different forms on how they approach similar themes, in writing, with evidence."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-w03-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Comparing a story and a poem",
+        "instructions_parent": "Reread the story and the poem together. Then read each item aloud; your child writes the answers.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "In one sentence each, what is The Measuring Door about on the surface, and what is its theme?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Find a line in Same Moon that is repeated with a small change. What does the repetition add?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Where does the poem turn? Which word signals it?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name two tools the story uses that the poem does not, with an example of each.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Farah's claim: \"In both texts, the new home feels strange at first.\" Give one quotation from each text that supports Farah's claim.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Diego says the two texts have exactly the same theme. How are the two themes slightly different? Use the idea of packing in your answer.", "answer": "lines", "lines": 3},
+          {"type": "write", "text": "Write a comparison paragraph about a book you have read and its film (or a picture book, song or poem on a similar theme): a claim about both, evidence from each, explanations, and a sentence on how the two forms approach the theme differently.", "lines": 7}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read The Measuring Door and Same Moon together before this game. Your child names the shared theme, sorts details by text, picks the sentence that compares the two approaches, chooses evidence for a claim, finds how the two messages differ and orders the parts of a comparison paragraph.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A story and a poem can share a theme but take different roads to get there. Your job is to compare the roads, with evidence.",
+        "show": {"text": "Same theme. Different tools. Evidence from both."}
+      },
+      {
+        "type": "choose",
+        "say": "What theme do The Measuring Door and Same Moon share?",
+        "options": [
+          {"text": "Moving feels like losing home at first, but something familiar makes the new place feel right."},
+          {"text": "Masking tape is useful for measuring."},
+          {"text": "The moon is round and plain."}
+        ],
+        "answer": 0,
+        "hints": [
+          "A theme is a message about life, not one detail from the text.",
+          "Two choices are details from just one text. Which one is a message both texts show?"
+        ],
+        "praise": "Yes. That message is about life, and both texts show it."
+      },
+      {
+        "type": "sort",
+        "say": "Which text does each detail come from?",
+        "bins": [{"text": "The Measuring Door"}, {"text": "Same Moon"}],
+        "items": [
+          {"text": "A strip of masking tape rolled around a pencil", "bin": 0},
+          {"text": "Buses sighing and a neighbor's radio", "bin": 1},
+          {"text": "Dialogue between Amara and her mother", "bin": 0},
+          {"text": "The same moon above the old backyard fence", "bin": 1},
+          {"text": "A repeated line about the wrong place", "bin": 1},
+          {"text": "Photographing the pantry door", "bin": 0}
+        ],
+        "hints": [
+          "The story has characters who talk and do things. The poem has one speaker who notices sounds and sights.",
+          "Tape, a pantry door and a mother talking are in the story. Buses, a moon and a repeated line are in the poem."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence compares how the two texts approach the theme?",
+        "options": [
+          {"text": "Both texts are about moving."},
+          {"text": "The story uses characters, dialogue and an object Amara carries, while the poem uses images and repetition to show the feeling in a few lines."},
+          {"text": "The poem is shorter than the story."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Comparing the approach means naming the tools each text uses.",
+          "One choice only names the topic, and one only names the length. Which one names tools from both texts?"
+        ],
+        "praise": "Right. It names the story's tools and the poem's tools side by side."
+      },
+      {
+        "type": "choose",
+        "say": "Claim: in the poem, the new home feels strange at first. Which quotation is the best evidence?",
+        "options": [
+          {"text": "\"Even the tap water / tastes like somebody else's.\""},
+          {"text": "\"found it waiting, round and plain\""},
+          {"text": "\"Some things you don't have to pack.\""}
+        ],
+        "answer": 0,
+        "hints": [
+          "The claim is about the beginning, before the speaker feels better. Which line shows something feeling wrong?",
+          "Two choices come after the turn at But tonight, when the speaker feels better."
+        ],
+        "praise": "Yes. Even the water feels like it belongs to someone else. That shows strange, exactly."
+      },
+      {
+        "type": "choose",
+        "say": "How are the two messages slightly different?",
+        "options": [
+          {"text": "There is no difference at all."},
+          {"text": "The story is happy and the poem is sad."},
+          {"text": "The story says you carry what matters with you, and the poem says some things don't need carrying because they are already there."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Think about packing. What does Amara put in her pocket? What does the speaker say about the moon?",
+          "Both texts end feeling better, so they aren't happy against sad. The poem says It was here all along."
+        ],
+        "praise": "Yes. Amara carries the tape, but the moon was already there. Noticing that is real analysis."
+      },
+      {
+        "type": "order",
+        "say": "Put the parts of a comparison paragraph in order.",
+        "items": [
+          {"text": "A claim about both texts"},
+          {"text": "Evidence from the story"},
+          {"text": "What the story evidence shows"},
+          {"text": "Evidence from the poem"},
+          {"text": "What the poem evidence shows"},
+          {"text": "How the story and the poem approach the theme differently"}
+        ],
+        "hints": [
+          "Start with the claim. Each piece of evidence is followed by its explanation.",
+          "The story comes before the poem, as on our chart, and the big comparison of the forms closes the paragraph."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You compared a story and a poem like a literary critic!",
+        "offscreen": "Next time you watch a film of a book you know, tell a grown-up one thing the film did that the book could not."
+      }
+    ]
+  }
+}

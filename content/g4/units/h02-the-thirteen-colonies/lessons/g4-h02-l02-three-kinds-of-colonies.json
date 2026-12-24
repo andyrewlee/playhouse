@@ -1,0 +1,138 @@
+{
+  "id": "g4-h02-l02",
+  "order": 2,
+  "title": "Three kinds of colonies",
+  "strand": "history",
+  "domain": "Economics",
+  "standards": ["D2.Geo.4.3-5", "D2.Eco.4.3-5"],
+  "objective": "Your child maps the New England, Middle and Southern colonies and compares their land, goods and work. They use a trading puzzle to show why places specialize and trade, and explain how people's beliefs and skills changed the places where they lived.",
+  "objectiveChild": "I can compare the three groups of colonies and explain why people specialize and trade.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "24 coins or dry beans",
+    "2 plates",
+    "24 small slips of paper",
+    "Paper and a pencil",
+    "3 crayons",
+    "A die",
+    "A map of the east coast of the United States",
+    "6 things from around the house with labels"
+  ],
+  "vocabulary": [
+    { "word": "region", "meaning": "A group of places that have something important in common." },
+    { "word": "specialize", "meaning": "To put most of your work into the thing you do best." },
+    { "word": "trade", "meaning": "To give something you have for something you want." },
+    { "word": "cash crop", "meaning": "A plant grown to sell, not to eat at home." },
+    { "word": "plantation", "meaning": "A large farm that grows cash crops, in the colonies often worked by enslaved people." }
+  ],
+  "prerequisites": ["g4-h02-l01"],
+  "checks": [
+    {
+      "id": "g4-h02-l02-c1",
+      "prompt": "Say: 'Town A can catch a barrel of fish in 1 day but needs 5 days to make a barrel of flour. Town B is the other way around. What should they do? Why is that better?'",
+      "lookFor": "Town A catches fish, Town B makes flour, and they swap. Nobody spends days on the slow job, so both towns end up with more.",
+      "ifNotYet": "Set out two plates and 12 coins each and run Year 1 and Year 2 again with goods your child chooses. Count both plates out loud, then ask again on another day.",
+      "standards": ["D2.Eco.4.3-5"],
+      "milestone": "Explains why people specialize and trade."
+    },
+    {
+      "id": "g4-h02-l02-c2",
+      "prompt": "Say: 'Tell me about one group of people in the colonies. What did they believe or know how to do? What did it make them build, plant or change?'",
+      "lookFor": "A true link, such as: Puritans wanted everyone to read the Bible, so towns had someone to teach reading; or enslaved West Africans knew rice, so they shaped how it was planted and cleaned.",
+      "ifNotYet": "Reread one region's part of the passage a day and finish the sentence 'They knew ____, so they ____.' Then ask again without the passage.",
+      "standards": ["D2.Geo.4.3-5"],
+      "milestone": "Explains how culture shapes the way people use a place."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-h02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Three kinds of colonies",
+        "instructions_parent": "Put the table, map and passage away first. Your child writes from memory; read a question aloud if that helps. Coins on the table are fine for 6. In 7, look for an answer to all three parts.",
+        "items": [
+          { "type": "problem", "text": "Name the three groups of colonies, from north to south.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Which region sold mostly flour? What about its land made that possible?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What does it mean for a place to specialize?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Puritans believed everyone should read the Bible. What did they do in their towns because of that belief?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Virginia's rivers were wide and deep. Draw how a planter used the river to sell tobacco. Label your drawing.", "answer": "space", "space": 1.7 },
+          { "type": "problem", "text": "In Shell Bay, a net takes 1 day to make and a pot takes 4. In Clay Hill, a net takes 4 days and a pot takes 1. What should each town make, and why?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Who grew much of the rice in South Carolina? What skill did they bring, and what were they paid?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A family moves from a hot, wet place where everyone builds houses on stilts to a cold, dry valley. What might they keep doing the way they did at home? What will they have to change?", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "The thirteen colonies fall into three groups. Let's see what you remember about each one.", "show": [{ "text": "New England" }, { "text": "Middle" }, { "text": "Southern" }] },
+      {
+        "type": "place",
+        "say": "Put each cargo with the region that was known for selling it.",
+        "items": [{ "text": "wheat flour" }, { "text": "tobacco and rice" }, { "text": "dried cod" }],
+        "spots": [{ "text": "New England" }, { "text": "Middle" }, { "text": "Southern" }],
+        "answer": [1, 2, 0],
+        "hints": ["Which region had stony fields and lots of coast?", "Tobacco and rice need a long, warm season."]
+      },
+      {
+        "type": "choose",
+        "say": "Hill Town makes a chair in 1 day and a coat in 6. Sheep Town makes a coat in 1 day and a chair in 6. What gives both towns the most?",
+        "options": [
+          { "text": "Each town makes both things itself" },
+          { "text": "Each makes its fast thing, then they swap" },
+          { "text": "Both towns make only chairs" }
+        ],
+        "answer": 1,
+        "hints": ["Which job is slow for each town?", "How could each town get the slow thing without making it?"]
+      },
+      {
+        "type": "choose",
+        "say": "Two towns make a fair swap. What usually happens?",
+        "options": [
+          { "text": "Both end up better off" },
+          { "text": "One wins, so the other must lose" },
+          { "text": "Nothing changes" }
+        ],
+        "answer": 0,
+        "hints": ["Would a town say yes to a swap that made it worse off?", "Each side gives something easy for it to make and gets something hard for it to make."]
+      },
+      {
+        "type": "choose",
+        "say": "Puritans believed everyone should read the Bible. What did that lead to in Massachusetts towns?",
+        "options": [
+          { "text": "Bigger fishing boats" },
+          { "text": "Rice fields" },
+          { "text": "Someone paid to teach reading" }
+        ],
+        "answer": 2,
+        "hints": ["What would children need in order to read the Bible?", "Think about what a town with fifty households had to do by law."]
+      },
+      {
+        "type": "sort",
+        "say": "Is it something about the land, or something people brought with them?",
+        "bins": [{ "text": "The land" }, { "text": "People brought it" }],
+        "items": [
+          { "text": "stony soil", "bin": 0 },
+          { "text": "knowing how to clean rice", "bin": 1 },
+          { "text": "deep rivers", "bin": 0 },
+          { "text": "a belief about reading", "bin": 1 }
+        ],
+        "hints": ["Would it be there if no ship had ever come?", "Skills and beliefs travel in people's heads."]
+      },
+      {
+        "type": "choose",
+        "say": "Which is true about slavery in the thirteen colonies?",
+        "options": [
+          { "text": "It was only in Virginia" },
+          { "text": "It became legal in all thirteen" },
+          { "text": "It was legal only in the South" }
+        ],
+        "answer": 1,
+        "hints": ["Think about New York as well as South Carolina.", "It was largest in the South. Does that mean it was only there?"]
+      },
+      { "type": "done", "say": "You know why each region sold different things, and who did the work.", "offscreen": "Find one thing in the kitchen that came from far away. Why do you think it was grown or made there?" }
+    ]
+  }
+}

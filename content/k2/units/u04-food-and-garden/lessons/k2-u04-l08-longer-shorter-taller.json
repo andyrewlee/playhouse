@@ -1,0 +1,156 @@
+{
+  "id": "k2-u04-l08",
+  "order": 8,
+  "title": "Longer, Shorter, Taller",
+  "strand": "math",
+  "domain": "measurement-data",
+  "standards": ["K.MD.A.1", "K.MD.A.2"],
+  "skills": ["md-compare-direct", "md-attributes-describe"],
+  "foundations": ["ELOF P-MATH 8", "CA PLF Measurement 1.1", "CA PLF Measurement 1.2"],
+  "objective": "I can line up the ends to find which is longer, shorter or taller.",
+  "objectiveChild": "I can line up the ends to find which is longer, shorter or taller.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "a basket of long kitchen and garden things (a carrot, a banana, a celery stick or green bean, a wooden spoon, a fork, a crayon, two pencils of the same length, two ribbons or pieces of yarn)",
+    "a piece of yarn or string cut as long as a carrot (the \"garden worm\")",
+    "3 stuffed animals of different heights",
+    "blocks"
+  ],
+  "manipulatives": ["sort-mats", "ten-frame", "shape-cards"],
+  "vocabulary": [
+    "long",
+    "longer",
+    "longest",
+    "short",
+    "shorter",
+    "shortest",
+    "tall",
+    "taller",
+    "tallest",
+    "same length",
+    "line up the ends",
+    "starting line",
+    "compare",
+    "longer than",
+    "shorter than",
+    "taller than"
+  ],
+  "review": ["k2-u03-l08", "k2-u04-l07", "k2-u02-l07", "k2-u04-l05"],
+  "checks": [
+    {
+      "id": "k2-u04-l08-check",
+      "prompt": "During the Day 2 line-up or the worm hunt, hand your child two things that are close in length (a spoon and a fork), not lined up. \"Which is longer? How do you know?\" Then two stuffed animals: \"Which is taller?\" Then two equal pencils, shifted: \"Which is longer?\"",
+      "lookFor": "Lines up the ends without a reminder, picks correctly, and says a \"longer than / shorter than / taller than\" sentence. Finds that the shifted pencils are the same.",
+      "ifNotYet": "Almost: Picks correctly after a reminder to line up the ends, or answers with one word (\"that one\") instead of a sentence.\nNot yet: Picks the one that sticks out farther even after lining up together, or mixes up long and short.",
+      "standards": ["K.MD.A.1", "K.MD.A.2"],
+      "ifEasy": "Order 4 or 5 things from shortest to longest.",
+      "milestone": "Compares two objects by lining up the ends on a starting line and says which is longer, shorter or taller in a sentence, in 4 of 5 tries on 2 different days, in 2 formats (the kitchen basket or worm hunt, and the app or printable)."
+    }
+  ],
+  "printablePdfs": ["printables/u04/k2-u04-l08.pdf"],
+  "printableSpec": {
+    "page_title": "Longer, Shorter, Taller",
+    "instructions_for_parent": "Read each line aloud. Before your child circles, point out that the pictures stand on the same line, so the bottoms are lined up and it's fair to compare. Ask your child to say a sentence: 'This one is taller than that one.'",
+    "sections": [
+      {
+        "type": "size_compare",
+        "prompt": "All the sunflowers stand on the same ground. Circle the tallest sunflower.",
+        "pictures": ["sunflower", "sunflower", "sunflower"],
+        "sizes": [0.6, 1, 0.8],
+        "ask": "tallest"
+      },
+      {
+        "type": "size_compare",
+        "prompt": "Circle the shortest tree.",
+        "pictures": ["tree", "tree", "tree"],
+        "sizes": [0.9, 0.5, 0.7],
+        "ask": "shortest"
+      },
+      {
+        "type": "size_compare",
+        "prompt": "Circle the longest carrot.",
+        "pictures": ["carrot", "carrot", "carrot"],
+        "sizes": [0.6, 0.8, 1],
+        "ask": "longest"
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Draw a long, long worm and a short worm. Start them on the same line. Tell a grown-up which is longer.",
+        "lines": 0
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Draw something taller than you. Draw yourself next to it.",
+        "lines": 0
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "To compare, line up the ends at the start. Then look at the other end.",
+        "show": {"picture": "carrot"}
+      },
+      {
+        "type": "show",
+        "say": "The one that goes farther is longer. The other one is shorter.",
+        "show": {"picture": "pencil"}
+      },
+      {
+        "type": "choose",
+        "say": "Which is taller, a tree or a flower?",
+        "hints": ["Which one grows up higher, past the house?"],
+        "options": [{"picture": "tree"}, {"picture": "tulip"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Which is longer, a car or a train?",
+        "hints": ["Which one is made of lots of cars joined together?"],
+        "options": [{"picture": "car"}, {"picture": "train"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Which is shorter, an elephant or a mouse?",
+        "hints": ["Which one could fit in your hand?"],
+        "options": [{"picture": "elephant"}, {"picture": "mouse"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Which is longer, a bus or a bike?",
+        "hints": ["Which one holds lots of people sitting in rows?"],
+        "options": [{"picture": "bike"}, {"picture": "bus"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Mouse, dog, house. Which is tallest?",
+        "hints": ["Which one could a dog and a mouse both fit inside?"],
+        "options": [{"picture": "mouse"}, {"picture": "dog"}, {"picture": "house"}],
+        "answer": 2
+      },
+      {
+        "type": "sort",
+        "say": "Is it long or short? Sort them.",
+        "bins": [{"text": "long"}, {"text": "short"}],
+        "items": [
+          {"picture": "train", "bin": 0},
+          {"picture": "ant", "bin": 1},
+          {"picture": "snake", "bin": 0},
+          {"picture": "bee", "bin": 1}
+        ]
+      },
+      {
+        "type": "show",
+        "say": "Now stand back to back with a grown-up. Who is taller?",
+        "show": {"picture": "family"}
+      },
+      {"type": "done", "say": "You lined up the ends to compare. Great measuring!"}
+    ]
+  }
+}

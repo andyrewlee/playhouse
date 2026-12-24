@@ -1,0 +1,135 @@
+{
+  "id": "k1-u06-m1",
+  "order": 1,
+  "title": "Numerals 4 and 5",
+  "strand": "math",
+  "domain": "numerals",
+  "week": 21,
+  "standards": ["K.CC.A.3", "K.CC.B.4.a"],
+  "skills": ["cc-numeral-recognize"],
+  "foundations": ["P-MATH 5", "P-MATH 3"],
+  "objective": "Matches the numerals 4 and 5 to groups of that many.",
+  "objectiveChild": "This sign says 4. Four cars can park here!",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "numeral cards 1 to 5 (to print)",
+    "dot cards 4 and 5 (to print)",
+    "10 counters or toy cars (to print)",
+    "5-circle counting mat (to print)",
+    "a cup",
+    "4 feeling faces",
+    "the Parking Lot page (to print)"
+  ],
+  "manipulatives": ["numeral-cards", "dot-cards", "counters", "counting-mats"],
+  "vocabulary": ["four", "five", "number", "how many", "match"],
+  "review": ["k1-u05-m2"],
+  "prerequisites": ["k1-u05-m2", "k1-u05-m1"],
+  "checks": [
+    {
+      "id": "k1-u06-m1-check",
+      "prompt": "In a review session next week, put out the 4 and 5 cards. Build 4 cars and ask, Which number matches? Then build 5 and ask again.",
+      "lookFor": "your child counts and picks the right numeral both times, with no help.",
+      "ifNotYet": "Not yet looks like: your child picks the wrong card, or guesses without counting. If not yet, play Parking Lot with just 4 for a few days, then add 5. The skill is secure only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.",
+      "standards": ["K.CC.A.3", "K.CC.B.4.a"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u06-m1.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Parking Lot",
+        "skill_ids": ["cc-numeral-recognize"],
+        "instruction_for_parent": "Each lot has a number sign and that many big spots. Your child parks one counter or car in each spot, counting aloud, then says how many.",
+        "layout": "mat",
+        "items": [
+          {"numeral": 4, "spots": 4, "pictures": ["car"], "task": "park 4 cars, say how many"},
+          {"numeral": 5, "spots": 5, "pictures": ["car"], "task": "park 5 cars, say how many"}
+        ]
+      },
+      {
+        "title": "Which Group Matches?",
+        "skill_ids": ["cc-numeral-recognize"],
+        "instruction_for_parent": "Point to the number. Count each group with your child. They put a counter on the group that matches.",
+        "layout": "pairs",
+        "items": [
+          {
+            "numeral": 4,
+            "pictures": ["bus", "bus"],
+            "counts": [4, 2],
+            "task": "counter on the group of 4"
+          },
+          {
+            "numeral": 5,
+            "pictures": ["boat", "boat"],
+            "counts": [2, 5],
+            "task": "counter on the group of 5"
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. Today: the numbers 4 and 5. Park 4 toy cars together first.",
+    "screens": [
+      {
+        "type": "choose",
+        "say": "This is 5. 1, 2, 3, 4, 5!",
+        "hints": [
+          "Let's watch again.",
+          "Count the cars with me.",
+          "1, 2, 3, 4, 5. Five cars match the 5."
+        ],
+        "praise": "Five cars match the 5.",
+        "parentCard": "Count aloud with the screen and show 5 fingers.",
+        "options": [{"numeral": 5}, {"picture": "cars-5"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "This is 4. Tap the group that matches.",
+        "hints": [
+          "Hmm, let's look again.",
+          "Count each group. Which has four?",
+          "This group has 1, 2, 3, 4. Tap it."
+        ],
+        "praise": "You counted four cars. They match the 4.",
+        "parentCard": "Ask: How do you know it's four?",
+        "options": [{"picture": "cars-4"}, {"picture": "cars-2"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "This is 5. Tap the group that matches.",
+        "hints": [
+          "Hmm, let's look again.",
+          "Count each group. Which has five?",
+          "This group has five. Tap it."
+        ],
+        "praise": "You found five boats to match the 5.",
+        "parentCard": "Touch each boat with your child as they count.",
+        "options": [{"picture": "boats-2"}, {"picture": "boats-5"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Five buses. Tap the number 5.",
+        "hints": [
+          "Hmm, let's look again.",
+          "Count the buses. Then find that number.",
+          "Five buses. Here is the 5. Tap it."
+        ],
+        "praise": "Five buses, number 5. You matched them.",
+        "parentCard": "Ask: Can you find a 5 in our house?",
+        "options": [{"numeral": 4}, {"numeral": 5}],
+        "answer": 1
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's play Parking Lot with real cars.",
+        "offscreen": "Parking Lot"
+      }
+    ]
+  }
+}

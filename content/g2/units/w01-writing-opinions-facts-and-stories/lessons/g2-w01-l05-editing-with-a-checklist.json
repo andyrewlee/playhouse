@@ -1,0 +1,141 @@
+{
+  "id": "g2-w01-l05",
+  "order": 5,
+  "title": "Editing with a checklist",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.2.5", "W.2.2"],
+  "objective": "With your support, your child edits an informative piece with a four-part checklist (capitals, end marks, spelling of known words, and whether each sentence makes sense), checking one thing at a time. While editing, your child also strengthens the piece: keeping it on its topic, keeping opinions out and making sure key words are defined.",
+  "objectiveChild": "I can check my writing one thing at a time and fix capitals, end marks and spelling, and make sure my facts piece stays on its topic.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A sticky note for the fridge",
+    "The two versions of Frogs in this lesson, copied or printed in large type",
+    "An index card for the editor's window and checklist",
+    "Scissors",
+    "A marker",
+    "Your child's informative piece from lesson 2",
+    "A red or green pencil for editing",
+    "A list of words your child knows how to spell, or a word wall"
+  ],
+  "vocabulary": [
+    {"word": "edit", "meaning": "To fix how the writing looks and reads: capital letters, end marks and spelling."},
+    {"word": "checklist", "meaning": "A list of things to check, one at a time, so nothing is missed."},
+    {"word": "end mark", "meaning": "The mark at the end of a sentence: a period, a question mark or an exclamation point."},
+    {"word": "capital letter", "meaning": "A big letter, used to start a sentence, a name and the word I."}
+  ],
+  "prerequisites": ["g2-w01-l04", "g2-w01-l02"],
+  "checks": [
+    {
+      "id": "g2-w01-l05-c1",
+      "prompt": "Write this on paper and hand it over: 'my cat likes to sleep in the sun. do you have a cat. she sleeps all day becuz she is old' Say: 'Edit it with your checklist.'",
+      "lookFor": "Capitals on My, Do; a question mark after 'Do you have a cat'; a period at the end; 'becuz' fixed to because. Your child checks one thing at a time.",
+      "ifNotYet": "Do one pass together for capitals only, then one for end marks only. Let your child do the spelling pass alone. Try a new paragraph the next day.",
+      "standards": ["W.2.5"],
+      "milestone": "Finds and fixes at least 4 of the 5 mistakes with the checklist as the only support."
+    },
+    {
+      "id": "g2-w01-l05-c2",
+      "prompt": "Hand your child their informative piece from lesson 2. Say: 'Edit it with your checklist. Then check: is every sentence a fact about the topic, and is a special word defined?'",
+      "lookFor": "Edits in colored pencil for capitals, end marks and known spelling, any opinion or off-topic sentence taken out, and a definition present or added.",
+      "ifNotYet": "Work through the checklist together, one item a day for two days, and add the definition together with the frame 'A ___ is ___.'",
+      "standards": ["W.2.5", "W.2.2"],
+      "milestone": "Edits with the checklist and keeps the piece all facts, on its topic, with a definition, with only light reminders."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-w01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Editing with a checklist",
+        "instructions_parent": "Read each item aloud. Your child writes the fixed sentence or word on the line, circles an answer, and finishes editing their lesson 2 piece on its own page.",
+        "items": [
+          {"type": "problem", "text": "Add the capitals to Hiroshi's note: \"my friend omar and i went to the zoo.\"", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Grandpa texted: \"What time is the game\" Which end mark?", "choices": [".", "?", "!"]},
+          {"type": "choice", "text": "Lina is making a sign for the door: \"We won the game\" Which end mark?", "choices": [".", "?", "!"]},
+          {"type": "problem", "text": "Fix the spelling: \"Thay went to the park.\"", "answer": "box"},
+          {"type": "problem", "text": "Fix the spelling: \"I like it becuz it is fun.\"", "answer": "box"},
+          {"type": "choice", "text": "Which sentence doesn't belong in a facts piece about the sun?", "choices": ["\"The sun is a star.\"", "\"The sun gives Earth light and heat.\"", "\"Sunny days are the best.\""]},
+          {"type": "problem", "text": "Edit this with all four passes: \"the moon goes around the earth. it looks different on different nights. do you see it tonight\"", "answer": "lines", "lines": 3},
+          {"type": "oral", "text": "Finish editing your own informative piece from lesson 2 with passes 3 and 4. Make sure a special word is defined."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read both versions of Frogs together before this game. Your child spots capitals, end marks and spelling, and keeps a facts piece on track.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Editors check one thing at a time: capitals, end marks, spelling, and does it make sense.",
+        "show": {"text": "Capitals. End marks. Spelling. Makes sense."}
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is written correctly?",
+        "options": [{"text": "The tadpole grew two legs."}, {"text": "the tadpole grew two legs."}, {"text": "The tadpole grew two legs"}],
+        "answer": 0,
+        "hints": [
+          "Check the first letter. Then check the end of the sentence.",
+          "Which one has a capital at the start and a period at the end?"
+        ],
+        "praise": "Yes! A capital at the start and a period at the end."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence has the right end mark?",
+        "options": [{"text": "Have you ever heard a frog sing at night."}, {"text": "Have you ever heard a frog sing at night"}, {"text": "Have you ever heard a frog sing at night?"}],
+        "answer": 2,
+        "hints": [
+          "Read it out loud. Is it telling something, or asking something?",
+          "A sentence that asks needs a question mark."
+        ],
+        "praise": "Right. It asks the reader something, so it ends with a question mark."
+      },
+      {
+        "type": "choose",
+        "say": "The frog hops away ___ a bird comes near. Which spelling is right?",
+        "options": [{"text": "wen"}, {"text": "when"}, {"text": "whin"}],
+        "answer": 1,
+        "hints": [
+          "This word begins with the same two letters as what and where.",
+          "Look for w and h together at the start."
+        ],
+        "praise": "Yes. When is spelled w, h, e, n."
+      },
+      {
+        "type": "sort",
+        "say": "Sort the sentences. Does each one need a fix, or is it correct?",
+        "bins": [{"text": "Needs a fix"}, {"text": "Correct"}],
+        "items": [
+          {"text": "frogs can jump far.", "bin": 0},
+          {"text": "Tadpoles live in water.", "bin": 1},
+          {"text": "Where do frogs sleep.", "bin": 0},
+          {"text": "Frogs eat insects.", "bin": 1}
+        ],
+        "hints": [
+          "Check each one for a capital at the start and the right end mark.",
+          "Is Where do frogs sleep telling or asking? What mark does it need?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sofia's frog piece says: Frogs are the best animals. What should she do with that sentence?",
+        "options": [{"text": "Take it out, because an informative piece teaches facts."}, {"text": "Add a capital letter."}, {"text": "Add an exclamation point."}],
+        "answer": 0,
+        "hints": [
+          "Is Frogs are the best animals a fact or an opinion?",
+          "An informative piece teaches facts. Does an opinion belong?"
+        ],
+        "praise": "Yes. It is an opinion, so it comes out of a facts piece."
+      },
+      {
+        "type": "done",
+        "say": "You edited like a real editor!",
+        "offscreen": "Check a sentence a grown-up writes for you: capitals, end marks and spelling."
+      }
+    ]
+  }
+}

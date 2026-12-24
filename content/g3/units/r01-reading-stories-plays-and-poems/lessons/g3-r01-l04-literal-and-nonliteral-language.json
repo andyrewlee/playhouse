@@ -1,0 +1,185 @@
+{
+  "id": "g3-r01-l04",
+  "order": 4,
+  "title": "Literal and nonliteral language",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.3.4"],
+  "objective": "Your child works out what words and phrases mean as they are used in a story. They tell literal language, which means exactly what it says, from nonliteral language such as butterflies in my stomach or break a leg, and use the story around a phrase to explain what it really means.",
+  "objectiveChild": "I can tell when words mean exactly what they say and when they mean something else, and explain what they mean in the story.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The story Break a Leg, Eli in this lesson",
+    "A stuffed animal",
+    "A sock",
+    "Two highlighters in different colors",
+    "Eight index cards",
+    "Paper",
+    "Crayons",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "literal", "meaning": "Meaning exactly what the words say."},
+    {"word": "nonliteral", "meaning": "Meaning something different from what the words say, to make a picture or a feeling."},
+    {"word": "idiom", "meaning": "A saying that means something different from its words, like a piece of cake for easy."},
+    {"word": "context", "meaning": "The words and sentences around a word that help you work out what it means."}
+  ],
+  "prerequisites": ["g3-r01-l03", "g2-r01-l05"],
+  "checks": [
+    {
+      "id": "g3-r01-l04-c1",
+      "prompt": "Point to 'I have butterflies in my stomach.' Ask: 'Is that literal or nonliteral? What does Eli really mean? What words around it help you know?'",
+      "lookFor": "Nonliteral. He means he feels nervous, with a fluttery feeling inside. Clues: his heart sank when he saw the packed gym, and he whispered it.",
+      "ifNotYet": "Ask 'Could real butterflies be in his stomach? So what is he trying to tell June?' Then reread the sentence before it and ask how Eli felt when he saw the crowd.",
+      "standards": ["RL.3.4"],
+      "milestone": "Identifies a nonliteral phrase and explains its meaning using context."
+    },
+    {
+      "id": "g3-r01-l04-c2",
+      "prompt": "Ask: 'Dad says You brought the house down. Then Eli points at the straw house. How can that phrase be both literal and nonliteral here?'",
+      "lookFor": "Nonliteral: the show was a big hit and everyone loved it. Literal: Eli really did knock the cardboard straw house down.",
+      "ifNotYet": "Reread the part where Eli blows. Ask 'What happened to the straw house?' Then ask 'What does Dad mean when he lifts Eli up and says it?'",
+      "standards": ["RL.3.4"],
+      "milestone": "Explains a phrase's literal and nonliteral meanings in context."
+    },
+    {
+      "id": "g3-r01-l04-c3",
+      "prompt": "Ask your child to sort four phrases into literal and nonliteral: 'The curtain opened', 'His mind was a blank page', 'The clapping was like thunder', 'The class took a bow.'",
+      "lookFor": "Literal: The curtain opened; The class took a bow. Nonliteral: His mind was a blank page; The clapping was like thunder. Your child explains each nonliteral one.",
+      "ifNotYet": "For each phrase ask 'Could this really happen, just as it says?' Draw the literal picture of 'his mind was a blank page' together and laugh about it.",
+      "standards": ["RL.3.4"],
+      "milestone": "Sorts literal and nonliteral phrases and explains the nonliteral ones."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-r01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Literal and nonliteral language",
+        "instructions_parent": "Reread the story; your child reads it aloud and you read Mia's line. Read each task aloud; your child writes a short answer on the lines, and can circle the phrases in the story as they find them.",
+        "items": [
+          {"type": "passage"},
+          {"type": "choice", "text": "Find the sentence The curtain opened. Literal or nonliteral?", "choices": ["literal", "nonliteral"]},
+          {"type": "problem", "text": "What does \"a piece of cake\" mean? Was the play a piece of cake for Eli?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What does \"his heart sank\" mean? What made it happen?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why do actors say \"break a leg\"?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What does \"his mind was a blank page\" mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "\"Eli's cheeks burned.\" Were they on fire? What really happened, and why?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "\"The words came rushing back.\" Can words run? What does it mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "\"The clapping was like thunder.\" How was the clapping like thunder?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Sort these: The whole class took a bow. He took a deep breath. The audience roared with laughter. Literal or nonliteral?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Explain why \"You brought the house down\" is a joke with two meanings at the end.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Break a Leg, Eli together before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Literal words mean exactly what they say. Nonliteral words mean something else, to give a picture or a feeling. The story around them helps you work out the meaning.",
+        "show": {"text": "Literal or nonliteral?"}
+      },
+      {
+        "type": "choose",
+        "say": "Eli says the play will be a piece of cake. What does he mean?",
+        "options": [
+          {"text": "There will be cake after the play."},
+          {"text": "The play will be very easy."},
+          {"text": "He is hungry for breakfast."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Eli had practiced his lines every night for two weeks. How does he feel about the play that morning?",
+          "Is there any cake in the story? So what could the phrase really mean?"
+        ],
+        "praise": "Yes. A piece of cake means easy. It is nonliteral."
+      },
+      {
+        "type": "choose",
+        "say": "June says break a leg. Why does Eli look down at his legs in alarm?",
+        "options": [
+          {"text": "He hurt his leg on the stage."},
+          {"text": "His costume ripped."},
+          {"text": "For a moment, he thinks of the literal meaning."}
+        ],
+        "answer": 2,
+        "hints": [
+          "What would break a leg mean if you took the words exactly as they are?",
+          "Then Eli remembers what actors mean when they say it. What did he think at first?"
+        ],
+        "praise": "Right. Then he remembers that it means good luck."
+      },
+      {
+        "type": "sort",
+        "say": "Sort the phrases from the story. Literal or nonliteral?",
+        "bins": [{"text": "Literal"}, {"text": "Nonliteral"}],
+        "items": [
+          {"text": "The curtain opened.", "bin": 0},
+          {"text": "His heart sank.", "bin": 1},
+          {"text": "His mind was a blank page.", "bin": 1},
+          {"text": "The whole class took a bow.", "bin": 0},
+          {"text": "The clapping was like thunder.", "bin": 1}
+        ],
+        "hints": [
+          "For each one, ask: could this really happen, exactly as the words say?",
+          "Can a heart really sink like a stone? Can clapping really be thunder?"
+        ],
+        "praise": "Nice sorting. You can tell what is real and what paints a picture."
+      },
+      {
+        "type": "choose",
+        "say": "The gym was so quiet you could hear a pin drop. What does that tell you?",
+        "options": [
+          {"text": "Someone dropped a pin."},
+          {"text": "The gym was completely silent."},
+          {"text": "The gym was very loud."}
+        ],
+        "answer": 1,
+        "hints": [
+          "How loud is a tiny pin when it falls on the floor?",
+          "If you could hear something that small, how quiet would the room have to be?"
+        ],
+        "praise": "Yes. Everyone was waiting in silence for Eli."
+      },
+      {
+        "type": "choose",
+        "say": "Eli froze on stage. In this story, what does froze mean?",
+        "options": [
+          {"text": "He turned into ice."},
+          {"text": "He felt very cold."},
+          {"text": "He stopped and could not move or speak."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Read the next two sentences. What could Eli not remember?",
+          "Is the gym cold? So what happened to Eli when it was his turn?"
+        ],
+        "praise": "Right. The context tells you he got stuck, not cold."
+      },
+      {
+        "type": "choose",
+        "say": "Dad says, You brought the house down! What does he mean?",
+        "options": [
+          {"text": "The show was a big hit, and everyone loved it."},
+          {"text": "Eli broke something at home."},
+          {"text": "The gym roof fell in."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Dad lifts Eli off his feet. Is Dad happy or upset?",
+          "How did the audience react to Eli's line?"
+        ],
+        "praise": "Yes. And Eli jokes that he did it for real too, with the straw house!"
+      },
+      {
+        "type": "done",
+        "say": "You found the words that mean what they say and the ones that paint a picture!",
+        "offscreen": "Listen for one nonliteral saying today, at home or on a show, and tell your grown-up what it really means."
+      }
+    ]
+  }
+}

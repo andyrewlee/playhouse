@@ -1,0 +1,117 @@
+{
+  "id": "g1-s03-l02",
+  "order": 2,
+  "title": "Copy an animal's idea",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["1-LS1-1"],
+  "objective": "Your child keeps a paper note dry by copying how a duck's feathers shed water and overlap. They learn to start from a problem, find a living thing with a part that solves it, and copy how the part works, not how it looks.",
+  "objectiveChild": "I can solve a problem by copying how an animal or plant part works.",
+  "durationMin": 24,
+  "sessions": 3,
+  "materials": [
+    "Plain paper or a brown paper bag",
+    "Wax crayons",
+    "A cup of water and a spoon",
+    "2 paper towels",
+    "A washable marker",
+    "A tray or baking sheet",
+    "A book to prop up the tray",
+    "Tape and scissors",
+    "8 paper slips",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "feather", "meaning": "One of the light, soft parts that cover a bird." },
+    { "word": "overlap", "meaning": "To lie partly on top of the next one." },
+    { "word": "engineer", "meaning": "A person who makes things that solve problems." },
+    { "word": "copy", "meaning": "To do or make something the same way." }
+  ],
+  "prerequisites": ["g1-s03-l01"],
+  "checks": [
+    {
+      "id": "g1-s03-l02-c1",
+      "prompt": "Say: 'My lunch box keeps getting its corners bashed. Which animal or plant has a part that could give us an idea? What would you make?'",
+      "lookFor": "Names a part that protects, such as a turtle's shell or a nut's hard shell, and an idea that copies how it works.",
+      "ifNotYet": "Ask the three questions one at a time: 'What is the problem? Who already solves it? What part does it?' Try one new problem a day.",
+      "standards": ["1-LS1-1"],
+      "milestone": "Solves a problem by copying how a living thing's part works."
+    },
+    {
+      "id": "g1-s03-l02-c2",
+      "prompt": "Show the feather roof, or a drawing of it. Say: 'Show me what you copied. How do you know that it works?'",
+      "lookFor": "Points to the wax and the overlap, links them to feathers, and says the paper towel stayed dry when water was poured on.",
+      "ifNotYet": "Put one drop on plain paper and one on wax again, and slide a finger down overlapped fingers. Then ask what each of them does on the duck.",
+      "standards": ["1-LS1-1"],
+      "milestone": "Solves a problem by copying how a living thing's part works."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-s03-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Copy an animal's idea",
+        "instructions_parent": "Read each question aloud. In 6 and 8 there are many good answers. Ask \"What does that part do?\" and look for a copy that does the same job.",
+        "items": [
+          { "type": "problem", "text": "What did we copy from a duck to keep the note dry?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Water falls on plain paper and on waxed paper. What happens on each?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why should feathers, or roof tiles, lie one on top of the next?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "The fast train made a boom in tunnels. What did its makers change?", "answer": "lines", "lines": 1 },
+          { "type": "choice", "text": "Which animal would you look at for help with digging a tunnel?", "choices": ["a mole", "a butterfly", "a goldfish"] },
+          { "type": "problem", "text": "You need a bag that can hold on to a slippery fish. Draw your idea, and show which animal or plant you copied.", "answer": "space", "space": 1.6 },
+          { "type": "problem", "text": "Noah glues duck pictures on his hat to stay dry in the rain. Will it work? What should he copy instead?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Think of a problem you have at home. Which animal or plant might have a good idea for it?", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Got a problem? An animal or a plant may have a good idea for you!", "show": [{ "picture": "duck" }, { "picture": "raindrop" }] },
+      {
+        "type": "choose",
+        "say": "Why does water run off a duck?",
+        "options": [{ "text": "Ducks are too fast for rain." }, { "text": "Its feathers overlap and shed water." }, { "text": "Ducks drink all the rain." }],
+        "answer": 1,
+        "hints": ["Think of tiles on a roof. How do they lie?", "What are the feathers doing for the duck?"]
+      },
+      {
+        "type": "place",
+        "say": "Who could help with each problem?",
+        "items": [{ "text": "I need to dig." }, { "text": "I need a hard hat." }, { "text": "I need to swim fast." }],
+        "spots": [{ "text": "a turtle's shell" }, { "text": "a duck's feet" }, { "text": "a mole's claws" }],
+        "answer": [2, 0, 1],
+        "hints": ["What does each part do for its animal?", "Which part is hard? Which one is like a paddle?"]
+      },
+      {
+        "type": "choose",
+        "say": "You drip water on paper with thick crayon wax on it. What does the water do?",
+        "options": [{ "text": "It rolls off." }, { "text": "It soaks in fast." }, { "text": "It turns to ice." }],
+        "answer": 0,
+        "hints": ["Wax and water do not mix.", "The drop sits up like a bead. What if you tip the paper?"]
+      },
+      {
+        "type": "choose",
+        "say": "You want a coat that keeps you dry like a duck. What should you copy?",
+        "options": [{ "text": "the duck's quack" }, { "text": "the duck's yellow bill" }, { "text": "how its feathers work" }],
+        "answer": 2,
+        "hints": ["Which part keeps the duck dry?", "Copy the part that does the job."]
+      },
+      {
+        "type": "order",
+        "say": "How do you copy an idea from nature? Put the steps in order.",
+        "items": [{ "text": "Find the problem." }, { "text": "Find who solves it." }, { "text": "Copy how the part works." }, { "text": "Test it." }],
+        "hints": ["What do you need to know before you look for help?", "Testing comes after you make it."]
+      },
+      {
+        "type": "choose",
+        "say": "A kingfisher dives with hardly a splash. What did train makers copy?",
+        "options": [{ "text": "its long, thin beak shape" }, { "text": "its blue feathers" }, { "text": "its nest" }],
+        "answer": 0,
+        "hints": ["Which part goes into the water first?", "The front of the train has to slip into a tunnel."]
+      },
+      { "type": "done", "say": "You are a nature inventor!", "offscreen": "Drip water on two leaves. Which one would make a good raincoat?" }
+    ]
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "id": "g2-m01-l06",
+  "order": 6,
+  "title": "Two-step story problems",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.OA.A.1", "MP1"],
+  "objective": "Your child solves story problems within 100 that take two steps (24 people on a bus, 6 get off, then 10 get on: how many now?). They find the hidden first question, answer it, then use that answer in the second step, with a drawing or two equations, and check that the final answer makes sense.",
+  "objectiveChild": "I can solve a story problem that takes two steps by finding the hidden question first.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A shoebox or small box",
+    "80 dried beans or pennies",
+    "Paper and a pencil",
+    "Index cards",
+    "A small treat or toy to hide",
+    "Tape"
+  ],
+  "vocabulary": [
+    {"word": "two-step problem", "meaning": "A story problem you solve with two equations, one after the other."},
+    {"word": "hidden question", "meaning": "The first thing you have to find out, even though the story doesn't ask it."},
+    {"word": "makes sense", "meaning": "The answer fits the story. It isn't too big or too small."}
+  ],
+  "prerequisites": ["g2-m01-l05", "g2-m01-l04"],
+  "checks": [
+    {
+      "id": "g2-m01-l06-c1",
+      "prompt": "Say: 'A bus has 24 people. At the first stop, 6 people get off. At the next stop, 10 people get on. How many people are on the bus now? Tell me your two steps.'",
+      "lookFor": "28, with two steps such as 24 - 6 = 18 and 18 + 10 = 28.",
+      "ifNotYet": "Draw the bus story as a comic in three boxes (start, first stop, next stop) and write a number under each box. Do one two-step story a day like this for a week.",
+      "standards": ["2.OA.A.1"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g2-m01-l06-c2",
+      "prompt": "Say: 'Eli had 25 cards. He got 8 more for his birthday. Then he gave some to his cousin. Now he has 26. How many did he give away?'",
+      "lookFor": "7, by first finding 25 + 8 = 33, then 33 - ? = 26.",
+      "ifNotYet": "Ask the hidden question out loud first: 'How many did Eli have after his birthday?' Write the answer, then ask the second question.",
+      "standards": ["2.OA.A.1"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g2-m01-l06-c3",
+      "prompt": "Say: 'Mo has 9 red cars and 8 blue cars. Jen has 30 cars. How many more cars does Jen have than Mo?'",
+      "lookFor": "13, by first finding Mo's total, 9 + 8 = 17, then comparing: 17 + ? = 30.",
+      "ifNotYet": "Draw Mo's bar in two parts (9 and 8) under Jen's bar of 30. Ask 'How long is Mo's whole bar?' before comparing.",
+      "standards": ["2.OA.A.1"],
+      "milestone": "3 of 3 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m01-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Two-step story problems",
+        "instructions_parent": "Read each story aloud. Your child says the hidden question, writes two equations in the work space and checks that the answer in the box makes sense.",
+        "items": [
+          {"type": "problem", "text": "There are 10 cars in the school parking lot. 5 more cars park. Then 3 more park. How many cars are in the lot now?", "answer": "box", "work": 0.9},
+          {"type": "problem", "text": "Hana has 20 crayons. She gives 4 to Rafi and 6 to Bea. How many crayons does Hana have left?", "answer": "box", "work": 0.9},
+          {"type": "problem", "text": "14 cookies are on a plate. The family eats 5. Then Abuela bakes 12 more. How many cookies are on the plate now?", "answer": "box", "work": 0.9},
+          {"type": "problem", "text": "A bus has 30 seats. 12 kids and 8 grown-ups sit down. How many seats are empty?", "answer": "box", "work": 0.9},
+          {"type": "problem", "text": "Kwame has 8 red marbles and 7 green marbles. Sunita has 21 marbles. How many more marbles does Sunita have than Kwame?", "answer": "box", "work": 0.9},
+          {"type": "problem", "text": "Olu had 26 stickers and got 4 more. Then Olu used some on a poster. Now Olu has 22. How many stickers did Olu use?", "answer": "box", "work": 0.9},
+          {"type": "problem", "text": "A farm stand has 45 apples. 20 are sold in the morning and 15 in the afternoon. How many apples are left?", "answer": "box", "work": 0.9},
+          {"type": "problem", "text": "Some kids were on the playground. 7 more kids came. Then 5 kids went home. Now there are 16 kids. How many kids were on the playground at first?", "answer": "box", "work": 0.9}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Some stories take two steps. Find the hidden question, answer it, then use that answer.", "show": [{"text": "Step 1"}, {"text": "Step 2"}]},
+      {
+        "type": "choose",
+        "say": "A bus has 24 people. At the first stop, 6 people get off. At the next stop, 10 people get on. How many people are on the bus now?",
+        "options": [{"numeral": 18}, {"numeral": 40}, {"numeral": 28}],
+        "answer": 2,
+        "hints": [
+          "What happens at the first stop? How many people are on the bus after that?",
+          "24 take away 6 is 18. Now 10 people get on."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Kai picked 12 apples in the morning and 9 apples in the afternoon. Then Kai gave 5 apples to a friend. How many apples does Kai have now?",
+        "options": [{"numeral": 21}, {"numeral": 16}, {"numeral": 26}],
+        "answer": 1,
+        "hints": [
+          "Hidden question: how many apples did Kai pick in all?",
+          "12 + 9 is 21. Then Kai gave some away."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A shelf has 40 books. Kids take 10 books off. Then they put 5 books back. Which plan solves the story?",
+        "options": [
+          {"text": "40 - 10 = 30, then 30 + 5 = 35"},
+          {"text": "40 + 10 = 50, then 50 + 5 = 55"},
+          {"text": "40 - 10 = 30, then 30 - 5 = 25"}
+        ],
+        "answer": 0,
+        "hints": [
+          "When the kids take books off, does the shelf get more books or fewer?",
+          "Taking books off is taking away. Putting books back is adding. Which plan does both?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tom has 7 red blocks and 9 blue blocks. Ana has 25 blocks. How many more blocks does Ana have than Tom?",
+        "options": [{"numeral": 16}, {"numeral": 41}, {"numeral": 9}],
+        "answer": 2,
+        "hints": [
+          "Hidden question: how many blocks does Tom have in all?",
+          "7 + 9 is 16. Now compare 16 with 25."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Rae had 30 stickers. She got 6 more. Then she gave some to a friend. Now she has 28. How many stickers did Rae give away?",
+        "options": [{"numeral": 8}, {"numeral": 2}, {"numeral": 36}],
+        "answer": 0,
+        "hints": [
+          "Hidden question: how many stickers did Rae have after she got more?",
+          "30 + 6 is 36. Count up from 28 to 36."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "There are 18 kids in the pool. 9 kids get out. Then 4 more kids get out. How many kids are in the pool now?",
+        "options": [{"numeral": 13}, {"numeral": 5}, {"numeral": 31}],
+        "answer": 1,
+        "hints": [
+          "How many kids are still in the pool after the first group gets out?",
+          "18 - 9 is 9. Then 4 more get out."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Some birds were in a tree. 6 more birds came. Then 3 birds flew away. Now there are 20 birds. How many birds were in the tree at first?",
+        "options": [{"numeral": 23}, {"numeral": 17}, {"numeral": 29}],
+        "answer": 1,
+        "hints": [
+          "Work backward. Before the 3 birds flew away, how many were in the tree?",
+          "20 and 3 is 23. Before the 6 birds came, there were 6 fewer than that."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found the hidden question and solved stories in two steps.",
+        "offscreen": "Tell your grown-up a two-step story about your toys. Can they find the hidden question?"
+      }
+    ]
+  }
+}

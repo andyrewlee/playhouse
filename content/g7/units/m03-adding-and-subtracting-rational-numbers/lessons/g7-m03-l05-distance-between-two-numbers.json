@@ -1,0 +1,142 @@
+{
+  "id": "g7-m03-l05",
+  "order": 5,
+  "title": "Distance between two numbers",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.NS.A.1.c", "MP2"],
+  "objective": "Your child learns that the distance between two rational numbers on the number line is the absolute value of their difference: the distance between −4 and 7 is |−4 − 7| = |−11| = 11, and it is the same in either order. They use it for real distances and changes, such as the 49-degree rise in Spearfish, South Dakota, in 1943 (from −4 °F to 45 °F in two minutes) and the 14,787 feet between Badwater Basin and the top of Mount Whitney.",
+  "objectiveChild": "I can find the distance between two numbers by subtracting them and taking the absolute value, and use it to find real changes and gaps.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A tape measure or yardstick",
+    "Sticky notes",
+    "2 small coins or game tokens",
+    "Index cards and a marker",
+    "A deck of playing cards with the face cards removed",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "distance", "meaning": "How far apart two points are. A distance is never negative."},
+    {"word": "difference", "meaning": "The answer to a subtraction. The difference −4 − 7 is −11."},
+    {"word": "absolute value", "meaning": "A number's distance from 0, written with bars. |−11| = 11."},
+    {"word": "elevation", "meaning": "Height above or below sea level. Badwater Basin in California has an elevation of −282 feet."}
+  ],
+  "prerequisites": ["g7-m03-l04", "g6-m06-l05"],
+  "checks": [
+    {
+      "id": "g7-m03-l05-c1",
+      "prompt": "Say: 'Find the distance between −8 and 5, and between −3.5 and −1. Write each one with absolute value bars.'",
+      "lookFor": "|−8 − 5| = |−13| = 13 (or |5 − (−8)| = 13), and |−3.5 − (−1)| = |−2.5| = 2.5. Your child can check each by counting on the number line.",
+      "ifNotYet": "Put coins on both numbers and stretch the string between them, then count the steps. Write the subtraction next to the count. Do two pairs a day for a week.",
+      "standards": ["7.NS.A.1.c"],
+      "milestone": "All checks right on one day, each written as the absolute value of a difference."
+    },
+    {
+      "id": "g7-m03-l05-c2",
+      "prompt": "Say: 'One morning the low was −11 °F and that afternoon the high was 23 °F. How many degrees did the temperature rise? Show it as the absolute value of a difference.'",
+      "lookFor": "|23 − (−11)| = |34| = 34 degrees. Your child explains that it is 11 degrees up to 0 and 23 more after that.",
+      "ifNotYet": "Draw a thermometer from −15 to 25 and count up from −11 to 0, then from 0 to 23. Then write the subtraction. Do one temperature pair a day for a week.",
+      "standards": ["7.NS.A.1.c", "MP2"],
+      "milestone": "All checks right on one day, each written as the absolute value of a difference."
+    },
+    {
+      "id": "g7-m03-l05-c3",
+      "prompt": "Write 7 − (−2) and −2 − 7. Say: 'Work out both. Why do we take the absolute value when we want a distance?'",
+      "lookFor": "9 and −9. The two differences are opposites, depending on the order; the absolute value gives 9 either way, and a distance can't be negative.",
+      "ifNotYet": "Walk a coin from −2 to 7, then from 7 to −2, and ask 'Was the trip the same length? Which way did you go each time?' Talk it through again in a few days.",
+      "standards": ["7.NS.A.1.c"],
+      "milestone": "All checks right on one day, each written as the absolute value of a difference."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m03-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Distance between two numbers",
+        "instructions_parent": "Your child writes each distance as the absolute value of a difference, such as |−3 − 8| = 11, then finds it. The dots on the number lines mark the two numbers.",
+        "items": [
+          {"type": "problem", "text": "The distance between −3 and 8", "answer": "box", "box_width": 2.8, "visual": {"kind": "number-line", "from": -5, "to": 10, "marks": [-3, 8]}},
+          {"type": "problem", "text": "Nia's freezer reads −10 °F and the garage freezer reads −4 °F. How many degrees apart are they?", "answer": "box", "box_width": 2.8, "visual": {"kind": "number-line", "from": -12, "to": 0, "marks": [-10, -4]}},
+          {"type": "problem", "text": "The distance between 6 and −6", "answer": "box", "box_width": 2.8, "visual": {"kind": "number-line", "from": -8, "to": 8, "marks": [6, -6]}},
+          {"type": "problem", "text": "The distance between −2.5 and 4", "answer": "box", "box_width": 2.8, "visual": {"kind": "number-line", "from": -4, "to": 5, "denominator": 2, "labels": "wholes", "marks": [-2.5, 4]}},
+          {"type": "problem", "text": "The distance between −3/4 and 1/2", "answer": "box", "box_width": 2.8, "visual": {"kind": "number-line", "from": -1, "to": 1, "denominator": 4, "labels": "wholes", "marks": [-0.75, 0.5]}},
+          {"type": "problem", "text": "Show that |7 − (−2)| and |−2 − 7| give the same distance.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The low in Rafael's town was −12 °F and the high was 19 °F. How many degrees warmer was the high?", "answer": "box", "box_width": 2.8, "work": 0.5},
+          {"type": "problem", "text": "A plane flies at 9,000 meters. A submarine is directly below it at −350 meters. How far apart are they?", "answer": "box", "box_width": 2.8, "work": 0.5},
+          {"type": "problem", "text": "In Spearfish, South Dakota, in 1943, the temperature went from −4 °F to 45 °F in two minutes. How many degrees did it rise?", "answer": "box", "box_width": 2.8, "work": 0.5},
+          {"type": "problem", "text": "Two numbers are 5 apart on the number line. One of them is −1.5. What could the other one be? (There are two answers.)", "answer": "box", "box_width": 2.0, "visual": {"kind": "number-line", "from": -8, "to": 5, "denominator": 2, "labels": "wholes", "marks": [-1.5]}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "The distance between two numbers is the absolute value of their difference. The distance between negative 4 and 7 is 11.", "show": [{"text": "|−4 − 7| = |−11| = 11"}]},
+      {
+        "type": "choose",
+        "say": "What is the distance between negative 9 and negative 2 on the number line?",
+        "options": [{"text": "7"}, {"text": "11"}, {"text": "−7"}],
+        "answer": 0,
+        "hints": [
+          "Subtract them: −2 − (−9) is −2 + 9. A distance is never negative.",
+          "Count the steps from negative 9 to negative 2 on the number line."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which expression gives the distance between 5 and negative 3?",
+        "options": [{"text": "|5 + (−3)|"}, {"text": "5 − 3"}, {"text": "|5 − (−3)|"}],
+        "answer": 2,
+        "hints": [
+          "Distance is the absolute value of a difference. Which one subtracts the two numbers?",
+          "The two numbers are 5 and negative 3. Subtract one from the other, then take the absolute value."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the pairs of numbers by the distance between them.",
+        "bins": [{"text": "Distance 6"}, {"text": "Distance 4"}],
+        "items": [
+          {"text": "−2 and 4", "bin": 0},
+          {"text": "−10 and −4", "bin": 0},
+          {"text": "−2.5 and 3.5", "bin": 0},
+          {"text": "−3 and 1", "bin": 1},
+          {"text": "−7 and −3", "bin": 1},
+          {"text": "1.5 and −2.5", "bin": 1}
+        ],
+        "hints": [
+          "For each pair, subtract and take the absolute value. For −2 and 4, try |4 − (−2)|.",
+          "When one number is negative and one is positive, add their distances from 0. When both are negative, take the smaller distance from the larger."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In 1943, the temperature in Spearfish, South Dakota, went from negative 4 degrees Fahrenheit to 45 degrees Fahrenheit in two minutes. How many degrees did it rise?",
+        "options": [{"text": "41 degrees"}, {"text": "49 degrees"}, {"text": "−49 degrees"}],
+        "answer": 1,
+        "hints": [
+          "Find |45 − (−4)|. What is 45 + 4?",
+          "It rose 4 degrees to reach 0, then 45 more."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Badwater Basin is at negative 282 feet. The top of Mount Whitney is at 14,505 feet. How much higher is the top of Mount Whitney?",
+        "options": [{"text": "14,223 feet"}, {"text": "−14,787 feet"}, {"text": "14,787 feet"}],
+        "answer": 2,
+        "hints": [
+          "Find |14,505 − (−282)|. Subtracting a negative is adding.",
+          "Climb 282 feet to reach sea level, then 14,505 feet more."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found distances between numbers as the absolute value of a difference, from a number line to a record-breaking temperature.",
+        "offscreen": "Check today's low and high temperatures and find how many degrees apart they are."
+      }
+    ]
+  }
+}

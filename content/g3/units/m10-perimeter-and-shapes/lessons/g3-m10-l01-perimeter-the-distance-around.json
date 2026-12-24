@@ -1,0 +1,149 @@
+{
+  "id": "g3-m10-l01",
+  "order": 1,
+  "title": "Perimeter: the distance around",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.MD.D.8", "MP6"],
+  "objective": "Your child learns that the perimeter of a flat shape with straight sides is the distance all the way around it. They measure each side with a ruler, add all the side lengths, and write the answer with its unit (centimeters or inches). They find the perimeter of triangles, rectangles, squares and shapes with five or six sides.",
+  "objectiveChild": "I can find the perimeter of a shape by adding the lengths of all its sides.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A birthday or greeting card",
+    "A hardcover book",
+    "A ruler with centimeters and inches",
+    "A piece of string or yarn about 1 meter long",
+    "A strip of ribbon or paper about 1 meter long",
+    "Two sheets of paper with the practice shapes drawn on them",
+    "Scissors",
+    "A pencil",
+    "An index card"
+  ],
+  "vocabulary": [
+    {"word": "perimeter", "meaning": "The distance all the way around the outside of a flat shape."},
+    {"word": "side", "meaning": "One of the straight lines that make the outside of a shape."},
+    {"word": "polygon", "meaning": "A flat, closed shape made only of straight sides, such as a triangle, a rectangle or a hexagon."},
+    {"word": "unit", "meaning": "The size you measure with, such as a centimeter or an inch. A perimeter always says its unit."}
+  ],
+  "prerequisites": ["g3-m05-l03", "g2-m06-l01"],
+  "checks": [
+    {
+      "id": "g3-m10-l01-c1",
+      "prompt": "Draw a triangle and label its sides 6 cm, 8 cm and 10 cm. Say: 'What is the perimeter of this triangle? How did you find it?'",
+      "lookFor": "24 cm, by adding all three sides (6 + 8 + 10 = 24) and saying the unit.",
+      "ifNotYet": "Trace around the triangle with a finger, saying each side's length as you go. Ask 'Did we go all the way around? How many sides did we add?' Find the perimeter of one labeled shape a day for a week, then ask again.",
+      "standards": ["3.MD.D.8"],
+      "milestone": "Both checks right on one day, with every side added and the unit said."
+    },
+    {
+      "id": "g3-m10-l01-c2",
+      "prompt": "Hand your child an index card or a small book. Say: 'Measure the sides in centimeters and find the perimeter.'",
+      "lookFor": "Four sides measured from the 0 mark to the nearest centimeter, all four added, and the answer said in centimeters. For a 13 cm by 8 cm card, 42 cm.",
+      "ifNotYet": "Check where the ruler starts: line the 0 up with the corner. Measure the two sides together, then ask 'Which sides match? What do we still need to add?' Measure one flat thing a day for a week, then ask again.",
+      "standards": ["3.MD.D.8"],
+      "milestone": "Both checks right on one day, with every side added and the unit said."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m10-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Perimeter: the distance around",
+        "instructions_parent": "Read the problems aloud if that helps. Your child ticks off each side on the pictures as they add (the pictures are not to scale) and writes the perimeter with its unit. Have a ruler and an index card ready for 5 and 10.",
+        "items": [
+          {"type": "problem", "text": "A triangle has sides of 2 cm, 3 cm and 4 cm. What is its perimeter?", "answer": "box", "visual": {"kind": "shapes", "shapes": [{"name": "triangle", "label": "2 cm, 3 cm, 4 cm"}], "size": 0.9}},
+          {"type": "problem", "text": "A square has sides of 5 inches. What is its perimeter?", "answer": "box", "visual": {"kind": "shapes", "shapes": [{"name": "square", "label": "5 in each side"}], "size": 0.9}},
+          {"type": "problem", "text": "A rectangle is 7 cm long and 4 cm wide. What is its perimeter?", "answer": "box", "visual": {"kind": "shapes", "shapes": [{"name": "rectangle", "label": "7 cm by 4 cm"}], "size": 0.9}},
+          {"type": "problem", "text": "A playground has 5 sides: 6 m, 3 m, 4 m, 7 m and 5 m. What is its perimeter?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Measure the sides of an index card in inches and find its perimeter.", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Ayesha's garden is a rectangle 12 feet by 9 feet. How much fence goes around it?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "A shape has 6 sides, and each side is 8 cm long. What is its perimeter?", "answer": "box", "visual": {"kind": "shapes", "shapes": [{"name": "hexagon", "label": "8 cm each side"}], "size": 0.9}},
+          {"type": "problem", "text": "Bao says a rectangle 10 cm long and 5 cm wide has a perimeter of 15 cm. Is Bao right? Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A picture frame is a square with sides of 25 cm. How much trim goes all the way around it?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Draw any shape with straight sides on paper. Measure every side in centimeters and find its perimeter.", "answer": "lines", "lines": 1, "work": 1.6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Perimeter is the distance all the way around a shape. Add the lengths of all the sides.", "show": [{"text": "3 cm + 4 cm + 5 cm = 12 cm"}]},
+      {
+        "type": "choose",
+        "say": "A triangle has sides of 5 cm, 6 cm and 7 cm. What is its perimeter?",
+        "options": [{"text": "18 cm"}, {"text": "11 cm"}, {"text": "13 cm"}],
+        "answer": 0,
+        "hints": [
+          "How many sides does a triangle have? You need every one of them.",
+          "Add 5 + 6 first. Then add the last side."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A square has 4 sides, each 9 cm long. What is its perimeter in centimeters? 4 sides times 9.",
+        "a": 4,
+        "b": 9,
+        "op": "×",
+        "options": [13, 36, 81],
+        "answer": 36,
+        "hints": [
+          "Are all the sides of a square the same length?",
+          "You could add 9 + 9 + 9 + 9, or multiply the number of sides by the length of one side."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A rectangle is 8 inches long and 3 inches wide. What is its perimeter?",
+        "options": [{"text": "11 inches"}, {"text": "22 inches"}, {"text": "24 inches"}],
+        "answer": 1,
+        "hints": [
+          "A rectangle has 4 sides. Only two are labeled. How long are the other two?",
+          "The sides across from each other match. Add 8 + 3 + 8 + 3."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A shape has 5 sides: 4 cm, 6 cm, 3 cm, 5 cm and 2 cm. What is its perimeter?",
+        "options": [{"text": "18 cm"}, {"text": "22 cm"}, {"text": "20 cm"}],
+        "answer": 2,
+        "hints": [
+          "Count the sides first. Did you add 5 numbers?",
+          "Look for a ten: 4 + 6 makes a ten. What is left to add to it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mia says the perimeter of a rectangle 6 cm long and 2 cm wide is 8 cm. Is Mia right?",
+        "options": [{"text": "No, it is 16 cm"}, {"text": "Yes"}, {"text": "No, it is 12 cm"}],
+        "answer": 0,
+        "hints": [
+          "How many sides did Mia add?",
+          "Perimeter goes all the way around. Add all four sides: 6, 2, 6 and 2."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which jobs need the perimeter? Sort them.",
+        "bins": [{"text": "Perimeter"}, {"text": "Not perimeter"}],
+        "items": [
+          {"text": "A fence around a garden", "bin": 0},
+          {"text": "Ribbon around the edge of a card", "bin": 0},
+          {"text": "A rug to cover the floor", "bin": 1},
+          {"text": "Trim around a picture frame", "bin": 0},
+          {"text": "Paint to cover a wall", "bin": 1}
+        ],
+        "hints": [
+          "Does the job go around the edge, or cover the whole inside?",
+          "A fence goes around. Does a rug go around, or cover?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found perimeters by adding every side.",
+        "offscreen": "Measure the sides of a placemat or a book and find its perimeter."
+      }
+    ]
+  }
+}

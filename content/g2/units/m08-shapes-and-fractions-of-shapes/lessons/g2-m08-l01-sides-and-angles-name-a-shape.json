@@ -1,0 +1,158 @@
+{
+  "id": "g2-m08-l01",
+  "order": 1,
+  "title": "Sides and angles name a shape",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.G.A.1", "MP6"],
+  "objective": "Your child counts the sides and angles of flat shapes and names them by that count: a triangle has 3, a quadrilateral has 4, a pentagon has 5 and a hexagon has 6. They explain that size, color and which way a shape is turned don't change its name, and that a shape with curved or open sides is none of these.",
+  "objectiveChild": "I can count sides and angles to name triangles, quadrilaterals, pentagons and hexagons.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A sheet of paper with 4 shapes drawn on it",
+    "A sheet of paper with a circle drawn on it",
+    "20 straws or craft sticks for each player",
+    "Scissors",
+    "An index card",
+    "Two colors of crayon",
+    "A pencil",
+    "A die",
+    "A cup"
+  ],
+  "vocabulary": [
+    {"word": "side", "meaning": "One of the straight lines that make the outside of a flat shape."},
+    {"word": "angle", "meaning": "The corner where two sides meet."},
+    {"word": "quadrilateral", "meaning": "Any flat shape with 4 straight sides and 4 angles."},
+    {"word": "pentagon", "meaning": "A flat shape with 5 straight sides and 5 angles."},
+    {"word": "hexagon", "meaning": "A flat shape with 6 straight sides and 6 angles."}
+  ],
+  "prerequisites": ["g1-m06-l01", "g1-m06-l02"],
+  "checks": [
+    {
+      "id": "g2-m08-l01-c1",
+      "prompt": "Draw a pentagon that looks like a house (a square with a pointed roof). Say: 'How many sides? How many angles? What is this shape called?'",
+      "lookFor": "5 sides and 5 angles, so it is a pentagon. Your child touches each side and each angle once as they count.",
+      "ifNotYet": "Mark a dot on the first side before counting so your child knows where to stop. Count sides with one color and angles with another for a few shapes a day.",
+      "standards": ["2.G.A.1"],
+      "milestone": "All checks right on one day, counting both sides and angles without a reminder."
+    },
+    {
+      "id": "g2-m08-l01-c2",
+      "prompt": "Draw a long, thin rectangle and a tilted square. Say: 'Are these both quadrilaterals? How do you know?'",
+      "lookFor": "Yes. Each has 4 sides and 4 angles, and the size or the tilt doesn't change that.",
+      "ifNotYet": "Make a quadrilateral from 4 straws, then push it into new shapes without adding or taking away a straw. 'Still 4 sides? Then still a quadrilateral.'",
+      "standards": ["2.G.A.1"],
+      "milestone": "All checks right on one day, counting both sides and angles without a reminder."
+    },
+    {
+      "id": "g2-m08-l01-c3",
+      "prompt": "Draw a hexagon and a shape with 6 sides that has a gap in it, like a fence with one piece missing. Say: 'Which one is a hexagon? Why isn't the other one?'",
+      "lookFor": "The closed shape is a hexagon. The other has a gap, so it isn't a closed shape, and a hexagon must be closed.",
+      "ifNotYet": "Pretend to color in each shape. 'Does the color stay inside, or does it leak out the gap?' A shape has to hold the color in.",
+      "standards": ["2.G.A.1"]
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m08-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Sides and angles name a shape",
+        "instructions_parent": "Read each problem aloud if needed. Your child writes or draws each answer. Have 15 straws (or paper strips) on hand for building shapes, and for problem 9.",
+        "items": [
+          {"type": "problem", "text": "Nia cuts her sandwich from corner to corner into 2 pieces. How many sides does each piece have?", "answer": "box"},
+          {"type": "problem", "text": "A nut from the toolbox has a face with 6 straight sides. What is that shape called?", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "A sticky note is a square. Draw one. How many angles does it have? ___", "answer": "space", "space": 1.0},
+          {"type": "problem", "text": "A shape has 5 angles. How many sides does it have?", "answer": "box"},
+          {"type": "problem", "text": "A ruler is a long, thin rectangle. Is it a quadrilateral? How do you know?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Draw a hexagon that is stretched out and doesn't look like a honeycomb cell.", "answer": "space", "space": 1.1},
+          {"type": "problem", "text": "Hiroshi says a pentagon has 6 sides. Is Hiroshi right? Fix it.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A dinner plate is a circle. How many angles does it have?", "answer": "box"},
+          {"type": "problem", "text": "You have 15 straws. Make a triangle and a quadrilateral. Then use all the straws that are left to make one more shape. How many sides does it have?", "answer": "box"},
+          {"type": "problem", "text": "A stop sign has 8 sides. Is it a hexagon? Why or why not?", "answer": "lines", "lines": 1, "visual": {"kind": "shapes", "shapes": ["octagon"], "size": 0.8}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Count the sides and angles to name a shape. 3 is a triangle. 4 is a quadrilateral. 5 is a pentagon. 6 is a hexagon.",
+        "show": [{"shape": "triangle"}, {"shape": "diamond"}, {"text": "pentagon: 5"}, {"shape": "hexagon"}]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the shape with 6 sides.",
+        "options": [{"shape": "triangle"}, {"shape": "hexagon"}, {"shape": "square"}],
+        "answer": 1,
+        "hints": [
+          "Count the sides of each shape. Put your finger on one side and go around.",
+          "Which shape has more sides than a square?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A shape has 4 sides and 4 angles. What is it called?",
+        "options": [{"text": "a quadrilateral"}, {"text": "a pentagon"}, {"text": "a triangle"}],
+        "answer": 0,
+        "hints": [
+          "A triangle has 3 sides and a pentagon has 5. Which name is left?",
+          "Quad means 4. Which word starts with quad?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which of these is a quadrilateral?",
+        "options": [{"shape": "triangle"}, {"shape": "circle"}, {"shape": "diamond"}],
+        "answer": 2,
+        "hints": [
+          "A quadrilateral has 4 straight sides. Count the sides of each shape.",
+          "A circle has no straight sides. Count the sides of the other two."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sam drew a shape with 5 sides and 5 angles. What did Sam draw?",
+        "options": [{"text": "a hexagon"}, {"text": "a pentagon"}, {"text": "a quadrilateral"}],
+        "answer": 1,
+        "hints": [
+          "A hexagon has 6 sides and a quadrilateral has 4. Is either of those 5?",
+          "Penta means 5. Which word starts with penta?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is the shape a quadrilateral or not? Count the sides.",
+        "bins": [{"text": "Quadrilateral"}, {"text": "Not a quadrilateral"}],
+        "items": [
+          {"shape": "square", "bin": 0},
+          {"shape": "triangle", "bin": 1},
+          {"shape": "rectangle", "bin": 0},
+          {"shape": "hexagon", "bin": 1},
+          {"shape": "diamond", "bin": 0}
+        ],
+        "hints": [
+          "A quadrilateral has exactly 4 sides. Count each shape's sides.",
+          "Squares, rectangles and diamonds all have 4 sides. Triangles and hexagons don't."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "An angle is where two straight sides meet. How many angles does a circle have?",
+        "options": [{"numeral": 0}, {"numeral": 1}, {"numeral": 4}],
+        "answer": 0,
+        "hints": [
+          "Does a circle have any straight sides?",
+          "A circle is one curved line all the way around. Is there anywhere two sides meet?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You named shapes by counting their sides and angles.",
+        "offscreen": "Go on a shape hunt at home. Find something with 4 sides and something with 6 sides, and count them out loud."
+      }
+    ]
+  }
+}

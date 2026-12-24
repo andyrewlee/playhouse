@@ -1,0 +1,122 @@
+{
+  "id": "g8-m12",
+  "number": 12,
+  "title": "Patterns in two-variable data",
+  "theme": "Look for patterns in data where each person or thing gives two answers: make and read scatter plots, describe their direction, form and strength, clusters and outliers, fit a straight line by eye and judge it by its misses, write and use the equation of a linear model with its slope and intercept explained in context, build two-way tables from survey answers, and use relative frequencies to decide whether two categories are associated.",
+  "lessons": ["g8-m12-l01", "g8-m12-l02", "g8-m12-l03", "g8-m12-l04", "g8-m12-l05", "g8-m12-l06"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g8-m12-check-01",
+      "prompt": "Write Pages 120, 200, 250, 310, 380, 450, 520 and Weight (ounces) 6, 9, 11, 13, 16, 18, 21 (seven hardcover books). Say: 'Make a scatter plot. What does the point (310, 13) mean? Describe the association.'",
+      "lookFor": "Seven dots on labeled, evenly scaled axes, with pages across and weight up. (310, 13) means a 310-page book weighs 13 ounces. The association is positive (and linear and strong): books with more pages tend to weigh more.",
+      "ifNotYet": "Revisit g8-m12-l01. Draw and label the axes together, then have your child plot with 'right to the pages, up to the weight'. Make one small scatter plot a day for a week from a table you write, then ask again.",
+      "standards": ["8.SP.A.1", "MP6"],
+      "lessons": ["g8-m12-l01"]
+    },
+    {
+      "id": "g8-m12-check-02",
+      "prompt": "Write Tree age (years) 10, 15, 20, 25, 30, 35 and Trunk diameter (inches) 6, 9, 11, 14, 15, 18. Say: 'Line 1 gives 6, 8.5, 11, 13.5, 16, 18.5 at those ages. Line 2 gives 8, 10.5, 13, 15.5, 18, 20.5. Find each line's misses and their total size. Which line fits better? How should the other line move?'",
+      "lookFor": "Line 1 misses: 0, +0.5, 0, +0.5, −1, −0.5; total 2.5 inches, with dots on both sides. Line 2 misses: −2, −1.5, −2, −1.5, −3, −2.5; total 12.5 inches, and every dot is below it. Line 1 fits better. Line 2 is too high and should move down about 2 inches.",
+      "ifNotYet": "Revisit g8-m12-l03. Make the three-row table (actual, line, miss) and fill it one column at a time, saying 'actual minus line' each time. Compare two lines on a small data set a day for a week, then ask again.",
+      "standards": ["8.SP.A.2", "MP3"],
+      "lessons": ["g8-m12-l03"]
+    },
+    {
+      "id": "g8-m12-check-03",
+      "prompt": "Say: 'A hiking club's model is minutes = 22 × miles + 10, from hikes of 2 to 8 miles. What do the 22 and the 10 mean? Predict the time for a 5-mile hike. About how long a hike takes 98 minutes?'",
+      "lookFor": "22: each extra mile goes with about 22 more minutes. 10: the line's time for 0 miles, which could stand for getting started and short stops; it's outside the data, so it's only a rough meaning. 5 miles: 22 × 5 + 10 = 120 minutes. 98 minutes: 98 − 10 = 88, and 88 ÷ 22 = 4, so about 4 miles.",
+      "ifNotYet": "Revisit g8-m12-l04. Make a table of the model for 0, 1, 2 and 3 miles and ask 'What happens to the minutes for each extra mile? Where does it start?' Work one prediction each way a day for a week, then ask again.",
+      "standards": ["8.SP.A.3"],
+      "lessons": ["g8-m12-l04"]
+    },
+    {
+      "id": "g8-m12-check-04",
+      "prompt": "Write 12 answers to 'Do you play a video game most days? Do you read for fun most days?' (game, read): YY, YN, NY, YN, NN, YN, NY, YY, YN, NY, NN, NY. Say: 'Make a two-way table with all its totals.'",
+      "lookFor": "Game and read: 2. Game, no reading: 4. Reading, no game: 4. Neither: 2. Row totals 6 and 6, column totals 6 and 6, grand total 12, and both ways add to 12.",
+      "ifNotYet": "Revisit g8-m12-l05. Label the four cells in words first, then place each answer with a tally. Build one small table a day for a week from answers you write, then ask again.",
+      "standards": ["8.SP.A.4"],
+      "lessons": ["g8-m12-l05"]
+    },
+    {
+      "id": "g8-m12-check-05",
+      "prompt": "Write Pumpkin weight (pounds) 5, 8, 9, 10, 12, 15, 18, 20 and Price (dollars) 4, 6, 25, 7, 8, 10, 12, 14. Say: 'Plot the pumpkins and describe the plot fully. What could explain anything unusual?'",
+      "lookFor": "Positive, linear and strong: heavier pumpkins tend to cost more, about $0.67 more per pound. The point (9, 25) is an outlier: a 9-pound pumpkin for $25, perhaps a rare or decorative kind. No clusters. Your child keeps the outlier and names it rather than erasing it.",
+      "ifNotYet": "Revisit g8-m12-l02. Lay spaghetti along the dots and go through the checklist card (direction, form, strength, clusters, outliers) one word at a time. Describe one plot fully a day for a week, then ask again.",
+      "standards": ["8.SP.A.1"],
+      "lessons": ["g8-m12-l02"]
+    },
+    {
+      "id": "g8-m12-check-06",
+      "prompt": "Draw this table. Rows: Grade 6, Grade 8. Columns: Owns a smartphone, Doesn't. Grade 6: 27, 33 (total 60). Grade 8: 48, 12 (total 60). Say: 'Find the row relative frequencies. Is grade associated with owning a smartphone? Write a careful sentence.'",
+      "lookFor": "Grade 6: 27 ÷ 60 = 45% own one, 55% don't. Grade 8: 48 ÷ 60 = 80% own one, 20% don't. The percents are very different, so there is an association: eighth graders in this survey tended to own smartphones more often than sixth graders (80% against 45%).",
+      "ifNotYet": "Revisit g8-m12-l06. Cover one row, find 'what part of this row owns one' as a fraction, then a percent, and do the other row. Compare two rows of percents a day for a week, then ask again.",
+      "standards": ["8.SP.A.4", "MP3"],
+      "lessons": ["g8-m12-l06"]
+    },
+    {
+      "id": "g8-m12-check-07",
+      "prompt": "Write Time since a ball was dropped (seconds) 0, 0.5, 1, 1.5, 2 and Distance fallen (feet) 0, 4, 16, 36, 64. Say: 'Should we model these data with a straight line? Convince me.'",
+      "lookFor": "No. The time goes up in equal steps, but the distance jumps by 4, 12, 20 and 28 feet, more each time, so the dots curve upward. A straight line would be too high in the middle and too low at the ends. Lines are good models only when the plot looks linear.",
+      "ifNotYet": "Revisit g8-m12-l03 and g8-m12-l02. Write the jumps under the table, plot the points, and try three spaghetti lines. Ask 'Can any line keep dots on both sides all along it?' Then ask again.",
+      "standards": ["8.SP.A.2"],
+      "lessons": ["g8-m12-l03"]
+    },
+    {
+      "id": "g8-m12-check-08",
+      "prompt": "Say: 'A line of fit for weeks of training and the number of push-ups a person can do goes through (2, 30) and (10, 70). Write its equation. What do the slope and intercept mean? Predict the push-ups after 6 weeks.'",
+      "lookFor": "Slope: (70 − 30) ÷ (10 − 2) = 40 ÷ 8 = 5. Intercept: 30 − 5 × 2 = 20. Push-ups = 5 × weeks + 20. Each extra week of training goes with about 5 more push-ups, and the model's starting point (week 0) is about 20 push-ups. After 6 weeks: 5 × 6 + 20 = 50.",
+      "ifNotYet": "Revisit g8-m12-l04. Find the change across and the change up between the two points, then walk back from (2, 30) to week 0. Write one equation from two points a day for a week, then ask again.",
+      "standards": ["8.SP.A.3", "MP2"],
+      "lessons": ["g8-m12-l04"]
+    },
+    {
+      "id": "g8-m12-check-09",
+      "prompt": "Say: 'A savings account held about $1,000, $1,280, $1,630, $2,080 and $2,650 after 0, 5, 10, 15 and 20 years. A candle was 20, 18, 16.1, 14, 12 and 10.1 cm tall after 0, 1, 2, 3, 4 and 5 hours. Is each association linear or nonlinear? Positive or negative? How do you know?'",
+      "lookFor": "Savings: positive and nonlinear; for equal 5-year steps the balance grows by 280, 350, 450 and 570 dollars, more each time, so the dots curve upward. Candle: negative and linear; it shrinks by about 2 cm each hour (2, 1.9, 2.1, 2, 1.9).",
+      "ifNotYet": "Revisit g8-m12-l02. Write the jumps under each list and ask 'Are they about the same or do they keep growing?' Sort two or three lists a day for a week, then ask again.",
+      "standards": ["8.SP.A.1", "MP7"],
+      "lessons": ["g8-m12-l02"]
+    },
+    {
+      "id": "g8-m12-check-10",
+      "prompt": "Draw this table. Rows: Wears glasses, No glasses. Columns: Likes chess, Doesn't. Glasses: 10, 30 (total 40). No glasses: 15, 45 (total 60). Say: 'Is wearing glasses associated with liking chess? Then: what percent of the chess fans wear glasses?'",
+      "lookFor": "No association: 10 ÷ 40 = 25% and 15 ÷ 60 = 25% of each group like chess. Of the 25 chess fans (the column total), 10 wear glasses: 10 ÷ 25 = 40%. That second answer divides by the column total because the question is about chess fans.",
+      "ifNotYet": "Revisit g8-m12-l06. Underline the group in each question, then circle the total that counts that group before dividing. Then ask again.",
+      "standards": ["8.SP.A.4"],
+      "lessons": ["g8-m12-l06"]
+    },
+    {
+      "id": "g8-m12-check-11",
+      "prompt": "Say: 'On a scatter plot with a positive association, Rosa drew a line. The dots on the left end are all below her line, and the dots on the right end are all above it, though there are 5 above and 5 below in all. Is it a good line? How would you fix it?'",
+      "lookFor": "Not a good line, even though the count is balanced. The dots rise faster than the line, so it isn't steep enough: tilt it to be steeper so that dots are above and below it all along its length.",
+      "ifNotYet": "Revisit g8-m12-l03. Draw such a line on the femur plot with spaghetti and ask 'Where are the dots at the left end? At the right end? Which way should the spaghetti turn?' Then ask again.",
+      "standards": ["8.SP.A.2"],
+      "lessons": ["g8-m12-l03"]
+    },
+    {
+      "id": "g8-m12-check-12",
+      "prompt": "Say: 'A model for the ice pop data is pops = 1.1 × temperature − 55, from days of 70 to 100 °F. What does the 1.1 mean? What does the −55 mean, and does it make sense? Predict the pops on a 90 °F day, and on a 30 °F day.'",
+      "lookFor": "1.1: each extra degree goes with about 1.1 more ice pops sold. −55: the line's value at 0 °F, which makes no sense (you can't sell a negative number of pops); it only positions the line. At 90 °F: 99 − 55 = 44, about 44 pops (the data show 45). At 30 °F: 33 − 55 = −22, which is impossible: 30 °F is far outside the data, so the model can't be used there.",
+      "ifNotYet": "Revisit g8-m12-l04. Highlight the range of the data (70 to 100) on the axis and ask 'Is 0 inside it? Is 30?' before making any prediction. Then ask again.",
+      "standards": ["8.SP.A.3"],
+      "lessons": ["g8-m12-l04"]
+    },
+    {
+      "id": "g8-m12-check-m1",
+      "prompt": "Write Practice hours a week 2, 3, 4, 5, 5, 6, 7, 8 and 100-meter swim time (seconds) 96, 92, 88, 87, 104, 82, 81, 76 (one swimmer each). Say: 'Plot the data and describe the plot fully. A line of fit goes through (2, 95) and (8, 77). Find the misses for the swimmers who fit the pattern. Is it a good line? Should the 104-second swimmer pull the line up?'",
+      "lookFor": "Negative, linear and strong: swimmers who practice more tend to have faster (lower) times. (5, 104) is an outlier. The line drops 3 seconds per hour (18 ÷ 6), with values 95, 92, 89, 86, 83, 80, 77 at 2 to 8 hours, so the misses for the other seven swimmers are +1, 0, −1, +1, −1, +1, −1: small and balanced, a good fit. The outlier shouldn't pull the line: it is far from the pattern, so describe it separately (perhaps that swimmer was sick or new).",
+      "ifNotYet": "Revisit g8-m12-l02 and g8-m12-l03. For a week, give one small data set a day: first the full description with the checklist card, then a line with its misses. Then try the item again.",
+      "standards": ["8.SP.A.1", "8.SP.A.2"],
+      "lessons": ["g8-m12-l02", "g8-m12-l03"]
+    },
+    {
+      "id": "g8-m12-check-m2",
+      "prompt": "Say: 'For 30 students, a model for hours of sleep and quiz score is score = 6 × hours + 30. What does the 6 mean? Predict the score for 9 hours of sleep.' Then draw this table of the same students. Rows: Slept 8 or more hours, Slept less. Columns: Scored 80 or more, Scored less. 8 or more: 12, 4 (total 16). Less: 3, 11 (total 14). Say: 'Find the row relative frequencies. Do the table and the model tell the same story?'",
+      "lookFor": "6: each extra hour of sleep goes with about 6 more points. At 9 hours: 6 × 9 + 30 = 84. Table: 12 ÷ 16 = 75% of the 8-hour sleepers scored 80 or more, against 3 ÷ 14, about 21%, of the others: a strong association. Both say the same thing in two ways: more sleep tended to go with higher scores, though neither proves that sleep causes the scores.",
+      "ifNotYet": "Revisit g8-m12-l04 and g8-m12-l06. For a week, take one data set a day and describe it both ways: one sentence about a model's slope and one about a table's row percents. Then try the item again.",
+      "standards": ["8.SP.A.3", "8.SP.A.4"],
+      "lessons": ["g8-m12-l04", "g8-m12-l06"]
+    }
+  ]
+}

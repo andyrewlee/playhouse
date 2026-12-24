@@ -1,0 +1,1000 @@
+/**
+ * The engine under every moving game: one small world, stepped forward in time.
+ *
+ * It knows nothing of browsers, cameras or pictures. Each step takes how much time has passed and what
+ * the players are doing (`Input`: hands, heroes and whole-body moves, from touch, keys or the camera)
+ * and gives back what happened. Everything a game can be is a mix of three small tables here: where a
+ * thing is at a moment (`placeAt`, one line for each path), who can reach it (`reach`), and what is
+ * right just now (`offers`, one case for each aim). A test plays every mix to the end.
+ *
+ * The world is 1000 high and as wide as the screen's shape makes it.
+ */
+import {
+	PATHS_FOR,
+	reaches,
+	type Do,
+	type Move,
+	type Path,
+	type PlaySpec,
+	type You,
+} from "@playhouse/curriculum"
+import { makeRng, shuffle, type Rng } from "../engine/rng"
+import type { Visual } from "../engine/types"
+import type { Item, Question } from "./questions"
+
+export const HEIGHT = 1000
+
+export interface Hand {
+	readonly id: string
+	readonly x: number
+	readonly y: number
+	/** World units a second. */
+	readonly speed: number
+	/** A finger or the mouse, or a hand the camera sees. */
+	readonly by: "pointer" | "body"
+	/** Just put down. */
+	readonly tap: boolean
+}
+
+export interface Input {
+	readonly hands: readonly Hand[]
+	/** Where each player wants their hero, 0 to 1 across and down, and whether they are jumping. */
+	readonly heroes: readonly {
+		readonly player: number
+		readonly x?: number | undefined
+		readonly y?: number | undefined
+		readonly jump?: boolean | undefined
+	}[]
+	/** Whole-body moves made just now. */
+	readonly moves: readonly Move[]
+}
+export const STILL: Input = { hands: [], heroes: [], moves: [] }
+
+export interface Thing {
+	readonly key: string
+	readonly item: Item
+	readonly slot: number
+	x: number
+	y: number
+	r: number
+	/** 0 to 1: how long it has been held, of how long it needs. */
+	held: number
+	/** Shown shaken: it was just got wrongly. */
+	wrong: boolean
+	/** Lit up: the last hint. */
+	glow: boolean
+	/** Picked up, on its way to a place. */
+	carried: boolean
+	/** When it came in, in game seconds. */
+	born: number
+	wrongUntil: number
+	heldBy: string | null
+}
+
+export interface Bin {
+	readonly key: string
+	readonly item: Item
+	readonly x: number
+	readonly y: number
+	readonly w: number
+	readonly h: number
+}
+
+export interface Hero {
+	readonly player: number
+	x: number
+	y: number
+	/** Up speed while in the air, else null. */
+	air: number | null
+	/** How far it has gone lately: a hero that hasn't moved didn't choose anything. */
+	travel: number
+}
+
+/** One answer of a whole-body question: the move that gives it. */
+export interface Option {
+	readonly key: string
+	readonly item: Item
+	readonly move: Move
+	readonly right: boolean
+	wrong: boolean
+	glow: boolean
+}
+
+export type PlayEvent =
+	| { readonly t: "asked"; readonly say: string; readonly label: string }
+	| {
+			readonly t: "right"
+			readonly label: string
+			/** What to say: the count, the sum so far, or the thing's name. */
+			readonly say: string
+			readonly x: number
+			readonly y: number
+	  }
+	| { readonly t: "wrong"; readonly label: string; readonly say: string }
+	| { readonly t: "over"; readonly say: string }
+	| { readonly t: "round"; readonly first: boolean }
+	| { readonly t: "nudge"; readonly say: string }
+	| { readonly t: "done"; readonly firsts: number; readonly total: number }
+
+type Phase = "ask" | "play" | "cheer" | "done"
+
+interface Offer {
+	readonly key: string
+	readonly item: Item
+	readonly right: boolean
+}
+
+const PACE = { slow: 0.65, steady: 1, fast: 1.5 } as const
+const SIZE = { small: 0.78, medium: 1, big: 1.25 } as const
+const HERO_R = 78
+const GROUND = 850
+const JUMP_UP = 1450
+const GRAVITY = 3300
+const ASK_SECONDS = 1.1
+const CHEER_SECONDS = 1.5
+const NUDGE_SECONDS = 14
+/** How long a thing must be held for each thing done to it. */
+const HOLD_SECONDS = 0.8
+const BODY_TOUCH_SECONDS = 0.15
+const HERO_TOUCH_SECONDS = 0.2
+const SLICE_SPEED = 900
+
+const clamp = (v: number, lo: number, hi: number) => Math.max(lo, Math.min(hi, v))
+const words = (value: number) => String(Number(value.toFixed(3)))
+const wrap = (v: number, size: number) => ((v % size) + size) % size
+const number = (value: number): Item => ({
+	visual: { t: "text", text: words(value) },
+	label: words(value),
+})
+const YES: Item = { visual: { t: "text", text: "yes" }, label: "yes" }
+const NO: Item = { visual: { t: "text", text: "no" }, label: "no" }
+
+/** The moves that give the 2, 3 or 4 answers of a whole-body question. */
+const MOVES_FOR: Readonly<Record<number, readonly Move[]>> = {
+	1: ["jump"],
+	2: ["left", "right"],
+	3: ["left", "jump", "right"],
+	4: ["left", "jump", "hands-up", "right"],
+}
+
+export interface PlayOptions {
+	readonly spec: Pick<PlaySpec, "you" | "do" | "things">
+	readonly questions: readonly Question[]
+	readonly seed: number
+	readonly width?: number
+	/** Slower, for "reduce motion" and the gentle pace. */
+	readonly calm?: boolean
+}
+
+export class Play {
+	readonly you: You
+	readonly does: Do
+	readonly path: Path
+	readonly questions: readonly Question[]
+	width: number
+	time = 0
+	index = 0
+	phase: Phase = "ask"
+	things: Thing[] = []
+	bins: Bin[] = []
+	options: Option[] = []
+	heroes: Hero[] = []
+	/** Goes up each time what is on screen changes other than by moving. */
+	version = 0
+	/** The thing picked to go to a place, by keys or a tap. */
+	selected: string | null = null
+	/** Right without a miss, so far. */
+	firsts = 0
+
+	private readonly rng: Rng
+	private readonly pace: number
+	private readonly size: number
+	private readonly most: number | undefined
+	private events: PlayEvent[] = []
+	private since = 0
+	private quiet = 0
+	private misses = 0
+	/** Keys done with in this question. */
+	private gone = new Set<string>()
+	/** Wrong ones a hint has taken away. */
+	private dropped = new Set<string>()
+	private sum = 0
+	private count = 0
+	private made = 0
+	private slots = 1
+	private waveSpent = false
+
+	constructor({ spec, questions, seed, width = 1600, calm = false }: PlayOptions) {
+		this.you = spec.you
+		this.does = spec.do ?? "touch"
+		this.path = spec.things?.path ?? PATHS_FOR[spec.you][0]!
+		this.questions = questions
+		this.width = width
+		this.rng = makeRng(seed)
+		this.pace = PACE[spec.things?.speed ?? "steady"] * (calm ? 0.55 : 1)
+		this.size = SIZE[spec.things?.size ?? "medium"]
+		this.most = spec.things?.atOnce
+		if (questions.length === 0) this.phase = "done"
+		else this.begin()
+	}
+
+	get question(): Question | undefined {
+		return this.questions[this.index]
+	}
+
+	/** True when heroes and bodies answer one thing at a time, where hands and pilots can carry. */
+	private get serial(): boolean {
+		return this.you === "slide" || this.you === "hop" || this.you === "body"
+	}
+
+	/** Falling (or rising) together in lanes, one catch for each fall. */
+	private get waves(): boolean {
+		const aim = this.question?.aim
+		return this.you === "slide" && (aim === "pick" || aim === "order" || aim === "sort")
+	}
+
+	/** How far along this question is, and how far it goes. */
+	get progress(): { readonly got: number; readonly need: number } {
+		const q = this.question
+		switch (q?.aim) {
+			case undefined:
+				return { got: 0, need: 0 }
+			case "pick":
+				return { got: this.phase === "cheer" ? 1 : 0, need: 1 }
+			case "every":
+				return this.you === "body"
+					? { got: this.gone.size, need: q.fits.length + q.others.length }
+					: { got: this.gone.size, need: q.fits.length }
+			case "order":
+			case "sort":
+				return { got: this.gone.size, need: q.items.length }
+			case "make":
+				return { got: this.sum, need: q.target }
+			case "do":
+				return { got: this.count, need: q.times }
+		}
+	}
+
+	/** What to look at besides the things: the question's picture, or the one thing being placed. */
+	get show(): Visual | undefined {
+		const q = this.question
+		if (q?.aim === "pick") return q.show
+		if (q?.aim === "sort" && this.serial) return this.nextOf(q.items)?.visual
+		if (q?.aim === "every" && this.you === "body") return this.judged(q)?.item.visual
+		if (q?.aim === "do" && this.you === "body") return q.thing
+		return undefined
+	}
+
+	private nextOf<T>(items: readonly T[]): T | undefined {
+		return items[this.gone.size]
+	}
+
+	/** For a body's yes or no: the thing being asked about. */
+	private judged(
+		q: Extract<Question, { aim: "every" }>,
+	): { item: Item; fits: boolean } | undefined {
+		const all = [
+			...q.fits.map((item) => ({ item, fits: true })),
+			...q.others.map((item) => ({ item, fits: false })),
+		]
+		return this.nextOf(this.order.map((i) => all[i]!))
+	}
+	private order: number[] = []
+
+	/** Everything that could be got now, and whether it is right. */
+	private offers(): Offer[] {
+		const q = this.question
+		if (q === undefined) return []
+		const kept = (offers: Offer[]) =>
+			offers.filter((offer) => !this.gone.has(offer.key) && !this.dropped.has(offer.key))
+		switch (q.aim) {
+			case "pick":
+				return kept(q.choices.map((item, i) => ({ key: `c${i}`, item, right: i === q.answer })))
+			case "order": {
+				const left = kept(
+					q.items.map((item, i) => ({ key: `o${i}`, item, right: i === this.gone.size })),
+				)
+				return this.serial ? left.slice(0, 3) : left
+			}
+			case "every": {
+				if (this.you === "body") {
+					const now = this.judged(q)
+					return now === undefined
+						? []
+						: [
+								{ key: "yes", item: YES, right: now.fits },
+								{ key: "no", item: NO, right: !now.fits },
+							]
+				}
+				return kept([
+					...q.fits.map((item, i) => ({ key: `f${i}`, item, right: true })),
+					...q.others.map((item, i) => ({ key: `n${i}`, item, right: false })),
+				])
+			}
+			case "sort": {
+				if (!this.serial)
+					return kept(q.items.map((item, i) => ({ key: `s${i}`, item, right: true })))
+				const now = this.nextOf(q.items)
+				return now === undefined
+					? []
+					: q.bins.map((item, i) => ({ key: `b${i}`, item, right: i === now.bin }))
+			}
+			case "make": {
+				const rest = q.target - this.sum
+				return q.values.map((value, i) => ({
+					key: `v${i}`,
+					item: number(value),
+					right: Math.abs(rest - value) < 1e-6 || (value < rest && reaches(rest - value, q.values)),
+				}))
+			}
+			case "do":
+				return [
+					{
+						key: "d",
+						item: {
+							visual: q.thing ?? number(q.from + q.by * this.count).visual,
+							label: words(q.from + q.by * this.count),
+						},
+						right: true,
+					},
+				]
+		}
+	}
+
+	/** True for "make" and "do", whose things come again and again. */
+	private get endless(): boolean {
+		const aim = this.question?.aim
+		return aim === "make" || aim === "do"
+	}
+
+	private begin(): void {
+		const q = this.question!
+		this.phase = "ask"
+		this.since = 0
+		this.quiet = 0
+		this.misses = 0
+		this.gone = new Set()
+		this.dropped = new Set()
+		this.sum = 0
+		this.count = 0
+		this.selected = null
+		this.things = []
+		this.bins = []
+		this.options = []
+		this.waveSpent = false
+		if (q.aim === "every")
+			this.order = shuffle(
+				this.rng,
+				Array.from({ length: q.fits.length + q.others.length }, (_, i) => i),
+			)
+		this.slots = this.slotsFor(q)
+		if (q.aim === "sort" && !this.serial) this.layBins(q)
+		this.fill()
+		this.version++
+		this.events.push({ t: "asked", say: q.say, label: this.showLabel() })
+	}
+
+	/** Words for the thing shown beside the question, when it isn't in the question's own words. */
+	private showLabel(): string {
+		const q = this.question
+		if (q?.aim === "sort" && this.serial) return this.nextOf(q.items)?.label ?? ""
+		if (q?.aim === "every" && this.you === "body") return this.judged(q)?.item.label ?? ""
+		return ""
+	}
+
+	private slotsFor(q: Question): number {
+		const all = this.offers().length
+		if (this.you === "body") return all
+		if (q.aim === "pick") return this.you === "slide" ? Math.min(4, all) : all
+		if (q.aim === "order") return all
+		if (this.waves) return Math.min(4, all)
+		const usual = { every: 5, sort: 4, make: Math.max(3, Math.min(5, all)), do: 3 }[q.aim]
+		const most = this.most ?? usual
+		return this.endless ? most : Math.min(most, all)
+	}
+
+	private layBins(q: Extract<Question, { aim: "sort" }>): void {
+		const w = this.width / q.bins.length
+		this.bins = q.bins.map((item, i) => ({
+			key: `bin:${i}`,
+			item,
+			x: w * (i + 0.5),
+			y: 895,
+			w: w - 24,
+			h: 180,
+		}))
+	}
+
+	/** Puts what can be got on screen, in the free slots, always with something right among it. */
+	private fill(): void {
+		const offers = this.offers()
+		if (this.you === "body") {
+			const q = this.question
+			const moves =
+				q?.aim === "every"
+					? (["hands-up", "squat"] as const)
+					: q?.aim === "do"
+						? [q.move]
+						: MOVES_FOR[Math.min(4, offers.length)]!
+			this.options = this.some(offers, moves.length).map((offer, i) => ({
+				...offer,
+				move: moves[i]!,
+				wrong: false,
+				glow: this.misses >= 3 && offer.right,
+			}))
+			return
+		}
+		if (this.waves) {
+			if (this.things.length === 0) {
+				const chosen = shuffle(this.rng, this.some(offers, this.slots))
+				this.things = chosen.map((offer, slot) => this.thing(offer.key, offer, slot))
+			}
+			return
+		}
+		const base = (key: string) => key.split("#")[0]!
+		const byKey = new Map(offers.map((offer) => [offer.key, offer]))
+		this.things = this.things.filter((thing) => byKey.has(base(thing.key)))
+		const free = Array.from({ length: this.slots }, (_, i) => i).filter(
+			(slot) => !this.things.some((thing) => thing.slot === slot),
+		)
+		for (const slot of shuffle(this.rng, free)) {
+			const here = new Set(this.things.map((thing) => base(thing.key)))
+			const hasRight = this.things.some((thing) => byKey.get(base(thing.key))?.right)
+			const fresh = offers.filter((offer) => !here.has(offer.key))
+			const pool = fresh.length > 0 ? fresh : this.endless ? offers : []
+			const rights = pool.filter((offer) => offer.right)
+			const from = !hasRight && rights.length > 0 ? rights : pool
+			const offer = from[Math.floor(this.rng() * from.length)]
+			if (offer === undefined) continue
+			this.things.push(
+				this.thing(this.endless ? `${offer.key}#${this.made++}` : offer.key, offer, slot),
+			)
+		}
+		// a number that has just gone out of reach may have left nothing right on screen
+		if (!this.things.some((thing) => byKey.get(base(thing.key))?.right)) {
+			const right = offers.find((offer) => offer.right)
+			const out = this.things[0]
+			if (right !== undefined && out !== undefined)
+				this.things[0] = this.thing(
+					this.endless ? `${right.key}#${this.made++}` : right.key,
+					right,
+					out.slot,
+				)
+		}
+	}
+
+	/** Up to `most` of the offers, one that is right always among them, in their own order. */
+	private some(offers: readonly Offer[], most: number): Offer[] {
+		if (offers.length <= most) return [...offers]
+		const right = offers.find((offer) => offer.right)
+		const rest = shuffle(
+			this.rng,
+			offers.filter((offer) => offer !== right),
+		).slice(0, most - (right === undefined ? 0 : 1))
+		const kept = new Set([right, ...rest])
+		return offers.filter((offer) => kept.has(offer))
+	}
+
+	private thing(key: string, offer: Offer, slot: number): Thing {
+		return {
+			key,
+			item: offer.item,
+			slot,
+			x: -999,
+			y: -999,
+			r: 1,
+			held: 0,
+			wrong: false,
+			glow: this.misses >= 3 && offer.right,
+			carried: false,
+			born: this.time,
+			wrongUntil: 0,
+			heldBy: null,
+		}
+	}
+
+	/** Where a thing is now, and how big: a line for each path. */
+	private placeAt(thing: Thing): { x: number; y: number; r: number } {
+		const { width: w, slots: n } = this
+		const { slot } = thing
+		const age = this.time - thing.born
+		const bottom = this.bins.length > 0 ? 780 : 970
+		const top = 30
+		const most = 150 * this.size
+		if (this.you === "hop") {
+			const speed = 300 * this.pace
+			const r = Math.min(most, 105)
+			const gap = Math.max(speed * 1.7, r * 3)
+			const loop = Math.max(gap * n, w + 4 * r)
+			return { x: wrap(w + r + gap * slot - speed * age + 2 * r, loop) - 2 * r, y: GROUND - 345, r }
+		}
+		if (this.waves) {
+			const r = Math.min(most, (0.42 * w) / n)
+			const y = -r + 190 * this.pace * age
+			return { x: (w * (slot + 0.5)) / n, y: this.path === "rise" ? HEIGHT - y : y, r }
+		}
+		switch (this.path) {
+			case "still":
+			case "wander":
+			case "come": {
+				const { columns, cw, ch } = this.grid(w, bottom - top)
+				const r = Math.min(most, 0.42 * Math.min(cw, ch))
+				const x = cw * ((slot % columns) + 0.5)
+				const y = top + ch * (Math.floor(slot / columns) + 0.5)
+				if (this.path === "still") return { x, y, r }
+				if (this.path === "come") {
+					const seconds = 3.8 / this.pace
+					const p = wrap(age / seconds + slot / n, 1)
+					return { x, y, r: r * (0.3 + 0.8 * Math.sin(Math.PI * p)) }
+				}
+				const room = { x: Math.max(0, cw / 2 - r), y: Math.max(0, ch / 2 - r) }
+				const turn = 0.75 * this.pace * this.time + slot * 1.9
+				return {
+					x: x + room.x * Math.sin(turn),
+					y: y + room.y * Math.sin(turn * 1.3 + slot),
+					r,
+				}
+			}
+			case "fall":
+			case "rise": {
+				const r = Math.min(most, ((n > 3 ? 0.7 : 0.42) * w) / n)
+				const loop = bottom + 2 * r
+				const y = wrap(165 * this.pace * age + (slot % 2 ? loop / 2 : 0) + slot * 37, loop) - r
+				const x = clamp((w * (slot + 0.5)) / n, r, w - r)
+				return { x, y: this.path === "rise" ? bottom - y : y, r }
+			}
+			case "cross": {
+				const row = (bottom - top) / n
+				const r = Math.min(most, 0.45 * row)
+				const loop = w + 2 * r
+				const x = wrap(190 * this.pace * age + slot * 0.37 * loop, loop) - r
+				return { x: slot % 2 ? w - x : x, y: top + row * (slot + 0.5), r }
+			}
+			case "arc": {
+				const r = Math.min(most, ((n > 3 ? 0.62 : 0.42) * w) / n)
+				const p = wrap(age / (3.6 / this.pace) + slot / n + 0.1, 1)
+				const lean = (slot % 2 ? -1 : 1) * 0.35 * (w / n) * (p - 0.5)
+				return {
+					x: clamp((w * (slot + 0.5)) / n + lean, r, w - r),
+					y: bottom + r - 4 * p * (1 - p) * (bottom - top - r + 60),
+					r,
+				}
+			}
+			case "orbit": {
+				const half = (bottom - top) / 2
+				const share = 0.9 * Math.sin(Math.PI / Math.max(3, n))
+				const r = Math.min(most, (share * Math.min(half, w / 2)) / (1 + share))
+				const ry = Math.min(half, w / 2) - r
+				const rx = Math.min(w / 2 - r, ry * 1.5)
+				const turn = (190 * this.pace * this.time) / Math.max(ry, 200) + (2 * Math.PI * slot) / n
+				return { x: w / 2 + rx * Math.cos(turn), y: top + half + ry * Math.sin(turn), r }
+			}
+		}
+	}
+
+	/** The columns that give each slot the most room. */
+	private grid(w: number, h: number): { columns: number; cw: number; ch: number } {
+		let best = { columns: 1, cw: w, ch: h / this.slots }
+		for (let columns = 1; columns <= this.slots; columns++) {
+			const cw = w / columns
+			const ch = h / Math.ceil(this.slots / columns)
+			if (Math.min(cw, ch) > Math.min(best.cw, best.ch)) best = { columns, cw, ch }
+		}
+		return best
+	}
+
+	/** Moves the game on by `dt` seconds. */
+	step(dt: number, input: Input = STILL): PlayEvent[] {
+		if (this.phase === "done") return this.flush()
+		// a page that was away for a while goes on from where it was
+		const seconds = Math.min(dt, 0.1)
+		this.time += seconds
+		this.since += seconds
+		this.quiet += seconds
+		this.moveThings()
+		this.moveHeroes(seconds, input)
+		if (this.phase === "ask" && this.since >= ASK_SECONDS) this.phase = "play"
+		else if (this.phase === "cheer") {
+			if (this.since >= CHEER_SECONDS) this.next()
+		} else if (this.phase === "play") {
+			if (this.you === "body") for (const move of input.moves) this.move(move)
+			else if (this.you === "hands") this.reachHands(seconds, input.hands)
+			else this.reachHeroes(seconds)
+			if (this.quiet > NUDGE_SECONDS) {
+				this.quiet = 0
+				this.events.push({ t: "nudge", say: this.question?.say ?? "" })
+			}
+		}
+		return this.flush()
+	}
+
+	private flush(): PlayEvent[] {
+		const out = this.events
+		this.events = []
+		return out
+	}
+
+	private moveThings(): void {
+		for (const thing of this.things) {
+			if (!thing.carried) Object.assign(thing, this.placeAt(thing))
+			if (thing.wrong && this.time >= thing.wrongUntil) {
+				thing.wrong = false
+				this.version++
+			}
+		}
+		for (const option of this.options)
+			if (option.wrong && this.quiet > 0.9) {
+				option.wrong = false
+				this.version++
+			}
+		const lead = this.waves ? this.things[0] : undefined
+		const past = lead && (this.path === "rise" ? lead.y < -lead.r : lead.y > HEIGHT + lead.r)
+		if (this.phase !== "cheer" && this.waves && (past || this.things.length === 0)) {
+			this.things = []
+			this.waveSpent = false
+			for (const hero of this.heroes) hero.travel = 0
+			this.fill()
+			for (const thing of this.things) Object.assign(thing, this.placeAt(thing))
+			this.version++
+		}
+	}
+
+	private hero(player: number): Hero {
+		const had = this.heroes.find((hero) => hero.player === player)
+		if (had) return had
+		const hero: Hero = {
+			player,
+			x: this.you === "hop" ? this.width * (0.24 + 0.12 * player) : this.width / 2,
+			y:
+				this.you === "hop"
+					? GROUND
+					: this.you === "slide"
+						? this.path === "rise"
+							? 170
+							: 860
+						: this.bins.length > 0
+							? 650
+							: 860,
+			air: null,
+			travel: 0,
+		}
+		this.heroes.push(hero)
+		this.version++
+		return hero
+	}
+
+	private moveHeroes(dt: number, input: Input): void {
+		if (this.you === "hands" || this.you === "body") return
+		this.hero(0)
+		for (const want of input.heroes) {
+			const hero = this.hero(want.player)
+			const before = { x: hero.x, y: hero.y }
+			if (this.you === "hop") {
+				if (want.jump && hero.air === null) hero.air = JUMP_UP
+			} else {
+				const to = {
+					x: want.x === undefined ? hero.x : clamp(want.x, 0, 1) * this.width,
+					y: want.y === undefined || this.you === "slide" ? hero.y : clamp(want.y, 0, 1) * HEIGHT,
+				}
+				const away = Math.hypot(to.x - hero.x, to.y - hero.y)
+				const go = Math.min(away, (this.you === "slide" ? 1900 : 1100) * dt)
+				if (away > 0.5) {
+					hero.x += ((to.x - hero.x) / away) * go
+					hero.y += ((to.y - hero.y) / away) * go
+				}
+			}
+			hero.travel += Math.hypot(hero.x - before.x, hero.y - before.y)
+		}
+		for (const hero of this.heroes) {
+			hero.x = clamp(hero.x, HERO_R * 0.6, this.width - HERO_R * 0.6)
+			if (!this.waves) hero.travel *= Math.exp(-dt / 1.2)
+			if (hero.air === null) continue
+			hero.y -= hero.air * dt
+			hero.air -= GRAVITY * dt
+			if (hero.y >= GROUND) {
+				hero.y = GROUND
+				hero.air = null
+			}
+		}
+	}
+
+	private at(x: number, y: number, extra = 0): Thing | undefined {
+		let best: Thing | undefined
+		let near = Infinity
+		for (const thing of this.things) {
+			if (thing.wrong || thing.carried) continue
+			// one that is still far away can't be reached yet
+			if (this.path === "come" && this.you === "hands" && thing.r < 45) continue
+			const away = Math.hypot(thing.x - x, thing.y - y)
+			if (away <= thing.r + extra && away < near) {
+				best = thing
+				near = away
+			}
+		}
+		return best
+	}
+
+	private binAt(x: number, y: number): number {
+		return this.bins.findIndex(
+			(bin) => Math.abs(x - bin.x) <= bin.w / 2 && Math.abs(y - bin.y) <= bin.h / 2 + 30,
+		)
+	}
+
+	private reachHands(dt: number, hands: readonly Hand[]): void {
+		const touched = new Set<string>()
+		for (const thing of this.things)
+			if (thing.carried && !hands.some((hand) => hand.id === thing.heldBy)) this.letGo(thing)
+		for (const hand of hands) {
+			const carried = this.things.find((thing) => thing.heldBy === hand.id && thing.carried)
+			if (carried) {
+				carried.x = hand.x
+				carried.y = hand.y
+				const bin = this.binAt(hand.x, hand.y)
+				if (bin >= 0) this.place(carried, bin)
+				continue
+			}
+			if (hand.tap && this.selected !== null) {
+				const bin = this.binAt(hand.x, hand.y)
+				const chosen = this.things.find((thing) => thing.key === this.selected)
+				if (bin >= 0 && chosen) {
+					this.place(chosen, bin)
+					continue
+				}
+			}
+			const thing = this.at(hand.x, hand.y, hand.by === "body" ? 25 : 14)
+			if (thing === undefined) continue
+			if (this.bins.length > 0) {
+				if (hand.by === "pointer" ? hand.tap : this.holding(thing, dt, HERO_TOUCH_SECONDS, touched))
+					this.pickUp(thing, hand.id)
+				continue
+			}
+			if (this.does === "slice") {
+				if (hand.speed >= SLICE_SPEED || hand.tap) this.get(thing.key)
+			} else if (this.does === "hold") {
+				if (this.holding(thing, dt, HOLD_SECONDS, touched)) this.get(thing.key)
+			} else if (hand.by === "pointer") {
+				if (hand.tap) this.get(thing.key)
+			} else if (this.holding(thing, dt, BODY_TOUCH_SECONDS, touched)) this.get(thing.key)
+		}
+		this.release(dt, touched)
+	}
+
+	private holding(thing: Thing, dt: number, seconds: number, touched: Set<string>): boolean {
+		if (!touched.has(thing.key)) thing.held = Math.min(1, thing.held + dt / seconds)
+		touched.add(thing.key)
+		return thing.held >= 1
+	}
+
+	private release(dt: number, touched: ReadonlySet<string>): void {
+		for (const thing of this.things)
+			if (!touched.has(thing.key)) thing.held = Math.max(0, thing.held - dt * 3)
+	}
+
+	private reachHeroes(dt: number): void {
+		const touched = new Set<string>()
+		for (const hero of this.heroes) {
+			const id = `hero${hero.player}`
+			const carried = this.things.find((thing) => thing.heldBy === id)
+			if (carried) {
+				carried.x = hero.x
+				carried.y = hero.y - HERO_R
+				const bin = this.binAt(hero.x, hero.y)
+				if (bin >= 0) this.place(carried, bin)
+				continue
+			}
+			const extra = HERO_R * (this.you === "hop" ? 0.75 : 0.5)
+			const thing = this.at(hero.x, hero.y, extra)
+			if (thing === undefined) continue
+			if (this.you === "steer") {
+				const seconds = this.does === "hold" ? HOLD_SECONDS : HERO_TOUCH_SECONDS
+				if (!this.holding(thing, dt, seconds, touched)) continue
+				if (this.bins.length > 0) this.pickUp(thing, id)
+				else this.get(thing.key)
+			} else if (this.you === "hop") {
+				if (hero.air !== null) this.get(thing.key)
+			} else {
+				if (this.waves && this.waveSpent) continue
+				// standing still under a wrong one is not choosing it
+				if (!this.isRight(thing.key) && hero.travel < this.width * 0.06) continue
+				this.waveSpent = true
+				this.get(thing.key)
+			}
+		}
+		this.release(dt, touched)
+	}
+
+	private move(move: Move): void {
+		const option = this.options.find((each) => each.move === move)
+		if (option && this.quiet > 0.35) this.get(option.key)
+	}
+
+	private pickUp(thing: Thing, by: string): void {
+		thing.carried = true
+		thing.heldBy = by
+		thing.held = 0
+		this.selected = thing.key
+		this.quiet = 0
+		this.version++
+	}
+
+	/** Put down short of a place: it goes back to its path, still the one picked. */
+	private letGo(thing: Thing): void {
+		thing.carried = false
+		thing.heldBy = null
+		this.version++
+	}
+
+	/** Whether getting this now would be right. */
+	isRight(key: string): boolean {
+		const base = key.split("#")[0]
+		return this.offers().find((offer) => offer.key === base)?.right ?? false
+	}
+
+	/** Where a thing goes, for "sort". */
+	binOf(key: string): number {
+		const q = this.question
+		return q?.aim === "sort" ? (q.items[Number(key.slice(1))]?.bin ?? -1) : -1
+	}
+
+	/** What the keyboard, a switch or a screen reader does: gets a thing, or picks it and then its place. */
+	act(key: string): void {
+		if (this.phase !== "play") return
+		if (key.startsWith("bin:")) {
+			const chosen = this.things.find((thing) => thing.key === this.selected)
+			if (chosen) this.place(chosen, Number(key.slice(4)))
+			return
+		}
+		if (this.bins.length > 0) {
+			if (!this.things.some((thing) => thing.key === key)) return
+			this.selected = key
+			this.quiet = 0
+			this.version++
+			return
+		}
+		this.get(key)
+	}
+
+	private place(thing: Thing, bin: number): void {
+		const q = this.question
+		if (q?.aim !== "sort") return
+		this.letGo(thing)
+		this.selected = null
+		if (this.binOf(thing.key) === bin) this.right(thing.key, thing.item.label, thing.item.label)
+		else this.miss(thing.key, thing.item.label, `Not ${q.bins[bin]?.label ?? "there"}.`)
+	}
+
+	private get(key: string): void {
+		const q = this.question
+		const base = key.split("#")[0]!
+		const offer = this.offers().find((each) => each.key === base)
+		if (q === undefined || offer === undefined) return
+		if (q.aim === "make") {
+			const value = q.values[Number(base.slice(1))]!
+			const total = this.sum + value
+			if (total > q.target + 1e-6) {
+				this.miss(
+					key,
+					offer.item.label,
+					`${words(this.sum)} and ${words(value)} is more than ${words(q.target)}.`,
+				)
+				return
+			}
+			this.sum = total
+			if (total < q.target - 1e-6 && !reaches(q.target - total, q.values)) {
+				this.sum = 0
+				this.misses++
+				this.events.push({
+					t: "over",
+					say: `${words(total)}. Nothing here makes the rest. Start again from zero.`,
+				})
+				this.after(key)
+				return
+			}
+			this.right(key, offer.item.label, words(total))
+			return
+		}
+		if (!offer.right) {
+			this.miss(key, offer.item.label, "")
+			return
+		}
+		if (q.aim === "do") {
+			const said = words(q.from + q.by * this.count)
+			this.count++
+			this.right(key, said, said)
+			return
+		}
+		this.right(key, offer.item.label, offer.item.label)
+	}
+
+	private right(key: string, label: string, say: string): void {
+		const thing = this.things.find((each) => each.key === key)
+		this.events.push({
+			t: "right",
+			label,
+			say,
+			x: thing?.x ?? this.width / 2,
+			y: thing?.y ?? HEIGHT / 2,
+		})
+		const q = this.question!
+		if (q.aim === "every" && this.you === "body") this.gone.add(`j${this.gone.size}`)
+		else if (q.aim === "sort" && this.serial) this.gone.add(`s${this.gone.size}`)
+		else if (!this.endless) this.gone.add(key)
+		const { got, need } = this.progress
+		const complete = q.aim === "pick" || got >= need - 1e-6
+		if (complete) this.phase = "cheer"
+		this.after(key)
+		if (!complete) {
+			const label = this.showLabel()
+			if (label !== "") this.events.push({ t: "asked", say: "", label })
+			return
+		}
+		this.since = 0
+		if (this.misses === 0) this.firsts++
+		this.events.push({ t: "round", first: this.misses === 0 })
+	}
+
+	/** Takes what was got off the screen and puts out what comes next. */
+	private after(key: string): void {
+		this.quiet = 0
+		this.things = this.waves ? [] : this.things.filter((thing) => thing.key !== key)
+		if (this.waves) this.waveSpent = false
+		// each question of a "do" shows the number it is up to
+		if (this.question?.aim === "do" && this.question.thing === undefined) {
+			const now = this.offers()[0]!.item
+			this.things = this.things.map((thing) => ({ ...thing, item: now }))
+		}
+		if (this.phase !== "cheer") this.fill()
+		else this.options = []
+		this.moveThings()
+		this.version++
+	}
+
+	/** The hint ladder: say it again, then fewer to choose from, then light up what is right. */
+	private miss(key: string, label: string, say: string): void {
+		this.misses++
+		this.quiet = 0
+		const q = this.question!
+		const thing = this.things.find((each) => each.key === key)
+		if (thing) {
+			thing.wrong = true
+			thing.wrongUntil = this.time + 1.2
+			thing.held = 0
+		}
+		if (this.misses === 2 && (q.aim === "pick" || (q.aim === "every" && this.you !== "body"))) {
+			const wrong = this.offers().filter((offer) => !offer.right)
+			for (const offer of wrong.slice(0, Math.floor(wrong.length / 2))) this.dropped.add(offer.key)
+			this.things = this.things.filter((each) => !this.dropped.has(each.key))
+			if (!this.waves) this.fill()
+		}
+		for (const option of this.options) if (option.key === key) option.wrong = true
+		if (this.misses >= 3) {
+			for (const each of this.things) each.glow = this.bins.length === 0 && this.isRight(each.key)
+			for (const option of this.options) option.glow = option.right
+		}
+		this.version++
+		this.events.push({ t: "wrong", label, say })
+	}
+
+	private next(): void {
+		if (this.index + 1 < this.questions.length) {
+			this.index++
+			this.begin()
+			this.moveThings()
+			return
+		}
+		this.phase = "done"
+		this.things = []
+		this.options = []
+		this.version++
+		this.events.push({ t: "done", firsts: this.firsts, total: this.questions.length })
+	}
+
+	/** The screen changed shape. */
+	resize(width: number): void {
+		if (Math.abs(width - this.width) < 1) return
+		for (const hero of this.heroes) hero.x *= width / this.width
+		this.width = width
+		if (this.question?.aim === "sort" && !this.serial) this.layBins(this.question)
+		this.version++
+	}
+}

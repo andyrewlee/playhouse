@@ -1,0 +1,162 @@
+{
+  "id": "g3-m04-l04",
+  "order": 4,
+  "title": "Does the answer make sense?",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.OA.D.8", "MP3"],
+  "objective": "Your child checks answers to two-step problems in two quick ways: they estimate by rounding each number to the nearest ten and doing the math in their head, and they undo the steps to see if they get back to the start. They use these checks to decide whether an answer is reasonable and to catch mistakes.",
+  "objectiveChild": "I can estimate and check to decide if my answer makes sense.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A tape measure",
+    "Masking tape",
+    "A toy car or a coin",
+    "Index cards",
+    "Paper clips",
+    "A store flyer or catalog",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "estimate", "meaning": "A close guess you work out quickly, to know about how big the answer should be."},
+    {"word": "round to the nearest ten", "meaning": "Change a number to the tens number it is closest to, like 47 to 50."},
+    {"word": "reasonable", "meaning": "Makes sense; close to what you expected."}
+  ],
+  "prerequisites": ["g3-m04-l03", "g3-m04-l01"],
+  "checks": [
+    {
+      "id": "g3-m04-l04-c1",
+      "prompt": "Say: 'Jon had 52 cards. He got 29 more, then gave away 38. Estimate first by rounding to the nearest ten. Then solve it exactly.'",
+      "lookFor": "Estimate: 50 + 30 - 40 = 40. Exact: 52 + 29 = 81, 81 - 38 = 43. Your child says 43 is close to 40, so it makes sense.",
+      "ifNotYet": "Round one number at a time on the hundred chart: find 52 and ask 'Is it closer to 50 or 60?' Do the estimate with tens only. Practice one estimate a day for a week.",
+      "standards": ["3.OA.D.8"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g3-m04-l04-c2",
+      "prompt": "Say: 'Sam says 7 boxes of 6 eggs, with 12 eggs broken, leaves 54 good eggs. Does that make sense?'",
+      "lookFor": "No. Your child notices that 7 × 6 is only 42, so the answer must be less than 42; the right answer is 42 - 12 = 30.",
+      "ifNotYet": "Ask 'How many eggs were there before any broke?' Have your child find that first and compare it with 54. Try one 'Is it reasonable?' story a day.",
+      "standards": ["3.OA.D.8"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m04-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Does the answer make sense?",
+        "instructions_parent": "Your child uses the number lines to round in 1 to 3. For 4 to 7 they estimate first, then solve exactly, then decide if the answer makes sense. For 8 they check by undoing the steps.",
+        "items": [
+          {"type": "problem", "text": "Round 38 to the nearest ten.", "answer": "box", "visual": {"kind": "number-line", "from": 30, "to": 40, "step": 1, "labels": "all", "marks": [38]}},
+          {"type": "problem", "text": "Round 74 to the nearest ten.", "answer": "box", "visual": {"kind": "number-line", "from": 70, "to": 80, "step": 1, "labels": "all", "marks": [74]}},
+          {"type": "problem", "text": "Round 65 to the nearest ten.", "answer": "box", "visual": {"kind": "number-line", "from": 60, "to": 70, "step": 1, "labels": "all", "marks": [65]}},
+          {"type": "problem", "text": "48 + 31 − 22\nEstimate: _____    Exact: _____    Sense? ___", "answer": "none", "work": 0.6},
+          {"type": "problem", "text": "Osei had 89 cents. He spent 42 cents on a pencil and 27 cents on an eraser. How much does he have left?\nEstimate: _____    Exact: _____    Sense? ___", "answer": "none", "work": 0.6},
+          {"type": "problem", "text": "Leilani says 6 packs of 8 stickers, minus 9 stickers she used, leaves 57 stickers. Is her answer reasonable? What is the right answer?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A school has 58 boys and 46 girls. 31 children go home early for a dentist visit or a game. How many are still at school?\nEstimate: _____    Exact: _____    Sense? ___", "answer": "none", "work": 0.6},
+          {"type": "problem", "text": "Check by undoing: 83 − 27 − 18 = 38.", "answer": "lines", "lines": 1, "work": 0.5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Before you trust an answer, estimate it. Round each number to the nearest ten, then do the math in your head.",
+        "show": {"text": "47 is about 50"}
+      },
+      {
+        "type": "choose",
+        "say": "Round 47 to the nearest ten.",
+        "options": [{"numeral": 40}, {"numeral": 50}],
+        "answer": 1,
+        "hints": [
+          "47 is between 40 and 50. Count from 47 to 50. Is that close?",
+          "47 is 7 past 40 but only 3 away from 50. Which ten is nearer?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Round 32 to the nearest ten.",
+        "options": [{"numeral": 30}, {"numeral": 40}],
+        "answer": 0,
+        "hints": [
+          "32 is between 30 and 40. Which ten is it closer to?",
+          "32 is only 2 past 30. Is it nearer to 30 or 40?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Round 85 to the nearest ten.",
+        "options": [{"numeral": 80}, {"numeral": 90}],
+        "answer": 1,
+        "hints": [
+          "85 is exactly halfway between 80 and 90. What do we do with a number in the middle?",
+          "When a number ends in 5, we round up to the next ten. Which ten is next after 85?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Jon had 52 cards. He got 29 more, then gave away 38. Round each number to the nearest ten. About how many cards does Jon have?",
+        "options": [{"numeral": 40}, {"numeral": 120}, {"numeral": 10}],
+        "answer": 0,
+        "hints": [
+          "Round each number: 52 is about 50 and 29 is about 30. Which ten is 38 closest to?",
+          "Add the tens: 50 + 30 is 80. Now take away 38 rounded to the nearest ten. What is left?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Kai says 61 + 28 - 19 = 98. Is that answer reasonable?",
+        "options": [{"text": "Yes. It looks close enough."}, {"text": "No. About 60 + 30 - 20 is 70, and 98 is far from 70."}],
+        "answer": 1,
+        "hints": [
+          "Estimate: 61 is about 60, 28 is about 30, 19 is about 20.",
+          "60 + 30 - 20 is 70. Is 98 close to 70?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Lucy got 46 after taking 35 away. Add back to check. What is 46 + 35?",
+        "a": 46,
+        "b": 35,
+        "op": "+",
+        "options": [81, 71, 11],
+        "answer": 81,
+        "hints": [
+          "Add the tens first: 40 and 30 make 70.",
+          "Now the ones: 6 and 5 make 11. What is 70 and 11?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A store had 92 apples. It sold 38, then got 25 more. Estimate first. Which answer makes sense?",
+        "options": [{"numeral": 155}, {"numeral": 29}, {"numeral": 79}],
+        "answer": 2,
+        "hints": [
+          "Estimate: 92 is about 90, 38 is about 40, 25 rounds up to 30. What is 90 - 40 + 30?",
+          "The estimate is 80. Which answer is close to 80?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ben estimates 4 bags of 9 oranges as about 40. Then he works it out and gets 63. What should Ben do?",
+        "options": [{"text": "Check again, because 63 is far from 40."}, {"text": "Keep 63, because any answer is fine."}],
+        "answer": 0,
+        "hints": [
+          "Is 63 close to the estimate of 40?",
+          "When the answer is far from the estimate, something may be wrong. What is 4 × 9 really?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You estimated, checked and caught answers that didn't make sense.",
+        "offscreen": "At the store, round two prices to the nearest ten and estimate the total. Then check the real total with a grown-up."
+      }
+    ]
+  }
+}

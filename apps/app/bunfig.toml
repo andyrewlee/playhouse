@@ -1,0 +1,3 @@
+[test]
+# StyleX must be compiled before it runs; see packages/ui/test/stylex-preload.ts.
+preload = ["../../packages/ui/test/stylex-preload.ts", "./test/level-preload.ts"]

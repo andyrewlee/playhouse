@@ -1,0 +1,266 @@
+{
+  "id": "k3-f09-l01",
+  "order": 1,
+  "title": "Vowels say their names: me, go, hi",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 26,
+  "standards": ["RF.K.3.b"],
+  "objective": "Your child learns that every vowel has two sounds: its short sound (the one they already know) and its long sound, which is the same as its letter name. When a vowel comes at the very end of a short word, it usually says its name. They read the eight open-syllable words me, he, we, be, go, no, so and hi, and tell them apart from short-vowel look-alikes such as hen, got, not and him.",
+  "objectiveChild": "I can read words where the vowel says its name, like me, go and hi.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Letter tiles",
+    "A toy car or any small toy that rolls",
+    "8 sticky notes and a marker",
+    "Word cards: me, he, we, be, go, no, so, hi and hen, got, not, him, bed, wet",
+    "10 index cards for the Go and No game",
+    "A pencil and the practice page"
+  ],
+  "manipulatives": ["k3-pr-letter-tiles", "k3-pr-word-cards", "k3-pr-alphabet-chart"],
+  "vocabulary": [
+    {"word": "vowel", "meaning": "The special letters a, e, i, o and u. Every word needs one."},
+    {"word": "short sound", "meaning": "The quick sound a vowel makes, like o in hot."},
+    {"word": "long sound", "meaning": "When a vowel says its own name, like o in go."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f09-l01-c1",
+      "prompt": "Show the card go. 'Read this word.'",
+      "lookFor": "go (long o)",
+      "ifNotYet": "Spend one more day with tiles, sliding the last letter on and off (got, go; hen, he) before moving to silent e. Silent e builds directly on this idea.",
+      "standards": ["RF.K.3.b"],
+      "milestone": "4 of 4 correct, or 3 of 4 with the last one explained with help."
+    },
+    {
+      "id": "k3-f09-l01-c2",
+      "prompt": "Show hen, then he. 'Read both. Which one has a vowel that says its name?'",
+      "lookFor": "hen, he; he",
+      "ifNotYet": "Spend one more day with tiles, sliding the last letter on and off (got, go; hen, he) before moving to silent e. Silent e builds directly on this idea.",
+      "standards": ["RF.K.3.b"],
+      "milestone": "4 of 4 correct, or 3 of 4 with the last one explained with help."
+    },
+    {
+      "id": "k3-f09-l01-c3",
+      "prompt": "Show hi. 'Read it.'",
+      "lookFor": "hi (long i)",
+      "ifNotYet": "Spend one more day with tiles, sliding the last letter on and off (got, go; hen, he) before moving to silent e. Silent e builds directly on this idea.",
+      "standards": ["RF.K.3.b"],
+      "milestone": "4 of 4 correct, or 3 of 4 with the last one explained with help."
+    },
+    {
+      "id": "k3-f09-l01-c4",
+      "prompt": "'Why does the o in no say its name?'",
+      "lookFor": "Because it is at the end of the word and nothing comes after it (any answer like this).",
+      "ifNotYet": "Spend one more day with tiles, sliding the last letter on and off (got, go; hen, he) before moving to silent e. Silent e builds directly on this idea.",
+      "standards": ["RF.K.3.b"],
+      "milestone": "4 of 4 correct, or 3 of 4 with the last one explained with help."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f09-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Vowels Say Their Names",
+        "instructions_parent": "Read each direction to your child. For the tracing rows, they say each word aloud as they write it. For the matching, they read the word themselves and draw a line to its picture. For the sentences, they read on their own first; help only by pointing to the vowel.",
+        "items": [
+          {
+            "type": "trace-write",
+            "glyphs": ["go", "no", "so"],
+            "prompt": "Trace and write. Say the long o: go, no, so."
+          },
+          {
+            "type": "trace-write",
+            "glyphs": ["me", "he", "we", "be"],
+            "prompt": "Trace and write. Say the long e: me, he, we, be."
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Read the word. Draw a line to its picture.",
+            "left": ["hi", "hen", "bed"],
+            "right": ["pic:bed", "pic:wave", "pic:hen"]
+          },
+          {"type": "read-sentence", "sentence": "We go!", "prompt": "Read it. Draw it."},
+          {"type": "read-sentence", "sentence": "Hi, Mom! Hi, Dad!", "prompt": "Read it. Draw it."}
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-letter-tiles", "k3-pr-word-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Find the vowel first. Say it. Blend the word. Tap the picture.",
+        "word": "web",
+        "options": [{"picture": "bed"}, {"picture": "wig"}, {"picture": "web"}],
+        "answer": 2,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Find the vowel first. Say it. Blend the word. Tap the picture.",
+        "word": "mop",
+        "options": [{"picture": "mop"}, {"picture": "map"}, {"picture": "top"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Find the word where the vowel says its name. Which word says go?",
+        "options": [{"text": "got"}, {"text": "go"}, {"text": "dog"}],
+        "answer": 1,
+        "hints": [
+          "Is the vowel at the very end of the word?",
+          "When the vowel is last, it says its name. Which word ends with its vowel?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which word says he?",
+        "options": [{"text": "he"}, {"text": "hen"}, {"text": "hot"}],
+        "answer": 0,
+        "hints": [
+          "Is the vowel at the very end of the word?",
+          "When the vowel is last, it says its name. Which word ends with its vowel?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which word says hi?",
+        "options": [{"text": "him"}, {"text": "hit"}, {"text": "hi"}],
+        "answer": 2,
+        "hints": [
+          "Is the vowel at the very end of the word?",
+          "When the vowel is last, it says its name. Which word ends with its vowel?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which word says so?",
+        "options": [{"text": "sun"}, {"text": "so"}, {"text": "sit"}],
+        "answer": 1,
+        "hints": [
+          "Is the vowel at the very end of the word?",
+          "When the vowel is last, it says its name. Which word ends with its vowel?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Does the vowel say its name? Sort the words.",
+        "bins": [{"text": "short sound"}, {"text": "says its name"}],
+        "items": [
+          {"text": "go", "bin": 1},
+          {"text": "got", "bin": 0},
+          {"text": "he", "bin": 1},
+          {"text": "hen", "bin": 0},
+          {"text": "hi", "bin": 1},
+          {"text": "him", "bin": 0}
+        ],
+        "hints": [
+          "Is there a silent e at the end, or is the vowel the last letter?",
+          "Say the word out loud. Does the vowel say its name, or its short sound?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Does the vowel say its name? Sort the words.",
+        "bins": [{"text": "short sound"}, {"text": "says its name"}],
+        "items": [
+          {"text": "we", "bin": 1},
+          {"text": "wet", "bin": 0},
+          {"text": "no", "bin": 1},
+          {"text": "not", "bin": 0},
+          {"text": "be", "bin": 1},
+          {"text": "bed", "bin": 0}
+        ],
+        "hints": [
+          "Is there a silent e at the end, or is the vowel the last letter?",
+          "Say the word out loud. Does the vowel say its name, or its short sound?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Does the vowel say its name? Sort the words.",
+        "bins": [{"text": "short sound"}, {"text": "says its name"}],
+        "items": [
+          {"text": "so", "bin": 1},
+          {"text": "sat", "bin": 0},
+          {"text": "me", "bin": 1},
+          {"text": "men", "bin": 0}
+        ],
+        "hints": [
+          "Is there a silent e at the end, or is the vowel the last letter?",
+          "Say the word out loud. Does the vowel say its name, or its short sound?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Tap its picture.",
+        "word": "hi",
+        "options": [{"picture": "wave"}, {"picture": "hen"}, {"picture": "bed"}],
+        "answer": 0,
+        "hints": [
+          "Is the vowel at the very end of the word?",
+          "When the vowel is last, it says its name. Read it again. Which picture fits?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Tap its picture.",
+        "word": "hen",
+        "options": [{"picture": "wave"}, {"picture": "hen"}, {"picture": "bed"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Tap its picture.",
+        "word": "go",
+        "options": [{"picture": "go-light"}, {"picture": "no-sign"}, {"picture": "hen"}],
+        "answer": 0,
+        "hints": [
+          "Is the vowel at the very end of the word?",
+          "When the vowel is last, it says its name. Read it again. Which picture fits?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Quick check: read the word. Tap its picture.",
+        "word": "no",
+        "options": [{"picture": "go-light"}, {"picture": "no-sign"}, {"picture": "wave"}],
+        "answer": 1,
+        "hints": [
+          "Is the vowel at the very end of the word?",
+          "When the vowel is last, it says its name. Read it again. Which picture fits?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Quick check: read the word. Tap its picture.",
+        "word": "he",
+        "options": [{"picture": "boy"}, {"picture": "hen"}, {"picture": "bed"}],
+        "answer": 0,
+        "hints": [
+          "Is the vowel at the very end of the word?",
+          "When the vowel is last, it says its name. Read it again. Which picture fits?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Go and No (Red Light, Green Light): You stand at one end holding up a card. Your child reads it. Go means walk toward you, no means freeze, hi means wave, so means do a silly spin. They reach you and get a hug. Then they hold the cards and you play."
+      }
+    ]
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "id": "k3-r03-l02",
+  "order": 2,
+  "title": "Key details",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 9,
+  "standards": ["RI.K.1", "RI.K.2"],
+  "objective": "With prompting, your child answers who, what, where and how questions about key details in a short nonfiction text, asks at least one question of their own about the topic, and retells the topic plus two or three key details using their fingers as a guide.",
+  "objectiveChild": "I can ask and answer questions about the important facts in a true book.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "The read-aloud 'Busy Honeybees' (in this lesson)",
+    "A jar or squeeze bottle of honey (or a jar of jam)",
+    "A spoon for tasting (optional)",
+    "A pad of sticky notes",
+    "A pen",
+    "Question word cards (who, what, where, how)",
+    "A sheet of paper with two honeycombs of six hexagons drawn on it",
+    "12 small scraps of yellow paper",
+    "A paper flower for Bee dance",
+    "A nonfiction book about bees (optional)"
+  ],
+  "manipulatives": ["k3-pr-question-word-cards", "k3-pr-story-map"],
+  "vocabulary": [
+    {"word": "detail", "meaning": "A small fact that tells more about the topic."},
+    {"word": "key", "meaning": "Very important. A key detail is one we really need to know."},
+    {"word": "question", "meaning": "Something we ask when we want to find out."},
+    {"word": "hive", "meaning": "The home where honeybees live together."}
+  ],
+  "checks": [
+    {
+      "id": "k3-r03-l02-c1",
+      "prompt": "'Where do honeybees live?'",
+      "lookFor": "In a hive",
+      "ifNotYet": "Reread with one question at a time: ask the question first, read the one paragraph that answers it, then ask again. Do this for two more short texts before the next lesson.",
+      "standards": ["RI.K.1", "RI.K.2"],
+      "milestone": "3 of 4 correct, including asking their own question."
+    },
+    {
+      "id": "k3-r03-l02-c2",
+      "prompt": "'What do bees sip from flowers?'",
+      "lookFor": "Nectar (sweet juice)",
+      "ifNotYet": "Reread with one question at a time: ask the question first, read the one paragraph that answers it, then ask again. Do this for two more short texts before the next lesson.",
+      "standards": ["RI.K.1", "RI.K.2"],
+      "milestone": "3 of 4 correct, including asking their own question."
+    },
+    {
+      "id": "k3-r03-l02-c3",
+      "prompt": "'Tell me one job a worker bee does.'",
+      "lookFor": "Any of: cleans the hive, feeds the babies, guards the door, finds flowers, makes honey or wax",
+      "ifNotYet": "Reread with one question at a time: ask the question first, read the one paragraph that answers it, then ask again. Do this for two more short texts before the next lesson.",
+      "standards": ["RI.K.1", "RI.K.2"],
+      "milestone": "3 of 4 correct, including asking their own question."
+    },
+    {
+      "id": "k3-r03-l02-c4",
+      "prompt": "'Ask me a question about bees.'",
+      "lookFor": "Any real question, such as 'How do bees make honey?' or 'Why do bees dance?'",
+      "ifNotYet": "Reread with one question at a time: ask the question first, read the one paragraph that answers it, then ask again. Do this for two more short texts before the next lesson.",
+      "standards": ["RI.K.1", "RI.K.2"],
+      "milestone": "3 of 4 correct, including asking their own question."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r03-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Bee Facts",
+        "instructions_parent": "Read each question to your child and point to the pictures. They circle the picture that answers the question from our bee book. In the drawing boxes they draw, then tell you their words and you write them on the lines. Praise answers that come from the book: 'You remembered what the book said!'",
+        "items": [
+          {
+            "type": "circle-picture",
+            "prompt": "Where do honeybees live? Circle it.",
+            "pictures": ["hive", "house", "nest"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "What do bees visit to find nectar? Circle it.",
+            "pictures": ["cookie", "flower", "fish"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Bees carry pollen. That helps flowers make fruit. Circle a fruit.",
+            "pictures": ["apple", "rock", "shoe"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw a honeycomb room. Count its sides. How many?",
+            "lines": 1
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw a worker bee doing one job. Tell me about it and I will write your words.",
+            "lines": 2
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-question-word-cards", "k3-pr-story-map"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Listen to the fact. Then answer the question. Honeybees live together in a home called a hive. Where do honeybees live?",
+        "options": [{"picture": "house"}, {"picture": "hive"}, {"picture": "nest"}],
+        "answer": 1,
+        "hints": [
+          "Listen to the fact again. What word tells the answer?",
+          "Is the answer a place, a thing or a number?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Worker bees fly out to find flowers. They sip sweet nectar from them. What do bees visit to find nectar?",
+        "options": [{"picture": "flower"}, {"picture": "cookie"}, {"picture": "fish"}],
+        "answer": 0,
+        "hints": [
+          "Listen to the fact again. What word tells the answer?",
+          "Is the answer a place, a thing or a number?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Bees carry pollen from flower to flower. That helps the flowers make fruit. Which one is a fruit that bees help to grow?",
+        "options": [{"picture": "rock"}, {"picture": "apple"}, {"picture": "car"}],
+        "answer": 1,
+        "hints": [
+          "Listen to the fact again. What word tells the answer?",
+          "Is the answer a place, a thing or a number?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Bees turn the nectar into something sweet that we can eat. What do bees make?",
+        "options": [{"picture": "bread"}, {"picture": "milk"}, {"picture": "bee-honey"}],
+        "answer": 2,
+        "hints": [
+          "Listen to the fact again. What word tells the answer?",
+          "Is the answer a place, a thing or a number?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Answer the question about our bee book. How many eyes does a honeybee have?",
+        "options": [{"numeral": 2}, {"numeral": 5}, {"numeral": 10}],
+        "answer": 1,
+        "hints": [
+          "Think about the bee book. Which part told us that?",
+          "Let's count or check together. Which answer did the book say?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many sides does each room in the honeycomb have?",
+        "options": [{"numeral": 3}, {"numeral": 4}, {"numeral": 6}],
+        "answer": 2,
+        "hints": [
+          "Think about the bee book. Which part told us that?",
+          "Let's count or check together. Which answer did the book say?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many queen bees live in one hive?",
+        "options": [{"numeral": 1}, {"numeral": 4}, {"numeral": 9}],
+        "answer": 0,
+        "hints": [
+          "Think about the bee book. Which part told us that?",
+          "Let's count or check together. Which answer did the book say?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Was it in our bee book? Sort the pictures.",
+        "bins": [{"text": "In our bee book"}, {"text": "Not in our bee book"}],
+        "items": [
+          {"picture": "flower", "bin": 0},
+          {"picture": "hive", "bin": 0},
+          {"picture": "strawberry", "bin": 0},
+          {"picture": "egg", "bin": 0},
+          {"picture": "snowman", "bin": 1},
+          {"picture": "train", "bin": 1}
+        ],
+        "hints": ["Did our bee book talk about that?", "Is it something a bee uses or visits?"]
+      },
+      {
+        "type": "sort",
+        "say": "Was it in our bee book? Sort the pictures.",
+        "bins": [{"text": "Bees visit it"}, {"text": "Bees do not visit it"}],
+        "items": [
+          {"picture": "flower", "bin": 0},
+          {"picture": "apple", "bin": 0},
+          {"picture": "strawberry", "bin": 0},
+          {"picture": "car", "bin": 1},
+          {"picture": "pizza", "bin": 1},
+          {"picture": "guitar", "bin": 1}
+        ],
+        "hints": ["Did our bee book talk about that?", "Is it something a bee uses or visits?"]
+      },
+      {
+        "type": "sort",
+        "say": "Was it in our bee book? Sort the pictures.",
+        "bins": [{"text": "Insect (six legs, like a bee)"}, {"text": "Not an insect"}],
+        "items": [
+          {"picture": "bee", "bin": 0},
+          {"picture": "ant", "bin": 0},
+          {"picture": "butterfly", "bin": 0},
+          {"picture": "ladybug", "bin": 0},
+          {"picture": "dog", "bin": 1},
+          {"picture": "fish", "bin": 1},
+          {"picture": "bird", "bin": 1}
+        ],
+        "hints": ["Did our bee book talk about that?", "Is it something a bee uses or visits?"]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Ask and tell. Then listen to yourself. Tell the topic and two key details about honeybees."
+      },
+      {"type": "say-aloud", "say": "Ask a question you still wonder about bees."},
+      {"type": "say-aloud", "say": "Pretend you are a worker bee. Tell what job you do today."},
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Question Catch: Toss the ball. Whoever catches it answers a question about bees. Then the catcher asks a new question and tosses it back. Use the question word cards on the floor for ideas."
+      }
+    ]
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "id": "g7-r02-l04",
+  "order": 4,
+  "title": "Word choice, meaning and tone",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.7.4", "RI.7.10"],
+  "objective": "Your child works out the technical, figurative and connotative meanings of words and phrases in an article about life around deep-sea hydrothermal vents, and analyzes how the author's particular word choices shape the meaning and tone of the text. They also read long sections of a grade 7 science article aloud on their own and explain them.",
+  "objectiveChild": "I can work out technical, figurative and connotative meanings of words in a text and explain how the author's word choices create meaning and tone.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The article Life Without Sunlight, printed in large type",
+    "Index cards",
+    "Scissors",
+    "Five paper strips",
+    "Tape",
+    "Paper",
+    "Colored pencils",
+    "A paper plate",
+    "A marker",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "technical word", "meaning": "A word with a special meaning in a subject such as science, like chemosynthesis."},
+    {"word": "figurative language", "meaning": "Words that mean more than their literal meaning, such as calling a crowded spot of life an oasis."},
+    {"word": "connotation", "meaning": "The feeling a word carries beyond its dictionary meaning, like barren compared with empty."},
+    {"word": "tone", "meaning": "The author's attitude toward the subject, such as wonder, worry or doubt, shown by word choice."},
+    {"word": "hydrothermal vent", "meaning": "An opening in the seafloor where seawater heated deep in the Earth's crust gushes out."},
+    {"word": "chemosynthesis", "meaning": "Making food from the energy in chemicals instead of from light."}
+  ],
+  "prerequisites": ["g7-r02-l03", "g6-r02-l04"],
+  "checks": [
+    {
+      "id": "g7-r02-l04-c1",
+      "prompt": "Point to chemosynthesis and symbiosis. Ask: 'What do these words mean in the article, and which clues helped you?'",
+      "lookFor": "Chemosynthesis: making food from chemicals instead of from light (the definition after the colon). Symbiosis: a close relationship in which two different living things depend on each other (defined in the same sentence, shown by the worm and its bacteria).",
+      "ifNotYet": "Ask 'Does the author explain the word in the same sentence? Look after the colon. Look at the words right after symbiosis.' Then have your child put the meaning in place of the word and reread.",
+      "standards": ["RI.7.4"],
+      "milestone": "Determines the meaning of technical words from context."
+    },
+    {
+      "id": "g7-r02-l04-c2",
+      "prompt": "Ask: 'Why does the author call the deep seafloor a barren desert and the vent an oasis? How do those choices affect the meaning and the tone?'",
+      "lookFor": "Desert and barren show the seafloor was thought to be nearly lifeless; oasis shows a rich spot of life in the middle of that emptiness. The contrast makes the discovery feel surprising and gives the article a tone of wonder.",
+      "ifNotYet": "Ask 'What is a desert like? What is an oasis? Was the seafloor really sandy?' Then ask 'How would you feel reading oasis right after desert?'",
+      "standards": ["RI.7.4"],
+      "milestone": "Analyzes how figurative and connotative word choices affect meaning and tone."
+    },
+    {
+      "id": "g7-r02-l04-c3",
+      "prompt": "Ask your child to read Food from chemicals aloud on their own, then explain how a tube worm gets food.",
+      "lookFor": "Reads it with help on no more than two or three words, and explains that bacteria inside the worm use hydrogen sulfide to make food, the worm's red plume takes in the chemicals and passes them to the bacteria, and the worm lives on the food they make.",
+      "ifNotYet": "Read the section aloud first while your child follows, then have them read it to you. Read a paragraph of a science article aloud together every day this week.",
+      "standards": ["RI.7.10"],
+      "milestone": "Reads and understands a grade 7 science article independently."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-r02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Word choice, meaning and tone",
+        "instructions_parent": "Reread the article, with your child reading Food from chemicals and Rewriting the rules aloud on their own. Then read each question aloud and let your child answer in writing.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "What is a submarine like Alvin used for, according to the first paragraph? What does \"sank through the dark waters\" suggest about the trip?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What does hydrothermal mean? Use the word parts and the text.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "What is chemosynthesis? Quote the author's definition.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "On a camping trip, Ravi watches a plume rise from the campfire. Is that the meaning of plume in the article? Give both meanings.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Emeka reads \"a barren desert\" and pictures sand dunes on the ocean floor. Is Emeka right? What does the author mean, and is the phrase literal or figurative?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Why does the author describe the \"smoke\" from black smokers and then say \"The 'smoke' is not smoke at all\"?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Ayesha is writing a sign for an aquarium's vent exhibit and wants to change \"thrive\" to \"live.\" What would her sign lose? Why is thrive a stronger choice?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "How do the words \"desert\" and \"oasis\" work together to show how surprising the discovery was?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "What is the tone of the article? Give three words or phrases that create it.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Rewrite the sentence \"They expected rocks. They found a garden.\" in a flat, plain way. Then explain how the author's version affects the meaning and tone.", "answer": "lines", "lines": 5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Life Without Sunlight together before this game. Your child works out a technical word from its clue, explains a figurative phrase, sorts words by type, picks the word with the strongest feeling and names the article's tone.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Authors choose words on purpose. Today you'll work out what the words mean and what they do to the text.",
+        "show": {"text": "Meaning + feeling = tone"}
+      },
+      {
+        "type": "choose",
+        "say": "What does chemosynthesis mean in the article?",
+        "options": [
+          {"text": "Making food from chemicals instead of from light."},
+          {"text": "A chemical that smells like rotten eggs."},
+          {"text": "Water heated by hot rock deep in the crust."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Find the word in Food from chemicals. What comes right after the colon?",
+          "Synthesis means putting together. What do the bacteria put together, and from what?"
+        ],
+        "praise": "Yes. The author defined it right after the colon, and the word parts back you up."
+      },
+      {
+        "type": "choose",
+        "say": "What does the author mean by calling the deep seafloor a barren desert?",
+        "options": [
+          {"text": "It is covered in sand and very hot."},
+          {"text": "Scientists thought almost nothing could live there."},
+          {"text": "It has no water."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Is the seafloor really sandy and dry? So is this literal or figurative?",
+          "What is a desert like for living things? How did scientists picture deep-sea life?"
+        ],
+        "praise": "Right. The comparison shows how empty of life the deep sea was thought to be."
+      },
+      {
+        "type": "sort",
+        "say": "Is it a technical word, figurative language or a word chosen mostly for its feeling?",
+        "bins": [{"text": "Technical"}, {"text": "Figurative"}, {"text": "Feeling (connotation)"}],
+        "items": [
+          {"text": "hydrothermal", "bin": 0},
+          {"text": "symbiosis", "bin": 0},
+          {"text": "an oasis", "bin": 1},
+          {"text": "drifted down from above like snow", "bin": 1},
+          {"text": "barren", "bin": 2},
+          {"text": "crushing", "bin": 2}
+        ],
+        "hints": [
+          "Technical words belong to science. Figurative phrases compare one thing to something else. Feeling words add emotion to a plain meaning.",
+          "Is there a real oasis or real snow down there? Is there a plainer word for barren or crushing?"
+        ],
+        "praise": "Nice sorting. You named what kind of work each word does."
+      },
+      {
+        "type": "choose",
+        "say": "Which word gives the strongest feeling that vent life is doing well, not just staying alive?",
+        "options": [
+          {"text": "live"},
+          {"text": "survive"},
+          {"text": "thrive"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which word means just staying alive?",
+          "Which word means growing strong and doing very well?"
+        ],
+        "praise": "Exactly. Thrive makes the vent life sound rich and successful."
+      },
+      {
+        "type": "choose",
+        "say": "Which word best describes the tone of Life Without Sunlight?",
+        "options": [
+          {"text": "Bored"},
+          {"text": "Angry"},
+          {"text": "Amazed"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Look at phrases like strangest of all, even more dramatic and something far stranger.",
+          "How does the author seem to feel about the discovery: uninterested, upset or full of wonder?"
+        ],
+        "praise": "Yes. Words like garden, oasis and far stranger create a tone of wonder."
+      },
+      {
+        "type": "choose",
+        "say": "The author writes: They expected rocks. They found a garden. What does this word choice do?",
+        "options": [
+          {"text": "It sets up a surprise: lifeless rocks were expected, but they found something full of life."},
+          {"text": "It shows that the scientists were gardeners."},
+          {"text": "It explains how hydrothermal vents form."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Is a garden literal here? What is a garden full of?",
+          "How are rocks and a garden opposites?"
+        ],
+        "praise": "Well done. Two short, matched sentences turn the discovery into a surprise."
+      },
+      {
+        "type": "done",
+        "say": "You worked out tricky words and showed how word choice shapes meaning and tone!",
+        "offscreen": "Find an ad or a menu at home. Pick one word chosen to make you feel something, and say a plainer word the writer could have used."
+      }
+    ]
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "id": "g7-m08-l02",
+  "order": 2,
+  "title": "The area of a circle",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.G.B.4", "MP3"],
+  "objective": "Your child estimates the area of a circle on grid paper, then cuts a paper circle into wedges and rearranges them into a shape close to a parallelogram whose base is half the circumference and whose height is the radius. From that they explain why the area is A = πr², use the formula with a radius or a diameter, work backward from an area to a radius, and describe how the circumference and the area are related (A = 1/2 × C × r).",
+  "objectiveChild": "I can explain why the area of a circle is π × r × r and use it to find how much space a circle covers.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Scrap paper for the pizza sketch",
+    "Grid paper with large squares, or plain paper with a grid drawn on it",
+    "A paper plate or a paper circle traced from a plate",
+    "Scissors",
+    "A ruler",
+    "Colored pencils",
+    "Tape or a glue stick",
+    "Paper and a pencil",
+    "A calculator"
+  ],
+  "vocabulary": [
+    {"word": "area", "meaning": "How much flat space a shape covers, measured in square units."},
+    {"word": "r²", "meaning": "Read as 'r squared': the radius times itself, r × r."},
+    {"word": "wedge", "meaning": "A slice of a circle cut from the center to the edge, like a slice of pizza. Its proper name is a sector."},
+    {"word": "exact answer", "meaning": "An answer that keeps π as a symbol, such as 25π square cm."},
+    {"word": "approximate answer", "meaning": "A close answer found by using 3.14 or 22/7 for π, such as 78.5 square cm."}
+  ],
+  "prerequisites": ["g7-m08-l01", "g6-m11-l01"],
+  "checks": [
+    {
+      "id": "g7-m08-l02-c1",
+      "prompt": "Say: 'A round rug has a diameter of 6 feet. How much floor does it cover? Give an exact answer and an approximate one.'",
+      "lookFor": "9π square feet, about 28.26 square feet. Your child halves the diameter to get a radius of 3 before squaring, and writes square units.",
+      "ifNotYet": "Have your child write r = ___ before every circle problem and say 'radius times radius times pi.' Do one rug, plate or pizza a day for a week, starting with ones that give the radius, then ask again.",
+      "standards": ["7.G.B.4"],
+      "milestone": "All checks right on one day, with square units and a wedge drawing for the explanation."
+    },
+    {
+      "id": "g7-m08-l02-c2",
+      "prompt": "Say: 'Convince me that the area of a circle is π × r × r. Draw what happens when you cut a circle into lots of thin wedges and line them up.'",
+      "lookFor": "A drawing of the wedges lined up point up, point down, making a shape close to a parallelogram (or a rectangle). The base is half the circumference, πr, and the height is the radius, r, so the area is πr × r = πr².",
+      "ifNotYet": "Cut a paper plate into 16 wedges again and line them up together. Color the crust of half the wedges red and say 'the red crust along the bottom is half the circumference.' Retell the argument once a day for a few days, then ask again.",
+      "standards": ["7.G.B.4", "MP3"],
+      "milestone": "All checks right on one day, with square units and a wedge drawing for the explanation."
+    },
+    {
+      "id": "g7-m08-l02-c3",
+      "prompt": "Say: 'A circle has a circumference of 31.4 cm and a radius of 5 cm. Find its area using the circumference, without using A = πr².'",
+      "lookFor": "1/2 × 31.4 × 5 = 78.5 square cm. Your child explains that the wedges make a parallelogram with base half the circumference and height the radius, and checks with 3.14 × 25 = 78.5.",
+      "ifNotYet": "Lay the wedge parallelogram from Day 1 on the table and point to its base and its height. Write 'base = half of C, height = r.' Try it with a new circle each day for a week, then ask again.",
+      "standards": ["7.G.B.4", "MP3"],
+      "milestone": "All checks right on one day, with square units and a wedge drawing for the explanation."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m08-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The area of a circle",
+        "instructions_parent": "Use 3.14 for π unless the problem says 22/7. Your child writes r = ___ in the work space first, then gives an exact answer with π and an approximate one in the box where they can.",
+        "items": [
+          {"type": "problem", "text": "Wei's round coaster has a radius of 3 cm. How much of the table does it cover?", "answer": "box", "work": 0.5, "box_width": 2.6},
+          {"type": "problem", "text": "A circle has a radius of 10 inches. What is its area?", "answer": "box", "work": 0.5, "box_width": 2.6},
+          {"type": "problem", "text": "A circus ring has a diameter of 12 meters. How much floor does it cover?", "answer": "box", "work": 0.5, "box_width": 2.6},
+          {"type": "problem", "text": "A circle has a radius of 7 feet. Use 22/7 for π. What is its area?", "answer": "box", "work": 0.5, "box_width": 2.6},
+          {"type": "problem", "text": "Freya's round bath mat has a diameter of 1 meter. What is its area?", "answer": "box", "work": 0.5, "box_width": 2.6},
+          {"type": "problem", "text": "Olu can order a 12-inch pizza or a 16-inch pizza (the inches are diameters). Find the area of each. About how many times as much pizza is the large one?", "answer": "lines", "lines": 2, "work": 0.7},
+          {"type": "problem", "text": "A circle has a circumference of 31.4 cm. What is its area?", "answer": "box", "work": 0.6, "box_width": 2.6},
+          {"type": "problem", "text": "A circle has an area of 50.24 square inches. What is its radius?", "answer": "box", "work": 0.6, "box_width": 2.6},
+          {"type": "problem", "text": "A circle has a circumference of 62.8 meters and a radius of 10 meters. Use A = 1/2 × C × r to find its area.", "answer": "box", "work": 0.5, "box_width": 2.6},
+          {"type": "problem", "text": "Mr. Haddad's lawn sprinkler sprays water 6 meters in every direction. How much lawn does it water?", "answer": "box", "work": 0.5, "box_width": 2.6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Cut a circle into thin wedges and line them up. They make a shape like a parallelogram: its base is half the circumference and its height is the radius.", "show": [{"text": "base = π × r, height = r"}, {"text": "A = π × r × r = πr²"}]},
+      {
+        "type": "choose",
+        "say": "When the wedges of a circle are lined up into a shape like a parallelogram, how long is its base?",
+        "options": [{"text": "the whole circumference, 2 × π × r"}, {"text": "the radius, r"}, {"text": "half the circumference, π × r"}],
+        "answer": 2,
+        "hints": [
+          "Half the wedges point up and half point down. Where does the crust of each wedge end up?",
+          "Only the crusts of the wedges that point up are along the bottom. What part of the whole crust is that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A circle has a radius of 10 centimeters. About what is its area?",
+        "options": [{"text": "about 62.8 square centimeters"}, {"text": "about 314 square centimeters"}, {"text": "about 31.4 square centimeters"}],
+        "answer": 1,
+        "hints": [
+          "Area uses the radius times itself. What is 10 × 10?",
+          "Multiply r × r by 3.14."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A circle has a diameter of 8 meters. About what is its area?",
+        "options": [{"text": "about 50.24 square meters"}, {"text": "about 200.96 square meters"}, {"text": "about 25.12 square meters"}],
+        "answer": 0,
+        "hints": [
+          "The formula uses the radius. What is the radius when the diameter is 8?",
+          "Square the radius, then multiply by 3.14."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these circles in order from the smallest area to the largest.",
+        "items": [
+          {"text": "radius 3 cm"},
+          {"text": "diameter 7 cm"},
+          {"text": "area 40 square cm"},
+          {"text": "radius 4 cm"},
+          {"text": "diameter 9 cm"}
+        ],
+        "hints": [
+          "Turn every diameter into a radius first. Which radius is smallest?",
+          "Find 3.14 × r × r for each circle, then compare each one with 40."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A circle's radius is doubled. What happens to its area?",
+        "options": [{"text": "It becomes 2 times as big."}, {"text": "It becomes 4 times as big."}, {"text": "It stays the same."}],
+        "answer": 1,
+        "hints": [
+          "Try it with numbers. Compare a circle with radius 1 and a circle with radius 2.",
+          "The radius is used twice in π × r × r. What happens when both of those factors are doubled?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A circle has an area of 78.5 square inches. What is its radius?",
+        "options": [{"text": "25 inches"}, {"text": "12.5 inches"}, {"text": "5 inches"}],
+        "answer": 2,
+        "hints": [
+          "Undo the π first. What is 78.5 ÷ 3.14?",
+          "That number is r × r. What number times itself makes it?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You turned a circle into a parallelogram to see why its area is π times r times r, and used it to find areas and radii.",
+        "offscreen": "Find a round plate or lid at home. Measure its diameter, work out its area, then trace it on grid paper and count squares to check."
+      }
+    ]
+  }
+}

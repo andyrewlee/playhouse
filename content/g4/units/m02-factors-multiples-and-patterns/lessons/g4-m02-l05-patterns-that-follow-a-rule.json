@@ -1,0 +1,137 @@
+{
+  "id": "g4-m02-l05",
+  "order": 5,
+  "title": "Patterns that follow a rule",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.OA.C.5", "MP8"],
+  "objective": "Your child learns to make a number pattern or a shape pattern from a rule, such as 'start at 5 and add 4' or 'each new shape adds 3 toothpicks', and to continue it. They also work backward from a pattern to find a rule that fits it, using adding, taking away and multiplying.",
+  "objectiveChild": "I can make and continue a number or shape pattern that follows a rule.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "40 toothpicks, or paper strips of the same length",
+    "A small jar",
+    "A few coins or play money",
+    "A hundred chart drawn on paper",
+    "Two counters or coins as playing pieces",
+    "Index cards",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "pattern", "meaning": "Numbers or shapes that follow a rule, so you can tell what comes next."},
+    {"word": "rule", "meaning": "What you do each time to get the next number or shape, like add 4."},
+    {"word": "term", "meaning": "One number or shape in a pattern. In 5, 9, 13, the second term is 9."},
+    {"word": "growing pattern", "meaning": "A shape pattern where each shape gets bigger in the same way."}
+  ],
+  "prerequisites": ["g4-m02-l03", "g3-m04-l05"],
+  "checks": [
+    {
+      "id": "g4-m02-l05-c1",
+      "prompt": "Say: 'Make a pattern that starts at 4 and adds 5. Write the first six numbers.'",
+      "lookFor": "4, 9, 14, 19, 24, 29, starting with 4 itself as the first number.",
+      "ifNotYet": "Write the rule on a card. Say 'The first number is the start. Now add 5 to get the next.' Write the plus 5 above each jump. Make one pattern a day for a week from a rule card, then ask again.",
+      "standards": ["4.OA.C.5"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g4-m02-l05-c2",
+      "prompt": "Write 3, 6, 12, 24. Say: 'What rule could make this pattern? What are the next two numbers?'",
+      "lookFor": "Start at 3 and multiply by 2 (or double), so the next two are 48 and 96. Your child checks the rule works for every step, not just the first.",
+      "ifNotYet": "Write the change above each jump: 3 to 6, 6 to 12, 12 to 24. Ask 'Is it the same amount added each time? Then what is the same?' Practice finding rules for two patterns a day, then ask again.",
+      "standards": ["4.OA.C.5"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m02-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Patterns that follow a rule",
+        "instructions_parent": "Your child writes the terms of each pattern on the line. For 5 to 7 they also write the rule. A pile of toothpicks or straws helps with problem 8.",
+        "items": [
+          {"type": "problem", "text": "Start at 0, add 7. Write the first six terms.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Yusuf starts with 50 stickers and gives 6 away each day. Write the first six terms of the pattern, starting at 50.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Start at 1, multiply by 2. Write the first six terms.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Start at 4, add 9. Write the first five terms.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Find the rule and the next two terms: 11, 22, 33, 44.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A rain barrel holds 90, 81, 72, 63 liters at the end of each dry day. Find the rule and the next two terms.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Find the rule and the next two terms: 1, 3, 9.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A toothpick pattern starts with 1 square (4 toothpicks), and each new square in the row adds 3 toothpicks. How many toothpicks are in shape 6?", "answer": "box", "work": 0.8},
+          {"type": "problem", "text": "Mei's rule for 4, 8, 16 is \"add 4\". Is Mei right? Explain.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "The rule is: start at 5 and add 4. So the pattern is 5, 9, 13, 17, 21.",
+        "show": {"text": "5, 9, 13, 17, 21"}
+      },
+      {
+        "type": "number-line",
+        "say": "The rule is: start at 3 and add 4. Which numbers are missing?",
+        "from": 3,
+        "to": 27,
+        "step": 4,
+        "missing": [11, 23],
+        "options": [11, 12, 23, 24],
+        "hints": [
+          "Start at 3 and add 4 each time: 3, 7. What do you get when you add 4 to 7?",
+          "What is 19 plus 4?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The rule is: start at 1 and add 6. 1, 7, 13, 19, what comes next?",
+        "options": [{"numeral": 24}, {"numeral": 25}, {"numeral": 26}],
+        "answer": 1,
+        "hints": [
+          "What does the rule tell you to do each time?",
+          "Add 6 to 19. Count on from 19."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The rule is: start at 2 and multiply by 3. What is the fourth number in the pattern?",
+        "options": [{"numeral": 11}, {"numeral": 18}, {"numeral": 54}],
+        "answer": 2,
+        "hints": [
+          "The first number is 2. Multiply by 3 to get the second number.",
+          "The third number is 18. What do you do to get the next one?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Here is a pattern: 75, 68, 61, 54. Which rule makes it?",
+        "options": [{"text": "Start at 75, subtract 7"}, {"text": "Start at 75, add 7"}, {"text": "Start at 75, subtract 6"}],
+        "answer": 0,
+        "hints": [
+          "Are the numbers getting bigger or smaller?",
+          "How far is it from 75 down to 68? Is it the same from 68 to 61?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "In a toothpick pattern, each new square adds 3 toothpicks. A shape uses 13 toothpicks. How many does the next shape use?",
+        "a": 13,
+        "b": 3,
+        "op": "+",
+        "options": [15, 16, 17],
+        "answer": 16,
+        "hints": [
+          "The rule says what to add for each new square. How many?",
+          "Count on 3 from 13."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You made patterns from rules and found the rule in a pattern.",
+        "offscreen": "Make up your own rule, such as start at 6 and add 7. Write the first eight numbers and ask a grown-up to find your rule."
+      }
+    ]
+  }
+}

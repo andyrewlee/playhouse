@@ -1,0 +1,127 @@
+{
+  "id": "k1-u04-m2",
+  "order": 2,
+  "title": "More or Fewer?",
+  "strand": "math",
+  "domain": "comparing",
+  "week": 14,
+  "standards": ["K.CC.C.6"],
+  "skills": ["cc-compare-groups"],
+  "foundations": ["P-MATH 4"],
+  "objective": "Tells which of two groups has more when the groups are clearly different, then checks by matching.",
+  "objectiveChild": "Today we find out who has MORE snack, and we check by giving every snack a partner.",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "More-or-fewer cards (to print)",
+    "apple counters (to print)",
+    "2 small plates",
+    "2 cereal bowls",
+    "2 stuffed animals",
+    "O-shaped cereal (optional)",
+    "red and green paper circles",
+    "4 feeling faces",
+    "printable page (to print)",
+    "crayons"
+  ],
+  "manipulatives": ["more-fewer-cards", "counters"],
+  "vocabulary": ["more", "fewer", "same", "match", "partner", "extra"],
+  "review": ["k1-u03-m2", "k1-u03-m3", "k1-u02-m4"],
+  "prerequisites": ["k1-u02-m4", "k1-u03-m3"],
+  "checks": [
+    {
+      "id": "k1-u04-m2-check",
+      "prompt": "On Friday or in a second sitting, put 2 counters on one plate and 6 on the other. Say: \"Which has more?\" Then match them up together: \"Let's check.\"",
+      "lookFor": "On their own, they point to the 6 right away. Matching with your help is expected; you are not checking the matching.",
+      "ifNotYet": "Your child guesses or picks the plate closest to them. Play Lift the Bowls with 1 and 6, and match with them every time.",
+      "standards": ["K.CC.C.6"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u04-m2.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Who Has More?",
+        "skill_ids": ["cc-compare-groups"],
+        "instruction_for_parent": "Look at both plates in each row. Ask: Which plate has more? Your child colors that plate. Then draw finger partner lines together. The extras show which has more.",
+        "layout": "pairs",
+        "items": [
+          {"pictures": ["apple", "apple"], "counts": [2, 6], "task": "color the plate with more"},
+          {"pictures": ["cookie", "cookie"], "counts": [5, 1], "task": "color the plate with more"},
+          {
+            "pictures": ["strawberry", "strawberry"],
+            "counts": [1, 4],
+            "task": "color the plate with more"
+          },
+          {"pictures": ["banana", "banana"], "counts": [6, 2], "task": "color the plate with more"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. Today: which plate has more? Show two plates of real snacks first.",
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Which plate has more apples?",
+        "hints": [
+          "Hmm, let's look again.",
+          "Look at both plates. Which one has lots?",
+          "This plate has more. Tap it."
+        ],
+        "praise": "You found the plate with more apples!",
+        "parentCard": "Say: This plate has fewer.",
+        "options": [{"picture": "plate-2-apples"}, {"picture": "plate-6-apples"}],
+        "answer": 1
+      },
+      {
+        "type": "show",
+        "say": "Let's check. Every apple gets a partner.",
+        "hints": [
+          "Watch again.",
+          "Watch the partners line up.",
+          "See the extras? That plate has more."
+        ],
+        "praise": "The extras show which plate has more.",
+        "parentCard": "Point to the extras with your child.",
+        "show": [{"picture": "plate-2-apples"}, {"picture": "plate-6-apples"}]
+      },
+      {
+        "type": "choose",
+        "say": "Which plate has more cookies?",
+        "hints": [
+          "Hmm, let's look again.",
+          "Look at both plates. Which one has lots?",
+          "This plate has more. Tap it."
+        ],
+        "praise": "More cookies on this plate. You saw it!",
+        "parentCard": "Ask: Which plate has fewer?",
+        "options": [{"picture": "plate-5-cookies"}, {"picture": "plate-1-cookie"}],
+        "answer": 0
+      },
+      {
+        "type": "place",
+        "say": "Give this apple a partner.",
+        "hints": [
+          "Hmm, let's try again.",
+          "The empty spot is next to the other apple.",
+          "Let's move it together. Drop it right here."
+        ],
+        "praise": "You gave the apple a partner!",
+        "parentCard": "Guide your child's hand if they want. Say: one and one, partners.",
+        "items": [{"picture": "apple", "name": "the apple"}],
+        "spots": [
+          {"picture": "apple", "name": "the apple"},
+          {"empty": true, "name": "the empty spot"}
+        ],
+        "answer": [1]
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's share snacks with Bear and Bunny.",
+        "offscreen": "Snack sharing"
+      }
+    ]
+  }
+}

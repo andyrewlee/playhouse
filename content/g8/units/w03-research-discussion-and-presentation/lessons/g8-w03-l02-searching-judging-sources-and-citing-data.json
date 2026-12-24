@@ -1,0 +1,186 @@
+{
+  "id": "g8-w03-l02",
+  "order": 2,
+  "title": "Searching, judging sources and citing data",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.8.8"],
+  "objective": "Your child gathers information from print and digital sources using search terms that get precise results, then judges each source for credibility and accuracy by asking who made it, why, and whether its facts match other sources. They quote and paraphrase other people's data and conclusions without plagiarizing, and give credit with in-text citations and a Works Cited list in MLA format.",
+  "objectiveChild": "I can search well, judge whether a source is credible and accurate, and quote or paraphrase data and conclusions with correct citations.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The four sources about the 1989 Quebec blackout in this lesson, copied or printed in large type",
+    "A handful of coins or buttons",
+    "Sticky notes",
+    "Index cards",
+    "Lined paper",
+    "A pencil",
+    "Highlighters in two colors",
+    "An index card showing the MLA Works Cited pattern",
+    "A phone, tablet or computer for searches you do together",
+    "Your child's source chart and question tree from lesson 1",
+    "Two short articles about the same event",
+    "Five books, magazines or printed pages from around the house",
+    "A timer"
+  ],
+  "vocabulary": [
+    {"word": "search terms", "meaning": "The words you type into a search engine or catalog; precise words get precise results."},
+    {"word": "credibility", "meaning": "How much you can trust a source, based on who made it, what they know, when and why they made it."},
+    {"word": "accuracy", "meaning": "Whether a source's facts are correct, which you check by comparing them with other reliable sources."},
+    {"word": "data", "meaning": "Facts and numbers someone measured or counted, such as six million people or 90 seconds."},
+    {"word": "conclusion", "meaning": "What an author decides the facts mean; it is their idea, so it needs credit just like their words."},
+    {"word": "paraphrase", "meaning": "Another person's idea put in your own words and your own sentence shape, with credit."},
+    {"word": "patchwriting", "meaning": "Copying a source's sentence and swapping a few words; it is still plagiarism."},
+    {"word": "Works Cited", "meaning": "The list at the end of a paper that gives each source's author, title, publisher and date in a standard format."}
+  ],
+  "prerequisites": ["g8-w03-l01", "g7-w03-l02"],
+  "checks": [
+    {
+      "id": "g8-w03-l02-c1",
+      "prompt": "Say: 'Rank the four sources from most to least credible, and give two reasons for each. Then find one claim in a source that is not accurate, and tell me which sources prove it wrong.'",
+      "lookFor": "Source A (a named physicist at a university, updated 2025, specific and cautious) and Source B (a named reporter in a newspaper, people interviewed, specific times) ranked above Source C (no author, selling products, exclamation marks) and Source D (anonymous post, hearsay from an uncle); and Source C's claim that the storm blacked out all of Canada for two weeks shown to be wrong by Source A and Source B, which both say it was Quebec, for about nine hours.",
+      "ifNotYet": "Go back to the judging chart and ask the questions one at a time for one source: 'Who made it? What do they know? When? Why did they make it? Do its facts match the others?' Then do the next source.",
+      "standards": ["W.8.8"],
+      "milestone": "Assesses the credibility and accuracy of each source, checking claims against other sources."
+    },
+    {
+      "id": "g8-w03-l02-c2",
+      "prompt": "Say: 'Write one sentence that quotes a number from Source A, and one sentence that paraphrases Source A's conclusion, each with an in-text citation. Then write the Works Cited entries for Source A and Source B, in alphabetical order.'",
+      "lookFor": "A quotation in quotation marks or a number credited in the sentence, such as 'About six million people lost power when the grid collapsed in \"about 90 seconds\" (Singh).'; a true paraphrase of the conclusion in new words and a new sentence shape, such as 'Power lines that stretch for hundreds of miles over rock that carries electricity poorly face the greatest danger (Singh).'; and two entries in MLA format in alphabetical order: Singh, Amara. \"Space Weather and the Power Grid.\" Northern University Space Physics Lab, 2025. Tremblay, Luc. \"Quebec Wakes Up in the Dark.\" Montreal Morning Ledger, 13 Mar. 2019.",
+      "ifNotYet": "Cover the source and ask your child to say the idea aloud in their own words, then write what they said and add the author's name in parentheses. For the entries, fill in the MLA pattern card one blank at a time.",
+      "standards": ["W.8.8"],
+      "milestone": "Quotes or paraphrases the data and conclusions of others without plagiarism and follows a standard citation format."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-w03-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Searching, judging sources and citing data",
+        "instructions_parent": "Reread the four sources together. Then your child answers each item in writing on the page. Items 7 and 8 use your child's own project from lesson 1; sit with them for any online search.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Ingrid typed these three searches for a report on solar storms and got pages of junk. Improve each so it gives more precise results:\n(a) storm ______________________________\n(b) the sun did something bad to computers ______________________________\n(c) auroras ______________________________", "answer": "none"},
+          {"type": "problem", "text": "Name two reasons Source B is credible, and one question you would still ask about it.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Source C says the power \"could be out for months.\" Is that an accurate fact, a guess or a scare tactic? What would you need to see before believing it?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Which of these is data and which is a conclusion?\n(a) ______________ \"About six million people lost power.\"\n(b) ______________ \"Long lines across poorly conducting rock are the most exposed.\"\n(c) ______________ \"The grid shut down within about 90 seconds.\"", "answer": "none"},
+          {"type": "problem", "text": "Dev turned in a report with this sentence in it, no quotation marks and no citation. Find the plagiarism and fix it: \"Much of Quebec's electricity comes from large hydroelectric dams in the far north and travels to cities in the south along very long power lines.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Rashid wants one striking number for a class talk about the blackout. If six million people lost power for nine hours, how many person-hours without power is that? Write one sentence that uses this calculation and gives credit for the data it comes from.", "answer": "lines", "lines": 3, "work": 0.6},
+          {"type": "problem", "text": "With a grown-up beside you, search for one of your own project's sources. Try at least two different sets of search terms and write down which worked better and why.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Fill in a judging chart for at least three of your project's sources. Then write one quotation, one paraphrase of a conclusion and one sentence using data, each with an in-text citation, and a Works Cited list in alphabetical order.", "answer": "lines", "lines": 8, "visual": [{"kind": "card", "title": "MLA Works Cited pattern", "text": "Last name, First name. \"Title of Page or Article.\" Website or Publication, Day Month Year.\nIn the text, put the author's last name in parentheses after the borrowed idea, like this: (Singh)."}, {"kind": "table", "rows": [["Source", "Who made it?", "When?", "Why was it made?", "Facts match?", "Rating 1 to 5"], ["", "", "", "", "", ""], ["", "", "", "", "", ""], ["", "", "", "", "", ""]], "size": 15, "min_cell": 1.0}]}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read the four sources about the 1989 Quebec blackout together before this game. Your child picks the sharpest search terms, sorts details into credible and not credible, catches an inaccurate claim by checking sources against each other, picks a true paraphrase, picks a correct MLA entry and sorts examples into plagiarism and fair use with credit.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Search with precise words. Judge who made each source and whether its facts match others. Then quote or paraphrase the data and conclusions, and give credit every time.",
+        "show": {"text": "Search. Judge. Check. Quote or paraphrase. Cite."}
+      },
+      {
+        "type": "choose",
+        "say": "You want to know how a solar storm caused the 1989 blackout in Quebec. Which search terms will give the most precise results?",
+        "options": [
+          {"text": "blackout"},
+          {"text": "why did the lights go out a long time ago"},
+          {"text": "\"Hydro-Québec\" 1989 geomagnetic storm blackout"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Precise search terms name the exact company, year and cause you want.",
+          "One choice would bring up every blackout ever. Another uses vague words. Which one names the company and the year?"
+        ],
+        "praise": "Yes. The exact name in quotation marks, the year and the scientific word narrow the results to what you need."
+      },
+      {
+        "type": "sort",
+        "say": "Sort each detail about a source: a reason to trust it, or a warning sign?",
+        "bins": [{"text": "Reason to trust"}, {"text": "Warning sign"}],
+        "items": [
+          {"text": "Written by a named physicist at a university", "bin": 0},
+          {"text": "No author, and the page sells survival kits", "bin": 1},
+          {"text": "Updated in 2025", "bin": 0},
+          {"text": "Its facts match two other reliable sources", "bin": 0},
+          {"text": "A post that says my uncle told me", "bin": 1},
+          {"text": "Lots of exclamation marks and the word definitely", "bin": 1}
+        ],
+        "hints": [
+          "Ask who made it, what they know, when they made it, why, and whether the facts match other sources.",
+          "A named expert, a recent date and facts that match are reasons to trust. No author, selling something, hearsay and shouting are warning signs."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Source C says the 1989 storm blacked out all of Canada for two weeks. What do Source A and Source B show?",
+        "options": [
+          {"text": "Source C is accurate, because it sounds very sure."},
+          {"text": "Source C is wrong: both other sources say the blackout hit Quebec, and most people had power back in about nine hours."},
+          {"text": "We can't tell, because sources always disagree."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Accuracy is about whether the facts match other reliable sources, not how sure a source sounds.",
+          "Look at where and how long in Source A and Source B. Do they agree with each other? Do they agree with Source C?"
+        ],
+        "praise": "Right. Two independent, credible sources agree with each other and not with Source C."
+      },
+      {
+        "type": "choose",
+        "say": "Source A says: Lines that run for hundreds of miles across rock that conducts electricity poorly are the most exposed. Which is a true paraphrase with credit?",
+        "options": [
+          {"text": "Lines that go for hundreds of miles over rock that conducts electricity badly are the most at risk."},
+          {"text": "The greatest danger falls on very long power lines built over rock that carries current poorly (Singh)."},
+          {"text": "Lines that run for hundreds of miles across rock that conducts electricity poorly are the most exposed (Singh)."}
+        ],
+        "answer": 1,
+        "hints": [
+          "A paraphrase changes the words and the sentence shape, and it still needs credit.",
+          "One choice swaps a few words and gives no credit. One copies the sentence exactly without quotation marks. Which one is new words, a new shape and a citation?"
+        ],
+        "praise": "Yes. New words, a new sentence shape, the same idea and the author's name."
+      },
+      {
+        "type": "choose",
+        "say": "Which Works Cited entry for Source B follows MLA format?",
+        "options": [
+          {"text": "Tremblay, Luc. \"Quebec Wakes Up in the Dark.\" Montreal Morning Ledger, 13 Mar. 2019."},
+          {"text": "Quebec Wakes Up in the Dark, by Luc Tremblay, it was in a newspaper."},
+          {"text": "Luc Tremblay. Montreal Morning Ledger. Quebec Wakes Up in the Dark. 2019."}
+        ],
+        "answer": 0,
+        "hints": [
+          "MLA starts with the author's last name, then first name, then the title in quotation marks.",
+          "After the title comes the publication and the date. Which choice follows Last, First. \"Title.\" Publication, date?"
+        ],
+        "praise": "Exactly. Last name first, the title in quotation marks, then the newspaper and the date."
+      },
+      {
+        "type": "sort",
+        "say": "Plagiarism, or fair use with credit?",
+        "bins": [{"text": "Plagiarism"}, {"text": "Fair use with credit"}],
+        "items": [
+          {"text": "Using Source A's number of six million people with no citation", "bin": 0},
+          {"text": "Copying a sentence and changing two words, with no quotation marks", "bin": 0},
+          {"text": "Putting the exact words in quotation marks with the author's name", "bin": 1},
+          {"text": "Restating the author's conclusion in new words, with a citation", "bin": 1},
+          {"text": "Presenting the author's conclusion as your own idea", "bin": 0},
+          {"text": "Listing every source you used in a Works Cited list", "bin": 1}
+        ],
+        "hints": [
+          "Data and conclusions belong to the person who found them, just like their words. Does each one give credit?",
+          "No citation, swapped words and taking someone's conclusion as your own are plagiarism. Quotation marks, a citation and a Works Cited list give credit."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You searched, judged, checked and gave credit like a real researcher!",
+        "offscreen": "Next time you see a surprising number online, ask a grown-up to help you find who measured it and whether another source agrees."
+      }
+    ]
+  }
+}

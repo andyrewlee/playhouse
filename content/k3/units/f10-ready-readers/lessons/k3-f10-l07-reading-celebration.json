@@ -1,0 +1,659 @@
+{
+  "id": "k3-f10-l07",
+  "order": 7,
+  "title": "Reading celebration",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 32,
+  "standards": [
+    "RF.K.4",
+    "RF.K.3.c"
+  ],
+  "objective": "Your child celebrates a year of learning to read. On day 1 they review all 34 K3 heart words and choose and practice two or three favorite decodable books from F03 to F10 (The Fat Cat, Big Pig, Hop, Dog, Hop, Bud and the Bug, Meg the Red Hen, The Fox and the Hen, Jake and the Kite, The Ship). On day 2 they read them aloud to a guest audience, smoothly and with expression, and talk about why they picked them. This shows RF.K.4 (reading emergent texts with purpose and understanding) and RF.K.3c (reading high-frequency words by sight).",
+  "objectiveChild": "I can read my favorite books to someone and read all my heart words.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "All your child's decodable mini-books from F03 to F10",
+    "Sight word cards (all 34)",
+    "A paper strip for a ticket",
+    "A pencil",
+    "'I can' record page (color a circle only for a skill your child has shown on their own on two different days)",
+    "A guest audience: a family member, a grandparent on a video call, or a row of stuffed animals",
+    "A reading chair",
+    "A special snack",
+    "A paper crown (optional)",
+    "Paper for the three-in-a-row grid",
+    "A marker",
+    "Beans and buttons as game markers"
+  ],
+  "manipulatives": [
+    "k3-pr-decodable-books",
+    "k3-pr-sight-word-cards",
+    "k3-pr-things-i-can-do"
+  ],
+  "vocabulary": [
+    {
+      "word": "celebrate",
+      "meaning": "Do something special because something good happened."
+    },
+    {
+      "word": "audience",
+      "meaning": "The people who watch and listen."
+    },
+    {
+      "word": "favorite",
+      "meaning": "The one you like best."
+    }
+  ],
+  "checks": [
+    {
+      "id": "k3-f10-l07-c1",
+      "prompt": "Your child reads one page of a chosen book to the audience.",
+      "lookFor": "Page read accurately and smoothly, with few or no errors.",
+      "ifNotYet": "Keep the missed heart words in a small daily pile and keep rereading favorite books together a few times a week. Then use the end-of-K readiness check in assessments/ to see exactly which skills to keep practicing before 1st grade.",
+      "standards": [
+        "RF.K.4",
+        "RF.K.3.c"
+      ],
+      "milestone": "All 3 met. If not, note the missed heart words for summer practice and use the end-of-K readiness check in assessments/ to plan next steps."
+    },
+    {
+      "id": "k3-f10-l07-c2",
+      "prompt": "'What is this book about?'",
+      "lookFor": "A sensible retell or main idea of the book.",
+      "ifNotYet": "Keep the missed heart words in a small daily pile and keep rereading favorite books together a few times a week. Then use the end-of-K readiness check in assessments/ to see exactly which skills to keep practicing before 1st grade.",
+      "standards": [
+        "RF.K.4",
+        "RF.K.3.c"
+      ],
+      "milestone": "All 3 met. If not, note the missed heart words for summer practice and use the end-of-K readiness check in assessments/ to plan next steps."
+    },
+    {
+      "id": "k3-f10-l07-c3",
+      "prompt": "Heart word parade: count how many of the 34 cards your child reads quickly.",
+      "lookFor": "30 or more of 34.",
+      "ifNotYet": "Keep the missed heart words in a small daily pile and keep rereading favorite books together a few times a week. Then use the end-of-K readiness check in assessments/ to see exactly which skills to keep practicing before 1st grade.",
+      "standards": [
+        "RF.K.4",
+        "RF.K.3.c"
+      ],
+      "milestone": "All 3 met. If not, note the missed heart words for summer practice and use the end-of-K readiness check in assessments/ to plan next steps."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/k3-f10-l07.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "I Am a Reader!",
+        "instructions_parent": "Read each direction to your child. They read the two sentences themselves. In the boxes, they draw their favorite book and the person they read to. Help them write the title of their favorite book on the lines, or write it for them to trace.",
+        "items": [
+          {
+            "type": "free-text",
+            "text": "I am a reader! This year I learned 34 heart words and read 8 books."
+          },
+          {
+            "type": "read-sentence",
+            "sentence": "Look what I can do!",
+            "prompt": "Read it. Draw yourself reading."
+          },
+          {
+            "type": "read-sentence",
+            "sentence": "Come and see what I can do!",
+            "prompt": "Read it to your audience."
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw your favorite book. Write its name.",
+            "lines": 2
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw who you read to at your celebration.",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": [
+      "k3-pr-decodable-books",
+      "k3-pr-sight-word-cards",
+      "k3-pr-things-i-can-do"
+    ]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Listen to the heart word. Tap it. Tap the word: said.",
+        "word": "said",
+        "options": [
+          {
+            "text": "see"
+          },
+          {
+            "text": "said"
+          },
+          {
+            "text": "she"
+          },
+          {
+            "text": "what"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Look at the first letter of each word. said starts with s. Which words start with s?",
+          "Now look at the last letter. said ends with d. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: they.",
+        "word": "they",
+        "options": [
+          {
+            "text": "they"
+          },
+          {
+            "text": "the"
+          },
+          {
+            "text": "three"
+          },
+          {
+            "text": "here"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Look at the first letter of each word. they starts with t. Which words start with t?",
+          "Now look at the last letter. they ends with y. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: where.",
+        "word": "where",
+        "options": [
+          {
+            "text": "here"
+          },
+          {
+            "text": "what"
+          },
+          {
+            "text": "with"
+          },
+          {
+            "text": "where"
+          }
+        ],
+        "answer": 3,
+        "hints": [
+          "Look at the first letter of each word. where starts with w. Which words start with w?",
+          "Now look at the last letter. where ends with e. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: was.",
+        "word": "was",
+        "options": [
+          {
+            "text": "what"
+          },
+          {
+            "text": "was"
+          },
+          {
+            "text": "we"
+          },
+          {
+            "text": "are"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Look at the first letter of each word. was starts with w. Which words start with w?",
+          "Now look at the last letter. was ends with s. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: come.",
+        "word": "come",
+        "options": [
+          {
+            "text": "come"
+          },
+          {
+            "text": "one"
+          },
+          {
+            "text": "can"
+          },
+          {
+            "text": "do"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Look at the first letter of each word. come starts with c. Which words start with c?",
+          "Now look at the last letter. come ends with e. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: little.",
+        "word": "little",
+        "options": [
+          {
+            "text": "look"
+          },
+          {
+            "text": "like"
+          },
+          {
+            "text": "little"
+          },
+          {
+            "text": "play"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Look at the first letter of each word. little starts with l. Which words start with l?",
+          "Now check every letter, one at a time: l, i, t, t, l, e. Which word has all of them?"
+        ]
+      },
+      {
+        "type": "story",
+        "say": "Pick a favorite book and read it. The Fat Cat",
+        "pages": [
+          {
+            "say": "I see a fat cat. Pat the cat sat.",
+            "text": "I see a fat cat. Pat the cat sat.",
+            "picture": "cat"
+          },
+          {
+            "say": "Pat had a nap. Nap, Pat, nap!",
+            "text": "Pat had a nap. Nap, Pat, nap!",
+            "picture": "nap"
+          },
+          {
+            "say": "I see a rat. Nat the rat had a hat.",
+            "text": "I see a rat. Nat the rat had a hat.",
+            "picture": "rat"
+          },
+          {
+            "say": "Nat had a tan hat. Tap, tap, tap! Nat ran.",
+            "text": "Nat had a tan hat. Tap, tap, tap! Nat ran.",
+            "picture": "hat"
+          },
+          {
+            "say": "Bam! Nat ran at Pat.",
+            "text": "Bam! Nat ran at Pat."
+          },
+          {
+            "say": "Pat sat. Pat had the hat!",
+            "text": "Pat sat. Pat had the hat!"
+          },
+          {
+            "say": "Nat ran. Pat ran. Pat had the hat!",
+            "text": "Nat ran. Pat ran. Pat had the hat!"
+          },
+          {
+            "say": "Pat had the hat. Pat had a nap!",
+            "text": "Pat had the hat. Pat had a nap!",
+            "picture": "cat"
+          }
+        ]
+      },
+      {
+        "type": "story",
+        "say": "Big Pig",
+        "pages": [
+          {
+            "say": "I see a pig. It is Big Pig.",
+            "text": "I see a pig. It is Big Pig.",
+            "picture": "pig"
+          },
+          {
+            "say": "Big Pig can dig. Dig, Pig, dig!",
+            "text": "Big Pig can dig. Dig, Pig, dig!",
+            "picture": "dig"
+          },
+          {
+            "say": "Big Pig did dig a big pit.",
+            "text": "Big Pig did dig a big pit."
+          },
+          {
+            "say": "Big Pig sat in the pit.",
+            "text": "Big Pig sat in the pit.",
+            "picture": "sit"
+          },
+          {
+            "say": "Pat the cat ran to the pit.",
+            "text": "Pat the cat ran to the pit.",
+            "picture": "cat"
+          },
+          {
+            "say": "Pat can fit in the pit. Pat and Big Pig nap.",
+            "text": "Pat can fit in the pit. Pat and Big Pig nap.",
+            "picture": "nap"
+          },
+          {
+            "say": "Nat ran to the pit. Is Nat in? Nat is in!",
+            "text": "Nat ran to the pit. Is Nat in? Nat is in!",
+            "picture": "rat"
+          },
+          {
+            "say": "I like Big Pig, Pat and Nat. Big Pig, Pat and Nat like the pit!",
+            "text": "I like Big Pig, Pat and Nat. Big Pig, Pat and Nat like the pit!"
+          }
+        ]
+      },
+      {
+        "type": "story",
+        "say": "Hop, Dog, Hop",
+        "pages": [
+          {
+            "say": "I see my dog. My dog is Dot.",
+            "text": "I see my dog. My dog is Dot.",
+            "picture": "dog"
+          },
+          {
+            "say": "Dot can hop. Hop, Dog, hop!",
+            "text": "Dot can hop. Hop, Dog, hop!",
+            "picture": "hop"
+          },
+          {
+            "say": "Dot can hop on a log. Dot can hop to the top.",
+            "text": "Dot can hop on a log. Dot can hop to the top.",
+            "picture": "log"
+          },
+          {
+            "say": "Dot can hop to the pit. Big Pig is in the pit.",
+            "text": "Dot can hop to the pit. Big Pig is in the pit."
+          },
+          {
+            "say": "Hop, hop, hop! Dot is on Big Pig!",
+            "text": "Hop, hop, hop! Dot is on Big Pig!",
+            "picture": "pig"
+          },
+          {
+            "say": "Dot is hot. Big Pig is not hot. We go in.",
+            "text": "Dot is hot. Big Pig is not hot. We go in.",
+            "picture": "hot"
+          },
+          {
+            "say": "Dot can sip and sip.",
+            "text": "Dot can sip and sip.",
+            "picture": "bowl"
+          },
+          {
+            "say": "Dot and Pat nap on my cot.",
+            "text": "Dot and Pat nap on my cot.",
+            "picture": "cot"
+          }
+        ]
+      },
+      {
+        "type": "story",
+        "say": "Bud and the Bug",
+        "pages": [
+          {
+            "say": "Bud is a kid. Bud and Dot sat in the sun.",
+            "text": "Bud is a kid. Bud and Dot sat in the sun.",
+            "picture": "kid"
+          },
+          {
+            "say": "Look! Bud can see a bug. It is a big bug.",
+            "text": "Look! Bud can see a bug. It is a big bug.",
+            "picture": "bug"
+          },
+          {
+            "say": "The bug sat on a mug.",
+            "text": "The bug sat on a mug.",
+            "picture": "mug"
+          },
+          {
+            "say": "Bud ran to the mug. The bug hid in a rug.",
+            "text": "Bud ran to the mug. The bug hid in a rug.",
+            "picture": "rug"
+          },
+          {
+            "say": "\"Look in the rug,\" said Mom.",
+            "text": "\"Look in the rug,\" said Mom."
+          },
+          {
+            "say": "Bud dug and dug in the rug. Dot dug and dug.",
+            "text": "Bud dug and dug in the rug. Dot dug and dug.",
+            "picture": "dig"
+          },
+          {
+            "say": "Up, up, up! The bug is on Pat!",
+            "text": "Up, up, up! The bug is on Pat!",
+            "picture": "up"
+          },
+          {
+            "say": "\"Pat, you have a bug!\" said Mom. Pat and the bug had a nap.",
+            "text": "\"Pat, you have a bug!\" said Mom. Pat and the bug had a nap."
+          }
+        ]
+      },
+      {
+        "type": "story",
+        "say": "Pick another favorite and read it. Meg the Red Hen",
+        "pages": [
+          {
+            "say": "Meg is a red hen. Meg can sit in a pen.",
+            "text": "Meg is a red hen. Meg can sit in a pen.",
+            "picture": "hen"
+          },
+          {
+            "say": "Bud said, \"Come here, Meg!\"",
+            "text": "Bud said, \"Come here, Meg!\""
+          },
+          {
+            "say": "Bud can not see Meg. Meg is not here!",
+            "text": "Bud can not see Meg. Meg is not here!"
+          },
+          {
+            "say": "Is Meg in the big tub? Meg is not in the tub.",
+            "text": "Is Meg in the big tub? Meg is not in the tub.",
+            "picture": "tub"
+          },
+          {
+            "say": "Is Meg in the red van? Meg is not in the van.",
+            "text": "Is Meg in the red van? Meg is not in the van.",
+            "picture": "van"
+          },
+          {
+            "say": "Is Meg in the box? It is Pat!",
+            "text": "Is Meg in the box? It is Pat!",
+            "picture": "box"
+          },
+          {
+            "say": "Is Meg in the pit? It is Big Pig!",
+            "text": "Is Meg in the pit? It is Big Pig!",
+            "picture": "pig"
+          },
+          {
+            "say": "Meg is in the hut! Meg sat in the tan hat.",
+            "text": "Meg is in the hut! Meg sat in the tan hat.",
+            "picture": "hut"
+          },
+          {
+            "say": "\"Come, Meg!\" said Bud. \"Mom got a bun for me!\" Bud and Meg ran to Mom.",
+            "text": "\"Come, Meg!\" said Bud. \"Mom got a bun for me!\" Bud and Meg ran to Mom."
+          }
+        ]
+      },
+      {
+        "type": "story",
+        "say": "The Fox and the Hen",
+        "pages": [
+          {
+            "say": "Here is Meg, a little red hen. Meg can dig in the mud.",
+            "text": "Here is Meg, a little red hen. Meg can dig in the mud.",
+            "picture": "hen"
+          },
+          {
+            "say": "Here is a big fox. The fox sat on a log in the sun.",
+            "text": "Here is a big fox. The fox sat on a log in the sun.",
+            "picture": "fox"
+          },
+          {
+            "say": "The fox ran up to Meg. Meg ran and hid in a box!",
+            "text": "The fox ran up to Meg. Meg ran and hid in a box!",
+            "picture": "box"
+          },
+          {
+            "say": "The fox sat down. \"I can not get a pal,\" said the fox.",
+            "text": "The fox sat down. \"I can not get a pal,\" said the fox."
+          },
+          {
+            "say": "Meg got up on the box. The fox was sad, not bad.",
+            "text": "Meg got up on the box. The fox was sad, not bad.",
+            "picture": "sad"
+          },
+          {
+            "say": "\"Come and play!\" said Meg. \"We can play tag.\"",
+            "text": "\"Come and play!\" said Meg. \"We can play tag.\"",
+            "picture": "tag"
+          },
+          {
+            "say": "Dot, Nat and Big Pig ran to play. Can Dot get the fox?",
+            "text": "Dot, Nat and Big Pig ran to play. Can Dot get the fox?",
+            "picture": "run"
+          },
+          {
+            "say": "The fox and Meg sat down in the sun. It was fun to have a pal.",
+            "text": "The fox and Meg sat down in the sun. It was fun to have a pal.",
+            "picture": "sun"
+          }
+        ]
+      },
+      {
+        "type": "story",
+        "say": "Jake and the Kite",
+        "pages": [
+          {
+            "say": "The fox is Jake. Jake got a kite. It is a red kite.",
+            "text": "The fox is Jake. Jake got a kite. It is a red kite.",
+            "picture": "kite"
+          },
+          {
+            "say": "Jake and Bud go to the lake.",
+            "text": "Jake and Bud go to the lake.",
+            "picture": "lake"
+          },
+          {
+            "say": "Up, up, up! The kite is up!",
+            "text": "Up, up, up! The kite is up!"
+          },
+          {
+            "say": "Look! The kite can dive and bob.",
+            "text": "Look! The kite can dive and bob."
+          },
+          {
+            "say": "No, no! The kite came down.",
+            "text": "No, no! The kite came down."
+          },
+          {
+            "say": "It is in a pine. Jake is sad.",
+            "text": "It is in a pine. Jake is sad.",
+            "picture": "pine"
+          },
+          {
+            "say": "Big Pig gave the pine a tug. Here is the kite!",
+            "text": "Big Pig gave the pine a tug. Here is the kite!"
+          },
+          {
+            "say": "Jake is not sad. He can go and play.",
+            "text": "Jake is not sad. He can go and play."
+          },
+          {
+            "say": "Meg came. She said, \"What a cute kite!\"",
+            "text": "Meg came. She said, \"What a cute kite!\""
+          },
+          {
+            "say": "They ran home. \"You are a fine kite,\" said Jake.",
+            "text": "They ran home. \"You are a fine kite,\" said Jake.",
+            "picture": "home"
+          }
+        ]
+      },
+      {
+        "type": "story",
+        "say": "The Ship",
+        "pages": [
+          {
+            "say": "This is a big ship. It is red.",
+            "text": "This is a big ship. It is red.",
+            "picture": "ship"
+          },
+          {
+            "say": "Where is the ship? It is on the lake.",
+            "text": "Where is the ship? It is on the lake.",
+            "picture": "lake"
+          },
+          {
+            "say": "Bud and Mom get on the ship. Jake and Dot get on with them.",
+            "text": "Bud and Mom get on the ship. Jake and Dot get on with them."
+          },
+          {
+            "say": "Then Pat, Nat, Meg and Big Pig get on.",
+            "text": "Then Pat, Nat, Meg and Big Pig get on."
+          },
+          {
+            "say": "Mom and Bud fish. Bud got a fish!",
+            "text": "Mom and Bud fish. Bud got a fish!",
+            "picture": "fish"
+          },
+          {
+            "say": "Then a big wave came. The ship can tip!",
+            "text": "Then a big wave came. The ship can tip!",
+            "picture": "wave"
+          },
+          {
+            "say": "Pat did not like the wave. Pat hid in a box with the fish!",
+            "text": "Pat did not like the wave. Pat hid in a box with the fish!",
+            "picture": "box"
+          },
+          {
+            "say": "Then the sun came. The ship did not tip.",
+            "text": "Then the sun came. The ship did not tip.",
+            "picture": "sun"
+          },
+          {
+            "say": "They had fish and chips. Nat had three chips!",
+            "text": "They had fish and chips. Nat had three chips!"
+          },
+          {
+            "say": "The ship is home. Do you like ships? I do!",
+            "text": "The ship is home. Do you like ships? I do!",
+            "picture": "home"
+          }
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Tell about your favorite book. Which book is your favorite? Why do you like it?"
+      },
+      {
+        "type": "say-aloud",
+        "say": "Read your favorite page in your best storyteller voice."
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "The reading celebration: Your child sits in the reading chair, introduces each book ('My book is called... I like it because...'), and reads it aloud. The audience claps after each book and asks one question about it. End with a snack and a cheer for the reader."
+      }
+    ]
+  }
+}

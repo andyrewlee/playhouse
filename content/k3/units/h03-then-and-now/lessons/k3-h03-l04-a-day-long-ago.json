@@ -1,0 +1,102 @@
+{
+  "id": "k3-h03-l04",
+  "order": 4,
+  "title": "A day long ago",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.His.2.K-2", "D2.His.4.K-2"],
+  "objective": "Your child washes a sock by hand and compares the work with wash day now. They try to see through the eyes of a child from about a hundred years ago, and say what that child might have found hard, wonderful or surprising.",
+  "objectiveChild": "I can tell how a day long ago was different, and how a child back then might feel.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": ["A sock with a smear of jam or mud", "Two bowls of warm water", "A little soap", "A colander or something bumpy", "Towels", "String and clothespins", "An ice cube in a cup", "About 24 clean socks or scraps of paper", "A die", "Paper and crayons"],
+  "vocabulary": [
+    { "word": "long ago", "meaning": "A time many years before now." },
+    { "word": "icebox", "meaning": "A wooden cupboard that a block of ice kept cold." },
+    { "word": "washboard", "meaning": "A bumpy board for rubbing clothes clean." }
+  ],
+  "prerequisites": ["k3-h03-l03"],
+  "checks": [
+    {
+      "id": "k3-h03-l04-c1",
+      "prompt": "Say: 'Tell me about wash day long ago and wash day now. What's different? What's the same?'",
+      "lookFor": "Something different, such as doing it all by hand or carrying water, and something the same, such as using water and soap or people needing clean clothes.",
+      "ifNotYet": "Wash one more thing by hand, then put the rest in the machine. Tell the steps of each on your fingers.",
+      "standards": ["D2.His.2.K-2"],
+      "milestone": "Compares a day long ago with a day now."
+    },
+    {
+      "id": "k3-h03-l04-c2",
+      "prompt": "Hold up an ice cube. Say: 'What would a child a hundred years ago think about this on a hot day? What do you think about it? Why isn't it the same?'",
+      "lookFor": "Says that the child then would be excited, that ice is ordinary for us, and gives a reason such as 'we have a freezer'.",
+      "ifNotYet": "Play the visitor from long ago again, one room at a time. Ask 'What would they think of this? What do you think of it?'",
+      "standards": ["D2.His.4.K-2"],
+      "milestone": "Tells how someone long ago might see things in another way."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-h03-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "A day long ago",
+        "instructions_parent": "Read each one aloud. In number 3, ask your child to show you where they looked. In number 4, feelings in the faces are what to look for.",
+        "items": [
+          { "type": "oral", "text": "How did many people wash clothes about a hundred years ago? Act out two of the steps." },
+          { "type": "choice", "text": "What kept the food cold in an icebox?", "choices": ["a plug", "a block of ice", "snow from the yard"] },
+          { "type": "problem", "text": "Here is the card in the window. How many pounds of ice does this family want?", "answer": "box", "visual": { "kind": "figure", "width": 6, "height": 1.6, "shapes": [
+            { "rect": [2.1, 0.05, 1.5, 1.5], "fill": "yellow" }, { "text": "50", "at": [2.7, 1.28], "size": 20, "bold": true }, { "text": "ICE", "at": [2.66, 0.72], "size": 16 },
+            { "text": "25", "at": [2.18, 0.72], "size": 13 }, { "text": "75", "at": [3.3, 0.72], "size": 13 }, { "text": "100", "at": [2.7, 0.14], "size": 13 } ] } },
+          { "type": "problem", "text": "How does a child long ago feel when the ice wagon comes? How do you feel when you see an ice cube? Draw both.", "answer": "none", "visual": { "kind": "figure", "width": 6, "height": 1.5, "shapes": [
+            { "rect": [0.05, 0.05, 2.85, 1.1], "fill": "#ffffff" }, { "rect": [3.1, 0.05, 2.85, 1.1], "fill": "#ffffff" }, { "text": "then", "at": [0.1, 1.26], "size": 14 }, { "text": "now", "at": [3.15, 1.26], "size": 14 } ] } },
+          { "type": "oral", "text": "A child from long ago visits you for one day. What would surprise them most? What from their time would you like to try? Why?" }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 5,
+    "screens": [
+      { "type": "show", "say": "A hundred years ago, many everyday jobs were done by hand. Let's remember.", "show": [{ "picture": "bucket" }, { "picture": "ice" }] },
+      {
+        "type": "order",
+        "say": "It's wash day long ago. Put the jobs in order.",
+        "items": [{ "text": "Carry in the water" }, { "text": "Rub the clothes with soap" }, { "text": "Hang them up to dry" }],
+        "hints": ["What do you need before you can wash anything?", "Drying comes at the end. What happens just before it?"]
+      },
+      {
+        "type": "choose",
+        "say": "Why did the iceman have to keep coming back?",
+        "options": [{ "text": "The ice melted" }, { "text": "He forgot his hat" }, { "text": "The ice got bigger" }],
+        "answer": 0,
+        "hints": ["What happens to ice in a warm house?", "It turns to water, bit by bit. Then what does the family need?"]
+      },
+      {
+        "type": "choose",
+        "say": "A child from a hundred years ago visits your kitchen. Which one would they already know?",
+        "options": [{ "text": "a microwave" }, { "text": "a tablet" }, { "text": "a spoon" }],
+        "answer": 2,
+        "hints": ["Which one doesn't need a plug or a battery?", "People ate soup back then, too."]
+      },
+      {
+        "type": "sort",
+        "say": "Is it how many families did it long ago, or how many do it now?",
+        "bins": [{ "text": "Long ago" }, { "text": "Now" }],
+        "items": [
+          { "text": "Rub clothes on a washboard", "bin": 0 },
+          { "text": "Push a button on a washer", "bin": 1 },
+          { "text": "Buy a block of ice for the icebox", "bin": 0 },
+          { "text": "Open an electric fridge", "bin": 1 }
+        ],
+        "hints": ["Does it need electric power?", "Arms and ice did the work long ago. Machines do much of it now."]
+      },
+      {
+        "type": "choose",
+        "say": "On a hot day long ago, a child gets a chip of plain ice. How does the child feel?",
+        "options": [{ "picture": "angry" }, { "picture": "happy" }, { "picture": "sleepy" }],
+        "answer": 1,
+        "hints": ["Did that child have a freezer at home?", "The children ran after the wagon for it. So what did they think of ice?"]
+      },
+      { "type": "done", "say": "You can see a day through someone else's eyes!", "offscreen": "Do one job by hand today that a machine could do. How did it feel?" }
+    ]
+  }
+}

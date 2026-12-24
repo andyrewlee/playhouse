@@ -1,0 +1,77 @@
+{
+  "id": "g2-h01-l03",
+  "order": 3,
+  "title": "Things we pay for together",
+  "strand": "history",
+  "domain": "Economics",
+  "standards": ["D2.Eco.12.K-2"],
+  "objective": "Your child collects 2 pennies from each of 10 toy families and decides what the town can afford. They name goods and services a government provides and explain that people pay for them together with taxes.",
+  "objectiveChild": "I can name goods and services my government provides and say how people pay for them.",
+  "durationMin": 25,
+  "sessions": 3,
+  "materials": [
+    "40 pennies and a jar",
+    "10 buttons or small toys",
+    "8 cards with prices",
+    "A library book",
+    "Paper and a pencil",
+    "A die"
+  ],
+  "vocabulary": [
+    { "word": "tax", "meaning": "Money people pay to a government for things they share." },
+    { "word": "goods", "meaning": "Things you can touch and use, like a book or a swing." },
+    { "word": "service", "meaning": "Work that somebody does for other people." },
+    { "word": "budget", "meaning": "A plan for how to spend money." }
+  ],
+  "prerequisites": ["g2-h01-l02"],
+  "checks": [
+    {
+      "id": "g2-h01-l03-c1",
+      "prompt": "Say: 'Think of a walk from our door to the library or a park. Tell me two goods and two services on the way that a government might provide.'",
+      "lookFor": "Two things you can touch, such as a street sign or a bench, and two kinds of work, such as fixing roads or lending books.",
+      "ifNotYet": "Take the walk for real. Point to things and ask 'Can I hold it, or is it somebody's work?', then 'Did one family buy it, or did we all?'",
+      "standards": ["D2.Eco.12.K-2"],
+      "milestone": "Names goods and services that governments provide."
+    },
+    {
+      "id": "g2-h01-l03-c2",
+      "prompt": "Say: 'Your cousin says the fire department is free. What part is right, and what part is wrong?'",
+      "lookFor": "Nobody pays when the truck comes, but people paid for the truck and the firefighters together, with taxes.",
+      "ifNotYet": "Play the penny town again. Before a fire card, ask 'Whose pennies bought that truck?' and let the button families answer.",
+      "standards": ["D2.Eco.12.K-2"],
+      "milestone": "Explains that shared goods and services are paid for with taxes."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-h01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Things we pay for together",
+        "instructions_parent": "Put the cards and passage away first. In 5, check that the choices add up to 10 pennies or less, then listen for the reason.",
+        "items": [
+          { "type": "problem", "text": "What is a tax?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Name one good and one service that a government provides.", "answer": "lines", "lines": 2 },
+          { "type": "choice", "text": "Which one does a town usually pay for with taxes?", "choices": ["a stop sign", "a birthday cake"] },
+          { "type": "problem", "text": "How did Peterborough pay for its library books?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "A town has 10 pennies. It can't buy all three things. Which would you choose, and why?", "answer": "lines", "lines": 2, "visual": { "kind": "table", "rows": [["Thing", "Pennies"], ["park", "4"], ["bridge", "6"], ["fireworks", "3"]] } },
+          { "type": "problem", "text": "Jo says, \"The playground is free. Nobody paid for it.\" What would you tell Jo?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why would it be hard for each family to buy its own street lights?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw something in your town that people paid for together. Show two different people using it.", "answer": "space", "space": 1.8 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "If everyone puts in a little, a town can buy big things.", "show": [{ "picture": "coin" }, { "picture": "coin" }, { "picture": "coin" }] },
+      { "type": "choose", "say": "What is a tax?", "options": [{ "text": "a prize for winning" }, { "text": "the price of a toy" }, { "text": "money for things people share" }], "answer": 2, "hints": ["Who gets to use the things it buys?", "Think of everybody dropping pennies in one jar."] },
+      { "type": "sort", "say": "Is it a good or a service?", "bins": [{ "text": "Good: a thing" }, { "text": "Service: work" }], "items": [{ "text": "a library book", "bin": 0 }, { "text": "putting out a fire", "bin": 1 }, { "text": "a park bench", "bin": 0 }, { "text": "fixing a road", "bin": 1 }], "hints": ["Could you put your hand on it?", "If somebody is working to help you, it is a service."] },
+      { "type": "choose", "say": "Which one would a town buy with taxes?", "options": [{ "text": "your new shoes" }, { "text": "a street light" }, { "text": "a pizza for one family" }], "answer": 1, "hints": ["Which one helps everybody who goes by?", "Shoes and pizza are for one family."] },
+      { "type": "choose", "say": "A town has 10 coins. A bridge costs 7. A pool costs 6. What is true?", "options": [{ "text": "It must choose, or save up" }, { "text": "It can buy both now" }, { "text": "It can't buy anything" }], "answer": 0, "hints": ["How much would both cost together?", "7 and 6 make 13. Is 10 enough?"] },
+      { "type": "choose", "say": "Library books don't cost anything at the desk. Why?", "options": [{ "text": "Books cost nothing to make" }, { "text": "People already paid for them together" }, { "text": "The librarian bought them all" }], "answer": 1, "hints": ["Somebody had to pay for them. Who?", "Think of the whole town and its jar of pennies."] },
+      { "type": "choose", "say": "Ten families each want a fire truck in the driveway. What is a better idea?", "options": [{ "text": "Nobody gets a truck" }, { "text": "Ten trucks for one family" }, { "text": "One truck they all pay for" }], "answer": 2, "hints": ["Do ten houses often have a fire on the same day?", "They could share the cost and share the truck."] },
+      { "type": "done", "say": "You could plan a town's budget!", "offscreen": "On your next walk, count five things that people paid for together." }
+    ]
+  }
+}

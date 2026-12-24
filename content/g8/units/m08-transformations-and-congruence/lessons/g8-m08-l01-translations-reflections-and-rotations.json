@@ -1,0 +1,169 @@
+{
+  "id": "g8-m08-l01",
+  "order": 1,
+  "title": "Translations, reflections and rotations",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.G.A.1.a", "MP5"],
+  "objective": "Your child learns the three moves that slide, flip and turn a figure: a translation moves every point the same distance in the same direction, a reflection flips the figure across a line, and a rotation turns it a set angle around a fixed point. With tracing paper they carry out each move, describe it precisely enough for someone else to repeat it, and check by measuring that every line segment lands on a line segment of exactly the same length.",
+  "objectiveChild": "I can translate, reflect and rotate a figure with tracing paper, describe each move exactly, and show that segments keep their length.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Grid paper with 1 cm squares",
+    "Tracing paper or baking parchment, cut into squares about 15 cm across",
+    "Card or an empty cereal box",
+    "Scissors",
+    "A ruler marked in centimeters",
+    "A protractor",
+    "A pushpin",
+    "A piece of cardboard to pin into",
+    "Colored pencils",
+    "A sharp pencil",
+    "Index cards",
+    "A marker",
+    "A phone or a scrap of paper",
+    "A tape measure"
+  ],
+  "vocabulary": [
+    {"word": "transformation", "meaning": "A rule that moves or changes every point of a figure to make a new figure."},
+    {"word": "image", "meaning": "The new figure a transformation makes. If the original point is P, its image is called P prime and written P'."},
+    {"word": "translation", "meaning": "A slide. Every point moves the same distance in the same direction."},
+    {"word": "reflection", "meaning": "A flip across a line, called the line of reflection. Each point lands the same distance from the line on the other side."},
+    {"word": "rotation", "meaning": "A turn by a set angle, clockwise or counterclockwise, around a fixed point called the center of rotation."},
+    {"word": "rigid motion", "meaning": "A translation, reflection or rotation, or several of them in a row. It moves a figure without stretching or shrinking any part of it."}
+  ],
+  "prerequisites": ["g7-m07-l01", "g7-m08-l04"],
+  "checks": [
+    {
+      "id": "g8-m08-l01-c1",
+      "prompt": "Draw a segment 6 cm long. Say: 'Use tracing paper to translate it 4 cm right and 3 cm up, to reflect it across a line you draw beside it, and to rotate it 90° counterclockwise around one of its endpoints. Measure all three images. What do you notice?'",
+      "lookFor": "Each image is a straight segment 6 cm long. Your child names each move fully (how far and which way, which line, which center, angle and direction) and says that sliding, flipping and turning don't stretch the segment.",
+      "ifNotYet": "Do each move with a real pencil first (slide it, flip it over a ruler, turn it around one end), then repeat with tracing paper, pressing hard through both endpoints. Do one move a day for a week, measuring each time, then ask again.",
+      "standards": ["8.G.A.1.a", "MP5"],
+      "milestone": "All checks right on one day, with each move described fully and every image measured."
+    },
+    {
+      "id": "g8-m08-l01-c2",
+      "prompt": "Draw a triangle and, with tracing paper, its mirror image across a vertical line 3 cm to its right. Say: 'Which move takes the first triangle to the second? Describe it so exactly that someone else could do it without seeing my drawing.'",
+      "lookFor": "A reflection across the vertical line. Your child says each corner and its image are the same distance from the line, and that the image is flipped: the order of the labeled corners is reversed.",
+      "ifNotYet": "Stand a small mirror on the line and compare what you see with the second triangle. Then fold the paper on the line and hold it to a window. Name one move from a drawing a day for a week, then ask again.",
+      "standards": ["8.G.A.1.a"],
+      "milestone": "All checks right on one day, with each move described fully and every image measured."
+    },
+    {
+      "id": "g8-m08-l01-c3",
+      "prompt": "Say: 'A friend says that rotating a segment around one of its endpoints makes it longer, because the far end travels a long way. What would you tell them? Show me.'",
+      "lookFor": "The far end travels along a circle around the fixed end, so it always stays the same distance from it. The segment keeps its length. Your child shows it with tracing paper pinned at the endpoint, or with a compass.",
+      "ifNotYet": "Pin a strip of paper at one end and turn it: ask 'Did the strip get longer?' Then draw the circle the far end travels with a compass. Rotate one segment a day for a week, measuring before and after, then ask again.",
+      "standards": ["8.G.A.1.a", "MP5"],
+      "milestone": "All checks right on one day, with each move described fully and every image measured."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m08-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Translations, reflections and rotations",
+        "instructions_parent": "Your child uses tracing paper and a ruler whenever a problem asks them to draw. The grid in problem 8 has 1 cm squares when the page is printed at 100%, so they can measure in centimeters.",
+        "items": [
+          {"type": "problem", "text": "Every point of a figure moves 6 units to the left. Name the move.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A figure turns halfway around a point. Name the move, with its angle.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "In a slideshow app, Kofi drags a text box that is 4.5 cm wide straight up 10 cm on the screen. How wide is the text box after the move?", "answer": "box"},
+          {"type": "problem", "text": "Point Q is 3 cm from line m. Q is reflected across m. How far is Q' from m? How far is Q from Q'?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "The tip of a ceiling fan blade is 50 cm from the center of the fan. The fan turns 120° clockwise. How far is the tip from the center now?", "answer": "box"},
+          {"type": "problem", "text": "Fix the description so someone could follow it exactly: \"Rotate the triangle 90° around point O.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Mei texts Kenji: \"Slide the couch to the right.\" Fix the message so Kenji can move it exactly where Mei wants it.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "On grid paper, draw a segment from a grid point to the point 4 squares right and 3 squares up. Draw a vertical line 2 squares to the right of the segment's right end. Reflect the segment across the line with tracing paper and measure both segments. What do you notice?", "answer": "lines", "lines": 2, "visual": {"kind": "grid", "rows": 5, "cols": 13, "cell": 0.3937}},
+          {"type": "problem", "text": "What move undoes each of these? (a) A translation 3 cm left and 2 cm up. (b) A reflection across line m. (c) A rotation of 45° clockwise around point O.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "A rug 7 feet long and 2 feet wide is rotated 90° around one corner, then slid 5 feet toward the door. What are the side lengths of the rug now? Explain how you know without drawing it.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A translation slides a figure, a reflection flips it across a line, and a rotation turns it around a point. None of them stretches the figure.", "show": [{"text": "translation: slide a distance in a direction"}, {"text": "reflection: flip across a line"}, {"text": "rotation: turn an angle around a point"}]},
+      {
+        "type": "choose",
+        "say": "Every point of a triangle moves 5 units right and 2 units up. Which kind of move is this?",
+        "options": [{"text": "a translation"}, {"text": "a reflection"}, {"text": "a rotation"}],
+        "answer": 0,
+        "hints": [
+          "Did the triangle flip over or turn, or did every point move the same way?",
+          "Which move sends every point the same distance in the same direction?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is each description complete enough to do the move exactly, or is something missing?",
+        "bins": [{"text": "Complete"}, {"text": "Something missing"}],
+        "items": [
+          {"text": "Translate 4 units left.", "bin": 0},
+          {"text": "Reflect across line m.", "bin": 0},
+          {"text": "Rotate 90° clockwise around point P.", "bin": 0},
+          {"text": "Rotate 90° around point P.", "bin": 1},
+          {"text": "Slide it a bit to the right.", "bin": 1},
+          {"text": "Reflect it over a line.", "bin": 1}
+        ],
+        "hints": [
+          "A translation needs a distance and a direction. A reflection needs its line. What does a rotation need?",
+          "A rotation needs a center, an angle and a direction. Check each card for every piece."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A segment 7 cm long is rotated 60° counterclockwise around one of its endpoints. How long is the image?",
+        "options": [{"text": "13 cm"}, {"text": "7 cm"}, {"text": "longer than 7 cm, because the far end moves"}],
+        "answer": 1,
+        "hints": [
+          "If you turn a pencil around one end, does the pencil get longer?",
+          "The far end moves along a circle around the fixed end. Does its distance from the fixed end change?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Point A is 3 units to the right of a line. A translation moves it 5 more units to the right. How many units to the right of the line is its image?",
+        "a": 3,
+        "b": 5,
+        "op": "+",
+        "options": [2, 8, 15],
+        "answer": 8,
+        "hints": [
+          "Does moving farther right make the point closer to the line or farther from it?",
+          "Start where the point was and add how far it moved."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which single move takes the letter b to the letter d, without changing its size?",
+        "options": [{"text": "a translation to the right"}, {"text": "a rotation of 180°"}, {"text": "a reflection across a vertical line"}],
+        "answer": 2,
+        "hints": [
+          "Can a slide ever turn a letter around to face the other way?",
+          "Write b on tracing paper. Turn it upside down, then flip it over sideways instead. Which one shows d?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps for rotating a triangle with tracing paper in order.",
+        "items": [
+          {"text": "Trace the triangle and the center point."},
+          {"text": "Pin the tracing paper at the center point."},
+          {"text": "Turn the paper the given angle in the given direction."},
+          {"text": "Press through each corner and connect the dots."}
+        ],
+        "hints": [
+          "What has to be on the tracing paper before you can move anything?",
+          "The pin keeps the center still while you turn. Does it go in before or after the turn?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You named translations, reflections and rotations, described them exactly, and saw that segments keep their length.",
+        "offscreen": "Find a slide, a flip and a turn at home: a sliding drawer, your reflection in a mirror, a door swinging on its hinges. For each one, name what stays the same length."
+      }
+    ]
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "id": "g6-m03-l04",
+  "order": 4,
+  "title": "Dividing with the reciprocal",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.NS.A.1", "MP8"],
+  "objective": "Your child discovers from repeated examples why dividing by a fraction is the same as multiplying by its reciprocal: 3 ÷ (3/4) means find the fourths in 3 (3 × 4 = 12), then group them in threes (12 ÷ 3 = 4), which is 3 × (4/3). They use the rule to divide any fractions and mixed numbers ((7/10) ÷ (2/5) = (7/10) × (5/2) = 7/4 = 1 3/4), estimate first, and check every quotient with multiplication.",
+  "objectiveChild": "I can divide fractions by multiplying by the reciprocal and explain why it works.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Paper strips of the same length",
+    "A ruler",
+    "Index cards and a marker",
+    "Measuring cups",
+    "A bowl of dry rice",
+    "Tape",
+    "Colored pencils",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "reciprocal", "meaning": "The number you multiply by to get 1. The reciprocal of 3/4 is 4/3, because (3/4) × (4/3) = 1. The reciprocal of 5 is 1/5."},
+    {"word": "invert", "meaning": "To turn a fraction upside down, swapping its numerator and denominator. Inverting 2/5 gives 5/2."},
+    {"word": "improper fraction", "meaning": "A fraction whose numerator is bigger than or equal to its denominator, such as 7/4. Mixed numbers are rewritten this way before dividing."},
+    {"word": "estimate", "meaning": "A quick, close guess such as 'more than 1' or 'about 3', used to check that an answer makes sense."}
+  ],
+  "prerequisites": ["g6-m03-l02", "g6-m03-l03"],
+  "checks": [
+    {
+      "id": "g6-m03-l04-c1",
+      "prompt": "Write 3 ÷ (3/4). Say: 'How many fourths are in 3? How many groups of 3 fourths is that? Use this to explain why dividing by 3/4 is the same as multiplying by 4/3.'",
+      "lookFor": "12 fourths, which make 4 groups of 3 fourths. Multiplying by 4 finds the fourths and dividing by 3 groups them, so dividing by 3/4 is multiplying by 4 and dividing by 3, which is multiplying by 4/3. 3 × (4/3) = 4.",
+      "ifNotYet": "Lay out 3 strips in fourths and count the fourths, then circle groups of 3. Write each step under the strips: 3 × 4 = 12, then 12 ÷ 3 = 4. Do one example a day for a week with a different divisor, then ask again.",
+      "standards": ["6.NS.A.1", "MP8"],
+      "milestone": "All checks right on one day, with an estimate or a check for each."
+    },
+    {
+      "id": "g6-m03-l04-c2",
+      "prompt": "Write (7/10) ÷ (2/5). Say: 'Estimate first. Then solve it with the reciprocal and check with multiplication.'",
+      "lookFor": "More than 1, because 7/10 is more than 2/5. (7/10) × (5/2) = 35/20 = 7/4 = 1 3/4. Check: (7/4) × (2/5) = 14/20 = 7/10.",
+      "ifNotYet": "Have your child say each step out loud: 'Keep the first fraction. Write the reciprocal of the second. Multiply.' Then compare with a common denominator: (7/10) ÷ (4/10) = 7/4. Do one a day for a week, then ask again.",
+      "standards": ["6.NS.A.1", "MP8"],
+      "milestone": "All checks right on one day, with an estimate or a check for each."
+    },
+    {
+      "id": "g6-m03-l04-c3",
+      "prompt": "Say: 'Lee says (3/8) ÷ (3/4) = 2, because (8/3) × (3/4) = 2. Is Lee right? How could you tell before working it out?'",
+      "lookFor": "No, it is 1/2. 3/8 is less than 3/4, so less than one group fits and the answer must be less than 1. Lee took the reciprocal of the dividend instead of the divisor: (3/8) × (4/3) = 12/24 = 1/2.",
+      "ifNotYet": "Before solving, always ask 'More or less than 1?' and write the guess. Then circle the divisor (the second number) before inverting it. Find one mistake a day for a week, then ask again.",
+      "standards": ["6.NS.A.1", "MP8"],
+      "milestone": "All checks right on one day, with an estimate or a check for each."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m03-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Dividing with the reciprocal",
+        "instructions_parent": "For problems 2 to 9 your child estimates first (more or less than 1), then multiplies by the reciprocal in the work space and writes the answer in the box. Problems 3, 6 and 9 also get a multiplication check.",
+        "items": [
+          {"type": "problem", "text": "Write the reciprocal of each: 2/7, 5, 1/9, 1 1/3.", "answer": "none", "visual": {"kind": "table", "rows": [["number", "2/7", "5", "1/9", "1 1/3"], ["reciprocal", "", "", "", ""]], "min_cell": 0.8}},
+          {"type": "problem", "text": "Femi has 4 cups of rice, and each serving is 2/3 cup. How many servings?", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "(3/5) ÷ (2/3)", "answer": "box", "big": true, "work": 0.9},
+          {"type": "problem", "text": "(5/6) ÷ (5/12)", "answer": "box", "big": true, "work": 0.6},
+          {"type": "problem", "text": "(5/12) ÷ (5/6)", "answer": "box", "big": true, "work": 0.6},
+          {"type": "problem", "text": "(9/10) ÷ (3/5)", "answer": "box", "big": true, "work": 0.9},
+          {"type": "problem", "text": "Ilse pours 4/9 gallon of water into a watering can, and it is 2/3 full. How much does the full can hold?", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Nadia's dog eats 3/4 pound of food a day. How many days does a 2 1/4-pound bag last?", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "A trail is 4 1/2 miles long, and Arjun's family hikes 1 1/4 miles an hour. How many hours does the hike take?", "answer": "box", "work": 0.9},
+          {"type": "problem", "text": "Find (1/6) ÷ 4 and 4 ÷ (1/6). Why are the answers so different?", "answer": "lines", "lines": 3, "work": 0.5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Dividing by 3/4 is the same as multiplying by 4/3, its reciprocal. (2/3) ÷ (3/4) = (2/3) × (4/3) = 8/9.", "show": [{"text": "(2/3) ÷ (3/4)"}, {"text": "= (2/3) × (4/3)"}, {"text": "= 8/9"}]},
+      {
+        "type": "choose",
+        "say": "What is the reciprocal of 3/5?",
+        "options": [{"text": "3/5"}, {"text": "6/10"}, {"text": "5/3"}],
+        "answer": 2,
+        "hints": [
+          "Two numbers are reciprocals when they multiply to 1. What times 3/5 makes 1?",
+          "Swap the numerator and the denominator."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "How many fourths are in 3 wholes?",
+        "a": 3,
+        "b": 4,
+        "op": "×",
+        "options": [7, 12, 34],
+        "answer": 12,
+        "hints": [
+          "How many fourths are in 1 whole?",
+          "Each of the 3 wholes holds 4 fourths. Multiply."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Now put those 12 fourths into groups of 3 fourths. How many groups?",
+        "a": 12,
+        "b": 3,
+        "op": "÷",
+        "options": [4, 9, 36],
+        "answer": 4,
+        "hints": [
+          "Circle groups of 3 fourths in a row of 12 fourths.",
+          "What number times 3 makes 12?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps for (5/6) ÷ (2/3) in order.",
+        "items": [
+          {"text": "Estimate: 5/6 is more than 2/3, so the answer is more than 1."},
+          {"text": "Write the reciprocal of the divisor: 3/2."},
+          {"text": "Multiply: (5/6) × (3/2) = 15/12."},
+          {"text": "Simplify: 15/12 = 5/4 = 1 1/4."},
+          {"text": "Check: (5/4) × (2/3) = 10/12 = 5/6."}
+        ],
+        "hints": [
+          "What do you do before any working out, to know what a sensible answer looks like?",
+          "You can't multiply until you have the reciprocal, and you can't check until you have an answer."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "(7/10) ÷ (2/5) = ?",
+        "options": [{"text": "7/25"}, {"text": "1 3/4"}, {"text": "4/7"}],
+        "answer": 1,
+        "hints": [
+          "Estimate first: is 7/10 more or less than 2/5? So is the answer more or less than 1?",
+          "Multiply 7/10 by the reciprocal of 2/5, then simplify."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which multiplication gives the same answer as (4/9) ÷ (2/3)?",
+        "options": [{"text": "(4/9) × (3/2)"}, {"text": "(9/4) × (2/3)"}, {"text": "(4/9) × (2/3)"}],
+        "answer": 0,
+        "hints": [
+          "Which number is the divisor, the one you divide by?",
+          "Keep the dividend as it is. Only the divisor is inverted."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Lee says (3/8) ÷ (3/4) = 2, because (8/3) × (3/4) = 2. What went wrong?",
+        "options": [{"text": "Lee inverted the dividend instead of the divisor. The answer is 1/2."}, {"text": "Nothing went wrong. The answer is 2."}, {"text": "Lee should have inverted both fractions."}],
+        "answer": 0,
+        "hints": [
+          "Estimate: is 3/8 more or less than 3/4? So is the answer more or less than 1?",
+          "Which fraction should be inverted, the first one or the second one?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "(3 1/2) ÷ (1 1/4) = ?",
+        "options": [{"text": "2 4/5"}, {"text": "3 2/5"}, {"text": "4 3/8"}],
+        "answer": 0,
+        "hints": [
+          "Write each mixed number as an improper fraction first.",
+          "Now it is (7/2) ÷ (5/4). Multiply 7/2 by the reciprocal of 5/4."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found why dividing by a fraction is multiplying by its reciprocal, and you used it with an estimate and a check.",
+        "offscreen": "Write three divisions by 1/2, by 1/3 and by 2/3, and explain to someone at home why each one is a multiplication in disguise."
+      }
+    ]
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "id": "g2-l01-l01",
+  "order": 1,
+  "title": "Group nouns and irregular plurals",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.2.1.a", "L.2.1.b"],
+  "objective": "Your child uses group nouns (also called collective nouns), single words that name a whole group as one thing: a team of players, a flock of birds, a bunch of grapes. Your child also forms and uses the common plurals that don't just add s: feet, teeth, children, mice, geese, men, women and fish.",
+  "objectiveChild": "I can use group words like team and flock, and say feet, children and mice the right way.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "Sticky notes",
+    "About 35 index cards or paper squares",
+    "A marker",
+    "A bunch of bananas or grapes",
+    "A stack of plates or bowls",
+    "A pile of mail or towels",
+    "A family photo",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "group noun", "meaning": "One word that names a whole group as one thing, like team, class, family or flock. Grammar books call it a collective noun."},
+    {"word": "plural", "meaning": "A word that means more than one, like cats, boxes or children."},
+    {"word": "irregular plural", "meaning": "A plural that doesn't just add s or es. It changes the word, like foot to feet, or stays the same, like fish to fish."}
+  ],
+  "prerequisites": ["g1-l01-l03"],
+  "checks": [
+    {
+      "id": "g2-l01-l01-c1",
+      "prompt": "Say: 'Finish each one with a group noun: a ___ of sheep, a ___ of grapes, a ___ of soccer players.' Then: 'Use one of them in a sentence.'",
+      "lookFor": "flock (herd is fine too), bunch, team, and a sentence that uses one, such as The team won the game.",
+      "ifNotYet": "Play Group noun match for a few days with four cards at a time, and use one group noun on purpose at each meal (a bunch of bananas, a stack of plates).",
+      "standards": ["L.2.1.a"],
+      "milestone": "Secure: all three right without help and a sentence that uses one."
+    },
+    {
+      "id": "g2-l01-l01-c2",
+      "prompt": "Say: 'One foot, two ___. One child, three ___. One mouse, lots of ___. One fish, five ___. One tooth, two ___.'",
+      "lookFor": "feet, children, mice, fish, teeth.",
+      "ifNotYet": "Make One and lots cards for the five pairs and play Snap with them for a few days. Say each pair in a silly voice before you start.",
+      "standards": ["L.2.1.b"],
+      "milestone": "Secure: 5 of 5 without help. Developing: 3 or 4."
+    },
+    {
+      "id": "g2-l01-l01-c3",
+      "prompt": "Say this sentence twice and your child writes it: 'The children saw two mice.'",
+      "lookFor": "The children saw two mice. The plurals are spelled children and mice, not childs or mouses.",
+      "ifNotYet": "Write the pairs child, children and mouse, mice on a card your child can look at while writing, and write one short sentence with a tricky plural each day.",
+      "standards": ["L.2.1.b"],
+      "milestone": "Secure: both plurals right in writing."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-l01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Group nouns and irregular plurals",
+        "instructions_parent": "Read each problem aloud if needed. Your child writes the missing word on the line or rewrites the sentence. Let them say each answer aloud first.",
+        "items": [
+          {"type": "problem", "text": "Finish it with a group noun: Keanu's lunch box held a ______ of grapes.", "answer": "none"},
+          {"type": "problem", "text": "Finish it with a group noun: Rosa's ______ of soccer players wore red shirts.", "answer": "none"},
+          {"type": "problem", "text": "Kiri lost one tooth in May and two more ______ in June.", "answer": "none"},
+          {"type": "problem", "text": "One child, four ______.", "answer": "none"},
+          {"type": "problem", "text": "At the pond, Grandpa Wen saw one goose, then a whole flock of ______.", "answer": "none"},
+          {"type": "problem", "text": "One sheep, nine ______.", "answer": "none"},
+          {"type": "problem", "text": "Fix the sentence: The mans and womans clapped.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fix the sentence: The cat chased two mouses across the floor.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write a sentence that uses a group noun and a tricky plural.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "A group noun names a whole group as one thing. A flock of birds. A team of players. A bunch of grapes.", "show": {"text": "a flock of birds"}},
+      {
+        "type": "choose",
+        "say": "Which group noun fits? A ___ of cows walked across the field.",
+        "options": [{"text": "herd"}, {"text": "swarm"}, {"text": "bunch"}],
+        "answer": 0,
+        "hints": ["Is this a group of bugs, a group of fruit, or a group of big farm animals?", "A swarm is for bees and a bunch is for grapes. Which word is left for cows?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which group noun fits? Our ___ won the soccer game.",
+        "options": [{"text": "team"}, {"text": "flock"}, {"text": "bunch"}],
+        "answer": 0,
+        "hints": ["Who plays soccer: birds, grapes or players?", "Which word names a group of players who play together?"]
+      },
+      {
+        "type": "sort",
+        "say": "Is it one, or more than one? Sort the nouns.",
+        "bins": [{"text": "One"}, {"text": "More than one"}],
+        "items": [{"text": "foot", "bin": 0}, {"text": "feet", "bin": 1}, {"text": "child", "bin": 0}, {"text": "children", "bin": 1}, {"text": "mouse", "bin": 0}, {"text": "mice", "bin": 1}, {"text": "tooth", "bin": 0}, {"text": "teeth", "bin": 1}],
+        "hints": ["Say each word in a sentence: one ___ or two ___. Which way sounds right?", "These words change in the middle instead of adding s. Which word of each pair is for lots?"]
+      },
+      {
+        "type": "choose",
+        "say": "One mouse, two ___.",
+        "options": [{"text": "mouses"}, {"text": "mice"}, {"text": "mices"}],
+        "answer": 1,
+        "hints": ["Mouse doesn't add s. It changes into a new word. Which one is a whole new word?", "Think of the rhyme Three Blind ___. Which word fits?"]
+      },
+      {
+        "type": "choose",
+        "say": "One fish, three ___.",
+        "options": [{"text": "fish"}, {"text": "fishs"}, {"text": "fishies"}],
+        "answer": 0,
+        "hints": ["Some words stay the same for one and for lots. Could fish be one of them?", "We say one sheep and ten sheep. Fish works the same way. Which choice didn't change?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is written the right way?",
+        "options": [{"text": "The childs ran to the park."}, {"text": "The children ran to the park."}],
+        "answer": 1,
+        "hints": ["Look at the word for more than one child. Does it add s, or change?", "One child, two... say it out loud. Which sentence matches?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word fits? My two ___ are cold.",
+        "options": [{"text": "foots"}, {"text": "feet"}, {"text": "feets"}],
+        "answer": 1,
+        "hints": ["Foot changes its vowel sound for more than one. Which word has a new vowel sound and no s?", "Point to your own two. What do you call them?"]
+      },
+      {"type": "done", "say": "You used group nouns and tricky plurals! Let's find more at home.", "offscreen": "At dinner, name things in groups: a stack of plates, a bunch of bananas, our family. Then count two of something tricky, like two feet or two teeth."}
+    ]
+  }
+}

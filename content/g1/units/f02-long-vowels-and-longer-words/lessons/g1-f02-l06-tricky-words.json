@@ -1,0 +1,129 @@
+{
+  "id": "g1-f02-l06",
+  "order": 6,
+  "title": "Tricky words",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.1.3.g"],
+  "objective": "Your child learns to recognize and read eight common first grade words that are irregularly spelled: said, was, of, they, have, come, one and there. Your child sounds out the regular part of each word, learns the tricky part by heart, and reads the words in a short story that also uses the long vowels, two-syllable words and endings from this unit.",
+  "objectiveChild": "I can read tricky words like said, was and they without sounding them out.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "12 index cards for word cards",
+    "A red crayon or marker",
+    "A kitchen timer or phone timer",
+    "The reading passage in this lesson, copied out in big print",
+    "Paper",
+    "A pencil",
+    "Sticky notes"
+  ],
+  "vocabulary": [
+    {"word": "tricky word", "meaning": "A word with a part that doesn't follow the sound rules, so you learn that part by heart."},
+    {"word": "heart word", "meaning": "Another name for a tricky word. We draw a heart over the part we learn by heart."}
+  ],
+  "prerequisites": ["g1-f02-l05"],
+  "checks": [
+    {
+      "id": "g1-f02-l06-c1",
+      "prompt": "Show the eight tricky word cards, mixed up: said, was, of, they, have, come, one, there. 'Read these words to me.'",
+      "lookFor": "Reads 7 or 8 of 8 quickly, without sounding out letter by letter.",
+      "ifNotYet": "Pick the two or three words that were slow. Read them each morning, trace them with a finger while saying them, and use them in a sentence, for a few days.",
+      "standards": ["RF.1.3.g"],
+      "milestone": "Secure: 7 of 8 read within about 3 seconds each."
+    },
+    {
+      "id": "g1-f02-l06-c2",
+      "prompt": "Write: 'They said one cat was there.' 'Read this sentence to me.'",
+      "lookFor": "Reads every word correctly and smoothly.",
+      "ifNotYet": "Read the sentence together, then have your child read it alone. Write a new sentence with two tricky words each day.",
+      "standards": ["RF.1.3.g"],
+      "milestone": "Secure: reads the whole sentence without help."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-f02-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Tricky words",
+        "instructions_parent": "Read the story The Red Kite together first. Then your child reads each word or sentence aloud, and you tick Done. For 10, say said and your child writes it on the line.",
+        "items": [
+          {"type": "passage", "part": "The Red Kite"},
+          {"type": "oral", "text": "said", "big": true},
+          {"type": "oral", "text": "was", "big": true},
+          {"type": "oral", "text": "they", "big": true},
+          {"type": "oral", "text": "one", "big": true},
+          {"type": "oral", "text": "have · come", "big": true},
+          {"type": "oral", "text": "of · there", "big": true},
+          {"type": "oral", "text": "Read the lost cat sign: \"Have you seen one gray cat? It was there at the gate.\""},
+          {"type": "oral", "text": "Read Jin's card: \"I have one red kite. Come and play!\""},
+          {"type": "oral", "text": "Read the sign at the bake sale: \"Come and have one of the muffins!\""},
+          {"type": "problem", "text": "Tam is writing the words for a comic strip. Spell the word you hear.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Said is a tricky word. The s and the d follow the rules. The a and i say /e/. That part we learn by heart.", "show": {"text": "said"}},
+      {
+        "type": "choose",
+        "say": "Which word says said?",
+        "options": [{"text": "said"}, {"text": "sad"}, {"text": "sand"}],
+        "answer": 0,
+        "hints": ["Said starts with s and ends with d. Which words do that?", "Said has a tricky part in the middle, two vowels, a and i."]
+      },
+      {
+        "type": "choose",
+        "say": "Which word says was?",
+        "options": [{"text": "saw"}, {"text": "wag"}, {"text": "was"}],
+        "answer": 2,
+        "hints": ["Was starts with /w/. Which words start with w?", "Was ends with an s that sounds like /z/."]
+      },
+      {
+        "type": "choose",
+        "say": "Which word says they?",
+        "options": [{"text": "then"}, {"text": "they"}, {"text": "the"}],
+        "answer": 1,
+        "hints": ["All three start with th. Look at the end of each word.", "They ends with a long a sound, spelled e, y."]
+      },
+      {
+        "type": "sort",
+        "say": "Read each word. Does it follow the sound rules, or is it a tricky word?",
+        "bins": [{"text": "Follows the rules"}, {"text": "Tricky word"}],
+        "items": [
+          {"text": "cake", "bin": 0},
+          {"text": "said", "bin": 1},
+          {"text": "rain", "bin": 0},
+          {"text": "of", "bin": 1},
+          {"text": "jump", "bin": 0},
+          {"text": "one", "bin": 1}
+        ],
+        "hints": ["Sound out the word. Does it come out right?", "Of would sound like /o/ /f/ by the rules. Is that how we say it?"]
+      },
+      {
+        "type": "choose",
+        "say": "Read each sentence. Which one is spelled the right way?",
+        "options": [{"text": "I hav one cat."}, {"text": "I have one cat."}, {"text": "I have wun cat."}],
+        "answer": 1,
+        "hints": ["Look at have in each sentence. It ends with an e that makes no sound.", "Now look at the word for 1. It starts with o."]
+      },
+      {
+        "type": "build-word",
+        "say": "Spell come. It ends with a quiet e, and the o says /u/.",
+        "word": "come",
+        "letters": ["c", "o", "m", "e", "u"],
+        "hints": ["Come starts with /k/, spelled c. What comes next?", "The tricky middle is an o, not a u. What goes at the end?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word says there?",
+        "options": [{"text": "three"}, {"text": "then"}, {"text": "there"}],
+        "answer": 2,
+        "hints": ["There starts with th. All three do. Look at the letters after th.", "There has e, r, e after the th."]
+      },
+      {"type": "done", "say": "You can read tricky words! Now let's play away from the screen.", "offscreen": "Heart word hide and seek: hide the eight tricky word cards around the room. Your child finds each one and reads it out loud."}
+    ]
+  }
+}

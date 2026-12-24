@@ -1,0 +1,118 @@
+{
+  "id": "g4-s02-l04",
+  "order": 4,
+  "title": "Codes that carry pictures",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["4-PS4-3", "3-5-ETS1-3"],
+  "objective": "Your child sends a picture by sound with two different codes, tests both fairly for speed and mistakes, and improves one, learning how patterns of signals carry information.",
+  "objectiveChild": "I can send a picture as a pattern of signals, and test which code works best.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "Paper with at least eight 6 by 6 grids, and a few 5 by 5 grids",
+    "Two pencils",
+    "A timer",
+    "A door to sit on either side of",
+    "A radio or another steady noise",
+    "Coins for keeping the place"
+  ],
+  "vocabulary": [
+    { "word": "pixel", "meaning": "One tiny square of a picture, with one color or shade." },
+    { "word": "code", "meaning": "A set of signals that two sides agree on." },
+    { "word": "digital", "meaning": "Made from a small set of separate signals, such as 1 and 0." },
+    { "word": "signal", "meaning": "A sound, light or other sign that carries information." },
+    { "word": "decode", "meaning": "To turn a coded message back into what it meant." }
+  ],
+  "prerequisites": ["g4-s02-l03"],
+  "checks": [
+    {
+      "id": "g4-s02-l04-c1",
+      "prompt": "Say: 'I want to send a small black and white picture to someone behind that wall. Tell me two different ways to do it with patterns, and what is better about each.'",
+      "lookFor": "Two ways that use a pattern, such as one signal for each square and counts of dark and white squares, or sound and light. Compares them on speed, mistakes or where they work.",
+      "ifNotYet": "Send one row both ways and lay the results side by side. Ask 'Which needed fewer signals? Which would you mix up more easily?' Try a busy row the next day.",
+      "standards": ["4-PS4-3"],
+      "milestone": "Sends information as a pattern and compares ways to do it."
+    },
+    {
+      "id": "g4-s02-l04-c2",
+      "prompt": "Say: 'I think claps work better than taps for sending pictures. How would you test that fairly? What would you do with the results?'",
+      "lookFor": "Uses the same picture, people and place, changes only the sound, tries more than once, and times it or counts mistakes. Then uses the results to improve the code.",
+      "ifNotYet": "Plan a silly unfair test together, with a hard picture for claps and an easy one for taps. Ask what's wrong with it, and fix one thing at a time.",
+      "standards": ["3-5-ETS1-3"],
+      "milestone": "Plans a fair test of a design and uses the results to improve it."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-s02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Codes that carry pictures",
+        "instructions_parent": "Your child works from memory. In 3, check the squares row by row against the code. In 8, any two ways are fine if they are compared.",
+        "items": [
+          { "type": "problem", "text": "What is a pixel?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "What must a sender and a receiver agree on before a code will work? Name two things.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "In this code, 1 means dark and 0 means white. Color the picture: row 1: 00100; row 2: 01110; row 3: 11111; row 4: 00100; row 5: 00100. What is it?", "answer": "lines", "lines": 1, "visual": { "kind": "grid", "rows": 5, "cols": 5, "shaded": 0, "cell": 0.32 } },
+          { "type": "problem", "text": "Write row 2 of that picture as counts (how many white, how many dark, and so on).", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "One picture is all white with a single dark square. Another is a checkerboard. For which one is counting the runs a better code than sending each square? Why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Zoe tests a drum code in a quiet room and a flashlight code during a noisy party. She says the flashlight code is worse. Is her test fair? What should she change?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "You send a row and also say how many squares in it are dark. Your friend counts 3 dark squares, but you said 4. What does your friend know? What should happen next?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Two friends live on opposite sides of a wide river. Compare two ways they could send each other a message at night. Which would you choose, and why?", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "A picture can travel as a pattern of signals. Let's crack some codes.", "show": [{ "text": "1 0 0 1" }] },
+      {
+        "type": "order",
+        "say": "How does a photo get from one phone to another? Put it in order.",
+        "items": [{ "text": "The picture is cut into tiny squares" }, { "text": "Each square gets a number" }, { "text": "The numbers are sent as signals" }, { "text": "The other phone colors the squares in" }],
+        "hints": ["Can a number go to a square before there are squares?", "The coloring in happens at the far end, last of all."]
+      },
+      {
+        "type": "choose",
+        "say": "1 means dark and 0 means white. Which code is white, dark, dark, white?",
+        "options": [{ "text": "1 0 0 1" }, { "text": "0 1 1 0" }, { "text": "0 0 1 1" }],
+        "answer": 1,
+        "hints": ["What number stands for white? Start with that.", "Two dark squares sit together in the middle."]
+      },
+      {
+        "type": "choose",
+        "say": "A row has 9 white squares and then 1 dark one. Which is the shortest way to send it?",
+        "options": [{ "text": "Say each square, one by one" }, { "text": "Send it twice" }, { "text": "Say nine white, one dark" }],
+        "answer": 2,
+        "hints": ["How many signals does each way need?", "Long runs of the same thing can be counted."]
+      },
+      {
+        "type": "choose",
+        "say": "You want to compare two codes. Which test is fair?",
+        "options": [{ "text": "Send the same picture in the same room with both codes" }, { "text": "Use an easy picture for one code and a hard one for the other" }, { "text": "Test only the code you like" }],
+        "answer": 0,
+        "hints": ["What are you trying to find out about: the picture or the code?", "Change only the code. Keep the rest the same."]
+      },
+      {
+        "type": "sort",
+        "say": "Is this a problem with speed, or with mistakes?",
+        "bins": [{ "text": "Too slow" }, { "text": "Too many mistakes" }],
+        "items": [
+          { "text": "One picture takes ten hours", "bin": 0 },
+          { "text": "The noise hid two of the taps", "bin": 1 },
+          { "text": "The receiver lost their place", "bin": 1 },
+          { "text": "Every square needs three claps", "bin": 0 }
+        ],
+        "hints": ["Would the picture come out wrong, or only late?", "A missed tap makes a wrong square. Extra claps take more time."]
+      },
+      {
+        "type": "choose",
+        "say": "After each row you also send how many squares are dark. What is that for?",
+        "options": [{ "text": "It makes the picture darker" }, { "text": "It makes sending faster" }, { "text": "It helps the receiver spot a mistake" }],
+        "answer": 2,
+        "hints": ["What if the receiver counts a different number?", "If the numbers don't match, that row has something wrong in it."]
+      },
+      { "type": "done", "say": "You can send a picture without any picture!", "offscreen": "Find a pattern that carries a message: a bar code, a turn signal, a doorbell. What does it mean?" }
+    ]
+  }
+}

@@ -1,0 +1,436 @@
+{
+  "id": "k3-f09-l05",
+  "order": 5,
+  "title": "Sight words: she, they, are, what",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 28,
+  "standards": [
+    "RF.K.3.c"
+  ],
+  "objective": "Your child learns four new high-frequency words (she, they, are, what) as heart words: they say each word, tap its sounds, match the letters to the sounds, and mark the tricky part with a heart. They then read the four words quickly on cards and in short sentences mixed with words they already know.",
+  "objectiveChild": "I can read the heart words she, they, are and what.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Sight word cards: she, they, are, what, plus review cards see, the, was, he, said, here",
+    "Sound boxes",
+    "Sentence builder strips",
+    "A red crayon or marker for drawing hearts",
+    "A paper bag with a small toy inside",
+    "3 paper cups",
+    "A flashlight",
+    "Chalk or painter's tape and a pebble for hopscotch"
+  ],
+  "manipulatives": [
+    "k3-pr-sight-word-cards",
+    "k3-pr-sound-boxes",
+    "k3-pr-sentence-builder"
+  ],
+  "vocabulary": [
+    {
+      "word": "heart word",
+      "meaning": "A word with a tricky part we learn by heart."
+    },
+    {
+      "word": "tricky part",
+      "meaning": "The letters that do not make the sound we expect."
+    }
+  ],
+  "checks": [
+    {
+      "id": "k3-f09-l05-c1",
+      "prompt": "Show your child. 'Read it.'",
+      "lookFor": "your child",
+      "ifNotYet": "Keep the cards your child missed in their daily heart word pile and practice for a minute a day. They can still go on to the book; it will give them more practice with these words.",
+      "standards": [
+        "RF.K.3.c"
+      ],
+      "milestone": "5 of 5 correct, or 4 of 5 with the missed word read correctly on a second try later in the session."
+    },
+    {
+      "id": "k3-f09-l05-c2",
+      "prompt": "Show they. 'Read it.'",
+      "lookFor": "they",
+      "ifNotYet": "Keep the cards your child missed in their daily heart word pile and practice for a minute a day. They can still go on to the book; it will give them more practice with these words.",
+      "standards": [
+        "RF.K.3.c"
+      ],
+      "milestone": "5 of 5 correct, or 4 of 5 with the missed word read correctly on a second try later in the session."
+    },
+    {
+      "id": "k3-f09-l05-c3",
+      "prompt": "Show are. 'Read it.'",
+      "lookFor": "are",
+      "ifNotYet": "Keep the cards your child missed in their daily heart word pile and practice for a minute a day. They can still go on to the book; it will give them more practice with these words.",
+      "standards": [
+        "RF.K.3.c"
+      ],
+      "milestone": "5 of 5 correct, or 4 of 5 with the missed word read correctly on a second try later in the session."
+    },
+    {
+      "id": "k3-f09-l05-c4",
+      "prompt": "Show what. 'Read it.'",
+      "lookFor": "what",
+      "ifNotYet": "Keep the cards your child missed in their daily heart word pile and practice for a minute a day. They can still go on to the book; it will give them more practice with these words.",
+      "standards": [
+        "RF.K.3.c"
+      ],
+      "milestone": "5 of 5 correct, or 4 of 5 with the missed word read correctly on a second try later in the session."
+    },
+    {
+      "id": "k3-f09-l05-c5",
+      "prompt": "Show the sentence What is it? 'Read it.'",
+      "lookFor": "What is it? (with an asking voice)",
+      "ifNotYet": "Keep the cards your child missed in their daily heart word pile and practice for a minute a day. They can still go on to the book; it will give them more practice with these words.",
+      "standards": [
+        "RF.K.3.c"
+      ],
+      "milestone": "5 of 5 correct, or 4 of 5 with the missed word read correctly on a second try later in the session."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/k3-f09-l05.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Heart Words: she, they, are, what",
+        "instructions_parent": "Read each direction to your child. For tracing, they say the word before and after they write it, then draw a small heart over the tricky part. For the sentences, they read them themselves and draw a picture. Help only by pointing to the heart word and asking 'What is this heart word?'",
+        "items": [
+          {
+            "type": "trace-write",
+            "glyphs": [
+              "she",
+              "she",
+              "they",
+              "they"
+            ],
+            "prompt": "Trace and write. Say the word as you write it."
+          },
+          {
+            "type": "trace-write",
+            "glyphs": [
+              "are",
+              "are",
+              "what",
+              "what"
+            ],
+            "prompt": "Trace and write. Draw a heart over the tricky part."
+          },
+          {
+            "type": "read-sentence",
+            "sentence": "She can ride a bike.",
+            "prompt": "Read it. Draw it."
+          },
+          {
+            "type": "read-sentence",
+            "sentence": "They are at home.",
+            "prompt": "Read it. Draw it."
+          },
+          {
+            "type": "read-sentence",
+            "sentence": "What is in the box?",
+            "prompt": "Read it. Draw what you think is in the box."
+          }
+        ]
+      }
+    ],
+    "manipulatives": [
+      "k3-pr-sight-word-cards",
+      "k3-pr-sound-boxes",
+      "k3-pr-sentence-builder"
+    ]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Listen to the word. Tap it. Tap the word: play.",
+        "word": "play",
+        "options": [
+          {
+            "text": "play"
+          },
+          {
+            "text": "look"
+          },
+          {
+            "text": "like"
+          },
+          {
+            "text": "said"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Look at the first letter of each word. play starts with p. Which words start with p?",
+          "Now look at the last letter. play ends with y. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: little.",
+        "word": "little",
+        "options": [
+          {
+            "text": "like"
+          },
+          {
+            "text": "here"
+          },
+          {
+            "text": "little"
+          },
+          {
+            "text": "have"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Look at the first letter of each word. little starts with l. Which words start with l?",
+          "Now check every letter, one at a time: l, i, t, t, l, e. Which word has all of them?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Listen to the word. Tap it. Tap the word: she.",
+        "word": "she",
+        "options": [
+          {
+            "text": "she"
+          },
+          {
+            "text": "see"
+          },
+          {
+            "text": "he"
+          },
+          {
+            "text": "the"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Look at the first letter of each word. she starts with s. Which words start with s?",
+          "Now check every letter, one at a time: s, h, e. Which word has all of them?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: they.",
+        "word": "they",
+        "options": [
+          {
+            "text": "they"
+          },
+          {
+            "text": "the"
+          },
+          {
+            "text": "to"
+          },
+          {
+            "text": "here"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Look at the first letter of each word. they starts with t. Which words start with t?",
+          "Now look at the last letter. they ends with y. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: are.",
+        "word": "are",
+        "options": [
+          {
+            "text": "are"
+          },
+          {
+            "text": "and"
+          },
+          {
+            "text": "a"
+          },
+          {
+            "text": "ate"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Look at the first letter of each word. are starts with a. Which words start with a?",
+          "Now check every letter, one at a time: a, r, e. Which word has all of them?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: what.",
+        "word": "what",
+        "options": [
+          {
+            "text": "what"
+          },
+          {
+            "text": "was"
+          },
+          {
+            "text": "we"
+          },
+          {
+            "text": "have"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Look at the first letter of each word. what starts with w. Which words start with w?",
+          "Now look at the last letter. what ends with t. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the words in order to make a sentence.",
+        "items": [
+          {
+            "text": "They"
+          },
+          {
+            "text": "are"
+          },
+          {
+            "text": "here."
+          }
+        ],
+        "hints": [
+          "Which word starts with a capital letter? That one goes first.",
+          "Which word has the end mark? That one goes last. Read it to check."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the words in order to make a sentence.",
+        "items": [
+          {
+            "text": "What"
+          },
+          {
+            "text": "is"
+          },
+          {
+            "text": "it?"
+          }
+        ],
+        "hints": [
+          "Which word starts with a capital letter? That one goes first.",
+          "Which word has the end mark? That one goes last. Read it to check."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the words in order to make a sentence.",
+        "items": [
+          {
+            "text": "She"
+          },
+          {
+            "text": "can"
+          },
+          {
+            "text": "hop."
+          }
+        ],
+        "hints": [
+          "Which word starts with a capital letter? That one goes first.",
+          "Which word has the end mark? That one goes last. Read it to check."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Read the word. Match it to the picture.",
+        "bins": [
+          {
+            "picture": "girl"
+          },
+          {
+            "picture": "boy"
+          },
+          {
+            "picture": "family"
+          }
+        ],
+        "items": [
+          {
+            "text": "she",
+            "bin": 0
+          },
+          {
+            "text": "he",
+            "bin": 1
+          },
+          {
+            "text": "they",
+            "bin": 2
+          }
+        ],
+        "hints": [
+          "Read the word. Is it about a girl, a boy or a group?",
+          "She is a girl, he is a boy and they means more than one. Which picture fits?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Quick check: listen. Tap the word I say. Tap the word: they.",
+        "word": "they",
+        "options": [
+          {
+            "text": "they"
+          },
+          {
+            "text": "she"
+          },
+          {
+            "text": "the"
+          },
+          {
+            "text": "look"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Look at the first letter of each word. they starts with t. Which words start with t?",
+          "Now look at the last letter. they ends with y. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: she.",
+        "word": "she",
+        "options": [
+          {
+            "text": "she"
+          },
+          {
+            "text": "said"
+          },
+          {
+            "text": "see"
+          },
+          {
+            "text": "is"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Look at the first letter of each word. she starts with s. Which words start with s?",
+          "Now check every letter, one at a time: s, h, e. Which word has all of them?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Flashlight Words: Tape the four new cards and six review cards on walls around a dim room. Turn off the lights. Your child shines the flashlight on a word and reads it. If they read it right, they take it down. Keep going until every card is collected."
+      }
+    ]
+  }
+}

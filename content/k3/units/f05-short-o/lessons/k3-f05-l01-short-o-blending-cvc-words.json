@@ -1,0 +1,306 @@
+{
+  "id": "k3-f05-l01",
+  "order": 1,
+  "title": "Short o: blending CVC words",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 13,
+  "standards": ["RF.K.3.b", "RF.K.2.d"],
+  "objective": "Your child links the letter o to its short sound /o/ (as in octopus), hears /o/ in the middle of spoken words, and blends three sounds into short o words such as mop, dog, pot and hot.",
+  "objectiveChild": "I can say the /o/ sound and blend it into words like dog and mop.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Letter tiles (o, a, i, d, g, m, p, t, h, l, c, n)",
+    "Picture cards: dog, log, mop, top, pot, cot, pig, cat",
+    "Alphabet and sound chart",
+    "A small mirror",
+    "A toy car for 'driving' over letters",
+    "A paper cup",
+    "An empty cooking pot",
+    "12 index cards and a marker",
+    "Paper and a pencil for keeping score",
+    "A basket for each player"
+  ],
+  "manipulatives": ["k3-pr-letter-tiles", "k3-pr-picture-cards", "k3-pr-alphabet-chart"],
+  "vocabulary": [
+    {
+      "word": "short o",
+      "meaning": "The sound o makes in dog and mop: /o/, like when the doctor says 'open wide, say ahh'."
+    },
+    {
+      "word": "vowel",
+      "meaning": "A special letter that gives every word its voice. a, i and o are vowels."
+    },
+    {"word": "blend", "meaning": "Push the sounds together so they make a word."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f05-l01-c1",
+      "prompt": "Show the o tile. 'What sound does this letter make?'",
+      "lookFor": "/o/ (short, as in octopus)",
+      "ifNotYet": "One more day of driving the car over stretchy-start short o words, then recheck.",
+      "standards": ["RF.K.3.b", "RF.K.2.d"],
+      "milestone": "4 of 4, or 3 of 4 with a quick self-correction, on two different days."
+    },
+    {
+      "id": "k3-f05-l01-c2",
+      "prompt": "Say: 'What's the middle sound in pot?'",
+      "lookFor": "/o/",
+      "ifNotYet": "One more day of driving the car over stretchy-start short o words, then recheck.",
+      "standards": ["RF.K.3.b", "RF.K.2.d"],
+      "milestone": "4 of 4, or 3 of 4 with a quick self-correction, on two different days."
+    },
+    {
+      "id": "k3-f05-l01-c3",
+      "prompt": "Show 'mop'. 'Read it.'",
+      "lookFor": "mop",
+      "ifNotYet": "One more day of driving the car over stretchy-start short o words, then recheck.",
+      "standards": ["RF.K.3.b", "RF.K.2.d"],
+      "milestone": "4 of 4, or 3 of 4 with a quick self-correction, on two different days."
+    },
+    {
+      "id": "k3-f05-l01-c4",
+      "prompt": "Show 'log'. 'Read it.'",
+      "lookFor": "log",
+      "ifNotYet": "One more day of driving the car over stretchy-start short o words, then recheck.",
+      "standards": ["RF.K.3.b", "RF.K.2.d"],
+      "milestone": "4 of 4, or 3 of 4 with a quick self-correction, on two different days."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f05-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Short o Detective",
+        "instructions_parent": "Read each direction to your child. For the word boxes, say the picture's name slowly and they write one letter in each box. For the matching and the sentence, they read by themselves. Help only by pointing to a letter and asking 'What sound?'",
+        "items": [
+          {
+            "type": "trace-write",
+            "glyphs": ["o", "o", "o", "o"],
+            "prompt": "Trace o: start at the top, go around like a ball. Say /o/ each time."
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the pictures with /o/ in the middle.",
+            "pictures": ["dog", "pig", "mop", "cat", "pot", "lid"]
+          },
+          {"type": "word-boxes", "picture": "dog", "boxes": 3},
+          {"type": "word-boxes", "picture": "mop", "boxes": 3},
+          {
+            "type": "match-lines",
+            "prompt": "Read the word. Draw a line to its picture.",
+            "left": ["log", "top", "cot"],
+            "right": ["pic:cot", "pic:log", "pic:top"]
+          },
+          {"type": "read-sentence", "sentence": "The dog is hot.", "prompt": "Read it. Draw it."}
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-letter-tiles", "k3-pr-picture-cards", "k3-pr-alphabet-chart"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Look at the middle letter. Read the word and tap its picture.",
+        "word": "pin",
+        "options": [{"picture": "pan"}, {"picture": "pin"}, {"picture": "pig"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Look at the middle letter. Read the word and tap its picture.",
+        "word": "pan",
+        "options": [{"picture": "pin"}, {"picture": "pot"}, {"picture": "pan"}],
+        "answer": 2,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen for the /o/ sound in the middle. Which one has /o/? /o/ Which one has /o/ in the middle?",
+        "options": [{"picture": "dog"}, {"picture": "pig"}, {"picture": "cat"}],
+        "answer": 0,
+        "phoneme": "o",
+        "hints": [
+          "Say each picture name like a stretchy snake. What sound is in the middle?",
+          "Which picture has the same middle sound as the one you heard?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/o/ Which one has /o/ in the middle?",
+        "options": [{"picture": "map"}, {"picture": "mop"}, {"picture": "pin"}],
+        "answer": 1,
+        "phoneme": "o",
+        "hints": [
+          "Say each picture name like a stretchy snake. What sound is in the middle?",
+          "Which picture has the same middle sound as the one you heard?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/o/ Which one has /o/ in the middle?",
+        "options": [{"picture": "lid"}, {"picture": "fan"}, {"picture": "pot"}],
+        "answer": 2,
+        "phoneme": "o",
+        "hints": [
+          "Say each picture name like a stretchy snake. What sound is in the middle?",
+          "Which picture has the same middle sound as the one you heard?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/o/ Which one has /o/ in the middle?",
+        "options": [{"picture": "log"}, {"picture": "bat"}, {"picture": "wig"}],
+        "answer": 0,
+        "phoneme": "o",
+        "hints": [
+          "Say each picture name like a stretchy snake. What sound is in the middle?",
+          "Which picture has the same middle sound as the one you heard?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the sounds. Push them together. Tap the picture.",
+        "parts": ["m", "o", "p"],
+        "options": [{"picture": "map"}, {"picture": "mop"}, {"picture": "mug"}],
+        "answer": 1,
+        "hints": [
+          "Listen again. What sound do you hear first? Which pictures start that way?",
+          "Now say the sounds faster and faster, with no stops. Which word do they make?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the sounds. Push them together. Tap the picture.",
+        "parts": ["d", "o", "g"],
+        "options": [{"picture": "dig"}, {"picture": "duck"}, {"picture": "dog"}],
+        "answer": 2,
+        "hints": [
+          "Listen again. What sound do you hear first? Which pictures start that way?",
+          "Now say the sounds faster and faster, with no stops. Which word do they make?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the sounds. Push them together. Tap the picture.",
+        "parts": ["t", "o", "p"],
+        "options": [{"picture": "top"}, {"picture": "tub"}, {"picture": "pot"}],
+        "answer": 0,
+        "hints": [
+          "Listen again. What sound do you hear first? Which pictures start that way?",
+          "Now say the sounds faster and faster, with no stops. Which word do they make?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the sounds. Push them together. Tap the picture.",
+        "parts": ["c", "o", "t"],
+        "options": [{"picture": "cat"}, {"picture": "cot"}, {"picture": "cup"}],
+        "answer": 1,
+        "hints": [
+          "Listen again. What sound do you hear first? Which pictures start that way?",
+          "Now say the sounds faster and faster, with no stops. Which word do they make?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Say the word slowly. Drag a letter for each sound. Make the word mop.",
+        "word": "mop",
+        "letters": ["m", "o", "p", "a"],
+        "hints": [
+          "Say mop slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of mop? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word pot.",
+        "word": "pot",
+        "letters": ["p", "o", "t", "i"],
+        "hints": [
+          "Say pot slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of pot? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word log.",
+        "word": "log",
+        "letters": ["l", "o", "g", "a", "d"],
+        "hints": [
+          "Say log slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of log? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word sound by sound. Then tap its picture.",
+        "word": "log",
+        "options": [{"picture": "leg"}, {"picture": "log"}, {"picture": "lid"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word sound by sound. Then tap its picture.",
+        "word": "pot",
+        "options": [{"picture": "pot"}, {"picture": "pan"}, {"picture": "pin"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word sound by sound. Then tap its picture.",
+        "word": "hot",
+        "options": [{"picture": "hat"}, {"picture": "hut"}, {"picture": "hot"}],
+        "answer": 2,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Quick check: read the word sound by sound. Tap its picture.",
+        "word": "hop",
+        "options": [{"picture": "hop"}, {"picture": "hat"}, {"picture": "hug"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Quick check: read the word sound by sound. Tap its picture.",
+        "word": "dog",
+        "options": [{"picture": "dig"}, {"picture": "dog"}, {"picture": "cat"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Hop on the Word: Lay the cards on the floor like stepping stones. Call a word in sounds (/h/ /o/ /p/). Your child blends it, finds the card, and hops onto it. On a short o word they hop twice."
+      }
+    ]
+  }
+}

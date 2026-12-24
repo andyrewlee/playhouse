@@ -1,0 +1,160 @@
+{
+  "id": "g4-m04-l06",
+  "order": 6,
+  "title": "Word problems with big numbers",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NBT.B.4", "MP4"],
+  "objective": "Your child solves one- and two-step word problems with numbers up to 1,000,000 by adding and subtracting with the standard algorithm. They draw a bar model, decide whether each step adds or subtracts from what is happening in the story, write an equation with a letter for the unknown, and check that the answer makes sense in the story.",
+  "objectiveChild": "I can solve word problems with big numbers by drawing a model, adding or subtracting, and checking my answer.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Strips of paper",
+    "Scissors",
+    "Sticky notes",
+    "Grid paper",
+    "A pencil",
+    "Colored pencils",
+    "A sheet of paper",
+    "Index cards",
+    "A paper clip"
+  ],
+  "vocabulary": [
+    {"word": "bar model", "meaning": "A drawing of long boxes that shows the whole and its parts, or two amounts side by side, in a word problem."},
+    {"word": "unknown", "meaning": "The number the problem asks you to find. You can write a letter for it, such as s."},
+    {"word": "compare", "meaning": "Find how many more or how many fewer one amount is than another."}
+  ],
+  "prerequisites": ["g4-m04-l05"],
+  "checks": [
+    {
+      "id": "g4-m04-l06-c1",
+      "prompt": "Say: 'Two towns have 48,307 people and 39,568 people. How many people live in both towns? How many more people live in the bigger town?' Ask your child to draw a bar model.",
+      "lookFor": "87,875 people in both towns (48,307 + 39,568) and 8,739 more in the bigger town (48,307 - 39,568), with a bar model that shows the two towns and the total or the difference, and an answer sentence for each.",
+      "ifNotYet": "Draw two bars, one for each town, side by side. Ask 'Where is the total? Where is the difference?' and mark each with a bracket. Solve one 'both' and one 'how many more' story a day for a week, then try again.",
+      "standards": ["4.NBT.B.4", "MP4"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g4-m04-l06-c2",
+      "prompt": "Say: 'A store had 20,000 stickers. It sold 7,485 in May and 6,890 in June. How many stickers are left? Write an equation with a letter for the stickers left.'",
+      "lookFor": "5,625 stickers, with an equation such as 20,000 - 7,485 - 6,890 = s or 7,485 + 6,890 = 14,375 and 20,000 - 14,375 = s, and both steps solved in columns.",
+      "ifNotYet": "Cover the question with a sticky note and ask only 'How many stickers were sold in the two months?' Then uncover it and ask the real question. Practice one two-step story a day for a week, saying the hidden question first.",
+      "standards": ["4.NBT.B.4", "MP4"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m04-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Word problems with big numbers",
+        "instructions_parent": "Read each story aloud. In the work space your child draws a bar model, writes an equation with a letter and solves it in columns, then writes an answer sentence on the line.",
+        "items": [
+          {"type": "problem", "text": "A school collected 12,486 cans in the fall and 9,758 cans in the spring. How many cans did it collect in all?", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "problem", "text": "To win a video game, you need 250,000 points. Esperanza has 186,375 points. How many more points does Esperanza need?", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "problem", "text": "A factory made 345,280 bottles on Monday and 298,615 bottles on Tuesday. How many more bottles did it make on Monday?", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "problem", "text": "A bakery sold 48,960 muffins and 37,485 bagels this year. How many muffins and bagels did it sell in all?", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "problem", "text": "A fundraiser's goal is 100,000 dollars. It raised 46,825 dollars in the first week and 38,490 dollars in the second week. How much more does it need?", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "problem", "text": "A farm had 15,640 chickens. It sold 2,875 chickens, and then 4,300 chicks hatched. How many chickens does the farm have now?", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "problem", "text": "Library A has 125,600 books. Library B has 87,945 fewer books than Library A. How many books do the two libraries have together?", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "problem", "text": "A car's odometer read 47,986 miles before a trip and 52,104 miles after it. Write an equation with a letter for the miles driven and solve it.", "answer": "lines", "lines": 1, "work": 0.9}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {
+        "type": "show",
+        "say": "In a word problem, first decide what is happening. Are parts joining into a whole, is a part being taken away, or are two amounts being compared? Then add or subtract.",
+        "show": [{"text": "join: add"}, {"text": "take away: subtract"}, {"text": "compare: subtract"}]
+      },
+      {
+        "type": "choose",
+        "say": "A zoo had 186,452 visitors last year and 213,089 visitors this year. Which question needs subtraction?",
+        "options": [{"text": "How many more visitors came this year?"}, {"text": "How many visitors came in both years?"}],
+        "answer": 0,
+        "hints": [
+          "Which question puts the two years together into one total?",
+          "The other question compares the two years. What operation finds how many more?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "How many visitors came to the zoo in both years together? Add last year's visitors and this year's visitors.",
+        "a": 186452,
+        "b": 213089,
+        "op": "+",
+        "options": [399541, 399441, 26637],
+        "answer": 399541,
+        "hints": [
+          "Add in columns from the ones: 2 and 9. What do you carry?",
+          "The tens make 5, 8 and a carried 1. That regroups too. Then the other places need no carry."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "How many more visitors came this year than last year? Subtract last year's visitors from this year's visitors.",
+        "a": 213089,
+        "b": 186452,
+        "op": "-",
+        "options": [26637, 399541, 33437],
+        "answer": 26637,
+        "hints": [
+          "Compare means subtract the smaller number from the bigger one. Which places need to regroup?",
+          "Estimate: about 213,000 take away about 186,000. Is the answer near 27,000 or near 400,000?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A town has 74,350 people. Then 8,975 people move away and 12,640 people move in. How many people live there now?",
+        "options": [{"text": "95,965"}, {"text": "52,735"}, {"text": "78,015"}],
+        "answer": 2,
+        "hints": [
+          "People moving away make the number smaller. People moving in make it bigger. Which step comes first?",
+          "74,350 - 8,975 is 65,375. Now what do you do with the people who move in?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A reading club wants to read 1,000,000 pages. So far it has read 627,483 pages. How many more pages does it need to read?",
+        "options": [{"text": "472,517"}, {"text": "372,517"}, {"text": "1,627,483"}],
+        "answer": 1,
+        "hints": [
+          "The goal is the whole. The pages read are one part. Do you add or subtract to find the missing part?",
+          "Try the shortcut: 999,999 take away 627,483, then add 1."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A stadium has 65,000 seats. 48,726 tickets are sold. Which equation finds s, the number of empty seats?",
+        "options": [{"text": "65,000 - 48,726 = s"}, {"text": "65,000 + 48,726 = s"}, {"text": "48,726 - 65,000 = s"}],
+        "answer": 0,
+        "hints": [
+          "Draw a bar for all the seats. The sold seats are one part. Where are the empty seats?",
+          "The empty seats are the missing part. Do you start with all the seats or the sold seats?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Now find the empty seats. Subtract the tickets sold from all the seats.",
+        "a": 65000,
+        "b": 48726,
+        "op": "-",
+        "options": [16274, 26274, 17374],
+        "answer": 16274,
+        "hints": [
+          "The top number has zeros in the ones, tens and hundreds. Which place can lend first?",
+          "Rename the top number as 64 thousands, 9 hundreds, 9 tens and 10 ones. Then subtract each place."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You turned stories into equations and solved them with big numbers.",
+        "offscreen": "Make up a word problem with two big numbers about something you like, such as points in a game or miles on a trip. Give it to your grown-up to solve, and check their answer two ways."
+      }
+    ]
+  }
+}

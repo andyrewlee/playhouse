@@ -1,0 +1,176 @@
+{
+  "id": "g3-m05-l05",
+  "order": 5,
+  "title": "Choose a smart strategy and check",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.NBT.A.2", "MP7"],
+  "objective": "Your child looks at the numbers before choosing how to add or subtract. They move to a friendly number (498 + 267 = 500 + 265), count up to subtract close numbers (803 - 397), shift both numbers to keep the same difference (602 - 198 = 604 - 200), find a missing part, and add in any order. They use the link between adding and subtracting to check every answer.",
+  "objectiveChild": "I can pick a smart way to add or subtract, and check my answer with the opposite operation.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The coins or paper slips from lesson 3",
+    "Masking tape",
+    "Index cards",
+    "A timer",
+    "Crayons",
+    "Sticky notes",
+    "A pencil and paper"
+  ],
+  "vocabulary": [
+    {"word": "friendly number", "meaning": "A number that is easy to work with, like 500 or 700."},
+    {"word": "strategy", "meaning": "A plan or a way to solve a problem."},
+    {
+      "word": "inverse",
+      "meaning": "The opposite operation that undoes another. Adding and subtracting undo each other."
+    }
+  ],
+  "prerequisites": ["g3-m05-l04"],
+  "checks": [
+    {
+      "id": "g3-m05-l05-c1",
+      "prompt": "Say: 'Find 699 + 245 in your head. Tell me how you did it.'",
+      "lookFor": "944, for example by moving 1 over: 700 + 244. Your child explains that giving 1 to 699 and taking 1 from 245 keeps the total the same.",
+      "ifNotYet": "Use two piles of pieces. Move 1 one from one pile to the other and count both piles before and after. Do one friendly-number sum a day for a week.",
+      "standards": ["3.NBT.A.2"],
+      "milestone": "All checks right on one day, with a strategy named for each."
+    },
+    {
+      "id": "g3-m05-l05-c2",
+      "prompt": "Say: 'Find 504 - 296. Show me two different ways.'",
+      "lookFor": "208 both ways, for example counting up from 296 (4 to 300, 200 to 500, 4 to 504) and the column method, or 508 - 300 after adding 4 to both numbers.",
+      "ifNotYet": "Draw an open number line from 296 to 504 and jump to friendly numbers, writing each jump. Practice one close subtraction a day for a week.",
+      "standards": ["3.NBT.A.2"],
+      "milestone": "All checks right on one day, with a strategy named for each."
+    },
+    {
+      "id": "g3-m05-l05-c3",
+      "prompt": "Say: 'You know 386 + 214 = 600. What is 600 - 214? What is 600 - 386? How do you know without working them out?'",
+      "lookFor": "386 and 214. The two parts make 600, so taking one part away from 600 leaves the other part.",
+      "ifNotYet": "Build a fact family with pieces: 600 split into 386 and 214. Write the four facts. Do a new family each day for a week.",
+      "standards": ["3.NBT.A.2"],
+      "milestone": "All checks right on one day, with a strategy named for each."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m05-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Choose a smart strategy and check",
+        "instructions_parent": "Your child solves each one and tells you the strategy they used (like \"slide\", \"hop up\" or \"shift both\"). They check at least three answers with the opposite operation, in the margin or out loud.",
+        "items": [
+          {"type": "equation", "expression": "399 + 248 = ___", "text": "Ayesha's family drove 399 miles on Friday and 248 miles on Saturday. How far did they drive?"},
+          {"type": "equation", "expression": "198 + 527 = ___"},
+          {"type": "equation", "expression": "401 − 398 = ___"},
+          {"type": "equation", "expression": "700 − 496 = ___", "text": "A jar holds 700 beads. Oskar uses 496 of them for bracelets. How many are left?"},
+          {"type": "equation", "expression": "803 − 199 = ___"},
+          {"type": "equation", "expression": "275 + ___ = 500", "text": "A video game level needs 500 points. Hiroshi has 275. How many more points does Hiroshi need?"},
+          {"type": "equation", "expression": "125 + 368 + 75 = ___", "text": "A bake sale sold 125 cookies, 368 cupcakes and 75 brownies. How many treats were sold?"},
+          {"type": "equation", "expression": "612 − 389 = ___", "text": "Check it by adding."},
+          {"type": "equation", "expression": "650 − 348 = ___"},
+          {"type": "problem", "text": "Ingrid says 498 + 236 = 500 + 238 = 738. Is Ingrid right? Fix it.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Look at the numbers first. When a number is close to a friendly number, move to it.",
+        "show": [{"text": "498 + 267"}, {"text": "500 + 265"}]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the same as 498 + 267?",
+        "options": [{"text": "500 + 267"}, {"text": "500 + 265"}, {"text": "490 + 267"}],
+        "answer": 1,
+        "hints": [
+          "498 needs 2 more to be a friendly number. Where can the 2 come from?",
+          "If 498 gets 2 more, then 267 must give up 2. What is 267 take away 2?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 498 plus 267?",
+        "a": 498,
+        "b": 267,
+        "op": "+",
+        "options": [755, 765, 775],
+        "answer": 765,
+        "hints": [
+          "Move 2 from 267 over to 498. What two numbers do you have now?",
+          "Adding a number to 500 is quick. Add the hundreds first."
+        ],
+        "praise": "You moved to a friendly number and kept the total the same."
+      },
+      {
+        "type": "equation",
+        "say": "What is 803 take away 397? Try counting up from 397.",
+        "a": 803,
+        "b": 397,
+        "op": "-",
+        "options": [406, 416, 494],
+        "answer": 406,
+        "hints": [
+          "From 397, how far is it to 400?",
+          "From 400 to 800 is how far? Then from 800 to 803? Add the jumps."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which has the same difference as 602 - 198?",
+        "options": [{"text": "600 - 200"}, {"text": "602 - 200"}, {"text": "604 - 200"}],
+        "answer": 2,
+        "hints": [
+          "If you move both numbers up by the same amount, the distance between them stays the same.",
+          "198 needs 2 more to make a friendly number. Give 602 the same 2."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "358 plus what makes 600?",
+        "a": 358,
+        "b": 242,
+        "op": "+",
+        "unknown": "b",
+        "options": [242, 252, 342],
+        "answer": 242,
+        "hints": [
+          "Count up from 358. How far to 360? Then to 400?",
+          "From 400 to 600 is 2 hundreds. Add all your jumps."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 702 take away 695? Look at the numbers first.",
+        "a": 702,
+        "b": 695,
+        "op": "-",
+        "options": [7, 13, 107],
+        "answer": 7,
+        "hints": [
+          "Are 695 and 702 close together or far apart?",
+          "Count up: from 695 to 700, then from 700 to 702."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Max says 625 - 387 = 238. Is Max right? Check by adding.",
+        "options": [{"text": "Yes, 238 + 387 = 625"}, {"text": "No, 238 + 387 = 615"}],
+        "answer": 0,
+        "hints": [
+          "Add the part that is left and the part that was taken away. Start with the ones: 8 and 7.",
+          "Then the tens: 3 and 8 and the new ten. Then the hundreds. Do you get back to the whole?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You looked at the numbers, chose a smart way and checked your work.",
+        "offscreen": "Ask your grown-up for a sum with a number like 299 or 498 in it, and show them your friendly-number trick."
+      }
+    ]
+  }
+}

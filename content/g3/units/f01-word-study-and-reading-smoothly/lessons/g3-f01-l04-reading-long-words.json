@@ -1,0 +1,129 @@
+{
+  "id": "g3-f01-l04",
+  "order": 4,
+  "title": "Reading long words part by part",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.3.3.c", "RF.3.3.b"],
+  "objective": "Your child decodes words of three, four and five syllables with a four-step plan: peel off any prefix and suffix (including the Latin endings from lesson 3), split what is left between its vowels, read each part, then put the word together and check that it is a real word. When the word doesn't sound right, your child flexes: tries the other vowel sound, or the lazy uh sound that many unstressed syllables make (an-i-mal, ba-nan-a).",
+  "objectiveChild": "I can break a long word into parts, read each part, and check that it makes a real word.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Paper strips for long word cards, about 18",
+    "Child-safe scissors",
+    "A crayon",
+    "A timer",
+    "Four envelopes or small bowls",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "syllable", "meaning": "A part of a word with one vowel sound. Fantastic has three: fan, tas, tic."},
+    {"word": "multisyllable word", "meaning": "A word with more than one syllable, like remember or celebration."},
+    {"word": "flex", "meaning": "To try a vowel another way, such as short instead of long, or uh, until the word sounds like a real word."}
+  ],
+  "prerequisites": ["g3-f01-l03", "g2-f01-l06"],
+  "checks": [
+    {
+      "id": "g3-f01-l04-c1",
+      "prompt": "Write in a column: fantastic, September, hospital, computer, invitation. 'Read these words to me.'",
+      "lookFor": "All five read correctly: fan-tas-tic, Sep-tem-ber, hos-pi-tal, com-pu-ter, in-vi-ta-tion. Your child may whisper the parts first, then say the whole word.",
+      "ifNotYet": "Have your child draw the split lines before reading, then read one part at a time with a finger under each. Practice four long words a day for about a week, starting with three syllables.",
+      "standards": ["RF.3.3.c"],
+      "milestone": "Secure: 5 of 5, or 4 of 5 with a quick self-correction."
+    },
+    {
+      "id": "g3-f01-l04-c2",
+      "prompt": "Write: uncomfortable, disappointment, celebration. 'Show me how you break each word into parts. Then read it.'",
+      "lookFor": "Your child peels off the prefix and suffix first (un and able, dis and ment, tion), splits the middle, and reads all three words correctly.",
+      "ifNotYet": "Highlight prefixes in one color and suffixes in another before reading. Your child reads the middle first, then adds the front and back. Do two words a day.",
+      "standards": ["RF.3.3.c", "RF.3.3.b"],
+      "milestone": "Secure: all three broken into parts and read without a hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-f01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Reading long words part by part",
+        "instructions_parent": "Read any sentence aloud. Your child draws lines between the syllables of each word (in a sentence, the bold word), reads it aloud and writes how many syllables it has in the box. Start at the top; the words get longer. Small differences in where a line goes are fine if every part has one vowel sound.",
+        "items": [
+          {"type": "problem", "text": "contest", "answer": "box", "big": true},
+          {"type": "problem", "text": "different", "answer": "box", "big": true},
+          {"type": "problem", "text": "The weather report warned that a **tornado** might form.", "answer": "box"},
+          {"type": "problem", "text": "vacation", "answer": "box", "big": true},
+          {"type": "problem", "text": "Farah's aunt drives an **electric** car.", "answer": "box"},
+          {"type": "problem", "text": "Kwame grabbed his **umbrella** before the walk to school.", "answer": "box"},
+          {"type": "problem", "text": "remarkable", "answer": "box", "big": true},
+          {"type": "problem", "text": "unfortunate", "answer": "box", "big": true},
+          {"type": "problem", "text": "There was a **misunderstanding** about who would bring the cake to Soo-ah's party.", "answer": "box"},
+          {"type": "problem", "text": "responsibility", "answer": "box", "big": true}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To read a long word, break it into parts. Read each part, then put them together. Fan, tas, tic. Fantastic.", "show": [{"text": "fan"}, {"text": "tas"}, {"text": "tic"}]},
+      {
+        "type": "choose",
+        "say": "Where does fantastic split into syllables?",
+        "options": [{"text": "fa | nta | stic"}, {"text": "fan | tas | tic"}, {"text": "fant | ast | ic"}],
+        "answer": 1,
+        "hints": ["Find the vowels first. Each syllable needs one vowel sound.", "When two consonants sit between two vowels, split between them, as in nap and kin."]
+      },
+      {
+        "type": "order",
+        "say": "Put the syllables of remember in order.",
+        "items": [{"text": "re"}, {"text": "mem"}, {"text": "ber"}],
+        "hints": ["Re is a prefix. Where do prefixes go?", "Say remember slowly. Which part comes right after re?"]
+      },
+      {
+        "type": "choose",
+        "say": "Read uncomfortable. Which part is the base word?",
+        "options": [{"text": "un"}, {"text": "comfort"}, {"text": "able"}],
+        "answer": 1,
+        "hints": ["Peel off the prefix at the start and the suffix at the end. What is left?", "Un means not, and able means can be. The part in the middle is the word they are added to."]
+      },
+      {
+        "type": "choose",
+        "say": "Which split helps you read hospital?",
+        "options": [{"text": "hos | pi | tal"}, {"text": "ho | spit | al"}],
+        "answer": 0,
+        "hints": ["Look between the o and the i. How many consonants are there?", "Two consonants between vowels usually split down the middle, one in each part."]
+      },
+      {
+        "type": "choose",
+        "say": "A reader read animal as ay, ni, mal. That isn't a word. What should the reader try next?",
+        "options": [{"text": "a short a: an, i, mal"}, {"text": "a long i: an, eye, mal"}, {"text": "skip the word"}],
+        "answer": 0,
+        "hints": ["The first vowel was read long, and it didn't make a word. What is the other sound the a can make?", "Flex the first vowel. Try it short, like in ant."]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word one part at a time. Then find its picture.",
+        "word": "caterpillar",
+        "options": [{"picture": "butterfly"}, {"picture": "caterpillar"}],
+        "answer": 1,
+        "hints": ["Split it into parts: cat, er, pil, lar. Read each part.", "Now say the parts faster, all together."]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word one part at a time. Then find its picture.",
+        "word": "alligator",
+        "options": [{"picture": "alligator"}, {"picture": "iguana"}],
+        "answer": 0,
+        "hints": ["Split it into parts: al, li, ga, tor. Read each part.", "The first part has a short a, like in pal. Now blend the parts."]
+      },
+      {
+        "type": "build-word",
+        "say": "Spell fantastic. Spell it one syllable at a time.",
+        "word": "fantastic",
+        "letters": ["f", "a", "n", "t", "a", "s", "t", "i", "c", "k"],
+        "hints": ["The first syllable is fan. The second is tas.", "The last syllable is tic. At the end of a long word, the /k/ sound is often spelled with just c."]
+      },
+      {"type": "done", "say": "You can break long words into parts and read them! Now let's play away from the screen.", "offscreen": "Long word hunt: open a book and find the longest word on one page. Break it into parts with a grown-up, read it, and count its syllables."}
+    ]
+  }
+}

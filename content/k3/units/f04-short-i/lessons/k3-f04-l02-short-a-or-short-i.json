@@ -1,0 +1,283 @@
+{
+  "id": "k3-f04-l02",
+  "order": 2,
+  "title": "Short a or short i?",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 10,
+  "standards": ["RF.K.3.d", "RF.K.3.b"],
+  "objective": "Your child reads pairs of words that differ only in the vowel (pan/pin, bat/bit, sat/sit, fan/fin) and explains which letter is different and what sound it makes. They sort spoken and written words by their middle sound, /a/ or /i/.",
+  "objectiveChild": "I can tell pan from pin by looking at the middle letter.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Letter tiles (a, i, p, n, b, t, s, f, h, m, d, g)",
+    "A paper bag",
+    "A small pan or a toy pan",
+    "A closed safety pin",
+    "An index card for Nat's note",
+    "Word cards: pan, pin, bat, bit, sat, sit, fan, fin, tap, tip, ham, him, dig, bag",
+    "Two bowls labeled a and i",
+    "Paper and a pencil"
+  ],
+  "manipulatives": [
+    "k3-pr-letter-tiles",
+    "k3-pr-word-cards",
+    "k3-pr-sorting-mats",
+    "k3-pr-picture-cards"
+  ],
+  "vocabulary": [
+    {"word": "middle", "meaning": "The part in between the start and the end."},
+    {"word": "different", "meaning": "Not the same."},
+    {
+      "word": "word chain",
+      "meaning": "Words that change one letter at a time, like links on a chain."
+    }
+  ],
+  "checks": [
+    {
+      "id": "k3-f04-l02-c1",
+      "prompt": "Show 'pan' and 'pin'. 'Read both. Which letter is different?'",
+      "lookFor": "pan, pin; the a and the i",
+      "ifNotYet": "Repeat the chin/nose game and twin cards with pictures for another day, then try again.",
+      "standards": ["RF.K.3.d", "RF.K.3.b"],
+      "milestone": "4 of 4, or 3 of 4 with self-correction."
+    },
+    {
+      "id": "k3-f04-l02-c2",
+      "prompt": "Show 'sit'. 'Read it.'",
+      "lookFor": "sit",
+      "ifNotYet": "Repeat the chin/nose game and twin cards with pictures for another day, then try again.",
+      "standards": ["RF.K.3.d", "RF.K.3.b"],
+      "milestone": "4 of 4, or 3 of 4 with self-correction."
+    },
+    {
+      "id": "k3-f04-l02-c3",
+      "prompt": "Show 'tap'. 'Read it.'",
+      "lookFor": "tap",
+      "ifNotYet": "Repeat the chin/nose game and twin cards with pictures for another day, then try again.",
+      "standards": ["RF.K.3.d", "RF.K.3.b"],
+      "milestone": "4 of 4, or 3 of 4 with self-correction."
+    },
+    {
+      "id": "k3-f04-l02-c4",
+      "prompt": "Say 'big'. 'What's the middle sound? Which letter?'",
+      "lookFor": "/i/, the letter i",
+      "ifNotYet": "Repeat the chin/nose game and twin cards with pictures for another day, then try again.",
+      "standards": ["RF.K.3.d", "RF.K.3.b"],
+      "milestone": "4 of 4, or 3 of 4 with self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f04-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "a or i?",
+        "instructions_parent": "Read the directions to your child. For each picture, they say the word slowly and write the missing middle letter in the middle box (you can write the first and last letters lightly for them to trace). Then they read the twin words and draw lines.",
+        "items": [
+          {"type": "word-boxes", "picture": "pan", "boxes": 3},
+          {"type": "word-boxes", "picture": "pin", "boxes": 3},
+          {"type": "word-boxes", "picture": "fin", "boxes": 3},
+          {
+            "type": "match-lines",
+            "prompt": "Read each word. Draw a line to its picture.",
+            "left": ["fan", "fin", "bat", "pig"],
+            "right": ["pic:pig", "pic:fan", "pic:bat", "pic:fin"]
+          },
+          {
+            "type": "cut-sort",
+            "prompt": "Cut out the words. Read each one. Glue it under a or i.",
+            "categories": ["a", "i"],
+            "cards": [
+              {"text": "sat"},
+              {"text": "sit"},
+              {"text": "tap"},
+              {"text": "tip"},
+              {"text": "ham"},
+              {"text": "him"}
+            ]
+          }
+        ]
+      }
+    ],
+    "manipulatives": [
+      "k3-pr-letter-tiles",
+      "k3-pr-word-cards",
+      "k3-pr-sorting-mats",
+      "k3-pr-picture-cards"
+    ]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Read the word sound by sound. Then tap its picture.",
+        "word": "pin",
+        "options": [{"picture": "pan"}, {"picture": "pin"}, {"picture": "pen"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word sound by sound. Then tap its picture.",
+        "word": "wig",
+        "options": [{"picture": "wig"}, {"picture": "web"}, {"picture": "bag"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to the word. Tap the picture that matches. pin Which one is pin?",
+        "options": [{"picture": "pan"}, {"picture": "pin"}],
+        "answer": 1,
+        "hints": [
+          "Listen to the word again. What vowel sound is in the middle?",
+          "Say each picture name. Which one has that middle sound?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "bat Which one is bat?",
+        "options": [{"picture": "bat"}, {"picture": "bib"}],
+        "answer": 0,
+        "hints": [
+          "Listen to the word again. What vowel sound is in the middle?",
+          "Say each picture name. Which one has that middle sound?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "fin Which one is fin?",
+        "options": [{"picture": "fan"}, {"picture": "fin"}],
+        "answer": 1,
+        "hints": [
+          "Listen to the word again. What vowel sound is in the middle?",
+          "Say each picture name. Which one has that middle sound?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word. Then change the middle letter to make its twin. Make the word fan.",
+        "word": "fan",
+        "letters": ["f", "a", "n", "i"],
+        "hints": [
+          "Say fan slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of fan? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word fin.",
+        "word": "fin",
+        "letters": ["f", "i", "n", "a"],
+        "hints": [
+          "Say fin slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of fin? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word sit.",
+        "word": "sit",
+        "letters": ["s", "i", "t", "a"],
+        "hints": [
+          "Say sit slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of sit? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word bag.",
+        "word": "bag",
+        "letters": ["b", "a", "g", "i"],
+        "hints": [
+          "Say bag slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of bag? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Look at the middle letter. Read the word and tap its picture.",
+        "word": "fin",
+        "options": [{"picture": "fan"}, {"picture": "fin"}, {"picture": "fish"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Look at the middle letter. Read the word and tap its picture.",
+        "word": "fan",
+        "options": [{"picture": "fin"}, {"picture": "fan"}, {"picture": "fox"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Look at the middle letter. Read the word and tap its picture.",
+        "word": "pin",
+        "options": [{"picture": "pan"}, {"picture": "pin"}, {"picture": "pig"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Read each word. Is the middle sound /a/ or /i/?",
+        "bins": [{"letter": "a"}, {"letter": "i"}],
+        "items": [
+          {"text": "pan", "bin": 0},
+          {"text": "pin", "bin": 1},
+          {"text": "bat", "bin": 0},
+          {"text": "bit", "bin": 1},
+          {"text": "sit", "bin": 1},
+          {"text": "sat", "bin": 0}
+        ],
+        "hints": [
+          "Find the vowel in the word. Which letter is it?",
+          "Say the word. Does its middle sound match that vowel?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Quick check: look at the middle letter. Read the word and tap its picture.",
+        "word": "pan",
+        "options": [{"picture": "pin"}, {"picture": "pot"}, {"picture": "pan"}],
+        "answer": 2,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Quick check: look at the middle letter. Read the word and tap its picture.",
+        "word": "bat",
+        "options": [{"picture": "bib"}, {"picture": "bat"}, {"picture": "bag"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Change One: Your child builds 'sat'. You say: 'Change it to sit.' They swap one letter. Keep going: sip, tip, tap, map, mat. Then they give you a word to make."
+      }
+    ]
+  }
+}

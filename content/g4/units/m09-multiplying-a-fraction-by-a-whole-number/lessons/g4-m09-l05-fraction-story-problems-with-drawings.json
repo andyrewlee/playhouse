@@ -1,0 +1,149 @@
+{
+  "id": "g4-m09-l05",
+  "order": 5,
+  "title": "Fraction story problems with drawings",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NF.B.4.c", "MP4"],
+  "objective": "Your child solves story problems where the same fraction of something repeats a whole number of times, such as 4 servings of 2/3 cup of rice. They draw the groups, write a matching equation (4 × 2/3 = 8/3), answer with the unit, and say which two whole numbers the answer lies between. They also tell a story to match a multiplication.",
+  "objectiveChild": "I can draw and solve a story problem that multiplies a fraction by a whole number.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A 1/3 cup measure",
+    "A 1 cup measure",
+    "A bowl of dry rice or beans",
+    "An empty bowl",
+    "A sticky note",
+    "Index cards",
+    "Food packages with serving sizes on the label",
+    "Colored pencils",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "equation", "meaning": "A number sentence with an equal sign that shows two amounts are the same, such as 4 × 2/3 = 8/3."},
+    {"word": "equal groups", "meaning": "Groups that each have the same amount, like 4 servings that each have 2/3 cup."},
+    {"word": "unit", "meaning": "What you are measuring in, such as cups, miles or liters. A story answer needs its unit."},
+    {"word": "model", "meaning": "A drawing or object that shows what happens in a story problem."}
+  ],
+  "prerequisites": ["g4-m09-l04"],
+  "checks": [
+    {
+      "id": "g4-m09-l05-c1",
+      "prompt": "Say: 'One lap around the park is 3/4 of a mile. Jo walks 3 laps. Draw it, write an equation, and tell me how far Jo walks.'",
+      "lookFor": "A drawing of 3 groups of 3 fourths, 3 × 3/4 = 9/4, and '9/4 miles, between 2 and 3 miles'.",
+      "ifNotYet": "Draw 3 rectangles in fourths together and shade 3 fourths in each, saying 'one lap' for each rectangle. Count the fourths. Ask again on a new day with 4 laps of 2/3 mile.",
+      "standards": ["4.NF.B.4.c"],
+      "milestone": "All checks right on one day, each with a drawing, an equation and the unit."
+    },
+    {
+      "id": "g4-m09-l05-c2",
+      "prompt": "Write 5 × 2/3 on paper. Say: 'Tell me a story that this multiplication could solve. Then solve it.'",
+      "lookFor": "A story of 5 equal groups with 2/3 of something in each, such as 5 friends who each drink 2/3 cup of juice, solved as 10/3 with the unit, between 3 and 4.",
+      "ifNotYet": "Give a story starter: '5 friends each ... 2/3 of ...'. Your child fills in the blanks, then draws the groups. Ask again on a new day with 3 × 3/4.",
+      "standards": ["4.NF.B.4.c"],
+      "milestone": "All checks right on one day, each with a drawing, an equation and the unit."
+    },
+    {
+      "id": "g4-m09-l05-c3",
+      "prompt": "Say: 'A bean plant grows 2/10 of a centimeter every day. How much does it grow in 7 days?'",
+      "lookFor": "7 × 2/10 = 14/10 centimeters, between 1 and 2 centimeters.",
+      "ifNotYet": "Draw a strip in tenths for each day and shade 2 tenths on each. Ask 'How many days? How much each day?' Ask again with 4 days.",
+      "standards": ["4.NF.B.4.c"],
+      "milestone": "All checks right on one day, each with a drawing, an equation and the unit."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m09-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Fraction story problems with drawings",
+        "instructions_parent": "Read each story aloud. In the work space your child draws a model and writes an equation, then answers with the unit on the line. For 1 to 6 they also write which two whole numbers the answer lies between.",
+        "items": [
+          {"type": "problem", "text": "Kofi's cat eats 1/4 of a can of food at each meal. How much food does it eat in 7 meals?", "answer": "lines", "lines": 1, "work": 0.75},
+          {"type": "problem", "text": "Each ribbon is 3/5 of a meter long. How long are 4 ribbons laid end to end?", "answer": "lines", "lines": 1, "work": 0.75},
+          {"type": "problem", "text": "A snail crawls 3/10 of a meter each minute. How far does it crawl in 5 minutes?", "answer": "lines", "lines": 1, "work": 0.75},
+          {"type": "problem", "text": "Mei practices piano for 3/4 of an hour each day. How long does Mei practice in 6 days?", "answer": "lines", "lines": 1, "work": 0.75},
+          {"type": "problem", "text": "Each muffin needs 2/8 of a cup of berries. How many cups for 9 muffins?", "answer": "lines", "lines": 1, "work": 0.75},
+          {"type": "problem", "text": "A bottle holds 5/6 of a liter. How much do 4 bottles hold?", "answer": "lines", "lines": 1, "work": 0.75},
+          {"type": "problem", "text": "Each of 8 friends eats 3/12 of a pizza. How much pizza do they eat? Is it a whole number of pizzas?", "answer": "lines", "lines": 1, "work": 0.75},
+          {"type": "problem", "text": "Write a story for 2 × 5/8 and solve it.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Mia runs 3/4 of a mile each day. In 5 days she runs 5 groups of 3/4 mile. 5 × 3/4 = 15/4 miles, which is between 3 and 4 miles.", "show": [{"text": "5 × 3/4 = 15/4"}, {"text": "15/4 miles"}]},
+      {
+        "type": "choose",
+        "say": "A recipe uses 2/3 cup of flour. You make it 4 times. Which equation fits?",
+        "options": [{"text": "4 + 2/3 = ?"}, {"text": "4 × 3/2 = ?"}, {"text": "4 × 2/3 = ?"}],
+        "answer": 2,
+        "hints": [
+          "What amount repeats? How many times does it repeat?",
+          "4 equal groups of 2/3 cup. Which equation shows equal groups of 2/3?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How much flour is 4 × 2/3 cup?",
+        "options": [{"text": "8/12 cups"}, {"text": "8/3 cups"}, {"text": "6/3 cups"}],
+        "answer": 1,
+        "hints": [
+          "Multiply the numerator by 4. Does the denominator change?",
+          "4 groups of 2 thirds. Count the thirds by 2s."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "8/3 cups is between which two whole numbers of cups?",
+        "options": [{"text": "2 and 3 cups"}, {"text": "8 and 9 cups"}, {"text": "1 and 2 cups"}],
+        "answer": 0,
+        "hints": [
+          "How many thirds make 1 cup? How many make 2 cups?",
+          "6/3 is 2 cups and 9/3 is 3 cups. Where does 8/3 fit?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Each of 6 friends drinks 3 tenths of a liter of juice. How many tenths of a liter do they drink in all?",
+        "a": 6,
+        "b": 3,
+        "op": "×",
+        "options": [9, 18, 21],
+        "answer": 18,
+        "hints": [
+          "How many friends? How many tenths does each friend drink?",
+          "Count by 3s, once for each friend."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sam walks a dog 5/8 of a mile, 3 times a week. How far is that each week?",
+        "options": [{"text": "15/24 miles"}, {"text": "8/8 miles"}, {"text": "15/8 miles"}],
+        "answer": 2,
+        "hints": [
+          "Which multiplication fits: how many walks, and how far is each one?",
+          "3 × 5/8. Multiply the numerator by 3 and keep the eighths."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which story fits 4 × 1/2?",
+        "options": [{"text": "4 kids each eat 1/2 of a sandwich"}, {"text": "1 sandwich is cut into 4 pieces"}, {"text": "Lee eats 1/2 of a sandwich, then 4 more sandwiches"}],
+        "answer": 0,
+        "hints": [
+          "4 × 1/2 means 4 equal groups. What is in each group?",
+          "Find the story where 1/2 of something happens 4 times."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You drew and solved fraction story problems and gave every answer its unit.",
+        "offscreen": "Make up a story about something you do 3 times that takes 3/4 of an hour each time. Draw it and solve it with a grown-up."
+      }
+    ]
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "id": "g6-m02-l03",
+  "order": 3,
+  "title": "Finding the whole from a part and a percent",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.RP.A.3.c", "MP1"],
+  "objective": "Your child solves problems where the part and the percent are known and the whole is missing: 12 is 30% of what number? They reason with tape diagrams, double number lines and ratio tables (30% is 12, so 10% is 4 and 100% is 40), tell a find-the-part problem from a find-the-whole problem, and check every answer by working forward (30% of 40 is 12).",
+  "objectiveChild": "I can find the whole when I know a part and what percent it is.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A piece of string, yarn or ribbon 40 inches long",
+    "A kitchen towel",
+    "A strip of paper cut to 12 inches",
+    "A ruler or a tape measure",
+    "A few small sticky notes",
+    "Index cards and a marker",
+    "A jar or an opaque mug",
+    "About 60 dried beans",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "whole", "meaning": "The full amount, which is 100%."},
+    {"word": "part", "meaning": "A piece of the whole. When the whole is 40, 30% of it is the part 12."},
+    {"word": "ratio table", "meaning": "A table of equivalent ratios. Each row keeps the same rate, such as 30 to 12, 10 to 4, and 100 to 40."},
+    {"word": "work forward to check", "meaning": "Use your answer to find the part again and see if it matches. If the whole is 40, check that 30% of 40 is 12."}
+  ],
+  "prerequisites": ["g6-m02-l02"],
+  "checks": [
+    {
+      "id": "g6-m02-l03-c1",
+      "prompt": "Say: '18 is 20% of what number? Show me with a tape diagram, then check your answer.'",
+      "lookFor": "90. The tape has 5 equal parts of 20% each, and one part is 18, so the whole is 5 × 18 = 90. Check: 20% of 90 is 18.",
+      "ifNotYet": "Ask 'How many 20% pieces make 100%?' Draw the 5 pieces and write 18 in one of them. Do one tape diagram like this each day for a week, then ask again.",
+      "standards": ["6.RP.A.3.c", "MP1"],
+      "milestone": "All checks right on one day, with a model and a check for each."
+    },
+    {
+      "id": "g6-m02-l03-c2",
+      "prompt": "Say: 'Jo has read 120 pages, which is 60% of the book. How many pages are in the whole book?'",
+      "lookFor": "200 pages. 60% is 120, so 10% is 20 and 100% is 200. Check: 60% of 200 is 120.",
+      "ifNotYet": "Make a ratio table with percent in one column and pages in the other. Ask 'What do you divide 60% by to get 10%? Do the same to 120.' Do one table a day for a week, then ask again.",
+      "standards": ["6.RP.A.3.c"],
+      "milestone": "All checks right on one day, with a model and a check for each."
+    },
+    {
+      "id": "g6-m02-l03-c3",
+      "prompt": "Say: 'Someone says 15 is 30% of 4.5. What would you say to them?'",
+      "lookFor": "That's backwards: 4.5 is 30% of 15. If 15 is only 30% of the whole, the whole must be bigger than 15. 10% is 5, so the whole is 50. Check: 30% of 50 is 15.",
+      "ifNotYet": "Ask 'Is 30% less or more than the whole? So is the whole less or more than 15?' Sort a few find-the-part and find-the-whole problems together, then ask again on a new day.",
+      "standards": ["6.RP.A.3.c", "MP1"],
+      "milestone": "All checks right on one day, with a model and a check for each."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Finding the whole from a part and a percent",
+        "instructions_parent": "Your child writes the whole in the box, using a tape, a double number line or a ratio table in the work space. Have them check each answer by working forward: does the percent of their answer give the part?",
+        "items": [
+          {"type": "problem", "text": "5 is 10% of what number?", "answer": "box", "work": 0.4},
+          {"type": "problem", "text": "8 is 50% of what number?", "answer": "box", "work": 0.4},
+          {"type": "problem", "text": "6 is 25% of what number?", "answer": "box", "work": 0.4},
+          {"type": "problem", "text": "Chen has saved $14. That is 20% of the price of a bike lock. What does the lock cost?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Femi says 27 is 30% of 8.1. Is Femi right? 27 is 30% of what number?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "42 is 60% of what number?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Esi has read 18 pages, which is 75% of a chapter. How many pages long is the chapter?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "In Yuki's survey, 12 people chose purple as their favorite color. That is 15% of the people Yuki asked. How many people did Yuki ask?", "answer": "box", "box_width": 1.6, "visual": {"kind": "table", "rows": [["percent", "15%", "5%", "100%"], ["people", "12", "", ""]], "header": false, "min_cell": 0.7}},
+          {"type": "problem", "text": "Aditi has run 9 kilometers, which is 45% of the race. How long is the race?", "answer": "box", "box_width": 1.6, "visual": {"kind": "table", "rows": [["percent", "45%", "5%", "100%"], ["kilometers", "9", "", ""]], "header": false, "min_cell": 0.7}},
+          {"type": "problem", "text": "This year 90 kids joined the library reading club. That is 150% of last year's number. How many joined last year?", "answer": "box", "work": 0.5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "12 is 30% of a number. 30% is 3 tenths, so each 10% is 12 ÷ 3 = 4. The whole is 10 tenths, so it is 40. Check: 30% of 40 is 12.", "show": [{"text": "30% is 12"}, {"text": "10% is 4"}, {"text": "100% is 40"}]},
+      {
+        "type": "equation",
+        "say": "A part worth three tenths of the whole is 12. Split 12 into 3 equal parts to find each tenth.",
+        "a": 12,
+        "b": 3,
+        "op": "÷",
+        "options": [4, 9, 36],
+        "answer": 4,
+        "hints": [
+          "Three tenths is 3 equal pieces of the whole. They add up to 12.",
+          "What times 3 makes 12?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Each tenth of the whole is 4. The whole is 10 tenths. What is the whole?",
+        "a": 10,
+        "b": 4,
+        "op": "×",
+        "options": [14, 40, 400],
+        "answer": 40,
+        "hints": [
+          "You need 10 equal pieces, and each piece is 4.",
+          "10 groups of 4. Count by 4 ten times."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "25% of a number is 9. What is the number?",
+        "options": [{"text": "2.25"}, {"text": "34"}, {"text": "36"}],
+        "answer": 2,
+        "hints": [
+          "25% is one fourth. How many fourths make the whole?",
+          "The whole is 4 pieces of 9. What is 4 × 9?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ana has saved $45. That is 75% of the price of a bike. What does the bike cost?",
+        "options": [{"text": "$33.75"}, {"text": "$60"}, {"text": "$120"}],
+        "answer": 1,
+        "hints": [
+          "75% is 3 fourths. If 3 fourths is $45, what is 1 fourth?",
+          "1 fourth is $15. The whole price is 4 fourths."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A water tank is 40% full. It holds 18 liters right now. How many liters does it hold when it is full?",
+        "options": [{"text": "45 liters"}, {"text": "7.2 liters"}, {"text": "58 liters"}],
+        "answer": 0,
+        "hints": [
+          "40% is 4 tenths. If 4 tenths is 18 liters, what is 1 tenth?",
+          "1 tenth is 4.5 liters. The full tank is 10 tenths."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each question: does it ask you to find the part or to find the whole?",
+        "bins": [{"text": "Find the part"}, {"text": "Find the whole"}],
+        "items": [
+          {"text": "What is 20% of 50?", "bin": 0},
+          {"text": "8 is 20% of what number?", "bin": 1},
+          {"text": "A $30 game is 10% off. How much do you save?", "bin": 0},
+          {"text": "60 is 150% of what number?", "bin": 1},
+          {"text": "15% of 200 people chose blue. How many chose blue?", "bin": 0},
+          {"text": "A $6 deposit is 25% of the price. What is the price?", "bin": 1}
+        ],
+        "hints": [
+          "Is the full amount, the 100%, given in the question? If it is, you are finding the part.",
+          "If you know a part and its percent but not the full amount, you are finding the whole."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found wholes from parts: find 10% or another easy piece, build up to 100%, then check by working forward.",
+        "offscreen": "Look at a phone or tablet battery. If it says 20% and you know how many minutes of video that is, how long would a full battery last?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "id": "g7-r01-l05",
+  "order": 5,
+  "title": "How form adds to meaning: soliloquy and sonnet",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.7.5"],
+  "objective": "Your child analyzes how the form or structure of a drama and of a poem adds to its meaning. They explain why a playwright gives a character a soliloquy and what the audience learns from it that other characters never do, and they identify the parts of a sonnet (three quatrains, a couplet, a rhyme scheme and a turn) and explain how that structure shapes what the poem says.",
+  "objectiveChild": "I can explain how a soliloquy in a play and the structure of a sonnet add to their meaning.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The play The Understudy and the sonnet Waiting in the Wings, printed in large type",
+    "A second copy of the sonnet, cut into its fourteen lines",
+    "An envelope",
+    "A desk lamp or a flashlight to be the ghost light",
+    "A sweater",
+    "A sticky note",
+    "Index cards",
+    "Scissors",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "form", "meaning": "The shape or structure a writer chooses for a text, such as a play, a sonnet or a soliloquy."},
+    {"word": "soliloquy", "meaning": "A speech in a play in which a character, alone on stage, speaks private thoughts aloud so only the audience hears them."},
+    {"word": "dramatic irony", "meaning": "When the audience knows something that a character on stage does not."},
+    {"word": "sonnet", "meaning": "A fourteen-line poem with a set rhyme scheme and beat, which usually turns in a new direction near the end."},
+    {"word": "quatrain", "meaning": "A group of four lines in a poem."},
+    {"word": "couplet", "meaning": "Two lines in a row that rhyme, often used to end a sonnet."},
+    {"word": "turn", "meaning": "The place in a poem where the thought or feeling changes direction, often marked by a word like But."}
+  ],
+  "prerequisites": ["g7-r01-l04"],
+  "checks": [
+    {
+      "id": "g7-r01-l05-c1",
+      "prompt": "Ask: 'Why does the playwright give Kenji a soliloquy instead of having him tell Sam how he feels? How does it change the meaning of the ending?'",
+      "lookFor": "Only the audience hears the soliloquy, so we learn what Kenji never tells anyone: he has wanted the lead since October, a \"small, mean voice\" wants Sam to stay home, and he decides to earn the part honestly. Because of that, his pause before \"Every one\" and his promise \"I'll be there\" carry a cost the audience understands and Sam doesn't (dramatic irony). Its place, between the news and Sam's arrival, makes it the moment of decision.",
+      "ifNotYet": "Perform the end of the play twice, once without the soliloquy. Ask 'Who hears Kenji's speech? What do you know about his answer \"Every one\" that Sam doesn't?'",
+      "standards": ["RL.7.5"],
+      "milestone": "Analyzes how a drama's form, such as a soliloquy, adds to its meaning."
+    },
+    {
+      "id": "g7-r01-l05-c2",
+      "prompt": "Ask: 'How is Waiting in the Wings built? Name its parts and explain how the structure helps the poem say what it says.'",
+      "lookFor": "Fourteen lines: three quatrains and a couplet, rhyming ABAB CDCD EFEF GG, about ten syllables a line. The first two quatrains build the speaker's envy, the third turns at \"But\" in line 9 when the lead stumbles, and the couplet lands the decision: \"The light I wanted was not mine to win; / I'd rather hold the door and let him in.\" The tight final rhyme makes the decision sound settled.",
+      "ifNotYet": "Cut the sonnet into its fourteen lines and rebuild it together, grouping the rhyme pairs. Then ask 'What does the speaker want before the But? After it? What do the last two lines decide?'",
+      "standards": ["RL.7.5"],
+      "milestone": "Analyzes how a poem's structure, such as a sonnet's, adds to its meaning."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-r01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How form adds to meaning: soliloquy and sonnet",
+        "instructions_parent": "Your child rereads the soliloquy aloud on their own and then reads the sonnet aloud. Your child answers each task in writing.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Your friend Arjun thinks Kenji is talking to Ms. Farrell. What is a soliloquy? Who is on stage when Kenji gives his?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name three things the audience learns from the soliloquy that Sam never learns.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "The actor playing Kenji in the school show asks what to do during the speech. Find two stage directions inside the soliloquy. What do they show about Kenji's feelings that his words don't?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Why does the playwright place the soliloquy between Ms. Farrell leaving and Sam arriving?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Explain why Kenji's pause before \"Every one\" means more to the audience than to Sam.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Siobhan wants to copy this sonnet's pattern for a birthday poem. Write the rhyme scheme of the sonnet in letters.", "answer": "box", "box_width": 2.2},
+          {"type": "problem", "text": "What is the job of each quatrain?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Where is the turn in the sonnet, and how can you tell?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What does the couplet do? Why do you think it rhymes so tightly at the end?", "answer": "lines", "lines": 4},
+          {"type": "write", "text": "For the drama club's program notes, write a paragraph comparing how the soliloquy and the sonnet each use their form to show a person struggling with envy.", "lines": 6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read and perform The Understudy and read Waiting in the Wings aloud before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A writer's choice of form is a tool. A soliloquy lets the audience hear a character's secret thoughts. A sonnet's structure builds an idea, turns it and lands it.",
+        "show": {"text": "Soliloquy: alone on stage, thinking aloud. Sonnet: build, build, turn, land."}
+      },
+      {
+        "type": "choose",
+        "say": "What is a soliloquy?",
+        "options": [
+          {"text": "A speech a character gives alone on stage, saying private thoughts aloud for the audience."},
+          {"text": "A conversation between two characters about their plans."},
+          {"text": "The list of characters at the start of a play."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Who is on stage when Kenji gives his long speech?",
+          "Who hears what Kenji says by the ghost light?"
+        ],
+        "praise": "Yes. A soliloquy is spoken alone, and only the audience hears it."
+      },
+      {
+        "type": "choose",
+        "say": "Why does the playwright use a soliloquy for Kenji's feelings instead of having him tell Sam?",
+        "options": [
+          {"text": "Because Kenji is too shy to speak when other people are around."},
+          {"text": "So the play will be longer."},
+          {"text": "So the audience knows what Kenji is struggling with, even though Sam never finds out."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Does Sam ever learn that Kenji wanted the lead?",
+          "Who does know, and how does that change the way they watch the ending?"
+        ],
+        "praise": "Right. The form lets the audience know more than the characters do."
+      },
+      {
+        "type": "order",
+        "say": "Put the four parts of the sonnet in order.",
+        "items": [
+          {"text": "The speaker learns the lead's lines in the shadows."},
+          {"text": "The speaker's envy grows, and the lie wears thin."},
+          {"text": "The lead stumbles, and the speaker wants him to succeed."},
+          {"text": "The speaker decides to hold the door and let him in."}
+        ],
+        "hints": [
+          "Which part starts with the word But?",
+          "Which part is the short rhyming couplet that ends the poem?"
+        ],
+        "praise": "Yes. Build, build, turn, land: that is the sonnet's shape."
+      },
+      {
+        "type": "sort",
+        "say": "Is each feature part of Kenji's soliloquy or part of the sonnet?",
+        "bins": [{"text": "Soliloquy"}, {"text": "Sonnet"}],
+        "items": [
+          {"text": "Spoken aloud by a character alone on stage", "bin": 0},
+          {"text": "Includes stage directions such as He turns his back to the seats", "bin": 0},
+          {"text": "Ends with a rhyming couplet", "bin": 1},
+          {"text": "Turns its thought with the word But after the second quatrain", "bin": 1}
+        ],
+        "hints": [
+          "Which features belong to a play that is performed?",
+          "Which features are about lines, rhyme and stanzas?"
+        ],
+        "praise": "Right. Each form has its own tools."
+      },
+      {
+        "type": "choose",
+        "say": "Sam asks if Kenji knows all his lines. Kenji pauses, then says Every one. Why does that moment mean more to the audience than to Sam?",
+        "options": [
+          {"text": "The audience knows Kenji forgot the lines."},
+          {"text": "The soliloquy told the audience Kenji wanted the part, so they hear what his answer costs him."},
+          {"text": "Sam can't hear Kenji's answer."}
+        ],
+        "answer": 1,
+        "hints": [
+          "What did Kenji say about Sam's lines when he was alone?",
+          "What does the audience know about Kenji's wish that Sam doesn't?"
+        ],
+        "praise": "Yes. That is dramatic irony, and the soliloquy created it."
+      },
+      {
+        "type": "done",
+        "say": "You explained how a soliloquy and a sonnet use their forms to add meaning!",
+        "offscreen": "Watch a show with a grown-up. When you hear a character's thoughts or see them talk to the camera, explain what that form lets the audience know."
+      }
+    ]
+  }
+}

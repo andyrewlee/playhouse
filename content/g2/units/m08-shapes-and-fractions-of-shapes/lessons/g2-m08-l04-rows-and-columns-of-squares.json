@@ -1,0 +1,152 @@
+{
+  "id": "g2-m08-l04",
+  "order": 4,
+  "title": "Rows and columns of squares",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.G.A.2", "MP7"],
+  "objective": "Your child covers a rectangle with same-size squares, then draws lines to split a rectangle into rows and columns of same-size squares, up to 5 rows and 5 columns. They find the total number of squares by adding the rows or skip counting, and check that every square is the same size.",
+  "objectiveChild": "I can split a rectangle into rows and columns of same-size squares and find how many squares there are.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "20 paper squares, each 1 inch on a side",
+    "7 paper rectangles from 2 by 3 inches to 3 by 5 inches",
+    "A ruler with inches",
+    "A pencil",
+    "Crayons",
+    "Two dice"
+  ],
+  "vocabulary": [
+    {"word": "row", "meaning": "A line of things going across, from side to side."},
+    {"word": "column", "meaning": "A line of things going up and down."},
+    {"word": "same-size squares", "meaning": "Squares that all match exactly, so none is bigger or smaller."},
+    {"word": "split", "meaning": "To cut or draw lines so one shape becomes smaller parts."}
+  ],
+  "prerequisites": ["g2-m08-l03", "g2-m08-l01", "g2-m02-l05"],
+  "checks": [
+    {
+      "id": "g2-m08-l04-c1",
+      "prompt": "Give your child a paper rectangle 3 inches by 4 inches and a ruler. Say: 'Split this into rows and columns of same-size squares. How many squares are there? How did you count?'",
+      "lookFor": "Lines at every inch, making 3 rows of 4 squares (or 4 rows of 3), and 12, found by adding 4 + 4 + 4 or skip counting rather than counting by 1s.",
+      "ifNotYet": "Cover the rectangle with 1-inch paper squares first, then trace the edges of the squares. Do one rectangle a day this way for a few days.",
+      "standards": ["2.G.A.2"],
+      "milestone": "Both checks right on one day, finding the total by rows or columns, not by 1s."
+    },
+    {
+      "id": "g2-m08-l04-c2",
+      "prompt": "Draw a rectangle 2 inches tall and 5 inches long. Split it so the left end is one big 2-inch square and the rest is 1-inch squares. Say: 'Is this rectangle split into same-size squares? How would you fix it?'",
+      "lookFor": "No. Your child points to the big square and draws a line across it and a line down it, so there are 10 same-size squares.",
+      "ifNotYet": "Lay a 1-inch paper square on each square of the drawing. 'Does it fit every one?'",
+      "standards": ["2.G.A.2"],
+      "milestone": "Both checks right on one day, finding the total by rows or columns, not by 1s."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m08-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Rows and columns of squares",
+        "instructions_parent": "Read each problem aloud if needed. Your child counts the squares, writes sums or skip counts, and draws on the blank spaces. Have paper squares and a ruler on hand.",
+        "items": [
+          {"type": "problem", "text": "Cover a 2 by 3 inch rectangle with 1-inch squares. How many?", "answer": "box", "visual": {"kind": "grid", "rows": 2, "cols": 3, "cell": 0.4}},
+          {"type": "problem", "text": "A window has 2 rows of 4 square panes. How many panes?", "answer": "box", "visual": {"kind": "grid", "rows": 2, "cols": 4, "cell": 0.25}},
+          {"type": "problem", "text": "Stamps come in 3 rows of 3. Write a sum for the total.", "answer": "box", "box_width": 2.4, "visual": {"kind": "grid", "rows": 3, "cols": 3, "cell": 0.25}},
+          {"type": "problem", "text": "Draw a rectangle. Split it into 2 rows and 3 columns of same-size squares. How many squares? ___", "answer": "space", "space": 0.8},
+          {"type": "problem", "text": "A rectangle has 4 rows of 5 squares. Skip count to find the total.", "answer": "lines", "lines": 1, "visual": {"kind": "grid", "rows": 4, "cols": 5, "cell": 0.25}},
+          {"type": "problem", "text": "Dev's garden has 5 columns of 3 square spots. How many spots?", "answer": "box", "visual": {"kind": "grid", "rows": 3, "cols": 5, "cell": 0.25}},
+          {"type": "problem", "text": "Zainab drew rows of 4, 4 and 5 squares. Is that a rectangle split into rows and columns of same-size squares? How do you know?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A chocolate bar has 3 rows and 4 columns of squares. How many squares? Find it two ways.", "answer": "lines", "lines": 1, "visual": {"kind": "grid", "rows": 3, "cols": 4, "cell": 0.25}},
+          {"type": "problem", "text": "Lucía cuts cornbread into 12 same-size squares in 2 rows. How many in each row?", "answer": "box"},
+          {"type": "problem", "text": "Draw two different rectangles that are each split into 8 same-size squares.", "answer": "space", "space": 1.0}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "This rectangle is split into rows and columns of same-size squares. 3 rows of 4 squares is 4 + 4 + 4. That's 12 squares.",
+        "show": {"text": "3 rows of 4: 4 + 4 + 4 = 12"}
+      },
+      {
+        "type": "count",
+        "say": "Square tiles cover a rectangle. How many tiles? Count by rows.",
+        "picture": "block",
+        "count": 8,
+        "arrangement": "array",
+        "columns": 4,
+        "options": [6, 8, 10],
+        "answer": 8,
+        "hints": [
+          "How many tiles are in the top row? How many rows are there?",
+          "Add the rows: 4 + 4."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A rectangle has a top row and a bottom row. Each row has 5 same-size squares. How many squares in all?",
+        "a": 5,
+        "b": 5,
+        "op": "+",
+        "options": [7, 10, 12],
+        "answer": 10,
+        "hints": [
+          "Each row has 5 squares. How many rows are there?",
+          "Add the two rows: 5 + 5."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A rectangle is split into 3 rows. Each row has 3 squares. Which sum finds the total?",
+        "options": [{"text": "3 + 3"}, {"text": "3 + 1"}, {"text": "3 + 3 + 3"}],
+        "answer": 2,
+        "hints": [
+          "Write one 3 for each row. How many rows are there?",
+          "There are 3 rows, so you need three 3s."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Rosa splits a rectangle into 4 rows and 2 columns of same-size squares. What is the total number of squares?",
+        "options": [{"numeral": 6}, {"numeral": 8}, {"numeral": 10}],
+        "answer": 1,
+        "hints": [
+          "Each row has one square for each column. How many squares are in a row?",
+          "Write a 2 for each of the 4 rows: 2 + 2 + 2 + 2."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ben splits a rectangle into squares. One square is much bigger than the others. Did Ben split it the right way?",
+        "options": [{"text": "No, the squares must be the same size"}, {"text": "Yes, they are all squares"}],
+        "answer": 0,
+        "hints": [
+          "Look at the size of each square. Do they all match?",
+          "Same-size squares means every square is exactly the same. Is the big one the same?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "This rectangle is split into rows and columns of square tiles. How many tiles?",
+        "picture": "block",
+        "count": 15,
+        "arrangement": "array",
+        "columns": 5,
+        "options": [8, 15, 20],
+        "answer": 15,
+        "hints": [
+          "How many tiles in one row? How many rows?",
+          "Skip count by the rows: 5, 10, and one more row."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You split rectangles into rows and columns of same-size squares and found the total.",
+        "offscreen": "Find a rectangle at home that is split into squares, like a window, a waffle or a chocolate bar. How many squares does it have?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "id": "g1-h02-l03",
+  "order": 3,
+  "title": "City, suburb and farm",
+  "strand": "history",
+  "domain": "Geography",
+  "standards": ["D2.Geo.8.K-2"],
+  "objective": "Your child finds out where things in the kitchen came from and plays through one morning in a city, a suburb and on a farm. They compare how people in each place get what they need, from close by and from far away, and explain how the places depend on one another.",
+  "objectiveChild": "I can tell how people in a city, a suburb and on a farm get what they need.",
+  "durationMin": 22,
+  "sessions": 3,
+  "materials": [
+    "8 things from the kitchen that say where they come from",
+    "3 sheets of paper",
+    "A small toy person",
+    "12 slips of paper",
+    "A die",
+    "12 dry beans",
+    "A pencil and crayons"
+  ],
+  "vocabulary": [
+    { "word": "city", "meaning": "A big, busy place where many people live close together." },
+    { "word": "suburb", "meaning": "A place near a city where most homes have yards." },
+    { "word": "farm", "meaning": "A place where people grow crops or raise animals." },
+    { "word": "crop", "meaning": "A plant that people grow to eat, use or sell." },
+    { "word": "well", "meaning": "A deep hole that people dig to get water from the ground." }
+  ],
+  "prerequisites": ["g1-h02-l02"],
+  "checks": [
+    {
+      "id": "g1-h02-l03-c1",
+      "prompt": "Say: 'It is breakfast time in a city, in a suburb and on a farm. How might each family get its food and its water? What comes from near, and what comes from far away?'",
+      "lookFor": "A different way for at least two of the places, with something from near and something from far.",
+      "ifNotYet": "Walk a toy person through one morning on two of the sheets, and stop at each thing they need.",
+      "standards": ["D2.Geo.8.K-2"],
+      "milestone": "Compares how people in different kinds of communities meet daily needs."
+    },
+    {
+      "id": "g1-h02-l03-c2",
+      "prompt": "Say: 'What does a city need from a farm? What does a farm need from a city? What if the road between them was closed?'",
+      "lookFor": "One thing going each way, and a problem for both if the road closes.",
+      "ifNotYet": "Play Truck Stop, and name what is on the truck each time you drive.",
+      "standards": ["D2.Geo.8.K-2"],
+      "milestone": "Compares how people in different kinds of communities meet daily needs."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-h02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "City, suburb and farm",
+        "instructions_parent": "Read each question aloud. In 5, ask your child to tell you what is traveling each way, and why.",
+        "items": [
+          { "type": "problem", "text": "What is a suburb?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "How might a farm child get an egg? How might a city child get one?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name something that a farm family has to get from far away.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Why is it easier to walk to a shop in a city than on a farm?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Draw a city and a farm with a road between them. Show one thing going each way.", "answer": "space", "space": 1.9 },
+          { "type": "problem", "text": "A big snowstorm stops all the trucks for a week. What could go wrong in the city?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Nell says, \"Farm families grow all they need, so they don't need cities.\" What would you tell her?", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "A city, a suburb and a farm. People live in all three, and they all need breakfast!", "show": [{ "text": "city" }, { "text": "suburb" }, { "text": "farm" }] },
+      {
+        "type": "sort",
+        "say": "Where would you most likely see it?",
+        "bins": [{ "text": "City" }, { "text": "Farm" }],
+        "items": [
+          { "text": "a 40-floor building", "bin": 0 },
+          { "text": "a barn and wide fields", "bin": 1 },
+          { "text": "a train under the street", "bin": 0 },
+          { "text": "a tractor", "bin": 1 }
+        ],
+        "hints": ["Does it need a lot of open land, or a lot of people?", "Where are the homes close together?"]
+      },
+      {
+        "type": "choose",
+        "say": "A farm family raises only corn and hens. How do they get bananas?",
+        "options": [{ "text": "from the hens" }, { "text": "from a store" }, { "text": "from the corn field" }],
+        "answer": 1,
+        "hints": ["Can bananas grow in a cold field?", "What do you do when you can't grow it at home?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which place is most like a suburb?",
+        "options": [{ "text": "homes with yards, near a city" }, { "text": "one home with fields all around" }, { "text": "tall towers and a train under the street" }],
+        "answer": 0,
+        "hints": ["It is near a city, but not in the middle of it.", "Is there room for a swing beside the house?"]
+      },
+      {
+        "type": "order",
+        "say": "An egg goes to the city. Put its trip in order.",
+        "items": [{ "text": "A hen lays it on a farm." }, { "text": "A truck takes it to the city." }, { "text": "A shop puts it on the shelf." }, { "text": "Luis cooks it." }],
+        "hints": ["Where does an egg start?", "What has to happen before a shop can sell it?"]
+      },
+      {
+        "type": "choose",
+        "say": "What does a farm get from a city?",
+        "options": [{ "text": "nothing" }, { "text": "rain" }, { "text": "tools and medicine" }],
+        "answer": 2,
+        "hints": ["Think of a farmer with a broken arm. What do they need?", "Who made the tractor?"]
+      },
+      {
+        "type": "choose",
+        "say": "A road is closed, and no trucks can come. Who has a problem?",
+        "options": [{ "text": "both the city and the farm" }, { "text": "only the city" }, { "text": "only the farm" }],
+        "answer": 0,
+        "hints": ["The city waits for food. What does the farmer want to do with all those eggs?", "Things go both ways on that road."]
+      },
+      { "type": "done", "say": "You know how places help one another!", "offscreen": "Pick one food at supper. How many stops did it make on its way to you?" }
+    ]
+  }
+}

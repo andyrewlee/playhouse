@@ -1,0 +1,1921 @@
+{
+  "about": "K2 (ages 4-5) map to Common Core Kindergarten. k2_depth: introduced | practiced | mastered for K2 | left for K3. k2_lessons are the lessons whose own standards list (the lesson JSON) names the code; a parent standard (e.g. RF.K.1) also lists the lessons of its lettered parts. ELOF = Head Start ELOF 2015 preschool goals (by 60 months). ca_plf = California Preschool Learning Foundations Vol. 1 (2008) strand and foundation numbers. Codes use the short form used in lesson files (RF.K.1d = CCSS.ELA-LITERACY.RF.K.1.D; K.CC.4a = CCSS.MATH.CONTENT.K.CC.B.4.A).",
+  "checked": "2026-11-30",
+  "standards": [
+    {
+      "code": "RF.K.1",
+      "domain": "ELA: Reading Foundational Skills (RF)",
+      "text": "Demonstrate understanding of the organization and basic features of print.",
+      "k2_precursor": "Knows how books and print work: holds a book right way up, turns pages, knows print carries the words, notices letters and words.",
+      "k2_lessons": [
+        "k2-u01-l02",
+        "k2-u01-l03",
+        "k2-u01-l04",
+        "k2-u02-l02",
+        "k2-u02-l03",
+        "k2-u02-l04",
+        "k2-u03-l02",
+        "k2-u03-l03",
+        "k2-u04-l02",
+        "k2-u04-l03",
+        "k2-u05-l02",
+        "k2-u05-l03",
+        "k2-u05-l04",
+        "k2-u06-l02",
+        "k2-u06-l03",
+        "k2-u07-l02",
+        "k2-u07-l03",
+        "k2-u07-l04",
+        "k2-u08-l02",
+        "k2-u08-l04"
+      ],
+      "k2_depth": "practiced",
+      "k3_handoff": "K3 completes all four parts (a-d) with real reading.",
+      "elof": [
+        "P-LIT 2",
+        "P-LIT 3"
+      ],
+      "ca_plf": [
+        "Reading 1.1",
+        "Reading 1.2",
+        "Reading 3.2"
+      ]
+    },
+    {
+      "code": "RF.K.1a",
+      "domain": "ELA: Reading Foundational Skills (RF)",
+      "text": "Follow words from left to right, top to bottom, and page by page.",
+      "k2_precursor": "Watches you track print with a finger; tracks print on their own in a familiar book; knows where to start reading on a page.",
+      "k2_lessons": [
+        "k2-u01-l04",
+        "k2-u02-l04",
+        "k2-u08-l04"
+      ],
+      "k2_depth": "mastered for K2",
+      "k3_handoff": "K3 applies it while reading decodable books.",
+      "elof": [
+        "P-LIT 2"
+      ],
+      "ca_plf": [
+        "Reading 1.1"
+      ]
+    },
+    {
+      "code": "RF.K.1b",
+      "domain": "ELA: Reading Foundational Skills (RF)",
+      "text": "Recognize that spoken words are represented in written language by specific sequences of letters.",
+      "k2_precursor": "Knows print says something specific; knows their own name is always spelled the same letters in the same order; knows words are made of letters.",
+      "k2_lessons": [
+        "k2-u01-l04",
+        "k2-u02-l04"
+      ],
+      "k2_depth": "practiced",
+      "k3_handoff": "K3 connects it to building and reading CVC words.",
+      "elof": [
+        "P-LIT 2"
+      ],
+      "ca_plf": [
+        "Reading 1.2",
+        "Reading 3.1"
+      ]
+    },
+    {
+      "code": "RF.K.1c",
+      "domain": "ELA: Reading Foundational Skills (RF)",
+      "text": "Understand that words are separated by spaces in print.",
+      "k2_precursor": "Counts words in a spoken sentence by clapping; points to word-sized chunks in a memorized line; notices the spaces.",
+      "k2_lessons": [
+        "k2-u02-l04",
+        "k2-u07-l04"
+      ],
+      "k2_depth": "practiced",
+      "k3_handoff": "K3 matches spoken to printed words one by one in simple sentences.",
+      "elof": [
+        "P-LIT 2"
+      ],
+      "ca_plf": [
+        "Reading 1.1"
+      ]
+    },
+    {
+      "code": "RF.K.1d",
+      "domain": "ELA: Reading Foundational Skills (RF)",
+      "text": "Recognize and name all upper- and lowercase letters of the alphabet.",
+      "k2_precursor": "Names letters, starting with the letters of their own name; matches upper to lower case. K2 end goal: names all 26 upper- and lowercase letters (meets the Kindergarten standard).",
+      "k2_lessons": [
+        "k2-u01-l02",
+        "k2-u01-l03",
+        "k2-u02-l02",
+        "k2-u02-l03",
+        "k2-u03-l02",
+        "k2-u03-l03",
+        "k2-u04-l02",
+        "k2-u04-l03",
+        "k2-u05-l02",
+        "k2-u05-l03",
+        "k2-u05-l04",
+        "k2-u06-l02",
+        "k2-u06-l03",
+        "k2-u07-l02",
+        "k2-u07-l03",
+        "k2-u08-l02"
+      ],
+      "k2_depth": "mastered for K2",
+      "k3_handoff": "K3 keeps it fluent (quick naming) and uses it for spelling.",
+      "elof": [
+        "P-LIT 3"
+      ],
+      "ca_plf": [
+        "Reading 3.2"
+      ]
+    },
+    {
+      "code": "RF.K.2",
+      "domain": "ELA: Reading Foundational Skills (RF)",
+      "text": "Demonstrate understanding of spoken words, syllables, and sounds (phonemes).",
+      "k2_precursor": "Sound play from larger to smaller units: rhyme, syllables, onset-rime, first sounds, then blending and splitting 3 sounds.",
+      "k2_lessons": [
+        "k2-u01-l01",
+        "k2-u01-l02",
+        "k2-u01-l03",
+        "k2-u02-l01",
+        "k2-u02-l02",
+        "k2-u02-l03",
+        "k2-u03-l01",
+        "k2-u03-l02",
+        "k2-u03-l03",
+        "k2-u04-l01",
+        "k2-u04-l02",
+        "k2-u04-l03",
+        "k2-u05-l01",
+        "k2-u06-l01",
+        "k2-u07-l01",
+        "k2-u07-l04",
+        "k2-u08-l01",
+        "k2-u08-l03",
+        "k2-u09-l05"
+      ],
+      "k2_depth": "practiced",
+      "k3_handoff": "K3 finishes phoneme isolation (middle and last sounds) and adds sound substitution.",
+      "elof": [
+        "P-LIT 1"
+      ],
+      "ca_plf": [
+        "Reading 2.1",
+        "Reading 2.2"
+      ]
+    },
+    {
+      "code": "RF.K.2a",
+      "domain": "ELA: Reading Foundational Skills (RF)",
+      "text": "Recognize and produce rhyming words.",
+      "k2_precursor": "Tells whether two words rhyme, picks the rhyming word, then makes a rhyme (real or silly). K2 end goal meets the Kindergarten standard.",
+      "k2_lessons": [
+        "k2-u01-l01",
+        "k2-u02-l01",
+        "k2-u07-l04",
+        "k2-u09-l05"
+      ],
+      "k2_depth": "mastered for K2",
+      "k3_handoff": "K3 uses rhyme families (cat, hat, sat) for reading word chains.",
+      "elof": [
+        "P-LIT 1"
+      ],
+      "ca_plf": []
+    },
+    {
+      "code": "RF.K.2b",
+      "domain": "ELA: Reading Foundational Skills (RF)",
+      "text": "Count, pronounce, blend, and segment syllables in spoken words.",
+      "k2_precursor": "Claps and counts syllables; blends syllables said slowly (ba-na-na) and splits words into syllables. K2 end goal meets the Kindergarten standard.",
+      "k2_lessons": [
+        "k2-u04-l01"
+      ],
+      "k2_depth": "mastered for K2",
+      "k3_handoff": "K3 keeps it as a warm-up and applies it to longer words.",
+      "elof": [
+        "P-LIT 1"
+      ],
+      "ca_plf": [
+        "Reading 2.1"
+      ]
+    },
+    {
+      "code": "RF.K.2c",
+      "domain": "ELA: Reading Foundational Skills (RF)",
+      "text": "Blend and segment onsets and rimes of single-syllable spoken words.",
+      "k2_precursor": "Blends /c/ + at into cat with pictures, then without; splits cat into /c/ ... at.",
+      "k2_lessons": [
+        "k2-u02-l01",
+        "k2-u05-l01",
+        "k2-u06-l01"
+      ],
+      "k2_depth": "mastered for K2",
+      "k3_handoff": "K3 uses onset-rime to read and spell word families.",
+      "elof": [
+        "P-LIT 1"
+      ],
+      "ca_plf": [
+        "Reading 2.2"
+      ]
+    },
+    {
+      "code": "RF.K.2d",
+      "domain": "ELA: Reading Foundational Skills (RF)",
+      "text": "Isolate and pronounce the initial, medial vowel, and final sounds (phonemes) in three-phoneme (consonant-vowel-consonant, or CVC) words. (This does not include CVCs ending with /l/, /r/, or /x/.)",
+      "k2_precursor": "Says the first sound of a word (secure in K2); listens for last sounds; blends 3 sounds into a word out loud; tries splitting 3 sounds with sound boxes.",
+      "k2_lessons": [
+        "k2-u01-l02",
+        "k2-u01-l03",
+        "k2-u02-l02",
+        "k2-u02-l03",
+        "k2-u03-l01",
+        "k2-u03-l02",
+        "k2-u03-l03",
+        "k2-u04-l02",
+        "k2-u04-l03",
+        "k2-u06-l01",
+        "k2-u07-l01",
+        "k2-u08-l01",
+        "k2-u08-l03"
+      ],
+      "k2_depth": "practiced",
+      "k3_handoff": "K3 masters the middle (vowel) sound and reliable splitting of CVC words.",
+      "elof": [
+        "P-LIT 1"
+      ],
+      "ca_plf": [
+        "Reading 2.2"
+      ]
+    },
+    {
+      "code": "RF.K.2e",
+      "domain": "ELA: Reading Foundational Skills (RF)",
+      "text": "Add or substitute individual sounds (phonemes) in simple, one-syllable words to make new words.",
+      "k2_precursor": "Name-change songs and silly first-sound swaps (Banana-fana style) with you modeling; no K2 lesson targets it.",
+      "k2_lessons": [],
+      "k2_depth": "left for K3",
+      "k3_handoff": "K3 teaches sound swapping (cat to hat to hot).",
+      "elof": [
+        "P-LIT 1"
+      ],
+      "ca_plf": [
+        "Reading 2.1",
+        "Reading 2.2"
+      ]
+    },
+    {
+      "code": "RF.K.3",
+      "domain": "ELA: Reading Foundational Skills (RF)",
+      "text": "Know and apply grade-level phonics and word analysis skills in decoding words.",
+      "k2_precursor": "Learns the letter-sound pairs for all consonants and short vowels and builds first words (am, at, sat) with tiles.",
+      "k2_lessons": [
+        "k2-u01-l02",
+        "k2-u01-l03",
+        "k2-u02-l02",
+        "k2-u02-l03",
+        "k2-u03-l01",
+        "k2-u03-l02",
+        "k2-u03-l03",
+        "k2-u04-l02",
+        "k2-u04-l03",
+        "k2-u05-l02",
+        "k2-u05-l03",
+        "k2-u06-l02",
+        "k2-u06-l03",
+        "k2-u07-l02",
+        "k2-u07-l03",
+        "k2-u08-l02",
+        "k2-u08-l03"
+      ],
+      "k2_depth": "practiced",
+      "k3_handoff": "K3 teaches decoding CVC words, high-frequency words and word differences.",
+      "elof": [
+        "P-LIT 3"
+      ],
+      "ca_plf": [
+        "Reading 3.3"
+      ]
+    },
+    {
+      "code": "RF.K.3a",
+      "domain": "ELA: Reading Foundational Skills (RF)",
+      "text": "Demonstrate basic knowledge of one-to-one letter-sound correspondences by producing the primary sound or many of the most frequent sounds for each consonant.",
+      "k2_precursor": "Says the most common sound for each consonant, taught with the letter name. K2 end goal meets the Kindergarten standard.",
+      "k2_lessons": [
+        "k2-u01-l02",
+        "k2-u01-l03",
+        "k2-u02-l02",
+        "k2-u02-l03",
+        "k2-u03-l01",
+        "k2-u03-l02",
+        "k2-u03-l03",
+        "k2-u04-l02",
+        "k2-u04-l03",
+        "k2-u05-l02",
+        "k2-u05-l03",
+        "k2-u06-l02",
+        "k2-u06-l03",
+        "k2-u07-l02",
+        "k2-u07-l03",
+        "k2-u08-l02",
+        "k2-u08-l03"
+      ],
+      "k2_depth": "mastered for K2",
+      "k3_handoff": "K3 keeps the sounds fast and uses them to read and spell.",
+      "elof": [
+        "P-LIT 3"
+      ],
+      "ca_plf": [
+        "Reading 3.3"
+      ]
+    },
+    {
+      "code": "RF.K.3b",
+      "domain": "ELA: Reading Foundational Skills (RF)",
+      "text": "Associate the long and short sounds with the common spellings (graphemes) for the five major vowels.",
+      "k2_precursor": "Says the short sound for each vowel (a, e, i, o, u); knows the letter name is the 'long' sound only by exposure.",
+      "k2_lessons": [
+        "k2-u01-l03",
+        "k2-u02-l02",
+        "k2-u03-l02",
+        "k2-u04-l03",
+        "k2-u05-l02",
+        "k2-u08-l02"
+      ],
+      "k2_depth": "practiced",
+      "k3_handoff": "K3 teaches long vowel sounds with common spellings and uses short vowels in reading.",
+      "elof": [
+        "P-LIT 3"
+      ],
+      "ca_plf": [
+        "Reading 3.3"
+      ]
+    },
+    {
+      "code": "RF.K.3c",
+      "domain": "ELA: Reading Foundational Skills (RF)",
+      "text": "Read common high-frequency words by sight (e.g., the, of, to, you, she, my, is, are, do, does).",
+      "k2_precursor": "Recognizes their own name and a few familiar words in print (environmental print); no high-frequency word teaching in K2.",
+      "k2_lessons": [],
+      "k2_depth": "left for K3",
+      "k3_handoff": "K3 teaches high-frequency words, sounding out the regular parts.",
+      "elof": [
+        "P-LIT 2"
+      ],
+      "ca_plf": [
+        "Reading 3.1"
+      ]
+    },
+    {
+      "code": "RF.K.3d",
+      "domain": "ELA: Reading Foundational Skills (RF)",
+      "text": "Distinguish between similarly spelled words by identifying the sounds of the letters that differ.",
+      "k2_precursor": "Hears that cat and hat differ in the first sound (oral rhyme play); no K2 lesson targets printed word differences.",
+      "k2_lessons": [],
+      "k2_depth": "left for K3",
+      "k3_handoff": "K3 teaches word chains that change one letter.",
+      "elof": [
+        "P-LIT 3"
+      ],
+      "ca_plf": []
+    },
+    {
+      "code": "RF.K.4",
+      "domain": "ELA: Reading Foundational Skills (RF)",
+      "text": "Read emergent-reader texts with purpose and understanding.",
+      "k2_precursor": "Pretend-reads and recites familiar books; points to words in memorized lines; makes their own book in Unit 8.",
+      "k2_lessons": [],
+      "k2_depth": "left for K3",
+      "k3_handoff": "K3 introduces decodable emergent-reader books.",
+      "elof": [
+        "P-LIT 2",
+        "P-LIT 5"
+      ],
+      "ca_plf": [
+        "Reading 1.1",
+        "Reading 5.1"
+      ]
+    },
+    {
+      "code": "RL.K.1",
+      "domain": "ELA: Reading Literature (RL)",
+      "text": "With prompting and support, ask and answer questions about key details in a text.",
+      "k2_precursor": "Answers who, what and where questions about key details during dialogic read-alouds (tagged in k2-u01-l09 and k2-u03-l04; practiced informally in every read-aloud).",
+      "k2_lessons": [
+        "k2-u01-l09",
+        "k2-u03-l04"
+      ],
+      "k2_depth": "introduced",
+      "k3_handoff": "K3 makes it an explicit comprehension goal.",
+      "elof": [
+        "P-LIT 5"
+      ],
+      "ca_plf": [
+        "Reading 4.1"
+      ]
+    },
+    {
+      "code": "RL.K.2",
+      "domain": "ELA: Reading Literature (RL)",
+      "text": "With prompting and support, retell familiar stories, including key details.",
+      "k2_precursor": "Retells a familiar story with beginning, middle and end using story cards; acts stories out.",
+      "k2_lessons": [
+        "k2-u04-l04"
+      ],
+      "k2_depth": "mastered for K2",
+      "k3_handoff": "K3 adds more key details and retelling without cards.",
+      "elof": [
+        "P-LIT 4"
+      ],
+      "ca_plf": [
+        "Reading 4.1",
+        "Listening and Speaking 1.4"
+      ]
+    },
+    {
+      "code": "RL.K.3",
+      "domain": "ELA: Reading Literature (RL)",
+      "text": "With prompting and support, identify characters, settings, and major events in a story.",
+      "k2_precursor": "Names who is in the story and where it happens; draws and tells about a character.",
+      "k2_lessons": [
+        "k2-u03-l04"
+      ],
+      "k2_depth": "practiced",
+      "k3_handoff": "K3 adds major events and comparing characters.",
+      "elof": [
+        "P-LIT 4"
+      ],
+      "ca_plf": [
+        "Reading 4.1"
+      ]
+    },
+    {
+      "code": "RL.K.4",
+      "domain": "ELA: Reading Literature (RL)",
+      "text": "Ask and answer questions about unknown words in a text.",
+      "k2_precursor": "Hears new words explained during read-alouds and uses some in talk.",
+      "k2_lessons": [
+        "k2-u07-l04"
+      ],
+      "k2_depth": "introduced",
+      "k3_handoff": "K3 teaches asking about unknown words.",
+      "elof": [
+        "P-LC 6"
+      ],
+      "ca_plf": [
+        "Listening and Speaking 2.1"
+      ]
+    },
+    {
+      "code": "RL.K.5",
+      "domain": "ELA: Reading Literature (RL)",
+      "text": "Recognize common types of texts (e.g., storybooks, poems).",
+      "k2_precursor": "Hears poems and nursery rhymes alongside storybooks and hears them named as poems (k2-u07-l04).",
+      "k2_lessons": [
+        "k2-u07-l04"
+      ],
+      "k2_depth": "introduced",
+      "k3_handoff": "K3 names text types (storybook, poem, information book).",
+      "elof": [
+        "P-LIT 2"
+      ],
+      "ca_plf": []
+    },
+    {
+      "code": "RL.K.6",
+      "domain": "ELA: Reading Literature (RL)",
+      "text": "With prompting and support, name the author and illustrator of a story and define the role of each in telling the story.",
+      "k2_precursor": "Hears 'the author wrote the words, the illustrator drew the pictures' and points to their names on the cover.",
+      "k2_lessons": [
+        "k2-u06-l04"
+      ],
+      "k2_depth": "introduced",
+      "k3_handoff": "K3 names both and explains each role.",
+      "elof": [
+        "P-LIT 2"
+      ],
+      "ca_plf": [
+        "Reading 1.1"
+      ]
+    },
+    {
+      "code": "RL.K.7",
+      "domain": "ELA: Reading Literature (RL)",
+      "text": "With prompting and support, describe the relationship between illustrations and the story in which they appear (e.g., what moment in a story an illustration depicts).",
+      "k2_precursor": "Finds the picture that shows a sentence in a story ('Nan sat on the bed') and tells words that fit a picture (k2-u02-l09).",
+      "k2_lessons": [
+        "k2-u02-l09"
+      ],
+      "k2_depth": "introduced",
+      "k3_handoff": "K3 makes picture-text links explicit.",
+      "elof": [
+        "P-LIT 5"
+      ],
+      "ca_plf": [
+        "Reading 4.1"
+      ]
+    },
+    {
+      "code": "RL.K.9",
+      "domain": "ELA: Reading Literature (RL)",
+      "text": "With prompting and support, compare and contrast the adventures and experiences of characters in familiar stories.",
+      "k2_precursor": "Links a story to their own life ('Me too!') and says how the characters of two rainy-day stories are alike and different (k2-u01-l09).",
+      "k2_lessons": [
+        "k2-u01-l09"
+      ],
+      "k2_depth": "introduced",
+      "k3_handoff": "K3 compares characters across stories.",
+      "elof": [
+        "P-LIT 5"
+      ],
+      "ca_plf": [
+        "Reading 4.1"
+      ]
+    },
+    {
+      "code": "RL.K.10",
+      "domain": "ELA: Reading Literature (RL)",
+      "text": "Actively engage in group reading activities with purpose and understanding.",
+      "k2_precursor": "Joins in repeated lines, rhymes and poems; stays with longer read-alouds.",
+      "k2_lessons": [
+        "k2-u07-l04"
+      ],
+      "k2_depth": "practiced",
+      "k3_handoff": "K3 continues with longer and more varied texts.",
+      "elof": [
+        "P-LIT 5",
+        "P-ATL 6"
+      ],
+      "ca_plf": [
+        "Reading 5.1",
+        "Reading 5.2"
+      ]
+    },
+    {
+      "code": "RI.K.1",
+      "domain": "ELA: Reading Informational Text (RI)",
+      "text": "With prompting and support, ask and answer questions about key details in a text.",
+      "k2_precursor": "Answers questions about simple information books read aloud (informally).",
+      "k2_lessons": [],
+      "k2_depth": "left for K3",
+      "k3_handoff": "K3 teaches it explicitly with information books.",
+      "elof": [
+        "P-LIT 5"
+      ],
+      "ca_plf": [
+        "Reading 4.2"
+      ]
+    },
+    {
+      "code": "RI.K.2",
+      "domain": "ELA: Reading Informational Text (RI)",
+      "text": "With prompting and support, identify the main topic and retell key details of a text.",
+      "k2_precursor": "Tells what an information book was 'about' in a word or two (informally).",
+      "k2_lessons": [],
+      "k2_depth": "left for K3",
+      "k3_handoff": "K3 teaches it explicitly with information books.",
+      "elof": [
+        "P-LIT 5"
+      ],
+      "ca_plf": [
+        "Reading 4.2"
+      ]
+    },
+    {
+      "code": "RI.K.3",
+      "domain": "ELA: Reading Informational Text (RI)",
+      "text": "With prompting and support, describe the connection between two individuals, events, ideas, or pieces of information in a text.",
+      "k2_precursor": "Talks about cause and effect in everyday events and books.",
+      "k2_lessons": [],
+      "k2_depth": "left for K3",
+      "k3_handoff": "K3 teaches it explicitly with information books.",
+      "elof": [
+        "P-LIT 5"
+      ],
+      "ca_plf": [
+        "Reading 4.2"
+      ]
+    },
+    {
+      "code": "RI.K.4",
+      "domain": "ELA: Reading Informational Text (RI)",
+      "text": "With prompting and support, ask and answer questions about unknown words in a text.",
+      "k2_precursor": "Learns topic words in each unit theme (animals, weather, helpers).",
+      "k2_lessons": [
+        "k2-u07-l09"
+      ],
+      "k2_depth": "introduced",
+      "k3_handoff": "K3 teaches it explicitly with information books.",
+      "elof": [
+        "P-LC 6"
+      ],
+      "ca_plf": [
+        "Listening and Speaking 2.1"
+      ]
+    },
+    {
+      "code": "RI.K.5",
+      "domain": "ELA: Reading Informational Text (RI)",
+      "text": "Identify the front cover, back cover, and title page of a book.",
+      "k2_precursor": "Points to the front cover, back cover and title of their own book (k2-u01-l04).",
+      "k2_lessons": [
+        "k2-u01-l04"
+      ],
+      "k2_depth": "introduced",
+      "k3_handoff": "K3 teaches it explicitly with information books.",
+      "elof": [
+        "P-LIT 2"
+      ],
+      "ca_plf": [
+        "Reading 1.1"
+      ]
+    },
+    {
+      "code": "RI.K.6",
+      "domain": "ELA: Reading Informational Text (RI)",
+      "text": "Name the author and illustrator of a text and define the role of each in presenting the ideas or information in a text.",
+      "k2_precursor": "Hears the words author and illustrator and finds them on a book cover.",
+      "k2_lessons": [
+        "k2-u06-l04"
+      ],
+      "k2_depth": "introduced",
+      "k3_handoff": "K3 names both and explains each role in information books.",
+      "elof": [
+        "P-LIT 2"
+      ],
+      "ca_plf": [
+        "Reading 1.1"
+      ]
+    },
+    {
+      "code": "RI.K.7",
+      "domain": "ELA: Reading Informational Text (RI)",
+      "text": "With prompting and support, describe the relationship between illustrations and the text in which they appear (e.g., what person, place, thing, or idea in the text an illustration depicts).",
+      "k2_precursor": "Points to the part of a photo in a fact book that shows what the words say (k2-u02-l09).",
+      "k2_lessons": [
+        "k2-u02-l09"
+      ],
+      "k2_depth": "introduced",
+      "k3_handoff": "K3 teaches it explicitly with information books.",
+      "elof": [
+        "P-LIT 5"
+      ],
+      "ca_plf": [
+        "Reading 4.2"
+      ]
+    },
+    {
+      "code": "RI.K.8",
+      "domain": "ELA: Reading Informational Text (RI)",
+      "text": "With prompting and support, identify the reasons an author gives to support points in a text.",
+      "k2_precursor": "Answers 'why' questions in everyday talk.",
+      "k2_lessons": [],
+      "k2_depth": "left for K3",
+      "k3_handoff": "K3 teaches it explicitly with information books.",
+      "elof": [
+        "P-LIT 5"
+      ],
+      "ca_plf": [
+        "Reading 4.2"
+      ]
+    },
+    {
+      "code": "RI.K.9",
+      "domain": "ELA: Reading Informational Text (RI)",
+      "text": "With prompting and support, identify basic similarities in and differences between two texts on the same topic (e.g., in illustrations, descriptions, or procedures).",
+      "k2_precursor": "Finds two books about the same thing and says one way they are alike and one way they are different (k2-u01-l09).",
+      "k2_lessons": [
+        "k2-u01-l09"
+      ],
+      "k2_depth": "introduced",
+      "k3_handoff": "K3 teaches it explicitly with information books.",
+      "elof": [
+        "P-LIT 5"
+      ],
+      "ca_plf": [
+        "Reading 4.2"
+      ]
+    },
+    {
+      "code": "RI.K.10",
+      "domain": "ELA: Reading Informational Text (RI)",
+      "text": "Actively engage in group reading activities with purpose and understanding.",
+      "k2_precursor": "Listens to short information books on unit themes.",
+      "k2_lessons": [],
+      "k2_depth": "left for K3",
+      "k3_handoff": "K3 teaches it explicitly with information books.",
+      "elof": [
+        "P-LIT 5",
+        "P-ATL 6"
+      ],
+      "ca_plf": [
+        "Reading 5.1",
+        "Reading 5.2"
+      ]
+    },
+    {
+      "code": "W.K.1",
+      "domain": "ELA: Writing (W)",
+      "text": "Use a combination of drawing, dictating, and writing to compose opinion pieces in which they tell a reader the topic or the name of the book they are writing about and state an opinion or preference about the topic or book (e.g., My favorite book is...).",
+      "k2_precursor": "Names a favorite food or book page and gives a reason with 'because'; draws it and dictates 'I like ___ because ___' (k2-u04-l09).",
+      "k2_lessons": [
+        "k2-u04-l09"
+      ],
+      "k2_depth": "introduced",
+      "k3_handoff": "K3 teaches opinion drawing and writing.",
+      "elof": [
+        "P-LIT 6",
+        "P-LC 5"
+      ],
+      "ca_plf": [
+        "Writing 1.2"
+      ]
+    },
+    {
+      "code": "W.K.2",
+      "domain": "ELA: Writing (W)",
+      "text": "Use a combination of drawing, dictating, and writing to compose informative/explanatory texts in which they name what they are writing about and supply some information about the topic.",
+      "k2_precursor": "Draws and labels pictures with a first-sound letter; dictates facts for their own book.",
+      "k2_lessons": [
+        "k2-u01-l04",
+        "k2-u06-l04",
+        "k2-u07-l09",
+        "k2-u08-l04"
+      ],
+      "k2_depth": "introduced",
+      "k3_handoff": "K3 teaches short informative pieces with a topic and facts.",
+      "elof": [
+        "P-LIT 6"
+      ],
+      "ca_plf": [
+        "Writing 1.2"
+      ]
+    },
+    {
+      "code": "W.K.3",
+      "domain": "ELA: Writing (W)",
+      "text": "Use a combination of drawing, dictating, and writing to narrate a single event or several loosely linked events, tell about the events in the order in which they occurred, and provide a reaction to what happened.",
+      "k2_precursor": "Draws and tells about a character or event; makes their own book with pictures and dictated words.",
+      "k2_lessons": [
+        "k2-u03-l04",
+        "k2-u08-l04"
+      ],
+      "k2_depth": "practiced",
+      "k3_handoff": "K3 adds events in order and a reaction, with more of the child's own writing.",
+      "elof": [
+        "P-LIT 6",
+        "P-LIT 4"
+      ],
+      "ca_plf": [
+        "Writing 1.2",
+        "Listening and Speaking 1.4"
+      ]
+    },
+    {
+      "code": "W.K.5",
+      "domain": "ELA: Writing (W)",
+      "text": "With guidance and support from adults, respond to questions and suggestions from peers and add details to strengthen writing as needed.",
+      "k2_precursor": "After you ask one friendly question about a drawing or dictated words, adds a detail and says what was added (k2-u08-l09).",
+      "k2_lessons": [
+        "k2-u08-l09"
+      ],
+      "k2_depth": "introduced",
+      "k3_handoff": "K3 teaches it with shared writing projects.",
+      "elof": [
+        "P-LIT 6"
+      ],
+      "ca_plf": [
+        "Writing 1.2"
+      ]
+    },
+    {
+      "code": "W.K.6",
+      "domain": "ELA: Writing (W)",
+      "text": "With guidance and support from adults, explore a variety of digital tools to produce and publish writing, including in collaboration with peers.",
+      "k2_precursor": "Short app activities with you; no digital writing goal in K2.",
+      "k2_lessons": [],
+      "k2_depth": "left for K3",
+      "k3_handoff": "K3 teaches it with shared writing projects.",
+      "elof": [
+        "P-LIT 6"
+      ],
+      "ca_plf": []
+    },
+    {
+      "code": "W.K.7",
+      "domain": "ELA: Writing (W)",
+      "text": "Participate in shared research and writing projects (e.g., explore a number of books by a favorite author and express opinions about them).",
+      "k2_precursor": "Joins a shared research project with you: one question, a book with real photos, a look outside, and a team page to share (k2-u07-l09).",
+      "k2_lessons": [
+        "k2-u07-l09"
+      ],
+      "k2_depth": "introduced",
+      "k3_handoff": "K3 teaches it with shared writing projects.",
+      "elof": [
+        "P-LIT 6",
+        "P-ATL 11"
+      ],
+      "ca_plf": []
+    },
+    {
+      "code": "W.K.8",
+      "domain": "ELA: Writing (W)",
+      "text": "With guidance and support from adults, recall information from experiences or gather information from provided sources to answer a question.",
+      "k2_precursor": "Recalls a weather walk to answer 'What did we see?' (k2-u05-l09) and gathers facts from a book and from looking to answer a question (k2-u07-l09).",
+      "k2_lessons": [
+        "k2-u05-l09",
+        "k2-u07-l09"
+      ],
+      "k2_depth": "introduced",
+      "k3_handoff": "K3 teaches it with shared writing projects.",
+      "elof": [
+        "P-ATL 8",
+        "P-LC 5"
+      ],
+      "ca_plf": [
+        "Listening and Speaking 1.4"
+      ]
+    },
+    {
+      "code": "SL.K.1",
+      "domain": "ELA: Speaking and Listening (SL)",
+      "text": "Participate in collaborative conversations with diverse partners about kindergarten topics and texts with peers and adults in small and larger groups.",
+      "k2_precursor": "Talks with you during every lesson and read-aloud; k2-u06-l10 teaches the talk rules.",
+      "k2_lessons": [
+        "k2-u06-l10"
+      ],
+      "k2_depth": "introduced",
+      "k3_handoff": "K3 adds group discussion rules.",
+      "elof": [
+        "P-LC 4"
+      ],
+      "ca_plf": [
+        "Listening and Speaking 1.1",
+        "Listening and Speaking 1.3"
+      ]
+    },
+    {
+      "code": "SL.K.1a",
+      "domain": "ELA: Speaking and Listening (SL)",
+      "text": "Follow agreed-upon rules for discussions (e.g., listening to others and taking turns speaking about the topics and texts under discussion).",
+      "k2_precursor": "Takes turns talking in games and at meals, with reminders.",
+      "k2_lessons": [
+        "k2-u06-l10"
+      ],
+      "k2_depth": "introduced",
+      "k3_handoff": "K3 makes discussion rules explicit.",
+      "elof": [
+        "P-LC 4",
+        "P-ATL 2"
+      ],
+      "ca_plf": [
+        "Listening and Speaking 1.3"
+      ]
+    },
+    {
+      "code": "SL.K.1b",
+      "domain": "ELA: Speaking and Listening (SL)",
+      "text": "Continue a conversation through multiple exchanges.",
+      "k2_precursor": "Keeps a back-and-forth conversation going for several turns (a CDC 5-year milestone).",
+      "k2_lessons": [
+        "k2-u06-l10"
+      ],
+      "k2_depth": "introduced",
+      "k3_handoff": "K3 extends conversations about books and topics.",
+      "elof": [
+        "P-LC 4"
+      ],
+      "ca_plf": [
+        "Listening and Speaking 1.1"
+      ]
+    },
+    {
+      "code": "SL.K.2",
+      "domain": "ELA: Speaking and Listening (SL)",
+      "text": "Confirm understanding of a text read aloud or information presented orally or through other media by asking and answering questions about key details and requesting clarification if something is not understood.",
+      "k2_precursor": "Answers questions about a story they heard and retells it with story cards.",
+      "k2_lessons": [
+        "k2-u04-l04",
+        "k2-u05-l09"
+      ],
+      "k2_depth": "practiced",
+      "k3_handoff": "K3 adds asking for clarification.",
+      "elof": [
+        "P-LC 2",
+        "P-LIT 5"
+      ],
+      "ca_plf": [
+        "Reading 4.1"
+      ]
+    },
+    {
+      "code": "SL.K.3",
+      "domain": "ELA: Speaking and Listening (SL)",
+      "text": "Ask and answer questions in order to seek help, get information, or clarify something that is not understood.",
+      "k2_precursor": "Asks for help in words when stuck and asks who, what and where questions to find out; interviews a family helper (k2-u06-l09).",
+      "k2_lessons": [
+        "k2-u06-l09"
+      ],
+      "k2_depth": "introduced",
+      "k3_handoff": "K3 makes it an explicit speaking goal.",
+      "elof": [
+        "P-LC 3",
+        "P-ATL 11"
+      ],
+      "ca_plf": [
+        "Listening and Speaking 1.1"
+      ]
+    },
+    {
+      "code": "SL.K.4",
+      "domain": "ELA: Speaking and Listening (SL)",
+      "text": "Describe familiar people, places, things, and events and, with prompting and support, provide additional detail.",
+      "k2_precursor": "Describes what they saw on a weather walk and adds a detail when asked (k2-u05-l09); tells about family, home and pets in unit themes.",
+      "k2_lessons": [
+        "k2-u05-l09",
+        "k2-u08-l09"
+      ],
+      "k2_depth": "introduced",
+      "k3_handoff": "K3 makes it an explicit speaking goal.",
+      "elof": [
+        "P-LC 5"
+      ],
+      "ca_plf": [
+        "Listening and Speaking 1.4",
+        "Listening and Speaking 2.1"
+      ]
+    },
+    {
+      "code": "SL.K.5",
+      "domain": "ELA: Speaking and Listening (SL)",
+      "text": "Add drawings or other visual displays to descriptions as desired to provide additional detail.",
+      "k2_precursor": "Draws and tells (Unit 3) and adds pictures to their own book (Unit 8), though those lessons are tagged W.K.3.",
+      "k2_lessons": [
+        "k2-u05-l09",
+        "k2-u08-l09"
+      ],
+      "k2_depth": "introduced",
+      "k3_handoff": "K3 makes it an explicit speaking goal.",
+      "elof": [
+        "P-LIT 6"
+      ],
+      "ca_plf": [
+        "Writing 1.2"
+      ]
+    },
+    {
+      "code": "SL.K.6",
+      "domain": "ELA: Speaking and Listening (SL)",
+      "text": "Speak audibly and express thoughts, feelings, and ideas clearly.",
+      "k2_precursor": "Uses feeling words and speaks clearly enough for most listeners.",
+      "k2_lessons": [],
+      "k2_depth": "left for K3",
+      "k3_handoff": "K3 makes it an explicit speaking goal.",
+      "elof": [
+        "P-LC 5",
+        "P-SE 6"
+      ],
+      "ca_plf": [
+        "Listening and Speaking 1.2"
+      ]
+    },
+    {
+      "code": "L.K.1",
+      "domain": "ELA: Language (L)",
+      "text": "Demonstrate command of the conventions of standard English grammar and usage when writing or speaking.",
+      "k2_precursor": "Prints letters as they learn them and writes their first name; uses position words and longer, more complete sentences in talk.",
+      "k2_lessons": [
+        "k2-u01-l02",
+        "k2-u01-l04",
+        "k2-u02-l02",
+        "k2-u02-l09",
+        "k2-u03-l02",
+        "k2-u03-l03",
+        "k2-u03-l08",
+        "k2-u04-l02",
+        "k2-u04-l03",
+        "k2-u05-l02",
+        "k2-u05-l03",
+        "k2-u05-l04",
+        "k2-u06-l02",
+        "k2-u06-l03",
+        "k2-u06-l09",
+        "k2-u07-l02",
+        "k2-u07-l03",
+        "k2-u08-l03",
+        "k2-u08-l04"
+      ],
+      "k2_depth": "practiced",
+      "k3_handoff": "K3 covers all parts a-f.",
+      "elof": [
+        "P-LC 5",
+        "P-LIT 6"
+      ],
+      "ca_plf": [
+        "Listening and Speaking 3.1",
+        "Listening and Speaking 3.2"
+      ]
+    },
+    {
+      "code": "L.K.1a",
+      "domain": "ELA: Language (L)",
+      "text": "Print many upper- and lowercase letters.",
+      "k2_precursor": "Forms letters freehand, starting with their name; writes their first name; writes numerals 0-5 in math.",
+      "k2_lessons": [
+        "k2-u01-l02",
+        "k2-u01-l04",
+        "k2-u02-l02",
+        "k2-u03-l02",
+        "k2-u03-l03",
+        "k2-u04-l02",
+        "k2-u04-l03",
+        "k2-u05-l02",
+        "k2-u05-l03",
+        "k2-u05-l04",
+        "k2-u06-l02",
+        "k2-u06-l03",
+        "k2-u07-l02",
+        "k2-u07-l03",
+        "k2-u08-l03",
+        "k2-u08-l04"
+      ],
+      "k2_depth": "practiced",
+      "k3_handoff": "K3 teaches printing many upper- and lowercase letters.",
+      "elof": [
+        "P-LIT 6",
+        "P-PMP 3"
+      ],
+      "ca_plf": [
+        "Writing 1.1",
+        "Writing 1.3"
+      ]
+    },
+    {
+      "code": "L.K.1b",
+      "domain": "ELA: Language (L)",
+      "text": "Use frequently occurring nouns and verbs.",
+      "k2_precursor": "Learns and uses theme words (animals, foods, helpers) and action words in play.",
+      "k2_lessons": [],
+      "k2_depth": "left for K3",
+      "k3_handoff": "K3 continues vocabulary and grammar in talk.",
+      "elof": [
+        "P-LC 6"
+      ],
+      "ca_plf": [
+        "Listening and Speaking 2.1"
+      ]
+    },
+    {
+      "code": "L.K.1c",
+      "domain": "ELA: Language (L)",
+      "text": "Form regular plural nouns orally by adding /s/ or /es/ (e.g., dog, dogs; wish, wishes).",
+      "k2_precursor": "Hears and says plurals while counting objects ('one dog, two dogs').",
+      "k2_lessons": [],
+      "k2_depth": "left for K3",
+      "k3_handoff": "K3 practices plurals in talk.",
+      "elof": [
+        "P-LC 5"
+      ],
+      "ca_plf": [
+        "Listening and Speaking 3.2"
+      ]
+    },
+    {
+      "code": "L.K.1d",
+      "domain": "ELA: Language (L)",
+      "text": "Understand and use question words (interrogatives) (e.g., who, what, where, when, why, how).",
+      "k2_precursor": "Answers who, what and where questions in read-alouds; asks questions with who, what, where, when, why and how (k2-u06-l09).",
+      "k2_lessons": [
+        "k2-u06-l09"
+      ],
+      "k2_depth": "introduced",
+      "k3_handoff": "K3 practices asking and answering all question types.",
+      "elof": [
+        "P-LC 2"
+      ],
+      "ca_plf": [
+        "Listening and Speaking 1.1"
+      ]
+    },
+    {
+      "code": "L.K.1e",
+      "domain": "ELA: Language (L)",
+      "text": "Use the most frequently occurring prepositions (e.g., to, from, in, out, on, off, for, of, by, with).",
+      "k2_precursor": "Uses position words (on, under, next to, behind, in front of, between) in the position-words lesson (k2-u03-l08) and the picture-and-words lesson (k2-u02-l09).",
+      "k2_lessons": [
+        "k2-u02-l09",
+        "k2-u03-l08"
+      ],
+      "k2_depth": "introduced",
+      "k3_handoff": "K3 continues prepositions in talk and writing.",
+      "elof": [
+        "P-LC 5",
+        "P-MATH 10"
+      ],
+      "ca_plf": [
+        "Listening and Speaking 2.3",
+        "Geometry 2.1"
+      ]
+    },
+    {
+      "code": "L.K.1f",
+      "domain": "ELA: Language (L)",
+      "text": "Produce and expand complete sentences in shared language activities.",
+      "k2_precursor": "You expand your child's sentences during dialogic reading ('Yes, the big dog ran!').",
+      "k2_lessons": [],
+      "k2_depth": "left for K3",
+      "k3_handoff": "K3 builds and expands sentences, then writes them.",
+      "elof": [
+        "P-LC 5"
+      ],
+      "ca_plf": [
+        "Listening and Speaking 3.1"
+      ]
+    },
+    {
+      "code": "L.K.2",
+      "domain": "ELA: Language (L)",
+      "text": "Demonstrate command of the conventions of standard English capitalization, punctuation, and spelling when writing.",
+      "k2_precursor": "Writes the first-sound letter on a label and picks a letter tile for each sound; no capitals or end marks yet.",
+      "k2_lessons": [
+        "k2-u06-l04",
+        "k2-u08-l03",
+        "k2-u08-l04"
+      ],
+      "k2_depth": "introduced",
+      "k3_handoff": "K3 teaches capitals, end marks and sound spelling.",
+      "elof": [
+        "P-LIT 6"
+      ],
+      "ca_plf": [
+        "Writing 1.2"
+      ]
+    },
+    {
+      "code": "L.K.2a",
+      "domain": "ELA: Language (L)",
+      "text": "Capitalize the first word in a sentence and the pronoun I.",
+      "k2_precursor": "Writes their name with a capital first letter.",
+      "k2_lessons": [],
+      "k2_depth": "left for K3",
+      "k3_handoff": "K3 teaches it in sentence writing.",
+      "elof": [
+        "P-LIT 6"
+      ],
+      "ca_plf": []
+    },
+    {
+      "code": "L.K.2b",
+      "domain": "ELA: Language (L)",
+      "text": "Recognize and name end punctuation.",
+      "k2_precursor": "Hears you point out a period or question mark during print talk.",
+      "k2_lessons": [],
+      "k2_depth": "left for K3",
+      "k3_handoff": "K3 teaches it in reading and writing.",
+      "elof": [
+        "P-LIT 2"
+      ],
+      "ca_plf": []
+    },
+    {
+      "code": "L.K.2c",
+      "domain": "ELA: Language (L)",
+      "text": "Write a letter or letters for most consonant and short-vowel sounds (phonemes).",
+      "k2_precursor": "Writes the first-sound letter on a label (k2-u06-l04) and writes letters in their own book (k2-u08-l04).",
+      "k2_lessons": [
+        "k2-u06-l04",
+        "k2-u08-l04"
+      ],
+      "k2_depth": "introduced",
+      "k3_handoff": "K3 teaches writing a letter for each sound.",
+      "elof": [
+        "P-LIT 6",
+        "P-LIT 3"
+      ],
+      "ca_plf": [
+        "Writing 1.2",
+        "Reading 3.3"
+      ]
+    },
+    {
+      "code": "L.K.2d",
+      "domain": "ELA: Language (L)",
+      "text": "Spell simple words phonetically, drawing on knowledge of sound-letter relationships.",
+      "k2_precursor": "Builds am, at and sat with letter tiles, choosing a tile for each sound (k2-u08-l03).",
+      "k2_lessons": [
+        "k2-u08-l03"
+      ],
+      "k2_depth": "introduced",
+      "k3_handoff": "K3 teaches spelling CVC words with sound boxes.",
+      "elof": [
+        "P-LIT 6"
+      ],
+      "ca_plf": [
+        "Writing 1.2"
+      ]
+    },
+    {
+      "code": "L.K.4",
+      "domain": "ELA: Language (L)",
+      "text": "Determine or clarify the meaning of unknown and multiple-meaning words and phrases based on kindergarten reading and content.",
+      "k2_precursor": "Hears new words explained in read-alouds and themes.",
+      "k2_lessons": [],
+      "k2_depth": "left for K3",
+      "k3_handoff": "K3 teaches word meaning strategies.",
+      "elof": [
+        "P-LC 6"
+      ],
+      "ca_plf": [
+        "Listening and Speaking 2.1"
+      ]
+    },
+    {
+      "code": "L.K.4a",
+      "domain": "ELA: Language (L)",
+      "text": "Identify new meanings for familiar words and apply them accurately (e.g., knowing duck is a bird and learning the verb to duck).",
+      "k2_precursor": "Enjoys word play and silly double meanings in conversation.",
+      "k2_lessons": [],
+      "k2_depth": "left for K3",
+      "k3_handoff": "K3 teaches it explicitly.",
+      "elof": [
+        "P-LC 6"
+      ],
+      "ca_plf": [
+        "Listening and Speaking 2.1"
+      ]
+    },
+    {
+      "code": "L.K.4b",
+      "domain": "ELA: Language (L)",
+      "text": "Use the most frequently occurring inflections and affixes (e.g., -ed, -s, re-, un-, pre-, -ful, -less) as a clue to the meaning of an unknown word.",
+      "k2_precursor": "Uses -s and -ed in talk (sometimes over-regularized, which is normal).",
+      "k2_lessons": [],
+      "k2_depth": "left for K3",
+      "k3_handoff": "K3 teaches it explicitly.",
+      "elof": [
+        "P-LC 5"
+      ],
+      "ca_plf": [
+        "Listening and Speaking 3.2"
+      ]
+    },
+    {
+      "code": "L.K.5",
+      "domain": "ELA: Language (L)",
+      "text": "With guidance and support from adults, explore word relationships and nuances in word meanings.",
+      "k2_precursor": "Sorts pictures and objects into categories (animals, foods, things that go) in k2-u01-l08; learns opposites (big/small, heavy/light) in math lessons.",
+      "k2_lessons": [
+        "k2-u01-l08"
+      ],
+      "k2_depth": "introduced",
+      "k3_handoff": "K3 teaches all four parts a-d.",
+      "elof": [
+        "P-LC 7"
+      ],
+      "ca_plf": [
+        "Listening and Speaking 2.2"
+      ]
+    },
+    {
+      "code": "L.K.5a",
+      "domain": "ELA: Language (L)",
+      "text": "Sort common objects into categories (e.g., shapes, foods) to gain a sense of the concepts the categories represent.",
+      "k2_precursor": "Sorts pictures into categories such as animals and things that go (k2-u01-l08) and sorts objects by one attribute in math.",
+      "k2_lessons": [
+        "k2-u01-l08"
+      ],
+      "k2_depth": "introduced",
+      "k3_handoff": "K3 teaches it explicitly.",
+      "elof": [
+        "P-LC 7"
+      ],
+      "ca_plf": [
+        "Listening and Speaking 2.2",
+        "Algebra and Functions 1.1"
+      ]
+    },
+    {
+      "code": "L.K.5b",
+      "domain": "ELA: Language (L)",
+      "text": "Demonstrate understanding of frequently occurring verbs and adjectives by relating them to their opposites (antonyms).",
+      "k2_precursor": "Uses opposite pairs in measurement lessons (longer/shorter, heavy/light, more/fewer).",
+      "k2_lessons": [],
+      "k2_depth": "left for K3",
+      "k3_handoff": "K3 teaches it explicitly.",
+      "elof": [
+        "P-LC 7"
+      ],
+      "ca_plf": [
+        "Listening and Speaking 2.1"
+      ]
+    },
+    {
+      "code": "L.K.5c",
+      "domain": "ELA: Language (L)",
+      "text": "Identify real-life connections between words and their use (e.g., note places at school that are colorful).",
+      "k2_precursor": "Finds shapes and letters around the house ('shape hunt', 'letter of the day').",
+      "k2_lessons": [],
+      "k2_depth": "left for K3",
+      "k3_handoff": "K3 teaches it explicitly.",
+      "elof": [
+        "P-LC 6"
+      ],
+      "ca_plf": [
+        "Listening and Speaking 2.1"
+      ]
+    },
+    {
+      "code": "L.K.5d",
+      "domain": "ELA: Language (L)",
+      "text": "Distinguish shades of meaning among verbs describing the same general action (e.g., walk, march, strut, prance) by acting out the meanings.",
+      "k2_precursor": "Acts out action words in movement breaks (hop, tiptoe, stomp).",
+      "k2_lessons": [],
+      "k2_depth": "left for K3",
+      "k3_handoff": "K3 teaches it explicitly.",
+      "elof": [
+        "P-LC 7"
+      ],
+      "ca_plf": [
+        "Listening and Speaking 2.1"
+      ]
+    },
+    {
+      "code": "L.K.6",
+      "domain": "ELA: Language (L)",
+      "text": "Use words and phrases acquired through conversations, reading and being read to, and responding to texts.",
+      "k2_precursor": "Uses new theme and book words in talk.",
+      "k2_lessons": [],
+      "k2_depth": "left for K3",
+      "k3_handoff": "K3 continues vocabulary growth.",
+      "elof": [
+        "P-LC 6"
+      ],
+      "ca_plf": [
+        "Listening and Speaking 2.1"
+      ]
+    },
+    {
+      "code": "K.CC.1",
+      "domain": "Math: Counting and Cardinality (CC)",
+      "text": "Count to 100 by ones and by tens.",
+      "k2_precursor": "Rote counts with songs and the calendar: to 20, 30, 40, then 50 by the end of K2; chants 10, 20, 30 only by exposure.",
+      "k2_lessons": [
+        "k2-u01-l05",
+        "k2-u02-l05",
+        "k2-u04-l05",
+        "k2-u06-l05"
+      ],
+      "k2_depth": "practiced",
+      "k3_handoff": "K3 counts to 100 by ones and by tens.",
+      "elof": [
+        "P-MATH 1"
+      ],
+      "ca_plf": [
+        "Number Sense 1.1"
+      ]
+    },
+    {
+      "code": "K.CC.2",
+      "domain": "Math: Counting and Cardinality (CC)",
+      "text": "Count forward beginning from a given number within the known sequence (instead of having to begin at 1).",
+      "k2_precursor": "Starts counting from a number other than 1 on the number path and calendar.",
+      "k2_lessons": [
+        "k2-u02-l05",
+        "k2-u04-l07",
+        "k2-u08-l05"
+      ],
+      "k2_depth": "introduced",
+      "k3_handoff": "K3 counts on from any number to 100.",
+      "elof": [
+        "P-MATH 1"
+      ],
+      "ca_plf": [
+        "Number Sense 1.1"
+      ]
+    },
+    {
+      "code": "K.CC.3",
+      "domain": "Math: Counting and Cardinality (CC)",
+      "text": "Write numbers from 0 to 20. Represent a number of objects with a written numeral 0-20 (with 0 representing a count of no objects).",
+      "k2_precursor": "Reads numerals 0-10, matches them to sets, knows zero means none, writes 0-5.",
+      "k2_lessons": [
+        "k2-u02-l06",
+        "k2-u03-l05",
+        "k2-u04-l06",
+        "k2-u05-l05",
+        "k2-u07-l05",
+        "k2-u08-l05"
+      ],
+      "k2_depth": "practiced",
+      "k3_handoff": "K3 writes numerals 0-20 and matches them to sets to 20.",
+      "elof": [
+        "P-MATH 5"
+      ],
+      "ca_plf": [
+        "Number Sense 1.2"
+      ]
+    },
+    {
+      "code": "K.CC.4",
+      "domain": "Math: Counting and Cardinality (CC)",
+      "text": "Understand the relationship between numbers and quantities; connect counting to cardinality.",
+      "k2_precursor": "Counts objects with one number per object, knows the last number tells how many, and sees 'one more' on five and ten frames.",
+      "k2_lessons": [
+        "k2-u01-l05",
+        "k2-u01-l06",
+        "k2-u01-l07",
+        "k2-u03-l05",
+        "k2-u03-l06",
+        "k2-u03-l09",
+        "k2-u04-l05",
+        "k2-u04-l07",
+        "k2-u05-l05",
+        "k2-u08-l05"
+      ],
+      "k2_depth": "practiced",
+      "k3_handoff": "K3 extends to 20 and to adding and subtracting.",
+      "elof": [
+        "P-MATH 2",
+        "P-MATH 3"
+      ],
+      "ca_plf": [
+        "Number Sense 1.3",
+        "Number Sense 1.4",
+        "Number Sense 1.5"
+      ]
+    },
+    {
+      "code": "K.CC.4a",
+      "domain": "Math: Counting and Cardinality (CC)",
+      "text": "When counting objects, say the number names in the standard order, pairing each object with one and only one number name and each number name with one and only one object.",
+      "k2_precursor": "Touch-and-count, moving each object; counts up to 20 objects accurately by the end of K2.",
+      "k2_lessons": [
+        "k2-u01-l05",
+        "k2-u03-l05",
+        "k2-u04-l05",
+        "k2-u04-l07"
+      ],
+      "k2_depth": "mastered for K2",
+      "k3_handoff": "K3 keeps accuracy with larger and messier sets.",
+      "elof": [
+        "P-MATH 3"
+      ],
+      "ca_plf": [
+        "Number Sense 1.4"
+      ]
+    },
+    {
+      "code": "K.CC.4b",
+      "domain": "Math: Counting and Cardinality (CC)",
+      "text": "Understand that the last number name said tells the number of objects counted. The number of objects is the same regardless of their arrangement or the order in which they were counted.",
+      "k2_precursor": "Answers 'how many?' with the last number counted; sees 1-5 instantly; checks that a spread-out row has the same number.",
+      "k2_lessons": [
+        "k2-u01-l06",
+        "k2-u01-l07",
+        "k2-u03-l05",
+        "k2-u03-l06",
+        "k2-u03-l09",
+        "k2-u04-l05",
+        "k2-u04-l07"
+      ],
+      "k2_depth": "mastered for K2",
+      "k3_handoff": "K3 uses it to solve problems without recounting.",
+      "elof": [
+        "P-MATH 2",
+        "P-MATH 3"
+      ],
+      "ca_plf": [
+        "Number Sense 1.3",
+        "Number Sense 1.5"
+      ]
+    },
+    {
+      "code": "K.CC.4c",
+      "domain": "Math: Counting and Cardinality (CC)",
+      "text": "Understand that each successive number name refers to a quantity that is one larger.",
+      "k2_precursor": "Adds one more to a set and says the next number; takes one away and says one less.",
+      "k2_lessons": [
+        "k2-u05-l05",
+        "k2-u08-l05"
+      ],
+      "k2_depth": "practiced",
+      "k3_handoff": "K3 connects it to counting on and adding 1.",
+      "elof": [
+        "P-MATH 3"
+      ],
+      "ca_plf": [
+        "Number Sense 2.2"
+      ]
+    },
+    {
+      "code": "K.CC.5",
+      "domain": "Math: Counting and Cardinality (CC)",
+      "text": "Count to answer \"how many?\" questions about as many as 20 things arranged in a line, a rectangular array, or a circle, or as many as 10 things in a scattered configuration; given a number from 1-20, count out that many objects.",
+      "k2_precursor": "Counts lines and piles to 15, then 20 things; counts out a set when asked ('Give me 7'). K2 end goal meets most of the Kindergarten standard.",
+      "k2_lessons": [
+        "k2-u01-l05",
+        "k2-u01-l06",
+        "k2-u01-l07",
+        "k2-u02-l05",
+        "k2-u03-l05",
+        "k2-u03-l06",
+        "k2-u04-l05",
+        "k2-u04-l06",
+        "k2-u04-l07",
+        "k2-u06-l05",
+        "k2-u09-l03"
+      ],
+      "k2_depth": "mastered for K2",
+      "k3_handoff": "K3 keeps it secure with scattered sets and arrays to 20.",
+      "elof": [
+        "P-MATH 2",
+        "P-MATH 3"
+      ],
+      "ca_plf": [
+        "Number Sense 1.3",
+        "Number Sense 1.4"
+      ]
+    },
+    {
+      "code": "K.CC.6",
+      "domain": "Math: Counting and Cardinality (CC)",
+      "text": "Identify whether the number of objects in one group is greater than, less than, or equal to the number of objects in another group, e.g., by using matching and counting strategies. (Include groups with up to ten objects.)",
+      "k2_precursor": "Compares two groups by matching one to one and by counting: more, fewer, same, up to 10. K2 end goal meets the Kindergarten standard.",
+      "k2_lessons": [
+        "k2-u01-l08",
+        "k2-u03-l07",
+        "k2-u07-l06"
+      ],
+      "k2_depth": "mastered for K2",
+      "k3_handoff": "K3 keeps it as a tool for story problems.",
+      "elof": [
+        "P-MATH 4"
+      ],
+      "ca_plf": [
+        "Number Sense 2.1"
+      ]
+    },
+    {
+      "code": "K.CC.7",
+      "domain": "Math: Counting and Cardinality (CC)",
+      "text": "Compare two numbers between 1 and 10 presented as written numerals.",
+      "k2_precursor": "Tells which of two numerals is more, checking with objects or the number path.",
+      "k2_lessons": [
+        "k2-u07-l06"
+      ],
+      "k2_depth": "introduced",
+      "k3_handoff": "K3 compares written numerals to 10 without objects.",
+      "elof": [
+        "P-MATH 4",
+        "P-MATH 5"
+      ],
+      "ca_plf": [
+        "Number Sense 2.1",
+        "Number Sense 1.2"
+      ]
+    },
+    {
+      "code": "K.OA.1",
+      "domain": "Math: Operations and Algebraic Thinking (OA)",
+      "text": "Represent addition and subtraction with objects, fingers, mental images, drawings, sounds (e.g., claps), acting out situations, verbal explanations, expressions, or equations.",
+      "k2_precursor": "Acts out add-to and take-from stories with counters, fingers and toys, within 5.",
+      "k2_lessons": [
+        "k2-u06-l06",
+        "k2-u06-l07",
+        "k2-u08-l06"
+      ],
+      "k2_depth": "practiced",
+      "k3_handoff": "K3 adds drawings and simple equations, within 10.",
+      "elof": [
+        "P-MATH 6"
+      ],
+      "ca_plf": [
+        "Number Sense 2.3",
+        "Number Sense 2.4"
+      ]
+    },
+    {
+      "code": "K.OA.2",
+      "domain": "Math: Operations and Algebraic Thinking (OA)",
+      "text": "Solve addition and subtraction word problems, and add and subtract within 10, e.g., by using objects or drawings to represent the problem.",
+      "k2_precursor": "Solves add-to and take-from story problems within 5 by acting them out.",
+      "k2_lessons": [
+        "k2-u06-l06",
+        "k2-u06-l07",
+        "k2-u08-l06"
+      ],
+      "k2_depth": "practiced",
+      "k3_handoff": "K3 solves all kindergarten problem types within 10.",
+      "elof": [
+        "P-MATH 6"
+      ],
+      "ca_plf": [
+        "Number Sense 2.4"
+      ]
+    },
+    {
+      "code": "K.OA.3",
+      "domain": "Math: Operations and Algebraic Thinking (OA)",
+      "text": "Decompose numbers less than or equal to 10 into pairs in more than one way, e.g., by using objects or drawings, and record each decomposition by a drawing or equation (e.g., 5 = 2 + 3 and 5 = 4 + 1).",
+      "k2_precursor": "Finds the partners of 5 with a part-whole mat and fingers.",
+      "k2_lessons": [
+        "k2-u05-l06"
+      ],
+      "k2_depth": "practiced",
+      "k3_handoff": "K3 decomposes numbers to 10 and records with drawings and equations.",
+      "elof": [
+        "P-MATH 6"
+      ],
+      "ca_plf": [
+        "Number Sense 2.3"
+      ]
+    },
+    {
+      "code": "K.OA.4",
+      "domain": "Math: Operations and Algebraic Thinking (OA)",
+      "text": "For any number from 1 to 9, find the number that makes 10 when added to the given number, e.g., by using objects or drawings, and record the answer with a drawing or equation.",
+      "k2_precursor": "Fills ten frames and says how many empty spaces are left (foundation only).",
+      "k2_lessons": [
+        "k2-u04-l07"
+      ],
+      "k2_depth": "introduced",
+      "k3_handoff": "K3 teaches partners of 10.",
+      "elof": [
+        "P-MATH 6"
+      ],
+      "ca_plf": [
+        "Number Sense 2.3"
+      ]
+    },
+    {
+      "code": "K.OA.5",
+      "domain": "Math: Operations and Algebraic Thinking (OA)",
+      "text": "Fluently add and subtract within 5.",
+      "k2_precursor": "Acts out sums and differences within 5 and knows the partners of 5; fluency is not a K2 goal.",
+      "k2_lessons": [],
+      "k2_depth": "left for K3",
+      "k3_handoff": "K3 builds fluency within 5.",
+      "elof": [
+        "P-MATH 6"
+      ],
+      "ca_plf": [
+        "Number Sense 2.4"
+      ]
+    },
+    {
+      "code": "K.NBT.1",
+      "domain": "Math: Number and Operations in Base Ten (NBT)",
+      "text": "Compose and decompose numbers from 11 to 19 into ten ones and some further ones, e.g., by using objects or drawings, and record each composition or decomposition by a drawing or equation (e.g., 18 = 10 + 8); understand that these numbers are composed of ten ones and one, two, three, four, five, six, seven, eight, or nine ones.",
+      "k2_precursor": "Fills a ten frame ('a full ten') and counts sets to 20; teen numbers as ten and some ones is not taught in K2.",
+      "k2_lessons": [],
+      "k2_depth": "left for K3",
+      "k3_handoff": "K3 teaches teen numbers as ten and some ones.",
+      "elof": [
+        "P-MATH 3"
+      ],
+      "ca_plf": [
+        "Number Sense 2.3"
+      ]
+    },
+    {
+      "code": "K.MD.1",
+      "domain": "Math: Measurement and Data (MD)",
+      "text": "Describe measurable attributes of objects, such as length or weight. Describe several measurable attributes of a single object.",
+      "k2_precursor": "Uses words for length, height, weight and capacity (long, tall, heavy, holds more).",
+      "k2_lessons": [
+        "k2-u04-l08",
+        "k2-u06-l08"
+      ],
+      "k2_depth": "practiced",
+      "k3_handoff": "K3 describes several attributes of one object.",
+      "elof": [
+        "P-MATH 8"
+      ],
+      "ca_plf": [
+        "Measurement 1.1"
+      ]
+    },
+    {
+      "code": "K.MD.2",
+      "domain": "Math: Measurement and Data (MD)",
+      "text": "Directly compare two objects with a measurable attribute in common, to see which object has \"more of\"/\"less of\" the attribute, and describe the difference. For example, directly compare the heights of two children and describe one child as taller/shorter.",
+      "k2_precursor": "Compares two objects side by side (lining up the ends) for length and height, by hand or balance for weight, and by pouring for capacity. K2 end goal meets the Kindergarten standard.",
+      "k2_lessons": [
+        "k2-u04-l08",
+        "k2-u06-l08"
+      ],
+      "k2_depth": "mastered for K2",
+      "k3_handoff": "K3 orders objects and starts measuring with units (a 1st grade lead-in).",
+      "elof": [
+        "P-MATH 8"
+      ],
+      "ca_plf": [
+        "Measurement 1.1",
+        "Measurement 1.2"
+      ]
+    },
+    {
+      "code": "K.MD.3",
+      "domain": "Math: Measurement and Data (MD)",
+      "text": "Classify objects into given categories; count the numbers of objects in each category and sort the categories by count. (Limit category counts to be less than or equal to 10.)",
+      "k2_precursor": "Sorts by one attribute and counts each group; makes a 3-column picture graph and says which has most.",
+      "k2_lessons": [
+        "k2-u01-l08",
+        "k2-u06-l08",
+        "k2-u08-l07",
+        "k2-u09-l04",
+        "k2-u09-l06"
+      ],
+      "k2_depth": "practiced",
+      "k3_handoff": "K3 sorts by given categories and orders categories by count.",
+      "elof": [
+        "P-LC 7"
+      ],
+      "ca_plf": [
+        "Algebra and Functions 1.1"
+      ]
+    },
+    {
+      "code": "K.G.1",
+      "domain": "Math: Geometry (G)",
+      "text": "Describe objects in the environment using names of shapes, and describe the relative positions of these objects using terms such as above, below, beside, in front of, behind, and next to.",
+      "k2_precursor": "Finds shapes around the house; uses position words (on, under, next to, behind, in front of, between).",
+      "k2_lessons": [
+        "k2-u03-l08",
+        "k2-u03-l09",
+        "k2-u05-l07",
+        "k2-u07-l07",
+        "k2-u09-l01",
+        "k2-u09-l02"
+      ],
+      "k2_depth": "practiced",
+      "k3_handoff": "K3 uses above, below, beside and full shape names in description.",
+      "elof": [
+        "P-MATH 9",
+        "P-MATH 10"
+      ],
+      "ca_plf": [
+        "Geometry 1.1",
+        "Geometry 2.1"
+      ]
+    },
+    {
+      "code": "K.G.2",
+      "domain": "Math: Geometry (G)",
+      "text": "Correctly name shapes regardless of their orientations or overall size.",
+      "k2_precursor": "Names circle, square, triangle, rectangle (and hexagon) in many sizes and turns, and cube, sphere, cone, cylinder.",
+      "k2_lessons": [
+        "k2-u02-l07",
+        "k2-u05-l07",
+        "k2-u07-l07"
+      ],
+      "k2_depth": "mastered for K2",
+      "k3_handoff": "K3 keeps naming secure with less common examples.",
+      "elof": [
+        "P-MATH 9"
+      ],
+      "ca_plf": [
+        "Geometry 1.1"
+      ]
+    },
+    {
+      "code": "K.G.3",
+      "domain": "Math: Geometry (G)",
+      "text": "Identify shapes as two-dimensional (lying in a plane, \"flat\") or three-dimensional (\"solid\").",
+      "k2_precursor": "Sorts flat shape cards from solid objects (blocks, balls, cans).",
+      "k2_lessons": [
+        "k2-u07-l07"
+      ],
+      "k2_depth": "introduced",
+      "k3_handoff": "K3 uses the words two-dimensional and three-dimensional.",
+      "elof": [
+        "P-MATH 9"
+      ],
+      "ca_plf": [
+        "Geometry 1.1"
+      ]
+    },
+    {
+      "code": "K.G.4",
+      "domain": "Math: Geometry (G)",
+      "text": "Analyze and compare two- and three-dimensional shapes, in different sizes and orientations, using informal language to describe their similarities, differences, parts (e.g., number of sides and vertices/\"corners\") and other attributes (e.g., having sides of equal length).",
+      "k2_precursor": "Counts sides and corners; notices which solids roll, stack or slide.",
+      "k2_lessons": [
+        "k2-u02-l07",
+        "k2-u05-l07",
+        "k2-u07-l07"
+      ],
+      "k2_depth": "practiced",
+      "k3_handoff": "K3 compares shapes using sides, corners and equal sides.",
+      "elof": [
+        "P-MATH 9"
+      ],
+      "ca_plf": [
+        "Geometry 1.1"
+      ]
+    },
+    {
+      "code": "K.G.5",
+      "domain": "Math: Geometry (G)",
+      "text": "Model shapes in the world by building shapes from components (e.g., sticks and clay balls) and drawing shapes.",
+      "k2_precursor": "Builds shapes from straws and dough balls (k2-u02-l07) and draws a square for the end-of-K2 check.",
+      "k2_lessons": [
+        "k2-u02-l07"
+      ],
+      "k2_depth": "introduced",
+      "k3_handoff": "K3 builds and draws shapes as a lesson goal.",
+      "elof": [
+        "P-MATH 9"
+      ],
+      "ca_plf": [
+        "Geometry 1.1"
+      ]
+    },
+    {
+      "code": "K.G.6",
+      "domain": "Math: Geometry (G)",
+      "text": "Compose simple shapes to form larger shapes. For example, \"Can you join these two triangles with full sides touching to make a rectangle?\"",
+      "k2_precursor": "Puts pattern tiles together to make pictures and new shapes.",
+      "k2_lessons": [
+        "k2-u07-l08"
+      ],
+      "k2_depth": "introduced",
+      "k3_handoff": "K3 composes shapes on purpose (two triangles make a square).",
+      "elof": [
+        "P-MATH 9"
+      ],
+      "ca_plf": [
+        "Geometry 1.2"
+      ]
+    }
+  ],
+  "pre_standard_foundations": [
+    {
+      "lesson": "k2-u02-l08",
+      "title": "AB Patterns",
+      "focus": "AB repeating patterns",
+      "why": "Common Core K has no pattern standard; patterning predicts later math and grows into Mathematical Practice 7 (structure) and 1.OA reasoning.",
+      "elof": [
+        "P-MATH 7"
+      ],
+      "ca_plf": [
+        "Algebra and Functions 2.1",
+        "Algebra and Functions 2.2"
+      ]
+    },
+    {
+      "lesson": "k2-u05-l08",
+      "title": "Grow the Pattern: ABB, AAB, ABC",
+      "focus": "ABB, AAB and ABC patterns; naming the part that repeats",
+      "why": "Same as above; naming the repeating unit is an ELOF 60-month indicator.",
+      "elof": [
+        "P-MATH 7"
+      ],
+      "ca_plf": [
+        "Algebra and Functions 2.1",
+        "Algebra and Functions 2.2"
+      ]
+    },
+    {
+      "lesson": "k2-u08-l08",
+      "title": "Pattern Party: Make and Describe",
+      "focus": "Making, describing and translating patterns",
+      "why": "Same as above.",
+      "elof": [
+        "P-MATH 7"
+      ],
+      "ca_plf": [
+        "Algebra and Functions 2.2"
+      ]
+    },
+    {
+      "lesson": "k2-u03-l08",
+      "title": "Where Is It? Position Words",
+      "focus": "Position words (on, under, next to, behind, in front of, between)",
+      "why": "Tagged K.G.1, which includes relative position; it is also the oral-language foundation for prepositions (L.K.1e) and for following directions.",
+      "elof": [
+        "P-MATH 10",
+        "P-LC 5"
+      ],
+      "ca_plf": [
+        "Geometry 2.1",
+        "Listening and Speaking 2.3"
+      ]
+    },
+    {
+      "lesson": "k2-u03-l09",
+      "title": "Animal Parade: First and Last",
+      "focus": "First and last in a line and in a routine (ordinal position)",
+      "why": "No Common Core K standard names first and last; New York pre-K does (NY-PK.CC.6). Tagged K.G.1 (position in a line) and K.CC.4b (the last number said tells how many), and it feeds ordinal words in grade 1.",
+      "elof": [
+        "P-MATH 10",
+        "P-MATH 3"
+      ],
+      "ca_plf": [
+        "Geometry 2.1",
+        "Number Sense 1.3"
+      ]
+    }
+  ]
+}

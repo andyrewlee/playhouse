@@ -1,0 +1,159 @@
+{
+  "id": "g8-m03-l02",
+  "order": 2,
+  "title": "Comparing proportional relationships",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.EE.B.5", "MP3"],
+  "objective": "Your child compares two proportional relationships shown in different ways, such as a distance-time graph against a distance-time equation, a table against a description in words, or two graphs drawn with different scales. They find the unit rate (the slope) of each, change units first when the two use different units, decide which is faster, cheaper or greater, and convince you with numbers rather than with how the lines look.",
+  "objectiveChild": "I can compare two proportional relationships shown in different ways by comparing their unit rates in the same units.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A tape measure",
+    "Tape or chalk for marking lines",
+    "A phone stopwatch",
+    "Index cards",
+    "A marker",
+    "Grid paper",
+    "A ruler",
+    "Colored pencils",
+    "A pencil",
+    "A calculator for checking",
+    "Two packages of the same food in different sizes"
+  ],
+  "vocabulary": [
+    {"word": "representation", "meaning": "One way of showing a relationship: a table, a graph, an equation or a description in words."},
+    {"word": "distance-time graph", "meaning": "A graph with time on the x-axis and distance on the y-axis. Its slope is the speed."},
+    {"word": "convert", "meaning": "Change a measurement to other units, such as kilometers per minute to kilometers per hour."},
+    {"word": "scale", "meaning": "How much each square on a graph's axis stands for, such as 1 meter or 50 meters."}
+  ],
+  "prerequisites": ["g8-m03-l01"],
+  "checks": [
+    {
+      "id": "g8-m03-l02-c1",
+      "prompt": "Draw a line from (0, 0) through (20, 6), with minutes on the x-axis and kilometers on the y-axis. Say: 'This is Ana's bike ride. Ben's ride is d = 0.25t, with d in kilometers and t in minutes. Who rides faster? How much farther does the faster rider go in 1 hour?'",
+      "lookFor": "Ana's slope is 6 ÷ 20 = 0.3 kilometers per minute, more than Ben's 0.25, so Ana is faster. In 60 minutes Ana rides 18 kilometers and Ben rides 15, so Ana goes 3 kilometers farther.",
+      "ifNotYet": "Write 'kilometers per minute' under each rider and find each rate before comparing. For the graph, ask 'How far in 1 minute?' Compare one graph and one equation a day for a week, then ask again.",
+      "standards": ["8.EE.B.5"],
+      "milestone": "All checks right on one day, comparing rates in the same units."
+    },
+    {
+      "id": "g8-m03-l02-c2",
+      "prompt": "Write a table for Pump A: minutes 3, 5, 8 and liters 42, 70, 112. Say: 'Pump B fills a 150-liter tank in 10 minutes. Which pump is faster? Show the unit rate of each.'",
+      "lookFor": "Pump A: 42 ÷ 3 = 14 liters per minute (and 70 ÷ 5 and 112 ÷ 8 give 14 too). Pump B: 150 ÷ 10 = 15 liters per minute. Pump B is faster.",
+      "ifNotYet": "Find each pump's liters for 1 minute and write them side by side with their units. Compare one table and one description a day for a week, then ask again.",
+      "standards": ["8.EE.B.5"],
+      "milestone": "All checks right on one day, comparing rates in the same units."
+    },
+    {
+      "id": "g8-m03-l02-c3",
+      "prompt": "Draw a line from (0, 0) through (30, 4), with minutes on the x-axis and kilometers on the y-axis. Say: 'This is Kayak B. Kayak A paddles 12 kilometers in 2 hours. Rafi says Kayak A is faster, because its rate, 6, is bigger than Kayak B's slope, 4/30. Is Rafi right? Convince him.'",
+      "lookFor": "No. Kayak A goes 6 kilometers per hour, but Kayak B's slope of 4/30 is in kilometers per minute. Kayak B goes 4 kilometers every 30 minutes, so 8 kilometers per hour, faster than 6. Your child converts to the same units before comparing.",
+      "ifNotYet": "Write the units next to every rate before comparing, and ask 'How far does Kayak B go in a whole hour?' Do one 'convince me' with mixed units a day for a week, then ask again.",
+      "standards": ["8.EE.B.5", "MP3"],
+      "milestone": "All checks right on one day, comparing rates in the same units."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m03-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Comparing proportional relationships",
+        "instructions_parent": "Read the problems aloud if that helps. Your child finds each unit rate with its units in the work space before comparing, then writes the answer on the line. Problem 10 shows runner P's graph and then runner Q's; read the numbers on each y-axis.",
+        "items": [
+          {"type": "problem", "text": "Graph A goes through (0, 0) and (5, 15). Equation B is y = 2.8x, in the same units. Which has the greater unit rate?", "answer": "lines", "lines": 1, "work": 0.4},
+          {"type": "problem", "text": "A table has x 4, 10 and y 6, 15. An equation is y = 1.6x. Which has the greater unit rate?", "answer": "lines", "lines": 1, "work": 0.4, "visual": {"kind": "table", "rows": [["x", "4", "10"], ["y", "6", "15"]]}},
+          {"type": "problem", "text": "Phone A downloads 90 megabytes in 6 seconds. Phone B's graph goes through (0, 0) and (4, 64), with seconds on the x-axis and megabytes on the y-axis. Which phone downloads faster?", "answer": "lines", "lines": 1, "work": 0.4},
+          {"type": "problem", "text": "Store A's graph of cost against pounds of apples goes through (0, 0) and (3, 7.5). Store B sells 4 pounds for $11. Which store is cheaper per pound?", "answer": "lines", "lines": 1, "work": 0.4},
+          {"type": "problem", "text": "Swimmer A swims 50 meters in 40 seconds. Swimmer B swims d = 1.3t, with d in meters and t in seconds. Who is faster?", "answer": "lines", "lines": 1, "work": 0.4},
+          {"type": "problem", "text": "Train A goes 1.5 kilometers per minute. Train B goes d = 80t, with d in kilometers and t in hours. Which train is faster?", "answer": "lines", "lines": 1, "work": 0.4},
+          {"type": "problem", "text": "Put these in order from smallest to greatest unit rate: y = 0.9x; a table with x 5 and y 4; a graph through (0, 0) and (2, 2); \"6 for every 5\".", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "A tortoise walks 0.2 meters per second. A snail's graph goes through (0, 0) and (10, 0.15), with minutes on the x-axis and meters on the y-axis. How many times faster is the tortoise?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "Cyclist A rides y = 0.4x and Cyclist B's graph goes through (0, 0) and (5, 1.5), both with minutes and kilometers. How far apart are they after 8 minutes?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "Chidi says runner Q is faster than runner P because Q's line looks steeper, but P's y-axis counts by 5s and Q's by 1s. P's line goes through (0, 0) and (2, 10), and Q's goes through (0, 0) and (2, 6). Is Chidi right?", "answer": "lines", "lines": 2, "visual": [{"kind": "coordinate", "size": 6, "x_step": 1, "y_step": 5, "x_label": "Time", "y_label": "Distance", "points": [{"x": 2, "y": 10, "label": "P"}], "segments": [{"x1": 0, "y1": 0, "x2": 6, "y2": 30}]}, {"kind": "coordinate", "size": 6, "x_step": 1, "y_step": 1, "x_label": "Time", "y_label": "Distance", "points": [{"x": 2, "y": 6, "label": "Q"}], "segments": [{"x1": 0, "y1": 0, "x2": 2, "y2": 6}]}]}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "To compare two proportional relationships, find the unit rate of each in the same units. The greater unit rate is the greater slope.", "show": [{"text": "graph"}, {"text": "equation"}, {"text": "table"}, {"text": "words"}]},
+      {
+        "type": "choose",
+        "say": "Two hikers, with hours on the x-axis and miles on the y-axis. Hiker A's graph goes through (0, 0) and (4, 10). Hiker B walks d = 3t. Who is faster?",
+        "options": [{"text": "Hiker B"}, {"text": "Hiker A"}, {"text": "They are equally fast."}],
+        "answer": 0,
+        "hints": [
+          "What is the slope of Hiker A's line?",
+          "Compare that slope with the number in front of t."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A table shows 2 hours and 9 kilometers, and 6 hours and 27 kilometers. A description says 20 kilometers in 5 hours. Which is faster?",
+        "options": [{"text": "The description"}, {"text": "The table"}, {"text": "They are the same."}],
+        "answer": 1,
+        "hints": [
+          "Find the kilometers per hour in the table.",
+          "Find the kilometers per hour in the description, then compare."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Bus A goes 1.2 kilometers per minute. Bus B goes 66 kilometers per hour. Which bus is faster?",
+        "options": [{"text": "Bus B"}, {"text": "They are the same."}, {"text": "Bus A"}],
+        "answer": 2,
+        "hints": [
+          "Are the two rates in the same units?",
+          "How far does Bus A go in a whole hour of minutes?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Each runner's distance is in meters and time is in seconds. Put the runners in order from slowest to fastest.",
+        "items": [{"text": "d = 3.2t"}, {"text": "Graph through (0, 0) and (2, 7)"}, {"text": "Table: 4 seconds, 15 meters"}, {"text": "4 meters every second"}],
+        "hints": [
+          "Find the meters per second for each runner.",
+          "The speeds are 3.2, 3.5, 3.75 and 4 meters per second, but not in that order. Which is smallest?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each runner: faster or slower than a runner who goes 250 meters per minute? Times are in minutes and distances in meters.",
+        "bins": [{"text": "Faster"}, {"text": "Slower"}],
+        "items": [
+          {"text": "d = 260t", "bin": 0},
+          {"text": "Graph through (0, 0) and (2, 480)", "bin": 1},
+          {"text": "Table: 5 minutes, 1300 meters", "bin": 0},
+          {"text": "1000 meters in 5 minutes", "bin": 1},
+          {"text": "d = 245t", "bin": 1},
+          {"text": "Graph through (0, 0) and (3, 810)", "bin": 0}
+        ],
+        "hints": [
+          "Find the meters per minute for each runner.",
+          "Is that rate more than 250 or less than 250?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Pump B fills 150 liters in 10 minutes. How many liters a minute is that?",
+        "a": 150,
+        "b": 10,
+        "op": "÷",
+        "options": [15, 140, 160],
+        "answer": 15,
+        "hints": [
+          "Divide the liters by the minutes.",
+          "How many 10s make 150?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You compared proportional relationships in graphs, equations, tables and words by their unit rates.",
+        "offscreen": "Find two sizes of the same food at a store. Which has the lower price per ounce? Which line would be steeper on a graph of cost against ounces?"
+      }
+    ]
+  }
+}

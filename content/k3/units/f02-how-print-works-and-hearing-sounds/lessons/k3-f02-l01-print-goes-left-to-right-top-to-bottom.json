@@ -1,0 +1,219 @@
+{
+  "id": "k3-f02-l01",
+  "order": 1,
+  "title": "Print goes left to right, top to bottom",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 3,
+  "standards": ["RF.K.1.a"],
+  "objective": "With any book, your child holds it the right way up, finds the front cover, points to where reading starts on a page (the top line, at the left), sweeps their finger left to right along a line, drops back to the left of the next line (the 'return sweep'), and turns pages one at a time from front to back.",
+  "objectiveChild": "I can show where to start reading, which way to go, and how to turn the pages.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "A picture book with 2 or 3 lines of large print on each page",
+    "Green and red dot stickers, or a green and a red crayon",
+    "Masking tape, or a large sheet of paper and a marker",
+    "A small toy car",
+    "Letter cards m, s and t",
+    "Parts of a book labels (front cover, back cover, title)",
+    "12 sticky notes",
+    "A die",
+    "Paper, a stapler and crayons"
+  ],
+  "manipulatives": ["k3-pr-book-parts"],
+  "vocabulary": [
+    {"word": "cover", "meaning": "The outside of a book. The front cover shows the title."},
+    {
+      "word": "left",
+      "meaning": "The side where we start reading. The green dot shows us the left side."
+    },
+    {"word": "line", "meaning": "One row of words going across the page."},
+    {
+      "word": "return sweep",
+      "meaning": "When we get to the end of a line, we zoom back to the start of the next line."
+    }
+  ],
+  "checks": [
+    {
+      "id": "k3-f02-l01-c1",
+      "prompt": "Hand your child a closed book upside down. 'Show me the front of the book.'",
+      "lookFor": "Your child turns it right way up and shows the front cover.",
+      "ifNotYet": "Needs more time: keep the green and red dots in your read-aloud books and have them point during one book every day this week. Go on to lesson 2, since pointing to words gives more practice with direction, and recheck in a week.",
+      "standards": ["RF.K.1.a"],
+      "milestone": "4 of 4 correct, or 3 of 4 with the miss fixed after one reminder."
+    },
+    {
+      "id": "k3-f02-l01-c2",
+      "prompt": "Open to a page. 'Where do I start reading?'",
+      "lookFor": "Top line, at the left.",
+      "ifNotYet": "Needs more time: keep the green and red dots in your read-aloud books and have them point during one book every day this week. Go on to lesson 2, since pointing to words gives more practice with direction, and recheck in a week.",
+      "standards": ["RF.K.1.a"],
+      "milestone": "4 of 4 correct, or 3 of 4 with the miss fixed after one reminder."
+    },
+    {
+      "id": "k3-f02-l01-c3",
+      "prompt": "'Which way do I go?' (your child shows with their finger)",
+      "lookFor": "Left to right.",
+      "ifNotYet": "Needs more time: keep the green and red dots in your read-aloud books and have them point during one book every day this week. Go on to lesson 2, since pointing to words gives more practice with direction, and recheck in a week.",
+      "standards": ["RF.K.1.a"],
+      "milestone": "4 of 4 correct, or 3 of 4 with the miss fixed after one reminder."
+    },
+    {
+      "id": "k3-f02-l01-c4",
+      "prompt": "'I'm at the end of this line. Where do I go now?'",
+      "lookFor": "Back to the left of the next line down.",
+      "ifNotYet": "Needs more time: keep the green and red dots in your read-aloud books and have them point during one book every day this week. Go on to lesson 2, since pointing to words gives more practice with direction, and recheck in a week.",
+      "standards": ["RF.K.1.a"],
+      "milestone": "4 of 4 correct, or 3 of 4 with the miss fixed after one reminder."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Left to Right",
+        "instructions_parent": "Before your child starts, put a green dot at the left of each row and line. For the matching row, they start at each picture on the left and draw a line across to the same picture on the right. For the short poem, read it aloud slowly while they sweep their finger under each line, starting at the green dot, and swooshes back at the end. On the writing lines, they draw a row of small circles from left to right, like reading.",
+        "items": [
+          {
+            "type": "match-lines",
+            "prompt": "Start on the left. Draw a line across to the same picture.",
+            "left": ["pic:dog", "pic:sun", "pic:car", "pic:fish"],
+            "right": ["pic:fish", "pic:car", "pic:dog", "pic:sun"]
+          },
+          {
+            "type": "free-text",
+            "text": "The sun is up.\nThe cat can run.\nThe dog can play\nin the sun all day."
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Start at the green dot on each line. Draw circles going this way →",
+            "lines": 3
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw the front cover of your favorite book. Point to where the title goes.",
+            "lines": 0
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-book-parts"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Listen to the sound. Tap the picture that starts with it. /o/ Which picture starts with /o/?",
+        "options": [{"picture": "octopus"}, {"picture": "apple"}, {"picture": "egg"}],
+        "answer": 0,
+        "phoneme": "o",
+        "hints": [
+          "Say each picture name slowly. What sound do you hear first?",
+          "Say the sound again, then say each picture name. Which one starts the same way?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/u/ Which picture starts with /u/?",
+        "options": [{"picture": "elephant"}, {"picture": "alligator"}, {"picture": "umbrella"}],
+        "answer": 2,
+        "phoneme": "u",
+        "hints": [
+          "Say each picture name slowly. What sound do you hear first?",
+          "Say the sound again, then say each picture name. Which one starts the same way?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Think about how we read a book. Tap the right arrow. Which way do we read a line of words?",
+        "options": [{"text": "→"}, {"text": "←"}, {"text": "↑"}],
+        "answer": 0,
+        "hints": [
+          "Put your finger where we start reading. Where is it?",
+          "Now move your finger the way we read. Which arrow goes that way?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "We are at the end of a line. Which way do we go next?",
+        "options": [{"text": "↑"}, {"text": "↙"}, {"text": "→"}],
+        "answer": 1,
+        "hints": [
+          "Put your finger where we start reading. Where is it?",
+          "Now move your finger the way we read. Which arrow goes that way?"
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Tell your grown-up how we read a book. Where do we start reading on a page?"
+      },
+      {"type": "say-aloud", "say": "Which way does your finger go along a line?"},
+      {"type": "say-aloud", "say": "What do we do when we get to the end of a line?"},
+      {
+        "type": "order",
+        "say": "These book pages are mixed up. Put them in order.",
+        "items": [
+          {"picture": "seed", "text": "seed"},
+          {"picture": "plant", "text": "plant"},
+          {"picture": "flower", "text": "flower"}
+        ],
+        "hints": [
+          "What happened at the very start?",
+          "What happened at the very end? Put that last, then fill in the middle."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "These book pages are mixed up. Put them in order.",
+        "items": [
+          {"picture": "egg", "text": "egg"},
+          {"picture": "chick", "text": "chick"},
+          {"picture": "chicken", "text": "chicken"}
+        ],
+        "hints": [
+          "What happened at the very start?",
+          "What happened at the very end? Put that last, then fill in the middle."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "These book pages are mixed up. Put them in order.",
+        "items": [
+          {"picture": "cloud", "text": "cloud"},
+          {"picture": "rain", "text": "rain"},
+          {"picture": "rainbow", "text": "rainbow"}
+        ],
+        "hints": [
+          "What happened at the very start?",
+          "What happened at the very end? Put that last, then fill in the middle."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Quick check: think about how we read. Tap the right answer. Which way do we go down a page, from the first line to the last line?",
+        "options": [{"text": "↑"}, {"text": "←"}, {"text": "↓"}],
+        "answer": 2,
+        "hints": [
+          "Put your finger where we start reading. Where is it?",
+          "Now move your finger the way we read. Which arrow goes that way?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which way do we turn the pages, from the front to the back?",
+        "options": [{"text": "←"}, {"text": "↓"}, {"text": "↑"}],
+        "answer": 0,
+        "hints": [
+          "Put your finger where we start reading. Where is it?",
+          "Now move your finger the way we read. Which arrow goes that way?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Be the pointer: Your child uses the 'magic wand' to point under the words while you read, showing where to start, which way to go and when to swoosh back."
+      }
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "id": "g2-l01-l07",
+  "order": 7,
+  "title": "Letters, capitals and formal or informal English",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.2.2.a", "L.2.2.b", "L.2.3.a"],
+  "objective": "Your child capitalizes holidays (Thanksgiving, Labor Day), product names (Sunny Crunch cereal) and geographic names (Lake Erie, the Rocky Mountains), and puts commas after the greeting and the closing of a letter. Your child also compares formal and informal English: the relaxed way we talk and write to friends and family, and the more careful way we talk and write to a teacher, a librarian or someone we don't know well.",
+  "objectiveChild": "I can write a letter with capitals and commas, and choose friendly words or polite words for who will read it.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A real letter, card or envelope from your mail, if you have one",
+    "A calendar",
+    "A map of the United States or a globe",
+    "A cereal box or another food box",
+    "18 index cards or paper squares",
+    "A colored pencil",
+    "An envelope",
+    "A stamp, if you will mail the letter",
+    "Junk mail or flyers",
+    "A timer",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "greeting", "meaning": "The hello at the start of a letter, like Dear Grandpa, with a comma after it."},
+    {"word": "closing", "meaning": "The goodbye at the end of a letter, like Love, or Your friend, with a comma after it."},
+    {"word": "geographic name", "meaning": "The name of a real place, like a city, state, river, lake, mountain or ocean. It starts with a capital letter."},
+    {"word": "informal", "meaning": "Relaxed words we use with friends and family, like Hi! and Thanks a lot!"},
+    {"word": "formal", "meaning": "Careful, polite words we use with a teacher, a librarian or someone we don't know well, like Good morning and Thank you very much."}
+  ],
+  "prerequisites": ["g2-l01-l06", "g2-l01-l05"],
+  "checks": [
+    {
+      "id": "g2-l01-l07-c1",
+      "prompt": "Say this sentence twice and your child writes it: 'On Labor Day we drove to Lake Erie.' Then: 'Write the name of a holiday you like and the name of our state.'",
+      "lookFor": "On Labor Day we drove to Lake Erie. with capitals on Labor Day and Lake Erie, then a holiday and the state name, each with a capital.",
+      "ifNotYet": "Play Capital detective with the calendar, a map and food boxes for a few days, saying why each word gets a capital.",
+      "standards": ["L.2.2.a"],
+      "milestone": "Secure: every holiday and place name capitalized."
+    },
+    {
+      "id": "g2-l01-l07-c2",
+      "prompt": "Say: 'Write the greeting and closing for a letter to your grandma.'",
+      "lookFor": "A greeting such as Dear Grandma, and a closing such as Love, with a capital at the start and a comma after each.",
+      "ifNotYet": "Write a short note to a family member each day for a few days, and check the two commas together before you deliver it.",
+      "standards": ["L.2.2.b"],
+      "milestone": "Secure: commas after both the greeting and the closing."
+    },
+    {
+      "id": "g2-l01-l07-c3",
+      "prompt": "Say: 'Tell me how you'd ask your best friend to borrow a pencil. Now tell me how you'd ask the librarian for help finding a book. What changed?'",
+      "lookFor": "A relaxed request to the friend and a polite, complete request to the librarian, with your child naming one difference, such as please, full sentences or no slang.",
+      "ifNotYet": "Play Who's listening? for a few days, saying the same thing to a pretend friend and a pretend principal.",
+      "standards": ["L.2.3.a"],
+      "milestone": "Secure: both requests fit their listener and your child names one difference."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-l01-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Letters, capitals and formal or informal English",
+        "instructions_parent": "Read each problem aloud if needed. Your child rewrites or marks each sentence, circles formal or informal, and writes a short letter at the end.",
+        "items": [
+          {"type": "problem", "text": "Fix the capitals: we celebrate new year's day in january.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fix the capitals: dina's family drove across the mississippi river.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fix the capitals: Dad bought sparkle bright toothpaste.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which words need capitals? Circle them.\nWe swam in the lake near lake michigan.", "answer": "none"},
+          {"type": "problem", "text": "Add the comma: **Dear Uncle Tomas**", "answer": "none"},
+          {"type": "problem", "text": "Add the comma: **Your nephew**", "answer": "none"},
+          {"type": "choice", "text": "Formal or informal? \"What's up, dude?\"", "choices": ["formal", "informal"]},
+          {"type": "choice", "text": "Formal or informal? \"Thank you for your help, Ms. Okafor.\"", "choices": ["formal", "informal"]},
+          {"type": "problem", "text": "Change this to formal for a note to your teacher: \"Hey, I gotta leave early today.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write a short letter to a friend about a holiday, with a greeting, a closing and both commas.", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Holidays, product names and place names start with capitals. A letter has a comma after the greeting and after the closing.", "show": {"text": "Dear Grandpa,"}},
+      {
+        "type": "choose",
+        "say": "Which sentence is written the right way?",
+        "options": [{"text": "We went to lake erie on labor day."}, {"text": "We went to Lake Erie on Labor Day."}, {"text": "We went to Lake erie on Labor day."}],
+        "answer": 1,
+        "hints": ["Lake Erie is the name of one lake. Labor Day is the name of one holiday. How many words in each name need a capital?", "Every important word in a place name or holiday name gets a capital. Which sentence has four capitals in the names?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is written the right way?",
+        "options": [{"text": "We eat turkey on Thanksgiving."}, {"text": "We eat turkey on thanksgiving."}],
+        "answer": 0,
+        "hints": ["Is Thanksgiving the name of a special day?", "Names of holidays start with a capital. Which sentence has one?"]
+      },
+      {
+        "type": "choose",
+        "say": "Sunny Crunch is the name of a cereal. Which sentence is written the right way?",
+        "options": [{"text": "I love sunny crunch cereal."}, {"text": "I love Sunny Crunch cereal."}, {"text": "I love Sunny Crunch Cereal."}],
+        "answer": 1,
+        "hints": ["Which words are the cereal's own name, and which word just tells what kind of food it is?", "The product's name gets capitals. The word cereal is not part of the name. Which sentence does that?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which greeting is written the right way?",
+        "options": [{"text": "Dear Aunt Rosa,"}, {"text": "Dear Aunt Rosa"}, {"text": "dear aunt rosa,"}],
+        "answer": 0,
+        "hints": ["A greeting needs a mark at the end. Which ones have it?", "It also needs capitals on Dear and on the name. Which choice has the capitals and the comma?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which closing is written the right way?",
+        "options": [{"text": "Your friend."}, {"text": "your friend,"}, {"text": "Your friend,"}],
+        "answer": 2,
+        "hints": ["A closing ends with a comma, not a period. Which ones have a comma?", "The closing starts with a capital, too. Which choice has both?"]
+      },
+      {
+        "type": "sort",
+        "say": "Formal or informal? Sort by who you would say it to: a friend, or the school principal.",
+        "bins": [{"text": "To a friend"}, {"text": "To the principal"}],
+        "items": [{"text": "Hey, what's up?", "bin": 0}, {"text": "Good morning. How are you?", "bin": 1}, {"text": "Yeah, sure!", "bin": 0}, {"text": "Yes, thank you.", "bin": 1}, {"text": "Gotta go, bye!", "bin": 0}, {"text": "May I please be excused?", "bin": 1}],
+        "hints": ["Which ones sound relaxed, like playing at recess? Which sound polite and careful?", "Words like hey, yeah and gotta are informal. Where do they go?"]
+      },
+      {
+        "type": "choose",
+        "say": "You are writing to the town librarian to ask for a book. Which sentence fits best?",
+        "options": [{"text": "Hey, gimme that dino book!"}, {"text": "Could you please help me find a book about dinosaurs?"}],
+        "answer": 1,
+        "hints": ["Is the librarian a close friend, or someone you should speak to politely?", "Which sentence uses please and whole, careful words?"]
+      },
+      {"type": "done", "say": "You used capitals, letter commas, and the right words for the reader! Write a letter to someone.", "offscreen": "Your child writes a short letter to a family member about a holiday or a place they love, with a greeting, a closing and their commas, and you mail it or hand it over together."}
+    ]
+  }
+}

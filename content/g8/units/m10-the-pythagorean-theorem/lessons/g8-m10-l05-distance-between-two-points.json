@@ -1,0 +1,139 @@
+{
+  "id": "g8-m10-l05",
+  "order": 5,
+  "title": "Distance between two points",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.G.B.8", "MP7"],
+  "objective": "Your child finds the straight-line distance between any two points on the coordinate plane. They draw a right triangle whose hypotenuse is the segment between the points, find the horizontal and vertical legs by subtracting coordinates (in any of the four quadrants), and use the Pythagorean theorem. They give exact and rounded answers, compare distances, and solve map problems, seeing the same structure every time: across, up, then a² + b² = c².",
+  "objectiveChild": "I can find the distance between two points on the coordinate plane by drawing a right triangle and using the Pythagorean theorem.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Grid paper with 1 cm squares",
+    "Two coins",
+    "String, about 30 cm",
+    "A ruler marked in centimeters",
+    "Colored pencils",
+    "Paper",
+    "A pencil",
+    "A calculator with a square root key"
+  ],
+  "vocabulary": [
+    {"word": "coordinate plane", "meaning": "A flat grid made by a horizontal x-axis and a vertical y-axis, where every point has an address (x, y)."},
+    {"word": "horizontal distance", "meaning": "How far apart two points are left to right: the difference between their x-coordinates."},
+    {"word": "vertical distance", "meaning": "How far apart two points are up and down: the difference between their y-coordinates."},
+    {"word": "distance between two points", "meaning": "The length of the straight segment that joins them, never negative."},
+    {"word": "origin", "meaning": "The point (0, 0), where the x-axis and the y-axis cross."}
+  ],
+  "prerequisites": ["g8-m10-l03", "g6-m07-l04"],
+  "checks": [
+    {
+      "id": "g8-m10-l05-c1",
+      "prompt": "Say: 'Find the distance between (1, 4) and (9, 10). Then find the distance between (−5, −3) and (7, 2).'",
+      "lookFor": "First: across 8, up 6, so 64 + 36 = 100 and the distance is 10. Second: across 7 − (−5) = 12, up 2 − (−3) = 5, so 144 + 25 = 169 and the distance is 13. Your child sketches the right triangle and finds each leg by subtracting coordinates or counting.",
+      "ifNotYet": "Plot both points on grid paper and draw the right triangle with its square corner. Count the legs before subtracting. Do one pair of points a day for a week, with at least one point in a different quadrant each time, then ask again.",
+      "standards": ["8.G.B.8"],
+      "milestone": "Both checks right on one day, without hints, with the right triangle drawn or described."
+    },
+    {
+      "id": "g8-m10-l05-c2",
+      "prompt": "Say: 'Find the distance between (−2, 0) and (1, 5), exactly and to the nearest tenth. Then explain where the right triangle is and why the theorem works here.'",
+      "lookFor": "Across 3, up 5: 9 + 25 = 34, so √34, about 5.8. The right triangle has its square corner at (1, 0) or at (−2, 5), where a horizontal leg meets a vertical leg; grid lines always meet at right angles, so the segment between the points is the hypotenuse.",
+      "ifNotYet": "Draw the horizontal leg in one color and the vertical leg in another, and put a small square in the corner where they meet. Ask 'Why is that corner always square on a grid?' Do one pair a day for a week, then ask again.",
+      "standards": ["8.G.B.8", "MP7"],
+      "milestone": "Both checks right on one day, without hints, with the right triangle drawn or described."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m10-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Distance between two points",
+        "instructions_parent": "Your child plots the points (on the grids for problems 3 and 7, or roughly in the work space), draws the right triangle, and writes how far across and how far up. They give exact and rounded answers when the distance is not a whole number.",
+        "items": [
+          {"type": "problem", "text": "Find the distance between (2, 1) and (5, 5).", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Find the distance between (−1, −2) and (−1, 7).", "answer": "box", "work": 0.4},
+          {"type": "problem", "text": "Find the distance between (−6, 2) and (2, −4).", "answer": "box", "visual": {"kind": "coordinate", "min": -6, "size": 6, "segments": [], "points": []}},
+          {"type": "problem", "text": "In a video game, Ines's character stands at the origin and a gem sits at (−5, 12). How far away is the gem?", "answer": "box", "work": 0.4},
+          {"type": "problem", "text": "On a hiking map where 1 unit is 100 m, the trailhead is at (3, −2) and a lookout is at (−4, 22). How far apart are they in a straight line, in meters?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Find the distance between (1, 1) and (4, 3), exactly and to the nearest tenth.", "answer": "lines", "lines": 1, "work": 0.4},
+          {"type": "problem", "text": "A triangle has corners A(−3, −1), B(5, −1) and C(5, 5). Find the length of each side and the perimeter.", "answer": "lines", "lines": 1, "visual": {"kind": "coordinate", "min": -5, "size": 5, "segments": [], "points": [{"x": -3, "y": -1, "label": "A"}, {"x": 5, "y": -1, "label": "B"}, {"x": 5, "y": 5, "label": "C"}]}},
+          {"type": "problem", "text": "On a park map, Fatima stands at (2, 2). Is the water fountain at (5, 6) or the swings at (−1, −2) closer to Fatima?", "answer": "lines", "lines": 2, "work": 0.3},
+          {"type": "problem", "text": "A point is 5 units from the origin and its x-coordinate is 3. What could its y-coordinate be?", "answer": "box"},
+          {"type": "problem", "text": "On Dev's sailing club map, where 1 unit is 1 nautical mile, the boat is at (−7, 3) and a lighthouse is at (5, −2). How far is the boat from the lighthouse?", "answer": "box", "work": 0.5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To find the distance between two points, draw a right triangle. The across leg is the difference in x. The up leg is the difference in y. The distance is the hypotenuse.", "show": [{"text": "across: x₂ − x₁"}, {"text": "up: y₂ − y₁"}, {"text": "distance² = across² + up²"}]},
+      {
+        "type": "choose",
+        "say": "Look at the points (1, 2) and (7, 10). How far apart are they across and up?",
+        "options": [{"text": "8 across, 12 up"}, {"text": "6 across, 8 up"}, {"text": "6 across, 12 up"}],
+        "answer": 1,
+        "hints": [
+          "Across means the x-coordinates change. How far is it from x = 1 to x = 7?",
+          "Up means the y-coordinates change. How far is it from y = 2 to y = 10?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is the distance between (1, 2) and (7, 10)?",
+        "options": [{"text": "14"}, {"text": "√14"}, {"text": "10"}],
+        "answer": 2,
+        "hints": [
+          "The legs are 6 and 8. What are their squares?",
+          "Add 36 and 64, then take the square root."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Look at the points (−4, 3) and (8, −2). What is the horizontal distance between them?",
+        "options": [{"text": "12"}, {"text": "4"}, {"text": "−12"}],
+        "answer": 0,
+        "hints": [
+          "Count from x = −4 to x = 0, then from 0 to x = 8. Add the two parts.",
+          "You can also subtract: 8 − (−4). A distance is never negative."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is the distance between (−4, 3) and (8, −2)?",
+        "options": [{"text": "17"}, {"text": "√119"}, {"text": "13"}],
+        "answer": 2,
+        "hints": [
+          "The horizontal leg is 12. How far is it from y = 3 down to y = −2?",
+          "The legs are 12 and 5. Add 144 and 25, then take the square root."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is the distance from the origin (0, 0) to the point (4, 5), to the nearest tenth?",
+        "options": [{"text": "9.0"}, {"text": "6.4"}, {"text": "3.0"}],
+        "answer": 1,
+        "hints": [
+          "The legs are 4 across and 5 up. Should you add the squares or take one away from the other?",
+          "16 + 25 is the distance squared. Between which two perfect squares does it fall?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these points in order from closest to the origin to farthest from the origin.",
+        "items": [{"text": "(3, 4)"}, {"text": "(−6, 0)"}, {"text": "(5, −5)"}, {"text": "(0, −8)"}, {"text": "(−6, 8)"}],
+        "hints": [
+          "Points on an axis are easy: (−6, 0) is 6 away. For the others, add the squares of the coordinates.",
+          "Find each squared distance, such as 5 × 5 + 5 × 5 for (5, −5). A smaller squared distance means closer."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You drew right triangles on the coordinate plane and found the distance between points in every quadrant.",
+        "offscreen": "Draw a simple map of your street or home on grid paper with a coordinate grid. Pick two places and find the straight-line distance between them."
+      }
+    ]
+  }
+}

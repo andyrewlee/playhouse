@@ -1,0 +1,132 @@
+{
+  "id": "g3-s01-l01",
+  "order": 1,
+  "title": "Balanced or unbalanced?",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["3-PS2-1"],
+  "objective": "Your child tests a toy car pulled both ways by cups of coins and finds that equal pulls leave it still while unequal pulls make it roll. They explain that forces can act on something even when it isn't moving, and that unbalanced forces change its motion.",
+  "objectiveChild": "I can tell whether the forces on something are balanced, and say what will happen if they aren't.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "A small toy car that rolls easily",
+    "Two pieces of string, each as long as your arm",
+    "Two paper or plastic cups of the same size",
+    "About 30 coins of the same kind",
+    "Tape",
+    "A scarf or towel",
+    "A die",
+    "Paper, a pencil and a ruler"
+  ],
+  "vocabulary": [
+    { "word": "force", "meaning": "A push or a pull." },
+    { "word": "balanced forces", "meaning": "Pushes and pulls that cancel out, so the motion doesn't change." },
+    { "word": "unbalanced forces", "meaning": "Pushes and pulls that don't cancel out, so the motion changes." },
+    { "word": "friction", "meaning": "The rubbing force between things that touch. It pushes against sliding and rolling." },
+    { "word": "gravity", "meaning": "The force that pulls things down toward the Earth." }
+  ],
+  "prerequisites": ["k3-s01-l01"],
+  "checks": [
+    {
+      "id": "g3-s01-l01-c1",
+      "prompt": "Set up the car with 7 coins in each cup and hold it. Say: 'What will happen when I let go? Why?'",
+      "lookFor": "It will stay still, because the pull on one side is the same as the pull on the other. The forces are balanced.",
+      "ifNotYet": "Pull hands gently against each other, first the same and then harder on one side, and name each one balanced or unbalanced. Then go back to 5 and 5 coins and ask again tomorrow.",
+      "standards": ["3-PS2-1"],
+      "milestone": "Predicts what balanced and unbalanced pulls will do and gives the reason."
+    },
+    {
+      "id": "g3-s01-l01-c2",
+      "prompt": "Say: 'Plan a test to find out how many extra coins it takes to start the car rolling. What will you change? What will you keep the same?'",
+      "lookFor": "Changes only the coins on one side and keeps the car, the table and the other cup the same.",
+      "ifNotYet": "Run a silly unfair test together: change the coins and the table at once. Ask 'Which one made it roll? Can we tell?' Then have your child plan it again with one change.",
+      "standards": ["3-PS2-1"],
+      "milestone": "Predicts what balanced and unbalanced pulls will do and gives the reason."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-s01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Balanced or unbalanced?",
+        "instructions_parent": "Put the reading and drawings away first. Your child writes from memory; read a question aloud if that helps. Arrows that show the size of a push are what to look for in 6.",
+        "items": [
+          { "type": "problem", "text": "What is a force?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "A book is lying still on a table. Name the force pulling it down and the thing pushing it up.", "answer": "lines", "lines": 2 },
+          { "type": "choice", "text": "Two teams pull a rope and the rope doesn't move. Are the forces balanced or unbalanced?", "choices": ["balanced", "unbalanced"] },
+          { "type": "choice", "text": "A toy car has 6 coins pulling it left and 14 coins pulling it right. Which way will it roll?", "choices": ["left", "right", "it won't move"] },
+          { "type": "problem", "text": "Rosa puts 3 more coins in the left cup and 3 more coins in the right cup of a car that is standing still. What will the car do? Why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a box being pushed from both sides so that it stays still. Use arrows to show the pushes.", "answer": "space", "space": 1.4 },
+          { "type": "problem", "text": "Dev says, \"The sled isn't moving, so nothing is pushing or pulling on it.\" Is Dev right? Explain.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "You are pushing a heavy box and it won't slide. Write two different things you could change to make the forces unbalanced.", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "A force is a push or a pull. Let's see what you remember about forces that balance.", "show": [{ "text": "push" }, { "text": "pull" }] },
+      {
+        "type": "choose",
+        "say": "A toy car is pulled left by 5 coins and right by 5 coins. What will it do?",
+        "options": [{ "text": "stay still" }, { "text": "roll left" }, { "text": "roll right" }],
+        "answer": 0,
+        "hints": ["Which side is pulling harder?", "The pulls are the same size, so neither side wins."]
+      },
+      {
+        "type": "choose",
+        "say": "Now it is 4 coins left and 15 coins right. What will it do?",
+        "options": [{ "text": "roll left" }, { "text": "stay still" }, { "text": "roll right" }],
+        "answer": 2,
+        "hints": ["Are the two pulls the same size now?", "It moves toward the stronger pull. Which side has more coins?"]
+      },
+      {
+        "type": "choose",
+        "say": "A cup is sitting still on a table. Which is true?",
+        "options": [
+          { "text": "No forces are on it" },
+          { "text": "Forces are on it, and they balance" },
+          { "text": "Only gravity is on it" }
+        ],
+        "answer": 1,
+        "hints": ["What would happen to the cup if the table vanished?", "Gravity pulls the cup down. Something must be pushing it up just as hard."]
+      },
+      {
+        "type": "sort",
+        "say": "Are the forces balanced or unbalanced?",
+        "bins": [
+          { "text": "Balanced" },
+          { "text": "Unbalanced" }
+        ],
+        "items": [
+          { "text": "a parked car", "bin": 0 },
+          { "text": "a ball starting to roll", "bin": 1 },
+          { "text": "a lamp hanging still", "bin": 0 },
+          { "text": "a bike slowing down", "bin": 1 }
+        ],
+        "hints": ["Is the way it moves changing, or staying the same?", "Starting, stopping, speeding up and slowing down all need unbalanced forces."]
+      },
+      {
+        "type": "choose",
+        "say": "You add 2 coins to both sides of a car that is standing still. What happens?",
+        "options": [{ "text": "It rolls, because the pulls got bigger" }, { "text": "It stays, because the pulls are still equal" }],
+        "answer": 1,
+        "hints": ["Did one side get more than the other?", "Both pulls grew by the same amount. Do they still cancel out?"]
+      },
+      {
+        "type": "choose",
+        "say": "You want to know if a towel slows the car. What should you change?",
+        "options": [
+          { "text": "only what the car rolls on" },
+          { "text": "the car and the coins" },
+          { "text": "everything" }
+        ],
+        "answer": 0,
+        "hints": ["If you change two things, will you know which one mattered?", "A fair test changes one thing: the thing you are asking about."]
+      },
+      { "type": "done", "say": "You know how to tell when forces balance!", "offscreen": "Find three things at home that are standing still. For each one, name a push and a pull that balance." }
+    ]
+  }
+}

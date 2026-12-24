@@ -1,0 +1,149 @@
+{
+  "id": "k1-u08-l2",
+  "order": 2,
+  "title": "Rhyme and Clap Party",
+  "strand": "literacy",
+  "domain": "phonological",
+  "week": 30,
+  "standards": ["RF.K.2.a", "RF.K.2.b"],
+  "skills": ["pa-rhyme-recognize", "pa-syllable-count"],
+  "foundations": ["P-LIT 1"],
+  "objective": "Shows rhyme and syllable skills in a mixed game.",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "Rhyme cards (to print)",
+    "syllable cards (to print)",
+    "a red card and a green card",
+    "4 feeling faces",
+    "a gift bag or pillowcase",
+    "a party hat or paper cup",
+    "a toy drum or pot"
+  ],
+  "manipulatives": ["rhyme-cards", "syllable-cards"],
+  "vocabulary": ["rhyme", "clap", "beat", "party"],
+  "review": [
+    "k1-u02-l1",
+    "k1-u02-l3",
+    "k1-u03-l1",
+    "k1-u04-l1",
+    "k1-u05-l1",
+    "k1-u06-l1",
+    "k1-u07-l1"
+  ],
+  "prerequisites": ["k1-u04-l1", "k1-u06-l1"],
+  "checks": [
+    {
+      "id": "k1-u08-l2-check",
+      "prompt": "On a review day, during the party bag game, note 5 \"thumbs up or down?\" pairs (3 rhymes, 2 not) and 5 claps (your child's name plus 1- and 2-beat words).",
+      "lookFor": "4 of 5 rhyme pairs right and 4 of 5 words clapped right.",
+      "ifNotYet": "Not yet looks like: your child guesses on rhymes, or claps once for every word. Not yet, play one game a day with the Scaffold moves; got it, check again a week later.",
+      "standards": ["RF.K.2.a", "RF.K.2.b"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u08-l2.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Clap and Color",
+        "skill_ids": ["pa-syllable-count"],
+        "instruction_for_parent": "Each picture has 2 balloons. Say its name and clap it together. Your child colors one balloon per clap.",
+        "layout": "grid",
+        "items": [
+          {"picture": "dog", "task": "clap, color 1 balloon"},
+          {"picture": "monkey", "task": "clap, color 2 balloons"},
+          {"picture": "sun", "task": "clap, color 1 balloon"},
+          {"picture": "apple", "task": "clap, color 2 balloons"}
+        ]
+      },
+      {
+        "title": "Rhyme or Not?",
+        "skill_ids": ["pa-rhyme-recognize"],
+        "instruction_for_parent": "Say both picture names. If they rhyme, your child colors the party hat. If not, they leave it white.",
+        "layout": "pairs",
+        "items": [
+          {"pictures": ["cat", "hat"], "task": "color the hat if they rhyme"},
+          {"pictures": ["bee", "tree"], "task": "color the hat if they rhyme"},
+          {"pictures": ["cake", "cup"], "task": "color the hat if they rhyme"},
+          {"pictures": ["goat", "boat"], "task": "color the hat if they rhyme"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. Clap along with them.",
+    "screens": [
+      {"type": "show", "say": "Cat.", "show": {"picture": "cat"}},
+      {
+        "type": "choose",
+        "say": "Which one rhymes with cat?",
+        "hints": [
+          "Hmm, let's listen again. Cat, hat, dog.",
+          "Caaat, haaat. Do they end the same?",
+          "Cat, hat. They rhyme! Tap the hat."
+        ],
+        "praise": "You heard it. Cat and hat end the same.",
+        "parentCard": "Say it together: cat, hat.",
+        "options": [{"picture": "hat"}, {"picture": "dog"}],
+        "answer": 0
+      },
+      {
+        "type": "show",
+        "say": "Clap it with me: mon-key!",
+        "hints": [
+          "Let's say it slowly. Mon-key.",
+          "Clap on mon. Clap on key.",
+          "Mon-key. Clap, clap! Now you."
+        ],
+        "praise": "You clapped two beats for monkey.",
+        "parentCard": "Thumbs-up when your child claps two beats.",
+        "show": {"picture": "monkey"}
+      },
+      {"type": "show", "say": "Goat.", "show": {"picture": "goat"}},
+      {
+        "type": "choose",
+        "say": "Which one rhymes with goat?",
+        "hints": [
+          "Hmm, let's listen again. Goat, sun, boat.",
+          "Gooat, booat. Do they end the same?",
+          "Goat, boat. They rhyme! Tap the boat."
+        ],
+        "praise": "Goat and boat end the same. You heard it!",
+        "parentCard": "Ask: Does goat rhyme with sun?",
+        "options": [{"picture": "sun"}, {"picture": "boat"}],
+        "answer": 1
+      },
+      {
+        "type": "show",
+        "say": "Now clap your name with me!",
+        "hints": [
+          "Let's say your name slowly.",
+          "Clap with your grown-up on each beat.",
+          "Say it and clap it together. Now you."
+        ],
+        "praise": "You clapped the beats in your name.",
+        "parentCard": "Clap your child's name together. Thumbs-up when they clap.",
+        "show": {"picture": "girl"}
+      },
+      {
+        "type": "choose",
+        "say": "Which one has two claps?",
+        "hints": [
+          "Say them slowly. Cat. Mon... key. Which is longer?",
+          "Clap cat, then clap monkey. Which one has two claps?",
+          "Mon-key. Two claps! Tap the monkey."
+        ],
+        "praise": "Mon-key: two claps!",
+        "parentCard": "Ask: How many claps for cat?",
+        "options": [{"picture": "cat"}, {"picture": "monkey"}],
+        "answer": 1
+      },
+      {
+        "type": "done",
+        "say": "All done! Next time we have a word party with cards.",
+        "offscreen": "Party bag rhyme and clap game"
+      }
+    ]
+  }
+}

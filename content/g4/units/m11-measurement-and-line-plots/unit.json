@@ -1,0 +1,94 @@
+{
+  "id": "g4-m11",
+  "number": 11,
+  "title": "Measurement and line plots",
+  "theme": "Know how big the units are and convert larger units into smaller ones in two-column tables, solve measurement and money problems with diagrams, use the area and perimeter formulas to find missing sides, and make line plots in eighths to add and subtract fractions.",
+  "lessons": ["g4-m11-l01", "g4-m11-l02", "g4-m11-l03", "g4-m11-l04", "g4-m11-l05", "g4-m11-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g4-m11-check-01",
+      "prompt": "Say: 'Make a two-column table with kilometers on the left and meters on the right, for 1 to 4 kilometers. Then tell me how many grams are in 5 kilograms.'",
+      "lookFor": "1,000 m; 2,000 m; 3,000 m; 4,000 m, with the columns labeled, and 5,000 g.",
+      "ifNotYet": "Revisit g4-m11-l01. Play Table Race (in lesson 1) for a week with a different metric pair each day, then ask this item again on a new day.",
+      "standards": ["4.MD.A.1"],
+      "lessons": ["g4-m11-l01"]
+    },
+    {
+      "id": "g4-m11-check-02",
+      "prompt": "Say: 'A rug is 7 feet long and 5 feet wide. What is its area? What is its perimeter? Tell me which formula you used for each.'",
+      "lookFor": "Area 35 square feet (7 × 5) and perimeter 24 feet (2 × 7 + 2 × 5), with the formula named for each.",
+      "ifNotYet": "Revisit g4-m11-l05. Draw one rectangle a day on grid paper for a week, coloring the inside for area and tracing the edge for perimeter, then ask again.",
+      "standards": ["4.MD.A.3"],
+      "lessons": ["g4-m11-l05"]
+    },
+    {
+      "id": "g4-m11-check-03",
+      "prompt": "Say: 'A jug holds 2 liters of milk. Each glass holds 250 milliliters. How many glasses can you fill? Draw a diagram.'",
+      "lookFor": "8 glasses, because 2 L is 2,000 mL and 2,000 ÷ 250 = 8 (4 glasses for each liter), with a bar or number line.",
+      "ifNotYet": "Revisit g4-m11-l03. Do Kitchen Measure Problems (in lesson 3) twice in a week, pouring real water, then ask again.",
+      "standards": ["4.MD.A.2"],
+      "lessons": ["g4-m11-l03"]
+    },
+    {
+      "id": "g4-m11-check-04",
+      "prompt": "Give your child these pencil lengths in inches: 3 1/2, 3 3/4, 3 1/2, 3 7/8, 4, 3 1/4. Say: 'Make a line plot from 3 to 4 inches in eighths. How many pencils are 3 1/2 inches?'",
+      "lookFor": "A line from 3 to 4 with 9 eighth marks, Xs at 3 2/8, 3 4/8 (two), 3 6/8, 3 7/8 and 4, and 2 pencils at 3 1/2 inches.",
+      "ifNotYet": "Revisit g4-m11-l06. Copy the ruler's marks onto a paper strip and plot 5 measurements a day for a week, renaming each one in eighths first.",
+      "standards": ["4.MD.B.4"],
+      "lessons": ["g4-m11-l06"]
+    },
+    {
+      "id": "g4-m11-check-05",
+      "prompt": "Say: 'How many minutes are in 3 hours 20 minutes? How many ounces are in 4 pounds?'",
+      "lookFor": "200 minutes (180 + 20) and 64 ounces (4 × 16).",
+      "ifNotYet": "Revisit g4-m11-l02. Read one package weight and one real time each day for a week and convert them, then ask again.",
+      "standards": ["4.MD.A.1"],
+      "lessons": ["g4-m11-l02"]
+    },
+    {
+      "id": "g4-m11-check-06",
+      "prompt": "Say: 'A game lasts 3/4 of an hour. A snack costs $1.65 and a drink costs $2.50. How many minutes is the game? How much change do you get from $5 for the snack and the drink?'",
+      "lookFor": "45 minutes (3 × 15) and $0.85 in change ($1.65 + $2.50 = $4.15, and $5.00 − $4.15 = $0.85).",
+      "ifNotYet": "Revisit g4-m11-l04. Play Quarter Clock Race and Corner Store (in lesson 4) over a week, then ask again.",
+      "standards": ["4.MD.A.2"],
+      "lessons": ["g4-m11-l04"]
+    },
+    {
+      "id": "g4-m11-check-07",
+      "prompt": "Say: 'A rectangle has an area of 54 square centimeters and one side of 6 centimeters. How long is the other side? A different rectangle has a perimeter of 32 meters and a length of 10 meters. How wide is it?'",
+      "lookFor": "9 cm, because 6 × 9 = 54. 6 m, because half of 32 is 16 and 16 − 10 = 6.",
+      "ifNotYet": "Revisit g4-m11-l05. Play Missing Side Cards (in lesson 5) for a week, checking each side by putting it back in the formula.",
+      "standards": ["4.MD.A.3"],
+      "lessons": ["g4-m11-l05"]
+    },
+    {
+      "id": "g4-m11-check-08",
+      "prompt": "Using the pencil plot from item 4, say: 'How much longer is the longest pencil than the shortest? If you put the two 3 1/2 inch pencils end to end, how long is that?'",
+      "lookFor": "3/4 inch (4 − 3 1/4), and 7 inches (3 1/2 + 3 1/2).",
+      "ifNotYet": "Revisit g4-m11-l06. Count eighth jumps on the plot for differences, and add wholes and fractions separately for totals. Practice with Shoe Plot (in lesson 6) for a week.",
+      "standards": ["4.MD.B.4"],
+      "lessons": ["g4-m11-l06"]
+    },
+    {
+      "id": "g4-m11-check-m1",
+      "prompt": "Say: 'A table top is 2 meters long and 80 centimeters wide. What is its perimeter in centimeters? What is its area in square centimeters?'",
+      "lookFor": "2 m changed to 200 cm first; perimeter 560 cm (2 × 200 + 2 × 80) and area 16,000 square centimeters (200 × 80).",
+      "ifNotYet": "Revisit g4-m11-l01 and g4-m11-l05. Each day for a week, measure one rectangle that is longer than a meter, write its length in centimeters and find its perimeter. Try the item again in a week.",
+      "standards": ["4.MD.A.1", "4.MD.A.3"],
+      "lessons": ["g4-m11-l01", "g4-m11-l05"]
+    },
+    {
+      "id": "g4-m11-check-m2",
+      "prompt": "Show a line plot of how much water 6 plants got in liters: Xs at 1/4, 1/4, 1/2, 1/2, 1/2 and 1. Say: 'How much more water did the plant that got the most get than a plant that got the least, in milliliters? How many liters did the three 1/2 liter plants get together?'",
+      "lookFor": "3/4 L, which is 750 mL (1 − 1/4 = 3/4, and 3/4 of 1,000 mL is 750 mL). The three 1/2 liter plants got 1 1/2 L together.",
+      "ifNotYet": "Revisit g4-m11-l04 and g4-m11-l06. Make a small plot of water poured into cups each day for a week, find one difference from the plot and change it into milliliters. Try the item again in a week.",
+      "standards": ["4.MD.A.2", "4.MD.B.4"],
+      "lessons": ["g4-m11-l04", "g4-m11-l06"]
+    }
+  ]
+}

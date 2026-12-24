@@ -1,0 +1,296 @@
+{
+  "id": "g6-s04-l02",
+  "order": 2,
+  "title": "Stored energy",
+  "strand": "science",
+  "domain": "Science",
+  "standards": [
+    "MS-PS3-2",
+    "MS-PS3-5"
+  ],
+  "objective": "Your child drops balls, squeezes magnets that push apart and launches things with a rubber band. They model how energy is stored when things that act on each other are moved, and argue that when kinetic energy changes, energy has moved to or from the object.",
+  "objectiveChild": "I can say where energy is stored, and who gave and who got it when motion changes.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A tennis ball",
+    "A basketball or soccer ball",
+    "Two ring magnets and a pencil, or two bar magnets",
+    "A rubber band and a small ball of foil",
+    "A tape measure and tape",
+    "Coins and a book",
+    "20 dried beans, a die and three bowls"
+  ],
+  "vocabulary": [
+    {
+      "word": "potential energy",
+      "meaning": "Energy that is stored in how things that push or pull on each other are arranged."
+    },
+    {
+      "word": "kinetic energy",
+      "meaning": "The energy of motion."
+    },
+    {
+      "word": "transfer",
+      "meaning": "To pass from one thing to another."
+    },
+    {
+      "word": "friction",
+      "meaning": "The force between surfaces that rub. It turns motion into warmth."
+    },
+    {
+      "word": "reservoir",
+      "meaning": "A lake that people made to store water."
+    }
+  ],
+  "prerequisites": [
+    "g6-s04-l01",
+    "g6-s03-l03"
+  ],
+  "checks": [
+    {
+      "id": "g6-s04-l02-c1",
+      "prompt": "Say: 'I push two magnets together when they want to push apart, and hold them. Draw where the energy is. Then draw what happens when I let go.'",
+      "lookFor": "Energy is stored in the pair of magnets while they're held close. When they're let go it becomes motion, and in the end warmth and a little sound.",
+      "ifNotYet": "Do it by hand, slowly, with eyes closed. Ask 'When are you working hardest? So when is the most being stored?' Then compare it with lifting a bag.",
+      "standards": [
+        "MS-PS3-2"
+      ],
+      "milestone": "Models stored energy and explains who gave and who got energy when motion changes."
+    },
+    {
+      "id": "g6-s04-l02-c2",
+      "prompt": "Say: 'A hockey puck slows down and stops. My friend says its energy ran out. Do you agree? What is your evidence?'",
+      "lookFor": "No. It was passed to the ice, the puck and the air, as warmth and sound. Evidence such as rubbing hands together, or the sound of it sliding.",
+      "ifNotYet": "Play Energy Detectives for a few minutes a day, and always finish with 'And who has it now?'",
+      "standards": [
+        "MS-PS3-5"
+      ],
+      "milestone": "Models stored energy and explains who gave and who got energy when motion changes."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g6-s04-l02.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Stored energy",
+        "instructions_parent": "In 3, ask your child to act out both pairs of magnets with their hands. In 8, look for a reason that follows the energy from step to step.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "What is potential energy?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Which stores more energy: a book on a low shelf or the same book on a high shelf? Where did the extra energy come from?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Two magnets are held so that they pull together. Is more energy stored when they're close or when they're far apart? What about two magnets that push apart?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "A child is on a swing. Where is the kinetic energy greatest? Where is the stored energy greatest?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "A ball is dropped from 100 centimeters and bounces to 55. What fraction of its energy did it keep? Where is the rest?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "A rolling cart crashes into a still cart. The first one slows down and the second one speeds up. Explain it with *gave* and *got*.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Draw a stretched slingshot, the pebble flying and the pebble at rest in the grass. Under each one, say where the energy is.",
+            "answer": "space",
+            "space": 1.9
+          },
+          {
+            "type": "problem",
+            "text": "An inventor says that her machine lifts water with a pump, lets it fall through a wheel, and uses the wheel to run the pump forever, with power left over. What would you tell her?",
+            "answer": "lines",
+            "lines": 4
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Lifting, stretching and squeezing store energy. Letting go turns it into motion.",
+        "show": [
+          {
+            "text": "stored"
+          },
+          {
+            "text": "moving"
+          },
+          {
+            "text": "warmth and sound"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which book has the most stored energy?",
+        "options": [
+          {
+            "text": "On the floor"
+          },
+          {
+            "text": "On the middle shelf"
+          },
+          {
+            "text": "On the top shelf"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Which one took the most lifting?",
+          "Farther from the Earth means more is stored."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two magnets push apart. When is the most energy stored?",
+        "options": [
+          {
+            "text": "When they are squeezed close together"
+          },
+          {
+            "text": "When they are far apart"
+          },
+          {
+            "text": "It is always the same"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Which way do you have to push hard?",
+          "Your push stores the energy, and it's hardest close up."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A swing is at its lowest point. What is true?",
+        "options": [
+          {
+            "text": "It has the most stored energy"
+          },
+          {
+            "text": "It has the most moving energy"
+          },
+          {
+            "text": "It has no energy"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Where does it go fastest?",
+          "At the bottom, the stored energy has turned into motion."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Mostly stored or mostly moving?",
+        "bins": [
+          {
+            "text": "Stored"
+          },
+          {
+            "text": "Moving"
+          }
+        ],
+        "items": [
+          {
+            "text": "a stretched slingshot",
+            "bin": 0
+          },
+          {
+            "text": "a rolling marble",
+            "bin": 1
+          },
+          {
+            "text": "water behind a dam",
+            "bin": 0
+          },
+          {
+            "text": "a flying arrow",
+            "bin": 1
+          },
+          {
+            "text": "a wound-up toy",
+            "bin": 0
+          }
+        ],
+        "hints": [
+          "Is it moving right now?",
+          "Something held, wound or lifted is storing energy."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A ball bounces lower each time. Where does the energy go?",
+        "options": [
+          {
+            "text": "It is destroyed"
+          },
+          {
+            "text": "Into the floor, the ball and the air, as warmth and sound"
+          },
+          {
+            "text": "Back into your hand"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "What do you hear when it hits?",
+          "Energy is passed on, never destroyed."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A skateboard speeds up as it rolls down a ramp. Who gave the energy?",
+        "options": [
+          {
+            "text": "It came from nowhere"
+          },
+          {
+            "text": "The wheels made it"
+          },
+          {
+            "text": "It was stored when the skateboard was lifted up there"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "How did the skateboard get to the top?",
+          "The lifting stored energy, and now it's turning into motion."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You can follow the energy!",
+        "offscreen": "Watch something stop today. Ask: who got its energy?"
+      }
+    ]
+  }
+}

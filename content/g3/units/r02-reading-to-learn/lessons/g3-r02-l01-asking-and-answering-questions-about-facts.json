@@ -1,0 +1,183 @@
+{
+  "id": "g3-r02-l01",
+  "order": 1,
+  "title": "Asking and answering questions about facts",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.3.1", "RI.3.10"],
+  "objective": "Your child asks and answers questions about a science text on bats and points to the exact sentences that prove each answer. They learn that some answers sit in one sentence and others must be put together from two places in the text. They also read part of a grade 3 science text aloud on their own.",
+  "objectiveChild": "I can ask and answer questions about a science text and point to the sentences that prove my answer.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The text Bats: Masters of the Night Sky in this lesson, printed or copied in large type",
+    "Four index cards with a bat claim written on each",
+    "Sticky notes",
+    "A pencil",
+    "A flashlight",
+    "10 pennies or buttons"
+  ],
+  "vocabulary": [
+    {"word": "evidence", "meaning": "The exact words in a text that prove an answer is right."},
+    {"word": "mammal", "meaning": "An animal with hair or fur that feeds its babies milk."},
+    {"word": "echolocation", "meaning": "Finding things by making sounds and listening for the echoes that bounce back."},
+    {"word": "hibernate", "meaning": "To spend the winter in a deep, long sleep."},
+    {"word": "infer", "meaning": "To put clues from the text together to work out something it does not say in one sentence."}
+  ],
+  "prerequisites": ["g3-r01-l01"],
+  "checks": [
+    {
+      "id": "g3-r02-l01-c1",
+      "prompt": "Ask: 'How does a bat find a moth in the dark? Show me the sentences that prove it.'",
+      "lookFor": "It makes high squeaks, the sound bounces off the moth and comes back as an echo, and the echo tells the bat where the moth is. Your child points to the sentences in the echolocation paragraph.",
+      "ifNotYet": "Reread the paragraph that starts 'How do bats find food in the dark?' one sentence at a time. After each sentence ask 'What does the bat do now?' Then ask the question again.",
+      "standards": ["RI.3.1"],
+      "milestone": "Answers a how question about a science text with the sentences that prove it, without help."
+    },
+    {
+      "id": "g3-r02-l01-c2",
+      "prompt": "Ask: 'Why are bats good news for farmers? The text never says it in one sentence. Which two facts do you put together?'",
+      "lookFor": "Bats eat hundreds of insects a night, and many of those insects eat crops, so bats protect the crops. Your child points to both facts.",
+      "ifNotYet": "Put a sticky note on 'one bat can catch hundreds of insects' and another on 'many of those insects eat crops'. Ask 'What do these two notes tell us together?'",
+      "standards": ["RI.3.1"],
+      "milestone": "Puts two facts from the text together to answer a why question, and points to both."
+    },
+    {
+      "id": "g3-r02-l01-c3",
+      "prompt": "Ask your child to read the paragraph that starts 'Bats eat many different foods' aloud on their own, then tell you two foods bats eat.",
+      "lookFor": "Reads the paragraph with no more than two or three words of help, and names two of insects, fruit and nectar.",
+      "ifNotYet": "Echo read the paragraph: you read a sentence, your child reads it back. Then your child reads it alone again on day 2.",
+      "standards": ["RI.3.10"],
+      "milestone": "Reads a grade 3 science paragraph on their own and can retell what it says."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-r02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Asking and answering questions about facts",
+        "instructions_parent": "Reread the text together; this time your child reads the paragraphs about food and about winter on their own. Read each question aloud; your child writes the answer and the paragraph number of the proof.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Kwame's little brother thinks bats are birds. What kind of animal is a bat, really?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Mei's family found a bat sleeping in their attic one summer morning. Name three other places bats rest during the day.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What does a bat's echo tell it about an insect?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What do nectar bats carry from flower to flower?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Mr. Okafor sees bats over his garden every July but never in January. Where might they be in January?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why is a bat flapping its wings \"really moving its hands\"?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Why do many bats leave or hibernate in winter? Use two paragraphs.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Lupe's grandpa grows corn and wants to build a bat house by his field. How could it help his corn? Use two paragraphs.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Write a right there question about the text and answer it with proof.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a question this text does NOT answer. Where could you look for the answer?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Bats: Masters of the Night Sky together before this game. Your child answers questions about it and chooses the sentence that proves each answer.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Good readers ask questions about facts, then prove each answer with the words. Some answers are right there in one sentence. Others you put together from two places.",
+        "show": {"text": "Question, answer, proof"}
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence proves that a bat is a mammal?",
+        "options": [
+          {"text": "Bats come out at night."},
+          {"text": "They have fur, and mother bats feed their babies milk."},
+          {"text": "A bat makes high squeaks."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Think about what all mammals have, like dogs and people.",
+          "Mammals have fur and feed their babies one special food. Which sentence tells about that?"
+        ],
+        "praise": "Yes. Fur and milk for babies are what make an animal a mammal."
+      },
+      {
+        "type": "choose",
+        "say": "Why does hanging upside down help a bat?",
+        "options": [
+          {"text": "It keeps the bat warm."},
+          {"text": "It helps the bat see in the dark."},
+          {"text": "It lets the bat take off quickly by letting go."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Find the paragraph about where bats rest during the day.",
+          "The text says what a bat does when it wants to fly. What does it simply do?"
+        ],
+        "praise": "Right. A bat just lets go and drops into flight. You found the proof."
+      },
+      {
+        "type": "choose",
+        "say": "A friend says bats are blind. What does the text say?",
+        "options": [
+          {"text": "Bats can see, but in the dark their ears do most of the work."},
+          {"text": "Bats are blind, so they use echoes."},
+          {"text": "The text does not say anything about seeing."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Look at the end of the paragraph about echoes.",
+          "Find the sentence that starts 'And bats are not'. What does it say next?"
+        ],
+        "praise": "Yes. The text says bats are not blind. Checking the words beat the guess."
+      },
+      {
+        "type": "choose",
+        "say": "Why do farmers like bats? Which two facts do you put together?",
+        "options": [
+          {"text": "Bats eat hundreds of insects, and many insects eat crops."},
+          {"text": "Bats hang under bridges, and bridges are near farms."},
+          {"text": "Bats hibernate, and farms are quiet in winter."}
+        ],
+        "answer": 0,
+        "hints": [
+          "What do most bats eat?",
+          "What do many of those insects eat on a farm?"
+        ],
+        "praise": "Great thinking. You put two facts together to answer why."
+      },
+      {
+        "type": "sort",
+        "say": "Is the answer right there in one sentence, or do you put it together?",
+        "bins": [{"text": "Right there"}, {"text": "Put it together"}],
+        "items": [
+          {"text": "What is a bat's wing made of?", "bin": 0},
+          {"text": "What is echolocation?", "bin": 0},
+          {"text": "Why do many bats leave or hibernate in winter?", "bin": 1},
+          {"text": "How could a bat house help a farmer?", "bin": 1}
+        ],
+        "hints": [
+          "Try to find one sentence that answers each question all by itself.",
+          "For the winter question: one paragraph says insects disappear, and another says what most bats eat. Do you need both?"
+        ],
+        "praise": "You know which answers sit in one sentence and which you have to build."
+      },
+      {
+        "type": "choose",
+        "say": "Which question does this text NOT answer?",
+        "options": [
+          {"text": "Where do bats rest during the day?"},
+          {"text": "How long does a bat live?"},
+          {"text": "What do nectar bats carry from flower to flower?"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Look for each question's answer in the text.",
+          "Does the text ever tell how many years a bat lives?"
+        ],
+        "praise": "Yes. A text can't answer everything. Now you know to look somewhere else for that one."
+      },
+      {
+        "type": "done",
+        "say": "You asked and answered questions like a scientist, with proof every time!",
+        "offscreen": "Before you read your next information book, write one question you hope it answers. Afterward, show your grown-up the sentence that answered it, or say where else you could look."
+      }
+    ]
+  }
+}

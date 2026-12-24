@@ -1,0 +1,165 @@
+{
+  "id": "g8-m12-l04",
+  "order": 4,
+  "title": "Using the equation of a linear model",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.SP.A.3", "MP2"],
+  "objective": "Your child writes the equation y = mx + b of a line of fit from two points on the line, then explains its slope and intercept in the situation with units (a slope of 0.25 °F per chirp per minute means each extra chirp per minute goes with a temperature about a quarter of a degree warmer). They decide whether the intercept makes sense, use the equation to predict y from x and to work backward from y to x, and explain why predictions far outside the data can't be trusted.",
+  "objectiveChild": "I can use the equation of a line of fit to make predictions and explain what its slope and intercept mean.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "8 or more identical plastic or paper cups",
+    "A ruler",
+    "Graph paper",
+    "Uncooked spaghetti",
+    "A calculator",
+    "Index cards and a marker",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "slope of a linear model", "meaning": "How much y tends to change for each increase of 1 in x, with both units: for example, 0.25 °F per chirp per minute."},
+    {"word": "intercept of a linear model", "meaning": "The value the line gives for y when x is 0. It may or may not make sense in the situation."},
+    {"word": "prediction", "meaning": "A value of y that the model gives for a value of x, said with \"about\" because real data miss the line."},
+    {"word": "extrapolation", "meaning": "Using a model far outside the range of the data it came from, where the pattern may not hold."}
+  ],
+  "prerequisites": ["g8-m12-l03"],
+  "checks": [
+    {
+      "id": "g8-m12-l04-c1",
+      "prompt": "Say: 'A line of fit for cricket chirps and temperature goes through (100, 65) and (180, 85), with chirps per minute across and degrees Fahrenheit up. Write its equation. What do the slope and the intercept mean?'",
+      "lookFor": "The slope is (85 − 65) ÷ (180 − 100) = 20 ÷ 80 = 0.25, and the intercept is 65 − 0.25 × 100 = 40, so T = 0.25c + 40. Slope: each extra chirp per minute goes with about 0.25 °F warmer (or 4 more chirps per minute for each degree). Intercept: the line says 40 °F at 0 chirps, but that is only where the line starts; crickets mostly stop chirping when it gets cold, so it isn't a real prediction.",
+      "ifNotYet": "Make a table: from 100 to 180 chirps is how many more chirps? From 65 to 85 °F is how many more degrees? Divide degrees by chirps. Then walk back from (100, 65) to 0 chirps: 100 fewer chirps is how many fewer degrees?",
+      "standards": ["8.SP.A.3", "MP2"],
+      "milestone": "Writes the equation from two points and explains the slope and intercept with units."
+    },
+    {
+      "id": "g8-m12-l04-c2",
+      "prompt": "Say: 'A model for used bikes of one brand is price = −15 × age + 240, with the price in dollars and the age in years. What does the −15 mean? What does the 240 mean? Predict the price of a 6-year-old bike. About how old is a bike that sells for $90?'",
+      "lookFor": "−15: each extra year of age goes with a price about $15 lower. 240: a brand-new bike (age 0) sells for about $240, which makes sense. A 6-year-old bike: −15 × 6 + 240 = 150, about $150. For $90: 240 − 90 = 150, and 150 ÷ 15 = 10, so about 10 years old.",
+      "ifNotYet": "Make a table of ages 0, 1, 2, 3 with prices 240, 225, 210, 195, and ask 'What happens to the price every year?' Then work backward with 'How much has the price dropped from $240? How many years of $15 is that?'",
+      "standards": ["8.SP.A.3"],
+      "milestone": "Interprets a negative slope and a sensible intercept and solves in both directions."
+    },
+    {
+      "id": "g8-m12-l04-c3",
+      "prompt": "Say: 'A femur model from adult data is height = 2.5 × femur + 70, in cm. A friend uses it for a baby with a 10 cm femur and gets 95 cm. Should we trust that? What about the intercept of 70?'",
+      "lookFor": "No. The model came from adults with femurs from about 36 to 50 cm, and babies grow in different proportions, so using it at 10 cm is extrapolation far outside the data. (A newborn is only about 50 cm tall.) The intercept says a femur of 0 cm goes with a height of 70 cm, which has no real meaning; it just positions the line.",
+      "ifNotYet": "Mark the range of femur lengths in the data on the axis with a highlighter. Ask 'Is 10 inside the highlighted part? Do we know the pattern holds out there?'",
+      "standards": ["8.SP.A.3"],
+      "milestone": "Recognizes extrapolation and an intercept with no meaning."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m12-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Using the equation of a linear model",
+        "instructions_parent": "The crickets card and the model cards are printed at the top. Your child shows their steps in the work space and answers in the words of the situation.",
+        "items": [
+          {"type": "info", "title": "Crickets card and model cards", "text": "**Femur:** height = 2.5 × femur + 70 (cm), from adults with femurs of 36 to 50 cm.\n**Used bikes:** price = −15 × age + 240 (dollars, years), from bikes 0 to 8 years old.\n**Summer camp water:** gallons a day = 12 × campers + 150, from days with 20 to 80 campers.", "visual": {"kind": "table", "rows": [["Chirps per minute", "80", "100", "120", "140", "160", "180", "200"], ["Temperature (°F)", "61", "64", "71", "74", "81", "84", "89"]], "header": false, "min_cell": 0.5}},
+          {"type": "problem", "text": "Use T = 0.25c + 40. Predict the temperature at 120 chirps per minute.", "answer": "box", "work": 0.4},
+          {"type": "problem", "text": "Predict the temperature at 180 chirps per minute. Compare with the data point at 180.", "answer": "lines", "lines": 1, "work": 0.4},
+          {"type": "problem", "text": "About how many chirps per minute would you expect on a 72 °F night?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Nia is selling an old bike and finds the model price = −15 × age + 240 on a used-bike site. (a) What does the −15 mean? (b) What does the 240 mean, and does it make sense? (c) Predict the price of a 6-year-old bike. (d) About how old is a bike that sells for $90?", "answer": "lines", "lines": 3, "work": 0.5},
+          {"type": "problem", "text": "A camp director plans water with gallons a day = 12 × campers + 150. (a) What does the 12 mean? (b) What could the 150 mean? (c) Predict the water used on a day with 50 campers.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Dmitri's class drew a line of fit for hours studied and test score through (2, 60) and (6, 80). Write its equation. What do the slope and intercept mean? Predict the score for 4 hours of studying.", "answer": "lines", "lines": 2, "work": 0.6},
+          {"type": "problem", "text": "A phone battery model is battery = −12 × hours + 100, in percent. What do the −12 and the 100 mean? After about how many hours of use will the battery reach 40%?", "answer": "lines", "lines": 2, "work": 0.3},
+          {"type": "problem", "text": "Teddy uses the femur model on a baby with a 10 cm femur and gets 95 cm. What would you tell Teddy?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Use the bike model on a 20-year-old bike. What does it predict? What does that tell you?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "A line of fit has an equation y = mx + b. The slope m tells how much y tends to change for each extra 1 of x. The intercept b is the line's value when x is 0, which may or may not make sense. Predict only inside the data.", "show": [{"text": "y = mx + b"}, {"text": "Slope: change in y for each extra 1 in x"}, {"text": "Intercept: the line's y when x is 0"}, {"text": "Predict inside the range of the data"}]},
+      {
+        "type": "equation",
+        "say": "In a model for used bikes, the price drops 15 dollars for each year of age. How many dollars does it drop over 6 years?",
+        "a": 15,
+        "b": 6,
+        "op": "×",
+        "options": [21, 90, 150],
+        "answer": 90,
+        "hints": [
+          "The price drops the same amount each year. Is that adding the drop once, or once for each year?",
+          "Multiply the drop for one year by the number of years."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "The model starts at 240 dollars for a new bike. The older bike's price is 90 dollars less than that. What price does the model predict?",
+        "a": 240,
+        "b": 90,
+        "op": "-",
+        "options": [150, 160, 330],
+        "answer": 150,
+        "hints": [
+          "Is the older bike's price more or less than the starting price?",
+          "Subtract the drop from the starting price."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A model for crickets is T = 0.25c + 40, where c is chirps per minute and T is the temperature in °F. What does the 0.25 mean?",
+        "options": [{"text": "Crickets chirp 0.25 times each minute"}, {"text": "Each extra chirp per minute goes with a temperature about 0.25 °F warmer"}, {"text": "The temperature is 0.25 °F when crickets are silent"}],
+        "answer": 1,
+        "hints": [
+          "The slope is the number multiplied by c. It tells how T changes when c goes up by 1.",
+          "Slope has both units: degrees of temperature for each chirp per minute. Which sentence describes a change?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A line of fit goes through (100, 65) and (180, 85), with chirps per minute across and temperature up. What is its slope?",
+        "options": [{"text": "4 °F per chirp per minute"}, {"text": "20 °F per chirp per minute"}, {"text": "0.25 °F per chirp per minute"}],
+        "answer": 2,
+        "hints": [
+          "Slope is the change in temperature divided by the change in chirps. How much does each one change between the two points?",
+          "The temperature goes up 20 degrees while the chirps go up 80. Divide 20 by 80."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A femur model from adult data is h = 2.5f + 70, in cm. What can you say about its intercept, 70?",
+        "options": [{"text": "It is the line's height at a femur of 0 cm, which has no real meaning here"}, {"text": "Every adult is at least 70 cm tall because of it"}, {"text": "It means each cm of femur adds 70 cm of height"}],
+        "answer": 0,
+        "hints": [
+          "The intercept is the value of h when f is 0. Can a person have a femur of 0 cm?",
+          "The data come from femurs of about 36 to 50 cm. Is 0 anywhere near that?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A camp's water model goes up 12 gallons for each camper. After you take away the starting amount, 600 gallons are left. About how many campers does that stand for?",
+        "a": 600,
+        "b": 12,
+        "op": "÷",
+        "options": [50, 588, 7200],
+        "answer": 50,
+        "hints": [
+          "Each camper goes with the same number of gallons. How many groups of that size fit into the gallons that are left?",
+          "Divide the gallons that are left by the gallons for each camper."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The cricket model came from chirp rates between 80 and 200 per minute. Which prediction is the riskiest to trust?",
+        "options": [{"text": "The temperature at 150 chirps per minute"}, {"text": "The temperature at 120 chirps per minute"}, {"text": "The temperature at 400 chirps per minute"}],
+        "answer": 2,
+        "hints": [
+          "Which chirp rate is outside the range of the data the model came from?",
+          "A pattern may change outside the data. Which chirp rate is far beyond the highest one measured?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You wrote and used the equations of linear models and explained their slopes and intercepts.",
+        "offscreen": "On a warm evening, listen for a cricket and count its chirps for one minute. Use T = 0.25c + 40 to estimate the temperature, then check a thermometer or weather app."
+      }
+    ]
+  }
+}

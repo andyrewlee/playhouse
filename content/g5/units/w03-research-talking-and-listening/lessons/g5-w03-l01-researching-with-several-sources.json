@@ -1,0 +1,182 @@
+{
+  "id": "g5-w03-l01",
+  "order": 1,
+  "title": "Researching with several sources",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.5.7", "W.5.8"],
+  "objective": "Your child starts a short research project that builds real knowledge: they split a topic into aspects, each with its own question, and gather information from several sources of different kinds (a print source, a digital source looked at with you, and an experience or a person they talk with). They take brief notes in their own words with a source code on every card, notice where sources agree, add to each other or seem to disagree, and keep a source list from the first card. The next lesson summarizes and paraphrases the notes into a finished report.",
+  "objectiveChild": "I can plan a short research project, gather notes from several different sources, compare what the sources say and keep a list of every source I use.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The three sources Inside the Hive, Bee Basics and Talking with a Beekeeper in this lesson, copied or printed in large type",
+    "Four paper plates or bowls",
+    "A marker",
+    "40 index cards",
+    "A pencil",
+    "Two highlighters in different colors",
+    "A sheet of paper for a source list",
+    "A library book about a topic your child picks",
+    "A computer or tablet for a search you do together",
+    "A folder for the research"
+  ],
+  "vocabulary": [
+    {"word": "research project", "meaning": "A piece of work where you gather information from sources to build knowledge about a topic, then share what you learned."},
+    {"word": "aspect", "meaning": "One part or side of a topic, such as a honeybee's body, its jobs in the hive or how it makes honey."},
+    {"word": "source", "meaning": "Where information comes from: a book, a website, a video, a person you talk with or something you saw yourself."},
+    {"word": "several sources", "meaning": "Three or more places to learn from, so you can check facts and see the topic from more than one side."},
+    {"word": "source code", "meaning": "A short label, such as IH or BB, written on a note card to show which source the note came from."},
+    {"word": "corroborate", "meaning": "To back up a fact by finding it in another source you can trust."},
+    {"word": "source list", "meaning": "A list of every source you used, with the title, who made it, the kind of source and where or when you found it."}
+  ],
+  "prerequisites": ["g5-w01-l05", "g4-w03-l02"],
+  "checks": [
+    {
+      "id": "g5-w03-l01-c1",
+      "prompt": "Say: 'Your topic is volcanoes. Split it into three aspects, write a research question for each, and name a different kind of source you could use for each one.'",
+      "lookFor": "Three aspects that don't overlap, such as how volcanoes form, what happens in an eruption and how people stay safe; a How, Why or What question for each that can't be answered with yes or no; and at least two different kinds of sources named, such as a library book, a museum website looked at with a grown-up and an interview with someone who has visited a volcano.",
+      "ifNotYet": "Ask 'If you made a short video about volcanoes, what would its three parts be called?' Write each part on a card, then turn each into a question together, and ask 'Where could we look for this part?'",
+      "standards": ["W.5.7"],
+      "milestone": "Plans a short research project by splitting a topic into aspects with a question and a kind of source for each."
+    },
+    {
+      "id": "g5-w03-l01-c2",
+      "prompt": "Read aloud twice: 'Worker bees build the comb out of wax that comes from their own bodies. Each cell of the comb has six sides. The bees store honey and pollen in some cells, and the queen lays eggs in others.' Say: 'Take brief notes in your own words, one fact per card, with a source code. Then write the source on your source list.'",
+      "lookFor": "Three or four cards of a few key words each in your child's own words, such as 'comb = wax from bees' bodies', 'cells have 6 sides' and 'cells hold honey, pollen or eggs', each with the same source code, and a source list line with a title, who made it, the kind of source and when or how it was found.",
+      "ifNotYet": "Read one sentence at a time. Ask 'Which three or four words carry the fact?' Your child writes only those, looking away from the page. Then fill in the source list line together, one column at a time.",
+      "standards": ["W.5.8"],
+      "milestone": "Gathers information in brief notes in their own words, with a source code on each card and every source listed."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-w03-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Researching with several sources",
+        "instructions_parent": "Problems 1 to 6 use the three bee sources printed above. Problems 7 to 9 start your child's own research project, which they write up in lesson 2 and present in lesson 7; sit beside them while they search online, and have index cards ready for the notes.",
+        "items": [
+          {"type": "info", "text": "**Source 1: Inside the Hive (page 8 of a library book by Marcus)**\nA honeybee colony is a family of bees that lives together in a hive. Every colony has one queen. She is the mother of the colony, and in summer she can lay more than a thousand eggs in a single day. Most of the bees in the hive are workers. Workers are female, and they do almost every job the hive needs. A few male bees, called drones, live in the hive in summer. Their only job is to mate with a queen from another colony."},
+          {"type": "info", "text": "A worker's job changes as she gets older. Young workers stay inside. They clean cells, feed the young bees and build comb. Worker bees make wax from special parts of their own bodies, and they shape it into cells with six sides. Later, a worker may guard the entrance of the hive. The oldest workers fly outside to gather nectar and pollen from flowers."},
+          {"type": "info", "text": "**Source 2: Bee Basics (a page from the Sunny Hill Nature Center website)**\n**How many bees?** A hive has the fewest bees in late winter, about 10,000 to 15,000. By midsummer, a strong hive can grow to about 60,000 bees."},
+          {"type": "info", "text": "**From nectar to honey.** Bees sip nectar from flowers and carry it back to the hive. There, other workers pass the nectar from bee to bee and store it in cells. The bees fan their wings over the cells to dry the nectar until it thickens into honey. Then they seal each full cell with a cap of wax."},
+          {"type": "info", "text": "**The waggle dance.** When a worker finds a good patch of flowers, she does a dance on the comb. The direction of her dance tells the other bees which way to fly, and the length of her waggle tells them how far to go."},
+          {"type": "info", "text": "**Bees and plants.** Pollen sticks to a bee's fuzzy body. When the bee visits the next flower, some of that pollen rubs off. Moving pollen this way helps plants make fruit and seeds, including many foods people eat, such as apples and blueberries."},
+          {"type": "info", "text": "**Source 3: Talking with a Beekeeper (notes from a talk with Rosa, a neighbor who keeps two hives)**\nRosa wears a veil over her face when she opens a hive. She uses a smoker, a can that puffs cool smoke, because smoke calms the bees. \"Move slowly, and the bees stay calm,\" she said. She checks her hives every week or two in summer. In winter she leaves them closed. \"The bees huddle together in a ball and shiver to keep warm,\" she told me. \"They eat the honey they saved all summer.\" Last summer her two hives made enough extra honey to fill about 40 jars, and she always leaves plenty for the bees."},
+          {"type": "choice", "text": "Kofi wants to research the ocean. Which set splits his topic into aspects?", "choices": ["(a) animals of the ocean, why the ocean is salty, how waves form", "(b) the ocean, the big ocean, the blue ocean"]},
+          {"type": "problem", "text": "Hana is researching beaches. Is each source experience or a person, print or digital? (a) a printed atlas (b) a talk with a lifeguard (c) a library's online encyclopedia", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write a brief note with a source code for: \"Bees fan their wings over the cells to dry the nectar until it thickens into honey.\" (Source: Bee Basics)", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write a brief note with a source code for: \"In winter the bees huddle together in a ball and shiver to keep warm.\" (Source: Talking with a Beekeeper)", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which source, IH, BB or TB, would you go back to for each question? (a) How does a bee tell others where flowers are? (b) What does a beekeeper wear? (c) What does a young worker do?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Kofi reads on one website that bees can see colors people can't, and none of his other sources say it. What should he do before he puts it in his report?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Choose a topic for your own short research project: an animal, a place, an invention or how something works. Make an aspect map with three or four aspects and a question for each.", "answer": "space", "space": 2.2},
+          {"type": "oral", "text": "With a grown-up beside you, find at least one print source and one digital source for your topic, and add an experience or a talk with someone who knows. Give each a source code and put it on your source list."},
+          {"type": "oral", "text": "Take at least twelve brief notes on cards, one fact per card, each with its source code. Mark any fact you found in two sources, and circle any fact where your sources seem to disagree."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read the three honeybee sources together before this game. Your child picks aspects for a topic, sorts sources by kind, chooses a brief note in their own words, matches a note to its aspect, decides what to do when two sources seem to disagree, makes a safe choice online and orders the research steps.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Researchers learn from several sources, not just one. Split the topic into aspects, ask a question about each, then gather notes from different kinds of sources and list every one.",
+        "show": {"text": "Aspects. Questions. Several sources. Notes. Source list."}
+      },
+      {
+        "type": "choose",
+        "say": "Your topic is honeybees. Which set of aspects would build the fullest knowledge of the topic?",
+        "options": [{"text": "Bodies, jobs in the hive, making honey, helping plants"}, {"text": "Honeybees, bees, more bees, bees again"}, {"text": "Honeybees, rainbows, trains, pizza"}],
+        "answer": 0,
+        "hints": [
+          "An aspect is one part of the same topic. Which set stays on honeybees and gives different parts?",
+          "One set says the same thing over and over, and one jumps to other topics. Which set has four different sides of a honeybee's life?"
+        ],
+        "praise": "Yes! Four different aspects of one topic give you four investigations that build a full picture."
+      },
+      {
+        "type": "sort",
+        "say": "Sort the sources. Is each one from your own experience or a person you talk with, a print source or a digital source?",
+        "bins": [{"text": "Experience or a person"}, {"text": "Print source"}, {"text": "Digital source"}],
+        "items": [
+          {"text": "Watching bees on the clover in your yard", "bin": 0},
+          {"text": "A library book about insects", "bin": 1},
+          {"text": "A nature center website a grown-up helped you find", "bin": 2},
+          {"text": "Asking a neighbor who keeps bees", "bin": 0},
+          {"text": "An article in a printed kids' science magazine", "bin": 1},
+          {"text": "A museum video about hives, watched with a grown-up", "bin": 2}
+        ],
+        "hints": [
+          "Did the information come from seeing or asking in person, from paper, or from a screen?",
+          "Books and magazines are paper. Websites and videos are screens. Watching and asking someone are experience."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The source says: Honeybees have five eyes, two large ones on the sides of the head and three small ones on top. Which is the best brief note in your own words?",
+        "options": [{"text": "Honeybees have five eyes, two large ones on the sides of the head and three small ones on top."}, {"text": "bees can see"}, {"text": "5 eyes: 2 big on sides, 3 small on top"}],
+        "answer": 2,
+        "hints": [
+          "A good note is short and keeps every part of the fact. Which one is shorter but still says where the eyes are?",
+          "One copies every word, and one loses the fact. Which note keeps the fact in a few key words?"
+        ],
+        "praise": "Right. Key words in your own words keep the whole fact and keep the work yours."
+      },
+      {
+        "type": "choose",
+        "say": "Your aspects are bodies, jobs in the hive and making honey. Which aspect does this note answer: older workers fly out to gather nectar and pollen?",
+        "options": [{"text": "Bodies"}, {"text": "Jobs in the hive"}, {"text": "Making honey"}],
+        "answer": 1,
+        "hints": [
+          "Is the note mostly about what a bee looks like, what a bee does, or how honey is made?",
+          "The note says which bees do the gathering. Is that about a body, or about who does which work?"
+        ],
+        "praise": "Yes. Nectar becomes honey later, but this note answers a question about who does which job."
+      },
+      {
+        "type": "choose",
+        "say": "One source says a hive has about 20 thousand bees. Another says a hive can have 60 thousand bees in summer. What should a careful researcher do?",
+        "options": [{"text": "Pick the bigger number because it sounds more exciting."}, {"text": "Look in a third trusted source, and write that the number of bees can change."}, {"text": "Leave out the whole aspect."}],
+        "answer": 1,
+        "hints": [
+          "When two sources seem to disagree, how could you find out which is right, or whether both could be right?",
+          "Could the number of bees be different in different hives or seasons? Which choice checks before deciding?"
+        ],
+        "praise": "Yes. Checking a third source shows the number really does change, so both sources can be right."
+      },
+      {
+        "type": "choose",
+        "say": "You are searching for bee facts with a grown-up. A pop-up says: Type your name and home address to win a free jar of honey. What do you do?",
+        "options": [{"text": "Type it in, because honey is a good prize."}, {"text": "Type a friend's address instead."}, {"text": "Type nothing, close the pop-up with your grown-up and keep using a trusted site."}],
+        "answer": 2,
+        "hints": [
+          "Your name and address are private information. Does a prize make it safe to share them?",
+          "A friend's address is private too. What is the safe move when a page asks for private information?"
+        ],
+        "praise": "Right. Private information stays private, and trusted research sites never need it."
+      },
+      {
+        "type": "order",
+        "say": "Put the steps of a short research project in order.",
+        "items": [
+          {"text": "Choose a topic"},
+          {"text": "Split it into aspects with a question for each"},
+          {"text": "Find several sources of different kinds"},
+          {"text": "Take brief notes with a source code and list each source"},
+          {"text": "Compare the notes and check facts that disagree"}
+        ],
+        "hints": [
+          "What do you need before you can split anything into aspects?",
+          "Questions tell you where to look, and you need notes before you can compare them. What comes last?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You planned a research project and gathered notes from several sources like a real researcher!",
+        "offscreen": "Pick something you wonder about and tell a grown-up three aspects and three kinds of sources you could use."
+      }
+    ]
+  }
+}

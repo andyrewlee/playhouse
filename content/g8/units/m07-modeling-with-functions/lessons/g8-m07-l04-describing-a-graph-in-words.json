@@ -1,0 +1,147 @@
+{
+  "id": "g8-m07-l04",
+  "order": 4,
+  "title": "Describing a graph in words",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.F.B.5", "MP7"],
+  "objective": "Your child describes the relationship between two quantities by reading the shape of a graph: where the function is increasing, decreasing or constant, where it changes fastest or slowest, and whether it is linear or nonlinear. They tell the graph's story in the language of its situation, such as a drone climbing, hovering and coming down, and back up their description with the numbers on the graph.",
+  "objectiveChild": "I can describe a graph in words: where it goes up, goes down or stays flat, where it changes fastest, and whether it is linear.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Grid paper",
+    "Sticky notes",
+    "Masking tape",
+    "A ruler",
+    "A small toy to act as the drone",
+    "Colored pencils in three colors",
+    "Index cards and a marker",
+    "Paper and a pencil",
+    "An hourly weather forecast or an outdoor thermometer"
+  ],
+  "vocabulary": [
+    {"word": "increasing", "meaning": "Going up from left to right: as x gets bigger, y gets bigger."},
+    {"word": "decreasing", "meaning": "Going down from left to right: as x gets bigger, y gets smaller."},
+    {"word": "constant", "meaning": "Flat: as x gets bigger, y stays the same."},
+    {"word": "nonlinear", "meaning": "Not a straight line: the function changes by different amounts for equal steps in x."},
+    {"word": "steepness", "meaning": "How fast y changes as x changes. A steeper piece of a graph means a faster change."}
+  ],
+  "prerequisites": ["g8-m07-l03"],
+  "checks": [
+    {
+      "id": "g8-m07-l04-c1",
+      "prompt": "On grid paper, draw a graph of a drone's height in meters (y) over minutes (x), joining (0, 0), (2, 40), (5, 40), (6, 10) and (10, 0) with straight segments. Say: 'Describe the graph: where is it increasing, constant and decreasing, and what is the drone doing in each part? Where does the height change fastest?'",
+      "lookFor": "Increasing from 0 to 2 minutes (the drone climbs to 40 m), constant from 2 to 5 minutes (it hovers at 40 m), decreasing from 5 to 10 minutes (it comes down). The fastest change is from 5 to 6 minutes, when it drops 30 m in 1 minute; it climbed only 20 m per minute.",
+      "ifNotYet": "Trace the graph left to right with a finger and say 'up, flat or down?' for each piece. Then compare steepness by finding how much the height changes in 1 minute on each piece. Describe one graph a day for a week, then ask again.",
+      "standards": ["8.F.B.5"],
+      "milestone": "All checks right on one day, with each description given in the words of the situation."
+    },
+    {
+      "id": "g8-m07-l04-c2",
+      "prompt": "Write two tables. Table 1: x 0, 1, 2, 3, 4 and y 20, 17, 14, 11, 8. Table 2: x 0, 1, 2, 3, 4 and y 0, 1, 4, 9, 16. Say: 'For each one, is the function increasing or decreasing? Is it linear or nonlinear? How do you know?'",
+      "lookFor": "Table 1 is decreasing and linear: y drops by 3 every step. Table 2 is increasing and nonlinear: y goes up by 1, 3, 5 and 7, so it rises faster and faster and its graph curves upward.",
+      "ifNotYet": "Write the change in y between each pair of rows. Ask 'Are the changes all the same?' Plot both tables on grid paper and lay a ruler along each. Do one table a day for a week, then ask again.",
+      "standards": ["8.F.B.5", "MP7"],
+      "milestone": "All checks right on one day, with each description given in the words of the situation."
+    },
+    {
+      "id": "g8-m07-l04-c3",
+      "prompt": "Say: 'A cup of cocoa cools on the table. Its temperature in degrees Celsius is 80 at 0 minutes, 60 at 5 minutes, 47 at 10 minutes, 39 at 15 minutes and 34 at 20 minutes. Kai says the graph is linear because it goes down the whole time. Is Kai right? Describe the graph.'",
+      "lookFor": "Kai is not right. The temperature drops by 20, then 13, then 8, then 5 for each 5 minutes, so the graph is decreasing and nonlinear. It drops fastest at the start and more and more slowly later, so it curves and flattens out.",
+      "ifNotYet": "Write the drop for each 5 minutes under the table. Ask 'Is the cocoa cooling by the same amount each time?' Plot the points and lay a ruler along them. Do one 'is it linear?' table a day for a week, then ask again.",
+      "standards": ["8.F.B.5", "MP7"],
+      "milestone": "All checks right on one day, with each description given in the words of the situation."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m07-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Describing a graph in words",
+        "instructions_parent": "The drone graph and the cocoa graph are printed on the page; have your child join the cocoa points with a smooth curve before problem 6. Your child answers with x values and in the words of the situation.",
+        "items": [
+          {"type": "info", "title": "The drone graph", "text": "Each labeled point is (minutes, meters).", "visual": {"kind": "coordinate", "size": 10, "x_step": 1, "y_step": 5, "x_label": "Minutes", "y_label": "Height in meters", "points": [{"x": 0, "y": 0}, {"x": 2, "y": 40, "label": "(2, 40)"}, {"x": 5, "y": 40, "label": "(5, 40)"}, {"x": 6, "y": 10, "label": "(6, 10)"}, {"x": 10, "y": 0, "label": "(10, 0)"}], "segments": [{"x1": 0, "y1": 0, "x2": 2, "y2": 40}, {"x1": 2, "y1": 40, "x2": 5, "y2": 40}, {"x1": 5, "y1": 40, "x2": 6, "y2": 10}, {"x1": 6, "y1": 10, "x2": 10, "y2": 0}]}},
+          {"type": "problem", "text": "On the drone graph, where is the height increasing? What is the drone doing?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Where is the height constant, and what does that mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Where is the height decreasing?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Where does the height change fastest? Prove it with numbers.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Is the whole drone graph linear? Explain.", "answer": "lines", "lines": 2},
+          {"type": "info", "title": "The cocoa graph", "text": "Each labeled point is (minutes, degrees). Join the points with a smooth curve.", "visual": {"kind": "coordinate", "size": 8, "x_step": 2.5, "y_step": 10, "x_label": "Minutes", "y_label": "Degrees Celsius", "label_every": 2, "points": [{"x": 0, "y": 80, "label": "(0, 80)"}, {"x": 5, "y": 60, "label": "(5, 60)"}, {"x": 10, "y": 47, "label": "(10, 47)"}, {"x": 15, "y": 39, "label": "(15, 39)"}, {"x": 20, "y": 34, "label": "(20, 34)"}]}},
+          {"type": "problem", "text": "Describe the cocoa graph: increasing or decreasing, linear or nonlinear, and where it changes fastest.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A table shows x 0, 1, 2, 3 and y 3, 7, 11, 15. Describe the function.", "answer": "lines", "lines": 1, "visual": {"kind": "table", "rows": [["x", "0", "1", "2", "3"], ["y", "3", "7", "11", "15"]], "header": false}},
+          {"type": "problem", "text": "A table shows x 0, 1, 2, 3, 4 and y 0, 1, 4, 9, 16. Describe the function.", "answer": "lines", "lines": 1, "visual": {"kind": "table", "rows": [["x", "0", "1", "2", "3", "4"], ["y", "0", "1", "4", "9", "16"]], "header": false}},
+          {"type": "problem", "text": "Kai says the cocoa graph is linear because it goes down the whole time. Convince Kai he is wrong.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "You can describe a graph without any equation. Read it from left to right: is it going up, going down or flat? Is it steep or gentle? Is it straight or curved?", "show": [{"text": "increasing"}, {"text": "decreasing"}, {"text": "constant"}, {"text": "linear or nonlinear"}]},
+      {
+        "type": "choose",
+        "say": "A graph joins the points (0, 2), (3, 8), (5, 8) and (7, 1) with straight pieces. Where is it decreasing?",
+        "options": [{"text": "from x = 0 to x = 3"}, {"text": "from x = 3 to x = 5"}, {"text": "from x = 5 to x = 7"}],
+        "answer": 2,
+        "hints": [
+          "Read the graph from left to right. On which piece do the y values get smaller?",
+          "Compare the y values at the start and end of each piece."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The same graph joins (0, 2), (3, 8), (5, 8) and (7, 1). Where is it constant?",
+        "options": [{"text": "from x = 3 to x = 5"}, {"text": "from x = 0 to x = 3"}, {"text": "from x = 5 to x = 7"}],
+        "answer": 0,
+        "hints": [
+          "Constant means flat. On which piece does y stay the same?",
+          "Look for two points in a row with the same y value."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each function: linear or nonlinear?",
+        "bins": [{"text": "Linear"}, {"text": "Nonlinear"}],
+        "items": [
+          {"text": "y = 4x − 1", "bin": 0},
+          {"text": "y = x² + 1", "bin": 1},
+          {"text": "x 0, 1, 2, 3 and y 5, 8, 11, 14", "bin": 0},
+          {"text": "x 0, 1, 2, 3 and y 1, 2, 4, 8", "bin": 1},
+          {"text": "y = −0.5x + 3", "bin": 0},
+          {"text": "the area of a square, A = s × s", "bin": 1}
+        ],
+        "hints": [
+          "Does y change by the same amount each time x goes up by 1?",
+          "An equation like y = mx + b is linear. Squaring x or doubling each time is not."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A bathtub graph shows water depth in centimeters over minutes. Which piece shows the water rising the fastest?",
+        "options": [{"text": "the piece from (0, 0) to (2, 30)"}, {"text": "the piece from (2, 30) to (6, 50)"}, {"text": "the piece from (6, 50) to (10, 50)"}],
+        "answer": 0,
+        "hints": [
+          "Faster change means a steeper piece. How much does the depth change on each piece?",
+          "Divide each change in depth by the minutes it took."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A graph goes through (0, 10), (2, 6), (4, 4) and (6, 3) in a smooth curve. Which description fits?",
+        "options": [{"text": "Increasing and nonlinear"}, {"text": "Decreasing and linear"}, {"text": "Decreasing and nonlinear, dropping more slowly over time"}],
+        "answer": 2,
+        "hints": [
+          "Are the y values getting bigger or smaller?",
+          "How much does y drop for each step of 2 in x? Is it the same drop each time?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You described graphs in words: where they go up, go down or stay flat, where they change fastest, and whether they are linear.",
+        "offscreen": "Find a graph in a newspaper, a weather app or a science book. Describe it out loud: where does it go up, go down or stay flat, and where does it change fastest?"
+      }
+    ]
+  }
+}

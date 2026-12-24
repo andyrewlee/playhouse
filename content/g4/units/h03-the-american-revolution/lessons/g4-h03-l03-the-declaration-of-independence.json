@@ -1,0 +1,139 @@
+{
+  "id": "g4-h03-l03",
+  "order": 3,
+  "title": "The Declaration of Independence",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.His.16.3-5", "D2.Civ.8.3-5"],
+  "objective": "Your child puts famous lines of the Declaration of Independence into plain words and sorts eight of its real complaints against the king. They make a claim about what bothered the colonists most and prove it with the document's own words.",
+  "objectiveChild": "I can explain the big ideas in the Declaration, and prove a claim with its own words.",
+  "durationMin": 36,
+  "sessions": 3,
+  "materials": [
+    "Paper and pencils",
+    "An envelope",
+    "14 slips of paper",
+    "3 cups or bowls",
+    "A timer"
+  ],
+  "vocabulary": [
+    { "word": "declaration", "meaning": "A strong public statement." },
+    { "word": "independence", "meaning": "Freedom from being ruled by someone else." },
+    { "word": "grievance", "meaning": "A serious complaint about unfair treatment." },
+    { "word": "unalienable", "meaning": "Not able to be taken or given away." },
+    { "word": "consent", "meaning": "Agreement to let something happen." },
+    { "word": "claim", "meaning": "An answer you can defend with evidence." }
+  ],
+  "prerequisites": ["g4-h03-l02"],
+  "checks": [
+    {
+      "id": "g4-h03-l03-c1",
+      "prompt": "Put out the grievance slips. Say: 'What do you think bothered the colonists most? Prove it to me with words from the Declaration.'",
+      "lookFor": "One clear claim, at least two slips that fit it, and a sentence saying what each slip shows.",
+      "ifNotYet": "Play Prove It! with three claims. Practice saying 'This proves it because' after every slip.",
+      "standards": ["D2.His.16.3-5"],
+      "milestone": "Supports a claim about the past with evidence from a document."
+    },
+    {
+      "id": "g4-h03-l03-c2",
+      "prompt": "Say: 'The Declaration says governments get their power from the consent of the governed. What does that mean? Where do you see that idea today?'",
+      "lookFor": "People agree to be governed and can have a say, with an example such as voting for a leader or for a town rule.",
+      "ifNotYet": "Make one small family decision by announcing it and one by voting. Ask which had consent, then read the line again.",
+      "standards": ["D2.Civ.8.3-5"],
+      "milestone": "Explains democratic principles such as equality and consent."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-h03-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The Declaration of Independence",
+        "instructions_parent": "Hand over the grievance slips for number 5 only. In 5, the words should be copied exactly. In 7, look for both halves: what is right and what is wrong.",
+        "items": [
+          { "type": "problem", "text": "What did the Declaration of Independence announce, and who was it written to convince?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "\"Unalienable rights\" are rights that can't be taken away. Name the three the Declaration lists.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "What does \"consent of the governed\" mean? Give an example from today.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "The Declaration has four parts. Put them in order: the list of what the king did; why we are writing; so we are leaving; what we believe.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Claim: \"The colonists cared most about having a say in their government.\" Copy words from two slips that support it.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw the statue in New York in two pictures, before and after July 9, 1776. Write a caption for each that says why people did what they did.", "answer": "space", "space": 1.9 },
+          { "type": "problem", "text": "Sam says, \"The Declaration gave Americans their freedom on July 4, 1776.\" What is right about that? What is wrong?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A club leader changes the rules without asking and won't listen to complaints. Write two sentences the members could send, one with a belief and one with a grievance.", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "In 1776, thirteen colonies sent the world a letter that said, we are leaving, and here is why.", "show": [{ "text": "what we believe" }, { "text": "what the king did" }, { "text": "so we are leaving" }] },
+      {
+        "type": "choose",
+        "say": "What does the word consent mean?",
+        "options": [
+          { "text": "A complaint" },
+          { "text": "Agreement" },
+          { "text": "A tax" }
+        ],
+        "answer": 1,
+        "hints": ["What do you give when you say yes to something?", "'Taxes without our consent' made them angry. What had nobody asked them for?"]
+      },
+      {
+        "type": "choose",
+        "say": "According to the Declaration, where does a government get its power?",
+        "options": [
+          { "text": "From the king's family" },
+          { "text": "From the biggest army" },
+          { "text": "From the people it governs" }
+        ],
+        "answer": 2,
+        "hints": ["Remember the words 'consent of the governed'. Who are the governed?", "If the people don't agree, what did the writers say about the ruler?"]
+      },
+      {
+        "type": "sort",
+        "say": "Is it a belief, or a complaint about the king?",
+        "bins": [{ "text": "Belief" }, { "text": "Complaint" }],
+        "items": [
+          { "text": "All men are created equal", "bin": 0 },
+          { "text": "He burnt our towns", "bin": 1 },
+          { "text": "People have a right to liberty", "bin": 0 },
+          { "text": "He taxed us without consent", "bin": 1 }
+        ],
+        "hints": ["Does it say what someone did, or what is always true?", "Look for the word 'he'."]
+      },
+      {
+        "type": "choose",
+        "say": "Which line best proves this claim? The colonists wanted a say in their laws.",
+        "options": [
+          { "text": "\"He has dissolved Representative Houses repeatedly\"" },
+          { "text": "\"He has plundered our seas\"" },
+          { "text": "\"For cutting off our Trade\"" }
+        ],
+        "answer": 0,
+        "hints": ["Representative houses were the colonies' own assemblies. What did they do?", "Which line is about people who make laws?"]
+      },
+      {
+        "type": "choose",
+        "say": "Why did a crowd in New York pull down the king's statue?",
+        "options": [
+          { "text": "It was blocking the road" },
+          { "text": "They no longer wanted him as their ruler" },
+          { "text": "The king had asked for it back" }
+        ],
+        "answer": 1,
+        "hints": ["What had they just heard read aloud?", "The Declaration said he was unfit to rule. What did the statue stand for?"]
+      },
+      {
+        "type": "choose",
+        "say": "What was true on July 5, 1776?",
+        "options": [
+          { "text": "The war was over" },
+          { "text": "Everyone in America was free" },
+          { "text": "Independence was declared, but not yet won" }
+        ],
+        "answer": 2,
+        "hints": ["Saying it and winning it are two different things.", "British ships were gathering near New York. Was the fighting finished?"]
+      },
+      { "type": "done", "say": "You can read a document from 1776 and prove what it says.", "offscreen": "Say the famous sentence to someone in your own words." }
+    ]
+  }
+}

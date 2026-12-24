@@ -1,0 +1,161 @@
+{
+  "id": "g5-h01",
+  "number": 70,
+  "title": "Great civilizations of the Americas",
+  "theme": "What was here before Columbus? Crack Maya numbers, design a field in a lake, send news across mountains in knots, and follow foods, people and diseases across the ocean after 1492.",
+  "lessons": [
+    "g5-h01-l01",
+    "g5-h01-l02",
+    "g5-h01-l03",
+    "g5-h01-l04"
+  ],
+  "guide": [
+    {
+      "heading": "Learn it yourself first",
+      "file": "parent-guide.md",
+      "nest": true
+    },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g5-h01-check-01",
+      "prompt": "Say: 'Put these in order: Tikal's last dated monument, the great temple at Tikal, the founding of Baghdad. What does the order tell you about the two cities?'",
+      "lookFor": "Temple (about 730), Baghdad (762), last monument (869). Tikal was a strong city before Baghdad was founded, and the two existed at the same time.",
+      "ifNotYet": "Revisit g5-h01-l01. Hang the timeline again and ask each day, 'Put a finger on one event. What was happening on the other side of the string?'",
+      "standards": [
+        "D2.His.1.3-5"
+      ],
+      "lessons": [
+        "g5-h01-l01"
+      ]
+    },
+    {
+      "id": "g5-h01-check-02",
+      "prompt": "Say: 'Tikal had no river, no obsidian and no jade. How did that affect what people had to move?'",
+      "lookFor": "They caught and stored rain, and carried in filter sand, obsidian and jade from other places. When water and trade went wrong, people moved away.",
+      "ifNotYet": "Revisit g5-h01-l01. Redraw the arrows in and out of Tikal, one a day, and say why each one happened.",
+      "standards": [
+        "D2.Geo.7.3-5"
+      ],
+      "lessons": [
+        "g5-h01-l01"
+      ]
+    },
+    {
+      "id": "g5-h01-check-03",
+      "prompt": "Say: 'The Mexica built fields in the lake. The Spanish drained it. Why did two groups treat the same place so differently?'",
+      "lookFor": "They knew and wanted different things. The Mexica had a way of farming in water and traveled by canoe; the Spanish wanted dry land for streets and their own kind of farming.",
+      "ifNotYet": "Revisit g5-h01-l02. Fill in 'what the lake gave' and 'what people changed' again, then ask who would want which.",
+      "standards": [
+        "D2.Geo.4.3-5"
+      ],
+      "lessons": [
+        "g5-h01-l02"
+      ]
+    },
+    {
+      "id": "g5-h01-check-04",
+      "prompt": "Say: 'How did the lake help a huge city grow at Tenochtitlan? Name two resources and how people used them.'",
+      "lookFor": "Two of: shallow water for building chinampas, rich mud for soil, canals for watering and canoes, fish, water as protection.",
+      "ifNotYet": "Revisit g5-h01-l02. Draw a chinampa cut open and explain one label a day.",
+      "standards": [
+        "D2.Geo.8.3-5"
+      ],
+      "lessons": [
+        "g5-h01-l02"
+      ]
+    },
+    {
+      "id": "g5-h01-check-05",
+      "prompt": "Say: 'The Inca Empire was long and mountainous. How did the land, and the way people organized work, shape how news moved?'",
+      "lookFor": "Steep land meant stairs, rope bridges and feet instead of wheels. Runners were stationed along the road and passed messages on, and villages took turns supplying them.",
+      "ifNotYet": "Revisit g5-h01-l03. Play Next Runner! and ask, 'Who had to be waiting here? Who sent them?'",
+      "standards": [
+        "D2.Geo.7.3-5"
+      ],
+      "lessons": [
+        "g5-h01-l03"
+      ]
+    },
+    {
+      "id": "g5-h01-check-06",
+      "prompt": "Say: 'Cieza de León was a Spanish soldier who saw the Inca road in the 1540s and wrote a book for readers in Spain. How useful is it for finding out what the road was like? How useful for how the workers felt?'",
+      "lookFor": "Very useful for the road, since he saw it. Much less for feelings, since he came with the conquerors, after it was built, and wrote for Spain.",
+      "ifNotYet": "Revisit g5-h01-l03. Give stars to one source a day for one question, and say why.",
+      "standards": [
+        "D2.His.13.3-5"
+      ],
+      "lessons": [
+        "g5-h01-l03"
+      ]
+    },
+    {
+      "id": "g5-h01-check-07",
+      "prompt": "Say: 'How did smallpox and the other new diseases change where people lived in the Americas?'",
+      "lookFor": "So many people died that some towns emptied or disappeared. Survivors lived under new rulers, and Europeans and enslaved Africans came to live where Native people had been.",
+      "ifNotYet": "Revisit g5-h01-l04. Trace one town on paper: who lived there, who died, who came. Then ask again.",
+      "standards": [
+        "D2.Geo.9.3-5"
+      ],
+      "lessons": [
+        "g5-h01-l04"
+      ]
+    },
+    {
+      "id": "g5-h01-check-08",
+      "prompt": "Say: 'Tell me one way that events in the Americas after 1492 changed life in Europe, and one way they changed life in Africa.'",
+      "lookFor": "Europe: new foods such as potatoes fed more people, or wealth. Africa: millions of people were captured and shipped to work on sugar and other crops.",
+      "ifNotYet": "Revisit g5-h01-l04. Redraw one arrow a day and name the people at each end.",
+      "standards": [
+        "D2.Geo.12.3-5"
+      ],
+      "lessons": [
+        "g5-h01-l04"
+      ]
+    },
+    {
+      "id": "g5-h01-check-m1",
+      "prompt": "Say: 'Put these in order and explain how one led to another: planters want workers for sugar, Columbus crosses the Atlantic, enslaved Africans are shipped to the Caribbean, sugarcane is carried to the Caribbean.'",
+      "lookFor": "Columbus, sugarcane carried over (1493), planters want workers, enslaved Africans shipped. Each step made the next possible, and people chose it.",
+      "ifNotYet": "Revisit g5-h01-l01 and g5-h01-l04. Write the four events on slips and link them with 'so', one link a day.",
+      "standards": [
+        "D2.His.1.3-5",
+        "D2.Geo.12.3-5"
+      ],
+      "lessons": [
+        "g5-h01-l01",
+        "g5-h01-l04"
+      ]
+    },
+    {
+      "id": "g5-h01-check-m2",
+      "prompt": "Say: 'Some people settle on a dry coast with strong wind and lots of fish. Tell me two things the place offers and two things people might build or change. What would they need to know?'",
+      "lookFor": "Offers such as fish, wind, salt. Changes such as boats, windmills, walls, drying racks, water storage. They would need skills such as boat building or catching rain.",
+      "ifNotYet": "Revisit g5-h01-l02. Choose a place on a map each day and ask 'What does the land offer? What would people have to know?'",
+      "standards": [
+        "D2.Geo.4.3-5",
+        "D2.Geo.8.3-5"
+      ],
+      "lessons": [
+        "g5-h01-l02",
+        "g5-h01-l03"
+      ]
+    },
+    {
+      "id": "g5-h01-check-m3",
+      "prompt": "Say: 'Nahua writers in Mexico wrote about the smallpox of 1520 in their own language in the 1500s. Why is that source useful for learning what the disease did to their city? What would it not tell you?'",
+      "lookFor": "They or their elders lived through it, it is in their own language, and it was close to the time. It would not tell exact numbers or what happened in other places.",
+      "ifNotYet": "Revisit g5-h01-l03 and g5-h01-l04. Fill in who, when, where, for whom and why for the Florentine Codex, then ask again.",
+      "standards": [
+        "D2.His.13.3-5",
+        "D2.Geo.9.3-5"
+      ],
+      "lessons": [
+        "g5-h01-l03",
+        "g5-h01-l04"
+      ]
+    }
+  ]
+}

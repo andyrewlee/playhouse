@@ -1,0 +1,118 @@
+{
+  "id": "g3-s04-l01",
+  "order": 1,
+  "title": "Graph the season",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["3-ESS2-1"],
+  "objective": "Your child packs for a mystery town from its weather numbers, draws a scaled bar graph of wet days by season, and starts a weather log. They use tables and graphs to say what is typical for a season, and why one day can't tell you.",
+  "objectiveChild": "I can show the typical weather of a season with a table and a graph.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "Squared paper, a ruler and a pencil",
+    "2 colored pencils",
+    "A bag and a few clothes, such as a raincoat, a sun hat and a sweater",
+    "An outdoor thermometer or a weather app",
+    "Paper for a weather log"
+  ],
+  "vocabulary": [
+    { "word": "weather", "meaning": "What the air is doing in a place right now: how warm, wet, cloudy or windy it is." },
+    { "word": "typical", "meaning": "What usually happens." },
+    { "word": "temperature", "meaning": "How hot or cold something is, measured in degrees." },
+    { "word": "bar graph", "meaning": "A picture that uses bars to compare numbers." },
+    { "word": "season", "meaning": "One part of the year with its own kind of weather, such as winter." }
+  ],
+  "prerequisites": ["g3-m08-l03", "g3-s03-l04"],
+  "checks": [
+    {
+      "id": "g3-s04-l01-c1",
+      "prompt": "Show your child their Seattle graph. Say: 'Tell me what winter and summer are usually like there. Use the graph to prove it.'",
+      "lookFor": "Winter is wet, with about 53 wet days, and summer is much drier, with about 19. Uses the bars or numbers and the word usually.",
+      "ifNotYet": "Graph just summer and winter again for Phoenix, and ask 'Which bar tells you that?' after every sentence.",
+      "standards": ["3-ESS2-1"],
+      "milestone": "Shows the typical weather of a season with tables and graphs."
+    },
+    {
+      "id": "g3-s04-l01-c2",
+      "prompt": "Say: 'These were the highs one week in fall: 55, 57, 54, 80, 56, 58, 55. Make a table, and tell me what's typical.'",
+      "lookFor": "A neat table with days and temperatures, a typical high of about 56, and the 80 named as unusual.",
+      "ifNotYet": "Add a day to your own log each day and ask, 'Is this one typical so far? How do you know?'",
+      "standards": ["3-ESS2-1"],
+      "milestone": "Shows the typical weather of a season with tables and graphs."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-s04-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Graph the season",
+        "instructions_parent": "Put the graph, the table and the reading away first. Your child works from memory; read a question aloud if that helps. In 4, check for a title, labels and bars that match the scale.",
+        "items": [
+          { "type": "problem", "text": "What is the difference between today's weather and typical weather for a season?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why do scientists use many years of records and not only one?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A town's highs one week in May were 70, 72, 69, 71, 48, 73 and 70. What is a typical high that week? Which day was odd?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "In Phoenix there are usually 12 wet days in winter, 6 in spring, 9 in summer and 7 in fall. Draw a bar graph. Give it a title and labels.", "answer": "space", "space": 2.6 },
+          { "type": "problem", "text": "Use your graph. Which season in Phoenix has the most wet days? How many more than spring?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Seattle has about 53 wet days in winter and 19 in summer. How many fewer wet days does summer have?", "answer": "box" },
+          { "type": "problem", "text": "It snowed in a town on April 20. Kai says, \"Spring here is snowy.\" What would you ask Kai before you agree?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "You want to know if fall in your own town is windier than spring. Plan how you would find out. What would you measure, when, and for how long?", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "One day can surprise you. A whole season has a pattern. Let's find out what is typical.", "show": [{ "text": "today" }, { "text": "typical" }] },
+      {
+        "type": "choose",
+        "say": "Five days were 60, 62, 59, 85 and 61 degrees. What is a typical day here?",
+        "options": [{ "text": "about 85 degrees" }, { "text": "about 60 degrees" }, { "text": "about 100 degrees" }],
+        "answer": 1,
+        "hints": ["Which numbers are close together?", "Four of the five days are near the same number."]
+      },
+      {
+        "type": "choose",
+        "say": "A city usually has 53 wet days in winter and 19 in summer. When is an umbrella most useful?",
+        "options": [{ "text": "in summer" }, { "text": "it makes no difference" }, { "text": "in winter" }],
+        "answer": 2,
+        "hints": ["Which season has more wet days?", "53 is a lot more than 19."]
+      },
+      {
+        "type": "sort",
+        "say": "Is this about one day, or about what usually happens?",
+        "bins": [{ "text": "One day" }, { "text": "What usually happens" }],
+        "items": [
+          { "text": "It rained at lunch today", "bin": 0 },
+          { "text": "Winters here are snowy", "bin": 1 },
+          { "text": "It is 72 degrees now", "bin": 0 },
+          { "text": "Most Julys are hot and dry", "bin": 1 }
+        ],
+        "hints": ["Could you check it by looking out of the window right now?", "Words like most, usually and winters tell about a pattern."]
+      },
+      {
+        "type": "choose",
+        "say": "You want to know what July is usually like in a town. What is the best thing to look at?",
+        "options": [{ "text": "the weather in that town for many Julys" }, { "text": "the hottest day last July" }, { "text": "today's weather" }],
+        "answer": 0,
+        "hints": ["Could one day or one year fool you?", "More records show the usual pattern."]
+      },
+      {
+        "type": "choose",
+        "say": "On a bar graph each step is 10 days. Where does the top of a bar for 25 days go?",
+        "options": [{ "text": "right on 20" }, { "text": "halfway between 20 and 30" }, { "text": "right on 30" }],
+        "answer": 1,
+        "hints": ["Which two steps is 25 between?", "25 is the same distance from 20 and from 30."]
+      },
+      {
+        "type": "choose",
+        "say": "It snowed once in May. Does that mean May is usually snowy there?",
+        "options": [{ "text": "Yes, snow is snow" }, { "text": "Yes, if it was a lot" }, { "text": "No, one day can be unusual" }],
+        "answer": 2,
+        "hints": ["How many days are there in May?", "You'd need to know about many Mays."]
+      },
+      { "type": "done", "say": "You can tell an odd day from a typical one!", "offscreen": "Ask an older person about the strangest weather they remember. Was it typical for that time of year?" }
+    ]
+  }
+}

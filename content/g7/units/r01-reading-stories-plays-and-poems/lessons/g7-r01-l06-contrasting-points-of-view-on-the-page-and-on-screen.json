@@ -1,0 +1,178 @@
+{
+  "id": "g7-r01-l06",
+  "order": 6,
+  "title": "Contrasting points of view, on the page and on screen",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.7.6", "RL.7.7"],
+  "objective": "Your child analyzes how an author develops and contrasts the points of view of two narrators who tell the same events, through what each one notices, believes and misunderstands and the words each one uses. They then compare the written story with a film version of one scene, analyzing the effects of techniques unique to film, such as camera angle, focus, lighting and sound, and what only the written words can do.",
+  "objectiveChild": "I can explain how an author contrasts two narrators' points of view, and compare a written story with its film version.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The story The Ball in the Greenhouse and its film shot list, printed in large type",
+    "A ball",
+    "A phone or tablet with a camera, or paper for sketches",
+    "Two colors of highlighter",
+    "A sheet of paper for a four-column chart",
+    "Index cards",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "point of view", "meaning": "The position a story is told from, including what a narrator notices, believes and feels."},
+    {"word": "narrator", "meaning": "The person or voice telling the story."},
+    {"word": "contrast", "meaning": "To show how two things are different by setting them side by side."},
+    {"word": "camera angle", "meaning": "Where the camera is placed, such as low and looking up or high and looking down, which changes how a person or place seems."},
+    {"word": "focus", "meaning": "Which part of a film image is sharp and which is blurry, which tells the viewer where to look."},
+    {"word": "medium", "meaning": "The form a story comes in, such as a printed book, a film, a stage play or an audio recording."}
+  ],
+  "prerequisites": ["g7-r01-l05", "g7-r01-l03"],
+  "checks": [
+    {
+      "id": "g7-r01-l06-c1",
+      "prompt": "Ask: 'How does the author develop and contrast Leo's and Mr. Fenwick's points of view about the same afternoon? Use their words.'",
+      "lookFor": "Leo sees Mr. Fenwick as frightening, shown through exaggerated, fearful words (\"tall and square it looked like a wall,\" \"like I'd knocked on a coffin,\" \"deciding what to do with my body,\" \"sentenced\"). Mr. Fenwick is lonely and glad (\"something closer to gladness,\" \"not one of them had ever come through the hedge\") and respects Leo. The author contrasts them through the same moments told twice (the football, the knock, the forty-one dollars, \"Bring gloves\"), so the reader understands more than either narrator.",
+      "ifNotYet": "Fill one row of the chart together, the knock: 'What does Leo think? Which words show it? What does Mr. Fenwick think? Which words show it?' Then ask 'What do you know that Leo doesn't?'",
+      "standards": ["RL.7.6"],
+      "milestone": "Analyzes how an author develops and contrasts the points of view of different narrators."
+    },
+    {
+      "id": "g7-r01-l06-c2",
+      "prompt": "Ask: 'Compare the film version of the door scene with the written story. What do the camera, lighting and sound do that the words can't, and what do the words do that the film can't?'",
+      "lookFor": "Film: the low angle makes the house tower over Leo; the knock is louder than real; shadows hide Mr. Fenwick's face; the focus in shot 5 shows his smile while Leo, blurred, misses it, so both points of view appear in one shot; the bird call hints at his loneliness. Words: they give private thoughts and history (his wife and son, why the football was flat) and Leo's funny exaggerations, which a camera can't easily show.",
+      "ifNotYet": "Act out shots 1 and 5 with a phone or by crouching and standing. Ask 'How does Leo seem from down low? What can you see in shot 5 that Leo can't?' Then ask 'Where in the film do we learn about Mr. Fenwick's son?'",
+      "standards": ["RL.7.7"],
+      "milestone": "Compares a written story with its filmed version, analyzing the effects of techniques unique to each medium."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-r01-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Contrasting points of view, on the page and on screen",
+        "instructions_parent": "Reread the story together; your child reads Part 2 aloud on their own. Your child answers each task in writing.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Quote two phrases that show how Leo sees Mr. Fenwick before he knocks.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What does Mr. Fenwick feel when the glass breaks? Quote his words.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Leo and Mr. Fenwick explain the flat football differently. Give both explanations.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What does Mr. Fenwick mean by \"Bring gloves\"? What does Leo think it means? How do you know?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "How does the author use the bird call of two notes in Part 2? Why might the film end with it?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Name two things the reader knows by the end that Leo does not.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Yusuf is filming this scene for a class project and asks why shot 1 puts the camera low. How does the low camera angle affect the scene?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Mei says a movie can never show what two people feel at the same moment. What does the focus in shot 5 let the film show that the written Part 1 cannot?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Your grandfather says he'll skip the story and just watch the film. Name one thing the written story does that the film version cannot easily do, and explain why.", "answer": "lines", "lines": 3},
+          {"type": "write", "text": "Your book club is arguing about whether Leo or Mr. Fenwick is \"right.\" Write a paragraph for the club explaining how the author contrasts their points of view, with at least two quoted words or phrases from each narrator.", "lines": 6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "parentIntro": "Read The Ball in the Greenhouse and the film shot list together before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Two narrators can tell the same moment in very different ways. And a film tells a story with tools a book doesn't have: camera angle, focus, lighting and sound.",
+        "show": {"text": "Leo's view + Mr. Fenwick's view = what the reader knows"}
+      },
+      {
+        "type": "choose",
+        "say": "How does Leo see Mr. Fenwick in Part 1?",
+        "options": [
+          {"text": "As a scary, unfriendly neighbor who might punish him."},
+          {"text": "As a lonely man who wants a friend."},
+          {"text": "As a kind grandfather figure."}
+        ],
+        "answer": 0,
+        "hints": [
+          "What does Leo say the knock sounded like?",
+          "How does Leo feel walking home after Mr. Fenwick says Bring gloves?"
+        ],
+        "praise": "Yes. Leo's words, like coffin and sentenced, show his fear."
+      },
+      {
+        "type": "sort",
+        "say": "Which narrator says each line?",
+        "bins": [{"text": "Leo"}, {"text": "Mr. Fenwick"}],
+        "items": [
+          {"text": "The sound boomed through the house like I'd knocked on a coffin.", "bin": 0},
+          {"text": "I figured he was deciding what to do with my body.", "bin": 0},
+          {"text": "My first feeling was not anger. It was something closer to gladness.", "bin": 1},
+          {"text": "A boy who walks through a hedge to confess deserves to be taken seriously.", "bin": 1}
+        ],
+        "hints": [
+          "Which lines sound scared and exaggerated?",
+          "Which lines sound careful and a little lonely?"
+        ],
+        "praise": "Right. Each narrator's words show their point of view."
+      },
+      {
+        "type": "choose",
+        "say": "What does the reader know by the end that Leo does not?",
+        "options": [
+          {"text": "Mr. Fenwick stabbed the football with a garden fork."},
+          {"text": "Mr. Fenwick is lonely and was glad the boy came to his door."},
+          {"text": "Tess broke the glass on purpose."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Whose thoughts do we hear in Part 2 that Leo never hears?",
+          "What did Mr. Fenwick feel when the glass broke?"
+        ],
+        "praise": "Yes. Putting two points of view side by side lets the reader know more than either narrator."
+      },
+      {
+        "type": "choose",
+        "say": "In shot 1, the camera is low, looking up at the house and the door. What is the effect?",
+        "options": [
+          {"text": "The house looks small and friendly."},
+          {"text": "The audience sees Mr. Fenwick's smile."},
+          {"text": "The house towers over Leo, so the audience feels his fear."}
+        ],
+        "answer": 2,
+        "hints": [
+          "When you look up at something from very low, does it seem bigger or smaller?",
+          "Whose feelings does a camera at Leo's height put you inside?"
+        ],
+        "praise": "Right. A low angle makes things loom, so we share Leo's view."
+      },
+      {
+        "type": "choose",
+        "say": "In shot 5, Mr. Fenwick's smile is sharp and close, while Leo is blurry in the background. What does this let the film do?",
+        "options": [
+          {"text": "Show that Leo has left the porch."},
+          {"text": "Make Mr. Fenwick look more frightening."},
+          {"text": "Show both points of view at once: Mr. Fenwick's warmth, and Leo missing it."}
+        ],
+        "answer": 2,
+        "hints": [
+          "What can the audience see in this shot that Leo can't?",
+          "In the written story, which part did you need to read to learn how Mr. Fenwick felt?"
+        ],
+        "praise": "Yes. The film uses focus to do in one picture what the story needed two narrators for."
+      },
+      {
+        "type": "sort",
+        "say": "Is each one told only in the written story, or shown only in the film version?",
+        "bins": [{"text": "Only in the written story"}, {"text": "Only in the film version"}],
+        "items": [
+          {"text": "Mr. Fenwick's reason the football came back flat", "bin": 0},
+          {"text": "Leo's joke that he had been sentenced", "bin": 0},
+          {"text": "A knock made louder than real, with an echo", "bin": 1},
+          {"text": "Shadow hiding Mr. Fenwick's face in the dark hall", "bin": 1}
+        ],
+        "hints": [
+          "Which ones are thoughts or explanations a narrator tells you?",
+          "Which ones are sounds, light or pictures?"
+        ],
+        "praise": "Right. Each medium has things it does best."
+      },
+      {
+        "type": "done",
+        "say": "You contrasted two points of view and compared a story with its film version!",
+        "offscreen": "Watch a scene from a show with a grown-up. Point out one camera angle or sound and say whose point of view it puts you in."
+      }
+    ]
+  }
+}

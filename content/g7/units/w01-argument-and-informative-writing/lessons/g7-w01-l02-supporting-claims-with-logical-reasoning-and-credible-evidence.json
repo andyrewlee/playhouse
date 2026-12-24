@@ -1,0 +1,169 @@
+{
+  "id": "g7-w01-l02",
+  "order": 2,
+  "title": "Supporting claims with logical reasoning and credible evidence",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.7.1.b"],
+  "objective": "Your child supports each reason with relevant evidence from accurate, credible sources, checking a fact in a second source before trusting it. Your child explains how each piece of evidence proves its reason in a logical chain, shows real understanding of the topic, and learns to spot and fix faulty reasoning such as one example stretched to everyone, or one thing happening after another taken as proof that it caused it.",
+  "objectiveChild": "I can back up my reasons with accurate evidence from credible sources and explain my thinking in steps that make sense.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A box or bottle from home with a bragging claim printed on it",
+    "The model piece Every Seventh Grader Should Learn CPR in this lesson, copied or printed in large type",
+    "Index cards",
+    "A marker",
+    "Highlighters in three colors",
+    "Lined paper",
+    "A pencil",
+    "One or two credible sources on your child's argument topic",
+    "Your child's work from lesson 1"
+  ],
+  "vocabulary": [
+    {"word": "evidence", "meaning": "Facts, numbers, examples or experts' words that show a reason is true."},
+    {"word": "credible", "meaning": "Worth believing, because the source knows the subject, shows how it knows and is not trying to sell you something."},
+    {"word": "accurate", "meaning": "Correct and exact: the fact matches the original source and is still true today."},
+    {"word": "relevant", "meaning": "Closely connected to the reason, so it helps prove that reason."},
+    {"word": "reasoning", "meaning": "The steps of thinking that connect evidence to a reason and a reason to the claim."},
+    {"word": "faulty reasoning", "meaning": "Thinking that sounds convincing but doesn't follow, such as one example stretched to everyone."},
+    {"word": "false cause", "meaning": "The mistake of deciding that because one thing happened after another, the first thing caused it."}
+  ],
+  "prerequisites": ["g7-w01-l01"],
+  "checks": [
+    {
+      "id": "g7-w01-l02-c1",
+      "prompt": "Say: 'The reason is: Our town should add a crossing guard at Oak Street because the crossing is dangerous for students. Which evidence would you use, and why not the others?' Read: (a) 'A police department report found that 3 people on foot were hit by cars at the Oak Street crossing in the past two years.' (b) 'A neighbor's post with no name says Oak Street is the worst street in the world.' (c) 'A company that sells traffic signs says every town needs more signs.' (d) 'Oak Street was paved in 1995.' Then ask: 'How could you check that the report's number is accurate?'",
+      "lookFor": "(a): the police department keeps records of crashes and wants to inform, and the fact proves the crossing is dangerous. (b) has no known author and exaggerates, (c) is a seller with a reason to say so, and (d) is true but irrelevant. To check accuracy: find the report itself or the same number in a second credible source, such as a local newspaper, and check the date.",
+      "ifNotYet": "Bring out the source questions from grade 6 (Who wrote it? How do they know? Why did they publish it? When?) and add one more: Can I find it in a second credible source? Run each card through them one at a time.",
+      "standards": ["W.7.1.b"],
+      "milestone": "Chooses relevant evidence from a credible source and names a way to check that it is accurate."
+    },
+    {
+      "id": "g7-w01-l02-c2",
+      "prompt": "Read each argument and ask your child to name the problem in the reasoning and fix it: 'My friend's dog bit someone, so dogs should not be allowed in parks.' 'Since our school started selling sports drinks, test scores went up. The drinks made students smarter.' 'Everyone in my class wants a longer recess, so it's obviously the right choice.'",
+      "lookFor": "One example stretched to all dogs (fix: use evidence about many dogs, such as a count of bites reported in town parks); a false cause, since many things could have raised scores (fix: find evidence that actually connects the drinks to scores, or drop the claim); and a bandwagon, since popularity is not proof (fix: give a reason recess helps, with evidence).",
+      "ifNotYet": "Ask one question per argument: 'Is one example enough to prove something about all of them?' 'Could something else have caused it?' 'Does lots of people believing it make it true?' Then have your child write a stronger reason for each.",
+      "standards": ["W.7.1.b"],
+      "milestone": "Names and fixes faulty reasoning in someone else's argument."
+    },
+    {
+      "id": "g7-w01-l02-c3",
+      "prompt": "Say: 'Read me a body paragraph from your own argument, then point to the reason, the evidence, its source and the sentences that explain how the evidence proves the reason.'",
+      "lookFor": "A clear reason; relevant evidence from a named credible source, checked in a second source or explained if it is your child's own careful data; and explaining sentences that connect the evidence to the reason and the reason to the claim, showing your child understands the topic.",
+      "ifNotYet": "Write the chain on a card: Reason, Evidence (who says so?), This shows that..., This matters because.... Your child fills each link aloud, then writes the paragraph from the card.",
+      "standards": ["W.7.1.b"],
+      "milestone": "Writes a body paragraph with accurate, credible evidence and a logical explanation, without help."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-w01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Supporting claims with logical reasoning and credible evidence",
+        "instructions_parent": "Your child writes each answer on the page; read the items aloud if that helps. Item 9 works on your child's own argument from Day 1, so have that draft on the table.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Name the five source questions.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What is the difference between a credible source and an accurate fact?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Which is more credible for a fact about how many people in the United States ride bikes to work: the United States Census Bureau, which surveys households across the country, or a bike shop's website? Explain.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Name the faulty reasoning: \"Our town built a new library, and the next year more babies were born. The library caused more babies.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name the faulty reasoning: \"Either we ban phones at school completely, or students will never learn anything.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Haruto says, \"My cousin's science teacher gives no homework, so no science teachers need to give homework.\" Name the faulty reasoning and fix it.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Write an explaining sentence for this evidence. Reason: \"Our school should add a later bus.\" Evidence: \"Last month, 42 students stayed after school for clubs and sports, and the last bus leaves at 3:10, before any of them finish.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Nia writes, \"About 7 in 10 cardiac arrests outside hospitals happen at home, according to a post I saw online.\" What should Nia do before using this fact?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Add one more piece of evidence to your own argument, checked in a second source if you can, with the source named and a sentence that explains how it proves the reason.", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Every Seventh Grader Should Learn CPR together before this game. Your child picks the most credible source, sorts logical from faulty reasoning, names a reasoning trap, chooses the sentence that explains the evidence, orders a body paragraph and decides how to check a fact.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Evidence plus clear reasoning is what proves a reason. Evidence alone is just a fact sitting there.",
+        "show": {"text": "Reason  →  Evidence  →  This shows that...  →  Back to the claim"}
+      },
+      {
+        "type": "choose",
+        "say": "Marcus needs the number of cardiac arrests that happen outside hospitals each year. Which source is most credible?",
+        "options": [{"text": "A comment under a video, with no name"}, {"text": "The American Heart Association, a group of doctors and scientists who study the heart"}, {"text": "An ad for a company that sells CPR practice dummies"}],
+        "answer": 1,
+        "hints": [
+          "Ask: who knows the subject, and how do they know?",
+          "Which source collects real data and isn't trying to sell you something?"
+        ],
+        "praise": "Yes. Experts who study the heart and gather data are a credible source."
+      },
+      {
+        "type": "sort",
+        "say": "Is each one logical reasoning or faulty reasoning?",
+        "bins": [{"text": "Logical"}, {"text": "Faulty"}],
+        "items": [
+          {"text": "About 7 in 10 of these cardiac arrests happen at home, so family members are often the ones nearby.", "bin": 0},
+          {"text": "My cousin learned CPR in one afternoon, so everyone can.", "bin": 1},
+          {"text": "Everyone in my class likes the idea, so it must be right.", "bin": 1},
+          {"text": "CPR pushes blood to the brain, so it can buy time until help arrives.", "bin": 0}
+        ],
+        "hints": [
+          "Faulty reasoning sounds sure but doesn't follow. Is one cousin enough to prove something about everyone?",
+          "Does lots of people liking an idea prove it is right? Which sentences connect a real fact to what follows from it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Our school added a CPR class, and the next year our soccer team won more games. Someone says the CPR class made us better players. What is the problem?",
+        "options": [{"text": "One example stretched to everyone"}, {"text": "Everyone believes it, so it must be true"}, {"text": "Happened after, so it must be the cause"}],
+        "answer": 2,
+        "hints": [
+          "Did anyone show that the CPR class changed how the team played, or did one thing just come after the other?",
+          "Could new players or a new coach explain the wins instead?"
+        ],
+        "praise": "Right. That's a false cause: coming after something doesn't prove it was caused by it."
+      },
+      {
+        "type": "choose",
+        "say": "Reason: CPR saves lives. Evidence: CPR given right away can double or triple a person's chance of survival. Which sentence explains the evidence best?",
+        "options": [{"text": "This means that more bystanders who know CPR could mean more people who survive."}, {"text": "The American Heart Association has a website."}, {"text": "CPR stands for cardiopulmonary resuscitation."}],
+        "answer": 0,
+        "hints": [
+          "An explaining sentence says what the evidence shows about the reason.",
+          "Which sentence connects doubling survival to why students should learn CPR?"
+        ],
+        "praise": "Yes. That sentence links the evidence back to the reason and the claim."
+      },
+      {
+        "type": "order",
+        "say": "Put the parts of a strong body paragraph in order.",
+        "items": [
+          {"text": "Reason: CPR training prepares students for emergencies at home."},
+          {"text": "Evidence: about 7 in 10 of these cardiac arrests happen in homes, says the American Heart Association."},
+          {"text": "Explanation: the person nearby is often a family member, sometimes a kid."},
+          {"text": "Link to the claim: so every seventh grader should be ready to help."}
+        ],
+        "hints": [
+          "Which part tells the reader what the paragraph will prove?",
+          "Evidence comes before the sentences that explain what it shows."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Marcus wants to be sure the number 350,000 is accurate. What should Marcus do?",
+        "options": [{"text": "Ask a friend whether it sounds right"}, {"text": "Find the same number in a second credible source and check how recent it is"}, {"text": "Round it up to 400,000 to be safe"}],
+        "answer": 1,
+        "hints": [
+          "An accurate fact matches a trustworthy source and is still true today.",
+          "Which choice checks the number against another expert source?"
+        ],
+        "praise": "Right. Checking a second source and the date is how careful writers make sure a fact is accurate."
+      },
+      {
+        "type": "done",
+        "say": "You judged sources, caught faulty reasoning and built a paragraph that proves its point!",
+        "offscreen": "Tell a grown-up one fact you heard this week. Then say who said it, how they know, and where you could check it."
+      }
+    ]
+  }
+}

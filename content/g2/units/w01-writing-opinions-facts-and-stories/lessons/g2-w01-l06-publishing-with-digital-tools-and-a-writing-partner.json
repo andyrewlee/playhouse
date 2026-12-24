@@ -1,0 +1,165 @@
+{
+  "id": "g2-w01-l06",
+  "order": 6,
+  "title": "Publishing with digital tools and a writing partner",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.2.6", "W.2.1"],
+  "objective": "With your guidance, your child uses several digital tools (a writing program, a camera or drawing tool for a picture, the spell checker and a printer or a grown-up's email) to produce and publish an opinion piece. Part of the piece is written with a writing partner, such as a brother, sister, cousin or friend, and your child learns safe habits: keep private information off the page, check what the computer suggests, and log off.",
+  "objectiveChild": "I can type, check and publish my writing with a grown-up, write together with a partner, and keep private things private.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A computer or tablet with a simple writing program",
+    "A printer, or a way for you to send the piece to family by email",
+    "A phone or tablet camera for a photo of a drawing",
+    "Your child's opinion piece from lesson 1, edited with the checklist",
+    "Paper and crayons",
+    "The editor's window from lesson 5",
+    "A picture book your child and a writing partner both know",
+    "The five cards from lesson 1",
+    "12 index cards and two envelopes for the game"
+  ],
+  "vocabulary": [
+    {"word": "digital tools", "meaning": "Tools with a screen or a computer inside, such as a writing program, a camera, a printer or a tablet."},
+    {"word": "publish", "meaning": "To get your writing ready and share it with real readers."},
+    {"word": "writing partner", "meaning": "Another writer who works on a piece with you. You share ideas and take turns."},
+    {"word": "spell checker", "meaning": "A computer tool that marks words it thinks are spelled wrong. It can be wrong, so you check."},
+    {"word": "log off", "meaning": "To close your account or the program when you are done, so no one else can use it as you."}
+  ],
+  "prerequisites": ["g2-w01-l05", "g2-w01-l01"],
+  "checks": [
+    {
+      "id": "g2-w01-l06-c1",
+      "prompt": "Sit beside your child at the computer or tablet. Say: 'Type your opinion piece from lesson 1, add a picture, check it, and get it ready to print.'",
+      "lookFor": "The piece typed with spaces, capitals and end marks, a new paragraph made with Enter, a picture added, each spell checker underline checked and decided on (not just accepted), and a print or send step done with you.",
+      "ifNotYet": "Type one paragraph today and the rest tomorrow. Put a sticker on the Enter key, and make a rule together: 'Check every underline before you change it.'",
+      "standards": ["W.2.6"],
+      "milestone": "Uses at least three digital tools to produce and publish the piece, with only your light guidance."
+    },
+    {
+      "id": "g2-w01-l06-c2",
+      "prompt": "Your child and a writing partner (a brother, sister, cousin, friend or you) pick a book they both know. Say: 'Write one review together on the computer. Each of you types a reason, and you agree on the introduction and the conclusion.'",
+      "lookFor": "A shared review with an introduction that names the book, an opinion, a reason from each writer joined with linking words, and a conclusion both agreed on. Your child takes turns and uses or talks through the partner's idea.",
+      "ifNotYet": "Plan on paper first with the five cards from lesson 1, giving each writer one Reason card. Then type it together, taking turns by sentence.",
+      "standards": ["W.2.6", "W.2.1"],
+      "milestone": "Writes a complete opinion piece with a partner, taking turns and building on the partner's idea."
+    },
+    {
+      "id": "g2-w01-l06-c3",
+      "prompt": "Ask: 'Before we share your review with Grandma, what should we check? Who helps you send it? What do you do when you finish on the computer?'",
+      "lookFor": "Check for private information (last name, address, school, password), a grown-up helps send it to people we know, and log off or close the program when done.",
+      "ifNotYet": "Sort OK to share and Keep private cards together, and make a three-step sticky note for the computer: Check, Ask a grown-up, Log off.",
+      "standards": ["W.2.6"],
+      "milestone": "Names all three habits without prompting."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-w01-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Publishing with digital tools and a writing partner",
+        "instructions_parent": "Read items 1 to 6 aloud away from the screen. Your child answers out loud or on the lines. Items 7 and 8 happen on the computer or tablet with a writing partner and you nearby.",
+        "items": [
+          {"type": "problem", "text": "Which key starts a new paragraph?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Name three digital tools a writer can use, and what each one does.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "OK to share or keep private? Write OK or Private.\n(a) the name of your favorite book ________\n(b) your password ________\n(c) the name of your school or club ________\n(d) a drawing of a dragon ________", "answer": "none"},
+          {"type": "problem", "text": "The spell checker wants to change your friend's name Niamh to Name. What should you do?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Your writing partner, Kai, wants to use a different reason from yours. What could you say to Kai?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Malia finished writing on the family computer. What should she do now?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Write with a partner: plan a review of a book you both know with the five cards from lesson 1. Each writer gets one Reason card. Agree on the introduction and the conclusion together."},
+          {"type": "oral", "text": "Type the review together, taking turns by sentence, add a picture, check it, and publish it with a grown-up's help."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Do this game after typing together. Your child practices the steps of publishing, safe sharing and working with a partner.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Digital tools help us type, check and share our writing. A grown-up always helps us share.",
+        "show": {"text": "Type. Check. Share with a grown-up."}
+      },
+      {
+        "type": "order",
+        "say": "Put the publishing steps in order.",
+        "items": [
+          {"text": "Write and revise on paper."},
+          {"text": "Type it on the computer."},
+          {"text": "Add a picture and check every line."},
+          {"text": "Share it with a grown-up's help."}
+        ],
+        "hints": [
+          "What do writers do before they ever touch the computer?",
+          "Sharing comes after checking. What is the very last step?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You finished your first paragraph. Which key starts a new paragraph?",
+        "options": [{"text": "Enter"}, {"text": "Space bar"}, {"text": "Shift"}],
+        "answer": 0,
+        "hints": [
+          "The space bar makes a space between words. Shift makes a capital. Which key is left?",
+          "On some computers this key is called Return."
+        ],
+        "praise": "Yes! Enter moves you down to start a new line."
+      },
+      {
+        "type": "sort",
+        "say": "Sort them. What is OK in a review we share with family, and what stays private?",
+        "bins": [{"text": "OK to share"}, {"text": "Keep private"}],
+        "items": [
+          {"text": "The title of the book", "bin": 0},
+          {"text": "Your first name", "bin": 0},
+          {"text": "Your home address", "bin": 1},
+          {"text": "Your password", "bin": 1}
+        ],
+        "hints": [
+          "Private things help a stranger find you or get into your account. Which ones do that?",
+          "A password and an address always stay private."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The spell checker underlined the name Ollie in your review. What should you do?",
+        "options": [{"text": "Change it to the word the computer picks."}, {"text": "Delete the whole sentence."}, {"text": "Check it. Names are often right even when the computer underlines them."}],
+        "answer": 2,
+        "hints": [
+          "Is the computer always right?",
+          "Names are often not in the computer's word list. Which choice says to check?"
+        ],
+        "praise": "Right. A computer can be wrong, so you check before you change."
+      },
+      {
+        "type": "choose",
+        "say": "Your writing partner has an idea for a second reason. What is a good way to work together?",
+        "options": [{"text": "Type over their words without asking."}, {"text": "Take turns: each of you types a reason, then read it together."}, {"text": "Do it all yourself."}],
+        "answer": 1,
+        "hints": [
+          "Partners share the work. Which choice lets both writers add something?",
+          "Look for the words take turns."
+        ],
+        "praise": "Yes. Taking turns and reading it together makes it a real team piece."
+      },
+      {
+        "type": "choose",
+        "say": "You are done writing on the family computer. What should you do?",
+        "options": [{"text": "Leave it open for anyone to use."}, {"text": "Tell your password to a friend."}, {"text": "Log off or close it, and keep your password secret."}],
+        "answer": 2,
+        "hints": [
+          "Should someone else be able to use your account?",
+          "Which choice keeps your work and your password safe?"
+        ],
+        "praise": "Yes. Log off and keep your password to yourself and your grown-ups."
+      },
+      {
+        "type": "done",
+        "say": "You published your writing safely, with a partner!",
+        "offscreen": "With a grown-up, print or send your review to someone in your family, and ask them to write back."
+      }
+    ]
+  }
+}

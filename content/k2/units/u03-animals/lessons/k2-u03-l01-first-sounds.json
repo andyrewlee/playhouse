@@ -1,0 +1,140 @@
+{
+  "id": "k2-u03-l01",
+  "order": 1,
+  "title": "First Sounds",
+  "strand": "literacy",
+  "domain": "phonological-awareness",
+  "standards": ["RF.K.2.d", "RF.K.3.a"],
+  "skills": ["pa-initial-sound"],
+  "foundations": ["ELOF P-LIT 1", "CA PLF Reading 2.2"],
+  "objective": "I can say the first sound I hear in a word.",
+  "objectiveChild": "I can say the first sound I hear in a word.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "picture cards for m s t p c",
+    "letter cards m s t p c",
+    "small hand mirror",
+    "a shoebox or towel for the zoo gate",
+    "2 or 3 stuffed animals (optional)"
+  ],
+  "manipulatives": ["picture-cards", "letter-cards"],
+  "vocabulary": [
+    "first sound",
+    "beginning",
+    "sound catcher",
+    "stretch",
+    "bounce",
+    "starts with",
+    "same sound",
+    "letter",
+    "sound"
+  ],
+  "review": ["k2-u02-l01", "k2-u02-l03", "k2-u01-l02"],
+  "checks": [
+    {
+      "id": "k2-u03-l01-check",
+      "prompt": "During the Day 2 Sound Hop or any later play, say 5 animal words without pictures: monkey, seal, turtle, pig, cow. Say: \"What's the first sound?\"",
+      "lookFor": "Says the first sound alone for 4 of 5, including at least one bouncy sound (/t/, /p/ or /k/), without hints. An \"uh\" on the end is fine for now.",
+      "ifNotYet": "Almost: Gets it with a choice of two (\"Is it /m/ or /s/?\") or only for stretchy sounds.\nNot yet: Says the whole word or a rhyme even with a choice of two.",
+      "standards": ["RF.K.2.d"],
+      "ifEasy": "Same-sound hunt: \"Mouse, monkey and moon all start with /m/. What else starts with /m/?\" (This is a 60-month goal in the Head Start framework [ELOF 2015].) Silly words count.",
+      "milestone": "Says the first sound of 4 of 5 spoken words (stretchy and bouncy sounds) on 2 different days, in 2 formats (picture cards and an off-screen game)."
+    }
+  ],
+  "printablePdfs": ["printables/u03/k2-u03-l01.pdf"],
+  "printableSpec": {
+    "page_title": "First Sounds at the Zoo",
+    "instructions_for_parent": "Read each line aloud. Say each picture's name, stretching or bouncing the first sound (mmmouse, t-t-tiger). Your child listens and circles, matches or sorts. Stop while it's fun; it is fine to do part today and part tomorrow.",
+    "sections": [
+      {
+        "type": "picture_choice_row",
+        "prompt": "Circle the pictures that start with /s/, like sssseal.",
+        "pictures": ["seal", "pig", "sun", "sock"],
+        "answer": ["seal", "sun", "sock"]
+      },
+      {
+        "type": "picture_match",
+        "prompt": "Say the animal's name. Draw a line to the letter for its first sound.",
+        "left": ["tiger", "pig", "cat"],
+        "right": ["letter:t", "letter:p", "letter:c"]
+      },
+      {
+        "type": "sort_mat",
+        "prompt": "Cut out the pictures. Say each name. Glue it under M or S.",
+        "categories": ["letter:m", "letter:s"],
+        "pictures": ["mouse", "monkey", "moon", "map", "seal", "sun", "sock", "saw"]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Every word has a first sound. Mouse starts with the sound mmm.",
+        "phoneme": "m",
+        "show": {"picture": "mouse"}
+      },
+      {
+        "type": "listen",
+        "say": "Say it with me: mmmmouse. The first sound is mmm.",
+        "word": "mouse"
+      },
+      {
+        "type": "choose",
+        "say": "Which one starts with the sound mmm? Mmmonkey or tiger?",
+        "phoneme": "m",
+        "options": [{"picture": "monkey"}, {"picture": "tiger"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Which one starts with the sound sss?",
+        "phoneme": "s",
+        "options": [{"picture": "pig"}, {"picture": "seal"}],
+        "answer": 1
+      },
+      {
+        "type": "show",
+        "say": "Some sounds are quick. Tiger starts with the sound t. Just a little puff.",
+        "phoneme": "t",
+        "show": {"picture": "tiger"}
+      },
+      {
+        "type": "choose",
+        "say": "Which one starts with the sound t?",
+        "phoneme": "t",
+        "options": [{"picture": "cat"}, {"picture": "turtle"}, {"picture": "seal"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "P-p-pig. Tap the letter for its first sound.",
+        "phoneme": "p",
+        "options": [{"letter": "p"}, {"letter": "m"}, {"letter": "s"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Tap every picture that starts with the sound mmm.",
+        "phoneme": "m",
+        "options": [{"picture": "moon"}, {"picture": "cat"}, {"picture": "mouse"}],
+        "answer": [0, 2]
+      },
+      {"type": "say-aloud", "say": "Help the animals into the zoo!"},
+      {
+        "type": "sort",
+        "say": "Put each one by the letter for its first sound.",
+        "bins": [{"letter": "m"}, {"letter": "s"}],
+        "items": [
+          {"picture": "monkey", "bin": 0},
+          {"picture": "sun", "bin": 1},
+          {"picture": "mouse", "bin": 0},
+          {"picture": "seal", "bin": 1}
+        ]
+      },
+      {"type": "done", "say": "You caught the first sounds! You are a sound catcher."}
+    ]
+  }
+}

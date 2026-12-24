@@ -1,0 +1,163 @@
+{
+  "id": "g8-r01-l06",
+  "order": 6,
+  "title": "Dramatic irony on the page and on the stage",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.8.6", "RL.8.7"],
+  "objective": "Your child analyzes how differences between what the characters know and what the audience knows (dramatic irony) create humor and suspense in a short comic play. They then analyze how faithfully a filmed production follows the script, and evaluate the choices the director and actors made by what each one does to the play.",
+  "objectiveChild": "I can explain how dramatic irony creates humor or suspense, and judge how faithfully a production follows a script.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The play The Inspector and its film notes, printed in large type",
+    "A small card to be a badge",
+    "A folder",
+    "A jacket for a costume",
+    "Sticky notes",
+    "A marker",
+    "Index cards",
+    "A sheet of paper for a two-column chart",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "dramatic irony", "meaning": "When the audience or reader knows something that a character does not."},
+    {"word": "suspense", "meaning": "The nervous, excited feeling of waiting to find out what will happen."},
+    {"word": "point of view", "meaning": "What a person knows, believes and notices, which can be different for each character and for the audience."},
+    {"word": "stage direction", "meaning": "Words in a script, often in italics, that tell what the actors do and what the stage looks like."},
+    {"word": "production", "meaning": "A performance of a play or story on stage or on film, with its own choices by a director and actors."},
+    {"word": "faithful", "meaning": "Following the original closely, without big changes."}
+  ],
+  "prerequisites": ["g8-r01-l03", "g8-r01-l05"],
+  "checks": [
+    {
+      "id": "g8-r01-l06-c1",
+      "prompt": "Ask: 'What does the audience know that the Haddad family doesn't, and how does that difference create humor in one moment and suspense in another?'",
+      "lookFor": "The audience sees Ms. Lindqvist's badge in the first stage direction, so we know she is the inspector while the family fawns over Mr. Briggs. Humor: Lena moves her to the worst table (\"It's loud, but you won't mind, right?\") or whispers \"Please don't tell the man in the suit.\" Suspense: Uncle Farid drops the bread while the real inspector watches through the window and he looks the wrong way.",
+      "ifNotYet": "Reread the first stage direction and ask 'Who sees the badge?' Then reread Lena's line to Ms. Lindqvist and ask 'Would Lena say that if she knew?'",
+      "standards": ["RL.8.6"],
+      "milestone": "Analyzes how dramatic irony creates humor and suspense."
+    },
+    {
+      "id": "g8-r01-l06-c2",
+      "prompt": "Ask: 'Judge two choices in the Riverside Players' filmed version. Is each one faithful to the script? Is it a good choice? Why?'",
+      "lookFor": "Two choices judged for faithfulness and quality with reasons, such as: cutting the badge from the opening is not faithful and removes the dramatic irony, so Lena's lines lose their humor; the camera and map on Mr. Briggs are added but give the audience a fair clue; the smile is the actor's own addition that fits the joke; keeping every line at the end is faithful, and the added shot of Farid fits the play's humor.",
+      "ifNotYet": "Take one choice at a time. Ask 'Does the script say this?' then 'What does it change for the audience?' then 'Better or worse?'",
+      "standards": ["RL.8.7"],
+      "milestone": "Analyzes how faithfully a filmed production follows a script and evaluates the director's and actors' choices."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-r01-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Dramatic irony on the page and on the stage",
+        "instructions_parent": "Reread the play together, switching parts. Then read each task aloud and let your child answer in writing, quoting the play or the film notes each time.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "What does the audience learn in the very first stage direction that the family never notices?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why does Mr. Haddad believe Mr. Briggs is the inspector? Quote the evidence.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Explain why Mr. Briggs asking \"Is this table clean?\" is funny to the audience but frightening to the family.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Lena tells Ms. Lindqvist, \"It's loud, but you won't mind, right?\" What makes this line funny? Use the words dramatic irony in your answer.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Which moment in the play is most suspenseful? Explain how the difference between what the audience knows and what the characters know creates the suspense.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Ms. Lindqvist says, \"Your secret is safe with me.\" What does this line mean to Lena, and what does it mean to the audience?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Which choice in the filmed version follows the script most faithfully, and which changes it most? Explain each.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Write a paragraph evaluating the director's decision to cut the badge from the opening. Explain what it does to the dramatic irony, and say whether you agree with the choice and why.", "answer": "lines", "lines": 5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read The Inspector and the film notes together before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "When the audience knows something a character doesn't, that's dramatic irony. It can make a scene funny, tense or both.",
+        "show": {"text": "What we know minus what they know = humor or suspense"}
+      },
+      {
+        "type": "choose",
+        "say": "What does the audience learn in the first stage direction that the family doesn't know?",
+        "options": [
+          {"text": "Mr. Briggs is a dentist."},
+          {"text": "Uncle Farid mopped yesterday."},
+          {"text": "Ms. Lindqvist is the health inspector."}
+        ],
+        "answer": 2,
+        "hints": [
+          "What is clipped inside Ms. Lindqvist's folder?",
+          "What does the badge say?"
+        ],
+        "praise": "Yes. We know from the start, and the family doesn't know until the end."
+      },
+      {
+        "type": "sort",
+        "say": "Does this moment's dramatic irony mostly create humor or suspense?",
+        "bins": [{"text": "Humor"}, {"text": "Suspense"}],
+        "items": [
+          {"text": "Mr. Haddad gives Mr. Briggs everything on the house.", "bin": 0},
+          {"text": "Lena tells Ms. Lindqvist the kitchen table is loud, but she won't mind.", "bin": 0},
+          {"text": "Uncle Farid drops the bread while Ms. Lindqvist watches through the window.", "bin": 1},
+          {"text": "Uncle Farid freezes and looks toward the dining room, not at the window.", "bin": 1}
+        ],
+        "hints": [
+          "Does the moment make you laugh, or make you wait nervously to see what happens?",
+          "Which moments happen in the kitchen while the real inspector is watching?"
+        ],
+        "praise": "Right. The same gap in knowledge can make us laugh or hold our breath."
+      },
+      {
+        "type": "choose",
+        "say": "Ms. Lindqvist tells Lena, Your secret is safe with me. Why is this line funny to the audience?",
+        "options": [
+          {"text": "She is the one person the secret matters to, and Lena doesn't know it."},
+          {"text": "She is a dentist from Ohio."},
+          {"text": "She didn't see anything through the window."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Who is Ms. Lindqvist really?",
+          "Who did Lena think she needed to keep the secret from?"
+        ],
+        "praise": "Yes. The line means one thing to Lena and something else to us."
+      },
+      {
+        "type": "sort",
+        "say": "Is each choice in the filmed version faithful to the script, or a change?",
+        "bins": [{"text": "Faithful"}, {"text": "Changed"}],
+        "items": [
+          {"text": "Mr. Briggs wears a gray suit.", "bin": 0},
+          {"text": "Every line of the ending is kept.", "bin": 0},
+          {"text": "The badge is not shown at the opening.", "bin": 1},
+          {"text": "Ms. Lindqvist smiles each time Mr. Briggs is called sir.", "bin": 1}
+        ],
+        "hints": [
+          "For each one, does the script say exactly this?",
+          "Does the script say anything about a smile, or about hiding the badge?"
+        ],
+        "praise": "Right. Now you can judge whether each change helps or hurts."
+      },
+      {
+        "type": "choose",
+        "say": "What does cutting the badge from the opening do to the play?",
+        "options": [
+          {"text": "It makes the dramatic irony stronger."},
+          {"text": "It removes the dramatic irony, so Lena's lines to Ms. Lindqvist are no longer funny."},
+          {"text": "It changes nothing, because the lines are the same."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Without the badge, when does the audience find out who Ms. Lindqvist is?",
+          "If we find out at the same time as the family, do we know more than they do?"
+        ],
+        "praise": "Yes. Same lines, but without the gap in knowledge they lose their double meaning."
+      },
+      {
+        "type": "done",
+        "say": "You found the gap between what we know and what the characters know, and you judged a director's choices!",
+        "offscreen": "While watching a show, tell a grown-up one moment where you know something a character doesn't. Is it funny or tense?"
+      }
+    ]
+  }
+}

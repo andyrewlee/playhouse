@@ -1,0 +1,118 @@
+{
+  "id": "g8-h01-l02",
+  "order": 2,
+  "title": "The great compromises",
+  "strand": "history",
+  "domain": "Civics",
+  "standards": ["D2.Civ.5.6-8", "D2.His.4.6-8"],
+  "objective": "Your child calculates seats in Congress with 1790 census numbers to see what the delegates of 1787 were fighting about. They explain how the two houses came to be, who gained from the three-fifths rule, and what shaped the different views in the room.",
+  "objectiveChild": "I can explain the deals behind the Constitution, who wanted them, and who paid for them.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A calculator",
+    "About 15 cards or slips of paper",
+    "20 coins",
+    "A die",
+    "Paper, a pencil and a ruler"
+  ],
+  "vocabulary": [
+    { "word": "delegate", "meaning": "A person sent to speak and vote for others." },
+    { "word": "compromise", "meaning": "A deal in which each side gives up part of what it wanted." },
+    { "word": "representation", "meaning": "Having someone in government who speaks and votes for you." },
+    { "word": "three-fifths rule", "meaning": "The part of the Constitution that counted three fifths of enslaved people when seats in the House were shared out." },
+    { "word": "census", "meaning": "An official count of the people in a country." }
+  ],
+  "prerequisites": ["g8-h01-l01"],
+  "checks": [
+    {
+      "id": "g8-h01-l02-c1",
+      "prompt": "Say: 'Explain why the United States has both a House and a Senate. What did it have before, under the Articles?'",
+      "lookFor": "Large states wanted votes by population and small states wanted equal votes, so the House does one and the Senate the other. Under the Articles there was one house with one vote for each state.",
+      "ifNotYet": "Go back to the two families choosing a vacation. Have your child invent a rule both would sign, then match it to the House and the Senate.",
+      "standards": ["D2.Civ.5.6-8"],
+      "milestone": "Explains the structure of Congress and the interests behind it."
+    },
+    {
+      "id": "g8-h01-l02-c2",
+      "prompt": "Say: 'Gouverneur Morris and William Davie disagreed about counting enslaved people. What did each want, and what shaped his view?'",
+      "lookFor": "Morris, from Pennsylvania, said it rewarded slavery and gave slaveholding states extra votes. Davie, from North Carolina, wouldn't join without at least three fifths, because his state would lose power. Names at least one influence, such as slavery, state interest or belief.",
+      "ifNotYet": "Look at the seat table again and ask of each state 'What would this state lose if nobody enslaved were counted?'",
+      "standards": ["D2.His.4.6-8"],
+      "milestone": "Explains the structure of Congress and the interests behind it."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-h01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The great compromises",
+        "instructions_parent": "A calculator is fine. In 3, ask your child to show each step of the count. In 8, any council works if your child can say why each town would sign.",
+        "items": [
+          { "type": "problem", "text": "What did large states want in the new Congress, and what did small states want?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "How did the Great Compromise give something to both?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A state has 90,000 free people and 100,000 enslaved people. With one seat for every 30,000 counted, how many seats does it get if only free people count? How many under the three-fifths rule?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Who gained power from the three-fifths rule? Did the enslaved people who were counted gain any?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name one other promise about slavery in the Constitution.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Two delegates heard the same argument about counting people and reached opposite views. Name two things that could shape what a delegate wanted.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a diagram of Congress as the compromise set it up. Label how seats are shared in each house.", "answer": "space", "space": 1.5 },
+          { "type": "problem", "text": "Three towns are joining to run one swimming pool. Their populations are 20,000, 6,000 and 2,000. Design a council that all three might agree to, and explain how it borrows from 1787, or why it doesn't.", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "In 1787, delegates argued about who gets how many votes. See what you can bring back.", "show": [{ "text": "House" }, { "text": "Senate" }] },
+      {
+        "type": "sort",
+        "say": "Which house of Congress does this describe?",
+        "bins": [{ "text": "House of Representatives" }, { "text": "Senate" }],
+        "items": [
+          { "text": "seats go by population", "bin": 0 },
+          { "text": "two for every state", "bin": 1 },
+          { "text": "large states liked this best", "bin": 0 },
+          { "text": "small states insisted on this", "bin": 1 }
+        ],
+        "hints": ["Which one treats every state the same?", "The House counts people. The Senate counts states."]
+      },
+      {
+        "type": "choose",
+        "say": "A state has 60,000 free people and 50,000 enslaved people. How many people are counted under the three-fifths rule?",
+        "options": [{ "text": "66,000" }, { "text": "110,000" }, { "text": "90,000" }],
+        "answer": 2,
+        "hints": ["Take three fifths of only one of the two groups. Which one?", "Three fifths of 50,000 is 30,000. Add the free people."]
+      },
+      {
+        "type": "choose",
+        "say": "Who gained power from the three-fifths rule?",
+        "options": [{ "text": "States where slavery was widespread" }, { "text": "The enslaved people who were counted" }, { "text": "The smallest states in the north" }],
+        "answer": 0,
+        "hints": ["Who got extra seats, and who got to vote for them?", "Enslaved people couldn't vote. The extra seats went to the states that held them."]
+      },
+      {
+        "type": "choose",
+        "say": "What would have weakened the slaveholding states most in the House?",
+        "options": [{ "text": "Counting enslaved people fully" }, { "text": "Not counting them for seats at all" }, { "text": "Counting three fifths" }],
+        "answer": 1,
+        "hints": ["Does counting more people give a state more seats, or fewer?", "Fewer people counted means fewer seats."]
+      },
+      {
+        "type": "choose",
+        "say": "Why did a delegate from Delaware want equal votes for states?",
+        "options": [{ "text": "Delaware had the most people" }, { "text": "Delaware wanted a king" }, { "text": "Delaware was small and would be outvoted" }],
+        "answer": 2,
+        "hints": ["How many people lived in Delaware, compared with Virginia?", "Votes by population would leave a small state with almost no say."]
+      },
+      {
+        "type": "choose",
+        "say": "How was Congress under the Articles different from the new one?",
+        "options": [{ "text": "It had one house, and each state had one vote" }, { "text": "It had two houses and a president" }, { "text": "It counted three fifths of enslaved people for seats" }],
+        "answer": 0,
+        "hints": ["Which came first, one house or two?", "Under the Articles, every state had an equal vote in a single Congress."]
+      },
+      { "type": "done", "say": "You know what was decided in that hot room, and who wasn't there.", "offscreen": "Find out the names of your two senators and your representative." }
+    ]
+  }
+}

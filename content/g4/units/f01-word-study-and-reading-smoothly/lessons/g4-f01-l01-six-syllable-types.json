@@ -1,0 +1,138 @@
+{
+  "id": "g4-f01-l01",
+  "order": 1,
+  "title": "Six syllable types for reading long words",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.4.3.a"],
+  "objective": "Your child learns the six kinds of syllables (closed, open, vowel-consonant-e, vowel team, r-controlled and consonant-le) and what each one tells the vowel to do. Your child uses them to split and read unfamiliar words of two to four syllables, such as reptile, hibernate, thunderstorm and obstacle, and flexes a vowel when the first try isn't a real word.",
+  "objectiveChild": "I can tell what kind of syllable I'm looking at and use it to read a long word I've never seen.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Index cards for syllable cards and word cards, about 20",
+    "Six paper plates or sheets of paper for sorting",
+    "Scissors",
+    "Tape",
+    "A highlighter or crayon",
+    "Paper and a pencil",
+    "A timer",
+    "A chapter book your child is reading"
+  ],
+  "vocabulary": [
+    {"word": "syllable", "meaning": "A part of a word with one vowel sound. Hibernate has three: hi, ber, nate."},
+    {"word": "closed syllable", "meaning": "A syllable that ends in a consonant, which closes the vowel in and makes it short, like nap in napkin."},
+    {"word": "open syllable", "meaning": "A syllable that ends with its vowel, so the vowel can say its name, like ro in robot."},
+    {"word": "r-controlled", "meaning": "A syllable where an r right after the vowel changes its sound, like mar in market or bird."},
+    {"word": "consonant-le", "meaning": "A last syllable made of a consonant and le, like ble in table or zle in puzzle."}
+  ],
+  "prerequisites": ["g3-f01-l04"],
+  "checks": [
+    {
+      "id": "g4-f01-l01-c1",
+      "prompt": "Write in a column: insect, tiger, complete, explain, garden, bubble. 'Read each word and draw a line between its syllables. Then tell me what kind of syllable the first part is.'",
+      "lookFor": "All six read correctly and split as in | sect, ti | ger, com | plete, ex | plain, gar | den, bub | ble. First parts named closed, open, closed, closed, r-controlled, closed.",
+      "ifNotYet": "Make the six syllable type plates and sort five syllable cards a day onto them before reading the whole words. Do this for about a week, then try new words.",
+      "standards": ["RF.4.3.a"],
+      "milestone": "Secure: all six read and split correctly, with at most one syllable type misnamed."
+    },
+    {
+      "id": "g4-f01-l01-c2",
+      "prompt": "Write words your child hasn't practiced: obstacle, porcupine, hibernate, stampede. 'Read these words. Show me where you split each one.'",
+      "lookFor": "All four read correctly: ob | sta | cle, por | cu | pine, hi | ber | nate, stam | pede. Your child may try a vowel two ways before landing on the real word.",
+      "ifNotYet": "Have your child circle the vowels and mark each syllable's type with a letter (C for closed, O for open and so on) before reading. Practice three new words a day for about a week.",
+      "standards": ["RF.4.3.a"],
+      "milestone": "Secure: all four read correctly without a hint, flexing a vowel if needed."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-f01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Six syllable types for reading long words",
+        "instructions_parent": "Your child draws lines between the syllables of each word (only the bold word where there is a label), writes the type of each part in the box (C closed, O open, VE vowel-e, VT vowel team, R r-controlled, LE consonant-le), then reads the word aloud to you.",
+        "items": [
+          {"type": "problem", "answer": "box", "text": "sunset", "big": true, "box_width": 3.0},
+          {"type": "problem", "answer": "box", "text": "music", "big": true, "box_width": 3.0},
+          {"type": "problem", "answer": "box", "text": "Bakery menu: **cupcake**", "big": true, "box_width": 3.0},
+          {"type": "problem", "answer": "box", "text": "sailboat", "big": true, "box_width": 3.0},
+          {"type": "problem", "answer": "box", "text": "garden", "big": true, "box_width": 3.0},
+          {"type": "problem", "answer": "box", "text": "Kiri's camping list: **candle**", "big": true, "box_width": 3.0},
+          {"type": "problem", "answer": "box", "text": "Weather report: **tornado**", "big": true, "box_width": 3.0},
+          {"type": "problem", "answer": "box", "text": "Tomasz's science poster: **volcano**", "big": true, "box_width": 3.0},
+          {"type": "problem", "answer": "box", "text": "Nature show about bears: **hibernate**", "big": true, "box_width": 3.0},
+          {"type": "problem", "answer": "box", "text": "unbuckle", "big": true, "box_width": 3.0}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Every syllable has one vowel sound. The kind of syllable tells you how to say its vowel.", "show": [{"text": "nap"}, {"text": "ro"}, {"text": "plete"}, {"text": "rain"}, {"text": "mar"}, {"text": "ble"}]},
+      {
+        "type": "choose",
+        "say": "The first syllable of robot is ro. It ends with its vowel. What sound does the o make?",
+        "options": [{"text": "short o, as in hot"}, {"text": "long o, as in go"}],
+        "answer": 1,
+        "hints": ["Is the o closed in by a consonant, or is it at the end of the syllable?", "A syllable that ends with its vowel is open, so the vowel can say its name."]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the syllables. Closed ones end in a consonant. Open ones end in a vowel.",
+        "bins": [{"text": "Closed: short vowel"}, {"text": "Open: long vowel"}],
+        "items": [
+          {"text": "nap", "bin": 0},
+          {"text": "sub", "bin": 0},
+          {"text": "mag", "bin": 0},
+          {"text": "ro", "bin": 1},
+          {"text": "hu", "bin": 1},
+          {"text": "ti", "bin": 1}
+        ],
+        "hints": ["Look at the last letter of each syllable. Is it a vowel or a consonant?", "A consonant at the end closes the vowel in and makes it short. A vowel at the end leaves it open and long."]
+      },
+      {
+        "type": "choose",
+        "say": "Which word has a consonant-le syllable at the end?",
+        "options": [{"text": "pencil"}, {"text": "rocket"}, {"text": "puzzle"}],
+        "answer": 2,
+        "hints": ["Look at the last three letters of each word.", "A consonant-le syllable is a consonant, then l, then e, like ble in table."]
+      },
+      {
+        "type": "choose",
+        "say": "How does puzzle split into syllables?",
+        "options": [{"text": "puz | zle"}, {"text": "pu | zzle"}, {"text": "puzz | le"}],
+        "answer": 0,
+        "hints": ["Find the le at the end. Which consonant sits right before it?", "That consonant joins le to make the last syllable. The other z stays with the first part."]
+      },
+      {
+        "type": "order",
+        "say": "Put the syllables of thunderstorm in order.",
+        "items": [{"text": "thun"}, {"text": "der"}, {"text": "storm"}],
+        "hints": ["Say thunderstorm slowly. Which part do you hear first?", "Thunder comes before storm. Which two parts make thunder?"]
+      },
+      {
+        "type": "choose",
+        "say": "A reader read reptile as rep, till. That isn't a word. What did the reader miss?",
+        "options": [{"text": "tile ends in a silent e, so the i is long"}, {"text": "rep ends in a vowel, so the e is long"}],
+        "answer": 0,
+        "hints": ["Look at the second syllable. What letter is at the end of it?", "A silent e at the end of a syllable makes the vowel before it say its name, as in tile and bike."]
+      },
+      {
+        "type": "choose",
+        "say": "Which syllable is r-controlled?",
+        "options": [{"text": "man"}, {"text": "mane"}, {"text": "mar"}],
+        "answer": 2,
+        "hints": ["Look for a vowel with an r right after it.", "In an r-controlled syllable, the r changes the vowel's sound, as in car and bird."]
+      },
+      {
+        "type": "build-word",
+        "say": "Spell explain one syllable at a time.",
+        "word": "explain",
+        "letters": ["e", "x", "p", "l", "a", "i", "n", "e"],
+        "hints": ["The first syllable is ex, a closed syllable.", "The second syllable is plain. Its long a is spelled with a vowel team, two vowels side by side."]
+      },
+      {"type": "done", "say": "You can use syllable types to read long words! Now let's play away from the screen.", "offscreen": "Syllable detective: find three words of three syllables or more in your book. Split each one and name the kind of syllable in each part."}
+    ]
+  }
+}

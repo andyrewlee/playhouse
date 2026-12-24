@@ -1,0 +1,186 @@
+{
+  "id": "g4-w02-l07",
+  "order": 7,
+  "title": "Typing a page, publishing and writing together online",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.4.6", "W.4.10"],
+  "objective": "With some guidance and support from you, your child uses a computer to produce and publish the unit story: typing at least one full page in a single sitting with fingers on the home row, formatting it with a title, paragraphs and a picture, saving it and sharing it privately with chosen family. Your child also uses a shared online document that you set up to write and give feedback with a family member, while keeping private information private, writing kind comments and letting a grown-up control the sharing. Publishing runs over several days and finishes the unit's long project.",
+  "objectiveChild": "I can type a full page in one sitting, publish my story, and write with others online safely and kindly.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A computer or tablet with a keyboard and a simple writing program",
+    "Your child's revised and edited unit story from lesson 6",
+    "A sheet of paper with the home row written on it, taped above the keyboard",
+    "A chapter book",
+    "A timer",
+    "A sheet of paper with a keyboard drawn on it",
+    "A writing calendar",
+    "A printer, or a way for you to send writing privately to family",
+    "A shared online document that you set up and share only with family you choose",
+    "A family member who will write back, such as a cousin, an aunt or a grandparent",
+    "Paper and colored pencils for a cover picture",
+    "A red colored pencil"
+  ],
+  "vocabulary": [
+    {"word": "keyboarding", "meaning": "Typing with the right fingers on the right keys, starting from the home row, so you can type without hunting for each letter."},
+    {"word": "home row", "meaning": "The middle row of letter keys, where your fingers rest: A S D F for the left hand and J K L and the semicolon for the right."},
+    {"word": "publish", "meaning": "To get your finished writing ready for readers and share it, by printing it as a book or sending it."},
+    {"word": "shared document", "meaning": "A file online that more than one person can read and write in, from different places."},
+    {"word": "private information", "meaning": "Facts about you that strangers should never get, like your last name, address, school, phone number, birthday and passwords."}
+  ],
+  "prerequisites": ["g4-w02-l06"],
+  "checks": [
+    {
+      "id": "g4-w02-l07-c1",
+      "prompt": "Sit beside your child at the computer or tablet. Say: 'In this one sitting, type at least one full page of your unit story. Start on the home row, use both hands, Shift for capitals and Enter for new paragraphs, and save the file with a clear name.'",
+      "lookFor": "At least one full page typed in a single sitting (about 250 words, double-spaced in a normal-size font), with fingers starting on the home row and both hands used, capitals made with Shift, new paragraphs for new speakers, dialogue punctuation, and the file saved with a clear name.",
+      "ifNotYet": "Build up over the week: half a page on day 1, three quarters on day 2, a full page on day 3. Warm up with 3 minutes of home row words each day, and let your child read the paper copy aloud while typing.",
+      "standards": ["W.4.6"],
+      "milestone": "Types at least one page in a single sitting with keyboarding habits, with only the guidance the standard expects."
+    },
+    {
+      "id": "g4-w02-l07-c2",
+      "prompt": "Ask: 'You and your cousin are writing a story together in a shared online document that I set up. How do you take turns? How do you give your cousin feedback in a comment? What would you never type in the story or a comment? What do you do if a comment shows up from someone you don't know, or with a link in it? Who decides who can see the story?'",
+      "lookFor": "Taking turns writing parts and reading each other's parts; a kind, specific comment such as a praise, a question or a polish; never typing a last name, address, school, phone number, birthday or password; not clicking an unknown link or answering a stranger, and telling a grown-up right away; and the grown-up controls the sharing.",
+      "ifNotYet": "Do a Round-robin story in the shared document this week, sitting beside your child and naming each step aloud. Then ask the questions again on a new day.",
+      "standards": ["W.4.6"],
+      "milestone": "Explains how to write and give feedback with others online safely and kindly."
+    },
+    {
+      "id": "g4-w02-l07-c3",
+      "prompt": "Over two or three days, your child publishes the typed unit story with a title page, credit and a picture. Then open the writing folder together and ask: 'Which pieces did you write in one sitting? Which took days or weeks? What did you do during the long one that you couldn't do in a quick write? Who was each piece for?'",
+      "lookFor": "A finished, published story worked on over several weeks, and an explanation that quick writes are done in one sitting while the unit story took weeks of planning, drafting, revising, editing and publishing, with time to think and get feedback in between. A reader is named for each piece.",
+      "ifNotYet": "Lay the unit story's drafts out in order on the table, from plan to published, and talk through what happened at each step. Put each publishing step on its own day on the writing calendar.",
+      "standards": ["W.4.10"],
+      "milestone": "Publishes a long piece and explains the difference between writing over a long and a short time frame."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-w02-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Typing a page, publishing and writing together online",
+        "instructions_parent": "Read each item aloud if it helps. Your child writes 1 to 6 on the lines. Problems 7 and 8 are done on the computer with you nearby.",
+        "items": [
+          {"type": "problem", "text": "Which keys are on the home row?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "How do you type a capital letter?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "About how many words fill one double-spaced typed page?", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "Name three things you should never type in a story or comment that others will see online.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Your cousin Bao wrote the part of your shared story where the dragon gets lost. Write a kind, helpful comment for that part.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A comment with a link shows up from someone you don't know. What do you do?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "In the shared document, write a Round-robin story with a family member: you write a paragraph, they write the next, for four paragraphs. Give each other one comment."},
+          {"type": "oral", "text": "Continue typing your unit story in one sitting, aiming for one full page or more. Then add a title page with the title, your first name and \"Written for\" with your reader's name."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Do this game on a day your child types. Your child finds the home row, sorts what is safe to share in a story from what stays private, picks kind comments and safe choices online and orders the steps of publishing.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Writers use computers to type, publish and write with others. Fingers start on the home row, and private information stays private.",
+        "show": {"text": "A S D F   J K L ;"}
+      },
+      {
+        "type": "choose",
+        "say": "Where do your fingers rest before you start typing?",
+        "options": [
+          {"text": "On the number keys at the top"},
+          {"text": "On A S D F and J K L and the semicolon"},
+          {"text": "Anywhere, as long as you look at the keys"}
+        ],
+        "answer": 1,
+        "hints": [
+          "The resting keys are in the middle row of letters.",
+          "Feel for the little bumps on F and J. Which row are they in?"
+        ],
+        "praise": "Yes! That's the home row. Your fingers go out to other keys and come back home."
+      },
+      {
+        "type": "sort",
+        "say": "You're sharing a story online with family. Sort each thing: fine to share, or keep private.",
+        "bins": [{"text": "Fine to share"}, {"text": "Keep private"}],
+        "items": [
+          {"text": "Your first name on the title page", "bin": 0},
+          {"text": "Your home address", "bin": 1},
+          {"text": "The story's title", "bin": 0},
+          {"text": "Your password", "bin": 1},
+          {"text": "The name of your school", "bin": 1}
+        ],
+        "hints": [
+          "Private information is anything that could help a stranger find you or get into your accounts.",
+          "Could a stranger use it to find your home or your school, or to sign in as you? Then keep it private."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Your cousin wrote the next part of your shared story. Which comment is kind and helpful?",
+        "options": [
+          {"text": "This part is boring."},
+          {"text": "I love the talking parrot! Could the parrot say something that gives the kids a clue?"},
+          {"text": "Fix it."}
+        ],
+        "answer": 1,
+        "hints": [
+          "A kind, helpful comment says what works and suggests one thing. Which one does both?",
+          "Which comment would you be glad to get?"
+        ],
+        "praise": "Right. It names what works and gives a specific idea, just like praise and polish."
+      },
+      {
+        "type": "choose",
+        "say": "A comment shows up in your story from a name you don't know. It says, 'Click here for free game coins!' What do you do?",
+        "options": [
+          {"text": "Click the link to see what it is"},
+          {"text": "Reply and ask who they are"},
+          {"text": "Don't click or reply, and tell a grown-up right away"}
+        ],
+        "answer": 2,
+        "hints": [
+          "You don't know who sent it. Is it safe to click a link from a stranger?",
+          "Who should handle something strange online?"
+        ],
+        "praise": "Yes. Don't click, don't reply, and tell a grown-up. Not everything online is true or safe."
+      },
+      {
+        "type": "choose",
+        "say": "You want a picture for your story's cover. Which choice is best?",
+        "options": [
+          {"text": "Your own drawing, scanned or photographed by a grown-up"},
+          {"text": "Any picture copied from a website without asking"},
+          {"text": "A picture of a famous character from a movie"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Pictures made by other people belong to them. Which picture belongs to you?",
+          "Which picture can you use without anyone's permission?"
+        ],
+        "praise": "Right. Your own drawing is yours to use, and it makes the book truly yours."
+      },
+      {
+        "type": "order",
+        "say": "Put the publishing steps in order.",
+        "items": [
+          {"text": "Type the revised and edited story."},
+          {"text": "Read it on the screen and fix typing mistakes."},
+          {"text": "Add a title page with your first name and a picture."},
+          {"text": "Save the file with a clear name."},
+          {"text": "A grown-up checks it and shares it with family you chose."}
+        ],
+        "hints": [
+          "You can't fix typing mistakes until the story is typed.",
+          "Sharing comes last, after it's checked and saved."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You typed, published and wrote with others safely!",
+        "offscreen": "When you finish on a computer or tablet, save your work and log off. Tell a grown-up you did it."
+      }
+    ]
+  }
+}

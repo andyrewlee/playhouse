@@ -1,0 +1,171 @@
+{
+  "id": "g7-r02-l08",
+  "order": 8,
+  "title": "A help budget for hard texts, and a writing routine",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.7.10", "RI.7.10", "W.7.10"],
+  "objective": "Your child reads a poem and a short biography from the high end of the grades 6 to 8 range and pays for any help from a budget of five coins: free fix-ups first, then the smallest help that works, such as one background question or one stanza read aloud. They prove they understood by naming the poem's unusual speaker and what it never says outright, and by explaining the biography's central idea and the author's view of her subject. They plan a year of reading across stories, plays, poems and literary nonfiction, log what each text cost, and set up a writing routine of one-sitting pieces in several subjects and a biographical sketch built over three weeks with research, reflection and revision.",
+  "objectiveChild": "I can read hard poems, stories and true writing like biographies with only the help I really need, show what they mean beneath the surface, and write both quick pieces and long ones I research and revise.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The texts What the Plate Remembers and The Woman Who Measured the Stars in this lesson, printed or copied",
+    "An index card for the help menu",
+    "Five coins for each reader",
+    "A reading log sheet",
+    "A notebook for quick writes",
+    "A three-week calendar page",
+    "A timer",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "text complexity", "meaning": "How demanding a text is, because of the background it expects, how much its language means beyond the words, and how it is built."},
+    {"word": "scaffolding", "meaning": "Help that supports a reader through a text they can't yet handle alone, such as a fact explained or a passage read aloud, while the reader still does the reading."},
+    {"word": "literary nonfiction", "meaning": "True writing that uses the tools of stories and poems, such as scenes, vivid language and a clear point of view: memoirs, biographies, essays and speeches."},
+    {"word": "biography", "meaning": "A true account of a person's life written by someone else, which shows what the author thinks matters about that person."},
+    {"word": "speaker", "meaning": "The voice that talks in a poem, which may be a character, an animal or even an object, not the poet."},
+    {"word": "extended", "meaning": "Spread over weeks, with sessions for research, reflection and revision."}
+  ],
+  "prerequisites": ["g7-r02-l07", "g7-r01-l04"],
+  "checks": [
+    {
+      "id": "g7-r02-l08-c1",
+      "prompt": "Your child chooses a hard novel, play or book of poems from home that they haven't read, forecasts how many coins it will cost, then reads for 30 minutes with the help budget and tells you what they spent, on what, and one thing the text never says outright, with a quote.",
+      "lookFor": "Free fixes tried before any paid help, coins spent on exact needs, a sound inference about a character, speaker or theme, and an exact quote that supports it.",
+      "ifNotYet": "Read the first chapter together with a budget of eight coins, naming each purchase aloud, then have your child read the next chapter with five. Keep the coins column going every day this week.",
+      "standards": ["RL.7.10"],
+      "milestone": "Reads stories, plays and poems in the grades 6 to 8 range proficiently, taking help only as needed at the high end."
+    },
+    {
+      "id": "g7-r02-l08-c2",
+      "prompt": "Your child reads a chapter of a memoir or biography, an essay or a speech, then explains its central idea and what the author wants readers to think or feel about the subject, and says what the text cost.",
+      "lookFor": "An accurate central idea in their own words, the author's view of the subject backed by a detail, and a coin total with what each coin bought.",
+      "ifNotYet": "Have your child write a one-line gist after each section, for free, before stating the central idea, and spend coins only on background questions.",
+      "standards": ["RI.7.10"],
+      "milestone": "Reads literary nonfiction in the grades 6 to 8 range proficiently, taking help only as needed at the high end."
+    },
+    {
+      "id": "g7-r02-l08-c3",
+      "prompt": "Ask: 'Show me your quick-write notebook and calendar from the last three weeks. Which pieces did you write in one sitting, and in which subjects? What did you do in the research, reflection and revision sessions of your biographical sketch? Who is each piece for?'",
+      "lookFor": "Several quick pieces across at least two subjects, a sketch with an interview and a second source, a reflection, a real revision after feedback, and a reader and purpose for each.",
+      "ifNotYet": "Plan the next three weeks together with one small job per session, and sit with your child for the interview and the revision session.",
+      "standards": ["W.7.10"],
+      "milestone": "Writes routinely over extended and short time frames for a range of tasks, purposes and audiences."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-r02-l08.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "A help budget for hard texts, and a writing routine",
+        "instructions_parent": "Your child rereads both texts on their own with five coins and the help menu, then writes the answers on the lines. Supply any help they buy, and ask them to quote the texts word for word.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Fill in the table for each text: the coins you spent, what you bought, and what made it hard (background, language or structure).", "answer": "none", "visual": {"kind": "table", "rows": [["Text", "Coins", "What I bought", "What made it hard"], ["The poem", "", "", ""], ["The biography", "", "", ""]]}},
+          {"type": "problem", "text": "Who is the speaker of the poem, and who is \"she\"? Quote two lines that prove each answer.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "What does \"turned inside out, black on clear, like pepper scattered over ice\" describe? Why are the stars black?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "In stanza 3, what is the star that \"swelled and faded, slow as the chest of someone sleeping\"? Use the biography to explain.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What does the last stanza suggest about who deserves credit? How does the tone change from the stanza before?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Why did it matter that all the stars in the Small Magellanic Cloud are about the same distance from Earth?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "In your own words, explain how Leavitt's rule works as \"a ruler for space.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "The biography says Leavitt's name appeared \"in the small print of other people's discoveries.\" Which details support this, and what does the author want readers to think about her?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Sort these into quick (one sitting or a day or two) and extended (weeks, with research, reflection and revision): a museum label about Leavitt for visitors your age; a biographical sketch of a grandparent, built from interviews and revised after feedback; a lab conclusion about which paper towel absorbs the most water; a speech for a school assembly, practiced and revised.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Plan your biographical sketch: the person, the reader, one research step, one reflection question and when you will revise.", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read What the Plate Remembers and The Woman Who Measured the Stars before this game. Your child spots the help that replaces reading, picks the cheapest help that works, names the poem's speaker, explains why Leavitt's stars mattered and sorts writing by its time frame.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "On a hard text, help is allowed. The skill is buying only what you need: free fixes first, then the smallest help that works.",
+        "show": {"text": "Free: reread, read on, paraphrase. 1 coin: one question. 2 coins: hear it read. 3 coins: talk it through."}
+      },
+      {
+        "type": "choose",
+        "say": "Which help could you use and still not have read the text yourself?",
+        "options": [
+          {"text": "The footnotes printed in the book"},
+          {"text": "A dictionary"},
+          {"text": "A friend's summary of the whole text"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which help does the reading for you?",
+          "Footnotes and dictionaries help you read. Does a summary?"
+        ],
+        "praise": "Yes. A summary replaces your reading; the others support it."
+      },
+      {
+        "type": "choose",
+        "say": "Priya rereads the poem's first stanza twice and still doesn't know what a sheet of glass full of stars could be. She has read the subtitle. What should she try next?",
+        "options": [
+          {"text": "Spend 3 coins to talk through the whole poem."},
+          {"text": "Read on into the biography, which may explain it for free, or spend 1 coin to ask what a photographic plate is."},
+          {"text": "Skip the poem."}
+        ],
+        "answer": 1,
+        "hints": [
+          "She has tried rereading and the subtitle. What is the next cheapest step?",
+          "Could the other text answer her question?"
+        ],
+        "praise": "Right. Reading on is free, and one exact question is cheap."
+      },
+      {
+        "type": "choose",
+        "say": "Who is the speaker in What the Plate Remembers?",
+        "options": [
+          {"text": "Henrietta Swan Leavitt"},
+          {"text": "A glass photograph of the night sky"},
+          {"text": "Edwin Hubble"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Reread the line in italics under the title.",
+          "Who says it has a number penciled on its paper sleeve?"
+        ],
+        "praise": "Yes. An object speaking is one thing that puts a poem at the high end."
+      },
+      {
+        "type": "choose",
+        "say": "Why did it matter that all the stars in the Small Magellanic Cloud are about the same distance from Earth?",
+        "options": [
+          {"text": "A star there that looked brighter really was brighter, so she could link true brightness to the length of its rhythm."},
+          {"text": "It made the cloud easier to photograph."},
+          {"text": "It proved the cloud was inside our galaxy."}
+        ],
+        "answer": 0,
+        "hints": [
+          "If two stars are the same distance away, what explains why one looks brighter?",
+          "Reread the paragraph that begins It might sound like a small detail."
+        ],
+        "praise": "Right. Same distance meant a fair comparison, and that gave astronomers a ruler."
+      },
+      {
+        "type": "sort",
+        "say": "Is each writing job quick or extended?",
+        "bins": [{"text": "Quick: one sitting or a day or two"}, {"text": "Extended: weeks, with research and revision"}],
+        "items": [
+          {"text": "A museum label about Leavitt for visitors your age", "bin": 0},
+          {"text": "A lab conclusion about which paper towel absorbs the most water", "bin": 0},
+          {"text": "A biographical sketch of a grandparent, built from interviews", "bin": 1},
+          {"text": "A speech for a school assembly, practiced and revised", "bin": 1}
+        ],
+        "hints": [
+          "Does the job need interviews, a practice run or time to revise?",
+          "The sketch needs interviews and the speech needs practice. What about the other two?"
+        ],
+        "praise": "Good sorting. A writing routine has both kinds every week."
+      },
+      {
+        "type": "done",
+        "say": "You spent your help where it counted and planned your writing!",
+        "offscreen": "Pick a hard book for this week. Forecast its cost in coins, then log what you really spent after each session."
+      }
+    ]
+  }
+}

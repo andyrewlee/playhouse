@@ -1,0 +1,187 @@
+{
+  "id": "g3-r01-l05",
+  "order": 5,
+  "title": "Chapters, scenes and stanzas",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.3.5", "RL.3.10"],
+  "objective": "Your child names the parts of stories, plays and poems with the right words: chapter, scene, stanza, cast of characters and stage directions. They describe how each part builds on the one before it, and read a part in a play and a poem aloud on their own.",
+  "objectiveChild": "I can name the parts of stories, plays and poems and tell how each part builds on the one before.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The play The Flat Bread Surprise in this lesson",
+    "The poem Our Pumpkin in this lesson",
+    "The story Lucy and the Tangled Duckling from lesson 2",
+    "Four paper strips",
+    "A dish towel",
+    "A mixing bowl",
+    "Three colored pencils",
+    "A pencil",
+    "Sticky notes"
+  ],
+  "vocabulary": [
+    {"word": "chapter", "meaning": "One part of a longer story or book, often with its own number or title."},
+    {"word": "drama", "meaning": "A story written to be acted out, also called a play."},
+    {"word": "scene", "meaning": "One part of a play that happens in one place at one time."},
+    {"word": "stage directions", "meaning": "The words in a play, often in italics, that tell where it happens and what the actors do."},
+    {"word": "cast of characters", "meaning": "The list of everyone in a play, at the start."},
+    {"word": "stanza", "meaning": "A group of lines in a poem, like a paragraph in a story."}
+  ],
+  "prerequisites": ["g3-r01-l04", "g2-r01-l02"],
+  "checks": [
+    {
+      "id": "g3-r01-l05-c1",
+      "prompt": "Ask: 'What happens in Scene 1 of The Flat Bread Surprise that makes Scene 2 happen?'",
+      "lookFor": "Noah rushes and forgets the yeast; the stage directions show the packet left on the counter. So in Scene 2 the dough has not risen, and they have to make flatbread pizzas.",
+      "ifNotYet": "Reread the stage directions at the end of Scene 1. Ask 'What did nobody notice? What does yeast do?' Then read the start of Scene 2.",
+      "standards": ["RL.3.5"],
+      "milestone": "Uses the word scene and explains how the second scene builds on the first."
+    },
+    {
+      "id": "g3-r01-l05-c2",
+      "prompt": "Ask: 'How many stanzas does Our Pumpkin have? What does each one add to the one before?'",
+      "lookFor": "Three stanzas: spring, a seed is planted; summer, vines spread and a green ball grows; fall, it turns into a big orange pumpkin. Each stanza moves the pumpkin forward one season.",
+      "ifNotYet": "Color each stanza a different color. Ask 'What season is this stanza? What is the pumpkin like now?' for each one.",
+      "standards": ["RL.3.5"],
+      "milestone": "Uses the word stanza and explains how each stanza builds on the last."
+    },
+    {
+      "id": "g3-r01-l05-c3",
+      "prompt": "Ask your child to read Noah's lines in Scene 2 aloud, following the stage directions, and then read the poem aloud.",
+      "lookFor": "Reads both with help on no more than two words, doesn't read the stage directions out as lines, and uses expression that fits Noah's feelings.",
+      "ifNotYet": "Echo read: you read a line, your child reads it back. Then read together. Practice one scene a day this week.",
+      "standards": ["RL.3.10"],
+      "milestone": "Reads grade 3 drama and poetry independently with understanding."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-r01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Chapters, scenes and stanzas",
+        "instructions_parent": "Act out the play again, switching parts, and read the poem aloud together; then your child reads Noah's lines in Scene 2 and the whole poem alone. Read each task aloud; your child writes a short answer on the lines.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Who is in the play? Where did you find out?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Where and when does Scene 1 happen? Which part of the play tells you?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What are stage directions? Find two in Scene 2.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What mistake does Noah make in Scene 1? How do you know, if no one says it out loud?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "How does Scene 2 build on Scene 1?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Whose idea solves the problem? How does Noah feel at the end? Which stage direction shows it?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "How many stanzas does Our Pumpkin have?", "answer": "box"},
+          {"type": "problem", "text": "What happens in the second stanza that the first stanza made possible?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why couldn't the third stanza come first?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write two or three lines for a Scene 3 at the picnic. Include one stage direction.", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read The Flat Bread Surprise and Our Pumpkin together before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Stories have chapters. Plays have scenes. Poems have stanzas. Each part builds on the one before it.",
+        "show": {"text": "Chapter. Scene. Stanza."}
+      },
+      {
+        "type": "sort",
+        "say": "Which kind of writing has each part?",
+        "bins": [{"text": "Story"}, {"text": "Play"}, {"text": "Poem"}],
+        "items": [
+          {"text": "Chapter", "bin": 0},
+          {"text": "Scene", "bin": 1},
+          {"text": "Stage directions", "bin": 1},
+          {"text": "Stanza", "bin": 2},
+          {"text": "Cast of characters", "bin": 1}
+        ],
+        "hints": [
+          "Which parts help actors know where to stand and what to do?",
+          "A group of lines in a poem has a special name. Which word is it?"
+        ],
+        "praise": "Yes. You know the parts of all three."
+      },
+      {
+        "type": "choose",
+        "say": "In the play, what do the stage directions at the end of Scene 1 tell you that the characters never say?",
+        "options": [
+          {"text": "Kira likes bread."},
+          {"text": "Nobody notices the yeast packet on the counter."},
+          {"text": "The picnic starts at noon."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Stage directions are in italics. Find the last ones in Scene 1.",
+          "What small thing is still sitting on the counter?"
+        ],
+        "praise": "Right. The stage directions plant a clue for Scene 2."
+      },
+      {
+        "type": "choose",
+        "say": "How does Scene 2 build on Scene 1?",
+        "options": [
+          {"text": "It shows what happens because Noah forgot the yeast."},
+          {"text": "It starts a brand new story in a different town."},
+          {"text": "It tells Scene 1 again in the same words."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Where and when does Scene 2 happen? Read its first stage directions.",
+          "What did Noah skip in Scene 1? What does he find when he lifts the towel?"
+        ],
+        "praise": "Yes. Scene 1 sets up the problem, and Scene 2 shows the results."
+      },
+      {
+        "type": "order",
+        "say": "Put the stanzas of Our Pumpkin in order.",
+        "items": [
+          {"text": "We dug a hole and tucked a seed inside."},
+          {"text": "Vines covered half the yard, and a green ball grew."},
+          {"text": "It turned orange and was too big to lift."}
+        ],
+        "hints": [
+          "Which season comes first in the poem?",
+          "A pumpkin starts as a seed and grows. What comes before an orange pumpkin?"
+        ],
+        "praise": "Yes. Each stanza is a new season, and the pumpkin grows in each one."
+      },
+      {
+        "type": "choose",
+        "say": "Why does the last stanza of Our Pumpkin make sense only after the first two?",
+        "options": [
+          {"text": "It is the longest stanza."},
+          {"text": "It has the most rhyming words."},
+          {"text": "It shows the seed we watched grow has become a giant pumpkin."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Where did the pumpkin come from? Which stanza tells you?",
+          "In the last stanza, the pumpkin is too big to lift. How small was it in the first stanza?"
+        ],
+        "praise": "Right. Each stanza builds on the one before."
+      },
+      {
+        "type": "choose",
+        "say": "If you were writing the next scene of the play, which one would build best on Scene 2?",
+        "options": [
+          {"text": "Scene 3: At the picnic, everyone tries the flatbread pizzas."},
+          {"text": "Scene 3: Kira goes to the moon."},
+          {"text": "Scene 3: Noah and Aunt Bea start Scene 1 over again."}
+        ],
+        "answer": 0,
+        "hints": [
+          "What were Noah and his aunt getting ready for all along?",
+          "The play ends with them rolling out the dough. Where would they take the pizzas next?"
+        ],
+        "praise": "Yes. A new scene keeps going from where the last one ended."
+      },
+      {
+        "type": "done",
+        "say": "You know your chapters, scenes and stanzas, and how each part builds on the last!",
+        "offscreen": "Act out The Flat Bread Surprise with your grown-up. Follow every stage direction."
+      }
+    ]
+  }
+}

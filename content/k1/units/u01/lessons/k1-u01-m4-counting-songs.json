@@ -1,0 +1,128 @@
+{
+  "id": "k1-u01-m4",
+  "order": 4,
+  "title": "Counting Songs",
+  "strand": "math",
+  "domain": "counting",
+  "week": 4,
+  "standards": ["K.CC.A.1", "K.CC.B.4.a"],
+  "skills": ["cc-rote-count", "cc-one-to-one"],
+  "foundations": ["P-MATH 1", "P-MATH 3"],
+  "objective": "Says the counting words 1 to 5 in order and touch-counts 3 objects.",
+  "objectiveChild": "Let's sing our numbers! Then we touch and count: one, two, three.",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "5-box counting mat (to print)",
+    "counters (to print)",
+    "3 small toys",
+    "Count and Touch page (to print)",
+    "crayons",
+    "music for freeze dance"
+  ],
+  "manipulatives": ["counting-mats", "counters"],
+  "vocabulary": ["count", "one", "two", "three", "four", "five", "touch"],
+  "review": ["k1-u01-m3"],
+  "prerequisites": ["k1-u01-m3"],
+  "checks": [
+    {
+      "id": "k1-u01-m4-check",
+      "prompt": "at snack or play, sing the counting song together, then ask your child to say it on their own. Then line up 3 toys. Say: Can you count these for me?",
+      "lookFor": "your child says 1 to 5 in order, and touches each of the 3 toys once with one number for each.",
+      "ifNotYet": "Not yet looks like: your child skips or repeats a number, or touches a toy twice or skips one. If they got it, try 4 toys. If not yet, sing daily and count 2 toys with hand-over-hand help on review days.",
+      "standards": ["K.CC.A.1", "K.CC.B.4.a"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u01-m4.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Count and Touch",
+        "skill_ids": ["cc-one-to-one", "cc-rote-count"],
+        "instruction_for_parent": "Each row has 3 pictures in a line. Your child touches each one as you count together: one, two, three. Then they color them.",
+        "layout": "sequence",
+        "items": [
+          {"pictures": ["duck", "duck", "duck"], "count": 3, "task": "touch and count, then color"},
+          {"pictures": ["fish", "fish", "fish"], "count": 3, "task": "touch and count, then color"},
+          {"pictures": ["star", "star", "star"], "count": 3, "task": "touch and count, then color"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. Today: singing 1 to 5, then touching each thing once as we count.",
+    "screens": [
+      {
+        "type": "listen",
+        "say": "Sing with me! 1, 2, 3, 4, 5!",
+        "hints": [
+          "Tap the ear to sing again.",
+          "Hold up a finger for each number.",
+          "1, 2, 3, 4, 5. Sing it with me!"
+        ],
+        "praise": "You sang your numbers from 1 to 5!",
+        "parentCard": "Hold up fingers one at a time as you sing.",
+        "word": "counting-song-1-to-5"
+      },
+      {
+        "type": "count",
+        "say": "Touch each duck and count. How many ducks?",
+        "hints": [
+          "Which duck will you touch first?",
+          "Touch this duck and say one. Now the next one?",
+          "One, two, three. Three ducks! Now you tap 3."
+        ],
+        "praise": "One, two, three. You touched each duck one time!",
+        "parentCard": "Count out loud with your child as they tap.",
+        "picture": "duck",
+        "count": 3,
+        "arrangement": "line",
+        "options": [2, 3, 4],
+        "answer": 3
+      },
+      {
+        "type": "count",
+        "say": "Now count the fish. How many fish?",
+        "hints": [
+          "Did you touch each fish one time?",
+          "Start with this fish. One... what comes next?",
+          "One, two, three. Three fish! Now you tap 3."
+        ],
+        "praise": "You counted three fish, one touch for each.",
+        "parentCard": "Ask: How many fish?",
+        "picture": "fish",
+        "count": 3,
+        "arrangement": "line",
+        "options": [2, 3, 4],
+        "answer": 3
+      },
+      {
+        "type": "say-aloud",
+        "say": "Count to 5 with your grown-up!",
+        "hints": [
+          "Let's sing the song again.",
+          "Start with one. What comes next?",
+          "1, 2, 3, 4, 5! Now you say it."
+        ],
+        "praise": "You said 1, 2, 3, 4, 5, all in order!",
+        "parentCard": "Count together, clapping each number. Tap thumbs-up when done."
+      },
+      {
+        "type": "build",
+        "say": "Put 3 apples on the plate. Count as you go!",
+        "hints": [
+          "How many apples are on the plate now?",
+          "Put one more and say the next number. Did you say three?",
+          "One, two, three. Stop! Now you try."
+        ],
+        "praise": "One, two, three. You stopped at three!",
+        "parentCard": "Ask: How many apples did you put on?",
+        "target": 3,
+        "container": "plate",
+        "item": "apple"
+      },
+      {"type": "done", "say": "All done! Let's do a counting march.", "offscreen": "Counting march"}
+    ]
+  }
+}

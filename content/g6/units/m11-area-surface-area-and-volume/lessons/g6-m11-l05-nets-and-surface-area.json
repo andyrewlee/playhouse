@@ -1,0 +1,154 @@
+{
+  "id": "g6-m11-l05",
+  "order": 5,
+  "title": "Nets and surface area",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.G.A.4", "MP4"],
+  "objective": "Your child unfolds real boxes into nets, draws nets of rectangular prisms, cubes, triangular prisms and square pyramids made of rectangles and triangles, and finds the surface area of each solid by adding the areas of the faces in its net. They use surface area to solve real problems, such as how much cardboard a box needs or how much paint covers a shed, and tell surface area apart from volume.",
+  "objectiveChild": "I can draw the net of a solid and use it to find the surface area, the total area of all the faces.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "An empty cereal box",
+    "Newspaper or used wrapping paper",
+    "A small empty box that is a cube, or a die",
+    "Scissors",
+    "Tape",
+    "A ruler",
+    "Grid paper with large squares, or plain paper with a grid drawn on it",
+    "Colored pencils",
+    "A sticky note",
+    "A calculator",
+    "10 coins or counters for each player",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "face", "meaning": "A flat side of a solid shape."},
+    {"word": "net", "meaning": "A flat pattern of all the faces of a solid that folds up into the solid."},
+    {"word": "prism", "meaning": "A solid with two matching ends, called bases, joined by rectangles."},
+    {"word": "pyramid", "meaning": "A solid with one base and triangle faces that meet at a point at the top."},
+    {"word": "surface area", "meaning": "The total area of all the faces of a solid, measured in square units."}
+  ],
+  "prerequisites": ["g6-m11-l04", "g6-m11-l02"],
+  "checks": [
+    {
+      "id": "g6-m11-l05-c1",
+      "prompt": "Say: 'A box is 6 inches long, 4 inches wide and 3 inches tall. Sketch its net, label each face, and find its surface area.'",
+      "lookFor": "108 square inches. The net has three pairs of matching rectangles: two 6 by 4 (24 each), two 6 by 3 (18 each) and two 4 by 3 (12 each). 48 + 36 + 24 = 108.",
+      "ifNotYet": "Cut open a real box along its edges and lay it flat. Label each face's length and width on the cardboard before multiplying. Unfold or draw one box a day for a week, then ask again.",
+      "standards": ["6.G.A.4", "MP4"],
+      "milestone": "Both checks right on one day, with a net sketched and every face labeled."
+    },
+    {
+      "id": "g6-m11-l05-c2",
+      "prompt": "Say: 'A square pyramid has a square base 8 cm on each side. Each triangle face has a base of 8 cm and a height of 5 cm. Draw its net and find its surface area.'",
+      "lookFor": "144 square centimeters. The net is a square (64) with four triangles around it (1/2 × 8 × 5 = 20 each, 80 in all). 64 + 80 = 144.",
+      "ifNotYet": "Draw the square first, then one triangle on each side, and fold a paper copy to check it makes a pyramid. Find one pyramid's surface area a day for a week, then ask again.",
+      "standards": ["6.G.A.4"],
+      "milestone": "Both checks right on one day, with a net sketched and every face labeled."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m11-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Nets and surface area",
+        "instructions_parent": "In each work space your child sketches a net for the solid, labels each face with its area, and adds the face areas. Keep scrap paper and tape nearby in case they want to fold a net to check. They draw problem 10 on the grid.",
+        "items": [
+          {"type": "problem", "text": "A cube with edges of 3 cm.", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "A box 8 in long, 5 in wide and 2 in tall.", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "A box for a flashlight is 10 cm long, 4 cm wide and 4 cm tall. How much cardboard does it take?", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "A square pyramid with a base 10 ft on each side and triangle faces with a height of 12 ft.", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "A wooden doorstop is a triangular prism whose ends are right triangles with sides 6, 8 and 10 cm, and it is 12 cm long. Find its surface area.", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "A cube with edges of 1/2 foot.", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "Farah is wrapping a gift box 12 in long, 10 in wide and 4 in tall. Is a sheet of wrapping paper 24 in by 20 in enough to cover it, if there were no waste?", "answer": "lines", "work": 0.95, "lines": 1},
+          {"type": "problem", "text": "Kenji's family is painting a shed shaped like a box 10 ft long, 8 ft wide and 7 ft tall. Paint covers the four walls but not the roof or the floor. How many square feet are painted?", "answer": "box", "work": 0.95},
+          {"type": "problem", "text": "A tent is a triangular prism with no floor. Its ends are triangles with a base of 6 ft and a height of 4 ft, its sloping sides are 5 ft by 8 ft rectangles, and it is 8 ft long. How much fabric does it use?", "answer": "box", "work": 0.95},
+          {"type": "problem", "text": "Draw two different nets for the same cube.", "answer": "none", "visual": {"kind": "grid", "rows": 7, "cols": 24, "cell": 0.25}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Unfold a solid along its edges and you get a flat net. The surface area is the total area of all the faces in the net.", "show": [{"text": "Surface area = add the areas of all the faces"}]},
+      {
+        "type": "choose",
+        "say": "A net has 2 triangles and 3 rectangles. Which solid does it fold into?",
+        "options": [{"text": "a triangular prism"}, {"text": "a square pyramid"}, {"text": "a rectangular prism"}],
+        "answer": 0,
+        "hints": [
+          "Which solid has matching triangles at both ends?",
+          "A prism has two matching bases joined by rectangles. What shape are the bases here?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which list of faces makes the net of a square pyramid?",
+        "options": [{"text": "2 squares and 4 rectangles"}, {"text": "1 square and 4 triangles"}, {"text": "4 squares and 1 triangle"}],
+        "answer": 1,
+        "hints": [
+          "A pyramid has one base. What shape is the base of a square pyramid?",
+          "The faces around the sides of a pyramid meet at a point at the top. What shape comes to a point?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A cube's net has 6 squares, each with an area of 16 square inches. What is the cube's surface area in square inches?",
+        "a": 6,
+        "b": 16,
+        "op": "×",
+        "options": [22, 64, 96],
+        "answer": 96,
+        "hints": [
+          "Are all the faces of a cube the same size?",
+          "There are 6 equal faces. Multiply the number of faces by the area of each face."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A box is 5 centimeters long, 3 centimeters wide and 2 centimeters tall. What is its surface area?",
+        "options": [{"text": "31 square centimeters"}, {"text": "30 square centimeters"}, {"text": "62 square centimeters"}],
+        "answer": 2,
+        "hints": [
+          "The net has three pairs of matching rectangles. What are the three different rectangles?",
+          "Find 5 × 3, 5 × 2 and 3 × 2. Each face has a twin, so count each area twice."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A triangular prism has right triangle ends with sides of 3, 4 and 5 inches, and it is 10 inches long. What is its surface area?",
+        "options": [{"text": "126 square inches"}, {"text": "132 square inches"}, {"text": "60 square inches"}],
+        "answer": 1,
+        "hints": [
+          "Each triangle end is half of a 3 by 4 rectangle. How many triangle ends are there?",
+          "The three rectangles are 3 by 10, 4 by 10 and 5 by 10. Add them to both triangles."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Does each job need the surface area or the volume?",
+        "bins": [{"text": "surface area: covering the outside"}, {"text": "volume: filling the inside"}],
+        "items": [
+          {"text": "wrapping paper for a gift box", "bin": 0},
+          {"text": "paint for the outside walls of a shed", "bin": 0},
+          {"text": "cardboard to make a cereal box", "bin": 0},
+          {"text": "sand to fill a sandbox", "bin": 1},
+          {"text": "water to fill a fish tank", "bin": 1},
+          {"text": "how many sugar cubes pack into a crate", "bin": 1}
+        ],
+        "hints": [
+          "Is the job about the skin of the shape or the space inside it?",
+          "Wrapping, painting and making a box all cover faces. Filling and packing use the inside."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You unfolded solids into nets and added the areas of the faces to find surface area.",
+        "offscreen": "Find a box at home, measure its length, width and height, and work out how much wrapping paper would cover it exactly. Then cut open the box to check."
+      }
+    ]
+  }
+}

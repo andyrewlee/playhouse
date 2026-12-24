@@ -1,0 +1,154 @@
+{
+  "id": "g2-m08-l06",
+  "order": 6,
+  "title": "Equal shares can look different",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.G.A.3", "2.G.A.2", "MP3"],
+  "objective": "Your child splits same-size rectangles into halves, thirds or fourths in different ways and shows that the shares are equal even when they are different shapes, such as fourths that are small squares or triangles. They prove it by counting the same-size squares in each share, and explain that shares are only equal when the wholes are the same size.",
+  "objectiveChild": "I can show that equal shares of the same whole can be different shapes.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "2 paper squares, each 3 inches on a side",
+    "13 paper squares, each 4 inches on a side",
+    "2 paper rectangles, 2 inches by 3 inches",
+    "2 paper circles traced from a dinner plate and a cup",
+    "A ruler with inches",
+    "Scissors",
+    "Crayons",
+    "A pencil",
+    "A stuffed animal to be Teddy"
+  ],
+  "vocabulary": [
+    {"word": "identical", "meaning": "Exactly the same in size and shape."},
+    {"word": "equal shares", "meaning": "Parts of a whole that are exactly the same size, even if they are different shapes."},
+    {"word": "prove", "meaning": "To show that something is true, so other people can see it too."}
+  ],
+  "prerequisites": ["g2-m08-l05", "g2-m08-l04"],
+  "checks": [
+    {
+      "id": "g2-m08-l06-c1",
+      "prompt": "Draw 2 same-size squares. Split one into fourths with lines down and across (4 small squares) and the other with lines from corner to corner (4 triangles). Say: 'Is each share a fourth? Is a small square the same amount as a triangle? How do you know?'",
+      "lookFor": "Yes and yes. Both squares are split into 4 equal shares of the same whole, so every share is a fourth, even though the shapes are different. Your child may cut and rearrange or count grid squares to prove it.",
+      "ifNotYet": "Cut out a triangle share, cut it in half and rearrange the two pieces to cover a small square share. Do the same with halves cut two ways.",
+      "standards": ["2.G.A.3"],
+      "milestone": "All checks right on one day, proving equal shares by counting squares or rearranging pieces."
+    },
+    {
+      "id": "g2-m08-l06-c2",
+      "prompt": "Draw a rectangle split into 2 rows of 3 same-size squares. Say: 'How many squares? Color it to show thirds in two different ways.'",
+      "lookFor": "6 squares, and two colorings where each third is 2 squares, such as 3 columns of 2, or 3 pairs side by side in the rows.",
+      "ifNotYet": "Cut the rectangle into its 6 squares and deal them into 3 piles, one at a time. 'How many in each pile? Each pile is a third.'",
+      "standards": ["2.G.A.3", "2.G.A.2"],
+      "milestone": "All checks right on one day, proving equal shares by counting squares or rearranging pieces."
+    },
+    {
+      "id": "g2-m08-l06-c3",
+      "prompt": "Say: 'Ava has half of a small pizza. Max has half of a big pizza. Do they have the same amount? Why?'",
+      "lookFor": "No. They each have a half, but the wholes are different sizes, so Max's half is bigger.",
+      "ifNotYet": "Cut a small paper circle and a big one in half and lay the halves on top of each other. 'Both are halves. Do they match? What's different?'",
+      "standards": ["2.G.A.3"]
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m08-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Equal shares can look different",
+        "instructions_parent": "Read each problem aloud if needed. Your child colors the grids with crayons and writes each answer. Remind them that equal shares have the same number of small squares, even when they look different.",
+        "items": [
+          {"type": "problem", "text": "A square is split into 4 rows of 4 small squares. How many small squares in all?", "answer": "box", "visual": {"kind": "grid", "rows": 4, "cols": 4, "cell": 0.25}},
+          {"type": "problem", "text": "Color this square in fourths. How many small squares are in each fourth?", "answer": "box", "visual": {"kind": "grid", "rows": 4, "cols": 4, "cell": 0.25}},
+          {"type": "problem", "text": "Color this same-size square in fourths a different way.", "answer": "none", "visual": {"kind": "grid", "rows": 4, "cols": 4, "cell": 0.25}},
+          {"type": "problem", "text": "3 kids share 6 square brownies in 2 rows of 3. How many does each third get?", "answer": "box", "visual": {"kind": "grid", "rows": 2, "cols": 3, "cell": 0.25}},
+          {"type": "problem", "text": "Color the 2 by 3 rectangle in thirds two different ways.", "answer": "none", "visual": [{"kind": "grid", "rows": 2, "cols": 3, "cell": 0.25}, {"kind": "grid", "rows": 2, "cols": 3, "cell": 0.25}]},
+          {"type": "problem", "text": "Ingrid cuts a square sandwich in half corner to corner. Kwame cuts a same-size one straight across. Whose half is bigger?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "4 friends share a chocolate bar of 8 squares. How many squares in each fourth?", "answer": "box"},
+          {"type": "problem", "text": "A rectangle has 2 rows of 4 small squares. Color it in halves two different ways.", "answer": "none", "visual": [{"kind": "grid", "rows": 2, "cols": 4, "cell": 0.25}, {"kind": "grid", "rows": 2, "cols": 4, "cell": 0.25}]},
+          {"type": "problem", "text": "Teddy says a triangle fourth and a square fourth of the same square can't be the same amount. Is Teddy right? Prove it.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Rosa has half of a small pizza. Arjun has half of a big pizza. Same amount? Why?", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Equal shares of the same whole can be different shapes. A square cut into 4 small squares and a square cut into 4 triangles are both cut into fourths.",
+        "show": {"text": "Same whole, different cuts, still fourths."}
+      },
+      {
+        "type": "choose",
+        "say": "Two same-size crackers are cut into fourths. One is cut into 4 small squares. The other is cut into 4 triangles. Is a triangle the same amount as a small square?",
+        "options": [{"text": "No, they are different shapes"}, {"text": "Yes, each one is a fourth of the same size cracker"}],
+        "answer": 1,
+        "hints": [
+          "Both crackers are the same size, and both are cut into 4 equal shares. What is each share called?",
+          "A fourth of a cracker is a fourth of a cracker, whatever its shape. Does the shape change the amount?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "This rectangle is split into rows and columns of same-size squares. How many squares in all?",
+        "picture": "block",
+        "count": 6,
+        "arrangement": "array",
+        "columns": 3,
+        "options": [5, 6, 9],
+        "answer": 6,
+        "hints": [
+          "How many squares are in one row? How many rows?",
+          "Add the rows: 3 + 3."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "That rectangle of 6 squares is split into thirds. What could the thirds be?",
+        "options": [{"text": "3 shares of 2 squares each"}, {"text": "2 shares of 3 squares each"}, {"text": "3 shares of 1, 2 and 3 squares"}],
+        "answer": 0,
+        "hints": [
+          "Thirds means 3 shares. Which choices have 3 shares?",
+          "Thirds must be equal shares. Which choice has the same number of squares in every share?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A rectangle is made of 8 same-size squares. It is split into 4 equal shares. What is the number of squares in each share?",
+        "options": [{"numeral": 4}, {"numeral": 8}, {"numeral": 2}],
+        "answer": 2,
+        "hints": [
+          "Every share must have the same number of squares.",
+          "Share the 8 squares into 4 groups, one at a time. Count one group."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ella cut a square into halves from corner to corner. Ty cut the same size square into halves straight down the middle. Whose half is bigger?",
+        "options": [{"text": "Ella's half"}, {"text": "They are the same size"}, {"text": "Ty's half"}],
+        "answer": 1,
+        "hints": [
+          "Did Ella and Ty start with the same size square?",
+          "Both cut the same size square into 2 equal shares. What is each share called?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ava has half of a small pizza. Max has half of a big pizza. Do they have the same amount?",
+        "options": [{"text": "No, the pizzas are not the same size"}, {"text": "Yes, they both have a half"}],
+        "answer": 0,
+        "hints": [
+          "Equal shares are only equal when the wholes are the same size. Are the pizzas the same size?",
+          "Is a half of something big the same as a half of something small?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You showed that equal shares can look different.",
+        "offscreen": "Fold 2 same-size pieces of paper into fourths in two different ways. Cut and rearrange to prove the fourths are the same amount."
+      }
+    ]
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "id": "g6-m02",
+  "number": 2,
+  "title": "Percents and converting units",
+  "theme": "Read a percent as a rate per 100, find a percent of a quantity and the whole from a part, convert measurement units with ratio tables and unit rates, and keep track of units when multiplying and dividing rates, areas and prices.",
+  "lessons": ["g6-m02-l01", "g6-m02-l02", "g6-m02-l03", "g6-m02-l04", "g6-m02-l05"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g6-m02-check-01",
+      "prompt": "Draw a 10 by 10 grid. Say: 'Shade 3/5 of the grid. What percent is shaded? Write it as a decimal too.'",
+      "lookFor": "60% and 0.6. Your child shades 60 squares, for example 3 of 5 equal strips of 20 squares, and explains that 3/5 = 60/100.",
+      "ifNotYet": "Revisit g6-m02-l01. Shade one fraction on a hundred grid each day for a week (1/4, 2/5, 7/10, 3/20), writing the fraction, the decimal and the percent every time, then ask again.",
+      "standards": ["6.RP.A.3.c", "MP7"],
+      "lessons": ["g6-m02-l01"]
+    },
+    {
+      "id": "g6-m02-check-02",
+      "prompt": "Say: 'How many inches are in 3.5 feet? Show me with a ratio table.'",
+      "lookFor": "42 inches. The table has rows such as 1 foot and 12 inches, 3 feet and 36 inches, 0.5 foot and 6 inches, so 3.5 feet is 42 inches. Or 3.5 × 12 = 42.",
+      "ifNotYet": "Revisit g6-m02-l04. Fill in a feet and inches ratio table one row at a time, including half a foot. Play Unit Ladders from the unit's activities for a week, then ask again.",
+      "standards": ["6.RP.A.3.d", "MP6"],
+      "lessons": ["g6-m02-l04"]
+    },
+    {
+      "id": "g6-m02-check-03",
+      "prompt": "Say: 'What is 35% of 60? Show me how you found it.'",
+      "lookFor": "21. 10% of 60 is 6, so 30% is 18, and 5% is 3, so 35% is 21. Or 35/100 × 60 = 21, or a double number line.",
+      "ifNotYet": "Revisit g6-m02-l02. Find 10% of a number first and build the percent from it, one problem a day for a week with a double number line. Then ask again.",
+      "standards": ["6.RP.A.3.c", "MP4"],
+      "lessons": ["g6-m02-l02"]
+    },
+    {
+      "id": "g6-m02-check-04",
+      "prompt": "Say: 'A cyclist rides at 14 miles per hour for 2.5 hours. How far does the cyclist ride? Write the units at every step.'",
+      "lookFor": "35 miles. 14 mi/h × 2.5 h = 35 mi, and your child says the hours cancel, leaving miles. Or 2 hours is 28 miles and half an hour is 7 miles.",
+      "ifNotYet": "Revisit g6-m02-l05. Write each rate as a fraction with its units and cross out the units that cancel. Do one rate problem a day for a week, then ask again.",
+      "standards": ["6.RP.A.3.d", "MP2"],
+      "lessons": ["g6-m02-l05"]
+    },
+    {
+      "id": "g6-m02-check-05",
+      "prompt": "Say: '24 is 40% of what number? Check your answer.'",
+      "lookFor": "60. 40% is 24, so 10% is 6 and 100% is 60. Check: 40% of 60 is 24.",
+      "ifNotYet": "Revisit g6-m02-l03. Draw a tape split into 10 boxes of 10% each and write the part across the shaded boxes. Do one find-the-whole problem a day for a week, then ask again.",
+      "standards": ["6.RP.A.3.c", "MP1"],
+      "lessons": ["g6-m02-l03"]
+    },
+    {
+      "id": "g6-m02-check-06",
+      "prompt": "Say: 'In a class of 25 students, 11 have a pet. What percent of the class has a pet?'",
+      "lookFor": "44%. Your child scales the ratio to a whole of 100: 11 × 4 = 44 and 25 × 4 = 100.",
+      "ifNotYet": "Revisit g6-m02-l01. Make a two-row table with the part and the whole, and ask 'What do you multiply the whole by to get 100?' Do one a day for a week, then ask again.",
+      "standards": ["6.RP.A.3.c"],
+      "lessons": ["g6-m02-l01"]
+    },
+    {
+      "id": "g6-m02-check-07",
+      "prompt": "Say: 'A water bottle holds 750 milliliters. How many liters is that? How many of these bottles would fill a 6 liter jug?'",
+      "lookFor": "0.75 liter, and 8 bottles. 1 liter is 1,000 milliliters, so 750 milliliters is 0.75 liter. 6 liters is 6,000 milliliters, and 6,000 ÷ 750 = 8. Or 6 ÷ 0.75 = 8.",
+      "ifNotYet": "Revisit g6-m02-l04. Ask 'Is a liter bigger or smaller than a milliliter? So will the number get bigger or smaller?' Pour water with measuring cups and do one conversion a day for a week, then ask again.",
+      "standards": ["6.RP.A.3.d"],
+      "lessons": ["g6-m02-l04"]
+    },
+    {
+      "id": "g6-m02-check-08",
+      "prompt": "Say: 'Find 150% of 36. Before you work it out, will the answer be more or less than 36?'",
+      "lookFor": "More than 36, because 150% is more than the whole. 100% is 36 and 50% is 18, so 150% is 54.",
+      "ifNotYet": "Revisit g6-m02-l02. Extend a double number line past 100% and mark 150%. Do one percent over 100 a day for a week, then ask again.",
+      "standards": ["6.RP.A.3.c"],
+      "lessons": ["g6-m02-l02"]
+    },
+    {
+      "id": "g6-m02-check-09",
+      "prompt": "Say: 'A patio is 15 feet long and 9 feet wide. What is its area in square feet? In square yards?'",
+      "lookFor": "135 square feet and 15 square yards. 15 feet is 5 yards and 9 feet is 3 yards, so 5 × 3 = 15 square yards. Or 135 ÷ 9 = 15, because 1 square yard is 9 square feet.",
+      "ifNotYet": "Revisit g6-m02-l05. Tape a square yard on the floor and count the 9 square feet inside it. Then do one area in both units a day for a week, and ask again.",
+      "standards": ["6.RP.A.3.d"],
+      "lessons": ["g6-m02-l05"]
+    },
+    {
+      "id": "g6-m02-check-10",
+      "prompt": "Say: 'A jacket is on sale for $42. That is 70% of the original price. What was the original price?'",
+      "lookFor": "$60. 70% is $42, so 10% is $6 and 100% is $60. Check: 70% of $60 is $42.",
+      "ifNotYet": "Revisit g6-m02-l03. Ask 'Will the original price be more or less than $42?' and build from 10% with a ratio table. Play Mystery Jar from the lesson for a week, then ask again.",
+      "standards": ["6.RP.A.3.c", "MP1"],
+      "lessons": ["g6-m02-l03"]
+    },
+    {
+      "id": "g6-m02-check-m1",
+      "prompt": "Say: 'A 2 liter bottle of fruit drink is 15% real juice. How many milliliters of real juice are in the bottle?'",
+      "lookFor": "300 milliliters. 2 liters is 2,000 milliliters, and 15% of 2,000 is 300 (10% is 200, 5% is 100). Or 15% of 2 liters is 0.3 liter, which is 300 milliliters. Does your child convert the units and find the percent, and keep the units straight?",
+      "ifNotYet": "Revisit g6-m02-l02 and g6-m02-l04. For a week, do one problem a day that needs a conversion and a percent, such as 25% of 3 kilograms in grams, writing the units at every step. Then try the item again.",
+      "standards": ["6.RP.A.3.c", "6.RP.A.3.d"],
+      "lessons": ["g6-m02-l02", "g6-m02-l04"]
+    },
+    {
+      "id": "g6-m02-check-m2",
+      "prompt": "Say: 'A hiker has walked 6 miles in 2 hours at a steady speed. That is 40% of the trail. How long is the whole trail, and how many hours will the whole hike take at the same speed?'",
+      "lookFor": "The trail is 15 miles (40% is 6, so 10% is 1.5 and 100% is 15). The speed is 6 miles ÷ 2 hours = 3 miles per hour, so 15 miles takes 15 ÷ 3 = 5 hours. Does your child find the whole first and keep the units right in the rate?",
+      "ifNotYet": "Revisit g6-m02-l03 and g6-m02-l05. For a week, do one trip problem a day: find the whole from a part, then use a rate with its units. Then try the item again.",
+      "standards": ["6.RP.A.3.c", "6.RP.A.3.d"],
+      "lessons": ["g6-m02-l03", "g6-m02-l05"]
+    }
+  ]
+}

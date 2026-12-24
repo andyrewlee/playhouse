@@ -1,0 +1,165 @@
+{
+  "id": "g7-w01-l07",
+  "order": 7,
+  "title": "Establishing and keeping a formal style",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.7.1.d", "W.7.2.e"],
+  "objective": "Your child establishes a formal style in argument and informative writing and keeps it from the first sentence to the last: no slang, contractions, text-speak or exaggeration, and precise words in place of casual ones. In arguments, your child keeps a respectful tone toward the reader and toward people who disagree, with no insults, sarcasm or loaded words; in informative writing, your child keeps an objective tone with no opinions.",
+  "objectiveChild": "I can write in a formal style from start to finish, and treat readers and people who disagree with respect.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Owen's two drafts in this lesson, copied or printed in large type",
+    "Index cards",
+    "A marker",
+    "Two envelopes",
+    "A red pencil",
+    "Lined paper",
+    "A pencil",
+    "Your child's argument from lessons 1 to 3",
+    "Your child's informative piece from lessons 4 to 6"
+  ],
+  "vocabulary": [
+    {"word": "formal style", "meaning": "A way of writing for school, work and public readers: complete sentences, precise words, no slang or contractions, and a serious, respectful tone."},
+    {"word": "tone", "meaning": "The attitude a piece of writing shows toward its topic and its reader, such as respectful, objective, angry or joking."},
+    {"word": "objective", "meaning": "Sticking to facts and leaving out the writer's feelings and opinions."},
+    {"word": "loaded word", "meaning": "A word chosen to stir up strong feelings instead of to inform, such as calling a busy street a death trap."},
+    {"word": "exaggeration", "meaning": "Saying something is bigger, worse or more certain than it really is, such as literally everyone."},
+    {"word": "consistent", "meaning": "Kept the same all the way through. A consistent formal style doesn't slip into casual words halfway."}
+  ],
+  "prerequisites": ["g7-w01-l03", "g7-w01-l06"],
+  "checks": [
+    {
+      "id": "g7-w01-l07-c1",
+      "prompt": "Write this on paper: 'Our school seriously needs a longer passing time. Four minutes is a joke!! Anyone who thinks it's enough has obviously never tried to get from the gym to the third floor lol.' Say: 'Rewrite this in a formal style for the principal. Keep the claim, answer the other side with respect and give a reason instead of a feeling.'",
+      "lookFor": "The claim kept and every slip fixed: no slang (seriously, a joke, lol), no contractions, no extra punctuation, no insult toward people who disagree, and a reason in place of a feeling. For example: 'Our school should extend the passing time between classes from four minutes to six. Some staff members may believe four minutes is enough, and for nearby classrooms it may be. However, students who walk from the gym to the third floor often arrive late through no fault of their own.'",
+      "ifNotYet": "Read the paragraph aloud and stop at each slip. Ask 'Would you say this to the principal in a meeting?' and 'Would someone who disagrees feel insulted?' Fix one slip at a time with the formal style checklist.",
+      "standards": ["W.7.1.d"],
+      "milestone": "Rewrites an argument in a formal style that is respectful toward the other side."
+    },
+    {
+      "id": "g7-w01-l07-c2",
+      "prompt": "Write this on paper: 'So the Pony Express was this super cool mail thing where guys rode horses really fast across like half the country. It only lasted a year and a half, which is kind of sad, but it was honestly awesome.' Say: 'Rewrite this as a formal, objective paragraph for an informative report.'",
+      "lookFor": "A formal, objective paragraph with no slang, no chatty opener, no opinions (super cool, kind of sad, awesome) and precise wording, such as 'The Pony Express was a mail service in which riders on horseback carried letters between Missouri and California. It operated from April 1860 to October 1861, closing soon after the first telegraph line across the country was completed.'",
+      "ifNotYet": "Highlight every word that shows a feeling and every word your child wouldn't use in a textbook. Replace each with a fact or a precise word, looking up the facts together.",
+      "standards": ["W.7.2.e"],
+      "milestone": "Rewrites an informative paragraph in a formal, objective style."
+    },
+    {
+      "id": "g7-w01-l07-c3",
+      "prompt": "Say: 'Read me your argument and your informative piece, start to finish. Stop each time you hear a slip from a formal style, and fix it.'",
+      "lookFor": "Both pieces formal from the first sentence to the last: no slang, contractions, text-speak or exaggeration; a respectful tone toward readers and people who disagree in the argument; and an objective tone with no opinions in the informative piece.",
+      "ifNotYet": "Keep the formal style checklist beside the pieces. Read each one aloud slowly, one paragraph at a time, and check the list after each paragraph.",
+      "standards": ["W.7.1.d", "W.7.2.e"],
+      "milestone": "Keeps a formal style through two whole pieces, finding and fixing their own slips."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-w01-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Establishing and keeping a formal style",
+        "instructions_parent": "Your child writes each answer on the page; read the items aloud if that helps. For 9, have your child's two pieces from Day 1 on the table and listen for any slip as they read each one aloud.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Name five things on the formal style checklist.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Rewrite formally: \"The new skate park would be, like, totally awesome.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Rewrite formally: \"Kids can't focus 'cause the classroom is SO hot.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Which is a loaded word in this sentence, and what could replace it? \"The town wants to destroy our beautiful park to build a parking lot.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Gabriel wrote this answer to the other side in a letter to the library board. Rewrite it so it is respectful: \"People who want to keep the old library hours are just lazy and don't want to change.\"", "answer": "lines", "lines": 3},
+          {"type": "choice", "text": "Which sentence fits an objective informative report? (a) \"Saturn's rings are the prettiest thing in the solar system.\" (b) \"Saturn's rings are made mostly of pieces of ice, from tiny grains to chunks as large as houses.\" (c) \"Saturn's rings are super cool and made of ice and stuff.\"", "choices": ["a", "b", "c"]},
+          {"type": "problem", "text": "Akosua's letter to the library board ends like this. Find the slip and fix it: \"The library should stay open until 8 p.m. on weeknights. Many families cannot visit before 6 p.m. because of work. The library's own survey found that 38 percent of card holders want evening hours. Honestly, it's a no-brainer.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Why might sarcasm toward the other side make an argument less convincing?", "answer": "lines", "lines": 3},
+          {"type": "oral", "text": "Finish revising your own two pieces if you didn't on day 1. Then read each one aloud to a family member, who listens for any slip."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Owen's two drafts together before this game. Your child picks a formal greeting, sorts formal from casual sentences, chooses a respectful answer to the other side, picks an objective sentence for a report, names a loaded word and finds the slip in a formal paragraph.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Formal style is precise, respectful and steady from the first sentence to the last.",
+        "show": {"text": "No slang   |   No contractions   |   No exaggeration   |   Respect for the other side"}
+      },
+      {
+        "type": "choose",
+        "say": "Which greeting starts Owen's letter in a formal style?",
+        "options": [{"text": "Hey Town Council!!"}, {"text": "Yo, council people,"}, {"text": "Dear Members of the Brookside Town Council,"}],
+        "answer": 2,
+        "hints": [
+          "A formal letter starts the way you'd greet someone you respect but don't know well.",
+          "Which one uses Dear and the council's full name, with no extra punctuation?"
+        ],
+        "praise": "Yes. Dear and the full name set a respectful, formal tone from the first line."
+      },
+      {
+        "type": "sort",
+        "say": "Is each sentence formal, or does it slip out of a formal style?",
+        "bins": [{"text": "Formal"}, {"text": "Slips"}],
+        "items": [
+          {"text": "The council should install flashing beacons at the crosswalk.", "bin": 0},
+          {"text": "It's not rocket science.", "bin": 1},
+          {"text": "That is a reasonable concern.", "bin": 0},
+          {"text": "Anyone who says that obviously doesn't care about kids.", "bin": 1}
+        ],
+        "hints": [
+          "Listen for contractions, sayings people use when chatting, and insults.",
+          "Would a council member who worries about cost feel respected by the last sentence?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence answers the other side in a formal, respectful way?",
+        "options": [{"text": "Some members may be concerned about cost, and that is reasonable. However, beacons cost far less than a full traffic signal."}, {"text": "The cost thing is a lame excuse."}, {"text": "Obviously, only a grump would worry about money at a time like this."}],
+        "answer": 0,
+        "hints": [
+          "A respectful answer grants the other side a fair point before answering it.",
+          "Which choice uses no insults and gives a reason?"
+        ],
+        "praise": "Right. It grants the concern, then answers it with a fact, with no insults."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence keeps an objective, formal style for an informative report?",
+        "options": [{"text": "So get this: a giant tank of molasses literally exploded in Boston, which is honestly kind of wild."}, {"text": "On January 15, 1919, a storage tank holding about 2.3 million gallons of molasses burst in Boston, Massachusetts."}, {"text": "The Boston molasses flood was the weirdest disaster ever."}],
+        "answer": 1,
+        "hints": [
+          "Objective writing gives facts and leaves out the writer's feelings.",
+          "Which choice has a date, a place and a number, and no words like wild or weirdest?"
+        ],
+        "praise": "Yes. It sticks to precise facts with no opinion, so it is formal and objective."
+      },
+      {
+        "type": "choose",
+        "say": "Owen's first draft calls the crossing literally a death trap. What is the problem?",
+        "options": [{"text": "It is too precise."}, {"text": "It is a quotation from an expert."}, {"text": "It is a loaded exaggeration that stirs up feelings instead of giving facts."}],
+        "answer": 2,
+        "hints": [
+          "Is the crossing truly a trap where everyone dies? Does the phrase give the reader a fact?",
+          "Owen's revision uses counts of students and drivers instead. Why?"
+        ],
+        "praise": "Right. Facts like the counts convince readers better than loaded words."
+      },
+      {
+        "type": "choose",
+        "say": "This paragraph is formal except for one sentence. Which one slips?",
+        "options": [{"text": "Basically, drivers can't miss it."}, {"text": "A pedestrian-activated beacon flashes when a person presses a button."}, {"text": "The lights alert drivers that someone is about to cross."}],
+        "answer": 0,
+        "hints": [
+          "Look for a chatty word or a contraction.",
+          "Basically and can't are things people say in conversation. Which sentence has them?"
+        ],
+        "praise": "Yes. Keeping a formal style means catching the one sentence that slips."
+      },
+      {
+        "type": "done",
+        "say": "You set a formal tone, kept it steady and treated the other side with respect!",
+        "offscreen": "Say one sentence about dinner the way you'd text a friend, then say it again as a formal sentence for a newspaper."
+      }
+    ]
+  }
+}

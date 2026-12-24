@@ -1,0 +1,129 @@
+{
+  "id": "g1-l01-l01",
+  "order": 1,
+  "title": "Letters, names and dates",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.1.1.a", "L.1.2.a", "L.1.2.c"],
+  "objective": "Your child prints every uppercase and lowercase letter clearly, with tall letters tall, small letters small and tails hanging below the line, and without mixing up b, d, p and q. Your child starts names of people, days of the week and months with a capital letter, and writes a date with a comma between the day and the year (May 4, 2027).",
+  "objectiveChild": "I can print all my letters and write names and dates the right way.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A piece of mail with names and a date on it, such as an envelope or a birthday card",
+    "Lined paper, or plain paper with lines you draw about 2 fingers apart",
+    "A sharp pencil",
+    "A crayon",
+    "A wall calendar or a calendar page",
+    "A list of 4 or 5 family birthdays"
+  ],
+  "vocabulary": [
+    {"word": "uppercase letter", "meaning": "A big letter, also called a capital, like A, B and C."},
+    {"word": "lowercase letter", "meaning": "A small letter, like a, b and c. Most of the letters we write are lowercase."},
+    {"word": "name", "meaning": "The special word for one person, like Ana or Mr. Lopez. A name starts with a capital letter."},
+    {"word": "date", "meaning": "The month, the day and the year, like June 9, 2027."},
+    {"word": "comma", "meaning": "A little mark like a period with a tail. In a date it sits between the day and the year."}
+  ],
+  "prerequisites": ["g1-f01-l06"],
+  "checks": [
+    {
+      "id": "g1-l01-l01-c1",
+      "prompt": "Say these letters one at a time and ask your child to print the lowercase letter for each on lined paper: b, d, p, q, g, y, h.",
+      "lookFor": "All 7 letters face the right way; b, d and h reach the top line; g, p, q and y hang below the line.",
+      "ifNotYet": "Practice one tricky pair a day (b and d first) with the bed trick, writing each letter big in the air, then on paper, saying how it starts.",
+      "standards": ["L.1.1.a"],
+      "milestone": "Secure: all 7 letters formed and placed correctly without looking at a model."
+    },
+    {
+      "id": "g1-l01-l01-c2",
+      "prompt": "Say: 'Write the name of someone in our family, and today's day of the week.'",
+      "lookFor": "Both words start with a capital letter and the rest of each word is lowercase (Grandma Rosa, Tuesday).",
+      "ifNotYet": "Make name cards together for everyone in the family, with the capital in a different color. Point to the capital each time you read one.",
+      "standards": ["L.1.2.a"],
+      "milestone": "Secure: capitals on names and days with no reminder."
+    },
+    {
+      "id": "g1-l01-l01-c3",
+      "prompt": "Say: 'Write this date: March 2, 2027.' Say it twice.",
+      "lookFor": "March 2, 2027 with a capital M and a comma right after the 2.",
+      "ifNotYet": "Copy the date from the calendar every morning for a week. Your child traces the comma with a finger and says, 'The comma keeps the day and the year apart.'",
+      "standards": ["L.1.2.c", "L.1.2.a"],
+      "milestone": "Secure: capital month and the comma in the right place, written from dictation."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-l01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Letters, names and dates",
+        "instructions_parent": "Read each item aloud. Your child writes each answer on the lines. For 7 they add the comma right in the date. Point out the dashed middle line for small letters and the bottom line for tails.",
+        "items": [
+          {"type": "problem", "text": "Print the lowercase letters for: b, d, p, q.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Print the capital letters for: e, g, r, q.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Print the lowercase letters with tails: g, j, y.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write your first name and last name.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fix the capitals: kofi plays soccer with mei on saturday.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write the name of this month and the name of next month.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Grandpa Luis turns 70 on **April 5 2027**. Put the comma in the date.", "answer": "none"},
+          {"type": "problem", "text": "The library reading club starts on the first day of next month. Write that date.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fix everything in this note: on friday, may 7 2027 aunt noor took us to the zoo.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Names, days and months start with a capital letter. A date has a comma between the day and the year.", "show": {"text": "Ana visits Grandpa on June 9, 2027."}},
+      {
+        "type": "choose",
+        "say": "Tap the lowercase b.",
+        "options": [{"letter": "d"}, {"letter": "p"}, {"letter": "b"}, {"letter": "q"}],
+        "answer": 2,
+        "hints": ["A lowercase b starts with a tall line. Which letters have a tall line?", "Think of the word bed: the b is on the left, so its bump faces right. Which tall letter has its bump on the right?"]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the capital G.",
+        "options": [{"letter": "C"}, {"letter": "G"}, {"letter": "g"}],
+        "answer": 1,
+        "hints": ["A capital letter is a big letter. Which two letters are big?", "A G looks like a C with a little shelf. Which big letter has the shelf?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which name has capital letters in the right places?",
+        "options": [{"text": "Ana Lopez"}, {"text": "ana lopez"}, {"text": "Ana lopez"}],
+        "answer": 0,
+        "hints": ["How should a name start?", "Lopez is a name too. Do both names start with a capital?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which day of the week is written the right way?",
+        "options": [{"text": "tuesday"}, {"text": "TuesDay"}, {"text": "Tuesday"}],
+        "answer": 2,
+        "hints": ["Does the name of a day start with a capital letter or a small letter?", "Where does the one capital go: only at the start, or in the middle too?"]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the words. Does each one need a capital letter at the start?",
+        "bins": [{"text": "Needs a capital"}, {"text": "No capital"}],
+        "items": [{"text": "june", "bin": 0}, {"text": "dog", "bin": 1}, {"text": "friday", "bin": 0}, {"text": "cup", "bin": 1}, {"text": "ella", "bin": 0}, {"text": "park", "bin": 1}],
+        "hints": ["Is the word a name of a person, a day or a month?", "June is a month and Ella is a person. What about friday?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which date has its comma in the right place?",
+        "options": [{"text": "July, 4 2027"}, {"text": "July 4, 2027"}, {"text": "July 4 2027,"}],
+        "answer": 1,
+        "hints": ["In a date, the comma sits between two numbers. Which two numbers are they?", "The comma comes right after the day. Which date has a comma right after the 4?"]
+      },
+      {
+        "type": "order",
+        "say": "Put the date in order: the month, then the day with its comma, then the year.",
+        "items": [{"text": "March"}, {"text": "2,"}, {"text": "2027"}],
+        "hints": ["Which part is the name of a month?", "Which number has the comma after it, the day or the year?"]
+      },
+      {"type": "done", "say": "You wrote names and dates like a grown-up! Now let's write some on paper.", "offscreen": "Calendar copy: each morning, your child copies the date from the calendar onto a sticky note, with a capital on the month and a comma after the day, and sticks it on the fridge."}
+    ]
+  }
+}

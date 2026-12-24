@@ -1,0 +1,147 @@
+{
+  "id": "g4-m13-l01",
+  "order": 1,
+  "title": "Points, lines, line segments and rays",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.G.A.1", "MP6"],
+  "objective": "Your child learns the building blocks of geometry: a point is an exact spot, a line goes on forever in both directions, a line segment has two endpoints and a ray has one endpoint and goes on forever in one direction. They draw and label each one with a ruler, name them with letters, and find them in shapes and letters.",
+  "objectiveChild": "I can draw and name points, lines, line segments and rays, and find them in shapes.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A dry spaghetti noodle",
+    "A ball of yarn",
+    "A flashlight",
+    "A ruler",
+    "Plain paper",
+    "A sharp pencil",
+    "Colored pencils",
+    "A pad of small sticky notes for each player",
+    "A die"
+  ],
+  "vocabulary": [
+    {"word": "point", "meaning": "An exact spot. We draw it as a dot and name it with a capital letter."},
+    {"word": "line", "meaning": "A straight path that goes on forever in both directions. We draw arrows on both ends."},
+    {"word": "line segment", "meaning": "A part of a line that stops at two endpoints."},
+    {"word": "ray", "meaning": "A part of a line that starts at one endpoint and goes on forever in one direction."},
+    {"word": "endpoint", "meaning": "A point where a line segment or a ray stops."}
+  ],
+  "prerequisites": ["g3-m10-l04"],
+  "checks": [
+    {
+      "id": "g4-m13-l01-c1",
+      "prompt": "Give your child paper, a pencil and a ruler. Say: 'Draw point A, line BC, line segment DE and ray FG. Label each one.'",
+      "lookFor": "A dot labeled A; a straight line through B and C with arrows on both ends; a straight piece from D to E with dots at both ends and no arrows; a straight path that starts with a dot at F, goes through G and ends in one arrow past G.",
+      "ifNotYet": "Make a three-row chart: line, segment, ray, with 'endpoints: 0, 2, 1' and a drawing for each. Your child copies one row a day, says how many endpoints it has, then draws it again from memory. Ask again in a few days.",
+      "standards": ["4.G.A.1"],
+      "milestone": "All four drawn and labeled correctly without the chart."
+    },
+    {
+      "id": "g4-m13-l01-c2",
+      "prompt": "Draw a capital letter A with a ruler. Say: 'How many line segments make this letter? Point to each one. Where are the endpoints?'",
+      "lookFor": "3 line segments, two slanted sides and the crossbar, with your child touching both endpoints of each one.",
+      "ifNotYet": "Trace each segment in a different color, putting a dot at each end before moving on. Do the same with the letters E, T and H over the week, then ask again.",
+      "standards": ["4.G.A.1"],
+      "milestone": "Finds every segment in two different letters."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m13-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Points, lines, line segments and rays",
+        "instructions_parent": "Your child uses a ruler for every drawing, draws in the spaces and writes the other answers on the page.",
+        "items": [
+          {"type": "problem", "text": "Draw point R.", "answer": "space", "space": 0.7},
+          {"type": "problem", "text": "Draw line segment ST. How many endpoints does it have?", "answer": "space", "space": 0.8},
+          {"type": "problem", "text": "Kofi draws the beam of a bike light as a ray, labeling the light U and a spot in the beam V. Draw ray UV. Where is its endpoint?", "answer": "space", "space": 0.8},
+          {"type": "problem", "text": "Draw line WX. How many endpoints does it have?", "answer": "space", "space": 0.8},
+          {"type": "problem", "text": "How many line segments make a square?", "answer": "box", "visual": {"kind": "shapes", "shapes": ["square"], "size": 0.7}},
+          {"type": "problem", "text": "Mei spells the name MEI in capital letters with craft sticks. Each stick is one line segment. How many sticks does Mei need?", "answer": "box"},
+          {"type": "problem", "text": "Draw ray AB and ray BA on the same points. How are they different?", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "problem", "text": "Three friends live at points C, D and E, not in a straight row. Draw a straight path, a line segment, between every two houses. How many paths did you draw, and what shape did they make?", "answer": "lines", "lines": 1, "work": 1.1},
+          {"type": "choice", "text": "Which goes on forever in both directions?", "choices": ["a line", "a ray", "a line segment"], "visual": {"kind": "shapes", "shapes": ["line", "ray", "segment"], "size": 1.2}},
+          {"type": "problem", "text": "Kofi says the edge of a sheet of paper is a line because it is straight. Is Kofi right? Explain.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "A line segment has two endpoints. A ray has one endpoint. A line has no endpoints and goes on forever both ways.", "show": [{"text": "line segment: 2 endpoints"}, {"text": "ray: 1 endpoint"}, {"text": "line: no endpoints"}]},
+      {
+        "type": "choose",
+        "say": "A straight path starts at a point and goes on forever in one direction. What is it called?",
+        "options": [{"text": "line segment"}, {"text": "ray"}, {"text": "line"}],
+        "answer": 1,
+        "hints": [
+          "Does it stop at both ends, at one end, or at neither end?",
+          "It has a starting point but never stops on the other side. Which word means one endpoint?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which of these stops at both ends?",
+        "options": [{"text": "a line segment"}, {"text": "a line"}, {"text": "a ray"}],
+        "answer": 0,
+        "hints": [
+          "Which ones go on forever? Cross those out in your head.",
+          "A segment is a piece. Does a piece of a line have ends?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each one by how many endpoints it has.",
+        "bins": [{"text": "No endpoints"}, {"text": "1 endpoint"}, {"text": "2 endpoints"}],
+        "items": [
+          {"text": "line", "bin": 0},
+          {"text": "ray", "bin": 1},
+          {"text": "line segment", "bin": 2},
+          {"text": "the edge of a book", "bin": 2},
+          {"text": "a flashlight beam that never ends", "bin": 1}
+        ],
+        "hints": [
+          "Does it go on forever? Then it has fewer endpoints.",
+          "A flashlight beam starts at the flashlight. Does it have a place where it stops?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ray AB starts at point A and goes through point B. Where is its endpoint?",
+        "options": [{"text": "at B"}, {"text": "at both A and B"}, {"text": "at A"}],
+        "answer": 2,
+        "hints": [
+          "How many endpoints does a ray have?",
+          "When we name a ray, the first letter is where it starts. Which letter comes first?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many line segments make the sides of a triangle?",
+        "options": [{"numeral": "3"}, {"numeral": "2"}, {"numeral": "4"}],
+        "answer": 0,
+        "hints": [
+          "Trace the triangle with your finger. Where does each side start and stop?",
+          "Each side is its own segment. Count the sides."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mia says a line segment goes on forever. Is she right?",
+        "options": [{"text": "Yes, all lines go on forever"}, {"text": "No, it stops at two endpoints"}],
+        "answer": 1,
+        "hints": [
+          "What does the word segment mean? Think of a segment of an orange.",
+          "Does a piece of something go on forever, or does it end?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You named points, lines, line segments and rays by their endpoints.",
+        "offscreen": "Find three line segments in your kitchen, like the edge of a table or a cupboard door, and point to both endpoints."
+      }
+    ]
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "id": "k2-u08-l02",
+  "order": 2,
+  "title": "All the Letters: Alphabet Review",
+  "strand": "literacy",
+  "domain": "letters-sounds",
+  "standards": ["RF.K.1.d", "RF.K.3.a", "RF.K.3.b"],
+  "skills": [
+    "abc-letter-names-upper",
+    "abc-letter-names-lower",
+    "ph-consonant-sounds",
+    "ph-short-vowels"
+  ],
+  "items": [
+    "abc-letter-names-upper.A",
+    "abc-letter-names-upper.B",
+    "abc-letter-names-upper.C",
+    "abc-letter-names-upper.D",
+    "abc-letter-names-upper.E",
+    "abc-letter-names-upper.F",
+    "abc-letter-names-upper.G",
+    "abc-letter-names-upper.H",
+    "abc-letter-names-upper.I",
+    "abc-letter-names-upper.J",
+    "abc-letter-names-upper.K",
+    "abc-letter-names-upper.L",
+    "abc-letter-names-upper.M",
+    "abc-letter-names-upper.N",
+    "abc-letter-names-upper.O",
+    "abc-letter-names-upper.P",
+    "abc-letter-names-upper.Q",
+    "abc-letter-names-upper.R",
+    "abc-letter-names-upper.S",
+    "abc-letter-names-upper.T",
+    "abc-letter-names-upper.U",
+    "abc-letter-names-upper.V",
+    "abc-letter-names-upper.W",
+    "abc-letter-names-upper.X",
+    "abc-letter-names-upper.Y",
+    "abc-letter-names-upper.Z",
+    "abc-letter-names-lower.a",
+    "abc-letter-names-lower.b",
+    "abc-letter-names-lower.c",
+    "abc-letter-names-lower.d",
+    "abc-letter-names-lower.e",
+    "abc-letter-names-lower.f",
+    "abc-letter-names-lower.g",
+    "abc-letter-names-lower.h",
+    "abc-letter-names-lower.i",
+    "abc-letter-names-lower.j",
+    "abc-letter-names-lower.k",
+    "abc-letter-names-lower.l",
+    "abc-letter-names-lower.m",
+    "abc-letter-names-lower.n",
+    "abc-letter-names-lower.o",
+    "abc-letter-names-lower.p",
+    "abc-letter-names-lower.q",
+    "abc-letter-names-lower.r",
+    "abc-letter-names-lower.s",
+    "abc-letter-names-lower.t",
+    "abc-letter-names-lower.u",
+    "abc-letter-names-lower.v",
+    "abc-letter-names-lower.w",
+    "abc-letter-names-lower.x",
+    "abc-letter-names-lower.y",
+    "abc-letter-names-lower.z",
+    "ph-short-vowels.a",
+    "ph-consonant-sounds.b",
+    "ph-consonant-sounds.c",
+    "ph-consonant-sounds.d",
+    "ph-short-vowels.e",
+    "ph-consonant-sounds.f",
+    "ph-consonant-sounds.g",
+    "ph-consonant-sounds.h",
+    "ph-short-vowels.i",
+    "ph-consonant-sounds.j",
+    "ph-consonant-sounds.k",
+    "ph-consonant-sounds.l",
+    "ph-consonant-sounds.m",
+    "ph-consonant-sounds.n",
+    "ph-short-vowels.o",
+    "ph-consonant-sounds.p",
+    "ph-consonant-sounds.q",
+    "ph-consonant-sounds.r",
+    "ph-consonant-sounds.s",
+    "ph-consonant-sounds.t",
+    "ph-short-vowels.u",
+    "ph-consonant-sounds.v",
+    "ph-consonant-sounds.w",
+    "ph-consonant-sounds.x",
+    "ph-consonant-sounds.y",
+    "ph-consonant-sounds.z"
+  ],
+  "foundations": ["ELOF P-LIT 3", "CA PLF Reading 3.2", "CA PLF Reading 3.3"],
+  "objective": "I know all my letters! I can name each big and little letter and say its sound.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "all 52 letter cards",
+    "the alphabet chart",
+    "a blue towel or blanket for a pond",
+    "a wooden spoon or paper-towel tube for a fishing rod",
+    "two baskets or bowls",
+    "2 sticky notes and a marker",
+    "a flashlight for Day 2"
+  ],
+  "manipulatives": ["letter-cards", "alphabet-chart", "picture-cards"],
+  "vocabulary": [
+    "letter name / letter sound",
+    "uppercase (big) / lowercase (little)",
+    "vowel",
+    "alphabet",
+    "still growing"
+  ],
+  "review": ["k2-u07-l03", "k2-u07-l02", "k2-u06-l03", "k2-u05-l04", "k2-u04-l03", "k2-u01-l02"],
+  "checks": [
+    {
+      "id": "k2-u08-l02-check",
+      "prompt": "Across the 2 days, every letter has come up once in each case.",
+      "lookFor": "names all 26 letters in both cases and gives each consonant's sound and each vowel's short sound (a slip or two that your child fixes is fine).",
+      "ifNotYet": "Almost: knows all names but 1 to 5 sounds are slow or need the picture, or misses a few lowercase names.\nNot yet: 6 or more letters still growing. That is OK at age 4 to 5: the ELOF end-of-preschool goal is 18 uppercase and 15 lowercase letters [ELOF 2015]. Keep those letters as letters of the day and reuse their lesson games.",
+      "standards": ["RF.K.1.d", "RF.K.3.a", "RF.K.3.b"],
+      "ifEasy": "Speed round. Lay 10 lowercase cards in a row. Time how long it takes your child to say all the sounds. Try to beat it on Day 2. Quick naming of letters is a skill in itself [NELP 2008].",
+      "milestone": "Names all 26 lowercase and all 26 uppercase letters, gives the most common sound for each consonant and the short sound for each vowel, across 2 sittings on different days and in 2 formats (fishing game and matching game). Letters still growing go on a sticky note for daily letter-of-the-day practice."
+    }
+  ],
+  "printablePdfs": ["printables/u08/k2-u08-l02.pdf"],
+  "printableSpec": {
+    "page_title": "All My Letters",
+    "instructions_for_parent": "Read each line aloud. Your child says the name and the sound of each letter as they work. Point to the picture names if needed.",
+    "sections": [
+      {
+        "type": "picture_choice_row",
+        "prompt": "Circle the pictures that start with the sound ooo, like octopus.",
+        "pictures": ["octopus", "otter", "apple", "olive"],
+        "answer": ["octopus", "otter", "olive"]
+      },
+      {
+        "type": "letter_find",
+        "prompt": "Find every e. Say its sound each time: ehh!",
+        "target": "e",
+        "letters": "eaoeuieoaeneoetamesoe"
+      },
+      {
+        "type": "picture_match",
+        "prompt": "Draw a line from each big letter to its little partner.",
+        "left": ["letter:G", "letter:Q", "letter:R"],
+        "right": ["letter:g", "letter:q", "letter:r"]
+      },
+      {
+        "type": "picture_match",
+        "prompt": "Draw a line from each letter to the picture that starts with its sound.",
+        "left": ["letter:h", "letter:w", "letter:y"],
+        "right": ["horse", "web", "yarn"]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "You know so many letters! Let's go letter fishing. This is m. M says mmm.",
+        "phoneme": "m",
+        "show": {"letter": "M m"}
+      },
+      {
+        "type": "choose",
+        "say": "Tap the letter that says the sound sss.",
+        "phoneme": "s",
+        "options": [{"letter": "s"}, {"letter": "h"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Tap the letter that says the sound h, like horse.",
+        "phoneme": "h",
+        "options": [{"letter": "n"}, {"letter": "h"}, {"letter": "w"}],
+        "answer": 1
+      },
+      {
+        "type": "show",
+        "say": "This is big G. G says g, like goat. Big G has a little partner.",
+        "phoneme": "g",
+        "show": {"letter": "G"}
+      },
+      {
+        "type": "choose",
+        "say": "Tap little g, big G's partner.",
+        "phoneme": "g",
+        "options": [{"letter": "q"}, {"letter": "g"}, {"letter": "p"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Tap the letter that says yyy, like yarn.",
+        "phoneme": "y",
+        "options": [{"letter": "w"}, {"letter": "v"}, {"letter": "y"}],
+        "answer": 2
+      },
+      {
+        "type": "show",
+        "say": "The red letters are vowels. A says aaa, like apple.",
+        "phoneme": "a",
+        "show": {"letter": "A a"}
+      },
+      {
+        "type": "sort",
+        "say": "Does it start with a or e? Sort the pictures.",
+        "bins": [{"letter": "a"}, {"letter": "e"}],
+        "items": [
+          {"picture": "apple", "bin": 0},
+          {"picture": "egg", "bin": 1},
+          {"picture": "ant", "bin": 0},
+          {"picture": "elephant", "bin": 1}
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the letter that says ooo, like octopus.",
+        "phoneme": "o",
+        "options": [{"letter": "o"}, {"letter": "u"}, {"letter": "a"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Tricky twins! Tap the letter that says d, like dog.",
+        "phoneme": "d",
+        "options": [{"letter": "b"}, {"letter": "d"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Tap the letter that says the sound w, like web.",
+        "phoneme": "w",
+        "options": [{"letter": "w"}, {"letter": "m"}, {"letter": "y"}],
+        "answer": 0
+      },
+      {"type": "done", "say": "You caught so many letters! You know your alphabet!"}
+    ]
+  }
+}

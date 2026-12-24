@@ -1,0 +1,155 @@
+{
+  "id": "g6-m07-l01",
+  "order": 1,
+  "title": "Four quadrants and the signs of a point",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.NS.C.6.b", "MP7"],
+  "objective": "Your child extends the coordinate plane past zero in every direction, plots points with negative coordinates, and names the four quadrants. They read the signs of an ordered pair to tell which quadrant a point is in without plotting it ((−4, 3) is in quadrant II because it is left and up), and they know that a point with a 0 coordinate sits on an axis, not in any quadrant.",
+  "objectiveChild": "I can use the signs of an ordered pair to tell which quadrant a point is in.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Masking tape",
+    "A marker",
+    "Index cards",
+    "Graph paper",
+    "A ruler",
+    "Four colored pencils",
+    "Four small toys or coins for each player",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "coordinate plane", "meaning": "A flat surface made by two number lines that cross at 0, used to name the exact spot of any point."},
+    {"word": "origin", "meaning": "The point (0, 0), where the x-axis and the y-axis cross."},
+    {"word": "ordered pair", "meaning": "Two numbers in parentheses, (x, y), that name a point. The first number says how far left or right; the second says how far up or down."},
+    {"word": "quadrant", "meaning": "One of the four regions the axes cut the plane into. They are numbered I, II, III and IV, going counterclockwise from the top right."},
+    {"word": "sign", "meaning": "Whether a number is positive (+) or negative (−). Zero has no sign."}
+  ],
+  "prerequisites": ["g5-m10-l01"],
+  "checks": [
+    {
+      "id": "g6-m07-l01-c1",
+      "prompt": "Write (−2, 5), (3, −1), (−4, −6) and (7, 2) on a card. Say: 'Without plotting them, tell me which quadrant each point is in. How do you know?'",
+      "lookFor": "(−2, 5) is in quadrant II, (3, −1) in IV, (−4, −6) in III and (7, 2) in I. Your child reasons from the signs: negative x means left of the y-axis, negative y means below the x-axis.",
+      "ifNotYet": "Draw the four quadrants with their sign patterns, (+, +), (−, +), (−, −) and (+, −), on a card your child keeps beside them. Have them say 'left or right, then up or down' for each point before naming the quadrant. Do four points a day for a week, then ask again.",
+      "standards": ["6.NS.C.6.b"],
+      "milestone": "All checks right on one day, with a reason from the signs each time."
+    },
+    {
+      "id": "g6-m07-l01-c2",
+      "prompt": "Give your child graph paper. Say: 'Draw axes from −6 to 6. Plot A(−3, 4), B(2, −5) and C(0, −3). Which point is not in any quadrant, and why?'",
+      "lookFor": "A is 3 left and 4 up (quadrant II), B is 2 right and 5 down (quadrant IV), C is on the y-axis, 3 below the origin. C is in no quadrant because its x-coordinate is 0.",
+      "ifNotYet": "Play the floor grid from this lesson: stand at the origin, step along the x-axis first, then turn and step along the y. Then plot the same points on paper with the marker, moving it the same way. Ask again in a few days.",
+      "standards": ["6.NS.C.6.b"],
+      "milestone": "All checks right on one day, with a reason from the signs each time."
+    },
+    {
+      "id": "g6-m07-l01-c3",
+      "prompt": "Say: 'A point has a negative x-coordinate and a positive y-coordinate. Which quadrant is it in? Name two different points that could be it, one with a fraction or a decimal.'",
+      "lookFor": "Quadrant II. Any two points with x below 0 and y above 0, such as (−1, 8) and (−2.5, 0.5).",
+      "ifNotYet": "Ask 'Negative x: left or right of the y-axis? Positive y: above or below the x-axis? Which quadrant is left and above?' Point to the plane as you ask. Make up one point for each quadrant every day for a week.",
+      "standards": ["6.NS.C.6.b"],
+      "milestone": "All checks right on one day, with a reason from the signs each time."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m07-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Four quadrants and the signs of a point",
+        "instructions_parent": "Your child writes the quadrant (I, II, III or IV) for each point, or says which axis it is on. For problem 8 they plot and label the four points on the printed grid.",
+        "items": [
+          {"type": "problem", "text": "Which quadrant is (4, 6) in?", "answer": "box"},
+          {"type": "problem", "text": "In a video game, the center of the screen is (0, 0). Hana's character stands at (−5, 2). Which quadrant is that?", "answer": "box"},
+          {"type": "problem", "text": "Which quadrant is (−1, −7) in?", "answer": "box"},
+          {"type": "problem", "text": "On a park map with the fountain at the origin, the picnic table is at (8, −3). Which quadrant is it in?", "answer": "box"},
+          {"type": "problem", "text": "Kwame puts his game piece at (0, −6). Where is it?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Where is (−4.5, 0)?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A weather balloon lands at (−1/2, −3 1/4) on a map with the launch pad at the origin. Which quadrant?", "answer": "box"},
+          {"type": "problem", "text": "Plot A(−4, 3), B(5, −2), C(−3, −5) and D(0, 6). Write where each one is.", "answer": "lines", "lines": 2, "visual": {"kind": "coordinate", "min": -6, "size": 6}},
+          {"type": "problem", "text": "A point is in quadrant IV. What can you say about the signs of its coordinates?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Ilse wants a point in quadrant II whose two coordinates add up to 0. Name one.", "answer": "box"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "The axes cut the plane into four quadrants. The signs of a point tell you which one it is in.", "show": [{"text": "Quadrant I: (+, +)"}, {"text": "Quadrant II: (−, +)"}, {"text": "Quadrant III: (−, −)"}, {"text": "Quadrant IV: (+, −)"}]},
+      {
+        "type": "choose",
+        "say": "Which quadrant is the point (−4, 3) in?",
+        "options": [{"text": "Quadrant I"}, {"text": "Quadrant III"}, {"text": "Quadrant IV"}, {"text": "Quadrant II"}],
+        "answer": 3,
+        "hints": [
+          "Look at the x-coordinate first. Is it positive or negative? Do you go left or right from the origin?",
+          "Now the y-coordinate. Do you go up or down? Which quadrant is left of the y-axis and above the x-axis?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each point into its quadrant.",
+        "bins": [{"text": "Quadrant I"}, {"text": "Quadrant II"}, {"text": "Quadrant III"}, {"text": "Quadrant IV"}],
+        "items": [
+          {"text": "(2, 5)", "bin": 0},
+          {"text": "(−3, 1)", "bin": 1},
+          {"text": "(−6, −2)", "bin": 2},
+          {"text": "(4, −7)", "bin": 3},
+          {"text": "(−1.5, 4)", "bin": 1},
+          {"text": "(1/2, −3/4)", "bin": 3}
+        ],
+        "hints": [
+          "For each point, say the two signs out loud, like 'minus, plus'.",
+          "Both positive is quadrant I. Then go counterclockwise: II is minus, plus; III is minus, minus; IV is plus, minus."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which point is in quadrant III?",
+        "options": [{"text": "(2, −8)"}, {"text": "(−2, −8)"}, {"text": "(−2, 8)"}],
+        "answer": 1,
+        "hints": [
+          "Quadrant III is down and to the left of the origin. What signs do left and down have?",
+          "Find the point where both numbers are negative."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Where is the point (0, −5)?",
+        "options": [{"text": "On the y-axis"}, {"text": "On the x-axis"}, {"text": "In quadrant IV"}],
+        "answer": 0,
+        "hints": [
+          "The x-coordinate is 0. How far left or right of the origin do you move?",
+          "If you don't move left or right at all, and then go down, which axis are you standing on?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A point has a positive x-coordinate and a negative y-coordinate. Which quadrant is it in?",
+        "options": [{"text": "Quadrant I"}, {"text": "Quadrant II"}, {"text": "Quadrant IV"}, {"text": "Quadrant III"}],
+        "answer": 2,
+        "hints": [
+          "Positive x: do you go left or right? Negative y: do you go up or down?",
+          "Right and down is the bottom right part of the plane. Count the quadrants counterclockwise from the top right."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which point is not in any quadrant?",
+        "options": [{"text": "(3, 0)"}, {"text": "(3, −1)"}, {"text": "(−3, 1)"}],
+        "answer": 0,
+        "hints": [
+          "A point on an axis is not inside any quadrant. Which point has a 0 in it?",
+          "A y-coordinate of 0 means you don't go up or down at all. Where do you land?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You read the signs of a point to find its quadrant, and you spotted points that sit on an axis.",
+        "offscreen": "Lay masking tape axes on the floor. Call out points like (−2, 3) and have your child walk to them, saying the quadrant when they arrive."
+      }
+    ]
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "id": "g4-m05-l01",
+  "order": 1,
+  "title": "Multiply by tens, hundreds and thousands",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NBT.B.5", "MP7"],
+  "objective": "Your child multiplies a one-digit number by a multiple of 10, 100 or 1,000 (6 × 400, 3 × 7,000) and multiplies tens by tens (40 × 60) by thinking in units: 6 × 4 hundreds is 24 hundreds. They explain with equations such as 6 × 400 = 6 × 4 × 100, and they know why 5 × 60 = 300 has an extra zero. These facts are the building blocks of every bigger product in the unit.",
+  "objectiveChild": "I can multiply by tens, hundreds and thousands and explain where every zero comes from.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A pack of paper with the sheet count on the wrapper",
+    "30 paper slips marked 10 on one side and 100 on the other",
+    "5 paper slips marked 1,000",
+    "6 cups or small bowls",
+    "Grid paper",
+    "Sticky notes",
+    "Two sets of digit cards from 1 to 9",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "product", "meaning": "The answer when you multiply."},
+    {"word": "factor", "meaning": "One of the numbers you multiply. In 6 × 400, the factors are 6 and 400."},
+    {"word": "unit", "meaning": "What you are counting: ones, tens, hundreds or thousands. 24 hundreds has the unit hundreds."}
+  ],
+  "prerequisites": ["g4-m03-l02", "g3-m03-l05"],
+  "checks": [
+    {
+      "id": "g4-m05-l01-c1",
+      "prompt": "Say: 'What is 7 × 300? What is 7 × 3,000? Tell me how you know.'",
+      "lookFor": "2,100, because 7 × 3 hundreds is 21 hundreds. 21,000, because 7 × 3 thousands is 21 thousands.",
+      "ifNotYet": "Build 7 groups of 3 hundreds disks, trade 10 hundreds for a thousand twice, and read what is left. Do one product a day this way for a week, then ask again.",
+      "standards": ["4.NBT.B.5"],
+      "milestone": "All checks right on one day, each explained in units."
+    },
+    {
+      "id": "g4-m05-l01-c2",
+      "prompt": "Say: 'What is 6 × 50? Why does the product have more zeros than 50?'",
+      "lookFor": "300. 6 × 5 tens is 30 tens, and 30 tens is 300. One zero comes from the tens and one comes from the 30.",
+      "ifNotYet": "Write the basic fact first (6 × 5 = 30), then say it in units (30 tens) before writing the product. Practice with 4 × 50, 8 × 500 and 5 × 2,000 for a week.",
+      "standards": ["4.NBT.B.5"],
+      "milestone": "All checks right on one day, each explained in units."
+    },
+    {
+      "id": "g4-m05-l01-c3",
+      "prompt": "Say: 'What is 30 × 80? Show me with an equation.'",
+      "lookFor": "2,400. 30 × 80 = 3 × 10 × 8 × 10 = 24 × 100. Tens times tens makes hundreds.",
+      "ifNotYet": "Draw a 3 by 8 rectangle of hundred squares (each square is 10 by 10) and count the hundreds. Do one tens-times-tens product a day for a week.",
+      "standards": ["4.NBT.B.5", "MP7"],
+      "milestone": "All checks right on one day, each explained in units."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m05-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Multiply by tens, hundreds and thousands",
+        "instructions_parent": "Ask your child to say each one in units first, like \"3 times 4 tens is 12 tens\", then write the product.",
+        "items": [
+          {"type": "equation", "expression": "3 × 40 = ___"},
+          {"type": "equation", "text": "Hiroshi practices piano for 60 minutes every day. How many minutes is that in 7 days?", "expression": "7 × 60 = ___"},
+          {"type": "equation", "expression": "4 × 300 = ___"},
+          {"type": "equation", "text": "A roll of raffle tickets has 200 tickets. The school fair uses 9 rolls.", "expression": "9 × 200 = ___"},
+          {"type": "equation", "expression": "6 × 50 = ___"},
+          {"type": "equation", "text": "A big box holds 5,000 staples. The office orders 8 boxes.", "expression": "8 × 5,000 = ___"},
+          {"type": "equation", "expression": "30 × 70 = ___"},
+          {"type": "equation", "text": "A stadium parking lot has 50 rows with 40 spaces in each row.", "expression": "50 × 40 = ___"},
+          {"type": "problem", "text": "An art teacher buys 7 tubs of crayons with 200 crayons in each tub. How many crayons is that?", "answer": "box"},
+          {"type": "problem", "text": "Amara says 4 × 500 = 200. Is Amara right? Fix it and say what Amara missed.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "6 times 4 tens is 24 tens. 6 times 4 hundreds is 24 hundreds. Say the unit, then write the number.",
+        "show": [{"text": "6 × 4 = 24"}, {"text": "6 × 40 = 240"}, {"text": "6 × 400 = 2,400"}]
+      },
+      {
+        "type": "equation",
+        "say": "What is 7 times 30?",
+        "a": 7,
+        "b": 30,
+        "op": "×",
+        "options": [21, 210, 2100],
+        "answer": 210,
+        "hints": [
+          "30 is 3 tens. What is 7 times 3?",
+          "So 7 times 3 tens is 21 tens. How much is 21 tens worth?"
+        ],
+        "praise": "21 tens. You said the unit."
+      },
+      {
+        "type": "equation",
+        "say": "What is 4 times 600?",
+        "a": 4,
+        "b": 600,
+        "op": "×",
+        "options": [240, 2400, 24000],
+        "answer": 2400,
+        "hints": [
+          "600 is 6 hundreds. What is 4 times 6?",
+          "4 times 6 hundreds is 24 hundreds. How do you write 24 hundreds?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 5 times 800?",
+        "a": 5,
+        "b": 800,
+        "op": "×",
+        "options": [400, 4000, 40000],
+        "answer": 4000,
+        "hints": [
+          "800 is 8 hundreds. What is 5 times 8?",
+          "5 times 8 hundreds is 40 hundreds. 40 has a zero of its own. Did you keep it?"
+        ],
+        "praise": "You kept the zero from 40. That one is easy to lose."
+      },
+      {
+        "type": "choose",
+        "say": "Which equation shows 3 × 7,000?",
+        "options": [
+          {"text": "3 × 7 × 1,000"},
+          {"text": "3 × 7 × 100"},
+          {"text": "3 + 7 + 1,000"}
+        ],
+        "answer": 0,
+        "hints": [
+          "7,000 is 7 of which unit?",
+          "7,000 is 7 thousands. Which equation multiplies by a thousand and does not add?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 40 times 60?",
+        "a": 40,
+        "b": 60,
+        "op": "×",
+        "options": [240, 2400, 24000],
+        "answer": 2400,
+        "hints": [
+          "40 is 4 tens and 60 is 6 tens. What is 4 times 6?",
+          "Tens times tens makes hundreds. How do you write 24 hundreds?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 6 times 5000?",
+        "a": 6,
+        "b": 5000,
+        "op": "×",
+        "options": [3000, 30000, 300000],
+        "answer": 30000,
+        "hints": [
+          "5000 is 5 thousands. What is 6 times 5?",
+          "6 times 5 thousands is 30 thousands. Write 30, then the zeros for thousands."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ava says 5 × 40 = 20, because 5 × 4 = 20. What did Ava miss?",
+        "options": [
+          {"text": "40 is 4 tens, so it is 20 tens, which is 200"},
+          {"text": "Nothing, Ava is right"},
+          {"text": "It is 20 thousands, which is 20,000"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Is 40 the same as 4?",
+          "5 groups of 40 must be more than 40. Is 20 more than 40?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You multiplied tens, hundreds and thousands and kept every zero.",
+        "offscreen": "Ask your grown-up for a price like 300 cents and work out what 4 of them cost, saying the unit first."
+      }
+    ]
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "id": "k3-f07-l05",
+  "order": 5,
+  "title": "Read the book: Meg the Red Hen",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 22,
+  "standards": ["RF.K.4"],
+  "objective": "Your child reads the decodable book Meg the Red Hen themselves, pointing under each word, sounding out short-vowel words and reading their sight words by heart. They read it a second time more smoothly, answers questions about it, and retells the story in order (Bud cannot find Meg the hen, looks in the tub, the van, the box and the pit, and finds Meg in the hut, sitting in a tan hat).",
+  "objectiveChild": "I can read the book Meg the Red Hen and tell what happened.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Decodable mini-book: Meg the Red Hen (print, fold and staple)",
+    "Sight word cards: said, come, here, for, me, see, to",
+    "Letter tiles",
+    "Two cards with Meg and me written on them",
+    "A small toy to be Meg",
+    "A hat to hide the toy in",
+    "Paper and a pencil",
+    "Crayons for illustrating the book",
+    "5 paper cups",
+    "Sticky notes",
+    "A pile of buttons",
+    "A small box and a toy car for the puppet retell"
+  ],
+  "manipulatives": ["k3-pr-decodable-books", "k3-pr-sight-word-cards", "k3-pr-story-map"],
+  "vocabulary": [
+    {"word": "title", "meaning": "The name of a book."},
+    {"word": "pen", "meaning": "A small fenced yard where a hen like Meg can sit."},
+    {"word": "retell", "meaning": "Tell the story again in your own words, in order."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f07-l05-c1",
+      "prompt": "Point to 'Bud can not see Meg.' in the book. 'Read this.'",
+      "lookFor": "Bud can not see Meg.",
+      "ifNotYet": "Reread the book once a day for three more days (echo reading first if needed), and review any words your child missed on cards. Fluency comes from rereading.",
+      "standards": ["RF.K.4"],
+      "milestone": "4 of 4 correct, or 3 of 4 with the reading item correct."
+    },
+    {
+      "id": "k3-f07-l05-c2",
+      "prompt": "'Where did Bud look for Meg?'",
+      "lookFor": "In the tub, the van, the box and the pit (any two)",
+      "ifNotYet": "Reread the book once a day for three more days (echo reading first if needed), and review any words your child missed on cards. Fluency comes from rereading.",
+      "standards": ["RF.K.4"],
+      "milestone": "4 of 4 correct, or 3 of 4 with the reading item correct."
+    },
+    {
+      "id": "k3-f07-l05-c3",
+      "prompt": "'Where was Meg, and what was Meg sitting in?'",
+      "lookFor": "In the hut; a tan hat",
+      "ifNotYet": "Reread the book once a day for three more days (echo reading first if needed), and review any words your child missed on cards. Fluency comes from rereading.",
+      "standards": ["RF.K.4"],
+      "milestone": "4 of 4 correct, or 3 of 4 with the reading item correct."
+    },
+    {
+      "id": "k3-f07-l05-c4",
+      "prompt": "Show the word Meg. 'Read it. Why does it start with a big letter?'",
+      "lookFor": "Meg; it is a name",
+      "ifNotYet": "Reread the book once a day for three more days (echo reading first if needed), and review any words your child missed on cards. Fluency comes from rereading.",
+      "standards": ["RF.K.4"],
+      "milestone": "4 of 4 correct, or 3 of 4 with the reading item correct."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f07-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Meg the Red Hen: After Reading",
+        "instructions_parent": "Your child reads the sentences themselves. Read the drawing prompts to them. For the matching, they read each word from the book and draw a line to the picture. For the last box, they draw their favorite part and tell you about it; they can write a word or two if they want.",
+        "items": [
+          {
+            "type": "read-sentence",
+            "sentence": "Is Meg in the big tub?",
+            "prompt": "Read it. Draw it."
+          },
+          {
+            "type": "read-sentence",
+            "sentence": "Mom got a bun for me!",
+            "prompt": "Read it. Draw it."
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Read the word. Draw a line to the picture.",
+            "left": ["van", "box", "hut", "hen"],
+            "right": ["pic:hut", "pic:hen", "pic:van", "pic:box"]
+          },
+          {"type": "draw-box", "prompt": "Where was Meg? Draw it.", "lines": 1},
+          {"type": "draw-box", "prompt": "Draw your favorite part of the story.", "lines": 1}
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-decodable-books", "k3-pr-sight-word-cards", "k3-pr-story-map"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Warm up with your snap words. Listen. Tap the word I say. Tap the word: me.",
+        "word": "me",
+        "options": [{"text": "me"}, {"text": "my"}, {"text": "we"}, {"text": "see"}],
+        "answer": 0,
+        "hints": [
+          "Look at the first letter of each word. me starts with m. Which words start with m?",
+          "Now look at the last letter. me ends with e. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: here.",
+        "word": "here",
+        "options": [{"text": "here"}, {"text": "have"}, {"text": "the"}, {"text": "said"}],
+        "answer": 0,
+        "hints": [
+          "Look at the first letter of each word. here starts with h. Which words start with h?",
+          "Now check every letter, one at a time: h, e, r, e. Which word has all of them?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word from the book. Tap its picture.",
+        "word": "tub",
+        "options": [{"picture": "tub"}, {"picture": "cup"}, {"picture": "bus"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word from the book. Tap its picture.",
+        "word": "van",
+        "options": [{"picture": "fan"}, {"picture": "van"}, {"picture": "man"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word from the book. Tap its picture.",
+        "word": "box",
+        "options": [{"picture": "fox"}, {"picture": "box"}, {"picture": "pot"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word from the book. Tap its picture.",
+        "word": "hut",
+        "options": [{"picture": "hat"}, {"picture": "nut"}, {"picture": "hut"}],
+        "answer": 2,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word from the book. Tap its picture.",
+        "word": "pen",
+        "options": [{"picture": "pin"}, {"picture": "pen"}, {"picture": "hen"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "story",
+        "say": "Read your book, Meg the Red Hen. Point to each word. Meg the Red Hen",
+        "pages": [
+          {
+            "say": "Meg is a red hen. Meg can sit in a pen.",
+            "text": "Meg is a red hen. Meg can sit in a pen.",
+            "picture": "hen"
+          },
+          {"say": "Bud said, \"Come here, Meg!\"", "text": "Bud said, \"Come here, Meg!\""},
+          {
+            "say": "Bud can not see Meg. Meg is not here!",
+            "text": "Bud can not see Meg. Meg is not here!"
+          },
+          {
+            "say": "Is Meg in the big tub? Meg is not in the tub.",
+            "text": "Is Meg in the big tub? Meg is not in the tub.",
+            "picture": "tub"
+          },
+          {
+            "say": "Is Meg in the red van? Meg is not in the van.",
+            "text": "Is Meg in the red van? Meg is not in the van.",
+            "picture": "van"
+          },
+          {
+            "say": "Is Meg in the box? It is Pat!",
+            "text": "Is Meg in the box? It is Pat!",
+            "picture": "box"
+          },
+          {
+            "say": "Is Meg in the pit? It is Big Pig!",
+            "text": "Is Meg in the pit? It is Big Pig!",
+            "picture": "pig"
+          },
+          {
+            "say": "Meg is in the hut! Meg sat in the tan hat.",
+            "text": "Meg is in the hut! Meg sat in the tan hat.",
+            "picture": "hut"
+          },
+          {
+            "say": "\"Come, Meg!\" said Bud. \"Mom got a bun for me!\" Bud and Meg ran to Mom.",
+            "text": "\"Come, Meg!\" said Bud. \"Mom got a bun for me!\" Bud and Meg ran to Mom."
+          }
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Read the cards. Put them in story order.",
+        "items": [
+          {"text": "Bud can not see Meg."},
+          {"picture": "tub", "text": "Is Meg in the tub?"},
+          {"picture": "hut", "text": "Meg is in the hut!"},
+          {"picture": "kid", "text": "Bud and Meg ran to Mom."}
+        ],
+        "hints": [
+          "What happened at the very start?",
+          "What happened at the very end? Put that last, then fill in the middle."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to the question about the story. Tap the answer. Where was Meg?",
+        "options": [{"picture": "tub"}, {"picture": "hut"}, {"picture": "van"}],
+        "answer": 1,
+        "hints": [
+          "Think back to the book. What happened in that part?",
+          "Find that page and read it again. What does it say?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What was in the box?",
+        "options": [{"picture": "cat"}, {"picture": "hen"}, {"picture": "dog"}],
+        "answer": 0,
+        "hints": [
+          "Think back to the book. What happened in that part?",
+          "Find that page and read it again. What does it say?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Who could Bud not see?",
+        "options": [{"picture": "cat"}, {"picture": "hen"}, {"picture": "dog"}],
+        "answer": 1,
+        "hints": [
+          "Think back to the book. What happened in that part?",
+          "Find that page and read it again. What does it say?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Where Is Meg? Hide and Seek: Lay out word cards at different spots (tape 'box' on a real box, 'bed' on your child's bed). Hide the toy at one spot. They read the cards and check each spot, saying the book's line: 'Is Meg in the box? Meg is not in the box!' until they find Meg."
+      }
+    ]
+  }
+}

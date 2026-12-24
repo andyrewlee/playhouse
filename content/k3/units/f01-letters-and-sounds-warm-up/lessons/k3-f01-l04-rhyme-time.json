@@ -1,0 +1,292 @@
+{
+  "id": "k3-f01-l04",
+  "order": 4,
+  "title": "Rhyme time",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 2,
+  "standards": ["RF.K.2.a", "PK.CS"],
+  "objective": "Your child hears whether two spoken words rhyme (cat and hat do; cat and dog do not) and makes up their own rhyme for a word you give them. Made-up words count: 'cat, zat' shows they can rhyme.",
+  "objectiveChild": "I can tell when two words rhyme and say a word that rhymes.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Syllable and rhyme cards (rhyming pairs)",
+    "3 consonant cards and the 5 vowel cards",
+    "A stuffed animal or puppet to be the 'Rhyme Bear'",
+    "A bowl with a pear and an apple",
+    "Nursery rhymes you both know (Jack and Jill, Hickory Dickory Dock)",
+    "A pile of pillows or cushions"
+  ],
+  "manipulatives": ["k3-pr-syllable-rhyme-cards", "k3-pr-picture-cards"],
+  "vocabulary": [
+    {"word": "rhyme", "meaning": "Words that sound the same at the end, like cat and hat."},
+    {"word": "ending", "meaning": "The last part of a word. The ending of cat is -at."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f01-l04-c1",
+      "prompt": "'Do hat and mat rhyme?'",
+      "lookFor": "Yes",
+      "ifNotYet": "Needs more time: if your child can hear rhymes but can't make them yet, that is common at this age; keep a 3-minute rhyme game every day and go on to lesson 5. If they can't hear whether two words rhyme, read rhyming books daily with pauses for them to fill in, play thumbs up/down for a week, and check again before F02 lesson 4 (onset and rime).",
+      "standards": ["RF.K.2.a", "PK.CS"],
+      "milestone": "4 of 5 correct, including at least one rhyme your child makes up themselves."
+    },
+    {
+      "id": "k3-f01-l04-c2",
+      "prompt": "'Do sun and cup rhyme?'",
+      "lookFor": "No",
+      "ifNotYet": "Needs more time: if your child can hear rhymes but can't make them yet, that is common at this age; keep a 3-minute rhyme game every day and go on to lesson 5. If they can't hear whether two words rhyme, read rhyming books daily with pauses for them to fill in, play thumbs up/down for a week, and check again before F02 lesson 4 (onset and rime).",
+      "standards": ["RF.K.2.a", "PK.CS"],
+      "milestone": "4 of 5 correct, including at least one rhyme your child makes up themselves."
+    },
+    {
+      "id": "k3-f01-l04-c3",
+      "prompt": "'Do bee and tree rhyme?'",
+      "lookFor": "Yes",
+      "ifNotYet": "Needs more time: if your child can hear rhymes but can't make them yet, that is common at this age; keep a 3-minute rhyme game every day and go on to lesson 5. If they can't hear whether two words rhyme, read rhyming books daily with pauses for them to fill in, play thumbs up/down for a week, and check again before F02 lesson 4 (onset and rime).",
+      "standards": ["RF.K.2.a", "PK.CS"],
+      "milestone": "4 of 5 correct, including at least one rhyme your child makes up themselves."
+    },
+    {
+      "id": "k3-f01-l04-c4",
+      "prompt": "'Tell me a word that rhymes with pig.'",
+      "lookFor": "Any rhyme: big, dig, wig, fig, or a made-up word like zig",
+      "ifNotYet": "Needs more time: if your child can hear rhymes but can't make them yet, that is common at this age; keep a 3-minute rhyme game every day and go on to lesson 5. If they can't hear whether two words rhyme, read rhyming books daily with pauses for them to fill in, play thumbs up/down for a week, and check again before F02 lesson 4 (onset and rime).",
+      "standards": ["RF.K.2.a", "PK.CS"],
+      "milestone": "4 of 5 correct, including at least one rhyme your child makes up themselves."
+    },
+    {
+      "id": "k3-f01-l04-c5",
+      "prompt": "'Tell me a word that rhymes with man.'",
+      "lookFor": "Any rhyme: can, fan, pan, van, ran, or a made-up word",
+      "ifNotYet": "Needs more time: if your child can hear rhymes but can't make them yet, that is common at this age; keep a 3-minute rhyme game every day and go on to lesson 5. If they can't hear whether two words rhyme, read rhyming books daily with pauses for them to fill in, play thumbs up/down for a week, and check again before F02 lesson 4 (onset and rime).",
+      "standards": ["RF.K.2.a", "PK.CS"],
+      "milestone": "4 of 5 correct, including at least one rhyme your child makes up themselves."
+    },
+    {
+      "id": "k3-f01-l04-c6",
+      "prompt": "Bonus, not counted in the mastery rule: 'Humpty Dumpty sat on a...' What word comes next? How do you know?",
+      "lookFor": "wall. It is the word we always hear in that rhyme, and it rhymes with fall.",
+      "ifNotYet": "Needs more time: if your child can hear rhymes but can't make them yet, that is common at this age; keep a 3-minute rhyme game every day and go on to lesson 5. If they can't hear whether two words rhyme, read rhyming books daily with pauses for them to fill in, play thumbs up/down for a week, and check again before F02 lesson 4 (onset and rime).",
+      "standards": ["PK.CS", "RF.K.2.a"],
+      "milestone": "4 of 5 correct, including at least one rhyme your child makes up themselves."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Rhyme Time",
+        "instructions_parent": "Read each direction aloud and name every picture with your child's first. Say the words slowly and stress the endings. They draw lines between pictures that rhyme and circle the pictures that rhyme with the word you say.",
+        "items": [
+          {
+            "type": "match-lines",
+            "prompt": "Draw a line between pictures that rhyme.",
+            "left": ["pic:cat", "pic:bee", "pic:goat", "pic:cake"],
+            "right": ["pic:snake", "pic:hat", "pic:boat", "pic:tree"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the pictures that rhyme with dog.",
+            "pictures": ["frog", "sun", "log", "fish"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the pictures that rhyme with sock.",
+            "pictures": ["clock", "rock", "bus", "lock", "egg"]
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Draw a line between pictures that rhyme.",
+            "left": ["pic:fox", "pic:hen", "pic:bell", "pic:bug"],
+            "right": ["pic:mug", "pic:shell", "pic:box", "pic:pen"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw two things that rhyme. Tell a grown-up the two rhyming words.",
+            "lines": 0
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-syllable-rhyme-cards", "k3-pr-picture-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Listen to the sound. Tap the picture that starts with it. /a/ Which picture starts with /a/?",
+        "options": [{"picture": "apple"}, {"picture": "egg"}, {"picture": "octopus"}],
+        "answer": 0,
+        "phoneme": "a",
+        "hints": [
+          "Say each picture name slowly. What sound do you hear first?",
+          "Say the sound again, then say each picture name. Which one starts the same way?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/e/ Which picture starts with /e/?",
+        "options": [{"picture": "umbrella"}, {"picture": "elephant"}, {"picture": "ant"}],
+        "answer": 1,
+        "phoneme": "e",
+        "hints": [
+          "Say each picture name slowly. What sound do you hear first?",
+          "Say the sound again, then say each picture name. Which one starts the same way?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to the word. Tap the picture that rhymes with it. cat Which one rhymes with cat?",
+        "options": [{"picture": "hat"}, {"picture": "dog"}, {"picture": "sun"}],
+        "answer": 0,
+        "hints": [
+          "Say cat. Now say each picture name. Which one sounds like cat at the end?",
+          "Listen to the end of cat: -at. Which picture ends with -at too?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "log Which one rhymes with log?",
+        "options": [{"picture": "fish"}, {"picture": "frog"}, {"picture": "bee"}],
+        "answer": 1,
+        "hints": [
+          "Say log. Now say each picture name. Which one sounds like log at the end?",
+          "Listen to the end of log: -og. Which picture ends with -og too?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "boat Which one rhymes with boat?",
+        "options": [{"picture": "goat"}, {"picture": "cake"}, {"picture": "ball"}],
+        "answer": 0,
+        "hints": [
+          "Say boat. Now say each picture name. Which one sounds like boat at the end?",
+          "Listen to the end of boat: -oat. Which picture ends with -oat too?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "bee Which one rhymes with bee?",
+        "options": [{"picture": "cup"}, {"picture": "fox"}, {"picture": "tree"}],
+        "answer": 2,
+        "hints": [
+          "Say bee. Now say each picture name. Which one sounds like bee at the end?",
+          "Listen to the end of bee: -ee. Which picture ends with -ee too?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "cake Which one rhymes with cake?",
+        "options": [{"picture": "snake"}, {"picture": "sock"}, {"picture": "moon"}],
+        "answer": 0,
+        "hints": [
+          "Say cake. Now say each picture name. Which one sounds like cake at the end?",
+          "Listen to the end of cake: -ake. Which picture ends with -ake too?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "bell Which one rhymes with bell?",
+        "options": [{"picture": "box"}, {"picture": "shell"}, {"picture": "hen"}],
+        "answer": 1,
+        "hints": [
+          "Say bell. Now say each picture name. Which one sounds like bell at the end?",
+          "Listen to the end of bell: -ell. Which picture ends with -ell too?"
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Say a word that rhymes. Silly words count! Say a word that rhymes with pig."
+      },
+      {"type": "say-aloud", "say": "Say a word that rhymes with sun."},
+      {"type": "say-aloud", "say": "Say a word that rhymes with bed."},
+      {"type": "say-aloud", "say": "Say two words that rhyme with cat."},
+      {
+        "type": "next-word",
+        "say": "A talking computer guesses the next word from words it has heard. Let's guess too, then check. Jack and Jill went up the... what comes next?",
+        "words": "Jack and Jill went up the",
+        "options": [{"picture": "hill"}, {"picture": "bell"}, {"picture": "cat"}],
+        "answer": 0,
+        "hints": [
+          "Say it with me: Jack and Jill went up the... Which word rhymes with Jill?",
+          "Listen to the end of Jill: -ill. Which picture ends with -ill?"
+        ]
+      },
+      {
+        "type": "next-word",
+        "say": "I see a frog sitting on a... what comes next?",
+        "words": "I see a frog sitting on a",
+        "options": [{"picture": "bed"}, {"picture": "log"}, {"picture": "cup"}],
+        "answer": 1,
+        "hints": [
+          "Which word rhymes with frog?",
+          "Listen to the end of frog: -og. Which picture ends with -og?"
+        ]
+      },
+      {
+        "type": "next-word",
+        "say": "Twinkle, twinkle, little... what comes next?",
+        "words": "Twinkle, twinkle, little",
+        "options": [{"picture": "car"}, {"picture": "cake"}, {"picture": "star"}],
+        "answer": 2,
+        "hints": [
+          "Sing it with me. What shines in the sky at night?",
+          "Car rhymes too, but does a car shine in the sky? Which one is in the song?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Put each picture with the word it rhymes with.",
+        "bins": [{"text": "rhymes with cat"}, {"text": "rhymes with dog"}],
+        "items": [
+          {"picture": "hat", "bin": 0},
+          {"picture": "frog", "bin": 1},
+          {"picture": "bat", "bin": 0},
+          {"picture": "log", "bin": 1},
+          {"picture": "rat", "bin": 0}
+        ],
+        "hints": [
+          "Say the picture name. Now say cat and dog. Which one sounds the same at the end?",
+          "Listen to the endings: -at and -og. Which ending does the picture have?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Put each picture with the word it rhymes with.",
+        "bins": [{"text": "rhymes with sock"}, {"text": "rhymes with hen"}],
+        "items": [
+          {"picture": "rock", "bin": 0},
+          {"picture": "pen", "bin": 1},
+          {"picture": "clock", "bin": 0},
+          {"picture": "ten", "bin": 1},
+          {"picture": "lock", "bin": 0}
+        ],
+        "hints": [
+          "Say the picture name. Now say sock and hen. Which one sounds the same at the end?",
+          "Listen to the endings: -ock and -en. Which ending does the picture have?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Put each picture with the word it rhymes with.",
+        "bins": [{"text": "rhymes with box"}, {"text": "rhymes with cake"}],
+        "items": [
+          {"picture": "fox", "bin": 0},
+          {"picture": "snake", "bin": 1},
+          {"picture": "lake", "bin": 1}
+        ],
+        "hints": [
+          "Say the picture name. Now say box and cake. Which one sounds the same at the end?",
+          "Listen to the endings: -ox and -ake. Which ending does the picture have?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Rhyme Memory: Lay the cards face down. Take turns flipping two and saying both names. If they rhyme, keep them. Say the ending each time: 'goat, boat, both -oat.'"
+      }
+    ]
+  }
+}

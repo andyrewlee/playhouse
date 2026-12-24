@@ -1,0 +1,169 @@
+{
+  "id": "g7-m04-l01",
+  "order": 1,
+  "title": "Multiplying a positive and a negative number",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.NS.A.2.a", "MP7"],
+  "objective": "Your child learns that a positive number times a negative number is negative, first as equal groups of a loss (4 × (−3) is four drops of 3, which is −12), then as a pattern that keeps going past 0. They use the commutative property to see that (−3) × 4 is −12 too, learn that multiplying by −1 gives the opposite of a number, and explain products with stories about temperatures, money and depths, including decimals and fractions.",
+  "objectiveChild": "I can multiply a positive number by a negative number, explain why the answer is negative, and tell a story that matches the product.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A paper number line from −20 to 20",
+    "A ruler",
+    "A marker",
+    "20 scraps of paper or sticky notes for IOU slips",
+    "A coin or button",
+    "Index cards",
+    "Three dice",
+    "Tape",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "product", "meaning": "The answer to a multiplication. The product of 4 and −3 is −12."},
+    {"word": "factor", "meaning": "A number being multiplied. In 4 × (−3) = −12, the factors are 4 and −3."},
+    {"word": "equal groups", "meaning": "Groups that are all the same size. 4 × (−3) can mean 4 equal groups of −3, such as 4 drops of 3 degrees."},
+    {"word": "commutative property", "meaning": "You can switch the order of the factors and the product stays the same: 4 × (−3) = (−3) × 4."},
+    {"word": "signed number", "meaning": "A number with a sign that shows its direction: positive numbers are above 0 and negative numbers are below 0."}
+  ],
+  "prerequisites": ["g6-m06-l02", "g6-m04-l04"],
+  "checks": [
+    {
+      "id": "g7-m04-l01-c1",
+      "prompt": "Write 6 × (−3). Say: 'What is the product? Show me on the number line why.'",
+      "lookFor": "−18. Your child starts at 0 and makes 6 jumps of 3 to the left, or says 'six drops of 3 is a drop of 18'.",
+      "ifNotYet": "Use tokens as 'owing 1 dollar' each: make 6 piles of 3 owed dollars and count them. Then do the same jumps on the number line. Do two products a day for a week, then ask again.",
+      "standards": ["7.NS.A.2.a"],
+      "milestone": "All checks right on one day, with at least one answer explained with groups, jumps or a pattern."
+    },
+    {
+      "id": "g7-m04-l01-c2",
+      "prompt": "Say: 'You know 5 × (−4) is −20. What is (−4) × 5? Convince me, and then tell me what (−1) × 9 is.'",
+      "lookFor": "(−4) × 5 = −20, because switching the order of the factors doesn't change the product. (−1) × 9 = −9, the opposite of 9.",
+      "ifNotYet": "Write the pattern 3 × 5 = 15, 2 × 5 = 10, 1 × 5 = 5, 0 × 5 = 0 and ask 'What is happening to the products? What comes next?' Keep going to (−1) × 5 and (−4) × 5. Do one pattern a day for a week.",
+      "standards": ["7.NS.A.2.a", "MP7"],
+      "milestone": "All checks right on one day, with at least one answer explained with groups, jumps or a pattern."
+    },
+    {
+      "id": "g7-m04-l01-c3",
+      "prompt": "Say: 'A freezer's temperature falls 2.5 °C every hour for 4 hours. Write a multiplication for the change and find it. What does the sign tell you?'",
+      "lookFor": "4 × (−2.5) = −10. The temperature changed by −10 °C; the negative sign means it went down.",
+      "ifNotYet": "Draw a vertical thermometer and make 4 jumps of 2.5 down from 0, saying 'one hour, two hours...'. Then write the multiplication. Tell one story a day for a week, then ask again.",
+      "standards": ["7.NS.A.2.a"],
+      "milestone": "All checks right on one day, with at least one answer explained with groups, jumps or a pattern."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m04-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Multiplying a positive and a negative number",
+        "instructions_parent": "Your child may use the number line or the IOU slips. On the number line, they can draw each multiplication as equal jumps from 0.",
+        "items": [
+          {"type": "info", "visual": {"kind": "number-line", "from": -25, "to": 25, "label_every": 5}},
+          {"type": "equation", "expression": "5 × (−2) = ___"},
+          {"type": "equation", "expression": "(−7) × 3 = ___"},
+          {"type": "equation", "expression": "8 × (−0.5) = ___"},
+          {"type": "equation", "expression": "(−1) × 13 = ___"},
+          {"type": "equation", "expression": "1/2 × (−10) = ___"},
+          {"type": "equation", "text": "Amara's bus card loses 2.25 dollars on every ride. What is the change after 6 rides?", "expression": "6 × (−2.25) = ___"},
+          {"type": "equation", "text": "A pond's water level changes by −3/4 inch each day for 8 days. Find the total change.", "expression": "(−3/4) × 8 = ___"},
+          {"type": "problem", "text": "A phone battery drops 4 percentage points each hour. Write a multiplication for the change after 6 hours, and find it.", "answer": "box", "box_width": 2.4},
+          {"type": "equation", "expression": "7 × ___ = −56", "text": "Find the missing factor:"},
+          {"type": "problem", "text": "A diver goes down 2.4 meters each minute for 5 minutes. Write a multiplication for the change in the diver's depth and explain what the sign means.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "4 groups of negative 3 make negative 12. A positive number times a negative number is negative.", "show": [{"text": "4 × (−3)"}, {"text": "= −12"}]},
+      {
+        "type": "number-line",
+        "say": "Start at 0 and jump 3 to the left, four times. The line counts by 3s. Which landing spots are missing?",
+        "from": -12,
+        "to": 0,
+        "step": 3,
+        "missing": [-9, -6],
+        "options": [-9, -8, -6, -4],
+        "hints": [
+          "The first jump from 0 lands on negative 3. Where does the second jump land?",
+          "Count by 3s to the left of 0, saying each landing spot out loud, until you reach negative 12."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 5 × (−6)?",
+        "options": [{"text": "30"}, {"text": "−11"}, {"text": "−30"}],
+        "answer": 2,
+        "hints": [
+          "Think of 5 groups of negative 6. Is the total above 0 or below 0?",
+          "What is 5 × 6? Now give it the sign of 5 drops of 6."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "3 × 2 = 6, 3 × 1 = 3 and 3 × 0 = 0. Keep the pattern going. What is 3 × (−1)?",
+        "options": [{"text": "−3"}, {"text": "3"}, {"text": "0"}, {"text": "−1"}],
+        "answer": 0,
+        "hints": [
+          "Each time the second factor goes down by 1, how much does the product go down?",
+          "The products go 6, 3, 0. Take 3 away from 0 one more time."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is each product negative, positive or zero?",
+        "bins": [{"text": "Negative"}, {"text": "Positive"}, {"text": "Zero"}],
+        "items": [
+          {"text": "7 × (−2)", "bin": 0},
+          {"text": "(−4) × 3", "bin": 0},
+          {"text": "6 × 5", "bin": 1},
+          {"text": "0 × (−9)", "bin": 2},
+          {"text": "(−1) × 8", "bin": 0},
+          {"text": "2.5 × 4", "bin": 1}
+        ],
+        "hints": [
+          "Look for a factor of 0 first. Anything times 0 is 0.",
+          "If exactly one factor is negative, the product is negative. If both are positive, it is positive."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A pond's water level drops 1.5 centimeters each day for 4 days. Which multiplication shows the change in the water level?",
+        "options": [{"text": "4 × 1.5 = 6"}, {"text": "4 × (−1.5) = −6"}, {"text": "4 + (−1.5) = 2.5"}],
+        "answer": 1,
+        "hints": [
+          "Is the water level going up or down? So is each day's change positive or negative?",
+          "There are 4 equal changes of negative 1.5. Is that adding once, or multiplying?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is (−1) × 4.7?",
+        "options": [{"text": "−4.7"}, {"text": "4.7"}, {"text": "−5.7"}],
+        "answer": 0,
+        "hints": [
+          "Switch the order: 4.7 groups of negative 1. Is the product above or below 0?",
+          "Multiplying by negative 1 gives the opposite of a number. What is the opposite of 4.7?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these products in order from least to greatest.",
+        "items": [{"text": "5 × (−4)"}, {"text": "(−5) × 3"}, {"text": "2 × (−4)"}, {"text": "(−1) × 1"}, {"text": "3 × 2"}],
+        "hints": [
+          "Work out each product first. 5 × (−4) is negative 20.",
+          "Negative 5 times 3 is negative 15. For negative products, the one farther from 0 is less."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You multiplied positive and negative numbers and told what the sign means.",
+        "offscreen": "Spot a repeated loss today, such as a phone battery that drops a few percent each hour, and say the multiplication out loud."
+      }
+    ]
+  }
+}

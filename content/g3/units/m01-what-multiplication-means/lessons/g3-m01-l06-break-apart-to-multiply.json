@@ -1,0 +1,155 @@
+{
+  "id": "g3-m01-l06",
+  "order": 6,
+  "title": "Break apart to multiply",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.OA.B.5", "MP7"],
+  "objective": "Your child finds a harder product by breaking one factor into two easier parts and adding the two smaller products: 8 × 7 is 8 × 5 plus 8 × 2, which is 40 + 16 = 56. They show it by drawing a line through an array, and they choose splits that use facts they already know, such as 5s, 2s and 10s. The formal name, the distributive property, is not needed.",
+  "objectiveChild": "I can break a hard times fact into two easier facts and add them.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Grid paper, or paper with a grid of squares drawn on it",
+    "Two colors of crayons or markers",
+    "A ruler or a strip of cardboard for drawing straight lines",
+    "About 50 pieces of O-shaped cereal or dried beans",
+    "A bowl",
+    "A pencil or a dry spaghetti noodle",
+    "A stuffed animal to be Teddy",
+    "33 index cards",
+    "A marker",
+    "A wall calendar or a printed month",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "break apart", "meaning": "Split a number into two smaller numbers, like 7 into 5 and 2."},
+    {"word": "known fact", "meaning": "A times fact you already know quickly, like 8 × 5 = 40."},
+    {"word": "split", "meaning": "Cut an array into two smaller arrays with a line."}
+  ],
+  "prerequisites": ["g3-m01-l05", "g3-m01-l02"],
+  "checks": [
+    {
+      "id": "g3-m01-l06-c1",
+      "prompt": "Give your child grid paper. Say: 'Draw an array for 6 × 7. Split it into two easier facts and use them to find 6 × 7.'",
+      "lookFor": "42, with a split such as 6 × 5 = 30 and 6 × 2 = 12, then 30 + 12 = 42, and a line drawn through the array between the two parts.",
+      "ifNotYet": "Color the first 5 columns of each row in one color and the last 2 in another. 'What is the first color? The second color? Both together?' Do one colored split a day for a week, then ask again.",
+      "standards": ["3.OA.B.5"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g3-m01-l06-c2",
+      "prompt": "Say: '8 × 5 is 40 and 8 × 3 is 24. How can those help you find 8 × 8?'",
+      "lookFor": "'5 and 3 make 8, so add them: 40 + 24 = 64.'",
+      "ifNotYet": "Draw 8 rows of 8 on grid paper and cut a line after 5 columns. Point to each part and its fact. Practice with two given facts a day for a week.",
+      "standards": ["3.OA.B.5"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g3-m01-l06-c3",
+      "prompt": "Say: 'What is 4 × 9? Tell me how you broke it apart.'",
+      "lookFor": "36, with a split such as 4 × 5 + 4 × 4 = 20 + 16, or 4 × 10 take away 4.",
+      "ifNotYet": "Ask 'What do you know about 4 × 5?' Then 'How many 4s are left to make 9 fours?' Practice splitting with a 5 each day for a week.",
+      "standards": ["3.OA.B.5"],
+      "milestone": "3 of 3 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m01-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Break apart to multiply",
+        "instructions_parent": "Your child writes the two smaller facts and the product for each problem. Read the problems aloud if that helps; they draw their array for problem 6 in the box.",
+        "items": [
+          {"type": "equation", "expression": "3 × 7 = 3 × 5 + 3 × 2 = ___"},
+          {"type": "equation", "expression": "6 × 6 = 6 × 5 + 6 × 1 = ___"},
+          {"type": "problem", "text": "Aiyana reads 7 pages a night for 4 nights. Find 4 × 7 by breaking the 7 into 5 and 2.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Find 7 × 7 by breaking it apart your way.", "answer": "lines", "lines": 1},
+          {"type": "equation", "expression": "8 × 9 = ___", "text": "Bilal's soccer team has 8 players, and each player gets 9 orange slices. 8 × 5 = 40 and 8 × 4 = 32. How many orange slices?"},
+          {"type": "problem", "text": "A garden has 5 rows with 8 lettuce plants in each row. Draw the array, split it into two parts and find the total.", "answer": "space", "space": 1.6},
+          {"type": "problem", "text": "Find 9 × 6 two different ways.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Movie tickets cost 9 dollars each, and Aiyana's family buys 6. Find 6 × 9 as 6 × 10 take away one 6.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Teddy says 7 × 8 = 7 × 5 + 3 = 38. Fix Teddy's work.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Pick a fact that is hard for you. Break it apart and find the product.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Break a big array into two smaller ones. 6 × 7 is 6 × 5 and 6 × 2 put together.", "show": [{"text": "6 × 7"}, {"text": "6 × 5 + 6 × 2"}]},
+      {
+        "type": "choose",
+        "say": "Which two facts add up to 7 × 6?",
+        "options": [{"text": "7 × 5 + 7 × 2"}, {"text": "7 × 5 + 7 × 1"}, {"text": "7 × 6 + 7 × 6"}],
+        "answer": 1,
+        "hints": [
+          "7 × 6 means 7 groups of 6. The two parts of the 6 must add up to 6. Check each card.",
+          "Do 5 and 2 make 6? Do 5 and 1 make 6?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "8 × 5 = 40 and 8 × 2 = 16. What is 8 × 7?",
+        "options": [{"text": "26"}, {"text": "40"}, {"text": "56"}],
+        "answer": 2,
+        "hints": [
+          "5 and 2 make 7. So 8 × 7 is the two products put together. What do you add?",
+          "Add 40 and 16. Start with 40 + 10."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 4 × 9? Break the 9 apart.",
+        "a": 4,
+        "b": 9,
+        "op": "×",
+        "options": [13, 32, 36],
+        "answer": 36,
+        "hints": [
+          "Break 9 into 5 and 4. What is 4 × 5? What is 4 × 4?",
+          "Add 20 and 16."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "To find 6 × 8, which split works?",
+        "options": [{"text": "6 × 5 + 6 × 3"}, {"text": "6 × 5 + 6 × 8"}, {"text": "6 + 8"}],
+        "answer": 0,
+        "hints": [
+          "The 8 is broken into two parts. The parts must add up to 8. Which card does that?",
+          "Do 5 and 3 make 8? Do 5 and 8?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 7 × 8? Break the 8 apart.",
+        "a": 7,
+        "b": 8,
+        "op": "×",
+        "options": [15, 54, 56],
+        "answer": 56,
+        "hints": [
+          "Break 8 into 5 and 3. What is 7 × 5? What is 7 × 3?",
+          "Add 35 and 21."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Kim found 9 × 6 by doing 10 × 6, then taking away one 6. What did Kim get?",
+        "options": [{"text": "54"}, {"text": "60"}, {"text": "66"}],
+        "answer": 0,
+        "hints": [
+          "What is 10 × 6? That is one 6 too many.",
+          "Take 6 away from 60."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You broke hard facts into easy ones and put them back together.",
+        "offscreen": "Ask your grown-up for a hard fact, like 6 × 7, and show them how you break it apart."
+      }
+    ]
+  }
+}

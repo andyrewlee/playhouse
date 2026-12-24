@@ -1,0 +1,176 @@
+{
+  "id": "g5-r01-l05",
+  "order": 5,
+  "title": "How scenes and stanzas fit together",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.5.5"],
+  "objective": "Your child explains how a series of scenes in a play and a series of stanzas in a poem fit together to give the whole work its structure. They tell what job each part does, such as setting up a problem, building toward a turning point or bringing a change, and how each part leads into the next.",
+  "objectiveChild": "I can explain how the scenes of a play or the stanzas of a poem fit together, and what job each part does.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The play The Missing Recipe and the poem Seed, printed in large type",
+    "A second copy of the play",
+    "Scissors",
+    "Four paper strips for a shuffled recipe",
+    "A small box of index cards",
+    "A flashlight",
+    "A notebook",
+    "Index cards",
+    "Paper",
+    "Tape",
+    "A timer",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {
+      "word": "structure",
+      "meaning": "How a story, play or poem is built from its parts, and how the parts fit together."
+    },
+    {"word": "scene", "meaning": "A part of a play that happens in one place at one time."},
+    {"word": "stanza", "meaning": "A group of lines in a poem, like a paragraph in a story."},
+    {"word": "turning point", "meaning": "The moment in a story when things change direction."},
+    {"word": "resolution", "meaning": "The part at the end where the problem is worked out."}
+  ],
+  "prerequisites": ["g5-r01-l04"],
+  "checks": [
+    {
+      "id": "g5-r01-l05-c1",
+      "prompt": "Ask: 'What job does each scene of The Missing Recipe do? How does each one lead into the next?'",
+      "lookFor": "Scene 1 sets up the problem: the dumpling recipe is missing and the reunion is tomorrow, so Nora decides to search the attic. Scene 2 is the turning point: the letter shows the recipe was never written down, it is \"in Grandma,\" which leads them to ask her. Scene 3 is the resolution: Grandma teaches them and Nora writes it down.",
+      "ifNotYet": "Write Problem, Turning point and Resolution on three cards. Read one scene at a time and ask 'Which card fits this scene? What at the end of it makes the next scene happen?'",
+      "standards": ["RL.5.5"],
+      "milestone": "Explains how a series of scenes fits together to give a play its structure."
+    },
+    {
+      "id": "g5-r01-l05-c2",
+      "prompt": "Ask: 'How do the three stanzas of Seed fit together? What changes from stanza to stanza?'",
+      "lookFor": "Stanza 1: planting and waiting with hope, but nothing happens. Stanza 2: days of nothing, the speaker nearly gives up. Stanza 3: the sprout appears. They move in time order from hope, to doubt, to reward, and the last stanza answers the first.",
+      "ifNotYet": "Give each stanza a one-word label together (Hope, Doubt, Reward). Ask 'What would the poem lose without stanza 2?'",
+      "standards": ["RL.5.5"],
+      "milestone": "Explains how a series of stanzas fits together to give a poem its structure."
+    },
+    {
+      "id": "g5-r01-l05-c3",
+      "prompt": "Ask: 'What if we skipped Scene 2? What would the play lose?'",
+      "lookFor": "The audience wouldn't learn that the recipe was never written down, or see the moment Nora realizes it is \"in Grandma.\" Scene 3 wouldn't make sense: we wouldn't know why they ask Grandma to teach them with a notebook.",
+      "ifNotYet": "Read Scene 1 and then jump straight to Scene 3. Ask 'Does this make sense? What question do you have?' Then read Scene 2 and see whether it answers the question.",
+      "standards": ["RL.5.5"],
+      "milestone": "Explains why a part is needed in the overall structure."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-r01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How scenes and stanzas fit together",
+        "instructions_parent": "Your child reads the poem alone, then writes the answers with the play beside them. Read any task aloud. The cut-apart scenes from Day 1 help with problems 2 to 6.",
+        "items": [
+          {"type": "passage", "part": "The play: The Missing Recipe"},
+          {"type": "info", "text": "**The poem: Seed**\nI pressed a seed into the dirt\nand wished without a sound;\nI watered it and watched it close,\nbut nothing broke the ground."},
+          {"type": "info", "text": "For days the pot sat brown and bare.\nI almost gave it up.\nI nearly tipped it in the trash,\na plain old empty cup."},
+          {"type": "info", "text": "Then Tuesday, on the windowsill,\na green thread found the light;\nit took its time, the way seeds do,\nand opened, small and bright."},
+          {"type": "problem", "text": "How many scenes does the play have? How do you know where each starts?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What problem is set up in Scene 1?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Chiara is playing Nora in a class performance. Which line does she say at the end of Scene 1 that leads into Scene 2?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What is the turning point in Scene 2?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "How is the problem resolved in Scene 3?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Nora's last line is \"Step twelve: make them with someone.\" How does it connect to the note in Scene 2?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Give each stanza of Seed a one-word label.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which stanza is the turning point of the poem? Quote the line where things change.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Olu wants to cut the stanza about nearly giving up to make Seed shorter. What would the poem lose? Why does that stanza come before the sprout?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read the play The Missing Recipe and the poem Seed together before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Plays are built from scenes and poems from stanzas. Each part has a job, and each one leads into the next.",
+        "show": {"text": "Problem. Turning point. Resolution."}
+      },
+      {
+        "type": "order",
+        "say": "Put the scenes of The Missing Recipe in order.",
+        "items": [
+          {"text": "Nora and Eli search the recipe box and find no dumplings."},
+          {"text": "In the attic, they find Aunt June's letter and Grandma's note."},
+          {"text": "Grandma teaches them in the kitchen while Nora writes."}
+        ],
+        "hints": [
+          "Where does the play start, and where do they go to search?",
+          "When do they finally ask Grandma for help?"
+        ],
+        "praise": "Yes. Each scene leads to the next."
+      },
+      {
+        "type": "sort",
+        "say": "Which scene does each job?",
+        "bins": [{"text": "Scene 1"}, {"text": "Scene 2"}, {"text": "Scene 3"}],
+        "items": [
+          {"text": "Sets up the problem: no recipe, reunion tomorrow", "bin": 0},
+          {"text": "The turning point: the recipe is in Grandma", "bin": 1},
+          {"text": "The resolution: they learn and write it down", "bin": 2}
+        ],
+        "hints": [
+          "Which scene ends with \"Then we search the attic\"?",
+          "In which scene does Nora say \"It's just in Grandma\"?"
+        ],
+        "praise": "Right. Problem, turning point, resolution."
+      },
+      {
+        "type": "choose",
+        "say": "Why does Scene 1 end with Nora grabbing a flashlight and saying they will search the attic?",
+        "options": [
+          {"text": "It leads straight into Scene 2, in the attic."},
+          {"text": "It shows that Nora is afraid of the dark."},
+          {"text": "It tells the audience the play is over."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Where does Scene 2 take place?",
+          "How does the end of one scene connect to the start of the next?"
+        ],
+        "praise": "Yes. The end of one part sets up the next."
+      },
+      {
+        "type": "order",
+        "say": "Put the stanzas of Seed in order by what happens in each.",
+        "items": [
+          {"text": "The speaker plants a seed and waits, but nothing grows."},
+          {"text": "The pot stays bare for days, and the speaker nearly gives up."},
+          {"text": "A green sprout finds the light."}
+        ],
+        "hints": [
+          "What has to happen before anything can grow?",
+          "In which stanza does the speaker almost tip the pot in the trash?"
+        ],
+        "praise": "Yes. The stanzas move from hope, to doubt, to reward."
+      },
+      {
+        "type": "choose",
+        "say": "What would the poem Seed lose without its middle stanza?",
+        "options": [
+          {"text": "The rhyme at the end of the poem"},
+          {"text": "The doubt that makes the sprout feel like a reward"},
+          {"text": "The name of the seed"}
+        ],
+        "answer": 1,
+        "hints": [
+          "What does the speaker feel in the middle stanza?",
+          "If the sprout came right away, would the ending feel as special?"
+        ],
+        "praise": "Right. Every part does a job in the whole."
+      },
+      {
+        "type": "done",
+        "say": "You explained how scenes and stanzas fit together!",
+        "offscreen": "Think of a favorite movie. Tell a grown-up what happens at the beginning, the turning point and the end, and how each part leads to the next."
+      }
+    ]
+  }
+}

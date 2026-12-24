@@ -1,0 +1,168 @@
+{
+  "id": "g4-m05-l02",
+  "order": 2,
+  "title": "Two-digit times one-digit with an area model",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NBT.B.5", "MP4"],
+  "objective": "Your child multiplies a two-digit number by a one-digit number by splitting it into tens and ones (6 × 47 = 6 × 40 + 6 × 7). They show the split with an array of place-value pieces and with an area model, a rectangle cut into two parts, and they write the matching equation. Products with a trade in the ones and products over 500 are included.",
+  "objectiveChild": "I can multiply a two-digit number by a one-digit number with an area model and explain it with an equation.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "About 30 dimes, or paper circles marked 10¢",
+    "About 45 pennies, or paper circles marked 1¢",
+    "Grid paper",
+    "Two colored pencils",
+    "A ruler",
+    "Three dice",
+    "A grocery flyer or an old receipt",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "area model", "meaning": "A rectangle that shows a multiplication. Its sides are the factors and its area is the product."},
+    {"word": "partial product", "meaning": "The product of one part. In 6 × 47, 6 × 40 = 240 is a partial product."},
+    {"word": "distributive property", "meaning": "You can split a factor into parts, multiply each part, and add the answers."}
+  ],
+  "prerequisites": ["g4-m05-l01", "g3-m09-l05"],
+  "checks": [
+    {
+      "id": "g4-m05-l02-c1",
+      "prompt": "Say: 'Draw an area model for 4 × 38. Find the product and write an equation that matches.'",
+      "lookFor": "A rectangle split into 30 and 8, with 4 × 30 = 120 and 4 × 8 = 32 inside. 120 + 32 = 152, written as 4 × 38 = 4 × 30 + 4 × 8 = 152.",
+      "ifNotYet": "Build 4 rows of 3 tens and 8 ones with pieces, then draw around the tens and the ones. Do one product a day like this for a week, then ask again.",
+      "standards": ["4.NBT.B.5", "MP4"],
+      "milestone": "All checks right on one day, each with a model or equation."
+    },
+    {
+      "id": "g4-m05-l02-c2",
+      "prompt": "Say: 'What is 7 × 86? Tell me your parts.'",
+      "lookFor": "602, from 7 × 80 = 560 and 7 × 6 = 42. Your child adds 560 + 42 across the hundred correctly.",
+      "ifNotYet": "Write the two partial products on two lines before adding them. Practice with 6 × 74, 8 × 57 and 9 × 45 for a week.",
+      "standards": ["4.NBT.B.5"],
+      "milestone": "All checks right on one day, each with a model or equation."
+    },
+    {
+      "id": "g4-m05-l02-c3",
+      "prompt": "Say: 'Jo says 5 × 46 = 206, because 5 × 40 = 200 and then you add 6. Is Jo right?'",
+      "lookFor": "No. The 6 must be multiplied by 5 too: 200 + 30 = 230. Your child points to the small part of the area model, which is 5 by 6.",
+      "ifNotYet": "Draw the area model with both side lengths labeled, then have your child name the length and width of each part before multiplying it.",
+      "standards": ["4.NBT.B.5", "MP4"],
+      "milestone": "All checks right on one day, each with a model or equation."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m05-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Two-digit times one-digit with an area model",
+        "instructions_parent": "For 1 to 4, your child labels the area model (tens and ones on top, the one-digit number on the side), fills in each part and adds. For 5 to 10 they can use any method in the work space.",
+        "items": [
+          {"type": "problem", "answer": "none", "text": "3 × 24 = ___", "visual": {"kind": "grid", "rows": 1, "cols": 2, "cell": 0.7}},
+          {"type": "problem", "answer": "none", "text": "Elif reads 31 pages a day for 5 days. 5 × 31 = ___", "visual": {"kind": "grid", "rows": 1, "cols": 2, "cell": 0.7}},
+          {"type": "problem", "answer": "none", "text": "A ferry ride takes 47 minutes. Tomás rides it 4 times this week. 4 × 47 = ___", "visual": {"kind": "grid", "rows": 1, "cols": 2, "cell": 0.7}},
+          {"type": "problem", "answer": "none", "text": "6 × 53 = ___", "visual": {"kind": "grid", "rows": 1, "cols": 2, "cell": 0.7}},
+          {"type": "problem", "answer": "none", "text": "Yusuf saves 38 dollars a month for 7 months. 7 × 38 = ___", "work": 0.6},
+          {"type": "problem", "answer": "none", "text": "9 × 64 = ___", "work": 0.6},
+          {"type": "problem", "answer": "none", "text": "Each of 8 classes collects 95 cans for the food drive. 8 × 95 = ___", "work": 0.6},
+          {"type": "problem", "text": "Write an equation that shows how to split 7 × 86, then find the product.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The soccer club rents 4 buses with 52 seats on each bus. How many seats is that?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Ngozi says 5 × 46 = 206. Is Ngozi right? Fix it and say what Ngozi forgot.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Split 47 into 40 and 7. Find the area of each part, then add the parts.",
+        "show": [{"text": "6 × 47"}, {"text": "6 × 40 = 240"}, {"text": "6 × 7 = 42"}, {"text": "240 + 42 = 282"}]
+      },
+      {
+        "type": "choose",
+        "say": "Which split shows 8 × 65?",
+        "options": [
+          {"text": "8 × 6 + 8 × 5"},
+          {"text": "8 × 60 + 8 × 5"},
+          {"text": "8 × 60 + 5"}
+        ],
+        "answer": 1,
+        "hints": [
+          "65 is 6 tens and 5 ones. How much are 6 tens worth?",
+          "Both parts of 65 get multiplied by 8. Which one does that?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 8 times 65?",
+        "a": 8,
+        "b": 65,
+        "op": "×",
+        "options": [485, 520, 4840],
+        "answer": 520,
+        "hints": [
+          "8 times 60 is 480. What is 8 times 5?",
+          "Now add the two parts, 480 and 40. Do you cross a hundred?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 3 times 58?",
+        "a": 3,
+        "b": 58,
+        "op": "×",
+        "options": [154, 174, 1524],
+        "answer": 174,
+        "hints": [
+          "Split 58 into 50 and 8. What is 3 times 50?",
+          "3 times 8 is 24. Add 150 and 24."
+        ],
+        "praise": "Two parts, then one sum. That's the area model in your head."
+      },
+      {
+        "type": "choose",
+        "say": "The area model for 7 × 89 has parts of 560 and 63. What is the product?",
+        "options": [{"text": "613"}, {"text": "5663"}, {"text": "623"}],
+        "answer": 2,
+        "hints": [
+          "Add the parts: 560 and 60 first.",
+          "Now add the last 3."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 9 times 36?",
+        "a": 9,
+        "b": 36,
+        "op": "×",
+        "options": [274, 324, 2754],
+        "answer": 324,
+        "hints": [
+          "9 times 30 is 270. What is 9 times 6?",
+          "Add 270 and 54. Do you cross a hundred?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Jo says 5 × 46 = 200 + 6 = 206. What went wrong?",
+        "options": [
+          {"text": "Jo forgot to multiply the 6 by 5"},
+          {"text": "Jo added the parts wrong"},
+          {"text": "Nothing, Jo is right"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Check each part. What is 5 times 40?",
+          "The small part of the model is 5 by 6. Is its area 6?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You split numbers into tens and ones and multiplied every part.",
+        "offscreen": "Draw an area model for 6 × 24 on grid paper, then count a few squares to check one part."
+      }
+    ]
+  }
+}

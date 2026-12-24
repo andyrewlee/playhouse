@@ -1,0 +1,152 @@
+{
+  "id": "g3-m01-l02",
+  "order": 2,
+  "title": "Arrays: rows times the number in each row",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.OA.A.1", "MP7"],
+  "objective": "Your child sees an array as equal groups set out in rows: 4 rows of 6 is 4 × 6. They build and draw arrays, write the times equation for an array, and find the product by skip counting by rows. Arrays become the main picture for multiplying all year.",
+  "objectiveChild": "I can write a times equation for an array and find the product.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "2 index cards",
+    "About 50 pieces of O-shaped cereal or dried beans",
+    "A bowl",
+    "Grid paper, or paper with a grid of squares drawn on it",
+    "Crayons",
+    "Paper and a pencil",
+    "Two dice"
+  ],
+  "vocabulary": [
+    {"word": "array", "meaning": "Things set out in equal rows and columns."},
+    {"word": "row", "meaning": "A line of things going across, from left to right."},
+    {"word": "column", "meaning": "A line of things going up and down."}
+  ],
+  "prerequisites": ["g3-m01-l01"],
+  "checks": [
+    {
+      "id": "g3-m01-l02-c1",
+      "prompt": "Build an array of 3 rows of 7 counters. Say: 'Write a times equation for this array. How did you find the total?'",
+      "lookFor": "3 × 7 = 21, found by skip counting by 7s (7, 14, 21) or adding the rows, with '3 rows of 7'.",
+      "ifNotYet": "Cover all but the top row with paper. 'How many in this row?' Slide the paper down one row at a time, skip counting as each row shows. Do two arrays a day for a week.",
+      "standards": ["3.OA.A.1"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g3-m01-l02-c2",
+      "prompt": "Say: 'Draw an array for 4 × 5 on grid paper. What is the product?'",
+      "lookFor": "4 rows with 5 squares in each row, all lined up, and 20.",
+      "ifNotYet": "Have your child color one row of 5 squares, then 'How many rows do we need?' Color one row at a time. Practice with one drawn array a day for a week.",
+      "standards": ["3.OA.A.1"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Arrays: rows times the number in each row",
+        "instructions_parent": "Your child counts or skip counts the dot arrays on the page and draws their own arrays in the boxes. Read the word problems aloud if that helps.",
+        "items": [
+          {"type": "problem", "text": "Draw an array for 2 × 6. What is the product?", "answer": "space", "space": 1.0},
+          {"type": "problem", "text": "Write the equation for an array with 4 rows of 2.", "answer": "lines", "lines": 1, "visual": {"kind": "array", "rows": 4, "cols": 2}},
+          {"type": "problem", "text": "Lucia plants 3 rows of carrots with 8 plants in each row. How many carrot plants?", "answer": "box", "visual": {"kind": "array", "rows": 3, "cols": 8}},
+          {"type": "problem", "text": "Draw an array for 5 × 3.", "answer": "space", "space": 1.1},
+          {"type": "problem", "text": "Tariq's sticker sheet has 4 rows with 7 stickers in each row. How many stickers?", "answer": "box"},
+          {"type": "problem", "text": "An array has 6 rows of 4. Write the equation and find the product.", "answer": "lines", "lines": 1, "visual": {"kind": "array", "rows": 6, "cols": 4}},
+          {"type": "choice", "text": "Which ice cube tray holds more?", "choices": ["5 rows of 5", "4 rows of 6"]},
+          {"type": "problem", "text": "Draw two different arrays with a product of 18.", "answer": "space", "space": 1.3},
+          {"type": "problem", "text": "Lucia's family steams dumplings in a basket with 3 rows of 9. How many dumplings?", "answer": "box"},
+          {"type": "problem", "text": "An array has 7 rows of 6. Find the product.", "answer": "box", "visual": {"kind": "array", "rows": 7, "cols": 6}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "An array has equal rows. 3 rows of 6 is 3 × 6.", "show": [{"text": "3 rows of 6"}, {"text": "3 × 6"}]},
+      {
+        "type": "equation",
+        "say": "How many stars in 4 rows of 5?",
+        "a": 4,
+        "b": 5,
+        "op": "×",
+        "options": [9, 20, 25],
+        "answer": 20,
+        "picture": "star",
+        "hints": [
+          "How many rows are there? How many stars are in each row?",
+          "Count by 5s, one count for each row."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "An array has 2 rows with 7 in each row. Which times fact matches it?",
+        "options": [{"text": "2 + 7"}, {"text": "2 × 7"}, {"text": "7 × 7"}],
+        "answer": 1,
+        "hints": [
+          "Is an array about adding two numbers, or about equal rows?",
+          "The number of rows comes first. Which fact starts with the number of rows and uses the times sign?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A muffin pan has 3 rows with 4 muffins in each row. How many muffins fit?",
+        "a": 3,
+        "b": 4,
+        "op": "×",
+        "options": [7, 12, 16],
+        "answer": 12,
+        "picture": "muffin",
+        "hints": [
+          "How many rows? How many muffins in each row?",
+          "Count by 4s, one count for each row."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A garden has 6 rows with 5 carrots in each row. How many carrots?",
+        "a": 6,
+        "b": 5,
+        "op": "×",
+        "options": [11, 30, 35],
+        "answer": 30,
+        "picture": "carrot",
+        "hints": [
+          "Is this 6 + 5, or 6 rows of 5?",
+          "Count by 5s and hold up a finger for each row until you have 6 fingers up."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which array has more: 3 rows of 6, or 4 rows of 4?",
+        "options": [{"text": "3 rows of 6"}, {"text": "4 rows of 4"}],
+        "answer": 0,
+        "hints": [
+          "Find the product of each array first. Count 3 rows by 6s.",
+          "Now count 4 rows by 4s. Which product is bigger?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 8 × 3? Think 8 rows of 3.",
+        "a": 8,
+        "b": 3,
+        "op": "×",
+        "options": [11, 24, 27],
+        "answer": 24,
+        "hints": [
+          "How many rows? How many in each row?",
+          "Count by 3s, one count for each row, until you have counted 8 rows."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You turned arrays into times facts. Rows times the number in each row.",
+        "offscreen": "Find an array at home, like a muffin pan, a window or a box of crayons, and tell your grown-up its times fact."
+      }
+    ]
+  }
+}

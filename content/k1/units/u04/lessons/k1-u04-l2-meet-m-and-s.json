@@ -1,0 +1,130 @@
+{
+  "id": "k1-u04-l2",
+  "order": 2,
+  "title": "Meet M and S",
+  "strand": "literacy",
+  "domain": "letters",
+  "week": 14,
+  "standards": ["RF.K.1.d"],
+  "skills": ["abc-letter-names-upper", "ph-letter-sound-concept"],
+  "foundations": ["P-LIT 3"],
+  "objective": "Names the uppercase letters M and S and plays with their sounds.",
+  "objectiveChild": "Today we meet two new letter friends, M and S.",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "Uppercase letter cards M and S plus your child's first name letter (to print)",
+    "an empty cereal box",
+    "scissors for you",
+    "a few food boxes or cans with big print",
+    "a real spoon or a moon picture",
+    "red and green paper circles",
+    "4 feeling faces",
+    "printable page (to print)",
+    "crayons"
+  ],
+  "manipulatives": ["letter-cards"],
+  "vocabulary": ["letter", "M", "S", "moon", "sun"],
+  "review": ["k1-u03-l2", "k1-u01-l3"],
+  "prerequisites": ["k1-u03-l2"],
+  "checks": [
+    {
+      "id": "k1-u04-l2-check",
+      "prompt": "On Friday or in a second sitting, lay out M, S and one letter your child hasn't met. Ask, \"Show me M.\" Then point to S: \"What is this letter's name?\"",
+      "lookFor": "Your child points to M and S when asked and says each name when you point, on their own. A sound answer is lovely but is not what you record.",
+      "ifNotYet": "Your child points but can't say the name yet, or mixes them up. Pointing is the first step. Keep playing Munch's Letter Feast with two letters.",
+      "standards": ["RF.K.1.d"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u04-l2.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "M and S Cookies",
+        "skill_ids": ["abc-letter-names-upper"],
+        "instruction_for_parent": "Point to the letter on each cookie and say its name, sound and keyword with your child: M, mmm, moon. S, sss, sun. They color each cookie any color they like.",
+        "layout": "grid",
+        "items": [
+          {"letter": "M", "pictures": ["cookie"], "task": "color the M cookie"},
+          {"letter": "S", "pictures": ["cookie"], "task": "color the S cookie"},
+          {"letter": "S", "pictures": ["cookie"], "task": "color the S cookie"},
+          {"letter": "M", "pictures": ["cookie"], "task": "color the M cookie"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. Today: the letter names M and S, with their sounds just for fun.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "M, {sound:m}, moon. S, {sound:s}, sun.",
+        "hints": [
+          "Watch again. M, {sound:m}, moon.",
+          "S, {sound:s}, sun.",
+          "M and S. Two new letter friends!"
+        ],
+        "praise": "You met M and S!",
+        "parentCard": "Say the sounds with your child. No quiz.",
+        "show": [{"letter": "M"}, {"letter": "S"}]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the letter M.",
+        "hints": [
+          "Hmm, let's look again. Where is M?",
+          "M has two pointy tops.",
+          "This one is M. Tap M."
+        ],
+        "praise": "You found M! It has two pointy tops.",
+        "parentCard": "Say: M, mmm, moon.",
+        "options": [{"letter": "M"}, {"letter": "S"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Tap the letter S.",
+        "hints": [
+          "Hmm, let's look again. Where is S?",
+          "S is the wiggly one.",
+          "This one is S. Tap S."
+        ],
+        "praise": "You found S! It curves and wiggles.",
+        "parentCard": "Say: S, sss, sun. Wiggle like an S.",
+        "options": [{"letter": "M"}, {"letter": "S"}],
+        "answer": 1
+      },
+      {
+        "type": "show",
+        "say": "What is this letter's name?",
+        "hints": [
+          "Look again. What is its name?",
+          "It has two pointy tops.",
+          "This is M. You say M."
+        ],
+        "praise": "You said M! M, {sound:m}, moon.",
+        "parentCard": "Thumbs up when your child says the name M. If they say mmm, smile and say its name.",
+        "show": {"letter": "M"}
+      },
+      {
+        "type": "choose",
+        "say": "Teddy wants M. Tap M.",
+        "hints": [
+          "Which one has two tall points, like mountains?",
+          "Is M this one, or this one?",
+          "This is M. Tap M!"
+        ],
+        "praise": "You found M for Teddy.",
+        "parentCard": "Ask: How do you know it's M?",
+        "options": [{"letter": "S"}, {"letter": "M"}],
+        "answer": 1
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's go feed Munch some letters.",
+        "offscreen": "Munch's Letter Feast"
+      }
+    ]
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "id": "k3-f04-l03",
+  "order": 3,
+  "title": "Sight words: like, is, to, and",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 11,
+  "standards": ["RF.K.3.c"],
+  "objective": "Your child reads the high-frequency words like, is, to and and within about 3 seconds each, mixed with the earlier words I, a, the and see, and reads them inside short sentences such as 'I like the cat.' They learn them by matching their letters to their sounds and marking the one tricky 'heart' part.",
+  "objectiveChild": "I can read like, is, to and and in a snap.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Sight word cards: I, a, the, see, like, is, to, and",
+    "Index cards and a red crayon",
+    "A favorite picture book",
+    "Letter tiles (l, i, k, e, a, n, d)",
+    "Sentence builder strips",
+    "Word cards: cat, pig, Sam, Tim, Pam, It, big, ran, van",
+    "A fly swatter or a spatula",
+    "Paper and a pencil",
+    "5 buttons and 5 coins",
+    "Tape",
+    "A kitchen timer"
+  ],
+  "manipulatives": ["k3-pr-sight-word-cards", "k3-pr-sentence-builder", "k3-pr-word-cards"],
+  "vocabulary": [
+    {"word": "heart word", "meaning": "A word with a tricky part we learn by heart."},
+    {"word": "snap word", "meaning": "A word you know so well you read it in a snap."},
+    {"word": "sentence", "meaning": "A group of words that tells a whole idea."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f04-l03-c1",
+      "prompt": "Show 'is'. 'Read it.'",
+      "lookFor": "is",
+      "ifNotYet": "Keep the missed words in the daily 1-minute flash pile; recheck them in 2 to 3 days. Move on with the next lesson anyway.",
+      "standards": ["RF.K.3.c"],
+      "milestone": "Each word read within about 3 seconds; 4 of 5 items correct on two different days."
+    },
+    {
+      "id": "k3-f04-l03-c2",
+      "prompt": "Show 'to'. 'Read it.'",
+      "lookFor": "to",
+      "ifNotYet": "Keep the missed words in the daily 1-minute flash pile; recheck them in 2 to 3 days. Move on with the next lesson anyway.",
+      "standards": ["RF.K.3.c"],
+      "milestone": "Each word read within about 3 seconds; 4 of 5 items correct on two different days."
+    },
+    {
+      "id": "k3-f04-l03-c3",
+      "prompt": "Show 'like'. 'Read it.'",
+      "lookFor": "like",
+      "ifNotYet": "Keep the missed words in the daily 1-minute flash pile; recheck them in 2 to 3 days. Move on with the next lesson anyway.",
+      "standards": ["RF.K.3.c"],
+      "milestone": "Each word read within about 3 seconds; 4 of 5 items correct on two different days."
+    },
+    {
+      "id": "k3-f04-l03-c4",
+      "prompt": "Show 'and'. 'Read it.'",
+      "lookFor": "and",
+      "ifNotYet": "Keep the missed words in the daily 1-minute flash pile; recheck them in 2 to 3 days. Move on with the next lesson anyway.",
+      "standards": ["RF.K.3.c"],
+      "milestone": "Each word read within about 3 seconds; 4 of 5 items correct on two different days."
+    },
+    {
+      "id": "k3-f04-l03-c5",
+      "prompt": "Show the sentence 'I like the big pig.' 'Read it.'",
+      "lookFor": "I like the big pig.",
+      "ifNotYet": "Keep the missed words in the daily 1-minute flash pile; recheck them in 2 to 3 days. Move on with the next lesson anyway.",
+      "standards": ["RF.K.3.c"],
+      "milestone": "Each word read within about 3 seconds; 4 of 5 items correct on two different days."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f04-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Snap Words: like, is, to, and",
+        "instructions_parent": "Read each direction to your child. They trace and write each snap word, saying it as they write. For the sentences, they read them themselves with their finger under each word, then draw a picture. Only help by pointing to a word and saying 'Snap word or blend?'",
+        "items": [
+          {"type": "trace-write", "glyphs": ["like", "like"], "prompt": "Trace and write like."},
+          {
+            "type": "trace-write",
+            "glyphs": ["is", "is", "to", "to"],
+            "prompt": "Trace and write is and to."
+          },
+          {"type": "trace-write", "glyphs": ["and", "and"], "prompt": "Trace and write and."},
+          {"type": "read-sentence", "sentence": "I like the cat.", "prompt": "Read it. Draw it."},
+          {"type": "read-sentence", "sentence": "Tim and Pam sit.", "prompt": "Read it. Draw it."}
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-sight-word-cards", "k3-pr-sentence-builder", "k3-pr-word-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Listen to the word. Tap it. Tap the word: I.",
+        "word": "I",
+        "options": [{"text": "a"}, {"text": "I"}, {"text": "the"}, {"text": "see"}],
+        "answer": 1,
+        "hints": ["How many letters does the word have?", "Which word is just one letter, I?"]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: a.",
+        "word": "a",
+        "options": [{"text": "I"}, {"text": "a"}, {"text": "at"}, {"text": "the"}],
+        "answer": 1,
+        "hints": ["How many letters does the word have?", "Which word is just one letter, a?"]
+      },
+      {
+        "type": "read-word",
+        "say": "Listen. Tap the word I say. Tap the word: like.",
+        "word": "like",
+        "options": [{"text": "see"}, {"text": "like"}, {"text": "I"}],
+        "answer": 1,
+        "hints": [
+          "Look at the first letter of each word. like starts with l. Which words start with l?",
+          "Now look at the last letter. like ends with e. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: is.",
+        "word": "is",
+        "options": [{"text": "it"}, {"text": "is"}, {"text": "in"}],
+        "answer": 1,
+        "hints": [
+          "Look at the first letter of each word. is starts with i. Which words start with i?",
+          "Now look at the last letter. is ends with s. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: to.",
+        "word": "to",
+        "options": [{"text": "the"}, {"text": "a"}, {"text": "to"}],
+        "answer": 2,
+        "hints": [
+          "Look at the first letter of each word. to starts with t. Which words start with t?",
+          "Now look at the last letter. to ends with o. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Match the words that are the same.",
+        "bins": [{"text": "like"}, {"text": "is"}, {"text": "to"}, {"text": "and"}],
+        "items": [
+          {"text": "like", "bin": 0},
+          {"text": "is", "bin": 1},
+          {"text": "to", "bin": 2},
+          {"text": "and", "bin": 3}
+        ],
+        "hints": [
+          "What is the first letter of the word?",
+          "Which word starts the same way? Do all the other letters match too?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the words in order: I like the pig.",
+        "items": [{"letter": "I"}, {"text": "like"}, {"text": "the"}, {"text": "pig."}],
+        "hints": [
+          "Which word starts with a capital letter? That one goes first.",
+          "Which word has the end mark? That one goes last. Read it to check."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Read the sentence. Tap the picture that matches. I like the cat.",
+        "options": [{"picture": "cat"}, {"picture": "pig"}, {"picture": "dog"}],
+        "answer": 0,
+        "hints": [
+          "Point to each word and read it. Which word names an animal or a thing?",
+          "Read that word again, sound by sound. Which picture shows it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "It is a big pig.",
+        "options": [{"picture": "bag"}, {"picture": "pig"}, {"picture": "pin"}],
+        "answer": 1,
+        "hints": [
+          "Point to each word and read it. Which word names an animal or a thing?",
+          "Read that word again, sound by sound. Which picture shows it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sam ran to the van.",
+        "options": [{"picture": "fan"}, {"picture": "map"}, {"picture": "van"}],
+        "answer": 2,
+        "hints": [
+          "Point to each word and read it. Which word names an animal or a thing?",
+          "Read that word again, sound by sound. Which picture shows it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Quick check: listen. Tap the word I say. Tap the word: and.",
+        "word": "and",
+        "options": [{"text": "an"}, {"text": "and"}, {"text": "at"}],
+        "answer": 1,
+        "hints": [
+          "Look at the first letter of each word. and starts with a. Which words start with a?",
+          "Now look at the last letter. and ends with d. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: the.",
+        "word": "the",
+        "options": [{"text": "the"}, {"text": "to"}, {"text": "see"}],
+        "answer": 0,
+        "hints": [
+          "Look at the first letter of each word. the starts with t. Which words start with t?",
+          "Now look at the last letter. the ends with e. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Snap Word Hide and Seek: Tape the cards around one room at your child's eye level. They hunt for them and read each one aloud when they find it. The last one found they read in a silly voice."
+      }
+    ]
+  }
+}

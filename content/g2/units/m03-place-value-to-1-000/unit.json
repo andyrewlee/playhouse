@@ -1,0 +1,110 @@
+{
+  "id": "g2-m03",
+  "number": 3,
+  "title": "Place value to 1,000",
+  "theme": "Bundle ten tens into a hundred, read every three-digit number as hundreds, tens and ones, count and skip-count to 1,000, read and write numbers three ways, and compare with >, = and <.",
+  "lessons": ["g2-m03-l01", "g2-m03-l02", "g2-m03-l03", "g2-m03-l04", "g2-m03-l05", "g2-m03-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g2-m03-check-01",
+      "prompt": "Write 352. Say: 'What does each digit mean? Show me 352 with the place-value pieces.'",
+      "lookFor": "3 hundreds, 5 tens and 2 ones, shown as 3 hundred squares, 5 tens strips and 2 ones squares.",
+      "ifNotYet": "Revisit g2-m03-l01. Play Build It, Write It from this unit's activities for a week, saying each number as hundreds, tens and ones. Then ask again.",
+      "standards": ["2.NBT.A.1.a"],
+      "lessons": ["g2-m03-l01"]
+    },
+    {
+      "id": "g2-m03-check-02",
+      "prompt": "Say: 'Start at 396 and count to 405.'",
+      "lookFor": "396, 397, 398, 399, 400, 401, 402, 403, 404, 405, with no pause or made-up number after 399.",
+      "ifNotYet": "Revisit g2-m03-l03. Count across a new hundred each day for a week (198 to 203, 497 to 504), pointing to a written number path. Then ask again.",
+      "standards": ["2.NBT.A.2"],
+      "lessons": ["g2-m03-l03"]
+    },
+    {
+      "id": "g2-m03-check-03",
+      "prompt": "Show 6 hundred squares and nothing else. Say: 'What number is this? How many tens and how many ones?'",
+      "lookFor": "600, and 6 hundreds, 0 tens and 0 ones.",
+      "ifNotYet": "Revisit g2-m03-l02. Count hundred squares by hundreds and write each total with two zeros for a week. Then ask again.",
+      "standards": ["2.NBT.A.1.b"],
+      "lessons": ["g2-m03-l02"]
+    },
+    {
+      "id": "g2-m03-check-04",
+      "prompt": "Write 618 ___ 681. Say: 'Which sign goes in the blank? Read it to me and tell me how you know.'",
+      "lookFor": "<, read as '618 is less than 681', because the hundreds are the same and 1 ten is less than 8 tens.",
+      "ifNotYet": "Revisit g2-m03-l06. Play Greatest Number Wins from this unit's activities for a week, building both numbers with pieces before choosing the sign. Then ask again.",
+      "standards": ["2.NBT.A.4"],
+      "lessons": ["g2-m03-l06"]
+    },
+    {
+      "id": "g2-m03-check-05",
+      "prompt": "Say: 'Write the number six hundred eight.'",
+      "lookFor": "608, written with three digits and a 0 in the tens place (not 6008 or 68).",
+      "ifNotYet": "Revisit g2-m03-l04. Play Say It, Write It from that lesson for a week, with numbers that have a 0 in the tens place. Then ask again.",
+      "standards": ["2.NBT.A.3"],
+      "lessons": ["g2-m03-l04"]
+    },
+    {
+      "id": "g2-m03-check-06",
+      "prompt": "Give your child 10 bundles of ten sticks. Say: 'How many tens is this? Band them into one big bundle. What is the big bundle called, and how many sticks are in it?'",
+      "lookFor": "10 tens, banded into one bundle called a hundred, with 100 sticks. Your child counts the tens by tens to 100.",
+      "ifNotYet": "Revisit g2-m03-l01. Make the hundred bundle again from loose bundles, counting by tens, three times in a week. Then ask again.",
+      "standards": ["2.NBT.A.1.a"],
+      "lessons": ["g2-m03-l01"]
+    },
+    {
+      "id": "g2-m03-check-07",
+      "prompt": "Say: 'Count by 5s from 235 to 260.' Then: 'Count by 100s from 140 to 740.'",
+      "lookFor": "235, 240, 245, 250, 255, 260, and 140, 240, 340, 440, 540, 640, 740.",
+      "ifNotYet": "Revisit g2-m03-l03. Play Skip-Count Relay from this unit's activities for a week. Then ask again.",
+      "standards": ["2.NBT.A.2"],
+      "lessons": ["g2-m03-l03"]
+    },
+    {
+      "id": "g2-m03-check-08",
+      "prompt": "Write 538. Say: 'Write it in expanded form.' Then write 400 + 9 and say: 'What number is this?'",
+      "lookFor": "500 + 30 + 8, and 409.",
+      "ifNotYet": "Revisit g2-m03-l05. Use the expanded-form cards from that lesson every day for a week, pulling each number apart and pushing it back together. Then ask again.",
+      "standards": ["2.NBT.A.3"],
+      "lessons": ["g2-m03-l05"]
+    },
+    {
+      "id": "g2-m03-check-09",
+      "prompt": "Say: 'Write the number for 9 hundreds.' Then: 'What does the 9 in 900 mean, and why are there two zeros?'",
+      "lookFor": "900. The 9 means 9 hundreds, and the zeros show there are 0 tens and 0 ones.",
+      "ifNotYet": "Revisit g2-m03-l02. Put the hundreds number cards on the place-value mat each day for a week and say what each digit means. Then ask again.",
+      "standards": ["2.NBT.A.1.b"],
+      "lessons": ["g2-m03-l02"]
+    },
+    {
+      "id": "g2-m03-check-10",
+      "prompt": "Write 709 ___ 690 and 452 ___ 452. Say: 'Fill in the signs and read each one to me.'",
+      "lookFor": "709 > 690, because 7 hundreds is more than 6 hundreds, and 452 = 452. Your child does not pick 690 because of its 9 tens.",
+      "ifNotYet": "Revisit g2-m03-l06. Circle the hundreds digits before comparing, every day for a week. Then ask again.",
+      "standards": ["2.NBT.A.4"],
+      "lessons": ["g2-m03-l06"]
+    },
+    {
+      "id": "g2-m03-check-m1",
+      "prompt": "Say: 'Write seven hundred twenty as a numeral.' Then write 702 next to it and say: 'Which sign goes between them? Read it to me.'",
+      "lookFor": "720, then 720 > 702, read as '720 is greater than 702', because the hundreds match and 2 tens is more than 0 tens.",
+      "ifNotYet": "Revisit g2-m03-l04 and g2-m03-l06. For a week, write pairs like 720 and 702 from spoken names, build both, then compare. Then try the item again.",
+      "standards": ["2.NBT.A.3", "2.NBT.A.4"],
+      "lessons": ["g2-m03-l04", "g2-m03-l06"]
+    },
+    {
+      "id": "g2-m03-check-m2",
+      "prompt": "Show 5 hundred squares. Say: 'What number is this?' Then add 4 tens strips one at a time while your child counts on by tens. Say: 'What number is it now?'",
+      "lookFor": "500, then 510, 520, 530, 540. Does your child count on by tens from 500 instead of starting over?",
+      "ifNotYet": "Revisit g2-m03-l02 and g2-m03-l03. For a week, start from a pile of hundred squares and count on by tens strips, then by ones. Then try the item again.",
+      "standards": ["2.NBT.A.1.b", "2.NBT.A.2"],
+      "lessons": ["g2-m03-l02", "g2-m03-l03"]
+    }
+  ]
+}

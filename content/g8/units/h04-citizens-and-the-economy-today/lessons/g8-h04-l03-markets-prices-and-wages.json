@@ -1,0 +1,306 @@
+{
+  "id": "g8-h04-l03",
+  "order": 3,
+  "title": "Markets, prices and wages",
+  "strand": "history",
+  "domain": "Economics",
+  "standards": [
+    "D2.Eco.3.6-8",
+    "D2.Eco.6.6-8",
+    "D2.Eco.4.6-8",
+    "D2.Eco.10.6-8"
+  ],
+  "objective": "Your child finds the price at which buyers and sellers match, and predicts how a change in supply or demand moves prices, wages and amounts. They name buyers and sellers in the product, labor and financial markets, and explain how interest rates affect borrowing and investing.",
+  "objectiveChild": "I can explain what makes prices, pay and interest go up or down.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "13 price cards in two colors",
+    "40 coins or counters",
+    "2 dice",
+    "A calculator",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {
+      "word": "market",
+      "meaning": "Anywhere buyers and sellers meet."
+    },
+    {
+      "word": "demand",
+      "meaning": "How much people want to buy at each price."
+    },
+    {
+      "word": "supply",
+      "meaning": "How much sellers will offer at each price."
+    },
+    {
+      "word": "interest rate",
+      "meaning": "The price of borrowing money, as a percent of the loan."
+    },
+    {
+      "word": "labor market",
+      "meaning": "Where workers sell their time and employers buy it."
+    },
+    {
+      "word": "invest",
+      "meaning": "To spend money now in the hope of earning more later."
+    }
+  ],
+  "prerequisites": [
+    "g8-h04-l02"
+  ],
+  "checks": [
+    {
+      "id": "g8-h04-l03-c1",
+      "prompt": "Say: 'Who buys and who sells when you get a summer job? When you take out a loan? When you buy shoes?'",
+      "lookFor": "Job: the employer buys, the worker sells time. Loan: the borrower buys the use of money, the bank or saver sells it. Shoes: the shopper buys, the shop sells.",
+      "ifNotYet": "Name the buyer and the seller in one thing your family did each day.",
+      "standards": [
+        "D2.Eco.3.6-8"
+      ],
+      "milestone": "Uses supply, demand and interest to explain prices, wages and borrowing."
+    },
+    {
+      "id": "g8-h04-l03-c2",
+      "prompt": "Say: 'A dry summer ruins the corn. The same year a new factory opens and hires hundreds. What happens to the price of corn, and to local wages?'",
+      "lookFor": "Corn rises because supply fell, with less sold. Wages rise because employers compete for workers.",
+      "ifNotYet": "Run a round of the price cards with a new story each day, and ask which side moved.",
+      "standards": [
+        "D2.Eco.6.6-8",
+        "D2.Eco.4.6-8"
+      ],
+      "milestone": "Uses supply, demand and interest to explain prices, wages and borrowing."
+    },
+    {
+      "id": "g8-h04-l03-c3",
+      "prompt": "Say: 'Interest rates jump from 5 to 12 percent. What does a family thinking about a car do? A baker thinking about a new oven? Someone with savings?'",
+      "lookFor": "Borrowers wait or borrow less, the baker buys the oven only if it earns more than the interest, and savers gain.",
+      "ifNotYet": "Work out what $1,000 costs for a year at two different rates, and ask who would still borrow.",
+      "standards": [
+        "D2.Eco.10.6-8"
+      ],
+      "milestone": "Uses supply, demand and interest to explain prices, wages and borrowing."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g8-h04-l03.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Markets, prices and wages",
+        "instructions_parent": "In 3, ask how many buyers and sellers say yes at the price your child chose. In 5, look for a sum behind each yes or no.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "Who are the buyers and who are the sellers in the product market, the labor market and the financial market?",
+            "answer": "lines",
+            "lines": 4
+          },
+          {
+            "type": "problem",
+            "text": "A frost ruins half the orange crop. What happens to the price of orange juice, and to the amount sold? Why?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Buyers will pay up to $9, $8, $6, $5 and $3 for a used bike lock. Sellers want at least $2, $4, $5, $7 and $8. At what whole-dollar price do the number of buyers and sellers match?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "You borrow $500 for one year. What does it cost at 6 percent? At 20 percent?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "A business can borrow $2,000 to buy a machine that will earn an extra $200 in a year. Would it borrow at 7 percent? At 12 percent? What happens to business borrowing when interest rates rise?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Draw a diagram that shows what happens to nurses' pay when three new hospitals open in one city. Label buyers, sellers and price.",
+            "answer": "space",
+            "space": 1.7
+          },
+          {
+            "type": "problem",
+            "text": "A law sets the price of bread at half of what it costs now. Predict what happens to buyers, to bakers and to the shelves.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Many people suddenly want to visit Japan, so they need to buy Japanese yen with dollars. What happens to the price of yen? Which rule from this lesson tells you?",
+            "answer": "lines",
+            "lines": 2
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Every price is a message. What is it saying?",
+        "show": [
+          {
+            "text": "buyers"
+          },
+          {
+            "text": "price"
+          },
+          {
+            "text": "sellers"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Bird flu leaves far fewer hens. What happens to egg prices?",
+        "options": [
+          {
+            "text": "They fall"
+          },
+          {
+            "text": "They rise"
+          },
+          {
+            "text": "They stay the same"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Are there more eggs to go round, or fewer?",
+          "Buyers compete for the eggs that are left."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "What will this do to the price?",
+        "bins": [
+          {
+            "text": "Price goes up"
+          },
+          {
+            "text": "Price goes down"
+          }
+        ],
+        "items": [
+          {
+            "text": "half the apple crop freezes",
+            "bin": 0
+          },
+          {
+            "text": "a huge harvest of strawberries",
+            "bin": 1
+          },
+          {
+            "text": "a song makes red hats popular",
+            "bin": 0
+          },
+          {
+            "text": "everyone stops buying DVDs",
+            "bin": 1
+          }
+        ],
+        "hints": [
+          "Did supply change, or demand?",
+          "Less to sell or more buyers pushes it up."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In the labor market, what do workers sell?",
+        "options": [
+          {
+            "text": "Their time and skill"
+          },
+          {
+            "text": "Their products"
+          },
+          {
+            "text": "Their savings"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "What does an employer pay for by the hour?",
+          "Think of a babysitter. What is being paid for?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You borrow 200 dollars for a year at 10 percent interest. What does it cost you?",
+        "options": [
+          {
+            "text": "10 dollars"
+          },
+          {
+            "text": "2 dollars"
+          },
+          {
+            "text": "20 dollars"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Ten percent is one tenth.",
+          "One tenth of 200."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Interest rates rise a lot. What will most likely happen?",
+        "options": [
+          {
+            "text": "More people borrow to buy houses"
+          },
+          {
+            "text": "Fewer people borrow to buy houses"
+          },
+          {
+            "text": "Houses stop being built from wood"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "A higher rate makes a loan cost more.",
+          "What do people do when something costs more?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A law caps the price of eggs far below what they cost to produce. What is the likely result?",
+        "options": [
+          {
+            "text": "Empty shelves"
+          },
+          {
+            "text": "More hens"
+          },
+          {
+            "text": "Nothing at all"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Would a farmer sell at a loss?",
+          "Lots of buyers, and hardly any sellers."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You can hear what a price is saying.",
+        "offscreen": "Find one price that changed this month. Supply or demand?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "g2-h02-l04",
+  "order": 4,
+  "title": "Native nations today",
+  "strand": "history",
+  "domain": "Geography",
+  "standards": ["D2.Geo.10.K-2", "D2.His.4.K-2"],
+  "objective": "Your child dams a small river in a tray and takes the dam away, following the true story of the Elwha River and the Lower Elwha Klallam Tribe. They describe how the river changed and compare how people saw it in 1913 and see it today.",
+  "objectiveChild": "I can tell how a river changed and how people thought about it then and now.",
+  "durationMin": 25,
+  "sessions": 3,
+  "materials": [
+    "A baking tray or tub and a jug of water",
+    "Modeling clay or foil",
+    "About 10 paper fish or beans",
+    "Blocks for a town",
+    "4 date cards",
+    "Paper, a pencil and a die"
+  ],
+  "vocabulary": [
+    { "word": "dam", "meaning": "A wall built across a river to hold back water." },
+    { "word": "salmon", "meaning": "Fish that are born in rivers, live in the ocean and come back to lay eggs." },
+    { "word": "electricity", "meaning": "Power that runs lights and machines." },
+    { "word": "point of view", "meaning": "How someone sees and feels about something." }
+  ],
+  "prerequisites": ["g2-h02-l03"],
+  "checks": [
+    {
+      "id": "g2-h02-l04-c1",
+      "prompt": "Say: 'Tell me how the Elwha River changed over a hundred years. What did it look like, and how did life change for the Klallam people?'",
+      "lookFor": "Salmon and running water, then a dam with a lake behind it and fewer fish, then the dams gone and the salmon and fishing coming back.",
+      "ifNotYet": "Run water down the tray again and stop at three points, before, dam and after. At each one ask 'What do you see? How are the Klallam's lives different?'",
+      "standards": ["D2.Geo.10.K-2"],
+      "milestone": "Describes how a place and the lives of its people changed."
+    },
+    {
+      "id": "g2-h02-l04-c2",
+      "prompt": "Say: 'What did many townspeople think of the dam in 1913? What do many people think about it now? Why is that different?'",
+      "lookFor": "Then many saw electricity and progress. Now many see that it hurt salmon and the Klallam. People learned more, and more people listened.",
+      "ifNotYet": "Fill in the two speech clouds together again. Start each with 'They were thinking about...'",
+      "standards": ["D2.His.4.K-2"],
+      "milestone": "Compares what people thought in the past with what people think today."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-h02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Native nations today",
+        "instructions_parent": "Put the tray, cards and passage away first. In 4, look for two different feelings, each with a reason. In 6, the four events can be shortened.",
+        "items": [
+          { "type": "problem", "text": "Do Native nations still exist today? How do you know?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What did the dam on the Elwha River do for the new town?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "What did the dam do to the salmon?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "In 1913, how might someone in the town and someone from the Klallam nation have felt about the dam?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "How do most people there think about the river now that is different from what many townspeople thought in 1913?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Put these in order: the dams come down, salmon fill the river long ago, families fish again, the dam is built.", "answer": "lines", "lines": 4 },
+          { "type": "problem", "text": "A town wants to build a road across a field that is important to a Native nation. What should the town do first? Why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw the river with the dam and the river without it. Show two things that are different.", "answer": "space", "space": 2.0 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Salmon swim up a river to lay their eggs. What if there's a wall in the way?", "show": [{ "picture": "fish" }, { "picture": "rock" }] },
+      { "type": "choose", "say": "Which is true about Native nations?", "options": [{ "text": "They have governments and people today" }, { "text": "They are only in museums" }, { "text": "They all joined into one nation" }], "answer": 0, "hints": ["Who fished in the Elwha River in 2023?", "The United States recognizes 575 nations right now."] },
+      { "type": "order", "say": "Put the story of the Elwha River in order.", "items": [{ "text": "Salmon fill the river" }, { "text": "A dam blocks the river" }, { "text": "The dams come down" }, { "text": "Families fish there again" }], "hints": ["What was the river like before anyone built a wall?", "The fish can't come back until something is gone."] },
+      { "type": "choose", "say": "A dam is built across a salmon river with no way around. What happens to the salmon?", "options": [{ "text": "They fly over it" }, { "text": "There are fewer each year" }, { "text": "Nothing changes" }], "answer": 1, "hints": ["Where do salmon lay their eggs?", "If they can't get up the river, will there be many babies?"] },
+      { "type": "sort", "say": "In 1913, who might have been thinking this about the dam?", "bins": [{ "text": "New town" }, { "text": "Klallam" }], "items": [{ "text": "We'll have electric lights!", "bin": 0 }, { "text": "Our salmon can't get home", "bin": 1 }, { "text": "The mill will have power", "bin": 0 }, { "text": "The water covers our special place", "bin": 1 }], "hints": ["Who got something new from the dam? Who lost something?", "Lights and mills were in the town. Who had always lived by the salmon?"] },
+      { "type": "choose", "say": "Why do people today often think differently about old dams?", "options": [{ "text": "People don't like water now" }, { "text": "Rivers were invented later" }, { "text": "They have seen what happened to fish and people" }], "answer": 2, "hints": ["What do we know now that took years to find out?", "They can look back and see who was hurt."] },
+      { "type": "choose", "say": "What helped bring the river back?", "options": [{ "text": "Everyone forgot about it" }, { "text": "The Klallam kept asking for many years" }, { "text": "The dam fell down one night" }], "answer": 1, "hints": ["Did it happen quickly or slowly?", "They remembered the river and never stopped speaking up."] },
+      { "type": "done", "say": "You know a river's story, then and now!", "offscreen": "Ask someone older how a place near you has changed. Who changed it?" }
+    ]
+  }
+}

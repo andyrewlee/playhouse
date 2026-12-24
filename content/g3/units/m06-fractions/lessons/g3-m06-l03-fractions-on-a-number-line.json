@@ -1,0 +1,144 @@
+{
+  "id": "g3-m06-l03",
+  "order": 3,
+  "title": "Fractions on a number line",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.NF.A.2.a", "3.NF.A.2.b"],
+  "objective": "Your child learns that fractions are numbers with a place on the number line. They treat the space from 0 to 1 as the whole, split it into b equal parts so the first part ends at 1/b, and mark off a lengths of 1/b from 0 to find a/b. They label number lines in halves, thirds, fourths, sixths and eighths.",
+  "objectiveChild": "I can split the space from 0 to 1 into equal parts and find a fraction like 3/4 on a number line.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The fraction strips from lesson 1",
+    "A ruler with centimeters",
+    "5 strips of paper, each about 30 centimeters long, for number lines",
+    "A toy car or other small toy",
+    "Sticky notes",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "number line", "meaning": "A line with numbers in order, where equal spaces mean equal amounts."},
+    {"word": "interval", "meaning": "The space between two numbers on a number line, such as the space from 0 to 1."},
+    {"word": "point", "meaning": "One exact place on a number line, shown with a mark."},
+    {"word": "endpoint", "meaning": "The place where a length ends. A length of 3/4 from 0 has its endpoint at 3/4."}
+  ],
+  "prerequisites": ["g3-m06-l02", "g2-m06-l07"],
+  "checks": [
+    {
+      "id": "g3-m06-l03-c1",
+      "prompt": "Draw a line, mark 0 at the left and 1 about 24 centimeters away. Say: 'Split the space from 0 to 1 into thirds. Where does the first third end? Label it.'",
+      "lookFor": "Two marks splitting 0 to 1 into 3 equal spaces (about 8 centimeters each), with 1/3 written at the end of the first space.",
+      "ifNotYet": "Lay the thirds strip along the line from 0. 'Where does the first part of the strip end?' Mark it, then try fourths. Label one number line a day with the strip beside it for a week, then ask again.",
+      "standards": ["3.NF.A.2.a"],
+      "milestone": "All checks right on one day, with equal spaces and labels."
+    },
+    {
+      "id": "g3-m06-l03-c2",
+      "prompt": "Give your child a number line from 0 to 1 marked in sixths but not labeled. Say: 'Show me 5/6. How did you find it?'",
+      "lookFor": "Five lengths of 1/6 counted from 0 (not five marks counted from 0), landing on the mark just before 1.",
+      "ifNotYet": "Hop a toy from 0, one space at a time, saying '1/6, 2/6, 3/6' with each hop. Remind your child that 0 is the start, not a hop. Hop one fraction a day for a week, then ask again.",
+      "standards": ["3.NF.A.2.b"],
+      "milestone": "All checks right on one day, with equal spaces and labels."
+    },
+    {
+      "id": "g3-m06-l03-c3",
+      "prompt": "Draw a number line from 0 to 1 split into 4 spaces of clearly different sizes, with 1/4 written at the first mark. Say: 'Is this mark really at 1/4? Why or why not?'",
+      "lookFor": "No: the spaces are not equal, so the first mark is not 1/4. The space from 0 to 1 has to be split into equal parts.",
+      "ifNotYet": "Lay the fourths strip on the line. 'Does the first part of the strip end at the mark?' Redraw the line together with the ruler, then ask with a new crooked line on another day.",
+      "standards": ["3.NF.A.2.a"],
+      "milestone": "All checks right on one day, with equal spaces and labels."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m06-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Fractions on a number line",
+        "instructions_parent": "Read the problems aloud if that helps. Your child marks and labels the number lines on the page with a pencil (a ruler or fraction strip helps for 1 to 3) and writes the answers in the boxes and on the lines.",
+        "items": [
+          {"type": "problem", "text": "A walking trail goes from the parking lot (0) to the waterfall (1). A bench sits exactly halfway. Split the trail into halves and label the bench's point.", "answer": "none", "visual": {"kind": "number-line", "from": 0, "to": 1, "step": 1}},
+          {"type": "problem", "text": "Split the space from 0 to 1 into fourths. Label every mark.", "answer": "none", "visual": {"kind": "number-line", "from": 0, "to": 1, "step": 1}},
+          {"type": "problem", "text": "A 1 mile fun run has 2 water tables that split the course into 3 equal parts. Split 0 to 1 into thirds. Where is the first water table?", "answer": "box", "visual": {"kind": "number-line", "from": 0, "to": 1, "step": 1}},
+          {"type": "problem", "text": "A snail crawls 1/8 of the way across a garden path each minute. Start at 0 and mark off 3 lengths of 1/8. Where is the snail after 3 minutes?", "answer": "box", "visual": {"kind": "number-line", "from": 0, "to": 1, "denominator": 8, "labels": "ends"}},
+          {"type": "problem", "text": "On a line split into sixths, show 4/6.", "answer": "none", "visual": {"kind": "number-line", "from": 0, "to": 1, "denominator": 6, "labels": "ends"}},
+          {"type": "problem", "text": "A number line from 0 to 1 has marks at 1/6, 2/6, 3/6, 4/6 and 5/6. How many equal parts is the space from 0 to 1 split into?", "answer": "box"},
+          {"type": "choice", "text": "Two toy cars race from 0 to 1. The red car stops at 2/8 and the blue car stops at 6/8. Which one went farther from 0?", "choices": ["2/8", "6/8"], "visual": {"kind": "number-line", "from": 0, "to": 1, "denominator": 8, "labels": "ends"}},
+          {"type": "problem", "text": "Show 2/3 on a number line. How many lengths of 1/3 did you mark off?", "answer": "box", "visual": {"kind": "number-line", "from": 0, "to": 1, "denominator": 3, "labels": "ends"}},
+          {"type": "problem", "text": "Femi counted the marks from 0 on a fourths line: \"0 is 1/4, the next mark is 2/4.\" What went wrong?", "answer": "lines", "lines": 2, "visual": {"kind": "number-line", "from": 0, "to": 1, "denominator": 4, "labels": "all"}},
+          {"type": "problem", "text": "Which point is closer to 1: 1/8 or 7/8? How do you know?", "answer": "lines", "lines": 1, "visual": {"kind": "number-line", "from": 0, "to": 1, "denominator": 8, "labels": "all"}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "On a number line, the space from 0 to 1 is the whole. Split it into 4 equal parts, and the first part ends at 1/4.", "show": [{"text": "0"}, {"text": "1/4"}, {"text": "2/4"}, {"text": "3/4"}, {"text": "1"}]},
+      {
+        "type": "choose",
+        "say": "The space from 0 to 1 is split into 3 equal parts. Where does the first part end?",
+        "options": [{"text": "1/3"}, {"text": "3/1"}, {"text": "1/2"}],
+        "answer": 0,
+        "hints": [
+          "How many equal parts is the space from 0 to 1 split into? That is the bottom number.",
+          "The first part is one of those parts. What do we call one of 3 equal parts?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A number line from 0 to 1 has marks for 1/4, 2/4 and 3/4. How many equal parts is the space from 0 to 1 split into?",
+        "options": [{"text": "3"}, {"text": "4"}, {"text": "5"}],
+        "answer": 1,
+        "hints": [
+          "Count the spaces, not the marks.",
+          "Put your finger on 0. Count each jump until you land on the whole."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Start at 0 and mark off 5 lengths of 1/6. Where do you land?",
+        "options": [{"text": "1/6"}, {"text": "6/5"}, {"text": "5/6"}],
+        "answer": 2,
+        "hints": [
+          "Each jump is 1/6. Count the jumps by sixths: 1/6, 2/6, and keep going.",
+          "How many jumps did you make? That is the top number."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these points in order from 0, the way they sit on the number line.",
+        "items": [{"text": "1/8"}, {"text": "3/8"}, {"text": "5/8"}, {"text": "7/8"}],
+        "hints": [
+          "All of these are eighths. Which is the fewest jumps from 0?",
+          "More jumps of 1/8 take you farther from 0."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which point is 2 lengths of 1/3 from 0?",
+        "options": [{"text": "2/3"}, {"text": "1/3"}, {"text": "3/2"}],
+        "answer": 0,
+        "hints": [
+          "Each length is 1/3. Make the first jump. Where are you?",
+          "Make one more jump of 1/3. How many thirds from 0 are you now?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy split the space from 0 to 1 into 4 parts of different sizes and wrote 1/4 at the first mark. Is Teddy right?",
+        "options": [{"text": "Yes"}, {"text": "No, the parts must be equal"}],
+        "answer": 1,
+        "hints": [
+          "On a ruler, are the spaces between the marks the same size?",
+          "Can a part be a fourth if the parts are not the same size?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found fractions on the number line.",
+        "offscreen": "Draw a number line from 0 to 1, split it into eighths and hop a toy to 3/8."
+      }
+    ]
+  }
+}

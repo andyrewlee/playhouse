@@ -1,0 +1,158 @@
+{
+  "id": "k1-u07",
+  "number": 7,
+  "title": "Garden and Growing",
+  "weeks": [25, 26, 27, 28],
+  "lessons": [
+    "k1-u07-l1",
+    "k1-u07-l2",
+    "k1-u07-l3",
+    "k1-u07-l4",
+    "k1-u07-m1",
+    "k1-u07-m2",
+    "k1-u07-m3",
+    "k1-u07-m4",
+    "k1-u07-m5",
+    "k1-u07-c1"
+  ],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "README.md"
+  ],
+  "checks": [
+    {
+      "id": "k1-u07-check-k1-u07-l1",
+      "prompt": "Game: Rhyme twins. Say both picture names before you ask, so your child hears them. Say: \"Hat, dog. Which one rhymes with cat?\"",
+      "lookFor": "On their own: 3 of 4 sets right. Picking the odd one out of 3 is Extend only, never part of the try (it is a K2 benchmark). A little help: 3 of 4 after you say each picture with the target word (\"cat, hat... cat, dog\").",
+      "ifNotYet": "Not yet looks like: picks at random or always the same side, even with the pairs said together. Secure: play it in the car. Not yet twice: go back to thumbs up or down with one pair at a time (Rhyme or Not?).",
+      "milestone": "Hears which of 2 pictures rhymes with a third word (odd one out of 3 is a stretch).",
+      "skills": ["pa-rhyme-recognize"],
+      "standards": ["RF.K.2.a"],
+      "lessons": ["k1-u07-l1"]
+    },
+    {
+      "id": "k1-u07-check-k1-u07-m1",
+      "prompt": "Game: Shape safari. 1. Say: \"Show me the triangle.\" Then square, then circle. Mix in a turned card in play: \"Is this a square too?\" (Note your child's answer, but the try uses usual positions.)",
+      "lookFor": "On their own: 3 of 3 card finds and 2 shapes found in the house. If your child also says a turned square is still a square, note it: that's a great sign. A little help: right after you name a place to look (\"Look at the clock\").",
+      "ifNotYet": "Not yet looks like: picks at random, or finds nothing in the house even with a hint. Secure: shape safaris on walks. Not yet twice: hunt one shape a day.",
+      "milestone": "Finds circles, squares and triangles of different sizes and turns around the house.",
+      "skills": ["geo-shapes-in-world", "geo-shape-attributes"],
+      "standards": ["K.G.A.1", "K.G.A.2"],
+      "lessons": ["k1-u07-m1"]
+    },
+    {
+      "id": "k1-u07-check-k1-u07-l2",
+      "prompt": "Game: Letter detectives. 1. Say: \"Detective time! Find a letter you know on this box. What's it called?\"",
+      "lookFor": "On their own: finds and names 2 letters your child knows, and finds the one you ask for. A little help: all three after you point to the line of print to look in.",
+      "ifNotYet": "Not yet looks like: no letters found or named, even with a hint. Secure: letter hunts on walks. Not yet twice: hunt only your child's first letter for a few days.",
+      "milestone": "Finds letters your child knows on signs, boxes and books.",
+      "skills": ["abc-letter-names-upper", "print-meaning"],
+      "standards": ["RF.K.1.b", "RF.K.1.d"],
+      "lessons": ["k1-u07-l2"]
+    },
+    {
+      "id": "k1-u07-check-k1-u07-m2",
+      "prompt": "Game: Teddy's photo shoot. Teddy needs to stand in the right place for the picture. Say: \"Put Teddy next to the box.\"",
+      "lookFor": "On their own: 3 of 3 right. A little help: right after you show it once with another toy.",
+      "ifNotYet": "Not yet looks like: puts Teddy anywhere, or mixes up behind and in front even after a model. That one depends on where you look from, so it often comes last. Secure: use the words at tidy-up. Not yet twice: use their own body first (\"Stand behind the chair\").",
+      "milestone": "Places toys next to, behind and in front of things when asked.",
+      "skills": ["geo-position-words"],
+      "standards": ["K.G.A.1"],
+      "lessons": ["k1-u07-m2"]
+    },
+    {
+      "id": "k1-u07-check-k1-u07-l3",
+      "prompt": "Game: Tell it to Teddy. 1. Say: \"Teddy missed the story! Can you tell Teddy what happened?\"",
+      "lookFor": "On their own: tells or acts out 1 or 2 things that happened in the story, with only an open prompt like \"What happened?\" Order doesn't matter: retelling 3 events in order is a K2 skill (Scope and sequence in the level guide, \"Not in K1\"). A little help: tells one thing after you show a picture or a prop from that part.",
+      "ifNotYet": "Not yet looks like: names characters only, or tells a new story. Their own story is still great talk: note it. Secure: ask \"What happened?\" after every story. Not yet twice: act the story out together, then ask about one picture.",
+      "milestone": "Tells 1 or 2 things that happened in a familiar story, or acts it out with props.",
+      "skills": ["rc-retell", "rc-story-elements"],
+      "standards": ["RL.K.2", "RL.K.3", "SL.K.2"],
+      "lessons": ["k1-u07-l3"]
+    },
+    {
+      "id": "k1-u07-check-k1-u07-m3",
+      "prompt": "Game: Garden sort. Red flowers and blue flowers. Say: \"Let's put the red flowers here and the blue flowers here.\"",
+      "lookFor": "On their own: sorts right, counts both groups right and picks the one with more. A little help: all three after you help line each group up to count.",
+      "ifNotYet": "Not yet looks like: the sort or the counts fall apart, even with lining up. Secure: sort and count laundry or toys. Not yet twice: sort first, count on another day.",
+      "milestone": "Sorts objects into 2 groups, counts each group and says which has more.",
+      "skills": ["md-sort-classify", "md-data-represent"],
+      "standards": ["K.MD.B.3"],
+      "lessons": ["k1-u07-m3"]
+    },
+    {
+      "id": "k1-u07-check-k1-u07-m5",
+      "prompt": "Game: Snack for two. One for you, one for Teddy. Say: \"Teddy is hungry too. Can you share so it's fair?\"",
+      "lookFor": "On their own: deals one at a time to each plate until all are shared, and says both plates have the same (counting or lining up to check is great). A little help: fair after you say \"one for you, one for Teddy\" once more partway through.",
+      "ifNotYet": "Not yet looks like: puts most on one plate, or grabs handfuls, even with the chant. Secure: let your child share snacks at the table. Not yet twice: share 2, then 4, saying the chant together.",
+      "milestone": "Shares 4 or 6 snacks between two plates one at a time and checks that both have the same.",
+      "skills": ["oa-fair-share", "cc-compare-groups"],
+      "standards": ["K.CC.C.6"],
+      "lessons": ["k1-u07-m5"]
+    },
+    {
+      "id": "k1-u07-check-k1-u07-l4",
+      "prompt": "Game: I draw, you write. 1. Say: \"Draw anything you like. Then tell me what to write.\" Don't draw on your child's paper.",
+      "lookFor": "On their own: draws (any marks or picture your child can tell about) and tells you at least a few words to write. A little help: tells you words after a choice question (\"Is it a flower or a tree?\").",
+      "ifNotYet": "Not yet looks like: no telling, even with a choice. Some days your child just wants to draw: that's fine. Secure: make it a weekly habit. Not yet twice: you draw and tell first, then take turns.",
+      "milestone": "Draws a picture and tells an adult what to write about it.",
+      "skills": ["wr-dictate", "wr-narrative", "sl-add-visuals"],
+      "standards": ["W.K.2", "SL.K.5"],
+      "lessons": ["k1-u07-l4"]
+    },
+    {
+      "id": "k1-u07-check-k1-u07-m4",
+      "prompt": "Game: Seeds in a row. Each counter is a seed in a garden row. Say: \"Let's count all the way to 10. You start!\"",
+      "lookFor": "On their own: says 1 to 10 with at most one slip your child fixes themselves, and touches each of 5 or 6 once with one number per touch. A little help: both after you start the count with them, or slow their hand once.",
+      "ifNotYet": "Not yet looks like: skips numbers before 10, or touches some seeds twice, even with help. Secure: count to 10 every day and touch-count small sets. Not yet twice: one seed in each circle, and push each one as your child counts it.",
+      "milestone": "Says 1 to 10 in order and touch-counts up to 5 or 6 objects; 7 to 10 objects with you.",
+      "skills": ["cc-rote-count", "cc-one-to-one"],
+      "standards": ["K.CC.A.1", "K.CC.B.5"],
+      "lessons": ["k1-u07-m4"]
+    },
+    {
+      "id": "k1-u07-check-k1-u07-c1",
+      "prompt": "Game: Teach the box robot. Fruit in one basket, toys in the other. Say: \"Robot is learning. Show it where each one goes.\"",
+      "lookFor": "On their own: 3 of 4 sorted by the rule and the robot's mistake fixed, with no hints. A little help: sorts after you ask \"Can you eat it?\", or fixes the robot after you ask \"Is it right?\" twice.",
+      "ifNotYet": "Not yet looks like: sorts at random, or agrees with the robot's mistake. Secure: try a new rule, like things that grow and things that don't. Not yet twice: sort two very different groups for a few days.",
+      "milestone": "Sorts things into two groups by one rule and shows a pretend robot more examples when it guesses wrong.",
+      "skills": ["cs-teach-robot", "md-sort-classify"],
+      "standards": ["PK.CS", "K.MD.B.3"],
+      "lessons": ["k1-u07-c1"]
+    },
+    {
+      "id": "k1-u07-check-x1",
+      "prompt": "Game: Robot learns to tidy. The robot learns from the examples your child shows it. Say: \"Robot is learning. Show Robot: fruit in this basket, toys in that one.\"",
+      "lookFor": "On their own: sorts all 6, counts 4 and 2, and says the fruit basket has more. A little help: sorts after you place one of each, or counts after you touch the first one with your child.",
+      "ifNotYet": "Not yet looks like: one mixed pile, or picks \"more\" at random, even with help. Secure alone but not mixed: tidy-up sort-and-count once a day for a week. Not yet: sort only, then count only, on different days.",
+      "milestone": "Sorts fruit and toys as examples for the robot, counts each basket, and tells which has more.",
+      "skills": ["cs-teach-robot", "md-sort-classify", "cc-compare-groups"],
+      "standards": ["PK.CS", "K.MD.B.3", "K.CC.C.6"]
+    },
+    {
+      "id": "k1-u07-check-x2",
+      "prompt": "Game: Garden picture. Don't draw on your child's paper. Say: \"Draw a garden with some flowers. Then tell me about it.\"",
+      "lookFor": "On their own: tells at least one thing about the picture and counts up to 5 flowers right. A little help: tells after a choice question (\"Is it sunny or rainy?\"), or counts after you slow your child's hand.",
+      "ifNotYet": "Not yet looks like: no telling, or skips flowers when counting, even with help. Keep the picture either way. Secure alone but not mixed: ask \"How many?\" about one thing in each drawing this week. Not yet: draw and tell one day, count real flowers another.",
+      "milestone": "Draws a garden, tells you about it, then counts the flowers your child drew.",
+      "skills": ["wr-informative", "sl-add-visuals", "cc-how-many"],
+      "standards": ["W.K.2", "SL.K.5", "K.CC.B.5"]
+    }
+  ],
+  "manipulativePdfs": [
+    "manipulatives/counters.pdf",
+    "manipulatives/counting-mats.pdf",
+    "manipulatives/feelings-faces.pdf",
+    "manipulatives/letter-cards.pdf",
+    "manipulatives/name-cards.pdf",
+    "manipulatives/pose-cards.pdf",
+    "manipulatives/position-cards.pdf",
+    "manipulatives/rhyme-cards.pdf",
+    "manipulatives/sequence-cards.pdf",
+    "manipulatives/shape-cards.pdf"
+  ],
+  "extra": {
+    "movementGame": "freeze dance with a picture pose card",
+    "feelingFocus": "all four feelings"
+  }
+}

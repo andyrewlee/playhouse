@@ -1,0 +1,128 @@
+{
+  "id": "k1-u04-m1",
+  "order": 1,
+  "title": "Shape Sort",
+  "strand": "math",
+  "domain": "shapes",
+  "week": 13,
+  "standards": ["K.G.A.2", "K.MD.B.3"],
+  "skills": ["geo-shapes-2d-name", "md-sort-classify"],
+  "foundations": ["P-MATH 9"],
+  "objective": "Sorts circles, squares and triangles into groups and meets the rectangle.",
+  "objectiveChild": "Today we sort snacks by shape: circles, squares and triangles. And we meet a new shape!",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "Shape cards in different sizes and turns (to print)",
+    "4 paper plates",
+    "2 not-shapes you draw (an oval and a triangle with a gap)",
+    "crackers or toast cut into circles squares and triangles (optional)",
+    "4 stuffed animals or toys",
+    "a mixing bowl",
+    "red and green paper circles",
+    "4 feeling faces",
+    "printable page (to print)",
+    "safety scissors for you",
+    "glue stick"
+  ],
+  "manipulatives": ["shape-cards"],
+  "vocabulary": ["circle", "square", "triangle", "rectangle", "sort", "same", "corner"],
+  "review": ["k1-u02-m1", "k1-u02-m2", "k1-u03-m1", "k1-u01-m2"],
+  "prerequisites": ["k1-u01-m2", "k1-u02-m1", "k1-u02-m2", "k1-u03-m1"],
+  "checks": [
+    {
+      "id": "k1-u04-m1-check",
+      "prompt": "On Friday or in a second sitting, mix 2 circles, 2 squares and 2 triangles in their usual position, plus 1 rectangle. Put out 3 labeled plates. Say: \"Can you sort these?\" Then hold up the rectangle and a square: \"Which is the rectangle?\"",
+      "lookFor": "On their own, they sort the 6 shapes correctly (fixing a slip themselves is fine). Pointing to the rectangle is a bonus at K1.",
+      "ifNotYet": "Your child mixes up two groups, often squares and triangles. Play Picky Plates with just those two in review sessions.",
+      "standards": ["K.G.A.2", "K.MD.B.3"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u04-m1.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Shape Snack Sort",
+        "skill_ids": ["md-sort-classify", "geo-shapes-2d-name"],
+        "instruction_for_parent": "Cut out the snack shapes. One triangle and one square are turned. Your child glues each one onto the plate with the same shape. Name each shape as they place it.",
+        "layout": "mat",
+        "items": [
+          {"shape": "circle", "task": "glue circle snacks here"},
+          {"shape": "square", "task": "glue square snacks here"},
+          {"shape": "triangle", "task": "glue triangle snacks here"},
+          {"shape": "rectangle", "task": "a new shape: rectangle"}
+        ],
+        "cut_outs": [
+          {"shape": "circle"},
+          {"shape": "circle", "size": "small"},
+          {"shape": "square"},
+          {"shape": "square", "orientation": "tilted"},
+          {"shape": "triangle"},
+          {"shape": "triangle", "orientation": "upside-down"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. Today: sorting circles, squares and triangles, some tipped over, and meeting the rectangle.",
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Which one goes on the circle plate?",
+        "hints": [
+          "Hmm, let's look again.",
+          "Look at the plate. It's round.",
+          "The circle is round too. Tap the circle."
+        ],
+        "praise": "You put the circle with the circles. Round and round!",
+        "parentCard": "Ask: Does a circle have corners?",
+        "options": [{"shape": "circle"}, {"shape": "square"}],
+        "answer": 0
+      },
+      {
+        "type": "show",
+        "say": "Tipped: still a triangle. Gap: not a triangle.",
+        "hints": [
+          "Watch again.",
+          "Count the corners: 1, 2, 3.",
+          "Closed all around with 3 corners: a triangle!"
+        ],
+        "praise": "You looked closely at both shapes.",
+        "parentCard": "Tip a triangle card on the table, then show the gappy one you drew.",
+        "show": [{"token": "triangle-turned"}, {"token": "triangle-open"}]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the square.",
+        "hints": [
+          "Hmm, let's look again. Where is the square?",
+          "A square has four corners.",
+          "This one is the square. Tap it."
+        ],
+        "praise": "You found the square. Four corners!",
+        "parentCard": "Count the corners with your child: 1, 2, 3, 4.",
+        "options": [{"shape": "square"}, {"shape": "triangle"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "This is a rectangle. Tap it!",
+        "hints": [
+          "Hmm, let's look again.",
+          "The rectangle is long, with corners.",
+          "This one is the rectangle. Tap it."
+        ],
+        "praise": "You found the rectangle, the long shape!",
+        "parentCard": "Find a rectangle in the room: a door or a book.",
+        "options": [{"shape": "rectangle"}, {"shape": "circle"}],
+        "answer": 0
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's open the shape cafe.",
+        "offscreen": "Shape cafe sort"
+      }
+    ]
+  }
+}

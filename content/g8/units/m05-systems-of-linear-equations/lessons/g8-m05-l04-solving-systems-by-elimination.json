@@ -1,0 +1,170 @@
+{
+  "id": "g8-m05-l04",
+  "order": 4,
+  "title": "Solving systems by elimination",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.EE.C.8.b", "MP7"],
+  "objective": "Your child solves systems of two linear equations algebraically by elimination: adding or subtracting the equations so that one variable cancels (x + y = 10 and x − y = 4 add to 2x = 14). When no variable cancels yet, they first multiply one equation by a number to make opposite coefficients. They explain why adding equal amounts to both sides keeps an equation true, find both variables, check in both equations, and choose between substitution and elimination.",
+  "objectiveChild": "I can solve a system by adding or subtracting the equations to cancel a variable, and choose a good method for a system.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Two placemats or sheets of paper",
+    "3 spoons",
+    "2 cups",
+    "About 20 coins or dry beans",
+    "Index cards",
+    "Paper",
+    "A pencil",
+    "A phone timer",
+    "A kitchen scale",
+    "Two light plastic bags",
+    "Cans of the same soup and bars of the same soap"
+  ],
+  "vocabulary": [
+    {"word": "elimination", "meaning": "A way to solve a system by adding or subtracting the equations so that one variable cancels out."},
+    {"word": "coefficient", "meaning": "The number multiplied by a variable, such as 3 in 3x or −2 in −2y."},
+    {"word": "opposites", "meaning": "Two numbers or terms that add to zero, such as 2y and −2y."},
+    {"word": "equivalent equation", "meaning": "An equation with the same solutions, such as 6x − 2y = 10, which is 3x − y = 5 multiplied by 2."}
+  ],
+  "prerequisites": ["g8-m05-l03"],
+  "checks": [
+    {
+      "id": "g8-m05-l04-c1",
+      "prompt": "Say: 'Solve x + y = 12 and x − y = 2 by elimination. Tell me why adding the equations is allowed.'",
+      "lookFor": "(7, 5). Adding gives 2x = 14, so x = 7, and 7 + y = 12 gives y = 5. Check: 7 − 5 = 2. Your child explains that the two sides of the second equation are equal amounts, so adding them to the two sides of the first keeps it balanced.",
+      "ifNotYet": "Line the equations up with x under x, y under y and = under =. Ask 'What is y plus negative y?' Add column by column together. Practice one add-to-cancel system a day for a week.",
+      "standards": ["8.EE.C.8.b", "MP7"],
+      "milestone": "All checks right on one day, each answer checked in both equations."
+    },
+    {
+      "id": "g8-m05-l04-c2",
+      "prompt": "Say: 'Solve 3x + 2y = 16 and 5x − 2y = 16.'",
+      "lookFor": "(4, 2). Adding gives 8x = 32, so x = 4; then 12 + 2y = 16 gives y = 2. Check: 5 × 4 − 2 × 2 = 20 − 4 = 16.",
+      "ifNotYet": "Circle the y terms in one color. Ask 'Do they cancel if you add or if you subtract?' Then add column by column. Practice one system a day for a week.",
+      "standards": ["8.EE.C.8.b"],
+      "milestone": "All checks right on one day, each answer checked in both equations."
+    },
+    {
+      "id": "g8-m05-l04-c3",
+      "prompt": "Say: 'Solve 2x + y = 9 and x + 3y = 12. Nothing cancels yet, so what will you multiply first?'",
+      "lookFor": "(3, 3). One way: multiply the first equation by 3 to get 6x + 3y = 27, subtract the second to get 5x = 15, so x = 3; then 2 × 3 + y = 9 gives y = 3. Check: 3 + 9 = 12. Multiplying the second by 2 and subtracting also works.",
+      "ifNotYet": "Ask 'What could you multiply the first equation by so its y term matches the 3y in the second?' Write the new equation under the old one, multiplying every term. Practice one multiply-first system a day for a week.",
+      "standards": ["8.EE.C.8.b"],
+      "milestone": "All checks right on one day, each answer checked in both equations."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m05-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Solving systems by elimination",
+        "instructions_parent": "Your child solves each system by elimination in the work space unless the problem says otherwise, writes the answer in the box and checks it in both equations.",
+        "items": [
+          {"type": "problem", "text": "Kwame and Mei read 11 books between them this month, and Kwame read 5 more than Mei: x + y = 11 and x − y = 5. How many did each read?", "answer": "box", "box_width": 1.4, "work": 1.0},
+          {"type": "problem", "text": "2x + y = 10 and 3x − y = 15", "answer": "box", "box_width": 1.4, "work": 1.0},
+          {"type": "problem", "text": "At a bakery, 3 muffins and 4 cookies cost $18, and 3 muffins and 1 cookie cost $9: 3x + 4y = 18 and 3x + y = 9. What does each cost?", "answer": "box", "box_width": 1.4, "work": 1.0},
+          {"type": "problem", "text": "5x + 2y = 1 and −5x + 3y = 14", "answer": "box", "box_width": 1.4, "work": 1.0},
+          {"type": "problem", "text": "x + 3y = 10 and 2x − y = 6", "answer": "box", "box_width": 1.4, "work": 1.0},
+          {"type": "problem", "text": "At a garden store, 2 pots and 3 seed packets cost $12, and 1 pot and 1 seed packet cost $5: 2x + 3y = 12 and x + y = 5. What does each cost?", "answer": "box", "box_width": 1.4, "work": 1.0},
+          {"type": "problem", "text": "4x − y = 7 and 2x + 3y = 21", "answer": "box", "box_width": 1.4, "work": 1.0},
+          {"type": "problem", "text": "3x + 2y = −4 and 3x − 2y = 16", "answer": "box", "box_width": 1.4, "work": 1.0},
+          {"type": "problem", "text": "Lucía and her grandmother picked 31 tomatoes, and Lucía picked 9 more than her grandmother. Write a system and find how many each picked.", "answer": "box", "box_width": 1.4, "work": 1.0},
+          {"type": "problem", "text": "Dawit solved x + y = 8 and x − y = 2 by adding and wrote 2x = 6, so x = 3. Find the mistake and solve it.", "answer": "lines", "lines": 1, "work": 1.0}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Add the equations x + y = 10 and x − y = 4. The y and the negative y cancel, leaving 2x = 14. So x = 7, and then y = 3.", "show": [{"text": "x + y = 10"}, {"text": "x − y = 4"}, {"text": "Add: 2x = 14, so (7, 3)"}]},
+      {
+        "type": "equation",
+        "say": "Adding two equations gave 2x = 14. Divide both sides by 2. What is x?",
+        "a": 2,
+        "b": 7,
+        "op": "×",
+        "unknown": "b",
+        "options": [6, 7, 12],
+        "answer": 7,
+        "hints": [
+          "2 times what number makes 14?",
+          "What is half of 14?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solve the system 3x + 2y = 16 and x − 2y = 0.",
+        "options": [{"text": "(4, 2)"}, {"text": "(2, 4)"}, {"text": "(4, 3)"}, {"text": "(16, 0)"}],
+        "answer": 0,
+        "hints": [
+          "The y terms are 2y and −2y. What happens to them when you add the equations?",
+          "Adding gives 4x = 16. Find x, then put it into x − 2y = 0 to find y."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solve the system 2x + 5y = 19 and 2x + y = 7.",
+        "options": [{"text": "(3, 1)"}, {"text": "(1, 5)"}, {"text": "(3, 2)"}, {"text": "(2, 3)"}],
+        "answer": 3,
+        "hints": [
+          "Both equations have 2x. Subtracting one equation from the other makes the x terms cancel.",
+          "Subtracting gives 4y = 12. Find y, then put it into 2x + y = 7."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "To solve x + 2y = 11 and 3x − y = 5 by elimination, what is a good first step?",
+        "options": [
+          {"text": "Add the two equations as they are."},
+          {"text": "Multiply 3x − y = 5 by 2, so the y terms become 2y and −2y."},
+          {"text": "Multiply x + 2y = 11 by 2."},
+          {"text": "Subtract 5 from 11."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Look for a variable you can make into opposites. Which y terms are there now?",
+          "If you add the equations as they are, does x or y cancel? What multiplier would turn −y into −2y?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps for solving 4x − 3y = −1 and 2x + 3y = 13 in order.",
+        "items": [
+          {"text": "Add the equations. The y terms cancel: 6x = 12."},
+          {"text": "Divide both sides by 6: x = 2."},
+          {"text": "Put x = 2 into 2x + 3y = 13: 4 + 3y = 13, so y = 3."},
+          {"text": "Check in 4x − 3y = −1: 8 − 9 = −1."}
+        ],
+        "hints": [
+          "First get an equation with only one variable in it.",
+          "Find x before you can find y, and check at the end."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each system. To cancel a variable, should you add the equations as they are, or subtract one from the other?",
+        "bins": [{"text": "Add"}, {"text": "Subtract"}],
+        "items": [
+          {"text": "2x + y = 9 and x − y = 3", "bin": 0},
+          {"text": "5x − 4y = 6 and 2x + 4y = 8", "bin": 0},
+          {"text": "−x + 6y = 4 and x + 2y = 4", "bin": 0},
+          {"text": "3x + 2y = 12 and x + 2y = 8", "bin": 1},
+          {"text": "2x + 3y = 7 and 2x − y = 3", "bin": 1},
+          {"text": "4x + y = 10 and 4x − 3y = 2", "bin": 1}
+        ],
+        "hints": [
+          "Look for two terms with the same variable. Are they opposites, like 4y and −4y, or the same, like 2y and 2y?",
+          "Opposites cancel when you add. Matching terms cancel when you subtract."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You solved systems by elimination, adding, subtracting and multiplying first when needed.",
+        "offscreen": "Ask a grown-up for the sum and the difference of two secret numbers. Write the two equations, add them, and find both numbers."
+      }
+    ]
+  }
+}

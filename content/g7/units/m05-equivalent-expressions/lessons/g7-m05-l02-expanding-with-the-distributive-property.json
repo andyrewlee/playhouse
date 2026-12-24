@@ -1,0 +1,154 @@
+{
+  "id": "g7-m05-l02",
+  "order": 2,
+  "title": "Expanding with the distributive property",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.EE.A.1", "MP6"],
+  "objective": "Your child expands expressions with the distributive property when the factor outside the parentheses, or a term inside, is negative, a fraction or a decimal: −3(2x − 5) = −6x + 15, (1/2)(6y + 10) = 3y + 5, 0.4(5n − 10) = 2n − 4 and −(x − 7) = −x + 7. They multiply the outside factor by every term inside, sign included, and then combine like terms when the expanded expression has more than one of a kind, as in 5 + 2(x − 4) = 2x − 3.",
+  "objectiveChild": "I can use the distributive property to expand expressions with negative, fraction and decimal factors, and keep every sign right.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "10 envelopes or paper pockets",
+    "About 40 pennies or dried beans",
+    "A few paper clips",
+    "22 small paper slips for IOUs",
+    "Grid paper",
+    "Colored pencils in two colors",
+    "Index cards and a marker",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "distributive property", "meaning": "Multiplying a sum is the same as multiplying each term and adding: a(b + c) = ab + ac. It works for any numbers, including negatives, fractions and decimals."},
+    {"word": "expand", "meaning": "To rewrite a product with parentheses as a sum of terms, by multiplying the outside factor by every term inside: −3(2x − 5) = −6x + 15."},
+    {"word": "factor", "meaning": "A number or expression being multiplied. In −3(2x − 5), the factors are −3 and (2x − 5)."},
+    {"word": "opposite of an expression", "meaning": "What you get by multiplying it by −1. The opposite of x − 7 is −(x − 7), which expands to −x + 7."}
+  ],
+  "prerequisites": ["g7-m05-l01", "g7-m04-l04"],
+  "checks": [
+    {
+      "id": "g7-m05-l02-c1",
+      "prompt": "Write −5(3x − 2). Say: 'Expand this. Tell me the sign of each new term and why.'",
+      "lookFor": "−15x + 10. −5 times 3x is −15x, and −5 times −2 is positive 10 because a negative times a negative is positive.",
+      "ifNotYet": "Rewrite the inside as a sum first, −5(3x + (−2)), and draw an arrow from the −5 to each term. Say each product with its sign before writing it. Expand one expression a day for a week, then ask again.",
+      "standards": ["7.EE.A.1", "MP6"],
+      "milestone": "All checks right on one day, with every sign explained."
+    },
+    {
+      "id": "g7-m05-l02-c2",
+      "prompt": "Write (3/4)(8a + 12) and 1.5(4 − 2b). Say: 'Expand both.'",
+      "lookFor": "6a + 9 and 6 − 3b. Your child multiplies 3/4 by both 8a and 12, and 1.5 by both 4 and −2b.",
+      "ifNotYet": "Find each product on its own first, as plain numbers: (3/4)(8) = 6 and (3/4)(12) = 9. Then put the variable back. Do one fraction and one decimal expansion a day for a week, then ask again.",
+      "standards": ["7.EE.A.1"],
+      "milestone": "All checks right on one day, with every sign explained."
+    },
+    {
+      "id": "g7-m05-l02-c3",
+      "prompt": "Write 10 − 3(x + 2). Say: 'Write this as simply as you can. Check your answer with x = 1.'",
+      "lookFor": "−3x + 4 (10 − 3x − 6). The check: 10 − 3(3) = 1, and −3 + 4 = 1. Your child does not subtract 10 − 3 first to get 7(x + 2).",
+      "ifNotYet": "Ask 'What is being multiplied by (x + 2)? Is it 3 or −3?' Rewrite as 10 + (−3)(x + 2) before expanding. Do one expression of this kind a day for a week, then ask again.",
+      "standards": ["7.EE.A.1", "MP6"],
+      "milestone": "All checks right on one day, with every sign explained."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m05-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Expanding with the distributive property",
+        "instructions_parent": "Your child expands each expression, and simplifies where there are like terms. The answer goes in the box.",
+        "items": [
+          {"type": "problem", "text": "Three cousins each buy a movie ticket for x dollars and popcorn for $5. Expand 3(x + 5) to show the total.", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "**6(2y − 1)**", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "**−2(a + 4)**", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "Expand −5(3 − n). Say the sign of each new term and why.", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "**−(4k − 9)**", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "Three roommates split a bill of 9x + 12 dollars equally. Expand (1/3)(9x + 12) to show one share.", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "On half-price day, Dalia's cart would have cost 8m − 6 dollars: 8 notebooks at m dollars each, minus a $6 coupon. Expand 0.5(8m − 6) to find the sale total.", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "**(2/5)(10p − 15)**", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "Chen starts a phone game with 4 coins, then plays 3 levels. Each level earns 2x coins but costs 1 coin to enter. Simplify 4 + 3(2x − 1).", "answer": "box", "box_width": 2.0, "work": 0.5},
+          {"type": "problem", "text": "**−6(0.5x + 2) + 4x**", "answer": "box", "box_width": 2.0, "work": 0.5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Negative 3 multiplies every term inside. Negative 3 times 2x is negative 6x, and negative 3 times negative 5 is positive 15.", "show": [{"text": "−3(2x − 5)"}, {"text": "(−3)(2x) + (−3)(−5)"}, {"text": "−6x + 15"}]},
+      {
+        "type": "choose",
+        "say": "Which expression is equivalent to −4(x + 6)?",
+        "options": [{"text": "−4x + 6"}, {"text": "−4x + 24"}, {"text": "−4x − 24"}],
+        "answer": 2,
+        "hints": [
+          "Negative 4 multiplies both terms inside. What is negative 4 times 6?",
+          "A negative times a positive is negative, so negative 4 times 6 is negative 24."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which expression is equivalent to (1/2)(6y + 10)?",
+        "options": [{"text": "3y + 5"}, {"text": "3y + 10"}, {"text": "12y + 20"}],
+        "answer": 0,
+        "hints": [
+          "Multiplying by 1/2 is the same as taking half. What is half of 6y?",
+          "Now take half of the 10 too."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which expression is equivalent to −(x − 7)?",
+        "options": [{"text": "−x − 7"}, {"text": "−x + 7"}, {"text": "x − 7"}],
+        "answer": 1,
+        "hints": [
+          "The minus sign in front means negative 1 times everything inside. What is negative 1 times x?",
+          "What is negative 1 times negative 7?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which expression is equivalent to 0.4(5n − 10)?",
+        "options": [{"text": "2n − 4"}, {"text": "2n − 10"}, {"text": "20n − 40"}],
+        "answer": 0,
+        "hints": [
+          "Multiply 0.4 by 5n first. What is 0.4 times 5?",
+          "Now multiply 0.4 by 10. Four tenths of 10 is how much?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort these expressions: which ones are equivalent to −2(3 − x)?",
+        "bins": [{"text": "Equivalent to −2(3 − x)"}, {"text": "Not equivalent"}],
+        "items": [
+          {"text": "−6 + 2x", "bin": 0},
+          {"text": "2x − 6", "bin": 0},
+          {"text": "2(x − 3)", "bin": 0},
+          {"text": "−6 − 2x", "bin": 1},
+          {"text": "−6 + x", "bin": 1},
+          {"text": "2x + 6", "bin": 1}
+        ],
+        "hints": [
+          "Expand −2(3 − x) first. What is negative 2 times 3? What is negative 2 times negative x?",
+          "−2(3 − x) is −6 + 2x. Test each one with x = 1: which ones give negative 4, like −2(3 − 1)?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which expression is equivalent to 5 + 2(x − 4)?",
+        "options": [{"text": "7x − 28"}, {"text": "2x + 1"}, {"text": "2x − 3"}],
+        "answer": 2,
+        "hints": [
+          "Multiplication comes before addition, so expand 2(x − 4) first. What do you get?",
+          "2(x − 4) is 2x − 8. Now combine 5 and negative 8."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You expanded expressions with negative, fraction and decimal factors and kept every sign right.",
+        "offscreen": "Write a price story with the distributive property: 4 friends each pay for a $12 ticket minus a $2.50 coupon. Find 4(12 − 2.5) two ways, all at once and by expanding."
+      }
+    ]
+  }
+}

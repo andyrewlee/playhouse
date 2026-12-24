@@ -1,0 +1,159 @@
+{
+  "id": "g5-m04-l05",
+  "order": 5,
+  "title": "Divide a decimal by a whole number",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.NBT.B.7", "MP3"],
+  "objective": "Your child divides a decimal to hundredths by a whole number, such as 7.2 ÷ 3 or 4.56 ÷ 4. They share place-value disks one place at a time, trading leftover ones for tenths and leftover tenths for hundredths, think of decimals as tenths or hundredths (2.4 ÷ 6 is 24 tenths ÷ 6), and check each quotient with multiplication and an estimate.",
+  "objectiveChild": "I can divide a decimal by a whole number by sharing one place at a time and check my answer with multiplication.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A 3-pack with a \"3 for $2.85\" note",
+    "8 paper dollar bills",
+    "About 30 dimes, real or paper",
+    "About 30 pennies, real or paper",
+    "5 paper plates or squares of paper",
+    "Four plate cards for each player marked 2, 3, 4 and 5",
+    "Two dice",
+    "Grid paper",
+    "A pencil",
+    "Index cards",
+    "Multi-packs from the pantry or a store flyer"
+  ],
+  "vocabulary": [
+    {"word": "quotient", "meaning": "The answer when you divide."},
+    {"word": "dividend", "meaning": "The number being divided or shared."},
+    {"word": "divisor", "meaning": "The number you divide by, such as how many groups you share into."},
+    {"word": "share equally", "meaning": "Give every group the same amount, with nothing left over."}
+  ],
+  "prerequisites": ["g5-m04-l04", "g4-m06-l02"],
+  "checks": [
+    {
+      "id": "g5-m04-l05-c1",
+      "prompt": "Say: 'Share 8.4 equally among 3 using disks or a drawing. How much does each get? What did you do with the ones left over?'",
+      "lookFor": "2.8. Your child gives each group 2 ones, trades the 2 leftover ones for 20 tenths, adds the 4 tenths to make 24 tenths, and gives each group 8 tenths.",
+      "ifNotYet": "Share with real coins first: share $8.40 among 3 people using dollars and dimes, trading leftover dollars for dimes at the 'bank'. Then do the same with disks. Practice one problem a day for a week, then try again.",
+      "standards": ["5.NBT.B.7", "MP3"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g5-m04-l05-c2",
+      "prompt": "Say: 'What is 6.75 ÷ 5? Check your answer with multiplication.'",
+      "lookFor": "1.35, with a check such as 5 × 1.35 = 5 + 1.5 + 0.25 = 6.75, and an estimate that 6.75 ÷ 5 is a little more than 1.",
+      "ifNotYet": "Have your child write the trades in a short list beside the problem (6 ones: 1 each, 1 left; 17 tenths: 3 each, 2 left; 25 hundredths: 5 each). Practice that habit on three problems, then try again.",
+      "standards": ["5.NBT.B.7", "MP3"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m04-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Divide a decimal by a whole number",
+        "instructions_parent": "Your child estimates, divides by sharing one place at a time, and checks each answer by multiplying. They can write the check beside each problem. For problem 10 they explain Marisol's mistake.",
+        "items": [
+          {"type": "equation", "expression": "0.8 ÷ 2 = ___"},
+          {"type": "equation", "expression": "0.9 ÷ 3 = ___"},
+          {"type": "equation", "expression": "4.8 ÷ 4 = ___"},
+          {"type": "equation", "expression": "6.4 ÷ 2 = ___"},
+          {"type": "equation", "expression": "3.6 ÷ 6 = ___"},
+          {"type": "equation", "text": "A 5.4-meter rope is cut into 3 equal jump ropes. How long is each?", "expression": "5.4 ÷ 3 = ___"},
+          {"type": "problem", "text": "Five friends split a $7.25 pizza equally. What does each pay? (7.25 ÷ 5)", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Four equal bags of flour weigh 8.16 kg in all. What does one weigh? (8.16 ÷ 4)", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Yusuf and three friends share $9.60 equally. How much does each of the four get?", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Marisol says 8.4 ÷ 4 = 2.01. Is Marisol right? Fix it.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "To share 7.2 among 3, share the ones first. Trade the leftover one for 10 tenths, then share all the tenths.",
+        "show": {"text": "7.2 ÷ 3 = 2.4"}
+      },
+      {
+        "type": "equation",
+        "say": "Share 24 tenths equally among 6 groups. How many tenths does each group get?",
+        "a": 24,
+        "b": 6,
+        "op": "÷",
+        "options": [4, 18, 30],
+        "answer": 4,
+        "hints": [
+          "There are 6 groups. How many tenths can go in each group so that all 24 are used?",
+          "What number times 6 makes 24?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "So 2.4 ÷ 6 is 4 tenths in each group. Which decimal is 4 tenths?",
+        "options": [{"text": "0.4"}, {"text": "4"}, {"text": "0.04"}],
+        "answer": 0,
+        "hints": [
+          "Is 4 tenths more or less than 1 whole?",
+          "The first place after the decimal point is the tenths place. Which choice has 4 there?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Share $6.30 equally among 3 friends. How much does each friend get?",
+        "options": [{"text": "$2.01"}, {"text": "$20.10"}, {"text": "$2.10"}],
+        "answer": 2,
+        "hints": [
+          "Share the dollars first: 6 dollars among 3 friends. How many dollars each?",
+          "Now share the 3 dimes among 3 friends. How many dimes each? Are there any pennies?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 9.6 ÷ 4?",
+        "options": [{"text": "2.14"}, {"text": "2.4"}, {"text": "24"}],
+        "answer": 1,
+        "hints": [
+          "Share the 9 ones among 4 groups. How many each, and how many are left over?",
+          "Trade the leftover one for 10 tenths and add the 6 tenths. Now share those tenths among 4."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 4.56 ÷ 4?",
+        "options": [{"text": "1.4"}, {"text": "11.4"}, {"text": "1.14"}],
+        "answer": 2,
+        "hints": [
+          "4 ones among 4 groups is 1 each. Now 5 tenths among 4 groups. How many each, and what is left?",
+          "Trade the leftover tenth for 10 hundredths and add the 6 hundredths. Share those among 4."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ben says 5.1 ÷ 3 = 1.7. Which multiplication checks Ben's answer?",
+        "options": [{"text": "3 × 1.7"}, {"text": "5.1 × 3"}, {"text": "1.7 × 5.1"}],
+        "answer": 0,
+        "hints": [
+          "If each of 3 groups gets 1.7, what do all the groups make together?",
+          "Multiply the number of groups by the amount in each group. Does it give back 5.1?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Estimate first. Which is the sensible answer for 9.36 ÷ 3?",
+        "options": [{"text": "31.2"}, {"text": "3.12"}, {"text": "0.312"}],
+        "answer": 1,
+        "hints": [
+          "9.36 is about 9. What is 9 ÷ 3?",
+          "The quotient should be close to 3. Which choice is close to 3?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You shared decimals one place at a time, traded what was left over, and checked with multiplication.",
+        "offscreen": "Pretend 4 people split a restaurant bill of $9.20 equally. Work out each person's share, then check by multiplying."
+      }
+    ]
+  }
+}

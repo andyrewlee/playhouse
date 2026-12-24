@@ -1,0 +1,151 @@
+{
+  "id": "g4-m01-l04",
+  "order": 4,
+  "title": "Multi-step problems with a letter for the unknown",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.OA.A.3", "MP4"],
+  "objective": "Your child solves word problems that take two or three steps and use any of the four operations. They plan the steps, write one equation with a letter for the unknown (using parentheses when a step must come first), solve it, and say what the letter stands for.",
+  "objectiveChild": "I can solve a problem with more than one step and write one equation with a letter for the unknown.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A snack-stand menu written on paper",
+    "Play money or slips of paper marked 1, 5, 10 and 20 dollars",
+    "Sticky notes",
+    "Paper",
+    "A pencil",
+    "Three dice",
+    "10 index cards",
+    "A grocery receipt"
+  ],
+  "vocabulary": [
+    {"word": "multi-step problem", "meaning": "A word problem you solve in more than one step."},
+    {"word": "letter for the unknown", "meaning": "A letter, like m, that stands for the number you are looking for."},
+    {"word": "parentheses", "meaning": "The curved marks ( ) that show which part of an equation to do first."},
+    {"word": "order of operations", "meaning": "The rule for which part to do first: parentheses, then multiply and divide, then add and subtract."}
+  ],
+  "prerequisites": ["g4-m01-l03", "g3-m04-l03"],
+  "checks": [
+    {
+      "id": "g4-m01-l04-c1",
+      "prompt": "Say: 'A farmer packs 6 crates with 9 melons in each crate. Then the farmer sells 17 melons. Write one equation with a letter for the melons left, and solve it.'",
+      "lookFor": "An equation such as 6 × 9 - 17 = m, and m = 37 melons. Your child says 'm is the melons left' and multiplies first.",
+      "ifNotYet": "Write the steps on two lines first (6 × 9 = 54, 54 - 17 = 37), then show how they join into one line by putting 6 × 9 where the 54 was. Practice with one story a day for a week.",
+      "standards": ["4.OA.A.3"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g4-m01-l04-c2",
+      "prompt": "Say: 'A class has 70 crayons. They give away 14, then share the rest equally among 8 tables. Write one equation with a letter for the crayons at each table, and solve it.'",
+      "lookFor": "(70 - 14) ÷ 8 = c, and c = 7 crayons. Your child explains why the parentheses are needed: the giving away happens first.",
+      "ifNotYet": "Solve it without parentheses first (70 - 14 ÷ 8) and see that it doesn't work. Ask 'What happened first in the story?' Write one equation with parentheses each day for a week.",
+      "standards": ["4.OA.A.3"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Multi-step problems with a letter for the unknown",
+        "instructions_parent": "Read each problem aloud. Your child plans the steps in the work space, writes one equation with a letter for the unknown, solves it and writes the answer as a sentence.",
+        "items": [
+          {"type": "problem", "text": "Aiyana buys 2 packs of pencils with 10 pencils in each pack. She gives away 5. How many pencils does she have?", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "A movie costs 8 dollars a ticket. Dad buys 4 tickets and a 6-dollar popcorn. How much does he spend?", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "There are 63 kids at a camp. They make 7 equal teams, then each team gets 2 more kids. How many kids are on each team now?", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "Dmitri has 100 dollars. He buys a bike lock for 15 dollars and 2 lights for 9 dollars each. How much is left?", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "Nkechi has 5 shells. Her cousin has 7 times as many. How many shells do they have together?", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "A garden has 8 rows of 6 carrots. Rabbits eat 13 carrots. How many carrots are left?", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "A baker has 90 muffins. She sells 18 and packs the rest into boxes of 9. How many boxes does she fill?", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "Write a story for the equation 5 × 6 + 4 = s, then solve it.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "A multi-step problem takes more than one step. Write one equation, with a letter for the unknown. In 50 - 3 × 8 = m, multiply first.", "show": {"text": "50 - 3 × 8 = m"}},
+      {
+        "type": "choose",
+        "say": "Kai buys 4 packs of 6 juice boxes and 5 more single juice boxes. Let j be all the juice boxes. Which equation fits?",
+        "options": [{"text": "4 + 6 + 5 = j"}, {"text": "4 × 6 + 5 = j"}, {"text": "4 × 6 - 5 = j"}],
+        "answer": 1,
+        "hints": [
+          "4 packs of 6 are equal groups. Should that part use + or ×?",
+          "Kai gets 5 more. Should the 5 be added or taken away?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solve 7 × 8 - 19 = n.",
+        "options": [{"numeral": 37}, {"numeral": 75}, {"numeral": 46}],
+        "answer": 0,
+        "hints": [
+          "Which part do you do first, the times or the minus?",
+          "Find 7 × 8 first. Then take away 19."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Raj has 6 toy cars. His sister has 4 times as many. How many toy cars do they have together?",
+        "options": [{"numeral": 24}, {"numeral": 30}, {"numeral": 10}],
+        "answer": 1,
+        "hints": [
+          "First find the sister's cars. Is that times or more?",
+          "Now put Raj's cars and his sister's cars together."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "In w - 18 = 46, what number is w?",
+        "a": 64,
+        "b": 18,
+        "op": "-",
+        "unknown": "a",
+        "options": [28, 54, 64],
+        "answer": 64,
+        "hints": [
+          "w is the number you started with before taking away 18. Was it more or less than 46?",
+          "Add back the 18 that was taken away. What is 46 + 18?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A coach shares 45 stickers equally among 5 players. Then each player wins 3 more stickers. How many stickers does each player have now?",
+        "options": [{"numeral": 12}, {"numeral": 53}, {"numeral": 6}],
+        "answer": 0,
+        "hints": [
+          "What is the first step: sharing, or winning more?",
+          "Find 45 ÷ 5 first. Then add the 3 stickers each player won."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A bakery makes 96 rolls. It sells 40 rolls and puts the rest in bags of 8. Let b be the number of bags. Which equation fits?",
+        "options": [{"text": "96 - 40 ÷ 8 = b"}, {"text": "(96 - 40) ÷ 8 = b"}, {"text": "96 ÷ 8 - 40 = b"}],
+        "answer": 1,
+        "hints": [
+          "What happens first in the story: selling, or putting rolls in bags?",
+          "Parentheses show which part to do first. Which equation does the selling first?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mom buys 3 shirts for 9 dollars each and a hat for 12 dollars. How many dollars does she spend?",
+        "options": [{"numeral": 24}, {"numeral": 108}, {"numeral": 39}],
+        "answer": 2,
+        "hints": [
+          "First find what the shirts cost. 3 shirts at 9 dollars each is what times fact?",
+          "Now add the hat's 12 dollars to the shirts."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You planned the steps and wrote one equation for each problem. Big problems are just small steps in a row.",
+        "offscreen": "Ask your grown-up for a two-step problem about your snacks or toys, and write one equation with a letter for it."
+      }
+    ]
+  }
+}

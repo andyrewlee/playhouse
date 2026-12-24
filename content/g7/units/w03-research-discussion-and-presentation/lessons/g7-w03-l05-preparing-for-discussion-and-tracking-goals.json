@@ -1,0 +1,182 @@
+{
+  "id": "g7-w03-l05",
+  "order": 5,
+  "title": "Preparing for discussion and tracking goals",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["SL.7.1.a", "SL.7.1.b"],
+  "objective": "Your child prepares for a discussion by reading and marking an article, researching one fact from an outside source, and filling a prep sheet with evidence on both sides and a probing question. In the talk, they draw on that preparation explicitly to probe and reflect on ideas. They help the group agree on rules, set specific goals with deadlines, choose the roles the discussion needs, and track progress toward each goal, deciding what to do when the group falls behind.",
+  "objectiveChild": "I can come to a discussion prepared and use my evidence to dig into ideas, and I can help set rules, goals, deadlines and roles and keep track of our progress.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The article Should We Mine the Deep Sea? in this lesson, copied or printed with numbered paragraphs",
+    "A AA battery from a remote or toy",
+    "A potato",
+    "A prep sheet you make on paper",
+    "Three cups or bowls labeled Done, Partly and Not yet",
+    "Index cards for goal cards, role cards and mission cards",
+    "A sheet of poster paper for the rules",
+    "A pencil",
+    "A kitchen timer",
+    "A computer or tablet for a search you do together",
+    "A third person for the day 2 discussion, if you can"
+  ],
+  "vocabulary": [
+    {"word": "prepared", "meaning": "Having read, marked and researched the material, with evidence and questions ready before the talk starts."},
+    {"word": "probe", "meaning": "To ask or say something that digs deeper into an idea or pushes at a weak spot."},
+    {"word": "reflect", "meaning": "To think out loud about what an idea means or how it changes your thinking."},
+    {"word": "collegial", "meaning": "Respectful and cooperative, the way good teammates or coworkers talk to each other."},
+    {"word": "goal tracker", "meaning": "A sheet that lists the group's goals, their deadlines and whether each one is done."},
+    {"word": "progress tracker", "meaning": "The role that watches the clock and the goal tracker, and tells the group how it is doing."}
+  ],
+  "prerequisites": ["g7-w03-l04", "g6-w03-l05"],
+  "checks": [
+    {
+      "id": "g7-w03-l05-c1",
+      "prompt": "Two days before, hand your child a short article on a debatable question and say only: 'We'll discuss this in two days.' In the discussion, ask the question and then one harder follow-up. Afterward ask: 'How did you get ready? Show me where you used it.'",
+      "lookFor": "The article read and marked ahead without reminders; evidence on both sides and a probing question ready, plus at least one fact from an outside source with its source named; and the preparation used explicitly in the talk: at least one point with a paragraph number or quotation, the outside fact mentioned with its source, and a probing question or reflection that digs into an idea rather than just stating an opinion.",
+      "ifNotYet": "Play Prep card race twice this week, then hold a short discussion where your child stars two pieces of evidence beforehand and promises to say both out loud.",
+      "standards": ["SL.7.1.a"],
+      "milestone": "Comes to discussions prepared, including outside research, and draws on the preparation explicitly to probe and reflect on ideas."
+    },
+    {
+      "id": "g7-w03-l05-c2",
+      "prompt": "Before a family discussion of 12 to 15 minutes, say: 'You're in charge of setting us up. Help us agree on rules, set three goals with deadlines, decide which roles we need, and track our progress.' Partway through, slow the group down on purpose by telling a long story that is off the question.",
+      "lookFor": "Three or more rules for collegial talk agreed together; three goals that each say what to get done and by what minute, written on a goal tracker; roles chosen to fit the group's size and task, each with a clear job; and your child tracking progress during the talk: calling each deadline, marking each goal Done, Partly or Not yet, noticing the group has fallen behind and proposing a fix (such as bringing the talk back to the question, taking 2 more minutes or cutting a goal), and following the rules throughout.",
+      "ifNotYet": "Use the goal tracker and role cards from day 1, step 4, and hold a Dinner table seminar this week where your child is the progress tracker and says the status of each goal out loud at its deadline.",
+      "standards": ["SL.7.1.b"],
+      "milestone": "Follows rules for collegial discussion, tracks progress toward specific goals and deadlines, and defines individual roles as needed."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-w03-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Preparing for discussion and tracking goals",
+        "instructions_parent": "Hold a full discussion of 12 to 15 minutes, with a third person if you can, with your child leading the group in agreeing on goals and roles and keeping the goal cards and cups. Rotate roles so your child has at least one role they didn't have on day 1. Afterward, your child answers these items in writing.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Which piece of your preparation did you use in the discussion? What exactly did you say?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "How did your outside fact change the discussion?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Look at the goal cards. Was each goal Done, Partly or Not yet at its deadline? What did the group decide when it fell behind?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Which roles did we use, and why did we need those ones? Would you change the roles for a group of five?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Which rule did we follow best? Which was hardest? What would help next time?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Your neighbor Chidi asks, \"Is deep-sea mining good?\" Turn Chidi's question into a probing question.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "At a science club meeting, Nalani says, \"Let's figure out the ocean stuff.\" Turn that into a trackable goal for a 15 minute meeting.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "In a class discussion, Bao says, \"Mining sounds bad for fish.\" Rewrite Bao's comment so it draws on the article.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "parentIntro": "Read Should We Mine the Deep Sea? together before this game. Your child picks the most useful prep note, sorts trackable goals, decides what a progress tracker does when the group falls behind, matches jobs to roles, picks a role plan for a small group and picks a comment that uses preparation to probe an idea.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A strong discussion starts with preparation. Then the group agrees on rules, sets goals with deadlines, chooses roles and keeps checking its progress.",
+        "show": {"text": "Prepared. Rules. Goals with deadlines. Roles. Track progress."}
+      },
+      {
+        "type": "choose",
+        "say": "Which prep note will help most in the discussion?",
+        "options": [
+          {"text": "Paragraph 6: plow tracks from 1989 were still visible about 26 years later. Question: if recovery takes that long, how could a company prove its mining is safe?"},
+          {"text": "The ocean is deep."},
+          {"text": "I think mining is bad."}
+        ],
+        "answer": 0,
+        "hints": [
+          "A useful prep note has evidence you can point to and a question that digs deeper.",
+          "One choice is a fact everyone knows, and one is only an opinion. Which one has a paragraph number and a question?"
+        ],
+        "praise": "Yes. Evidence with its paragraph, and a question that pushes at a weak spot."
+      },
+      {
+        "type": "sort",
+        "say": "Sort each one: a specific goal with a deadline, or not a goal you can track?",
+        "bins": [{"text": "Trackable goal"}, {"text": "Not trackable"}],
+        "items": [
+          {"text": "By minute 5, list the strongest reason on each side.", "bin": 0},
+          {"text": "Have a great talk.", "bin": 1},
+          {"text": "By minute 10, agree on the one question scientists most need to answer.", "bin": 0},
+          {"text": "Talk about the ocean.", "bin": 1},
+          {"text": "By minute 14, each person names the evidence that mattered most.", "bin": 0},
+          {"text": "Try hard.", "bin": 1}
+        ],
+        "hints": [
+          "A trackable goal says exactly what to get done and by what minute, so you can check it off.",
+          "Look for a minute and a task you could mark done. The other three have neither."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "It's minute 5, and the group hasn't finished its first goal. What should the progress tracker do?",
+        "options": [
+          {"text": "Say nothing and hope the group catches up."},
+          {"text": "End the whole discussion early."},
+          {"text": "Call the deadline, say what's left, and ask the group to finish in 2 minutes or move on."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Tracking progress means noticing when the group is behind and helping it decide what to do.",
+          "Staying silent doesn't track anything, and quitting doesn't reach the goals. Which choice helps the group catch up?"
+        ],
+        "praise": "Right. Name the deadline, name what's left and let the group choose a fix."
+      },
+      {
+        "type": "sort",
+        "say": "Which role does each job belong to?",
+        "bins": [{"text": "Facilitator"}, {"text": "Evidence checker"}, {"text": "Progress tracker"}],
+        "items": [
+          {"text": "Opens with the question and invites everyone in", "bin": 0},
+          {"text": "Asks which paragraph says that", "bin": 1},
+          {"text": "Marks goal 1 as Partly done at minute 5", "bin": 2},
+          {"text": "Brings the talk back to the question", "bin": 0},
+          {"text": "Checks a quotation against the article", "bin": 1},
+          {"text": "Says we have 3 minutes left for goal 2", "bin": 2}
+        ],
+        "hints": [
+          "The facilitator runs the talk, the checker looks at the article, and the progress tracker watches the clock and the goals.",
+          "Anything about the question or inviting people is the facilitator's. Anything about paragraphs or quotations is the checker's. Anything about minutes or goals is the tracker's."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Only two people are in the discussion. Which plan defines the roles best?",
+        "options": [
+          {"text": "Nobody takes a role, because there are only two of us."},
+          {"text": "One person is facilitator and progress tracker, and the other is evidence checker and recorder."},
+          {"text": "One person takes all four roles, and the other only listens."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Defining roles as needed means fitting the roles to the size of the group and sharing the work.",
+          "With no roles, nobody tracks anything. With all the roles on one person, the other does nothing. Which plan shares the jobs?"
+        ],
+        "praise": "Yes. You fit the roles to the group, and both people have real jobs."
+      },
+      {
+        "type": "choose",
+        "say": "Which comment draws on preparation to probe an idea?",
+        "options": [
+          {"text": "Robots are cool."},
+          {"text": "Paragraph 3 says nodules could replace some mining on land, but paragraph 5 says animals live on the nodules. Is trading one habitat for another really better?"},
+          {"text": "I read the whole article."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Probing means using evidence to dig deeper, often with a question.",
+          "Which choice points to paragraphs and then asks something that pushes the idea further?"
+        ],
+        "praise": "Yes. Two paragraphs side by side, and a question that makes everyone think harder."
+      },
+      {
+        "type": "done",
+        "say": "You're ready to prepare for, set up and steer a discussion that gets somewhere!",
+        "offscreen": "Before your next family decision, suggest three goals with deadlines and offer to be the progress tracker."
+      }
+    ]
+  }
+}

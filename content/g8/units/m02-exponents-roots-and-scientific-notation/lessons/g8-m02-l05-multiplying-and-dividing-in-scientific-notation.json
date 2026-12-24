@@ -1,0 +1,155 @@
+{
+  "id": "g8-m02-l05",
+  "order": 5,
+  "title": "Multiplying and dividing in scientific notation",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.EE.A.4", "MP2"],
+  "objective": "Your child writes numbers in scientific notation, a number from 1 up to (but not including) 10 times a power of 10, and back again (0.00308 = 3.08 × 10⁻³). They multiply and divide numbers in scientific notation by working with the decimals and the powers of 10 separately, then adjusting the answer back into scientific notation ((3 × 10⁴)(5 × 10⁶) = 15 × 10¹⁰ = 1.5 × 10¹¹), including problems that mix decimal form and scientific notation.",
+  "objectiveChild": "I can write numbers in scientific notation and multiply and divide them.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A thick book with numbered pages",
+    "A ruler marked in millimeters",
+    "Index cards",
+    "Two colored pencils",
+    "A deck of playing cards",
+    "One die",
+    "Paper and a pencil",
+    "A calculator for checking"
+  ],
+  "vocabulary": [
+    {"word": "scientific notation", "meaning": "A way to write a number as a decimal from 1 up to but not including 10, times a power of 10, such as 4.5 × 10⁴ for 45,000."},
+    {"word": "standard form", "meaning": "A number written out with all its digits, such as 45,000 or 0.00308."},
+    {"word": "coefficient", "meaning": "In scientific notation, the decimal part in front of the power of 10. In 4.5 × 10⁴ it is 4.5."},
+    {"word": "regroup", "meaning": "Change the order and grouping of factors in a product, which never changes its value, so the decimals and the powers of 10 can be multiplied separately."}
+  ],
+  "prerequisites": ["g8-m02-l04", "g8-m02-l02"],
+  "checks": [
+    {
+      "id": "g8-m02-l05-c1",
+      "prompt": "Say: 'Write 0.000047 and 6,050,000 in scientific notation. Then write 3.2 × 10⁻³ in standard form.'",
+      "lookFor": "4.7 × 10⁻⁵, 6.05 × 10⁶ and 0.0032. Your child checks that each coefficient is at least 1 and less than 10.",
+      "ifNotYet": "Use the place value chart: put the digits in, then count how many places the decimal point moves to land just after the first nonzero digit. Moving left for a big number gives a positive exponent. Do two numbers a day for a week.",
+      "standards": ["8.EE.A.4"],
+      "milestone": "All checks right on one day, with the answers in true scientific notation."
+    },
+    {
+      "id": "g8-m02-l05-c2",
+      "prompt": "Write (3 × 10⁶)(4 × 10²) and (8.4 × 10⁹) ÷ (2.1 × 10³). Say: 'Find each one in scientific notation and tell me how you know your answer really is in scientific notation.'",
+      "lookFor": "12 × 10⁸, rewritten as 1.2 × 10⁹, and 4 × 10⁶. Your child explains that 12 is not less than 10, so they moved one factor of 10 from the 12 into the power of 10.",
+      "ifNotYet": "Write the problem with the coefficients in one color and the powers of 10 in another, multiply or divide each color separately, then fix the coefficient. Do one product and one quotient a day for a week.",
+      "standards": ["8.EE.A.4", "MP2"],
+      "milestone": "All checks right on one day, with the answers in true scientific notation."
+    },
+    {
+      "id": "g8-m02-l05-c3",
+      "prompt": "Say: 'Light travels about 300,000,000 meters every second. The Moon is about 3.84 × 10⁸ meters away. About how many seconds does moonlight take to reach us?'",
+      "lookFor": "300,000,000 = 3 × 10⁸, and (3.84 × 10⁸) ÷ (3 × 10⁸) = 1.28 × 10⁰, which is 1.28 seconds. Your child writes the decimal number in scientific notation first.",
+      "ifNotYet": "Rewrite every number in scientific notation before doing anything else, then divide the coefficients and the powers of 10 separately. Do one mixed-form story a day for a week.",
+      "standards": ["8.EE.A.4"],
+      "milestone": "All checks right on one day, with the answers in true scientific notation."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m02-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Multiplying and dividing in scientific notation",
+        "instructions_parent": "Your child gives every answer in scientific notation unless the problem asks for standard form, and shows the steps in the work spaces.",
+        "items": [
+          {"type": "problem", "text": "A stadium holds 52,000 fans. Write 52,000 in scientific notation.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "A cat flea is about 0.00308 meters long. Write 0.00308 in scientific notation.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Write 7.1 × 10⁵ in standard form.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Write 4.06 × 10⁻⁴ in standard form.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "(2 × 10³)(4 × 10⁵)", "answer": "box", "box_width": 1.8, "work": 0.6},
+          {"type": "problem", "text": "(6 × 10⁷)(5 × 10⁻²)", "answer": "box", "box_width": 1.8, "work": 0.7},
+          {"type": "problem", "text": "(9.6 × 10¹²) ÷ (3.2 × 10⁴)", "answer": "box", "box_width": 1.8, "work": 0.7},
+          {"type": "problem", "text": "(1.2 × 10⁻⁵) ÷ (4 × 10³)", "answer": "box", "box_width": 1.8, "work": 0.8},
+          {"type": "problem", "text": "Mateus reads that one grain of sand weighs about 0.0006 grams. How many grams do 7 × 10⁹ grains weigh?", "answer": "box", "box_width": 1.8, "work": 0.8},
+          {"type": "problem", "text": "Sunlight travels about 1.5 × 10¹¹ meters to Earth at about 3 × 10⁸ meters per second. How many seconds does it take? About how many minutes?", "answer": "lines", "lines": 1, "work": 0.8}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "In scientific notation, the first part is at least 1 and less than 10, and it is multiplied by a power of 10.", "show": [{"text": "45,000"}, {"text": "4.5 × 10⁴"}, {"text": "0.0062"}, {"text": "6.2 × 10⁻³"}]},
+      {
+        "type": "choose",
+        "say": "Which shows 0.00062 in scientific notation?",
+        "options": [{"text": "6.2 × 10⁴"}, {"text": "62 × 10⁻⁵"}, {"text": "6.2 × 10⁻⁴"}, {"text": "6.2 × 10⁻³"}],
+        "answer": 2,
+        "hints": [
+          "The number is less than 1, so the exponent is negative. The first part must be at least 1 and less than 10.",
+          "Move the decimal point to just after the 6. Count how many places it moved."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is each number written in scientific notation, or not?",
+        "bins": [{"text": "Scientific notation"}, {"text": "Not scientific notation"}],
+        "items": [
+          {"text": "3.7 × 10⁸", "bin": 0},
+          {"text": "1 × 10⁻⁶", "bin": 0},
+          {"text": "9.99 × 10²", "bin": 0},
+          {"text": "12 × 10⁴", "bin": 1},
+          {"text": "0.5 × 10³", "bin": 1},
+          {"text": "4 × 8⁵", "bin": 1},
+          {"text": "10 × 10⁻²", "bin": 1}
+        ],
+        "hints": [
+          "Check two things: is the first part at least 1 and less than 10, and is it times a power of 10?",
+          "10 is not less than 10, and 0.5 is less than 1. And 8⁵ is not a power of 10."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Find (4 × 10⁵)(3 × 10⁸) in scientific notation.",
+        "options": [{"text": "1.2 × 10¹⁴"}, {"text": "1.2 × 10¹³"}, {"text": "7 × 10¹³"}, {"text": "1.2 × 10⁴⁰"}],
+        "answer": 0,
+        "hints": [
+          "Multiply the first parts: 4 × 3. Then multiply the powers of 10 by adding the exponents.",
+          "The first part came out as 12, which is too big. 12 is 1.2 × 10, so one more factor of 10 joins the power of 10."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Find (6.3 × 10⁹) ÷ (2.1 × 10⁴).",
+        "options": [{"text": "3 × 10¹³"}, {"text": "4.2 × 10⁵"}, {"text": "0.3 × 10⁵"}, {"text": "3 × 10⁵"}],
+        "answer": 3,
+        "hints": [
+          "Divide the first parts: 6.3 ÷ 2.1. Think of 63 ÷ 21.",
+          "Divide the powers of 10 by subtracting the exponents: 9 − 4."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Find (2 × 10⁻³) ÷ (8 × 10⁴) in scientific notation.",
+        "options": [{"text": "4 × 10⁻⁷"}, {"text": "2.5 × 10⁻⁸"}, {"text": "2.5 × 10⁻⁷"}, {"text": "2.5 × 10¹"}],
+        "answer": 1,
+        "hints": [
+          "2 ÷ 8 is 0.25, and 10⁻³ ÷ 10⁴ is 10 to the −3 − 4.",
+          "0.25 is less than 1, so rewrite it as 2.5 × 10⁻¹, and add that −1 to the exponent."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sunlight travels 1.5 × 10¹¹ meters to reach Earth, at 300,000,000 meters per second. How many seconds does the trip take?",
+        "options": [{"text": "50 seconds"}, {"text": "5,000 seconds"}, {"text": "500 seconds"}, {"text": "4.5 × 10¹⁹ seconds"}],
+        "answer": 2,
+        "hints": [
+          "Write 300,000,000 in scientific notation first. Time is distance divided by speed.",
+          "1.5 ÷ 3 is 0.5, and 10¹¹ ÷ 10⁸ is 10³. Multiply them together."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You wrote numbers in scientific notation and multiplied and divided them.",
+        "offscreen": "The Moon is about 3.84 × 10⁸ meters away. How many seconds does its light take to reach us?"
+      }
+    ]
+  }
+}

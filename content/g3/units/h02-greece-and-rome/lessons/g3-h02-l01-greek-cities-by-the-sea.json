@@ -1,0 +1,129 @@
+{
+  "id": "g3-h02-l01",
+  "order": 1,
+  "title": "Greek cities by the sea",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.His.1.3-5", "D2.Geo.2.3-5"],
+  "objective": "Your child models the land of Greece to explain why it was many separate city-states joined by the sea, and builds a timeline that compares what was happening in Greece and elsewhere at the same time.",
+  "objectiveChild": "I can explain how mountains and sea shaped Greek cities, and show on a timeline what else was happening in the world.",
+  "durationMin": 40,
+  "sessions": 3,
+  "materials": [
+    "A big sheet of brown paper, such as a grocery bag",
+    "A blue towel or cloth",
+    "6 buttons or coins",
+    "About 1 meter of string",
+    "Paper taped into a strip about 60 cm long, and a ruler",
+    "8 small cards",
+    "A map that shows Greece and the Mediterranean Sea",
+    "30 dry beans and a die"
+  ],
+  "vocabulary": [
+    { "word": "polis", "meaning": "A Greek city-state: a town and the land around it with its own government." },
+    { "word": "BCE", "meaning": "Before the common era. These years count down to year 1." },
+    { "word": "timeline", "meaning": "A line that shows events in the order they happened." },
+    { "word": "archaeologist", "meaning": "A person who learns about the past from the things people left behind." },
+    { "word": "trade", "meaning": "To swap or sell goods with other people." }
+  ],
+  "prerequisites": ["g3-h01-l04"],
+  "checks": [
+    {
+      "id": "g3-h02-l01-c1",
+      "prompt": "Open a map or satellite view of Greece. Say: 'Use this to show me why the ancient Greeks lived in many separate cities, and why so many were near the sea.'",
+      "lookFor": "Points to mountains that split the land into small valleys, and to the long coast, and says that ships were the easier way to travel and trade.",
+      "ifNotYet": "Bring back the crumpled land. Send one donkey and one ship each day, count the days, and ask 'So who are this city's real neighbors?'",
+      "standards": ["D2.Geo.2.3-5"],
+      "milestone": "Uses a map or model to link where the Greeks lived to the land and sea around them."
+    },
+    {
+      "id": "g3-h02-l01-c2",
+      "prompt": "Write on slips: Olympic Games 776 BCE; Athens lets citizens rule 508 BCE; Monte Albán begun in Mexico about 500 BCE; Greek trading ship sinks about 300 BCE. Say: 'Put these in order. Which two were happening at nearly the same time?'",
+      "lookFor": "Orders them from 776 down to 300, and picks Athens and Monte Albán. Says that BCE years count down.",
+      "ifNotYet": "Play a countdown with the timeline marks, then place two cards a day, always asking 'What else was going on then?'",
+      "standards": ["D2.His.1.3-5"],
+      "milestone": "Puts events in order on a timeline and compares things that happened at the same time."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-h02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Greek cities by the sea",
+        "instructions_parent": "Put the model, the timeline and the passage away first. The timeline for 6 is on the page. In 7, look for clues that are really in the ship, and for honesty about what they can't prove. In 8, the reason matters more than the answer.",
+        "items": [
+          { "type": "problem", "text": "What was a polis?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name two things all the Greeks shared and one thing each city had for itself.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a piece of Greek land with mountains, two cities and the sea. Show the best way to carry olive oil from one city to the other.", "answer": "space", "space": 1.9 },
+          { "type": "problem", "text": "How did the mountains and the sea shape the way Greeks lived? Write one thing each of them did.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Which came first, 700 BCE or 400 BCE? How do you know?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Look at the timeline. Which two things started at almost the same time, in different parts of the world?", "answer": "lines", "lines": 2, "visual": { "kind": "figure", "width": 6.8, "height": 2.2, "shapes": [
+            { "line": [0.3, 1.1, 6.5, 1.1], "width": 2.5, "arrow": "end" },
+            { "line": [0.5, 1.0, 0.5, 1.2] }, { "line": [1.7, 1.0, 1.7, 1.2] }, { "line": [2.9, 1.0, 2.9, 1.2] }, { "line": [4.1, 1.0, 4.1, 1.2] }, { "line": [5.3, 1.0, 5.3, 1.2] },
+            { "text": "800 BCE", "at": [0.5, 0.82], "size": 9, "align": "center" }, { "text": "700 BCE", "at": [1.7, 0.82], "size": 9, "align": "center" }, { "text": "600 BCE", "at": [2.9, 0.82], "size": 9, "align": "center" }, { "text": "500 BCE", "at": [4.45, 0.82], "size": 9, "align": "center" }, { "text": "400 BCE", "at": [5.4, 0.82], "size": 9, "align": "center" },
+            { "circle": [0.79, 1.1, 0.06], "fill": "dark" }, { "line": [0.79, 1.1, 0.79, 1.5] }, { "text": "776: first Olympic", "at": [0.3, 1.7], "size": 9 }, { "text": "Games, Greece", "at": [0.3, 1.56], "size": 9 },
+            { "circle": [4.0, 1.1, 0.06], "fill": "dark" }, { "line": [4.0, 1.1, 4.0, 1.5] }, { "text": "about 508: citizens", "at": [3.0, 1.7], "size": 9 }, { "text": "rule in Athens", "at": [3.0, 1.56], "size": 9 },
+            { "circle": [4.74, 1.1, 0.06], "fill": "dark" }, { "line": [4.74, 1.1, 4.74, 1.5] }, { "text": "447: Parthenon", "at": [4.65, 1.7], "size": 9 }, { "text": "begun, Athens", "at": [4.65, 1.56], "size": 9 },
+            { "circle": [3.5, 1.1, 0.06], "fill": "color" }, { "line": [3.5, 1.1, 3.5, 0.55] }, { "text": "about 550: Persian", "at": [2.3, 0.4], "size": 9 }, { "text": "Empire begins", "at": [2.3, 0.26], "size": 9 },
+            { "circle": [4.1, 1.1, 0.06], "fill": "color" }, { "line": [4.1, 1.1, 4.1, 0.55] }, { "text": "about 500: city of Monte", "at": [4.0, 0.4], "size": 9 }, { "text": "Albán begun, Mexico", "at": [4.0, 0.26], "size": 9 }
+          ] } },
+          { "type": "problem", "text": "Divers find an old ship with six bowls, six spoons and jars from three lands. What could you work out from that? What couldn't you be sure of?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Imagine a wide, flat land with no mountains and no sea. Would you expect many small cities or fewer, larger ones? Explain.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "Ancient Greece was hundreds of small cities among mountains, by the sea. Let's see why.", "show": [{ "text": "mountains" }, { "text": "sea" }, { "text": "city-states" }] },
+      {
+        "type": "choose",
+        "say": "Two Greek cities have a mountain between them. Both have harbors. How would a trader send heavy jars?",
+        "options": [{ "text": "over the mountain by donkey" }, { "text": "by ship around the coast" }, { "text": "through a tunnel" }],
+        "answer": 1,
+        "hints": ["Which way can carry a lot of weight without a climb?", "The path by water may be longer, but is it easier?"]
+      },
+      {
+        "type": "sort",
+        "say": "Did all the Greek cities share it, or did each city have its own?",
+        "bins": [{ "text": "Shared" }, { "text": "Each had its own" }],
+        "items": [
+          { "text": "language", "bin": 0 },
+          { "text": "laws", "bin": 1 },
+          { "text": "government", "bin": 1 },
+          { "text": "the Olympic Games", "bin": 0 }
+        ],
+        "hints": ["Would people from two cities do this together?", "Every polis ruled itself. What does a city need to rule itself?"]
+      },
+      {
+        "type": "order",
+        "say": "Put these years in order, from the longest ago to the most recent.",
+        "items": [{ "text": "800 BCE" }, { "text": "500 BCE" }, { "text": "200 BCE" }, { "text": "100 CE" }],
+        "hints": ["BCE years count down, like the seconds before a rocket takes off.", "The biggest BCE number is the longest ago. CE comes after all of them."]
+      },
+      {
+        "type": "choose",
+        "say": "In 508 BCE Athens began to let its citizens rule. What was happening in the rest of the world?",
+        "options": [{ "text": "People in many places were building cities and empires" }, { "text": "Nothing, because history began in Greece" }, { "text": "Everyone was waiting for Rome" }],
+        "answer": 0,
+        "hints": ["Were there people in China, Persia and Mexico then?", "Look below the line on your timeline. What did you put there?"]
+      },
+      {
+        "type": "choose",
+        "say": "An old ship has four cups and four oil jugs. What is the best thing to say?",
+        "options": [{ "text": "Four hundred people sailed on it" }, { "text": "There is nothing we can learn" }, { "text": "There were probably four people on board" }],
+        "answer": 2,
+        "hints": ["How many cups does one person need?", "We can't be certain, so which small word helps?"]
+      },
+      {
+        "type": "choose",
+        "say": "Why did some Greeks sail away and start new cities?",
+        "options": [{ "text": "There wasn't enough farmland at home" }, { "text": "The sea was drying up" }, { "text": "One king ordered all of Greece to move" }],
+        "answer": 0,
+        "hints": ["What do small valleys between mountains run out of?", "Families grow. What does a bigger family need more of?"]
+      },
+      { "type": "done", "say": "You can see how land and sea shape the way people live.", "offscreen": "Crumple a piece of paper and open it a little. Where would you build a town, and how would you visit the next one?" }
+    ]
+  }
+}

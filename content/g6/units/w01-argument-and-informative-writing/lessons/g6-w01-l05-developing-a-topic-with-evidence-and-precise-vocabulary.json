@@ -1,0 +1,169 @@
+{
+  "id": "g6-w01-l05",
+  "order": 5,
+  "title": "Developing a topic with evidence and precise vocabulary",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.6.2.b", "W.6.2.d"],
+  "objective": "Your child develops each section of an informative piece with relevant facts, definitions, concrete details, quotations and examples, quoting exact words in quotation marks with the speaker named. Your child replaces vague words with precise ones and uses the subject's own vocabulary, such as circuit or electromagnet, explaining each expert word for the reader where it first appears.",
+  "objectiveChild": "I can develop my topic with facts, definitions, details, quotations and examples, and use precise words that an expert on my topic would use.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The model pieces Kai's first draft and Messages on a Wire in this lesson, printed in large type",
+    "A metal spoon",
+    "Index cards",
+    "A marker",
+    "Colored pencils",
+    "Lined paper",
+    "A pencil",
+    "Your child's plan and introduction from lesson 4",
+    "The source about your child's topic from lesson 4"
+  ],
+  "vocabulary": [
+    {"word": "develop", "meaning": "To build up a topic with information so the reader really understands it."},
+    {"word": "concrete detail", "meaning": "A specific detail a reader can picture, such as a metal arm clicking down."},
+    {"word": "quotation", "meaning": "Someone's exact words, set in quotation marks, with the speaker named."},
+    {"word": "precise language", "meaning": "Exact words that say just what you mean, such as traveled as an electric current instead of went."},
+    {"word": "subject-specific vocabulary", "meaning": "Words that experts in a subject use, such as circuit in science or treaty in history."},
+    {"word": "vague", "meaning": "Not clear or exact, such as thing, stuff or a long time ago."}
+  ],
+  "prerequisites": ["g6-w01-l04"],
+  "checks": [
+    {
+      "id": "g6-w01-l05-c1",
+      "prompt": "Write this section on paper: 'Lighthouses. Lighthouses are cool. They have lights. They help ships.' Say: 'Develop this section. Take out anything that isn't information, then add a definition, a concrete detail, an example and a quotation. Use a book or a credible website about lighthouses for facts, and quote exact words.'",
+      "lookFor": "'Lighthouses are cool' comes out. A definition (such as 'A lighthouse is a tower with a bright light that guides ships and warns them of rocks or shallow water'), a concrete detail (such as the large glass lens that focuses the light into a beam), an example (a lighthouse your child names from the source) and a quotation in quotation marks with the speaker or source named. Check any fact you aren't sure of together.",
+      "ifNotYet": "Give your child five labeled index cards: Fact, Definition, Concrete detail, Example, Quotation. Your child finds one item for each card in the source first, then writes the section from the cards.",
+      "standards": ["W.6.2.b"],
+      "milestone": "Develops a section with several kinds of relevant information, quoted correctly."
+    },
+    {
+      "id": "g6-w01-l05-c2",
+      "prompt": "Write this on paper: 'When it gets really cold, water turns into hard stuff. When it gets hot, water goes up into the air and disappears.' Say: 'Rewrite this with precise words a scientist would use, and explain each expert word for the reader.'",
+      "lookFor": "Vague words replaced and expert words explained, such as 'When water cools to 0 degrees Celsius, it freezes into ice, a solid. When water is heated, it evaporates, which means it changes from a liquid into a gas called water vapor. The water doesn't disappear; it is still in the air, even though we can't see it.'",
+      "ifNotYet": "Circle each vague word together (really cold, hard stuff, goes up, disappears) and ask 'What would a science book call it?' Look the words up together, then write them in a word bank with a short meaning beside each.",
+      "standards": ["W.6.2.d"],
+      "milestone": "Replaces vague words with precise ones and explains subject-specific words for the reader."
+    },
+    {
+      "id": "g6-w01-l05-c3",
+      "prompt": "Say: 'Write one full section of your informative piece from lesson 4. Use at least three kinds of information, such as a fact, a definition and a quotation, and at least two expert words, each explained where it first appears.'",
+      "lookFor": "A section that keeps to its heading and structure, with at least three kinds of relevant information, any quotation in quotation marks with its speaker named, at least two subject-specific words used correctly and explained, and no vague words such as thing or stuff.",
+      "ifNotYet": "Make a word bank of four expert words from the source with short meanings, and fill the five labeled cards (Fact, Definition, Concrete detail, Example, Quotation) before writing.",
+      "standards": ["W.6.2.b", "W.6.2.d"],
+      "milestone": "Writes a developed section with precise, explained vocabulary, without help."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-w01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Developing a topic with evidence and precise vocabulary",
+        "instructions_parent": "Read each item aloud with your child; they circle or write the answers. Item 9 is a new section of their own informative piece, written on their draft paper.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Which kind of information is this: \"A fossil is the preserved remains or traces of a living thing from long ago\"?", "answer": "box", "box_width": 2.4},
+          {"type": "problem", "text": "Which kind of information is this: \"The dinosaur's footprint was as wide as a car tire and pressed deep into the hardened mud\"?", "answer": "box", "box_width": 2.4},
+          {"type": "problem", "text": "Emeka wrote about a checkup: \"The doctor used a thing to listen to my heart.\" Replace the vague words.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Replace the vague words: \"Plants use the sun to make their food stuff.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Yusuf wrote this in a report on germs. Explain the expert word right after it appears: \"The scientist looked at the cells under a microscope.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Keiko interviewed a grandparent and wrote this. Fix the quotation: My grandmother said that school was harder back then and they walked far.", "answer": "lines", "lines": 2},
+          {"type": "choice", "text": "A section is called \"How Bees Make Honey.\" Which sentence doesn't belong?", "choices": ["(a) \"Worker bees collect nectar, a sugary liquid, from flowers.\"", "(b) \"Bees store nectar in wax cells and fan it with their wings until much of the water evaporates.\"", "(c) \"Some people are allergic to bee stings.\""]},
+          {"type": "problem", "text": "Name two subject-specific words for each topic: weather, the American Revolution, computers.", "answer": "none", "visual": {"kind": "table", "rows": [["Topic", "Two subject-specific words"], ["weather", ""], ["the American Revolution", ""], ["computers", ""]], "size": 14, "min_cell": 3.3}},
+          {"type": "oral", "text": "Write a second section of your own informative piece with at least three kinds of information and two explained expert words."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read both of Kai's drafts together before this game. Your child sorts definitions from details, picks precise wording, finds a correct quotation, sorts vague and precise words and chooses information that fits a section.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Informative writers develop a topic with facts, definitions, concrete details, quotations and examples, in precise words.",
+        "show": {"text": "Fact   Definition   Detail   Quotation   Example"}
+      },
+      {
+        "type": "sort",
+        "say": "Is each sentence a definition, or a concrete detail?",
+        "bins": [{"text": "Definition"}, {"text": "Concrete detail"}],
+        "items": [
+          {"text": "A circuit is a closed loop that electric current can flow through.", "bin": 0},
+          {"text": "An electromagnet is a piece of iron that becomes magnetic when current flows around it.", "bin": 0},
+          {"text": "A metal arm clicked down each time the key was pressed.", "bin": 1},
+          {"text": "Early telegraphs marked the signals on a moving strip of paper.", "bin": 1}
+        ],
+        "hints": [
+          "A definition tells what a word means. Look for the word is followed by a meaning.",
+          "A concrete detail lets you picture something happening. Which sentences could you see or hear?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Kai's first draft said: the message went through the wire. Which sentence is more precise?",
+        "options": [{"text": "The message traveled through the wire as pulses of electric current."}, {"text": "The message went through the wire really fast."}, {"text": "The message went through the thing."}],
+        "answer": 0,
+        "hints": [
+          "Adding really doesn't make a word more exact. Which choice says how the message moved?",
+          "Which sentence uses a word a scientist would use?"
+        ],
+        "praise": "Yes. Pulses of electric current says exactly how the message moved."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence uses a quotation correctly?",
+        "options": [{"text": "Morse sent What hath God wrought as his message."}, {"text": "On May 24, 1844, Morse tapped out the first official message: \"What hath God wrought.\""}, {"text": "Morse said something like God made stuff happen."}],
+        "answer": 1,
+        "hints": [
+          "A quotation uses someone's exact words. Which choice has quotation marks?",
+          "Which choice keeps the exact words and tells who sent them and when?"
+        ],
+        "praise": "Right. Exact words, quotation marks and the speaker named."
+      },
+      {
+        "type": "sort",
+        "say": "Is each word or phrase vague, or precise?",
+        "bins": [{"text": "Vague"}, {"text": "Precise"}],
+        "items": [
+          {"text": "stuff", "bin": 0},
+          {"text": "a thing", "bin": 0},
+          {"text": "electromagnet", "bin": 1},
+          {"text": "electric current", "bin": 1}
+        ],
+        "hints": [
+          "Could a reader picture exactly what you mean from the word?",
+          "Stuff and thing could mean almost anything. Which words name one exact idea?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence belongs in Kai's section How the Telegraph Worked?",
+        "options": [{"text": "The Pony Express shut down in 1861."}, {"text": "Samuel Morse was also a painter."}, {"text": "Pressing the key closed the circuit and sent current down the wire."}],
+        "answer": 2,
+        "hints": [
+          "The section explains how the machine sent a message. Which sentence is about that?",
+          "The Pony Express belongs in the section about how the telegraph changed communication."
+        ],
+        "praise": "Yes. That sentence explains how the telegraph worked."
+      },
+      {
+        "type": "choose",
+        "say": "Kai writes: an electromagnet, a piece of iron that becomes magnetic when current flows through wire wrapped around it. Why explain the word right there?",
+        "options": [{"text": "So a reader who doesn't know the word understands it right away"}, {"text": "To make the piece longer"}, {"text": "Because every single word needs a definition"}],
+        "answer": 0,
+        "hints": [
+          "Would every reader know what an electromagnet is?",
+          "Where is the best place to explain an expert word: at the end of the piece, or where it first appears?"
+        ],
+        "praise": "Right. Explaining an expert word where it first appears keeps the reader with you."
+      },
+      {
+        "type": "done",
+        "say": "You developed a topic with evidence and chose precise, expert words!",
+        "offscreen": "Pick one object in your kitchen and explain how it works to a grown-up using two expert words, explaining each one as you go."
+      }
+    ]
+  }
+}

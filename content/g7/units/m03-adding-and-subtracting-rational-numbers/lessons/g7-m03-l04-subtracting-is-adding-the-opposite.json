@@ -1,0 +1,151 @@
+{
+  "id": "g7-m03-l04",
+  "order": 4,
+  "title": "Subtracting is adding the opposite",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.NS.A.1.c", "MP8"],
+  "objective": "Your child learns that subtracting a rational number is the same as adding its opposite: p − q = p + (−q). They discover it from a pattern (5 − 1 = 4, 5 − 0 = 5, 5 − (−1) = 6) and from taking tiles away, then use it to subtract any rational numbers: 3 − (−8) = 3 + 8 = 11 and −1.5 − 2.25 = −1.5 + (−2.25) = −3.75. They write subtraction stories, such as a temperature that drops 5 degrees from −3 °C.",
+  "objectiveChild": "I can subtract positive and negative numbers by adding the opposite, and I can explain why that works.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The + and − paper tiles",
+    "An envelope",
+    "Index cards and a marker",
+    "A deck of playing cards with the face cards removed",
+    "The paper number line from −10 to 10",
+    "A thermometer, or a picture of one with a Celsius scale",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "difference", "meaning": "The answer to a subtraction. The difference 3 − (−8) is 11."},
+    {"word": "opposite", "meaning": "The number the same distance from 0 on the other side. The opposite of −8 is 8."},
+    {"word": "equivalent expressions", "meaning": "Two ways of writing that always give the same value, such as 6 − 10 and 6 + (−10)."},
+    {"word": "zero pair", "meaning": "One + tile and one − tile together, worth 0. Adding zero pairs to a pile does not change its value."}
+  ],
+  "prerequisites": ["g7-m03-l02", "g7-m03-l03"],
+  "checks": [
+    {
+      "id": "g7-m03-l04-c1",
+      "prompt": "Write −4 − 7, 5 − (−6) and −2 − (−9). Say: 'Rewrite each one as adding the opposite, then find the answer.'",
+      "lookFor": "−4 + (−7) = −11, 5 + 6 = 11 and −2 + 9 = 7. Your child changes only the second number to its opposite and keeps the first number as it is.",
+      "ifNotYet": "Say 'subtract means add the opposite' and have your child circle the number being subtracted before rewriting. Do three a day for a week, checking each on the number line.",
+      "standards": ["7.NS.A.1.c"],
+      "milestone": "All checks right on one day, each rewritten as adding the opposite."
+    },
+    {
+      "id": "g7-m03-l04-c2",
+      "prompt": "Give your child the tiles. Say: 'Use tiles to show why 2 − (−3) is the same as 2 + 3.'",
+      "lookFor": "Your child starts with 2 + tiles, sees there are no − tiles to take away, adds 3 zero pairs (the pile is still worth 2), removes 3 − tiles, and is left with 5 + tiles: the same as adding 3.",
+      "ifNotYet": "Model it once while your child narrates, then have them do 1 − (−2) the same way. Do one tile subtraction a day for a week.",
+      "standards": ["7.NS.A.1.c", "MP8"],
+      "milestone": "All checks right on one day, each rewritten as adding the opposite."
+    },
+    {
+      "id": "g7-m03-l04-c3",
+      "prompt": "Say: 'At midnight it was −3 °C. By 6 a.m. it had dropped 5 degrees. Write a subtraction for the new temperature, rewrite it as an addition and find it.'",
+      "lookFor": "−3 − 5 = −3 + (−5) = −8 °C. Your child explains that a drop of 5 moves 5 down the thermometer.",
+      "ifNotYet": "Put a finger on −3 on the thermometer and move it down 5 together. Then write what the finger did. Do one temperature story a day for a week.",
+      "standards": ["7.NS.A.1.c"],
+      "milestone": "All checks right on one day, each rewritten as adding the opposite."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m03-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Subtracting is adding the opposite",
+        "instructions_parent": "Your child rewrites each subtraction in the box as adding the opposite, then solves it, for example 4 − 9 = 4 + (−9) = −5.",
+        "items": [
+          {"type": "problem", "text": "**4 − 9**", "answer": "box", "box_width": 3.4},
+          {"type": "problem", "text": "**−6 − 3**", "answer": "box", "box_width": 3.4},
+          {"type": "problem", "text": "**7 − (−5)**", "answer": "box", "box_width": 3.4},
+          {"type": "problem", "text": "**−8 − (−8)**", "answer": "box", "box_width": 3.4},
+          {"type": "problem", "text": "Hana's score in a quiz game is −2. A 10 point penalty from earlier is taken away: −2 − (−10). What is Hana's score now?", "answer": "box", "box_width": 3.4},
+          {"type": "problem", "text": "A freezer starts at 0 °C and cools by 15 degrees: 0 − 15. What temperature is it now?", "answer": "box", "box_width": 3.4},
+          {"type": "problem", "text": "A snorkeler at −3.5 meters swims down 1.25 meters more: −3.5 − 1.25. How deep is the snorkeler now?", "answer": "box", "box_width": 3.4},
+          {"type": "problem", "text": "**1/3 − 5/6**", "answer": "box", "box_width": 3.4, "work": 0.5},
+          {"type": "problem", "text": "**−2 1/2 − (−4)**", "answer": "box", "box_width": 3.4, "work": 0.5},
+          {"type": "problem", "text": "The temperature at Dev's bus stop was −6 °C. It dropped 9 degrees overnight. Write a subtraction and an addition, and find the new temperature.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Subtracting a number is the same as adding its opposite. 7 minus negative 2 is 7 plus 2, which is 9.", "show": [{"text": "7 − (−2) = 7 + 2 = 9"}]},
+      {
+        "type": "order",
+        "say": "Put the facts in order so the number being subtracted goes down by 1 each time. Watch what happens to the answers.",
+        "items": [
+          {"text": "5 − 2 = 3"},
+          {"text": "5 − 1 = 4"},
+          {"text": "5 − 0 = 5"},
+          {"text": "5 − (−1) = 6"},
+          {"text": "5 − (−2) = 7"}
+        ],
+        "hints": [
+          "Look only at the number after the minus sign: 2, 1, 0, −1, −2. Which is first?",
+          "Start with 5 − 2. Each next fact subtracts 1 less, and the answer goes up by 1."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which addition means the same as 6 minus 10?",
+        "options": [{"text": "6 + 10"}, {"text": "−6 + 10"}, {"text": "6 + (−10)"}],
+        "answer": 2,
+        "hints": [
+          "Subtracting means adding the opposite. Which number gets changed to its opposite?",
+          "Keep the 6 as it is. The opposite of 10 is negative 10."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 3 minus negative 8?",
+        "options": [{"text": "11"}, {"text": "−5"}, {"text": "5"}, {"text": "−11"}],
+        "answer": 0,
+        "hints": [
+          "Rewrite it as adding the opposite. What is the opposite of negative 8?",
+          "3 − (−8) is 3 + 8."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is negative 7 minus negative 2?",
+        "options": [{"text": "−9"}, {"text": "−5"}, {"text": "5"}, {"text": "9"}],
+        "answer": 1,
+        "hints": [
+          "Rewrite it as adding the opposite: −7 + 2.",
+          "Start at negative 7 and move 2 to the right."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "It is negative 3 degrees Celsius at midnight. By 6 a.m. the temperature has dropped 5 degrees. Which is right?",
+        "options": [{"text": "−3 − 5 = 2 °C"}, {"text": "−3 − 5 = −8 °C"}, {"text": "−3 + 5 = 2 °C"}],
+        "answer": 1,
+        "hints": [
+          "A drop means the temperature goes down, so it gets colder than negative 3.",
+          "−3 − 5 is −3 + (−5). Start at negative 3 and move 5 down."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 1/2 minus 3/4?",
+        "options": [{"text": "1/4"}, {"text": "1 1/4"}, {"text": "−1/4"}, {"text": "−1 1/4"}],
+        "answer": 2,
+        "hints": [
+          "Write 1/2 as 2/4. Then 2/4 − 3/4 is 2/4 + (−3/4).",
+          "From 2/4, move 3 fourths to the left. You pass 0."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You subtracted by adding the opposite, and you saw why it works.",
+        "offscreen": "Next time a temperature drops or a price goes down, say it two ways: as a subtraction and as adding a negative number."
+      }
+    ]
+  }
+}

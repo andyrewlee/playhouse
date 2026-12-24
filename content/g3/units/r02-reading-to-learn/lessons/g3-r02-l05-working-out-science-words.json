@@ -1,0 +1,187 @@
+{
+  "id": "g3-r02-l05",
+  "order": 5,
+  "title": "Working out science words",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.3.4", "RI.3.10"],
+  "objective": "Your child works out the meaning of science words (magma, lava, vent, ash) and general academic words used in every subject (surface, layer, observe, predict) in a text about volcanoes, using clues the author leaves: a definition after called or or, an example or comparison, word parts and the sentences around the word. They also read a grade 3 science text aloud on their own.",
+  "objectiveChild": "I can figure out new science words and school words from the clues in a text.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The text Volcanoes: Mountains Made of Fire in this lesson, printed or copied in large type",
+    "The scientist's warning, written on a sheet of paper",
+    "A tube of toothpaste",
+    "A paper plate",
+    "A pencil",
+    "Index cards",
+    "A marker",
+    "Sticky notes",
+    "A cup",
+    "Food packages from the kitchen"
+  ],
+  "vocabulary": [
+    {"word": "context clue", "meaning": "A hint in the words around a new word that helps you figure out what it means."},
+    {"word": "subject word", "meaning": "A word used mostly in one subject, such as magma in science."},
+    {"word": "academic word", "meaning": "A school word used in many subjects, such as observe or predict."},
+    {"word": "magma", "meaning": "Melted rock deep under the ground."},
+    {"word": "erupt", "meaning": "To burst out, the way a volcano pushes out melted rock, gas and ash."}
+  ],
+  "prerequisites": ["g3-r02-l04"],
+  "checks": [
+    {
+      "id": "g3-r02-l05-c1",
+      "prompt": "Point to the word vent. Ask: 'What does vent mean here? Which words helped you?'",
+      "lookFor": "An opening where magma comes out of a volcano; the clue is 'an opening called a vent'.",
+      "ifNotYet": "Cover the word and read the sentence with a blank. Ask 'What did the magma push its way out through?' Then uncover the word.",
+      "standards": ["RI.3.4"],
+      "milestone": "Works out a subject word from a definition clue and names the clue, without help."
+    },
+    {
+      "id": "g3-r02-l05-c2",
+      "prompt": "Ask: 'What is the difference between magma and lava? What is a volcanologist, and how did you figure it out?'",
+      "lookFor": "Magma is melted rock under the ground; lava is the same melted rock once it reaches the surface. A volcanologist is a scientist who studies volcanoes; clues are the sentence itself and the word parts volcano and -ologist, like biologist.",
+      "ifNotYet": "Draw a volcano with a line for the ground. Write magma below the line and lava above it. For volcanologist, cover -ologist and ask 'What word do you see?'",
+      "standards": ["RI.3.4"],
+      "milestone": "Explains two related subject words and uses word parts for a new word."
+    },
+    {
+      "id": "g3-r02-l05-c3",
+      "prompt": "Ask your child to read the paragraph that starts 'Scientists who study volcanoes' aloud on their own, then tell you what predict means.",
+      "lookFor": "Reads the paragraph with no more than two or three words of help; predict means to tell ahead of time what will happen.",
+      "ifNotYet": "Echo read the paragraph sentence by sentence, then ask your child to read it alone again on another day.",
+      "standards": ["RI.3.10", "RI.3.4"],
+      "milestone": "Reads a grade 3 science paragraph on their own and explains a word in it."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-r02-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Working out science words",
+        "instructions_parent": "Reread the text, with your child reading paragraphs 1 to 3 on their own. For each word, your child finds it in the text and writes what it means and the kind of clue that helped.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "**crust**", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "**magma**", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "**surface**: Lucía's swim coach yells \"Come back to the surface!\" What does surface mean in the volcano text?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "**vent**", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "**ash**", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "**lava** (How is it different from magma?)", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "**layer**: Tunde's lasagna has 4 layers of noodles and sauce. What does layer mean in the volcano text?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "**volcanologist**", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "**predict**: Before the soccer game, Aroha says \"I predict we'll win 3 to 1.\" What does predict mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Grandpa Wei looks at the sky before his morning walk. Write one sentence he might say, using observe and predict.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Volcanoes: Mountains Made of Fire together before this game. Your child works out word meanings from clues and sorts science words from school words.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Authors leave clues for new words. Look for called or or, a comparison, word parts, and the sentences around the word.",
+        "show": {"text": "Rock melts into a thick, glowing liquid called magma."}
+      },
+      {
+        "type": "choose",
+        "say": "Earth's crust is like the skin on an apple. What does crust mean?",
+        "options": [
+          {"text": "The hot middle of Earth"},
+          {"text": "A kind of volcano"},
+          {"text": "Earth's thin outer layer of solid rock"}
+        ],
+        "answer": 2,
+        "hints": [
+          "The author compares the crust to something you can hold. Where is the skin on an apple?",
+          "Is apple skin on the outside or in the middle? Is it thick or thin?"
+        ],
+        "praise": "Yes. The comparison to apple skin was your clue."
+      },
+      {
+        "type": "choose",
+        "say": "Magma rises toward the surface, the outside or top of the ground. Which words tell what surface means?",
+        "options": [
+          {"text": "the outside or top of the ground"},
+          {"text": "rises toward"},
+          {"text": "magma"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Sometimes an author explains a word right after it, with a comma.",
+          "Which words come right after surface?"
+        ],
+        "praise": "Right. A meaning right after a comma is a strong clue."
+      },
+      {
+        "type": "choose",
+        "say": "What is the difference between magma and lava?",
+        "options": [
+          {"text": "Magma is cold, and lava is hot."},
+          {"text": "Magma is under the ground, and lava has reached the surface."},
+          {"text": "Magma is ash, and lava is gas."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Find the sentence that says scientists give magma a new name.",
+          "When does magma get its new name? Where is it then?"
+        ],
+        "praise": "Yes. Same melted rock, new name once it's out in the air."
+      },
+      {
+        "type": "choose",
+        "say": "A volcanologist observes volcanoes. Using the word parts, what is a volcanologist?",
+        "options": [
+          {"text": "A mountain that erupts"},
+          {"text": "A kind of lava"},
+          {"text": "A scientist who studies volcanoes"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Cover the end of the word. What word is at the start?",
+          "A biologist studies living things. What might the ending -ologist mean?"
+        ],
+        "praise": "Right. Volcano plus -ologist, someone who studies. Word parts are clues too."
+      },
+      {
+        "type": "sort",
+        "say": "Is it a science word, or a school word you could use in any subject?",
+        "bins": [{"text": "Science word"}, {"text": "School word for any subject"}],
+        "items": [
+          {"text": "magma", "bin": 0},
+          {"text": "lava", "bin": 0},
+          {"text": "predict", "bin": 1},
+          {"text": "observe", "bin": 1}
+        ],
+        "hints": [
+          "Could you use the word in math or history class too?",
+          "You might predict what happens next in a story. Would you talk about magma in a story about a birthday?"
+        ],
+        "praise": "Good sorting. School words help you in every subject."
+      },
+      {
+        "type": "choose",
+        "say": "Scientists predict, or tell ahead of time, when a volcano might erupt. What kind of clue helps with predict?",
+        "options": [
+          {"text": "A picture of a volcano"},
+          {"text": "The word or followed by a meaning"},
+          {"text": "A word part at the end"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Look at the words right after predict.",
+          "Which little word comes right before the meaning?"
+        ],
+        "praise": "Yes. An or with a comma often gives the meaning."
+      },
+      {
+        "type": "done",
+        "say": "You worked out tricky science words like a volcanologist!",
+        "offscreen": "Look for a new word on a cereal box, a sign or in a book. Find a clue near it and tell your grown-up what you think it means."
+      }
+    ]
+  }
+}

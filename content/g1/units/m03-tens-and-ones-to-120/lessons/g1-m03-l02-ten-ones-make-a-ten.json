@@ -1,0 +1,164 @@
+{
+  "id": "g1-m03-l02",
+  "order": 2,
+  "title": "Ten ones make a ten",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["1.NBT.B.2.a", "1.NBT.B.2.c"],
+  "objective": "Your child bundles 10 loose things into one group and calls it a ten. They learn that 10, 20, 30 and on to 90 are 1 to 9 tens with 0 ones left over, and count bundles by tens to say how many.",
+  "objectiveChild": "I can make a ten from 10 ones and count tens to 90.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "100 craft sticks, straws or toothpicks",
+    "10 rubber bands or hair ties",
+    "A cup for loose sticks",
+    "A bag",
+    "A ten frame drawn on paper",
+    "Index cards",
+    "Paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "ones", "meaning": "Single things that are not in a bundle."},
+    {"word": "ten", "meaning": "A bundle of exactly 10 ones, counted as one group."},
+    {"word": "bundle", "meaning": "Things tied or held together so you can move them as one group."}
+  ],
+  "prerequisites": ["g1-m03-l01", "k3-m08-l02"],
+  "checks": [
+    {
+      "id": "g1-m03-l02-c1",
+      "prompt": "Give your child 10 loose sticks and a rubber band. Say: 'Make a ten. How many ones are in your ten?'",
+      "lookFor": "Counts out exactly 10, bands them and says 'ten ones make one ten'.",
+      "ifNotYet": "Bundle sticks together every day for a few days, counting each stick into the bundle, then unbundling to check there are still 10.",
+      "standards": ["1.NBT.B.2.a"],
+      "milestone": "All checks right on one day, counting bundles by tens without unbundling."
+    },
+    {
+      "id": "g1-m03-l02-c2",
+      "prompt": "Show 7 bundles of ten and no loose sticks. Say: 'How many sticks? How many tens and how many ones?'",
+      "lookFor": "70, counted by tens (10, 20 ... 70), and 7 tens and 0 ones.",
+      "ifNotYet": "Play Bundle Count Up (in this lesson's hands-on activities) with 2 to 5 bundles until counting by tens comes easily, then go up to 9.",
+      "standards": ["1.NBT.B.2.c"],
+      "milestone": "All checks right on one day, counting bundles by tens without unbundling."
+    },
+    {
+      "id": "g1-m03-l02-c3",
+      "prompt": "Say: 'Show me 40 with bundles.'",
+      "lookFor": "Picks up 4 bundles, with no loose sticks.",
+      "ifNotYet": "Count bundles by tens together, one finger per bundle, then ask 'How many fingers did you need for 40?'",
+      "standards": ["1.NBT.B.2.c"],
+      "milestone": "All checks right on one day, counting bundles by tens without unbundling."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-m03-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Ten ones make a ten",
+        "instructions_parent": "Read each problem aloud. Your child writes each answer in the box or circles it. Keep the bundles of ten sticks on hand for any problem; the pictures show tens as long sticks.",
+        "items": [
+          {"type": "problem", "text": "How many ones are in 1 ten?", "answer": "box", "visual": {"kind": "base-ten", "hundreds": 0, "tens": 1, "ones": 0}},
+          {"type": "problem", "text": "Kwame bands 2 bundles of 10 straws. How many straws is that?", "answer": "box", "visual": {"kind": "base-ten", "hundreds": 0, "tens": 2, "ones": 0}},
+          {"type": "problem", "text": "What number is 4 tens and 0 ones?", "answer": "box"},
+          {"type": "problem", "text": "Crayons come in boxes of 10. Ingrid has 7 full boxes. How many crayons does she have?", "answer": "box"},
+          {"type": "problem", "text": "How many tens are in 30?", "answer": "box"},
+          {"type": "problem", "text": "How many tens are in 90?", "answer": "box"},
+          {"type": "equation", "expression": "10 20 ___ ___ ___ ___ ___ ___ 90", "text": "Count by tens from 10 to 90."},
+          {"type": "choice", "text": "Which number is only tens?", "choices": ["60", "66"]},
+          {"type": "problem", "text": "Kwame has 5 bundles of ten sticks. He makes 1 more bundle. How many sticks does he have now?", "answer": "box"},
+          {"type": "problem", "text": "Ingrid has 40 sticks in bundles of ten. How many bundles does she have?", "answer": "box"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Ten ones make one ten.", "show": {"text": "10 ones = 1 ten"}},
+      {
+        "type": "build",
+        "say": "Fill the frame with counters to make a ten.",
+        "target": 10,
+        "container": "ten-frame",
+        "item": "counter",
+        "hints": [
+          "Is every box in the frame full?",
+          "Count the counters you put in, one at a time. Do you need more?"
+        ],
+        "praise": "You filled the frame. That is one ten."
+      },
+      {
+        "type": "equation",
+        "say": "10 and 10 more. How many in all?",
+        "a": 10,
+        "b": 10,
+        "op": "+",
+        "options": [2, 11, 20],
+        "answer": 20,
+        "hints": [
+          "Count by tens. You have one bundle. Say 10, then what comes next when you count by tens?",
+          "Show 10 fingers, then 10 fingers again. How many fingers is that?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Count by tens. Which numbers are missing?",
+        "from": 0,
+        "to": 100,
+        "step": 10,
+        "missing": [40, 70],
+        "options": [40, 45, 70],
+        "hints": [
+          "Say the tens: 10, 20, 30. What comes after 30?",
+          "Each jump is one more bundle of 10. What comes after 60?"
+        ],
+        "praise": "You counted by tens, one bundle at a time."
+      },
+      {
+        "type": "choose",
+        "say": "Which number has 6 tens and no ones?",
+        "options": [{"text": "60"}, {"text": "6"}, {"text": "16"}],
+        "answer": 0,
+        "hints": [
+          "Each ten is a bundle of 10 sticks. Count 6 bundles by tens, one finger for each bundle.",
+          "Did you say 10, 20, 30, 40, 50? Say one more ten. Which number is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many tens are in 80?",
+        "options": [{"text": "80"}, {"text": "8"}, {"text": "10"}],
+        "answer": 1,
+        "hints": [
+          "80 is a tens number. Count by tens up to 80 and hold up a finger for each ten.",
+          "How many fingers are up when you say 80?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number is only tens, with 0 ones?",
+        "options": [{"text": "55"}, {"text": "15"}, {"text": "50"}],
+        "answer": 2,
+        "hints": [
+          "The ones digit is the digit on the right. Look at it in each number.",
+          "Which number has a 0 on the right?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these tens numbers in counting order.",
+        "items": [{"numeral": 20}, {"numeral": 50}, {"numeral": 70}, {"numeral": 90}],
+        "hints": [
+          "Which number has the fewest tens? Look at the first digit.",
+          "Count by tens: 10, 20, 30. Which of these numbers do you say first?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You made tens and counted them.",
+        "offscreen": "Find something at home that comes in tens, or make bundles of 10 with spoons, socks or crayons, and count the bundles by tens."
+      }
+    ]
+  }
+}

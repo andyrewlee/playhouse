@@ -1,0 +1,162 @@
+{
+  "id": "g6-m03-l01",
+  "order": 1,
+  "title": "How many groups fit",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.NS.A.1", "MP4"],
+  "objective": "Your child reads a division by a fraction as a 'how many groups' question: 3 ÷ (3/4) asks how many 3/4s fit in 3. They answer it with tape diagrams and number lines (jumps of 3/4 land on 3/4, 1 1/2, 2 1/4 and 3, so 3 ÷ (3/4) = 4), write the division that matches a story, and check every quotient with multiplication (4 × 3/4 = 3). Every quotient in this lesson is a whole number, so the meaning comes before any shortcut.",
+  "objectiveChild": "I can explain what dividing by a fraction asks and show how many groups fit with a diagram.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "About 3 cups of dry rice",
+    "A big mixing bowl",
+    "An empty bowl",
+    "A 1/4 cup measure",
+    "A 1 cup measure with a 3/4 line",
+    "Paper strips of the same length",
+    "A ruler",
+    "Colored pencils",
+    "Index cards and a marker",
+    "Food packages with a serving size on the label",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "dividend", "meaning": "The amount being divided. In 3 ÷ (3/4), the dividend is 3."},
+    {"word": "divisor", "meaning": "The number you divide by. In 'how many groups' division it is the size of one group. In 3 ÷ (3/4), the divisor is 3/4."},
+    {"word": "quotient", "meaning": "The answer to a division. In 3 ÷ (3/4) = 4, the quotient is 4: four groups of 3/4 fit in 3."},
+    {"word": "tape diagram", "meaning": "A long rectangle drawn to stand for an amount and cut into equal parts, so you can see how many groups fit."}
+  ],
+  "prerequisites": ["g5-m07-l04", "g5-m07-l06"],
+  "checks": [
+    {
+      "id": "g6-m03-l01-c1",
+      "prompt": "Write 2 ÷ (2/5) on paper. Say: 'Tell me what question this division asks. Answer it with a diagram, then check it with multiplication.'",
+      "lookFor": "'How many 2/5s fit in 2?' The answer is 5. Your child draws 2 wholes cut into fifths, sees 10 fifths, and circles groups of 2 fifths: 5 groups. Check: 5 × (2/5) = 10/5 = 2.",
+      "ifNotYet": "Ask first 'How many fifths are in 2?' and count them on the drawing. Then ask 'How many groups of 2 fifths can you circle?' Do one drawing a day for a week with whole-number answers, then ask again.",
+      "standards": ["6.NS.A.1", "MP4"],
+      "milestone": "All checks right on one day, each with a diagram and a multiplication check."
+    },
+    {
+      "id": "g6-m03-l01-c2",
+      "prompt": "Say: 'A trail is 3 miles long. There is a water stop every 3/4 mile, and the last one is at the end of the trail. How many water stops are there? Write the division.'",
+      "lookFor": "3 ÷ (3/4) = 4 water stops, at 3/4, 1 1/2, 2 1/4 and 3 miles. Your child may draw a number line from 0 to 3 in fourths and jump by 3 fourths.",
+      "ifNotYet": "Draw a number line from 0 to 3 marked in fourths and jump together, saying each landing out loud. Then write the division and the check, 4 × (3/4) = 3. Try one trail story a day for a week, then ask again.",
+      "standards": ["6.NS.A.1", "MP4"],
+      "milestone": "All checks right on one day, each with a diagram and a multiplication check."
+    },
+    {
+      "id": "g6-m03-l01-c3",
+      "prompt": "Write (3/4) ÷ (1/8) = 6. Say: 'Prove this is right in two ways: with a drawing and with multiplication.'",
+      "lookFor": "A strip cut in eighths with 3/4 shaded shows 6 eighths, so 6 pieces of 1/8 fit in 3/4. And 6 × (1/8) = 6/8 = 3/4.",
+      "ifNotYet": "Fold a paper strip in half three times to make eighths, shade 3/4 of it and count the eighths in the shaded part. Prove one division a day this way for a week, then ask again.",
+      "standards": ["6.NS.A.1", "MP4"],
+      "milestone": "All checks right on one day, each with a diagram and a multiplication check."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m03-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How many groups fit",
+        "instructions_parent": "For problems 1 to 8 your child marks the groups on the number line, writes the quotient in the first box, and fills in the multiplication check. For problems 9 and 10 they write the division and the check on the lines.",
+        "items": [
+          {"type": "equation", "expressions": ["2 ÷ (1/3) = ___ ; Check: ___ × (1/3) = 2"], "visual": {"kind": "number-line", "from": 0, "to": 2, "denominator": 3, "labels": "wholes"}},
+          {"type": "equation", "expressions": ["2 ÷ (2/3) = ___ ; Check: ___ × (2/3) = 2"], "visual": {"kind": "number-line", "from": 0, "to": 2, "denominator": 3, "labels": "wholes"}},
+          {"type": "equation", "expressions": ["(6/8) ÷ (2/8) = ___ ; Check: ___ × (2/8) = 6/8"], "visual": {"kind": "number-line", "from": 0, "to": 1, "denominator": 8, "labels": "wholes"}},
+          {"type": "equation", "text": "Tavita has 3/4 pound of clay and rolls beads that use 1/12 pound each. How many beads?", "expressions": ["(3/4) ÷ (1/12) = ___ ; Check: ___ × (1/12) = 3/4"], "visual": {"kind": "number-line", "from": 0, "to": 1, "denominator": 12, "labels": "wholes"}},
+          {"type": "equation", "text": "Kwame has 4 cups of soup and ladles 2/3 cup into each bowl. How many bowls?", "expressions": ["4 ÷ (2/3) = ___ ; Check: ___ × (2/3) = 4"], "visual": {"kind": "number-line", "from": 0, "to": 4, "denominator": 3, "labels": "wholes"}},
+          {"type": "equation", "text": "A 9/10-mile loop at the park has a cone every 3/10 mile, with the last one at the finish. How many cones?", "expressions": ["(9/10) ÷ (3/10) = ___ ; Check: ___ × (3/10) = 9/10"], "visual": {"kind": "number-line", "from": 0, "to": 1, "denominator": 10, "labels": "wholes"}},
+          {"type": "equation", "text": "Haruto has 1 1/2 cups of popcorn kernels, and one batch uses 3/8 cup. How many batches?", "expressions": ["(1 1/2) ÷ (3/8) = ___ ; Check: ___ × (3/8) = 1 1/2"], "visual": {"kind": "number-line", "from": 0, "to": 2, "denominator": 8, "labels": "wholes"}},
+          {"type": "equation", "expressions": ["(5/6) ÷ (5/12) = ___ ; Check: ___ × (5/12) = 5/6"], "visual": {"kind": "number-line", "from": 0, "to": 1, "denominator": 12, "labels": "wholes"}},
+          {"type": "problem", "text": "Inés has 6 cups of trail mix and fills snack bags that hold 3/4 cup each. How many bags can Inés fill? Write the division and the check.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write your own story for 2 ÷ (1/4) and solve it.", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "3 ÷ (3/4) asks: how many 3/4s fit in 3? Jump by 3/4 from 0: 3/4, 1 1/2, 2 1/4, 3. That is 4 jumps, so 3 ÷ (3/4) = 4.", "show": [{"text": "3 ÷ (3/4)"}, {"text": "= 4"}]},
+      {
+        "type": "choose",
+        "say": "Which question means the same as 2 ÷ (2/5)?",
+        "options": [{"text": "How many 2/5s fit in 2?"}, {"text": "What is 2/5 of 2?"}, {"text": "What is 2 split into 5 equal parts?"}],
+        "answer": 0,
+        "hints": [
+          "The divisor is 2/5. Is it the number of groups, or the size of each group?",
+          "Dividing by the size of a group asks how many of those groups fit."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Count by 3/4 from 0 up to 3. Put the landing spots in order, smallest first.",
+        "items": [{"text": "3/4"}, {"text": "1 1/2"}, {"text": "2 1/4"}, {"text": "3"}],
+        "hints": [
+          "Each jump adds 3/4 to the last landing spot. What is 3/4 + 3/4?",
+          "Write each landing spot in fourths: 3 fourths, then 6 fourths, then 9 fourths, then 12 fourths."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "How many groups of 3 tenths fit in 9 tenths?",
+        "a": 9,
+        "b": 3,
+        "op": "÷",
+        "options": [3, 6, 27],
+        "answer": 3,
+        "hints": [
+          "Draw 9 tenths in a row. Circle a group of 3 tenths. How many groups can you circle?",
+          "What number times 3 tenths makes 9 tenths?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "(3/4) ÷ (1/8) = ?",
+        "options": [{"text": "3/32"}, {"text": "6"}, {"text": "2/3"}],
+        "answer": 1,
+        "hints": [
+          "How many eighths make 3/4? Picture a strip cut into 8 equal pieces.",
+          "Each 1/8 is one group. Count the eighths inside 3/4."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A ribbon is 3 yards long. You cut it into pieces that are 3/4 yard long. Which equation matches the story?",
+        "options": [{"text": "(3/4) ÷ 3 = 1/4"}, {"text": "3 × (3/4) = 2 1/4"}, {"text": "3 ÷ (3/4) = 4"}],
+        "answer": 2,
+        "hints": [
+          "What is the whole amount you start with? What is the size of each piece?",
+          "The whole amount goes first, then you divide by the size of each piece."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which multiplication checks 2 ÷ (2/5) = 5?",
+        "options": [{"text": "5 × 2 = 10"}, {"text": "(2/5) × 2 = 4/5"}, {"text": "5 × (2/5) = 2"}],
+        "answer": 2,
+        "hints": [
+          "A check puts the groups back together. What is the number of groups, and what is the size of each group?",
+          "Multiply the quotient by the divisor. You should get the dividend back."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "(1 1/2) ÷ (3/8) = ?",
+        "options": [{"text": "4"}, {"text": "9/16"}, {"text": "1/4"}],
+        "answer": 0,
+        "hints": [
+          "Write 1 1/2 in eighths. How many eighths is it?",
+          "How many groups of 3 eighths fit in that many eighths?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found how many groups fit when each group is a fraction, and you checked with multiplication.",
+        "offscreen": "Fill a 1/4 cup with rice and pour it into a measuring cup until the rice reaches the 3/4 cup line. How many scoops did it take? Write the division and the check."
+      }
+    ]
+  }
+}

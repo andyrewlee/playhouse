@@ -1,0 +1,173 @@
+{
+  "id": "g7-r03-l01",
+  "order": 1,
+  "title": "Evidence and conclusions in a science article",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RST.6-8.1", "RST.6-8.2", "RST.6-8.10"],
+  "objective": "Your child cites specific evidence from a science article about autumn leaf colors to support their analysis of it, determines the article's central conclusions and writes an accurate summary kept apart from what they already knew and from their opinions. They begin a science reading log, the routine of reading grade 6 to 8 science and technical texts independently that runs through the unit.",
+  "objectiveChild": "I can prove what a science article says with its own words, find its conclusions, sum it up without adding my own ideas, and read science on my own.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The article Where Autumn Colors Come From, printed in large type",
+    "A green leaf from a tree or a houseplant",
+    "Highlighters in two colors",
+    "Index cards",
+    "A pencil",
+    "A few coins or dried beans as points",
+    "A bag for collecting leaves",
+    "A science or technical text for independent reading, chosen with a grown-up"
+  ],
+  "vocabulary": [
+    {"word": "evidence", "meaning": "The exact words or facts in a text that prove a point."},
+    {"word": "conclusion", "meaning": "What a scientist or author decides the evidence adds up to."},
+    {"word": "objective summary", "meaning": "A short retelling of a text's main ideas with nothing added from what you knew or think."},
+    {"word": "pigment", "meaning": "A substance that gives something its color by absorbing some colors of light and reflecting others."},
+    {"word": "chlorophyll", "meaning": "The green pigment in leaves that captures energy from sunlight."},
+    {"word": "photosynthesis", "meaning": "How a plant uses sunlight to turn water and carbon dioxide into sugar."}
+  ],
+  "prerequisites": ["g7-r02-l01", "g7-r02-l02"],
+  "checks": [
+    {
+      "id": "g7-r03-l01-c1",
+      "prompt": "Ask: 'Is the yellow in a fall leaf new, or was it there all summer? Quote the text to prove it.'",
+      "lookFor": "There all summer. Your child quotes word for word, for example \"They were in the leaf all summer, helping to collect light, but the far greater amount of chlorophyll covered them up\" or \"It has simply been uncovered.\"",
+      "ifNotYet": "Ask 'Which heading sounds like it answers this?' Have your child read Colors that were there all along and put a finger on the sentence with all summer in it, then copy it and check it word by word.",
+      "standards": ["RST.6-8.1"],
+      "milestone": "Cites specific evidence from a science text to support an analysis."
+    },
+    {
+      "id": "g7-r03-l01-c2",
+      "prompt": "Ask: 'What are the article's main conclusions? Then sum up the article in three or four sentences, with nothing you knew before or think.'",
+      "lookFor": "Yellows and oranges are uncovered when chlorophyll fades; reds are made new from sugar in the fall, so weather (sunny days, cool nights) decides how bright they are. The summary covers chlorophyll, the uncovered and new pigments and the leaf falling, with no opinions or outside facts, and keeps the sunscreen idea as something scientists think.",
+      "ifNotYet": "Write one sentence for each heading together, then ask of each 'Is this the article or me?' and cut what doesn't belong.",
+      "standards": ["RST.6-8.2"],
+      "milestone": "Determines the conclusions of a science text and summarizes it accurately, apart from prior knowledge and opinion."
+    },
+    {
+      "id": "g7-r03-l01-c3",
+      "prompt": "Ask your child to read Why some autumns are brighter aloud on their own, then explain it, and show you this week's reading log rows.",
+      "lookFor": "Reads with help on no more than two or three words; explains that sunny days make sugar and cool nights keep it in the leaf for red pigment, while frost and drought spoil the color. The log has at least one row this week with a one-sentence gist.",
+      "ifNotYet": "Read the section to your child first, then have them read it to you. Shorten log reads to 10 minutes on texts with pictures, and talk through the gist together before your child writes it.",
+      "standards": ["RST.6-8.10"],
+      "milestone": "Reads and understands a grades 6 to 8 science text independently."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-r03-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Evidence and conclusions in a science article",
+        "instructions_parent": "Your child rereads the article, reading Letting go and Why some autumns are brighter aloud on their own, then writes the answers. Starred questions need the article's exact words. The reading log at the end is for the independent reads this week.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "info", "text": "For questions marked with a star (★), quote the article word for word."},
+          {"type": "problem", "text": "★ What does chlorophyll do, according to the article?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "★ Keoni's little sister asks why summer leaves are green and not blue. Quote the sentence that answers her.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "★ Quote the sentence that shows yellow and orange pigments were in the leaf all summer.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Hana brings home a red sugar maple leaf. Is its red uncovered or made new? Cite two pieces of evidence.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Jun tells the class, \"Leaves change color because it gets cold.\" Using evidence from the article, explain what Jun has right and what Jun is missing.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Which sentence shows that scientists are not sure why trees make red pigment? How should a summary handle that idea?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What are the article's two main conclusions? Give one detail that supports each.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Amara's summary says: \"Leaves turn yellow when the green breaks down. Fall is the most beautiful season. My grandpa rakes leaves every Saturday. Reds are made from sugars in the fall.\" Which sentences don't belong in an accurate summary, and why?", "answer": "lines", "lines": 3},
+          {"type": "write", "text": "Write an objective summary of the whole article in four or five sentences.", "lines": 6},
+          {"type": "oral", "text": "Read Letting go aloud on your own, then explain it to your grown-up without looking."},
+          {"type": "info", "title": "My science reading log", "text": "Three times a week, read a science or technical text on your own for about 20 minutes. Then fill in a row.", "visual": {"kind": "table", "rows": [["Date", "What I read", "Minutes", "The gist in one sentence", "Hardest word", "Help: none, some, lots"], ["", "", "", "", "", ""], ["", "", "", "", "", ""], ["", "", "", "", "", ""], ["", "", "", "", "", ""], ["", "", "", "", "", ""], ["", "", "", "", "", ""]]}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read Where Autumn Colors Come From together first. Your child picks the sentence that proves a claim, sorts statements into what the article says and what a reader brings, chooses the article's conclusion and orders what happens to a leaf in fall.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Every science claim needs a home in the text. Let's find the homes.",
+        "show": {"text": "Claim + the article's exact words"}
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence proves that the yellow in a fall leaf was there all summer?",
+        "options": [
+          {"text": "In late summer and fall, the nights grow longer and the air grows cooler."},
+          {"text": "Brown is often the last color."},
+          {"text": "They were in the leaf all summer, helping to collect light, but the far greater amount of chlorophyll covered them up."}
+        ],
+        "answer": 2,
+        "hints": [
+          "The claim says all summer. Which sentence uses those words?",
+          "Look in Colors that were there all along, at the sentence about carotenoids being covered."
+        ],
+        "praise": "Yes. That sentence says the yellow pigments were there and hidden, in the author's own words."
+      },
+      {
+        "type": "sort",
+        "say": "Did the article say it, or did a reader bring it?",
+        "bins": [{"text": "The article says it"}, {"text": "A reader brought it: prior knowledge or opinion"}],
+        "items": [
+          {"text": "Red pigments are made in the fall from sugars.", "bin": 0},
+          {"text": "Carotenoids are the same family of pigments that makes carrots orange.", "bin": 0},
+          {"text": "Fall is the prettiest season of the year.", "bin": 1},
+          {"text": "Cold weather paints the leaves red.", "bin": 1}
+        ],
+        "hints": [
+          "For each one, ask: can I put my finger on these words in the article?",
+          "The carrot fact is in Colors that were there all along. The cold one is a common belief the article doesn't say."
+        ],
+        "praise": "Sharp sorting. You checked every claim against the text before trusting it."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence best states the article's main conclusion?",
+        "options": [
+          {"text": "Leaves turn colors because the cold weather damages them."},
+          {"text": "Yellows were hidden all summer and are uncovered in fall, while reds are made new, so weather changes how bright they get."},
+          {"text": "Sugar maples and red maples are the most colorful trees."}
+        ],
+        "answer": 1,
+        "hints": [
+          "A conclusion pulls the whole article together. Which choice talks about both yellow and red?",
+          "Which choice matches the last section, The weather decides how bright the show will be?"
+        ],
+        "praise": "Right. That conclusion covers what the evidence in every section adds up to."
+      },
+      {
+        "type": "order",
+        "say": "Put what happens to a maple leaf in fall in order, as the article explains it.",
+        "items": [
+          {"text": "The nights grow longer and the tree stops making new chlorophyll."},
+          {"text": "The green fades and hidden yellows show through."},
+          {"text": "The leaf makes red pigment from the sugar still inside it."},
+          {"text": "A layer of cells cuts the leaf off and it falls."}
+        ],
+        "hints": [
+          "What signal starts everything?",
+          "The leaf falling comes last. What has to fade before the yellow can show?"
+        ],
+        "praise": "Well done. Each step comes straight from the article."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence belongs in an objective summary of this article?",
+        "options": [
+          {"text": "Many scientists think red pigment protects the leaf like sunscreen while the tree takes back nutrients."},
+          {"text": "Red pigment is definitely sunscreen for leaves."},
+          {"text": "I think the reds are the best part of fall."}
+        ],
+        "answer": 0,
+        "hints": [
+          "One choice is an opinion. Which one?",
+          "The article says scientists are still studying it. Which choice keeps that uncertainty?"
+        ],
+        "praise": "Exactly. An accurate summary keeps the author's many scientists think."
+      },
+      {
+        "type": "done",
+        "say": "You proved claims with the text, found the conclusions and kept your own ideas apart!",
+        "offscreen": "Pick your first science text for the reading log, read it alone for about 20 minutes, and fill in the first row."
+      }
+    ]
+  }
+}

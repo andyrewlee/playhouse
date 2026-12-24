@@ -1,0 +1,121 @@
+{
+  "id": "g8-h01-l01",
+  "order": 1,
+  "title": "From revolution to a weak start",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.His.1.6-8", "D2.Civ.3.6-8"],
+  "objective": "Your child reads clauses from the Articles of Confederation and tests them against real problems of the 1780s. They explain why the first national government was made weak on purpose, what it could and couldn't do, and how debt, taxes and Shays' Rebellion led to the convention of 1787.",
+  "objectiveChild": "I can explain why the first government of the United States was weak on purpose, and what made people start again.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "13 slips of paper with the names of the first states",
+    "13 coins or beans",
+    "A die",
+    "Paper and a pencil",
+    "A pencil in a second color"
+  ],
+  "vocabulary": [
+    { "word": "confederation", "meaning": "A group of states that agree to work together while each keeps most of its own power." },
+    { "word": "sovereignty", "meaning": "The power of a people or a state to rule itself." },
+    { "word": "legitimate", "meaning": "Accepted as having the right to rule." },
+    { "word": "ratify", "meaning": "To approve an agreement officially, so that it counts." },
+    { "word": "arsenal", "meaning": "A place where weapons are stored." }
+  ],
+  "prerequisites": ["g7-h03-l01"],
+  "checks": [
+    {
+      "id": "g8-h01-l01-c1",
+      "prompt": "Say: 'Tell me the story from the end of the war to the convention in Philadelphia. Use the word so at least three times.'",
+      "lookFor": "Links at least three events by cause: war debts, no national power to tax, state taxes, farmers losing land, closed courts and the march on the arsenal, alarm about a weak government. Knows that plans for change had begun earlier.",
+      "ifNotYet": "Write each event on a slip. Have your child put two slips together each day and say the 'so' between them.",
+      "standards": ["D2.His.1.6-8"],
+      "milestone": "Connects the events of the 1780s and explains why the Articles were replaced."
+    },
+    {
+      "id": "g8-h01-l01-c2",
+      "prompt": "Say: 'Why did the Articles of Confederation give Congress so little power, and what was one result of that?'",
+      "lookFor": "People had just fought a king and Parliament and feared a strong government. One result, such as: Congress couldn't tax, couldn't pay its debts, or couldn't change its rules because one state said no.",
+      "ifNotYet": "Read the clause about the common treasury again and ask 'Who puts the money in? What if they don't?'",
+      "standards": ["D2.Civ.3.6-8"],
+      "milestone": "Connects the events of the 1780s and explains why the Articles were replaced."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-h01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "From revolution to a weak start",
+        "instructions_parent": "Notes and passage away. Your child answers from memory, then checks in a second color. In 5, look for a reason at each arrow. In 8, any change is fine if its danger is named.",
+        "items": [
+          { "type": "problem", "text": "What is a confederation?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name two things the national government could not do, or did not have, under the Articles.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why did people who had fought Britain want a weak national government?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why couldn't Congress start its tax on imported goods, even though most states had agreed?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a cause-and-effect chain with at least four boxes that goes from the cost of the war to Shays' Rebellion.", "answer": "space", "space": 1.6 },
+          { "type": "problem", "text": "Name one purpose the Articles served well, or one success of that government.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "How did Shays' Rebellion help change what leaders thought about the Articles? Why isn't it the only cause of the convention in Philadelphia?", "answer": "lines", "lines": 4 },
+          { "type": "problem", "text": "A chess league of nine clubs changes a rule only if all nine agree, and it has no way to collect dues. Predict two problems it will have. Suggest one change, and name a danger your change brings.", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Before the Constitution, the United States had another set of rules. What do you remember about it?", "show": [{ "text": "1781" }, { "text": "1787" }] },
+      {
+        "type": "choose",
+        "say": "Why was the first national government made so weak?",
+        "options": [{ "text": "The writers ran out of time" }, { "text": "People feared a strong ruler like the king" }, { "text": "Britain ordered it" }],
+        "answer": 1,
+        "hints": ["What had these people just fought a war against?", "They didn't want a new government that could tax them the way Parliament had."]
+      },
+      {
+        "type": "sort",
+        "say": "Under the Articles of Confederation, could Congress do this by itself?",
+        "bins": [{ "text": "Yes" }, { "text": "No" }],
+        "items": [
+          { "text": "ask states for money", "bin": 0 },
+          { "text": "collect a tax", "bin": 1 },
+          { "text": "make a state pay", "bin": 1 },
+          { "text": "plan land the states agreed on", "bin": 0 }
+        ],
+        "hints": ["Does it need the states to go along, or can it force them?", "Congress could ask and plan. It couldn't tax or force."]
+      },
+      {
+        "type": "choose",
+        "say": "Thirteen states must all agree to change a rule. Twelve say yes. What happens?",
+        "options": [{ "text": "The rule changes" }, { "text": "The biggest state decides" }, { "text": "Nothing changes" }],
+        "answer": 2,
+        "hints": ["What does it mean if all must agree?", "This happened with a tax on imports, when Rhode Island said no."]
+      },
+      {
+        "type": "order",
+        "say": "Put these in order, first to last.",
+        "items": [{ "text": "Independence is declared" }, { "text": "The Articles take effect" }, { "text": "Farmers march on Springfield" }, { "text": "Delegates meet in Philadelphia" }],
+        "hints": ["Which one is from 1776?", "The Articles came in 1781. The march was in January 1787, and the meeting in May."]
+      },
+      {
+        "type": "choose",
+        "say": "Why did farmers stop the courts in Massachusetts?",
+        "options": [{ "text": "To keep courts from taking their farms" }, { "text": "To bring back the king" }, { "text": "To end all laws" }],
+        "answer": 0,
+        "hints": ["What could a court do to a farmer who couldn't pay?", "No court meant no order to take the land."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is the best history?",
+        "options": [
+          { "text": "The rebellion was the only cause of the Constitution" },
+          { "text": "The rebellion had nothing to do with it" },
+          { "text": "Debt and trade were problems already, and the rebellion added alarm" }
+        ],
+        "answer": 2,
+        "hints": ["Did anyone want change before the rebellion?", "A meeting in Annapolis had already called for a convention."]
+      },
+      { "type": "done", "say": "You can explain a government that most people have forgotten.", "offscreen": "Ask someone at home what the country's rules were before the Constitution." }
+    ]
+  }
+}

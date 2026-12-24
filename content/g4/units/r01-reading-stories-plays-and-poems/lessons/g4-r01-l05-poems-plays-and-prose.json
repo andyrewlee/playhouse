@@ -1,0 +1,174 @@
+{
+  "id": "g4-r01-l05",
+  "order": 5,
+  "title": "Poems, plays and prose, on the page and on the stage",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.4.5", "RL.4.7"],
+  "objective": "Your child reads the same small event written three ways, as prose, a poem and a play, and explains the major differences using the right words for each form's parts: verse, rhythm and meter; cast of characters, setting, dialogue and stage directions. Then they watch and give a performance of the play and point out where it follows the exact descriptions and directions in the text, and where it doesn't.",
+  "objectiveChild": "I can explain how poems, plays and stories are different, name their parts, and check a performance against the words of a play.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The prose story, the poem and the play The Night the Lights Went Out, printed in large type",
+    "A flashlight",
+    "A small table and a tablecloth or blanket",
+    "Three highlighters or colored pencils",
+    "Index cards",
+    "Slips of paper",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "prose", "meaning": "Ordinary writing in sentences and paragraphs, like most stories."},
+    {"word": "verse", "meaning": "Writing arranged in lines, the way poems are written."},
+    {"word": "rhythm", "meaning": "The beat you hear when you read words aloud."},
+    {"word": "meter", "meaning": "A steady pattern of strong and weak beats in each line of a poem."},
+    {"word": "cast of characters", "meaning": "The list of characters at the start of a play."},
+    {"word": "dialogue", "meaning": "The words the characters say to each other."},
+    {"word": "stage directions", "meaning": "Notes in a play, often in parentheses or italics, that tell actors what to do and how to say lines."}
+  ],
+  "prerequisites": ["g4-r01-l04", "g3-r01-l05"],
+  "checks": [
+    {
+      "id": "g4-r01-l05-c1",
+      "prompt": "Ask: 'Name two big differences between the play and the prose version. Use the words cast of characters, dialogue or stage directions.'",
+      "lookFor": "The play starts with a cast of characters and a setting; it tells the story through dialogue with each speaker's name; stage directions in parentheses tell actors what to do and how to speak. The prose version has a narrator, paragraphs and quotation marks, and describes what happens.",
+      "ifNotYet": "Put the two versions side by side. Highlight dialogue in one color and stage directions in another, then ask 'Where are these in the prose version? Who tells us what happens there?'",
+      "standards": ["RL.4.5"],
+      "milestone": "Explains two differences between drama and prose using structural words."
+    },
+    {
+      "id": "g4-r01-l05-c2",
+      "prompt": "Ask: 'What makes Blackout a poem and not prose? Tap the beat of the first line and tell me about the lines and stanzas.'",
+      "lookFor": "It is written in verse: short lines in three stanzas of four lines. It has a steady rhythm, a meter of beats that repeats (the THUN-der ROLLED, the WIN-dows SHOOK), and rhyme at the ends of the second and fourth lines.",
+      "ifNotYet": "Clap the first stanza together, one clap for each strong beat. Then ask 'Does the prose version have a beat like that?'",
+      "standards": ["RL.4.5"],
+      "milestone": "Names verse, rhythm and meter in a poem and explains how it differs from prose."
+    },
+    {
+      "id": "g4-r01-l05-c3",
+      "prompt": "Perform the play's opening for your child, but say Sam's line 'I don't like the dark' in a big, loud voice. Ask: 'Where did my performance follow the stage directions? Where didn't it?'",
+      "lookFor": "Your child names at least one direction you followed (the lights going out, the crash offstage, the flashlight) and catches that the line should be said in a tiny voice.",
+      "ifNotYet": "Read the stage directions aloud one at a time. After each, perform it, and ask 'Did I do what it says?'",
+      "standards": ["RL.4.7"],
+      "milestone": "Connects a performance to the text and notes where it follows or misses specific stage directions."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-r01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Poems, plays and prose, on the page and on the stage",
+        "instructions_parent": "Your child rereads all three versions first, reading the poem aloud with expression. Read each question aloud; your child answers out loud, pointing to the words in the text, then writes a short answer on the lines. Problem 9 needs a drawing.",
+        "items": [
+          {"type": "passage", "part": "The prose version: The Night the Lights Went Out"},
+          {"type": "info", "title": "The poem: Blackout", "text": "The thunder rolled, the windows shook,\nthe lamps blinked out like eyes;\nthe fridge forgot its humming song,\nand dark came by surprise.\n\nBeneath the table, Sam sat still,\ntoo scared to make a peep;\nI held my hand inside the light\nand made a rabbit leap.\n\nA dog, a bird, a honking goose\nwent marching on the wall,\nand when the lamps came back at last,\nwe wished for none at all."},
+          {"type": "passage", "part": "The play: The Night the Lights Went Out"},
+          {"type": "problem", "text": "Which version is prose? How can you tell?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "How many stanzas does Blackout have? How many lines in each?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which words rhyme in the second stanza?", "answer": "box", "box_width": 2.2},
+          {"type": "problem", "text": "Tap the beat of \"the fridge forgot its humming song\". How many strong beats?", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "What two things come at the very top of the play, before anyone speaks?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Zainab's class play has this line: OWEN: (searching under the bench) Pepper? Here, boy! Which part is the stage direction? What must the actor playing Owen do?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "In the prose version, how do we learn that Sam was scared? In the play, how do we learn it?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "I'll read Mia's line \"Then watch the light\" and then do nothing with my hand. Which stage direction did I skip?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Draw the stage as the setting describes it. What must be in your drawing?", "answer": "space", "space": 1.4},
+          {"type": "problem", "text": "Name one major difference between each pair: poem and prose; play and prose.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read all three versions of The Night the Lights Went Out together before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "The same story can be prose, a poem or a play. Prose has paragraphs. A poem has verse, rhythm and meter. A play has a cast, a setting, dialogue and stage directions.",
+        "show": {"text": "Prose. Poem. Play."}
+      },
+      {
+        "type": "sort",
+        "say": "Which kind of writing does each part belong to?",
+        "bins": [{"text": "Poem"}, {"text": "Play"}, {"text": "Prose"}],
+        "items": [
+          {"text": "Lines and stanzas", "bin": 0},
+          {"text": "Stage directions in parentheses", "bin": 1},
+          {"text": "Paragraphs and a narrator", "bin": 2},
+          {"text": "A cast of characters", "bin": 1},
+          {"text": "Meter, a steady pattern of beats", "bin": 0}
+        ],
+        "hints": [
+          "Which version starts with a list of who is in it?",
+          "Which version would you clap to? Which one looks like a page from a chapter book?"
+        ],
+        "praise": "Yes. Each kind of writing has its own parts."
+      },
+      {
+        "type": "choose",
+        "say": "In the play, what is this line? (DAD switches on the flashlight. SAM is hiding under the table.)",
+        "options": [
+          {"text": "Dialogue"},
+          {"text": "A stage direction"},
+          {"text": "A stanza"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Is anyone speaking in this line, or is it telling actors what happens?",
+          "Look at the parentheses around it. What do they mean in a play?"
+        ],
+        "praise": "Right. It tells the actors what to do, so it's a stage direction."
+      },
+      {
+        "type": "choose",
+        "say": "How does the play show how Sam feels, without a narrator?",
+        "options": [
+          {"text": "Through a narrator who tells what he is thinking."},
+          {"text": "Through rhyming lines with a beat."},
+          {"text": "Through his dialogue and stage directions like (in a tiny voice)."}
+        ],
+        "answer": 2,
+        "hints": [
+          "A play has no narrator. What two things do actors read in a script?",
+          "What does Sam say, and how is he told to say it?"
+        ],
+        "praise": "Yes. In a play, dialogue and stage directions do the narrator's job."
+      },
+      {
+        "type": "choose",
+        "say": "An actor playing Sam shouts the line I don't like the dark. Which stage direction did the actor miss?",
+        "options": [
+          {"text": "(in a tiny voice)"},
+          {"text": "(crawling out, amazed)"},
+          {"text": "(Lights fade.)"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Find Sam's line in the play. What is written just before his words?",
+          "Is shouting the way the script says to say it?"
+        ],
+        "praise": "Right. A good performance follows the exact directions in the text."
+      },
+      {
+        "type": "choose",
+        "say": "What does the poem have that the prose version does not?",
+        "options": [
+          {"text": "Verse, with rhythm, meter and rhyme"},
+          {"text": "Characters named Mia and Sam"},
+          {"text": "A storm and a flashlight"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Both versions tell about the same storm and the same people. What is different about how they look and sound?",
+          "Read one line of each aloud. Which one has a steady beat?"
+        ],
+        "praise": "Yes. The events are the same; the form is different."
+      },
+      {
+        "type": "done",
+        "say": "You compared a poem, a play and prose, and checked a performance against the script!",
+        "offscreen": "Perform the play for someone at home with a flashlight. Afterward, ask them to point to one stage direction you followed."
+      }
+    ]
+  }
+}

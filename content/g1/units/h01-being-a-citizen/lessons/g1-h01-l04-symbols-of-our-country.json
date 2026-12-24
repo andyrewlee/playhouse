@@ -1,0 +1,119 @@
+{
+  "id": "g1-h01-l04",
+  "order": 4,
+  "title": "Symbols of our country",
+  "strand": "history",
+  "domain": "Civics",
+  "standards": ["D2.Civ.8.K-2", "D2.Civ.2.K-2"],
+  "objective": "Your child works out what the flag, a coin and the Statue of Liberty stand for, and connects them to equality and freedom. They tell how thousands of ordinary people helped to raise the statue, and design a symbol in which every part has a meaning.",
+  "objectiveChild": "I can tell what our country's symbols stand for, and how many people helped to raise one.",
+  "durationMin": 22,
+  "sessions": 3,
+  "materials": [
+    "A picture of the United States flag",
+    "A few coins, and a dollar bill if you have one",
+    "A picture of the Statue of Liberty",
+    "10 slips of paper",
+    "A timer",
+    "Paper, a pencil, a ruler and crayons"
+  ],
+  "vocabulary": [
+    { "word": "symbol", "meaning": "Something you can see that stands for an idea." },
+    { "word": "liberty", "meaning": "Freedom." },
+    { "word": "state", "meaning": "One of the 50 parts that make up the United States." },
+    { "word": "colony", "meaning": "A place ruled by a country far away." },
+    { "word": "equality", "meaning": "Everyone counting the same." }
+  ],
+  "prerequisites": ["g1-h01-l02", "g1-h01-l03"],
+  "checks": [
+    {
+      "id": "g1-h01-l04-c1",
+      "prompt": "Show the flag. Say: 'What do the stripes stand for? What do the stars stand for? Some states are big and some are small, so why are the stars all one size?'",
+      "lookFor": "13 colonies that became the first states, 50 states, and the idea that each state counts the same.",
+      "ifNotYet": "Draw a flag together, stripes first 'for the start', then stars 'for the states'. Ask about the size of the stars again.",
+      "standards": ["D2.Civ.8.K-2"],
+      "milestone": "Explains the ideas that symbols of the country stand for."
+    },
+    {
+      "id": "g1-h01-l04-c2",
+      "prompt": "Say: 'The Statue of Liberty needed a base, and there was no more money. Who fixed that? How? Why did each small gift matter?'",
+      "lookFor": "Many ordinary people each gave a little, and together it was enough.",
+      "ifNotYet": "Let everyone in the family drop a coin or two in a jar. Count it together and ask who filled it.",
+      "standards": ["D2.Civ.2.K-2"],
+      "milestone": "Explains how people who aren't leaders keep a community going."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-h01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Symbols of our country",
+        "instructions_parent": "Put the flag away first, and read each question aloud. In 7, ask your child to point to each part and tell you what it stands for.",
+        "items": [
+          { "type": "problem", "text": "What is a symbol?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "How many stripes are on the flag? What do they stand for?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Why does the flag have 50 stars?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Texas is big and Delaware is small. Each one has one star, the same size. What idea does that show?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "The Statue of Liberty holds up a light. What idea does she stand for?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Who paid to finish the base of the statue? Why was that a fair way to do it?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a symbol for a town where everyone helps. Label what each part stands for.", "answer": "space", "space": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "A symbol is something you can see. It stands for an idea you can't see.", "show": [{ "text": "stars" }, { "text": "stripes" }, { "text": "torch" }] },
+      {
+        "type": "choose",
+        "say": "What do the 50 stars on the flag stand for?",
+        "options": [{ "text": "50 presidents" }, { "text": "50 states" }, { "text": "50 years" }],
+        "answer": 1,
+        "hints": ["When a new one joined, a star was added. What joined?", "You live in one, or you know someone who does."]
+      },
+      {
+        "type": "choose",
+        "say": "What do the 13 stripes stand for?",
+        "options": [{ "text": "the colonies that became the first states" }, { "text": "the biggest states" }, { "text": "13 good wishes" }],
+        "answer": 0,
+        "hints": ["The number of stripes doesn't grow. Is it about now, or about the start?", "How many states were there at first?"]
+      },
+      {
+        "type": "choose",
+        "say": "A huge state and a tiny state each get one star, the same size. What does that show?",
+        "options": [{ "text": "The sky is far away." }, { "text": "Big states are better." }, { "text": "Each state counts the same." }],
+        "answer": 2,
+        "hints": ["Think about votes. Does a tall person get two?", "Same size star. Same what?"]
+      },
+      {
+        "type": "place",
+        "say": "Put each symbol with the idea it stands for.",
+        "items": [{ "text": "a torch held high" }, { "text": "a heart" }, { "text": "an olive branch" }],
+        "spots": [{ "text": "love" }, { "text": "peace" }, { "text": "liberty" }],
+        "answer": [2, 0, 1],
+        "hints": ["Which one do you know for sure? Start there.", "The lady with the torch has the idea in her name."]
+      },
+      {
+        "type": "choose",
+        "say": "The Statue of Liberty needed a base, and the money ran out. Who saved the day?",
+        "options": [{ "text": "one very rich king" }, { "text": "nobody, so she has no base" }, { "text": "many people who each gave a little" }],
+        "answer": 2,
+        "hints": ["A newspaper asked its readers for help. How many readers is that?", "Think of the bucket line. Did one person do it all?"]
+      },
+      {
+        "type": "sort",
+        "say": "Is it something you can see, or an idea?",
+        "bins": [{ "text": "I can see it" }, { "text": "It is an idea" }],
+        "items": [
+          { "text": "a flag", "bin": 0 },
+          { "text": "freedom", "bin": 1 },
+          { "text": "a statue", "bin": 0 },
+          { "text": "fairness", "bin": 1 }
+        ],
+        "hints": ["Could you touch it?", "If you can't put it on a table, it may be an idea."]
+      },
+      { "type": "done", "say": "You can read symbols like secret messages!", "offscreen": "Find a coin and look for the word LIBERTY. Tell someone what it means." }
+    ]
+  }
+}

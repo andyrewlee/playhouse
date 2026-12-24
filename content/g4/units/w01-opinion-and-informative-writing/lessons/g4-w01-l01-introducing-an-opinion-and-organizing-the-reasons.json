@@ -1,0 +1,164 @@
+{
+  "id": "g4-w01-l01",
+  "order": 1,
+  "title": "Introducing an opinion and organizing the reasons",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.4.1.a"],
+  "objective": "Your child writes the introduction of an opinion piece that introduces the topic or the text clearly enough for a reader who knows nothing about it, states a clear opinion and previews the reasons. Your child also organizes the whole piece on an opinion outline: related ideas grouped under each reason, and the reasons put in an order chosen on purpose for the reader the piece is meant to convince.",
+  "objectiveChild": "I can introduce my topic clearly, state my opinion and organize my reasons and ideas in an order that fits my purpose.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The model piece Maple Street Needs More Trees in this lesson, copied or printed in large type",
+    "Three highlighters or colored pencils",
+    "About 20 sticky notes",
+    "A marker",
+    "Lined paper",
+    "A pencil",
+    "A book your child has read recently"
+  ],
+  "vocabulary": [
+    {"word": "opinion", "meaning": "What you think or believe about something. Someone else could disagree."},
+    {"word": "background", "meaning": "The few facts a reader needs to understand your topic before you give your opinion."},
+    {"word": "audience", "meaning": "The person or group you are writing for, such as your family, your class or the town council."},
+    {"word": "purpose", "meaning": "What you want your writing to do. In an opinion piece, the purpose is to convince your reader."},
+    {"word": "outline", "meaning": "A plan that shows the opinion, each reason and the ideas that go with each reason, in the order you will write them."}
+  ],
+  "prerequisites": ["g3-w01-l01", "g3-w01-l03"],
+  "checks": [
+    {
+      "id": "g4-w01-l01-c1",
+      "prompt": "Say: 'Should our family have one screen-free evening every week? Make an opinion outline: your opinion, three reasons, and two ideas under each reason. Number the reasons in the order you'd write them and tell me why that order. Then write the introduction.'",
+      "lookFor": "An outline with a clear opinion, three different reasons and two related ideas under each, with an order your child can explain (for example the strongest reason last). An introduction that gives the reader a little background, states the opinion and previews the reasons in the outline's order.",
+      "ifNotYet": "Write each reason on a sticky note and each idea on a smaller note. Your child sorts the idea notes under the reason they support, then moves the reason notes around until the order makes sense, and explains it aloud before writing.",
+      "standards": ["W.4.1.a"],
+      "milestone": "Organizes an opinion with grouped reasons in a purposeful order and writes an introduction with background, opinion and preview, without help."
+    },
+    {
+      "id": "g4-w01-l01-c2",
+      "prompt": "Write this introduction on paper: 'I think it should happen. It is a good idea for lots of reasons.' Say: 'A reader who just walked in has no idea what this is about. Rewrite it for our neighbors, about a topic you choose, so it introduces the topic clearly, states the opinion and previews the reasons.'",
+      "lookFor": "A rewritten introduction that names the topic with enough background for a new reader (what, where or why it matters now), a clear opinion and a preview of two or three reasons, written for neighbors.",
+      "ifNotYet": "Ask three questions and write each answer as one sentence: 'What is it about? What do you think should happen? Why, in a few words?' Your child reads the three sentences together and smooths them into one introduction.",
+      "standards": ["W.4.1.a"],
+      "milestone": "Rewrites a vague introduction so it introduces the topic clearly for a named audience."
+    },
+    {
+      "id": "g4-w01-l01-c3",
+      "prompt": "Hand your child a book they have read. Say: 'Write the introduction for an opinion piece about this book, for a friend who has never read it. Introduce the book and what it's about, give your opinion and preview your reasons.'",
+      "lookFor": "The title and author (if shown) are named, one or two sentences tell what the book is about without giving away the ending, the opinion is clear and two or three reasons are previewed.",
+      "ifNotYet": "Give the frame: 'In ___ by ___, ___. I think ___ because ___, ___ and ___.' Your child fills it in aloud, then writes it and adds a hook.",
+      "standards": ["W.4.1.a"],
+      "milestone": "Introduces a text clearly for a new reader, states an opinion about it and previews the reasons."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-w01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Introducing an opinion and organizing the reasons",
+        "instructions_parent": "Read each item aloud if it helps. Your child circles an answer or writes on the lines, as the item says. Problem 8 needs a book your child has read.",
+        "items": [
+          {"type": "choice", "text": "Opinion or fact? \"Our town pool opens on June 1.\"", "choices": ["opinion", "fact"]},
+          {"type": "choice", "text": "Opinion or fact? \"Our town pool should stay open until 9 at night.\"", "choices": ["opinion", "fact"]},
+          {"type": "choice", "text": "Kwame is writing to a principal who just moved to town. Which introduction gives a new reader enough background?", "choices": ["(a) \"It needs to change.\"", "(b) \"The crosswalk by our school has no crossing guard, and cars drive fast there in the morning. Our school should have a crossing guard.\""]},
+          {"type": "choice", "text": "Hana is arguing that kids should learn to cook. Which idea belongs under the reason \"Cooking teaches math\"?", "choices": ["(a) \"You measure cups and spoons.\"", "(b) \"Cooking with Grandpa is fun.\""]},
+          {"type": "problem", "text": "Diego's outline has an idea in the wrong place. Reason: \"Bikes are good exercise.\" Ideas: \"pedaling makes your legs strong\"; \"bikes don't need gas\"; \"riding uphill makes your heart work hard.\" Which idea belongs under a different reason?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Amara wants to convince the principal to add a longer recess. Which reason should Amara save for last, and why? (a) \"Kids like recess.\" (b) \"Kids pay better attention in class after they run around.\" (c) \"Recess is outside.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Make an opinion outline for \"Should kids be allowed to choose their own bedtime on weekends?\" with three reasons, two ideas under each, and the reasons numbered in your order.", "answer": "lines", "lines": 7},
+          {"type": "problem", "text": "Write the introduction for an opinion piece about a book you have read, for a friend who has never read it.", "answer": "lines", "lines": 5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read Maple Street Needs More Trees together before this game. Your child picks clear introductions and opinions, groups ideas under the reasons they support and puts the parts of an opinion piece in order.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "An opinion introduction does three jobs. It introduces the topic so a new reader understands it, states your opinion and previews your reasons.",
+        "show": {"text": "Introduce the topic. State the opinion. Preview the reasons."}
+      },
+      {
+        "type": "choose",
+        "say": "Which introduction gives a new reader enough to understand the topic?",
+        "options": [{"text": "Trees are good. I think we need them."}, {"text": "Our block on Maple Street has only two small trees, and in July the sidewalk is too hot to walk on. The town should plant more trees here."}, {"text": "I like trees and I like my dog."}],
+        "answer": 1,
+        "hints": [
+          "Pretend you have never been to Maple Street. Which one tells you where and what the problem is?",
+          "Look for the introduction that gives facts about the place before the opinion."
+        ],
+        "praise": "Yes! It tells a new reader where the problem is and what it is, then gives the opinion."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence states Jordan's opinion clearly?",
+        "options": [{"text": "Maple Street is close to the highway."}, {"text": "Some trees lose their leaves in the fall."}, {"text": "The town should plant more trees on Maple Street."}],
+        "answer": 2,
+        "hints": [
+          "An opinion is something a person could disagree with. Which sentence could someone argue about?",
+          "Which sentence says what should happen?"
+        ],
+        "praise": "Right. Someone could disagree with it, and it tells the reader exactly what Jordan wants."
+      },
+      {
+        "type": "sort",
+        "say": "Group each idea under the reason it supports.",
+        "bins": [{"text": "Trees keep the street cooler"}, {"text": "Trees give animals a home"}],
+        "items": [
+          {"text": "Shade blocks the sun before it heats the sidewalk.", "bin": 0},
+          {"text": "Birds build nests in the branches.", "bin": 1},
+          {"text": "Houses near big trees need less air conditioning.", "bin": 0},
+          {"text": "Caterpillars and beetles live on the leaves and bark.", "bin": 1}
+        ],
+        "hints": [
+          "Read the idea, then ask: is this about heat, or about animals?",
+          "Shade and air conditioning are about heat. Nests and beetles are about animals."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the parts of Jordan's piece in order.",
+        "items": [
+          {"text": "Hook and background: the sidewalk is too hot for Pepper."},
+          {"text": "Opinion and preview: plant more trees, for three reasons."},
+          {"text": "Reason paragraph: trees keep the street cooler."},
+          {"text": "Strongest reason paragraph: trees give animals a home."},
+          {"text": "Conclusion: please plant more trees."}
+        ],
+        "hints": [
+          "What does the reader need first: the problem, or the reasons?",
+          "Jordan saved the strongest reason until just before the end. What comes after it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Jordan put the reason about animals last. Why is that a good choice?",
+        "options": [{"text": "It is the reason Jordan thinks is strongest, so the reader remembers it."}, {"text": "It is the shortest reason."}, {"text": "Jordan forgot it until the end."}],
+        "answer": 0,
+        "hints": [
+          "What does Jordan call this reason in the piece?",
+          "Which part of a piece does a reader remember best, the middle or the end?"
+        ],
+        "praise": "Yes. Writers often save the strongest reason for last so it stays with the reader."
+      },
+      {
+        "type": "choose",
+        "say": "Which introduction introduces a story clearly for someone who has never read it?",
+        "options": [{"text": "This book is good and you should read it."}, {"text": "I read it last week."}, {"text": "In the story Rosa and the River Robot, a girl builds a robot to clean up her town's river. I think it is the best book on my shelf because it is funny, it is exciting and it made me want to build things."}],
+        "answer": 2,
+        "hints": [
+          "Which one tells you the title and what the story is about?",
+          "Which one also gives an opinion and previews the reasons?"
+        ],
+        "praise": "Right! It names the story, tells what it's about, gives an opinion and previews three reasons."
+      },
+      {
+        "type": "done",
+        "say": "You introduced topics clearly and organized reasons on purpose!",
+        "offscreen": "Pick a family decision, like where to go on Saturday. Tell a grown-up a little background, your opinion and your three reasons, strongest last."
+      }
+    ]
+  }
+}

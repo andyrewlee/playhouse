@@ -1,0 +1,188 @@
+{
+  "id": "g3-r02-l03",
+  "order": 3,
+  "title": "How events, ideas and steps connect",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.3.3"],
+  "objective": "Your child describes how the events in a history text about the first railroad across the United States connect, and how the steps of a procedure and the science idea behind a cup telephone connect. They use time and sequence words (in 1863, first, next, finally) and cause and effect words (because, so, as a result) to explain the links.",
+  "objectiveChild": "I can explain how events in history, steps in a how-to and science ideas connect, using time words and cause and effect words.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The texts From Wagons to Rails and Make a Cup Telephone in this lesson, printed or copied",
+    "Two paper cups",
+    "About 15 feet of string",
+    "Paper clips",
+    "A sharpened pencil",
+    "Index cards",
+    "Sticky notes",
+    "A marker",
+    "A long strip of paper",
+    "Crayons"
+  ],
+  "vocabulary": [
+    {"word": "sequence", "meaning": "The order in which events or steps happen."},
+    {"word": "cause", "meaning": "What makes something happen."},
+    {"word": "effect", "meaning": "What happens because of a cause."},
+    {"word": "procedure", "meaning": "A set of steps to follow, in order, to make or do something."},
+    {"word": "vibrate", "meaning": "To shake back and forth very fast."}
+  ],
+  "prerequisites": ["g3-r02-l02"],
+  "checks": [
+    {
+      "id": "g3-r02-l03-c1",
+      "prompt": "Ask: 'How did the railroad change a trip across the country? Tell me what happened first, next and finally, and what it caused.'",
+      "lookFor": "First, families crossed in covered wagons, which took about five or six months; next, workers built the railroad from two ends starting in 1863; finally the tracks met in Utah in 1869; as a result, the trip took about a week and more people and goods moved west.",
+      "ifNotYet": "Lay out the event cards from Day 1 and connect them with yarn. At each link, your child says a time word or a cause word. Then try the question again.",
+      "standards": ["RI.3.3"],
+      "milestone": "Retells connected historical events in order with time words and names one effect, without help."
+    },
+    {
+      "id": "g3-r02-l03-c2",
+      "prompt": "Ask: 'Why does the string have to be tight? Explain how the science idea connects to that step.'",
+      "lookFor": "Your voice makes the cup vibrate, and the vibrations travel along the string to the other cup; a loose string stops the vibrations, so you can't hear. Your child uses because or so.",
+      "ifNotYet": "Try the cup telephone with a loose string, then a tight one. Ask 'What changed? What does the text say travels along the string?'",
+      "standards": ["RI.3.3"],
+      "milestone": "Explains how a step in a procedure connects to the science idea behind it, using cause and effect words."
+    },
+    {
+      "id": "g3-r02-l03-c3",
+      "prompt": "Ask: 'What would go wrong if you skipped tying the string to the paper clip?'",
+      "lookFor": "The string would slip out through the hole when you pull it tight, so the telephone wouldn't work.",
+      "ifNotYet": "Reread step 3 together and ask 'Why do the steps say so it can't slip out? What would slip?'",
+      "standards": ["RI.3.3"],
+      "milestone": "Predicts the effect of skipping a step in a procedure."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-r02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How events, ideas and steps connect",
+        "instructions_parent": "Reread both texts, with your child reading From Wagons to Rails on their own. Read each question aloud; your child writes the answers on the lines.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "In 1850, Aiyana's family packs a covered wagon to move west. About how long will their trip take?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "In what year did work on the railroad begin? ______   In what year did the tracks meet? ______", "answer": "none"},
+          {"type": "problem", "text": "Why did building the railroad take so long?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What happened at Promontory Summit, and why?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "In 1870, Dmitri's uncle plans to cross the country. Name two effects of finishing the railroad, one that changes his trip.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What does sound need to do to travel from one cup to the other?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why must you tie the string to a paper clip in step 3?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Wanjiru starts talking into the cup before walking apart. What would happen, and why must step 5 come first?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Write three sentences about the railroad: one with first, one with because, one with as a result.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Kofi's cup telephone doesn't work, and the string is lying on the floor between the cups. Explain what is wrong and how to fix it, using the science idea.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read From Wagons to Rails and Make a Cup Telephone together before this game. Your child puts events and steps in order and explains causes and effects.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Events in history, steps in a how-to and ideas in science all connect. Time words tell when. Cause and effect words tell why.",
+        "show": {"text": "Time: first, next, in 1869, finally. Cause and effect: because, so, as a result."}
+      },
+      {
+        "type": "order",
+        "say": "Put the railroad events in the order they happened.",
+        "items": [
+          {"text": "Families cross the country in covered wagons."},
+          {"text": "Workers start building the railroad from two ends."},
+          {"text": "The two tracks meet in Utah, and a golden spike is tapped in."},
+          {"text": "The trip across the country takes about a week."}
+        ],
+        "hints": [
+          "Look for dates and time words in the text, like in 1863 and finally.",
+          "Which had to happen before anyone could ride the train all the way across?"
+        ],
+        "praise": "Yes. Each event led to the next one."
+      },
+      {
+        "type": "choose",
+        "say": "What was one effect of finishing the railroad?",
+        "options": [
+          {"text": "More people moved west, and goods crossed the country quickly."},
+          {"text": "Families packed everything into covered wagons."},
+          {"text": "Workers cut through mountains."}
+        ],
+        "answer": 0,
+        "hints": [
+          "An effect happens after the cause, because of it.",
+          "Find the words as a result near the end of the text. What comes next?"
+        ],
+        "praise": "Right. As a result is a clue that an effect is coming."
+      },
+      {
+        "type": "order",
+        "say": "Put the cup telephone steps in order.",
+        "items": [
+          {"text": "Poke a small hole in the bottom of each cup."},
+          {"text": "Push the string through the hole from the outside."},
+          {"text": "Tie the string to a paper clip inside the cup."},
+          {"text": "Walk apart until the string is tight."},
+          {"text": "Talk into one cup while your partner listens."}
+        ],
+        "hints": [
+          "Can you push the string through before there is a hole?",
+          "The talking comes last. What has to be true about the string before you talk?"
+        ],
+        "praise": "Yes. In a procedure, each step gets things ready for the next one."
+      },
+      {
+        "type": "choose",
+        "say": "Why does the string need to be tight?",
+        "options": [
+          {"text": "So the cups don't fall on the floor."},
+          {"text": "So the vibrations can travel along it to the other cup."},
+          {"text": "Because a tight string is easier to hold."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Look at the science part of the cup telephone text. What travels along the string?",
+          "The text says what happens when the string is loose. What stops?"
+        ],
+        "praise": "Yes. You connected a step to the science idea behind it."
+      },
+      {
+        "type": "sort",
+        "say": "Is each word a time and order word, or a cause and effect word?",
+        "bins": [{"text": "Time and order"}, {"text": "Cause and effect"}],
+        "items": [
+          {"text": "finally", "bin": 0},
+          {"text": "in 1863", "bin": 0},
+          {"text": "because", "bin": 1},
+          {"text": "as a result", "bin": 1}
+        ],
+        "hints": [
+          "Ask about each one: does it tell when, or does it tell why?",
+          "Which two could start an answer to a why question?"
+        ],
+        "praise": "Good sorting. Readers use both kinds of words to see how ideas connect."
+      },
+      {
+        "type": "choose",
+        "say": "Why did the railroad take six years and thousands of workers to build?",
+        "options": [
+          {"text": "The golden spike was hard to find."},
+          {"text": "Nobody wanted to ride a train."},
+          {"text": "The workers had to cut through mountains and build bridges by hand."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Find the paragraph about the workers. What did they have to do?",
+          "What tools did they use, and what was in their way?"
+        ],
+        "praise": "Right. Hard work by hand through mountains caused the long wait."
+      },
+      {
+        "type": "done",
+        "say": "You connected events, steps and science ideas with the right words!",
+        "offscreen": "Make the cup telephone with your grown-up. Try it with the string tight, then loose, and explain what changed and why."
+      }
+    ]
+  }
+}

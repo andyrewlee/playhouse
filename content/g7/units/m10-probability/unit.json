@@ -1,0 +1,142 @@
+{
+  "id": "g7-m10",
+  "number": 10,
+  "title": "Probability",
+  "theme": "Describe chance with a number from 0 to 1, find probabilities from equally likely outcomes, estimate them from the long-run relative frequency of experiments, build probability models from data, show sample spaces of compound events with lists, tables and tree diagrams, find their probabilities, and design simulations with coins, number cubes and random digits.",
+  "lessons": ["g7-m10-l01", "g7-m10-l02", "g7-m10-l03", "g7-m10-l04", "g7-m10-l05", "g7-m10-l06", "g7-m10-l07"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g7-m10-check-01",
+      "prompt": "Draw a line from 0 to 1. Say: 'Mark each event on the line and say whether it is impossible, unlikely, as likely as not, likely or certain: rolling a number less than 3 on a number cube; pulling a green marble from a bag of only red marbles; a fair coin landing tails up; a spinner that is 4/5 blue landing on blue.'",
+      "lookFor": "Less than 3: 2/6 = 1/3, unlikely. Green from all red: 0, impossible. Tails: 1/2, as likely as not. Blue: 4/5 = 0.8, likely. Each mark is in the right place on the line.",
+      "ifNotYet": "Revisit g7-m10-l01. Act out each event with real things, then place it on the paper strip and say its word. Place one event a day for a week, then ask again.",
+      "standards": ["7.SP.C.5"],
+      "lessons": ["g7-m10-l01"]
+    },
+    {
+      "id": "g7-m10-check-02",
+      "prompt": "Say: 'Letter tiles for the word STATISTICS go in a bag, one tile for each letter. You pull one at random. What is the probability of an S? Of a T or an I? Of a vowel?'",
+      "lookFor": "There are 10 tiles. S: 3/10. T or I: 5/10 = 1/2 (3 T tiles and 2 I tiles). A vowel: A, I, I, so 3/10. Your child counts tiles, not different letters.",
+      "ifNotYet": "Revisit g7-m10-l02. Make the 10 tiles on index cards and count them out loud. Ask 'What is equally likely here, the tiles or the letters?' Do one letter bag a day for a week, then ask again.",
+      "standards": ["7.SP.C.7.a"],
+      "lessons": ["g7-m10-l02"]
+    },
+    {
+      "id": "g7-m10-check-03",
+      "prompt": "Say: 'A fair number cube is rolled 600 times. About how many times do you expect a 3 or a 6? A spinner lands on red with probability 0.35. About how many reds do you expect in 200 spins? Would you expect exactly those numbers?'",
+      "lookFor": "About 200 threes or sixes (2/6 = 1/3 of 600). About 70 reds (0.35 × 200). Not exactly: real counts are usually close to the prediction, not equal to it.",
+      "ifNotYet": "Revisit g7-m10-l03. Start with small numbers: 'A 3 or a 6 is 1 out of every 3 rolls. In 30 rolls? In 600?' Roll 30 times together and compare. Do one prediction a day for a week.",
+      "standards": ["7.SP.C.6"],
+      "lessons": ["g7-m10-l03"]
+    },
+    {
+      "id": "g7-m10-check-04",
+      "prompt": "Say: 'A bottle cap was tossed 80 times. It landed top up 28 times and top down 52 times. Make a probability model from the data. Do the two outcomes seem equally likely? Predict the number of top-up landings in 400 tosses.'",
+      "lookFor": "Top up 28/80 = 0.35, top down 52/80 = 0.65, which add to 1. They don't seem equally likely: equally likely would give about 40 each. About 140 top-up landings in 400 tosses (0.35 × 400).",
+      "ifNotYet": "Revisit g7-m10-l04. Toss a bottle cap 20 times together, write each count over 20, and add the two to check for 1. Ask 'If they were equally likely, how many would each get?' Build one model a day for a week.",
+      "standards": ["7.SP.C.7.b"],
+      "lessons": ["g7-m10-l04"]
+    },
+    {
+      "id": "g7-m10-check-05",
+      "prompt": "Say: 'You pick a fruit (apple or pear) and then a snack (crackers, cheese or nuts). Draw a tree diagram and list every outcome. Which outcomes fit pear with anything but nuts?'",
+      "lookFor": "A tree with 2 fruit branches, each splitting into 3 snacks: apple-crackers, apple-cheese, apple-nuts, pear-crackers, pear-cheese, pear-nuts (6 outcomes). Pear with anything but nuts: pear-crackers and pear-cheese.",
+      "ifNotYet": "Revisit g7-m10-l05. Lay out real food or index cards and slide them together to make each pair, then draw the tree one branch at a time. Make one small tree a day for a week, then ask again.",
+      "standards": ["7.SP.C.8.b"],
+      "lessons": ["g7-m10-l05"]
+    },
+    {
+      "id": "g7-m10-check-06",
+      "prompt": "Say: 'You roll two number cubes. What is the probability of a sum of 9? Of doubles? Show me the outcomes you counted.'",
+      "lookFor": "A sum of 9: (3, 6), (4, 5), (5, 4), (6, 3), so 4/36 = 1/9. Doubles: (1, 1) through (6, 6), so 6/36 = 1/6. Your child uses the 36 equally likely outcomes.",
+      "ifNotYet": "Revisit g7-m10-l06. Color the event's boxes in the two-cube table, count them and write the count over 36. Do one two-cube event a day for a week, then ask again.",
+      "standards": ["7.SP.C.8.a"],
+      "lessons": ["g7-m10-l06"]
+    },
+    {
+      "id": "g7-m10-check-07",
+      "prompt": "Say: '30% of cereal boxes have a prize. Design a simulation with random digits to estimate the chance of at least one prize in 3 boxes. What is one trial, and what counts as a success? Here are 10 trials, with a slash between trials: 5 8 1 / 9 4 1 / 3 3 6 / 7 7 9 / 0 5 2 / 6 4 8 / 2 9 9 / 8 0 6 / 4 1 7 / 6 9 3. What is your estimate?'",
+      "lookFor": "Three digits, such as 0, 1 and 2, stand for a prize. One trial is 3 digits, one per box. A success is a trial with at least one 0, 1 or 2. Six trials are successes (5 8 1, 9 4 1, 0 5 2, 2 9 9, 8 0 6 and 4 1 7), so the estimate is 6/10 = 0.6. More trials would give a better estimate.",
+      "ifNotYet": "Revisit g7-m10-l07. Act out one trial in words: 'Box 1, draw a digit: prize or not? Box 2...' Then mark each given trial yes or no. Design and run one simulation a day for a week.",
+      "standards": ["7.SP.C.8.c"],
+      "lessons": ["g7-m10-l07"]
+    },
+    {
+      "id": "g7-m10-check-08",
+      "prompt": "Say: 'The probability that a bus is late is 0.15. Is a late bus likely or unlikely? What is the probability that it is not late? Kai says 0.15 means the bus is never late. What would you tell Kai?'",
+      "lookFor": "Unlikely. Not late: 0.85. Kai is wrong: 0.15 is unlikely but not impossible; only a probability of 0 means never. In the long run the bus is late about 15 times in 100 trips.",
+      "ifNotYet": "Revisit g7-m10-l01. Shade 15 of 100 squares on grid paper for 'late' and ask 'Are there any late squares? How many are not late?' Do one 'doesn't happen' question a day for a week.",
+      "standards": ["7.SP.C.5"],
+      "lessons": ["g7-m10-l01"]
+    },
+    {
+      "id": "g7-m10-check-09",
+      "prompt": "Say: 'A class has 30 students, and 16 of them have a pet. The teacher picks one student at random. What is the probability that the student has a pet? Has no pet? Is Omar, one particular student?'",
+      "lookFor": "Pet: 16/30 = 8/15. No pet: 14/30 = 7/15. Omar: 1/30. Your child names the 30 students as the equally likely outcomes.",
+      "ifNotYet": "Revisit g7-m10-l02. Make 30 slips, mark 16 with a P, and ask 'How many slips? How many have a P? How many are Omar?' Do one 'pick a person' question a day for a week.",
+      "standards": ["7.SP.C.7.a"],
+      "lessons": ["g7-m10-l02"]
+    },
+    {
+      "id": "g7-m10-check-10",
+      "prompt": "Say: 'A spinner was spun 40 times and landed on green 9 times. Later it was spun 400 times and landed on green 82 times. Find both estimates of the probability of green. Which do you trust more? Use it to predict greens in 1,000 spins.'",
+      "lookFor": "9/40 = 0.225 and 82/400 = 0.205. The 400-spin estimate is more trustworthy because it has more trials. About 205 greens in 1,000 spins (0.205 × 1,000).",
+      "ifNotYet": "Revisit g7-m10-l03. Flip a coin in groups of 10 and then pool the groups, writing the relative frequency each time, to see estimates settle. Do one estimate and prediction a day for a week.",
+      "standards": ["7.SP.C.6"],
+      "lessons": ["g7-m10-l03"]
+    },
+    {
+      "id": "g7-m10-check-11",
+      "prompt": "Say: 'A number cube was rolled 300 times: 1 came up 48 times, 2 came up 52 times, 3 came up 51 times, 4 came up 47 times, 5 came up 50 times and 6 came up 52 times. Do the faces seem equally likely? What probability model would you use for this cube?'",
+      "lookFor": "Yes: equally likely would give about 50 of each, and every count is close to 50. A uniform model, each face 1/6, fits the data. (The model straight from the data, such as 48/300 = 0.16 for a 1, is close to it.)",
+      "ifNotYet": "Revisit g7-m10-l04. Write the expected count, 50, under each real count and circle any that are far off. Ask 'How far off is too far, with 300 rolls?' Ask again in a few days.",
+      "standards": ["7.SP.C.7.b"],
+      "lessons": ["g7-m10-l04"]
+    },
+    {
+      "id": "g7-m10-check-12",
+      "prompt": "Say: 'Make a table of outcomes for rolling a red number cube and a blue number cube. Which outcomes make a sum of 6? How many outcomes show at least one 5?'",
+      "lookFor": "A 6 by 6 table of 36 outcomes. A sum of 6: (1, 5), (2, 4), (3, 3), (4, 2), (5, 1). At least one 5: the 5 row and the 5 column, 11 outcomes, because (5, 5) is counted only once.",
+      "ifNotYet": "Revisit g7-m10-l05. Fill in the table together one row at a time, then color the event. Ask 'Did you count (5, 5) twice?' Do one table event a day for a week, then ask again.",
+      "standards": ["7.SP.C.8.b"],
+      "lessons": ["g7-m10-l05"]
+    },
+    {
+      "id": "g7-m10-check-13",
+      "prompt": "Say: 'You flip a coin three times. What is the probability of exactly one head? Of at least one head? Which is more likely?'",
+      "lookFor": "Exactly one head: HTT, THT, TTH, so 3/8. At least one head: every outcome except TTT, so 7/8. At least one head is more likely. Your child shows the 8 outcomes.",
+      "ifNotYet": "Revisit g7-m10-l06. Draw the three-flip tree, then circle the paths for each event in a different color. Ask 'Does HHT have at least one head? Exactly one?' Ask again in a few days.",
+      "standards": ["7.SP.C.8.a"],
+      "lessons": ["g7-m10-l06"]
+    },
+    {
+      "id": "g7-m10-check-14",
+      "prompt": "Say: 'You guess on a 3-question true-or-false quiz. Design a simulation with a coin. Here are 10 trials: HTH, TTT, HHH, THT, HHT, TTH, HTT, THH, TTT, HHT. Estimate the probability of getting at least 2 right.'",
+      "lookFor": "Heads means a right guess; one trial is 3 flips; a success is at least 2 heads. Successes: HTH, HHH, HHT, THH and HHT, so 5/10 = 0.5. (The exact answer, from 4 of the 8 equally likely outcomes, is 1/2.)",
+      "ifNotYet": "Revisit g7-m10-l07. Ask 'What's the chance of guessing one question right? What tool has that chance?' Act out a trial, one flip per question, then mark the given trials. Run one coin simulation a day for a week.",
+      "standards": ["7.SP.C.8.c"],
+      "lessons": ["g7-m10-l07"]
+    },
+    {
+      "id": "g7-m10-check-m1",
+      "prompt": "Say: 'A bag has 3 red, 5 blue and 2 green marbles. You pull one at random. What is the probability of green? Is green likely or unlikely? What is the probability of not green? Which color has a probability of exactly 1/2?'",
+      "lookFor": "Green: 2/10 = 1/5, unlikely. Not green: 8/10 = 4/5. Blue: 5/10 = 1/2, as likely as not. Does your child use the equally likely marbles to find each probability and then place it on the 0-to-1 scale?",
+      "ifNotYet": "Revisit g7-m10-l01 and g7-m10-l02. Build the bag with real objects, count marbles for each fraction, then place each fraction on the paper strip. Do one bag a day for a week, then try the item again.",
+      "standards": ["7.SP.C.5", "7.SP.C.7.a", "MP2"],
+      "lessons": ["g7-m10-l01", "g7-m10-l02"]
+    },
+    {
+      "id": "g7-m10-check-m2",
+      "prompt": "Say: 'Two number cubes are rolled 360 times. About how many times do you expect a sum of 7? About how many doubles? If you got 120 sums of 7, what would you think?'",
+      "lookFor": "A sum of 7 has probability 6/36 = 1/6, so about 60. Doubles also have probability 1/6, so about 60. 120 is twice the prediction, far more than chance usually gives in 360 rolls, so the cubes might not be fair or the count might be wrong. Does your child find the compound probability first and then use it to predict?",
+      "ifNotYet": "Revisit g7-m10-l03 and g7-m10-l06. For a week, find one two-cube probability a day from the table and use it to predict a count for 36, 72 and 360 rolls. Then try the item again.",
+      "standards": ["7.SP.C.8.a", "7.SP.C.6", "MP1"],
+      "lessons": ["g7-m10-l03", "g7-m10-l06"]
+    }
+  ]
+}

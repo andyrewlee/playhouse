@@ -1,0 +1,178 @@
+{
+  "id": "g7-m07-l02",
+  "order": 2,
+  "title": "Scale drawings, maps and actual lengths",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.G.A.1", "MP4"],
+  "objective": "Your child reads the scale of a floor plan, a map or a model, written as '1 cm represents 2 m', as a scale bar, or as a scale without units such as 1:50. They find actual lengths from a drawing by multiplying, find drawing lengths from actual ones by dividing, and rewrite a scale with units as a scale without units by changing both parts to the same unit.",
+  "objectiveChild": "I can use the scale of a drawing or map to find actual lengths and drawing lengths.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A tape measure",
+    "Grid paper with 1 cm squares",
+    "Plain paper",
+    "A ruler marked in centimeters and inches",
+    "A sticky note",
+    "A piece of string about 30 cm long",
+    "Index cards",
+    "A marker",
+    "Scissors",
+    "A calculator",
+    "A pencil",
+    "A toy car or model with its scale printed on it (optional)"
+  ],
+  "vocabulary": [
+    {"word": "scale drawing", "meaning": "A drawing of a real object or place in which every length is the real length multiplied by the same number."},
+    {"word": "scale", "meaning": "The rule that says how lengths on the drawing match real lengths, such as 1 cm represents 2 m."},
+    {"word": "actual length", "meaning": "The real length of the object or distance, not its length on the drawing."},
+    {"word": "scale bar", "meaning": "A short marked line on a map that shows how far a real distance is on the map."},
+    {"word": "scale without units", "meaning": "A scale such as 1:50 that uses the same unit on both sides, so 1 of any unit on the drawing stands for 50 of that unit in real life."}
+  ],
+  "prerequisites": ["g7-m07-l01"],
+  "checks": [
+    {
+      "id": "g7-m07-l02-c1",
+      "prompt": "Say: 'A floor plan uses the scale 1 cm represents 2 m. The kitchen is 4.5 cm long on the plan. How long is the real kitchen? A real hallway is 7 m long. How long is it on the plan?'",
+      "lookFor": "The kitchen is 9 m (4.5 × 2). The hallway is 3.5 cm on the plan (7 ÷ 2). Your child multiplies to go from the drawing to real life and divides to go back, and names the units.",
+      "ifNotYet": "Make a two-row table, 'plan cm' over 'real m', and fill in 1 and 2, 2 and 4, 3 and 6 before finding the new values. Solve one floor plan question each way a day for a week, then ask again.",
+      "standards": ["7.G.A.1", "MP4"],
+      "milestone": "All checks right on one day, with units named and the direction (multiply or divide) explained."
+    },
+    {
+      "id": "g7-m07-l02-c2",
+      "prompt": "Say: 'A map scale says 1 inch represents 25 miles. Two towns are 3 1/2 inches apart on the map. How far apart are they really?'",
+      "lookFor": "87.5 miles: 3 × 25 = 75 and 1/2 × 25 = 12.5, so 75 + 12.5 = 87.5. Your child may also check that 4 inches would be 100 miles, so the answer should be a bit less.",
+      "ifNotYet": "Draw the scale as a bar split into inches with 25, 50, 75, 100 written under the marks, then find the half inch. Measure one distance on a real or drawn map a day for a week, then ask again.",
+      "standards": ["7.G.A.1"],
+      "milestone": "All checks right on one day, with units named and the direction (multiply or divide) explained."
+    },
+    {
+      "id": "g7-m07-l02-c3",
+      "prompt": "Say: 'A model car is built at a scale of 1:24. The model is 18 cm long. How long is the real car, in meters? What does 1:24 mean?'",
+      "lookFor": "1:24 means 1 unit on the model stands for 24 of the same unit on the real car. The real car is 18 × 24 = 432 cm, which is 4.32 m.",
+      "ifNotYet": "Write '1 cm on the model = 24 cm on the car' and fill in a table for 2 cm and 10 cm first. Then change centimeters to meters by dividing by 100. Do one model or map with a scale like 1:50 a day for a week, then ask again.",
+      "standards": ["7.G.A.1", "MP4"],
+      "milestone": "All checks right on one day, with units named and the direction (multiply or divide) explained."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m07-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Scale drawings, maps and actual lengths",
+        "instructions_parent": "For each problem, your child writes the scale in the work space, says whether they are going from the drawing to real life or the other way (multiply or divide), and puts the answer with its unit in the box.",
+        "items": [
+          {"type": "problem", "text": "A floor plan of a school uses the scale 1 cm represents 3 m. The gym is 5 cm long on the plan. How long is the real gym?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "On the same plan, a real fence around the playground is 24 m long. How long is it on the plan?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "On a state park map, 1 inch represents 15 miles. Fatima's family drives between two lakes that are 4 inches apart on the map. How far apart are they?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "On the same map, two towns are 2 1/2 inches apart. How far apart are they?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "On the same map, a real road is 105 miles long. How long is it on the map?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "A map's scale bar shows that 2 cm represents 5 km. A river is 9 cm long on the map. How long is the real river?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "A drawing has a scale of 1:50. A wall is 8 cm long on the drawing. How long is the real wall, in meters?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Dmitri's model train uses the scale 1:87. A real passenger car is 17.4 m long. How long is the model car, in centimeters?", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Write the scale \"1 cm represents 5 m\" as a scale without units.", "answer": "box", "work": 0.4},
+          {"type": "problem", "text": "A community hall is 14 m by 10 m. Aisha draws it at the scale 1 cm represents 4 m. What are its lengths on the plan?", "answer": "box", "work": 0.5, "box_width": 2.2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "A scale tells how lengths on a drawing match real lengths. If 1 cm represents 3 m, multiply drawing centimeters by 3 to get real meters, and divide real meters by 3 to get drawing centimeters.", "show": [{"text": "1 cm represents 3 m"}, {"text": "drawing → real: multiply"}, {"text": "real → drawing: divide"}]},
+      {
+        "type": "number-line",
+        "say": "A scale bar shows that each centimeter on a map represents 4 meters. The marks show the real lengths. Which real lengths are missing?",
+        "from": 0,
+        "to": 24,
+        "step": 4,
+        "missing": [12, 20],
+        "options": [10, 12, 20, 22],
+        "hints": [
+          "How many meters does each new centimeter add?",
+          "Count by 4s from 0 and find the marks with no number."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "On a floor plan, each centimeter stands for 3 real meters. A room is 7 cm long on the plan. How many meters long is the real room?",
+        "a": 7,
+        "b": 3,
+        "op": "×",
+        "options": [4, 10, 21],
+        "answer": 21,
+        "hints": [
+          "Each centimeter on the plan stands for how many real meters?",
+          "There are 7 centimeters, and each one is 3 meters. Multiply."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "On a map, each inch stands for 20 real miles. The towns of Elm and Oak are 160 miles apart. How many inches apart are they on the map?",
+        "a": 160,
+        "b": 20,
+        "op": "÷",
+        "options": [8, 140, 180],
+        "answer": 8,
+        "hints": [
+          "Are you going from the map to real life, or from real life to the map? Should you multiply or divide?",
+          "How many groups of 20 miles make 160 miles?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A drawing has a scale of 1:50. A wall is 6 cm long on the drawing. How long is the real wall?",
+        "options": [{"text": "3 meters"}, {"text": "300 meters"}, {"text": "56 centimeters"}],
+        "answer": 0,
+        "hints": [
+          "1:50 means 1 cm on the drawing stands for 50 cm in real life. How many real centimeters is 6 cm on the drawing?",
+          "There are 100 centimeters in a meter. Change your answer to meters."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A map's scale bar shows that 2 cm represents 5 km. A trail is 8 cm long on the map. How long is the real trail?",
+        "options": [{"text": "40 km"}, {"text": "20 km"}, {"text": "13 km"}],
+        "answer": 1,
+        "hints": [
+          "How many 2 cm pieces fit in 8 cm?",
+          "Each 2 cm piece stands for 5 km. Multiply the number of pieces by 5."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A model of a bridge uses the scale 1 cm represents 4 m. The real bridge is 340 m long. How long is the model?",
+        "options": [{"text": "1360 cm"}, {"text": "344 cm"}, {"text": "85 cm"}],
+        "answer": 2,
+        "hints": [
+          "Should the model be shorter or longer than the real bridge? Should you multiply or divide?",
+          "Each centimeter of model is 4 real meters. How many 4s are in 340?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is the drawing smaller than the real thing, or bigger?",
+        "bins": [{"text": "Drawing is smaller than the real thing"}, {"text": "Drawing is bigger than the real thing"}],
+        "items": [
+          {"text": "1 cm represents 5 m", "bin": 0},
+          {"text": "Scale 1:100", "bin": 0},
+          {"text": "1 inch represents 50 miles", "bin": 0},
+          {"text": "10 cm represents 1 mm, for an ant", "bin": 1},
+          {"text": "Scale 5:1", "bin": 1},
+          {"text": "2 cm represents 1 cm", "bin": 1}
+        ],
+        "hints": [
+          "Compare the drawing length with the real length in the same units. Which one is longer?",
+          "In 1:100, the drawing number comes first. Is 1 cm on the drawing longer or shorter than 100 real centimeters?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You used scales, scale bars and scales like 1:50 to go between drawings and real lengths.",
+        "offscreen": "Find the scale bar on a paper map or a map app. Measure how far it is on the map between two places you know, and work out the real distance."
+      }
+    ]
+  }
+}

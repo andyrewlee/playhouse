@@ -1,0 +1,172 @@
+{
+  "id": "g2-m05-l04",
+  "order": 4,
+  "title": "Subtract and break apart a ten or hundred",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.NBT.B.7", "2.NBT.B.9"],
+  "objective": "Your child subtracts three-digit numbers with pieces and in writing, breaking a ten into 10 ones or a hundred into 10 tens when a place doesn't have enough. They handle numbers with a 0 in the middle, such as 403 - 157, and check each answer by adding it back.",
+  "objectiveChild": "I can take away big numbers and break apart a ten or a hundred when I need more.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": ["A thick chapter book", "A bookmark", "The paper place-value pieces", "The place-value mat", "A stuffed animal to play Teddy", "Index cards", "Two dice", "A pencil and paper"],
+  "vocabulary": [
+    {
+      "word": "decompose",
+      "meaning": "To break a bigger piece into smaller ones worth the same. 1 hundred decomposes into 10 tens."
+    },
+    {
+      "word": "difference",
+      "meaning": "The answer when you subtract. The difference of 452 and 128 is 324."
+    },
+    {
+      "word": "check",
+      "meaning": "To test an answer another way. Add the difference back to see if you get the first number."
+    }
+  ],
+  "prerequisites": ["g2-m05-l03"],
+  "checks": [
+    {
+      "id": "g2-m05-l04-c1",
+      "prompt": "Write 452 - 128. Say: 'Solve this with the pieces. Show me where you broke something apart.'",
+      "lookFor": "324. Your child sees there are only 2 ones, breaks one of the 5 tens into 10 ones to make 12 ones, then takes away 8 ones, 2 tens and 1 hundred.",
+      "ifNotYet": "Play Empty the Jar (in this lesson's hands-on activities) for a week, saying 'not enough ones, break a ten' each time.",
+      "standards": ["2.NBT.B.7"],
+      "milestone": "All checks right on one day, including one with a 0 in the middle."
+    },
+    {
+      "id": "g2-m05-l04-c2",
+      "prompt": "Write 403 - 157. Say: 'Solve it, then check your answer by adding.'",
+      "lookFor": "246, with a hundred broken into 10 tens and then a ten broken into 10 ones. The check: 246 + 157 = 403.",
+      "ifNotYet": "Do one subtraction across a 0 with pieces each day for a week (302 - 118, 504 - 236), and add back each answer to check.",
+      "standards": ["2.NBT.B.7", "2.NBT.B.9"],
+      "milestone": "All checks right on one day, including one with a 0 in the middle."
+    },
+    {
+      "id": "g2-m05-l04-c3",
+      "prompt": "Say: 'Teddy says 452 - 128 = 336. What did Teddy do wrong?'",
+      "lookFor": "Teddy took 2 away from 8 in the ones instead of 8 away from 2. With only 2 ones, a ten has to be broken into 10 ones first. The answer is 324.",
+      "ifNotYet": "Build 452 and try to take away 8 ones. Ask: 'Can we? What can we break?' Repeat with a new number each day.",
+      "standards": ["2.NBT.B.9"],
+      "milestone": "All checks right on one day, including one with a 0 in the middle."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m05-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Subtract and break apart a ten or hundred",
+        "instructions_parent": "Read the stories in the box aloud. Your child subtracts in columns, asking \"Is there enough?\" at each place before breaking a ten or a hundred. Have them check at least three by adding.",
+        "items": [
+          {"type": "info", "title": "Stories", "text": "**2.** Ingrid had 470 cents and spent 150 on a snack. How many cents are left?\n**5.** A road trip is 619 miles. Kwame's family has driven 274. How many miles to go?\n**7.** A puzzle has 500 pieces. Lola has placed 120. How many are left to place?\n**9.** A box holds 700 craft sticks. The art class used 365. How many are left?"},
+          {"type": "vertical", "numbers": ["586", "243"], "op": "−"},
+          {"type": "vertical", "numbers": ["470", "150"], "op": "−"},
+          {"type": "vertical", "numbers": ["364", "128"], "op": "−"},
+          {"type": "vertical", "numbers": ["572", "236"], "op": "−"},
+          {"type": "vertical", "numbers": ["619", "274"], "op": "−"},
+          {"type": "vertical", "numbers": ["835", "457"], "op": "−"},
+          {"type": "vertical", "numbers": ["500", "120"], "op": "−"},
+          {"type": "vertical", "numbers": ["403", "157"], "op": "−"},
+          {"type": "vertical", "numbers": ["700", "365"], "op": "−"},
+          {"type": "problem", "text": "Teddy says 452 - 128 = 336. Is Teddy right? Show how you know.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Not enough ones? Break a ten into 10 ones. Not enough tens? Break a hundred into 10 tens.",
+        "show": {"text": "1 ten = 10 ones      1 hundred = 10 tens"}
+      },
+      {
+        "type": "equation",
+        "say": "What is 486 take away 153?",
+        "a": 486,
+        "b": 153,
+        "op": "-",
+        "options": [323, 333, 639],
+        "answer": 333,
+        "hints": [
+          "Take away the ones first: 6 take away 3.",
+          "Now the tens: 8 tens take away 5 tens. Then the hundreds: 4 take away 1."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 452 take away 128?",
+        "a": 452,
+        "b": 128,
+        "op": "-",
+        "options": [324, 334, 336],
+        "answer": 324,
+        "hints": [
+          "Can you take 8 ones away from 2 ones?",
+          "Break 1 of the 5 tens into 10 ones. Now you have 12 ones and 4 tens. Take away from each place."
+        ],
+        "praise": "You broke a ten apart when you needed more ones."
+      },
+      {
+        "type": "choose",
+        "say": "Pia is doing 625 take away 281. She has 2 tens and needs to take away 8 tens. What should she do?",
+        "options": [
+          {"text": "Break a hundred into 10 tens"},
+          {"text": "Take 2 tens from 8 tens instead"},
+          {"text": "Break a ten into 10 ones"}
+        ],
+        "answer": 0,
+        "hints": [
+          "She needs more tens. Which bigger piece can be broken into tens?",
+          "1 hundred is the same as 10 tens. How many tens would she have then?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 625 take away 281?",
+        "a": 625,
+        "b": 281,
+        "op": "-",
+        "options": [344, 444, 464],
+        "answer": 344,
+        "hints": [
+          "The tens need a trade. Break 1 of the 6 hundreds into 10 tens.",
+          "Now there are 5 hundreds and 12 tens. Take away the ones, then the tens, then the hundreds."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 403 take away 157?",
+        "a": 403,
+        "b": 157,
+        "op": "-",
+        "options": [246, 346, 354],
+        "answer": 246,
+        "hints": [
+          "There are no tens in 403. Break a hundred into 10 tens first.",
+          "Now break a ten into 10 ones, so there are 13 ones. Take away 7 ones, then 5 tens, then 1 hundred."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Check 452 take away 128 by adding. What number plus 128 makes 452?",
+        "a": 324,
+        "b": 128,
+        "op": "+",
+        "unknown": "a",
+        "options": [324, 336, 580],
+        "answer": 324,
+        "hints": [
+          "This asks the same thing as 452 take away 128.",
+          "You solved 452 take away 128 earlier in this game. Does that answer plus 128 make 452?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You broke apart tens and hundreds to take away, and checked by adding.",
+        "offscreen": "Take away two numbers you find, such as the pages left in a book, and check by adding."
+      }
+    ]
+  }
+}

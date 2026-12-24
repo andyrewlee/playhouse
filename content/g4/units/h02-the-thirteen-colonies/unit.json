@@ -1,0 +1,110 @@
+{
+  "id": "g4-h02",
+  "number": 71,
+  "title": "The thirteen colonies",
+  "theme": "Why did people cross an ocean, and who paid the price? Sort the reasons people came or were brought by force, compare the three groups of colonies, learn about slavery from the sources, and read a real letter from 1623.",
+  "lessons": ["g4-h02-l01", "g4-h02-l02", "g4-h02-l03", "g4-h02-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g4-h02-check-01",
+      "prompt": "Say: 'The Pilgrims and the men of the Virginia Company both crossed the Atlantic. What caused each group to go?'",
+      "lookFor": "The Pilgrims were punished in England for worshipping in their own church. The Company's men were sent to find gold and make money for investors.",
+      "ifNotYet": "Revisit g4-h02-l01. Sort the five people cards again, one a day, saying who made the choice and why, then ask again.",
+      "standards": ["D2.His.14.3-5"],
+      "lessons": ["g4-h02-l01"]
+    },
+    {
+      "id": "g4-h02-check-02",
+      "prompt": "Say: 'Port Town knits a blanket in 1 day and carves a bowl in 4. Wood Town carves a bowl in 1 day and knits a blanket in 4. What should each town make? Why?'",
+      "lookFor": "Port Town makes blankets, Wood Town makes bowls, and they trade. Neither spends time on its slow job, so both have more.",
+      "ifNotYet": "Revisit g4-h02-l02. Play Fish Town, Flour Town from that lesson twice in a week, and ask 'Which job is slow for you?' each time.",
+      "standards": ["D2.Eco.4.3-5"],
+      "lessons": ["g4-h02-l02"]
+    },
+    {
+      "id": "g4-h02-check-03",
+      "prompt": "Say: 'You have a 1662 law about slavery, and a book by Olaudah Equiano, who was enslaved. What does each tell you that the other doesn't?'",
+      "lookFor": "The law shows what the rules were and what lawmakers wanted. The book shows what slavery was like for a person who lived through it.",
+      "ifNotYet": "Revisit g4-h02-l03. Go over the three-column table from that lesson, one source a day, then compare the two again.",
+      "standards": ["D2.His.10.3-5"],
+      "lessons": ["g4-h02-l03"]
+    },
+    {
+      "id": "g4-h02-check-04",
+      "prompt": "Read aloud: 'Dear Aunt, we have a roof but no lamp oil. The captain sails back to you on Friday and returns in June.' Say: 'I made this up. Who is it for, and what does the writer want, even though they don't say it straight out?'",
+      "lookFor": "It is for an aunt. The writer hopes she will send lamp oil with the captain. Your child points to 'no lamp oil' and the captain's trip.",
+      "ifNotYet": "Revisit g4-h02-l04. Play Who Wrote This? from that lesson a few times, then try a new made-up letter.",
+      "standards": ["D2.His.11.3-5"],
+      "lessons": ["g4-h02-l04"]
+    },
+    {
+      "id": "g4-h02-check-05",
+      "prompt": "Say: 'Jamestown was built beside deep water, but the water wasn't good to drink. How did the river help the settlers, and how did it hurt them?'",
+      "lookFor": "Ships could tie up right at the bank and bring supplies, and water on three sides made it easy to defend. Drinking the salty, slimy water made people sick.",
+      "ifNotYet": "Revisit g4-h02-l01. Draw the river and spots A, B and C again, and name one good and one bad thing about each.",
+      "standards": ["D2.Geo.8.3-5"],
+      "lessons": ["g4-h02-l01"]
+    },
+    {
+      "id": "g4-h02-check-06",
+      "prompt": "Say: 'Land isn't the only thing that shapes a place. Tell me about a belief or a skill people brought to the colonies, and what it changed.'",
+      "lookFor": "Such as: Puritans believed everyone should read the Bible, so towns had to have someone teach reading. Or: enslaved West Africans knew how to grow and clean rice, and it shaped the rice fields.",
+      "ifNotYet": "Revisit g4-h02-l02. Reread one region of the passage a day and say 'They knew or believed ____, so they ____.'",
+      "standards": ["D2.Geo.4.3-5"],
+      "lessons": ["g4-h02-l02"]
+    },
+    {
+      "id": "g4-h02-check-07",
+      "prompt": "Say: 'A planter and an enslaved mother lived on the same land in the same year. Why would they see slavery differently?'",
+      "lookFor": "The planter gained money and workers. The mother had lost her freedom, and her children could be sold. Each saw it through what it did to them.",
+      "ifNotYet": "Revisit g4-h02-l03. Write what each person had to gain or lose, one person a day, then ask again.",
+      "standards": ["D2.His.4.3-5"],
+      "lessons": ["g4-h02-l03"]
+    },
+    {
+      "id": "g4-h02-check-08",
+      "prompt": "Say: 'Archaeologists dig up a cooking pot and a child's shoe. A clerk's list from the same town has 40 names. How could a historian use each of these?'",
+      "lookFor": "The pot shows how people cooked, the shoe shows that children lived there and how big they were, and the list shows who and how many.",
+      "ifNotYet": "Revisit g4-h02-l04. Do Read the Trash from that lesson, saying 'I know' or 'I guess' for each thing, then ask again.",
+      "standards": ["D2.His.9.3-5"],
+      "lessons": ["g4-h02-l04"]
+    },
+    {
+      "id": "g4-h02-check-m1",
+      "prompt": "Say: 'Virginia put most of its effort into tobacco. Why did that make sense to planters? What did it cause for the Powhatan people and for Africans?'",
+      "lookFor": "It grew well and sold well, so planters specialized and traded for other things. It caused planters to take Powhatan land and to enslave Africans for the work.",
+      "ifNotYet": "Revisit g4-h02-l01 and g4-h02-l02. Draw 'Tobacco sells well' in the middle of a page, with arrows out to what planters gained and who was hurt.",
+      "standards": ["D2.Eco.4.3-5", "D2.His.14.3-5"],
+      "lessons": ["g4-h02-l01", "g4-h02-l02"]
+    },
+    {
+      "id": "g4-h02-check-m2",
+      "prompt": "Say: 'Some new settlers find a forest beside a bay. They come from a place where everyone builds boats. What might they do there? What comes from the land, and what comes from the people?'",
+      "lookFor": "They might cut timber, build boats and fish. The wood, bay and fish come from the place; knowing how to build boats comes from the people.",
+      "ifNotYet": "Revisit g4-h02-l01 and g4-h02-l02. Pick a place on a map each day and ask 'What does the land offer? What would people have to know?'",
+      "standards": ["D2.Geo.8.3-5", "D2.Geo.4.3-5"],
+      "lessons": ["g4-h02-l01", "g4-h02-l02"]
+    },
+    {
+      "id": "g4-h02-check-m3",
+      "prompt": "Say: 'In 1688, four men in Germantown wrote to other Quakers that people should have liberty of the body as well as liberty of conscience. Who were they writing to, and what did they want? Why might a planter have disagreed?'",
+      "lookFor": "They wrote to fellow Quakers and wanted them to stop buying, selling and keeping people. A planter made money from enslaved people's work.",
+      "ifNotYet": "Revisit g4-h02-l03 and g4-h02-l04. Fill in a source card for the protest: who made it, for whom, what they wanted. Then ask who would have disagreed.",
+      "standards": ["D2.His.4.3-5", "D2.His.11.3-5"],
+      "lessons": ["g4-h02-l03", "g4-h02-l04"]
+    },
+    {
+      "id": "g4-h02-check-m4",
+      "prompt": "Say: 'A booklet says a colony has endless food. A servant's letter says he is starving. How do they differ? What third kind of source would help you decide, and how?'",
+      "lookFor": "The booklet praises the place and the letter complains, and each writer wanted something. A third source, such as a list of deaths, or bones and dishes from the ground, could show what people really ate or how many died.",
+      "ifNotYet": "Revisit g4-h02-l03 and g4-h02-l04. Take two sources that disagree each day, even two reviews of a movie, and ask what else you would check.",
+      "standards": ["D2.His.10.3-5", "D2.His.9.3-5"],
+      "lessons": ["g4-h02-l03", "g4-h02-l04"]
+    }
+  ]
+}

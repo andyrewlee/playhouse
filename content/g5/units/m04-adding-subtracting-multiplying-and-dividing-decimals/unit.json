@@ -1,0 +1,90 @@
+{
+  "id": "g5-m04",
+  "number": 4,
+  "title": "Adding, subtracting, multiplying and dividing decimals",
+  "theme": "Add, subtract, multiply and divide decimals to hundredths with hundredths grids, place-value disks, money, area models and number lines, using place value strategies (line up the places, think in tenths and hundredths, rename in the same unit) and explaining the reasoning with estimates and inverse checks.",
+  "lessons": ["g5-m04-l01", "g5-m04-l02", "g5-m04-l03", "g5-m04-l04", "g5-m04-l05", "g5-m04-l06"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g5-m04-check-01",
+      "prompt": "Write 4.7 + 2.85 across the page. Say: 'Write this in columns and add. How did you line it up?'",
+      "lookFor": "7.55, with the decimal points in a line (4.7 may be written as 4.70) and a trade of 10 tenths for 1 one. Your child says that tenths go under tenths.",
+      "ifNotYet": "Revisit g5-m04-l01. Play Disk Trader from that lesson a few times a week, writing every sum in columns with the place labels on top, then ask this item again on a new day.",
+      "standards": ["5.NBT.B.7", "MP6"],
+      "lessons": ["g5-m04-l01"]
+    },
+    {
+      "id": "g5-m04-check-02",
+      "prompt": "Say: 'What is 6 × 0.8? Draw it or build it, and explain how you know.'",
+      "lookFor": "4.8, shown as 6 groups of 8 tenths, which is 48 tenths, or 4 ones and 8 tenths.",
+      "ifNotYet": "Revisit g5-m04-l03. Play Coin Groups from that lesson for a week, saying the unit out loud for each product ('48 tenths'), then ask again.",
+      "standards": ["5.NBT.B.7", "MP8"],
+      "lessons": ["g5-m04-l03"]
+    },
+    {
+      "id": "g5-m04-check-03",
+      "prompt": "Say: 'Subtract 9 - 3.47. Show me the zeros you wrote, then check with addition.'",
+      "lookFor": "5.53, with 9 written as 9.00 and renamed as 8 ones, 9 tenths and 10 hundredths, and the check 5.53 + 3.47 = 9.00.",
+      "ifNotYet": "Revisit g5-m04-l02. Play Change Maker from that lesson for a week, paying with a whole-dollar bill every time, then ask again.",
+      "standards": ["5.NBT.B.7", "MP7"],
+      "lessons": ["g5-m04-l02"]
+    },
+    {
+      "id": "g5-m04-check-04",
+      "prompt": "Give your child a hundredths grid. Say: 'Show 0.6 × 0.4 on the grid. What is the product? What is each small box worth?'",
+      "lookFor": "0.24. Your child shades 6 tenths one way and 4 tenths the other, counts 24 boxes in the overlap, and says each box is one hundredth.",
+      "ifNotYet": "Revisit g5-m04-l04. Play Grid Painter from that lesson for a week, saying 'a tenth times a tenth is a hundredth' before counting each overlap, then ask again.",
+      "standards": ["5.NBT.B.7", "MP4"],
+      "lessons": ["g5-m04-l04"]
+    },
+    {
+      "id": "g5-m04-check-05",
+      "prompt": "Say: 'Share 7.8 equally among 3. How much does each get? Tell me what you did with the leftover.'",
+      "lookFor": "2.6. Each share gets 2 ones; the 1 leftover one is traded for 10 tenths, making 18 tenths, and each share gets 6 tenths. A check such as 3 × 2.6 = 7.8.",
+      "ifNotYet": "Revisit g5-m04-l05. Play Fair Shares Bank from that lesson for a week, trading every leftover at the bank out loud, then ask again.",
+      "standards": ["5.NBT.B.7", "MP3"],
+      "lessons": ["g5-m04-l05"]
+    },
+    {
+      "id": "g5-m04-check-06",
+      "prompt": "Say: 'What is 2.8 ÷ 0.4? Explain using tenths, then check with multiplication.'",
+      "lookFor": "7, because 2.8 is 28 tenths, 0.4 is 4 tenths, and 28 tenths ÷ 4 tenths = 7. Check: 7 × 0.4 = 2.8.",
+      "ifNotYet": "Revisit g5-m04-l06. Play Number Line Hops from that lesson for a week, writing each problem in tenths after hopping it, then ask again.",
+      "standards": ["5.NBT.B.7", "MP2"],
+      "lessons": ["g5-m04-l06"]
+    },
+    {
+      "id": "g5-m04-check-07",
+      "prompt": "Say: 'Notebooks cost $2.35 each. How much do 4 notebooks cost? Estimate first.'",
+      "lookFor": "$9.40, from an area model or partial products (8 + 1.20 + 0.20), with an estimate of about 4 × $2.50 = $10.",
+      "ifNotYet": "Revisit g5-m04-l03. Play Area Model Race from that lesson for a week, estimating before every product, then ask again.",
+      "standards": ["5.NBT.B.7", "MP8"],
+      "lessons": ["g5-m04-l03"]
+    },
+    {
+      "id": "g5-m04-check-08",
+      "prompt": "Say: 'Multiply 2.4 × 1.5. Estimate first, then tell me how you know where the decimal point goes.'",
+      "lookFor": "3.6 (or 3.60), from an area model (2 + 1 + 0.4 + 0.2) or from 24 × 15 = 360 with tenths times tenths making hundredths, and an estimate such as 2 × 2 = 4 or 'about 2.4 and half of 2.4'.",
+      "ifNotYet": "Revisit g5-m04-l04. For a week, do one product a day with an area model, labeling every box before multiplying, and compare each answer with an estimate. Then ask again.",
+      "standards": ["5.NBT.B.7", "MP4"],
+      "lessons": ["g5-m04-l04"]
+    },
+    {
+      "id": "g5-m04-check-m1",
+      "prompt": "Say: 'You have $10. You buy a book for $4.85 and a pen for $1.30. How much money do you have left? Show both steps.'",
+      "lookFor": "$3.85: first $4.85 + $1.30 = $6.15, then $10.00 - $6.15 = $3.85, with the decimal points lined up, zeros written in 10.00, and a check by adding $3.85 + $6.15 = $10.00.",
+      "ifNotYet": "Revisit g5-m04-l01 and g5-m04-l02. For a week, solve one two-step money story a day: add the prices, then find the change from a whole-dollar amount, and check by adding. Then try the item again.",
+      "standards": ["5.NBT.B.7", "MP6", "MP7"],
+      "lessons": ["g5-m04-l01", "g5-m04-l02"]
+    },
+    {
+      "id": "g5-m04-check-m2",
+      "prompt": "Say: '4 friends buy 3 sandwiches at $4.20 each and split the cost equally. How much does each friend pay? Explain your steps.'",
+      "lookFor": "$3.15: first 3 × $4.20 = $12.60, then $12.60 ÷ 4 = $3.15, with the 2 leftover dimes traded for 20 pennies while sharing, and a check such as 4 × $3.15 = $12.60.",
+      "ifNotYet": "Revisit g5-m04-l03 and g5-m04-l05. For a week, act out one 'buy, then split' story a day with paper money: build the total, then share it onto plates. Then try the item again.",
+      "standards": ["5.NBT.B.7", "MP8", "MP3"],
+      "lessons": ["g5-m04-l03", "g5-m04-l05"]
+    }
+  ]
+}

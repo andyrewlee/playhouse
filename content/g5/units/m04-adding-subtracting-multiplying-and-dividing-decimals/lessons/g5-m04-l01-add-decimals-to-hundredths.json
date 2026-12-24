@@ -1,0 +1,148 @@
+{
+  "id": "g5-m04-l01",
+  "order": 1,
+  "title": "Add decimals to hundredths",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.NBT.B.7", "MP6"],
+  "objective": "Your child adds decimals to hundredths with a hundredths grid, place-value disks and then in columns. They line up the decimal points so tenths sit on tenths and hundredths on hundredths, write a 0 in an empty place, and trade 10 hundredths for 1 tenth or 10 tenths for 1 one. They estimate first and explain why their answer makes sense.",
+  "objectiveChild": "I can add decimals by lining up the places and trading 10 of a place for 1 of the next place.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Two kitchen items with sticky-note prices",
+    "Sticky notes",
+    "4 paper dollar bills",
+    "About 20 dimes, real or paper",
+    "About 20 pennies, real or paper",
+    "Hundredths grids drawn on grid paper",
+    "Colored pencils",
+    "Paper place-value disks marked 1, 0.1 and 0.01",
+    "A place-value chart for each player",
+    "Two dice",
+    "Grid paper",
+    "A pencil",
+    "A store flyer or old receipts",
+    "Index cards"
+  ],
+  "vocabulary": [
+    {"word": "decimal point", "meaning": "The dot that sits between the ones place and the tenths place."},
+    {"word": "tenth", "meaning": "One of 10 equal parts of a whole, written 0.1."},
+    {"word": "hundredth", "meaning": "One of 100 equal parts of a whole, written 0.01. Ten hundredths make one tenth."},
+    {"word": "regroup", "meaning": "Trade 10 of a place for 1 of the next bigger place, such as 10 hundredths for 1 tenth."}
+  ],
+  "prerequisites": ["g4-m10-l03", "g4-m04-l01"],
+  "checks": [
+    {
+      "id": "g5-m04-l01-c1",
+      "prompt": "Write 2.6 + 1.48 across the page. Say: 'Write it in columns and add. Show me how you lined it up.'",
+      "lookFor": "4.08, with the decimal points in a line, the 6 tenths over the 4 tenths (2.6 may be written as 2.60), and 10 tenths traded for 1 one.",
+      "ifNotYet": "Build both numbers with place-value disks on a chart with ones, tenths and hundredths columns, push them together and make each trade with your hands, then write the same problem in columns. Do one problem a day this way for a week, then try again.",
+      "standards": ["5.NBT.B.7", "MP6"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g5-m04-l01-c2",
+      "prompt": "Say: 'Add 5.67 + 3.85. Estimate first. Then tell me why your answer makes sense.'",
+      "lookFor": "An estimate of about 6 + 4 = 10, then 9.52, with a trade in the hundredths and the tenths, and an explanation that 9.52 is close to 10.",
+      "ifNotYet": "Practice the estimate on its own for a few days: round each decimal to the nearest whole number and add. Then add in columns and compare. Try again on a new day.",
+      "standards": ["5.NBT.B.7", "MP6"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m04-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Add decimals to hundredths",
+        "instructions_parent": "The decimal points are already lined up. Read the stories for problems 2, 5 and 7 aloud from the teacher's edition (a bike ride, two bags of fruit, a shopping trip). Your child estimates first, adds in columns, circles each trade, and checks the answer against the estimate. For problem 9 they explain Tavita's mistake and fix it.",
+        "items": [
+          {"type": "vertical", "numbers": ["0.4", "0.5"], "op": "+"},
+          {"type": "vertical", "numbers": ["2.36", "1.42"], "op": "+"},
+          {"type": "vertical", "numbers": ["0.57", "0.26"], "op": "+"},
+          {"type": "vertical", "numbers": ["3.8 ", "1.45"], "op": "+"},
+          {"type": "vertical", "numbers": ["4.69", "2.73"], "op": "+"},
+          {"type": "vertical", "numbers": ["6.5 ", "0.87"], "op": "+"},
+          {"type": "vertical", "numbers": ["15.48", "6.75"], "op": "+"},
+          {"type": "vertical", "numbers": ["3.25", "1.8 ", "0.96"], "op": "+"},
+          {"type": "problem", "text": "Tavita says 4.2 + 1.35 = 1.77. Is Tavita right? Fix it.", "answer": "lines", "lines": 2, "work": 0.9}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "To add decimals, line up the decimal points so tenths sit on tenths and hundredths sit on hundredths.",
+        "show": {"text": "1.25 + 0.6 = 1.85"}
+      },
+      {
+        "type": "choose",
+        "say": "What is 0.38 + 0.47?",
+        "options": [{"text": "0.75"}, {"text": "0.85"}, {"text": "0.715"}],
+        "answer": 1,
+        "hints": [
+          "Add the hundredths first: 8 hundredths and 7 hundredths. Is that 10 or more?",
+          "Trade 10 hundredths for 1 tenth. Now add the tenths, and don't forget the tenth you traded."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mia adds 1.25 + 0.6 and gets 1.31. What went wrong?",
+        "options": [{"text": "Mia forgot to regroup"}, {"text": "Nothing, Mia is right"}, {"text": "Mia lined up the last digits, not the decimal points"}],
+        "answer": 2,
+        "hints": [
+          "In 0.6, is the 6 a tenth or a hundredth? Where did Mia put it?",
+          "The 6 is 6 tenths, so it belongs under the 2 tenths, not under the 5 hundredths."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 3.47 + 2.85?",
+        "options": [{"text": "6.32"}, {"text": "5.22"}, {"text": "6.22"}],
+        "answer": 0,
+        "hints": [
+          "Hundredths: 7 and 5 make 12. Write 2 and trade 10 hundredths for 1 tenth.",
+          "Tenths: 4 and 8 and the traded tenth make 13 tenths. What do you write, and what do you trade?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A pencil costs $0.75 and a notebook costs $2.40. How much do both cost?",
+        "options": [{"text": "$2.47"}, {"text": "$3.05"}, {"text": "$3.15"}],
+        "answer": 2,
+        "hints": [
+          "Line up the dollars, dimes and cents. 75 cents and 40 cents: is that more than a dollar?",
+          "75 cents and 40 cents make 115 cents, which is 1 dollar and 15 cents. Now add the dollars."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Estimate first. Which is the sensible answer for 4.6 + 2.75?",
+        "options": [{"text": "3.21"}, {"text": "7.35"}, {"text": "73.5"}],
+        "answer": 1,
+        "hints": [
+          "4.6 is about 5 and 2.75 is about 3. About how much is the sum?",
+          "The sum should be close to 8. Which choice is close to 8?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Add 12.08 and 9.95.",
+        "options": [{"text": "22.03"}, {"text": "21.03"}, {"text": "22.13"}],
+        "answer": 0,
+        "hints": [
+          "Hundredths: 8 and 5 make 13. Tenths: 0 and 9 and the traded tenth make 10 tenths. What do you write?",
+          "10 tenths is 1 one, so the tenths place shows 0. Then the ones: 2 and 9 and the traded one."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You lined up the decimal points and traded 10 for 1, just like with whole numbers.",
+        "offscreen": "Find two prices on a receipt or in a store flyer. Estimate the total, then add them in columns and see how close your estimate was."
+      }
+    ]
+  }
+}

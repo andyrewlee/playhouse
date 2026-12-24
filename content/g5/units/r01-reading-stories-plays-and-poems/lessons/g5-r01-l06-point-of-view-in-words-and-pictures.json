@@ -1,0 +1,190 @@
+{
+  "id": "g5-r01-l06",
+  "order": 6,
+  "title": "Point of view in words and pictures",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.5.6", "RL.5.7"],
+  "objective": "Your child reads one event told by two different narrators and describes how each narrator's point of view, what they feel, notice and care about, changes how the event is described. Then they look at a graphic novel version and an audio telling and explain how the pictures, colors and sounds add to the meaning and tone of the words.",
+  "objectiveChild": "I can explain how a narrator's point of view changes how events are told, and how pictures and sounds add to a story.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The two tellings Worst Day Ever and Spaghetti Day, printed in large type",
+    "The graphic novel page description, printed",
+    "Plain paper and colored pencils for sketching the panels",
+    "A pot and a wooden spoon",
+    "Index cards",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "narrator", "meaning": "The person or voice telling a story."},
+    {
+      "word": "point of view",
+      "meaning": "Who is telling the story, and how their feelings and what they notice shape what we hear."
+    },
+    {"word": "exaggerate", "meaning": "Make something sound bigger or worse than it really was."},
+    {"word": "panel", "meaning": "One box of pictures on a graphic novel or comic page."},
+    {"word": "tone", "meaning": "The feeling or mood a story gives, such as funny, tense or sad."},
+    {
+      "word": "multimedia",
+      "meaning": "A telling that uses more than words, such as pictures, sound, music or video."
+    }
+  ],
+  "prerequisites": ["g5-r01-l05"],
+  "checks": [
+    {
+      "id": "g5-r01-l06-c1",
+      "prompt": "Ask: 'Kenji and Amara both tell about the spill. How does each one describe the laughing? Why are they so different?'",
+      "lookFor": "Kenji says \"everyone laughed. Two hundred people.\" Amara says one boy, Leo, laughed once and stopped, and most kids looked worried. Kenji is embarrassed and can't look up, so it feels like everyone; Amara is calm and watching, so she sees what really happened.",
+      "ifNotYet": "Read the two laughing sentences side by side. Ask 'Where was Kenji looking? How did he feel? Could he really count two hundred people?'",
+      "standards": ["RL.5.6"],
+      "milestone": "Describes how each narrator's point of view shapes how an event is described."
+    },
+    {
+      "id": "g5-r01-l06-c2",
+      "prompt": "Ask: 'In Panel 4, the words say Everyone was laughing. What does the picture show, and what does it add?'",
+      "lookFor": "The picture shows most faces worried, only one boy laughing, and Amara reaching out with napkins. It adds meaning: it shows that Kenji's words are his feelings, not the whole truth, and it shows kindness his words leave out.",
+      "ifNotYet": "Sketch Panel 4 together from the description. Count the laughing faces and the worried faces. Ask 'Do the picture and the words agree?'",
+      "standards": ["RL.5.7"],
+      "milestone": "Explains how a picture adds to the meaning of a text."
+    },
+    {
+      "id": "g5-r01-l06-c3",
+      "prompt": "Perform Worst Day Ever twice: once plain, once with the sound effects from the lesson. Ask: 'What did the sounds add? How did the tone change?'",
+      "lookFor": "The sounds make it funnier and more dramatic: the slow-motion sound stretches the fall out, the pot bang makes the landing loud, and the wah-wah sound makes us laugh with Kenji and feel sorry for him at the same time.",
+      "ifNotYet": "Perform just the fall, first plain and then with one sound. Ask 'Did that feel the same? What feeling did the sound add?'",
+      "standards": ["RL.5.7"],
+      "milestone": "Explains how sound in a multimedia telling adds to tone."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-r01-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Point of view in words and pictures",
+        "instructions_parent": "Your child reads Amara's telling alone, then writes the answers with your panel sketch on the table. For problem 10, perform the audio telling again with its sound effects if your child would like to hear it. Read any task aloud.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Who narrates each telling? How do you know?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Quote how each narrator describes the backpack strap.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Mei only read Kenji's telling. She tells her mom, \"Everyone laughed at the new kid.\" Is Mei right? Use both tellings to explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why can't Kenji tell us who handed him the napkins?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What does Amara notice about how Kenji picks noodles out of his hair? What does that show about her point of view?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What do you think Leo's telling would say about the spill?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "In Panel 2, what do the motion lines and the word SKRITCH add?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "In Panel 4, how do the picture and the words disagree?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "How do the colors change from Panel 1 to Panel 4, and what does that add?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Kofi is making the audio telling for a school podcast. Which sound effect should he keep for sure? Why?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read both tellings and the graphic novel page together before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Who tells a story changes how it is told. And pictures, colors and sounds can add meaning and feeling that words leave out.",
+        "show": {"text": "Narrator + pictures + sounds = the whole story"}
+      },
+      {
+        "type": "choose",
+        "say": "Kenji says everyone laughed at him. What does Amara say happened?",
+        "options": [
+          {"text": "One boy laughed, and most kids looked worried."},
+          {"text": "Two hundred kids laughed and pointed."},
+          {"text": "Nobody noticed the spill at all."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Find the sentence in Amara's telling about who laughed.",
+          "What did Amara's table do when Leo laughed?"
+        ],
+        "praise": "Yes. Two narrators, two very different descriptions."
+      },
+      {
+        "type": "choose",
+        "say": "Why does Kenji describe the fall as so much worse than Amara does?",
+        "options": [
+          {"text": "He saw more than Amara did."},
+          {"text": "He is so embarrassed that it feels worse to him than it was."},
+          {"text": "He wants Leo to get in trouble."}
+        ],
+        "answer": 1,
+        "hints": [
+          "How does Kenji feel? Find \"I wanted the floor to swallow me.\"",
+          "Kenji says he didn't even look at who handed him napkins. Could he see everyone laughing?"
+        ],
+        "praise": "Right. A narrator's feelings shape what they tell."
+      },
+      {
+        "type": "sort",
+        "say": "Which narrator describes each thing, Kenji or Amara?",
+        "bins": [{"text": "Kenji"}, {"text": "Amara"}],
+        "items": [
+          {"text": "Someone's backpack strap reached out and grabbed my foot.", "bin": 0},
+          {"text": "The strap was sticking out into the aisle.", "bin": 1},
+          {"text": "I wanted the floor to swallow me.", "bin": 0},
+          {"text": "It was the bravest thing I'd seen all week.", "bin": 1}
+        ],
+        "hints": [
+          "Who would feel the strap grab their foot? Who saw it from a table?",
+          "Who thinks the joke about not being hungry was brave?"
+        ],
+        "praise": "Yes. Each narrator's point of view shows in their words."
+      },
+      {
+        "type": "choose",
+        "say": "In Panel 4, Kenji's words say everyone was laughing, but the picture shows most faces worried. What does the picture add?",
+        "options": [
+          {"text": "It shows the artist made a mistake."},
+          {"text": "It proves everyone really was laughing."},
+          {"text": "It shows Kenji's words are his feelings, not the whole truth."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Do the words and the picture agree in Panel 4?",
+          "Whose telling matches the picture, Kenji's or Amara's?"
+        ],
+        "praise": "Right. Pictures can tell the reader more than the narrator does."
+      },
+      {
+        "type": "choose",
+        "say": "Panels 1 and 2 are warm and bright. Panel 4 is gray. What do the colors add?",
+        "options": [
+          {"text": "They show the mood changing from ordinary to miserable."},
+          {"text": "They show that night has come."},
+          {"text": "They show the cafeteria lights went out."}
+        ],
+        "answer": 0,
+        "hints": [
+          "How does Kenji feel before the fall? How does he feel on the floor?",
+          "Does the story say anything about the lights or the time changing?"
+        ],
+        "praise": "Yes. Colors add tone, the feeling of the scene."
+      },
+      {
+        "type": "choose",
+        "say": "In the audio telling, a slow wah-wah sound plays when Kenji lands. What does that sound add?",
+        "options": [
+          {"text": "Facts about what was for lunch"},
+          {"text": "A funny tone that makes us laugh with Kenji and feel for him"},
+          {"text": "Amara's thoughts about Kenji"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Where have you heard a wah-wah sound before? What does it usually mean?",
+          "Does a sound effect give facts, or does it give a feeling?"
+        ],
+        "praise": "Right. Sound adds to the tone of a telling."
+      },
+      {
+        "type": "done",
+        "say": "You compared two narrators and saw how pictures and sounds add to a story!",
+        "offscreen": "Tell a grown-up about something funny that happened today, once as yourself and once as someone else who was there. What changed?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,327 @@
+{
+  "id": "g6-s03-l04",
+  "order": 4,
+  "title": "Gravity",
+  "strand": "science",
+  "domain": "Science",
+  "standards": [
+    "MS-PS2-4"
+  ],
+  "objective": "Your child gathers evidence from drops, a stretching rubber band and a table of planets. They use it to argue that gravity always pulls, acts between any two things with mass, and gets stronger with more mass.",
+  "objectiveChild": "I can use evidence to argue that gravity always pulls and that it depends on mass.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "Sheets of paper and a coin",
+    "Pairs of things with different masses, such as a golf ball and a ping-pong ball",
+    "A long, thin rubber band",
+    "A paper cup with a string handle",
+    "About 30 coins and a ruler",
+    "A pillow or a folded towel",
+    "A kitchen scale, if you have one",
+    "A stretchy T-shirt, a big bowl, an orange and marbles"
+  ],
+  "vocabulary": [
+    {
+      "word": "gravity",
+      "meaning": "The pull between any two things that have mass."
+    },
+    {
+      "word": "mass",
+      "meaning": "How much matter is in something. It is the same wherever you go."
+    },
+    {
+      "word": "weight",
+      "meaning": "How hard gravity pulls on something."
+    },
+    {
+      "word": "orbit",
+      "meaning": "The curved path of one thing going around another."
+    },
+    {
+      "word": "plumb line",
+      "meaning": "A weight on a string, which hangs straight down."
+    },
+    {
+      "word": "dense",
+      "meaning": "Having a lot of mass packed into a small space."
+    }
+  ],
+  "prerequisites": [
+    "g6-s03-l02"
+  ],
+  "checks": [
+    {
+      "id": "g6-s03-l04-c1",
+      "prompt": "Say: 'Convince me that gravity depends on mass. Give me two different pieces of evidence.'",
+      "lookFor": "Two of these: more coins stretch the band more; planets with more mass pull harder at the same distance; heavier things weigh more; a mountain pulls a plumb line.",
+      "ifNotYet": "Do the rubber band test again and make a table. Then cover the masses in the planet table and have your child put them in order by looking only at the pulls.",
+      "standards": [
+        "MS-PS2-4"
+      ],
+      "milestone": "Argues from evidence that gravity only pulls and depends on mass."
+    },
+    {
+      "id": "g6-s03-l04-c2",
+      "prompt": "Say: 'Somebody says that there's no gravity on the space station, because people float. What would you say? What would happen if they were right?'",
+      "lookFor": "Gravity there is almost as strong as here. The station and the people are falling around the Earth together. Without gravity they'd fly off in a straight line.",
+      "ifNotYet": "Swing a coin on a string outdoors and let go. Ask what the string is doing, and what plays that part for the Moon.",
+      "standards": [
+        "MS-PS2-4"
+      ],
+      "milestone": "Argues from evidence that gravity only pulls and depends on mass."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g6-s03-l04.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Gravity",
+        "instructions_parent": "For 4, ask your child to explain how they got the number. In 6, check the length and direction of both arrows, and ask why.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "What does gravity act between: planets only, or any two things that have mass?",
+            "answer": "lines",
+            "lines": 1
+          },
+          {
+            "type": "problem",
+            "text": "How is gravity different from the force between two magnets?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "What is the difference between mass and weight?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Three moons are studied from the same distance. What pull do you predict for moon R? Why?",
+            "answer": "lines",
+            "lines": 2,
+            "visual": {
+              "kind": "table",
+              "rows": [
+                [
+                  "Moon",
+                  "Mass (units)",
+                  "Pull on a probe"
+                ],
+                [
+                  "P",
+                  "2",
+                  "6 newtons"
+                ],
+                [
+                  "Q",
+                  "4",
+                  "12 newtons"
+                ],
+                [
+                  "R",
+                  "7",
+                  "?"
+                ]
+              ]
+            }
+          },
+          {
+            "type": "problem",
+            "text": "A bowling ball and a tennis ball are dropped from a balcony. The Earth pulls the bowling ball about 100 times harder. Why doesn't it land much sooner?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Draw the Earth and the Moon, with an arrow for the pull on each one. How should the lengths of the arrows compare?",
+            "answer": "space",
+            "space": 1.6
+          },
+          {
+            "type": "problem",
+            "text": "Ty says, \"I weigh less on the Moon because I've lost some mass on the way.\" Correct him.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "A plumb line beside a huge mountain leans toward it by a tiny amount. What would you expect beside a mountain with the same shape but made of much lighter rock? Explain how this helps scientists find out what is under the ground.",
+            "answer": "lines",
+            "lines": 4
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Gravity pulls together any two things that have mass. It never pushes.",
+        "show": [
+          {
+            "text": "mass"
+          },
+          {
+            "text": "pull"
+          },
+          {
+            "text": "mass"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two planets are the same distance from a probe. One has 3 times the mass. How does its pull compare?",
+        "options": [
+          {
+            "text": "The same"
+          },
+          {
+            "text": "A third as strong"
+          },
+          {
+            "text": "3 times as strong"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "What did the planet table show?",
+          "More mass, more pull, in step with each other."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You fly to the Moon. What changes?",
+        "options": [
+          {
+            "text": "Your weight"
+          },
+          {
+            "text": "Your mass"
+          },
+          {
+            "text": "Both"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Did you lose any matter on the way?",
+          "The Moon pulls less, so you weigh less. There's as much of you as ever."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A golf ball and a ping-pong ball are dropped together from table height. What happens?",
+        "options": [
+          {
+            "text": "The golf ball lands much sooner"
+          },
+          {
+            "text": "They land at almost the same time"
+          },
+          {
+            "text": "The ping-pong ball lands much sooner"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "The heavy one is pulled harder. What else does it have more of?",
+          "More pull but more mass to move. The two cancel out."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Gravity, a magnet or both?",
+        "bins": [
+          {
+            "text": "True of gravity"
+          },
+          {
+            "text": "True of magnets"
+          },
+          {
+            "text": "True of both"
+          }
+        ],
+        "items": [
+          {
+            "text": "can push things apart",
+            "bin": 1
+          },
+          {
+            "text": "acts on anything with mass",
+            "bin": 0
+          },
+          {
+            "text": "works without touching",
+            "bin": 2
+          },
+          {
+            "text": "only pulls",
+            "bin": 0
+          },
+          {
+            "text": "gets weaker with distance",
+            "bin": 2
+          }
+        ],
+        "hints": [
+          "Can gravity ever push?",
+          "Both reach across a gap and fade as you move away."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why does a string with a weight lean slightly toward a big mountain?",
+        "options": [
+          {
+            "text": "The wind blows it"
+          },
+          {
+            "text": "The mountain has mass, so it pulls on the weight"
+          },
+          {
+            "text": "The string is bent"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "What did Newton say about anything with mass?",
+          "A mountain has a lot of mass."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why don't astronauts on the space station feel their weight?",
+        "options": [
+          {
+            "text": "They and the station are falling around the Earth together"
+          },
+          {
+            "text": "There is no gravity there"
+          },
+          {
+            "text": "They are too far away"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "What keeps the station from flying off into space?",
+          "Gravity is still pulling. Everything there falls together."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You can argue a case about gravity!",
+        "offscreen": "Look for the moon tonight. Tell someone why it doesn't fly away."
+      }
+    ]
+  }
+}

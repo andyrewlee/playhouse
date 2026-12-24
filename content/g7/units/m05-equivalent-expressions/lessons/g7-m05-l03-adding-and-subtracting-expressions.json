@@ -1,0 +1,156 @@
+{
+  "id": "g7-m05-l03",
+  "order": 3,
+  "title": "Adding and subtracting expressions",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.EE.A.1", "MP3"],
+  "objective": "Your child adds and subtracts whole linear expressions. They learn that subtracting an expression means adding its opposite, so the minus sign changes the sign of every term inside: (5x + 2) − (3x − 4) = 5x + 2 − 3x + 4 = 2x + 6. They expand and combine in longer expressions such as 2(3x − 1) − 4(x − 2) = 2x + 6, work with decimal and fraction coefficients, and explain and fix mistakes in someone else's work.",
+  "objectiveChild": "I can add and subtract whole expressions, changing every sign when I subtract, and explain where someone else's work went wrong.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Plain paper for flip tiles",
+    "Scissors",
+    "A marker",
+    "Index cards",
+    "A die",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "sum of expressions", "meaning": "What you get when you add two expressions: (4x − 3) + (2x + 5) = 6x + 2."},
+    {"word": "difference of expressions", "meaning": "What you get when you subtract one expression from another. Subtracting an expression is the same as adding its opposite."},
+    {"word": "opposite of an expression", "meaning": "The expression with every term's sign changed. The opposite of 3x − 4 is −3x + 4, because −(3x − 4) = −3x + 4."},
+    {"word": "equivalent expressions", "meaning": "Expressions that have the same value for every number you put in for the variable, such as (5x + 2) − (3x − 4) and 2x + 6."}
+  ],
+  "prerequisites": ["g7-m05-l02"],
+  "checks": [
+    {
+      "id": "g7-m05-l03-c1",
+      "prompt": "Write (9k − 4) − (3k − 7). Say: 'Simplify this. Show the line where you take away the parentheses.'",
+      "lookFor": "9k − 4 − 3k + 7, then 6k + 3. Your child changes the sign of both terms in the second expression.",
+      "ifNotYet": "Rewrite the subtraction as adding the opposite: (9k − 4) + (−1)(3k − 7). Expand the second part with an arrow to each term, then combine. Do one subtraction a day for a week, then ask again.",
+      "standards": ["7.EE.A.1"],
+      "milestone": "All checks right on one day, with the line that removes the parentheses shown."
+    },
+    {
+      "id": "g7-m05-l03-c2",
+      "prompt": "Write 3(2m + 5) − 2(m − 4). Say: 'Write this as simply as you can. Then check with m = 1.'",
+      "lookFor": "6m + 15 − 2m + 8 = 4m + 23. The check: 3(7) − 2(−3) = 21 + 6 = 27, and 4 + 23 = 27.",
+      "ifNotYet": "Expand each part on its own line first, with its sign: 3(2m + 5) is 6m + 15, and −2(m − 4) is −2m + 8. Then combine. Do one a day for a week, then ask again.",
+      "standards": ["7.EE.A.1"],
+      "milestone": "All checks right on one day, with the line that removes the parentheses shown."
+    },
+    {
+      "id": "g7-m05-l03-c3",
+      "prompt": "Say: 'Sam simplified (7a + 2) − (3a − 6) and got 4a − 4. Is Sam right? Convince me, and fix it if not.'",
+      "lookFor": "Sam is wrong. Subtracting −6 is adding 6, so it is 7a + 2 − 3a + 6 = 4a + 8. A test value shows it too: when a = 0, (2) − (−6) = 8, not −4.",
+      "ifNotYet": "Have your child find the difference with a = 0 first, using only numbers: 2 − (−6). Then ask 'Which sign did Sam forget to change?' Critique one worked example a day for a week, then ask again.",
+      "standards": ["7.EE.A.1", "MP3"],
+      "milestone": "All checks right on one day, with the line that removes the parentheses shown."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m05-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Adding and subtracting expressions",
+        "instructions_parent": "Your child simplifies each one in the work space and writes the answer in the box. They check at least two answers with a test value, such as x = 1.",
+        "items": [
+          {"type": "problem", "text": "Ines buys 4 notebooks at x dollars each and a $3 pen. Ines's brother buys 2 notebooks and pays with a $7 gift card, so that cost is 2x − 7. Simplify (4x + 3) + (2x − 7) to find what the two of them pay together.", "answer": "box", "box_width": 2.0, "work": 0.5},
+          {"type": "problem", "text": "Aiyana charges 8y + 5 dollars to walk y dogs, and Ruth charges 3y + 2. Simplify (8y + 5) − (3y + 2) to show how much more Aiyana charges.", "answer": "box", "box_width": 2.0, "work": 0.5},
+          {"type": "problem", "text": "**(6a − 1) − (2a − 9)**", "answer": "box", "box_width": 2.0, "work": 0.5},
+          {"type": "problem", "text": "**(n + 4) − (5n − 6)**", "answer": "box", "box_width": 2.0, "work": 0.5},
+          {"type": "problem", "text": "**(−2p + 3) − (−7p + 3)**", "answer": "box", "box_width": 2.0, "work": 0.5},
+          {"type": "problem", "text": "Elif's tomato plant is 1.5w − 2 inches tall after w weeks, and the pepper plant is 0.5w + 4.5 inches. Simplify (1.5w − 2) − (0.5w + 4.5) to show how much taller the tomato plant is.", "answer": "box", "box_width": 2.0, "work": 0.5},
+          {"type": "problem", "text": "**((3/4)c + 1) − ((1/4)c − 2)**", "answer": "box", "box_width": 2.0, "work": 0.5},
+          {"type": "problem", "text": "**4(x + 2) − 3(x − 1)**", "answer": "box", "box_width": 2.0, "work": 0.5},
+          {"type": "problem", "text": "**5(2t − 1) − (4t + 3)**", "answer": "box", "box_width": 2.0, "work": 0.5},
+          {"type": "problem", "text": "Phone plan A costs 20 + 0.10m dollars for m minutes. Plan B costs 5 + 0.25m dollars. Write and simplify an expression for how much more plan B costs than plan A.", "answer": "box", "box_width": 2.0, "work": 0.7}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Subtracting an expression means adding its opposite. The minus sign changes the sign of every term inside: minus 3x, and minus negative 4 is plus 4.", "show": [{"text": "(5x + 2) − (3x − 4)"}, {"text": "5x + 2 − 3x + 4"}, {"text": "2x + 6"}]},
+      {
+        "type": "choose",
+        "say": "Which expression is equivalent to (7y + 1) − (2y + 6)?",
+        "options": [{"text": "5y + 7"}, {"text": "5y − 5"}, {"text": "9y + 7"}],
+        "answer": 1,
+        "hints": [
+          "The minus sign changes the sign of both terms in (2y + 6). What do you get?",
+          "It becomes 7y + 1 − 2y − 6. What is 1 − 6?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which expression is equivalent to (4n − 3) − (n − 8)?",
+        "options": [{"text": "3n + 5"}, {"text": "3n − 11"}, {"text": "5n − 11"}],
+        "answer": 0,
+        "hints": [
+          "Subtracting negative 8 is the same as adding what?",
+          "It becomes 4n − 3 − n + 8. Now combine the n terms and the numbers."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which expression is equivalent to 2(3x − 1) − 4(x − 2)?",
+        "options": [{"text": "2x − 10"}, {"text": "10x + 6"}, {"text": "2x + 6"}],
+        "answer": 2,
+        "hints": [
+          "Expand each part. 2(3x − 1) is 6x − 2. What is negative 4 times (x − 2)?",
+          "Negative 4 times negative 2 is positive 8. So you have 6x − 2 − 4x + 8."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which expression is equivalent to (0.5y + 3) − (1.5y − 2)?",
+        "options": [{"text": "−y + 5"}, {"text": "−y + 1"}, {"text": "2y + 1"}],
+        "answer": 0,
+        "hints": [
+          "Change the sign of both terms in (1.5y − 2). You get 0.5y + 3 − 1.5y + 2.",
+          "What is 0.5 minus 1.5? What is 3 + 2?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort these expressions: which ones are equivalent to (3x + 4) − (x − 2)?",
+        "bins": [{"text": "Equivalent to (3x + 4) − (x − 2)"}, {"text": "Not equivalent"}],
+        "items": [
+          {"text": "2x + 6", "bin": 0},
+          {"text": "3x + 4 − x + 2", "bin": 0},
+          {"text": "2(x + 3)", "bin": 0},
+          {"text": "2x + 2", "bin": 1},
+          {"text": "3x + 4 − x − 2", "bin": 1},
+          {"text": "4x + 2", "bin": 1}
+        ],
+        "hints": [
+          "Simplify (3x + 4) − (x − 2) first. Remember to change the sign of both terms in (x − 2).",
+          "It simplifies to 2x + 6. Test each one with x = 1: which ones give 8?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps for simplifying 3(2a + 1) − (a − 5) in order, from the first line to the last.",
+        "items": [
+          {"text": "3(2a + 1) − (a − 5)"},
+          {"text": "6a + 3 − a + 5"},
+          {"text": "6a − a + 3 + 5"},
+          {"text": "5a + 8"}
+        ],
+        "hints": [
+          "The first line is the problem. What do you do next to get rid of both sets of parentheses?",
+          "After expanding, move the like terms next to each other, then combine them."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You subtracted whole expressions by adding the opposite, and changed the sign of every term inside.",
+        "offscreen": "Make up a subtraction like (6x + 1) − (2x − 3) for someone at home. Simplify it in two ways, with algebra and by testing x = 2, and see if the answers agree."
+      }
+    ]
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "id": "g2-m07-l02",
+  "order": 2,
+  "title": "a.m. and p.m.",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.MD.C.7", "MP6"],
+  "objective": "Your child learns that every time on a clock happens twice a day, and uses a.m. (midnight to noon) and p.m. (noon to midnight) to say which one. They read clocks with hands and digital clocks to five minutes and write the time with a.m. or p.m., such as 7:15 a.m. for breakfast and 7:15 p.m. for a bedtime story.",
+  "objectiveChild": "I can tell and write time to five minutes with a.m. or p.m.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The paper plate clock from lesson 1",
+    "A digital clock in the house",
+    "3 sheets of paper and tape for a day line",
+    "Index cards",
+    "A sheet of paper",
+    "Crayons",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "a.m.", "meaning": "The times from midnight until noon: the night and the morning."},
+    {"word": "p.m.", "meaning": "The times from noon until midnight: the afternoon and the evening."},
+    {"word": "noon", "meaning": "12 o'clock in the middle of the day, around lunchtime."},
+    {"word": "midnight", "meaning": "12 o'clock in the middle of the night, when a new day starts."}
+  ],
+  "prerequisites": ["g2-m07-l01"],
+  "checks": [
+    {
+      "id": "g2-m07-l02-c1",
+      "prompt": "Set the paper clock to 7:25. Say: 'This is when we eat breakfast. Write the time with a.m. or p.m.'",
+      "lookFor": "7:25 a.m., with the reason that breakfast is in the morning, before noon.",
+      "ifNotYet": "Play Day Line (in this lesson's hands-on activities) with your own family's day for a week, then ask again with a new time.",
+      "standards": ["2.MD.C.7"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g2-m07-l02-c2",
+      "prompt": "Say: 'We finish lunch at 12:30. Is that a.m. or p.m.? How do you know?'",
+      "lookFor": "p.m., because it's after noon.",
+      "ifNotYet": "Mark noon in the middle of the day line and put lunch just after it. Ask about times near noon every day for a week.",
+      "standards": ["2.MD.C.7"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g2-m07-l02-c3",
+      "prompt": "Write 4:50 p.m. Say: 'Show me this time on the paper clock. Is it morning, afternoon or night?'",
+      "lookFor": "Long hand on 10, short hand almost at 5, and 'afternoon' (or late afternoon).",
+      "ifNotYet": "Go back to lesson 1's Time Match game for a few days, then add a.m. or p.m. to each card.",
+      "standards": ["2.MD.C.7"],
+      "milestone": "3 of 3 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m07-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "a.m. and p.m.",
+        "instructions_parent": "Your child writes each time with a.m. or p.m., or circles the answer. For problem 7 they draw the hands on the blank clock. Before each one, ask them to say \"before noon\" or \"after noon\" out loud.",
+        "items": [
+          {"type": "problem", "text": "Mei eats breakfast at 7:30. Write it with a.m. or p.m.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "You go to bed at 8:15. Write it with a.m. or p.m.", "answer": "box", "box_width": 1.8},
+          {"type": "choice", "text": "Is 12:20, just after lunch, a.m. or p.m.?", "choices": ["a.m.", "p.m."]},
+          {"type": "problem", "text": "The short hand is just past 9. The long hand points to 4. It's when the library opens. Write the time.", "answer": "box", "box_width": 1.8, "visual": {"kind": "clock", "hour": 9, "minute": 20, "size": 1.15}},
+          {"type": "problem", "text": "The short hand is between 5 and 6. The long hand points to 7. It's when we make dinner. Write the time.", "answer": "box", "box_width": 1.8, "visual": {"kind": "clock", "hour": 5, "minute": 35, "size": 1.15}},
+          {"type": "problem", "text": "The short hand is almost at 11. The long hand points to 10. It's in the morning. Write the time.", "answer": "box", "box_width": 1.8, "visual": {"kind": "clock", "hour": 10, "minute": 50, "size": 1.15}},
+          {"type": "choice", "text": "Show 2:25 p.m. on the clock. Is it morning, afternoon or night?", "choices": ["morning", "afternoon", "night"], "visual": {"kind": "clock", "size": 1.15}},
+          {"type": "problem", "text": "Put these in order from earliest to latest: 3:10 p.m., 9:45 a.m., 12:05 p.m., 6:30 a.m.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Rafael says his family eats dinner at 6:00 a.m. What's wrong?", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Every time happens twice a day. a.m. is from midnight until noon. p.m. is from noon until midnight.", "show": [{"text": "a.m.: midnight to noon"}, {"text": "p.m.: noon to midnight"}]},
+      {
+        "type": "sort",
+        "say": "Sort the times. Times before noon go in a.m. Times after noon go in p.m.",
+        "bins": [{"text": "a.m."}, {"text": "p.m."}],
+        "items": [
+          {"text": "Eat breakfast at 7:15", "bin": 0},
+          {"text": "Eat dinner at 6:30", "bin": 1},
+          {"text": "Get to school at 8:05", "bin": 0},
+          {"text": "Bedtime story at 7:45", "bin": 1}
+        ],
+        "hints": [
+          "Is each thing in the morning, or in the afternoon and evening?",
+          "Breakfast and school happen in the morning, before noon. Dinner and bedtime happen after noon."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mia wakes up. The short hand is just past 6 and the long hand points to 2. What time does Mia wake up?",
+        "options": [{"text": "6:10 p.m."}, {"text": "2:30 a.m."}, {"text": "6:10 a.m."}],
+        "answer": 2,
+        "hints": [
+          "Which hand tells the hour? Count the long hand by 5s for the minutes.",
+          "Waking up happens in the morning. Is the morning before noon or after noon?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sam eats lunch at noon, then plays outside. Now the clock says 1:45. How do you write the time?",
+        "options": [{"text": "1:45 a.m."}, {"text": "1:45 p.m."}],
+        "answer": 1,
+        "hints": [
+          "Did noon already happen today?",
+          "Times after noon, until midnight, use p.m. or a.m.? Look at the card again."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What might you be doing at 9:00 p.m.?",
+        "options": [{"text": "Sleeping in bed"}, {"text": "Eating lunch"}, {"text": "Watching the sun come up"}],
+        "answer": 0,
+        "hints": [
+          "Is 9:00 p.m. in the morning or at night?",
+          "9 o'clock at night is late. Which of these do you do late at night?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A clock with hands shows 3:35. Where are the hands?",
+        "options": [
+          {"text": "Long hand on 7, short hand past halfway from 3 to 4"},
+          {"text": "Long hand on 3, short hand on 7"},
+          {"text": "Long hand on 7, short hand right on 4"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Count by 5s to 35. Which number does the long hand point to?",
+          "It is still the 3 o'clock hour. Has the short hand reached 4 yet?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ava's soccer game starts at twenty-five past ten in the morning. How do you write it?",
+        "options": [{"text": "10:25 p.m."}, {"text": "10:25 a.m."}, {"text": "10:05 a.m."}],
+        "answer": 1,
+        "hints": [
+          "Twenty-five past ten means 25 minutes after 10. What goes after the colon?",
+          "In the morning means before noon. a.m. or p.m.?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put Ben's day in order, from the earliest time to the latest.",
+        "items": [{"text": "7:00 a.m."}, {"text": "11:30 a.m."}, {"text": "2:15 p.m."}, {"text": "8:40 p.m."}],
+        "hints": [
+          "All the a.m. times come before all the p.m. times in one day. Which times are a.m.?",
+          "Now put the a.m. times in order, then the p.m. times."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You used a.m. and p.m. Now you know which 7 o'clock is which.",
+        "offscreen": "Tonight, look at a clock and tell your grown-up the time with p.m. Tomorrow at breakfast, do it with a.m."
+      }
+    ]
+  }
+}

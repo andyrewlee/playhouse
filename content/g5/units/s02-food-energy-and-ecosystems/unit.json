@@ -1,0 +1,90 @@
+{
+  "id": "g5-s02",
+  "number": 61,
+  "title": "Food, energy and ecosystems",
+  "theme": "Where does food's energy come from? Argue that plants are built mostly from air and water, trace the energy in food back to the sun, use food webs to predict change, and follow matter through decomposers and back into new life.",
+  "lessons": ["g5-s02-l01", "g5-s02-l02", "g5-s02-l03", "g5-s02-l04"],
+  "guide": [{"heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true}, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g5-s02-check-01",
+      "prompt": "Say: 'My neighbor says that a pumpkin gets big by eating soil. What would you say to my neighbor, and what's your evidence?'",
+      "lookFor": "The pumpkin is built mostly from carbon dioxide in the air and from water. Evidence such as the willow's soil, which lost only 2 ounces in 5 years, or plants that grow in water alone.",
+      "ifNotYet": "Revisit g5-s02-l01. Retell the willow story with its numbers and have your child argue it to a new person each day.",
+      "standards": ["5-LS1-1"],
+      "lessons": ["g5-s02-l01"]
+    },
+    {
+      "id": "g5-s02-check-02",
+      "prompt": "Say: 'You ate scrambled eggs and then ran a race. Draw how energy got from the sun to your legs.'",
+      "lookFor": "Sun to corn or grain to hen to egg to child, with arrows the way the energy goes.",
+      "ifNotYet": "Revisit g5-s02-l02. Trace one food from dinner each night with slips of paper.",
+      "standards": ["5-PS3-1"],
+      "lessons": ["g5-s02-l02"]
+    },
+    {
+      "id": "g5-s02-check-03",
+      "prompt": "Say: 'Snakes eat mice, and mice eat wheat seeds. A farmer gets rid of all the snakes. What might happen to the wheat? Go link by link.'",
+      "lookFor": "Fewer snakes, so more mice, so more seeds eaten and less wheat.",
+      "ifNotYet": "Revisit g5-s02-l03. Pull one card from the string web each day and say what happens three links along.",
+      "standards": ["5-LS2-1"],
+      "lessons": ["g5-s02-l03"]
+    },
+    {
+      "id": "g5-s02-check-04",
+      "prompt": "Say: 'A log on the forest floor gets softer and smaller every year. What is happening to it, and where is its stuff going?'",
+      "lookFor": "Fungi and bacteria (with insects helping) are eating it. Its matter goes into the air as carbon dioxide and into the soil as minerals.",
+      "ifNotYet": "Revisit g5-s02-l04. Check a buried peel every few days and talk about who is eating it and where it's going.",
+      "standards": ["5-LS2-1"],
+      "lessons": ["g5-s02-l04"]
+    },
+    {
+      "id": "g5-s02-check-05",
+      "prompt": "Say: 'What does each one do for a tomato plant: air, water, light, soil?'",
+      "lookFor": "Air (carbon dioxide) and water are what it builds with. Light gives the energy. Soil gives a little mineral matter and holds up the plant.",
+      "ifNotYet": "Revisit g5-s02-l01. Play Open Wide and name each token's job.",
+      "standards": ["5-LS1-1"],
+      "lessons": ["g5-s02-l01"]
+    },
+    {
+      "id": "g5-s02-check-06",
+      "prompt": "Put 20 beans in a pile for the energy in some seeds. Say: 'A mouse eats these seeds. Later an owl eats the mouse. Use the beans to show me what happens to the energy.'",
+      "lookFor": "Most of the beans are used up by the mouse (moving, growing, staying warm) and leave as heat. Only a few go on to the owl.",
+      "ifNotYet": "Revisit g5-s02-l02. Do the bean model again with new animals, naming a use for each bean that leaves.",
+      "standards": ["5-PS3-1"],
+      "lessons": ["g5-s02-l02"]
+    },
+    {
+      "id": "g5-s02-check-07",
+      "prompt": "Say: 'Somebody waters a plant every day but keeps it in a dark closet. It has soil, air and water. What will happen after a few weeks, and why?'",
+      "lookFor": "It will turn pale and die, because with no light it has no energy to make its food.",
+      "ifNotYet": "Revisit g5-s02-l01 and look again at the onion in the cupboard. Ask what it has, what it lacks and what it's living on.",
+      "standards": ["5-LS1-1"],
+      "lessons": ["g5-s02-l01"]
+    },
+    {
+      "id": "g5-s02-check-08",
+      "prompt": "Hand over a dead leaf. Say: 'Tell me the story of one bit of matter in this leaf, from now until it is in a bird.'",
+      "lookFor": "Leaf to decomposers, to air or soil, to a plant, to an insect or seed, to a bird, with nothing skipped.",
+      "ifNotYet": "Revisit g5-s02-l04. Play Round Trip and have your child say each move out loud.",
+      "standards": ["5-LS2-1"],
+      "lessons": ["g5-s02-l04"]
+    },
+    {
+      "id": "g5-s02-check-m1",
+      "prompt": "Say: 'One of these goes around and around in nature, and the other passes straight through. Which is which? Follow each one from a clover plant to a rabbit to a fox and show me.'",
+      "lookFor": "Matter goes around: clover, rabbit, fox, decomposers, air and soil, clover. Energy comes from the sun, is used at each step, and leaves as heat.",
+      "ifNotYet": "Revisit g5-s02-l02 and g5-s02-l04. Draw one web with two colors, one for matter and one for energy.",
+      "standards": ["5-PS3-1", "5-LS2-1"],
+      "lessons": ["g5-s02-l02", "g5-s02-l04"]
+    },
+    {
+      "id": "g5-s02-check-m2",
+      "prompt": "Say: 'An island has bushes, goats that eat the bushes, and nothing else but the clean-up crew. People bring in twice as many goats. Tell me what happens next, and then what happens to the soil and the air. Where did all the stuff in those goats come from?'",
+      "lookFor": "More goats eat the bushes faster, so there are fewer bushes, and later the goats go hungry. Dead goats and droppings are broken down and go into the soil and air. The stuff in the goats came from bushes, and so from air and water.",
+      "ifNotYet": "Revisit g5-s02-l01 and g5-s02-l03. Build the island with three cards and beans, and run it one step at a time.",
+      "standards": ["5-LS1-1", "5-LS2-1"],
+      "lessons": ["g5-s02-l01", "g5-s02-l03", "g5-s02-l04"]
+    }
+  ]
+}

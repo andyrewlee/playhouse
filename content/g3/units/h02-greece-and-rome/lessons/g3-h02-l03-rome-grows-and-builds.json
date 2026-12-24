@@ -1,0 +1,119 @@
+{
+  "id": "g3-h02-l03",
+  "order": 3,
+  "title": "Rome grows, and builds",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.His.2.3-5"],
+  "objective": "Your child builds a gently sloping water channel, learns what aqueducts did for Roman cities, and uses real letters and objects to compare everyday life in the Roman world with life today.",
+  "objectiveChild": "I can compare life in Roman times with my life, and say how we know.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "Aluminum foil",
+    "Books of different thickness and some cardboard",
+    "A cup, a spoon, a bowl and two towels",
+    "A gallon jug (4 liters)",
+    "10 slips of paper",
+    "Paper and a pencil",
+    "A die and a timer"
+  ],
+  "vocabulary": [
+    { "word": "aqueduct", "meaning": "A long channel that carries water to a city." },
+    { "word": "empire", "meaning": "Many lands ruled by one power." },
+    { "word": "emperor", "meaning": "The ruler of an empire." },
+    { "word": "enslaved", "meaning": "Forced to work without pay or freedom, and treated as something that can be bought and sold." }
+  ],
+  "prerequisites": ["g3-h02-l02"],
+  "checks": [
+    {
+      "id": "g3-h02-l03-c1",
+      "prompt": "Say: 'Tell me about a morning in a Roman city. How would it be like yours, and how would it be different? How do we know?'",
+      "lookFor": "At least one true likeness, such as bread shops or apartments, and two true differences, such as water from a fountain or slavery. Names a kind of evidence, such as letters or ruins.",
+      "ifNotYet": "Take one part of the day at a time: washing, eating, getting news. Fill in 'They ____, we ____' for one of them each day.",
+      "standards": ["D2.His.2.3-5"],
+      "milestone": "Compares everyday life in Roman times with life today, using evidence."
+    },
+    {
+      "id": "g3-h02-l03-c2",
+      "prompt": "Say: 'How did the way Romans got water change life in a city? How is that like the way we get ours, and how is it different?'",
+      "lookFor": "Aqueducts brought water downhill to fountains and baths, so a big city could grow. We have pipes and pumps that bring it into almost every home.",
+      "ifNotYet": "Carry the jug again and rebuild the channel. Ask 'What could people do all day once they didn't have to carry this?'",
+      "standards": ["D2.His.2.3-5"],
+      "milestone": "Compares everyday life in Roman times with life today, using evidence."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-h02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Rome grows, and builds",
+        "instructions_parent": "Put the slips and the passage away first. In 5 and 7, look for differences in how people were treated and lived, not only missing gadgets.",
+        "items": [
+          { "type": "problem", "text": "What was a Roman aqueduct for?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Draw an aqueduct that crosses a valley. Label the spring, the slope and the city.", "answer": "space", "space": 1.9 },
+          { "type": "problem", "text": "Why did Roman builders make the slope so gentle?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name two things that people did in Roman times and still do today.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name two important ways that life in a Roman city was different from life today.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "How do we know what Roman soldiers and their families in Britain wore and worried about?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Leo says, \"Roman life was just like ours, only without phones.\" What would you tell him?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Pretend that people dig up your kitchen 2,000 years from now. What would they find that shows a need people have always had? What would puzzle them?", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "Roman life was like ours in some ways and very different in others. Let's see what you remember.", "show": [{ "text": "then" }, { "text": "now" }, { "text": "both" }] },
+      {
+        "type": "sort",
+        "say": "Is it only today, or did people in Roman times have it too?",
+        "bins": [{ "text": "Romans had it too" }, { "text": "Only today" }],
+        "items": [
+          { "text": "birthday parties", "bin": 0 },
+          { "text": "electric lights", "bin": 1 },
+          { "text": "apartment buildings", "bin": 0 },
+          { "text": "shops with ready food", "bin": 0 },
+          { "text": "phones", "bin": 1 }
+        ],
+        "hints": ["Which of these need electricity?", "Letters and ruins show Romans lived in tall buildings, bought hot food and wrote invitations."]
+      },
+      {
+        "type": "choose",
+        "say": "A Roman aqueduct had no pump. What made the water move?",
+        "options": [{ "text": "Donkeys pulled it" }, { "text": "The channel sloped gently downhill" }, { "text": "The wind pushed it" }],
+        "answer": 1,
+        "hints": ["What happened to the water in your foil channel?", "Which way does water always run by itself?"]
+      },
+      {
+        "type": "choose",
+        "say": "You make your channel very steep. What is the trouble?",
+        "options": [{ "text": "The water splashes out" }, { "text": "The water runs uphill" }, { "text": "The water stops" }],
+        "answer": 0,
+        "hints": ["Does steep make water faster or slower?", "What does fast water do at a bump or a bend?"]
+      },
+      {
+        "type": "choose",
+        "say": "How do we know that a soldier in Roman Britain was sent socks?",
+        "options": [{ "text": "Somebody guessed" }, { "text": "He told a reporter" }, { "text": "The letter was found in wet ground" }],
+        "answer": 2,
+        "hints": ["What did people write on at the fort?", "Thin wood usually rots. Why didn't these pieces?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which difference between Roman life and ours changed people's lives the most?",
+        "options": [{ "text": "Romans wore sandals" }, { "text": "Millions of people were enslaved" }, { "text": "Romans wrote with ink" }],
+        "answer": 1,
+        "hints": ["Which one took away people's freedom?", "Who did much of the work in a rich Roman house, and were they paid?"]
+      },
+      {
+        "type": "order",
+        "say": "Put the parts of an aqueduct in order, from where the water starts to where it ends.",
+        "items": [{ "text": "a spring in the hills" }, { "text": "a long sloping channel" }, { "text": "arches over a valley" }, { "text": "a fountain in the city" }],
+        "hints": ["Where does fresh water come from first?", "The city is at the low end. The channel starts at the spring and then has to cross a valley."]
+      },
+      { "type": "done", "say": "You can compare long ago with today, and say how we know.", "offscreen": "Choose something you did this morning. How would a child in Rome have done it?" }
+    ]
+  }
+}

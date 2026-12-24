@@ -1,0 +1,119 @@
+{
+  "id": "g1-s01-l02",
+  "order": 2,
+  "title": "Sound makes things shake",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["1-PS4-1"],
+  "objective": "Your child makes rice hop on stretched plastic wrap with nothing but sound, then changes one thing, how loud or how near, and sees the hop change. They explain that sound can make things shake, and that this is how ears work.",
+  "objectiveChild": "I can make something shake with a sound and tell how it works.",
+  "durationMin": 20,
+  "sessions": 3,
+  "materials": [
+    "A mixing bowl",
+    "Plastic wrap",
+    "A big rubber band or tape",
+    "Dry rice or sugar",
+    "A metal pan or cookie sheet",
+    "A wooden spoon",
+    "A phone or speaker that plays music",
+    "An empty cardboard box",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "vibrate", "meaning": "To shake back and forth very fast." },
+    { "word": "eardrum", "meaning": "A thin, tight skin in your ear that shakes when sound hits it." },
+    { "word": "loud", "meaning": "Strong and easy to hear. A loud sound makes a big shake." },
+    { "word": "deaf", "meaning": "Not able to hear, or able to hear only a little." }
+  ],
+  "prerequisites": ["g1-s01-l01"],
+  "checks": [
+    {
+      "id": "g1-s01-l02-c1",
+      "prompt": "Set out the bowl with rice on the wrap. Say: 'Make the rice move without touching the bowl or blowing. Tell me how it works.'",
+      "lookFor": "Makes a loud sound near the bowl and says that the sound makes the wrap shake, and the wrap throws the rice.",
+      "ifNotYet": "Trace the path in the air with a finger together: pan, air, wrap, rice. Bang once for each time through, then ask again another day.",
+      "standards": ["1-PS4-1"],
+      "milestone": "Explains that sound can make things shake, and how to make the shake bigger."
+    },
+    {
+      "id": "g1-s01-l02-c2",
+      "prompt": "Say: 'I want to find out if a loud sound moves the rice more than a soft one. What should I change? What should I keep the same?'",
+      "lookFor": "Changes only how loud the bang is. Keeps the bowl, the rice and the distance the same.",
+      "ifNotYet": "Bang loudly from near and softly from far, and ask 'Was it the loudness or the distance?' Then let your child fix the test.",
+      "standards": ["1-PS4-1"],
+      "milestone": "Explains that sound can make things shake, and how to make the shake bigger."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-s01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Sound makes things shake",
+        "instructions_parent": "Read each question aloud. Put the bowl out of sight first. Your child may write, draw or tell you. In 4, ask what the water is doing.",
+        "items": [
+          { "type": "problem", "text": "Can a sound move a thing without touching it? How do you know?", "answer": "lines", "lines": 2 },
+          { "type": "choice", "text": "Which makes the rice hop higher?", "choices": ["a soft tap on the pan", "a loud bang on the pan"] },
+          { "type": "choice", "text": "Leo bangs a pan next to the bowl, then bangs it just as hard from across the room. When will the rice hop more?", "choices": ["when he is next to the bowl", "when he is across the room"] },
+          { "type": "problem", "text": "Draw a drum, a cup of water next to it, and what the water does when the drum goes BOOM.", "answer": "space", "space": 1.5 },
+          { "type": "problem", "text": "In your ear is a thin, tight skin called the eardrum. What does sound do to it?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "A jet flies over the house, and the windows rattle. Nothing touched them. What made them shake?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Evelyn can't hear much, but she can tell when a drum plays. How?", "answer": "lines", "lines": 1 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Shaking makes sound. And sound can make things shake!", "show": [{ "picture": "drum" }, { "picture": "ear" }] },
+      {
+        "type": "choose",
+        "say": "Rice sits on tight plastic wrap. You bang a pan close by. What does the rice do?",
+        "options": [{ "text": "It hops." }, { "text": "It stays still." }, { "text": "It melts." }],
+        "answer": 0,
+        "hints": ["The sound goes through the air. What does it do to the tight wrap?", "The wrap shakes, and the rice is sitting on it."]
+      },
+      {
+        "type": "choose",
+        "say": "You want the rice to hop higher. What should you do?",
+        "options": [{ "text": "bang softly" }, { "text": "walk far away" }, { "text": "bang loudly" }],
+        "answer": 2,
+        "hints": ["Do you need a bigger shake or a smaller shake?", "Which sound is the strongest?"]
+      },
+      {
+        "type": "order",
+        "say": "A drum plays and you hear it. Put it in order.",
+        "items": [{ "text": "The drum shakes." }, { "text": "The air shakes." }, { "text": "My eardrum shakes." }],
+        "hints": ["Where does the sound start?", "What is between the drum and your ear?"]
+      },
+      {
+        "type": "choose",
+        "say": "A big truck goes by and the window rattles. What shook the window?",
+        "options": [{ "text": "the window's own voice" }, { "text": "the sound of the truck" }, { "text": "the light of the truck" }],
+        "answer": 1,
+        "hints": ["The truck did not touch it. What came through the air?", "It was loud, and you could hear it."]
+      },
+      {
+        "type": "choose",
+        "say": "You test a loud bang and a soft bang. What should stay the same?",
+        "options": [{ "text": "how far away you stand" }, { "text": "how hard you bang" }, { "text": "nothing" }],
+        "answer": 0,
+        "hints": ["You want to find out about loud and soft. That is the one thing to change.", "If you also walk away, you won't know what made the difference."]
+      },
+      {
+        "type": "sort",
+        "say": "Will it shake things a lot, or just a little?",
+        "bins": [{ "text": "A lot" }, { "text": "A little" }],
+        "items": [
+          { "text": "thunder close by", "bin": 0 },
+          { "text": "a whisper", "bin": 1 },
+          { "text": "a big drum next to you", "bin": 0 },
+          { "text": "a clock ticking", "bin": 1 }
+        ],
+        "hints": ["Is it loud or soft?", "Loud sounds make big shakes."]
+      },
+      { "type": "done", "say": "You can move things with sound!", "offscreen": "Put your hand flat on a box while music plays on it. What do you feel?" }
+    ]
+  }
+}

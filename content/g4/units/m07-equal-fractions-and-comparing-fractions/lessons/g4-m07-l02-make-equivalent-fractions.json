@@ -1,0 +1,169 @@
+{
+  "id": "g4-m07-l02",
+  "order": 2,
+  "title": "Make equivalent fractions",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NF.A.1", "MP8"],
+  "objective": "Your child makes equivalent fractions by multiplying the numerator and the denominator by the same number, and finds a missing numerator or denominator, such as 3/4 = ?/12. They recognize equivalent fractions by grouping parts, seeing that 6/8 = 3/4 because 3/4 = (2 × 3)/(2 × 4), and they rename tenths as hundredths, such as 7/10 = 70/100.",
+  "objectiveChild": "I can make a fraction equal to 3/4 by multiplying the top and the bottom by the same number.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "An empty 12-egg carton",
+    "12 pieces of dried pasta or beans",
+    "7 dimes",
+    "10 pennies",
+    "Index cards",
+    "Paper",
+    "A pencil",
+    "A die"
+  ],
+  "vocabulary": [
+    {"word": "equivalent fractions", "meaning": "Fractions that name the same amount of the same whole, such as 3/4 and 9/12."},
+    {"word": "factor", "meaning": "A number you multiply by. To make 9/12 from 3/4, the factor is 3."},
+    {"word": "hundredths", "meaning": "The parts you get when a whole is split into 100 equal parts."},
+    {"word": "group the parts", "meaning": "Put small pieces back together into bigger equal parts, the opposite of splitting."}
+  ],
+  "prerequisites": ["g4-m07-l01"],
+  "checks": [
+    {
+      "id": "g4-m07-l02-c1",
+      "prompt": "Write 3/4 = ?/12 and 2/5 = 6/? on paper. Say: 'Fill in the missing numbers. Tell me what you multiplied by.'",
+      "lookFor": "9 (multiply by 3, because 4 × 3 = 12) and 15 (multiply by 3, because 2 × 3 = 6). Your child names the same factor for the top and the bottom.",
+      "ifNotYet": "Ask first 'What times 4 makes 12?' and write it under the denominator, then 'Do the same to the top.' Do two missing-number problems a day for a week, then ask again.",
+      "standards": ["4.NF.A.1"],
+      "milestone": "All checks right on one day, each with the factor named."
+    },
+    {
+      "id": "g4-m07-l02-c2",
+      "prompt": "Say: 'Write three fractions that are equivalent to 1/2. Then write one that is equivalent to 3/10 with a denominator of 100.'",
+      "lookFor": "Any three, such as 2/4, 3/6, 5/10 or 6/12, and 30/100.",
+      "ifNotYet": "Make a list starting 1/2 = (2 × 1)/(2 × 2) = 2/4, then multiply by 3, then by 4. For hundredths, shade 3 columns on a 10 by 10 grid and count the small squares. Ask again on a new day.",
+      "standards": ["4.NF.A.1"],
+      "milestone": "All checks right on one day, each with the factor named."
+    },
+    {
+      "id": "g4-m07-l02-c3",
+      "prompt": "Write 8/12 on paper. Say: 'Is 8/12 equivalent to 2/3? Prove it with multiplication.'",
+      "lookFor": "Yes: 2/3 = (4 × 2)/(4 × 3) = 8/12. Your child may also group the twelfths in 4s on a drawing.",
+      "ifNotYet": "Draw 8/12 on a rectangle with 12 pieces. Circle the pieces in groups of 4. 'How many groups in all? How many shaded groups?' Ask again with 6/8 and 3/4.",
+      "standards": ["4.NF.A.1"],
+      "milestone": "All checks right on one day, each with the factor named."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m07-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Make equivalent fractions",
+        "instructions_parent": "Your child writes the missing number in each box, and next to it the factor they multiplied by, like × 4.",
+        "items": [
+          {"type": "equation", "expression": "1/2 = ___ / 8", "text": "Kwame's pizza has 8 slices, and half of the pizza has olives. How many slices have olives?"},
+          {"type": "equation", "expression": "2/3 = ___ / 6"},
+          {"type": "equation", "expression": "3/5 = ___ / 10"},
+          {"type": "equation", "expression": "3/4 = ___ / 12", "text": "An egg carton holds 12 eggs, and Ingrid's carton is 3/4 full. How many eggs are in it?"},
+          {"type": "equation", "expression": "4/5 = 8 / ___"},
+          {"type": "equation", "expression": "2/6 = ___ / 12"},
+          {"type": "equation", "expression": "4/10 = ___ / 100", "text": "Rafael has 4 dimes, which is 4/10 of a dollar. How many cents is that?"},
+          {"type": "equation", "expression": "6/12 = ___ / 2", "text": "Group the parts."},
+          {"type": "problem", "text": "Write three fractions equivalent to 3/4.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Mei says 2/5 = 5/8 because 2 + 3 = 5 and 5 + 3 = 8. Is Mei right? Fix it.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To make an equivalent fraction, multiply the numerator and the denominator by the same number. 3/4 = (3 × 2)/(4 × 2) = 6/8.", "show": [{"text": "3/4"}, {"text": "="}, {"text": "6/8"}]},
+      {
+        "type": "choose",
+        "say": "Fill in the missing number: 3/4 = ?/12",
+        "options": [{"text": "6"}, {"text": "9"}, {"text": "11"}],
+        "answer": 1,
+        "hints": [
+          "What do you multiply 4 by to get 12?",
+          "The bottom was multiplied by 3. Multiply the top by 3 too."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "To make an equivalent fraction, the numerator of a fraction was multiplied by 3. Its denominator is 5. Multiply the denominator by 3 too. What is 5 times 3?",
+        "a": 5,
+        "b": 3,
+        "op": "×",
+        "options": [8, 15, 30],
+        "answer": 15,
+        "hints": [
+          "Is this adding 3, or multiplying by 3?",
+          "Count by 5s three times."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which fraction is equivalent to 7/10?",
+        "options": [{"text": "70/100"}, {"text": "7/100"}, {"text": "17/100"}],
+        "answer": 0,
+        "hints": [
+          "How many hundredths fit in one tenth?",
+          "Each tenth splits into 10 hundredths. Multiply the top and the bottom by 10."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Group the parts. 6/8 is equivalent to which fraction?",
+        "options": [{"text": "2/3"}, {"text": "1/2"}, {"text": "3/4"}],
+        "answer": 2,
+        "hints": [
+          "Can you divide both 6 and 8 by the same number?",
+          "Both are in the 2 times table. Put the eighths together in pairs. How many pairs in all, and how many are shaded?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which fractions are equivalent to 2/3? Sort them.",
+        "bins": [{"text": "Equivalent to 2/3"}, {"text": "Not equivalent"}],
+        "items": [
+          {"text": "4/6", "bin": 0},
+          {"text": "2/6", "bin": 1},
+          {"text": "8/12", "bin": 0},
+          {"text": "3/4", "bin": 1},
+          {"text": "10/12", "bin": 1}
+        ],
+        "hints": [
+          "For each one, ask: is there one number that multiplies 2 to the top and 3 to the bottom?",
+          "2/3 times 2 is 4/6 and 2/3 times 4 is 8/12. Do any others work?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "1/2 = 2/4 = 3/6 = 4/8 and on. The denominators count by 2s. Which denominators are missing?",
+        "from": 2,
+        "to": 12,
+        "step": 2,
+        "missing": [6, 10],
+        "options": [6, 9, 10],
+        "hints": [
+          "Count by 2s from 2. What comes after 4?",
+          "Counting by 2s, every number is even. Which option is odd?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Fill in the missing number: 5/6 = 10/?",
+        "options": [{"text": "11"}, {"text": "12"}, {"text": "30"}],
+        "answer": 1,
+        "hints": [
+          "What was 5 multiplied by to make 10?",
+          "The top was multiplied by 2. Multiply 6 by 2 too."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You made equivalent fractions by multiplying the top and the bottom by the same number.",
+        "offscreen": "Pick a fraction, such as 1/4, and write a chain of four fractions equal to it."
+      }
+    ]
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "id": "g1-m01-l04",
+  "order": 4,
+  "title": "Subtract by thinking addition",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["1.OA.B.4", "1.OA.C.6"],
+  "objective": "Your child solves a subtraction like 13 - 8 by asking 'what goes with 8 to make 13?' and finding the missing part, 5. They connect addition and subtraction facts in fact families (8 + 5 = 13, 5 + 8 = 13, 13 - 8 = 5, 13 - 5 = 8) and become fluent with subtraction within 10.",
+  "objectiveChild": "I can use an addition fact to solve a take-away problem.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A bond mat drawn on paper",
+    "About 40 dried beans",
+    "A plate",
+    "8 crackers",
+    "Paper",
+    "A pencil",
+    "5 index cards",
+    "10 empty plastic bottles or paper cups",
+    "A soft ball"
+  ],
+  "vocabulary": [
+    {"word": "missing part", "meaning": "The number you need to find to finish a fact, like the ? in 8 + ? = 13."},
+    {"word": "fact family", "meaning": "Addition and take-away facts made from the same three numbers."},
+    {"word": "think addition", "meaning": "Solve a take-away by asking what you add to the smaller number to get the bigger one."}
+  ],
+  "prerequisites": ["g1-m01-l03", "k3-m07-l05"],
+  "checks": [
+    {
+      "id": "g1-m01-l04-c1",
+      "prompt": "Say: 'What is 10 - 8? What addition fact helps you?'",
+      "lookFor": "2, because 8 + 2 = 10.",
+      "ifNotYet": "Play Bottle Pin Take-Away (in this lesson's hands-on activities) with totals of 10 for a few days.",
+      "standards": ["1.OA.B.4"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g1-m01-l04-c2",
+      "prompt": "Say: 'What is 14 - 6? Tell me how you know.'",
+      "lookFor": "8, with a think-addition reason such as '6 + 4 is 10 and 4 more is 14, so 8'.",
+      "ifNotYet": "Use the ten frames: build 6, add counters to make 14, and count the counters you added.",
+      "standards": ["1.OA.B.4", "1.OA.C.6"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g1-m01-l04-c3",
+      "prompt": "Say these quickly, one at a time: '9 - 4, 7 - 3, 10 - 6, 8 - 5.'",
+      "lookFor": "5, 4, 4, 3, each said within a few seconds.",
+      "ifNotYet": "Practice the fact families for 7, 8, 9 and 10 with the bean bond mat for a week, a few minutes a day.",
+      "standards": ["1.OA.C.6"],
+      "milestone": "3 of 3 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-m01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Subtract by thinking addition",
+        "instructions_parent": "For each take-away, your child says the helping addition fact aloud first (for 10 - 9, \"9 and 1 make 10\"), then writes the answer. Problems 1 to 5 should become quick. For 10 they write all four facts.",
+        "items": [
+          {"type": "equation", "text": "Ravi needs 10 forks for the table. 9 are out. How many more forks does Ravi need?", "expression": "10 - 9 = ___"},
+          {"type": "equation", "expression": "10 - 7 = ___"},
+          {"type": "equation", "expression": "9 - 4 = ___"},
+          {"type": "equation", "text": "Elena had 8 balloons. 5 floated away. How many are left?", "expression": "8 - 5 = ___"},
+          {"type": "equation", "expression": "7 - 3 = ___"},
+          {"type": "equation", "expression": "11 - 9 = ___"},
+          {"type": "equation", "text": "A pack has 13 markers. 8 still work. How many are dried out?", "expression": "13 - 8 = ___"},
+          {"type": "equation", "text": "The drive to the park takes 15 minutes. You've driven 7. How many minutes are left?", "expression": "15 - 7 = ___"},
+          {"type": "equation", "text": "Wei says 16 - 9 = 8. Check with addition. What is the right answer?", "expression": "16 - 9 = ___"},
+          {"type": "equation", "text": "Write the fact family for 7, 5, 12.", "expressions": ["___ + ___ = ___", "___ + ___ = ___", "___ - ___ = ___", "___ - ___ = ___"]}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To take away, think addition. What goes with 8 to make 10?", "show": {"text": "8 + ? = 10"}},
+      {
+        "type": "equation",
+        "say": "10 minus 8? Think: 8 plus what makes 10?",
+        "a": 10,
+        "b": 8,
+        "op": "-",
+        "options": [1, 2, 3],
+        "answer": 2,
+        "hints": [
+          "Say 8, then count up to 10. How many numbers do you say after 8?",
+          "Put up a finger for each number you say after 8. How many fingers?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "8 plus what makes 13?",
+        "a": 8,
+        "b": 5,
+        "op": "+",
+        "unknown": "b",
+        "options": [4, 5, 6],
+        "answer": 5,
+        "hints": [
+          "8 and 2 make 10. How many more to get from 10 to 13?",
+          "So you added 2 and then 3. What is 2 and 3?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "13 minus 8? Think: 8 plus what makes 13?",
+        "a": 13,
+        "b": 8,
+        "op": "-",
+        "options": [4, 5, 6],
+        "answer": 5,
+        "hints": [
+          "Look back at the last screen. What did you add to 8 to get 13?",
+          "Say 8, then put up a finger for each number up to 13. How many fingers?"
+        ],
+        "praise": "You used an addition fact to take away."
+      },
+      {
+        "type": "equation",
+        "say": "12 minus 9? Think addition.",
+        "a": 12,
+        "b": 9,
+        "op": "-",
+        "options": [2, 3, 4],
+        "answer": 3,
+        "hints": [
+          "9 plus what makes 12?",
+          "9 and 1 make 10, and 2 more make 12. What is 1 and 2?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "15 minus 7?",
+        "a": 15,
+        "b": 7,
+        "op": "-",
+        "options": [7, 8, 9],
+        "answer": 8,
+        "hints": [
+          "7 plus what makes 15?",
+          "7 and 3 make 10. Then 5 more to get to 15. What is 3 and 5?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "9 minus 4?",
+        "a": 9,
+        "b": 4,
+        "op": "-",
+        "options": [4, 5, 6],
+        "answer": 5,
+        "hints": [
+          "4 plus what makes 9?",
+          "Say 4, then count up to 9. How many numbers did you say after 4?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "7 minus 3?",
+        "a": 7,
+        "b": 3,
+        "op": "-",
+        "options": [3, 4, 5],
+        "answer": 4,
+        "hints": [
+          "3 plus what makes 7?",
+          "Say 3, then put up a finger for each number up to 7. How many fingers?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which addition fact helps you solve 14 - 6?",
+        "options": [{"text": "6 + 8 = 14"}, {"text": "6 + 6 = 12"}, {"text": "14 + 6 = 20"}],
+        "answer": 0,
+        "hints": [
+          "The helping fact starts with the number you take away. Which facts start with 6?",
+          "The helping fact ends with the number you start from. Which of those ends with 14?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "10 minus 6?",
+        "a": 10,
+        "b": 6,
+        "op": "-",
+        "options": [3, 4, 5],
+        "answer": 4,
+        "hints": [
+          "6 plus what makes 10?",
+          "Show 6 fingers. How many fingers are still down?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You solved take-away problems by thinking addition.",
+        "offscreen": "Play Hide and Find: hide some of 12 counters under a cup, show the rest, and find how many are hiding."
+      }
+    ]
+  }
+}

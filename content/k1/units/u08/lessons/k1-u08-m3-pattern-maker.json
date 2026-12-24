@@ -1,0 +1,150 @@
+{
+  "id": "k1-u08-m3",
+  "order": 3,
+  "title": "Pattern Maker",
+  "strand": "math",
+  "domain": "patterns",
+  "week": 31,
+  "standards": ["MP7", "PK.CS"],
+  "skills": ["pat-create", "cs-debug-steps"],
+  "foundations": ["P-MATH 7"],
+  "objective": "Makes up their own AB pattern with your help and chants it.",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "Counters in 2 colors (to print)",
+    "pattern strips (to print)",
+    "crayons",
+    "scissors",
+    "glue",
+    "a red card and a green card",
+    "4 feeling faces"
+  ],
+  "manipulatives": ["counters", "pattern-strips"],
+  "vocabulary": ["pattern", "again", "next", "keep going"],
+  "review": ["k1-u01-m2", "k1-u04-m1", "k1-u04-m3", "k1-u05-m3"],
+  "prerequisites": ["k1-u04-m3", "k1-u05-m3"],
+  "checks": [
+    {
+      "id": "k1-u08-m3-check",
+      "prompt": "On a review day, put out two colors of counters. Say: \"Make me a pattern. Let's chant it.\"",
+      "lookFor": "your child makes an AB pattern at least 6 pieces long on their own and chants it with you.",
+      "ifNotYet": "Not yet looks like: your child places colors at random, or needs you to start it. Not yet, play copy and finish games from the Scaffold; got it, check again a week later.",
+      "standards": ["MP7", "PK.CS"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u08-m3.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Pattern Snake",
+        "skill_ids": ["pat-create"],
+        "instruction_for_parent": "Your child picks two crayons and colors the snake's 8 big parts in their own AB pattern. Chant it together when they are done.",
+        "layout": "sequence",
+        "items": [{"picture": "snake", "segments": 8, "task": "color your own AB pattern"}]
+      },
+      {
+        "title": "My Own Pattern",
+        "skill_ids": ["pat-create"],
+        "instruction_for_parent": "Cut out the 4 suns and 4 moons. Your child glues them in the 8 boxes as their own AB pattern, then chants it.",
+        "layout": "cut-out",
+        "items": [
+          {
+            "pictures": ["sun", "moon"],
+            "pieces_each": 4,
+            "boxes": 8,
+            "task": "glue your own pattern"
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. They keep patterns going and make their own. Chant with them.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Clap, stomp, clap, stomp. Do it too!",
+        "praise": "You clapped and stomped with the pattern.",
+        "parentCard": "Clap and stomp along with your child.",
+        "show": {"picture": "body-pattern-clap-stomp"}
+      },
+      {
+        "type": "choose",
+        "say": "Keep it going! Drag the next one.",
+        "hints": [
+          "Let's chant it again. Apple, banana, apple...",
+          "Look at the last one. It's an apple. Then?",
+          "Apple, then banana. Drag the banana."
+        ],
+        "praise": "You kept the pattern going with banana.",
+        "parentCard": "Chant it together from the start.",
+        "options": [{"picture": "banana"}, {"picture": "apple"}],
+        "answer": 0
+      },
+      {
+        "type": "show",
+        "say": "Chant it with me: apple, banana!",
+        "hints": [
+          "Let's point and say each one.",
+          "Apple, banana. Now you say the next.",
+          "Apple, banana, apple, banana. Your turn."
+        ],
+        "praise": "You chanted the whole pattern.",
+        "parentCard": "Thumbs-up when your child chants it with you.",
+        "show": {"picture": "pattern-apple-banana-6"}
+      },
+      {
+        "type": "say-aloud",
+        "say": "Make your own pattern with your grown-up!",
+        "hints": [
+          "Pick two things. Ready?",
+          "One, then the other. Again!",
+          "Watch your grown-up start. Now you."
+        ],
+        "praise": "You made your own pattern.",
+        "parentCard": "Your child builds an AB pattern with counters. Thumbs-up when they do."
+      },
+      {
+        "type": "pattern",
+        "say": "Apple, banana, apple, banana. What comes next?",
+        "hints": [
+          "Chant it with me: apple, banana...",
+          "What came after banana last time?",
+          "Apple! Now you put the apple in."
+        ],
+        "praise": "Apple! You kept it going.",
+        "parentCard": "Chant it together from the start.",
+        "sequence": ["apple", "banana", "apple", "banana", "?"],
+        "options": ["apple", "banana"],
+        "answer": 0
+      },
+      {
+        "type": "debug",
+        "say": "Teddy made a pattern. One piece is silly. Which one?",
+        "hints": [
+          "Chant it with me: apple, banana, apple, banana...",
+          "What should come after banana?",
+          "This banana should be an apple. Tap it to fix it."
+        ],
+        "praise": "You fixed Teddy's pattern, like fixing a computer's mistake.",
+        "parentCard": "Ask: How did you know that one was silly?",
+        "steps": [
+          {"picture": "apple", "name": "apple"},
+          {"picture": "banana", "name": "banana"},
+          {"picture": "apple", "name": "apple"},
+          {"picture": "banana", "name": "banana"},
+          {"picture": "banana", "name": "banana"}
+        ],
+        "wrong": 4,
+        "fix": {"picture": "apple", "name": "apple"}
+      },
+      {
+        "type": "done",
+        "say": "All done! Next time you make patterns with counters.",
+        "offscreen": "Make your own pattern with counters"
+      }
+    ]
+  }
+}

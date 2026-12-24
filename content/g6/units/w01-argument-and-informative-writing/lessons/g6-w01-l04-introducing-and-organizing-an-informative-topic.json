@@ -1,0 +1,171 @@
+{
+  "id": "g6-w01-l04",
+  "order": 4,
+  "title": "Introducing and organizing an informative topic",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.6.2.a"],
+  "objective": "Your child introduces an informative topic with a hook, the topic and a preview of what the reader will learn, and organizes the information in sections that each use a structure that fits: definition, classification, comparison and contrast, or cause and effect. Your child adds headings, and adds a graphic such as a table or diagram, or a multimedia idea such as a video, only when it helps the reader understand.",
+  "objectiveChild": "I can introduce a topic and organize my information with definition, classification, comparison and cause and effect, using headings and graphics that help my reader.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The model piece Volcanoes: How Earth Builds Mountains of Fire in this lesson, printed in large type",
+    "A kitchen drawer of utensils or odds and ends",
+    "A tray or towel",
+    "Index cards",
+    "A marker",
+    "Highlighters in four colors",
+    "Lined paper",
+    "A pencil",
+    "A ruler",
+    "A nonfiction book, encyclopedia article or credible web page about your child's chosen topic"
+  ],
+  "vocabulary": [
+    {"word": "informative writing", "meaning": "Writing that teaches or explains a topic with facts, without arguing for a side."},
+    {"word": "definition", "meaning": "A structure that explains what something is or what a word means."},
+    {"word": "classification", "meaning": "A structure that sorts things into kinds or groups and explains each group."},
+    {"word": "comparison and contrast", "meaning": "A structure that shows how two or more things are alike and how they are different."},
+    {"word": "cause and effect", "meaning": "A structure that explains why something happens and what happens because of it."},
+    {"word": "heading", "meaning": "A short title above a section that tells the reader what the section is about."},
+    {"word": "graphic", "meaning": "A table, chart, diagram, map or labeled picture that shows information."},
+    {"word": "multimedia", "meaning": "Sound, video or other media, such as a short clip of lava flowing, that adds to the writing."}
+  ],
+  "prerequisites": ["g6-w01-l01"],
+  "checks": [
+    {
+      "id": "g6-w01-l04-c1",
+      "prompt": "Say: 'An informative piece about sharks has these four sections. Which structure fits each one, and what signal words might you see in it?' Then read: 'What Is a Shark?' 'Kinds of Sharks.' 'Sharks and Dolphins.' 'Why Some Sharks Are Disappearing.'",
+      "lookFor": "What Is a Shark?: definition (is, means, is called). Kinds of Sharks: classification (kinds, types, groups). Sharks and Dolphins: comparison and contrast (both, like, unlike, in contrast). Why Some Sharks Are Disappearing: cause and effect (because, as a result, so, causes).",
+      "ifNotYet": "Write the four structures on cards, each with the question it answers: What is it? What kinds are there? How are they alike and different? Why does it happen, and what happens next? Match each heading to a question first, then to its structure.",
+      "standards": ["W.6.2.a"],
+      "milestone": "Matches each section of an informative piece to a structure that fits it."
+    },
+    {
+      "id": "g6-w01-l04-c2",
+      "prompt": "Write these facts on cards: 'A hurricane is a huge, spinning storm that forms over warm ocean water.' 'Hurricanes are sorted into five categories by their wind speed.' 'A Category 5 hurricane has winds of at least 157 miles per hour.' 'Like thunderstorms, hurricanes get their energy from warm, moist air, but hurricanes are far larger and last much longer.' 'Strong winds push ocean water onto land, which causes flooding called storm surge.' Say: 'Write a focus sentence for a piece about hurricanes, sort the cards into sections with headings, name each section's structure, and tell me one graphic or multimedia idea that would help and why.'",
+      "lookFor": "A focus sentence with no opinion; sections such as What Is a Hurricane? (definition), Measuring Hurricanes (classification, with the categories and the Category 5 card), Hurricanes and Thunderstorms (comparison and contrast) and Storm Surge (cause and effect); and a graphic or media idea with a reason, such as a table of the five categories or a diagram of storm surge.",
+      "ifNotYet": "Lay out the four structure cards from c1. For each fact card ask 'Which question does this fact answer?' and place it under that structure, then name the heading together.",
+      "standards": ["W.6.2.a"],
+      "milestone": "Organizes facts into sections with headings and fitting structures, and chooses a graphic that helps."
+    },
+    {
+      "id": "g6-w01-l04-c3",
+      "prompt": "Say: 'Plan your own informative piece: write the introduction with a hook, the topic and a preview, then list three or four section headings with the structure each will use, and sketch one graphic.'",
+      "lookFor": "An introduction with a hook, the topic and a preview and no opinion; headings that match the preview, each with a fitting structure; and a graphic that would teach something, labeled and placed in the section it helps.",
+      "ifNotYet": "Your child answers four questions about the topic aloud (What is it? What kinds? How does it compare? What causes what?), and you write each answer on a card. Your child picks three cards as sections, then writes the introduction from the cards.",
+      "standards": ["W.6.2.a"],
+      "milestone": "Plans and introduces an informative piece with sections, headings, structures and a helpful graphic, without help."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-w01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Introducing and organizing an informative topic",
+        "instructions_parent": "Read each item aloud with your child; they circle or write the answers. Item 9 is done on their own informative piece, so have their plan and draft at hand.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Which structure would a section called \"What Is Erosion?\" use?", "answer": "box", "box_width": 2.4},
+          {"type": "problem", "text": "Which structure would a section called \"Types of Clouds\" use?", "answer": "box", "box_width": 2.4},
+          {"type": "problem", "text": "Which structure fits a section called \"Alligators and Crocodiles\"? Name two signal words you might find in it.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Which structure fits a section called \"Why the Dinosaurs Disappeared\"? Name two signal words.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Ingrid's preview says the piece will cover \"what a comet is, the parts of a comet and why comets have tails.\" Write three headings in that order.", "answer": "lines", "lines": 3},
+          {"type": "choice", "text": "Which belongs in an informative introduction?", "choices": ["(a) \"Comets are the most beautiful objects in the sky.\"", "(b) \"This article explains what comets are made of and why their tails always point away from the sun.\""]},
+          {"type": "problem", "text": "Dev's piece about the water cycle has a section on how water evaporates, condenses and falls as rain. Which graphic would help most: (a) a photo of an umbrella, (b) a labeled diagram with arrows showing water moving from the ocean to clouds to rain and back, or (c) a list of rainy cities? Why?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Aiyana is writing about whales. Name one multimedia idea that would help a reader, and say how it helps.", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "Finish the plan and introduction for your own piece, and add one graphic sketched and labeled in the section it helps."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Volcanoes: How Earth Builds Mountains of Fire together before this game. Your child names section structures, sorts signal words, chooses a helpful graphic, orders Lucia's introduction and tells an informative introduction from an argument.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Informative writers organize sections with definition, classification, comparison and contrast, and cause and effect.",
+        "show": {"text": "Definition   |   Classification   |   Compare and contrast   |   Cause and effect"}
+      },
+      {
+        "type": "choose",
+        "say": "The section Three Kinds of Volcanoes sorts volcanoes into groups and explains each group. Which structure is that?",
+        "options": [{"text": "Classification"}, {"text": "Cause and effect"}, {"text": "Definition"}],
+        "answer": 0,
+        "hints": [
+          "Does the section explain what one thing is, why something happens, or which groups things belong to?",
+          "Sorting things into kinds has a name that sounds like class, as in a group."
+        ],
+        "praise": "Yes. Classification sorts things into kinds: shield, cinder cone and composite."
+      },
+      {
+        "type": "sort",
+        "say": "Do these signal words usually show comparison and contrast, or cause and effect?",
+        "bins": [{"text": "Compare and contrast"}, {"text": "Cause and effect"}],
+        "items": [
+          {"text": "in contrast", "bin": 0},
+          {"text": "unlike", "bin": 0},
+          {"text": "as a result", "bin": 1},
+          {"text": "because", "bin": 1}
+        ],
+        "hints": [
+          "Which words show how things are different, and which show why something happens?",
+          "Lucia wrote: In contrast, thick, sticky magma traps gas. Then: As a result, the temperature dropped."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which question would a cause-and-effect section answer?",
+        "options": [{"text": "What is magma?"}, {"text": "What happens when a big volcano erupts?"}, {"text": "What kinds of volcanoes are there?"}],
+        "answer": 1,
+        "hints": [
+          "Cause and effect explains why something happens and what happens because of it.",
+          "Which question asks about results?"
+        ],
+        "praise": "Right. Effects are what happen because of the eruption."
+      },
+      {
+        "type": "choose",
+        "say": "Which graphic would help a reader most in the section Three Kinds of Volcanoes?",
+        "options": [{"text": "A table comparing the shape, lava and an example of each kind"}, {"text": "A cartoon volcano with a smiling face"}, {"text": "A photo of the writer's backpack"}],
+        "answer": 0,
+        "hints": [
+          "A graphic should teach something the section is about. Which one shows information about the three kinds?",
+          "Which one lets a reader compare the kinds at a glance?"
+        ],
+        "praise": "Yes. A table lines up the three kinds so the reader can compare them quickly."
+      },
+      {
+        "type": "order",
+        "say": "Put the parts of Lucia's introduction in the order she wrote them.",
+        "items": [
+          {"text": "Hook: deep beneath our feet, it is hot enough to melt rock"},
+          {"text": "Topic: when melted rock reaches the surface, a volcano is born"},
+          {"text": "Why it matters: volcanoes build islands and change the weather"},
+          {"text": "Preview: what a volcano is, three kinds, two kinds of eruptions, their effects"}
+        ],
+        "hints": [
+          "What catches the reader's attention before anything else?",
+          "The preview tells what the sections will cover, so it leads straight into them."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence belongs in an informative introduction, not an argument?",
+        "options": [{"text": "Every town near a volcano should be moved right away."}, {"text": "This report explains how volcanoes form and why some explode."}, {"text": "Volcanoes are the coolest thing in science."}],
+        "answer": 1,
+        "hints": [
+          "An informative piece teaches. It doesn't argue or give the writer's feelings.",
+          "Which sentence has no should and no opinion?"
+        ],
+        "praise": "Right. It tells the reader what they will learn, with no opinion."
+      },
+      {
+        "type": "done",
+        "say": "You matched sections to structures, picked a helpful graphic and built an informative introduction!",
+        "offscreen": "Pick something you know well. Tell a grown-up one fact about it for each structure: what it is, its kinds, how it compares to something else, and one cause and effect."
+      }
+    ]
+  }
+}

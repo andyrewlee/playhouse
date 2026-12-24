@@ -1,0 +1,165 @@
+{
+  "id": "g2-w01-l01",
+  "order": 1,
+  "title": "Opinion pieces: reasons and linking words",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.2.1"],
+  "objective": "Your child writes an opinion piece of a paragraph or two that introduces the topic or the book, states an opinion, gives two or more reasons and ends with a concluding statement. The reasons are joined with linking words such as because, and and also.",
+  "objectiveChild": "I can tell what I think, give more than one reason, join my reasons with because, and and also, and end with a conclusion.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "Two snacks your family might buy for lunches, such as apples and crackers",
+    "The model piece Why Every Family Should Have a Game Night in this lesson, copied or printed in large type",
+    "5 index cards",
+    "A marker",
+    "A sheet of paper with the linking words because, and and also written large",
+    "A highlighter or colored pencil",
+    "Lined paper",
+    "A pencil",
+    "A book your child has read"
+  ],
+  "vocabulary": [
+    {"word": "opinion", "meaning": "What you think or feel about something. Someone else might think something different."},
+    {"word": "reason", "meaning": "Why you think what you think. A strong reason tells the reader something real."},
+    {"word": "introduction", "meaning": "The first part of a piece. It tells the reader the topic or the book and gets them interested."},
+    {"word": "linking words", "meaning": "Words such as because, and and also that join a reason to an opinion or one reason to the next."},
+    {"word": "conclusion", "meaning": "The last sentence or two. It sums up your opinion so the reader knows you are done."}
+  ],
+  "prerequisites": ["g1-w01-l05"],
+  "checks": [
+    {
+      "id": "g2-w01-l01-c1",
+      "prompt": "Say: 'Should kids help cook dinner? Write an opinion piece. Introduce the topic, tell what you think, give at least two reasons and end with a conclusion.'",
+      "lookFor": "An introduction that names the topic, a clear opinion, two or more reasons that fit, at least two linking words (because, and, also) joining them, and a concluding statement that sums up the opinion.",
+      "ifNotYet": "Lay out the five cards (Introduction, Opinion, Reason, Reason, Conclusion) and let your child say each part aloud before writing it. Try again the next day with a new topic.",
+      "standards": ["W.2.1"],
+      "milestone": "Writes all five parts without help, with two fitting reasons and at least two linking words."
+    },
+    {
+      "id": "g2-w01-l01-c2",
+      "prompt": "Hand your child a book they have read. Say: 'Write an opinion piece about this book. Name the book in your introduction, give two reasons from the book and end with a conclusion.'",
+      "lookFor": "The introduction names the book, the opinion is clear, both reasons tell about something in the book (a character, a part, the pictures, the ending), linking words join them, and there is a conclusion.",
+      "ifNotYet": "Talk about the book first: 'What part did you like? What else?' Write each answer on a sticky note and let your child use the two notes as the two reasons.",
+      "standards": ["W.2.1"],
+      "milestone": "Names the book and gives two reasons from the book, joined with linking words, with a conclusion."
+    },
+    {
+      "id": "g2-w01-l01-c3",
+      "prompt": "Say: 'I think dogs are great pets. They are friendly. They keep you active.' Ask: 'Join these into one or two sentences with linking words.'",
+      "lookFor": "Linking words used to join the reasons to the opinion, such as 'I think dogs are great pets because they are friendly. They also keep you active.'",
+      "ifNotYet": "Write because, and and also on sticky notes. Say the sentences again and let your child place a note where the words could join.",
+      "standards": ["W.2.1"],
+      "milestone": "Joins the reasons with at least two different linking words."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-w01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Opinion pieces: reasons and linking words",
+        "instructions_parent": "Read each item aloud and have a book your child has read handy for items 7 and 8. Your child circles an answer, fills in a linking word, says item 7 out loud, then writes the opinion piece on the lines.",
+        "items": [
+          {"type": "choice", "text": "Hana's spider poster says: \"Spiders have eight legs.\" Fact or opinion?", "choices": ["Fact", "Opinion"]},
+          {"type": "choice", "text": "Hana's poster also says: \"Spiders are the coolest animals.\" Fact or opinion?", "choices": ["Fact", "Opinion"]},
+          {"type": "problem", "text": "Fill in a linking word for Diego's note: \"I want a library card ________ I can borrow comic books for free.\"", "answer": "none"},
+          {"type": "problem", "text": "Fill in a linking word: \"Apples are crunchy. They are ________ easy to pack for lunch.\"", "answer": "none"},
+          {"type": "choice", "text": "Aiko is writing that the town library is a great place. Which reason does not fit?", "choices": ["You can borrow books for free.", "There is a quiet corner to read.", "My shoes are too small."]},
+          {"type": "choice", "text": "Which is the stronger introduction for Rafael's piece about Friday dinner?", "choices": ["\"This is about pizza.\"", "\"Have you ever smelled a pizza come out of the oven? I think Friday should be pizza night.\""]},
+          {"type": "oral", "text": "Hold up the book. Say its title, your opinion of it, and two reasons from the book."},
+          {"type": "problem", "text": "Write an opinion piece about the book: an introduction that names it, your opinion, two reasons joined with linking words, and a conclusion.", "answer": "lines", "lines": 7}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read Why Every Family Should Have a Game Night together before this game. Your child finds the parts of an opinion piece and picks linking words.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "An opinion piece has an introduction, an opinion, reasons joined with linking words, and a conclusion.",
+        "show": {"text": "because   and   also"}
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence would make the best introduction for a piece about recess?",
+        "options": [{"text": "Recess is fun."}, {"text": "What is the best part of a school day? I think it is recess."}, {"text": "I had a sandwich for lunch."}],
+        "answer": 1,
+        "hints": [
+          "An introduction tells the reader the topic and gets them interested. Which one does both?",
+          "Look for the sentence that asks the reader a question and then gives the opinion."
+        ],
+        "praise": "Yes! The question pulls the reader in, and the opinion tells them what the piece is about."
+      },
+      {
+        "type": "choose",
+        "say": "I think summer is the best season ___ we can swim every day. Which linking word fits?",
+        "options": [{"text": "because"}, {"text": "but"}, {"text": "also"}],
+        "answer": 0,
+        "hints": [
+          "The words after the blank tell why summer is the best. Which linking word means why?",
+          "Read it with because. Does it tell a reason?"
+        ],
+        "praise": "Right. Because tells the reader a reason is coming."
+      },
+      {
+        "type": "sort",
+        "say": "Sort them. Which reasons fit the opinion that bikes are a great way to get around, and which do not fit?",
+        "bins": [{"text": "Fits the opinion"}, {"text": "Does not fit"}],
+        "items": [
+          {"text": "Riding a bike makes your legs strong.", "bin": 0},
+          {"text": "You can get to the park fast on a bike.", "bin": 0},
+          {"text": "My cousin has a cat named Pepper.", "bin": 1},
+          {"text": "It rained on Tuesday.", "bin": 1}
+        ],
+        "hints": [
+          "A reason that fits tells why bikes are great. Is this sentence about bikes?",
+          "Read each one after the word because. Does it explain why bikes are great?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Reading at bedtime helps me relax. It ___ helps me learn new words. Which linking word adds a second reason?",
+        "options": [{"text": "because"}, {"text": "also"}, {"text": "never"}],
+        "answer": 1,
+        "hints": [
+          "The sentence already has one reason. Which word means one more thing?",
+          "Try each word in the blank. Which one sounds like you are adding a reason?"
+        ],
+        "praise": "Yes! Also tells the reader you are adding another reason."
+      },
+      {
+        "type": "order",
+        "say": "Put the opinion piece in order: introduction and opinion, first reason, second reason, conclusion.",
+        "items": [
+          {"text": "Do you need a fun pet? I think hamsters are the best pets."},
+          {"text": "They are small, and they are easy to care for."},
+          {"text": "They are also fun to watch when they run on their wheel."},
+          {"text": "That is why a hamster is the best pet for a kid."}
+        ],
+        "hints": [
+          "Which sentence tells the topic and the opinion? That goes first.",
+          "Which sentence starts with That is why? That one sums up, so it goes last."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence makes the strongest conclusion for a piece about why kids should plant a garden?",
+        "options": [{"text": "Gardens need water."}, {"text": "The end."}, {"text": "Growing food is fun and healthy, so every kid should plant a garden."}],
+        "answer": 2,
+        "hints": [
+          "A conclusion sums up the opinion. Which sentence says the opinion again?",
+          "Look for the sentence that says every kid should plant a garden."
+        ],
+        "praise": "Yes. It sums up the reasons and says the opinion one more time."
+      },
+      {
+        "type": "done",
+        "say": "You built opinion pieces with reasons, linking words and conclusions!",
+        "offscreen": "Tell a grown-up your opinion about the best game to play, with two reasons joined by because and also."
+      }
+    ]
+  }
+}

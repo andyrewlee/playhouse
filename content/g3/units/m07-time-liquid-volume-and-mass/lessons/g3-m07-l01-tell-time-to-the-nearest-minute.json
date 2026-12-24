@@ -1,0 +1,160 @@
+{
+  "id": "g3-m07-l01",
+  "order": 1,
+  "title": "Tell time to the nearest minute",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.MD.A.1", "MP6"],
+  "objective": "Your child reads a clock with hands to the exact minute and writes the time the way a digital clock shows it, with a.m. or p.m. They count by 5s to the last number the long hand passed, then count on by 1s along the small minute marks, and they write single-digit minutes with a zero, as in 9:06.",
+  "objectiveChild": "I can tell and write time to the nearest minute on a clock with hands.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The paper plate clock from grade 2, or a new one with numbers 1 to 12 and two paper hands",
+    "A fine marker",
+    "Sticky notes",
+    "A small sticker",
+    "Index cards",
+    "Paper and a pencil",
+    "A real clock or watch with hands, if you have one",
+    "A digital clock, such as on the oven, microwave or phone"
+  ],
+  "vocabulary": [
+    {"word": "minute mark", "meaning": "One of the small lines around a clock. The long hand moving from one mark to the next is 1 minute."},
+    {"word": "nearest minute", "meaning": "The exact minute the long hand is on, read from the small marks."},
+    {"word": "a.m.", "meaning": "The times from midnight until noon: the night and the morning."},
+    {"word": "p.m.", "meaning": "The times from noon until midnight: the afternoon and the evening."}
+  ],
+  "prerequisites": ["g2-m07-l01", "g2-m07-l02"],
+  "checks": [
+    {
+      "id": "g3-m07-l01-c1",
+      "prompt": "Set the clock to 4:37 (short hand a bit past halfway from 4 to 5, long hand 2 marks past the 7). Say: 'What time is it? Write it like a digital clock.'",
+      "lookFor": "4:37. Your child counts by 5s to the 7 (35), then on by 1s (36, 37), and reads the hour as 4.",
+      "ifNotYet": "Play Mark Hunt (in this lesson's hands-on activities) for a few minutes a day for a week, saying 'fives, then ones' out loud, then set a new time.",
+      "standards": ["3.MD.A.1"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g3-m07-l01-c2",
+      "prompt": "Write 9:06 a.m. on a sticky note. Say: 'Show me this time on the clock. Is it morning or evening?'",
+      "lookFor": "The long hand 1 mark past the 1 and the short hand just past 9; morning, because of a.m.",
+      "ifNotYet": "Practice times from :01 to :09 only for a few days, writing each with its zero, then ask again.",
+      "standards": ["3.MD.A.1"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g3-m07-l01-c3",
+      "prompt": "Set the clock to 2:58 (short hand almost on 3, long hand 2 marks before the 12). Say: 'What time is it? How did you count the minutes?'",
+      "lookFor": "2:58, with the hour read as 2 and the minutes counted by 5s to 55 and on by 1s, or as 2 minutes before 60.",
+      "ifNotYet": "Turn the long hand slowly from 2:50 to 3:00 together, saying each minute, so your child sees the hour change only at the 12. Ask again on a new day.",
+      "standards": ["3.MD.A.1"],
+      "milestone": "3 of 3 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m07-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Tell time to the nearest minute",
+        "instructions_parent": "Read the problems aloud if that helps. Your child reads each clock and writes the answer in the box, and draws both hands on the empty clocks for 8 and 9.",
+        "items": [
+          {"type": "problem", "text": "The long hand is 2 marks past the 3. How many minutes after the hour?", "answer": "box", "visual": {"kind": "clock", "hour": 4, "minute": 17, "size": 1.0}},
+          {"type": "problem", "text": "The long hand is 4 marks past the 9. How many minutes after the hour?", "answer": "box", "visual": {"kind": "clock", "hour": 7, "minute": 49, "size": 1.0}},
+          {"type": "problem", "text": "Kenji's dinner is at 23 minutes after the hour. Where is the long hand?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "At the library, the short hand is between 1 and 2 and the long hand is 1 mark past the 6. What time is it?", "answer": "box", "visual": {"kind": "clock", "hour": 1, "minute": 31, "size": 1.0}},
+          {"type": "problem", "text": "The bell rings. The short hand is just past 8. The long hand is 3 marks past the 12. What time is it?", "answer": "box", "visual": {"kind": "clock", "hour": 8, "minute": 3, "size": 1.0}},
+          {"type": "problem", "text": "The short hand is past halfway from 10 to 11. The long hand is 4 marks past the 8. What time is it?", "answer": "box", "visual": {"kind": "clock", "hour": 10, "minute": 44, "size": 1.0}},
+          {"type": "problem", "text": "The short hand is almost at 7. The long hand is 1 mark before the 12. What time is it?", "answer": "box", "visual": {"kind": "clock", "hour": 6, "minute": 59, "size": 1.0}},
+          {"type": "problem", "text": "Lunch starts at 12:16. Draw the hands on the clock.", "answer": "none", "visual": {"kind": "clock", "size": 1.0}},
+          {"type": "problem", "text": "Set the clock to 5:52.", "answer": "none", "visual": {"kind": "clock", "size": 1.0}},
+          {"type": "problem", "text": "Which is later: 6:47 p.m. or 6:51 p.m.? ________\nWhich is earlier: 8:15 a.m. or 8:15 p.m.? ________", "answer": "none"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "From one number to the next on a clock is 5 small jumps of 1 minute each. Count by 5s to the last number the long hand passed, then count on by 1s.", "show": [{"text": "fives"}, {"text": "then ones"}]},
+      {
+        "type": "choose",
+        "say": "The long hand is 3 small marks past the 4. How many minutes after the hour is that?",
+        "options": [{"numeral": 7}, {"numeral": 23}, {"numeral": 43}],
+        "answer": 1,
+        "hints": [
+          "Count by 5s from the 1 to the 4. How many minutes is the 4?",
+          "The 4 is 20 minutes. Now count on 3 marks by 1s: 21, 22... where do you stop?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The short hand is between 6 and 7. The long hand is 2 small marks past the 8. What time is it?",
+        "options": [{"text": "6:42"}, {"text": "7:42"}, {"text": "6:10"}],
+        "answer": 0,
+        "hints": [
+          "The short hand has passed 6 but not 7. Which hour is it?",
+          "The 8 is 40 minutes. Count on 2 more marks. How many minutes?"
+        ],
+        "praise": "You counted by 5s to the 8, then on by 1s."
+      },
+      {
+        "type": "choose",
+        "say": "The short hand is just past 9. The long hand is 1 small mark past the 1. What time is it?",
+        "options": [{"text": "9:60"}, {"text": "1:09"}, {"text": "9:06"}],
+        "answer": 2,
+        "hints": [
+          "The short hand tells the hour. Which number has it just passed?",
+          "The 1 is 5 minutes, and 1 more mark is 6. How do you write 6 minutes after a colon?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The short hand is almost at 5. The long hand is 2 small marks before the 12. What time is it?",
+        "options": [{"text": "5:58"}, {"text": "4:58"}, {"text": "5:02"}],
+        "answer": 1,
+        "hints": [
+          "Almost at 5 means the short hand has not reached 5 yet. Which hour is it still?",
+          "At the 11 it is 55 minutes. Count on to the mark 2 before the 12. How many minutes?"
+        ],
+        "praise": "You read the hour carefully when the short hand was close to the next number."
+      },
+      {
+        "type": "choose",
+        "say": "It is 10:34. Where is the long hand?",
+        "options": [{"text": "4 marks past the 6"}, {"text": "4 marks past the 10"}, {"text": "On the 3"}],
+        "answer": 0,
+        "hints": [
+          "Count by 5s around the clock. Which number is 30 minutes?",
+          "From 30, how many more marks do you need to get to 34?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "These are the minute marks from the 3 to the 5, counted by 1s. Which minutes are missing?",
+        "from": 15,
+        "to": 25,
+        "missing": [18, 23],
+        "options": [18, 23, 28],
+        "hints": [
+          "The 3 is 15 minutes. Count by 1s from 15. What comes after 17?",
+          "Every mark on this line is between 15 and 25. Which option is too big to be here?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these times in order, from the earliest to the latest.",
+        "items": [{"text": "3:08"}, {"text": "3:19"}, {"text": "3:41"}, {"text": "3:57"}],
+        "hints": [
+          "They are all in the 3 o'clock hour. Look at the minutes. Which is the smallest?",
+          "More minutes after 3 means later. Put the minutes in order from small to big."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You told time to the exact minute. Fives, then ones!",
+        "offscreen": "Today, read a clock with hands to the exact minute three times, then check each one on a digital clock."
+      }
+    ]
+  }
+}

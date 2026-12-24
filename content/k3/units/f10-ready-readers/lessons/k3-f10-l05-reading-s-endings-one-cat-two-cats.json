@@ -1,0 +1,179 @@
+{
+  "id": "k3-f10-l05",
+  "order": 5,
+  "title": "Reading -s endings: one cat, two cats",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 31,
+  "standards": ["L.K.1.c", "L.K.4.b"],
+  "objective": "Your child forms plurals out loud by adding /s/, /z/ or /iz/ (cats, dogs, boxes) and learns that an -s at the end of a word is a clue that means more than one. They read plural words by covering the s, reading the base word, then adding the s (cat, cats; ship, ships; kite, kites), and read short sentences with plurals and number words (two cats, three ships).",
+  "objectiveChild": "I can read and say words for more than one, like cats and ships.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Word cards: cat, cats, pig, pigs, ship, ships, kite, kites, hat, hats, dog, dogs",
+    "Letter tiles, including an extra s tile",
+    "Three socks",
+    "Store things: 3 cups, 3 pens, 2 mugs, 2 lids",
+    "Eight index cards for shopping cards",
+    "Two baskets or bags",
+    "Sticky notes",
+    "A marker",
+    "A heap of clean, unmatched socks"
+  ],
+  "manipulatives": ["k3-pr-word-cards", "k3-pr-letter-tiles"],
+  "vocabulary": [
+    {"word": "more than one", "meaning": "Two, three or lots, not just one."},
+    {"word": "ending", "meaning": "Letters at the end of a word that change what it means."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f10-l05-c1",
+      "prompt": "Show cats. 'Read it. One or more than one?'",
+      "lookFor": "cats; more than one",
+      "ifNotYet": "Play One or More Store for a few minutes each day with real objects. Your child can go on to the book, which has -s words (sits, chips, ships) for more practice.",
+      "standards": ["L.K.1.c", "L.K.4.b"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-f10-l05-c2",
+      "prompt": "'How did you know?'",
+      "lookFor": "Because of the s at the end.",
+      "ifNotYet": "Play One or More Store for a few minutes each day with real objects. Your child can go on to the book, which has -s words (sits, chips, ships) for more practice.",
+      "standards": ["L.K.1.c", "L.K.4.b"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-f10-l05-c3",
+      "prompt": "'One box, two...?'",
+      "lookFor": "boxes",
+      "ifNotYet": "Play One or More Store for a few minutes each day with real objects. Your child can go on to the book, which has -s words (sits, chips, ships) for more practice.",
+      "standards": ["L.K.1.c", "L.K.4.b"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-f10-l05-c4",
+      "prompt": "Show the sentence I see two ships. 'Read it.'",
+      "lookFor": "I see two ships.",
+      "ifNotYet": "Play One or More Store for a few minutes each day with real objects. Your child can go on to the book, which has -s words (sits, chips, ships) for more practice.",
+      "standards": ["L.K.1.c", "L.K.4.b"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f10-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "One Cat, Two Cats",
+        "instructions_parent": "Read each direction to your child. For the cut and sort, cut the word cards apart; they read each word and glue it under one or more than one. For the sentences, they read them themselves and draw exactly the number they read about. For the last box, help them write the word with an s at the end.",
+        "items": [
+          {
+            "type": "cut-sort",
+            "prompt": "Read the word. Glue it under one or more than one.",
+            "categories": ["one", "more than one"],
+            "cards": [
+              {"text": "cat"},
+              {"text": "cats"},
+              {"text": "pig"},
+              {"text": "pigs"},
+              {"text": "ship"},
+              {"text": "ships"}
+            ]
+          },
+          {"type": "read-sentence", "sentence": "I see two cats.", "prompt": "Read it. Draw it."},
+          {"type": "read-sentence", "sentence": "Three pigs sat.", "prompt": "Read it. Draw it."},
+          {"type": "read-sentence", "sentence": "The dogs dig.", "prompt": "Read it. Draw it."},
+          {"type": "draw-box", "prompt": "Draw two hats. Write: hats", "lines": 1}
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-word-cards", "k3-pr-letter-tiles"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Read the word. Tap its picture.",
+        "word": "fish",
+        "options": [{"picture": "fin"}, {"picture": "fish"}, {"picture": "dish"}],
+        "answer": 1,
+        "hints": [
+          "Find the letter team first. What one sound do those two letters make?",
+          "Now slide the rest of the sounds after it. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Tap its picture.",
+        "word": "dish",
+        "options": [{"picture": "fish"}, {"picture": "dish"}, {"picture": "dig"}],
+        "answer": 1,
+        "hints": [
+          "Find the letter team first. What one sound do those two letters make?",
+          "Now slide the rest of the sounds after it. Which picture is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Read the words. Which one means more than one? Tap the word that means more than one.",
+        "options": [{"text": "cat"}, {"text": "cats"}],
+        "answer": 1,
+        "hints": ["What is at the end of each word?", "Which one ends with an s?"]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the word that means more than one.",
+        "options": [{"text": "pigs"}, {"text": "pig"}],
+        "answer": 0,
+        "hints": ["What is at the end of each word?", "Which one ends with an s?"]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the word that means more than one.",
+        "options": [{"text": "ship"}, {"text": "ships"}],
+        "answer": 1,
+        "hints": ["What is at the end of each word?", "Which one ends with an s?"]
+      },
+      {"type": "say-aloud", "say": "Say the word for more than one. One cup, two..."},
+      {"type": "say-aloud", "say": "One bug, three..."},
+      {"type": "say-aloud", "say": "One box, two..."},
+      {"type": "say-aloud", "say": "One dish, two..."},
+      {
+        "type": "sort",
+        "say": "Read the word. One, or more than one?",
+        "bins": [{"text": "one"}, {"text": "more than one"}],
+        "items": [
+          {"text": "hat", "bin": 0},
+          {"text": "hats", "bin": 1},
+          {"text": "dog", "bin": 0},
+          {"text": "dogs", "bin": 1},
+          {"text": "fish", "bin": 0},
+          {"text": "chips", "bin": 1}
+        ],
+        "hints": [
+          "Look at the end of the word. Is there an s?",
+          "Does an s at the end mean one, or more than one?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Quick check: read the words. Which one means more than one? Tap the word that means more than one.",
+        "options": [{"text": "kites"}, {"text": "kite"}],
+        "answer": 0,
+        "hints": ["What is at the end of each word?", "Which one ends with an s?"]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the word that means more than one.",
+        "options": [{"text": "bug"}, {"text": "bugs"}],
+        "answer": 1,
+        "hints": ["What is at the end of each word?", "Which one ends with an s?"]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "One or More Store: Set up a pretend store on the table with some single things and some groups. Your child is the shopper. They ask for things with the right word: 'I want two spoons, please. I want one cup.' Then swap: you shop and they check that you said the s when there is more than one. For a challenge, write the word on a sticky note for them to read and 'buy'."
+      }
+    ]
+  }
+}

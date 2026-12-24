@@ -1,0 +1,318 @@
+{
+  "id": "g3-l01",
+  "number": 50,
+  "title": "Grammar and punctuation",
+  "theme": "What each kind of word does, abstract nouns, plurals and possessives, verb tenses and agreement, comparing and choosing words, talk and writing, joining sentences, capitals in titles, commas in addresses and dialogue, and spelling with suffixes, patterns and the dictionary.",
+  "lessons": ["g3-l01-l01", "g3-l01-l02", "g3-l01-l03", "g3-l01-l04", "g3-l01-l05", "g3-l01-l06", "g3-l01-l07"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g3-l01-check-01",
+      "prompt": "Write: 'The tired puppy slept quietly under the table because it was full.' Ask: 'What job does each of these words do: puppy, it, slept, tired, quietly?'",
+      "lookFor": "puppy: a noun, names an animal; it: a pronoun, stands for the puppy; slept: a verb, the action; tired: an adjective, describes the puppy; quietly: an adverb, tells how it slept.",
+      "ifNotYet": "Revisit g3-l01-l01. Play Word job cards for about a week, asking 'What is this word doing here?' before each card, then redo this standard's items on a new day.",
+      "standards": ["L.3.1.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l01-l01"]
+    },
+    {
+      "id": "g3-l01-check-02",
+      "prompt": "Say this line twice and your child writes it: Mom asked, 'Did you feed the fish?'",
+      "lookFor": "Mom asked, \"Did you feed the fish?\" with a comma after asked, quotation marks around only the spoken words, a capital D and the question mark inside the closing mark.",
+      "ifNotYet": "Revisit g3-l01-l06. Play Comic strip to dialogue with one speech bubble a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.3.2.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l01-l06"]
+    },
+    {
+      "id": "g3-l01-check-03",
+      "prompt": "Say: 'Write the plural of each: one bench, one baby, one knife, one goose, one deer.'",
+      "lookFor": "benches, babies, knives, geese, deer.",
+      "ifNotYet": "Revisit g3-l01-l02. Play Plural rule race with four words a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.3.1.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l01-l02"]
+    },
+    {
+      "id": "g3-l01-check-04",
+      "prompt": "Say: 'Fill in the right form. Of the two hills, this one is ___ (steep). This is the ___ hill in the whole park (steep). Ana sings ___ than I do (well).'",
+      "lookFor": "steeper; steepest; better.",
+      "ifNotYet": "Revisit g3-l01-l04. Compare two and then three objects at home each day with a new describing word for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.3.1.g"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l01-l04"]
+    },
+    {
+      "id": "g3-l01-check-05",
+      "prompt": "Say each word, then a sentence with it, and your child writes it: hoping, sitting, cried, happiness.",
+      "lookFor": "hoping, sitting, cried, happiness: 3 or 4 of 4, using drop the e, double the consonant and change y to i.",
+      "ifNotYet": "Revisit g3-l01-l07. Play Suffix machine with one ending rule a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.3.2.e", "L.3.2.f"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l01-l07"]
+    },
+    {
+      "id": "g3-l01-check-06",
+      "prompt": "Say: 'Finish each sentence with write. Yesterday I ___ a letter. Today I ___ a letter. Tomorrow I ___ a letter.'",
+      "lookFor": "wrote; write; will write.",
+      "ifNotYet": "Revisit g3-l01-l03. Play Time machine verbs with two irregular verbs a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.3.1.d", "L.3.1.e"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l01-l03"]
+    },
+    {
+      "id": "g3-l01-check-07",
+      "prompt": "Say: 'Which of these are abstract nouns: friendship, ladder, honesty, carrot, childhood? Use one of them in a sentence.'",
+      "lookFor": "friendship, honesty and childhood, and a sentence that uses one correctly, such as Honesty matters to me.",
+      "ifNotYet": "Revisit g3-l01-l01. Play Abstract noun charades for about a week, asking 'Could you put it in a box?' after each one, then redo this standard's items on a new day.",
+      "standards": ["L.3.1.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l01-l01"]
+    },
+    {
+      "id": "g3-l01-check-08",
+      "prompt": "Say: 'Pick the joining word that fits. I was tired, ___ I kept reading (so or but). We will play outside ___ it rains (unless or because).'",
+      "lookFor": "but; unless.",
+      "ifNotYet": "Revisit g3-l01-l05. Play Sentence glue for about a week, asking 'Is it a surprise, a result or a reason?' before picking a word, then redo this standard's items on a new day.",
+      "standards": ["L.3.1.h"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l01-l05"]
+    },
+    {
+      "id": "g3-l01-check-09",
+      "prompt": "Write these titles with no capitals and ask your child to fix them: 'the secret of the old barn' and 'a pirate in my bathtub'.",
+      "lookFor": "The Secret of the Old Barn; A Pirate in My Bathtub.",
+      "ifNotYet": "Revisit g3-l01-l06. Play Title fix-up at the bookshelf with one title a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.3.2.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l01-l06"]
+    },
+    {
+      "id": "g3-l01-check-10",
+      "prompt": "Say: 'Here is how someone might say it out loud: Um, so we're gonna, like, go to the park 'cause it's sunny. Write it the way it would look in a book.'",
+      "lookFor": "We are going to go to the park because it is sunny. Contractions such as we're and it's are fine; um, so, like, gonna and 'cause are gone.",
+      "ifNotYet": "Revisit g3-l01-l04. Play Talk it, write it with one sentence a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.3.3.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l01-l04"]
+    },
+    {
+      "id": "g3-l01-check-11",
+      "prompt": "Say: 'Write three or four words for each: the ball belongs to the puppy; the toys belong to the puppies; the coats belong to the men.'",
+      "lookFor": "the puppy's ball; the puppies' toys; the men's coats.",
+      "ifNotYet": "Revisit g3-l01-l02. Play Owner tags around the house for about a week, saying 'one owner or more?' before each tag, then redo this standard's items on a new day.",
+      "standards": ["L.3.2.d"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l01-l02"]
+    },
+    {
+      "id": "g3-l01-check-12",
+      "prompt": "Write: 'My sister and I is late. The puppy chased their tail.' Ask your child to fix the verb in the first sentence and the pronoun in the second.",
+      "lookFor": "My sister and I are late. The puppy chased its tail.",
+      "ifNotYet": "Revisit g3-l01-l03. Play Agreement detective with three sentences a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.3.1.f"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l01-l03"]
+    },
+    {
+      "id": "g3-l01-check-13",
+      "prompt": "Write this sentence with no commas and ask your child to add them: 'We drove from Tampa Florida to Atlanta Georgia.'",
+      "lookFor": "We drove from Tampa, Florida, to Atlanta, Georgia. A comma between each city and state is the key; the comma after Florida is a bonus.",
+      "ifNotYet": "Revisit g3-l01-l06. Address one pretend envelope a day to a made-up character for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.3.2.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l01-l06"]
+    },
+    {
+      "id": "g3-l01-check-14",
+      "prompt": "Write three sentences: 'The cat slept.' 'The cat slept, and the dog played.' 'The cat slept while the dog played.' Ask: 'Which is simple, which is compound and which is complex? How do you know?'",
+      "lookFor": "simple; compound (two sentences joined by and); complex (while the dog played can't stand alone).",
+      "ifNotYet": "Revisit g3-l01-l05. Play Clause match for about a week, testing each part with 'Can it stand alone?', then redo this standard's items on a new day.",
+      "standards": ["L.3.1.i"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l01-l05"]
+    },
+    {
+      "id": "g3-l01-check-15",
+      "prompt": "Write: 'The dog ate the food.' Say: 'Change one or two words to make the sentence funny or exciting. Tell me why you chose them.'",
+      "lookFor": "A stronger verb or more exact noun or adjective, such as The hungry dog gobbled the spaghetti, and a reason that names the effect.",
+      "ifNotYet": "Revisit g3-l01-l04. Play Word swap upgrade with one plain sentence a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.3.3.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l01-l04"]
+    },
+    {
+      "id": "g3-l01-check-16",
+      "prompt": "Say: 'Use patterns you know to spell these new words: flight, sunset, helpful, unlock.'",
+      "lookFor": "flight, sunset, helpful, unlock: 3 or 4 of 4, built from the -ight family, two syllables, and the word parts help + -ful and un- + lock.",
+      "ifNotYet": "Revisit g3-l01-l07. Keep a pattern notebook and add one word family word and one word built from parts each day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.3.2.f"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l01-l07"]
+    },
+    {
+      "id": "g3-l01-check-17",
+      "prompt": "Write 'enuff' on paper. Say: 'Someone spelled enough like this. Use the dictionary to check it and fix it.' Watch how your child looks it up.",
+      "lookFor": "Your child turns to the e words, uses the guide words to find the en words, tries other spellings, finds enough and writes it correctly.",
+      "ifNotYet": "Revisit g3-l01-l07. Play Dictionary race with three words a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.3.2.g"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l01-l07"]
+    },
+    {
+      "id": "g3-l01-check-18",
+      "prompt": "Write: 'Please light the candle.' 'The light is bright.' 'My backpack is light.' Ask: 'What job does light do in each sentence?'",
+      "lookFor": "a verb; a noun; an adjective.",
+      "ifNotYet": "Revisit g3-l01-l01. Each day for about a week, pick one word that can do two jobs (play, fast, paint, light) and make up a sentence for each job, then redo this standard's items on a new day.",
+      "standards": ["L.3.1.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l01-l01"]
+    },
+    {
+      "id": "g3-l01-check-19",
+      "prompt": "Say this sentence twice and your child writes it: 'The women saw two mice and three wolves.'",
+      "lookFor": "women, mice and wolves spelled right, not womans, mouses or wolfs.",
+      "ifNotYet": "Revisit g3-l01-l02. Write one short sentence with an irregular or f-to-v plural each day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.3.1.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l01-l02"]
+    },
+    {
+      "id": "g3-l01-check-20",
+      "prompt": "Say: 'Turn each word into an abstract noun: kind, brave, child, free.'",
+      "lookFor": "kindness, bravery, childhood, freedom.",
+      "ifNotYet": "Revisit g3-l01-l01. Sort abstract nouns by their endings (-ness, -hood, -ship, -dom) with two new words a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.3.1.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l01-l01"]
+    },
+    {
+      "id": "g3-l01-check-21",
+      "prompt": "Say: 'Tell me what you did yesterday and what you will do tomorrow with each verb: think, catch, jump, bring.'",
+      "lookFor": "thought, will think; caught, will catch; jumped, will jump; brought, will bring.",
+      "ifNotYet": "Revisit g3-l01-l03. Tell three things about each day at bedtime, one in each tense, for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.3.1.d", "L.3.1.e"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l01-l03"]
+    },
+    {
+      "id": "g3-l01-check-22",
+      "prompt": "Say: 'Pick one. The box of crayons ___ on the shelf (is or are). The girls packed ___ bags (her or their).'",
+      "lookFor": "is; their.",
+      "ifNotYet": "Revisit g3-l01-l03. Cover the extra words with a finger and read one tricky sentence a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.3.1.f"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l01-l03"]
+    },
+    {
+      "id": "g3-l01-check-23",
+      "prompt": "Say: 'Pick one. Leo ran ___ than his brother (more quickly or most quickly). That was the ___ storm of the year (worse or worst).'",
+      "lookFor": "more quickly; worst.",
+      "ifNotYet": "Revisit g3-l01-l04. Keep the good, better, best and bad, worse, worst chart on the fridge and use one form a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.3.1.g"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l01-l04"]
+    },
+    {
+      "id": "g3-l01-check-24",
+      "prompt": "Say: 'Join these two sentences two ways, once with but, or or so, and once with because or when: Maya was hungry. She made a sandwich.'",
+      "lookFor": "Maya was hungry, so she made a sandwich. And: Maya made a sandwich because she was hungry, or When Maya was hungry, she made a sandwich.",
+      "ifNotYet": "Revisit g3-l01-l05. Play Sentence glue with one pair of sentences a day, joining them one way with each kind of conjunction, for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.3.1.h", "L.3.1.i"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l01-l05"]
+    },
+    {
+      "id": "g3-l01-check-25",
+      "prompt": "Say: 'Write a title for a story about a dragon who is afraid of the dark.'",
+      "lookFor": "A title with capitals on the first word, the last word and every important word, and small words like of, the and a lowercase in the middle, such as The Dragon Who Was Afraid of the Dark.",
+      "ifNotYet": "Revisit g3-l01-l06. Write a title for one made-up story each day and check it with the title rule card for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.3.2.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l01-l06"]
+    },
+    {
+      "id": "g3-l01-check-26",
+      "prompt": "Write these and ask your child to fix the apostrophes: 'The childrens' shoes were by the door. The dog wagged it's tail. Both girl's bikes were red.'",
+      "lookFor": "children's; its; girls'.",
+      "ifNotYet": "Revisit g3-l01-l02. Fix one sentence with an apostrophe mistake each day for about a week, asking 'How many owners?' each time, then redo this standard's items on a new day.",
+      "standards": ["L.3.2.d"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l01-l02"]
+    },
+    {
+      "id": "g3-l01-check-27",
+      "prompt": "Say this sentence twice and your child writes it: 'My friend said they were going because it was their turn.'",
+      "lookFor": "friend, said, were, because and their spelled correctly: 4 or 5 of 5.",
+      "ifNotYet": "Revisit g3-l01-l07. Practice four high-frequency words a week with a silly memory sentence for each, writing each one daily, then redo this standard's items on a new day.",
+      "standards": ["L.3.2.e"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l01-l07"]
+    },
+    {
+      "id": "g3-l01-check-28",
+      "prompt": "Write this sentence with no commas and ask your child to add them: 'Grandpa visited Boise Idaho and Reno Nevada.' Then ask your child to write the name of our town and state with the comma between them.",
+      "lookFor": "Grandpa visited Boise, Idaho, and Reno, Nevada. And the town and state with a comma between them.",
+      "ifNotYet": "Revisit g3-l01-l06. Find two cities a day on a map and write each with its state for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.3.2.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l01-l06"]
+    },
+    {
+      "id": "g3-l01-check-29",
+      "prompt": "Write these two lines with no punctuation and ask your child to add the marks: 'Can I help asked Rosa' and 'I am almost done Grandpa said'.",
+      "lookFor": "\"Can I help?\" asked Rosa. \"I am almost done,\" Grandpa said.",
+      "ifNotYet": "Revisit g3-l01-l06. Read a page of dialogue together each day and copy one line, checking the marks, for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.3.2.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l01-l06"]
+    },
+    {
+      "id": "g3-l01-check-30",
+      "prompt": "Show a dictionary page, or write the guide words cabin and camp. Ask: 'Which of these words would be on this page: cactus, candle, cake?' Then say: 'Look up disapear and fix the spelling.'",
+      "lookFor": "cactus and cake are on the page; candle is not. disappear, found by checking the guide words and trying another p.",
+      "ifNotYet": "Revisit g3-l01-l07. Find three words a day using only the guide words for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.3.2.g"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l01-l07"]
+    },
+    {
+      "id": "g3-l01-check-31",
+      "prompt": "Say: 'Pick the word that gives a better picture and tell me why. The horse (went or galloped) across the field. The baby (laughed or giggled) at the puppy.'",
+      "lookFor": "galloped, with a reason such as it shows the horse running fast; giggled or laughed, with a reason that names the effect.",
+      "ifNotYet": "Revisit g3-l01-l04. While reading aloud, stop at one strong word a day and ask why the author chose it, for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.3.3.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l01-l04"]
+    },
+    {
+      "id": "g3-l01-check-32",
+      "prompt": "Say: 'Change this into written English: Wanna come over? Gotta ask my mom first.' Then: 'Tell me one thing we do when we talk that we don't do when we write.'",
+      "lookFor": "Do you want to come over? I have to ask my mom first. And one difference, such as squishing words together, saying um, or leaving out words.",
+      "ifNotYet": "Revisit g3-l01-l04. Play Talk it, write it with one sentence a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.3.3.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l01-l04"]
+    },
+    {
+      "id": "g3-l01-check-m1",
+      "prompt": "Say: 'Write two lines of a conversation between two friends who find a lost dog. Use quotation marks, one possessive like the dog's collar, and one verb in the future tense.'",
+      "lookFor": "Two lines of dialogue with quotation marks, commas or end marks in the right places and a new line for each speaker; a possessive with its apostrophe in the right place; a future tense verb with will, such as \"Look at the dog's collar,\" said Jo. Max said, \"We will call the number on it.\"",
+      "ifNotYet": "Revisit g3-l01-l02, g3-l01-l03 and g3-l01-l06. For a few weeks, your child writes a short comic-strip conversation once a week and checks every quotation mark, apostrophe and verb before sharing it. Then try the mixed item again on a new day.",
+      "standards": ["L.3.2.c", "L.3.2.d", "L.3.1.e"],
+      "lessons": ["g3-l01-l02", "g3-l01-l03", "g3-l01-l06"]
+    },
+    {
+      "id": "g3-l01-check-m2",
+      "prompt": "Say: 'Write a title for a short report about the fastest animals. Then write one complex sentence about a fast animal that uses a word ending in -est.'",
+      "lookFor": "A correctly capitalized title, such as The Fastest Animals on Land, and a complex sentence with a superlative, such as Because it has long legs and a light body, the cheetah is the fastest land animal.",
+      "ifNotYet": "Revisit g3-l01-l04, g3-l01-l05 and g3-l01-l06. For a few weeks, when your child writes a short report or list, they give it a title, check its capitals, and write one sentence with because or when that compares. Then try the mixed item again on a new day.",
+      "standards": ["L.3.2.a", "L.3.1.g", "L.3.1.i"],
+      "lessons": ["g3-l01-l04", "g3-l01-l05", "g3-l01-l06"]
+    }
+  ]
+}

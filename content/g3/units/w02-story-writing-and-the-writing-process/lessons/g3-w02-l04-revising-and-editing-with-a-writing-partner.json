@@ -1,0 +1,170 @@
+{
+  "id": "g3-w02-l04",
+  "order": 4,
+  "title": "Revising and editing with a writing partner",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.3.5", "W.3.3.b"],
+  "objective": "With a writing partner's and your guidance, your child develops and strengthens the unit story by revising and editing. A partner gives two stars and a wish; your child revises with ARMS (add, remove, move, swap), often adding dialogue, thoughts or feelings to show how a character responds, and then edits with CUPS (capitals, usage, punctuation, spelling), one pass at a time.",
+  "objectiveChild": "I can listen to a writing partner, revise my story to make it stronger and edit it so it is easy to read.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The two drafts of The Bottom of the Deep End and the partner's notes in this lesson, copied or printed in large type",
+    "A second copy of Jada's first draft with one sentence per line, for cutting into strips",
+    "Scissors",
+    "Tape",
+    "Your child's unit story draft from lessons 2 and 3",
+    "2 index cards",
+    "A marker",
+    "Sticky notes",
+    "A colored pencil for revising",
+    "A different colored pencil for editing",
+    "A ruler or a strip of paper for reading line by line",
+    "Lined paper"
+  ],
+  "vocabulary": [
+    {"word": "revise", "meaning": "To change what a story says to make it stronger: add, remove, move or swap words, sentences and ideas."},
+    {"word": "edit", "meaning": "To fix how the writing is written so it is easy to read: capitals, word use, punctuation and spelling."},
+    {"word": "writing partner", "meaning": "Someone who listens to or reads your writing and tells you what works and what they wonder about."},
+    {"word": "feedback", "meaning": "What a reader tells a writer about the writing: what works well and what could be better."},
+    {"word": "punctuation", "meaning": "The marks that help a reader read sentences, such as periods, question marks, commas and quotation marks."}
+  ],
+  "prerequisites": ["g3-w02-l03", "g3-w02-l02"],
+  "checks": [
+    {
+      "id": "g3-w02-l04-c1",
+      "prompt": "Your child reads you the unit story. Give two stars (two things that work) and a wish about how a character responds, such as 'I wish I knew what your brother said when you came up.' Say: 'Revise your story with ARMS. Answer my wish.'",
+      "lookFor": "At least three revisions in colored pencil, including one that answers the wish by adding dialogue, an action, a thought or a feeling in a sensible place. The other revisions might remove an off-topic sentence, move a sentence or swap a weak word. The story still follows its plan.",
+      "ifNotYet": "Take one ARMS card at a time. Ask 'Is there anything to add? Anything that doesn't belong? Anything in the wrong place? A word you could swap?' For the wish, act out the moment together and write the answer on a sticky note before it goes in.",
+      "standards": ["W.3.5", "W.3.3.b"],
+      "milestone": "Makes three sensible revisions, including one that answers a partner's wish, with only the guidance the standard expects."
+    },
+    {
+      "id": "g3-w02-l04-c2",
+      "prompt": "Write this on paper and hand it over: 'on saturday we walked to the libary. \"Can I get five books?\" i asked. Mom smiled. you can get six, she said.' Say: 'Edit it with CUPS, one letter at a time.'",
+      "lookFor": "'On Saturday we walked to the library. \"Can I get five books?\" I asked. Mom smiled. \"You can get six,\" she said.' Capitals on On, Saturday, I and You; library spelled right; quotation marks around You can get six with the comma inside. Your child does one CUPS pass at a time.",
+      "ifNotYet": "Do one pass together with the ruler under each line: capitals only. Then let your child do the punctuation pass alone, asking 'Who is talking here? What exactly did they say?' Try the spelling pass the next day.",
+      "standards": ["W.3.5"],
+      "milestone": "Finds and fixes at least 5 of the 6 mistakes, one pass at a time."
+    },
+    {
+      "id": "g3-w02-l04-c3",
+      "prompt": "Ask: 'Is adding a line of dialogue revising or editing? Is putting quotation marks around what someone said revising or editing? How do you know? What makes a good writing partner?'",
+      "lookFor": "Adding dialogue is revising because it changes what the story says; adding quotation marks is editing because it fixes how it is written. A good partner listens, names what works, asks a kind question or makes one clear suggestion, and lets the writer decide.",
+      "ifNotYet": "Hold up the ARMS and CUPS cards and sort six changes together. Then role-play: you read a draft, and your child practices giving two stars and a wish.",
+      "standards": ["W.3.5"],
+      "milestone": "Tells revising from editing with a reason and describes what a helpful partner does."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-w02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Revising and editing with a writing partner",
+        "instructions_parent": "Read each item aloud if that helps. Your child circles the answers for 1 to 3 and writes the rest on the lines.",
+        "items": [
+          {"type": "choice", "text": "Revising or editing? \"Adding a sentence that shows how a character feels.\"", "choices": ["revising", "editing"]},
+          {"type": "choice", "text": "Revising or editing? \"Changing a lowercase t to a capital T at the start of a sentence.\"", "choices": ["revising", "editing"]},
+          {"type": "choice", "text": "Which sentence should come out of a story about a lost kitten?", "choices": ["\"We looked under the porch.\"", "\"My aunt has a blue car.\"", "\"The kitten was hiding in a flowerpot.\""]},
+          {"type": "problem", "text": "Swap the weak words in Amara's birthday story: \"It was a good day. The cake was good.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Add quotation marks: Watch out for the puddle! yelled Dad.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Edit with CUPS: \"my brother and me went to the park on tuesday. we seen a hawk\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Your cousin Tariq wrote this about the county fair: \"I went to the fair. I rode a ride. It was fun.\" Write two stars and a wish for Tariq.", "answer": "lines", "lines": 3},
+          {"type": "write", "text": "Revise the story from item 7 to answer your own wish, using at least two ARMS moves.", "lines": 5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read both drafts of The Bottom of the Deep End and the partner's notes together before this game. Your child sorts revising from editing, removes an off-topic sentence, answers a partner's wish, edits dialogue and picks helpful feedback.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Writers revise with ARMS: add, remove, move and swap. Then they edit with CUPS: capitals, usage, punctuation and spelling.",
+        "show": {"text": "Revise: ARMS   Edit: CUPS"}
+      },
+      {
+        "type": "sort",
+        "say": "Sort the changes. Is each one revising or editing?",
+        "bins": [{"text": "Revising (ARMS)"}, {"text": "Editing (CUPS)"}],
+        "items": [
+          {"text": "Add a line of dialogue for Marcus.", "bin": 0},
+          {"text": "Remove a sentence about the snack bar.", "bin": 0},
+          {"text": "Put quotation marks around what Marcus said.", "bin": 1},
+          {"text": "Fix the spelling of couldn't.", "bin": 1}
+        ],
+        "hints": [
+          "Revising changes what the story says. Editing fixes how it is written.",
+          "Does the change add or take away an idea, or does it only fix marks and spelling?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Jada's story is about getting her goggles back. Which sentence should she remove?",
+        "options": [
+          {"text": "They sank to the bottom of the deep end."},
+          {"text": "Our pool has a snack bar that sells nachos."},
+          {"text": "I practiced holding my breath."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Every sentence should help tell the goggles story. Which one is about something else?",
+          "Do nachos help Jada get her goggles back?"
+        ],
+        "praise": "Yes! The snack bar is off the topic, so it comes out."
+      },
+      {
+        "type": "choose",
+        "say": "Jada's partner wished: I want to know how you felt at the bottom. Which revision answers the wish?",
+        "options": [
+          {"text": "The pool was blue."},
+          {"text": "My ears squeezed and my heart pounded, but my fingers closed around the strap."},
+          {"text": "The end."}
+        ],
+        "answer": 1,
+        "hints": [
+          "The partner wants to know about a feeling. Which choice shows what Jada's body felt?",
+          "Look for the ears and the heart."
+        ],
+        "praise": "Right. Squeezing ears and a pounding heart show the reader exactly how it felt."
+      },
+      {
+        "type": "choose",
+        "say": "Edit for punctuation. Which sentence is written correctly?",
+        "options": [
+          {"text": "\"You're too scared to get them,\" Marcus said."},
+          {"text": "You're too scared to get them, Marcus said."},
+          {"text": "\"Your too scared to get them\" Marcus said."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Dialogue needs quotation marks around the words Marcus says. Which choices have them?",
+          "You're means you are. Which choice has quotation marks and the right you're?"
+        ],
+        "praise": "Yes. The quotation marks hug Marcus's words, and you're means you are."
+      },
+      {
+        "type": "choose",
+        "say": "Which is a helpful wish from a writing partner?",
+        "options": [
+          {"text": "It's boring."},
+          {"text": "Write it all again."},
+          {"text": "I wanted to know what Marcus did while you practiced. Could you add that?"}
+        ],
+        "answer": 2,
+        "hints": [
+          "A helpful wish is kind and tells the writer exactly what to think about. Which one does?",
+          "Which one asks a question about the story?"
+        ],
+        "praise": "Yes. It is kind, and it tells the writer exactly where to add more."
+      },
+      {
+        "type": "done",
+        "say": "You revised and edited like a real author!",
+        "offscreen": "Read a grown-up one page of your writing. Ask for two stars and a wish, and use the wish."
+      }
+    ]
+  }
+}

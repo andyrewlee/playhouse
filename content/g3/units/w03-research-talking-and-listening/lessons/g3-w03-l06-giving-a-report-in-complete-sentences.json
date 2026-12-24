@@ -1,0 +1,160 @@
+{
+  "id": "g3-w03-l06",
+  "order": 6,
+  "title": "Giving a report in complete sentences",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["SL.3.4", "SL.3.6"],
+  "objective": "Your child gives a short oral report on their research topic, and recounts an experience, with facts and descriptive details that fit the topic, speaking clearly at a pace listeners can follow. Your child speaks in complete sentences when the situation calls for it, such as a report or answering a question that asks for more detail or clarification, and knows when a short answer is fine.",
+  "objectiveChild": "I can give a report with good facts and details, speak clearly at a steady pace, and use complete sentences when someone needs detail.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A snack to hide in the kitchen",
+    "The model report How Honeybees Make Honey in this lesson",
+    "Your child's research report from lesson 2",
+    "Index cards for speaking notes",
+    "A piece of string",
+    "6 clothespins",
+    "A pencil",
+    "A timer or a clock with a second hand",
+    "A small audience for day 2, such as family members, a grandparent on a video call or stuffed animals"
+  ],
+  "vocabulary": [
+    {"word": "report", "meaning": "A talk that shares facts and details about a topic."},
+    {"word": "recount", "meaning": "To tell what happened, in order, like telling about a trip."},
+    {"word": "relevant", "meaning": "Fits the topic and helps the listener understand it."},
+    {"word": "descriptive detail", "meaning": "Words that help the listener see, hear or feel something, such as 'a loud, buzzing hum'."},
+    {"word": "pace", "meaning": "How fast or slow you talk."},
+    {"word": "complete sentence", "meaning": "A sentence that tells who or what and what they do or are, with a whole thought."},
+    {"word": "clarify", "meaning": "To make something clearer when someone doesn't understand."}
+  ],
+  "prerequisites": ["g3-w03-l05", "g3-w03-l02"],
+  "checks": [
+    {
+      "id": "g3-w03-l06-c1",
+      "prompt": "Say: 'Give us your report on your research topic. Use your speaking notes.' Listen and time it. Then say: 'Now tell us about a time you did something new, like the first time you rode a bike or cooked something.'",
+      "lookFor": "A report of 1 to 3 minutes that names the topic, shares facts that fit it with at least two descriptive details and sums up at the end; a recount told in order with details; and both spoken loud and clear enough to hear, at a pace you can follow, with some eye contact.",
+      "ifNotYet": "Practice one note card at a time. Read the card, look up and say it to you. Then put two cards together, then three. For pace, try the talk once very fast and once very slow, then find the just-right speed.",
+      "standards": ["SL.3.4"],
+      "milestone": "Reports on a topic and recounts an experience with relevant facts and descriptive details, clearly and at an understandable pace."
+    },
+    {
+      "id": "g3-w03-l06-c2",
+      "prompt": "After the report, ask two questions that need more detail, such as 'What do you mean by ___?' and 'Can you explain how ___ works?' Later in the day, ask a quick yes-or-no question, such as 'Do you want an apple?'",
+      "lookFor": "Complete sentences that give the detail or clarification you asked for, such as 'Nectar is a sweet liquid that flowers make,' and a short answer that is fine for the quick question. Your child can say why one needs a complete sentence and the other doesn't.",
+      "ifNotYet": "Play Fragment fix: you answer a question in a fragment and your child makes it a complete sentence. Then swap. Talk about who needs the full answer and why.",
+      "standards": ["SL.3.6"],
+      "milestone": "Answers requests for detail or clarification in complete sentences and knows when a short answer fits."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-w03-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Giving a report in complete sentences",
+        "instructions_parent": "Your child needs their note cards and a small audience. They write short answers for 1 to 5 and circle in 5; 6 to 8 are spoken.",
+        "items": [
+          {"type": "problem", "text": "What does a report start with, and what does it end with?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Rafael's speaking card says \"flippers, paddles.\" Say it as a complete sentence for his sea turtle report.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "After your bee report, your neighbor Mr. Okafor asks \"What do you mean by comb?\" Answer in a complete sentence.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Does it need a complete sentence, or is a short answer fine?\n(a) Your friend Nkechi asks \"Do you want ketchup?\" ______________\n(b) Your teacher asks \"How did you build your model volcano?\" ______________", "answer": "none"},
+          {"type": "choice", "text": "Which detail fits a report about how frogs grow?", "choices": ["(a) \"Tadpoles breathe through gills, like fish.\"", "(b) \"My friend has a pet dog.\""]},
+          {"type": "oral", "text": "Give your research report to your audience, using only your note cards."},
+          {"type": "oral", "text": "Answer two questions from your audience in complete sentences, with detail."},
+          {"type": "oral", "text": "Recount an experience, such as a trip, a game or the first time you tried something. Tell it in order, with at least two details your listeners can picture, at a steady pace."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read the model report How Honeybees Make Honey aloud before this game. Your child picks complete sentences for a report, a clear answer to a question, the way to speak, a relevant detail and the order of a report.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A good report has facts and details that fit the topic. Speak clearly, at a steady pace, in complete sentences.",
+        "show": {"text": "Clear. Steady. Complete sentences."}
+      },
+      {
+        "type": "choose",
+        "say": "Which would you say in a report about honeybees?",
+        "options": [{"text": "Bees. Nectar. Flowers."}, {"text": "Honeybees make honey from nectar they sip from flowers."}, {"text": "Um, honey, I think, you know."}],
+        "answer": 1,
+        "hints": [
+          "A report uses complete sentences. Which one tells a whole thought?",
+          "One is a list of words and one trails off. Which one tells who does what?"
+        ],
+        "praise": "Yes! A complete sentence gives the listener the whole idea."
+      },
+      {
+        "type": "choose",
+        "say": "After your report, someone asks: What do you mean by nectar? Which answer gives the detail they asked for?",
+        "options": [{"text": "Sweet stuff."}, {"text": "Yes."}, {"text": "Nectar is a sweet liquid that flowers make."}],
+        "answer": 2,
+        "hints": [
+          "They asked what nectar means. Which answer explains it?",
+          "Which answer is a complete sentence that tells what nectar is?"
+        ],
+        "praise": "Right. When someone asks for clarification, a complete sentence makes it clear."
+      },
+      {
+        "type": "sort",
+        "say": "Does this need complete sentences, or is a short answer fine?",
+        "bins": [{"text": "Complete sentences"}, {"text": "A short answer is fine"}],
+        "items": [
+          {"text": "Giving a report to your class", "bin": 0},
+          {"text": "Telling the librarian what kind of book you need", "bin": 0},
+          {"text": "Explaining to the coach why you were late", "bin": 0},
+          {"text": "A friend asks: Want to play tag?", "bin": 1},
+          {"text": "Mom asks: Milk or water?", "bin": 1}
+        ],
+        "hints": [
+          "Does the listener need details and an explanation, or just a quick yes, no or choice?",
+          "Reports and explanations need whole thoughts. Quick questions between family and friends can have short answers."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the best way to speak during a report?",
+        "options": [{"text": "Very fast, so it's over quickly"}, {"text": "Whispering, while looking at the floor"}, {"text": "Clearly, at a steady pace, looking up at your listeners"}],
+        "answer": 2,
+        "hints": [
+          "Your listeners need to hear and follow every word. Which way helps them?",
+          "Too fast and too quiet both make it hard to follow. Which one is just right?"
+        ],
+        "praise": "Yes. Clear and steady lets everyone understand."
+      },
+      {
+        "type": "choose",
+        "say": "Your report is about how bees make honey. Which detail belongs in it?",
+        "options": [{"text": "Bees fan their wings to dry the nectar into thick honey."}, {"text": "My cousin has a red bike."}, {"text": "I had a sandwich for lunch."}],
+        "answer": 0,
+        "hints": [
+          "A relevant detail fits the topic. Which one is about making honey?",
+          "Two details are about other things. Which one tells a step in making honey?"
+        ],
+        "praise": "Right. Relevant details keep your report on topic."
+      },
+      {
+        "type": "order",
+        "say": "Put the parts of a short report in order.",
+        "items": [
+          {"text": "Greet your listeners and name your topic"},
+          {"text": "Share facts and details in order"},
+          {"text": "Sum up the main idea"},
+          {"text": "Ask: Does anyone have questions?"}
+        ],
+        "hints": [
+          "What do listeners need to hear before any facts?",
+          "When do you invite questions: before or after you finish?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You know how to give a clear report in complete sentences!",
+        "offscreen": "Tell a grown-up three facts about your research topic in complete sentences, at a steady pace."
+      }
+    ]
+  }
+}

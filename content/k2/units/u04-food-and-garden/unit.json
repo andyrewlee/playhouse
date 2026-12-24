@@ -1,0 +1,197 @@
+{
+  "id": "k2-u04",
+  "number": 4,
+  "title": "Food & Garden",
+  "theme": "Food, cooking and growing things: seeds, fruits, vegetables, the kitchen and the garden",
+  "weeks": [13, 14, 15, 16],
+  "lessons": [
+    "k2-u04-l01",
+    "k2-u04-l02",
+    "k2-u04-l03",
+    "k2-u04-l04",
+    "k2-u04-l05",
+    "k2-u04-l06",
+    "k2-u04-l07",
+    "k2-u04-l08",
+    "k2-u04-l09"
+  ],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    {"heading": "Unit check for understanding", "file": "check-for-understanding.md"}
+  ],
+  "checks": [
+    {
+      "id": "k2-u04-c01",
+      "prompt": "Robot Chef wants a... pump... kin. What does Robot Chef want? (then lem-on, ba-na-na, to-ma-to, cook-ie)\n\nYou need: Robot Chef puppet (paper bag or sock), 5 foods or syllable cards in a bag",
+      "lookFor": "Says the whole word for 4 or 5 of 5 without seeing choices first.",
+      "ifNotYet": "Blend compound words (pop-corn, cup-cake) with a very short pause, 3 minutes a day for a week; then give a choice of 2 for longer words.",
+      "standards": ["RF.K.2.b"],
+      "milestone": "blends spoken syllables into words",
+      "skills": ["pa-syllable-blend-segment"],
+      "lessons": ["k2-u04-l01"]
+    },
+    {
+      "id": "k2-u04-c08",
+      "prompt": "Count as high as you can. Let's see how tall you grow!\n\nYou need: none; optional number path 1-50",
+      "lookFor": "Counts to 40 alone, including 29 to 30 and 39 to 40.",
+      "ifNotYet": "Count to 20 every day (stairs, calendar) and the teens slowly with a finger on the number path; counting to 40 together is a stretch goal.",
+      "standards": ["K.CC.A.1"],
+      "milestone": "counts aloud to 40",
+      "skills": ["cc-rote-count"],
+      "lessons": ["k2-u04-l05"]
+    },
+    {
+      "id": "k2-u04-c02",
+      "prompt": "Clap cake. How many claps? (then apple, carrot, potato, pizza)\n\nYou need: none; optional syllable cards and beans",
+      "lookFor": "Claps 4 or 5 of 5 words correctly, saying each part with each clap, and tells how many.",
+      "ifNotYet": "Say one part, clap, stop; hand-over-hand clapping; one bean per syllable; only 1- and 2-clap words for a week.",
+      "standards": ["RF.K.2.b"],
+      "milestone": "splits and counts syllables in spoken words",
+      "skills": ["pa-syllable-blend-segment", "pa-syllable-count"],
+      "lessons": ["k2-u04-l01"]
+    },
+    {
+      "id": "k2-u04-c09",
+      "prompt": "How many seeds? (13 in a line, then 12 in a pile) So how many?\n\nYou need: about 25 dried beans, a plate",
+      "lookFor": "Counts both with one number per bean, moving the pile, and answers with the last number without recounting.",
+      "ifNotYet": "Count lines of 5 to 10, touching and moving each, every day; go back to Give me 5 games; ask What was the last number?",
+      "standards": ["K.CC.B.5", "K.CC.B.4.a", "K.CC.B.4.b"],
+      "milestone": "counts a line and a movable pile to 15 and answers how many",
+      "skills": ["cc-how-many", "cc-cardinality"],
+      "lessons": ["k2-u04-l05"]
+    },
+    {
+      "id": "k2-u04-c03",
+      "prompt": "What's this letter? What does it say? (F, f, L, l mixed with t, i, o)\n\nYou need: letter cards F f L l t i o",
+      "lookFor": "Names all 4 and says /f/ and /l/.",
+      "ifNotYet": "One letter a day with its key picture (fish, lion), the mouth in a mirror, and the flour tray; then mix.",
+      "standards": ["RF.K.1.d", "RF.K.3.a"],
+      "milestone": "names F f L l and says /f/ and /l/",
+      "skills": ["abc-letter-names-upper", "abc-letter-names-lower", "ph-consonant-sounds"],
+      "lessons": ["k2-u04-l02"]
+    },
+    {
+      "id": "k2-u04-c10",
+      "prompt": "What number is this? (8, 6, 10, 7, 9 mixed with 3 and 5) Find the card that matches this group. (7 and 9 beans)\n\nYou need: numeral cards 3 5 6 7 8 9 10, about 20 beans",
+      "lookFor": "Names 6 to 10 in mixed order and matches both groups.",
+      "ifNotYet": "Teach 2 numerals a week (6 and 7 first) with the number staircase and dot cards; play the 1-10 race board saying each landing number.",
+      "standards": ["K.CC.A.3"],
+      "milestone": "reads numerals 6 to 10 and matches them to sets",
+      "skills": ["cc-numeral-recognize"],
+      "lessons": ["k2-u04-l06"]
+    },
+    {
+      "id": "k2-u04-c04",
+      "prompt": "Pull the flower that says /e/, like egg. Pull the flower that says /r/, like rabbit. What's this letter? What does it say?\n\nYou need: letter cards on sticks in a pot of rice: E e R r i a n",
+      "lookFor": "Names all 4, says /e/ (not ee) and /r/, and picks e over i.",
+      "ifNotYet": "Teach r first, then e with a real egg; play Rabbit Hop and Elbow Bump 3 minutes a day; contrast egg and it in the mirror.",
+      "standards": ["RF.K.1.d", "RF.K.3.a", "RF.K.3.b"],
+      "milestone": "names E e R r and says short e /e/ and /r/",
+      "skills": [
+        "abc-letter-names-upper",
+        "abc-letter-names-lower",
+        "ph-consonant-sounds",
+        "ph-short-vowels"
+      ],
+      "lessons": ["k2-u04-l03"]
+    },
+    {
+      "id": "k2-u04-c11",
+      "prompt": "Make 8 in the egg carton. How many? How do you know? Quick look! How many? (flash ten-frame cards 7, 10, 9)\n\nYou need: egg carton cut to 10 cups or ten-frame mat, 10 counters, ten-frame dot cards",
+      "lookFor": "Builds 8 top row first, says 5 and 3, and names flashed frames without counting each dot.",
+      "ifNotYet": "Return to the five frame for 1 to 5, then two five frames side by side, then the ten frame with 6 and 7 only.",
+      "standards": ["K.CC.B.4.a", "K.CC.B.4.b", "K.CC.B.5"],
+      "milestone": "builds numbers to 10 on a ten frame and sees them as 5 and some more",
+      "skills": ["nbt-ten-frame", "cc-subitize"],
+      "lessons": ["k2-u04-l07"]
+    },
+    {
+      "id": "k2-u04-c05",
+      "prompt": "Fish. What's the first sound in fish? Which letter makes that sound? (8 pictures: fish, fork, lion, leaf, egg, elephant, rabbit, rocket)\n\nYou need: picture cards for f l e r, letter cards f l e r",
+      "lookFor": "Says the first sound and picks the letter for 7 or 8 of 8.",
+      "ifNotYet": "Two picture choices with the first sound stretched (Which starts with /f/: fish or sun?), then sort with 2 letters at a time.",
+      "standards": ["RF.K.2.d", "RF.K.3.a"],
+      "milestone": "hears /f/ /l/ /e/ /r/ at the start of words and matches the letter",
+      "skills": ["pa-initial-sound", "ph-consonant-sounds", "ph-short-vowels"],
+      "lessons": ["k2-u04-l02", "k2-u04-l03"]
+    },
+    {
+      "id": "k2-u04-c12",
+      "prompt": "Which is longer? How do you know? (spoon and fork) Which is taller? (two stuffed animals) Which is longer? (two equal pencils, one shifted)\n\nYou need: a spoon, a fork, 2 stuffed animals, 2 same-length pencils, a table edge",
+      "lookFor": "Lines up the ends without a reminder, picks correctly, says a longer than or taller than sentence, and finds the shifted pencils are the same.",
+      "ifNotYet": "Compare things with big differences pushed against a wall so the ends line up by themselves; practice one word (longer) for a few days.",
+      "standards": ["K.MD.A.2", "K.MD.A.1"],
+      "milestone": "compares length and height directly by lining up ends",
+      "skills": ["md-compare-direct"],
+      "lessons": ["k2-u04-l08"]
+    },
+    {
+      "id": "k2-u04-c06",
+      "prompt": "Tell me the story. What happened at the beginning? In the middle? At the end?\n\nYou need: story cards (Beginning, Middle, End), props or puppets, a story heard at least twice",
+      "lookFor": "Tells all 3 parts in order with at least one key detail each.",
+      "ifNotYet": "Retell only the beginning and end together with props, sentence by sentence; practice 2-step real-life sequences; re-read the same story 3 times in a week.",
+      "standards": ["RL.K.2"],
+      "milestone": "retells a familiar story with beginning, middle and end",
+      "skills": ["rc-retell"],
+      "lessons": ["k2-u04-l04"]
+    },
+    {
+      "id": "k2-u04-c07",
+      "prompt": "Who is the story about? Where does it happen? What was the problem? How did it get fixed?\n\nYou need: story cards Who? and Where?, the book or story",
+      "lookFor": "Answers who, where and the problem, and tells how it was fixed.",
+      "ifNotYet": "Ask one who question per page in daily reading, with a choice of 2 and the pictures in view.",
+      "standards": ["SL.K.2"],
+      "milestone": "answers questions about key details of a story read aloud",
+      "skills": ["rc-ask-answer-details"],
+      "lessons": ["k2-u04-l04"]
+    },
+    {
+      "id": "k2-u04-c13",
+      "prompt": "Which one do you like best? Why? Draw it and tell me your words.\n\nYou need: 2 or 3 small snacks or the book of the week; paper and crayons",
+      "lookFor": "Names a favorite, gives a reason with because, draws it and dictates I like ___ because ___.",
+      "ifNotYet": "Model because in daily talk (I'm wearing my coat because it's cold) and retry the taste test in a week with only 2 snacks and 2 reasons to choose from.",
+      "standards": ["W.K.1"],
+      "milestone": "draws and dictates an opinion with a reason",
+      "skills": ["wr-opinion", "wr-dictate"],
+      "lessons": ["k2-u04-l09"]
+    },
+    {
+      "id": "k2-u04-m1",
+      "prompt": "Numeral cards 1 to 10 in a row. Say: Clap banana. How many claps? Find that number. Now watermelon.\n\nYou need: numeral cards 1 to 10",
+      "lookFor": "Claps ba-na-na and wa-ter-mel-on and picks 3 and 4.",
+      "ifNotYet": "Play Syllable Snack (one bite per clap) for a week, and point to numerals on the clock or calendar.",
+      "standards": ["RF.K.2.b", "K.CC.A.3"],
+      "milestone": "claps the syllables in a food word and finds the numeral for the claps",
+      "skills": ["pa-syllable-count", "cc-numeral-recognize"],
+      "lessons": ["k2-u04-l01", "k2-u04-l06"]
+    },
+    {
+      "id": "k2-u04-m2",
+      "prompt": "A ten frame, counters in two colors, and pictures of two foods. Say: Which one do you like best, and why? Now let's ask the family: put a counter for each vote. How many votes for each?\n\nYou need: a ten frame, counters in two colors, two food pictures",
+      "lookFor": "Says which one and gives a reason (\"I like apples because they crunch\"), and tells both counts from the frame.",
+      "ifNotYet": "Ask \"Which do you like? Why?\" at snack time, and play Ten Frame Flash for a week.",
+      "standards": ["W.K.1", "K.CC.B.4.b", "K.CC.B.5"],
+      "milestone": "gives an opinion with a reason and counts the votes on a ten frame",
+      "skills": ["wr-opinion", "nbt-ten-frame", "cc-how-many"],
+      "lessons": ["k2-u04-l09", "k2-u04-l07"]
+    }
+  ],
+  "manipulativePdfs": [
+    "manipulatives/syllable-cards.pdf",
+    "manipulatives/sort-mats.pdf",
+    "manipulatives/counters.pdf",
+    "manipulatives/letter-cards.pdf",
+    "manipulatives/picture-cards.pdf",
+    "manipulatives/handwriting-paper.pdf",
+    "manipulatives/story-cards.pdf",
+    "manipulatives/number-path.pdf",
+    "manipulatives/dot-cards.pdf",
+    "manipulatives/numeral-cards.pdf",
+    "manipulatives/five-frame.pdf",
+    "manipulatives/race-board.pdf",
+    "manipulatives/ten-frame.pdf",
+    "manipulatives/position-cards.pdf",
+    "manipulatives/shape-cards.pdf"
+  ]
+}

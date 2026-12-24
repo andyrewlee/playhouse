@@ -1,0 +1,146 @@
+{
+  "id": "g3-l02-l03",
+  "order": 3,
+  "title": "Root words and word families",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.3.4.c"],
+  "objective": "Your child uses a root word they know as a clue to a new word in the same family, such as company and companion, sign and signature, or create and creature. They find the shared root even when the spelling changes a little, say how the meanings connect, and check that two words that only look alike really are family.",
+  "objectiveChild": "I can use a root word I know to work out a new word in the same word family.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Index cards",
+    "A marker",
+    "Five paper plates or sheets of paper",
+    "A large sheet of paper",
+    "Crayons",
+    "A card your child can sign",
+    "Five envelopes",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "root word", "meaning": "The main part of a word that carries its meaning, which other words in the family share."},
+    {"word": "word family", "meaning": "A group of words that share a root and a meaning, like act, actor and action."},
+    {"word": "companion", "meaning": "Someone who spends time with you or goes along with you, like the company you keep."},
+    {"word": "signature", "meaning": "Your name written in your own special way, as your sign."},
+    {"word": "creature", "meaning": "A living thing, like an animal; something that was created."}
+  ],
+  "prerequisites": ["g3-l02-l02"],
+  "checks": [
+    {
+      "id": "g3-l02-l03-c1",
+      "prompt": "Say: 'We had company for dinner: our friends came over. On the long hike, the dog was my only companion. What does companion mean? What word helped you?'",
+      "lookFor": "Someone who is with you or keeps you company, with the root word company named as the clue.",
+      "ifNotYet": "Write company and companion one above the other and highlight comp in both. Ask, 'What does company mean? So who is your companion?' Make one word web a day for a few days.",
+      "standards": ["L.3.4.c"],
+      "milestone": "Secure: the meaning and the root word named, with no hint."
+    },
+    {
+      "id": "g3-l02-l03-c2",
+      "prompt": "Say: 'An author creates a story. In the story, a strange creature lives in the lake. What is a creature? How did the word create help?'",
+      "lookFor": "A living thing or animal, something that was created, with the link to create.",
+      "ifNotYet": "Make a create web together (creator, creative, creation, creature) and say how each word is about making. Then ask about creature again.",
+      "standards": ["L.3.4.c"],
+      "milestone": "Secure: the meaning and the link to the root, with no hint."
+    },
+    {
+      "id": "g3-l02-l03-c3",
+      "prompt": "Write music, musician, musical and mushroom on cards. Say: 'Which word is not in the music family? How do you know?'",
+      "lookFor": "Mushroom, because its meaning has nothing to do with music; the letters only look alike.",
+      "ifNotYet": "For each word ask, 'Is this word about music?' Practice spotting look-alikes for a few days: ant and antelope, car and carpet.",
+      "standards": ["L.3.4.c"],
+      "milestone": "Secure: picks mushroom and explains with meaning, not just spelling."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-l02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Root words and word families",
+        "instructions_parent": "Read each item aloud if that helps. Your child circles right on the page for 1 and 8, draws the word web for 9 in the box and writes the other answers on the lines.",
+        "items": [
+          {"type": "problem", "text": "Circle the root word: actor, reaction, active. What root do they share?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Wen and Rafael have been friends since kindergarten, and their friendship is still strong. You know friend. What does friendship mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Grandma Aisha grew up on a farm, and she tells stories about her childhood there. You know child. What does childhood mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "At Rafael's birthday party, a magician pulled a coin from behind his ear. You know magic. What is a magician?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A cyclist rode past us on the trail. What is a cyclist?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The crossing guard gave a signal to stop. How is signal like sign?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "You know govern, which means to run a country, state or town. What is a governor?", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Which word is not in the family of car? (Hint: a carport is a roof to park a car under.)", "choices": ["carpet", "cars", "carport"]},
+          {"type": "problem", "text": "Make a word web for play with at least four family words.", "answer": "space", "space": 1.6},
+          {"type": "problem", "text": "I took my aunt's companion, a small brown dog, for a walk. Who or what was the companion, and how do you know what the word means?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Words in a family share a root word and a meaning. If you know one word in the family, it can help you with the others.", "show": {"text": "act: actor, action, react"}},
+      {
+        "type": "choose",
+        "say": "We had company for dinner: our friends came to visit. On the long hike, the dog was my only companion. What does companion mean?",
+        "options": [{"text": "someone who is with you"}, {"text": "a kind of dinner"}, {"text": "a long walk"}],
+        "answer": 0,
+        "hints": ["Companion and company share a root. What does it mean to have company?", "If friends who visit are company, who is a companion on a hike?"],
+        "praise": "Yes. You used company to work out companion."
+      },
+      {
+        "type": "choose",
+        "say": "You know sign. Please write your signature at the bottom of the card. What is a signature?",
+        "options": [{"text": "a road sign"}, {"text": "a song"}, {"text": "your name written in your own way"}],
+        "answer": 2,
+        "hints": ["Signature has the root sign in it. What do you do when you sign a card?", "When you sign something, what do you write?"],
+        "praise": "Right. When you sign your name, you write your signature."
+      },
+      {
+        "type": "sort",
+        "say": "Sort each word into its word family.",
+        "bins": [{"text": "act family"}, {"text": "cycle family"}],
+        "items": [
+          {"text": "actor", "bin": 0},
+          {"text": "bicycle", "bin": 1},
+          {"text": "action", "bin": 0},
+          {"text": "recycle", "bin": 1},
+          {"text": "react", "bin": 0}
+        ],
+        "hints": ["Find the root inside each word: act or cycle.", "Bicycle has cycle at the end. Actor has act at the start."],
+        "praise": "Nice sorting. You found the root in each word."
+      },
+      {
+        "type": "choose",
+        "say": "Eating vegetables helps keep you healthy. Which root word helps you with healthy?",
+        "options": [{"text": "heat"}, {"text": "heal"}, {"text": "help"}],
+        "answer": 1,
+        "hints": ["Look for a word hiding at the start of healthy.", "Heal means to get well. Healthy means being well."],
+        "praise": "Yes. Heal and health are in the same family, even though they sound a little different."
+      },
+      {
+        "type": "choose",
+        "say": "Which word is not in the music family?",
+        "options": [{"text": "musician"}, {"text": "mushroom"}, {"text": "musical"}],
+        "answer": 1,
+        "hints": ["Ask yourself about each word: is it about music?", "A musician plays music. A musical is a show with songs. What is a mushroom?"],
+        "praise": "Right. Mushroom only looks like music. Family words share a meaning, not just letters."
+      },
+      {
+        "type": "choose",
+        "say": "You know create. In the story, a strange creature lived at the bottom of the lake. What is a creature?",
+        "options": [{"text": "a living thing, like an animal"}, {"text": "a kind of boat"}, {"text": "a lake"}],
+        "answer": 0,
+        "hints": ["Creature has create in it. Who or what lives at the bottom of a lake?", "A creature is something that was created and is alive. Which choice is alive?"],
+        "praise": "Yes. Create helped you work out creature."
+      },
+      {
+        "type": "choose",
+        "say": "We were pleased with the pleasant spring weather. Which word means nice and enjoyable?",
+        "options": [{"text": "pleated"}, {"text": "plenty"}, {"text": "pleasant"}],
+        "answer": 2,
+        "hints": ["Look for the word in the please family.", "Pleased and pleasant share a root. Which word is in the sentence?"],
+        "praise": "Right. Please, pleased and pleasant are one family."
+      },
+      {"type": "done", "say": "You used root words you know to unlock new words!", "offscreen": "Pick a root word, like play or friend, and see how many family words your family can name at dinner."}
+    ]
+  }
+}

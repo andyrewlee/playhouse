@@ -1,0 +1,172 @@
+{
+  "id": "g4-w02-l04",
+  "order": 4,
+  "title": "Transitions and a conclusion that follows from the events",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.4.3.c", "W.4.3.e"],
+  "objective": "Your child uses a variety of transition words and phrases to manage the order of events in a story: to move ahead in time (the next morning, for the next three days), to show something sudden (without warning, just as), and to switch to another place at the same time (meanwhile, back at home). Your child ends the story with a conclusion that follows from the events told, so the ending grows out of what the characters did and learned, not out of nowhere.",
+  "objectiveChild": "I can use different transitions to show when and where things happen, and end my story in a way that follows from the events.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The model story The Bridge and its three weak endings in this lesson, copied or printed in large type",
+    "Your child's unit story draft from lessons 2 and 3",
+    "12 index cards",
+    "A marker",
+    "3 bowls or cups",
+    "A highlighter",
+    "A colored pencil",
+    "Lined paper",
+    "A pencil",
+    "A handful of buttons or coins",
+    "Two or three picture books or short chapter books"
+  ],
+  "vocabulary": [
+    {"word": "transition", "meaning": "A word or phrase that carries the reader from one event to the next and shows when or where it happens, like the next morning or meanwhile."},
+    {"word": "meanwhile", "meaning": "A transition that means at the same time, somewhere else. It lets the story switch to another place."},
+    {"word": "sequence", "meaning": "The order that events happen in."},
+    {"word": "conclusion", "meaning": "The ending of a story. A good one follows from the events: it shows how things turned out and how the characters were changed by what happened."},
+    {"word": "follow from", "meaning": "To grow out of what came before. An ending that follows from the events makes sense because of what the characters did."}
+  ],
+  "prerequisites": ["g4-w02-l03", "g4-w02-l01"],
+  "checks": [
+    {
+      "id": "g4-w02-l04-c1",
+      "prompt": "Say: 'Write these events as a short story, with a different transition for each one. One transition must jump ahead in time, one must show something sudden, and one must switch to another place with meanwhile or a phrase like it. The family packs the car for a camping trip. They drive for four hours. A tire goes flat. Grandma, at home, gets a phone call from them. They fix the tire and reach the campsite after dark.'",
+      "lookFor": "Five different transitions that fit, such as 'Early Saturday morning', 'For the next four hours', 'All of a sudden', 'Meanwhile, back at home' and 'By the time they reached the campsite', with a time jump, a sudden event and a switch of place all managed clearly.",
+      "ifNotYet": "Lay out the transition cards in their three groups (time, sudden, somewhere else). For each event, ask 'Does this happen later, suddenly, or somewhere else at the same time?' Your child picks a card from the matching group.",
+      "standards": ["W.4.3.c"],
+      "milestone": "Uses a variety of transitions to manage time jumps, sudden events and switches of place, without help."
+    },
+    {
+      "id": "g4-w02-l04-c2",
+      "prompt": "Read aloud: 'Nico wanted to win the school spelling bee. He studied hard but always rushed. At the bee, he got the word necessary and rushed. He spelled it with one s. He was out in the third round.' Say: 'Write a conclusion that follows from these events. No new problem and no rescue from nowhere.'",
+      "lookFor": "A conclusion that grows out of the events: Nico doesn't win, and the ending shows what he learned or how he changed (he slows down, he studies the word, he cheers on the winner, he plans for next year). No dream, no sudden prize and no new problem.",
+      "ifNotYet": "Ask three questions: 'How did it turn out? What did Nico learn from rushing? What does he do or think now because of it?' Your child writes one sentence for each answer.",
+      "standards": ["W.4.3.e"],
+      "milestone": "Writes a conclusion that follows from the events told, without help."
+    },
+    {
+      "id": "g4-w02-l04-c3",
+      "prompt": "Say: 'Finish your unit story. Use at least five different transitions, including one that jumps in time and one that switches place or shows something sudden. Then write a conclusion that follows from your events.'",
+      "lookFor": "The whole story in order with at least five different transitions (not only then and next), at least one time jump and one switch of place or sudden event, and a conclusion that grows out of the plan's events and shows how things turned out and what changed.",
+      "ifNotYet": "Highlight every then, and then and next in the draft. Your child swaps each one for a transition card that fits. For the ending, ask 'What did your character learn or change because of what happened?' and write that.",
+      "standards": ["W.4.3.c", "W.4.3.e"],
+      "milestone": "Finishes a story with varied transitions and a conclusion that follows from the events."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-w02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Transitions and a conclusion that follows from the events",
+        "instructions_parent": "Read each item aloud if it helps. Your child circles an answer or writes on the lines, as the item says. Problem 8 is done with your child's own unit story, read aloud to you.",
+        "items": [
+          {"type": "choice", "text": "Name the group: \"Just as Keiko reached the front door, the lights went out.\"", "choices": ["time", "sudden", "somewhere else"]},
+          {"type": "choice", "text": "Name the group: \"Meanwhile, back at the school, Coach Abara was still waiting.\"", "choices": ["time", "sudden", "somewhere else"]},
+          {"type": "choice", "text": "Pick the transition that skips ahead.", "choices": ["right then", "two weeks later", "at that moment"]},
+          {"type": "problem", "text": "Fill the blank with a transition: \"Mira was waiting at the bus stop in the rain. ___, her bus was stuck behind a broken-down truck three blocks away.\"", "answer": "none"},
+          {"type": "problem", "text": "Rewrite with three different transitions and no then: \"We woke up at the cabin. Then we ate pancakes. Then the power went out. Then we played cards by candlelight.\"", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "What is wrong with this ending? \"Zoe's team lost the soccer game because no one passed the ball. Then aliens landed on the field. The end.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Write a conclusion that follows for this story: \"Luis forgot his lines in the school play. His friend whispered the first word from behind the curtain. Luis remembered the rest.\"", "answer": "lines", "lines": 4},
+          {"type": "oral", "text": "Read your unit story aloud from start to finish. Count your different transitions and check that your conclusion follows from your events. Fix one thing."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read The Bridge together before this game. Your child picks transitions that switch place, show something sudden and jump ahead in time, puts transitions in story order and sorts endings that follow from the events from ones that don't.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Transitions carry the reader from event to event. Some jump ahead in time, some show something sudden, and some switch to another place.",
+        "show": {"text": "The next morning   Without warning   Meanwhile, upstairs"}
+      },
+      {
+        "type": "choose",
+        "say": "Omar was gluing sticks in the kitchen. ___, his sister was finishing her homework. Which transition fits?",
+        "options": [{"text": "Meanwhile, upstairs"}, {"text": "The next morning"}, {"text": "Finally"}],
+        "answer": 0,
+        "hints": [
+          "Lena is doing her homework at the same time, in a different place. Which transition means at the same time, somewhere else?",
+          "The next morning jumps ahead. Finally is for the end. Which one is left?"
+        ],
+        "praise": "Yes! Meanwhile, upstairs switches to Lena at the same moment."
+      },
+      {
+        "type": "choose",
+        "say": "Which transition shows that something happens suddenly?",
+        "options": [{"text": "For the next three days"}, {"text": "Without warning"}, {"text": "That evening"}],
+        "answer": 1,
+        "hints": [
+          "Something sudden happens with no time to get ready. Which phrase sounds like a surprise?",
+          "Two choices tell when. Which one tells that it was unexpected?"
+        ],
+        "praise": "Right. Without warning tells the reader something surprising is about to happen."
+      },
+      {
+        "type": "choose",
+        "say": "Omar worked on his bridge every night. Which transition shows a jump of several days?",
+        "options": [{"text": "Just then"}, {"text": "Meanwhile"}, {"text": "For the next three days"}],
+        "answer": 2,
+        "hints": [
+          "A time jump skips ahead. Which choice covers more than one day?",
+          "Just then and meanwhile are about one moment. Which one tells how many days?"
+        ],
+        "praise": "Yes. For the next three days skips through the boring parts so the story can move on."
+      },
+      {
+        "type": "order",
+        "say": "Put these sentences in story order. Use the transitions as clues.",
+        "items": [
+          {"text": "On Monday afternoon, Ms. Patel held up a single craft stick."},
+          {"text": "That evening, Omar started gluing sticks into flat rows."},
+          {"text": "By Wednesday, the bridge stretched between two stacks of books."},
+          {"text": "Without warning, the middle sagged and cracked."},
+          {"text": "The next morning, he carried his new bridge to school."}
+        ],
+        "hints": [
+          "Find the transition that starts the week.",
+          "Each transition tells when. Which comes first: that evening, by Wednesday or the next morning?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which endings follow from the events of The Bridge?",
+        "bins": [{"text": "Follows from the events"}, {"text": "Doesn't follow"}],
+        "items": [
+          {"text": "On the bus, Omar counted the triangles on the river bridge and began planning next year's bridge.", "bin": 0},
+          {"text": "Omar thanked Lena for the idea about triangles.", "bin": 0},
+          {"text": "Then Omar woke up. It had all been a dream.", "bin": 1},
+          {"text": "Suddenly, a famous builder gave Omar a gold trophy.", "bin": 1}
+        ],
+        "hints": [
+          "An ending that follows grows out of what Omar did and learned. Is the triangle idea in the ending?",
+          "A dream or a prize from nowhere doesn't come from the events. Sort those as doesn't follow."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the best conclusion for The Day Pepper Got Out?",
+        "options": [
+          {"text": "The end."},
+          {"text": "Now Maya checks the latch twice every time, and Pepper still pulls toward the bakery hoping for a roll."},
+          {"text": "Then Maya got a new bike for her birthday."}
+        ],
+        "answer": 1,
+        "hints": [
+          "A conclusion that follows ties back to the problem. What was Maya's mistake?",
+          "Which ending mentions the gate and the bakery from the story?"
+        ],
+        "praise": "Right. It shows what Maya learned from the open gate and links back to the bakery."
+      },
+      {
+        "type": "done",
+        "say": "You managed the order of events and ended in a way that follows!",
+        "offscreen": "Tell a grown-up about your day using three different transitions, like that morning, all of a sudden and meanwhile."
+      }
+    ]
+  }
+}

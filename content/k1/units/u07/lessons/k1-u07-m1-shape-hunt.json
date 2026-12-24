@@ -1,0 +1,117 @@
+{
+  "id": "k1-u07-m1",
+  "order": 1,
+  "title": "Shape Hunt",
+  "strand": "math",
+  "domain": "shapes",
+  "week": 25,
+  "standards": ["K.G.A.1", "K.G.A.2"],
+  "skills": ["geo-shapes-in-world", "geo-shape-attributes"],
+  "foundations": ["P-MATH 9"],
+  "objective": "Finds circles, squares and triangles of different sizes and turns around the house.",
+  "objectiveChild": "A triangle is still a triangle when it's tiny or tipped over. Let's hunt for shapes!",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "Shape cards (to print)",
+    "a basket or bag for the hunt",
+    "a sticky note",
+    "household objects with clear shapes",
+    "feelings faces (to print)",
+    "music and pose cards (to print)",
+    "crayons"
+  ],
+  "manipulatives": ["shape-cards", "pose-cards", "feelings-faces"],
+  "vocabulary": ["circle", "square", "triangle", "turn", "corner", "big", "little"],
+  "review": ["k1-u02-m1", "k1-u02-m2", "k1-u03-m1", "k1-u04-m1"],
+  "prerequisites": ["k1-u02-m1", "k1-u02-m2", "k1-u03-m1", "k1-u04-m1"],
+  "checks": [
+    {
+      "id": "k1-u07-m1-check",
+      "prompt": "Run it during play on a review day. Lay out 4 cards in their usual position: a big triangle, a small triangle, a square and a circle. Say: \"Can you give me all the triangles?\" Another day, ask for the circles or the squares.",
+      "lookFor": "your child gives both triangles, big and small, on their own, and leaves the others.",
+      "ifNotYet": "Not yet looks like: your child gives only the big one, or adds the square. Hunt only triangles for a week, counting corners together. Turned shapes are shown and talked about, not scored at K1. Keep the skill in review at 1, 3, 7 and 14 days.",
+      "standards": ["K.G.A.1", "K.G.A.2"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u07-m1.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Shapes in the Garden",
+        "skill_ids": ["geo-shapes-in-world", "geo-shape-attributes"],
+        "instruction_for_parent": "Find the shapes in each box together. Your child colors the triangles yellow and the circles red. Leave the impostor white. Talk about big, little and turned.",
+        "layout": "grid",
+        "items": [
+          {"pictures": ["triangle-big", "triangle-turned"], "task": "color both triangles"},
+          {"pictures": ["circle-big", "circle-small"], "task": "color both circles"},
+          {"pictures": ["circle", "oval"], "task": "color the circle, not the egg shape"},
+          {"pictures": ["clock", "box"], "task": "find the circle and color it red"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. Today shapes are big, little and turned. Hold up a real triangle first.",
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Tap the little circle.",
+        "hints": [
+          "Hmm, let's look again.",
+          "A circle is round all the way. Which one?",
+          "This one is round. Tap the little circle."
+        ],
+        "praise": "You found the little circle. Little circles are still circles.",
+        "parentCard": "Ask: Is it big or little?",
+        "options": [{"token": "circle-small"}, {"token": "square-big"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Tap the triangle.",
+        "hints": [
+          "Hmm, let's look again.",
+          "A triangle has three corners. Count them.",
+          "This one has three corners. Tap the triangle."
+        ],
+        "praise": "You found the triangle, even upside down.",
+        "parentCard": "Ask: How many corners does it have?",
+        "options": [{"token": "square-big"}, {"token": "triangle-turned"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Which one is a circle?",
+        "hints": [
+          "Hmm, let's look again.",
+          "One is round all the way. One is stretched.",
+          "This one is round all the way. Tap the circle."
+        ],
+        "praise": "You spotted the real circle. The egg shape is stretched.",
+        "parentCard": "Ask: Why is the egg shape not a circle?",
+        "options": [{"shape": "oval"}, {"token": "circle-big"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Find the circle shape.",
+        "hints": [
+          "Hmm, let's look again.",
+          "Which one is round?",
+          "The clock is a circle. Tap the clock."
+        ],
+        "praise": "You found a circle in a real thing. The clock is round.",
+        "parentCard": "Now find a real circle at home.",
+        "options": [{"picture": "clock"}, {"picture": "box"}],
+        "answer": 0
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's hunt for shapes at home.",
+        "offscreen": "Garden shape hunt"
+      }
+    ]
+  }
+}

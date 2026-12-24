@@ -1,0 +1,152 @@
+{
+  "id": "g4-m12-l05",
+  "order": 5,
+  "title": "Angles add up",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.MD.C.7", "MP7"],
+  "objective": "Your child learns that when an angle is split into parts that don't overlap, the measure of the whole angle is the sum of the measures of the parts. They build angles from paper wedges, measure the parts and the whole with a protractor to see it, and add part measures to find a whole angle.",
+  "objectiveChild": "I can find the measure of an angle by adding the measures of its parts.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Two paper plates",
+    "A marker",
+    "Scissors",
+    "A clear protractor",
+    "A ruler",
+    "Colored pencils",
+    "Sticky notes",
+    "4 index cards",
+    "Three pencils",
+    "Paper"
+  ],
+  "vocabulary": [
+    {"word": "overlap", "meaning": "When two parts cover some of the same space."},
+    {"word": "adjacent angles", "meaning": "Two angles side by side that share a vertex and a ray, with no overlap."},
+    {"word": "sum", "meaning": "The answer when you add."}
+  ],
+  "prerequisites": ["g4-m12-l03", "g4-m12-l04"],
+  "checks": [
+    {
+      "id": "g4-m12-l05-c1",
+      "prompt": "Draw a 110° angle with a ray inside it that splits it into 40° and 70°. Say: 'Measure each small angle. Then measure the whole angle. What do you notice?'",
+      "lookFor": "About 40° and 70°, and about 110° for the whole, with 'the two parts add up to the whole: 40 + 70 = 110'.",
+      "ifNotYet": "Color each part a different color, then cut the angle out and cut along the middle ray. Stack the two pieces back together edge to edge. 'Did any part disappear or get added?' Measure one split angle a day for a week, then ask again.",
+      "standards": ["4.MD.C.7"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g4-m12-l05-c2",
+      "prompt": "Say: 'An angle is made of three parts side by side with no gaps and no overlap: 25°, 30° and 45°. What does the whole angle measure? Is it more or less than a right angle?'",
+      "lookFor": "100°, because 25 + 30 + 45 = 100, so it is more than a right angle.",
+      "ifNotYet": "Draw the three parts one after another with the protractor, sharing rays, and measure the whole. Add the parts on paper and compare. Do one three-part angle a day for a week, then ask again.",
+      "standards": ["4.MD.C.7"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m12-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Angles add up",
+        "instructions_parent": "Your child writes each answer in the box or on the lines. For problem 10 they need a protractor and a ruler to draw in the space and measure.",
+        "items": [
+          {"type": "problem", "text": "Ravi cuts two slices of pie side by side, 20° and 50°. What angle do the two slices make together?", "answer": "box"},
+          {"type": "problem", "text": "A 90° wedge and a 90° wedge are put together. What angle do they make?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "An angle is split into 35° and 40°. What is the whole angle?", "answer": "box"},
+          {"type": "problem", "text": "Ingrid puts three 30° pizza slices together point to point. What angle do they make?", "answer": "box"},
+          {"type": "problem", "text": "An angle is split into three parts: 15°, 25° and 50°. What is the whole angle?", "answer": "box"},
+          {"type": "problem", "text": "Chidi's paper fan opens 45°, then opens 60° more. How far is it open now?", "answer": "box"},
+          {"type": "problem", "text": "Ravi wants two pie slices that make a square corner. Which pair works: 25° and 75°, or 25° and 65°?", "answer": "box"},
+          {"type": "problem", "text": "A 45° wedge overlaps a 90° wedge. Is the angle they make 135°? Why or why not?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name two angles that add up to 180°.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Draw an angle of 50° and then a 70° angle beside it, sharing a ray. Predict the whole angle, then measure it.", "answer": "lines", "lines": 1, "work": 1.4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "When an angle is split into parts that don't overlap, the whole angle is the sum of the parts. 30° and 60° side by side make 90°.", "show": [{"text": "30° + 60°"}, {"text": "= 90°"}]},
+      {
+        "type": "equation",
+        "say": "An angle is split into two parts that don't overlap: 30° and 45°. How big is the whole angle?",
+        "a": 30,
+        "b": 45,
+        "op": "+",
+        "options": [15, 65, 75],
+        "answer": 75,
+        "hints": [
+          "Do the parts overlap? So is the whole angle the sum of the parts?",
+          "Add the tens: 30 + 40. Then add the last 5."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A wedge of 40° and a wedge of 25° sit side by side with no gap. What does the whole angle measure?",
+        "a": 40,
+        "b": 25,
+        "op": "+",
+        "options": [15, 55, 65],
+        "answer": 65,
+        "hints": [
+          "Side by side with no gap means the parts add up. What do you add?",
+          "40 + 20 is 60. Now add the last 5."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which pair of angles, side by side, together make a right angle?",
+        "options": [{"text": "35° and 55°"}, {"text": "40° and 60°"}, {"text": "45° and 55°"}],
+        "answer": 0,
+        "hints": [
+          "A right angle is 90°. Add each pair.",
+          "35 + 55: add the tens, then the ones. Is the sum 90?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Three 30° wedges are put together point to point with no gaps. What angle do they make?",
+        "a": 3,
+        "b": 30,
+        "op": "×",
+        "options": [33, 60, 90],
+        "answer": 90,
+        "hints": [
+          "Add the wedges: 30 + 30 is 60. Add the third wedge.",
+          "3 × 3 is 9. So what is 3 × 30?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy lays a 50° wedge on top of a 60° wedge so they overlap. Teddy says the whole angle is 110°. Is Teddy right?",
+        "options": [{"text": "Yes, 50 + 60 = 110"}, {"text": "No, overlapping parts don't add to the whole"}],
+        "answer": 1,
+        "hints": [
+          "When the wedges overlap, is some of the angle counted twice?",
+          "Parts add up to the whole only when they don't overlap. Do these overlap?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A gate opens 35°, then opens 50° more. How far open is the gate now?",
+        "a": 35,
+        "b": 50,
+        "op": "+",
+        "options": [75, 85, 95],
+        "answer": 85,
+        "hints": [
+          "The second turn starts where the first one stopped. Do you add or subtract?",
+          "35 + 50: add the tens first, 30 + 50. Then add the 5."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found whole angles by adding the parts that make them.",
+        "offscreen": "Put two paper wedges side by side to make a new angle. Add their measures, then measure the new angle to check."
+      }
+    ]
+  }
+}

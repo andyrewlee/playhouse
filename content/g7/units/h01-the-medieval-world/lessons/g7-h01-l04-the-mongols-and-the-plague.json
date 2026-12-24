@@ -1,0 +1,119 @@
+{
+  "id": "g7-h01-l04",
+  "order": 4,
+  "title": "The Mongols and the plague",
+  "strand": "history",
+  "domain": "Geography",
+  "standards": ["D2.Geo.8.6-8", "D2.Geo.12.6-8"],
+  "objective": "Your child maps the dates the Black Death reached six places and finds that trade links, not distance, explain the order. They then explain how a loss of people changed wages, fields and villages.",
+  "objectiveChild": "I can explain how trade routes moved people, goods and disease, and how having fewer people changed the land.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A map of Europe and Asia to draw on",
+    "Colored pencils",
+    "Yellow and green crayons",
+    "30 cm of string",
+    "12 coins, two small markers and a die",
+    "Paper and a pencil",
+    "A phone or computer with satellite maps"
+  ],
+  "vocabulary": [
+    { "word": "khan", "meaning": "A Mongol ruler." },
+    { "word": "yam", "meaning": "The Mongol network of stations where riders could change horses." },
+    { "word": "plague", "meaning": "A disease caused by bacteria that live in rodents and their fleas." },
+    { "word": "pasture", "meaning": "Grassland for sheep, cattle or horses to graze." },
+    { "word": "land use", "meaning": "What people do with a piece of land, such as growing wheat, grazing sheep or building houses." }
+  ],
+  "prerequisites": ["g7-h01-l03", "g7-h01-l02"],
+  "checks": [
+    {
+      "id": "g7-h01-l04-c1",
+      "prompt": "Say: 'A new sickness starts in a port in Asia. Which is likely to have it first: a village two hundred miles away in the mountains, or a big port on another continent? Use what happened in the 1340s to explain.'",
+      "lookFor": "The big port, because ships or planes go there often. The Black Death reached London before the lands around Moscow because of trade by sea, not distance.",
+      "ifNotYet": "Put the six dates on a map again. For each place ask 'Who comes here, and how?' before you look at the next date.",
+      "standards": ["D2.Geo.8.6-8"],
+      "milestone": "Explains movement across the world by connections, not only distance."
+    },
+    {
+      "id": "g7-h01-l04-c2",
+      "prompt": "Say: 'After the Black Death there were far fewer people in England. Tell me what happened to wages, then to the fields, then to some of the villages.'",
+      "lookFor": "Workers were scarce, so wages rose. Some plowed land became pasture for sheep, which needs few workers. Some villages shrank and were later emptied.",
+      "ifNotYet": "Lay out six coins on six squares, take two away, and ask what the owner will do with the empty squares. Add the sheep last.",
+      "standards": ["D2.Geo.12.6-8"],
+      "milestone": "Explains how a change in population changes land use."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-h01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The Mongols and the plague",
+        "instructions_parent": "Fold up the maps and put the passage away first. Your child writes from memory. In 3, look for a reason and not only a place. In 6, look for both a right part and a missing part.",
+        "items": [
+          { "type": "problem", "text": "What did the Mongols do that made it easier to travel across Asia?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What causes plague, and what carried it from port to port?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "London was struck before the lands around Moscow, though it is much farther from Caffa. Why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a village's fields before 1348 and a hundred years or so after. Label two things that changed.", "answer": "space", "space": 2.4 },
+          { "type": "problem", "text": "Why did wages rise after the Black Death? Use *supply* or *demand*.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Maya says, \"The plague emptied Wharram Percy.\" What is right, and what is missing?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "What lie was told about Jews during the plague, and what fact showed it was false?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Young people are leaving a farming region for jobs in the city, and no one is sick. Predict two changes you'd see from an airplane after thirty years, and explain them.", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "In the 1300s one network of roads and sea routes joined China to Italy. What do you think moved along it?", "show": [{ "text": "silk" }, { "text": "ideas" }, { "text": "disease" }] },
+      {
+        "type": "order",
+        "say": "Put these places in the order the Black Death reached them.",
+        "items": [{ "text": "Caffa, on the Black Sea" }, { "text": "Messina, in Sicily" }, { "text": "London" }, { "text": "the lands around Moscow" }],
+        "hints": ["Follow the ships, not the distance.", "It left the Black Sea for Italy. Which came last, a busy port or a land far from the sea?"]
+      },
+      {
+        "type": "choose",
+        "say": "What best explains which city was struck next?",
+        "options": [{ "text": "How near it was in a straight line" }, { "text": "How many ships and traders went there" }, { "text": "How cold it was" }],
+        "answer": 1,
+        "hints": ["What were the rats and fleas riding on?", "London was far away. What did it have plenty of?"]
+      },
+      {
+        "type": "choose",
+        "say": "Why did Mongol messengers change horses at every station?",
+        "options": [{ "text": "A fresh horse kept the message moving fast" }, { "text": "To trade horses for silk" }, { "text": "The law allowed only one ride" }],
+        "answer": 0,
+        "hints": ["What happens to a horse after a day of hard riding?", "The message mattered more than the horse. How do you keep it moving?"]
+      },
+      {
+        "type": "choose",
+        "say": "After the Black Death, workers in England could ask for higher pay. Why?",
+        "options": [{ "text": "Lords had become kinder" }, { "text": "There was less land" }, { "text": "There were fewer workers" }],
+        "answer": 2,
+        "hints": ["Did the amount of land change?", "When something is scarce, what happens to its price? A wage is the price of work."]
+      },
+      {
+        "type": "sort",
+        "say": "Which use of land needs many workers, and which needs few?",
+        "bins": [{ "text": "Many workers" }, { "text": "Few workers" }],
+        "items": [
+          { "text": "plowing wheat fields", "bin": 0 },
+          { "text": "grazing sheep", "bin": 1 },
+          { "text": "harvesting by hand", "bin": 0 },
+          { "text": "land left to grow wild", "bin": 1 }
+        ],
+        "hints": ["Picture who is standing in the field.", "At one place, two shepherds watched more than a thousand sheep."]
+      },
+      {
+        "type": "choose",
+        "say": "Many Christians blamed Jews for the plague. What should have shown them it was a lie?",
+        "options": [{ "text": "Jews were dying of plague too" }, { "text": "The wells were dry" }, { "text": "Nobody was sick" }],
+        "answer": 0,
+        "hints": ["Would people poison themselves?", "The pope pointed this out in 1348. Who else was falling sick?"]
+      },
+      { "type": "done", "say": "You can explain what moves along a road, and what changes behind it.", "offscreen": "Look at a field, a lot or a building that has changed its use. Find out what it was before, and why it changed." }
+    ]
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "id": "g7-w02-l03",
+  "order": 3,
+  "title": "Precise words, sensory language and writing routinely for many purposes",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.7.3.d", "W.7.10"],
+  "objective": "Your child chooses precise words and phrases, relevant descriptive details and sensory language to capture the action and convey experiences: picking words for their exact meaning and connotation, cutting filter words like 'I saw' and keeping only details that matter in the moment. Your child also starts a routine of single-sitting quick writes for many tasks, purposes and audiences, including science and history, alongside the weeks-long unit story.",
+  "objectiveChild": "I can choose precise words, relevant details and sensory language to capture action, and I can write routinely in quick writes for many subjects, purposes and readers.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A paper bag with four or five kitchen things that have strong smells, sounds or textures",
+    "Slips of paper and a jar for subject quick write jobs",
+    "Index cards",
+    "A notebook for quick writes",
+    "A timer",
+    "A calendar page",
+    "The model stories Low Tide and Dead Air",
+    "The unit story draft from the writing folder",
+    "Lined paper",
+    "A pencil",
+    "A colored pencil"
+  ],
+  "vocabulary": [
+    {"word": "precise", "meaning": "Exact: the one word or phrase that says just what you mean, like trudged instead of went."},
+    {"word": "connotation", "meaning": "The feeling a word carries beyond its dictionary meaning. Scrawny and slim both mean thin, but they feel very different."},
+    {"word": "sensory language", "meaning": "Words that let a reader see, hear, smell, taste or feel what is happening."},
+    {"word": "relevant detail", "meaning": "A detail that matters right then: one the character would really notice, or one that helps the reader feel what the character feels."},
+    {"word": "filter word", "meaning": "A word like saw, heard, felt or noticed that puts the character between the reader and the experience."},
+    {"word": "quick write", "meaning": "A short piece written in a single sitting, usually 10 to 20 minutes, without stopping to fix things."}
+  ],
+  "prerequisites": ["g7-w02-l02"],
+  "checks": [
+    {
+      "id": "g7-w02-l03-c1",
+      "prompt": "Write this on paper: 'I went to the farmers market. I saw a lot of stuff. I heard some music. I smelled something good. It was a nice day.' Say: 'Rewrite it so a reader experiences the market. Use precise words, details from at least three senses and no filter words like saw, heard or smelled. Replace every vague word.'",
+      "lookFor": "Every vague word replaced (went, a lot of stuff, some music, something good, nice) with exact details, such as a fiddle player by the honey stand or peaches warm from the sun; at least three senses; no filter words; and details that a person there would really notice, not a pile of adjectives.",
+      "ifNotYet": "Take the vague words one at a time: 'Stuff like what? Name three things. Music like what? Who's playing?' Then ask about each sense separately. Cross out each filter word and ask 'What did you hear? Put that right in the sentence.' Try again the next day.",
+      "standards": ["W.7.3.d"],
+      "milestone": "Uses precise words, relevant details and sensory language with no filter words, without help."
+    },
+    {
+      "id": "g7-w02-l03-c2",
+      "prompt": "Say: 'A skateboarder is trying a trick for the first time and falls. Write it in three or four sentences that capture the action. Use at least three precise verbs, one detail from a sense other than sight, and choose words whose connotation shows whether the skateboarder is embarrassed or proud of trying.'",
+      "lookFor": "Three or more precise verbs that capture fast movement (such as pushed, popped, wobbled, slammed), a sound, touch or smell detail (such as the scrape of the deck on concrete), and word choices whose connotation shows the feeling (such as grinned and scrambled up, or slunk off), with the feeling shown, not named.",
+      "ifNotYet": "Act out the fall in slow motion with your child narrating each movement. For each movement, ask 'What's the exact verb?' Then ask 'Was the skater embarrassed or proud? Which word could show that?' Try again the next day.",
+      "standards": ["W.7.3.d"],
+      "milestone": "Captures action with precise verbs, sensory detail and words chosen for their connotation."
+    },
+    {
+      "id": "g7-w02-l03-c3",
+      "prompt": "Set a timer for 15 minutes. Say: 'Pull a job from the subject quick write jar. Write the task, audience and purpose at the top, then write the piece in one sitting. Keep your pencil moving and don't stop to fix spelling.'",
+      "lookFor": "Your child writes the task, audience and purpose, starts within a minute, writes steadily for the full 15 minutes and finishes a short, complete piece that fits the job and its subject (exact observations for science, details that fit the time and place for history).",
+      "ifNotYet": "Start with 8 minutes and add 2 minutes each day this week. Let your child spend one minute listing three ideas before the timer starts, and mark each quick write on the calendar.",
+      "standards": ["W.7.10"],
+      "milestone": "Writes a short piece for a given subject, task and audience in a single sitting."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-w02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Precise words, sensory language and writing routinely for many purposes",
+        "instructions_parent": "Your child writes each answer on the page; read the items aloud if that helps. For 9, set a 15-minute timer after they pull a job from the jar; for 10, have their unit story draft and a colored pencil ready.",
+        "items": [
+          {"type": "problem", "text": "Replace the vague verb with three precise ones that each tell a different story: \"The dog went across the yard.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What is the difference in connotation between \"a thin boy\" and \"a scrawny boy\"?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Rewrite without the filter words: \"I heard the door creak, and I felt a cold draft on my neck.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Which detail is relevant for a character sprinting to catch the last bus in the rain: the puddle soaking through her sneaker, or the name of the bakery across the street? Explain.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Write one sentence about a bowling alley with details from two senses other than sight.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Capture the action in one sentence with two precise verbs: \"The goalie stopped the ball.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Replace every vague word: \"The food at the party was really good, and there was a lot of stuff to do.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Revise this sentence so its figurative language is fresh instead of worn out: \"The water was as cold as ice.\"", "answer": "lines", "lines": 2},
+          {"type": "write", "text": "Pull a job from the subject quick write jar. Write the task, audience and purpose at the top, then write for 15 minutes without stopping.", "lines": 14},
+          {"type": "oral", "text": "Find the most important moment in your unit story draft. Revise it in colored pencil with at least three precise words in place of vague ones, details from at least three senses and no filter words."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Your child picks the most precise verb, sorts relevant and irrelevant details for a moment, sorts sensory details by sense, picks the version with no filter words and matches quick writes to their subjects and purposes.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Precise words, relevant details and sensory language put the reader inside the moment. Cut filter words like 'I saw' so the reader sees it directly.",
+        "show": {"text": "Not: I saw the water rising. Instead: The water climbed past my ankles."}
+      },
+      {
+        "type": "choose",
+        "say": "A runner is exhausted at the end of a long race. Which verb is the most precise for how she moves across the finish line?",
+        "options": [
+          {"text": "went"},
+          {"text": "skipped"},
+          {"text": "staggered"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which word shows tired legs that can barely hold her up?",
+          "Skipped is precise, but does it fit someone who is exhausted?"
+        ],
+        "praise": "Yes! Staggered shows exactly how an exhausted runner moves. Skipped is precise too, but its connotation is happy and bouncy, which doesn't fit."
+      },
+      {
+        "type": "sort",
+        "say": "Jonah is wading out to reach Wren as the tide comes in. Sort each detail: relevant right now, or not relevant right now.",
+        "bins": [{"text": "Relevant now"}, {"text": "Not relevant now"}],
+        "items": [
+          {"text": "The cold water climbs past his shins.", "bin": 0},
+          {"text": "His sneakers fill with water and drag.", "bin": 0},
+          {"text": "Wren is kneeling perfectly still over a pool.", "bin": 0},
+          {"text": "A sailboat with blue stripes is far out on the horizon.", "bin": 1},
+          {"text": "Jonah's favorite breakfast is waffles.", "bin": 1}
+        ],
+        "hints": [
+          "Ask: would Jonah notice this while he's rushing through cold water to reach a little kid?",
+          "A relevant detail helps the reader feel the danger or the hurry. Which details do that?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each detail by the sense it uses.",
+        "bins": [{"text": "Sound"}, {"text": "Touch"}, {"text": "Smell or taste"}],
+        "items": [
+          {"text": "Rain ticked against the one small window.", "bin": 0},
+          {"text": "A gull screamed overhead.", "bin": 0},
+          {"text": "The water was so cold it bit.", "bin": 1},
+          {"text": "The anemone's tentacles closed around her finger like a soft, sticky mitten.", "bin": 1},
+          {"text": "She could smell the cumin and the onions all over again.", "bin": 2},
+          {"text": "Her first spoonful tasted of lemon and black pepper.", "bin": 2}
+        ],
+        "hints": [
+          "Ask: would you notice this with your ears, your skin, or your nose and mouth?",
+          "Ticked and screamed are sounds. Cold and sticky are things you feel. Cumin and sour are smells and tastes."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which version has no filter words, so the reader experiences the moment directly?",
+        "options": [
+          {"text": "I heard the door slam, and I felt the floor shake."},
+          {"text": "I noticed that the door slammed and I could feel the floor shaking."},
+          {"text": "The door slammed, and the floor shook under my feet."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Filter words are words like heard, felt, noticed and could feel. Which version has none of them?",
+          "Which version puts the slam and the shake right in front of the reader?"
+        ],
+        "praise": "Right. With the filters gone, the reader hears the slam and feels the floor shake for themselves."
+      },
+      {
+        "type": "choose",
+        "say": "Which quick write job is a history task?",
+        "options": [
+          {"text": "Write a diary entry by a twelve-year-old arriving at Ellis Island in 1907."},
+          {"text": "Watch an ice cube melt for five minutes and record exactly what happens."},
+          {"text": "Write a thank-you note to your soccer coach."}
+        ],
+        "answer": 0,
+        "hints": [
+          "History writing is about people and events in the past. Which job asks you to imagine someone in a real time and place?",
+          "Which job names a year and a real place where people arrived?"
+        ],
+        "praise": "Yes. A history quick write puts you in a real time and place, so the details have to fit 1907, not today."
+      },
+      {
+        "type": "done",
+        "say": "You chose words like a writer who means every one!",
+        "offscreen": "Pick something in your kitchen and tell a grown-up about it using one sense other than sight and one precise verb."
+      }
+    ]
+  }
+}

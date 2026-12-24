@@ -1,0 +1,160 @@
+{
+  "id": "g8-m05-l03",
+  "order": 3,
+  "title": "Solving systems by substitution",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.EE.C.8.b", "MP7"],
+  "objective": "Your child solves systems of two linear equations algebraically by substitution. When both equations give y, they set the two expressions equal (3x − 5 = x + 7). When one equation gives one variable, they replace that variable in the other equation (x + 2x = 18). They solve the one-variable equation, use it to find the other variable, write the answer as an ordered pair and check it in both equations, including systems with negative numbers and fractions that a graph can only estimate.",
+  "objectiveChild": "I can solve a system by substituting one equation into the other, find both x and y, and check the pair in both equations.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Three identical paper cups or mugs",
+    "About 30 dry beans",
+    "An envelope or a sock",
+    "Index cards",
+    "Sticky notes",
+    "A marker",
+    "Two dice",
+    "Paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "substitution", "meaning": "Replacing a variable with an expression or number that is equal to it, such as putting 2x in place of y when y = 2x."},
+    {"word": "expression", "meaning": "Numbers, variables and operations without an equal sign, such as 3x − 5."},
+    {"word": "solve algebraically", "meaning": "Find the exact solution by working with the equations instead of reading a graph."},
+    {"word": "check by substitution", "meaning": "Put the solution's x and y into each original equation to make sure both are true."}
+  ],
+  "prerequisites": ["g8-m05-l02"],
+  "checks": [
+    {
+      "id": "g8-m05-l03-c1",
+      "prompt": "Say: 'Solve the system y = 2x + 5 and y = 5x − 4. Check your answer.'",
+      "lookFor": "(3, 11). Your child sets 2x + 5 = 5x − 4, gets 9 = 3x and x = 3, then y = 2 × 3 + 5 = 11, and checks 5 × 3 − 4 = 11.",
+      "ifNotYet": "Ask 'Both equations say what y is. If y equals both, what can you say about 2x + 5 and 5x − 4?' Write the new equation together, then let your child solve it. Practice one 'y = and y =' system a day for a week.",
+      "standards": ["8.EE.C.8.b"],
+      "milestone": "All checks right on one day, each answer an ordered pair checked in both equations."
+    },
+    {
+      "id": "g8-m05-l03-c2",
+      "prompt": "Say: 'Solve x + y = 20 and y = 3x.'",
+      "lookFor": "(5, 15). Your child replaces y with 3x: x + 3x = 20, so 4x = 20 and x = 5; then y = 3 × 5 = 15. Check: 5 + 15 = 20.",
+      "ifNotYet": "Cover y in x + y = 20 with a sticky note that says 3x. Ask 'What equation do you see now?' Practice one system like this a day for a week.",
+      "standards": ["8.EE.C.8.b"],
+      "milestone": "All checks right on one day, each answer an ordered pair checked in both equations."
+    },
+    {
+      "id": "g8-m05-l03-c3",
+      "prompt": "Say: 'Solve x = 2y + 1 and 3x − 4y = 9. Tell me why you replaced the variable you chose.'",
+      "lookFor": "(7, 3). Your child replaces x with 2y + 1: 3(2y + 1) − 4y = 9, so 6y + 3 − 4y = 9, 2y = 6 and y = 3; then x = 2 × 3 + 1 = 7. Check: 21 − 12 = 9. They explain that the first equation already says what x is.",
+      "ifNotYet": "Write 3( ) − 4y = 9 and have your child write 2y + 1 inside the parentheses. Distribute together, then let your child finish. Practice one system with parentheses a day for a week.",
+      "standards": ["8.EE.C.8.b", "MP7"],
+      "milestone": "All checks right on one day, each answer an ordered pair checked in both equations."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m05-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Solving systems by substitution",
+        "instructions_parent": "Your child solves each system by substitution in the work space, writes the answer as an ordered pair in the box and checks it in both equations.",
+        "items": [
+          {"type": "problem", "text": "Olu is 4 years older than his cousin Ingrid and 3 times her age. Let x be Ingrid's age and y be Olu's: y = x + 4 and y = 3x. How old is each?", "answer": "box", "box_width": 1.4, "work": 1.0},
+          {"type": "problem", "text": "y = 4x − 1 and y = 2x + 7", "answer": "box", "box_width": 1.4, "work": 1.0},
+          {"type": "problem", "text": "Rafael's class counted 15 pet cats and dogs, with twice as many dogs as cats. With x cats and y dogs, x + y = 15 and y = 2x. How many of each?", "answer": "box", "box_width": 1.4, "work": 1.0},
+          {"type": "problem", "text": "At a cafe, a juice costs $3 less than a sandwich: y = x − 3, with x the sandwich price and y the juice price. Two sandwiches and a juice cost $12: 2x + y = 12. Find both prices.", "answer": "box", "box_width": 1.4, "work": 1.0},
+          {"type": "problem", "text": "x = 3y and x + 2y = 25", "answer": "box", "box_width": 1.4, "work": 1.0},
+          {"type": "problem", "text": "y = −x + 2 and 4x + y = −7", "answer": "box", "box_width": 1.4, "work": 1.0},
+          {"type": "problem", "text": "y = (1/3)x + 2 and y = x − 4", "answer": "box", "box_width": 1.4, "work": 1.0},
+          {"type": "problem", "text": "y = 0.5x + 1 and y = 2x − 2", "answer": "box", "box_width": 1.4, "work": 1.0},
+          {"type": "problem", "text": "Tavita paid $11 for 2 notebooks and a pen, and a notebook costs $1 more than a pen: 2x + y = 11 and x − y = 1. First solve one equation for a variable, then find both prices.", "answer": "box", "box_width": 1.4, "work": 1.0},
+          {"type": "problem", "text": "Nkechi solved y = 2x + 1 and y = x + 5 by writing 2x + 1 = 5, so x = 2. Find Nkechi's mistake and solve the system.", "answer": "lines", "lines": 1, "work": 1.0}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "If y = 3x − 5 and y = x + 7, then 3x − 5 and x + 7 are the same number. Set them equal, solve for x, then find y.", "show": [{"text": "3x − 5 = x + 7"}, {"text": "2x = 12, so x = 6"}, {"text": "y = 6 + 7 = 13, so (6, 13)"}]},
+      {
+        "type": "equation",
+        "say": "Solving a system, you reached 2x = 12. Divide both sides by 2. What is x?",
+        "a": 2,
+        "b": 6,
+        "op": "×",
+        "unknown": "b",
+        "options": [5, 6, 10],
+        "answer": 6,
+        "hints": [
+          "2 times what number makes 12?",
+          "Count by 2s up to 12. How many 2s did you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solve the system y = 2x and x + y = 18.",
+        "options": [{"text": "(12, 6)"}, {"text": "(9, 9)"}, {"text": "(6, 12)"}, {"text": "(6, 18)"}],
+        "answer": 2,
+        "hints": [
+          "Replace y in x + y = 18 with 2x. What equation do you get?",
+          "x + 2x is 3x. Solve 3x = 18, then double x to find y."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solve the system x = y + 4 and 2x + 3y = 23.",
+        "options": [{"text": "(3, 7)"}, {"text": "(4, 5)"}, {"text": "(8, 4)"}, {"text": "(7, 3)"}],
+        "answer": 3,
+        "hints": [
+          "The first equation says what x is. Put y + 4 in place of x: 2(y + 4) + 3y = 23.",
+          "That gives 5y + 8 = 23. Find y, then add 4 to get x."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solve the system y = −2x + 1 and 3x + y = 4.",
+        "options": [{"text": "(3, −5)"}, {"text": "(−3, 7)"}, {"text": "(1, −1)"}, {"text": "(3, 5)"}],
+        "answer": 0,
+        "hints": [
+          "Replace y in 3x + y = 4 with −2x + 1. What do 3x and −2x make together?",
+          "x + 1 = 4 gives x. Then put x into y = −2x + 1, and watch the sign."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps for solving y = (1/2)x + 3 and y = −x + 9 in order.",
+        "items": [
+          {"text": "Set the two expressions for y equal: (1/2)x + 3 = −x + 9."},
+          {"text": "Add x to both sides: (3/2)x + 3 = 9."},
+          {"text": "Subtract 3 and divide by 3/2: x = 4."},
+          {"text": "Find y: −4 + 9 = 5, so the solution is (4, 5)."}
+        ],
+        "hints": [
+          "First make one equation with only x in it.",
+          "Gather the x terms on one side before you undo the plus 3. Finding y comes last."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy solved y = x + 2 and x + y = 10 and said the answer is 4. What is missing?",
+        "options": [
+          {"text": "Nothing. A system's answer is one number."},
+          {"text": "The value of y. With x = 4, y = 6, so the solution is (4, 6)."},
+          {"text": "Teddy should have said 10."}
+        ],
+        "answer": 1,
+        "hints": [
+          "A solution of a system is an ordered pair. How many numbers are in an ordered pair?",
+          "Teddy found x. Put x into y = x + 2 to find the other number."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You solved systems by substitution, found both x and y, and checked each pair.",
+        "offscreen": "Ask a grown-up two clues about two secret numbers, such as 'the second is 3 times the first, and they add to 24'. Write the system and solve it by substitution."
+      }
+    ]
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "id": "g1-m05-l07",
+  "order": 7,
+  "title": "Compare groups in a chart",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["1.MD.C.4", "MP2"],
+  "objective": "Your child reads a chart with up to three groups and answers comparing questions: how many more are in one group than another, and how many fewer. They match up the rows, find the extra, and write a subtraction or an addition with a missing number to show it.",
+  "objectiveChild": "I can read a chart and tell how many more or how many fewer.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A sheet of paper with a three-row chart of same-size boxes",
+    "About 20 dried beans",
+    "About 10 buttons, or beans in a second color",
+    "Index cards",
+    "The charts from the last lesson",
+    "Crayons",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "how many more", "meaning": "How many extra one group has, after you match it up with a smaller group."},
+    {"word": "how many fewer", "meaning": "How many a smaller group is missing to be the same as a bigger group."},
+    {"word": "compare", "meaning": "Look at two groups to see which has more and by how many."}
+  ],
+  "prerequisites": ["g1-m05-l06", "g1-m01-l06"],
+  "checks": [
+    {
+      "id": "g1-m05-l07-c1",
+      "prompt": "Draw a chart: Cats 7, Dogs 4, Fish 2. Say: 'How many more children chose cats than dogs? How do you know?'",
+      "lookFor": "3, found by matching the rows box by box and counting the extra cats, or by 7 - 4 = 3 or 4 + 3 = 7.",
+      "ifNotYet": "Play Match and Count (in this lesson's hands-on activities) with counters in two rows for a few days, drawing a line from each counter to its partner.",
+      "standards": ["1.MD.C.4"],
+      "milestone": "Both checks right on one day, with a way to show the answer."
+    },
+    {
+      "id": "g1-m05-l07-c2",
+      "prompt": "Using the same chart, say: 'How many fewer children chose fish than dogs? How many children answered in all?'",
+      "lookFor": "2 fewer (4 - 2 = 2), and 13 in all (7 + 4 + 2).",
+      "ifNotYet": "Ask one question at a time on a new chart each day for a week: first 'how many fewer', then 'how many in all', pointing to the rows each question uses.",
+      "standards": ["1.MD.C.4"],
+      "milestone": "Both checks right on one day, with a way to show the answer."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-m05-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Compare groups in a chart",
+        "instructions_parent": "Read each question aloud. Your child answers by looking at the weather chart and counting or comparing the rows, then writes the answer in the box or circles it.",
+        "items": [
+          {"type": "info", "text": "Dalia kept track of the weather for 15 days. Each picture is one day.", "visual": {"kind": "picture-graph", "labels": ["Sunny", "Cloudy", "Rainy"], "values": [8, 5, 2], "each": 1, "title": "Our weather"}},
+          {"type": "problem", "text": "How many cloudy days were there?", "answer": "box"},
+          {"type": "choice", "text": "Which weather happened the most?", "choices": ["sunny", "cloudy", "rainy"]},
+          {"type": "problem", "text": "How many more sunny days than cloudy days?", "answer": "box"},
+          {"type": "problem", "text": "How many fewer rainy days than cloudy days?", "answer": "box"},
+          {"type": "problem", "text": "How many more sunny days than rainy days?", "answer": "box"},
+          {"type": "problem", "text": "How many days were cloudy or rainy?", "answer": "box"},
+          {"type": "problem", "text": "How many days are in the chart in all?", "answer": "box"},
+          {"type": "equation", "expression": "___ ___ ___ = ___", "text": "Write a number sentence for question 3."},
+          {"type": "problem", "text": "Over the next 10 days, Kenji counted 4 sunny days and 4 rainy days. How many more sunny days than rainy days?", "answer": "box"},
+          {"type": "problem", "text": "Kenji's winter chart shows 6 snowy days. There were 3 fewer icy days than snowy days. How many icy days?", "answer": "box"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To find how many more, match the rows and count the extra.", "show": {"text": "Cats 7, Dogs 4"}},
+      {
+        "type": "equation",
+        "say": "The chart shows 7 cats and 4 dogs. How many more cats than dogs?",
+        "a": 7,
+        "b": 4,
+        "op": "-",
+        "options": [2, 3, 11],
+        "answer": 3,
+        "hints": [
+          "Match each dog with a cat. How many cats have no dog to match?",
+          "Count up from the dogs to the cats: from 4 to 7, how many steps?"
+        ],
+        "praise": "You matched the rows and found the extra cats."
+      },
+      {
+        "type": "equation",
+        "say": "5 children chose rain boots and 9 chose sneakers. How many fewer chose rain boots than sneakers?",
+        "a": 9,
+        "b": 5,
+        "op": "-",
+        "options": [4, 5, 14],
+        "answer": 4,
+        "hints": [
+          "Which group is smaller? How many more would it need to be the same as the bigger group?",
+          "Say 5, then put up a finger for each number up to 9. How many fingers?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "The chart shows 6 children chose apples and 3 chose bananas. How many chose apples or bananas in all?",
+        "a": 6,
+        "b": 3,
+        "op": "+",
+        "options": [3, 8, 9],
+        "answer": 9,
+        "hints": [
+          "In all means put the two groups together. Do you add or subtract?",
+          "Start at 6 and count on 3 more."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "The chart shows 6 red cars and 6 blue cars. How many more red cars than blue cars?",
+        "a": 6,
+        "b": 6,
+        "op": "-",
+        "options": [0, 6, 12],
+        "answer": 0,
+        "hints": [
+          "Match each red car with a blue car. Are any red cars left over?",
+          "When the two rows are the same length, how many extra are there?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The chart shows 8 sunny days, 5 cloudy days and 2 rainy days. Which question has the answer 3?",
+        "options": [{"text": "How many more sunny days than cloudy days?"}, {"text": "How many rainy days?"}, {"text": "How many days in all?"}],
+        "answer": 0,
+        "hints": [
+          "Check each question. How many rainy days are there? How many days in all?",
+          "Now try the first one: match the cloudy days with sunny days. How many sunny days are extra?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "There are 5 cats in the chart. There are 3 more dogs than cats. How many dogs?",
+        "a": 5,
+        "b": 3,
+        "op": "+",
+        "options": [2, 8, 9],
+        "answer": 8,
+        "hints": [
+          "The dogs have as many as the cats, and then 3 extra. Is the dog row longer or shorter?",
+          "Start at 5 and count on 3 more."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You compared groups in a chart.",
+        "offscreen": "Count the forks and the spoons in the drawer. How many more of one than the other?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "id": "k3-m03-l03",
+  "order": 3,
+  "title": "Same number, different look",
+  "strand": "math",
+  "domain": "Math",
+  "week": 8,
+  "standards": ["K.CC.C.6", "K.CC.B.4.b"],
+  "objective": "Your child decides that two groups of up to 10 are equal even when one is spread out, bunched up, arranged differently or made of bigger objects, and explains why ('Both have 6' or 'Every one has a partner'). They know that moving objects around doesn't change how many there are.",
+  "objectiveChild": "I can tell when two groups have the same number, even when they look different.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "4 small plates",
+    "17 buttons",
+    "5 tiny buttons",
+    "6 big blocks",
+    "12 crackers or coins",
+    "5 shoes",
+    "Paper",
+    "Pencil",
+    "Dot cards 1 to 10 (several arrangements of each number)",
+    "7 pieces of dry pasta"
+  ],
+  "manipulatives": ["k3-pr-counters", "k3-pr-dot-cards", "k3-pr-ten-frame"],
+  "vocabulary": [
+    {"word": "equal", "meaning": "The same number."},
+    {"word": "the same", "meaning": "Not more and not fewer."},
+    {"word": "spread out", "meaning": "Moved far apart from each other."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m03-l03-c1",
+      "prompt": "Two matched rows of 6; spread one out. 'More, fewer or the same?'",
+      "lookFor": "The same",
+      "ifNotYet": "Repeat the two-row trick each day for 3 more days with 4 to 6 counters, always checking by counting and matching. This idea often takes time; keep it playful.",
+      "standards": ["K.CC.C.6", "K.CC.B.4.b"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction; item 1 must not be answered by how the row looks."
+    },
+    {
+      "id": "k3-m03-l03-c2",
+      "prompt": "'How do you know?'",
+      "lookFor": "Nothing was added or taken away, or both have 6",
+      "ifNotYet": "Repeat the two-row trick each day for 3 more days with 4 to 6 counters, always checking by counting and matching. This idea often takes time; keep it playful.",
+      "standards": ["K.CC.C.6", "K.CC.B.4.b"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction; item 1 must not be answered by how the row looks."
+    },
+    {
+      "id": "k3-m03-l03-c3",
+      "prompt": "Show 6 as dice dots and 6 in a line. 'Same or different number?'",
+      "lookFor": "Same, both are 6",
+      "ifNotYet": "Repeat the two-row trick each day for 3 more days with 4 to 6 counters, always checking by counting and matching. This idea often takes time; keep it playful.",
+      "standards": ["K.CC.C.6", "K.CC.B.4.b"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction; item 1 must not be answered by how the row looks."
+    },
+    {
+      "id": "k3-m03-l03-c4",
+      "prompt": "Show 4 big toys and 4 small beads. 'Who has more?'",
+      "lookFor": "Neither; they're the same",
+      "ifNotYet": "Repeat the two-row trick each day for 3 more days with 4 to 6 counters, always checking by counting and matching. This idea often takes time; keep it playful.",
+      "standards": ["K.CC.C.6", "K.CC.B.4.b"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction; item 1 must not be answered by how the row looks."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m03-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Same Number, Different Look",
+        "instructions_parent": "Read each line to your child. For the matching rows, they draw a line from each picture to a partner, then say whether the groups are the same. For the counting rows, they count and circle how many. For the drawing box, read the prompt and they draw two different ways.",
+        "items": [
+          {
+            "type": "match-lines",
+            "prompt": "Draw lines to match. Are they the same?",
+            "left": ["pic:elephant", "pic:elephant", "pic:elephant", "pic:elephant", "pic:elephant"],
+            "right": ["pic:mouse", "pic:mouse", "pic:mouse", "pic:mouse", "pic:mouse"]
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Draw lines to match. Are they the same?",
+            "left": ["pic:car", "pic:car", "pic:car", "pic:car", "pic:car", "pic:car"],
+            "right": ["pic:truck", "pic:truck", "pic:truck", "pic:truck", "pic:truck"]
+          },
+          {"type": "count-circle", "picture": "star", "count": 7, "choices": [6, 7, 8]},
+          {"type": "count-circle", "picture": "heart", "count": 7, "choices": [6, 7, 8]},
+          {
+            "type": "free-text",
+            "text": "Did the stars and the hearts have the same number? Circle: yes   no"
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw 5 dots in a line. Then draw 5 dots a different way.",
+            "lines": 0
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-counters", "k3-pr-dot-cards", "k3-pr-ten-frame"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Count both groups. Tap 'same', or tap the group with more.",
+        "options": [
+          {"picture": "coin", "dots": 6},
+          {"picture": "coin", "dots": 6},
+          {"text": "the same"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Count each group. Did you get the same number both times?",
+          "Match them up, one from each side. Are any left over? Where?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Count both groups. Tap 'same', or tap the group with more.",
+        "options": [
+          {"picture": "elephant", "dots": 5},
+          {"picture": "mouse", "dots": 5},
+          {"text": "the same"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Count each group. Did you get the same number both times?",
+          "Match them up, one from each side. Are any left over? Where?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Count both groups. Tap 'same', or tap the group with more.",
+        "options": [
+          {"picture": "star", "dots": 7},
+          {"picture": "star", "dots": 8},
+          {"text": "the same"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Count each group. Did you get the same number both times?",
+          "Match them up, one from each side. Are any left over? Where?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Count both groups. Tap 'same', or tap the group with more.",
+        "options": [
+          {"picture": "ball", "dots": 9},
+          {"picture": "ball", "dots": 9},
+          {"text": "the same"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Count each group. Did you get the same number both times?",
+          "Match them up, one from each side. Are any left over? Where?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "The same number can look lots of ways. Count. How many?",
+        "picture": "apple",
+        "count": 6,
+        "options": [5, 6, 7],
+        "answer": 6,
+        "arrangement": "line",
+        "hints": [
+          "Start at the first one on the left. Touch each one once as you count. Did you skip any?",
+          "Count again slowly and stop on the last one. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "The same number can look lots of ways. Count. How many?",
+        "picture": "apple",
+        "count": 6,
+        "options": [5, 6, 7],
+        "answer": 6,
+        "arrangement": "circle",
+        "hints": [
+          "Pick one to start on and remember it. Where will you stop?",
+          "Count around until you get back to your first one. What was the last number you said?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "The same number can look lots of ways. Count. How many?",
+        "picture": "apple",
+        "count": 6,
+        "options": [5, 6, 7],
+        "answer": 6,
+        "arrangement": "ten-frame",
+        "hints": [
+          "Look at the top row. Is it full? A full row is 5.",
+          "Start at 5 and count on the ones in the bottom row. What number do you land on?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "The same number can look lots of ways. Count. How many?",
+        "picture": "apple",
+        "count": 6,
+        "options": [5, 6, 7],
+        "answer": 6,
+        "arrangement": "scatter",
+        "hints": [
+          "Touch each one once. Count the ones on this side first. How many so far?",
+          "Now count the rest, one touch for each. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "The same number can look lots of ways. Count. How many?",
+        "picture": "apple",
+        "count": 6,
+        "options": [5, 6, 7],
+        "answer": 6,
+        "arrangement": "dice",
+        "hints": [
+          "Picture the dots again. Did they make a shape you know, like a line, a triangle or a square?",
+          "How many dots are in that shape? Was there one in the middle?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen and think. Did the number change? Mia had 6 cars in a line. She spread them all over the rug. How many cars now?",
+        "options": [{"text": "More than 6"}, {"numeral": 6}, {"text": "Fewer than 6"}],
+        "answer": 1,
+        "hints": [
+          "Did anyone add more or take any away? Or did they just move?",
+          "If they only moved, is the number the same as before?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sam has 5 big blocks. Ana has 5 tiny beads. Who has more?",
+        "options": [{"text": "Sam"}, {"text": "Ana"}, {"text": "They have the same"}],
+        "answer": 2,
+        "hints": [
+          "Did anyone add more or take any away? Or did they just move?",
+          "If they only moved, is the number the same as before?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "There are 8 crackers in a pile. Dad puts them in a long row. Are there more crackers now?",
+        "options": [{"text": "Yes, more"}, {"text": "No, still 8"}],
+        "answer": 1,
+        "hints": [
+          "Did anyone add more or take any away? Or did they just move?",
+          "If they only moved, is the number the same as before?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Same Number Snap: Turn over two cards at a time. If they show the same number (even if they look different), the first one to say 'Snap, same!' wins the pair. Count to check."
+      }
+    ]
+  }
+}

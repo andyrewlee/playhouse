@@ -1,0 +1,159 @@
+{
+  "id": "g5-l02-l07",
+  "order": 7,
+  "title": "Signal words and academic words",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.5.6", "L.5.4.a"],
+  "objective": "Your child learns and uses words that signal how ideas connect: contrast (however, although, in contrast, nevertheless), addition (moreover, furthermore, in addition), cause and result (therefore, as a result, consequently), examples (for example) and likeness (similarly). They read an original passage about the water cycle, use context to work out new signal words and science words (evaporation, condensation, precipitation), and use both kinds of words correctly in their own speaking and writing.",
+  "objectiveChild": "I can understand and use words like however, although and moreover, and the science words I read, to show how ideas connect.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A glass of ice water",
+    "A plate",
+    "Index cards in three colors, or white cards and three colored markers",
+    "White index cards",
+    "A marker",
+    "Sticky notes",
+    "Three highlighters in different colors",
+    "A timer or a phone stopwatch",
+    "Two short articles for kids",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "signal word", "meaning": "A word or phrase that shows how two ideas are connected, such as however, moreover or therefore."},
+    {"word": "however", "meaning": "A signal word for contrast: the next idea is different from, or goes against, the one before."},
+    {"word": "although", "meaning": "Even though; it shows that something happens even when another thing might stop it."},
+    {"word": "moreover", "meaning": "A signal word for addition: and also, here is one more important point."},
+    {"word": "consequently", "meaning": "As a result; because of what came before."},
+    {"word": "condensation", "meaning": "When water vapor cools and turns back into tiny drops of liquid water."}
+  ],
+  "prerequisites": ["g5-l02-l06", "g5-w01-l06"],
+  "checks": [
+    {
+      "id": "g5-l02-l07-c1",
+      "prompt": "Say: 'Finish each sentence: Bats sleep during the day. However, blank. Bats eat insects that bother people. Moreover, blank.'",
+      "lookFor": "A contrast after however, such as they wake up and hunt at night, and an added point after moreover, such as some bats help plants by spreading seeds or pollen, or any fitting extra fact.",
+      "ifNotYet": "Ask, 'Does however bring something different or something more?' Lay the however card on the Contrast pile and the moreover card on the Addition pile, then try again with a new pair of sentences.",
+      "standards": ["L.5.6"],
+      "milestone": "Secure: both endings fit their signal words, with no hint."
+    },
+    {
+      "id": "g5-l02-l07-c2",
+      "prompt": "Say: 'The hike was long, hot and steep. Nevertheless, everyone made it to the top and cheered. What does nevertheless mean? How did the sentences help you?'",
+      "lookFor": "Even so, or in spite of that. The first sentence gives reasons the hike was hard, and the second says they made it anyway, so nevertheless signals a contrast.",
+      "ifNotYet": "Ask, 'Would you expect people to give up on a long, hot, steep hike? Did they? So is nevertheless more like and or more like but?'",
+      "standards": ["L.5.4.a", "L.5.6"],
+      "milestone": "Secure: a fitting meaning from context, with no hint."
+    },
+    {
+      "id": "g5-l02-l07-c3",
+      "prompt": "Say: 'Explain where rain comes from. Use evaporation, condensation and precipitation, and use as a result at least once.'",
+      "lookFor": "The sun heats water and it evaporates into water vapor. The vapor rises and cools; as a result, it condenses into tiny drops that form clouds. The drops join, get heavy and fall as precipitation. All the words are used correctly.",
+      "ifNotYet": "Reread the passage together and stop at each science word. Have your child draw the cycle as a circle with three arrows and label each arrow, then explain it from the drawing.",
+      "standards": ["L.5.6"],
+      "milestone": "Secure: all three science words and as a result used correctly, with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-l02-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Signal words and academic words",
+        "instructions_parent": "Read each item aloud with your child. They circle or write each answer. Problems 8 and 9 use the passage printed above.",
+        "items": [
+          {"type": "passage"},
+          {"type": "choice", "text": "Which family is furthermore in?", "choices": ["contrast", "addition", "cause and result"]},
+          {"type": "choice", "text": "Which family is nevertheless in?", "choices": ["contrast", "addition", "cause and result"]},
+          {"type": "choice", "text": "Choose the signal word: Bats are mammals. ___, they can fly.", "choices": ["However", "Therefore", "For example"]},
+          {"type": "choice", "text": "Choose the signal word: Fatima's soccer team practiced every day. ___, they won the championship.", "choices": ["As a result", "Although", "Similarly"]},
+          {"type": "choice", "text": "Choose the signal word: Dogs need exercise every day. ___, cats need daily playtime to stay healthy.", "choices": ["Similarly", "In contrast", "Consequently"]},
+          {"type": "problem", "text": "Join these two sentences with although: The lake was cold. Nadia and Olu went swimming.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Join these two sentences with moreover: Biking to school is fun. It is good exercise.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "From the passage, what is precipitation? Name three kinds.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Explain evaporation and condensation in your own words. Use as a result once.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Write three sentences about your favorite season. Use in addition, however and therefore.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Signal words tell how two ideas connect. Contrast words say the next idea is different. Addition words add one more. Result words say what happened because of it.", "show": {"text": "Contrast: however, although. Addition: moreover, in addition. Result: therefore, as a result."}},
+      {
+        "type": "sort",
+        "say": "Sort the signal words into their families.",
+        "bins": [{"text": "Contrast"}, {"text": "Addition"}, {"text": "Cause and result"}],
+        "items": [
+          {"text": "however", "bin": 0},
+          {"text": "although", "bin": 0},
+          {"text": "moreover", "bin": 1},
+          {"text": "furthermore", "bin": 1},
+          {"text": "therefore", "bin": 2},
+          {"text": "consequently", "bin": 2}
+        ],
+        "hints": ["Does the word bring something different, something more, or a result?", "Moreover and furthermore both mean and also. Therefore and consequently both mean so."],
+        "praise": "Great sorting. You know what job each signal word does."
+      },
+      {
+        "type": "choose",
+        "say": "Choose the signal word that fits. Owls hunt at night. Blank, hawks hunt during the day.",
+        "options": [{"text": "Moreover"}, {"text": "In contrast"}, {"text": "As a result"}],
+        "answer": 1,
+        "hints": ["Are the two ideas the same, different, or is one caused by the other?", "Night and day are opposites. Which signal word shows a difference?"],
+        "praise": "Yes. In contrast shows the two ideas are different."
+      },
+      {
+        "type": "choose",
+        "say": "Choose the signal word that fits. Our class collected cans for the food drive. Blank, we raised money for new library books.",
+        "options": [{"text": "In addition"}, {"text": "However"}, {"text": "Therefore"}],
+        "answer": 0,
+        "hints": ["Is raising money different from collecting cans, or one more good thing the class did?", "The class did two good things. Which signal word adds one more?"],
+        "praise": "Right. In addition adds one more point."
+      },
+      {
+        "type": "choose",
+        "say": "Although it was raining, the soccer game went on. What does although tell you?",
+        "options": [{"text": "the rain caused the game"}, {"text": "the rain is an example of a game"}, {"text": "the game happened even though the rain might have stopped it"}],
+        "answer": 2,
+        "hints": ["Would rain usually help a soccer game or get in the way?", "Although means even though. What happened even though it rained?"],
+        "praise": "Yes. Although shows that something happens even when another thing might stop it."
+      },
+      {
+        "type": "choose",
+        "say": "Choose the signal word that fits. The sun heats the lake. Blank, some of the water evaporates and rises into the air.",
+        "options": [{"text": "However"}, {"text": "For example"}, {"text": "As a result"}],
+        "answer": 2,
+        "hints": ["Does the heat cause the water to evaporate?", "Heat is the cause and evaporating is the effect. Which signal word shows a result?"],
+        "praise": "Right. As a result shows cause and effect in the water cycle."
+      },
+      {
+        "type": "choose",
+        "say": "When water vapor cools and turns back into tiny drops of liquid water, what is that called?",
+        "options": [{"text": "evaporation"}, {"text": "condensation"}, {"text": "precipitation"}],
+        "answer": 1,
+        "hints": ["Think of drops on the outside of a cold glass. Is the water going up into the air, coming back as drops, or falling?", "Evaporation is liquid turning to gas, and precipitation is falling. Which one is gas turning back into drops?"],
+        "praise": "Yes. Condensation is how clouds form."
+      },
+      {
+        "type": "choose",
+        "say": "Moreover is closest in meaning to which words?",
+        "options": [{"text": "and also"}, {"text": "but"}, {"text": "so"}],
+        "answer": 0,
+        "hints": ["Moreover is in the addition family.", "Which choice adds one more idea?"],
+        "praise": "Right. Moreover means and also, with an important extra point."
+      },
+      {
+        "type": "choose",
+        "say": "The hike was long and steep. Nevertheless, everyone made it to the top. What does nevertheless mean?",
+        "options": [{"text": "because of that"}, {"text": "even so, in spite of that"}, {"text": "for example"}],
+        "answer": 1,
+        "hints": ["Would a long, steep hike make it easy or hard to reach the top?", "It was hard, but they made it anyway. Which meaning shows that kind of contrast?"],
+        "praise": "Yes. You used the sentences as context to work out nevertheless."
+      },
+      {"type": "done", "say": "You used signal words and science words to connect ideas!", "offscreen": "At dinner, tell about your day in three sentences using in addition, however and as a result."}
+    ]
+  }
+}

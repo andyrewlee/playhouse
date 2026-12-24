@@ -1,0 +1,158 @@
+{
+  "id": "g5-m06-l06",
+  "order": 6,
+  "title": "Story problems with fractions and mixed numbers",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.NF.B.6", "MP1"],
+  "objective": "Your child solves real-world problems that multiply fractions and mixed numbers, such as a recipe made 1 1/2 times or 2/3 of a 3 1/2-mile path. They choose a fraction model or an equation, rename mixed numbers as fractions (3 1/2 = 7/2), split a mixed number into parts when that is easier, and check that each answer makes sense with an estimate.",
+  "objectiveChild": "I can solve real-world problems by multiplying fractions and mixed numbers, and check that my answer makes sense.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Measuring cups",
+    "A pitcher or big bowl",
+    "A jug of water",
+    "A pancake recipe card",
+    "Paper fraction strips",
+    "Index cards and a marker",
+    "A long strip of paper for a trail",
+    "A small toy for each player",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "mixed number", "meaning": "A whole number and a fraction together, such as 3 1/2."},
+    {"word": "rename", "meaning": "Write a number another way without changing its value, such as 3 1/2 as 7/2."},
+    {"word": "estimate", "meaning": "A close guess, made before solving, that tells you about how big the answer should be."},
+    {"word": "equation", "meaning": "A number sentence with an equal sign, such as 3/2 × 2/3 = 1."}
+  ],
+  "prerequisites": ["g5-m06-l05", "g5-m06-l04"],
+  "checks": [
+    {
+      "id": "g5-m06-l06-c1",
+      "prompt": "Say: 'A pancake recipe needs 2/3 cup of milk. You make 1 1/2 batches. How much milk do you need? Show it with a model or an equation.'",
+      "lookFor": "1 cup. One batch is 2/3 cup and a half batch is 1/3 cup, which make 1 cup. Or 3/2 × 2/3 = 6/6 = 1.",
+      "ifNotYet": "Pour it with real measuring cups and water: one batch, then half a batch. Ask 'What is half of 2/3 cup?' Do one recipe problem a day for a week, then ask again.",
+      "standards": ["5.NF.B.6"],
+      "milestone": "All checks right on one day, with an estimate and a model or equation for each."
+    },
+    {
+      "id": "g5-m06-l06-c2",
+      "prompt": "Say: 'A path is 3 1/2 miles long. Jo walks 2/3 of it. How far does Jo walk? Tell me your estimate first.'",
+      "lookFor": "An estimate of less than 3 1/2 miles but more than half of it, then 2 1/3 miles, by 2/3 × 7/2 = 14/6 = 2 1/3, or 2/3 of 3 is 2 and 2/3 of 1/2 is 1/3.",
+      "ifNotYet": "Ask 'Will Jo walk more or less than the whole path?' Then split 3 1/2 into 3 and 1/2 and find 2/3 of each part. Do one story a day for a week.",
+      "standards": ["5.NF.B.6"],
+      "milestone": "All checks right on one day, with an estimate and a model or equation for each."
+    },
+    {
+      "id": "g5-m06-l06-c3",
+      "prompt": "Say: 'A puppy eats 3/4 cup of food a day. Max says it eats 5 cups in 2 1/2 days. Is Max right? What is the real amount?'",
+      "lookFor": "No. In 3 days it would eat less than 3 cups, so 5 cups is too much. The real amount is 5/2 × 3/4 = 15/8 = 1 7/8 cups.",
+      "ifNotYet": "Estimate together: 'About how much in 1 day? In 2 days? In 3 days?' Then rename 2 1/2 as 5/2 and multiply. Check one answer with an estimate each day for a week.",
+      "standards": ["5.NF.B.6"],
+      "milestone": "All checks right on one day, with an estimate and a model or equation for each."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m06-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Story problems with fractions and mixed numbers",
+        "instructions_parent": "Read each story aloud if that helps. Your child writes an estimate first, then solves with a model or an equation in the work space and writes the answer with its unit in the box.",
+        "items": [
+          {"type": "problem", "text": "Rename 2 1/4 as a fraction.", "answer": "box"},
+          {"type": "problem", "text": "Zainab's muffin recipe needs 3/4 cup of flour. Zainab makes 2 batches for a bake sale. How much flour is that?", "answer": "box", "box_width": 1.8, "work": 0.7},
+          {"type": "problem", "text": "The same recipe, but Zainab makes 1/2 a batch. How much flour?", "answer": "box", "box_width": 1.8, "work": 0.7},
+          {"type": "problem", "text": "Olu's pancake recipe needs 1 1/4 cups of milk. Olu makes 1 1/2 batches. How much milk?", "answer": "box", "box_width": 1.8, "work": 0.7},
+          {"type": "problem", "text": "On field trip day, 5/6 of the 24 students in Arjun's class bring a packed lunch. How many bring their lunch?", "answer": "box", "box_width": 1.8, "work": 0.7},
+          {"type": "problem", "text": "A bike path is 4 1/2 miles long. Esperanza rides 3/4 of it. How far does Esperanza ride?", "answer": "box", "box_width": 1.8, "work": 0.7},
+          {"type": "problem", "text": "A puppy eats 5/6 cup of food a day. How much does it eat in 2 1/2 days?", "answer": "box", "box_width": 1.8, "work": 0.7},
+          {"type": "problem", "text": "A rug is 2 1/2 yards by 1 1/3 yards. What is its area?", "answer": "box", "box_width": 1.8, "work": 0.7},
+          {"type": "problem", "text": "A bean plant was 4 1/2 inches tall. A month later it is 1 1/3 times as tall. How tall is it now?", "answer": "box", "box_width": 1.8, "work": 0.7},
+          {"type": "problem", "text": "Write and solve your own story for 1 1/2 × 3/5.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To multiply with a mixed number, rename it as a fraction. 1 1/2 batches of 2/3 cup of milk: 3/2 × 2/3 = 6/6, which is 1 cup.", "show": [{"text": "1 1/2 = 3/2"}, {"text": "3/2 × 2/3 = 6/6 = 1"}]},
+      {
+        "type": "choose",
+        "say": "Which fraction is the same as 3 1/2?",
+        "options": [{"text": "5/2"}, {"text": "31/2"}, {"text": "7/2"}],
+        "answer": 2,
+        "hints": [
+          "How many halves make 1 whole? How many halves make 3 wholes?",
+          "3 wholes are 6 halves. Add the extra half. How many halves in all?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A recipe needs 2/3 cup of milk. You make 1 1/2 batches. How much milk do you need?",
+        "options": [{"text": "1 cup"}, {"text": "2/3 cup"}, {"text": "1 1/3 cups"}],
+        "answer": 0,
+        "hints": [
+          "One batch needs 2/3 cup. A half batch needs half of that. What is half of 2/3 cup?",
+          "Put one batch and a half batch together: 2/3 cup and 1/3 cup. How much is that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A class has 24 students. 5/6 of them bring their lunch. How many students bring their lunch?",
+        "options": [{"text": "4 students"}, {"text": "20 students"}, {"text": "29 students"}],
+        "answer": 1,
+        "hints": [
+          "Split 24 students into 6 equal groups. How many are in each group?",
+          "5 of the 6 groups bring their lunch. How many students is that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A path is 3 1/2 miles long. Jo walks 2/3 of it. How far does Jo walk?",
+        "options": [{"text": "2 1/3 miles"}, {"text": "3 1/3 miles"}, {"text": "5 1/4 miles"}],
+        "answer": 0,
+        "hints": [
+          "Will Jo walk more or less than the whole path? Which choices can't be right?",
+          "2/3 of 3 miles is 2 miles. What is 2/3 of the last 1/2 mile?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A puppy eats 3/4 cup of food a day. How much does it eat in 2 1/2 days?",
+        "options": [{"text": "5 cups"}, {"text": "3 1/4 cups"}, {"text": "1 7/8 cups"}],
+        "answer": 2,
+        "hints": [
+          "Estimate: in 3 days, would the puppy eat more or less than 3 cups? Which choices are too big?",
+          "Rename 2 1/2 as halves. Then multiply 5/2 by 3/4 and write the answer as a mixed number."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A rug is 2 1/2 yards long and 1 1/3 yards wide. What is its area?",
+        "options": [{"text": "2 1/6 square yards"}, {"text": "3 1/3 square yards"}, {"text": "3 5/6 square yards"}],
+        "answer": 1,
+        "hints": [
+          "Split the rug into 4 parts: 2 × 1, 2 × 1/3, 1/2 × 1 and 1/2 × 1/3. What is each part?",
+          "Add the parts 2, 2/3, 1/2 and 1/6. Write the fractions in sixths first."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Soccer practice is 3/4 of an hour. The team spends 2/3 of practice running. Which equation tells how long they run?",
+        "options": [{"text": "2/3 × 3/4 = 6/12, so 1/2 hour"}, {"text": "3/4 + 2/3, so more than 1 hour"}, {"text": "3/4 - 2/3 = 1/12 hour"}],
+        "answer": 0,
+        "hints": [
+          "They run for a part of the practice. Do you find a part of an amount by adding, subtracting or multiplying?",
+          "2/3 of 3/4 hour means 2/3 × 3/4."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You solved real-world problems with fractions and mixed numbers, and checked each answer with an estimate.",
+        "offscreen": "Pick a recipe and make 1 1/2 times it on paper. Work out each new amount, then check that every one is more than the old amount."
+      }
+    ]
+  }
+}

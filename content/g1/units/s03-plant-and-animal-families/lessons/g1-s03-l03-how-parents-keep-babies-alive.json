@@ -1,0 +1,121 @@
+{
+  "id": "g1-s03-l03",
+  "order": 3,
+  "title": "How parents keep babies alive",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["1-LS1-2"],
+  "objective": "Your child acts out and collects examples of what baby animals do and what their parents do back. They describe the pattern: young animals call, follow or hide, parents feed, carry, warm and guard, and together this keeps the young alive.",
+  "objectiveChild": "I can tell what baby animals and their parents do so that the babies live.",
+  "durationMin": 22,
+  "sessions": 3,
+  "materials": [
+    "6 small containers you can't see into",
+    "Rice",
+    "6 coins",
+    "4 paper clips",
+    "Tape",
+    "A baby photo or story",
+    "A blanket",
+    "2 cards",
+    "10 beans",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "hatch", "meaning": "To come out of an egg." },
+    { "word": "signal", "meaning": "A sound, light or move that sends a message." },
+    { "word": "parent", "meaning": "A mother or a father." },
+    { "word": "fawn", "meaning": "A baby deer." },
+    { "word": "survive", "meaning": "To stay alive." }
+  ],
+  "prerequisites": ["g1-s03-l01"],
+  "checks": [
+    {
+      "id": "g1-s03-l03-c1",
+      "prompt": "Say: 'Tell me about two kinds of animals. For each one, what does the baby do, and what does the parent do? What is the same?'",
+      "lookFor": "Two true pairs, and a pattern such as 'the baby calls and the parent comes to help'.",
+      "ifNotYet": "Play one pair a day as the baby and the parent, then swap. Keep a list, and after four pairs ask again what is the same.",
+      "standards": ["1-LS1-2"],
+      "milestone": "Describes the pattern of young signaling and parents helping."
+    },
+    {
+      "id": "g1-s03-l03-c2",
+      "prompt": "Say: 'A kitten is cold, and it mews. What will its mother do? How does that help the kitten live? What if it didn't mew?'",
+      "lookFor": "She comes and warms it. That keeps it alive. If it was silent, she might not know that it needed help.",
+      "ifNotYet": "Play it both ways, with a silent kitten and a mewing one, and ask the parent how they knew what to do.",
+      "standards": ["1-LS1-2"],
+      "milestone": "Describes the pattern of young signaling and parents helping."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-s03-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How parents keep babies alive",
+        "instructions_parent": "Read each question aloud. In 5, ask what each animal is doing. In 6, talk it over until your child has a safe answer and a reason.",
+        "items": [
+          { "type": "oral", "text": "Tell three things that animal parents do to keep babies alive." },
+          { "type": "problem", "text": "A baby bird opens its mouth wide and cheeps. What is it telling its parent?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Baby crocodiles call from inside their eggs. What does their mother do?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Why is it good for ducklings to stay close to their mother?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Draw a baby animal and its parent. Show what each one is doing to help the baby live.", "answer": "space", "space": 1.8 },
+          { "type": "problem", "text": "You find a fawn lying still in the grass, all alone. It isn't hurt. What should you do? Why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A mother seal comes back to a beach full of pups. They all look alike to you. How might she find hers?", "answer": "lines", "lines": 1 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Baby animals and their parents help each other. Let's see how.", "show": [{ "picture": "hen" }, { "picture": "chick" }] },
+      {
+        "type": "choose",
+        "say": "A baby bird opens its mouth wide and cheeps. What does it want?",
+        "options": [{ "text": "a nap" }, { "text": "a new nest" }, { "text": "food" }],
+        "answer": 2,
+        "hints": ["Which part of its body did it open?", "What goes into a mouth?"]
+      },
+      {
+        "type": "sort",
+        "say": "Who does it, the baby or the parent?",
+        "bins": [{ "text": "Baby" }, { "text": "Parent" }],
+        "items": [
+          { "text": "cries for food", "bin": 0 },
+          { "text": "brings food to the nest", "bin": 1 },
+          { "text": "follows close behind", "bin": 0 },
+          { "text": "guards the eggs", "bin": 1 }
+        ],
+        "hints": ["Who is small and needs help?", "Who is big enough to do that job?"]
+      },
+      {
+        "type": "choose",
+        "say": "A fawn is hiding in the grass by itself. What should you do?",
+        "options": [{ "text": "Leave it alone." }, { "text": "Take it home." }, { "text": "Clap to make it run." }],
+        "answer": 0,
+        "hints": ["Its mother is off eating. Will she come back?", "Lying still keeps the fawn safe."]
+      },
+      {
+        "type": "order",
+        "say": "How do baby crocodiles get to the water? Put it in order.",
+        "items": [{ "text": "The babies call from the eggs." }, { "text": "The mother digs up the nest." }, { "text": "She carries them to the water." }],
+        "hints": ["How does the mother know that it is time?", "She can't carry them until they are out of the sand."]
+      },
+      {
+        "type": "choose",
+        "say": "A penguin parent comes home to a big crowd of chicks. How do they find each other?",
+        "options": [{ "text": "by their names on a tag" }, { "text": "by the sound of their calls" }, { "text": "by a map" }],
+        "answer": 1,
+        "hints": ["The chicks look alike. What else could be different?", "Use your ears."]
+      },
+      {
+        "type": "choose",
+        "say": "Why do ducklings follow their mother?",
+        "options": [{ "text": "She leads them to food and water." }, { "text": "They want to race her." }, { "text": "They can't see." }],
+        "answer": 0,
+        "hints": ["What does a duckling need so that it can live?", "The mother knows where to go."]
+      },
+      { "type": "done", "say": "You found the pattern: babies signal, and parents help!", "offscreen": "Ask a grown-up: how did you know when I was hungry as a baby?" }
+    ]
+  }
+}

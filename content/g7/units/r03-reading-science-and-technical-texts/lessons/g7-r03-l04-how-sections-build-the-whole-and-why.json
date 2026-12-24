@@ -1,0 +1,165 @@
+{
+  "id": "g7-r03-l04",
+  "order": 4,
+  "title": "How sections build the whole, and why",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RST.6-8.5", "RST.6-8.6"],
+  "objective": "Your child analyzes the structure of a science article about the experiments that disproved spontaneous generation, explaining how each major section (question, old idea, first test, complication, procedure, results, why it matters) contributes to the whole and to understanding the topic. They analyze the author's purpose in explaining an idea, describing Pasteur's procedure and discussing the experiment's results.",
+  "objectiveChild": "I can explain how each section of a science text builds the whole, and why the author explains an idea, describes a procedure or discusses an experiment.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The article Life from Nothing?, printed in large type, one section per page if possible",
+    "A can of soup or beans",
+    "Sticky notes",
+    "Blank sheets of paper",
+    "Index cards",
+    "Scissors",
+    "A timer",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "structure", "meaning": "How a text is organized into parts, and the order of those parts."},
+    {"word": "section", "meaning": "A part of a text, often with its own heading, that does one job."},
+    {"word": "author's purpose", "meaning": "Why the author wrote a part of a text: what it is meant to help the reader do or understand."},
+    {"word": "procedure", "meaning": "A description of exactly how an experiment or task was done."},
+    {"word": "complication", "meaning": "A new problem that shows the story or the question isn't settled yet."},
+    {"word": "spontaneous generation", "meaning": "The old, disproved idea that living things can arise from nonliving matter."}
+  ],
+  "prerequisites": ["g7-r03-l03", "g7-r02-l05"],
+  "checks": [
+    {
+      "id": "g7-r03-l04-c1",
+      "prompt": "Ask: 'What does the section The problem of the broth contribute to the whole article? What would a reader lose without it?'",
+      "lookFor": "It adds a complication: Redi's test didn't settle the question for microbes, and critics said sealed flasks shut out fresh air. Without it, a reader wouldn't understand why Pasteur left the neck open and bent it, so the experiment's design would make no sense.",
+      "ifNotYet": "Cover the section and reread Pasteur's swan-neck flasks. Ask 'Why did he bend the neck instead of sealing it? Where did the article tell you?'",
+      "standards": ["RST.6-8.5"],
+      "milestone": "Analyzes how a major section contributes to the whole and to understanding the topic."
+    },
+    {
+      "id": "g7-r03-l04-c2",
+      "prompt": "Ask: 'Why does the author describe exactly how Pasteur built his flasks? And why does the author discuss the results with the sentence The broth was the same, and the air was the same?'",
+      "lookFor": "The procedure shows that air could reach the broth while dust was trapped, which answers the critics, and lets readers judge and repeat the test. The results sentence shows only one thing changed (whether dust reached the broth), so the conclusion that microbes come from other microbes is convincing.",
+      "ifNotYet": "Ask 'What did the critics say was unfair? Which step of the procedure answers them?' Then finish the frame together: 'The author wrote this so that readers could...'",
+      "standards": ["RST.6-8.6"],
+      "milestone": "Analyzes the author's purpose in describing a procedure and discussing an experiment."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-r03-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How sections build the whole, and why",
+        "instructions_parent": "Your child rereads the article, reading The problem of the broth and What the flasks showed aloud on their own, then answers. For question 9, Nora's bread article, any sensible order with a job for each section is fine.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "What is the job of the article's first paragraph?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What does the section The old idea explain? Why does the author include the examples of meat, grain and bread?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Dawit says the Redi section should be cut, because the article is about Pasteur. Why does the author describe Redi's experiment before Pasteur's?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What is the job of The problem of the broth? What would a reader not understand about Pasteur's flasks without it?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Why does the author describe exactly how Pasteur made his flasks? Give two purposes.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "In What the flasks showed, the author writes \"The broth was the same, and the air was the same.\" Why include this sentence when discussing the experiment?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Write E (explains an idea), P (describes a procedure) or D (discusses an experiment) by each sentence. (a) \"He boiled the broth to kill any microbes already in it.\" ___ (b) \"This belief was called spontaneous generation.\" ___ (c) \"Within a day or two, that broth turned cloudy with microbes.\" ___", "answer": "none"},
+          {"type": "problem", "text": "Imani says the article should have stopped at Pasteur's conclusion. Why does it end with Lister and the soup can instead?", "answer": "lines", "lines": 3},
+          {"type": "write", "text": "Nora wants to write a short article about why bread rises. Using this article as a model, list the sections she might include, in order, with the job of each.", "lines": 6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read Life from Nothing? together first. Your child orders the article's sections, sorts sentences by the kind of writing, and decides why the author describes Pasteur's procedure and what a missing section would cost the reader.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Every section of a science article has a job. Let's find out what each one does for the whole.",
+        "show": {"text": "Question, old idea, test, complication, procedure, results, why it matters"}
+      },
+      {
+        "type": "order",
+        "say": "Put the jobs of the article's sections in the order the author used.",
+        "items": [
+          {"text": "Asks where the microbes in spoiled soup come from"},
+          {"text": "Explains the old idea of spontaneous generation"},
+          {"text": "Describes Redi's test with meat and gauze"},
+          {"text": "Gives the complication: microbes and the fresh air objection"},
+          {"text": "Describes Pasteur's swan-neck procedure"},
+          {"text": "Discusses what the flasks showed"}
+        ],
+        "hints": [
+          "The question comes first, then what people believed. What test came next?",
+          "Pasteur's procedure answers a complaint. Which section has to come before it?"
+        ],
+        "praise": "Yes. Each section stands on the one before, like steps on a staircase."
+      },
+      {
+        "type": "sort",
+        "say": "What kind of writing is each sentence?",
+        "bins": [{"text": "Explains an idea"}, {"text": "Describes a procedure"}, {"text": "Discusses an experiment's results"}],
+        "items": [
+          {"text": "This belief was called spontaneous generation.", "bin": 0},
+          {"text": "He heated each flask's long neck and bent it into a curve.", "bin": 1},
+          {"text": "He boiled the broth to kill any microbes already in it.", "bin": 1},
+          {"text": "The broth in the swan-neck flasks stayed clear for weeks.", "bin": 2},
+          {"text": "Within a day or two, that broth turned cloudy with microbes.", "bin": 2}
+        ],
+        "hints": [
+          "Is the sentence telling what an idea means, what someone did, or what happened?",
+          "Heated, bent and boiled are actions in the experiment. Stayed clear and turned cloudy are results."
+        ],
+        "praise": "Good. You can tell explaining, describing and discussing apart."
+      },
+      {
+        "type": "choose",
+        "say": "Why does the author describe exactly how Pasteur bent the flask's neck and left it open?",
+        "options": [
+          {"text": "To make the article longer and more interesting."},
+          {"text": "To show that air could reach the broth while dust was trapped, answering the critics."},
+          {"text": "To teach readers how to make glass flasks at home."}
+        ],
+        "answer": 1,
+        "hints": [
+          "What did the defenders of spontaneous generation say was unfair about sealed flasks?",
+          "Does an open, bent neck let fresh air in? Does it let dust in?"
+        ],
+        "praise": "Exactly. The procedure is described so readers can see the test was fair."
+      },
+      {
+        "type": "choose",
+        "say": "If the section The problem of the broth were cut, what would a reader not understand?",
+        "options": [
+          {"text": "Why Pasteur bent the neck and left it open instead of sealing the flask"},
+          {"text": "What spontaneous generation means"},
+          {"text": "Who Francesco Redi was"}
+        ],
+        "answer": 0,
+        "hints": [
+          "What new problem does that section give?",
+          "The section says sealing shut out fresh air. Which part of Pasteur's design answers that?"
+        ],
+        "praise": "Right. That section explains why the experiment was designed the way it was."
+      },
+      {
+        "type": "choose",
+        "say": "Why does the author end with Lister and the can of soup?",
+        "options": [
+          {"text": "To describe another experiment Pasteur did"},
+          {"text": "To argue that canned soup is healthier than fresh soup"},
+          {"text": "To show how the discovery matters today and tie back to the soup in the opening"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Where else in the article does soup appear?",
+          "The last section is called Why it mattered. What does it connect the experiment to?"
+        ],
+        "praise": "Yes. The ending shows why the topic matters and closes the circle."
+      },
+      {
+        "type": "done",
+        "say": "You found the job of every section and the author's reasons!",
+        "offscreen": "Pick a page of a science book. Tell your grown-up what each section does, and find one place where the author describes how something was done. Why is it there?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "id": "g2-r01-l06",
+  "order": 6,
+  "title": "Fables and folktales: retell and find the lesson",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.2.2", "RL.2.1"],
+  "objective": "Your child retells fables and folktales from different cultures with the key events in order, and works out each story's central message, lesson or moral. They answer questions with details from the text that show how they know.",
+  "objectiveChild": "I can retell a fable or folktale and tell the lesson it teaches.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The tales The Lion and the Mouse and Stone Soup in this lesson",
+    "The short tale Anansi and the Pot of Wisdom in Day 2",
+    "A smooth stone",
+    "A pot or bowl",
+    "Five paper strips",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "fable", "meaning": "A short, old story, often with animals that talk, that teaches a lesson."},
+    {"word": "folktale", "meaning": "An old story that people told out loud for a long time before anyone wrote it down."},
+    {"word": "moral", "meaning": "The lesson a fable or folktale teaches about how to live."},
+    {"word": "central message", "meaning": "The big idea the whole story is trying to tell you."},
+    {"word": "retell", "meaning": "Tell the important parts of a story again, in order, in your own words."}
+  ],
+  "prerequisites": ["g2-r01-l05", "g2-r01-l02"],
+  "checks": [
+    {
+      "id": "g2-r01-l06-c1",
+      "prompt": "Say: 'Retell The Lion and the Mouse, from the beginning to the end.'",
+      "lookFor": "In order: the mouse runs over the sleeping lion, the lion traps it, the mouse begs and promises to help someday, the lion laughs and lets it go; later the lion is caught in a hunter's net, and the mouse chews the ropes and sets the lion free.",
+      "ifNotYet": "Lay out five paper strips with the events on them. Your child puts them in order, then retells by touching each strip.",
+      "standards": ["RL.2.2"],
+      "milestone": "Retells the key events of a fable in order without leaving out the problem or how it is solved."
+    },
+    {
+      "id": "g2-r01-l06-c2",
+      "prompt": "Ask: 'What is the central message of Stone Soup? What happens in the story that shows it?'",
+      "lookFor": "When everyone shares a little, there is plenty for all. Each villager brought one thing, and together it made enough soup for the whole village.",
+      "ifNotYet": "Ask: 'At the start, did anyone share? At the end, how much soup was there? What changed?' Then ask for the message again.",
+      "standards": ["RL.2.2", "RL.2.1"],
+      "milestone": "States the central message in their own words and backs it up with an event from the story."
+    },
+    {
+      "id": "g2-r01-l06-c3",
+      "prompt": "Ask: 'How did the little mouse help the lion? Show me the words.'",
+      "lookFor": "The mouse chewed the ropes of the hunter's net with her sharp teeth until the net split open; your child points to that sentence.",
+      "ifNotYet": "Reread the paragraph that starts 'The little mouse heard the roar' and ask 'What did the mouse do with her teeth?'",
+      "standards": ["RL.2.1"],
+      "milestone": "Answers a how question with the steps from the text and points to the evidence."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-r01-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Fables and folktales: retell and find the lesson",
+        "instructions_parent": "Read the Anansi tale aloud to your child, then reread both tales together, taking turns by paragraph. Read each task aloud. Your child answers out loud; for the retells, they can write two or three sentences or tell them to you.",
+        "items": [
+          {"type": "passage", "part": "The Lion and the Mouse (a fable first told in ancient Greece)"},
+          {"type": "passage", "part": "Stone Soup (a folktale told in many countries in Europe)"},
+          {"type": "info", "title": "Anansi and the Pot of Wisdom", "text": "A folktale from the Ashanti people of Ghana, in West Africa.\nLong ago, Anansi the spider wanted to be the wisest creature in the world. So he gathered up all the wisdom he could find and sealed it in a big clay pot. \"I will hide it at the top of the tallest tree,\" he said, \"and no one else will ever have any.\"\nAnansi tied the pot to his front and began to climb. But the pot kept bumping against the tree, and Anansi kept slipping down. His young son watched from below. \"Father,\" he called, \"why don't you tie the pot on your back? Then you can hold the tree.\"\nAnansi stopped. His small son had a wise idea that he did not have! He was so surprised that the pot slipped from his hands. It fell, cracked open, and the wisdom blew out and scattered all over the world. And that is why everyone has a little bit of wisdom."},
+          {"type": "problem", "text": "Nia's grandma has never heard The Lion and the Mouse. Retell it for her in four or five sentences.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What did the mouse promise the lion?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "How did the mouse keep the promise?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Ravi says the moral of The Lion and the Mouse is \"Lions are strong.\" Is Ravi right? What is the moral?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why did nobody share food with the traveler at first?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Retell Stone Soup in four or five sentences.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What is the central message of Stone Soup? Tell about a time your family shared like the villagers.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What did Anansi want, and what happened to the pot?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What lesson does Anansi learn from his son?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "These three tales come from different places. What is one way their lessons are alike?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read The Lion and the Mouse and Stone Soup together before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Fables and folktales are old stories told all over the world. To retell one, tell the important parts in order. Then find its lesson, called the moral.",
+        "show": {"text": "Retell it. Then find the lesson."}
+      },
+      {
+        "type": "order",
+        "say": "Put The Lion and the Mouse in order, from beginning to end.",
+        "items": [
+          {"text": "The mouse runs across the sleeping lion's paw."},
+          {"text": "The lion traps the mouse, then lets it go."},
+          {"text": "The lion is caught in a hunter's net."},
+          {"text": "The mouse chews through the ropes."},
+          {"text": "The lion steps out free."}
+        ],
+        "hints": [
+          "What woke the lion up at the very start?",
+          "The mouse could only help after the lion was in trouble. What trouble came first?"
+        ],
+        "praise": "Yes! You retold the fable in order."
+      },
+      {
+        "type": "choose",
+        "say": "Why did the lion laugh at the mouse?",
+        "options": [
+          {"text": "The mouse told a funny joke."},
+          {"text": "He thought a tiny mouse could never help a great lion."},
+          {"text": "The mouse tickled his paw."}
+        ],
+        "answer": 1,
+        "hints": [
+          "What did the mouse promise the lion?",
+          "The lion asked, 'How could a tiny mouse ever help a great lion?' What did he think about the promise?"
+        ],
+        "praise": "Right. The words he said show what he thought."
+      },
+      {
+        "type": "choose",
+        "say": "What is the moral of The Lion and the Mouse?",
+        "options": [
+          {"text": "Even a small friend can be a big help, so be kind to everyone."},
+          {"text": "Lions are the strongest animals."},
+          {"text": "Always sleep in the sun."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Who saved the lion in the end?",
+          "The lion was kind to the mouse, and later the mouse saved him. What does that teach us?"
+        ],
+        "praise": "Yes. Kindness came back to the lion."
+      },
+      {
+        "type": "choose",
+        "say": "In Stone Soup, why did the traveler say the soup would be better with a carrot?",
+        "options": [
+          {"text": "Carrots make soup cold."},
+          {"text": "He did not like stones."},
+          {"text": "He wanted the villagers to share a little food."}
+        ],
+        "answer": 2,
+        "hints": [
+          "At the start, did the villagers share any food with him?",
+          "After he asked for a carrot, what did the girl do? And then the others?"
+        ],
+        "praise": "Right. His clever plan got everyone sharing."
+      },
+      {
+        "type": "choose",
+        "say": "Lily retold Stone Soup like this: 'A man made soup. Everyone ate it.' What important part did Lily leave out?",
+        "options": [
+          {"text": "The fire was hot."},
+          {"text": "The villagers each added food to the pot."},
+          {"text": "The girl was curious."}
+        ],
+        "answer": 1,
+        "hints": [
+          "How did the soup go from just a stone and water to enough for everyone?",
+          "What did the farmer and the others bring?"
+        ],
+        "praise": "Yes. Without the sharing, the retell misses the point."
+      },
+      {
+        "type": "choose",
+        "say": "What is the central message of Stone Soup?",
+        "options": [
+          {"text": "Never talk to travelers."},
+          {"text": "Stones taste good."},
+          {"text": "When everyone shares a little, there is plenty for all."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Was there enough soup at the end? Why?",
+          "Each person gave one thing. What did all those things make together?"
+        ],
+        "praise": "Right. That is the big idea of the whole folktale."
+      },
+      {
+        "type": "choose",
+        "say": "Here is a new fable. A thirsty crow found a pitcher with a little water at the bottom, but her beak could not reach it. She dropped in pebbles, one by one, until the water rose to the top. Then she drank. What is the moral?",
+        "options": [
+          {"text": "Crows love pebbles."},
+          {"text": "If you think carefully and keep trying, you can solve a hard problem."},
+          {"text": "Never drink from a pitcher."}
+        ],
+        "answer": 1,
+        "hints": [
+          "What was the crow's problem?",
+          "Did the crow give up, or did she think of a plan and keep at it?"
+        ],
+        "praise": "Yes! You found the moral of a brand-new fable."
+      },
+      {
+        "type": "done",
+        "say": "You retold old tales and found their lessons!",
+        "offscreen": "Ask a grown-up to tell you a story they heard when they were little. Retell it back and say what it teaches."
+      }
+    ]
+  }
+}

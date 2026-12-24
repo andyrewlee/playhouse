@@ -1,0 +1,80 @@
+{
+  "id": "g2-s03-l01",
+  "order": 1,
+  "title": "Shapes of the land",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["2-ESS2-2"],
+  "objective": "Your child builds a model landscape from a blanket, names its landforms and tests where water would run. They draw its outline, label it, and tell how landforms such as a valley and a canyon differ.",
+  "objectiveChild": "I can make a model of the land and name its shapes.",
+  "durationMin": 25,
+  "sessions": 3,
+  "materials": [
+    "A big blanket or sheet",
+    "Pillows, books and a rolled-up towel to go under it",
+    "A blue towel",
+    "A small toy person",
+    "A marble or small ball",
+    "5 coins",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "landform", "meaning": "A natural shape of the land, such as a mountain or a plain." },
+    { "word": "valley", "meaning": "Low land between hills or mountains." },
+    { "word": "plain", "meaning": "A wide area of flat land." },
+    { "word": "canyon", "meaning": "A deep valley with steep sides." },
+    { "word": "island", "meaning": "Land with water all around it." },
+    { "word": "sea level", "meaning": "How high the top of the sea is. We measure the height of land from there." }
+  ],
+  "prerequisites": ["k3-h02-l04"],
+  "checks": [
+    {
+      "id": "g2-s03-l01-c1",
+      "prompt": "Give your child a towel. Say: 'Make me a piece of land with a mountain, a valley and a plain. Point to each, and tell me how you know it's that one.'",
+      "lookFor": "High land that rises to a top, low land between high land, and a wide flat part, each named with a reason.",
+      "ifNotYet": "Build blanket land for five minutes a day. Put out two signs at first, then three, then five.",
+      "standards": ["2-ESS2-2"],
+      "milestone": "Models and names the kinds of land in a place."
+    },
+    {
+      "id": "g2-s03-l01-c2",
+      "prompt": "Draw one long line with a tall peak, a deep narrow dip, a low round bump and a flat part. Say: 'Label each landform. Where would a river be?'",
+      "lookFor": "Mountain, canyon (or valley), hill, plain. The river is in the low dip, because water runs downhill.",
+      "ifNotYet": "Trace the line with a finger and say 'up, down, flat' out loud before giving names. Then roll a marble on the blanket and watch where it stops.",
+      "standards": ["2-ESS2-2"],
+      "milestone": "Models and names the kinds of land in a place."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-s03-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Shapes of the land",
+        "instructions_parent": "Put the blanket and the drawings away first. In 7, look for shapes that could not be mixed up, not for neat drawing.",
+        "items": [
+          { "type": "problem", "text": "What is a landform?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "How is a hill different from a mountain?", "answer": "lines", "lines": 1 },
+          { "type": "choice", "text": "Flat land that goes on for miles is called what?", "choices": ["a valley", "a plain", "a canyon"] },
+          { "type": "problem", "text": "Rain falls on a mountain with a valley beside it. Where does most of the water go? Why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Ines says, \"I'm standing on low land with steep rock walls on both sides, and there's a river next to me.\" Where might she be?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "You want to plant a big field of corn. Which landform would you choose, and why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw one line that shows a mountain, a valley, a hill and a plain. Label each one.", "answer": "space", "space": 1.6 },
+          { "type": "problem", "text": "An island looks like flat land floating on the water. Is it floating? What do you think is under it?", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "The land has all kinds of shapes. Let's see which ones you know.", "show": [{ "picture": "hill" }, { "picture": "volcano" }] },
+      { "type": "choose", "say": "What do we call low land between two mountains?", "options": [{ "text": "a plain" }, { "text": "an island" }, { "text": "a valley" }], "answer": 2, "hints": ["Picture two high places. What is between them?", "A plain is wide and flat. An island is in the water. Which one is left?"] },
+      { "type": "choose", "say": "Rain falls on top of a mountain. Where will most of it go?", "options": [{ "text": "down into the valley" }, { "text": "up to the peak" }, { "text": "nowhere, it stays there" }], "answer": 0, "hints": ["Where did the marble roll on the blanket?", "Water always runs to lower land."] },
+      { "type": "place", "say": "Match the place to its name.", "items": [{ "text": "deep, with steep walls" }, { "text": "wide and flat" }, { "text": "water all around it" }], "spots": [{ "text": "island" }, { "text": "canyon" }, { "text": "plain" }], "answer": [1, 2, 0], "hints": ["Which one would you need a boat to reach?", "Which one would be easy to ride a bike across?"] },
+      { "type": "sort", "say": "Is it high land or low land?", "bins": [{ "text": "High" }, { "text": "Low" }], "items": [{ "text": "a mountain", "bin": 0 }, { "text": "the bottom of a canyon", "bin": 1 }, { "text": "a hilltop", "bin": 0 }, { "text": "a valley", "bin": 1 }], "hints": ["Would you climb up to get there, or down?", "Where would water collect?"] },
+      { "type": "order", "say": "Put these in order from lowest to highest.", "items": [{ "text": "the bottom of a valley" }, { "text": "a small hill" }, { "text": "a mountain peak" }], "hints": ["Where does the water run to?", "Which one would take the longest to climb?"] },
+      { "type": "choose", "say": "What is under an island?", "options": [{ "text": "only water" }, { "text": "land that goes down to the sea floor" }, { "text": "a big raft" }], "answer": 1, "hints": ["If it were floating, would it drift away?", "Think of a hill with water all around it."] },
+      { "type": "done", "say": "You can read the shape of the land!", "offscreen": "Look out of a window. What landforms can you see, or are you on one?" }
+    ]
+  }
+}

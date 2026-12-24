@@ -1,0 +1,135 @@
+{
+  "id": "g7-s04-l02",
+  "order": 2,
+  "title": "Genes, proteins and mutations",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-LS3-1"],
+  "objective": "Your child reads the start of a real gene, builds the chain of amino acids it spells, and tests four small changes. They model how a mutation can change a protein's shape and job, with harmful, helpful or neutral effects.",
+  "objectiveChild": "I can model how a change in a gene may change a protein, and explain why the effect can be harmful, helpful or nothing at all.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "Beads, dry pasta or paper squares in 8 colors, and string or tape",
+    "12 coins, a plate and sticky tape",
+    "Two dice and paper",
+    "The code table from the lesson"
+  ],
+  "vocabulary": [
+    { "word": "gene", "meaning": "A stretch of DNA that spells out how to build a protein." },
+    { "word": "protein", "meaning": "A long folded chain that does a job in the body, such as carrying oxygen." },
+    { "word": "amino acid", "meaning": "One link in the chain that makes a protein." },
+    { "word": "mutation", "meaning": "A change in the letters of DNA." },
+    { "word": "hemoglobin", "meaning": "The protein in red blood cells that carries oxygen." },
+    { "word": "carrier", "meaning": "Someone with one changed copy of a gene and one usual copy." }
+  ],
+  "prerequisites": ["g7-s04-l01", "g7-s01-l04"],
+  "checks": [
+    {
+      "id": "g7-s04-l02-c1",
+      "prompt": "Say: 'Draw me a chain of steps from one changed letter in DNA to something you could see in an animal. Choose the animal and the trait.'",
+      "lookFor": "Changed letter, a different amino acid, a protein with a different shape, a job done differently, a visible trait, in that order.",
+      "ifNotYet": "Build the hemoglobin start again, make the GTG change, and have your child say one sentence for each arrow.",
+      "standards": ["MS-LS3-1"],
+      "milestone": "Models how changes to genes can affect proteins and traits."
+    },
+    {
+      "id": "g7-s04-l02-c2",
+      "prompt": "Say: 'Two puppies each have one changed letter. One is just like its brothers, and the other can't digest milk. How can that be?'",
+      "lookFor": "The first change gave the same amino acid or one that didn't matter, so the protein still works. The second changed the shape of a protein that digests milk.",
+      "ifNotYet": "Swap GAG for GAA and then for GTG, and compare the two chains with the first one.",
+      "standards": ["MS-LS3-1"],
+      "milestone": "Models how changes to genes can affect proteins and traits."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-s04-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Genes, proteins and mutations",
+        "instructions_parent": "The code table is allowed. The notes and the chains are not.",
+        "items": [
+          { "type": "problem", "text": "Put these in order from smallest to largest: cell, DNA letter, chromosome, gene.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "What does a gene tell a cell to make? Why does the shape of that thing matter?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Build the chain from these letters: CAT CCT GAA AAG.", "visual": { "kind": "table", "rows": [["Letters", "Amino acid", "Letters", "Amino acid"], ["GTG", "valine", "GAG or GAA", "glutamic acid"], ["CAT", "histidine", "AAG", "lysine"], ["CTG", "leucine", "GGG", "glycine"], ["ACT", "threonine", "AGA", "arginine"], ["CCT", "proline", "", ""]] }, "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "In problem 3, GAA changes to GAG. What happens to the protein? What do we call the effect: harmful, helpful or neutral?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "In problem 3, the very first letter, C, is lost. Write out the new groups of three. Why is this worse than changing a letter?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A plant has a change in the gene for a protein that makes red color. The protein can't fold. Predict what the flowers look like and explain each step.", "answer": "lines", "lines": 4 },
+          { "type": "problem", "text": "A mutation gives a beetle a thicker shell. Describe a place where that helps and one where it hurts.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Owen says, \"Mutations are always bad.\" Write him a reply with two examples from this lesson.", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "Three letters of DNA name one link in a protein chain. Change a letter, and what happens?", "show": [{ "text": "GAG = glutamic acid" }, { "text": "GAA = glutamic acid" }, { "text": "GTG = valine" }] },
+      {
+        "type": "order",
+        "say": "Put the steps in order, from the instructions to what you can see.",
+        "items": [
+          { "text": "Letters of DNA" },
+          { "text": "A chain of amino acids" },
+          { "text": "A folded protein" },
+          { "text": "A job done in the cell" },
+          { "text": "A trait you can see" }
+        ],
+        "hints": ["Start with the instructions.", "The chain has to be built before it can fold, and fold before it can work."]
+      },
+      {
+        "type": "choose",
+        "say": "GAG changes to GAA. What happens to the protein?",
+        "options": [
+          { "text": "Nothing. Both mean the same amino acid" },
+          { "text": "It gets shorter" },
+          { "text": "All of its links change" }
+        ],
+        "answer": 0,
+        "hints": ["Look up both groups on the first screen.", "Two spellings, one meaning."]
+      },
+      {
+        "type": "choose",
+        "say": "Which change will probably do the most damage to the chain?",
+        "options": [
+          { "text": "Swapping one letter near the end" },
+          { "text": "Swapping one letter for another with the same meaning" },
+          { "text": "Losing one letter near the start" }
+        ],
+        "answer": 2,
+        "hints": ["Remember THE FAT CAT SAT.", "When one letter is lost, all the threes after it shift."]
+      },
+      {
+        "type": "sort",
+        "say": "What kind of effect is it?",
+        "bins": [{ "text": "Harmful" }, { "text": "Helpful" }, { "text": "Neutral" }],
+        "items": [
+          { "text": "same protein as before", "bin": 2 },
+          { "text": "a protein for digesting milk stops working", "bin": 0 },
+          { "text": "a white hare is harder to see in snow", "bin": 1 },
+          { "text": "hemoglobin sticks and red cells jam", "bin": 0 }
+        ],
+        "hints": ["Ask what it does for the living thing, in the place where it lives.", "If nothing about the protein changes, the effect is neutral."]
+      },
+      {
+        "type": "choose",
+        "say": "Why is the sickle letter common where there is malaria?",
+        "options": [
+          { "text": "Mosquitoes change people's DNA" },
+          { "text": "People with one copy are more likely to survive malaria and pass it on" },
+          { "text": "People there needed it, so it appeared" }
+        ],
+        "answer": 1,
+        "hints": ["The change is there before birth. So what did malaria do?", "Who was more likely to grow up and have children?"]
+      },
+      {
+        "type": "choose",
+        "say": "Both parents are carriers, AS. What is the chance that a child has two S copies?",
+        "options": [{ "text": "1 in 2" }, { "text": "1 in 4" }, { "text": "Certain" }],
+        "answer": 1,
+        "hints": ["Draw the square: A and S on top, A and S on the side.", "Only one of the four boxes has S twice."]
+      },
+      { "type": "done", "say": "You can follow one letter all the way to a living thing!", "offscreen": "Write a three-word message. Change one letter so that it still makes sense, then drop one letter and slide the rest up." }
+    ]
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": "g1-h04-l04",
+  "order": 4,
+  "title": "Saving for something",
+  "strand": "history",
+  "domain": "Economics",
+  "standards": ["D2.Eco.10.K-2"],
+  "objective": "Your child lives through ten pretend paydays and chooses each time to spend or to save. They explain why people save: for something that costs a lot, for something that's coming, and for surprises.",
+  "objectiveChild": "I can tell why people save, and what they give up to do it.",
+  "durationMin": 22,
+  "sessions": 3,
+  "materials": [
+    "A clear jar",
+    "30 coins, buttons or beans",
+    "Stickers and crackers for a pretend shop",
+    "A card for the goal and a paper strip with 6 boxes",
+    "A die",
+    "A clean plastic bottle and tape",
+    "Paper, a pencil and crayons"
+  ],
+  "vocabulary": [
+    { "word": "save", "meaning": "To keep money now so that you can use it later." },
+    { "word": "spend", "meaning": "To use money to get something." },
+    { "word": "goal", "meaning": "Something you are working toward." },
+    { "word": "emergency", "meaning": "A sudden problem that needs help right away." }
+  ],
+  "prerequisites": ["g1-h04-l02", "g1-h04-l03"],
+  "checks": [
+    {
+      "id": "g1-h04-l04-c1",
+      "prompt": "Say: 'My friend has a jar of coins that they don't spend. Why might they be saving? Give me two different reasons.'",
+      "lookFor": "Two kinds of reasons, such as something that costs a lot, and being ready for a surprise.",
+      "ifNotYet": "Play the ten days again with a new surprise, and ask what the jar was good for.",
+      "standards": ["D2.Eco.10.K-2"],
+      "milestone": "Explains why people save."
+    },
+    {
+      "id": "g1-h04-l04-c2",
+      "prompt": "Say: 'What would you like to save for? What will you have to give up while you wait? Will it be worth it?'",
+      "lookFor": "A goal, something given up, and a reason why it is or isn't worth it.",
+      "ifNotYet": "Start a real jar with a goal that's a week away. Talk about it each time a coin goes in.",
+      "standards": ["D2.Eco.10.K-2"],
+      "milestone": "Explains why people save."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-h04-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Saving for something",
+        "instructions_parent": "Read each question aloud. Let your child use coins for 4. In 7, any opinion is fine if there is a reason for it.",
+        "items": [
+          { "type": "problem", "text": "What does it mean to save money?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Give two different reasons why people save.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Ana gets 1 coin and saves it. What does she give up today? What could she get later?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A ball costs 5 coins. You earn 1 coin a day, and you save them all. How many days will it take?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Draw something that you'd like to save for. Draw one thing that you'd give up to get it.", "answer": "space", "space": 1.8 },
+          { "type": "problem", "text": "Mr. Lee doesn't want to buy anything at all. He still puts some money away each week. Why might he do that?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Dev saved for weeks. Now he has enough for the kite, and he buys it. Leo says, \"You should never spend it!\" What do you think? Why?", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Clink! When you save, you keep some now so you can use it later.", "show": [{ "text": "now" }, { "text": "later" }] },
+      {
+        "type": "choose",
+        "say": "A kite costs 4 coins. You have 1. You want the kite. What could you do?",
+        "options": [{ "text": "Spend your coin on candy." }, { "text": "Save until you have 4." }, { "text": "Lose the coin." }],
+        "answer": 1,
+        "hints": ["Do you have enough yet?", "How could 1 coin turn into 4?"]
+      },
+      {
+        "type": "sort",
+        "say": "Is it a reason to save, or is it spending right now?",
+        "bins": [{ "text": "A reason to save" }, { "text": "Spending now" }],
+        "items": [
+          { "text": "A bike costs a lot.", "bin": 0 },
+          { "text": "Here is my coin for a cookie!", "bin": 1 },
+          { "text": "Something may break one day.", "bin": 0 },
+          { "text": "I am paying for the bus.", "bin": 1 }
+        ],
+        "hints": ["Is the money being used today, or kept for later?", "Look for someone who is handing over money."]
+      },
+      {
+        "type": "choose",
+        "say": "You save 1 coin each day. The goal costs 3 coins. How many days will it take?",
+        "options": [{ "numeral": "1" }, { "numeral": "2" }, { "numeral": "3" }],
+        "answer": 2,
+        "hints": ["Put up one finger for each day.", "One coin, two coins... do you have enough yet?"]
+      },
+      {
+        "type": "choose",
+        "say": "What do you give up when you save a coin?",
+        "options": [{ "text": "a treat you could have today" }, { "text": "the coin, for good" }, { "text": "your jar" }],
+        "answer": 0,
+        "hints": ["The coin is still there. So what didn't you get?", "What could that coin have bought in the shop?"]
+      },
+      {
+        "type": "choose",
+        "say": "The washing machine breaks. Which family is ready?",
+        "options": [{ "text": "the one that spent it all on balloons" }, { "text": "the one that saved a little each week" }],
+        "answer": 1,
+        "hints": ["Who has some money put away?", "Remember the broken shoelace on day 4."]
+      },
+      {
+        "type": "order",
+        "say": "Put Sam's story in order.",
+        "items": [{ "text": "Sam picks a goal." }, { "text": "Sam earns some coins." }, { "text": "Sam fills up the jar." }, { "text": "Sam buys the kite." }],
+        "hints": ["First Sam needs to know what the coins are for.", "Can the jar fill up before there are any coins?"]
+      },
+      { "type": "done", "say": "You know why people save!", "offscreen": "Pick a small goal and put the first coin in a jar today." }
+    ]
+  }
+}

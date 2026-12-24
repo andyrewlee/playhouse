@@ -1,0 +1,138 @@
+{
+  "id": "g5-f01-l04",
+  "order": 4,
+  "title": "Confirm, self-correct and reread",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.5.4.c", "RF.5.4.a"],
+  "objective": "Your child learns to use the rest of the sentence to confirm a word or fix it, including words that are spelled the same but said with the stress in different places, such as record and record, present and present, and desert and desert. Your child also learns a fix-up ladder for when understanding breaks down in a long sentence or passage: reread, read on to the end of the sentence, put it in your own words, check who or what a word like he or it means, and ask. Reading the story The Desert Project, your child stops to check, fixes slips without being told and can tell what happened.",
+  "objectiveChild": "I can use the sentence to check a word, fix my own mistakes, and reread when something stops making sense.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A copy of The Desert Project, below",
+    "A sticky note for the fridge",
+    "Index cards for two-way word cards, about 10",
+    "Red paper or a red sticky note for a stop card",
+    "Sticky notes",
+    "A pencil",
+    "A spoon and a cup",
+    "A chapter book your child is reading"
+  ],
+  "vocabulary": [
+    {"word": "confirm", "meaning": "To check that something is right. You confirm a word by asking if it fits the sentence."},
+    {"word": "self-correct", "meaning": "To notice your own mistake and fix it, without anyone telling you."},
+    {"word": "homograph", "meaning": "A word spelled the same as another word but with a different meaning, and sometimes a different sound, like record (a thing) and record (to do)."},
+    {"word": "fix-up ladder", "meaning": "A list of things to try, one step at a time, when your reading stops making sense."}
+  ],
+  "prerequisites": ["g5-f01-l03", "g4-f01-l04"],
+  "checks": [
+    {
+      "id": "g5-f01-l04-c1",
+      "prompt": "Write and have your child read: 'The farm will produce more corn this year.' 'We bought fresh produce at the market.' 'Please don't desert your friends.' 'Camels can walk across the desert for days.' Then ask: 'How did you know how to say produce and desert each time?'",
+      "lookFor": "Each word said the right way: pro-DUCE (to make), PRO-duce (fruits and vegetables), de-SERT (to leave), DES-ert (a dry place). Your child explains that the rest of the sentence showed whether the word was an action or a thing.",
+      "ifNotYet": "Make a card for one two-way word a day, with an action sentence on one side and a thing sentence on the other. Read both sides and tap the stressed syllable. Do this for about a week.",
+      "standards": ["RF.5.4.c"],
+      "milestone": "Secure: all four said correctly and the reason explained without a hint."
+    },
+    {
+      "id": "g5-f01-l04-c2",
+      "prompt": "Read this sentence from The Desert Project aloud with one word wrong while your child follows along: 'The lamp had gotten so hot that one cactus dropped.' Ask: 'Did that make sense? Fix it.' Then ask: 'Why did Marco want to give up, and what did they do about it?'",
+      "lookFor": "Your child catches dropped, looks at the letters and fixes it to drooped. Your child explains that the lamp was too hot and a cactus drooped, so they moved the lamp higher and watered the plant, and it stood up again.",
+      "ifNotYet": "Play Spot my slip with a chapter book for about a week. After each page, ask your child to tell what happened before reading on, and to reread if they can't.",
+      "standards": ["RF.5.4.c", "RF.5.4.a"],
+      "milestone": "Secure: the slip caught and fixed, and the problem and solution told back, without a hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-f01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Confirm, self-correct and reread",
+        "instructions_parent": "For sentences 1 to 6 your child reads aloud, says the two-way word the right way and tells you how they knew. Problems 7 to 9 use The Desert Project, printed above, which they may reread and mark.",
+        "items": [
+          {"type": "passage"},
+          {"type": "oral", "text": "Dr. Okafor will record your height."},
+          {"type": "oral", "text": "Nana Mei gave me a present."},
+          {"type": "oral", "text": "Ravi's class will present the play tonight."},
+          {"type": "oral", "text": "Never refuse help when you need it."},
+          {"type": "oral", "text": "Uncle Tariq put the refuse in the trash can."},
+          {"type": "oral", "text": "The players signed a contract, and then their muscles began to contract in the cold."},
+          {"type": "oral", "text": "Find the sentence where Marco says he wants to stop. Say it in your own words."},
+          {"type": "problem", "text": "Reread the paragraph that begins \"They moved the lamp higher.\" What did the cousins do to save the cactus?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why does the teacher say the project shows patience? Find the proof.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Some words are spelled the same but said two ways. The stress moves. REC ord is a thing. re CORD is something you do. The sentence tells you which one it is.", "show": [{"text": "REC ord"}, {"text": "re CORD"}]},
+      {
+        "type": "choose",
+        "say": "Read: We need to record the temperature every hour. How do you say record here?",
+        "options": [{"text": "re CORD, because it is something they will do"}, {"text": "REC ord, because it is a thing"}],
+        "answer": 0,
+        "hints": ["Look at the word just before record. Is it about a thing, or about doing something?", "Need to is followed by an action, like need to eat. Actions in these pairs have the stress on the second syllable."]
+      },
+      {
+        "type": "choose",
+        "say": "Read: You can't desert me now! What does desert mean in this sentence?",
+        "options": [{"text": "a hot, dry place"}, {"text": "to leave someone alone"}],
+        "answer": 1,
+        "hints": ["Who is talking to whom? Is the word a place, or something a person does?", "Try putting each meaning into the sentence. Which one makes sense?"]
+      },
+      {
+        "type": "choose",
+        "say": "Read: Marco thought for a minute. How do you say minute here?",
+        "options": [{"text": "MIN it, a short amount of time"}, {"text": "my NOOT, very tiny"}],
+        "answer": 0,
+        "hints": ["What do you do for a minute when you think?", "The words for a tell you it is an amount. Is it an amount of time or a size?"]
+      },
+      {
+        "type": "sort",
+        "say": "Sort by how the word in each sentence is said.",
+        "bins": [{"text": "stress on the first syllable: a thing"}, {"text": "stress on the second syllable: an action"}],
+        "items": [
+          {"text": "Our project is due Friday.", "bin": 0},
+          {"text": "A small object fell off the shelf.", "bin": 0},
+          {"text": "We bought fresh produce.", "bin": 0},
+          {"text": "We present it on Friday.", "bin": 1},
+          {"text": "I object to that idea.", "bin": 1},
+          {"text": "Farms produce our food.", "bin": 1}
+        ],
+        "hints": ["Find the two-way word in each sentence. Is it a thing, or something someone does?", "Words like our, a and fresh come before things. Words like we, I and farms come before actions."]
+      },
+      {
+        "type": "choose",
+        "say": "Jay read: The plants seemed content. Jay said CON tent, like the words on a page. What should Jay do?",
+        "options": [{"text": "Keep going, because every word was read."}, {"text": "Notice it doesn't make sense, reread, and say con TENT, meaning happy."}],
+        "answer": 1,
+        "hints": ["Can plants seem like the words on a page? Does that make sense?", "Content can also mean happy and calm. Where does the stress go for that meaning?"]
+      },
+      {
+        "type": "choose",
+        "say": "You just read a long sentence, and you are not sure what happened. What is the best first step?",
+        "options": [{"text": "Skip to the next page."}, {"text": "Read faster so you finish sooner."}, {"text": "Reread the sentence slowly, then say it in your own words."}],
+        "answer": 2,
+        "hints": ["Which choice helps you understand, not just finish?", "Good readers go back. Which choice goes back to the sentence?"]
+      },
+      {
+        "type": "choose",
+        "say": "In The Desert Project, why did one cactus droop?",
+        "options": [{"text": "It was planted upside down."}, {"text": "The sand was too cold."}, {"text": "The lamp got too hot."}],
+        "answer": 2,
+        "hints": ["Find the part where Marco wants to give up.", "What did Lena and Marco move to fix the problem?"]
+      },
+      {
+        "type": "choose",
+        "say": "Read: The teacher praised the class for its good conduct on the trip. How do you say conduct here?",
+        "options": [{"text": "con DUCT, to lead"}, {"text": "CON duct, the way someone behaves"}],
+        "answer": 1,
+        "hints": ["Is conduct a thing the class has, or something someone does here?", "The words its good come before it. Do they come before a thing or an action?"]
+      },
+      {"type": "done", "say": "You can check words with the sentence, fix your own mistakes and reread to understand! Now let's play away from the screen.", "offscreen": "Two-way hunt: find a word in a book that can be said two ways, like record, present or object. Read its sentence and explain how you knew which way to say it."}
+    ]
+  }
+}

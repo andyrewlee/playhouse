@@ -1,0 +1,120 @@
+{
+  "id": "g3-h03-l03",
+  "order": 3,
+  "title": "Two views of the same day",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.His.5.3-5", "D2.His.6.3-5"],
+  "objective": "Your child compares records made by different people, including a Lakota winter count and an English letter about the 1621 harvest, and explains how what had happened to people shaped what they saw and recorded.",
+  "objectiveChild": "I can explain why two people recorded the same day differently, by asking who they were and what had happened to them.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "Paper and pencils for each person",
+    "4 slips of paper",
+    "An envelope or folded card",
+    "Crayons",
+    "A map that shows Massachusetts",
+    "A timer"
+  ],
+  "vocabulary": [
+    { "word": "source", "meaning": "Something from the past that tells us about it, such as a letter, a picture or a story passed down." },
+    { "word": "eyewitness", "meaning": "A person who was there and saw it happen." },
+    { "word": "winter count", "meaning": "A record kept by some Plains nations, with one picture for each year." },
+    { "word": "ally", "meaning": "A person or nation that has agreed to help another." },
+    { "word": "perspective", "meaning": "The way someone sees things because of who they are and what has happened to them." }
+  ],
+  "prerequisites": ["g3-h03-l02"],
+  "checks": [
+    {
+      "id": "g3-h03-l03-c1",
+      "prompt": "Say: 'What had happened to the Wampanoag, and to the English, before the harvest of 1621? How might it have changed what each of them felt that day?'",
+      "lookFor": "The Wampanoag had lost most of their people in many towns to sickness and needed allies. The English had lost about half their people and needed food and help. Links one of these to a feeling or a choice.",
+      "ifNotYet": "Lay out the four slips again. For each, ask 'If this were us, what would we want? What would we watch for?'",
+      "standards": ["D2.His.5.3-5"],
+      "milestone": "Connects what was happening at the time with how people saw events."
+    },
+    {
+      "id": "g3-h03-l03-c2",
+      "prompt": "Say: 'Winslow wrote a letter to a friend in England about the harvest. How did who he was, and what he wanted, shape what he wrote and what he left out?'",
+      "lookFor": "He was English and wanted others to come, so it sounds cheerful. He doesn't say why the Wampanoag men came or how it seemed to them.",
+      "ifNotYet": "Record one meal separately again and compare. Ask 'What does your page show about you?' Then ask the same about Winslow.",
+      "standards": ["D2.His.6.3-5"],
+      "milestone": "Explains how a person's perspective shaped the source they made."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-h03-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Two views of the same day",
+        "instructions_parent": "Put the notes and the passage away first. In 5, listen for how sure your child sounds. In 7, look for a reason for each writer.",
+        "items": [
+          { "type": "problem", "text": "What is a source? Give an example.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Who wrote the only account we have by someone who was at the 1621 harvest? Who was he writing to?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name one thing that had happened to the English before that harvest, and one that had happened to the Wampanoag.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Why might Winslow have wanted his letter to sound cheerful?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why might about 90 Wampanoag men have come to Plymouth that day?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Battiste Good's band chose one picture for each year. What can a record like that do well? What can't it do?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A new road is opened. The mayor writes about it, and so does a woman whose shop was knocked down for it. What will each one put in? Why?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Draw one picture to stand for your last year. Then write who else in your family might have chosen a different picture, and what it would be.", "answer": "space", "space": 2.4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "Every record was made by someone, for someone. Ask three questions about it.", "show": [{ "text": "Who made it?" }, { "text": "Who was it for?" }, { "text": "What had just happened?" }] },
+      {
+        "type": "sort",
+        "say": "In 1833 people saw thousands of falling stars. Which of these could be a source about that night?",
+        "bins": [{ "text": "A source about that night" }, { "text": "Not a source about it" }],
+        "items": [
+          { "text": "a Lakota picture for that year", "bin": 0 },
+          { "text": "a letter from someone who saw it", "bin": 0 },
+          { "text": "a story told by a grandmother who was there", "bin": 0 },
+          { "text": "a cartoon about a star named Bob", "bin": 1 }
+        ],
+        "hints": ["Which ones came from people who saw it?", "A source can be a picture or a spoken story. It doesn't have to be writing."]
+      },
+      {
+        "type": "choose",
+        "say": "Winslow wanted more people to come to Plymouth. How would his letter probably sound?",
+        "options": [{ "text": "cheerful, with news of plenty of food" }, { "text": "full of warnings to stay away" }, { "text": "empty, with nothing about food" }],
+        "answer": 0,
+        "hints": ["What would make a friend want to come?", "He wrote that they were far from want."]
+      },
+      {
+        "type": "choose",
+        "say": "The Wampanoag had agreed to help the English if they were attacked. Then they heard guns. What might they have thought?",
+        "options": [{ "text": "It must be a birthday" }, { "text": "There is no one there" }, { "text": "There could be trouble, so we should go and see" }],
+        "answer": 2,
+        "hints": ["What do guns often mean?", "What had they promised in the spring?"]
+      },
+      {
+        "type": "place",
+        "say": "What had happened before the harvest? Match each group.",
+        "items": [{ "text": "the English at Plymouth" }, { "text": "the Wampanoag" }],
+        "spots": [{ "text": "Sickness from ships had emptied many of their towns" }, { "text": "Half of them had died since they sailed here" }],
+        "answer": [1, 0],
+        "hints": ["Who had just come across the sea?", "Who already had many towns along the coast?"]
+      },
+      {
+        "type": "choose",
+        "say": "Winslow's letter doesn't say why the Wampanoag came. What should we do?",
+        "options": [{ "text": "Decide that they had no reason" }, { "text": "Look for other sources, and ask what Wampanoag people say" }, { "text": "Throw the letter away" }],
+        "answer": 1,
+        "hints": ["If one page leaves something out, where else can you look?", "Whose view is missing from the letter?"]
+      },
+      {
+        "type": "choose",
+        "say": "A winter count has one picture for each year. Who decided what to draw for Battiste Good's band?",
+        "options": [{ "text": "The people talked and agreed together" }, { "text": "A king in England" }, { "text": "It was picked by chance" }],
+        "answer": 0,
+        "hints": ["Whose memories was it meant to keep?", "Your family tried this. Did one person choose?"]
+      },
+      { "type": "done", "say": "You can ask good questions about who made a record, and why.", "offscreen": "Find a family photo. Who took it? What might they have been thinking?" }
+    ]
+  }
+}

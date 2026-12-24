@@ -1,0 +1,140 @@
+{
+  "id": "g7-s03-l01",
+  "order": 1,
+  "title": "Plants make food from light",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-LS1-6"],
+  "objective": "Your child sinks circles of leaf, gives some light and keeps some dark, and graphs how many float as oxygen builds up inside. They explain with evidence how photosynthesis takes in carbon dioxide, water and light energy and gives sugar and oxygen.",
+  "objectiveChild": "I can use evidence to explain how a plant makes food from air, water and light, and where the matter and the energy go.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "Fresh spinach and a hole punch or stiff straw",
+    "A 10 mL medicine syringe with no needle",
+    "Baking soda, dish soap, water and two clear glasses",
+    "A bright lamp or strong window light, and foil or a dark cupboard",
+    "A timer and graph paper",
+    "Dry beans, rice and short pasta",
+    "A die and 10 coins"
+  ],
+  "vocabulary": [
+    { "word": "photosynthesis", "meaning": "Using light energy to build sugar from carbon dioxide and water, with oxygen left over." },
+    { "word": "chloroplast", "meaning": "The green part of a plant cell where photosynthesis happens." },
+    { "word": "carbon dioxide", "meaning": "A gas in the air made of carbon and oxygen. Living things breathe it out, and plants take it in." },
+    { "word": "minerals", "meaning": "Substances from soil that plants need in small amounts. They give no energy." },
+    { "word": "producer", "meaning": "A living thing that makes its own food, usually from light." }
+  ],
+  "prerequisites": ["g7-s02-l02", "g7-s01-l03"],
+  "checks": [
+    {
+      "id": "g7-s03-l01-c1",
+      "prompt": "Point to a plant or a tree. Say: 'What is that made out of, and how did it get there? Tell me about the stuff first, then the energy.'",
+      "lookFor": "The stuff is mostly carbon from carbon dioxide in the air, plus water, with a little from the soil. The energy is from light, stored in the sugar.",
+      "ifNotYet": "Build sugar from 6 carbon dioxide and 6 water with beans, rice and pasta. Ask of every piece 'Where did this one come from?'",
+      "standards": ["MS-LS1-6"],
+      "milestone": "Explains with evidence how photosynthesis moves matter and energy."
+    },
+    {
+      "id": "g7-s03-l01-c2",
+      "prompt": "Say: 'Ten leaf circles are under water in the dark, and ten are in the light. What will you see, and what would it prove?'",
+      "lookFor": "The ones in the light rise as oxygen builds up in them. The ones in the dark stay down. This shows that light is needed to make the gas.",
+      "ifNotYet": "Run the test again with fresh leaves. Before each count, have your child say what is going on inside the leaf.",
+      "standards": ["MS-LS1-6"],
+      "milestone": "Explains with evidence how photosynthesis moves matter and energy."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-s03-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Plants make food from light",
+        "instructions_parent": "No graph and no reading. Beans, rice and pasta are fine for 3. In 6 and 8, look for matter and energy as two separate things.",
+        "items": [
+          { "type": "problem", "text": "What three things does a leaf need to make sugar? Where does each come from?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "In our test, why did the circles in the light rise?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Fill in the missing number: 6 carbon dioxide + 6 water → 1 sugar + ____ oxygen. How do you know?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Here are another family's results: how many circles out of 10 were floating. What claim can they make? Use two numbers.", "visual": { "kind": "table", "rows": [["Glass", "Start", "5 min", "10 min", "15 min", "20 min"], ["light", "0", "2", "6", "9", "10"], ["dark", "0", "0", "0", "0", "0"]] }, "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "After 20 minutes they moved the floating circles into the dark. An hour later, most had sunk again. What were the leaf cells doing with the oxygen?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a leaf. Use one color of arrow for matter going in and out, and another for energy.", "answer": "space", "space": 2.0 },
+          { "type": "problem", "text": "Hana says, \"Fertilizer is plant food, so that's where plants get their energy.\" What is right in what she says, and what's wrong?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Smoke from a huge volcano dims the sunlight over a region for a year. Predict what happens to the plants and to the animals that eat them, and use both matter and energy in your answer.", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "A leaf builds food out of things you can't see. Let's see what you remember.", "show": [{ "text": "air" }, { "text": "water" }, { "text": "light" }] },
+      {
+        "type": "sort",
+        "say": "In photosynthesis, what goes in and what comes out?",
+        "bins": [{ "text": "Goes in" }, { "text": "Comes out" }],
+        "items": [
+          { "text": "carbon dioxide", "bin": 0 },
+          { "text": "oxygen", "bin": 1 },
+          { "text": "water", "bin": 0 },
+          { "text": "sugar", "bin": 1 }
+        ],
+        "hints": ["What does the plant build, and what does it build from?", "It's cellular respiration run backward."]
+      },
+      {
+        "type": "choose",
+        "say": "Where does most of the weight of a big tree come from?",
+        "options": [
+          { "text": "Soil that the roots ate" },
+          { "text": "Carbon dioxide and water" },
+          { "text": "Sunlight that turned into wood" }
+        ],
+        "answer": 1,
+        "hints": ["Is there a deep hole under a big tree?", "Light gives energy, not stuff. Which answer gives the atoms?"]
+      },
+      {
+        "type": "choose",
+        "say": "Sunken leaf circles rise in bright light. Why?",
+        "options": [
+          { "text": "Light pushes them up" },
+          { "text": "Warm water makes everything float" },
+          { "text": "Oxygen they make builds up inside" }
+        ],
+        "answer": 2,
+        "hints": ["What did you see on their edges just before they rose?", "A gas takes up space inside the leaf, like a tiny life jacket."]
+      },
+      {
+        "type": "choose",
+        "say": "What does a plant use for energy at midnight?",
+        "options": [
+          { "text": "Sugar that it made earlier" },
+          { "text": "Moonlight" },
+          { "text": "Nothing, it switches off" }
+        ],
+        "answer": 0,
+        "hints": ["Do plant cells have mitochondria?", "It uses its savings from the day."]
+      },
+      {
+        "type": "choose",
+        "say": "Priestley's mint mended the air on some days and not on others. What was he not controlling?",
+        "options": [
+          { "text": "The color of the jar" },
+          { "text": "The light" },
+          { "text": "The kind of mouse" }
+        ],
+        "answer": 1,
+        "hints": ["What does a leaf need besides air and water?", "Think of a sunny window and a dim corner."]
+      },
+      {
+        "type": "choose",
+        "say": "Where is the sun's energy after photosynthesis?",
+        "options": [
+          { "text": "Stored in the sugar" },
+          { "text": "In the oxygen bubble as light" },
+          { "text": "In the soil" }
+        ],
+        "answer": 0,
+        "hints": ["What did you eat today that a plant had made?", "It's stored in how the sugar's atoms are arranged, ready for when it reacts with oxygen."]
+      },
+      { "type": "done", "say": "You know how a leaf turns air into food!", "offscreen": "Pick one food from today and trace it back to a green leaf." }
+    ]
+  }
+}

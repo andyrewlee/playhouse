@@ -1,0 +1,287 @@
+{
+  "id": "g8-h03-l04",
+  "order": 4,
+  "title": "The civil rights movement",
+  "strand": "history",
+  "domain": "Civics",
+  "standards": [
+    "D2.Civ.14.6-8",
+    "D2.Civ.2.6-8"
+  ],
+  "objective": "Your child plans transport for a bus boycott, sorts the tools and citizen roles behind the Montgomery boycott, and compares its methods with the 1977 disability rights sit-in and a cause today.",
+  "objectiveChild": "I can explain how citizens in many roles won change in Montgomery, and compare it with movements since.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A large sheet of paper or a town map",
+    "About 24 slips or cards",
+    "12 counters",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {
+      "word": "segregation",
+      "meaning": "Keeping people apart by race, by law or by custom."
+    },
+    {
+      "word": "boycott",
+      "meaning": "Refusing to buy or use something in order to bring about a change."
+    },
+    {
+      "word": "petitioner",
+      "meaning": "A person who formally asks the government for something."
+    },
+    {
+      "word": "civil disobedience",
+      "meaning": "Breaking a law on purpose and peacefully, because you believe it is unjust."
+    },
+    {
+      "word": "activist",
+      "meaning": "A person who works to bring about change."
+    }
+  ],
+  "prerequisites": [
+    "g8-h03-l03"
+  ],
+  "checks": [
+    {
+      "id": "g8-h03-l04-c1",
+      "prompt": "Say: 'Compare how people spread the word and put on pressure in Montgomery in 1955 with how people do it for a cause today.'",
+      "lookFor": "Names methods from both, such as leaflets, walking and lawsuits, and posts, petitions or marches. Gives one thing that is the same and one real difference.",
+      "ifNotYet": "Take one tool from the chart a day, and find its nearest match now.",
+      "standards": [
+        "D2.Civ.14.6-8"
+      ],
+      "milestone": "Explains how citizens' roles and methods combine to bring about change."
+    },
+    {
+      "id": "g8-h03-l04-c2",
+      "prompt": "Say: 'Name four different roles a citizen can play, and tell me how one of them mattered in the civil rights movement.'",
+      "lookFor": "Four roles, such as voter, juror, petitioner, protester, taxpayer, soldier or office-holder, with a true example, such as people who brought the court case or tried to register.",
+      "ifNotYet": "Pick one role each day and ask, 'Who was kept out of this one? What did they do about it?'",
+      "standards": [
+        "D2.Civ.2.6-8"
+      ],
+      "milestone": "Explains how citizens' roles and methods combine to bring about change."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g8-h03-l04.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The civil rights movement",
+        "instructions_parent": "Charts away. In 4, ask to see the working. In 5, look for at least three labeled roles. In 8 the order matters as much as the tools.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "What was segregation? What is a boycott?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Why is \"Rosa Parks was tired, so she sat down\" a poor explanation of the boycott?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "What did Jo Ann Robinson do, and what did she risk?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "A car pool has 40 cars. Each carries 5 people and makes 2 trips. How many people can it move in a morning? What else does it need besides cars?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Draw a web with the boycott's success in the middle and five things that made it possible around it. Label the citizen role in at least three, such as petitioner, protester, driver or witness in court.",
+            "answer": "space",
+            "space": 1.8
+          },
+          {
+            "type": "problem",
+            "text": "How did a boycott and a lawsuit push different people?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Compare the Montgomery boycott and the 1977 sit-in for disability rights. Give one thing that is the same and one that is different.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Students want a safe crossing outside their school. Choose three tools they could use, say who each would push, and put them in the order you would try them.",
+            "answer": "lines",
+            "lines": 4
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "One person sat down. How did fifty thousand get the message?",
+        "show": [
+          {
+            "text": "leaflet"
+          },
+          {
+            "text": "list"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is a boycott?",
+        "options": [
+          {
+            "text": "A fight in the street"
+          },
+          {
+            "text": "A vote in Congress"
+          },
+          {
+            "text": "Refusing to use something to bring about change"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "What did people in Montgomery stop doing?",
+          "They stayed off the buses."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why could the Montgomery boycott start only four days after Rosa Parks was arrested?",
+        "options": [
+          {
+            "text": "The mayor asked for it"
+          },
+          {
+            "text": "Women in the city had already planned for one"
+          },
+          {
+            "text": "The buses had broken down"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Who typed the leaflet that same night?",
+          "The Women's Political Council had warned the mayor the year before."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which tool pushed whom?",
+        "bins": [
+          {
+            "text": "Pushed the bus company"
+          },
+          {
+            "text": "Pushed the courts"
+          }
+        ],
+        "items": [
+          {
+            "text": "thousands of people walk",
+            "bin": 0
+          },
+          {
+            "text": "four women sue the city",
+            "bin": 1
+          },
+          {
+            "text": "riders stop paying fares",
+            "bin": 0
+          },
+          {
+            "text": "lawyers argue about the Constitution",
+            "bin": 1
+          }
+        ],
+        "hints": [
+          "Which ones cost the company money?",
+          "A judge listens to a case."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A car pool has 20 cars. Each carries 4 people and makes 2 trips. How many people can it move?",
+        "options": [
+          {
+            "text": "160"
+          },
+          {
+            "text": "80"
+          },
+          {
+            "text": "26"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "First work out one trip for all the cars.",
+          "20 times 4 is 80, and there are 2 trips."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In 1977, disabled protesters stayed in a government office for 26 days. How was that like Montgomery?",
+        "options": [
+          {
+            "text": "Both were about buses"
+          },
+          {
+            "text": "Both took planning and people who stuck with it"
+          },
+          {
+            "text": "Both were over in a day"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Think of what it takes to last for weeks.",
+          "Someone had to arrange food, just as someone arranged cars."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these in order, first to last.",
+        "items": [
+          {
+            "text": "Claudette Colvin is arrested"
+          },
+          {
+            "text": "Rosa Parks is arrested"
+          },
+          {
+            "text": "The boycott begins"
+          },
+          {
+            "text": "The Supreme Court rules on the buses"
+          }
+        ],
+        "hints": [
+          "One arrest came nine months before the famous one.",
+          "The ruling came near the end of the boycott."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You can see the people behind the picture.",
+        "offscreen": "Who does the quiet work in something your family belongs to? Thank them."
+      }
+    ]
+  }
+}

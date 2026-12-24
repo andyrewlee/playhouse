@@ -1,0 +1,148 @@
+{
+  "id": "k2-u02-l09",
+  "order": 9,
+  "title": "Pictures Go with the Words",
+  "strand": "literacy",
+  "domain": "books-print",
+  "standards": ["RL.K.7", "RI.K.7", "L.K.1.e"],
+  "skills": ["rc-illustrations", "lv-prepositions", "ph-emergent-reading"],
+  "foundations": ["ELOF P-LIT 5", "ELOF P-LIT 2", "CA PLF Reading 4.1"],
+  "objective": "I can find the picture that shows what the words say, and tell the words that go with a picture.",
+  "objectiveChild": "I can find the picture that shows what the words say, and tell the words that go with a picture.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "the story Where Is Nan (in this lesson)",
+    "a stuffed animal or toy cat",
+    "a box",
+    "a bed or a chair",
+    "3 sheets of paper folded into a little book",
+    "crayons",
+    "a picture book with one picture on each page",
+    "a fact book with photos (any animal, truck or food book)"
+  ],
+  "manipulatives": ["story-cards", "picture-cards"],
+  "vocabulary": [
+    "picture / illustration",
+    "words",
+    "show",
+    "match / go with",
+    "on, under, in, next to",
+    "photo"
+  ],
+  "review": ["k2-u02-l04", "k2-u01-l04"],
+  "checks": [
+    {
+      "id": "k2-u02-l09-check",
+      "prompt": "In any picture book, read one sentence and ask: \"Which part of the picture shows that?\" Then turn the page, cover the words with your hand, and ask: \"What do you think the words say on this page?\"",
+      "lookFor": "Points to the part of the picture that shows the sentence, and tells words that fit the next picture, in a story and in a fact book.",
+      "ifNotYet": "Almost: Points to the right picture but needs a choice of two, or tells about the picture in one word (\"cat\") instead of words for the page.\nNot yet: Points to a part of the page that doesn't match the words, even with a choice of two.",
+      "standards": ["RL.K.7", "RI.K.7"],
+      "ifEasy": "Close choices. Two pictures that differ in one thing only: a cat on a box and a cat in a box.",
+      "milestone": "Picks the picture that shows a sentence you read and tells in their own words what a picture shows, in a story and in a fact book, on 2 different days with 2 different books."
+    }
+  ],
+  "printablePdfs": ["printables/u02/k2-u02-l09.pdf"],
+  "printableSpec": {
+    "page_title": "Pictures and Words",
+    "instructions_for_parent": "Read each line aloud. Read the words in quotes slowly, and let your child find the picture that goes with them. For the drawing box, read the words, then your child draws a picture that shows them.",
+    "sections": [
+      {"type": "text", "text": "The pictures show what the words say."},
+      {
+        "type": "picture_choice_row",
+        "prompt": "The words say: \"Pip has a cat.\" Circle the picture that goes with the words.",
+        "pictures": ["dog", "cat", "fish"],
+        "answer": ["cat"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "A farm book says: \"A hen lays eggs.\" Circle the pictures that go with the words.",
+        "pictures": ["hen", "cow", "egg", "pig"],
+        "answer": ["hen", "egg"]
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Draw a picture for these words: \"Nan the cat is in a box.\"",
+        "lines": 0
+      },
+      {
+        "type": "sequence_cards",
+        "prompt": "Cut out the pictures. Glue them in the same order as the words: Pip had a bath. Pip went to bed. Pip woke up.",
+        "steps": [
+          {"caption": "Pip had a bath.", "picture": "bath"},
+          {"caption": "Pip went to bed.", "picture": "bed"},
+          {"caption": "Pip woke up.", "picture": "sun"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "A book has words and pictures. The picture and the word cat go together.",
+        "show": [{"picture": "cat"}, {"text": "cat"}]
+      },
+      {
+        "type": "story",
+        "say": "",
+        "pages": [
+          {"say": "Pip has a cat named Nan.", "picture": "cat"},
+          {"say": "Nan sat on the bed.", "picture": "cat-on-bed"},
+          {"say": "Then Nan hid under the bed.", "picture": "cat-under-bed"},
+          {"say": "Pip looked and looked. Nan was in a box!", "picture": "cat-in-box"},
+          {"say": "Pip gave Nan a big hug.", "picture": "cat-and-girl"}
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The words say: Nan sat on the bed. Which picture shows that?",
+        "hints": ["Is Nan on the bed or under it in each picture?"],
+        "options": [{"picture": "cat-on-bed"}, {"picture": "cat-under-bed"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "The words say: Nan was in a box. Which picture shows that?",
+        "hints": ["Nan is a cat. Which picture has a cat inside the box?"],
+        "options": [{"picture": "dog-in-box"}, {"picture": "cat-in-box"}, {"picture": "cat-on-box"}],
+        "answer": 1
+      },
+      {
+        "type": "show",
+        "say": "Look at this picture. Where is Nan? Tell your grown-up the words.",
+        "parentCard": "Listen for words that fit the picture, like: Nan is under the bed. Then say: Your words match the picture!",
+        "show": {"picture": "cat-under-bed"}
+      },
+      {
+        "type": "order",
+        "say": "Put the pictures in the same order as the story.",
+        "items": [
+          {"picture": "cat-on-bed", "text": "on the bed"},
+          {"picture": "cat-under-bed", "text": "under the bed"},
+          {"picture": "cat-in-box", "text": "in a box"}
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A farm book says: A hen lays eggs. Which picture goes with those words?",
+        "options": [{"picture": "cow"}, {"picture": "hen-and-egg"}, {"picture": "pig"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "The words say: It is time for a bath. Which picture shows that?",
+        "hints": ["Which picture shows where you wash with water?"],
+        "options": [{"picture": "bus"}, {"picture": "bath"}, {"picture": "cake"}],
+        "answer": 1
+      },
+      {
+        "type": "say-aloud",
+        "say": "Get a picture book. Point to a picture. Tell your grown-up what it shows!",
+        "parentCard": "Read the words on that page. Ask: Does the picture show what the words say?"
+      },
+      {"type": "done", "say": "You matched pictures and words. Pictures help tell the story!"}
+    ]
+  }
+}

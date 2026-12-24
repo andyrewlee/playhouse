@@ -1,0 +1,292 @@
+{
+  "id": "g5-h02-l02",
+  "order": 2,
+  "title": "Trails and new homes",
+  "strand": "history",
+  "domain": "Geography",
+  "standards": [
+    "D2.Geo.7.3-5",
+    "D2.His.9.3-5"
+  ],
+  "objective": "Your child totals a real 1849 packing list, chooses what fits in a wagon and traces why the trail followed rivers. They read from Amelia Knight's 1853 diary and explain what diaries, guidebooks, remains and family stories each tell about travelers and the Native nations whose lands they crossed.",
+  "objectiveChild": "I can explain why the trails went where they did, and what different kinds of sources tell us about them.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "A calculator",
+    "15 small slips",
+    "A shoebox",
+    "A map of the United States that shows rivers",
+    "4 index cards",
+    "Grid paper and colored pencils",
+    "A die and a coin for each player",
+    "Flour, water, salt and oil, with an adult to fry",
+    "The unit timeline"
+  ],
+  "vocabulary": [
+    {
+      "word": "emigrant",
+      "meaning": "A person who leaves home to live in another place."
+    },
+    {
+      "word": "overland",
+      "meaning": "Across the land, not by sea."
+    },
+    {
+      "word": "oxen",
+      "meaning": "Strong cattle trained to pull heavy loads."
+    },
+    {
+      "word": "cholera",
+      "meaning": "A deadly sickness caught from dirty water."
+    },
+    {
+      "word": "homeland",
+      "meaning": "The place a people comes from and belongs to."
+    }
+  ],
+  "prerequisites": [
+    "g5-h02-l01"
+  ],
+  "checks": [
+    {
+      "id": "g5-h02-l02-c1",
+      "prompt": "Draw a river that curves and two towns with a straight line between them. Say: 'Wagon trains almost never took the straight line. Why? What else, besides land and water, made people choose where to go?'",
+      "lookFor": "The animals and people needed water and grass each day. People also went where they had heard of good land, had family, or shared a faith.",
+      "ifNotYet": "Play Rivers and Gaps and stop each time a team runs dry. Then trace the real route with a finger and say what each river gave.",
+      "standards": [
+        "D2.Geo.7.3-5"
+      ],
+      "milestone": "Explains how land and people's hopes shaped where they moved."
+    },
+    {
+      "id": "g5-h02-l02-c2",
+      "prompt": "Say: 'How do we know what life on the trail was like? Name three kinds of sources and what each one can explain.'",
+      "lookFor": "Names three, such as a diary, a guidebook, graves or ruts, or a family story, and matches each with something it can explain.",
+      "ifNotYet": "Take one source card a day and finish: 'This can tell us ____. It can't tell us ____.'",
+      "standards": [
+        "D2.His.9.3-5"
+      ],
+      "milestone": "Explains how different kinds of sources are used to understand the past."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g5-h02-l02.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Trails and new homes",
+        "instructions_parent": "Keep the calculator for question 1 only. In 7, a sensible guess with a reason is right. In 8, the trail should have a reason at each bend.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "A wagon holds 2,500 pounds. The food weighs 2,170 pounds and the tools weigh 180. How many pounds are left?",
+            "answer": "box"
+          },
+          {
+            "type": "problem",
+            "text": "Why did the trails follow rivers?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Name one thing besides land and water that drew families west.",
+            "answer": "lines",
+            "lines": 1
+          },
+          {
+            "type": "problem",
+            "text": "What killed the most people on the trail?",
+            "answer": "lines",
+            "lines": 1
+          },
+          {
+            "type": "problem",
+            "text": "What can a diary tell us that a guidebook can't? What can a guidebook tell us that a diary might not?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "How did Native people help travelers? How did the travelers change life for them?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Archaeologists find a broken stove, two graves and a child's button beside an old trail. What might each one tell a historian?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Draw an invented land with a desert, a river, a mountain range with one low gap, and two towns far apart. Draw the trail you think people would make, and give two reasons.",
+            "answer": "space",
+            "space": 2.2
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Families walked about 2,000 miles to Oregon. What do you remember about the road, and how we know?",
+        "show": [
+          {
+            "text": "wagon"
+          },
+          {
+            "text": "river"
+          },
+          {
+            "text": "diary"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A wagon can carry 2,500 pounds. The food weighs 2,170 pounds. How much is left for everything else?",
+        "options": [
+          {
+            "text": "330 pounds"
+          },
+          {
+            "text": "430 pounds"
+          },
+          {
+            "text": "1,330 pounds"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "2,170 plus what makes 2,500?",
+          "Count up: 30 more is 2,200. Then how many hundreds?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why did the trail bend to follow rivers?",
+        "options": [
+          {
+            "text": "Rivers always run straight west"
+          },
+          {
+            "text": "Boats pulled the wagons"
+          },
+          {
+            "text": "Oxen and people needed water and grass every day"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "What would an ox ask for at the end of the day?",
+          "What grows beside a river on a dry plain?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which source would tell you this best?",
+        "bins": [
+          {
+            "text": "A guidebook"
+          },
+          {
+            "text": "A diary"
+          }
+        ],
+        "items": [
+          {
+            "text": "how much flour to pack",
+            "bin": 0
+          },
+          {
+            "text": "how cross everyone was in the rain",
+            "bin": 1
+          },
+          {
+            "text": "what supplies cost to buy",
+            "bin": 0
+          },
+          {
+            "text": "what one family threw away",
+            "bin": 1
+          }
+        ],
+        "hints": [
+          "Was it written before the trip, or during it?",
+          "A guidebook gives advice. A diary tells what happened."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What was the most common cause of death on the trail?",
+        "options": [
+          {
+            "text": "Attacks"
+          },
+          {
+            "text": "Disease"
+          },
+          {
+            "text": "Rattlesnakes"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "What did people drink, and where did it come from?",
+          "Cholera spreads in dirty water."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is true about Native people and the travelers?",
+        "options": [
+          {
+            "text": "They often traded, and guided people across rivers"
+          },
+          {
+            "text": "They almost always fought"
+          },
+          {
+            "text": "They never met"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Who sold Amelia Knight fresh salmon?",
+          "Who knew the dangerous rivers best?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You find a heavy iron stove lying beside an old trail. What is the best guess?",
+        "options": [
+          {
+            "text": "Somebody built a kitchen there"
+          },
+          {
+            "text": "It fell from a train"
+          },
+          {
+            "text": "A family had to lighten its wagon"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "What did families do when the oxen were worn out?",
+          "Which would you leave behind first, the stove or the flour?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You know why the trail went where it did.",
+        "offscreen": "If you had to leave home with one box, what would you put in it? Ask someone else, and compare."
+      }
+    ]
+  }
+}

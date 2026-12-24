@@ -1,0 +1,171 @@
+{
+  "id": "g6-r02-l03",
+  "order": 3,
+  "title": "How a text develops a key person",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.6.3"],
+  "objective": "Your child analyzes in detail how a short biography of the fossil hunter Mary Anning introduces her, illustrates what she was like through anecdotes and examples, and develops the reader's picture of her from section to section. They explain why the author chose particular stories and where the author placed them.",
+  "objectiveChild": "I can explain how an author introduces a real person, shows what they are like with anecdotes and examples, and develops them across a text.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The biography Mary Anning: The Fossil Hunter of Lyme Regis, printed in large type",
+    "An index card with two openings about a relative",
+    "A large sheet of paper, big enough to trace a person",
+    "A marker",
+    "About 12 index cards",
+    "Two pencils",
+    "A sheet of paper for a flowchart"
+  ],
+  "vocabulary": [
+    {"word": "introduce", "meaning": "To bring a person or idea into a text for the first time."},
+    {"word": "illustrate", "meaning": "To show what something is like with a story, example or picture."},
+    {"word": "develop", "meaning": "To build up the reader's understanding of a person or idea step by step across a text."},
+    {"word": "anecdote", "meaning": "A short, true story about one moment in a person's life."},
+    {"word": "biography", "meaning": "The true story of a person's life, written by someone else."},
+    {"word": "fossil", "meaning": "The hardened remains or traces of a plant or animal that lived long ago, preserved in rock."}
+  ],
+  "prerequisites": ["g6-r02-l02", "g5-r02-l05"],
+  "checks": [
+    {
+      "id": "g6-r02-l03-c1",
+      "prompt": "Ask: 'How does the author introduce Mary Anning? Why begin there instead of with her birth?'",
+      "lookFor": "With an anecdote of Mary at about twelve searching the fallen rocks for the rest of a skeleton after winter storms. It shows her patience and courage and the work that made her famous, hooks the reader, and sets up the last sentence about the girl on the winter beach.",
+      "ifNotYet": "Reread the first paragraph and ask 'What is Mary doing? How old is she? What does that make you think of her?' Then ask 'What would you think of her if the first line were just her birth year?'",
+      "standards": ["RI.6.3"],
+      "milestone": "Explains how a key person is introduced in a text."
+    },
+    {
+      "id": "g6-r02-l03-c2",
+      "prompt": "Ask: 'Choose one anecdote and one example from the biography. What does each show about Mary? Quote the text.'",
+      "lookFor": "For example, the landslide anecdote shows her courage and determination (\"she went back to the cliffs again and again\"); copying scientific papers \"drawings and all\" or cutting apart fish to compare with fossils shows she was a serious, self-taught scientist.",
+      "ifNotYet": "Ask 'What happened in 1833? What did Mary do afterwards? What word describes someone who does that?' Then repeat with one example from Learning to see.",
+      "standards": ["RI.6.3"],
+      "milestone": "Analyzes how anecdotes and examples illustrate a person."
+    },
+    {
+      "id": "g6-r02-l03-c3",
+      "prompt": "Ask: 'How does your picture of Mary change from the first section to the last? Why do you think the author put Left out near the end?'",
+      "lookFor": "From a poor girl who sells fossils, to a brave, self-taught expert, to a discoverer whose finds changed science, to someone left out in her time but honored later. Placing Left out after her discoveries makes the unfairness stronger.",
+      "ifNotYet": "Make one card per section with a word that describes Mary in it, lay them in order and ask 'What changes from card to card?'",
+      "standards": ["RI.6.3"],
+      "milestone": "Analyzes how a person is developed across a whole text."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-r02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How a text develops a key person",
+        "instructions_parent": "Reread the biography, with your child reading Discoveries that changed science aloud on their own. Then read each question aloud; your child writes the answers on the lines.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "In the first paragraph, what is Mary doing, and about how old is she?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Rohan is writing a biography of his great-aunt and plans to start with the year she was born. Why does this author begin with the beach scene instead of with Mary's birth? What could Rohan learn from it?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "How did Mary's family situation lead her into fossil hunting? Use two details.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Yuki says the lightning story proves Mary was born a genius. Is Yuki right? What does the author say about whether the story is true, and why include it anyway?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What does the anecdote about the landslide in 1833 show about Mary?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Zainab is learning to code from library books. Name two examples from the text that show Mary taught herself science, the same way.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Nikolai sees a plesiosaur skeleton at a natural history museum. How does the story about Georges Cuvier help show how important Mary's plesiosaur was?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "How does the section Left out change the reader's picture of Mary?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Trace how the author develops Mary across the biography in four or five steps, naming the section for each.", "answer": "lines", "lines": 5},
+          {"type": "write", "text": "Write a paragraph explaining how the author uses anecdotes and examples to show that Mary was a true scientist. Quote at least two pieces of evidence.", "lines": 6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Mary Anning: The Fossil Hunter of Lyme Regis together before this game. Your child names how the author introduces Mary, explains why anecdotes are included, sorts details by what they show and orders the events of her life.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Authors introduce a real person, illustrate them with anecdotes and examples, and develop our picture of them across the text.",
+        "show": {"text": "Introduce, illustrate, develop"}
+      },
+      {
+        "type": "choose",
+        "say": "How does the author first introduce Mary Anning?",
+        "options": [
+          {"text": "With a scene of her as a girl searching the rocks for a skeleton."},
+          {"text": "With a list of the dates of her life."},
+          {"text": "With a quote from a famous French scientist."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Reread the very first paragraph. Where is Mary, and what is she doing?",
+          "Is the first paragraph a list, a quote, or a little story about one moment?"
+        ],
+        "praise": "Yes. The author opens with an anecdote that shows her doing the work that made her famous."
+      },
+      {
+        "type": "choose",
+        "say": "Why does the author tell the story of the landslide that killed Tray?",
+        "options": [
+          {"text": "To explain where fossils come from."},
+          {"text": "To show that Mary did not like the cliffs."},
+          {"text": "To show the danger of her work and that she kept going anyway."}
+        ],
+        "answer": 2,
+        "hints": [
+          "What did Mary do after the landslide?",
+          "Read the sentence that begins with Still. What does it show about her?"
+        ],
+        "praise": "Right. The anecdote shows danger and her determination in one short story."
+      },
+      {
+        "type": "sort",
+        "say": "What does each detail show about Mary?",
+        "bins": [{"text": "Her skill as a scientist"}, {"text": "How she was left out"}],
+        "items": [
+          {"text": "She cut apart modern fish to compare them with fossils.", "bin": 0},
+          {"text": "She copied scientific papers by hand, drawings and all.", "bin": 0},
+          {"text": "She could not join the Geological Society of London.", "bin": 1},
+          {"text": "Scientists described her fossils without mentioning her name.", "bin": 1}
+        ],
+        "hints": [
+          "Is the detail about something Mary did, or something other people did to her?",
+          "Learning to see shows her skill. Which details come from the section Left out?"
+        ],
+        "praise": "Nice work. The author uses both kinds of details to build a fuller picture of her."
+      },
+      {
+        "type": "choose",
+        "say": "What does the story about Georges Cuvier show about Mary's plesiosaur?",
+        "options": [
+          {"text": "It was a fake made of different bones."},
+          {"text": "It was so new and strange that a famous expert doubted it at first."},
+          {"text": "Cuvier found it before Mary did."}
+        ],
+        "answer": 1,
+        "hints": [
+          "What did Cuvier decide after he studied the skeleton more closely?",
+          "If a famous expert can hardly believe a find, what does that say about the find?"
+        ],
+        "praise": "Exactly. His doubt shows how surprising and important her discovery was."
+      },
+      {
+        "type": "order",
+        "say": "Put these events from Mary's life in the order they happened, not the order the text tells them.",
+        "items": [
+          {"text": "Her father dies and leaves the family in debt."},
+          {"text": "She finds the rest of the fish lizard skeleton."},
+          {"text": "She finds the first complete plesiosaur skeleton."},
+          {"text": "A landslide kills her dog, Tray."},
+          {"text": "Scientists raise money to give her a yearly income."}
+        ],
+        "hints": [
+          "Look for the year beside each event in the biography.",
+          "Her father died in 1810, and the skeleton search began around 1811. Which of the others has the smallest year?"
+        ],
+        "praise": "Well done. The author started in the middle of her story, but you put it back in time order."
+      },
+      {
+        "type": "done",
+        "say": "You analyzed how an author brings a real person to life, one story at a time!",
+        "offscreen": "Tell your grown-up one short story that shows what a family member is like, and explain what it shows."
+      }
+    ]
+  }
+}

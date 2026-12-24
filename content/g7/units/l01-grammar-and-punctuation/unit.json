@@ -1,0 +1,145 @@
+{
+  "id": "g7-l01",
+  "number": 50,
+  "title": "Grammar and punctuation",
+  "theme": "What phrases and clauses do in a sentence, choosing simple, compound, complex and compound-complex sentences to show how ideas relate, placing modifiers and fixing misplaced and dangling ones, commas between coordinate adjectives, spelling with related words, ending rules and memory tricks, and precise, concise language, with an original article about the Mars Climate Orbiter and the unit mix-up that lost it.",
+  "lessons": [
+    "g7-l01-l01",
+    "g7-l01-l02",
+    "g7-l01-l03",
+    "g7-l01-l04",
+    "g7-l01-l05",
+    "g7-l01-l06"
+  ],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g7-l01-check-01",
+      "prompt": "Write: 'The cat on the windowsill watched the birds.' and 'The cat slept on the windowsill.' Ask: 'What job does on the windowsill do in each sentence? Prove it with a question.'",
+      "lookFor": "In the first, it works as an adjective: it tells which cat. In the second, it works as an adverb: it tells where the cat slept.",
+      "ifNotYet": "Revisit g7-l01-l01. Play Job switch with one phrase card a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.7.1.a"],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": ["g7-l01-l01"]
+    },
+    {
+      "id": "g7-l01-check-02",
+      "prompt": "Say this twice and your child writes it: 'We hiked up a steep rocky trail to an old stone tower.' Then ask: 'Why is there a comma in one place and not the other?'",
+      "lookFor": "We hiked up a steep, rocky trail to an old stone tower. Steep and rocky pass the switch test and the and test; old and stone fail both, so no comma.",
+      "ifNotYet": "Revisit g7-l01-l04. Play Comma court with four cards a day for about a week, saying both tests aloud, then redo this standard's items on a new day.",
+      "standards": ["L.7.2.a"],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": ["g7-l01-l04"]
+    },
+    {
+      "id": "g7-l01-check-03",
+      "prompt": "Write: 'Looking through the telescope, the rings of Saturn appeared.' Ask: 'What is wrong with this sentence? Fix it two different ways.'",
+      "lookFor": "A dangling modifier: the rings weren't looking through the telescope, and the person who was is missing. Fixes such as Looking through the telescope, I saw the rings of Saturn, and When I looked through the telescope, the rings of Saturn appeared.",
+      "ifNotYet": "Revisit g7-l01-l03. Write one sentence a day for about a week that opens with an -ing phrase, and circle the word after the comma to check that it is the doer, then redo this standard's items on a new day.",
+      "standards": ["L.7.1.c"],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": ["g7-l01-l03"]
+    },
+    {
+      "id": "g7-l01-check-04",
+      "prompt": "Write: 'In my personal opinion, I think that the new park is basically really great due to the fact that it has a lot of stuff for kids.' Say: 'Make this precise and concise. You may invent details.'",
+      "lookFor": "A version such as The new park is great because it has a splash pad, two slides and a climbing wall. Cuts: In my personal opinion, I think (redundant), basically, really, due to the fact that; a lot of stuff replaced with exact details.",
+      "ifNotYet": "Revisit g7-l01-l06. Play Word budget with one sentence a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.7.3.a"],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": ["g7-l01-l06"]
+    },
+    {
+      "id": "g7-l01-check-05",
+      "prompt": "Say: 'Join these two ideas twice: once as a complex sentence that shows cause, and once as a compound sentence that shows result. The river flooded. The town canceled the parade.'",
+      "lookFor": "Complex: Because the river flooded, the town canceled the parade (or The town canceled the parade because the river flooded). Compound: The river flooded, so the town canceled the parade.",
+      "ifNotYet": "Revisit g7-l01-l02. Play Joiner match with one sentence pair a day for about a week, joining it both ways, then redo this standard's items on a new day.",
+      "standards": ["L.7.1.b"],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": ["g7-l01-l02"]
+    },
+    {
+      "id": "g7-l01-check-06",
+      "prompt": "Say each word, then a sentence with it, and your child writes it: invitation, historical, edible, innocent, proceed, muscle. Then ask: 'Which strategy helped you with two of them?'",
+      "lookFor": "invitation, historical, edible, innocent, proceed, muscle: 5 or 6 of 6, with two strategies named, such as invite for invitation, ed is not a word so -ible, soft c so -ent, proceed is one of the three -ceed words, or muscular for muscle.",
+      "ifNotYet": "Revisit g7-l01-l05. Play Word families with three pairs a day for about a week and add each missed word to the personal spelling list, then redo this standard's items on a new day.",
+      "standards": ["L.7.2.b"],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": ["g7-l01-l05"]
+    },
+    {
+      "id": "g7-l01-check-07",
+      "prompt": "Write: 'The waiter brought a cake to the table covered in candles.' Ask your child to explain what it accidentally says and fix it. Then ask: 'What is the difference between Jamal ate only the salad and Only Jamal ate the salad?'",
+      "lookFor": "It says the table is covered in candles. Fix: The waiter brought a cake covered in candles to the table (or brought the table a cake covered in candles). Jamal ate only the salad: he ate nothing else. Only Jamal ate the salad: nobody else ate it.",
+      "ifNotYet": "Revisit g7-l01-l03. Play Picture it with two sentences a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.7.1.c"],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": ["g7-l01-l03"]
+    },
+    {
+      "id": "g7-l01-check-08",
+      "prompt": "Write: 'After the concert ended, the singer who wrote the songs signed autographs.' Ask your child to find the independent clause, then say whether each other part is a phrase or a clause and what job it does.",
+      "lookFor": "Independent clause: the singer signed autographs. After the concert ended: a dependent clause working as an adverb (tells when). who wrote the songs: a dependent clause working as an adjective (tells which singer).",
+      "ifNotYet": "Revisit g7-l01-l01. Choose one long sentence a day from a book for about a week, highlight the independent clause and name one other part's job, then redo this standard's items on a new day.",
+      "standards": ["L.7.1.a"],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": ["g7-l01-l01"]
+    },
+    {
+      "id": "g7-l01-check-09",
+      "prompt": "Write: 'The chef smiled at our complement about the desert, and Grandpa said, Don't loose your napkin.' Ask your child to fix every word a spell checker would miss and give a memory trick for one.",
+      "lookFor": "compliment, dessert, lose. A memory trick such as compliment has i for I like it, dessert has two s's for strawberry shortcake, or lose has lost an o.",
+      "ifNotYet": "Revisit g7-l01-l05. Play Pair snap with three pairs a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.7.2.b"],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": ["g7-l01-l05"]
+    },
+    {
+      "id": "g7-l01-check-10",
+      "prompt": "Write: 'At this point in time, there are many scientists who have the ability to study the Moon from Earth.' Ask your child to make it concise and name what they cut.",
+      "lookFor": "Today, many scientists can study the Moon from Earth (or Many scientists can now study the Moon from Earth). Cuts: at this point in time (filler, now or today), there are ... who (weak opener), have the ability to (filler, can).",
+      "ifNotYet": "Revisit g7-l01-l06. Check one sentence a day from your child's own writing against the fix-it chart for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.7.3.a"],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": ["g7-l01-l06"]
+    },
+    {
+      "id": "g7-l01-check-11",
+      "prompt": "Write without commas: 'a bright cheerful kitchen', 'three small wooden boxes' and 'a long tiring dusty drive'. Ask your child to add commas where they belong and prove one choice with the tests.",
+      "lookFor": "a bright, cheerful kitchen; three small wooden boxes (no commas); a long, tiring, dusty drive. Proof such as a cheerful, bright kitchen and a bright and cheerful kitchen both sound right, while three wooden small boxes does not.",
+      "ifNotYet": "Revisit g7-l01-l04. Play Mystery object once a day for about a week, checking every comma in the clues, then redo this standard's items on a new day.",
+      "standards": ["L.7.2.a"],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": ["g7-l01-l04"]
+    },
+    {
+      "id": "g7-l01-check-12",
+      "prompt": "Write: 'The alarm rang. Everyone left the building. The firefighters arrived.' Ask your child to combine all three ideas into one compound-complex sentence, name its clauses, and say which idea they chose to put in a dependent clause and why.",
+      "lookFor": "A sentence such as When the alarm rang, everyone left the building, and the firefighters arrived: two independent clauses joined by and, plus the dependent clause When the alarm rang. Your child explains the choice, such as the alarm sets the time for the main events.",
+      "ifNotYet": "Revisit g7-l01-l02. Play Type dice for about a week, rolling until each type has come up, then redo this standard's items on a new day.",
+      "standards": ["L.7.1.b"],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": ["g7-l01-l02"]
+    },
+    {
+      "id": "g7-l01-check-m1",
+      "prompt": "Say this twice and your child writes it, then checks it: 'Shivering in the cold dark night the porch light was a welcome sight.' Ask your child to fix every problem they find.",
+      "lookFor": "Two problems: cold and dark are coordinate adjectives (cold, dark night), and the opening phrase dangles because the porch light isn't shivering. A fix such as Shivering in the cold, dark night, we were glad to see the porch light, with a comma after the opening phrase.",
+      "ifNotYet": "Revisit g7-l01-l03 and g7-l01-l04. For a few weeks, your child writes one descriptive sentence a week that opens with an -ing phrase and has two adjectives before a noun, and checks both the doer after the comma and the adjective commas before sharing it. Then try the mixed item again on a new day.",
+      "standards": ["L.7.1.c", "L.7.2.a"],
+      "lessons": ["g7-l01-l03", "g7-l01-l04"]
+    },
+    {
+      "id": "g7-l01-check-m2",
+      "prompt": "Write: 'There are a lot of reasons why the libary is important. It is basically a place that is free of charge. Each and every person can use it. People can borrow books. They can use computers.' Say: 'Revise this for the town newspaper: make it concise and precise, combine ideas with at least one compound or complex sentence, and fix the spelling.'",
+      "lookFor": "A revision such as The library matters because anyone can use it for free: people borrow books, and they use the computers. Fixes: library (librarian helps you hear the r), cuts of there are a lot of reasons why, basically, free of charge (free) and each and every, and at least one correctly punctuated compound or complex sentence. Precise details your child adds, such as the number of computers, are a bonus.",
+      "ifNotYet": "Revisit g7-l01-l06, g7-l01-l02 and g7-l01-l05. For a few weeks, your child revises one short piece of writing a week three times: once to cut wordiness, once to combine choppy sentences, and once for the words on the personal spelling list. Then try the mixed item again on a new day.",
+      "standards": ["L.7.3.a", "L.7.1.b", "L.7.2.b"],
+      "lessons": ["g7-l01-l06", "g7-l01-l02", "g7-l01-l05"]
+    }
+  ]
+}

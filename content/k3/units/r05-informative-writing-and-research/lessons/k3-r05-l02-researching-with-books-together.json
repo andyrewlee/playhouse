@@ -1,0 +1,228 @@
+{
+  "id": "k3-r05-l02",
+  "order": 2,
+  "title": "Researching with books together",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 17,
+  "standards": ["W.K.7", "RI.K.1"],
+  "objective": "Working on the shared bird project with you, your child listens to a nonfiction text with a research question in mind, signals when they hear an answer, answers questions about key details ('What does a robin eat?') and asks at least one question of their own about the text. Together you record the answers as drawings and words on the research organizer.",
+  "objectiveChild": "I can listen to a true book to find answers to our bird questions.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Shared research organizer (2 copies)",
+    "Question word cards (what, how)",
+    "The Bird Wonder Chart from lesson 1",
+    "Crayons and a pencil",
+    "A small plate",
+    "A pinch of birdseed or rice",
+    "Yarn (one piece for the plate, more cut up for Beak Buffet)",
+    "A few raisins",
+    "A kitchen sieve or colander",
+    "10 paper strips",
+    "Tongs or tweezers",
+    "A clothespin",
+    "A spoon",
+    "A straw",
+    "A bowl of dry rice",
+    "A cup of water",
+    "Two paper cups",
+    "A timer",
+    "Optional: About Birds by Cathryn Sill or Feathers: Not Just for Flying by Melissa Stewart (library)"
+  ],
+  "manipulatives": ["k3-pr-research-organizer", "k3-pr-question-word-cards"],
+  "vocabulary": [
+    {"word": "research", "meaning": "Looking for answers to a question."},
+    {"word": "nonfiction", "meaning": "A book that tells true things."},
+    {"word": "beak", "meaning": "A bird's hard mouth. It has no teeth."},
+    {
+      "word": "feathers",
+      "meaning": "The soft parts that cover a bird's body. Only birds have them."
+    }
+  ],
+  "checks": [
+    {
+      "id": "k3-r05-l02-c1",
+      "prompt": "'What do all birds have that no other animal has?'",
+      "lookFor": "Feathers.",
+      "ifNotYet": "Reread one paragraph at a time with one question, and use choice questions first. Repeat with a library book about birds before lesson 3.",
+      "standards": ["W.K.7", "RI.K.1"],
+      "milestone": "3 of 4 correct, including asking their own question."
+    },
+    {
+      "id": "k3-r05-l02-c2",
+      "prompt": "'What does a robin eat?'",
+      "lookFor": "Worms.",
+      "ifNotYet": "Reread one paragraph at a time with one question, and use choice questions first. Repeat with a library book about birds before lesson 3.",
+      "standards": ["W.K.7", "RI.K.1"],
+      "milestone": "3 of 4 correct, including asking their own question."
+    },
+    {
+      "id": "k3-r05-l02-c3",
+      "prompt": "'Why does a cardinal have a short, thick beak?'",
+      "lookFor": "To crack open seeds.",
+      "ifNotYet": "Reread one paragraph at a time with one question, and use choice questions first. Repeat with a library book about birds before lesson 3.",
+      "standards": ["W.K.7", "RI.K.1"],
+      "milestone": "3 of 4 correct, including asking their own question."
+    },
+    {
+      "id": "k3-r05-l02-c4",
+      "prompt": "'Ask me a question about birds.'",
+      "lookFor": "Any real question, such as 'How do birds fly?'",
+      "ifNotYet": "Reread one paragraph at a time with one question, and use choice questions first. Repeat with a library book about birds before lesson 3.",
+      "standards": ["W.K.7", "RI.K.1"],
+      "milestone": "3 of 4 correct, including asking their own question."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r05-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Bird Fact Hunt",
+        "instructions_parent": "Read each question aloud and let your child circle the answer. If they are unsure, reread that part of Birds in the Backyard and let them find the answer themselves. For the last two boxes they draw; write their words on the lines.",
+        "items": [
+          {
+            "type": "circle-picture",
+            "prompt": "What keeps a bird warm and dry? Circle it.",
+            "pictures": ["feather", "hat-winter", "umbrella"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "What does a robin pull out of the ground?",
+            "pictures": ["worm", "seed", "ice"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "What does a cardinal crack open with its thick beak?",
+            "pictures": ["seed", "egg", "rock"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Which bird uses its wings to swim?",
+            "pictures": ["penguin", "owl", "chick"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw a bird. Show its feathers, beak, wings and feet.",
+            "lines": 0
+          },
+          {
+            "type": "draw-box",
+            "prompt": "What do you still wonder about birds? Draw it. Your grown-up writes your question.",
+            "lines": 2
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-research-organizer", "k3-pr-question-word-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Remember Birds in the Backyard. Tap the answer. What keeps a bird warm and dry?",
+        "options": [{"picture": "feather"}, {"picture": "hat-winter"}, {"picture": "umbrella"}],
+        "answer": 0,
+        "hints": [
+          "Think back to the bird book. Which part told us that?",
+          "Which picture would help a bird with that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What does a robin pull out of the ground?",
+        "options": [{"picture": "seed"}, {"picture": "worm"}, {"picture": "carrot"}],
+        "answer": 1,
+        "hints": [
+          "Think back to the bird book. Which part told us that?",
+          "Which picture would help a bird with that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A cardinal has a short, thick beak. What does it crack open?",
+        "options": [{"picture": "egg"}, {"picture": "rock"}, {"picture": "seed"}],
+        "answer": 2,
+        "hints": [
+          "Think back to the bird book. Which part told us that?",
+          "Which picture would help a bird with that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which bird uses its wings to swim?",
+        "options": [{"picture": "penguin"}, {"picture": "owl"}, {"picture": "chick"}],
+        "answer": 0,
+        "hints": [
+          "Think back to the bird book. Which part told us that?",
+          "Which picture would help a bird with that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What does a woodpecker find in trees?",
+        "options": [{"picture": "apple"}, {"picture": "bug"}, {"picture": "fish"}],
+        "answer": 1,
+        "hints": [
+          "Think back to the bird book. Which part told us that?",
+          "Which picture would help a bird with that?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Match the bird to the food it eats.",
+        "bins": [{"picture": "worm"}, {"picture": "seed"}, {"picture": "bug"}],
+        "items": [
+          {"text": "robin", "bin": 0},
+          {"text": "cardinal", "bin": 1},
+          {"text": "woodpecker", "bin": 2}
+        ],
+        "hints": [
+          "What kind of beak does that bird have?",
+          "Does it pull worms from the ground, crack seeds or peck bugs from trees?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Match the bird to the food it eats.",
+        "bins": [{"text": "keep warm"}, {"text": "pick up food"}, {"text": "fly"}],
+        "items": [
+          {"text": "feathers", "bin": 0},
+          {"text": "beak", "bin": 1},
+          {"text": "wings", "bin": 2}
+        ],
+        "hints": [
+          "What kind of beak does that bird have?",
+          "Does it pull worms from the ground, crack seeds or peck bugs from trees?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Match the bird to the food it eats.",
+        "bins": [{"picture": "swim"}, {"picture": "worm"}, {"picture": "seed"}],
+        "items": [
+          {"text": "penguin", "bin": 0},
+          {"text": "robin", "bin": 1},
+          {"text": "cardinal", "bin": 2}
+        ],
+        "hints": [
+          "What kind of beak does that bird have?",
+          "Does it pull worms from the ground, crack seeds or peck bugs from trees?"
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "You are the researcher. Ask a question! Ask a question about birds. Start with 'what'."
+      },
+      {"type": "say-aloud", "say": "Ask a question about birds. Start with 'how'."},
+      {"type": "say-aloud", "say": "Tell one fact you learned about beaks."},
+      {"type": "say-aloud", "say": "Tell one thing birds eat. How do you know?"},
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Beak Buffet: Each tool is a beak. Your child tries each 'beak' on each food: Which beak is best for seeds? For worms? For a drink? Talk about it: 'The tweezers are thin and pointy like a robin's beak, so they pull worms out!' Draw the winners on the organizer."
+      }
+    ]
+  }
+}

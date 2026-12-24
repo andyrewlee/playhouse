@@ -1,0 +1,158 @@
+{
+  "id": "g4-m08-l04",
+  "order": 4,
+  "title": "Add mixed numbers",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NF.B.3.c", "MP7"],
+  "objective": "Your child adds mixed numbers with like denominators in two ways: add the wholes and add the fractions, making a new whole when the fractions add to 1 or more (2 3/4 + 1 2/4 = 3 5/4 = 4 1/4), or rename both as fractions and add the pieces (11/4 + 6/4 = 17/4 = 4 1/4). They check that both ways give the same answer.",
+  "objectiveChild": "I can add mixed numbers that have the same denominator.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A clock with hands you can turn",
+    "A paper plate and a brad for a homemade clock",
+    "2 paper strips of the same length",
+    "2 dice",
+    "String or yarn",
+    "Scissors",
+    "A ruler with quarter inches",
+    "Colored pencils",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "mixed number", "meaning": "A whole number and a fraction together, such as 3 1/4."},
+    {"word": "regroup", "meaning": "Make a new whole from pieces when you have a full set, such as turning 5/4 into 1 1/4."},
+    {"word": "like denominators", "meaning": "Denominators that are the same, so the pieces are the same size, as in 2 3/8 and 1 4/8."},
+    {"word": "estimate", "meaning": "Make a close guess before you work it out, such as 2 3/4 + 1 2/4 is about 3 + 1 = 4."}
+  ],
+  "prerequisites": ["g4-m08-l03"],
+  "checks": [
+    {
+      "id": "g4-m08-l04-c1",
+      "prompt": "Write 3 1/6 + 2 4/6 on paper. Say: 'Find the sum and tell me how you did it.'",
+      "lookFor": "5 5/6. Your child adds the wholes (3 + 2 = 5) and the sixths (1/6 + 4/6 = 5/6).",
+      "ifNotYet": "Lay out the wholes and the pieces with strips. Ask 'How many whole strips in all? How many loose sixths?' Do one sum a day with strips for a week, then ask again.",
+      "standards": ["4.NF.B.3.c"],
+      "milestone": "All checks right on one day, with the fraction part less than 1."
+    },
+    {
+      "id": "g4-m08-l04-c2",
+      "prompt": "Write 2 3/4 + 1 2/4 on paper. Say: 'Find the sum. Make sure the fraction part is less than 1.'",
+      "lookFor": "3 5/4 = 4 1/4. Your child sees that 5/4 is 1 whole and 1/4 and moves the whole into the whole number.",
+      "ifNotYet": "Lay out 2 3/4 and 1 2/4 with strips, then ask 'Can you fill one more whole strip with the loose fourths? How many are left?' Ask again on a new day with eighths.",
+      "standards": ["4.NF.B.3.c"],
+      "milestone": "All checks right on one day, with the fraction part less than 1."
+    },
+    {
+      "id": "g4-m08-l04-c3",
+      "prompt": "Write 1 5/8 + 2 6/8 on paper. Say: 'Solve it a second way, by changing both to eighths first. Do you get the same answer?'",
+      "lookFor": "13/8 + 22/8 = 35/8 = 4 3/8, the same as 3 11/8 = 4 3/8.",
+      "ifNotYet": "Rename one mixed number together (1 5/8 = 8/8 + 5/8 = 13/8), then have your child rename the other. Ask again with fourths on a new day.",
+      "standards": ["4.NF.B.3.c"],
+      "milestone": "All checks right on one day, with the fraction part less than 1."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m08-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Add mixed numbers",
+        "instructions_parent": "Your child estimates each sum first, then adds and writes the answer with a fraction part less than 1, like 4 1/3 instead of 3 4/3.",
+        "items": [
+          {"type": "equation", "expression": "1 1/4 + 2 2/4 = ___", "text": "Aisha walks 1 1/4 miles to the library, then 2 2/4 miles more to the park. How far does she walk?"},
+          {"type": "equation", "expression": "3 2/6 + 1 3/6 = ___"},
+          {"type": "equation", "expression": "2 4/10 + 4 5/10 = ___", "text": "Hiro rides his bike 2 4/10 kilometers to school and 4 5/10 kilometers to swim practice. How far does he ride?"},
+          {"type": "equation", "expression": "5/8 + 1 3/8 = ___", "text": "Two boards are 5/8 of a foot and 1 3/8 feet long. How long are they end to end?"},
+          {"type": "equation", "expression": "2 2/3 + 1 2/3 = ___", "text": "Bread needs 2 2/3 cups of flour and muffins need 1 2/3 cups. How much flour is that in all?"},
+          {"type": "equation", "expression": "1 4/5 + 1 3/5 = ___"},
+          {"type": "equation", "expression": "3 5/6 + 2 4/6 = ___"},
+          {"type": "equation", "expression": "4 9/12 + 2 7/12 = ___", "text": "The bake sale has 4 9/12 cartons of eggs, and Mrs. Osei brings 2 7/12 cartons more. How many cartons is that?"},
+          {"type": "problem", "text": "Add 1 3/8 + 2 7/8 two ways: by adding wholes and fractions, and by renaming both as eighths.", "answer": "lines", "lines": 2, "work": 0.6},
+          {"type": "problem", "text": "Chen says 2 1/2 + 1 1/2 = 3 2/4. Is Chen right? Explain.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To add mixed numbers, add the wholes and add the fractions. 2 3/4 + 1 2/4 is 3 and 5/4. 5/4 is one more whole and 1/4, so the sum is 4 1/4.", "show": [{"text": "2 3/4 + 1 2/4 = 3 5/4 = 4 1/4"}]},
+      {
+        "type": "choose",
+        "say": "What is 1 2/5 + 2 1/5?",
+        "options": [{"text": "3 3/10"}, {"text": "3 3/5"}, {"text": "4 3/5"}],
+        "answer": 1,
+        "hints": [
+          "Add the wholes first. Then add the fifths.",
+          "1 + 2 wholes, and 2 fifths + 1 fifth. The pieces stay fifths."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the same as 3 5/4?",
+        "options": [{"text": "4 1/4"}, {"text": "3 1/4"}, {"text": "8/4"}],
+        "answer": 0,
+        "hints": [
+          "How many fourths make one whole?",
+          "5/4 is one whole and 1/4 more. Add that whole to the 3."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 2 3/4 + 1 2/4? Pick the answer with the fraction part less than 1.",
+        "options": [{"text": "3 5/8"}, {"text": "3 1/4"}, {"text": "4 1/4"}],
+        "answer": 2,
+        "hints": [
+          "Add the wholes and the fourths. What do 3/4 and 2/4 make?",
+          "5/4 is more than a whole. Move one whole over to the wholes."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 1 5/8 + 3/8?",
+        "options": [{"text": "1 8/16"}, {"text": "2"}, {"text": "1 2/8"}],
+        "answer": 1,
+        "hints": [
+          "Add the eighths first. How many eighths do you get?",
+          "8 eighths fill a whole strip. What does that do to the 1?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 3 7/10 + 2 6/10?",
+        "options": [{"text": "5 3/10"}, {"text": "6 3/10"}, {"text": "6 13/20"}],
+        "answer": 1,
+        "hints": [
+          "Add the wholes: 3 + 2. Then add the tenths.",
+          "13 tenths is one whole and 3 tenths. Add the whole to the wholes."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Change both to fourths: 1 1/4 is 5/4 and 2 2/4 is 10/4. What is 5/4 + 10/4?",
+        "options": [{"text": "15/4"}, {"text": "15/8"}, {"text": "5/4"}],
+        "answer": 0,
+        "hints": [
+          "Count the fourths: 5 fourths and 10 more fourths.",
+          "The pieces stay fourths. How many pieces in all?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sum is more than 5?",
+        "options": [{"text": "2 3/8 + 2 4/8"}, {"text": "3 1/6 + 1 4/6"}, {"text": "2 5/6 + 2 2/6"}],
+        "answer": 2,
+        "hints": [
+          "Each sum has 4 wholes. Look at the fractions. Which ones add up to more than 1?",
+          "3/8 + 4/8 is 7/8 and 1/6 + 4/6 is 5/6. What is 5/6 + 2/6?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You added mixed numbers and made new wholes.",
+        "offscreen": "Measure two pieces of string with a ruler to the nearest quarter inch. Add their lengths, then measure them end to end to check."
+      }
+    ]
+  }
+}

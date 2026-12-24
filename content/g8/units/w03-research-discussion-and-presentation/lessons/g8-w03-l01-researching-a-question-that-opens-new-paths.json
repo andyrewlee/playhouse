@@ -1,0 +1,180 @@
+{
+  "id": "g8-w03-l01",
+  "order": 1,
+  "title": "Researching a question that opens new paths",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.8.7"],
+  "objective": "Your child carries out a short research project on a question, including one they come up with themselves, and answers it by drawing on several sources rather than one. Then they build a question tree: related, focused questions that grow out of the findings and open several different avenues of exploration, such as the science, the technology, the history and the people involved. They finish by choosing which avenue to follow and explaining why.",
+  "objectiveChild": "I can answer a research question from several sources and ask related, focused questions that open several new paths to explore.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The three sources about the Carrington Event in this lesson, copied or printed in large type",
+    "Painter's tape or masking tape",
+    "Sticky notes in two colors",
+    "A sheet of paper for a source chart",
+    "Lined paper",
+    "Highlighters in two colors",
+    "A pencil",
+    "A battery from around the house",
+    "Index cards",
+    "A timer",
+    "A library book or two reliable websites on a topic your child chooses"
+  ],
+  "vocabulary": [
+    {"word": "research question", "meaning": "A question that a short project can answer by gathering and combining facts from several sources."},
+    {"word": "self-generated question", "meaning": "A research question you come up with yourself, from your own curiosity, instead of one someone hands you."},
+    {"word": "synthesize", "meaning": "To join facts from different sources into one new answer, instead of repeating each source separately."},
+    {"word": "avenue of exploration", "meaning": "A different direction a topic can be studied from, such as its science, its history, its technology or the people it affects."},
+    {"word": "question tree", "meaning": "A drawing with the first research question as the trunk and new, related questions branching off in different directions."},
+    {"word": "focused", "meaning": "Narrow enough that a few good sources can answer it in a short project."},
+    {"word": "geomagnetic storm", "meaning": "A disturbance in Earth's magnetic field caused when a burst of charged particles from the Sun reaches Earth."}
+  ],
+  "prerequisites": ["g7-w03-l01"],
+  "checks": [
+    {
+      "id": "g8-w03-l01-c1",
+      "prompt": "Say: 'Answer our question in three or four sentences: What happened during the Carrington Event of 1859, and could a solar storm like it cause serious damage today? Use facts from at least two of the three sources, and mark each fact with its source number.'",
+      "lookFor": "An answer that joins facts from at least two sources in the same sentences, each marked, for example the flare Carrington saw on September 1, 1859 and the storm that reached Earth about 18 hours later [1], the telegraph sparks and the Boston to Portland messages sent without batteries [2], and the 1989 Quebec blackout of about six million people, the 2012 near miss and today's 15 to 60 minute warnings [3]; and a clear answer to the second half of the question (yes, it could, because power grids, satellites and GPS are far more exposed than telegraphs were, though warnings now give some time to prepare).",
+      "ifNotYet": "Go back to the source chart. Point to one fact in Source 1 and ask 'Which fact in another source fits with this one?' Write the two facts in one sentence together, then do the same for the second half of the question.",
+      "standards": ["W.8.7"],
+      "milestone": "Answers a research question by synthesizing facts from several sources, with each fact credited to its source."
+    },
+    {
+      "id": "g8-w03-l01-c2",
+      "prompt": "Say: 'Show me your question tree. Point to three new questions on three different branches. For each one, tell me what in the sources led to it, and why it is focused enough for a short project. Then tell me which branch you would follow next, and why.'",
+      "lookFor": "At least three related, focused questions on at least three different branches (for example science, technology, history or people), each tied to a specific fact or gap in a source, such as 'How do power companies protect their transformers when a storm is coming?' from the 1989 blackout; each narrow enough for a few sources; and a reason for the chosen branch.",
+      "ifNotYet": "Label four branches together: Science, Technology, History, People. Read one source aloud and ask after each paragraph 'Which branch does this make you wonder about?' Write each wonder on a card, then turn one card at a time into a How or Why question about one thing.",
+      "standards": ["W.8.7"],
+      "milestone": "Generates additional related, focused questions that open several distinct avenues of exploration, each grounded in the research."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-w03-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Researching a question that opens new paths",
+        "instructions_parent": "Reread the three sources together. Then your child answers each item in writing on the page. Items 7 and 8 start your child's own project, which carries on in lessons 2 and 7; sit with them for any online search. In item 8, the question tree goes in the work space and the paragraph on the lines.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Kofi has one week for a science club project and wrote three possible questions. Is each one ready for a short research project? Why or why not?\n(a)  \"What is the Sun?\"\n(b)  \"On what date did Carrington see the flare?\"\n(c)  \"How did the 1989 storm cause Quebec's power grid to collapse?\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Write one sentence about the Carrington Event that synthesizes facts from Source 1 and Source 2, with the source numbers in brackets.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Source 3 says \"no one yet knows exactly how well today's systems would survive a storm as strong as Carrington's.\" Write two questions that grow out of that sentence, on two different branches of the tree.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Mei stuck these three notes on the family's question tree. Related and focused, or not? Fix any that aren't.\n(a)  \"How did the May 2024 storm affect GPS on farm tractors?\"\n(b)  \"What are all the things that can go wrong in space?\"\n(c)  \"What color was Richard Carrington's telescope?\"", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Here are three new questions. Which two open different avenues, and which one just repeats the first research question in new words?\n(a)  \"What happened on Earth during the 1859 storm?\"\n(b)  \"How do airline pilots change their routes during a solar storm?\"\n(c)  \"How did people in 1859 explain what caused the auroras?\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Tariq has to pick the next project for a library science night. Rank these further questions from best to weakest, and explain your ranking:\n(a)  \"How much warning could a power company get before a storm like Carrington's hit?\"\n(b)  \"Is space dangerous?\"\n(c)  \"How did telegraph operators in 1859 describe the shocks they felt?\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Choose a topic you are curious about and write your own research question for it. With a grown-up beside you for any online search, find at least three sources of at least two kinds (a book or print source and a website, video or interview), and fill a source chart.\nMy research question: ______________________________", "answer": "none", "visual": {"kind": "table", "rows": [["", "Source 1", "Source 2", "Source 3"], ["Title", "", "", ""], ["Kind of source", "", "", ""], ["What it adds", "", "", ""]], "size": 15, "min_cell": 1.6}},
+          {"type": "problem", "text": "Answer your question in a short paragraph that synthesizes at least two sources, with source numbers. Then draw a question tree with at least three branches and at least one focused question on each, and choose your next avenue with a reason.", "answer": "lines", "lines": 5, "work": 2.2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read the three Carrington Event sources together before this game. Your child picks a research question that several sources can answer, picks an answer that synthesizes sources, sorts further questions into ready and not ready, sorts questions onto the branches of a question tree, orders the steps of a short research project and picks the question that opens a new avenue.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A short research project answers one question from several sources. Then a question tree grows new, focused questions in several different directions.",
+        "show": {"text": "One question. Several sources. A tree of new questions."}
+      },
+      {
+        "type": "choose",
+        "say": "Which question is ready for a short research project with several sources?",
+        "options": [
+          {"text": "What is space?"},
+          {"text": "What happened during the Carrington Event, and could a storm like it cause serious damage today?"},
+          {"text": "In what year did the Carrington Event happen?"}
+        ],
+        "answer": 1,
+        "hints": [
+          "A good research question is not so big that it could fill a library, and not so small that one fact answers it.",
+          "One choice covers everything in the universe. Another is answered by a single year. Which one needs several sources?"
+        ],
+        "praise": "Yes. It is about one event, and it takes several sources to answer both halves."
+      },
+      {
+        "type": "choose",
+        "say": "Which answer synthesizes facts from more than one source?",
+        "options": [
+          {"text": "Source 1 is about a solar flare. Source 2 is about telegraphs. Source 3 is about power grids."},
+          {"text": "The Carrington Event was very interesting."},
+          {"text": "The 1859 storm sent current through telegraph wires strong enough to carry messages without batteries [2], and a smaller storm in 1989 knocked out power for about six million people in Quebec [3], so a storm that size could do far more harm today."}
+        ],
+        "answer": 2,
+        "hints": [
+          "To synthesize, you join facts from different sources into one new idea. Which answer puts facts side by side and draws a conclusion?",
+          "One choice only lists what each source is about, and one gives no facts at all. Which one uses facts from Source 2 and Source 3 together?"
+        ],
+        "praise": "Right. It joins two sources and reaches a conclusion neither one says alone."
+      },
+      {
+        "type": "sort",
+        "say": "Sort each question for further research: related and focused, or not ready yet?",
+        "bins": [{"text": "Related and focused"}, {"text": "Not ready yet"}],
+        "items": [
+          {"text": "How do power companies protect their transformers when a solar storm is coming?", "bin": 0},
+          {"text": "Why did the 1859 cloud of particles reach Earth in less than a day?", "bin": 0},
+          {"text": "What is the history of electricity?", "bin": 1},
+          {"text": "What was Richard Carrington's favorite food?", "bin": 1},
+          {"text": "How did the May 2024 storm affect farmers who use GPS-guided tractors?", "bin": 0},
+          {"text": "Why is the Sun hot?", "bin": 1}
+        ],
+        "hints": [
+          "Ask two things about each: does it grow out of what the sources said, and could a few sources answer it in a short project?",
+          "The history of electricity is too big. A favorite food has nothing to do with solar storms. Why the Sun is hot is a different topic. The other three grow from facts in the sources."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Put each new question on its branch of the question tree.",
+        "bins": [{"text": "Science branch"}, {"text": "Technology branch"}, {"text": "History branch"}],
+        "items": [
+          {"text": "What makes some clouds of solar particles travel faster than others?", "bin": 0},
+          {"text": "How does the DSCOVR satellite measure a storm before it reaches Earth?", "bin": 1},
+          {"text": "How did newspapers in 1859 explain the strange auroras to their readers?", "bin": 2},
+          {"text": "Why do auroras glow in different colors?", "bin": 0},
+          {"text": "What did people who saw the 1859 auroras write in their letters and diaries?", "bin": 2},
+          {"text": "How do engineers protect long power lines during a solar storm?", "bin": 1}
+        ],
+        "hints": [
+          "Science asks how nature works. Technology asks how machines and systems work or are protected. History asks what people did and thought in the past.",
+          "Particles and aurora colors are nature. A satellite and power lines are machines and systems. Newspapers, letters and diaries from 1859 are the past."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps of a short research project in order.",
+        "items": [
+          {"text": "Ask a focused research question"},
+          {"text": "Find several sources of different kinds"},
+          {"text": "Take notes and mark what each source adds"},
+          {"text": "Answer by synthesizing the sources"},
+          {"text": "Grow a question tree from the findings"},
+          {"text": "Choose the next avenue to explore"}
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Your first question was about what happened in 1859. Which new question opens a different avenue instead of repeating the first one?",
+        "options": [
+          {"text": "What happened during the Carrington Event?"},
+          {"text": "How should a hospital prepare for a blackout caused by a solar storm?"},
+          {"text": "What were the auroras like during the Carrington Event?"}
+        ],
+        "answer": 1,
+        "hints": [
+          "A new avenue looks at the topic from a different side, such as the people it affects today.",
+          "Two choices ask about the same night in 1859 again. Which one turns toward people and planning now?"
+        ],
+        "praise": "Yes. It is still about solar storms, but it opens the people branch of the tree."
+      },
+      {
+        "type": "done",
+        "say": "You answered a question from several sources and grew a tree of new questions to explore!",
+        "offscreen": "At dinner, tell your family one question from your tree and which source made you think of it."
+      }
+    ]
+  }
+}

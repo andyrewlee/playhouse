@@ -1,0 +1,160 @@
+{
+  "id": "g5-l02-l03",
+  "order": 3,
+  "title": "Dictionaries, glossaries and thesauruses",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.5.4.c", "L.5.6"],
+  "objective": "Your child uses print and online references to find a word's pronunciation and its precise meaning: guide words and respellings with stress in a dictionary, the meaning that fits the sentence among several, a book's glossary for its subject words, and a thesaurus to choose the most exact synonym. They learn and use the science words in an original passage about photosynthesis, and they look words up online only with a grown-up, closing pop-ups and keeping personal information private.",
+  "objectiveChild": "I can use a dictionary, a glossary and a thesaurus, in print or online, to find how to say a word and the exact meaning I need.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A children's dictionary or student dictionary",
+    "A children's thesaurus, if you have one",
+    "A nonfiction book with a glossary",
+    "A tablet or computer with a children's dictionary, used together with you, if you have one",
+    "Index cards",
+    "A marker",
+    "Sticky notes",
+    "A timer or a phone stopwatch",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "guide words", "meaning": "The two words at the top of a dictionary page that show the first and last words on that page."},
+    {"word": "respelling", "meaning": "The word written the way it sounds, with the strong syllable in capital letters, such as foh-toh-SIN-thuh-sis."},
+    {"word": "glossary", "meaning": "A short dictionary at the back of one book that explains the important words in that book."},
+    {"word": "thesaurus", "meaning": "A book or website that lists synonyms, words with almost the same meaning, so you can choose the most exact one."},
+    {"word": "chlorophyll", "meaning": "The green material in leaves that catches the energy in sunlight."},
+    {"word": "carbon dioxide", "meaning": "A gas in the air that people and animals breathe out and plants take in."}
+  ],
+  "prerequisites": ["g5-l02-l02", "g5-l01-l06"],
+  "checks": [
+    {
+      "id": "g5-l02-l03-c1",
+      "prompt": "Show the dictionary entry for present from this lesson. Say: 'Each student will present a report about a planet. How do you say present here, and which meaning fits? How do you know?'",
+      "lookFor": "prih-ZENT, with the strong syllable second, and meaning 3, to give or show something in a formal way, because the students are showing their reports, not giving gifts.",
+      "ifNotYet": "Read each meaning aloud and put it in the sentence: 'Each student will a gift a report?' Ask which one makes sense. Then practice with two more words that have more than one meaning.",
+      "standards": ["L.5.4.c"],
+      "milestone": "Secure: the right pronunciation and meaning, with a reason, and no hint."
+    },
+    {
+      "id": "g5-l02-l03-c2",
+      "prompt": "Show the thesaurus entry for look from this lesson. Say: 'Which word fits best: The scientist will blank the leaf under a microscope to learn about every part of it? Why is that word better than the others?'",
+      "lookFor": "Examine, because it means to look at something closely and carefully to learn about it. Glance is too quick, and stare doesn't mean studying.",
+      "ifNotYet": "Read the short meaning beside each word in the entry and ask, 'Is the scientist looking quickly, or carefully to learn?' Then pick a precise word for one plain word in your child's writing.",
+      "standards": ["L.5.4.c"],
+      "milestone": "Secure: the precise word chosen with a reason, and no hint."
+    },
+    {
+      "id": "g5-l02-l03-c3",
+      "prompt": "Say: 'Explain how a leaf makes food. Use the words photosynthesis, chlorophyll, carbon dioxide and stomata.'",
+      "lookFor": "Carbon dioxide gets into the leaf through stomata, tiny openings. Chlorophyll catches the energy in sunlight, and in photosynthesis the plant uses it to turn water and carbon dioxide into sugar for food, giving off oxygen. All four words are used correctly.",
+      "ifNotYet": "Reread How a Leaf Makes Food together and point to each glossary word as it comes up. Then have your child explain one step at a time, using one glossary word for each step.",
+      "standards": ["L.5.6"],
+      "milestone": "Secure: all four words used correctly in an explanation, with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-l02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Dictionaries, glossaries and thesauruses",
+        "instructions_parent": "The dictionary entry, the thesaurus entries and the passage with its glossary are all printed here. Have a dictionary ready, in print or online, for problem 10, which you do together.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "The guide words on a page are mild and mitten. Which of these words are on that page: mine, mice, mint, mirror, mix?", "answer": "box", "box_width": 2.4},
+          {"type": "problem", "text": "Read this respelling aloud: kuh-MYOO-nuh-tee. What word is it?", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "The respelling of thermometer is ther-MOM-ih-ter. Which syllable is strong?", "answer": "box", "box_width": 2.0},
+          {"type": "info", "text": "**pres·ent**\n1. (PREZ-uhnt) noun: a gift. I wrapped a present for my cousin.\n2. (PREZ-uhnt) adjective: here; not absent. Everyone was present for the class photo.\n3. (prih-ZENT) verb: to give or show something in a formal way. The principal will present the awards.", "title": "Dictionary entry"},
+          {"type": "problem", "text": "Mei's class will present a play for the families on Friday. Which meaning of present fits, and how do you say it?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Is everyone present? Which meaning fits, and how do you say it?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Using the passage's glossary, what is glucose, and how do you say it?", "answer": "lines", "lines": 1},
+          {"type": "info", "text": "**look** (verb): glance (look quickly), peek (look quickly and secretly), stare (look for a long time without looking away), gaze (look for a long time, often with wonder), peer (look closely, as if it is hard to see), examine (look closely and carefully to learn about something)\n**said** (verb): whispered (said very quietly), muttered (said quietly and unclearly, often when annoyed), shouted (said very loudly), announced (told everyone in a public, official way), replied (said as an answer), explained (said to make something clear)", "title": "Thesaurus entries"},
+          {"type": "problem", "text": "From the thesaurus entry for look, which word fits best? Tariq's baby sister ___ at the bright balloons for a whole minute without blinking.", "answer": "none"},
+          {"type": "problem", "text": "From the thesaurus entry for said, which word fits best? \"Psst, the surprise is in the closet,\" Zara ___.", "answer": "none"},
+          {"type": "problem", "text": "Oskar is writing a story about a tired hiker and wants a more exciting word than walked. Which reference should he use? Name two words it might give him.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "With a grown-up, look up conduct in a dictionary, online or in print. Read both respellings, then write one sentence for the noun and one for the verb.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "A dictionary tells how to say a word and gives all its meanings. A glossary, at the back of one book, explains that book's words. A thesaurus gives synonyms so you can pick the most exact one.", "show": {"text": "Dictionary: how to say it, every meaning. Glossary: this book's words. Thesaurus: words with almost the same meaning."}},
+      {
+        "type": "choose",
+        "say": "The guide words at the top of a dictionary page are pore and powder. Which word is on that page?",
+        "options": [{"text": "potato"}, {"text": "porch"}, {"text": "prairie"}],
+        "answer": 0,
+        "hints": ["All three start with p. Look at the second and third letters.", "Por-e and pow-der. Does pot come between por and pow in ABC order?"],
+        "praise": "Yes. Potato comes after pore and before powder."
+      },
+      {
+        "type": "choose",
+        "say": "The respelling of photosynthesis is foh-toh-SIN-thuh-sis. Which part do you say with the most stress?",
+        "options": [{"text": "foh"}, {"text": "SIN"}, {"text": "sis"}],
+        "answer": 1,
+        "hints": ["In a respelling, the strong syllable is in capital letters.", "Which part is written in capitals?"],
+        "praise": "Right. The capital letters show the strong syllable: foh-toh-SIN-thuh-sis."
+      },
+      {
+        "type": "choose",
+        "say": "Dictionary entry for present. 1, noun: a gift. 2, adjective: here, not absent. 3, verb, said prih-ZENT: to give or show something in a formal way. Read: Each student will present a report on a planet. Which meaning fits?",
+        "options": [{"text": "meaning 1: a gift"}, {"text": "meaning 2: here, not absent"}, {"text": "meaning 3: to give or show formally"}],
+        "answer": 2,
+        "hints": ["What are the students doing with their reports?", "Try each meaning in the sentence. Will each student a gift a report? Will each student show a report?"],
+        "praise": "Yes. You read every meaning and chose the one that fits."
+      },
+      {
+        "type": "choose",
+        "say": "Your science book about plants uses the word stomata. Where should you look first to find what it means in that book?",
+        "options": [{"text": "the glossary at the back of the book"}, {"text": "a thesaurus"}, {"text": "the book's cover"}],
+        "answer": 0,
+        "hints": ["Which reference explains the important words of one book?", "A thesaurus gives synonyms. Which tool gives a meaning written for this book?"],
+        "praise": "Right. A glossary explains words the way that book uses them."
+      },
+      {
+        "type": "choose",
+        "say": "Thesaurus entry for look: glance, stare, examine. Which word fits best? The scientist will blank the leaf under a microscope to learn about every part of it.",
+        "options": [{"text": "glance at"}, {"text": "examine"}, {"text": "stare at"}],
+        "answer": 1,
+        "hints": ["Is the scientist looking quickly, or carefully to learn?", "Glance means look quickly. Which word means look closely and carefully to learn about something?"],
+        "praise": "Yes. Examine is the precise word for careful, close looking."
+      },
+      {
+        "type": "choose",
+        "say": "Plants use the energy in light to turn water and carbon dioxide into sugar and oxygen. What is this called?",
+        "options": [{"text": "photosynthesis"}, {"text": "evaporation"}, {"text": "digestion"}],
+        "answer": 0,
+        "hints": ["Think about the word parts. Which word has photo, meaning light?", "Photo means light and synthesis means putting together. Which word is it?"],
+        "praise": "Right. You used a science word from the passage and its parts."
+      },
+      {
+        "type": "sort",
+        "say": "Which reference would you use? Sort each job.",
+        "bins": [{"text": "Dictionary"}, {"text": "Glossary"}, {"text": "Thesaurus"}],
+        "items": [
+          {"text": "find every meaning of bark and its part of speech", "bin": 0},
+          {"text": "find how to say a word that is not in your book", "bin": 0},
+          {"text": "find what the bold words in this science chapter mean", "bin": 1},
+          {"text": "check a key word from this history book, the way the book uses it", "bin": 1},
+          {"text": "find a more exact word than said for your story", "bin": 2},
+          {"text": "find a stronger word than big for your poem", "bin": 2}
+        ],
+        "hints": ["A glossary is only about one book. A thesaurus gives other words with almost the same meaning.", "Are you looking for every meaning, a word from this book, or a better word to use?"],
+        "praise": "Great sorting. You chose the right tool for each job."
+      },
+      {
+        "type": "choose",
+        "say": "You are looking up a word on an online dictionary with a grown-up nearby. A pop-up says type your name and address to win a prize. What should you do?",
+        "options": [{"text": "type your name to win"}, {"text": "close it and tell your grown-up"}, {"text": "click it to see what happens"}],
+        "answer": 1,
+        "hints": ["Is your name and address private information?", "You never give private information to a pop-up. Who should you tell?"],
+        "praise": "Yes. Close it and tell your grown-up. Your name and address stay private."
+      },
+      {"type": "done", "say": "You found the sound and the exact meaning of words in three kinds of references!", "offscreen": "Look up one word from your reading in a dictionary today. Read the respelling aloud and choose the meaning that fits the sentence."}
+    ]
+  }
+}

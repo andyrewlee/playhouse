@@ -1,0 +1,153 @@
+{
+  "id": "g3-m09-l05",
+  "order": 5,
+  "title": "Split a rectangle to find its area",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.MD.C.7.c", "MP7"],
+  "objective": "Your child uses tiles and drawings to show that a rectangle with sides a and b + c has the same area as two smaller rectangles, a × b and a × c, put side by side. For example, a 6 by 8 rectangle split into 6 by 5 and 6 by 3 has an area of 30 + 18 = 48 square units, which is 6 × 8. This area model is the picture behind the break-apart strategy from unit 1, which mathematicians call the distributive property; your child does not need the name.",
+  "objectiveChild": "I can split a rectangle into two smaller rectangles and add their areas to find the whole area.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Grid paper",
+    "Crayons in two colors",
+    "Scissors",
+    "Tape",
+    "A ruler or a strip of cardboard for straight lines",
+    "Plain paper and a pencil",
+    "The aces through 9s from a deck of cards",
+    "One die",
+    "Index cards",
+    "Beans or coins for markers"
+  ],
+  "vocabulary": [
+    {"word": "split", "meaning": "Cut one rectangle into two smaller rectangles with a straight line."},
+    {"word": "area model", "meaning": "A rectangle drawing that shows a times fact, with its sides labeled."},
+    {"word": "break apart", "meaning": "Split a number into two smaller numbers, like 8 into 5 and 3."}
+  ],
+  "prerequisites": ["g3-m09-l04", "g3-m01-l06"],
+  "checks": [
+    {
+      "id": "g3-m09-l05-c1",
+      "prompt": "Give your child grid paper. Say: 'Draw a 7 by 8 rectangle. Split it into two smaller rectangles, find their areas and add them. Write what you did as an equation.'",
+      "lookFor": "56 square units, with a split such as 7 × 5 + 7 × 3 = 35 + 21 = 56, and a line drawn across the rectangle between the two parts.",
+      "ifNotYet": "Count 5 columns from the left and draw the line together. Color each part a different color. 'What is the area of the first color? The second? Both?' Split one rectangle a day for a week.",
+      "standards": ["3.MD.C.7.c"],
+      "milestone": "2 of 3 checks right on one day."
+    },
+    {
+      "id": "g3-m09-l05-c2",
+      "prompt": "Say: 'A 4 by 5 rectangle and a 4 by 3 rectangle are pushed together to make one big rectangle. What are the sides of the big rectangle? What is its area?'",
+      "lookFor": "4 by 8, with 20 + 12 = 32 square units, and 4 × 8 = 32 to show it's the same.",
+      "ifNotYet": "Cut the two rectangles from grid paper and tape them side by side. 'How long is the new long side?' Then count or multiply. Build one pair a day for a week.",
+      "standards": ["3.MD.C.7.c"],
+      "milestone": "2 of 3 checks right on one day."
+    },
+    {
+      "id": "g3-m09-l05-c3",
+      "prompt": "Say: 'Teddy says 6 × 9 is the same as 6 × 5 + 4. Draw a rectangle to show Teddy what is missing.'",
+      "lookFor": "A 6 by 9 rectangle split into 6 by 5 and 6 by 4, with 'Teddy forgot to multiply the 4 by 6: 30 + 24 = 54.'",
+      "ifNotYet": "Draw the 6 by 9 rectangle and color the two parts. 'How many squares are in the second color? Is it 4, or 6 rows of 4?' Do one Teddy mistake a day for a week.",
+      "standards": ["3.MD.C.7.c"],
+      "milestone": "2 of 3 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m09-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Split a rectangle to find its area",
+        "instructions_parent": "Your child draws and splits each rectangle (on the grid or as a quick area model in the work space) and writes the equation. Read the word problems aloud if that helps.",
+        "items": [
+          {"type": "equation", "expression": "4 × 6 = 4 × 5 + 4 × 1 = ___"},
+          {"type": "equation", "expression": "3 × 8 = 3 × 5 + 3 × 3 = ___"},
+          {"type": "problem", "text": "Farah's quilt is 5 squares by 7 squares. Split it into a 5 by 5 part and a 5 by 2 part. What is the area?", "answer": "box", "visual": {"kind": "grid", "rows": 6, "cols": 9, "cell": 0.22}, "box_width": 1.9},
+          {"type": "problem", "text": "6 × 2 + 6 × 4 is the area of which rectangle? What is its area?", "answer": "lines", "lines": 1},
+          {"type": "equation", "expressions": ["7 × 8 = 7 × 5 + 7 × ___", "Area of a 7 by 8 rectangle: ___ square units"], "text": "Fill in the blank. What is the area of a 7 by 8 rectangle?"},
+          {"type": "problem", "text": "Split an 8 by 9 rectangle your way. What is its area?", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "problem", "text": "A wall is 9 feet tall and 7 feet wide. Split it into a 9 by 5 part and a 9 by 2 part. What is its area?", "answer": "box", "work": 0.7, "box_width": 1.9},
+          {"type": "problem", "text": "Tavita says 4 × 9 = 4 × 5 + 4 = 24. Draw a rectangle and fix Tavita's work.", "answer": "lines", "lines": 1, "work": 1.0},
+          {"type": "problem", "text": "A hallway rug is 3 feet by 12 feet. Use 3 × 10 and 3 × 2 to find its area.", "answer": "box", "work": 0.5, "box_width": 1.9}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Split a 4 by 7 rectangle into a 4 by 5 part and a 4 by 2 part. The parts cover 20 and 8 square units, so the whole is 28.", "show": [{"text": "4 × 7 = 4 × 5 + 4 × 2"}, {"text": "20 + 8 = 28 square units"}]},
+      {
+        "type": "choose",
+        "say": "A rectangle is 6 units by 8 units. You split the 8 into 5 and 3. Which shows the areas of the two parts?",
+        "options": [{"text": "6 × 5 + 3"}, {"text": "6 + 5 + 3"}, {"text": "6 × 5 + 6 × 3"}],
+        "answer": 2,
+        "hints": [
+          "Both parts are still 6 units tall. What are the sides of each smaller rectangle?",
+          "Each part needs its own times fact. Which card has two times facts?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A rectangle is 7 units by 6 units. Split it into smaller rectangles. What is the whole area in square units?",
+        "a": 7,
+        "b": 6,
+        "op": "×",
+        "options": [13, 35, 42],
+        "answer": 42,
+        "hints": [
+          "Split the 6 into 5 and 1. What is 7 × 5? What is 7 × 1?",
+          "Add the areas of the two parts."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "3 × 4 + 3 × 5 is the area of which rectangle?",
+        "options": [{"text": "3 units by 20 units"}, {"text": "3 units by 9 units"}, {"text": "7 units by 9 units"}],
+        "answer": 1,
+        "hints": [
+          "Both parts are 3 units tall. Put the other sides side by side: 4 and 5 make what?",
+          "The whole rectangle is still 3 units tall. How long is its other side?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two rectangles sit side by side with no gap: 5 × 2 = 10 and 5 × 6 = 30. What is the area of the whole rectangle?",
+        "options": [{"numeral": 40}, {"numeral": 36}, {"numeral": 60}],
+        "answer": 0,
+        "hints": [
+          "The two parts make one big rectangle. Do you add or multiply their areas?",
+          "Add the two areas: start at 30 and count on by ones, or add the tens."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the same as 8 × 7?",
+        "options": [{"text": "8 × 5 + 2"}, {"text": "8 × 5 + 8 × 2"}, {"text": "8 × 7 + 8 × 2"}],
+        "answer": 1,
+        "hints": [
+          "Split the 7 into two parts that add up to 7. Which card does that?",
+          "Check that both parts are multiplied by 8."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A wall is 9 feet tall and 6 feet wide. Split it into smaller rectangles. What is its area in square feet?",
+        "a": 9,
+        "b": 6,
+        "op": "×",
+        "options": [15, 45, 54],
+        "answer": 54,
+        "hints": [
+          "Split the 6 into 5 and 1. What is 9 × 5?",
+          "The second part is 9 × 1. Add it to 45."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You split rectangles into smaller ones and added their areas.",
+        "offscreen": "Draw a big rectangle on grid paper, split it with a line, and show your grown-up the two areas."
+      }
+    ]
+  }
+}

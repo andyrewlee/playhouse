@@ -1,0 +1,139 @@
+{
+  "id": "g6-h04-l02",
+  "order": 2,
+  "title": "The Roman Republic",
+  "strand": "history",
+  "domain": "Civics",
+  "standards": ["D2.Civ.4.6-8", "D2.Civ.5.6-8"],
+  "objective": "Your child maps the powers and limits of consuls, Senate, assemblies and tribunes, tests proposals against the map, and compares it with the three branches of the United States government.",
+  "objectiveChild": "I can explain who held power in the Roman Republic, who could stop them, and how our government is alike and different.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A large sheet of paper and four colors",
+    "4 power cards and 6 proposal slips",
+    "16 slips of paper for the game",
+    "4 coins or buttons as veto tokens"
+  ],
+  "vocabulary": [
+    { "word": "consul", "meaning": "One of the two top officials of the Roman Republic, elected for a year." },
+    { "word": "Senate", "meaning": "In Rome, a council of former officials with great influence." },
+    { "word": "plebeians", "meaning": "The common citizens of Rome, not from the old noble families." },
+    { "word": "tribune", "meaning": "An official who protected the plebeians and could veto." },
+    { "word": "veto", "meaning": "To stop an act or a law. In Latin, 'I forbid'." },
+    { "word": "checks and balances", "meaning": "Ways for each part of a government to limit the others." }
+  ],
+  "prerequisites": ["g6-h04-l01"],
+  "checks": [
+    {
+      "id": "g6-h04-l02-c1",
+      "prompt": "Say: 'A Roman consul wants a war that nobody else wants. Who can get in his way? Now do the same for a U.S. president who wants a new law.'",
+      "lookFor": "Rome: the other consul, a tribune's veto, the end of his year. U.S.: only Congress can pass laws, and the courts can strike down a law that breaks the Constitution.",
+      "ifNotYet": "Draw one office a day with one green arrow for what it can do and one red arrow for who can stop it.",
+      "standards": ["D2.Civ.4.6-8"],
+      "milestone": "Explains powers and limits of branches and officials here and elsewhere."
+    },
+    {
+      "id": "g6-h04-l02-c2",
+      "prompt": "Say: 'Where did our idea of checks come from? Name one thing in the U.S. Constitution that is like Rome and one that isn't.'",
+      "lookFor": "Like: such as a senate, a veto, or power split up on purpose. Unlike: such as one president for four years, elected senators, or a written constitution.",
+      "ifNotYet": "Lay the two columns side by side again, cover one and fill it in from memory, a row a day.",
+      "standards": ["D2.Civ.5.6-8"],
+      "milestone": "Explains where parts of the U.S. system came from by comparing it with another."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-h04-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The Roman Republic",
+        "instructions_parent": "Put the map, table and passage away first. In 7, look for a change that fits the problem, and an honest word about what it might cost.",
+        "items": [
+          { "type": "problem", "text": "What is a republic? Why did Romans say that they wanted one?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name one power and one limit of a consul.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What could a tribune do? Whom was the office meant to protect?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Which part of the U.S. government makes laws? Which carries them out? Which judges what they mean?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "How is the president's veto different from a tribune's?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "How did the Roman Senate differ from the U.S. Senate? Give one way.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "The made-up republic of Calda has one leader for life, a council that the leader picks, and a court that the leader can dismiss. Name two missing checks. Suggest one change, and say what problem that change might cause.", "answer": "lines", "lines": 4 },
+          { "type": "problem", "text": "Draw a map of power for Rome with four boxes and at least two red arrows for **can stop**.", "answer": "space", "space": 2.4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "The Romans didn't want a king. So they split power up and gave people ways to say no.", "show": [{ "text": "2 consuls" }, { "text": "Senate" }, { "text": "assemblies" }, { "text": "10 tribunes" }] },
+      {
+        "type": "choose",
+        "say": "Why did Rome have two consuls and not one?",
+        "options": [
+          { "text": "So that each could stop the other" },
+          { "text": "So that one could sleep" },
+          { "text": "So that they could rule for life" }
+        ],
+        "answer": 0,
+        "hints": ["What were Romans afraid of?", "One person alone might act like a king."]
+      },
+      {
+        "type": "choose",
+        "say": "What does 'veto' mean in Latin?",
+        "options": [
+          { "text": "I vote" },
+          { "text": "I obey" },
+          { "text": "I forbid" }
+        ],
+        "answer": 2,
+        "hints": ["A tribune said it to stop something.", "It isn't the same as a vote. One veto was enough."]
+      },
+      {
+        "type": "sort",
+        "say": "Which branch of the U.S. government does this?",
+        "bins": [{ "text": "Congress" }, { "text": "President" }, { "text": "Courts" }],
+        "items": [
+          { "text": "carries out the laws", "bin": 1 },
+          { "text": "passes laws", "bin": 0 },
+          { "text": "decides if a law breaks the Constitution", "bin": 2 },
+          { "text": "commands the armed forces", "bin": 1 }
+        ],
+        "hints": ["Making, carrying out and judging are three different jobs.", "The House and Senate make laws. Judges decide what they mean."]
+      },
+      {
+        "type": "choose",
+        "say": "The president vetoes a law. What can Congress do?",
+        "options": [
+          { "text": "Nothing at all" },
+          { "text": "Pass it anyway with two thirds of each house" },
+          { "text": "Send the president to Rome" }
+        ],
+        "answer": 1,
+        "hints": ["Our veto has a limit.", "If enough members agree, the veto can be overturned."]
+      },
+      {
+        "type": "sort",
+        "say": "Does this check a leader's power?",
+        "bins": [{ "text": "Checks power" }, { "text": "Adds power" }],
+        "items": [
+          { "text": "The term is only one year", "bin": 0 },
+          { "text": "The leader picks all the judges and can fire them", "bin": 1 },
+          { "text": "Another official can say no", "bin": 0 },
+          { "text": "The army obeys just one man", "bin": 1 }
+        ],
+        "hints": ["Would a would-be king like this?", "Short terms and other people's 'no' hold a leader back."]
+      },
+      {
+        "type": "choose",
+        "say": "Livy wrote about the plebeians' walkout over 400 years later. How should we read his story?",
+        "options": [
+          { "text": "As exact, word for word" },
+          { "text": "As worthless" },
+          { "text": "As a Roman tradition that may hold some truth" }
+        ],
+        "answer": 2,
+        "hints": ["Was he there?", "He had old records and legends. It shows what Romans believed about themselves."]
+      },
+      { "type": "done", "say": "You can find the brakes in a government!", "offscreen": "Draw who can say no to whom in your home, your team or your town." }
+    ]
+  }
+}

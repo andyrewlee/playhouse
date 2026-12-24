@@ -1,0 +1,214 @@
+{
+  "id": "k3-f10-l04",
+  "order": 4,
+  "title": "Reading with expression: reread and smooth",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 31,
+  "standards": ["RF.K.4"],
+  "objective": "Your child learns that reading has two steps: first figure out the words, then reread so it sounds smooth and makes sense. They reread familiar decodable books (Jake and the Kite and earlier books), use punctuation as a signal for their voice (a stop at a period, an asking voice at a question mark, an excited voice at an exclamation mark), and practice through echo reading, choral reading and reading to an audience. Speed is never the goal; smooth reading that sounds like talking is.",
+  "objectiveChild": "I can reread a page so it sounds smooth, like talking.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Decodable book: Jake and the Kite (F09 mini-book)",
+    "Your child's favorite earlier decodable mini-books (F03 to F08)",
+    "Punctuation cards (. ? !) from the sentence builder strips",
+    "Three paper sentence strips",
+    "Stuffed animals for an audience",
+    "A cup",
+    "Five paper slips",
+    "Ten pennies",
+    "A phone or tablet to record your child's reading (optional)"
+  ],
+  "manipulatives": ["k3-pr-decodable-books", "k3-pr-sentence-builder"],
+  "vocabulary": [
+    {
+      "word": "smooth",
+      "meaning": "Reading the words together, like talking, not one... word... at... a... time."
+    },
+    {"word": "expression", "meaning": "Making your voice match what the words mean."},
+    {"word": "reread", "meaning": "Read it again, so it sounds better the second time."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f10-l04-c1",
+      "prompt": "Your child reads page 4 of Jake and the Kite. 'Did it sound like talking?'",
+      "lookFor": "Reads 'Look! The kite can dive and bob.' in phrases, with some excitement at Look!",
+      "ifNotYet": "Keep up 5 minutes of rereading a day with echo and choral reading. Smoothness grows slowly over weeks; there is no need to hold back the next lesson.",
+      "standards": ["RF.K.4"],
+      "milestone": "3 of 3, or 2 of 3 with the reading items smooth and accurate."
+    },
+    {
+      "id": "k3-f10-l04-c2",
+      "prompt": "Show What is it? 'Read it in the right voice.'",
+      "lookFor": "What is it? with your child's voice going up like a question",
+      "ifNotYet": "Keep up 5 minutes of rereading a day with echo and choral reading. Smoothness grows slowly over weeks; there is no need to hold back the next lesson.",
+      "standards": ["RF.K.4"],
+      "milestone": "3 of 3, or 2 of 3 with the reading items smooth and accurate."
+    },
+    {
+      "id": "k3-f10-l04-c3",
+      "prompt": "'What do readers do after they figure out the words?'",
+      "lookFor": "Reread it smooth (any answer like this).",
+      "ifNotYet": "Keep up 5 minutes of rereading a day with echo and choral reading. Smoothness grows slowly over weeks; there is no need to hold back the next lesson.",
+      "standards": ["RF.K.4"],
+      "milestone": "3 of 3, or 2 of 3 with the reading items smooth and accurate."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f10-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Reread and Smooth",
+        "instructions_parent": "Read the directions to your child. For each sentence, they read it once to figure out the words, then twice more to make it smooth. They color one star (draw three small stars next to each sentence) each time they read it. Talk about the punctuation mark at the end of each sentence before they read it.",
+        "items": [
+          {
+            "type": "read-sentence",
+            "sentence": "Jake ran and ran.",
+            "prompt": "Read it three times. Color a star each time."
+          },
+          {
+            "type": "read-sentence",
+            "sentence": "What is it?",
+            "prompt": "Read it in your asking voice. Color a star each time."
+          },
+          {
+            "type": "read-sentence",
+            "sentence": "No, no, no!",
+            "prompt": "Read it with feeling. Color a star each time."
+          },
+          {
+            "type": "read-sentence",
+            "sentence": "Big Pig gave the pine a tug.",
+            "prompt": "Read it three times. Color a star each time."
+          },
+          {"type": "draw-box", "prompt": "Who did you read to today? Draw them.", "lines": 1}
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-decodable-books", "k3-pr-sentence-builder"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Read the word. Tap its picture.",
+        "word": "chin",
+        "options": [{"picture": "chin"}, {"picture": "thumb"}, {"picture": "ship"}],
+        "answer": 0,
+        "hints": [
+          "Find the letter team first. What one sound do those two letters make?",
+          "Now slide the rest of the sounds after it. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Tap its picture.",
+        "word": "bath",
+        "options": [{"picture": "path"}, {"picture": "bath"}, {"picture": "moth"}],
+        "answer": 1,
+        "hints": [
+          "Find the letter team first. What one sound do those two letters make?",
+          "Now slide the rest of the sounds after it. Which picture is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to the sentence. Tap the mark that fits. Listen: What is it?",
+        "options": [{"text": "."}, {"text": "?"}, {"text": "!"}],
+        "answer": 1,
+        "hints": [
+          "Say the sentence the way it sounds. Is it telling, asking or excited?",
+          "Which mark goes with that voice?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen: No, no, no!",
+        "options": [{"text": "."}, {"text": "?"}, {"text": "!"}],
+        "answer": 2,
+        "hints": [
+          "Say the sentence the way it sounds. Is it telling, asking or excited?",
+          "Which mark goes with that voice?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen: Jake sat.",
+        "options": [{"text": "."}, {"text": "?"}, {"text": "!"}],
+        "answer": 0,
+        "hints": [
+          "Say the sentence the way it sounds. Is it telling, asking or excited?",
+          "Which mark goes with that voice?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen: Where is the cat?",
+        "options": [{"text": "."}, {"text": "?"}, {"text": "!"}],
+        "answer": 1,
+        "hints": [
+          "Say the sentence the way it sounds. Is it telling, asking or excited?",
+          "Which mark goes with that voice?"
+        ]
+      },
+      {
+        "type": "story",
+        "say": "Reread Jake and the Kite. Make it smooth. Jake and the Kite",
+        "pages": [
+          {
+            "say": "The fox is Jake. Jake got a kite. It is a red kite.",
+            "text": "The fox is Jake. Jake got a kite. It is a red kite.",
+            "picture": "kite"
+          },
+          {
+            "say": "Jake and Bud go to the lake.",
+            "text": "Jake and Bud go to the lake.",
+            "picture": "lake"
+          },
+          {"say": "Up, up, up! The kite is up!", "text": "Up, up, up! The kite is up!"},
+          {"say": "Look! The kite can dive and bob.", "text": "Look! The kite can dive and bob."},
+          {"say": "No, no! The kite came down.", "text": "No, no! The kite came down."},
+          {
+            "say": "It is in a pine. Jake is sad.",
+            "text": "It is in a pine. Jake is sad.",
+            "picture": "pine"
+          },
+          {
+            "say": "Big Pig gave the pine a tug. Here is the kite!",
+            "text": "Big Pig gave the pine a tug. Here is the kite!"
+          },
+          {
+            "say": "Jake is not sad. He can go and play.",
+            "text": "Jake is not sad. He can go and play."
+          },
+          {
+            "say": "Meg came. She said, \"What a cute kite!\"",
+            "text": "Meg came. She said, \"What a cute kite!\""
+          },
+          {
+            "say": "They ran home. \"You are a fine kite,\" said Jake.",
+            "text": "They ran home. \"You are a fine kite,\" said Jake.",
+            "picture": "home"
+          }
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Read it smooth, like talking. Read: Jake and Bud go to the lake."
+      },
+      {"type": "say-aloud", "say": "Read in your asking voice: What is it?"},
+      {"type": "say-aloud", "say": "Read with feeling: Up, up, up! The kite is up!"},
+      {
+        "type": "say-aloud",
+        "say": "Read your favorite page twice. Listen back. Which one was smoother?"
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Silly voice rereading: Pick one page. Your child reads it in a tiny mouse voice, then a big giant voice, then a sleepy voice, then their own storyteller voice. Each reread makes the words easier and the reading smoother. Take turns choosing the voice."
+      }
+    ]
+  }
+}

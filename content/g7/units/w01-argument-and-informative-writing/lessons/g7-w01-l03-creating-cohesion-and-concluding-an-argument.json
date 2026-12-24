@@ -1,0 +1,167 @@
+{
+  "id": "g7-w01-l03",
+  "order": 3,
+  "title": "Creating cohesion and concluding an argument",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.7.1.c", "W.7.1.e"],
+  "objective": "Your child uses linking words, phrases and clauses (such as consequently, for this reason and although some people worry) to hold an argument together and to make the relationships among the claim, the reasons, the evidence and the answer to the other side clear. Your child writes a concluding section that follows from the argument and supports it: the claim in new words, the reasons wrapped up, the other side briefly recalled and a call to action, with nothing new.",
+  "objectiveChild": "I can link my claim, reasons and evidence with words, phrases and clauses, and end with a conclusion that follows from my argument.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The model piece Let Kestrel Falls See the Stars Again in this lesson, copied or printed in large type",
+    "Index cards",
+    "A marker",
+    "Highlighters in three colors",
+    "Scissors",
+    "Lined paper",
+    "A pencil",
+    "Your child's argument from lessons 1 and 2"
+  ],
+  "vocabulary": [
+    {"word": "cohesion", "meaning": "The way the parts of a piece of writing hold together, so a reader moves smoothly from one idea to the next."},
+    {"word": "transition", "meaning": "A word or phrase that shows how two ideas connect, such as consequently or for this reason."},
+    {"word": "clause", "meaning": "A group of words with its own subject and verb. Clauses that start with although, because, since or which can link two ideas in one sentence."},
+    {"word": "concession word", "meaning": "A word or phrase that grants the other side a point before answering it, such as admittedly or it is true that."},
+    {"word": "concluding section", "meaning": "The ending of an argument. It restates the claim in new words, wraps up the reasons and often asks the reader to act."},
+    {"word": "call to action", "meaning": "A sentence that tells the reader exactly what to do, such as 'The city council should pass the rule this year.'"}
+  ],
+  "prerequisites": ["g7-w01-l02"],
+  "checks": [
+    {
+      "id": "g7-w01-l03-c1",
+      "prompt": "Say these sentences and ask your child to fill each blank with for instance, consequently, admittedly or which means that, and to name each one's job: 'Our library should lend board games. Families who can't afford new games could borrow them, ___ more children could play games that build math and strategy skills.' 'Many libraries already lend more than books. ___, some lend musical instruments and cake pans.' 'Board games have small pieces that can go missing. ___, a few games would need new pieces now and then.' 'Each game would be checked before it goes back on the shelf. ___, missing pieces would be caught early.'",
+      "lookFor": "which means that (a result, in a clause), For instance (an example), Admittedly (granting the other side a point), Consequently (a result), with your child able to say what each one tells the reader about how the ideas connect.",
+      "ifNotYet": "Before choosing a word, have your child say the job in plain words: 'This sentence gives an example' or 'This admits a problem.' Then pick from the transition cards sorted by job.",
+      "standards": ["W.7.1.c"],
+      "milestone": "Chooses linking words and phrases that fit the relationship between ideas and names each one's job."
+    },
+    {
+      "id": "g7-w01-l03-c2",
+      "prompt": "Write this paragraph on paper: 'Our town should add a bike lane on River Road. Many students ride bikes to school on River Road. The road has no shoulder. Cars pass very close to riders. Some drivers say a bike lane would slow traffic. Bike lanes make it clear where cars and bikes belong.' Say: 'Rewrite it so the ideas hold together. Use at least two linking phrases and at least one clause that starts with although, because, since or which.'",
+      "lookFor": "Linking words that fit, such as 'Many students ride bikes to school on River Road. However, the road has no shoulder, so cars pass very close to riders. Although some drivers say a bike lane would slow traffic, bike lanes make it clear where cars and bikes belong, which can make the road safer for everyone.' Your child can name each link's job.",
+      "ifNotYet": "Mark a star between each pair of sentences. At each star, ask 'How do these two connect: a result, a contrast, an example, or the other side?' Write the job above the star, then choose a word, phrase or clause.",
+      "standards": ["W.7.1.c"],
+      "milestone": "Links the ideas in a paragraph with fitting words, phrases and clauses."
+    },
+    {
+      "id": "g7-w01-l03-c3",
+      "prompt": "Say: 'Read me the conclusion of your own argument. Then tell me how each sentence follows from something earlier in your piece.'",
+      "lookFor": "A concluding section that restates the claim in new words, wraps up every reason, may briefly recall the answer to the other side, and ends with a call to action or final thought, with no new reasons or evidence. Your child can point to where each idea came from in the body.",
+      "ifNotYet": "Lay the body paragraphs side by side. Your child touches each one and says its reason in a few words, then writes one sentence that holds all of them. Add the claim in new words before it and a call to action after it.",
+      "standards": ["W.7.1.e"],
+      "milestone": "Writes a conclusion that follows from and supports the whole argument, with nothing new."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-w01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Creating cohesion and concluding an argument",
+        "instructions_parent": "Your child writes each answer on the page; read the items aloud if that helps. Item 9 works on your child's own argument from Day 1, so have that draft on the table.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Name the job of each linking word or phrase: consequently, for instance, admittedly, in addition.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Kofi writes to the parks department: \"Our pool closes at 6 p.m. ___, families who work until 5:30 can barely swim at all.\" Fill the blank. (Choose: For instance, Consequently, Admittedly.)", "answer": "none"},
+          {"type": "problem", "text": "Fill the blank: \"___ a later closing time would cost more for lifeguards, the pool could charge a small evening fee.\" (Choose: Although, Because, For example.)", "answer": "none"},
+          {"type": "problem", "text": "Combine these two sentences with a clause that starts with which: \"The town spends $2,000 a year on new soccer nets. This is more than the cost of storing the old ones properly.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Which sentence uses the right link? (a) \"Students lose focus after lunch. For instance, a short walk could help them refocus.\" (b) \"Students lose focus after lunch. Consequently, a short walk outside could help them refocus.\" (c) \"Students often lose focus after lunch. In one study at our school, for instance, quiz scores dropped in the period after lunch.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Lucía wrote this for the town newsletter. Rewrite it with at least three links: \"Our town should build a covered bus stop on Birch Avenue. Riders wait in the rain. The bus is often late. Some people say a shelter costs too much. A simple shelter costs less than a single streetlight.\"", "answer": "lines", "lines": 5},
+          {"type": "problem", "text": "List four things a strong argument conclusion can do.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Tunde's conclusion has two problems. Find and fix them: \"So that's why we should have a bike lane on River Road. Also, bike lanes help the environment by cutting pollution.\"", "answer": "lines", "lines": 3},
+          {"type": "write", "text": "Revise the conclusion of your own argument so that it restates the claim in new words, wraps up every reason, recalls your answer to the other side and ends with a call to action.", "lines": 6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Let Kestrel Falls See the Stars Again together before this game. Your child picks transitions that fit, sorts linking words by job, finds a linking clause, chooses a conclusion that follows from the argument, spots what doesn't belong in a conclusion and orders Elena's ending.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Linking words, phrases and clauses show the reader how each idea connects to the next.",
+        "show": {"text": "Word: consequently   |   Phrase: for this reason   |   Clause: although some people worry..."}
+      },
+      {
+        "type": "choose",
+        "say": "Fill the blank: Unshielded lights shine sideways and upward. ___, they light the sky instead of the ground.",
+        "options": [{"text": "For example"}, {"text": "As a result"}, {"text": "Admittedly"}],
+        "answer": 1,
+        "hints": [
+          "Does the second sentence give an example, admit the other side, or tell what happens because of the first?",
+          "Lighting the sky is what happens because the lights point up. Which phrase shows a result?"
+        ],
+        "praise": "Yes. As a result shows that the second idea is caused by the first."
+      },
+      {
+        "type": "sort",
+        "say": "Does each linking word add a result, or grant the other side a point?",
+        "bins": [{"text": "Shows a result"}, {"text": "Grants the other side a point"}],
+        "items": [
+          {"text": "consequently", "bin": 0},
+          {"text": "admittedly", "bin": 1},
+          {"text": "for this reason", "bin": 0},
+          {"text": "it is true that", "bin": 1}
+        ],
+        "hints": [
+          "Which words could start a sentence that tells what happens because of something?",
+          "Elena wrote: Admittedly, some residents worry. Is that a result, or a point for the other side?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is a clause, with its own subject and verb, that links two ideas?",
+        "options": [{"text": "In addition"}, {"text": "For this reason"}, {"text": "Although some residents worry that less light means less safety"}],
+        "answer": 2,
+        "hints": [
+          "A clause has someone or something doing an action. Which choice has a subject and a verb?",
+          "Find who does something in each choice. Who worries?"
+        ],
+        "praise": "Right. Residents is the subject and worry is the verb, so it is a clause."
+      },
+      {
+        "type": "choose",
+        "say": "Which conclusion follows from Elena's argument?",
+        "options": [{"text": "Shielded lights would protect birds, save money and bring back the stars without darkening our streets, so the council should pass the rule this year."}, {"text": "Also, light pollution may harm sea turtles in Florida, and astronomers need dark skies for their telescopes."}, {"text": "That is all I have to say about lights. The end."}],
+        "answer": 0,
+        "hints": [
+          "A conclusion wraps up the reasons the writer already gave. Which choice mentions birds, money and stars?",
+          "Does the second choice add new evidence the argument never gave?"
+        ],
+        "praise": "Yes. It wraps up every reason, recalls the answer about safety and asks the council to act."
+      },
+      {
+        "type": "choose",
+        "say": "Which of these does not belong in an argument's conclusion?",
+        "options": [{"text": "The claim in new words"}, {"text": "A brand-new statistic the argument never mentioned"}, {"text": "A call to action"}],
+        "answer": 1,
+        "hints": [
+          "A conclusion follows from what came before it.",
+          "If a reader meets a fact for the first time in the last paragraph, where was the proof for it?"
+        ],
+        "praise": "Right. New evidence belongs in a body paragraph, not the ending."
+      },
+      {
+        "type": "order",
+        "say": "Put the parts of Elena's conclusion in the order Elena wrote them.",
+        "items": [
+          {"text": "The reasons wrapped up: birds, money, the night sky"},
+          {"text": "The worry recalled: without leaving our streets in the dark"},
+          {"text": "Call to action: the city council should pass the rule this year"},
+          {"text": "Final image: every child could see the stars"}
+        ],
+        "hints": [
+          "What does Elena remind the reader of first: the reasons, or what to do?",
+          "The very last sentence goes back to the state park from the beginning."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You linked ideas with words, phrases and clauses, and found a conclusion that follows!",
+        "offscreen": "Tell a grown-up a two-sentence argument about bedtime that uses although and consequently."
+      }
+    ]
+  }
+}

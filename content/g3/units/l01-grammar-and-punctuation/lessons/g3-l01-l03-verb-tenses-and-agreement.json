@@ -1,0 +1,133 @@
+{
+  "id": "g3-l01-l03",
+  "order": 3,
+  "title": "Verb tenses and agreement",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.3.1.d", "L.3.1.e", "L.3.1.f"],
+  "objective": "Your child forms and uses regular verbs (walk, walked) and common irregular verbs (swim, swam; bring, brought; think, thought) in the simple past, present and future tenses (I walked, I walk, I will walk). Your child makes subjects and verbs agree (the dog barks, the dogs bark) and chooses pronouns that agree with the nouns they stand for (the bird flapped its wings, the twins packed their bags).",
+  "objectiveChild": "I can tell about the past, present and future with the right verbs, and make my verbs and pronouns match.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Three paper plates",
+    "A marker",
+    "25 index cards or paper squares",
+    "A family photo",
+    "Two matching small toys",
+    "A small bag of marbles, coins or dry beans",
+    "A die",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "tense", "meaning": "The form of a verb that tells when something happens: past, present or future."},
+    {"word": "regular verb", "meaning": "A verb that adds -ed to tell about the past, like jump and jumped."},
+    {"word": "irregular verb", "meaning": "A verb that changes in its own way to tell about the past, like run and ran or think and thought."},
+    {"word": "subject", "meaning": "The person or thing a sentence is about, the one doing the action."},
+    {"word": "agree", "meaning": "To match. A verb matches its subject (one dog barks, two dogs bark), and a pronoun matches its noun (the girls and their bags)."}
+  ],
+  "prerequisites": ["g3-l01-l02", "g2-l01-l02"],
+  "checks": [
+    {
+      "id": "g3-l01-l03-c1",
+      "prompt": "Say: 'Tell me what you did yesterday and what you will do tomorrow with each verb: run, think, catch, jump.'",
+      "lookFor": "ran, will run; thought, will think; caught, will catch; jumped, will jump, said in sentences or on their own.",
+      "ifNotYet": "Play Time machine verbs for a few days with four verbs a day, two regular and two irregular.",
+      "standards": ["L.3.1.d", "L.3.1.e"],
+      "milestone": "Secure: all eight forms right without a hint."
+    },
+    {
+      "id": "g3-l01-l03-c2",
+      "prompt": "Write: 'My sister and I is late. The puppy chased their tail.' Ask your child to fix the verb in the first sentence and the pronoun in the second.",
+      "lookFor": "My sister and I are late. The puppy chased its tail. Your child can say that two people need are, and one puppy needs its.",
+      "ifNotYet": "Play Agreement detective for a few days, counting the subject (one or more than one?) before picking each verb or pronoun.",
+      "standards": ["L.3.1.f"],
+      "milestone": "Secure: both fixed, with a reason for at least one."
+    },
+    {
+      "id": "g3-l01-l03-c3",
+      "prompt": "Say: 'Tell me three sentences about breakfast: what you ate yesterday, what you eat most days, and what you will eat tomorrow.'",
+      "lookFor": "Three sentences in the past, present and future, such as I ate toast. I eat cereal. I will eat pancakes. Watch for ate, not eated.",
+      "ifNotYet": "At breakfast for a few days, ask the same three questions and have your child say each sentence back with the time word first.",
+      "standards": ["L.3.1.e", "L.3.1.d"],
+      "milestone": "Secure: three tenses, all correct."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-l01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Verb tenses and agreement",
+        "instructions_parent": "Read the items aloud if that helps. Your child writes the verb forms, circles the right word in 7 to 9 and writes three sentences of their own for 10.",
+        "items": [
+          {"type": "problem", "text": "Yesterday Ravi ________ over three puddles. Write the past of jump.", "answer": "none"},
+          {"type": "problem", "text": "Write the past: catch.", "answer": "box", "box_width": 2.6},
+          {"type": "problem", "text": "Write the past: write.", "answer": "box", "box_width": 2.6},
+          {"type": "problem", "text": "At next week's recital, Lucía ________ a solo. Write the future of sing.", "answer": "none"},
+          {"type": "problem", "text": "Finish with fly: Last summer we ________ to see our cousins in Manila. Next summer we ________ again.", "answer": "none"},
+          {"type": "problem", "text": "Fix the tense: Yesterday Sione rides his scooter and falls off.", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Pick one: The children ___ tag at recess.", "choices": ["play", "plays"]},
+          {"type": "choice", "text": "Pick one: The bag of oranges ___ too heavy to carry.", "choices": ["is", "are"]},
+          {"type": "choice", "text": "Pick one: The cat licked ___ paws.", "choices": ["its", "their"]},
+          {"type": "problem", "text": "Write three sentences about a pet or toy: one in the past, one in the present and one in the future.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Yesterday I walked. Today I walk. Tomorrow I will walk. Some verbs change in their own way: yesterday I swam.", "show": {"text": "walked, walk, will walk"}},
+      {
+        "type": "choose",
+        "say": "Yesterday Jada ___ across the pool.",
+        "options": [{"text": "swam"}, {"text": "swimmed"}, {"text": "will swim"}],
+        "answer": 0,
+        "hints": ["Yesterday tells you the time. Will swim is about the future, so it can't be that one.", "Swim is irregular: it changes its vowel instead of adding -ed, like sing and sang."]
+      },
+      {
+        "type": "choose",
+        "say": "Tomorrow we ___ a kite at the park.",
+        "options": [{"text": "flew"}, {"text": "will fly"}, {"text": "fly"}],
+        "answer": 1,
+        "hints": ["Tomorrow tells you the time. Past, present or future?", "Future verbs have a helper word in front of the verb. Which option has a helper?"]
+      },
+      {
+        "type": "sort",
+        "say": "Past, present or future? Sort the verbs.",
+        "bins": [{"text": "Past"}, {"text": "Present"}, {"text": "Future"}],
+        "items": [{"text": "thought", "bin": 0}, {"text": "brings", "bin": 1}, {"text": "will catch", "bin": 2}, {"text": "wrote", "bin": 0}, {"text": "takes", "bin": 1}, {"text": "will sing", "bin": 2}],
+        "hints": ["Put yesterday, today or tomorrow in front of each verb. Which one sounds right?", "Words with will are about the future. Words like thought and wrote are irregular past verbs."]
+      },
+      {
+        "type": "choose",
+        "say": "Which verb agrees? The dogs ___ at the mail carrier every day.",
+        "options": [{"text": "bark"}, {"text": "barks"}],
+        "answer": 0,
+        "hints": ["Is the subject one dog, or more than one?", "One dog barks. What do two dogs do?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which verb agrees? My box of crayons ___ on the shelf.",
+        "options": [{"text": "are"}, {"text": "is"}],
+        "answer": 1,
+        "hints": ["What is on the shelf: the box, or the crayons inside it?", "The subject is the box, and there is only one box. Which verb goes with one?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which pronoun fits? The twins packed ___ lunches.",
+        "options": [{"text": "her"}, {"text": "its"}, {"text": "their"}],
+        "answer": 2,
+        "hints": ["Who packed the lunches? One person, or two?", "The pronoun stands for the twins, so it needs to be for more than one person. Which one is?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is correct?",
+        "options": [{"text": "Last week Ben bringed his skateboard."}, {"text": "Last week Ben brought his skateboard."}, {"text": "Last week Ben will bring his skateboard."}],
+        "answer": 1,
+        "hints": ["Last week means the past. Which sentences can't be right because of that?", "Bring is irregular. Its past rhymes with thought and caught."]
+      },
+      {"type": "done", "say": "You moved verbs through time and made them match. Well done!", "offscreen": "At dinner, tell one thing you did today, one thing you do every day and one thing you will do tomorrow."}
+    ]
+  }
+}

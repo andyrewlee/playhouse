@@ -1,0 +1,105 @@
+{
+  "id": "k3-h02-l01",
+  "order": 1,
+  "title": "A map of my room",
+  "strand": "history",
+  "domain": "Geography",
+  "standards": ["D2.Geo.1.K-2"],
+  "objective": "Your child looks at things from above, builds a small model of a room, and turns it into a map by tracing. They test the map by using it to find a hidden toy.",
+  "objectiveChild": "I can make a map of a room and use it to find something.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": ["A mug, a shoe and a banana", "A big sheet of paper", "About 8 blocks or little boxes", "A small toy to hide", "Paper, a pencil and crayons"],
+  "vocabulary": [
+    { "word": "map", "meaning": "A drawing of a place, seen from above." },
+    { "word": "above", "meaning": "Up over something, looking down." },
+    { "word": "model", "meaning": "A small copy of something big." }
+  ],
+  "prerequisites": ["k3-m04-l01"],
+  "checks": [
+    {
+      "id": "k3-h02-l01-c1",
+      "prompt": "Put a book, a cup and a toy on a tray. Say: 'You're a bird. Draw me a map of this tray.'",
+      "lookFor": "Three shapes drawn from above, placed the way the things sit on the tray. The lines don't need to be neat.",
+      "ifNotYet": "Have your child stand over the tray and trace around each thing. Lift it off and look at the shape that is left. Try again with new things tomorrow.",
+      "standards": ["D2.Geo.1.K-2"],
+      "milestone": "Makes a simple map from above and uses it."
+    },
+    {
+      "id": "k3-h02-l01-c2",
+      "prompt": "Hide a toy, and put an X on your child's room map. Say: 'Use the map to find it. How did you know where to look?'",
+      "lookFor": "Goes to the right place and points to the thing beside the X on the map.",
+      "ifNotYet": "Line up the map's door with the real door, and put a finger on 'you are here'. Walk to one thing at a time while the finger moves on the map.",
+      "standards": ["D2.Geo.1.K-2"],
+      "milestone": "Makes a simple map from above and uses it."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-h02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "A map of my room",
+        "instructions_parent": "Read each one aloud. For number 3, let your child trace the path with a finger first. Shapes from above are what to look for in number 4.",
+        "items": [
+          { "type": "oral", "text": "What does a map show? From which place do you look?" },
+          { "type": "problem", "text": "Circle the mug the way a bird would see it from above.", "answer": "none", "visual": { "kind": "figure", "width": 6, "height": 1.3, "shapes": [
+            { "rect": [0.7, 0.15, 0.85, 1.0], "fill": "color" }, { "line": [1.55, 0.95, 1.9, 0.95, 1.9, 0.4, 1.55, 0.4], "width": 4 },
+            { "rect": [4.55, 0.55, 0.42, 0.2], "fill": "color" }, { "circle": [4.1, 0.65, 0.5], "fill": "color" }, { "circle": [4.1, 0.65, 0.38], "fill": "#ffffff" } ] } },
+          { "type": "problem", "text": "Here is a map of a room. Start at the door. Go past the bed to the window. Draw your path.", "answer": "none", "visual": { "kind": "figure", "width": 6, "height": 2.4, "shapes": [
+            { "rect": [0.4, 0.1, 5.2, 2.2], "fill": "#ffffff" }, { "rect": [0.3, 0.4, 0.2, 0.7], "fill": "wood" }, { "text": "door", "at": [0.6, 0.68], "size": 13 },
+            { "rect": [2.2, 1.2, 1.6, 0.95], "fill": "water" }, { "text": "bed", "at": [2.8, 1.6], "size": 13 },
+            { "rect": [5.5, 1.0, 0.2, 0.9], "fill": "sky" }, { "text": "window", "at": [4.65, 1.4], "size": 13 },
+            { "rect": [2.4, 0.15, 0.9, 0.35], "fill": "wood" }, { "text": "desk", "at": [2.62, 0.26], "size": 13 } ] } },
+          { "type": "problem", "text": "Draw a map of a table with a plate, a cup and a spoon on it. Be the bird!", "answer": "space", "space": 3.2 },
+          { "type": "choice", "text": "Mia's map has her bed, her door and a cookie that was on the floor. Which one should she leave out? Why?", "choices": ["bed", "door", "cookie"] }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "A map shows a place from above, the way a bird sees it.", "show": [{ "picture": "bird" }, { "picture": "map" }] },
+      {
+        "type": "choose",
+        "say": "A bird looks straight down at a round plate. What shape does it see?",
+        "options": [{ "shape": "triangle" }, { "shape": "circle" }, { "shape": "square" }],
+        "answer": 1,
+        "hints": ["Does a plate have corners?", "Trace around a plate with your finger. What shape did you make?"]
+      },
+      {
+        "type": "choose",
+        "say": "You look straight down at a table from the ceiling. What can't you see?",
+        "options": [{ "text": "the top" }, { "text": "the plates on it" }, { "text": "the legs" }],
+        "answer": 2,
+        "hints": ["What is hiding under the table top?", "The top covers something that holds the table up."]
+      },
+      {
+        "type": "sort",
+        "say": "You're making a map of a room. What goes on it, and what can you leave out?",
+        "bins": [{ "text": "On the map" }, { "text": "Leave out" }],
+        "items": [
+          { "picture": "bed", "bin": 0 },
+          { "picture": "sock", "bin": 1 },
+          { "picture": "door", "bin": 0 },
+          { "picture": "cookie", "bin": 1 }
+        ],
+        "hints": ["Will it still be there tomorrow?", "Big things that stay put help you find your way."]
+      },
+      {
+        "type": "order",
+        "say": "How did we make our map? Put it in order.",
+        "items": [{ "text": "Put blocks where things are" }, { "text": "Draw around the blocks" }, { "text": "Find a toy with the map" }],
+        "hints": ["What do you need before you can draw around it?", "You can't use a map until it's drawn. What did we do before drawing?"]
+      },
+      {
+        "type": "choose",
+        "say": "Who would a map of your room help the most?",
+        "options": [{ "text": "you" }, { "text": "a friend who has never been there" }, { "text": "a fish" }],
+        "answer": 1,
+        "hints": ["Who doesn't know where things are yet?", "You know your room already. Who doesn't?"]
+      },
+      { "type": "done", "say": "You can see like a bird!", "offscreen": "Stand up and look straight down at your lunch. Draw what you see." }
+    ]
+  }
+}

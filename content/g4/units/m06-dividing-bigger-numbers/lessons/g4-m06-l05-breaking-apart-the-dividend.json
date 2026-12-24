@@ -1,0 +1,150 @@
+{
+  "id": "g4-m06-l05",
+  "order": 5,
+  "title": "Breaking apart the dividend",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NBT.B.6", "MP3"],
+  "objective": "Your child divides by breaking the dividend into parts that are easy to divide, such as 156 ÷ 6 = 120 ÷ 6 + 36 ÷ 6 = 20 + 6 = 26, and by taking away friendly groups one at a time and adding up the partial quotients. They write each step as an equation, compare different ways of breaking apart the same number, and explain why each way works.",
+  "objectiveChild": "I can break a number into easy parts to divide, and explain why my way works.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Paper place-value disks for 1, 10 and 100",
+    "6 cups",
+    "Index cards and a marker",
+    "Sticky notes",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "break apart", "meaning": "Split a number into parts that add up to it, such as 156 = 120 + 36."},
+    {"word": "partial quotient", "meaning": "Part of the answer. In 156 ÷ 6, the partial quotients 20 and 6 add up to the whole quotient, 26."},
+    {"word": "multiple", "meaning": "A number you get by multiplying by a whole number. 120 is a multiple of 6, because 6 × 20 = 120."},
+    {"word": "strategy", "meaning": "A way to solve a problem. Different strategies can give the same right answer."}
+  ],
+  "prerequisites": ["g4-m06-l04"],
+  "checks": [
+    {
+      "id": "g4-m06-l05-c1",
+      "prompt": "Say: 'Find 416 ÷ 8 by breaking 416 into two parts you can divide by 8. Write the equations.'",
+      "lookFor": "52, for example 400 ÷ 8 = 50 and 16 ÷ 8 = 2, and 50 + 2 = 52. Any parts that are multiples of 8 are fine.",
+      "ifNotYet": "List multiples of 8 by tens together: 80, 160, 240, 320, 400. Ask 'Which one is close to 416 but not over?' Then find what's left. Do one break-apart problem a day for a week.",
+      "standards": ["4.NBT.B.6"],
+      "milestone": "All checks right on one day, each step written as an equation."
+    },
+    {
+      "id": "g4-m06-l05-c2",
+      "prompt": "Say: 'Find 795 ÷ 7 by taking away friendly groups of 7 and keeping track of how many groups you took.'",
+      "lookFor": "113 R4: take away 7 × 100 = 700 (95 left), then 7 × 10 = 70 (25 left), then 7 × 3 = 21 (4 left). 100 + 10 + 3 = 113 groups, 4 left over.",
+      "ifNotYet": "Write the ladder together: dividend at the top, each group taken away under it, and the number of groups to the right. Ask 'Can you take away 100 sevens? Then how many tens of sevens?' Do one ladder a day for a week.",
+      "standards": ["4.NBT.B.6"],
+      "milestone": "All checks right on one day, each step written as an equation."
+    },
+    {
+      "id": "g4-m06-l05-c3",
+      "prompt": "Say: 'Lee found 138 ÷ 6 by breaking 138 into 120 + 18. Ana broke it into 60 + 78. Who is right? Explain.'",
+      "lookFor": "Both. Lee: 20 + 3 = 23. Ana: 10 + 13 = 23. Both ways work because each part is a multiple of 6 and the parts add up to 138.",
+      "ifNotYet": "Work both ways side by side with an area model for each. Ask 'Do both rectangles have the same area and the same side?' Compare two ways for one problem a day for a week.",
+      "standards": ["4.NBT.B.6"],
+      "milestone": "All checks right on one day, each step written as an equation."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m06-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Breaking apart the dividend",
+        "instructions_parent": "For each problem, your child breaks the dividend into friendly parts, writes the equations in the work space, and checks with multiplication.",
+        "items": [
+          {"type": "problem", "answer": "none", "text": "84 ÷ 7 = ___", "work": 0.65},
+          {"type": "problem", "answer": "none", "text": "174 ÷ 6 = ___", "work": 0.65},
+          {"type": "problem", "answer": "none", "text": "344 ÷ 8 = ___", "work": 0.65},
+          {"type": "problem", "answer": "none", "text": "594 ÷ 9 = ___", "work": 0.65},
+          {"type": "problem", "answer": "none", "text": "A theater has 744 seats in 6 equal sections. Each section has ___ seats.", "work": 0.65},
+          {"type": "problem", "answer": "none", "text": "512 ÷ 4 = ___", "work": 0.65},
+          {"type": "problem", "answer": "none", "text": "857 ÷ 7 = ___", "work": 0.65},
+          {"type": "problem", "answer": "none", "text": "Mei has 650 beads and makes bracelets with 8 beads each. 650 ÷ 8 = ___", "work": 0.65},
+          {"type": "problem", "text": "A baker has 378 muffins and packs them 6 to a box. How many boxes does the baker fill?", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Farid broke 162 into 100 + 62 to divide by 6. Why is that hard? Find a better way to break it apart.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To find 156 ÷ 6, break 156 into 120 + 36. 120 ÷ 6 = 20 and 36 ÷ 6 = 6. Add the parts: 156 ÷ 6 = 26.", "show": [{"text": "156 = 120 + 36"}, {"text": "20 + 6 = 26"}]},
+      {
+        "type": "choose",
+        "say": "Which way of breaking apart 384 makes it easy to divide by 8?",
+        "options": [{"text": "300 + 84"}, {"text": "380 + 4"}, {"text": "320 + 64"}],
+        "answer": 2,
+        "hints": [
+          "Can 300 be shared into 8 equal groups with nothing left over?",
+          "Look for two parts that are both multiples of 8. Think 8 × 40 and 8 × 8."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 384 ÷ 8?",
+        "a": 384,
+        "b": 8,
+        "op": "÷",
+        "options": [48, 84, 408],
+        "answer": 48,
+        "hints": [
+          "Break 384 into 320 + 64. What is 320 ÷ 8?",
+          "What is 64 ÷ 8? Add the two parts."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Break 594 into 540 and 54 to divide by 9. What is 594 ÷ 9?",
+        "options": [{"text": "66"}, {"text": "56"}, {"text": "76"}],
+        "answer": 0,
+        "hints": [
+          "What is 540 ÷ 9? Think of 54 tens shared into 9 groups.",
+          "Now find 54 ÷ 9 and add the two parts."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sam takes away 7 × 100 from 913, then 7 × 30. Then 3 is left. What is 913 ÷ 7?",
+        "options": [{"text": "13 R3"}, {"text": "130 R3"}, {"text": "137"}],
+        "answer": 1,
+        "hints": [
+          "How many sevens did Sam take away in all?",
+          "Add the groups: 100 sevens and 30 sevens. What is left over?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Lee finds 156 ÷ 6 by breaking 156 into 120 + 36. Ana breaks it into 60 + 96. Who is right?",
+        "options": [{"text": "Only Lee"}, {"text": "Only Ana"}, {"text": "Both of them"}],
+        "answer": 2,
+        "hints": [
+          "Find 60 ÷ 6 and 96 ÷ 6. What do Ana's parts add up to?",
+          "Does Lee's way give the same answer as Ana's?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 744 ÷ 6?",
+        "a": 744,
+        "b": 6,
+        "op": "÷",
+        "options": [104, 124, 142],
+        "answer": 124,
+        "hints": [
+          "Break 744 into 600 + 144. What is 600 ÷ 6?",
+          "What is 144 ÷ 6? Think 120 + 24. Add all the parts."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You broke numbers into easy parts and added the partial quotients. There is more than one right way to break apart a number.",
+        "offscreen": "Find two different ways to break apart 168 to divide it by 4. Do both ways give the same answer?"
+      }
+    ]
+  }
+}

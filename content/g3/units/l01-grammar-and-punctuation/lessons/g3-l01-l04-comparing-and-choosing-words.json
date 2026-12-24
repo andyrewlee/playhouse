@@ -1,0 +1,131 @@
+{
+  "id": "g3-l01-l04",
+  "order": 4,
+  "title": "Comparing words and choosing words for effect",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.3.1.g", "L.3.3.a", "L.3.3.b"],
+  "objective": "Your child forms comparative adjectives and adverbs for two things (taller, more carefully) and superlatives for three or more (tallest, most carefully), including good, better, best and bad, worse, worst, and chooses between them by what is being compared and described. Your child picks words and phrases for the effect they want, such as a strong verb or a sound word, and notices how talking and standard written English differ, changing spoken forms like gonna and 'cause into written ones.",
+  "objectiveChild": "I can compare with -er and -est, pick strong words on purpose, and change how I talk into how I write.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Three pieces of fruit or vegetables of about the same size",
+    "Two clementines or small oranges",
+    "A kitchen scale, if you have one",
+    "16 index cards or paper squares",
+    "A marker",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "comparative", "meaning": "The form that compares two things, often with -er or more: bigger, more slowly."},
+    {"word": "superlative", "meaning": "The form that compares three or more and picks the top one, often with -est or most: biggest, most slowly."},
+    {"word": "effect", "meaning": "The feeling or picture a word gives the reader, like making a scene feel scary, quiet or funny."},
+    {"word": "spoken English", "meaning": "How we talk out loud, with quick words like gonna, fillers like um, and short bits of sentences."},
+    {"word": "written English", "meaning": "How we write for readers, with full words, complete sentences and punctuation."}
+  ],
+  "prerequisites": ["g3-l01-l03", "g3-l01-l01"],
+  "checks": [
+    {
+      "id": "g3-l01-l04-c1",
+      "prompt": "Say: 'Fill in the right form. My backpack is ___ than yours (heavy). This is the ___ day of the summer (hot). Ana sings ___ than I do (well).'",
+      "lookFor": "heavier; hottest; better. Your child can say that two things use -er and the top one of many uses -est.",
+      "ifNotYet": "Line up three objects for a few days and compare two, then all three, using one new describing word each time.",
+      "standards": ["L.3.1.g"],
+      "milestone": "Secure: all three right without a hint."
+    },
+    {
+      "id": "g3-l01-l04-c2",
+      "prompt": "Write: 'The dog ate the food.' Say: 'Change one or two words to make the sentence funny or exciting. Tell me why you chose them.'",
+      "lookFor": "A stronger verb or a more exact noun or adjective, such as The hungry dog gobbled the spaghetti, and a reason that names the effect, such as It shows how fast he ate.",
+      "ifNotYet": "Play Word swap upgrade for a few days with one plain sentence a day.",
+      "standards": ["L.3.3.a"],
+      "milestone": "Secure: a fitting stronger word and a reason that names the effect."
+    },
+    {
+      "id": "g3-l01-l04-c3",
+      "prompt": "Say: 'Here is how someone might say it out loud: Um, so we're gonna, like, go to the park 'cause it's sunny. Write it the way it would look in a book.'",
+      "lookFor": "We are going to go to the park because it is sunny (We're and it's are fine too). Um, so and like are gone, and gonna and 'cause are written as full words.",
+      "ifNotYet": "Play Talk it, write it for a few days: your child says a sentence the way they would to a friend, then writes it the way a book would.",
+      "standards": ["L.3.3.b"],
+      "milestone": "Secure: all the spoken forms changed, and the sentence is complete."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-l01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Comparing words and choosing words for effect",
+        "instructions_parent": "Read the items aloud if that helps. Your child circles the right word in the pick-one items, tells you why for 7, and writes the rest on the lines.",
+        "items": [
+          {"type": "choice", "text": "Pick one: My hamster is ___ than Kwame's hamster.", "choices": ["smaller", "smallest"]},
+          {"type": "choice", "text": "Pick one: Today was the ___ day of the winter.", "choices": ["colder", "coldest"]},
+          {"type": "problem", "text": "Write the forms for two and for many: happy.", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Pick one: My cough is ___ today than yesterday.", "choices": ["worse", "worst"]},
+          {"type": "choice", "text": "Pick one: Of all the dancers in the show, Aroha moved the ___.", "choices": ["more gracefully", "most gracefully"]},
+          {"type": "choice", "text": "Pick one: Emeka is a ___ swimmer than his cousin.", "choices": ["better", "best"]},
+          {"type": "choice", "text": "Choose the stronger verb and say why: The baby ___ at the puppy.", "choices": ["laughed", "giggled"]},
+          {"type": "problem", "text": "Rewrite with a stronger verb: The crossing guard said, \"Stop right there!\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Rewrite in written English: I gotta finish my homework 'cause it's kinda late.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name one thing people do when they talk that they don't do when they write.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "For two things, use -er or more: faster, more quickly. For three or more, use -est or most: fastest, most quickly.", "show": {"text": "fast, faster, fastest"}},
+      {
+        "type": "choose",
+        "say": "Of the two puppies, Max is the ___ one.",
+        "options": [{"text": "smallest"}, {"text": "smaller"}],
+        "answer": 1,
+        "hints": ["How many puppies are being compared?", "For two, use the form that ends in -er."]
+      },
+      {
+        "type": "choose",
+        "say": "That was the ___ storm of the whole year.",
+        "options": [{"text": "worse"}, {"text": "worst"}, {"text": "baddest"}],
+        "answer": 1,
+        "hints": ["Is this storm compared with one other storm, or with every storm of the year?", "Bad is irregular: bad, worse, and then what for the top one of many?"]
+      },
+      {
+        "type": "choose",
+        "say": "Leo finished the puzzle ___ than his brother did.",
+        "options": [{"text": "quicklier"}, {"text": "most quickly"}, {"text": "more quickly"}],
+        "answer": 2,
+        "hints": ["Quickly is an adverb that ends in -ly. Do -ly adverbs add -er, or use a helper word?", "Two people are being compared. Which helper word is for two: more or most?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which verb gives the best picture? The mouse ___ across the kitchen floor so no one would hear it.",
+        "options": [{"text": "crept"}, {"text": "went"}, {"text": "moved"}],
+        "answer": 0,
+        "hints": ["The mouse wants to be quiet. Which word paints a quiet, careful picture?", "Went and moved could mean any way at all. Which word tells how it moved?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence makes you hear the storm?",
+        "options": [{"text": "Thunder boomed and rain drummed on the roof."}, {"text": "The storm was loud."}],
+        "answer": 0,
+        "hints": ["Which sentence uses words that sound like the noises?", "Which one tells exactly what made each sound?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is written the way it would look in a book?",
+        "options": [{"text": "I'm gonna go to the library."}, {"text": "I am going to go to the library."}],
+        "answer": 1,
+        "hints": ["Say each one. Which word is how we squish words together when we talk fast?", "In writing, we spell out the whole words. Which sentence does that?"]
+      },
+      {
+        "type": "sort",
+        "say": "Talking or writing? Sort the words.",
+        "bins": [{"text": "How we might say it"}, {"text": "How we write it"}],
+        "items": [{"text": "wanna", "bin": 0}, {"text": "want to", "bin": 1}, {"text": "kinda", "bin": 0}, {"text": "kind of", "bin": 1}, {"text": "gotta", "bin": 0}, {"text": "have to", "bin": 1}],
+        "hints": ["Say each one out loud fast. Which ones squish two words into one?", "In writing, we keep both words. Which ones are two whole words?"]
+      },
+      {"type": "done", "say": "You compared, chose strong words and wrote like a book. Super job!", "offscreen": "Find one sentence in a book with a really strong verb, and say why the writer chose it."}
+    ]
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "id": "g4-r02-l03",
+  "order": 3,
+  "title": "Science words and school words",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.4.4", "RI.4.10"],
+  "objective": "Your child works out the meanings of science words such as evaporation, condensation and precipitation, and of school words used in every subject such as process, release and continuous, in a text about the water cycle. They use the clues authors leave: a meaning given in the sentence, an example, word parts, a heading and a glossary. They also read a grade 4 science text aloud.",
+  "objectiveChild": "I can work out what science words and school words mean in a text, and tell which clue helped me.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The text Water on the Move, printed in large type",
+    "A glass of ice water on a plate",
+    "A small dish of water",
+    "Index cards",
+    "A pencil",
+    "Any science or history book",
+    "A zip-top bag",
+    "Tape",
+    "A marker"
+  ],
+  "vocabulary": [
+    {"word": "subject-specific word", "meaning": "A word used mostly in one subject, such as condensation in science."},
+    {"word": "academic word", "meaning": "A school word used in many subjects, such as process, form or release."},
+    {"word": "context clue", "meaning": "A hint in the words or sentences around a new word that helps you work out what it means."},
+    {"word": "evaporation", "meaning": "When a liquid warms up and changes into a gas."},
+    {"word": "condensation", "meaning": "When a gas cools down and changes into a liquid."},
+    {"word": "precipitation", "meaning": "Water that falls from clouds as rain, snow, sleet or hail."}
+  ],
+  "prerequisites": ["g4-r02-l02", "g4-f01-l03"],
+  "checks": [
+    {
+      "id": "g4-r02-l03-c1",
+      "prompt": "Point to the word condensation. Ask: 'What does condensation mean? Which clue helped you? Give me an example from your own life.'",
+      "lookFor": "Water vapor cooling and changing back into drops of liquid water. Clue: the sentence before it describes the change, then says 'This process is called condensation.' Example: drops on a cold glass, a foggy bathroom mirror.",
+      "ifNotYet": "Hold the glass of ice water and watch the drops form. Read the Condensation part again and ask 'Which sentence tells what happens just before the word?'",
+      "standards": ["RI.4.4"],
+      "milestone": "Works out a science word from the clues in the text and gives an example."
+    },
+    {
+      "id": "g4-r02-l03-c2",
+      "prompt": "Read: 'Plants release it through tiny openings in their leaves.' and 'Water on Earth moves in a continuous loop.' Ask: 'What do release and continuous mean here? Where else might you see these words?'",
+      "lookFor": "Release: let go or let out. Continuous: going on and on without stopping. Your child names another subject or place, such as 'a continuous line in math' or 'release a fish back into a lake'.",
+      "ifNotYet": "Act out release with a ball. For continuous, read the next sentences about a cycle with no beginning and no end, and draw a circle together without lifting the pencil.",
+      "standards": ["RI.4.4"],
+      "milestone": "Works out general academic words from context and uses them in another subject."
+    },
+    {
+      "id": "g4-r02-l03-c3",
+      "prompt": "Ask your child to read the part Precipitation aloud on their own.",
+      "lookFor": "Reads it with help on no more than two or three words, says precipitation and sleet correctly, and can tell you what makes the drops fall.",
+      "ifNotYet": "Clap the syllables of precipitation (pre-cip-i-ta-tion) together, then read the part to your child and have them read it back. Try alone again on another day.",
+      "standards": ["RI.4.10"],
+      "milestone": "Reads a grade 4 science paragraph aloud accurately and understands it."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-r02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Science words and school words",
+        "instructions_parent": "First check the dish of water on the windowsill together: is there less water? Your child explains with the word evaporation, then reads Evaporation and Precipitation alone. Read each question aloud; your child answers out loud, pointing to the words in the text, then writes a short answer on the lines.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "What is water vapor?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What does evaporation mean? What is the clue in the text?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Nia's bathroom mirror fogs up after a hot shower. What does condensation mean? Give one example from the text, then explain Nia's mirror.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Rosa's weather app says \"Precipitation: 80%\" for Saturday. What does precipitation mean? Name the four kinds the text gives.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What is groundwater? How do the word parts help?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "After a storm, Arjun sees water rushing along the curb into a drain. What does the text call water like that? Which sentence helps you work it out?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What does continuous mean in \"moves in a continuous loop\"? Use it in a sentence about something else.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Yuki's coach says, \"Release the ball at the top of your jump.\" The text says, \"Plants release it through tiny openings in their leaves.\" What does release mean in both sentences?", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "Which of these are school words you could use in any subject: process, condensation, form, precipitation, release?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Explain the whole water cycle in four sentences, using evaporation, condensation, precipitation and collection.", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Water on the Move together before this game. Your child works out science words and school words from the clues in the text.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Science texts have two kinds of new words. Science words, like condensation, belong to one subject. School words, like process, show up in every subject. Clues in the text help with both.",
+        "show": {"text": "Science words: evaporation, condensation. School words: process, release, continuous."}
+      },
+      {
+        "type": "choose",
+        "say": "What does evaporation mean?",
+        "options": [
+          {"text": "Water changing from a liquid into a gas"},
+          {"text": "Water falling from clouds"},
+          {"text": "Water soaking into the ground"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Read the sentence just before the words This process is called evaporation.",
+          "In that sentence, water warms up and changes from what into what?"
+        ],
+        "praise": "Yes. The author told you the meaning right before the word."
+      },
+      {
+        "type": "choose",
+        "say": "The text says water moves in a continuous loop. What does continuous mean?",
+        "options": [
+          {"text": "Very fast"},
+          {"text": "Going on without stopping"},
+          {"text": "Full of salt"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Read the next sentence about a cycle.",
+          "A cycle repeats with no beginning and no end. What does that tell you about a continuous loop?"
+        ],
+        "praise": "Right. You used the sentence after the word as your clue."
+      },
+      {
+        "type": "sort",
+        "say": "Is each word mostly a science word, or a school word you could use in any subject?",
+        "bins": [{"text": "Science word"}, {"text": "School word"}],
+        "items": [
+          {"text": "condensation", "bin": 0},
+          {"text": "precipitation", "bin": 0},
+          {"text": "process", "bin": 1},
+          {"text": "release", "bin": 1}
+        ],
+        "hints": [
+          "Could you use the word in math or history, too?",
+          "You could talk about a process in math or release a fish in a story. Could you use condensation the same way?"
+        ],
+        "praise": "Good sorting. Knowing which kind of word it is helps you learn it."
+      },
+      {
+        "type": "choose",
+        "say": "Plants release water vapor through tiny openings in their leaves. What does release mean?",
+        "options": [
+          {"text": "Drink up"},
+          {"text": "Freeze"},
+          {"text": "Let out"}
+        ],
+        "answer": 2,
+        "hints": [
+          "The text says plants add water vapor to the air.",
+          "If plants add it to the air, is the water going into the plant or coming out?"
+        ],
+        "praise": "Yes. You used the sentence before it as a clue."
+      },
+      {
+        "type": "choose",
+        "say": "Which is an example of condensation?",
+        "options": [
+          {"text": "A puddle drying up on a sunny day"},
+          {"text": "Drops of water forming on a cold glass of ice water"},
+          {"text": "Rain falling from a cloud"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Condensation is water vapor cooling and turning back into liquid.",
+          "Which choice shows liquid drops appearing out of the air?"
+        ],
+        "praise": "Right. The cold glass cools the water vapor, and it condenses."
+      },
+      {
+        "type": "order",
+        "say": "Put the stages of the water cycle in order, starting with the Sun heating the ocean.",
+        "items": [
+          {"text": "Evaporation: water turns into water vapor."},
+          {"text": "Condensation: water vapor cools and forms cloud drops."},
+          {"text": "Precipitation: heavy drops fall as rain or snow."},
+          {"text": "Collection: water gathers in oceans, lakes and the ground."}
+        ],
+        "hints": [
+          "The headings in the text are in order.",
+          "A cloud has to form before rain can fall. What makes the cloud?"
+        ],
+        "praise": "You used the science words to tell the whole cycle in order."
+      },
+      {
+        "type": "done",
+        "say": "You worked out science words and school words from the clues!",
+        "offscreen": "Breathe on a cold window or mirror with your grown-up. Use the word condensation to explain what you see."
+      }
+    ]
+  }
+}

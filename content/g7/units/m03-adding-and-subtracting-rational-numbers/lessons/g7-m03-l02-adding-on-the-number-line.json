@@ -1,0 +1,156 @@
+{
+  "id": "g7-m03-l02",
+  "order": 2,
+  "title": "Adding on the number line",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.NS.A.1.b", "MP7"],
+  "objective": "Your child learns to see p + q as a move on the number line: start at p and move the distance |q|, to the right if q is positive and to the left if q is negative. So −3 + 5 lands on 2 and 4 + (−7) lands on −3. They show that a number and its opposite always add to 0 (additive inverses), and they use the moves to find their own rules for adding integers with the same and different signs.",
+  "objectiveChild": "I can add positive and negative numbers by moving on the number line, and I can explain why a number plus its opposite is 0.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Sticky notes or paper scraps and tape, for a floor number line from −10 to 10",
+    "The paper number line from −10 to 10",
+    "The + and − paper tiles",
+    "2 small coins or game tokens",
+    "A third coin, for the target",
+    "A deck of playing cards with the face cards removed",
+    "Index cards and a marker",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "sum", "meaning": "The answer to an addition. The sum of −3 and 5 is 2."},
+    {"word": "additive inverse", "meaning": "A number's opposite. A number plus its additive inverse is 0, as in 7 + (−7) = 0."},
+    {"word": "absolute value", "meaning": "How far a number is from 0. In p + q, the absolute value of q tells how far to move."},
+    {"word": "integer", "meaning": "A whole number or its opposite: ..., −2, −1, 0, 1, 2, ..."}
+  ],
+  "prerequisites": ["g7-m03-l01"],
+  "checks": [
+    {
+      "id": "g7-m03-l02-c1",
+      "prompt": "Write −6 + 9, −6 + (−9) and 6 + (−9). Say: 'Find each sum by moving on the number line. Tell me where you start, which way you move and how far.'",
+      "lookFor": "3, −15 and −3. For each, your child starts at the first number and moves 9 to the right for +9 or 9 to the left for −9.",
+      "ifNotYet": "Put a coin on the first number and ask only 'Is the second number positive or negative? So which way?' before counting the steps. Do three sums a day for a week on the paper number line.",
+      "standards": ["7.NS.A.1.b", "MP7"],
+      "milestone": "All checks right on one day, with the move on the number line explained."
+    },
+    {
+      "id": "g7-m03-l02-c2",
+      "prompt": "Say: 'What is 13 + (−13)? What number would you add to −4.5 to get 0? What do we call a pair of numbers like that, and why do they always add to 0?'",
+      "lookFor": "0 and 4.5. They are additive inverses (opposites): starting at a number and moving its own distance back toward 0 always lands on 0.",
+      "ifNotYet": "Put a coin on 13, then move it 13 to the left and ask 'Where did you land? Will that always happen?' Try with three different numbers a day for a week.",
+      "standards": ["7.NS.A.1.b"],
+      "milestone": "All checks right on one day, with the move on the number line explained."
+    },
+    {
+      "id": "g7-m03-l02-c3",
+      "prompt": "Say: 'It is −4 °C at 7 a.m. By noon it has warmed up 11 degrees. Write an addition for the noon temperature, find it, and explain it on the thermometer.'",
+      "lookFor": "−4 + 11 = 7, so it is 7 °C at noon. Your child starts at −4 and moves up 11, passing 0 after 4 degrees and going 7 more.",
+      "ifNotYet": "Use the thermometer picture: start at −4, count up to 0 first ('that used 4 degrees'), then count the rest. Do one temperature story a day for a week.",
+      "standards": ["7.NS.A.1.b", "MP7"],
+      "milestone": "All checks right on one day, with the move on the number line explained."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m03-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Adding on the number line",
+        "instructions_parent": "Your child predicts the sign first, then finds the sum. They can draw each move as an arrow on the number line under the problem. Tiles are allowed too.",
+        "items": [
+          {"type": "problem", "text": "**−3 + 8**", "answer": "box", "box_width": 1.4, "visual": {"kind": "number-line", "from": -10, "to": 10}},
+          {"type": "problem", "text": "**4 + (−9)**", "answer": "box", "box_width": 1.4, "visual": {"kind": "number-line", "from": -10, "to": 10}},
+          {"type": "problem", "text": "**−6 + (−5)**", "answer": "box", "box_width": 1.4, "visual": {"kind": "number-line", "from": -12, "to": 2}},
+          {"type": "problem", "text": "**−12 + 12**", "answer": "box", "box_width": 1.4, "visual": {"kind": "number-line", "from": -15, "to": 15, "label_every": 3}},
+          {"type": "problem", "text": "Amara has 15 dollars and spends 6 dollars at the snack bar: 15 + (−6). How much is left?", "answer": "box", "box_width": 1.4, "visual": {"kind": "number-line", "from": -5, "to": 20, "label_every": 5}},
+          {"type": "problem", "text": "At dawn in Fairbanks, Alaska, it is −20 °F. By noon it is 7 degrees warmer: −20 + 7. What is the noon temperature?", "answer": "box", "box_width": 1.4, "visual": {"kind": "number-line", "from": -20, "to": 5, "label_every": 5}},
+          {"type": "problem", "text": "**−8 + (−8)**", "answer": "box", "box_width": 1.4, "visual": {"kind": "number-line", "from": -20, "to": 5, "label_every": 5}},
+          {"type": "problem", "text": "The temperature in Tomás's backyard is −7 °C at 6 a.m. and rises 10 degrees by lunch. What is the new temperature?", "answer": "box", "box_width": 1.6, "visual": {"kind": "number-line", "from": -10, "to": 10}},
+          {"type": "problem", "text": "A scuba diver at −25 feet swims down 15 more feet to look at a shipwreck. Where is the diver now?", "answer": "box", "box_width": 1.6, "visual": {"kind": "number-line", "from": -50, "to": 0, "step": 5}},
+          {"type": "equation", "text": "Find the missing numbers.", "expressions": ["−14 + ___ = 0", "9 + ___ = −2"]}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To add p plus q, start at p. Move the distance |q|: to the right if q is positive, to the left if q is negative. Start at negative 3 and move 5 to the right. You land on 2.", "show": [{"text": "−3 + 5 = 2"}]},
+      {
+        "type": "number-line",
+        "say": "On this line, negative 3 plus 5 starts at negative 3 and lands on 2. Fill in the missing numbers.",
+        "from": -5,
+        "to": 5,
+        "missing": [-3, 2],
+        "options": [-3, -2, 2, 3, 8],
+        "hints": [
+          "Numbers to the left of 0 are negative. Count left from 0 to find the start.",
+          "From negative 3, count 5 steps to the right: −2, −1, 0, 1, 2."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is negative 2 plus negative 6?",
+        "options": [{"text": "−8"}, {"text": "4"}, {"text": "−4"}, {"text": "8"}],
+        "answer": 0,
+        "hints": [
+          "Start at negative 2. The second number is negative, so which way do you move?",
+          "Move 6 to the left from negative 2. You go farther from 0 on the negative side."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 4 plus negative 7?",
+        "options": [{"text": "3"}, {"text": "11"}, {"text": "−3"}, {"text": "−11"}],
+        "answer": 2,
+        "hints": [
+          "Start at 4 and move 7 to the left. How many steps does it take to reach 0?",
+          "4 steps take you to 0. You still have 3 steps to go to the left."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sum is equal to 0?",
+        "options": [{"text": "−9 + (−9)"}, {"text": "−9 + 9"}, {"text": "9 + 9"}],
+        "answer": 1,
+        "hints": [
+          "A number plus its opposite is 0. Which pair are opposites?",
+          "Start at negative 9. Which move brings you exactly back to 0?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the sums. Is each sum positive or negative?",
+        "bins": [{"text": "Sum is positive"}, {"text": "Sum is negative"}],
+        "items": [
+          {"text": "−2 + 10", "bin": 0},
+          {"text": "7 + (−5)", "bin": 0},
+          {"text": "12 + (−3)", "bin": 0},
+          {"text": "−8 + 3", "bin": 1},
+          {"text": "6 + (−9)", "bin": 1},
+          {"text": "−1 + (−4)", "bin": 1}
+        ],
+        "hints": [
+          "When the signs are different, the number farther from 0 wins the tug of war. Which one is farther from 0?",
+          "Two negatives always land on the negative side. For the others, compare the absolute values."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "It is negative 4 degrees Celsius in the morning. The temperature rises 9 degrees. What is the new temperature?",
+        "options": [{"text": "−13 °C"}, {"text": "13 °C"}, {"text": "−5 °C"}, {"text": "5 °C"}],
+        "answer": 3,
+        "hints": [
+          "Rising is moving up, the positive direction. Write the addition: −4 + 9.",
+          "From negative 4, it takes 4 degrees to reach 0. How many of the 9 degrees are left after that?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You added positive and negative numbers by moving on the number line, and you saw why a number plus its opposite is 0.",
+        "offscreen": "Look at a weather forecast together. Start at tonight's low and ask: what number do we add to reach tomorrow's high?"
+      }
+    ]
+  }
+}

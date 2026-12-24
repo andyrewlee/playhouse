@@ -1,0 +1,175 @@
+{
+  "id": "g8-m05-l06",
+  "order": 6,
+  "title": "Systems for real problems",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.EE.C.8.c", "MP4"],
+  "objective": "Your child solves real-world and math problems that lead to two linear equations in two variables. They define two variables, write one equation for each fact (a + c = 9 tickets and 12a + 7c = 83 dollars), solve with the method that fits best, check the answer in the story and explain what it means, including break-even questions such as when two gyms cost the same. They also decide whether the line through one pair of points crosses the line through another pair, and where.",
+  "objectiveChild": "I can turn a problem with two unknowns into a system of two equations, solve it, and explain what the answer means in the problem.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A sock or small opaque bag",
+    "8 nickels",
+    "7 dimes",
+    "Index cards",
+    "A marker",
+    "Graph paper",
+    "A ruler",
+    "Two colored pencils",
+    "Paper",
+    "A pencil",
+    "A calculator, for checking answers only",
+    "Masking tape or chalk"
+  ],
+  "vocabulary": [
+    {"word": "define a variable", "meaning": "Say exactly what a letter stands for, such as 'Let a be the number of adult tickets.'"},
+    {"word": "break-even point", "meaning": "The point where two costs or amounts are equal, such as the number of months when two gyms have cost the same."},
+    {"word": "model", "meaning": "Equations or a graph that describe a real situation, so you can use math to answer questions about it."},
+    {"word": "reasonable", "meaning": "Makes sense in the story, such as a whole number of tickets that is not negative."}
+  ],
+  "prerequisites": ["g8-m05-l03", "g8-m05-l04", "g8-m05-l05"],
+  "checks": [
+    {
+      "id": "g8-m05-l06-c1",
+      "prompt": "Say: 'A museum sold 50 tickets for $370. Adult tickets cost $9 and child tickets cost $5. Define variables, write a system and find how many of each were sold.'",
+      "lookFor": "Let a be adult tickets and c be child tickets. a + c = 50 and 9a + 5c = 370. Substituting c = 50 − a gives 9a + 250 − 5a = 370, so 4a = 120, a = 30 and c = 20. Check: 30 + 20 = 50 and 270 + 100 = 370.",
+      "ifNotYet": "Ask 'What two facts does the story give? One is about how many tickets, the other about how much money.' Write one equation per fact together. Practice one ticket or coin story a day for a week.",
+      "standards": ["8.EE.C.8.c", "MP4"],
+      "milestone": "All checks right on one day, each answer checked in the story."
+    },
+    {
+      "id": "g8-m05-l06-c2",
+      "prompt": "Say: 'Van A rents for $30 plus $0.50 a mile. Van B rents for $20 plus $0.75 a mile. When do they cost the same? Which is cheaper for a 100-mile trip?'",
+      "lookFor": "y = 0.5m + 30 and y = 0.75m + 20. Setting them equal: 10 = 0.25m, so m = 40 miles, where both cost $50. For 100 miles, van A costs $80 and van B costs $95, so van A is cheaper. Your child explains that B is cheaper for short trips and A for trips over 40 miles.",
+      "ifNotYet": "Make a table of both costs at 0, 20, 40, 60 and 80 miles first, and find where they match. Then write and solve the system. Practice one 'when are they equal' story a day for a week.",
+      "standards": ["8.EE.C.8.c"],
+      "milestone": "All checks right on one day, each answer checked in the story."
+    },
+    {
+      "id": "g8-m05-l06-c3",
+      "prompt": "Say: 'Does the line through (0, 2) and (2, 6) cross the line through (0, −1) and (3, 5)? If so, where?'",
+      "lookFor": "No. The first line has slope 4 ÷ 2 = 2 and equation y = 2x + 2. The second has slope 6 ÷ 3 = 2 and equation y = 2x − 1. Same slope, different y-intercepts, so the lines are parallel and never cross.",
+      "ifNotYet": "Find each slope as rise over run on graph paper, then plot both lines. Ask 'Will they ever meet?' Practice one two-pairs-of-points question a day for a week.",
+      "standards": ["8.EE.C.8.c"],
+      "milestone": "All checks right on one day, each answer checked in the story."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m05-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Systems for real problems",
+        "instructions_parent": "Read the problems aloud if that helps. In each work space your child defines variables, writes a system, solves it and checks it in the story, then answers in a sentence on the line.",
+        "items": [
+          {"type": "problem", "text": "Two numbers add to 34, and their difference is 10. What are they?", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "A concert sold 200 tickets for $6,200. Floor seats cost $40 and balcony seats cost $25. How many of each were sold?", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "problem", "text": "Dmitri's jar holds 22 dimes and quarters worth $3.40. How many of each?", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "problem", "text": "Phone plan A costs $25 a month plus $5 for each gigabyte of data. Plan B costs $40 a month plus $2 a gigabyte. For how many gigabytes do they cost the same? Which plan is cheaper for 8 gigabytes?", "answer": "lines", "lines": 2, "work": 0.8},
+          {"type": "problem", "text": "Nia starts walking 3 miles ahead of her brother Yusuf and walks at 3 miles an hour. Yusuf bikes after her at 9 miles an hour. When and where does he catch up?", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "problem", "text": "Does the line through (0, 4) and (2, 0) cross the line through (0, −2) and (4, 6)? Where?", "answer": "lines", "lines": 1, "work": 0.8},
+          {"type": "problem", "text": "Does the line through (1, 2) and (3, 8) cross the line through (0, 5) and (2, 11)?", "answer": "lines", "lines": 1, "work": 0.8},
+          {"type": "problem", "text": "A rectangle has a perimeter of 46 cm, and its length is 5 cm more than its width. Find its length and width.", "answer": "lines", "lines": 1, "work": 0.8},
+          {"type": "problem", "text": "Sofía makes a 10-pound trail mix of peanuts at $4 a pound and raisins at $6 a pound for $46. How many pounds of each are in it?", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "problem", "text": "A club says it sold 10 tickets for $47, at $8 for members and $5 for guests. Solve the system. What does the answer tell you?", "answer": "lines", "lines": 2, "work": 0.8}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Two unknowns need two equations. 9 tickets were sold, at 12 dollars for adults and 7 dollars for children, for 83 dollars in all. One equation counts tickets and one counts dollars.", "show": [{"text": "a + c = 9"}, {"text": "12a + 7c = 83"}, {"text": "a = 4, c = 5"}]},
+      {
+        "type": "choose",
+        "say": "A farm stand sold 40 baskets of peaches and plums for $230. Peach baskets cost $5 and plum baskets cost $7. Let p be the peach baskets and q the plum baskets. Which system fits?",
+        "options": [
+          {"text": "p + q = 230 and 5p + 7q = 40"},
+          {"text": "p + q = 40 and 5p + 7q = 230"},
+          {"text": "p + q = 40 and 7p + 5q = 230"},
+          {"text": "5p + 7q = 40 and p + q = 12"}
+        ],
+        "answer": 1,
+        "hints": [
+          "One equation counts baskets and one counts dollars. Which total goes with which?",
+          "In the money equation, each peach basket brings $5. Which letter should the 5 go with?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solve it: p + q = 40 and 5p + 7q = 230. How many baskets of each were sold?",
+        "options": [
+          {"text": "15 peach and 25 plum"},
+          {"text": "20 peach and 20 plum"},
+          {"text": "25 peach and 15 plum"},
+          {"text": "30 peach and 10 plum"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Replace q with 40 − p in the money equation.",
+          "5p + 280 − 7p = 230, so −2p = −50. Find p, then q."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Gym A charges $40 to join plus $25 a month. Gym B charges $10 to join plus $30 a month. After how many months will you have paid the same at both gyms?",
+        "options": [{"text": "5 months"}, {"text": "8 months"}, {"text": "30 months"}, {"text": "6 months"}],
+        "answer": 3,
+        "hints": [
+          "Write the cost after m months at each gym: 25m + 40 and 30m + 10. Set them equal.",
+          "Gym B starts $30 cheaper but costs $5 more each month. How many months until that gap closes?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Does the line through (0, 1) and (2, 5) cross the line through (1, 0) and (3, 4)?",
+        "options": [
+          {"text": "No. Both have slope 2 and different y-intercepts, so they are parallel."},
+          {"text": "Yes, at (1, 3)."},
+          {"text": "Yes, at (2, 5)."},
+          {"text": "They are the same line."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Find each slope: the rise divided by the run between the two points.",
+          "Both slopes are equal. Now find each line's y-intercept. Are they the same?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Does the line through (−1, −3) and (1, 1) cross the line through (0, 8) and (6, 2)? If so, where?",
+        "options": [
+          {"text": "Yes, at (1, 1)."},
+          {"text": "No. They are parallel."},
+          {"text": "Yes, at (3, 5)."},
+          {"text": "Yes, at (0, 8)."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Write each line's equation. The first has slope 2. What is the slope of the second?",
+          "Solve 2x − 1 = −x + 8, then find y."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps in order. 9 tickets cost $83 in all, at $12 for an adult and $7 for a child. How many of each?",
+        "items": [
+          {"text": "Let a be adult tickets and c be child tickets."},
+          {"text": "Write a + c = 9 and 12a + 7c = 83."},
+          {"text": "Substitute c = 9 − a: 12a + 63 − 7a = 83, so a = 4."},
+          {"text": "c = 9 − 4 = 5. Check: 48 + 35 = 83."}
+        ],
+        "hints": [
+          "Before writing any equation, say what each letter stands for.",
+          "Find one variable, then the other, then check the money in the story."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You turned stories and pairs of points into systems, solved them, and explained the answers.",
+        "offscreen": "Find two prices for the same thing at home, such as two phone or streaming plans, and work out when they would cost the same."
+      }
+    ]
+  }
+}

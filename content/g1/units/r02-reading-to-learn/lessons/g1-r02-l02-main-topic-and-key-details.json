@@ -1,0 +1,175 @@
+{
+  "id": "g1-r02-l02",
+  "order": 2,
+  "title": "Main topic and key details",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.1.2", "RI.1.1"],
+  "objective": "Your child names the main topic of an information text, the one thing the whole text is about, and retells its key details in their own words. They answer questions about the details and check them in the text.",
+  "objectiveChild": "I can tell what a text is mostly about and retell its important facts.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The text Ducks in this lesson, copied or printed in large type",
+    "An umbrella",
+    "8 index cards",
+    "Crayons",
+    "A marker",
+    "A few drops of cooking oil",
+    "A scrap of paper",
+    "A plate",
+    "A spoon",
+    "A cup of water",
+    "Sticky notes",
+    "A pencil",
+    "Two sheets of paper"
+  ],
+  "vocabulary": [
+    {"word": "main topic", "meaning": "The one big thing a whole text is about."},
+    {"word": "key detail", "meaning": "An important fact that tells more about the main topic."},
+    {"word": "retell", "meaning": "Tell the important parts again in your own words."},
+    {"word": "webbed feet", "meaning": "Feet with skin joining the toes, like a paddle."}
+  ],
+  "prerequisites": ["g1-r02-l01"],
+  "checks": [
+    {
+      "id": "g1-r02-l02-c1",
+      "prompt": "After reading Ducks, ask: 'What is this whole text about? How do you know?'",
+      "lookFor": "Ducks, with a reason such as 'every part tells something about ducks' or 'the title says Ducks'.",
+      "ifNotYet": "Point to each paragraph in turn and ask 'Is this part about ducks?' After three yeses, ask the first question again.",
+      "standards": ["RI.1.2"],
+      "milestone": "Names the main topic and gives a reason."
+    },
+    {
+      "id": "g1-r02-l02-c2",
+      "prompt": "Say: 'Retell the text to me. Tell me three important facts about ducks.'",
+      "lookFor": "Three key details in your child's own words, such as webbed feet like paddles, oil keeps feathers dry, they tip upside down to eat, ducklings follow their mother.",
+      "ifNotYet": "Use the umbrella: hold it up and say 'Ducks is the umbrella. What fact can go under it?' Point to one paragraph at a time.",
+      "standards": ["RI.1.2"],
+      "milestone": "Names the topic and retells 3 key details without looking."
+    },
+    {
+      "id": "g1-r02-l02-c3",
+      "prompt": "Ask: 'Why don't a duck's feathers get soaked? Show me the words.'",
+      "lookFor": "The duck rubs oil onto its feathers, and the oil keeps the water out; your child points to that paragraph.",
+      "ifNotYet": "Reread the feathers paragraph and ask a narrower question: 'What does the duck rub on its feathers?'",
+      "standards": ["RI.1.1"],
+      "milestone": "Answers and points to the proof in the text."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-r02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Main topic and key details",
+        "instructions_parent": "Reread Ducks together, taking turns by paragraph. Then read each item aloud. Your child writes a few words on the line, or tells you and you write it. Items 8 and 9 are answered out loud.",
+        "items": [
+          {"type": "passage", "part": "Ducks"},
+          {"type": "problem", "text": "What is the title of the text?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "What is the main topic?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Amara's family wants to see ducks on their trip. Where should they look?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What are webbed feet?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "After a rainstorm, Dmitri sees water rolling right off a duck's back. Why doesn't the duck get soaked?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "At the lake, Lena sees a duck with only its tail sticking up out of the water. What is the duck doing?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What are baby ducks called?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Hassan says this text is mostly about ponds. Is Hassan right? Why or why not?"},
+          {"type": "oral", "text": "Retell the text: the main topic and three key details."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read Ducks together before this game. Your child finds the main topic and the key details.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "The main topic is what the whole text is about. Key details tell more about it.",
+        "show": {"picture": "duck"}
+      },
+      {
+        "type": "choose",
+        "say": "What is the main topic of the text?",
+        "options": [{"text": "Ponds"}, {"text": "Ducks"}, {"text": "Eggs"}],
+        "answer": 1,
+        "hints": [
+          "Ponds and eggs are in the text. Is every part about them?",
+          "Look at the title. What does every paragraph tell about?"
+        ],
+        "praise": "Yes. Every part of the text tells about ducks."
+      },
+      {
+        "type": "choose",
+        "say": "Which one is a key detail about ducks?",
+        "options": [
+          {"text": "Ducks have webbed feet for swimming."},
+          {"text": "I like to feed ducks."},
+          {"text": "Ponds can freeze."}
+        ],
+        "answer": 0,
+        "hints": [
+          "A key detail tells something true about the main topic. Which one tells about ducks?",
+          "One is someone's feeling, and one is about ponds, not ducks. Which is left?"
+        ],
+        "praise": "Right. Webbed feet is a key detail about ducks."
+      },
+      {
+        "type": "choose",
+        "say": "How does a duck use its webbed feet?",
+        "options": [{"text": "To dig holes"}, {"text": "To climb trees"}, {"text": "To paddle and swim"}],
+        "answer": 2,
+        "hints": [
+          "The text says each foot is like something you use in a boat. What is it?",
+          "The duck pushes its feet back and forth in the water. What is it doing?"
+        ],
+        "praise": "Yes. Each foot works like a paddle."
+      },
+      {
+        "type": "choose",
+        "say": "What keeps water off a duck's feathers?",
+        "options": [{"text": "Mud"}, {"text": "Oil"}, {"text": "Sand"}],
+        "answer": 1,
+        "hints": [
+          "The duck rubs something from near its tail onto its feathers. What is it?",
+          "Look back at the paragraph about feathers. What does the water roll off of?"
+        ],
+        "praise": "Oil. You found the key detail and checked it."
+      },
+      {
+        "type": "sort",
+        "say": "Which facts fit under the main topic, ducks?",
+        "bins": [{"text": "About ducks"}, {"text": "Not about ducks"}],
+        "items": [
+          {"text": "Ducklings follow their mother.", "bin": 0},
+          {"text": "A car needs gas.", "bin": 1},
+          {"text": "Some ducks tip upside down to eat.", "bin": 0},
+          {"text": "Cats nap in the sun.", "bin": 1}
+        ],
+        "hints": [
+          "Read the card. Does it tell something about ducks?",
+          "If the card is about a car or a cat, it does not fit under ducks."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the best retell of the text?",
+        "options": [
+          {"text": "Ducks swim with webbed feet, oil keeps them dry, and ducklings follow their mother."},
+          {"text": "A duck had a bath."},
+          {"text": "Ponds have water."}
+        ],
+        "answer": 0,
+        "hints": [
+          "A good retell names the main topic and several key details. Which one has more than one fact?",
+          "Which one is about ducks and has three facts from the text?"
+        ],
+        "praise": "Yes. It names the topic and the key details."
+      },
+      {
+        "type": "done",
+        "say": "You found the main topic and the key details!",
+        "offscreen": "Tell a grown-up the main topic of a book you have and one key detail from it."
+      }
+    ]
+  }
+}

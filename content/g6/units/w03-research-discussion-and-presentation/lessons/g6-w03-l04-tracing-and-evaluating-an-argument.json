@@ -1,0 +1,178 @@
+{
+  "id": "g6-w03-l04",
+  "order": 4,
+  "title": "Tracing and evaluating an argument",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.6.9.b", "SL.6.3"],
+  "objective": "Your child traces the argument in an opinion essay from its main claim to each reason and its evidence, then evaluates whether the evidence is relevant and enough, and writes a paragraph that traces and judges the argument. By ear, they lay out a speaker's argument and specific claims and tell apart the claims supported by reasons and evidence from the claims that are not.",
+  "objectiveChild": "I can trace and judge the argument in an essay in writing, and I can lay out a speaker's claims and tell which ones are supported and which are not.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The essay Middle Schoolers Need Recess Too in this lesson, copied or printed in large type",
+    "The speech Start School Later in this lesson, for you to read aloud",
+    "A cutting board or a big hardback book",
+    "About 15 building blocks, LEGO bricks or plastic cups",
+    "Highlighters in three colors",
+    "Index cards",
+    "Lined paper",
+    "A pencil",
+    "A short opinion piece or letter to the editor from a newspaper or kids' news magazine"
+  ],
+  "vocabulary": [
+    {"word": "argument", "meaning": "A claim backed up by reasons and evidence, meant to convince someone."},
+    {"word": "claim", "meaning": "A statement someone says is true and should be able to back up."},
+    {"word": "relevant", "meaning": "Actually proving the reason or claim it is under, not just on the same topic."},
+    {"word": "sufficient", "meaning": "Enough evidence to convince a careful reader who disagrees."},
+    {"word": "trace", "meaning": "To follow an argument from its main claim down to each reason and piece of evidence."},
+    {"word": "unsupported claim", "meaning": "A claim with no reasons or evidence under it."}
+  ],
+  "prerequisites": ["g6-w03-l03", "g5-w03-l04"],
+  "checks": [
+    {
+      "id": "g6-w03-l04-c1",
+      "prompt": "Say: 'Write a paragraph that traces and evaluates Jordan's argument in Middle Schoolers Need Recess Too. Name the main claim and the reasons, then judge the evidence for each: is it relevant, and is it enough?'",
+      "lookFor": "The main claim (a 15-minute daily recess for grades 6 to 8); the focus reason judged strongest because of the doctors' statement and Mr. Ito's tally (about 8 off task down to about 3), perhaps noting it was one class for two weeks; the friendship reason judged relevant but thin (one friend's story); the four square paragraph named as not relevant; 'hate school forever' named as unsupported; 'because' after each judgment.",
+      "ifNotYet": "Fill in the argument outline together first, then ask two questions under each reason: 'Does it prove this reason?' and 'Would it convince someone who disagrees?' Write one sentence per reason from the answers.",
+      "standards": ["W.6.9.b"],
+      "milestone": "Traces and evaluates the argument and claims in a nonfiction text in writing, judging relevance and sufficiency of evidence."
+    },
+    {
+      "id": "g6-w03-l04-c2",
+      "prompt": "Read Start School Later aloud once, without showing it. Your child may jot short notes. Ask: 'What is Malik's main claim? What are his specific claims? Which are supported by reasons and evidence, and which are not?'",
+      "lookFor": "The main claim (start at 8:30 instead of 7:45); the specific claims laid out; body clocks, not enough sleep and doctors agree named as supported, with their support (melatonin science, the survey of 26 of 40 and doctors' recommendations, the 2014 pediatricians' recommendation); ending bullying and 'everyone I know' named as not supported.",
+      "ifNotYet": "Read the speech again one claim at a time, pausing after each. Ask 'What did he claim? What did he give to prove it?' and write each claim and its support on a card. Then play Back It Up this week.",
+      "standards": ["SL.6.3"],
+      "milestone": "Lays out a speaker's argument and specific claims by ear, telling supported claims from unsupported ones."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-w03-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Tracing and evaluating an argument",
+        "instructions_parent": "Your child rereads Jordan's essay on the page. For items 5 to 7, read Malik's speech, Start School Later, aloud again from the lesson without showing it; your child writes every answer.",
+        "items": [
+          {"type": "passage", "numbered": true, "part": "Middle Schoolers Need Recess Too (an opinion essay by Jordan, grade 6, from the Hillcrest Middle School newspaper, written for this lesson)"},
+          {"type": "problem", "text": "Claim, reason or evidence? (a) \"Our school should add a 15-minute recess.\" (b) \"Moving around helps students focus.\" (c) \"On walk days, he counted about 3 students off task.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "In Mr. Ito's tally, how many fewer students were off task on walk days? Why might a careful reader still want more evidence?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Hana thinks the four square paragraph is Jordan's best part. Is the four square paragraph relevant to Jordan's claim? Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Babajide is helping Jordan revise. Write a piece of evidence that would make Jordan's friendship reason stronger. Where could Jordan get it?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "(By ear) What is Malik's main claim?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "(By ear) List Malik's specific claims. Next to each, write Supported or Not supported, and the support if there is any.", "answer": "none", "visual": {"kind": "table", "rows": [["Malik's claim", "Supported or not supported, and the support"], ["", ""], ["", ""], ["", ""], ["", ""], ["", ""]], "size": 14, "min_cell": 3.3}},
+          {"type": "problem", "text": "In Malik's survey, 26 of 40 students sleep less than 8 hours. How many sleep 8 hours or more? Does a survey of one grade speak for the whole school? Why or why not?", "answer": "lines", "lines": 3},
+          {"type": "write", "text": "Read a short opinion piece or letter to the editor. Make an argument outline, then write a paragraph that traces the argument and evaluates whether the evidence is relevant and enough.", "lines": 7}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Middle Schoolers Need Recess Too together, and read Start School Later aloud, before this game. Your child finds the essay's main claim, sorts claims from the essay and speech into supported and not supported, spots evidence that isn't relevant, judges the strength of a small test, picks a sentence that evaluates rather than lists, and matches one of Malik's claims to its support.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Trace the argument from claim to reasons to evidence. Then judge it: is the evidence relevant, and is there enough?",
+        "show": {"text": "Claim. Reasons. Evidence. Relevant? Enough?"}
+      },
+      {
+        "type": "choose",
+        "say": "What is Jordan's main claim?",
+        "options": [
+          {"text": "Hillcrest should add a 15-minute recess every day for sixth, seventh and eighth graders."},
+          {"text": "Jordan was the four square champion three years in a row."},
+          {"text": "Lunch at Hillcrest is too rushed and too loud."}
+        ],
+        "answer": 0,
+        "hints": [
+          "The main claim is what the whole essay is trying to convince you to do.",
+          "Two choices are details from inside the essay. What does Jordan ask the principal for?"
+        ],
+        "praise": "Yes. Every reason in the essay is there to hold up that one claim."
+      },
+      {
+        "type": "sort",
+        "say": "Sort each claim from the essay and the speech: supported, or not supported?",
+        "bins": [{"text": "Supported"}, {"text": "Not supported"}],
+        "items": [
+          {"text": "Moving around helps students focus.", "bin": 0},
+          {"text": "Without recess, students will hate school forever.", "bin": 1},
+          {"text": "Students aren't getting enough sleep.", "bin": 0},
+          {"text": "A later start would end bullying at our school.", "bin": 1},
+          {"text": "Doctors recommend middle schools start at 8:30 or later.", "bin": 0},
+          {"text": "Everyone I know thinks this is a great idea.", "bin": 1}
+        ],
+        "hints": [
+          "For each claim, ask: did the writer or speaker give a fact, a number or an expert to prove it?",
+          "Focus, sleep and the doctors' advice all had evidence. Forever, bullying and everyone I know had none."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which piece of evidence is NOT relevant to Jordan's claim?",
+        "options": [
+          {"text": "Children's doctors called recess a crucial part of a child's development."},
+          {"text": "Mr. Ito counted fewer students off task after a short walk."},
+          {"text": "Jordan was the four square champion three years in a row."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Relevant evidence actually proves that middle schoolers need recess. Which one only shows that Jordan liked it?",
+          "Being champion is true, but does it prove recess helps sixth graders focus or make friends?"
+        ],
+        "praise": "Right. It's true, but it doesn't prove the claim. True and relevant aren't the same thing."
+      },
+      {
+        "type": "choose",
+        "say": "How strong is Mr. Ito's tally as evidence?",
+        "options": [
+          {"text": "Useless, because it has numbers in it."},
+          {"text": "Relevant and helpful, but thin, because it was one class for only two weeks."},
+          {"text": "Perfect proof that recess works in every school in the world."}
+        ],
+        "answer": 1,
+        "hints": [
+          "The tally is about focus after a break, so it is relevant. But how much does one small test prove?",
+          "Numbers don't make evidence useless, and one class can't prove something about every school."
+        ],
+        "praise": "Yes. It is good evidence, and a careful reader would still want more of it."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence evaluates Jordan's argument instead of just listing it?",
+        "options": [
+          {"text": "Jordan gives three reasons and then a conclusion."},
+          {"text": "Jordan's focus reason is strongest because it has a doctors' statement and a tally, but the four square paragraph isn't relevant."},
+          {"text": "Jordan writes about recess at Hillcrest."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Evaluating means judging: strong or weak, and because.",
+          "Two choices describe the essay without judging anything. Which one says how strong the reasons are?"
+        ],
+        "praise": "Exactly. It judges the evidence and says why."
+      },
+      {
+        "type": "choose",
+        "say": "Malik surveyed 40 students in his grade. Which of his claims does that survey support?",
+        "options": [
+          {"text": "Students aren't getting enough sleep."},
+          {"text": "A later start would end bullying."},
+          {"text": "Everyone I know thinks this is a great idea."}
+        ],
+        "answer": 0,
+        "hints": [
+          "The survey asked how many hours students sleep on school nights. Which claim is about sleep?",
+          "26 of the 40 said they sleep less than 8 hours. What does that show?"
+        ],
+        "praise": "Right. 26 of 40 sleeping less than 8 hours supports that claim."
+      },
+      {
+        "type": "done",
+        "say": "You traced and judged arguments, on paper and by ear!",
+        "offscreen": "Next time you hear an ad, tell a grown-up its claim, its evidence, and whether the evidence is relevant."
+      }
+    ]
+  }
+}

@@ -1,0 +1,286 @@
+{
+  "id": "g6-l01",
+  "number": 50,
+  "title": "Grammar and punctuation",
+  "theme": "Pronoun case, intensive pronouns, pronoun shifts and vague pronouns, standard English and strategies for editing toward it, commas, parentheses and dashes around extra information, spelling with suffix rules, homophones and a dictionary, and varying sentence patterns while keeping style and tone consistent.",
+  "lessons": [
+    "g6-l01-l01",
+    "g6-l01-l02",
+    "g6-l01-l03",
+    "g6-l01-l04",
+    "g6-l01-l05",
+    "g6-l01-l06",
+    "g6-l01-l07"
+  ],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g6-l01-check-01",
+      "prompt": "Say: 'Pick the right pronoun in each sentence and prove it with the cover-up test. The coach chose Ana and (I, me) for the relay. (She, Her) and I wrote the script.'",
+      "lookFor": "me (cover Ana and: the coach chose me); She (cover and I: she wrote the script).",
+      "ifNotYet": "Revisit g6-l01-l01. Play Case court with five cards a day for about a week, saying the cover-up version of each sentence aloud, then redo this standard's items on a new day.",
+      "standards": [
+        "L.6.1.a"
+      ],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": [
+        "g6-l01-l01"
+      ]
+    },
+    {
+      "id": "g6-l01-check-02",
+      "prompt": "Say this twice and your child writes it: 'Lake Baikal which is the deepest lake in the world is in Russia.' Then ask: 'Why did you put commas there?'",
+      "lookFor": "Lake Baikal, which is the deepest lake in the world, is in Russia. There is only one Lake Baikal, so the which clause is extra information and gets a comma on each side.",
+      "ifNotYet": "Revisit g6-l01-l05. Play Sentence surgery with two sentences a day for about a week, doing the take-it-out test on each, then redo this standard's items on a new day.",
+      "standards": [
+        "L.6.2.a"
+      ],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": [
+        "g6-l01-l05"
+      ]
+    },
+    {
+      "id": "g6-l01-check-03",
+      "prompt": "Write: 'When we got to the concert, you had to show your ticket twice. The tickets were printed on thick cardboard, so it was hard to fold.' Ask your child to find and fix the pronoun shifts.",
+      "lookFor": "we had to show our tickets twice (the paragraph starts with we); they were hard to fold (tickets is plural).",
+      "ifNotYet": "Revisit g6-l01-l03. Read one short paragraph a day for about a week, circling each pronoun and checking its person and number against its antecedent, then redo this standard's items on a new day.",
+      "standards": [
+        "L.6.1.c"
+      ],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": [
+        "g6-l01-l03"
+      ]
+    },
+    {
+      "id": "g6-l01-check-04",
+      "prompt": "Write: 'The dog barked. The baby woke up. Everyone groaned.' Say: 'Revise this with at least two different sentence patterns, and tell me what each change does for the reader.'",
+      "lookFor": "A revision with two or more patterns, such as When the dog barked, the baby woke up. Everyone groaned. Your child explains a choice, such as the when clause shows cause and time, and the short last sentence stands out.",
+      "ifNotYet": "Revisit g6-l01-l07. Play Sentence remix with one choppy paragraph a day for about a week, then redo this standard's items on a new day.",
+      "standards": [
+        "L.6.3.a"
+      ],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": [
+        "g6-l01-l07"
+      ]
+    },
+    {
+      "id": "g6-l01-check-05",
+      "prompt": "Say: 'Write a sentence where an intensive pronoun puts the spotlight on someone in our family. Then prove it is intensive.'",
+      "lookFor": "A sentence such as Grandpa himself baked the bread, with the -self word matching its antecedent, and proof by the removal test: Grandpa baked the bread still works.",
+      "ifNotYet": "Revisit g6-l01-l02. Play Spotlight with four sentences a day for about a week, then redo this standard's items on a new day.",
+      "standards": [
+        "L.6.1.b"
+      ],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": [
+        "g6-l01-l02"
+      ]
+    },
+    {
+      "id": "g6-l01-check-06",
+      "prompt": "Say each word, then a sentence with it, and your child writes it: stopped, visiting, happiness, noticeable, receive, definitely.",
+      "lookFor": "stopped, visiting, happiness, noticeable, receive, definitely: 5 or 6 of 6.",
+      "ifNotYet": "Revisit g6-l01-l06. Add each missed word to the personal spelling list with a rule or memory trick and practice two a day for about a week, then redo this standard's items on a new day.",
+      "standards": [
+        "L.6.2.b"
+      ],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": [
+        "g6-l01-l06"
+      ]
+    },
+    {
+      "id": "g6-l01-check-07",
+      "prompt": "Write: 'There's three reasons we should of won the game.' Ask your child to rewrite it in standard English and name the strategy that caught each problem.",
+      "lookFor": "There are three reasons we should have won the game. Agreement (reasons is plural, so there are), found by reading aloud or finding the subject; should have, found by checking the helper verb.",
+      "ifNotYet": "Revisit g6-l01-l04. Use one editing toolkit card a day on a sentence from your child's writing for about a week, then redo this standard's items on a new day.",
+      "standards": [
+        "L.6.1.e"
+      ],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": [
+        "g6-l01-l04"
+      ]
+    },
+    {
+      "id": "g6-l01-check-08",
+      "prompt": "Write: 'Mr. Park told Ben that he had won the contest.' Ask: 'Why is this pronoun vague? Rewrite the sentence two different ways so it is clear.'",
+      "lookFor": "He could mean Mr. Park or Ben. Two clear versions, such as Mr. Park told Ben, 'You won the contest!' and Mr. Park told Ben that Ben had won the contest (or one where Mr. Park won).",
+      "ifNotYet": "Revisit g6-l01-l03. Play Who's who? with two sentences a day for about a week, then redo this standard's items on a new day.",
+      "standards": [
+        "L.6.1.d"
+      ],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": [
+        "g6-l01-l03"
+      ]
+    },
+    {
+      "id": "g6-l01-check-09",
+      "prompt": "Write: 'The Wright brothers made the first powered airplane flight in 1903 near Kitty Hawk, North Carolina. The flight lasted only twelve seconds, which is kind of a joke, but it changed travel forever.' Ask: 'This is for a history report. What breaks the tone? Fix it.'",
+      "lookFor": "which is kind of a joke is too casual for a history report. A revision such as The flight lasted only twelve seconds, yet it changed travel forever.",
+      "ifNotYet": "Revisit g6-l01-l07. Play Tone switch with one sentence a day for about a week, then redo this standard's items on a new day.",
+      "standards": [
+        "L.6.3.b"
+      ],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": [
+        "g6-l01-l07"
+      ]
+    },
+    {
+      "id": "g6-l01-check-10",
+      "prompt": "Write: 'The bakery lost it's sign, and the umbrella by the door is your's. Who's car is blocking the driveway?' Ask your child to fix the pronouns and explain each fix.",
+      "lookFor": "its sign; yours; Whose car. Possessive pronouns never take an apostrophe; it's means it is and who's means who is.",
+      "ifNotYet": "Revisit g6-l01-l01. Write one sentence a day for about a week with its or whose, and test it by reading the apostrophe form aloud as it is or who is, then redo this standard's items on a new day.",
+      "standards": [
+        "L.6.1.a"
+      ],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": [
+        "g6-l01-l01"
+      ]
+    },
+    {
+      "id": "g6-l01-check-11",
+      "prompt": "Say: 'Write this sentence twice, once with parentheses and once with dashes: My great-aunt a retired engineer built a telescope in her garage. Tell me how the two feel different.'",
+      "lookFor": "My great-aunt (a retired engineer) built a telescope in her garage. My great-aunt--a retired engineer--built a telescope in her garage (a long dash by hand). Parentheses make the detail a quiet aside; dashes make it stand out.",
+      "ifNotYet": "Revisit g6-l01-l05. Play Whisper, talk, shout with one sentence a day for about a week, then redo this standard's items on a new day.",
+      "standards": [
+        "L.6.2.a"
+      ],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": [
+        "g6-l01-l05"
+      ]
+    },
+    {
+      "id": "g6-l01-check-12",
+      "prompt": "Say aloud: 'Me and him was going to finish it, but we didn't have no time.' Ask: 'How would you say this in a school announcement? What made you change each part?'",
+      "lookFor": "He and I were going to finish it, but we didn't have any time (or we had no time). Your child explains that an announcement is formal, and names the pronoun case, the agreement and the double negative.",
+      "ifNotYet": "Revisit g6-l01-l04. Play Formal or friendly switcheroo with one piece of news a day for about a week, then redo this standard's items on a new day.",
+      "standards": [
+        "L.6.1.e"
+      ],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": [
+        "g6-l01-l04"
+      ]
+    },
+    {
+      "id": "g6-l01-check-13",
+      "prompt": "Write: 'Please send the photos to Grandma or myself.' and 'The kids made lunch theirselves.' Ask your child to fix both and explain each fix.",
+      "lookFor": "Please send the photos to Grandma or me (myself has no antecedent in the sentence). The kids made lunch themselves (theirselves is not standard).",
+      "ifNotYet": "Revisit g6-l01-l02. Write one sentence a day for about a week with a -self word and find its antecedent before deciding whether it belongs, then redo this standard's items on a new day.",
+      "standards": [
+        "L.6.1.b"
+      ],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": [
+        "g6-l01-l02"
+      ]
+    },
+    {
+      "id": "g6-l01-check-14",
+      "prompt": "Write: 'Your going to need you're coat, and than we can leave for the principle's office.' Ask your child to fix every spelling mistake a spell checker would miss.",
+      "lookFor": "You're going to need your coat, and then we can leave for the principal's office. Four fixes: You're, your, then, principal's.",
+      "ifNotYet": "Revisit g6-l01-l06. Play Homophone hunt with one sentence a day for about a week, then redo this standard's items on a new day.",
+      "standards": [
+        "L.6.2.b"
+      ],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": [
+        "g6-l01-l06"
+      ]
+    },
+    {
+      "id": "g6-l01-check-15",
+      "prompt": "Say: 'Write three sentences describing our street at night, each with a different sentence pattern, and name the pattern of each one.'",
+      "lookFor": "Three sentences on the topic with three different patterns named correctly, such as an opener (Under the streetlights, the sidewalk glows), a complex sentence (Because the wind picks up, the trees rustle) and a short punch (Then silence.).",
+      "ifNotYet": "Revisit g6-l01-l07. Use one pattern strip a day for about a week to write a sentence about something around the house, then redo this standard's items on a new day.",
+      "standards": [
+        "L.6.3.a"
+      ],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": [
+        "g6-l01-l07"
+      ]
+    },
+    {
+      "id": "g6-l01-check-16",
+      "prompt": "Write: 'If a hiker wants to camp here, you need a permit.' Ask: 'What is the shift? Fix it two different ways.'",
+      "lookFor": "The sentence starts with a hiker (third person) and switches to you (second person). Fixes such as If hikers want to camp here, they need a permit, and If you want to camp here, you need a permit.",
+      "ifNotYet": "Revisit g6-l01-l03. Rewrite one shifting sentence a day for about a week, once in third person and once in second person, then redo this standard's items on a new day.",
+      "standards": [
+        "L.6.1.c"
+      ],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": [
+        "g6-l01-l03"
+      ]
+    },
+    {
+      "id": "g6-l01-check-17",
+      "prompt": "Write: 'In the guidebook, it says the trail is closed.' and 'Put the plant on the shelf and water it.' Ask your child to fix the vague pronoun in each.",
+      "lookFor": "The guidebook says the trail is closed (it had no antecedent). Water the plant after you put it on the shelf, or Put the plant on the shelf and water the plant (it could mean the plant or the shelf).",
+      "ifNotYet": "Revisit g6-l01-l03. Play Antecedent arrows with a short paragraph a day for about a week, then redo this standard's items on a new day.",
+      "standards": [
+        "L.6.1.d"
+      ],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": [
+        "g6-l01-l03"
+      ]
+    },
+    {
+      "id": "g6-l01-check-18",
+      "prompt": "Read aloud: 'The hallway was dark, and the only sound was the ticking clock.' Say: 'Write two more sentences that continue this story in the same tone.'",
+      "lookFor": "Two sentences that keep the tense, eerie tone, such as Something brushed past my sleeve. I froze and listened. No jokes or casual asides that break the mood.",
+      "ifNotYet": "Revisit g6-l01-l07. Continue one story opening a day for about a week in its own tone, and check each sentence with the question 'How should the reader feel here?', then redo this standard's items on a new day.",
+      "standards": [
+        "L.6.3.b"
+      ],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": [
+        "g6-l01-l07"
+      ]
+    },
+    {
+      "id": "g6-l01-check-m1",
+      "prompt": "Say this twice and your child writes it, then checks every pronoun: 'Dr. Patel our neighbor gave Kai and I a ride to practice.'",
+      "lookFor": "Dr. Patel, our neighbor, gave Kai and me a ride to practice. Commas (or parentheses or dashes) around our neighbor, and me because it receives the action (cover Kai and: gave me a ride).",
+      "ifNotYet": "Revisit g6-l01-l05 and g6-l01-l01. For a few weeks, your child writes one sentence a week about a person they know, with an extra detail set off by commas and a pronoun pair, and checks both before sharing it. Then try the mixed item again on a new day.",
+      "standards": [
+        "L.6.2.a",
+        "L.6.1.a"
+      ],
+      "lessons": [
+        "g6-l01-l05",
+        "g6-l01-l01"
+      ]
+    },
+    {
+      "id": "g6-l01-check-m2",
+      "prompt": "Write: 'Their are three reasons our town should of built a new library. Its going to be awesome sauce, and students could study their after school.' Say: 'This is for a letter to the town council. Fix the spelling, the standard English and the tone.'",
+      "lookFor": "There are three reasons our town should have built (or should build) a new library. It's going to serve the whole community, and students could study there after school. Fixes: There, have, It's, there, and a formal replacement for awesome sauce.",
+      "ifNotYet": "Revisit g6-l01-l06, g6-l01-l04 and g6-l01-l07. For a few weeks, your child writes a short formal letter or email once a week and checks it three times: once for homophones, once against the watch list and once for tone. Then try the mixed item again on a new day.",
+      "standards": [
+        "L.6.2.b",
+        "L.6.1.e",
+        "L.6.3.b"
+      ],
+      "lessons": [
+        "g6-l01-l06",
+        "g6-l01-l04",
+        "g6-l01-l07"
+      ]
+    }
+  ]
+}

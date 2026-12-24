@@ -1,0 +1,149 @@
+{
+  "id": "g6-s03",
+  "number": 62,
+  "title": "Forces and motion",
+  "theme": "What does it take to change motion? Explain crashes with forces that come in pairs, test how force and mass change motion, and gather evidence for the forces that work without touching: electric, magnetic and gravity.",
+  "lessons": [
+    "g6-s03-l01",
+    "g6-s03-l02",
+    "g6-s03-l03",
+    "g6-s03-l04"
+  ],
+  "guide": [
+    {
+      "heading": "Learn it yourself first",
+      "file": "parent-guide.md",
+      "nest": true
+    },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g6-s03-check-01",
+      "prompt": "Say: 'You're sitting in a chair with wheels, and you push on a heavy desk. You roll backward. Tell me the two forces, how big they are compared with each other, and why you moved and the desk didn't.'",
+      "lookFor": "I push the desk, and the desk pushes me, equally hard the other way. I roll easily and have less mass, and friction holds the desk.",
+      "ifNotYet": "Revisit g6-s03-l01. Repeat the wall push on a towel and the two rubber bands, and say both forces aloud each time.",
+      "standards": [
+        "MS-PS2-1"
+      ],
+      "lessons": [
+        "g6-s03-l01"
+      ]
+    },
+    {
+      "id": "g6-s03-check-02",
+      "prompt": "Say: 'A cafeteria robot bumps into table legs, and the dishes fall over. Design a fix. Use both forces in the crash to explain why your fix works.'",
+      "lookFor": "A soft or springy bumper, or a slower speed. The stop takes longer, so the push on the robot and the push on the table both get smaller.",
+      "ifNotYet": "Revisit g6-s03-l01. Redo one egg landing with a stiff pad and one with a squashy pad, and compare how long each stop took on video.",
+      "standards": [
+        "MS-PS2-1"
+      ],
+      "lessons": [
+        "g6-s03-l01"
+      ]
+    },
+    {
+      "id": "g6-s03-check-03",
+      "prompt": "Show this table. Pull 2, load 5: 3.0 seconds. Pull 4, load 5: 2.1 seconds. Pull 4, load 10: 3.0 seconds. Say: 'Which two rows show what the pull does? Which two show what the load does? What do you conclude?'",
+      "lookFor": "Rows 1 and 2 for the pull: more pull, less time. Rows 2 and 3 for the load: more mass, more time. Rows 1 and 3 change both, so they can't be compared for one cause.",
+      "ifNotYet": "Revisit g6-s03-l02. Lay out your own truck data as cards, and have your child find pairs in which only one thing is different.",
+      "standards": [
+        "MS-PS2-2"
+      ],
+      "lessons": [
+        "g6-s03-l02"
+      ]
+    },
+    {
+      "id": "g6-s03-check-04",
+      "prompt": "Say: 'Does a heavier skateboard take longer to stop on carpet? Plan a test for me. I'll be your helper, and I do exactly what you tell me.'",
+      "lookFor": "Changes only the load. Keeps the same start (ramp or push), board and carpet. Measures the distance or the time, at least three tries each.",
+      "ifNotYet": "Revisit g6-s03-l02. Use the change, keep and measure cards on one small question a day.",
+      "standards": [
+        "MS-PS2-2"
+      ],
+      "lessons": [
+        "g6-s03-l02"
+      ]
+    },
+    {
+      "id": "g6-s03-check-05",
+      "prompt": "Show this table. Electromagnet with 1 battery: 5 clips. With 2 batteries: 9 clips. With 2 batteries and a plastic core in place of iron: 1 clip. Say: 'What two things matter here? Ask me one question that this table makes you want to test.'",
+      "lookFor": "The current (the batteries) and the iron core. Any question that says what to change and what to measure.",
+      "ifNotYet": "Revisit g6-s03-l03. Rebuild the electromagnet and try one new question from your child's list.",
+      "standards": [
+        "MS-PS2-3"
+      ],
+      "lessons": [
+        "g6-s03-l03"
+      ]
+    },
+    {
+      "id": "g6-s03-check-06",
+      "prompt": "Say: 'I say that a magnet only works when it touches. Tell me a test that would prove me wrong, and then tell me how I might still argue with it.'",
+      "lookFor": "A compass or a hanging clip that moves across a gap. A fair doubt, such as wind, a bumped table or a single try, and how to rule it out.",
+      "ifNotYet": "Revisit g6-s03-l03. Play The Loop of No Touching from the activities, and after each bet ask, 'What else could explain that?'",
+      "standards": [
+        "MS-PS2-5"
+      ],
+      "lessons": [
+        "g6-s03-l03"
+      ]
+    },
+    {
+      "id": "g6-s03-check-07",
+      "prompt": "Say: 'A probe is the same distance from three asteroids. A pulls it with 2 newtons, B with 10 and C with 5. Put the asteroids in order of mass. How do you know? Would any of them push the probe away?'",
+      "lookFor": "B, C, A from most to least, because at the same distance more mass gives more pull. None would push, because gravity only pulls.",
+      "ifNotYet": "Revisit g6-s03-l04. Go through the table of worlds again, two rows at a time, then stretch the rubber band with 5, 10 and 15 coins.",
+      "standards": [
+        "MS-PS2-4"
+      ],
+      "lessons": [
+        "g6-s03-l04"
+      ]
+    },
+    {
+      "id": "g6-s03-check-08",
+      "prompt": "Say: 'Only the Earth has gravity. Rocks and mountains don't. What evidence can you give me that I'm wrong?'",
+      "lookFor": "The mountain pulled the plumb line; the Moon and planets have gravity; the Moon helps cause the tides. All mass pulls, but small masses pull too weakly to notice.",
+      "ifNotYet": "Revisit g6-s03-l04. Reread The Mountain That Pulled and have your child tell the story with a string, a coin and a stack of books.",
+      "standards": [
+        "MS-PS2-4"
+      ],
+      "lessons": [
+        "g6-s03-l04"
+      ]
+    },
+    {
+      "id": "g6-s03-check-m1",
+      "prompt": "Say: 'Two toy cars have magnets on their noses that push apart. One car is loaded with rocks. You hold them close and let go. Tell me the forces on each car, which one moves faster and why, and how they pushed without touching.'",
+      "lookFor": "The forces are equal and opposite. The light car moves faster because it has less mass. The magnets' fields reach across the gap.",
+      "ifNotYet": "Revisit g6-s03-l01 to g6-s03-l03. Build it with two toy cars and two magnets, load one, and ask the three questions one at a time.",
+      "standards": [
+        "MS-PS2-1",
+        "MS-PS2-2",
+        "MS-PS2-5"
+      ],
+      "lessons": [
+        "g6-s03-l01",
+        "g6-s03-l02",
+        "g6-s03-l03"
+      ]
+    },
+    {
+      "id": "g6-s03-check-m2",
+      "prompt": "Say: 'A magnet holds a steel key up against the bottom of a shelf. What two forces without touching are pulling on the key, and which way? What is a question you could test about how many keys it can hold? Why does each extra key make it harder?'",
+      "lookFor": "The magnet pulls up, and the Earth's gravity pulls down. A question that can be tested, such as what happens with a thicker shelf. Each key adds mass, so gravity pulls harder.",
+      "ifNotYet": "Revisit g6-s03-l03 and g6-s03-l04. Hang clips from a magnet one by one until they fall, and tell the story of the two forces as you go.",
+      "standards": [
+        "MS-PS2-3",
+        "MS-PS2-4"
+      ],
+      "lessons": [
+        "g6-s03-l03",
+        "g6-s03-l04"
+      ]
+    }
+  ]
+}

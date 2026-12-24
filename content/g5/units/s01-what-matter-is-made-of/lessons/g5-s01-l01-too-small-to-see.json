@@ -1,0 +1,200 @@
+{
+  "id": "g5-s01-l01",
+  "order": 1,
+  "title": "Too small to see",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["5-PS1-1"],
+  "objective": "Your child waters down food coloring until nobody can see it, argues that it is still there, and draws a model that shows matter as particles too small to see. They use the model to explain air, dissolving and smells.",
+  "objectiveChild": "I can use a model of tiny particles to explain how something can be there when nobody can see it.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "5 clear or white cups",
+    "A teaspoon and water",
+    "Food coloring, blue or red",
+    "A short clear glass and a tissue",
+    "A bowl of water deep enough to cover the glass",
+    "A light ball or a crumpled paper bag, and marbles or foil balls",
+    "A large zip bag, a straw, tape and a heavy book",
+    "10 coins",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "matter", "meaning": "Anything that has weight and takes up space, including air." },
+    { "word": "particle", "meaning": "A bit of matter far too small to see, even with a school microscope." },
+    {
+      "word": "model",
+      "meaning": "A picture, object or idea that helps us think about something we can't see or hold."
+    },
+    { "word": "evidence", "meaning": "Something you saw or measured that helps show whether an idea is true." }
+  ],
+  "prerequisites": ["g2-s01-l03"],
+  "checks": [
+    {
+      "id": "g5-s01-l01-c1",
+      "prompt": "Stir a pinch of salt into a glass of water until it can't be seen. Say: 'Draw what you'd see if you could zoom in far enough. Then tell me what your picture shows.'",
+      "lookFor": "Water shown as particles, with a few salt particles spread out among them, and an explanation that the salt is still there but too small and spread out to see.",
+      "ifNotYet": "Build it on a plate with dried beans for water and a few lentils for salt. Stir them, ask 'Did any lentils leave?', and then have your child draw it.",
+      "standards": ["5-PS1-1"],
+      "milestone": "Draws and explains a particle model of matter."
+    },
+    {
+      "id": "g5-s01-l01-c2",
+      "prompt": "Say: 'Blow up this bag. It looks empty. What is pushing on the sides? How could you prove it to somebody?'",
+      "lookFor": "Air, which is made of particles that take up space and bump against the bag, plus a test such as lifting a book or keeping a tissue dry under water.",
+      "ifNotYet": "Do the dry tissue test again, and let your child tip the glass and watch the air come out as bubbles. Ask again the next day.",
+      "standards": ["5-PS1-1"],
+      "milestone": "Draws and explains a particle model of matter."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-s01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Too small to see",
+        "instructions_parent": "Put the passage and Day 1 drawings away. Your child writes from memory. In question 4, look for labels and a clear difference between the two circles.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "What is everything made of, and why can't we see it?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "An \"empty\" glass is pushed upside down into water, and a tissue inside stays dry. What kept the water out?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Cup A has a little color in it. You put one spoonful of cup A into a cup of clean water, and the new cup looks perfectly clear. Is there any color in it? How do you know?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Draw two circles that zoom in on salt water: one very salty, one only a little salty. Label the particles.",
+            "answer": "space",
+            "space": 2.2
+          },
+          {
+            "type": "problem",
+            "text": "Robert Brown saw specks jiggling in still water. What was moving them?",
+            "answer": "lines",
+            "lines": 1
+          },
+          {
+            "type": "problem",
+            "text": "Why did Brown try dust that had never been alive?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Lena's drawing of water shows blue dots with the space between them colored blue and labeled \"water\". What is wrong with her model?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Someone peels an orange across the room, and a minute later you smell it. Use particles to explain how the smell reached you.",
+            "answer": "lines",
+            "lines": 3
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Everything is made of particles too small to see. Let's find out what you can explain with that idea.",
+        "show": [{"text": "water"}, {"text": "air"}, {"text": "salt"}]
+      },
+      {
+        "type": "choose",
+        "say": "A spoonful of pale blue water goes into a big cup of clean water. Now the cup looks clear. Where is the blue?",
+        "options": [
+          { "text": "It was destroyed" },
+          { "text": "It is there, spread out too thin to see" },
+          { "text": "It turned into water" }
+        ],
+        "answer": 1,
+        "hints": [
+          "Did anybody take the blue out?",
+          "The spoon carried blue particles in. What happened to them when you stirred?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is made of particles?",
+        "options": [
+          { "text": "only the salt" },
+          { "text": "only the salt and the water" },
+          { "text": "the salt, the water and the air" }
+        ],
+        "answer": 2,
+        "hints": [
+          "Can something you can't see be made of something?",
+          "Air can lift a book when it's in a bag. What must it be made of?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is in the space between the particles of water?",
+        "options": [{"text": "nothing"}, {"text": "more water"}, {"text": "air"}],
+        "answer": 0,
+        "hints": [
+          "If the dots are the water, can there be water between the dots?",
+          "The particles are all the water there is. The gaps are empty."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which can you see with your eyes alone, and which can you only find by a test?",
+        "bins": [{"text": "See it"}, {"text": "Test for it"}],
+        "items": [
+          { "text": "a grain of sand", "bin": 0 },
+          { "text": "air in a bottle", "bin": 1 },
+          { "text": "one drop of juice", "bin": 0 },
+          { "text": "one water particle", "bin": 1 }
+        ],
+        "hints": ["Could you point to it on a table?", "A grain and a drop are huge crowds of particles."]
+      },
+      {
+        "type": "choose",
+        "say": "Robert Brown saw specks in still water jiggle. What was moving them?",
+        "options": [
+          { "text": "They were alive" },
+          { "text": "The table was shaking" },
+          { "text": "Water particles were bumping them" }
+        ],
+        "answer": 2,
+        "hints": [
+          "Dust that was never alive jiggled too. What does that rule out?",
+          "What was all around the specks, always moving, too small for him to see?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You smell popcorn from another room. What happened?",
+        "options": [
+          { "text": "Popcorn particles spread through the air to your nose" },
+          { "text": "The smell is only in your mind" },
+          { "text": "Your nose reached out for the smell" }
+        ],
+        "answer": 0,
+        "hints": ["What has to touch the inside of your nose?", "Tiny bits leave the popcorn and mix with the air."]
+      },
+      {
+        "type": "done",
+        "say": "You can explain things nobody can see!",
+        "offscreen": "Find something at home that has spread out so far that you can't see it, such as sugar in tea. Draw it zoomed in."
+      }
+    ]
+  }
+}

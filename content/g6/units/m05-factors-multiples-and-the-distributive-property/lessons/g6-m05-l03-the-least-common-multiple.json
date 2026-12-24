@@ -1,0 +1,160 @@
+{
+  "id": "g6-m05-l03",
+  "order": 3,
+  "title": "The least common multiple",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.NS.B.4", "MP4"],
+  "objective": "Your child finds the least common multiple of two whole numbers up to 12, by listing multiples and by building it from prime factors (the LCM of 10 and 12 is 2 × 2 × 3 × 5 = 60). They use it to solve problems about things that come in different pack sizes or repeat on different schedules, and they decide whether a story asks for the greatest common factor or the least common multiple.",
+  "objectiveChild": "I can find the least common multiple of two numbers and tell when a problem needs it.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A wall calendar or a printed month page",
+    "7 pennies",
+    "5 dimes",
+    "A long strip of paper for a 0 to 54 number line",
+    "Tape",
+    "Colored pencils in two colors",
+    "A ruler",
+    "Index cards and a marker",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "multiple", "meaning": "The product of a number and a whole number. The multiples of 6 are 6, 12, 18, 24 and so on."},
+    {"word": "common multiple", "meaning": "A number that is a multiple of two or more numbers. 24 and 48 are common multiples of 6 and 8."},
+    {"word": "least common multiple (LCM)", "meaning": "The smallest number, other than 0, that is a multiple of both numbers. The LCM of 6 and 8 is 24."}
+  ],
+  "prerequisites": ["g6-m05-l02", "g6-m05-l01"],
+  "checks": [
+    {
+      "id": "g6-m05-l03-c1",
+      "prompt": "Say: 'Find the least common multiple of 6 and 8. Show me how you know nothing smaller works.'",
+      "lookFor": "24. Multiples of 6: 6, 12, 18, 24. Multiples of 8: 8, 16, 24. 24 is the first number in both lists, so nothing smaller is in both.",
+      "ifNotYet": "Mark the multiples of each number on the paper number line in two colors and look for the first number with both colors. Do one pair a day for a week, then ask again.",
+      "standards": ["6.NS.B.4"],
+      "milestone": "All checks right on one day, with a list, a number line or primes for each."
+    },
+    {
+      "id": "g6-m05-l03-c2",
+      "prompt": "Say: 'Hot dogs come 10 to a pack and buns come 8 to a pack. What is the smallest number of hot dogs and buns you can buy so you have exactly the same number of each? How many packs of each is that?'",
+      "lookFor": "40 of each: 4 packs of hot dogs and 5 packs of buns. Your child explains that the number has to be a multiple of 10 and of 8, and the least one is 40.",
+      "ifNotYet": "Count up by 10s and by 8s in two columns until a number shows up in both. Ask 'Could you buy 20 hot dogs? How many buns is that, and can you buy exactly that many?' Do one story a day for a week, then ask again.",
+      "standards": ["6.NS.B.4", "MP4"],
+      "milestone": "All checks right on one day, with a list, a number line or primes for each."
+    },
+    {
+      "id": "g6-m05-l03-c3",
+      "prompt": "Read both stories. Say: 'Does each one need the GCF or the LCM? Then solve it.' Story A: 'Two lights blink together. One blinks every 4 seconds and one every 6 seconds. When do they next blink together?' Story B: '20 red beads and 30 blue beads go into identical bracelets with none left over. What is the most bracelets?'",
+      "lookFor": "Story A needs the LCM: 12 seconds. Story B needs the GCF: 10 bracelets, each with 2 red and 3 blue beads. Your child says the LCM finds when things line up again or the smallest amount that works for both; the GCF splits things into the most equal groups.",
+      "ifNotYet": "Ask 'Is the answer going to be bigger than the numbers in the story, or smaller?' Bigger means a multiple, smaller means a factor. Sort two stories a day for a week, then ask again.",
+      "standards": ["6.NS.B.4", "MP4"],
+      "milestone": "All checks right on one day, with a list, a number line or primes for each."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m05-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The least common multiple",
+        "instructions_parent": "Your child lists multiples, uses the number line or uses primes in the work space, then writes the LCM. In problem 9 they can circle the bus times for each bus on the number line, in two colors.",
+        "items": [
+          {"type": "problem", "text": "List the first 6 multiples of 4 and of 6. What is their LCM?", "answer": "box", "visual": {"kind": "table", "header": false, "min_cell": 0.55, "rows": [["Multiples of 4", "", "", "", "", "", ""], ["Multiples of 6", "", "", "", "", "", ""]]}},
+          {"type": "problem", "text": "Find the LCM of 3 and 5.", "answer": "box", "work": 0.45},
+          {"type": "problem", "text": "Yogurt comes 4 to a pack and granola bars come 10 to a box. What is the fewest of each you can buy to have the same number?", "answer": "box", "work": 0.45},
+          {"type": "problem", "text": "Find the LCM of 10 and 15.", "answer": "box", "work": 0.45},
+          {"type": "problem", "text": "Find the LCM of 8 and 10.", "answer": "box", "work": 0.45},
+          {"type": "problem", "text": "Amara waters the fern every 7 days and the cactus every 4 days. Both got watered today. In how many days will both get watered on the same day again?", "answer": "box", "work": 0.45},
+          {"type": "problem", "text": "Find the LCM of 5 and 20.", "answer": "box", "work": 0.45},
+          {"type": "problem", "text": "Use primes to find the LCM of 12 and 18.", "answer": "box", "work": 0.8},
+          {"type": "problem", "text": "The 14 bus leaves the stop every 6 minutes and the 22 bus every 8 minutes. Both just left together. In how many minutes will they leave together again?", "answer": "box", "visual": {"kind": "number-line", "from": 0, "to": 48, "step": 2, "label_every": 2}},
+          {"type": "problem", "text": "Diego is buying paper plates, which come 12 to a pack, and cups, which come 9 to a pack. What is the smallest number of each Diego can buy to have the same number? How many packs of each?", "answer": "lines", "lines": 1, "work": 0.6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Multiples of 4: 4, 8, 12, 16. Multiples of 6: 6, 12, 18. The first number in both lists is 12, so the least common multiple of 4 and 6 is 12.", "show": [{"text": "4: 4, 8, 12, 16"}, {"text": "6: 6, 12, 18"}, {"text": "LCM = 12"}]},
+      {
+        "type": "number-line",
+        "say": "Count by 8s from 0 to 48. Which multiples of 8 are missing?",
+        "from": 0,
+        "to": 48,
+        "step": 8,
+        "missing": [24, 40],
+        "options": [24, 36, 40],
+        "hints": [
+          "Start at 16 and count on by 8. What comes next?",
+          "What is 8 × 3? What is 8 × 5?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is the least common multiple of 6 and 8?",
+        "options": [{"text": "48"}, {"text": "24"}, {"text": "2"}, {"text": "14"}],
+        "answer": 1,
+        "hints": [
+          "List the multiples of 8: 8, 16 and so on. Which is the first one that 6 also divides?",
+          "Does 6 divide 8? Does 6 divide 16? Keep going down the list of multiples of 8."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Hot dogs come 10 to a pack and buns come 8 to a pack. What is the smallest number of each you can buy to have exactly the same number of hot dogs and buns?",
+        "options": [{"text": "80"}, {"text": "18"}, {"text": "40"}, {"text": "2"}],
+        "answer": 2,
+        "hints": [
+          "The number of hot dogs is always a multiple of 10. The number of buns is always a multiple of 8. What kind of number is both?",
+          "Count by 10s: 10, 20, 30 and on. Which is the first one that 8 divides evenly?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "You need 40 hot dogs, and they come 10 to a pack. How many packs of hot dogs do you buy?",
+        "a": 40,
+        "b": 10,
+        "op": "÷",
+        "options": [4, 5, 8],
+        "answer": 4,
+        "hints": [
+          "How many groups of 10 are in 40?",
+          "Count by 10s to 40 on your fingers. How many fingers?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Does each question need the greatest common factor or the least common multiple?",
+        "bins": [{"text": "GCF"}, {"text": "LCM"}],
+        "items": [
+          {"text": "The largest square tiles that cover a floor", "bin": 0},
+          {"text": "When two lights next blink at the same time", "bin": 1},
+          {"text": "The most identical gift bags with nothing left", "bin": 0},
+          {"text": "The fewest plates and cups so the counts match", "bin": 1},
+          {"text": "The longest equal pieces cut from two ribbons", "bin": 0},
+          {"text": "The next day two clubs meet on the same day", "bin": 1}
+        ],
+        "hints": [
+          "Will the answer be smaller than the numbers in the story, or bigger?",
+          "Splitting into equal groups or pieces gives a smaller answer: a factor. Lining up again or matching packs gives a bigger answer: a multiple."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is the least common multiple of 9 and 12?",
+        "options": [{"text": "108"}, {"text": "3"}, {"text": "72"}, {"text": "36"}],
+        "answer": 3,
+        "hints": [
+          "List the multiples of 12. Which is the first one that 9 divides evenly?",
+          "9 = 3 × 3 and 12 = 2 × 2 × 3. The LCM needs two 2s and two 3s. Multiply them."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found least common multiples by listing and with primes, and you can tell when a story needs the LCM.",
+        "offscreen": "Look at two things that come in different pack sizes at home, like 6 yogurts and 4 juice boxes, and work out the fewest packs to have the same number of each."
+      }
+    ]
+  }
+}

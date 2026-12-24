@@ -1,0 +1,143 @@
+{
+  "id": "g5-m09-l01",
+  "order": 1,
+  "title": "Unit cubes and cubic units",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.MD.C.3.a", "MP6"],
+  "objective": "Your child learns that volume is the amount of space a solid takes up, and that it is measured with cubes, the way area is measured with squares. A unit cube is a cube whose edges are all 1 unit long; its volume is 1 cubic unit, and it can be used to measure the volume of other solids. Your child folds a unit cube from paper, tells a unit cube from a block that is not a cube, and says which measurements are lengths, areas and volumes.",
+  "objectiveChild": "I can explain what a unit cube is and why its volume is 1 cubic unit.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Grid paper with 1-inch squares, or plain paper",
+    "Scissors",
+    "Tape",
+    "A ruler",
+    "A die",
+    "A sticky note",
+    "A domino or a rectangular eraser",
+    "A cube-shaped tissue box or another box close to a cube",
+    "A pinch of uncooked rice",
+    "Index cards",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "volume", "meaning": "How much space a solid takes up, or how much space is inside a container."},
+    {"word": "solid", "meaning": "A shape that has length, width and height, so you can hold it or fill it, like a box or a ball."},
+    {"word": "unit cube", "meaning": "A cube whose edges are all 1 unit long. It is the tool we use to measure volume."},
+    {"word": "cubic unit", "meaning": "The volume of one unit cube. Volume is counted in cubic units."},
+    {"word": "edge", "meaning": "A line where two faces of a solid meet. A cube has 12 edges, all the same length."}
+  ],
+  "prerequisites": ["g4-m11-l05", "g5-m03-l01"],
+  "checks": [
+    {
+      "id": "g5-m09-l01-c1",
+      "prompt": "Put a paper unit cube and a rectangular block that is not a cube side by side. Say: 'Which one could we use as a unit cube to measure volume? How do you know?'",
+      "lookFor": "Your child picks the cube and explains that every edge of a unit cube is 1 unit long, so all its faces are equal squares. The rectangular block has edges of different lengths, so it is not a unit cube.",
+      "ifNotYet": "Measure every edge of both solids with a ruler together and write the lengths. Ask 'Are they all the same?' Fold a second unit cube on a new day and ask again.",
+      "standards": ["5.MD.C.3.a"],
+      "milestone": "All three checks right on one day, each with a reason."
+    },
+    {
+      "id": "g5-m09-l01-c2",
+      "prompt": "Say: 'What does it mean when a block has a volume of 1 cubic unit? Show me with something on the table.'",
+      "lookFor": "Your child holds up a unit cube and says it is a cube with edges 1 unit long, and the space it takes up is 1 cubic unit.",
+      "ifNotYet": "Lay a 1-inch paper square beside the paper cube. Ask 'Which one covers a flat space? Which one fills space?' Name the square unit and the cubic unit together. Ask again in two days.",
+      "standards": ["5.MD.C.3.a"],
+      "milestone": "All three checks right on one day, each with a reason."
+    },
+    {
+      "id": "g5-m09-l01-c3",
+      "prompt": "Say: 'I measured three things: a pencil is 7 inches, a card is 15 square inches, and a box is 20 cubic inches. Which one is a volume? Which one is an area? Which one is a length?'",
+      "lookFor": "The box (20 cubic inches) is a volume, the card (15 square inches) is an area and the pencil (7 inches) is a length. Your child links cubic to cubes, square to squares and plain inches to a line.",
+      "ifNotYet": "Lay out a ruler, a paper square and a paper cube. Sort the three measurements onto them together. Ask again on a new day with centimeters.",
+      "standards": ["5.MD.C.3.a"],
+      "milestone": "All three checks right on one day, each with a reason."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m09-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Unit cubes and cubic units",
+        "instructions_parent": "Read the questions aloud if that helps. Your child answers on the lines in words, and may add a quick drawing. Have a few small cubes or dice on hand to hold up.",
+        "items": [
+          {"type": "problem", "text": "What is a unit cube?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What is the volume of one unit cube?", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "Hana finds a bead shaped like a cube with edges of 1 centimeter. Is it a unit cube for centimeters? What is its volume?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A wooden building block has edges of 1 inch, 1 inch and 3 inches. Is it a unit cube? Why or why not?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write \"length\", \"area\" or \"volume\" for each: a ribbon is 30 centimeters; a rug is 40 square feet; a fish tank is 600 cubic inches.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Kwame cuts a flat square with 1-inch sides out of paper. Is its volume 1 cubic inch? Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Elif glues 9 sugar cubes into a little wall. Each sugar cube is a unit cube. What is the volume of the wall?", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "Dev says the volume of a jewelry box is 24 square centimeters. What should Dev write instead, and why?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A unit cube is a cube with every edge 1 unit long. It fills 1 cubic unit of space, and we can use it to measure volume.", "show": [{"picture": "cube"}, {"text": "1 cubic unit"}]},
+      {
+        "type": "choose",
+        "say": "Which of these is a unit cube?",
+        "options": [{"text": "a cube with every edge 1 cm long"}, {"text": "a block with edges 1 cm, 1 cm and 2 cm"}, {"text": "a flat square with 1 cm sides"}],
+        "answer": 0,
+        "hints": [
+          "Does a cube have edges of different lengths?",
+          "A unit cube is solid, not flat, and every edge is 1 unit long."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which kind of unit measures volume?",
+        "options": [{"text": "square units"}, {"text": "cubic units"}, {"text": "plain units of length"}],
+        "answer": 1,
+        "hints": [
+          "Volume fills space. Does a square fill space, or does a cube?",
+          "Square units cover a flat surface. Which unit is a cube?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Each block is a unit cube. How many cubic units are shown?",
+        "picture": "cube",
+        "count": 8,
+        "arrangement": "array",
+        "columns": 4,
+        "options": [4, 8, 12],
+        "answer": 8,
+        "hints": [
+          "How many cubes are in one row?",
+          "Count the rows too. Each cube is one cubic unit."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A solid is made of 7 unit cubes. What is its volume?",
+        "options": [{"text": "7 square units"}, {"text": "7 cubic units"}, {"text": "7 units"}],
+        "answer": 1,
+        "hints": [
+          "Is volume counted with squares or with cubes?",
+          "Each unit cube is 1 cubic unit. Which answer names cubes?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy says a cube with 2 cm edges is a unit cube when we measure in centimeters. Is Teddy right?",
+        "options": [{"text": "No, its edges must be 1 cm"}, {"text": "Yes, any cube is a unit cube"}],
+        "answer": 0,
+        "hints": [
+          "How long is each edge of a centimeter unit cube?",
+          "Teddy's cube has 2 cm edges. Is that 1 cm?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You know what a unit cube is and why it measures 1 cubic unit.",
+        "offscreen": "Find a small box at home. Tell a grown-up whether you would measure its volume with square units or cubic units, and why."
+      }
+    ]
+  }
+}

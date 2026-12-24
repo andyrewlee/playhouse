@@ -1,0 +1,163 @@
+{
+  "id": "g7-m09-l03",
+  "order": 3,
+  "title": "Estimating from a sample",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.SP.A.2", "MP4"],
+  "objective": "Your child uses data from a random sample to estimate something about the whole population: a percent and a count (14 of 40 sampled students walk, so about 35% of 520, or 182 students, walk), and a mean and a total (5 sampled bags of apples average 3 pounds, so 200 bags hold about 600 pounds). They say their estimates with \"about\" and explain that an estimate is only as trustworthy as the sample behind it.",
+  "objectiveChild": "I can use a random sample to estimate a percent, a count, a mean or a total for a whole population.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A bag of 8 to 12 potatoes or apples",
+    "A kitchen scale",
+    "Sticky notes",
+    "Small slips of paper and a cup",
+    "Index cards and a marker",
+    "A long book or novel",
+    "A calculator",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "estimate", "meaning": "A careful guess based on evidence, such as data from a sample. It is close to the true value, not exact."},
+    {"word": "sample proportion", "meaning": "The fraction or percent of the sample that has some feature, such as 14 out of 40, or 35%."},
+    {"word": "sample mean", "meaning": "The mean of the values in the sample. It is used to estimate the mean of the whole population."},
+    {"word": "inference", "meaning": "A conclusion about a whole population drawn from data about a sample."}
+  ],
+  "prerequisites": ["g7-m09-l02", "g7-m02-l01"],
+  "checks": [
+    {
+      "id": "g7-m09-l03-c1",
+      "prompt": "Say: 'A random sample of 30 of the 450 seventh graders in a district found that 12 ride a bike to school. Estimate how many of the 450 ride a bike. Show two ways.'",
+      "lookFor": "About 180. Way 1: 12 ÷ 30 = 0.4, or 40%, and 40% of 450 is 180. Way 2: 450 ÷ 30 = 15, so each sampled student stands for 15 students, and 12 × 15 = 180. Says \"about 180\", not \"exactly\".",
+      "ifNotYet": "Draw 30 small squares and shade 12. Ask 'What fraction is shaded? If the whole district looks like this, what is that fraction of 450?' Do one percent-to-count estimate a day for a week.",
+      "standards": ["7.SP.A.2", "MP4"],
+      "milestone": "Gets about 180 both ways and calls it an estimate."
+    },
+    {
+      "id": "g7-m09-l03-c2",
+      "prompt": "Say: 'A farm collected 300 eggs today. A random sample of 5 eggs weighed 55, 58, 60, 62 and 65 grams. Estimate the mean weight of all 300 eggs and their total weight.'",
+      "lookFor": "Sample mean 300 ÷ 5 = 60 grams, so the mean of all 300 eggs is about 60 grams, and their total weight is about 60 × 300 = 18,000 grams (18 kilograms).",
+      "ifNotYet": "Ask 'If every egg weighed about the same as a typical sampled egg, what would 300 of them weigh?' Find one sample mean and one total from it a day for a week.",
+      "standards": ["7.SP.A.2"],
+      "milestone": "Uses the sample mean as the estimate and scales it to a total."
+    },
+    {
+      "id": "g7-m09-l03-c3",
+      "prompt": "Say: 'Thirty people at a gym were asked how often they exercise, and 24 said four or more days a week. A town of 10,000 adults uses this to say that about 8,000 of its adults exercise that often. Is that a good estimate? Convince me.'",
+      "lookFor": "No. The math is right (24 ÷ 30 = 80%, and 80% of 10,000 is 8,000), but the sample isn't random: people at a gym exercise more than most adults, so the estimate is almost surely too high.",
+      "ifNotYet": "Ask 'Who was in the sample? Who in the town is missing from it?' before any math. Check how the sample was chosen first, for one estimate a day for a week.",
+      "standards": ["7.SP.A.2", "MP4"],
+      "milestone": "Rejects the estimate because of the sample, not the arithmetic."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m09-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Estimating from a sample",
+        "instructions_parent": "Assume each sample is random unless the problem says otherwise. Your child does the math in the work space and writes every estimate as a full sentence with the word \"about\".",
+        "items": [
+          {"type": "problem", "text": "In a random sample of 50 of a school's 900 students, 12 play a musical instrument. Estimate the percent and the number of students in the school who play one.", "answer": "lines", "lines": 1, "work": 0.3},
+          {"type": "problem", "text": "In a random sample of 60 of a town's 1,200 voters, 33 support building a new library. Estimate how many of the town's voters support it.", "answer": "lines", "lines": 1, "work": 0.3},
+          {"type": "problem", "text": "A random sample of 8 words from a novel has lengths 3, 5, 2, 7, 4, 4, 6 and 9 letters. Estimate the mean word length of the whole novel.", "answer": "lines", "lines": 1, "work": 0.3},
+          {"type": "problem", "text": "A population has 750 members and a random sample has 25. How many members does each sampled member stand for?", "answer": "box"},
+          {"type": "problem", "text": "A random sample of 40 of the 600 phones a factory made today found 2 that don't work. Estimate how many of the 600 phones don't work.", "answer": "lines", "lines": 1, "work": 0.3},
+          {"type": "problem", "text": "A random sample of 6 trees in an orchard of 300 trees had 210, 190, 205, 195, 220 and 180 apples. Estimate the mean number of apples per tree and the total number of apples in the orchard.", "answer": "lines", "lines": 1, "work": 0.4},
+          {"type": "problem", "text": "Rosa wrote \"Exactly 182 Ridge students walk to school.\" Rewrite her sentence so that it is honest about where the number came from.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Thirty people at a gym were asked how often they exercise, and 24 said four or more days a week. A newspaper says that about 8,000 of the town's 10,000 adults exercise that often. What is wrong?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A random sample of 5 bags of chips from a carton of 48 bags weighs 28, 29, 30, 31 and 32 grams. Estimate the total weight of the chips in all 48 bags.", "answer": "lines", "lines": 1, "work": 0.3},
+          {"type": "problem", "text": "Two random samples of 40 Ridge students were taken on different days. In the first, 14 walk; in the second, 11 walk. Find the estimate of Ridge's 520 students from each sample. Why are they different? What estimate would you give using both samples together?", "answer": "lines", "lines": 2, "work": 0.5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A random sample can estimate the whole population. In a random sample of 50 of a school's 1,000 students, 20 play an instrument. That is 40%, and 40% of 1,000 is 400, so about 400 students play an instrument.", "show": [{"text": "Sample: 20 of 50 play"}, {"text": "20 ÷ 50 = 40%"}, {"text": "40% of 1,000 = 400"}, {"text": "About 400 students play"}]},
+      {
+        "type": "equation",
+        "say": "Ridge Middle School has 520 students, and a random sample has 40 of them. How many students does each sampled student stand for?",
+        "a": 520,
+        "b": 40,
+        "op": "÷",
+        "options": [12, 13, 14],
+        "answer": 13,
+        "hints": [
+          "If the 520 students were split into 40 equal groups, one per sampled student, how big would each group be?",
+          "Divide the population size by the sample size."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Each of the 14 walkers in the sample stands for 13 students. About how many Ridge students walk?",
+        "a": 14,
+        "b": 13,
+        "op": "×",
+        "options": [168, 182, 196],
+        "answer": 182,
+        "hints": [
+          "14 sampled walkers, and each one stands for 13 students. Is that 14 groups of 13?",
+          "Multiply 14 by 13. You can do 10 × 13 and 4 × 13 and add."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In a random sample of 25 of a town's 400 households, 9 have a dog. What percent of the sample has a dog?",
+        "options": [{"text": "9%"}, {"text": "25%"}, {"text": "36%"}],
+        "answer": 2,
+        "hints": [
+          "The fraction with a dog is 9 out of 25. How do you turn a fraction into a percent?",
+          "25 × 4 = 100, so 9/25 = ?/100."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "So 36% of the sample has a dog. About how many of the town's 400 households have a dog?",
+        "options": [{"text": "About 36"}, {"text": "About 144"}, {"text": "About 9"}],
+        "answer": 1,
+        "hints": [
+          "The estimate is 36% of the whole town, not of the sample. What is the whole?",
+          "Find 36% of 400: 0.36 × 400, or 36 × 4."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence best reports the estimate about Ridge's walkers?",
+        "options": [{"text": "Based on a random sample of 40 students, about 182 of the 520 students walk"}, {"text": "Exactly 182 Ridge students walk to school"}, {"text": "14 Ridge students walk to school"}],
+        "answer": 0,
+        "hints": [
+          "Did anyone count every walker at Ridge? So can the number be exact?",
+          "14 is how many walked in the sample, not in the whole school. Which sentence gives the estimate for the school and says where it came from?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A farm stand has 200 bags of apples. A random sample of 5 bags weighs 3.1, 2.9, 3.0, 3.2 and 2.8 pounds, a mean of 3 pounds. About how much do all 200 bags weigh?",
+        "options": [{"text": "About 600 pounds"}, {"text": "About 15 pounds"}, {"text": "About 200 pounds"}],
+        "answer": 0,
+        "hints": [
+          "If a typical bag weighs about 3 pounds, what do 200 typical bags weigh?",
+          "15 pounds is just the 5 sampled bags. Multiply the mean by the number of bags."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "To estimate how Ridge's 520 students get to school, Ana asks the 40 members of the bike club. 30 say they bike, so she says about 390 students bike. Is that a good estimate?",
+        "options": [{"text": "Yes, because 30 out of 40 is 75% and 75% of 520 is 390"}, {"text": "No, bike club members are more likely to bike, so the estimate is too high"}, {"text": "Yes, because 40 students is a big enough sample"}],
+        "answer": 1,
+        "hints": [
+          "The arithmetic is right. What about who was asked? Was the sample random?",
+          "Would the whole school bike as much as the bike club does?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You used random samples to estimate percents, counts, means and totals, and checked whether the sample deserved trust.",
+        "offscreen": "Use random digits to pick a page of a long book, then a line, then a word. Do it 10 times and estimate the mean word length of the whole book."
+      }
+    ]
+  }
+}

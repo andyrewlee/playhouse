@@ -1,0 +1,105 @@
+{
+  "id": "k3-h02-l04",
+  "order": 4,
+  "title": "Land, water and the globe",
+  "strand": "history",
+  "domain": "Geography",
+  "standards": ["D2.Geo.3.K-2"],
+  "objective": "Your child tests whether the Earth has more land or more water by tossing a globe. They read its colors and shapes to say what places are like, find an island, and point to about where you live.",
+  "objectiveChild": "I can use a globe to find land and water and tell about a place.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": ["A globe, or a world map", "Two dozen beans or coins, with some to spare", "A small sticky note", "A bowl to trace around", "Paper, and blue, green and brown crayons"],
+  "vocabulary": [
+    { "word": "globe", "meaning": "A small, round model of the Earth." },
+    { "word": "ocean", "meaning": "The great body of salt water that covers most of the Earth." },
+    { "word": "island", "meaning": "Land with water all around it." },
+    { "word": "land", "meaning": "The part of the Earth that isn't under water." }
+  ],
+  "prerequisites": ["k3-h02-l03"],
+  "checks": [
+    {
+      "id": "k3-h02-l04-c1",
+      "prompt": "Hand your child the globe. Say: 'Show me some water, some land and an island. How do you know which is which?'",
+      "lookFor": "Points to blue for water and another color for land, and finds land with water all around it.",
+      "ifNotYet": "Trace around land with a finger that walks, and cross the blue with a finger that swims. Find one new island a day.",
+      "standards": ["D2.Geo.3.K-2"],
+      "milestone": "Reads land, water and other clues on a globe or map."
+    },
+    {
+      "id": "k3-h02-l04-c2",
+      "prompt": "Point to a place on the globe your child hasn't talked about. Say: 'What can the globe tell us about this place?'",
+      "lookFor": "Tells something the globe really shows, such as that it's near the ocean, it's an island, it has ice, or it's far from home.",
+      "ifNotYet": "Ask one small question at a time: 'Is it near water? Is it near us? What color is it, and what does that color mean?'",
+      "standards": ["D2.Geo.3.K-2"],
+      "milestone": "Reads land, water and other clues on a globe or map."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-h02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Land, water and the globe",
+        "instructions_parent": "Read each one aloud. Have blue and green crayons ready, and the globe for number 5. In number 3, trace the edges of the land with a finger before your child colors.",
+        "items": [
+          { "type": "oral", "text": "What is a globe?" },
+          { "type": "choice", "text": "Does the Earth have more land or more water? How do we know?", "choices": ["more land", "more water"] },
+          { "type": "problem", "text": "Color the water blue. Color the land green. Put an X on the island.", "answer": "none", "visual": { "kind": "figure", "width": 6, "height": 2.1, "shapes": [
+            { "rect": [0.3, 0.1, 5.4, 1.9], "fill": "#ffffff" },
+            { "poly": [0.3, 0.1, 2.1, 0.1, 2.4, 0.6, 2.0, 1.0, 2.5, 1.5, 2.2, 2.0, 0.3, 2.0], "fill": "#ffffff" }, { "text": "land", "at": [1.0, 0.95], "size": 14 },
+            { "poly": [4.0, 0.7, 4.5, 0.6, 4.9, 0.85, 4.85, 1.25, 4.4, 1.45, 3.95, 1.15], "fill": "#ffffff" }, { "text": "land", "at": [4.22, 0.95], "size": 14 },
+            { "text": "water", "at": [2.9, 0.35], "size": 14 } ] } },
+          { "type": "problem", "text": "Draw a stick map with three islands. Use dots for the shells, and lines for the waves.", "answer": "space", "space": 1.7 },
+          { "type": "oral", "text": "Point to a place on the globe that you've never been to. What can the globe tell you about it?" }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "A globe is a small model of our round Earth. What can it tell us?", "show": { "picture": "globe" } },
+      {
+        "type": "choose",
+        "say": "You toss a globe a hundred times. Where does your finger land most often?",
+        "options": [{ "text": "on land" }, { "text": "on water" }],
+        "answer": 1,
+        "hints": ["Which color covers more of the globe?", "Remember our marks. Most of the Earth is blue. What is blue?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is most like the shape of the Earth?",
+        "options": [{ "picture": "ball" }, { "picture": "door" }, { "picture": "box" }],
+        "answer": 0,
+        "hints": ["Does the Earth have corners?", "A globe can roll. What else rolls like that?"]
+      },
+      {
+        "type": "choose",
+        "say": "You live on an island. How could you visit another island?",
+        "options": [{ "picture": "bus" }, { "picture": "train" }, { "picture": "boat" }],
+        "answer": 2,
+        "hints": ["What is all around an island?", "You have to go across water. Which one floats?"]
+      },
+      {
+        "type": "sort",
+        "say": "Would you find it on land or in the ocean?",
+        "bins": [{ "text": "Land" }, { "text": "Ocean" }],
+        "items": [
+          { "picture": "whale", "bin": 1 },
+          { "picture": "farm", "bin": 0 },
+          { "picture": "shark", "bin": 1 },
+          { "picture": "house", "bin": 0 }
+        ],
+        "hints": ["Does it need water all around it?", "Would you point to the blue part or the other part of the globe?"]
+      },
+      {
+        "type": "choose",
+        "say": "A country on the map is colored pink. What does that tell you?",
+        "options": [{ "text": "The ground there is pink" }, { "text": "The mapmaker picked pink for it" }, { "text": "Only flowers grow there" }],
+        "answer": 1,
+        "hints": ["Have you ever seen a whole pink country?", "Who chose the colors on the map?"]
+      },
+      { "type": "done", "say": "You can read a globe!", "offscreen": "Ask a grown-up where their favorite food comes from. Find that place on a map or globe." }
+    ]
+  }
+}

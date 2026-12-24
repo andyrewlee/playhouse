@@ -1,0 +1,200 @@
+{
+  "id": "g4-r01",
+  "number": 30,
+  "title": "Reading stories, plays and poems",
+  "theme": "Explaining with details and inferences, characters, settings and events in depth, theme and summary, words from Greek myths, the parts of poems, plays and prose and how a performance follows a script, first- and third-person narration, and quests and good versus evil in tales from two cultures.",
+  "lessons": [
+    "g4-r01-l01",
+    "g4-r01-l02",
+    "g4-r01-l03",
+    "g4-r01-l04",
+    "g4-r01-l05",
+    "g4-r01-l06",
+    "g4-r01-l07"
+  ],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g4-r01-check-01",
+      "prompt": "Read The Kite That Wouldn't Fly together. Ask: 'Has Grandpa Joe built kites before? The story never says. What makes you think so?'",
+      "lookFor": "Yes. Evidence: the dusty photo of a boy with a huge kite on a beach, and the boy has Grandpa's ears; he lays out exactly the right materials; he knows at once that the tail is too short and that a kite needs a long tail to stay steady.",
+      "ifNotYet": "Revisit g4-r01-l01. With each chapter you read together this week, ask one question the text doesn't answer directly, and build the answer from two clues. Then redo this standard's items on a new day.",
+      "standards": ["RL.4.1"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r01-l01", "g4-r01-l02"]
+    },
+    {
+      "id": "g4-r01-check-02",
+      "prompt": "Ask: 'Describe Ava in depth. Give me a trait at the start and a trait at the end, and prove each with something she thinks, says or does.'",
+      "lookFor": "At the start, impatient: she says patience is her Achilles' heel, measures once, cuts crooked, ties a lumpy knot and throws the string down. At the end, patient and generous: she measures twice, steadies the kite and gives her extra tail strips to the little boy, saying 'Trust me.'",
+      "ifNotYet": "Revisit g4-r01-l02. Fill Thinks, Says and Does cards for a character in your read-aloud, then ask 'What kind of person is this? Has that changed?' Then redo this standard's items on a new day.",
+      "standards": ["RL.4.3"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r01-l02"]
+    },
+    {
+      "id": "g4-r01-check-03",
+      "prompt": "Ask: 'Ava says patience is her Achilles' heel. What does that mean? Where does the phrase come from?'",
+      "lookFor": "Patience is her weak spot: she has a hard time waiting or going slowly. It comes from the Greek hero Achilles, who could be hurt only in his heel.",
+      "ifNotYet": "Revisit g4-r01-l04. Play Myth phrase memory a few times this week. Then redo this standard's items on a new day.",
+      "standards": ["RL.4.4"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r01-l04"]
+    },
+    {
+      "id": "g4-r01-check-04",
+      "prompt": "Ask: 'What is a theme of The Kite That Wouldn't Fly? Which details show it?'",
+      "lookFor": "A lesson about life, such as 'Taking your time and fixing your mistakes pays off' or 'Share what you learn with others.' Details: the rushed kite crashed; they took the afternoon to make a long tail, and Ava measured twice; it flew when others fell; she gave strips to the little boy.",
+      "ifNotYet": "Revisit g4-r01-l03. After each read-aloud this week, ask 'What's the topic? What's the theme? Which event shows it?' Then redo this standard's items on a new day.",
+      "standards": ["RL.4.2"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r01-l03", "g4-r01-l07"]
+    },
+    {
+      "id": "g4-r01-check-05",
+      "prompt": "Ask: 'Is the story told in first or third person? How do you know? What is one thing this narrator can't tell us?'",
+      "lookFor": "First person: Ava tells it with I and my. She can't tell us what Grandpa or the little boy is thinking, for example what Grandpa thought during his long silence, because she can't see inside their heads.",
+      "ifNotYet": "Revisit g4-r01-l06. In each new book this week, find the narrator on the first page and ask 'Whose thoughts can we hear?' Then redo this standard's items on a new day.",
+      "standards": ["RL.4.6"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r01-l06"]
+    },
+    {
+      "id": "g4-r01-check-06",
+      "prompt": "Show the scene Festival Day. Ask: 'How is this scene written differently from the story? Point to its parts and name them.'",
+      "lookFor": "It is a play: a cast of characters and a setting at the top, dialogue after each speaker's name, and stage directions in parentheses such as (nervously) and (kneeling beside the boy). There is no narrator; the story has a narrator who says I, paragraphs and quotation marks.",
+      "ifNotYet": "Revisit g4-r01-l05. Highlight a play's cast list, dialogue and stage directions in three colors, and compare it with a page of a story. Then redo this standard's items on a new day.",
+      "standards": ["RL.4.5"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r01-l05"]
+    },
+    {
+      "id": "g4-r01-check-07",
+      "prompt": "Perform Festival Day for your child, following every stage direction except two: say Grandpa's line 'Let it out slowly' loudly and fast, and stay standing when Ava should kneel. Ask: 'Where did my performance follow the script? Where didn't it?'",
+      "lookFor": "Your child names directions you followed (the wind gust, the boy running past, handing over the string) and catches both misses: Grandpa should say his line calmly, and Ava should kneel beside the boy.",
+      "ifNotYet": "Revisit g4-r01-l05. Rehearse a short scene with the script open, your child as director stopping you at each stage direction. Then redo this standard's items on a new day.",
+      "standards": ["RL.4.7"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r01-l05"]
+    },
+    {
+      "id": "g4-r01-check-08",
+      "prompt": "Ask: 'Think about Theseus and the Minotaur and Momotaro. Which steps of the quest pattern do both tales share?'",
+      "lookFor": "At least three: the hero hears of an evil that hurts people, leaves home to stop it, gets help (Ariadne's thread; the three animals), faces the enemy in its own place (the Labyrinth; Ogre Island), wins and returns home.",
+      "ifNotYet": "Revisit g4-r01-l07. Fill the quest chart again, one tale at a time, then circle the matching rows. Then redo this standard's items on a new day.",
+      "standards": ["RL.4.9"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r01-l07"]
+    },
+    {
+      "id": "g4-r01-check-09",
+      "prompt": "Ask your child to read the poem Kite aloud.",
+      "lookFor": "Reads both stanzas on their own with help on no more than two words, keeps the beat and pauses at the end of each stanza.",
+      "ifNotYet": "Revisit g4-r01-l05 and g4-r01-l06. Echo read a short poem each day: you read a stanza, your child reads it back, then your child reads it alone. Then redo this standard's items on a new day.",
+      "standards": ["RL.4.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r01-l01", "g4-r01-l06"]
+    },
+    {
+      "id": "g4-r01-check-10",
+      "prompt": "Ask: 'Why did the first kite spin and crash? Show me the details that explain it.'",
+      "lookFor": "Ava rushed: she measured once, cut the plastic crooked, tied a lumpy knot, and the tail was a short strip no longer than her arm. Grandpa says a kite needs a long tail to keep it steady, and Ava admits she was in a hurry.",
+      "ifNotYet": "Revisit g4-r01-l01. Ask one why question after each read-aloud this week and find two details that answer it. Then redo this standard's items on a new day.",
+      "standards": ["RL.4.1"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r01-l01", "g4-r01-l02"]
+    },
+    {
+      "id": "g4-r01-check-11",
+      "prompt": "Ask: 'Describe the setting on festival day. How does it make things hard, and how does it make Ava's kite stand out?'",
+      "lookFor": "The park on a day of weak, gusty wind, with kites all around dipping and diving into the ground. The weak wind makes flying hard, so when Ava's kite with its long tail climbs and steadies, it stands out from the falling kites.",
+      "ifNotYet": "Revisit g4-r01-l02. Draw the setting of a story together from its words, then ask 'How does this place change what the characters do?' Then redo this standard's items on a new day.",
+      "standards": ["RL.4.3"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r01-l02"]
+    },
+    {
+      "id": "g4-r01-check-12",
+      "prompt": "Ask: 'Ava says fixing the kite would be a Herculean task. Grandpa says, Not Herculean. Just one more ribbon. What do they each mean?'",
+      "lookFor": "Ava means it would take enormous effort, like the labors of the hero Hercules. Grandpa means it is actually a small, simple fix: just a longer tail.",
+      "ifNotYet": "Revisit g4-r01-l04. Use the four myth phrases in sentences about your own family this week. Then redo this standard's items on a new day.",
+      "standards": ["RL.4.4"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r01-l04"]
+    },
+    {
+      "id": "g4-r01-check-13",
+      "prompt": "Ask: 'Summarize The Kite That Wouldn't Fly in four or five sentences.'",
+      "lookFor": "Key events in order, no opinions: Ava and Grandpa Joe build a kite for the festival, and Ava rushes. On the test it spins and crashes. Grandpa shows her the tail is too short, and they make a long one. At the windy festival their kite flies while others fall. Ava gives the extra strips to a little boy, and his kite flies too.",
+      "ifNotYet": "Revisit g4-r01-l03. Summarize a chapter each day this week with five paper strips, then without them. Then redo this standard's items on a new day.",
+      "standards": ["RL.4.2"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r01-l03", "g4-r01-l07"]
+    },
+    {
+      "id": "g4-r01-check-14",
+      "prompt": "Ask: 'Theseus and the Minotaur is told in third person, and this kite story in first person. Retell the moment Grandpa looks at the broken kite in third person. What can you add that Ava's version couldn't?'",
+      "lookFor": "A retelling with he, she and names ('Grandpa picked up the kite. Ava watched him...'). Your child adds something only a third-person narrator could know, such as what Grandpa was thinking during his silence, and explains that Ava can't see inside his head.",
+      "ifNotYet": "Revisit g4-r01-l06. Play Two-chair storytelling with a small family event this week. Then redo this standard's items on a new day.",
+      "standards": ["RL.4.6"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r01-l06"]
+    },
+    {
+      "id": "g4-r01-check-15",
+      "prompt": "Ask: 'What makes Kite a poem and not prose? Use the words verse, rhythm and meter.'",
+      "lookFor": "It is written in verse, in lines and two stanzas; each line has a steady rhythm with the same pattern of four strong beats, its meter; pairs of lines rhyme. The story is prose, in sentences and paragraphs, with no regular meter.",
+      "ifNotYet": "Revisit g4-r01-l05. Clap the beats of a poem line together each day, then read a sentence of prose and ask 'Is there a steady pattern?' Then redo this standard's items on a new day.",
+      "standards": ["RL.4.5"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r01-l05"]
+    },
+    {
+      "id": "g4-r01-check-16",
+      "prompt": "Show the check picture. Ask: 'Where does the picture follow the story's description exactly? Is there anything in the picture the story never describes, or anything it gets wrong?'",
+      "lookFor": "Matches: the red kite high up, its long blue tail, the little boy with a dragon kite, Grandpa's hand on Ava's shoulder, other kites falling. Not from the story: the bright sun and the picnic blanket. Wrong: the little boy is smiling, but at that moment in the story his face is getting redder and redder.",
+      "ifNotYet": "Revisit g4-r01-l05. Compare a picture book's illustrations with its words one page at a time: 'Does the picture show exactly what the words say?' Then redo this standard's items on a new day.",
+      "standards": ["RL.4.7"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r01-l05"]
+    },
+    {
+      "id": "g4-r01-check-17",
+      "prompt": "Ask: 'How do Theseus and the Minotaur and Momotaro treat good and evil? What is different about how good wins?'",
+      "lookFor": "Alike: evil hurts innocent people, a brave hero stands up to it for others, and good wins. Different: Theseus goes into the maze alone with Ariadne's thread and defeats the Minotaur; Momotaro wins with a team he earned by sharing, and spares the ogre chief after it promises never to steal again.",
+      "ifNotYet": "Revisit g4-r01-l07. With any adventure story this week, ask 'Who is good, who is evil, and how does good win?' and compare it with one of the tales. Then redo this standard's items on a new day.",
+      "standards": ["RL.4.9"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r01-l07"]
+    },
+    {
+      "id": "g4-r01-check-18",
+      "prompt": "Ask your child to read The Kite That Wouldn't Fly aloud from 'On festival day' to the end.",
+      "lookFor": "Reads the part on their own with help on no more than a few words, and the reading sounds like Ava talking and makes sense.",
+      "ifNotYet": "Revisit g4-r01-l01. Take turns reading paragraphs of a chapter book every day this week, then let your child read a whole page alone. Then redo this standard's items on a new day.",
+      "standards": ["RL.4.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r01-l01", "g4-r01-l06"]
+    },
+    {
+      "id": "g4-r01-check-m1",
+      "prompt": "Ask: 'Ava tells us patience is her Achilles' heel. Would a third-person narrator have to say it that way? Retell the first paragraph in third person, and tell me what the phrase means.'",
+      "lookFor": "A retelling such as 'Patience was Ava's Achilles' heel. Grandpa Joe said so, and he was right. She could do almost anything, as long as it didn't take long.' The phrase means her weak spot. Your child notices that in first person we hear Ava admit it herself, while a third-person narrator describes her from outside.",
+      "ifNotYet": "Revisit g4-r01-l04 and g4-r01-l06. When a narrator uses a special phrase in a book this week, say what it means, then retell the sentence in the other point of view. Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["RL.4.4", "RL.4.6"],
+      "lessons": ["g4-r01-l04", "g4-r01-l06"]
+    },
+    {
+      "id": "g4-r01-check-m2",
+      "prompt": "Ask: 'In Festival Day, the stage directions say (nervously) for Ava and (calmly) for Grandpa. How do those directions show the same traits that the story shows? Find the matching proof in the story.'",
+      "lookFor": "The directions show Ava as anxious and impatient and Grandpa as calm and patient. In the story, Ava rushes, throws the string down and calls the fix a Herculean task; Grandpa says nothing for a long time, looks the kite over and calmly finds the problem.",
+      "ifNotYet": "Revisit g4-r01-l02 and g4-r01-l05. When you read a play or watch a show this week, ask 'What do the actor's voice and movements tell you about this character? What would the book version say instead?' Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["RL.4.3", "RL.4.5"],
+      "lessons": ["g4-r01-l02", "g4-r01-l05"]
+    }
+  ]
+}

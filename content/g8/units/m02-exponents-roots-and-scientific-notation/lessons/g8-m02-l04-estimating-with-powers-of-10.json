@@ -1,0 +1,157 @@
+{
+  "id": "g8-m02-l04",
+  "order": 4,
+  "title": "Estimating with powers of 10",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.EE.A.3", "MP4"],
+  "objective": "Your child estimates very large and very small quantities as a single digit times a power of 10, such as about 8 × 10⁹ people on Earth or about 2 × 10⁻⁶ meters for the length of a bacterium. They then compare two such estimates by dividing the digits and the powers of 10, to say how many times as large one is as the other: the world's population is more than 20 times that of the United States.",
+  "objectiveChild": "I can estimate a very large or very small number as a single digit times a power of 10 and say how many times bigger one is than another.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A bag of uncooked rice",
+    "A measuring teaspoon",
+    "A measuring quarter teaspoon",
+    "A measuring cup",
+    "A small plate",
+    "Index cards",
+    "A long strip of paper for a number line",
+    "A marker",
+    "Paper and a pencil",
+    "A calculator for checking"
+  ],
+  "vocabulary": [
+    {"word": "power of 10", "meaning": "10 used as a factor some number of times, such as 10⁴ = 10,000 or 10⁻³ = 0.001."},
+    {"word": "order of magnitude", "meaning": "Roughly how big a number is, measured by its power of 10. 3,000 and 8,000 have the same order of magnitude, 10³."},
+    {"word": "estimate", "meaning": "A close, useful value that is easier to work with than the exact one, such as 8 × 10⁹ for 8,200,000,000."},
+    {"word": "times as large", "meaning": "How many copies of one number make another. Find it by dividing: 600 is 30 times as large as 20, because 600 ÷ 20 = 30."}
+  ],
+  "prerequisites": ["g8-m02-l02", "g8-m02-l01"],
+  "checks": [
+    {
+      "id": "g8-m02-l04-c1",
+      "prompt": "Say: 'Estimate 6,800,000 and 0.00031 each as a single digit times a power of 10.'",
+      "lookFor": "7 × 10⁶ and 3 × 10⁻⁴. Your child rounds to one digit and counts how many places the decimal point moves.",
+      "ifNotYet": "Write the number on a place value chart, round it to its first digit, and count the places from that digit to the ones place. Do two numbers a day, one big and one small, for a week.",
+      "standards": ["8.EE.A.3"],
+      "milestone": "All checks right on one day, with the steps shown for at least one."
+    },
+    {
+      "id": "g8-m02-l04-c2",
+      "prompt": "Say: 'A large city has about 9 × 10⁶ people and a small town has about 3 × 10³. How many times as many people live in the city? Then: a grain of sand is about 5 × 10⁻⁴ meters across and a grain of pollen about 3 × 10⁻⁵ meters. About how many times as wide is the sand grain?'",
+      "lookFor": "3 × 10³, which is 3,000 times. For the sand grain, 5 ÷ 3 is about 1.7 and 10⁻⁴ ÷ 10⁻⁵ is 10, so about 17 times, or between 10 and 20 times.",
+      "ifNotYet": "Divide in two parts on paper: the digits in one box, the powers of 10 in another, then multiply the two results. Do one comparison a day for a week, starting with big numbers only.",
+      "standards": ["8.EE.A.3", "MP4"],
+      "milestone": "All checks right on one day, with the steps shown for at least one."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Estimating with powers of 10",
+        "instructions_parent": "For 1 to 4, your child writes each number as a single digit times a power of 10. For 5 to 10, they estimate and compare, using the work spaces.",
+        "items": [
+          {"type": "problem", "text": "Rafael's favorite music video has 4,200,000 views.", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "A grain of sand is about 0.00063 meters across.", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "875,000,000", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "0.0000192", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "How many times as large is 8 × 10⁷ as 2 × 10³?", "answer": "box", "box_width": 1.8, "work": 0.6},
+          {"type": "problem", "text": "How many times as large is 9 × 10⁶ as 3 × 10⁻²?", "answer": "box", "box_width": 1.8, "work": 0.6},
+          {"type": "problem", "text": "Earth has about 8 × 10⁹ people and the United States about 3 × 10⁸. Is it fair to say Earth has more than 20 times as many people? Explain.", "answer": "lines", "lines": 2, "work": 0.5},
+          {"type": "problem", "text": "A hair is about 1 × 10⁻⁴ meters wide and a bacterium about 2 × 10⁻⁶ meters long. How many bacteria fit end to end across the hair?", "answer": "box", "box_width": 1.5, "work": 0.6},
+          {"type": "problem", "text": "Thandiwe's city has about 2 × 10⁶ people, and the town where Thandiwe's grandmother lives has about 5 × 10³. How many times as many people live in the city?", "answer": "box", "box_width": 1.5, "work": 0.6},
+          {"type": "problem", "text": "Which is greater, 3 × 10⁻⁵ or 8 × 10⁻⁶? About how many times as great?", "answer": "lines", "lines": 1, "work": 0.6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "About 8 billion people live on Earth. As a single digit times a power of 10, that is about 8 × 10⁹.", "show": [{"text": "8,200,000,000"}, {"text": "about 8,000,000,000"}, {"text": "about 8 × 10⁹"}]},
+      {
+        "type": "choose",
+        "say": "Estimate 3,900,000 as a single digit times a power of 10.",
+        "options": [{"text": "4 × 10⁵"}, {"text": "4 × 10⁶"}, {"text": "39 × 10⁵"}, {"text": "3 × 10⁷"}],
+        "answer": 1,
+        "hints": [
+          "Round to the first digit first. Is 3,900,000 closer to 3,000,000 or to 4,000,000?",
+          "Now count the zeros after that digit. Each zero is one more factor of 10."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Estimate 0.000071 as a single digit times a power of 10.",
+        "options": [{"text": "7 × 10⁻⁶"}, {"text": "7 × 10⁵"}, {"text": "71 × 10⁻⁴"}, {"text": "7 × 10⁻⁵"}],
+        "answer": 3,
+        "hints": [
+          "The number is less than 1, so the exponent is negative. Round it first: about 0.00007.",
+          "Count the places from the decimal point to the 7, including the 7's own place."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many times as large is 9 × 10⁸ as 3 × 10⁵?",
+        "options": [{"text": "3"}, {"text": "30,000"}, {"text": "3,000"}, {"text": "300"}],
+        "answer": 2,
+        "hints": [
+          "Divide the digits first: 9 ÷ 3.",
+          "Then divide the powers of 10: 10⁸ ÷ 10⁵. Subtract the exponents, then multiply the two results."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Earth has about 8 × 10⁹ people and the United States about 3 × 10⁸. About how many times as many people live on Earth?",
+        "options": [{"text": "about 27 times"}, {"text": "about 3 times"}, {"text": "about 270 times"}, {"text": "about 5 times"}],
+        "answer": 0,
+        "hints": [
+          "Divide the digits: 8 ÷ 3 is a bit less than 3.",
+          "Divide the powers of 10: 10⁹ ÷ 10⁸ is 10. Multiply that by your first answer."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A bacterium is about 2 × 10⁻⁶ meters long. A human hair is about 1 × 10⁻⁴ meters wide. About how many bacteria would fit end to end across the hair?",
+        "options": [{"text": "about 50"}, {"text": "about 5"}, {"text": "about 500"}, {"text": "about 2"}],
+        "answer": 0,
+        "hints": [
+          "Rewrite the hair's width with the same power of 10: 1 × 10⁻⁴ is 100 × 10⁻⁶.",
+          "Now ask how many 2s fit in 100."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these in order from least to greatest.",
+        "items": [{"text": "8 × 10⁻⁴"}, {"text": "5 × 10⁻³"}, {"text": "2 × 10⁻²"}, {"text": "3 × 10²"}, {"text": "7 × 10³"}],
+        "hints": [
+          "Look at the powers of 10 first. The bigger the exponent, the bigger the number, when each number has a single digit in front.",
+          "Negative exponents make numbers less than 1. 10⁻⁴ is smaller than 10⁻³."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is each number greater than one million, or less than one million?",
+        "bins": [{"text": "Greater than 1,000,000"}, {"text": "Less than 1,000,000"}],
+        "items": [
+          {"text": "2 × 10⁷", "bin": 0},
+          {"text": "4 × 10⁸", "bin": 0},
+          {"text": "3 × 10⁶", "bin": 0},
+          {"text": "9 × 10⁵", "bin": 1},
+          {"text": "5 × 10⁴", "bin": 1},
+          {"text": "8 × 10⁻⁶", "bin": 1}
+        ],
+        "hints": [
+          "One million is 1 × 10⁶. Compare each exponent with 6.",
+          "9 × 10⁵ is 900,000. Is that more or less than a million?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You estimated huge and tiny numbers with powers of 10 and compared them.",
+        "offscreen": "Find a big number in the news or on a food label. Estimate it as a single digit times a power of 10."
+      }
+    ]
+  }
+}

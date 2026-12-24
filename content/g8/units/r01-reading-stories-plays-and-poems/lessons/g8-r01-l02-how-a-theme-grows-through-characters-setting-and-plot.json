@@ -1,0 +1,160 @@
+{
+  "id": "g8-r01-l02",
+  "order": 2,
+  "title": "How a theme grows through characters, setting and plot",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.8.2"],
+  "objective": "Your child states a theme of a story as a full sentence and analyzes how it develops over the story through its relationship to the setting, the characters and the plot. They also write an objective summary that gives the key events in order with no opinions or judgments.",
+  "objectiveChild": "I can explain how a theme grows through a story's setting, characters and plot, and summarize the story without my opinions.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The story Dry Year, printed in large type with numbered paragraphs",
+    "Two kitchen chairs",
+    "A long strip of paper",
+    "Masking tape",
+    "Index cards",
+    "Sticky notes",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "theme", "meaning": "A message or big idea about life that a story shows, said as a full sentence."},
+    {"word": "topic", "meaning": "The subject a story is about, often one word, such as love or loss."},
+    {"word": "develop", "meaning": "To grow or build step by step over the course of a story."},
+    {"word": "setting", "meaning": "Where and when a story happens, including the conditions, such as weather or hard times."},
+    {"word": "objective summary", "meaning": "A short retelling of the key events in order, with no opinions or judgments."},
+    {"word": "heifer", "meaning": "A young female cow that has not yet had a calf."}
+  ],
+  "prerequisites": ["g8-r01-l01"],
+  "checks": [
+    {
+      "id": "g8-r01-l02-c1",
+      "prompt": "Ask: 'What is a theme of Dry Year? Show how it develops through the setting, a character and the plot, with one piece of evidence for each.'",
+      "lookFor": "A full-sentence theme, such as \"Sometimes caring for something means letting it go.\" Setting: the drought (\"a brown eye in a face of cracked mud,\" the well running dry) forces the sale. Character: Wes moves from \"Not Penny\" and hiding her to unbuckling the halter himself. Plot: hiding Penny makes her thin, Dad says \"you can't love a thing into having water,\" and selling her to Mrs. Tafoya gives her water.",
+      "ifNotYet": "Fill the Characters row of the theme table together first. Then ask 'What did the drought force Wes to do?' and 'Which event changed his mind?' to add the other rows.",
+      "standards": ["RL.8.2"],
+      "milestone": "Analyzes how a theme develops through its relationship to setting, characters and plot."
+    },
+    {
+      "id": "g8-r01-l02-c2",
+      "prompt": "Ask: 'Summarize Dry Year in five sentences, with no opinions.'",
+      "lookFor": "The key events in order: the drought forces the family to sell half the herd; Wes hides Penny and hauls water to her; the well runs dry and Penny gets thin; Dad finds the pen and talks to Wes; Wes sells Penny to Mrs. Tafoya, whose ranch has water. No opinion words such as stubborn, foolish or sadly.",
+      "ifNotYet": "Give the frame 'In the beginning... Then... Next... After that... In the end...' and read the summary back together, circling any word that judges.",
+      "standards": ["RL.8.2"],
+      "milestone": "Writes an objective summary of a story."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-r01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How a theme grows through characters, setting and plot",
+        "instructions_parent": "Reread the story together; your child reads Part 2 alone. Then read each task aloud and let your child answer in writing, citing words and a paragraph number where they can.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Is \"drought\" a topic or a theme? Explain.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Find one detail of the setting in Part 1 that creates the problem of the story. Cite it.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What does Wes believe at the beginning about what it means to love Penny? Cite one line.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Which event in Part 2 tests that belief most? Explain, with evidence.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Dad says, \"you can't love a thing into having water\" (paragraph 13). How does this line move the theme forward?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "How does the setting of Part 3, the sale barn and Mrs. Tafoya's river, help show the theme?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Here is a summary sentence: \"Stubborn Wes foolishly hides his favorite cow instead of doing the right thing.\" Rewrite it so it is objective.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a paragraph that states a theme of Dry Year and shows how it develops from beginning to end, with one piece of evidence each for setting, a character and the plot.", "answer": "lines", "lines": 5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Dry Year together before this game, and keep it nearby.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A theme isn't pasted on at the end. It grows out of the place, the people and what happens to them.",
+        "show": {"text": "Setting + characters + plot = how a theme grows"}
+      },
+      {
+        "type": "choose",
+        "say": "Which of these is a theme of Dry Year, not just a topic?",
+        "options": [
+          {"text": "Drought"},
+          {"text": "A boy and his heifer"},
+          {"text": "Sometimes caring for something means letting it go."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which one is a full sentence?",
+          "Which one says something about life that could be true for other people too?"
+        ],
+        "praise": "Yes. A theme is a full sentence that says something about the topic."
+      },
+      {
+        "type": "sort",
+        "say": "Is each detail mostly about the setting or about a character's choice?",
+        "bins": [{"text": "Setting"}, {"text": "Character's choice"}],
+        "items": [
+          {"text": "The pond has shrunk to a brown eye in cracked mud.", "bin": 0},
+          {"text": "The kitchen faucet coughs, spits brown and runs dry.", "bin": 0},
+          {"text": "Wes hides Penny in the old horse pen.", "bin": 1},
+          {"text": "Wes unbuckles Penny's halter himself.", "bin": 1}
+        ],
+        "hints": [
+          "Is this about the place and conditions, or about something a person decides to do?",
+          "Did anyone choose for the pond to dry up?"
+        ],
+        "praise": "Right. The setting creates the problem, and the choices carry the theme."
+      },
+      {
+        "type": "order",
+        "say": "Put these moments in the order they build the theme.",
+        "items": [
+          {"text": "Wes says, Not Penny."},
+          {"text": "Wes hides Penny and hauls water every night."},
+          {"text": "Dad says you can't love a thing into having water."},
+          {"text": "Wes sells Penny to Mrs. Tafoya and gives up the halter."}
+        ],
+        "hints": [
+          "Which moment shows what Wes believes before anything is tested?",
+          "Which moment comes right after the well runs dry and Penny gets thin?"
+        ],
+        "praise": "Yes. The theme grows from holding on, to being tested, to letting go."
+      },
+      {
+        "type": "choose",
+        "say": "How does Mrs. Tafoya's ranch on the river help show the theme?",
+        "options": [
+          {"text": "It is a place where the springs still run, so letting Penny go there gives her what Wes couldn't."},
+          {"text": "It is far away, so Wes will never think about Penny again."},
+          {"text": "It shows that the drought is over everywhere."}
+        ],
+        "answer": 0,
+        "hints": [
+          "What does Penny need that the Harlan place can't give her?",
+          "What does the story say about the springs on the Purgatoire River?"
+        ],
+        "praise": "Right. The new setting makes letting go the loving choice."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence belongs in an objective summary of Dry Year?",
+        "options": [
+          {"text": "Stubborn Wes foolishly hides his heifer."},
+          {"text": "Wes hides the heifer he raised so she won't be sold."},
+          {"text": "Dad is the wisest character in the story."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Which sentences include a word that judges someone?",
+          "Which one only tells what happened?"
+        ],
+        "praise": "Yes. It tells what happened and leaves your opinion out."
+      },
+      {
+        "type": "done",
+        "say": "You traced how a theme grew through a place, a person and a chain of events!",
+        "offscreen": "After a show or a chapter, tell a grown-up the theme as a full sentence and name one part of the setting that helped build it."
+      }
+    ]
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "id": "g5-m04-l06",
+  "order": 6,
+  "title": "Divide by a decimal",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.NBT.B.7", "MP2"],
+  "objective": "Your child divides by a decimal in tenths or hundredths, such as 1.2 ÷ 0.3 or 2 ÷ 0.25. They read each division as 'how many groups of this size fit?', model it with disks, coins or hops on a number line, and rename both numbers in the same unit (12 tenths ÷ 3 tenths, 200 hundredths ÷ 25 hundredths). They check each quotient with multiplication.",
+  "objectiveChild": "I can divide by a decimal by finding how many groups of that size fit, using tenths or hundredths.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "About 4 cups of dry rice or dried beans",
+    "A 1-cup measure",
+    "A 1/2-cup measure",
+    "A 1/4-cup measure",
+    "Two bowls",
+    "A number line from 0 to 3 drawn on paper and marked in tenths",
+    "A coin or small toy for each player",
+    "8 quarters, real or paper",
+    "Target cards and hop cards on index cards",
+    "A tape measure",
+    "Grid paper",
+    "A pencil",
+    "Index cards"
+  ],
+  "vocabulary": [
+    {"word": "how many groups", "meaning": "One way to read division: 1.2 ÷ 0.3 asks how many groups of 0.3 fit in 1.2."},
+    {"word": "same unit", "meaning": "Both numbers named in tenths, or both in hundredths, so you can divide them like whole numbers."},
+    {"word": "quotient", "meaning": "The answer when you divide."}
+  ],
+  "prerequisites": ["g5-m04-l05"],
+  "checks": [
+    {
+      "id": "g5-m04-l06-c1",
+      "prompt": "Say: 'How many 0.2s are in 1.4? Show me with disks or hops on a number line.'",
+      "lookFor": "7. Your child makes groups of 2 tenth disks from 14 tenths, or hops by 0.2 from 0 to 1.4 and counts 7 hops, and writes 1.4 ÷ 0.2 = 7.",
+      "ifNotYet": "Hop on the number line together, saying each landing spot out loud (0.2, 0.4, 0.6...) and counting hops on your fingers. Do two of these a day for a week, then try again.",
+      "standards": ["5.NBT.B.7", "MP2"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g5-m04-l06-c2",
+      "prompt": "Say: 'A bag holds 2.4 kilograms of rice. Each scoop holds 0.3 kilograms. How many scoops are in the bag? Explain using tenths.'",
+      "lookFor": "8 scoops, because 2.4 is 24 tenths, 0.3 is 3 tenths, and 24 tenths ÷ 3 tenths = 8. A check such as 8 × 0.3 = 2.4.",
+      "ifNotYet": "Practice renaming alone for a few days: say each decimal as tenths (2.4 is 24 tenths, 0.3 is 3 tenths) before dividing. Then try again with 1.8 ÷ 0.3.",
+      "standards": ["5.NBT.B.7", "MP2"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m04-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Divide by a decimal",
+        "instructions_parent": "Your child names both numbers in the same unit (8 tenths ÷ 2 tenths), divides, and checks each answer by multiplying. Coins can help with problems 2 and 5. For problem 10 they explain Tariq's mistake.",
+        "items": [
+          {"type": "equation", "expression": "0.8 ÷ 0.2 = ___"},
+          {"type": "equation", "text": "Keoni walks 0.5-mile laps of the park. How many laps make 2 miles?", "expression": "2 ÷ 0.5 = ___"},
+          {"type": "equation", "expression": "1.5 ÷ 0.3 = ___"},
+          {"type": "equation", "expression": "4.2 ÷ 0.7 = ___"},
+          {"type": "equation", "text": "Anouk feeds $3 in quarters into a parking meter. How many quarters?", "expression": "3 ÷ 0.25 = ___"},
+          {"type": "equation", "expression": "0.48 ÷ 0.06 = ___"},
+          {"type": "equation", "text": "Rafael cuts a 5.6-meter board into 0.8-meter shelves. How many shelves?", "expression": "5.6 ÷ 0.8 = ___"},
+          {"type": "equation", "expression": "1.2 ÷ 0.04 = ___"},
+          {"type": "problem", "text": "Hana's jug holds 2.5 liters. Each glass holds 0.25 liters. How many glasses can she fill?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Tariq says 6.3 ÷ 0.9 = 0.7. Is Tariq right? Fix it.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "1.2 ÷ 0.3 asks: how many groups of 3 tenths fit in 12 tenths? Four groups fit.",
+        "show": {"text": "1.2 ÷ 0.3 = 4"}
+      },
+      {
+        "type": "equation",
+        "say": "How many groups of 25 hundredths fit in 200 hundredths?",
+        "a": 200,
+        "b": 25,
+        "op": "÷",
+        "options": [8, 175, 225],
+        "answer": 8,
+        "hints": [
+          "25 hundredths is a quarter of a dollar. How many quarters make a whole dollar?",
+          "200 hundredths is 2 dollars. How many quarters are in 2 dollars?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "So how many 0.25s are in 2? What is 2 ÷ 0.25?",
+        "options": [{"text": "8"}, {"text": "0.5"}, {"text": "50"}],
+        "answer": 0,
+        "hints": [
+          "Each 0.25 is a quarter of a dollar. Count quarters up to 2 dollars.",
+          "4 quarters make each dollar. How many quarters are in 2 dollars?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 3 ÷ 0.5?",
+        "options": [{"text": "1.5"}, {"text": "6"}, {"text": "0.6"}],
+        "answer": 1,
+        "hints": [
+          "0.5 is one half. How many halves are in 1 whole?",
+          "There are 2 halves in each whole. How many halves are in 3 wholes?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 3.6 ÷ 0.4?",
+        "options": [{"text": "0.9"}, {"text": "90"}, {"text": "9"}],
+        "answer": 2,
+        "hints": [
+          "Think in tenths: 3.6 is 36 tenths and 0.4 is 4 tenths.",
+          "How many groups of 4 tenths fit in 36 tenths?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A ribbon is 4.5 meters long. You cut it into pieces 0.9 meters long. How many pieces do you get?",
+        "options": [{"text": "5 pieces"}, {"text": "4 pieces"}, {"text": "0.5 pieces"}],
+        "answer": 0,
+        "hints": [
+          "4.5 is 45 tenths and 0.9 is 9 tenths. How many groups of 9 tenths fit in 45 tenths?",
+          "Check a choice by multiplying: the number of pieces times 0.9 should give 4.5."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ella says 2.4 ÷ 0.08 = 3. What do you think?",
+        "options": [{"text": "Ella is right."}, {"text": "Ella is wrong. 240 hundredths ÷ 8 hundredths is 30."}, {"text": "Ella is wrong. It is 0.3."}],
+        "answer": 1,
+        "hints": [
+          "0.08 is hundredths. How many hundredths is 2.4?",
+          "Check Ella's answer: is 3 × 0.08 equal to 2.4?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You divided by decimals by finding how many groups fit, using tenths and hundredths.",
+        "offscreen": "Find a jug or bottle and read how much it holds. If a cup holds 0.25 liters, how many cups could you pour from it? Check by multiplying."
+      }
+    ]
+  }
+}

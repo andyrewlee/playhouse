@@ -1,0 +1,128 @@
+{
+  "id": "g3-s02-l04",
+  "order": 4,
+  "title": "A small difference that helps",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["3-LS4-2"],
+  "objective": "Your child hunts paper bugs on newspaper for three rounds and records how the group changes as survivors have young like themselves. They use the numbers to explain how a small difference can help some members of a group live, find mates and have young.",
+  "objectiveChild": "I can explain how a small difference can help some living things survive, find a mate and have young.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "3 sheets of newspaper with small print",
+    "Plain white paper",
+    "Scissors and tape",
+    "A clock that counts seconds",
+    "A towel",
+    "A die and a coin",
+    "Paper, a pencil and crayons"
+  ],
+  "vocabulary": [
+    { "word": "survive", "meaning": "To stay alive." },
+    { "word": "species", "meaning": "One kind of living thing, such as guppies or house cats." },
+    { "word": "camouflage", "meaning": "Colors or shapes that make something hard to see in its place." },
+    { "word": "generation", "meaning": "One step in a family: parents are one, and their young are the next." },
+    { "word": "predator", "meaning": "An animal that hunts and eats other animals." }
+  ],
+  "prerequisites": ["g3-s02-l02", "g3-s02-l03"],
+  "checks": [
+    {
+      "id": "g3-s02-l04-c1",
+      "prompt": "Show your child the table from the paper bug hunt. Say: 'Use these numbers to explain what happened to the group, and why.'",
+      "lookFor": "Printed bugs were harder to see, so more of them lived and had young like themselves, and their number grew. No single bug changed.",
+      "ifNotYet": "Play one hunt a day on a new background. After each one ask, 'Who is left? What will their young look like?'",
+      "standards": ["3-LS4-2"],
+      "milestone": "Explains with evidence how a small difference can help some members of a species."
+    },
+    {
+      "id": "g3-s02-l04-c2",
+      "prompt": "Say: 'Some frogs in a pond call loudly and some call softly. Females find the loud ones more easily. But owls hear them too. How does a loud call help, and how could it hurt?'",
+      "lookFor": "It helps the frog find a mate and have young; it can hurt because an owl may find and eat him. Which matters more depends on how many owls there are.",
+      "ifNotYet": "Play Guppy Gamble with only safe pools, then only dangerous ones, and ask which number of spots worked best in each and why.",
+      "standards": ["3-LS4-2"],
+      "milestone": "Explains with evidence how a small difference can help some members of a species."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-s02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "A small difference that helps",
+        "instructions_parent": "Put the table, the bugs and the passage away first. Your child may say an answer aloud before writing it. In 7, look for an explanation of how it happened, not only \"Jo is wrong.\"",
+        "items": [
+          { "type": "problem", "text": "In the paper bug hunt, which bugs were caught most on the newspaper? Why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Survivors had young of their own kind. What happened to the number of printed bugs over three rounds?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Give one way that bright spots help a male guppy, and one way they can hurt him.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Some rabbits in a snowy place have white winter fur and some have gray. Which rabbits are more likely to live through the winter if foxes hunt there? Why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A field had 20 beetles: 10 green and 10 brown. After three years it had 3 green and 17 brown. Birds hunt there. What color do you think the ground is? Explain how you know.", "answer": "lines", "lines": 2, "visual": { "kind": "table", "rows": [["", "Green", "Brown"], ["At the start", "10", "10"], ["After 3 years", "3", "17"]] } },
+          { "type": "problem", "text": "Draw a place, and two animals of the same kind that differ in one small way. Circle the one that is more likely to live there, and write why.", "answer": "space", "space": 2.2 },
+          { "type": "problem", "text": "Jo says, \"The beetles turned brown because they didn't want to be eaten.\" What would you tell Jo?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "In one patch of flowers, some have a strong smell and some have hardly any. Bees visit the strong-smelling ones more. What might happen to the patch over many years? Why?", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Animals of one kind are a little different from each other. Sometimes a small difference matters a lot.", "show": [{ "text": "survive" }, { "text": "find a mate" }, { "text": "have young" }] },
+      {
+        "type": "choose",
+        "say": "Birds hunt beetles on brown bark. Which beetle is most likely to live?",
+        "options": [{ "text": "a yellow one" }, { "text": "a white one" }, { "text": "a brown one" }],
+        "answer": 2,
+        "hints": ["Which one would you spot last?", "The one that matches the bark is hardest to see."]
+      },
+      {
+        "type": "choose",
+        "say": "Most of the brown beetles live and have young. What will the group look like in a few years?",
+        "options": [{ "text": "more brown beetles than before" }, { "text": "every beetle changes color" }, { "text": "fewer brown beetles than before" }],
+        "answer": 0,
+        "hints": ["What color will the young of brown beetles mostly be?", "More brown parents means more brown young."]
+      },
+      {
+        "type": "order",
+        "say": "Put the story in order.",
+        "items": [
+          { "text": "Some bugs are easy to see, some aren't" },
+          { "text": "Birds eat the ones they see" },
+          { "text": "The hidden ones have young" },
+          { "text": "More of the group is hard to see" }
+        ],
+        "hints": ["Start with how the bugs differ.", "Who gets eaten? Then who is left to have young?"]
+      },
+      {
+        "type": "sort",
+        "say": "How does this difference help most: staying alive, or finding a mate?",
+        "bins": [{ "text": "Staying alive" }, { "text": "Finding a mate" }],
+        "items": [
+          { "text": "fur that matches the snow", "bin": 0 },
+          { "text": "a song that females like", "bin": 1 },
+          { "text": "thorns that stop deer", "bin": 0 },
+          { "text": "bright feathers to show off", "bin": 1 }
+        ],
+        "hints": ["Does it keep someone from being eaten, or does it get someone noticed?", "Songs and showing off are for being noticed by a mate."]
+      },
+      {
+        "type": "choose",
+        "say": "Guppies live in a pool with no big hunters. Which males will likely have the most young?",
+        "options": [{ "text": "the dull ones" }, { "text": "the bright ones" }, { "text": "the ones that hide all day" }],
+        "answer": 1,
+        "hints": ["With no hunters around, is it risky to be seen?", "Females tend to choose colorful males."]
+      },
+      {
+        "type": "choose",
+        "say": "Why were there more dark moths after many years?",
+        "options": [
+          { "text": "Each moth made itself darker" },
+          { "text": "The moths wanted to be dark" },
+          { "text": "Dark moths were eaten less and had dark young" }
+        ],
+        "answer": 2,
+        "hints": ["Can a moth choose its color?", "No single moth changed. Who lived long enough to have young?"]
+      },
+      { "type": "done", "say": "You can explain how a small difference helps!", "offscreen": "Find a bug or a bird outside. What color is it, and how might that color help it where it lives?" }
+    ]
+  }
+}

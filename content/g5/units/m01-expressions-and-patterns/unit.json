@@ -1,0 +1,90 @@
+{
+  "id": "g5-m01",
+  "number": 1,
+  "title": "Expressions and patterns",
+  "theme": "Evaluate expressions with parentheses, brackets and braces, write expressions that record calculations and read them without working them out, then make two number patterns from two rules, compare their terms and graph them as ordered pairs.",
+  "lessons": ["g5-m01-l01", "g5-m01-l02", "g5-m01-l03", "g5-m01-l04", "g5-m01-l05", "g5-m01-l06"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g5-m01-check-01",
+      "prompt": "Write 4 × (9 - 2) + 5 on paper. Say: 'Evaluate this expression. Tell me what you did first, second and third.'",
+      "lookFor": "33. Your child works out 9 - 2 = 7 first, then 4 × 7 = 28, then 28 + 5 = 33, and says the parentheses come first.",
+      "ifNotYet": "Revisit g5-m01-l01. Each day for a week, evaluate one expression with parentheses and one without, using the same numbers, and talk about why the answers differ. Then ask again.",
+      "standards": ["5.OA.A.1"],
+      "lessons": ["g5-m01-l01"]
+    },
+    {
+      "id": "g5-m01-check-02",
+      "prompt": "Say: 'Write an expression for this, but don't work it out: add 6 and 9, then multiply by 4.'",
+      "lookFor": "4 × (6 + 9) or (6 + 9) × 4. Your child puts 6 + 9 in parentheses because that step comes first, and leaves no equal sign.",
+      "ifNotYet": "Revisit g5-m01-l03. Play Say It, Write It for a week: you say a calculation in words, your child writes the expression and circles the step that comes first. Then ask again.",
+      "standards": ["5.OA.A.2"],
+      "lessons": ["g5-m01-l03"]
+    },
+    {
+      "id": "g5-m01-check-03",
+      "prompt": "Say: 'Make two patterns that both start at 0. Rule A is add 4. Rule B is add 12. Write five terms of each. How do the matching terms compare? Why?'",
+      "lookFor": "A: 0, 4, 8, 12, 16. B: 0, 12, 24, 36, 48. Each B term is 3 times its A term, because adding 12 each time adds 3 times as much as adding 4.",
+      "ifNotYet": "Revisit g5-m01-l05. Build both patterns with stacks of coins or beans, side by side, for a week, saying 'times' or 'more' for each pair. Then ask again.",
+      "standards": ["5.OA.B.3"],
+      "lessons": ["g5-m01-l05"]
+    },
+    {
+      "id": "g5-m01-check-04",
+      "prompt": "Write 3 × {2 + [20 - (4 × 3)]} on paper. Say: 'Evaluate this. Show each step on a new line.'",
+      "lookFor": "30. 3 × {2 + [20 - 12]}, then 3 × {2 + 8}, then 3 × 10 = 30. Your child works from the innermost symbols out.",
+      "ifNotYet": "Revisit g5-m01-l02. Each day for a week, evaluate one nested expression by rewriting it one step at a time on a new line, so it gets shorter each time. Then ask again.",
+      "standards": ["5.OA.A.1"],
+      "lessons": ["g5-m01-l02"]
+    },
+    {
+      "id": "g5-m01-check-05",
+      "prompt": "Write 7 × (385 + 129) and 385 + 129 on paper. Say: 'Without working them out, how does the first expression compare with the second?'",
+      "lookFor": "The first is 7 times as large as the second. Your child says it is 7 groups of the same sum, without adding or multiplying.",
+      "ifNotYet": "Revisit g5-m01-l04. For a week, compare one pair of expressions a day with a cup of beans standing for the sum in parentheses, so 7 × (...) is 7 cups. Then ask again.",
+      "standards": ["5.OA.A.2"],
+      "lessons": ["g5-m01-l04"]
+    },
+    {
+      "id": "g5-m01-check-06",
+      "prompt": "Say: 'Rule A is add 2 and Rule B is add 6, both starting at 0. Write four terms of each, make ordered pairs from the matching terms and graph them on a grid. What do you notice about the points?'",
+      "lookFor": "A: 0, 2, 4, 6. B: 0, 6, 12, 18. Pairs (0, 0), (2, 6), (4, 12), (6, 18), each plotted across first, then up. The points make a straight line that starts at (0, 0), and each second number is 3 times the first.",
+      "ifNotYet": "Revisit g5-m01-l06. Play Pattern Pairs on a paper grid for a week, saying 'across, then up' for every point. Then ask again.",
+      "standards": ["5.OA.B.3"],
+      "lessons": ["g5-m01-l06"]
+    },
+    {
+      "id": "g5-m01-check-07",
+      "prompt": "Write 30 - 6 ÷ 3 on paper. Say: 'Work it out as it is. Then add parentheses so it equals 8.'",
+      "lookFor": "As written it is 28 (divide first: 30 - 2). With parentheses, (30 - 6) ÷ 3 = 24 ÷ 3 = 8.",
+      "ifNotYet": "Revisit g5-m01-l01. Play Parentheses Puzzle for a week, trying each place the parentheses could go and working out each one. Then ask again.",
+      "standards": ["5.OA.A.1"],
+      "lessons": ["g5-m01-l01"]
+    },
+    {
+      "id": "g5-m01-check-08",
+      "prompt": "Write (816 - 248) ÷ 4 and (816 - 248) ÷ 2 on paper. Say: 'Which is greater? Don't work them out. How do you know?'",
+      "lookFor": "(816 - 248) ÷ 2 is greater. Your child says both share the same amount, and splitting it into 2 parts makes bigger parts than splitting it into 4, so it is twice as large.",
+      "ifNotYet": "Revisit g5-m01-l04. Share a pile of beans into 2 cups and then into 4 cups, and compare a cup each time. Do one compare question a day for a week, then ask again.",
+      "standards": ["5.OA.A.2"],
+      "lessons": ["g5-m01-l04"]
+    },
+    {
+      "id": "g5-m01-check-m1",
+      "prompt": "Say: 'Add 3 and 5, multiply the sum by 4, then subtract that from 50. Write one expression for this, using parentheses and brackets, then evaluate it.'",
+      "lookFor": "50 - [4 × (3 + 5)] = 50 - [4 × 8] = 50 - 32 = 18. Your child puts the first step in parentheses, the second in brackets, and works from the inside out.",
+      "ifNotYet": "Revisit g5-m01-l02 and g5-m01-l03. Write the steps on separate lines first (3 + 5, then 4 × 8, then 50 - 32), then wrap them into one expression from the inside out. Do one a day for a week, then try the item again.",
+      "standards": ["5.OA.A.1", "5.OA.A.2"],
+      "lessons": ["g5-m01-l02", "g5-m01-l03"]
+    },
+    {
+      "id": "g5-m01-check-m2",
+      "prompt": "Say: 'Rule A is add 5 and Rule B is add 15, both starting at 0. One A term is 20. Write an expression for the matching B term without working it out. Then work it out and plot the ordered pair on a grid.'",
+      "lookFor": "3 × 20, because each B term is 3 times its A term. Then 60, and the point (20, 60): across 20, then up 60.",
+      "ifNotYet": "Revisit g5-m01-l04 and g5-m01-l06. List both patterns side by side and write 'times 3' between each pair, then plot the first few pairs. Do one pair of rules a day for a week, then try the item again.",
+      "standards": ["5.OA.A.2", "5.OA.B.3"],
+      "lessons": ["g5-m01-l04", "g5-m01-l06"]
+    }
+  ]
+}

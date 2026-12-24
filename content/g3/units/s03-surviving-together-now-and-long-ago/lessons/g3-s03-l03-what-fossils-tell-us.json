@@ -1,0 +1,117 @@
+{
+  "id": "g3-s03-l03",
+  "order": 3,
+  "title": "What fossils tell us",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["3-LS4-1"],
+  "objective": "Your child makes and decodes dough prints, reads two layers from oldest to newest, and learns how fossils in an Egyptian desert show that whales once swam there. They use fossils as evidence of both the living things and the places of long ago.",
+  "objectiveChild": "I can use fossils as clues to living things, and the places they lived, long ago.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "Play dough, or flour, salt and water to make salt dough",
+    "Things to press: a shell or shell pasta, a leaf, a key, a toy animal, a fork, a coin",
+    "A toothpick",
+    "A cloth to hide behind",
+    "Paper and 2 pencils"
+  ],
+  "vocabulary": [
+    { "word": "fossil", "meaning": "What is left of a living thing from long ago, kept in the ground, such as a bone, a shell or a footprint." },
+    { "word": "evidence", "meaning": "What you see or measure that helps show whether an idea is true." },
+    { "word": "layer", "meaning": "One sheet of rock or soil lying on top of another." },
+    { "word": "ancestor", "meaning": "A member of the family from long before." }
+  ],
+  "prerequisites": ["g3-s03-l02"],
+  "checks": [
+    {
+      "id": "g3-s03-l03-c1",
+      "prompt": "Say: 'You're digging in a dry field and find fossils of coral, a sea snail and a fish. Tell me about this place long ago, and prove it.'",
+      "lookFor": "It was under a sea. All three are sea animals, and several kinds together are stronger evidence than one.",
+      "ifNotYet": "Press three things from one kind of place a day and let your child name the place from the clues, starting with 'I see, so I think'.",
+      "standards": ["3-LS4-1"],
+      "milestone": "Uses fossils as evidence of living things and places long ago."
+    },
+    {
+      "id": "g3-s03-l03-c2",
+      "prompt": "Draw two layers. Put shells in the bottom one and leaves and paw prints in the top one. Say: 'Tell me the story of this place from the beginning.'",
+      "lookFor": "First it was under water, and later it was land with plants and animals, because the bottom layer was laid down first.",
+      "ifNotYet": "Stack sheets of paper one at a time and ask which came first, then read the two dough layers again from the bottom up.",
+      "standards": ["3-LS4-1"],
+      "milestone": "Uses fossils as evidence of living things and places long ago."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-s03-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "What fossils tell us",
+        "instructions_parent": "Put the dough, the table and the reading away first. Your child works from memory; read a question aloud if that helps. In 5, check the order of the story as well as the places in it.",
+        "items": [
+          { "type": "problem", "text": "What is a fossil? Give two examples.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A footprint isn't part of an animal's body. Can it still be a fossil? What could it tell you?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why were there whale fossils in a desert?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "In one layer of rock there are fern leaves, a dragonfly wing and tree roots. Was this place a sea, a forest or a sandy desert when they lived? How do you know?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A cliff has three layers. The bottom layer has seashells, the middle has footprints of land animals, and the top has shark teeth. Tell the story of this place in order.", "answer": "lines", "lines": 3, "visual": { "kind": "table", "rows": [["Layer", "Fossils"], ["top", "shark teeth"], ["middle", "footprints of land animals"], ["bottom", "seashells"]] } },
+          { "type": "problem", "text": "Draw a fossil you would like to find. Write what it would tell you about the animal and about its place.", "answer": "space", "space": 1.8 },
+          { "type": "problem", "text": "Sam finds one seashell in his garden and says, \"This was once a sea!\" Is that enough evidence? What else should he look for?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "The ancient whales had back legs that were too small to walk on. What does that tell scientists about the ancestors of whales?", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Fossils are clues from long ago. They tell about the living thing, and about the place too.", "show": [{ "text": "who was here?" }, { "text": "what was it like?" }] },
+      {
+        "type": "choose",
+        "say": "You find fossils of coral, fish and sea snails in a dry field. What was this place long ago?",
+        "options": [{ "text": "a desert" }, { "text": "a forest" }, { "text": "a sea" }],
+        "answer": 2,
+        "hints": ["Where do all three of these live?", "Coral, fish and sea snails need salt water."]
+      },
+      {
+        "type": "sort",
+        "say": "What does each fossil tell you: this place was wet, or this place was dry land?",
+        "bins": [{ "text": "Under water" }, { "text": "Dry land" }],
+        "items": [
+          { "text": "shark tooth", "bin": 0 },
+          { "text": "tree stump with roots", "bin": 1 },
+          { "text": "starfish", "bin": 0 },
+          { "text": "wolf paw prints", "bin": 1 }
+        ],
+        "hints": ["Where would this living thing have been when it left its mark?", "Trees put down roots in soil. Sharks need the sea."]
+      },
+      {
+        "type": "choose",
+        "say": "Rock lies in three layers that have never been moved. Which layer is the oldest?",
+        "options": [{ "text": "the top one" }, { "text": "the bottom one" }, { "text": "they are all the same age" }],
+        "answer": 1,
+        "hints": ["Drop papers on a table one by one. Which got there first?", "New layers settle on top of old ones."]
+      },
+      {
+        "type": "choose",
+        "say": "Which of these could NOT be learned from a fossil footprint?",
+        "options": [{ "text": "how big the foot was" }, { "text": "that an animal walked here" }, { "text": "what color the animal was" }],
+        "answer": 2,
+        "hints": ["What can you see in a print pressed into mud?", "A print shows shape and size. What doesn't press into mud?"]
+      },
+      {
+        "type": "choose",
+        "say": "Whale fossils were found in a desert in Egypt. What is the best explanation?",
+        "options": [{ "text": "The desert was once under a sea" }, { "text": "The whales walked there" }, { "text": "People carried them there" }],
+        "answer": 0,
+        "hints": ["Sharks and sea turtles were found in the same rocks. What does that add?", "Hundreds of sea animals in one place means the sea was there."]
+      },
+      {
+        "type": "choose",
+        "say": "Someone finds one shell in a park. What should they do before saying it was once a sea?",
+        "options": [{ "text": "Nothing, one shell proves it" }, { "text": "Look for more sea fossils in the rock itself" }, { "text": "Paint the shell" }],
+        "answer": 1,
+        "hints": ["How else could one shell get to a park?", "Many clues are stronger than one."]
+      },
+      { "type": "done", "say": "You can read stories written in stone!", "offscreen": "Find a print outside, such as a paw print or a leaf in the concrete. Say what it tells you, and what it can't." }
+    ]
+  }
+}

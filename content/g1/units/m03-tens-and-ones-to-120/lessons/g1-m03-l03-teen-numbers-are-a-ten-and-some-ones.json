@@ -1,0 +1,159 @@
+{
+  "id": "g1-m03-l03",
+  "order": 3,
+  "title": "Teen numbers are a ten and some ones",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["1.NBT.B.2.b", "1.NBT.B.2.a"],
+  "objective": "Your child sees every number from 11 to 19 as one ten and 1 to 9 ones: 14 is a bundle of ten and 4 loose ones. They read the 1 in a teen number as one ten, and build, draw and write teen numbers from tens and ones.",
+  "objectiveChild": "I can show a teen number as one ten and some ones.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "An empty egg carton for 12 eggs",
+    "The bundles of ten and loose sticks from the last lesson",
+    "Two ten frames drawn on one sheet of paper",
+    "20 counters such as dried beans or buttons",
+    "Number cards 11 to 19 on index cards",
+    "A dish towel",
+    "Paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "teen number", "meaning": "A number from 11 to 19. It is one ten and some ones."},
+    {"word": "digit", "meaning": "One of the signs 0 to 9 that we use to write numbers. 14 has two digits."},
+    {"word": "ones place", "meaning": "The digit on the right. It tells how many loose ones."}
+  ],
+  "prerequisites": ["g1-m03-l02", "k3-m09-l03"],
+  "checks": [
+    {
+      "id": "g1-m03-l03-c1",
+      "prompt": "Say: 'Build 16 with bundles and loose sticks. How many tens and how many ones?'",
+      "lookFor": "1 bundle and 6 loose sticks, and says '1 ten and 6 ones'.",
+      "ifNotYet": "Build teen numbers on the two ten frames for a few days, always filling the top frame first, then switch back to sticks.",
+      "standards": ["1.NBT.B.2.b"],
+      "milestone": "All checks right on one day, building or naming the ten first."
+    },
+    {
+      "id": "g1-m03-l03-c2",
+      "prompt": "Write 13. Say: 'What does the 1 mean? What does the 3 mean?'",
+      "lookFor": "The 1 is one ten (a bundle of 10) and the 3 is 3 ones.",
+      "ifNotYet": "Lay a bundle under the 1 and 3 loose sticks under the 3 every time you write a teen number this week, then ask again.",
+      "standards": ["1.NBT.B.2.b", "1.NBT.B.2.a"],
+      "milestone": "All checks right on one day, building or naming the ten first."
+    },
+    {
+      "id": "g1-m03-l03-c3",
+      "prompt": "Say: '19 is 10 and how many more?'",
+      "lookFor": "9, said quickly or found by looking at the ones digit.",
+      "ifNotYet": "Play Teen Flash (in this lesson's hands-on activities) for a week, then ask again.",
+      "standards": ["1.NBT.B.2.b"],
+      "milestone": "All checks right on one day, building or naming the ten first."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-m03-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Teen numbers are a ten and some ones",
+        "instructions_parent": "Read each problem aloud. Your child writes each answer in the box or circles it. Bundles and sticks or a ten frame help; the pictures show a ten as a long stick and ones as small squares.",
+        "items": [
+          {"type": "problem", "text": "Mei has a sheet of 10 stickers and 3 loose stickers. How many stickers is that?", "answer": "box"},
+          {"type": "problem", "text": "10 and 7 more is what number?", "answer": "box"},
+          {"type": "problem", "text": "15 is a ten and how many ones?", "answer": "box"},
+          {"type": "problem", "text": "Darius has 19 toy cars. He parks 10 in his car case. How many cars are still out?", "answer": "box"},
+          {"type": "problem", "text": "Write the number for 1 ten and 8 ones.", "answer": "box", "visual": {"kind": "base-ten", "hundreds": 0, "tens": 1, "ones": 8}},
+          {"type": "problem", "text": "Write the number for 1 ten and 1 one.", "answer": "box", "visual": {"kind": "base-ten", "hundreds": 0, "tens": 1, "ones": 1}},
+          {"type": "equation", "expression": "10 + ___ = 16", "text": "Mei needs 16 cupcakes. A box holds 10. How many more cupcakes does she need?"},
+          {"type": "equation", "expression": "14 = 10 + ___", "text": "Fill in the blank."},
+          {"type": "choice", "text": "Which is a ten and 2 ones?", "choices": ["12", "21"]},
+          {"type": "problem", "text": "Darius has 1 bag of 10 marbles and 9 loose marbles. How many marbles does he have?", "answer": "box"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "A teen number is one ten and some ones.", "show": {"text": "14 = 10 + 4"}},
+      {
+        "type": "build",
+        "say": "Make 13. Fill one ten frame first.",
+        "target": 13,
+        "container": "double-ten-frame",
+        "item": "counter",
+        "hints": [
+          "Fill the first frame all the way. How many counters is that?",
+          "Now put loose ones in the other frame. Count on from your full ten as you put them in."
+        ],
+        "praise": "One full ten and 3 more ones. That is 13."
+      },
+      {
+        "type": "equation",
+        "say": "10 and 6 more makes what number?",
+        "a": 10,
+        "b": 6,
+        "op": "+",
+        "options": [15, 16, 61],
+        "answer": 16,
+        "hints": [
+          "Start at 10 and count on 6, a finger for each.",
+          "A ten and 6 ones. Which teen number has a 6 on the right?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "18 is 10 and how many more?",
+        "a": 10,
+        "b": 8,
+        "op": "+",
+        "unknown": "b",
+        "options": [1, 8, 18],
+        "answer": 8,
+        "hints": [
+          "Say 10, then count on to 18. How many numbers did you say after 10?",
+          "Look at the digit on the right of 18. What does it tell you?"
+        ],
+        "praise": "You saw the ones hiding in 18."
+      },
+      {
+        "type": "equation",
+        "say": "10 and 9 more makes what number?",
+        "a": 10,
+        "b": 9,
+        "op": "+",
+        "options": [19, 20, 91],
+        "answer": 19,
+        "hints": [
+          "Start at 10 and count on 9. What do you land on?",
+          "A ten and 9 ones. Which number starts with 1 for the ten and has 9 on the right?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number is a ten and 2 ones?",
+        "options": [{"text": "12"}, {"text": "21"}, {"text": "3"}],
+        "answer": 0,
+        "hints": [
+          "Start at 10 and count on 2 ones. Where do you land?",
+          "In a teen number, the ten is written first as a 1. Which number starts with 1?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many ones does 17 have, after its ten?",
+        "options": [{"text": "7"}, {"text": "1"}, {"text": "17"}],
+        "answer": 0,
+        "hints": [
+          "Think of 17 sticks: one bundle of ten and some loose sticks. How many are loose?",
+          "Look at the digit on the right of 17. That digit tells the ones."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found the ten in every teen number.",
+        "offscreen": "Count out 15 spoons or socks. Make a group of ten, then count the extras. How many tens and how many ones?"
+      }
+    ]
+  }
+}

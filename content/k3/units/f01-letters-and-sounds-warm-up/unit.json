@@ -1,0 +1,127 @@
+{
+  "id": "k3-f01",
+  "number": 11,
+  "title": "Letters and Sounds Warm-Up",
+  "theme": "Phonics and Word Reading",
+  "weeks": [1, 2, 3],
+  "lessons": ["k3-f01-l01", "k3-f01-l02", "k3-f01-l03", "k3-f01-l04", "k3-f01-l05"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "k3-f01-check-01",
+      "prompt": "Show 10 uppercase cards one at a time: E, J, Q, M, B, R, G, Y, W, H. 'What letter is this?'",
+      "lookFor": "E, J, Q, M, B, R, G, Y, W, H. Write down the letters your child missed.",
+      "ifNotYet": "Revisit k3-f01-l01. Play: Letter cards (k3-pr-letter-cards) memory match: uppercase with lowercase. Alphabet chart (k3-pr-alphabet-chart) I-spy: 'I spy the letter that comes after m.' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.1.d"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f01-l01"]
+    },
+    {
+      "id": "k3-f01-check-03",
+      "prompt": "Show m, s, t, b, f, p, n, d. 'What sound does this letter make?'",
+      "lookFor": "/m/ /s/ /t/ /b/ /f/ /p/ /n/ /d/. Note any sound your child adds 'uh' to; that's fine for now, but clip it when you model.",
+      "ifNotYet": "Revisit k3-f01-l02. Play: Letter sound flash (k3-pr-letter-cards): three cards a day, say the sound and a word that starts with it. Sound hunt: find something in the house for each letter card. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.3.a"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f01-l02"]
+    },
+    {
+      "id": "k3-f01-check-05",
+      "prompt": "Show a, e, i, o, u. 'These are vowels. What is the short sound for each one?'",
+      "lookFor": "/a/ (apple), /e/ (egg), /i/ (igloo), /o/ (octopus), /u/ (umbrella).",
+      "ifNotYet": "Revisit k3-f01-l03. Play: Build and read words with letter tiles (k3-pr-letter-tiles), vowels in red; change only the vowel. Read word cards (k3-pr-word-cards) for the vowel that's wobbly, then match them to picture cards. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.3.b"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f01-l03"]
+    },
+    {
+      "id": "k3-f01-check-07",
+      "prompt": "'Do these rhyme? cat, hat... sun, sock... bug, rug... pig, pen.'",
+      "lookFor": "Yes, no, yes, no.",
+      "ifNotYet": "Revisit k3-f01-l04. Play: Rhyme or not? Say two words; thumbs up if they rhyme. Then make silly rhymes for family names. Rhyme cards (k3-pr-syllable-rhyme-cards) memory game. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.2.a"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f01-l04"]
+    },
+    {
+      "id": "k3-f01-check-09",
+      "prompt": "'Clap the parts in these words: dinosaur... pencil... cat.'",
+      "lookFor": "3 (di-no-saur), 2 (pen-cil), 1 (cat).",
+      "ifNotYet": "Revisit k3-f01-l05. Play: Clap, stomp or jump the syllables in names, foods and animals. Robot talk: say a word in syllable parts (ba-na-na), your child blends it. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.2.b"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f01-l05"]
+    },
+    {
+      "id": "k3-f01-check-02",
+      "prompt": "Show 10 lowercase cards: b, d, p, q, g, a, e, l, n, y. 'What letter is this?'",
+      "lookFor": "b, d, p, q, g, a, e, l, n, y.",
+      "ifNotYet": "Revisit k3-f01-l01. Play: Letter cards (k3-pr-letter-cards) memory match: uppercase with lowercase. Alphabet chart (k3-pr-alphabet-chart) I-spy: 'I spy the letter that comes after m.' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.1.d"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f01-l01"]
+    },
+    {
+      "id": "k3-f01-check-04",
+      "prompt": "Show g, h, j, k, l, r, v, w, c, z. 'What sound?'",
+      "lookFor": "/g/ /h/ /j/ /k/ /l/ /r/ /v/ /w/ /k/ (c) /z/.",
+      "ifNotYet": "Revisit k3-f01-l02. Play: Letter sound flash (k3-pr-letter-cards): three cards a day, say the sound and a word that starts with it. Sound hunt: find something in the house for each letter card. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.3.a"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f01-l02"]
+    },
+    {
+      "id": "k3-f01-check-06",
+      "prompt": "Picture cards apple, egg, octopus. 'Which picture starts with /o/?' Then: '...with /a/?'",
+      "lookFor": "Octopus; apple.",
+      "ifNotYet": "Revisit k3-f01-l03. Play: Build and read words with letter tiles (k3-pr-letter-tiles), vowels in red; change only the vowel. Read word cards (k3-pr-word-cards) for the vowel that's wobbly, then match them to picture cards. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.3.b"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f01-l03"]
+    },
+    {
+      "id": "k3-f01-check-08",
+      "prompt": "'Tell me a word that rhymes with bug. Silly words count!'",
+      "lookFor": "Any word ending in -ug: rug, mug, hug, tug, zug.",
+      "ifNotYet": "Revisit k3-f01-l04. Play: Rhyme or not? Say two words; thumbs up if they rhyme. Then make silly rhymes for family names. Rhyme cards (k3-pr-syllable-rhyme-cards) memory game. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.2.a"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f01-l04"]
+    },
+    {
+      "id": "k3-f01-check-10",
+      "prompt": "Robot talk: 'Wa... ter... mel... on. What word did the robot say?' Then 'but... ter... fly.'",
+      "lookFor": "Watermelon; butterfly.",
+      "ifNotYet": "Revisit k3-f01-l05. Play: Clap, stomp or jump the syllables in names, foods and animals. Robot talk: say a word in syllable parts (ba-na-na), your child blends it. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.2.b"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f01-l05"]
+    },
+    {
+      "id": "k3-f01-check-m1",
+      "prompt": "'Do sun and fun rhyme?' Then lay out letter cards s, f, m. 'Which letter does fun start with?'",
+      "lookFor": "Yes; f. Does your child say fun slowly to hear the start?",
+      "ifNotYet": "Revisit k3-f01-l02, k3-f01-l04. Play: Rhyme and find: say two rhyming words, then your child finds the first letter of one of them. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["RF.K.2.a", "RF.K.3.a"],
+      "lessons": ["k3-f01-l02", "k3-f01-l04"]
+    },
+    {
+      "id": "k3-f01-check-m2",
+      "prompt": "Show the uppercase card B. 'What letter is this?' Then: 'Butterfly starts with it. Clap the parts in butterfly.'",
+      "lookFor": "B; but-ter-fly, 3 claps. Does your child clap once for each part, not once for each sound?",
+      "ifNotYet": "Revisit k3-f01-l01, k3-f01-l05. Play: Letter and clap: name a letter card, then clap the parts of a long word that starts with it. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["RF.K.2.b", "RF.K.1.d"],
+      "lessons": ["k3-f01-l01", "k3-f01-l05"]
+    }
+  ],
+  "manipulativePdfs": [
+    "printables/pdf/k3-pr-letter-cards.pdf",
+    "printables/pdf/k3-pr-alphabet-chart.pdf",
+    "printables/pdf/k3-pr-picture-cards.pdf",
+    "printables/pdf/k3-pr-syllable-rhyme-cards.pdf"
+  ]
+}

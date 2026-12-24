@@ -1,0 +1,134 @@
+{
+  "id": "g3-f01-l02",
+  "order": 2,
+  "title": "Suffixes that change meaning",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.3.3.a", "RF.3.3.c"],
+  "objective": "Your child identifies the common suffixes -ful (full of), -less (without), -ness (being), -ly (in a way), -er and -or (a person who) and -y (full of or having), and uses them to explain words such as fearless, kindness, sailor and rainy. Your child finds the base word even when its spelling changed (happiness from happy), and reads longer words built from a prefix, a base word and a suffix, such as unhelpful and carelessly, one part at a time.",
+  "objectiveChild": "I can find a suffix, tell what it means, and read long words made of a prefix, a base word and a suffix.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The base word cards and the un card from lesson 1",
+    "Index cards for suffix cards and new base word cards, about 30",
+    "Paper strips, about 8",
+    "Tape",
+    "A pencil with an eraser",
+    "Two colors of crayon"
+  ],
+  "vocabulary": [
+    {"word": "suffix", "meaning": "A word part added to the end of a word that changes its meaning, like less in careless."},
+    {"word": "base word", "meaning": "The word you have left when you take off a prefix or a suffix, like care in careless."},
+    {"word": "syllable", "meaning": "A part of a word with one vowel sound, like help and ful in helpful."}
+  ],
+  "prerequisites": ["g3-f01-l01", "g2-f02-l04"],
+  "checks": [
+    {
+      "id": "g3-f01-l02-c1",
+      "prompt": "Write in a column: fearless, kindness, sailor, rainy. 'Read each word. Show me the suffix and tell me what the whole word means.'",
+      "lookFor": "All four read correctly. Fearless means without fear, kindness means being kind, sailor means a person who sails, rainy means full of rain or having rain.",
+      "ifNotYet": "Put the suffix cards meaning side up. Your child covers the suffix, reads the base word, then reads the suffix card's meaning and says the whole meaning. Practice four words a day for about a week.",
+      "standards": ["RF.3.3.a"],
+      "milestone": "Secure: 4 of 4 read and explained without a hint."
+    },
+    {
+      "id": "g3-f01-l02-c2",
+      "prompt": "Write: unhelpful, carelessly, happiness. 'Draw a line between the parts. Then read each word.'",
+      "lookFor": "un | help | ful, care | less | ly, happi | ness (or happy and ness), each read smoothly as a whole word. For happiness, your child says the base word is happy.",
+      "ifNotYet": "Highlight the prefix in one color and the suffix in another, so the base word stands alone in the middle. Your child reads the middle first, then adds one part at a time. Do two words a day for a week.",
+      "standards": ["RF.3.3.c", "RF.3.3.a"],
+      "milestone": "Secure: all three split and read without a hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-f01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Suffixes that change meaning",
+        "instructions_parent": "Read any sentence aloud. For 1 to 6, your child circles the suffix and writes what the word means. For 7 and 8 they draw lines between the parts and read the word to you. For 9 and 10, say \"careless\", then \"happiness\"; your child writes each word.",
+        "items": [
+          {"type": "problem", "text": "The nurse told Keiko, \"This shot will be **painless**.\" What does painless mean?", "answer": "box", "box_width": 3.4},
+          {"type": "problem", "text": "sickness", "answer": "box", "big": true, "box_width": 3.4},
+          {"type": "problem", "text": "Tomás wants to be a **sailor** like his uncle. What does sailor mean?", "answer": "box", "box_width": 3.4},
+          {"type": "problem", "text": "cloudy", "answer": "box", "big": true, "box_width": 3.4},
+          {"type": "problem", "text": "Nia felt **thankful** when a neighbor found her lost cat. What does thankful mean?", "answer": "box", "box_width": 3.4},
+          {"type": "problem", "text": "At the soccer game, Emeka's grandpa cheered **loudly**. What does loudly mean?", "answer": "box", "box_width": 3.4},
+          {"type": "oral", "text": "unfairness", "big": true},
+          {"type": "oral", "text": "thoughtfully", "big": true},
+          {"type": "problem", "text": "Spell the word your grown-up says.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Spell the word your grown-up says.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A suffix goes at the end of a word and changes what it means. Care plus less makes careless, which means without care.", "show": [{"text": "care"}, {"text": "less"}, {"text": "careless"}]},
+      {
+        "type": "choose",
+        "say": "What does the suffix in fearless mean?",
+        "options": [{"text": "without"}, {"text": "full of"}, {"text": "a person who"}],
+        "answer": 0,
+        "hints": ["Cover less. What word is left? Does a fearless person have lots of fear, or none?", "A fearless person is not scared at all. Which meaning means having none?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word means full of hope?",
+        "options": [{"text": "hopeless"}, {"text": "hoping"}, {"text": "hopeful"}],
+        "answer": 2,
+        "hints": ["Which suffix means full of?", "Less means without, so hopeless means without hope. Which suffix is left?"]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the words by their suffix.",
+        "bins": [{"text": "-ness"}, {"text": "-ly"}],
+        "items": [
+          {"text": "kindness", "bin": 0},
+          {"text": "darkness", "bin": 0},
+          {"text": "sadness", "bin": 0},
+          {"text": "quickly", "bin": 1},
+          {"text": "softly", "bin": 1},
+          {"text": "bravely", "bin": 1}
+        ],
+        "hints": ["Look at the last letters of each word. Do they spell ness or ly?", "Words with ness name a feeling or a way of being. Words with ly tell how something is done."]
+      },
+      {
+        "type": "choose",
+        "say": "Sam is a careful painter. What does painter mean?",
+        "options": [{"text": "full of paint"}, {"text": "a person who paints"}, {"text": "without paint"}],
+        "answer": 1,
+        "hints": ["Cover er. What is left? Is it a thing, or something you do?", "A teacher teaches and a baker bakes. What does a painter do?"]
+      },
+      {
+        "type": "choose",
+        "say": "Read the word happiness. What is its base word?",
+        "options": [{"text": "happen"}, {"text": "happy"}, {"text": "hip"}],
+        "answer": 1,
+        "hints": ["Take off the suffix ness. What letters are left?", "Before a suffix, a y at the end of a word often changes to i. Change the i back to y."]
+      },
+      {
+        "type": "choose",
+        "say": "Which word means in a way that is not kind?",
+        "options": [{"text": "unkindly"}, {"text": "kindness"}, {"text": "unkind"}],
+        "answer": 0,
+        "hints": ["You need a prefix that means not and a suffix that means in a way.", "Kindness has no prefix. Unkind has a prefix but no suffix. Which word has both?"]
+      },
+      {
+        "type": "order",
+        "say": "Put the parts of unhelpful in order.",
+        "items": [{"text": "un"}, {"text": "help"}, {"text": "ful"}],
+        "hints": ["Which part is the prefix? It goes first.", "The base word goes in the middle, and the suffix goes last."]
+      },
+      {
+        "type": "build-word",
+        "say": "Spell hopeless. Spell hope, then add the suffix less.",
+        "word": "hopeless",
+        "letters": ["h", "o", "p", "e", "l", "e", "s", "s", "a"],
+        "hints": ["Hope keeps its silent e before less, because less starts with a consonant.", "Spell h, o, p, e. Then l, e, double s."]
+      },
+      {"type": "done", "say": "You can use suffixes to read and explain long words! Now let's play away from the screen.", "offscreen": "Suffix detective: find three words at home that end in ful, less, ness or ly. Tell a grown-up the base word and what the whole word means."}
+    ]
+  }
+}

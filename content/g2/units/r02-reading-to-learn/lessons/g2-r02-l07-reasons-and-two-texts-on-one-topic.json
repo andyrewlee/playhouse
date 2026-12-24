@@ -1,0 +1,186 @@
+{
+  "id": "g2-r02-l07",
+  "order": 7,
+  "title": "Reasons and two texts on one topic",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.2.8", "RI.2.9"],
+  "objective": "Your child describes how the reasons in a text support the specific points an author makes, in two texts about trees. Then they compare and contrast the most important points of the two texts: what both authors say, and what only one of them says.",
+  "objectiveChild": "I can tell how an author's reasons support a point, and compare the most important points of two texts on the same topic.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The texts Trees Help People and Trees Are Homes in this lesson",
+    "Two hula hoops or two long pieces of yarn",
+    "Sticky notes",
+    "A pencil",
+    "Two paper plates",
+    "Eight pencils or craft sticks",
+    "Tape"
+  ],
+  "vocabulary": [
+    {"word": "point", "meaning": "An idea the author wants you to believe."},
+    {"word": "reason", "meaning": "A fact that tells why the point is true."},
+    {"word": "support", "meaning": "To hold something up. Reasons hold up a point, like legs hold up a table."},
+    {"word": "compare", "meaning": "To tell how two things are the same."},
+    {"word": "contrast", "meaning": "To tell how two things are different."},
+    {"word": "oxygen", "meaning": "A gas in the air that people and animals need to breathe."}
+  ],
+  "prerequisites": ["g2-r02-l06", "g2-r02-l02"],
+  "checks": [
+    {
+      "id": "g2-r02-l07-c1",
+      "prompt": "After reading Trees Help People, ask: 'What is the author's big point? What reasons does the author give? How does each reason support the point?'",
+      "lookFor": "The point: every town needs trees because trees help people. Reasons: trees keep us cool with shade; leaves give off oxygen that we breathe; trees give us food and wood. Your child explains that each reason is a way trees help people, so it shows the point is true.",
+      "ifNotYet": "Put the point on a paper plate (the tabletop) and ask 'Which sentences tell a way trees help people?' Put each reason on a sticky note under the plate as a table leg. Then ask the question again.",
+      "standards": ["RI.2.8"],
+      "milestone": "Names an author's point and explains how two or more reasons support it."
+    },
+    {
+      "id": "g2-r02-l07-c2",
+      "prompt": "Put the two texts side by side. Ask: 'What is the most important point of each text? How are the two texts the same? How are they different?'",
+      "lookFor": "Same: both say trees are important and we should take care of them or plant more. Different: Trees Help People is about how trees help people (shade, oxygen, food and wood); Trees Are Homes is about how trees help animals (homes and food).",
+      "ifNotYet": "Ask one narrow question at a time: 'Who does the first text say trees help? Who does the second text say trees help? What do both authors want us to do?'",
+      "standards": ["RI.2.9"],
+      "milestone": "Names one important point both texts share and one important way they differ."
+    },
+    {
+      "id": "g2-r02-l07-c3",
+      "prompt": "Ask: 'In Trees Are Homes, the author says we should take care of trees. Which reason do you think is strongest? Why?'",
+      "lookFor": "Any reason from the text (birds and squirrels nest in trees; woodpeckers, owls and raccoons live in holes in trees; insects and birds find food there; cutting a tree down takes away animals' homes), with an explanation of how it supports the point.",
+      "ifNotYet": "Reread one paragraph and ask 'Does this tell why we should take care of trees? How?'",
+      "standards": ["RI.2.8"],
+      "milestone": "Explains how a specific reason supports a specific point."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-r02-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Reasons and two texts on one topic",
+        "instructions_parent": "Your child reads Trees Are Homes aloud. Read each task aloud. Your child answers out loud and writes a few words on the line.",
+        "items": [
+          {"type": "passage", "part": "Trees Help People (by Nora)"},
+          {"type": "passage", "part": "Trees Are Homes (by Eli)"},
+          {"type": "problem", "text": "What is the point of Trees Help People?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Name the three reasons the author of Trees Help People gives.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What facts does Nora give to show that trees help us breathe?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What is the point of Trees Are Homes?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Name two reasons Eli gives.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Which reason in Trees Are Homes tells about animals that live inside trees?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Ingrid read only Trees Are Homes, and Ahanu read only Trees Help People. What important point would they both agree on?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Tariq says the two texts say the same thing. Is Tariq right? What is the most important difference?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Does either text say that trees give food? How is that the same and different in each one?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Yusuf wants to write to the town that every town needs trees. Write one more reason Yusuf could give.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read Trees Help People and Trees Are Homes together before this game. Your child finds the authors' points and reasons and compares the two texts.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "An author's point is an idea they want you to believe. Reasons hold up the point, like legs hold up a table.",
+        "show": {"picture": "tree"}
+      },
+      {
+        "type": "choose",
+        "say": "What is the big point of Trees Help People?",
+        "options": [
+          {"text": "Every town needs trees, because trees help people."},
+          {"text": "Trees are hard to climb."},
+          {"text": "Apples taste better than oranges."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Read the first sentence of Trees Help People. What does the author want you to believe?",
+          "The other paragraphs tell ways trees help people. Which choice fits over all of them?"
+        ],
+        "praise": "Yes. That is the point, and every paragraph gives a reason for it."
+      },
+      {
+        "type": "choose",
+        "say": "The author says trees keep us cool. Which reason supports that point?",
+        "options": [
+          {"text": "Wood is used to build houses."},
+          {"text": "Apples grow on trees."},
+          {"text": "The shade under a tree feels cooler than a sunny sidewalk."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which choice is about being cool or hot?",
+          "Wood and apples are things we use. Which one tells why trees keep us cool?"
+        ],
+        "praise": "Right. Shade is the reason trees keep us cool."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is a reason for the point: trees help us breathe?",
+        "options": [
+          {"text": "Leaves give off oxygen, the gas people need to breathe."},
+          {"text": "Squirrels make nests of leaves and twigs."},
+          {"text": "Trees can grow very tall."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Breathing is about air. Which sentence is about a gas in the air?",
+          "Squirrels and tall trees don't tell about breathing. Which sentence does?"
+        ],
+        "praise": "Yes. Oxygen from leaves supports the point that trees help us breathe."
+      },
+      {
+        "type": "choose",
+        "say": "What important point do both texts make?",
+        "options": [
+          {"text": "Woodpeckers peck holes in trees."},
+          {"text": "Trees are important, so we should care for them and plant more."},
+          {"text": "Wood is used to make paper."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Look at the end of each text. What does each author want us to do?",
+          "Woodpeckers are only in Trees Are Homes, and paper is only in Trees Help People. Which choice is in both?"
+        ],
+        "praise": "Right. Both authors say trees matter and we should take care of them."
+      },
+      {
+        "type": "choose",
+        "say": "How are the two texts different?",
+        "options": [
+          {"text": "One is about trees, and one is about flowers."},
+          {"text": "One tells how trees help people, and one tells how trees help animals."},
+          {"text": "One says to plant trees, and one says to cut them down."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Are both texts about trees? Then the first choice can't be right.",
+          "Who does Trees Help People talk about? Who does Trees Are Homes talk about?"
+        ],
+        "praise": "Yes. Same topic, but each one focuses on different living things."
+      },
+      {
+        "type": "sort",
+        "say": "Which text gives this reason? Sort them.",
+        "bins": [{"text": "Trees Help People"}, {"text": "Trees Are Homes"}],
+        "items": [
+          {"text": "Shade keeps a house cooler.", "bin": 0},
+          {"text": "Birds build nests on branches.", "bin": 1},
+          {"text": "Wood is used to make paper.", "bin": 0},
+          {"text": "Owls may move into old woodpecker holes.", "bin": 1}
+        ],
+        "hints": [
+          "Is the reason about how trees help people, or how trees help animals?",
+          "Shade and paper help people. Nests and holes help animals."
+        ],
+        "praise": "Nice work. You know which author gave which reason."
+      },
+      {
+        "type": "done",
+        "say": "You found points and reasons and compared two texts!",
+        "offscreen": "Find a tree outside. Tell your grown-up one way it helps people and one way it helps animals."
+      }
+    ]
+  }
+}

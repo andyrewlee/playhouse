@@ -1,0 +1,157 @@
+{
+  "id": "g7-m08-l03",
+  "order": 3,
+  "title": "Solving problems with circles",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.G.B.4", "MP4"],
+  "objective": "Your child solves real problems with circles: deciding whether a job needs the circumference or the area, finding the area and perimeter of semicircles and quarter circles, finding the area of a slice of a circle from the angle at its tip, finding the area of a ring, and working out how far a wheel rolls. They draw a sketch for each problem, label the radius, and check that each answer is about the right size.",
+  "objectiveChild": "I can decide whether a circle problem needs the circumference or the area, and solve problems with half circles, quarter circles, slices and wheels.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Two paper plates the same size, or two paper circles traced from a dinner plate",
+    "A bowl or jar lid smaller than the plate",
+    "A piece of string about 1 meter long",
+    "Five scraps of paper",
+    "Scissors",
+    "A ruler",
+    "A protractor",
+    "Colored pencils",
+    "Paper and a pencil",
+    "A calculator"
+  ],
+  "vocabulary": [
+    {"word": "semicircle", "meaning": "Half of a circle, cut along a diameter."},
+    {"word": "quarter circle", "meaning": "One fourth of a circle, cut along two radii that make a right angle."},
+    {"word": "arc", "meaning": "A curved part of a circle's edge."},
+    {"word": "sector", "meaning": "A slice of a circle between two radii, like a slice of pizza."},
+    {"word": "central angle", "meaning": "The angle at the center of a circle between two radii. A full circle is 360 degrees."}
+  ],
+  "prerequisites": ["g7-m08-l02"],
+  "checks": [
+    {
+      "id": "g7-m08-l03-c1",
+      "prompt": "Say: 'A garden is a semicircle with a straight side 10 meters long. How much fence goes all the way around it? How much soil covers it, in square meters?'",
+      "lookFor": "Fence: the curve is half of 10π, about 15.7 m, plus the 10 m straight side, about 25.7 m. Soil: half of 25π, about 39.25 square meters. Your child finds the radius (5 m) and remembers the straight side.",
+      "ifNotYet": "Cut a paper plate in half and run a finger around the whole edge of one half, naming the curve and the straight side. Do one half or quarter circle a day for a week, finding the perimeter and the area each time, then ask again.",
+      "standards": ["7.G.B.4", "MP4"],
+      "milestone": "All checks right on one day, with a labeled sketch for each."
+    },
+    {
+      "id": "g7-m08-l03-c2",
+      "prompt": "Say: 'A pizza with a 14-inch diameter is cut into 8 equal slices from the center. What angle is at the tip of each slice? What is the area of one slice?'",
+      "lookFor": "360 ÷ 8 = 45 degrees. The whole pizza is 49π, about 153.86 square inches, so one slice is about 19.23 square inches. (With 22/7, 154 ÷ 8 = 19.25.)",
+      "ifNotYet": "Fold a paper circle into 8 equal slices and write the angle on one slice. Ask 'What fraction of the whole is one slice?' before finding any area. Do one slicing problem a day for a week, then ask again.",
+      "standards": ["7.G.B.4"],
+      "milestone": "All checks right on one day, with a labeled sketch for each."
+    },
+    {
+      "id": "g7-m08-l03-c3",
+      "prompt": "Say: 'A bike wheel has a diameter of 70 cm. How far does the bike go in 500 turns of the wheel, in meters?'",
+      "lookFor": "One turn is 70π, about 219.8 cm. 500 turns is about 109,900 cm, which is about 1,099 meters. Your child uses the circumference, not the area, and converts centimeters to meters.",
+      "ifNotYet": "Roll a can one full turn along paper and measure, then compare with π times its diameter. Ask 'One turn goes how far? So 10 turns?' Do one wheel problem a day for a week, then ask again.",
+      "standards": ["7.G.B.4", "MP4"],
+      "milestone": "All checks right on one day, with a labeled sketch for each."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m08-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Solving problems with circles",
+        "instructions_parent": "Use 3.14 for π. Your child sketches each shape in the work space, labels the radius, and says \"around\" or \"inside\" before working.",
+        "items": [
+          {"type": "problem", "text": "A semicircle has a diameter of 20 cm. Find its area and its perimeter.", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "A quarter circle has a radius of 10 inches. Find its area and its perimeter.", "answer": "lines", "lines": 1, "work": 0.8},
+          {"type": "problem", "text": "A slice of a circle with a radius of 8 cm has a 45 degree angle at its tip. What is its area?", "answer": "box", "work": 0.8, "box_width": 2.2},
+          {"type": "problem", "text": "The Okafor family's round tabletop has a diameter of 1.2 m. How much edging goes around it? What is the area of the top?", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "The largest possible circle is cut out of a square of paper with sides of 10 cm. How much paper is left over?", "answer": "box", "work": 0.8, "box_width": 2.2},
+          {"type": "problem", "text": "Hiro's family pond has a radius of 3 m. A gravel path 2 m wide goes all around it. What is the area of the path?", "answer": "box", "work": 0.8, "box_width": 2.2},
+          {"type": "problem", "text": "Dmitri's unicycle wheel has a diameter of 50 cm. How far does the unicycle roll in 200 turns, in meters?", "answer": "box", "work": 0.6, "box_width": 2.2},
+          {"type": "problem", "text": "A running track has two straight sides of 80 m and two semicircle ends, each with a diameter of 50 m. How long is one lap?", "answer": "box", "work": 0.8, "box_width": 2.2},
+          {"type": "problem", "text": "A window is a rectangle 4 ft wide and 5 ft tall with a semicircle on top whose diameter is the 4 ft top edge. How much glass does the window need?", "answer": "box", "work": 0.8, "box_width": 2.2},
+          {"type": "problem", "text": "A clock's minute hand is 12 cm long. How far does its tip travel in 15 minutes? In an hour?", "answer": "lines", "lines": 1, "work": 0.6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Half a circle has half the area and half the curved edge. A slice with a 90 degree angle at its tip is one quarter of the circle, because a full turn is 360 degrees.", "show": [{"text": "semicircle area = 1/2 × π × r × r"}, {"text": "slice = (angle ÷ 360) of the circle"}]},
+      {
+        "type": "sort",
+        "say": "Does each job need the circumference or the area?",
+        "bins": [{"text": "circumference: the distance around"}, {"text": "area: the space inside"}],
+        "items": [
+          {"text": "fence around a round garden", "bin": 0},
+          {"text": "ribbon around a round cake tin", "bin": 0},
+          {"text": "how far a wheel rolls in one turn", "bin": 0},
+          {"text": "grass seed for a round lawn", "bin": 1},
+          {"text": "paint for a round tabletop", "bin": 1},
+          {"text": "glass for a round window", "bin": 1}
+        ],
+        "hints": [
+          "Is the job about the edge of the circle or the inside of it?",
+          "Fences, ribbons and rolling go along the edge. Seed, paint and glass cover the inside."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A semicircle has a diameter of 10 centimeters. What is its area?",
+        "options": [{"text": "78.5 square centimeters"}, {"text": "39.25 square centimeters"}, {"text": "157 square centimeters"}],
+        "answer": 1,
+        "hints": [
+          "What is the radius? What would the whole circle's area be?",
+          "A semicircle is half of the circle. Take half of the whole circle's area."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is the perimeter of that semicircle with a diameter of 10 centimeters?",
+        "options": [{"text": "25.7 centimeters"}, {"text": "15.7 centimeters"}, {"text": "31.4 centimeters"}],
+        "answer": 0,
+        "hints": [
+          "The perimeter goes all the way around the shape. Which two parts make up its edge?",
+          "The curved part is half of the full circumference. Then add the straight side."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A slice is cut from the center of a circle with an angle of 120 degrees at its tip. What fraction of the circle is the slice?",
+        "options": [{"text": "1/4"}, {"text": "1/120"}, {"text": "1/3"}],
+        "answer": 2,
+        "hints": [
+          "How many degrees are in a full turn around the center?",
+          "Write the slice's angle over the full turn and simplify the fraction."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A wheel has a diameter of 50 centimeters. How far does it roll in 10 turns?",
+        "options": [{"text": "157 centimeters"}, {"text": "500 centimeters"}, {"text": "1,570 centimeters"}],
+        "answer": 2,
+        "hints": [
+          "How far does the wheel roll in one turn? Is that its circumference or its area?",
+          "Find 3.14 × 50 for one turn, then multiply by the number of turns."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A round pond with a radius of 3 meters has a path 2 meters wide all around it. What is the area of the path?",
+        "options": [{"text": "about 50.24 square meters"}, {"text": "about 78.5 square meters"}, {"text": "about 12.56 square meters"}],
+        "answer": 0,
+        "hints": [
+          "Picture a big circle of pond and path together, with the pond cut out. What is the big circle's radius?",
+          "Find the area of the big circle and the area of the pond, then subtract."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You chose between circumference and area and solved problems with half circles, slices, rings and wheels.",
+        "offscreen": "Look for a half circle or a quarter circle at home or outside, such as an arched window or a rounded table end. Measure it and find its area and its perimeter."
+      }
+    ]
+  }
+}

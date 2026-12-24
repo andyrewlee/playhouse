@@ -1,0 +1,128 @@
+{
+  "id": "g2-l01-l06",
+  "order": 6,
+  "title": "Spelling patterns and the dictionary",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.2.2.d", "L.2.2.e"],
+  "objective": "Your child uses spelling patterns they have learned to spell new words: -dge after a short vowel and -ge after a long vowel (badge, cage), -tch after a short vowel (catch), -ck after a short vowel (duck), oi in the middle and oy at the end (boil, boy), ai in the middle and ay at the end (rain, play). Your child also checks and corrects spellings in a beginning dictionary, using ABC order and guide words.",
+  "objectiveChild": "I can use spelling patterns to spell new words and check my spelling in a dictionary.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A beginning dictionary or children's dictionary",
+    "About 25 index cards or paper squares",
+    "A marker",
+    "A coin",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "spelling pattern", "meaning": "A way of spelling a sound that shows up in many words, like ay at the end of day, play and stay."},
+    {"word": "dictionary", "meaning": "A book of words in ABC order that shows how to spell each word and what it means."},
+    {"word": "ABC order", "meaning": "Putting words in the order of the alphabet, by the first letter, then the second letter if the first ones match."},
+    {"word": "guide words", "meaning": "The two words at the top of a dictionary page: the first and last words on that page."}
+  ],
+  "prerequisites": ["g2-l01-l05", "g2-f01-l04"],
+  "checks": [
+    {
+      "id": "g2-l01-l06-c1",
+      "prompt": "Say: 'Use the patterns to spell these new words: hedge, stage, coin, enjoy, patch.' Say each word, then a sentence with it.",
+      "lookFor": "hedge, stage, coin, enjoy, patch: 4 or 5 of 5, with -dge, -ge, oi, oy and -tch in the right places.",
+      "ifNotYet": "Play Pattern sort for a few days with one pattern pair at a time (dge and ge first), saying the vowel sound before each word.",
+      "standards": ["L.2.2.d"],
+      "milestone": "Secure: 4 or 5 of 5 spelled with the right pattern."
+    },
+    {
+      "id": "g2-l01-l06-c2",
+      "prompt": "Write the word 'nois' on paper. Say: 'Someone spelled noise like this. Use the dictionary to check it and fix it.' Watch how your child looks it up.",
+      "lookFor": "Your child turns to the n section, uses the guide words to find the page, finds noise and writes it correctly.",
+      "ifNotYet": "Play Guide Word Dash for a few days, starting with finding the right letter section, then the right page with guide words.",
+      "standards": ["L.2.2.e"],
+      "milestone": "Secure: finds the word using ABC order and guide words, and corrects the spelling."
+    },
+    {
+      "id": "g2-l01-l06-c3",
+      "prompt": "Say: 'Put these words in ABC order the way a dictionary would: boy, back, bird, bus.'",
+      "lookFor": "back, bird, boy, bus. Your child explains they looked at the second letter because the first letters match.",
+      "ifNotYet": "Put the alphabet in front of your child and sort three words at a time by the second letter for a few days.",
+      "standards": ["L.2.2.e"],
+      "milestone": "Secure: all four in order with a reason about the second letter."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-l01-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Spelling patterns and the dictionary",
+        "instructions_parent": "Read each problem aloud. Your child writes each answer. Have a children's dictionary on hand for problems 9 and 10.",
+        "items": [
+          {"type": "problem", "text": "Spell the word that rhymes with day: Nadia asked her friend to come over and pl___.", "answer": "none"},
+          {"type": "problem", "text": "Yusuf filled the flower pot with s___l before he planted the seeds.", "answer": "none"},
+          {"type": "problem", "text": "**dge** or **ge**? A sheriff wears a ______.", "answer": "none"},
+          {"type": "problem", "text": "**dge** or **ge**? The parrot sat in its ______.", "answer": "none"},
+          {"type": "problem", "text": "**tch** or **ch**? Grandma lit the birthday candles with a ______.", "answer": "none"},
+          {"type": "problem", "text": "Spell the word that rhymes with boy and means feeling very happy: ______", "answer": "none"},
+          {"type": "problem", "text": "Put these in ABC order: lamp, kite, nest, moon.\n____  ____  ____  ____", "answer": "none"},
+          {"type": "problem", "text": "Put these in ABC order: sock, sand, sun, seed.\n____  ____  ____  ____", "answer": "none"},
+          {"type": "choice", "text": "The guide words are **pail** and **plum**. Is **pie** on this page?", "choices": ["yes", "no"]},
+          {"type": "problem", "text": "Look up one word from today in the dictionary and write the meaning in your own words.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "After a short vowel, we often add a helper letter: badge, catch, duck. After a long vowel, we don't: cage, coach, cake.", "show": {"text": "badge and cage"}},
+      {
+        "type": "sort",
+        "say": "Which ending fits? Short vowel words take dge. Long vowel words take ge.",
+        "bins": [{"text": "dge"}, {"text": "ge"}],
+        "items": [{"text": "ba__ (a sheriff's star)", "bin": 0}, {"text": "pa__ (in a book)", "bin": 1}, {"text": "e__ (of the table)", "bin": 0}, {"text": "hu__ (very big)", "bin": 1}, {"text": "bri__ (over a river)", "bin": 0}, {"text": "ca__ (for a bird)", "bin": 1}],
+        "hints": ["Say each word out loud. Is the vowel short, like in hat, or long, like in hay?", "Badge, edge and bridge have short vowels. Which other words sound short like them?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which spelling is right? I found a shiny ___ under the couch.",
+        "options": [{"text": "coyn"}, {"text": "coin"}],
+        "answer": 1,
+        "hints": ["Is the oi sound in the middle of the word or at the end?", "In the middle of a word we usually write oi, like boil and soil. Which choice uses it?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which spelling is right? My new ___ is a red truck.",
+        "options": [{"text": "toy"}, {"text": "toi"}],
+        "answer": 0,
+        "hints": ["Is the oy sound in the middle or at the end of this word?", "At the end of a word we usually write oy, like boy. Which choice uses it?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which spelling is right? Throw the ball and I will ___ it.",
+        "options": [{"text": "cach"}, {"text": "caech"}, {"text": "catch"}],
+        "answer": 2,
+        "hints": ["Is the a in this word short or long?", "After a short vowel, the ch sound often gets a t helper, like in match. Which choice has it?"]
+      },
+      {
+        "type": "order",
+        "say": "Put the words in ABC order, the way a dictionary does.",
+        "items": [{"text": "back"}, {"text": "bird"}, {"text": "boy"}, {"text": "bus"}],
+        "hints": ["All the words start with b. Which letter do you look at next?", "Look at the second letters: a, i, o, u. Which comes first in the alphabet?"]
+      },
+      {
+        "type": "choose",
+        "say": "The guide words on a dictionary page are boil and bridge. Which word is on this page?",
+        "options": [{"text": "bake"}, {"text": "cat"}, {"text": "boy"}],
+        "answer": 2,
+        "hints": ["A word on this page comes after boil and before bridge in ABC order. Does cat start with b?", "Bake starts b-a, which comes before b-o. Which word is left?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word would you find first in the dictionary?",
+        "options": [{"text": "duck"}, {"text": "dish"}, {"text": "dog"}],
+        "answer": 1,
+        "hints": ["They all start with d. Look at the second letter of each.", "The second letters are u, o and i. Which comes first in the alphabet?"]
+      },
+      {"type": "done", "say": "You spelled new words with patterns and checked them like a dictionary detective!", "offscreen": "Pick a word from today you weren't sure how to spell, and look it up together in the dictionary. Read its meaning too."}
+    ]
+  }
+}

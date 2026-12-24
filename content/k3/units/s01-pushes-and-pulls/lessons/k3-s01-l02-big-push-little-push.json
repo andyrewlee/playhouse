@@ -1,0 +1,113 @@
+{
+  "id": "k3-s01-l02",
+  "order": 2,
+  "title": "Big push, little push",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["K-PS2-1"],
+  "objective": "Your child gives the same toy car little, medium and big pushes from the same line and compares where it stops. They find the pattern that a bigger push makes it go faster and farther, and begin to keep everything else the same in a test.",
+  "objectiveChild": "I can show what a little push does and what a big push does.",
+  "durationMin": 19,
+  "sessions": 2,
+  "materials": [
+    "A toy car that rolls easily",
+    "Tape",
+    "Three small markers, such as a button, a block and a spoon",
+    "Two straws",
+    "A cotton ball",
+    "Six bottle caps",
+    "Paper and crayons"
+  ],
+  "vocabulary": [
+    { "word": "strong", "meaning": "With a lot of power, like a big push." },
+    { "word": "gentle", "meaning": "Soft and light, like a little push." },
+    { "word": "farther", "meaning": "A longer way away." },
+    { "word": "test", "meaning": "Something you try to find out what happens." }
+  ],
+  "prerequisites": ["k3-s01-l01"],
+  "checks": [
+    {
+      "id": "k3-s01-l02-c1",
+      "prompt": "Put a toy car on a line. Say: 'Make it stop close to the line. Now make it go far. What did you change?'",
+      "lookFor": "Uses a little push and then a bigger one, and says that the push was bigger or harder.",
+      "ifNotYet": "Do one tiny and one giant push each day and stand at both stopping places. Ask, 'Which push sent it here?' Then ask again.",
+      "standards": ["K-PS2-1"],
+      "milestone": "Compares what little and big pushes do."
+    },
+    {
+      "id": "k3-s01-l02-c2",
+      "prompt": "Say: 'I'll push the car hard, and I'll push this sock just a little. The car goes farther. Is that a fair way to find out about big and little pushes?'",
+      "lookFor": "Says no, or 'use the car both times', because the toys are different too.",
+      "ifNotYet": "Do it. Then ask, 'Did it go farther because of the push or because of the wheels? Can we tell?' Try it again with the same car both times.",
+      "standards": ["K-PS2-1"],
+      "milestone": "Compares what little and big pushes do."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-s01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Big push, little push",
+        "instructions_parent": "Read each one aloud. Your child points, circles or draws. For number 5, write down what they say in their own words.",
+        "items": [
+          { "type": "oral", "text": "Show me a little push on the table with one finger. Now show me a big push." },
+          { "type": "problem", "text": "Two cars started at the same line. Circle the car that had the bigger push.", "answer": "none", "visual": { "kind": "figure", "width": 6, "height": 1.7, "shapes": [
+            { "line": [0.4, 0, 0.4, 1.7], "width": 3 },
+            { "line": [0.45, 1.05, 1.5, 1.05], "dash": true }, { "rect": [1.5, 1.15, 0.7, 0.2], "fill": "yellow" }, { "rect": [1.65, 1.35, 0.4, 0.17], "fill": "yellow" }, { "circle": [1.67, 1.13, 0.09], "fill": "dark" }, { "circle": [2.03, 1.13, 0.09], "fill": "dark" },
+            { "line": [0.45, 0.15, 4.8, 0.15], "dash": true }, { "rect": [4.8, 0.25, 0.7, 0.2], "fill": "water" }, { "rect": [4.95, 0.45, 0.4, 0.17], "fill": "water" }, { "circle": [4.97, 0.23, 0.09], "fill": "dark" }, { "circle": [5.33, 0.23, 0.09], "fill": "dark" } ] } },
+          { "type": "choice", "text": "Which push should you use to roll a ball gently to a baby?", "choices": ["a little push", "a big push"] },
+          { "type": "problem", "text": "Draw what happens to a toy car after a tiny push, and after a giant push.", "answer": "space", "space": 1.25 },
+          { "type": "problem", "text": "Lena pushes her brother on a swing. He says, \"Higher!\" What should Lena change? Why?", "answer": "lines", "lines": 1 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 5,
+    "screens": [
+      { "type": "show", "say": "A push can be little or big. Let's see what each one does.", "show": [{ "picture": "small-mouse" }, { "picture": "big-elephant" }] },
+      {
+        "type": "choose",
+        "say": "Same ball. Same floor. Which push makes it go farther?",
+        "options": [{ "text": "big push" }, { "text": "little push" }],
+        "answer": 0,
+        "hints": ["Think of kicking a ball softly and kicking it hard.", "A stronger push makes a faster start. Which push is stronger?"]
+      },
+      {
+        "type": "choose",
+        "say": "You gave a toy car a tiny push. How did it go?",
+        "options": [{ "picture": "fast-cheetah" }, { "picture": "slow-snail" }],
+        "answer": 1,
+        "hints": ["Does a tiny push make a fast start or a slow one?", "Which animal is slow?"]
+      },
+      {
+        "type": "order",
+        "say": "Three pushes on the same car. Put them in order, from the one that sends it the least far to the one that sends it farthest.",
+        "items": [{ "text": "tiny push" }, { "text": "medium push" }, { "text": "giant push" }],
+        "hints": ["Which push would hardly move the car?", "Start with the smallest push and end with the biggest."]
+      },
+      {
+        "type": "choose",
+        "say": "The ball rolled right past your friend. Next time, what kind of push will help it stop closer?",
+        "options": [{ "text": "a harder push" }, { "text": "the same push" }, { "text": "a softer push" }],
+        "answer": 2,
+        "hints": ["Did the ball go too far, or not far enough?", "It went too far. Do you need more push or less?"]
+      },
+      {
+        "type": "choose",
+        "say": "You are testing big pushes and little pushes on a car. What should you use for the second push?",
+        "options": [{ "picture": "sock" }, { "picture": "car" }, { "picture": "balloon" }],
+        "answer": 1,
+        "hints": ["The first push was on a car. What makes it fair?", "Keep the toy the same, so only the push changes."]
+      },
+      {
+        "type": "choose",
+        "say": "Two friends pull the same sled. Sam gives a gentle tug. Ana gives a strong tug. Whose tug makes it start faster?",
+        "options": [{ "text": "Sam's gentle tug" }, { "text": "Ana's strong tug" }],
+        "answer": 1,
+        "hints": ["Do pulls work the way pushes do?", "A stronger pull makes a bigger change. Who pulled harder?"]
+      },
+      { "type": "done", "say": "Little push, little change. Big push, big change!", "offscreen": "Roll a ball to someone so that it stops right at their feet. How big a push did you need?" }
+    ]
+  }
+}

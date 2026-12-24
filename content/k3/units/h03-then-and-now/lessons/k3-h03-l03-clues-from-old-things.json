@@ -1,0 +1,100 @@
+{
+  "id": "k3-h03-l03",
+  "order": 3,
+  "title": "Clues from old things",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.His.9.K-2"],
+  "objective": "Your child looks closely at old things from home and tells what they see and what they think because of it. They name different kinds of clues about the past: things, pictures, writing and people telling.",
+  "objectiveChild": "I can name different kinds of clues about long ago.",
+  "durationMin": 18,
+  "sessions": 2,
+  "materials": ["Four old things from home, with a photo and some writing among them", "A flashlight or a magnifying glass", "12 beans", "Paper and crayons"],
+  "vocabulary": [
+    { "word": "clue", "meaning": "Something that helps you find an answer." },
+    { "word": "museum", "meaning": "A place that keeps special things for people to see." },
+    { "word": "the past", "meaning": "The time before now." }
+  ],
+  "prerequisites": ["k3-h03-l02"],
+  "checks": [
+    {
+      "id": "k3-h03-l03-c1",
+      "prompt": "Put out a photo, a letter or card, and an old object. Say: 'These are all clues about the past. What kind is each one? What other kind of clue is there, that isn't on the table?'",
+      "lookFor": "Tells apart the picture, the writing and the thing, and says that people can tell us too.",
+      "ifNotYet": "Make four spots on the table again, and sort one new clue into them each day.",
+      "standards": ["D2.His.9.K-2"],
+      "milestone": "Names different kinds of clues about the past."
+    },
+    {
+      "id": "k3-h03-l03-c2",
+      "prompt": "Hold up a photo of a family day. Say: 'What can this photo tell us? What can't it tell us? Where else could we find out?'",
+      "lookFor": "Names something you can see in it, something you can't, and another clue, such as asking a person who was there.",
+      "ifNotYet": "Look at one photo a day. Say two things that you see, and one question that the photo can't answer. Then ask somebody.",
+      "standards": ["D2.His.9.K-2"],
+      "milestone": "Names different kinds of clues about the past."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-h03-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Clues from old things",
+        "instructions_parent": "Read each one aloud, and read both sides of the matching in number 3. Your child tells, circles, draws lines and draws. You can write down what they say.",
+        "items": [
+          { "type": "oral", "text": "How can we find out about long ago? Name two kinds of clues." },
+          { "type": "choice", "text": "Which of these is a writing clue?", "choices": ["an old letter", "an old shoe", "an old chair"] },
+          { "type": "match", "text": "Draw a line from each question to the clue that could answer it.", "left": ["How did she look?", "How big were his feet?", "What did she say?"], "right": ["a shoe", "a letter", "a photo"] },
+          { "type": "problem", "text": "Draw something from your room that could tell people about you in a hundred years.", "answer": "space", "space": 1.2 },
+          { "type": "oral", "text": "You find an old ball with teeth marks all over it. Tell me something that you see, and something that you think. What else could you look for?" }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 5,
+    "screens": [
+      { "type": "show", "say": "Old things, pictures, writing and people can all tell us about the past.", "show": [{ "picture": "key" }, { "picture": "envelope" }, { "picture": "camera" }] },
+      {
+        "type": "choose",
+        "say": "Which one is a clue made of writing?",
+        "options": [{ "picture": "boot" }, { "picture": "envelope" }, { "picture": "key" }],
+        "answer": 1,
+        "hints": ["Which one has words that somebody wrote?", "You might get one of these in the mail."]
+      },
+      {
+        "type": "choose",
+        "say": "You find an old boot with a hole in the bottom. What might that tell you?",
+        "options": [{ "text": "Somebody walked in it a lot" }, { "text": "Somebody loved soup" }, { "text": "It was never worn" }],
+        "answer": 0,
+        "hints": ["How does a hole get into the bottom of a boot?", "Walking rubs on the bottom, day after day."]
+      },
+      {
+        "type": "sort",
+        "say": "Is it something you can see, or something you think?",
+        "bins": [{ "text": "I see" }, { "text": "I think" }],
+        "items": [
+          { "text": "The cup has a crack", "bin": 0 },
+          { "text": "Somebody must have dropped it", "bin": 1 },
+          { "text": "There is a name on it", "bin": 0 },
+          { "text": "Maybe it was a gift", "bin": 1 }
+        ],
+        "hints": ["Could you point to it with your finger?", "If you had to guess it from a clue, it's an I think."]
+      },
+      {
+        "type": "choose",
+        "say": "You want to know what a birthday long ago smelled like. Which clue would help most?",
+        "options": [{ "text": "a photo of the cake" }, { "text": "an old candle box" }, { "text": "a person who was there" }],
+        "answer": 2,
+        "hints": ["Can you smell a photo?", "Who could remember it, and tell you?"]
+      },
+      {
+        "type": "choose",
+        "say": "A note in a bottle says it's very old. What should a good detective do?",
+        "options": [{ "text": "Believe it right away" }, { "text": "Look for another clue that agrees" }, { "text": "Throw it back" }],
+        "answer": 1,
+        "hints": ["Could somebody write an old date on a new note?", "The museum helpers found a captain's book too. Why did that help?"]
+      },
+      { "type": "done", "say": "You're a history detective!", "offscreen": "Find something at home that's older than you. Ask someone to tell you about it." }
+    ]
+  }
+}

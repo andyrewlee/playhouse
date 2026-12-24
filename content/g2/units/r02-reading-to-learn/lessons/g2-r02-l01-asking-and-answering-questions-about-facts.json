@@ -1,0 +1,180 @@
+{
+  "id": "g2-r02-l01",
+  "order": 1,
+  "title": "Asking and answering questions about facts",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.2.1", "RI.2.10"],
+  "objective": "Your child asks and answers who, what, where, when, why and how questions about an information text on honeybees, and proves each answer with the words in the text. They also read part of a grade 2 science text aloud with a little help.",
+  "objectiveChild": "I can ask and answer who, what, where, when, why and how questions about facts and show the words that prove my answer.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The text Busy Honeybees in this lesson",
+    "Six index cards or paper squares",
+    "A marker",
+    "Sticky notes",
+    "A pencil",
+    "A jar of honey, or a picture of a beehive",
+    "About 20 dried beans or cereal pieces",
+    "A small toy"
+  ],
+  "vocabulary": [
+    {"word": "key detail", "meaning": "An important fact in a text that helps you understand the topic."},
+    {"word": "evidence", "meaning": "The words in the text that prove your answer is right."},
+    {"word": "hive", "meaning": "The home where a big group of honeybees lives together."},
+    {"word": "nectar", "meaning": "A sweet juice inside flowers that bees drink."},
+    {"word": "pollen", "meaning": "A yellow powder in flowers that helps plants make seeds."}
+  ],
+  "prerequisites": ["g2-r01-l01"],
+  "checks": [
+    {
+      "id": "g2-r02-l01-c1",
+      "prompt": "Ask: 'Why do honeybees store honey in the hive? Show me the words that tell you.'",
+      "lookFor": "So they have food in winter, when there are no flowers. Your child points to the sentence about winter.",
+      "ifNotYet": "Reread the paragraph that starts 'On warm, sunny days'. Ask: 'What happens in winter? What do the bees eat then?' Then ask the why question again.",
+      "standards": ["RI.2.1"],
+      "milestone": "Answers a why question about a fact and points to the sentence that proves it, without help."
+    },
+    {
+      "id": "g2-r02-l01-c2",
+      "prompt": "Say: 'Ask me three questions about honeybees, each with a different question word.' Answer them, then switch: you ask three and your child answers with evidence.",
+      "lookFor": "Three real questions with different question words (for example where, how and why), and answers that match the text, with a finger on the words that prove them.",
+      "ifNotYet": "Lay out the six question word cards and let your child pick one card at a time to start each question.",
+      "standards": ["RI.2.1"],
+      "milestone": "Asks questions with at least three different question words and answers with evidence."
+    },
+    {
+      "id": "g2-r02-l01-c3",
+      "prompt": "Ask your child to read aloud the paragraph that starts 'Bees help plants, too.'",
+      "lookFor": "Reads the paragraph with your help on no more than a few words, and can tell you in their own words how bees help plants.",
+      "ifNotYet": "Echo read: you read one sentence, your child reads the same sentence back. Then try the whole paragraph again on day 2.",
+      "standards": ["RI.2.10"],
+      "milestone": "Reads a grade 2 science paragraph with help on only a few words and understands it."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-r02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Asking and answering questions about facts",
+        "instructions_parent": "Your child reads the paragraphs about the queen and about bees helping plants aloud. Read each question aloud. Before writing, your child touches the words in the text that prove the answer, then writes a few words on the line.",
+        "items": [
+          {"type": "passage", "part": "Busy Honeybees"},
+          {"type": "problem", "text": "What is a hive?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Who cleans the hive and guards the door?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Where do bees store their honey?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Amara says bees carry nectar home on their fuzzy legs. Is Amara right? What do bees carry on their legs?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Grandma Rosa sees bees on her flowers. Is it more likely a warm, sunny day or a snowy winter day? How do you know?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "How do bees make honey?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why does a worker bee do a waggle dance?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Kenji's family grows cucumbers. Why should Kenji be glad when bees visit the garden?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a question that starts with Where and answer it with the text.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a question that this text does NOT answer. Where could you look to find the answer?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read Busy Honeybees together before this game. Your child answers who, what, where, when, why and how questions about it.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Readers ask questions about facts: who, what, where, when, why and how. Then they look back in the words to prove the answer.",
+        "show": {"text": "Who? What? Where? When? Why? How?"}
+      },
+      {
+        "type": "choose",
+        "say": "Who lays the eggs in a honeybee hive?",
+        "options": [{"text": "The worker bees"}, {"text": "The queen bee"}, {"text": "The beekeeper"}],
+        "answer": 1,
+        "hints": [
+          "Look at the paragraph that starts 'Every hive has one queen bee.'",
+          "The text says one bee is the only bee that lays eggs. Which bee is it?"
+        ],
+        "praise": "Yes, the queen. The text says she is the only bee that lays eggs."
+      },
+      {
+        "type": "choose",
+        "say": "Where do wild honeybees often build their hive?",
+        "options": [{"text": "Inside a hollow tree"}, {"text": "Under the sand"}, {"text": "On top of a flower"}],
+        "answer": 0,
+        "hints": [
+          "Look at the very first paragraph. It tells where bees live.",
+          "The text says a wild hive is often inside something. Inside what?"
+        ],
+        "praise": "Right, inside a hollow tree. You found where."
+      },
+      {
+        "type": "choose",
+        "say": "When do the bees eat the honey they saved?",
+        "options": [{"text": "On warm, sunny days"}, {"text": "Only at night"}, {"text": "In winter, when there are no flowers"}],
+        "answer": 2,
+        "hints": [
+          "On sunny days the bees are out drinking nectar. Do they need saved honey then?",
+          "Find the sentence that starts 'In winter'. What does it say?"
+        ],
+        "praise": "Yes. In winter there are no flowers, so the saved honey is their food."
+      },
+      {
+        "type": "choose",
+        "say": "How does a worker bee tell the other bees where to find flowers?",
+        "options": [{"text": "It buzzes very loudly."}, {"text": "It does a waggle dance."}, {"text": "It leaves a trail of honey."}],
+        "answer": 1,
+        "hints": [
+          "Find the paragraph that asks this same question.",
+          "The answer in the text is just two words long, and it ends with an exclamation mark. What does the bee do?"
+        ],
+        "praise": "Yes, a waggle dance. The dance shows which way to fly and how far."
+      },
+      {
+        "type": "choose",
+        "say": "Why do bees help plants make seeds and fruit?",
+        "options": [
+          {"text": "Pollen sticks to a bee at one flower and rubs off at the next one."},
+          {"text": "Bees water the plants with nectar."},
+          {"text": "Bees eat the bugs that hurt plants."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Look at the last paragraph. What sticks to a bee's body?",
+          "What happens to the pollen at the next flower? How does that help the plant?"
+        ],
+        "praise": "Right. Carrying pollen from flower to flower helps plants make seeds and fruit."
+      },
+      {
+        "type": "sort",
+        "say": "Does the text tell us this? Sort each sentence.",
+        "bins": [{"text": "The text tells us"}, {"text": "The text does not tell us"}],
+        "items": [
+          {"text": "Bees store honey in rooms made of wax.", "bin": 0},
+          {"text": "Bees gather pollen on their fuzzy legs.", "bin": 0},
+          {"text": "Bees like red flowers best.", "bin": 1},
+          {"text": "Bees can fly faster than birds.", "bin": 1}
+        ],
+        "hints": [
+          "Look for each sentence in the text. Can you find the words?",
+          "Does the text ever talk about flower colors or about birds?"
+        ],
+        "praise": "Good detective work. You only trust what the words say."
+      },
+      {
+        "type": "choose",
+        "say": "Which question asks for a reason?",
+        "options": [{"text": "Where is a wild hive?"}, {"text": "Who guards the door?"}, {"text": "Why do bees make honeycomb?"}],
+        "answer": 2,
+        "hints": [
+          "A reason tells why something happens.",
+          "You answer a reason question with because. Which question could you answer with because?"
+        ],
+        "praise": "Yes, a why question asks for a reason."
+      },
+      {
+        "type": "done",
+        "say": "You asked and answered questions like a fact detective!",
+        "offscreen": "Next time you read an information book, ask your grown-up one how question and one why question. Find the words that prove the answers."
+      }
+    ]
+  }
+}

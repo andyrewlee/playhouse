@@ -1,0 +1,147 @@
+{
+  "id": "g4-s03",
+  "number": 62,
+  "title": "Built to survive",
+  "theme": "How do bodies do their jobs? Look inside plants and animals, argue for what each part is for, and follow a message from the senses to the brain and back out to the muscles.",
+  "lessons": [
+    "g4-s03-l01",
+    "g4-s03-l02",
+    "g4-s03-l03",
+    "g4-s03-l04"
+  ],
+  "guide": [
+    {
+      "heading": "Learn it yourself first",
+      "file": "parent-guide.md",
+      "nest": true
+    },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g4-s03-check-01",
+      "prompt": "Put a vegetable or houseplant on the table. Say: 'Pick a part. Tell me its job, and convince me that the plant would be in trouble without it.'",
+      "lookFor": "Names a part and its job, gives a reason or evidence, and says what would go wrong, such as no leaves means no food.",
+      "ifNotYet": "Revisit g4-s03-l01. Lay out three vegetables, and do 'part, job, proof' for one a day.",
+      "standards": [
+        "4-LS1-1"
+      ],
+      "lessons": [
+        "g4-s03-l01"
+      ]
+    },
+    {
+      "id": "g4-s03-check-02",
+      "prompt": "Say: 'A walrus has a thick layer of fat. What does it do for the walrus? How could you prove it with two gloves and a bowl of ice water?'",
+      "lookFor": "It slows heat leaving the body (and stores energy). Test one glove with fat and one the same without it, for the same time in the same water.",
+      "ifNotYet": "Revisit g4-s03-l02. Set up both gloves for 30 seconds and have your child explain why there are two.",
+      "standards": [
+        "4-LS1-1"
+      ],
+      "lessons": [
+        "g4-s03-l02"
+      ]
+    },
+    {
+      "id": "g4-s03-check-03",
+      "prompt": "Say: 'A bee lands on your arm and you brush it off. Tell me the whole trip of the message.'",
+      "lookFor": "Skin receptors sense the touch, a nerve carries a signal to the brain, the brain decides, a nerve carries a signal out, and the muscles of the other arm move.",
+      "ifNotYet": "Revisit g4-s03-l03. Walk the sticky-note path with this story, then with a new one each day.",
+      "standards": [
+        "4-LS1-2"
+      ],
+      "lessons": [
+        "g4-s03-l03"
+      ]
+    },
+    {
+      "id": "g4-s03-check-04",
+      "prompt": "Say: 'I've been outside in the snow, and this cool room feels hot to me. You've been in here all day, and it feels chilly to you. Whose senses are broken?'",
+      "lookFor": "Nobody's. Skin reports a change or a difference, and each brain compares it with what came before.",
+      "ifNotYet": "Revisit g4-s03-l04. Do the three bowls again and fill in 'My skin noticed ___, so my brain guessed ___'.",
+      "standards": [
+        "4-LS1-2"
+      ],
+      "lessons": [
+        "g4-s03-l04"
+      ]
+    },
+    {
+      "id": "g4-s03-check-05",
+      "prompt": "Say: 'What's inside a bean, and what's each part for? Why is that a good way to start a life underground?'",
+      "lookFor": "A tiny plant with a root and leaves, and stored food. The food gives it energy until its leaves reach the light.",
+      "ifNotYet": "Revisit g4-s03-l01. Soak and open two more beans, and plant one beside a jar's glass wall to watch it.",
+      "standards": [
+        "4-LS1-1"
+      ],
+      "lessons": [
+        "g4-s03-l01"
+      ]
+    },
+    {
+      "id": "g4-s03-check-06",
+      "prompt": "Say: 'Woodpeckers hammer on trees with their beaks, hundreds of times a day. What else would their bodies need, inside or out, to do that safely? Argue for two parts.'",
+      "lookFor": "Any two sensible parts with reasons, such as strong neck muscles, a tough skull, gripping claws, a stiff tail to lean on or a long tongue to reach insects.",
+      "ifNotYet": "Revisit g4-s03-l02. Make a web like the giraffe's, with one outside part in the middle and the parts it needs around it.",
+      "standards": [
+        "4-LS1-1"
+      ],
+      "lessons": [
+        "g4-s03-l02"
+      ]
+    },
+    {
+      "id": "g4-s03-check-07",
+      "prompt": "Say: 'The first time a puppy sees a leash, it does nothing. A month later it runs to the door. Its eyes are the same. What changed?'",
+      "lookFor": "The brain has stored a memory that links the leash with going out, so it now gives the signal a meaning and sends an action.",
+      "ifNotYet": "Revisit g4-s03-l03. Think of three sounds that mean something to your child and would mean nothing to a baby.",
+      "standards": [
+        "4-LS1-2"
+      ],
+      "lessons": [
+        "g4-s03-l03"
+      ]
+    },
+    {
+      "id": "g4-s03-check-08",
+      "prompt": "Say: 'A harmless snake looks almost like a dangerous one. A hawk leaves it alone. Explain that, using eyes and brain.'",
+      "lookFor": "The hawk's eyes sense the snake's colors. Its brain matches them with danger and decides not to attack. The brain's guess is wrong, and the snake lives.",
+      "ifNotYet": "Revisit g4-s03-l04. Read about the tiger moth again and ask 'Which part worked, and which part was fooled?'",
+      "standards": [
+        "4-LS1-2"
+      ],
+      "lessons": [
+        "g4-s03-l04"
+      ]
+    },
+    {
+      "id": "g4-s03-check-m1",
+      "prompt": "Say: 'A rabbit has big ears, long back legs and eyes on the sides of its head. A fox is creeping up. Tell me how those parts, and the parts inside, help it get away.'",
+      "lookFor": "Ears and eyes sense the fox, nerves carry signals to the brain, the brain decides on danger, and leg muscles run, with the heart and lungs keeping up. Each part has a job that helps it survive.",
+      "ifNotYet": "Revisit g4-s03-l02 and g4-s03-l03. Draw the rabbit, label two outside and two inside parts, then draw the message's trip on top.",
+      "standards": [
+        "4-LS1-1",
+        "4-LS1-2"
+      ],
+      "lessons": [
+        "g4-s03-l02",
+        "g4-s03-l03"
+      ]
+    },
+    {
+      "id": "g4-s03-check-m2",
+      "prompt": "Say: 'A flower smells like rotting meat, and a beetle lands on it. Tell the story twice: once from the flower's side, about its parts, and once from the beetle's side, about its senses and brain.'",
+      "lookFor": "The flower's smell and color draw beetles, which carry pollen, so it can make seeds. The beetle's receptors sense the smell, its brain takes it for dead meat, and it lands. Its senses worked, but its brain was fooled.",
+      "ifNotYet": "Revisit g4-s03-l01 and g4-s03-l04. Read about the corpse flower again and draw the message's trip through the beetle.",
+      "standards": [
+        "4-LS1-1",
+        "4-LS1-2"
+      ],
+      "lessons": [
+        "g4-s03-l01",
+        "g4-s03-l04"
+      ]
+    }
+  ]
+}

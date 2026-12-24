@@ -1,0 +1,138 @@
+{
+  "id": "g6-m13",
+  "number": 13,
+  "title": "Summarizing and displaying data",
+  "theme": "Display numerical data in histograms and box plots, measure variation with the interquartile range and the mean absolute deviation, write complete summaries that report the count, what was measured and how, the center, the variation, the pattern and any striking departures, and choose the measures that fit the data's shape and setting.",
+  "lessons": ["g6-m13-l01", "g6-m13-l02", "g6-m13-l03", "g6-m13-l04", "g6-m13-l05", "g6-m13-l06"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g6-m13-check-01",
+      "prompt": "Write the ages of 16 people at a library event: 8, 34, 12, 41, 15, 9, 27, 38, 11, 22, 45, 13, 30, 19, 36, 24. Say: 'Make a frequency table with the intervals 0 to 9, 10 to 19, 20 to 29, 30 to 39 and 40 to 49. Then draw a histogram.'",
+      "lookFor": "Counts of 2, 5, 3, 4 and 2, which add to 16. A histogram with equal-width touching bars of those heights over a number line from 0 to 50, with both scales labeled.",
+      "ifNotYet": "Revisit g6-m13-l01. Cross off each value as it is tallied and check that the counts add to the number of values. Make one small histogram a day for a week, then ask again.",
+      "standards": ["6.SP.B.4", "MP4"],
+      "lessons": ["g6-m13-l01"]
+    },
+    {
+      "id": "g6-m13-check-02",
+      "prompt": "Write the minutes 10 kids practiced piano: 3, 5, 6, 8, 10, 12, 14, 15, 18, 20. Say: 'Find the five-number summary and draw a box plot.'",
+      "lookFor": "Least 3, Q1 6, median 11, Q3 15, greatest 20. A box from 6 to 15 with a line at 11 and whiskers to 3 and 20, on an evenly scaled number line.",
+      "ifNotYet": "Revisit g6-m13-l02. Write the values on sticky notes, split the row in half with a pencil, then split each half. Play Box Plot Match from that lesson for a week, then ask again.",
+      "standards": ["6.SP.B.4", "MP6"],
+      "lessons": ["g6-m13-l02"]
+    },
+    {
+      "id": "g6-m13-check-03",
+      "prompt": "Write 4, 6, 8, 10, 11, 13, 15, 19. Say: 'Find the interquartile range. What does it tell you?'",
+      "lookFor": "Q1 = 7 (halfway between 6 and 8), Q3 = 14 (halfway between 13 and 15), IQR = 7. The middle half of the values are spread over 7 units.",
+      "ifNotYet": "Revisit g6-m13-l03. Draw the box plot first and find the IQR as the width of the box. Do one IQR a day for a week, then ask again.",
+      "standards": ["6.SP.B.5.c"],
+      "lessons": ["g6-m13-l03"]
+    },
+    {
+      "id": "g6-m13-check-04",
+      "prompt": "Say: 'Nadia used a stopwatch to time how long each of her 9 paper airplanes stayed in the air: 3.2, 4.1, 2.8, 3.9, 4.5, 3.6, 1.0, 3.8 and 4.0 seconds. How many observations are there? What was measured, how, and in what units?'",
+      "lookFor": "9 observations, one per airplane. Each airplane's flight time, measured with a stopwatch, in seconds.",
+      "ifNotYet": "Revisit g6-m13-l05. Use the four-heading sheet from that lesson and answer only the first two headings for one data set a day for a week, then ask again.",
+      "standards": ["6.SP.B.5.a", "6.SP.B.5.b"],
+      "lessons": ["g6-m13-l05"]
+    },
+    {
+      "id": "g6-m13-check-05",
+      "prompt": "Say: 'Jo's screen time on six days was 2, 4, 6, 6, 8 and 10 hours. Find the mean and the mean absolute deviation. Show all three steps.'",
+      "lookFor": "Mean 36 ÷ 6 = 6 hours. Distances from 6: 4, 2, 0, 0, 2, 4, which add to 12. MAD 12 ÷ 6 = 2 hours.",
+      "ifNotYet": "Revisit g6-m13-l04. Put coins on a number line and a pencil at the mean, and count each distance. Do one MAD a day for a week, then ask again.",
+      "standards": ["6.SP.B.5.c", "MP6"],
+      "lessons": ["g6-m13-l04"]
+    },
+    {
+      "id": "g6-m13-check-06",
+      "prompt": "Say: 'The salaries at a small company, in thousands of dollars, are 30, 32, 35, 35, 38, 40 and 250. Which measure of center and which measure of variation would you report? Why?'",
+      "lookFor": "The median (35 thousand dollars) and the IQR (Q1 32, Q3 40, IQR 8 thousand dollars). The 250 is an outlier that pulls the mean up to about 66 thousand, more than 6 of the 7 salaries.",
+      "ifNotYet": "Revisit g6-m13-l06. Find both the mean and the median and ask 'How many people earn more than the mean?' Play Pick Your Measures from that lesson for a week, then ask again.",
+      "standards": ["6.SP.B.5.d", "MP3"],
+      "lessons": ["g6-m13-l06"]
+    },
+    {
+      "id": "g6-m13-check-07",
+      "prompt": "Draw a histogram of 25 students' quiz scores with bars 60 to 69: 3, 70 to 79: 8, 80 to 89: 10 and 90 to 99: 4. Say: 'How many scored 80 or more? Which interval holds the median? Can you tell the highest score?'",
+      "lookFor": "14 scored 80 or more (10 + 4). The median is the 13th score, and 3 + 8 = 11 scores are below 80, so it is in 80 to 89. The highest score can't be read exactly, only that it is from 90 to 99.",
+      "ifNotYet": "Revisit g6-m13-l01. Count up the bars from the left out loud before finding the median. Read one histogram a day for a week, then ask again.",
+      "standards": ["6.SP.B.4"],
+      "lessons": ["g6-m13-l01"]
+    },
+    {
+      "id": "g6-m13-check-08",
+      "prompt": "Say: 'Owen wrote: I measured how big 12 pumpkins were, and the median was 9. What is missing about what was measured, how and the units? Rewrite it.'",
+      "lookFor": "\"How big\" could mean weight, height or the distance around, and there is no tool or unit. For example: \"I weighed 12 pumpkins on a kitchen scale, in pounds, and the median weight was 9 pounds.\"",
+      "ifNotYet": "Revisit g6-m13-l05. Ask 'Could someone measure the pumpkins again from your sentence and get the same kind of numbers?' Fix one vague sentence a day for a week, then ask again.",
+      "standards": ["6.SP.B.5.b"],
+      "lessons": ["g6-m13-l05"]
+    },
+    {
+      "id": "g6-m13-check-09",
+      "prompt": "Write 10, 12, 14, 15, 16, 17, 19, 20. Say: 'Find the range and the IQR.' Then change the 20 to 80. Say: 'Find them again. Which measure changed, and why?'",
+      "lookFor": "Before: range 10, IQR 18 - 13 = 5. After: range 70, IQR still 5. The range uses the greatest value; the IQR uses only the middle half, so the outlier doesn't move it.",
+      "ifNotYet": "Revisit g6-m13-l03. Draw both box plots one above the other and ask 'Did the box move?' Play Stretch the Whisker from that lesson for a week, then ask again.",
+      "standards": ["6.SP.B.5.c", "MP7"],
+      "lessons": ["g6-m13-l03"]
+    },
+    {
+      "id": "g6-m13-check-10",
+      "prompt": "Draw a dot plot of the number of pets in some families: 4 dots over 0, 6 over 1, 5 over 2, 2 over 3 and 1 over 4. Say: 'How many observations are there? What is one observation?'",
+      "lookFor": "18 observations (4 + 6 + 5 + 2 + 1). One observation is one family's number of pets, not one pet.",
+      "ifNotYet": "Revisit g6-m13-l05. Ask 'What does each dot stand for?' and count the dots, not the pets. Count the observations in one dot plot or list a day for a week, then ask again.",
+      "standards": ["6.SP.B.5.a"],
+      "lessons": ["g6-m13-l05"]
+    },
+    {
+      "id": "g6-m13-check-11",
+      "prompt": "Say: 'Pizza place A's delivery times on five nights were 28, 29, 30, 31 and 32 minutes. Pizza place B's were 24, 27, 30, 33 and 36 minutes. Both means are 30. Find each MAD. Which place is more predictable?'",
+      "lookFor": "A: distances 2, 1, 0, 1, 2, total 6, MAD 6 ÷ 5 = 1.2 minutes. B: distances 6, 3, 0, 3, 6, total 18, MAD 18 ÷ 5 = 3.6 minutes. Place A is more predictable: its times stay closer to the mean.",
+      "ifNotYet": "Revisit g6-m13-l04. Plot both on number lines with a pencil at 30 and compare the distances before computing. Play Target Toss from that lesson for a week, then ask again.",
+      "standards": ["6.SP.B.5.c"],
+      "lessons": ["g6-m13-l04"]
+    },
+    {
+      "id": "g6-m13-check-12",
+      "prompt": "Say: 'Six friends washed cars and earned different amounts. They want to split all the money evenly. Which measure of center tells each friend's share? Would your answer change if one friend earned much more than the others?'",
+      "lookFor": "The mean, because it is the total shared equally. No: the question is about sharing the total, so the mean is right even with an outlier.",
+      "ifNotYet": "Revisit g6-m13-l06. Act it out: pile up coins for each friend's earnings, then share them into 6 equal piles. Talk through one setting card a day for a week, then ask again.",
+      "standards": ["6.SP.B.5.d"],
+      "lessons": ["g6-m13-l06"]
+    },
+    {
+      "id": "g6-m13-check-13",
+      "prompt": "Say: 'A class recorded the outdoor temperature at noon for 10 school days: 61, 63, 62, 64, 60, 95, 62, 63, 61 and 64 degrees. Their notes say that on the 6th day the thermometer was left on a sunny windowsill. Describe the overall pattern and any striking departure, and explain it.'",
+      "lookFor": "Most days were 60 to 64 degrees, very close together, with a median of 62.5 degrees. The 95 is a striking departure. It was measuring a sun-warmed windowsill, not the outdoor air, so it should be named and explained in the summary (or left out with a note saying why).",
+      "ifNotYet": "Revisit g6-m13-l05. Make a dot plot, cover the 95 and describe the rest, then uncover it and read the note. Explain one departure with how the data was gathered once a day for a week, then ask again.",
+      "standards": ["6.SP.B.5.c", "MP2"],
+      "lessons": ["g6-m13-l05"]
+    },
+    {
+      "id": "g6-m13-check-14",
+      "prompt": "Draw a box plot of bus ride times: least 12, Q1 18, median 22, Q3 30, greatest 45 minutes. Say: 'About what fraction of the rides took more than 30 minutes? From 18 to 30 minutes? Which quarter of the data is the most spread out?'",
+      "lookFor": "About a quarter took more than 30 minutes, and about half took 18 to 30 minutes. The top quarter, from 30 to 45 minutes, is the most spread out (15 minutes wide), though it holds about the same number of rides as each other quarter.",
+      "ifNotYet": "Revisit g6-m13-l02. Shade the four parts of the box plot in four colors and say 'a quarter' for each one. Read one box plot a day for a week, then ask again.",
+      "standards": ["6.SP.B.4"],
+      "lessons": ["g6-m13-l02"]
+    },
+    {
+      "id": "g6-m13-check-m1",
+      "prompt": "Write the number of texts 10 friends sent yesterday: 5, 8, 10, 12, 12, 14, 15, 18, 20, 96. Say: 'Draw a box plot. Then decide whether to summarize this data with the mean and the MAD or with the median and the IQR, and convince me.'",
+      "lookFor": "Least 5, Q1 10, median 13, Q3 18, greatest 96: a box from 10 to 18 with a line at 13 and a very long right whisker to 96. The median (13 texts) and the IQR (8 texts), because the 96 is an outlier: it pulls the mean up to 210 ÷ 10 = 21 texts, more than 9 of the 10 friends sent. Does your child use the box plot's long whisker as evidence for the choice?",
+      "ifNotYet": "Revisit g6-m13-l02 and g6-m13-l06. For a week, draw one box plot a day of data with an outlier and mark the mean on it in another color, then ask 'Which number is in the middle of most of the data?' Then try the item again.",
+      "standards": ["6.SP.B.4", "6.SP.B.5.d", "MP3"],
+      "lessons": ["g6-m13-l02", "g6-m13-l06"]
+    },
+    {
+      "id": "g6-m13-check-m2",
+      "prompt": "Draw a histogram of the weights of the dogs at a shelter, in pounds: 0 to 19: 6 dogs, 20 to 39: 12, 40 to 59: 8, 60 to 79: 3, 80 to 99: 1. Say: 'How many observations are there? Which interval holds the median? Describe the overall pattern and anything that departs from it.'",
+      "lookFor": "30 observations (6 + 12 + 8 + 3 + 1). The median is between the 15th and 16th weights; 6 are below 20 and 18 are below 40, so it is in 20 to 39. Most dogs weigh 20 to 59 pounds, the peak is 20 to 39, and the data is skewed right with a tail toward heavy dogs; the one dog from 80 to 99 pounds is a possible outlier, likely a large breed. Does your child read the count and the median from the bars and describe both the pattern and the departure?",
+      "ifNotYet": "Revisit g6-m13-l01 and g6-m13-l05. For a week, read one histogram a day: first the count, then the median's interval, then one sentence about the pattern and one about anything unusual. Then try the item again.",
+      "standards": ["6.SP.B.4", "6.SP.B.5.a", "6.SP.B.5.c"],
+      "lessons": ["g6-m13-l01", "g6-m13-l05"]
+    }
+  ]
+}

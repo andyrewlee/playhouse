@@ -1,0 +1,265 @@
+{
+  "id": "k3-r08-l01",
+  "order": 1,
+  "title": "Sorting words into categories",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 28,
+  "standards": ["L.K.5.a", "PK.CS"],
+  "objective": "Your child sorts real objects and picture cards into categories (foods, fruits, animals, clothes, vehicles, toys, shapes), names each category with a group word, explains why something belongs ('An apple is a fruit because it grows on a tree and we eat it'), and spots the one that does not belong.",
+  "objectiveChild": "I can sort things into groups like fruits, animals and clothes and tell the name of the group.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Read-aloud 'The Great Clean-Up' (in this lesson)",
+    "A laundry basket",
+    "3 pieces of fruit",
+    "3 pieces of clothing",
+    "3 toy animals",
+    "1 crayon",
+    "Three bowls or baskets",
+    "Category sort cards",
+    "Three-group sorting mat",
+    "10 coins or dried beans in a cup",
+    "A kitchen drawer or shoebox of mixed small things",
+    "Sticky notes",
+    "A towel",
+    "Optional picture book: Eating the Alphabet by Lois Ehlert"
+  ],
+  "manipulatives": ["k3-pr-word-meaning-cards", "k3-pr-sorting-mats"],
+  "vocabulary": [
+    {"word": "group", "meaning": "Things that go together in some way."},
+    {"word": "category", "meaning": "A grown-up word for a group, like animals or foods."},
+    {"word": "belong", "meaning": "Fits in the group."}
+  ],
+  "checks": [
+    {
+      "id": "k3-r08-l01-c1",
+      "prompt": "Show a toy car, a bus picture and a boat picture. 'What group do these belong in?'",
+      "lookFor": "Things that go (vehicles).",
+      "ifNotYet": "Spend another session sorting real objects into just two groups, saying 'because' each time, before the next lesson.",
+      "standards": ["L.K.5.a", "PK.CS"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-r08-l01-c2",
+      "prompt": "'Name three animals.'",
+      "lookFor": "Any three animals.",
+      "ifNotYet": "Spend another session sorting real objects into just two groups, saying 'because' each time, before the next lesson.",
+      "standards": ["L.K.5.a", "PK.CS"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-r08-l01-c3",
+      "prompt": "'Apple, banana, shoe, grapes. Which one doesn't belong? Why?'",
+      "lookFor": "Shoe; the others are fruits (foods you eat).",
+      "ifNotYet": "Spend another session sorting real objects into just two groups, saying 'because' each time, before the next lesson.",
+      "standards": ["L.K.5.a", "PK.CS"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-r08-l01-c4",
+      "prompt": "'Is a mitten a food or clothing? How do you know?'",
+      "lookFor": "Clothing; you wear it.",
+      "ifNotYet": "Spend another session sorting real objects into just two groups, saying 'because' each time, before the next lesson.",
+      "standards": ["L.K.5.a", "PK.CS"],
+      "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r08-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "What Goes Together?",
+        "instructions_parent": "Read each direction and name every picture first. For the sort, your child cuts out the cards and glues each one under its group, then tells you the group name. For the circling items, they circle everything that belongs in the group and cross out the one that doesn't. For the drawing, they draw three foods they like and tell you what group they belong to.",
+        "items": [
+          {
+            "type": "cut-sort",
+            "prompt": "Cut and glue: animals or things that go?",
+            "categories": ["Animals", "Things that go"],
+            "cards": [
+              {"picture": "pig", "text": "pig"},
+              {"picture": "bus", "text": "bus"},
+              {"picture": "horse", "text": "horse"},
+              {"picture": "bike", "text": "bike"},
+              {"picture": "duck", "text": "duck"},
+              {"picture": "train", "text": "train"}
+            ]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the fruits. Cross out the one that is not a fruit.",
+            "pictures": ["apple", "grapes", "sock", "cherry", "orange"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the clothes. Cross out the one that is not clothing.",
+            "pictures": ["shirt", "pants", "jacket", "cake", "hat"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw three foods you like. What is the group name?",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-word-meaning-cards", "k3-pr-sorting-mats"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "sort",
+        "say": "Put each picture in its group. Listen to the group names first.",
+        "bins": [{"text": "fruits"}, {"text": "animals"}, {"text": "clothes"}],
+        "items": [
+          {"picture": "apple", "text": "apple", "bin": 0},
+          {"picture": "dog", "text": "dog", "bin": 1},
+          {"picture": "shirt", "text": "shirt", "bin": 2},
+          {"picture": "banana", "text": "banana", "bin": 0},
+          {"picture": "cow", "text": "cow", "bin": 1},
+          {"picture": "sock", "text": "sock", "bin": 2},
+          {"picture": "grapes", "text": "grapes", "bin": 0},
+          {"picture": "dress", "text": "dress", "bin": 2},
+          {"picture": "lion", "text": "lion", "bin": 1}
+        ],
+        "hints": ["Can you eat it, wear it, or is it an animal?", "Which group does it look like?"]
+      },
+      {
+        "type": "sort",
+        "say": "Put each picture in its group. Listen to the group names first.",
+        "bins": [{"text": "things that go"}, {"text": "foods"}],
+        "items": [
+          {"picture": "car", "text": "car", "bin": 0},
+          {"picture": "pizza", "text": "pizza", "bin": 1},
+          {"picture": "train", "text": "train", "bin": 0},
+          {"picture": "bread", "text": "bread", "bin": 1},
+          {"picture": "boat", "text": "boat", "bin": 0},
+          {"picture": "cheese", "text": "cheese", "bin": 1}
+        ],
+        "hints": ["Can you eat it, wear it, or is it an animal?", "Which group does it look like?"]
+      },
+      {
+        "type": "sort",
+        "say": "Put each picture in its group. Listen to the group names first.",
+        "bins": [{"text": "toys"}, {"text": "tools"}],
+        "items": [
+          {"picture": "ball", "text": "ball", "bin": 0},
+          {"picture": "hammer", "text": "hammer", "bin": 1},
+          {"picture": "yo-yo", "text": "yo-yo", "bin": 0},
+          {"picture": "shovel", "text": "shovel", "bin": 1},
+          {"picture": "doll", "text": "doll", "bin": 0},
+          {"picture": "scissors", "text": "scissors", "bin": 1}
+        ],
+        "hints": ["Can you eat it, wear it, or is it an animal?", "Which group does it look like?"]
+      },
+      {
+        "type": "choose",
+        "say": "Three go together. Tap the one that does not belong. Which one does not belong?",
+        "options": [
+          {"picture": "apple"},
+          {"picture": "pear"},
+          {"picture": "shoe"},
+          {"picture": "banana"}
+        ],
+        "answer": 2,
+        "hints": ["Name each picture. Which three go together?", "Can you eat it, or wear it?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one does not belong?",
+        "options": [
+          {"picture": "bus"},
+          {"picture": "cat"},
+          {"picture": "truck"},
+          {"picture": "airplane"}
+        ],
+        "answer": 1,
+        "hints": ["Name each picture. Which three go together?", "Can you eat it, or wear it?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one does not belong?",
+        "options": [
+          {"picture": "hat"},
+          {"picture": "scarf"},
+          {"picture": "glove"},
+          {"picture": "carrot"}
+        ],
+        "answer": 3,
+        "hints": ["Name each picture. Which three go together?", "Can you eat it, or wear it?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one does not belong?",
+        "options": [
+          {"picture": "fork"},
+          {"picture": "spoon"},
+          {"picture": "horse"},
+          {"picture": "cup"}
+        ],
+        "answer": 2,
+        "hints": ["Name each picture. Which three go together?", "Can you eat it, or wear it?"]
+      },
+      {
+        "type": "choose",
+        "say": "Shapes are a group too. Find the shape. Tap the circle",
+        "options": [
+          {"shape": "triangle", "size": 0.75},
+          {"shape": "circle", "size": 0.75},
+          {"shape": "square", "size": 0.75}
+        ],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Tap the triangle",
+        "options": [
+          {"shape": "rectangle", "size": 1},
+          {"shape": "circle", "size": 0.5},
+          {"shape": "triangle", "rotate": 180, "size": 0.75}
+        ],
+        "answer": 2
+      },
+      {
+        "type": "choose",
+        "say": "Tap the square",
+        "options": [
+          {"shape": "square", "rotate": 45, "size": 0.5},
+          {"shape": "hexagon", "size": 0.75},
+          {"shape": "triangle", "size": 1}
+        ],
+        "answer": 0
+      },
+      {"type": "say-aloud", "say": "Tell me about a group. Name three things that are clothes."},
+      {"type": "say-aloud", "say": "Name three things that go, like a car."},
+      {"type": "say-aloud", "say": "Pick a group and name everything you can think of in it."},
+      {
+        "type": "teach-robot",
+        "say": "Teach the robot to sort fruits and clothes. Show it some first.",
+        "groups": [{"picture": "bowl", "text": "Fruits"}, {"picture": "box", "text": "Clothes"}],
+        "examples": [
+          {"picture": "apple", "group": 0, "looks": ["red", "round", "sweet"]},
+          {"picture": "shirt", "group": 1, "looks": ["blue", "soft", "wear"]},
+          {"picture": "banana", "group": 0, "looks": ["yellow", "long", "sweet"]},
+          {"picture": "sock", "group": 1, "looks": ["white", "soft", "wear"]}
+        ],
+        "tests": [
+          {"picture": "pear", "group": 0, "looks": ["green", "sweet"]},
+          {"picture": "cap", "group": 1, "looks": ["red", "round"]},
+          {"picture": "mitten", "group": 1, "looks": ["red", "soft", "wear"]},
+          {"picture": "strawberry", "group": 0, "looks": ["red", "sweet", "small"]}
+        ],
+        "hints": [
+          "Can you eat it, or do you wear it?",
+          "The robot only looks at color and shape. Does that tell it the group?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Grocery Sort: Your child helps put away the groceries by sorting them first: fruits, vegetables, things for the fridge, things in cans or boxes. They name each group as they make it."
+      }
+    ]
+  }
+}

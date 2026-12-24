@@ -1,0 +1,120 @@
+{
+  "id": "g8-s03-l01",
+  "order": 1,
+  "title": "The water cycle's engine",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-ESS2-4"],
+  "objective": "Your child compares a hot and a cold sealed bowl, measures the 'rain' in each, and finds that energy is what sets the water moving. They draw a model of the water cycle that marks which movements are driven by the sun and which by gravity.",
+  "objectiveChild": "I can model the water cycle and show where the sun's energy lifts water and where gravity pulls it down.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "Two clear bowls of the same size",
+    "Two small cups that fit inside",
+    "Plastic wrap and two bags of ice",
+    "Hot tap water and cold water",
+    "A glass, food coloring and a white paper towel",
+    "A tablespoon or kitchen scale and a timer",
+    "Red and blue pencils",
+    "6 sheets of paper, a die and two coins"
+  ],
+  "vocabulary": [
+    { "word": "evaporation", "meaning": "Liquid water turning into gas at its surface. It takes in energy." },
+    { "word": "condensation", "meaning": "Water vapor turning back into liquid drops. It gives off energy." },
+    { "word": "transpiration", "meaning": "Water leaving a plant through its leaves." },
+    { "word": "water vapor", "meaning": "Water as a gas. You can't see it." },
+    { "word": "precipitation", "meaning": "Water that falls from clouds as rain, snow, sleet or hail." }
+  ],
+  "prerequisites": ["g8-s02-l04", "g6-s01-l02"],
+  "checks": [
+    {
+      "id": "g8-s03-l01-c1",
+      "prompt": "Say: 'Tell me the trip of a drop from the sea to a mountain and back. At every step, tell me whether the sun or gravity is doing the work.'",
+      "lookFor": "Sun: evaporation. Then vapor cools and condenses. Gravity: snow or rain falls, runs downhill or soaks in, and returns to the sea.",
+      "ifNotYet": "Trace the drop on the drawing with a finger and put an S or a G sticker at each step. Do a different route each day.",
+      "standards": ["MS-ESS2-4"],
+      "milestone": "Models how the sun's energy and gravity cycle water."
+    },
+    {
+      "id": "g8-s03-l01-c2",
+      "prompt": "Say: 'A city cuts down a big forest upwind of it. The sun and the sea are the same as before. Could the city get less rain? Why?'",
+      "lookFor": "Yes. The trees put water back into the air by transpiration. Without them more rain runs off, and less is carried on to the city.",
+      "ifNotYet": "Seal a leafy twig in a clear bag for a few hours to see the water come out. Then read the flying river part of the passage again.",
+      "standards": ["MS-ESS2-4"],
+      "milestone": "Models how the sun's energy and gravity cycle water."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-s03-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The water cycle's engine",
+        "instructions_parent": "Keep the Day 1 drawing out of sight until 5 is done, then compare the two. In 5, check that every movement has a letter, and ask about two of them.",
+        "items": [
+          { "type": "problem", "text": "What are the two things that drive the water cycle, and what does each one do?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A cold can of soda gets wet on the outside. Where does the water come from, and why does it appear there?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A puddle dries up on a day when it is only 50 degrees Fahrenheit. How can that happen when the water never boiled?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name two different ways that water gets into the air.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Draw a model of the water cycle with a sea, a mountain and a forest. Show at least five movements of water, and mark each one with S (sun's energy) or G (gravity).", "answer": "space", "space": 2.8 },
+          { "type": "problem", "text": "Two bowls are sealed with plastic wrap, with ice on top. One is in a sunny window and the other is in a dark cupboard. In which one will more water drip from the wrap? Explain.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Seawater is salty, but rain isn't. Why?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Imagine that the sun's energy stopped reaching Earth, but gravity stayed the same. Tell what would happen to clouds, rivers and lakes in the weeks and years that followed.", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Water goes up and water comes down. What makes it move?", "show": [{ "text": "sun" }, { "text": "gravity" }] },
+      {
+        "type": "sort",
+        "say": "What does the work in each one?",
+        "bins": [{ "text": "Energy from the sun" }, { "text": "Gravity" }],
+        "items": [
+          { "text": "seawater evaporating", "bin": 0 },
+          { "text": "rain falling", "bin": 1 },
+          { "text": "a puddle drying up", "bin": 0 },
+          { "text": "a river running to the sea", "bin": 1 }
+        ],
+        "hints": ["Is the water going up or down?", "Turning into gas takes energy. Falling and flowing downhill don't."]
+      },
+      {
+        "type": "choose",
+        "say": "A cold glass gets wet on the outside. Where did the water come from?",
+        "options": [{ "text": "it leaked through the glass" }, { "text": "from vapor in the air" }, { "text": "from the ice melting" }],
+        "answer": 1,
+        "hints": ["When the drink was colored, what color was the wet towel?", "The air around the glass cooled down."]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps in order, starting at the sea.",
+        "items": [{ "text": "sun warms the sea" }, { "text": "water evaporates" }, { "text": "vapor cools and forms cloud" }, { "text": "rain falls" }],
+        "hints": ["What gives the water its energy?", "It has to be gas before it can become cloud."]
+      },
+      {
+        "type": "choose",
+        "say": "Which of these can you see?",
+        "options": [{ "text": "a cloud" }, { "text": "water vapor" }, { "text": "neither one" }],
+        "answer": 0,
+        "hints": ["One is a gas. One is tiny drops.", "Vapor is invisible. A cloud is already liquid or ice."]
+      },
+      {
+        "type": "choose",
+        "say": "How does a forest help rain reach places far from the sea?",
+        "options": [{ "text": "Its trees pull clouds down" }, { "text": "Its shade keeps the rain in" }, { "text": "Its leaves put water back into the air" }],
+        "answer": 2,
+        "hints": ["What do roots and leaves do with rain that has fallen?", "It is called transpiration."]
+      },
+      {
+        "type": "choose",
+        "say": "Can water evaporate at room temperature?",
+        "options": [{ "text": "No, it has to boil" }, { "text": "Yes, some particles always escape" }, { "text": "Only if it is salty" }],
+        "answer": 1,
+        "hints": ["What happens to a wet handprint on a table?", "Even in cool water, some particles are fast enough to get away."]
+      },
+      { "type": "done", "say": "You found the engine behind the weather.", "offscreen": "Next time a mirror fogs up, explain it to someone." }
+    ]
+  }
+}

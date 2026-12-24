@@ -1,0 +1,160 @@
+{
+  "id": "g3-m04-l02",
+  "order": 2,
+  "title": "Two steps with all four operations",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.OA.D.8", "MP4"],
+  "objective": "Your child solves two-step word problems where one step multiplies or divides and the other adds or subtracts, such as '3 packs of 8 juice boxes, and the family drinks 5.' They decide which operation each step needs, draw equal groups or a bar model and answer in a sentence.",
+  "objectiveChild": "I can solve two-step stories that use adding, subtracting, multiplying and dividing.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A multipack from the kitchen, such as juice boxes or yogurt cups",
+    "70 dried beans or pasta pieces",
+    "6 small bowls or cups",
+    "Index cards",
+    "3 dice",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "operation", "meaning": "What you do with numbers: add, subtract, multiply or divide."},
+    {"word": "equal groups", "meaning": "Groups that all have the same number of things in them."},
+    {"word": "change", "meaning": "The money you get back when you pay more than something costs."}
+  ],
+  "prerequisites": ["g3-m04-l01", "g3-m02-l06"],
+  "checks": [
+    {
+      "id": "g3-m04-l02-c1",
+      "prompt": "Say: 'Grace buys 7 packs of yogurt with 4 cups in each pack. Her family eats 9 cups. How many cups are left?' Ask 'Which operation did you use for each step?'",
+      "lookFor": "19: 7 × 4 = 28, then 28 - 9 = 19. Your child names multiply for the packs (equal groups) and subtract for the cups eaten.",
+      "ifNotYet": "Act it out with 7 bowls of 4 counters, count the total, then take 9 away. Write each step under the bowls. Do one story like this a day for a week.",
+      "standards": ["3.OA.D.8"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g3-m04-l02-c2",
+      "prompt": "Say: '48 stickers are shared equally by 6 friends. Then each friend gets 3 more stickers from their teacher. How many stickers does each friend have now?'",
+      "lookFor": "11: 48 ÷ 6 = 8 stickers each, then 8 + 3 = 11.",
+      "ifNotYet": "Share 48 counters into 6 bowls, then add 3 to one bowl and count it. Ask 'Did every friend get 3 more, or only one?' Practice one sharing story a day.",
+      "standards": ["3.OA.D.8"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m04-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Two steps with all four operations",
+        "instructions_parent": "Read each story aloud if that helps. Your child writes each step with its operation in the work space, then an answer sentence on the line. Problems 6 to 8 have an extra step.",
+        "items": [
+          {"type": "problem", "text": "Haruto's family buys 4 boxes with 6 donuts in each box. They eat 7 donuts. How many donuts are left?", "answer": "lines", "lines": 1, "work": 0.8},
+          {"type": "problem", "text": "A school hall has 5 rows of 9 chairs. Then 12 more chairs are brought in. How many chairs are there now?", "answer": "lines", "lines": 1, "work": 0.8},
+          {"type": "problem", "text": "4 cousins share 36 crayons equally. Then each cousin gives 2 crayons to a friend. How many crayons does each cousin have now?", "answer": "lines", "lines": 1, "work": 0.8},
+          {"type": "problem", "text": "Wanjiru earns 7 dollars a week walking a neighbor's dog for 6 weeks. She spends 15 dollars on a kite. How much money does she have left?", "answer": "lines", "lines": 1, "work": 0.8},
+          {"type": "problem", "text": "63 students ride 7 buses to the zoo, with the same number on each bus. Each bus also has 2 teachers. How many people are on each bus?", "answer": "lines", "lines": 1, "work": 0.8},
+          {"type": "problem", "text": "There are 3 bags of 10 cookies and 6 more cookies on a plate. 4 children share all the cookies equally. How many does each child get?", "answer": "lines", "lines": 1, "work": 1.0},
+          {"type": "problem", "text": "Ms. Haddad has 8 packs of 5 pens. She gives 4 pens to each of her 9 students. How many pens are left?", "answer": "lines", "lines": 1, "work": 1.0},
+          {"type": "problem", "text": "A garden has 6 rows of 7 carrots. Rabbits eat 10 carrots. The rest go into bags of 8. How many bags are filled?", "answer": "lines", "lines": 1, "work": 1.0}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {
+        "type": "show",
+        "say": "In these stories, one step multiplies or divides and the other adds or subtracts. Ask: what happens first?",
+        "show": {"text": "× or ÷, then + or -"}
+      },
+      {
+        "type": "equation",
+        "say": "Tom buys 3 packs of juice boxes with 8 in each pack. How many juice boxes is that?",
+        "a": 3,
+        "b": 8,
+        "op": "×",
+        "options": [11, 24, 32],
+        "answer": 24,
+        "hints": [
+          "There are 3 equal groups of 8. Is that adding 3 and 8, or 3 times 8?",
+          "Count by 8s three times: 8, 16, and what comes next?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Tom has 24 juice boxes. His family drinks 5 of them. How many are left?",
+        "a": 24,
+        "b": 5,
+        "op": "-",
+        "options": [19, 29, 21],
+        "answer": 19,
+        "hints": [
+          "Drinking some makes fewer. Which answers are less than 24?",
+          "24 take away 4 is 20. Take away 1 more. What do you get?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Ella has 30 stickers. She puts them in equal rows of 6 on her chart. How many rows does she make?",
+        "a": 30,
+        "b": 6,
+        "op": "÷",
+        "options": [5, 6, 24],
+        "answer": 5,
+        "hints": [
+          "Think: 6 times what makes 30?",
+          "Count by 6s: 6, 12, 18, 24, 30. How many 6s did you say?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "28 kids make teams of 4. Each team gets 3 balls. How many balls are needed?",
+        "options": [{"numeral": 7}, {"numeral": 21}, {"numeral": 12}],
+        "answer": 1,
+        "hints": [
+          "Hidden question: how many teams are there? Think 4 times what makes 28.",
+          "There are 7 teams, and each team gets 3 balls. What is 7 × 3?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ming buys 4 bags with 6 apples in each bag. Then she eats 2 apples. Which step comes first?",
+        "options": [{"text": "Find 4 × 6, the apples in the bags."}, {"text": "Find 6 - 2, the apples in a bag after eating."}],
+        "answer": 0,
+        "hints": [
+          "Ming eats 2 apples in all, not 2 from every bag. What do you need to know before she eats?",
+          "First find all the apples Ming bought. Which step does that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A ticket costs 9 dollars. Grandpa buys 5 tickets and pays with 50 dollars. How much change does he get?",
+        "options": [{"numeral": 45}, {"numeral": 14}, {"numeral": 5}],
+        "answer": 2,
+        "hints": [
+          "Hidden question: how much do the 5 tickets cost? What is 5 × 9?",
+          "The tickets cost 45 dollars. How much more is 50 than 45?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Jada has 56 beads. She makes 7 bracelets with the same number of beads on each. How many beads go on each bracelet?",
+        "a": 56,
+        "b": 7,
+        "op": "÷",
+        "options": [8, 7, 49],
+        "answer": 8,
+        "hints": [
+          "Think: 7 times what makes 56?",
+          "7 × 7 is 49. Add one more 7. Is it 56 now?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You chose the right operation for each step and solved two-step stories.",
+        "offscreen": "Look in the kitchen for packs or boxes of the same size. Make up a story: how many in all, then some get eaten. Solve it with a grown-up."
+      }
+    ]
+  }
+}

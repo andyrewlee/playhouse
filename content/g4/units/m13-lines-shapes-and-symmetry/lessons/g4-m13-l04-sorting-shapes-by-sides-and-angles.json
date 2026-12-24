@@ -1,0 +1,150 @@
+{
+  "id": "g4-m13-l04",
+  "order": 4,
+  "title": "Sorting shapes by sides and angles",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.G.A.2", "MP7"],
+  "objective": "Your child sorts two-dimensional shapes by what their sides and angles are like: whether they have parallel sides, whether they have perpendicular sides, and whether their angles are acute, right or obtuse. They learn that one shape can belong to several groups at once, and explain each sort with the words from the first three lessons.",
+  "objectiveChild": "I can sort shapes by their parallel sides, perpendicular sides and kinds of angles.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Nine paper shapes you draw and cut out",
+    "Plain paper",
+    "A ruler",
+    "Scissors",
+    "A pencil",
+    "An index card with square corners",
+    "Two pieces of yarn or string about 3 feet long"
+  ],
+  "vocabulary": [
+    {"word": "property", "meaning": "Something that is always true about a shape, such as having 4 right angles."},
+    {"word": "quadrilateral", "meaning": "Any closed shape with 4 straight sides."},
+    {"word": "parallelogram", "meaning": "A quadrilateral with 2 pairs of parallel sides."},
+    {"word": "regular shape", "meaning": "A shape whose sides are all the same length and whose angles are all the same size."}
+  ],
+  "prerequisites": ["g4-m13-l03"],
+  "checks": [
+    {
+      "id": "g4-m13-l04-c1",
+      "prompt": "Lay out shape cards: a square, a rectangle, a rhombus with no right angles, a triangle with no right angle, and a regular hexagon. Say: 'Put every shape with at least one pair of parallel sides in this pile. Tell me how you checked.'",
+      "lookFor": "The square, rectangle, rhombus and hexagon in the pile, the triangle left out, with your child laying a ruler along opposite sides to check they never meet.",
+      "ifNotYet": "Check one shape at a time: put two fingers on opposite sides and slide them along. Do they stay the same distance apart? Sort three shapes a day for a week, then ask again.",
+      "standards": ["4.G.A.2"],
+      "milestone": "Sorts five shapes correctly without help."
+    },
+    {
+      "id": "g4-m13-l04-c2",
+      "prompt": "Say: 'Draw a shape that has parallel sides but no right angles. Then draw a shape that has a right angle but no parallel sides.'",
+      "lookFor": "For example a slanted parallelogram or a rhombus for the first, and a triangle with one square corner for the second, each checked with the card.",
+      "ifNotYet": "Start from shapes your child knows: push a rectangle drawing over so it leans (parallel sides, no right angles), then cut a rectangle corner to corner (a right angle, no parallel sides). Practice one a day, then ask again.",
+      "standards": ["4.G.A.2"],
+      "milestone": "Draws both and explains each with the words parallel and right angle."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m13-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Sorting shapes by sides and angles",
+        "instructions_parent": "Your child writes each answer on the page and may draw any shape to check. For 8 to 10 they draw in the work space.",
+        "items": [
+          {"type": "problem", "text": "Rohan's kitchen floor has square tiles. Does each tile have parallel sides?", "answer": "box", "box_width": 1.6, "visual": {"kind": "shapes", "shapes": ["square"], "size": 0.7}},
+          {"type": "problem", "text": "Zainab folds a square napkin corner to corner, making a triangle with a square corner. Does the triangle have parallel sides?", "answer": "box", "box_width": 1.6, "visual": {"kind": "shapes", "shapes": ["right-triangle"], "size": 0.7}},
+          {"type": "problem", "text": "Name a shape that has 4 right angles.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Rohan wants a tile with parallel sides but no right angles. Name a shape that would work.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A honeycomb cell is a regular hexagon. How many pairs of parallel sides does it have?", "answer": "box", "visual": {"kind": "shapes", "shapes": ["hexagon"], "size": 0.8}},
+          {"type": "problem", "text": "What kind of angles does a regular hexagon have?", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "Sort these into \"has perpendicular sides\" and \"no perpendicular sides\": square, triangle with 3 equal sides, rectangle, leaning rhombus.", "answer": "lines", "lines": 2, "visual": {"kind": "shapes", "shapes": [{"name": "square", "label": "square"}, {"name": "triangle", "label": "triangle"}, {"name": "rectangle", "label": "rectangle"}, {"name": "rhombus", "label": "rhombus"}], "size": 0.8}},
+          {"type": "problem", "text": "Draw a shape with exactly one pair of parallel sides.", "answer": "space", "space": 1.0},
+          {"type": "problem", "text": "A shape has 4 sides, 2 pairs of parallel sides and no right angles. What could it be? Draw it.", "answer": "lines", "lines": 1, "work": 1.0},
+          {"type": "problem", "text": "Can a shape have perpendicular sides but no parallel sides? Draw one or explain why not.", "answer": "lines", "lines": 1, "work": 1.0}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "We can sort shapes by their sides and angles. One shape can belong to more than one group.", "show": [{"shape": "square"}, {"shape": "diamond"}, {"shape": "hexagon"}]},
+      {
+        "type": "choose",
+        "say": "Which shapes have at least one pair of parallel sides? Tap every one that does.",
+        "options": [{"shape": "square"}, {"shape": "triangle"}, {"shape": "hexagon"}],
+        "answer": [0, 2],
+        "hints": [
+          "Look at two sides across from each other. Do they stay the same distance apart?",
+          "Any two sides of a triangle meet at a corner. Can they be parallel?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Test each shape's corners. Sort them.",
+        "bins": [{"text": "Has a right angle"}, {"text": "No right angle"}],
+        "items": [
+          {"shape": "square", "bin": 0},
+          {"shape": "rectangle", "bin": 0},
+          {"shape": "triangle", "bin": 1},
+          {"shape": "diamond", "bin": 1},
+          {"shape": "hexagon", "bin": 1}
+        ],
+        "hints": [
+          "Picture the corner of an index card. Does any corner of the shape fit it exactly?",
+          "The diamond leans. Are its corners square, or narrower and wider than square?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which shape has parallel sides but no perpendicular sides?",
+        "options": [{"shape": "diamond"}, {"shape": "square"}, {"shape": "triangle"}],
+        "answer": 0,
+        "hints": [
+          "Which shapes have parallel sides at all? Cross out the others.",
+          "Perpendicular sides meet at square corners. Which shape with parallel sides has no square corners?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A shape has 2 pairs of parallel sides and 4 right angles. What could it be?",
+        "options": [{"text": "a rhombus with no right angles"}, {"text": "a rectangle"}, {"text": "a regular hexagon"}],
+        "answer": 1,
+        "hints": [
+          "Which shapes have exactly 4 sides?",
+          "Which of those has square corners?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Nina is making a group called 'all angles acute'. Which shape belongs in it?",
+        "options": [{"text": "a square"}, {"text": "a regular pentagon"}, {"text": "a triangle with 3 equal sides"}],
+        "answer": 2,
+        "hints": [
+          "A square's corners are right angles. Are right angles acute?",
+          "A regular pentagon's corners open wider than a square corner. Which shape has only narrow, pointy corners?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the shapes by their sides.",
+        "bins": [{"text": "Has perpendicular sides"}, {"text": "No perpendicular sides"}],
+        "items": [
+          {"text": "square", "bin": 0},
+          {"text": "rectangle", "bin": 0},
+          {"text": "triangle with a square corner", "bin": 0},
+          {"text": "rhombus with no square corners", "bin": 1},
+          {"text": "regular hexagon", "bin": 1}
+        ],
+        "hints": [
+          "Perpendicular sides meet at a right angle. Does the shape have any square corner?",
+          "A regular hexagon's corners are all the same and wider than a square corner. Are any of them right angles?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You sorted shapes by parallel sides, perpendicular sides and kinds of angles.",
+        "offscreen": "Pick three shapes you can see at home and tell your grown-up one group each shape belongs to."
+      }
+    ]
+  }
+}

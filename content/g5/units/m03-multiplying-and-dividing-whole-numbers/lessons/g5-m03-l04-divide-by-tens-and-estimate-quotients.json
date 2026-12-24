@@ -1,0 +1,150 @@
+{
+  "id": "g5-m03-l04",
+  "order": 4,
+  "title": "Divide by tens and estimate quotients",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.NBT.B.6", "MP7"],
+  "objective": "Your child divides by multiples of ten with a basic fact and place value (2,400 ÷ 30 = 80, because 24 ÷ 3 = 8 and 30 × 80 = 2,400) and proves each answer with a multiplication equation. Then they estimate quotients with two-digit divisors by choosing friendly numbers, such as 2,795 ÷ 68 is about 2,800 ÷ 70 = 40.",
+  "objectiveChild": "I can divide by tens using a basic fact and estimate a quotient with friendly numbers.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "24 dimes, or 24 paper squares marked 10¢",
+    "A sticky note",
+    "Paper and a pencil",
+    "12 index cards"
+  ],
+  "vocabulary": [
+    {"word": "dividend", "meaning": "The number being divided. In 2,400 ÷ 30, the dividend is 2,400."},
+    {"word": "divisor", "meaning": "The number you divide by. In 2,400 ÷ 30, the divisor is 30."},
+    {"word": "quotient", "meaning": "The answer to a division. In 2,400 ÷ 30 = 80, the quotient is 80."},
+    {"word": "compatible numbers", "meaning": "Friendly numbers close to the real ones that divide easily, like 2,800 and 70 for 2,795 ÷ 68."}
+  ],
+  "prerequisites": ["g5-m03-l03", "g4-m06-l01"],
+  "checks": [
+    {
+      "id": "g5-m03-l04-c1",
+      "prompt": "Say: 'What is 2,400 ÷ 30? Write a multiplication equation that proves it.'",
+      "lookFor": "80, with 30 × 80 = 2,400. Your child names the basic fact 24 ÷ 3 = 8 and explains why the quotient is 80 and not 8.",
+      "ifNotYet": "Divide by tens with a place-value chart: 2,400 is 240 tens and 30 is 3 tens, and 240 tens ÷ 3 tens is 80. Do two a day for a week, each proved with a multiplication equation. Then ask again.",
+      "standards": ["5.NBT.B.6"],
+      "milestone": "Both checks right on one day, without a hint, each explained."
+    },
+    {
+      "id": "g5-m03-l04-c2",
+      "prompt": "Say: 'Estimate 2,795 ÷ 68. Which friendly numbers did you use?'",
+      "lookFor": "About 40, from 2,800 ÷ 70. Your child rounds the divisor first and picks a nearby dividend that divides easily by it.",
+      "ifNotYet": "For a week, estimate one division a day: round the divisor to the nearest ten, then list its multiples (70, 140, 210, ..., 2,800) to find a friendly dividend. Then ask again.",
+      "standards": ["5.NBT.B.6"],
+      "milestone": "Both checks right on one day, without a hint, each explained."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m03-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Divide by tens and estimate quotients",
+        "instructions_parent": "For problems 1 to 5 your child writes the quotient and then a multiplication that proves it. For 7 to 9 they write an estimate and the compatible numbers they used, such as 320 ÷ 40.",
+        "items": [
+          {"type": "equation", "expression": "120 ÷ 40 = ___   because   ___ × ___ = ___"},
+          {"type": "equation", "expression": "350 ÷ 70 = ___   because   ___ × ___ = ___"},
+          {"type": "equation", "expression": "1,500 ÷ 50 = ___   because   ___ × ___ = ___", "text": "A bank wraps 1,500 pennies into rolls of 50 pennies each. How many rolls?"},
+          {"type": "equation", "expression": "4,200 ÷ 60 = ___   because   ___ × ___ = ___", "text": "An audiobook collection plays for 4,200 minutes. How many hours is that?"},
+          {"type": "equation", "expression": "3,000 ÷ 60 = ___   because   ___ × ___ = ___"},
+          {"type": "equation", "expression": "80 × ___ = 6,400"},
+          {"type": "problem", "text": "Estimate 317 ÷ 39.", "answer": "box", "box_width": 2.6},
+          {"type": "problem", "text": "Esperanza's school sends 1,762 students to a game in buses that hold 58 each. Estimate how many buses.", "answer": "box", "box_width": 2.6},
+          {"type": "problem", "text": "Estimate 4,182 ÷ 71.", "answer": "box", "box_width": 2.6},
+          {"type": "problem", "text": "Each page of Kofi's sticker album holds 90 stickers. How many pages are needed for 2,700 stickers?", "answer": "box", "work": 0.6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "To find 2400 ÷ 30, ask how many 30s make 2400. Use the basic fact 24 ÷ 3 = 8. Then 240 ÷ 30 = 8, and 2400 ÷ 30 = 80. Check by multiplying: 30 × 80 = 2400.", "show": [{"text": "24 ÷ 3 = 8"}, {"text": "240 ÷ 30 = 8"}, {"text": "2,400 ÷ 30 = 80"}, {"text": "Check: 30 × 80 = 2,400"}]},
+      {
+        "type": "equation",
+        "say": "What is 560 ÷ 70?",
+        "a": 560,
+        "b": 70,
+        "op": "÷",
+        "options": [8, 80, 800],
+        "answer": 8,
+        "hints": [
+          "How many 70s make 560? Think of a basic fact with 56 and 7.",
+          "Is the answer more than 10? 70 × 10 is 700. Is 560 more or less than 700?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 3600 ÷ 40?",
+        "a": 3600,
+        "b": 40,
+        "op": "÷",
+        "options": [9, 90, 900],
+        "answer": 90,
+        "hints": [
+          "Think of the basic fact 36 ÷ 4 first.",
+          "40 × 9 is only 360. How many 40s make 3600?"
+        ],
+        "praise": "You used a basic fact and kept track of the place."
+      },
+      {
+        "type": "equation",
+        "say": "30 times what number is 2100?",
+        "a": 30,
+        "b": 70,
+        "op": "×",
+        "unknown": "b",
+        "options": [7, 70, 700],
+        "answer": 70,
+        "hints": [
+          "Which basic fact uses 3 and 21?",
+          "30 × 7 is only 210. What times 30 makes ten times as much?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which friendly numbers give the best estimate for 378 ÷ 42?",
+        "options": [{"text": "400 ÷ 40"}, {"text": "300 ÷ 50"}, {"text": "378 ÷ 4"}],
+        "answer": 0,
+        "hints": [
+          "Round the divisor, 42, to the nearest ten first.",
+          "Is 378 closer to 300 or to 400? Which choice keeps both numbers close?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "About how much is 2795 ÷ 68?",
+        "options": [{"text": "about 4"}, {"text": "about 40"}, {"text": "about 400"}],
+        "answer": 1,
+        "hints": [
+          "Round 68 to 70. Which number near 2795 divides easily by 70?",
+          "2800 is 280 tens and 70 is 7 tens. How many 7s make 280?"
+        ],
+        "praise": "You chose compatible numbers and kept track of the place."
+      },
+      {
+        "type": "equation",
+        "say": "A ribbon 4500 centimeters long is cut into equal pieces 50 centimeters long. How many pieces?",
+        "a": 4500,
+        "b": 50,
+        "op": "÷",
+        "options": [9, 90, 900],
+        "answer": 90,
+        "hints": [
+          "How many 50s make 4500? Think of 45 ÷ 5.",
+          "50 × 9 is only 450. You need ten times as many pieces."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You divided by tens with basic facts, proved it with multiplication and estimated quotients with friendly numbers.",
+        "offscreen": "Ask your grown-up for a real division by tens, like how many 30-minute shows fit in 2,400 minutes, and prove your answer by multiplying."
+      }
+    ]
+  }
+}

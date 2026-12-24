@@ -1,0 +1,170 @@
+{
+  "id": "g4-m05-l03",
+  "order": 3,
+  "title": "Multiply up to four digits by one digit",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NBT.B.5", "MP8"],
+  "objective": "Your child multiplies three-digit and four-digit numbers by a one-digit number by splitting the big factor by place (4 × 1,326 = 4,000 + 1,200 + 80 + 24). They draw area models with three or four parts, then record the partial products in a column lined up by place, and they handle a 0 in the big factor. Products go up to five digits.",
+  "objectiveChild": "I can multiply a number with up to four digits by a one-digit number using partial products.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Strips of paper for stacking number cards",
+    "Grid paper or lined paper turned sideways for lining up places",
+    "Colored pencils",
+    "Sticky notes",
+    "Digit cards from 0 to 9",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "partial product", "meaning": "The product of one part. In 4 × 1,326, 4 × 300 = 1,200 is a partial product."},
+    {"word": "expanded form", "meaning": "A number written as the sum of its places: 1,326 = 1,000 + 300 + 20 + 6."},
+    {"word": "line up", "meaning": "Write numbers so that ones are under ones, tens under tens, and so on."}
+  ],
+  "prerequisites": ["g4-m05-l02", "g4-m03-l03"],
+  "checks": [
+    {
+      "id": "g4-m05-l03-c1",
+      "prompt": "Write 6 × 324. Say: 'Find the product with partial products. Tell me what each part is.'",
+      "lookFor": "1,944, from 1,800 + 120 + 24 (6 × 300, 6 × 20, 6 × 4), lined up by place.",
+      "ifNotYet": "Write 324 in expanded form first, then draw a three-part area model and label each part. Do one product a day like this for a week, then ask again.",
+      "standards": ["4.NBT.B.5"],
+      "milestone": "All checks right on one day, each with lined-up partial products."
+    },
+    {
+      "id": "g4-m05-l03-c2",
+      "prompt": "Write 4 × 2,513. Say: 'Find the product and show your partial products.'",
+      "lookFor": "10,052, from 8,000 + 2,000 + 40 + 12. Your child adds the thousands to get 10,000 and keeps the tens and ones in their places.",
+      "ifNotYet": "Line up the four partial products on grid paper, one digit per square, and add place by place. Practice with one four-digit product a day for a week.",
+      "standards": ["4.NBT.B.5", "MP8"],
+      "milestone": "All checks right on one day, each with lined-up partial products."
+    },
+    {
+      "id": "g4-m05-l03-c3",
+      "prompt": "Write 7 × 3,048. Say: 'Find the product. What do you do with the 0?'",
+      "lookFor": "21,336, from 21,000 + 0 + 280 + 56. The 0 hundreds gives a partial product of 0, and the tens and ones stay in their own columns.",
+      "ifNotYet": "Write a line for every place, even the 0, so nothing slides into the wrong column. Try 5 × 1,206 and 3 × 4,070 the same way.",
+      "standards": ["4.NBT.B.5"],
+      "milestone": "All checks right on one day, each with lined-up partial products."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m05-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Multiply up to four digits by one digit",
+        "instructions_parent": "Your child multiplies in columns and writes each partial product on its own row, then adds them for the product on the last row. Grid paper helps for 9 and 10.",
+        "items": [
+          {"type": "vertical", "numbers": ["341", "2"], "op": "×", "rows": 4},
+          {"type": "vertical", "numbers": ["216", "3"], "op": "×", "rows": 4},
+          {"type": "vertical", "numbers": ["427", "5"], "op": "×", "rows": 4},
+          {"type": "vertical", "numbers": ["1,212", "4"], "op": "×", "rows": 5},
+          {"type": "vertical", "numbers": ["609", "8"], "op": "×", "rows": 4},
+          {"type": "vertical", "numbers": ["1,354", "6"], "op": "×", "rows": 5},
+          {"type": "vertical", "numbers": ["2,018", "9"], "op": "×", "rows": 5},
+          {"type": "vertical", "numbers": ["3,465", "7"], "op": "×", "rows": 5},
+          {"type": "problem", "text": "A bakery sells 1,250 bagels each day. How many bagels does it sell in 6 days?", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Dmitri says 6 × 3,054 = 2,124. Is Dmitri right? Fix it and say what Dmitri did.", "answer": "lines", "lines": 2, "work": 0.6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Multiply each place by 4. Then add the partial products.",
+        "show": [{"text": "4 × 1,326"}, {"text": "4,000 + 1,200 + 80 + 24"}, {"text": "= 5,304"}]
+      },
+      {
+        "type": "choose",
+        "say": "Which partial products make 3 × 214?",
+        "options": [
+          {"text": "600 + 30 + 12"},
+          {"text": "6 + 3 + 12"},
+          {"text": "600 + 3 + 12"}
+        ],
+        "answer": 0,
+        "hints": [
+          "214 is 200 + 10 + 4. What is 3 times 200?",
+          "What is 3 times 10? Is it 3 or 30?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 7 times 436?",
+        "a": 7,
+        "b": 436,
+        "op": "×",
+        "options": [2842, 3052, 3152],
+        "answer": 3052,
+        "hints": [
+          "Split 436 into 400, 30 and 6. What is 7 times 400?",
+          "The parts are 2,800 and 210 and 42. Add them carefully."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 4 times 1326?",
+        "a": 4,
+        "b": 1326,
+        "op": "×",
+        "options": [4304, 5304, 5324],
+        "answer": 5304,
+        "hints": [
+          "Multiply each place: 4 times 1,000, 4 times 300, 4 times 20 and 4 times 6.",
+          "The parts are 4,000 and 1,200 and 80 and 24. What do they add up to?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 6 times 2047?",
+        "a": 6,
+        "b": 2047,
+        "op": "×",
+        "options": [1482, 12242, 12282],
+        "answer": 12282,
+        "hints": [
+          "2,047 has 0 hundreds. What is 6 times 0 hundreds?",
+          "The other parts are 12,000 and 240 and 42. Add them."
+        ],
+        "praise": "You kept the 0 hundreds in its place."
+      },
+      {
+        "type": "choose",
+        "say": "Max found 5 × 3,108 as 15,000 + 500 + 40 = 15,540. Is Max right?",
+        "options": [
+          {"text": "Yes, 5 times 0 tens is 0, so no part is missing"},
+          {"text": "No, Max skipped a part"},
+          {"text": "No, it should be 1,554"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Split 3,108 by place: 3,000 + 100 + 0 tens + 8.",
+          "What is 5 times 0 tens? Does that part add anything?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 8 times 2375?",
+        "a": 8,
+        "b": 2375,
+        "op": "×",
+        "options": [18000, 19000, 19400],
+        "answer": 19000,
+        "hints": [
+          "8 times 2,000 is 16,000 and 8 times 300 is 2,400. What are the other two parts?",
+          "8 times 70 is 560 and 8 times 5 is 40. Add all four parts."
+        ],
+        "praise": "Four parts, all lined up, and the tens and ones made a whole thousand."
+      },
+      {
+        "type": "done",
+        "say": "You multiplied numbers with up to four digits, one place at a time.",
+        "offscreen": "Find how many minutes are in 7 days: 7 × 1,440. Show your grown-up the partial products."
+      }
+    ]
+  }
+}

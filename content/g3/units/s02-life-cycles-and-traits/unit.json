@@ -1,0 +1,94 @@
+{
+  "id": "g3-s02",
+  "number": 61,
+  "title": "Life cycles and traits",
+  "theme": "Why do living things look the way they do? Model the life cycles of very different living things, use data to show which traits come from parents, find out how the environment changes traits, and explain how a small difference can help.",
+  "lessons": ["g3-s02-l01", "g3-s02-l02", "g3-s02-l03", "g3-s02-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g3-s02-check-01",
+      "prompt": "Say: 'A hen, a sunflower and a ladybug lead very different lives. What four things do all their life cycles have?'",
+      "lookFor": "Birth, growth, reproduction and death. Hatching and sprouting count as birth.",
+      "ifNotYet": "Revisit g3-s02-l01. Play Full Circle from that lesson a few times a week, naming the birth, growth and reproduction in every set, then ask again with three new living things.",
+      "standards": ["3-LS1-1"],
+      "lessons": ["g3-s02-l01"]
+    },
+    {
+      "id": "g3-s02-check-02",
+      "prompt": "Say: 'Two brown rabbits had 9 babies. 7 were brown and 2 were white. All 9 had long ears. What did the babies inherit? What varied? What surprises you?'",
+      "lookFor": "All inherited long ears. Color varied. The white is a surprise, because it can hide in the parents and come back in the young.",
+      "ifNotYet": "Revisit g3-s02-l02. Make two new Zib babies a day and add them to the count, then ask with a new family of animals.",
+      "standards": ["3-LS3-1"],
+      "lessons": ["g3-s02-l02"]
+    },
+    {
+      "id": "g3-s02-check-03",
+      "prompt": "Say: 'I plant two seeds from one bean pod. One plant gets plenty of water and grows tall. The other is in dry soil and stays small. Why are they different? What's your evidence?'",
+      "lookFor": "The environment, here the water, is the biggest difference. The seeds came from the same pod, so they are close to alike. A strong answer adds that the seeds may differ a little too.",
+      "ifNotYet": "Revisit g3-s02-l03. Set up two new cups of lentils and let your child choose the one thing to change, then ask again.",
+      "standards": ["3-LS3-2"],
+      "lessons": ["g3-s02-l03"]
+    },
+    {
+      "id": "g3-s02-check-04",
+      "prompt": "Say: 'Some lizards on a rocky hill are gray and some are bright green. Hawks hunt there. Which lizards are likely to have more young? Why?'",
+      "lookFor": "The gray ones, because they are harder to see on rock, so more of them live long enough to have young.",
+      "ifNotYet": "Revisit g3-s02-l04. Run one paper bug hunt a day on a new background, asking who is left and what their young will look like.",
+      "standards": ["3-LS4-2"],
+      "lessons": ["g3-s02-l04"]
+    },
+    {
+      "id": "g3-s02-check-05",
+      "prompt": "Give your child paper. Say: 'Draw the life cycle of a frog and the life cycle of a dog. Then tell me one way they're different.'",
+      "lookFor": "Both drawings loop back to the start and show birth, growth and reproduction. The frog hatches and changes shape; the puppy looks like a small dog all along.",
+      "ifNotYet": "Revisit g3-s02-l01. Lay the two sets of cards side by side and match the color dots, then have your child draw them again from memory on another day.",
+      "standards": ["3-LS1-1"],
+      "lessons": ["g3-s02-l01"]
+    },
+    {
+      "id": "g3-s02-check-06",
+      "prompt": "Say: 'A cat has a torn ear, gray fur and a red collar. Which of these could her kittens inherit? How do you know?'",
+      "lookFor": "Only the gray fur. The torn ear happened to her, and the collar was put on.",
+      "ifNotYet": "Revisit g3-s02-l02 and play Whose Baby?, then sort five traits of a pet you know into inherited and not inherited.",
+      "standards": ["3-LS3-1"],
+      "lessons": ["g3-s02-l02"]
+    },
+    {
+      "id": "g3-s02-check-07",
+      "prompt": "Say: 'Grass under a toy has been in the dark for a week. What will it look like? What will happen after we move the toy? What does that tell you?'",
+      "lookFor": "Pale or yellow, and it should turn green again in the light. The change came from the environment, not from the kind of grass.",
+      "ifNotYet": "Revisit g3-s02-l03. Lay a board on a patch of grass, or put a small pot in a cupboard, for a few days and let your child explain what they find.",
+      "standards": ["3-LS3-2"],
+      "lessons": ["g3-s02-l03"]
+    },
+    {
+      "id": "g3-s02-check-08",
+      "prompt": "Say: 'Some male birds of one kind have long bright tails. Females choose them more often, but cats catch them more easily. How does the tail help? How does it hurt?'",
+      "lookFor": "It helps the bird find a mate and have young. It hurts because a predator can see or catch him more easily.",
+      "ifNotYet": "Revisit g3-s02-l04. Play Guppy Gamble with only safe pools, then only dangerous ones, and talk about which number of spots did best.",
+      "standards": ["3-LS4-2"],
+      "lessons": ["g3-s02-l04"]
+    },
+    {
+      "id": "g3-s02-check-m1",
+      "prompt": "Say: 'Two tulips grew from bulbs of the same red family. One is tall and red. The other is short and red. Which trait did they inherit, and which might come from the environment? How could we test it?'",
+      "lookFor": "Red is inherited. The height may come from light, water or soil. A test grows matching bulbs with only one thing changed.",
+      "ifNotYet": "Revisit g3-s02-l02 and g3-s02-l03. Play the left hand, right hand game with new traits each day, asking 'How could we test it?' for one of them.",
+      "standards": ["3-LS3-1", "3-LS3-2"],
+      "lessons": ["g3-s02-l02", "g3-s02-l03"]
+    },
+    {
+      "id": "g3-s02-check-m2",
+      "prompt": "Say: 'A butterfly lays 100 eggs. Some of the caterpillars are green like the leaves and a few are orange. Tell me what happens next, all the way to the next eggs, and what the next caterpillars will be like.'",
+      "lookFor": "Caterpillars grow, birds eat more of the orange ones, the rest become butterflies in a chrysalis and lay eggs, and more of the next caterpillars are green.",
+      "ifNotYet": "Revisit g3-s02-l01 and g3-s02-l04. Tell the story with stage cards and paper bugs together, taking turns to say what comes next.",
+      "standards": ["3-LS1-1", "3-LS4-2"],
+      "lessons": ["g3-s02-l01", "g3-s02-l04"]
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "id": "g4-h04-l02",
+  "order": 2,
+  "title": "Three branches",
+  "strand": "history",
+  "domain": "Civics",
+  "standards": ["D2.Civ.1.3-5", "D2.Civ.5.3-5"],
+  "objective": "Your child sorts government jobs by branch and by town, state or country, and moves a bill around the three branches to see who can stop it. They follow the real story of a clean water law through Congress, the president and the Supreme Court.",
+  "objectiveChild": "I can tell what each branch of government does, and how one branch can stop another.",
+  "durationMin": 36,
+  "sessions": 3,
+  "materials": [
+    "A banana or another snack to cut in two",
+    "A dinner knife",
+    "12 index cards",
+    "12 slips of paper",
+    "Paper and pencils",
+    "A coin",
+    "A die",
+    "A notebook"
+  ],
+  "vocabulary": [
+    { "word": "legislative branch", "meaning": "The part of government that makes laws." },
+    { "word": "executive branch", "meaning": "The part of government that carries out laws." },
+    { "word": "judicial branch", "meaning": "The courts, which decide cases and what laws mean." },
+    { "word": "veto", "meaning": "To refuse to let a bill become law." },
+    { "word": "bill", "meaning": "An idea for a law that has not passed yet." },
+    { "word": "checks and balances", "meaning": "Ways each branch can stop the others from having too much power." }
+  ],
+  "prerequisites": ["g4-h04-l01"],
+  "checks": [
+    {
+      "id": "g4-h04-l02-c1",
+      "prompt": "Say: 'Tell me the job of the mayor, the governor and Congress. Which of them makes laws for the whole country?'",
+      "lookFor": "The mayor leads a town or city, the governor leads a state's executive branch, and Congress makes laws for the whole country.",
+      "ifNotYet": "Make a grid with town, state and country down the side. Add one real name or job a day.",
+      "standards": ["D2.Civ.1.3-5"],
+      "milestone": "Tells apart the jobs of officials at different levels and branches."
+    },
+    {
+      "id": "g4-h04-l02-c2",
+      "prompt": "Say: 'What are the three branches for? Tell me one way a branch can stop another.'",
+      "lookFor": "One makes laws, one carries them out, one decides what they mean. A real check, such as a veto, an override or a court ruling.",
+      "ifNotYet": "Move the coin around the triangle again. At each stop ask 'Who could end it here?'",
+      "standards": ["D2.Civ.5.3-5"],
+      "milestone": "Explains the three branches and how they check each other."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-h04-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Three branches",
+        "instructions_parent": "Turn the branch map over first. In 1, your child's own words are fine if the three jobs are clear. In 8, look for jobs given to different people and a reason.",
+        "items": [
+          { "type": "problem", "text": "Name the three branches and the main job of each.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "What is a veto? How can Congress get past one?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Which branch did each of these in the river story: passed the bill, held back the money, decided what the law meant?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A mayor, a governor and a president have the same kind of job. What is it? What is different?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Who would you go to about each one: a broken swing in the town park, a rule about driver's licenses, an agreement with another country? Write *town*, *state* or *country*.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw the three branches in a triangle. Draw two arrows that show how one can stop another, and label them.", "answer": "space", "space": 2.1 },
+          { "type": "problem", "text": "Leo says, \"The president should make a law that school starts at ten.\" What two things has he mixed up?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A club has one leader who makes the rules, runs the meetings and settles every argument. Write a better plan that splits the jobs, and say why it is safer.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "One person cuts and the other chooses. That is how the government shares power, too.", "show": [{ "text": "make laws" }, { "text": "carry out laws" }, { "text": "decide what laws mean" }] },
+      {
+        "type": "sort",
+        "say": "Does this job make laws, or carry them out?",
+        "bins": [{ "text": "Makes laws" }, { "text": "Carries out laws" }],
+        "items": [
+          { "text": "Congress", "bin": 0 },
+          { "text": "The president", "bin": 1 },
+          { "text": "The town council", "bin": 0 },
+          { "text": "A park ranger", "bin": 1 }
+        ],
+        "hints": ["Who votes on new rules, and who sees that rules are followed?", "A council is a small legislature. A ranger works for the executive branch."]
+      },
+      {
+        "type": "choose",
+        "say": "The president vetoes a bill. What can Congress do?",
+        "options": [
+          { "text": "Fire the president that day" },
+          { "text": "Nothing at all" },
+          { "text": "Pass it anyway with two thirds of each house" }
+        ],
+        "answer": 2,
+        "hints": ["Remember the clean water bill. Did the veto finish it?", "It takes more votes than usual. What fraction?"]
+      },
+      {
+        "type": "order",
+        "say": "Follow the clean water law.",
+        "items": [
+          { "text": "Congress passes a bill" },
+          { "text": "The president vetoes it" },
+          { "text": "Congress votes again and it becomes law" },
+          { "text": "The Supreme Court says what it means" }
+        ],
+        "hints": ["Which branch starts by writing a bill?", "A court can only explain a law once it is a law."]
+      },
+      {
+        "type": "sort",
+        "say": "Which government would you ask?",
+        "bins": [{ "text": "Town or city" }, { "text": "State" }, { "text": "Country" }],
+        "items": [
+          { "text": "Broken swing in the town park", "bin": 0 },
+          { "text": "Rules for driver's licenses", "bin": 1 },
+          { "text": "An agreement with another country", "bin": 2 },
+          { "text": "A pothole on a side street in town", "bin": 0 }
+        ],
+        "hints": ["How far does each problem reach?", "The name of your state is printed on a driver's license."]
+      },
+      {
+        "type": "choose",
+        "say": "Which branch decides whether a law breaks the Constitution?",
+        "options": [
+          { "text": "The courts" },
+          { "text": "The mayor" },
+          { "text": "The army" }
+        ],
+        "answer": 0,
+        "hints": ["Who settled the argument about the clean water money?", "Think of the umpire, who makes the call when people argue about the rules."]
+      },
+      {
+        "type": "choose",
+        "say": "Why is power split into three branches?",
+        "options": [
+          { "text": "To give more people a big office" },
+          { "text": "So no one person or group can control everything" },
+          { "text": "So laws can be made faster" }
+        ],
+        "answer": 1,
+        "hints": ["What went wrong when one person cut the banana and chose first?", "Does passing everything around make it faster, or safer?"]
+      },
+      { "type": "done", "say": "You know the three branches, and how each one keeps the others fair.", "offscreen": "Share a snack tonight: one person cuts, the other chooses." }
+    ]
+  }
+}

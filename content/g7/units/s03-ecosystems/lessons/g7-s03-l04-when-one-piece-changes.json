@@ -1,0 +1,139 @@
+{
+  "id": "g7-s03-l04",
+  "order": 4,
+  "title": "When one piece changes",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-LS2-4", "MS-LS2-5"],
+  "objective": "Your child tests how plants protect soil and water on a model hill and traces how the loss of one part spreads through an ecosystem. They compare design solutions with criteria and constraints, and argue for one with evidence.",
+  "objectiveChild": "I can argue with evidence how one change spreads through an ecosystem, and compare ways to protect it.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "Three trays or cut-open milk cartons and about 6 cups of garden soil",
+    "A piece of turf or moss, and dead leaves or straw",
+    "A paper cup with small holes in the bottom, a 1-cup measure and three clear glasses",
+    "Small stones or sticks and 10 coins",
+    "12 cards, 20 strips of paper and a die",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "biodiversity", "meaning": "The variety of living things in a place." },
+    { "word": "ecosystem service", "meaning": "Something useful that an ecosystem does for people, such as cleaning water or holding soil." },
+    { "word": "criteria", "meaning": "What a good solution must do." },
+    { "word": "constraint", "meaning": "A limit on a solution, such as cost, time or space." },
+    { "word": "erosion", "meaning": "Soil or rock being carried away by water, wind or ice." }
+  ],
+  "prerequisites": ["g7-s03-l03", "g6-s05-l04"],
+  "checks": [
+    {
+      "id": "g7-s03-l04-c1",
+      "prompt": "Say: 'All the frogs in a pond die of a disease. Argue what will happen to two other populations, and tell me what evidence would show if you're right.'",
+      "lookFor": "Links with reasons, such as more insects because frogs ate them, and fewer herons because they ate frogs. Evidence: counts before and after, or a pond where the frogs survived.",
+      "ifNotYet": "Lay out the kelp cards, take one away and say each link aloud. Then do the same with the pond, one card at a time.",
+      "standards": ["MS-LS2-4"],
+      "milestone": "Argues with evidence how a change affects populations in an ecosystem."
+    },
+    {
+      "id": "g7-s03-l04-c2",
+      "prompt": "Say: 'Bees are disappearing from a farm. Idea A: rent beehives every spring. Idea B: plant strips of wildflowers. Compare them for me. What must a good answer do, and what are the limits?'",
+      "lookFor": "Names at least two criteria and a constraint, gives a strength and a weakness of each, and chooses with a reason. For example, hives work at once but cost money each year; flowers are slower but feed many kinds of bee.",
+      "ifNotYet": "Make a small table with one column for each criterion, and fill in one box at a time. Then ask which box matters most.",
+      "standards": ["MS-LS2-5"],
+      "milestone": "Compares design solutions that protect biodiversity and ecosystem services."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-s03-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "When one piece changes",
+        "instructions_parent": "Clear the table of notes. Several questions have more than one good answer; look for links and reasons.",
+        "items": [
+          { "type": "problem", "text": "What is biodiversity? Why is it a kind of insurance?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name two services that an ecosystem gives people, and what we'd have to do without them.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Finish the chain for the kelp forest: sea otters disappear → ______ → ______ → ______.", "answer": "none" },
+          { "type": "problem", "text": "Here are made-up counts for one bay. Urchins and kelp are for each square meter. What claim can you make? Use numbers, and say what else you'd want to know.", "visual": { "kind": "table", "rows": [["Year", "Otters", "Urchins", "Kelp plants"], ["1", "100", "20", "12"], ["5", "24", "160", "1"]] }, "answer": "lines", "lines": 4 },
+          { "type": "problem", "text": "Draw a hillside with a stream at the bottom. On one half show plants, and on the other show none. Use arrows and labels to show what happens to rain and soil on each.", "answer": "space", "space": 2.2 },
+          { "type": "problem", "text": "A town wants to stop mud from washing into its lake. Plan A: a concrete wall, 90,000 dollars, works at once, no wildlife. Plan B: a wide strip of shrubs and grass, 40,000 dollars, takes 3 years to fill in, home for birds and insects. Choose one, or a mix, and defend it with two criteria and one constraint.", "answer": "lines", "lines": 5 },
+          { "type": "problem", "text": "Sofia says, \"Losing one kind of insect doesn't matter. There are thousands.\" When might she be right, and when might she be wrong?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A warm winter lets a beetle spread into a pine forest. Over ten years it kills most of the big pines. Predict one population that will go down, one that will go up, and one nonliving thing that will change. Give a reason for each.", "answer": "lines", "lines": 5 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "Take away one piece of an ecosystem, and the change can travel a long way.", "show": [{ "text": "otter" }, { "text": "urchin" }, { "text": "kelp" }, { "text": "fish" }] },
+      {
+        "type": "order",
+        "say": "Sea otters vanish from a bay. What happens, in order?",
+        "items": [
+          { "text": "Fewer urchins get eaten" },
+          { "text": "Urchins multiply" },
+          { "text": "Kelp is eaten away" },
+          { "text": "Fish lose their shelter" }
+        ],
+        "hints": ["What do otters eat?", "Go one link at a time: otter, urchin, kelp, fish."]
+      },
+      {
+        "type": "choose",
+        "say": "Rain falls on a bare hill and on a grassy hill. What reaches the stream from the bare one?",
+        "options": [
+          { "text": "Muddy water, and usually more of it" },
+          { "text": "Clear water, and less of it" },
+          { "text": "The same as from the grassy hill" }
+        ],
+        "answer": 0,
+        "hints": ["What holds the soil in place on the grassy hill?", "With no roots or leaves, water runs off fast and carries soil along."]
+      },
+      {
+        "type": "sort",
+        "say": "Choosing a plan to save a wetland: is it a criterion or a constraint?",
+        "bins": [{ "text": "Criterion: it must do this" }, { "text": "Constraint: a limit" }],
+        "items": [
+          { "text": "Keeps the water clean", "bin": 0 },
+          { "text": "No more than 5,000 dollars", "bin": 1 },
+          { "text": "Gives frogs a home", "bin": 0 },
+          { "text": "Finished before winter", "bin": 1 }
+        ],
+        "hints": ["Is it a job to do, or a line you can't cross?", "Money and time are limits. Clean water and frogs are goals."]
+      },
+      {
+        "type": "choose",
+        "say": "Farm A has one kind of bee. Farm B has ten kinds. A disease kills one kind of bee on each. Which farm is safer?",
+        "options": [
+          { "text": "Farm A, because it's simpler" },
+          { "text": "Both the same" },
+          { "text": "Farm B, because other bees can still do the job" }
+        ],
+        "answer": 2,
+        "hints": ["How many kinds are left on each farm?", "Variety works like insurance."]
+      },
+      {
+        "type": "choose",
+        "say": "Otters stayed in a lagoon that killer whales couldn't enter, but vanished from the bay next to it. Why is that good evidence?",
+        "options": [
+          { "text": "Lagoons are always better for otters" },
+          { "text": "The two places are alike except for the killer whales" },
+          { "text": "It proves that whales like bays" }
+        ],
+        "answer": 1,
+        "hints": ["What would a fair test keep the same?", "Same area, same weather, same years. What was different?"]
+      },
+      {
+        "type": "choose",
+        "say": "Two plans both clean the water. One is cheap and slow, the other is fast and costly. How should you choose?",
+        "options": [
+          { "text": "Always take the cheapest" },
+          { "text": "Always take the fastest" },
+          { "text": "Decide which criteria and limits matter most here, then compare" }
+        ],
+        "answer": 2,
+        "hints": ["Would every town choose the same way?", "What if the lake is dying this year? What if there's no money?"]
+      },
+      { "type": "done", "say": "You can follow a change through a whole ecosystem, and plan how to help!", "offscreen": "Find one thing outdoors that nature does for your neighborhood for free. What would it cost to replace?" }
+    ]
+  }
+}

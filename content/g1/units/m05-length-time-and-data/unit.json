@@ -1,0 +1,94 @@
+{
+  "id": "g1-m05",
+  "number": 5,
+  "title": "Length, time and data",
+  "theme": "Order and compare lengths, measure with units laid end to end, tell time to the hour and half hour, and sort, chart and compare data in up to three groups.",
+  "lessons": ["g1-m05-l01", "g1-m05-l02", "g1-m05-l03", "g1-m05-l04", "g1-m05-l05", "g1-m05-l06", "g1-m05-l07"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g1-m05-check-01",
+      "prompt": "Put three pencils of different lengths on the table, mixed up and not lined up. Say: 'Put these in order from longest to shortest.'",
+      "lookFor": "Your child lines up the ends first, then puts the pencils longest, middle, shortest.",
+      "ifNotYet": "Revisit g1-m05-l01. Play Line Them Up from that lesson a few times a week, always starting at the tape line, then ask this item again on a new day.",
+      "standards": ["1.MD.A.1"],
+      "lessons": ["g1-m05-l01"]
+    },
+    {
+      "id": "g1-m05-check-02",
+      "prompt": "Set the paper plate clock to 9 o'clock. Say: 'What time is it? Write it the digital way.'",
+      "lookFor": "9 o'clock, written 9:00, with the reason that the short hand is on 9 and the long hand is on 12.",
+      "ifNotYet": "Revisit g1-m05-l04. Play Clock Says from that lesson for a week, naming the short hand first each time. Then ask again.",
+      "standards": ["1.MD.B.3"],
+      "lessons": ["g1-m05-l04"]
+    },
+    {
+      "id": "g1-m05-check-03",
+      "prompt": "Hand your child a spoon and a pile of same-size paper clips. Say: 'How many paper clips long is the spoon? Show me.'",
+      "lookFor": "Clips laid from one end of the spoon to the other, touching, with no gaps or overlaps, counted and said with the unit: 'The spoon is __ paper clips long.'",
+      "ifNotYet": "Revisit g1-m05-l03. Play Clip Trains from that lesson for a week, saying 'touch, touch, touch' as each clip goes down. Then ask again.",
+      "standards": ["1.MD.A.2"],
+      "lessons": ["g1-m05-l03"]
+    },
+    {
+      "id": "g1-m05-check-04",
+      "prompt": "Give your child a pile of 5 buttons, 3 beans and 6 pieces of pasta. Say: 'Sort these and make a chart. How many are in each group? How many in all?'",
+      "lookFor": "A chart with 5, 3 and 6 marks or boxes, one per thing, and a total of 14.",
+      "ifNotYet": "Revisit g1-m05-l06. Play Bowl to Chart from that lesson with two kinds of things, then three, for a week. Then ask again.",
+      "standards": ["1.MD.C.4"],
+      "lessons": ["g1-m05-l06"]
+    },
+    {
+      "id": "g1-m05-check-05",
+      "prompt": "Say: 'We can't move the couch to the doorway. How can you find out which is longer?' Then: 'The rope is longer than the scarf, and the scarf is longer than the sock. Which is longer, the rope or the sock?'",
+      "lookFor": "Uses a string or strip made as long as one thing and carried to the other. Then: the rope, because it is longer than the scarf and the scarf is longer than the sock.",
+      "ifNotYet": "Revisit g1-m05-l02. Play String Snake and Who Is in the Middle? from that lesson for a week, then ask again.",
+      "standards": ["1.MD.A.1"],
+      "lessons": ["g1-m05-l02"]
+    },
+    {
+      "id": "g1-m05-check-06",
+      "prompt": "Write 3:30 on a card. Say: 'Read this time. Show it on the paper plate clock.'",
+      "lookFor": "'Half past 3' or 'three thirty', with the long hand on 6 and the short hand halfway between 3 and 4.",
+      "ifNotYet": "Revisit g1-m05-l05. Play Half-Past Walk from that lesson for a week, watching the short hand move as the long hand turns. Then ask again.",
+      "standards": ["1.MD.B.3"],
+      "lessons": ["g1-m05-l05"]
+    },
+    {
+      "id": "g1-m05-check-07",
+      "prompt": "Lay paper clips along a book with a gap in the middle and two clips overlapping at the end. Say: 'I measured this book. Did I do it right? Fix it and tell me how long the book is.'",
+      "lookFor": "Your child names the gap and the overlap, lays the clips end to end with no gaps or overlaps, and gives the new count with the unit.",
+      "ifNotYet": "Revisit g1-m05-l03. Do the Fix My Measuring step from that lesson with a new object each day for a week. Then ask again.",
+      "standards": ["1.MD.A.2"],
+      "lessons": ["g1-m05-l03"]
+    },
+    {
+      "id": "g1-m05-check-08",
+      "prompt": "Draw a chart: Cats 8, Dogs 5, Fish 3. Say: 'How many more chose cats than dogs? How many fewer chose fish than dogs?'",
+      "lookFor": "3 more (8 - 5 = 3) and 2 fewer (5 - 3 = 2), shown by matching the rows or with a number sentence.",
+      "ifNotYet": "Revisit g1-m05-l07. Play Match and Count from that lesson for a week, drawing a line from each counter to its partner. Then ask again.",
+      "standards": ["1.MD.C.4"],
+      "lessons": ["g1-m05-l07"]
+    },
+    {
+      "id": "g1-m05-check-m1",
+      "prompt": "Give your child a pencil, a spoon and a book, and paper clips. Say: 'Measure each one with clips. Then put them in order from shortest to longest. How do the numbers help you?'",
+      "lookFor": "Each thing measured end to end with no gaps or overlaps, the three put in order, and the idea that more clips of the same size means longer.",
+      "ifNotYet": "Revisit g1-m05-l01 and g1-m05-l03. Play Clip Trains for a week, ending each round by lining up the measured things to check the order. Then try the item again.",
+      "standards": ["1.MD.A.1", "1.MD.A.2"],
+      "lessons": ["g1-m05-l01", "g1-m05-l03"]
+    },
+    {
+      "id": "g1-m05-check-m2",
+      "prompt": "Draw a chart of bedtimes for toys: 7:30 has 2 toys, 8:00 has 5 toys, 8:30 has 3 toys. Say: 'Show 8:30 on the paper plate clock. How many more toys go to bed at 8:00 than at 7:30? How many toys in all?'",
+      "lookFor": "Long hand on 6 and short hand halfway between 8 and 9; 3 more (5 - 2 = 3); 10 toys in all.",
+      "ifNotYet": "Revisit g1-m05-l05 and g1-m05-l07. Make a chart of the family's half-hour times for a week (wake up, lunch, bed) and ask one clock question and one chart question about it each day. Then try the item again.",
+      "standards": ["1.MD.B.3", "1.MD.C.4"],
+      "lessons": ["g1-m05-l05", "g1-m05-l07"]
+    }
+  ]
+}

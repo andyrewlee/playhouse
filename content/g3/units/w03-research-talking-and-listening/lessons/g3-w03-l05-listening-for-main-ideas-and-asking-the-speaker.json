@@ -1,0 +1,138 @@
+{
+  "id": "g3-w03-l05",
+  "order": 5,
+  "title": "Listening for main ideas and asking the speaker",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["SL.3.2", "SL.3.3"],
+  "objective": "Your child listens to a talk read aloud and studies a chart with numbers and a labeled drawing, then tells the main idea and the details that support it from each kind of information. Your child asks a speaker good questions about what they heard, and answers questions about their own talk with extra detail and examples instead of one-word answers.",
+  "objectiveChild": "I can find the main idea and details when I listen or look at a chart, ask a speaker good questions and answer questions with details.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The talk Our Backyard Garden in this lesson, with its chart and drawing idea",
+    "A sheet of paper with the garden chart copied on it in large print",
+    "Paper and colored pencils for the garden drawing",
+    "An umbrella or a large mixing bowl",
+    "Index cards",
+    "Sticky notes",
+    "A pencil",
+    "A short video or a talk by a family member for day 2, watched or heard together"
+  ],
+  "vocabulary": [
+    {"word": "main idea", "meaning": "What a talk, a chart or a text is mostly about, the big point."},
+    {"word": "supporting detail", "meaning": "A fact, number or example that shows the main idea is true."},
+    {"word": "speaker", "meaning": "The person giving a talk or sharing information out loud."},
+    {"word": "chart", "meaning": "Information shown in rows and columns, often with numbers."},
+    {"word": "elaborate", "meaning": "To say more, with details, reasons or examples, so your answer is clear and full."}
+  ],
+  "prerequisites": ["g3-w03-l04", "g3-r02-l02"],
+  "checks": [
+    {
+      "id": "g3-w03-l05-c1",
+      "prompt": "Read aloud a short informational paragraph your child hasn't seen, or play a short educational video together, and show one chart or picture about the same topic. Say: 'Tell me the main idea, and two details that support it. Use at least one detail from the chart or picture.'",
+      "lookFor": "A main idea in one sentence that covers the whole piece, not just one fact, and two details that really support it, one of them taken from the chart or picture, such as a number.",
+      "ifNotYet": "Play it again in parts. After each part ask 'What was that part mostly about?' Then ask 'What do all the parts have in common?' to build the main idea.",
+      "standards": ["SL.3.2"],
+      "milestone": "States the main idea of information heard and seen, with two supporting details, one from a chart or picture."
+    },
+    {
+      "id": "g3-w03-l05-c2",
+      "prompt": "Give a 1 minute talk about something you did this week. Say: 'Ask me two questions about my talk.' Answer them. Then say: 'Tell me about something you made or did this week,' and ask your child two questions about it.",
+      "lookFor": "Two questions about your talk that ask for more information (how, why, what happened), and answers to your questions that add details, reasons or examples, such as 'It was hard because the glue kept slipping, so I used tape instead.'",
+      "ifNotYet": "Give question starters on cards (Why did..., How did..., What happened when...) and an answer frame: 'Yes, because ___. For example, ___.'",
+      "standards": ["SL.3.3"],
+      "milestone": "Asks a speaker questions that seek more information and answers questions with elaboration and detail."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-w03-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Listening for main ideas and asking the speaker",
+        "instructions_parent": "First watch a short educational video together or listen to a family member give a 2 minute talk. Read each item aloud (read the owl paragraph in 2 aloud); your child writes short answers for 1 to 6, and 7 and 8 are out loud.",
+        "items": [
+          {"type": "problem", "text": "What is the difference between a main idea and a supporting detail?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Listen to Zainab's talk for her nature club: \"Owls hunt at night. Their big eyes help them see in the dark. Their soft feathers make almost no sound when they fly. Their sharp ears can hear a mouse moving in the grass.\" What is her main idea?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Name two details that support it.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Omar kept this chart for his class weather station: \"Rainy days in March: 9. Rainy days in April: 12. Rainy days in May: 7.\" Which month had the most rainy days? What does the chart show about April?", "answer": "lines", "lines": 2, "visual": {"kind": "table", "rows": [["Month", "Rainy days"], ["March", "9"], ["April", "12"], ["May", "7"]]}},
+          {"type": "problem", "text": "Tell the main idea of today's video or talk in one sentence.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Give two details from the video or talk that support it, one from something you saw (a picture, a chart, a number) if there was one.", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "Ask the speaker (or me, about the video) two questions that ask for more information."},
+          {"type": "oral", "text": "Grandma calls and asks \"What did you learn today?\" Answer with the main idea, a detail and an example."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read the talk Our Backyard Garden aloud and show its chart before this game. Your child finds the main idea, picks a supporting detail, reads a number from the chart, chooses a good question for the speaker and picks an answer with detail.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "When you listen to a talk or look at a chart, find the main idea first. Then find the details that support it.",
+        "show": {"text": "Main idea. Supporting details."}
+      },
+      {
+        "type": "choose",
+        "say": "Nia's talk was about her family's first garden. Which is the main idea of the whole talk?",
+        "options": [{"text": "Our small garden grew lots of food and taught us what plants need."}, {"text": "We picked tomatoes."}, {"text": "Carrots grow under the ground."}],
+        "answer": 0,
+        "hints": [
+          "The main idea is what the whole talk is mostly about, not one small fact. Which one covers everything?",
+          "Two of these are single details. Which one is big enough to hold all of them?"
+        ],
+        "praise": "Yes! The main idea covers the whole talk, and the other facts support it."
+      },
+      {
+        "type": "choose",
+        "say": "Which detail supports the idea that plants need sunlight?",
+        "options": [{"text": "My little brother likes carrots."}, {"text": "We started the garden in May."}, {"text": "The beans in the shady corner grew slower than the beans in the sun."}],
+        "answer": 2,
+        "hints": [
+          "Which detail is about sun or shade?",
+          "A supporting detail shows the idea is true. Which one compares plants in the sun with plants in the shade?"
+        ],
+        "praise": "Right. That detail is evidence that sunlight matters."
+      },
+      {
+        "type": "choose",
+        "say": "Nia's chart says: tomatoes, 46. Beans, 9 bowls. Carrots, 30. How many carrots did the family pick?",
+        "options": [{"text": "46 carrots"}, {"text": "30 carrots"}, {"text": "9 carrots"}],
+        "answer": 1,
+        "hints": [
+          "Listen for the word carrots in the chart. What number comes right after it?",
+          "The other numbers belong to the tomatoes and the beans. Which number goes with carrots?"
+        ],
+        "praise": "Yes. You read the number that goes with carrots."
+      },
+      {
+        "type": "choose",
+        "say": "Nia finished her talk. Which question asks her for more information about the garden?",
+        "options": [{"text": "What is your favorite cartoon?"}, {"text": "Why do you think the shady beans grew slower?"}, {"text": "Can I go now?"}],
+        "answer": 1,
+        "hints": [
+          "A good question to a speaker is about what they said. Which one is about the garden?",
+          "Which question starts with why and asks Nia to explain something from her talk?"
+        ],
+        "praise": "Right. A why question about the talk helps you learn more."
+      },
+      {
+        "type": "choose",
+        "say": "Someone asks you: Did you like working in the garden? Which answer gives detail?",
+        "options": [{"text": "Yes."}, {"text": "I don't know."}, {"text": "Yes. My favorite part was picking the tomatoes, because they were warm from the sun and sweet."}],
+        "answer": 2,
+        "hints": [
+          "An answer with detail says more than one word. Which one tells what and why?",
+          "Look for an answer with a favorite part and a because."
+        ],
+        "praise": "Yes! You answered the question and added detail and a reason."
+      },
+      {
+        "type": "done",
+        "say": "You found main ideas and details, asked good questions and answered with detail!",
+        "offscreen": "Ask a grown-up about their day, then ask one why question about something they said."
+      }
+    ]
+  }
+}

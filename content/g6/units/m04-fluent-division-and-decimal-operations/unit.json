@@ -1,0 +1,106 @@
+{
+  "id": "g6-m04",
+  "number": 4,
+  "title": "Fluent division and decimal operations",
+  "theme": "Divide multi-digit numbers with long division, first by one-digit and then by two-digit divisors, deciding what each remainder means; then add, subtract, multiply and divide multi-digit decimals with the standard algorithms, placing the decimal point by reasoning and checking every answer with an estimate or the opposite operation.",
+  "lessons": ["g6-m04-l01", "g6-m04-l02", "g6-m04-l03", "g6-m04-l04", "g6-m04-l05"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g6-m04-check-01",
+      "prompt": "Say: 'Divide 9,252 ÷ 6 with long division. Then check your answer by multiplying.'",
+      "lookFor": "1,542, with the four steps at each place, and the check 1,542 × 6 = 9,252.",
+      "ifNotYet": "Revisit g6-m04-l01. Work one division a day on grid paper for a week, saying 'divide, multiply, subtract, bring down' at each place, then ask again.",
+      "standards": ["6.NS.B.2"],
+      "lessons": ["g6-m04-l01"]
+    },
+    {
+      "id": "g6-m04-check-02",
+      "prompt": "Say: 'Subtract 58.4 - 19.637. Estimate first, then check with addition.'",
+      "lookFor": "38.763, with 58.4 written as 58.400 and the decimal points lined up. The estimate is about 58 - 20 = 38, and 38.763 + 19.637 = 58.4.",
+      "ifNotYet": "Revisit g6-m04-l03. Draw place-value columns on grid paper and write the placeholder zeros before subtracting. Do one problem a day for a week, then ask again.",
+      "standards": ["6.NS.B.3"],
+      "lessons": ["g6-m04-l03"]
+    },
+    {
+      "id": "g6-m04-check-03",
+      "prompt": "Say: 'Divide 8,526 ÷ 42. Estimate first.'",
+      "lookFor": "203, with a 0 in the tens place of the quotient (42 does not fit in 12). The estimate 8,000 ÷ 40 = 200 shows the answer has three digits.",
+      "ifNotYet": "Revisit g6-m04-l02. List the multiples of 42 down the side of the paper and estimate before every problem. Do one division a day for a week, then ask again.",
+      "standards": ["6.NS.B.2"],
+      "lessons": ["g6-m04-l02"]
+    },
+    {
+      "id": "g6-m04-check-04",
+      "prompt": "Say: 'Multiply 6.25 × 3.6. Use an estimate to check where the decimal point goes.'",
+      "lookFor": "22.5 (or 22.500). 625 × 36 = 22,500, and 3 decimal places gives 22.500. The estimate 6 × 4 = 24 agrees.",
+      "ifNotYet": "Revisit g6-m04-l04. Write the estimate in a box before multiplying, then place the decimal point by counting places and compare. Do one product a day for a week, then ask again.",
+      "standards": ["6.NS.B.3"],
+      "lessons": ["g6-m04-l04"]
+    },
+    {
+      "id": "g6-m04-check-05",
+      "prompt": "Say: 'Divide 30.6 ÷ 0.85. Show me how you made the divisor a whole number.'",
+      "lookFor": "36. Both numbers are multiplied by 100: 3,060 ÷ 85 = 36. Check: 36 × 0.85 = 30.6.",
+      "ifNotYet": "Revisit g6-m04-l05. Write the power of 10 beside both numbers before rewriting, and check every quotient by multiplying. Do one problem a day for a week, then ask again.",
+      "standards": ["6.NS.B.3"],
+      "lessons": ["g6-m04-l05"]
+    },
+    {
+      "id": "g6-m04-check-06",
+      "prompt": "Say: 'A theater has 1,350 people coming, and each row seats 28. How many rows do they need? Why?'",
+      "lookFor": "49 rows. 1,350 ÷ 28 = 48 remainder 6, and the last 6 people still need a row, so the quotient rounds up.",
+      "ifNotYet": "Revisit g6-m04-l02. Play Remainder Stories from that lesson for a week, saying what the answer counts before dividing, then ask again.",
+      "standards": ["6.NS.B.2"],
+      "lessons": ["g6-m04-l02"]
+    },
+    {
+      "id": "g6-m04-check-07",
+      "prompt": "Say: 'Add 4.8 + 17.06 + 0.375.'",
+      "lookFor": "22.235, with the decimal points lined up in one column and the empty places treated as zeros.",
+      "ifNotYet": "Revisit g6-m04-l03. Play Cover the Total from that lesson for a week, then ask again.",
+      "standards": ["6.NS.B.3"],
+      "lessons": ["g6-m04-l03"]
+    },
+    {
+      "id": "g6-m04-check-08",
+      "prompt": "Say: 'What is 0.04 × 0.7? Why does the answer have three decimal places?'",
+      "lookFor": "0.028. 4 × 7 = 28, and hundredths times tenths makes thousandths, so a 0 goes in front of the 28.",
+      "ifNotYet": "Revisit g6-m04-l04. Shade a tenth of a tenth on a 10 by 10 grid, then talk through what a tenth of a hundredth would be. Do one tiny product a day for a week, then ask again.",
+      "standards": ["6.NS.B.3"],
+      "lessons": ["g6-m04-l04"]
+    },
+    {
+      "id": "g6-m04-check-09",
+      "prompt": "Write 4,824 ÷ 8 = 63. Say: 'Ezra got this answer. Is Ezra right? Convince me.'",
+      "lookFor": "No. 63 × 8 is only 504, and 4,800 ÷ 8 = 600, so the answer is about 600. Ezra skipped the 0 in the tens place. The answer is 603.",
+      "ifNotYet": "Revisit g6-m04-l01. Estimate before every division, and make sure each digit of the dividend after the first has a digit above it. Check one wrong answer a day for a week, then ask again.",
+      "standards": ["6.NS.B.2"],
+      "lessons": ["g6-m04-l01"]
+    },
+    {
+      "id": "g6-m04-check-10",
+      "prompt": "Say: 'Divide 18.9 ÷ 4 with long division. Keep going until nothing is left.'",
+      "lookFor": "4.725. The decimal point goes straight up, and your child annexes zeros (18.900) to keep dividing. Check: 4.725 × 4 = 18.9.",
+      "ifNotYet": "Revisit g6-m04-l05. Draw the decimal point in the quotient first, and ask 'Is 18.9 the same as 18.90?' when something is left. Do one problem a day for a week, then ask again.",
+      "standards": ["6.NS.B.3"],
+      "lessons": ["g6-m04-l05"]
+    },
+    {
+      "id": "g6-m04-check-m1",
+      "prompt": "Say: 'A school raised $3,852 and shares it equally among 12 classes. Each class then spends $187.65 on art supplies. How much money does each class have left?'",
+      "lookFor": "$133.35. First 3,852 ÷ 12 = 321 dollars for each class, by long division. Then 321.00 - 187.65 = 133.35, with the decimal points lined up. Does your child plan the two steps before starting and check each one?",
+      "ifNotYet": "Revisit g6-m04-l02 and g6-m04-l03. For a week, do one two-step money story a day: your child says the two steps out loud before working, then checks each step. Then try the item again.",
+      "standards": ["6.NS.B.2", "6.NS.B.3", "MP1"],
+      "lessons": ["g6-m04-l02", "g6-m04-l03"]
+    },
+    {
+      "id": "g6-m04-check-m2",
+      "prompt": "Say: 'A printer prints 1,512 pages in 18 minutes. How many pages does it print each minute? Each page uses $0.035 of ink. How much ink does it use each minute?'",
+      "lookFor": "84 pages a minute (1,512 ÷ 18 = 84). Then 84 × 0.035 = 2.94, so $2.94 of ink a minute. An estimate such as 80 × 0.04 = 3.20 shows the answer is about $3.",
+      "ifNotYet": "Revisit g6-m04-l02 and g6-m04-l04. For a week, do one rate story a day that divides whole numbers and then multiplies by a decimal, with an estimate for each step. Then try the item again.",
+      "standards": ["6.NS.B.2", "6.NS.B.3", "MP2"],
+      "lessons": ["g6-m04-l02", "g6-m04-l04"]
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "id": "g4-m13-l07",
+  "order": 7,
+  "title": "Finding every line of symmetry",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.G.A.3", "MP7"],
+  "objective": "Your child learns that a figure can have no lines of symmetry, exactly one, or several, and tests every possible fold to find them all. They draw all the lines of symmetry of squares, rectangles, rhombuses, triangles, regular shapes and letters, and notice that a slanted parallelogram has none even though it looks balanced.",
+  "objectiveChild": "I can find and draw every line of symmetry of a shape.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Two square paper napkins, or two paper squares",
+    "Five paper shapes you cut out (see Prep)",
+    "Thin paper to trace on",
+    "Scissors",
+    "A ruler",
+    "A pencil",
+    "A small mirror, if you have one",
+    "A large sheet of paper",
+    "Index cards"
+  ],
+  "vocabulary": [
+    {"word": "line of symmetry", "meaning": "A line across a shape that folds it into two parts that match exactly."},
+    {"word": "regular shape", "meaning": "A shape whose sides are all the same length and whose angles are all the same size."},
+    {"word": "diagonal", "meaning": "A line segment that joins two corners of a shape that are not next to each other."}
+  ],
+  "prerequisites": ["g4-m13-l06"],
+  "checks": [
+    {
+      "id": "g4-m13-l07-c1",
+      "prompt": "Give your child a paper square and a paper rectangle that is not a square. Say: 'Find every line of symmetry on each shape. Draw them all with a ruler. How do you know you found them all?'",
+      "lookFor": "4 lines on the square (across, down and both corner-to-corner diagonals) and 2 lines on the rectangle (across and down), with the rectangle's diagonal fold tested and rejected.",
+      "ifNotYet": "Make a fold checklist: down the middle, across the middle, corner to corner one way, corner to corner the other way. Your child tries all four folds on one shape a day for a week, ticking each that works, then ask again.",
+      "standards": ["4.G.A.3"],
+      "milestone": "Finds every line on both shapes and explains the diagonal."
+    },
+    {
+      "id": "g4-m13-l07-c2",
+      "prompt": "Draw a leaning parallelogram with no right angles and two longer sides. Say: 'How many lines of symmetry does this shape have? Prove it.'",
+      "lookFor": "None, with your child folding a paper copy across, down and corner to corner and showing that no fold makes the halves match.",
+      "ifNotYet": "Trace it on thin paper and cut it out. Try each fold together and hold it to the light. Then draw a rectangle beside it and compare. Repeat with a new leaning shape later in the week.",
+      "standards": ["4.G.A.3"],
+      "milestone": "Says none and shows every fold failing, without help."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m13-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Finding every line of symmetry",
+        "instructions_parent": "Your child draws in the spaces and writes the number of lines of symmetry in the boxes. They can draw the lines right on the shapes, or trace and fold them.",
+        "items": [
+          {"type": "problem", "text": "Malik's notebook cover is a rectangle that is not a square. Draw it and draw all its lines of symmetry.", "answer": "space", "space": 1.0},
+          {"type": "problem", "text": "Keiko folds a square paper napkin. Draw a square and draw all its lines of symmetry. How many are there?", "answer": "box", "work": 1.0},
+          {"type": "problem", "text": "How many lines of symmetry does the capital letter H have?", "answer": "box"},
+          {"type": "problem", "text": "How many lines of symmetry does the capital letter S have?", "answer": "box"},
+          {"type": "problem", "text": "Malik is making a sign with a capital letter that has exactly one line of symmetry going across. Name a letter that would work.", "answer": "box"},
+          {"type": "problem", "text": "How many lines of symmetry does a triangle with 3 equal sides have?", "answer": "box", "visual": {"kind": "shapes", "shapes": ["triangle"], "size": 0.9}},
+          {"type": "problem", "text": "How many lines of symmetry does a leaning rhombus with no square corners have? Where are they?", "answer": "lines", "lines": 1, "visual": {"kind": "shapes", "shapes": ["rhombus"], "size": 0.9}},
+          {"type": "problem", "text": "How many lines of symmetry does a leaning parallelogram with two longer sides have?", "answer": "box", "visual": {"kind": "shapes", "shapes": ["parallelogram"], "size": 0.9}},
+          {"type": "problem", "text": "Keiko's garden stepping stone is a regular hexagon, with 6 equal sides and 6 equal angles. How many lines of symmetry does it have?", "answer": "box", "visual": {"kind": "shapes", "shapes": ["hexagon"], "size": 0.9}},
+          {"type": "problem", "text": "Draw a shape that has exactly 1 line of symmetry and a shape that has none.", "answer": "space", "space": 1.2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A shape can have no lines of symmetry, one line or many. To find them all, try every fold.", "show": [{"shape": "heart"}, {"shape": "rectangle"}, {"shape": "square"}]},
+      {
+        "type": "choose",
+        "say": "A rectangle is longer than it is wide. How many lines of symmetry does it have?",
+        "options": [{"numeral": "1"}, {"numeral": "4"}, {"numeral": "2"}],
+        "answer": 2,
+        "hints": [
+          "Fold it the long way. Do the halves match? Now fold it the short way.",
+          "Try corner to corner. Do the corners land on each other, or stick out?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many lines of symmetry does a square have?",
+        "options": [{"numeral": "2"}, {"numeral": "4"}, {"numeral": "8"}],
+        "answer": 1,
+        "hints": [
+          "A square folds down the middle and across the middle, like a rectangle. Does it also fold corner to corner?",
+          "Count the folds through the middles of the sides, then add the folds from corner to corner."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which letter has no line of symmetry?",
+        "options": [{"letter": "N"}, {"letter": "H"}, {"letter": "T"}],
+        "answer": 0,
+        "hints": [
+          "Picture folding each letter down the middle. Which ones match?",
+          "Now picture folding the leftover letter across the middle too. Does it ever match?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort by how many lines of symmetry.",
+        "bins": [{"text": "No lines"}, {"text": "Exactly 1 line"}, {"text": "Exactly 2 lines"}],
+        "items": [
+          {"letter": "F", "bin": 0},
+          {"letter": "Z", "bin": 0},
+          {"letter": "A", "bin": 1},
+          {"letter": "B", "bin": 1},
+          {"letter": "H", "bin": 2},
+          {"text": "long rectangle", "bin": 2}
+        ],
+        "hints": [
+          "Test a fold down the middle and a fold across the middle for each one.",
+          "Count how many of those folds work. Some work for neither, some for one, some for both."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A triangle has 3 equal sides. How many lines of symmetry does it have?",
+        "options": [{"numeral": "1"}, {"numeral": "3"}, {"numeral": "6"}],
+        "answer": 1,
+        "hints": [
+          "Fold a corner down so it lands on the middle of the side across from it. Do the halves match?",
+          "Can you make that same fold from each corner?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A circle can be folded in half through its center in any direction. How many lines of symmetry does it have?",
+        "options": [{"text": "just 1"}, {"text": "4"}, {"text": "more than anyone can count"}],
+        "answer": 2,
+        "hints": [
+          "Fold it through the center one way. Now turn it a little and fold again. Does that work too?",
+          "Is there any direction through the center that does not work?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ben says a leaning parallelogram with no square corners and two longer sides has 2 lines of symmetry. Is he right?",
+        "options": [{"text": "No, no fold makes the halves match"}, {"text": "Yes, through the middles of the sides"}],
+        "answer": 0,
+        "hints": [
+          "Fold it down the middle in your mind. Do the slanted sides land on each other?",
+          "A fold across the middle and a corner-to-corner fold both leave pieces sticking out. What does that tell you?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You tested every fold and found all the lines of symmetry, or none.",
+        "offscreen": "Cut a square from paper and fold it to find all its lines of symmetry. Then try a page from a notebook."
+      }
+    ]
+  }
+}

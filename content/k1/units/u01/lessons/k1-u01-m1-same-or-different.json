@@ -1,0 +1,114 @@
+{
+  "id": "k1-u01-m1",
+  "order": 1,
+  "title": "Same or Different",
+  "strand": "math",
+  "domain": "sorting",
+  "week": 1,
+  "standards": ["K.MD.B.3"],
+  "skills": ["md-sort-classify"],
+  "foundations": ["P-MATH 9", "P-SCI 3"],
+  "objective": "Matches two pictures or objects that are exactly the same.",
+  "objectiveChild": "Let's find twins: two things that are just the same.",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "same-different cards (to print)",
+    "3 pairs of your child's socks",
+    "a basket",
+    "Find the Twin page (to print)",
+    "crayons",
+    "music for freeze dance"
+  ],
+  "manipulatives": ["same-different-cards"],
+  "vocabulary": ["same", "different", "match", "twin", "pair"],
+  "checks": [
+    {
+      "id": "k1-u01-m1-check",
+      "prompt": "in play, lay out 3 cards face up. Hand your child a card that matches one of them. Say: Can you find its twin? Do it 3 times with different cards.",
+      "lookFor": "your child finds the exact match 3 times out of 3, or 2 of 3 and fixes the third themselves.",
+      "ifNotYet": "Not yet looks like: your child picks at random or picks a \"close\" picture (two animals). If they got it, add pairs that look a bit alike. If not yet, use 2 pairs and real objects on review days.",
+      "standards": ["K.MD.B.3"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u01-m1.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Find the Twin",
+        "skill_ids": ["md-sort-classify"],
+        "instruction_for_parent": "In each row, point to the picture on the left. Ask: Which one is the same? Your child points to the match on the right and colors it.",
+        "layout": "grid",
+        "items": [
+          {"pictures": ["apple", "apple", "car"], "task": "color the twin"},
+          {"pictures": ["dog", "fish", "dog"], "task": "color the twin"},
+          {"pictures": ["sock", "sock", "hat"], "task": "color the twin"},
+          {"pictures": ["star", "moon", "star"], "task": "color the twin"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child with a pair of their socks. Today: finding two things that are just the same.",
+    "screens": [
+      {"type": "show", "say": "Here is an apple.", "show": {"picture": "apple"}},
+      {
+        "type": "choose",
+        "say": "Tap its twin.",
+        "hints": [
+          "Hmm, let's look again.",
+          "Look at the apple. Which one looks just like it?",
+          "This apple is the same. Tap it!"
+        ],
+        "praise": "You found the apple that is just the same!",
+        "parentCard": "Ask: How do you know they match?",
+        "options": [{"picture": "apple"}, {"picture": "car"}],
+        "answer": 0
+      },
+      {"type": "show", "say": "Here is a dog.", "show": {"picture": "dog"}},
+      {
+        "type": "choose",
+        "say": "Tap its twin.",
+        "hints": [
+          "Hmm, let's look again.",
+          "Look at the dog. Find another dog.",
+          "This dog is the same. Tap it!"
+        ],
+        "praise": "Dog and dog. They match!",
+        "parentCard": "Ask: What sound does the dog make?",
+        "options": [{"picture": "fish"}, {"picture": "dog"}],
+        "answer": 1
+      },
+      {
+        "type": "place",
+        "say": "Drag the sock to its twin.",
+        "hints": [
+          "Hmm, let's look again.",
+          "Which one is a sock too?",
+          "This is its twin. Watch, then you slide it here."
+        ],
+        "praise": "You put the sock with its twin. A pair!",
+        "parentCard": "Hold up two of your child's real socks. Ask: Same or different?",
+        "items": [{"picture": "sock", "name": "the sock"}],
+        "spots": [{"picture": "sock", "name": "the sock"}, {"picture": "shoe", "name": "the shoe"}],
+        "answer": [0]
+      },
+      {"type": "show", "say": "Here is a star.", "show": {"shape": "star"}},
+      {
+        "type": "choose",
+        "say": "Tap its twin.",
+        "hints": [
+          "Hmm, let's look again.",
+          "Which one has the same pointy shape?",
+          "This star is the same. Tap it!"
+        ],
+        "praise": "You found the star twin. Same shape, same color!",
+        "parentCard": "Ask: Is the moon the same or different?",
+        "options": [{"shape": "star"}, {"picture": "moon"}],
+        "answer": 0
+      },
+      {"type": "done", "say": "All done! Let's find sock twins.", "offscreen": "Sock twins"}
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "id": "g2-l02-l02",
+  "order": 2,
+  "title": "Prefixes change the meaning",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.2.4.b"],
+  "objective": "Your child works out the meaning of a new word made by adding a known prefix to a known word: un and dis (not, or the opposite), re (again), pre (before) and mis (wrongly). For example, happy and unhappy, tell and retell, heat and preheat. Your child says the meaning of the word, then the meaning of the prefix, and puts them together.",
+  "objectiveChild": "I can use a prefix and the word I know to figure out what a new word means.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "5 clothespins or sticky-note flags",
+    "12 paper strips",
+    "4 index cards",
+    "A marker",
+    "A shoe with laces",
+    "A jar with a lid",
+    "A jacket with a zipper",
+    "A box with a lid",
+    "A paper bag",
+    "Paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "prefix", "meaning": "A word part added to the start of a word that changes what it means."},
+    {"word": "un- and dis-", "meaning": "Not, or the opposite of: unhappy is not happy, dislike is the opposite of like."},
+    {"word": "re-", "meaning": "Again, or back: retell is tell again."},
+    {"word": "pre-", "meaning": "Before: preheat is heat before."},
+    {"word": "mis-", "meaning": "Wrongly or badly: misspell is spell wrong."}
+  ],
+  "prerequisites": ["g2-l02-l01", "g2-f02-l02"],
+  "checks": [
+    {
+      "id": "g2-l02-l02-c1",
+      "prompt": "Say: 'What does unfair mean? What does reread mean? How do you know?'",
+      "lookFor": "Not fair; read again. Your child names the prefix and its meaning for each.",
+      "ifNotYet": "Play Prefix Grab Bag for a few days with only un and re, then add dis, pre and mis one at a time.",
+      "standards": ["L.2.4.b"],
+      "milestone": "Secure: both meanings right, with the prefix named, and no hint."
+    },
+    {
+      "id": "g2-l02-l02-c2",
+      "prompt": "Say: 'Make a word that means spell wrong. Make a word that means the opposite of agree.'",
+      "lookFor": "misspell; disagree.",
+      "ifNotYet": "Lay the five prefix cards in a row with their meanings. Each day, say a meaning (paint again, not lucky) and your child builds the word with the cards.",
+      "standards": ["L.2.4.b"],
+      "milestone": "Secure: builds both words with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-l02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Prefixes change the meaning",
+        "instructions_parent": "Read each question aloud, or let your child read it. Your child writes or circles each answer. For a hard one, have them cover the prefix with a finger and say the base word first.",
+        "items": [
+          {"type": "problem", "text": "Amara said, \"It was unkind to laugh when I tripped.\" What does **unkind** mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Dmitri's water bottle is empty after soccer practice, so he asks to refill it. What does **refill** mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What does **dislike** mean?", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Which word means draw again?", "choices": ["redraw", "undraw"]},
+          {"type": "problem", "text": "Lucía just got home from a sleepover. Which prefix would you add to **pack** to mean take things out of her bag? ______", "answer": "none"},
+          {"type": "problem", "text": "What does **precut** mean, as in precut vegetables?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Finish the sentence: I wrote cat as kat. I ____________ it.", "answer": "none"},
+          {"type": "problem", "text": "A book you haven't read yet says **preview** on a page. What do you think a preview lets you do?", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Which is the opposite of **appear**?", "choices": ["reappear", "disappear"]},
+          {"type": "oral", "text": "Make your own: pick a prefix and a base word, say the new word and tell what it means."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A prefix goes at the start of a word and changes its meaning. Un means not. Re means again.", "show": {"text": "happy, unhappy (not happy). tell, retell (tell again)."}},
+      {
+        "type": "choose",
+        "say": "You know happy. What does unhappy mean?",
+        "options": [{"text": "not happy"}, {"text": "happy again"}, {"text": "very happy"}],
+        "answer": 0,
+        "hints": ["What does the prefix un mean?", "Put not in front of happy. What do you get?"]
+      },
+      {
+        "type": "choose",
+        "say": "You know tell. What does retell mean?",
+        "options": [{"text": "tell before"}, {"text": "tell again"}, {"text": "not tell"}],
+        "answer": 1,
+        "hints": ["What does the prefix re mean?", "If you retell a story, are you telling it a second time?"]
+      },
+      {
+        "type": "choose",
+        "say": "Grandpa set the oven to heat up before he put the bread in. Which word means heat before?",
+        "options": [{"text": "reheat"}, {"text": "heater"}, {"text": "preheat"}],
+        "answer": 2,
+        "hints": ["Which prefix means before?", "Pre means before. Which word starts with pre?"]
+      },
+      {
+        "type": "choose",
+        "say": "Kai read the word wrong, so he had to try again. Which word means read wrong?",
+        "options": [{"text": "misread"}, {"text": "reread"}],
+        "answer": 0,
+        "hints": ["Which prefix means wrongly?", "Mis means wrongly. Re means again. Which one fits read wrong?"]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the words. Does the prefix mean not, or again?",
+        "bins": [{"text": "not"}, {"text": "again"}],
+        "items": [{"text": "unkind", "bin": 0}, {"text": "refill", "bin": 1}, {"text": "dislike", "bin": 0}, {"text": "rewrite", "bin": 1}, {"text": "unsafe", "bin": 0}, {"text": "repaint", "bin": 1}],
+        "hints": ["Look at the start of each word. Is it un, dis or re?", "Un and dis mean not. Re means again."]
+      },
+      {
+        "type": "choose",
+        "say": "If you uncover a pot, what do you do?",
+        "options": [{"text": "put a cover on it again"}, {"text": "take the cover off"}, {"text": "cover it before cooking"}],
+        "answer": 1,
+        "hints": ["Un can mean the opposite. What is the opposite of covering a pot?", "When you uncover something, can you see inside it?"]
+      },
+      {
+        "type": "choose",
+        "say": "Mia thinks the movie was great. Sam does not agree. What does Sam do?",
+        "options": [{"text": "Sam disagrees."}, {"text": "Sam agrees."}, {"text": "Sam replays."}],
+        "answer": 0,
+        "hints": ["Which prefix means not, or the opposite?", "Dis means the opposite. The opposite of agree is..."]
+      },
+      {"type": "done", "say": "You used prefixes to unlock new words!", "offscreen": "Prefix hunt: on a walk or in the kitchen, look for words with un, re, dis, pre or mis on boxes and signs, like reuse, unplug or preheat."}
+    ]
+  }
+}

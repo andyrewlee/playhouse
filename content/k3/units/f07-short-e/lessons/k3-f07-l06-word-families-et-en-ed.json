@@ -1,0 +1,271 @@
+{
+  "id": "k3-f07-l06",
+  "order": 6,
+  "title": "Word families: -et, -en, -ed",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 22,
+  "standards": ["RF.K.2.c", "RF.K.3.b", "PK.CS"],
+  "objective": "Your child blends a first sound (onset) with a word family ending (rime) to read words such as /h/ + en = hen and /j/ + et = jet, splits spoken words into onset and rime (bed is /b/ ... ed), builds new family words by changing the first letter, and sorts words into the -et, -en and -ed families.",
+  "objectiveChild": "I can read and make words in the -et, -en and -ed families.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Letter tiles",
+    "Three paper 'family houses' drawn on paper, labeled -et, -en, -ed",
+    "A paper strip and an index card for a word slider",
+    "Scissors",
+    "Picture cards: hen, pen, cat, ten",
+    "Word cards: hen, ten, men, bed, red, fed, net, jet",
+    "15 word cards for Family Fishing",
+    "3 blank cards marked SWAP"
+  ],
+  "manipulatives": [
+    "k3-pr-letter-tiles",
+    "k3-pr-word-cards",
+    "k3-pr-picture-cards",
+    "k3-pr-sorting-mats"
+  ],
+  "vocabulary": [
+    {"word": "word family", "meaning": "Words that end the same way, like hen, pen and ten."},
+    {"word": "rhyme", "meaning": "Words that sound the same at the end."},
+    {"word": "chunk", "meaning": "A few letters we read together, like e-n."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f07-l06-c1",
+      "prompt": "'Chop it: pen. What is the first sound? What is the chunk?'",
+      "lookFor": "/p/ ... en",
+      "ifNotYet": "Spend one more day on oral rhyme and onset-rime games with one family at a time, then retry the sort.",
+      "standards": ["RF.K.2.c", "RF.K.3.b", "PK.CS"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-f07-l06-c2",
+      "prompt": "'Join it: /g/ ... et.'",
+      "lookFor": "get",
+      "ifNotYet": "Spend one more day on oral rhyme and onset-rime games with one family at a time, then retry the sort.",
+      "standards": ["RF.K.2.c", "RF.K.3.b", "PK.CS"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-f07-l06-c3",
+      "prompt": "Show the word card fed. 'Read it. Which family?'",
+      "lookFor": "fed; the -ed family",
+      "ifNotYet": "Spend one more day on oral rhyme and onset-rime games with one family at a time, then retry the sort.",
+      "standards": ["RF.K.2.c", "RF.K.3.b", "PK.CS"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-f07-l06-c4",
+      "prompt": "'Tell me a word that rhymes with ten.'",
+      "lookFor": "hen, pen, men, den, Ben (nonsense rhymes like 'zen' also show the skill)",
+      "ifNotYet": "Spend one more day on oral rhyme and onset-rime games with one family at a time, then retry the sort.",
+      "standards": ["RF.K.2.c", "RF.K.3.b", "PK.CS"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-f07-l06-c5",
+      "prompt": "Bonus, not counted in the mastery rule: 'A red hen sat in a...' What word comes next? How do you know?",
+      "lookFor": "pen. It rhymes with hen and makes sense.",
+      "ifNotYet": "Spend one more day on oral rhyme and onset-rime games with one family at a time, then retry the sort.",
+      "standards": ["PK.CS", "RF.K.2.c"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f07-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Word Family Houses: -et, -en, -ed",
+        "instructions_parent": "Read each line to your child. For the matching, they read each word and draw a line to the rhyming picture. For the sound boxes, say the picture's name; they write one letter per box. For the sort, they cut out the words, read each one, and glue it under its family. They read the sentence themselves and draw it.",
+        "items": [
+          {
+            "type": "match-lines",
+            "prompt": "Read the word. Draw a line to the picture that rhymes.",
+            "left": ["pet", "men", "fed"],
+            "right": ["pic:bed", "pic:jet", "pic:hen"]
+          },
+          {"type": "word-boxes", "picture": "net", "boxes": 3},
+          {"type": "word-boxes", "picture": "ten", "boxes": 3},
+          {
+            "type": "cut-sort",
+            "prompt": "Cut, read and sort into the families.",
+            "categories": ["-et", "-en", "-ed"],
+            "cards": [
+              {"text": "get"},
+              {"text": "den"},
+              {"text": "led"},
+              {"text": "vet"},
+              {"text": "Ben"},
+              {"text": "Ted"}
+            ]
+          },
+          {
+            "type": "read-sentence",
+            "sentence": "Ten wet men get in bed.",
+            "prompt": "Read it. Draw it."
+          }
+        ]
+      }
+    ],
+    "manipulatives": [
+      "k3-pr-letter-tiles",
+      "k3-pr-word-cards",
+      "k3-pr-picture-cards",
+      "k3-pr-sorting-mats"
+    ]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Look at the middle letter. Read the word. Tap its picture.",
+        "word": "pen",
+        "options": [{"picture": "pan"}, {"picture": "pen"}, {"picture": "pin"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Look at the middle letter. Read the word. Tap its picture.",
+        "word": "pin",
+        "options": [{"picture": "pin"}, {"picture": "pen"}, {"picture": "pan"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the first sound and the chunk. Tap the picture.",
+        "parts": ["h", "en"],
+        "options": [{"picture": "hen"}, {"picture": "pen"}, {"picture": "hat"}],
+        "answer": 0,
+        "hints": [
+          "Say the two parts closer and closer together. What word do you hear?",
+          "Now say them fast, with no stop in the middle. Which picture is it?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the first sound and the chunk. Tap the picture.",
+        "parts": ["j", "et"],
+        "options": [{"picture": "net"}, {"picture": "jet"}, {"picture": "vet"}],
+        "answer": 1,
+        "hints": [
+          "Say the two parts closer and closer together. What word do you hear?",
+          "Now say them fast, with no stop in the middle. Which picture is it?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the first sound and the chunk. Tap the picture.",
+        "parts": ["b", "ed"],
+        "options": [{"picture": "red"}, {"picture": "web"}, {"picture": "bed"}],
+        "answer": 2,
+        "hints": [
+          "Say the two parts closer and closer together. What word do you hear?",
+          "Now say them fast, with no stop in the middle. Which picture is it?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the first sound and the chunk. Tap the picture.",
+        "parts": ["t", "en"],
+        "options": [{"picture": "ten"}, {"picture": "net"}, {"picture": "pen"}],
+        "answer": 0,
+        "hints": [
+          "Say the two parts closer and closer together. What word do you hear?",
+          "Now say them fast, with no stop in the middle. Which picture is it?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word. The chunk is already there. Find the first letter. Make the word pen.",
+        "word": "pen",
+        "letters": ["p", "e", "n", "h", "t"],
+        "hints": [
+          "Say pen slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of pen? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word vet.",
+        "word": "vet",
+        "letters": ["v", "e", "t", "j", "n"],
+        "hints": [
+          "Say vet slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of vet? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word red.",
+        "word": "red",
+        "letters": ["r", "e", "d", "b", "f"],
+        "hints": [
+          "Say red slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of red? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Read each word. Put it in its word family.",
+        "bins": [{"text": "-et"}, {"text": "-en"}, {"text": "-ed"}],
+        "items": [
+          {"text": "jet", "bin": 0},
+          {"text": "net", "bin": 0},
+          {"text": "hen", "bin": 1},
+          {"text": "pen", "bin": 1},
+          {"text": "ten", "bin": 1},
+          {"text": "bed", "bin": 2},
+          {"text": "red", "bin": 2},
+          {"text": "wet", "bin": 0}
+        ],
+        "hints": ["Cover the first letter. What ending is left?", "Which house has that ending?"]
+      },
+      {
+        "type": "next-word",
+        "say": "Read the words. A talking computer guesses the next word from words it has heard. Let's guess too, then check. Read it: Ten wet men get in... What comes next?",
+        "words": "Ten wet men get in",
+        "options": [{"text": "bad"}, {"text": "bed"}, {"text": "bud"}],
+        "answer": 1,
+        "hints": [
+          "Where do you sleep at night?",
+          "Which word has /e/ in the middle, like ten and wet?"
+        ]
+      },
+      {
+        "type": "next-word",
+        "say": "Read it: A red hen sat in a... What comes next?",
+        "words": "A red hen sat in a",
+        "options": [{"text": "pen"}, {"text": "pan"}, {"text": "pin"}],
+        "answer": 0,
+        "hints": ["Read each word. Which one rhymes with hen?", "Which word ends with -en?"]
+      },
+      {
+        "type": "sort",
+        "say": "Match the words that rhyme.",
+        "bins": [{"text": "ten"}, {"text": "net"}, {"text": "red"}, {"text": "pen"}],
+        "items": [
+          {"text": "hen", "bin": 0},
+          {"text": "jet", "bin": 1},
+          {"text": "bed", "bin": 2},
+          {"text": "men", "bin": 3}
+        ],
+        "hints": ["Say the word. What sound is at the end?", "Which word has the same ending?"]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Family Fishing: Spread the -et, -en and -ed word cards face up as a 'pond'. Your child catches a card, reads it, and 'feeds' it to the right family house. If they read it right, they keep the fish."
+      }
+    ]
+  }
+}

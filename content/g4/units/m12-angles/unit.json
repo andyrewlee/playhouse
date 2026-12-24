@@ -1,0 +1,94 @@
+{
+  "id": "g4-m12",
+  "number": 12,
+  "title": "Angles",
+  "theme": "See an angle as a turn measured by the part of a circle centered at its vertex, count one-degree angles to measure in degrees, measure and draw angles with a protractor, and add and subtract to find unknown angles.",
+  "lessons": ["g4-m12-l01", "g4-m12-l02", "g4-m12-l03", "g4-m12-l04", "g4-m12-l05", "g4-m12-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g4-m12-check-01",
+      "prompt": "Hold two pencils with their ends touching, opened about a quarter turn. Say: 'Show me the vertex. Where would you put a circle to measure this angle? What fraction of a full turn does it turn through?'",
+      "lookFor": "The touching ends as the vertex, the circle centered on the vertex, and 'a quarter turn' or '1/4 of a circle'.",
+      "ifNotYet": "Revisit g4-m12-l01. Play Turn and Freeze (in lesson 1) for a week, naming each turn as a fraction of a circle, then ask again on a new day.",
+      "standards": ["4.MD.C.5.a"],
+      "lessons": ["g4-m12-l01"]
+    },
+    {
+      "id": "g4-m12-check-02",
+      "prompt": "Draw an angle of 35° with rays at least 3 inches long. Say: 'Measure this angle with the protractor.'",
+      "lookFor": "35°, within 1°, with the center mark on the vertex and the scale that starts at 0 on the lined-up ray.",
+      "ifNotYet": "Revisit g4-m12-l03. Play Estimate Duel (in lesson 3) for a week, estimating with a paper corner before every measure, then ask again.",
+      "standards": ["4.MD.C.6"],
+      "lessons": ["g4-m12-l03"]
+    },
+    {
+      "id": "g4-m12-check-03",
+      "prompt": "Say: 'An angle turns through 160 one-degree angles. What does it measure? How many degrees is a quarter turn, and how do you know?'",
+      "lookFor": "160°, and 90° for a quarter turn, because a full turn is 360° and 360 ÷ 4 = 90.",
+      "ifNotYet": "Revisit g4-m12-l02. Play Plate Clock Turns (in lesson 2) for a week, counting by 30s around the clock, then ask again.",
+      "standards": ["4.MD.C.5.b"],
+      "lessons": ["g4-m12-l02"]
+    },
+    {
+      "id": "g4-m12-check-04",
+      "prompt": "Draw a 120° angle with a ray inside it, splitting it into 50° and 70°. Label the parts. Say: 'What does the whole angle measure? Why?'",
+      "lookFor": "120°, because the parts don't overlap, so the whole is the sum: 50 + 70 = 120.",
+      "ifNotYet": "Revisit g4-m12-l05. Play Wedge Target (in lesson 5) for a week, saying the addition sentence for every angle built, then ask again.",
+      "standards": ["4.MD.C.7"],
+      "lessons": ["g4-m12-l05"]
+    },
+    {
+      "id": "g4-m12-check-05",
+      "prompt": "Draw two angles that both turn 1/8 of a circle, one with rays 1 inch long and one with rays 4 inches long. Say: 'Which angle is bigger? What is a one-degree angle?'",
+      "lookFor": "'They are the same size; both turn 1/8 of a circle.' And 'a one-degree angle turns through 1/360 of a circle.'",
+      "ifNotYet": "Revisit g4-m12-l01. Put each angle's vertex on the center of a paper circle and shade the turn. Do one pair of angles a day for a week, then ask again.",
+      "standards": ["4.MD.C.5.a"],
+      "lessons": ["g4-m12-l01"]
+    },
+    {
+      "id": "g4-m12-check-06",
+      "prompt": "Say: 'Use the protractor and ruler to draw an angle of 145°. Then, without the protractor, sketch an angle of about 30°.'",
+      "lookFor": "A 145° angle within 2°, wider than a square corner, and a sketch of about a third of a square corner.",
+      "ifNotYet": "Revisit g4-m12-l04. Play Angle Card Draw (in lesson 4) for a week, estimating before each drawing, then ask again.",
+      "standards": ["4.MD.C.6"],
+      "lessons": ["g4-m12-l04"]
+    },
+    {
+      "id": "g4-m12-check-07",
+      "prompt": "Show a clock at 5:00, or set the paper plate clock to 5:00. Say: 'How many degrees apart are the hands? How do you know?'",
+      "lookFor": "150°, because each hour mark is 30° and there are 5 marks from the 12 to the 5, so 5 × 30 = 150.",
+      "ifNotYet": "Revisit g4-m12-l02. Count around the plate clock by 30s every day for a week, stopping at a different hour each time, then ask again.",
+      "standards": ["4.MD.C.5.b"],
+      "lessons": ["g4-m12-l02"]
+    },
+    {
+      "id": "g4-m12-check-08",
+      "prompt": "Say: 'A straight angle is split into two angles. One is 72°. Write an equation with a letter for the other angle, and solve it.'",
+      "lookFor": "72 + a = 180 (or 180 - 72 = a), and a = 108°.",
+      "ifNotYet": "Revisit g4-m12-l06. Play Missing Wedge (in lesson 6) for a week, naming the whole before solving, then ask again.",
+      "standards": ["4.MD.C.7"],
+      "lessons": ["g4-m12-l06"]
+    },
+    {
+      "id": "g4-m12-check-m1",
+      "prompt": "Draw an angle of 80°. Say: 'Measure this angle. How many one-degree angles does it turn through? How many more one-degree angles would it need to make a right angle?'",
+      "lookFor": "80°, within 1°; 80 one-degree angles; and 10 more to make a right angle of 90°.",
+      "ifNotYet": "Revisit g4-m12-l02 and g4-m12-l03. Measure one angle a day for a week and say 'this angle is that many one-degree angles' after each measure. Try the item again in a week.",
+      "standards": ["4.MD.C.5.b", "4.MD.C.6"],
+      "lessons": ["g4-m12-l02", "g4-m12-l03"]
+    },
+    {
+      "id": "g4-m12-check-m2",
+      "prompt": "Draw a right angle with a ray inside it, making a 25° part and an unlabeled part. Say: 'Find the unlabeled part with an equation. Then measure it with the protractor to check.'",
+      "lookFor": "25 + x = 90, x = 65°, and a measure of about 65° that matches.",
+      "ifNotYet": "Revisit g4-m12-l03 and g4-m12-l06. Solve one right-angle diagram a day for a week, first with an equation and then by measuring. Try the item again in a week.",
+      "standards": ["4.MD.C.6", "4.MD.C.7"],
+      "lessons": ["g4-m12-l03", "g4-m12-l06"]
+    }
+  ]
+}

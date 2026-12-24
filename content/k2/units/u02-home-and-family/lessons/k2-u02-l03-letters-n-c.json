@@ -1,0 +1,169 @@
+{
+  "id": "k2-u02-l03",
+  "order": 3,
+  "title": "Meet N and C",
+  "strand": "literacy",
+  "domain": "letters-sounds",
+  "standards": ["RF.K.1.d", "RF.K.3.a", "RF.K.2.d"],
+  "skills": ["abc-letter-names-upper", "abc-letter-names-lower", "ph-consonant-sounds"],
+  "items": [
+    "abc-letter-names-upper.N",
+    "abc-letter-names-upper.C",
+    "abc-letter-names-lower.n",
+    "abc-letter-names-lower.c",
+    "ph-consonant-sounds.n",
+    "ph-consonant-sounds.c"
+  ],
+  "foundations": ["ELOF P-LIT 3", "CA PLF Reading 3.2"],
+  "objective": "I can name N and C, say their sounds (/n/ and /k/), and find them.",
+  "objectiveChild": "I can name N and C, say their sounds (/n/ and /k/), and find them.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "letter cards N n C c P p I i",
+    "picture cards nest nose nut nine noodles cat cake cup car cow",
+    "a real cookie or cracker (or a paper circle with a bite cut out)",
+    "a paper bag",
+    "two sheets of paper and a marker (Day 2)"
+  ],
+  "manipulatives": ["letter-cards", "picture-cards"],
+  "vocabulary": [
+    "letter",
+    "name",
+    "sound",
+    "starts with",
+    "uppercase",
+    "lowercase",
+    "hill",
+    "open",
+    "buzz",
+    "click"
+  ],
+  "review": ["k2-u02-l02", "k2-u02-l01", "k2-u01-l03"],
+  "checks": [
+    {
+      "id": "k2-u02-l03-check",
+      "prompt": "During the letter bag, the sound jump or the app, show N, n, C, c mixed with p and i, and ask, \"What's this letter? What does it say?\"",
+      "lookFor": "names each letter and gives /n/ and /k/ (4 of 5 tries) without the cue, and does not say /s/ for C.",
+      "ifNotYet": "Almost: names them but needs the nose or cookie cue for a sound, or says /s/ for C and fixes it with the cue.\nNot yet: mixes up the letters or has no sound yet. Go back to 2-choice pointing and the cookie bite every day for a week.",
+      "standards": ["RF.K.1.d", "RF.K.3.a"],
+      "ifEasy": "Case match. Mix N, n, C, c, P, p, I, i face up. Your child pairs big and little.",
+      "milestone": "Names N n and C c and gives /n/ and /k/ when shown each letter, 4 of 5 tries, on 2 different days, in 2 formats (letter cards and the Day 2 jump game or app)."
+    }
+  ],
+  "printablePdfs": ["printables/u02/k2-u02-l03.pdf"],
+  "printableSpec": {
+    "page_title": "N and C",
+    "instructions_for_parent": "Read each line aloud. Say every picture's name first. Say /n/ as a hum through the nose and /k/ as a quick click with no 'uh'. Remind your child: C's name is see, but its sound is /k/.",
+    "sections": [
+      {
+        "type": "letter_find",
+        "prompt": "N says /n/. Circle every n.",
+        "target": "n",
+        "letters": "nmnsnantmnsn"
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Circle the pictures that start with /n/.",
+        "pictures": ["nest", "nose", "sun", "nut"],
+        "answer": ["nest", "nose", "nut"]
+      },
+      {
+        "type": "letter_find",
+        "prompt": "C says /k/. Circle every c.",
+        "target": "c",
+        "letters": "cscacpcicsnc"
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Circle the pictures that start with /k/.",
+        "pictures": ["cat", "cup", "pig", "car"],
+        "answer": ["cat", "cup", "car"]
+      },
+      {
+        "type": "picture_match",
+        "prompt": "Match each letter to a picture that starts with its sound.",
+        "left": ["letter:p", "letter:i", "letter:n", "letter:c"],
+        "right": ["pig", "iguana", "nest", "cake"]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "This is N. N says the sound nnn. Nose starts with nnn.",
+        "phoneme": "n",
+        "show": {"letter": "N n"}
+      },
+      {
+        "type": "choose",
+        "say": "Which one starts with nnn?",
+        "phoneme": "n",
+        "hints": ["Finger on your nose. Which word makes your nose buzz at the start?"],
+        "options": [{"picture": "nest"}, {"picture": "sun"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Tap the letter that says nnn.",
+        "phoneme": "n",
+        "hints": ["Which letter has just one hill?"],
+        "options": [{"letter": "m"}, {"letter": "n"}],
+        "answer": 1
+      },
+      {
+        "type": "show",
+        "say": "This is C. C says the sound k. Cookie starts with k.",
+        "phoneme": "k",
+        "show": {"letter": "C c"}
+      },
+      {"type": "listen", "say": "Take a pretend bite and say it. The sound k.", "phoneme": "k"},
+      {
+        "type": "choose",
+        "say": "Which one starts with the sound k?",
+        "phoneme": "k",
+        "hints": ["Say each picture. Which one starts like cookie?"],
+        "options": [{"picture": "moon"}, {"picture": "cat"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Tap the letter that says k.",
+        "phoneme": "k",
+        "hints": ["Which letter looks like a cookie with a bite out of it?"],
+        "options": [{"letter": "c"}, {"letter": "s"}, {"letter": "n"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Which one starts with nnn?",
+        "phoneme": "n",
+        "hints": ["Hum nnn. Say each word. Which one starts with that hum?"],
+        "options": [{"picture": "cup"}, {"picture": "pig"}, {"picture": "nose"}],
+        "answer": 2
+      },
+      {
+        "type": "sort",
+        "say": "Put each picture by its first letter.",
+        "bins": [{"letter": "n"}, {"letter": "c"}],
+        "items": [
+          {"picture": "nut", "bin": 0},
+          {"picture": "car", "bin": 1},
+          {"picture": "nine", "bin": 0},
+          {"picture": "cake", "bin": 1}
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the letter that says p.",
+        "phoneme": "p",
+        "hints": ["Which letter has a tail that hangs down?"],
+        "options": [{"letter": "n"}, {"letter": "p"}, {"letter": "c"}],
+        "answer": 1
+      },
+      {"type": "done", "say": "You listened for first sounds. Now go jump on N and C!"}
+    ]
+  }
+}

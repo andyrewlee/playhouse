@@ -1,0 +1,77 @@
+{
+  "id": "g2-s01-l02",
+  "order": 2,
+  "title": "The best stuff for the job",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["2-PS1-2", "K-2-ETS1-3"],
+  "objective": "Your child runs two fair tests on five materials to choose one for a toy's raincoat. They use their results to say which is best for the job, and name a strong point and a weak point of the others.",
+  "objectiveChild": "I can test materials and use what I find out to choose the best one for a job.",
+  "durationMin": 25,
+  "sessions": 3,
+  "materials": [
+    "A clear cup, a rubber band and a teaspoon",
+    "Two squares each of paper towel, cotton cloth, foil, baking paper and plastic bag",
+    "A small toy person or animal",
+    "A towel and a bowl of water",
+    "Two books and some coins",
+    "Slips of paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "fair test", "meaning": "A test where only one thing is different, so you can compare." },
+    { "word": "waterproof", "meaning": "Keeps water out." },
+    { "word": "result", "meaning": "What you find out from a test." },
+    { "word": "trade-off", "meaning": "Giving up some of one good thing to get another." }
+  ],
+  "prerequisites": ["g2-s01-l01"],
+  "checks": [
+    {
+      "id": "g2-s01-l02-c1",
+      "prompt": "Say: 'I dropped 5 drops of water on each paper. Drops that went through: white 5, yellow 0, brown 2. Which paper would you use to wrap a wet sandwich? Which would you use to dry a spoon? How do you know?'",
+      "lookFor": "Yellow for the sandwich, because no water got through. White for the spoon, because it lets the most water in. The reasons use the numbers.",
+      "ifNotYet": "Do the drip test again with paper towel and plastic only. Write the result of each, name two jobs, and ask which box in the table helps you choose.",
+      "standards": ["2-PS1-2"],
+      "milestone": "Uses test results to choose a material for a job."
+    },
+    {
+      "id": "g2-s01-l02-c2",
+      "prompt": "Give your child a paper cup and a drinking glass. Say: 'Both hold water. Test them or think about them, and tell me one strong point and one weak point of each.'",
+      "lookFor": "One true strong point and one true weak point for each, such as the paper cup won't shatter but goes soft; the glass lasts but can break.",
+      "ifNotYet": "Compare two of anything each day, such as two spoons or two bags, and say 'This one is better at ___, but it's worse at ___.'",
+      "standards": ["K-2-ETS1-3"],
+      "milestone": "Compares two answers to the same problem by their strong and weak points."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-s01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The best stuff for the job",
+        "instructions_parent": "Put the results table away first. Let your child study the numbers in 3 on their own. In 8, look for a material that is labeled and a need that it meets.",
+        "items": [
+          { "type": "problem", "text": "What makes a test fair?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "What are two things a raincoat must do?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Lin tested three cloths with 10 drops of water each. Which cloth is best for an umbrella? How do you know?", "answer": "lines", "lines": 1, "visual": { "kind": "table", "rows": [["Cloth", "Drops that came through"], ["red", "7"], ["blue", "0"], ["green", "3"]] } },
+          { "type": "problem", "text": "Lin needs a cloth for wiping up spills. Is the blue cloth a good choice? Why or why not?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Sam gave the foil 1 drop of water and the paper 20 drops. What is wrong with his test?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Foil keeps water out, but it tears. Plastic keeps water out and bends. Which is better for a raincoat, and why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name a good material for a window and a bad one. Give a reason for each.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Design a lunch bag. Draw it, label the material you would use, and write what the material must do.", "answer": "space", "space": 1.8 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "The right stuff can keep you dry, warm or safe. Let's choose materials for some jobs.", "show": [{ "picture": "umbrella" }, { "picture": "mitten" }] },
+      { "type": "choose", "say": "What should you think about first when you choose a material?", "options": [{ "text": "Which one is prettiest" }, { "text": "Which one is new" }, { "text": "What the job needs" }], "answer": 2, "hints": ["Would a pretty paper boat stay afloat for long?", "Before you test, you must know what the thing has to do."] },
+      { "type": "choose", "say": "10 drops fell on each cloth. Red let 6 through, blue let 0 through, and green let 9 through. Which one makes the best umbrella?", "options": [{ "text": "red" }, { "text": "blue" }, { "text": "green" }], "answer": 1, "hints": ["Should an umbrella let water through?", "Which cloth let the fewest drops through?"] },
+      { "type": "choose", "say": "Now you want to mop up a spill. Which material would you choose?", "options": [{ "text": "a cotton towel" }, { "text": "foil" }, { "text": "a plastic bag" }], "answer": 0, "hints": ["What must a mop do with water?", "Which one soaks water up instead of keeping it out?"] },
+      { "type": "sort", "say": "You are testing which paper is strongest. Keep it the same, or change it?", "bins": [{ "text": "Keep the same" }, { "text": "Change" }], "items": [{ "text": "the size of the paper", "bin": 0 }, { "text": "the kind of paper", "bin": 1 }, { "text": "the kind of coins you load it with", "bin": 0 }], "hints": ["What is the one thing you want to find out about?", "In a fair test, only the thing you are asking about is different."] },
+      { "type": "place", "say": "Give each job a good material.", "items": [{ "text": "a window" }, { "text": "a warm hat" }, { "text": "a hammer head" }], "spots": [{ "text": "steel" }, { "text": "glass" }, { "text": "wool" }], "answer": [1, 2, 0], "hints": ["What must each one do?", "You need to see through one, bang with one and stay warm in one."] },
+      { "type": "choose", "say": "A glass cup keeps juice in, but it can break. What do we call the breaking?", "options": [{ "text": "a weak point" }, { "text": "a strong point" }, { "text": "a fair test" }], "answer": 0, "hints": ["Is breaking good or bad for a cup?", "Good points are strong points. What is a bad one called?"] },
+      { "type": "done", "say": "You choose materials like an engineer!", "offscreen": "Pick one thing in the kitchen. Tell someone why its material suits the job, and name one weak point." }
+    ]
+  }
+}

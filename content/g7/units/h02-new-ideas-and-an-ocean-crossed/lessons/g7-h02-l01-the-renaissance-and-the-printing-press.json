@@ -1,0 +1,119 @@
+{
+  "id": "g7-h02-l01",
+  "order": 1,
+  "title": "The Renaissance and the printing press",
+  "strand": "history",
+  "domain": "Economics",
+  "standards": ["D2.Geo.7.6-8", "D2.Eco.7.6-8"],
+  "objective": "Your child makes a printing block, times it against lettering by hand and finds the number of copies where it pays. They use this to explain the risk early printers took and how printing helped ideas spread across Europe.",
+  "objectiveChild": "I can explain why printing paid off only for many copies, and how it helped ideas travel.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "Thick cardboard or craft foam, scissors and double-sided tape",
+    "A small flat box or block of wood",
+    "A sponge, washable paint and a saucer",
+    "About 25 pieces of scrap paper and a dark marker",
+    "A timer",
+    "A map of Europe",
+    "30 coins and a die"
+  ],
+  "vocabulary": [
+    { "word": "Renaissance", "meaning": "A time of new interest in the learning and art of ancient Greece and Rome. The word means rebirth." },
+    { "word": "movable type", "meaning": "Single letters that can be arranged to print a page, then taken apart and used again." },
+    { "word": "entrepreneur", "meaning": "Someone who risks money and work to turn an idea into a business." },
+    { "word": "setup cost", "meaning": "What you must pay before you can make even one." },
+    { "word": "break-even point", "meaning": "The number of copies or sales at which you have earned back what you spent." }
+  ],
+  "prerequisites": ["g7-h01-l01", "g7-m01-l05"],
+  "checks": [
+    {
+      "id": "g7-h02-l01-c1",
+      "prompt": "Say: 'You want to sell T-shirts with your own design. Making the screen costs $60. A shirt costs you $5, and you sell it for $10. How many must you sell to earn back the screen? What risk are you taking?'",
+      "lookFor": "12 shirts, because each one earns $5 toward the $60. The risk is paying for the screen and shirts before knowing if anyone will buy.",
+      "ifNotYet": "Go back to the table from Day 1. Ask 'What did we pay before the first copy? How much did each copy after that save us?'",
+      "standards": ["D2.Eco.7.6-8"],
+      "milestone": "Explains the risk and reward of starting a business with a new idea."
+    },
+    {
+      "id": "g7-h02-l01-c2",
+      "prompt": "Say: 'It is 1440, and a doctor in Venice finds a better way to set a broken arm. Now it is 1510, and another doctor finds one. How far does each idea get in ten years, and why?'",
+      "lookFor": "In 1440 a few handmade copies might reach a few towns. In 1510 hundreds of identical printed copies, with pictures, can be carried along trade routes to many towns.",
+      "ifNotYet": "Put coins on a map. Copy by hand: add one coin a turn. Print: add ten a turn. Ask what people in the towns with coins can now do.",
+      "standards": ["D2.Geo.7.6-8"],
+      "milestone": "Explains how new communication technology spreads ideas."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-h02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The Renaissance and the printing press",
+        "instructions_parent": "Close the notebook and cover the graph first. In 4, the working matters more than the number. In 8, any two reasoned answers are fine.",
+        "items": [
+          { "type": "problem", "text": "What does *Renaissance* mean, and where did it begin?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What is movable type, and why could the same letters be used for many books?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name two places where printing with movable type was used before Gutenberg.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "A block takes 20 minutes to make and prints a card in 15 seconds. Lettering a card by hand takes 55 seconds. After how many cards is the total time the same? Show your work.", "answer": "space", "space": 1.3 },
+          { "type": "problem", "text": "Sketch a graph of the total cost of copying by hand and of printing. Label the setup cost and the place where printing starts to win.", "answer": "space", "space": 2.4 },
+          { "type": "problem", "text": "What does an entrepreneur do that an inventor might not? Use Gutenberg, Fust or Aldus.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Explain how the press helped ideas from Florence or ancient Greece reach a student in Poland.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Today anyone can post a video for almost nothing. Name one thing that gets better and one that gets worse when copies cost nearly zero.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "One page, set in metal letters. It takes hours to make ready. What happens to the cost of a copy after that?", "show": [{ "text": "1 copy" }, { "text": "10 copies" }, { "text": "1,000 copies" }] },
+      {
+        "type": "choose",
+        "say": "Why was the first printed copy of a page so expensive?",
+        "options": [{ "text": "Paper was made of silk" }, { "text": "All the setup came before it" }, { "text": "Printers were greedy" }],
+        "answer": 1,
+        "hints": ["What had to be done before pressing even once?", "Think of heating an oven to bake one cookie."]
+      },
+      {
+        "type": "sort",
+        "say": "Is this a cost you pay once, or a cost for every copy?",
+        "bins": [{ "text": "Pay once" }, { "text": "Every copy" }],
+        "items": [
+          { "text": "building the press", "bin": 0 },
+          { "text": "paper", "bin": 1 },
+          { "text": "making metal letters", "bin": 0 },
+          { "text": "ink", "bin": 1 }
+        ],
+        "hints": ["If you print one more, do you need more of it?", "The press and letters can be used again. What gets used up?"]
+      },
+      {
+        "type": "choose",
+        "say": "A stamp takes 10 minutes to make. It saves you 1 minute on every card. After how many cards has it paid for itself?",
+        "options": [{ "text": "10" }, { "text": "1" }, { "text": "100" }],
+        "answer": 0,
+        "hints": ["How many minutes must you win back?", "You win back 1 minute with each card."]
+      },
+      {
+        "type": "order",
+        "say": "Put these in order, from earliest to latest.",
+        "items": [{ "text": "Bi Sheng's clay type in China" }, { "text": "A book printed with metal type in Korea" }, { "text": "Gutenberg's Bible" }, { "text": "Aldus's small books in Venice" }],
+        "hints": ["Which part of the world used movable type first?", "Korea's book came about 78 years before Gutenberg's. Aldus built on what Gutenberg did."]
+      },
+      {
+        "type": "choose",
+        "say": "Which person is acting as an entrepreneur?",
+        "options": [{ "text": "A scribe who copies what he is told" }, { "text": "A student who borrows a book" }, { "text": "A teacher who opens a print shop to sell small books" }],
+        "answer": 2,
+        "hints": ["Who is risking money on an idea?", "Who will lose out if no one buys?"]
+      },
+      {
+        "type": "choose",
+        "say": "A student in Poland and a doctor in Portugal can now argue about the same page. Why?",
+        "options": [{ "text": "They moved closer together" }, { "text": "Printed copies were alike and reached many towns" }, { "text": "Everyone in Europe learned to read" }],
+        "answer": 1,
+        "hints": ["What was true of every printed copy of a page?", "The towns stayed where they were. What traveled?"]
+      },
+      { "type": "done", "say": "You can explain why the press changed how ideas moved.", "offscreen": "Find something at home that was costly to design but cheap to copy. Who took the risk?" }
+    ]
+  }
+}

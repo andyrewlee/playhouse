@@ -1,0 +1,169 @@
+{
+  "id": "g5-w03-l02",
+  "order": 2,
+  "title": "Summarizing, paraphrasing and listing sources",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.5.8", "W.5.7"],
+  "objective": "Your child learns the difference between a paraphrase (one idea retold in their own words, keeping every detail), a summary (a longer part cut down to its main ideas) and a quotation (a source's exact words in quotation marks, with who said them). They recall information from their own experience, use paraphrases and summaries in notes and in a short finished report built from several sources, and end the report with a source list written the same way for every source.",
+  "objectiveChild": "I can paraphrase and summarize information in my notes and my writing, use exact words only in quotation marks, and list all my sources.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The model report Busy From the Start in this lesson, copied or printed in large type",
+    "The three honeybee sources and the plates of note cards from lesson 1",
+    "Your child's own research folder from lesson 1",
+    "Three cups or jars",
+    "Small sticky notes",
+    "Strips of scrap paper",
+    "Lined paper",
+    "A pencil",
+    "Two highlighters in different colors"
+  ],
+  "vocabulary": [
+    {"word": "paraphrase", "meaning": "To retell one idea in your own words, keeping all of its meaning and details."},
+    {"word": "summarize", "meaning": "To cut a longer part down to its main ideas, in your own words and much shorter."},
+    {"word": "quotation", "meaning": "A source's exact words, put inside quotation marks, with who said or wrote them."},
+    {"word": "plagiarism", "meaning": "Passing off someone else's words or ideas as your own, without credit."},
+    {"word": "recall", "meaning": "To bring back to mind something you saw, did or learned yourself."},
+    {"word": "source list", "meaning": "The list at the end of a piece of research that names every source, each written the same way."}
+  ],
+  "prerequisites": ["g5-w03-l01"],
+  "checks": [
+    {
+      "id": "g5-w03-l02-c1",
+      "prompt": "Show this sentence: 'The direction of a worker's dance tells the other bees which way to fly, and the length of her waggle tells them how far to go.' Say: 'Paraphrase it.' Then show the whole From nectar to honey paragraph from Bee Basics and say: 'Now summarize this paragraph in one sentence.'",
+      "lookFor": "A paraphrase in your child's own words, about as long as the original, that keeps both details (which way and how far), such as 'The way a bee dances shows the others the direction to the flowers, and how long she waggles shows the distance'; and a one-sentence summary of the main idea, such as 'Bees bring nectar to the hive and dry it with their wings until it becomes honey, then seal it in wax cells.'",
+      "ifNotYet": "Cover the source and ask 'What did it say?' for the paraphrase, then check together that nothing was lost. For the summary, ask 'If you could keep only one sentence of ideas, what would it say?'",
+      "standards": ["W.5.8"],
+      "milestone": "Paraphrases a sentence and summarizes a paragraph in their own words."
+    },
+    {
+      "id": "g5-w03-l02-c2",
+      "prompt": "Hand over your child's sorted notes from their own project. Say: 'Write one section of your report from these notes, in your own words, with one short quotation if you have one. Then finish your source list so every source is written the same way.'",
+      "lookFor": "A section with a heading and a topic sentence, facts from at least two sources paraphrased or summarized (no copied sentences), any exact words inside quotation marks with who said them, and a source list in one consistent form that includes every source used in the section.",
+      "ifNotYet": "Do the first two sentences together from the cards, saying each one aloud before writing it. Give a source list frame: 'Who made it. Title. Kind of source. Where or when found.'",
+      "standards": ["W.5.8", "W.5.7"],
+      "milestone": "Uses summaries and paraphrases from several sources in finished writing and lists the sources."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-w03-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Summarizing, paraphrasing and listing sources",
+        "instructions_parent": "Problems 1 to 6 practice with the bee sources and the model report printed above. Problems 7 to 9 use your child's own research project and note cards from lesson 1; they write the report on lined paper and tick Done.",
+        "items": [
+          {"type": "info", "text": "**Busy From the Start: How a Honeybee Colony Shares the Work (a model report)**\nA honeybee hive may look like a crowd of identical insects, but every bee inside has a job, and those jobs change as a bee grows older. Together, thousands of bees work like one well-organized team."},
+          {"type": "info", "text": "**Who lives in the hive.** Each colony has just one queen, and she lays the eggs. A strong queen can lay more than a thousand eggs in one summer day (Inside the Hive). Almost all the other bees are female workers. In summer a few male bees, called drones, also live in the hive. The size of a colony changes with the seasons. Bee Basics reports 10,000 to 15,000 bees in late winter and about 60,000 by midsummer."},
+          {"type": "info", "text": "**Jobs that change with age.** A worker begins her life indoors, cleaning cells, feeding young bees and building comb out of wax made by her own body. As she grows older, she may guard the door. The oldest workers fly out to collect nectar and pollen (Inside the Hive)."},
+          {"type": "info", "text": "**Making honey together.** Honey is a team project. Foragers bring nectar home, other workers pass it along and store it, and the bees fan their wings until the nectar dries into honey, then seal it under wax (Bee Basics). When I watched the clover in our yard last week, I counted eleven bees on one small patch, each one moving from flower to flower."},
+          {"type": "info", "text": "**Staying alive in winter.** The stored honey is the colony's winter food. Rosa, a beekeeper in our neighborhood, explained that in cold weather the bees \"huddle together in a ball and shiver to keep warm.\""},
+          {"type": "info", "text": "From the first day of her life to her last trip to the flowers, a worker bee is always useful to her colony. That teamwork is what keeps the whole hive alive."},
+          {"type": "info", "text": "**Sources**\n1. Marcus. Inside the Hive. Library book, page 8. Town library.\n2. Sunny Hill Nature Center. Bee Basics. Website, looked at with Mom.\n3. Rosa, beekeeper. Talk in her garden, June 3.\n4. My own observation of bees on clover in our yard, June 5."},
+          {"type": "problem", "text": "Ayesha wrote three sentences for her bee report. Is each a paraphrase, a summary or a quotation? (a) Rosa said, \"Move slowly, and the bees stay calm.\" (b) Bees calm down when a smoker puffs cool smoke at them. (c) Bees live in organized colonies, make honey and help plants grow.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Paraphrase this sentence: \"Pollen sticks to a bee's fuzzy body, and when the bee visits the next flower, some of it rubs off.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Summarize Talking with a Beekeeper in one or two sentences.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Tomasz put this sentence in his bee report. What is wrong with it, and how would he fix it? \"Worker bees make wax from special parts of their own bodies.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a source list line for the talk with Rosa, in the same form as the model report.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write a sentence about bees from your own experience: something you have seen, heard or done.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Sort the note cards from your own project into three or four sections and give each a heading.", "answer": "lines", "lines": 4},
+          {"type": "oral", "text": "Write your short report: an opening, one section for each heading with paraphrases or summaries from at least two sources, at least one short quotation with who said it, and a closing sentence."},
+          {"type": "oral", "text": "Finish your source list, with every source in the same form, and check that every source in the report is on the list."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Busy From the Start together before this game. Your child picks a paraphrase, picks a summary, sorts paraphrases, summaries and quotations, spots copying, picks a complete source list line and puts the steps from notes to report in order.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A paraphrase retells one idea in your own words. A summary cuts a longer part down to its main ideas. A quotation uses exact words in quotation marks.",
+        "show": {"text": "Paraphrase: same idea, my words. Summary: main ideas, shorter. Quotation: exact words, with credit."}
+      },
+      {
+        "type": "choose",
+        "say": "The source says: Young workers stay inside, where they clean cells, feed the young bees and build comb. Which sentence is a paraphrase?",
+        "options": [{"text": "Young workers stay inside, where they clean cells, feed the young bees and build comb."}, {"text": "Bees are busy."}, {"text": "The newest worker bees do indoor jobs: cleaning cells, caring for young bees and making comb."}],
+        "answer": 2,
+        "hints": [
+          "A paraphrase keeps every detail but uses different words. Which one keeps all three jobs?",
+          "One copies the source, and one drops the details. Which sentence says the same thing in new words?"
+        ],
+        "praise": "Yes! New words, same meaning, and all three jobs are still there."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is the best summary of the whole Bee Basics page?",
+        "options": [{"text": "Bees fan their wings."}, {"text": "A hive can hold thousands of bees that make honey from nectar, dance to share where flowers are and carry pollen that helps plants make food."}, {"text": "A strong hive can grow to about 60,000 bees by midsummer, says Bee Basics."}],
+        "answer": 1,
+        "hints": [
+          "A summary covers the main ideas of the whole page, not just one detail. Which sentence covers the most parts?",
+          "The page has parts about numbers, honey, the dance and plants. Which sentence touches all of them?"
+        ],
+        "praise": "Right. A good summary is short but covers every main idea of the whole source."
+      },
+      {
+        "type": "sort",
+        "say": "Is each sentence a paraphrase, a summary or a quotation?",
+        "bins": [{"text": "Paraphrase"}, {"text": "Summary"}, {"text": "Quotation"}],
+        "items": [
+          {"text": "Rosa says that bees stay calm when people move slowly.", "bin": 0},
+          {"text": "Rosa said, \"Move slowly, and the bees stay calm.\"", "bin": 2},
+          {"text": "Rosa keeps bees safely and kindly all year, from calm summer visits to leaving the hives closed in winter.", "bin": 1},
+          {"text": "Smoke from a smoker helps bees settle down, Rosa explained.", "bin": 0},
+          {"text": "Rosa said bees in winter \"huddle together in a ball and shiver to keep warm.\"", "bin": 2},
+          {"text": "Honeybee colonies share the work by age, turn nectar into honey and help plants grow.", "bin": 1}
+        ],
+        "hints": [
+          "Look for quotation marks first. Then ask: is the sentence about one idea, or does it sum up many?",
+          "Exact words in quotation marks are quotations. One idea in new words is a paraphrase. Many ideas squeezed short is a summary."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Jamal's report says: The bees fan their wings over the cells to dry the nectar until it thickens into honey. That is the source's exact sentence, with no quotation marks. What is the problem?",
+        "options": [{"text": "He copied the source's words without quotation marks or credit, so it looks like his own writing."}, {"text": "There is no problem, because the fact is true."}, {"text": "The sentence is too short."}],
+        "answer": 0,
+        "hints": [
+          "Whose words are these? Does the report show that?",
+          "When you use a source's exact words, what two things must you add?"
+        ],
+        "praise": "Yes. He should paraphrase it, or put it in quotation marks and say where it came from."
+      },
+      {
+        "type": "choose",
+        "say": "Which source list line has everything a reader needs to find the source again?",
+        "options": [{"text": "A bee book."}, {"text": "Marcus. Inside the Hive. Library book, page 8. Town library, May."}, {"text": "Inside the Hive."}],
+        "answer": 1,
+        "hints": [
+          "A full line tells who made it, the title, the kind of source and where or when you found it. Which line has all four?",
+          "Two of the lines are missing who made it and where it was found. Which line is complete?"
+        ],
+        "praise": "Right. Who, title, kind, and where or when: someone else could find that exact page."
+      },
+      {
+        "type": "order",
+        "say": "Put the steps from notes to finished report in order.",
+        "items": [
+          {"text": "Sort the note cards into sections"},
+          {"text": "Recall anything you know from your own experience"},
+          {"text": "Write each section in your own words"},
+          {"text": "Check that exact words are in quotation marks with credit"},
+          {"text": "Finish the source list"}
+        ],
+        "hints": [
+          "Before you can write a section, what has to happen to the loose cards?",
+          "Writing comes before checking the writing. What goes at the very end of a research report?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You paraphrased, summarized and listed your sources like an honest researcher!",
+        "offscreen": "Tell a grown-up about a movie or a book in one summary sentence, then paraphrase your favorite line from it."
+      }
+    ]
+  }
+}

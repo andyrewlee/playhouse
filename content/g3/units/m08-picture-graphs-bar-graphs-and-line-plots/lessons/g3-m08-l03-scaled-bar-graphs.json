@@ -1,0 +1,150 @@
+{
+  "id": "g3-m08-l03",
+  "order": 3,
+  "title": "Scaled bar graphs",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.MD.B.3", "MP6"],
+  "objective": "Your child reads and draws bar graphs whose scale counts by 2, 5 or 10. They find the value of a bar that ends between two lines on the scale, choose a scale that fits the data, and draw a bar graph with a title, labels and equal steps on the scale.",
+  "objectiveChild": "I can read and draw a bar graph whose scale counts by 2s, 5s or 10s.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A pad of sticky notes",
+    "A strip of paper about 2 feet long",
+    "Tape",
+    "An index card",
+    "Graph paper, or paper with a grid drawn on it",
+    "A ruler",
+    "Crayons",
+    "A pencil",
+    "A die"
+  ],
+  "vocabulary": [
+    {"word": "bar graph", "meaning": "A graph that uses bars to show how many are in each category."},
+    {"word": "scale", "meaning": "The numbers along the side of a bar graph. They count up in equal steps, such as by 2s or 5s."},
+    {"word": "axis", "meaning": "One of the two lines along the edge of a graph. One shows the categories and one shows the scale."},
+    {"word": "halfway", "meaning": "Exactly in the middle between two marks, such as 25 between 20 and 30."}
+  ],
+  "prerequisites": ["g3-m08-l02", "g2-m07-l06"],
+  "checks": [
+    {
+      "id": "g3-m08-l03-c1",
+      "prompt": "Draw a bar graph whose scale counts by 2 from 0 to 16. Draw a bar for Cats ending halfway between 8 and 10, and a bar for Dogs ending on 14. Say: 'How many cats? How many dogs? How do you know?'",
+      "lookFor": "9 cats, because the bar stops halfway between 8 and 10, and 14 dogs. Your child reads the scale, not the number of grid squares.",
+      "ifNotYet": "Write the in-between numbers (1, 3, 5...) in pencil next to the scale, then read the bars again. Read one new bar graph a day this way for a week, then erase the helpers and ask again.",
+      "standards": ["3.MD.B.3"],
+      "milestone": "Both checks right on one day, with equal steps on the scale."
+    },
+    {
+      "id": "g3-m08-l03-c2",
+      "prompt": "Give your child this table: Monday 20, Tuesday 35, Wednesday 15, Thursday 40 minutes of reading. Say: 'Draw a bar graph with a scale that counts by 5s or 10s. Give it a title and labels.'",
+      "lookFor": "A title, four labels, a scale with equal steps starting at 0, and bars that stop at the right heights (with a scale of 10, Tuesday and Wednesday stop halfway between lines).",
+      "ifNotYet": "Write the scale first and check that every step is the same. Then draw one bar at a time, putting a finger on the scale number before drawing. Draw one small graph a day for a week.",
+      "standards": ["3.MD.B.3"],
+      "milestone": "Both checks right on one day, with equal steps on the scale."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m08-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Scaled bar graphs",
+        "instructions_parent": "Read the problems aloud if that helps. Your child can sketch a quick scale in the margin for 1 to 4, draws the bars on the empty graph in 7, and makes their own graph in the space for 10.",
+        "items": [
+          {"type": "problem", "text": "On a bar graph of pumpkins picked, the scale counts by 2. Tuesday's bar ends halfway between 8 and 10. How many pumpkins were picked on Tuesday?", "answer": "box"},
+          {"type": "problem", "text": "The scale counts by 10. The bar for Omar's jumping jacks ends halfway between 40 and 50. How many jumping jacks did Omar do?", "answer": "box"},
+          {"type": "problem", "text": "The scale counts by 5. Where does a bar for 30 end?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The scale counts by 2. Where does a bar for 13 end?", "answer": "lines", "lines": 1},
+          {"type": "equation", "expression": "0, 5, ___ , 15, ___ , 25", "text": "Fill in the missing numbers on this scale."},
+          {"type": "problem", "text": "Zoe's family counted birds at the feeder: 6, 11, 14 and 8. Which scale fits best, counting by 2s or by 5s? Why?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Draw a bar graph of the pets on another street (Dogs 12, Cats 7, Fish 4, Birds 9) with a scale that counts by 2s. Give it a title and labels.\nTitle: ____________", "answer": "none", "visual": {"kind": "bar-graph", "labels": ["Dogs", "Cats", "Fish", "Birds"], "values": [12, 7, 4, 9], "max": 16, "step": 2, "blank": true}},
+          {"type": "problem", "text": "On your new graph, how many more dogs are there than fish?", "answer": "box"},
+          {"type": "problem", "text": "Teddy's scale goes 0, 2, 4, 5, 10, 20. What is wrong with it?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Draw a bar graph of the cans table (Week 1 40, Week 2 25, Week 3 55, Week 4 30). Choose the scale yourself.", "answer": "space", "space": 2.8}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "On this bar graph, the scale counts by 10. A bar that stops halfway between 20 and 30 shows 25.",
+        "show": [{"text": "Scale: 0, 10, 20, 30, 40"}, {"text": "Halfway between 20 and 30 is 25"}]
+      },
+      {
+        "type": "choose",
+        "say": "The scale counts by 10. A bar ends halfway between 40 and 50. How many does it show?",
+        "options": [{"numeral": 41}, {"numeral": 45}, {"numeral": 50}],
+        "answer": 1,
+        "hints": [
+          "Is the bar exactly on a line, or between two lines?",
+          "Count by 1s from 40 to 50. Which number is right in the middle?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "The scale on this bar graph counts by 2. Which numbers are missing?",
+        "from": 0,
+        "to": 16,
+        "step": 2,
+        "missing": [6, 12],
+        "options": [6, 7, 12, 13],
+        "hints": [
+          "Each number on the scale is 2 more than the one before. What comes after 4?",
+          "What is 2 more than 10?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The scale counts by 4: 0, 4, 8, 12, 16, 20. Where does a bar for 18 end?",
+        "options": [{"text": "On the line for 16"}, {"text": "On the line for 20"}, {"text": "Halfway between 16 and 20"}],
+        "answer": 2,
+        "hints": [
+          "Is 18 one of the numbers on the scale?",
+          "18 is between which two lines? Is it right in the middle of them?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Your data are 30, 45, 60 and 80. Which scale is best for your bar graph?",
+        "options": [{"text": "Count by 10s"}, {"text": "Count by 1s"}, {"text": "Count by 3s"}],
+        "answer": 0,
+        "hints": [
+          "With a scale that counts by 1s, how many lines would you need to reach 80?",
+          "Which scale lands on 30, 60 and 80, and puts 45 right in the middle of two lines?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "On a bar graph, the bar for cats shows 35 votes and the bar for dogs shows 50 votes. How many more votes did dogs get?",
+        "a": 50,
+        "b": 35,
+        "op": "-",
+        "options": [15, 25, 85],
+        "answer": 15,
+        "hints": [
+          "Which bar is longer? Start at the shorter one.",
+          "Count up by 5s from 35 to 50."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy's scale goes 0, 2, 4, 5, 10, 20. Is that a good scale?",
+        "options": [{"text": "Yes"}, {"text": "No, the steps must all be the same size"}],
+        "answer": 1,
+        "hints": [
+          "How much does the scale go up from 0 to 2? From 4 to 5?",
+          "On a scale, should every space stand for the same amount?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You read and planned bar graphs with scales that count by 2s, 4s, 5s and 10s.",
+        "offscreen": "Count the shoes, hats and coats by your door and draw a bar graph with a scale that counts by 2s."
+      }
+    ]
+  }
+}

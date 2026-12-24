@@ -1,0 +1,194 @@
+{
+  "id": "g7-r02-l01",
+  "order": 1,
+  "title": "Citing several pieces of evidence",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.7.1", "RI.7.10"],
+  "objective": "Your child cites several pieces of evidence from an article about the volcano that caused the 1816 \"year without a summer\" to support an analysis of what the text says outright and of inferences drawn from it. They judge whether the evidence for a point is enough, notice when the author signals that evidence is thin, and read long sections of a grade 7 article aloud on their own.",
+  "objectiveChild": "I can back up a point with several pieces of evidence from a text, tell when the evidence is enough, and read a grade 7 article on my own.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The article The Year Without a Summer, printed in large type",
+    "A cereal bowl",
+    "A spoon",
+    "A cereal box",
+    "A paper plate",
+    "Four plastic cups",
+    "Sticky notes",
+    "A marker",
+    "Highlighters in two colors",
+    "Index cards",
+    "A sheet of paper with three columns headed Point, Evidence and How it helps",
+    "Dried beans",
+    "A timer",
+    "A newspaper or food labels",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "evidence", "meaning": "The exact words or facts from a text that prove a point."},
+    {"word": "analysis", "meaning": "An explanation of what a text means and how you know, built on evidence."},
+    {"word": "inference", "meaning": "A conclusion you reach by putting clues from a text together when the author does not say it outright."},
+    {"word": "sufficient", "meaning": "Enough. Sufficient evidence is enough to make a point convincing."},
+    {"word": "hedge words", "meaning": "Words like suggested, may or debated that an author uses to show something is not certain."},
+    {"word": "stratosphere", "meaning": "The calm upper layer of the atmosphere, far above the clouds."}
+  ],
+  "prerequisites": ["g6-r02-l01"],
+  "checks": [
+    {
+      "id": "g7-r02-l01-c1",
+      "prompt": "Ask: 'How did Tambora's eruption make the weather colder? Quote the text.'",
+      "lookFor": "Your child quotes word for word: \"The haze reflected some sunlight back into space before it could reach the ground.\" They may add that the sulfur gas formed the haze in the stratosphere.",
+      "ifNotYet": "Ask 'Which section explains what the eruption did to the air? Which sentence tells what the haze did to sunlight?' Then have your child copy the sentence and check it word by word.",
+      "standards": ["RI.7.1"],
+      "milestone": "Cites exact evidence for what a text says outright."
+    },
+    {
+      "id": "g7-r02-l01-c2",
+      "prompt": "Ask: 'Why didn't people in 1816 blame the volcano? The text never says so in one sentence. Give three pieces of evidence and explain how they work together.'",
+      "lookFor": "Three of: \"almost nobody knew why the weather had gone so wrong\"; they blamed \"dark spots\" on the sun; \"News traveled slowly\"; \"Sumbawa was far from Europe and North America\"; scientists \"did not yet understand how gases high in the atmosphere could change the weather below.\" Your child explains that the eruption was far away and long before, and no one understood the science.",
+      "ifNotYet": "Ask 'Where was the volcano? When did it erupt? What didn't scientists understand yet?' Have your child find one sentence for each question, then say the inference with all three.",
+      "standards": ["RI.7.1"],
+      "milestone": "Supports an inference with several pieces of evidence that work together."
+    },
+    {
+      "id": "g7-r02-l01-c3",
+      "prompt": "Ask your child to read Solving the mystery aloud on their own, then explain how scientists connected Tambora to 1816.",
+      "lookFor": "Reads it with help on no more than two or three words, and explains that Humphreys studied old weather records, ice cores showed extra sulfur right after 1815 at both poles, and Pinatubo cooled the planet in a smaller way in 1991.",
+      "ifNotYet": "Read the section aloud first while your child follows, then have them read it to you. Take turns reading paragraphs of a science or history article every day this week.",
+      "standards": ["RI.7.10"],
+      "milestone": "Reads and understands a grade 7 informational article independently."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-r02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Citing several pieces of evidence",
+        "instructions_parent": "Reread the article, with your child reading Solving the mystery and the first section aloud on their own. Then read each question aloud and let your child answer in writing. For questions marked with a star, they quote the text word for word.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "info", "text": "For questions marked with a star (★), quote the text word for word."},
+          {"type": "problem", "text": "★ What nickname did people in New England give the year 1816?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "★ Where is Mount Tambora?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "★ What is the stratosphere, according to the article?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "★ Why did the haze stay in the air for months instead of washing out?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "How long after the eruption did the June snow fall in New England? Which two dates in the text let you work it out?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Your cousin Kofi says 1816 was cold only in New England. Is Kofi right? Give two pieces of evidence from two different places in the article.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Why didn't people in 1816 blame the volcano? Give three pieces of evidence.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "The article says the drop in average temperature \"sounds small.\" Explain, with evidence, why it still caused so much harm.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Ingrid's history report says the cold summer gave the world both Frankenstein and the bicycle. How strong is the evidence for each link? Compare them, quoting the text.", "answer": "lines", "lines": 5},
+          {"type": "write", "text": "Write a short paragraph for a science fair poster that answers: \"How do scientists know Tambora cooled the planet?\" Use at least three pieces of evidence, each in quotation marks, and explain how each one helps.", "lines": 6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read The Year Without a Summer together before this game. Your child finds what the article states outright, picks a second piece of evidence that adds something new, sorts claims by how well the article supports them and puts the chain of causes in order.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A strong point stands on several pieces of evidence, each adding something new. Let's build some.",
+        "show": {"text": "Point + evidence + evidence + explanation"}
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence states outright how Tambora's haze made the weather colder?",
+        "options": [
+          {"text": "The haze reflected some sunlight back into space before it could reach the ground."},
+          {"text": "The mountain itself lost about a third of its height."},
+          {"text": "Some people blamed dark spots that had been seen on the face of the sun."}
+        ],
+        "answer": 0,
+        "hints": [
+          "The question is about sunlight and the haze. Which sentence mentions both?",
+          "Look in A mountain explodes, in the paragraph about the stratosphere."
+        ],
+        "praise": "Yes. That sentence explains how the cooling worked, in the author's own words."
+      },
+      {
+        "type": "choose",
+        "say": "You already have this evidence: the haze spread around the planet. Which quote adds new evidence that Tambora's sulfur really reached far from Indonesia?",
+        "options": [
+          {"text": "The explosions were heard on islands more than 1,000 miles away."},
+          {"text": "They found layers of ice with extra sulfur, laid down in the years just after 1815, at both ends of the Earth."},
+          {"text": "The mountain itself lost about a third of its height."}
+        ],
+        "answer": 1,
+        "hints": [
+          "The point is about sulfur, not sound or rock. Which quote mentions sulfur?",
+          "Which quote names places very far from Indonesia where the sulfur was found?"
+        ],
+        "praise": "Right. The ice at both poles is a new kind of evidence, found far away and long after."
+      },
+      {
+        "type": "sort",
+        "say": "Does the article give strong evidence for this, or not?",
+        "bins": [{"text": "Well supported by the article"}, {"text": "Not supported, or the article says it is debated"}],
+        "items": [
+          {"text": "The haze from Tambora cooled the planet.", "bin": 0},
+          {"text": "People in 1816 did not understand what caused the cold.", "bin": 0},
+          {"text": "The cost of oats inspired Karl Drais to build the running machine.", "bin": 1},
+          {"text": "Tambora's eruption caused the dark spots on the sun.", "bin": 1}
+        ],
+        "hints": [
+          "For each one, ask: can I find two pieces of evidence for it?",
+          "Watch for hedge words like suggested and debated, and for ideas the article never connects at all."
+        ],
+        "praise": "Nice judging. You checked whether the evidence was there and whether the author was sure."
+      },
+      {
+        "type": "choose",
+        "say": "Why does the author say the Drais link is still debated?",
+        "options": [
+          {"text": "Because the running machine was invented before the eruption."},
+          {"text": "Because oats were cheap in Germany in 1816."},
+          {"text": "Because no record shows that Drais ever said the cost of oats inspired him."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Find the word debated in Ripples through history. What comes right after it?",
+          "The sentence gives a reason with the word because. What is it?"
+        ],
+        "praise": "Exactly. Without a record from Drais, the link stays a possibility, not a proven fact."
+      },
+      {
+        "type": "order",
+        "say": "Put the chain of causes in order, as the article explains it.",
+        "items": [
+          {"text": "Mount Tambora erupts on Sumbawa."},
+          {"text": "Sulfur gas rises into the stratosphere."},
+          {"text": "A haze spreads around the planet and reflects sunlight."},
+          {"text": "Crops fail in New England and Europe."}
+        ],
+        "hints": [
+          "What had to happen before any gas could rise?",
+          "Reread A mountain explodes and follow the gas from the volcano to the fields."
+        ],
+        "praise": "Well done. Each link in the chain comes from the article's evidence."
+      },
+      {
+        "type": "choose",
+        "say": "Which quote best shows that the cold of 1816 reached Europe as well as North America?",
+        "options": [
+          {"text": "On June 6, 1816, people across New England woke up to snow."},
+          {"text": "In Britain and France, hungry crowds rioted over the price of food."},
+          {"text": "Thousands of New England families, worn down by failed harvests, packed up and moved west to Ohio and beyond."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Which places are in Europe, and which are in North America?",
+          "Two choices are about New England. Which one names countries in Europe?"
+        ],
+        "praise": "Yes. Britain and France are in Europe, so that quote extends the point beyond New England."
+      },
+      {
+        "type": "done",
+        "say": "You built points that stand on several pieces of evidence, and you spotted when the evidence was thin!",
+        "offscreen": "Pick something you believe about your town or your family. Tell your grown-up three pieces of evidence for it, and which one is strongest."
+      }
+    ]
+  }
+}

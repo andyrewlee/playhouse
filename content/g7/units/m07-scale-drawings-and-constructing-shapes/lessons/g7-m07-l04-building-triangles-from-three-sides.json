@@ -1,0 +1,171 @@
+{
+  "id": "g7-m07-l04",
+  "order": 4,
+  "title": "Building triangles from three sides",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.G.A.2", "MP5"],
+  "objective": "Your child sketches shapes freehand to fit given conditions, then builds triangles from three given side lengths with straws and with a ruler and compass. They discover that three lengths make a triangle only when the two shorter ones add to more than the longest, that when they do there is exactly one triangle (any other copy matches it after a turn or a flip), and that four side lengths do not fix a quadrilateral the same way.",
+  "objectiveChild": "I can tell whether three lengths make a triangle, and build it with a ruler and compass when they do.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Uncooked spaghetti",
+    "Drinking straws or strips of thin cardboard",
+    "Scissors",
+    "A ruler marked in centimeters",
+    "A compass for drawing circles",
+    "A piece of string",
+    "Brass paper fasteners",
+    "Tape",
+    "A deck of playing cards",
+    "Two stacks of books the same height",
+    "Coins or small washers",
+    "Index cards",
+    "A marker",
+    "Plain paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "construct", "meaning": "Draw a shape exactly, with tools such as a ruler and compass, so it has the measurements you were given."},
+    {"word": "compass", "meaning": "A tool that draws circles and arcs. Every point on the arc is the same distance from the point where the compass is stuck."},
+    {"word": "arc", "meaning": "A piece of a circle."},
+    {"word": "triangle inequality", "meaning": "The rule that any two sides of a triangle together are longer than the third side."},
+    {"word": "unique", "meaning": "The only one. A unique triangle is the only triangle that fits the conditions, though it can be turned or flipped."}
+  ],
+  "prerequisites": ["g7-m07-l03"],
+  "checks": [
+    {
+      "id": "g7-m07-l04-c1",
+      "prompt": "Say: 'Can you build a triangle with sides of 4 cm, 5 cm and 10 cm? With 4 cm, 6 cm and 9 cm? With 3 cm, 5 cm and 8 cm? Explain each one.'",
+      "lookFor": "No: 4 + 5 = 9, which is shorter than 10, so the two short sides can't meet. Yes: 4 + 6 = 10, which is longer than 9. No: 3 + 5 = 8 exactly, so the sides lie flat along the long side.",
+      "ifNotYet": "Cut straws or paper strips to the lengths and try to build each one, then write the sum of the two shorter sides next to the longest side. Test one set of three lengths a day for a week, then ask again.",
+      "standards": ["7.G.A.2"],
+      "milestone": "All checks right on one day, with the triangle drawn accurately and the rule explained."
+    },
+    {
+      "id": "g7-m07-l04-c2",
+      "prompt": "Say: 'Use a ruler and compass to construct a triangle with sides of 6 cm, 5 cm and 4 cm. Could someone else construct a different triangle with the same sides?'",
+      "lookFor": "Your child draws the 6 cm side, swings a 5 cm arc from one end and a 4 cm arc from the other, and joins the crossing point to both ends. The sides measure 6, 5 and 4 cm. There is only one such triangle: a copy might be turned or flipped, but it fits exactly on top.",
+      "ifNotYet": "Practice setting the compass against the ruler and drawing an arc first. Then construct together, saying each step aloud. Cut out two constructions and lay one on the other. Construct one triangle a day for a week, then ask again.",
+      "standards": ["7.G.A.2", "MP5"],
+      "milestone": "All checks right on one day, with the triangle drawn accurately and the rule explained."
+    },
+    {
+      "id": "g7-m07-l04-c3",
+      "prompt": "Say: 'Two sides of a triangle are 7 cm and 3 cm. What lengths could the third side be? What is the shortest it could be, and the longest?'",
+      "lookFor": "Any length more than 4 cm and less than 10 cm. Shorter than 4 (7 − 3), the 3 cm and the third side can't reach across 7 cm. Longer than 10 (7 + 3), the 7 cm and 3 cm sides can't reach across it.",
+      "ifNotYet": "Lay a 7 cm straw down and swing a 3 cm straw from one end to show the closest and farthest the free ends can be. Find the range for one pair of sides a day for a week, then ask again.",
+      "standards": ["7.G.A.2"],
+      "milestone": "All checks right on one day, with the triangle drawn accurately and the rule explained."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m07-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Building triangles from three sides",
+        "instructions_parent": "For problems 1 to 5, your child writes the sum of the two shorter lengths next to the longest before deciding. Have a ruler and compass ready for problem 6, which your child builds in the work space, and straws for any lengths your child isn't sure about.",
+        "items": [
+          {"type": "problem", "text": "Chiara has edging boards of 5 m, 7 m and 10 m. Can they make a triangle-shaped flower bed?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Can sides of 2 in, 5 in and 8 in make a triangle?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Rashid has three pieces of fence, 6 m, 6 m and 12 m long. Can they close a triangle-shaped pen?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Can sides of 9 cm, 9 cm and 1 cm make a triangle?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Can sides of 3.5 cm, 4.5 cm and 7 cm make a triangle?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Construct a triangle with sides of 7 cm, 6 cm and 5 cm. Measure the sides to check. Is it the only one?", "answer": "lines", "lines": 1, "work": 2.6},
+          {"type": "problem", "text": "Oskar has two sticks, 5 cm and 8 cm, for a triangle ornament. How long could the third stick be?", "answer": "box", "work": 0.4, "box_width": 2.2},
+          {"type": "problem", "text": "Two sides of a triangle are both 6 cm. If the third side is a whole number of centimeters, what could it be?", "answer": "box", "work": 0.4, "box_width": 2.2},
+          {"type": "problem", "text": "Sketch freehand a quadrilateral with four equal sides that is not a square. Do four equal sides fix one shape?", "answer": "lines", "lines": 1, "work": 1.3},
+          {"type": "problem", "text": "Wren builds a triangle from straws of 4, 7 and 9 cm. Eitan builds one from the same lengths and says it is different because it points the other way. What would you tell them?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Three lengths make a triangle only when the two shorter lengths add up to more than the longest. When they do, there is exactly one triangle.", "show": [{"text": "shorter + shorter > longest"}, {"text": "then exactly one triangle"}]},
+      {
+        "type": "sort",
+        "say": "Do these three side lengths make a triangle?",
+        "bins": [{"text": "Makes a triangle"}, {"text": "No triangle"}],
+        "items": [
+          {"text": "3 cm, 4 cm, 5 cm", "bin": 0},
+          {"text": "5 cm, 5 cm, 9 cm", "bin": 0},
+          {"text": "6 cm, 7 cm, 12 cm", "bin": 0},
+          {"text": "1 cm, 10 cm, 10 cm", "bin": 0},
+          {"text": "2 cm, 3 cm, 6 cm", "bin": 1},
+          {"text": "4 cm, 4 cm, 8 cm", "bin": 1},
+          {"text": "5 cm, 6 cm, 12 cm", "bin": 1}
+        ],
+        "hints": [
+          "For each set, add the two shorter lengths.",
+          "Is that sum more than the longest length? If it is equal or less, the sides can't meet."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Can you build a triangle with sides of 3 cm, 4 cm and 8 cm?",
+        "options": [{"text": "No. 3 + 4 = 7, which is shorter than 8, so the two short sides can't meet."}, {"text": "Yes, exactly one triangle."}, {"text": "Yes, many different triangles."}],
+        "answer": 0,
+        "hints": [
+          "Lay the 8 cm side down. Could the other two sides reach each other above it?",
+          "Add the two shorter sides and compare with the longest side."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You build a triangle with sides of 5 cm, 6 cm and 7 cm. Your friend builds one with the same three sides. What is true?",
+        "options": [{"text": "The triangles can have different angles."}, {"text": "The triangles are exactly the same size and shape, though one may need to be turned or flipped to match."}, {"text": "One triangle could be much bigger than the other."}],
+        "answer": 1,
+        "hints": [
+          "When you construct it, where can the two arcs cross?",
+          "Three side lengths that make a triangle fix its shape and its size."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two sides of a triangle are 4 cm and 10 cm. Which length could the third side be?",
+        "options": [{"text": "5 cm"}, {"text": "14 cm"}, {"text": "8 cm"}, {"text": "6 cm"}],
+        "answer": 2,
+        "hints": [
+          "The third side must be longer than 10 − 4 and shorter than 10 + 4.",
+          "Test each choice: do the two shorter sides add to more than the longest?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A triangle has sides of 7 cm and 9 cm. Its third side must be shorter than those sides added together. Less than how many centimeters?",
+        "a": 7,
+        "b": 9,
+        "op": "+",
+        "options": [2, 16, 63],
+        "answer": 16,
+        "hints": [
+          "If the third side were very long, could the 7 cm and 9 cm sides still reach across it?",
+          "Add the two sides you know."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps in order to construct a triangle from three side lengths with a ruler and compass.",
+        "items": [
+          {"text": "Draw the longest side with the ruler."},
+          {"text": "Open the compass to the second length and swing an arc from one end."},
+          {"text": "Open the compass to the third length and swing an arc from the other end."},
+          {"text": "Mark the point where the two arcs cross."},
+          {"text": "Draw lines from that point to both ends of the first side."}
+        ],
+        "hints": [
+          "What do you need on the paper before you can swing any arcs?",
+          "The top corner of the triangle is where the arcs cross. What do you do after you find it?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found which lengths make a triangle and how to construct the one triangle they make.",
+        "offscreen": "Cut straws or paper strips into lengths of 3, 4, 5, 7 and 9 cm. How many different sets of three make a triangle?"
+      }
+    ]
+  }
+}

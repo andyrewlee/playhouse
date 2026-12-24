@@ -1,0 +1,144 @@
+{
+  "id": "k2-u07-l05",
+  "order": 5,
+  "title": "Writing Numbers 0 to 5",
+  "strand": "math",
+  "domain": "counting-cardinality",
+  "standards": ["K.CC.A.3", "PK.MOTOR"],
+  "skills": ["cc-numeral-write"],
+  "items": [
+    "cc-numeral-write.0",
+    "cc-numeral-write.1",
+    "cc-numeral-write.2",
+    "cc-numeral-write.3",
+    "cc-numeral-write.4",
+    "cc-numeral-write.5"
+  ],
+  "foundations": ["ELOF P-MATH 5", "CA PLF Number Sense 1.2"],
+  "objective": "I can write the numbers 0, 1, 2, 3, 4 and 5, starting at the top, and write how many I counted.",
+  "objectiveChild": "I can write the numbers 0, 1, 2, 3, 4 and 5, starting at the top, and write how many I counted.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "numeral cards 0-5",
+    "dot cards 0-5",
+    "a baking tray with salt flour or sugar",
+    "handwriting paper",
+    "crayons",
+    "5 small toy bugs or fish (or counters)",
+    "3 small cups",
+    "sticky notes",
+    "a cup of water and a paintbrush for Day 2"
+  ],
+  "manipulatives": ["numeral-cards", "dot-cards", "handwriting-paper", "counters"],
+  "vocabulary": ["number / numeral", "start at the top", "zero", "how many", "write, label"],
+  "review": ["k2-u06-l05", "k2-u05-l05", "k2-u03-l06", "k2-u02-l06"],
+  "checks": [
+    {
+      "id": "k2-u07-l05-check",
+      "prompt": "On Day 2 or 3, during play: say \"Write the number of stones in this group\" for groups of 0, 2, 3, 4 and 5, then \"Write 1.\"",
+      "lookFor": "writes 5 or 6 of the 6 numerals recognizably, matched to the count. Mostly starting at the top. A reversed numeral counts if it's clearly the right one.",
+      "ifNotYet": "Almost: writes the right numeral after looking at a numeral card, or writes 3 to 4 recognizably.\nNot yet: cannot yet make most numerals. Go back to the sand tray and water writing, 2 minutes a day, and offer numeral cards to choose instead.",
+      "standards": ["K.CC.A.3"],
+      "ifEasy": "Write from hearing only: you say \"four\", your child writes it without seeing a card.",
+      "milestone": "Writes 0 to 5 so that each is recognizable, starting at the top (most of the time), and writes the numeral for a counted group of 0 to 5, for 5 of 6 numerals, on 2 different days, in 2 formats. Reversed numerals that are otherwise correct still count."
+    }
+  ],
+  "printablePdfs": ["printables/u07/k2-u07-l05.pdf"],
+  "printableSpec": {
+    "page_title": "I Can Write 0 to 5",
+    "instructions_for_parent": "Say each number's chant as your child writes: 0 'round like an egg, back to the top'; 1 'one line down'; 2 'swan's neck, slide down, zoom along'; 3 'a bump at the top, a bump at the bottom'; 4 'down, across, one tall line down'; 5 'short neck, round belly, hat on top'. Backwards numbers are normal; write yours beside it and praise the try.",
+    "sections": [
+      {"type": "trace_numeral", "numeral": 0, "count": 4},
+      {"type": "trace_numeral", "numeral": 1, "count": 4},
+      {"type": "trace_numeral", "numeral": 2, "count": 4},
+      {"type": "trace_numeral", "numeral": 3, "count": 4},
+      {"type": "trace_numeral", "numeral": 4, "count": 4},
+      {"type": "trace_numeral", "numeral": 5, "count": 4},
+      {
+        "type": "count_and_write",
+        "prompt": "Count the bugs and sea animals. Write how many in the box.",
+        "items": [
+          {"picture": "ladybug", "count": 3},
+          {"picture": "fish", "count": 5},
+          {"picture": "ant", "count": 0},
+          {"picture": "snail", "count": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Every number starts at the top. This is one. Start at the top, one line down. One, done!",
+        "show": {"numeral": "1"}
+      },
+      {
+        "type": "trace",
+        "say": "Trace one. Start at the top, one line down.",
+        "glyph": "1",
+        "case": "upper"
+      },
+      {
+        "type": "trace",
+        "say": "Trace zero. Round like an egg, back to the top.",
+        "glyph": "0",
+        "case": "upper"
+      },
+      {
+        "type": "trace",
+        "say": "Trace two. Swan's neck, slide down, zoom along the floor.",
+        "glyph": "2",
+        "case": "upper"
+      },
+      {
+        "type": "trace",
+        "say": "Trace three. A bump on top, a bump below.",
+        "glyph": "3",
+        "case": "upper"
+      },
+      {
+        "type": "trace",
+        "say": "Trace four. Down, then across, then one tall line down.",
+        "glyph": "4",
+        "case": "upper"
+      },
+      {
+        "type": "trace",
+        "say": "Trace five. Neck down, big round belly, then the hat.",
+        "glyph": "5",
+        "case": "upper"
+      },
+      {
+        "type": "count",
+        "say": "Tap each ladybug as you count. How many?",
+        "picture": "ladybug",
+        "count": 4,
+        "arrangement": "line",
+        "options": [3, 4, 5],
+        "answer": 4
+      },
+      {
+        "type": "count",
+        "say": "Count the fish. Which number tells how many?",
+        "picture": "fish",
+        "count": 2,
+        "arrangement": "scatter",
+        "options": [2, 5],
+        "answer": 2
+      },
+      {
+        "type": "choose",
+        "say": "The jar has no bugs. Which number means none?",
+        "options": [{"numeral": "1"}, {"numeral": "0"}, {"numeral": "5"}],
+        "answer": 1
+      },
+      {
+        "type": "done",
+        "say": "You started every number at the top and wrote how many. Now write a number on paper with your grown-up!"
+      }
+    ]
+  }
+}

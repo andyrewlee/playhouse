@@ -1,0 +1,153 @@
+{
+  "id": "g4-m04-l03",
+  "order": 3,
+  "title": "Subtract with regrouping",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NBT.B.4", "MP7"],
+  "objective": "Your child subtracts four-, five- and six-digit numbers with the standard algorithm. Before subtracting each place, they check whether the top digit is big enough, and if it isn't, they regroup 1 from the next place to the left as 10 of this place. They explain why subtracting the smaller digit from the bigger digit gives a wrong answer.",
+  "objectiveChild": "I can subtract big numbers by regrouping 1 from the next place when the top digit is too small.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Scrap paper for play bills",
+    "Scissors",
+    "Grid paper",
+    "A pencil",
+    "A colored pencil",
+    "A sheet of paper",
+    "Index cards",
+    "Three dice"
+  ],
+  "vocabulary": [
+    {"word": "difference", "meaning": "The answer when you subtract."},
+    {"word": "regroup", "meaning": "In subtraction, break 1 of a bigger place into 10 of the next smaller place, such as 1 hundred into 10 tens."},
+    {"word": "top number", "meaning": "The number you start with and subtract from, written on top in columns."}
+  ],
+  "prerequisites": ["g4-m04-l02", "g3-m05-l04"],
+  "checks": [
+    {
+      "id": "g4-m04-l03-c1",
+      "prompt": "Say: 'Subtract 5,342 - 2,867 in columns. Before each place, tell me whether you need to regroup.'",
+      "lookFor": "2,475. Your child regroups for the ones (2 is less than 7), the tens (3 after regrouping is less than 6) and the hundreds (2 after regrouping is less than 8), crossing out and rewriting each digit.",
+      "ifNotYet": "Build 5,342 with disks and take away 2,867 one place at a time, trading 1 disk for 10 of the next place whenever there aren't enough. Write each trade in columns beside the disks. Do one problem a day this way for a week, then try again.",
+      "standards": ["4.NBT.B.4", "MP7"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g4-m04-l03-c2",
+      "prompt": "Say: 'Subtract 81,524 - 36,758.'",
+      "lookFor": "44,766, with a regrouping in the ones, tens, hundreds and thousands, and every crossed-out digit rewritten one less.",
+      "ifNotYet": "Have your child write a small check mark or a circle above each place before subtracting it: a check if the top digit is big enough, a circle if it needs to regroup. Practice that one habit on four problems, then try again.",
+      "standards": ["4.NBT.B.4", "MP7"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m04-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Subtract with regrouping",
+        "instructions_parent": "Your child subtracts each problem in columns and draws a small circle above every place that regroups. For the story problems they write the columns in the work space and the answer, with its label, on the line.",
+        "items": [
+          {"type": "vertical", "numbers": ["8,746", "3,524"], "op": "-"},
+          {"type": "vertical", "numbers": ["6,352", "2,128"], "op": "-"},
+          {"type": "problem", "text": "A pet shelter's bake sale raised 9,463 dollars. The shelter spent 5,781 dollars on food for the animals. How many dollars are left?", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "vertical", "numbers": ["7,125", "3,468"], "op": "-"},
+          {"type": "vertical", "numbers": ["63,457", "28,619"], "op": "-"},
+          {"type": "problem", "text": "Lake Town has 84,213 people and Riverside has 47,856 people. How many more people live in Lake Town?", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "vertical", "numbers": ["526,384", "173,592"], "op": "-"},
+          {"type": "problem", "text": "The top score on a video game is 812,543. Ingrid has 456,789 points. How many more points does Ingrid need to tie the top score?", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "problem", "text": "Wiremu says 6,231 - 4,857 = 2,626. Is Wiremu right? Fix it.", "answer": "lines", "lines": 2, "work": 0.9}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Before you subtract a place, ask: is the top digit big enough? If not, regroup 1 from the next place to the left.",
+        "show": {"text": "6,384 - 2,519 = 3,865"}
+      },
+      {
+        "type": "equation",
+        "say": "Subtract. Check the ones first: is the top digit big enough?",
+        "a": 6384,
+        "b": 2519,
+        "op": "-",
+        "options": [3865, 4275, 3875],
+        "answer": 3865,
+        "hints": [
+          "You can't take 9 ones from 4 ones. Regroup 1 ten. How many ones do you have now?",
+          "14 ones take away 9 ones. Then the tens: 7 tens take away 1 ten. Keep going left."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In 7,253 - 4,678, which places need to regroup?",
+        "options": [{"text": "Only the ones"}, {"text": "The ones, tens and hundreds"}, {"text": "No places"}],
+        "answer": 1,
+        "hints": [
+          "Ones: 3 take away 8. Is the top digit big enough?",
+          "After you regroup for the ones, the tens have 4. Is 4 enough to take away 7? Then check the hundreds the same way."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Subtract. Regroup each place that needs it.",
+        "a": 7253,
+        "b": 4678,
+        "op": "-",
+        "options": [2575, 3425, 2685],
+        "answer": 2575,
+        "hints": [
+          "Ones: regroup 1 ten, so you have 13 ones. What is 13 take away 8?",
+          "Tens: after regrouping you have 4 tens. Regroup 1 hundred to make 14 tens. What is 14 take away 7?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Subtract. Some places regroup and some don't.",
+        "a": 52416,
+        "b": 18253,
+        "op": "-",
+        "options": [34163, 34243, 44263],
+        "answer": 34163,
+        "hints": [
+          "Ones and tens: 6 take away 3 is fine. Is 1 ten enough to take away 5 tens?",
+          "In the thousands, you have 2 thousands and need to take away 8. What do you regroup?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Subtract these big numbers. Check every place first.",
+        "a": 643152,
+        "b": 275836,
+        "op": "-",
+        "options": [367316, 432724, 368316],
+        "answer": 367316,
+        "hints": [
+          "The ones need to regroup. So do the hundreds. What about the thousands and the ten thousands?",
+          "Estimate: about 640,000 take away about 280,000 is about 360,000. Which choices are close to that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ana subtracted 9,315 - 4,768 and got 5,453. What did Ana do?",
+        "options": [{"text": "Took the smaller digit from the bigger one in each place"}, {"text": "Added instead of subtracting"}, {"text": "Nothing, Ana is right"}],
+        "answer": 0,
+        "hints": [
+          "Look at the ones. The top digit is 5 and the bottom digit is 8. What did Ana write?",
+          "8 take away 5 is 3, but the problem is 5 take away 8. What should Ana have done first?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You checked every place and regrouped when the top digit was too small.",
+        "offscreen": "Ask your grown-up for a four-digit number, such as a year or a price in cents. Subtract a smaller four-digit number from it in columns, and tell your grown-up each place where you regrouped."
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "id": "g4-m07-l01",
+  "order": 1,
+  "title": "Why equal fractions are equal",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NF.A.1", "MP7"],
+  "objective": "Your child explains with an area model why a fraction keeps its size when its numerator and denominator are both multiplied by the same number. They split every part of a shaded rectangle into the same number of smaller pieces and see that the parts and the shaded parts both become that many times as many, while the shaded amount stays the same: 2/3 = (4 × 2)/(4 × 3) = 8/12.",
+  "objectiveChild": "I can draw a picture that shows why 2/3 and 8/12 are the same amount.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "5 sheets of plain paper the same size",
+    "5 index cards",
+    "A ruler",
+    "A pencil",
+    "A dark colored pencil",
+    "A light colored pencil",
+    "A teddy bear or other stuffed animal"
+  ],
+  "vocabulary": [
+    {"word": "numerator", "meaning": "The top number of a fraction. It tells how many parts you are counting."},
+    {"word": "denominator", "meaning": "The bottom number of a fraction. It tells how many equal parts make the whole."},
+    {"word": "equivalent fractions", "meaning": "Fractions that name the same amount of the same whole, such as 2/3 and 8/12."},
+    {"word": "area model", "meaning": "A rectangle split into equal parts, with some parts shaded, to show a fraction."}
+  ],
+  "prerequisites": ["g3-m06-l04"],
+  "checks": [
+    {
+      "id": "g4-m07-l01-c1",
+      "prompt": "Draw a rectangle, split it into fourths and shade 3 of them. Say: 'Split every fourth into 3 equal pieces. What fraction is shaded now? Why is it the same amount as 3/4?'",
+      "lookFor": "9/12. There are 3 times as many parts (12) and 3 times as many shaded parts (9), but the shaded part of the rectangle did not change, so 3/4 = 9/12.",
+      "ifNotYet": "Draw the new lines together one fourth at a time, counting the pieces in each. Write 3 × 3 under the shaded count and 3 × 4 under the total. Do one drawing a day for a week, then ask again with 2/5.",
+      "standards": ["4.NF.A.1"],
+      "milestone": "All checks right on one day, each with a drawing as the reason."
+    },
+    {
+      "id": "g4-m07-l01-c2",
+      "prompt": "Write 2/5 = (2 × 2)/(2 × 5) = 4/10 on paper. Say: 'Draw a picture that shows why this is true.'",
+      "lookFor": "A rectangle in fifths with 2 shaded, then each fifth split in 2, giving 10 parts with 4 shaded. Your child points out that the shaded amount did not change.",
+      "ifNotYet": "Fold a paper strip into fifths (roughly is fine), shade 2, then fold it in half the other way and count again. Draw what the paper shows. Ask again on a new day.",
+      "standards": ["4.NF.A.1"],
+      "milestone": "All checks right on one day, each with a drawing as the reason."
+    },
+    {
+      "id": "g4-m07-l01-c3",
+      "prompt": "Say: 'Teddy multiplied only the top number of 1/3 by 2 and got 2/3. Teddy says 1/3 and 2/3 are equivalent. Is Teddy right? Show me.'",
+      "lookFor": "No. A drawing shows 2/3 is twice as much as 1/3. To keep the same amount, every part is split, so the bottom number is multiplied too: 1/3 = 2/6.",
+      "ifNotYet": "Shade 1/3 and 2/3 on two same-size rectangles and put them side by side. 'Are these the same amount?' Then split each third of the first one in half and count. Ask again with 1/4 on a new day.",
+      "standards": ["4.NF.A.1"],
+      "milestone": "All checks right on one day, each with a drawing as the reason."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m07-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Why equal fractions are equal",
+        "instructions_parent": "For 1 to 3, 6 and 7, your child draws a rectangle in the space, shades it and splits the parts, then writes the new fraction. They write the other answers in the boxes and on the lines.",
+        "items": [
+          {"type": "problem", "text": "Amara's garden bed is half tomatoes. Amara splits each half into 3 equal rows. What fraction of the rows are tomatoes now?", "answer": "box", "work": 0.9},
+          {"type": "problem", "text": "Draw 2/3. Split each third into 2 pieces. What fraction is shaded now?", "answer": "box", "work": 0.9},
+          {"type": "problem", "text": "Draw 3/4. Split each fourth into 2 pieces. What fraction is shaded now?", "answer": "box", "work": 0.9},
+          {"type": "problem", "text": "Fill in: 2/5 = (2 × 2)/(2 × 5) = ?", "answer": "box"},
+          {"type": "problem", "text": "Fill in: 1/4 = (3 × 1)/(3 × 4) = ?", "answer": "box"},
+          {"type": "problem", "text": "Draw a picture that shows 1/2 = 5/10.", "answer": "space", "space": 0.9},
+          {"type": "problem", "text": "Draw 5/6 and split each sixth into 2 pieces. Write the equation with the multiplying in it.", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "problem", "text": "Teddy wrote 1/3 = (2 × 1)/3 = 2/3. Is Teddy right? Fix it.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Hiroshi has eaten 3/4 of a chocolate bar. Hiroshi snaps every piece in half and now sees 6/8 eaten. Into how many pieces was each part split?", "answer": "box"},
+          {"type": "problem", "text": "A window has 3 big panes, and 2 are fogged up. Each pane is made of small squares of glass, and now 8 of the 12 squares are fogged. Into how many squares was each pane split?", "answer": "box"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Split every part of 2/3 into 4 equal pieces. Now there are 4 times as many parts and 4 times as many shaded parts: 8/12. The shaded amount did not change.", "show": [{"text": "2/3"}, {"text": "="}, {"text": "8/12"}]},
+      {
+        "type": "choose",
+        "say": "A bar shows 3/4. You split every fourth into 2 equal pieces. What fraction is shaded now?",
+        "options": [{"text": "3/8"}, {"text": "6/8"}, {"text": "6/4"}],
+        "answer": 1,
+        "hints": [
+          "How many pieces is the whole bar cut into now?",
+          "There were 3 shaded fourths, and each one became 2 pieces. How many shaded pieces is that?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A rectangle has 3 equal parts. You split each part into 4 pieces. How many pieces does the rectangle have now?",
+        "a": 3,
+        "b": 4,
+        "op": "×",
+        "options": [7, 12, 16],
+        "answer": 12,
+        "hints": [
+          "Picture 3 rows, one for each part, with 4 pieces in each row.",
+          "Count by 4s, once for each of the 3 parts."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "2 parts of the rectangle are shaded. Each shaded part is split into 4 pieces. How many shaded pieces are there now?",
+        "a": 2,
+        "b": 4,
+        "op": "×",
+        "options": [6, 8, 10],
+        "answer": 8,
+        "hints": [
+          "Is this adding 4 more, or 2 groups of 4?",
+          "Count by 4s, once for each shaded part."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which equation shows why 2/3 is the same amount as 8/12?",
+        "options": [{"text": "2/3 = (4 × 2)/(4 × 3)"}, {"text": "2/3 = (4 × 2)/3"}, {"text": "2/3 = (4 + 2)/(4 + 3)"}],
+        "answer": 0,
+        "hints": [
+          "When every part is split into 4 pieces, what happens to the number of parts? And to the shaded parts?",
+          "Both numbers must be multiplied by the same number. Which choice does that to the top and the bottom?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why is 1/2 the same amount as 5/10?",
+        "options": [{"text": "10 is bigger than 2, so 5/10 is more"}, {"text": "You add 4 to the top and 8 to the bottom"}, {"text": "Each half is split into 5 pieces, so there are 5 times as many parts and 5 times as many shaded parts"}],
+        "answer": 2,
+        "hints": [
+          "Picture a bar cut in half with 1 half shaded. What happens if you split each half into 5 pieces?",
+          "Does splitting the pieces smaller change how much of the bar is shaded?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is each equation true? Sort them.",
+        "bins": [{"text": "True"}, {"text": "Not true"}],
+        "items": [
+          {"text": "1/4 = 2/8", "bin": 0},
+          {"text": "1/3 = 2/3", "bin": 1},
+          {"text": "2/5 = 4/10", "bin": 0},
+          {"text": "3/4 = 4/5", "bin": 1},
+          {"text": "3/6 = 6/12", "bin": 0}
+        ],
+        "hints": [
+          "For each one, ask: were the top and the bottom both multiplied by the same number?",
+          "1/3 to 2/3 changes only the top. 3/4 to 4/5 adds 1 to each. Check the others the same way."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy split every part of 3/5 into 2 pieces and wrote 6/5. What did Teddy forget?",
+        "options": [{"text": "To multiply the denominator by 2 as well"}, {"text": "To add 2 to the numerator"}, {"text": "Nothing, 6/5 is right"}],
+        "answer": 0,
+        "hints": [
+          "After splitting, how many pieces does the whole bar have?",
+          "Teddy counted the shaded pieces. Did Teddy count all the pieces too?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You showed why splitting every part keeps a fraction the same size.",
+        "offscreen": "Fold a sheet of paper in half and shade one half. Fold it in half again and again, and write the new fraction each time."
+      }
+    ]
+  }
+}

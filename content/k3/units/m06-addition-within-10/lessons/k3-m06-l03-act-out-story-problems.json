@@ -1,0 +1,214 @@
+{
+  "id": "k3-m06-l03",
+  "order": 3,
+  "title": "Act out story problems",
+  "strand": "math",
+  "domain": "Math",
+  "week": 18,
+  "standards": ["K.OA.A.2"],
+  "objective": "Your child listens to an addition story within 10 (add-to, put-together, or a story with many right answers such as '6 ducks, some in the pond and some on the grass'), acts it out with toys on a story mat or with their own body, and tells the answer in a full sentence. For the many-answers story they find at least two different ways.",
+  "objectiveChild": "I can act out a math story to solve it.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Three couch cushions or kitchen chairs",
+    "10 small stuffed animals or toys",
+    "A shoe to mark the bus stop",
+    "6 socks rolled into balls",
+    "A blue towel",
+    "A die",
+    "Paper and pencil",
+    "Crayons",
+    "Story problem mats (pond, farm, bus, parking lot)",
+    "Two-color counters",
+    "A basket of clean laundry"
+  ],
+  "manipulatives": ["k3-pr-story-mats", "k3-pr-counters", "k3-pr-number-bond-mat"],
+  "vocabulary": [
+    {"word": "story problem", "meaning": "A short story with a math question at the end."},
+    {"word": "act out", "meaning": "Show what happens in the story with toys or our bodies."},
+    {"word": "some", "meaning": "A few, but we don't know exactly how many."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m06-l03-c1",
+      "prompt": "'3 dogs were in the yard. 3 more dogs came. How many dogs now?'",
+      "lookFor": "6",
+      "ifNotYet": "Repeat the cushion-bus stories for one more day with totals to 6, and do one 'some and some' story using the number bond mat.",
+      "standards": ["K.OA.A.2"],
+      "milestone": "3 of 4 correct, including the 'some and some' item."
+    },
+    {
+      "id": "k3-m06-l03-c2",
+      "prompt": "'There are 5 big balls and 2 little balls. How many balls in all?'",
+      "lookFor": "7",
+      "ifNotYet": "Repeat the cushion-bus stories for one more day with totals to 6, and do one 'some and some' story using the number bond mat.",
+      "standards": ["K.OA.A.2"],
+      "milestone": "3 of 4 correct, including the 'some and some' item."
+    },
+    {
+      "id": "k3-m06-l03-c3",
+      "prompt": "'You have 4 crayons. Some are red and some are blue. How many could be red and how many blue?'",
+      "lookFor": "Any pair that makes 4: 0 and 4, 1 and 3, 2 and 2, 3 and 1, 4 and 0",
+      "ifNotYet": "Repeat the cushion-bus stories for one more day with totals to 6, and do one 'some and some' story using the number bond mat.",
+      "standards": ["K.OA.A.2"],
+      "milestone": "3 of 4 correct, including the 'some and some' item."
+    },
+    {
+      "id": "k3-m06-l03-c4",
+      "prompt": "'Tell me a story problem for 2 and 2.'",
+      "lookFor": "Any add-to or put-together story with 2 and 2 and a question, such as '2 birds and 2 more came, how many now?'",
+      "ifNotYet": "Repeat the cushion-bus stories for one more day with totals to 6, and do one 'some and some' story using the number bond mat.",
+      "standards": ["K.OA.A.2"],
+      "milestone": "3 of 4 correct, including the 'some and some' item."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m06-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Story Problems",
+        "instructions_parent": "Read each story to your child twice. They act it out with counters first, then draw simple circles to show it and write the answer. For the last story, they show a way that makes 5, and if they can, a second way.",
+        "items": [
+          {
+            "type": "free-text",
+            "text": "1. 4 kids are on the bus. 3 more get on. How many kids now?"
+          },
+          {"type": "draw-box", "prompt": "Show the bus story. Answer: __ kids", "lines": 1},
+          {"type": "free-text", "text": "2. There are 2 cats and 4 dogs. How many pets in all?"},
+          {"type": "draw-box", "prompt": "Show the pet story. Answer: __ pets", "lines": 1},
+          {
+            "type": "free-text",
+            "text": "3. 5 frogs. Some are in the water and some are on a log. Show one way. 5 = __ + __. Another way? 5 = __ + __"
+          },
+          {
+            "type": "fill-frame",
+            "number": 5,
+            "frame": "five",
+            "prompt": "Color the frogs in the water red and the frogs on the log yellow."
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-story-mats", "k3-pr-counters", "k3-pr-number-bond-mat"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "equation",
+        "say": "Listen to the story. Act it out, then tap the answer. 5 kids are on the bus. 2 more kids get on. How many kids are on the bus now?",
+        "a": 5,
+        "b": 2,
+        "op": "+",
+        "options": [6, 7, 8],
+        "answer": 7,
+        "picture": "bus",
+        "hints": [
+          "Count the pictures. How many are in the first group? Hold up 5 fingers.",
+          "Now put up 2 more and count on from 5. How many fingers are up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "There are 3 red cars and 3 blue cars in the parking lot. How many cars in all?",
+        "a": 3,
+        "b": 3,
+        "op": "+",
+        "options": [5, 6, 7],
+        "answer": 6,
+        "picture": "car",
+        "hints": [
+          "This is a double: 3 and 3. Can you show 3 on each hand?",
+          "Now count all the fingers you are holding up. How many?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "4 cows are in the barn and 3 cows are in the field. How many cows in all?",
+        "a": 4,
+        "b": 3,
+        "op": "+",
+        "options": [6, 7, 8],
+        "answer": 7,
+        "picture": "cow",
+        "hints": [
+          "Count the pictures. How many are in the first group? Hold up 4 fingers.",
+          "Now put up 3 more and count on from 4. How many fingers are up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "2 pigs are in the mud. 5 more pigs come. How many pigs are in the mud now?",
+        "a": 2,
+        "b": 5,
+        "op": "+",
+        "options": [6, 7, 8],
+        "answer": 7,
+        "picture": "pig",
+        "hints": [
+          "Count the pictures. How many are in the first group? Hold up 2 fingers.",
+          "Now put up 5 more and count on from 2. How many fingers are up?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "6 ducks: some swim, some sit. Which could be true? Which could be true for 6 ducks?",
+        "options": [
+          {"text": "4 swim and 2 sit"},
+          {"text": "4 swim and 4 sit"},
+          {"text": "1 swims and 1 sits"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Add the two numbers on your fingers. Do they make 6?",
+          "Try each answer. Which pair makes exactly 6?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which could be true for 6 ducks?",
+        "options": [
+          {"text": "3 swim and 2 sit"},
+          {"text": "3 swim and 3 sit"},
+          {"text": "6 swim and 6 sit"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Add the two numbers on your fingers. Do they make 6?",
+          "Try each answer. Which pair makes exactly 6?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which could be true for 6 ducks?",
+        "options": [
+          {"text": "2 swim and 2 sit"},
+          {"text": "5 swim and 3 sit"},
+          {"text": "6 swim and 0 sit"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Add the two numbers on your fingers. Do they make 6?",
+          "Try each answer. Which pair makes exactly 6?"
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Tell your own story problem. Make up an adding story about animals. Say the question at the end, like 'How many now?'"
+      },
+      {
+        "type": "say-aloud",
+        "say": "Tell a story about 5 toys. Some are on the bed and some are on the floor. How many could be on the bed?"
+      },
+      {
+        "type": "say-aloud",
+        "say": "Listen: 3 kids are on the slide and 2 more come. Tell the story back in your own words, then say the answer."
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Story Mat Theater: Take turns telling and acting out addition stories on the mats. The storyteller tells, the other person acts it out and says the answer sentence. Keep totals to 10."
+      }
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "id": "g8-s01-l04",
+  "order": 4,
+  "title": "The solar system to scale",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-ESS1-3"],
+  "objective": "Your child uses NASA's figures to shrink the solar system so that 1 millimeter stands for 10,000 kilometers. They calculate the size and distance of each planet, walk the model outdoors, and explain why pictures of the solar system can't show both sizes and distances.",
+  "objectiveChild": "I can use data and a scale to work out how big and how far apart things in the solar system really are.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A US quarter or a coin about 24 millimeters across",
+    "A ruler with millimeters and a tape measure",
+    "A grapefruit or a ball about 14 centimeters across",
+    "2 peppercorns, 2 marbles and 4 pins or grains of rice",
+    "Sticky notes",
+    "A calculator",
+    "Paper, scissors and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "scale", "meaning": "How much smaller or larger a model is than the real thing, such as 1 millimeter for 10,000 kilometers." },
+    { "word": "diameter", "meaning": "The distance straight across a circle or a ball, through the middle." },
+    { "word": "light-day", "meaning": "The distance light travels in one day, about 25.9 billion kilometers." },
+    { "word": "ratio", "meaning": "A comparison of two amounts that tells how many times as big one is as the other." }
+  ],
+  "prerequisites": ["g8-s01-l03", "g7-m01-l05"],
+  "checks": [
+    {
+      "id": "g8-s01-l04-c1",
+      "prompt": "Say: 'On our scale, 1 millimeter is 10,000 kilometers. The moon is about 3,500 kilometers across and 384,000 kilometers away from Earth. How big is it in our model, and how far from Earth?'",
+      "lookFor": "About 0.35 millimeters wide and about 38 millimeters away. Divides both numbers by 10,000.",
+      "ifNotYet": "Do Earth and the sun again side by side, saying 'how many ten thousands are in it?' each time. Then try the moon again.",
+      "standards": ["MS-ESS1-3"],
+      "milestone": "Uses data to work out the scale of objects in the solar system."
+    },
+    {
+      "id": "g8-s01-l04-c2",
+      "prompt": "Show any picture of the planets in a row. Say: 'What does this show truly? What does it get wrong? How could you prove it?'",
+      "lookFor": "The order is right and perhaps the sizes, but the distances are squeezed. Measures a planet in the picture and works out how far away another one should be.",
+      "ifNotYet": "Go back to the coin and the moon. Compare a picture of Earth and the moon with 30 coin widths on the floor, then return to the planets.",
+      "standards": ["MS-ESS1-3"],
+      "milestone": "Uses data to work out the scale of objects in the solar system."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-s01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The solar system to scale",
+        "instructions_parent": "A calculator is fine; notes and tables stay away. In 6 and 8, look for a calculation that backs up the answer. In 7, ask how your child worked out where each planet goes.",
+        "items": [
+          { "type": "problem", "text": "What does it mean to say that a model is \"to scale\"?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "On the scale 1 millimeter to 10,000 kilometers, how wide is a planet that is really 50,000 kilometers across?", "answer": "box" },
+          { "type": "problem", "text": "A dwarf planet is about 410 million kilometers from the sun. On our scale, a million kilometers is a tenth of a meter. How far from the model sun does it go?", "answer": "box" },
+          { "type": "problem", "text": "Jupiter is about 143,000 kilometers across and Earth is about 12,800. About how many Earths would fit side by side across Jupiter?", "answer": "box" },
+          { "type": "problem", "text": "Put these in order from smallest to largest: the distance from Earth to the moon, the width of the sun, the width of Earth, the distance from Earth to the sun.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A poster shows Earth 2 centimeters wide and the sun 30 centimeters away. Is that distance to scale? Real numbers: Earth is about 12,800 kilometers wide and 150 million kilometers from the sun. Show how you know.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Draw a line across the page for the distance from the sun to Neptune (4,500 million kilometers). Mark where Earth (150 million) and Jupiter (780 million) go.", "answer": "space", "space": 1.1 },
+          { "type": "problem", "text": "Nico wants to make a model for the hallway, 10 meters long, that shows both the sizes and the distances to scale out to Neptune. What problem will he have? What would you advise?", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "One millimeter stands for 10,000 kilometers. Let's see how good your sense of scale is.", "show": [{ "text": "1 mm" }, { "text": "10,000 km" }] },
+      {
+        "type": "choose",
+        "say": "If Earth were a coin, how far away would the moon be?",
+        "options": [{ "text": "about 3 coins" }, { "text": "about 30 coins" }, { "text": "about 3,000 coins" }],
+        "answer": 1,
+        "hints": ["It was much farther than you guessed the first time.", "Divide 384,400 by 12,756. Is that near 3, 30 or 3,000?"]
+      },
+      {
+        "type": "order",
+        "say": "Order these from smallest to widest.",
+        "items": [{ "text": "the moon" }, { "text": "Earth" }, { "text": "Jupiter" }, { "text": "the sun" }],
+        "hints": ["Which one goes around Earth?", "Jupiter is 11 Earths wide, and the sun is about 10 Jupiters wide."]
+      },
+      {
+        "type": "choose",
+        "say": "At 1 millimeter to 10,000 kilometers, how wide is a planet that is 120,000 kilometers across?",
+        "options": [{ "text": "12 millimeters" }, { "text": "120 millimeters" }, { "text": "1.2 millimeters" }],
+        "answer": 0,
+        "hints": ["How many ten thousands are there in 120,000?", "Divide 120,000 by 10,000."]
+      },
+      {
+        "type": "sort",
+        "say": "You walked from the sun to Neptune, 452 meters. Which planets came in the first 25 meters?",
+        "bins": [{ "text": "First 25 meters" }, { "text": "After that" }],
+        "items": [
+          { "text": "Venus", "bin": 0 },
+          { "text": "Saturn", "bin": 1 },
+          { "text": "Mars", "bin": 0 },
+          { "text": "Uranus", "bin": 1 }
+        ],
+        "hints": ["Earth was at 15 meters.", "The four small, rocky planets are bunched up close to the sun."]
+      },
+      {
+        "type": "choose",
+        "say": "Why do posters squeeze the planets close together?",
+        "options": [{ "text": "Nobody knows the real distances" }, { "text": "The planets really are close" }, { "text": "With true distances, planets would be too small to see" }],
+        "answer": 2,
+        "hints": ["What happened to Earth when we shrank the distances to fit a park?", "Think of a pinhead 15 meters from a grapefruit. Would that fit on a wall?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which takes light the longest to cross?",
+        "options": [{ "text": "Earth to the moon" }, { "text": "the sun to the next nearest star" }, { "text": "the sun to Neptune" }],
+        "answer": 1,
+        "hints": ["Which distance is the largest?", "Neptune is a walk away in our model. The next star is across a continent."]
+      },
+      { "type": "done", "say": "You know how empty space really is.", "offscreen": "Hold up a grape and say it is Earth. Ask someone to place the moon." }
+    ]
+  }
+}

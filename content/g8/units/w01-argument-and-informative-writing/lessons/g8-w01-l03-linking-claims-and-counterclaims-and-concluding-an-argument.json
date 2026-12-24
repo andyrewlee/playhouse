@@ -1,0 +1,189 @@
+{
+  "id": "g8-w01-l03",
+  "order": 3,
+  "title": "Linking claims and counterclaims and concluding an argument",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.8.1.c", "W.8.1.e"],
+  "objective": "Your child uses words, phrases and clauses chosen for their jobs to make the relationships among the claim, counterclaims, reasons and evidence clear, especially at the turns into and out of the other side. Your child writes a concluding section that follows from the argument and supports it: the claim in new words, the reasons pulled together, why it matters and a call to action, with no new evidence.",
+  "objectiveChild": "I can link my claim, reasons, evidence and the other side so a reader always knows how they connect, and end with a conclusion that follows from my argument.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The model piece Give Ashford's Teenagers a Station of Their Own in this lesson, printed in large type",
+    "Index cards",
+    "A marker",
+    "Five paper strips",
+    "Paper clips",
+    "Tape",
+    "Highlighters in three colors",
+    "A short argument, such as a letter to the editor or a movie review",
+    "A phone timer",
+    "Lined paper",
+    "A pencil",
+    "Your child's argument from lessons 1 and 2"
+  ],
+  "vocabulary": [
+    {"word": "cohesion", "meaning": "The way a piece of writing holds together, so a reader always knows how each idea connects to the one before it."},
+    {"word": "counterclaim", "meaning": "A claim that disagrees with the writer's claim, stated fairly in the argument so it can be answered."},
+    {"word": "concession", "meaning": "A sentence that admits the other side has a point, often signaled by admittedly or it is true that."},
+    {"word": "rebuttal", "meaning": "The writer's answer to a counterclaim, often signaled by even so, nevertheless or this argument overlooks."},
+    {"word": "clause", "meaning": "A group of words with its own subject and verb. Clauses that start with although, since, whereas or which can join two related ideas in one sentence."},
+    {"word": "concluding section", "meaning": "The ending of an argument. It restates the claim in new words, pulls the reasons together and shows why the claim matters, with no new evidence."}
+  ],
+  "prerequisites": ["g8-w01-l02"],
+  "checks": [
+    {
+      "id": "g8-w01-l03-c1",
+      "prompt": "Say these sentences and ask your child to fill each blank with admittedly, even so, consequently or for instance, and to name each one's job: 'Our school should let students design one mural for the gym wall. Students would feel more pride in their school. ___, at Westbrook Middle, vandalism dropped after students painted their own murals.' '___ paint and supplies would cost money.' '___, a local hardware store has offered to donate the paint.' 'The mural would cost the school almost nothing. ___, there is no reason to wait.'",
+      "lookFor": "For instance (evidence), Admittedly (granting the other side a point), Even so (answering it), Consequently (a result), in that order, with each job named.",
+      "ifNotYet": "Lay out the piles of linking cards. For each blank, ask 'Is the next sentence proof, the other side, your answer or a result?' and pick from that pile.",
+      "standards": ["W.8.1.c"],
+      "milestone": "Chooses links that make relationships among claims, counterclaims, reasons and evidence clear."
+    },
+    {
+      "id": "g8-w01-l03-c2",
+      "prompt": "Write this paragraph on paper with no links: 'Some neighbors say a dog park would be noisy. Dogs do bark when they play. The park would be built at the far end of Miller Field. The nearest house is 400 feet away. Noise would not be a problem.' Say: 'Rewrite this so a reader can tell where the neighbors' view ends and your answer begins. Use at least three links, including one clause.'",
+      "lookFor": "A signal before the counterclaim (such as critics contend or some neighbors argue), a concession (such as admittedly or it is true that), a turn into the rebuttal (such as even so or however), a result link (such as consequently or as a result) and at least one clause, such as 'Even so, the park would be built at the far end of Miller Field, where the nearest house is 400 feet away.'",
+      "ifNotYet": "Mark a star between each pair of sentences and write the job above it: counterclaim, concession, rebuttal, evidence, result. Then choose a link for each star from the right pile.",
+      "standards": ["W.8.1.c"],
+      "milestone": "Links a counterclaim and its rebuttal clearly, including with a clause."
+    },
+    {
+      "id": "g8-w01-l03-c3",
+      "prompt": "Say: 'Read me the concluding section of your argument. Show me where each idea in it first appeared in the body.'",
+      "lookFor": "A concluding section that restates the claim in new words, pulls the reasons together, briefly recalls the answer to the counterclaim, says why the claim matters and asks for action, with every idea traceable to the body and no new reason or evidence.",
+      "ifNotYet": "Give four labeled lines to fill: Claim in new words, The reasons together, Why it matters, What I'm asking for. Your child touches each body paragraph before writing the second line.",
+      "standards": ["W.8.1.e"],
+      "milestone": "Writes a conclusion that follows from and supports the argument, without help."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-w01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Linking claims and counterclaims and concluding an argument",
+        "instructions_parent": "Your child works through the page and writes each answer on the lines. Read any item aloud if it helps. Item 9 is done aloud with your child's own argument; tick Done when the links and conclusion are checked.",
+        "items": [
+          {"type": "problem", "text": "Name the job of each link:\n(a) consequently ________________\n(b) admittedly ________________\n(c) for instance ________________\n(d) even so ________________", "answer": "none"},
+          {"type": "problem", "text": "Fill the blank in Tariq's letter to the principal: \"Our school should start a robotics club. ___, 45 students signed a petition asking for one.\" (evidence)", "answer": "none"},
+          {"type": "problem", "text": "Fill the blank: \"___ some teachers worry that the club would need too much supervision, a parent volunteer has offered to help every week.\" (counterclaim and rebuttal in one sentence)", "answer": "none"},
+          {"type": "problem", "text": "Hana's mom works Sunday shifts. Join Hana's two sentences with a clause that starts with which: \"The town plans to cut bus service on Sundays. Many workers would have no way to get to their jobs.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Rewrite with links: \"Critics say homework clubs are boring. Students who attend finish more of their homework. Teachers report fewer missing assignments.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What is wrong with this conclusion? \"In conclusion, the town should plant more trees. Trees also reduce noise, which I didn't mention before, and a study from 2019 proves it.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What is wrong with this conclusion? \"That's why I think my argument is right. Thank you for reading.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a concluding section for Dariusz's argument, in three or four sentences. Claim: \"Our town should build a covered bus shelter at the stop on Lake Road.\" Reasons: riders wait in rain and snow; many riders are older adults; the stop serves the hospital. Counterclaim answered: the cost, which is small compared to the town's road budget.", "answer": "lines", "lines": 5},
+          {"type": "oral", "text": "Read your own argument aloud and add any missing links. Then reread your conclusion and check: claim in new words, reasons pulled together, why it matters, nothing new."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Give Ashford's Teenagers a Station of Their Own together before this game. Your child picks links for a result, a counterclaim and a rebuttal, sorts links by job, orders the moves of Marisol's counterclaim paragraph and chooses a conclusion that follows from the argument.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Links tell a reader how ideas connect: a reason, proof, a result, the other side, or your answer to it.",
+        "show": {"text": "Admittedly ...   Even so ...   Consequently ..."}
+      },
+      {
+        "type": "choose",
+        "say": "Which link best fits the blank? 'Some council members argue that restoring an old building is a waste of money. ___, the restoration would not be cheap.'",
+        "options": [
+          {"text": "For instance"},
+          {"text": "It is true that"},
+          {"text": "Consequently"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Is Marisol giving an example, a result, or admitting the other side has a point?",
+          "Which link grants a point before Marisol answers it?"
+        ],
+        "praise": "Yes. Marisol admits the cost before answering it, so the reader trusts the answer."
+      },
+      {
+        "type": "choose",
+        "say": "Which link turns the paragraph back to Marisol's answer? '___, this argument overlooks two facts.'",
+        "options": [
+          {"text": "Even so"},
+          {"text": "In addition"},
+          {"text": "For this reason"}
+        ],
+        "answer": 0,
+        "hints": [
+          "The sentence before admitted the other side had a point. What job does this sentence do?",
+          "Which link means 'that may be true, but here is my answer'?"
+        ],
+        "praise": "Right. That link marks the turn from the other side to the rebuttal."
+      },
+      {
+        "type": "sort",
+        "say": "Does each link introduce the other side, or answer it?",
+        "bins": [{"text": "Introduces the other side"}, {"text": "Answers the other side"}],
+        "items": [
+          {"text": "Admittedly", "bin": 0},
+          {"text": "Critics contend that", "bin": 0},
+          {"text": "Nevertheless", "bin": 1},
+          {"text": "This argument overlooks", "bin": 1},
+          {"text": "It is true that", "bin": 0},
+          {"text": "Even so", "bin": 1}
+        ],
+        "hints": [
+          "Ask of each one: does it grant the other side something, or push back against it?",
+          "Links that admit or report a view introduce the other side. Links that turn against it answer."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the moves of Marisol's counterclaim paragraph in order.",
+        "items": [
+          {"text": "Counterclaim: restoring the station wastes money."},
+          {"text": "Concession: the restoration would cost $1.2 million."},
+          {"text": "Rebuttal: a grant could pay up to half."},
+          {"text": "More evidence: a new building would cost $3.5 million."},
+          {"text": "Result: restoring is the affordable choice."}
+        ],
+        "hints": [
+          "Before Marisol can answer, what must the reader hear?",
+          "The paragraph grants a point, then answers with two facts, then states what those facts add up to."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence uses a clause to join a counterclaim and its answer?",
+        "options": [
+          {"text": "A parking garage might earn money. It could never give back what Ashford would lose."},
+          {"text": "Although a parking garage might earn the town some money, it could never give back what Ashford would lose."},
+          {"text": "A parking garage might earn money, and also it is a garage."}
+        ],
+        "answer": 1,
+        "hints": [
+          "A clause has its own subject and verb and starts with a word like although or since. Which sentences have no such word?",
+          "Which sentence holds the other side and the answer together, with the relationship shown?"
+        ],
+        "praise": "Yes. The although-clause grants the other side and answers it in one sentence."
+      },
+      {
+        "type": "choose",
+        "say": "Which ending follows from Marisol's argument and supports it?",
+        "options": [
+          {"text": "The station would also be perfect for the summer festival, which draws 5,000 people."},
+          {"text": "That is my opinion. Thank you for reading."},
+          {"text": "A restored station would give teenagers a place of their own, keep a landmark standing and cost far less than building new, so the council should vote yes on a youth center."}
+        ],
+        "answer": 2,
+        "hints": [
+          "A conclusion uses only what the body already proved. Which ending brings in something new, and which does no work at all?",
+          "Which ending pulls all three reasons together and asks for action?"
+        ],
+        "praise": "Right. It restates the claim, gathers the reasons and asks for action, with nothing new."
+      },
+      {
+        "type": "done",
+        "say": "You linked the other side and the answer, and chose an ending that follows from the argument!",
+        "offscreen": "Argue for something you want at home. Use admittedly, even so and consequently, then end by saying what it all adds up to."
+      }
+    ]
+  }
+}

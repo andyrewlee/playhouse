@@ -1,0 +1,135 @@
+{
+  "id": "g6-h02-l03",
+  "order": 3,
+  "title": "Egypt and the Nile",
+  "strand": "history",
+  "domain": "Geography",
+  "standards": ["D2.Geo.6.6-8", "D2.His.14.6-8"],
+  "objective": "Your child models ten years of Nile floods with and without a storehouse, explains several causes and effects that begin with the river, and links the land to what Egyptians believed and called themselves.",
+  "objectiveChild": "I can explain how the Nile shaped the way Egyptians lived, built and thought about themselves.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "Graph paper",
+    "10 slips of paper for flood cards",
+    "40 dry beans or buttons and a small bowl",
+    "A paper plate",
+    "Colored pencils and a ruler",
+    "Two slices of apple, a cup of salt and two dishes"
+  ],
+  "vocabulary": [
+    { "word": "Kemet", "meaning": "The Egyptians' own name for their country: the black land." },
+    { "word": "delta", "meaning": "The fan-shaped land where a river splits and meets the sea." },
+    { "word": "pharaoh", "meaning": "The king of ancient Egypt." },
+    { "word": "granary", "meaning": "A building for storing grain." },
+    { "word": "papyrus", "meaning": "A river plant, and the writing sheets that Egyptians made from it." },
+    { "word": "identity", "meaning": "Who people feel that they are, as a person or a group." }
+  ],
+  "prerequisites": ["g6-h02-l02"],
+  "checks": [
+    {
+      "id": "g6-h02-l03-c1",
+      "prompt": "Say: 'Choose two things ancient Egyptians believed, named or celebrated. How does each one fit with the place where they lived?'",
+      "lookFor": "Two real links, such as the name Kemet and black mud, the flood god Hapy, tombs on the western side where the sun sets, or mummies and dry sand.",
+      "ifNotYet": "Lay out the four land slips. Pick one a day and finish the sentence 'They lived where ____, so they ____.'",
+      "standards": ["D2.Geo.6.6-8"],
+      "milestone": "Links a place to its people's beliefs and identity."
+    },
+    {
+      "id": "g6-h02-l03-c2",
+      "prompt": "Say: 'What made it possible to build the Great Pyramid? Give me at least two causes, and then tell me two effects of having a king who controlled the grain.'",
+      "lookFor": "Causes such as stored grain, boats on the river, organized crews and records. Effects such as fewer hungry years, taxes, work done for the king and big buildings.",
+      "ifNotYet": "Play three years of the flood cards and stop after each to ask what caused the change and what it led to.",
+      "standards": ["D2.His.14.6-8"],
+      "milestone": "Gives several causes and several effects of one development."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-h02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Egypt and the Nile",
+        "instructions_parent": "Put the plate, slips and passage away first. Your child may use beans for 5. In 7, both parts need a reason.",
+        "items": [
+          { "type": "problem", "text": "What did the name Kemet mean, and why did it fit?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name the three seasons of the Egyptian year in order.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Give two different effects of a flood that was too low.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "How did storing grain give a pharaoh power?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A village eats 4 sacks a year and starts with none stored. Its harvests are 6, 6, 2, 3. If nothing spoils, does it ever go hungry? If it can keep only 1 sack from year to year, does it? Show your work.", "answer": "space", "space": 1.8 },
+          { "type": "problem", "text": "What did Merer's logbook tell us about how the Great Pyramid was built? Give two things.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "In the made-up land of Orra, a volcano smokes above the only good soil. Its people call themselves \"Children of the Warm Hill\" and bury their dead facing it. Explain how the place and their identity are linked. Then name one thing that could be true of Orra for reasons that have nothing to do with the volcano.", "answer": "lines", "lines": 4 },
+          { "type": "problem", "text": "Draw a chain with at least four boxes that starts with **the Nile floods** and ends with **a pyramid is built**.", "answer": "space", "space": 1.8 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Egypt is mostly desert, with one green line running through it. What did that line do?", "show": [{ "text": "flood" }, { "text": "mud" }, { "text": "grain" }] },
+      {
+        "type": "order",
+        "say": "Put the Egyptian farmer's year in order, starting when the river rises.",
+        "items": [{ "text": "Water covers the fields" }, { "text": "Seeds are sown in wet mud" }, { "text": "Grain is cut" }, { "text": "Grain goes into store" }],
+        "hints": ["Can you sow seeds while the field is a lake?", "Flood first, then sowing in the mud it leaves, then harvest, then storing."]
+      },
+      {
+        "type": "choose",
+        "say": "Why did Egyptians call their country the black land?",
+        "options": [
+          { "text": "From the night sky over the desert" },
+          { "text": "From the dark mud the river left" },
+          { "text": "From smoke over the cities" }
+        ],
+        "answer": 1,
+        "hints": ["What was most precious to a farmer there?", "Think of what was left on the fields when the water drew back."]
+      },
+      {
+        "type": "choose",
+        "say": "A village has two poor harvests in a row, but nobody starves. What is the best explanation?",
+        "options": [
+          { "text": "Grain from good years had been stored" },
+          { "text": "The people stopped eating" },
+          { "text": "It rained instead" }
+        ],
+        "answer": 0,
+        "hints": ["What can you do in a good year to help in a bad one?", "Stores move food through time, from years with plenty to years without."]
+      },
+      {
+        "type": "sort",
+        "say": "Does this come mainly from the river itself, or from what people organized?",
+        "bins": [{ "text": "From the river" }, { "text": "From people" }],
+        "items": [
+          { "text": "rich mud on the fields", "bin": 0 },
+          { "text": "storehouses", "bin": 1 },
+          { "text": "high water in summer", "bin": 0 },
+          { "text": "a logbook of deliveries", "bin": 1 }
+        ],
+        "hints": ["Would it be there if no people were?", "The river gives water and mud. Building, storing and writing are people's work."]
+      },
+      {
+        "type": "choose",
+        "say": "Diggers near the pyramids found bakeries, piles of cattle bones and workers' tombs. What does this suggest?",
+        "options": [
+          { "text": "Nobody lived near the pyramids" },
+          { "text": "The workers had no food" },
+          { "text": "The workers were organized, fed and honored" }
+        ],
+        "answer": 2,
+        "hints": ["What does a row of bakeries tell you about the number of people?", "Good meat and a tomb near the king aren't what you'd expect for people treated as nothing."]
+      },
+      {
+        "type": "choose",
+        "say": "Why do we have so many tombs from ancient Egypt but so few ordinary houses?",
+        "options": [
+          { "text": "Egyptians lived in tombs" },
+          { "text": "Tombs were in the dry desert, and mud houses were by the river" },
+          { "text": "Houses hadn't been invented" }
+        ],
+        "answer": 1,
+        "hints": ["Which place keeps things better, damp ground or dry sand?", "The evidence that lasts isn't always the evidence of what mattered most."]
+      },
+      { "type": "done", "say": "You can follow one river all the way to a pyramid!", "offscreen": "Name one thing people in your area do because of the land or the weather." }
+    ]
+  }
+}

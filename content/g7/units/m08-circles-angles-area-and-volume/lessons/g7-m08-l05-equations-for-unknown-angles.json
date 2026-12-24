@@ -1,0 +1,151 @@
+{
+  "id": "g7-m08-l05",
+  "order": 5,
+  "title": "Equations for unknown angles",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.G.B.5", "MP2"],
+  "objective": "Your child writes and solves equations to find unknown angles in figures, using the facts about complementary, supplementary, vertical and adjacent angles and angles around a point. The angles are written as expressions such as (2x + 20)° or (5x − 12)°, so most problems take several steps: name the relationship, write the equation, solve it, find each angle by substituting, and check that the angles fit the figure.",
+  "objectiveChild": "I can write and solve an equation to find an unknown angle, then use my answer to find every angle in the figure and check it.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "An ironing board, folding chair or drying rack with legs that cross, or a pair of scissors",
+    "Sticky notes or scraps of paper",
+    "An index card",
+    "A protractor",
+    "A ruler",
+    "Colored pencils",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "equation", "meaning": "A statement that two amounts are equal, such as 2x + 90 = 180."},
+    {"word": "variable", "meaning": "A letter, such as x, that stands for an unknown number."},
+    {"word": "linear pair", "meaning": "Two adjacent angles whose outer sides make a straight line. They are supplementary."},
+    {"word": "substitute", "meaning": "To put a number in place of a variable, such as putting 30 in place of x in 2x + 20 to get 80."},
+    {"word": "solve", "meaning": "To find the value of the variable that makes an equation true."}
+  ],
+  "prerequisites": ["g7-m08-l04", "g6-m09-l04"],
+  "checks": [
+    {
+      "id": "g7-m08-l05-c1",
+      "prompt": "Draw two lines that cross. Label one angle (3x + 15)° and the angle next to it 105°. Say: 'Write and solve an equation for x. Then find all four angles.'",
+      "lookFor": "3x + 15 + 105 = 180, so 3x + 120 = 180, 3x = 60 and x = 20. The angle is 3(20) + 15 = 75 degrees, and the four angles are 75, 105, 75 and 105 degrees. Your child names the relationship (a linear pair, supplementary) and checks that 75 + 105 = 180.",
+      "ifNotYet": "Before writing anything, have your child point to the angles and say the relationship out loud: 'These make a straight line, so they add to 180.' Then write that sentence as an equation. Do one figure a day for a week, then ask again.",
+      "standards": ["7.G.B.5", "MP2"],
+      "milestone": "All checks right on one day, with the relationship named and the angles checked."
+    },
+    {
+      "id": "g7-m08-l05-c2",
+      "prompt": "Say: 'A right angle is split into two angles: (x + 10)° and (2x + 20)°. Write and solve an equation. How big is each angle?'",
+      "lookFor": "x + 10 + 2x + 20 = 90, so 3x + 30 = 90, 3x = 60 and x = 20. The angles are 30 and 60 degrees, which add to 90.",
+      "ifNotYet": "Collect the like parts in color: circle the x terms in one color and the plain numbers in another, and combine each color first. Do one split right angle a day for a week, then ask again.",
+      "standards": ["7.G.B.5"],
+      "milestone": "All checks right on one day, with the relationship named and the angles checked."
+    },
+    {
+      "id": "g7-m08-l05-c3",
+      "prompt": "Say: 'Two vertical angles measure (2x − 8)° and 46°. Find x.'",
+      "lookFor": "Vertical angles are equal, so 2x − 8 = 46, 2x = 54 and x = 27. Check: 2(27) − 8 = 46.",
+      "ifNotYet": "Cross two pencils and remind your child that the angles across from each other are equal, so the equation sets them equal (no 180 this time). Do one vertical-angle equation a day for a week, then ask again.",
+      "standards": ["7.G.B.5"],
+      "milestone": "All checks right on one day, with the relationship named and the angles checked."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m08-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Equations for unknown angles",
+        "instructions_parent": "For each problem, your child sketches the figure in the work space, names the relationship, writes and solves an equation, and finds each angle. They check that the angles add to 90, 180 or 360 degrees, or match, as the relationship says.",
+        "items": [
+          {"type": "problem", "text": "Angles of x° and 34° are complementary. Find x.", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "Where Emeka's skateboard ramp meets the flat ground, the angle under the ramp is (x + 15)° and the angle on the outside is 125°. The two angles make a straight line. Find x and the angle under the ramp.", "answer": "box", "work": 0.7, "box_width": 2.2},
+          {"type": "problem", "text": "The legs of Inés's folding stool cross in an X. One angle is 3x° and the angle across from it is 60°. Find x.", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "Three angles sit side by side along a straight line: 2x°, 50° and 3x°. Find x and each angle.", "answer": "box", "work": 0.8, "box_width": 2.4},
+          {"type": "problem", "text": "Mariam folds the square corner of a napkin, and the fold splits the right angle into x° and 4x°. Find each angle.", "answer": "box", "work": 0.7, "box_width": 2.2},
+          {"type": "problem", "text": "Two vertical angles measure (5x − 12)° and 68°. Find x.", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "At Javier's party a pizza is cut from the center into four slices with tip angles of x°, 2x°, 3x° and 90°. Find each angle.", "answer": "box", "work": 0.8, "box_width": 2.6},
+          {"type": "problem", "text": "Two angles are supplementary. One is 30 degrees more than twice the other. Find both angles.", "answer": "box", "work": 0.8, "box_width": 2.2},
+          {"type": "problem", "text": "Two lines cross. One angle is (2x + 10)° and the angle next to it is (3x + 20)°. Find x and all four angles.", "answer": "box", "work": 0.8, "box_width": 2.6},
+          {"type": "problem", "text": "An angle's supplement is 5 times the angle. Find the angle and its supplement.", "answer": "box", "work": 0.8, "box_width": 2.2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Name the relationship, write the equation, solve it, then find the angle. Angles of (2x + 20) degrees and 70 degrees make a straight line.", "show": [{"text": "(2x + 20) + 70 = 180"}, {"text": "2x + 90 = 180, so 2x = 90 and x = 45"}, {"text": "the angle is 2(45) + 20 = 110°"}]},
+      {
+        "type": "choose",
+        "say": "Angles of (3x + 15)° and 105° are supplementary. Which equation fits?",
+        "options": [{"text": "3x + 15 = 105"}, {"text": "3x + 15 + 105 = 90"}, {"text": "3x + 15 + 105 = 180"}],
+        "answer": 2,
+        "hints": [
+          "What do supplementary angles add up to?",
+          "Add the two angles and set the sum equal to 180."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solve 3x + 120 = 180. What is x?",
+        "options": [{"text": "x = 20"}, {"text": "x = 60"}, {"text": "x = 100"}],
+        "answer": 0,
+        "hints": [
+          "First undo the adding. What is 3x by itself?",
+          "Subtract 120 from both sides, then divide both sides by 3."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Splitting a right angle into parts gave the equation 3x = 84. What is x?",
+        "a": 3,
+        "b": 28,
+        "op": "×",
+        "unknown": "b",
+        "options": [26, 28, 81],
+        "answer": 28,
+        "hints": [
+          "3 times what number makes 84?",
+          "Divide 84 by 3."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two vertical angles measure (5x − 12)° and 68°. What is x?",
+        "options": [{"text": "x = 11.2"}, {"text": "x = 16"}, {"text": "x = 56"}],
+        "answer": 1,
+        "hints": [
+          "Vertical angles are equal. Which equation does that give you?",
+          "5x − 12 = 68. Add 12 to both sides first, then divide by 5."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Angles of x°, 2x°, 3x° and 90° go all the way around a point. How big is the largest angle?",
+        "options": [{"text": "45°"}, {"text": "135°"}, {"text": "90°"}],
+        "answer": 1,
+        "hints": [
+          "All the way around a point is 360 degrees. Write x + 2x + 3x + 90 = 360. What is x?",
+          "Find x, then remember the question asks for the largest angle, 3x, not x itself."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ana solved 3x + 15 + 105 = 180, got x = 20, and said the angle (3x + 15)° is 20°. What went wrong?",
+        "options": [{"text": "20 is x. The angle is 3(20) + 15 = 75°."}, {"text": "Nothing. The angle is 20°."}, {"text": "Ana should have set the angles equal to 90."}],
+        "answer": 0,
+        "hints": [
+          "Is x the angle, or a number inside the angle's expression?",
+          "Substitute 20 for x in 3x + 15 to find the angle."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You wrote equations from angle facts, solved them, and used x to find and check every angle.",
+        "offscreen": "Draw two crossing lines, label one angle with an expression like (4x + 10)°, and give its neighbor a number. Ask someone at home to find x, then check their work."
+      }
+    ]
+  }
+}

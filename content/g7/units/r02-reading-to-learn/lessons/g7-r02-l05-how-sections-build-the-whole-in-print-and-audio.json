@@ -1,0 +1,185 @@
+{
+  "id": "g7-r02-l05",
+  "order": 5,
+  "title": "How sections build the whole, in print and audio",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.7.5", "RI.7.7"],
+  "objective": "Your child analyzes how an article about the 1953 Dutch flood and the Delta Works is organized, including how each major section adds to the whole and develops its ideas. They then compare the article with a radio documentary on the same subject, performed by you, analyzing how each medium presents the subject and how the delivery of the spoken words affects their impact.",
+  "objectiveChild": "I can explain how each section of a text builds the whole, and compare a text with an audio version to show how each one presents the subject.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The article Holding Back the Sea, printed in large type",
+    "The radio script The Night the Sea Came In, for you to perform",
+    "A spoon",
+    "A pot lid",
+    "A metal tray",
+    "A glass of water",
+    "An empty cup",
+    "Index cards",
+    "A sheet of paper with a two-column comparison chart",
+    "A blank sheet of paper",
+    "A pencil",
+    "Two short newspaper or magazine articles",
+    "Scissors",
+    "A timer"
+  ],
+  "vocabulary": [
+    {"word": "structure", "meaning": "How a text is organized: the order of its parts and how they connect."},
+    {"word": "section", "meaning": "A major part of a text, often with its own heading, that does one job for the whole."},
+    {"word": "complication", "meaning": "A problem that gets in the way of a plan or solution."},
+    {"word": "medium", "meaning": "The way information reaches people, such as print, audio or video."},
+    {"word": "delivery", "meaning": "How spoken words are performed: speed, pauses, tone of voice and sounds around them."},
+    {"word": "storm surge", "meaning": "A rise in sea level pushed by a storm's winds, often flooding the coast."}
+  ],
+  "prerequisites": ["g7-r02-l04", "g6-r02-l05"],
+  "checks": [
+    {
+      "id": "g7-r02-l05-c1",
+      "prompt": "Ask: 'What job does each major section of Holding Back the Sea do for the whole article? Which section adds a complication, and what idea does it develop?'",
+      "lookFor": "Opening: sets up the Netherlands below sea level and Dutch pride. The night the dikes broke: the problem. A plan to shorten the coast: the solution. A fight over the Eastern Scheldt: a complication and compromise that develops the idea of balancing safety with nature. Ready for the next storm: the result and the work still ahead.",
+      "ifNotYet": "Cover one section at a time and ask 'What would we lose without this?' Give the five jobs on cards to match if needed.",
+      "standards": ["RI.7.5"],
+      "milestone": "Analyzes how major sections contribute to the whole and to the development of ideas."
+    },
+    {
+      "id": "g7-r02-l05-c2",
+      "prompt": "Ask: 'How does the radio documentary present the 1953 flood differently from the article? Give one difference in what it includes and one in how it is delivered.'",
+      "lookFor": "Includes: Anna's personal memory, an engineer's voice and the gate's sound, but leaves out the committee, the numbers, the protests and the Maeslant Barrier. Delivery: storm sounds, three seconds of silence before the death toll and slow music make the listener feel fear and loss, where the article explains with facts.",
+      "ifNotYet": "Perform the script again and stop after each sound or pause to ask 'What did that make you feel? Is that in the article?'",
+      "standards": ["RI.7.7"],
+      "milestone": "Compares a text with an audio version, analyzing how each medium presents the subject."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-r02-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How sections build the whole, in print and audio",
+        "instructions_parent": "Reread the article together, then perform the radio script again, this time with your child reading Anna's lines. Then read each question aloud and let your child answer in writing.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "What job does the opening paragraph of the article do?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Why does the article tell about the night of the flood before it describes the Delta Committee's plan?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What problem does A fight over the Eastern Scheldt add to the article, and how was it solved?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Ms. Petrova, a newspaper editor, has to cut one section to fit the page and picks A fight over the Eastern Scheldt. What would readers miss?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "How does the last section, Ready for the next storm, end the article? Quote the sentence that turns from the past to the future.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "How does the radio documentary begin? Why might its makers have chosen that beginning?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Mehmet only listened to the radio documentary before writing a school report on the Delta Works. Name two facts from the article that his report would miss, and one thing the radio documentary gave him that the article cannot.", "answer": "lines", "lines": 5},
+          {"type": "problem", "text": "How does the radio documentary use silence, sound and music? Give one example of each and its effect.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Why does the radio documentary end by coming back to Anna? How is that different from how the article ends?", "answer": "lines", "lines": 4},
+          {"type": "write", "text": "Your podcast club is deciding whether to share the article or the radio documentary. Write a paragraph comparing how the two present the 1953 flood and the Delta Works: how each is organized, what each emphasizes and how each medium affects the reader or listener.", "lines": 6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Holding Back the Sea and perform The Night the Sea Came In before this game. Your child names a section's job, orders the article's sections, sorts details by which version gives them and explains choices the radio documentary makes.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Every section of an article has a job. And the same story can be told in print or in sound. Let's compare.",
+        "show": {"text": "Sections build the whole. Media shape the story."}
+      },
+      {
+        "type": "choose",
+        "say": "What job does the section A fight over the Eastern Scheldt do for the whole article?",
+        "options": [
+          {"text": "It describes the night of the flood."},
+          {"text": "It adds a complication: the dam would harm sea life, so a compromise barrier was built."},
+          {"text": "It explains what a spring tide is."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Which section tells about the night of the flood? Is it this one?",
+          "What went wrong with the plan in this section, and how was it solved?"
+        ],
+        "praise": "Yes. That section complicates the plan and develops the idea of balancing safety with nature."
+      },
+      {
+        "type": "order",
+        "say": "Put the parts of the article in the order the author built them.",
+        "items": [
+          {"text": "Sets up: much of the country lies below sea level."},
+          {"text": "Problem: the 1953 storm breaks the dikes."},
+          {"text": "Solution: the Delta Committee's plan."},
+          {"text": "Complication: the fight over the Eastern Scheldt."},
+          {"text": "Result: the Maeslant Barrier and work still ahead."}
+        ],
+        "hints": [
+          "What must a reader know before anything else?",
+          "A plan comes after a problem. A complication comes after a plan."
+        ],
+        "praise": "Well done. Each part leads to the next: setup, problem, solution, complication, result."
+      },
+      {
+        "type": "sort",
+        "say": "Which version gives this detail?",
+        "bins": [{"text": "Only the article"}, {"text": "Only the radio documentary"}],
+        "items": [
+          {"text": "The 10,000-year safety standard", "bin": 0},
+          {"text": "The Maeslant Barrier protects Rotterdam", "bin": 0},
+          {"text": "A survivor remembers water coming up the stairs", "bin": 1},
+          {"text": "The groan and thud of a gate sliding shut", "bin": 1}
+        ],
+        "hints": [
+          "Which details are numbers and plans? Which are voices and sounds?",
+          "Anna and the gate sound are heard, not read. The safety standard and Rotterdam are explained."
+        ],
+        "praise": "Nice sorting. The article gives facts and plans; the radio gives voices and sounds."
+      },
+      {
+        "type": "choose",
+        "say": "Why does the radio documentary have three seconds of silence right before the line about how many people died?",
+        "options": [
+          {"text": "So listeners wait and feel the weight of the loss."},
+          {"text": "Because the narrator forgot the number."},
+          {"text": "To give the exact number of people who died."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Does the radio version give an exact number? Listen to the line again.",
+          "How did you feel during the silence, and right after it?"
+        ],
+        "praise": "Exactly. The delivery, not just the words, gives the line its impact."
+      },
+      {
+        "type": "choose",
+        "say": "How does the ending of the radio documentary differ from the ending of the article?",
+        "options": [
+          {"text": "Both end with the Maeslant Barrier's computer."},
+          {"text": "The radio returns to Anna feeling safe; the article ends with facts and a warning that the work is never finished."},
+          {"text": "The radio ends with the death toll; the article ends with Anna."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Who speaks last in the radio documentary?",
+          "Find the sentence that begins Yet in the article's last section."
+        ],
+        "praise": "Right. The radio makes a circle back to one person; the article looks ahead to the future."
+      },
+      {
+        "type": "choose",
+        "say": "Which job does the article do better than the radio documentary?",
+        "options": [
+          {"text": "Making you hear the storm."},
+          {"text": "Letting you hear a survivor's voice."},
+          {"text": "Giving facts and numbers you can reread and compare."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Can you hear sounds or voices in print?",
+          "What can a reader do with a page that a listener can't easily do?"
+        ],
+        "praise": "Yes. Print lets you slow down, reread and compare; audio makes you feel."
+      },
+      {
+        "type": "done",
+        "say": "You showed how the sections build the article and how print and sound tell the same story differently!",
+        "offscreen": "Listen to a short news story on the radio or a podcast with your grown-up. Say one thing the sound added and one thing an article would include."
+      }
+    ]
+  }
+}

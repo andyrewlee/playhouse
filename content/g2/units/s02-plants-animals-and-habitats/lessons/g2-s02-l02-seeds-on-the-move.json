@@ -1,0 +1,78 @@
+{
+  "id": "g2-s02-l02",
+  "order": 2,
+  "title": "Seeds on the move",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["2-LS2-2"],
+  "objective": "Your child builds a model seed that clings to a furry sock, tests how many steps it rides, and improves it. They explain three ways that animals move seeds, and why a seed does better away from its parent plant.",
+  "objectiveChild": "I can build a model seed and show how an animal carries it to a new place.",
+  "durationMin": 25,
+  "sessions": 3,
+  "materials": [
+    "Dried beans or small paper balls",
+    "Pipe cleaners or twist ties",
+    "Tape, yarn, cotton and a scrap of scouring pad",
+    "A fuzzy sock or fleece glove",
+    "A smooth pillowcase",
+    "A timer",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "seed dispersal", "meaning": "The moving of seeds from the parent plant to new places." },
+    { "word": "burr", "meaning": "A seed case covered in tiny hooks." },
+    { "word": "model", "meaning": "Something you make to show how a real thing works." },
+    { "word": "agouti", "meaning": "A furry rain forest animal, about as big as a cat, that buries seeds." }
+  ],
+  "prerequisites": ["g2-s02-l01"],
+  "checks": [
+    {
+      "id": "g2-s02-l02-c1",
+      "prompt": "Give your child a bean, tape, a twist tie and the fuzzy sock. Say: 'Make a model that shows how an animal could move this seed. Then show me the whole trip and tell me about it.'",
+      "lookFor": "A seed that catches on, rides along and drops off somewhere new. Your child points to the part that helps it travel.",
+      "ifNotYet": "Act out the trip in three steps with the sock and a bit of scouring pad: gets on, rides, falls off. Then let your child build and tell it.",
+      "standards": ["2-LS2-2"],
+      "milestone": "Models how an animal moves seeds or pollen and explains why it helps the plant."
+    },
+    {
+      "id": "g2-s02-l02-c2",
+      "prompt": "Hold up a berry and an acorn, or draw them. Say: 'How might an animal move each of these? What happens at the end of each trip?'",
+      "lookFor": "A bird eats the berry and drops the seeds somewhere else. A squirrel buries the acorn and may leave it, so it can grow.",
+      "ifNotYet": "Play Forgetful Squirrel once more and talk about the beans nobody found. Then look at the seeds in the next fruit you eat.",
+      "standards": ["2-LS2-2"],
+      "milestone": "Models how an animal moves seeds or pollen and explains why it helps the plant."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-s02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Seeds on the move",
+        "instructions_parent": "Put the model and the drawings away first. Spelling doesn't matter here. In 7, give your child time to picture the island before you say anything.",
+        "items": [
+          { "type": "problem", "text": "Why is it good for a seed to land away from its parent plant?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name three ways that animals can move seeds.", "answer": "lines", "lines": 3 },
+          { "type": "choice", "text": "A seed has tiny hooks all over it. How do you think it travels?", "choices": ["it floats on water", "it catches on fur", "it blows in the wind"] },
+          { "type": "problem", "text": "Why is a cherry sweet? How does that help the cherry tree?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A squirrel buries 20 acorns and comes back for 17. What could happen to the other 3?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Max made a model seed out of a smooth marble. It fell off the fur every time. What could he change?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "An island has no animals with fur, but it has lots of birds. Which seeds would travel best there: seeds with hooks for fur, or seeds in berries? Explain.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Invent a new seed that gets a ride on an animal. Draw it, and label the part that helps it travel.", "answer": "space", "space": 1.7 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Plants can't walk, but their seeds can travel a long way. How?", "show": [{ "picture": "tree" }, { "picture": "seed" }, { "picture": "bird" }] },
+      { "type": "choose", "say": "Why does a seed often do better far from its parent plant?", "options": [{ "text": "It gets more light and room" }, { "text": "It gets lonely near its parent" }, { "text": "It likes to travel" }], "answer": 0, "hints": ["What is it like on the ground under a big, leafy tree?", "The parent makes shade and takes water. What does a seedling need?"] },
+      { "type": "place", "say": "How does each seed get a ride?", "items": [{ "text": "a seed with hooks" }, { "text": "a seed in a berry" }, { "text": "an acorn" }], "spots": [{ "text": "it is buried" }, { "text": "it sticks to fur" }, { "text": "it is swallowed" }], "answer": [1, 2, 0], "hints": ["What would each animal do with it?", "Hooks grab. Sweet things get eaten. What does a squirrel do with nuts?"] },
+      { "type": "choose", "say": "A bird eats a berry and flies away. What often happens to the seeds?", "options": [{ "text": "They grow inside the bird" }, { "text": "They go back to the bush" }, { "text": "They land in droppings somewhere new" }], "answer": 2, "hints": ["Seeds can be too hard for the bird's belly to break down. So where do they go?", "The bird has moved. Where will the seeds come out?"] },
+      { "type": "order", "say": "Put this seed's trip in order.", "items": [{ "text": "The burr hooks on to a fox" }, { "text": "The fox walks away" }, { "text": "The burr drops off" }, { "text": "The seed sprouts in a new place" }], "hints": ["What has to happen before the fox can carry it?", "Can it sprout while it's still on the fox?"] },
+      { "type": "choose", "say": "A squirrel buries an acorn and never comes back. Why did it bury it?", "options": [{ "text": "to grow a new tree" }, { "text": "to save food for later" }, { "text": "to hide it from the oak" }], "answer": 1, "hints": ["What does a squirrel need in winter?", "The tree is an accident. What was the squirrel thinking about?"] },
+      { "type": "choose", "say": "Your model seed keeps sliding off the furry sock. What should you add?", "options": [{ "text": "bright paint" }, { "text": "a heavy stone" }, { "text": "little hooks" }], "answer": 2, "hints": ["What has to happen between the seed and the fur?", "Which one could catch on a thread?"] },
+      { "type": "done", "say": "You know how seeds get around!", "offscreen": "Look at your socks after a walk. Did you give any seeds a ride?" }
+    ]
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "id": "g4-w03-l01",
+  "order": 1,
+  "title": "Researching a topic from different angles",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.4.7", "W.4.8"],
+  "objective": "Your child starts a short research project that builds real knowledge: they choose a topic, break it into three or four aspects to investigate, each with its own question, and gather information from their own experience and from print and digital sources (with you beside them online). They take brief notes in their own words, one fact per card, and write each source on a running source list. The next lesson sorts the notes and writes them up.",
+  "objectiveChild": "I can plan a short research project by splitting my topic into parts, find information in my own experience, books and safe websites, and take notes with my sources listed.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A freshly sharpened pencil",
+    "Sticky notes",
+    "The two sources Pond Builders and Beaver Facts in this lesson, copied or printed in large type",
+    "30 index cards",
+    "A highlighter",
+    "A marker",
+    "2 sheets of paper, one for the aspect map and one for the source list",
+    "Any nonfiction book from your shelf",
+    "A library book, magazine or encyclopedia page about a topic your child is curious about",
+    "A computer or tablet for a search you do together",
+    "A folder for the research"
+  ],
+  "vocabulary": [
+    {"word": "research project", "meaning": "A piece of work where you look for information to learn about a topic and share what you found."},
+    {"word": "aspect", "meaning": "One part or side of a topic, such as a beaver's body, its home or its food."},
+    {"word": "source", "meaning": "Where information comes from: a book, a website, a video, a person or something you saw yourself."},
+    {"word": "print source", "meaning": "Information on paper, such as a book, a magazine or a poster."},
+    {"word": "digital source", "meaning": "Information on a screen, such as a website, an online encyclopedia or a video."},
+    {"word": "paraphrase", "meaning": "To say or write an idea in your own words, keeping its meaning."},
+    {"word": "source list", "meaning": "A list of every place you got information, with the title, who made it and where you found it."}
+  ],
+  "prerequisites": ["g4-w01-l04", "g4-r02-l02"],
+  "checks": [
+    {
+      "id": "g4-w03-l01-c1",
+      "prompt": "Say: 'Your topic is owls. Split it into three aspects you could investigate, and write one research question for each.'",
+      "lookFor": "Three different aspects, such as body, hunting and nests or babies, each with a How, Why or What question that is not yes or no, such as 'How can owls see in the dark?', 'What do owls eat?' and 'Where do owls raise their young?'",
+      "ifNotYet": "Ask 'If you wrote a book about owls, what would the chapters be called?' Write each chapter name on a card, then turn each one into a question together.",
+      "standards": ["W.4.7"],
+      "milestone": "Splits a topic into aspects and writes a research question for each."
+    },
+    {
+      "id": "g4-w03-l01-c2",
+      "prompt": "Read aloud twice: 'A beaver's front teeth never stop growing. Chewing on wood keeps them from getting too long. The teeth look orange because their outer layer has iron in it, which makes them strong.' Say: 'Take brief notes, one fact per card, in your own words. Then add this source to your source list.'",
+      "lookFor": "Two or three cards of key words in your child's own words, such as 'front teeth keep growing', 'chewing wood keeps them short' and 'orange = iron, strong', and a source list line with a title and where it came from, such as 'Pond Builders, read aloud by Mom'.",
+      "ifNotYet": "Read one sentence at a time. Ask 'Which three words carry the fact?' and have your child write only those, looking away from the page. Then fill in the source list together: what it is called and where it came from.",
+      "standards": ["W.4.8"],
+      "milestone": "Takes brief notes in their own words, one fact per card, and lists the source."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-w03-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Researching a topic from different angles",
+        "instructions_parent": "Your child uses Pond Builders and Beaver Facts for 1 to 6. Problems 7 to 9 start their own short research project; for 8, sit beside them while they look online, and have index cards ready for 9.",
+        "items": [
+          {"type": "info", "title": "Pond Builders", "text": "(page 12 of a library book by Lena, written for this lesson)\n\nBeavers are the largest rodents in North America. Like all rodents, they have big front teeth. A beaver's front teeth never stop growing, so chewing on wood keeps them from getting too long. The teeth look orange because their outer layer has iron in it, which makes them strong.\n\nBeavers are famous builders. A family of beavers builds a dam across a stream with sticks, mud and stones. The dam holds back the water and makes a deep, quiet pond. In the pond, the beavers build their home, called a lodge. A lodge is a dome of sticks and mud with a dry room inside. Its doors are underwater, so it is hard for hungry animals like wolves to get in.\n\nBeavers eat bark, leaves, twigs and water plants. They do not eat fish. In the fall, they push branches into the mud at the bottom of the pond. When the pond freezes over in winter, the beavers swim out under the ice to eat the stored branches."},
+          {"type": "info", "title": "Beaver Facts", "text": "(a page from the Green Valley Nature Center website, written for this lesson)\n\n**Built for the water.** A beaver's back feet are webbed, like a duck's, so it is a strong swimmer. Its flat, wide tail is covered in scales. The tail helps the beaver steer when it swims and balance when it sits up to chew. Clear eyelids cover its eyes underwater, like swimming goggles, and its ears and nose close to keep the water out. A beaver can stay underwater for up to about 15 minutes before it needs a breath.\n\n**A warning signal.** When a beaver senses danger, it slaps its tail hard on the water. The loud smack warns the rest of the family to dive to safety.\n\n**Family life.** Beavers live in family groups: two parents, their babies, called kits, and their young from the year before. Young beavers usually stay with their family for about two years before they leave to build a home of their own.\n\n**Good neighbors.** A beaver pond becomes a home for many other animals, such as frogs, fish, ducks and insects."},
+          {"type": "choice", "text": "Dmitri is starting a project on volcanoes. Which list splits his topic into aspects?", "choices": ["(a) how they form, kinds of volcanoes, what happens in an eruption", "(b) volcanoes, hot volcanoes, big volcanoes"]},
+          {"type": "problem", "text": "Keiko is researching hawks. Is each one an experience, a print source or a digital source? (a) a bird guide from the library (b) a talk with a park ranger (c) a museum's website", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write a brief note for: \"A beaver's flat tail helps it steer when it swims and balance when it sits up to chew.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write a brief note for: \"In the fall, beavers push branches into the mud at the bottom of the pond to eat in winter.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Your aspects are Body, Homes and Food. Which aspect does each note go with? (a) \"lodge doors underwater\" (b) \"eat bark, leaves, water plants\" (c) \"clear eyelids like goggles\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write a source list line for Beaver Facts: title, who made it, kind of source and where you found it.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Choose a topic for your own short research project: an animal, a place, an invention or how something works. Make an aspect map with three or four aspects and a research question for each.", "answer": "space", "space": 2.2},
+          {"type": "oral", "text": "With a grown-up beside you, find at least one print source and one digital source for your topic. Add one thing you know from your own experience or from talking with someone. Start your source list."},
+          {"type": "oral", "text": "Take at least ten brief notes on cards, one fact per card, each with its source code, and place each card near its aspect on your map."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read Pond Builders and Beaver Facts together before this game. Your child splits a topic into aspects, sorts sources, picks a brief note in their own words, matches a note to its aspect, makes a safe choice online and puts the research steps in order.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Big topics have many sides. Split your topic into aspects, ask a question about each one, then find sources and take notes.",
+        "show": {"text": "Topic. Aspects. Questions. Sources. Notes."}
+      },
+      {
+        "type": "choose",
+        "say": "Your topic is beavers. Which list splits it into aspects you could investigate?",
+        "options": [{"text": "Body, homes, food, families"}, {"text": "Beavers, beavers, more beavers"}, {"text": "Beavers, sharks, the moon"}],
+        "answer": 0,
+        "hints": [
+          "An aspect is one part of the same topic. Which list stays on beavers and has different parts?",
+          "One list says the same thing three times, and one jumps to other topics. Which list has four different parts of a beaver's life?"
+        ],
+        "praise": "Yes! Each aspect is a different part of the same topic, so together they build a full picture."
+      },
+      {
+        "type": "sort",
+        "say": "Sort the sources. Did the information come from your own experience, from paper or from a screen?",
+        "bins": [{"text": "My own experience"}, {"text": "Print source"}, {"text": "Digital source"}],
+        "items": [
+          {"text": "Seeing chewed tree stumps by a creek on a hike", "bin": 0},
+          {"text": "A library book about pond animals", "bin": 1},
+          {"text": "A nature center website a grown-up helped you find", "bin": 2},
+          {"text": "An encyclopedia page in a printed book", "bin": 1},
+          {"text": "Asking a park ranger on a family trip", "bin": 0},
+          {"text": "A video about beaver dams, watched with a grown-up", "bin": 2}
+        ],
+        "hints": [
+          "Did you see or hear it yourself, read it on paper, or read or watch it on a screen?",
+          "Books and printed pages are paper. Websites and videos are on a screen. Things you saw or asked about in person are your experience."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The source says: A beaver can stay underwater for up to about 15 minutes before it needs a breath. Which is the best brief note in your own words?",
+        "options": [{"text": "A beaver can stay underwater for up to about 15 minutes before it needs a breath."}, {"text": "underwater up to 15 min, then breathes"}, {"text": "beavers swim"}],
+        "answer": 1,
+        "hints": [
+          "A good note is short and keeps the fact. Which one is shorter than the sentence but still has the number?",
+          "One copies every word, and one loses the fact. Which one keeps the fact in a few words of your own?"
+        ],
+        "praise": "Right. A few key words in your own words keep the fact and keep the writing yours."
+      },
+      {
+        "type": "choose",
+        "say": "Your aspects are body, homes and food. Which aspect does this note belong to: branches stored in pond mud for winter meals?",
+        "options": [{"text": "Body"}, {"text": "Homes"}, {"text": "Food"}],
+        "answer": 2,
+        "hints": [
+          "What are the branches for? Read the last two words of the note again.",
+          "The branches are stored in the pond, but what are they used for in winter?"
+        ],
+        "praise": "Yes. The note mentions the pond, but it answers a question about food."
+      },
+      {
+        "type": "choose",
+        "say": "You are searching for beaver facts with a grown-up. A page says: Enter your name, age and school to unlock more facts. What should you do?",
+        "options": [{"text": "Fill it in, because it is only for facts."}, {"text": "Stop, don't type anything, and find another source with your grown-up."}, {"text": "Fill in a friend's name instead."}],
+        "answer": 1,
+        "hints": [
+          "Your name, age and school are private information. Should a website get them just to show you facts?",
+          "A friend's information is private too. What do you do when a page asks for private information?"
+        ],
+        "praise": "Yes. Private information stays private, and there are plenty of safe sources that ask for nothing."
+      },
+      {
+        "type": "order",
+        "say": "Put the steps of a short research project in order.",
+        "items": [
+          {"text": "Choose a topic"},
+          {"text": "Split it into aspects with a question for each"},
+          {"text": "Find sources"},
+          {"text": "Take brief notes and list each source"},
+          {"text": "Sort the notes and share what you learned"}
+        ],
+        "hints": [
+          "What do you need to know before you can split anything into parts?",
+          "You need questions before you know where to look, and notes before you can sort. What comes last?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You planned a research project from different angles and took notes like a real researcher!",
+        "offscreen": "Pick something you wonder about and tell a grown-up three aspects you could investigate."
+      }
+    ]
+  }
+}

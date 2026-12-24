@@ -1,0 +1,78 @@
+{
+  "id": "k3-h01",
+  "number": 70,
+  "title": "Rules and helpers",
+  "theme": "Why do we need rules? Fix a game that has none, take a turn at being in charge, do something kind for a neighbor, and make a real family decision together.",
+  "lessons": ["k3-h01-l01", "k3-h01-l02", "k3-h01-l03", "k3-h01-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "k3-h01-check-01",
+      "prompt": "Put out some coins and a cup. Say: 'Let's play a new game. What rules does it need? Why?'",
+      "lookFor": "At least one real rule, such as whose turn it is or how to win, and a reason such as 'so it's fair'.",
+      "ifNotYet": "Revisit k3-h01-l01. Play a game your child knows and leave out one rule each day. Let them catch it and say why it matters.",
+      "standards": ["D2.Civ.3.K-2"],
+      "lessons": ["k3-h01-l01"]
+    },
+    {
+      "id": "k3-h01-check-02",
+      "prompt": "Say: 'Tell me someone who is in charge at a pool, on a bus or at the library. What do they have to do?'",
+      "lookFor": "Any right person with a real duty, such as the bus driver, who gets people there safely.",
+      "ifNotYet": "Revisit k3-h01-l02. Make your child captain of one small job a day, and ask what the captain had to do.",
+      "standards": ["D2.Civ.1.K-2"],
+      "lessons": ["k3-h01-l02"]
+    },
+    {
+      "id": "k3-h01-check-03",
+      "prompt": "Use two toys and a block. Say: 'Bear took Duck's block. Duck is sad. Show me how Bear could make it better.'",
+      "lookFor": "Bear gives it back, says sorry and shares, takes turns or plays with Duck.",
+      "ifNotYet": "Revisit k3-h01-l03. Act out one small problem with toys each evening, and let your child choose the ending.",
+      "standards": ["D2.Civ.7.K-2"],
+      "lessons": ["k3-h01-l03"]
+    },
+    {
+      "id": "k3-h01-check-04",
+      "prompt": "Hold the talking spoon. Say: 'I think we should have breakfast for supper, because I love pancakes. What did I say, and why?'",
+      "lookFor": "Waits until you've finished, then says back both the idea and the reason.",
+      "ifNotYet": "Revisit k3-h01-l04. Use the talking spoon for one question at supper each night.",
+      "standards": ["D2.Civ.9.K-2"],
+      "lessons": ["k3-h01-l04"]
+    },
+    {
+      "id": "k3-h01-check-05",
+      "prompt": "Say: 'At the library, we give the books back. How does that rule help people?'",
+      "lookFor": "Others can read the books too, or there are always books to borrow.",
+      "ifNotYet": "Revisit k3-h01-l01. Visit one public place, find a rule, and act out what would happen if nobody followed it.",
+      "standards": ["D2.Civ.12.K-2"],
+      "lessons": ["k3-h01-l01"]
+    },
+    {
+      "id": "k3-h01-check-06",
+      "prompt": "Say: 'Three cousins want to choose one movie. How could they decide together?'",
+      "lookFor": "A fair way that includes everyone, such as a vote, taking turns or finding one they all like.",
+      "ifNotYet": "Revisit k3-h01-l04. Make one real choice a day together, and name how you did it.",
+      "standards": ["D2.Civ.11.K-2"],
+      "lessons": ["k3-h01-l04"]
+    },
+    {
+      "id": "k3-h01-check-m1",
+      "prompt": "Say: 'At the skating rink, everyone skates the same way around, and a guard watches. What is that rule for? What does the guard have to do?'",
+      "lookFor": "The rule keeps people from crashing. The guard keeps people safe, helps them and reminds them of the rule.",
+      "ifNotYet": "Revisit k3-h01-l01 and k3-h01-l02. Do Rule Spotters on an errand, and look for one rule and one person in charge.",
+      "standards": ["D2.Civ.1.K-2", "D2.Civ.3.K-2", "D2.Civ.12.K-2"],
+      "lessons": ["k3-h01-l01", "k3-h01-l02"]
+    },
+    {
+      "id": "k3-h01-check-m2",
+      "prompt": "Say: 'Four kids have one ball. Two want soccer and two want catch. Everyone is shouting. What should they do first? Then how could they decide?'",
+      "lookFor": "First they stop, take turns to talk and listen. Then they take turns, do some of each or find a new game, since the vote is a tie.",
+      "ifNotYet": "Revisit k3-h01-l03 and k3-h01-l04. Act it out with four toys and the talking spoon, and try two different endings.",
+      "standards": ["D2.Civ.7.K-2", "D2.Civ.9.K-2", "D2.Civ.11.K-2"],
+      "lessons": ["k3-h01-l03", "k3-h01-l04"]
+    }
+  ]
+}

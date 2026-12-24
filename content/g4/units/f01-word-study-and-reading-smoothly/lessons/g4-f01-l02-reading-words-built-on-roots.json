@@ -1,0 +1,135 @@
+{
+  "id": "g4-f01-l02",
+  "order": 2,
+  "title": "Reading words built on roots",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.4.3.a"],
+  "objective": "Your child learns to spot twelve common Greek and Latin roots (port, rupt, struct, dict, spect, tract, aud, vis, tele, phon, graph and auto) as chunks that are read the same way in every word. Your child reads unfamiliar words built on them, such as portable, interruption, construction and spectator, by finding the root first and then adding the parts around it. The root's meaning is a quick check that the word was read right.",
+  "objectiveChild": "I can find the root in a long word and use it to read the whole word.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Index cards for root, prefix, suffix and word cards, about 60",
+    "Two colors of highlighter or crayon",
+    "A backpack or bag",
+    "Paper and a pencil",
+    "A timer",
+    "A children's dictionary, if you have one"
+  ],
+  "vocabulary": [
+    {"word": "root", "meaning": "The main part of a word, which carries its meaning. Port, meaning carry, is the root of transport and portable."},
+    {"word": "prefix", "meaning": "A word part added to the front of a root or base word, like trans in transport."},
+    {"word": "suffix", "meaning": "A word part added to the end of a root or base word, like able in portable."},
+    {"word": "word family", "meaning": "A group of words that share a root, like inspect, spectator and respect."}
+  ],
+  "prerequisites": ["g4-f01-l01", "g3-f01-l03"],
+  "checks": [
+    {
+      "id": "g4-f01-l02-c1",
+      "prompt": "Write in a column: transportation, interruption, construction, spectator, audience, autograph. 'Read each word. Then draw a box around a root.'",
+      "lookFor": "All six read correctly, with port, rupt, struct, spect, aud and auto or graph boxed. Your child reads the root as one chunk, not letter by letter.",
+      "ifNotYet": "Highlight the root in one color before reading, and read the root alone first, then the whole word. Practice with one root family a day for about a week.",
+      "standards": ["RF.4.3.a"],
+      "milestone": "Secure: all six read correctly and five or six roots boxed without a hint."
+    },
+    {
+      "id": "g4-f01-l02-c2",
+      "prompt": "Write: 'The inspector found a crack in the structure, so the workers had to reconstruct the wall.' 'Read this sentence to me.'",
+      "lookFor": "Read smoothly, with inspector, structure and reconstruct read correctly the first time or after a quick self-correction.",
+      "ifNotYet": "Write one sentence a day with two root words in it. Your child boxes the roots first, then reads the sentence twice. Do this for about a week.",
+      "standards": ["RF.4.3.a"],
+      "milestone": "Secure: all three root words read correctly in the sentence without a hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-f01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Reading words built on roots",
+        "instructions_parent": "Your child reads each word aloud to you (the bold word where there is a label) and draws a box around its root, then ticks Done. Ask \"What does that root mean?\" when they know it.",
+        "items": [
+          {"type": "oral", "text": "Printed on a shipping box: **export**", "big": true},
+          {"type": "oral", "text": "erupt", "big": true},
+          {"type": "oral", "text": "instruct", "big": true},
+          {"type": "oral", "text": "dictionary", "big": true},
+          {"type": "oral", "text": "invisible", "big": true},
+          {"type": "oral", "text": "Amara's birthday wish list: **telescope**", "big": true},
+          {"type": "oral", "text": "On the karaoke machine box: **microphone**", "big": true},
+          {"type": "oral", "text": "distraction", "big": true},
+          {"type": "oral", "text": "Haruto's concert flyer: **auditorium**", "big": true},
+          {"type": "oral", "text": "uninterrupted", "big": true}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A root is the main part of a word. Find the root first, and a long word gets easier. Trans, port, ation. Transportation.", "show": [{"text": "trans"}, {"text": "port"}, {"text": "ation"}]},
+      {
+        "type": "choose",
+        "say": "Which part is the root of interruption?",
+        "options": [{"text": "inter"}, {"text": "ion"}, {"text": "rupt"}],
+        "answer": 2,
+        "hints": ["Peel off the prefix at the front and the suffix at the end.", "Inter is a prefix, and ion is a suffix. What is left in the middle?"]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the words by their root.",
+        "bins": [{"text": "spect: look"}, {"text": "port: carry"}],
+        "items": [
+          {"text": "inspect", "bin": 0},
+          {"text": "spectator", "bin": 0},
+          {"text": "respect", "bin": 0},
+          {"text": "transport", "bin": 1},
+          {"text": "portable", "bin": 1},
+          {"text": "export", "bin": 1}
+        ],
+        "hints": ["Look inside each word for the letters s, p, e, c, t or p, o, r, t.", "Cover the prefix and the suffix. The root that is left tells you the bin."]
+      },
+      {
+        "type": "choose",
+        "say": "In photograph and autograph, the letters p and h make one sound together. Which sound?",
+        "options": [{"text": "/f/ as in fan"}, {"text": "/p/ as in pan"}, {"text": "/h/ as in hat"}],
+        "answer": 0,
+        "hints": ["Think of a word you know that has ph in it, like phone.", "In many words from Greek, p and h work as a team. Say phone slowly. What is its first sound?"]
+      },
+      {
+        "type": "order",
+        "say": "Build the word construction. Put its parts in order.",
+        "items": [{"text": "con"}, {"text": "struct"}, {"text": "ion"}],
+        "hints": ["Find the root first. Which part means build?", "Con is a prefix, so it goes at the front. Ion is a suffix, so it goes at the end."]
+      },
+      {
+        "type": "choose",
+        "say": "Which word is built on the root tract, meaning pull?",
+        "options": [{"text": "district"}, {"text": "distract"}, {"text": "distant"}],
+        "answer": 1,
+        "hints": ["Look for the letters t, r, a, c, t side by side.", "Two words look alike. Check the vowel in the middle of each one."]
+      },
+      {
+        "type": "choose",
+        "say": "Read this word: audible. Which split helps you read it?",
+        "options": [{"text": "aud | i | ble"}, {"text": "a | udi | ble"}],
+        "answer": 0,
+        "hints": ["Look for a root you know at the start of the word.", "Aud is the root in audience and audio. Keep it together as one chunk."]
+      },
+      {
+        "type": "build-word",
+        "say": "Spell predict. Spell the prefix, then the root.",
+        "word": "predict",
+        "letters": ["p", "r", "e", "d", "i", "c", "t", "a"],
+        "hints": ["The prefix is pre, meaning before.", "The root means say. You hear it in dictionary."]
+      },
+      {
+        "type": "choose",
+        "say": "Read: The spectators cheered as the runners crossed the line. Spect means look. Who are the spectators?",
+        "options": [{"text": "the people running"}, {"text": "the people watching"}],
+        "answer": 1,
+        "hints": ["Find the root in spectators. What does it mean?", "The runners are already in the sentence. Who else is there, looking on?"]
+      },
+      {"type": "done", "say": "You can find roots and use them to read long words! Now let's play away from the screen.", "offscreen": "Root hunt: look through a newspaper or a nonfiction book and find three words with a root from today. Read each one and box its root."}
+    ]
+  }
+}

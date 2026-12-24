@@ -1,0 +1,478 @@
+{
+  "id": "k3-f10-l03",
+  "order": 3,
+  "title": "Sight words: where, do, one, two, three, with",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 30,
+  "standards": [
+    "RF.K.3.c"
+  ],
+  "objective": "Your child learns the last six of the 34 K3 high-frequency words: where, do, one, two, three and with. For each, they say it, tap the sounds, match letters to sounds, and mark the tricky part with a heart. They notice that with is now fully decodable (/w/ /i/ /th/). They read all six quickly on cards, connect the number words to numerals, and read them in short sentences.",
+  "objectiveChild": "I can read the heart words where, do, one, two, three and with.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Sight word cards: where, do, one, two, three, with, she, they, are, what, said, here",
+    "Number cards 1 to 3",
+    "Sound boxes",
+    "A red crayon",
+    "A teddy bear to be Ted",
+    "Your child's hat",
+    "Small crackers for counting",
+    "Thirteen index cards",
+    "A marker",
+    "Twelve beans"
+  ],
+  "manipulatives": [
+    "k3-pr-sight-word-cards",
+    "k3-pr-number-cards-0-20",
+    "k3-pr-sound-boxes"
+  ],
+  "vocabulary": [
+    {
+      "word": "heart word",
+      "meaning": "A word with a tricky part we learn by heart."
+    },
+    {
+      "word": "number word",
+      "meaning": "A word that names a number, like one, two and three."
+    }
+  ],
+  "checks": [
+    {
+      "id": "k3-f10-l03-c1",
+      "prompt": "Show where. 'Read it.'",
+      "lookFor": "where",
+      "ifNotYet": "Keep the missed words in your child's daily heart word pile for a minute a day. Continue with the next lesson; every remaining lesson in this unit uses these words.",
+      "standards": [
+        "RF.K.3.c"
+      ],
+      "milestone": "5 of 5 correct, or 4 of 5 with the missed word read correctly on a second try later in the session."
+    },
+    {
+      "id": "k3-f10-l03-c2",
+      "prompt": "Show do. 'Read it.'",
+      "lookFor": "do",
+      "ifNotYet": "Keep the missed words in your child's daily heart word pile for a minute a day. Continue with the next lesson; every remaining lesson in this unit uses these words.",
+      "standards": [
+        "RF.K.3.c"
+      ],
+      "milestone": "5 of 5 correct, or 4 of 5 with the missed word read correctly on a second try later in the session."
+    },
+    {
+      "id": "k3-f10-l03-c3",
+      "prompt": "Show one, two and three in mixed order. 'Read each one.'",
+      "lookFor": "one, two, three",
+      "ifNotYet": "Keep the missed words in your child's daily heart word pile for a minute a day. Continue with the next lesson; every remaining lesson in this unit uses these words.",
+      "standards": [
+        "RF.K.3.c"
+      ],
+      "milestone": "5 of 5 correct, or 4 of 5 with the missed word read correctly on a second try later in the session."
+    },
+    {
+      "id": "k3-f10-l03-c4",
+      "prompt": "Show with. 'Read it. Can you sound it out?'",
+      "lookFor": "with, /w/ /i/ /th/",
+      "ifNotYet": "Keep the missed words in your child's daily heart word pile for a minute a day. Continue with the next lesson; every remaining lesson in this unit uses these words.",
+      "standards": [
+        "RF.K.3.c"
+      ],
+      "milestone": "5 of 5 correct, or 4 of 5 with the missed word read correctly on a second try later in the session."
+    },
+    {
+      "id": "k3-f10-l03-c5",
+      "prompt": "Show the sentence Do you like fish? 'Read it.'",
+      "lookFor": "Do you like fish? (with an asking voice)",
+      "ifNotYet": "Keep the missed words in your child's daily heart word pile for a minute a day. Continue with the next lesson; every remaining lesson in this unit uses these words.",
+      "standards": [
+        "RF.K.3.c"
+      ],
+      "milestone": "5 of 5 correct, or 4 of 5 with the missed word read correctly on a second try later in the session."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/k3-f10-l03.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Heart Words: where, do, one, two, three, with",
+        "instructions_parent": "Read each direction to your child. For tracing, they say each word as they write it. For matching, they read each number word and draw a line to its number. For the sentences, they read them themselves and draw a picture. Help only by pointing to a heart word and asking 'What is this heart word?'",
+        "items": [
+          {
+            "type": "trace-write",
+            "glyphs": [
+              "where",
+              "do",
+              "with"
+            ],
+            "prompt": "Trace and write. Say the word as you write it."
+          },
+          {
+            "type": "trace-write",
+            "glyphs": [
+              "one",
+              "two",
+              "three"
+            ],
+            "prompt": "Trace and write the number words."
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Read the number word. Draw a line to its number.",
+            "left": [
+              "one",
+              "two",
+              "three"
+            ],
+            "right": [
+              "3",
+              "1",
+              "2"
+            ]
+          },
+          {
+            "type": "read-sentence",
+            "sentence": "Where is my hat?",
+            "prompt": "Read it. Draw it."
+          },
+          {
+            "type": "read-sentence",
+            "sentence": "Come with me.",
+            "prompt": "Read it. Draw it."
+          }
+        ]
+      }
+    ],
+    "manipulatives": [
+      "k3-pr-sight-word-cards",
+      "k3-pr-number-cards-0-20",
+      "k3-pr-sound-boxes"
+    ]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Listen to the word. Tap it. Tap the word: she.",
+        "word": "she",
+        "options": [
+          {
+            "text": "she"
+          },
+          {
+            "text": "see"
+          },
+          {
+            "text": "he"
+          },
+          {
+            "text": "the"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Look at the first letter of each word. she starts with s. Which words start with s?",
+          "Now check every letter, one at a time: s, h, e. Which word has all of them?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: they.",
+        "word": "they",
+        "options": [
+          {
+            "text": "they"
+          },
+          {
+            "text": "the"
+          },
+          {
+            "text": "to"
+          },
+          {
+            "text": "here"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Look at the first letter of each word. they starts with t. Which words start with t?",
+          "Now look at the last letter. they ends with y. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Listen to the word. Tap it. Tap the word: where.",
+        "word": "where",
+        "options": [
+          {
+            "text": "here"
+          },
+          {
+            "text": "what"
+          },
+          {
+            "text": "we"
+          },
+          {
+            "text": "where"
+          }
+        ],
+        "answer": 3,
+        "hints": [
+          "Look at the first letter of each word. where starts with w. Which words start with w?",
+          "Now check every letter, one at a time: w, h, e, r, e. Which word has all of them?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: do.",
+        "word": "do",
+        "options": [
+          {
+            "text": "go"
+          },
+          {
+            "text": "to"
+          },
+          {
+            "text": "down"
+          },
+          {
+            "text": "do"
+          }
+        ],
+        "answer": 3,
+        "hints": [
+          "Look at the first letter of each word. do starts with d. Which words start with d?",
+          "Now look at the last letter. do ends with o. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: one.",
+        "word": "one",
+        "options": [
+          {
+            "text": "on"
+          },
+          {
+            "text": "no"
+          },
+          {
+            "text": "one"
+          },
+          {
+            "text": "come"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Look at the first letter of each word. one starts with o. Which words start with o?",
+          "Now look at the last letter. one ends with e. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: two.",
+        "word": "two",
+        "options": [
+          {
+            "text": "two"
+          },
+          {
+            "text": "to"
+          },
+          {
+            "text": "three"
+          },
+          {
+            "text": "the"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Look at the first letter of each word. two starts with t. Which words start with t?",
+          "Now check every letter, one at a time: t, w, o. Which word has all of them?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Match each number word to its number.",
+        "bins": [
+          {
+            "numeral": 1
+          },
+          {
+            "numeral": 2
+          },
+          {
+            "numeral": 3
+          }
+        ],
+        "items": [
+          {
+            "text": "one",
+            "bin": 0
+          },
+          {
+            "text": "two",
+            "bin": 1
+          },
+          {
+            "text": "three",
+            "bin": 2
+          }
+        ],
+        "hints": [
+          "Read the number word. Can you hold up that many fingers?",
+          "Which number shows that many?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Match each number word to its number.",
+        "bins": [
+          {
+            "numeral": 3
+          },
+          {
+            "numeral": 1
+          },
+          {
+            "numeral": 2
+          }
+        ],
+        "items": [
+          {
+            "text": "three",
+            "bin": 0
+          },
+          {
+            "text": "one",
+            "bin": 1
+          },
+          {
+            "text": "two",
+            "bin": 2
+          }
+        ],
+        "hints": [
+          "Read the number word. Can you hold up that many fingers?",
+          "Which number shows that many?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the words in order to make a sentence.",
+        "items": [
+          {
+            "text": "Where"
+          },
+          {
+            "text": "is"
+          },
+          {
+            "text": "the cat?"
+          }
+        ],
+        "hints": [
+          "Which word starts with a capital letter? That one goes first.",
+          "Which word has the end mark? That one goes last. Read it to check."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the words in order to make a sentence.",
+        "items": [
+          {
+            "text": "Come"
+          },
+          {
+            "text": "with"
+          },
+          {
+            "text": "me."
+          }
+        ],
+        "hints": [
+          "Which word starts with a capital letter? That one goes first.",
+          "Which word has the end mark? That one goes last. Read it to check."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the words in order to make a sentence.",
+        "items": [
+          {
+            "text": "Do"
+          },
+          {
+            "text": "you"
+          },
+          {
+            "text": "like fish?"
+          }
+        ],
+        "hints": [
+          "Which word starts with a capital letter? That one goes first.",
+          "Which word has the end mark? That one goes last. Read it to check."
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Quick check: listen. Tap the word I say. Tap the word: three.",
+        "word": "three",
+        "options": [
+          {
+            "text": "the"
+          },
+          {
+            "text": "two"
+          },
+          {
+            "text": "three"
+          },
+          {
+            "text": "they"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Look at the first letter of each word. three starts with t. Which words start with t?",
+          "Now check every letter, one at a time: t, h, r, e, e. Which word has all of them?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: with.",
+        "word": "with",
+        "options": [
+          {
+            "text": "what"
+          },
+          {
+            "text": "was"
+          },
+          {
+            "text": "with"
+          },
+          {
+            "text": "this"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Look at the first letter of each word. with starts with w. Which words start with w?",
+          "Now look at the last letter. with ends with h. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Where Is Ted?: Name the teddy bear Ted (a name your child can sound out). Hide Ted somewhere in the room. They read the card Where is Ted? out loud and go looking. Give clues by holding up a number card: they read it and take that many steps. When they find Ted, it is their turn to hide him and you read the card."
+      }
+    ]
+  }
+}

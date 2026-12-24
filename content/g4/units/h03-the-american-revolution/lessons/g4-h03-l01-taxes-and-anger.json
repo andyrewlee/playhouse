@@ -1,0 +1,142 @@
+{
+  "id": "g4-h03-l01",
+  "order": 1,
+  "title": "Taxes and anger",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.His.14.3-5", "D2.Civ.12.3-5"],
+  "objective": "Your child tests how a rule feels when they had a say and when they didn't, then builds a chain of causes from Britain's war debts to the closing of Boston's harbor. They compare the ways colonists tried to change laws and judge which ones worked.",
+  "objectiveChild": "I can explain why colonists were angry about taxes, and compare ways people try to change a law.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "A pack of playing cards",
+    "A die",
+    "A newspaper or magazine",
+    "A calendar",
+    "Sticky notes",
+    "20 dried beans or coins",
+    "10 index cards",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "tax", "meaning": "Money people must pay to a government." },
+    { "word": "Parliament", "meaning": "The group in London that makes Britain's laws." },
+    { "word": "representation", "meaning": "Having someone in the government who speaks and votes for you." },
+    { "word": "boycott", "meaning": "To refuse to buy something in order to make a change." },
+    { "word": "repeal", "meaning": "To cancel a law." },
+    { "word": "petition", "meaning": "A written request to people in charge, signed by many people." }
+  ],
+  "prerequisites": ["g4-h02-l04"],
+  "checks": [
+    {
+      "id": "g4-h03-l01-c1",
+      "prompt": "Say: 'In 1773 colonists threw cheap tea into Boston Harbor. What caused that? And what did it cause?'",
+      "lookFor": "Causes: a tax passed by a Parliament where they had no say, and help for one company. Effects: the harbor was closed, and colonies came together.",
+      "ifNotYet": "Lay out the last four chain cards and join them with 'so'. Do it once a day, starting from a different card each time.",
+      "standards": ["D2.His.14.3-5"],
+      "milestone": "Explains causes and effects on the way to the Revolution."
+    },
+    {
+      "id": "g4-h03-l01-c2",
+      "prompt": "Say: 'The Stamp Act was a law, and a year later it was gone. How did people get it changed?'",
+      "lookFor": "Colonists protested, petitioned and stopped buying British goods. British merchants lost money and asked Parliament to repeal it.",
+      "ifNotYet": "Play Harbor Watch twice. After each boycott ask 'Who lost beans? What would they ask Parliament for?' Then ask about the Stamp Act again.",
+      "standards": ["D2.Civ.12.3-5"],
+      "milestone": "Explains ways people change laws."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-h03-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Taxes and anger",
+        "instructions_parent": "Put the chain cards out of reach first. In 2 and 4, look for a reason that goes deeper than the cost. In 7, look for something that really happened, used as evidence.",
+        "items": [
+          { "type": "problem", "text": "Why did Britain want more tax money from the colonies after 1763?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What does \"no taxation without representation\" mean? Say it in your own words.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "How did the boycott help get the Stamp Act repealed?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "The Tea Act made tea cheaper. Give two reasons colonists still didn't want it.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Put these in order: Boston's harbor is closed; the Stamp Act is passed; the tea is dumped; Britain wins a costly war.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Draw a chain of three boxes that shows one cause and two effects from this story.", "answer": "space", "space": 1.5 },
+          { "type": "problem", "text": "Ravi says, \"The best way to change a bad law is to break things.\" Use something that happened between 1765 and 1774 to answer him.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A town says that from now on children under 12 must pay to use the skate park. No child was asked. Write two peaceful things the children could do to change the rule, and say which might work better.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "A stamp on a pack of cards helped start a revolution. What do you remember?", "show": [{ "text": "tax" }, { "text": "boycott" }, { "text": "repeal" }] },
+      {
+        "type": "choose",
+        "say": "What bothered many colonists most about the Stamp Act?",
+        "options": [
+          { "text": "They had no one in Parliament to speak for them" },
+          { "text": "They had never paid any tax before" },
+          { "text": "The stamps were ugly" }
+        ],
+        "answer": 0,
+        "hints": ["They already paid taxes to their own assemblies. What was different this time?", "Think of the beans: one rule was announced, and one was voted on."]
+      },
+      {
+        "type": "order",
+        "say": "Put the chain in order.",
+        "items": [
+          { "text": "Britain owes money after a war" },
+          { "text": "The Stamp Act is passed" },
+          { "text": "Colonists stop buying British goods" },
+          { "text": "The Stamp Act is repealed" }
+        ],
+        "hints": ["Why did Parliament want money at all?", "A law has to exist before people can fight it, and be fought before it is canceled."]
+      },
+      {
+        "type": "choose",
+        "say": "Why can a boycott change a law?",
+        "options": [
+          { "text": "It makes the law harder to read" },
+          { "text": "Sellers lose money and ask for a change" },
+          { "text": "It is a kind of vote in Parliament" }
+        ],
+        "answer": 1,
+        "hints": ["Who gets hurt when nobody buys?", "British merchants didn't pass the tax. Why would they want it gone?"]
+      },
+      {
+        "type": "choose",
+        "say": "The Tea Act made tea cheaper. Why were many colonists still angry?",
+        "options": [
+          { "text": "They didn't like tea" },
+          { "text": "The tea had gone bad" },
+          { "text": "The tax was still there, and one company got special help" }
+        ],
+        "answer": 2,
+        "hints": ["What came down, and what stayed?", "If you pay a tax, what are you agreeing to?"]
+      },
+      {
+        "type": "sort",
+        "say": "Colonists said no in many ways. Which were peaceful?",
+        "bins": [{ "text": "Peaceful" }, { "text": "Not peaceful" }],
+        "items": [
+          { "text": "signing a petition", "bin": 0 },
+          { "text": "wrecking an official's house", "bin": 1 },
+          { "text": "spinning their own yarn", "bin": 0 },
+          { "text": "smashing tea chests", "bin": 1 }
+        ],
+        "hints": ["Was anything or anyone hurt?", "Making your own cloth hurts sales, but it doesn't break anything."]
+      },
+      {
+        "type": "choose",
+        "say": "What did Parliament do after the tea was dumped?",
+        "options": [
+          { "text": "It said sorry" },
+          { "text": "It closed Boston's harbor" },
+          { "text": "It gave the colonies seats in Parliament" }
+        ],
+        "answer": 1,
+        "hints": ["Did Parliament back down, or push harder?", "Which punishment would leave sailors and shopkeepers with no work?"]
+      },
+      { "type": "done", "say": "You can follow a chain of causes, all the way from a stamp to a closed harbor.", "offscreen": "Find a rule at home. Who decided it? Who got a say?" }
+    ]
+  }
+}

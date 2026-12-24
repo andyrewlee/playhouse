@@ -1,0 +1,149 @@
+{
+  "id": "g4-l02-l01",
+  "order": 1,
+  "title": "Context clues: definitions, examples and restatements",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.4.4.a"],
+  "objective": "Your child uses three kinds of clues that authors leave in a text to work out a new word or phrase: a definition (the author tells the meaning), examples (the author names things that belong to it) and a restatement (the author says the same idea again in easier words). They learn the signal words and punctuation for each, look past the first sentence when the clue is further away, and use context to pick the right meaning of a word with more than one.",
+  "objectiveChild": "I can use definitions, examples and restatements in a text to work out what a new word or phrase means.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Index cards",
+    "A marker",
+    "Three highlighters in different colors",
+    "Three bowls or cups",
+    "Sticky notes",
+    "A pencil",
+    "Dried beans or coins to use as tokens",
+    "Food boxes, game boxes or brochures from around the house",
+    "A chapter book or nonfiction book your child is reading"
+  ],
+  "vocabulary": [
+    {"word": "context", "meaning": "The words and sentences around a word, which can help you work out what it means."},
+    {"word": "definition clue", "meaning": "A clue where the author tells you what the word means, often right after it."},
+    {"word": "example clue", "meaning": "A clue where the author names things that belong to the word, often after such as or including."},
+    {"word": "restatement clue", "meaning": "A clue where the author says the same idea again in easier words, often after in other words or that is."},
+    {"word": "apprehensive", "meaning": "Worried or nervous that something bad might happen."},
+    {"word": "immaculate", "meaning": "Perfectly clean and neat."}
+  ],
+  "prerequisites": ["g4-r01-l04", "g4-l01-l07"],
+  "checks": [
+    {
+      "id": "g4-l02-l01-c1",
+      "prompt": "Say: 'A herbivore, an animal that eats only plants, has flat teeth for grinding leaves. What is a herbivore? What kind of clue helped you?'",
+      "lookFor": "An animal that eats only plants, with a definition clue named: the meaning sits between the commas right after the word.",
+      "ifNotYet": "Point to the first comma and ask, 'What do the words between the commas tell you about a herbivore?' Then read two more sentences with a meaning set off by commas.",
+      "standards": ["L.4.4.a"],
+      "milestone": "Secure: the right meaning and the kind of clue named, with no hint."
+    },
+    {
+      "id": "g4-l02-l01-c2",
+      "prompt": "Say: 'Nora felt elated when her poem won the contest. In other words, she was so happy she could hardly sit still. What does elated mean? Which words told you?'",
+      "lookFor": "Very happy or thrilled, with the clue in other words and the restatement that follows it.",
+      "ifNotYet": "Underline in other words and ask, 'What comes right after these words? It says the same thing again. So how did Nora feel?' Practice with two more restatement sentences this week.",
+      "standards": ["L.4.4.a"],
+      "milestone": "Secure: the meaning and the restatement clue named, with no hint."
+    },
+    {
+      "id": "g4-l02-l01-c3",
+      "prompt": "Say: 'The museum shows artifacts, such as old coins, clay pots and stone tools, that people left behind long ago. What are artifacts? Then put your meaning back in the sentence.'",
+      "lookFor": "Objects people made and used long ago, with the examples named as the clue, and a reread with the meaning in place that still makes sense.",
+      "ifNotYet": "Ask, 'What do old coins, clay pots and stone tools have in common?' Then have your child read the sentence with their guess in place of artifacts.",
+      "standards": ["L.4.4.a"],
+      "milestone": "Secure: a fitting meaning from the examples, tested in the sentence, with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-l02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Context clues: definitions, examples and restatements",
+        "instructions_parent": "Read each item aloud if it helps. On the line, your child writes what the word means and the kind of clue: definition, example or restatement. For problem 10 they need a book they are reading.",
+        "items": [
+          {"type": "problem", "text": "Igneous rock is rock that forms when hot, melted rock cools and hardens. What is igneous rock?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Tomás packed citrus fruits, such as oranges, lemons and grapefruit, for his team's halftime snack. What are citrus fruits?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The old map was fragile. That is, it could tear or crumble if we weren't careful. What does fragile mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "My uncle is a carpenter, a person who builds things out of wood. What is a carpenter?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Our class collected recyclables, including cans, bottles and newspapers. What are recyclables?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Amara was reticent on her first day at chess club. She barely spoke and only answered when someone asked her a question. What does reticent mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Dad had to adjust Kofi's bike seat so it wasn't too high. In other words, he had to change it a little to make it fit. What does adjust mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The swimmers wore goggles to protect their eyes from the pool water. Then the coach told them to swim in their own lane. What does lane mean here?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write your own sentence that gives a definition clue for the word enormous.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Find a new word in your own book. Copy the sentence, underline the clue, name its kind and write your guess.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Authors leave three kinds of clues. A definition tells the meaning. Examples name things that belong to it. A restatement says the idea again in easier words.", "show": {"text": "Definition: is, which means, commas. Examples: such as, including. Restatement: in other words, that is."}},
+      {
+        "type": "choose",
+        "say": "A meteorologist, a scientist who studies weather, said a big storm was on its way. What is a meteorologist?",
+        "options": [{"text": "a scientist who studies weather"}, {"text": "a person who reads the news"}, {"text": "a scientist who studies rocks"}],
+        "answer": 0,
+        "hints": ["Look between the two commas right after the word. What does the author tell you there?", "The words between the commas say what kind of scientist. Which choice matches them?"],
+        "praise": "Yes. The meaning sat right between the commas. That's a definition clue."
+      },
+      {
+        "type": "choose",
+        "say": "Grandpa grows legumes, such as peas, green beans and peanuts. What are legumes?",
+        "options": [{"text": "tall fruit trees"}, {"text": "plants with seeds in pods, like peas and beans"}, {"text": "leafy plants, like lettuce"}],
+        "answer": 1,
+        "hints": ["The words such as bring examples. What are the examples?", "Peas, green beans and peanuts all grow inside a pod. Which choice fits all three?"],
+        "praise": "Right. The examples showed you what legumes have in common."
+      },
+      {
+        "type": "choose",
+        "say": "The hikers were apprehensive about crossing the old rope bridge. In other words, they were worried it might not hold them. What does apprehensive mean?",
+        "options": [{"text": "excited and happy"}, {"text": "too tired to walk"}, {"text": "worried or nervous"}],
+        "answer": 2,
+        "hints": ["Find the words in other words. They say the same idea again.", "What were the hikers afraid the bridge might do? How would that make you feel?"],
+        "praise": "Yes. In other words was your signal for a restatement."
+      },
+      {
+        "type": "sort",
+        "say": "What kind of clue does each sentence give? Sort them into definition, example or restatement.",
+        "bins": [{"text": "Definition"}, {"text": "Example"}, {"text": "Restatement"}],
+        "items": [
+          {"text": "A herbivore is an animal that eats only plants.", "bin": 0},
+          {"text": "Instruments, including drums, flutes and violins, filled the room with music.", "bin": 1},
+          {"text": "The puppy was irritable all afternoon. In other words, it got upset at every little thing.", "bin": 2},
+          {"text": "Precipitation is water that falls from the sky as rain, snow, sleet or hail.", "bin": 0},
+          {"text": "Many reptiles, such as snakes, turtles and lizards, lay eggs.", "bin": 1},
+          {"text": "Our cat is very docile. That is, it is calm and easy to hold.", "bin": 2}
+        ],
+        "hints": ["Look for the signal words: is or which means, such as or including, in other words or that is.", "Does the sentence tell the meaning, name things that belong, or say the same idea again in new words?"],
+        "praise": "Great sorting. You can name the kind of clue, not just find it."
+      },
+      {
+        "type": "choose",
+        "say": "The scientist placed each seed on a tiny scale and wrote down how much it weighed. What does scale mean here?",
+        "options": [{"text": "a tool for weighing things"}, {"text": "a thin plate on a fish's skin"}, {"text": "to climb up something steep"}],
+        "answer": 0,
+        "hints": ["Scale has more than one meaning. What did the scientist write down?", "Which meaning has something to do with how much a seed weighs?"],
+        "praise": "Right. The context told you which meaning of scale the author meant."
+      },
+      {
+        "type": "choose",
+        "say": "Mr. Ruiz's garden was immaculate. There wasn't a single weed, every path was swept, and the flowers stood in neat rows. What does immaculate mean?",
+        "options": [{"text": "wild and overgrown"}, {"text": "perfectly clean and neat"}, {"text": "very large"}],
+        "answer": 1,
+        "hints": ["The clue is in the next sentence. What three things does it tell you about the garden?", "No weeds, swept paths and neat rows. Is that messy or tidy?"],
+        "praise": "Yes. You kept reading and found the clue in the next sentence."
+      },
+      {
+        "type": "choose",
+        "say": "The chef used a ladle, a big spoon with a long handle, to serve the soup. Which words tell you exactly what a ladle is?",
+        "options": [{"text": "The chef used"}, {"text": "to serve the soup"}, {"text": "a big spoon with a long handle"}],
+        "answer": 2,
+        "hints": ["Which words sit right after ladle, between two commas?", "Serving soup tells what a ladle is for. Which words tell what it is?"],
+        "praise": "Right. The words between the commas are the definition."
+      },
+      {"type": "done", "say": "You used definitions, examples and restatements like a real word detective!", "offscreen": "In your next read-aloud, stop at one new word. Your child finds the clue, names its kind and tests the meaning in the sentence."}
+    ]
+  }
+}

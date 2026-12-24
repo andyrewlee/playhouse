@@ -1,0 +1,184 @@
+{
+  "id": "g5-w02-l04",
+  "order": 4,
+  "title": "Transition clauses and a conclusion that follows",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.5.3.c", "W.5.3.e"],
+  "objective": "Your child uses a variety of transition words, phrases and clauses to manage the order of events: jumps in time, events happening at the same moment, sudden changes and switches of place. They write clauses such as 'As soon as the bell rang' and 'While Dad searched the garage' to join events smoothly. Then they end the unit story with a conclusion that follows from the events told.",
+  "objectiveChild": "I can use different transition words, phrases and clauses to show the order of events, and end my story with a conclusion that follows from what happened.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Two Hours to Judging from lesson 1",
+    "Your child's unit story draft",
+    "15 index cards for transition cards",
+    "A marker",
+    "A sheet of paper",
+    "A highlighter",
+    "Lined paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "transition", "meaning": "A word, phrase or clause that moves the reader from one event to the next and shows how they connect in time or place."},
+    {"word": "phrase", "meaning": "A small group of words without its own subject and verb, such as 'two hours later' or 'by noon'."},
+    {"word": "clause", "meaning": "A group of words with its own subject and verb. A transition clause, such as 'while the pie baked', tells when one event happens compared with another."},
+    {"word": "conclusion", "meaning": "The ending of a story, which shows how things turned out and what changed."},
+    {"word": "follows from", "meaning": "Grows out of what came before. A conclusion that follows from the events could only end this story, not any story."}
+  ],
+  "prerequisites": ["g5-w02-l03"],
+  "checks": [
+    {
+      "id": "g5-w02-l04-c1",
+      "prompt": "Say: 'Write these events as a short story with a different transition for each one. Use at least two transition clauses, and include a jump in time and two things happening at the same time. Our family plans a surprise party for Grandma. We hide in the living room. Grandma's car pulls into the driveway. Grandpa keeps her talking on the porch. We jump out and yell surprise.'",
+      "lookFor": "Five different transitions that fit, at least two of them clauses with a subject and verb (such as 'While Grandpa kept her talking on the porch' or 'As soon as the door opened'), a time jump (such as 'For two whole weeks') and an at-the-same-time transition, with the order clear to the reader.",
+      "ifNotYet": "Lay out the transition cards in three piles: words, phrases and clauses. Your child draws one card from each pile for the first three events, then builds a clause by finishing 'While ___' or 'As soon as ___'.",
+      "standards": ["W.5.3.c"],
+      "milestone": "Manages the order of events with varied transition words, phrases and clauses, without help."
+    },
+    {
+      "id": "g5-w02-l04-c2",
+      "prompt": "Read aloud: 'Leo promised his little sister he would teach her to ride a bike before her birthday. He ran beside her every evening for a week, holding the seat. On the last evening, he let go without telling her, and she rode all the way to the corner by herself. Then she looked back, saw he wasn't holding on, and fell into the grass.' Say: 'Write a conclusion that follows from these events. No dream, no prize from nowhere and no brand-new problem.'",
+      "lookFor": "A conclusion that grows out of the events: it ties back to the promise and the birthday, shows how the sister or Leo responds to the fall and shows a change, such as the sister realizing she can ride or Leo deciding to tell her next time. Answers vary.",
+      "ifNotYet": "Ask three questions and jot the answers: 'What did Leo want? Did he get it? What is different now?' Your child turns the three answers into two or three sentences.",
+      "standards": ["W.5.3.e"],
+      "milestone": "Writes a conclusion that follows from the events told and shows a change."
+    },
+    {
+      "id": "g5-w02-l04-c3",
+      "prompt": "Say: 'Finish your unit story draft. Use at least five different transitions, including two clauses, and end with a conclusion that follows from your events.' Then ask: 'How does your ending connect to what your character wanted at the start?'",
+      "lookFor": "The whole draft in order with at least five different transitions (not only then and next), two transition clauses, and a conclusion that ties back to the character's want and shows how things turned out and what changed. Your child can explain the connection.",
+      "ifNotYet": "Highlight every then and next in the draft and swap each for a transition card. For the ending, ask 'What did your character learn or change because of what happened?'",
+      "standards": ["W.5.3.c", "W.5.3.e"],
+      "milestone": "Finishes a draft with varied transitions and a conclusion that follows from the events."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-w02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Transition clauses and a conclusion that follows",
+        "instructions_parent": "Read each item aloud with your child. They circle or write the answers. Problem 9 uses the ending of the unit story in their writing folder.",
+        "items": [
+          {"type": "choice", "text": "Word, phrase or clause? \"Later\"", "choices": ["word", "phrase", "clause"]},
+          {"type": "choice", "text": "Word, phrase or clause? \"When the whistle blew\"", "choices": ["word", "phrase", "clause"]},
+          {"type": "choice", "text": "Word, phrase or clause? \"The next morning\"", "choices": ["word", "phrase", "clause"]},
+          {"type": "problem", "text": "Finish this transition clause with an event: \"As soon as the lights went out, ___.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Join with a clause that shows the events happen at the same time: \"Dad searched the garage. Mia checked under every bed.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write a transition that jumps ahead a whole summer.", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Which ending follows from this story? Rafael practices his magic trick for weeks for the talent show, but at the show his card falls out of his sleeve.", "choices": ["(a) He bows, laughs, does the trick again slowly, and the audience cheers for his courage.", "(b) Aliens land on the stage.", "(c) He wakes up in bed."]},
+          {"type": "problem", "text": "Write a conclusion that follows: \"Mei wanted to read a whole chapter book by herself before summer ended. She picked a thick one about dragons. Some nights she read only two pages. On the last day of summer, she had one chapter left.\"", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Reread your unit story's ending. Answer the three questions: What did your character want? Did they get it? What is different now? Revise one sentence so the ending answers all three.", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Do this game after the lesson. Your child sorts transition words, phrases and clauses, picks transitions that show time and place, orders events by their transitions and chooses conclusions that follow.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Transitions move the reader through time and place. They can be words, phrases or whole clauses with a subject and verb.",
+        "show": {"text": "Meanwhile   Two hours later   As soon as Grandpa said it"}
+      },
+      {
+        "type": "sort",
+        "say": "Sort each transition: a word, a phrase, or a clause with its own subject and verb.",
+        "bins": [{"text": "Word"}, {"text": "Phrase"}, {"text": "Clause"}],
+        "items": [
+          {"text": "Meanwhile", "bin": 0},
+          {"text": "Two hours later", "bin": 1},
+          {"text": "As soon as Grandpa said it", "bin": 2},
+          {"text": "Suddenly", "bin": 0},
+          {"text": "By noon", "bin": 1},
+          {"text": "While the pie baked", "bin": 2}
+        ],
+        "hints": [
+          "A word is one word. A clause has someone doing something: a subject and a verb.",
+          "In 'While the pie baked', the pie is the subject and baked is the verb. Does 'By noon' have a verb?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ruby and Grandpa are baking. Theo is getting apples next door. Which transition shows these happen at the same time?",
+        "options": [
+          {"text": "Three days later,"},
+          {"text": "Meanwhile, next door,"},
+          {"text": "In the end,"}
+        ],
+        "answer": 1,
+        "hints": [
+          "One transition means 'at the same time, somewhere else'. Which one?",
+          "Which transition also tells the reader we switched to a different place?"
+        ],
+        "praise": "Yes. Meanwhile shows the same time, and next door shows the new place."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence joins the events with a transition clause and keeps the order clear?",
+        "options": [
+          {"text": "Just as Owen found the ticket, the train doors slid open."},
+          {"text": "Owen found the ticket and the doors and then."},
+          {"text": "The doors. Owen. Ticket."}
+        ],
+        "answer": 0,
+        "hints": [
+          "A transition clause has a subject and a verb and tells when. Which choice has one?",
+          "Look for a group of words that starts with just as, while or as soon as."
+        ],
+        "praise": "Right. 'Just as Owen found the ticket' is a clause, and it shows both things happened at once."
+      },
+      {
+        "type": "order",
+        "say": "Use the transitions to put Ruby's events in order.",
+        "items": [
+          {"text": "At nine o'clock, Ruby slid the pie into the oven."},
+          {"text": "While the pie baked, she tasted the leftover filling."},
+          {"text": "As soon as Grandpa saw her face, he switched off the oven."},
+          {"text": "By ten fifteen, the second pie was baking."},
+          {"text": "At 11:56, they set it on the judging table."}
+        ],
+        "hints": [
+          "Look at the times: nine o'clock, ten fifteen, 11:56. Which comes first?",
+          "Ruby can only taste the filling while the first pie bakes, after it goes in the oven."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which conclusion follows from the events in Two Hours to Judging?",
+        "options": [
+          {"text": "Then Ruby woke up. It had all been a dream."},
+          {"text": "Ruby wrote TEASPOON on the new recipe card, and now she reads every recipe twice."},
+          {"text": "Just then, a famous chef walked in and gave Ruby a gold trophy."}
+        ],
+        "answer": 1,
+        "hints": [
+          "A conclusion that follows grows out of the problem. What was the problem in this story?",
+          "The problem was misreading the recipe. Which ending ties back to that?"
+        ],
+        "praise": "Yes. That ending ties back to the misread card and shows what Ruby learned."
+      },
+      {
+        "type": "choose",
+        "say": "The Ticket ends: 'On the train, he watched the fields blur past and didn't read the schedule even once.' What does this conclusion show?",
+        "options": [
+          {"text": "Owen has relaxed after his scare and isn't worrying anymore."},
+          {"text": "Owen is about to lose his ticket again."},
+          {"text": "Owen doesn't like trains."}
+        ],
+        "answer": 0,
+        "hints": [
+          "At the start, Owen read the schedule out loud the whole drive. What changed at the end?",
+          "If he stops reading the schedule, is he more worried or less worried?"
+        ],
+        "praise": "Right. The ending shows a change: the boy who worried the whole drive can finally relax."
+      },
+      {
+        "type": "done",
+        "say": "You moved through time with transitions and wrote an ending that follows!",
+        "offscreen": "Tell a grown-up about your morning using three different transitions, including one clause like 'As soon as I woke up'."
+      }
+    ]
+  }
+}

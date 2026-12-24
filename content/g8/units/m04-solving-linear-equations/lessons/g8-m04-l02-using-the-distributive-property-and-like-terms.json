@@ -1,0 +1,175 @@
+{
+  "id": "g8-m04-l02",
+  "order": 2,
+  "title": "Using the distributive property and like terms",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.EE.C.7.b", "MP7"],
+  "objective": "Your child solves linear equations that need the distributive property and collecting like terms before they can be solved, such as 3(x + 4) = 5x − 2, 2(3n − 1) + n = 4n + 13 and 5(y − 2) − 3(y + 4) = 2. They simplify each side on its own first, take special care when a negative number or a minus sign sits in front of parentheses, then solve and check in the original equation.",
+  "objectiveChild": "I can simplify each side of an equation with the distributive property and like terms, then solve it and check it.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Index cards and a marker",
+    "Scissors",
+    "Sticky notes",
+    "One die",
+    "A takeout or grocery receipt for a group order",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "distributive property", "meaning": "The rule that a(b + c) = ab + ac: the number outside the parentheses multiplies every term inside."},
+    {"word": "like terms", "meaning": "Terms with the same variable part, such as 6n and n, or −2 and 13, which can be added together."},
+    {"word": "collect like terms", "meaning": "Add the like terms on one side of an equation so that side has as few terms as possible."},
+    {"word": "simplify", "meaning": "Rewrite an expression in a shorter form that has the same value for every x."},
+    {"word": "structure", "meaning": "The shape of an equation: which parts are grouped, multiplied or added. Seeing it helps you choose the first step."}
+  ],
+  "prerequisites": ["g8-m04-l01", "g7-m05-l02"],
+  "checks": [
+    {
+      "id": "g8-m04-l02-c1",
+      "prompt": "Say: 'Solve 4(x + 3) = 2x − 6 and check it in the original equation.'",
+      "lookFor": "x = −9. Distributing gives 4x + 12 = 2x − 6, subtracting 2x gives 2x + 12 = −6, so 2x = −18. Check: 4 × (−9 + 3) = 4 × (−6) = −24 and 2 × (−9) − 6 = −24.",
+      "ifNotYet": "Draw arrows from the 4 to each term inside the parentheses and write the product on each arrow. Solve the simplified equation as in the last lesson. Do one equation with parentheses a day for a week.",
+      "standards": ["8.EE.C.7.b"],
+      "milestone": "All checks right on one day, each checked in the original equation."
+    },
+    {
+      "id": "g8-m04-l02-c2",
+      "prompt": "Say: 'Solve 3(2n − 5) − 4n = n + 1.'",
+      "lookFor": "n = 16. The left side is 6n − 15 − 4n, which collects to 2n − 15. Then 2n − 15 = n + 1, so n = 16. Check: 3 × 27 − 64 = 81 − 64 = 17 and 16 + 1 = 17.",
+      "ifNotYet": "Highlight the n terms in one color and the plain numbers in another after distributing, then add each color on the left side. Do one equation with like terms to collect each day for a week.",
+      "standards": ["8.EE.C.7.b"],
+      "milestone": "All checks right on one day, each checked in the original equation."
+    },
+    {
+      "id": "g8-m04-l02-c3",
+      "prompt": "Say: 'Teddy started 9 − 3(x − 2) = 12 by writing 9 − 3x − 6 = 12. Find Teddy's mistake, explain it, and solve the equation correctly.'",
+      "lookFor": "The −3 multiplies both terms, and −3 × (−2) = +6, so the line should be 9 − 3x + 6 = 12. Then 15 − 3x = 12, so x = 1. Check: 9 − 3 × (1 − 2) = 9 − 3 × (−1) = 12.",
+      "ifNotYet": "Rewrite the subtraction as adding a negative: 9 + (−3)(x − 2). Multiply −3 by each term inside, writing each product on its own. Do one equation with a minus sign in front of parentheses a day for a week.",
+      "standards": ["8.EE.C.7.b", "MP7"],
+      "milestone": "All checks right on one day, each checked in the original equation."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m04-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Using the distributive property and like terms",
+        "instructions_parent": "Your child writes an equation for each story, simplifies each side first, solves in the work space, writes the solution in the box and checks it in the original equation.",
+        "items": [
+          {"type": "problem", "text": "Kofi buys 2 matinee tickets and a $5 popcorn to go with each one. Ingrid buys 4 matinee tickets with a $6-off coupon. They pay the same. What does one ticket cost?", "answer": "box", "box_width": 1.3, "work": 0.75},
+          {"type": "problem", "text": "On sale day, Tavita buys 4 team shirts at $3 off the regular price of each. Emeka pays the regular price for 1 shirt and $27 for cleats. They spend the same. What is the regular price of a shirt?", "answer": "box", "box_width": 1.3, "work": 0.75},
+          {"type": "problem", "text": "Ravi's dog run is a rectangle 3 m wide and (y + 2) m long. Mei's dog run is a square with sides y m long. The two runs use the same length of fence. How long is a side of the square?", "answer": "box", "box_width": 1.3, "work": 0.75},
+          {"type": "problem", "text": "Soraya buys 5 smoothies and 2 muffins for $24. Each muffin costs $2 less than a smoothie. Solve 5s + 2(s − 2) = 24 to find the price of a smoothie.", "answer": "box", "box_width": 1.3, "work": 0.75},
+          {"type": "problem", "text": "6(p + 1) − 2p = 3p + 2", "answer": "box", "box_width": 1.3, "work": 0.75},
+          {"type": "problem", "text": "−3(w + 2) = w + 10", "answer": "box", "box_width": 1.3, "work": 0.75},
+          {"type": "problem", "text": "8 − (t − 5) = 2t + 1", "answer": "box", "box_width": 1.3, "work": 0.75},
+          {"type": "problem", "text": "4(2a − 1) − 3(a + 2) = 2(a + 4) − 3", "answer": "box", "box_width": 1.3, "work": 0.75},
+          {"type": "problem", "text": "3(x − 4) − 5(x − 2) = 2(x + 3)", "answer": "box", "box_width": 1.3, "work": 0.75},
+          {"type": "problem", "text": "Amara says 6 − 2(x + 1) = 10 becomes 4(x + 1) = 10. Is Amara right? Explain, then solve it.", "answer": "lines", "lines": 2, "work": 0.75}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "First simplify each side. Then move the variable terms and solve.", "show": [{"text": "3(x + 4) = 5x − 2"}, {"text": "3x + 12 = 5x − 2"}, {"text": "14 = 2x"}, {"text": "x = 7"}]},
+      {
+        "type": "choose",
+        "say": "Distribute and collect like terms. What does 2(3n − 1) + n = 4n + 13 become?",
+        "options": [{"text": "7n − 1 = 4n + 13"}, {"text": "6n − 2 = 4n + 13"}, {"text": "7n − 2 = 4n + 13"}, {"text": "5n − 2 = 4n + 13"}],
+        "answer": 2,
+        "hints": [
+          "2 multiplies both 3n and −1. What are the two products?",
+          "2(3n − 1) is 6n − 2. Now add the n that comes after it. How many n's in all?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solve 4(n − 3) = n + 9.",
+        "options": [{"text": "n = 4"}, {"text": "n = −1"}, {"text": "n = 3"}, {"text": "n = 7"}],
+        "answer": 3,
+        "hints": [
+          "Distribute the 4 to both n and −3. What is the left side now?",
+          "4n − 12 = n + 9. Subtract n from both sides, then add 12."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which expressions are equal to −2(x − 3)? Sort them.",
+        "bins": [{"text": "Equal to −2(x − 3)"}, {"text": "Not equal"}],
+        "items": [
+          {"text": "−2x + 6", "bin": 0},
+          {"text": "6 − 2x", "bin": 0},
+          {"text": "−2x − 6", "bin": 1},
+          {"text": "−2x − 3", "bin": 1},
+          {"text": "2x − 6", "bin": 1}
+        ],
+        "hints": [
+          "−2 multiplies x and it also multiplies −3. What is −2 times −3?",
+          "−2(x − 3) is −2x + 6. Which ones have the same two terms, in any order?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solve 5(y − 2) − 3(y + 4) = 2.",
+        "options": [{"text": "y = 0"}, {"text": "y = 12"}, {"text": "y = 7"}, {"text": "y = −10"}],
+        "answer": 1,
+        "hints": [
+          "−3 multiplies both y and 4. What is −3 times 4?",
+          "5y − 10 − 3y − 12 = 2. Collect like terms: 2y − 22 = 2. What is y?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps for solving −4(2k − 3) = 2(k + 1) in order.",
+        "items": [
+          {"text": "−4(2k − 3) = 2(k + 1)"},
+          {"text": "Distribute on both sides: −8k + 12 = 2k + 2"},
+          {"text": "Add 8k to both sides: 12 = 10k + 2"},
+          {"text": "Subtract 2 from both sides: 10 = 10k"},
+          {"text": "Divide both sides by 10: k = 1"}
+        ],
+        "hints": [
+          "Simplify each side before moving anything across the equal sign.",
+          "After the k terms are on one side, take care of the plain numbers, then divide."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "You simplified an equation all the way down to 5x = 45. What is x?",
+        "a": 5,
+        "b": 9,
+        "op": "×",
+        "unknown": "b",
+        "options": [8, 9, 40],
+        "answer": 9,
+        "hints": [
+          "5 times what number makes 45?",
+          "Count by 5s until you reach 45. How many 5s did you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy started 7 − 2(x − 3) = 3x + 3 by writing 7 − 2x − 6 = 3x + 3. What went wrong?",
+        "options": [
+          {"text": "−2 times −3 is +6, not −6. The line should be 7 − 2x + 6 = 3x + 3, so 13 − 2x = 3x + 3 and x = 2."},
+          {"text": "Nothing. Teddy's line is right."},
+          {"text": "Teddy should have done 7 − 2 first, which gives 5(x − 3) = 3x + 3."}
+        ],
+        "answer": 0,
+        "hints": [
+          "The −2 multiplies both x and −3. What is a negative times a negative?",
+          "Multiplication comes before subtraction, so 7 − 2 can't be done first. What is −2 times −3?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You simplified each side with the distributive property and like terms, then solved.",
+        "offscreen": "Write an equation with parentheses on both sides for a grown-up to solve, such as 2(x + 5) = 4(x − 1). Work out the answer first so you can check theirs."
+      }
+    ]
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "id": "g1-f01-l03",
+  "order": 3,
+  "title": "Blending sounds with consonant blends",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.1.2.b"],
+  "objective": "Your child hears the separate sounds of a one-syllable word, such as /f/ /r/ /o/ /g/, and blends them into the spoken word. The words include consonant blends at the start (frog, crab, sled) and at the end (nest, jump), where two consonant sounds sit side by side and both are kept.",
+  "objectiveChild": "I can put sounds together to say a word, even when two consonants are side by side.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "Teddy or any stuffed animal",
+    "A cracker",
+    "A plum or a grape",
+    "A spoon",
+    "A toy car or a small ball to roll",
+    "A strip of paper about as long as your arm, for a sound road",
+    "10 slips of paper",
+    "2 cups",
+    "A bowl of buttons",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "blend", "meaning": "To push sounds together into one word, like sliding down a slide without stopping."},
+    {"word": "consonant blend", "meaning": "Two consonant sounds side by side in a word, where you hear both, like fr in frog or st in nest."},
+    {"word": "consonant", "meaning": "Any letter or sound that is not a vowel, like f, r, s or t."}
+  ],
+  "prerequisites": ["g1-f01-l01", "g1-f01-l02"],
+  "checks": [
+    {
+      "id": "g1-f01-l03-c1",
+      "prompt": "Say the sounds with a short pause between each: '/s/ /l/ /e/ /d/. What word?'",
+      "lookFor": "Sled. Your child keeps both /s/ and /l/ and doesn't say 'sed'.",
+      "ifNotYet": "Blend the first two sounds first: '/s/ /l/... sl. Now sl and /e/ /d/.' Roll the toy car along the sound road as you push the sounds together, then let your child roll it.",
+      "standards": ["RF.1.2.b"],
+      "milestone": "Secure: blends a four-sound word with a starting blend without help."
+    },
+    {
+      "id": "g1-f01-l03-c2",
+      "prompt": "Say: '/p/ /l/ /a/ /n/ /t/. What word?'",
+      "lookFor": "Plant, with both blends kept.",
+      "ifNotYet": "Practice words with one blend only (nest, frog) for a few days before words with two (plant, stamp).",
+      "standards": ["RF.1.2.b"],
+      "milestone": "Secure: blends a five-sound word with two blends."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-f01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Blending sounds with consonant blends",
+        "instructions_parent": "Read the words around the sounds normally, and say each set of sounds with a short pause between them. Your child blends them and says the word, then you tick Done.",
+        "items": [
+          {"type": "oral", "text": "/s/ /u/ /n/"},
+          {"type": "oral", "text": "Ravi spills his juice. Quick, get the /m/ /o/ /p/!"},
+          {"type": "oral", "text": "In the pond, Nia spots a /f/ /r/ /o/ /g/."},
+          {"type": "oral", "text": "/s/ /n/ /a/ /p/"},
+          {"type": "oral", "text": "Ravi's family packs the car for a /t/ /r/ /i/ /p/."},
+          {"type": "oral", "text": "/h/ /a/ /n/ /d/"},
+          {"type": "oral", "text": "Nia pours a cup of /m/ /i/ /l/ /k/."},
+          {"type": "oral", "text": "/g/ /r/ /a/ /s/"},
+          {"type": "oral", "text": "/s/ /p/ /i/ /n/"},
+          {"type": "oral", "text": "Ravi sticks a /s/ /t/ /a/ /m/ /p/ on a card for his grandma."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Some words have two consonant sounds side by side, like f and r at the start of frog. When you blend, keep both sounds!", "show": {"picture": "frog"}},
+      {
+        "type": "blend",
+        "say": "Listen to the sounds. Tap the word.",
+        "parts": ["f", "r", "o", "g"],
+        "options": [{"picture": "frog"}, {"picture": "dog"}, {"picture": "log"}],
+        "answer": 0,
+        "hints": ["Listen again. How many sounds came before the vowel?", "Say the sounds faster and faster, with no stops. Which word do they make?"]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the sounds. Tap the word.",
+        "parts": ["c", "r", "a", "b"],
+        "options": [{"picture": "cat"}, {"picture": "crab"}, {"picture": "cap"}],
+        "answer": 1,
+        "hints": ["Listen to the start. Was there a second sound right after the first one?", "Now listen to the end. Which word has both of those things?"]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the sounds. Tap the word.",
+        "parts": ["d", "r", "u", "m"],
+        "options": [{"picture": "duck"}, {"picture": "sun"}, {"picture": "drum"}],
+        "answer": 2,
+        "hints": ["What were the first two sounds? Say them together.", "Now add the vowel and the last sound. Which picture is it?"]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the sounds. Tap the word.",
+        "parts": ["s", "l", "e", "d"],
+        "options": [{"picture": "bed"}, {"picture": "sled"}, {"picture": "sad"}],
+        "answer": 1,
+        "hints": ["Listen to the middle sound. Is it the /e/ from egg or the /a/ from apple?", "Did you hear a second sound right after the first? Which picture keeps both?"]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the sounds. This time the two consonants are at the end. Tap the word.",
+        "parts": ["n", "e", "s", "t"],
+        "options": [{"picture": "nest"}, {"picture": "net"}, {"picture": "tent"}],
+        "answer": 0,
+        "hints": ["Listen to the end. Did you hear one sound after the vowel, or two?", "Say the last two sounds together. Which word ends that way?"]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the sounds. Tap the word.",
+        "parts": ["p", "l", "a", "n", "t"],
+        "options": [{"picture": "pan"}, {"picture": "plate"}, {"picture": "plant"}],
+        "answer": 2,
+        "hints": ["Count the sounds on your fingers as you listen again. Is the vowel long or short?", "The vowel is short and there are two sounds at the end. Which picture fits?"]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the sounds. Tap the word.",
+        "parts": ["c", "l", "o", "ck"],
+        "options": [{"picture": "lock"}, {"picture": "clock"}, {"picture": "block"}],
+        "answer": 1,
+        "hints": ["These all end the same. Listen to the start: which two sounds?", "Is the first sound /k/, /b/ or /l/? Which picture starts that way?"]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the sounds. Tap the word.",
+        "parts": ["j", "u", "m", "p"],
+        "options": [{"picture": "jump"}, {"picture": "jug"}, {"picture": "cup"}],
+        "answer": 0,
+        "hints": ["Listen to the end. How many sounds came after the vowel?", "Say the sounds faster and faster. Which word do they make?"]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the sounds. Tap the word.",
+        "parts": ["b", "r", "u", "sh"],
+        "options": [{"picture": "bus"}, {"picture": "brush"}, {"picture": "fish"}],
+        "answer": 1,
+        "hints": ["What was the last sound? Was it /s/ or /sh/?", "Did you hear a second sound right after the first one? Which picture keeps it?"]
+      },
+      {"type": "done", "say": "You kept every sound, even the blends! Now let's play away from the screen.", "offscreen": "Robot Talk: talk like a robot, one sound at a time: '/s/ /t/ /o/ /p/.' Your child blends the word and does it (stops!). Try /j/ /u/ /m/ /p/, /k/ /l/ /a/ /p/ and /s/ /w/ /i/ /m/. Then your child talks like a robot for you."}
+    ]
+  }
+}

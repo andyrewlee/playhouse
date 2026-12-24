@@ -1,0 +1,271 @@
+{
+  "id": "k3-f03-l04",
+  "order": 4,
+  "title": "Writing short a words",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 8,
+  "standards": ["L.K.2.c", "L.K.2.d", "L.K.1.a"],
+  "objective": "Your child spells short a CVC words by sound: they say the word, segment it into sounds, and write a letter for each sound (L.K.2c, L.K.2d). They form the lowercase letters a, c, t, m, p, n and  correctly, starting at the top (L.K.1a). Spellings that capture the sounds count, even when a letter is not the 'book' spelling (writing 'kat' for cat shows they heard every sound).",
+  "objectiveChild": "I can write words like cat and map by saying each sound and writing a letter for it.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Sound boxes mat (3 boxes)",
+    "Primary writing paper (picture box on top, lines below)",
+    "Letter handwriting practice page for a, c, t, m, p, n, s",
+    "Letter tiles (from lesson 2)",
+    "A pencil (a short or fat pencil is easier to hold) and crayons",
+    "A scrap of paper for a pretend grocery list",
+    "3 buttons or other counters",
+    "Picture cards (short a)",
+    "Paper and a pencil for a second player",
+    "A shallow tray of salt, sugar or shaving cream for finger writing (optional)"
+  ],
+  "manipulatives": [
+    "k3-pr-sound-boxes",
+    "k3-pr-writing-paper",
+    "k3-pr-handwriting",
+    "k3-pr-letter-tiles"
+  ],
+  "vocabulary": [
+    {"word": "spell", "meaning": "Write the letters of a word in order."},
+    {"word": "sound it out", "meaning": "Say a word slowly to hear each sound."},
+    {"word": "magic c", "meaning": "The curve we make first for letters like a, d, g and o."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f03-l04-c1",
+      "prompt": "'Write bat.'",
+      "lookFor": "bat (all three sounds)",
+      "ifNotYet": "If your child represents only first and last sounds (bt for bat), keep practicing with sound boxes and counters before writing for a few days, and stretch the middle sound. If letter formation is the problem, add one row of the handwriting page each day this week. They can still go on to lesson 5.",
+      "standards": ["L.K.2.c", "L.K.2.d", "L.K.1.a"],
+      "milestone": "4 of 5 correct, with all three sounds represented in each word and a formed correctly."
+    },
+    {
+      "id": "k3-f03-l04-c2",
+      "prompt": "'Write nap.'",
+      "lookFor": "nap",
+      "ifNotYet": "If your child represents only first and last sounds (bt for bat), keep practicing with sound boxes and counters before writing for a few days, and stretch the middle sound. If letter formation is the problem, add one row of the handwriting page each day this week. They can still go on to lesson 5.",
+      "standards": ["L.K.2.c", "L.K.2.d", "L.K.1.a"],
+      "milestone": "4 of 5 correct, with all three sounds represented in each word and a formed correctly."
+    },
+    {
+      "id": "k3-f03-l04-c3",
+      "prompt": "'Write can.'",
+      "lookFor": "can (kan counts as a sound spelling)",
+      "ifNotYet": "If your child represents only first and last sounds (bt for bat), keep practicing with sound boxes and counters before writing for a few days, and stretch the middle sound. If letter formation is the problem, add one row of the handwriting page each day this week. They can still go on to lesson 5.",
+      "standards": ["L.K.2.c", "L.K.2.d", "L.K.1.a"],
+      "milestone": "4 of 5 correct, with all three sounds represented in each word and a formed correctly."
+    },
+    {
+      "id": "k3-f03-l04-c4",
+      "prompt": "'Write ram.'",
+      "lookFor": "ram",
+      "ifNotYet": "If your child represents only first and last sounds (bt for bat), keep practicing with sound boxes and counters before writing for a few days, and stretch the middle sound. If letter formation is the problem, add one row of the handwriting page each day this week. They can still go on to lesson 5.",
+      "standards": ["L.K.2.c", "L.K.2.d", "L.K.1.a"],
+      "milestone": "4 of 5 correct, with all three sounds represented in each word and a formed correctly."
+    },
+    {
+      "id": "k3-f03-l04-c5",
+      "prompt": "'Write the letter a.' (watch how your child forms it)",
+      "lookFor": "Starts at the top with a magic c, then up and down",
+      "ifNotYet": "If your child represents only first and last sounds (bt for bat), keep practicing with sound boxes and counters before writing for a few days, and stretch the middle sound. If letter formation is the problem, add one row of the handwriting page each day this week. They can still go on to lesson 5.",
+      "standards": ["L.K.2.c", "L.K.2.d", "L.K.1.a"],
+      "milestone": "4 of 5 correct, with all three sounds represented in each word and a formed correctly."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f03-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "I Can Write Short a Words",
+        "instructions_parent": "For the tracing row, your child traces each a with the 'magic c' path, then writes one on their own. For each set of boxes, they say the picture's name slowly, tap the sounds, and write one letter in each box. Accept sound spellings like 'kat'. In the last box, say 'bat' and they draw it and write it on the line. Ask them to read each word back to you.",
+        "items": [
+          {
+            "type": "trace-write",
+            "glyphs": ["a", "a", "a", "a"],
+            "prompt": "Trace a: magic c, up and down. Then write your own."
+          },
+          {"type": "word-boxes", "picture": "cat", "boxes": 3},
+          {"type": "word-boxes", "picture": "map", "boxes": 3},
+          {"type": "word-boxes", "picture": "pan", "boxes": 3},
+          {"type": "word-boxes", "picture": "hat", "boxes": 3},
+          {
+            "type": "draw-box",
+            "prompt": "Listen to the word your grown-up says. Draw it. Write it.",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": [
+      "k3-pr-sound-boxes",
+      "k3-pr-writing-paper",
+      "k3-pr-handwriting",
+      "k3-pr-letter-tiles"
+    ]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Listen to the word. Tap it. Tap the word: the.",
+        "word": "the",
+        "options": [{"text": "a"}, {"text": "the"}, {"text": "see"}, {"text": "cat"}],
+        "answer": 1,
+        "hints": [
+          "Look at the first letter of each word. the starts with t. Which words start with t?",
+          "Now look at the last letter. the ends with e. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: see.",
+        "word": "see",
+        "options": [{"text": "sat"}, {"text": "the"}, {"text": "I"}, {"text": "see"}],
+        "answer": 3,
+        "hints": [
+          "Look at the first letter of each word. see starts with s. Which words start with s?",
+          "Now look at the last letter. see ends with e. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "trace",
+        "say": "Trace the letter or word. Start at the green dot. Trace a.",
+        "glyph": "a",
+        "case": "lower"
+      },
+      {"type": "trace", "say": "Trace c.", "glyph": "c", "case": "lower"},
+      {
+        "type": "trace",
+        "say": "Now write cat, one letter at a time. Trace c.",
+        "glyph": "c",
+        "case": "lower"
+      },
+      {"type": "trace", "say": "Trace a.", "glyph": "a", "case": "lower"},
+      {"type": "trace", "say": "Trace t. You wrote cat!", "glyph": "t", "case": "lower"},
+      {"type": "trace", "say": "Now write map. Trace m.", "glyph": "m", "case": "lower"},
+      {"type": "trace", "say": "Trace a.", "glyph": "a", "case": "lower"},
+      {"type": "trace", "say": "Trace p. You wrote map!", "glyph": "p", "case": "lower"},
+      {"type": "trace", "say": "Now write man. Trace m.", "glyph": "m", "case": "lower"},
+      {"type": "trace", "say": "Trace a.", "glyph": "a", "case": "lower"},
+      {"type": "trace", "say": "Trace n. You wrote man!", "glyph": "n", "case": "lower"},
+      {
+        "type": "build-word",
+        "say": "Say the word slowly. Spell it with the letters. Make the word pan.",
+        "word": "pan",
+        "letters": ["p", "a", "n", "m"],
+        "hints": [
+          "Say pan slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of pan? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word hat.",
+        "word": "hat",
+        "letters": ["h", "a", "t", "c"],
+        "hints": [
+          "Say hat slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of hat? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word rat.",
+        "word": "rat",
+        "letters": ["r", "a", "t", "n", "s"],
+        "hints": [
+          "Say rat slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of rat? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word cap.",
+        "word": "cap",
+        "letters": ["c", "a", "p", "t"],
+        "hints": [
+          "Say cap slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of cap? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word ham.",
+        "word": "ham",
+        "letters": ["h", "a", "m", "n", "p"],
+        "hints": [
+          "Say ham slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of ham? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "show",
+        "say": "Say the word slowly. Which spelling has every sound?",
+        "show": {"picture": "map"}
+      },
+      {
+        "type": "choose",
+        "say": "Which spelling is right for this picture?",
+        "options": [{"text": "mp"}, {"text": "map"}, {"text": "pam"}],
+        "answer": 1,
+        "hints": [
+          "Say the word slowly. How many sounds do you hear?",
+          "Which spelling has a letter for each sound, in the right order?"
+        ]
+      },
+      {
+        "type": "show",
+        "say": "Say the word slowly. Which spelling has every sound?",
+        "show": {"picture": "fan"}
+      },
+      {
+        "type": "choose",
+        "say": "Which spelling is right for this picture?",
+        "options": [{"text": "fan"}, {"text": "fn"}, {"text": "naf"}],
+        "answer": 0,
+        "hints": [
+          "Say the word slowly. How many sounds do you hear?",
+          "Which spelling has a letter for each sound, in the right order?"
+        ]
+      },
+      {
+        "type": "show",
+        "say": "Say the word slowly. Which spelling has every sound?",
+        "show": {"picture": "bag"}
+      },
+      {
+        "type": "choose",
+        "say": "Which spelling is right for this picture?",
+        "options": [{"text": "gab"}, {"text": "bg"}, {"text": "bag"}],
+        "answer": 2,
+        "hints": [
+          "Say the word slowly. How many sounds do you hear?",
+          "Which spelling has a letter for each sound, in the right order?"
+        ]
+      },
+      {
+        "type": "show",
+        "say": "Say the word slowly. Which spelling has every sound?",
+        "show": {"picture": "van"}
+      },
+      {
+        "type": "choose",
+        "say": "Which spelling is right for this picture?",
+        "options": [{"text": "van"}, {"text": "fan"}, {"text": "vn"}],
+        "answer": 0,
+        "hints": [
+          "Say the word slowly. How many sounds do you hear?",
+          "Which spelling has a letter for each sound, in the right order?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Salt tray spelling: Say a short a word. Your child says the sounds and writes the word with their finger. Shake the tray to erase and go again."
+      }
+    ]
+  }
+}

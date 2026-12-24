@@ -1,0 +1,173 @@
+{
+  "id": "g6-w02-l04",
+  "order": 4,
+  "title": "Transitions that signal shifts and a conclusion that follows",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.6.3.c", "W.6.3.e"],
+  "objective": "Your child uses a variety of transition words, phrases and clauses to show the order of events and to signal shifts from one time frame or setting to another, including moving into and out of a flashback. Your child also writes a conclusion that follows from the experiences and events told: it ties back to what the character wanted, shows how things turned out and what changed, and never solves the problem with luck or a dream.",
+  "objectiveChild": "I can use varied transitions to show the order of events and signal shifts in time and setting, and write a conclusion that follows from the events.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "An old family photo, such as one of you as a child",
+    "Index cards cut in half to make 15 small cards",
+    "Three colored markers",
+    "The string from lesson 1",
+    "A sticky note",
+    "Blackout and The Bridge Test from lessons 1 and 2",
+    "The unit story draft from the writing folder",
+    "Two highlighters",
+    "Lined paper",
+    "A pencil and a colored pencil"
+  ],
+  "vocabulary": [
+    {"word": "transition", "meaning": "A word, phrase or clause that shows how one event connects to the next in time or place, such as later that night or as soon as the door opened."},
+    {"word": "transition clause", "meaning": "A transition with its own subject and verb, such as while the bucket swayed or when I was six."},
+    {"word": "time frame", "meaning": "The time a part of the story happens in, such as tonight, years ago or the future."},
+    {"word": "flashback", "meaning": "A part of a story that jumps back to an earlier time, then returns to the present story."},
+    {"word": "shift", "meaning": "A change from one time frame or setting to another. Transitions signal shifts so the reader doesn't get lost."},
+    {"word": "conclusion", "meaning": "The ending of a story. A good one follows from the events: it ties back to what the character wanted and shows how things turned out and what changed."}
+  ],
+  "prerequisites": ["g6-w02-l02", "g6-w02-l01"],
+  "checks": [
+    {
+      "id": "g6-w02-l04-c1",
+      "prompt": "Say: 'Write these events as a short narrative with a different transition for each, including at least two transition clauses. Signal the jump back in time and the change of setting clearly. A girl named Ivy is about to dive at her first swim meet. She remembers being afraid of the deep end when she was eight. Her grandfather is watching on a video call from another state. Ivy dives.'",
+      "lookFor": "Five different, fitting transitions with at least two clauses (such as 'As Ivy curled her toes over the edge' or 'When she was eight'), a clear move into the flashback and back out (such as 'Back on the starting block'), and a clear shift of setting (such as 'Six hundred miles away, in his kitchen'), with the order easy to follow.",
+      "ifNotYet": "Lay out transition cards in three piles: order of events, shifts in time and shifts in place. Your child picks one card from the right pile for each event and says the sentence aloud before writing it.",
+      "standards": ["W.6.3.c"],
+      "milestone": "Uses varied transitions, including clauses, to show order and signal shifts in time frame and setting, without help."
+    },
+    {
+      "id": "g6-w02-l04-c2",
+      "prompt": "Read aloud The Bridge Test, stopping after 'the bucket thumped onto the mat in a puff of sand.' Say: 'Write a new conclusion for this story that follows from the events. No dream, no prize from nowhere and no brand-new problem.' Then ask: 'How does your conclusion tie back to the beginning?'",
+      "lookFor": "A conclusion that grows out of the events: it ties back to the record, the crooked joint or the three weeks of work, shows how each character responds in a way that fits who they are, and shows what one of them learned or how they changed. Your child explains the tie-back. Answers vary.",
+      "ifNotYet": "Ask the three ending questions one at a time: 'What did Nadia want? Did she get it, and why or why not? What is different about her now?' Write each answer in a sentence, then turn the three sentences into a short ending.",
+      "standards": ["W.6.3.e"],
+      "milestone": "Writes a conclusion that follows from the events and explains how it ties back."
+    },
+    {
+      "id": "g6-w02-l04-c3",
+      "prompt": "Ask your child to show you the unit story draft. Say: 'Show me three different kinds of transitions you used: one for the order of events, one for a shift in time and one for a shift in place or a clause. Then read me your conclusion and tell me how it follows from your events.'",
+      "lookFor": "Three different transitions that do different jobs, and a conclusion that ties back to the character's want, shows how things turned out and shows a change, with an explanation that connects it to the events.",
+      "ifNotYet": "Highlight every then and next in the draft. For each, choose a more exact transition card. Then ask the three ending questions and revise the conclusion.",
+      "standards": ["W.6.3.c", "W.6.3.e"],
+      "milestone": "Uses varied transitions and a conclusion that follows in their own draft."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-w02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Transitions that signal shifts and a conclusion that follows",
+        "instructions_parent": "Read each item aloud with your child; they fill the blanks, circle or write the answers. Item 10 is about the conclusion of their own unit story, so have it at hand.",
+        "items": [
+          {"type": "problem", "text": "Name the three jobs a transition can do in a narrative.", "answer": "lines", "lines": 3},
+          {"type": "choice", "text": "What kind of transition is \"Upstairs, in the attic,\"?", "choices": ["order", "time", "place"]},
+          {"type": "problem", "text": "Is \"while the dog barked\" a transition word, phrase or clause? How do you know?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Add a transition that signals a shift in time: \"___, my grandmother had lived in this same apartment as a girl.\"", "answer": "none"},
+          {"type": "problem", "text": "Add a transition that brings the reader back to the present after a flashback: \"___, I looked at the photo again and finally understood.\"", "answer": "none"},
+          {"type": "problem", "text": "Rewrite with a different transition for each event, including one clause: \"Then the alarm rang. Then we lined up. Then we walked outside. Then the firefighters arrived.\"", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Write two sentences that switch to another place where something else is happening at the same time.", "answer": "lines", "lines": 2},
+          {"type": "choice", "text": "Which ending follows from these events? \"Rafael borrows his brother's guitar without asking and breaks a string before the talent show.\"", "choices": ["(a) \"Rafael wins a million dollars and buys ten guitars.\"", "(b) \"Rafael tells his brother the truth, they restring it together, and his brother sits in the front row.\"", "(c) \"Rafael moves to Alaska.\""]},
+          {"type": "write", "text": "Write a conclusion for this story that follows from the events: \"Aiyana promised to water her neighbor's plants for a week. She forgot for three days. On day four, the fern was brown and crisp.\"", "lines": 5},
+          {"type": "problem", "text": "Reread the conclusion of your unit story. Write one sentence for each ending question: what your character wanted, whether they got it because of what happened, and what is different now.", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Your child sorts transitions by what they signal, picks the best way into a flashback, finds a transition clause, puts time transitions in order and picks the conclusion that follows from The Bridge Test.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Transitions show the order of events, and they signal shifts in time or place so the reader never gets lost. A conclusion should follow from everything that happened.",
+        "show": {"text": "Order: as soon as. Time: when I was six. Place: across town."}
+      },
+      {
+        "type": "sort",
+        "say": "What does each transition signal? Sort them: the next event in order, a shift to another time, or a shift to another place.",
+        "bins": [{"text": "Next event in order"}, {"text": "Shift in time frame"}, {"text": "Shift in setting"}],
+        "items": [
+          {"text": "As soon as the bell rang,", "bin": 0},
+          {"text": "A second later,", "bin": 0},
+          {"text": "When I was six, before Leo was born,", "bin": 1},
+          {"text": "Years earlier,", "bin": 1},
+          {"text": "Across town, at the wedding hall,", "bin": 2},
+          {"text": "Upstairs, in the dusty attic,", "bin": 2}
+        ],
+        "hints": [
+          "Ask: does this move to the very next moment, jump to a different time, or move to a different place?",
+          "Words like earlier or when I was six jump in time. Words that name a new place shift the setting."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A story is in the present, and the writer wants to jump back to a memory. Which transition signals that shift most clearly?",
+        "options": [
+          {"text": "Then,"},
+          {"text": "Suddenly,"},
+          {"text": "Three summers earlier, on my first day at Camp Birchwood,"}
+        ],
+        "answer": 2,
+        "hints": [
+          "A flashback goes back in time. Which transition tells the reader how far back?",
+          "Then and suddenly both move forward. Which one moves backward?"
+        ],
+        "praise": "Yes! It tells the reader exactly how far back and where, so they know they're in a memory."
+      },
+      {
+        "type": "choose",
+        "say": "Which transition is a clause, with its own subject and verb?",
+        "options": [
+          {"text": "After lunch,"},
+          {"text": "While the bucket swayed,"},
+          {"text": "Meanwhile,"}
+        ],
+        "answer": 1,
+        "hints": [
+          "A clause has a subject (who or what) and a verb (what it does). Which one has both?",
+          "Find the transition with a noun that does something."
+        ],
+        "praise": "Right. The bucket is the subject and swayed is the verb, so it's a clause."
+      },
+      {
+        "type": "order",
+        "say": "Put these transitions in time order, from earliest to latest in one day.",
+        "items": [
+          {"text": "Before the sun came up,"},
+          {"text": "By the start of first period,"},
+          {"text": "At lunch,"},
+          {"text": "As soon as the last bell rang,"},
+          {"text": "Long after dinner,"}
+        ],
+        "hints": [
+          "Which one happens while it is still dark in the morning?",
+          "Which one happens after the school day is over and the evening meal is done?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which conclusion for The Bridge Test follows from the events of the story?",
+        "options": [
+          {"text": "Nadia and Marcus planned next year's bridge, starting with no crooked joints and a test in February."},
+          {"text": "Nadia woke up in bed. The whole contest had been a dream."},
+          {"text": "Just then, the principal announced that every team had won a trip to the beach."}
+        ],
+        "answer": 0,
+        "hints": [
+          "A conclusion that follows ties back to what happened. Which ending connects to the crooked joint?",
+          "Which ending comes from something the characters did, not from luck or a dream?"
+        ],
+        "praise": "Yes. It ties back to the crooked joint and shows both characters learning from it."
+      },
+      {
+        "type": "done",
+        "say": "Your reader will never get lost in your story now!",
+        "offscreen": "Tell a grown-up about your day using five different transitions, including one that jumps back in time."
+      }
+    ]
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "id": "k3-f08-l05",
+  "order": 5,
+  "title": "Sight words: play, little, down, was",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 25,
+  "standards": ["RF.K.3.c"],
+  "objective": "Your child reads the high-frequency words play, little, down and was quickly (in about 3 seconds) on cards and in short sentences, mixed with the 20 sight words they already know, and can point to the 'heart part' of each word that does not match the sounds they have learned so far.",
+  "objectiveChild": "I can read the words play, little, down and was by sight.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Sight word cards: play, little, down, was, plus all earlier words",
+    "Letter tiles",
+    "Index cards and a red marker",
+    "Sentence builder strips",
+    "Three cups or bowls",
+    "Tape",
+    "A flashlight",
+    "A blue towel for the pond"
+  ],
+  "manipulatives": ["k3-pr-sight-word-cards", "k3-pr-letter-tiles", "k3-pr-sentence-builder"],
+  "vocabulary": [
+    {"word": "heart word", "meaning": "A word with a tricky part we learn by heart."},
+    {"word": "little", "meaning": "Small."},
+    {"word": "down", "meaning": "Toward the ground."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f08-l05-c1",
+      "prompt": "Show the card was.",
+      "lookFor": "was (within about 3 seconds)",
+      "ifNotYet": "Keep the missed words on top of your child's practice pile for one minute a day. Move on to the book; reading the words in the story is great practice too.",
+      "standards": ["RF.K.3.c"],
+      "milestone": "5 of 5 correct, or 4 of 5 with a quick self-correction, on two different days."
+    },
+    {
+      "id": "k3-f08-l05-c2",
+      "prompt": "Show the card down.",
+      "lookFor": "down",
+      "ifNotYet": "Keep the missed words on top of your child's practice pile for one minute a day. Move on to the book; reading the words in the story is great practice too.",
+      "standards": ["RF.K.3.c"],
+      "milestone": "5 of 5 correct, or 4 of 5 with a quick self-correction, on two different days."
+    },
+    {
+      "id": "k3-f08-l05-c3",
+      "prompt": "Show the card little.",
+      "lookFor": "little",
+      "ifNotYet": "Keep the missed words on top of your child's practice pile for one minute a day. Move on to the book; reading the words in the story is great practice too.",
+      "standards": ["RF.K.3.c"],
+      "milestone": "5 of 5 correct, or 4 of 5 with a quick self-correction, on two different days."
+    },
+    {
+      "id": "k3-f08-l05-c4",
+      "prompt": "Show the card play.",
+      "lookFor": "play",
+      "ifNotYet": "Keep the missed words on top of your child's practice pile for one minute a day. Move on to the book; reading the words in the story is great practice too.",
+      "standards": ["RF.K.3.c"],
+      "milestone": "5 of 5 correct, or 4 of 5 with a quick self-correction, on two different days."
+    },
+    {
+      "id": "k3-f08-l05-c5",
+      "prompt": "Show the strip 'Sit down and play.' 'Read it.'",
+      "lookFor": "Sit down and play.",
+      "ifNotYet": "Keep the missed words on top of your child's practice pile for one minute a day. Move on to the book; reading the words in the story is great practice too.",
+      "standards": ["RF.K.3.c"],
+      "milestone": "5 of 5 correct, or 4 of 5 with a quick self-correction, on two different days."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f08-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Heart Words: play, little, down, was",
+        "instructions_parent": "Read each line to your child. For each trace row, they say the letter names while they trace, then read the word, and can draw a small heart over the tricky part. For the sentences, they read them themselves, pointing under each word, then draw a picture.",
+        "items": [
+          {"type": "trace-write", "glyphs": ["play", "play"], "prompt": "Trace and write play."},
+          {
+            "type": "trace-write",
+            "glyphs": ["little", "little"],
+            "prompt": "Trace and write little."
+          },
+          {"type": "trace-write", "glyphs": ["down", "down"], "prompt": "Trace and write down."},
+          {
+            "type": "trace-write",
+            "glyphs": ["was", "was", "was"],
+            "prompt": "Trace and write was. Start with w!"
+          },
+          {
+            "type": "read-sentence",
+            "sentence": "It was a little bug.",
+            "prompt": "Read it. Draw it."
+          },
+          {
+            "type": "read-sentence",
+            "sentence": "We can play in the sun.",
+            "prompt": "Read it. Draw it."
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-sight-word-cards", "k3-pr-letter-tiles", "k3-pr-sentence-builder"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Listen to the word. Tap it. Tap the word: me.",
+        "word": "me",
+        "options": [{"text": "me"}, {"text": "my"}, {"text": "we"}, {"text": "see"}],
+        "answer": 0,
+        "hints": [
+          "Look at the first letter of each word. me starts with m. Which words start with m?",
+          "Now look at the last letter. me ends with e. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: here.",
+        "word": "here",
+        "options": [{"text": "here"}, {"text": "have"}, {"text": "the"}, {"text": "said"}],
+        "answer": 0,
+        "hints": [
+          "Look at the first letter of each word. here starts with h. Which words start with h?",
+          "Now check every letter, one at a time: h, e, r, e. Which word has all of them?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Listen to the word. Tap it. Tap the word: play.",
+        "word": "play",
+        "options": [{"text": "play"}, {"text": "look"}, {"text": "like"}, {"text": "said"}],
+        "answer": 0,
+        "hints": [
+          "Look at the first letter of each word. play starts with p. Which words start with p?",
+          "Now look at the last letter. play ends with y. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: little.",
+        "word": "little",
+        "options": [{"text": "like"}, {"text": "here"}, {"text": "little"}, {"text": "have"}],
+        "answer": 2,
+        "hints": [
+          "Look at the first letter of each word. little starts with l. Which words start with l?",
+          "Now check every letter, one at a time: l, i, t, t, l, e. Which word has all of them?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: down.",
+        "word": "down",
+        "options": [{"text": "go"}, {"text": "for"}, {"text": "down"}, {"text": "come"}],
+        "answer": 2,
+        "hints": [
+          "Look at the first letter of each word. down starts with d. Which words start with d?",
+          "Now look at the last letter. down ends with n. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: was.",
+        "word": "was",
+        "options": [{"text": "we"}, {"text": "was"}, {"text": "is"}, {"text": "said"}],
+        "answer": 1,
+        "hints": [
+          "Look at the first letter of each word. was starts with w. Which words start with w?",
+          "Now look at the last letter. was ends with s. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Match the words that are the same.",
+        "bins": [{"text": "play"}, {"text": "little"}, {"text": "down"}, {"text": "was"}],
+        "items": [
+          {"text": "play", "bin": 0},
+          {"text": "little", "bin": 1},
+          {"text": "down", "bin": 2},
+          {"text": "was", "bin": 3}
+        ],
+        "hints": [
+          "What is the first letter of the word?",
+          "Which word starts the same way? Do all the other letters match too?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Read the sentence. Tap the picture that matches. Read: The little pup can play.",
+        "options": [{"picture": "pup"}, {"picture": "cat"}, {"picture": "hen"}],
+        "answer": 0,
+        "hints": [
+          "Point to each word and read it. Which word names an animal or a thing?",
+          "Read that word again, sound by sound. Which picture shows it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Read: It was a big bus.",
+        "options": [{"picture": "van"}, {"picture": "bus"}, {"picture": "jet"}],
+        "answer": 1,
+        "hints": [
+          "Point to each word and read it. Which word names an animal or a thing?",
+          "Read that word again, sound by sound. Which picture shows it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Read: Look down at the bug.",
+        "options": [{"picture": "sun"}, {"picture": "web"}, {"picture": "bug"}],
+        "answer": 2,
+        "hints": [
+          "Point to each word and read it. Which word names an animal or a thing?",
+          "Read that word again, sound by sound. Which picture shows it?"
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Read these out loud, then listen to yourself. Read the words: was, down, little, play."
+      },
+      {"type": "say-aloud", "say": "Read the sentence: Come and play."},
+      {
+        "type": "read-word",
+        "say": "Quick check: listen. Tap the word I say. Tap the word: was.",
+        "word": "was",
+        "options": [{"text": "play"}, {"text": "was"}, {"text": "down"}, {"text": "little"}],
+        "answer": 1,
+        "hints": [
+          "Look at the first letter of each word. was starts with w. Which words start with w?",
+          "Now look at the last letter. was ends with s. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: down.",
+        "word": "down",
+        "options": [{"text": "was"}, {"text": "play"}, {"text": "down"}, {"text": "little"}],
+        "answer": 2,
+        "hints": [
+          "Look at the first letter of each word. down starts with d. Which words start with d?",
+          "Now look at the last letter. down ends with n. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Sight Word Go Fish: Deal 4 cards each and play Go Fish. To ask, your child must read the word: 'Do you have was?' When they get a pair, they read it again and lay it down."
+      }
+    ]
+  }
+}

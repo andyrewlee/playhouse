@@ -1,0 +1,49 @@
+# Unit check: Dividing with unit fractions
+
+## How to run the check
+
+Do the check after lesson 6, on a day when your child is rested. It takes about 30 minutes, one-on-one, and works well split over two days (items 1 to 6, then items 7 to 12).
+
+- Call it a game: "Let's see everything you can do with dividing fractions now."
+- Have on the table: paper, a pencil, colored pencils, a ruler and two paper strips of the same length. Before you start, draw a number line from 0 to 4 with the whole numbers marked.
+- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping. Your child may draw a picture, fold a strip or use the number line for any item.
+- Mark each item on the record sheet: **Got it** (right, without help, with a model, a check or a reason), **Almost** (right with one hint, or right with no reason) or **Not yet**.
+- Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child worked each one out; whether they drew, counted or used a check tells you as much as the answer.
+- Play the items in the order below. It mixes the skills on purpose.
+- **Ready to move on:** 10 or more of 12 marked Got it, and no standard with two of its items marked Not yet. For any standard that is not there yet, use the "if not yet" game in that item for about a week, then check just that standard again on a new day.
+
+## The check
+
+1. **Share it on a strip (5.NF.B.7.a).** Hand over a strip. "This strip is one whole. Show me (1/2) ÷ 3. What fraction of the whole strip is your answer?" **Answer:** 1/6, with half the strip split into 3 parts and the whole showing 6
+2. **How many fit on a line (5.NF.B.7.b).** Show the number line. "How many thirds fit in 4? Show it, then write the division." **Answer:** 4 ÷ (1/3) = 12
+3. **Compute and check (5.NF.B.7.a).** "(1/5) ÷ 4. Find the quotient and prove it with multiplication." **Answer:** 1/20; 4 × (1/20) = 4/20 = 1/5
+4. **A sharing story (5.NF.B.7.c).** "3 friends share 1/2 pound of chocolate equally. How much does each friend get? Draw it and write the equation." **Answer:** (1/2) ÷ 3 = 1/6; each friend gets 1/6 pound
+5. **Compute and check (5.NF.B.7.b).** "6 ÷ (1/8). Find the quotient and check it." **Answer:** 48; 48 × (1/8) = 48/8 = 6
+6. **A servings story (5.NF.B.7.c).** "A bag holds 2 cups of raisins. One serving is 1/3 cup. How many servings are in the bag?" **Answer:** 2 ÷ (1/3) = 6 servings
+7. **Catch Teddy (5.NF.B.7.a).** "Teddy says (1/4) ÷ 2 = 1/2, because 4 divided by 2 is 2. Is Teddy right? Prove it." **Answer:** No; (1/4) ÷ 2 = 1/8, because 2 × (1/8) = 1/4, while 2 × (1/2) = 1
+8. **Catch Teddy again (5.NF.B.7.b).** "Teddy says 5 ÷ (1/2) = 2 1/2, because Teddy cut 5 in half. Is Teddy right?" **Answer:** No; it asks how many halves fit in 5, which is 10, because 10 × (1/2) = 5
+9. **A fraction of what? (5.NF.B.7.c).** "Leo plants 1/3 of a garden and splits that part into 4 equal beds. What fraction of the whole garden is one bed?" **Answer:** (1/3) ÷ 4 = 1/12 of the garden
+10. **Write a story (5.NF.B.7.c, 5.NF.B.7.b).** "Make up a story for 4 ÷ (1/3). Solve it and answer in words." **Answer:** Any how-many-fit story, such as 1/3 cup scoops in 4 cups of flour; 12 scoops
+11. **Mixed: small and big (5.NF.B.7.a, 5.NF.B.7.b).** "Find (1/4) ÷ 2 and 2 ÷ (1/4). Why is one so small and the other so big?" **Answer:** 1/8 and 8; the first splits a small piece smaller, the second counts how many small pieces fit in 2
+12. **Mixed: trail mix (5.NF.B.7.a, 5.NF.B.7.b, 5.NF.B.7.c).** "Nia pours 2 cups of trail mix into bags that hold 1/4 cup each. How many bags? Then Nia shares one bag equally with a friend. How much does each get?" **Answer:** 2 ÷ (1/4) = 8 bags; (1/4) ÷ 2 = 1/8 cup each
+
+## Record sheet
+
+Date: ____________
+
+| Item | Standard | Answer | Got it, Almost or Not yet | Notes |
+| --- | --- | --- | --- | --- |
+| 1 | 5.NF.B.7.a | 1/6, on a strip | | |
+| 2 | 5.NF.B.7.b | 12 | | |
+| 3 | 5.NF.B.7.a | 1/20, with a check | | |
+| 4 | 5.NF.B.7.c | 1/6 pound each | | |
+| 5 | 5.NF.B.7.b | 48, with a check | | |
+| 6 | 5.NF.B.7.c | 6 servings | | |
+| 7 | 5.NF.B.7.a | No; 1/8 | | |
+| 8 | 5.NF.B.7.b | No; 10 | | |
+| 9 | 5.NF.B.7.c | 1/12 of the garden | | |
+| 10 | 5.NF.B.7.c, 5.NF.B.7.b | A story; 12 | | |
+| 11 | 5.NF.B.7.a, 5.NF.B.7.b | 1/8 and 8 | | |
+| 12 | 5.NF.B.7.a, 5.NF.B.7.b, 5.NF.B.7.c | 8 bags; 1/8 cup each | | |
+
+**Total Got it:** ______ of 12

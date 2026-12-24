@@ -1,0 +1,126 @@
+{
+  "id": "g7-m08",
+  "number": 8,
+  "title": "Circles, angles, area and volume",
+  "theme": "Discover pi by measuring round things, find the circumference and area of circles and explain how they are related, solve problems with half circles, slices, rings and wheels, use complementary, supplementary, vertical and adjacent angles to write and solve equations for unknown angles, and find the area, surface area and volume of composite shapes and right prisms.",
+  "lessons": ["g7-m08-l01", "g7-m08-l02", "g7-m08-l03", "g7-m08-l04", "g7-m08-l05", "g7-m08-l06", "g7-m08-l07"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g7-m08-check-01",
+      "prompt": "Say: 'A round clock has a diameter of 30 cm. How far is it around the edge? Give an exact answer with π and an approximate answer. Why is the distance around always a little more than 3 times the distance across?'",
+      "lookFor": "30π cm, about 94.2 cm. Your child explains that circumference divided by diameter is the same number, π (about 3.14), for every circle.",
+      "ifNotYet": "Revisit g7-m08-l01. Wrap a string around a mug and lay it across the top to see the diameter fit 3 times and a bit. Measure one round thing a day for a week and predict its circumference before measuring, then ask again.",
+      "standards": ["7.G.B.4", "MP8"],
+      "lessons": ["g7-m08-l01"]
+    },
+    {
+      "id": "g7-m08-check-02",
+      "prompt": "Draw two straight lines that cross and label one angle 57°. Say: 'Find the other three angles. Name the relationship you used for each one.'",
+      "lookFor": "123°, 57° and 123°. The angle across from 57° is equal to it (vertical angles), and the two next to it are 180 − 57 = 123 (supplementary, along a straight line).",
+      "ifNotYet": "Revisit g7-m08-l04. Cross two pencils, trace them, and fill in the angles using 'next door adds to 180, across is equal.' Do one crossing a day for a week, then ask again.",
+      "standards": ["7.G.B.5"],
+      "lessons": ["g7-m08-l04"]
+    },
+    {
+      "id": "g7-m08-check-03",
+      "prompt": "Say: 'A triangular prism has right triangle bases with sides of 6, 8 and 10 cm, and it is 15 cm long. Find its surface area.'",
+      "lookFor": "408 square cm. Two triangles of 24 (48), and the three rectangles together are the perimeter 24 times 15, which is 360. 48 + 360 = 408.",
+      "ifNotYet": "Revisit g7-m08-l06. Make a face table (face, size, area) and count 5 faces before adding. Find one prism's surface area a day for a week, then ask again.",
+      "standards": ["7.G.B.6"],
+      "lessons": ["g7-m08-l06"]
+    },
+    {
+      "id": "g7-m08-check-04",
+      "prompt": "Say: 'A circle has a radius of 9 cm. What is its area? Then draw how cutting a circle into wedges shows why the area is π × r × r.'",
+      "lookFor": "81π, about 254.34 square cm. The drawing shows the wedges lined up point up and point down in a shape close to a parallelogram with base half the circumference (πr) and height r.",
+      "ifNotYet": "Revisit g7-m08-l02. Cut a paper plate into 16 wedges and line them up again, naming the base and height. Find one circle's area a day for a week, writing r = ___ first, then ask again.",
+      "standards": ["7.G.B.4", "MP3"],
+      "lessons": ["g7-m08-l02"]
+    },
+    {
+      "id": "g7-m08-check-05",
+      "prompt": "Say: 'Angles of (2x + 14)° and 96° make a straight line. Write and solve an equation. How big is the unknown angle?'",
+      "lookFor": "2x + 14 + 96 = 180, so 2x + 110 = 180, 2x = 70 and x = 35. The angle is 2(35) + 14 = 84°, and 84 + 96 = 180.",
+      "ifNotYet": "Revisit g7-m08-l05. Say the relationship in words first ('they make a straight line, so they add to 180'), then write it with the labels. Solve one angle equation a day for a week, then ask again.",
+      "standards": ["7.G.B.5", "MP2"],
+      "lessons": ["g7-m08-l05"]
+    },
+    {
+      "id": "g7-m08-check-06",
+      "prompt": "Say: 'A trough has trapezoid ends with parallel sides of 20 cm and 30 cm and a depth of 12 cm. It is 100 cm long. How many liters of water does it hold?'",
+      "lookFor": "B = (20 + 30) ÷ 2 × 12 = 300 square cm. V = 300 × 100 = 30,000 cubic cm, which is 30 liters.",
+      "ifNotYet": "Revisit g7-m08-l07. Shade the trapezoid end and write B = ___ before multiplying by the length. Practice 1,000 cubic cm = 1 liter. Do one prism a day for a week, then ask again.",
+      "standards": ["7.G.B.6", "MP4"],
+      "lessons": ["g7-m08-l07"]
+    },
+    {
+      "id": "g7-m08-check-07",
+      "prompt": "Say: 'A garden is a semicircle whose straight side is 8 m long. How much fence goes all the way around it? How much soil covers it?'",
+      "lookFor": "Fence: half of 8π is about 12.56 m, plus the 8 m straight side, about 20.56 m. Soil: half of 16π is 8π, about 25.12 square meters.",
+      "ifNotYet": "Revisit g7-m08-l03. Cut a paper plate in half and trace the whole edge of one half with a finger, naming the curve and the straight side. Do one half or quarter circle a day for a week, then ask again.",
+      "standards": ["7.G.B.4", "MP4"],
+      "lessons": ["g7-m08-l03"]
+    },
+    {
+      "id": "g7-m08-check-08",
+      "prompt": "Say: 'A right angle is split into two angles: (x + 12)° and (3x − 2)°. Write and solve an equation, and find both angles.'",
+      "lookFor": "x + 12 + 3x − 2 = 90, so 4x + 10 = 90, 4x = 80 and x = 20. The angles are 32° and 58°, which add to 90.",
+      "ifNotYet": "Revisit g7-m08-l05. Circle the x terms in one color and the plain numbers in another and combine each color first. Do one split right angle a day for a week, then ask again.",
+      "standards": ["7.G.B.5"],
+      "lessons": ["g7-m08-l05"]
+    },
+    {
+      "id": "g7-m08-check-09",
+      "prompt": "Say: 'A box with no lid is 12 inches long, 8 inches wide and 5 inches tall. How much cardboard does it take?'",
+      "lookFor": "296 square inches. A closed box is 2 × (96 + 60 + 40) = 392, and the missing lid is 96. Or the bottom (96) plus four sides (60 + 60 + 40 + 40).",
+      "ifNotYet": "Revisit g7-m08-l06. Use a real box with its lid flaps cut off and label each face on the cardboard. Do one open box or tent a day for a week, then ask again.",
+      "standards": ["7.G.B.6", "MP1"],
+      "lessons": ["g7-m08-l06"]
+    },
+    {
+      "id": "g7-m08-check-10",
+      "prompt": "Say: 'A circle has a circumference of 25.12 cm. Find its radius and its area. Then check the area with half the circumference times the radius.'",
+      "lookFor": "The diameter is 25.12 ÷ 3.14 = 8, so the radius is 4 cm. The area is 16π, about 50.24 square cm. Check: 1/2 × 25.12 × 4 = 50.24.",
+      "ifNotYet": "Revisit g7-m08-l02. Go from circumference to diameter to radius to area in four written steps, one per line. Do one a day for a week, then ask again.",
+      "standards": ["7.G.B.4", "MP3"],
+      "lessons": ["g7-m08-l02"]
+    },
+    {
+      "id": "g7-m08-check-11",
+      "prompt": "Draw three angles side by side along a straight line: 48°, 90° and x. Say: 'Find x. Then name a pair of complementary angles in your drawing.'",
+      "lookFor": "x = 180 − 48 − 90 = 42°. The 48° and 42° angles are complementary (they add to 90), even though they don't touch.",
+      "ifNotYet": "Revisit g7-m08-l04. Keep a card with 'Corner: 90. Straight line: 180. All the way around: 360.' and name the fact before each problem. Do one figure a day for a week, then ask again.",
+      "standards": ["7.G.B.5", "MP6"],
+      "lessons": ["g7-m08-l04"]
+    },
+    {
+      "id": "g7-m08-check-12",
+      "prompt": "Say: 'A tent is a triangular prism. Its triangle ends have a base of 8 feet and a height of 6 feet, and it is 10 feet long. How much space is inside? A second tent with the same ends holds 360 cubic feet. How long is it?'",
+      "lookFor": "B = 1/2 × 8 × 6 = 24 square feet, so V = 240 cubic feet. The second tent is 360 ÷ 24 = 15 feet long.",
+      "ifNotYet": "Revisit g7-m08-l07. Sketch the box the tent fits in, find its volume and take half, then compare with V = B × h. Do one prism a day for a week, then ask again.",
+      "standards": ["7.G.B.6"],
+      "lessons": ["g7-m08-l07"]
+    },
+    {
+      "id": "g7-m08-check-m1",
+      "prompt": "Say: 'A window is a rectangle 6 feet wide and 4 feet tall with a semicircle on top whose diameter is the 6-foot top edge. How much glass does it need? How long is the frame all the way around the outside?'",
+      "lookFor": "Glass: the rectangle is 24 square feet and the semicircle is half of 9π, about 14.13, so about 38.13 square feet. Frame: half of 6π is about 9.42 ft, plus 6 + 4 + 4 = 14 ft, so about 23.42 ft. Does your child leave the top edge of the rectangle out of the frame, and use the radius of 3 for the area?",
+      "ifNotYet": "Revisit g7-m08-l03 and g7-m08-l06. For a week, sketch one shape a day made of a rectangle and a half or quarter circle, color each piece, and find the area piece by piece and the perimeter by tracing the outside edge. Then try the item again.",
+      "standards": ["7.G.B.4", "7.G.B.6", "MP4"],
+      "lessons": ["g7-m08-l03", "g7-m08-l06"]
+    },
+    {
+      "id": "g7-m08-check-m2",
+      "prompt": "Say: 'Two straight lines cross at the center of a round table with a radius of 3 feet, cutting it into four sections. Two sections next to each other have angles of x° and 2x°. Find x and all four angles. Then find the area of the smallest section.'",
+      "lookFor": "x + 2x = 180, so x = 60. The angles are 60°, 120°, 60° and 120°. The whole table is 9π, about 28.26 square feet, and a 60° section is 60/360 = 1/6 of it, 1.5π, about 4.71 square feet. Does your child use supplementary angles for the equation and the angle out of 360 for the fraction?",
+      "ifNotYet": "Revisit g7-m08-l05 and g7-m08-l03. For a week, fold a paper circle along two crossing lines each day, label the angles, write the equation, and then find what fraction of the circle each section is. Then try the item again.",
+      "standards": ["7.G.B.5", "7.G.B.4", "MP2"],
+      "lessons": ["g7-m08-l05", "g7-m08-l03"]
+    }
+  ]
+}

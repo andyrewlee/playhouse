@@ -1,0 +1,175 @@
+{
+  "id": "g7-h01",
+  "number": 70,
+  "title": "The medieval world",
+  "theme": "How did trade and belief connect the world? Pull a string to Mecca, run an auction with a king's gold, compare the bargains of knights and samurai, and map how one road carried silk, monks and plague.",
+  "lessons": [
+    "g7-h01-l01",
+    "g7-h01-l02",
+    "g7-h01-l03",
+    "g7-h01-l04"
+  ],
+  "guide": [
+    {
+      "heading": "Learn it yourself first",
+      "file": "parent-guide.md",
+      "nest": true
+    },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g7-h01-check-01",
+      "prompt": "Say: 'Why would a Muslim farmer in Spain and a Muslim merchant in Persia both feel that Mecca was partly theirs, even if they had never been there?'",
+      "lookFor": "Muslims believe the Kaaba in Mecca is the house of God. They all face it to pray and hope to make the pilgrimage, so the place gave them a shared center.",
+      "ifNotYet": "Revisit g7-h01-l01. Run the string from three towns to Mecca and ask what the people at each end share.",
+      "standards": [
+        "D2.Geo.6.6-8"
+      ],
+      "lessons": [
+        "g7-h01-l01"
+      ]
+    },
+    {
+      "id": "g7-h01-check-02",
+      "prompt": "Say: 'Pick two things that came to Baghdad from far away. How did they, together, help it become a city of scholars?'",
+      "lookFor": "Names two, such as paper from China and numerals from India, and links them: cheap paper meant more books and records, and place-value digits made reckoning on paper quick.",
+      "ifNotYet": "Revisit g7-h01-l01. Lay out the chain of cards from memory and say a linking word for each arrow.",
+      "standards": [
+        "D2.His.1.6-8"
+      ],
+      "lessons": [
+        "g7-h01-l01"
+      ]
+    },
+    {
+      "id": "g7-h01-check-03",
+      "prompt": "Say: 'A tiny island uses shells as money. A storm washes up ten times as many shells. There are no more fish or coconuts than before. What happens to the price of a fish, and why?'",
+      "lookFor": "It goes up. There are more shells but the same number of fish, so people bid more and each shell buys less.",
+      "ifNotYet": "Revisit g7-h01-l02. Hold the two bean auctions again and ask 'Did the robes change, or the beans?'",
+      "standards": [
+        "D2.Eco.6.6-8"
+      ],
+      "lessons": [
+        "g7-h01-l02"
+      ]
+    },
+    {
+      "id": "g7-h01-check-04",
+      "prompt": "Say: 'Draw the Sahara in the middle of a page. What went across it in each direction, and why did the land make that trade almost certain?'",
+      "lookFor": "Salt went south from the desert and gold went north from the lands by the Niger. Each side had plenty of what the other lacked.",
+      "ifNotYet": "Revisit g7-h01-l02. Draw the three bands of land and label what each gives and lacks, one band a day.",
+      "standards": [
+        "D2.Geo.11.6-8"
+      ],
+      "lessons": [
+        "g7-h01-l02"
+      ]
+    },
+    {
+      "id": "g7-h01-check-05",
+      "prompt": "Say: 'In a European town in 1300, a lord, a priest and a guild master each have a say in a young shoemaker's life. What does each one do?'",
+      "lookFor": "The lord collects dues and judges quarrels. The priest marks births, marriages and deaths and collects the tithe. The guild trains the shoemaker, checks the work and decides who can open a shop.",
+      "ifNotYet": "Revisit g7-h01-l03. Rebuild the table of what each group gave and what it took, one row a day.",
+      "standards": [
+        "D2.Civ.6.6-8"
+      ],
+      "lessons": [
+        "g7-h01-l03"
+      ]
+    },
+    {
+      "id": "g7-h01-check-06",
+      "prompt": "Say: 'Tell me one way feudal Japan and feudal Europe were alike, and one way the land or the religion made them different.'",
+      "lookFor": "Both rewarded mounted fighters with land or its income for loyal service. A difference has a reason, such as rice paddies in a wet, mountainous country, or oaths on Christian relics.",
+      "ifNotYet": "Revisit g7-h01-l03. Sort six of the clue cards in the string loops and say 'maybe because' for each.",
+      "standards": [
+        "D2.Geo.5.6-8"
+      ],
+      "lessons": [
+        "g7-h01-l03"
+      ]
+    },
+    {
+      "id": "g7-h01-check-07",
+      "prompt": "Say: 'London is far from the Black Sea and the lands around Moscow are nearer. Plague reached London first. What does that tell you about how it moved?'",
+      "lookFor": "It followed ships and trade, not straight-line distance. London had many ship links; the way north by land had fewer.",
+      "ifNotYet": "Revisit g7-h01-l04. Plot the six dates again and draw the route by sea with a finger.",
+      "standards": [
+        "D2.Geo.8.6-8"
+      ],
+      "lessons": [
+        "g7-h01-l04"
+      ]
+    },
+    {
+      "id": "g7-h01-check-08",
+      "prompt": "Say: 'A village loses a third of its workers in 1349. A hundred and fifty years later there are sheep where the wheat grew. Fill in the middle of the story.'",
+      "lookFor": "Workers were scarce, so wages rose. Sheep need few workers and wool sold well, so owners turned plowed fields into pasture, and in some places pushed the last families out.",
+      "ifNotYet": "Revisit g7-h01-l04. Use six coins on six squares, take two away, and tell what the owner does next.",
+      "standards": [
+        "D2.Geo.12.6-8"
+      ],
+      "lessons": [
+        "g7-h01-l04"
+      ]
+    },
+    {
+      "id": "g7-h01-check-m1",
+      "prompt": "Say: 'Mansa Musa made his journey because of his faith, and it changed the price of gold. Explain both halves of that sentence.'",
+      "lookFor": "As a Muslim he was making the pilgrimage to Mecca, which passed through Cairo. He and his people gave away and spent so much gold there that its supply jumped and its value fell.",
+      "ifNotYet": "Revisit g7-h01-l01 and g7-h01-l02. Tell the story as a chain with 'so' between the parts, starting from 'Muslims make a pilgrimage'.",
+      "standards": [
+        "D2.Eco.6.6-8",
+        "D2.His.1.6-8"
+      ],
+      "lessons": [
+        "g7-h01-l01",
+        "g7-h01-l02"
+      ]
+    },
+    {
+      "id": "g7-h01-check-m2",
+      "prompt": "Say: 'Mecca grew at a well on caravan routes, beside a shrine. Timbuktu grew where the desert meets a great river. What did the land do for each town, and what did people's beliefs or skills add?'",
+      "lookFor": "The well and the river made them good stopping places for trade. The Kaaba made Mecca holy, and Muslim scholars and merchants made Timbuktu a place of learning as well as of trade.",
+      "ifNotYet": "Revisit g7-h01-l01 and g7-h01-l02. Take one town a day and make two lists: what the land gives, what the people bring.",
+      "standards": [
+        "D2.Geo.11.6-8",
+        "D2.Geo.6.6-8"
+      ],
+      "lessons": [
+        "g7-h01-l01",
+        "g7-h01-l02"
+      ]
+    },
+    {
+      "id": "g7-h01-check-m3",
+      "prompt": "Say: 'Before 1348 a serf could hardly leave the lord's land. Fifty years later many had left. How did a change in the number of people change the lord's power?'",
+      "lookFor": "With so many dead, lords needed workers and competed for them. Peasants could ask for wages or go elsewhere, so the lord's hold grew weaker, even though laws tried to stop it.",
+      "ifNotYet": "Revisit g7-h01-l03 and g7-h01-l04. Rewrite the feudal bargain twice, once with too many farmers and once with too few.",
+      "standards": [
+        "D2.Civ.6.6-8",
+        "D2.Geo.12.6-8"
+      ],
+      "lessons": [
+        "g7-h01-l03",
+        "g7-h01-l04"
+      ]
+    },
+    {
+      "id": "g7-h01-check-m4",
+      "prompt": "Say: 'The Mongols never conquered Japan, and the sea lay all around it. In what ways did geography make Japan's story different from a city like Baghdad, right on the land routes?'",
+      "lookFor": "The sea made Japan hard to invade and let it keep its own government and customs, while Baghdad on the land routes gained from trade but could be reached and was destroyed in 1258. Being connected can help and hurt.",
+      "ifNotYet": "Revisit g7-h01-l03 and g7-h01-l04. On a map, ask of each place 'Who can get here, and how?' then 'Is that good or bad?'",
+      "standards": [
+        "D2.Geo.8.6-8",
+        "D2.Geo.5.6-8"
+      ],
+      "lessons": [
+        "g7-h01-l03",
+        "g7-h01-l04"
+      ]
+    }
+  ]
+}

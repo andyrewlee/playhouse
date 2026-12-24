@@ -1,0 +1,190 @@
+{
+  "id": "k2-u02-l08",
+  "order": 8,
+  "title": "AB Patterns",
+  "strand": "math",
+  "domain": "patterns",
+  "standards": ["MP7", "MP8", "PK.CS"],
+  "skills": ["pat-recognize-copy", "pat-extend", "pat-create"],
+  "foundations": [
+    "ELOF P-MATH 7",
+    "CA PLF Algebra and Functions 2.1",
+    "CA PLF Algebra and Functions 2.2"
+  ],
+  "objective": "I can copy an AB pattern, tell what comes next, and make my own.",
+  "objectiveChild": "I can copy an AB pattern, tell what comes next, and make my own.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "pattern tiles in 2 colors (about 10 red circles and 10 blue circles, plus yellow squares and green triangles)",
+    "4 spoons and 4 forks",
+    "a plastic cup",
+    "socks and shoes from the closet",
+    "a plate of two kinds of snack (Day 2)",
+    "a long string or the edge of the couch (Day 2)"
+  ],
+  "manipulatives": ["pattern-tiles", "shape-cards", "dot-cards"],
+  "vocabulary": [
+    "pattern",
+    "repeat",
+    "again and again",
+    "take turns",
+    "what comes next",
+    "copy",
+    "the same",
+    "the part that repeats",
+    "mix-up"
+  ],
+  "review": ["k2-u02-l07", "k2-u01-l08", "k2-u01-l06"],
+  "checks": [
+    {
+      "id": "k2-u02-l08-check",
+      "prompt": "During tile, kitchen or snack patterns, or the app: start an AB pattern with 2 repeats (red, blue, red, blue). Ask, \"What comes next? And then?\" Then, \"Make a pattern of your own.\"",
+      "lookFor": "reads the pattern aloud, adds the next 2 correctly, and makes an AB pattern of their own with at least 3 repeats.",
+      "ifNotYet": "Almost: extends a pattern you start but needs help to make one alone, or extends by 1 and then mixes it up.\nNot yet: adds colors at random. Go back to chanting and copying tile under tile for a week.",
+      "standards": ["MP7", "MP8"],
+      "ifEasy": "Same pattern, new stuff. \"Make my red, blue pattern with spoons and forks instead.\" (Spoon, fork, spoon, fork.) This is the same AB pattern in new clothes.",
+      "milestone": "Copies an AB pattern, adds the next 2 items correctly, and makes an AB pattern of their own with real objects, on 2 different days, in 2 formats (tiles or kitchen things and a body or snack pattern or the app)."
+    }
+  ],
+  "printablePdfs": ["printables/u02/k2-u02-l08.pdf"],
+  "printableSpec": {
+    "page_title": "AB Patterns",
+    "instructions_for_parent": "Read each pattern aloud with a steady beat (red, blue, red, blue). Your child says what comes next and draws or colors it in the empty boxes. For the last box, your child makes their own pattern with 2 colors.",
+    "sections": [
+      {
+        "type": "pattern_strip",
+        "prompt": "Say it: red, blue, red, blue. Draw what comes next.",
+        "sequence": [
+          "circle-red",
+          "circle-blue",
+          "circle-red",
+          "circle-blue",
+          "circle-red",
+          "circle-blue",
+          "?",
+          "?"
+        ]
+      },
+      {
+        "type": "pattern_strip",
+        "prompt": "Say it: spoon, fork, spoon, fork. What comes next?",
+        "sequence": ["spoon", "fork", "spoon", "fork", "spoon", "fork", "?", "?"]
+      },
+      {
+        "type": "pattern_strip",
+        "prompt": "Say it: square, triangle. Draw what comes next.",
+        "sequence": [
+          "square-yellow",
+          "triangle-green",
+          "square-yellow",
+          "triangle-green",
+          "square-yellow",
+          "?",
+          "?"
+        ]
+      },
+      {
+        "type": "pattern_strip",
+        "prompt": "Say it: heart, star. What comes next?",
+        "sequence": [
+          "heart-purple",
+          "star-orange",
+          "heart-purple",
+          "star-orange",
+          "heart-purple",
+          "star-orange",
+          "?",
+          "?"
+        ]
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Make your own pattern with 2 colors. Read it to your grown-up.",
+        "lines": 0
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "A pattern takes turns. Red, blue, red, blue.",
+        "show": {"shape": "circle"}
+      },
+      {
+        "type": "pattern",
+        "say": "Red, blue, red, blue. What comes next?",
+        "hints": ["Say it with me: red, blue, red, blue... what do we say next?"],
+        "sequence": ["circle-red", "circle-blue", "circle-red", "circle-blue"],
+        "options": ["circle-red", "circle-blue"],
+        "answer": 0
+      },
+      {
+        "type": "pattern",
+        "say": "Spoon, fork, spoon, fork, spoon. What's next?",
+        "hints": ["What came after spoon each time before?"],
+        "sequence": ["spoon", "fork", "spoon", "fork", "spoon"],
+        "options": ["cup", "fork"],
+        "answer": 1
+      },
+      {"type": "listen", "say": "Clap, pat, clap, pat. Do it with me!", "word": "clap pat clap pat"},
+      {
+        "type": "pattern",
+        "say": "Square, triangle, square. What comes next?",
+        "hints": ["What came after the square last time?"],
+        "sequence": [
+          "square-yellow",
+          "triangle-green",
+          "square-yellow",
+          "triangle-green",
+          "square-yellow"
+        ],
+        "options": ["triangle-green", "square-yellow", "circle-red"],
+        "answer": 0
+      },
+      {
+        "type": "pattern",
+        "say": "Sock, shoe, sock, shoe. What comes next?",
+        "hints": ["What came after shoe last time?"],
+        "sequence": ["sock", "shoe", "sock", "shoe"],
+        "options": ["hat", "shoe", "sock"],
+        "answer": 2
+      },
+      {
+        "type": "pattern",
+        "say": "Heart, star, heart, star. What comes next?",
+        "hints": ["Say it with me: heart, star, heart, star... what's next?"],
+        "sequence": ["heart-purple", "star-orange", "heart-purple", "star-orange", "heart-purple"],
+        "options": ["star-orange", "heart-purple", "star-purple"],
+        "answer": 0
+      },
+      {
+        "type": "pattern",
+        "say": "Cat, dog, cat, dog, cat. What's next?",
+        "hints": ["What came after cat each time?"],
+        "sequence": ["cat", "dog", "cat", "dog", "cat"],
+        "options": ["cat", "fish", "dog"],
+        "answer": 2
+      },
+      {
+        "type": "debug",
+        "say": "The robot should make red, blue, red, blue. Which one is wrong?",
+        "hints": ["Say it as you point: red, blue, red... what should come next?"],
+        "steps": [
+          {"token": "circle-red", "name": "red"},
+          {"token": "circle-blue", "name": "blue"},
+          {"token": "circle-red", "name": "red"},
+          {"token": "circle-red", "name": "red"}
+        ],
+        "wrong": 3,
+        "fix": {"token": "circle-blue", "name": "blue"}
+      },
+      {
+        "type": "done",
+        "say": "You said each pattern out loud to find what comes next. Now make one with snacks!"
+      }
+    ]
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "id": "g3-r01-l06",
+  "order": 6,
+  "title": "My point of view and the narrator's",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.3.6", "RL.3.3"],
+  "objective": "Your child tells their own point of view apart from that of the narrator and the other characters in a story told by a character who says I. They explain how the narrator sees things, how another character sees the same events and why, and then say what they themselves think, with reasons.",
+  "objectiveChild": "I can tell how the narrator and the characters see things, and say what I think myself.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The story Ben Ruins Everything in this lesson",
+    "Three index cards",
+    "Two chairs",
+    "A pencil",
+    "A highlighter",
+    "Sticky notes"
+  ],
+  "vocabulary": [
+    {"word": "narrator", "meaning": "The one who tells the story. A narrator who says I is also a character in it."},
+    {"word": "point of view", "meaning": "How someone sees and feels about what happens."},
+    {"word": "my own view", "meaning": "What I, the reader, think about the story, which can be different from the narrator's."},
+    {"word": "motivation", "meaning": "The reason a character does something."}
+  ],
+  "prerequisites": ["g3-r01-l05", "g2-r01-l04"],
+  "checks": [
+    {
+      "id": "g3-r01-l06-c1",
+      "prompt": "Ask: 'Who is telling this story? How does she see Ben? Show me the words.'",
+      "lookFor": "Ivy, Ben's big sister, tells it with I. She thinks Ben ruins everything: 'My little brother, Ben, ruins everything,' 'That's typical Ben.'",
+      "ifNotYet": "Highlight every I and my in the first paragraph. Ask 'Who is I?' Then ask 'What does Ivy say about Ben in the very first sentence?'",
+      "standards": ["RL.3.6"],
+      "milestone": "Names the narrator and describes the narrator's point of view with proof."
+    },
+    {
+      "id": "g3-r01-l06-c2",
+      "prompt": "Ask: 'Why did Ben give the plant a bath? How does he see what happened?'",
+      "lookFor": "He thought it looked thirsty because the leaves were droopy, and he wanted to help it grow. Proof: 'It looked thirsty' and his note, 'I WANTED TO HELP IT GROW.'",
+      "ifNotYet": "Read only Ben's words aloud, the line at the sink and his note. Ask 'What was Ben trying to do?'",
+      "standards": ["RL.3.3", "RL.3.6"],
+      "milestone": "Explains another character's motivation and point of view with proof."
+    },
+    {
+      "id": "g3-r01-l06-c3",
+      "prompt": "Ask: 'Ivy says Ben ruins everything. Do you agree? What do you think, and why?'",
+      "lookFor": "Your child gives their own view in their own words ('I think...'), keeps it apart from Ivy's, and gives a reason from the story, such as 'I think Ben was trying to help, because he wrote a sorry note and the plant was saved.' Agreeing with Ivy is fine if a reason is given.",
+      "ifNotYet": "Make three cards: Ivy thinks, Ben thinks, I think. Fill the first two from the story together, then ask your child to fill the third in their own words.",
+      "standards": ["RL.3.6"],
+      "milestone": "States their own point of view, separate from the narrator's, with a reason."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-r01-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "My point of view and the narrator's",
+        "instructions_parent": "Reread the story; your child reads Ivy's parts aloud and you read Ben's lines. Read each task aloud; your child points to the words that show it and writes a short answer on the lines.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Who is the narrator? How can you tell?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What is Ivy's science project?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "How does Ivy feel when she sees Ben at the sink? Which words show it?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why did Ben give the plant a bath? Show me the words.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "How does Ben feel when Ivy yells? How do you know?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why did Ben slide a drawing under the door?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Ivy says, \"First he ruins your stuff, then he makes you feel bad for being mad.\" What does this show about how she sees Ben?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What does Mom do? How does it change the story?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What does the word \"Mostly\" at the end show about Ivy's point of view?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write your own point of view about Ben in two sentences, starting with \"I think\", with a reason from the story.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Ben Ruins Everything together before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "The narrator tells the story. Characters see things their own way. You, the reader, can see things differently from all of them.",
+        "show": {"text": "Narrator. Character. Me."}
+      },
+      {
+        "type": "choose",
+        "say": "Who is the narrator of Ben Ruins Everything?",
+        "options": [{"text": "Ben"}, {"text": "Mom"}, {"text": "Ivy"}],
+        "answer": 2,
+        "hints": [
+          "The narrator says I and my. Whose bean plant is it?",
+          "Ben writes a note to this person and uses their name."
+        ],
+        "praise": "Right. Ivy tells the story, so we see everything through her eyes."
+      },
+      {
+        "type": "choose",
+        "say": "How does the narrator see Ben at the start?",
+        "options": [
+          {"text": "As a brother who ruins everything"},
+          {"text": "As a helper who saves the day"},
+          {"text": "As a great scientist"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Read the very first sentence of the story.",
+          "What word does Ivy use for what Ben does to her stuff?"
+        ],
+        "praise": "Yes. That's the narrator's point of view."
+      },
+      {
+        "type": "choose",
+        "say": "Why did Ben give the bean plant a bath?",
+        "options": [
+          {"text": "He wanted to ruin Ivy's project."},
+          {"text": "The leaves looked droopy, and he wanted to help it grow."},
+          {"text": "He was playing a joke on Ivy."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Read what Ben says when Ivy yells STOP.",
+          "Read the note Ben slides under the door. What did he want?"
+        ],
+        "praise": "Right. That's Ben's motivation, and it's very different from how Ivy sees it."
+      },
+      {
+        "type": "sort",
+        "say": "Who would think this? Sort each thought.",
+        "bins": [{"text": "Ivy, the narrator"}, {"text": "Ben"}],
+        "items": [
+          {"text": "He drowned my project!", "bin": 0},
+          {"text": "The poor plant looks thirsty.", "bin": 1},
+          {"text": "I'm sorry. I only wanted to help.", "bin": 1},
+          {"text": "He makes me feel bad for being mad.", "bin": 0},
+          {"text": "I want to grow my own bean plant.", "bin": 1}
+        ],
+        "hints": [
+          "Who is angry about the project? Who is trying to help the plant?",
+          "Who wrote the sorry note? Who wants a plant of their own at the end?"
+        ],
+        "praise": "Nice. You kept the two points of view apart."
+      },
+      {
+        "type": "choose",
+        "say": "At the very end, Ivy says, He still ruins everything. Mostly. What does the word mostly show?",
+        "options": [
+          {"text": "Ivy is angrier than ever."},
+          {"text": "Ivy's view of Ben is starting to soften."},
+          {"text": "Ivy forgot what happened."}
+        ],
+        "answer": 1,
+        "hints": [
+          "What did Ivy say yes to just before that sentence?",
+          "Mostly means not all the time. Is Ivy saying Ben ruins absolutely everything now?"
+        ],
+        "praise": "Yes. The narrator's point of view can change a little too."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is a reader's own point of view, said in the reader's own words?",
+        "options": [
+          {"text": "I think Ben meant well, because he wrote a sorry note."},
+          {"text": "My little brother, Ben, ruins everything."},
+          {"text": "It looked thirsty."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Two of these are copied from the story. Who said each of them?",
+          "Which one starts with I think and gives a reason?"
+        ],
+        "praise": "Right. Your own view uses your own words and a reason."
+      },
+      {
+        "type": "done",
+        "say": "You kept three points of view apart: the narrator's, Ben's and your own!",
+        "offscreen": "Tell your grown-up what you think of Ben, and why. Do they agree with you?"
+      }
+    ]
+  }
+}

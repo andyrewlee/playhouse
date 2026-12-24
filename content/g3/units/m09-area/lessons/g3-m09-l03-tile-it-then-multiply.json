@@ -1,0 +1,165 @@
+{
+  "id": "g3-m09-l03",
+  "order": 3,
+  "title": "Tile it, then multiply",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.MD.C.7.a", "MP7"],
+  "objective": "Your child tiles a rectangle with whole-number sides with unit squares and finds its area by counting, then sees the tiles make an array: a rectangle 3 units by 5 units holds 3 rows of 5 unit squares, so its area is 3 × 5 = 15 square units. They show that multiplying the side lengths gives the same area as counting the tiles, and explain why.",
+  "objectiveChild": "I can tile a rectangle and show that multiplying its side lengths gives the same area as counting the squares.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Teddy or another stuffed animal",
+    "The paper squares from lesson 1",
+    "A 3 by 5 inch index card",
+    "A ruler with inches and centimeters",
+    "Inch grid paper",
+    "Crayons in two colors",
+    "Scrap paper",
+    "A pencil",
+    "6 paper rectangles with whole-inch sides, for Tile and Check",
+    "8 more index cards, for Array Match",
+    "Scissors"
+  ],
+  "vocabulary": [
+    {"word": "tile", "meaning": "To cover a shape with unit squares, with no gaps and no overlaps."},
+    {"word": "side length", "meaning": "How long one side of a shape is."},
+    {"word": "row", "meaning": "A line of squares going across."},
+    {"word": "column", "meaning": "A line of squares going up and down."}
+  ],
+  "prerequisites": ["g3-m09-l02", "g3-m01-l02"],
+  "checks": [
+    {
+      "id": "g3-m09-l03-c1",
+      "prompt": "Draw a rectangle 4 squares by 6 squares on grid paper. Say: 'Find the area by counting. Then find it with a times fact. Are they the same?'",
+      "lookFor": "24 square units both ways, with 4 × 6 = 24 and 'there are 4 rows of 6 squares'.",
+      "ifNotYet": "Color the rows in two colors, one row at a time, and count each row out loud: '6, 12, 18, 24.' Ask 'How many rows? How many in each row? What times fact is that?' Do one rectangle a day for a week.",
+      "standards": ["3.MD.C.7.a"],
+      "milestone": "2 of 3 checks right on one day."
+    },
+    {
+      "id": "g3-m09-l03-c2",
+      "prompt": "Give your child the index card and a ruler. Say: 'Measure the sides. Use them to find the area without tiling. Then tile it to check.'",
+      "lookFor": "Sides of 3 inches and 5 inches, 3 × 5 = 15 square inches, and 15 tiles when checked.",
+      "ifNotYet": "Lay one row of tiles along the long side first: 'How many in this row? How many inches is this side?' Then one column along the short side. Measure and tile one small rectangle a day for a week.",
+      "standards": ["3.MD.C.7.a"],
+      "milestone": "2 of 3 checks right on one day."
+    },
+    {
+      "id": "g3-m09-l03-c3",
+      "prompt": "Say: 'Why does multiplying the two side lengths of a rectangle give its area?'",
+      "lookFor": "An answer like 'One side tells how many rows of squares, the other tells how many squares are in each row, and rows times the number in each row is all the squares.'",
+      "ifNotYet": "Tile a 2 by 4 rectangle together and point: 'This side is 2 long, and there are 2 rows. This side is 4 long, and each row has 4.' Ask again after tiling two more rectangles.",
+      "standards": ["3.MD.C.7.a"],
+      "milestone": "2 of 3 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m09-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Tile it, then multiply",
+        "instructions_parent": "For 1 to 7, your child draws the rectangle on the grid, counts the squares and writes the times fact. The count and the fact should match. Problem 9 needs an index card and a centimeter ruler.",
+        "items": [
+          {"type": "equation", "expression": "___ × ___ = ___ square units", "text": "A rectangle 2 units by 7 units", "visual": {"kind": "grid", "rows": 3, "cols": 10, "cell": 0.2}},
+          {"type": "equation", "expression": "___ × ___ = ___ square units", "text": "A rectangle 3 units by 6 units", "visual": {"kind": "grid", "rows": 4, "cols": 10, "cell": 0.2}},
+          {"type": "equation", "expression": "___ × ___ = ___ square units", "text": "A chocolate bar with 4 rows of 5 squares", "visual": {"kind": "grid", "rows": 5, "cols": 10, "cell": 0.2}},
+          {"type": "equation", "expression": "___ × ___ = ___ square units", "text": "A rectangle 5 units by 8 units", "visual": {"kind": "grid", "rows": 5, "cols": 10, "cell": 0.2}},
+          {"type": "equation", "expression": "___ × ___ = ___ square units", "text": "A square 6 units by 6 units", "visual": {"kind": "grid", "rows": 6, "cols": 10, "cell": 0.2}},
+          {"type": "equation", "expression": "___ × ___ = ___ square units", "text": "Amara's sheet of square stickers, 4 rows of 7", "visual": {"kind": "grid", "rows": 4, "cols": 10, "cell": 0.2}},
+          {"type": "equation", "expression": "___ × ___ = ___ square units", "text": "Dmitri's patio of square stones, 3 rows of 9", "visual": {"kind": "grid", "rows": 3, "cols": 10, "cell": 0.2}},
+          {"type": "problem", "text": "Teddy counted the squares in a 4 by 6 rectangle and got 23. What went wrong? What is the area?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Measure the sides of the index card in centimeters. Are they whole numbers of centimeters? Could whole square centimeters tile it exactly, with nothing left over?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A rectangle 3 units by 5 units holds 3 rows of 5 unit squares. Its area is 3 × 5 = 15 square units.", "show": [{"text": "3 rows of 5"}, {"text": "3 × 5 = 15 square units"}]},
+      {
+        "type": "count",
+        "say": "Unit squares tile this rectangle. Count by rows. What is its area in square units?",
+        "picture": "block",
+        "count": 12,
+        "arrangement": "array",
+        "columns": 4,
+        "options": [7, 12, 16],
+        "answer": 12,
+        "hints": [
+          "How many rows are there? How many squares are in each row?",
+          "Skip count by the squares in one row, once for each row."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A rectangle has sides of 4 units and 6 units. Tile it with 4 rows of 6. What is its area in square units?",
+        "a": 4,
+        "b": 6,
+        "op": "×",
+        "options": [10, 20, 24],
+        "answer": 24,
+        "picture": "block",
+        "hints": [
+          "How many rows of squares are there? How many squares are in each row?",
+          "Skip count by 6s, once for each row."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tiles cover a rectangle in 5 rows of 7. Which equation finds its area?",
+        "options": [{"text": "5 + 7 = 12"}, {"text": "5 × 7 = 35"}, {"text": "5 × 5 = 25"}],
+        "answer": 1,
+        "hints": [
+          "Are you putting 5 and 7 together, or counting 5 equal rows of 7?",
+          "Equal rows means multiply. Which equation uses both the rows and the number in each row?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A rectangle is 3 units wide and 8 units long. What is its area in square units?",
+        "a": 3,
+        "b": 8,
+        "op": "×",
+        "options": [11, 21, 24],
+        "answer": 24,
+        "picture": "block",
+        "hints": [
+          "Picture 3 rows of unit squares, with 8 squares in each row.",
+          "Skip count by 8s, once for each row."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sam counts the squares in a 4 by 5 rectangle one by one. Kai multiplies the sides, 4 × 5. Who finds the right area?",
+        "options": [{"text": "Only Sam"}, {"text": "Only Kai"}, {"text": "Both of them"}],
+        "answer": 2,
+        "hints": [
+          "What is 4 × 5? How many squares would Sam count?",
+          "Counting and multiplying measure the same squares. Do the two answers match?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Tile a rectangle 6 units by 7 units. How many square units cover it?",
+        "a": 6,
+        "b": 7,
+        "op": "×",
+        "options": [13, 42, 48],
+        "answer": 42,
+        "picture": "block",
+        "hints": [
+          "How many rows are there, and how many squares are in each row?",
+          "Break it apart: find 6 × 5 and 6 × 2, then put them together."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You tiled rectangles and showed that multiplying the sides gives the area.",
+        "offscreen": "Find a rectangle at home, like a book or a box top. Measure its sides in inches and multiply to find its area."
+      }
+    ]
+  }
+}

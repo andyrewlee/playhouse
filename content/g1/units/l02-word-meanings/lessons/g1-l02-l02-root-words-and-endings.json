@@ -1,0 +1,126 @@
+{
+  "id": "g1-l02-l02",
+  "order": 2,
+  "title": "Root words and endings",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.1.4.c"],
+  "objective": "Your child finds the root word inside a longer word (look in looks, looked and looking) and knows that the endings s, ed and ing change the word only a little. Your child picks the form that fits a sentence: one person doing it now, already done, or happening right now.",
+  "objectiveChild": "I can find the root word and tell what the ending s, ed or ing adds.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "12 index cards or paper squares",
+    "Small sticky notes",
+    "A marker",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "root word", "meaning": "The main part of a word, the word you start with before anything is added: look is the root word of looking."},
+    {"word": "ending", "meaning": "Letters added to the end of a root word, like s, ed or ing."},
+    {"word": "ed", "meaning": "An ending that tells something already happened: I looked."},
+    {"word": "ing", "meaning": "An ending that tells something is going on: I am looking."}
+  ],
+  "prerequisites": ["g1-l02-l01"],
+  "checks": [
+    {
+      "id": "g1-l02-l02-c1",
+      "prompt": "Write jumping, helped and plays on paper. Say: 'Circle the root word in each one.'",
+      "lookFor": "jump, help and play circled, with the endings left out.",
+      "ifNotYet": "Play Root word snap for a few days: cover the ending with a finger and read the word that is left.",
+      "standards": ["L.1.4.c"],
+      "milestone": "Secure: all three root words found with no hint."
+    },
+    {
+      "id": "g1-l02-l02-c2",
+      "prompt": "Say: 'Finish these with the word look. My cat ___ out the window every day. Yesterday I ___ for my shoe. Right now I am ___ at you.'",
+      "lookFor": "looks; looked; looking.",
+      "ifNotYet": "Each day for a week, pick one action word and say the three sentences together with it (every day, yesterday, right now).",
+      "standards": ["L.1.4.c"],
+      "milestone": "Secure: all three forms right with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-l02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Root words and endings",
+        "instructions_parent": "Read each item aloud. Your child writes the answer in the box, blank or line, circles the word for 9, and tells you two sentences for 10.",
+        "items": [
+          {"type": "problem", "text": "What is the root word in kicking?", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "What is the root word in walked?", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "What is the root word in rains?", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "Fill in the right form of jump: The frog in Hana's pond ___ off its lily pad every day.", "answer": "none"},
+          {"type": "problem", "text": "Fill in the right form of look: Yesterday Diego ___ under his bed for his lost sock.", "answer": "none"},
+          {"type": "problem", "text": "Fill in the right form of play: Femi and I are ___ a card game right now.", "answer": "none"},
+          {"type": "problem", "text": "Fill in the right form of help: Ines ___ her grandpa water the plants every morning.", "answer": "none"},
+          {"type": "problem", "text": "Write all four words in the family of call.", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Which word does not belong in the family?", "choices": ["looks", "looked", "lock", "looking"]},
+          {"type": "oral", "text": "Tell a sentence about yesterday with an ed word, and a sentence about right now with an ing word."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Look is a root word. The endings s, ed and ing make new words from it.", "show": {"text": "look, looks, looked, looking"}},
+      {
+        "type": "choose",
+        "say": "What is the root word in jumping?",
+        "options": [{"text": "jump"}, {"text": "ing"}, {"text": "ping"}],
+        "answer": 0,
+        "hints": ["Cover the ending ing. What is left?", "Which choice is a word you can say on its own?"]
+      },
+      {
+        "type": "choose",
+        "say": "What is the root word in helped?",
+        "options": [{"text": "hel"}, {"text": "ed"}, {"text": "help"}],
+        "answer": 2,
+        "hints": ["Which ending is on helped?", "Take away the ed. What word is left?"]
+      },
+      {
+        "type": "sort",
+        "say": "Which root word is inside? Put each word with look or with play.",
+        "bins": [{"text": "look"}, {"text": "play"}],
+        "items": [
+          {"text": "looks", "bin": 0},
+          {"text": "playing", "bin": 1},
+          {"text": "looked", "bin": 0},
+          {"text": "plays", "bin": 1},
+          {"text": "looking", "bin": 0},
+          {"text": "played", "bin": 1}
+        ],
+        "hints": ["Read the start of each word. Does it start with look or with play?", "Cover the ending. Which root word is left?"]
+      },
+      {
+        "type": "choose",
+        "say": "Yesterday we ___ in the park.",
+        "options": [{"text": "play"}, {"text": "played"}, {"text": "playing"}],
+        "answer": 1,
+        "hints": ["Is this happening now, or did it already happen?", "Which ending tells us something already happened?"]
+      },
+      {
+        "type": "choose",
+        "say": "I am ___ for my shoe.",
+        "options": [{"text": "looked"}, {"text": "looks"}, {"text": "looking"}],
+        "answer": 2,
+        "hints": ["Which ending goes with I am, for something going on right now?", "Read the sentence with each word. Which one sounds right?"]
+      },
+      {
+        "type": "choose",
+        "say": "My dog ___ the ball every day.",
+        "options": [{"text": "kick"}, {"text": "kicks"}, {"text": "kicking"}],
+        "answer": 1,
+        "hints": ["Is it one dog, doing it again and again?", "Think of the dog runs. Which ending goes on the action for one dog?"]
+      },
+      {
+        "type": "order",
+        "say": "Build the word family: the root word first, then add s, then ed, then ing.",
+        "items": [{"text": "walk"}, {"text": "walks"}, {"text": "walked"}, {"text": "walking"}],
+        "hints": ["Which word has no ending at all?", "Which ending is the shortest, just one letter?"]
+      },
+      {"type": "done", "say": "You found the root words and the endings!", "offscreen": "Word families at play time: pick an action like jump or kick. Say a sentence with each form: I jump, the dog jumps, I jumped, I am jumping."}
+    ]
+  }
+}

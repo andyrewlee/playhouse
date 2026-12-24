@@ -1,0 +1,174 @@
+{
+  "id": "g2-m06-l07",
+  "order": 7,
+  "title": "Lengths on a number line",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.MD.B.6", "MP5"],
+  "objective": "Your child sees a number line as a ruler: points spaced equally, with each whole number shown as a length from 0. They draw number lines with equally spaced points, show a number as a length from 0, and show sums and differences within 100 as jumps forward and back (36 + 25: jump 2 tens to 56, then 5 ones to 61).",
+  "objectiveChild": "I can show numbers as lengths from 0 and add and subtract with jumps on a number line.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A 12-inch ruler",
+    "A long strip of paper, such as adding machine tape or sheets taped end to end",
+    "Crayons",
+    "Paper and a pencil",
+    "A small toy to hop along the line",
+    "Sticky notes",
+    "Number cards 1 to 6, two of each",
+    "Ribbon or string",
+    "Scissors"
+  ],
+  "vocabulary": [
+    {"word": "number line", "meaning": "A line with equally spaced points marked with numbers in order, like a ruler."},
+    {"word": "equally spaced", "meaning": "Every space between two marks is the same length."},
+    {"word": "jump", "meaning": "A move along the number line, forward to add or back to subtract."},
+    {"word": "distance", "meaning": "How far it is from one point to another."}
+  ],
+  "prerequisites": ["g2-m06-l06", "g2-m03-l03"],
+  "checks": [
+    {
+      "id": "g2-m06-l07-c1",
+      "prompt": "Draw a number line from 0 to 20 with equally spaced marks. Say: 'Show me 13 as a length on this number line.'",
+      "lookFor": "Your child colors or traces from 0 to 13 (not just circles the 13), and can say it is 13 spaces long.",
+      "ifNotYet": "Lay the ruler beside the number line. 'On a ruler, a 13-inch ribbon goes from 0 to 13. Where does a length of 13 go here?' Color one length a day from 0 for a week.",
+      "standards": ["2.MD.B.6"],
+      "milestone": "All checks right on one day, with the jumps drawn and the landing point said."
+    },
+    {
+      "id": "g2-m06-l07-c2",
+      "prompt": "Say: 'Show 45 + 30 on a number line. Where do you land?'",
+      "lookFor": "A start at 45, three jumps of 10 (or one jump of 30) forward, landing on 75.",
+      "ifNotYet": "Draw a number line by tens from 0 to 100 and hop a toy from 40 to 70 by tens. Then start at 45 and hop again. Do one tens jump a day for a week.",
+      "standards": ["2.MD.B.6"],
+      "milestone": "All checks right on one day, with the jumps drawn and the landing point said."
+    },
+    {
+      "id": "g2-m06-l07-c3",
+      "prompt": "Say: 'Show 62 - 27 on a number line. Where do you land?'",
+      "lookFor": "A start at 62, jumps back of 2 tens to 42 and then 7 ones (or 2 to 40 and 5 more) to 35, landing on 35.",
+      "ifNotYet": "Draw only the part of the line you need, from 30 to 70. Jump back the tens first, saying each landing point, then the ones. Practice with smaller numbers first, such as 32 - 7.",
+      "standards": ["2.MD.B.6"],
+      "milestone": "All checks right on one day, with the jumps drawn and the landing point said."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m06-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Lengths on a number line",
+        "instructions_parent": "Read each problem aloud if needed. Your child draws jumps on the number lines given, or draws an open number line in the work space with only the landing points, then writes where they land. Have a ruler on hand for problem 1.",
+        "items": [
+          {"type": "problem", "text": "Use the ruler to draw a number line from 0 to 10 with equally spaced marks. Color the length 7.", "answer": "space", "space": 0.9},
+          {"type": "problem", "text": "A number line counts by tens from 0 to 100. Which number is halfway between 40 and 60?", "answer": "box", "visual": {"kind": "number-line", "from": 0, "to": 100, "step": 10, "labels": "all", "blank": [50]}},
+          {"type": "problem", "text": "Show 8 + 6 on the number line. Where do you land?", "answer": "box", "visual": {"kind": "number-line", "from": 0, "to": 20, "step": 1, "labels": "all"}},
+          {"type": "problem", "text": "Kenji's block tower is 25 centimeters tall. Kenji adds 40 more centimeters of blocks. Show 25 + 40. Where do you land?", "answer": "box", "box_width": 2.2, "work": 0.55},
+          {"type": "problem", "text": "Show 37 + 26. Where do you land?", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "Show 90 - 40. Where do you land?", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "Show 53 - 18. Where do you land?", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "On a bike path, a bench is at the 29-meter mark and a water fountain is at the 64-meter mark. How far apart are they?", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "A ribbon is 46 inches long. Esperanza cuts off 20 inches. Show it on a number line. How long is the ribbon now?", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "Teddy drew a number line with marks at 0, 1 and 2 close together and marks at 3 and 4 far apart. What is wrong? How would you fix it?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A number line is like a ruler. The points are equally spaced, and each number is a length from 0.", "show": [{"text": "0"}, {"text": "equal spaces"}, {"text": "jumps"}]},
+      {
+        "type": "number-line",
+        "say": "These points are equally spaced, counting by tens. Which numbers are missing?",
+        "from": 0,
+        "to": 100,
+        "step": 10,
+        "missing": [30, 70],
+        "options": [30, 35, 70],
+        "hints": [
+          "Count by tens from 0 and point to each mark as you say it.",
+          "What comes after 20 when you count by tens? What comes after 60?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "These marks go by fives. Which numbers are missing?",
+        "from": 0,
+        "to": 50,
+        "step": 5,
+        "missing": [15, 40],
+        "options": [15, 40, 42],
+        "hints": [
+          "Count by fives from 0 and point to each mark.",
+          "What comes after 10 when you count by fives? What comes after 35?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "On a number line, how far is it from 0 to 9?",
+        "options": [{"text": "9 spaces"}, {"text": "10 spaces"}, {"text": "8 spaces"}],
+        "answer": 0,
+        "hints": [
+          "Count the spaces between the marks, not the marks.",
+          "Put your finger on 0. Jump one space at a time and count each jump until you reach 9."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Start at 36 on a number line. Jump forward 25: first the tens, then the ones. Where do you land?",
+        "a": 36,
+        "b": 25,
+        "op": "+",
+        "options": [51, 61, 71],
+        "answer": 61,
+        "hints": [
+          "Jump the tens first. Where do you land after 2 jumps of ten?",
+          "Now jump the 5 ones from there, one at a time."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Start at 74 on a number line. Jump back 30. Where do you land?",
+        "a": 74,
+        "b": 30,
+        "op": "-",
+        "options": [44, 47, 104],
+        "answer": 44,
+        "hints": [
+          "Are you jumping forward or back?",
+          "Jump back by tens: the first jump lands on 64. Keep going."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Lia jumps from 48 to 83 on a number line. How long is the jump?",
+        "a": 48,
+        "b": 35,
+        "op": "+",
+        "unknown": "b",
+        "options": [35, 45, 131],
+        "answer": 35,
+        "hints": [
+          "Jump to the next ten first: from 48 to 50.",
+          "Then count the tens from 50 to 80, then the ones to 83. Add up your jumps."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which jumps show 60 - 25 on a number line?",
+        "options": [{"text": "Start at 25 and jump back 60."}, {"text": "Start at 60 and jump forward 25."}, {"text": "Start at 60 and jump back 25."}],
+        "answer": 2,
+        "hints": [
+          "Where does a take-away start: at the first number or the second?",
+          "Taking away makes the number smaller. Which way do you jump?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You showed numbers as lengths and added and subtracted with jumps.",
+        "offscreen": "Draw a number line on a long strip of paper and hop a toy along it to show 25 + 30."
+      }
+    ]
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "id": "g1-m06-l01",
+  "order": 1,
+  "title": "What makes a shape that shape",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["1.G.A.1", "MP6"],
+  "objective": "Your child tells the features that make a shape what it is (a triangle is closed and has 3 straight sides) from the features that don't matter (color, size and which way it is turned). They use those features to name triangles, rectangles, squares, hexagons and circles, and to explain why a shape is or isn't one of them.",
+  "objectiveChild": "I can tell what makes a shape a triangle, and what doesn't matter.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "Paper shapes cut from colored paper or cereal boxes",
+    "Scissors",
+    "Crayons or markers",
+    "2 sheets of paper for sorting labels",
+    "An index card",
+    "A paper bag",
+    "10 dried beans",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "side", "meaning": "A straight line on the edge of a flat shape."},
+    {"word": "corner", "meaning": "A point where two sides meet."},
+    {"word": "closed", "meaning": "The lines join all the way around, with no gaps, so nothing could leak out."},
+    {"word": "attribute", "meaning": "Something about a shape, like how many sides it has or what color it is."}
+  ],
+  "prerequisites": ["k3-m04-l06"],
+  "checks": [
+    {
+      "id": "g1-m06-l01-c1",
+      "prompt": "Show a big red triangle pointing up and a small blue triangle turned upside down. Say: 'Are these both triangles? How do you know?'",
+      "lookFor": "Yes. Your child points to the 3 straight sides (or 3 corners) on each and says the color, size and turn don't change what shape it is.",
+      "ifNotYet": "Play Shape Judge (in this lesson's hands-on activities) with only triangles and not-triangles for a few days, asking 'Count the sides. Is it closed?' each time.",
+      "standards": ["1.G.A.1"],
+      "milestone": "All checks right on one day, with a reason that uses sides, corners or closed."
+    },
+    {
+      "id": "g1-m06-l01-c2",
+      "prompt": "Draw 3 straight lines that almost make a triangle but leave a gap at one corner. Say: 'Is this a triangle? Why or why not?'",
+      "lookFor": "No, because it is not closed. The lines have to join all the way around.",
+      "ifNotYet": "Draw a closed triangle and an open one side by side. Pretend to pour water into each: 'Which one would leak?' Then ask again with a new open shape.",
+      "standards": ["1.G.A.1"],
+      "milestone": "All checks right on one day, with a reason that uses sides, corners or closed."
+    },
+    {
+      "id": "g1-m06-l01-c3",
+      "prompt": "Show a green rectangle and a green triangle. Say: 'These are both green. Does that make them the same shape? What makes the rectangle a rectangle?'",
+      "lookFor": "No. Color doesn't matter. A rectangle is closed, with 4 straight sides and 4 square corners.",
+      "ifNotYet": "Sort the paper shapes by color, then sort them again by number of sides. Ask 'Which sort put the same shapes together?'",
+      "standards": ["1.G.A.1"],
+      "milestone": "All checks right on one day, with a reason that uses sides, corners or closed."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-m06-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "What makes a shape that shape",
+        "instructions_parent": "Read each problem aloud and keep the paper shapes nearby. Your child writes or circles each answer and draws in the boxes for 4 and 10. Help with spelling on the lines; the reason matters more than the writing.",
+        "items": [
+          {"type": "problem", "text": "How many straight sides does a triangle have?", "answer": "box"},
+          {"type": "choice", "text": "A triangle-shaped flag gets hung upside down. Is it still a triangle?", "choices": ["yes", "no"]},
+          {"type": "choice", "text": "Inés has a big blue square napkin and a small red square sticker. Are they both squares?", "choices": ["yes", "no"]},
+          {"type": "problem", "text": "Draw 3 lines with a gap at one corner. Is it a triangle? Circle: yes · no", "answer": "space", "space": 1.1},
+          {"type": "problem", "text": "How many corners does a rectangle have?", "answer": "box"},
+          {"type": "problem", "text": "What shape has no straight sides and no corners?", "answer": "box"},
+          {"type": "problem", "text": "Name two things that do not matter when you name a shape.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A honeycomb cell is closed and has 6 straight sides. What shape is it?", "answer": "box", "box_width": 2.2},
+          {"type": "problem", "text": "Tariq says a shape is a triangle because it is red like his triangle. Is that a good reason? What is a better reason?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Draw a triangle that looks very different from the ones on the table. Show why it is still a triangle.", "answer": "space", "space": 1.3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "A triangle is closed and has 3 straight sides. Any color, any size, any way it turns, it is still a triangle.", "show": [{"token": "triangle-red"}, {"token": "triangle-blue", "size": 0.5, "rotate": 180}, {"token": "triangle-green", "rotate": 90}]},
+      {
+        "type": "choose",
+        "say": "Tap every triangle.",
+        "options": [{"token": "triangle-red"}, {"token": "triangle-blue", "rotate": 180}, {"token": "square-green"}, {"token": "triangle-yellow", "size": 0.5}],
+        "answer": [0, 1, 3],
+        "hints": [
+          "Count the sides on each shape. Which ones have 3?",
+          "Turning a shape over or making it small does not change it. Does the upside down one still have 3 sides?"
+        ],
+        "praise": "You found every triangle, even the small one and the upside down one."
+      },
+      {
+        "type": "choose",
+        "say": "Which is true for every triangle?",
+        "options": [{"text": "It is red."}, {"text": "It points up."}, {"text": "It has 3 straight sides."}],
+        "answer": 2,
+        "hints": [
+          "Can a triangle be blue? Can a triangle be turned upside down?",
+          "Color and turning can change. What stays the same on every triangle?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Kim says a triangle turned upside down is not a triangle any more. Is Kim right?",
+        "options": [{"text": "Yes, Kim is right."}, {"text": "No, it still has 3 sides."}],
+        "answer": 1,
+        "hints": [
+          "Turn a paper triangle upside down. Count its sides now.",
+          "Did turning it take away a side or add a side?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Put each shape in its bin: triangle or not a triangle.",
+        "bins": [{"text": "Triangle"}, {"text": "Not a triangle"}],
+        "items": [
+          {"token": "triangle-purple", "bin": 0},
+          {"token": "circle-red", "bin": 1},
+          {"token": "triangle-orange", "rotate": 90, "bin": 0},
+          {"token": "hexagon-green", "bin": 1},
+          {"token": "rectangle-blue", "bin": 1}
+        ],
+        "hints": [
+          "For each shape, count the straight sides. Is it 3?",
+          "A circle has no straight sides. A hexagon has 6. Which bin do they go in?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which shape is closed, with 4 straight sides and 4 square corners?",
+        "options": [{"shape": "rectangle"}, {"shape": "triangle"}, {"shape": "circle"}],
+        "answer": 0,
+        "hints": [
+          "Count the sides on each shape. Which one has 4?",
+          "Look at the corners. Which shape has corners like the corner of a book?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the shape with no corners.",
+        "options": [{"shape": "circle"}, {"shape": "hexagon"}, {"shape": "triangle"}],
+        "answer": 0,
+        "hints": [
+          "A corner is where two straight sides meet. Run your finger around each shape.",
+          "Which shape is round all the way around?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You know what makes a shape that shape.",
+        "offscreen": "Go on a triangle hunt at home. For each one you find, count its sides and check that it is closed."
+      }
+    ]
+  }
+}

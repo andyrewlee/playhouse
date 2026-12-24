@@ -1,0 +1,110 @@
+{
+  "id": "g4-h04",
+  "number": 73,
+  "title": "A new government",
+  "theme": "How do you share power fairly? Try to run a club whose plan doesn't work, follow a burning river through all three branches, find five freedoms in one sentence, and write a letter that could change a rule.",
+  "lessons": ["g4-h04-l01", "g4-h04-l02", "g4-h04-l03", "g4-h04-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g4-h04-check-01",
+      "prompt": "Say: 'The Articles of Confederation were the country's first plan. What was one thing wrong with them, and how did the Constitution fix it?'",
+      "lookFor": "A real problem with its fix, such as Congress couldn't tax and now can, or all 13 had to agree and now three fourths is enough.",
+      "ifNotYet": "Revisit g4-h04-l01. Try one treehouse trouble a day under the old plan, then under the new one.",
+      "standards": ["D2.Civ.3.3-5"],
+      "lessons": ["g4-h04-l01"]
+    },
+    {
+      "id": "g4-h04-check-02",
+      "prompt": "Say: 'What are the three branches of government? Tell me the job of each one.'",
+      "lookFor": "Legislative makes laws, executive carries them out, judicial decides what they mean and settles cases. Plain names such as Congress, president and courts are fine.",
+      "ifNotYet": "Revisit g4-h04-l02. Sort six job cards each day, and draw the triangle from memory.",
+      "standards": ["D2.Civ.5.3-5"],
+      "lessons": ["g4-h04-l02"]
+    },
+    {
+      "id": "g4-h04-check-03",
+      "prompt": "Say: 'A storm knocks down trees across the whole state. What might the governor do? What might a mayor do? What might Congress do?'",
+      "lookFor": "The governor sends state help, the mayor directs the town's workers, and Congress could vote for money. Each acts at the right level.",
+      "ifNotYet": "Revisit g4-h04-l02. Ask 'Whose job is it: town, state or country?' about one thing you see each day.",
+      "standards": ["D2.Civ.1.3-5"],
+      "lessons": ["g4-h04-l02"]
+    },
+    {
+      "id": "g4-h04-check-04",
+      "prompt": "Say: 'The First Amendment is a rule. What freedoms does it protect? Now tell me a rule that gives people a responsibility.'",
+      "lookFor": "At least three of religion, speech, press, gathering and petition; and a rule such as jury duty or stopping at red lights.",
+      "ifNotYet": "Revisit g4-h04-l03. Count the five freedoms on your fingers each morning, and name a rule and its responsibility at supper.",
+      "standards": ["D2.Civ.4.3-5"],
+      "lessons": ["g4-h04-l03"]
+    },
+    {
+      "id": "g4-h04-check-05",
+      "prompt": "Say: 'A friend says: I don't need to vote or go to meetings when I grow up. Someone else will. What would you say?'",
+      "lookFor": "If everyone thinks so, a few people decide for all, or juries and elections stop working. Gives a reason or an example.",
+      "ifNotYet": "Revisit g4-h04-l03. Match each right to the thing somebody has to do so that it works.",
+      "standards": ["D2.Civ.2.3-5"],
+      "lessons": ["g4-h04-l03"]
+    },
+    {
+      "id": "g4-h04-check-06",
+      "prompt": "Say: 'How did the Americans with Disabilities Act change daily life? How did people get it passed?'",
+      "lookFor": "It opened jobs, buses and buildings to people with disabilities. People protested, met lawmakers, and Congress voted.",
+      "ifNotYet": "Revisit g4-h04-l04. Look for things the law changed on your next walk, and tell the story behind one.",
+      "standards": ["D2.Civ.12.3-5"],
+      "lessons": ["g4-h04-l04"]
+    },
+    {
+      "id": "g4-h04-check-07",
+      "prompt": "Say: 'Name one way people changed things long ago and one way people do it now. When would you use each?'",
+      "lookFor": "Two real tools, such as a boycott, a petition, a court case, a march or a letter, with what each is good for.",
+      "ifNotYet": "Revisit g4-h04-l04. Make cards for six tools and match each to a problem it would suit.",
+      "standards": ["D2.Civ.14.3-5"],
+      "lessons": ["g4-h04-l04"]
+    },
+    {
+      "id": "g4-h04-check-08",
+      "prompt": "Say: 'A town may ban cars on Main Street on Saturdays. A baker says no. A girl who rides a wheelchair says yes. What might each believe, and why?'",
+      "lookFor": "A belief and a reason from each life, such as losing customers who drive, and having safe room to move.",
+      "ifNotYet": "Revisit g4-h04-l04. Go back to the park cards and finish 'They want ____ because in their life ____.'",
+      "standards": ["D2.Civ.10.3-5"],
+      "lessons": ["g4-h04-l04"]
+    },
+    {
+      "id": "g4-h04-check-m1",
+      "prompt": "Say: 'Why do we have a constitution at all, and why does it split up power?'",
+      "lookFor": "It sets up who decides and what limits they have. Power is split so that no person or group can control everything.",
+      "ifNotYet": "Revisit g4-h04-l01 and g4-h04-l02. Share a snack by 'I cut, you choose', and link it to the branches.",
+      "standards": ["D2.Civ.3.3-5", "D2.Civ.5.3-5"],
+      "lessons": ["g4-h04-l01", "g4-h04-l02"]
+    },
+    {
+      "id": "g4-h04-check-m2",
+      "prompt": "Say: 'A city council makes a rule that no one may criticize the mayor. Which job is the council doing? What is wrong with the rule? Who could stop it?'",
+      "lookFor": "The council makes local laws. The rule breaks freedom of speech. A court could stop it, or voters could choose a new council.",
+      "ifNotYet": "Revisit g4-h04-l02 and g4-h04-l03. Move the coin around the triangle with this rule on it.",
+      "standards": ["D2.Civ.1.3-5", "D2.Civ.4.3-5"],
+      "lessons": ["g4-h04-l02", "g4-h04-l03"]
+    },
+    {
+      "id": "g4-h04-check-m3",
+      "prompt": "Say: 'Your street needs a crosswalk. Tell me three things people could do to get one. Why would it matter if nobody joined in?'",
+      "lookFor": "Three peaceful tools, such as a petition, a letter or speaking at a meeting. Leaders may not know or act if nobody takes part.",
+      "ifNotYet": "Revisit g4-h04-l03 and g4-h04-l04. Choose one real local problem and plan the first two steps together.",
+      "standards": ["D2.Civ.14.3-5", "D2.Civ.2.3-5"],
+      "lessons": ["g4-h04-l03", "g4-h04-l04"]
+    },
+    {
+      "id": "g4-h04-check-m4",
+      "prompt": "Say: 'When the disabilities law was being written, some business owners were worried. Why? How did that change the law?'",
+      "lookFor": "They thought changes would cost too much. The law said a business needn't make a change that was too hard or costly for it.",
+      "ifNotYet": "Revisit g4-h04-l04. Reread the paragraph about business owners, and ask what each side needed.",
+      "standards": ["D2.Civ.10.3-5", "D2.Civ.12.3-5"],
+      "lessons": ["g4-h04-l04"]
+    }
+  ]
+}

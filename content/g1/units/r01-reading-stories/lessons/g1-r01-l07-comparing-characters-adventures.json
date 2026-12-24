@@ -1,0 +1,185 @@
+{
+  "id": "g1-r01-l07",
+  "order": 7,
+  "title": "Comparing characters' adventures",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.1.9", "RL.1.3"],
+  "objective": "Your child compares and contrasts the adventures and experiences of characters in two stories: what is the same and what is different about where they are, what happens to them, how they feel and how things turn out. They use key details from both stories to back up each idea.",
+  "objectiveChild": "I can tell how two characters' adventures are the same and different.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The stories Lily and the Snow Friend and Jack and the Sand Castle in this lesson",
+    "A large sheet of paper for a same and different chart",
+    "Sticky notes",
+    "A pencil",
+    "An ice cube on a small plate",
+    "A spoonful of sugar or salt",
+    "A small cup",
+    "A spoon of water",
+    "12 index cards",
+    "Two pieces of yarn or string",
+    "Two picture books with one main character each",
+    "Crayons"
+  ],
+  "vocabulary": [
+    {"word": "compare", "meaning": "Tell how two things are the same."},
+    {"word": "contrast", "meaning": "Tell how two things are different."},
+    {"word": "adventure", "meaning": "Something exciting or new that happens to a character."},
+    {"word": "experience", "meaning": "Something that happens to you and how you feel about it."}
+  ],
+  "prerequisites": ["g1-r01-l06", "g1-r01-l03", "k3-r02-l05"],
+  "checks": [
+    {
+      "id": "g1-r01-l07-c1",
+      "prompt": "Ask: 'Tell me two ways Lily's and Jack's adventures are the same.'",
+      "lookFor": "Two real likenesses, such as 'They both built something outside with a grown-up', 'Nature wrecked both things' or 'They were both upset and then smiled.'",
+      "ifNotYet": "Ask about one part at a time: 'What did Lily build? What did Jack build? What happened to both of them?'",
+      "standards": ["RL.1.9"],
+      "milestone": "Gives 2 ways the same and 2 ways different, each with a detail from the stories."
+    },
+    {
+      "id": "g1-r01-l07-c2",
+      "prompt": "Ask: 'Tell me two ways their adventures are different. What in the stories tells you?'",
+      "lookFor": "Two real differences with details, such as 'Lily was in the cold snow and Jack was at the hot beach' or 'The sun melted the snowman, but a wave washed the castle away.'",
+      "ifNotYet": "Hold up the chart and ask about one row: 'Where was Lily? Where was Jack? Same or different?'",
+      "standards": ["RL.1.9", "RL.1.3"],
+      "milestone": "Gives 2 ways the same and 2 ways different, each with a detail from the stories."
+    },
+    {
+      "id": "g1-r01-l07-c3",
+      "prompt": "Ask: 'How did Jack feel when the wave came? What did he do that shows it?'",
+      "lookFor": "Upset or mad, because he stomped and said it was his best castle ever.",
+      "ifNotYet": "Reread the wave part and ask: 'What did Jack do with his feet? What did he say?'",
+      "standards": ["RL.1.3"],
+      "milestone": "Describes a character's feeling with a detail from the story."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-r01-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Comparing characters' adventures",
+        "instructions_parent": "Reread both stories together, taking turns by paragraph. Then read each question aloud. Your child writes a word or two for each child (or tells you and you write it), answers 8 and 9 out loud, and draws for 10.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Where does Lily's story happen? Where does Jack's?\nLily: ______ Jack: ______", "answer": "none"},
+          {"type": "problem", "text": "What did each child build?\nLily: ______ Jack: ______", "answer": "none"},
+          {"type": "problem", "text": "Who helped each child?\nLily: ______ Jack: ______", "answer": "none"},
+          {"type": "problem", "text": "What made Lily's snowman disappear? What made Jack's castle disappear?\nLily: ______ Jack: ______", "answer": "none"},
+          {"type": "problem", "text": "How did Lily show she was upset? How did Jack?\nLily: ______ Jack: ______", "answer": "none"},
+          {"type": "problem", "text": "What did Lily and Dad do to remember Mr. Frost?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Amira's sand castle got washed away too. What did Jack and Mom do that Amira could try?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Rafael asks how the stories are alike. Tell him one way, using \"both\"."},
+          {"type": "oral", "text": "Noor says the stories are exactly the same. Tell her one difference, using \"but\"."},
+          {"type": "problem", "text": "Dev is making a poster of both stories. Draw Lily and Jack side by side at the end. Tell what is the same.", "answer": "space", "space": 1.8}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Lily and the Snow Friend and Jack and the Sand Castle together before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Two stories, two adventures. What is the same? What is different?",
+        "show": [{"picture": "snowman", "text": "Lily"}, {"picture": "beach", "text": "Jack"}]
+      },
+      {
+        "type": "choose",
+        "say": "What did Lily and Jack both do at the start of their stories?",
+        "options": [
+          {"text": "Went to school"},
+          {"text": "Built something outside"},
+          {"text": "Baked cookies"}
+        ],
+        "answer": 1,
+        "hints": [
+          "What did Lily make in the yard?",
+          "Lily made a snowman. What did Jack make at the beach? What is the same?"
+        ],
+        "praise": "Yes! They both built something outside."
+      },
+      {
+        "type": "choose",
+        "say": "How are the settings different?",
+        "options": [
+          {"text": "Lily is in a snowy yard. Jack is at a hot beach."},
+          {"text": "They are both at the beach."},
+          {"text": "They are both in a snowy yard."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Where did Lily build Mr. Frost?",
+          "Was Jack's day cold and snowy or hot and sandy?"
+        ],
+        "praise": "Right. Winter in the yard and summer at the beach."
+      },
+      {
+        "type": "sort",
+        "say": "Did it happen to Lily or to Jack? Sort them.",
+        "bins": [{"picture": "snowman", "text": "Lily"}, {"picture": "beach", "text": "Jack"}],
+        "items": [
+          {"text": "cold, squeaky snow", "bin": 0},
+          {"text": "a seashell flag", "bin": 1},
+          {"text": "The sun melted it.", "bin": 0},
+          {"text": "A wave washed it away.", "bin": 1},
+          {"text": "kept a snowball in the freezer", "bin": 0},
+          {"text": "drew a picture of it", "bin": 1}
+        ],
+        "hints": [
+          "Is it about snow and winter, or sand and the sea?",
+          "Lily had snow and the sun. Jack had sand and the waves. Where does this card go?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Lily cried. Jack stomped. How did both of them feel when the thing they built was gone?",
+        "options": [{"text": "sleepy"}, {"text": "silly"}, {"text": "upset"}],
+        "answer": 2,
+        "hints": [
+          "Do people cry or stomp when they feel happy?",
+          "Lily wanted Mr. Frost to stay forever. Jack said it was his best castle. How did they feel when it was gone?"
+        ],
+        "praise": "Yes, both were upset. Their feelings were the same, but they showed them in different ways."
+      },
+      {
+        "type": "choose",
+        "say": "What is the same about how both stories end?",
+        "options": [
+          {"text": "The child builds it again."},
+          {"text": "A grown-up has an idea, and the child smiles."},
+          {"text": "They go inside to sleep."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Who helped Lily at the end? Who helped Jack?",
+          "Dad had an idea. Mom had an idea. How did each child look at the very end?"
+        ],
+        "praise": "Right. A grown-up helped, and both children smiled."
+      },
+      {
+        "type": "choose",
+        "say": "How are the endings different?",
+        "options": [
+          {"text": "Lily froze a snowball. Jack drew a picture."},
+          {"text": "Both drew pictures."},
+          {"text": "Both froze snowballs."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Where did Lily and Dad put the small snowball?",
+          "What did Jack hang on his wall?"
+        ],
+        "praise": "Yes. Different ways to remember what they made."
+      },
+      {
+        "type": "done",
+        "say": "You compared two characters' adventures!",
+        "offscreen": "Think of two stories you know. Tell a grown-up one way the characters are the same and one way they are different."
+      }
+    ]
+  }
+}

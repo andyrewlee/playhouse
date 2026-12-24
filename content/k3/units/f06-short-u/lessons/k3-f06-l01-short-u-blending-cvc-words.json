@@ -1,0 +1,312 @@
+{
+  "id": "k3-f06-l01",
+  "order": 1,
+  "title": "Short u: blending CVC words",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 16,
+  "standards": ["RF.K.3.b", "RF.K.2.d"],
+  "objective": "Your child links the letter u to its short sound /u/ (as in up and umbrella), hears /u/ in the middle of spoken words, and blends three sounds into short u words such as sun, bug, cup and rug.",
+  "objectiveChild": "I can say the /u/ sound and blend it into words like sun and bug.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Letter tiles (u, o, a, i, s, n, b, g, c, p, r, m, t, h, d, l)",
+    "Picture cards: sun, cup, rug, mug, nut",
+    "Alphabet and sound chart",
+    "A cap",
+    "A jar lid",
+    "A small pot",
+    "A cup",
+    "A dish towel",
+    "An umbrella (or a picture of one)",
+    "A toy car for driving over letters",
+    "Paper",
+    "12 index cards",
+    "A marker",
+    "A jar or bowl for each player",
+    "Sticky notes"
+  ],
+  "manipulatives": ["k3-pr-letter-tiles", "k3-pr-picture-cards", "k3-pr-alphabet-chart"],
+  "vocabulary": [
+    {
+      "word": "short u",
+      "meaning": "The sound u makes in sun and bug: /u/, like 'uh' when you're thinking."
+    },
+    {"word": "vowel", "meaning": "A voice letter. Now we know four: a, i, o and u."},
+    {"word": "blend", "meaning": "Push the sounds together so they make a word."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f06-l01-c1",
+      "prompt": "Show the u tile. 'What sound does this letter make?'",
+      "lookFor": "/u/ (short, as in umbrella)",
+      "ifNotYet": "One more day of driving the car over stretchy-start short u words and o-or-u swaps, then recheck.",
+      "standards": ["RF.K.3.b", "RF.K.2.d"],
+      "milestone": "4 of 4, or 3 of 4 with a quick self-correction, on two different days."
+    },
+    {
+      "id": "k3-f06-l01-c2",
+      "prompt": "Say: 'What's the middle sound in rug?'",
+      "lookFor": "/u/",
+      "ifNotYet": "One more day of driving the car over stretchy-start short u words and o-or-u swaps, then recheck.",
+      "standards": ["RF.K.3.b", "RF.K.2.d"],
+      "milestone": "4 of 4, or 3 of 4 with a quick self-correction, on two different days."
+    },
+    {
+      "id": "k3-f06-l01-c3",
+      "prompt": "Show 'cup'. 'Read it.'",
+      "lookFor": "cup",
+      "ifNotYet": "One more day of driving the car over stretchy-start short u words and o-or-u swaps, then recheck.",
+      "standards": ["RF.K.3.b", "RF.K.2.d"],
+      "milestone": "4 of 4, or 3 of 4 with a quick self-correction, on two different days."
+    },
+    {
+      "id": "k3-f06-l01-c4",
+      "prompt": "Show 'hut' and 'hot'. 'Read both.'",
+      "lookFor": "hut, hot",
+      "ifNotYet": "One more day of driving the car over stretchy-start short u words and o-or-u swaps, then recheck.",
+      "standards": ["RF.K.3.b", "RF.K.2.d"],
+      "milestone": "4 of 4, or 3 of 4 with a quick self-correction, on two different days."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f06-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Short u Detective",
+        "instructions_parent": "Read each direction to your child. For the word boxes, say the picture's name slowly and they write one letter in each box. They read the matching words and the sentence by themselves. Help only by pointing to a letter and asking 'What sound?'",
+        "items": [
+          {
+            "type": "trace-write",
+            "glyphs": ["u", "u", "u", "u"],
+            "prompt": "Trace u: down, around, up, and down again. Say /u/ each time."
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the pictures with /u/ in the middle.",
+            "pictures": ["sun", "dog", "cup", "pig", "rug", "cat"]
+          },
+          {"type": "word-boxes", "picture": "bug", "boxes": 3},
+          {"type": "word-boxes", "picture": "sun", "boxes": 3},
+          {
+            "type": "match-lines",
+            "prompt": "Read the word. Draw a line to its picture.",
+            "left": ["mug", "nut", "bus"],
+            "right": ["pic:bus", "pic:mug", "pic:nut"]
+          },
+          {
+            "type": "read-sentence",
+            "sentence": "I see a bug in the sun.",
+            "prompt": "Read it. Draw it."
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-letter-tiles", "k3-pr-picture-cards", "k3-pr-alphabet-chart"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Look at the middle letter. Read the word and tap its picture.",
+        "word": "map",
+        "options": [{"picture": "mop"}, {"picture": "map"}, {"picture": "mug"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Look at the middle letter. Read the word and tap its picture.",
+        "word": "mop",
+        "options": [{"picture": "map"}, {"picture": "mug"}, {"picture": "mop"}],
+        "answer": 2,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen for the /u/ sound in the middle. Which one has /u/? /u/ Which one has /u/ in the middle?",
+        "options": [{"picture": "sun"}, {"picture": "dog"}, {"picture": "pig"}],
+        "answer": 0,
+        "phoneme": "u",
+        "hints": [
+          "Say each picture name like a stretchy snake. What sound is in the middle?",
+          "Which picture has the same middle sound as the one you heard?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/u/ Which one has /u/ in the middle?",
+        "options": [{"picture": "cat"}, {"picture": "cup"}, {"picture": "lid"}],
+        "answer": 1,
+        "phoneme": "u",
+        "hints": [
+          "Say each picture name like a stretchy snake. What sound is in the middle?",
+          "Which picture has the same middle sound as the one you heard?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/u/ Which one has /u/ in the middle?",
+        "options": [{"picture": "pot"}, {"picture": "fin"}, {"picture": "bug"}],
+        "answer": 2,
+        "phoneme": "u",
+        "hints": [
+          "Say each picture name like a stretchy snake. What sound is in the middle?",
+          "Which picture has the same middle sound as the one you heard?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/u/ Which one has /u/ in the middle?",
+        "options": [{"picture": "rug"}, {"picture": "map"}, {"picture": "log"}],
+        "answer": 0,
+        "phoneme": "u",
+        "hints": [
+          "Say each picture name like a stretchy snake. What sound is in the middle?",
+          "Which picture has the same middle sound as the one you heard?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the sounds. Push them together. Tap the picture.",
+        "parts": ["s", "u", "n"],
+        "options": [{"picture": "sun"}, {"picture": "sit"}, {"picture": "six"}],
+        "answer": 0,
+        "hints": [
+          "Listen again. What sound do you hear first? Which pictures start that way?",
+          "Now say the sounds faster and faster, with no stops. Which word do they make?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the sounds. Push them together. Tap the picture.",
+        "parts": ["b", "u", "g"],
+        "options": [{"picture": "bag"}, {"picture": "bed"}, {"picture": "bug"}],
+        "answer": 2,
+        "hints": [
+          "Listen again. What sound do you hear first? Which pictures start that way?",
+          "Now say the sounds faster and faster, with no stops. Which word do they make?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the sounds. Push them together. Tap the picture.",
+        "parts": ["m", "u", "g"],
+        "options": [{"picture": "mop"}, {"picture": "mug"}, {"picture": "map"}],
+        "answer": 1,
+        "hints": [
+          "Listen again. What sound do you hear first? Which pictures start that way?",
+          "Now say the sounds faster and faster, with no stops. Which word do they make?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the sounds. Push them together. Tap the picture.",
+        "parts": ["n", "u", "t"],
+        "options": [{"picture": "net"}, {"picture": "nut"}, {"picture": "nap"}],
+        "answer": 1,
+        "hints": [
+          "Listen again. What sound do you hear first? Which pictures start that way?",
+          "Now say the sounds faster and faster, with no stops. Which word do they make?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Say the word slowly. Drag a letter for each sound. Make the word sun.",
+        "word": "sun",
+        "letters": ["s", "u", "n", "o"],
+        "hints": [
+          "Say sun slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of sun? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word cup.",
+        "word": "cup",
+        "letters": ["c", "u", "p", "a"],
+        "hints": [
+          "Say cup slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of cup? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word bug.",
+        "word": "bug",
+        "letters": ["b", "u", "g", "o", "d"],
+        "hints": [
+          "Say bug slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of bug? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word sound by sound. Then tap its picture.",
+        "word": "cup",
+        "options": [{"picture": "cap"}, {"picture": "cup"}, {"picture": "cot"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word sound by sound. Then tap its picture.",
+        "word": "rug",
+        "options": [{"picture": "rug"}, {"picture": "rat"}, {"picture": "ram"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word sound by sound. Then tap its picture.",
+        "word": "hut",
+        "options": [{"picture": "hat"}, {"picture": "hot"}, {"picture": "hut"}],
+        "answer": 2,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Quick check: read the word sound by sound. Tap its picture.",
+        "word": "bus",
+        "options": [{"picture": "bus"}, {"picture": "bat"}, {"picture": "box"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Quick check: read the word sound by sound. Tap its picture.",
+        "word": "tub",
+        "options": [{"picture": "top"}, {"picture": "tub"}, {"picture": "tag"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Bug Hunt: Hide the word cards around the room as 'bugs'. Your child finds one, reads it, and if it has /u/ they say 'Got a bug!' and keeps it. Words without /u/ get set free."
+      }
+    ]
+  }
+}

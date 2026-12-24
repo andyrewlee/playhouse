@@ -1,0 +1,3 @@
+[install]
+# Only install package versions that have been public for at least a day, as checkfu does.
+minimumReleaseAge = 86400

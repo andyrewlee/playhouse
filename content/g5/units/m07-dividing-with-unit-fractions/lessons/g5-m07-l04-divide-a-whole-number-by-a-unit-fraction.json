@@ -1,0 +1,155 @@
+{
+  "id": "g5-m07-l04",
+  "order": 4,
+  "title": "Divide a whole number by a unit fraction",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.NF.B.7.b", "MP7"],
+  "objective": "Your child computes a whole number divided by a unit fraction, such as 4 ÷ (1/5) = 20, by seeing that each whole holds 5 fifths, so 4 wholes hold 4 × 5 = 20. They check each quotient with the related multiplication: 20 × (1/5) = 20/5 = 4. They tell this division apart from dividing by a whole number and from taking a fraction of a number.",
+  "objectiveChild": "I can divide a whole number by a unit fraction and check my answer with multiplication.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "3 one-dollar bills or paper slips marked $1",
+    "12 quarters",
+    "10 dimes",
+    "2 half-dollars or paper circles marked 50",
+    "A stuffed animal",
+    "3 dice",
+    "A pad of 3-inch sticky notes",
+    "A tape measure",
+    "Index cards",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "quotient", "meaning": "The answer to a division. In 4 ÷ (1/5) = 20, the quotient is 20."},
+    {"word": "related multiplication", "meaning": "The multiplication that checks a division. 4 ÷ (1/5) = 20 goes with 20 × (1/5) = 4."},
+    {"word": "unit fraction", "meaning": "A fraction with 1 on top, such as 1/5. Its denominator tells how many fit in one whole."},
+    {"word": "estimate", "meaning": "A close guess you can make quickly, such as 'more than 4' or 'about 20', to see whether an answer makes sense."}
+  ],
+  "prerequisites": ["g5-m07-l03", "g5-m07-l02"],
+  "checks": [
+    {
+      "id": "g5-m07-l04-c1",
+      "prompt": "Write 7 ÷ (1/3) on paper. Say: 'Find the quotient, then prove it with multiplication.'",
+      "lookFor": "21, because each whole holds 3 thirds and 7 × 3 = 21, checked with 21 × (1/3) = 21/3 = 7.",
+      "ifNotYet": "Ask 'How many thirds fit in 1? In 2?' and build a table of wholes and thirds together up to 7. Then write the check. Ask again on a new day with 5 ÷ (1/4).",
+      "standards": ["5.NF.B.7.b"],
+      "milestone": "All checks right on one day, each quotient with its multiplication check."
+    },
+    {
+      "id": "g5-m07-l04-c2",
+      "prompt": "Write 6 ÷ (1/2), 6 ÷ 2 and (1/2) × 6 on paper. Say: 'Find all three. Why are they different?'",
+      "lookFor": "12, 3 and 3. 6 ÷ (1/2) asks how many halves fit in 6; 6 ÷ 2 and half of 6 both split 6 into 2 equal parts.",
+      "ifNotYet": "Say each one as a question: 'How many halves fit in 6?', 'How many 2s fit in 6?', 'What is half of 6?' Draw 6 strips and answer each question on them. Ask again on a new day.",
+      "standards": ["5.NF.B.7.b"],
+      "milestone": "All checks right on one day, each quotient with its multiplication check."
+    },
+    {
+      "id": "g5-m07-l04-c3",
+      "prompt": "Say: 'Teddy says 5 ÷ (1/2) = 2 1/2. Check Teddy's answer with multiplication. Is Teddy right?'",
+      "lookFor": "No. 2 1/2 × (1/2) = 1 1/4, not 5. The quotient is 10, because 10 × (1/2) = 5.",
+      "ifNotYet": "Ask 'How many halves fit in 1? In 5?' Count halves on 5 strips. Then show that 10 halves make 5 wholes. Ask again on a new day.",
+      "standards": ["5.NF.B.7.b"],
+      "milestone": "All checks right on one day, each quotient with its multiplication check."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m07-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Divide a whole number by a unit fraction",
+        "instructions_parent": "Your child writes each quotient, then fills in the multiplication that checks it. For problem 10 they check Ingrid's answer and explain on the lines.",
+        "items": [
+          {"type": "equation", "expression": "2 ÷ (1/4) = ___   because   ___ × (1/4) = 2", "text": "How many quarters make $2?"},
+          {"type": "equation", "expression": "3 ÷ (1/5) = ___   because   ___ × (1/5) = 3"},
+          {"type": "equation", "expression": "5 ÷ (1/3) = ___   because   ___ × (1/3) = 5"},
+          {"type": "equation", "expression": "8 ÷ (1/2) = ___   because   ___ × (1/2) = 8", "text": "Ravi's swim school books 1/2-hour lessons. How many lessons fit in 8 hours of pool time?"},
+          {"type": "equation", "expression": "6 ÷ (1/6) = ___   because   ___ × (1/6) = 6"},
+          {"type": "equation", "expression": "7 ÷ (1/10) = ___   because   ___ × (1/10) = 7", "text": "How many dimes make $7?"},
+          {"type": "equation", "expression": "9 ÷ (1/8) = ___   because   ___ × (1/8) = 9"},
+          {"type": "equation", "expression": "12 ÷ (1/3) = ___   because   ___ × (1/3) = 12", "text": "Ingrid cuts 12 feet of wood into 1/3-foot blocks (4 inches each) for a toddler's block set. How many blocks?"},
+          {"type": "equation", "expressions": ["8 ÷ (1/4) = ___", "8 ÷ 4 = ___", "(1/4) × 8 = ___"], "text": "Find all three."},
+          {"type": "problem", "text": "Ingrid says 3 ÷ (1/6) = 1/2, because 3 out of 6 is a half. Check Ingrid's answer with multiplication and explain.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "4 ÷ (1/5) asks how many fifths fit in 4. Each whole holds 5 fifths, so 4 × 5 = 20. Check: 20 × (1/5) = 20/5 = 4.", "show": [{"text": "4 ÷ (1/5) = 20"}, {"text": "20 × (1/5) = 4"}]},
+      {
+        "type": "equation",
+        "say": "Each whole holds 8 eighths. How many eighths fit in 6 wholes?",
+        "a": 6,
+        "b": 8,
+        "op": "×",
+        "options": [14, 48, 68],
+        "answer": 48,
+        "hints": [
+          "Count by 8 for each whole: 8, 16, 24... How far do you go?",
+          "There are 6 wholes with 8 eighths in each. Multiply 6 by 8."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which multiplication checks that 7 ÷ (1/3) = 21?",
+        "options": [{"text": "21 × (1/3) = 7"}, {"text": "7 × (1/3) = 7/3"}, {"text": "21 × 3 = 63"}],
+        "answer": 0,
+        "hints": [
+          "The division asks: how many thirds make 7?",
+          "Multiply the quotient by the divisor. Do you get back to 7?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "9 ÷ (1/4) = ?",
+        "options": [{"text": "13"}, {"text": "36"}, {"text": "9/4"}],
+        "answer": 1,
+        "hints": [
+          "How many fourths fit in one whole?",
+          "There are 9 wholes. Multiply 9 by the fourths in each whole."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy says 5 ÷ (1/2) = 2 1/2, because Teddy cut 5 in half. Is Teddy right?",
+        "options": [{"text": "No, the quotient is 10"}, {"text": "Yes, the quotient is 2 1/2"}],
+        "answer": 0,
+        "hints": [
+          "5 ÷ (1/2) asks how many halves fit in 5. Could that be fewer than 5?",
+          "Check: is 2 1/2 halves the same as 5?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is greater, 3 ÷ (1/6) or 3 × (1/6)?",
+        "options": [{"text": "3 × (1/6)"}, {"text": "3 ÷ (1/6)"}, {"text": "They are equal"}],
+        "answer": 1,
+        "hints": [
+          "3 × (1/6) is 3 sixths. Is that more or less than 1?",
+          "3 ÷ (1/6) asks how many sixths fit in 3. Is that more or less than 1?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Each whole holds 10 tenths. How many tenths fit in 10 wholes?",
+        "a": 10,
+        "b": 10,
+        "op": "×",
+        "options": [1, 20, 100],
+        "answer": 100,
+        "hints": [
+          "Count by 10 for each whole: 10, 20, 30... How far do you go?",
+          "There are 10 wholes with 10 tenths in each. Multiply, don't add."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You divided whole numbers by unit fractions and checked each quotient with multiplication.",
+        "offscreen": "Ask a grown-up: how many 1/4 hours are in 3 hours? Then check with a clock: 15 minutes is 1/4 hour."
+      }
+    ]
+  }
+}

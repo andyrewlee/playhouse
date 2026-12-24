@@ -1,0 +1,359 @@
+{
+  "id": "k3-f01-l02",
+  "order": 2,
+  "title": "Letter sounds: consonants",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 1,
+  "standards": ["RF.K.3.a", "PK.CS"],
+  "objective": "Your child looks at any consonant letter and says its main sound, clearly and without an extra 'uh' (m says /mmm/, not 'muh'). They can also pick the letter that a word starts with when they hear the first sound.",
+  "objectiveChild": "I can say the sound each consonant letter makes.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Lowercase letter cards (consonants only)",
+    "Alphabet and sound chart (from lesson 1, with your check marks)",
+    "Picture cards for sounds",
+    "A small plate with a cracker, a grape and a banana slice",
+    "A tissue",
+    "Tape",
+    "A small bag or pillowcase with 8 small objects that start with b, c, m or s",
+    "Chalk, or 6 paper squares and tape"
+  ],
+  "manipulatives": ["k3-pr-letter-cards", "k3-pr-alphabet-chart", "k3-pr-picture-cards"],
+  "vocabulary": [
+    {"word": "sound", "meaning": "What a letter says when we read. M says /mmm/."},
+    {"word": "consonant", "meaning": "Most of the letters. Not a, e, i, o or u."},
+    {
+      "word": "first sound",
+      "meaning": "The sound at the very start of a word. Sun starts with /sss/."
+    }
+  ],
+  "checks": [
+    {
+      "id": "k3-f01-l02-c1",
+      "prompt": "Show the letter m. 'What sound does it make?'",
+      "lookFor": "/mmm/ (no 'uh')",
+      "ifNotYet": "Needs more time: if your child knows fewer than 15 consonant sounds, add a third day, and then keep 5 minutes of sound flash plus 'I spy' every day through F01 and F02, 3 to 5 new sounds at a time. They need about 8 to 10 solid sounds, including m, s, t, p, n and c, before blending in F03 feels good. Recheck at the end of F01.",
+      "standards": ["RF.K.3.a", "PK.CS"],
+      "milestone": "4 of 5 correct, said as sounds, not letter names. Use the full 21-card flash from day 2 to decide whether to move faster or spend more time."
+    },
+    {
+      "id": "k3-f01-l02-c2",
+      "prompt": "Show the letter d. 'What sound?'",
+      "lookFor": "/d/",
+      "ifNotYet": "Needs more time: if your child knows fewer than 15 consonant sounds, add a third day, and then keep 5 minutes of sound flash plus 'I spy' every day through F01 and F02, 3 to 5 new sounds at a time. They need about 8 to 10 solid sounds, including m, s, t, p, n and c, before blending in F03 feels good. Recheck at the end of F01.",
+      "standards": ["RF.K.3.a", "PK.CS"],
+      "milestone": "4 of 5 correct, said as sounds, not letter names. Use the full 21-card flash from day 2 to decide whether to move faster or spend more time."
+    },
+    {
+      "id": "k3-f01-l02-c3",
+      "prompt": "Show the letter h. 'What sound?'",
+      "lookFor": "/h/",
+      "ifNotYet": "Needs more time: if your child knows fewer than 15 consonant sounds, add a third day, and then keep 5 minutes of sound flash plus 'I spy' every day through F01 and F02, 3 to 5 new sounds at a time. They need about 8 to 10 solid sounds, including m, s, t, p, n and c, before blending in F03 feels good. Recheck at the end of F01.",
+      "standards": ["RF.K.3.a", "PK.CS"],
+      "milestone": "4 of 5 correct, said as sounds, not letter names. Use the full 21-card flash from day 2 to decide whether to move faster or spend more time."
+    },
+    {
+      "id": "k3-f01-l02-c4",
+      "prompt": "'What is the first sound in fish?'",
+      "lookFor": "/f/",
+      "ifNotYet": "Needs more time: if your child knows fewer than 15 consonant sounds, add a third day, and then keep 5 minutes of sound flash plus 'I spy' every day through F01 and F02, 3 to 5 new sounds at a time. They need about 8 to 10 solid sounds, including m, s, t, p, n and c, before blending in F03 feels good. Recheck at the end of F01.",
+      "standards": ["RF.K.3.a", "PK.CS"],
+      "milestone": "4 of 5 correct, said as sounds, not letter names. Use the full 21-card flash from day 2 to decide whether to move faster or spend more time."
+    },
+    {
+      "id": "k3-f01-l02-c5",
+      "prompt": "Lay out cards b, p, t. 'Which letter does pig start with?'",
+      "lookFor": "p",
+      "ifNotYet": "Needs more time: if your child knows fewer than 15 consonant sounds, add a third day, and then keep 5 minutes of sound flash plus 'I spy' every day through F01 and F02, 3 to 5 new sounds at a time. They need about 8 to 10 solid sounds, including m, s, t, p, n and c, before blending in F03 feels good. Recheck at the end of F01.",
+      "standards": ["RF.K.3.a", "PK.CS"],
+      "milestone": "4 of 5 correct, said as sounds, not letter names. Use the full 21-card flash from day 2 to decide whether to move faster or spend more time."
+    },
+    {
+      "id": "k3-f01-l02-c6",
+      "prompt": "Bonus, not counted in the mastery rule: 'The robot says muffin starts with /s/, because it is round and yellow like the sun.' Is the robot right? How do you know?",
+      "lookFor": "No. Muffin starts with /m/. The robot looked at the color and shape, not the first sound.",
+      "ifNotYet": "Needs more time: if your child knows fewer than 15 consonant sounds, add a third day, and then keep 5 minutes of sound flash plus 'I spy' every day through F01 and F02, 3 to 5 new sounds at a time. They need about 8 to 10 solid sounds, including m, s, t, p, n and c, before blending in F03 feels good. Recheck at the end of F01.",
+      "standards": ["PK.CS", "RF.K.3.a"],
+      "milestone": "4 of 5 correct, said as sounds, not letter names. Use the full 21-card flash from day 2 to decide whether to move faster or spend more time."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Sound Detective: Consonants",
+        "instructions_parent": "Read each direction to your child and name every picture first, so they know what each one is. They listen for the first sound. For the matching rows they draw a line from each letter to a picture that starts with its sound. For the cut and sort, they say each picture's name and its first sound before they glue it.",
+        "items": [
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the pictures that start with /b/.",
+            "pictures": ["ball", "sun", "bat", "bus", "fish"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the pictures that start with /m/.",
+            "pictures": ["moon", "monkey", "dog", "mouse", "kite"]
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Draw a line from each letter to a picture that starts with its sound.",
+            "left": ["s", "t", "d", "h"],
+            "right": ["pic:dog", "pic:hat", "pic:sun", "pic:tiger"]
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Draw a line from each letter to a picture that starts with its sound.",
+            "left": ["f", "l", "v", "w"],
+            "right": ["pic:van", "pic:web", "pic:fish", "pic:lion"]
+          },
+          {
+            "type": "cut-sort",
+            "prompt": "Cut out the pictures. Glue each one under the letter for its first sound.",
+            "categories": ["p", "n", "r"],
+            "cards": [
+              {"picture": "pig"},
+              {"picture": "nose"},
+              {"picture": "rabbit"},
+              {"picture": "pan"},
+              {"picture": "net"},
+              {"picture": "rocket"}
+            ]
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-letter-cards", "k3-pr-alphabet-chart", "k3-pr-picture-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Listen to the letter name. Tap that letter. Tap small b.",
+        "options": [{"letter": "d"}, {"letter": "b"}, {"letter": "p"}],
+        "answer": 1,
+        "hints": [
+          "Look closely at each letter. Which ones could it be?",
+          "Trace each one in the air and say its name. Which one is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap small n.",
+        "options": [{"letter": "m"}, {"letter": "u"}, {"letter": "n"}],
+        "answer": 2,
+        "hints": [
+          "Look closely at each letter. Which ones could it be?",
+          "Trace each one in the air and say its name. Which one is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap small e.",
+        "options": [{"letter": "a"}, {"letter": "o"}, {"letter": "e"}],
+        "answer": 2,
+        "hints": [
+          "Look closely at each letter. Which ones could it be?",
+          "Trace each one in the air and say its name. Which one is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to the sound. Tap the picture that starts with that sound. /sss/ Which picture starts with /s/?",
+        "options": [{"picture": "sun"}, {"picture": "map"}, {"picture": "dog"}],
+        "answer": 0,
+        "phoneme": "s",
+        "hints": [
+          "Say each picture name slowly. What sound do you hear first?",
+          "Say the sound again, then say each picture name. Which one starts the same way?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/b/ Which picture starts with /b/?",
+        "options": [{"picture": "fish"}, {"picture": "ball"}, {"picture": "kite"}],
+        "answer": 1,
+        "phoneme": "b",
+        "hints": [
+          "Say each picture name slowly. What sound do you hear first?",
+          "Say the sound again, then say each picture name. Which one starts the same way?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/mmm/ Which picture starts with /m/?",
+        "options": [{"picture": "moon"}, {"picture": "lion"}, {"picture": "pig"}],
+        "answer": 0,
+        "phoneme": "m",
+        "hints": [
+          "Say each picture name slowly. What sound do you hear first?",
+          "Say the sound again, then say each picture name. Which one starts the same way?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/h/ Which picture starts with /h/?",
+        "options": [{"picture": "web"}, {"picture": "hat"}, {"picture": "nose"}],
+        "answer": 1,
+        "phoneme": "h",
+        "hints": [
+          "Say each picture name slowly. What sound do you hear first?",
+          "Say the sound again, then say each picture name. Which one starts the same way?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/v/ Which picture starts with /v/?",
+        "options": [{"picture": "van"}, {"picture": "fan"}, {"picture": "bus"}],
+        "answer": 0,
+        "phoneme": "v",
+        "hints": [
+          "Say each picture name slowly. What sound do you hear first?",
+          "Say the sound again, then say each picture name. Which one starts the same way?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/j/ Which picture starts with /j/?",
+        "options": [{"picture": "goat"}, {"picture": "yarn"}, {"picture": "jacket"}],
+        "answer": 2,
+        "phoneme": "j",
+        "hints": [
+          "Say each picture name slowly. What sound do you hear first?",
+          "Say the sound again, then say each picture name. Which one starts the same way?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Match each letter to the picture that starts with its sound.",
+        "bins": [
+          {"picture": "dog"},
+          {"picture": "fish"},
+          {"picture": "rabbit"},
+          {"picture": "nose"}
+        ],
+        "items": [
+          {"letter": "d", "bin": 0},
+          {"letter": "f", "bin": 1},
+          {"letter": "r", "bin": 2},
+          {"letter": "n", "bin": 3}
+        ],
+        "hints": [
+          "Say the picture name. What sound do you hear first?",
+          "Which letter makes that first sound?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Match each letter to the picture that starts with its sound.",
+        "bins": [
+          {"picture": "kite"},
+          {"picture": "lion"},
+          {"picture": "yarn"},
+          {"picture": "zebra"}
+        ],
+        "items": [
+          {"letter": "k", "bin": 0},
+          {"letter": "l", "bin": 1},
+          {"letter": "y", "bin": 2},
+          {"letter": "z", "bin": 3}
+        ],
+        "hints": [
+          "Say the picture name. What sound do you hear first?",
+          "Which letter makes that first sound?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Match each letter to the picture that starts with its sound.",
+        "bins": [{"picture": "cat"}, {"picture": "goat"}, {"picture": "web"}, {"picture": "pig"}],
+        "items": [
+          {"letter": "c", "bin": 0},
+          {"letter": "g", "bin": 1},
+          {"letter": "w", "bin": 2},
+          {"letter": "p", "bin": 3}
+        ],
+        "hints": [
+          "Say the picture name. What sound do you hear first?",
+          "Which letter makes that first sound?"
+        ]
+      },
+      {
+        "type": "teach-robot",
+        "say": "Teach the robot to sort pictures by their first sound. Does it start with /s/ like sun, or /m/ like moon? The robot learns from the examples you show it, and it can be wrong.",
+        "groups": [{"letter": "s"}, {"letter": "m"}],
+        "examples": [
+          {"picture": "sun", "group": 0, "looks": ["starts with s", "yellow", "round"]},
+          {"picture": "sock", "group": 0, "looks": ["starts with s", "red", "soft"]},
+          {"picture": "mop", "group": 1, "looks": ["starts with m", "blue", "long"]},
+          {"picture": "mouse", "group": 1, "looks": ["starts with m", "gray", "small"]}
+        ],
+        "tests": [
+          {"picture": "seal", "group": 0, "looks": ["starts with s", "gray", "wet"]},
+          {"picture": "muffin", "group": 1, "looks": ["starts with m", "yellow", "round"]},
+          {"picture": "moon", "group": 1, "looks": ["starts with m", "yellow", "round"]}
+        ],
+        "hints": [
+          "Say the picture name slowly. What sound do you hear first?",
+          "Does it start like sun or like moon?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to the sound. Tap the letter that makes it. Which letter says /t/?",
+        "options": [{"letter": "f"}, {"letter": "t"}, {"letter": "l"}],
+        "answer": 1,
+        "hints": [
+          "Say the sound. What word starts with that sound?",
+          "Which letter starts that word?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which letter says /p/?",
+        "options": [{"letter": "p"}, {"letter": "b"}, {"letter": "d"}],
+        "answer": 0,
+        "hints": [
+          "Say the sound. What word starts with that sound?",
+          "Which letter starts that word?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which letter says /w/?",
+        "options": [{"letter": "y"}, {"letter": "m"}, {"letter": "w"}],
+        "answer": 2,
+        "hints": [
+          "Say the sound. What word starts with that sound?",
+          "Which letter starts that word?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Quick check: listen to the sound and tap its letter. Which letter says /g/, like in goat?",
+        "options": [{"letter": "j"}, {"letter": "g"}, {"letter": "q"}],
+        "answer": 1,
+        "hints": [
+          "Say the sound. What word starts with that sound?",
+          "Which letter starts that word?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which letter says /z/?",
+        "options": [{"letter": "s"}, {"letter": "x"}, {"letter": "z"}],
+        "answer": 2,
+        "hints": [
+          "Say the sound. What word starts with that sound?",
+          "Which letter starts that word?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "What's in the bag?: Your child reaches in without looking, pulls out an object, names it and says its first sound. Then they find the matching letter card. Take turns."
+      }
+    ]
+  }
+}

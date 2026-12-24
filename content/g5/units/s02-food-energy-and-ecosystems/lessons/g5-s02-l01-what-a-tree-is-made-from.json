@@ -1,0 +1,173 @@
+{
+  "id": "g5-s02-l01",
+  "order": 1,
+  "title": "What a tree is made from",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["5-LS1-1"],
+  "objective": "Your child bets on where a tree's stuff comes from, studies the numbers from an old experiment, starts onions growing in plain water, and argues with evidence that plants build themselves mostly from air and water.",
+  "objectiveChild": "I can use evidence to argue that plants get what they need to grow mostly from air and water.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "Something wooden, such as a spoon or a log",
+    "10 coins and 4 slips of paper",
+    "6 green onions with roots",
+    "2 jars and water",
+    "A sunny windowsill and a dark cupboard",
+    "A fresh leaf and a dry leaf",
+    "A ruler, tape, paper and a pencil",
+    "A die, 20 beans and scrap paper for the game"
+  ],
+  "vocabulary": [
+    { "word": "carbon dioxide", "meaning": "A gas in the air that plants take in and animals breathe out." },
+    {
+      "word": "photosynthesis",
+      "meaning": "The way plants use the energy in sunlight to make sugar from carbon dioxide and water."
+    },
+    { "word": "mineral", "meaning": "A substance, such as iron or calcium, that living things need in small amounts." },
+    { "word": "argument", "meaning": "A claim backed up with evidence and reasons." }
+  ],
+  "prerequisites": ["g5-s01-l02"],
+  "checks": [
+    {
+      "id": "g5-s02-l01-c1",
+      "prompt": "Point to a tree or a houseplant. Say: 'I think this built itself out of soil. Change my mind.'",
+      "lookFor": "Air (carbon dioxide) and water give most of the stuff. Evidence such as the willow, whose soil lost only 2 ounces, or onions that grow in plain water.",
+      "ifNotYet": "Tell the willow story again with the numbers written down. Ask 'How much did the tree gain? How much did the soil lose?' and let your child finish the argument.",
+      "standards": ["5-LS1-1"],
+      "milestone": "Argues with evidence that plants grow mostly from air and water."
+    },
+    {
+      "id": "g5-s02-l01-c2",
+      "prompt": "Say: 'What job does each of these do for a plant: air, water, sunlight, soil?'",
+      "lookFor": "Air and water are the building stuff, sunlight gives energy, and soil gives small amounts of minerals and holds up the plant.",
+      "ifNotYet": "Play Open Wide and say each token's job as it's spent. Ask 'Is that stuff, or is it energy?'",
+      "standards": ["5-LS1-1"],
+      "milestone": "Argues with evidence that plants grow mostly from air and water."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-s02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "What a tree is made from",
+        "instructions_parent": "Put the drawing and the passage away. In question 4, check which way each arrow points, one at a time, against the answer key.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "What two things does a plant build most of its body from?",
+            "answer": "lines",
+            "lines": 1
+          },
+          {
+            "type": "problem",
+            "text": "A willow gained 164 pounds while its soil lost about 2 ounces. What does that tell you?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "What does sunlight give a plant? What doesn't it give?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Draw a plant with arrows for carbon dioxide, water, light and oxygen. Show which way each one goes.",
+            "answer": "space",
+            "space": 2.4
+          },
+          {
+            "type": "problem",
+            "text": "Why did Ingenhousz test his plants in the dark as well as in the light?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Mia says, \"Fertilizer is a plant's food.\" What would you tell her?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "A farm grows lettuce with its roots in water and no soil at all. What does the farmer have to add to the water, and why?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "A log burns, and only a cupful of ash is left. Use what you know about how trees grow to explain where the log came from and where it went.",
+            "answer": "lines",
+            "lines": 3
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "A tree begins as a tiny seed. Where does all the rest of it come from?",
+        "show": [{"text": "seed"}, {"text": "tree"}]
+      },
+      {
+        "type": "choose",
+        "say": "Where does most of a tree's stuff come from?",
+        "options": [{"text": "air and water"}, {"text": "soil"}, {"text": "sunlight"}],
+        "answer": 0,
+        "hints": [
+          "If it were soil, would there be a hole around every tree?",
+          "Leaves take in one of them, and roots drink the other."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A willow gained 164 pounds. Its soil lost 2 ounces. What does that show?",
+        "options": [
+          { "text": "Soil is light" },
+          { "text": "The tree wasn't built from soil" },
+          { "text": "The tree wasn't really growing" }
+        ],
+        "answer": 1,
+        "hints": ["Did the soil lose anything like 164 pounds?", "The stuff had to come from somewhere else."]
+      },
+      {
+        "type": "sort",
+        "say": "What does each one give a plant?",
+        "bins": [{"text": "Stuff to build with"}, {"text": "Energy"}],
+        "items": [{"text": "water", "bin": 0}, {"text": "sunlight", "bin": 1}, {"text": "carbon dioxide", "bin": 0}],
+        "hints": ["Could you weigh it in a jar?", "Two of these are matter. One makes things happen but has no weight."]
+      },
+      {
+        "type": "choose",
+        "say": "Which gas do leaves take in to make sugar?",
+        "options": [{"text": "oxygen"}, {"text": "carbon dioxide"}, {"text": "steam"}],
+        "answer": 1,
+        "hints": ["Which gas do you breathe out?", "It has carbon in it, and wood is full of carbon."]
+      },
+      {
+        "type": "choose",
+        "say": "What does fertilizer give a plant?",
+        "options": [{"text": "its food"}, {"text": "its energy"}, {"text": "small amounts of minerals"}],
+        "answer": 2,
+        "hints": ["Who makes the plant's sugar?", "It's more like a vitamin than a meal."]
+      },
+      {
+        "type": "choose",
+        "say": "A plant sits in the dark for weeks. Why does it die?",
+        "options": [{"text": "It has no energy to make food"}, {"text": "It has no air"}, {"text": "It has no soil"}],
+        "answer": 0,
+        "hints": ["What is missing in the dark?", "Air and water are there, but nothing is powering the work."]
+      },
+      {
+        "type": "done",
+        "say": "You know what a tree is made from!",
+        "offscreen": "Find something wooden. Tell somebody how it used to be air and water."
+      }
+    ]
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "id": "g4-m07-l06",
+  "order": 6,
+  "title": "Comparing fractions of the same whole",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NF.A.2", "MP4"],
+  "objective": "Your child solves story problems that compare two fractions, choosing a way to compare, recording the result with >, = or < and answering in words. They learn that a comparison is only fair when both fractions are parts of the same whole: 1/2 of a small pizza can be less pizza than 1/4 of a giant one. They explain each answer with a model or a reason.",
+  "objectiveChild": "I can compare fractions in a story and explain why both fractions have to be of the same whole.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A full sheet of paper",
+    "An index card",
+    "Scissors",
+    "4 paper strips the same length",
+    "The tool chart from lesson 5",
+    "Index cards",
+    "Paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "the whole", "meaning": "The one thing or group a fraction is a part of, such as one pizza or one trail."},
+    {"word": "same whole", "meaning": "Two fractions are of the same whole when they are parts of the same thing or of things the same size."},
+    {"word": "fair comparison", "meaning": "A comparison where the amounts are measured the same way, so the answer makes sense."},
+    {"word": "model", "meaning": "A drawing, strip or number line that shows the math in a story."}
+  ],
+  "prerequisites": ["g4-m07-l05"],
+  "checks": [
+    {
+      "id": "g4-m07-l06-c1",
+      "prompt": "Say: 'Maya ran 5/6 of a mile. Leo ran 7/12 of a mile. Who ran farther? Write the comparison with a sign.'",
+      "lookFor": "Maya. 5/6 = 10/12, and 10/12 > 7/12, so 5/6 > 7/12. Your child answers the question in words, not only with a sign.",
+      "ifNotYet": "Draw two same-length strips, one for each runner's mile. Shade each distance. 'Which is longer? How could you show it without drawing?' Do one story a day for a week, then ask again.",
+      "standards": ["4.NF.A.2"],
+      "milestone": "All checks right on one day, each answered in words with a reason."
+    },
+    {
+      "id": "g4-m07-l06-c2",
+      "prompt": "Cut a full sheet of paper in half and an index card into fourths. Hold up one half of the sheet and one fourth of the card. Say: 'Jo says 1/2 is always more than 1/4. Is Jo right here? Explain.'",
+      "lookFor": "1/2 is more than 1/4 only when they are of the same whole. Here the wholes are different sizes, so you can't tell from the fractions alone; you have to look at the wholes.",
+      "ifNotYet": "Cut a fourth of the full sheet and lay all three pieces side by side. 'Which fourth is bigger? Why?' Talk about one pair of different wholes a day, such as a slice of a big and a small pie, then ask again.",
+      "standards": ["4.NF.A.2"],
+      "milestone": "All checks right on one day, each answered in words with a reason."
+    },
+    {
+      "id": "g4-m07-l06-c3",
+      "prompt": "Say: 'A recipe needs 2/3 cup of oats. You have 7/12 cup. Do you have enough? How do you know?'",
+      "lookFor": "No. 2/3 = 8/12, and 7/12 < 8/12, so you are 1/12 cup short.",
+      "ifNotYet": "Rename 2/3 in twelfths together, writing × 4 on the top and the bottom. Then compare. Ask again with 3/4 cup needed and 5/8 cup on hand.",
+      "standards": ["4.NF.A.2"],
+      "milestone": "All checks right on one day, each answered in words with a reason."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m07-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Comparing fractions of the same whole",
+        "instructions_parent": "Read each story aloud. On the line your child writes the comparison with a sign, like 2/3 < 5/6, and then answers in words.",
+        "items": [
+          {"type": "problem", "text": "Chidi walked 2/3 of a mile. Elif walked 5/6 of a mile. Who walked farther?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Two same-size jugs: one is 3/8 full and one is 1/2 full. Which has more water?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Haruto ate 3/12 of a pie. Mia ate 1/4 of the same pie. Who ate more?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Thandi practiced piano for 4/5 of an hour. Joon practiced for 7/10 of an hour. Who practiced longer?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A craft needs 5/6 yard of ribbon. You have 9/12 yard. Do you have enough?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Rania colored 2/5 of a poster. Pablo colored 2/3 of the same poster. Who colored more?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Carrots fill 3/10 of a garden. Beans fill 30/100 of the same garden. Which fills more?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Noor says 3/4 of a small cake is more than 1/2 of a big cake, because 3/4 > 1/2. Is Noor's reason right?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Three friends ran parts of the same track: 7/12, 2/3 and 1/2. Put the amounts in order from least to greatest.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write your own story that compares 5/6 and 7/12 of the same whole, and answer it.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Fractions can be compared only when they are parts of the same whole. 1/2 of a small pizza can be less pizza than 1/4 of a giant pizza.", "show": [{"text": "1/2 of a small pizza"}, {"text": "1/4 of a giant pizza"}]},
+      {
+        "type": "choose",
+        "say": "Maya ran 3/4 of a mile. Leo ran 5/8 of a mile. Who ran farther?",
+        "options": [{"text": "Maya"}, {"text": "Leo"}, {"text": "They ran the same distance"}],
+        "answer": 0,
+        "hints": [
+          "Both ran part of a mile, so the whole is the same. Can you rename 3/4 in eighths?",
+          "3/4 = 6/8. Compare 6/8 with 5/8."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ana ate 2/6 of a pan of lasagna. Ben ate 3/12 of the same pan. Who ate more?",
+        "options": [{"text": "Ben"}, {"text": "They ate the same amount"}, {"text": "Ana"}],
+        "answer": 2,
+        "hints": [
+          "Rename 2/6 in twelfths. What do you multiply by?",
+          "2/6 = 4/12. Compare 4/12 with 3/12."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Jo ate 1/2 of a small pizza. Sam ate 1/4 of a giant pizza. Can you tell who ate more from the fractions alone?",
+        "options": [{"text": "Yes, 1/2 is always more than 1/4"}, {"text": "No, the pizzas are not the same size"}],
+        "answer": 1,
+        "hints": [
+          "Are the two fractions parts of the same whole?",
+          "Picture a fourth of a giant pizza next to half of a tiny one. Could the fourth be bigger?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Rae walked 3/5 of a trail. Tom walked 6/10 of the same trail. Which is true?",
+        "options": [{"text": "3/5 = 6/10"}, {"text": "3/5 > 6/10"}, {"text": "3/5 < 6/10"}],
+        "answer": 0,
+        "hints": [
+          "Rename 3/5 in tenths. What do you multiply by?",
+          "Multiply the top and the bottom of 3/5 by 2. Compare it with 6/10."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sam read 4/10 of a book. Tia read 4/8 of the same book. Who read more?",
+        "options": [{"text": "Sam"}, {"text": "Tia"}, {"text": "They read the same amount"}],
+        "answer": 1,
+        "hints": [
+          "The numerators are the same. Which pieces are bigger, tenths or eighths?",
+          "Or compare with 1/2: is 4/10 less than half? Is 4/8 exactly half?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A recipe needs 2/3 cup of oats. You have 7/12 cup. Do you have enough?",
+        "options": [{"text": "Yes, 7/12 is more than 2/3"}, {"text": "Yes, they are equal"}, {"text": "No, 7/12 is less than 2/3"}],
+        "answer": 2,
+        "hints": [
+          "Rename 2/3 in twelfths. What do you multiply by?",
+          "2/3 = 8/12. Is 7/12 more or less than 8/12?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Three friends painted parts of the same fence: 5/12, 1/3 and 1/2. Put the amounts in order from least to greatest.",
+        "items": [{"text": "1/3"}, {"text": "5/12"}, {"text": "1/2"}],
+        "hints": [
+          "Rename each amount in twelfths. What is 1/3 in twelfths?",
+          "1/3 = 4/12 and 1/2 = 6/12. Order the numerators."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You compared fractions in stories and checked that they were parts of the same whole.",
+        "offscreen": "At dinner, ask who ate more of a shared dish, in fractions. Then ask: were the fractions of the same dish?"
+      }
+    ]
+  }
+}

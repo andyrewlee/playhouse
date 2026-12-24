@@ -1,0 +1,160 @@
+{
+  "id": "g4-m10-l01",
+  "order": 1,
+  "title": "Tenths and hundredths",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NF.C.5", "MP7"],
+  "objective": "Your child learns that one whole can be cut into 10 equal tenths or 100 equal hundredths, and that every tenth is exactly 10 hundredths. With a hundredths grid and dimes and pennies, they rename tenths as hundredths by multiplying the top and bottom by 10 (3/10 = 30/100), and rename hundredths that come in whole tens back into tenths (70/100 = 7/10).",
+  "objectiveChild": "I can show that 3/10 and 30/100 are the same amount, and rename tenths as hundredths.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A big paper grid 20 cm on each side, with 100 squares that each fit a penny",
+    "Paper hundredths grids, each a square of 10 by 10 small squares",
+    "A ruler",
+    "Colored pencils",
+    "10 dimes",
+    "30 pennies",
+    "A dollar bill or a paper dollar",
+    "A stuffed animal to play Teddy",
+    "An index card",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "tenth", "meaning": "One of 10 equal parts of a whole. Written 1/10."},
+    {"word": "hundredth", "meaning": "One of 100 equal parts of a whole. Written 1/100. It takes 10 hundredths to make 1 tenth."},
+    {"word": "equivalent fractions", "meaning": "Fractions that name the same amount of the same whole, such as 3/10 and 30/100."},
+    {"word": "hundredths grid", "meaning": "A square split into 10 columns and 100 small squares, so each column is a tenth and each small square is a hundredth."}
+  ],
+  "prerequisites": ["g4-m07-l02"],
+  "checks": [
+    {
+      "id": "g4-m10-l01-c1",
+      "prompt": "Shade 4 columns of a hundredths grid. Say: 'What fraction of the grid is shaded, in tenths? In hundredths? Why are they the same amount?'",
+      "lookFor": "4/10 and 40/100, with a reason such as 'each column is a tenth and has 10 small squares, so 4 columns is 40 small squares, and the shading didn't change.'",
+      "ifNotYet": "Count the small squares in one column together, then count the shaded squares by 10s. Write 4 × 10 under the shaded count and 10 × 10 under the total. Shade one grid a day for a week, then ask again.",
+      "standards": ["4.NF.C.5"],
+      "milestone": "All checks right on one day, each with a grid, coins or the multiplying as the reason."
+    },
+    {
+      "id": "g4-m10-l01-c2",
+      "prompt": "Write 6/10 = ?/100 and ?/10 = 90/100 on paper. Say: 'Fill in the missing numbers. How do you know?'",
+      "lookFor": "60 and 9: multiply the top and bottom of 6/10 by 10, and 90 hundredths is 9 groups of 10 hundredths, so 9 tenths.",
+      "ifNotYet": "Act it out with coins: 6 dimes traded for pennies, then 90 pennies traded for dimes. Ask 'How many pennies is one dime?' Practice two coin trades a day for a week, then ask again.",
+      "standards": ["4.NF.C.5"],
+      "milestone": "All checks right on one day, each with a grid, coins or the multiplying as the reason."
+    },
+    {
+      "id": "g4-m10-l01-c3",
+      "prompt": "Say: 'Teddy says 5/10 = 5/100, because the top number stays the same. Is Teddy right? Show me.'",
+      "lookFor": "No. 5/100 is only 5 small squares and 5/10 is 5 columns, or 50 small squares, so 5/10 = 50/100.",
+      "ifNotYet": "Shade 5/10 on one grid and 5/100 on another and lay them side by side. 'Are these the same amount?' Then count the small squares in the 5 columns. Ask again with 2/10 on a new day.",
+      "standards": ["4.NF.C.5"],
+      "milestone": "All checks right on one day, each with a grid, coins or the multiplying as the reason."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m10-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Tenths and hundredths",
+        "instructions_parent": "Your child writes the missing numbers in the boxes and answers the rest on the page, shading the grid for problem 6. Coins (dimes and pennies) help with problem 7.",
+        "items": [
+          {"type": "equation", "expression": "1/10 = ___ / 100"},
+          {"type": "equation", "expression": "4/10 = ___ / 100"},
+          {"type": "equation", "expression": "9/10 = ___ / 100"},
+          {"type": "equation", "expression": "20/100 = ___ / 10"},
+          {"type": "equation", "expression": "60/100 = ___ / 10"},
+          {"type": "problem", "text": "A garden has 100 square plots in 10 columns. Beans fill 7 columns. Shade them on the grid, then write the bean part in tenths and in hundredths.", "answer": "lines", "lines": 1, "visual": {"kind": "grid", "rows": 10, "cols": 10, "cell": 0.14}},
+          {"type": "problem", "text": "Kwame trades 8 dimes at the bank for pennies. How many pennies does Kwame get? Write the amount as a fraction of a dollar both ways.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Rosa says 3/10 of a dollar and 3/100 of a dollar are the same, because both have a 3 on top. Is Rosa right? Explain with a drawing.", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "Hana's paper chain is 50 centimeters long. A meter is 100 centimeters. What fraction of a meter is the chain, in hundredths and in tenths?", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Which of these name the same amount as 2/10? Circle every one.", "choices": ["20/100", "2/100", "1/5", "12/100"]}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Cut a whole into 10 equal parts and you get tenths. Cut every tenth into 10 and you get 100 hundredths. So 1 tenth is the same as 10 hundredths.", "show": [{"text": "1/10"}, {"text": "="}, {"text": "10/100"}]},
+      {
+        "type": "choose",
+        "say": "3 columns of a hundredths grid are shaded. Each column is 1 tenth. What fraction of the grid is shaded, in hundredths?",
+        "options": [{"text": "3/100"}, {"text": "30/100"}, {"text": "13/100"}],
+        "answer": 1,
+        "hints": [
+          "How many small squares are in one column?",
+          "There are 3 shaded columns with 10 small squares in each. Count the shaded squares by 10s."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "7 tenths is how many hundredths? Each tenth is 10 hundredths, so it is 7 times 10.",
+        "a": 7,
+        "b": 10,
+        "op": "×",
+        "options": [17, 70, 700],
+        "answer": 70,
+        "hints": [
+          "How many hundredths make 1 tenth?",
+          "Count by tens, once for each of the 7 tenths."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which fraction names the same amount as 60/100?",
+        "options": [{"text": "60/10"}, {"text": "6/100"}, {"text": "6/10"}],
+        "answer": 2,
+        "hints": [
+          "Group the 60 hundredths into groups of 10 hundredths. How many groups are there?",
+          "Each group of 10 hundredths is 1 tenth. Is the answer counting tenths or hundredths?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy says 5/10 = 5/100, because the top number stays the same. Is Teddy right?",
+        "options": [{"text": "No, 5/10 = 50/100"}, {"text": "Yes"}, {"text": "No, 5/10 = 15/100"}],
+        "answer": 0,
+        "hints": [
+          "On a hundredths grid, 5/100 is 5 small squares. How much of the grid is 5/10?",
+          "5 tenths is 5 columns. How many small squares are in 5 columns?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the fractions. Which ones name the same amount as 4/10?",
+        "bins": [{"text": "Same as 4/10"}, {"text": "Not the same as 4/10"}],
+        "items": [
+          {"text": "40/100", "bin": 0},
+          {"text": "4/100", "bin": 1},
+          {"text": "2/5", "bin": 0},
+          {"text": "44/100", "bin": 1}
+        ],
+        "hints": [
+          "Rename 4/10 as hundredths first. How many hundredths is it?",
+          "For 2/5, multiply the top and bottom by 2. Does it make 4/10?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "80 hundredths make how many tenths? Put the 80 hundredths into groups of 10, so 80 divided by 10.",
+        "a": 80,
+        "b": 10,
+        "op": "÷",
+        "options": [8, 18, 800],
+        "answer": 8,
+        "hints": [
+          "How many hundredths make 1 tenth?",
+          "How many tens are in 80?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You renamed tenths as hundredths and back again.",
+        "offscreen": "Trade 4 dimes for pennies. How many pennies is that? What fraction of a dollar is it, in tenths and in hundredths?"
+      }
+    ]
+  }
+}

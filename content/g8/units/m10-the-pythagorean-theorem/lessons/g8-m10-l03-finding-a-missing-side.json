@@ -1,0 +1,142 @@
+{
+  "id": "g8-m10-l03",
+  "order": 3,
+  "title": "Finding a missing side",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.G.B.7", "MP6"],
+  "objective": "Your child uses the Pythagorean theorem to find an unknown side of a right triangle: the hypotenuse from the two legs (add the squares, then take the square root) or a leg from the hypotenuse and the other leg (subtract the squares, then take the square root). They give exact answers with square roots when the answer is not a whole number, estimate them between two whole numbers, round with a calculator, and check that each answer makes sense. They solve real problems with ladders, screens, kites, fields and shortcuts.",
+  "objectiveChild": "I can find a missing side of a right triangle, whether it is the hypotenuse or a leg, and check that my answer makes sense.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A broom, mop or long board",
+    "Masking tape",
+    "A tape measure",
+    "An index card",
+    "Paper",
+    "A pencil",
+    "A calculator with a square root key",
+    "A deck of playing cards"
+  ],
+  "vocabulary": [
+    {"word": "square root", "meaning": "The number that times itself makes a given number. The square root of 144 is 12, written √144 = 12."},
+    {"word": "exact answer", "meaning": "An answer with nothing rounded off, such as √65."},
+    {"word": "approximate answer", "meaning": "A rounded answer that is close to the exact one, such as 8.1 for √65."},
+    {"word": "perfect square", "meaning": "A whole number that is a whole number times itself, such as 1, 4, 9, 16, 25 and 36."},
+    {"word": "diagonal", "meaning": "A straight line from one corner of a shape to a corner that is not next to it."}
+  ],
+  "prerequisites": ["g8-m10-l01", "g8-m10-l02"],
+  "checks": [
+    {
+      "id": "g8-m10-l03-c1",
+      "prompt": "Say: 'A 17 foot ladder leans against a wall with its foot 8 feet from the wall. How high up the wall does it reach? Then: a right triangle has legs of 3 cm and 6 cm. How long is the hypotenuse, exactly and to the nearest tenth?'",
+      "lookFor": "The ladder is the hypotenuse: 289 − 64 = 225, so 15 feet. The triangle: 9 + 36 = 45, so √45, about 6.7 cm. Your child sketches and labels first, subtracts when the hypotenuse is known and adds when it is not, and says √45 is between 6 and 7.",
+      "ifNotYet": "Label c before anything else and ask 'Do I know c?' Use the index card with the two recipes. Solve one missing side a day for a week, alternating hypotenuse and leg, then ask again.",
+      "standards": ["8.G.B.7", "MP6"],
+      "milestone": "Both checks right on one day, without hints, with a sketch and a sense check."
+    },
+    {
+      "id": "g8-m10-l03-c2",
+      "prompt": "Say: 'Robin says the hypotenuse of a right triangle with legs 12 and 35 is 47, because 12 + 35 = 47. Is Robin right? What is it really, and how could you tell 47 was too big without squaring anything?'",
+      "lookFor": "144 + 1,225 = 1,369, so the hypotenuse is 37. 47 is too big because the hypotenuse must be shorter than the two legs added together (two sides of a triangle always add to more than the third).",
+      "ifNotYet": "Build a triangle with straws of 12, 35 and 47 cm (or 1.2, 3.5 and 4.7 cm drawn on paper) to see it lies flat. Ask 'Can a shortcut be as long as going around?' Do one sense check a day for a week, then ask again.",
+      "standards": ["8.G.B.7"],
+      "milestone": "Both checks right on one day, without hints, with a sketch and a sense check."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m10-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Finding a missing side",
+        "instructions_parent": "Your child sketches each one in the work space, puts c on the hypotenuse, and writes \"add\" or \"subtract\". They give exact answers with √ and approximate answers to the nearest tenth when the answer is not a whole number.",
+        "items": [
+          {"type": "problem", "text": "A right triangle has legs of 15 and 20. How long is the hypotenuse?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "A right triangle has a hypotenuse of 17 and one leg of 8. How long is the other leg?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "A right triangle has legs of 5 and 9. Find the hypotenuse, exactly and to the nearest tenth.", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "A right triangle has a hypotenuse of 12 and one leg of 7. Find the other leg, exactly and to the nearest tenth.", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "Between which two whole numbers is √40? Estimate it to one decimal place, then check with a calculator.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Rafael's 20 foot ladder reaches 16 feet up the side of the house. How far is its foot from the wall?", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "Nkechi runs corner to corner across a soccer field that is 45 yards by 60 yards. How long is that run?", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "Lucía flies a kite on 50 m of string, pulled straight. The kite is right above a spot 30 m from where Lucía stands. How high is the kite above Lucía's hand?", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "An isosceles triangle has sides of 13, 13 and 10. How tall is it? What is its area?", "answer": "lines", "lines": 2, "work": 0.7},
+          {"type": "problem", "text": "A square has a diagonal of 10 cm. How long is each side, exactly and to the nearest tenth?", "answer": "lines", "lines": 1, "work": 0.6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To find the hypotenuse, add the squares of the legs and take the square root. To find a leg, take the other leg's square away from the hypotenuse's square, then take the square root.", "show": [{"text": "c = √(a² + b²)"}, {"text": "a = √(c² − b²)"}]},
+      {
+        "type": "choose",
+        "say": "A right triangle has legs of 9 and 12. How long is the hypotenuse?",
+        "options": [{"text": "21"}, {"text": "√63"}, {"text": "15"}],
+        "answer": 2,
+        "hints": [
+          "Square each leg. What are 9 squared and 12 squared?",
+          "81 + 144 is the hypotenuse squared. What number times itself makes that?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "The square on the hypotenuse has an area of 169. The square on a leg has an area of 25. What is the area of the square on the other leg?",
+        "a": 169,
+        "b": 25,
+        "op": "-",
+        "options": [144, 194, 12],
+        "answer": 144,
+        "hints": [
+          "The two leg squares together make the hypotenuse square. Is the missing piece bigger or smaller than 169?",
+          "Take 25 away from 169."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A right triangle has a hypotenuse of 26 and one leg of 10. How long is the other leg?",
+        "options": [{"text": "28"}, {"text": "24"}, {"text": "16"}],
+        "answer": 1,
+        "hints": [
+          "You know the hypotenuse, so subtract the squares. What are 26 squared and 10 squared?",
+          "676 − 100 is the other leg squared. What number times itself makes that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A right triangle has legs of 4 and 7. How long is the hypotenuse, to the nearest tenth?",
+        "options": [{"text": "8.1"}, {"text": "11.0"}, {"text": "5.7"}],
+        "answer": 0,
+        "hints": [
+          "16 + 49 is the hypotenuse squared. Between which two perfect squares does it fall?",
+          "The hypotenuse is √65. 8 squared is 64, so √65 is just a little more than 8."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these lengths in order from shortest to longest.",
+        "items": [{"text": "7"}, {"text": "√50"}, {"text": "7.5"}, {"text": "√60"}, {"text": "8"}],
+        "hints": [
+          "Square each one so you can compare: 7 squared is 49 and 8 squared is 64. What is 7.5 squared?",
+          "7.5 squared is 56.25. Now put 49, 50, 56.25, 60 and 64 in order."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A 10 foot ladder leans against a wall with its foot 6 feet from the wall. How high up the wall does it reach?",
+        "options": [{"text": "4 feet"}, {"text": "about 11.7 feet"}, {"text": "8 feet"}],
+        "answer": 2,
+        "hints": [
+          "Which side of the right triangle is the ladder? Is that the side you know or the side you are looking for?",
+          "The ladder is the hypotenuse, so subtract: 100 − 36. What number times itself makes the difference?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found missing hypotenuses and legs, exactly and to the nearest tenth, and checked that each answer made sense.",
+        "offscreen": "Measure the width and height of a screen, a window or a picture frame at home. Predict the diagonal with the Pythagorean theorem, then measure it to check."
+      }
+    ]
+  }
+}

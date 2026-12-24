@@ -1,0 +1,168 @@
+{
+  "id": "g8-r02-l05",
+  "order": 5,
+  "title": "How a paragraph is built, and choosing a medium",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.8.5", "RI.8.7"],
+  "objective": "Your child reads an article about the Hubble Space Telescope's flawed mirror and its repair, and analyzes one key paragraph sentence by sentence: the job of each sentence and how together they develop and refine the key idea. Then they compare the article with a short video script about the same story and weigh the advantages and disadvantages of print, video and digital versions.",
+  "objectiveChild": "I can explain how a paragraph is built and what each sentence does, and weigh the strengths and weaknesses of print, video and digital texts.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The article The Telescope That Needed Glasses, printed in large type",
+    "A copy of the paragraph What went wrong, one numbered sentence per line",
+    "The video script Hubble's Second Chance, for you to perform",
+    "A shiny metal soup spoon",
+    "Index cards",
+    "Highlighters",
+    "A sheet of paper with a three-column media chart",
+    "Graph paper or a hand-drawn grid",
+    "Scissors",
+    "Two envelopes",
+    "A timer",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "key idea", "meaning": "The main point one paragraph or section makes."},
+    {"word": "refine", "meaning": "To make an idea sharper and more exact as a paragraph goes on."},
+    {"word": "medium", "meaning": "The form used to share information, such as print, video, audio or a website. The plural is media."},
+    {"word": "advantage", "meaning": "Something that makes one choice better for a purpose."},
+    {"word": "disadvantage", "meaning": "Something that makes one choice worse or harder for a purpose."},
+    {"word": "precision", "meaning": "Being very exact, with almost no error."}
+  ],
+  "prerequisites": ["g8-r02-l04", "g7-r02-l05"],
+  "checks": [
+    {
+      "id": "g8-r02-l05-c1",
+      "prompt": "Ask: 'In the paragraph What went wrong, what job does each sentence do, and how does the paragraph refine its key idea?'",
+      "lookFor": "Sentence 1 clears up a wrong idea (not a crack or dust); 2 states the key idea (the shape); 3 explains how a mirror must be curved; 4 gives the precise error (2.2 micrometers at the edge); 5 shows the result (light focusing at different points, blurring images); 6 restates it with the eyeglasses comparison. The idea sharpens from 'the shape was wrong' to 'made with great precision to the wrong curve.'",
+      "ifNotYet": "Cut the paragraph into sentences, mix up two of them and read it aloud. Ask 'What goes wrong when this one moves? So what job was it doing?'",
+      "standards": ["RI.8.5"],
+      "milestone": "Analyzes how a paragraph is built and the role of particular sentences in developing and refining a key idea."
+    },
+    {
+      "id": "g8-r02-l05-c2",
+      "prompt": "Ask: 'What are the advantages and disadvantages of the video compared with the article? Which would you use to learn why the mirror failed?'",
+      "lookFor": "Video advantages: shows the blur, the animated mirror and the before-and-after images, with music and silence for feeling. Disadvantages: leaves out the testing instrument, the ignored tests and how the fix worked, moves fast and is hard to reread. For why the mirror failed, the article, because it explains the cause.",
+      "ifNotYet": "Fill in the media chart one box at a time, asking 'What could you see? What did you learn about why?'",
+      "standards": ["RI.8.7"],
+      "milestone": "Weighs the advantages and disadvantages of different media for presenting a topic."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-r02-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How a paragraph is built, and choosing a medium",
+        "instructions_parent": "Reread both texts, with your child reading the article aloud and you performing the video. Then read each question aloud and let your child answer in writing on the page.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "What is the key idea of the paragraph What went wrong? Which sentence states it?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Why does the paragraph begin with \"The problem was not a crack, a scratch or a speck of dust\"?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What job does the sentence about how a telescope mirror must be curved do? Why does it come before the measurement?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Keoni thinks the hair comparison is only there to sound cool. Why does the author include the exact number, 2.2 micrometers, and compare it to a human hair?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What does the last sentence of the paragraph add? How does it connect to the next section?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "How is the key idea more refined at the end of the paragraph than at the beginning?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Name two things the video shows or does that the article cannot.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Your cousin Bao watched only the video. Name two important facts the article gives that Bao missed.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Siobhan's class is building a web page about Hubble with text, images and links. What are the advantages and disadvantages of that kind of digital page?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Amara must explain to a class why Hubble's mirror failed and how it was fixed. Which medium, or which mix, should Amara use? Weigh the advantages and disadvantages in a paragraph.", "answer": "lines", "lines": 5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read the Hubble article and perform the video script before this game. Your child names the job of sentences in the key paragraph, puts the paragraph in order and weighs what print and video each do best.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Every sentence in a strong paragraph has a job. And every medium shows some things well and leaves others out.",
+        "show": {"text": "What is this sentence doing?"}
+      },
+      {
+        "type": "choose",
+        "say": "What job does the first sentence of What went wrong do: The problem was not a crack, a scratch or a speck of dust?",
+        "options": [
+          {"text": "It clears away wrong ideas so the real cause stands out."},
+          {"text": "It gives the exact measurement of the error."},
+          {"text": "It explains how the telescope was repaired."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Does this sentence say what the problem was, or what it was not?",
+          "Readers might guess damage or dirt. What does this sentence do to those guesses?"
+        ],
+        "praise": "Yes. It clears the way for the real cause in the next sentence."
+      },
+      {
+        "type": "order",
+        "say": "Put these sentences of the paragraph in the order that builds the idea.",
+        "items": [
+          {"text": "It was the shape of the mirror itself."},
+          {"text": "A telescope mirror must be curved to an exact shape."},
+          {"text": "Near its edge, it was too flat by about 2.2 micrometers."},
+          {"text": "Light from the edge and the center came into focus at different points."},
+          {"text": "Hubble was made with great precision to the wrong prescription."}
+        ],
+        "hints": [
+          "First state the problem, then explain how a mirror should work.",
+          "The measurement comes before the result, and the eyeglasses comparison sums it all up."
+        ],
+        "praise": "Right. State, explain, measure, show the result, sum up."
+      },
+      {
+        "type": "choose",
+        "say": "How is the key idea refined by the end of the paragraph?",
+        "options": [
+          {"text": "It changes from a crack in the mirror to dust on the mirror."},
+          {"text": "It stays exactly the same from start to finish."},
+          {"text": "It grows from 'the shape was wrong' to 'made very precisely, but to the wrong curve.'"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Refine means make sharper and more exact.",
+          "Compare sentence 2 with the last sentence. What do we know by the end?"
+        ],
+        "praise": "Exactly. The idea gets more precise with every sentence."
+      },
+      {
+        "type": "sort",
+        "say": "Which medium does this better: the video or the print article?",
+        "bins": [{"text": "The video"}, {"text": "The print article"}],
+        "items": [
+          {"text": "Shows the blurry and sharp galaxy side by side", "bin": 0},
+          {"text": "Creates suspense with music and silence", "bin": 0},
+          {"text": "Explains the testing instrument that caused the error", "bin": 1},
+          {"text": "Lets you reread an exact number whenever you need it", "bin": 1}
+        ],
+        "hints": [
+          "Which one has pictures and sound? Which one has more explanation?",
+          "Did the video say anything about how the mistake happened?"
+        ],
+        "praise": "Good weighing. Video shows and makes you feel; print explains and lets you reread."
+      },
+      {
+        "type": "choose",
+        "say": "What is one disadvantage of the video compared with the article?",
+        "options": [
+          {"text": "It has no pictures of Hubble."},
+          {"text": "It leaves out why the mirror was shaped wrong."},
+          {"text": "It never says the telescope was fixed."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Think about the section of the article about the testing instrument.",
+          "The video shows the blur and the fix. Does it say what caused the mistake?"
+        ],
+        "praise": "Yes. The video shows what happened, but not why."
+      },
+      {
+        "type": "done",
+        "say": "You took apart a paragraph sentence by sentence and weighed two media like an expert!",
+        "offscreen": "Watch a short video about something you've read about. Tell your grown-up one thing it showed better and one thing it left out."
+      }
+    ]
+  }
+}

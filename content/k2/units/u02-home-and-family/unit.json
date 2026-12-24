@@ -1,0 +1,202 @@
+{
+  "id": "k2-u02",
+  "number": 2,
+  "title": "Home & Family",
+  "theme": "The people we live with and the things we do at home: cooking, setting the table, laundry, notes on the fridge and bedtime",
+  "weeks": [5, 6, 7, 8],
+  "lessons": [
+    "k2-u02-l01",
+    "k2-u02-l02",
+    "k2-u02-l03",
+    "k2-u02-l04",
+    "k2-u02-l05",
+    "k2-u02-l06",
+    "k2-u02-l07",
+    "k2-u02-l08",
+    "k2-u02-l09"
+  ],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    {"heading": "Unit check for understanding", "file": "check-for-understanding.md"}
+  ],
+  "checks": [
+    {
+      "id": "k2-u02-c01",
+      "prompt": "Rhyme Bear packed a cat. Can you say a word that rhymes with cat? A real word or a silly word. (Then sock, bee, can, mouse.)\n\nYou need: Rhyme Bear; rhyme cards cat, sock, bee, can, mouse (or just say the words)",
+      "lookFor": "Gives a rhyming word, real or silly, for 4 of 5 words with no first-sound hint.",
+      "ifNotYet": "Play 'Do they rhyme?' thumbs up or down for a week, then make rhymes with a first-sound hint ('cat ... mmm') and fade the hint.",
+      "standards": ["RF.K.2.a"],
+      "milestone": "makes a rhyme (real or silly) for a simple word",
+      "skills": ["pa-rhyme-produce"],
+      "lessons": ["k2-u02-l01"]
+    },
+    {
+      "id": "k2-u02-c06",
+      "prompt": "Lead the parade! Count every step as high as you can go.\n\nYou need: open floor space; a pot-and-spoon drum (optional)",
+      "lookFor": "Counts 1 to 30 with at most 1 slip (to 20 alone and past 20 with you is on track).",
+      "ifNotYet": "Count to 20 daily with the number path and calendar; leave 30 for later in the year.",
+      "standards": ["K.CC.A.1"],
+      "milestone": "counts aloud to 30",
+      "skills": ["cc-rote-count"],
+      "lessons": ["k2-u02-l05"]
+    },
+    {
+      "id": "k2-u02-c02",
+      "prompt": "What letter is this? What sound does it make? (P, p, I, i mixed with m and s.) Which letter does pig start with? Iguana?\n\nYou need: letter cards P p I i m s; picture cards pig and iguana",
+      "lookFor": "Names the letters and says /p/ and /i/ for 4 of 5 cards, and matches pig to p.",
+      "ifNotYet": "Two-choice pointing ('Which one says /p/?') each day for a week, one letter at a time, P first, with the tissue puff and itch cues.",
+      "standards": ["RF.K.1.d", "RF.K.3.a", "RF.K.3.b", "RF.K.2.d"],
+      "milestone": "names P p I i and says /p/ and /i/",
+      "skills": [
+        "abc-letter-names-upper",
+        "abc-letter-names-lower",
+        "ph-consonant-sounds",
+        "ph-short-vowels"
+      ],
+      "lessons": ["k2-u02-l02"]
+    },
+    {
+      "id": "k2-u02-c07",
+      "prompt": "I'd like 5 crackers, please. How many did you give me? (Then order 7 or 8.)\n\nYou need: a pile of 12 crackers or blocks; a plate",
+      "lookFor": "Counts out exactly 5 and exactly 7 from a bigger pile, stops, and answers 'How many?' without recounting.",
+      "ifNotYet": "'Give me 2' and 'Give me 3' at meals and clean-up for a week, moving each object as you count; then 4 and 5 with a five frame.",
+      "standards": ["K.CC.B.5"],
+      "milestone": "counts out a set of a given size and stops",
+      "skills": ["cc-count-out"],
+      "lessons": ["k2-u02-l05"]
+    },
+    {
+      "id": "k2-u02-c03",
+      "prompt": "What letter is this? What sound does it make? (N, n, C, c mixed with p and i.) Which letter does nest start with? Cat?\n\nYou need: letter cards N n C c p i; picture cards nest and cat",
+      "lookFor": "Names the letters and says /n/ and /k/ for 4 of 5 cards, without saying /s/ for C.",
+      "ifNotYet": "One letter at a time (N first), two-choice pointing, the nose-buzz and cookie-bite cues, and dough letters for a week.",
+      "standards": ["RF.K.1.d", "RF.K.3.a"],
+      "milestone": "names N n C c and says /n/ and /k/",
+      "skills": ["abc-letter-names-upper", "abc-letter-names-lower", "ph-consonant-sounds"],
+      "lessons": ["k2-u02-l03"]
+    },
+    {
+      "id": "k2-u02-c08",
+      "prompt": "What number is this? Put that many on the plate. (Mixed order, include 0.) Find the dot card that matches this numeral.\n\nYou need: numeral cards 0-5; dot cards 0-5; snacks and a plate",
+      "lookFor": "Names 5 of 6 numerals in mixed order, makes or matches each set, and leaves the plate empty for 0.",
+      "ifNotYet": "Numerals 1, 2 and 3 only, each on top of its dot card, for a week; then add 0, 4 and 5.",
+      "standards": ["K.CC.A.3"],
+      "milestone": "reads numerals 0 to 5 and matches them to sets",
+      "skills": ["cc-numeral-recognize"],
+      "lessons": ["k2-u02-l06"]
+    },
+    {
+      "id": "k2-u02-c04",
+      "prompt": "Where do I start reading? Show me with your finger. Move your finger the way we read while I read it. (At the end of line 1:) Where does my finger go now?\n\nYou need: a two-line note in your child's words with a green start dot",
+      "lookFor": "Points to the start, moves left to right, and sweeps back to the left of the next line.",
+      "ifNotYet": "Hand-over-hand pointing on one-line notes with a green start dot for a week; say 'start at the green dot' every time.",
+      "standards": ["RF.K.1.a"],
+      "milestone": "follows print left to right and top to bottom with a return sweep",
+      "skills": ["print-directionality"],
+      "lessons": ["k2-u02-l04"]
+    },
+    {
+      "id": "k2-u02-c09",
+      "prompt": "Detective, what shape is this? (A skinny triangle, an upside-down triangle, a turned square, a long rectangle, a small circle.)\n\nYou need: shape cards in different sizes and turns",
+      "lookFor": "Names all five, including the skinny triangle and the turned square.",
+      "ifNotYet": "One shape a week, triangle first, in many sizes and turns, with dough balls on the corners.",
+      "standards": ["K.G.A.2"],
+      "milestone": "names circle, square, triangle, rectangle in any size or turn",
+      "skills": ["geo-shapes-2d-name"],
+      "lessons": ["k2-u02-l07"]
+    },
+    {
+      "id": "k2-u02-c05",
+      "prompt": "I'll read it. Point to each word as I say it. Show me a space. If Grandpa reads this note tomorrow, what will it say?\n\nYou need: a one-line note of 3 to 5 one-clap words; a block or toy car",
+      "lookFor": "Points once for each word, stopping at the spaces; shows a space; says the note will say the same words.",
+      "ifNotYet": "Fridge Note Post Office twice a week, framing each word with two fingers and putting a block in each space.",
+      "standards": ["RF.K.1.b", "RF.K.1.c"],
+      "milestone": "points to each word, finds spaces, knows print says the same words",
+      "skills": ["print-concept-of-word", "print-meaning"],
+      "lessons": ["k2-u02-l04"]
+    },
+    {
+      "id": "k2-u02-c10",
+      "prompt": "How many sides does it have? How many corners? How do you know it's a triangle? How many corners does a circle have?\n\nYou need: triangle, square, rectangle and circle cards; small dough balls",
+      "lookFor": "Counts 3 and 3 for a triangle and 4 and 4 for a square and a rectangle, says a circle has no corners, and explains with sides or corners.",
+      "ifNotYet": "Count only corners, putting a dough ball on each, on triangles for a week.",
+      "standards": ["K.G.B.4"],
+      "milestone": "counts sides and corners of triangles, squares and rectangles",
+      "skills": ["geo-shape-attributes"],
+      "lessons": ["k2-u02-l07"]
+    },
+    {
+      "id": "k2-u02-c12",
+      "prompt": "These letters came with us from Unit 1. What letter? What sound? (M, m, S, s, A, a, T, t in mixed order.)\n\nYou need: letter cards M m S s A a T t",
+      "lookFor": "Names 7 of 8 cards and gives /m/, /s/, /a/ and /t/.",
+      "ifNotYet": "Give m, s, a and t their own Letter Bakery and Pantry Letter Hunt days in Unit 3 week 1, before adding new letters.",
+      "standards": ["RF.K.1.d", "RF.K.3.a", "RF.K.3.b"],
+      "milestone": "still names m s a t and says their sounds (later look at Unit 1)",
+      "skills": [
+        "abc-letter-names-upper",
+        "abc-letter-names-lower",
+        "ph-consonant-sounds",
+        "ph-short-vowels"
+      ],
+      "lessons": ["k2-u01-l02", "k2-u01-l03"]
+    },
+    {
+      "id": "k2-u02-c11",
+      "prompt": "Read my pattern with me. What comes next? And then? Now make a pattern of your own.\n\nYou need: pattern tiles in two colors, or spoons and forks",
+      "lookFor": "Reads the pattern aloud, adds the next 2 correctly, and makes an AB pattern with at least 3 repeats.",
+      "ifNotYet": "Chant and copy patterns tile under tile for a week, plus body patterns (clap, pat).",
+      "standards": ["MP7", "MP8"],
+      "milestone": "copies, extends and makes an AB pattern",
+      "skills": ["pat-recognize-copy", "pat-extend", "pat-create"],
+      "lessons": ["k2-u02-l08"]
+    },
+    {
+      "id": "k2-u02-c13",
+      "prompt": "(Read one sentence.) Which part of the picture shows that? (Cover the words on the next page.) What do you think the words say here? (In a fact book:) Which part of the photo shows what I read?\n\nYou need: a picture book with one picture on each page; a fact book with photos",
+      "lookFor": "Points to the part of the picture that shows the sentence, tells words that fit the next picture, and does the same in a fact book.",
+      "ifNotYet": "Repeat Pictures Go with the Words (k2-u02-l09) Day 1, acting out each sentence with a toy before looking at a picture; one picture point in every read-aloud.",
+      "standards": ["RL.K.7", "RI.K.7"],
+      "milestone": "finds the picture that shows what the words say, in a story and a fact book",
+      "skills": ["rc-illustrations"],
+      "lessons": ["k2-u02-l09"]
+    },
+    {
+      "id": "k2-u02-m1",
+      "prompt": "Put a triangle and a square card on the table, and numeral cards 0 to 5. Say: How many sides does the triangle have? Find that number. Now the square.\n\nYou need: shape cards (triangle, square), numeral cards 0 to 5",
+      "lookFor": "Counts 3 and 4 sides, touching each side once, and picks the 3 and 4 cards.",
+      "ifNotYet": "Play Shape Walk (trace the sides) and Numeral Match on different days, then join them again next week.",
+      "standards": ["K.G.B.4", "K.CC.A.3"],
+      "milestone": "counts the sides of a shape and finds the matching numeral",
+      "skills": ["geo-shape-attributes", "cc-numeral-recognize"],
+      "lessons": ["k2-u02-l07", "k2-u02-l06"]
+    },
+    {
+      "id": "k2-u02-m2",
+      "prompt": "Write \"I see Mom.\" with big spaces on a strip of paper (use a family word your child knows). Say: I'll read it, you point to each word. Now count the words. Find that number.\n\nYou need: a sentence strip, numeral cards 0 to 5",
+      "lookFor": "Points to each word as you read, left to right, says 3 and picks the 3 card.",
+      "ifNotYet": "Play Finger Hop on short family sentences for a week, then count the hops.",
+      "standards": ["RF.K.1.b", "RF.K.1.c", "K.CC.A.3", "RF.K.1.a"],
+      "milestone": "points to each word in a short sentence and finds the numeral for how many words",
+      "skills": ["print-concept-of-word", "print-directionality", "cc-numeral-recognize"],
+      "lessons": ["k2-u02-l04", "k2-u02-l06"]
+    }
+  ],
+  "manipulativePdfs": [
+    "manipulatives/rhyme-cards.pdf",
+    "manipulatives/letter-cards.pdf",
+    "manipulatives/picture-cards.pdf",
+    "manipulatives/alphabet-chart.pdf",
+    "manipulatives/name-card.pdf",
+    "manipulatives/number-path.pdf",
+    "manipulatives/counters.pdf",
+    "manipulatives/ten-frame.pdf",
+    "manipulatives/numeral-cards.pdf",
+    "manipulatives/dot-cards.pdf",
+    "manipulatives/five-frame.pdf",
+    "manipulatives/shape-cards.pdf",
+    "manipulatives/sort-mats.pdf",
+    "manipulatives/pattern-tiles.pdf",
+    "manipulatives/story-cards.pdf"
+  ]
+}

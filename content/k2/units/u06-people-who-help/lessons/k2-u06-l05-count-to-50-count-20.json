@@ -1,0 +1,152 @@
+{
+  "id": "k2-u06-l05",
+  "order": 5,
+  "title": "Count to 50; Count 20 Things",
+  "strand": "math",
+  "domain": "counting-cardinality",
+  "standards": ["K.CC.A.1", "K.CC.B.5"],
+  "skills": ["cc-rote-count", "cc-one-to-one", "cc-how-many"],
+  "foundations": [
+    "ELOF P-MATH 1",
+    "ELOF P-MATH 3",
+    "CA PLF Number Sense 1.1",
+    "CA PLF Number Sense 1.4"
+  ],
+  "objective": "I can count to 50. I can count 20 things, touching each one, and tell how many.",
+  "objectiveChild": "I can count to 50. I can count 20 things, touching each one, and tell how many.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "the 1-50 number path (glued into one long strip)",
+    "25 small things to count: dry pasta, cereal O's, buttons or counters",
+    "2 ten-frame mats (or an egg carton cut to 2 rows of 5, twice)",
+    "a muffin tin, baking tray or plate",
+    "dot cards 4, 5 and 6 (dice layout)",
+    "a chef's hat or apron for fun (optional)"
+  ],
+  "manipulatives": ["number-path", "ten-frame", "counters", "dot-cards"],
+  "vocabulary": [
+    "count",
+    "number",
+    "how many",
+    "the last number",
+    "touch",
+    "each one",
+    "twenty",
+    "thirty",
+    "forty",
+    "fifty",
+    "tray",
+    "row",
+    "count on",
+    "start",
+    "stop"
+  ],
+  "review": ["k2-u05-l05", "k2-u04-l05", "k2-u03-l06", "k2-u01-l07"],
+  "checks": [
+    {
+      "id": "k2-u06-l05-check",
+      "prompt": "During the We do or the egg hunt, ask your child to count aloud as high as they can. Then put 20 things in a line and ask, \"How many?\" On another day ask, \"Give me 15.\"",
+      "lookFor": "counts to 50 with no more than one slip (or to 30 steadily, which is on track), and counts 20 in a line, touching each once, and says \"20.\"",
+      "ifNotYet": "Almost: counts to 30 to 40 with help at a change-over, or counts 20 things with one or two slips that your child fixes when you point.\nNot yet: stops before 20 when saying numbers, or loses track counting more than 10 things. Go back to counting 10 to 15 things on one ten frame and singing the numbers to 30 daily.",
+      "standards": ["K.CC.A.1", "K.CC.B.5"],
+      "ifEasy": "Start counting from a number that is not 1: \"Start at 23 and count to 31.\" (This is K3's \"count on\" skill, so keep it playful.)",
+      "milestone": "Counts aloud from 1 to 50 with no more than one slip, and counts a line of 20 things touching each one and answers how many with 'twenty', on 3 different days, in 2 formats (Chef's Bakery and the Day 2 climb or the app). A steady count to 30 is on track; 50 is the stretch."
+    }
+  ],
+  "printablePdfs": ["printables/u06/k2-u06-l05.pdf"],
+  "printableSpec": {
+    "page_title": "Chef's Counting Bakery",
+    "instructions_for_parent": "Section 1: point and count from 21 to 50 with your child. Your child says each missing number; you or your child can write it (writing big numbers is not expected yet). Sections 2 and 3: your child touches each picture once while counting, then circles how many.",
+    "sections": [
+      {
+        "type": "number_line",
+        "prompt": "Count from 21 to 50. Say the missing numbers.",
+        "from": 21,
+        "to": 50,
+        "blanks": [25, 30, 40, 45, 50]
+      },
+      {
+        "type": "count_and_circle",
+        "prompt": "Touch each one and count. Circle how many.",
+        "items": [
+          {"picture": "muffin", "count": 12, "choices": [10, 12, 15]},
+          {"picture": "cookie", "count": 15, "choices": [15, 18, 20]}
+        ]
+      },
+      {
+        "type": "count_and_circle",
+        "prompt": "The farmer has two full cartons of eggs. Count them all. Circle how many.",
+        "items": [{"picture": "egg", "count": 20, "choices": [10, 19, 20]}]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "flash",
+        "say": "Quick look! How many dots?",
+        "dots": 5,
+        "layout": "dice",
+        "flashMs": 2000,
+        "options": [4, 5],
+        "answer": 5
+      },
+      {
+        "type": "show",
+        "say": "Chefs count a lot. Let's count to fifty!",
+        "show": {"picture": "chef"}
+      },
+      {
+        "type": "listen",
+        "say": "Count with me from twenty to thirty.",
+        "word": "20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30"
+      },
+      {
+        "type": "choose",
+        "say": "What comes after 29? Thirty, or twenty?",
+        "options": [{"numeral": 20}, {"numeral": 30}],
+        "answer": 1
+      },
+      {
+        "type": "listen",
+        "say": "Now from forty to fifty. Jump at fifty!",
+        "word": "40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50"
+      },
+      {
+        "type": "count",
+        "say": "Tap each muffin as you count. How many?",
+        "picture": "muffin",
+        "count": 8,
+        "arrangement": "scatter",
+        "options": [7, 8, 9],
+        "answer": 8
+      },
+      {
+        "type": "count",
+        "say": "Two full trays! Count them. Ten, or twenty?",
+        "picture": "cookie",
+        "count": 20,
+        "arrangement": "ten-frame",
+        "options": [10, 20],
+        "answer": 20
+      },
+      {
+        "type": "build",
+        "say": "Put 12 cookies on the plate.",
+        "target": 12,
+        "container": "plate",
+        "item": "cookie"
+      },
+      {
+        "type": "build",
+        "say": "Fill the egg tray with 10 eggs.",
+        "target": 10,
+        "container": "ten-frame",
+        "item": "egg"
+      },
+      {"type": "done", "say": "Great counting, chef! You touched each one!"}
+    ]
+  }
+}

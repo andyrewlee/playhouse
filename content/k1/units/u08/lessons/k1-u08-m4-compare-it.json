@@ -1,0 +1,142 @@
+{
+  "id": "k1-u08-m4",
+  "order": 4,
+  "title": "Compare It!",
+  "strand": "math",
+  "domain": "comparing",
+  "week": 32,
+  "standards": ["K.CC.C.6", "K.MD.A.2"],
+  "skills": ["cc-compare-groups", "md-compare-direct"],
+  "foundations": ["P-MATH 4", "P-MATH 8"],
+  "objective": "Compares groups and objects using more, fewer, bigger, longer and heavier.",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "More-fewer cards (to print)",
+    "big-little cards (to print)",
+    "long-short strips (to print)",
+    "heavy-light cards (to print)",
+    "counters (to print)",
+    "a baby item of your child's",
+    "a shoe of yours and of your child's",
+    "a basket",
+    "a can of soup",
+    "a sock",
+    "a red card and a green card",
+    "4 feeling faces"
+  ],
+  "manipulatives": [
+    "more-fewer-cards",
+    "big-little-cards",
+    "long-short-strips",
+    "heavy-light-cards",
+    "counters"
+  ],
+  "vocabulary": ["more", "fewer", "bigger", "longer", "heavier", "compare"],
+  "review": ["k1-u03-m2", "k1-u04-m2", "k1-u05-m4", "k1-u06-m3", "k1-u06-m4", "k1-u07-m3"],
+  "prerequisites": ["k1-u04-m2", "k1-u06-m4"],
+  "checks": [
+    {
+      "id": "k1-u08-m4-check",
+      "prompt": "On a review day, play the detective basket with 4 pairs: one each of big-little, long-short, heavy-light and more-fewer (2 vs 6).",
+      "lookFor": "your child picks right on at least 3 of 4 using the compare word, including \"more\" for 2 vs 6.",
+      "ifNotYet": "Not yet looks like: your child guesses, or uses \"big\" for every kind of pair. Not yet, do one kind per day with the Scaffold moves; got it, check again a week later.",
+      "standards": ["K.CC.C.6", "K.MD.A.2"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u08-m4.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Compare Detective",
+        "skill_ids": ["md-compare-direct", "cc-compare-groups"],
+        "instruction_for_parent": "Read each question. Your child colors the one that answers it.",
+        "layout": "pairs",
+        "items": [
+          {
+            "pictures": ["elephant", "mouse"],
+            "sizes": ["large", "small"],
+            "task": "color the bigger one"
+          },
+          {
+            "pictures": ["snake", "worm"],
+            "lengths": ["long", "short"],
+            "task": "color the longer one"
+          },
+          {"pictures": ["rock", "feather"], "task": "color the heavier one"},
+          {"pictures": ["star", "star"], "counts": [6, 2], "task": "color the group with more"}
+        ]
+      },
+      {
+        "title": "Then and Now",
+        "skill_ids": ["md-compare-direct"],
+        "instruction_for_parent": "Your child stands on the page while you trace around their foot. Draw or glue their baby sock beside it. Ask: Which is bigger?",
+        "layout": "free-draw",
+        "items": [{"picture": "sock", "task": "trace your child's foot next to the baby sock and compare"}]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. They compare two things on each screen. Say the full sentence back to them.",
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Which group has more stars?",
+        "hints": [
+          "Hmm, let's look again.",
+          "Which group has lots? Which has just a few?",
+          "This group has lots of stars. Tap it."
+        ],
+        "praise": "You found the group with more stars.",
+        "parentCard": "Ask: Which group has fewer?",
+        "options": [{"picture": "stars-6"}, {"picture": "stars-2"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Tap the longer snake.",
+        "hints": [
+          "Hmm, let's look again.",
+          "They start together. Look at the ends.",
+          "This snake goes farther. Tap the longer one."
+        ],
+        "praise": "You looked at the ends and found the longer snake.",
+        "parentCard": "Compare two spoons side by side.",
+        "options": [{"picture": "snake", "size": 1}, {"picture": "snake", "size": 0.5}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Which one is heavier?",
+        "hints": [
+          "Hmm, let's look again.",
+          "Which would be hard to lift?",
+          "A rock is heavy. Tap the rock."
+        ],
+        "praise": "You picked the heavy rock.",
+        "parentCard": "Ask: What is light like a feather?",
+        "options": [{"picture": "rock"}, {"picture": "feather"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Tap the bigger one.",
+        "hints": [
+          "Hmm, let's look again.",
+          "The baby sock is tiny. Which is bigger?",
+          "Your foot grew big! Tap the foot."
+        ],
+        "praise": "You found the bigger one. You grew!",
+        "parentCard": "Hold your child's baby sock next to their foot.",
+        "options": [{"picture": "foot"}, {"picture": "sock"}],
+        "answer": 0
+      },
+      {
+        "type": "done",
+        "say": "All done! Next time you are a Compare Detective.",
+        "offscreen": "Detective basket comparing game"
+      }
+    ]
+  }
+}

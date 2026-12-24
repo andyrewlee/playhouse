@@ -1,0 +1,147 @@
+{
+  "id": "g8-m09-l04",
+  "order": 4,
+  "title": "Angle sums and exterior angles of triangles",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.G.A.5", "MP3"],
+  "objective": "Your child learns why the three angles of every triangle add to 180 degrees, first by tearing off the corners of a paper triangle and arranging three copies along a line, then with an argument that uses a line parallel to one side and alternate interior angles. They learn that an exterior angle of a triangle equals the sum of the two interior angles that are not next to it, and use both facts to find unknown angles and solve angle equations.",
+  "objectiveChild": "I can explain why the angles of a triangle add to 180 degrees and use that and the exterior angle fact to find unknown angles.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Newspaper or a paper grocery bag",
+    "Three sheets of paper",
+    "Scissors",
+    "A ruler",
+    "Tape",
+    "Colored pencils",
+    "Two dice",
+    "Chalk or masking tape",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "interior angle", "meaning": "An angle inside a shape, at one of its corners."},
+    {"word": "exterior angle", "meaning": "The angle made outside a triangle when one side is extended past a corner. It makes a straight line with the interior angle at that corner."},
+    {"word": "remote interior angles", "meaning": "For an exterior angle, the two interior angles at the other two corners, the ones not next to it."},
+    {"word": "angle sum", "meaning": "What the angles of a shape add up to. For every triangle it is 180 degrees."}
+  ],
+  "prerequisites": ["g8-m09-l03"],
+  "checks": [
+    {
+      "id": "g8-m09-l04-c1",
+      "prompt": "Say: 'A triangle has angles of 35 degrees and 85 degrees. Find the third angle. Then find the exterior angle at that third corner two different ways.'",
+      "lookFor": "The third angle is 180 − 35 − 85 = 60 degrees. The exterior angle is 180 − 60 = 120 degrees, and also 35 + 85 = 120 degrees, the sum of the two remote interior angles.",
+      "ifNotYet": "Draw the triangle, extend one side with the ruler, and shade the exterior angle and the two far corners in the same color. Say 'outside equals the two far inside' before working. Do one triangle a day for a week, finding the exterior angle both ways, then ask again.",
+      "standards": ["8.G.A.5"],
+      "milestone": "Both checks right on one day, with a reason that uses parallel lines or a straight line."
+    },
+    {
+      "id": "g8-m09-l04-c2",
+      "prompt": "Draw a triangle ABC and a line through A parallel to side BC. Say: 'Use this line to convince me that the angles of any triangle add to 180 degrees.'",
+      "lookFor": "Your child marks the two angles beside angle A on the new line and says each one is an alternate interior angle with angle B or angle C, so it is equal to it. The three angles at A then sit along a straight line, so angle A + angle B + angle C = 180 degrees.",
+      "ifNotYet": "Redo the torn-corners activity and lay the three corners along the parallel line on top of the drawing, so the pieces sit where the argument says. Then color each pair of alternate interior angles the same color. Practice the argument aloud once a day for a week, then ask again.",
+      "standards": ["8.G.A.5", "MP3"],
+      "milestone": "Both checks right on one day, with a reason that uses parallel lines or a straight line."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m09-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Angle sums and exterior angles of triangles",
+        "instructions_parent": "Your child sketches each triangle in the work space and names the fact used: the angles of a triangle add to 180°, or an exterior angle equals the two remote interior angles.",
+        "items": [
+          {"type": "problem", "text": "Siosaia's sailboat has a triangle sail with angles of 52° and 71°. Find the third angle.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "A right triangle has an acute angle of 38°. Find the other acute angle.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "The front wall of an A-frame cabin is an isosceles triangle. Its two bottom angles are 67° each. Find the angle at the peak.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Hana sews a pennant flag shaped like an isosceles triangle. The tip angle is 40°, and the two angles at the stick are equal. Find them.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "In triangle ABC, angle A is 55° and angle B is 68°. Find the exterior angle at C.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "An exterior angle of a triangle is 140°, and its two remote interior angles are equal. Find them.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "The angles of a triangle are (x + 10)°, (2x)° and (3x − 10)°. Find x and all three angles.", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "An exterior angle is (4x)°, and its remote interior angles are (x + 20)° and (2x + 5)°. Find x and all three of these angles.", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "Can a triangle have two obtuse angles? Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A delivery robot drives around a triangle-shaped block. At each corner it turns to face along the next side, always turning the same way, and it ends facing the way it started. Explain why its three turns add to 360°.", "answer": "lines", "lines": 3, "work": 0.8}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "The angles of every triangle add to 180 degrees. An exterior angle equals the sum of the two interior angles that are not next to it.", "show": [{"text": "a + b + c = 180°"}, {"text": "exterior angle = sum of the two remote interior angles"}]},
+      {
+        "type": "choose",
+        "say": "A triangle has angles of 48 degrees and 67 degrees. What is the third angle?",
+        "options": [{"text": "75°"}, {"text": "115°"}, {"text": "65°"}],
+        "answer": 2,
+        "hints": [
+          "What do the three angles of every triangle add up to?",
+          "Add the two angles you know, then subtract that total from 180."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Triangle ABC has angle A = 40 degrees and angle B = 75 degrees. Side BC is extended past C. What is the exterior angle at C?",
+        "options": [{"text": "65°"}, {"text": "115°"}, {"text": "140°"}],
+        "answer": 1,
+        "hints": [
+          "Which two interior angles are not next to the exterior angle at C?",
+          "The exterior angle equals the sum of those two remote interior angles. You could also find angle C first and subtract it from 180."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "An exterior angle of a triangle is 130 degrees. One of the two remote interior angles is 72 degrees. What is the other remote interior angle?",
+        "options": [{"text": "58°"}, {"text": "50°"}, {"text": "108°"}],
+        "answer": 0,
+        "hints": [
+          "The two remote interior angles add up to what?",
+          "They add up to the exterior angle. What do you add to 72 to get 130?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Could these three angles be the angles of one triangle?",
+        "bins": [{"text": "yes, a triangle"}, {"text": "no"}],
+        "items": [
+          {"text": "50°, 60°, 70°", "bin": 0},
+          {"text": "90°, 45°, 45°", "bin": 0},
+          {"text": "30°, 30°, 120°", "bin": 0},
+          {"text": "100°, 50°, 40°", "bin": 1},
+          {"text": "60°, 60°, 50°", "bin": 1},
+          {"text": "90°, 90°, 20°", "bin": 1}
+        ],
+        "hints": [
+          "Add the three angles in each set. What total do you need?",
+          "Only sets that add to exactly 180 degrees can be a triangle's angles."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The angles of a triangle are x degrees, 2x degrees and 3x degrees. What is the largest angle?",
+        "options": [{"text": "90°"}, {"text": "30°"}, {"text": "60°"}],
+        "answer": 0,
+        "hints": [
+          "Write an equation: the three angles add to 180. How many x's are there in all?",
+          "6x = 180, so find x first. The largest angle is 3x, not x."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You extend one side at each corner of a triangle, going around in the same direction, to make three exterior angles. What do the three exterior angles add up to?",
+        "options": [{"text": "180°"}, {"text": "540°"}, {"text": "360°"}],
+        "answer": 2,
+        "hints": [
+          "Each exterior angle and its interior angle make a straight line. What do the three straight lines add to together?",
+          "Three straight lines are 3 × 180 = 540 degrees. Take away the triangle's own angles."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You explained why a triangle's angles add to 180 degrees and used exterior angles to find unknown angles.",
+        "offscreen": "Cut a triangle of any shape from paper, tear off its three corners and lay them point to point. Do they always make a straight line? Try a long thin triangle too."
+      }
+    ]
+  }
+}

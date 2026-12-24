@@ -1,0 +1,154 @@
+{
+  "id": "g3-h01-l02",
+  "order": 2,
+  "title": "Maps that zoom in and out",
+  "strand": "history",
+  "domain": "Geography",
+  "standards": ["D2.Geo.3.3-5"],
+  "objective": "Your child maps one place at three scales, finds out what each map shows and hides, and uses zoomed-in and zoomed-out maps to say where natural features and things people made are.",
+  "objectiveChild": "I can choose the right map for a question and use it to say where things are.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "3 index cards of the same size",
+    "A pencil and a ruler",
+    "An online map, or a road atlas with town and country pages",
+    "Small slips of paper for the game"
+  ],
+  "vocabulary": [
+    { "word": "scale", "meaning": "How much a map shrinks the real world." },
+    { "word": "scale bar", "meaning": "A small ruler on a map that shows how much real ground it stands for." },
+    { "word": "environmental feature", "meaning": "Something in a place that nature made, such as a river or a mountain." },
+    { "word": "cultural feature", "meaning": "Something in a place that comes from people, such as a road, a border or a language." },
+    { "word": "atoll", "meaning": "A ring of low coral islands around a pool of sea water." }
+  ],
+  "prerequisites": ["g3-h01-l01"],
+  "checks": [
+    {
+      "id": "g3-h01-l02-c1",
+      "prompt": "Say: 'I have a map of one town and a map of the whole country. I want to know two things: where the swimming pool is, and whether the town is near the sea. Which map do I use for each? Why?'",
+      "lookFor": "The town map for the pool, because small things show only when you're zoomed in. The country map for the sea, because it shows a big area.",
+      "ifNotYet": "Lay out the three cards from Day 1. Ask one question a day and have your child pick the card that answers it, and say what the other two leave out.",
+      "standards": ["D2.Geo.3.3-5"],
+      "milestone": "Uses maps of different scales to say where natural and human-made features are."
+    },
+    {
+      "id": "g3-h01-l02-c2",
+      "prompt": "Open an online map of any town by a river or coast. Say: 'Zoom in and out as you like. Tell me where this town is, using one thing nature made and one thing people made.'",
+      "lookFor": "Uses the zoomed-out view for a river, coast or mountains, and either view for a road, border or bigger city. Sorts them correctly.",
+      "ifNotYet": "Look at one town a day. First ask only 'What did nature put here?' and the next day 'What did people put here?'",
+      "standards": ["D2.Geo.3.3-5"],
+      "milestone": "Uses maps of different scales to say where natural and human-made features are."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-h01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Maps that zoom in and out",
+        "instructions_parent": "Put the cards and the passage away first. Sela Island is made up. Your child uses both maps for 3 to 6. In 8, look for one thing on each map that the other can't show.",
+        "items": [
+          { "type": "info", "title": "Map A: Sela Island", "text": "North is at the top. The scale bar shows 20 miles.", "visual": { "kind": "figure", "width": 6.2, "height": 2.9, "shapes": [
+            { "rect": [0, 0, 6.2, 2.9], "fill": "water" },
+            { "poly": [0.8, 0.6, 1.9, 0.3, 3.4, 0.4, 4.7, 0.7, 5.1, 1.5, 4.6, 2.3, 3.2, 2.6, 1.6, 2.5, 0.7, 1.7], "fill": "ground" },
+            { "poly": [1.2, 1.5, 1.45, 2.05, 1.7, 1.5], "fill": "stone" },
+            { "poly": [1.6, 1.3, 1.9, 1.95, 2.2, 1.3], "fill": "stone" },
+            { "poly": [1.3, 1.0, 1.55, 1.5, 1.8, 1.0], "fill": "stone" },
+            { "line": [2.1, 1.45, 2.8, 1.7, 3.6, 1.45, 4.3, 1.6, 5.05, 1.5], "stroke": "#3b82b5", "width": 2.5 },
+            { "circle": [4.9, 1.42, 0.07], "fill": "dark" },
+            { "text": "Port Rosa", "at": [4.05, 1.12], "size": 11, "bold": true },
+            { "circle": [2.45, 1.05, 0.07], "fill": "dark" },
+            { "text": "Hill Town", "at": [2.55, 0.85], "size": 11, "bold": true },
+            { "text": "mountains", "at": [1.2, 0.78], "size": 10 },
+            { "text": "Blue River", "at": [3.05, 1.75], "size": 10 },
+            { "text": "sea", "at": [5.6, 2.4], "size": 11 },
+            { "line": [5.2, 0.3, 6.0, 0.3], "stroke": "dark", "width": 2 },
+            { "text": "20 miles", "at": [5.6, 0.1], "size": 9, "align": "center" }
+          ] } },
+          { "type": "info", "title": "Map B: Port Rosa", "text": "This is the same town, zoomed in.", "visual": { "kind": "figure", "width": 6.2, "height": 2.7, "shapes": [
+            { "rect": [0, 0, 6.2, 2.7], "fill": "ground" },
+            { "rect": [5.2, 0, 1.0, 2.7], "fill": "water" },
+            { "line": [0, 1.7, 1.6, 1.6, 3.4, 1.75, 5.25, 1.65], "stroke": "#3b82b5", "width": 9 },
+            { "line": [0, 0.9, 5.2, 0.9], "stroke": "gray", "width": 5 },
+            { "line": [2.5, 0, 2.5, 1.5], "stroke": "gray", "width": 5 },
+            { "rect": [2.75, 1.05, 0.75, 0.42], "fill": "yellow" },
+            { "text": "market", "at": [3.12, 1.2], "size": 10, "align": "center" },
+            { "rect": [3.8, 1.05, 0.8, 0.42], "fill": "wood" },
+            { "text": "mosque", "at": [4.2, 1.2], "size": 10, "align": "center" },
+            { "rect": [0.7, 0.2, 0.75, 0.45], "fill": "stone" },
+            { "text": "library", "at": [1.07, 0.36], "size": 10, "align": "center" },
+            { "rect": [3.0, 0.2, 0.9, 0.45], "fill": "grass" },
+            { "text": "park", "at": [3.45, 0.36], "size": 10, "align": "center" },
+            { "text": "Main Street", "at": [0.15, 1.02], "size": 9 },
+            { "text": "Blue River", "at": [0.4, 1.95], "size": 10 },
+            { "text": "harbor", "at": [5.7, 0.95], "size": 11, "align": "center", "bold": true }
+          ] } },
+          { "type": "problem", "text": "A map zooms out. What happens to the things on it? What do you gain, and what do you lose?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Sort these into two lists, made by nature and made by people: river, language, mountain, temple, desert, border.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Look at Map A. Describe where Port Rosa is, using two things nature made.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Look at Map B. What did people build beside the river?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "You are at the library in Port Rosa and want to walk to the harbor. Which map do you need? Why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A family wants to know if Hill Town is closer to the mountains or to the sea. Which map helps, and what is the answer?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why did Marshall Islands navigators make one chart of a whole chain of islands and another of just a few?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Draw two maps of the same place that you know well, one zoomed in and one zoomed out. Put one thing on each that can't be seen on the other.", "answer": "space", "space": 2.4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "A map can show one street or the whole world, but not both at once. Let's pick the right map for the job.", "show": [{ "text": "zoomed in" }, { "text": "zoomed out" }] },
+      {
+        "type": "place",
+        "say": "Which map answers each question?",
+        "items": [{ "text": "Where is the bus stop?" }, { "text": "Which ocean is by Brazil?" }, { "text": "Is our state next to Canada?" }],
+        "spots": [{ "text": "world map" }, { "text": "town map" }, { "text": "country map" }],
+        "answer": [1, 0, 2],
+        "hints": ["How big is the thing each question asks about?", "A bus stop is tiny, so you must zoom in. An ocean is huge, so you must zoom out."]
+      },
+      {
+        "type": "sort",
+        "say": "Did nature make it, or did people?",
+        "bins": [{ "text": "Nature" }, { "text": "People" }],
+        "items": [
+          { "text": "a river", "bin": 0 },
+          { "text": "a border", "bin": 1 },
+          { "text": "a cornfield", "bin": 1 },
+          { "text": "a mountain", "bin": 0 },
+          { "text": "a language", "bin": 1 },
+          { "text": "a desert", "bin": 0 }
+        ],
+        "hints": ["If people had never lived there, would it still be there?", "A field needs somebody to plant it. A border needs somebody to agree on it."]
+      },
+      {
+        "type": "order",
+        "say": "Put these maps in order, from the most zoomed in to the most zoomed out.",
+        "items": [{ "text": "a bedroom" }, { "text": "a town" }, { "text": "a country" }, { "text": "the world" }],
+        "hints": ["Which map shows the smallest area?", "Each one fits inside the next. What does your bedroom fit inside?"]
+      },
+      {
+        "type": "choose",
+        "say": "You zoom out from a city to the whole country. What is most likely to disappear?",
+        "options": [{ "text": "the coast" }, { "text": "the country's name" }, { "text": "a playground" }],
+        "answer": 2,
+        "hints": ["Everything is shrinking. What gets too small to draw first?", "Which of these could you walk across in one minute?"]
+      },
+      {
+        "type": "choose",
+        "say": "You want to see whether big cities in a country are near rivers. Which map is best?",
+        "options": [{ "text": "one map of the whole country" }, { "text": "a street map of one city" }, { "text": "a map of the world" }],
+        "answer": 0,
+        "hints": ["Do you need to see one city or many cities at once?", "On a world map, would there be room for the rivers of one country?"]
+      },
+      {
+        "type": "choose",
+        "say": "A map doesn't show your street. What does that tell you?",
+        "options": [{ "text": "The map is wrong" }, { "text": "The map shows too big an area for one street" }, { "text": "The street isn't real" }],
+        "answer": 1,
+        "hints": ["Is your street still there when you look out of the window?", "What does a mapmaker have to leave off when the area is very big?"]
+      },
+      { "type": "done", "say": "You know when to zoom in and when to zoom out.", "offscreen": "Draw a map of just your pillow. Then draw one of your whole bed on the same size paper." }
+    ]
+  }
+}

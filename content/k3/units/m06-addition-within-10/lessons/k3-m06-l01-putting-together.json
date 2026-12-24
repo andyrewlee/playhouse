@@ -1,0 +1,284 @@
+{
+  "id": "k3-m06-l01",
+  "order": 1,
+  "title": "Putting together",
+  "strand": "math",
+  "domain": "Math",
+  "week": 17,
+  "standards": ["K.OA.A.1", "PK.CS"],
+  "objective": "Your child pushes two groups of real objects together (totals up to 10), finds how many in all, and says it as '4 and 2 make 6'. They also show the same thing on their fingers. This is a put-together problem with the total unknown: both groups are there from the start and nothing comes or goes.",
+  "objectiveChild": "I can put two groups together and tell how many in all.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "About 10 buttons or coins",
+    "Two paper lunch bags or two clean socks",
+    "A baking tray or a big plate",
+    "About 10 small toys of two kinds (for example 5 cars and 5 blocks)",
+    "Ten frame mat",
+    "Two-color counters (or beans painted on one side)",
+    "Paper and a pencil",
+    "A bowl of dry pasta or dried beans",
+    "Four napkins",
+    "Three cards numbered 1, 2 and 3",
+    "Two small plates"
+  ],
+  "manipulatives": ["k3-pr-number-bond-mat", "k3-pr-ten-frame", "k3-pr-counters"],
+  "vocabulary": [
+    {"word": "in all", "meaning": "How many there are when we count every one."},
+    {"word": "together", "meaning": "Pushed into one group."},
+    {"word": "add", "meaning": "Put groups together to find how many in all."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m06-l01-c1",
+      "prompt": "Put 2 blocks and 3 cars on the table. 'How many toys in all?'",
+      "lookFor": "5",
+      "ifNotYet": "Spend one more day on the ten frame, keeping totals to 5 and saying '__ and __ make __' together before moving to the next lesson.",
+      "standards": ["K.OA.A.1"],
+      "milestone": "Both totals correct, with each object counted once."
+    },
+    {
+      "id": "k3-m06-l01-c2",
+      "prompt": "'Show me 4 fingers and 2 more fingers on your other hand. How many fingers in all?'",
+      "lookFor": "6",
+      "ifNotYet": "Spend one more day on the ten frame, keeping totals to 5 and saying '__ and __ make __' together before moving to the next lesson.",
+      "standards": ["K.OA.A.1"],
+      "milestone": "Both totals correct, with each object counted once."
+    },
+    {
+      "id": "k3-m06-l01-c3",
+      "prompt": "'I have 5 grapes and you have 2 grapes. How many grapes in all?' (Your child may use counters.)",
+      "lookFor": "7",
+      "ifNotYet": "Spend one more day on the ten frame, keeping totals to 5 and saying '__ and __ make __' together before moving to the next lesson.",
+      "standards": ["K.OA.A.1"],
+      "milestone": "Both totals correct, with each object counted once."
+    },
+    {
+      "id": "k3-m06-l01-c4",
+      "prompt": "Say: 'A robot put 2 blocks and 3 blocks together and said 4. Is the robot right?'",
+      "lookFor": "No. Your child counts or uses fingers and says 2 and 3 make 5.",
+      "ifNotYet": "Spend one more day on the ten frame, keeping totals to 5 and saying '__ and __ make __' together before moving to the next lesson.",
+      "standards": ["PK.CS", "K.OA.A.1"],
+      "milestone": "Both totals correct, with each object counted once."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m06-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How Many in All?",
+        "instructions_parent": "Read each line to your child. For the frames, they color the first number red and the second number yellow in the next boxes, then count all and write the total. For the pictures, they count all of them and write or circle how many.",
+        "items": [
+          {
+            "type": "fill-frame",
+            "number": 5,
+            "frame": "ten",
+            "prompt": "Color 3 red and 2 yellow. How many in all? __"
+          },
+          {
+            "type": "fill-frame",
+            "number": 7,
+            "frame": "ten",
+            "prompt": "Color 4 red and 3 yellow. How many in all? __"
+          },
+          {"type": "count-circle", "picture": "duck", "count": 6, "choices": [5, 6, 7]},
+          {"type": "count-write", "picture": "apple", "count": 8},
+          {
+            "type": "draw-box",
+            "prompt": "Draw 2 balls and 4 more balls next to them. How many balls in all? Write it: __ and __ make __",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-number-bond-mat", "k3-pr-ten-frame", "k3-pr-counters"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "build",
+        "say": "Use red and yellow counters. Make my number in all. Make 5.",
+        "target": 5,
+        "container": "ten-frame",
+        "item": "counter",
+        "twoColor": true,
+        "hints": [
+          "Put some red counters in first and count them. How many red did you put?",
+          "Now add yellow and count on from your red ones. Stop when you say 5. How many in all?"
+        ]
+      },
+      {
+        "type": "build",
+        "say": "Make 7.",
+        "target": 7,
+        "container": "ten-frame",
+        "item": "counter",
+        "twoColor": true,
+        "hints": [
+          "Put some red counters in first and count them. How many red did you put?",
+          "Now add yellow and count on from your red ones. Stop when you say 7. How many in all?"
+        ]
+      },
+      {
+        "type": "build",
+        "say": "Make 6.",
+        "target": 6,
+        "container": "ten-frame",
+        "item": "counter",
+        "twoColor": true,
+        "hints": [
+          "Put some red counters in first and count them. How many red did you put?",
+          "Now add yellow and count on from your red ones. Stop when you say 6. How many in all?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Listen to the story. How many in all? There are 3 red apples and 2 green apples in the bowl. How many apples in all?",
+        "a": 3,
+        "b": 2,
+        "op": "+",
+        "options": [4, 5, 6],
+        "answer": 5,
+        "picture": "apple",
+        "hints": [
+          "Count the pictures. How many are in the first group? Hold up 3 fingers.",
+          "Now put up 2 more and count on from 3. How many fingers are up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "4 ducks are on the grass and 1 duck is on a rock. How many ducks in all?",
+        "a": 4,
+        "b": 1,
+        "op": "+",
+        "options": [4, 5, 6],
+        "answer": 5,
+        "picture": "duck",
+        "hints": [
+          "Plus one means just one more. Say 4. What comes next?",
+          "Hold up 4 fingers. Put up one more. How many now?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Mom has 2 cookies and I have 4 cookies. How many cookies in all?",
+        "a": 2,
+        "b": 4,
+        "op": "+",
+        "options": [5, 6, 7],
+        "answer": 6,
+        "picture": "cookie",
+        "hints": [
+          "Count the pictures. How many are in the first group? Hold up 2 fingers.",
+          "Now put up 4 more and count on from 2. How many fingers are up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "There are 5 big fish and 3 little fish in the tank. How many fish in all?",
+        "a": 5,
+        "b": 3,
+        "op": "+",
+        "options": [7, 8, 9],
+        "answer": 8,
+        "picture": "fish",
+        "hints": [
+          "Count the pictures. How many are in the first group? Hold up 5 fingers.",
+          "Now put up 3 more and count on from 5. How many fingers are up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Count the two groups. How many in all?",
+        "a": 2,
+        "b": 2,
+        "op": "+",
+        "options": [3, 4, 5],
+        "answer": 4,
+        "picture": "car",
+        "hints": [
+          "This is a double: 2 and 2. Can you show 2 on each hand?",
+          "Now count all the fingers you are holding up. How many?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Count the two groups. How many in all?",
+        "a": 4,
+        "b": 3,
+        "op": "+",
+        "options": [6, 7, 8],
+        "answer": 7,
+        "picture": "block",
+        "hints": [
+          "Count the pictures. How many are in the first group? Hold up 4 fingers.",
+          "Now put up 3 more and count on from 4. How many fingers are up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Count the two groups. How many in all?",
+        "a": 5,
+        "b": 2,
+        "op": "+",
+        "options": [6, 7, 8],
+        "answer": 7,
+        "picture": "balloon",
+        "hints": [
+          "Count the pictures. How many are in the first group? Hold up 5 fingers.",
+          "Now put up 2 more and count on from 5. How many fingers are up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Count the two groups. How many in all?",
+        "a": 3,
+        "b": 3,
+        "op": "+",
+        "options": [5, 6, 7],
+        "answer": 6,
+        "picture": "star",
+        "hints": [
+          "This is a double: 3 and 3. Can you show 3 on each hand?",
+          "Now count all the fingers you are holding up. How many?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "The robot added the groups, but one step is wrong. Tap it. The robot added 3 apples and 2 apples and said 6 in all. Which step is wrong?",
+        "steps": [
+          {"dots": 3, "name": "3 apples"},
+          {"dots": 2, "name": "2 more apples"},
+          {"numeral": 6, "name": "6 in all"}
+        ],
+        "wrong": 2,
+        "fix": {"numeral": 5, "name": "5 in all"},
+        "hints": [
+          "Count the dots in the first two steps. How many is that all together?",
+          "Is it the same number as the robot's last step?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "The robot added 4 cars and 1 car and said 4 in all. Which step is wrong?",
+        "steps": [
+          {"dots": 4, "name": "4 cars"},
+          {"dots": 1, "name": "1 more car"},
+          {"numeral": 4, "name": "4 in all"}
+        ],
+        "wrong": 2,
+        "fix": {"numeral": 5, "name": "5 in all"},
+        "hints": [
+          "If one more car comes, should the number get bigger?",
+          "Hold up 4 fingers and put up 1 more. How many fingers?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Two Plates: Put a few crackers on your plate and a few on your child's (totals up to 10). 'I have 3 and you have 4. How many crackers in all on the table?' They push them onto one plate and count. Then they set up the plates and ask you."
+      }
+    ]
+  }
+}

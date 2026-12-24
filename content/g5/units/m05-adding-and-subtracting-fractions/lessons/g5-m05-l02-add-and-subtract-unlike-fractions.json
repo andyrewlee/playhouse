@@ -1,0 +1,167 @@
+{
+  "id": "g5-m05-l02",
+  "order": 2,
+  "title": "Add and subtract fractions with unlike denominators",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.NF.A.1", "MP2"],
+  "objective": "Your child adds and subtracts fractions with different denominators by first rewriting them with a common denominator, then adding or subtracting the numerators: 2/3 + 5/4 = 8/12 + 15/12 = 23/12. They write a sum over 1 as a mixed number and explain why adding the tops and adding the bottoms gives a wrong answer.",
+  "objectiveChild": "I can add and subtract fractions with different denominators by giving them a common denominator first.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A clear liquid measuring cup with cup marks",
+    "A 1/2 cup measure",
+    "A 1/3 cup measure",
+    "A jug of water or a bowl of dry rice",
+    "A tray to pour over",
+    "Masking tape",
+    "A marker",
+    "Grid paper",
+    "2 colored pencils",
+    "16 index cards",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "unlike denominators", "meaning": "Denominators that are different, like the 3 and the 4 in 2/3 and 1/4."},
+    {"word": "numerator", "meaning": "The top number. It counts how many pieces you have."},
+    {"word": "denominator", "meaning": "The bottom number. It tells what size the pieces are."}
+  ],
+  "prerequisites": ["g5-m05-l01"],
+  "checks": [
+    {
+      "id": "g5-m05-l02-c1",
+      "prompt": "Say: 'What is 1/2 + 2/5? Show how you renamed the fractions.'",
+      "lookFor": "9/10, from 5/10 + 4/10. Your child rewrites both fractions in tenths before adding the numerators, and keeps the denominator 10.",
+      "ifNotYet": "Draw a rectangle on grid paper 2 squares by 5 squares, shade 1/2 in one color and 2/5 in another, and count the tenths. Do one sum a day like this for a week, then ask again.",
+      "standards": ["5.NF.A.1", "MP2"],
+      "milestone": "All checks right on one day, each with the renamed fractions shown."
+    },
+    {
+      "id": "g5-m05-l02-c2",
+      "prompt": "Say: 'What is 7/8 - 1/3?'",
+      "lookFor": "13/24, from 21/24 - 8/24. Any correct common denominator counts.",
+      "ifNotYet": "Write the two renamed fractions on their own line before subtracting. Practice with 3/4 - 1/3, 5/6 - 1/4 and 7/8 - 1/2 for a week.",
+      "standards": ["5.NF.A.1"],
+      "milestone": "All checks right on one day, each with the renamed fractions shown."
+    },
+    {
+      "id": "g5-m05-l02-c3",
+      "prompt": "Say: 'Kai says 1/2 + 1/3 = 2/5. Is Kai right? How do you know?'",
+      "lookFor": "No. 2/5 is less than 1/2, but adding 1/3 to 1/2 must give more than 1/2. The right sum is 3/6 + 2/6 = 5/6.",
+      "ifNotYet": "Lay the halves and thirds strips end to end and compare with the sixths strip. Then ask: 'Should the answer be more or less than the 1/2 we started with?'",
+      "standards": ["5.NF.A.1", "MP2"],
+      "milestone": "All checks right on one day, each with the renamed fractions shown."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m05-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Add and subtract fractions with unlike denominators",
+        "instructions_parent": "Your child renames both fractions with a common denominator before adding or subtracting, and writes the answer in the box. For problems 5 to 9 they write the renamed fractions in the first two boxes and the answer in the last.",
+        "items": [
+          {"type": "equation", "expression": "1/2 + 1/4 = ___", "text": "Farah drank 1/2 cup of juice at breakfast and 1/4 cup at lunch. How much juice is that in all?"},
+          {"type": "equation", "expression": "1/3 + 1/6 = ___"},
+          {"type": "equation", "expression": "2/3 + 1/4 = ___", "text": "A recipe needs 2/3 cup of water and 1/4 cup of milk. How much liquid is that?"},
+          {"type": "equation", "expression": "3/4 - 1/8 = ___", "text": "A bag held 3/4 pound of grapes, and Kofi ate 1/8 pound. How much is left?"},
+          {"type": "equation", "expressions": ["2/5 + 1/2", "= ___ + ___ = ___"]},
+          {"type": "equation", "expressions": ["3/4 - 1/5", "= ___ - ___ = ___"], "text": "Oksana's paint jar was 3/4 full. A poster used 1/5 of a jar. How full is it now?"},
+          {"type": "equation", "expressions": ["5/6 + 3/8", "= ___ + ___ = ___"], "text": "Write it as a mixed number."},
+          {"type": "equation", "expressions": ["7/8 - 1/3", "= ___ - ___ = ___"]},
+          {"type": "equation", "expressions": ["4/3 + 3/5", "= ___ + ___ = ___"], "text": "Write it as a mixed number."},
+          {"type": "problem", "text": "Kai says 3/4 + 1/5 = 4/9. Is Kai right? Explain and fix it.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "To add 1/2 and 1/3, give them the same size pieces first. Both can be sixths: 3/6 + 2/6 = 5/6.",
+        "show": [{"text": "1/2 + 1/3"}, {"text": "3/6 + 2/6"}, {"text": "5/6"}]
+      },
+      {
+        "type": "choose",
+        "say": "What is 1/4 + 1/8?",
+        "options": [{"text": "3/8"}, {"text": "2/12"}, {"text": "2/8"}],
+        "answer": 0,
+        "hints": [
+          "Rewrite 1/4 in eighths. How many eighths is it?",
+          "1/4 is 2/8. What is 2/8 + 1/8?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 2/3 + 1/6?",
+        "options": [{"text": "3/9"}, {"text": "3/6"}, {"text": "5/6"}],
+        "answer": 2,
+        "hints": [
+          "Sixths fit into thirds. How many sixths is 2/3?",
+          "2/3 is 4/6. Add 1/6 more."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "9 twelfths take away 2 twelfths leaves how many twelfths?",
+        "a": 9,
+        "b": 2,
+        "op": "-",
+        "options": [7, 11, 5],
+        "answer": 7,
+        "hints": [
+          "The pieces are all twelfths, so just count back from 9.",
+          "Take away 1 twelfth, then 1 more. How many twelfths are left?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 3/4 - 1/6?",
+        "options": [{"text": "2/10"}, {"text": "7/12"}, {"text": "1/2"}],
+        "answer": 1,
+        "hints": [
+          "Twelfths fit both. What are 3/4 and 1/6 in twelfths?",
+          "3/4 is 9/12 and 1/6 is 2/12. Subtract the numerators."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 2/3 + 5/4? Pick the mixed number.",
+        "options": [{"text": "7/7"}, {"text": "1 11/12"}, {"text": "1 1/12"}],
+        "answer": 1,
+        "hints": [
+          "In twelfths, 2/3 is 8/12 and 5/4 is 15/12. What is the sum?",
+          "23/12 is 12/12 and 11/12 more. How many wholes is that?"
+        ],
+        "praise": "8/12 + 15/12 = 23/12, which is 1 11/12. You renamed both and made a whole."
+      },
+      {
+        "type": "choose",
+        "say": "What is 5/6 - 2/9?",
+        "options": [{"text": "11/18"}, {"text": "3/15"}, {"text": "1/2"}],
+        "answer": 0,
+        "hints": [
+          "18 is a multiple of 6 and of 9. What is 5/6 in eighteenths?",
+          "5/6 is 15/18 and 2/9 is 4/18. What is 15 take away 4?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Kai says 1/2 + 1/3 = 2/5. What went wrong?",
+        "options": [{"text": "Nothing, Kai is right"}, {"text": "Kai subtracted instead of adding"}, {"text": "Kai added the tops and added the bottoms"}],
+        "answer": 2,
+        "hints": [
+          "Is 2/5 more or less than 1/2? Should the sum be more than 1/2?",
+          "1 + 1 is 2 and 2 + 3 is 5. Do halves and thirds make fifths?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You renamed fractions with a common denominator, then added and subtracted the pieces.",
+        "offscreen": "Make up a sum like 1/2 + 1/4 and check it with your paper fraction strips end to end."
+      }
+    ]
+  }
+}

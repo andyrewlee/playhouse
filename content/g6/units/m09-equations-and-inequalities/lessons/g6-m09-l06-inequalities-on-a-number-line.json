@@ -1,0 +1,154 @@
+{
+  "id": "g6-m09-l06",
+  "order": 6,
+  "title": "Inequalities on a number line",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.EE.B.8", "6.EE.B.5", "MP6"],
+  "objective": "Your child writes an inequality such as h > 48 or t < -2 for a condition in a real-world problem, explains that it has infinitely many solutions, and shows them on a number line with an open circle and an arrow. They test values by substitution to decide which ones are solutions, including the edge value, decimals, fractions and negative numbers, and meet the closed circle for 'at least' and 'at most'.",
+  "objectiveChild": "I can write an inequality for a condition, explain why it has infinitely many solutions, and show them on a number line.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A tape measure",
+    "Masking tape",
+    "A coin",
+    "A bottle cap",
+    "Index cards",
+    "A marker",
+    "Paper",
+    "A ruler",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "inequality", "meaning": "A math sentence that compares with >, <, ≥ or ≤, such as h > 48."},
+    {"word": "solution set", "meaning": "All the values that make an inequality true. For x > 3 it is every number greater than 3."},
+    {"word": "infinitely many", "meaning": "More than any number you could count. There is always another one."},
+    {"word": "open circle", "meaning": "A hollow dot on a number line that marks an edge value that is not a solution, as in x > 3."},
+    {"word": "closed circle", "meaning": "A filled-in dot that marks an edge value that is a solution, as in x ≥ 3."}
+  ],
+  "prerequisites": ["g6-m09-l01", "g6-m09-l02"],
+  "checks": [
+    {
+      "id": "g6-m09-l06-c1",
+      "prompt": "Say: 'To ride a roller coaster you must be taller than 48 inches. Write an inequality for the height h of a rider who is allowed. Name three heights that work. Can a rider who is exactly 48 inches ride?'",
+      "lookFor": "h > 48. Heights such as 49, 52.5 and 60 inches. Exactly 48 inches is not allowed, because 48 is not greater than 48.",
+      "ifNotYet": "Test a few heights out loud ('Is 50 taller than 48? Is 48?') before writing. Do one condition a day for a week, writing the inequality and testing the edge value, then ask again.",
+      "standards": ["6.EE.B.8", "6.EE.B.5"],
+      "milestone": "All checks right on one day, with the edge value tested each time."
+    },
+    {
+      "id": "g6-m09-l06-c2",
+      "prompt": "Say: 'The temperature all night was below -2 degrees. Write an inequality for the temperature t and draw it on a number line. Is -3 a solution? Is -2? Is 0?'",
+      "lookFor": "t < -2, with an open circle at -2 and an arrow to the left. -3 is a solution because it is to the left of -2; -2 and 0 are not.",
+      "ifNotYet": "Draw a number line from -5 to 5 and put a finger on -2. Ask 'Which way is colder?' and walk the finger left. Do one inequality with negatives a day for a week, then ask again.",
+      "standards": ["6.EE.B.8", "6.EE.B.5"],
+      "milestone": "All checks right on one day, with the edge value tested each time."
+    },
+    {
+      "id": "g6-m09-l06-c3",
+      "prompt": "Say: 'Teddy says x > 9 has one solution: 10. What would you say to Teddy?'",
+      "lookFor": "Teddy is wrong: x > 9 has infinitely many solutions, such as 10, 9.5, 9.01, 15 and 1,000. Whatever number you name, there is always another one greater than 9.",
+      "ifNotYet": "Take turns naming solutions of x > 9, each one different, until your child sees the game never ends. Try it with numbers just above 9, like 9.1, 9.01 and 9.001. Then ask again on a new day.",
+      "standards": ["6.EE.B.8"],
+      "milestone": "All checks right on one day, with the edge value tested each time."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m09-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Inequalities on a number line",
+        "instructions_parent": "Your child uses the letter in each problem. For problems 5, 6 and 9 they graph on the printed number line: an open circle for < or >, a filled circle for ≤ or ≥, and an arrow over the solutions.",
+        "items": [
+          {"type": "problem", "text": "A canoe trip runs only if more than 7 people sign up. Write an inequality for the number of people x.", "answer": "box"},
+          {"type": "problem", "text": "Carry-on bags must weigh less than 22 pounds. Write an inequality for the weight w.", "answer": "box"},
+          {"type": "problem", "text": "Name three solutions of y > 2.5, including one fraction.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which of −4, −1, 0, 3 make n < −1 true?", "answer": "box"},
+          {"type": "problem", "text": "Graph x < 4.", "answer": "none", "visual": {"kind": "number-line", "from": -6, "to": 6, "step": 1}},
+          {"type": "problem", "text": "Graph m > −3.", "answer": "none", "visual": {"kind": "number-line", "from": -6, "to": 6, "step": 1}},
+          {"type": "problem", "text": "A graph has an open circle at 6 and an arrow to the left. Write the inequality.", "answer": "box", "visual": {"kind": "number-line", "from": 0, "to": 12, "rays": [{"at": 6, "open": true, "dir": "left"}]}},
+          {"type": "problem", "text": "A phone needs more than 15 percent battery to update. Write an inequality for the battery level b. Can it update at exactly 15 percent?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "You must be at least 13 years old to join a club. Write an inequality for the age a and describe its graph.", "answer": "lines", "lines": 1, "visual": {"kind": "number-line", "from": 8, "to": 18, "step": 1}},
+          {"type": "problem", "text": "How many solutions does x > 0 have? Explain.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "x > 3 means x can be any number greater than 3. On a number line, draw an open circle at 3, because 3 itself does not work, and an arrow to the right.", "show": [{"text": "x > 3"}, {"text": "open circle at 3, arrow to the right"}]},
+      {
+        "type": "choose",
+        "say": "Riders must be taller than 48 inches. Which inequality fits, if h is a rider's height in inches?",
+        "options": [{"text": "h > 48"}, {"text": "h < 48"}, {"text": "h = 48"}],
+        "answer": 0,
+        "hints": [
+          "Should an allowed rider be taller or shorter than 48 inches?",
+          "Read each sign aloud: is greater than, is less than, equals. Which one means taller than?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is each number a solution of x > 5?",
+        "bins": [{"text": "Solution"}, {"text": "Not a solution"}],
+        "items": [
+          {"text": "5.5", "bin": 0},
+          {"text": "8", "bin": 0},
+          {"text": "5", "bin": 1},
+          {"text": "4.9", "bin": 1}
+        ],
+        "hints": [
+          "Ask 'Is this number greater than 5?' for each one.",
+          "Is 5 greater than 5, or equal to it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number line shows x < 4?",
+        "options": [{"text": "Open circle at 4, arrow to the right"}, {"text": "Open circle at 4, arrow to the left"}, {"text": "Closed circle at 4, arrow to the left"}],
+        "answer": 1,
+        "hints": [
+          "Is 4 itself a solution of x < 4? Should the circle be open or filled in?",
+          "Numbers less than 4 are on which side of 4 on a number line?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The temperature stayed below -2 degrees all night. Which inequality fits the temperature t?",
+        "options": [{"text": "t > -2"}, {"text": "t < -2"}, {"text": "t < 2"}],
+        "answer": 1,
+        "hints": [
+          "Below means colder. Is a colder temperature greater or less than -2?",
+          "The edge value is -2, not 2. Which choice uses -2 and less than?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number is a solution of n < -1?",
+        "options": [{"text": "-4"}, {"text": "-1"}, {"text": "0"}],
+        "answer": 0,
+        "hints": [
+          "On a number line, numbers less than -1 are to its left. Which choices are to the left of -1?",
+          "Is -1 less than itself? Is 0 to the left or the right of -1?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many solutions does y > 2.5 have?",
+        "options": [{"text": "Just one"}, {"text": "Seven"}, {"text": "Infinitely many"}],
+        "answer": 2,
+        "hints": [
+          "Name a solution. Now name a different one. Can you keep going?",
+          "Is 3 a solution? 2.6? 2.51? 100? Will you ever run out?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You wrote inequalities for real conditions, tested values, and showed infinitely many solutions on a number line.",
+        "offscreen": "Find a sign with a limit on it, such as a speed limit or a height rule. Write it as an inequality and draw it on a number line."
+      }
+    ]
+  }
+}

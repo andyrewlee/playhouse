@@ -1,0 +1,139 @@
+{
+  "id": "k3-m10",
+  "number": 10,
+  "title": "Measure, Sort and Count",
+  "theme": "Math",
+  "weeks": [31, 32, 33, 34],
+  "lessons": ["k3-m10-l01", "k3-m10-l02", "k3-m10-l03", "k3-m10-l04", "k3-m10-l05", "k3-m10-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "k3-m10-check-01",
+      "prompt": "Hand your child the water bottle. 'What could we measure about this bottle?'",
+      "lookFor": "How tall/long it is, how heavy it is, how much water it holds.",
+      "ifNotYet": "Revisit k3-m10-l01, k3-m10-l03. Play: Measure talk: pick one toy and list everything you could measure (how long, how tall, how heavy, how much it holds). Measure cards (k3-pr-measure-cards): sort pictures by what you would measure. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.MD.A.1"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m10-l01", "k3-m10-l03"]
+    },
+    {
+      "id": "k3-m10-check-03",
+      "prompt": "Give your child two pencils. 'Which is longer? Show me how you know.'",
+      "lookFor": "Lines up the ends and picks the longer one.",
+      "ifNotYet": "Revisit k3-m10-l02, k3-m10-l03. Play: Line-up challenge: compare two things with ends lined up on the table; say 'The spoon is longer than the fork.' Balance with hands: hold one object in each hand, 'Which is heavier?', then check with a hanger balance. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.MD.A.2"],
+      "milestone": "Secure (mastered): 4 or more of 5 points, with no item at 0 (about 80%). Developing: 3 to 3 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-m10-l02", "k3-m10-l03"]
+    },
+    {
+      "id": "k3-m10-check-06",
+      "prompt": "Mix 12 buttons in 3 colors (for example 5 red, 4 blue, 3 green). 'Sort them by color.'",
+      "lookFor": "Three color groups with nothing in the wrong place.",
+      "ifNotYet": "Revisit k3-m10-l04, k3-m10-l05. Play: Sock or toy sort on sorting mats (k3-pr-sorting-mats): sort, count each group, then line the groups up from most to fewest. Picture graph (k3-pr-graph-mat): place cards in columns, count, 'Which has the most? the fewest?' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.MD.B.3"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m10-l04", "k3-m10-l05"]
+    },
+    {
+      "id": "k3-m10-check-07",
+      "prompt": "'How many in each group? Which group has the most? The fewest? Put them in order from most to fewest.'",
+      "lookFor": "Red 5, blue 4, green 3; most is red, fewest is green; order red, blue, green.",
+      "ifNotYet": "Revisit k3-m10-l04, k3-m10-l05. Play: Sock or toy sort on sorting mats (k3-pr-sorting-mats): sort, count each group, then line the groups up from most to fewest. Picture graph (k3-pr-graph-mat): place cards in columns, count, 'Which has the most? the fewest?' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.MD.B.3"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m10-l04", "k3-m10-l05"]
+    },
+    {
+      "id": "k3-m10-check-08",
+      "prompt": "Fact flash: '3 + 2? 5 - 3? 4 + 0? 2 + 2? 5 - 1?'",
+      "lookFor": "5, 2, 4, 4, 4.",
+      "ifNotYet": "Revisit k3-m10-l06, k3-m06-l06, k3-m07-l06, k3-m07-l07. Play: Two-minute fact games in the car: 'What's 2 + 3? 4 - 1?' Use fingers at first, then try without. Spinner facts (k3-pr-spinners, 1-3 and +/-): spin, say the fact, keep the counter if right. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.OA.A.5"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m10-l06"]
+    },
+    {
+      "id": "k3-m10-check-10",
+      "prompt": "'Count by tens to 100!'",
+      "lookFor": "10, 20, ... 100.",
+      "ifNotYet": "Revisit k3-m10-l06, k3-m01-l01, k3-m08-l01, k3-m08-l02, k3-m08-l03, k3-m08-l04. Play: Counting walks: count steps up the stairs or to the mailbox, by ones; then count by tens as you clap (10, 20, 30...). Hundred chart hop (k3-pr-hundred-chart): your child drops a button on a number, you both count on from there to the end of the row. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.A.1"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m10-l06"]
+    },
+    {
+      "id": "k3-m10-check-02",
+      "prompt": "Hand your child a book. 'Tell me ways you could measure this book.'",
+      "lookFor": "How long, how wide, how heavy, how thick.",
+      "ifNotYet": "Revisit k3-m10-l01, k3-m10-l03. Play: Measure talk: pick one toy and list everything you could measure (how long, how tall, how heavy, how much it holds). Measure cards (k3-pr-measure-cards): sort pictures by what you would measure. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.MD.A.1"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m10-l01", "k3-m10-l03"]
+    },
+    {
+      "id": "k3-m10-check-04",
+      "prompt": "Give your child an apple in one hand and a grape in the other. 'Which is heavier?'",
+      "lookFor": "The apple.",
+      "ifNotYet": "Revisit k3-m10-l02, k3-m10-l03. Play: Line-up challenge: compare two things with ends lined up on the table; say 'The spoon is longer than the fork.' Balance with hands: hold one object in each hand, 'Which is heavier?', then check with a hanger balance. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.MD.A.2"],
+      "milestone": "Secure (mastered): 4 or more of 5 points, with no item at 0 (about 80%). Developing: 3 to 3 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-m10-l02", "k3-m10-l03"]
+    },
+    {
+      "id": "k3-m10-check-09",
+      "prompt": "'1 + 3? 4 - 4? 2 + 1? 3 - 1? 0 + 2?'",
+      "lookFor": "4, 0, 3, 2, 2.",
+      "ifNotYet": "Revisit k3-m10-l06, k3-m06-l06, k3-m07-l06, k3-m07-l07. Play: Two-minute fact games in the car: 'What's 2 + 3? 4 - 1?' Use fingers at first, then try without. Spinner facts (k3-pr-spinners, 1-3 and +/-): spin, say the fact, keep the counter if right. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.OA.A.5"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m10-l06"]
+    },
+    {
+      "id": "k3-m10-check-11",
+      "prompt": "'Count by ones from 1 to 100. Take a breath at any ten if you want.'",
+      "lookFor": "1 to 100.",
+      "ifNotYet": "Revisit k3-m10-l06, k3-m01-l01, k3-m08-l01, k3-m08-l02, k3-m08-l03, k3-m08-l04. Play: Counting walks: count steps up the stairs or to the mailbox, by ones; then count by tens as you clap (10, 20, 30...). Hundred chart hop (k3-pr-hundred-chart): your child drops a button on a number, you both count on from there to the end of the row. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.A.1"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m10-l06"]
+    },
+    {
+      "id": "k3-m10-check-05",
+      "prompt": "Two cups. 'Which cup holds more water? How can we find out?'",
+      "lookFor": "The bigger cup; fill one and pour into the other to check.",
+      "ifNotYet": "Revisit k3-m10-l02, k3-m10-l03. Play: Line-up challenge: compare two things with ends lined up on the table; say 'The spoon is longer than the fork.' Balance with hands: hold one object in each hand, 'Which is heavier?', then check with a hanger balance. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.MD.A.2"],
+      "milestone": "Secure (mastered): 4 or more of 5 points, with no item at 0 (about 80%). Developing: 3 to 3 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-m10-l02", "k3-m10-l03"]
+    },
+    {
+      "id": "k3-m10-check-m1",
+      "prompt": "Give your child 6 crayons: 4 long and 2 short. 'Sort them into long and short. How many in each group? Which group has more?'",
+      "lookFor": "4 long, 2 short; the long group has more. Does your child check length by lining the crayons up side by side?",
+      "ifNotYet": "Revisit k3-m10-l02, k3-m10-l03, k3-m10-l04, k3-m10-l05. Play: Length sort: sort spoons, socks or crayons into longer and shorter, count each group and say which has more. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["K.MD.B.3", "K.MD.A.2"],
+      "lessons": ["k3-m10-l02", "k3-m10-l03", "k3-m10-l04", "k3-m10-l05"]
+    },
+    {
+      "id": "k3-m10-check-m2",
+      "prompt": "Mix 3 red and 2 blue buttons. 'Sort them by color. How many red? How many blue? So what is 3 + 2?'",
+      "lookFor": "3 red, 2 blue; 5. Does your child know 5 without counting all the buttons again?",
+      "ifNotYet": "Revisit k3-m10-l04, k3-m10-l05, k3-m10-l06. Play: Sort and add: sort a handful of small things into two colors and say the addition fact. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["K.MD.B.3", "K.OA.A.5"],
+      "lessons": ["k3-m10-l04", "k3-m10-l05", "k3-m10-l06"]
+    }
+  ],
+  "manipulativePdfs": [
+    "printables/pdf/k3-pr-measure-cards.pdf",
+    "printables/pdf/k3-pr-sorting-mats.pdf",
+    "printables/pdf/k3-pr-graph-mat.pdf",
+    "printables/pdf/k3-pr-hundred-chart.pdf",
+    "printables/pdf/k3-pr-equation-cards.pdf",
+    "printables/pdf/k3-pr-spinners.pdf",
+    "printables/pdf/k3-pr-things-i-can-do.pdf"
+  ]
+}

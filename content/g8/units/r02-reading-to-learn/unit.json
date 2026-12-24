@@ -1,0 +1,350 @@
+{
+  "id": "g8-r02",
+  "number": 31,
+  "title": "Reading to learn",
+  "theme": "Citing the evidence that most strongly supports what a text says and what it suggests, a central idea, how it develops and how supporting ideas relate to it, objective summaries, how authors connect and distinguish people, ideas and events through comparisons, analogies and categories, technical, figurative and connotative words and how analogies and allusions shape tone, how a single paragraph is built sentence by sentence, the advantages and disadvantages of print, video and digital texts, how an author acknowledges and answers conflicting evidence and views, judging an argument and catching irrelevant evidence, and texts that disagree on matters of fact and interpretation, through original texts about the Tunguska explosion, the ozone hole, the war of the currents, cane toads in Australia, the Hubble Space Telescope's mirror, the debate over permanent standard time, the Library of Alexandria and the Great Chicago Fire, and reading the hardest stories, plays, poems and literary nonfiction independently, with a reading log and a writing life of on-demand and extended pieces.",
+  "lessons": [
+    "g8-r02-l01",
+    "g8-r02-l02",
+    "g8-r02-l03",
+    "g8-r02-l04",
+    "g8-r02-l05",
+    "g8-r02-l06",
+    "g8-r02-l07"
+  , "g8-r02-l08"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g8-r02-check-01",
+      "prompt": "Read The Fire That Remade Chicago together. Ask: 'The article suggests that mistakes by the city helped the fire grow. Which sentence most strongly supports this? Quote it.'",
+      "lookFor": "Your child quotes word for word: \"A watchman who spotted the new blaze misjudged its location, and the first fire companies were sent to the wrong place.\" The waterworks sentence counts only as With help, since it shows bad luck more than a mistake.",
+      "ifNotYet": "Revisit g8-r02-l01. With any article, write four true quotes on cards for one point, rank them on the evidence ladder and defend the top rung. Then redo this standard's items on a new day.",
+      "standards": [
+        "RI.8.1"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r02-l01",
+        "g8-r02-l07"
+      ]
+    },
+    {
+      "id": "g8-r02-check-02",
+      "prompt": "Ask: 'What is the central idea of the article, and how does it develop from beginning to end?'",
+      "lookFor": "A full-sentence idea, such as: the fire destroyed a city that had been built to burn, and the disaster led Chicago to rebuild itself in a new, safer way. It develops from the damage, to why the city burned (wood, drought, wind, mistakes), to the false blame on Mrs. O'Leary, to the rebuilding (the library, new rules, the skyscraper, a million people).",
+      "ifNotYet": "Revisit g8-r02-l02. Write a headline for each section, read them in order and ask 'What story do they tell from start to finish?' Then redo this standard's items on a new day.",
+      "standards": [
+        "RI.8.2"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r02-l02"
+      ]
+    },
+    {
+      "id": "g8-r02-check-03",
+      "prompt": "Ask: 'How does the article distinguish between what started the fire and what made it so destructive?'",
+      "lookFor": "The start is treated as unknown (the cow story was made up; the inquiry could not find the cause). The destruction has clear causes: wooden buildings, sidewalks and streets, a dry season, a strong wind, exhausted firefighters, a watchman's mistake and the burned waterworks. Two categories: the spark and the conditions.",
+      "ifNotYet": "Revisit g8-r02-l03. Make two piles of cards, Started it and Made it worse, and sort every cause in the article, proving each with a quote. Then redo this standard's items on a new day.",
+      "standards": [
+        "RI.8.3"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r02-l03"
+      ]
+    },
+    {
+      "id": "g8-r02-check-04",
+      "prompt": "Ask: 'What does a city built of kindling mean, and what does the allusion to the phoenix add to the ending?'",
+      "lookFor": "Kindling is small, dry wood used to start a fire, so the figurative phrase means the whole city was ready to burn. The phoenix, a bird in ancient myth reborn from its own ashes, adds the idea of rebirth after disaster and gives the ending a hopeful, triumphant tone.",
+      "ifNotYet": "Revisit g8-r02-l04. Play Allusion match, then for any figurative phrase ask 'Is this literal or a comparison? What story or picture does it bring in?' Then redo this standard's items on a new day.",
+      "standards": [
+        "RI.8.4"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r02-l04"
+      ]
+    },
+    {
+      "id": "g8-r02-check-05",
+      "prompt": "Ask: 'Look at the paragraph under A city of kindling. What job do the first and last sentences do, and what do the sentences in between do?'",
+      "lookFor": "The first sentence states the key idea, that Chicago was a fire waiting to happen. The middle sentences give the reasons one by one: fast, cheap growth, wooden buildings, sidewalks and streets, a dry season and a strong wind. The last sentence restates and sharpens the idea with the kindling metaphor.",
+      "ifNotYet": "Revisit g8-r02-l05. Cut the paragraph into sentences, mix them up and rebuild it, naming the job of each sentence as you go. Then redo this standard's items on a new day.",
+      "standards": [
+        "RI.8.5"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r02-l05"
+      ]
+    },
+    {
+      "id": "g8-r02-check-06",
+      "prompt": "Read Require Sprinklers in New Homes together. Ask: 'What is the writer's point of view and purpose? How does he acknowledge and respond to opposing views?'",
+      "lookFor": "Point of view: a volunteer fire captain of nineteen years. Purpose: to persuade the council and residents to require sprinklers in new homes. He calls the builders' cost worry fair and answers with about $2,700 for a 2,000-square-foot house; he answers people who say smoke alarms are enough by explaining that alarms only warn, while sprinklers fight the fire before slow volunteer trucks arrive.",
+      "ifNotYet": "Revisit g8-r02-l06. For any letter or opinion piece, find the sentence that names another view, then the word or sentence that turns to the author's answer, and ask 'Is the answer fair and convincing?' Then redo this standard's items on a new day.",
+      "standards": [
+        "RI.8.6"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r02-l06"
+      ]
+    },
+    {
+      "id": "g8-r02-check-07",
+      "prompt": "Read the description of the online exhibit aloud. Ask: 'What are the advantages and disadvantages of the online exhibit compared with the article for learning about the fire?'",
+      "lookFor": "Advantages: the map slider shows the fire spreading over time and space, the before-and-after photos show the damage, the survivor's letter creates feeling, and visitors can explore in any order. Disadvantages: only about 300 words of explanation, so little about why the city burned or why the cow story is false; visitors can click around and miss parts; the headlines may repeat the cow story without context.",
+      "ifNotYet": "Revisit g8-r02-l05. Compare a short video or museum website with an article on the same topic in a chart of advantages and disadvantages. Then redo this standard's items on a new day.",
+      "standards": [
+        "RI.8.7"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r02-l05"
+      ]
+    },
+    {
+      "id": "g8-r02-check-08",
+      "prompt": "Ask: 'Trace the letter's argument. What is the claim, what are the reasons, and is the evidence relevant and sufficient?'",
+      "lookFor": "Claim: require sprinklers in all new homes. Reasons: the cost is small, sprinklers fight fires that alarms only warn about, and they save lives. Evidence: the $1.35-per-square-foot study (relevant, credible), the death rate about 90 percent lower (relevant, strong), and the 41 local fires with three sprinklered homes (relevant but too few to be sufficient alone).",
+      "ifNotYet": "Revisit g8-r02-l06. Draw an argument map for the letter and ask of each piece of evidence 'Is it about this exact claim? Is there enough of it?' Then redo this standard's items on a new day.",
+      "standards": [
+        "RI.8.8"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r02-l06"
+      ]
+    },
+    {
+      "id": "g8-r02-check-09",
+      "prompt": "Read the two authors together. Ask: 'Where do Author A and Author B disagree? Is each disagreement about fact or interpretation?'",
+      "lookFor": "Fact: how the fire started. A says the cow kicked over Mrs. O'Leary's lantern; B says no one knows, the cow story was invented and Mrs. O'Leary said she was in bed. Interpretation: A says one careless moment caused it and small mistakes cause great disasters; B says conditions made it a catastrophe and blaming one woman let the city avoid asking why it was built to burn.",
+      "ifNotYet": "Revisit g8-r02-l07. Read the matching sentences from each passage aloud one after the other and ask 'Could a record from the time settle this?' Then redo this standard's items on a new day.",
+      "standards": [
+        "RI.8.9"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r02-l07"
+      ]
+    },
+    {
+      "id": "g8-r02-check-10",
+      "prompt": "Ask your child to read Thirty hours of fire aloud on their own, then explain it.",
+      "lookFor": "Reads it with help on no more than two or three words, and explains that tired firefighters and a watchman's mistake let the fire grow, it jumped the river into the business district, the burned waterworks left no water, people fled to the lake, and rain and open land finally stopped it.",
+      "ifNotYet": "Revisit g8-r02-l01 and g8-r02-l04. Read a section of a science or history article aloud together every day this week, explaining each paragraph before going on. Then redo this standard's items on a new day.",
+      "standards": [
+        "RI.8.10"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r02-l01",
+        "g8-r02-l04"
+      ]
+    },
+    {
+      "id": "g8-r02-check-11",
+      "prompt": "Ask: 'The article never says in one sentence that the cow story was false. Infer it, and quote the evidence that most strongly supports your inference.'",
+      "lookFor": "The cow story was false. Strongest, word for word: \"In 1893 a reporter named Michael Ahern admitted that he and other reporters had made up the story of the cow.\" Mrs. O'Leary's testimony and the inquiry's failure to find a cause support it less strongly.",
+      "ifNotYet": "Revisit g8-r02-l01. Ask 'Which sentence says someone admitted the story was made up? Is that stronger than one person saying she was asleep? Why?' Then redo this standard's items on a new day.",
+      "standards": [
+        "RI.8.1"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r02-l01",
+        "g8-r02-l07"
+      ]
+    },
+    {
+      "id": "g8-r02-check-12",
+      "prompt": "Ask: 'Summarize the article in four or five sentences, without your opinions.'",
+      "lookFor": "Covers the fire of October 1871 and its toll, why the city burned (wood, drought, wind), the mistakes and the lost waterworks, the false cow story, and the fast rebuilding with new rules and buildings and growth to more than a million people. Own words, no opinions.",
+      "ifNotYet": "Revisit g8-r02-l02. Use the section headlines as the skeleton of the summary, then read it aloud one sentence at a time asking 'Is this the article, or is this me?' Then redo this standard's items on a new day.",
+      "standards": [
+        "RI.8.2"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r02-l02"
+      ]
+    },
+    {
+      "id": "g8-r02-check-13",
+      "prompt": "Ask: 'How does the article connect the fire to the Home Insurance Building?'",
+      "lookFor": "After the fire the city banned wooden buildings downtown, and architects experimented with iron, steel, brick and stone; the Home Insurance Building, held up by a metal frame, came out of that experimenting. The disaster led to a new kind of building, the skyscraper.",
+      "ifNotYet": "Revisit g8-r02-l03. Draw arrows from the fire to each change in Rising from the ashes, writing on each arrow how one led to the next. Then redo this standard's items on a new day.",
+      "standards": [
+        "RI.8.3"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r02-l03"
+      ]
+    },
+    {
+      "id": "g8-r02-check-14",
+      "prompt": "Ask: 'In Author A, what do the words careless and restless in the cold suggest? What tone do they create?'",
+      "lookFor": "Careless blames Mrs. O'Leary; restless in the cold makes the scene vivid, as if the author knew exactly what happened. Together they create a confident storytelling tone that makes a legend sound like fact, ending with a moral.",
+      "ifNotYet": "Revisit g8-r02-l04. Swap each phrase for a plain one (one moment, the cow) and ask 'What feeling or blame was lost?' Then redo this standard's items on a new day.",
+      "standards": [
+        "RI.8.4"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r02-l04"
+      ]
+    },
+    {
+      "id": "g8-r02-check-15",
+      "prompt": "Ask: 'In Thirty hours of fire, what is the job of the sentence about the waterworks?'",
+      "lookFor": "It marks a turning point: the burned pumps left the water mains dry, so firefighters lost their last chance. It develops the paragraph's key idea, that mistakes made a bad situation worse, by adding one more blow, and it leads to people fleeing to the lake.",
+      "ifNotYet": "Revisit g8-r02-l05. Read the paragraph without that sentence and ask 'What do we no longer understand? So what job was it doing?' Then redo this standard's items on a new day.",
+      "standards": [
+        "RI.8.5"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r02-l05"
+      ]
+    },
+    {
+      "id": "g8-r02-check-16",
+      "prompt": "Ask: 'What is Author B's purpose, and how does Author B respond to the view in Author A's story?'",
+      "lookFor": "To correct a popular myth and shift attention from one person to the city's conditions. Author B says no one knows, gives evidence against the cow story (a reporter admitted inventing it; Mrs. O'Leary said she was in bed), names other possibilities, and argues that the first flame matters less than the conditions that made it a catastrophe.",
+      "ifNotYet": "Revisit g8-r02-l06. Ask 'Which sentence names the famous story? What evidence does Author B give against it? What does Author B want readers to think about instead?' Then redo this standard's items on a new day.",
+      "standards": [
+        "RI.8.6"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r02-l06"
+      ]
+    },
+    {
+      "id": "g8-r02-check-17",
+      "prompt": "Ask: 'If you had to teach a younger child how fast the fire spread, would you use the article or the online exhibit? If you had to explain why it spread? Explain both choices.'",
+      "lookFor": "How fast: the exhibit, because the map slider shows the burned area growing hour by hour. Why: the article, because it explains the wooden city, the dry season, the wind, the mistakes and the waterworks, which the exhibit barely covers.",
+      "ifNotYet": "Revisit g8-r02-l05. For a topic you have read and watched about, ask 'Which version shows what happened better? Which explains why?' Then redo this standard's items on a new day.",
+      "standards": [
+        "RI.8.7"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r02-l05"
+      ]
+    },
+    {
+      "id": "g8-r02-check-18",
+      "prompt": "Ask: 'Which evidence in the letter is irrelevant, and which claims are not supported?'",
+      "lookFor": "Irrelevant: Chicago burning in 1871 because it was built of wood, which says nothing about sprinklers in modern homes. Not supported: that any builder who opposes the rule cares more about profit than lives (an attack with no evidence) and that no one in Larkin Falls will ever die in a house fire again (an overclaim).",
+      "ifNotYet": "Revisit g8-r02-l06. Play Evidence that wandered in with a letter to the editor, asking of each sentence 'Is this about this exact claim? How does the writer know?' Then redo this standard's items on a new day.",
+      "standards": [
+        "RI.8.8"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r02-l06"
+      ]
+    },
+    {
+      "id": "g8-r02-check-19",
+      "prompt": "Ask: 'Which author is better supported, A or B? What evidence from the article helps you decide?'",
+      "lookFor": "Author B. The article says Mrs. O'Leary testified she had been asleep in bed, the inquiry could not determine the cause, and Michael Ahern admitted reporters made up the cow story. The article also lists wood, drought, wind and mistakes as causes of the destruction, supporting B's interpretation.",
+      "ifNotYet": "Revisit g8-r02-l07. Use the article as a third source: for each claim in A and B, ask 'Does the article agree? Quote it.' Then redo this standard's items on a new day.",
+      "standards": [
+        "RI.8.9"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r02-l07"
+      ]
+    },
+    {
+      "id": "g8-r02-check-20",
+      "prompt": "Ask your child to read Rising from the ashes aloud on their own, then explain it.",
+      "lookFor": "Reads it with help on no more than two or three words, and explains that Chicago rebuilt quickly with help from around the world, British books helped start the library, new rules banned wooden buildings downtown, architects built the first skyscraper in 1885, and the city passed a million people by 1890.",
+      "ifNotYet": "Revisit g8-r02-l01 and g8-r02-l04. Take turns reading paragraphs of a history article every day this week, explaining each before going on. Then redo this standard's items on a new day.",
+      "standards": [
+        "RI.8.10"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g8-r02-l01",
+        "g8-r02-l04"
+      ]
+    },
+    {
+      "id": "g8-r02-check-21",
+      "prompt": "Ask your child to choose a novel, play or poetry collection from the top of the grades 6 to 8 range that they haven't read. They read a chapter, scene or several poems with the solo routine and no help, then give you a gist and one claim about what lies under the surface, with a quote.",
+      "lookFor": "No help asked for during the reading; an accurate gist; a claim about subtext, irony, symbol or theme rather than a retelling; and an exact quote that supports it.",
+      "ifNotYet": "Revisit g8-r02-l08. For a week, your child writes the before-reading questions and the gists while you check only the claim, then tries a new text with no checks until the end. Then redo this standard's items on a new day.",
+      "standards": ["RL.8.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g8-r02-l08"]
+    },
+    {
+      "id": "g8-r02-check-22",
+      "prompt": "Ask your child to read the check poem Instructions for the New Dog Walker alone. Then ask: 'How does the tone change from the beginning to the end? What is the speaker not saying directly, and what tells you?'",
+      "lookFor": "The poem starts funny and teasing (the dog acting \"betrayed\", reading hydrants \"like a scholar\") and turns sad at the gate on Linden Street. The dog waits for someone who won't be coming back, and the speaker hasn't \"found the words\" to tell him, which suggests the speaker is grieving that loss too, though it is never said outright.",
+      "ifNotYet": "Revisit g8-r02-l08. Read one poem a day with the solo routine, marking where the tone shifts with a !, and write a one-sentence claim about what it doesn't say. Then redo this standard's items on a new day.",
+      "standards": ["RL.8.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g8-r02-l08"]
+    },
+    {
+      "id": "g8-r02-check-23",
+      "prompt": "Set a timer for 30 minutes. Ask your child to write, in one sitting, a response for the Larkin Falls Ledger saying whether the town should require sprinklers in new homes, using the letter and the article as evidence.",
+      "lookFor": "A finished response in one sitting with a clear position, at least two pieces of relevant evidence from the texts, and a tone that fits a newspaper's readers.",
+      "ifNotYet": "Revisit g8-r02-l08. Do one timed on-demand piece a week in a different subject, and read each aloud afterward to check it says what you meant. Then redo this standard's items on a new day.",
+      "standards": ["W.8.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g8-r02-l08"]
+    },
+    {
+      "id": "g8-r02-check-24",
+      "prompt": "Ask: 'Show me your writing from the last four weeks and your extended piece. Which on-demand pieces did you write, in which subjects? For the extended piece, what sources did you use, what did you reflect on, and what did you change after feedback? Who is it for?'",
+      "lookFor": "On-demand pieces in at least three subjects, and an extended piece with named sources, a reflection, a revision carried out after feedback, and a real reader and purpose.",
+      "ifNotYet": "Revisit g8-r02-l08. Break the extended piece into cards with done-when tests, put each on the calendar and check one card a week together. Then redo this standard's items on a new day.",
+      "standards": ["W.8.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g8-r02-l08"]
+    },
+    {
+      "id": "g8-r02-check-m1",
+      "prompt": "Ask: 'The article compares Chicago to kindling and to a phoenix. How do these two comparisons connect the city before the fire to the city after it?'",
+      "lookFor": "Kindling (figurative) shows the old city: dry wood ready to burn. The phoenix (an allusion to the bird reborn from its ashes) shows the city after: reborn and stronger. Together they draw a distinction between the old wooden city and the new one of iron, steel, brick and stone, connected through the fire itself. Watch for: does your child explain both comparisons and then use them to connect and contrast the two cities?",
+      "ifNotYet": "Revisit g8-r02-l03 and g8-r02-l04. In an article, find a comparison or allusion and ask 'What two things does it connect or separate? What does the story behind it add?' Play this for about a week, then try the mixed item again on a new day.",
+      "standards": [
+        "RI.8.3",
+        "RI.8.4"
+      ],
+      "lessons": [
+        "g8-r02-l03",
+        "g8-r02-l04"
+      ]
+    },
+    {
+      "id": "g8-r02-check-m2",
+      "prompt": "Ask: 'Author A and the article both tell what happened at the O'Leary barn. How does Author B acknowledge Author A's version, and where does the article agree with Author B on a matter of fact?'",
+      "lookFor": "Author B names the famous cow story, then answers it with evidence: a reporter admitted inventing it, Mrs. O'Leary said she was in bed, and other suspects or a chimney spark are possible. The article agrees with B: Mrs. O'Leary testified she was asleep, the inquiry could not determine the cause, and Ahern admitted the story was made up. Watch for: does your child show how B answers A and then check the facts against a third source?",
+      "ifNotYet": "Revisit g8-r02-l06 and g8-r02-l07. When two sources disagree, find where one names the other's view, then check a third source to see which one it agrees with on the facts. Play this for about a week, then try the mixed item again on a new day.",
+      "standards": [
+        "RI.8.6",
+        "RI.8.9"
+      ],
+      "lessons": [
+        "g8-r02-l06",
+        "g8-r02-l07"
+      ]
+    }
+  ]
+}

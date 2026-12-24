@@ -1,0 +1,121 @@
+{
+  "id": "k1-u06-m2",
+  "order": 2,
+  "title": "Number Road Game",
+  "strand": "math",
+  "domain": "counting",
+  "week": 22,
+  "standards": ["K.CC.A.1", "K.CC.A.3", "K.CC.B.4.c"],
+  "skills": ["cc-rote-count", "cc-numeral-recognize", "cc-one-more"],
+  "foundations": ["P-MATH 1", "P-MATH 3"],
+  "objective": "Plays a 1-to-10 linear board game, saying each number landed on.",
+  "objectiveChild": "Where will your car land? Say it, then drive and see!",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "Things That Go number road board with two vehicle pawns and the 1-2 spinner (to print)",
+    "4 feeling faces",
+    "the Number Road page (to print)"
+  ],
+  "manipulatives": ["number-road"],
+  "vocabulary": ["number", "road", "spin", "land on", "next", "farther"],
+  "review": ["k1-u01-m4", "k1-u05-m2"],
+  "prerequisites": ["k1-u01-m4", "k1-u05-m2"],
+  "checks": [
+    {
+      "id": "k1-u06-m2-check",
+      "prompt": "In a review session next week, watch one full game without helping.",
+      "lookFor": "on most turns your child moves the right number of squares and says the numbers on them, ending on the number they land on, with no help. Saying the landing number before moving is a bonus.",
+      "ifNotYet": "Not yet looks like: your child counts \"1, 2\" for the hops, or names a number that isn't the square they're on. If not yet, go back to plain games without guessing, once or twice a week. The skill is secure only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.",
+      "standards": ["K.CC.A.1", "K.CC.A.3", "K.CC.B.4.c"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u06-m2.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Number Road: Things That Go",
+        "skill_ids": ["cc-rote-count", "cc-numeral-recognize"],
+        "instruction_for_parent": "Lay it flat with 1 on your child's left. Pawns start left of 1. Spinner shows only 1 and 2. Before moving they say where they will land, then drive and say each number.",
+        "layout": "board",
+        "items": [
+          {
+            "path": "straight road, left to right",
+            "squares": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+            "start": "left of 1",
+            "finish": "garage after 10",
+            "pictures": ["car", "truck", "bus", "bike"],
+            "spinner": [1, 2],
+            "task": "spin, guess, drive, say the numbers"
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. Today: guess where the car will land, then check. Say the numbers with them.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Drive with me. Say each number.",
+        "hints": ["Let's read it again.", "1, 2, 3. Keep going!", "1, 2, 3, 4, 5, 6, 7, 8, 9, 10!"],
+        "praise": "You read the whole road, 1 to 10.",
+        "parentCard": "Say the numbers out loud with the car.",
+        "show": {"picture": "road-1-to-10"}
+      },
+      {
+        "type": "choose",
+        "say": "Car on 3. Spin 1. Where will it land?",
+        "hints": [
+          "Hmm, let's look again.",
+          "One more square down the road. Hop your finger.",
+          "After 3 comes 4. Tap 4."
+        ],
+        "praise": "3, then 4. You said it before the car moved.",
+        "parentCard": "Have your child say the number out loud too.",
+        "options": [{"picture": "square-4"}, {"picture": "square-2"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Car on 5. Spin 2. Where will it land?",
+        "hints": [
+          "Hmm, let's look again.",
+          "Hop two squares. 6... and then?",
+          "6, 7. It lands on 7. Tap 7."
+        ],
+        "praise": "6, 7. You read the road and found 7.",
+        "parentCard": "Listen: your child should say 6, 7, not 1, 2.",
+        "options": [{"picture": "square-6"}, {"picture": "square-7"}],
+        "answer": 1
+      },
+      {
+        "type": "show",
+        "say": "The car landed. Say the number!",
+        "hints": ["Look at the car's square.", "It comes after 7.", "It's 8. Say 8!"],
+        "praise": "8! You read the number you landed on.",
+        "parentCard": "Thumbs-up when your child says 8.",
+        "show": {"picture": "square-8"}
+      },
+      {
+        "type": "choose",
+        "say": "Car on 7. Move 1. Which number will it land on?",
+        "hints": [
+          "One more square forward. What number comes after 7?",
+          "Count with me: 7... then?",
+          "7, then 8. Tap 8."
+        ],
+        "praise": "One more than 7 is 8. You knew before it moved!",
+        "parentCard": "Ask: How did you know?",
+        "options": [{"numeral": 8}, {"numeral": 6}],
+        "answer": 0
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's play the number road game.",
+        "offscreen": "The guessing race"
+      }
+    ]
+  }
+}

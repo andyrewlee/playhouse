@@ -1,0 +1,94 @@
+{
+  "id": "g3-s04",
+  "number": 63,
+  "title": "Weather and climate",
+  "theme": "How is weather different from climate? Graph the weather of a season, compare climates around the world, judge the ways people protect themselves from dangerous weather, and design a house that can stand up to the wind.",
+  "lessons": ["g3-s04-l01", "g3-s04-l02", "g3-s04-l03", "g3-s04-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g3-s04-check-01",
+      "prompt": "Say: 'A town usually has 30 snowy days in winter, 10 in spring, 0 in summer and 5 in fall. Draw a bar graph of that, and tell me what it shows.'",
+      "lookFor": "Four bars that match a scale with equal steps, a title and labels, and a sentence such as winter is by far the snowiest.",
+      "ifNotYet": "Revisit g3-s04-l01. Graph two seasons at a time on squared paper, one square for 5 days, then ask again with new numbers.",
+      "standards": ["3-ESS2-1"],
+      "lessons": ["g3-s04-l01"]
+    },
+    {
+      "id": "g3-s04-check-02",
+      "prompt": "Say: 'Place A is 79 degrees in January and 81 in July, with 90 inches of rain. Place B is 15 degrees in January and 65 in July, with 20 inches. Describe each climate. Which is likely to be nearer the equator?'",
+      "lookFor": "A is hot and wet all year, and likely nearer the equator. B has cold winters, mild summers and much less rain.",
+      "ifNotYet": "Revisit g3-s04-l02. Describe one row of the climate table a day, first the heat and then the rain, before asking again.",
+      "standards": ["3-ESS2-2"],
+      "lessons": ["g3-s04-l02"]
+    },
+    {
+      "id": "g3-s04-check-03",
+      "prompt": "Say: 'A town where tornadoes happen builds a strong underground room at the school. Everyone fits, and it takes 4 minutes to get in. Warnings usually come 10 minutes ahead. Is it a good design? What is a weak point?'",
+      "lookFor": "Yes, because 4 minutes is less than 10 and everyone fits. A weak point, such as people who aren't at school, or a night when the warning is late.",
+      "ifNotYet": "Revisit g3-s04-l03. Judge one protection a day by asking how well it works and who it leaves out, then ask again.",
+      "standards": ["3-ESS3-1"],
+      "lessons": ["g3-s04-l03"]
+    },
+    {
+      "id": "g3-s04-check-04",
+      "prompt": "Say: 'Hats keep blowing off at a windy bus stop. The answer has to cost less than 2 dollars and be comfortable. Give me two different ideas, and tell me which fits better.'",
+      "lookFor": "Two ideas that truly differ, such as a chin string or a hood, compared by cost and comfort before one is chosen.",
+      "ifNotYet": "Revisit g3-s04-l04. Solve one tiny problem a day with at least two ideas, and judge them against a goal and a limit.",
+      "standards": ["3-5-ETS1-2"],
+      "lessons": ["g3-s04-l04"]
+    },
+    {
+      "id": "g3-s04-check-05",
+      "prompt": "Say: 'The highs one week in January were 31, 29, 33, 55, 30, 28 and 32. What's a typical high that week? Which day would fool you if it were the only one you had?'",
+      "lookFor": "About 30 degrees. The 55 is the odd one, and by itself it would make January seem much warmer than it was.",
+      "ifNotYet": "Revisit g3-s04-l01. Add to your own log each day and ask whether that day is typical so far, then ask again with a new week.",
+      "standards": ["3-ESS2-1"],
+      "lessons": ["g3-s04-l01"]
+    },
+    {
+      "id": "g3-s04-check-06",
+      "prompt": "Give your child a flashlight. Say: 'Show me why it's warmer at the equator than near the poles. Then tell me: is that about weather or climate?'",
+      "lookFor": "Shines it straight for the equator and at a slant for the poles, and says slanted light is spread out. It's about climate, because it's true year after year.",
+      "ifNotYet": "Revisit g3-s04-l02. Trace the straight and the slanted spots again and count squares, then have your child teach it to someone else.",
+      "standards": ["3-ESS2-2"],
+      "lessons": ["g3-s04-l02"]
+    },
+    {
+      "id": "g3-s04-check-07",
+      "prompt": "Say: 'After a flood, one town built a wall. Another moved its houses up the hill and made a park by the river. Give me one good point and one weak point for each. What do you do if water covers the road?'",
+      "lookFor": "A fair point each way, such as a wall is quicker but can be overtopped, and moving is safer but costs a lot. Turn around, and don't walk or drive in.",
+      "ifNotYet": "Revisit g3-s04-l03. Test the wall and the sponges once more with extra water, then practice the rule: turn around, don't drown.",
+      "standards": ["3-ESS3-1"],
+      "lessons": ["g3-s04-l03"]
+    },
+    {
+      "id": "g3-s04-check-08",
+      "prompt": "Say: 'We need a cover for a sandbox. It must keep rain out, and one kid must be able to lift it. Cover A kept all the rain out but takes two grown-ups to lift. Cover B let in a few drops, and a kid can lift it. Cover C is light but let the rain pour in. Compare them.'",
+      "lookFor": "Checks each cover against both goals. B fits best, because A fails on lifting and C fails on rain. May suggest a way to improve B.",
+      "ifNotYet": "Revisit g3-s04-l04. Make a table with a row for each goal and mark yes or no, then decide.",
+      "standards": ["3-5-ETS1-2"],
+      "lessons": ["g3-s04-l04"]
+    },
+    {
+      "id": "g3-s04-check-m1",
+      "prompt": "Say: 'My friend moved to a new city. It snowed the first day, so they said it has a snowy climate. What would you tell them? What records would you look at, and how would you show them what you found?'",
+      "lookFor": "One day is weather, not climate. Look at many years of records of snow or temperature, and show them in a table or bar graph by season.",
+      "ifNotYet": "Revisit g3-s04-l01 and g3-s04-l02. For a few days, say one sentence about today and one about what is usual here.",
+      "standards": ["3-ESS2-1", "3-ESS2-2"],
+      "lessons": ["g3-s04-l01", "g3-s04-l02"]
+    },
+    {
+      "id": "g3-s04-check-m2",
+      "prompt": "Say: 'A village gets heavy snow every winter, and flat roofs have fallen in. Give me two different designs for a roof. How would you test them with a model, and how would you decide which protects people better?'",
+      "lookFor": "Two roofs that differ, such as a steep one and one with extra posts. Tests both the same way, for example with the same weight of rice, and compares what each one held.",
+      "ifNotYet": "Revisit g3-s04-l03 and g3-s04-l04. Build two card roofs, load them with coins one at a time, and write down the results.",
+      "standards": ["3-ESS3-1", "3-5-ETS1-2"],
+      "lessons": ["g3-s04-l03", "g3-s04-l04"]
+    }
+  ]
+}

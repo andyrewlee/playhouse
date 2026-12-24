@@ -1,0 +1,419 @@
+{
+  "id": "g6-r03-l06",
+  "order": 6,
+  "title": "Reading a map with a history text",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RH.6-8.7", "RH.6-8.1"],
+  "objective": "Your child integrates visual information, a map and a table, with the information in a history article about the Lewis and Clark expedition, answering questions that need the words and the visuals together. They cite specific evidence from the text, the map and the table, naming the source of each piece, to support an analysis of the journey, such as the claim that the Corps of Discovery depended on the Native nations it met.",
+  "objectiveChild": "I can put a map and a table together with a history text, and prove my ideas with evidence from all three.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The article Up the Missouri and Over the Mountains and its table, printed in large type",
+    "The route map, drawn on its own sheet as the lesson describes",
+    "Small sticky notes",
+    "A piece of string or yarn",
+    "Pencils in two colors",
+    "A ruler",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {
+      "word": "key",
+      "meaning": "The box on a map that explains what its lines, colors and symbols stand for."
+    },
+    {
+      "word": "integrate",
+      "meaning": "To put information from different places, such as a map and a text, together into one understanding."
+    },
+    {
+      "word": "expedition",
+      "meaning": "A long journey made by a group of people for a purpose, such as exploring."
+    },
+    {
+      "word": "interpreter",
+      "meaning": "A person who helps people who speak different languages understand each other."
+    },
+    {
+      "word": "keelboat",
+      "meaning": "A large, flat river boat that could be rowed, poled, sailed or pulled with ropes."
+    },
+    {
+      "word": "not to scale",
+      "meaning": "Drawn without measuring, so distances on the map don't match real distances."
+    }
+  ],
+  "prerequisites": ["g6-r03-l05", "g6-r02-l05"],
+  "checks": [
+    {
+      "id": "g6-r03-l06-c1",
+      "prompt": "Ask: 'Why did the Corps need horses from the Shoshone? Answer with the text and the map together, and name each source.'",
+      "lookFor": "Text: the Missouri \"grew too shallow for boats, and the Rocky Mountains rose ahead.\" Map: the route leaves the river and turns into a dashed line, on foot and horseback, across the mountains, right where the Shoshone are labeled.",
+      "ifNotYet": "Have your child read the map's key aloud, find where the line turns dashed, then find the sentence in The mountain wall that explains it. Ask 'What does each source add?'",
+      "standards": ["RH.6-8.7"],
+      "milestone": "Integrates information from a map and a table with the information in a text."
+    },
+    {
+      "id": "g6-r03-l06-c2",
+      "prompt": "Ask: 'Prove that the Corps depended on Native nations. Give two pieces of evidence, quote the text at least once, and name each source.'",
+      "lookFor": "Two pieces such as \"The Shoshone traded them horses and a guide\" (text), \"the Nez Perce people fed them and showed them how to make canoes\" (text), the Mandan and Hidatsa villages beside Fort Mandan (map), or the six-month winter beside the villages (table).",
+      "ifNotYet": "Write Text, Map and Table at the top of three columns and look for the Native nations in each source, one at a time. Then choose the two strongest pieces together.",
+      "standards": ["RH.6-8.1", "RH.6-8.7"],
+      "milestone": "Cites specific evidence from a text and its visuals to support an analysis."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-r03-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Reading a map with a history text",
+        "instructions_parent": "Your child reads A winter with the Mandan and Home again aloud on their own first, with the map and the table beside them. Then read each question aloud; your child writes the answers and names the source (text, map or table) for each.",
+        "items": [
+          {
+            "type": "passage",
+            "numbered": true,
+            "figures": {
+              "Map: The route": {
+                "kind": "figure",
+                "width": 6.5,
+                "height": 3.35,
+                "shapes": [
+                  {"rect": [0, 0.15, 0.55, 3.1], "fill": "water", "stroke": "none"},
+                  {"text": "Pacific", "at": [0.27, 0.55], "align": "center", "size": 8},
+                  {"text": "Ocean", "at": [0.27, 0.4], "align": "center", "size": 8},
+                  {
+                    "poly": [2.19, 0.45, 2.45, 0.45, 2.32, 0.69],
+                    "fill": "stone",
+                    "stroke": "soft",
+                    "width": 0.6
+                  },
+                  {
+                    "poly": [2.19, 0.85, 2.45, 0.85, 2.32, 1.09],
+                    "fill": "stone",
+                    "stroke": "soft",
+                    "width": 0.6
+                  },
+                  {
+                    "poly": [2.19, 1.25, 2.45, 1.25, 2.32, 1.49],
+                    "fill": "stone",
+                    "stroke": "soft",
+                    "width": 0.6
+                  },
+                  {
+                    "poly": [2.19, 2.25, 2.45, 2.25, 2.32, 2.49],
+                    "fill": "stone",
+                    "stroke": "soft",
+                    "width": 0.6
+                  },
+                  {
+                    "poly": [2.19, 2.65, 2.45, 2.65, 2.32, 2.89],
+                    "fill": "stone",
+                    "stroke": "soft",
+                    "width": 0.6
+                  },
+                  {
+                    "poly": [2.49, 0.65, 2.75, 0.65, 2.62, 0.89],
+                    "fill": "stone",
+                    "stroke": "soft",
+                    "width": 0.6
+                  },
+                  {
+                    "poly": [2.49, 1.05, 2.75, 1.05, 2.62, 1.29],
+                    "fill": "stone",
+                    "stroke": "soft",
+                    "width": 0.6
+                  },
+                  {
+                    "poly": [2.49, 2.05, 2.75, 2.05, 2.62, 2.29],
+                    "fill": "stone",
+                    "stroke": "soft",
+                    "width": 0.6
+                  },
+                  {
+                    "poly": [2.49, 2.45, 2.75, 2.45, 2.62, 2.69],
+                    "fill": "stone",
+                    "stroke": "soft",
+                    "width": 0.6
+                  },
+                  {
+                    "poly": [2.49, 2.85, 2.75, 2.85, 2.62, 3.09],
+                    "fill": "stone",
+                    "stroke": "soft",
+                    "width": 0.6
+                  },
+                  {
+                    "poly": [2.77, 0.5, 3.03, 0.5, 2.9, 0.74],
+                    "fill": "stone",
+                    "stroke": "soft",
+                    "width": 0.6
+                  },
+                  {
+                    "poly": [2.77, 0.9, 3.03, 0.9, 2.9, 1.14],
+                    "fill": "stone",
+                    "stroke": "soft",
+                    "width": 0.6
+                  },
+                  {
+                    "line": [
+                      6.2,
+                      0.75,
+                      5.7,
+                      1.25,
+                      5.1,
+                      2,
+                      4.6,
+                      2.65,
+                      3.95,
+                      2.6,
+                      3.25,
+                      2.4,
+                      2.95,
+                      2.1,
+                      2.8,
+                      1.9
+                    ],
+                    "width": 2.2,
+                    "stroke": "color"
+                  },
+                  {
+                    "line": [2.8, 1.9, 2.5, 1.72, 2.2, 1.78, 1.95, 1.7],
+                    "width": 2.2,
+                    "stroke": "color",
+                    "dash": [5, 3]
+                  },
+                  {
+                    "line": [1.95, 1.7, 1.6, 1.5, 1.2, 1.35, 0.55, 1.35],
+                    "width": 2.2,
+                    "stroke": "color"
+                  },
+                  {"circle": [6.2, 0.75, 0.06], "fill": "dark"},
+                  {"circle": [4.6, 2.65, 0.06], "fill": "dark"},
+                  {"circle": [3.25, 2.4, 0.06], "fill": "dark"},
+                  {"circle": [0.6, 1.35, 0.06], "fill": "dark"},
+                  {
+                    "text": "St. Louis",
+                    "at": [6.2, 0.5],
+                    "align": "center",
+                    "size": 9,
+                    "bold": true
+                  },
+                  {
+                    "text": "Fort Mandan",
+                    "at": [4.6, 2.82],
+                    "align": "center",
+                    "size": 9,
+                    "bold": true
+                  },
+                  {
+                    "text": "Mandan and Hidatsa villages",
+                    "at": [4.75, 3.02],
+                    "align": "center",
+                    "size": 8
+                  },
+                  {
+                    "text": "Great Falls",
+                    "at": [3.3, 2.58],
+                    "align": "center",
+                    "size": 9,
+                    "bold": true
+                  },
+                  {"text": "Shoshone", "at": [3, 1.72], "align": "left", "size": 8},
+                  {"text": "Nez Perce", "at": [1.95, 1.95], "align": "center", "size": 8},
+                  {
+                    "text": "Bitterroot Mountains",
+                    "at": [2.42, 1.57],
+                    "align": "center",
+                    "size": 7.5
+                  },
+                  {"text": "Rocky Mountains", "at": [2.62, 3.2], "align": "center", "size": 8.5},
+                  {
+                    "text": "Fort Clatsop",
+                    "at": [0.7, 1.12],
+                    "align": "left",
+                    "size": 9,
+                    "bold": true
+                  },
+                  {"text": "Missouri River", "at": [5.55, 1.65], "align": "left", "size": 8},
+                  {"text": "Columbia River", "at": [1.05, 1.55], "align": "center", "size": 8},
+                  {"line": [0.95, 2.55, 0.95, 3], "arrow": "end", "width": 1.2},
+                  {"text": "N", "at": [0.95, 3.08], "align": "center", "size": 9, "bold": true},
+                  {"rect": [3.7, 0.1, 2, 0.55], "fill": "light", "stroke": "soft", "width": 0.6},
+                  {"line": [3.8, 0.5, 4.3, 0.5], "width": 2.2, "stroke": "color"},
+                  {"text": "By boat", "at": [4.4, 0.46], "align": "left", "size": 8},
+                  {"line": [3.8, 0.25, 4.3, 0.25], "width": 2.2, "stroke": "color", "dash": [5, 3]},
+                  {"text": "On foot and horseback", "at": [4.4, 0.21], "align": "left", "size": 8}
+                ]
+              }
+            }
+          },
+          {
+            "type": "problem",
+            "text": "Arjun's family is planning a canoe trip on part of the Corps' route. Using the map, which river did the Corps follow from St. Louis to the Great Falls?",
+            "answer": "lines",
+            "lines": 1
+          },
+          {
+            "type": "problem",
+            "text": "Chidi's family will visit the rebuilt Fort Clatsop in Oregon this summer. Using the table, how long did the Corps spend at the real fort?",
+            "answer": "lines",
+            "lines": 1
+          },
+          {
+            "type": "problem",
+            "text": "What does the dashed line on the map mean? Which part of the text explains why the route changes there?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "According to the text and the map, which Native nation did the Corps meet just west of the mountains, and how did they help?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Using the text and the table, explain why the Corps stayed at the Great Falls for almost a month.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "In which direction did the Corps travel on the Columbia River? Give evidence from the map and from the text.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Esperanza is making a poster of the expedition with only the map on it. What information from the table would her poster be missing?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "What does the text tell about Sacagawea that the map and table do not show?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Jefferson hoped for a water route across the continent. Use the map and the text to explain why the Corps did not find one.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "write",
+            "text": "Support this claim with three pieces of evidence, each labeled Text, Map or Table, with at least one exact quote: \"The Rocky Mountains were the greatest obstacle of the journey.\"",
+            "lines": 6
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Up the Missouri and Over the Mountains together and keep the map and the table beside the screen. Your child answers questions that need the text and the visuals together, reads the map's key and the table, and says which source an answer comes from.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A map, a table and a text each tell part of the story. Put them together, and say where each piece came from.",
+        "show": {"text": "Text + map + table"}
+      },
+      {
+        "type": "choose",
+        "say": "Look at the map's key. What does the dashed part of the route mean?",
+        "options": [
+          {"text": "The Corps traveled by boat."},
+          {"text": "The Corps traveled on foot and horseback."},
+          {"text": "No one knows where the Corps went."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Find the key in the corner of the map.",
+          "Where on the map does the dashed line start?"
+        ],
+        "praise": "Yes. The key tells you what every line means."
+      },
+      {
+        "type": "choose",
+        "say": "Using the table, how many months did the Corps spend at Fort Mandan?",
+        "options": [{"text": "About 2"}, {"text": "About 6"}, {"text": "About 12"}],
+        "answer": 1,
+        "hints": [
+          "Find the Fort Mandan row. When did the Corps arrive and leave?",
+          "Count the months from October to April."
+        ],
+        "praise": "Right. October to April is about six months."
+      },
+      {
+        "type": "sort",
+        "say": "Where would you find the answer: the text, the map or the table?",
+        "bins": [{"text": "Text"}, {"text": "Map"}, {"text": "Table"}],
+        "items": [
+          {"text": "Who Cameahwait was", "bin": 0},
+          {"text": "Which side of the Rockies the Nez Perce lived on", "bin": 1},
+          {"text": "Which months the Corps spent at Fort Clatsop", "bin": 2},
+          {"text": "Why Sergeant Floyd died", "bin": 0}
+        ],
+        "hints": [
+          "Names and reasons are usually in the words. Places are on the map. Dates line up in the table.",
+          "Ask: is it a who or why, a where, or a when?"
+        ],
+        "praise": "Nice work. Knowing which source to check saves time."
+      },
+      {
+        "type": "choose",
+        "say": "Why did the Corps need horses? Choose the answer that uses the text and the map together.",
+        "options": [
+          {
+            "text": "The text says the Missouri got too shallow and the Rockies rose ahead, and the map shows the route leaving the river to cross the mountains."
+          },
+          {"text": "The map shows lots of rivers."},
+          {"text": "The table says they were near starving."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Which choice uses two sources?",
+          "Read The mountain wall, then look at where the dashed line begins."
+        ],
+        "praise": "Exactly. Words explain why; the map shows where."
+      },
+      {
+        "type": "choose",
+        "say": "Which way did the Columbia River carry the Corps?",
+        "options": [
+          {"text": "East, toward St. Louis"},
+          {"text": "North, toward Canada"},
+          {"text": "West, toward the Pacific Ocean"}
+        ],
+        "answer": 2,
+        "hints": [
+          "On the map, where does the Columbia end?",
+          "The text says the rivers flowed the way the Corps was going."
+        ],
+        "praise": "Yes. Both the map and the text show it."
+      },
+      {
+        "type": "order",
+        "say": "Put the places in the order the Corps reached them going west.",
+        "items": [
+          {"text": "St. Louis"},
+          {"text": "Fort Mandan"},
+          {"text": "Great Falls"},
+          {"text": "Shoshone lands"},
+          {"text": "Fort Clatsop"}
+        ],
+        "hints": [
+          "Use the table's dates, from May 1804 on.",
+          "Or follow the line on the map from right to left."
+        ],
+        "praise": "Well done. The map and the table agree."
+      },
+      {
+        "type": "done",
+        "say": "You read a map, a table and a text together, like a real historian!",
+        "offscreen": "Find a map in a book or on a sign at home. Tell your grown-up one thing it shows that words alone couldn't."
+      }
+    ]
+  }
+}

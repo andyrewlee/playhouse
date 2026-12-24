@@ -1,0 +1,155 @@
+{
+  "id": "g6-m09-l01",
+  "order": 1,
+  "title": "Which values make it true",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.EE.B.5", "MP6"],
+  "objective": "Your child learns that an equation or inequality with a variable is a question: which values make it true? They test the values in a given set by substitution (putting each value in for the letter and working out both sides), and find that a set can hold one solution, several solutions or none at all, with whole numbers, fractions and decimals.",
+  "objectiveChild": "I can test numbers in an equation or inequality to find which ones make it true.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Index cards",
+    "A marker",
+    "Small sticky notes",
+    "Paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "equation", "meaning": "A math sentence that says two amounts are equal, such as 3x + 1 = 19. It can be true or false."},
+    {"word": "inequality", "meaning": "A math sentence that compares two amounts with >, <, ≥ or ≤, such as 2y > 9."},
+    {"word": "variable", "meaning": "A letter that stands for a number, such as x in x + 7 = 12."},
+    {"word": "substitution", "meaning": "Putting a number in place of the variable to see what happens, such as 5 + 7 for x + 7 when x = 5."},
+    {"word": "solution", "meaning": "A value of the variable that makes the equation or inequality true."}
+  ],
+  "prerequisites": ["g5-m01-l03"],
+  "checks": [
+    {
+      "id": "g6-m09-l01-c1",
+      "prompt": "Say: 'Is 8 a solution of x + 5 = 13? Convince me.'",
+      "lookFor": "Yes. Your child puts 8 in for x, works out 8 + 5 = 13, and says the two sides match, so the equation is true.",
+      "ifNotYet": "Write the equation with a sticky note over the x. Write 8 on a second sticky note, put it over the first, and read the sentence aloud: '8 plus 5 equals 13. True or false?' Do one a day for a week, then ask again.",
+      "standards": ["6.EE.B.5"],
+      "milestone": "All checks right on one day, with each value tested by substitution."
+    },
+    {
+      "id": "g6-m09-l01-c2",
+      "prompt": "Write the set 2, 4, 6, 8. Say: 'Which of these numbers make 3x - 4 > 10 true? Show me how you checked each one.'",
+      "lookFor": "6 and 8. Your child makes a table: 3 × 2 - 4 = 2, 3 × 4 - 4 = 8, 3 × 6 - 4 = 14, 3 × 8 - 4 = 20, and keeps only the results greater than 10.",
+      "ifNotYet": "Make a three-column table (x, 3x - 4, greater than 10?) and fill one row at a time together. Do one set a day for a week, then ask again.",
+      "standards": ["6.EE.B.5"],
+      "milestone": "All checks right on one day, with each value tested by substitution."
+    },
+    {
+      "id": "g6-m09-l01-c3",
+      "prompt": "Write the set 1, 2, 3. Say: 'Which of these make n + 3 = 3 true?'",
+      "lookFor": "None of them. 1 + 3 = 4, 2 + 3 = 5 and 3 + 3 = 6. Your child says the set has no solution, and may add that 0 would work but 0 is not in the set.",
+      "ifNotYet": "Test each value out loud, then ask 'Did any of them make 3?' and 'Is it allowed for the answer to be none?' Try one no-solution set a day for a few days, then ask again.",
+      "standards": ["6.EE.B.5"],
+      "milestone": "All checks right on one day, with each value tested by substitution."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m09-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Which values make it true",
+        "instructions_parent": "Your child tests every value by substituting it, writing the value of the expression in the table before choosing. Read a problem aloud if the symbols slow them down. For problem 10, check their equation and inequality together by testing 2, 5 and 8.",
+        "items": [
+          {"type": "problem", "text": "Tomasz has 6 shells and needs 15 for a craft. Is 9 a solution of x + 6 = 15, where x is the shells he still needs?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Is 5 a solution of 4n = 24?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Bead packs cost $2 each and shipping is $3. Nadia's order came to $17. Which of 3, 5, 7, 9 makes 2x + 3 = 17 true?", "answer": "box", "visual": {"kind": "table", "rows": [["x", "3", "5", "7", "9"], ["2x + 3", "", "", "", ""]], "min_cell": 0.75}},
+          {"type": "problem", "text": "Which of 10, 12, 14, 16 makes y ÷ 2 = 7 true?", "answer": "box", "visual": {"kind": "table", "rows": [["y", "10", "12", "14", "16"], ["y ÷ 2", "", "", "", ""]], "min_cell": 0.75}},
+          {"type": "problem", "text": "Snack boxes cost $5 each. Which of 2, 4, 6, 8 make 5m > 25 true, so that m boxes cost more than $25?", "answer": "box", "visual": {"kind": "table", "rows": [["m", "2", "4", "6", "8"], ["5m", "", "", "", ""]], "min_cell": 0.75}},
+          {"type": "problem", "text": "Which of 0, 1, 2, 3 make 10 - k < 8 true?", "answer": "box", "visual": {"kind": "table", "rows": [["k", "0", "1", "2", "3"], ["10 - k", "", "", "", ""]], "min_cell": 0.75}},
+          {"type": "problem", "text": "Six friends share 9 small pizzas equally. Which of 1/2, 1, 1 1/2, 2 makes 6x = 9 true, where x is the pizzas each friend gets?", "answer": "box", "visual": {"kind": "table", "rows": [["x", "1/2", "1", "1 1/2", "2"], ["6x", "", "", "", ""]], "min_cell": 0.75}},
+          {"type": "problem", "text": "Biscuit the puppy gained 1.2 kilograms this month and now weighs 3.7 kilograms. Which of 0.5, 1.5, 2.5 makes a + 1.2 = 3.7 true?", "answer": "box", "visual": {"kind": "table", "rows": [["a", "0.5", "1.5", "2.5"], ["a + 1.2", "", "", ""]], "min_cell": 0.75}},
+          {"type": "problem", "text": "Which of 1, 2, 3, 4 makes w + 9 = 5 true?", "answer": "box", "visual": {"kind": "table", "rows": [["w", "1", "2", "3", "4"], ["w + 9", "", "", "", ""]], "min_cell": 0.75}},
+          {"type": "problem", "text": "Make up an equation with x where exactly one of 2, 5, 8 is a solution, and an inequality where exactly two of them are.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "An equation with a letter is a question. Put a value in for the letter and see if both sides match. For x + 4 = 10, try 6: 6 + 4 = 10, so it is true.", "show": [{"text": "x + 4 = 10"}, {"text": "6 + 4 = 10 is true"}]},
+      {
+        "type": "choose",
+        "say": "Which value from the set 2, 4, 6 and 8 makes 3x + 1 = 19 true?",
+        "options": [{"text": "x = 2"}, {"text": "x = 4"}, {"text": "x = 6"}, {"text": "x = 8"}],
+        "answer": 2,
+        "hints": [
+          "Put each value in for x. What is 3 times 2, plus 1? Is that 19?",
+          "Keep going: work out 3 times 4 plus 1, then 3 times 6 plus 1. Which one makes 19?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Put each value in for y. Does it make 2y > 9 true or false?",
+        "bins": [{"text": "True"}, {"text": "False"}],
+        "items": [
+          {"text": "y = 1", "bin": 1},
+          {"text": "y = 3", "bin": 1},
+          {"text": "y = 5", "bin": 0},
+          {"text": "y = 7", "bin": 0}
+        ],
+        "hints": [
+          "Double each value. Is the result more than 9?",
+          "2 times 3 is 6 and 2 times 5 is 10. Which of those is more than 9?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Is 5 a solution of 4n = 24?",
+        "options": [{"text": "Yes, because 4 × 5 = 24"}, {"text": "No, because 4 × 5 = 20"}],
+        "answer": 1,
+        "hints": [
+          "Put 5 in for n. What is 4 times 5?",
+          "Does 4 times 5 match the 24 on the other side?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which value from the set 1/4, 1/2 and 2 makes 4x = 2 true?",
+        "options": [{"text": "x = 1/4"}, {"text": "x = 1/2"}, {"text": "x = 2"}],
+        "answer": 1,
+        "hints": [
+          "4 times 1/4 is 4 fourths. Is that 2?",
+          "Try 4 times 1/2. How many halves is that, and how many wholes?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which values from the set 1, 2 and 3 make n + 4 = 4 true?",
+        "options": [{"text": "n = 1"}, {"text": "n = 3"}, {"text": "None of them"}],
+        "answer": 2,
+        "hints": [
+          "Work out 1 + 4, 2 + 4 and 3 + 4. Do any of them make 4?",
+          "What number plus 4 makes 4? Is that number in the set?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Put each value in for k. Does it make 10 - k < 8 true or false?",
+        "bins": [{"text": "True"}, {"text": "False"}],
+        "items": [
+          {"text": "k = 0", "bin": 1},
+          {"text": "k = 1", "bin": 1},
+          {"text": "k = 2", "bin": 1},
+          {"text": "k = 3", "bin": 0}
+        ],
+        "hints": [
+          "Work out 10 - k for each value. Which results are less than 8?",
+          "10 - 2 is 8. Is 8 less than 8, or equal to it?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You tested values by putting them in for the letter, and found which ones make each sentence true.",
+        "offscreen": "Write x + 6 = 15 and the set 7, 8, 9, 10 on a card. Test each value and circle the solution. Then make up a set that has no solution."
+      }
+    ]
+  }
+}

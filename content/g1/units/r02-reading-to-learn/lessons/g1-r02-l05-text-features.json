@@ -1,0 +1,158 @@
+{
+  "id": "g1-r02-l05",
+  "order": 5,
+  "title": "Using text features to find facts",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.1.5"],
+  "objective": "Your child knows and uses text features to find key facts quickly: a table of contents, headings, a glossary, and the menu and icons on a pretend app page. They answer questions by going straight to the right part instead of reading everything.",
+  "objectiveChild": "I can use headings, a table of contents, a glossary, menus and icons to find facts.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The mini-book Caring for a Dog in this lesson, copied onto 3 folded sheets of paper",
+    "The Pet Care app page in this lesson, drawn on a sheet of paper",
+    "A stapler",
+    "A pencil",
+    "Crayons",
+    "Sticky notes",
+    "A kitchen timer",
+    "3 information books from home or the library",
+    "Paper"
+  ],
+  "vocabulary": [
+    {"word": "table of contents", "meaning": "A list at the front of a book of its parts and the page each one starts on."},
+    {"word": "heading", "meaning": "A title over one part of a text that tells what that part is about."},
+    {"word": "glossary", "meaning": "A list at the back of a book that tells what the special words mean."},
+    {"word": "menu", "meaning": "A list of choices on a screen that takes you to different parts."},
+    {"word": "icon", "meaning": "A small picture that stands for something, like a house for Home."}
+  ],
+  "prerequisites": ["g1-r02-l04"],
+  "checks": [
+    {
+      "id": "g1-r02-l05-c1",
+      "prompt": "Hand your child the mini-book. Ask: 'Where would you find out how to brush a dog? Use the contents to find the page, then show me the fact.'",
+      "lookFor": "Your child finds Grooming on the contents, turns to page 3 and points to the sentence about brushing the fur.",
+      "ifNotYet": "Read the contents list aloud together and ask 'Which heading sounds like keeping a dog clean?' Then help with the page number.",
+      "standards": ["RI.1.5"],
+      "milestone": "Uses the contents and a heading to find a fact without reading the whole book."
+    },
+    {
+      "id": "g1-r02-l05-c2",
+      "prompt": "Point to the bold word vet. Ask: 'What does vet mean? Where can you look to check?'",
+      "lookFor": "An animal doctor, found in the glossary at the back.",
+      "ifNotYet": "Show your child that the glossary words are in ABC order and find the v words together.",
+      "standards": ["RI.1.5"],
+      "milestone": "Finds a word in the glossary and reads its meaning."
+    },
+    {
+      "id": "g1-r02-l05-c3",
+      "prompt": "Show the Pet Care app page. Ask: 'You want to learn about taking a dog for a walk. What would you tap? How do you know?'",
+      "lookFor": "Walks on the menu, or the shoe icon, because the shoe stands for Walks.",
+      "ifNotYet": "Point to each icon and say what it stands for, then ask again.",
+      "standards": ["RI.1.5"],
+      "milestone": "Uses a menu or an icon to choose where to find a fact."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-r02-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Using text features to find facts",
+        "instructions_parent": "Have the Caring for a Dog mini-book and the Pet Care app page you made on day 1. Read each item aloud. Your child shows you which feature they used (contents, heading, glossary or icon), then writes the answer or tells you. For 10 they add a page to the mini-book.",
+        "items": [
+          {"type": "problem", "text": "What is the title of the book?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Omar wants to know how to exercise his new puppy. What page should he turn to?", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "Ingrid's dog needs shots to keep it from getting sick. Which heading tells about shots?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What do dogs need every day, besides food?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Name two ways to give a dog exercise.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What does grooming mean? Where did you look?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which glossary word means a strap that clips to a collar?", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "On the app page, which icon stands for Walks?", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "Thandi is using the Pet Care app and wants to know what to feed her dog. Where should she tap?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Kwame's dog sleeps most of the day. Make a new heading and page called Sleeping, and add it to the contents."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Make the mini-book Caring for a Dog and read it together before this game. Your child uses text features to find facts.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Text features help you find facts fast. Contents, headings, a glossary, menus and icons.",
+        "show": {"text": "Contents  Headings  Glossary  Menu  Icons"}
+      },
+      {
+        "type": "choose",
+        "say": "Which text feature lists the parts of a book and the page each part starts on?",
+        "options": [{"text": "Glossary"}, {"text": "Table of contents"}, {"text": "Icon"}],
+        "answer": 1,
+        "hints": [
+          "Which feature is at the very front of the book?",
+          "The glossary tells what words mean. Which one lists the parts?"
+        ],
+        "praise": "Yes. The table of contents lists the parts and their pages."
+      },
+      {
+        "type": "choose",
+        "say": "You want to know how to brush a dog's fur. Which heading should you look under?",
+        "options": [{"text": "Food and Water"}, {"text": "Exercise"}, {"text": "Grooming"}],
+        "answer": 2,
+        "hints": [
+          "Brushing keeps a dog clean and neat. Which heading means keeping clean?",
+          "Food is about eating, and exercise is about moving. Which heading is left?"
+        ],
+        "praise": "Right. Grooming means keeping a dog clean and neat."
+      },
+      {
+        "type": "choose",
+        "say": "Where do you look to find out what leash means?",
+        "options": [{"text": "The glossary"}, {"text": "The title"}, {"text": "The first page"}],
+        "answer": 0,
+        "hints": [
+          "Leash is in dark, bold letters. Where does the book explain bold words?",
+          "Which feature at the back of the book tells what words mean?"
+        ],
+        "praise": "Yes. The glossary tells what the special words mean."
+      },
+      {
+        "type": "show",
+        "say": "Here is the menu of the Pet Care app. The house means Home. The bowl means Food. The shoe means Walks.",
+        "show": [{"picture": "home"}, {"picture": "bowl"}, {"picture": "shoe"}]
+      },
+      {
+        "type": "choose",
+        "say": "You want to learn about taking a dog out for exercise. Which icon do you tap?",
+        "options": [{"picture": "home"}, {"picture": "bowl"}, {"picture": "shoe"}],
+        "answer": 2,
+        "hints": [
+          "Exercise for a dog means going for a walk. Which menu choice is about walks?",
+          "The house means Home and the bowl means Food. Which icon is left?"
+        ],
+        "praise": "Yes. The shoe icon stands for Walks."
+      },
+      {
+        "type": "sort",
+        "say": "Is it a heading or a glossary entry?",
+        "bins": [{"text": "Heading"}, {"text": "Glossary entry"}],
+        "items": [
+          {"text": "Visiting the Vet", "bin": 0},
+          {"text": "vet: a doctor for animals", "bin": 1},
+          {"text": "Exercise", "bin": 0},
+          {"text": "leash: a strap that clips to a collar", "bin": 1}
+        ],
+        "hints": [
+          "Does the card tell what a word means? Then it is from the glossary.",
+          "A heading is a short title for a part. Does the card have a word, a colon and a meaning?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You used text features to find facts fast!",
+        "offscreen": "Find a book with a table of contents. Pick one part and turn to its page."
+      }
+    ]
+  }
+}

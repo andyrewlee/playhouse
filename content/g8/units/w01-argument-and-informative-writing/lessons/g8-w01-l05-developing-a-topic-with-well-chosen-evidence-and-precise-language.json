@@ -1,0 +1,174 @@
+{
+  "id": "g8-w01-l05",
+  "order": 5,
+  "title": "Developing a topic with well-chosen evidence and precise language",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.8.2.b", "W.8.2.d"],
+  "objective": "Your child develops each section of an informative piece with relevant, well-chosen facts, definitions, concrete details, quotations and examples, choosing the information that teaches the most. Your child uses precise language and subject-specific vocabulary, explaining each expert word for the reader where it first appears.",
+  "objectiveChild": "I can develop my topic with the strongest facts, definitions, details, quotations and examples, and use the exact words an expert would use, explained for my reader.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Five different spoons from the kitchen drawer",
+    "Lena's first draft and the model piece Linking a Continent: Building the First Transcontinental Railroad in this lesson, printed in large type",
+    "Index cards",
+    "Sticky notes",
+    "A marker",
+    "A ruler",
+    "A tape measure",
+    "A nonfiction book on one topic",
+    "A phone timer",
+    "Lined paper",
+    "A pencil",
+    "Your child's plan and introduction from lesson 4",
+    "The source on your child's informative topic"
+  ],
+  "vocabulary": [
+    {"word": "well-chosen", "meaning": "Picked because it teaches the reader the most, not just because it is true and on topic. Well-chosen facts are specific and easy to picture."},
+    {"word": "concrete detail", "meaning": "A specific detail a reader can see, hear or picture, such as crews advancing only a few inches a day through granite."},
+    {"word": "quotation", "meaning": "The exact words someone said or wrote, in quotation marks, with the speaker or source named."},
+    {"word": "precise language", "meaning": "Exact words that say just what the writer means, such as granite instead of rock or 1869 instead of a long time ago."},
+    {"word": "subject-specific vocabulary", "meaning": "The words experts in a subject use, such as grade, trestle and gauge in railroad building."},
+    {"word": "appositive", "meaning": "A phrase next to a word that explains it, set off by commas, such as 'trestles, tall wooden frameworks that carried the track.'"}
+  ],
+  "prerequisites": ["g8-w01-l04"],
+  "checks": [
+    {
+      "id": "g8-w01-l05-c1",
+      "prompt": "Say: 'The section is about why the Panama Canal was hard to build. Which piece of information is best chosen, and what is wrong with each of the others?' Read: (a) 'The Panama Canal is in Central America.' (b) 'Building the canal was really, really hard.' (c) 'Workers dug through the Culebra Cut, a passage through the mountains, where landslides buried their work again and again.' (d) 'My uncle went through the canal on a cruise.'",
+      "lookFor": "(c): it is specific, concrete and shows why the work was hard, and it explains the expert term Culebra Cut. (a) is true but doesn't show the difficulty, (b) is vague and only repeats the point, and (d) is off topic.",
+      "ifNotYet": "Ask of each one: 'Is it on topic? Can a reader picture it? Does it prove the point or just repeat it?' Put a check beside each yes and choose the one with three checks.",
+      "standards": ["W.8.2.b"],
+      "milestone": "Chooses the best information to develop a topic and explains why."
+    },
+    {
+      "id": "g8-w01-l05-c2",
+      "prompt": "Write this on paper: 'Volcanoes happen when hot melted stuff from inside the earth comes up through a hole. Sometimes they spit out a lot of dust and rocks. The hot stuff that comes out flows down the sides.' Say: 'Rewrite this with precise, subject-specific words, and explain each expert word for the reader where it first appears.'",
+      "lookFor": "Vague words replaced with precise ones and each expert word explained, such as 'A volcano erupts when magma, melted rock from deep inside Earth, rises through an opening called a vent. Some eruptions blast out ash, tiny pieces of rock and glass, along with larger rocks. Once magma reaches the surface, it is called lava, and it flows down the volcano's slopes.'",
+      "ifNotYet": "Make a vague-to-precise chart for volcanoes together using a nonfiction source, then have your child swap each circled vague word and add an explanation after the first use of each expert word.",
+      "standards": ["W.8.2.d"],
+      "milestone": "Replaces vague words with precise, explained subject-specific vocabulary."
+    },
+    {
+      "id": "g8-w01-l05-c3",
+      "prompt": "Say: 'Read me one section of your informative piece. Point to each kind of information you used, and to each expert word and its explanation.'",
+      "lookFor": "At least four kinds of relevant, well-chosen information (facts, definitions, concrete details, quotations, examples), any quotation exact with its source named, and at least two subject-specific words used correctly and explained where they first appear.",
+      "ifNotYet": "Lay out the five label cards and your child's source. Your child finds one strong piece of information for each card before rewriting, and adds an explanation after each expert word.",
+      "standards": ["W.8.2.b", "W.8.2.d"],
+      "milestone": "Develops a section with well-chosen information and explained expert words, without help."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-w01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Developing a topic with well-chosen evidence and precise language",
+        "instructions_parent": "Your child works through the page and writes each answer on the lines. Read any item aloud if it helps. Item 9 is done on your child's own informative piece; tick Done when the section is finished.",
+        "items": [
+          {"type": "problem", "text": "Make each phrase precise:\n(a) \"a long time ago,\" ____________________\n(b) \"a big ship,\" ____________________\n(c) \"a lot of rain.\" ____________________", "answer": "none"},
+          {"type": "problem", "text": "Label each sentence about volcanoes as fact, definition, concrete detail, quotation or example:\n(a) ______________ \"Magma is melted rock beneath Earth's surface.\"\n(b) ______________ \"Mount St. Helens in Washington erupted on May 18, 1980.\"\n(c) ______________ \"Ash fell like gray snow on towns hundreds of miles away.\"\n(d) ______________ \"'The volcano had been quiet for 123 years,' the park ranger told our class.\"", "answer": "none"},
+          {"type": "choice", "text": "Wen is writing about the Wright brothers. Which fact is best chosen to show that their first flight was short?", "choices": ["(a) \"It happened in North Carolina.\"", "(b) \"The first flight lasted 12 seconds and covered 120 feet.\"", "(c) \"It was a short flight.\""]},
+          {"type": "problem", "text": "Rewrite with a precise, subject-specific word and explain it for the reader: \"The heart pushes blood through the body using these tubes that go away from it.\"", "answer": "lines", "lines": 2},
+          {"type": "choice", "text": "Which sentence explains an expert word without stopping the flow?", "choices": ["(a) \"Photosynthesis. That's a word. It means plants make food from light.\"", "(b) \"Through photosynthesis, the process plants use to turn light into food, leaves make sugar.\"", "(c) \"Leaves do photosynthesis.\""]},
+          {"type": "problem", "text": "Cut what doesn't belong in Paolo's report about honeybees: \"Honeybees live in colonies of tens of thousands. My aunt is allergic to bees. A worker bee does a waggle dance to show others where flowers are. Bees are awesome.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Fix the quotation problem: Chidi writes, \"The telegraph message was 'Done, everybody, we're finished.'\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write two sentences about a topic you know well, using one subject-specific word explained where it first appears.", "answer": "lines", "lines": 3},
+          {"type": "oral", "text": "Finish developing one section of your own piece with at least four kinds of information and two explained expert words."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Lena's first draft and Linking a Continent together before this game. Your child picks the best-chosen fact, sorts information by kind, picks the precise word, chooses the sentence that explains an expert word smoothly and finds what Lena should cut.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Develop a topic with the strongest information, in the exact words an expert would use, explained for your reader.",
+        "show": {"text": "Fact   |   Definition   |   Concrete detail   |   Quotation   |   Example"}
+      },
+      {
+        "type": "choose",
+        "say": "Which fact is best chosen to show that the Sierra Nevada slowed the Central Pacific?",
+        "options": [
+          {"text": "The mountains were very difficult."},
+          {"text": "In the hardest granite of the Summit Tunnel, crews sometimes advanced only a few inches a day."},
+          {"text": "The Sierra Nevada is in California."}
+        ],
+        "answer": 1,
+        "hints": [
+          "All three are true. Which one only repeats the point, and which is off the point?",
+          "Which fact gives a detail a reader can picture and measure?"
+        ],
+        "praise": "Yes! It is specific and concrete, so the reader can see just how slow the work was."
+      },
+      {
+        "type": "sort",
+        "say": "What kind of information is each one from Lena's report?",
+        "bins": [{"text": "Definition"}, {"text": "Concrete detail"}, {"text": "Quotation"}],
+        "items": [
+          {"text": "Trestles are tall wooden frameworks that carry track across a valley.", "bin": 0},
+          {"text": "Workers drilled holes in the granite by hand.", "bin": 1},
+          {"text": "The telegraph message read \"DONE.\"", "bin": 2},
+          {"text": "The grade is the steepness of the track.", "bin": 0},
+          {"text": "Heavy snows buried the mountain camps in winter.", "bin": 1}
+        ],
+        "hints": [
+          "A definition tells what a word means. A quotation gives someone's exact words. A concrete detail lets you picture something.",
+          "Look for 'is' or 'are' explaining a word, and look for quotation marks."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Lena's first draft said 'stuff to blow up rock.' Which words are the precise replacement?",
+        "options": [
+          {"text": "Some things that go boom"},
+          {"text": "Strong materials"},
+          {"text": "Black powder and nitroglycerin"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Precise words name exactly what was used. Which choices are still vague?",
+          "Which answer names the actual explosives?"
+        ],
+        "praise": "Right. Naming the exact explosives tells the reader what workers really used."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence explains an expert word without stopping the flow?",
+        "options": [
+          {"text": "Engineers kept the grade, or steepness of the track, as gentle as possible."},
+          {"text": "Engineers kept the grade gentle. Grade is a word. It means steepness."},
+          {"text": "Engineers kept the grade gentle."}
+        ],
+        "answer": 0,
+        "hints": [
+          "One sentence never explains the word, and one breaks into choppy pieces. Which is left?",
+          "Which sentence tucks the meaning right next to the word?"
+        ],
+        "praise": "Yes. The explanation sits inside the sentence, so the reader learns the word and keeps reading."
+      },
+      {
+        "type": "sort",
+        "say": "Should Lena keep or cut each sentence from the first draft?",
+        "bins": [{"text": "Keep and make precise"}, {"text": "Cut"}],
+        "items": [
+          {"text": "A lot of workers built it.", "bin": 0},
+          {"text": "My grandpa has a model train set in his basement.", "bin": 1},
+          {"text": "It was one of the coolest things America ever did.", "bin": 1},
+          {"text": "After that people could get places way faster.", "bin": 0}
+        ],
+        "hints": [
+          "Ask of each one: does it teach about the railroad, or is it about Lena or Lena's opinion?",
+          "Workers and travel time are part of the topic. A family story and a feeling are not."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You chose strong evidence, sorted kinds of information and found the precise expert words!",
+        "offscreen": "Describe something you know well to a grown-up using one expert word, and explain what it means as you say it."
+      }
+    ]
+  }
+}

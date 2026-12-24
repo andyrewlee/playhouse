@@ -1,0 +1,179 @@
+{
+  "id": "g3-w02-l03",
+  "order": 3,
+  "title": "Time words and endings that feel finished",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.3.3.c", "W.3.3.d"],
+  "objective": "Your child uses temporal words and phrases (time words), such as that afternoon, meanwhile, for the next hour and a few minutes later, to signal the order of events in a story, choosing different ones instead of 'and then'. Your child ends a story with a sense of closure: an ending that tells how things turned out and leaves the reader feeling the story is finished, without starting a new problem.",
+  "objectiveChild": "I can use time words and phrases to show when things happen, and write an ending that makes my story feel finished.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The model story The Sandcastle Contest in this lesson, copied or printed in large type",
+    "Your child's unit story draft from lesson 2",
+    "10 index cards",
+    "A marker",
+    "5 sticky notes",
+    "A piece of string or yarn about a meter long",
+    "Clothespins or tape",
+    "A highlighter",
+    "A colored pencil",
+    "Paper for tallies and scores",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "time words and phrases", "meaning": "Words and groups of words that tell the reader when something happens, such as next, meanwhile, that evening and a few minutes later."},
+    {"word": "meanwhile", "meaning": "At the same time, somewhere else or with someone else."},
+    {"word": "order of events", "meaning": "The order things happen in a story: what comes first, next and last."},
+    {"word": "closure", "meaning": "The feeling that a story is finished, because the ending tells how things turned out."},
+    {"word": "ending", "meaning": "The last part of a story. A strong ending wraps up the problem and leaves the reader with a feeling or a thought."}
+  ],
+  "prerequisites": ["g3-w02-l02"],
+  "checks": [
+    {
+      "id": "g3-w02-l03-c1",
+      "prompt": "Say: 'Here are four things that happened at a birthday party: the guests arrived, we played tag, the dog stole a slice of cake while we were outside, and everyone went home. Tell it as a story, with a different time word or phrase for each event. Use meanwhile once.'",
+      "lookFor": "Four different time words or phrases that fit, such as 'At two o'clock', 'After that', 'Meanwhile' and 'By five o'clock', with meanwhile in front of the dog stealing the cake, because it happened at the same time as tag.",
+      "ifNotYet": "Lay out the time phrase cards in their groups: starting, next, at the same time, how long, at the end. For each event, ask 'When did this happen?' and let your child pick a card from the group that fits.",
+      "standards": ["W.3.3.c"],
+      "milestone": "Signals the order of four events with four fitting, different time words or phrases."
+    },
+    {
+      "id": "g3-w02-l03-c2",
+      "prompt": "Read aloud: 'Jen practiced her cartwheel every day for a week. She kept landing on her bottom. On Friday, she finally did a perfect one. The end.' Say: 'Write a new ending that gives the story a sense of closure.'",
+      "lookFor": "An ending that tells how things turned out and leaves a feeling, a lesson or a look ahead, such as 'Jen's whole family clapped, and she did ten more just to be sure. Now she cartwheels across the yard every day, and she hardly ever lands on her bottom.' No new problem is added.",
+      "ifNotYet": "Ask three questions: 'How did Jen feel? What did she learn? What happens now?' Your child answers one aloud and writes that answer as the ending.",
+      "standards": ["W.3.3.d"],
+      "milestone": "Writes an ending that wraps up the story with a feeling, a lesson or a look ahead, without help."
+    },
+    {
+      "id": "g3-w02-l03-c3",
+      "prompt": "Your child finishes the unit story draft. Say: 'Use at least four different time words or phrases to show when things happen, and end with closure.'",
+      "lookFor": "The whole draft runs in order with at least four different time words or phrases (not only first and then) and an ending that wraps up the problem from the plan and leaves the reader with a feeling or thought.",
+      "ifNotYet": "Highlight every 'and then' in the draft together and swap each for a card from the time phrase groups. For the ending, look back at the plan and ask 'How did the problem get solved? How does your character feel now?'",
+      "standards": ["W.3.3.c", "W.3.3.d"],
+      "milestone": "Finishes the story with varied time words and an ending that gives closure."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-w02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Time words and endings that feel finished",
+        "instructions_parent": "Read each item aloud if that helps. Your child circles the answers for 1, 5 and 6, numbers the sentences in 3 and writes the rest on the lines. Item 8 uses their unit story.",
+        "items": [
+          {"type": "choice", "text": "Which time phrase tells how long something took?", "choices": ["Meanwhile", "For three whole days", "Last night"]},
+          {"type": "problem", "text": "Fill in a phrase that means at the same time: \"Dad was cooking pancakes. ____________, the dog was sneaking toward the table.\"", "answer": "none"},
+          {"type": "choice", "text": "Put these in order. Write 1, 2 and 3 in the circles.", "choices": ["\"By lunchtime, the whole fence was painted.\"", "\"Early that morning, we opened the paint cans.\"", "\"For the next two hours, we painted board after board.\""]},
+          {"type": "problem", "text": "Rewrite with different time phrases: \"And then we packed the car. And then we drove to the lake. And then we set up the tent.\"", "answer": "lines", "lines": 3},
+          {"type": "choice", "text": "Which ending gives closure?", "choices": ["(a) \"Suddenly, the lights went out again.\"", "(b) \"From that day on, I always check the weather before a picnic.\""]},
+          {"type": "choice", "text": "Name the way this ending gives closure: \"I learned that being brave doesn't mean you aren't scared.\"", "choices": ["a feeling", "a lesson", "a look ahead", "coming back to the beginning"]},
+          {"type": "write", "text": "Write a new ending for this story: \"Kenji lost his lucky baseball cap the day before the big game. He searched everywhere. At the last minute, he found it under the car seat.\"", "lines": 4},
+          {"type": "oral", "text": "Read your unit story aloud. Count your different time words and phrases. If you have fewer than four, add more. Then check your ending for closure."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read The Sandcastle Contest together before this game. Your child puts events in order by their time phrases, picks meanwhile, sorts beginning and ending phrases, swaps out 'and then' and chooses endings that give closure.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Time words and phrases tell the reader when things happen. A strong ending makes a story feel finished.",
+        "show": {"text": "On Saturday morning   Meanwhile   A few minutes later   That evening"}
+      },
+      {
+        "type": "order",
+        "say": "Put the sandcastle story in order. Use the time phrases to help you.",
+        "items": [
+          {"text": "On Saturday morning, Nia and Omar picked a spot near the water."},
+          {"text": "For the next hour, they built towers and dug a moat."},
+          {"text": "Just before noon, the judges walked down the beach."},
+          {"text": "That afternoon, the winners were announced."}
+        ],
+        "hints": [
+          "Find the phrase that tells the very start of the day.",
+          "Morning comes first, then noon, then afternoon. Where does for the next hour fit?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Nia was building the towers. ___, the tide was creeping closer. Which phrase means at the same time?",
+        "options": [{"text": "Meanwhile"}, {"text": "Last year"}, {"text": "In the end"}],
+        "answer": 0,
+        "hints": [
+          "The tide moved while Nia was building. Which phrase tells two things happening at once?",
+          "Read it with Meanwhile. Does it show both things happening together?"
+        ],
+        "praise": "Yes! Meanwhile tells the reader two things were happening at the same time."
+      },
+      {
+        "type": "sort",
+        "say": "Sort the time phrases. Would each one help start a story, or help end it?",
+        "bins": [{"text": "Start a story"}, {"text": "End a story"}],
+        "items": [
+          {"text": "Early one morning", "bin": 0},
+          {"text": "Last summer", "bin": 0},
+          {"text": "By the time the sun set", "bin": 1},
+          {"text": "In the end", "bin": 1}
+        ],
+        "hints": [
+          "Some phrases tell when things begin. Others tell when things are wrapping up.",
+          "Does it sound like the first words of a story, or the last part?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Swap out the and thens: And then we ate lunch. And then we went swimming. Which revision is best?",
+        "options": [
+          {"text": "And then we ate lunch, and then and then we swam."},
+          {"text": "At noon, we ate lunch. An hour later, we went swimming."},
+          {"text": "We ate lunch we went swimming."}
+        ],
+        "answer": 1,
+        "hints": [
+          "A good revision uses different time phrases that tell exactly when. Which one does?",
+          "Look for At noon and An hour later."
+        ],
+        "praise": "Right. At noon and an hour later tell the reader exactly when each thing happened."
+      },
+      {
+        "type": "choose",
+        "say": "Which ending gives the sandcastle story a sense of closure?",
+        "options": [
+          {"text": "The end."},
+          {"text": "Nia still keeps the ribbon on her wall, next to a photo of the castle that almost made it."},
+          {"text": "The sand was wet."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Closure tells how things turned out and leaves you with a feeling. Which ending does that?",
+          "Which ending remembers the castle and the ribbon?"
+        ],
+        "praise": "Yes. It tells how things turned out and how much the castle meant to Nia."
+      },
+      {
+        "type": "choose",
+        "say": "Which ending starts a brand-new problem instead of finishing the story?",
+        "options": [
+          {"text": "Now Rosa brings me the flashlight every time there's a storm."},
+          {"text": "I guess I'm the family shadow puppet expert, and I don't mind one bit."},
+          {"text": "Then the doorbell rang, and a mysterious stranger was standing there."}
+        ],
+        "answer": 2,
+        "hints": [
+          "A new problem makes the reader ask what happens next. Which ending does that?",
+          "Which ending brings in someone we have never met?"
+        ],
+        "praise": "Right. A mysterious stranger starts a new story, so the reader doesn't feel finished."
+      },
+      {
+        "type": "done",
+        "say": "You showed when things happened and gave your story a real ending!",
+        "offscreen": "Tell a grown-up about your day using five different time words or phrases, and end with how you feel about it."
+      }
+    ]
+  }
+}

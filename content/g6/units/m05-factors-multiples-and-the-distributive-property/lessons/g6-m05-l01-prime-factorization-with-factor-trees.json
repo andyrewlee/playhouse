@@ -1,0 +1,160 @@
+{
+  "id": "g6-m05-l01",
+  "order": 1,
+  "title": "Prime factorization with factor trees",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.NS.B.4", "MP7"],
+  "objective": "Your child breaks any whole number up to 100 into a product of prime numbers with a factor tree (60 = 2 × 2 × 3 × 5). They see that every way of starting the tree ends with the same primes, and they use a prime factorization to find every factor of a number and to spot which numbers are not factors.",
+  "objectiveChild": "I can break a number into its prime factors with a factor tree and use them to find its factors.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "60 pieces of dry pasta or dry beans",
+    "A bowl",
+    "Index cards and a marker",
+    "Scissors",
+    "Scrap paper cut into small squares",
+    "Colored pencils",
+    "A hundred chart drawn on paper",
+    "A timer or a phone clock",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "factor", "meaning": "A whole number that divides another whole number with nothing left over. 6 is a factor of 30 because 30 ÷ 6 = 5."},
+    {"word": "prime number", "meaning": "A whole number greater than 1 whose only factors are 1 and itself, such as 2, 3, 5, 7, 11 and 13."},
+    {"word": "composite number", "meaning": "A whole number greater than 1 with more than two factors, such as 4, 9 and 91. It can be split into smaller factors."},
+    {"word": "prime factorization", "meaning": "A number written as a product of prime numbers only. The prime factorization of 60 is 2 × 2 × 3 × 5."},
+    {"word": "factor tree", "meaning": "A drawing that splits a number into two factors, then splits each composite factor again, until every branch ends in a prime."}
+  ],
+  "prerequisites": ["g4-m02-l04", "g4-m02-l02"],
+  "checks": [
+    {
+      "id": "g6-m05-l01-c1",
+      "prompt": "Say: 'Make a factor tree for 84 and write its prime factorization. Then start a new tree for 84 a different way. What do you notice?'",
+      "lookFor": "84 = 2 × 2 × 3 × 7 both times. For example 84 → 4 × 21 → 2 × 2 × 3 × 7, and 84 → 2 × 42 → 2 × 2 × 21 → 2 × 2 × 3 × 7. Your child says the primes are the same however the tree starts.",
+      "ifNotYet": "Ask 'Is this number even? Then split off a 2.' Build one tree a day for a week, circling each prime as it appears, then ask again.",
+      "standards": ["6.NS.B.4", "MP7"],
+      "milestone": "All checks right on one day, with a finished tree for each."
+    },
+    {
+      "id": "g6-m05-l01-c2",
+      "prompt": "Say: 'Is 91 prime or composite? Convince me.'",
+      "lookFor": "Composite, because 91 = 7 × 13. Your child tests small primes in order (2, 3, 5, then 7) instead of guessing from how the number looks.",
+      "ifNotYet": "Write the primes 2, 3, 5 and 7 on a card and have your child try dividing by each in order. Test one tricky number a day for a week (51, 57, 87, 91), then ask again.",
+      "standards": ["6.NS.B.4"],
+      "milestone": "All checks right on one day, with a finished tree for each."
+    },
+    {
+      "id": "g6-m05-l01-c3",
+      "prompt": "Write 36 = 2 × 2 × 3 × 3. Say: 'Without dividing, is 8 a factor of 36? Is 12? How do you know?'",
+      "lookFor": "8 is not a factor, because 8 needs three 2s and 36 has only two. 12 is a factor, because 12 = 2 × 2 × 3 and all of those are inside 36.",
+      "ifNotYet": "Write each primes list on index cards, one prime per card. Ask your child to build 12 from the 36 cards, then try to build 8. Do one pair a day for a week, then ask again.",
+      "standards": ["6.NS.B.4", "MP7"],
+      "milestone": "All checks right on one day, with a finished tree for each."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m05-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Prime factorization with factor trees",
+        "instructions_parent": "Your child draws a factor tree in the space for each number, circles every prime, and checks by multiplying the primes back together. Keep the 2, 3, 5, 7 test card from Day 1 nearby for problems 1 and 2.",
+        "items": [
+          {"type": "problem", "text": "Kofi has 47 trading cards. Can Kofi lay them out in equal rows with more than one row? Is 47 prime or composite?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "A school has 87 sixth graders lining up for a photo. Can they stand in equal rows with more than one row? Is 87 prime or composite?", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "Write the prime factorization of 36.", "answer": "space", "space": 1.15},
+          {"type": "problem", "text": "Write the prime factorization of 45.", "answer": "space", "space": 1.15},
+          {"type": "problem", "text": "A big box holds 48 crayons. Write the prime factorization of 48.", "answer": "space", "space": 1.25},
+          {"type": "problem", "text": "Write the prime factorization of 100.", "answer": "space", "space": 1.15},
+          {"type": "problem", "text": "Write the prime factorization of 98.", "answer": "space", "space": 1.15},
+          {"type": "problem", "text": "Build two different trees for 80. Show that they end with the same primes.", "answer": "space", "space": 1.7},
+          {"type": "problem", "text": "Coach Okafor has 60 kids at soccer camp. Use 60 = 2 × 2 × 3 × 5 to list every team size that splits the 60 kids into equal teams.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Which number has the prime factorization 2 × 3 × 3 × 5? Which number has the prime factorization 2 × 2 × 2 × 2 × 2 × 2?", "answer": "lines", "lines": 1, "work": 0.7}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A factor tree splits a number until every branch is prime. 60 is 6 × 10, and 6 × 10 is 2 × 3 × 2 × 5.", "show": [{"text": "60"}, {"text": "6 × 10"}, {"text": "2 × 3 × 2 × 5"}]},
+      {
+        "type": "choose",
+        "say": "Which of these numbers is prime?",
+        "options": [{"text": "51"}, {"text": "57"}, {"text": "53"}],
+        "answer": 2,
+        "hints": [
+          "Try dividing each number by 3. A quick test: add its digits and see whether the total divides by 3.",
+          "5 + 1 = 6 and 5 + 7 = 12 both divide by 3, so those numbers do too. Which number is left?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "In a factor tree, 42 splits into 2 and what number?",
+        "a": 2,
+        "b": 21,
+        "op": "×",
+        "unknown": "b",
+        "options": [20, 21, 40],
+        "answer": 21,
+        "hints": [
+          "2 times the missing number has to make 42. What is half of 42?",
+          "Half of 40 is 20, and half of 2 is 1. Put them together."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the prime factorization of 72?",
+        "options": [{"text": "8 × 9"}, {"text": "2 × 2 × 2 × 3 × 3"}, {"text": "2 × 3 × 3 × 4"}],
+        "answer": 1,
+        "hints": [
+          "A prime factorization has only prime numbers in it. Are 8, 9 and 4 prime?",
+          "8 is 2 × 2 × 2 and 9 is 3 × 3. Which choice has only those primes?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the numbers: prime or composite?",
+        "bins": [{"text": "Prime"}, {"text": "Composite"}],
+        "items": [
+          {"text": "17", "bin": 0},
+          {"text": "21", "bin": 1},
+          {"text": "29", "bin": 0},
+          {"text": "39", "bin": 1},
+          {"text": "2", "bin": 0},
+          {"text": "91", "bin": 1}
+        ],
+        "hints": [
+          "Test each number with the small primes 2, 3, 5 and 7. Does any of them divide it evenly?",
+          "21 = 3 × 7, so 21 is composite. Which other numbers can you split into two smaller factors like that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Kai's factor tree for 90 ends in 2, 3, 3 and 5. Nia starts her tree for 90 with 9 × 10. Where does Nia's tree end?",
+        "options": [{"text": "3, 3, 10"}, {"text": "9, 2, 5"}, {"text": "2, 3, 3, 5"}],
+        "answer": 2,
+        "hints": [
+          "Nia keeps going until every branch is prime. Are 9 and 10 prime?",
+          "9 splits into 3 × 3 and 10 splits into 2 × 5. Which list has all four of those primes?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "36 = 2 × 2 × 3 × 3. Which number is NOT a factor of 36?",
+        "options": [{"text": "12"}, {"text": "8"}, {"text": "18"}, {"text": "9"}],
+        "answer": 1,
+        "hints": [
+          "Write each choice as primes. Can you build it from two 2s and two 3s?",
+          "12 is 2 × 2 × 3, 18 is 2 × 3 × 3 and 9 is 3 × 3. Which choice needs three 2s?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You split numbers all the way down to primes, and you saw that every tree for a number ends with the same primes.",
+        "offscreen": "Pick a house number, a page number or a jersey number under 100 and build its factor tree on paper."
+      }
+    ]
+  }
+}

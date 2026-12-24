@@ -1,0 +1,163 @@
+{
+  "id": "g4-w01",
+  "number": 40,
+  "title": "Opinion and informative writing",
+  "theme": "Opinion pieces that introduce the topic or text clearly, organize grouped reasons in an order chosen for the reader, support each reason with facts and details, link ideas with in order to, in addition, for instance and as a result and end with a conclusion; and informative pieces that group information in paragraphs and sections with headings, pictures and multimedia, develop it with facts, definitions, details, quotations, examples and precise words, link ideas with another, for example, also and because and wrap up with a concluding section.",
+  "lessons": [
+    "g4-w01-l01",
+    "g4-w01-l02",
+    "g4-w01-l03",
+    "g4-w01-l04",
+    "g4-w01-l05",
+    "g4-w01-l06"
+  ],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g4-w01-check-01",
+      "prompt": "Say: 'Should our town have a free movie night in the park every summer? Make an opinion outline for the town council: your opinion, three reasons, two ideas under each, and the reasons numbered in the order you'd write them. Tell me why that order. Then write the introduction.'",
+      "lookFor": "An outline with a clear opinion, three different reasons and related ideas grouped under each, an order your child can explain for that audience, and an introduction that gives background, states the opinion and previews the reasons in the outline's order.",
+      "ifNotYet": "Revisit g4-w01-l01. Play Sticky note shuffle and Who's my reader? on most days this week. Then redo this standard's items on a new day.",
+      "standards": ["W.4.1.a"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-w01-l01"]
+    },
+    {
+      "id": "g4-w01-check-02",
+      "prompt": "Write these facts on cards: 'Spiders have eight legs.' 'A spider's body has two main parts.' 'Most spiders have eight eyes.' 'Many spiders spin webs to catch insects.' 'Some spiders hunt by jumping on insects.' 'Some spiders hide and grab insects that walk by.' Say: 'Sort the facts into sections with headings and write an introduction that previews them. Then tell me one labeled picture and one multimedia idea that would help your reader.'",
+      "lookFor": "Two sections, the spider's body (legs, two body parts, eyes) and how spiders catch food (webs, jumping, hiding), with fitting headings; an introduction that names the topic and previews both sections; a labeled picture that teaches (such as a spider with its legs, eyes and two body parts labeled) and a multimedia idea that fits (such as a short video of a spider spinning a web).",
+      "ifNotYet": "Revisit g4-w01-l04. Play Fact sort race and Label it with a nonfiction page each day this week. Then redo this standard's items on a new day.",
+      "standards": ["W.4.2.a"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-w01-l04"]
+    },
+    {
+      "id": "g4-w01-check-03",
+      "prompt": "Read aloud the opinion 'Our family should grow a vegetable garden,' the reason 'because it would help us eat healthier,' and these sentences: 'Gardens are the best.' 'Vegetables like carrots and spinach are full of vitamins.' 'Last summer, when Grandma grew tomatoes, we ate a salad almost every night.' 'A garden helps us eat healthier because it's healthy.' Ask: 'Which two sentences support the reason? Which is a fact and which is a detail? Then write one more sentence of support.'",
+      "lookFor": "Picks the vitamins sentence (a fact) and the Grandma sentence (a detail), explains that 'Gardens are the best' is a feeling and the last sentence only repeats the reason, and writes one more real fact or specific detail.",
+      "ifNotYet": "Revisit g4-w01-l02. Play Weak or strong? and Evidence detectives on most days this week. Then redo this standard's items on a new day.",
+      "standards": ["W.4.1.b"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-w01-l02"]
+    },
+    {
+      "id": "g4-w01-check-04",
+      "prompt": "Write this section on paper: 'Bats. Bats are creepy. Bats fly at night. Bats eat bugs.' Say: 'Develop this section. Take out anything that isn't information, and add a definition, a concrete detail and an example.'",
+      "lookFor": "'Bats are creepy' comes out. A definition (for example 'Bats are mammals, animals with fur that feed their babies milk'), a concrete detail (for example 'Bats are the only mammals that can truly fly') and an example (for example 'Some bats eat fruit instead of insects'). Check together any detail you aren't sure of.",
+      "ifNotYet": "Revisit g4-w01-l05. Make word bank cards for a topic each day this week and play Precise word swap. Then redo this standard's items on a new day.",
+      "standards": ["W.4.2.b"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-w01-l05"]
+    },
+    {
+      "id": "g4-w01-check-05",
+      "prompt": "Say these sentences and ask your child to fill each blank with in order to, in addition, for instance or as a result: 'Kids should help with chores. ___, they could fold laundry or wash dishes.' '___ keep our home tidy, everyone should help.' 'Chores teach responsibility. ___, they give grown-ups more free time.' 'I fed the cat every day this month. ___, Mom said I'm ready for a bigger job.'",
+      "lookFor": "For instance, In order to, In addition, As a result, in that order, with your child able to name each job (example, goal, one more, result).",
+      "ifNotYet": "Revisit g4-w01-l03. Play Linking phrase relay on most days this week. Then redo this standard's items on a new day.",
+      "standards": ["W.4.1.c"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-w01-l03"]
+    },
+    {
+      "id": "g4-w01-check-06",
+      "prompt": "Write this section on paper: 'Animals in the Snow. Some animals have thick fur. Polar bears have thick fur. Polar bears have a thick layer of fat. Snowshoe hares have big back feet. Big feet keep them from sinking into snow.' Say: 'Rewrite it as one smooth section, linking the ideas with at least three of another, for example, also, because, in addition and especially.'",
+      "lookFor": "The facts linked with at least three fitting words, each doing its job, and the repeated fur fact joined. For example: 'Some animals have thick fur to stay warm. For example, polar bears have thick fur, and they also have a thick layer of fat. Another animal that is built for snow is the snowshoe hare. It doesn't sink into deep snow because it has big back feet.'",
+      "ifNotYet": "Revisit g4-w01-l06. Play Linking word hopscotch on most days this week. Then redo this standard's items on a new day.",
+      "standards": ["W.4.2.c"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-w01-l06"]
+    },
+    {
+      "id": "g4-w01-check-07",
+      "prompt": "Read aloud Every Kid Should Learn to Play Chess from lesson 3 without its last paragraph. Say: 'Write a new concluding section for Marcus's piece.'",
+      "lookFor": "A concluding section that goes back to Marcus's opinion in new words, sums up all three reasons (planning ahead, patience, playing with people of any age) and adds no new reason. A call to action or final thought is a plus.",
+      "ifNotYet": "Revisit g4-w01-l03. Play Conclusion swap with a short piece this week. Then redo this standard's items on a new day.",
+      "standards": ["W.4.1.d"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-w01-l03"]
+    },
+    {
+      "id": "g4-w01-check-08",
+      "prompt": "Write this on paper: 'A plant takes in stuff from the ground with its things under the dirt. The green parts use light to make food.' Say: 'Rewrite this with precise words a scientist would use, and explain any special word for the reader.'",
+      "lookFor": "Vague words replaced, such as 'A plant takes in water from the soil through its roots. Its leaves use sunlight to make food.' Any special word, such as roots or soil, used correctly and explained if a reader might not know it. A child who knows the word photosynthesis may add it with a definition.",
+      "ifNotYet": "Revisit g4-w01-l05. Circle each vague word together and ask 'What would a scientist call it?' Play Precise word swap on most days this week. Then redo this standard's items on a new day.",
+      "standards": ["W.4.2.d"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-w01-l05"]
+    },
+    {
+      "id": "g4-w01-check-09",
+      "prompt": "Read aloud Camels: Made for the Desert from lesson 6 without its last paragraph. Say: 'Write a new concluding section that wraps up the information from all three sections. No opinions and no new facts.'",
+      "lookFor": "A concluding statement or section that touches all three sections (sand and sun, food and water, camels and people), adds no new facts and gives no opinion. A closing thought for the reader is a plus.",
+      "ifNotYet": "Revisit g4-w01-l06. Play Wrap it up with a nonfiction book this week. Then redo this standard's items on a new day.",
+      "standards": ["W.4.2.e"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-w01-l06"]
+    },
+    {
+      "id": "g4-w01-check-10",
+      "prompt": "Hand your child a book they have read. Say: 'Write an opinion piece about this book for a friend who hasn't read it. Introduce the book clearly, give your opinion and preview your reasons, then write two reason paragraphs, each supported by details from the book.'",
+      "lookFor": "An introduction that names the book, tells what it is about, states an opinion and previews the reasons; two body paragraphs in the previewed order, each with a reason and at least two details from the book (events, actions or an exact quotation in quotation marks).",
+      "ifNotYet": "Revisit g4-w01-l01 and g4-w01-l02. Play Evidence detectives with the book, then plan on an opinion outline before writing. Then redo these standards' items on a new day.",
+      "standards": ["W.4.1.a", "W.4.1.b"],
+      "milestone": "Secure: 2 of 2 items for each standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-w01-l01", "g4-w01-l02"]
+    },
+    {
+      "id": "g4-w01-check-11",
+      "prompt": "Say: 'Write an informative piece that teaches me about something you know well, such as a sport, a hobby, a pet or a place. Introduce it, use two or three sections with headings and at least one with two paragraphs, plan a labeled picture, and include a definition, a concrete detail and an example.' Remind your child to leave out private details such as an address or a school name.",
+      "lookFor": "An introduction that previews the sections, sections with headings and paragraphs that each keep to one main idea, a labeled picture that teaches, a definition, a concrete detail and an example, and no opinions in the sections.",
+      "ifNotYet": "Revisit g4-w01-l04 and g4-w01-l05. Sort facts onto cards before writing and use the word bank and definition frames. Then redo these standards' items on a new day.",
+      "standards": ["W.4.2.a", "W.4.2.b"],
+      "milestone": "Secure: 2 of 2 items for each standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-w01-l04", "g4-w01-l05"]
+    },
+    {
+      "id": "g4-w01-check-12",
+      "prompt": "Your child reads you the introduction from item 1. Say: 'Now finish the piece. Give each reason a paragraph, link your ideas with at least three of in order to, in addition, for instance and as a result, and end with a concluding section.'",
+      "lookFor": "Body paragraphs that follow the reasons in the introduction, at least three linking phrases each used for its job, and a concluding section that restates the opinion in new words and sums up every reason with nothing new.",
+      "ifNotYet": "Revisit g4-w01-l03. Write the linking phrase for the start of each paragraph on the outline before writing, and play Conclusion swap. Then redo these standards' items on a new day.",
+      "standards": ["W.4.1.c", "W.4.1.d"],
+      "milestone": "Secure: 2 of 2 items for each standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-w01-l01", "g4-w01-l03"]
+    },
+    {
+      "id": "g4-w01-check-13",
+      "prompt": "Your child reads you the informative piece from item 11. Say: 'Revise it so the ideas in each section are linked with another, for example, also, because, in addition or especially, then add a concluding section that wraps up every section.'",
+      "lookFor": "At least three fitting linking words added inside the sections and a concluding statement or section that wraps up every section with no new facts and no opinion.",
+      "ifNotYet": "Revisit g4-w01-l06. Lay the linking word cards beside each section, and touch each heading before writing the conclusion. Then redo these standards' items on a new day.",
+      "standards": ["W.4.2.c", "W.4.2.e"],
+      "milestone": "Secure: 2 of 2 items for each standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-w01-l06"]
+    },
+    {
+      "id": "g4-w01-check-14",
+      "prompt": "Your child rereads the informative piece from items 11 and 13. Say: 'Circle three vague words and replace each with a precise word. Then underline two words an expert on your topic would use, and check that each one is explained for the reader.'",
+      "lookFor": "Three vague words (such as thing, stuff, big, good, a lot) replaced with precise ones, and two subject words used correctly, each explained the first time it appears.",
+      "ifNotYet": "Revisit g4-w01-l05. Make a vague-to-precise chart together and a word bank for the topic, then redo this standard's items on a new day.",
+      "standards": ["W.4.2.d"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-w01-l05"]
+    },
+    {
+      "id": "g4-w01-check-m1",
+      "prompt": "Say these sentences about bikes: 'Every kid should learn to ride a bike.' 'A bicycle is a vehicle with two wheels that you move by pushing pedals.' 'Riding to the park last Saturday took me only 10 minutes instead of 25 on foot.' 'Riding makes your leg muscles stronger.' Ask: 'Which sentences would you use in an opinion piece arguing that every kid should learn to ride, and which in an informative piece that teaches about bikes? Which could go in both, and how would each piece use it?'",
+      "lookFor": "Opinion piece: the opinion and the trip to the park (a detail that supports a reason, such as bikes are fast). Informative piece: the definition of a bicycle. The leg muscle fact fits both: as evidence for a reason in the opinion piece, and as information in the informative piece. Watch for: does your child explain that facts support a reason in one piece and teach the reader in the other?",
+      "ifNotYet": "Revisit g4-w01-l02 and g4-w01-l05. Play Two ways to write it with one topic this week, sorting sentence cards into Opinion and Informative before writing. Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["W.4.1.b", "W.4.2.b"],
+      "lessons": ["g4-w01-l02", "g4-w01-l05"]
+    },
+    {
+      "id": "g4-w01-check-m2",
+      "prompt": "Say: 'Our topic is the library. Write two conclusions: one for an opinion piece that argued our library should stay open later on weekdays, and one for an informative piece with the sections What a Library Has, Who Works There and How to Borrow a Book.'",
+      "lookFor": "The opinion conclusion goes back to the opinion in new words and sums up the reasons, often with a call to action. The informative conclusion wraps up all three sections without an opinion. Neither adds anything new. Watch for: can your child explain how the two endings do different jobs?",
+      "ifNotYet": "Revisit g4-w01-l03 and g4-w01-l06. Read the chess and camel conclusions side by side, then play Two ways to write it. Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["W.4.1.d", "W.4.2.e"],
+      "lessons": ["g4-w01-l03", "g4-w01-l06"]
+    }
+  ]
+}

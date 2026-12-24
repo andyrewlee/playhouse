@@ -1,0 +1,122 @@
+{
+  "id": "g8-m08",
+  "number": 8,
+  "title": "Transformations and congruence",
+  "theme": "Slide, flip and turn figures with tracing paper and check by measuring that lengths, angles and parallel lines stay the same, describe translations, reflections, rotations and dilations with coordinate rules, and decide whether two figures are congruent by finding a sequence of rigid motions that carries one onto the other.",
+  "lessons": ["g8-m08-l01", "g8-m08-l02", "g8-m08-l03", "g8-m08-l04", "g8-m08-l05", "g8-m08-l06"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g8-m08-check-01",
+      "prompt": "Draw a segment 5 cm long. Say: 'With tracing paper, translate it 3 cm left and 4 cm up, reflect it across a line you draw beside it, and rotate it 90° clockwise around one endpoint. Measure each image. What do you notice?'",
+      "lookFor": "Each image is a straight segment 5 cm long. Your child describes each move fully (distance and direction; the line; center, angle and direction) and says that slides, flips and turns never change a length.",
+      "ifNotYet": "Revisit g8-m08-l01. Do each move with a real pencil first, then with tracing paper, pressing hard through both endpoints. Move and measure one segment a day for a week, then ask again.",
+      "standards": ["8.G.A.1.a", "MP5"],
+      "lessons": ["g8-m08-l01"]
+    },
+    {
+      "id": "g8-m08-check-02",
+      "prompt": "Say: 'A triangle has corners (2, 3), (5, 3) and (5, 7). Translate it 6 units left and 2 units down, and write the rule. Then reflect the original triangle across the x-axis.'",
+      "lookFor": "The rule is (x, y) → (x − 6, y − 2), giving (−4, 1), (−1, 1) and (−1, 5). The reflection gives (2, −3), (5, −3) and (5, −7), because each y-coordinate changes sign.",
+      "ifNotYet": "Revisit g8-m08-l03. Use a before and after table with the change written at the top of each column, and fold the grid along the axis to check reflections. Move one triangle by a rule a day for a week, then ask again.",
+      "standards": ["8.G.A.3"],
+      "lessons": ["g8-m08-l03"]
+    },
+    {
+      "id": "g8-m08-check-03",
+      "prompt": "Draw an angle of 65°. Say: 'Rotate it 90° counterclockwise around a point outside it, then reflect it across a line. What does the final image measure? A classmate says the rotation made it 155°. What would you tell them?'",
+      "lookFor": "Still 65°. Your child explains that both rays turn together, so the opening between them doesn't change; only the direction the angle points changes. They check with a protractor.",
+      "ifNotYet": "Revisit g8-m08-l02. Hold two pencils together at one end and turn them as one piece, then measure angles before and after each move with tracing paper. Move and measure one angle a day for a week, then ask again.",
+      "standards": ["8.G.A.1.b", "MP3"],
+      "lessons": ["g8-m08-l02"]
+    },
+    {
+      "id": "g8-m08-check-04",
+      "prompt": "Say: 'Rectangle 1 has corners (0, 0), (4, 0), (4, 2) and (0, 2). Rectangle 2 has corners (6, 1), (8, 1), (8, 5) and (6, 5). Are they congruent? Describe a sequence of moves that takes rectangle 1 onto rectangle 2.'",
+      "lookFor": "Yes. For example, rotate rectangle 1 90° counterclockwise around the origin to get (0, 0), (0, 4), (−2, 4) and (−2, 0), then translate 8 units right and 1 unit up to get (8, 1), (8, 5), (6, 5) and (6, 1). Other correct sequences count.",
+      "ifNotYet": "Revisit g8-m08-l05. Cut out a 4 by 2 rectangle from grid paper, place it on rectangle 1, and move it by hand onto rectangle 2, saying each move. Then write the moves as rules. Find one sequence a day for a week, then ask again.",
+      "standards": ["8.G.A.2"],
+      "lessons": ["g8-m08-l05"]
+    },
+    {
+      "id": "g8-m08-check-05",
+      "prompt": "Have your child draw two parallel lines along both edges of a ruler. Say: 'Rotate both lines 90° around a point between them. Are the images parallel to each other? Are they parallel to the original lines? Check.'",
+      "lookFor": "The images are parallel to each other: the gap between them is the same at two places far apart. They are not parallel to the originals: they cross the original lines at right angles.",
+      "ifNotYet": "Revisit g8-m08-l02. Turn the ruler itself a quarter turn and look at its edges, then repeat with tracing paper and measure the gap at both ends. Do one move with parallel lines a day for a week, then ask again.",
+      "standards": ["8.G.A.1.c"],
+      "lessons": ["g8-m08-l02"]
+    },
+    {
+      "id": "g8-m08-check-06",
+      "prompt": "Say: 'Rotate the point (5, −2) around the origin 90° counterclockwise, then 180°, then 90° clockwise. Give each image and the rule you used.'",
+      "lookFor": "(2, 5) with (x, y) → (−y, x); (−5, 2) with (x, y) → (−x, −y); (−2, −5) with (x, y) → (y, −x). Your child checks one image with tracing paper pinned at the origin.",
+      "ifNotYet": "Revisit g8-m08-l04. Draw the staircase from the origin to the point on tracing paper and turn it, reading where each step points. Rotate one point three ways a day for a week, then ask again.",
+      "standards": ["8.G.A.3", "MP8"],
+      "lessons": ["g8-m08-l04"]
+    },
+    {
+      "id": "g8-m08-check-07",
+      "prompt": "Say: 'Dariela rotated a 6 cm segment around one of its endpoints and says the image is 9 cm long. What would you tell her? What might have happened?'",
+      "lookFor": "A rotation can't change a length: the far end moves along a circle around the fixed end, so the image is 6 cm. Dariela measured wrong, or did a different transformation, such as a dilation, that changes lengths.",
+      "ifNotYet": "Revisit g8-m08-l01. Pin a 6 cm paper strip at one end, turn it, and draw the circle its far end follows with a compass. Rotate and measure one segment a day for a week, then ask again.",
+      "standards": ["8.G.A.1.a", "MP3"],
+      "lessons": ["g8-m08-l01"]
+    },
+    {
+      "id": "g8-m08-check-08",
+      "prompt": "Say: 'A triangle has corners (2, 1), (4, 1) and (4, 3). Dilate it by a scale factor of 3, centered at the origin. Then dilate the original by a scale factor of 1/2. Give both images. Is either image congruent to the original?'",
+      "lookFor": "Scale factor 3: (6, 3), (12, 3) and (12, 9). Scale factor 1/2: (1, 0.5), (2, 0.5) and (2, 1.5). Neither is congruent: the sides are tripled or halved, although the angles stay the same.",
+      "ifNotYet": "Revisit g8-m08-l06. Draw lines from the origin through each corner and mark the images with a ruler, then compare with the rule (x, y) → (kx, ky). Dilate one figure a day for a week, then ask again.",
+      "standards": ["8.G.A.3", "MP6"],
+      "lessons": ["g8-m08-l06"]
+    },
+    {
+      "id": "g8-m08-check-09",
+      "prompt": "Say: 'One triangle has sides of 3, 4 and 5 cm, and another has sides of 6, 8 and 10 cm. Their angles match. Are they congruent? Two other triangles both have sides of 5, 5 and 8 cm, but one is flipped over. Are those congruent?'",
+      "lookFor": "The first pair is not congruent: their sides are different lengths, and rigid motions keep lengths. The second pair is congruent: a sequence that includes a reflection can move one exactly onto the other.",
+      "ifNotYet": "Revisit g8-m08-l05. Cut out each pair and try to lay one on the other, flipping when needed. Test one pair of figures a day for a week, then ask again.",
+      "standards": ["8.G.A.2", "MP3"],
+      "lessons": ["g8-m08-l05"]
+    },
+    {
+      "id": "g8-m08-check-10",
+      "prompt": "Say: 'A triangle has angles of 40°, 60° and 80°. It is reflected across a line and then translated. What are the angles of the final image? Which corner of the image has the 80° angle?'",
+      "lookFor": "40°, 60° and 80°. The 80° angle is at the image of the corner that had 80° in the original. Your child explains that reflections and translations keep angle measures.",
+      "ifNotYet": "Revisit g8-m08-l02. Color each corner of a paper triangle, do the moves with tracing paper, and measure the image's angles. Move and measure one triangle a day for a week, then ask again.",
+      "standards": ["8.G.A.1.b"],
+      "lessons": ["g8-m08-l02"]
+    },
+    {
+      "id": "g8-m08-check-11",
+      "prompt": "Say: 'What move does the rule (x, y) → (−x, y) describe? Where does it send (−3, 7)? What move does (x, y) → (x + 5, y − 1) describe? Where does it send (−3, 7)?'",
+      "lookFor": "The first is a reflection across the y-axis, sending (−3, 7) to (3, 7). The second is a translation 5 units right and 1 unit down, sending (−3, 7) to (2, 6).",
+      "ifNotYet": "Revisit g8-m08-l03. Read each rule aloud as directions, then apply it to one point and plot both. Name and apply one rule a day for a week, then ask again.",
+      "standards": ["8.G.A.3", "MP7"],
+      "lessons": ["g8-m08-l03"]
+    },
+    {
+      "id": "g8-m08-check-12",
+      "prompt": "Have your child draw a parallelogram. Say: 'Reflect it across a line with tracing paper. Is the image still a parallelogram? Explain why without measuring.'",
+      "lookFor": "Yes. Each pair of opposite sides was parallel, and a reflection takes parallel lines to parallel lines, so the image's opposite sides are still parallel.",
+      "ifNotYet": "Revisit g8-m08-l02. Color each pair of parallel sides, reflect, and check each pair of images with both edges of a ruler. Reflect one four-sided figure a day for a week, then ask again.",
+      "standards": ["8.G.A.1.c", "MP3"],
+      "lessons": ["g8-m08-l02"]
+    },
+    {
+      "id": "g8-m08-check-m1",
+      "prompt": "Say: 'Triangle ABC has corners A(2, 1), B(6, 1) and C(2, 3). Triangle DEF has corners D(3, −2), E(3, 2) and F(1, −2). Use coordinate rules to describe a sequence of moves that takes ABC onto DEF. Are the triangles congruent? Which side of DEF matches AB, and how long is it?'",
+      "lookFor": "For example, rotate 90° counterclockwise around the origin with (x, y) → (−y, x), giving (−1, 2), (−1, 6) and (−3, 2), then translate with (x, y) → (x + 4, y − 4), giving D, E and F. So they are congruent. DE matches AB, and both are 4 units long. Does your child use the coordinate rules and the meaning of congruence together?",
+      "ifNotYet": "Revisit g8-m08-l04 and g8-m08-l05. For a week, take one pair of congruent triangles on the grid a day, match corners, choose a rotation by comparing which way a side points, and finish with a translation, checking every corner with the rules. Then try the item again.",
+      "standards": ["8.G.A.3", "8.G.A.2", "MP3"],
+      "lessons": ["g8-m08-l04", "g8-m08-l05"]
+    },
+    {
+      "id": "g8-m08-check-m2",
+      "prompt": "Say: 'Segment PQ runs from P(2, 1) to Q(2, 4). Move it with (x, y) → (x + 3, y − 2), and separately with (x, y) → (2x, 2y). Give both images and their lengths. Which move is a rigid motion, and which image is congruent to PQ?'",
+      "lookFor": "The translation gives a segment from (5, −1) to (5, 2), 3 units long like PQ. The dilation gives a segment from (4, 2) to (4, 8), 6 units long. The translation is a rigid motion, so its image is congruent to PQ; the dilation doubles the length, so its image is not. Does your child connect the coordinate rule to what it does to length?",
+      "ifNotYet": "Revisit g8-m08-l01 and g8-m08-l06. For a week, take one segment a day, apply one rigid motion rule and one dilation rule, plot both images and count their lengths. Then try the item again.",
+      "standards": ["8.G.A.3", "8.G.A.1.a", "MP6"],
+      "lessons": ["g8-m08-l06", "g8-m08-l01"]
+    }
+  ]
+}

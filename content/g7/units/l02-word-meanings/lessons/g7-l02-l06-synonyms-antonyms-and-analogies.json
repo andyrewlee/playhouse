@@ -1,0 +1,163 @@
+{
+  "id": "g7-l02-l06",
+  "order": 6,
+  "title": "Synonyms, antonyms and analogies",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.7.5.b"],
+  "objective": "Your child uses the relationship between particular words to understand each word better. They use a nearby synonym or antonym, and signal words such as or and unlike, to work out a new word; see that synonyms differ in strength and exact meaning; place antonyms on a scale with shades in between; and complete and explain analogies of several kinds (synonym, antonym, degree, tool and user, worker and product), using an analogy to learn a word they didn't know.",
+  "objectiveChild": "I can use synonyms, antonyms and analogies to understand words better, and explain how two words are related.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Five cups or glasses of water, from ice-cold to hot from the tap",
+    "A tray",
+    "Index cards",
+    "A marker",
+    "A key",
+    "A padlock",
+    "A bottle opener",
+    "A bottle with a cap",
+    "A jar with a lid",
+    "A pen with a cap",
+    "A long strip of paper",
+    "A thesaurus, if you have one",
+    "A student dictionary",
+    "A ruler",
+    "Paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "synonym", "meaning": "A word that means nearly the same as another word, such as treacherous and dangerous."},
+    {"word": "antonym", "meaning": "A word that means the opposite of another word, such as lenient and strict."},
+    {"word": "analogy", "meaning": "A comparison that says two pairs of words are related in the same way: A is to B as C is to D."},
+    {"word": "bridge sentence", "meaning": "A sentence that says exactly how the first pair in an analogy is related, which must also work for the second pair."},
+    {"word": "degree", "meaning": "How strong or how much: frigid is a stronger degree of cold than chilly."},
+    {"word": "taciturn", "meaning": "Quiet and saying very little."}
+  ],
+  "prerequisites": ["g7-l02-l01", "g7-l02-l03"],
+  "checks": [
+    {
+      "id": "g7-l02-l06-c1",
+      "prompt": "Say: 'The once placid lake became turbulent when the storm hit, and waves crashed against the dock. What does placid mean? How is it related to turbulent, and how does that relationship help you?'",
+      "lookFor": "Calm and still. Placid is an antonym of turbulent: the lake changed from one to the other when the storm hit, and the crashing waves show what turbulent means, so placid must mean the opposite, calm.",
+      "ifNotYet": "Ask, 'What was the lake like after the storm hit? Was it like that before? So what was it like before?' Then try the taciturn card from Day 1.",
+      "standards": ["L.7.5.b"],
+      "milestone": "Secure: the meaning, with the antonym relationship explained, with no hint."
+    },
+    {
+      "id": "g7-l02-l06-c2",
+      "prompt": "Say: 'Finish this analogy and say your bridge sentence: Ally is to adversary as ascend is to ___. Then, if an ally is a friend on your side, what is an adversary?'",
+      "lookFor": "Descend, because ascend and descend are opposites (go up, go down), so ally and adversary are opposites too. An adversary is an enemy or opponent, someone against you. Your child names the antonym relationship before using it.",
+      "ifNotYet": "Ask, 'What does ascend mean? What is its opposite?' Then say, 'So ally and adversary are opposites too. What is the opposite of a friend on your side?'",
+      "standards": ["L.7.5.b"],
+      "milestone": "Secure: the analogy finished with a bridge sentence and the new word explained from it, with no hint."
+    },
+    {
+      "id": "g7-l02-l06-c3",
+      "prompt": "Say: 'Put these in order from smallest to biggest: large, minuscule, enormous, small. Which two are the strongest opposites? What does minuscule mean?'",
+      "lookFor": "Minuscule, small, large, enormous. Minuscule and enormous are the strongest opposites, at the two ends of the scale. Minuscule means extremely tiny.",
+      "ifNotYet": "Lay out small and large first, then ask, 'Where does a word for even smaller go? Even bigger?' Then build the temperature line from Day 1 again.",
+      "standards": ["L.7.5.b"],
+      "milestone": "Secure: the scale in order, the extremes named and minuscule explained, with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-l02-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Synonyms, antonyms and analogies",
+        "instructions_parent": "Your child writes each answer on the page. For the analogies, have them say the bridge sentence aloud before filling the blank.",
+        "items": [
+          {"type": "problem", "text": "\"The guide warned that the ice on the pond was precarious, or unsafe, this late in spring.\" Which word is a synonym clue? What does precarious mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "\"Unlike the cluttered garage, the kitchen was immaculate.\" What does immaculate mean? What clue helped?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "By Friday the food bank's shelves were nearly empty, and canned beans were scarce. Give a synonym and an antonym for scarce.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Put these in order from coldest to hottest: lukewarm, frigid, scorching, cool, warm.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Ms. Kowalczyk is the author of the novel her book club is reading. Name the relationship between author and novel, with a bridge sentence.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Finish the analogy and name the relationship: Chilly is to frigid as tired is to ___.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Finish the analogy and name the relationship: Conceal is to reveal as ascend is to ___.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Finish the analogy and name the relationship: Stethoscope is to doctor as paintbrush is to ___.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Use the analogy to learn a word: Whisper is to shout as trickle is to torrent. What is a torrent?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write an analogy of your own that uses a word from a book you are reading. Write the bridge sentence and name the relationship.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Words are related: the same, the opposite, or stronger and weaker. For an analogy, make a bridge sentence for the first pair, then use it on the second.", "show": {"text": "Synonym: nearly the same. Antonym: opposite. Degree: stronger or weaker. Chilly is to frigid as warm is to scorching: each second word is a much stronger first word."}},
+      {
+        "type": "choose",
+        "say": "Unlike his talkative sister, Theo was taciturn at dinner, answering every question with a nod or a single word. What does taciturn mean?",
+        "options": [{"text": "quiet, saying very little"}, {"text": "loud and funny"}, {"text": "hungry"}],
+        "answer": 0,
+        "hints": ["Find the signal word. Does unlike point to a word that is the same or the opposite?", "Theo is the opposite of his talkative sister, and he only nods. Which choice fits?"],
+        "praise": "Yes. You used an antonym clue to unlock a new word."
+      },
+      {
+        "type": "choose",
+        "say": "The guide warned us that the trail was treacherous, or dangerous, after the rain. How are treacherous and dangerous related?",
+        "options": [{"text": "They are synonyms."}, {"text": "They are antonyms."}, {"text": "One is a tool and one is a user."}],
+        "answer": 0,
+        "hints": ["What does the word or do in this sentence?", "The writer explains treacherous with another word right after or. Do they mean the same or the opposite?"],
+        "praise": "Right. The writer gave you a synonym as a clue."
+      },
+      {
+        "type": "order",
+        "say": "Put these on a scale from coldest to hottest.",
+        "items": [{"text": "frigid"}, {"text": "cool"}, {"text": "lukewarm"}, {"text": "warm"}, {"text": "scorching"}],
+        "hints": ["Find the two ends first. Which word is the coldest? The hottest?", "Lukewarm is barely warm. Does it go before or after warm?"],
+        "praise": "Great. Many opposites sit on a scale with shades in between."
+      },
+      {
+        "type": "sort",
+        "say": "Are these pairs synonyms or antonyms? Sort them.",
+        "bins": [{"text": "Synonyms (nearly the same)"}, {"text": "Antonyms (opposites)"}],
+        "items": [
+          {"text": "abundant and plentiful", "bin": 0},
+          {"text": "conceal and hide", "bin": 0},
+          {"text": "novice and beginner", "bin": 0},
+          {"text": "conceal and reveal", "bin": 1},
+          {"text": "ascend and descend", "bin": 1},
+          {"text": "lenient and strict", "bin": 1}
+        ],
+        "hints": ["Try a bridge sentence for each pair: does one mean nearly the same as the other, or the opposite?", "Conceal appears twice. Hide is a synonym. What does reveal mean?"],
+        "praise": "Nice sorting. You named each relationship."
+      },
+      {
+        "type": "choose",
+        "say": "Chilly is to frigid as tired is to what?",
+        "options": [{"text": "energetic"}, {"text": "sleepy"}, {"text": "exhausted"}],
+        "answer": 2,
+        "hints": ["Make a bridge sentence for chilly and frigid first. Are they opposites, or is one stronger?", "Frigid is a much stronger chilly. Which word is a much stronger tired?"],
+        "praise": "Yes. Degree: exhausted is a much stronger tired."
+      },
+      {
+        "type": "choose",
+        "say": "Gavel is to judge as paintbrush is to painter. What is the relationship?",
+        "options": [{"text": "synonyms"}, {"text": "a tool and the person who uses it"}, {"text": "a worker and what the worker makes"}],
+        "answer": 1,
+        "hints": ["Make a bridge sentence: what does a judge do with a gavel?", "A judge uses a gavel, and a painter uses a paintbrush. Is the gavel made by the judge or used by the judge?"],
+        "praise": "Right. Tool and user."
+      },
+      {
+        "type": "choose",
+        "say": "Drizzle is to downpour as breeze is to gale. Use the analogy. What is a gale?",
+        "options": [{"text": "a light, gentle wind"}, {"text": "a very strong wind"}, {"text": "a heavy rain"}],
+        "answer": 1,
+        "hints": ["How are drizzle and downpour related? Which is stronger?", "A downpour is much stronger than a drizzle. A breeze is a light wind. So a gale is a much stronger what?"],
+        "praise": "Yes. You used a relationship to learn a new word."
+      },
+      {
+        "type": "choose",
+        "say": "Ally is to adversary as ascend is to descend. An ally is a friend on your side. What is an adversary?",
+        "options": [{"text": "another friend"}, {"text": "an enemy or opponent"}, {"text": "a teacher"}],
+        "answer": 1,
+        "hints": ["How are ascend and descend related?", "They are opposites, so ally and adversary are opposites too. What is the opposite of a friend on your side?"],
+        "praise": "Right. The analogy taught you adversary."
+      },
+      {"type": "done", "say": "You used synonyms, antonyms and analogies to understand words better!", "offscreen": "On your next car ride, take turns making analogies. Before anyone answers, they say the bridge sentence."}
+    ]
+  }
+}

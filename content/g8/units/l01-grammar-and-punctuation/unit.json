@@ -1,0 +1,259 @@
+{
+  "id": "g8-l01",
+  "number": 50,
+  "title": "Grammar and punctuation",
+  "theme": "What verbals (gerunds, participles and infinitives) do in a sentence, forming the active and passive voice, the five verb moods including the conditional and subjunctive, fixing careless shifts in voice and mood, commas, ellipses and dashes for pauses and breaks and ellipses for words left out of quotations, spelling by stress, verb forms and memory tricks, and choosing voice and mood for effect, with an original article about the 1940 collapse of the Tacoma Narrows Bridge.",
+  "lessons": [
+    "g8-l01-l01",
+    "g8-l01-l02",
+    "g8-l01-l03",
+    "g8-l01-l04",
+    "g8-l01-l05",
+    "g8-l01-l06",
+    "g8-l01-l07"
+  ],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g8-l01-check-01",
+      "prompt": "Write: 'Hoping for a goal, the fans began chanting to wake up the team.' Ask your child to find the real verb, then find three verbals, name each one and tell its job.",
+      "lookFor": "The real verb is began. Hoping for a goal: a participial phrase describing the fans (adjective job). Chanting: a gerund, the object of began (noun job). To wake up the team: an infinitive phrase telling why they chanted (adverb job).",
+      "ifNotYet": "Revisit g8-l01-l01. Play Verbal detective with four cards a day for about a week, finding the real verb first every time, then redo this standard's items on a new day.",
+      "standards": [
+        "L.8.1.a"
+      ],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": [
+        "g8-l01-l01"
+      ]
+    },
+    {
+      "id": "g8-l01-check-02",
+      "prompt": "Write without the marks: 'I was about to open the letter when wait, did you hear that?' and 'Well I suppose we could try again maybe tomorrow.' Ask your child to add a dash, an ellipsis and a comma where each fits, and explain each choice.",
+      "lookFor": "I was about to open the letter when--wait, did you hear that? (a dash for a sudden break; one long line by hand). Well, I suppose we could try again... maybe tomorrow. (a comma for the short pause after Well; an ellipsis for trailing off or hesitating). A comma before maybe is acceptable if your child explains it as a shorter pause.",
+      "ifNotYet": "Revisit g8-l01-l05. Play Read it like the mark with three lines a day for about a week, then redo this standard's items on a new day.",
+      "standards": [
+        "L.8.2.a"
+      ],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": [
+        "g8-l01-l05"
+      ]
+    },
+    {
+      "id": "g8-l01-check-03",
+      "prompt": "Write: 'The volunteers have planted forty trees.' Ask your child to rewrite it in the passive voice. Then write: 'The final score will be announced at noon.' Ask your child to rewrite it in the active voice, inventing a doer.",
+      "lookFor": "Forty trees have been planted by the volunteers (the tense stays has or have; by the volunteers may be left out). A sentence such as The announcer will announce the final score at noon, or The referee will announce the final score at noon, keeping the future tense.",
+      "ifNotYet": "Revisit g8-l01-l02. Play Voice flip with six cards a day for about a week, saying the tense of each card before flipping it, then redo this standard's items on a new day.",
+      "standards": [
+        "L.8.1.b"
+      ],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": [
+        "g8-l01-l02"
+      ]
+    },
+    {
+      "id": "g8-l01-check-04",
+      "prompt": "Say each word, then a sentence with it, and your child writes it: occurrence, referred, preference, limited, accommodate, rhythm. Then ask: 'Why does referred have two r's but preference has one?'",
+      "lookFor": "occurrence, referred, preference, limited, accommodate, rhythm: 5 or 6 of 6. In referred the stress stays on the last syllable of refer (re-FERRED), so the r doubles; in preference the stress moves to the front (PREF-er-ence), so it doesn't.",
+      "ifNotYet": "Revisit g8-l01-l06. Play Stress test with four words a day for about a week and add each missed word to the personal spelling list, then redo this standard's items on a new day.",
+      "standards": [
+        "L.8.2.c"
+      ],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": [
+        "g8-l01-l06"
+      ]
+    },
+    {
+      "id": "g8-l01-check-05",
+      "prompt": "Write these five sentences about a field trip: 'The bus leaves at eight.' 'Pack a lunch.' 'Will it rain?' 'We could visit the aquarium.' 'I wish the trip were longer.' Ask your child to name the mood of each and the clue that shows it.",
+      "lookFor": "Indicative (a statement of fact); imperative (a command with you understood); interrogative (a question); conditional (could); subjunctive (a wish with were).",
+      "ifNotYet": "Revisit g8-l01-l03. Play Mood roll once a day for about a week, then redo this standard's items on a new day.",
+      "standards": [
+        "L.8.1.c"
+      ],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": [
+        "g8-l01-l03"
+      ]
+    },
+    {
+      "id": "g8-l01-check-06",
+      "prompt": "Write this sentence from the lesson 7 article: 'Its deck carried only two lanes of traffic, and instead of a deep, open framework of steel trusses underneath, it was stiffened by solid steel girders just eight feet deep.' Ask your child to quote it without the words instead of a deep, open framework of steel trusses underneath, using an ellipsis, and then say the one rule a shortened quotation must never break.",
+      "lookFor": "\"Its deck carried only two lanes of traffic, and ... it was stiffened by solid steel girders just eight feet deep.\" The ellipsis replaces the cut words, and the sentence still reads correctly. The rule: a cut must never change the writer's meaning.",
+      "ifNotYet": "Revisit g8-l01-l05. Play Quote doctor with one sentence a day for about a week, then redo this standard's items on a new day.",
+      "standards": [
+        "L.8.2.b"
+      ],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": [
+        "g8-l01-l05"
+      ]
+    },
+    {
+      "id": "g8-l01-check-07",
+      "prompt": "Write these directions: 'To clean the fish tank, unplug the filter first. Then the water should be scooped into a bucket. You might scrub the glass next. Refill the tank slowly.' Ask your child to find each shift and rewrite the directions.",
+      "lookFor": "Two shifts: the water should be scooped (from a command to a passive statement) and You might scrub (from a command to the conditional). Rewrite: To clean the fish tank, unplug the filter first. Then scoop the water into a bucket. Scrub the glass next. Refill the tank slowly.",
+      "ifNotYet": "Revisit g8-l01-l04. Play Recipe repair once a day for about a week, then redo this standard's items on a new day.",
+      "standards": [
+        "L.8.1.d"
+      ],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": [
+        "g8-l01-l04"
+      ]
+    },
+    {
+      "id": "g8-l01-check-08",
+      "prompt": "Write: 'The city council voted to close the pool.' and 'The pool will be closed.' Ask: 'Which sentence would a reporter use to hold someone responsible, and which might the council's press office prefer? Explain the effect of each.'",
+      "lookFor": "The reporter's sentence is the active one, which names the council as the doer and stresses who made the decision. The press office might prefer the passive one, which keeps the focus on the pool and leaves out who decided, so nobody is blamed.",
+      "ifNotYet": "Revisit g8-l01-l07. Play Spin doctor with one incident a day for about a week, then redo this standard's items on a new day.",
+      "standards": [
+        "L.8.3.a"
+      ],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": [
+        "g8-l01-l07"
+      ]
+    },
+    {
+      "id": "g8-l01-check-09",
+      "prompt": "Say: 'Write three sentences with the infinitive to read: one where it works as a noun, one where it works as an adjective, and one where it works as an adverb. Then prove each job with a question.'",
+      "lookFor": "Sentences such as To read before bed is my habit (noun: it is the subject, what is my habit?), I need a book to read (adjective: which book?), and I went to the library to read (adverb: why did I go?).",
+      "ifNotYet": "Revisit g8-l01-l01. For about a week, write one infinitive a day three ways and ask what, which one and why for each, then redo this standard's items on a new day.",
+      "standards": [
+        "L.8.1.a"
+      ],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": [
+        "g8-l01-l01"
+      ]
+    },
+    {
+      "id": "g8-l01-check-10",
+      "prompt": "Write: 'The museum was crowded.' 'The painting was stolen in 1911.' 'The guard was watching the door.' Ask: 'Which one is in the passive voice? Prove it, and rewrite it in the active voice.'",
+      "lookFor": "Only The painting was stolen in 1911 is passive: the painting receives the action, and the verb is was plus the past participle stolen. Crowded describes the museum, and was watching is active. Active: A thief stole the painting in 1911 (any doer).",
+      "ifNotYet": "Revisit g8-l01-l02. Play Headline detectives with two headlines a day for about a week, then redo this standard's items on a new day.",
+      "standards": [
+        "L.8.1.b"
+      ],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": [
+        "g8-l01-l02"
+      ]
+    },
+    {
+      "id": "g8-l01-check-11",
+      "prompt": "Write: 'If Dad was a chef, he would cook every night.' and 'The principal insists that every student wears a name tag.' Ask your child to fix the verb in each and explain, then write one sentence in the imperative and one in the conditional about the same topic.",
+      "lookFor": "If Dad were a chef (were, because it is not true). The principal insists that every student wear a name tag (the plain verb after insists that). Sentences such as Wear your name tag. and You could lose your name tag.",
+      "ifNotYet": "Revisit g8-l01-l03. Play Wishes and orders once a day for about a week, then redo this standard's items on a new day.",
+      "standards": [
+        "L.8.1.c"
+      ],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": [
+        "g8-l01-l03"
+      ]
+    },
+    {
+      "id": "g8-l01-check-12",
+      "prompt": "Write: 'If I were the coach, I would give everyone a turn, and I will end practice early.' and 'The players filled the water bottles, and then the field was raked by them.' Ask your child to name and fix each shift.",
+      "lookFor": "The first shifts mood from conditional (would give) to indicative (will end): If I were the coach, I would give everyone a turn and end practice early. The second shifts voice from active to passive: The players filled the water bottles and then raked the field.",
+      "ifNotYet": "Revisit g8-l01-l04. Play Steady or shifty? once a day for about a week, then redo this standard's items on a new day.",
+      "standards": [
+        "L.8.1.d"
+      ],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": [
+        "g8-l01-l04"
+      ]
+    },
+    {
+      "id": "g8-l01-check-13",
+      "prompt": "Write these three lines without the marks shown: 'Don't open the' (the speaker is cut off), 'I thought it was maybe' (the speaker trails off), 'Honestly I don't know' (a short pause). Ask your child to punctuate each and read it aloud with the pause it shows.",
+      "lookFor": "\"Don't open the--\" (a dash for a sudden cut-off); \"I thought it was... maybe...\" or \"I thought it was maybe...\" (an ellipsis for trailing off); \"Honestly, I don't know.\" (a comma for a short pause). Your child reads each with the matching pause.",
+      "ifNotYet": "Revisit g8-l01-l05. For about a week, write two lines of dialogue a day, one cut off and one trailing off, then redo this standard's items on a new day.",
+      "standards": [
+        "L.8.2.a"
+      ],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": [
+        "g8-l01-l05"
+      ]
+    },
+    {
+      "id": "g8-l01-check-14",
+      "prompt": "Write a review: 'The museum's new exhibit is not worth the long wait, though the dinosaur room is amazing.' Then write an ad that quotes it: 'The museum's new exhibit is ... amazing.' Ask: 'Is the ad honest? Write an honest shortened quotation from the review.'",
+      "lookFor": "No: the ellipsis is placed correctly, but the cut changes the meaning, because the reviewer said the exhibit is not worth the long wait and praised only the dinosaur room. An honest version, such as: The review says the new exhibit is \"not worth the long wait\" but that \"the dinosaur room is amazing.\"",
+      "ifNotYet": "Revisit g8-l01-l05. Look at quoted praise on posters, book covers or ads together a few times in the week, then redo this standard's items on a new day.",
+      "standards": [
+        "L.8.2.b"
+      ],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": [
+        "g8-l01-l05"
+      ]
+    },
+    {
+      "id": "g8-l01-check-15",
+      "prompt": "Write: 'The team should of practiced more. The coach lead them passed the gym, and the error occured because they were not concious of the time.' Ask your child to fix every spelling error and explain two of the fixes.",
+      "lookFor": "should have, led, past, occurred, conscious. Explanations such as would've and should've stand for have; led is the past tense of lead; past means by here, not a verb; occur is stressed on the last syllable, so the r doubles; conscious has us inside.",
+      "ifNotYet": "Revisit g8-l01-l06. Play Proofreader for hire once a day for about a week, then redo this standard's items on a new day.",
+      "standards": [
+        "L.8.2.c"
+      ],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": [
+        "g8-l01-l06"
+      ]
+    },
+    {
+      "id": "g8-l01-check-16",
+      "prompt": "Say: 'Think of something that went wrong at home, like a burned dinner or a missing key. Write one sentence that uses the conditional to show you are not sure of the cause, and one sentence that uses the subjunctive to describe something contrary to fact that would have prevented it.'",
+      "lookFor": "Sentences such as The oven might have been too hot (conditional, uncertain cause) and If I had set a timer, the pizza would not have burned (subjunctive had set, contrary to fact, with the conditional would).",
+      "ifNotYet": "Revisit g8-l01-l07. For about a week, write one if ... had sentence a day about something from a book, a show or the day, then redo this standard's items on a new day.",
+      "standards": [
+        "L.8.3.a"
+      ],
+      "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
+      "lessons": [
+        "g8-l01-l07"
+      ]
+    },
+    {
+      "id": "g8-l01-check-m1",
+      "prompt": "Write this short how-to: 'To start a garden, loosen the soil first. Then the seeds should be planted about an inch deep. Water them gently, and you might add a thin layer of mulch. If you had planted them too deep, they would of struggled. It is neccessary to water them every morning.' Say: 'Edit this for a garden club newsletter: fix every shift and every misspelling.'",
+      "lookFor": "Shifts fixed: Then plant the seeds about an inch deep (not the passive statement) and add a thin layer of mulch (not you might add). Spelling fixed: would have (not would of) and necessary (one c, two s's). A clean version: To start a garden, loosen the soil first. Then plant the seeds about an inch deep. Water them gently, and add a thin layer of mulch. If you had planted them too deep, they would have struggled. It is necessary to water them every morning.",
+      "ifNotYet": "Revisit g8-l01-l04 and g8-l01-l06. For a few weeks, your child writes one short set of directions a week and edits it twice: once reading only the first verb of each step, and once for the words on the personal spelling list. Then try the mixed item again on a new day.",
+      "standards": [
+        "L.8.1.d",
+        "L.8.2.c"
+      ],
+      "lessons": [
+        "g8-l01-l04",
+        "g8-l01-l06"
+      ]
+    },
+    {
+      "id": "g8-l01-check-m2",
+      "prompt": "Write this sentence from the lesson 7 article: 'Instead of rising and falling in waves, the deck began to twist, one edge lifting while the other dropped, like a long ribbon being wrung.' Say: 'Quote part of it in a sentence of your own, leaving out one edge lifting while the other dropped with an ellipsis. Then write one more sentence about the bridge that imagines something contrary to fact with the subjunctive and uses a dash for a sudden break.'",
+      "lookFor": "A quotation such as The article says the deck \"began to twist ... like a long ribbon being wrung.\" and a sentence such as If the deck had been open--like the trusses on the new bridge--the wind would have passed straight through it. Look for the ellipsis in place of the cut words with the meaning unchanged, had been and would have for the contrary-to-fact idea, and a dash or a pair of dashes used for a break.",
+      "ifNotYet": "Revisit g8-l01-l05 and g8-l01-l07. For a few weeks, your child writes a short weekly news summary of something they read, quoting one shortened sentence with an ellipsis and adding one what-if sentence in the subjunctive. Then try the mixed item again on a new day.",
+      "standards": [
+        "L.8.2.b",
+        "L.8.3.a",
+        "L.8.2.a"
+      ],
+      "lessons": [
+        "g8-l01-l05",
+        "g8-l01-l07"
+      ]
+    }
+  ]
+}

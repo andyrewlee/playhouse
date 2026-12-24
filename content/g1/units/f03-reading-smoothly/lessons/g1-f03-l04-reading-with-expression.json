@@ -1,0 +1,114 @@
+{
+  "id": "g1-f03-l04",
+  "order": 4,
+  "title": "Reading with expression",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.1.4.b"],
+  "objective": "Your child learns to read aloud with expression: a short stop at a period, a voice that goes up at a question mark, a strong voice at an exclamation mark, and a voice for each character inside quotation marks. Your child practices a short story with talking until it sounds the way the characters feel.",
+  "objectiveChild": "I can read so my voice shows what the words mean and how the characters feel.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The reading passage in this lesson, copied out in big print",
+    "10 paper strips",
+    "3 index cards",
+    "Two highlighters or crayons in different colors",
+    "A pencil",
+    "A blanket",
+    "Two chairs",
+    "A flashlight"
+  ],
+  "vocabulary": [
+    {"word": "expression", "meaning": "Using your voice to show feelings and meaning, like sounding scared, happy or surprised."},
+    {"word": "quotation marks", "meaning": "The little marks before and after the words a character says."},
+    {"word": "exclamation mark", "meaning": "The mark (!) at the end of a sentence that is said with strong feeling."}
+  ],
+  "prerequisites": ["g1-f03-l03"],
+  "checks": [
+    {
+      "id": "g1-f03-l04-c1",
+      "prompt": "Write three sentences: 'The pup is in the tent.' 'Is the pup in the tent?' 'The pup is in the tent!' 'Read these to me. Make each one sound different.'",
+      "lookFor": "A short stop at the period, the voice going up at the end of the question, and a strong, excited voice for the exclamation.",
+      "ifNotYet": "Read each one to your child, then echo read: you read it, your child reads it the same way. Hold up the matching end mark card as a reminder. Do three sentences like this each day.",
+      "standards": ["RF.1.4.b"],
+      "milestone": "Secure: all three sound different, with the right voice for each end mark."
+    },
+    {
+      "id": "g1-f03-l04-c2",
+      "prompt": "Your child reads the part of Who Is in the Tent? from 'Then Meg sat up' to 'yelled Meg.' on a second reading.",
+      "lookFor": "Every word right, with a scared or worried voice for Meg, a calm voice for Dad, and a loud 'Help!'",
+      "ifNotYet": "Highlight what Meg says in one color and what Dad says in another. Read Dad's part yourself while your child reads Meg's, then swap.",
+      "standards": ["RF.1.4.b"],
+      "milestone": "Secure: accurate and expressive on the second reading."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-f03-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Reading with expression",
+        "instructions_parent": "Your child reads Who Is in the Tent? aloud first, under a blanket with a flashlight if you like. Then they read each line aloud with expression, and you tick Done. For 7 they write the end mark each time.",
+        "items": [
+          {"type": "passage", "part": "Who Is in the Tent?"},
+          {"type": "oral", "text": "Jamal got a pup."},
+          {"type": "oral", "text": "Jamal got a pup?"},
+          {"type": "oral", "text": "Jamal got a pup!"},
+          {"type": "oral", "text": "\"Can we sleep in it?\" asked Meg."},
+          {"type": "oral", "text": "\"Help!\" yelled Meg."},
+          {"type": "oral", "text": "\"I do not think so,\" said Dad, in a calm voice."},
+          {"type": "problem", "text": "Chen's kite is stuck in a tree. Read \"The kite is stuck\" three ways: as a plain sentence, a question and an exclamation. Add the end mark each time.\nThe kite is stuck ___\nIs the kite stuck ___\nThe kite is stuck ___", "answer": "none"},
+          {"type": "oral", "text": "Read the whole story with your grown-up as a play: your child is Meg, your grown-up is Dad. Then swap."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "End marks tell your voice what to do. A period means stop. A question mark means your voice goes up. An exclamation mark means say it strong!", "show": [{"text": "."}, {"text": "?"}, {"text": "!"}]},
+      {
+        "type": "choose",
+        "say": "Which sentence should you read with your voice going up at the end, like asking?",
+        "options": [{"text": "It is a fox."}, {"text": "It is a fox!"}, {"text": "Is it a fox?"}],
+        "answer": 2,
+        "hints": ["Look at the mark at the end of each sentence.", "A question asks something. Which mark is the asking mark?"]
+      },
+      {
+        "type": "choose",
+        "say": "Meg yelled when the tent rocked. Which sentence shows a strong, loud voice?",
+        "options": [{"text": "Help."}, {"text": "Help!"}, {"text": "Help?"}],
+        "answer": 1,
+        "hints": ["Which mark means say it with strong feeling?", "The question mark asks. The period is calm. Which one is left?"]
+      },
+      {
+        "type": "sort",
+        "say": "Read each sentence. Is it asking, or is it said strong?",
+        "bins": [{"text": "Asking ?"}, {"text": "Strong !"}],
+        "items": [
+          {"text": "Can we sleep in the tent?", "bin": 0},
+          {"text": "Dad, what is that?", "bin": 0},
+          {"text": "It was Pip the pup!", "bin": 1},
+          {"text": "You made me jump!", "bin": 1}
+        ],
+        "hints": ["Look at the last mark in each sentence.", "Does the sentence end with a hook and a dot, or a line and a dot?"]
+      },
+      {
+        "type": "choose",
+        "say": "Read: 'Help!' yelled Meg. Who is talking?",
+        "options": [{"text": "Meg"}, {"text": "Dad"}, {"text": "Pip"}],
+        "answer": 0,
+        "hints": ["Find the word yelled. Who yelled?", "The name after yelled tells who said the words in the quotation marks."]
+      },
+      {
+        "type": "choose",
+        "say": "Thump, thump! The tent rocked. How does Meg feel?",
+        "options": [{"text": "sleepy"}, {"text": "bored"}, {"text": "scared"}],
+        "answer": 2,
+        "hints": ["Something is thumping outside in the dark. How would you feel?", "Meg yelled for help. Do you yell for help when you feel sleepy?"]
+      },
+      {"type": "say-aloud", "say": "Read this to your grown-up with expression. Make your voice go up at the question mark: Is it a fox? asked Meg.", "hints": ["Point to the question mark. What does your voice do there?", "Pretend you are Meg in the dark tent. Read it the way Meg would ask."]},
+      {"type": "done", "say": "Your voice showed what the words mean! Now let's read away from the screen.", "offscreen": "Read Who Is in the Tent? with a grown-up. You read Meg, and your grown-up reads Dad. Then swap."}
+    ]
+  }
+}

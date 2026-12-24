@@ -1,0 +1,158 @@
+{
+  "id": "g6-m11-l01",
+  "order": 1,
+  "title": "Area of parallelograms",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.G.A.1", "MP7"],
+  "objective": "Your child finds the area of any parallelogram by cutting a triangle off one end and sliding it to the other end to make a rectangle with the same base and height, so the area is base times height. They learn that the height is the straight-up distance that meets the base at a right angle, not the slanted side, and they use A = b × h with whole numbers, fractions and decimals, and to find a missing base or height.",
+  "objectiveChild": "I can find the area of a parallelogram by turning it into a rectangle, and explain why the area is base times height.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A deck of playing cards or a stack of about 40 index cards",
+    "Drinking straws",
+    "Plain paper",
+    "Grid paper with large squares, or plain paper with a grid drawn on it",
+    "Scissors",
+    "Tape",
+    "A ruler",
+    "An index card to use as a square corner",
+    "Colored pencils",
+    "Two dice",
+    "A tape measure",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "parallelogram", "meaning": "A four-sided shape whose opposite sides are parallel, like a rectangle pushed over to one side."},
+    {"word": "base", "meaning": "The side you choose to measure from. Any side of a parallelogram can be the base."},
+    {"word": "height", "meaning": "The straight-up distance from the base to the opposite side, measured at a right angle to the base."},
+    {"word": "perpendicular", "meaning": "Meeting at a right angle, a square corner."},
+    {"word": "decompose", "meaning": "Break a shape into smaller pieces whose areas are easier to find."}
+  ],
+  "prerequisites": ["g5-m06-l04"],
+  "checks": [
+    {
+      "id": "g6-m11-l01-c1",
+      "prompt": "Draw a parallelogram with a base of 12 cm, a slanted side of 7 cm and a height of 5 cm, and label all three. Say: 'What is the area? Convince me, and tell me why you didn't use the 7.'",
+      "lookFor": "60 square centimeters. Your child explains that cutting off the triangle at one end and sliding it to the other end makes a 12 by 5 rectangle, and that the 7 cm side is slanted, so it is not the height.",
+      "ifNotYet": "Cut a paper parallelogram, slide the triangle across and tape it, then measure the rectangle. Do one paper parallelogram a day for a week, then ask again with new numbers.",
+      "standards": ["6.G.A.1", "MP7"],
+      "milestone": "Both checks right on one day, with the slanted side set aside and a reason given."
+    },
+    {
+      "id": "g6-m11-l01-c2",
+      "prompt": "Say: 'A parallelogram has an area of 45 square feet and a base of 7 1/2 feet. How tall is it? How could you check?'",
+      "lookFor": "6 feet, because 7 1/2 × 6 = 42 + 3 = 45. Your child works backward from the area and checks by multiplying the base and height.",
+      "ifNotYet": "Start with a whole-number base: 'Area 45, base 9. What times 9 is 45?' Then go back to 7 1/2 and try 6. Work one missing-side problem a day for a week, then ask again.",
+      "standards": ["6.G.A.1"],
+      "milestone": "Both checks right on one day, with the slanted side set aside and a reason given."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m11-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Area of parallelograms",
+        "instructions_parent": "In each work space your child sketches the parallelogram, marks the base and the height with a small square corner where they meet, and shows the multiplication. They draw problem 10 on the grid.",
+        "items": [
+          {"type": "problem", "text": "A cracker shaped like a parallelogram has a base of 7 cm and a height of 4 cm. Find its area.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Halima's school plants a garden bed shaped like a parallelogram: base 10 m, height 6 m, slanted side 8 m. Find its area.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Base 12 in, height 2 1/2 in. Find the area.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Base 5.5 ft, height 4 ft. Find the area.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "A quilt patch is a parallelogram with a base of 3/4 yard and a height of 2/3 yard. Find its area.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Area 54 square cm, base 9 cm. Find the height.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Keanu's family paints a parallelogram stripe on a playroom wall. It takes 35 square feet of paint and is 2 1/2 ft tall. How long is its base?", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "A parking space is painted as a parallelogram with a base of 3 m along the curb, a height of 5 m and slanted sides of 5.4 m. How much area is painted?", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "A rectangle and a parallelogram both have a base of 6 units and a height of 4 units. Which has more area? Explain.", "answer": "lines", "lines": 2, "visual": {"kind": "coordinate", "size": 9, "segments": [{"x1": 0, "y1": 0, "x2": 6, "y2": 0}, {"x1": 6, "y1": 0, "x2": 6, "y2": 4}, {"x1": 6, "y1": 4, "x2": 0, "y2": 4}, {"x1": 0, "y1": 4, "x2": 0, "y2": 0}, {"x1": 0, "y1": 5, "x2": 6, "y2": 5}, {"x1": 6, "y1": 5, "x2": 9, "y2": 9}, {"x1": 9, "y1": 9, "x2": 3, "y2": 9}, {"x1": 3, "y1": 9, "x2": 0, "y2": 5}]}},
+          {"type": "problem", "text": "Draw two different parallelograms that each have an area of 18 square units.", "answer": "none", "visual": {"kind": "grid", "rows": 6, "cols": 24, "cell": 0.25}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Cut the triangle off one end of a parallelogram and slide it to the other end. You get a rectangle with the same base and the same height.", "show": [{"text": "Area = base × height"}]},
+      {
+        "type": "equation",
+        "say": "A parallelogram has a base of 9 centimeters and a height of 4 centimeters. What is its area in square centimeters?",
+        "a": 9,
+        "b": 4,
+        "op": "×",
+        "options": [13, 26, 36],
+        "answer": 36,
+        "hints": [
+          "Picture cutting off the triangle and sliding it across. What rectangle do you get?",
+          "The rectangle is as long as the base and as tall as the height. Multiply those two lengths."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A parallelogram has a base of 10 inches, a slanted side of 6 inches and a height of 5 inches. What is its area?",
+        "options": [{"text": "60 square inches"}, {"text": "50 square inches"}, {"text": "30 square inches"}],
+        "answer": 1,
+        "hints": [
+          "Which length meets the base at a square corner?",
+          "The height is the straight-up distance, not the slanted side. Multiply the base by the height."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which rectangle has the same area as a parallelogram with a base of 7 meters and a height of 3 meters?",
+        "options": [{"text": "a rectangle 7 m long and 3 m wide"}, {"text": "a rectangle 7 m long and 4 m wide"}, {"text": "a rectangle 10 m long and 3 m wide"}],
+        "answer": 0,
+        "hints": [
+          "When you slide the triangle across, does the base change? Does the height change?",
+          "The rectangle you make keeps the parallelogram's base as its length and the height as its width."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A parallelogram has an area of 48 square feet and a base of 8 feet. What is its height in feet?",
+        "a": 8,
+        "b": 6,
+        "op": "×",
+        "unknown": "b",
+        "options": [6, 40, 56],
+        "answer": 6,
+        "hints": [
+          "Area is base times height. What number times 8 makes 48?",
+          "Count by 8s until you reach 48. How many 8s did you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A parallelogram has a base of 4 1/2 yards and a height of 2 yards. What is its area?",
+        "options": [{"text": "8 1/2 square yards"}, {"text": "6 1/2 square yards"}, {"text": "9 square yards"}],
+        "answer": 2,
+        "hints": [
+          "Split the base into 4 yards and 1/2 yard. What is 4 × 2?",
+          "Now find 1/2 × 2 and add the two parts."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the shapes by their area. Watch out for slanted sides.",
+        "bins": [{"text": "area 24 square units"}, {"text": "area 30 square units"}],
+        "items": [
+          {"text": "parallelogram: base 8, height 3, slanted side 5", "bin": 0},
+          {"text": "rectangle: 6 by 4", "bin": 0},
+          {"text": "parallelogram: base 12, height 2, slanted side 4", "bin": 0},
+          {"text": "parallelogram: base 6, height 5, slanted side 8", "bin": 1},
+          {"text": "rectangle: 10 by 3", "bin": 1},
+          {"text": "parallelogram: base 15, height 2, slanted side 3", "bin": 1}
+        ],
+        "hints": [
+          "For each parallelogram, cover up the slanted side with your finger. Which two numbers are left?",
+          "Multiply the base by the height for each shape, then match it to a bin."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You turned parallelograms into rectangles and found their areas with base times height.",
+        "offscreen": "Find a parallelogram at home or outside, such as a slanted tile pattern or a shadow of a window. Sketch it, measure its base and height, and find its area."
+      }
+    ]
+  }
+}

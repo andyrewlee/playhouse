@@ -1,0 +1,123 @@
+{
+  "id": "g3-h04-l01",
+  "order": 1,
+  "title": "Who does what in government?",
+  "strand": "history",
+  "domain": "Civics",
+  "standards": ["D2.Civ.1.3-5"],
+  "objective": "Your child matches problems with the level and branch of government that handles them, and compares leaders in different times and places by how they are chosen, what they can do and who can stop them.",
+  "objectiveChild": "I can tell which part of government does which job, and who can say no to a leader.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "A bowl and 5 slips with names on them",
+    "About 30 more slips of paper",
+    "3 sheets of paper for town, state and country",
+    "A cookie jar, or a pretend one",
+    "Paper and a pencil",
+    "The name of your own mayor, council or county board",
+    "A timer"
+  ],
+  "vocabulary": [
+    { "word": "local", "meaning": "Close by, such as your own town or county." },
+    { "word": "legislative branch", "meaning": "The part of government that makes laws." },
+    { "word": "executive branch", "meaning": "The part of government that carries out laws." },
+    { "word": "judicial branch", "meaning": "The courts, which decide what laws mean and whether they were broken." },
+    { "word": "council", "meaning": "A small group of people chosen to make decisions for a community." },
+    { "word": "veto", "meaning": "The power to say no to a law." }
+  ],
+  "prerequisites": ["g3-h03-l04"],
+  "checks": [
+    {
+      "id": "g3-h04-l01-c1",
+      "prompt": "Say: 'A streetlight is out, somebody needs a driver's license, and a country far away wants to make an agreement with us. Who handles each? And who makes the laws, who carries them out, and who judges?'",
+      "lookFor": "Town or county, state, and national government. Legislative makes laws, executive carries them out, judicial judges. Knowing the jobs matters more than the long words.",
+      "ifNotYet": "Play the three cookie jobs again, and sort two problems a day by asking 'How far does it reach?'",
+      "standards": ["D2.Civ.1.3-5"],
+      "milestone": "Matches officials with their level, their branch and what they may do."
+    },
+    {
+      "id": "g3-h04-l01-c2",
+      "prompt": "Say: 'Choose two leaders from different times or places. How did each get the job, what could they do, and who could stop them?'",
+      "lookFor": "Two true comparisons, such as a Roman emperor whom hardly anyone could stop, and a president who can be checked by Congress, courts and voters.",
+      "ifNotYet": "Fill in one row of the three-question table a day, with leaders from books your child knows too.",
+      "standards": ["D2.Civ.1.3-5"],
+      "milestone": "Matches officials with their level, their branch and what they may do."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-h04-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Who does what in government?",
+        "instructions_parent": "Put the rings and the table away first. In 1, there is more than one right name for a level; check the answer key. In 8, check that somebody can say no to the leader.",
+        "items": [
+          { "type": "problem", "text": "What are the three levels of government that look after your street, your state and your whole country called?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Match each job with its branch. Jobs: makes laws, carries out laws, decides what a law means. Branches: judicial, legislative, executive.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Write town, state or country for each: a broken swing in the town park; new coins; a driver's license.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What is a veto? Who can use one on a law that Congress has passed?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why is the power split between branches? What could go wrong if it weren't?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "How is a Haudenosaunee chief chosen, and who can take the title away?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A tree has fallen across your street. Your friend says, \"Let's write to the president!\" What would you tell your friend?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Invent a government for a space station with 50 people. Who makes the rules? Who carries them out? Who can tell the leader no?", "answer": "lines", "lines": 5 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "Government has levels and branches. Each one has its own jobs, and its own limits.", "show": [{ "text": "town" }, { "text": "state" }, { "text": "country" }] },
+      {
+        "type": "sort",
+        "say": "Who takes care of it?",
+        "bins": [{ "text": "Town or county" }, { "text": "State" }, { "text": "Country" }],
+        "items": [
+          { "text": "a driver's license", "bin": 1 },
+          { "text": "making coins", "bin": 2 },
+          { "text": "a broken swing in the town park", "bin": 0 },
+          { "text": "an agreement with Canada", "bin": 2 },
+          { "text": "picking up the trash", "bin": 0 }
+        ],
+        "hints": ["How far does each problem reach?", "Would you want different coins in every town?"]
+      },
+      {
+        "type": "place",
+        "say": "Match each branch with its job.",
+        "items": [{ "text": "legislative" }, { "text": "executive" }, { "text": "judicial" }],
+        "spots": [{ "text": "decides what laws mean" }, { "text": "makes laws" }, { "text": "carries out laws" }],
+        "answer": [1, 2, 0],
+        "hints": ["Judicial sounds like judge.", "The president is in the executive branch. Congress is in the legislative branch."]
+      },
+      {
+        "type": "choose",
+        "say": "The president doesn't like a law that Congress has passed. What can the president do?",
+        "options": [{ "text": "Close Congress for a year" }, { "text": "Change the words secretly" }, { "text": "Veto it" }],
+        "answer": 2,
+        "hints": ["Which word means to say no to a law?", "Congress can still vote on it again afterward."]
+      },
+      {
+        "type": "choose",
+        "say": "Why is power split into three branches?",
+        "options": [{ "text": "So that no one person can do whatever they like" }, { "text": "So that everything goes faster" }, { "text": "So that nobody has to follow the law" }],
+        "answer": 0,
+        "hints": ["Remember the cookie jar. What if one person had all three jobs?", "It can be slow. What do we get in return?"]
+      },
+      {
+        "type": "choose",
+        "say": "Who chooses a Haudenosaunee chief, and can take the title away?",
+        "options": [{ "text": "the president" }, { "text": "a Clan Mother" }, { "text": "a name pulled from a box" }],
+        "answer": 1,
+        "hints": ["One of these was how Dorset, Minnesota, got its mayor.", "The passage said that these leaders are women."]
+      },
+      {
+        "type": "choose",
+        "say": "There is a pothole on your street in town. Who should you tell first?",
+        "options": [{ "text": "the Supreme Court" }, { "text": "the town or county" }, { "text": "the army" }],
+        "answer": 1,
+        "hints": ["Who is close by and looks after streets?", "How far does a pothole reach?"]
+      },
+      { "type": "done", "say": "You know whose job it is, and who can say no.", "offscreen": "Look out for something the government takes care of on your next trip out. Which level does it?" }
+    ]
+  }
+}

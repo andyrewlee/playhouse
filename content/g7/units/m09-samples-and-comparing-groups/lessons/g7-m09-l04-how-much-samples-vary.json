@@ -1,0 +1,155 @@
+{
+  "id": "g7-m09-l04",
+  "order": 4,
+  "title": "How much samples vary",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.SP.A.2", "MP8"],
+  "objective": "Your child takes many random samples of the same size from one population, makes a dot plot of the estimates, and uses it to give a best estimate and to judge how far off a single sample might be. They see, and explain, that random samples vary, that the estimates still cluster around the true value, and that bigger samples give estimates that vary less.",
+  "objectiveChild": "I can use many samples to see how much estimates vary and explain why bigger samples give closer estimates.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A paper bag",
+    "30 dry beans of one color",
+    "10 dry beans or buttons of another color, the same size",
+    "The 36-word grid card from lesson 2",
+    "Two dice",
+    "Long strips of paper for number lines",
+    "Small sticky notes",
+    "A calculator",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "sampling variability", "meaning": "The way estimates change from one random sample to the next, just by chance."},
+    {"word": "sample size", "meaning": "How many members are in each sample."},
+    {"word": "simulation", "meaning": "Acting out a chance process many times, with beans, dice or a computer, to see what usually happens."},
+    {"word": "estimate", "meaning": "A careful guess based on evidence. Many estimates from many samples show how much to trust one."}
+  ],
+  "prerequisites": ["g7-m09-l03"],
+  "checks": [
+    {
+      "id": "g7-m09-l04-c1",
+      "prompt": "Say: 'Ten random samples of 5 students each gave these mean hours of sleep: 8.2, 8.6, 7.9, 8.4, 9.0, 8.1, 8.5, 8.3, 7.8 and 8.2. Make a dot plot. What is a good estimate of the mean sleep of all the students? About how far off could one sample of 5 be?'",
+      "lookFor": "A dot plot from 7.8 to 9.0 with the dots clustered around 8.2 to 8.4. A good estimate is about 8.3 hours (the mean of the ten means is 83 ÷ 10 = 8.3, and the median is 8.25). One sample of 5 could be off by about half an hour or a bit more, since the means run from 7.8 to 9.0.",
+      "ifNotYet": "Put one sticky note per sample mean on a number line from 7.5 to 9.5. Ask 'Where is the pile thickest? How far is the farthest note from it?' Read one dot plot of sample estimates a day for a week.",
+      "standards": ["7.SP.A.2", "MP8"],
+      "milestone": "Gives an estimate near the center and describes the spread of the estimates."
+    },
+    {
+      "id": "g7-m09-l04-c2",
+      "prompt": "Say: 'Lena took ten random samples of 10 people and ten random samples of 50 people from the same town, and found the percent of each sample that owns a bike. One dot plot of her percents runs from 30% to 70%, and the other runs from 42% to 58%. Which is which? Why?'",
+      "lookFor": "The 42% to 58% plot is the samples of 50, and the 30% to 70% plot is the samples of 10. Bigger random samples vary less, because one unusual person changes a big sample's percent only a little.",
+      "ifNotYet": "Draw 10 beans from the bean bag three times, then 20 beans three times, and compare the spread of the percents. Ask 'How much does one extra white bean change the percent in a sample of 10? In a sample of 20?'",
+      "standards": ["7.SP.A.2"],
+      "milestone": "Matches the narrow plot to the bigger samples and explains why."
+    },
+    {
+      "id": "g7-m09-l04-c3",
+      "prompt": "Say: 'Omar drew one random sample of 10 beans from a bag and 5 were white. He says the bag must be half white. What would you tell him?'",
+      "lookFor": "One small sample can be far off by chance. Samples of 10 from the same bag can easily range from 10% to 50% white. Omar should take more samples, or a bigger one, before deciding; he can say half is his best estimate so far, but the bag could easily be a quarter white or three quarters white.",
+      "ifNotYet": "Show the Day 1 dot plot of samples of 10 and point to the 50% dot: 'This came from a bag that was only 25% white.' Do the bean bag draws again on a new day.",
+      "standards": ["7.SP.A.2", "MP8"],
+      "milestone": "Explains that a single small sample can miss by a lot."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m09-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How much samples vary",
+        "instructions_parent": "Your child makes the dot plots for problems 1 and 6 above the number lines, one dot above the number for each estimate, stacking dots that repeat. For the other lists of estimates, they can sketch a quick dot plot in the work space.",
+        "items": [
+          {"type": "problem", "text": "Ten random samples of 20 students from a school gave these percents of students who play an instrument: 25, 30, 35, 20, 30, 25, 40, 30, 30, 35. Make a dot plot. What is a good estimate for the whole school? What is the range of the estimates?", "answer": "lines", "lines": 2, "visual": [{"kind": "array", "rows": 4, "cols": 0}, {"kind": "line-plot", "from": 15, "to": 45, "step": 5, "xs": []}]},
+          {"type": "problem", "text": "The school in problem 1 has 800 students. Estimate how many play an instrument.", "answer": "box", "work": 0.3},
+          {"type": "problem", "text": "From the 36-word grid, ten random samples of 4 words had mean lengths 2.75, 3.5, 3.5, 3.75, 4.0, 4.75, 5.0, 5.5, 5.5 and 5.75 letters. Ten random samples of 12 words had means 3.92, 4.08, 4.17, 4.25, 4.33, 4.33, 4.42, 4.67, 4.92 and 5.17 letters. Find the range of each set. Which sample size gives more trustworthy estimates? (The grid's true mean is 4.5.)", "answer": "lines", "lines": 1, "work": 0.4},
+          {"type": "problem", "text": "Omar drew one random sample of 10 beans from a bag, and 5 were white. He says the bag must be half white. What would you tell him?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Would you trust one random sample of 100 people or one random sample of 10 people more? Why?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Eight random samples of 50 voters gave these percents for candidate A: 46, 52, 48, 54, 50, 44, 56, 50. What is a good estimate of A's support? Can you tell from these samples whether more than half the voters support A?", "answer": "lines", "lines": 1, "work": 0.4, "visual": [{"kind": "array", "rows": 2, "cols": 0}, {"kind": "line-plot", "from": 40, "to": 60, "step": 2, "xs": []}]},
+          {"type": "problem", "text": "Put these sample sizes in order from the estimates that vary most to least: 100, 5, 1,000, 25.", "answer": "box", "box_width": 2.4},
+          {"type": "problem", "text": "A bag holds 60 marbles. Eight random samples of 20 marbles had 6, 8, 7, 5, 9, 7, 6 and 8 blue marbles. Estimate the percent of the bag that is blue, and the number of blue marbles in the bag.", "answer": "lines", "lines": 1, "work": 0.4},
+          {"type": "problem", "text": "Look at the samples of 20 beans from Day 1 (25, 30, 20, 25, 35, 25, 20, 30, 25, 15 percent). How many of them were within 5 points of the true 25%? Within 10 points?", "answer": "box", "work": 0.4, "box_width": 2.2},
+          {"type": "problem", "text": "Explain, using one bean, why a sample of 40 beans would vary even less than a sample of 20.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Random samples from the same population give different estimates. Put many estimates on a dot plot: they pile up near the true value, and bigger samples pile up closer together.", "show": [{"text": "Samples of 10: 10% to 50% white"}, {"text": "Samples of 20: 15% to 35% white"}, {"text": "The bag: 25% white"}]},
+      {
+        "type": "choose",
+        "say": "Two random samples of 40 Ridge students had 35% and 27.5% walking to school. What does that tell you?",
+        "options": [{"text": "One of the samples must have been done wrong"}, {"text": "The school's students changed between samples"}, {"text": "Random samples vary, so each estimate is a little off"}],
+        "answer": 2,
+        "hints": [
+          "If you drew 40 names twice, would you get the same 40 students?",
+          "Different students in each sample means slightly different answers, even when both are random. Is anything wrong with that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ten random samples of 10 beans from a bag were 10, 20, 20, 20, 20, 30, 30, 30, 40 and 50 percent white. What is the best estimate for the whole bag?",
+        "options": [{"text": "About 25% white"}, {"text": "About 50% white"}, {"text": "About 10% white"}],
+        "answer": 0,
+        "hints": [
+          "Where do most of the estimates pile up: near the ends or in the middle?",
+          "Find the median of the ten percents: the middle two are 20 and 30."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "The bag holds 40 beans, and about a quarter of them are white. Split 40 into 4 equal parts. About how many white beans are in the bag?",
+        "a": 40,
+        "b": 4,
+        "op": "÷",
+        "options": [4, 10, 25],
+        "answer": 10,
+        "hints": [
+          "25% is one fourth. What is one fourth of 40?",
+          "Divide 40 into 4 equal parts. How many are in one part?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You take ten random samples of each size from the same bag. Which size gives estimates that are closest together?",
+        "options": [{"text": "Samples of 10 beans"}, {"text": "Samples of 20 beans"}, {"text": "Samples of 5 beans"}],
+        "answer": 1,
+        "hints": [
+          "In a sample of 5, one white bean is 20% of the sample. In a sample of 20, how much is one white bean?",
+          "The more beans in a sample, the less one lucky bean can push the percent around. Which sample is biggest?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the random sample sizes in order, from the estimates that vary the most to the estimates that vary the least.",
+        "items": [
+          {"text": "Samples of 5 words"},
+          {"text": "Samples of 10 words"},
+          {"text": "Samples of 50 words"},
+          {"text": "Samples of 200 words"}
+        ],
+        "hints": [
+          "Small samples are more easily thrown off by a few unusual members. Which size is easiest to throw off?",
+          "Bigger samples vary less, so the biggest size goes last."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A bag is 25% white, but one random sample of 10 beans from it was 50% white. What does that show?",
+        "options": [{"text": "One small sample can be far off by chance, so look at several samples or a bigger one"}, {"text": "The bag must really be 50% white"}, {"text": "Random samples are no better than picking by eye"}],
+        "answer": 0,
+        "hints": [
+          "Look at the ten samples of 10 again. Was 50% the usual result, or the farthest one?",
+          "Random samples are fair on average, but any one can miss. What helps you notice a miss?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You saw how much random samples vary, used many samples to estimate, and found that bigger samples vary less.",
+        "offscreen": "Roll for 4 random words from the word grid and find their mean length. Do it 5 times. Then do 5 samples of 8 words. Which estimates stay closer together?"
+      }
+    ]
+  }
+}

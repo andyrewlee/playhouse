@@ -1,0 +1,154 @@
+{
+  "id": "g6-m01-l05",
+  "order": 5,
+  "title": "Unit price and constant speed",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.RP.A.3.b", "MP1"],
+  "objective": "Your child solves unit rate problems: they find unit prices to decide which deal is better, use a constant speed to find a distance or a time, and use a unit rate to find any missing value (if 7 hours of work mows 4 lawns, then 35 hours mows 20 lawns, at a rate of 4/7 of a lawn per hour). They choose between a table, a double number line and a unit rate, and check that each answer makes sense.",
+  "objectiveChild": "I can solve unit price and constant speed problems by finding and using unit rates.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Two pantry packages of the same food in different sizes, with their prices",
+    "A tape measure",
+    "Masking tape or two shoes to mark a course",
+    "A stopwatch or a phone timer",
+    "A calculator for checking",
+    "Index cards",
+    "A marker",
+    "One die",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "unit price", "meaning": "The price for 1 item or 1 unit, such as $2 per notebook or $0.30 per ounce."},
+    {"word": "better buy", "meaning": "The choice with the lower unit price, so you pay less for each item or unit."},
+    {"word": "constant speed", "meaning": "Moving the same distance in every hour, minute or second, without speeding up or slowing down."},
+    {"word": "speed", "meaning": "A unit rate of distance per time, such as 60 miles per hour."}
+  ],
+  "prerequisites": ["g6-m01-l02", "g6-m01-l03"],
+  "checks": [
+    {
+      "id": "g6-m01-l05-c1",
+      "prompt": "Say: 'A 6-pack of yogurt costs $4.20 and an 8-pack costs $5.20. Which is the better buy? Show me the unit prices.'",
+      "lookFor": "The 8-pack. $4.20 ÷ 6 = $0.70 per yogurt and $5.20 ÷ 8 = $0.65 per yogurt, so the 8-pack costs less for each one.",
+      "ifNotYet": "Ask 'What does 1 yogurt cost in each pack?' and let your child check the divisions with a calculator. Compare two real packages a day for a week, then ask again.",
+      "standards": ["6.RP.A.3.b"],
+      "milestone": "All checks right on one day, with the unit rate shown for each."
+    },
+    {
+      "id": "g6-m01-l05-c2",
+      "prompt": "Say: 'A car drives at a constant speed and goes 165 miles in 3 hours. How far does it go in 5 hours? How long does it take to go 220 miles?'",
+      "lookFor": "55 miles per hour (165 ÷ 3). In 5 hours it goes 275 miles (55 × 5). 220 miles takes 4 hours (220 ÷ 55).",
+      "ifNotYet": "Make a table with 'hours' and 'miles' columns and fill in 1 hour first. Ask 'Now that you know 1 hour, how do you get to 5 hours?' Do one speed story a day for a week.",
+      "standards": ["6.RP.A.3.b"],
+      "milestone": "All checks right on one day, with the unit rate shown for each."
+    },
+    {
+      "id": "g6-m01-l05-c3",
+      "prompt": "Say: 'If 7 hours of work mows 4 lawns, how many lawns can be mowed in 35 hours at the same rate? At what rate were the lawns mowed?'",
+      "lookFor": "20 lawns: 35 hours is 5 groups of 7 hours, and 5 × 4 = 20. The rate is 4/7 of a lawn per hour (or 7/4 = 1 3/4 hours per lawn).",
+      "ifNotYet": "Make a ratio table with 7 hours : 4 lawns in the first row and add rows of 7 and 4 until 35 hours. Then ask 'What part of a lawn gets mowed in 1 hour?' Do one 'how many in this much time?' story a day for a week.",
+      "standards": ["6.RP.A.3.b"],
+      "milestone": "All checks right on one day, with the unit rate shown for each."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Unit price and constant speed",
+        "instructions_parent": "Your child finds a unit rate for every problem and writes it in the work space or the table before answering. A calculator is fine for checking.",
+        "items": [
+          {"type": "problem", "text": "4 pounds of apples cost $6. What is the price per pound?", "answer": "box"},
+          {"type": "problem", "text": "Which is the better buy: 3 notebooks for $4.50, or 5 notebooks for $7.00?", "answer": "lines", "lines": 1, "visual": {"kind": "table", "rows": [["offer", "price per notebook"], ["3 for $4.50", ""], ["5 for $7.00", ""]], "min_cell": 1.6}},
+          {"type": "problem", "text": "Which is the better buy: a 10-ounce box of cereal for $3.20, or a 16-ounce box for $4.80?", "answer": "lines", "lines": 1, "visual": {"kind": "table", "rows": [["box", "price per ounce"], ["10 ounces for $3.20", ""], ["16 ounces for $4.80", ""]], "min_cell": 1.6}},
+          {"type": "problem", "text": "A cyclist rides at a constant 12 miles per hour. How far does the cyclist ride in 3 hours? How long does it take to ride 60 miles?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "A garden snail moves 2 feet in 4 minutes at a constant speed. How many feet per minute? How long does it take to move 9 feet?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "The library printer prints 45 pages in 3 minutes. How many pages does it print in 10 minutes?", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "If 7 hours of work mows 4 lawns, how many lawns can be mowed in 21 hours? How many hours does it take to mow 10 lawns?", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "Farah runs 3 miles in 27 minutes. Diego runs 2 miles in 20 minutes. Who runs faster? Explain with unit rates.", "answer": "lines", "lines": 2, "work": 0.5},
+          {"type": "problem", "text": "Taco night for 5 people costs $8. What is the cost per serving? What would 12 servings cost?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "A garden hose fills a kiddie pool at 8 gallons per minute. How many minutes does it take to put 100 gallons in the pool?", "answer": "box", "work": 0.6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "A unit price is the price for 1. 3 notebooks for $6 is $2 per notebook. A constant speed works the same way: 120 miles in 2 hours is 60 miles per hour.", "show": [{"text": "$6 ÷ 3 = $2 per notebook"}, {"text": "120 ÷ 2 = 60 miles per hour"}]},
+      {
+        "type": "equation",
+        "say": "5 movie tickets cost $60. What is the price per ticket, in dollars?",
+        "a": 60,
+        "b": 5,
+        "op": "÷",
+        "options": [12, 55, 300],
+        "answer": 12,
+        "hints": [
+          "Per ticket means the price of 1 ticket. Do you share $60 into 5 equal parts, or take 5 away?",
+          "What number times 5 makes 60?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the better buy?",
+        "options": [{"text": "6 granola bars for $3.00"}, {"text": "4 granola bars for $2.40"}, {"text": "They cost the same per bar"}],
+        "answer": 0,
+        "hints": [
+          "Find the price of 1 bar in the first pack. What is $3.00 ÷ 6?",
+          "Now what is $2.40 ÷ 4? Which price for 1 bar is lower?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A train travels at a constant speed of 60 miles per hour. How many miles does it go in 4 hours?",
+        "a": 60,
+        "b": 4,
+        "op": "×",
+        "options": [64, 240, 15],
+        "answer": 240,
+        "hints": [
+          "How far does the train go in 1 hour? In 2 hours?",
+          "Each hour adds the same 60 miles. How many groups of 60 miles are there?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sam mows 4 lawns in 7 hours, at the same pace all day. How many lawns can Sam mow in 35 hours?",
+        "options": [{"text": "28 lawns"}, {"text": "32 lawns"}, {"text": "20 lawns"}],
+        "answer": 2,
+        "hints": [
+          "How many groups of 7 hours fit in 35 hours?",
+          "Each 7 hours mows 4 lawns. How many lawns in all those groups?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "At that pace, 4 lawns in 7 hours, how many hours does each lawn take?",
+        "options": [{"text": "4/7 hour"}, {"text": "1 3/4 hours"}, {"text": "3 hours"}],
+        "answer": 1,
+        "hints": [
+          "Hours for 1 lawn means hours ÷ lawns. Which number goes on top?",
+          "7 ÷ 4 is 1 with some left over. What fraction is the leftover part?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A cyclist rides 45 miles in 3 hours. A runner goes 12 miles in 2 hours. Both keep a steady speed. How much faster is the cyclist, in miles per hour?",
+        "options": [{"text": "9 miles per hour"}, {"text": "15 miles per hour"}, {"text": "33 miles per hour"}],
+        "answer": 0,
+        "hints": [
+          "Find each speed for 1 hour first. What is 45 ÷ 3? What is 12 ÷ 2?",
+          "You have two speeds. How far apart are they?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found unit prices and speeds and used them to solve rate problems.",
+        "offscreen": "At the store, compare two sizes of the same food by their unit price. Is the bigger package always the better buy?"
+      }
+    ]
+  }
+}

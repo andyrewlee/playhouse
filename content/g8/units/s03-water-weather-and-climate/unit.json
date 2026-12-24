@@ -1,0 +1,78 @@
+{
+  "id": "g8-s03",
+  "number": 62,
+  "title": "Water, weather and climate",
+  "theme": "What drives the weather? Find the engine behind the water cycle, catch a front in your own data, see why the wind never blows straight, and explain why two places with the same sun can have different climates.",
+  "lessons": ["g8-s03-l01", "g8-s03-l02", "g8-s03-l03", "g8-s03-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g8-s03-check-01",
+      "prompt": "Say: 'Snow is sitting on top of a mountain in spring. Tell me two different ways it could leave, and whether the sun or gravity is doing the work in each.'",
+      "lookFor": "It melts with the sun's energy and runs downhill by gravity, or soaks in by gravity. Some turns to vapor with the sun's energy.",
+      "ifNotYet": "Revisit g8-s03-l01. Follow one drop a day around the drawing with a finger and put an S or a G at each step.",
+      "standards": ["MS-ESS2-4"],
+      "lessons": ["g8-s03-l01"]
+    },
+    {
+      "id": "g8-s03-check-02",
+      "prompt": "Copy this out: 1 p.m., 78 degrees, 1006, south wind; 3 p.m., 80, 1003, south; 5 p.m., 61, 1006, northwest; 7 p.m., 55, 1011, northwest. Say: 'What happened, when, and what are your clues?'",
+      "lookFor": "A cold front passed between 3 and 5 p.m. The temperature fell quickly, the wind turned to the northwest, and the pressure stopped falling and began to rise.",
+      "ifNotYet": "Revisit g8-s03-l02. Keep the weather notebook going for a week and mark any row in which two things changed at once.",
+      "standards": ["MS-ESS2-5"],
+      "lessons": ["g8-s03-l02"]
+    },
+    {
+      "id": "g8-s03-check-03",
+      "prompt": "Give your child a circle for Earth. Say: 'Show me what the winds would do if Earth didn't spin. Then show me what they really do.'",
+      "lookFor": "First, straight loops between the equator and the poles because of uneven heating. Then the arrows bend: to the right in the north and to the left in the south.",
+      "ifNotYet": "Revisit g8-s03-l03. Do the dish on one day and the turning plate on another, and draw one arrow after each.",
+      "standards": ["MS-ESS2-6"],
+      "lessons": ["g8-s03-l03"]
+    },
+    {
+      "id": "g8-s03-check-04",
+      "prompt": "Say: 'Town A and Town B are the same distance from the equator, and both are near sea level. A has mild winters and cool summers. B has freezing winters and hot summers. Where might each one be? How do you know?'",
+      "lookFor": "A is near the sea, with wind off the water. B is far inland. Water warms and cools slowly, so it evens out the temperature.",
+      "ifNotYet": "Revisit g8-s03-l04. Look at the sand and water graph again, and match each line to a town on the map.",
+      "standards": ["MS-ESS2-6"],
+      "lessons": ["g8-s03-l04"]
+    },
+    {
+      "id": "g8-s03-check-05",
+      "prompt": "Say: 'Fill two jars with the same water and seal them. Put one in the sun and one in the dark. What will you see on the inside of each after an hour or two, and why?'",
+      "lookFor": "More drops in the sunny one. The sun's energy evaporates water, which condenses where the glass is cooler and then runs down by gravity.",
+      "ifNotYet": "Revisit g8-s03-l01. Run the two bowls again and have your child narrate each step, naming the energy.",
+      "standards": ["MS-ESS2-4"],
+      "lessons": ["g8-s03-l01"]
+    },
+    {
+      "id": "g8-s03-check-06",
+      "prompt": "Say: 'Plan how to find out whether a front goes by in the next three days. What will you measure, how often, and what would convince you?'",
+      "lookFor": "Temperature, pressure, wind direction and sky, several times a day at set times. Convinced by two or more of them changing together, not just the normal cooling at night.",
+      "ifNotYet": "Revisit g8-s03-l02. Set up the notebook page together, take the first readings, and ask what an ordinary day looks like in the same table.",
+      "standards": ["MS-ESS2-5"],
+      "lessons": ["g8-s03-l02"]
+    },
+    {
+      "id": "g8-s03-check-m1",
+      "prompt": "Say: 'Damp air blows from the sea, over a high mountain range, and across a plain. Tell the story of the water and of the climate on each side. What lifted the water in the first place?'",
+      "lookFor": "The sun evaporated it from the sea. Air is pushed up the mountains, cools and drops rain or snow; gravity takes it back down. The far side is dry, in a rain shadow.",
+      "ifNotYet": "Revisit g8-s03-l01 and g8-s03-l04. Squeeze a wet sponge as you push it up a book, and name each part of the water cycle as you go.",
+      "standards": ["MS-ESS2-4", "MS-ESS2-6"],
+      "lessons": ["g8-s03-l01", "g8-s03-l04"]
+    },
+    {
+      "id": "g8-s03-check-m2",
+      "prompt": "Say: 'Most weather in the United States moves from west to east. Why is that? And if the pressure is falling in your town and a town to the west just had a sharp drop in temperature, what is your forecast?'",
+      "lookFor": "The spin of Earth bends the winds at our latitude so that they blow mostly from the west. A cold front has passed the other town and is on its way: clouds, rain, then colder air and rising pressure.",
+      "ifNotYet": "Revisit g8-s03-l02 and g8-s03-l03. Watch the national weather map for three evenings and mark where one front is each time.",
+      "standards": ["MS-ESS2-5", "MS-ESS2-6"],
+      "lessons": ["g8-s03-l02", "g8-s03-l03"]
+    }
+  ]
+}

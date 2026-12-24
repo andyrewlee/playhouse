@@ -1,0 +1,157 @@
+{
+  "id": "g5-l02-l01",
+  "order": 1,
+  "title": "Context clues: cause and effect and comparisons",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.5.4.a"],
+  "objective": "Your child uses the way ideas connect in a sentence as a clue to a new word or phrase. A cause-and-effect clue tells why something happened or what happened because of it (because, so, as a result, consequently). A comparison clue tells what the word is like (like, similar to, just as) or, as a contrast, what it is unlike (unlike, but, instead of, however). Your child names the signal, reasons from it to a meaning, and tests the meaning in the sentence.",
+  "objectiveChild": "I can use cause-and-effect and comparison clues to work out what a new word or phrase means.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Index cards",
+    "A marker",
+    "Two highlighters in different colors",
+    "Sticky notes",
+    "Paper and a pencil",
+    "Paper strips",
+    "A timer",
+    "A second book for the other player",
+    "A chapter book or nonfiction book your child is reading"
+  ],
+  "vocabulary": [
+    {"word": "context", "meaning": "The words and sentences around a word, which can help you work out what it means."},
+    {"word": "cause-and-effect clue", "meaning": "A clue that tells why something happened or what happened because of it, often with because, so, since or as a result."},
+    {"word": "comparison clue", "meaning": "A clue that tells what a word is like, often with like, similar to or just as."},
+    {"word": "contrast clue", "meaning": "A comparison clue that tells what a word is not like, often with unlike, but, however or instead of."},
+    {"word": "signal word", "meaning": "A word that shows how two ideas are connected, such as because, like or unlike."},
+    {"word": "frugal", "meaning": "Careful not to waste money or things."}
+  ],
+  "prerequisites": ["g5-l01-l07", "g5-r01-l04"],
+  "checks": [
+    {
+      "id": "g5-l02-l01-c1",
+      "prompt": "Say: 'Because the soil in the valley was so fertile, the farmers grew huge pumpkins and tall corn every year. What does fertile mean? What kind of clue helped you?'",
+      "lookFor": "Good for growing plants, rich, with a cause-and-effect clue named: the soil was fertile, so the crops grew big.",
+      "ifNotYet": "Point to because and ask, 'What happened because of the soil? What kind of soil grows huge pumpkins?' Then read two more sentences with because or so and a new word.",
+      "standards": ["L.5.4.a"],
+      "milestone": "Secure: the right meaning and the kind of clue named, with no hint."
+    },
+    {
+      "id": "g5-l02-l01-c2",
+      "prompt": "Say: 'Unlike the noisy, crowded city, the mountain village was tranquil. What does tranquil mean? Which word signaled the clue?'",
+      "lookFor": "Calm, quiet and peaceful, with unlike named as the signal of a contrast: tranquil is the opposite of noisy and crowded.",
+      "ifNotYet": "Underline unlike and ask, 'If the village is unlike the noisy city, what is the village like?' Practice with two more unlike sentences this week.",
+      "standards": ["L.5.4.a"],
+      "milestone": "Secure: the meaning and the contrast signal named, with no hint."
+    },
+    {
+      "id": "g5-l02-l01-c3",
+      "prompt": "Say: 'Ben was on the fence about joining the chess club, similar to his friend Ana, who could not decide between soccer and swimming. What does on the fence mean? Then put your meaning back in the sentence.'",
+      "lookFor": "Unable to decide, with the comparison to Ana named as the clue (similar to), and a reread with the meaning in place that still makes sense.",
+      "ifNotYet": "Ask, 'Ben is similar to Ana. What was Ana's problem?' Then have your child read the sentence with their guess in place of on the fence.",
+      "standards": ["L.5.4.a"],
+      "milestone": "Secure: a fitting meaning from the comparison, tested in the sentence, with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-l02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Context clues: cause and effect and comparisons",
+        "instructions_parent": "Read each sentence aloud with your child. On the line they write what the word or phrase means and the kind of clue: cause and effect, comparison or contrast. For problem 10 they need a book they are reading.",
+        "items": [
+          {"type": "problem", "text": "Since the documentary about tax rules was so tedious, half the family fell asleep on the couch. What does tedious mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Like a hummingbird darting from flower to flower, the toddler flitted from toy to toy. What does flitted mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Unlike the flimsy paper plates, the metal camping plates never bent or tore. What does flimsy mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The puppy was so mischievous that we had to hide our shoes, our socks and the TV remote. What does mischievous mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Grandma Rosa's second batch of empanadas was just as delectable as the first, and both plates were empty in ten minutes. What does delectable mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "After the six-mile hike, the scouts were famished; as a result, they ate every sandwich in the cooler. What does famished mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Most of the class was eager to start the science fair project; however, Kwame was reluctant and kept finding reasons to wait. What does reluctant mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The library was so quiet that you could hear a pin drop. What does you could hear a pin drop mean, and what clue helped?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write your own sentence that gives a contrast clue for the word ancient.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Find a new word in your own book with a cause-and-effect or comparison clue. Copy the sentence, underline the signal word, name the clue and write your guess.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Some clues come from how ideas connect. A cause-and-effect clue tells why or what happened next. A comparison clue tells what a word is like, or unlike.", "show": {"text": "Cause and effect: because, so, since, as a result. Comparison: like, similar to, just as. Contrast: unlike, but, however, instead of."}},
+      {
+        "type": "choose",
+        "say": "Because the town had almost no rain for four months, there was a drought, and the farmers' crops dried up. What is a drought?",
+        "options": [{"text": "a long time with little or no rain"}, {"text": "a big flood after a storm"}, {"text": "a cold spell with lots of snow"}],
+        "answer": 0,
+        "hints": ["Find the signal word because. What caused the drought?", "No rain for months made the crops dry up. Which choice matches that cause?"],
+        "praise": "Yes. The cause told you what a drought is. That's a cause-and-effect clue."
+      },
+      {
+        "type": "choose",
+        "say": "Leo is frugal, just like his grandmother, who saves every rubber band and never buys anything she does not need. What does frugal mean?",
+        "options": [{"text": "careless with money"}, {"text": "careful not to waste money or things"}, {"text": "happy to give things away"}],
+        "answer": 1,
+        "hints": ["The words just like compare Leo to someone. Who is it?", "Grandma saves rubber bands and buys only what she needs. What is she careful about?"],
+        "praise": "Right. The comparison to Grandma showed you what frugal means."
+      },
+      {
+        "type": "choose",
+        "say": "Unlike her chatty older brother, Maya was taciturn at family dinners. What does taciturn mean?",
+        "options": [{"text": "loud and funny"}, {"text": "hungry and in a hurry"}, {"text": "quiet, saying very little"}],
+        "answer": 2,
+        "hints": ["The signal word unlike tells you Maya is the opposite of someone. Who?", "Her brother is chatty. What is the opposite of chatty?"],
+        "praise": "Yes. Unlike told you to look for the opposite. That's a contrast clue."
+      },
+      {
+        "type": "sort",
+        "say": "What kind of clue does each sentence give for the new word? Sort them.",
+        "bins": [{"text": "Cause and effect"}, {"text": "Comparison"}, {"text": "Contrast"}],
+        "items": [
+          {"text": "The old bridge was unstable, so the city closed it until workers could make it safe.", "bin": 0},
+          {"text": "After the long hike, the puppy was lethargic, so it slept the whole afternoon.", "bin": 0},
+          {"text": "Like a deck of cards, the new music player was compact enough to slip into a pocket.", "bin": 1},
+          {"text": "Just as a squirrel hoards nuts for winter, my sister hoards her Halloween candy for months.", "bin": 1},
+          {"text": "Our old car was sluggish on hills, but the new one zooms right up them.", "bin": 2},
+          {"text": "Instead of being timid on the first day, the new goalie was bold and shouted directions to everyone.", "bin": 2}
+        ],
+        "hints": ["Look for the signal words: so or because, like or just as, but or unlike or instead of.", "Does the sentence tell what happened because of the word, what the word is like, or what it is the opposite of?"],
+        "praise": "Great sorting. You can name the kind of clue, not just find it."
+      },
+      {
+        "type": "choose",
+        "say": "The medicine alleviated Sam's headache, so he was able to finish his soccer game. What does alleviated mean?",
+        "options": [{"text": "made worse"}, {"text": "caused"}, {"text": "made less painful"}],
+        "answer": 2,
+        "hints": ["What happened because of the medicine? Look after the word so.", "Sam could finish the game. Did his headache get better or worse?"],
+        "praise": "Right. The effect, finishing the game, showed the headache got better."
+      },
+      {
+        "type": "choose",
+        "say": "Read: The trail was icy and treacherous; consequently, the rangers closed it for the day. Which word signals a cause and effect?",
+        "options": [{"text": "consequently"}, {"text": "icy"}, {"text": "for the day"}],
+        "answer": 0,
+        "hints": ["Which word means as a result?", "The trail was dangerous, and that is why the rangers closed it. Which word links the why to the result?"],
+        "praise": "Yes. Consequently means as a result, so it signals cause and effect."
+      },
+      {
+        "type": "choose",
+        "say": "My cousin's room is chaotic, unlike my room, where everything is in its place. What does chaotic mean?",
+        "options": [{"text": "very small"}, {"text": "very messy and disorganized"}, {"text": "neat and tidy"}],
+        "answer": 1,
+        "hints": ["Find unlike. The cousin's room is the opposite of whose room?", "In my room everything is in its place. What is the opposite of that?"],
+        "praise": "Right. The contrast told you chaotic is the opposite of neat."
+      },
+      {
+        "type": "choose",
+        "say": "The coach told us to pace ourselves, because a runner who starts too fast runs out of energy before the finish line. What does pace ourselves mean?",
+        "options": [{"text": "run as fast as we can from the start"}, {"text": "stop and rest every few minutes"}, {"text": "use our energy carefully so it lasts"}],
+        "answer": 2,
+        "hints": ["Read the part after because. What happens to a runner who starts too fast?", "If starting too fast is the problem, what is the coach asking the runners to do instead?"],
+        "praise": "Yes. You used a cause-and-effect clue to explain a whole phrase."
+      },
+      {"type": "done", "say": "You used causes, effects and comparisons to unlock new words!", "offscreen": "In your next read-aloud, stop at one new word. Your child finds the signal word, names the clue kind and tests the meaning in the sentence."}
+    ]
+  }
+}

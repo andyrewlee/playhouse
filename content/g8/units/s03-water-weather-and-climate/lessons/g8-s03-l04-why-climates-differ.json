@@ -1,0 +1,117 @@
+{
+  "id": "g8-s03-l04",
+  "order": 4,
+  "title": "Why climates differ",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-ESS2-6"],
+  "objective": "Your child measures how sand and water warm and cool under the same lamp, then solves puzzles about pairs of places that ought to match and don't. They use latitude, height, the sea and mountains in the wind to explain the climate of any place on the map.",
+  "objectiveChild": "I can explain why two places have different climates, even when they get the same sunlight.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "Two identical cups or small bowls",
+    "Dry sand or soil, and water",
+    "A desk lamp or a sunny windowsill",
+    "A kitchen thermometer and a timer",
+    "A world map or globe",
+    "Graph paper and colored pencils"
+  ],
+  "vocabulary": [
+    { "word": "climate", "meaning": "The usual weather of a place, averaged over about 30 years." },
+    { "word": "latitude", "meaning": "How far a place is from the equator, measured in degrees." },
+    { "word": "elevation", "meaning": "How high a place is above the level of the sea." },
+    { "word": "rain shadow", "meaning": "The dry land behind mountains that have taken the rain out of the wind." }
+  ],
+  "prerequisites": ["g8-s03-l03"],
+  "checks": [
+    {
+      "id": "g8-s03-l04-c1",
+      "prompt": "Pick a city on the map that your child hasn't studied. Say: 'Predict its summers, its winters and its rain. Give me a cause for each one.'",
+      "lookFor": "Uses latitude, height, distance from the sea, and mountains in the wind where they apply, with a reason for each prediction. Then compares it with the real climate.",
+      "ifNotYet": "Write the four causes on a card. Go through them out loud for one new city a day, starting with places on a coast.",
+      "standards": ["MS-ESS2-6"],
+      "milestone": "Explains regional climates with latitude, height, oceans and winds."
+    },
+    {
+      "id": "g8-s03-l04-c2",
+      "prompt": "Say: 'Wind from the sea blows toward a mountain range. Follow the air over the top and tell me what happens on each side, and why.'",
+      "lookFor": "Damp air rises, cools and drops rain on the first side. It sinks, warms and dries on the far side, which is in a rain shadow.",
+      "ifNotYet": "Push a wet sponge up a sloping book, squeezing it at each step. Say what the air is doing at each step, then draw it.",
+      "standards": ["MS-ESS2-6"],
+      "milestone": "Explains regional climates with latitude, height, oceans and winds."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-s03-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Why climates differ",
+        "instructions_parent": "A world map is fine, but no notes. In 7, look for a reply that explains, not only disagrees. In 8, look for a reason about each of the three places.",
+        "items": [
+          { "type": "problem", "text": "What is the difference between weather and climate?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name four things that affect the climate of a place.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Sand and water sit side by side in the sun. Which one warms up faster? Which one cools down faster in the shade?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Two towns are the same distance from the equator. One is on a coast with wind from the sea, and the other is in the middle of a continent. Which one has the bigger difference between summer and winter? Why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a mountain range, a damp wind and the rain. Label the wet side and the rain shadow.", "answer": "space", "space": 1.7 },
+          { "type": "problem", "text": "A mountain town near the equator has a yearly average of 55 degrees Fahrenheit. A town on the coast below it averages 80. Explain.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Ava says, \"It snowed in April, so the climate must be getting colder.\" What would you say to her?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A company wants to build a huge greenhouse that needs mild winters, cool summers and plenty of rain. Would you choose the middle of a continent, the windy side of coastal mountains, or the land behind them? Give your reasons.", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Same sun, same distance from the equator, different climate. Why?", "show": [{ "text": "San Francisco" }, { "text": "Wichita" }] },
+      {
+        "type": "sort",
+        "say": "Weather or climate?",
+        "bins": [{ "text": "Weather" }, { "text": "Climate" }],
+        "items": [
+          { "text": "It is raining in Miami today", "bin": 0 },
+          { "text": "Miami usually has wet summers", "bin": 1 },
+          { "text": "A cold week in May", "bin": 0 },
+          { "text": "Deserts get little rain, year after year", "bin": 1 }
+        ],
+        "hints": ["Is it about now, or about what usually happens?", "Climate is an average over about 30 years."]
+      },
+      {
+        "type": "choose",
+        "say": "Sand and water sit under the same lamp. Which one heats up faster?",
+        "options": [{ "text": "the sand" }, { "text": "the water" }, { "text": "both the same" }],
+        "answer": 0,
+        "hints": ["Think of bare feet on a hot beach, and then in the sea.", "Water takes a lot of heat to warm up."]
+      },
+      {
+        "type": "choose",
+        "say": "Which city has the biggest difference between summer and winter?",
+        "options": [{ "text": "one on the equator" }, { "text": "one on a coast with sea winds" }, { "text": "one in the middle of Canada" }],
+        "answer": 2,
+        "hints": ["Which one has no sea to even things out?", "Land heats and cools fast, and far from the equator the seasons are strong."]
+      },
+      {
+        "type": "order",
+        "say": "Damp wind meets a mountain. Put the steps in order.",
+        "items": [{ "text": "air is pushed up the slope" }, { "text": "the air cools" }, { "text": "rain falls on that side" }, { "text": "dry air sinks down the far side" }],
+        "hints": ["What does the mountain make the air do first?", "The rain falls before the air gets over the top."]
+      },
+      {
+        "type": "choose",
+        "say": "Quito is on the equator but feels like spring all year. Why?",
+        "options": [{ "text": "It is beside a cold sea" }, { "text": "It is very high up" }, { "text": "It gets no sunlight" }],
+        "answer": 1,
+        "hints": ["Which of the four causes hasn't been used?", "The city is over 9,000 feet above the sea."]
+      },
+      {
+        "type": "choose",
+        "say": "The wind blows from the west over a mountain range. Where would you find a desert?",
+        "options": [{ "text": "on the west side" }, { "text": "at the top" }, { "text": "on the east side" }],
+        "answer": 2,
+        "hints": ["Which side does the damp air reach first?", "The rain shadow is on the far side from the wind."]
+      },
+      { "type": "done", "say": "You can guess a climate from a map.", "offscreen": "Find your town on a map. Which of the four causes matter most there?" }
+    ]
+  }
+}

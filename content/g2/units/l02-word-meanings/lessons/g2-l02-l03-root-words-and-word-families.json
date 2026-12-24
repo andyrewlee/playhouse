@@ -1,0 +1,126 @@
+{
+  "id": "g2-l02-l03",
+  "order": 3,
+  "title": "Root words and word families",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.2.4.c"],
+  "objective": "Your child uses a root word they know as a clue to the meaning of a new word built on the same root, such as add, addition and additional, or help, helper, helpful and helpless. Your child finds the root inside the longer word, says what the root means, then uses the rest of the word and the sentence to work out the new meaning.",
+  "objectiveChild": "I can find a word I know inside a longer word and use it to figure out what the longer word means.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "Building bricks or blocks",
+    "Masking tape or small sticky notes",
+    "20 index cards",
+    "A marker",
+    "4 envelopes",
+    "Paper",
+    "Crayons",
+    "A pencil",
+    "Cereal boxes and other packages from home"
+  ],
+  "vocabulary": [
+    {"word": "root word", "meaning": "The main word inside a longer word, like add inside addition."},
+    {"word": "word family", "meaning": "A group of words built on the same root, like help, helper, helpful and helpless."},
+    {"word": "addition", "meaning": "Adding numbers, or something that is added."},
+    {"word": "additional", "meaning": "Extra, added on: two additional chairs are two more chairs."},
+    {"word": "-less", "meaning": "An ending that means without: careless is without care."}
+  ],
+  "prerequisites": ["g2-l02-l02", "g2-f02-l03"],
+  "checks": [
+    {
+      "id": "g2-l02-l03-c1",
+      "prompt": "Write actor and action. Say: 'What root word do these share? What do you think an actor is?'",
+      "lookFor": "act; a person who acts, for example in a play or a movie.",
+      "ifNotYet": "Play Word family folders for a few days with one family at a time, starting with families whose root does not change spelling (help, play, paint).",
+      "standards": ["L.2.4.c"],
+      "milestone": "Secure: names the root and uses it to explain the new word, with no hint."
+    },
+    {
+      "id": "g2-l02-l03-c2",
+      "prompt": "Say: 'We need additional plates because more friends came. What does additional mean? What root word helped you?'",
+      "lookFor": "Extra or more, with the root add.",
+      "ifNotYet": "Make a word web for add (adding, added, addition, additional) and use each word in a sentence together, one a day.",
+      "standards": ["L.2.4.c"],
+      "milestone": "Secure: the right meaning and the root, with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-l02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Root words and word families",
+        "instructions_parent": "Read each question aloud, or let your child read it. Your child writes or circles each answer, saying the root word out loud first.",
+        "items": [
+          {"type": "problem", "text": "Kwame wants to be a teacher someday. What is the root word in **teacher**? ______", "answer": "none"},
+          {"type": "problem", "text": "Mei painted a colorful kite for the park. What is the root word in **colorful**? ______", "answer": "none"},
+          {"type": "problem", "text": "What does **careless** mean? What is its root?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "You know the word build. What is a **builder**?", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Which word is in the same family as **kind**?", "choices": ["kindness", "kitchen"]},
+          {"type": "problem", "text": "The math page had an additional problem at the bottom. What does **additional** mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "You know the word farm. What do you think a **farmer** does?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Sort into two families: thankful, darkness, thanking, darken, thankless, darkest.", "answer": "none", "visual": {"kind": "table", "rows": [["thank family", "dark family"], ["", ""], ["", ""], ["", ""]], "min_cell": 2.4}},
+          {"type": "problem", "text": "Name three words in the **snow** family.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Farah's puppy was fearless and ran right up to the big horse. What does **fearless** mean? How did the root help?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A root word is the main word inside a longer word. Add is the root of addition and additional.", "show": {"text": "add: addition, additional"}},
+      {
+        "type": "choose",
+        "say": "What is the root word in helpful?",
+        "options": [{"text": "ful"}, {"text": "help"}, {"text": "he"}],
+        "answer": 1,
+        "hints": ["Cover the ending. What word is left?", "Ful is an ending. What do you do when you help?"]
+      },
+      {
+        "type": "choose",
+        "say": "You know the word paint. What is a painter?",
+        "options": [{"text": "a person who paints"}, {"text": "a can of paint"}, {"text": "a wall with paint on it"}],
+        "answer": 0,
+        "hints": ["What is the root word in painter?", "A teacher is a person who teaches. So a painter is..."]
+      },
+      {
+        "type": "choose",
+        "say": "We ran out of paper, so we need additional sheets. What does additional mean?",
+        "options": [{"text": "fewer"}, {"text": "wet"}, {"text": "extra, more"}],
+        "answer": 2,
+        "hints": ["What root word is inside additional?", "If you add paper, do you have more or fewer sheets?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word is in the same family as act?",
+        "options": [{"text": "apple"}, {"text": "actor"}, {"text": "ant"}],
+        "answer": 1,
+        "hints": ["Which word has act inside it?", "A person who acts in a play is called an..."]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the words into two families: the play family and the sleep family.",
+        "bins": [{"text": "play"}, {"text": "sleep"}],
+        "items": [{"text": "player", "bin": 0}, {"text": "sleepy", "bin": 1}, {"text": "playful", "bin": 0}, {"text": "asleep", "bin": 1}, {"text": "replay", "bin": 0}, {"text": "sleepless", "bin": 1}],
+        "hints": ["Look for play or sleep inside each word.", "Sleepless has sleep inside it. Replay has play inside it."]
+      },
+      {
+        "type": "choose",
+        "say": "The storm was so loud that Juno was sleepless all night. What does sleepless mean?",
+        "options": [{"text": "without sleep"}, {"text": "very sleepy"}, {"text": "sleeping a lot"}],
+        "answer": 0,
+        "hints": ["The ending less means without. What is the root word?", "Could Juno sleep with a loud storm outside?"]
+      },
+      {
+        "type": "choose",
+        "say": "You know the word friend. What does friendship mean?",
+        "options": [{"text": "a ship full of friends"}, {"text": "a new friend"}, {"text": "being friends with someone"}],
+        "answer": 2,
+        "hints": ["Friendship is one word, not a boat. What is its root word?", "Two people who play and help each other every day have a..."]
+      },
+      {"type": "done", "say": "You found root words hiding inside longer words!", "offscreen": "Word family hunt: pick one root, like play, and find as many family words as you can in books and around the house."}
+    ]
+  }
+}

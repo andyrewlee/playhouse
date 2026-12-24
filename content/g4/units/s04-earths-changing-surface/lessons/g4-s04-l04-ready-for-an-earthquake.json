@@ -1,0 +1,321 @@
+{
+  "id": "g4-s04-l04",
+  "order": 4,
+  "title": "Ready for an earthquake",
+  "strand": "science",
+  "domain": "Science",
+  "standards": [
+    "4-ESS3-2"
+  ],
+  "objective": "Your child tests towers on a shake table, changes one thing to improve a design, and compares different ways to protect people from an earthquake.",
+  "objectiveChild": "I can test and compare ways to keep people safe in an earthquake.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "A baking tray with a rim, and a smaller tray or stiff cardboard that fits inside",
+    "About 15 marbles of one size",
+    "A packet of dry spaghetti",
+    "A bag of mini marshmallows, or clay",
+    "Tape, 4 coins, a piece of card and a ruler",
+    "A timer",
+    "A sturdy table to shelter under",
+    "Sticky notes, paper and a pencil"
+  ],
+  "vocabulary": [
+    {
+      "word": "hazard",
+      "meaning": "Something that could cause harm."
+    },
+    {
+      "word": "brace",
+      "meaning": "A slanted piece that stops a frame from leaning."
+    },
+    {
+      "word": "solution",
+      "meaning": "A way to solve a problem."
+    },
+    {
+      "word": "early warning",
+      "meaning": "An alert that arrives before the strongest shaking."
+    },
+    {
+      "word": "drill",
+      "meaning": "Practice for an emergency."
+    }
+  ],
+  "prerequisites": [
+    "g4-s04-l03",
+    "g4-s02-l01"
+  ],
+  "checks": [
+    {
+      "id": "g4-s04-l04-c1",
+      "prompt": "Say: 'Here are two ideas for a school near a line of earthquakes: put braces in the walls, or practice drop, cover and hold on every month. Compare them. What does each one do, and what can't it do?'",
+      "lookFor": "Braces help the building stand but don't stop things falling inside. Drills protect people's heads and bodies and cost little, but can't hold up a building. Says that both together are better, or chooses one with a reason.",
+      "ifNotYet": "Fill in one row at a time: 'What does it protect? What does it cost? What can't it do?' Start with the drill, because your child has done it.",
+      "standards": [
+        "4-ESS3-2"
+      ],
+      "milestone": "Compares ways to protect people from earthquakes, floods, volcanoes or tsunamis."
+    },
+    {
+      "id": "g4-s04-l04-c2",
+      "prompt": "Give your child a square made of spaghetti and marshmallows. Say: 'Make this better at standing up to shaking. How will you prove that yours is better than the old one?'",
+      "lookFor": "Adds a diagonal to make triangles. Gives both the same shake for the same time, with only that one change, and compares what happens.",
+      "ifNotYet": "Push on the corner of a square and a triangle again. Then ask 'If I shake yours gently and mine hard, is that fair?'",
+      "standards": [
+        "4-ESS3-2"
+      ],
+      "milestone": "Compares ways to protect people from earthquakes, floods, volcanoes or tsunamis."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g4-s04-l04.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Ready for an earthquake",
+        "instructions_parent": "In 6 and 8, many answers are right. Look for a clear choice with a reason.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "What are the three things to do when the ground starts to shake?",
+            "answer": "lines",
+            "lines": 1
+          },
+          {
+            "type": "problem",
+            "text": "Why does a triangle make a building stronger than a square does?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "How can a warning reach people before the strongest shaking does?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Here are Tomas's results. All the towers were the same height and got the same shake. Which design worked best, and how do you know?",
+            "answer": "lines",
+            "lines": 2,
+            "visual": {
+              "kind": "table",
+              "header": true,
+              "rows": [
+                [
+                  "Tower",
+                  "Time before it fell"
+                ],
+                [
+                  "no braces",
+                  "6 seconds"
+                ],
+                [
+                  "braces on the top story",
+                  "9 seconds"
+                ],
+                [
+                  "braces on the bottom story",
+                  "20 seconds"
+                ],
+                [
+                  "braces on both stories",
+                  "45 seconds"
+                ]
+              ]
+            }
+          },
+          {
+            "type": "problem",
+            "text": "Tomas also wants to know if taller towers fall sooner. What should he change, and what should he keep the same?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Compare two solutions: strapping shelves to the wall, and an early warning system. Tell one good thing about each, and one thing it can't do.",
+            "answer": "lines",
+            "lines": 4
+          },
+          {
+            "type": "problem",
+            "text": "June says, \"If I feel an earthquake, I'll run outside right away.\" What would you tell her, and why?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Draw a room with three dangers in an earthquake. Then show how you'd fix each one.",
+            "answer": "space",
+            "space": 2
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "We can't stop earthquakes, but we can get ready. Let's think like engineers.",
+        "show": [
+          {
+            "text": "build"
+          },
+          {
+            "text": "warn"
+          },
+          {
+            "text": "practice"
+          }
+        ]
+      },
+      {
+        "type": "order",
+        "say": "The ground starts to shake. What do you do? Put it in order.",
+        "items": [
+          {
+            "text": "Drop to your hands and knees"
+          },
+          {
+            "text": "Cover your head under a sturdy table"
+          },
+          {
+            "text": "Hold on until the shaking stops"
+          }
+        ],
+        "hints": [
+          "Three words: drop, cover, hold on.",
+          "Get low first, before you can be knocked over."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which change will best stop a square frame from leaning?",
+        "options": [
+          {
+            "text": "Paint it"
+          },
+          {
+            "text": "Add a slanted brace"
+          },
+          {
+            "text": "Make it taller"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Which shape didn't lean when you pushed it?",
+          "A slanted piece turns a square into triangles."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "What kind of help is each one?",
+        "bins": [
+          {
+            "text": "Stops damage to things or buildings"
+          },
+          {
+            "text": "Helps people act in time"
+          }
+        ],
+        "items": [
+          {
+            "text": "a strap on a bookcase",
+            "bin": 0
+          },
+          {
+            "text": "an alert on a phone",
+            "bin": 1
+          },
+          {
+            "text": "a braced wall",
+            "bin": 0
+          },
+          {
+            "text": "a drill at school",
+            "bin": 1
+          },
+          {
+            "text": "a building on springy pads",
+            "bin": 0
+          }
+        ],
+        "hints": [
+          "Does it hold something up, or tell or teach somebody?",
+          "Straps, braces and pads work even when nobody is home."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How can a warning arrive before the strong shaking?",
+        "options": [
+          {
+            "text": "Its signal travels faster than the shaking"
+          },
+          {
+            "text": "Scientists knew the day"
+          },
+          {
+            "text": "The shaking waits"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "What happened on the shore before the trains felt anything?",
+          "A signal in a wire is much faster than waves in the ground."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You want to test if a wide base helps. What is a fair test?",
+        "options": [
+          {
+            "text": "A wide tower with a gentle shake, a narrow one with a hard shake"
+          },
+          {
+            "text": "A wide tall tower and a narrow short one"
+          },
+          {
+            "text": "A wide and a narrow tower, same height, same shake"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "How many things should be different?",
+          "Only the width should change."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A town has straps on every shelf. What can the straps not do?",
+        "options": [
+          {
+            "text": "Stop a shelf from falling over"
+          },
+          {
+            "text": "Keep a weak wall from cracking"
+          },
+          {
+            "text": "Work at night"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "What are the straps holding?",
+          "A strap holds the shelf to the wall. What if the wall is the problem?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You're ready, and you can help others get ready!",
+        "offscreen": "Show your family the safest spot in each room. Then practice drop, cover and hold on together."
+      }
+    ]
+  }
+}

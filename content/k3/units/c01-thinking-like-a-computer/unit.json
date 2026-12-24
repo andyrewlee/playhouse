@@ -1,0 +1,281 @@
+{
+  "id": "k3-c01",
+  "number": 29,
+  "title": "Thinking Like a Computer",
+  "theme": "Extra: Computer Science and AI",
+  "weeks": [17, 18, 19, 20, 21, 22, 23, 24, 25],
+  "lessons": [
+    "k3-c01-l01",
+    "k3-c01-l02",
+    "k3-c01-l03",
+    "k3-c01-l04",
+    "k3-c01-l05",
+    "k3-c01-l06",
+    "k3-c01-l07",
+    "k3-c01-l08"
+  ],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "k3-c01-check-01",
+      "prompt": "Put the teddy on the floor 2 big steps in front of you and 1 step to the side. Give your child the arrow cards. 'I'm the robot. Make a program with the arrow cards to get me to the teddy.' Follow the cards exactly.",
+      "lookFor": "For example: forward, forward, then a turn or a step toward the teddy. Any program that gets there counts.",
+      "ifNotYet": "Revisit k3-c01-l01, k3-c01-l02, k3-c01-l03, k3-c01-l07. Play: Robot grown-up: your child lays homemade arrow cards on the floor and you walk them exactly, including any bug. Repeat and fix: clap or hop patterns where your child says the short program ('jump 3 times'), and the red ball robot game for teaching with examples. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["PK.CS"],
+      "milestone": "Secure (mastered): 9 or more of 11 points, with no item at 0 (about 80%). Developing: 6 to 8 points, or any item at 0. Not yet: fewer than 6 points.",
+      "lessons": [
+        "k3-c01-l01",
+        "k3-c01-l02",
+        "k3-c01-l03",
+        "k3-c01-l04",
+        "k3-c01-l05",
+        "k3-c01-l06",
+        "k3-c01-l07",
+        "k3-c01-l08"
+      ]
+    },
+    {
+      "id": "k3-c01-check-07",
+      "prompt": "'Pretend I'm a robot that has never washed hands. Tell me how to wash my hands, step by step.' Do exactly what they say.",
+      "lookFor": "Turn on the water, wet hands, soap, rub, rinse, dry (any sensible order with 3 or more steps).",
+      "ifNotYet": "Revisit k3-c01-l01. Play: Robot sandwich: your child tells you how to make a snack, and you do exactly what they say. Morning algorithm cards: put 4 picture cards (k3-pr-picture-cards) in order and say each step to a stuffed animal. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["SL.K.6"],
+      "milestone": "Secure (mastered): 4 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 3 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-c01-l01"]
+    },
+    {
+      "id": "k3-c01-check-09",
+      "prompt": "Put a toy on a box, another beside the box and a third behind it. 'Tell the robot where each toy is.'",
+      "lookFor": "On (above) the box, beside (next to) the box, behind the box.",
+      "ifNotYet": "Revisit k3-c01-l02, k3-c01-l03. Play: Hide and tell: hide a toy and give position clues (behind the couch, under the table); then your child gives the clues. Position cards (k3-pr-position-cards): your child places a toy where each card says. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.G.A.1"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-c01-l02", "k3-c01-l03"]
+    },
+    {
+      "id": "k3-c01-check-11",
+      "prompt": "Lay 7 arrow cards in a line. 'How many steps are in this program?'",
+      "lookFor": "7.",
+      "ifNotYet": "Revisit k3-c01-l02, k3-c01-l04. Play: Program length: build programs of 5 to 12 arrow cards and count the steps before you run them. Loop band: 'Repeat 5 times: hop!' with counters (k3-pr-counters) to keep track of each hop. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.B.5"],
+      "milestone": "Secure (mastered): 4 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 3 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-c01-l02", "k3-c01-l04"]
+    },
+    {
+      "id": "k3-c01-check-13",
+      "prompt": "Give 9 small objects, some red and some not red. 'You're a sorting machine. If it is red, it goes here. If not, it goes there.' Then: 'How many in each group?'",
+      "lookFor": "Sorted by the rule, with the right count for each group.",
+      "ifNotYet": "Revisit k3-c01-l05, k3-c01-l06, k3-c01-l07. Play: Sorting machine on sorting mats (k3-pr-sorting-mats): sort by a rule, count each group, say which has more. Picture graph (k3-pr-graph-mat): put objects in columns one per square and ask most and fewest. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.MD.B.3"],
+      "milestone": "Secure (mastered): 4 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 3 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-c01-l05", "k3-c01-l06", "k3-c01-l07"]
+    },
+    {
+      "id": "k3-c01-check-15",
+      "prompt": "'Do star and car rhyme? Do moon and cat rhyme? Do boat and goat rhyme?'",
+      "lookFor": "Yes, no, yes.",
+      "ifNotYet": "Revisit k3-c01-l08. Play: Finish the line: say familiar rhymes and stop before the last word. Rhyme cards (k3-pr-syllable-rhyme-cards): find the pairs that rhyme. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.2.a"],
+      "milestone": "Secure (mastered): 4 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 3 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-c01-l08"]
+    },
+    {
+      "id": "k3-c01-check-17",
+      "prompt": "In a robot voice: 'Beep. Fish can climb trees.' 'Is that true? How could we find out?'",
+      "lookFor": "No; ask a grown-up, look in a book, or look it up together.",
+      "ifNotYet": "Revisit k3-c01-l08. Play: Catch the guessing machine: say silly 'facts' in a robot voice; your child says 'Let's check!' and asks how. Fuzzy robot: give unclear commands ('Put it there') and praise every clarifying question. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["SL.K.3"],
+      "milestone": "Secure (mastered): 4 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 3 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-c01-l08"]
+    },
+    {
+      "id": "k3-c01-check-02",
+      "prompt": "Lay out a program with one wrong arrow (for example forward, forward, back). Follow it and miss the teddy. 'Oops, my program has a bug. Which card is wrong? Fix it.'",
+      "lookFor": "Points to the wrong card and swaps it for the right arrow.",
+      "ifNotYet": "Revisit k3-c01-l01, k3-c01-l02, k3-c01-l03, k3-c01-l07. Play: Robot grown-up: your child lays homemade arrow cards on the floor and you walk them exactly, including any bug. Repeat and fix: clap or hop patterns where your child says the short program ('jump 3 times'), and the red ball robot game for teaching with examples. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["PK.CS"],
+      "milestone": "Secure (mastered): 9 or more of 11 points, with no item at 0 (about 80%). Developing: 6 to 8 points, or any item at 0. Not yet: fewer than 6 points.",
+      "lessons": [
+        "k3-c01-l01",
+        "k3-c01-l02",
+        "k3-c01-l03",
+        "k3-c01-l04",
+        "k3-c01-l05",
+        "k3-c01-l06",
+        "k3-c01-l07",
+        "k3-c01-l08"
+      ]
+    },
+    {
+      "id": "k3-c01-check-08",
+      "prompt": "Stand across the room. 'Give your robot a command: tell me where to walk, loud and clear.'",
+      "lookFor": "For example 'Walk 3 steps to the door!'",
+      "ifNotYet": "Revisit k3-c01-l01. Play: Robot sandwich: your child tells you how to make a snack, and you do exactly what they say. Morning algorithm cards: put 4 picture cards (k3-pr-picture-cards) in order and say each step to a stuffed animal. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["SL.K.6"],
+      "milestone": "Secure (mastered): 4 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 3 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-c01-l01"]
+    },
+    {
+      "id": "k3-c01-check-10",
+      "prompt": "Stand in the middle of the room. Put a toy in front of you and one behind you. 'Which toy can I reach with a forward arrow? Which one is behind me?'",
+      "lookFor": "The one in front of you; the other is behind.",
+      "ifNotYet": "Revisit k3-c01-l02, k3-c01-l03. Play: Hide and tell: hide a toy and give position clues (behind the couch, under the table); then your child gives the clues. Position cards (k3-pr-position-cards): your child places a toy where each card says. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.G.A.1"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-c01-l02", "k3-c01-l03"]
+    },
+    {
+      "id": "k3-c01-check-12",
+      "prompt": "'Here's a program: repeat jump 6 times. Run it and count your jumps out loud.'",
+      "lookFor": "Jumps exactly 6 times, counting 1 to 6.",
+      "ifNotYet": "Revisit k3-c01-l02, k3-c01-l04. Play: Program length: build programs of 5 to 12 arrow cards and count the steps before you run them. Loop band: 'Repeat 5 times: hop!' with counters (k3-pr-counters) to keep track of each hop. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.B.5"],
+      "milestone": "Secure (mastered): 4 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 3 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-c01-l02", "k3-c01-l04"]
+    },
+    {
+      "id": "k3-c01-check-14",
+      "prompt": "Make 3 groups of objects (for example 6 blocks, 3 cars, 8 crayons). 'Which group has the most? Which has the fewest?'",
+      "lookFor": "Crayons the most, cars the fewest.",
+      "ifNotYet": "Revisit k3-c01-l05, k3-c01-l06, k3-c01-l07. Play: Sorting machine on sorting mats (k3-pr-sorting-mats): sort by a rule, count each group, say which has more. Picture graph (k3-pr-graph-mat): put objects in columns one per square and ask most and fewest. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.MD.B.3"],
+      "milestone": "Secure (mastered): 4 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 3 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-c01-l05", "k3-c01-l06", "k3-c01-l07"]
+    },
+    {
+      "id": "k3-c01-check-16",
+      "prompt": "'Twinkle, twinkle, little...' Then: 'Tell me a word that rhymes with star.'",
+      "lookFor": "Star; then a rhyming word such as car, far or jar (made-up rhymes count).",
+      "ifNotYet": "Revisit k3-c01-l08. Play: Finish the line: say familiar rhymes and stop before the last word. Rhyme cards (k3-pr-syllable-rhyme-cards): find the pairs that rhyme. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.2.a"],
+      "milestone": "Secure (mastered): 4 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 3 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-c01-l08"]
+    },
+    {
+      "id": "k3-c01-check-18",
+      "prompt": "Give an unclear robot instruction: 'Go over there and get it.' Wait. 'Did you understand? What could you ask me?'",
+      "lookFor": "'Where?' or 'Get what?'",
+      "ifNotYet": "Revisit k3-c01-l08. Play: Catch the guessing machine: say silly 'facts' in a robot voice; your child says 'Let's check!' and asks how. Fuzzy robot: give unclear commands ('Put it there') and praise every clarifying question. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["SL.K.3"],
+      "milestone": "Secure (mastered): 4 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 3 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-c01-l08"]
+    },
+    {
+      "id": "k3-c01-check-03",
+      "prompt": "Clap 4 times. 'My program was: clap, clap, clap, clap. How could we say it shorter, like a computer?'",
+      "lookFor": "Repeat clap 4 times (or 'clap 4 times').",
+      "ifNotYet": "Revisit k3-c01-l01, k3-c01-l02, k3-c01-l03, k3-c01-l07. Play: Robot grown-up: your child lays homemade arrow cards on the floor and you walk them exactly, including any bug. Repeat and fix: clap or hop patterns where your child says the short program ('jump 3 times'), and the red ball robot game for teaching with examples. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["PK.CS"],
+      "milestone": "Secure (mastered): 9 or more of 11 points, with no item at 0 (about 80%). Developing: 6 to 8 points, or any item at 0. Not yet: fewer than 6 points.",
+      "lessons": [
+        "k3-c01-l01",
+        "k3-c01-l02",
+        "k3-c01-l03",
+        "k3-c01-l04",
+        "k3-c01-l05",
+        "k3-c01-l06",
+        "k3-c01-l07",
+        "k3-c01-l08"
+      ]
+    },
+    {
+      "id": "k3-c01-check-04",
+      "prompt": "'Here's an if-then rule: if I hold up red, you freeze. If I hold up green, you walk.' Hold up green, then red.",
+      "lookFor": "Walks on green, freezes on red.",
+      "ifNotYet": "Revisit k3-c01-l01, k3-c01-l02, k3-c01-l03, k3-c01-l07. Play: Robot grown-up: your child lays homemade arrow cards on the floor and you walk them exactly, including any bug. Repeat and fix: clap or hop patterns where your child says the short program ('jump 3 times'), and the red ball robot game for teaching with examples. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["PK.CS"],
+      "milestone": "Secure (mastered): 9 or more of 11 points, with no item at 0 (about 80%). Developing: 6 to 8 points, or any item at 0. Not yet: fewer than 6 points.",
+      "lessons": [
+        "k3-c01-l01",
+        "k3-c01-l02",
+        "k3-c01-l03",
+        "k3-c01-l04",
+        "k3-c01-l05",
+        "k3-c01-l06",
+        "k3-c01-l07",
+        "k3-c01-l08"
+      ]
+    },
+    {
+      "id": "k3-c01-check-05",
+      "prompt": "Put an apple (fruit) and a toy car (toy) as examples. In a robot voice: 'Beep. A red ball is red and round like the apple, so it is fruit!' 'Is the robot right? How could we help it?'",
+      "lookFor": "No, a ball is a toy. Show the robot the ball goes with the toys.",
+      "ifNotYet": "Revisit k3-c01-l01, k3-c01-l02, k3-c01-l03, k3-c01-l07. Play: Robot grown-up: your child lays homemade arrow cards on the floor and you walk them exactly, including any bug. Repeat and fix: clap or hop patterns where your child says the short program ('jump 3 times'), and the red ball robot game for teaching with examples. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["PK.CS"],
+      "milestone": "Secure (mastered): 9 or more of 11 points, with no item at 0 (about 80%). Developing: 6 to 8 points, or any item at 0. Not yet: fewer than 6 points.",
+      "lessons": [
+        "k3-c01-l01",
+        "k3-c01-l02",
+        "k3-c01-l03",
+        "k3-c01-l04",
+        "k3-c01-l05",
+        "k3-c01-l06",
+        "k3-c01-l07",
+        "k3-c01-l08"
+      ]
+    },
+    {
+      "id": "k3-c01-check-06",
+      "prompt": "'Is a computer always right?' Then: 'Is a talking computer alive?'",
+      "lookFor": "No, computers can make mistakes, so we check. No, it is a machine.",
+      "ifNotYet": "Revisit k3-c01-l01, k3-c01-l02, k3-c01-l03, k3-c01-l07. Play: Robot grown-up: your child lays homemade arrow cards on the floor and you walk them exactly, including any bug. Repeat and fix: clap or hop patterns where your child says the short program ('jump 3 times'), and the red ball robot game for teaching with examples. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["PK.CS"],
+      "milestone": "Secure (mastered): 9 or more of 11 points, with no item at 0 (about 80%). Developing: 6 to 8 points, or any item at 0. Not yet: fewer than 6 points.",
+      "lessons": [
+        "k3-c01-l01",
+        "k3-c01-l02",
+        "k3-c01-l03",
+        "k3-c01-l04",
+        "k3-c01-l05",
+        "k3-c01-l06",
+        "k3-c01-l07",
+        "k3-c01-l08"
+      ]
+    },
+    {
+      "id": "k3-c01-check-m1",
+      "prompt": "Put the teddy behind a box. 'Make a program with arrow cards to get the robot (that's me) to the teddy.' Run it. Then give your child 5 blocks: 'New rule. If a block is red, put it on the box. If not, put it beside the box.'",
+      "lookFor": "A program that reaches the teddy; red blocks on the box, the others beside it. Does your child test and fix the program if it misses?",
+      "ifNotYet": "Revisit k3-c01-l01, k3-c01-l02, k3-c01-l03, k3-c01-l04, k3-c01-l05, k3-c01-l06, k3-c01-l07, k3-c01-l08. Play: Robot errands: your child programs you with arrows to fetch a toy, then gives you an if-then rule for putting it away. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["PK.CS", "K.G.A.1", "K.MD.B.3"],
+      "lessons": [
+        "k3-c01-l01",
+        "k3-c01-l02",
+        "k3-c01-l03",
+        "k3-c01-l04",
+        "k3-c01-l05",
+        "k3-c01-l06",
+        "k3-c01-l07",
+        "k3-c01-l08"
+      ]
+    },
+    {
+      "id": "k3-c01-check-m2",
+      "prompt": "'You're a rhyme machine. I'll say words. If a word rhymes with cat, put a counter in this cup. If not, put it in that cup.' Say hat, sun, bat, dog, mat. 'How many are in the rhyme cup?'",
+      "lookFor": "Hat, bat and mat in the rhyme cup; 3. Does your child apply the rule the same way every time, like a machine?",
+      "ifNotYet": "Revisit k3-c01-l01, k3-c01-l02, k3-c01-l03, k3-c01-l04, k3-c01-l05, k3-c01-l06, k3-c01-l07, k3-c01-l08. Play: Sorting machine: take turns making if-then rules (rhymes, colors, sizes) and count what lands in each pile. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["PK.CS", "RF.K.2.a", "K.CC.B.5"],
+      "lessons": [
+        "k3-c01-l01",
+        "k3-c01-l02",
+        "k3-c01-l03",
+        "k3-c01-l04",
+        "k3-c01-l05",
+        "k3-c01-l06",
+        "k3-c01-l07",
+        "k3-c01-l08"
+      ]
+    }
+  ],
+  "manipulativePdfs": [
+    "printables/pdf/k3-pr-position-cards.pdf",
+    "printables/pdf/k3-pr-counters.pdf",
+    "printables/pdf/k3-pr-sorting-mats.pdf",
+    "printables/pdf/k3-pr-graph-mat.pdf",
+    "printables/pdf/k3-pr-syllable-rhyme-cards.pdf"
+  ]
+}

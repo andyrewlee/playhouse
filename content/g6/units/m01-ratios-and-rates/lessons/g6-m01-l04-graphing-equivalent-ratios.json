@@ -1,0 +1,156 @@
+{
+  "id": "g6-m01-l04",
+  "order": 4,
+  "title": "Graphing equivalent ratios",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.RP.A.3.a", "MP4"],
+  "objective": "Your child turns the rows of a ratio table into ordered pairs and plots them on the coordinate plane, with the first quantity on the x-axis and the second on the y-axis. They see that the points of equivalent ratios fall on a straight line through (0, 0), read new equivalent ratios off the line (including the unit rate at x = 1), test whether a point belongs to a ratio, and compare two ratios by which line is steeper.",
+  "objectiveChild": "I can graph the pairs in a ratio table and use the graph to find and compare ratios.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A cut-open cereal box or two sheets of paper taped together",
+    "About 30 coins of one size",
+    "Grid paper",
+    "A ruler",
+    "Colored pencils in two colors",
+    "A stopwatch",
+    "Index cards",
+    "A marker",
+    "A tape measure",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "coordinate plane", "meaning": "A grid with a horizontal x-axis and a vertical y-axis, used to place points by their coordinates."},
+    {"word": "ordered pair", "meaning": "Two numbers in parentheses, (x, y), that tell where a point is: x across first, then y up."},
+    {"word": "origin", "meaning": "The point (0, 0), where the x-axis and the y-axis cross."},
+    {"word": "steeper", "meaning": "Rising faster. A steeper ratio line has more y for each 1 of x."}
+  ],
+  "prerequisites": ["g6-m01-l03", "g5-m10-l04"],
+  "checks": [
+    {
+      "id": "g6-m01-l04-c1",
+      "prompt": "Give your child grid paper. Say: 'A recipe uses 2 cups of rice for every 3 cups of water. Make a table with 4 rows, graph it with rice on the x-axis, and tell me what you notice about the points.'",
+      "lookFor": "The points (2, 3), (4, 6), (6, 9) and (8, 12), or others from the same ratio, plotted with rice across and water up. Your child notices they line up in a straight line that would pass through (0, 0).",
+      "ifNotYet": "Write each table row as an ordered pair before plotting, and say 'across, then up' for each point. Graph one short table a day for a week, then ask again.",
+      "standards": ["6.RP.A.3.a"],
+      "milestone": "All checks right on one day, using the graph to explain."
+    },
+    {
+      "id": "g6-m01-l04-c2",
+      "prompt": "Using the graph from the first check, say: 'Use the line to find how much water goes with 5 cups of rice, and how much with 1 cup of rice. Then tell me if the point (7, 9) belongs to this recipe.'",
+      "lookFor": "7 1/2 cups of water with 5 cups of rice, and 1 1/2 cups with 1 cup of rice (the unit rate), both read where x = 5 and x = 1 meet the line. (7, 9) is not on the line: 7 cups of rice need 10 1/2 cups of water.",
+      "ifNotYet": "Draw a vertical line up from x = 5 with a ruler until it meets the ratio line, then a horizontal line across to the y-axis. Read one new point off a graph each day for a week.",
+      "standards": ["6.RP.A.3.a"],
+      "milestone": "All checks right on one day, using the graph to explain."
+    },
+    {
+      "id": "g6-m01-l04-c3",
+      "prompt": "Draw two lines from (0, 0): one through (2, 6) and one through (2, 4). Say: 'The x-axis is hours and the y-axis is miles walked. Which walker is faster? How does the graph show it, and what is each walker's speed?'",
+      "lookFor": "The walker on the line through (2, 6) is faster: 3 miles per hour, against 2 miles per hour. That line is steeper, so it climbs more miles for each hour.",
+      "ifNotYet": "Put a finger on x = 1 and slide up to each line. Ask 'How many miles has each walker gone after 1 hour?' Compare one pair of lines a day for a week.",
+      "standards": ["6.RP.A.3.a"],
+      "milestone": "All checks right on one day, using the graph to explain."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Graphing equivalent ratios",
+        "instructions_parent": "Problems 1 to 7 all use the ticket price in the box and the grid on this page. Your child needs a ruler and two colored pencils: one color for the fair's line and another for the carnival in problem 7.",
+        "items": [
+          {"type": "info", "title": "For problems 1 to 7", "text": "The county fair sells 4 ride tickets for $6. Tickets go on the x-axis and dollars on the y-axis."},
+          {"type": "problem", "text": "Make a table for 2, 4, 6 and 8 tickets.", "answer": "none", "visual": {"kind": "table", "rows": [["tickets (x)", "2", "4", "6", "8"], ["dollars (y)", "", "", "", ""]], "header": false, "min_cell": 0.7}},
+          {"type": "problem", "text": "Write the rows as ordered pairs.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Plot the points and draw the line. Does it go through (0, 0)? Why?", "answer": "lines", "lines": 1, "visual": {"kind": "coordinate", "size": 18, "label_every": 2}},
+          {"type": "problem", "text": "Use the graph to find the cost of 10 tickets.", "answer": "box"},
+          {"type": "problem", "text": "What is the y-value at x = 1? What does it mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which of these points are on the line: (12, 18), (5, 8), (3, 4 1/2)?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The school carnival sells 3 tickets for $6. Graph its line in a second color. Which line is steeper, and which costs more per ticket?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A ratio line goes through (0, 0) and (5, 10). What is the ratio of y to x, and what is the unit rate?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Ingrid plotted (1, 4), (2, 5) and (3, 6) for a ratio table. Are these equivalent ratios? Explain.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "A recipe uses 1 cup of rice for every 2 cups of water. Its table gives the points (1, 2), (2, 4), (3, 6) and (4, 8). On a graph they line up in a straight line that starts at (0, 0).", "show": [{"text": "(1, 2)"}, {"text": "(2, 4)"}, {"text": "(3, 6)"}, {"text": "(4, 8)"}]},
+      {
+        "type": "choose",
+        "say": "Cups of rice go on the x-axis and cups of water on the y-axis. Which point shows 3 cups of rice with 6 cups of water?",
+        "options": [{"text": "(3, 6)"}, {"text": "(6, 3)"}, {"text": "(3, 9)"}],
+        "answer": 0,
+        "hints": [
+          "In an ordered pair, which comes first, x or y?",
+          "Rice is x. How many cups of rice are there? That number goes first."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which set of points could all come from one table of equivalent ratios?",
+        "options": [{"text": "(1, 3), (2, 4), (3, 5)"}, {"text": "(1, 3), (2, 6), (3, 8)"}, {"text": "(1, 3), (2, 6), (4, 12)"}],
+        "answer": 2,
+        "hints": [
+          "For each set, divide each y by its x. Do you get the same number every time?",
+          "In equivalent ratios, when x doubles, y doubles too. Which set does that all the way through?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "A graph shows 2 cups of flour on the x-axis for every 5 cups of milk on the y-axis. Sort the points: on the line, or not on the line.",
+        "bins": [{"text": "On the line"}, {"text": "Not on the line"}],
+        "items": [
+          {"text": "(4, 10)", "bin": 0},
+          {"text": "(4, 7)", "bin": 1},
+          {"text": "(6, 15)", "bin": 0},
+          {"text": "(5, 2)", "bin": 1},
+          {"text": "(10, 25)", "bin": 0},
+          {"text": "(3, 6)", "bin": 1}
+        ],
+        "hints": [
+          "Is each point a whole number of batches of 2 cups of flour and 5 cups of milk?",
+          "Check each point: is y exactly 2 1/2 times x?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Pat's reading line goes through (4, 12) and Jo's goes through (4, 8). The x-axis is minutes and the y-axis is pages read. Who reads faster?",
+        "options": [{"text": "Jo"}, {"text": "Pat"}, {"text": "They read at the same rate"}],
+        "answer": 1,
+        "hints": [
+          "In the same 4 minutes, who reads more pages?",
+          "Find each unit rate: pages in 1 minute. Whose line is steeper?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A graph shows 2 cups of flour on the x-axis for every 3 cups of milk on the y-axis. The point (6, ?) is on the line. What is the missing y-value?",
+        "options": [{"text": "8"}, {"text": "9"}, {"text": "4"}],
+        "answer": 1,
+        "hints": [
+          "How many times bigger is 6 than 2?",
+          "Multiply the milk, 3 cups, by that same number."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "On a graph of 1 cup of rice on the x-axis for every 2 cups of water on the y-axis, what does the point (1 1/2, 3) mean?",
+        "options": [{"text": "1 1/2 cups of rice go with 3 cups of water."}, {"text": "3 cups of rice go with 1 1/2 cups of water."}, {"text": "It can't be on the line, because 1 1/2 is not a whole number."}],
+        "answer": 0,
+        "hints": [
+          "Which number is x, and which quantity goes on the x-axis?",
+          "Is 3 exactly 2 times 1 1/2? Points between the whole numbers are on the line too."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You graphed ratio tables, read new ratios off the line and compared lines by how steep they are.",
+        "offscreen": "Graph a ratio from your kitchen, such as 2 scoops of mix for every 3 cups of water. Does your line go through (0, 0)? Why?"
+      }
+    ]
+  }
+}

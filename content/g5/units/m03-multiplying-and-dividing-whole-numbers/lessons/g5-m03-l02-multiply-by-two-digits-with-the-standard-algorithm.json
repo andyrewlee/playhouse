@@ -1,0 +1,163 @@
+{
+  "id": "g5-m03-l02",
+  "order": 2,
+  "title": "Multiply by two digits with the standard algorithm",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.NBT.B.5", "MP6"],
+  "objective": "Your child multiplies two-digit and three-digit numbers by a two-digit number with the standard algorithm: one row for the ones digit, one row for the tens digit, then the two rows added. They explain that the second row starts with a 0 because it multiplies by tens, and they match each row to two boxes of an area model.",
+  "objectiveChild": "I can multiply by a two-digit number with the standard algorithm and explain each row.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Two sheets of grid paper",
+    "Scissors",
+    "Two colored pencils",
+    "A pencil",
+    "Plain paper",
+    "A deck of playing cards",
+    "A kitchen timer"
+  ],
+  "vocabulary": [
+    {"word": "factor", "meaning": "A number you multiply. In 46 × 37, the factors are 46 and 37."},
+    {"word": "product", "meaning": "The answer to a multiplication."},
+    {"word": "placeholder zero", "meaning": "A 0 written in the ones place of the second row, because that row multiplies by tens and has no ones."},
+    {"word": "row", "meaning": "One line of the standard algorithm: the first factor times one digit of the second factor."}
+  ],
+  "prerequisites": ["g5-m03-l01", "g4-m05-l04"],
+  "checks": [
+    {
+      "id": "g5-m03-l02-c1",
+      "prompt": "Write 58 × 43. Say: 'Solve it with the standard algorithm. Why does the second row start with a 0?'",
+      "lookFor": "2,494, from the rows 174 and 2,320. Your child says the second row is 58 × 4 tens, which is 232 tens, so it has 0 ones.",
+      "ifNotYet": "Draw the area model for 58 × 43 beside the algorithm and color the two boxes for 58 × 3 in one color and the two boxes for 58 × 40 in another. Match each color to a row. Do one a day for a week, then ask again.",
+      "standards": ["5.NBT.B.5"],
+      "milestone": "Both checks right on one day, without a hint, with each row explained."
+    },
+    {
+      "id": "g5-m03-l02-c2",
+      "prompt": "Say: 'Solve 264 × 35 with the standard algorithm.'",
+      "lookFor": "9,240, from the rows 1,320 and 7,920, with the carried digits for each row kept apart.",
+      "ifNotYet": "Practice one three-digit by two-digit product a day for a week, crossing out the first row's carried digits before starting the second row. Then ask again.",
+      "standards": ["5.NBT.B.5"],
+      "milestone": "Both checks right on one day, without a hint, with each row explained."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m03-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Multiply by two digits with the standard algorithm",
+        "instructions_parent": "Your child solves each problem with the standard algorithm: one row for each digit of the bottom number, then adds the rows. Remind them of the placeholder zero in the second row.",
+        "items": [
+          {"type": "vertical", "numbers": ["  21", "14"], "op": "×", "rows": 3},
+          {"type": "vertical", "numbers": ["  33", "25"], "op": "×", "rows": 3},
+          {"type": "vertical", "numbers": ["    64", "38"], "op": "×", "rows": 3},
+          {"type": "vertical", "numbers": ["    72", "58"], "op": "×", "rows": 3},
+          {"type": "vertical", "numbers": ["    95", "84"], "op": "×", "rows": 3},
+          {"type": "vertical", "numbers": ["   132", "24"], "op": "×", "rows": 3},
+          {"type": "vertical", "numbers": ["    405", "63"], "op": "×", "rows": 3},
+          {"type": "vertical", "numbers": ["    786", "49"], "op": "×", "rows": 3},
+          {"type": "problem", "text": "The Nakamura family farm plants 48 rows of tomato plants with 36 plants in each row. How many plants is that?", "answer": "box", "work": 1.2},
+          {"type": "problem", "text": "Fatima's class filled 52 bags for the food drive with 31 cans in each bag. Fatima multiplied and got 208 cans. Find Fatima's mistake and solve it correctly.", "answer": "lines", "lines": 2, "work": 1.2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "To multiply 46 × 37, multiply 46 by the 7 ones. Then multiply 46 by the 3 tens, so write a 0 in the ones place first. Add the two rows.", "show": [{"text": "46 × 7 = 322"}, {"text": "46 × 30 = 1,380"}, {"text": "322 + 1,380 = 1,702"}]},
+      {
+        "type": "choose",
+        "say": "In 46 × 37, the second row is 46 × 3 tens. Why is there a 0 in the ones place of that row?",
+        "options": [{"text": "The 0 makes the answer look neater"}, {"text": "It multiplies by 30, so it has no ones"}, {"text": "Every second row starts with 1"}],
+        "answer": 1,
+        "hints": [
+          "Is the 3 in 37 worth 3 or 30?",
+          "46 × 3 tens is a number of tens. Can a number of tens have any ones?"
+        ],
+        "praise": "You know the second row is a number of tens."
+      },
+      {
+        "type": "equation",
+        "say": "What is 24 times 13?",
+        "a": 24,
+        "b": 13,
+        "op": "×",
+        "options": [312, 96, 322],
+        "answer": 312,
+        "hints": [
+          "First row: 24 × 3. Second row: 24 × 1 ten. What is each row?",
+          "24 × 3 = 72 and 24 × 10 = 240. Now add the two rows."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 58 times 43?",
+        "a": 58,
+        "b": 43,
+        "op": "×",
+        "options": [2494, 406, 2394],
+        "answer": 2494,
+        "hints": [
+          "First row: 58 × 3. Second row: 58 × 4 tens, with a 0 in the ones place.",
+          "58 × 3 = 174 and 58 × 40 = 2320. Add the rows carefully."
+        ],
+        "praise": "Two rows, one placeholder zero, one careful sum."
+      },
+      {
+        "type": "choose",
+        "say": "Which two rows solve 264 × 35?",
+        "options": [{"text": "1,320 and 792"}, {"text": "1,050 and 7,920"}, {"text": "1,320 and 7,920"}],
+        "answer": 2,
+        "hints": [
+          "The first row is 264 × 5. The second row is 264 × 3 tens.",
+          "264 × 3 tens should end in a 0, and it should be about 30 times 264. Which second row is big enough?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 307 times 26?",
+        "a": 307,
+        "b": 26,
+        "op": "×",
+        "options": [7982, 2456, 7882],
+        "answer": 7982,
+        "hints": [
+          "First row: 307 × 6. Watch the 0 in the tens place of 307.",
+          "Second row: 307 × 2 tens, with a 0 in the ones place. Add 1842 and the second row."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 89 times 76?",
+        "a": 89,
+        "b": 76,
+        "op": "×",
+        "options": [6764, 1157, 6664],
+        "answer": 6764,
+        "hints": [
+          "First row: 89 × 6. What do you get?",
+          "Second row: 89 × 7 tens, so write a 0 first. Then add the rows."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Lee solved 63 × 24 and got 378. What went wrong?",
+        "options": [{"text": "Lee forgot the 0 in the second row"}, {"text": "Lee multiplied 6 × 4 wrong"}, {"text": "Nothing, 378 is right"}],
+        "answer": 0,
+        "hints": [
+          "Estimate: 60 × 20 is 1,200. Could the product be 378?",
+          "The 2 in 24 means 2 tens. What should the second row, 63 × 2 tens, be?"
+        ],
+        "praise": "Your estimate showed something was off, and you found the missing zero."
+      },
+      {
+        "type": "done",
+        "say": "You multiplied by two-digit numbers with two rows and a placeholder zero.",
+        "offscreen": "Count the rows and the seats in one row of a theater, a bus or a classroom picture, and multiply to find all the seats."
+      }
+    ]
+  }
+}

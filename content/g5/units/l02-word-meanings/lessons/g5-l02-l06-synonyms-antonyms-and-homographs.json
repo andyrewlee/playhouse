@@ -1,0 +1,156 @@
+{
+  "id": "g5-l02-l06",
+  "order": 6,
+  "title": "Synonyms, antonyms and homographs",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.5.5.c"],
+  "objective": "Your child uses the relationships between words to understand each word better. Synonyms show shades of meaning (glance, look, stare; slender and scrawny), an antonym nearby explains a new word (narrow and broad), and homographs, words spelled the same with different meanings and sometimes different sounds (the wind blew, wind the string), are read and understood from the sentence around them.",
+  "objectiveChild": "I can use synonyms, antonyms and homographs to understand words and choose the right meaning and sound.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Three cups of water",
+    "Index cards",
+    "A marker",
+    "A long strip of paper for a word line",
+    "Tape",
+    "A timer",
+    "A children's dictionary or student dictionary",
+    "A children's thesaurus, if you have one",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "synonym", "meaning": "A word that means almost the same as another word, such as rapid and swift."},
+    {"word": "antonym", "meaning": "A word that means the opposite of another word, such as generous and selfish."},
+    {"word": "homograph", "meaning": "A word spelled the same as another word but with a different meaning, and sometimes a different sound, such as bow on a gift and bow to the crowd."},
+    {"word": "shades of meaning", "meaning": "The small differences between words that mean almost the same thing, such as annoyed, angry and furious."},
+    {"word": "connotation", "meaning": "The feeling a word gives, good or bad, beyond what it means: slender sounds kind, scrawny does not."},
+    {"word": "novice", "meaning": "A beginner; someone who is new at something."}
+  ],
+  "prerequisites": ["g5-l02-l05", "g5-l02-l03"],
+  "checks": [
+    {
+      "id": "g5-l02-l06-c1",
+      "prompt": "Write: 'The dove dove into the bushes when the cat came near.' Say: 'Read it aloud. What does each dove mean, and how do you say each one?'",
+      "lookFor": "The first dove (DUHV) is a bird; the second (DOHV) means went down fast, headfirst, the past of dive. Your child reads both correctly from the sentence.",
+      "ifNotYet": "Cover the second half and ask, 'Is the first dove a thing or an action?' Then the second. Look both up in the dictionary and read the respellings together.",
+      "standards": ["L.5.5.c"],
+      "milestone": "Secure: both meanings and sounds right from context, with no hint."
+    },
+    {
+      "id": "g5-l02-l06-c2",
+      "prompt": "Say: 'Our coach is an expert, but I'm still a novice at chess. What does novice mean? How did the word expert help?'",
+      "lookFor": "A beginner. Expert and novice are antonyms, joined by but, so a novice is the opposite of an expert.",
+      "ifNotYet": "Ask, 'What is an expert? The word but says the next part is different. So what is the opposite of an expert?' Practice with two more antonym pairs.",
+      "standards": ["L.5.5.c"],
+      "milestone": "Secure: the meaning from the antonym, with no hint."
+    },
+    {
+      "id": "g5-l02-l06-c3",
+      "prompt": "Say: 'Put these in order from least to most: warm, scorching, hot. Then tell me: curious and nosy are synonyms. Which would you use to describe a friend kindly, and why?'",
+      "lookFor": "warm, hot, scorching. Curious, because it sounds like wanting to learn, while nosy sounds like poking into other people's business.",
+      "ifNotYet": "Lay the words on the word line and ask, 'Which would burn your hand?' Then say each synonym in a sentence about a friend and ask which one sounds nicer.",
+      "standards": ["L.5.5.c"],
+      "milestone": "Secure: the right order and a kind word chosen with a reason, with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-l02-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Synonyms, antonyms and homographs",
+        "instructions_parent": "Read each item aloud with your child. They circle or write each answer. For the homographs in 6 to 8 they say each word aloud to you, then write how it sounds and what it means.",
+        "items": [
+          {"type": "choice", "text": "Aiyana was eager to try the high dive, but Hiro was reluctant. Are reluctant and eager synonyms or antonyms?", "choices": ["synonyms", "antonyms"]},
+          {"type": "choice", "text": "The whale skeleton at the museum was gigantic, and the dinosaur beside it was immense. Are gigantic and immense synonyms or antonyms?", "choices": ["synonyms", "antonyms"]},
+          {"type": "problem", "text": "Malik is describing three summer days for his weather report. Put these words in order from least hot to most hot: scorching, warm, hot.", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "A friend asks lots of questions because they love to learn. Which is the kinder word?", "choices": ["curious", "nosy"]},
+          {"type": "problem", "text": "The first trail was easy, but the second one was strenuous. What does strenuous mean?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Elena will record a song for her grandma. The old record at the yard sale skipped. How do you say record in each sentence, and what does it mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Please close the door. Stand close to me. How do you say close in each sentence?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The bass swam under the dock. Dad sings bass in the choir. How do you say bass in each sentence, and what does it mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Unlike the timid kitten, the older cat was bold. What does timid mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write one sentence that uses both meanings of a homograph, like The dove dove into the bushes.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Synonyms mean almost the same. Antonyms mean the opposite. Homographs are spelled the same but mean different things, and some sound different: a bow on a gift, bow to the crowd.", "show": {"text": "Synonyms: rapid, swift. Antonyms: generous, selfish. Homographs: a bow on a gift, bow to the crowd."}},
+      {
+        "type": "choose",
+        "say": "Wind is a homograph. Which sentence uses wind to mean turn or twist something around?",
+        "options": [{"text": "The cold wind blew the leaves across the yard."}, {"text": "Please wind the kite string back onto the stick."}],
+        "answer": 1,
+        "hints": ["In one sentence, wind is moving air. In the other, someone does something with string.", "Which sentence has a person turning something around and around?"],
+        "praise": "Yes. You used the sentence to choose the meaning, and the sound: wind, like find."
+      },
+      {
+        "type": "choose",
+        "say": "The puppy will tear the paper if you leave it on the floor. Which meaning of tear fits?",
+        "options": [{"text": "a drop of water from your eye"}, {"text": "to rip something apart"}],
+        "answer": 1,
+        "hints": ["What would a puppy do to paper on the floor?", "Is tear a thing here, or an action the puppy does?"],
+        "praise": "Right. Here tear is an action, and it sounds like bear."
+      },
+      {
+        "type": "choose",
+        "say": "The old path was narrow, but the new path is broad enough for two bikes side by side. What does broad mean?",
+        "options": [{"text": "wide"}, {"text": "short"}, {"text": "rocky"}],
+        "answer": 0,
+        "hints": ["The word but tells you the new path is different from the old one. How?", "Broad is the opposite of narrow. What is the opposite of narrow?"],
+        "praise": "Yes. The antonym narrow helped you understand broad."
+      },
+      {
+        "type": "order",
+        "say": "Glance, look and stare are synonyms with shades of meaning. Put them in order from the shortest look to the longest look.",
+        "items": [{"text": "glance"}, {"text": "look"}, {"text": "stare"}],
+        "hints": ["Which one is a very quick look?", "Glance is quickest. Which one means looking for a long time without looking away?"],
+        "praise": "Right. Synonyms are close, but each one says something a little different."
+      },
+      {
+        "type": "choose",
+        "say": "Thin, slender and scrawny are synonyms. Which one sounds like a compliment?",
+        "options": [{"text": "slender"}, {"text": "scrawny"}, {"text": "thin"}],
+        "answer": 0,
+        "hints": ["Say each word in a sentence about a person. Which one sounds nicest?", "Scrawny sounds too thin and weak, and thin is plain. Which one sounds graceful?"],
+        "praise": "Yes. Synonyms can give different feelings. Slender sounds kind."
+      },
+      {
+        "type": "sort",
+        "say": "Is each pair synonyms, antonyms or homographs? Sort them.",
+        "bins": [{"text": "Synonyms"}, {"text": "Antonyms"}, {"text": "Homographs"}],
+        "items": [
+          {"text": "brave and courageous", "bin": 0},
+          {"text": "rapid and swift", "bin": 0},
+          {"text": "ancient and modern", "bin": 1},
+          {"text": "generous and selfish", "bin": 1},
+          {"text": "bass, a fish, and bass, a low voice", "bin": 2},
+          {"text": "lead, a metal, and lead, to guide", "bin": 2}
+        ],
+        "hints": ["Synonyms mean almost the same. Antonyms are opposites. Homographs are the same spelling with different meanings.", "For each pair, ask: are the spellings the same? If not, do the words mean the same or the opposite?"],
+        "praise": "Great sorting. You know three ways words can be related."
+      },
+      {
+        "type": "choose",
+        "say": "Read: The desert was dry and empty. A good friend will never desert you. What does desert mean in the second sentence?",
+        "options": [{"text": "a dry, sandy place"}, {"text": "to leave someone alone when they need you"}],
+        "answer": 1,
+        "hints": ["In the second sentence, is desert a place or something a friend does?", "A good friend will never do this to you. Which meaning fits?"],
+        "praise": "Right. In the second sentence it's an action, said dih-ZURT."
+      },
+      {
+        "type": "choose",
+        "say": "The baby slept soundly all night, unlike her restless twin, who tossed and turned until morning. What does restless mean?",
+        "options": [{"text": "unable to stay still or calm"}, {"text": "very sleepy"}, {"text": "happy and quiet"}],
+        "answer": 0,
+        "hints": ["Restless is the opposite of which words about the first baby?", "One baby slept soundly. The other tossed and turned. What is restless?"],
+        "praise": "Yes. Slept soundly and restless are opposites, and each helps explain the other."
+      },
+      {"type": "done", "say": "You used synonyms, antonyms and homographs to understand words better!", "offscreen": "Pick a word at dinner, such as happy. Take turns naming a synonym, an antonym, or a homograph if the word has one."}
+    ]
+  }
+}

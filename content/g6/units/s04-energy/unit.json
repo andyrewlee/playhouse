@@ -1,0 +1,149 @@
+{
+  "id": "g6-s04",
+  "number": 63,
+  "title": "Energy",
+  "theme": "Where is the energy, and where is it going? Measure how speed and mass change the energy of motion, track energy that is stored and passed on, design something that keeps heat in, and find out why some things warm up faster than others.",
+  "lessons": [
+    "g6-s04-l01",
+    "g6-s04-l02",
+    "g6-s04-l03",
+    "g6-s04-l04"
+  ],
+  "guide": [
+    {
+      "heading": "Learn it yourself first",
+      "file": "parent-guide.md",
+      "nest": true
+    },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g6-s04-check-01",
+      "prompt": "Show this table. Speed 1, energy 3. Speed 2, energy 12. Speed 3, energy 27. Speed 4, energy ?. Say: 'What goes in the empty box? What would the graph look like? How do you know?'",
+      "lookFor": "48. The energy is 3 times the speed multiplied by itself. The graph curves upward.",
+      "ifNotYet": "Revisit g6-s04-l01. Build speed squares with coins, three coins on every tile, and count them for speeds 1 to 4.",
+      "standards": [
+        "MS-PS3-1"
+      ],
+      "lessons": [
+        "g6-s04-l01"
+      ]
+    },
+    {
+      "id": "g6-s04-check-02",
+      "prompt": "Show this. Truck A: mass 2, speed 3. Truck B: mass 4, speed 2. Say: 'Which one has more kinetic energy? If each of them could change just one thing to have a lot less, what would you tell them to change?'",
+      "lookFor": "A: 2 × 3 × 3 = 18. B: 4 × 2 × 2 = 16. So A has a little more. Both should slow down, since speed counts twice.",
+      "ifNotYet": "Revisit g6-s04-l01. Play Speed Squares from the activities, and say 'times the speed, times the speed again' as you work.",
+      "standards": [
+        "MS-PS3-1"
+      ],
+      "lessons": [
+        "g6-s04-l01"
+      ]
+    },
+    {
+      "id": "g6-s04-check-03",
+      "prompt": "Say: 'Show me with a drawing how you could store energy with gravity, with magnets and with a rubber band. For each one, what would you do to store more?'",
+      "lookFor": "Lift it higher. Push magnets that repel closer together (or pull ones that attract farther apart). Stretch the band further.",
+      "ifNotYet": "Revisit g6-s04-l02. Do all three by hand and ask each time, 'Which way did you have to work?'",
+      "standards": [
+        "MS-PS3-2"
+      ],
+      "lessons": [
+        "g6-s04-l02"
+      ]
+    },
+    {
+      "id": "g6-s04-check-04",
+      "prompt": "Say: 'A roller coaster car goes from the top of the first hill to the bottom, and then up a second, lower hill. Where is the most stored energy? Where is the most moving energy? Why does the second hill have to be lower?'",
+      "lookFor": "Most stored at the top of the first hill, most moving at the bottom. Some energy goes into warmth and sound on the way, so it can't get back to the same height.",
+      "ifNotYet": "Revisit g6-s04-l02. Draw the two bars, stored and moving, for a swing at three places, and add a small third bar for warmth.",
+      "standards": [
+        "MS-PS3-2"
+      ],
+      "lessons": [
+        "g6-s04-l02"
+      ]
+    },
+    {
+      "id": "g6-s04-check-05",
+      "prompt": "Say: 'A skater glides, drags a foot and stops. My claim is that the energy was destroyed. Argue with me, and use evidence.'",
+      "lookFor": "The energy was passed to the skate, the ground and the air as warmth and sound. Evidence: the noise, a warm brake or warm hands when you rub them.",
+      "ifNotYet": "Revisit g6-s04-l02. Slide a book to a stop ten times, then feel your palms after rubbing them. Say who gave and who got.",
+      "standards": [
+        "MS-PS3-5"
+      ],
+      "lessons": [
+        "g6-s04-l02"
+      ]
+    },
+    {
+      "id": "g6-s04-check-06",
+      "prompt": "Say: 'You have a cardboard box, foil, newspaper and tape. Design something to keep a drink cold at a picnic. Tell me which way the heat goes, and what each part does.'",
+      "lookFor": "Heat goes from the air into the drink. Crumpled newspaper traps air against conduction, a lid or sealed box stops moving air, and foil sends back radiation from the sun.",
+      "ifNotYet": "Revisit g6-s04-l03. Repeat the test with a cold drink in the sleeve, and draw the heat arrows pointing in.",
+      "standards": [
+        "MS-PS3-3"
+      ],
+      "lessons": [
+        "g6-s04-l03"
+      ]
+    },
+    {
+      "id": "g6-s04-check-07",
+      "prompt": "Show this table. All started at 50 °C. After 20 minutes: bare mug 34 °C, foil only 37 °C, crumpled paper and a lid 43 °C. Say: 'Which one works best? Why do you think so? What one change would you test next?'",
+      "lookFor": "The paper and lid. It lost 7 degrees, against 13 and 16. Trapped air slows conduction and the lid stops warm air and steam. Any single change, such as adding foil to it.",
+      "ifNotYet": "Revisit g6-s04-l03. Run a test of just the lid: same sleeve, with it and without it.",
+      "standards": [
+        "MS-PS3-3"
+      ],
+      "lessons": [
+        "g6-s04-l03"
+      ]
+    },
+    {
+      "id": "g6-s04-check-08",
+      "prompt": "Say: 'A neighbor says: make my dog a nice warm house. Turn it into a brief. I want two things that I could measure, two limits, and something about people or nature.'",
+      "lookFor": "Two criteria with numbers, two limits such as cost, size or materials, and an effect such as reused wood, noise, or safe paint.",
+      "ifNotYet": "Revisit g6-s04-l03. Take the brief for the mug and rewrite it for a completely different user, line by line.",
+      "standards": [
+        "MS-ETS1-1"
+      ],
+      "lessons": [
+        "g6-s04-l03"
+      ]
+    },
+    {
+      "id": "g6-s04-check-m1",
+      "prompt": "Say: 'You're taking soup to a picnic by bicycle. Write me one criterion and one limit for the soup jar. Then: would a full jar or a half-full jar cool faster? Would you plan a test to be sure? How?'",
+      "lookFor": "A criterion with a number and a limit. The half-full jar cools faster, because there's less matter and so less energy to lose for each degree. Same jar, same starting temperature, same time, only the amount changes.",
+      "ifNotYet": "Revisit g6-s04-l03 and g6-s04-l04. Run it with two matching jars of warm water, one full and one half full, and read them every 5 minutes.",
+      "standards": [
+        "MS-ETS1-1",
+        "MS-PS3-4"
+      ],
+      "lessons": [
+        "g6-s04-l03",
+        "g6-s04-l04"
+      ]
+    },
+    {
+      "id": "g6-s04-check-m2",
+      "prompt": "Say: 'A bike goes twice as fast as usual and then brakes hard. How much more energy has to go somewhere? Where does it go? The rims are metal, and they get much hotter than the same mass of water would. Why?'",
+      "lookFor": "Four times as much. It goes into the brakes and rims, as warmth, with some sound. Metal needs much less energy than water for each degree.",
+      "ifNotYet": "Revisit g6-s04-l01, g6-s04-l02 and g6-s04-l04. Take the three questions one at a time on three different days, then ask them together.",
+      "standards": [
+        "MS-PS3-1",
+        "MS-PS3-5",
+        "MS-PS3-4"
+      ],
+      "lessons": [
+        "g6-s04-l01",
+        "g6-s04-l02",
+        "g6-s04-l04"
+      ]
+    }
+  ]
+}

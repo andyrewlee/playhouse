@@ -1,0 +1,989 @@
+{
+  "about": "The skill map: for each lesson, the one to three lessons whose skills it directly builds on, with a one-line reason for each. packages/content merges these into each lesson's prerequisites at build time, after any prerequisites the level's own source lists. A prerequisite comes earlier in the course (an earlier level, an earlier week, or earlier in the same unit); if one ever has to come later, its reason starts with \"Out of order:\" and says why. Lessons with no prerequisites at all are the very first ones, listed under roots.",
+  "roots": {
+    "k1-u01-l1": "The first book lesson: holding a book and turning pages starts here.",
+    "k1-u01-l2": "The first listening lesson: hearing same and different sounds starts here.",
+    "k1-u01-l4": "The first writing lesson: making marks with a crayon starts here.",
+    "k1-u01-m1": "The first math lesson: matching things that are the same starts here.",
+    "k1-u01-m3": "The first number lesson: seeing 1 and 2 at a glance starts here."
+  },
+  "lessons": {
+    "k1-u02-m3": {
+      "k1-u01-l2": "Listening closely to spoken words comes before following where-words like in, on and under."
+    },
+
+    "k2-u01-l01": {
+      "k1-u07-l1": "Picking the picture that rhymes in K1 grows into judging whether any two words rhyme.",
+      "k1-u08-l2": "The K1 rhyme party is the last rhyme practice before this one."
+    },
+    "k2-u01-l02": {
+      "k1-u04-l2": "K1 met M and S by name; now the child adds their sounds and lowercase forms.",
+      "k1-u08-l1": "Naming learned letters out of order comes before adding a sound to each."
+    },
+    "k2-u01-l03": {
+      "k1-u05-l2": "K1 met A and T by name; now the child adds their sounds.",
+      "k2-u01-l02": "Same letter, sound and picture routine as M and S."
+    },
+    "k2-u01-l04": {
+      "k1-u08-l4": "Making marks for a name comes before writing it one's own way.",
+      "k1-u02-l2": "Following print left to right starts in K1."
+    },
+    "k2-u01-l05": {
+      "k1-u07-m4": "Saying 1 to 10 and touch-counting to 5 grows into counting to 20 and touching 10."
+    },
+    "k2-u01-l06": {
+      "k1-u05-m1": "Quick looks to 4 in K1 are practiced again and made steady here."
+    },
+    "k2-u01-l07": {
+      "k1-u02-m4": "Answering how many with the last number said starts with groups of 3 in K1.",
+      "k2-u01-l05": "Touch-counting one number for each thing comes before trusting the last number."
+    },
+    "k2-u01-l08": {
+      "k1-u07-m3": "Sorting into two groups and counting each starts in K1.",
+      "k2-u01-l07": "Counting each group needs the last number to tell how many."
+    },
+    "k2-u01-l09": {
+      "k1-u03-l3": "Answering questions about a story comes before linking it to one's own life.",
+      "k1-u07-l3": "Telling what happened in a story is needed to compare it with another."
+    },
+
+    "k2-u02-l01": {
+      "k2-u01-l01": "Hearing whether two words rhyme comes before making a rhyme.",
+      "k1-u05-l1": "Filling in the rhyming word at the end of a line is the first step to making one."
+    },
+    "k2-u02-l02": {
+      "k1-u06-l2": "K1 met P and I by name; now the child adds their sounds.",
+      "k2-u01-l03": "Same routine as A and T, with a second short vowel."
+    },
+    "k2-u02-l03": {
+      "k2-u01-l02": "Same letter and sound routine as M and S.",
+      "k1-u08-l1": "Knowing many uppercase letter names makes new letters easier to add."
+    },
+    "k2-u02-l04": {
+      "k2-u01-l04": "Knowing where reading starts on a page comes before finding words and spaces.",
+      "k1-u02-l3": "Clapping each spoken word is the spoken side of finding printed words."
+    },
+    "k2-u02-l05": {
+      "k2-u01-l05": "Counting to 20 grows to 30.",
+      "k1-u04-m4": "Counting out 3 or 4 from a pile comes before giving any number asked for."
+    },
+    "k2-u02-l06": {
+      "k1-u08-m1": "Matching numerals 1 to 5 to groups in K1 comes before reading 0 to 5.",
+      "k2-u01-l07": "A numeral names how many, so the last-number idea comes first."
+    },
+    "k2-u02-l07": {
+      "k1-u07-m1": "Finding circles, squares and triangles in any size and turn comes before counting their sides.",
+      "k1-u03-m1": "Telling why a not-triangle is not one starts the talk about sides and corners."
+    },
+    "k2-u02-l08": {
+      "k1-u08-m3": "Making an AB pattern with help in K1 comes before copying, extending and making one alone."
+    },
+    "k2-u02-l09": {
+      "k2-u01-l04": "Knowing how a book works comes before matching its pictures to its words.",
+      "k1-u03-l3": "Answering who and where from a story's pictures starts in K1."
+    },
+
+    "k2-u03-l01": {
+      "k2-u01-l02": "Finding pictures that start with M and S is first-sound listening with a letter clue.",
+      "k2-u02-l01": "Playing with how words sound in rhymes comes before pulling out the first sound."
+    },
+    "k2-u03-l02": {
+      "k2-u02-l02": "Same routine as P and I, with a third short vowel.",
+      "k2-u02-l03": "Consonant letter and sound routine from N and C."
+    },
+    "k2-u03-l03": {
+      "k2-u02-l03": "Same consonant letter and sound routine as N and C."
+    },
+    "k2-u03-l04": {
+      "k1-u03-l3": "Answering who and where about a story starts in K1.",
+      "k1-u07-l4": "Drawing a picture and telling about it comes before drawing and telling a story."
+    },
+    "k2-u03-l05": {
+      "k2-u01-l06": "Seeing small groups at a glance is how a five frame is read.",
+      "k2-u01-l07": "Telling how many comes before filling a frame to show it."
+    },
+    "k2-u03-l06": {
+      "k2-u01-l06": "Quick looks to 4 grow to dice patterns to 6.",
+      "k2-u03-l05": "Seeing 5 as a full frame helps see 6 as 5 and 1."
+    },
+    "k2-u03-l07": {
+      "k1-u08-m4": "Comparing groups when they are clearly different starts in K1.",
+      "k2-u01-l08": "Counting each group comes before comparing by counting."
+    },
+    "k2-u03-l08": {
+      "k1-u07-m2": "Next to, behind and in front of from K1 grow into a full set of position words."
+    },
+    "k2-u03-l09": {
+      "k1-u04-l3": "Putting first, next and last story cards in order comes before first and last in a line.",
+      "k2-u03-l08": "Position words like in front of and behind describe a line."
+    },
+
+    "k2-u04-l01": {
+      "k1-u06-l1": "Clapping 2 and 3 syllables comes before putting parts together and taking them apart.",
+      "k1-u08-l2": "The K1 syllable game is the last clapping practice before this one."
+    },
+    "k2-u04-l02": {
+      "k2-u03-l03": "Same consonant letter and sound routine as G and H."
+    },
+    "k2-u04-l03": {
+      "k2-u03-l02": "Same routine as O and D, with a fourth short vowel.",
+      "k2-u04-l02": "Consonant letter and sound routine from F and L."
+    },
+    "k2-u04-l04": {
+      "k1-u07-l3": "Telling 1 or 2 things that happened grows into a beginning, middle and end.",
+      "k2-u03-l04": "Knowing the characters and setting comes before retelling what they did."
+    },
+    "k2-u04-l05": {
+      "k2-u02-l05": "Counting to 30 grows to 40.",
+      "k2-u01-l05": "Touch-counting to 10 grows to counting lines and piles of 15."
+    },
+    "k2-u04-l06": {
+      "k2-u02-l06": "Reading 0 to 5 comes before reading 6 to 10.",
+      "k2-u01-l05": "Counting groups to 10 is needed to match 6 to 10 to a group."
+    },
+    "k2-u04-l07": {
+      "k2-u03-l05": "A ten frame is two five frames; filling five comes first.",
+      "k2-u04-l06": "Showing 6 to 10 on a frame needs those numbers."
+    },
+    "k2-u04-l08": {
+      "k1-u05-m4": "Lining up two things to see which is longer starts in K1."
+    },
+    "k2-u04-l09": {
+      "k1-u07-l4": "Drawing and telling a grown-up what to write comes before giving a reason.",
+      "k2-u03-l04": "Drawing and telling one's own story comes before drawing and telling an opinion."
+    },
+
+    "k2-u05-l01": {
+      "k2-u04-l01": "Putting syllables together is the bigger-chunk version of sliding sounds together.",
+      "k2-u03-l01": "Hearing the first sound is needed to slide it onto the rest of the word."
+    },
+    "k2-u05-l02": {
+      "k2-u04-l03": "Same routine as E and R, with the last short vowel.",
+      "k2-u04-l02": "Consonant letter and sound routine from F and L."
+    },
+    "k2-u05-l03": {
+      "k2-u02-l03": "C already says /k/, so K builds on it.",
+      "k2-u05-l02": "Consonant letter and sound routine from B."
+    },
+    "k2-u05-l04": {
+      "k2-u01-l04": "Writing a name one's own way comes before a big first letter and little letters after.",
+      "k2-u05-l02": "Matching big and little letters needs both forms of many letters."
+    },
+    "k2-u05-l05": {
+      "k2-u02-l06": "Zero means none was met with the numerals 0 to 5.",
+      "k1-u06-m5": "Adding one toy and saying there are more now starts in K1."
+    },
+    "k2-u05-l06": {
+      "k2-u03-l05": "A five frame shows 5 as parts, like 3 filled and 2 more.",
+      "k2-u01-l07": "Telling how many in each part comes first."
+    },
+    "k2-u05-l07": {
+      "k2-u02-l07": "Counting sides and corners is how a hexagon and a rhombus are told apart."
+    },
+    "k2-u05-l08": {
+      "k2-u02-l08": "Copying and growing AB patterns comes before ABB, AAB and ABC."
+    },
+    "k2-u05-l09": {
+      "k2-u04-l09": "Drawing and telling with a reason comes before reporting what was seen.",
+      "k1-u08-l3": "Making a book of drawings and told words starts in K1."
+    },
+
+    "k2-u06-l01": {
+      "k2-u05-l01": "Sliding a first sound onto the rest comes before splitting it off.",
+      "k2-u03-l01": "Hearing the first sound comes before hearing the last."
+    },
+    "k2-u06-l02": {
+      "k2-u05-l03": "Same consonant letter and sound routine as K and J."
+    },
+    "k2-u06-l03": {
+      "k2-u06-l02": "Same consonant letter and sound routine as W and V."
+    },
+    "k2-u06-l04": {
+      "k2-u03-l01": "Labelling with a first sound needs that sound heard first.",
+      "k2-u05-l04": "Writing big and little letters comes before writing labels."
+    },
+    "k2-u06-l05": {
+      "k2-u04-l05": "Counting to 40 and piles of 15 grows to 50 and 20 things."
+    },
+    "k2-u06-l06": {
+      "k2-u05-l05": "Adding one more and saying the next number comes before adding some more.",
+      "k2-u01-l07": "Telling how many now needs the last-number idea."
+    },
+    "k2-u06-l07": {
+      "k2-u06-l06": "Acting out add-to stories comes before take-from stories.",
+      "k1-u06-m5": "Taking one toy away and saying there are fewer starts in K1."
+    },
+    "k2-u06-l08": {
+      "k1-u06-m4": "Holding two things to feel which is heavier starts in K1.",
+      "k2-u04-l08": "Comparing length side by side is the first kind of comparing to measure."
+    },
+    "k2-u06-l09": {
+      "k1-u03-l3": "Answering who and where questions comes before asking one's own."
+    },
+    "k2-u06-l10": {
+      "k2-u06-l09": "Asking and answering a question is one turn in a conversation.",
+      "k1-u01-l2": "Listening carefully is half of taking turns to talk."
+    },
+
+    "k2-u07-l01": {
+      "k2-u05-l01": "Sliding two parts into a word comes before pushing three sounds together.",
+      "k2-u06-l01": "Hearing the first and last sounds of a word comes before blending all three."
+    },
+    "k2-u07-l02": {
+      "k2-u06-l03": "Same consonant letter and sound routine as Y and Z."
+    },
+    "k2-u07-l03": {
+      "k2-u05-l04": "Matching big and little letters comes before telling look-alike little letters apart.",
+      "k2-u05-l02": "B is one of the tricky twins, met with its sound in this lesson."
+    },
+    "k2-u07-l04": {
+      "k2-u02-l01": "Making a rhyme comes before finishing the rhymes in a poem.",
+      "k2-u02-l04": "Finding the words in print comes before counting the words in a sentence."
+    },
+    "k2-u07-l05": {
+      "k2-u02-l06": "Reading the numerals 0 to 5 comes before writing them.",
+      "k2-u05-l04": "Forming letters from the top is the same move as forming numerals."
+    },
+    "k2-u07-l06": {
+      "k2-u03-l07": "Comparing groups by matching and counting comes before comparing numbers.",
+      "k2-u04-l06": "Reading numerals to 10 is needed to compare them."
+    },
+    "k2-u07-l07": {
+      "k2-u05-l07": "Naming flat shapes and how we know comes before naming solid ones."
+    },
+    "k2-u07-l08": {
+      "k1-u08-m2": "Putting shapes together into a picture starts in K1.",
+      "k2-u02-l07": "Knowing sides and corners helps fit shapes together."
+    },
+    "k2-u07-l09": {
+      "k2-u05-l09": "Remembering and telling what we saw is the first half of finding out.",
+      "k2-u06-l09": "Asking to find out gives the research its question."
+    },
+
+    "k2-u08-l01": {
+      "k2-u07-l01": "Blending 3 sounds comes before splitting a word into 3.",
+      "k2-u06-l01": "Hearing first and last sounds comes before tapping all three."
+    },
+    "k2-u08-l02": {
+      "k2-u07-l02": "Q and X are the last letters met; the review covers them all.",
+      "k2-u07-l03": "Telling b, d, p and q apart is part of naming every little letter."
+    },
+    "k2-u08-l03": {
+      "k2-u08-l01": "Splitting a word into 3 sounds comes before picking a letter for each.",
+      "k2-u01-l03": "The words use A and T, met with their sounds in unit 1.",
+      "k2-u01-l02": "The words use M and S, met with their sounds in unit 1."
+    },
+    "k2-u08-l04": {
+      "k2-u06-l04": "Labelling a picture with a first sound comes before writing words in a book.",
+      "k2-u03-l04": "Drawing and telling one's own story is what the book holds."
+    },
+    "k2-u08-l05": {
+      "k2-u05-l05": "Knowing one more is the next number comes before one less is the number before.",
+      "k2-u06-l05": "Counting to 50 gives the numbers to start from."
+    },
+    "k2-u08-l06": {
+      "k2-u06-l06": "Acting out add-to stories is one of the story kinds here.",
+      "k2-u06-l07": "Acting out take-from stories is the other."
+    },
+    "k2-u08-l07": {
+      "k2-u01-l08": "Sorting and counting each group comes before showing the counts on a graph.",
+      "k2-u03-l07": "Telling which group has more is what the graph shows."
+    },
+    "k2-u08-l08": {
+      "k2-u05-l08": "Finding the part that repeats in ABB, AAB and ABC comes before making and describing one's own."
+    },
+    "k2-u08-l09": {
+      "k2-u08-l04": "Making one's own book gives the pictures and words to add to.",
+      "k2-u05-l09": "Telling what was seen to answer a question comes before adding more when asked."
+    },
+
+    "k2-u09-l01": {
+      "k1-u08-c1": "Putting the steps of a routine in order starts in K1.",
+      "k2-u03-l08": "Position words are the words of the steps."
+    },
+    "k2-u09-l02": {
+      "k2-u09-l01": "Following a plan step by step comes before finding its wrong step.",
+      "k1-u08-c1": "Finding the silly step in a routine starts in K1."
+    },
+    "k2-u09-l03": {
+      "k2-u08-l08": "Saying the part of a pattern that repeats is the idea behind a loop.",
+      "k2-u09-l01": "Steps in order come before steps that repeat."
+    },
+    "k2-u09-l04": {
+      "k1-u07-c1": "Showing a pretend robot more examples starts in K1.",
+      "k2-u08-l07": "Sorting things into groups is what the robot learns from."
+    },
+    "k2-u09-l05": {
+      "k1-u05-c1": "Guessing the next word of a rhyme and checking a robot's guess starts in K1.",
+      "k2-u02-l01": "Making a rhyme is how the next word is guessed."
+    },
+    "k2-u09-l06": {
+      "k2-u09-l04": "Sorting by one rule comes before following if-then rules.",
+      "k2-u09-l01": "Following steps one at a time comes before steps that depend on a rule."
+    },
+
+    "k3-m01-l01": {
+      "k2-u01-l05": "K2's counting song to 20 is made steady here, teen words included."
+    },
+    "k3-m01-l02": {
+      "k2-u06-l05": "K2 touch-counted 20 things; K3 makes one number for each object exact.",
+      "k3-m01-l01": "Saying the number names in order comes before pairing them with objects."
+    },
+    "k3-m01-l03": {
+      "k3-m01-l02": "One number for each object comes before the last number telling how many.",
+      "k2-u01-l07": "The last-number idea starts in K2."
+    },
+    "k3-m01-l04": {
+      "k2-u03-l06": "Dice patterns to 6 in K2 come before quick looks in many arrangements.",
+      "k2-u03-l05": "Five-frame patterns are one of the arrangements seen here."
+    },
+    "k3-m01-l05": {
+      "k3-m01-l03": "Counting a group to tell how many is one way to compare.",
+      "k2-u03-l07": "More, fewer and same by matching and counting starts in K2."
+    },
+    "k3-m02-l01": {
+      "k2-u07-l05": "Writing 0 to 5 from the top starts in K2.",
+      "k3-m01-l03": "Matching a numeral to a group needs counting how many."
+    },
+    "k3-m02-l02": {
+      "k3-m02-l01": "Reading and writing 0 to 5 comes before 6 to 10.",
+      "k2-u04-l06": "Reading 6 to 10 starts in K2."
+    },
+    "k3-m02-l03": {
+      "k3-m02-l01": "Zero is read and written with 0 to 5.",
+      "k2-u05-l05": "Zero means none starts in K2."
+    },
+    "k3-m02-l04": {
+      "k3-m01-l03": "Counting a group to 10 comes before answering how many without recounting."
+    },
+    "k3-m02-l05": {
+      "k3-m02-l04": "Trusting the last number comes before counting larger, harder arrangements.",
+      "k3-m01-l02": "One number for each object is the skill that needs a way to keep track."
+    },
+    "k3-m02-l06": {
+      "k3-m02-l05": "Counting arranged groups to 20 comes before counting out a set to 20.",
+      "k2-u02-l05": "Counting out a number asked for, and stopping, starts in K2."
+    },
+    "k3-m02-l07": {
+      "k3-m02-l04": "Knowing how many comes before saying how many with one more.",
+      "k2-u05-l05": "One more is the next number starts in K2."
+    },
+    "k3-m03-l01": {
+      "k3-m01-l05": "Comparing groups to 8 grows to comparing groups to 10 by matching."
+    },
+    "k3-m03-l02": {
+      "k3-m03-l01": "Comparing by matching comes before comparing by counting.",
+      "k3-m02-l04": "Counting each group needs the last number to tell how many."
+    },
+    "k3-m03-l03": {
+      "k3-m03-l02": "Counting to compare is how the child checks that groups are equal.",
+      "k3-m02-l05": "Counting the same number in different arrangements comes first."
+    },
+    "k3-m03-l04": {
+      "k3-m03-l02": "Comparing counts of groups comes before comparing numerals alone.",
+      "k3-m02-l02": "Reading numerals to 10 is needed.",
+      "k2-u07-l06": "Comparing numbers to 10 with counters starts in K2."
+    },
+    "k3-m03-l05": {
+      "k3-m03-l04": "Comparing two written numbers is what the game practices.",
+      "k3-m02-l07": "Each square is one more, so moving along the path counts on."
+    },
+    "k3-m04-l01": {
+      "k2-u03-l08": "Position words like on, under, behind and between start in K2."
+    },
+    "k3-m04-l02": {
+      "k2-u02-l07": "A triangle is still a triangle when it is skinny or turned, from K2.",
+      "k2-u05-l07": "Naming shapes and telling how we know starts in K2."
+    },
+    "k3-m04-l03": {
+      "k3-m04-l02": "Circles, squares and triangles in any turn come before rectangles and hexagons.",
+      "k2-u05-l07": "The hexagon is first met in K2."
+    },
+    "k3-m04-l04": {
+      "k3-m04-l03": "Naming the flat shapes comes before sorting flat from solid.",
+      "k2-u07-l07": "Solid shapes and flat versus solid start in K2."
+    },
+    "k3-m04-l05": {
+      "k3-m04-l04": "Telling flat from solid comes before naming each solid in any position."
+    },
+    "k3-m04-l06": {
+      "k3-m04-l03": "Sides and corners of flat shapes are what is compared.",
+      "k3-m04-l05": "Faces of solid shapes are compared too."
+    },
+    "k3-m04-l07": {
+      "k3-m04-l06": "Knowing how many sides and corners each shape has is needed to build it.",
+      "k3-m04-l03": "Rectangles and hexagons are among the shapes built."
+    },
+    "k3-m04-l08": {
+      "k3-m04-l07": "Building shapes from parts comes before putting shapes together into new ones.",
+      "k2-u07-l08": "Putting shapes together starts in K2."
+    },
+    "k3-m05-l01": {
+      "k3-m01-l04": "Seeing a five-frame row at a glance is the 5 in 5 and some more.",
+      "k2-u04-l07": "Seeing numbers on a ten frame as 5 and some more starts in K2.",
+      "k3-m02-l02": "Reading 6 to 10 is needed to name each number."
+    },
+    "k3-m05-l02": {
+      "k2-u05-l06": "Partners of 5 start in K2.",
+      "k3-m05-l01": "Seeing 5 as a whole on the frame comes before splitting it."
+    },
+    "k3-m05-l03": {
+      "k3-m05-l02": "Every split of 5 comes before splits of 6, 7 and 8."
+    },
+    "k3-m05-l04": {
+      "k3-m05-l03": "Splits of 6 to 8 come before splits of 9 and 10."
+    },
+    "k3-m05-l05": {
+      "k3-m05-l04": "Splitting numbers to 10 comes before recording splits as bonds and equations."
+    },
+    "k3-m05-l06": {
+      "k3-m05-l04": "The splits of 10 are the make-10 facts.",
+      "k3-m05-l01": "Counting the empty boxes on a ten frame starts with 5 and some more."
+    },
+    "k3-m06-l01": {
+      "k3-m05-l05": "Two parts make a whole is the idea behind putting together.",
+      "k2-u08-l06": "Acting out story problems within 5 starts in K2."
+    },
+    "k3-m06-l02": {
+      "k3-m06-l01": "Putting two groups together comes before adding some to a group.",
+      "k3-m02-l07": "One more is the smallest add-to."
+    },
+    "k3-m06-l03": {
+      "k3-m06-l02": "Acting out add-to stories comes before mixed story kinds."
+    },
+    "k3-m06-l04": {
+      "k3-m06-l03": "Acting a story out with objects comes before drawing it."
+    },
+    "k3-m06-l05": {
+      "k3-m06-l04": "A math drawing comes before an equation for it.",
+      "k3-m05-l05": "Writing equations for parts starts with number bonds."
+    },
+    "k3-m06-l06": {
+      "k3-m06-l05": "Writing addition equations comes before knowing small facts quickly.",
+      "k3-m05-l02": "The splits of 5 are the facts within 5."
+    },
+    "k3-m06-l07": {
+      "k3-m06-l05": "The hops solve addition equations.",
+      "k3-m03-l05": "Counting on along a number path starts in the path game."
+    },
+    "k3-m07-l01": {
+      "k2-u06-l07": "Acting out take-from stories starts in K2.",
+      "k3-m06-l02": "Adding to a group comes before taking from it."
+    },
+    "k3-m07-l02": {
+      "k3-m07-l01": "Taking away real objects comes before solving take-from stories.",
+      "k3-m06-l03": "Acting out add-to and put-together stories comes first."
+    },
+    "k3-m07-l03": {
+      "k3-m07-l02": "Acting out a take-from story comes before drawing it.",
+      "k3-m06-l04": "Quick math drawings start with addition."
+    },
+    "k3-m07-l04": {
+      "k3-m07-l03": "A draw-and-cross-out picture comes before its equation.",
+      "k3-m06-l05": "Writing addition equations comes first."
+    },
+    "k3-m07-l05": {
+      "k3-m05-l05": "Recording the parts of a number as a bond and equations comes first.",
+      "k3-m07-l04": "Subtraction equations are one way to record how many are hiding."
+    },
+    "k3-m07-l06": {
+      "k3-m07-l04": "Writing subtraction equations comes before knowing small facts quickly.",
+      "k3-m06-l06": "Addition facts within 5 are the turn-around of these."
+    },
+    "k3-m07-l07": {
+      "k3-m07-l02": "Take-from stories are one of the kinds to choose between.",
+      "k3-m06-l03": "Add-to and put-together stories are another.",
+      "k3-m07-l05": "Take-apart stories with both parts unknown are the last kind."
+    },
+    "k3-m08-l01": {
+      "k3-m01-l01": "Counting to 20 with the teen words comes before counting to 30.",
+      "k2-u02-l05": "Counting to 30 with a grown-up starts in K2."
+    },
+    "k3-m08-l02": {
+      "k3-m08-l01": "Crossing 19 to 20 and 29 to 30 shows the tens that counting by tens names."
+    },
+    "k3-m08-l03": {
+      "k3-m08-l02": "Counting by tens is how the chart's columns are read."
+    },
+    "k3-m08-l04": {
+      "k3-m08-l03": "The hundred chart's rows and columns guide counting to 100 by ones."
+    },
+    "k3-m08-l05": {
+      "k3-m08-l04": "Knowing the counting list to 100 comes before starting anywhere in it.",
+      "k3-m06-l07": "Counting on from a number starts with hops on a number line."
+    },
+    "k3-m08-l06": {
+      "k3-m02-l02": "Writing the numerals to 10 comes before writing 11 to 20.",
+      "k3-m08-l01": "Counting past 10 with the teen words names the numbers written."
+    },
+    "k3-m09-l01": {
+      "k3-m05-l01": "Five and some more is the same idea as ten and some more.",
+      "k3-m05-l06": "Making exactly ten comes before ten and some more.",
+      "k3-m08-l06": "Writing 11 to 20 gives the numerals for the teens."
+    },
+    "k3-m09-l02": {
+      "k3-m09-l01": "Ten and some more with objects comes before showing it on ten frames."
+    },
+    "k3-m09-l03": {
+      "k3-m09-l02": "Ten frames show the 10 and the ones in a teen number.",
+      "k3-m06-l05": "Writing addition equations comes first."
+    },
+    "k3-m09-l04": {
+      "k3-m02-l06": "Counting out a number to 20 starts in unit 2.",
+      "k3-m08-l06": "Writing the numeral for 11 to 20 objects comes first."
+    },
+    "k3-m09-l05": {
+      "k3-m09-l02": "Seeing the ten and the extra ones is how teen numbers are compared.",
+      "k3-m03-l04": "Comparing two written numbers to 10 comes first."
+    },
+    "k3-m10-l01": {
+      "k2-u06-l08": "Heavy, light and holds more start in K2.",
+      "k2-u04-l08": "Longer, shorter and taller start in K2."
+    },
+    "k3-m10-l02": {
+      "k3-m10-l01": "Naming length and height as things to measure comes before comparing them."
+    },
+    "k3-m10-l03": {
+      "k3-m10-l01": "Naming weight and capacity as things to measure comes before comparing them."
+    },
+    "k3-m10-l04": {
+      "k2-u08-l07": "Sorting into groups and counting each starts in K2."
+    },
+    "k3-m10-l05": {
+      "k3-m10-l04": "Sorting into categories comes before counting and ordering them.",
+      "k3-m03-l02": "Comparing groups by counting is how the categories are ordered."
+    },
+    "k3-m10-l06": {
+      "k3-m08-l04": "Counting to 100 by ones and tens is celebrated here.",
+      "k3-m07-l06": "Subtraction facts within 5 are reviewed with the addition facts."
+    },
+
+    "k3-f01-l01": {
+      "k2-u08-l02": "K2 ends with every big and little letter; K3 makes it quick and sure."
+    },
+    "k3-f01-l02": {
+      "k3-f01-l01": "Knowing the letter comes before saying its sound.",
+      "k2-u08-l02": "Every consonant sound was met in K2."
+    },
+    "k3-f01-l03": {
+      "k3-f01-l02": "Consonant sounds come before the short vowels.",
+      "k2-u08-l02": "Every short vowel was met in K2."
+    },
+    "k3-f01-l04": {
+      "k2-u02-l01": "Hearing and making rhymes starts in K2."
+    },
+    "k3-f01-l05": {
+      "k2-u04-l01": "Putting syllables together and taking them apart starts in K2."
+    },
+    "k3-f02-l01": {
+      "k2-u02-l04": "Where to start reading and following the words starts in K2.",
+      "k2-u01-l04": "Front to back, left to right and top to bottom start in K2."
+    },
+    "k3-f02-l02": {
+      "k3-f02-l01": "Sweeping left to right comes before pointing to one word for each word said.",
+      "k2-u02-l04": "Following the words with a finger starts in K2."
+    },
+    "k3-f02-l03": {
+      "k3-f02-l02": "Matching spoken words to printed words comes before using the spaces to count them."
+    },
+    "k3-f02-l04": {
+      "k3-f01-l04": "Rhyme is hearing the shared ending, the rime.",
+      "k2-u05-l01": "Sliding onset and rime together starts in K2."
+    },
+    "k3-f02-l05": {
+      "k3-f02-l04": "Splitting off the first sound comes before finding the middle and last.",
+      "k2-u06-l01": "Hearing last sounds starts in K2."
+    },
+    "k3-f02-l06": {
+      "k3-f02-l05": "Hearing each of the three sounds comes before blending and segmenting them all.",
+      "k2-u08-l01": "Tapping out 3 sounds starts in K2."
+    },
+    "k3-f03-l01": {
+      "k3-f02-l06": "Blending three spoken sounds is what reading a word does with letters.",
+      "k3-f01-l03": "The short a sound is needed.",
+      "k3-f01-l02": "The consonant sounds are needed."
+    },
+    "k3-f03-l02": {
+      "k3-f03-l01": "Reading short a words comes before building them from sounds.",
+      "k2-u08-l03": "Building a word with one tile for each sound starts in K2."
+    },
+    "k3-f03-l03": {
+      "k3-f01-l01": "Knowing the letters helps a heart word stick.",
+      "k3-f02-l02": "Knowing that each word is its own group of letters comes first."
+    },
+    "k3-f03-l04": {
+      "k3-f03-l02": "Building short a words with tiles comes before writing them."
+    },
+    "k3-f03-l05": {
+      "k3-f03-l01": "Blending short a words is the decoding in the book.",
+      "k3-f03-l03": "The book uses the first snap words.",
+      "k3-f02-l02": "Pointing to each word while reading comes first."
+    },
+    "k3-f03-l06": {
+      "k3-f03-l01": "Reading short a words comes before changing their first letter.",
+      "k3-f02-l04": "Onset and rime by ear comes before onset and rime in print."
+    },
+    "k3-f04-l01": {
+      "k3-f03-l01": "Blending short a words is the routine used for short i."
+    },
+    "k3-f04-l02": {
+      "k3-f04-l01": "Reading short i words is needed to tell them from short a words."
+    },
+    "k3-f04-l03": {
+      "k3-f03-l03": "The first four snap words come before the next four."
+    },
+    "k3-f04-l04": {
+      "k3-f03-l04": "Writing short a words comes before writing a whole sentence.",
+      "k3-f02-l03": "Knowing that spaces separate words is needed to write finger spaces."
+    },
+    "k3-f04-l05": {
+      "k3-f03-l05": "Reading the first decodable book comes before the second.",
+      "k3-f04-l02": "The book mixes short a and short i words.",
+      "k3-f04-l03": "The book uses the new snap words."
+    },
+    "k3-f04-l06": {
+      "k3-f03-l06": "Short a word families come before short i families.",
+      "k3-f04-l01": "Reading short i words comes first."
+    },
+    "k3-f05-l01": {
+      "k3-f04-l01": "Blending short i words is the routine used for short o."
+    },
+    "k3-f05-l02": {
+      "k3-f04-l02": "Telling short a from short i comes before adding short o.",
+      "k3-f05-l01": "Reading short o words comes first."
+    },
+    "k3-f05-l03": {
+      "k3-f04-l03": "The first eight snap words come before the next four."
+    },
+    "k3-f05-l04": {
+      "k3-f04-l04": "Writing a sentence with a capital start comes before choosing its end mark."
+    },
+    "k3-f05-l05": {
+      "k3-f04-l05": "Reading Big Pig comes before the next book.",
+      "k3-f05-l02": "The book mixes short a, i and o words.",
+      "k3-f05-l03": "The book uses the new snap words."
+    },
+    "k3-f05-l06": {
+      "k3-f04-l06": "Short i word families come before short o families.",
+      "k3-f05-l01": "Reading short o words comes first."
+    },
+    "k3-f06-l01": {
+      "k3-f05-l01": "Blending short o words is the routine used for short u."
+    },
+    "k3-f06-l02": {
+      "k3-f05-l02": "Telling a, i and o apart comes before adding u.",
+      "k3-f06-l01": "Reading short u words comes first."
+    },
+    "k3-f06-l03": {
+      "k3-f05-l03": "The first twelve snap words come before the next four."
+    },
+    "k3-f06-l04": {
+      "k3-f03-l04": "Spelling short a words by sound starts the routine.",
+      "k3-f06-l01": "Hearing and reading short u words comes first."
+    },
+    "k3-f06-l05": {
+      "k3-f05-l05": "Reading Hop, Dog, Hop comes before the next book.",
+      "k3-f06-l02": "The book mixes words with a, i, o and u.",
+      "k3-f06-l03": "The book uses the new snap words."
+    },
+    "k3-f06-l06": {
+      "k3-f05-l06": "Short o word families come before short u families.",
+      "k3-f06-l01": "Reading short u words comes first."
+    },
+    "k3-f07-l01": {
+      "k3-f06-l01": "Blending short u words is the routine used for short e."
+    },
+    "k3-f07-l02": {
+      "k3-f06-l02": "Telling a, i, o and u apart comes before adding e.",
+      "k3-f07-l01": "Reading short e words comes first."
+    },
+    "k3-f07-l03": {
+      "k3-f06-l03": "The first sixteen snap words come before the next four."
+    },
+    "k3-f07-l04": {
+      "k3-f05-l04": "Writing a sentence with a capital and an end mark comes first.",
+      "k3-f06-l04": "Spelling words by their sounds is how the sentence is written."
+    },
+    "k3-f07-l05": {
+      "k3-f06-l05": "Reading Bud and the Bug comes before the next book.",
+      "k3-f07-l02": "The book uses all five short vowels.",
+      "k3-f07-l03": "The book uses the new snap words."
+    },
+    "k3-f07-l06": {
+      "k3-f06-l06": "Short u word families come before short e families.",
+      "k3-f07-l01": "Reading short e words comes first."
+    },
+    "k3-f08-l01": {
+      "k3-f07-l02": "Telling all five short vowels apart comes before reading them mixed."
+    },
+    "k3-f08-l02": {
+      "k3-f02-l06": "Segmenting a word into three sounds comes before swapping one.",
+      "k3-f07-l06": "Changing the first letter of a word family is the printed side of this."
+    },
+    "k3-f08-l03": {
+      "k3-f08-l02": "Changing the first sound comes before the middle or last.",
+      "k3-f08-l01": "Reading mixed short vowel words is needed for the printed swaps."
+    },
+    "k3-f08-l04": {
+      "k3-f08-l02": "Changing a sound comes before adding one."
+    },
+    "k3-f08-l05": {
+      "k3-f07-l03": "The first twenty snap words come before the next four."
+    },
+    "k3-f08-l06": {
+      "k3-f07-l05": "Reading Meg the Red Hen comes before the next book.",
+      "k3-f08-l01": "The book mixes all five short vowels.",
+      "k3-f08-l05": "The book uses the new snap words."
+    },
+    "k3-f09-l01": {
+      "k3-f08-l01": "The short sound of each vowel comes before its second, long sound.",
+      "k3-f01-l01": "A long vowel says its letter name."
+    },
+    "k3-f09-l02": {
+      "k3-f09-l01": "Knowing a vowel can say its name comes before the silent e rule.",
+      "k3-f03-l01": "Reading short a words gives the cap in cap to cape."
+    },
+    "k3-f09-l03": {
+      "k3-f09-l02": "The silent e rule with a comes before i, o and u."
+    },
+    "k3-f09-l04": {
+      "k3-f09-l03": "Silent e words with every vowel are sorted here.",
+      "k3-f08-l01": "Mixed short vowel words are the other pile."
+    },
+    "k3-f09-l05": {
+      "k3-f08-l05": "The first twenty-four snap words come before the next four."
+    },
+    "k3-f09-l06": {
+      "k3-f08-l06": "Reading The Fox and the Hen comes before the next book.",
+      "k3-f09-l03": "The book uses silent e words.",
+      "k3-f09-l05": "The book uses the new snap words."
+    },
+    "k3-f10-l01": {
+      "k3-f08-l01": "Reading CVC words with every short vowel comes before letter teams.",
+      "k3-f02-l06": "Hearing each sound in a word is needed to hear /sh/ as one sound."
+    },
+    "k3-f10-l02": {
+      "k3-f10-l01": "Two letters making one sound starts with sh."
+    },
+    "k3-f10-l03": {
+      "k3-f09-l05": "The first twenty-eight snap words come before the last six."
+    },
+    "k3-f10-l04": {
+      "k3-f09-l06": "Smooth rereading needs decodable books the child can already read.",
+      "k3-f05-l04": "End marks tell how a sentence should sound."
+    },
+    "k3-f10-l05": {
+      "k3-r07-l02": "Saying plurals out loud with -s comes before reading the -s ending.",
+      "k3-f08-l01": "Reading the CVC word before the -s comes first."
+    },
+    "k3-f10-l06": {
+      "k3-f09-l06": "Reading Jake and the Kite comes before the last book.",
+      "k3-f10-l02": "The book uses the letter teams sh, ch and th.",
+      "k3-f10-l03": "The book uses the last snap words."
+    },
+    "k3-f10-l07": {
+      "k3-f10-l06": "The last decodable book comes before the celebration.",
+      "k3-f10-l03": "All 34 heart words are reviewed here."
+    },
+
+    "k3-r01-l01": {
+      "k2-u06-l09": "Asking and answering questions starts in K2.",
+      "k2-u03-l04": "Who and where questions about a story start in K2."
+    },
+    "k3-r01-l02": {
+      "k2-u03-l04": "Characters and setting start in K2.",
+      "k3-r01-l01": "Answering who and where questions comes before describing characters and setting."
+    },
+    "k3-r01-l03": {
+      "k3-r01-l02": "Knowing the characters and setting is the beginning of the story.",
+      "k2-u04-l04": "Beginning, middle and end start in K2."
+    },
+    "k3-r01-l04": {
+      "k3-r01-l03": "Placing events in the beginning, middle and end comes before retelling them in order.",
+      "k2-u04-l04": "Retelling in order starts in K2."
+    },
+    "k3-r01-l05": {
+      "k2-u06-l10": "Taking turns to talk starts in K2.",
+      "k3-r01-l01": "Answering questions about the book gives the talk something to say."
+    },
+    "k3-r01-l06": {
+      "k2-u02-l09": "Matching pictures to words starts in K2.",
+      "k3-r01-l03": "Knowing the story's events is needed to say which moment a picture shows."
+    },
+    "k3-r02-l01": {
+      "k2-u01-l04": "Holding a book and reading front to back starts in K2.",
+      "k3-f02-l01": "Holding a book the right way up and finding the front cover comes first."
+    },
+    "k3-r02-l02": {
+      "k2-u06-l04": "Who writes and who draws a book starts in K2.",
+      "k3-r02-l01": "The author's and illustrator's names are on the cover and title page."
+    },
+    "k3-r02-l03": {
+      "k2-u07-l04": "Saying poems with actions starts in K2.",
+      "k3-r01-l03": "A story's beginning, middle and end is how it differs from a poem."
+    },
+    "k3-r02-l04": {
+      "k3-r01-l01": "Stopping to ask a question while listening comes first.",
+      "k1-u05-l3": "Learning new words from a read-aloud starts in K1."
+    },
+    "k3-r02-l05": {
+      "k2-u01-l09": "Telling how two books are alike starts in K2.",
+      "k3-r01-l02": "Knowing each story's characters is what is compared."
+    },
+    "k3-r03-l01": {
+      "k2-u07-l09": "Learning from a nonfiction book starts with the K2 bug research.",
+      "k3-r01-l01": "Listening for details while you read aloud comes first."
+    },
+    "k3-r03-l02": {
+      "k3-r03-l01": "Knowing the main topic comes before its key details.",
+      "k3-r01-l01": "Answering who, what and where questions comes first."
+    },
+    "k3-r03-l03": {
+      "k3-r01-l06": "Pictures telling a story come before pictures in nonfiction.",
+      "k3-r03-l02": "The key details are what the pictures show."
+    },
+    "k3-r03-l04": {
+      "k3-r03-l02": "Finding key details comes before connecting two of them."
+    },
+    "k3-r03-l05": {
+      "k3-r03-l02": "The author's reasons are key details.",
+      "k3-r03-l04": "Linking one piece of information to another comes first."
+    },
+    "k3-r03-l06": {
+      "k3-r03-l01": "Naming a book's main topic comes before finding the topic two books share.",
+      "k3-r02-l05": "Comparing two stories comes before comparing two nonfiction books."
+    },
+    "k3-r04-l01": {
+      "k2-u04-l09": "Drawing something one likes and telling why starts in K2."
+    },
+    "k3-r04-l02": {
+      "k3-r04-l01": "Stating an opinion with details comes before giving a reason for a favorite book.",
+      "k3-r02-l01": "Finding a book's title comes first."
+    },
+    "k3-r04-l03": {
+      "k3-r04-l02": "Saying an opinion with a reason comes before writing it.",
+      "k3-f04-l04": "Writing a sentence with a capital start and finger spaces comes first.",
+      "k3-f04-l03": "Like is one of the snap words written from memory."
+    },
+    "k3-r04-l04": {
+      "k3-r04-l03": "A written opinion sentence is what gets better.",
+      "k2-u08-l09": "Adding to a picture when asked starts in K2."
+    },
+    "k3-r04-l05": {
+      "k3-r04-l04": "A finished, improved piece is what gets published."
+    },
+    "k3-r05-l01": {
+      "k2-u05-l09": "Telling what one saw to answer a question starts in K2.",
+      "k3-r03-l01": "Naming a main topic in someone else's book comes before naming one's own."
+    },
+    "k3-r05-l02": {
+      "k3-r03-l02": "Listening for key details is how answers are found.",
+      "k2-u07-l09": "Looking in a book to answer a question starts in K2."
+    },
+    "k3-r05-l03": {
+      "k3-r05-l02": "Researching with books is one of the two ways to answer.",
+      "k2-u05-l09": "Remembering what one saw starts in K2."
+    },
+    "k3-r05-l04": {
+      "k3-r05-l03": "The gathered facts fill the book.",
+      "k3-r05-l01": "Naming a topic and telling facts about it comes first.",
+      "k3-f06-l04": "Spelling words by their sounds is how the facts are written."
+    },
+    "k3-r05-l05": {
+      "k3-r05-l04": "The finished all-about book is what is presented."
+    },
+    "k3-r06-l01": {
+      "k3-r01-l04": "Retelling someone else's story in order comes before telling one's own.",
+      "k2-u08-l04": "Drawing and telling one's own story in a book starts in K2."
+    },
+    "k3-r06-l02": {
+      "k3-r06-l01": "Telling the story in order comes before planning it in three sketches."
+    },
+    "k3-r06-l03": {
+      "k3-f05-l04": "Capitals and end marks are taught in the phonics lessons first.",
+      "k3-r06-l02": "The sketches and sentences planned last lesson are what get written."
+    },
+    "k3-r06-l04": {
+      "k3-f06-l04": "Spelling by sounds is taught in the phonics lessons first.",
+      "k3-r06-l03": "The story's sentences are where the words go."
+    },
+    "k3-r06-l05": {
+      "k3-r04-l04": "Adding details after a question starts with opinion writing.",
+      "k3-r06-l04": "A finished three-part story is what gets details."
+    },
+    "k3-r07-l01": {
+      "k3-r02-l04": "Talking about what words mean comes before sorting them by kind."
+    },
+    "k3-r07-l02": {
+      "k3-r07-l01": "Naming words are the words that take -s and -es."
+    },
+    "k3-r07-l03": {
+      "k2-u06-l09": "Asking questions with who, what and where starts in K2.",
+      "k3-r01-l01": "Answering story questions shows what each question word asks for."
+    },
+    "k3-r07-l04": {
+      "k3-m04-l01": "Above, below, beside and behind come first in math.",
+      "k1-u02-m3": "In, on and under start in K1."
+    },
+    "k3-r07-l05": {
+      "k3-r07-l01": "A sentence needs a naming word and an action word.",
+      "k3-r06-l02": "Saying a complete sentence for each part of a story comes first."
+    },
+    "k3-r07-l06": {
+      "k3-f01-l01": "Naming each big letter and its small partner comes before printing them from memory.",
+      "k3-f03-l04": "Starting letters at the top was first practiced while writing short a words."
+    },
+    "k3-r08-l01": {
+      "k3-r07-l01": "Naming words are the words sorted into categories.",
+      "k2-u01-l08": "Sorting things into groups starts in K2."
+    },
+    "k3-r08-l02": {
+      "k1-u03-m2": "Big and little are the first opposites, from K1.",
+      "k3-r07-l01": "Knowing action words helps act out opposite actions."
+    },
+    "k3-r08-l03": {
+      "k3-r08-l02": "Knowing describing words and their opposites comes before linking them to real life.",
+      "k1-u05-l3": "Using new words in real life starts in K1."
+    },
+    "k3-r08-l04": {
+      "k3-r07-l01": "Action words are the words compared.",
+      "k3-r08-l03": "Linking words to real things comes before telling close words apart."
+    },
+    "k3-r08-l05": {
+      "k3-r07-l02": "The -s ending is the first word part met.",
+      "k3-r02-l04": "Asking what a word means comes before working it out from its parts."
+    },
+
+    "k3-c01-l01": {
+      "k2-u09-l01": "Giving and following steps in order starts in K2."
+    },
+    "k3-c01-l02": {
+      "k3-c01-l01": "Steps in order come before arrows on a grid.",
+      "k3-m04-l01": "Position words like above, below and beside are what the arrows mean."
+    },
+    "k3-c01-l03": {
+      "k3-c01-l02": "Programming a path comes before finding the arrow that goes wrong.",
+      "k2-u09-l02": "Finding the wrong step in a plan starts in K2."
+    },
+    "k3-c01-l04": {
+      "k2-u09-l03": "Saying repeated steps a short way starts in K2.",
+      "k3-c01-l02": "Paths of arrows are where loops are used."
+    },
+    "k3-c01-l05": {
+      "k2-u09-l06": "If-then rules start in K2.",
+      "k3-c01-l01": "Steps in order come before steps that depend on a rule."
+    },
+    "k3-c01-l06": {
+      "k2-u08-l07": "Sorting, counting and graphing start in K2.",
+      "k3-m03-l02": "Comparing groups by counting is how the graph is read."
+    },
+    "k3-c01-l07": {
+      "k2-u09-l04": "Teaching a robot with examples starts in K2.",
+      "k3-c01-l06": "Sorting things into groups is the data the robot learns from."
+    },
+    "k3-c01-l08": {
+      "k2-u09-l05": "A computer guessing the next word starts in K2.",
+      "k3-f01-l04": "Rhymes are where the next word is guessed."
+    }
+  }
+}

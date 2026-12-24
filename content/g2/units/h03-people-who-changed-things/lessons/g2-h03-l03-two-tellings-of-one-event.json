@@ -1,0 +1,76 @@
+{
+  "id": "g2-h03-l03",
+  "order": 3,
+  "title": "Two tellings of one event",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.His.6.K-2"],
+  "objective": "Your child writes down an event they heard but couldn't see, then compares it with your account. They compare what Ruby Bridges and a marshal remembered of one morning in 1960, and explain why the tellings differ.",
+  "objectiveChild": "I can compare two tellings of one event and say why they are different.",
+  "durationMin": 25,
+  "sessions": 3,
+  "materials": [
+    "A box or big book for a screen",
+    "Keys, a spoon and a towel",
+    "10 slips of paper",
+    "Paper and 2 pencils",
+    "8 small toys, a tray and a cloth"
+  ],
+  "vocabulary": [
+    { "word": "account", "meaning": "What someone tells about something that happened." },
+    { "word": "compare", "meaning": "To look for what is the same and what is different." },
+    { "word": "segregation", "meaning": "Keeping people apart because of their race." },
+    { "word": "marshal", "meaning": "An officer who works for the country's courts." }
+  ],
+  "prerequisites": ["g2-h03-l01"],
+  "checks": [
+    {
+      "id": "g2-h03-l03-c1",
+      "prompt": "Say: 'What did Ruby Bridges remember about that morning, and what did the marshal remember? What is the same, and what is different?'",
+      "lookFor": "Both tell of Ruby going to the school that morning. Ruby thought the crowd was a party; the marshal noticed her courage.",
+      "ifNotYet": "Read just the two quotes again, one a day. After each, ask 'Who is talking? What did they notice?'",
+      "standards": ["D2.His.6.K-2"],
+      "milestone": "Compares two accounts of the same event."
+    },
+    {
+      "id": "g2-h03-l03-c2",
+      "prompt": "Say: 'A goalie and a fan both tell about the same soccer game. How might their stories be different? Why?'",
+      "lookFor": "Two sensible differences, with a reason about where they were, what they were doing or what they cared about.",
+      "ifNotYet": "Sit on two sides of the book screen again. Say what you each see, then trade seats.",
+      "standards": ["D2.His.6.K-2"],
+      "milestone": "Explains why honest accounts can differ."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-h03-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Two tellings of one event",
+        "instructions_parent": "Put the passage and slips away first. Read the two accounts in 5 aloud twice in the same voice. In 8, both sentences must be about the same picnic.",
+        "items": [
+          { "type": "problem", "text": "Who was Ruby Bridges, and what did she do in 1960?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What did Ruby think the crowd was?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "What did the marshal remember about Ruby?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Why did they tell about that morning in different ways?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Ana says, \"The race was so long and hot. I was thirsty.\" Grandma says, \"The race was exciting! Ana passed three runners.\" What is the same in both? Name one thing only Ana tells.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why might Ana and Grandma tell about it differently?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "One friend says the parade had 5 drums. Another says 7. How could you find out?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Draw a dog stealing a sandwich at a picnic. Then write one sentence about it from the person who lost the sandwich, and one from the person who had the camera.", "answer": "space", "space": 2.2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Two people can see one thing and tell two stories about it.", "show": [{ "text": "I saw..." }, { "text": "I heard..." }] },
+      { "type": "choose", "say": "Mia sat behind a tall man at the play. Jo sat in front. Who can tell more about the costumes?", "options": [{ "text": "Mia" }, { "text": "Jo" }, { "text": "the tall man's coat" }], "answer": 1, "hints": ["Who could see the stage?", "Someone was in Mia's way."] },
+      { "type": "choose", "say": "Ruby Bridges saw a crowd shouting and throwing things. What did she think it was?", "options": [{ "text": "Mardi Gras" }, { "text": "a ball game" }, { "text": "a fire drill" }], "answer": 0, "hints": ["She lived in New Orleans. What big street party is held there?", "It starts with M."] },
+      { "type": "choose", "say": "What did the marshal remember most?", "options": [{ "text": "the lunch" }, { "text": "the color of the car" }, { "text": "how brave Ruby was" }], "answer": 2, "hints": ["Whom was he there to keep safe?", "He said she never cried."] },
+      { "type": "sort", "say": "A cat knocked over a cake. Who said it: the baker or the cat's owner?", "bins": [{ "text": "Baker" }, { "text": "Cat's owner" }], "items": [{ "text": "I worked on it all day!", "bin": 0 }, { "text": "My poor cat was scared", "bin": 1 }, { "text": "I'll have to bake another", "bin": 0 }, { "text": "She's never done that before", "bin": 1 }], "hints": ["Who cares most about the cake? Who cares most about the cat?", "Listen for I bake, and my cat."] },
+      { "type": "choose", "say": "Two honest people tell a story differently. What is the best reason?", "options": [{ "text": "One must be lying" }, { "text": "They noticed different things" }, { "text": "It didn't happen" }], "answer": 1, "hints": ["Were they in the same spot? Did they care about the same things?", "Think of the keys behind the screen."] },
+      { "type": "choose", "say": "Two friends don't agree about how many ducks were at the pond. What helps most?", "options": [{ "text": "Ask the louder friend" }, { "text": "Guess a number" }, { "text": "Look at a photo from that day" }], "answer": 2, "hints": ["What could show you the pond on that day?", "Look for another source."] },
+      { "type": "done", "say": "You listen to more than one telling!", "offscreen": "Ask two people about the same day. What did only one of them say?" }
+    ]
+  }
+}

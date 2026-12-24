@@ -1,0 +1,169 @@
+{
+  "id": "g6-r01-l04",
+  "order": 4,
+  "title": "Figurative language, connotation and tone",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.6.4", "RL.6.10"],
+  "objective": "Your child works out what figurative language means in a story and notices the connotations of words, the feelings they carry beyond their dictionary meaning. They analyze how the author's word choices create the story's tone and how a change in words shows a change in feeling, and they read the story aloud with expression to match.",
+  "objectiveChild": "I can explain what figurative words mean and how an author's word choices create a story's tone.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The story Twelve Floors Up, printed in large type",
+    "Two index cards with apartment ads",
+    "Masking tape",
+    "Index cards",
+    "Red, gray and green colored pencils",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "figurative language", "meaning": "Words used in an imaginative way, not exactly as they literally mean, such as similes, metaphors and personification."},
+    {"word": "personification", "meaning": "Giving human actions or feelings to something that isn't human, such as a window that stares."},
+    {"word": "denotation", "meaning": "A word's dictionary meaning."},
+    {"word": "connotation", "meaning": "The feeling a word carries beyond its dictionary meaning, such as positive or negative."},
+    {"word": "tone", "meaning": "The feeling or attitude a text gives, created by the author's word choices, such as tense, lonely or hopeful."}
+  ],
+  "prerequisites": ["g6-r01-l03"],
+  "checks": [
+    {
+      "id": "g6-r01-l04-c1",
+      "prompt": "Ask: 'In the first week, the author writes that sirens wailed and car horns snarled. Near the end, the city has a hum. How do these word choices affect the tone?'",
+      "lookFor": "Wailed and snarled carry negative connotations, like crying and angry animals, so the first week feels harsh, tense and lonely. Hum is soft and steady, so the ending feels calm and peaceful. Your child says the change in words shows Lucia's change in feeling, not a change in the city.",
+      "ifNotYet": "Place snarled, honked and hummed on the connotation line together. Ask 'Which one would you want to hear outside your window at night? So how does Lucia feel in each part?'",
+      "standards": ["RL.6.4"],
+      "milestone": "Analyzes how word choice affects tone."
+    },
+    {
+      "id": "g6-r01-l04-c2",
+      "prompt": "Ask: 'What does Lucia mean when she says I'm drowning here, and what does her grandmother mean by Then learn to swim?'",
+      "lookFor": "Both are metaphors. Lucia feels overwhelmed by the city, as if it is too much to handle. The grandmother means she should learn to handle the new place and make it work, not give up.",
+      "ifNotYet": "Ask 'Is Lucia really in water? How does someone feel when they're drowning? When does a person feel like that without any water?'",
+      "standards": ["RL.6.4"],
+      "milestone": "Works out the figurative meaning of words and phrases in a text."
+    },
+    {
+      "id": "g6-r01-l04-c3",
+      "prompt": "Ask your child to read Twelve Floors Up aloud from 'That first week' to 'That was her answer to most things.'",
+      "lookFor": "Reads the passage on their own with help on no more than three words, and the voice shows the tense, lonely tone of the first week.",
+      "ifNotYet": "Read the paragraph aloud first in a voice that fits its tone, then have your child echo it sentence by sentence. Try it alone on another day.",
+      "standards": ["RL.6.10"],
+      "milestone": "Reads a grade 6 story passage aloud accurately, with expression that fits its tone."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-r01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Figurative language, connotation and tone",
+        "instructions_parent": "Your child reads from \"The next week\" to the end aloud alone, then answers on the printed page.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "\"The elevator groaned all the way up like an old man climbing stairs.\" What type of figurative language is this, and what does it suggest?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What does \"One narrow window stared at the brick wall\" suggest about how Lucia feels about her room?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Lucia's mother says \"cozy.\" Lucia says \"closet.\" Explain the difference in connotation.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Why does the author say people treated Lucia \"as if she were a mailbox\"?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What does \"a hundred strangers breathing through the walls\" make the building feel like?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Your friend Lindiwe thinks the grandmother wants Lucia to take swimming lessons. Is Lindiwe right? What does \"Then learn to swim\" mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Find a sound described in the first week and a sound described later. How do the words differ?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Oskar's little brother asks why it matters that Lucia says \"alive\" instead of \"loud.\" Explain how one word choice shows a change in Lucia.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Describe the tone at the beginning and at the end of the story, and name two words that create each.", "answer": "none", "visual": {"kind": "table", "rows": [["", "Tone", "Two words that create it"], ["Beginning", "", ""], ["End", "", ""]], "size": 14, "min_cell": 2.0}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Twelve Floors Up together before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Authors choose words for their feelings, not just their meanings. Those choices, and the comparisons they make, create a story's tone.",
+        "show": {"text": "cramped, small, cozy: same size, different feelings"}
+      },
+      {
+        "type": "choose",
+        "say": "The elevator groaned all the way up like an old man climbing stairs. What does this simile suggest about the building?",
+        "options": [
+          {"text": "It is brand new and fast."},
+          {"text": "It is full of friendly neighbors."},
+          {"text": "It is old, slow and tired."}
+        ],
+        "answer": 2,
+        "hints": [
+          "What two things are being compared?",
+          "How does an old man sound and move when he climbs stairs?"
+        ],
+        "praise": "Yes. The comparison makes the building feel worn out and unwelcoming."
+      },
+      {
+        "type": "choose",
+        "say": "Lucia's mother calls the room cozy. Lucia calls it a closet. What does the word closet suggest?",
+        "options": [
+          {"text": "The room feels tiny and shut in."},
+          {"text": "The room has plenty of storage."},
+          {"text": "The room is warm and welcoming."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Is Lucia happy or unhappy about the room?",
+          "Would you want to sleep in a closet? What feeling does the word carry?"
+        ],
+        "praise": "Right. Closet has a negative connotation that shows how Lucia feels."
+      },
+      {
+        "type": "sort",
+        "say": "Does each word or phrase from the story carry a negative or a positive feeling?",
+        "bins": [{"text": "Negative"}, {"text": "Positive"}],
+        "items": [
+          {"text": "cramped", "bin": 0},
+          {"text": "car horns snarled", "bin": 0},
+          {"text": "stared at the brick wall", "bin": 0},
+          {"text": "glittering", "bin": 1},
+          {"text": "notes drifted like warm water", "bin": 1},
+          {"text": "glowed like a row of fireflies", "bin": 1}
+        ],
+        "hints": [
+          "Picture each one. Would you want to be near it?",
+          "Animals snarl when they're angry. Fireflies glow on summer nights. Which feels better?"
+        ],
+        "praise": "Yes. You heard the feeling each word carries."
+      },
+      {
+        "type": "choose",
+        "say": "Lucia tells her grandmother, I'm drowning here. What does she mean?",
+        "options": [
+          {"text": "She fell into a river."},
+          {"text": "She feels overwhelmed by the city."},
+          {"text": "Her apartment is flooding."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Is there any real water in this part of the story?",
+          "How does a person feel when everything is too much at once?"
+        ],
+        "praise": "Right. It's a metaphor for feeling overwhelmed."
+      },
+      {
+        "type": "choose",
+        "say": "How does the tone change from the first week to the end of the story?",
+        "options": [
+          {"text": "From lonely and harsh to warm and hopeful."},
+          {"text": "From warm and hopeful to lonely and harsh."},
+          {"text": "It stays angry the whole way through."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Find the words for sounds in the first week. Now find the sounds at the end.",
+          "Wailed and snarled, then hum. Which way does the feeling move?"
+        ],
+        "praise": "Yes. The change in word choice shows the change in Lucia."
+      },
+      {
+        "type": "done",
+        "say": "You explained figurative language and showed how word choice creates tone!",
+        "offscreen": "Describe your street twice, once as if you are grumpy and once as if you love it. Ask someone at home to name the tone each time."
+      }
+    ]
+  }
+}

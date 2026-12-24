@@ -1,0 +1,102 @@
+{
+  "id": "g2-m08",
+  "number": 8,
+  "title": "Shapes and fractions of shapes",
+  "theme": "Name shapes by their sides and angles, find cubes, split rectangles into rows and columns of squares, and share shapes into halves, thirds and fourths.",
+  "lessons": ["g2-m08-l01", "g2-m08-l02", "g2-m08-l03", "g2-m08-l04", "g2-m08-l05", "g2-m08-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g2-m08-check-01",
+      "prompt": "Draw a triangle, a lopsided quadrilateral, a pentagon and a hexagon. Point to each one and say: 'What is this shape called? How do you know?'",
+      "lookFor": "Triangle, quadrilateral, pentagon, hexagon, each named by counting its sides or angles (3, 4, 5, 6).",
+      "ifNotYet": "Revisit g2-m08-l01. Play Straw Shape Shop for a week, a few minutes most days, then ask this item again on a new day.",
+      "standards": ["2.G.A.1"],
+      "lessons": ["g2-m08-l01"]
+    },
+    {
+      "id": "g2-m08-check-02",
+      "prompt": "Give your child a paper rectangle 2 inches by 3 inches and a ruler. Say: 'Split this into rows and columns of same-size squares. How many squares are there?'",
+      "lookFor": "Lines at every inch making 2 rows of 3 squares, and 6, found by adding 3 + 3 or by columns.",
+      "ifNotYet": "Revisit g2-m08-l04. Play Tile the Rectangle for a week, covering rectangles with 1-inch paper squares before drawing lines, then ask again on a new day.",
+      "standards": ["2.G.A.2"],
+      "lessons": ["g2-m08-l04"]
+    },
+    {
+      "id": "g2-m08-check-03",
+      "prompt": "Give your child a paper rectangle. Say: 'Split this into thirds. What do you call one share? How many thirds make the whole?'",
+      "lookFor": "3 equal strips; each is a third (a third of the rectangle); 3 thirds make the whole.",
+      "ifNotYet": "Revisit g2-m08-l05. Play Fraction Fold-Up for a week, folding thirds like a letter, then ask again on a new day.",
+      "standards": ["2.G.A.3"],
+      "lessons": ["g2-m08-l05"]
+    },
+    {
+      "id": "g2-m08-check-04",
+      "prompt": "Say: 'Draw a quadrilateral where all 4 sides are the same length. Use the ruler to show me they are equal.'",
+      "lookFor": "A square or a diamond with 4 sides that measure the same, such as 2 inches each.",
+      "ifNotYet": "Revisit g2-m08-l02. Play Clue Swap on dot paper for a week, then ask again on a new day.",
+      "standards": ["2.G.A.1"],
+      "lessons": ["g2-m08-l02"]
+    },
+    {
+      "id": "g2-m08-check-05",
+      "prompt": "Put a die and a cereal box on the table. Say: 'Which one is a cube? How do you know? How many faces does a cube have?'",
+      "lookFor": "The die is a cube because all 6 faces are squares of the same size. The box has 6 faces, but they are not all the same size.",
+      "ifNotYet": "Revisit g2-m08-l03. Play Cube or Not Museum for a week, then ask again on a new day.",
+      "standards": ["2.G.A.1"],
+      "lessons": ["g2-m08-l03"]
+    },
+    {
+      "id": "g2-m08-check-06",
+      "prompt": "Say: 'A rectangle is split into 4 rows of 5 same-size squares. How many squares? Tell me how you found it.'",
+      "lookFor": "20, by adding 5 + 5 + 5 + 5 or skip counting 5, 10, 15, 20, not by drawing and counting by 1s.",
+      "ifNotYet": "Revisit g2-m08-l04. Play Waffle Builder for a week, writing a sum for each waffle, then ask again on a new day.",
+      "standards": ["2.G.A.2"],
+      "lessons": ["g2-m08-l04"]
+    },
+    {
+      "id": "g2-m08-check-07",
+      "prompt": "Draw 2 same-size squares. Split one into 4 small squares and the other into 4 triangles from corner to corner. Say: 'Is each share a fourth? Is a small square the same amount as a triangle? How do you know?'",
+      "lookFor": "Yes to both. They are 4 equal shares of same-size wholes, so each is a fourth, even though the shapes are different.",
+      "ifNotYet": "Revisit g2-m08-l06. Play Cut and Cover for a week, then ask again on a new day.",
+      "standards": ["2.G.A.3"],
+      "lessons": ["g2-m08-l06"]
+    },
+    {
+      "id": "g2-m08-check-08",
+      "prompt": "Say: 'Which is bigger, a third of a sandwich or a fourth of the same sandwich? Why?'",
+      "lookFor": "A third, because the sandwich is split into fewer equal shares, so each share is bigger.",
+      "ifNotYet": "Revisit g2-m08-l05. Fold same-size paper rectangles into thirds and fourths and lay a third on a fourth to compare, a few times this week, then ask again.",
+      "standards": ["2.G.A.3"],
+      "lessons": ["g2-m08-l05"]
+    },
+    {
+      "id": "g2-m08-check-09",
+      "prompt": "Say: 'Draw a shape with 5 angles that doesn't look like a house. What is it called?'",
+      "lookFor": "Any closed shape with 5 straight sides and 5 angles, named a pentagon, checked by counting.",
+      "ifNotYet": "Revisit g2-m08-l02. Put 5 dots on paper, not in a line, and join them in order and back to the start. Do one shape a day from a clue card for a week.",
+      "standards": ["2.G.A.1"],
+      "lessons": ["g2-m08-l02"]
+    },
+    {
+      "id": "g2-m08-check-m1",
+      "prompt": "Say: 'Draw a quadrilateral with 4 square corners. Then split it into fourths. What is your shape called, and what is one share called?'",
+      "lookFor": "A rectangle or square (a quadrilateral) split into 4 equal shares, each called a fourth.",
+      "ifNotYet": "Revisit g2-m08-l02 and g2-m08-l05. Draw one shape from a clue each day and split it into equal shares, naming both the shape and the share. Try the item again in a week.",
+      "standards": ["2.G.A.1", "2.G.A.3"],
+      "lessons": ["g2-m08-l02", "g2-m08-l05"]
+    },
+    {
+      "id": "g2-m08-check-m2",
+      "prompt": "Say: 'Draw a square with sides 3 inches long. Split it into rows and columns of 1-inch squares. How many small squares are there? What shape is the big shape, and what shape is each small one?'",
+      "lookFor": "9 small squares (3 rows of 3), and both the big shape and each small one are squares, which are quadrilaterals.",
+      "ifNotYet": "Revisit g2-m08-l02 and g2-m08-l04. Draw squares from a clue with the ruler, then mark every inch and join the marks. Try the item again in a week.",
+      "standards": ["2.G.A.1", "2.G.A.2"],
+      "lessons": ["g2-m08-l02", "g2-m08-l04"]
+    }
+  ]
+}

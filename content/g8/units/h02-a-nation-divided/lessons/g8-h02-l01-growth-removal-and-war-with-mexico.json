@@ -1,0 +1,116 @@
+{
+  "id": "g8-h02-l01",
+  "order": 1,
+  "title": "Growth, removal and war with Mexico",
+  "strand": "history",
+  "domain": "Geography",
+  "standards": ["D2.Geo.12.6-8", "D2.His.3.6-8"],
+  "objective": "Your child graphs census numbers from Mississippi and finds the free movement, the forced movement and the removal behind them. They explain how changes in population changed the land, and use questions to judge why a person or group is historically significant.",
+  "objectiveChild": "I can explain how people moving, or being moved, changed the land, and say who matters in the story and why.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "Graph paper, a ruler and two colored pencils",
+    "A map of the United States",
+    "Eight slips of paper",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "removal", "meaning": "The forcing of Native nations off their land by the United States government." },
+    { "word": "territory", "meaning": "Land that a country holds but that is not yet a state." },
+    { "word": "treaty", "meaning": "A formal agreement between nations." },
+    { "word": "land grant", "meaning": "Land given to someone by a government, with a paper that says so." },
+    { "word": "historically significant", "meaning": "Worth remembering because of what changed, how deeply, for how many people or for how long." }
+  ],
+  "prerequisites": ["g8-h01-l02"],
+  "checks": [
+    {
+      "id": "g8-h02-l01-c1",
+      "prompt": "Say: 'In ten years, Mississippi went from mostly Choctaw and Chickasaw land to the center of cotton. Explain how the people changed and how that changed the land.'",
+      "lookFor": "Names removal of the two nations, planters moving in, and enslaved people brought by force. Links these to forests and farms turning into cotton fields.",
+      "ifNotYet": "Draw the third line on the graph together. Then say one sentence for each line: who, chose or forced, and what the land became.",
+      "standards": ["D2.Geo.12.6-8"],
+      "milestone": "Links population change to land use, and judges significance with questions."
+    },
+    {
+      "id": "g8-h02-l01-c2",
+      "prompt": "Say: 'Pick someone from this lesson who isn't a president. What would you ask to find out whether they matter in history? Do they?'",
+      "lookFor": "Asks a question about effect or meaning, such as how many people were affected or what the life shows, and answers it with a fact.",
+      "ifNotYet": "Practice on your own family: who changed the most for the most people, and how do you know?",
+      "standards": ["D2.His.3.6-8"],
+      "milestone": "Links population change to land use, and judges significance with questions."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-h02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Growth, removal and war with Mexico",
+        "instructions_parent": "Everything away but a pencil. In 2, an estimate is fine. In 3 and 8, look for a link between who came and what the land was used for.",
+        "items": [
+          { "type": "problem", "text": "What did the Indian Removal Act of 1830 lead to in Mississippi?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Mississippi had 65,659 enslaved people in 1830 and 195,211 in 1840. About how many times as many is that? Why did the number rise so fast?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "How did the use of the land in Mississippi change after 1830? Link it to the change in who lived there.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Name two things that happened as a result of the war with Mexico.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "The treaty promised that Mexicans could keep their property. Give two reasons why many lost it anyway.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Jackson called the land home to \"a few savage hunters\". How would you answer him, using a fact?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Write two questions that would help you decide whether Mariano Vallejo is historically significant. Then answer one of them.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A quiet farming valley gets a train line to a big city, and 40,000 people move there in ten years. Draw the valley before and after. Label three changes in how the land is used, and say who might lose.", "answer": "space", "space": 1.9 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "The map of the United States changed fast. So did the lives of the people on it.", "show": [{ "text": "1830" }, { "text": "1848" }] },
+      {
+        "type": "sort",
+        "say": "Mississippi, 1830 to 1840. Did this group choose to move, or was it forced?",
+        "bins": [{ "text": "Chose" }, { "text": "Forced" }],
+        "items": [
+          { "text": "cotton planters", "bin": 0 },
+          { "text": "the Choctaw nation", "bin": 1 },
+          { "text": "enslaved people from Virginia", "bin": 1 },
+          { "text": "shopkeepers", "bin": 0 }
+        ],
+        "hints": ["Who could have said no?", "The Choctaw were removed by the government. Enslaved people were moved by the people who held them."]
+      },
+      {
+        "type": "choose",
+        "say": "What did much of Mississippi's land become after removal?",
+        "options": [{ "text": "a national park" }, { "text": "cotton fields" }, { "text": "gold mines" }],
+        "answer": 1,
+        "hints": ["What crop did planters grow to sell?", "Enslaved people were forced to clear forest for this crop."]
+      },
+      {
+        "type": "choose",
+        "say": "In 1848, many Mexican families found themselves in the United States. How?",
+        "options": [{ "text": "The border moved" }, { "text": "They crossed a river to look for gold" }, { "text": "They were removed from Georgia" }],
+        "answer": 0,
+        "hints": ["Did the people move, or did something else?", "Mexico lost over half its land after a war, and people were already living on it."]
+      },
+      {
+        "type": "choose",
+        "say": "A treaty says you can keep your land. A new law says you must prove it in court, in another language, with a lawyer. What is likely to happen?",
+        "options": [{ "text": "Nothing changes for anyone" }, { "text": "The land becomes free" }, { "text": "Many owners lose land even though they were promised it" }],
+        "answer": 2,
+        "hints": ["What does a long court case cost?", "Even people who won often had to sell land to pay for the case."]
+      },
+      {
+        "type": "order",
+        "say": "Put these in order, first to last.",
+        "items": [{ "text": "Indian Removal Act" }, { "text": "War with Mexico begins" }, { "text": "Treaty with Mexico" }, { "text": "San Francisco has about 25,000 people" }],
+        "hints": ["Which one belongs to 1830?", "The war ran from 1846 to 1848. The gold seekers came mostly in 1849."]
+      },
+      {
+        "type": "choose",
+        "say": "Which question best tests whether a person is historically significant?",
+        "options": [{ "text": "Was the person nice?" }, { "text": "What did they look like?" }, { "text": "What changed because of them, and for how many people?" }],
+        "answer": 2,
+        "hints": ["Does significant mean good, famous or important in its effects?", "Look for the question about change."]
+      },
+      { "type": "done", "say": "You can see the people inside the numbers now.", "offscreen": "Pick a place near you. Find out who lived there 200 years ago." }
+    ]
+  }
+}

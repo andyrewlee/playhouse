@@ -1,0 +1,22 @@
+{
+  "id": "k3-book-f04",
+  "unit": "k3-f04",
+  "title": "Big Pig",
+  "decodable_patterns": ["CVC short a", "CVC short i (pig, dig, did, big, pit, fit)", "VC words (in, it)"],
+  "sight_words": ["I", "a", "see", "the", "is", "to", "and", "like"],
+  "pages": [
+    {"text": "I see a pig. It is Big Pig.", "picture_idea": "Big Pig, a large pink pig with mud on the snout, smiling over the fence.", "picture": "pig"},
+    {"text": "Big Pig can dig. Dig, Pig, dig!", "picture_idea": "Big Pig digging in the dirt, with clumps flying everywhere.", "picture": "dig"},
+    {"text": "Big Pig did dig a big pit.", "picture_idea": "A deep, round hole in the ground, with Big Pig standing proudly beside it."},
+    {"text": "Big Pig sat in the pit.", "picture_idea": "Big Pig sitting snugly in the pit, only the ears and snout poking out.", "picture": "sit"},
+    {"text": "Pat the cat ran to the pit.", "picture_idea": "Pat the fat cat running to the edge of the pit, still wearing the tan hat.", "picture": "cat"},
+    {"text": "Pat can fit in the pit. Pat and Big Pig nap.", "picture_idea": "Pat curled up in the pit next to Big Pig, both asleep.", "picture": "nap"},
+    {"text": "Nat ran to the pit. Is Nat in? Nat is in!", "picture_idea": "Nat the rat jumping into the pit, grabbing the tan hat back.", "picture": "rat"},
+    {"text": "I like Big Pig, Pat and Nat. Big Pig, Pat and Nat like the pit!", "picture_idea": "The three friends asleep together in the pit. On the fence above, a spotted dog hops along with its tail up."}
+  ],
+  "questions": [
+    "What did Big Pig dig?",
+    "Who came to the pit? What did they do there?",
+    "Look at the last picture. Who is hopping on the fence? What do you think will happen next?"
+  ]
+}

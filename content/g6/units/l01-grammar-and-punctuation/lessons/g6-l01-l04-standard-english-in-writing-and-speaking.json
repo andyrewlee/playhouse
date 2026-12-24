@@ -1,0 +1,127 @@
+{
+  "id": "g6-l01-l04",
+  "order": 4,
+  "title": "Standard English in writing and speaking",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.6.1.e"],
+  "objective": "Your child recognizes common variations from standard English in their own and others' writing and speaking, such as should of, double negatives, we was, I seen and real good, and knows that many are normal in casual speech or in a dialect. They use strategies to change them to conventional English when the audience calls for it: reading aloud slowly, crossing out phrases to find the subject, keeping a personal watch list and checking a reference.",
+  "objectiveChild": "I can spot language that isn't standard English and change it when I'm writing or speaking formally.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Lined paper",
+    "A pencil",
+    "A red pencil",
+    "Index cards",
+    "A hairbrush or wooden spoon to use as a microphone",
+    "A dictionary or grammar handbook",
+    "A piece of writing your child did recently",
+    "A timer"
+  ],
+  "vocabulary": [
+    {"word": "standard English", "meaning": "The form of English expected in formal writing and speaking, such as essays, news reports, speeches and job applications."},
+    {"word": "variation", "meaning": "A way of using English that differs from standard English, such as a dialect word, casual slang or a common slip like should of."},
+    {"word": "dialect", "meaning": "The way English is spoken by people of a certain region or community, with its own regular words and grammar."},
+    {"word": "subject-verb agreement", "meaning": "Making a verb match its subject: one box is, two boxes are."},
+    {"word": "double negative", "meaning": "Two negative words in one idea, such as don't and no in I don't have no time. Standard English uses one."},
+    {"word": "audience", "meaning": "The people who will read or hear what you say or write."}
+  ],
+  "prerequisites": ["g6-l01-l03"],
+  "checks": [
+    {
+      "id": "g6-l01-l04-c1",
+      "prompt": "Write: 'Me and my sister should of left earlier. The line of cars were long, and we didn't have no snacks.' Ask your child to find every variation from standard English and fix it.",
+      "lookFor": "My sister and I should have left earlier. The line of cars was long, and we didn't have any snacks (or we had no snacks). Four fixes: my sister and I, should have, was, any.",
+      "ifNotYet": "For a few days, fix one short sentence a day with one variation in it, and name the strategy that found it.",
+      "standards": ["L.6.1.e"],
+      "milestone": "Secure: all four found and fixed without a hint."
+    },
+    {
+      "id": "g6-l01-l04-c2",
+      "prompt": "Say: 'Name two strategies for catching nonstandard English in your own writing. Then use one of them on this sentence: The box of old photos are in the attic.'",
+      "lookFor": "Two real strategies, such as reading aloud slowly, crossing out the of phrase to find the subject, keeping a watch list of your own patterns, or checking a grammar handbook. The fix: The box of old photos is in the attic, because box is the subject.",
+      "ifNotYet": "Make the editing toolkit cards from the lesson together and use one card a day on a sentence from your child's writing for about a week.",
+      "standards": ["L.6.1.e"],
+      "milestone": "Secure: two strategies named and the sentence fixed."
+    },
+    {
+      "id": "g6-l01-l04-c3",
+      "prompt": "Say aloud: 'I seen that documentary already, and it was real good.' Ask: 'How would you say this in a class presentation? Why would you change it there, and not with your friends?'",
+      "lookFor": "I have seen (or I saw) that documentary already, and it was really good (or very good, or excellent). Your child explains that a presentation is formal and the audience expects standard English, while friends share a casual way of talking.",
+      "ifNotYet": "Play Formal or friendly switcheroo for a few days, saying one piece of news both ways and naming what changed.",
+      "standards": ["L.6.1.e"],
+      "milestone": "Secure: both changes made with a reason about audience."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-l01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Standard English in writing and speaking",
+        "instructions_parent": "Your child rewrites each sentence in standard English and names the strategy that helped, such as checking the helper verb or crossing out the extra words.",
+        "items": [
+          {"type": "problem", "text": "The Hawks could of won the playoff game if it hadn't rained.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "We was the first ones in line for the new ride at the fair.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "My little brother don't like broccoli.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Nobody said nothing about a quiz.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "I seen the eclipse from our backyard.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The bag of apples are on the counter.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Siobhan sings real good.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Them shoes are too small for me.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Each of the players have a water bottle.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write the same sentence about your weekend twice: once to a friend and once in a letter to the principal.", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Standard English is the form expected in formal writing and speaking. A good writer knows how to check for it.", "show": {"text": "Casual: We was gonna go. Formal: We were going to go."}},
+      {
+        "type": "choose",
+        "say": "Which sentence uses standard English?",
+        "options": [{"text": "We should have brought an umbrella."}, {"text": "We should of brought an umbrella."}, {"text": "We should have brung an umbrella."}],
+        "answer": 0,
+        "hints": ["Should of sounds like a short form of two words. Which two?", "Check the verb after the helper, too. The past form of bring is brought."]
+      },
+      {
+        "type": "choose",
+        "say": "Pick the verb for the blank. The box of old photos ___ in the attic.",
+        "options": [{"text": "are"}, {"text": "be"}, {"text": "is"}],
+        "answer": 2,
+        "hints": ["Cross out the words of old photos. What is the subject now?", "Box is one thing, so it needs a singular verb."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence has only one negative word?",
+        "options": [{"text": "I don't have no homework tonight."}, {"text": "I don't have any homework tonight."}, {"text": "I ain't got no homework tonight."}],
+        "answer": 1,
+        "hints": ["Count the negative words, such as don't, ain't and no, in each sentence.", "Standard English uses one negative word for one idea."]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the sentences: standard English, or a variation?",
+        "bins": [{"text": "Standard"}, {"text": "Variation"}],
+        "items": [{"text": "We were late.", "bin": 0}, {"text": "We was late.", "bin": 1}, {"text": "She doesn't know.", "bin": 0}, {"text": "She don't know.", "bin": 1}, {"text": "I saw the comet.", "bin": 0}, {"text": "I seen the comet.", "bin": 1}],
+        "hints": ["Look at the verb in each sentence. Does it match its subject?", "In standard English, seen needs a helper such as have."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence would fit a formal speech?",
+        "options": [{"text": "The team played real good in the final game."}, {"text": "The team played really well in the final game."}, {"text": "The team played super good in the final game."}],
+        "answer": 1,
+        "hints": ["The word after played tells how the team played. Should it be good or well?", "Also check real and super. Which choice uses a word a news anchor would use?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which strategy helps most with this sentence? The list of chores are on the fridge.",
+        "options": [{"text": "Count the words in the sentence."}, {"text": "Make the sentence longer."}, {"text": "Cross out the of phrase to find the subject."}],
+        "answer": 2,
+        "hints": ["What kind of problem is in this sentence: spelling, agreement or length?", "Agreement problems hide when a phrase sits between the subject and the verb."]
+      },
+      {"type": "done", "say": "You spotted variations and chose standard English for formal moments.", "offscreen": "Add one pattern you often use to your personal watch list, and check for it in your next piece of writing."}
+    ]
+  }
+}

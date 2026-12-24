@@ -1,0 +1,152 @@
+{
+  "id": "g4-l02-l04",
+  "order": 4,
+  "title": "Similes and metaphors",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.4.5.a"],
+  "objective": "Your child explains the meaning of simple similes and metaphors in context. A simile compares two different things using like or as (as pretty as a picture, slept like a log); a metaphor says one thing is another (the classroom was a zoo). Your child names the two things being compared, finds what they have in common, and uses the sentence to explain what the author really means.",
+  "objectiveChild": "I can explain what a simile or a metaphor means by finding the two things being compared and what they share.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A pillowcase or bag",
+    "A cotton ball",
+    "Sandpaper or a nail file",
+    "An ice cube in a small cup",
+    "A smooth rock",
+    "A feather or a tissue",
+    "Index cards",
+    "A marker",
+    "Paper folded in half for drawing",
+    "Crayons or colored pencils",
+    "A pencil",
+    "10 coins or buttons, two kinds",
+    "A small notebook"
+  ],
+  "vocabulary": [
+    {"word": "simile", "meaning": "A comparison of two different things using the word like or as: as cold as ice."},
+    {"word": "metaphor", "meaning": "A comparison that says one thing is another, without like or as: the snow was a blanket."},
+    {"word": "compare", "meaning": "To look at how two things are alike."},
+    {"word": "as pretty as a picture", "meaning": "Very pretty, as lovely as a painting or photo."},
+    {"word": "figurative language", "meaning": "Words used in a creative way to mean more than what they say, such as similes and metaphors."}
+  ],
+  "prerequisites": ["g4-l02-l03"],
+  "checks": [
+    {
+      "id": "g4-l02-l04-c1",
+      "prompt": "Say: 'After the rain, the garden was as pretty as a picture. Is that a simile or a metaphor? What does it mean?'",
+      "lookFor": "A simile, because it uses as; it means the garden looked very pretty, as lovely as a painting or photograph.",
+      "ifNotYet": "Point to the word as and ask, 'What two things are being compared? What is lovely about a picture?' Then try two more as similes together.",
+      "standards": ["L.4.5.a"],
+      "milestone": "Secure: names it a simile and explains the meaning, with no hint."
+    },
+    {
+      "id": "g4-l02-l04-c2",
+      "prompt": "Say: 'By the end of the field trip, our tired class was a herd of turtles crawling back to the bus. What two things are compared, and what does the author mean?'",
+      "lookFor": "The class is compared to a herd of turtles; the class was moving very slowly because everyone was tired. Your child calls it a metaphor because it says the class was the turtles.",
+      "ifNotYet": "Ask, 'How do turtles move? Why would a tired class move that way?' Then draw the literal picture and the real meaning side by side.",
+      "standards": ["L.4.5.a"],
+      "milestone": "Secure: both things named and the meaning explained, with no hint."
+    },
+    {
+      "id": "g4-l02-l04-c3",
+      "prompt": "Say: 'I like soup. Mia's hands were like ice after building the snowman. Which sentence has a simile? Why isn't the other one a simile?'",
+      "lookFor": "The second one: Mia's hands are compared to ice, so they were very cold. In the first sentence, like means enjoy, and nothing is being compared.",
+      "ifNotYet": "Ask, 'In each sentence, are two different things being compared?' Sort a few like sentences into compares and doesn't compare.",
+      "standards": ["L.4.5.a"],
+      "milestone": "Secure: picks the simile and explains why like in the other sentence isn't a comparison, with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-l02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Similes and metaphors",
+        "instructions_parent": "Read each sentence aloud. For 1 to 7, your child writes simile or metaphor, the two things compared, and what it means.",
+        "items": [
+          {"type": "problem", "text": "The kitten's fur was as soft as a cloud.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "When Dad found out about the broken window, he was a volcano.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Olu's new puppy eats like a horse.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The highway was a parking lot during the snowstorm; no one moved for an hour.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "After practicing for weeks, Zainab played the piano like a professional.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The old blanket was a warm hug on a cold night.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The test questions were as easy as pie.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which one is not a simile: \"I like summer best\" or \"The pool water was like a warm bath\"? Why?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Finish this simile in your own words: \"The empty house was as quiet as ...\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write a metaphor about a place you know, then explain it.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A simile compares two different things using like or as. A metaphor says one thing is another. Find the two things and what they share.", "show": {"text": "Simile: as cold as ice. Metaphor: The snow was a white blanket."}},
+      {
+        "type": "choose",
+        "say": "Grandpa's hands were as rough as sandpaper after a day in the garden. What does this simile tell you?",
+        "options": [{"text": "his hands felt very rough and scratchy"}, {"text": "his hands were made of paper"}, {"text": "his hands were clean and soft"}],
+        "answer": 0,
+        "hints": ["Two things are compared: Grandpa's hands and sandpaper. How does sandpaper feel?", "Were his hands really made of sandpaper, or did they feel like it?"],
+        "praise": "Yes. Sandpaper is rough, so his hands felt very rough."
+      },
+      {
+        "type": "sort",
+        "say": "Is each one a simile or a metaphor? Sort them.",
+        "bins": [{"text": "Simile"}, {"text": "Metaphor"}],
+        "items": [
+          {"text": "The runner was as fast as a cheetah.", "bin": 0},
+          {"text": "The snow was a white blanket on the field.", "bin": 1},
+          {"text": "The baby slept like a log.", "bin": 0},
+          {"text": "The classroom was a zoo before the bell rang.", "bin": 1},
+          {"text": "Her cheeks were as red as apples.", "bin": 0},
+          {"text": "The lake was a mirror in the morning.", "bin": 1}
+        ],
+        "hints": ["Look for the words like or as in each sentence.", "If it says one thing is another, with no like or as, it's a metaphor."],
+        "praise": "Great sorting. You can tell the two kinds of comparisons apart."
+      },
+      {
+        "type": "choose",
+        "say": "The classroom was a zoo before the bell rang. What does the author mean?",
+        "options": [{"text": "there were real animals in the classroom"}, {"text": "the classroom was wild and noisy"}, {"text": "the class was learning about zoos"}],
+        "answer": 1,
+        "hints": ["Two things are compared: the classroom and a zoo. What is a zoo like?", "Think of the sounds and movement at a zoo. How was the classroom like that before the bell?"],
+        "praise": "Right. A metaphor: the classroom was as loud and busy as a zoo."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence has a simile?",
+        "options": [{"text": "I like my bike a lot."}, {"text": "Dad's snoring was as loud as a lawn mower."}, {"text": "The bus was late again."}],
+        "answer": 1,
+        "hints": ["A simile compares two different things. Which sentence compares two things?", "In I like my bike, like means enjoy. Which sentence puts two different things side by side with like or as?"],
+        "praise": "Yes. Dad's snoring is compared to a lawn mower."
+      },
+      {
+        "type": "choose",
+        "say": "My big brother is a night owl. He stays up reading long after everyone else is asleep. What does night owl mean here?",
+        "options": [{"text": "a bird that hunts at night"}, {"text": "someone who likes to stay up late"}, {"text": "someone who is afraid of the dark"}],
+        "answer": 1,
+        "hints": ["Is the brother really a bird? Read the next sentence.", "Owls are awake at night. What does the brother do at night?"],
+        "praise": "Right. The brother is like an owl because he's awake late at night."
+      },
+      {
+        "type": "choose",
+        "say": "Lena's backpack was as heavy as a sack of bricks. What does this simile tell you?",
+        "options": [{"text": "her backpack was full of bricks"}, {"text": "her backpack was bright red"}, {"text": "her backpack was very heavy"}],
+        "answer": 2,
+        "hints": ["What two things are being compared?", "What is a sack of bricks like when you try to lift it?"],
+        "praise": "Yes. It was so heavy it felt like bricks, even though it wasn't full of them."
+      },
+      {
+        "type": "choose",
+        "say": "The stars were diamonds scattered across the dark sky. Which two things does this metaphor compare?",
+        "options": [{"text": "stars and diamonds"}, {"text": "diamonds and the dark"}, {"text": "the sky and the ground"}],
+        "answer": 0,
+        "hints": ["A metaphor says one thing is another. Find the word were.", "Look at the words just before were. What is being called diamonds?"],
+        "praise": "Right. Stars and diamonds both sparkle and shine."
+      },
+      {"type": "done", "say": "You explained similes and metaphors like a real reader!", "offscreen": "Fold a paper in half. Draw the silly literal picture of a simile or metaphor on one side, like a classroom full of zoo animals, and what it really means on the other."}
+    ]
+  }
+}

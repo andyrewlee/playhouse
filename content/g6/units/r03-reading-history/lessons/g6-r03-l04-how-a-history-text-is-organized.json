@@ -1,0 +1,165 @@
+{
+  "id": "g6-r03-l04",
+  "order": 4,
+  "title": "How a history text is organized",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RH.6-8.5", "RH.6-8.4"],
+  "objective": "Your child describes how a history text presents information: sequentially, comparatively or causally, and shows that one article about the printing press uses a different structure in different sections, naming the signal words and mapping each section as a timeline, a T-chart or a chain of causes. They also determine the meaning of history words as the article uses them, such as scribe, manuscript, movable type, censor and Reformation.",
+  "objectiveChild": "I can tell whether a history text is told in time order, as a comparison or as cause and effect, and work out the history words it uses.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The article The Machine That Copied Books, printed in large type",
+    "Highlighters or colored pencils in three colors",
+    "A timer",
+    "A large sheet of paper",
+    "12 index cards for the game Shape Shout",
+    "Sticky notes",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "sequential", "meaning": "Told in time order, one event or step after another."},
+    {"word": "comparative", "meaning": "Showing how two or more things are alike and different."},
+    {"word": "causal", "meaning": "Showing why something happened and what it led to: cause and effect."},
+    {"word": "signal word", "meaning": "A word that shows how ideas connect, such as then, however or because."},
+    {"word": "scribe", "meaning": "A person whose job was copying texts by hand."},
+    {"word": "movable type", "meaning": "Single letters or characters that can be arranged to print a page, then taken apart and used again."},
+    {"word": "censor", "meaning": "To decide what may or may not be printed, said or shown."}
+  ],
+  "prerequisites": ["g6-r03-l03", "g6-r02-l05"],
+  "checks": [
+    {
+      "id": "g6-r03-l04-c1",
+      "prompt": "Ask: 'How does the article present information in Gutenberg's workshop, in East and West and in What changed? Prove each with a signal word.'",
+      "lookFor": "Gutenberg's workshop: time order (first, next, then, around 1455). East and West: comparison (however, on the other hand). What changed: cause and effect (because, so, as, led to).",
+      "ifNotYet": "Have your child highlight signal words in three colors again, then ask of each section 'Does it answer when, how are they different, or why?'",
+      "standards": ["RH.6-8.5"],
+      "milestone": "Describes how a text presents information: sequentially, comparatively or causally."
+    },
+    {
+      "id": "g6-r03-l04-c2",
+      "prompt": "Ask: 'What do manuscript and censor mean as the article uses them? Show me the words that helped.'",
+      "lookFor": "Manuscript: a handwritten book (\"Handwritten books, called manuscripts\"). Censor: to decide what may and may not be printed (\"deciding what could and could not be printed\").",
+      "ifNotYet": "Read each sentence aloud together and ask 'Does the author explain the word right next to it? Where?' Then have your child say the meaning in their own words.",
+      "standards": ["RH.6-8.4"],
+      "milestone": "Determines the meaning of history words as they are used in a text."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-r03-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How a history text is organized",
+        "instructions_parent": "Your child reads East and West and the last paragraph aloud on their own first. Then read each question aloud; your child writes the answers. Highlighters in three colors help with questions 1, 3 and 5.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "How is the section Gutenberg's workshop organized? Give three signal words or phrases from it.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Ifeoma is drawing a comic strip of Gutenberg's workshop, one panel per step. List the steps for her panels in order, as the section gives them.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "How is the section East and West organized? Quote the word that signals the main contrast.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Rahul says printers in Asia carved whole wooden blocks because nobody there had thought of movable type. Is Rahul right? Use East and West to explain why many printers carved blocks.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "How is the section What changed organized? Quote two signal words.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Complete the chain: cheaper books → ___________________ → ___________________", "answer": "none"},
+          {"type": "problem", "text": "At a museum, Lucía sees a sign that says \"manuscript, about 1420.\" Using the article, what is she looking at? What clue in the article told you?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Hamid reads that a ruler in the 1500s tried to censor the printers in his city. Using the article's meaning of censor, what was the ruler trying to do?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which structure does the first section, A world of handwritten books, mostly use? Explain.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Why do you think the author put East and West between Gutenberg's workshop and What changed? What job does it do there?", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read The Machine That Copied Books together before this game. Your child matches sections and sentences to their structure, finds signal words, puts Gutenberg's steps in order and works out history words.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "History texts are built in shapes. Time order tells when. Comparison tells how things differ. Cause and effect tells why.",
+        "show": {"text": "Then? However? Because?"}
+      },
+      {
+        "type": "sort",
+        "say": "How does each sentence present information?",
+        "bins": [{"text": "Time order"}, {"text": "Comparison"}, {"text": "Cause and effect"}],
+        "items": [
+          {"text": "First, he cast single letters in metal. Next, he mixed an ink.", "bin": 0},
+          {"text": "However, Chinese writing used thousands of characters.", "bin": 1},
+          {"text": "Because printed books were cheaper, more people could buy them.", "bin": 2},
+          {"text": "His ideas led to the Protestant Reformation.", "bin": 2},
+          {"text": "European languages, on the other hand, used an alphabet.", "bin": 1}
+        ],
+        "hints": [
+          "Find the signal word in each sentence first.",
+          "First and next show order. However and on the other hand show contrast. Because and led to show why."
+        ],
+        "praise": "Nice work. The signal words gave each sentence away."
+      },
+      {
+        "type": "choose",
+        "say": "Which structure does the section East and West mostly use?",
+        "options": [
+          {"text": "Time order"},
+          {"text": "Cause and effect"},
+          {"text": "Comparison"}
+        ],
+        "answer": 2,
+        "hints": [
+          "What two things does the section set side by side?",
+          "Asia and Europe: is the section about when, or about how they differ?"
+        ],
+        "praise": "Right. It compares printing in Asia and in Europe."
+      },
+      {
+        "type": "order",
+        "say": "Put Gutenberg's steps in the order the article gives them.",
+        "items": [
+          {"text": "Cast single letters in metal with a mold"},
+          {"text": "Mix an oil-based ink"},
+          {"text": "Adapt a screw press"},
+          {"text": "Set the letters in a frame and print"},
+          {"text": "Take the letters apart to use again"}
+        ],
+        "hints": [
+          "Look for first, next and then in Gutenberg's workshop.",
+          "The letters had to exist before they could be set in a frame."
+        ],
+        "praise": "Yes. A time-order section gives you the steps ready to list."
+      },
+      {
+        "type": "choose",
+        "say": "Which is an effect of cheaper books, according to What changed?",
+        "options": [
+          {"text": "More people learned to read."},
+          {"text": "Bi Sheng made type from baked clay."},
+          {"text": "Scribes wrote with quill pens."}
+        ],
+        "answer": 0,
+        "hints": [
+          "An effect comes after its cause and because of it.",
+          "Find the sentence that begins As books became cheaper."
+        ],
+        "praise": "Exactly. Cheaper books led to more readers."
+      },
+      {
+        "type": "choose",
+        "say": "What does scribe mean in the article?",
+        "options": [
+          {"text": "A tool for scratching letters into metal"},
+          {"text": "A person whose job was copying texts by hand"},
+          {"text": "A kind of printing press"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Read the words right after Scribes in the first section.",
+          "The author explains it between two commas."
+        ],
+        "praise": "Right. The author defined it for you."
+      },
+      {
+        "type": "done",
+        "say": "You saw the shape of a history text: when, how they differ, and why!",
+        "offscreen": "In your history book, find one sentence in time order and one with because, and read them to your grown-up."
+      }
+    ]
+  }
+}

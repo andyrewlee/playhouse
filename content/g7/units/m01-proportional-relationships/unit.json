@@ -1,0 +1,110 @@
+{
+  "id": "g7-m01",
+  "number": 1,
+  "title": "Proportional relationships",
+  "theme": "Find unit rates when the amounts are fractions, decide whether two quantities are proportional from a table or a graph, find the constant of proportionality wherever a relationship is shown, write equations of the form y = kx, and explain what points such as (0, 0) and (1, r) mean on a graph, with measuring cups, grid paper, receipts and real prices.",
+  "lessons": ["g7-m01-l01", "g7-m01-l02", "g7-m01-l03", "g7-m01-l04", "g7-m01-l05"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g7-m01-check-01",
+      "prompt": "Say: 'Ria walks 2/3 mile every 1/6 hour. What is her speed in miles per hour? Show the division.'",
+      "lookFor": "4 miles per hour: (2/3) ÷ (1/6) = 2/3 × 6 = 4. Your child names the units, and may check that six sixths of an hour make 1 hour, so 6 × 2/3 = 4 miles.",
+      "ifNotYet": "Revisit g7-m01-l01. Draw a double number line in sixths of an hour and fill in 2/3 mile for each sixth. Find one fraction speed a day for a week, then ask again.",
+      "standards": ["7.RP.A.1", "MP6"],
+      "lessons": ["g7-m01-l01"]
+    },
+    {
+      "id": "g7-m01-check-02",
+      "prompt": "Write two tables. Table 1: pounds of cheese 2, 5, 8 and cost $7, $17.50, $28. Table 2: hours parked 1, 2, 3 and parking fee $5, $8, $11. Say: 'Which table is proportional? Prove it.'",
+      "lookFor": "Table 1 is proportional: 7 ÷ 2, 17.50 ÷ 5 and 28 ÷ 8 are all 3.5, so $3.50 per pound. Table 2 is not: 5 ÷ 1 = 5, 8 ÷ 2 = 4 and 11 ÷ 3 is about 3.67.",
+      "ifNotYet": "Revisit g7-m01-l02. Add a 'y ÷ x' column to every table and fill it in row by row. Test one table a day for a week, then ask again.",
+      "standards": ["7.RP.A.2.a"],
+      "lessons": ["g7-m01-l02"]
+    },
+    {
+      "id": "g7-m01-check-03",
+      "prompt": "Draw a line from (0, 0) through (5, 8) on grid paper. Say: 'What is the constant of proportionality of this line? Then: a fountain pumps 45 liters every 3 minutes. What is its constant of proportionality in liters per minute?'",
+      "lookFor": "8 ÷ 5 = 1.6 for the line, so the point (1, 1.6) is on it. The fountain's constant is 45 ÷ 3 = 15 liters per minute.",
+      "ifNotYet": "Revisit g7-m01-l03. Write 'y ÷ x' above every division and say the units. Find one constant a day, alternating graphs and stories, for a week, then ask again.",
+      "standards": ["7.RP.A.2.b"],
+      "lessons": ["g7-m01-l03"]
+    },
+    {
+      "id": "g7-m01-check-04",
+      "prompt": "Say: 'Bananas cost $0.60 per pound. Write an equation for the cost c of p pounds. Use it to find the cost of 7 pounds, and how many pounds $4.80 buys.'",
+      "lookFor": "c = 0.6p. 7 pounds cost $4.20. $4.80 buys 8 pounds, because 4.80 ÷ 0.60 = 8. Your child says what c and p stand for.",
+      "ifNotYet": "Revisit g7-m01-l04. Say the rule in words first ('cost equals 0.60 times pounds'), then swap in letters. Write one price equation a day for a week, then ask again.",
+      "standards": ["7.RP.A.2.c"],
+      "lessons": ["g7-m01-l04"]
+    },
+    {
+      "id": "g7-m01-check-05",
+      "prompt": "Draw a line from (0, 0) through (3, 36), with hours worked on the x-axis and dollars earned on the y-axis. Say: 'What does the point (3, 36) mean? What does (0, 0) mean? Find the point (1, r) and tell me what it means.'",
+      "lookFor": "(3, 36): 3 hours of work earn $36. (0, 0): 0 hours earn $0. (1, 12): $12 per hour, the unit rate. Your child uses both units each time.",
+      "ifNotYet": "Revisit g7-m01-l05. Use the sentence frame '___ hours earn $___' for every point. Explain one point a day for a week, then ask again.",
+      "standards": ["7.RP.A.2.d"],
+      "lessons": ["g7-m01-l05"]
+    },
+    {
+      "id": "g7-m01-check-06",
+      "prompt": "Say: 'A recipe uses 1/2 cup of sugar for every 3/4 cup of flour. How much sugar goes with 1 cup of flour? How much flour goes with 1 cup of sugar?'",
+      "lookFor": "2/3 cup of sugar per cup of flour, because (1/2) ÷ (3/4) = 1/2 × 4/3 = 4/6. And 1 1/2 cups of flour per cup of sugar, because (3/4) ÷ (1/2) = 3/4 × 2 = 6/4.",
+      "ifNotYet": "Revisit g7-m01-l01. Write the units above each fraction before dividing, and check the answer with measuring cups. Do one recipe rate a day for a week, then ask again.",
+      "standards": ["7.RP.A.1"],
+      "lessons": ["g7-m01-l01"]
+    },
+    {
+      "id": "g7-m01-check-07",
+      "prompt": "On grid paper, draw three graphs: a straight line from (0, 0) through (2, 5); a straight line from (0, 3) through (2, 7); and a curve through (0, 0), (1, 1), (2, 4) and (3, 9). Say: 'Which graph is proportional? For each of the others, which test does it fail?'",
+      "lookFor": "Only the first is proportional: straight and through (0, 0). The second is straight but starts at (0, 3). The third goes through (0, 0) but is not a straight line.",
+      "ifNotYet": "Revisit g7-m01-l02. Give the two tests one at a time: lay a ruler on the graph, then put a finger on (0, 0). Test one graph a day for a week, then ask again.",
+      "standards": ["7.RP.A.2.a", "MP7"],
+      "lessons": ["g7-m01-l02"]
+    },
+    {
+      "id": "g7-m01-check-08",
+      "prompt": "Say: 'What is the constant of proportionality in y = 0.6x? A machine makes 84 bottles in 7 minutes. What is the constant if bottles are y and minutes are x? What is it if minutes are y and bottles are x?'",
+      "lookFor": "0.6. 12 bottles per minute (84 ÷ 7). 1/12 minute per bottle (7 ÷ 84). Your child explains that switching x and y gives the reciprocal.",
+      "ifNotYet": "Revisit g7-m01-l03. Circle the number in front of x in each equation, and write the quantity names above 'y ÷ x' for each story. Do one of each a day for a week, then ask again.",
+      "standards": ["7.RP.A.2.b", "MP2"],
+      "lessons": ["g7-m01-l03"]
+    },
+    {
+      "id": "g7-m01-check-09",
+      "prompt": "Write a table: x 4, 6, 10 and y 10, 15, 25. Say: 'Write an equation for this table and use it to find y when x is 12. Your friend says y = x + 6 also works, because 4 + 6 = 10. Is your friend right?'",
+      "lookFor": "y = 2.5x, and when x is 12, y is 30. The friend is not right: y = x + 6 fits the first row only. For x = 6 it gives 12, not 15, and it is not proportional because x = 0 gives 6.",
+      "ifNotYet": "Revisit g7-m01-l04. Find y ÷ x in each row, then test any equation on every row, not just the first. Write one equation from a table a day for a week, then ask again.",
+      "standards": ["7.RP.A.2.c"],
+      "lessons": ["g7-m01-l04"]
+    },
+    {
+      "id": "g7-m01-check-10",
+      "prompt": "Draw a line from (0, 0) through (5, 30), with seconds on the x-axis and meters run on the y-axis. Say: 'Sam says (0, 0) means the runner stood still the whole race, and (1, 5) shows the speed. Is Sam right? Convince me.'",
+      "lookFor": "No on both. (0, 0) means at 0 seconds the runner has run 0 meters: the start of the race. The unit rate point is (1, 6), because 30 ÷ 5 = 6, so the speed is 6 meters per second; (1, 5) is not on the line.",
+      "ifNotYet": "Revisit g7-m01-l05. Use the frame 'after ___ seconds, ___ meters' for each point, and find r by dividing y by x. Do one 'convince me' graph a day for a week, then ask again.",
+      "standards": ["7.RP.A.2.d", "MP3"],
+      "lessons": ["g7-m01-l05"]
+    },
+    {
+      "id": "g7-m01-check-m1",
+      "prompt": "Say: 'Zoe jogs 3/4 mile every 1/8 hour. Find her speed in miles per hour. Write an equation for the distance d she jogs in h hours, and use it to find how far she jogs in 1/2 hour.'",
+      "lookFor": "6 miles per hour, because (3/4) ÷ (1/8) = 3/4 × 8 = 6. The equation is d = 6h, and in 1/2 hour she jogs 6 × 1/2 = 3 miles. Does your child use the unit rate as the k in the equation?",
+      "ifNotYet": "Revisit g7-m01-l01 and g7-m01-l04. For a week, find one fraction unit rate a day, then write its y = kx equation and use it for a new amount. Then try the item again.",
+      "standards": ["7.RP.A.1", "7.RP.A.2.c", "MP6"],
+      "lessons": ["g7-m01-l01", "g7-m01-l04"]
+    },
+    {
+      "id": "g7-m01-check-m2",
+      "prompt": "Draw two lines with months on the x-axis and dollars on the y-axis. Plan A: a straight line from (0, 0) through (2, 30). Plan B: a straight line from (0, 10) through (2, 30). Say: 'Which plan's cost is proportional to the months? For that plan, what do (0, 0) and (1, r) mean? What does the point (0, 10) mean for the other plan?'",
+      "lookFor": "Plan A is proportional: straight and through (0, 0). (0, 0) means 0 months cost $0, and (1, 15) means $15 per month. Plan B is not proportional; (0, 10) means a $10 fee before any months.",
+      "ifNotYet": "Revisit g7-m01-l02 and g7-m01-l05. For a week, test one graph a day with the two tests, and if it passes, read its (0, 0) and (1, r) points in a sentence. Then try the item again.",
+      "standards": ["7.RP.A.2.a", "7.RP.A.2.d", "MP3"],
+      "lessons": ["g7-m01-l02", "g7-m01-l05"]
+    }
+  ]
+}

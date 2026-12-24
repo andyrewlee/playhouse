@@ -1,0 +1,227 @@
+{
+  "id": "k3-r03-l04",
+  "order": 4,
+  "title": "Connecting ideas",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 11,
+  "standards": ["RI.K.3"],
+  "objective": "With prompting, your child describes the connection between two events or pieces of information in a nonfiction text: one thing makes another happen ('The drops got heavy, so they fell') or one thing comes before another ('First the sun warms the water, then it floats up'). They use connecting words such as so, because, first and then.",
+  "objectiveChild": "I can tell how two ideas in a true book connect, using so, because, first and then.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "The read-aloud 'Where Does Rain Come From?' (in this lesson)",
+    "A glass chilled in the fridge",
+    "4 or 5 strips of paper for a chain",
+    "Tape",
+    "A marker",
+    "A cup of water",
+    "A dark plate or baking sheet by a sunny window",
+    "Picture cards (sun, cloud, rain, snow)",
+    "8 scrap-paper cards for the So what happens? game",
+    "Sidewalk chalk (optional, for Puddle chalk)",
+    "A nonfiction weather book (optional)"
+  ],
+  "manipulatives": ["k3-pr-story-map", "k3-pr-picture-cards"],
+  "vocabulary": [
+    {"word": "connect", "meaning": "To join two things together, like links in a chain."},
+    {"word": "because", "meaning": "A word that tells why something happened."},
+    {"word": "cloud", "meaning": "Lots and lots of tiny water drops floating together in the sky."},
+    {"word": "cycle", "meaning": "Something that goes around and around and starts again."}
+  ],
+  "checks": [
+    {
+      "id": "k3-r03-l04-c1",
+      "prompt": "'The sun shines on a puddle. What happens to the water?'",
+      "lookFor": "It warms up and floats up into the air (the puddle gets smaller).",
+      "ifNotYet": "Practice the 'So what happens?' game with everyday causes for a few days (ice in the sun, a cookie in milk), then reread the rain text and try again.",
+      "standards": ["RI.K.3"],
+      "milestone": "3 of 4 correct, with at least one answer using so or because."
+    },
+    {
+      "id": "k3-r03-l04-c2",
+      "prompt": "'Why does rain fall out of a cloud?'",
+      "lookFor": "Because the drops get too big and heavy to float.",
+      "ifNotYet": "Practice the 'So what happens?' game with everyday causes for a few days (ice in the sun, a cookie in milk), then reread the rain text and try again.",
+      "standards": ["RI.K.3"],
+      "milestone": "3 of 4 correct, with at least one answer using so or because."
+    },
+    {
+      "id": "k3-r03-l04-c3",
+      "prompt": "'What makes it snow instead of rain?'",
+      "lookFor": "The air is very cold, so the water freezes.",
+      "ifNotYet": "Practice the 'So what happens?' game with everyday causes for a few days (ice in the sun, a cookie in milk), then reread the rain text and try again.",
+      "standards": ["RI.K.3"],
+      "milestone": "3 of 4 correct, with at least one answer using so or because."
+    },
+    {
+      "id": "k3-r03-l04-c4",
+      "prompt": "'Tell me the water cycle with first and then.'",
+      "lookFor": "At least three steps in order: sun warms water, water floats up and makes clouds, rain falls (and it starts again).",
+      "ifNotYet": "Practice the 'So what happens?' game with everyday causes for a few days (ice in the sun, a cookie in milk), then reread the rain text and try again.",
+      "standards": ["RI.K.3"],
+      "milestone": "3 of 4 correct, with at least one answer using so or because."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r03-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Connect It!",
+        "instructions_parent": "Read each line to your child. For the match, they draw a line from what happens first to what happens next and tell you the connection with 'so' ('It got cold, so it snowed'). For the circle row, they circle what happens next. For the drawing boxes, they draw and tell you their sentence; write their words on the line.",
+        "items": [
+          {
+            "type": "match-lines",
+            "prompt": "Draw a line from what happens first to what happens next.",
+            "left": ["pic:cloud", "pic:cold", "pic:seed"],
+            "right": ["pic:snowflake", "pic:plant", "pic:umbrella-rain"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "The drops get big and heavy. What happens next? Circle it.",
+            "pictures": ["umbrella-rain", "sun", "star"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "The sun warms a puddle. Draw what happens next.",
+            "lines": 1
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw a cloud full of drops. Then draw the rain falling.",
+            "lines": 0
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw the water cycle as a circle: sun, cloud, rain. Add arrows. Tell me about it.",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-story-map", "k3-pr-picture-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "order",
+        "say": "Put the water cycle in order. What happens first?",
+        "items": [
+          {"picture": "sun", "text": "The sun warms the water"},
+          {"picture": "cloud", "text": "Clouds form"},
+          {"picture": "umbrella-rain", "text": "Rain falls"}
+        ],
+        "hints": [
+          "What starts it all? What does the sun do?",
+          "What happens after the clouds get heavy?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the water cycle in order. What happens first?",
+        "items": [
+          {"picture": "sun", "text": "The sun warms a lake"},
+          {"picture": "cloud", "text": "Drops make a cloud"},
+          {"picture": "water", "text": "The drops get heavy"},
+          {"picture": "umbrella-rain", "text": "Rain falls"}
+        ],
+        "hints": [
+          "What starts it all? What does the sun do?",
+          "What happens after the clouds get heavy?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the water cycle in order. What happens first?",
+        "items": [
+          {"picture": "sun", "text": "The sun warms the ocean"},
+          {"picture": "cloud", "text": "A cloud forms"},
+          {"picture": "snowflake", "text": "It is very cold, so snow falls"}
+        ],
+        "hints": [
+          "What starts it all? What does the sun do?",
+          "What happens after the clouds get heavy?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to the question. Tap the picture that answers it. What made the puddle dry up?",
+        "options": [{"picture": "sun"}, {"picture": "moon"}, {"picture": "snowman"}],
+        "answer": 0,
+        "hints": ["What makes water warm?", "Think about a sunny day. What happens to a puddle?"]
+      },
+      {
+        "type": "choose",
+        "say": "What is a cloud made of?",
+        "options": [{"picture": "rock"}, {"picture": "water"}, {"picture": "feather"}],
+        "answer": 1,
+        "hints": ["What makes water warm?", "Think about a sunny day. What happens to a puddle?"]
+      },
+      {
+        "type": "choose",
+        "say": "The drops got too heavy to float. What happened next?",
+        "options": [{"picture": "star"}, {"picture": "moon"}, {"picture": "umbrella-rain"}],
+        "answer": 2,
+        "hints": ["What makes water warm?", "Think about a sunny day. What happens to a puddle?"]
+      },
+      {
+        "type": "choose",
+        "say": "The air was very, very cold. What fell from the cloud?",
+        "options": [{"picture": "snowflake"}, {"picture": "fire"}, {"picture": "flower"}],
+        "answer": 0,
+        "hints": ["What makes water warm?", "Think about a sunny day. What happens to a puddle?"]
+      },
+      {
+        "type": "sort",
+        "say": "Match what happens first with what happens next.",
+        "bins": [
+          {"picture": "umbrella-rain"},
+          {"picture": "jacket"},
+          {"picture": "plant"},
+          {"picture": "chick"}
+        ],
+        "items": [
+          {"picture": "rain", "bin": 0},
+          {"picture": "cold", "bin": 1},
+          {"picture": "seed", "bin": 2},
+          {"picture": "egg", "bin": 3}
+        ],
+        "hints": ["What happens next, after that?", "If it is cold out, what do you put on?"]
+      },
+      {
+        "type": "sort",
+        "say": "Match what happens first with what happens next.",
+        "bins": [{"picture": "hot-face"}, {"picture": "snowman"}, {"picture": "butterfly"}],
+        "items": [
+          {"picture": "sun", "bin": 0},
+          {"picture": "snowflake", "bin": 1},
+          {"picture": "caterpillar", "bin": 2}
+        ],
+        "hints": ["What happens next, after that?", "If it is cold out, what do you put on?"]
+      },
+      {
+        "type": "sort",
+        "say": "Match what happens first with what happens next.",
+        "bins": [{"picture": "umbrella-rain"}, {"picture": "water"}, {"picture": "bee-honey"}],
+        "items": [
+          {"picture": "cloud", "bin": 0},
+          {"picture": "ice", "bin": 1},
+          {"picture": "bee", "bin": 2}
+        ],
+        "hints": ["What happens next, after that?", "If it is cold out, what do you put on?"]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Finish the sentence out loud. Then listen to yourself. The sun warms the puddle, so..."
+      },
+      {"type": "say-aloud", "say": "The drops in the cloud got big and heavy, so..."},
+      {"type": "say-aloud", "say": "Tell the whole water cycle. Start with: First the sun..."},
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Puddle chalk: Your child traces around the puddle with chalk. Come back in an hour and trace it again. It got smaller! Ask: 'Why did it get smaller?' (The sun warmed it, so the water floated up.)"
+      }
+    ]
+  }
+}

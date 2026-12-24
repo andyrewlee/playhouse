@@ -1,0 +1,151 @@
+{
+  "id": "k3-r07-l06",
+  "order": 6,
+  "title": "Printing big and small letters",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 27,
+  "standards": ["L.K.1.a"],
+  "objective": "Your child prints many uppercase and lowercase letters from memory when you say their names, starting each letter at the top and pulling down. They know that every uppercase letter is tall and fill the space from the top line to the bottom line, and that lowercase letters come in three sizes: tall letters (b, d, h, k, l, t), small letters that stay under the dashed middle line (a, c, e, m, n, o), and tail letters that hang below the bottom line (g, j, p, q, y).",
+  "objectiveChild": "I can print big and small letters, starting at the top.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Read-aloud 'The Letter House' (in this lesson)",
+    "A baking tray with a thin layer of salt, sugar or rice",
+    "Primary writing paper",
+    "A pencil and a crayon",
+    "Letter cards, uppercase and lowercase",
+    "Alphabet chart",
+    "A sticky note for your child's guess"
+  ],
+  "manipulatives": ["k3-pr-letter-cards", "k3-pr-alphabet-chart", "k3-pr-writing-paper", "k3-pr-handwriting"],
+  "vocabulary": [
+    {"word": "uppercase", "meaning": "The big letter, like the B at the start of a name. It reaches the top line."},
+    {"word": "lowercase", "meaning": "The small letter we write most of the time, like b."},
+    {"word": "top line", "meaning": "The line at the top of the writing space. Tall letters touch it."},
+    {"word": "tail", "meaning": "The part of g, j, p, q and y that hangs down below the bottom line."},
+    {"word": "stroke", "meaning": "One move of the pencil, like a line down or a curve around."}
+  ],
+  "checks": [
+    {
+      "id": "k3-r07-l06-c1",
+      "prompt": "Say: 'Write a big T. Now write a small t.' Watch where your child starts each one.",
+      "lookFor": "Both start at the top. T reaches the top line; small t is a little shorter, with its cross on the dashed line.",
+      "ifNotYet": "Play Big or Small? with only 4 letters for a few days, and put a green start dot at the top of each letter your child traces on the handwriting page.",
+      "standards": ["L.K.1.a"],
+      "milestone": "3 of 4 correct, with every letter started at the top."
+    },
+    {
+      "id": "k3-r07-l06-c2",
+      "prompt": "Say: 'Write a small g and a small a.'",
+      "lookFor": "Both start with a magic c. The a sits on the bottom line; the g's tail hangs below it.",
+      "ifNotYet": "Play Big or Small? with only 4 letters for a few days, and put a green start dot at the top of each letter your child traces on the handwriting page.",
+      "standards": ["L.K.1.a"],
+      "milestone": "3 of 4 correct, with every letter started at the top."
+    },
+    {
+      "id": "k3-r07-l06-c3",
+      "prompt": "Say the names of 6 letters in mixed case: 'big M, small r, big E, small y, small h, big S.' Your child writes each one.",
+      "lookFor": "M r E y h S, each readable, each the right case, and each the right size on the lines.",
+      "ifNotYet": "Play Big or Small? with only 4 letters for a few days, and put a green start dot at the top of each letter your child traces on the handwriting page.",
+      "standards": ["L.K.1.a"],
+      "milestone": "3 of 4 correct, with every letter started at the top."
+    },
+    {
+      "id": "k3-r07-l06-c4",
+      "prompt": "Say: 'Write your name with a big first letter and small letters after it.'",
+      "lookFor": "A capital only at the start, then lowercase letters of the right sizes.",
+      "ifNotYet": "Play Big or Small? with only 4 letters for a few days, and put a green start dot at the top of each letter your child traces on the handwriting page.",
+      "standards": ["L.K.1.a"],
+      "milestone": "3 of 4 correct, with every letter started at the top."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r07-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Start at the Top",
+        "instructions_parent": "Say each letter's name as your child traces it, and watch that every letter starts at the top. Rows 1 to 3: they trace the gray letters, then write each one again in the space after it. Row 4: cut out the six small letters; they glue each one under Tall, Small or Tail (read the three headings to them). Row 5: say 'big D, small d, big G, small g'; they write them on the lines.",
+        "items": [
+          {"type": "trace-write", "glyphs": ["l", "t", "L", "T", "E"], "prompt": "Straight-line letters: start at the top and pull down."},
+          {"type": "trace-write", "glyphs": ["c", "a", "d", "g", "o"], "prompt": "Magic c letters: start like a c."},
+          {"type": "trace-write", "glyphs": ["n", "m", "h", "b", "p"], "prompt": "Bump letters: pull down, go back up, and over."},
+          {
+            "type": "cut-sort",
+            "prompt": "Cut out the small letters. Glue each one where it lives.",
+            "categories": ["Tall", "Small", "Tail"],
+            "cards": [{"text": "k"}, {"text": "e"}, {"text": "y"}, {"text": "f"}, {"text": "s"}, {"text": "j"}]
+          },
+          {"type": "draw-box", "prompt": "Write the letters your grown-up says: big D, small d, big G, small g.", "lines": 1}
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-letter-cards", "k3-pr-alphabet-chart", "k3-pr-writing-paper", "k3-pr-handwriting"]
+  },
+  "interactive": {
+    "screens": [
+      {"type": "show", "say": "Every letter starts at the top. Big letters are tall. Small letters come in three sizes.", "show": {"letter": "L"}},
+      {"type": "trace", "say": "Trace big L. Start at the top, pull down, then go across.", "glyph": "L", "case": "upper"},
+      {"type": "trace", "say": "Trace small l. Start at the top and pull down. That's it!", "glyph": "l", "case": "lower"},
+      {
+        "type": "choose",
+        "say": "Where does your pencil start when you write a t?",
+        "options": [{"text": "at the top"}, {"text": "at the bottom"}],
+        "answer": 0,
+        "hints": ["Which way does rain fall, up or down?", "Do we pull the line down from the sky or push it up from the ground?"]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the small letter that is tall. It reaches up to the top line.",
+        "options": [{"letter": "a"}, {"letter": "h"}, {"letter": "e"}],
+        "answer": 1,
+        "hints": ["Which letter has a long stick going up?", "Which one is as tall as a big letter?"]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the small letter with a tail. Its tail hangs below the line.",
+        "options": [{"letter": "o"}, {"letter": "c"}, {"letter": "g"}],
+        "answer": 2,
+        "hints": ["Which letter has a part that dips down?", "Which one looks like it has a hook at the bottom?"]
+      },
+      {"type": "trace", "say": "Trace small a. Start like a c, go around, then up and straight down.", "glyph": "a", "case": "lower"},
+      {
+        "type": "choose",
+        "say": "Which letter starts with a magic c?",
+        "options": [{"letter": "d"}, {"letter": "l"}, {"letter": "v"}],
+        "answer": 0,
+        "hints": ["Which letter has a round part on the left side?", "Draw a c in the air. Which letter starts that way?"]
+      },
+      {
+        "type": "sort",
+        "say": "Where does each small letter live? Tall, small or tail?",
+        "bins": [{"text": "tall"}, {"text": "small"}, {"text": "tail"}],
+        "items": [
+          {"letter": "b", "bin": 0},
+          {"letter": "o", "bin": 1},
+          {"letter": "y", "bin": 2},
+          {"letter": "k", "bin": 0},
+          {"letter": "n", "bin": 1},
+          {"letter": "p", "bin": 2}
+        ],
+        "hints": ["Does the letter reach up to the top line?", "Does any part hang down below the bottom line?"]
+      },
+      {"type": "trace", "say": "Trace big B. Pull down first, then go back to the top for two bumps.", "glyph": "B", "case": "upper"},
+      {"type": "trace", "say": "Trace small b. Pull down from the top, then go back up and around.", "glyph": "b", "case": "lower"},
+      {
+        "type": "choose",
+        "say": "You write the big letter G. Which small letter is its partner when you write it small?",
+        "options": [{"letter": "q"}, {"letter": "g"}, {"letter": "p"}],
+        "answer": 1,
+        "hints": ["Which small letter has the same name as G?", "Which one starts with a magic c and has a tail that hooks back?"]
+      },
+      {"type": "draw", "say": "Write the first letter of your name big. Then write it small next to it."},
+      {
+        "type": "done",
+        "say": "You printed big and small letters! Now let's write on paper.",
+        "offscreen": "Big or Small? Flip a letter card. Write the big letter for 1 point or the small letter for 2 points. Your partner checks it on the alphabet chart. First to 10 points wins."
+      }
+    ]
+  }
+}

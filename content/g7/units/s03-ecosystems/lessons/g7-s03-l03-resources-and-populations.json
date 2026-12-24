@@ -1,0 +1,135 @@
+{
+  "id": "g7-s03-l03",
+  "order": 3,
+  "title": "Resources and populations",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-LS2-1", "MS-LS2-2"],
+  "objective": "Your child runs a tabletop population and shows with data how food sets how many can live in a place. They name competition, predation and mutualism in several ecosystems and use real wolf and moose counts as evidence.",
+  "objectiveChild": "I can use data to explain how resources change a population, and spot the same patterns between living things in different places.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "40 dry beans, 20 coins and 6 buttons",
+    "A large plate and a toy or salt shaker for the owl",
+    "Graph paper and colored pencils",
+    "A die"
+  ],
+  "vocabulary": [
+    { "word": "population", "meaning": "All the members of one kind that live in one place." },
+    { "word": "resource", "meaning": "Something living things need and can run out of, such as food, water, light or space." },
+    { "word": "carrying capacity", "meaning": "The number of one kind that a place can support for a long time." },
+    { "word": "competition", "meaning": "When two living things need the same resource, so each gets less." },
+    { "word": "predation", "meaning": "When one living thing hunts and eats another." },
+    { "word": "mutualism", "meaning": "When two kinds of living things both do better together." }
+  ],
+  "prerequisites": ["g7-s03-l02"],
+  "checks": [
+    {
+      "id": "g7-s03-l03-c1",
+      "prompt": "Say: 'A field grows enough for 40 rabbits. There are 10 rabbits and no foxes. Draw me a graph of the next ten years, and explain its shape.'",
+      "lookFor": "It rises, gets steeper, then levels off near 40, because food per rabbit runs short, so fewer young are born or survive.",
+      "ifNotYet": "Run the meadow again with 12 beans and 2 mice, plotting a point after each season and saying why it moved.",
+      "standards": ["MS-LS2-1"],
+      "milestone": "Uses data to show how resources affect populations."
+    },
+    {
+      "id": "g7-s03-l03-c2",
+      "prompt": "Say: 'Give me one pair from the sea and one from a garden that show the same pattern. Then do it for a different pattern.'",
+      "lookFor": "Two matching pairs with the right name, such as cleaner fish and its client with bee and flower (mutualism), or two corals and two seedlings (competition).",
+      "ifNotYet": "Make cards of ten pairs. Sort them by plus and minus signs first, and add the pattern's name afterward.",
+      "standards": ["MS-LS2-2"],
+      "milestone": "Explains patterns of interaction across different ecosystems."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-s03-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Resources and populations",
+        "instructions_parent": "Hide the graph and the passage. In 4, 7 and 8 there is more than one good answer; look for the reason.",
+        "items": [
+          { "type": "problem", "text": "What is a population? What is a resource? Give one example of each from your street or garden.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A meadow grows 60 beans of food each season. Each mouse needs 3. About how many mice can live there for a long time?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Name the pattern, and put + or − for each partner: a flea on a dog; two robins after the same worm; a bee and an apple tree.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Here are made-up counts of deer on an island with no hunters. Suggest what happened between years 9 and 11, and one thing you'd measure to check.", "visual": { "kind": "table", "rows": [["Year", "1", "5", "9", "11"], ["Deer", "20", "90", "250", "60"]] }, "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Sketch a graph of a population that starts small and grows until it reaches its carrying capacity. Label the part where resources are plentiful and the part where they run short.", "answer": "space", "space": 2.2 },
+          { "type": "problem", "text": "In our model the voles never touched a mouse. How did they bring the number of mice down?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Keisha looks at two years of data in which wolves went up and moose went down. She says, \"That proves wolves cut the number of moose.\" What would you tell her?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A town plans to build on half of a wood where owls live. The plan leaves every owl unharmed. Predict what will happen to the number of owls, and to the number of mice in what's left of the wood. Explain with resources and with interactions.", "answer": "lines", "lines": 5 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "What decides how many animals can live in a place? Let's think it through.", "show": [{ "text": "food" }, { "text": "water" }, { "text": "space" }] },
+      {
+        "type": "choose",
+        "say": "Mice in a barn increase for a year, then stay at about 30. There are no cats. What is the best explanation?",
+        "options": [
+          { "text": "They decided that 30 was enough" },
+          { "text": "Food or space can't support more than about 30" },
+          { "text": "Mice only live for one year" }
+        ],
+        "answer": 1,
+        "hints": ["What happened on the plate when there were 10 mice?", "Is there anything that all the mice need and that can run out?"]
+      },
+      {
+        "type": "sort",
+        "say": "Which pattern is it?",
+        "bins": [{ "text": "Competition" }, { "text": "Predation" }, { "text": "Mutualism" }],
+        "items": [
+          { "text": "two trees shading each other", "bin": 0 },
+          { "text": "an owl and a mouse", "bin": 1 },
+          { "text": "a bee and a flower", "bin": 2 },
+          { "text": "hyenas and lions after one zebra", "bin": 0 },
+          { "text": "a cleaner fish and a big fish", "bin": 2 }
+        ],
+        "hints": ["Ask of each one: who does better, and who does worse?", "Both worse is competition. One better and one worse is predation. Both better is mutualism."]
+      },
+      {
+        "type": "choose",
+        "say": "A meadow makes 45 units of food. Each vole needs 3. What is the carrying capacity for voles?",
+        "options": [{ "text": "15" }, { "text": "42" }, { "text": "135" }],
+        "answer": 0,
+        "hints": ["How many threes are in 45?", "Each vole takes 3, so share 45 into threes."]
+      },
+      {
+        "type": "choose",
+        "say": "A new kind of squirrel moves in and eats the same nuts. It never touches the old kind. What will happen to the old kind?",
+        "options": [
+          { "text": "Nothing, because nobody is hurt" },
+          { "text": "Their number will go up, because they have company" },
+          { "text": "Their number may fall, because there are fewer nuts for them" }
+        ],
+        "answer": 2,
+        "hints": ["Think of the voles in the meadow.", "What did the voles take away from the mice?"]
+      },
+      {
+        "type": "choose",
+        "say": "Moose fell from 2,400 to 500 in two years. There were only about 24 wolves. What does that tell you?",
+        "options": [
+          { "text": "The wolves ate all of them" },
+          { "text": "Something else, such as hunger and a hard winter, must have mattered" },
+          { "text": "The counts must be made up" }
+        ],
+        "answer": 1,
+        "hints": ["How many moose would each wolf have had to eat?", "It would be about 80 moose for each wolf in two years. What else can kill moose?"]
+      },
+      {
+        "type": "choose",
+        "say": "In a coral reef and in a forest, which is the same?",
+        "options": [
+          { "text": "The kinds of animals" },
+          { "text": "The amount of water" },
+          { "text": "The patterns, such as competing, hunting and helping" }
+        ],
+        "answer": 2,
+        "hints": ["Cover up the names. What's left?", "Pluses and minuses look the same wherever you go."]
+      },
+      { "type": "done", "say": "You can read a population like a scientist!", "offscreen": "Watch one patch of grass or one tree for five minutes. Find one pair that competes and one that helps each other." }
+    ]
+  }
+}

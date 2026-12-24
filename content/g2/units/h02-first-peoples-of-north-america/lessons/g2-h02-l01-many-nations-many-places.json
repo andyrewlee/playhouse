@@ -1,0 +1,77 @@
+{
+  "id": "g2-h02-l01",
+  "order": 1,
+  "title": "Many nations, many places",
+  "strand": "history",
+  "domain": "Geography",
+  "standards": ["D2.Geo.4.K-2", "D2.Geo.8.K-2"],
+  "objective": "Your child digs for hidden water in a jar of dry sand and compares two Native nations, the Hopi in the high desert and the Makah by the ocean. They explain how weather and land shape the ways people get food, and that both nations are here today.",
+  "objectiveChild": "I can tell how the land and weather shape the way two Native nations get their food.",
+  "durationMin": 25,
+  "sessions": 3,
+  "materials": [
+    "A deep jar or pot of damp sand or soil, left out for a day",
+    "A pencil and a few beans or kernels",
+    "A bowl of water and a piece of foil",
+    "A map of North America",
+    "Paper and crayons",
+    "12 cards"
+  ],
+  "vocabulary": [
+    { "word": "nation", "meaning": "A people with their own name, leaders and ways of living." },
+    { "word": "desert", "meaning": "A place where very little rain falls." },
+    { "word": "climate", "meaning": "The kind of weather a place usually has." },
+    { "word": "halibut", "meaning": "A big, flat ocean fish." }
+  ],
+  "prerequisites": ["g1-h02-l04"],
+  "checks": [
+    {
+      "id": "g2-h02-l01-c1",
+      "prompt": "Say: 'Pick the Hopi or the Makah. Tell me about the weather and land where they live, and one thing they do because of it.'",
+      "lookFor": "A true link between place and life, such as: it's very dry, so the Hopi plant corn deep where the ground is damp.",
+      "ifNotYet": "Dig in the jar again. Say 'The top is dry, so...' and let your child finish. Do the same with the ocean the next day.",
+      "standards": ["D2.Geo.4.K-2"],
+      "milestone": "Explains how weather and land affect how a people live."
+    },
+    {
+      "id": "g2-h02-l01-c2",
+      "prompt": "Say: 'How do the Hopi and the Makah each get food? What is different? What is the same?'",
+      "lookFor": "Hopi grow corn in dry land and Makah fish from the sea. Both know their place well and use what is there.",
+      "ifNotYet": "Fold a page in two and add one drawing to each side a day: land, weather, food. Then ask again with the page in view.",
+      "standards": ["D2.Geo.8.K-2"],
+      "milestone": "Compares how two communities use their surroundings to meet their needs."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-h02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Many nations, many places",
+        "instructions_parent": "Put the jar and passage away first. In 7, any idea that uses the land sensibly is right. Ask your child to say it aloud before writing.",
+        "items": [
+          { "type": "problem", "text": "Are all Native Americans one nation? Explain.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What is the weather like where the Hopi live?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Why do Hopi farmers plant corn so deep?", "answer": "lines", "lines": 2 },
+          { "type": "choice", "text": "What did the Makah use to make their canoes?", "choices": ["cedar logs", "sand", "corn stalks"] },
+          { "type": "problem", "text": "Which nation would be more likely to dry halibut for the winter? Why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name one way the Hopi and the Makah are alike.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Imagine a place with deep snow, many deer and no trees. Tell one thing that people living there would have to figure out, and how the land might help.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Draw the Hopi land on one side and the Makah land on the other. Show where the food comes from in each.", "answer": "space", "space": 2.0 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "The Hopi live in a dry land. The Makah live by the sea.", "show": [{ "picture": "corn" }, { "picture": "fish" }] },
+      { "type": "choose", "say": "How many Native nations are there in the United States?", "options": [{ "text": "one" }, { "text": "about ten" }, { "text": "hundreds" }], "answer": 2, "hints": ["Do the Hopi and the Makah make up everybody?", "The United States recognizes 575 of them."] },
+      { "type": "choose", "say": "In dry, sandy land the top of the ground has no water. Where should a corn seed go?", "options": [{ "text": "on top" }, { "text": "deep down" }, { "text": "just under the top" }], "answer": 1, "hints": ["Where did you find damp sand in your jar?", "The sun dries the top. Water stays farther down."] },
+      { "type": "sort", "say": "Does it fit the dry Hopi land or the Makah coast?", "bins": [{ "text": "Dry land" }, { "text": "Coast" }], "items": [{ "text": "planting deep", "bin": 0 }, { "text": "cedar canoes", "bin": 1 }, { "text": "saving every drop of rain", "bin": 0 }, { "text": "catching halibut", "bin": 1 }], "hints": ["Is there a lot of water nearby, or hardly any?", "Boats and fish go with the sea."] },
+      { "type": "choose", "say": "Why did the Makah build such good canoes?", "options": [{ "text": "They lived by the sea and had big trees" }, { "text": "They had no trees" }, { "text": "They never ate fish" }], "answer": 0, "hints": ["What was right outside their homes?", "They needed to go out on the water, and cedar made it possible."] },
+      { "type": "choose", "say": "A new place is very cold and snowy, with many seals. What will people there most likely eat?", "options": [{ "text": "bananas" }, { "text": "corn" }, { "text": "seal and fish" }], "answer": 2, "hints": ["What lives there?", "People use what their place gives them. Can bananas grow in snow?"] },
+      { "type": "choose", "say": "Which sentence is true today?", "options": [{ "text": "Hopi people lived only long ago" }, { "text": "Hopi families still plant corn" }, { "text": "Nobody knows how to plant that way now" }], "answer": 1, "hints": ["Was the farmer in the story from long ago?", "He learned from his grandfather, and he plants now."] },
+      { "type": "done", "say": "You know that every nation has its own place and its own ways!", "offscreen": "Find out the name of a Native nation whose land your home is on. Say it out loud." }
+    ]
+  }
+}

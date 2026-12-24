@@ -1,0 +1,110 @@
+{
+  "id": "g6-h01",
+  "number": 70,
+  "title": "Early people and the first farms",
+  "theme": "Why did people stop wandering? Read clues from people who left no writing, follow them across the world, watch wild wheat turn into a crop, and build a map that explains where they settled.",
+  "lessons": ["g6-h01-l01", "g6-h01-l02", "g6-h01-l03", "g6-h01-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g6-h01-check-01",
+      "prompt": "Say: 'Nearly everything we have from early people is stone or bone. How might that give us a wrong picture of their lives?'",
+      "lookFor": "Wood, skins, plants, cloth and songs mostly didn't survive, so we may think people used only stone or ate only meat. The gap comes from what lasts.",
+      "ifNotYet": "Revisit g6-h01-l01. Do the kitchen slips again with a different room, and end each time with 'What would a stranger get wrong?'",
+      "standards": ["D2.His.10.6-8"],
+      "lessons": ["g6-h01-l01"]
+    },
+    {
+      "id": "g6-h01-check-02",
+      "prompt": "Say: 'A comb with no label turns up in a grave. Charcoal beside it is 5,000 years old. It is carved from the tusk of an animal that lived only far to the south. Combs like it are found in a southern town. Where was it probably made, when, and who might it have been for?'",
+      "lookFor": "Made in or near the southern town, about 5,000 years ago, perhaps for the person in the grave. Uses the charcoal, the tusk and the matching combs as clues.",
+      "ifNotYet": "Revisit g6-h01-l01. Turn over the flute clue cards one at a time and say what each one lets you work out.",
+      "standards": ["D2.His.11.6-8"],
+      "lessons": ["g6-h01-l01"]
+    },
+    {
+      "id": "g6-h01-check-03",
+      "prompt": "Say: 'Two islands have never had contact. Then someone builds a good canoe. Tell me two things that could cross the water that you can't put in a museum, and how that might change life there.'",
+      "lookFor": "Ideas, words, songs, skills or beliefs, with a result, such as a new way of making pots or shared words, or families joined by marriage.",
+      "ifNotYet": "Revisit g6-h01-l02. Look again at the stone from Melos and ask what else the boat might have carried.",
+      "standards": ["D2.Geo.7.6-8"],
+      "lessons": ["g6-h01-l02"]
+    },
+    {
+      "id": "g6-h01-check-04",
+      "prompt": "Say: 'How did the ice age open a way into some places and close off others?'",
+      "lookFor": "Low seas joined Siberia and Alaska and narrowed other gaps. Ice sheets and great cold blocked other land or made it hard to live in.",
+      "ifNotYet": "Revisit g6-h01-l02. Repeat the dish of water, and this time lay a cloth over part of the land for ice.",
+      "standards": ["D2.Geo.8.6-8"],
+      "lessons": ["g6-h01-l02"]
+    },
+    {
+      "id": "g6-h01-check-05",
+      "prompt": "Say: 'What was going on in the climate and in some villages before farming began in the Fertile Crescent? How might those be connected to it?'",
+      "lookFor": "The ice age had ended and it was warmer and steadier; some foragers had already settled where wild grain was plentiful. Settled people with a familiar plant could start sowing it.",
+      "ifNotYet": "Revisit g6-h01-l03. Build the chain from 'Ice age ends' to 'Towns' again, and say 'so' at every arrow.",
+      "standards": ["D2.His.1.6-8"],
+      "lessons": ["g6-h01-l03"]
+    },
+    {
+      "id": "g6-h01-check-06",
+      "prompt": "Say: 'Over 3,000 years a village goes from gathering wild wheat to growing it. The people still hunt in winter, and they still bake flatbread. Which are changes and which are continuities? Is there one that is both?'",
+      "lookFor": "Growing wheat is a change; baking flatbread is a continuity. Eating wheat, or hunting, can be called both, with a reason.",
+      "ifNotYet": "Revisit g6-h01-l03. Sort the change and continuity cards again, and argue for the other pile each time.",
+      "standards": ["D2.His.2.6-8"],
+      "lessons": ["g6-h01-l03"]
+    },
+    {
+      "id": "g6-h01-check-07",
+      "prompt": "Give your child graph paper. Say: 'Plot villages at (1, 2), (2, 4), (3, 6) and (8, 3). A river runs from (0, 0) to (4, 8). Give your map a title that says what it shows.'",
+      "lookFor": "Points and river plotted correctly. The title names the pattern, such as 'Most villages lie along the river', and your child sees that (8, 3) is different.",
+      "ifNotYet": "Revisit g6-h01-l04. Plot six places from your own town with one road or river, and write the title last.",
+      "standards": ["D2.Geo.1.6-8"],
+      "lessons": ["g6-h01-l04"]
+    },
+    {
+      "id": "g6-h01-check-08",
+      "prompt": "Say: 'You have a satellite map on a screen and can turn on layers. Which two layers would you use to find out why a town is where it is? What would you look for?'",
+      "lookFor": "Two sensible layers, such as water and hills, or roads and rainfall, and what a match between them and the town would suggest.",
+      "ifNotYet": "Revisit g6-h01-l04. Look at one new place a day from above and name a line the homes follow.",
+      "standards": ["D2.Geo.3.6-8"],
+      "lessons": ["g6-h01-l04"]
+    },
+    {
+      "id": "g6-h01-check-m1",
+      "prompt": "Say: 'In a cave, diggers find shells from a coast 300 km away, in a layer 12,000 years old. What can you work out about who brought them and how? What can't you tell?'",
+      "lookFor": "People were linked to that coast by travel or trade about 12,000 years ago. We can't tell whether one person walked it or many passed them on, or what the shells meant.",
+      "ifNotYet": "Revisit g6-h01-l01 and g6-h01-l02. Go back to the copper axe and the stone from Melos and list what each proves and what it leaves open.",
+      "standards": ["D2.His.11.6-8", "D2.Geo.7.6-8"],
+      "lessons": ["g6-h01-l01", "g6-h01-l02"]
+    },
+    {
+      "id": "g6-h01-check-m2",
+      "prompt": "Say: 'Very few camps have been found along the old coast of the Americas. Some people think the first arrivals came that way. Why might the camps be missing, and what does that mean for how sure we can be?'",
+      "lookFor": "The sea has risen and covered the old shore. Missing camps neither prove nor rule out the coast route, so we have to say that we aren't sure.",
+      "ifNotYet": "Revisit g6-h01-l01 and g6-h01-l02. Put a coin on the clay shore, raise the water, and ask 'Is it gone, or just hard to find?'",
+      "standards": ["D2.His.10.6-8", "D2.Geo.8.6-8"],
+      "lessons": ["g6-h01-l01", "g6-h01-l02"]
+    },
+    {
+      "id": "g6-h01-check-m3",
+      "prompt": "Say: 'Early farming villages were mostly on the rainy side of the Fertile Crescent, and thousands of years later the biggest cities were on the dry side. What stayed the same, what changed, and how would you show it on a map?'",
+      "lookFor": "Same: people needed water and grain. Changed: they learned to irrigate, so they could live in new places. Shows two groups of dots with different symbols, plus rain and rivers.",
+      "ifNotYet": "Revisit g6-h01-l03 and g6-h01-l04. Lay the two groups of dots on separate see-through sheets over the rain line and compare them.",
+      "standards": ["D2.His.2.6-8", "D2.Geo.1.6-8"],
+      "lessons": ["g6-h01-l03", "g6-h01-l04"]
+    },
+    {
+      "id": "g6-h01-check-m4",
+      "prompt": "Say: 'A graph shows the number of villages in a valley: 3, then 5, then 20, then 60, over 4,000 years. Farming began in the middle of that time. What pattern do you see, and what else would you want to know before saying that farming caused it?'",
+      "lookFor": "The number jumps after farming begins, which fits with more food for more people. Would check other things, such as climate, dates, newcomers, or whether later villages are just easier to find.",
+      "ifNotYet": "Revisit g6-h01-l03 and g6-h01-l04. Sketch the graph together, mark when farming began, and name one other thing that could make the number grow.",
+      "standards": ["D2.His.1.6-8", "D2.Geo.3.6-8"],
+      "lessons": ["g6-h01-l03", "g6-h01-l04"]
+    }
+  ]
+}

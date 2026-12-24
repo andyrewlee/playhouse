@@ -1,0 +1,157 @@
+{
+  "id": "g3-m09-l01",
+  "order": 1,
+  "title": "What area is: covering with unit squares",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.MD.C.5.a", "3.MD.C.5.b", "MP6"],
+  "objective": "Your child learns that area is the amount of flat space a shape covers, and that we measure it with unit squares: squares whose sides are each 1 unit long, with an area of 1 square unit each. A shape covered by 12 unit squares with no gaps and no overlaps has an area of 12 square units. Your child covers shapes with paper squares, counts them, and says the area with the words square units.",
+  "objectiveChild": "I can cover a shape with unit squares, with no gaps or overlaps, and tell its area in square units.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "30 paper squares with 1 inch sides, cut from index cards or card stock",
+    "A tall, narrow cereal or cracker box",
+    "A wide, short picture book",
+    "A handful of pennies or other coins of one size",
+    "A sheet of paper with two outlines drawn on it: a 3 by 4 rectangle and an L shape of 7 squares",
+    "A ruler with inches",
+    "Grid paper",
+    "Plain paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "area", "meaning": "How much flat space a shape covers."},
+    {"word": "unit square", "meaning": "A square with every side 1 unit long. It is the tile we use to measure area."},
+    {"word": "square unit", "meaning": "The space one unit square covers. Area is counted in square units."},
+    {"word": "gap", "meaning": "An empty space left between the squares."},
+    {"word": "overlap", "meaning": "When one square sits partly or all the way on top of another."}
+  ],
+  "prerequisites": ["g3-m01-l02"],
+  "checks": [
+    {
+      "id": "g3-m09-l01-c1",
+      "prompt": "Give your child 12 paper squares and the 3 by 4 rectangle outline. Say: 'Cover the rectangle with squares, with no gaps and no overlaps. What is its area?'",
+      "lookFor": "Squares placed edge to edge inside the outline, each counted once, and the answer '12 square units'.",
+      "ifNotYet": "Start in a corner and place each square so it touches the last one. Put a pencil dot on each square as you count it together. Cover one outline a day for a week, then ask again.",
+      "standards": ["3.MD.C.5.b"],
+      "milestone": "2 of 3 checks right on one day, with the words square units."
+    },
+    {
+      "id": "g3-m09-l01-c2",
+      "prompt": "Hold up one paper square and a ruler. Say: 'This square has sides of 1 inch. What do we call a square like this, and what is its area?'",
+      "lookFor": "'A unit square' and 'its area is 1 square unit' or '1 square inch'.",
+      "ifNotYet": "Have your child measure all four sides with the ruler. Say together: 'Every side is 1 unit, so it is a unit square. It covers 1 square unit.' Ask again the next day.",
+      "standards": ["3.MD.C.5.a"],
+      "milestone": "2 of 3 checks right on one day, with the words square units."
+    },
+    {
+      "id": "g3-m09-l01-c3",
+      "prompt": "Cover the L shape with 7 squares, but slide one square so it overlaps another and leave a gap. Say: 'I count 7 squares. Is the area 7 square units? How do you know?'",
+      "lookFor": "Your child says the count can't be trusted because of the gap and the overlap, fixes the squares so they sit edge to edge, and counts again.",
+      "ifNotYet": "Point to the gap: 'Is this part of the shape? Did a square cover it?' Then the overlap: 'How many times is this space covered?' Play the gap and overlap game from Step 5 for a few days, then ask again.",
+      "standards": ["3.MD.C.5.b"],
+      "milestone": "2 of 3 checks right on one day, with the words square units."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m09-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "What area is: covering with unit squares",
+        "instructions_parent": "Each little square on the grids is a unit square. Your child draws on the grids, writes every answer with \"square units\" and needs a few paper squares and a coaster or sticky note for problem 10.",
+        "items": [
+          {"type": "problem", "text": "Draw a rectangle 2 squares wide and 3 squares long. What is its area?", "answer": "box", "visual": {"kind": "grid", "rows": 4, "cols": 8, "cell": 0.25}, "box_width": 1.9},
+          {"type": "problem", "text": "Draw a rectangle 1 square wide and 5 squares long. What is its area?", "answer": "box", "visual": {"kind": "grid", "rows": 3, "cols": 8, "cell": 0.25}, "box_width": 1.9},
+          {"type": "problem", "text": "Draw a square 3 squares on each side. What is its area?", "answer": "box", "visual": {"kind": "grid", "rows": 4, "cols": 8, "cell": 0.25}, "box_width": 1.9},
+          {"type": "problem", "text": "A bath mat is covered by 11 square tiles with no gaps and no overlaps. What is its area in square units?", "answer": "box", "box_width": 1.9},
+          {"type": "problem", "text": "Draw a shape that is not a rectangle with an area of 8 square units.", "answer": "none", "visual": {"kind": "grid", "rows": 4, "cols": 12, "cell": 0.25}},
+          {"type": "problem", "text": "Keanu covered a shape with 10 paper squares but left a gap inside it where 1 more square would fit. Keanu says the area is 10 square units. Is Keanu right?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Zara counted 9 squares on a shape, but 2 of those squares were sitting right on top of other squares. What is the area?", "answer": "box", "box_width": 1.9},
+          {"type": "problem", "text": "Draw two different shapes that each have an area of 6 square units.", "answer": "none", "visual": {"kind": "grid", "rows": 4, "cols": 16, "cell": 0.25}},
+          {"type": "problem", "text": "Which is a unit square: a square with sides of 1 inch or a square with sides of 2 inches? How many of the small squares fit inside the big one?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Cover a coaster or a sticky note with your paper squares. About how many square units is its area?", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Area is how much flat space a shape covers. A square with sides of one unit is a unit square. It covers one square unit.", "show": [{"text": "unit square"}, {"text": "area: 1 square unit"}]},
+      {
+        "type": "count",
+        "say": "Unit squares cover this rectangle with no gaps and no overlaps. What is its area in square units?",
+        "picture": "block",
+        "count": 6,
+        "arrangement": "array",
+        "columns": 3,
+        "options": [5, 6, 9],
+        "answer": 6,
+        "hints": [
+          "Touch each square once as you count. How many are in the top row?",
+          "Count the top row, then keep counting along the bottom row."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which of these is a unit square?",
+        "options": [{"text": "A square with sides of 1 inch"}, {"text": "A square with sides of 2 inches"}, {"text": "A rectangle 1 inch by 2 inches"}],
+        "answer": 0,
+        "hints": [
+          "A unit square must be a square. Which cards are squares?",
+          "Every side of a unit square is just one unit long. Which square has the shorter sides?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mia covers a shape with paper squares, but some squares overlap. Does her count show the true area?",
+        "options": [{"text": "Yes, every square counts"}, {"text": "No, overlaps count some space twice"}],
+        "answer": 1,
+        "hints": [
+          "Look where two squares sit on top of each other. Is that space covered once or twice?",
+          "Space that is covered twice gets counted twice. Will her count be too big or just right?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "No gaps, no overlaps. What is the area of this rectangle in square units?",
+        "picture": "block",
+        "count": 12,
+        "arrangement": "array",
+        "columns": 4,
+        "options": [7, 12, 16],
+        "answer": 12,
+        "hints": [
+          "How many squares are in one row? How many rows are there?",
+          "Count the first row, then keep counting through the next rows."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Leo covers a shape with 9 unit squares, but leaves a gap inside the shape. Is the area exactly 9 square units?",
+        "options": [{"text": "Yes, Leo used 9 squares"}, {"text": "No, the gap is part of the shape too"}],
+        "answer": 1,
+        "hints": [
+          "Is the gap inside the shape or outside it?",
+          "The gap is space the shape covers, but no square covers it. Was that space counted?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A shape is covered by 10 unit squares with no gaps and no overlaps. What is its area?",
+        "options": [{"text": "10 square units"}, {"text": "10 units"}, {"text": "5 square units"}],
+        "answer": 0,
+        "hints": [
+          "Each unit square covers one square unit. How many unit squares are there?",
+          "Units measure a length, like a side. Square units measure the space inside. Which kind is area?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You covered shapes with unit squares and counted the square units.",
+        "offscreen": "Find a tile floor, a window with panes or a waffle at home. Count the squares to find its area."
+      }
+    ]
+  }
+}

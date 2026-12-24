@@ -1,0 +1,147 @@
+{
+  "id": "k3-m01",
+  "number": 1,
+  "title": "Number Sense Warm-Up",
+  "theme": "Math",
+  "weeks": [1, 2, 3],
+  "lessons": ["k3-m01-l01", "k3-m01-l02", "k3-m01-l03", "k3-m01-l04", "k3-m01-l05"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "k3-m01-check-01",
+      "prompt": "Rocket booth: 'Let's count up for a rocket! Count as high as you can, all the way to 20 if you can. Ready, go!'",
+      "lookFor": "1, 2, 3 ... 20 in order.",
+      "ifNotYet": "Revisit k3-m01-l01. Play: Counting walks: count steps up the stairs or to the mailbox, by ones; then count by tens as you clap (10, 20, 30...). Hundred chart hop (k3-pr-hundred-chart): your child drops a button on a number, you both count on from there to the end of the row. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.A.1"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m01-l01"]
+    },
+    {
+      "id": "k3-m01-check-03",
+      "prompt": "Ticket booth: line up 7 toys. 'Every toy needs a ticket. Touch each toy and count it.'",
+      "lookFor": "7, with one number per toy. Does your child touch each toy exactly once? do they slow their words to match their finger?",
+      "ifNotYet": "Revisit k3-m01-l02. Play: Touch-and-say: count toys while your child moves each one from one plate to another, one number per toy. Clap counting: one clap for each number as they tap each object. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.B.4.a"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m01-l02"]
+    },
+    {
+      "id": "k3-m01-check-05",
+      "prompt": "Your child counts 6 blocks. Then ask: 'So how many blocks are there?'",
+      "lookFor": "6.",
+      "ifNotYet": "Revisit k3-m01-l03, k3-m01-l04. Play: 'How many? Don't count again!': after your child counts a group, ask how many. Then shuffle the group and ask again. Count the same toys in a different order, starting from a different toy, and notice the answer stays the same. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.B.4.b"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m01-l03", "k3-m01-l04"]
+    },
+    {
+      "id": "k3-m01-check-06",
+      "prompt": "Move the same 6 blocks into a circle while your child watches. 'Now how many? Do you need to count?'",
+      "lookFor": "Still 6.",
+      "ifNotYet": "Revisit k3-m01-l03, k3-m01-l04. Play: 'How many? Don't count again!': after your child counts a group, ask how many. Then shuffle the group and ask again. Count the same toys in a different order, starting from a different toy, and notice the answer stays the same. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.B.4.b"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m01-l03", "k3-m01-l04"]
+    },
+    {
+      "id": "k3-m01-check-07",
+      "prompt": "Line up 8 toys. 'How many toys are in the line?'",
+      "lookFor": "8.",
+      "ifNotYet": "Revisit k3-m01-l03, k3-m01-l04. Play: Quick looks with dot cards (k3-pr-dot-cards): flash for 2 seconds, 'How many? How did you see it?' Snack counting: 'Count out 8 crackers for your plate.' Then line them up, make a circle, and count again. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.B.5"],
+      "milestone": "Secure (mastered): 5 or more of 6 points, with no item at 0 (about 80%). Developing: 3 to 4 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-m01-l03", "k3-m01-l04"]
+    },
+    {
+      "id": "k3-m01-check-10",
+      "prompt": "Team booth: a row of 5 red counters above a row of 3 yellow counters, lined up. 'Which team has more?'",
+      "lookFor": "Red (5 is more than 3).",
+      "ifNotYet": "Revisit k3-m01-l05. Play: Match-up: line two groups up one-to-one (forks and spoons, cars and people) and look for leftovers. Snack share: 'Who has more grapes?' Count and check by matching. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.C.6"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m01-l05"]
+    },
+    {
+      "id": "k3-m01-check-02",
+      "prompt": "'Now count while you jump! One jump for each number, up to 20.'",
+      "lookFor": "1 to 20 in order (the jumps don't have to match perfectly).",
+      "ifNotYet": "Revisit k3-m01-l01. Play: Counting walks: count steps up the stairs or to the mailbox, by ones; then count by tens as you clap (10, 20, 30...). Hundred chart hop (k3-pr-hundred-chart): your child drops a button on a number, you both count on from there to the end of the row. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.A.1"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m01-l01"]
+    },
+    {
+      "id": "k3-m01-check-04",
+      "prompt": "Spill 9 toys in a messy pile. 'These are all mixed up! Count them. How can you keep track?'",
+      "lookFor": "9. A great strategy is sliding each counted toy to one side. Note if your child does it on their own.",
+      "ifNotYet": "Revisit k3-m01-l02. Play: Touch-and-say: count toys while your child moves each one from one plate to another, one number per toy. Clap counting: one clap for each number as they tap each object. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.B.4.a"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m01-l02"]
+    },
+    {
+      "id": "k3-m01-check-08",
+      "prompt": "Peek-a-boo booth: flash the dot card for 5 (dice pattern) for 2 seconds, then hide it. 'How many dots did you see?'",
+      "lookFor": "5.",
+      "ifNotYet": "Revisit k3-m01-l03, k3-m01-l04. Play: Quick looks with dot cards (k3-pr-dot-cards): flash for 2 seconds, 'How many? How did you see it?' Snack counting: 'Count out 8 crackers for your plate.' Then line them up, make a circle, and count again. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.B.5"],
+      "milestone": "Secure (mastered): 5 or more of 6 points, with no item at 0 (about 80%). Developing: 3 to 4 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-m01-l03", "k3-m01-l04"]
+    },
+    {
+      "id": "k3-m01-check-11",
+      "prompt": "Make a group of 4 cars and a group of 4 spoons, spread out differently. 'Are there more cars, more spoons, or the same?'",
+      "lookFor": "The same (4 and 4).",
+      "ifNotYet": "Revisit k3-m01-l05. Play: Match-up: line two groups up one-to-one (forks and spoons, cars and people) and look for leftovers. Snack share: 'Who has more grapes?' Count and check by matching. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.C.6"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m01-l05"]
+    },
+    {
+      "id": "k3-m01-check-09",
+      "prompt": "Put 15 toys in a pile. 'Can you give me 6 toys?'",
+      "lookFor": "Exactly 6 toys.",
+      "ifNotYet": "Revisit k3-m01-l03, k3-m01-l04. Play: Quick looks with dot cards (k3-pr-dot-cards): flash for 2 seconds, 'How many? How did you see it?' Snack counting: 'Count out 8 crackers for your plate.' Then line them up, make a circle, and count again. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.B.5"],
+      "milestone": "Secure (mastered): 5 or more of 6 points, with no item at 0 (about 80%). Developing: 3 to 4 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-m01-l03", "k3-m01-l04"]
+    },
+    {
+      "id": "k3-m01-check-12",
+      "prompt": "Scatter 6 buttons and 7 buttons in two piles. 'Which pile has fewer?'",
+      "lookFor": "The pile of 6.",
+      "ifNotYet": "Revisit k3-m01-l05. Play: Match-up: line two groups up one-to-one (forks and spoons, cars and people) and look for leftovers. Snack share: 'Who has more grapes?' Count and check by matching. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.C.6"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m01-l05"]
+    },
+    {
+      "id": "k3-m01-check-m1",
+      "prompt": "Team booth again: put 6 of your child's toys in a line and 4 of Teddy's toys in a messy pile. 'Count your team. How many? Now count Teddy's team. How many? Who has more?'",
+      "lookFor": "6 and 4; your child's team has more. do they use the two numbers they just said to decide, or go back to matching?",
+      "ifNotYet": "Revisit k3-m01-l03, k3-m01-l04, k3-m01-l05. Play: Two-plate snack: count two small piles of crackers, say each total, then say which plate has more. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["K.CC.B.4.b", "K.CC.C.6"],
+      "lessons": ["k3-m01-l03", "k3-m01-l04", "k3-m01-l05"]
+    },
+    {
+      "id": "k3-m01-check-m2",
+      "prompt": "Rocket and ticket booths together: 'Count up to 15 for the rocket. Then give me 8 toys for the ride.'",
+      "lookFor": "1 to 15 in order; exactly 8 toys. Right after counting high, does your child still stop at 8 when they count out?",
+      "ifNotYet": "Revisit k3-m01-l01, k3-m01-l03, k3-m01-l04. Play: Count and fetch: count aloud while jumping, then fetch that many spoons or socks. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["K.CC.A.1", "K.CC.B.5"],
+      "lessons": ["k3-m01-l01", "k3-m01-l03", "k3-m01-l04"]
+    }
+  ],
+  "manipulativePdfs": [
+    "printables/pdf/k3-pr-number-line-0-20.pdf",
+    "printables/pdf/k3-pr-double-ten-frame.pdf",
+    "printables/pdf/k3-pr-ten-frame.pdf",
+    "printables/pdf/k3-pr-counters.pdf",
+    "printables/pdf/k3-pr-number-cards-0-20.pdf",
+    "printables/pdf/k3-pr-dot-cards.pdf"
+  ]
+}

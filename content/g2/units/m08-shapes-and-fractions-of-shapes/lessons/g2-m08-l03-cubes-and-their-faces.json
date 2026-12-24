@@ -1,0 +1,152 @@
+{
+  "id": "g2-m08-l03",
+  "order": 3,
+  "title": "Cubes and their faces",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.G.A.1", "MP7"],
+  "objective": "Your child identifies cubes and explains what makes a shape a cube: 6 flat faces that are all squares of the same size. They count a cube's faces, edges and corners, tell a cube from a box whose faces are not all equal, and draw a cube.",
+  "objectiveChild": "I can find a cube and tell how I know: 6 square faces, all the same size.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A pillowcase or a cloth bag",
+    "A die from a board game",
+    "A ball",
+    "A small box that is not a cube, such as a tea box",
+    "A cereal box",
+    "6 small sticky notes",
+    "A sheet of paper with a cube pattern drawn on it",
+    "Scissors",
+    "Tape",
+    "A pencil",
+    "A stuffed animal to be Teddy"
+  ],
+  "vocabulary": [
+    {"word": "cube", "meaning": "A solid shape with 6 square faces that are all the same size."},
+    {"word": "face", "meaning": "A flat side of a solid shape."},
+    {"word": "edge", "meaning": "The line where two faces of a solid shape meet."},
+    {"word": "solid shape", "meaning": "A shape that is not flat. You can hold it, and it takes up space."}
+  ],
+  "prerequisites": ["g2-m08-l02", "g1-m06-l04"],
+  "checks": [
+    {
+      "id": "g2-m08-l03-c1",
+      "prompt": "Put a die and a cereal box on the table. Say: 'Which one is a cube? How do you know?'",
+      "lookFor": "The die. All 6 of its faces are squares of the same size. The box has 6 faces, but they are not all the same size, so it isn't a cube.",
+      "ifNotYet": "Trace each face of the box and each face of the die on paper and cut the tracings out. Stack them. 'Do all 6 match?' Do this with one more box later in the week.",
+      "standards": ["2.G.A.1"],
+      "milestone": "Both checks right on one day, using the words face and square in the reason."
+    },
+    {
+      "id": "g2-m08-l03-c2",
+      "prompt": "Hand your child the die. Say: 'How many faces does a cube have? Show me how you counted so you didn't count one twice.'",
+      "lookFor": "6, counted in a careful way, such as top, bottom, then the 4 around, or by putting a sticky note on each face.",
+      "ifNotYet": "Put a sticky note on each face as your child counts. A face with a note is done.",
+      "standards": ["2.G.A.1"],
+      "milestone": "Both checks right on one day, using the words face and square in the reason."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m08-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Cubes and their faces",
+        "instructions_parent": "Have a die or a paper cube for your child to hold. Read each problem aloud if needed; your child writes or draws each answer.",
+        "items": [
+          {"type": "problem", "text": "Fatima wraps a gift box that is a cube. How many faces does the paper have to cover?", "answer": "box"},
+          {"type": "problem", "text": "What shape is each face of a cube?", "answer": "box", "box_width": 2.0},
+          {"type": "choice", "text": "Are all the faces of a cube the same size?", "choices": ["yes", "no"]},
+          {"type": "problem", "text": "Name something in your house that is a cube.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A box of tea has 6 faces. 2 are small squares and 4 are long rectangles. Is it a cube? Why?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Ice cubes from a tray are shaped like cubes. How many corners does one ice cube have?", "answer": "box"},
+          {"type": "problem", "text": "Draw a cube.", "answer": "space", "space": 1.2},
+          {"type": "problem", "text": "Kenji painted 1 face of a wooden cube red and every other face blue. How many faces are blue?", "answer": "box"},
+          {"type": "problem", "text": "How many edges does a cube have? Count them on the die.", "answer": "box"},
+          {"type": "problem", "text": "Kenji wants to roll a block across the floor like a ball. Can a cube roll like a ball? Why or why not?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {
+        "type": "show",
+        "say": "This is a cube. It has 6 faces. Every face is a square, and all 6 squares are the same size.",
+        "show": [{"shape": "cube"}, {"shape": "square"}]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the cube.",
+        "options": [{"shape": "cylinder"}, {"shape": "cone"}, {"shape": "cube"}],
+        "answer": 2,
+        "hints": [
+          "A cube has only flat faces. Which shape has no curved part?",
+          "Look for the shape whose faces are squares."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many faces does a cube have?",
+        "options": [{"numeral": 4}, {"numeral": 6}, {"numeral": 8}],
+        "answer": 1,
+        "hints": [
+          "Count the top and the bottom first. Then count the faces all the way around.",
+          "Top and bottom make 2. Around the sides there are 4 more. Add them."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What shape is every face of a cube?",
+        "options": [{"shape": "square"}, {"shape": "triangle"}, {"shape": "circle"}],
+        "answer": 0,
+        "hints": [
+          "A face of a cube has straight sides. How many?",
+          "Each face has 4 equal sides and 4 square corners. What shape is that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A cereal box has 6 faces. Some are big rectangles and some are thin rectangles. Is the box a cube?",
+        "options": [{"text": "No, its faces are not all the same size"}, {"text": "Yes, it has 6 faces"}],
+        "answer": 0,
+        "hints": [
+          "A cube needs 6 faces, and every face must be a square of the same size. Check both.",
+          "Are a big rectangle and a thin rectangle the same size?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many corners does a cube have?",
+        "options": [{"numeral": 4}, {"numeral": 8}, {"numeral": 6}],
+        "answer": 1,
+        "hints": [
+          "Count the corners on the top face first.",
+          "The top face has 4 corners. The bottom face has the same number. Add them."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is it a cube or not?",
+        "bins": [{"text": "Cube"}, {"text": "Not a cube"}],
+        "items": [
+          {"picture": "dice", "bin": 0},
+          {"shape": "cylinder", "bin": 1},
+          {"shape": "cube", "bin": 0},
+          {"text": "a cereal box", "bin": 1},
+          {"shape": "cone", "bin": 1}
+        ],
+        "hints": [
+          "A cube has 6 flat faces. Does it have any curved parts?",
+          "Every face of a cube is the same size. Are all the faces of a cereal box the same size?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found cubes by checking their faces.",
+        "offscreen": "Hunt for cubes at home. Check each one: are there 6 faces, and are they all the same size squares?"
+      }
+    ]
+  }
+}

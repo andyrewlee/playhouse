@@ -1,0 +1,159 @@
+{
+  "id": "k1-u08-c1",
+  "order": 1,
+  "title": "Find the Silly Step",
+  "strand": "world",
+  "domain": "computing",
+  "week": 32,
+  "standards": ["PK.CS"],
+  "skills": ["cs-debug-steps", "cs-steps-in-order"],
+  "foundations": ["P-ATL 6", "P-SCI 3"],
+  "objective": "Finds and fixes the silly step in a 3-step picture routine, like getting dressed or brushing teeth.",
+  "objectiveChild": "One step is silly. Can you find it and fix it?",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "bath-time sequence cards (to print)",
+    "a sock",
+    "a shoe",
+    "a hat",
+    "a jacket",
+    "a toothbrush",
+    "a cup",
+    "a toy or a spoon for the silly step",
+    "Find the Silly Step page (to print)",
+    "crayons"
+  ],
+  "manipulatives": ["sequence-cards"],
+  "vocabulary": ["step", "silly", "fix", "first", "next", "last"],
+  "review": ["k1-u04-c1", "k1-u04-l3"],
+  "prerequisites": ["k1-u04-c1"],
+  "checks": [
+    {
+      "id": "k1-u08-c1-check",
+      "prompt": "in play, lay out 3 steps of a routine your child knows (sock, shoe, jacket) with one step swapped for a silly thing. Say: Which step is silly? How do we fix it? Try again with a different routine.",
+      "lookFor": "finds the silly step and says or shows the fix, both times, on their own.",
+      "ifNotYet": "Not yet looks like: points anywhere, or finds the silly thing only after you name each step. If they got it, try a step in the wrong order. If not yet, use 2 steps and a very silly thing for a few days.",
+      "standards": ["PK.CS"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u08-c1.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Find the Silly Step",
+        "skill_ids": ["cs-debug-steps"],
+        "instruction_for_parent": "Read each row of steps left to right. Your child crosses out the silly step and tells you what should go there.",
+        "layout": "grid",
+        "items": [
+          {
+            "pictures": ["sock", "banana", "coat"],
+            "task": "getting dressed: cross out the silly step (should be a shoe)"
+          },
+          {
+            "pictures": ["toothbrush", "car", "water"],
+            "task": "brushing teeth: cross out the silly step (should be brushing)"
+          },
+          {
+            "pictures": ["bath", "rocket", "bed"],
+            "task": "bedtime: cross out the silly step (should be a book or brushing teeth)"
+          },
+          {
+            "pictures": ["sprout", "fire", "flower"],
+            "task": "growing: cross out the silly step (should be water)"
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child with a sock and a shoe. Today: find the silly step and fix it.",
+    "screens": [
+      {
+        "type": "order",
+        "say": "Getting ready to go out. Put the steps in order.",
+        "hints": [
+          "What goes on your foot first?",
+          "Sock, then what goes over the sock?",
+          "Sock, shoe, walk. Now you put them in order."
+        ],
+        "praise": "Sock, shoe, walk! The steps are in order.",
+        "parentCard": "Ask: What would happen if the shoe went first?",
+        "items": [{"picture": "sock"}, {"picture": "shoe"}, {"picture": "walk"}]
+      },
+      {
+        "type": "debug",
+        "say": "Getting dressed: shirt, banana, hat. One step is silly. Which one?",
+        "hints": [
+          "Look at each step. Do we wear it?",
+          "Do we wear a banana?",
+          "The banana is silly. Tap it, and we fix it with a jacket."
+        ],
+        "praise": "You found the silly step. That's debugging!",
+        "parentCard": "Ask: How did you know the banana was silly?",
+        "steps": [
+          {"picture": "shirt", "name": "shirt"},
+          {"picture": "banana", "name": "a banana"},
+          {"picture": "hat", "name": "hat"}
+        ],
+        "wrong": 1,
+        "fix": {"picture": "jacket", "name": "jacket"}
+      },
+      {
+        "type": "debug",
+        "say": "Brushing teeth: toothbrush, shoe, water. One step is silly. Which one?",
+        "hints": [
+          "Which step is not about teeth?",
+          "Do we brush with a shoe?",
+          "The shoe is silly. Tap it, and we fix it: brush your teeth."
+        ],
+        "praise": "You fixed it. Toothbrush, brush, rinse!",
+        "parentCard": "Ask: What should go in the middle?",
+        "steps": [
+          {"picture": "toothbrush", "name": "get the toothbrush"},
+          {"picture": "shoe", "name": "a shoe"},
+          {"picture": "water", "name": "rinse"}
+        ],
+        "wrong": 1,
+        "fix": {"picture": "teeth", "name": "brush your teeth"}
+      },
+      {
+        "type": "debug",
+        "say": "Bedtime: bath, rocket, bed. One step is silly. Which one?",
+        "hints": [
+          "Do we do this every night before bed?",
+          "Do we ride a rocket at bedtime?",
+          "The rocket is silly. Tap it, and we fix it: brush your teeth."
+        ],
+        "praise": "Bath, brush, bed. You debugged bedtime!",
+        "parentCard": "Ask: What are your real bedtime steps?",
+        "steps": [
+          {"picture": "bath", "name": "bath"},
+          {"picture": "rocket", "name": "a rocket ride"},
+          {"picture": "bed", "name": "bed"}
+        ],
+        "wrong": 1,
+        "fix": {"picture": "toothbrush", "name": "brush your teeth"}
+      },
+      {
+        "type": "choose",
+        "say": "Teddy put on his shoe, then his sock. Is that right?",
+        "hints": [
+          "What goes on first, a sock or a shoe?",
+          "Can you put a sock on over a shoe?",
+          "Sock first, so Teddy is not right. Tap thumbs down."
+        ],
+        "praise": "You caught Teddy's step in the wrong order!",
+        "parentCard": "Ask: How can Teddy fix it?",
+        "options": [{"picture": "thumbs-up"}, {"picture": "thumbs-down"}],
+        "answer": 1
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's play robot gets dressed.",
+        "offscreen": "Robot gets dressed"
+      }
+    ]
+  }
+}

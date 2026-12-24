@@ -1,0 +1,169 @@
+{
+  "id": "g8-m05-l01",
+  "order": 1,
+  "title": "What a solution to a system means",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.EE.C.8.a", "MP2"],
+  "objective": "Your child learns that a system of linear equations is two equations about the same two unknowns, and that its solution is an ordered pair (x, y) that makes both equations true at once. They test points in both equations, find the shared row in two tables of values, and see that the shared point is exactly where the two graphs cross, because it is the only point on both lines.",
+  "objectiveChild": "I can explain why the point where two lines cross is the solution of their system, and test whether a point solves both equations.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Two clear cups or jars",
+    "About 50 dry beans",
+    "A bowl",
+    "Graph paper",
+    "A ruler",
+    "Two colored pencils",
+    "Index cards",
+    "A marker",
+    "Paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "system of linear equations", "meaning": "Two (or more) linear equations about the same unknowns, to be true at the same time, such as y = x + 1 and y = −2x + 7."},
+    {"word": "solution of a system", "meaning": "An ordered pair (x, y) that makes every equation in the system true."},
+    {"word": "ordered pair", "meaning": "Two numbers written (x, y), with x first and y second, that name a point on the coordinate plane."},
+    {"word": "point of intersection", "meaning": "The point where two lines cross. It is on both lines."},
+    {"word": "satisfy", "meaning": "To make an equation true. (3, 4) satisfies y = x + 1 because 4 = 3 + 1."}
+  ],
+  "prerequisites": ["g7-m06-l04", "g6-m07-l03"],
+  "checks": [
+    {
+      "id": "g8-m05-l01-c1",
+      "prompt": "Say: 'Is (3, 5) a solution of the system y = 2x − 1 and x + y = 8? Show me how you know.'",
+      "lookFor": "Yes. Your child substitutes into both equations: 2 × 3 − 1 = 5, so the first is true, and 3 + 5 = 8, so the second is true. They say it is a solution because it makes both true.",
+      "ifNotYet": "Write the two equations on two cards. Have your child test the point on one card at a time, writing a check mark or an X on each card. Only two check marks means a solution. Practice with one point a day for a week.",
+      "standards": ["8.EE.C.8.a"],
+      "milestone": "All checks right on one day, with every point tested in both equations."
+    },
+    {
+      "id": "g8-m05-l01-c2",
+      "prompt": "Say: 'Is (2, 6) a solution of y = 3x and y = −x + 7? If not, which line is it on?'",
+      "lookFor": "No. 3 × 2 = 6, so (2, 6) is on the first line, but −2 + 7 = 5, not 6, so it is not on the second line. It is not a solution because it works in only one equation.",
+      "ifNotYet": "Ask 'What does the second equation say y should be when x is 2?' Compare that y with 6. Do one 'half right' point like this a day for a week, naming the line it is on.",
+      "standards": ["8.EE.C.8.a", "MP2"],
+      "milestone": "All checks right on one day, with every point tested in both equations."
+    },
+    {
+      "id": "g8-m05-l01-c3",
+      "prompt": "Say: 'Graph y = x + 2 and y = −x + 6. Where do they cross? Convince me that point solves both equations.'",
+      "lookFor": "The lines cross at (2, 4). Your child checks 2 + 2 = 4 and −2 + 6 = 4, and explains that the crossing point is on both lines, so it makes both equations true.",
+      "ifNotYet": "Make a table for each equation for x = 0 to 4 first (2, 3, 4, 5, 6 and 6, 5, 4, 3, 2) and circle the row where they match. Then plot the two lines and find that row on the graph.",
+      "standards": ["8.EE.C.8.a"],
+      "milestone": "All checks right on one day, with every point tested in both equations."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m05-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "What a solution to a system means",
+        "instructions_parent": "For problems 1 to 4 your child tests the point in both equations and writes a check mark or an X for each one. For 6 and 7 they graph both lines on the grid with a ruler.",
+        "items": [
+          {"type": "problem", "text": "Haruto's block tower has 1 block and grows by 3 blocks a minute: y = 3x + 1. Aiyana's has 3 blocks and grows by 1 a minute: y = x + 3. Is (1, 4) a solution? What would it mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Zainab bought 7 pieces of fruit, x apples and y peaches, with twice as many peaches as apples: x + y = 7 and y = 2x. Could she have bought 2 apples and 5 peaches? Test (2, 5).", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Is (−1, 3) a solution of y = −2x + 1 and x + y = 2?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Is (0, −4) a solution of y = 5x − 4 and 3x − y = 4?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Make tables for y = 2x + 3 and y = 4x − 1 for x = 0 to 4. Which ordered pair solves the system?", "answer": "box", "box_width": 1.3, "visual": {"kind": "table", "rows": [["x", "0", "1", "2", "3", "4"], ["y = 2x + 3", "", "", "", "", ""], ["y = 4x − 1", "", "", "", "", ""]], "min_cell": 0.6}},
+          {"type": "problem", "text": "Graph y = x and y = −x + 4. Where do they cross? Check it.", "answer": "box", "box_width": 1.3, "visual": {"kind": "coordinate", "size": 5, "min": -5}},
+          {"type": "problem", "text": "Graph y = 2x − 3 and y = −x + 3. Where do they cross? Check it.", "answer": "box", "box_width": 1.3, "visual": {"kind": "coordinate", "size": 5, "min": -5}},
+          {"type": "problem", "text": "Keanu and his brother share 10 marbles, x for Keanu and y for his brother, so x + y = 10. They also want equal shares, y = x. Name a split that fits only the first rule, then the split that fits both.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Folake says (3, 2) solves y = x − 1 and y = 2x − 3, because 3 − 1 = 2. Is Folake right? Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Make up your own bean-cup race: a start and an amount added each round for two cups, so that they tie at round 4 with 20 beans. Write both equations and check (4, 20) in each.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A system is two equations at once. Its solution is an ordered pair that makes both equations true. The point (2, 3) works in y = x + 1 and in y = −2x + 7, so it is where their graphs cross.", "show": [{"text": "y = x + 1 and y = −2x + 7"}, {"text": "3 = 2 + 1, true"}, {"text": "3 = −4 + 7, true"}]},
+      {
+        "type": "choose",
+        "say": "Which point is a solution of the system y = 3x + 1 and x + y = 9?",
+        "options": [{"text": "(2, 7)"}, {"text": "(1, 4)"}, {"text": "(4, 5)"}, {"text": "(3, 6)"}],
+        "answer": 0,
+        "hints": [
+          "Test each point in y = 3x + 1 first. Which points make it true?",
+          "Now test those points in x + y = 9. A solution has to pass both tests."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each point. Does it solve the system y = 2x − 2 and y = −x + 7, or not?",
+        "bins": [{"text": "Solves both equations"}, {"text": "Not a solution"}],
+        "items": [
+          {"text": "(3, 4)", "bin": 0},
+          {"text": "(1, 0)", "bin": 1},
+          {"text": "(0, 7)", "bin": 1},
+          {"text": "(5, 2)", "bin": 1},
+          {"text": "(4, 6)", "bin": 1}
+        ],
+        "hints": [
+          "For each point, put x into both equations and see whether each one gives the point's y.",
+          "A point that works in only one equation is on one line but not the other, so it is not a solution."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Bike shop A charges y = 4x + 10 dollars for x hours, and shop B charges y = 6x. For 3, 4, 5 and 6 hours, shop A costs 22, 26, 30 and 34, and shop B costs 18, 24, 30 and 36. Which ordered pair solves the system?",
+        "options": [{"text": "(4, 26)"}, {"text": "(5, 30)"}, {"text": "(6, 36)"}, {"text": "(30, 5)"}],
+        "answer": 1,
+        "hints": [
+          "Look for the number of hours where the two shops cost the same.",
+          "In an ordered pair, x comes first. Here x is the hours and y is the cost."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two lines cross at (−1, 4). What does that tell you about the system of their equations?",
+        "options": [
+          {"text": "(−1, 4) makes only one of the equations true."},
+          {"text": "Every point on either line solves the system."},
+          {"text": "The system has no solution."},
+          {"text": "(−1, 4) makes both equations true, so it is the solution."}
+        ],
+        "answer": 3,
+        "hints": [
+          "A point on a line makes that line's equation true. Which lines is the crossing point on?",
+          "The crossing point is on both lines at once. How many of the equations does it make true?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy says (4, 1) solves the system x + y = 5 and 2x − y = 3, because 4 + 1 = 5. Is Teddy right?",
+        "options": [
+          {"text": "Yes. One true equation is enough."},
+          {"text": "Yes, because 4 and 1 are both positive."},
+          {"text": "No. 2 × 4 − 1 is 7, not 3, so (4, 1) is only on the first line."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Teddy checked one equation. Test (4, 1) in the second equation too.",
+          "What is 2 times 4, minus 1? Is that 3?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps for checking whether (−2, 5) solves y = −3x − 1 and 2x + y = 1 in order.",
+        "items": [
+          {"text": "Put x = −2 and y = 5 into y = −3x − 1."},
+          {"text": "5 = 6 − 1 is true, so the point is on the first line."},
+          {"text": "Put the point into 2x + y = 1: −4 + 5 = 1 is true."},
+          {"text": "Both are true, so (−2, 5) is the solution."}
+        ],
+        "hints": [
+          "Start with the first equation, then move to the second.",
+          "You can only say it is the solution after both checks come out true."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You tested points in two equations at once and saw why the crossing point is the solution.",
+        "offscreen": "Pick a point, such as (3, 1). Make up two different equations that it makes true, and have a grown-up graph them to see the lines cross there."
+      }
+    ]
+  }
+}

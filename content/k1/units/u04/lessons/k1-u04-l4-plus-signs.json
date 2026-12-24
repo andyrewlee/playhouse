@@ -1,0 +1,141 @@
+{
+  "id": "k1-u04-l4",
+  "order": 4,
+  "title": "Plus Signs",
+  "strand": "literacy",
+  "domain": "prewriting",
+  "week": 16,
+  "standards": ["L.K.1.a"],
+  "skills": ["pmp-fine-motor", "wr-grip-posture"],
+  "foundations": ["P-LIT 6", "P-PMP 3"],
+  "objective": "Plays with crosses (exposure) while practicing lines and circles.",
+  "objectiveChild": "Today we are bakers! We make rain lines, road lines, round buns, and a cross just for fun.",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "rain, road, ball and plus stroke cards (to print)",
+    "cross and circle playdough mats (to print)",
+    "playdough",
+    "big paper taped to the table or wall",
+    "short chunky crayons",
+    "a tray of flour or a plate with a thin layer of plain yogurt (optional)",
+    "a metal spoon and a pot",
+    "red and green paper circles",
+    "4 feeling faces",
+    "printable page (to print)"
+  ],
+  "manipulatives": ["stroke-cards", "playdough-mats"],
+  "vocabulary": ["down", "across", "cross", "plus", "round", "middle"],
+  "review": ["k1-u01-l4", "k1-u02-l4", "k1-u03-l4"],
+  "prerequisites": ["k1-u01-l4", "k1-u02-l4"],
+  "checks": [
+    {
+      "id": "k1-u04-l4-check",
+      "prompt": "On Friday or in a second sitting, draw a big vertical line, a horizontal line and a circle on blank paper while your child watches. Give them a crayon: \"Can you make one like mine?\" Don't check the cross.",
+      "lookFor": "On their own, they make a mostly up-and-down line, a mostly side-to-side line and a circle that closes, each about as big as yours.",
+      "ifNotYet": "Lines wander, or the circle stays open. Play playdough snakes and finger drawing in the next review sessions.",
+      "standards": ["L.K.1.a"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u04-l4.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Bakery Marks",
+        "skill_ids": ["pmp-fine-motor", "wr-grip-posture"],
+        "instruction_for_parent": "Each box has your model on the left. Your child makes their own big mark next to it with a short crayon. Start at the green dot. The cross box is just for fun.",
+        "layout": "free-draw",
+        "items": [
+          {
+            "pictures": ["rain"],
+            "stroke": "vertical",
+            "model": true,
+            "start_dot": true,
+            "task": "rain lines down"
+          },
+          {
+            "pictures": ["car"],
+            "stroke": "horizontal",
+            "model": true,
+            "start_dot": true,
+            "task": "a road across"
+          },
+          {
+            "pictures": ["cookie"],
+            "stroke": "circle",
+            "model": true,
+            "start_dot": true,
+            "task": "a round cookie"
+          },
+          {
+            "pictures": ["cookie"],
+            "stroke": "cross",
+            "model": true,
+            "start_dot": true,
+            "task": "a cross for fun"
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 3,
+    "parentIntro": "Sit beside your child. Today the cross is just for fun. Do big arm moves first: down, then across.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Watch. Down. Then across. A cross!",
+        "hints": ["Watch again.", "Watch the line go down.", "Down, then across."],
+        "praise": "You watched a cross go on the cookie.",
+        "parentCard": "Move your arm down, then across, with your child.",
+        "show": {"picture": "cookie"}
+      },
+      {
+        "type": "place",
+        "say": "Drag the down line to the cookie.",
+        "hints": [
+          "Hmm, let's try again.",
+          "The cookie is right here.",
+          "Let's move it together. Drop it on the cookie."
+        ],
+        "praise": "You put the down line on the cookie!",
+        "parentCard": "Say: rain goes down.",
+        "items": [{"text": "│", "name": "the down line"}],
+        "spots": [{"picture": "cookie", "name": "the cookie"}],
+        "answer": [0]
+      },
+      {
+        "type": "place",
+        "say": "Now drag the across line.",
+        "hints": [
+          "Hmm, let's try again.",
+          "It goes across the middle.",
+          "Let's move it together. Drop it on the cookie."
+        ],
+        "praise": "Down and across. You made a plus!",
+        "parentCard": "Say: the road goes across.",
+        "items": [{"text": "─", "name": "the across line"}],
+        "spots": [{"picture": "cookie", "name": "the cookie"}],
+        "answer": [0]
+      },
+      {
+        "type": "trace",
+        "say": "Make a round cookie. Go round and home!",
+        "hints": [
+          "Where will you start?",
+          "Go round. Are you back at the dot?",
+          "Watch: round and home. Now you do it!"
+        ],
+        "praise": "Round and home! A round cookie.",
+        "parentCard": "Ask: Is your cookie closed all the way round?",
+        "glyph": "O",
+        "case": "upper"
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's open our bakery and make lines and circles.",
+        "offscreen": "Bakery marks with playdough and crayons"
+      }
+    ]
+  }
+}

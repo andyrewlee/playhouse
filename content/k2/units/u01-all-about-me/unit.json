@@ -1,0 +1,168 @@
+{
+  "id": "k2-u01",
+  "number": 1,
+  "title": "All About Me",
+  "theme": "Me, my name, my body and my things: the first unit of K2",
+  "weeks": [1, 2, 3, 4],
+  "lessons": [
+    "k2-u01-l01",
+    "k2-u01-l02",
+    "k2-u01-l03",
+    "k2-u01-l04",
+    "k2-u01-l05",
+    "k2-u01-l06",
+    "k2-u01-l07",
+    "k2-u01-l08",
+    "k2-u01-l09"
+  ],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    {"heading": "Unit check for understanding", "file": "check-for-understanding.md"}
+  ],
+  "checks": [
+    {
+      "id": "k2-u01-c01",
+      "prompt": "Do these rhyme? Cat ... hat. Goat ... boat. Fox ... sun. Cake ... snake. Cap ... cup.\n\nYou need: rhyme cards (Day A); no materials, hop or freeze (Day B)",
+      "lookFor": "4 or 5 of 5 right on 2 days, including a pair that starts the same but does not rhyme, without pictures on Day B",
+      "ifNotYet": "Daily nursery rhymes and rhyming books with pauses to fill in the rhyme; Rhyme Basket with 2 choices; then Hop and Freeze with one same-start pair",
+      "standards": ["RF.K.2.a"],
+      "milestone": "tells whether two spoken words rhyme",
+      "skills": ["pa-rhyme-recognize"],
+      "lessons": ["k2-u01-l01"]
+    },
+    {
+      "id": "k2-u01-c06",
+      "prompt": "Let's do our counting song. You lead! Count to 20 for me.\n\nYou need: none",
+      "lookFor": "Says 1 to 20 in order with no skipped or repeated numbers on 2 days",
+      "ifNotYet": "Sing 1 to 10 until steady, then add 3 teen numbers at a time; echo the teen numbers in the daily calendar count",
+      "standards": ["K.CC.A.1"],
+      "milestone": "counts aloud from 1 to 20",
+      "skills": ["cc-rote-count"],
+      "lessons": ["k2-u01-l05"]
+    },
+    {
+      "id": "k2-u01-c02",
+      "prompt": "What's this letter's name? (point to M, m, S, s, A, a, T, t in a mixed order)\n\nYou need: letter cards M m S s A a T t",
+      "lookFor": "Names at least 7 of the 8 cards on 2 days, in Letter Grab and Letter Hop",
+      "ifNotYet": "One letter of the day, Letter Hop with 2 letters at a time, and matching little letters onto their big partners",
+      "standards": ["RF.K.1.d"],
+      "milestone": "names uppercase and lowercase M, S, A, T",
+      "skills": ["abc-letter-names-upper", "abc-letter-names-lower"],
+      "lessons": ["k2-u01-l02", "k2-u01-l03"]
+    },
+    {
+      "id": "k2-u01-c07",
+      "prompt": "Count these for me. (10 blocks in a line) Put one counter in each box and say the number, to 10.\n\nYou need: 10 blocks; 1-20 number path and counters",
+      "lookFor": "One number for each object with no skips or double counts, all 10, on 2 days",
+      "ifNotYet": "Count big things hand over hand, 5 at a time, moving each to a counted plate; count jumps and claps",
+      "standards": ["K.CC.B.4.a"],
+      "milestone": "counts up to 10 objects, one number for each",
+      "skills": ["cc-one-to-one"],
+      "lessons": ["k2-u01-l05"]
+    },
+    {
+      "id": "k2-u01-c03",
+      "prompt": "What does this letter say? Which one starts with /m/: moon or sun?\n\nYou need: letter cards m s a t; picture cards moon sun apple tiger tent seal sock map",
+      "lookFor": "Gives all 4 pure sounds (/a/ as in apple, /t/ with no 'uh') and picks the right picture 4 of 4 on 2 days",
+      "ifNotYet": "Always pair name and sound ('M says mmm'), ask 'What does it say?', use mouth cues, and play Hum or Hiss House Hunt",
+      "standards": ["RF.K.3.a", "RF.K.3.b", "RF.K.2.d"],
+      "milestone": "says the sounds /m/ /s/ /a/ /t/ and picks pictures that start with them",
+      "skills": ["ph-consonant-sounds", "ph-short-vowels", "pa-initial-sound"],
+      "lessons": ["k2-u01-l02", "k2-u01-l03"]
+    },
+    {
+      "id": "k2-u01-c08",
+      "prompt": "Quick look! How many? (flash dice 2, dice 4, dice 1, scattered 3, scattered 4 for about 2 seconds each)\n\nYou need: dot cards 1 to 4 in dice and scattered layouts; muffin tin, towel and small objects",
+      "lookFor": "4 or 5 of 5 right, quickly, without pointing and counting, including scattered groups, on 2 days",
+      "ifNotYet": "Daily quick looks with 1 to 3 only, a 3-second look, then count together to check",
+      "standards": ["K.CC.B.4.b", "K.CC.B.5"],
+      "milestone": "sees 1 to 4 at a glance without counting",
+      "skills": ["cc-subitize"],
+      "lessons": ["k2-u01-l06"]
+    },
+    {
+      "id": "k2-u01-c04",
+      "prompt": "Find your name. Build your name. Write your name on your picture.\n\nYou need: name card, name puzzle letters, 2 other name strips, crayon and paper",
+      "lookFor": "Finds own name, builds it in order, and writes it with most letters in order (backward letters are fine) on 2 days",
+      "ifNotYet": "Name card on the door, cup and chair; name puzzle twice a week; sign every drawing; celebrate scribbles and first letters",
+      "standards": ["RF.K.1.b", "L.K.1.a"],
+      "milestone": "finds, builds and writes own name",
+      "skills": ["print-own-name", "wr-own-name"],
+      "lessons": ["k2-u01-l04"]
+    },
+    {
+      "id": "k2-u01-c09",
+      "prompt": "How many toys are hiding? (after the child counts 7 and you cover them) Are there more now, or the same? (after spreading out a counted row)\n\nYou need: 7 toys, a towel; crackers and a bowl",
+      "lookFor": "Answers with the last number without recounting, even when hidden, and says the amount is the same when spread out or counted from the other end, on 2 days",
+      "ifNotYet": "Count groups of 3 to 5 and say the last number twice with a sweep of the hand; ask 'So how many?' after every count",
+      "standards": ["K.CC.B.4.b"],
+      "milestone": "knows the last number counted tells how many",
+      "skills": ["cc-cardinality"],
+      "lessons": ["k2-u01-l07"]
+    },
+    {
+      "id": "k2-u01-c05",
+      "prompt": "Can you get the book ready to read? Where do I start reading? Which way do I go?\n\nYou need: any picture book; the child's All About Me book",
+      "lookFor": "Turns the book the right way, shows the front cover, points to the first word, and sweeps left to right on 2 days",
+      "ifNotYet": "Make getting the book ready your child's job at every read-aloud, and point once per reading to where the words start",
+      "standards": ["RF.K.1.a", "RI.K.5"],
+      "milestone": "shows the front of a book, where to start reading, and left to right",
+      "skills": ["print-book-handling", "print-directionality"],
+      "lessons": ["k2-u01-l04"]
+    },
+    {
+      "id": "k2-u01-c10",
+      "prompt": "Can you sort these? What's your rule? How many in this group? Which group has more?\n\nYou need: 10 to 12 toys of 2 or 3 kinds, bins; clean laundry or family shoes",
+      "lookFor": "Sorts by one rule without mixing, says the rule, counts each group up to 10, and tells which has more, on 2 days",
+      "ifNotYet": "Sort very different things with one example of each set out first; give the rule in words; line groups up in rows to compare",
+      "standards": ["K.MD.B.3", "K.CC.C.6"],
+      "milestone": "sorts by one rule, counts each group and tells which has more",
+      "skills": ["md-sort-classify", "cc-compare-groups"],
+      "lessons": ["k2-u01-l08"]
+    },
+    {
+      "id": "k2-u01-c11",
+      "prompt": "Is anything in this book like you? Me too, or not yet? (Another day, with 2 books about the same thing:) What are both books about? What is one thing that is different?\n\nYou need: any picture book; 2 books about the same thing and 1 that is different",
+      "lookFor": "Tells a true me too from the book after one question, and names what two books share and one difference, on 2 days",
+      "ifNotYet": "Repeat Me Too! Books and Me (k2-u01-l09) Day 1 with the real boots and umbrella; ask one distancing question at each read-aloud with your own me too first",
+      "standards": ["RL.K.9", "RI.K.9"],
+      "milestone": "links a book to own life and says how two books on the same topic are alike and different",
+      "skills": ["rc-connections", "rc-compare-stories", "rc-compare-info-texts"],
+      "lessons": ["k2-u01-l09"]
+    },
+    {
+      "id": "k2-u01-m1",
+      "prompt": "Lay out 7 letter cards in a row: m, s, m, a, m, t, s. Say: Tell me the name of each letter. Now count just the m's. Touch each one. So how many m's?\n\nYou need: letter cards m (3), s (2), a, t",
+      "lookFor": "Names the letters, touches each m once, and says \"three\" without counting again.",
+      "ifNotYet": "Play Letter Grab one day and Touch and Count the next, then put them back together in a week.",
+      "standards": ["RF.K.1.d", "K.CC.B.4.a", "K.CC.B.4.b"],
+      "milestone": "names letters, then counts one kind and says how many",
+      "skills": ["abc-letter-names-lower", "cc-one-to-one", "cc-cardinality"],
+      "lessons": ["k2-u01-l02", "k2-u01-l03", "k2-u01-l05", "k2-u01-l07"]
+    },
+    {
+      "id": "k2-u01-m2",
+      "prompt": "Mix 5 picture cards: cat, hat, mat, bee, tree. Say: These pictures belong to two rhyme families. Put the ones that rhyme together. How many are in each family?\n\nYou need: picture cards cat, hat, mat, bee, tree",
+      "lookFor": "Makes the cat-hat-mat family and the bee-tree family, and counts 3 and 2.",
+      "ifNotYet": "Play Rhyme Basket with 2 choices, then sort-and-count with toys. Try the families again next week.",
+      "standards": ["RF.K.2.a", "K.MD.B.3"],
+      "milestone": "sorts picture cards into rhyme families and counts each family",
+      "skills": ["pa-rhyme-recognize", "md-sort-classify"],
+      "lessons": ["k2-u01-l01", "k2-u01-l08"]
+    }
+  ],
+  "manipulativePdfs": [
+    "manipulatives/rhyme-cards.pdf",
+    "manipulatives/picture-cards.pdf",
+    "manipulatives/letter-cards.pdf",
+    "manipulatives/alphabet-chart.pdf",
+    "manipulatives/name-card.pdf",
+    "manipulatives/handwriting-paper.pdf",
+    "manipulatives/number-path.pdf",
+    "manipulatives/counters.pdf",
+    "manipulatives/dot-cards.pdf",
+    "manipulatives/sort-mats.pdf",
+    "manipulatives/story-cards.pdf"
+  ]
+}

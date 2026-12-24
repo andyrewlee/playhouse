@@ -1,0 +1,98 @@
+{
+  "id": "g8-m01",
+  "number": 1,
+  "title": "Rational and irrational numbers",
+  "theme": "Show that every rational number has a decimal expansion that ends or eventually repeats, turn repeating decimals back into fractions, meet irrational numbers such as √2 and π whose decimals never end or repeat, and use rational approximations to estimate square roots, compare and order irrational numbers, place them on a number line and estimate expressions such as π².",
+  "lessons": ["g8-m01-l01", "g8-m01-l02", "g8-m01-l03", "g8-m01-l04", "g8-m01-l05"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g8-m01-check-01",
+      "prompt": "Say: 'Use long division to write 7/16 and 5/6 as decimals. Which one ends and which one repeats? How could you have predicted that from the denominators?'",
+      "lookFor": "7/16 = 0.4375, which ends, and 5/6 = 0.8333..., where the 3 repeats. 16 = 2 × 2 × 2 × 2 has only 2s, so it ends; 6 = 2 × 3 has a factor of 3, so it repeats. Your child shows the remainder that came back for 5/6 (2).",
+      "ifNotYet": "Revisit g8-m01-l01. Divide one fraction a day on grid paper, circling the remainders, and before each one factor the denominator and make a prediction. Try the item again after a week.",
+      "standards": ["8.NS.A.1"],
+      "lessons": ["g8-m01-l01"]
+    },
+    {
+      "id": "g8-m01-check-02",
+      "prompt": "Say: 'Between which two whole numbers is √60? Which one is it closer to? Now squeeze it between two tenths, and show me the squares you used.'",
+      "lookFor": "Between 7 and 8, because 49 < 60 < 64, and closer to 8. Then 7.7² = 59.29 and 7.8² = 60.84, so √60 is between 7.7 and 7.8. (√60 = 7.745....)",
+      "ifNotYet": "Revisit g8-m01-l04. Keep the list of perfect squares on the table and a 'Guess and Guess squared' table on paper, asking only 'Too big or too small?' after each guess. Do one square root a day for a week.",
+      "standards": ["8.NS.A.2"],
+      "lessons": ["g8-m01-l04"]
+    },
+    {
+      "id": "g8-m01-check-03",
+      "prompt": "Say: 'Write 0.3636... and 0.2777... as fractions in lowest terms. In the second one, only the 7 repeats. Show me what you subtracted.'",
+      "lookFor": "x = 0.3636..., 100x − x = 36, so x = 36/99 = 4/11. y = 0.2777..., 100y − 10y = 27.777... − 2.777... = 25, so y = 25/90 = 5/18.",
+      "ifNotYet": "Revisit g8-m01-l02. Write x, 10x and 100x one under the other, color the tails and circle the pair whose tails match. Do one decimal a day for a week, starting with ones that repeat right away.",
+      "standards": ["8.NS.A.1"],
+      "lessons": ["g8-m01-l02"]
+    },
+    {
+      "id": "g8-m01-check-04",
+      "prompt": "Write √49, √50, 0.5050050005... (one more 0 each time), −11/4 and 0.505050.... Say: 'Sort these into rational and irrational, with a reason for each.'",
+      "lookFor": "Rational: √49 = 7, −11/4 (a fraction of integers) and 0.505050... (the block 50 repeats, so it is 50/99). Irrational: √50 (50 is not a perfect square) and 0.5050050005... (the strings of 0s grow, so it never ends and never repeats).",
+      "ifNotYet": "Revisit g8-m01-l03. For each number ask two questions: 'Can I write it as a fraction?' and 'Does its decimal end, repeat or neither?' Sort five new number cards a day for a week.",
+      "standards": ["8.NS.A.1", "MP3"],
+      "lessons": ["g8-m01-l03"]
+    },
+    {
+      "id": "g8-m01-check-05",
+      "prompt": "Write √15, 3.9, 35/9 and 3.8. Say: 'Put these in order from least to greatest and show me how you decided.'",
+      "lookFor": "3.8, √15, 35/9, 3.9. √15 is between 3.87 and 3.88 (3.87² = 14.9769 and 3.88² = 15.0544), and 35/9 = 3.888.... Your child writes each number to the same number of decimal places before comparing.",
+      "ifNotYet": "Revisit g8-m01-l05. Write every number as a decimal to the hundredths, one under the other with the decimal points lined up, and place them on a paper number line. Order one list a day for a week.",
+      "standards": ["8.NS.A.2"],
+      "lessons": ["g8-m01-l05"]
+    },
+    {
+      "id": "g8-m01-check-06",
+      "prompt": "Say: 'Without dividing, tell me which of 3/40, 7/15 and 12/75 have decimals that end. Then tell me the longest the repeating block of 1/23 could possibly be, and why.'",
+      "lookFor": "3/40 ends (40 = 2 × 2 × 2 × 5). 7/15 repeats (15 has a factor of 3). 12/75 = 4/25 ends (25 = 5 × 5). The block of 1/23 is at most 22 digits: the only remainders that don't end the division are 1 to 22, so one must come back within 22 steps.",
+      "ifNotYet": "Revisit g8-m01-l01. Simplify, factor the denominator, then divide to check, two fractions a day. For the block length, divide 1 by 7 and list the remainders, asking 'Which remainders are possible?'",
+      "standards": ["8.NS.A.1", "MP8"],
+      "lessons": ["g8-m01-l01"]
+    },
+    {
+      "id": "g8-m01-check-07",
+      "prompt": "Say: 'π is between 3.14 and 3.15. Use that to estimate π² to one decimal place. Is π² more or less than 10?'",
+      "lookFor": "3.14² = 9.8596 and 3.15² = 9.9225, so π² is between them, about 9.9, and less than 10. Your child uses both bounds, not just one rounded value.",
+      "ifNotYet": "Revisit g8-m01-l05. Estimate one expression a day with bounds: first with whole numbers (3² and 4²), then tenths, then hundredths, writing each pair. Try 2π, π² and √2 + √3.",
+      "standards": ["8.NS.A.2", "MP2"],
+      "lessons": ["g8-m01-l05"]
+    },
+    {
+      "id": "g8-m01-check-08",
+      "prompt": "Say: 'Is every decimal that never ends irrational? Give an example. Then tell me whether 22/7 equals π, and how you know.'",
+      "lookFor": "No: 1/3 = 0.333... never ends but repeats, so it is rational. Irrational means never ends and never repeats. 22/7 is not π: 22/7 = 3.142857... is a fraction whose decimal repeats, while π = 3.14159... is irrational. They first differ in the thousandths place.",
+      "ifNotYet": "Revisit g8-m01-l03. Write 1/3, 22/7 and π as decimals one under the other and ask 'Which repeat? Where do 22/7 and π split?' Ask again in a few days.",
+      "standards": ["8.NS.A.1", "MP3"],
+      "lessons": ["g8-m01-l03"]
+    },
+    {
+      "id": "g8-m01-check-09",
+      "prompt": "Say: 'Squeeze √2 between two hundredths without the square root key. Which of the two is it closer to? Show me how you know.'",
+      "lookFor": "1.41² = 1.9881 and 1.42² = 2.0164, so √2 is between 1.41 and 1.42. It is closer to 1.41, because 2 is 0.0119 above 1.9881 but 0.0164 below 2.0164. (√2 = 1.41421....)",
+      "ifNotYet": "Revisit g8-m01-l04. Start with tenths (1.4² and 1.5²) and add one row to the guess table at a time. Use a calculator only to square. Squeeze a new square root each day for a week.",
+      "standards": ["8.NS.A.2", "MP6"],
+      "lessons": ["g8-m01-l04"]
+    },
+    {
+      "id": "g8-m01-check-m1",
+      "prompt": "Say: 'Write 3.1414... (the block 14 repeats) as a fraction. Is it rational? Is it more or less than π? Convince me.'",
+      "lookFor": "x = 3.1414..., 100x − x = 314.1414... − 3.1414... = 311, so x = 311/99. It is rational, because it is a fraction of integers (and its decimal repeats). It is less than π: 3.14141... and 3.14159... first differ in the ten-thousandths place, where 4 < 5. Does your child see that a number this close to π is still not π?",
+      "ifNotYet": "Revisit g8-m01-l02 and g8-m01-l05. For a week, turn one repeating decimal a day into a fraction, then compare it with π or √2 by writing both to enough decimal places. Then try the item again.",
+      "standards": ["8.NS.A.1", "8.NS.A.2"],
+      "lessons": ["g8-m01-l02", "g8-m01-l05"]
+    },
+    {
+      "id": "g8-m01-check-m2",
+      "prompt": "Say: 'Is √40 rational or irrational? Between which two tenths is it? A calculator shows 6.32455532. Does that prove it is rational, since the display ends?'",
+      "lookFor": "Irrational, because 40 is not a perfect square (it is between 36 and 49). 6.3² = 39.69 and 6.4² = 40.96, so √40 is between 6.3 and 6.4. The display does not prove anything: the calculator rounded a decimal that never ends or repeats. Does your child connect 'not a perfect square' with 'irrational' and still estimate it with rational numbers?",
+      "ifNotYet": "Revisit g8-m01-l03 and g8-m01-l04. For a week, pick one whole number a day that isn't a perfect square, say whether its square root is rational, then squeeze it to the tenths and compare with the calculator display. Then try the item again.",
+      "standards": ["8.NS.A.1", "8.NS.A.2"],
+      "lessons": ["g8-m01-l03", "g8-m01-l04"]
+    }
+  ]
+}

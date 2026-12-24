@@ -1,0 +1,147 @@
+{
+  "id": "k2-u07-l03",
+  "order": 3,
+  "title": "Tricky Twins: b d p q",
+  "strand": "literacy",
+  "domain": "letters-sounds",
+  "standards": ["RF.K.1.d", "L.K.1.a", "PK.MOTOR", "RF.K.3.a"],
+  "skills": ["abc-letter-names-lower"],
+  "items": [
+    "abc-letter-names-lower.b",
+    "abc-letter-names-lower.d",
+    "abc-letter-names-lower.p",
+    "abc-letter-names-lower.q"
+  ],
+  "foundations": ["ELOF P-LIT 3", "CA PLF Reading 3.2"],
+  "objective": "I can tell b, d, p and q apart by how they start and where they go.",
+  "objectiveChild": "I can tell b, d, p and q apart by how they start and where they go.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "letter cards b d p q (lowercase)",
+    "picture cards ball dog pig queen",
+    "a sheet of printer paper",
+    "a dark marker",
+    "a toy bed or a pillow",
+    "sidewalk chalk or a tray of salt or flour",
+    "handwriting paper",
+    "crayon"
+  ],
+  "manipulatives": ["letter-cards", "picture-cards", "handwriting-paper", "alphabet-chart"],
+  "vocabulary": [
+    "tricky twins / look-alikes",
+    "starts with a line / starts with a c",
+    "check",
+    "flip, turn"
+  ],
+  "review": ["k2-u07-l02", "k2-u05-l02", "k2-u03-l02", "k2-u02-l02"],
+  "checks": [
+    {
+      "id": "k2-u07-l03-check",
+      "prompt": "On Day 2 or Day 3, during the fishing game or a card sort, show b, d, p and q mixed together, twice through (8 cards in all): \"What's this one?\"",
+      "lookFor": "names 7 or 8 correctly, often checking with the bed trick or an air letter.",
+      "ifNotYet": "Almost: names b and d correctly, with p and q still mixed (or the other way round), or gets 5 or 6.\nNot yet: guesses, 4 or fewer. That is fine at this age. Keep the bed trick in warm-ups and check again in Unit 8.",
+      "standards": ["RF.K.1.d"],
+      "ifEasy": "Sound and letter together: say a word (bed, dig, pan, queen) and your child holds up the letter it starts with.",
+      "milestone": "Names lowercase b, d, p and q when they are mixed together, 7 of 8 tries, on 2 different days, in 2 formats (card sort and letter hunt). Reversals in writing are not counted against mastery."
+    }
+  ],
+  "printablePdfs": ["printables/u07/k2-u07-l03.pdf"],
+  "printableSpec": {
+    "page_title": "Tricky Twins",
+    "instructions_for_parent": "Say the secret moves as your child writes: b is 'bat, then ball'; d 'starts like a c, then up tall'. If a letter comes out backwards, write yours beside it and praise the try. Reversals are normal at this age.",
+    "sections": [
+      {
+        "type": "draw_box",
+        "prompt": "Make a big B and a little b all by yourself, as big as you like. Then color them in.",
+        "lines": 0
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Make a big D and a little d all by yourself, as big as you like. Then color them in.",
+        "lines": 0
+      },
+      {
+        "type": "picture_match",
+        "prompt": "Draw a line from each letter to the picture that starts with its sound.",
+        "left": ["letter:b", "letter:d", "letter:p", "letter:q"],
+        "right": ["ball", "dog", "pig", "queen"]
+      },
+      {
+        "type": "letter_find",
+        "prompt": "Find every b. Check with your bed hands, then circle it.",
+        "target": "b",
+        "letters": "bdmbsbdtbabd"
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "This is little b. First the bat, then the ball. B says b, like ball.",
+        "phoneme": "b",
+        "show": {"letter": "b"}
+      },
+      {
+        "type": "trace",
+        "say": "Trace b. Bat first, all the way down, then ball.",
+        "glyph": "b",
+        "case": "lower"
+      },
+      {
+        "type": "show",
+        "say": "This is little d. D starts like a c. Then it goes up tall and down. D says d, like dog.",
+        "phoneme": "d",
+        "show": {"letter": "d"}
+      },
+      {
+        "type": "trace",
+        "say": "Trace d. Start like c, then up tall and down.",
+        "glyph": "d",
+        "case": "lower"
+      },
+      {
+        "type": "choose",
+        "say": "Tap the b. Bat, then ball.",
+        "options": [{"letter": "b"}, {"letter": "d"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Tap the d. It starts like a c.",
+        "options": [{"letter": "b"}, {"letter": "d"}],
+        "answer": 1
+      },
+      {
+        "type": "show",
+        "say": "P and q go down into the basement. P is a pole with a flag on top, like pig. Q starts like a c and dives down, like queen.",
+        "show": {"letter": "p q"}
+      },
+      {
+        "type": "choose",
+        "say": "Tap the p. Pole first.",
+        "options": [{"letter": "q"}, {"letter": "p"}, {"letter": "s"}],
+        "answer": 1
+      },
+      {
+        "type": "sort",
+        "say": "Put each letter with its picture.",
+        "bins": [{"picture": "ball"}, {"picture": "dog"}, {"picture": "pig"}],
+        "items": [{"letter": "b", "bin": 0}, {"letter": "d", "bin": 1}, {"letter": "p", "bin": 2}]
+      },
+      {
+        "type": "choose",
+        "say": "Which letter does dog start with?",
+        "phoneme": "d",
+        "options": [{"letter": "b"}, {"letter": "p"}, {"letter": "d"}],
+        "answer": 2
+      },
+      {
+        "type": "done",
+        "say": "You know the secret moves for the tricky twins! Bat then ball, and start like a c."
+      }
+    ]
+  }
+}

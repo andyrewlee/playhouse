@@ -1,0 +1,142 @@
+{
+  "id": "k2-u06-l09",
+  "order": 9,
+  "title": "Ask for Help, Ask to Find Out",
+  "strand": "literacy",
+  "domain": "books-print",
+  "standards": ["SL.K.3", "L.K.1.d"],
+  "skills": ["sl-ask-questions", "lv-question-words", "atl-curiosity"],
+  "foundations": ["ELOF P-LC 3", "ELOF P-ATL 11", "CA PLF Listening and Speaking 1.1"],
+  "objective": "I can ask a question to get help or to find out something, I can answer a question, and I can tell who is talking.",
+  "objectiveChild": "I can ask a question to get help or to find out something, I can answer a question, and I can tell who is talking.",
+  "durationMin": 21,
+  "sessions": 3,
+  "materials": [
+    "a jar with a tight lid and a small treat or toy inside",
+    "a toy on a high shelf",
+    "a paper towel tube for a pretend microphone",
+    "a picture book about a helper",
+    "the story \"Busy Day on Maple Street\" (unit guide)"
+  ],
+  "manipulatives": ["story-cards", "picture-cards"],
+  "vocabulary": [
+    "question",
+    "answer",
+    "who / what / where",
+    "help",
+    "What does that mean?",
+    "reporter / interview",
+    "speaker / who is talking"
+  ],
+  "review": ["k2-u06-l04", "k2-u04-l04", "k2-u03-l04"],
+  "checks": [
+    {
+      "id": "k2-u06-l09-check",
+      "prompt": "Set up one stuck moment (a tight lid or a toy out of reach) and watch what your child does. Then play reporter: Say: \"Ask me a question about my job.\" Then you ask: \"Who helps us when we are sick? What does the mail carrier bring? Where do we buy food?\" Last, read 2 lines from \"Busy Day on Maple Street\" in two voices and ask after each: \"Who is talking?\"",
+      "lookFor": "Asks for help in words as a question, asks at least 2 of their own who, what or where questions, answers all 3 of yours with the right kind of answer, and names or points to who is talking in both story lines.",
+      "ifNotYet": "Almost: Asks for help after a prompt (\"What can you say?\"), asks one question of their own, mixes up who and where in answers, or names the speaker in one story line.\nNot yet: Gets help only by crying, grabbing or pointing, even with a prompt, doesn't yet ask a question of their own, or can't yet say who is talking.",
+      "standards": ["SL.K.3", "L.K.1.d"],
+      "ifEasy": "Why and how questions. \"Why do firefighters wear boots? How does the mail get to us?\" These are harder and very good thinking.",
+      "milestone": "Asks for help with a clear question ('Can you help me open this?'), asks a who, what or where question to find something out, answers a who, what or where question, and names who is talking in a story or a conversation, on 2 different days, in 2 formats (help moments at home, then a helper interview)."
+    }
+  ],
+  "printablePdfs": ["printables/u06/k2-u06-l09.pdf"],
+  "printableSpec": {
+    "page_title": "Ask a Helper",
+    "instructions_for_parent": "Read each line aloud. For the match, your child draws a line from each question picture to the helper who can answer it. For the drawing, your child interviews a family member about their job and draws them; write the question and the answer under it.",
+    "sections": [
+      {"type": "text", "text": "Who? What? Where? Can you help me, please?"},
+      {
+        "type": "picture_match",
+        "prompt": "Who can help? Draw a line from each problem to the helper.",
+        "left": ["tooth", "fire", "envelope"],
+        "right": ["mailbox", "doctor", "firetruck"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Where does the farmer get eggs? Circle the answer.",
+        "pictures": ["hen", "fish", "car"],
+        "answer": ["hen"]
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Ask a helper a question. Draw the helper. What did you find out?",
+        "lines": 1
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "When you need help, you can ask. When you want to know, you can ask.",
+        "show": {"picture": "hand"}
+      },
+      {
+        "type": "story",
+        "say": "",
+        "pages": [
+          {"say": "Yara wanted a book about trucks. But it was way up high.", "picture": "book"},
+          {"say": "Yara asked, Ms. Wells, can you help me reach it, please?", "picture": "teacher"},
+          {
+            "say": "Ms. Wells got the book. Yara asked, What is this truck called?",
+            "picture": "truck"
+          },
+          {
+            "say": "It's a fire truck, said Ms. Wells. Yara asked, and found out!",
+            "picture": "firetruck"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Who is talking? Listen: Ms. Wells, can you help me reach it, please? Was that Yara or Ms. Wells?",
+        "hints": ["Who wanted the truck book?"],
+        "options": [{"picture": "kid"}, {"picture": "teacher"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Who did Yara ask for help?",
+        "hints": ["Was Yara at school or at the doctor?"],
+        "options": [{"picture": "teacher"}, {"picture": "doctor"}],
+        "answer": 0
+      },
+      {
+        "type": "listen",
+        "say": "Asking for help sounds like this. Say it with me: Can you help me, please?",
+        "word": "Can you help me, please?"
+      },
+      {
+        "type": "choose",
+        "say": "Your tooth hurts. Who can help?",
+        "options": [{"picture": "doctor"}, {"picture": "truck"}, {"picture": "cow"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Answer this one. What does the mail carrier drive?",
+        "options": [{"picture": "van"}, {"picture": "bed"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Answer this one. What does a farmer get from a hen?",
+        "options": [{"picture": "shoe"}, {"picture": "egg"}, {"picture": "cake"}],
+        "answer": 1
+      },
+      {
+        "type": "listen",
+        "say": "If you don't understand a word, ask. Say it with me: What does that mean?",
+        "word": "What does that mean?"
+      },
+      {
+        "type": "say-aloud",
+        "say": "Your turn! Ask your grown-up a question. Start with who, what or where.",
+        "parentCard": "Answer it, then say: Great question! Ask me another."
+      },
+      {"type": "done", "say": "You asked and you answered. Questions help us learn and get help!"}
+    ]
+  }
+}

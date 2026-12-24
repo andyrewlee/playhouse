@@ -1,0 +1,144 @@
+{
+  "id": "g1-f01-l02",
+  "order": 2,
+  "title": "Long and short vowel sounds",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.1.2.a"],
+  "objective": "Your child listens to spoken one-syllable words and tells whether the vowel is long (it says its name, as in cape) or short (as in cap). This is a listening lesson: your child hears the difference before learning the spellings for long vowels in the next unit.",
+  "objectiveChild": "I can hear if a vowel is long or short.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "2 paper plates or sheets of paper, one marked with a smiley face for long and one marked with a dot for short",
+    "A baseball cap",
+    "A bath towel to wear as a cape",
+    "A small yogurt or butter tub",
+    "A tube of toothpaste",
+    "Picture cards you draw: kit, kite, pin and pine",
+    "A basket of 10 small things with one-syllable names, such as a cup, a sock, a lid, a bar of soap, a bowl and a key",
+    "A timer"
+  ],
+  "vocabulary": [
+    {"word": "vowel", "meaning": "One of the letters a, e, i, o and u, and the open-mouth sounds they make."},
+    {"word": "long vowel", "meaning": "A vowel sound that says its own letter name, like the a in cake."},
+    {"word": "short vowel", "meaning": "A vowel's other sound, like the a in cat or the u in up."}
+  ],
+  "prerequisites": ["g1-f01-l01", "k3-f09-l04"],
+  "checks": [
+    {
+      "id": "g1-f01-l02-c1",
+      "prompt": "Say: 'Listen: kit, kite. Which word has a long vowel, a vowel that says its name?'",
+      "lookFor": "Kite. Your child may say both words slowly before choosing.",
+      "ifNotYet": "Play Long or Short with word pairs that differ only in the vowel (cap, cape; tub, tube; hop, hope) for a few days. Say the vowel's name out loud each time: 'Kite has /I/, the name of i.'",
+      "standards": ["RF.1.2.a"],
+      "milestone": "Secure: picks the long vowel word in a pair without a hint."
+    },
+    {
+      "id": "g1-f01-l02-c2",
+      "prompt": "Say four words, one at a time: goat, bed, cube, fish. 'Thumbs up if the vowel is long, thumbs down if it is short.'",
+      "lookFor": "Up, down, up, down.",
+      "ifNotYet": "Go back to one vowel at a time: only words with a (cat, cake, man, rake), then only words with i, before mixing vowels.",
+      "standards": ["RF.1.2.a"],
+      "milestone": "Secure: 4 of 4, or 3 of 4 with a quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-f01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Long and short vowel sounds",
+        "instructions_parent": "Read each item aloud. Your child says the vowel sound in the bold word, then circles long or short. For 9 and 10 they circle the word. A long vowel says its letter name.",
+        "items": [
+          {"type": "choice", "text": "Ayesha bakes a **cake**.", "choices": ["long", "short"]},
+          {"type": "choice", "text": "**cat**", "choices": ["long", "short"]},
+          {"type": "choice", "text": "Tomás rides his **bike** to the park.", "choices": ["long", "short"]},
+          {"type": "choice", "text": "**fish**", "choices": ["long", "short"]},
+          {"type": "choice", "text": "Grandpa Oduya rows a **boat** on the lake.", "choices": ["long", "short"]},
+          {"type": "choice", "text": "**hop**", "choices": ["long", "short"]},
+          {"type": "choice", "text": "**mule**", "choices": ["long", "short"]},
+          {"type": "choice", "text": "Tomás waits for the school **bus**.", "choices": ["long", "short"]},
+          {"type": "choice", "text": "Ayesha says, \"I hope it snows!\" Listen: hop, hope. Which one is long?", "choices": ["hop", "hope"]},
+          {"type": "choice", "text": "Listen: cute, cut. Which one is short?", "choices": ["cute", "cut"]}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {"type": "show", "say": "Listen: cap, cape. In cape, the vowel says its name, a. That is a long vowel. In cap, the a is short.", "show": [{"picture": "cap"}, {"picture": "cape"}]},
+      {
+        "type": "sort",
+        "say": "Say each name. Does the vowel say its name? Put it with long or short.",
+        "bins": [{"text": "Long: says its name"}, {"text": "Short"}],
+        "items": [
+          {"picture": "cake", "bin": 0},
+          {"picture": "cat", "bin": 1},
+          {"picture": "kite", "bin": 0},
+          {"picture": "pig", "bin": 1},
+          {"picture": "goat", "bin": 0},
+          {"picture": "sun", "bin": 1}
+        ],
+        "hints": ["Say the name slowly and stop on the vowel. Is it a letter name, like a, i or o?", "Cake has the name of a in it. Cat does not. Which one is your picture like?"]
+      },
+      {
+        "type": "choose",
+        "say": "Listen: cap, cape. Which one has a long a, a vowel that says its name?",
+        "options": [{"picture": "cap"}, {"picture": "cape"}],
+        "answer": 1,
+        "hints": ["Say both words slowly. In which one do you hear the letter name a?", "Say the name of the letter a. Now say each word. Which one has that name inside?"]
+      },
+      {
+        "type": "choose",
+        "say": "Listen: kite, kit. Which one has a short i?",
+        "options": [{"picture": "kite"}, {"picture": "kit"}],
+        "answer": 1,
+        "hints": ["A short i sounds like the start of itch. Say both words slowly.", "One word says the name of the letter i. The other one does not. Which one does not?"]
+      },
+      {
+        "type": "choose",
+        "say": "Listen: tube, tub. Which one has a long u, a vowel that says its name?",
+        "options": [{"picture": "tube"}, {"picture": "tub"}],
+        "answer": 0,
+        "hints": ["Say the name of the letter u. Listen for it in each word.", "One word has the short sound from up. Which one has the letter name instead?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one has a long o, like goat?",
+        "options": [{"picture": "mop"}, {"picture": "robe"}, {"picture": "sock"}],
+        "answer": 1,
+        "hints": ["Say goat slowly. Hear the name of the letter o? Now say each picture name.", "Two of these have the short o from octopus. Which one says the name of o?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one has a short e, like bed?",
+        "options": [{"picture": "bee"}, {"picture": "kite"}, {"picture": "net"}],
+        "answer": 2,
+        "hints": ["A short e sounds like the start of egg. Say each name slowly.", "One name says the letter name e. Which one has the egg sound instead?"]
+      },
+      {
+        "type": "sort",
+        "say": "Say each name. Long vowel or short vowel?",
+        "bins": [{"text": "Long: says its name"}, {"text": "Short"}],
+        "items": [
+          {"picture": "pine", "bin": 0},
+          {"picture": "pin", "bin": 1},
+          {"picture": "cube", "bin": 0},
+          {"picture": "cub", "bin": 1},
+          {"picture": "rake", "bin": 0},
+          {"picture": "rat", "bin": 1}
+        ],
+        "hints": ["Say the name and listen to the middle. Do you hear a letter name?", "Pine has the name of i. Pin does not. Say your picture name next to its partner."]
+      },
+      {
+        "type": "choose",
+        "say": "Which one has a short u, like sun?",
+        "options": [{"picture": "cube"}, {"picture": "mule"}, {"picture": "bug"}],
+        "answer": 2,
+        "hints": ["A short u sounds like the start of up. Say each name slowly.", "Two of these say the name of the letter u. Which one does not?"]
+      },
+      {"type": "done", "say": "You can hear long and short vowels! Now let's play away from the screen.", "offscreen": "Long or Short plates: say a word like cake, cup, bike or fish. Your child puts a button on the smiley plate for a long vowel or the dot plate for a short vowel, then says the vowel sound they heard."}
+    ]
+  }
+}

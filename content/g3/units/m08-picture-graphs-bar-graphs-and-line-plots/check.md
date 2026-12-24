@@ -1,0 +1,46 @@
+# Unit check: Picture graphs, bar graphs and line plots
+
+## How to run the check
+
+Do the check after lesson 6, on a day when your child is rested. It takes about 30 minutes, one-on-one, and can be split over two days.
+
+- Call it a game: "Let's see all the graph and measuring tricks you know now."
+- Draw the graphs and lines for items 1, 2, 7, 8, 9 and 10 before you start. Draw the line for item 2 with a ruler so it is exactly 3 3/4 inches.
+- Have a ruler with inches, graph paper, plain paper, a pencil, crayons, a crayon or spoon to measure and the paper ruler on the table. Your child may use any of them.
+- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
+- Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a graph missing only its title or labels) or **Not yet**.
+- Don't say "wrong". Say "Thanks, next one!" and keep going. Write down what your child says about their steps; that tells you more than the score.
+- Play the items in the order below. It mixes the skills on purpose.
+- **Ready to move on:** 8 or more of 10 marked Got it, and no standard with two of its items marked Not yet. For any standard that is not there yet, use the "if not yet" game in that item for about a week, then check just that standard again on a new day.
+
+## The check
+
+1. **Read a picture graph (3.MD.B.3).** Picture graph "Books we read", each star = 10 books: Ana 4 stars, Ben 2 and a half stars, Kim 5 stars. "How many books did Ben read? How many more books did Kim read than Ana?" **Answer:** 25; 10 more
+2. **Measure to a quarter inch (3.MD.B.4).** A line 3 3/4 inches long. "Measure this line to the nearest quarter inch." **Answer:** 3 3/4 inches
+3. **Draw a picture graph (3.MD.B.3).** Table: Robins 6, Sparrows 11, Blue jays 8. "Draw a picture graph where each picture stands for 2 birds, with a title, labels and a key." **Answer:** Rows of 3, 5 and a half, and 4 pictures, with a title, labels and the key
+4. **Make a line plot (3.MD.B.4).** Lengths: 2 1/2, 2 3/4, 2 3/4, 3, 3 1/4, 3 1/4, 3 1/4, 3 3/4. "Make a line plot marked in quarter inches." **Answer:** Every quarter mark from 2 1/2 to 3 3/4 (3 1/2 with no X), with 1, 2, 1, 3, 0 and 1 Xs
+5. **Draw a bar graph (3.MD.B.3).** Table: Monday 15, Tuesday 40, Wednesday 25, Thursday 30 minutes. "Draw a bar graph with a scale that counts by 5s or 10s. How many more minutes on Tuesday than Monday?" **Answer:** A scale in equal steps from 0, bars at the right heights; 25 more
+6. **Measure to a half and a quarter inch (3.MD.B.4).** A crayon or spoon. "Measure this to the nearest half inch, then to the nearest quarter inch." **Answer:** Lengths read from 0 that match the closest half inch and quarter inch marks
+7. **Two-step problem (3.MD.B.3).** Cans bar graph: 40, 25, 55, 30. "The goal was 180 cans. How many more cans did the class need?" **Answer:** 30 (150 collected, 180 - 150)
+8. **Read a line plot (3.MD.B.4).** Shell line plot: 1 X at 1, 2 at 1 1/4, 4 at 1 1/2, 2 at 1 3/4, 1 at 2. "How many shells? Which length is most common? How many are longer than 1 1/2 inches?" **Answer:** 10; 1 1/2 inches; 3
+9. **Mixed: line plot to bar graph (3.MD.B.3, 3.MD.B.4).** Leaf line plot: 1 X at 2, 2 at 2 1/2, 3 at 3, 1 at 3 1/2, 1 at 4. "Draw a bar graph with bars for shorter than 3 inches, exactly 3 inches and longer than 3 inches, with a scale that counts by 2s. How many more leaves are 3 inches or longer than shorter than 3 inches?" **Answer:** Bars at 3, 3 and 2; 2 more
+10. **Mixed: line plot to picture graph (3.MD.B.3, 3.MD.B.4).** Worm line plot: 2 Xs at 1 1/2, 4 at 2, 4 at 2 1/2, 2 at 3. "Draw a picture graph of how many worms are each length, with each picture = 2 worms. How many more worms are 2 or 2 1/2 inches long than 1 1/2 or 3 inches long?" **Answer:** Rows of 1, 2, 2 and 1 pictures; 4 more
+
+## Record sheet
+
+Date: ____________
+
+| Item | Standard | Answer | Got it, Almost or Not yet | Notes |
+| --- | --- | --- | --- | --- |
+| 1 | 3.MD.B.3 | 25; 10 more | | |
+| 2 | 3.MD.B.4 | 3 3/4 inches | | |
+| 3 | 3.MD.B.3 | 3, 5 and a half, 4 pictures | | |
+| 4 | 3.MD.B.4 | 1, 2, 1, 3, 0, 1 Xs | | |
+| 5 | 3.MD.B.3 | bar graph; 25 more | | |
+| 6 | 3.MD.B.4 | closest half and quarter inch | | |
+| 7 | 3.MD.B.3 | 30 | | |
+| 8 | 3.MD.B.4 | 10; 1 1/2 inches; 3 | | |
+| 9 | 3.MD.B.3, 3.MD.B.4 | bars 3, 3, 2; 2 more | | |
+| 10 | 3.MD.B.3, 3.MD.B.4 | 1, 2, 2, 1 pictures; 4 more | | |
+
+**Total Got it:** ______ of 10

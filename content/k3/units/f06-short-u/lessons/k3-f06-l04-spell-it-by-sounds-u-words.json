@@ -1,0 +1,296 @@
+{
+  "id": "k3-f06-l04",
+  "order": 4,
+  "title": "Spell it by sounds: u words",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 18,
+  "standards": ["L.K.2.c", "L.K.2.d", "L.K.1.a", "PK.CS"],
+  "objective": "Your child segments spoken short u words into three sounds, pushes a counter into a sound box for each sound, writes a letter for each sound (sun, bug, cup, mud, hut), forms lowercase u and the consonants correctly, and writes a short dictated sentence with a short u word.",
+  "objectiveChild": "I can spell u words by saying each sound and writing a letter for it.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Sound boxes (three-box mats)",
+    "Letter tiles (u, a, i, o, s, n, b, g, c, p, m, d, h, t, r)",
+    "Handwriting practice page for u and n",
+    "Primary writing paper",
+    "Picture cards: sun, bug, cup, nut, rug, hut, bus",
+    "3 counters or coins",
+    "A rubber band",
+    "Paper strips",
+    "A paper bag",
+    "Pencils"
+  ],
+  "manipulatives": [
+    "k3-pr-sound-boxes",
+    "k3-pr-letter-tiles",
+    "k3-pr-handwriting",
+    "k3-pr-writing-paper",
+    "k3-pr-picture-cards"
+  ],
+  "vocabulary": [
+    {"word": "spell", "meaning": "Write the letters of a word in order."},
+    {"word": "sound boxes", "meaning": "Boxes with one box for each sound in a word."},
+    {
+      "word": "stretch",
+      "meaning": "Say a word slowly, like stretching a rubber band, so you hear every sound."
+    }
+  ],
+  "checks": [
+    {
+      "id": "k3-f06-l04-c1",
+      "prompt": "Say: 'How many sounds in cub?'",
+      "lookFor": "3: /k/ /u/ /b/",
+      "ifNotYet": "Spend another day with counters and tiles before paper, then recheck.",
+      "standards": ["L.K.2.c", "L.K.2.d", "L.K.1.a", "PK.CS"],
+      "milestone": "3 of 4, with both spelling items showing all three sounds."
+    },
+    {
+      "id": "k3-f06-l04-c2",
+      "prompt": "Say: 'Write the word mud.'",
+      "lookFor": "mud",
+      "ifNotYet": "Spend another day with counters and tiles before paper, then recheck.",
+      "standards": ["L.K.2.c", "L.K.2.d", "L.K.1.a", "PK.CS"],
+      "milestone": "3 of 4, with both spelling items showing all three sounds."
+    },
+    {
+      "id": "k3-f06-l04-c3",
+      "prompt": "Say: 'Write the word bus.'",
+      "lookFor": "bus",
+      "ifNotYet": "Spend another day with counters and tiles before paper, then recheck.",
+      "standards": ["L.K.2.c", "L.K.2.d", "L.K.1.a", "PK.CS"],
+      "milestone": "3 of 4, with both spelling items showing all three sounds."
+    },
+    {
+      "id": "k3-f06-l04-c4",
+      "prompt": "Say: 'Write a u and an n.'",
+      "lookFor": "Both formed correctly (u like a cup, n like a bridge)",
+      "ifNotYet": "Spend another day with counters and tiles before paper, then recheck.",
+      "standards": ["L.K.2.c", "L.K.2.d", "L.K.1.a", "PK.CS"],
+      "milestone": "3 of 4, with both spelling items showing all three sounds."
+    },
+    {
+      "id": "k3-f06-l04-c5",
+      "prompt": "Bonus, not counted in the mastery rule: write s, u, m and say 'Robot spelled sun.' Which letter is wrong?",
+      "lookFor": "m is wrong. It should be n: s, u, n.",
+      "ifNotYet": "Spend another day with counters and tiles before paper, then recheck.",
+      "standards": ["PK.CS", "L.K.2.d"],
+      "milestone": "3 of 4, with both spelling items showing all three sounds."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f06-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Spell It by Sounds",
+        "instructions_parent": "Read each direction to your child. For each picture, say its name slowly; they write one letter in each sound box. Accept the right sounds even if a letter choice is unusual (like k for cup), then show the usual spelling. For the last box, say the sentence 'I have a cup.' and they write it.",
+        "items": [
+          {
+            "type": "trace-write",
+            "glyphs": ["u", "u", "u", "n", "n", "n"],
+            "prompt": "Trace and write u (a cup) and n (a bridge)."
+          },
+          {"type": "word-boxes", "picture": "sun", "boxes": 3},
+          {"type": "word-boxes", "picture": "bug", "boxes": 3},
+          {"type": "word-boxes", "picture": "rug", "boxes": 3},
+          {"type": "word-boxes", "picture": "hut", "boxes": 3},
+          {"type": "draw-box", "prompt": "Write the sentence I say. Draw it.", "lines": 2}
+        ]
+      }
+    ],
+    "manipulatives": [
+      "k3-pr-sound-boxes",
+      "k3-pr-letter-tiles",
+      "k3-pr-handwriting",
+      "k3-pr-writing-paper",
+      "k3-pr-picture-cards"
+    ]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Read the word sound by sound. Then tap its picture.",
+        "word": "bus",
+        "options": [{"picture": "bus"}, {"picture": "bat"}, {"picture": "box"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word sound by sound. Then tap its picture.",
+        "word": "tub",
+        "options": [{"picture": "top"}, {"picture": "tub"}, {"picture": "tag"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to the sounds. Which picture has those sounds? /r/ /u/ /g/ Which one is /r/ /u/ /g/?",
+        "options": [{"picture": "rug"}, {"picture": "rat"}, {"picture": "ring"}],
+        "answer": 0,
+        "phoneme": "r",
+        "hints": [
+          "Say the parts again, closer together. What do you hear?",
+          "Now say them fast, with no stops. Which picture is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/b/ /u/ /s/ Which one is /b/ /u/ /s/?",
+        "options": [{"picture": "bat"}, {"picture": "bus"}, {"picture": "box"}],
+        "answer": 1,
+        "phoneme": "b",
+        "hints": [
+          "Say the parts again, closer together. What do you hear?",
+          "Now say them fast, with no stops. Which picture is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/m/ /u/ /g/ Which one is /m/ /u/ /g/?",
+        "options": [{"picture": "mop"}, {"picture": "map"}, {"picture": "mug"}],
+        "answer": 2,
+        "phoneme": "m",
+        "hints": [
+          "Say the parts again, closer together. What do you hear?",
+          "Now say them fast, with no stops. Which picture is it?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Say the word slowly. Drag a letter for each sound. Make the word sun.",
+        "word": "sun",
+        "letters": ["s", "u", "n", "o", "m"],
+        "hints": [
+          "Say sun slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of sun? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word bug.",
+        "word": "bug",
+        "letters": ["b", "u", "g", "a", "d"],
+        "hints": [
+          "Say bug slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of bug? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word cup.",
+        "word": "cup",
+        "letters": ["c", "u", "p", "o", "k"],
+        "hints": [
+          "Say cup slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of cup? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "trace",
+        "say": "Trace the letter u, then the words. Trace u.",
+        "glyph": "u",
+        "case": "lower"
+      },
+      {
+        "type": "trace",
+        "say": "Now write sun, one letter at a time. Trace s.",
+        "glyph": "s",
+        "case": "lower"
+      },
+      {"type": "trace", "say": "Trace u.", "glyph": "u", "case": "lower"},
+      {"type": "trace", "say": "Trace n. You wrote sun!", "glyph": "n", "case": "lower"},
+      {"type": "trace", "say": "Now write bug. Trace b.", "glyph": "b", "case": "lower"},
+      {"type": "trace", "say": "Trace u.", "glyph": "u", "case": "lower"},
+      {"type": "trace", "say": "Trace g. You wrote bug!", "glyph": "g", "case": "lower"},
+      {"type": "trace", "say": "Now write cup. Trace c.", "glyph": "c", "case": "lower"},
+      {"type": "trace", "say": "Trace u.", "glyph": "u", "case": "lower"},
+      {"type": "trace", "say": "Trace p. You wrote cup!", "glyph": "p", "case": "lower"},
+      {
+        "type": "choose",
+        "say": "Which spelling has all the sounds? Which one spells sun?",
+        "options": [{"text": "sn"}, {"text": "sun"}, {"text": "son"}],
+        "answer": 1,
+        "hints": [
+          "Say the word slowly. How many sounds do you hear?",
+          "Which spelling has a letter for each sound, in the right order?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one spells rug?",
+        "options": [{"text": "rug"}, {"text": "rg"}, {"text": "rag"}],
+        "answer": 0,
+        "hints": [
+          "Say the word slowly. How many sounds do you hear?",
+          "Which spelling has a letter for each sound, in the right order?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one spells tub?",
+        "options": [{"text": "tb"}, {"text": "tob"}, {"text": "tub"}],
+        "answer": 2,
+        "hints": [
+          "Say the word slowly. How many sounds do you hear?",
+          "Which spelling has a letter for each sound, in the right order?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "The robot built a word, but one letter is wrong. Find it and fix it. The robot wanted to spell bug. Which letter is wrong?",
+        "steps": [{"letter": "b"}, {"letter": "a"}, {"letter": "g"}],
+        "wrong": 1,
+        "fix": {"letter": "u"},
+        "hints": [
+          "Say bug slowly. What sound is in the middle?",
+          "Which letter says /u/, like umbrella? Is that the one the robot used?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "The robot wanted to spell sun. Which letter is wrong?",
+        "steps": [{"letter": "s"}, {"letter": "u"}, {"letter": "m"}],
+        "wrong": 2,
+        "fix": {"letter": "n"},
+        "hints": [
+          "Say sun slowly. What sound is at the very end?",
+          "Is the last sound in sun /mmm/ or /nnn/? Which letter makes it?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Quick check: say the word slowly. Drag a letter for each sound. Make the word nut.",
+        "word": "nut",
+        "letters": ["n", "u", "t", "o"],
+        "hints": [
+          "Say nut slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of nut? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word hut.",
+        "word": "hut",
+        "letters": ["h", "u", "t", "a", "o"],
+        "hints": [
+          "Say hut slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of hut? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Spelling Chef: You are the hungry customer: 'I'd like a bug soup!' Your child spells bug with tiles and drops them in the pot, saying each sound. Order more: sun, nut, mud, gum."
+      }
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "g7-s02",
+  "number": 61,
+  "title": "Body systems",
+  "theme": "How do your parts work together? Take apart a chicken wing, watch spit undo starch, time a signal from eye to hand, and use your own heartbeat as evidence that a body is a system of systems.",
+  "lessons": ["g7-s02-l01", "g7-s02-l02", "g7-s02-l03", "g7-s02-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g7-s02-check-01",
+      "prompt": "Say: 'Start with a single cell in the wall of your stomach and build up to you. What is each level called, and what can it do that the one below can't?'",
+      "lookFor": "Cell, tissue, organ, organ system, organism, with one true thing for each, such as muscle tissue squeezing and the whole stomach mixing and digesting.",
+      "ifNotYet": "Revisit g7-s02-l01. Fill in the five-rung ladder for a different organ each day.",
+      "standards": ["MS-LS1-3"],
+      "lessons": ["g7-s02-l01"]
+    },
+    {
+      "id": "g7-s02-check-02",
+      "prompt": "Put out 6 beans, 12 grains of rice and 18 pieces of pasta. Say: 'Use these to show what happens to one sugar molecule in a cell. Where do the pieces come from, and where do they go?'",
+      "lookFor": "Sugar (6, 12 and 6) from food and 6 oxygen from the air become 6 carbon dioxide, which is breathed out, and 6 water. Nothing is left over, and energy is released.",
+      "ifNotYet": "Revisit g7-s02-l02. Build the two piles once a day, telling the story aloud each time.",
+      "standards": ["MS-LS1-7"],
+      "lessons": ["g7-s02-l02"]
+    },
+    {
+      "id": "g7-s02-check-03",
+      "prompt": "Without warning, drop a pencil on the floor behind your child. Say: 'You turned around. Trace the signal, step by step.'",
+      "lookFor": "Sound reaches receptors in the ear, a signal goes along nerves to the brain, the brain works out what it is, signals go out to the neck muscles.",
+      "ifNotYet": "Revisit g7-s02-l03. Trace one real signal a day on the body outline.",
+      "standards": ["MS-LS1-8"],
+      "lessons": ["g7-s02-l03"]
+    },
+    {
+      "id": "g7-s02-check-04",
+      "prompt": "Show this table: rest 72, just after exercise 150, 1 minute 118, 3 minutes 88, 5 minutes 76. Say: 'What was this body doing at each point? Name three systems at work and what they did for the muscles.'",
+      "lookFor": "Reads the rise and the slowing fall. Heart moves blood faster, lungs bring in oxygen and let out carbon dioxide, nerves give orders, skin sheds heat; still clearing and cooling at 3 minutes.",
+      "ifNotYet": "Revisit g7-s02-l04. Measure again after stairs, and label the graph with who was busy at each point.",
+      "standards": ["MS-LS1-3"],
+      "lessons": ["g7-s02-l04"]
+    },
+    {
+      "id": "g7-s02-check-05",
+      "prompt": "Say: 'A friend says, \"I ate a big lunch, and it all turned into energy.\" What would you tell them?'",
+      "lookFor": "Matter doesn't turn into energy. The atoms are rearranged: some build the body, some leave as carbon dioxide and water, some was never absorbed. Energy is released in the reaction with oxygen.",
+      "ifNotYet": "Revisit g7-s02-l02. Go back to the missing mountain question and have your child explain it to someone new.",
+      "standards": ["MS-LS1-7"],
+      "lessons": ["g7-s02-l02"]
+    },
+    {
+      "id": "g7-s02-check-06",
+      "prompt": "Say: 'You bite into something so bitter that you spit it out. A year later you see the same berry and leave it alone. What did your brain do with the signal, both times?'",
+      "lookFor": "The first time it acted at once and also stored a memory. The second time a signal from the eyes was matched with the memory, and that decided the action.",
+      "ifNotYet": "Revisit g7-s02-l03. Sort five signals from today into acted on, stored, both or neither.",
+      "standards": ["MS-LS1-8"],
+      "lessons": ["g7-s02-l03"]
+    },
+    {
+      "id": "g7-s02-check-m1",
+      "prompt": "Say: 'You're about to be late, and you see the bus. Tell me everything your body does, from seeing it to sitting down out of breath. Include a signal, a system, and what happens inside one muscle cell.'",
+      "lookFor": "Eyes, nerves, brain, nerves, muscles; heart and lungs speed up; in the muscle cell sugar reacts with oxygen, releasing energy and making carbon dioxide and water, which is why the breathing stays fast.",
+      "ifNotYet": "Take one part of the story from each lesson (g7-s02-l02, l03, l04) and tell it alone. Then join two, then all three.",
+      "standards": ["MS-LS1-3", "MS-LS1-7", "MS-LS1-8"],
+      "lessons": ["g7-s02-l02", "g7-s02-l03", "g7-s02-l04"]
+    },
+    {
+      "id": "g7-s02-check-m2",
+      "prompt": "Say: 'A person's lungs are damaged by an illness. Why might their legs feel weak, even though nothing is wrong with their legs? Argue it from the lungs all the way down to a cell.'",
+      "lookFor": "Less oxygen gets into the blood, so less reaches the muscle cells, so less sugar can react with it, so less energy is released. One system depends on another.",
+      "ifNotYet": "Draw the web of arrows from g7-s02-l04 and cross out the lungs. Follow each dead arrow to the muscle cell.",
+      "standards": ["MS-LS1-3", "MS-LS1-7"],
+      "lessons": ["g7-s02-l02", "g7-s02-l04"]
+    }
+  ]
+}

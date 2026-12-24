@@ -1,0 +1,314 @@
+{
+  "id": "g6-s03-l02",
+  "order": 2,
+  "title": "Force, mass and motion",
+  "strand": "science",
+  "domain": "Science",
+  "standards": [
+    "MS-PS2-2"
+  ],
+  "objective": "Your child plans and runs two fair tests with a toy truck pulled by falling coins, first changing the pull and then the load. They use their data to explain that a change in motion depends on the total force and on the mass.",
+  "objectiveChild": "I can plan a fair test to show how force and mass change the way things move.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A toy truck or a small box on wheels",
+    "About 40 quarters or matching washers",
+    "1 meter of string, tape and a small paper cup",
+    "A smooth table and a towel for the floor",
+    "A phone for timing or slow-motion video",
+    "A ping-pong ball or a ball of foil",
+    "An orange and a straw",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {
+      "word": "total force",
+      "meaning": "What is left when you add up all the pushes and pulls on one thing. Also called net force."
+    },
+    {
+      "word": "mass",
+      "meaning": "How much matter is in something."
+    },
+    {
+      "word": "change in motion",
+      "meaning": "Speeding up, slowing down or turning."
+    },
+    {
+      "word": "friction",
+      "meaning": "The force between surfaces that rub. It slows sliding things."
+    },
+    {
+      "word": "variable",
+      "meaning": "Something that can change in a test."
+    },
+    {
+      "word": "fair test",
+      "meaning": "A test where you change only one thing and keep the rest the same."
+    }
+  ],
+  "prerequisites": [
+    "g6-s03-l01"
+  ],
+  "checks": [
+    {
+      "id": "g6-s03-l02-c1",
+      "prompt": "Say: 'I want to know if a heavier bowling ball knocks down more pins. Help me plan a test. What do I change, keep the same and measure?'",
+      "lookFor": "Change only the ball's mass. Keep the lane, the speed or ramp height, the pins and the aim. Measure the pins that fall, several times for each ball.",
+      "ifNotYet": "Plan a tiny test each day with three sticky notes: change, keep, measure. Run it, even if it's only about toast.",
+      "standards": [
+        "MS-PS2-2"
+      ],
+      "milestone": "Plans a fair test showing that change in motion depends on total force and mass."
+    },
+    {
+      "id": "g6-s03-l02-c2",
+      "prompt": "Say: 'Sled A: pulled with 50 newtons, friction 20. Sled B, the same mass: pulled with 40, friction 5. Whose motion changes more? What if B carried twice the mass?'",
+      "lookFor": "B, because its total force is 35 and A's is 30. With twice the mass, B would change half as much, less than A.",
+      "ifNotYet": "Draw one object with two arrows and subtract them, before adding any talk of mass. Then race the truck again with a full load and an empty one.",
+      "standards": [
+        "MS-PS2-2"
+      ],
+      "milestone": "Plans a fair test showing that change in motion depends on total force and mass."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g6-s03-l02.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Force, mass and motion",
+        "instructions_parent": "Put the graphs out of sight. In 5, look for a prediction that fits the pattern in the table, and ask how your child chose it. In 7, look for a fair test that someone else could follow.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "What two things decide how quickly an object's motion changes?",
+            "answer": "lines",
+            "lines": 1
+          },
+          {
+            "type": "problem",
+            "text": "You kick a soccer ball, then kick a bowling ball just as hard. Which one's motion changes more? Why?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "A cart is pushed right with 25 newtons while friction pushes left with 10. What is the total force, and which way?",
+            "answer": "box",
+            "box_width": 2,
+            "work": 0.4
+          },
+          {
+            "type": "problem",
+            "text": "Jada tests whether heavier sleds go down a hill faster. She uses a heavy sled on an icy hill and a light sled on a grassy one. What is wrong with her test, and how would you fix it?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "In a test, the same truck is pulled with different numbers of coins. What pattern do you see? Predict a time for 12 coins.",
+            "answer": "lines",
+            "lines": 2,
+            "visual": {
+              "kind": "table",
+              "rows": [
+                [
+                  "Coins",
+                  "Time (seconds)"
+                ],
+                [
+                  "5",
+                  "2.0"
+                ],
+                [
+                  "10",
+                  "1.4"
+                ],
+                [
+                  "15",
+                  "1.1"
+                ]
+              ]
+            }
+          },
+          {
+            "type": "problem",
+            "text": "A spacecraft far from everything is drifting at 20,000 miles an hour with its engines off. What will its motion be an hour from now? Explain.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Plan an investigation: does the mass of a paper airplane change how far a rubber band launches it? Write what you'd change, two things you'd keep the same, what you'd measure and how many times.",
+            "answer": "lines",
+            "lines": 5
+          },
+          {
+            "type": "problem",
+            "text": "A grocery cart is twice as heavy when it's full. Mr. Lindgren wants it to speed up just as quickly as when it's empty. What must he do? Explain with *force* and *mass*.",
+            "answer": "lines",
+            "lines": 3
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {
+        "type": "show",
+        "say": "More total force means more change in motion. More mass means less.",
+        "show": [
+          {
+            "text": "force up: more change"
+          },
+          {
+            "text": "mass up: less change"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You push an empty cart, then a full one, just as hard. Which one speeds up more?",
+        "options": [
+          {
+            "text": "The empty cart"
+          },
+          {
+            "text": "The full cart"
+          },
+          {
+            "text": "They are the same"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Which has less mass to move?",
+          "The same force changes a small mass more."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A box is pulled right with 12 newtons. Friction pulls left with 5. What is the total force?",
+        "options": [
+          {
+            "text": "17 newtons right"
+          },
+          {
+            "text": "5 newtons left"
+          },
+          {
+            "text": "7 newtons right"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "The two forces point opposite ways. Add or subtract?",
+          "Take 5 away from 12. The bigger force decides the direction."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A puck slides over perfect ice with no friction at all. What does it do?",
+        "options": [
+          {
+            "text": "Slows down and stops"
+          },
+          {
+            "text": "Keeps going at the same speed"
+          },
+          {
+            "text": "Speeds up"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Is any force acting to change its motion?",
+          "No total force means no change."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You test two ramps with two different cars. The red car wins. What do you know?",
+        "options": [
+          {
+            "text": "The red car is better"
+          },
+          {
+            "text": "The red car's ramp is better"
+          },
+          {
+            "text": "You can't tell, because two things changed"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "What was different, besides the ramp?",
+          "Use one car on both ramps to make it fair."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Testing if mass changes how a cart moves: change it or keep it the same?",
+        "bins": [
+          {
+            "text": "Change"
+          },
+          {
+            "text": "Keep the same"
+          }
+        ],
+        "items": [
+          {
+            "text": "the load in the cart",
+            "bin": 0
+          },
+          {
+            "text": "how hard you pull",
+            "bin": 1
+          },
+          {
+            "text": "the floor",
+            "bin": 1
+          },
+          {
+            "text": "the distance",
+            "bin": 1
+          }
+        ],
+        "hints": [
+          "What is the question about?",
+          "Only the thing you're asking about should change."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why does a freight train need more than a mile to stop?",
+        "options": [
+          {
+            "text": "Its brakes are broken"
+          },
+          {
+            "text": "It has a huge mass, so the brakes change its motion slowly"
+          },
+          {
+            "text": "Trains have no friction"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "What is so different about a train and a car?",
+          "More mass means less change for the same force."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You can plan a fair test!",
+        "offscreen": "Push something light and then something heavy. Which changes its motion more?"
+      }
+    ]
+  }
+}

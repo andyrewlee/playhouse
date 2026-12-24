@@ -1,0 +1,266 @@
+{
+  "id": "k3-f10-l06",
+  "order": 6,
+  "title": "Read the book: The Ship",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 32,
+  "standards": ["RF.K.4"],
+  "objective": "Your child reads a 10-page decodable book that uses everything from this year: short-vowel words, silent e words (lake, wave, came, home), the letter teams sh, ch and th (ship, fish, chips, this, then, them, with), the -s ending (chips, ships) and their heart words, including where, one, three, do and with. They read it once to figure out the words, reread for smoothness and expression, and answers questions and retells the story to show they understood it.",
+  "objectiveChild": "I can read the book The Ship smoothly and tell what happened.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Decodable book: The Ship (print and fold the F10 mini-book)",
+    "Word cards: ship, ships, fish, chips, this, then, them, with, wave, lake",
+    "A shoebox",
+    "Sight word cards: where, one, three, do",
+    "Letter tiles, including the sh and ch tiles",
+    "Sticky notes",
+    "Story map and retell cards",
+    "Crayons for coloring the mini-book",
+    "A tub or sink of water",
+    "Two plastic lids",
+    "A pile of pennies",
+    "Ten paper slips",
+    "A toy boat (optional)",
+    "Small toys to be the story characters"
+  ],
+  "manipulatives": ["k3-pr-decodable-books", "k3-pr-story-map", "k3-pr-sight-word-cards"],
+  "vocabulary": [
+    {"word": "ship", "meaning": "A big boat that carries people or things across water."},
+    {"word": "wave", "meaning": "Water that rises up and moves, like a moving bump on the lake."},
+    {"word": "tip", "meaning": "To lean over to one side so it might fall."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f10-l06-c1",
+      "prompt": "Point to page 4. 'Read this page.'",
+      "lookFor": "Then Pat, Nat, Meg and Big Pig get on.",
+      "ifNotYet": "Reread the book with your child on another day, taking turns page by page. The sh, ch and th words are 1st grade previews, so extra help with those is expected and fine.",
+      "standards": ["RF.K.4"],
+      "milestone": "Page read with no more than 1 error, and 2 of 3 questions answered correctly."
+    },
+    {
+      "id": "k3-f10-l06-c2",
+      "prompt": "'Who hid in the box?'",
+      "lookFor": "Pat the cat.",
+      "ifNotYet": "Reread the book with your child on another day, taking turns page by page. The sh, ch and th words are 1st grade previews, so extra help with those is expected and fine.",
+      "standards": ["RF.K.4"],
+      "milestone": "Page read with no more than 1 error, and 2 of 3 questions answered correctly."
+    },
+    {
+      "id": "k3-f10-l06-c3",
+      "prompt": "'What happened when the big wave came?'",
+      "lookFor": "The ship could tip, and Pat hid in a box with the fish.",
+      "ifNotYet": "Reread the book with your child on another day, taking turns page by page. The sh, ch and th words are 1st grade previews, so extra help with those is expected and fine.",
+      "standards": ["RF.K.4"],
+      "milestone": "Page read with no more than 1 error, and 2 of 3 questions answered correctly."
+    },
+    {
+      "id": "k3-f10-l06-c4",
+      "prompt": "'How did the story end?'",
+      "lookFor": "They had fish and chips, Nat had three chips, and the ship went home (any of these).",
+      "ifNotYet": "Reread the book with your child on another day, taking turns page by page. The sh, ch and th words are 1st grade previews, so extra help with those is expected and fine.",
+      "standards": ["RF.K.4"],
+      "milestone": "Page read with no more than 1 error, and 2 of 3 questions answered correctly."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f10-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The Ship",
+        "instructions_parent": "Read each direction to your child. They read the sentences from the book themselves and draw a picture for each one. For the last box, they draw their favorite part and tell you about it; write their words on the lines, or let them write one word themselves.",
+        "items": [
+          {
+            "type": "read-sentence",
+            "sentence": "This is a big ship.",
+            "prompt": "Read it. Draw it."
+          },
+          {
+            "type": "read-sentence",
+            "sentence": "Then a big wave came.",
+            "prompt": "Read it. Draw it."
+          },
+          {
+            "type": "read-sentence",
+            "sentence": "Nat had three chips!",
+            "prompt": "Read it. Draw it."
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Read the word. Draw a line to its picture.",
+            "left": ["ship", "fish", "box", "sun"],
+            "right": ["pic:sun", "pic:fish", "pic:ship", "pic:box"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw your favorite part of the story. Tell about it.",
+            "lines": 2
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-decodable-books", "k3-pr-story-map", "k3-pr-sight-word-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Warm up with your heart words. Listen. Tap the word I say. Tap the word: where.",
+        "word": "where",
+        "options": [{"text": "here"}, {"text": "what"}, {"text": "we"}, {"text": "where"}],
+        "answer": 3,
+        "hints": [
+          "Look at the first letter of each word. where starts with w. Which words start with w?",
+          "Now check every letter, one at a time: w, h, e, r, e. Which word has all of them?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: do.",
+        "word": "do",
+        "options": [{"text": "go"}, {"text": "to"}, {"text": "down"}, {"text": "do"}],
+        "answer": 3,
+        "hints": [
+          "Look at the first letter of each word. do starts with d. Which words start with d?",
+          "Now look at the last letter. do ends with o. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "story",
+        "say": "Read the book The Ship. The Ship",
+        "pages": [
+          {
+            "say": "This is a big ship. It is red.",
+            "text": "This is a big ship. It is red.",
+            "picture": "ship"
+          },
+          {
+            "say": "Where is the ship? It is on the lake.",
+            "text": "Where is the ship? It is on the lake.",
+            "picture": "lake"
+          },
+          {
+            "say": "Bud and Mom get on the ship. Jake and Dot get on with them.",
+            "text": "Bud and Mom get on the ship. Jake and Dot get on with them."
+          },
+          {
+            "say": "Then Pat, Nat, Meg and Big Pig get on.",
+            "text": "Then Pat, Nat, Meg and Big Pig get on."
+          },
+          {
+            "say": "Mom and Bud fish. Bud got a fish!",
+            "text": "Mom and Bud fish. Bud got a fish!",
+            "picture": "fish"
+          },
+          {
+            "say": "Then a big wave came. The ship can tip!",
+            "text": "Then a big wave came. The ship can tip!",
+            "picture": "wave"
+          },
+          {
+            "say": "Pat did not like the wave. Pat hid in a box with the fish!",
+            "text": "Pat did not like the wave. Pat hid in a box with the fish!",
+            "picture": "box"
+          },
+          {
+            "say": "Then the sun came. The ship did not tip.",
+            "text": "Then the sun came. The ship did not tip.",
+            "picture": "sun"
+          },
+          {
+            "say": "They had fish and chips. Nat had three chips!",
+            "text": "They had fish and chips. Nat had three chips!"
+          },
+          {
+            "say": "The ship is home. Do you like ships? I do!",
+            "text": "The ship is home. Do you like ships? I do!",
+            "picture": "home"
+          }
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the story in order.",
+        "items": [
+          {"picture": "ship", "text": "Bud and Mom get on the ship."},
+          {"text": "A big wave came."},
+          {"picture": "fish", "text": "They had fish and chips."}
+        ],
+        "hints": [
+          "What happened at the very start?",
+          "What happened at the very end? Put that last, then fill in the middle."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the story in order.",
+        "items": [
+          {"picture": "fish", "text": "Mom and Bud fish."},
+          {"picture": "box", "text": "Pat hid in a box."},
+          {"picture": "home", "text": "The ship is home."}
+        ],
+        "hints": [
+          "What happened at the very start?",
+          "What happened at the very end? Put that last, then fill in the middle."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the story in order.",
+        "items": [
+          {"picture": "ship", "text": "This is a big ship."},
+          {"text": "The ship can tip!"},
+          {"picture": "sun", "text": "The sun came."}
+        ],
+        "hints": [
+          "What happened at the very start?",
+          "What happened at the very end? Put that last, then fill in the middle."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to the question. Tap the answer. Who hid in the box?",
+        "options": [{"picture": "cat"}, {"picture": "dog"}, {"picture": "fish"}],
+        "answer": 0,
+        "hints": [
+          "Think back to the book. What happened in that part?",
+          "Find that page and read it again. What does it say?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Where did Pat hide?",
+        "options": [{"picture": "box"}, {"picture": "bed"}, {"picture": "hat"}],
+        "answer": 0,
+        "hints": [
+          "Think back to the book. What happened in that part?",
+          "Find that page and read it again. What does it say?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What did Bud get?",
+        "options": [{"picture": "shoe"}, {"picture": "cake"}, {"picture": "fish"}],
+        "answer": 2,
+        "hints": [
+          "Think back to the book. What happened in that part?",
+          "Find that page and read it again. What does it say?"
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Tell about the story. Tell what happened on the ship, from the beginning to the end."
+      },
+      {"type": "say-aloud", "say": "Why do you think Pat hid in the box?"},
+      {"type": "say-aloud", "say": "Read page 6 in your most exciting voice."},
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Ship in a tub: Put the toys on the 'ship' and float it. Your child retells the story while acting it out: everyone gets on, they fish, a big wave comes (they make waves with their hand), Pat hides, the sun comes out, and the ship goes home. Ask them to read a page from the book at each part."
+      }
+    ]
+  }
+}

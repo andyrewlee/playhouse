@@ -1,0 +1,116 @@
+{
+  "id": "g8-s04-l04",
+  "order": 4,
+  "title": "More people, more demand",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-ESS3-4", "W.8.1.b"],
+  "objective": "Your child runs four futures for a town's water with a bowl of beans and graphs what happens. They use world data and the story of the Aral Sea to argue, with evidence, how more people and more use per person affect Earth's systems.",
+  "objectiveChild": "I can argue from evidence how more people using more things changes the Earth.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "100 dry beans, beads or pennies",
+    "A clear bowl and six cups",
+    "Graph paper and colored pencils",
+    "A calculator",
+    "A map that shows Central Asia"
+  ],
+  "vocabulary": [
+    { "word": "population", "meaning": "The number of people living in a place." },
+    { "word": "consumption", "meaning": "How much of something people use." },
+    { "word": "renewable", "meaning": "Able to be replaced by nature, if it isn't used too fast." },
+    { "word": "sustainable", "meaning": "Able to go on for a very long time without running out." }
+  ],
+  "prerequisites": ["g8-s04-l01", "g8-s03-l04"],
+  "checks": [
+    {
+      "id": "g8-s04-l04-c1",
+      "prompt": "Say: 'A town doubles in size, and its river starts to shrink. The mayor says the only answer is to stop people from moving in. What would you say?'",
+      "lookFor": "Total use is people times use per person, so using less each would also help. Mentions how fast the river refills and gives a reason or number.",
+      "ifNotYet": "Run futures 2 and 3 with the beans again, side by side, and ask what is the same about them.",
+      "standards": ["MS-ESS3-4"],
+      "milestone": "Argues from evidence how population and use of resources affect Earth's systems."
+    },
+    {
+      "id": "g8-s04-l04-c2",
+      "prompt": "Read your child's argument paragraph together. Say: 'Point to your claim, your best number, and the effect on the Earth.'",
+      "lookFor": "A clear claim, at least two facts that support it, and an effect on water, land, air or living things, with the reasoning spelled out.",
+      "ifNotYet": "Use the frame 'I think, my evidence is, this matters because', and rewrite one part each day.",
+      "standards": ["MS-ESS3-4", "W.8.1.b"],
+      "milestone": "Argues from evidence how population and use of resources affect Earth's systems."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-s04-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "More people, more demand",
+        "instructions_parent": "A calculator is fine. In 4, look for both sets of numbers in the explanation. In 8, any sensible action counts if the argument holds together.",
+        "items": [
+          { "type": "problem", "text": "Write the rule that links total use, the number of people and the use per person.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "A town of 5,000 people uses 80 gallons each a day. What is the total? The town grows to 8,000 people. How much may each use if the total is to stay the same?", "answer": "lines", "lines": 1, "work": 0.7 },
+          { "type": "problem", "text": "A forest grows 400 new trees a year. A company cuts 550 a year. There are 6,000 trees now. What will be left after 10 years? When will they all be gone if nothing changes?", "answer": "lines", "lines": 1, "work": 0.7 },
+          { "type": "problem", "text": "World population went from about 4 billion to about 8 billion in roughly 50 years. The materials used in a year went from 30 to 106 billion metric tons. How does this show that people are also using more each?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Name three of Earth's systems or living things that were harmed when river water was taken from the Aral Sea, and say how.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "What did people do to bring back the northern part of the Aral Sea? Why did it work?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Leah says, \"The lake is still half full, so there's no problem.\" What would you need to know before you could agree?", "answer": "lines", "lines": 2 },
+          { "type": "write", "text": "Your county is growing, and its groundwater is dropping 2 feet a year. Write an argument for one action that the county should take. Give evidence or reasoning, and name one group that might disagree.", "answer": "lines", "lines": 6 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "How long will the water last? Two numbers decide.", "show": [{ "text": "how many people" }, { "text": "how much each uses" }] },
+      {
+        "type": "choose",
+        "say": "Town A: 100 people use 30 gallons each. Town B: 40 people use 100 gallons each. Which uses more?",
+        "options": [{ "text": "Town A" }, { "text": "They use the same" }, { "text": "Town B" }],
+        "answer": 2,
+        "hints": ["Multiply for each town.", "100 times 30, and 40 times 100."]
+      },
+      {
+        "type": "choose",
+        "say": "A lake gains 6 units a year and loses 8. What happens?",
+        "options": [{ "text": "It drops by 2 units a year" }, { "text": "It stays the same" }, { "text": "It rises by 2 units a year" }],
+        "answer": 0,
+        "hints": ["What goes in, and what goes out?", "More goes out than comes in."]
+      },
+      {
+        "type": "sort",
+        "say": "Will it last, or will it run down?",
+        "bins": [{ "text": "Can last" }, { "text": "Will run down" }],
+        "items": [
+          { "text": "cut 50 trees, 60 grow back", "bin": 0 },
+          { "text": "pump 9, rain refills 4", "bin": 1 },
+          { "text": "catch 20 fish, 20 are born", "bin": 0 },
+          { "text": "burn oil made long ago", "bin": 1 }
+        ],
+        "hints": ["Compare what is taken with what comes back.", "Oil takes millions of years to form."]
+      },
+      {
+        "type": "order",
+        "say": "What happened to the Aral Sea? Put it in order.",
+        "items": [{ "text": "rivers were led off to cotton fields" }, { "text": "the lake began to shrink" }, { "text": "the water got too salty for fish" }, { "text": "a dam helped the north part rise again" }],
+        "hints": ["What did people change first?", "The dam came last, in 2005."]
+      },
+      {
+        "type": "choose",
+        "say": "People doubled, but the materials used more than tripled. What does it show?",
+        "options": [{ "text": "People use less each than before" }, { "text": "People use more each than before" }, { "text": "Nothing changed for each person" }],
+        "answer": 1,
+        "hints": ["If each person used the same as before, what would the total do?", "It would only double. It did more than that."]
+      },
+      {
+        "type": "choose",
+        "say": "A lake looks full today. What is the best way to know if it's in trouble?",
+        "options": [{ "text": "Measure its level again and again over the years" }, { "text": "Ask if anyone is worried" }, { "text": "Look at it once more tomorrow" }],
+        "answer": 0,
+        "hints": ["In future 4, did the bowl look bad in year 2?", "What matters is whether it is going down."]
+      },
+      { "type": "done", "say": "You can see both numbers now.", "offscreen": "Pick one thing your family uses a lot of. How could each person use a little less?" }
+    ]
+  }
+}

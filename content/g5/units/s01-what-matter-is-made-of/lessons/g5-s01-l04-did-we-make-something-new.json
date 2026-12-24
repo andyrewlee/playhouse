@@ -1,0 +1,195 @@
+{
+  "id": "g5-s01-l04",
+  "order": 4,
+  "title": "Did we make something new?",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["5-PS1-4"],
+  "objective": "Your child mixes salt and water, baking soda and vinegar, and steel wool, vinegar and air. They record the clues and decide, with evidence, which mixtures made a new substance.",
+  "objectiveChild": "I can use evidence to decide whether mixing things made something new.",
+  "durationMin": 34,
+  "sessions": 3,
+  "materials": [
+    "Salt, baking soda, vinegar and warm water",
+    "A gallon zip bag",
+    "Safety glasses",
+    "A dark plate and three small cups",
+    "Plain steel wool with no soap in it, and gloves for the adult",
+    "A clear jar with a lid",
+    "A slice of bread and a toaster",
+    "Coins and 12 slips of paper",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "mixture", "meaning": "Two or more things put together that each stay what they were." },
+    {
+      "word": "new substance",
+      "meaning": "Something with different properties, made when particles join up in a new way."
+    },
+    { "word": "chemical reaction", "meaning": "A change that makes one or more new substances." },
+    { "word": "rust", "meaning": "The orange, crumbly substance made when iron joins with oxygen and water." },
+    { "word": "patina", "meaning": "The green layer that forms on old copper." }
+  ],
+  "prerequisites": ["g5-s01-l03"],
+  "checks": [
+    {
+      "id": "g5-s01-l04-c1",
+      "prompt": "Mix a spoon of baking soda with vinegar in a bowl. Say: 'Did we make something new? Give me your evidence, and tell me what test would make you surer.'",
+      "lookFor": "Yes: gas bubbled out, the mix got cold, and the leftover liquid won't fizz with more baking soda the way vinegar does.",
+      "ifNotYet": "Test fresh vinegar and the leftover liquid side by side with a pinch of baking soda. Ask 'Is this still vinegar? How can you tell?'",
+      "standards": ["5-PS1-4"],
+      "milestone": "Decides from evidence whether mixing made a new substance."
+    },
+    {
+      "id": "g5-s01-l04-c2",
+      "prompt": "Say: 'I'll mix sand with salt, and I'll leave a wet nail outside. Which one makes something new? How would you find out?'",
+      "lookFor": "The nail: iron joins with oxygen to make orange, crumbly rust. Sand and salt can still be picked apart, or the salt can be dissolved out.",
+      "ifNotYet": "Look at the dried salt plate and the rusty steel wool together. For each, ask 'Can we get back what we started with?'",
+      "standards": ["5-PS1-4"],
+      "milestone": "Decides from evidence whether mixing made a new substance."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-s01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Did we make something new?",
+        "instructions_parent": "Everything from Day 1 stays out of sight. In question 6 any marks will do for particles, as long as they are labeled and the two pictures show different things happening.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "What does it mean to say that mixing made a new substance?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Name three clues that a new substance may have been made.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "You stir sugar into lemonade until you can't see it. Did you make a new substance? How do you know?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Steel wool went from gray and springy to orange and crumbly. What two things joined to make the orange stuff?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Water in a pot is bubbling hard. Zoe says, \"Bubbles! It's making something new.\" Is she right? Explain.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Draw the zoomed-in particles for salt water, and then for two kinds of particles that come apart and join up in a new way. Label each one.",
+            "answer": "space",
+            "space": 2.0
+          },
+          {
+            "type": "problem",
+            "text": "Baking soda and vinegar are sealed in a bag that weighs 60 grams. The bag puffs up with gas. What does it weigh now, if no gas gets out?",
+            "answer": "lines",
+            "lines": 1
+          },
+          {
+            "type": "problem",
+            "text": "You mix a white powder into a clear liquid. It turns pink, gets warm, and won't dry back into a white powder. Did you make something new? Use all three clues in your answer.",
+            "answer": "lines",
+            "lines": 3
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Some mixtures only put things together. Others make something new. Can you tell which is which?",
+        "show": [{"text": "mixed"}, {"text": "new"}]
+      },
+      {
+        "type": "choose",
+        "say": "Salt water dries up and white crystals are left. What does that show?",
+        "options": [
+          { "text": "The salt was still there, only mixed" },
+          { "text": "The water turned into salt" },
+          { "text": "A new substance was made" }
+        ],
+        "answer": 0,
+        "hints": ["What did you put in at the start?", "You got back what you started with, so nothing new was made."]
+      },
+      {
+        "type": "sort",
+        "say": "Something new, or only mixed?",
+        "bins": [{"text": "Something new"}, {"text": "Only mixed"}],
+        "items": [
+          { "text": "a nail rusts", "bin": 0 },
+          { "text": "sugar stirred in tea", "bin": 1 },
+          { "text": "bread is toasted", "bin": 0 },
+          { "text": "sand and pebbles in a pail", "bin": 1 }
+        ],
+        "hints": ["Does it have new properties now?", "Could you get the first things back by drying or sorting?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the strongest sign that a new substance was made?",
+        "options": [
+          { "text": "It looks wet" },
+          { "text": "It acts differently in a test than it did before" },
+          { "text": "It was stirred for a long time" }
+        ],
+        "answer": 1,
+        "hints": [
+          "Which one is about its properties?",
+          "Vinegar that no longer fizzes with baking soda isn't vinegar anymore."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Water boils and bubbles. Was a new substance made?",
+        "options": [
+          { "text": "Yes, bubbles prove it" },
+          { "text": "No, the bubbles are water that turned to gas" },
+          { "text": "Yes, because it got hot" }
+        ],
+        "answer": 1,
+        "hints": ["What do you get when the steam cools?", "Steam cools back to water, so it was water all along."]
+      },
+      {
+        "type": "choose",
+        "say": "What joins with iron to make rust?",
+        "options": [{"text": "dirt"}, {"text": "paint"}, {"text": "oxygen from the air"}],
+        "answer": 2,
+        "hints": [
+          "What does the metal touch all day long, even when it's clean?",
+          "The same part of the air that a fire needs."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Baking soda and vinegar react in a sealed bag. What happens to the total weight?",
+        "options": [
+          { "text": "It stays the same" },
+          { "text": "It gets lighter, because gas weighs nothing" },
+          { "text": "It doubles" }
+        ],
+        "answer": 0,
+        "hints": ["Did anything get out of the bag?", "The particles joined up in new ways, but they are all still inside."]
+      },
+      {
+        "type": "done",
+        "say": "You can spot when something new is made!",
+        "offscreen": "Look for a change that made something new in your kitchen today. What are your two best clues?"
+      }
+    ]
+  }
+}

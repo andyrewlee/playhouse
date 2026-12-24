@@ -1,0 +1,165 @@
+{
+  "id": "g7-m07-l01",
+  "order": 1,
+  "title": "Scaled copies and scale factors",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.G.A.1", "MP2"],
+  "objective": "Your child learns that a scaled copy of a figure multiplies every length of the original by the same number, the scale factor, and keeps every angle the same. They match corresponding sides and angles, find a scale factor by dividing a copy's length by the original's, use it to find missing lengths, and tell a true scaled copy from a figure that was stretched or had the same amount added to every side.",
+  "objectiveChild": "I can tell whether a figure is a scaled copy, find its scale factor and use it to find missing lengths.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Card stock or an empty cereal box",
+    "Scissors",
+    "A ruler marked in centimeters",
+    "A long ruler or a piece of uncooked spaghetti",
+    "A protractor",
+    "Grid paper with 1 cm squares",
+    "Plain paper",
+    "Colored pencils",
+    "Index cards",
+    "A marker",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "scaled copy", "meaning": "A copy of a figure in which every length is multiplied by the same number. It has the same shape, but it may be bigger or smaller."},
+    {"word": "scale factor", "meaning": "The number every length of the original is multiplied by to get the scaled copy."},
+    {"word": "corresponding parts", "meaning": "Sides or angles that are in the same place in the original and the copy, so they match up."},
+    {"word": "enlargement", "meaning": "A scaled copy that is bigger than the original. Its scale factor is more than 1."},
+    {"word": "reduction", "meaning": "A scaled copy that is smaller than the original. Its scale factor is between 0 and 1."}
+  ],
+  "prerequisites": ["g6-m01-l03", "g7-m01-l03"],
+  "checks": [
+    {
+      "id": "g7-m07-l01-c1",
+      "prompt": "Draw a rectangle 4 cm by 6 cm and another 10 cm by 15 cm. Say: 'Is the big rectangle a scaled copy of the small one? If it is, what is the scale factor? Convince me.'",
+      "lookFor": "Yes. 10 ÷ 4 = 2.5 and 15 ÷ 6 = 2.5, so every length was multiplied by 2.5, and both shapes have four square corners. The scale factor is 2.5.",
+      "ifNotYet": "Label the matching sides with the same color, then divide each copy side by its original side and write the two answers side by side. Test one pair of rectangles a day for a week, then ask again.",
+      "standards": ["7.G.A.1", "MP2"],
+      "milestone": "All checks right on one day, with the scale factor found by dividing and the angles named as unchanged."
+    },
+    {
+      "id": "g7-m07-l01-c2",
+      "prompt": "Say: 'A triangle has sides of 6 cm, 8 cm and 9 cm and one angle of 50°. Make a scaled copy with a scale factor of 1/2. What are its sides? What happens to the 50° angle?'",
+      "lookFor": "3 cm, 4 cm and 4.5 cm. The angle is still 50°, because a scaled copy keeps the same shape. Your child says a factor less than 1 makes a smaller copy.",
+      "ifNotYet": "Have your child draw the 6 cm side and its half-length copy on grid paper, then say 'times 1/2 means half of each side'. Make one small copy a day for a week, measuring an angle each time, then ask again.",
+      "standards": ["7.G.A.1"],
+      "milestone": "All checks right on one day, with the scale factor found by dividing and the angles named as unchanged."
+    },
+    {
+      "id": "g7-m07-l01-c3",
+      "prompt": "Say: 'Someone added 2 cm to every side of a 4 cm by 6 cm rectangle to get a 6 cm by 8 cm rectangle. They call it a scaled copy. What would you tell them?'",
+      "lookFor": "It is not a scaled copy. 6 ÷ 4 = 1.5 but 8 ÷ 6 is about 1.33, so the sides were not multiplied by the same number. Adding the same amount changes the shape.",
+      "ifNotYet": "Draw both rectangles on grid paper and ask 'Does the copy look as long and thin as the original?' Then divide the matching sides. Test one 'add the same amount' copy a day for a week, then ask again.",
+      "standards": ["7.G.A.1", "MP2"],
+      "milestone": "All checks right on one day, with the scale factor found by dividing and the angles named as unchanged."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m07-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Scaled copies and scale factors",
+        "instructions_parent": "Your child writes the scale factor for every problem, even when it isn't asked for. In problem 1 they draw the copy on the grid next to the shaded rectangle; for the others, they can sketch the figures in the work space when it helps.",
+        "items": [
+          {"type": "problem", "text": "Kenji sketches a phone 3 cm by 7 cm on grid paper, then makes a scaled copy with a scale factor of 2. What are the sides of the copy?", "answer": "box", "visual": {"kind": "grid", "rows": 7, "cols": 24, "cell": 0.25, "cells": [[0, 0], [0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [0, 6], [1, 0], [1, 1], [1, 2], [1, 3], [1, 4], [1, 5], [1, 6], [2, 0], [2, 1], [2, 2], [2, 3], [2, 4], [2, 5], [2, 6]], "label": "Each square stands for 1 cm. Draw the copy to the right of the shaded rectangle."}, "box_width": 2.0},
+          {"type": "problem", "text": "A triangle pennant has sides of 4 in, 6 in and 8 in. Ngozi makes a cupcake-topper copy with a scale factor of 1/2. What are its sides?", "answer": "box", "work": 0.5, "box_width": 2.4},
+          {"type": "problem", "text": "A triangle has sides of 5 cm, 5 cm and 8 cm. Make a scaled copy with a scale factor of 1.5. What are its sides?", "answer": "box", "work": 0.5, "box_width": 2.4},
+          {"type": "problem", "text": "A side of a figure is 6 cm. In a scaled copy, the matching side is 15 cm. What is the scale factor?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "A school mural is 12 m wide. A scaled copy for the hallway is 9 m wide. What is the scale factor?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Tomás enlarges a 4 in by 10 in photo. The scaled copy has a short side of 6 in. How long is its long side?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Is a 5 in by 8 in index card a scaled copy of a 10 in by 16 in poster? Is an 8 in by 11 in sheet a scaled copy of the 5 in by 8 in card? Explain both.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "A quadrilateral has a 70° angle. It is copied with a scale factor of 3. What is the matching angle in the copy?", "answer": "box"},
+          {"type": "problem", "text": "Figure B is a scaled copy of Figure A with a scale factor of 3. Figure C is a scaled copy of Figure B with a scale factor of 1/3. How does Figure C compare with Figure A?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The scale factor from Figure A to Figure B is 4. What is the scale factor from B to A? A side of A is 2.5 cm. How long is the matching side of B?", "answer": "box", "work": 0.5, "box_width": 2.0}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A scaled copy multiplies every length of the original by the same number, called the scale factor. The angles stay the same.", "show": [{"text": "copy length = scale factor × original length"}, {"text": "angles stay the same"}]},
+      {
+        "type": "choose",
+        "say": "A rectangle 3 cm by 5 cm is copied with a scale factor of 4. What are the sides of the copy?",
+        "options": [{"text": "12 cm by 20 cm"}, {"text": "7 cm by 9 cm"}, {"text": "12 cm by 5 cm"}],
+        "answer": 0,
+        "hints": [
+          "What does a scale factor of 4 do to every length?",
+          "Multiply both sides of the rectangle by the scale factor, not just one."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A triangle's shortest side is 6 cm. A scaled copy has a scale factor of 3. How many centimeters long is the copy's shortest side?",
+        "a": 6,
+        "b": 3,
+        "op": "×",
+        "options": [9, 18, 36],
+        "answer": 18,
+        "hints": [
+          "Will a scale factor of 3 make the copy bigger or smaller?",
+          "Multiply the original length by the scale factor."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A side of the original figure is 10 cm. The matching side of a scaled copy is 4 cm. What is the scale factor from the original to the copy?",
+        "options": [{"text": "5/2"}, {"text": "2/5"}, {"text": "6"}],
+        "answer": 1,
+        "hints": [
+          "Is the copy bigger or smaller than the original? Should the scale factor be more than 1 or less than 1?",
+          "Divide the copy's length by the original's length, then simplify."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which rectangles are scaled copies of a 2 by 3 rectangle?",
+        "bins": [{"text": "Scaled copy"}, {"text": "Not a scaled copy"}],
+        "items": [
+          {"text": "4 by 6", "bin": 0},
+          {"text": "6 by 9", "bin": 0},
+          {"text": "1 by 1.5", "bin": 0},
+          {"text": "3 by 4", "bin": 1},
+          {"text": "4 by 5", "bin": 1},
+          {"text": "2 by 6", "bin": 1}
+        ],
+        "hints": [
+          "For each rectangle, divide the short side by 2 and the long side by 3.",
+          "A scaled copy gives the same number both times. Which ones give two different numbers?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Jamal adds 2 cm to every side of a 4 cm by 6 cm rectangle and gets a 6 cm by 8 cm rectangle. Is his rectangle a scaled copy?",
+        "options": [{"text": "Yes. Every side grew by the same amount."}, {"text": "Yes. It is still a rectangle with square corners."}, {"text": "No. 6 ÷ 4 = 1.5 but 8 ÷ 6 is about 1.33, so the sides were not multiplied by the same number."}],
+        "answer": 2,
+        "hints": [
+          "A scaled copy multiplies every side by the same number. Did Jamal multiply or add?",
+          "Divide each new side by its old side. Are the two answers the same?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the scaled copies in order, from the one that shrinks the original the most to the one that enlarges it the most.",
+        "items": [
+          {"text": "scale factor 1/3"},
+          {"text": "scale factor 3/4"},
+          {"text": "scale factor 1"},
+          {"text": "scale factor 2.5"}
+        ],
+        "hints": [
+          "Which scale factor gives a copy exactly the same size as the original?",
+          "Factors less than 1 shrink the figure, and the smaller the factor, the smaller the copy."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found scale factors, used them to find missing lengths, and spotted copies that were stretched instead of scaled.",
+        "offscreen": "Find the same picture at two sizes, such as a book cover and its small picture in a catalog, or a photo and its zoomed view on a phone. Measure the width and height of each and divide. Is one a scaled copy of the other?"
+      }
+    ]
+  }
+}

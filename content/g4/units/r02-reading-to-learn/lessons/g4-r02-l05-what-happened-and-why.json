@@ -1,0 +1,195 @@
+{
+  "id": "g4-r02-l05",
+  "order": 5,
+  "title": "What happened and why",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.4.3", "RI.4.7"],
+  "objective": "Your child explains what happened and why in a history and technology text about the Erie Canal: why people built it, how it was built, how a canal lock lifts a boat step by step, and what the canal changed. They read a timeline and a diagram of a lock and explain how each one helps them understand the words.",
+  "objectiveChild": "I can explain what happened and why in a history or science text, explain the steps of how something works, and use a timeline or a diagram to help me understand.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The text The Erie Canal: A Water Road West, printed in large type",
+    "The timeline and the lock diagram, drawn on paper as described in the lesson",
+    "A loaf pan or a clear plastic box",
+    "A towel",
+    "A bottle cap or small plastic lid to be the boat",
+    "A pitcher of water",
+    "Index cards",
+    "Paper clips",
+    "A die",
+    "Two bottle caps for the game",
+    "A strip of paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "canal", "meaning": "A waterway dug by people so boats can travel where there is no river."},
+    {"word": "lock", "meaning": "A room of water with gates at both ends that raises or lowers boats from one water level to another."},
+    {"word": "valve", "meaning": "An opening that can be opened or closed to let water flow or stop it."},
+    {"word": "towpath", "meaning": "The path beside a canal where mules or horses walked, pulling the boats with ropes."},
+    {"word": "procedure", "meaning": "A set of steps done in order to make something happen."},
+    {"word": "timeline", "meaning": "A line that shows events in the order they happened, with their dates."}
+  ],
+  "prerequisites": ["g4-r02-l04"],
+  "checks": [
+    {
+      "id": "g4-r02-l05-c1",
+      "prompt": "Ask: 'Why did people build the Erie Canal? What happened after it opened, and why? Use details from the text.'",
+      "lookFor": "Moving goods over land by wagon was slow and so costly that grain could be worth less than the cost of moving it. After 1825, shipping became much faster and cheaper, so western farmers sold crops in the east, eastern goods went west, New York City became the busiest port and canal towns grew into cities.",
+      "ifNotYet": "Make two columns, Before and After, and sort details from the text onto them. Then ask 'What changed, and what caused the change?'",
+      "standards": ["RI.4.3"],
+      "milestone": "Explains a historical event, what happened and why, with specific details from the text."
+    },
+    {
+      "id": "g4-r02-l05-c2",
+      "prompt": "Ask: 'Explain how a lock lifts a boat, step by step. Why do the workers close the gates behind the boat first?'",
+      "lookFor": "The boat floats in; the back gates close; the valves let water in from the higher canal; the boat rises with the water; when the water is level, the front gates open and the boat floats out. The back gates close first so the water stays in the lock and can rise.",
+      "ifNotYet": "Act it out with the container, the lid and the pitcher. Say each step as you do it, then ask 'What would happen if the back gate stayed open?'",
+      "standards": ["RI.4.3"],
+      "milestone": "Explains the steps of a technical procedure and why one step comes before another."
+    },
+    {
+      "id": "g4-r02-l05-c3",
+      "prompt": "Show the timeline and the lock diagram. Ask: 'How many years did it take to build the canal? What does the diagram show you that the words alone don't?'",
+      "lookFor": "Eight years, from 1817 to 1825. The diagram shows the water levels, where the valves and gates are and how the boat rises, all at once; your child points to the parts as they explain.",
+      "ifNotYet": "Put a finger on 1817 and count the years to 1825 aloud. For the diagram, read one step from the text and find it in the diagram together.",
+      "standards": ["RI.4.7"],
+      "milestone": "Reads a timeline and a diagram and explains how each helps in understanding the text."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-r02-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "What happened and why",
+        "instructions_parent": "Your child reads the whole text alone or by taking turns with you, using the timeline and the lock pictures too. Read each question aloud; your child answers out loud, pointing to the words in the text, then writes a short answer on the lines.",
+        "items": [
+          {"type": "passage", "part": "The Erie Canal: A Water Road West"},
+          {"type": "passage", "part": "Climbing a Hill of Water"},
+          {"type": "passage", "part": "What the Canal Changed"},
+          {"type": "info", "title": "Timeline: The Erie Canal", "visual": {"kind": "table", "header": false, "rows": [["1817", "Digging begins."], ["1825", "The whole canal opens, from Buffalo to Albany."], ["Later 1800s", "Railroads carry more and more goods."], ["Today", "Pleasure boats on the canal; walkers and bike riders on the towpath."]]}},
+          {"type": "info", "title": "Diagram: How a lock lifts a boat", "text": "**Picture 1:** The boat is in the lock. The water in the lock is low, level with the lower canal. The gate behind the boat is closed.\n**Picture 2:** A small valve near the front gate is open. Water flows from the higher canal into the lock, and the water and the boat rise halfway up.\n**Picture 3:** The water in the lock is level with the higher canal. The front gate opens, and the boat moves out.\nWater from the higher canal lifts the boat like an elevator."},
+          {"type": "problem", "text": "How did a farmer near the Great Lakes get grain to New York City before the canal?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Omar says people laughed at the canal plan because they didn't like boats. Is Omar right? What reasons does the text give?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "How did the workers dig the canal?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "In what year did the whole canal open? How do you know?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Mei says mules could pull a boat uphill from Albany to Lake Erie without any locks. Why does the canal need locks?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Explain how a lock lifts a boat, step by step.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Santiago rides a tour boat that goes downhill through a lock. How does the lock lower the boat?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "In the diagram, what is the valve for?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name two effects of the canal, and explain what caused them.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Ama's class walks part of the old towpath. Look at the timeline: what happened after the canal was built that made it less important? Why do you think that happened?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read The Erie Canal: A Water Road West together and look at the timeline and the lock diagram before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A history or science text tells what happened and why, or how something works. A timeline and a diagram can make it clearer.",
+        "show": {"text": "What happened? Why? How does it work?"}
+      },
+      {
+        "type": "choose",
+        "say": "Why did people decide to build the Erie Canal?",
+        "options": [
+          {"text": "Moving goods over land by wagon was slow and cost too much."},
+          {"text": "People wanted a place to swim."},
+          {"text": "The Hudson River was drying up."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Read the first paragraph. What was hard in the early 1800s?",
+          "How did a farmer get grain to New York City before the canal? Was that easy?"
+        ],
+        "praise": "Yes. You found the reason in the text."
+      },
+      {
+        "type": "order",
+        "say": "Put the steps in order for a lock lifting a boat uphill.",
+        "items": [
+          {"text": "The boat floats into the lock."},
+          {"text": "Workers close the gates behind the boat."},
+          {"text": "Valves let water in from the higher canal."},
+          {"text": "The boat rises with the water."},
+          {"text": "The front gates open, and the boat floats out."}
+        ],
+        "hints": [
+          "The text uses the signal words first, next, then and when.",
+          "The water can only rise if the lock is closed. Which step must come before the water flows in?"
+        ],
+        "praise": "You explained the whole procedure in order."
+      },
+      {
+        "type": "choose",
+        "say": "Look at the lock diagram. What makes the boat rise?",
+        "options": [
+          {"text": "Mules pull it up a ramp."},
+          {"text": "Water flows in from the higher canal and lifts it."},
+          {"text": "The gates push it up."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Find the valve in the diagram. Which way does the arrow point?",
+          "In the second picture, what happens to the water in the lock?"
+        ],
+        "praise": "Right. The diagram shows the water rising and the boat rising with it."
+      },
+      {
+        "type": "choose",
+        "say": "Use the timeline. Digging began in 1817, and the canal opened in 1825. How many years did building it take?",
+        "options": [
+          {"text": "6 years"},
+          {"text": "8 years"},
+          {"text": "18 years"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Count on from 1817 to 1825.",
+          "1817 to 1820 is 3 years. How many more years to 1825?"
+        ],
+        "praise": "Yes. A timeline makes it easy to see how long something took."
+      },
+      {
+        "type": "sort",
+        "say": "Was it true before the canal or after the canal opened?",
+        "bins": [{"text": "Before the canal"}, {"text": "After the canal"}],
+        "items": [
+          {"text": "Grain went east by wagon, over hills and through forests.", "bin": 0},
+          {"text": "Moving grain cost more than it was worth.", "bin": 0},
+          {"text": "New York City became the busiest port in the country.", "bin": 1},
+          {"text": "Towns like Rochester grew into cities.", "bin": 1}
+        ],
+        "hints": [
+          "Read the first paragraph and the part What the Canal Changed.",
+          "Which details tell about a problem, and which tell about growth?"
+        ],
+        "praise": "Good sorting. Before and after shows what the canal changed."
+      },
+      {
+        "type": "choose",
+        "say": "Why did towns along the canal grow into cities?",
+        "options": [
+          {"text": "The canal made shipping goods faster and cheaper, so trade and work came to those towns."},
+          {"text": "Mules liked living in towns."},
+          {"text": "Railroads were built before the canal."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Read What the Canal Changed. What became faster and cheaper?",
+          "If boats full of goods stop in your town every day, what happens to the town?"
+        ],
+        "praise": "Right. You explained an effect and its cause."
+      },
+      {
+        "type": "done",
+        "say": "You explained what happened, why, and how a lock works!",
+        "offscreen": "Explain to someone in your family how a lock lifts a boat, using a cup, a toy boat and water if you can."
+      }
+    ]
+  }
+}

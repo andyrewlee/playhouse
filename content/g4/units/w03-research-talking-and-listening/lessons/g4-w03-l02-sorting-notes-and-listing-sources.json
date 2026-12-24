@@ -1,0 +1,161 @@
+{
+  "id": "g4-w03-l02",
+  "order": 2,
+  "title": "Sorting notes and listing sources",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.4.8", "W.4.7"],
+  "objective": "Your child sorts their research notes into categories they choose and name, adds what they remember from their own experience, finds gaps and fills them, and finishes a source list that names every source. Then they write a short report with a section for each category, so the project ends with knowledge they can explain.",
+  "objectiveChild": "I can sort my notes into categories, list all my sources and write what I learned in sections.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A banana",
+    "A lemon",
+    "An apple",
+    "A yellow sponge",
+    "The model report How Beavers Live in this lesson, copied or printed in large type",
+    "Your child's note cards, aspect map and source list from lesson 1",
+    "5 paper plates or sheets of paper for category plates",
+    "A marker",
+    "Index cards",
+    "Sticky notes",
+    "A pencil",
+    "Lined paper"
+  ],
+  "vocabulary": [
+    {"word": "category", "meaning": "A group of things that belong together because they are alike in some way."},
+    {"word": "sort", "meaning": "To put things into groups by what they have in common."},
+    {"word": "recall", "meaning": "To bring back to mind something you saw, heard or did before."},
+    {"word": "gap", "meaning": "A part of your research with too few notes, where you need to look for more."},
+    {"word": "source list", "meaning": "A list of every place you got information, with the title, who made it and where you found it."},
+    {"word": "heading", "meaning": "A short title at the top of a section that tells what the section is about."}
+  ],
+  "prerequisites": ["g4-w03-l01", "g4-w01-l06"],
+  "checks": [
+    {
+      "id": "g4-w03-l02-c1",
+      "prompt": "Shuffle these note cards and hand them over: 'webbed back feet', 'eats bark and twigs', 'lodge has underwater doors', 'tail slap = warning', 'stores branches in pond mud', 'dam made of sticks, mud, stones', 'clear eyelids underwater'. Say: 'Sort these into categories. Name each category.'",
+      "lookFor": "Three categories with clear names, such as Body (webbed feet, tail slap, clear eyelids), Food (bark and twigs, stored branches) and Homes and building (lodge doors, dam). The tail slap can also go in a category such as Staying safe if your child names one and explains it.",
+      "ifNotYet": "Pick up two cards that clearly match, such as 'eats bark and twigs' and 'stores branches in pond mud', and ask 'What do these two have in common? What could we call that group?' Then look for others that belong.",
+      "standards": ["W.4.8"],
+      "milestone": "Sorts notes into sensible categories and names each one."
+    },
+    {
+      "id": "g4-w03-l02-c2",
+      "prompt": "Ask your child to show you their own project folder. Say: 'Tell me your categories, show me your source list, and tell me in a few sentences what you know now that you didn't know before.'",
+      "lookFor": "Three or four named categories, each with several notes; a source list with at least one experience, one print and one digital source, each with a title or description, who made it and where it came from; and an explanation of new knowledge that covers more than one aspect of the topic.",
+      "ifNotYet": "Look at one category at a time. Ask 'What does this group of cards teach you?' and write one sentence for each. Then check each source list line against a card: 'Where did this come from?'",
+      "standards": ["W.4.7", "W.4.8"],
+      "milestone": "Finishes a short research project with sorted notes, a full source list and new knowledge about several aspects of the topic."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-w03-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Sorting notes and listing sources",
+        "instructions_parent": "Read each item aloud if it helps. Your child circles an answer or writes on the lines, as the item says. Problems 7 to 9 finish your child's own research project from lesson 1, using their note cards.",
+        "items": [
+          {"type": "problem", "text": "Amara is researching butterflies. Name a category for these notes of hers: \"bright colors warn birds\", \"some taste bad to birds\", \"fly away fast\".", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Amara's next notes are about monarch butterflies. Which note does not belong with the others, and why? \"eats nectar\", \"drinks from mud puddles\", \"lays eggs on milkweed\", \"eats milkweed leaves as a caterpillar\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Your categories are Body, Homes and Food. Make a new category for this note and name it: \"young beavers leave home at about 2 years old\".", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Rafael's category plates hold these numbers of cards: Body 7, Homes 6, Food 2. Which is the gap, and what should he do?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Fix this source list line so someone could find the source: \"a website about beavers\".", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Recall: write one note from your own experience that fits a category about water animals or plants. Write \"my experience\" as its source.", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Sort all your own project's cards into three or four categories that you name."},
+          {"type": "oral", "text": "Fill your thinnest category with at least two more notes from experience or a new source, and finish your source list."},
+          {"type": "oral", "text": "Write your short report: a heading and a section for each category, a short \"What I learned\" paragraph and your source list at the end."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read How Beavers Live together before this game. Your child names a category, sorts notes, finds a note that doesn't fit, spots a gap, picks a complete source list line and chooses a heading for a section.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Researchers sort their notes into categories, list every source and then write a section for each category.",
+        "show": {"text": "Sort. List sources. Write."}
+      },
+      {
+        "type": "choose",
+        "say": "These notes belong together: dam of sticks and mud, lodge has a dry room, doors underwater. What is the best name for this category?",
+        "options": [{"text": "Food"}, {"text": "Fun facts"}, {"text": "Homes and building"}],
+        "answer": 2,
+        "hints": [
+          "What do a dam, a lodge and doors have in common?",
+          "Fun facts could hold anything, so it doesn't tell a reader much. Which name says what all three notes are about?"
+        ],
+        "praise": "Yes! A good category name tells exactly what the notes have in common."
+      },
+      {
+        "type": "sort",
+        "say": "Sort each note into its category.",
+        "bins": [{"text": "Body"}, {"text": "Food"}, {"text": "Family"}],
+        "items": [
+          {"text": "webbed back feet", "bin": 0},
+          {"text": "eats bark, leaves, water plants", "bin": 1},
+          {"text": "babies are called kits", "bin": 2},
+          {"text": "orange teeth keep growing", "bin": 0},
+          {"text": "branches stored in mud for winter", "bin": 1},
+          {"text": "young stay about 2 years", "bin": 2}
+        ],
+        "hints": [
+          "Ask about each note: is it about a body part, something a beaver eats, or who lives together?",
+          "Teeth are a body part even though beavers chew with them. Branches stored for winter are a meal. Kits and young are family."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The categories are Body, Food and Homes. Which note does not fit any of them?",
+        "options": [{"text": "kits stay with parents"}, {"text": "lodge is a dome of sticks"}, {"text": "eats water plants"}],
+        "answer": 0,
+        "hints": [
+          "Check each note against the three categories. Which one is not about a body, food or a home?",
+          "Kits are babies. Is that about a body, food or a home, or does it need a new category?"
+        ],
+        "praise": "Right. A note that fits nowhere tells you that you may need a new category, such as Family."
+      },
+      {
+        "type": "choose",
+        "say": "Your Food category has 6 notes, Body has 5 and Family has 1. Where should you look for more information next?",
+        "options": [{"text": "Food, because it is the biggest"}, {"text": "Family, because it has only 1 note"}, {"text": "Nowhere, you are done"}],
+        "answer": 1,
+        "hints": [
+          "Which category has the fewest notes?",
+          "A category with only one note is a gap. Which one is it?"
+        ],
+        "praise": "Yes. Filling the gap makes every part of your report strong."
+      },
+      {
+        "type": "choose",
+        "say": "Which source list line tells a reader enough to find the source again?",
+        "options": [{"text": "Pond Builders, by Lena, library book, page 12"}, {"text": "a book"}, {"text": "the internet"}],
+        "answer": 0,
+        "hints": [
+          "Could someone find the exact source from the words a book or the internet?",
+          "A good line has a title, who made it and where to find it. Which one has all three?"
+        ],
+        "praise": "Right. Title, who made it and where to find it: now anyone can check your facts."
+      },
+      {
+        "type": "choose",
+        "say": "A section of a report says: Beavers eat bark, leaves and water plants. In the fall they store branches in the pond mud for winter. Which heading fits it best?",
+        "options": [{"text": "Beaver Ponds"}, {"text": "Amazing Animals"}, {"text": "What Beavers Eat"}],
+        "answer": 2,
+        "hints": [
+          "Both sentences are about the same thing. What is it?",
+          "The pond is mentioned, but the section is about meals. Which heading says that?"
+        ],
+        "praise": "Yes. The heading matches the category the notes came from."
+      },
+      {
+        "type": "done",
+        "say": "You sorted your notes, listed your sources and turned them into sections!",
+        "offscreen": "Tell a grown-up the categories of your research project and the most surprising thing you learned."
+      }
+    ]
+  }
+}

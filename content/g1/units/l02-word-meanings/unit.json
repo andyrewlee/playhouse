@@ -1,0 +1,174 @@
+{
+  "id": "g1-l02",
+  "number": 51,
+  "title": "Word meanings",
+  "theme": "Clues in a sentence, root words and their endings, word parts like un, re and ful, sorting and defining words, words in real life, and shades of meaning.",
+  "lessons": ["g1-l02-l01", "g1-l02-l02", "g1-l02-l03", "g1-l02-l04", "g1-l02-l05", "g1-l02-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g1-l02-check-01",
+      "prompt": "Say: 'Listen: The puppy was drowsy, so it curled up and fell asleep. What does drowsy mean? Which words helped you?'",
+      "lookFor": "Sleepy, with a clue from the sentence such as curled up or fell asleep.",
+      "ifNotYet": "Revisit g1-l02-l01. Play Detective cards with two new sentences a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.1.4.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-l02-l01"]
+    },
+    {
+      "id": "g1-l02-check-02",
+      "prompt": "Write looking, helped and kicks on paper. Say: 'Circle the root word in each one.'",
+      "lookFor": "look, help and kick circled.",
+      "ifNotYet": "Revisit g1-l02-l02. Play Root word snap for about a week, 5 minutes on most days, then redo this standard's items on a new day.",
+      "standards": ["L.1.4.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-l02-l02"]
+    },
+    {
+      "id": "g1-l02-check-03",
+      "prompt": "Mix up word cards: pink, shirt, orange, sock, purple, hat. Say: 'Sort these into two groups and tell me the name of each group.'",
+      "lookFor": "Colors (pink, orange, purple) and clothing (shirt, sock, hat), with both groups named.",
+      "ifNotYet": "Revisit g1-l02-l04. Play Group it with real things at clean-up time for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.1.5.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-l02-l04"]
+    },
+    {
+      "id": "g1-l02-check-04",
+      "prompt": "Say: 'Show me how to peek. Now show me how to stare. What is different?'",
+      "lookFor": "A quick, hidden look and a long look without looking away, and words for the difference.",
+      "ifNotYet": "Revisit g1-l02-l06. Play Act it out with one set of words a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.1.5.d"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-l02-l06"]
+    },
+    {
+      "id": "g1-l02-check-05",
+      "prompt": "Say: 'What does unkind mean? What does refill mean?'",
+      "lookFor": "Not kind; fill again.",
+      "ifNotYet": "Revisit g1-l02-l03. Play Word part builder with un and re for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.1.4.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-l02-l03"]
+    },
+    {
+      "id": "g1-l02-check-06",
+      "prompt": "Say: 'Finish it: A duck is a bird that... Now tell me what a tiger is.'",
+      "lookFor": "A true feature for the duck, such as swims or quacks, and a group and feature for the tiger, such as a large cat with stripes.",
+      "ifNotYet": "Revisit g1-l02-l04. Use the frame A ___ is a ___ that ___ with one animal a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.1.5.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-l02-l04"]
+    },
+    {
+      "id": "g1-l02-check-07",
+      "prompt": "Say: 'Tell me a place in our home that is cozy, and why.'",
+      "lookFor": "A fitting place and a reason, such as my bed, because it is soft and warm.",
+      "ifNotYet": "Revisit g1-l02-l05. Go on a Word hunt with one word a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.1.5.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-l02-l05"]
+    },
+    {
+      "id": "g1-l02-check-08",
+      "prompt": "Say: 'Use the word soggy in a sentence, and tell why with because.'",
+      "lookFor": "Soggy used to mean wet and soft, with a reason, such as My cereal got soggy because I left it in the milk.",
+      "ifNotYet": "Revisit g1-l02-l01 and g1-l02-l05. Use one new word from your read-aloud each day for about a week and ask why questions your child answers with because, then redo this standard's items on a new day.",
+      "standards": ["L.1.6"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-l02-l01", "g1-l02-l05"]
+    },
+    {
+      "id": "g1-l02-check-09",
+      "prompt": "Say: 'Grandma's garden is enormous; it is bigger than our whole yard. What does enormous mean?'",
+      "lookFor": "Very big, with the clue bigger than our whole yard.",
+      "ifNotYet": "Revisit g1-l02-l01. Play Blim sentences for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.1.4.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-l02-l01"]
+    },
+    {
+      "id": "g1-l02-check-10",
+      "prompt": "Say: 'Finish these with the word play. My cat ___ with yarn every day. Yesterday we ___ tag. Right now we are ___ a game.'",
+      "lookFor": "plays; played; playing.",
+      "ifNotYet": "Revisit g1-l02-l02. Play Yesterday, today, right now with a new action word each day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.1.4.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-l02-l02"]
+    },
+    {
+      "id": "g1-l02-check-11",
+      "prompt": "Say: 'Which one does not belong: apple, pear, hammer, grape? Why?'",
+      "lookFor": "hammer, because it is a tool and the others are fruits.",
+      "ifNotYet": "Revisit g1-l02-l04. Play Odd one out at snack time for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.1.5.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-l02-l04"]
+    },
+    {
+      "id": "g1-l02-check-12",
+      "prompt": "Mix up word cards for hot, boiling and warm. Say: 'Put these in order from a little hot to the very hottest.'",
+      "lookFor": "warm, hot, boiling.",
+      "ifNotYet": "Revisit g1-l02-l06. Use the Word line on the wall with a new set each day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.1.5.d"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-l02-l06"]
+    },
+    {
+      "id": "g1-l02-check-13",
+      "prompt": "Say: 'What does careful mean, and what is its root word?' Then line up three pencils of different lengths and say: 'Point to the long one, the longer one and the longest one.'",
+      "lookFor": "Full of care, with the root word care; the shortest pencil for long, the middle one for longer and the longest one for longest.",
+      "ifNotYet": "Revisit g1-l02-l03. Play Opposite actions and look for ful words on signs for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.1.4.b", "L.1.4.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-l02-l03"]
+    },
+    {
+      "id": "g1-l02-check-14",
+      "prompt": "Say: 'Tell me what a spoon is. Say its group and what makes it special.'",
+      "lookFor": "A group and a feature, such as A spoon is a tool you eat soup with.",
+      "ifNotYet": "Revisit g1-l02-l04. Play What am I? in the car or at dinner for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.1.5.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-l02-l04"]
+    },
+    {
+      "id": "g1-l02-check-15",
+      "prompt": "Say: 'Name two foods that are crunchy and one thing in our home that is noisy.'",
+      "lookFor": "Two crunchy foods, such as crackers and carrots, and a noisy thing, such as the vacuum.",
+      "ifNotYet": "Revisit g1-l02-l05. Play Mystery munch and ask one word question at each meal for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.1.5.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-l02-l05"]
+    },
+    {
+      "id": "g1-l02-check-16",
+      "prompt": "Read A Cozy Day In from lesson g1-l02-l05 aloud again. Say: 'Tell me about a rainy day, using a word from the story.'",
+      "lookFor": "A story word used with its right meaning in a new sentence, such as The grass was damp after the drizzle.",
+      "ifNotYet": "Revisit g1-l02-l05. After each read-aloud for about a week, pick one word and both use it the next day, then redo this standard's items on a new day.",
+      "standards": ["L.1.6"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-l02-l05"]
+    },
+    {
+      "id": "g1-l02-check-m1",
+      "prompt": "Say: 'The milk smelled bad, so it was unsafe to drink. What does unsafe mean? How did the word part and the sentence help you?'",
+      "lookFor": "Not safe. Your child names the word part un (not) and a clue from the sentence (smelled bad).",
+      "ifNotYet": "Revisit g1-l02-l01 and g1-l02-l03. Each day for about a week, say one sentence with an un or re word and a strong clue, and your child uses both the word part and the clue. Then try the mixed item again on a new day.",
+      "standards": ["L.1.4.a", "L.1.4.b"],
+      "lessons": ["g1-l02-l01", "g1-l02-l03"]
+    },
+    {
+      "id": "g1-l02-check-m2",
+      "prompt": "Say: 'Tell me what a mouse is, with its group and a feature. Then, would a mouse tiptoe or stomp across the floor? Show me.'",
+      "lookFor": "A group and a feature, such as a small animal with a long tail, and tiptoe, acted out quietly.",
+      "ifNotYet": "Revisit g1-l02-l04 and g1-l02-l06. Each day for about a week, define one animal and then act out how it moves with a shades of meaning word (a cat creeps, an elephant stomps). Then try the mixed item again on a new day.",
+      "standards": ["L.1.5.b", "L.1.5.d"],
+      "lessons": ["g1-l02-l04", "g1-l02-l06"]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "g3-s02-l01",
+  "order": 1,
+  "title": "Every life has a cycle",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["3-LS1-1"],
+  "objective": "Your child opens a soaked bean to find the plant inside, then builds circle models of the lives of a bean, a butterfly, a frog and a dog. They show that every life cycle has birth, growth, reproduction and death, and explain how the four differ.",
+  "objectiveChild": "I can model the life cycles of different living things and say what they all share.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "6 large dried beans, such as lima or kidney, soaked overnight (not for eating)",
+    "4 paper plates or paper circles",
+    "16 index cards or slips of paper",
+    "Crayons or markers in 4 colors",
+    "Paper and a pencil",
+    "A paper towel and a clear bag"
+  ],
+  "vocabulary": [
+    { "word": "life cycle", "meaning": "The parts of a life, from birth to growing up to having young, that happen again with each new family." },
+    { "word": "reproduction", "meaning": "When living things make more of their own kind." },
+    { "word": "metamorphosis", "meaning": "A big change in body shape as an animal grows up, like a caterpillar becoming a butterfly." },
+    { "word": "nymph", "meaning": "The young of some insects, such as a cicada." }
+  ],
+  "prerequisites": ["g3-s01-l04"],
+  "checks": [
+    {
+      "id": "g3-s02-l01-c1",
+      "prompt": "Give your child paper and say: 'Draw me the life cycle of any animal or plant you like. Show me birth, growth, reproduction and death.'",
+      "lookFor": "Stages in a sensible order, an arrow from the adult back to the beginning, and all four parts labeled in the right places.",
+      "ifNotYet": "Lay out one family of stage cards a day and tell its story together, always ending with 'and then she had young'. Ask again with a different living thing.",
+      "standards": ["3-LS1-1"],
+      "milestone": "Models life cycles and says what they share and how they differ."
+    },
+    {
+      "id": "g3-s02-l01-c2",
+      "prompt": "Say: 'A frog and a dog both have life cycles. What is the same? What is different?'",
+      "lookFor": "Both are born, grow, can have young and die. The frog hatches from an egg and changes shape; the puppy looks like a small dog all along.",
+      "ifNotYet": "Put the frog circle and the dog circle side by side and match the color dots, then ask what is on one plate that isn't on the other.",
+      "standards": ["3-LS1-1"],
+      "milestone": "Models life cycles and says what they share and how they differ."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-s02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Every life has a cycle",
+        "instructions_parent": "Put the circles, cards and passage away first. Your child works from memory; read a question aloud if that helps. In 5, check the labels and follow the arrows with a finger.",
+        "items": [
+          { "type": "problem", "text": "What four things are part of every life cycle?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Is a dry bean alive? How do you know?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Put these in order: froglet with legs and a tail, egg, adult frog, tadpole.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name an animal that looks very different from its parents when it is young. How does it change?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw the life cycle of a bean plant as a circle. Label birth, growth and reproduction.", "answer": "space", "space": 2.4 },
+          { "type": "problem", "text": "Each adult butterfly lives for only part of a year, yet there are butterflies every summer. How can that be?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "How are the life cycles of a dog and a frog alike? How are they different?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A new insect is found. It hatches from an egg, eats leaves, and one day has wings. A scientist says, \"We don't know its whole life cycle yet.\" What does the scientist still need to find out? Name two things.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Every living thing has a life cycle. Let's see what you remember about how lives go around.", "show": [{ "text": "birth" }, { "text": "growth" }, { "text": "young" }] },
+      {
+        "type": "order",
+        "say": "Put a frog's life in order. Start with the egg.",
+        "items": [{ "text": "egg" }, { "text": "tadpole" }, { "text": "froglet with a tail" }, { "text": "adult frog" }],
+        "hints": ["What hatches out of a frog's egg?", "It swims first, then grows legs, then loses its tail."]
+      },
+      {
+        "type": "choose",
+        "say": "Which one looks like a small copy of its parent right from birth?",
+        "options": [{ "text": "a caterpillar" }, { "text": "a tadpole" }, { "text": "a puppy" }],
+        "answer": 2,
+        "hints": ["Picture each parent: a butterfly, a frog, a dog. Which baby matches?", "Caterpillars and tadpoles both change shape as they grow."]
+      },
+      {
+        "type": "choose",
+        "say": "A dry bean sits in a bag for months. Which is true?",
+        "options": [{ "text": "It is dead until someone plants it" }, { "text": "It is alive, with a tiny plant inside" }, { "text": "It was never alive" }],
+        "answer": 1,
+        "hints": ["What do you find when you split a soaked bean?", "Water only wakes it up. The little plant was there already."]
+      },
+      {
+        "type": "sort",
+        "say": "Is this growing, or making young?",
+        "bins": [{ "text": "Growing" }, { "text": "Making young" }],
+        "items": [
+          { "text": "a tadpole gets legs", "bin": 0 },
+          { "text": "a hen lays eggs that will hatch", "bin": 1 },
+          { "text": "a sprout gets taller", "bin": 0 },
+          { "text": "a plant makes seeds", "bin": 1 }
+        ],
+        "hints": ["Is one living thing changing, or are there going to be new ones?", "Eggs that hatch and seeds that sprout are new lives."]
+      },
+      {
+        "type": "choose",
+        "say": "All the adult cicadas in a wood die in one summer. What happens next?",
+        "options": [{ "text": "Their eggs hatch and the young grow" }, { "text": "There are no more cicadas there" }, { "text": "The dead ones wake up in spring" }],
+        "answer": 0,
+        "hints": ["What did the adults do before they died?", "They left eggs in the twigs. What comes out of eggs?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which of these is part of every life cycle, for plants and for animals?",
+        "options": [{ "text": "living in water" }, { "text": "growing" }, { "text": "making a chrysalis" }],
+        "answer": 1,
+        "hints": ["Test each one with a bean plant and with a dog.", "Only some insects make a chrysalis. What do all young living things do?"]
+      },
+      { "type": "done", "say": "You know how a life goes around!", "offscreen": "Find something alive outside. Decide which part of its life cycle it is in, and tell someone how you know." }
+    ]
+  }
+}

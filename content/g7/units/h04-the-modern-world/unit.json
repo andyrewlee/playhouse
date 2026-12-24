@@ -1,0 +1,178 @@
+{
+  "id": "g7-h04",
+  "number": 73,
+  "title": "The modern world",
+  "theme": "How did we get to today? Weigh the causes of a world war, learn how we know what happened in the Holocaust, follow a pinch of salt to independence, and read a vanishing sea from space.",
+  "lessons": [
+    "g7-h04-l01",
+    "g7-h04-l02",
+    "g7-h04-l03",
+    "g7-h04-l04"
+  ],
+  "guide": [
+    {
+      "heading": "Learn it yourself first",
+      "file": "parent-guide.md",
+      "nest": true
+    },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g7-h04-check-01",
+      "prompt": "Say: 'Some people say one gunshot caused World War I. Choose a deeper cause and tell me which had more influence, the shot or your cause. How do you know?'",
+      "lookFor": "Names a deeper cause, such as alliances, war plans, nationalism, rivalry over empires or leaders' risky choices. Says what the shot decided (when) and what the deeper cause decided (how big), and ranks them with a reason.",
+      "ifNotYet": "Revisit g7-h04-l01. Take one event card away at a time, and give out the 10 coins again.",
+      "standards": [
+        "D2.His.15.6-8"
+      ],
+      "lessons": [
+        "g7-h04-l01"
+      ]
+    },
+    {
+      "id": "g7-h04-check-02",
+      "prompt": "Say: 'Give me two causes of World War I, one effect in Europe, and one effect far from Europe.'",
+      "lookFor": "Two true causes; an effect such as fallen empires, millions dead or the harsh treaty; and one such as colonial soldiers and carriers dying, or doubts about colonial rule growing.",
+      "ifNotYet": "Revisit g7-h04-l01. Draw the pond with three rings again.",
+      "standards": [
+        "D2.His.14.6-8"
+      ],
+      "lessons": [
+        "g7-h04-l01"
+      ]
+    },
+    {
+      "id": "g7-h04-check-03",
+      "prompt": "Say: 'In the 1950s Britain's government mostly denied abuse in Kenya's camps. In 2013 it said it regretted torture there. How did its view change, and why?'",
+      "lookFor": "From denial to admitting and regretting. Gives a cause, such as survivors going to court, hidden files found, historians' work or a new generation.",
+      "ifNotYet": "Revisit g7-h04-l03. Read the 2013 words again, and list what was new by then.",
+      "standards": [
+        "D2.His.5.6-8"
+      ],
+      "lessons": [
+        "g7-h04-l03"
+      ]
+    },
+    {
+      "id": "g7-h04-check-04",
+      "prompt": "Say: 'Compare the Salt March with an online petition today. What's one thing they share, and what can each do that the other can't?'",
+      "lookFor": "Both gather many people to put on pressure. The march broke a law in public and cost those who joined it something; a petition reaches many people quickly and safely, but is easier to ignore.",
+      "ifNotYet": "Revisit g7-h04-l03. Sort the method slips by cost and by speed.",
+      "standards": [
+        "D2.Civ.14.6-8"
+      ],
+      "lessons": [
+        "g7-h04-l03"
+      ]
+    },
+    {
+      "id": "g7-h04-check-05",
+      "prompt": "Say: 'A book about the Warsaw ghetto uses a hidden diary, a German police order, ration cards and a museum article. What kind of source is each? Which would you use to find out how people felt, and why?'",
+      "lookFor": "Diary: personal, primary. Order: official document, primary. Ration cards: objects, primary. Article: secondary. The diary, because someone living there wrote it at the time.",
+      "ifNotYet": "Revisit g7-h04-l02. Label the numbered notes under the passage, two a day.",
+      "standards": [
+        "D2.His.9.6-8",
+        "D2.His.13.6-8"
+      ],
+      "lessons": [
+        "g7-h04-l02"
+      ]
+    },
+    {
+      "id": "g7-h04-check-06",
+      "prompt": "Say: 'You find an old photograph online. It says only \"1943\". What kind of source might it be, and what must you find out before you use it as evidence?'",
+      "lookFor": "It may be a primary source, if it was really taken then. Needs who took it, where, when, for whom and why, and whether other sources agree.",
+      "ifNotYet": "Revisit g7-h04-l02. Use the chart from Day 3 on a photo of your own.",
+      "standards": [
+        "D2.His.13.6-8",
+        "D2.His.9.6-8"
+      ],
+      "lessons": [
+        "g7-h04-l02"
+      ]
+    },
+    {
+      "id": "g7-h04-check-07",
+      "prompt": "Say: 'Look at the Aral Sea in two different years, on the images or as you remember them. Describe one change, say how people caused it, and tell me how neighbors both argued and cooperated.'",
+      "lookFor": "The south shrank because rivers were led to cotton fields, or the north rose after a dam was finished in 2005. Countries argue over river water, but signed an agreement and got help to build the dam.",
+      "ifNotYet": "Revisit g7-h04-l04. Trace the two shorelines, and tell the story of one river.",
+      "standards": [
+        "D2.Geo.2.6-8",
+        "D2.Geo.9.6-8"
+      ],
+      "lessons": [
+        "g7-h04-l04"
+      ]
+    },
+    {
+      "id": "g7-h04-check-08",
+      "prompt": "Say: 'A cool, rainy mountain region is known for cheese that families have made for centuries. What part of that is environment, and what part is culture? Then a neighbor puts a tariff on the cheese. Name one benefit and one cost for the neighbor.'",
+      "lookFor": "Environment: rain, grass, cool air. Culture: skills passed down in families. Benefit: the neighbor's own cheese makers sell more. Cost: its shoppers pay more, or its own goods may be taxed in return.",
+      "ifNotYet": "Revisit g7-h04-l04. Fill in the two boxes for one label, and then the columns 'gained' and 'paid'.",
+      "standards": [
+        "D2.Geo.10.6-8",
+        "D2.Eco.15.6-8"
+      ],
+      "lessons": [
+        "g7-h04-l04"
+      ]
+    },
+    {
+      "id": "g7-h04-check-m1",
+      "prompt": "Say: 'Why did so many colonies become independent after 1945? Give two causes, say which had more influence, and give one effect.'",
+      "lookFor": "Such as empires weakened by two world wars, and long, organized movements; one ranked above the other with a reason; an effect such as dozens of new countries, partition or pressure to pick a side in the Cold War.",
+      "ifNotYet": "Revisit g7-h04-l01 and l03. Write each cause on a slip, take one away, and tell the story without it.",
+      "standards": [
+        "D2.His.15.6-8",
+        "D2.His.14.6-8"
+      ],
+      "lessons": [
+        "g7-h04-l01",
+        "g7-h04-l03"
+      ]
+    },
+    {
+      "id": "g7-h04-check-m2",
+      "prompt": "Say: 'Survivors' words, hidden papers, marches, court cases. Choose two, and tell me how each one changed what people thought or did. Could each still work today?'",
+      "lookFor": "Two real examples, such as Ringelblum's archive showing the truth, the Salt March changing how the world saw British rule, or the Kenyan case bringing an official regret, and a sensible comparison with today.",
+      "ifNotYet": "Revisit g7-h04-l03. For each method ask, 'Who saw it? What did they think before, and after?'",
+      "standards": [
+        "D2.Civ.14.6-8",
+        "D2.His.5.6-8"
+      ],
+      "lessons": [
+        "g7-h04-l02",
+        "g7-h04-l03"
+      ]
+    },
+    {
+      "id": "g7-h04-check-09",
+      "prompt": "Say: 'Satellite images show forest in one country turning into farm fields over ten years. When fields are cleared by fire, smoke drifts into the next country. What can the images prove, what can't they show, and how could the two countries deal with it?'",
+      "lookFor": "They can prove where, when and how much forest was lost. They can't show why, or who decided. The countries could quarrel, or agree on limits, share pictures and share costs.",
+      "ifNotYet": "Revisit g7-h04-l04. Sort 'what a satellite can show' again, and write a two-line agreement.",
+      "standards": [
+        "D2.Geo.2.6-8",
+        "D2.Geo.9.6-8"
+      ],
+      "lessons": [
+        "g7-h04-l04"
+      ]
+    },
+    {
+      "id": "g7-h04-check-m3",
+      "prompt": "Say: 'A shirt is sewn in a country that has been independent for only about fifty years. Name one thing about its land and one about its people that might explain why shirts are made there. Then give one good reason for and one against a rich country's tariff on those shirts.'",
+      "lookFor": "Land, such as rivers or a port; people, such as many workers and an old textile tradition. For: protects sewing jobs in the rich country. Against: shoppers pay more, and workers in the new country may lose jobs.",
+      "ifNotYet": "Revisit g7-h04-l04. Pick one label and answer: Why there? Who gains? Who pays?",
+      "standards": [
+        "D2.Eco.15.6-8",
+        "D2.Geo.10.6-8"
+      ],
+      "lessons": [
+        "g7-h04-l03",
+        "g7-h04-l04"
+      ]
+    }
+  ]
+}

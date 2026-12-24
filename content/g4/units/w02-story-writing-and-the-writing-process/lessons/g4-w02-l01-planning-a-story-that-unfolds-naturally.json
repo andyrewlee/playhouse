@@ -1,0 +1,187 @@
+{
+  "id": "g4-w02-l01",
+  "order": 1,
+  "title": "Planning a story that unfolds naturally",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.4.3.a", "W.4.5"],
+  "objective": "Your child plans a story before drafting it: they set up a situation (who, where, what is going on and what the main character wants), choose a first-person or third-person narrator, introduce the characters, and arrange the events so each one happens because of the one before or gets in its way. Your child tests the plan with the So or But test and talks it through with you as a listener, strengthening it before writing the draft.",
+  "objectiveChild": "I can plan a story with a situation, a narrator, characters and events that each lead naturally to the next.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The model story The Day Pepper Got Out in this lesson, copied or printed in large type",
+    "A house key on a string",
+    "A stuffed dog or any stuffed animal",
+    "A long sheet of paper with a story arc drawn on it",
+    "Sticky notes",
+    "3 colored pencils",
+    "Lined paper",
+    "A pencil",
+    "A folder for the unit's writing",
+    "About 20 dried beans",
+    "10 index cards",
+    "A chapter book you're reading together",
+    "A timer"
+  ],
+  "vocabulary": [
+    {"word": "situation", "meaning": "What is going on at the start of a story: who is there, where they are, what is happening and what the main character wants."},
+    {"word": "narrator", "meaning": "The voice telling the story. A first-person narrator is a character who says I. A third-person narrator is outside the story and uses the characters' names, he, she or they."},
+    {"word": "unfold naturally", "meaning": "When each event in a story happens because of the one before it, or gets in the way of what a character wants, so the reader is never confused."},
+    {"word": "story arc", "meaning": "A plan shaped like a hill: the situation, the problem, events that rise to the most exciting part, then what happens after and the ending."},
+    {"word": "plan", "meaning": "The notes a writer makes before drafting, so they know where the story is going."}
+  ],
+  "prerequisites": ["g4-r01-l06", "g4-w01-l01"],
+  "checks": [
+    {
+      "id": "g4-w02-l01-c1",
+      "prompt": "Say: 'A kid is the only one who knows the way back to the campsite after a hike goes wrong. Plan a story about it on a story arc. Choose your narrator, name your characters, say what the main character wants, and plan a problem, three events and how it turns out.'",
+      "lookFor": "A situation (who, where, what is going on and what the main character wants), a narrator chosen and named (first person or third person), two or three named characters, a clear problem, three events joined by so or but rather than and then, and an outcome that grows out of those events.",
+      "ifNotYet": "Plan out loud first, one question at a time: 'Who is on the hike? What goes wrong? What does your character try first? So what happens? But what gets in the way?' Write each answer on a sticky note and stick it on the arc. Try again the next day.",
+      "standards": ["W.4.3.a", "W.4.5"],
+      "milestone": "Plans a whole story with a situation, a narrator, characters and events that unfold naturally, without help."
+    },
+    {
+      "id": "g4-w02-l01-c2",
+      "prompt": "Read aloud this plan: 'Problem: Sam's model rocket lands on the school roof. Event 1: Sam asks the custodian for help. Event 2: Sam's cousin visits from Ohio. Event 3: The custodian climbs a ladder, but the rocket slides into the gutter.' Ask: 'Which event doesn't unfold naturally? How would you fix it so the plan passes the So or But test?'",
+      "lookFor": "Your child names the cousin's visit as the event that doesn't fit, explains that it has nothing to do with the rocket and isn't joined by so or but, and replaces it with an event that is, such as 'The custodian says yes, but the ladder is locked in the shed, so they have to find the key.'",
+      "ifNotYet": "Read each pair of events with so or but between them: 'Sam asks the custodian, so Sam's cousin visits.' Ask 'Does that make sense?' Do each pair, then fix the one that doesn't.",
+      "standards": ["W.4.3.a"],
+      "milestone": "Finds the event that doesn't unfold naturally and replaces it with one joined by so or but."
+    },
+    {
+      "id": "g4-w02-l01-c3",
+      "prompt": "Ask: 'Who narrates The Day Pepper Got Out? Is it first person or third person? How do you know?' Then say: 'Rewrite the first three sentences with a third-person narrator.'",
+      "lookFor": "Your child says Maya narrates in first person, because she is a character in the story who says I and me. The rewrite uses a name and she or they, such as 'Mrs. Ortiz from next door had never let anyone else take care of Pepper before. Pepper was a small gray dog with one floppy ear. So when Mrs. Ortiz asked Maya to feed her and walk her, Maya felt about ten feet tall.'",
+      "ifNotYet": "Circle every I, me and my in the first paragraph together. Ask 'Who is I?' Then swap each one for Maya and read it aloud.",
+      "standards": ["W.4.3.a"],
+      "milestone": "Names the narrator and the point of view, explains how they know and rewrites the opening in third person."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-w02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Planning a story that unfolds naturally",
+        "instructions_parent": "Read each item aloud if it helps. Your child circles an answer or writes on the lines, as the item says. Sticky notes help with planning in 8 and 9.",
+        "items": [
+          {"type": "problem", "text": "Your cousin Nadia's story starts \"This is a story about a dog.\" What four things should her first paragraph tell the reader instead?", "answer": "lines", "lines": 2},
+          {"type": "choice", "text": "Is it first person or third person? \"I slid the note under my brother's door and held my breath.\"", "choices": ["first person", "third person"]},
+          {"type": "choice", "text": "Is it first person or third person? \"Haruto slid the note under his brother's door and held his breath.\"", "choices": ["first person", "third person"]},
+          {"type": "problem", "text": "Rewrite item 2 with a third-person narrator. Give the character a name.", "answer": "lines", "lines": 2},
+          {"type": "choice", "text": "Which opening sets up the situation better?", "choices": ["(a) \"Once upon a time there was a kid. The end of the story is good.\"", "(b) \"On the morning of the spelling bee, Amara woke up with no voice at all.\""]},
+          {"type": "problem", "text": "Join these events with so or but: \"Wiremu wants to see the meteor shower. The sky over his street is cloudy. Wiremu and his mom drive to a dark hill outside town.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Find the event that doesn't unfold naturally, and fix it: \"Problem: Ines's kite is stuck in the neighbor's maple tree. Event 1: Ines tugs the string gently. Event 2: Ines's class learns about volcanoes. Event 3: A gust of wind shakes the branch, and the kite drifts down.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Plan a story on a new arc from this idea: \"A kid finds a wallet with $20 in it on the city bus.\" Write the narrator and what the character wants at the top.", "answer": "lines", "lines": 7},
+          {"type": "oral", "text": "Tell your plan from item 8 to a grown-up. Ask them for one question, and change one sticky note to answer it."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read The Day Pepper Got Out together before this game. Your child picks an opening that sets up a situation, sorts first-person and third-person narrators, puts a story plan in order and finds events that unfold naturally.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Before writers draft a story, they plan it. The plan sets up the situation, chooses a narrator and lines up events that each lead to the next.",
+        "show": {"text": "Who? Where? What is going on? What does the character want?"}
+      },
+      {
+        "type": "choose",
+        "say": "Which opening sets up a situation for the reader?",
+        "options": [
+          {"text": "This is a story about a sleepover. I hope you like it."},
+          {"text": "Nadia had waited all year for her first sleepover at Grandma's, but when she unzipped her bag, her stuffed owl was missing."},
+          {"text": "Sleepovers are fun, and lots of kids have them."}
+        ],
+        "answer": 1,
+        "hints": [
+          "A situation tells who, where, what is going on and what the character wants. Which opening tells those things?",
+          "Which opening names a character, a place and a problem?"
+        ],
+        "praise": "Yes! It tells who (Nadia), where (Grandma's), what she wants (a great sleepover) and what is wrong (the owl is missing)."
+      },
+      {
+        "type": "sort",
+        "say": "Who is telling it? Sort each sentence: a first-person narrator or a third-person narrator.",
+        "bins": [{"text": "First person (I, me, we)"}, {"text": "Third person (names, he, she, they)"}],
+        "items": [
+          {"text": "I pushed the gate until it clicked.", "bin": 0},
+          {"text": "Maya pushed the gate until it clicked.", "bin": 1},
+          {"text": "We searched the park for twenty minutes.", "bin": 0},
+          {"text": "They searched the park for twenty minutes.", "bin": 1}
+        ],
+        "hints": [
+          "A first-person narrator is a character in the story who says I or we.",
+          "Look for I or we. If it is there, the narrator is first person."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put Maya's story plan in an order where each event leads to the next.",
+        "items": [
+          {"text": "Mrs. Ortiz trusts Maya to take care of her dog, Pepper."},
+          {"text": "Maya forgets to check the sticky gate, so Pepper gets out."},
+          {"text": "Maya searches the park, but Pepper isn't there."},
+          {"text": "Maya hears a bark and finds Pepper at the bakery door."},
+          {"text": "Maya tells Mrs. Ortiz the truth and learns to check the latch."}
+        ],
+        "hints": [
+          "Which part sets up who is there and what is going on?",
+          "Each event happens because of the one before it. What happens because the gate was left open?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Pepper is gone and the gate is open. Which event unfolds naturally next?",
+        "options": [
+          {"text": "Maya runs outside and calls Pepper's name."},
+          {"text": "Maya starts reading a new book."},
+          {"text": "Maya's class goes on a field trip to the zoo."}
+        ],
+        "answer": 0,
+        "hints": [
+          "An event that unfolds naturally happens because of the problem. Which one is about the missing dog?",
+          "Try saying: Pepper is gone, so Maya... Which choice makes sense after so?"
+        ],
+        "praise": "Right. Pepper is gone, so Maya runs out and calls her. That event grows out of the problem."
+      },
+      {
+        "type": "choose",
+        "say": "Read this plan. Problem: Eli's bike chain breaks on the way to a race. Which event does NOT pass the So or But test?",
+        "options": [
+          {"text": "Eli tries to fix the chain, but he has no tools."},
+          {"text": "Eli's sister learns to bake bread."},
+          {"text": "So Eli runs the bike all the way to the starting line."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Put so or but in front of each event. Which one has nothing to do with the broken chain?",
+          "Does baking bread help or get in the way of Eli getting to the race?"
+        ],
+        "praise": "Yes. Baking bread has nothing to do with the chain, so it doesn't unfold naturally from the problem."
+      },
+      {
+        "type": "choose",
+        "say": "You tell your story plan to a grown-up. Which question from them will help you make the plan stronger?",
+        "options": [
+          {"text": "How many pages will it be?"},
+          {"text": "Is it finished yet?"},
+          {"text": "Why does your character care so much about getting the map back?"}
+        ],
+        "answer": 2,
+        "hints": [
+          "A helpful question makes the writer think more about the story. Which one does that?",
+          "Which question is about the character and what they want?"
+        ],
+        "praise": "Yes. Answering that question gives a reason for everything your character does."
+      },
+      {
+        "type": "done",
+        "say": "You planned like a real story writer!",
+        "offscreen": "Tell a grown-up a story plan using so and but: who, where, what they want, what goes wrong, and how it turns out."
+      }
+    ]
+  }
+}

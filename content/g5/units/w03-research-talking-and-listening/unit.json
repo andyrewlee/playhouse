@@ -1,0 +1,197 @@
+{
+  "id": "g5-w03",
+  "number": 42,
+  "title": "Research, talking and listening",
+  "theme": "Short research projects that build knowledge from several sources, with notes, paraphrases and summaries in your child's own words and a full source list; writing that compares characters and events with evidence from a story, and explains which reasons and evidence support which of an author's points; summarizing a speaker's claims and their support, and information from talks, tables and maps; discussions with preparation, agreed rules, roles, specific questions, comments that build on others and conclusions; and organized reports and opinion talks with helpful multimedia, adapted to the audience and given in formal English.",
+  "lessons": ["g5-w03-l01", "g5-w03-l02", "g5-w03-l03", "g5-w03-l04", "g5-w03-l05", "g5-w03-l06", "g5-w03-l07"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g5-w03-check-01",
+      "prompt": "Read aloud twice: 'Octopuses live in oceans all over the world. An octopus has eight arms, and each arm is lined with suckers that can grab, feel and even taste. An octopus has three hearts and blue blood. It has no bones, so it can squeeze through a gap much smaller than its body. To hide, an octopus can change the color and even the bumpy texture of its skin in less than a second. If a predator gets close, it squirts a cloud of dark ink and jets away.' Say: 'Take brief notes in your own words, one fact per card. Then write a one-sentence summary of the whole paragraph and a source line for what you heard.'",
+      "lookFor": "Six to eight cards of key words in your child's own words, such as '8 arms, suckers grab, feel, taste', '3 hearts, blue blood', 'no bones, squeezes through gaps', 'changes color and texture fast' and 'ink cloud, jets away'; a one-sentence summary of the main ideas, such as 'Octopuses have unusual bodies and clever ways to hide and escape'; and a source line such as 'Octopus paragraph, read aloud by Dad, today.'",
+      "ifNotYet": "Revisit g5-w03-l01 and g5-w03-l02. Play Note-taking relay and Summary squeeze on most days this week. Then redo this standard's items on a new day.",
+      "standards": ["W.5.8"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-w03-l01", "g5-w03-l02"]
+    },
+    {
+      "id": "g5-w03-check-02",
+      "prompt": "Agree on the rules poster together, then hold a 6 minute family discussion of a short story everyone has read. Give your child the role of discussion leader, and give no reminders about the rules or the role. Afterward ask: 'What did you do as leader? Which of our rules did we follow best, and which was hardest?'",
+      "lookFor": "Your child follows the agreed rules (one speaker at a time, invites quiet people in, disagrees with the idea and not the person, stays on the question) and does the leader's job from start to finish: opens with a real question, invites each person, steers back when the talk drifts and closes it; and can describe what they did honestly.",
+      "ifNotYet": "Revisit g5-w03-l05. Play Dinner table book club twice this week, rotating the role cards. Then redo this standard's items on a new day.",
+      "standards": ["SL.5.1.b"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-w03-l05"]
+    },
+    {
+      "id": "g5-w03-check-03",
+      "prompt": "Show and read aloud: 'Nora and her brother Felix reached the lake at the same moment. Nora raced down the dock, kicked off her sandals and jumped in with a shout that sent the ducks flapping. Felix stopped at the edge and dipped in one toe. \"It's freezing,\" he said, and pulled his foot back. Nora laughed and splashed toward him. \"Just come in!\" Felix took one step down the ladder, then another, then another, until the water reached his chin. He was quiet for a moment. Then he smiled. \"Okay,\" he admitted. \"It's actually nice.\"' Say: 'Write a paragraph that compares and contrasts Nora and Felix. Make a claim about both, give at least two specific details from the text with at least one exact quotation, and explain each detail.'",
+      "lookFor": "A claim about both characters, such as 'Nora jumps right in, but Felix is cautious, and in the end both enjoy the lake'; specific details such as Nora racing down the dock and jumping in 'with a shout' and Felix dipping 'one toe' and taking the ladder 'one step' at a time; at least one exact quotation; a likeness (both end up in the water, both enjoy it); and an explanation after each detail.",
+      "ifNotYet": "Revisit g5-w03-l03. Play Two-character Venn on the floor with a book you're reading this week. Then redo this standard's items on a new day.",
+      "standards": ["W.5.9.a"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-w03-l03"]
+    },
+    {
+      "id": "g5-w03-check-04",
+      "prompt": "Read aloud without showing it: 'This summer our library held a reading challenge for kids. Every week, kids wrote down how many minutes they read, and the library added them all up. The librarian said the challenge got more popular each week, as kids told their friends.' Then show this table: Week 1, 2,000 minutes. Week 2, 3,500 minutes. Week 3, 5,000 minutes. Say: 'Summarize what the talk and the table tell us, in your own words.'",
+      "lookFor": "A summary in your child's own words that uses both formats: the library's summer challenge added up kids' reading minutes, it grew more popular as kids told friends, and the minutes rose each week, from 2,000 to 5,000, going up by 1,500 each week, for 10,500 minutes in all.",
+      "ifNotYet": "Revisit g5-w03-l06. Play Map, numbers, words with a chart or table this week. Then redo this standard's items on a new day.",
+      "standards": ["SL.5.2"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-w03-l06"]
+    },
+    {
+      "id": "g5-w03-check-05",
+      "prompt": "Give this short speech aloud, without showing it: 'I think our street should have a block party this fall. First, we would get to know our neighbors. Last year, 60 people came to the block party on Pine Street, and a woman there named Rosa said she finally met neighbors she had lived next to for years. Second, it wouldn't cost much, because every family would bring one dish to share. Third, it would be the best day ever.' Ask: 'Summarize my points. How did I support each claim?'",
+      "lookFor": "A summary of the main point (a block party this fall) and the three claims; the first supported by evidence (60 people on Pine Street and what Rosa said); the second supported by a reason but no evidence (each family brings one dish); and the third named as unsupported because it is only a feeling.",
+      "ifNotYet": "Revisit g5-w03-l04. Play Claim catcher with ads and a family member's speech this week. Then redo this standard's items on a new day.",
+      "standards": ["SL.5.3"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-w03-l04"]
+    },
+    {
+      "id": "g5-w03-check-06",
+      "prompt": "Over two or three days, say: 'Do a short research project on a new topic you choose. Split it into three aspects with a question for each, and find out about all three using at least three sources of at least two kinds.' Sit beside your child for any online search.",
+      "lookFor": "Three different aspects of one topic, each with a How, Why or What question; at least three sources of at least two kinds (print, digital, experience or a person); facts for every aspect, with at least one fact checked in a second source; and at the end an explanation that shows new knowledge about all three aspects.",
+      "ifNotYet": "Revisit g5-w03-l01. Play Three-source fact hunt, then do a smaller project together with two aspects and three sources. Then redo this standard's items on a new day.",
+      "standards": ["W.5.7"],
+      "milestone": "Secure: 2 of 2 items for this standard done with only the help the standard expects. Developing: 1 of 2, or both with a lot of help. Not yet: 0 of 2.",
+      "lessons": ["g5-w03-l01", "g5-w03-l02"]
+    },
+    {
+      "id": "g5-w03-check-07",
+      "prompt": "Discuss the question 'What makes someone a good friend?' for about 5 minutes. Once, say something vague, such as 'Good friends just get you.' Give no reminders about talk moves.",
+      "lookFor": "A specific question about the vague comment, such as 'What do you mean by get you? Can you give an example?'; at least one more question that digs deeper; and at least two comments that add something new and build on what you said ('Building on that...', 'I agree, and I'd add...', 'I see it differently, because...').",
+      "ifNotYet": "Revisit g5-w03-l06. Play Talk move bingo at meals this week. Then redo this standard's items on a new day.",
+      "standards": ["SL.5.1.c"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-w03-l06"]
+    },
+    {
+      "id": "g5-w03-check-08",
+      "prompt": "Give your child this article to read: 'Our School Should Start a Walking School Bus, by Theo. A walking school bus is a group of kids who walk to school together with a grown-up. Our school should start one, because it would be safer and it would cut down on traffic. First, it would be safer. Kids walk in a group with an adult, and our crossing guard, Mia, says a big group is much easier for drivers to see than one child alone. Second, it would cut down on traffic. One morning our class counted 48 cars dropping kids off in just 15 minutes. Then we asked families, and 20 of them said they would walk instead of drive if there was a group to join. Third, walking is way more fun than riding.' Say: 'Write a paragraph that explains how Theo supports each of his points. Which evidence goes with which point, and which support is strongest and weakest?'",
+      "lookFor": "A paragraph that names Theo's main point; matches the crossing guard's words to the safety point and the car count and family survey to the traffic point; judges the traffic point strongest because it has two sets of numbers that can be checked, the safety point as good because of an expert; and names the 'more fun' claim as unsupported.",
+      "ifNotYet": "Revisit g5-w03-l04. Make a Point and legs drawing for a short opinion piece twice this week, then write from it. Then redo this standard's items on a new day.",
+      "standards": ["W.5.9.b"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-w03-l04"]
+    },
+    {
+      "id": "g5-w03-check-09",
+      "prompt": "Say: 'Give us a 2 minute report on the research topic from your project, using only your speaking cards.' Then say: 'Now give a 1 minute opinion talk: should kids your age help plan the family's weekends? Give your opinion and two reasons with support.'",
+      "lookFor": "A report with a hook and preview, sections in a logical order with facts and descriptive details, and a conclusion; an opinion talk with a clear opinion, two reasons in a sensible order with support, and a closing; both clear, loud enough and at a pace you can follow, with pauses between parts.",
+      "ifNotYet": "Revisit g5-w03-l07. Play Debug the presentation and practice one card at a time this week. Then redo this standard's items on a new day.",
+      "standards": ["SL.5.4"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-w03-l07"]
+    },
+    {
+      "id": "g5-w03-check-10",
+      "prompt": "Say: 'Which of these call for formal English, and which are fine for relaxed talk? Presenting your project to a group of parents. Playing a board game with your cousins. Asking a museum guide a question about an exhibit. Texting a friend about a movie.' Then say: 'Explain this sentence to a 5-year-old: Plants make their own food using sunlight, water and air. Then make this formal, as if presenting: So, um, my topic is, like, volcanoes and stuff.'",
+      "lookFor": "The project and the museum guide named as formal, the board game and the text to a friend as relaxed, with a reason (an audience or an adult you don't know versus people close to you); a simple, true version for the young child, such as 'Plants are like little chefs that cook their food with sunshine, water and air'; and a formal sentence such as 'My topic is volcanoes and how they form.'",
+      "ifNotYet": "Revisit g5-w03-l07. Play Who's listening? on most days this week. Then redo this standard's items on a new day.",
+      "standards": ["SL.5.6"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-w03-l07"]
+    },
+    {
+      "id": "g5-w03-check-11",
+      "prompt": "The day before, give your child a short story or article and say only: 'We'll discuss this tomorrow.' Don't say how to get ready. In the discussion, ask an open question about the text.",
+      "lookFor": "The text read ahead, at least two parts marked, a question and an idea with evidence ready, and the preparation used explicitly in the talk: your child points to a marked part to support an idea and brings in outside information, such as their own experience, another book or something they learned, to explore the question.",
+      "ifNotYet": "Revisit g5-w03-l05. Play Ready, set, discuss twice this week with the prep card. Then redo this standard's items on a new day.",
+      "standards": ["SL.5.1.a"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-w03-l05"]
+    },
+    {
+      "id": "g5-w03-check-12",
+      "prompt": "Say: 'Plan a 1 minute talk about something you know well, such as a sport, a pet or a place you love. Add one visual display and one other piece of media, such as a short sound or a chart, that help your main ideas. Then tell me how each one helps.' Hold any recording device yourself.",
+      "lookFor": "A visual display and a second piece of media that each connect to a main idea, not decoration, each used at the moment it helps, with a clear reason for each, such as 'The chart shows how my running time got faster each week' or 'The sound lets you hear the different birds at the pond'; and no private information in any recording.",
+      "ifNotYet": "Revisit g5-w03-l07. Play Show it or say it? this week. Then redo this standard's items on a new day.",
+      "standards": ["SL.5.5"],
+      "milestone": "Secure: 2 of 2 items for this standard done with only the help the standard expects. Developing: 1 of 2, or both with a lot of help. Not yet: 0 of 2.",
+      "lessons": ["g5-w03-l07"]
+    },
+    {
+      "id": "g5-w03-check-13",
+      "prompt": "Before a discussion, your child writes their first idea on a sticky note. Discuss 'Should kids get an allowance, and should it be tied to chores?' for 6 minutes, and share at least one reason your child may not have thought of. Then say: 'Review our key ideas. What do we conclude, and what in our discussion led us there?'",
+      "lookFor": "A review of two or three key ideas raised by different people, and a conclusion drawn from them with a link to the discussion, such as 'We agreed kids should get some allowance, and after you talked about saving up, I think part of it should be for saving, not tied to chores.'",
+      "ifNotYet": "Revisit g5-w03-l06. End each family discussion this week with 'What were our key ideas, and what do we conclude?' Then redo this standard's items on a new day.",
+      "standards": ["SL.5.1.d"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-w03-l06"]
+    },
+    {
+      "id": "g5-w03-check-14",
+      "prompt": "Say: 'Research a topic you choose. Split it into aspects, gather notes from a book, a website we look at together and your own experience or a person you talk with, and mark facts you found in two sources. Then write a short report in your own words, with paraphrases, a summary, one quotation with who said it, and a complete source list.'",
+      "lookFor": "Three or four aspects; brief coded notes from print, digital and experience or person sources; at least one fact checked in two sources; a short report in your child's own words with headings, paraphrases and a summary, a quotation in quotation marks with its speaker, no copied sentences; and a source list with every source in one consistent form.",
+      "ifNotYet": "Revisit g5-w03-l01 and g5-w03-l02. Play Three-source fact hunt and Paraphrase pass, then write the report one section at a time together. Then redo these standards' items on a new day.",
+      "standards": ["W.5.7", "W.5.8"],
+      "milestone": "Secure: 2 of 2 items for each standard done with only the help the standard expects. Developing: 1 of 2, or both with a lot of help. Not yet: 0 of 2.",
+      "lessons": ["g5-w03-l01", "g5-w03-l02"]
+    },
+    {
+      "id": "g5-w03-check-15",
+      "prompt": "Give your child a story or chapter book they have read recently. Say: 'Choose two characters, two settings or two events. Write a paragraph that compares and contrasts them, with at least two specific details from the book and at least one exact quotation.'",
+      "lookFor": "A paragraph with a claim about both, at least one likeness and one difference, at least two specific details found in the book, at least one exact quotation, and an explanation of what each detail shows.",
+      "ifNotYet": "Revisit g5-w03-l03. Play Proof or Fib with a favorite book this week. Then redo this standard's items on a new day.",
+      "standards": ["W.5.9.a"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-w03-l03"]
+    },
+    {
+      "id": "g5-w03-check-16",
+      "prompt": "Give this speech aloud: 'Good evening. I think our town should paint a mural on the blank wall of the old train station. First, a mural would stop graffiti. Ines, who leads the art council in the town of Oakdale, says their wall was covered in graffiti 9 times in the year before their mural and only once in the year after. Second, a mural would bring people together. In Oakdale, 35 volunteers, including kids, painted the mural over two weekends. Third, it wouldn't cost much. I bet the paint store would just give us the paint. Thank you.' Your child summarizes the points and how each claim is supported. Then hand over a printed copy and say: 'Write a paragraph that explains how the speaker supports each point.'",
+      "lookFor": "By ear: the main point (a mural on the train station wall) and each claim with its support (graffiti 9 times versus once, from the art council leader; 35 volunteers over two weekends; 'I bet' with no evidence). In writing: a paragraph that matches each piece of evidence to its point, judges the graffiti point strongest because it compares numbers from someone who knows, and names the cost claim as unsupported.",
+      "ifNotYet": "Revisit g5-w03-l04. Play Point and legs and Claim catcher this week. Then redo these standards' items on a new day.",
+      "standards": ["W.5.9.b", "SL.5.3"],
+      "milestone": "Secure: 2 of 2 items for each standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-w03-l04"]
+    },
+    {
+      "id": "g5-w03-check-17",
+      "prompt": "Invite a third person, such as a sibling or a grandparent on a video call. The day before, give everyone the same short text and say: 'We'll discuss this tomorrow.' At the start, agree on the rules together and hand out role cards. Give no reminders.",
+      "lookFor": "Your child comes with the text read and marked and a prep card, explicitly uses a marked part and outside information in the talk, helps agree on the rules, follows them and carries out their role from start to finish.",
+      "ifNotYet": "Revisit g5-w03-l05. Hold two short Dinner table book clubs this week, preparing together first, then try again. Then redo these standards' items on a new day.",
+      "standards": ["SL.5.1.a", "SL.5.1.b"],
+      "milestone": "Secure: 2 of 2 items for each standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-w03-l05"]
+    },
+    {
+      "id": "g5-w03-check-18",
+      "prompt": "Watch a short kids' nature or science video together, or read aloud a short news piece with a chart, table or map. Say: 'Summarize it, including something you saw and a number if there was one.' Then discuss a question about it for 5 minutes, saying one thing a little vague. At the end ask: 'What were our key ideas, and what do we conclude?'",
+      "lookFor": "A summary in your child's own words that includes something shown (a picture, a place, a number); during the talk, a specific question and comments that build on what you said; at the end, a review of key ideas and a conclusion drawn from the source and the discussion.",
+      "ifNotYet": "Revisit g5-w03-l06. Play Map, numbers, words and Talk move bingo this week. Then redo these standards' items on a new day.",
+      "standards": ["SL.5.2", "SL.5.1.c", "SL.5.1.d"],
+      "milestone": "Secure: 2 of 2 items for each standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g5-w03-l06"]
+    },
+    {
+      "id": "g5-w03-check-19",
+      "prompt": "Say: 'Give your research presentation to our audience in formal English, with your visuals and any sound.' Afterward, chat with your child about how it went, and then ask them to explain one fact from it to the youngest person there, or to an imagined 5-year-old.",
+      "lookFor": "An organized report in a logical order, spoken clearly at an understandable pace; visuals and media used at the right moments to develop main ideas, with no private information in any recording; formal English throughout the presentation; relaxed talk in the chat afterward; and a simpler, true explanation for the young listener.",
+      "ifNotYet": "Revisit g5-w03-l07. Rehearse one card at a time, play Debug the presentation, and choose media by asking 'Which fact is easier to show than to say?' Then redo these standards' items on a new day.",
+      "standards": ["SL.5.4", "SL.5.5", "SL.5.6"],
+      "milestone": "Secure: 2 of 2 items for each standard done with only the help the standard expects. Developing: 1 of 2, or both with a lot of help. Not yet: 0 of 2.",
+      "lessons": ["g5-w03-l07"]
+    },
+    {
+      "id": "g5-w03-check-m1",
+      "prompt": "Hand over the octopus notes and summary from item 1. Say: 'Use only these notes to give a short report about octopuses to the family. Start with a hook and your summary, give the facts in a logical order, end with a conclusion, and say where the information came from.'",
+      "lookFor": "A report that opens with a hook and the summary, groups the facts in a sensible order (body, then hiding and escaping), turns each note into a full spoken sentence, adds no facts that aren't on the cards, names the source, and is clear and steady. Watch for: does your child use the summary to organize the report, so the facts follow the main ideas?",
+      "ifNotYet": "Revisit g5-w03-l02 and g5-w03-l07. Sort the notes into two piles under the summary's main ideas, then give the report one pile at a time. Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["W.5.8", "SL.5.4"],
+      "lessons": ["g5-w03-l02", "g5-w03-l07"]
+    },
+    {
+      "id": "g5-w03-check-m2",
+      "prompt": "Give this short speech aloud: 'I think our family should get up 20 minutes earlier on school days. First, our mornings would be calmer. Last week we were late leaving the house on 3 of the 5 school days. Second, we would have time to eat breakfast together. Our doctor told us that kids who eat breakfast have more energy for learning. Third, it would just be nicer.' Your child summarizes the claims and their support. Then discuss 'Should we try it?' for 5 minutes. At the end ask: 'What were our key ideas, and what do we conclude?'",
+      "lookFor": "The claims and their support named (late on 3 of 5 days; the doctor's advice; 'nicer' with no evidence), and at the end a review of key ideas with a conclusion that weighs the speaker's evidence, such as 'Being late 3 days out of 5 is a real problem, so let's try it for one week and see if we leave on time.' Watch for: does your child use the speaker's strongest evidence when drawing the conclusion?",
+      "ifNotYet": "Revisit g5-w03-l04 and g5-w03-l06. After each short speech or article this week, list the claims and support first, then discuss and close with 'What do we conclude, and which evidence mattered most?' Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["SL.5.3", "SL.5.1.d"],
+      "lessons": ["g5-w03-l04", "g5-w03-l06"]
+    }
+  ]
+}

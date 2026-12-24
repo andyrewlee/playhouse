@@ -1,0 +1,191 @@
+{
+  "id": "g6-r02-l01",
+  "order": 1,
+  "title": "Citing evidence for what a text says and suggests",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.6.1", "RI.6.10"],
+  "objective": "Your child cites exact evidence from an article about the honeybee waggle dance to support both what the text says outright and inferences drawn from it, and ranks evidence from strongest to weakest. They also read long sections of a grade 6 science article aloud on their own and explain what they read.",
+  "objectiveChild": "I can cite the exact words that prove what a text says and what it suggests, and read a grade 6 science article on my own.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The article The Dance of the Honeybee, printed in large type",
+    "A plate with crumbs",
+    "A butter knife",
+    "A jar of jam or peanut butter",
+    "A yellow highlighter",
+    "A pink highlighter",
+    "10 index cards",
+    "A sheet of paper with two columns headed The text says and The text suggests",
+    "A protractor, if you have one",
+    "A small treat or toy to hide",
+    "Masking tape or a chair to mark the hive",
+    "A sheet of paper for the sun",
+    "Two pencils"
+  ],
+  "vocabulary": [
+    {"word": "evidence", "meaning": "The exact words or facts from a text that prove a point."},
+    {"word": "cite", "meaning": "To point to or quote the exact place in a text that supports what you say."},
+    {"word": "explicit", "meaning": "Said outright in the text, in so many words."},
+    {"word": "inference", "meaning": "A conclusion you reach from clues in a text when the author does not say it outright."},
+    {"word": "analysis", "meaning": "An explanation of what a text means and how you know, backed by evidence."},
+    {"word": "forager", "meaning": "A worker bee that flies out of the hive to collect nectar and pollen."}
+  ],
+  "prerequisites": ["g5-r02-l01"],
+  "checks": [
+    {
+      "id": "g6-r02-l01-c1",
+      "prompt": "Ask: 'What does the round dance tell other bees, and what does it not tell them? Quote the text.'",
+      "lookFor": "Your child quotes word for word that the round dance tells \"that food is nearby, but not which direction to fly.\"",
+      "ifNotYet": "Ask 'Which section is about the two kinds of dances? Which paragraph names the round dance?' Then have your child copy the sentence and check it word by word.",
+      "standards": ["RI.6.1"],
+      "milestone": "Cites exact evidence for what a text says outright."
+    },
+    {
+      "id": "g6-r02-l01-c2",
+      "prompt": "Ask: 'A bee waggles straight down the comb. Where is the food? Is that stated or inferred? Prove it.'",
+      "lookFor": "Directly away from the sun. It is inferred, not stated, supported by \"Straight up on the comb stands for the direction of the sun\" and the 40 degrees example, which shows the angle from straight up matches the angle from the sun.",
+      "ifNotYet": "Ask 'What does straight up stand for? What is the opposite of straight up? So what would that stand for?' Then ask your child to point to the words they used and say the inference again.",
+      "standards": ["RI.6.1"],
+      "milestone": "Supports an inference with evidence and tells it apart from what the text states."
+    },
+    {
+      "id": "g6-r02-l01-c3",
+      "prompt": "Ask your child to read A map made of motion aloud on their own, then explain how a bee shows the distance to food.",
+      "lookFor": "Reads it with help on no more than two or three words, and explains that the longer the waggle run, the farther away the food.",
+      "ifNotYet": "Read the section aloud first while your child follows, then have them read it to you. Take turns reading paragraphs of a science article every day this week.",
+      "standards": ["RI.6.10"],
+      "milestone": "Reads and understands a grade 6 science article independently."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-r02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Citing evidence for what a text says and suggests",
+        "instructions_parent": "Reread the article, with your child reading Testing the idea and the last paragraph aloud alone. Then read each question aloud; your child writes the answers on the lines. For questions marked with a star, they quote the text word for word.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "★ Who are the foragers?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "★ What does the round dance not tell other bees?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "★ What shape does the waggle dance trace?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "★ What two things does the waggle run show?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Hiroshi helps his grandmother with her two beehives. At noon he sees a bee waggle straight up the comb. Where is the food? Which sentence proves it?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Amara films a bee dancing for the same flower patch at 9 in the morning and again at 3 in the afternoon. Will the two dances point the same way on the comb? Give your evidence.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Diego says the bees touch the dancer with their antennae because they like her. Is Diego right? Is the real reason stated or inferred?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Lucia, who grows tomatoes next door, wonders why von Frisch kept moving his dish of sugar water. Make an inference for her and support it with two pieces of evidence.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "What did the scientists in 2005 prove by moving the bees before letting them go? Use evidence to explain why this step was clever.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "The author calls the dance \"a map made of motion.\" Find two details from the article that show why that phrase fits.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read The Dance of the Honeybee together before this game. Your child finds what the article says outright, picks the strongest evidence, sorts stated facts from inferences and works out an inference the article never states.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Some answers are right there in the text. Others you infer from clues. Either way, you prove them with the author's exact words.",
+        "show": {"text": "Claim + exact evidence = proof"}
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence from the article says outright what the length of the waggle run shows?",
+        "options": [
+          {"text": "Straight up on the comb stands for the direction of the sun."},
+          {"text": "The length of the waggle run shows the distance."},
+          {"text": "Other bees crowd close behind the dancer."}
+        ],
+        "answer": 1,
+        "hints": [
+          "The question asks about length. Which sentence talks about how long the bee waggles?",
+          "Look in the section A map made of motion, at the start of its second paragraph."
+        ],
+        "praise": "Yes. That sentence answers the question in the author's own words."
+      },
+      {
+        "type": "sort",
+        "say": "Does the article say it outright, or do you infer it from clues?",
+        "bins": [{"text": "The article says it outright"}, {"text": "You infer it from clues"}],
+        "items": [
+          {"text": "Bees do a round dance when food is close to the hive.", "bin": 0},
+          {"text": "Von Frisch built hives with glass walls.", "bin": 0},
+          {"text": "Following a dance saves bees time searching for food.", "bin": 1},
+          {"text": "A bee waggling straight down means the food is away from the sun.", "bin": 1}
+        ],
+        "hints": [
+          "For each one, ask: can I put my finger on a sentence that says this?",
+          "If you have to put two clues together to reach it, it is an inference."
+        ],
+        "praise": "Nice sorting. You kept what the author says apart from what you figured out."
+      },
+      {
+        "type": "choose",
+        "say": "Which quote is the strongest evidence that von Frisch was a patient scientist?",
+        "options": [
+          {"text": "Beekeepers had noticed for centuries that bees sometimes seemed to dance."},
+          {"text": "The debate went on for years."},
+          {"text": "He studied bees for more than fifty years."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which quotes are about von Frisch himself, and which are about other people?",
+          "Patience means sticking with something for a long time. Which quote shows that about him?"
+        ],
+        "praise": "Right. That quote is about von Frisch and shows long, steady work."
+      },
+      {
+        "type": "choose",
+        "say": "A bee waggles straight down the comb. What can you infer about the food?",
+        "options": [
+          {"text": "It is directly away from the sun."},
+          {"text": "It is toward the sun."},
+          {"text": "It is very close to the hive."}
+        ],
+        "answer": 0,
+        "hints": [
+          "What does straight up on the comb stand for?",
+          "Straight down is the opposite of straight up. What is the opposite of toward the sun?"
+        ],
+        "praise": "Yes. The article never says it, but its rule about straight up proves it."
+      },
+      {
+        "type": "choose",
+        "say": "Which evidence best shows that bees follow the dance and not just the smell of the food?",
+        "options": [
+          {"text": "The scent of the flowers clings to the dancer's body."},
+          {"text": "Moved bees still flew the direction and distance the dance had shown."},
+          {"text": "Some researchers argued that the dance meant nothing."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Which choice is about what bees did in a test, not what someone believed?",
+          "If smell were guiding them, where would the moved bees have flown?"
+        ],
+        "praise": "Exactly. The moved bees could not have been following the smell."
+      },
+      {
+        "type": "order",
+        "say": "Put von Frisch's experiment in order, as the article tells it.",
+        "items": [
+          {"text": "He set out dishes of sugar water."},
+          {"text": "He marked the visiting bees with dots of paint."},
+          {"text": "A marked bee returned to the hive and danced."},
+          {"text": "Other bees left the hive and arrived at his dish."}
+        ],
+        "hints": [
+          "What did the bees need to find before they could be marked?",
+          "Reread Watching through glass from its first sentence and follow it step by step."
+        ],
+        "praise": "Well done. You followed the steps exactly as the article gives them."
+      },
+      {
+        "type": "done",
+        "say": "You proved what the text says and what it suggests, using the author's exact words!",
+        "offscreen": "Find a label or sign at home. Tell your grown-up one thing it says outright and one thing it suggests, and prove both."
+      }
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "id": "k3-s03-l04",
+  "order": 4,
+  "title": "Taking care of our place",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["K-ESS3-3"],
+  "objective": "Your child measures the water that runs from an open tap and compares it with brushing with the tap off. They think of ways to be gentler on the land, water, air and living things nearby, choose one, and make a sign to share it.",
+  "objectiveChild": "I can take care of the place where I live, and tell other people how.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A sink",
+    "A toothbrush and toothpaste",
+    "A big bowl or pot",
+    "A measuring cup or plastic cup",
+    "Some empty containers",
+    "10 clean pieces of trash, nothing sharp",
+    "A bag",
+    "Tape",
+    "Paper and crayons"
+  ],
+  "vocabulary": [
+    { "word": "waste", "meaning": "To use more than you need, or throw away something good." },
+    { "word": "save", "meaning": "To keep something so that it isn't wasted." },
+    { "word": "reuse", "meaning": "To use something again." },
+    { "word": "litter", "meaning": "Trash that is left on the ground." }
+  ],
+  "prerequisites": ["k3-s03-l03"],
+  "checks": [
+    {
+      "id": "k3-s03-l04-c1",
+      "prompt": "Say: 'Tell me two things we can do to take care of the place where we live. What does each one help?'",
+      "lookFor": "Two real actions, each joined to the land, water, air or a living thing, such as 'Turn off the tap. It saves water.'",
+      "ifNotYet": "Pick one action and do it every day for a week, saying each time what it helps. Then ask for a second one.",
+      "standards": ["K-ESS3-3"],
+      "milestone": "Shares ways to be gentler on the place where they live."
+    },
+    {
+      "id": "k3-s03-l04-c2",
+      "prompt": "Say: 'Grandpa leaves the tap running while he brushes. How could you tell him or show him a better way?'",
+      "lookFor": "Tells, shows or draws it: turn the tap off while you brush, with a reason.",
+      "ifNotYet": "Catch the water in a bowl again and count the cups with someone else in the family. Let your child be the one who explains.",
+      "standards": ["K-ESS3-3"],
+      "milestone": "Shares ways to be gentler on the place where they live."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-s03-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Taking care of our place",
+        "instructions_parent": "Read each one aloud. For number 4, ask 'What does that help?' and write the answer under the drawing. Then do the thing in the drawing together this week.",
+        "items": [
+          { "type": "oral", "text": "Tell me one way to save water." },
+          { "type": "oral", "text": "How do people help the baby turtles find the sea? Why does that work?" },
+          { "type": "problem", "text": "Someone is brushing their teeth at each sink. Circle the one that saves water: A or B.", "answer": "none", "visual": { "kind": "figure", "width": 6, "height": 1.55, "shapes": [
+            { "poly": [0.6, 0.75, 2.4, 0.75, 2.05, 0.3, 0.95, 0.3], "fill": "light" }, { "rect": [0.75, 0.75, 0.16, 0.6], "fill": "stone" }, { "rect": [0.75, 1.25, 0.75, 0.16], "fill": "stone" }, { "rect": [1.34, 1.1, 0.16, 0.15], "fill": "stone" }, { "rect": [1.36, 0.5, 0.12, 0.6], "fill": "#5aa7e0", "stroke": "none" }, { "text": "A", "at": [1.5, 0.04], "size": 16, "bold": true, "align": "center" },
+            { "poly": [3.6, 0.75, 5.4, 0.75, 5.05, 0.3, 3.95, 0.3], "fill": "light" }, { "rect": [3.75, 0.75, 0.16, 0.6], "fill": "stone" }, { "rect": [3.75, 1.25, 0.75, 0.16], "fill": "stone" }, { "rect": [4.34, 1.1, 0.16, 0.15], "fill": "stone" }, { "text": "B", "at": [4.5, 0.04], "size": 16, "bold": true, "align": "center" } ] } },
+          { "type": "problem", "text": "Draw yourself doing something good for the land, the water, the air or a living thing near your home.", "answer": "space", "space": 2.0 },
+          { "type": "oral", "text": "Leo has an empty shoebox. He was going to throw it away. Tell him two other things that he could do with it." }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 5,
+    "screens": [
+      { "type": "show", "say": "We share our place with plants, animals and other people. We can take care of it.", "show": [{ "picture": "tree" }, { "picture": "bird" }, { "picture": "water" }] },
+      {
+        "type": "choose",
+        "say": "You are brushing your teeth. What should the tap do while you brush?",
+        "options": [{ "text": "run fast" }, { "text": "run slowly" }, { "text": "be off" }],
+        "answer": 2,
+        "hints": ["Do you need the water while you brush?", "Which one wastes no water at all?"]
+      },
+      {
+        "type": "choose",
+        "say": "You have an empty box. What could you do first, before you throw it out?",
+        "options": [{ "text": "use it again" }, { "text": "leave it in the park" }],
+        "answer": 0,
+        "hints": ["Could it be a toy garage or a bed for a teddy?", "One of these makes litter. Which one doesn't?"]
+      },
+      {
+        "type": "sort",
+        "say": "Which ones take care of our place? Which ones don't?",
+        "bins": [{ "text": "Takes care" }, { "text": "Doesn't" }],
+        "items": [
+          { "text": "plant a tree", "bin": 0 },
+          { "text": "drop litter", "bin": 1 },
+          { "text": "turn off a light", "bin": 0 },
+          { "text": "leave the tap on", "bin": 1 },
+          { "text": "give birds water", "bin": 0 }
+        ],
+        "hints": ["Would a bird or a tree be glad about it?", "Does it help, or does it waste something?"]
+      },
+      {
+        "type": "choose",
+        "say": "Baby sea turtles crawl to the brightest place to find the sea. How can people at the beach help at night?",
+        "options": [{ "text": "shine a big light" }, { "text": "turn off their lights" }],
+        "answer": 1,
+        "hints": ["Would a house light mix the turtles up?", "The sea should be the brightest thing. What about the house?"]
+      },
+      {
+        "type": "choose",
+        "say": "The library is very close. Which way of getting there is gentlest on the air?",
+        "options": [{ "picture": "walk" }, { "picture": "car" }, { "picture": "truck" }],
+        "answer": 0,
+        "hints": ["Which ones have an engine that burns gas?", "Feet don't make smoke. Which one uses feet?"]
+      },
+      {
+        "type": "choose",
+        "say": "You found a good way to save water. How can more people learn to do it?",
+        "options": [{ "text": "keep it a secret" }, { "text": "make a sign and tell them" }],
+        "answer": 1,
+        "hints": ["Can people do it if they don't know about it?", "Who could you tell? What could you draw?"]
+      },
+      { "type": "done", "say": "Our place is lucky to have you!", "offscreen": "Do one kind thing for a plant or an animal before supper." }
+    ]
+  }
+}

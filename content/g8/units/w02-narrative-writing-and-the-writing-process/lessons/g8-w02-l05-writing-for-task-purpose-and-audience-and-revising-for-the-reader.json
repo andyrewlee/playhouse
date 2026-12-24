@@ -1,0 +1,195 @@
+{
+  "id": "g8-w02-l05",
+  "order": 5,
+  "title": "Writing for task, purpose and audience, and revising for the reader",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.8.4", "W.8.5"],
+  "objective": "Your child produces clear, coherent writing whose development, organization and style fit the task, purpose and audience, and names those choices on a TAPS card before writing. With feedback from a writing partner, your child judges how well the unit story does its job for its reader, revises with add, cut, move and swap, rewrites a scene with a new approach and edits one pass at a time, including shifts in verb voice and mood.",
+  "objectiveChild": "I can shape my writing for its task, purpose and audience, use feedback to check how well it works for my reader, revise and rewrite it, and edit it one pass at a time.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A text message on a phone",
+    "A recipe card or the back of a food box",
+    "A school newsletter, a bill or a letter",
+    "An index card for a TAPS card",
+    "An index card for an editing checklist",
+    "A writing partner",
+    "The unit story draft",
+    "Scissors",
+    "Tape",
+    "Sticky notes in three colors",
+    "2 colored pencils",
+    "A ruler",
+    "Slips of paper",
+    "A bowl",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "task", "meaning": "The kind of writing you are doing, such as a story, an email or a news brief."},
+    {"word": "audience", "meaning": "The specific person or people who will read the writing."},
+    {"word": "purpose", "meaning": "What the writing should do for its reader: inform them, persuade them, make them laugh or help them feel something."},
+    {"word": "style", "meaning": "How the writing sounds: formal or informal, and the voice, sentence length and word choice."},
+    {"word": "revising", "meaning": "Changing what the writing does for the reader: adding, cutting, moving or swapping ideas, details and scenes."},
+    {"word": "editing", "meaning": "Fixing how the writing follows the rules: capitals, sentences, verbs, punctuation and spelling."}
+  ],
+  "prerequisites": ["g8-w02-l04"],
+  "checks": [
+    {
+      "id": "g8-w02-l05-c1",
+      "prompt": "Say: 'Here are two writing jobs about the same event: you accidentally locked the family dog in the garage all afternoon. Job one: a note to your neighbor, who heard the barking and was worried. Job two: a funny story about it for your best friend. Fill in a TAPS card for each, then write the first four or five sentences of each.'",
+      "lookFor": "Note: task a note, audience the neighbor, purpose to explain, apologize and reassure, a polite, clear and fairly formal style; the facts in order, an apology and no slang. Story: task a narrative, audience a friend, purpose to make them laugh, an informal style; a hook and something funny right away. Each piece's development, organization and style fit its reader and purpose.",
+      "ifNotYet": "Fill in the two TAPS cards side by side together, one line at a time, then say the first sentence of each out loud before writing. Ask 'Would your neighbor want the funny details? Would your friend want an apology?' Try again the next day with a new pair of jobs.",
+      "standards": ["W.8.4"],
+      "milestone": "Produces writing whose development, organization and style fit two different tasks, purposes and audiences."
+    },
+    {
+      "id": "g8-w02-l05-c2",
+      "prompt": "After a writing partner hears the unit story and gives a praise, a question and a polish and says what they felt at the end, say: 'Compare what your reader felt with the purpose line on your TAPS card. Make three revisions aimed at that gap, rewrite one scene with a new approach and tell me which version you'll keep and why. Then edit one page with the checklist, one pass at a time.'",
+      "lookFor": "Three revisions in one color, each aimed at the reader (one answering the question, one the polish and one closing the gap with the purpose line); a scene rewritten in a genuinely different way; a choice with a reason about the reader; and an edited page with capitals, complete sentences, steady verb tense, voice and mood, dialogue punctuation and spelling fixed.",
+      "ifNotYet": "Work on one piece of feedback at a time over several days. Offer two possible new approaches for the rewrite and let your child choose. For editing, do one pass a day and say how many mistakes are hiding.",
+      "standards": ["W.8.5"],
+      "milestone": "Revises, rewrites and edits with a focus on purpose and audience, with only the guidance and support the standard expects."
+    },
+    {
+      "id": "g8-w02-l05-c3",
+      "prompt": "Write this on paper: 'on tuesday me and my sister helped at the community garden. The tomatoes were picked by us and we fill three baskets. Wear gloves, and you should wash your hands after, the gardener told us. It was a long hot day but we had fun.' Say: 'Edit it with the checklist, one pass at a time.'",
+      "lookFor": "'On Tuesday, my sister and I helped at the community garden. We picked the tomatoes and filled three baskets. \"Wear gloves, and wash your hands after,\" the gardener told us. It was a long, hot day, but we had fun.' Capitals on On and Tuesday; my sister and I; the shift in voice fixed (we picked); the tense fixed (filled); the shift in mood fixed (wash your hands); quotation marks around the gardener's words; commas between long and hot and before but.",
+      "ifNotYet": "Tell your child how many fixes are hiding: nine, counting each capital, each comma and the quotation marks as one. Do one checklist pass at a time, asking 'Who is doing the action?' and 'Is this a command or advice?' for the verbs. Try a new paragraph the next day.",
+      "standards": ["W.8.5"],
+      "milestone": "Edits a paragraph one pass at a time, including shifts in verb tense, voice and mood."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-w02-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Writing for task, purpose and audience, and revising for the reader",
+        "instructions_parent": "Your child works through the page and writes each answer on the lines. Read any item aloud if it helps. For item 10, have your child's unit story at hand; they write the new opening and the three changes on the lines.",
+        "items": [
+          {"type": "problem", "text": "What do development, organization and style each mean? Give one example of how each changes for a different reader.", "answer": "lines", "lines": 4},
+          {"type": "choice", "text": "Formal or informal? \"We respectfully request permission to use the community room on Saturday, May 3.\"", "choices": ["Formal", "Informal"]},
+          {"type": "problem", "text": "Rewrite in a formal style for a school principal: \"hey so the robotics club needs the gym friday, kinda urgent, thx\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Fill in the task, audience, purpose and style for this job: \"A message to a neighbor explaining that your family's bees swarmed into their maple tree and that a beekeeper is coming to collect them.\"", "answer": "none", "visual": {"kind": "table", "rows": [["Task", "                                                                       "], ["Audience", ""], ["Purpose", ""], ["Style", ""]], "header": false, "size": 15}},
+          {"type": "problem", "text": "A reader says, \"The ending was sweet, but I didn't believe the narrator was ever really scared.\" Name one revision move (add, cut, move or swap) and say exactly what you would do.", "answer": "lines", "lines": 3},
+          {"type": "choice", "text": "Revising or editing? \"Moving the flashback from the end of the story to the middle, so the reader understands the fear sooner.\"", "choices": ["Revising", "Editing"]},
+          {"type": "problem", "text": "Revising or editing? \"Changing 'the dog had been fed by Nkechi' to 'Nkechi fed the dog' because the paragraph is about what Nkechi does.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Fix the shift in mood: \"Turn off the oven, and then you should open the window.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Edit, one pass at a time: \"last saturday my cousin and me went to the riverside library. we was looking for a book about bees, the librarian were really helpful. Have you ever seen a hive, she asked.\"", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Rewrite the opening paragraph of your unit story for a completely different reader (a five-year-old, or the readers of a local newspaper), and list three changes to development, organization or style with a reason for each.", "answer": "lines", "lines": 7}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Do this game after the Day 1 lesson. Your child picks the opening that fits a formal reader, sorts formal from informal style, picks feedback about purpose and audience, sorts revising from editing, and fixes a shift in verb voice and a shift in mood.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Before you write, name the task, the audience, the purpose and the style. When you revise, ask: does this do its job for my reader?",
+        "show": {"text": "TAPS: Task. Audience. Purpose. Style."}
+      },
+      {
+        "type": "choose",
+        "say": "Which opening fits an email to the town council asking to hold a bee safety talk in the park?",
+        "options": [
+          {"text": "Dear Council Members, I am writing to request permission to hold a free bee safety talk in Maple Park on Saturday, June 14."},
+          {"text": "OMG so bees are actually super chill, can we do a talk about it?? lmk"},
+          {"text": "Once upon a time, there was a swarm of bees in my grandmother's plum tree."}
+        ],
+        "answer": 0,
+        "hints": [
+          "The council is a formal audience, and the purpose is to make a request. Which opening does both?",
+          "Which opening greets the readers politely and says exactly what is being asked, where and when?"
+        ],
+        "praise": "Yes. A polite greeting and the request first, with the place and date, fit a formal reader and a clear purpose."
+      },
+      {
+        "type": "sort",
+        "say": "Formal or informal? Sort each sentence by its style.",
+        "bins": [{"text": "Formal"}, {"text": "Informal"}],
+        "items": [
+          {"text": "Thank you for considering our request.", "bin": 0},
+          {"text": "Please let me know if you have any questions.", "bin": 0},
+          {"text": "I am writing to apologize for the noise on Saturday.", "bin": 0},
+          {"text": "You will NOT believe what my dog did.", "bin": 1},
+          {"text": "Honestly, the whole thing was a mess.", "bin": 1},
+          {"text": "Text me when you get this!", "bin": 1}
+        ],
+        "hints": [
+          "Formal writing is polite and careful, the way you would write to a principal. Informal writing sounds like talking to a friend.",
+          "Look for capital letters used for shouting, words like honestly, and exclamation points. Those usually mean informal."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which feedback focuses on how well the story does its job for its reader?",
+        "options": [
+          {"text": "You forgot a comma in the second paragraph."},
+          {"text": "You said this was a funny story, but I only laughed once, at the melting cones."},
+          {"text": "I like the font you used."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Which feedback talks about the purpose of the story and how the reader felt?",
+          "Two of these are about how the story looks or follows the rules. Which one is about what it does for the reader?"
+        ],
+        "praise": "Right. That feedback compares the purpose with what the reader felt, which tells the writer exactly where to revise."
+      },
+      {
+        "type": "sort",
+        "say": "Is each change revising or editing?",
+        "bins": [{"text": "Revising"}, {"text": "Editing"}],
+        "items": [
+          {"text": "Cutting a scene the reader doesn't need", "bin": 0},
+          {"text": "Rewriting the opening to start in the middle of the action", "bin": 0},
+          {"text": "Adding a flashback so the reader understands the fear", "bin": 0},
+          {"text": "Capitalizing the name of a street", "bin": 1},
+          {"text": "Adding a question mark inside quotation marks", "bin": 1},
+          {"text": "Fixing the spelling of separate", "bin": 1}
+        ],
+        "hints": [
+          "Revising changes what the writing does for the reader. Editing fixes how it follows the rules.",
+          "Does the change add, cut, move or swap ideas and scenes? Or does it fix capitals, punctuation or spelling?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "This sentence switches who is doing the action: 'Kai shook the branch, and the box was filled by the bees.' Which fix keeps it steady?",
+        "options": [
+          {"text": "The branch was shaken, and the bees filled the box by Kai."},
+          {"text": "Kai shook the branch, and the box was being filled."},
+          {"text": "Kai shook the branch, and the bees filled the box."}
+        ],
+        "answer": 2,
+        "hints": [
+          "In the first part, Kai does the action. In the fix, who should do the action in the second part?",
+          "Which option has someone doing each action, instead of something having an action done to it?"
+        ],
+        "praise": "Yes. Kai shook and the bees filled: someone is doing each action, so the sentence stays steady and fast."
+      },
+      {
+        "type": "choose",
+        "say": "This sentence starts as a command and switches to advice: 'Stand still, and you should not swat.' Which fix keeps it steady?",
+        "options": [
+          {"text": "Stand still, and you shouldn't be swatting."},
+          {"text": "You stand still, and don't you swat?"},
+          {"text": "Stand still, and don't swat."}
+        ],
+        "answer": 2,
+        "hints": [
+          "The sentence starts with a command: Stand still. What should the second part be?",
+          "Which option gives two commands in a row?"
+        ],
+        "praise": "Right. Two commands, stand still and don't swat, keep the mood steady."
+      },
+      {
+        "type": "done",
+        "say": "You revised for your reader like a real writer!",
+        "offscreen": "Read your purpose line to a grown-up, then read them the scene you rewrote, and ask what they felt."
+      }
+    ]
+  }
+}

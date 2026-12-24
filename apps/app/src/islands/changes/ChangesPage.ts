@@ -1,0 +1,231 @@
+/**
+ * Changes: everything made different for the kid in use, newest first, who made it, and the way
+ * back. The course itself never changes, so any of it can be put back at any time.
+ */
+import { Change, type Change as ChangeValue } from "@playhouse/family/api"
+import { Badge } from "@playhouse/uicontext/Badge"
+import { Button, ButtonLink } from "@playhouse/uicontext/Button"
+import { Callout } from "@playhouse/uicontext/Callout"
+import { EmptyState } from "@playhouse/uicontext/EmptyState"
+import { PageHeader } from "@playhouse/uicontext/PageHeader"
+import { SkeletonList } from "@playhouse/uicontext/Skeleton"
+import { color, font, space, weight } from "@playhouse/uicontext/tokens.stylex"
+import * as stylex from "@stylexjs/stylex"
+import { Effect, Layer, Schema } from "effect"
+import { Command, Component, UiSchema } from "effect/ui"
+import { Html } from "effect/ui/html"
+import { Account, accountLayer, accountNow, showVersion } from "../../account/Account"
+import { FamilyClient, wordsFor } from "../../account/Client"
+import { ps } from "../../components/parentStyles"
+import { signInHref } from "../../shell/Sidebar"
+import { sx } from "../sx"
+
+export const ChangesMessage = UiSchema.TaggedEnum({
+	Loaded: { changes: Schema.Array(Change) },
+	Failed: { words: Schema.String },
+	ClickedUndo: {},
+	ClickedRevert: { id: Schema.String },
+	ClickedRetry: {},
+})
+type ChangesMessage = typeof ChangesMessage.Type
+
+export const ChangesEvents = UiSchema.TaggedEnum({ RequestedPage: { path: Schema.String } })
+
+const answered = <E, R>(effect: Effect.Effect<ReadonlyArray<ChangeValue>, E, R>) =>
+	effect.pipe(
+		Effect.map((changes) => ChangesMessage.Loaded({ changes })),
+		Effect.catch((error) => Effect.succeed(ChangesMessage.Failed({ words: wordsFor(error) }))),
+	)
+
+const kidArg = { kid: Schema.String }
+
+export class LoadChanges extends Command.Service<LoadChanges>()("changes/Load", {
+	success: ChangesMessage,
+}) {
+	static readonly layer = this.toLayer(() =>
+		answered(
+			Effect.gen(function* () {
+				const account = accountNow()
+				if (account._tag === "SignedOut" || account.device.kid === null) return []
+				const client = yield* FamilyClient
+				return yield* client.changes({ params: { kid: account.device.kid } })
+			}),
+		).pipe(Effect.provide(accountLayer)),
+	)
+}
+
+/** Takes back the last change, then lays out the course again as it now is. */
+export class Undo extends Command.Service<Undo>()("changes/Undo", {
+	args: kidArg,
+	success: ChangesMessage,
+}) {
+	static readonly layer = this.toLayer(({ kid }) =>
+		answered(
+			Effect.flatMap(FamilyClient, (client) => client.undo({ params: { kid } })).pipe(
+				Effect.tap(() => showVersion),
+			),
+		).pipe(Effect.provide(accountLayer)),
+	)
+}
+
+/** Puts one lesson, unit or level back as the course has it. */
+export class Revert extends Command.Service<Revert>()("changes/Revert", {
+	args: { ...kidArg, id: Schema.String },
+	success: ChangesMessage,
+}) {
+	static readonly layer = this.toLayer(({ kid, id }) =>
+		answered(
+			Effect.flatMap(FamilyClient, (client) =>
+				client.revert({ params: { kid }, payload: { id } }),
+			).pipe(Effect.tap(() => showVersion)),
+		).pipe(Effect.provide(accountLayer)),
+	)
+}
+
+const styles = stylex.create({
+	list: {
+		display: "grid",
+		gap: space.md,
+		marginBlockStart: space.xl,
+		listStyle: "none",
+		padding: 0,
+	},
+	row: { display: "flex", flexWrap: "wrap", alignItems: "center", gap: space.lg },
+	words: { flexGrow: 1, flexShrink: 1, flexBasis: 280, minInlineSize: 0, display: "grid", gap: 2 },
+	title: {
+		fontSize: font.base,
+		fontWeight: weight.semibold,
+		color: color.fg,
+		textDecorationLine: { default: "none", ":hover": "underline" },
+		textUnderlineOffset: "0.2em",
+		overflowWrap: "anywhere",
+	},
+	what: { fontSize: font.base, overflowWrap: "anywhere" },
+	meta: { fontSize: font.meta, color: color.muted },
+	note: { marginBlockStart: space.xl },
+})
+
+const hrefFor = ({ kind, id }: ChangeValue) => `#/${kind}/${encodeURIComponent(id)}`
+
+export const ChangesPageNoDeps = Html.component({
+	name: "ChangesPage",
+	props: Schema.Struct({}),
+	model: Schema.Struct({
+		changes: Schema.NullOr(Schema.Array(Change)),
+		busy: Schema.Boolean,
+		failed: Schema.NullOr(Schema.String),
+	}),
+	message: ChangesMessage,
+	events: ChangesEvents,
+	reads: { account: Account },
+}).make({
+	init: ($) => $.set({ changes: null, busy: false, failed: null }).run(LoadChanges.make({})),
+	update: {
+		Loaded: (_, { changes }) => ({ changes, busy: false, failed: null }),
+		Failed: ($, { words }) => ({ ...$.model, busy: false, failed: words }),
+		ClickedRetry: ($) => $.set({ ...$.model, failed: null }).run(LoadChanges.make({})),
+		ClickedUndo: ($) => {
+			const { account } = $.reads
+			return account._tag === "SignedIn" && account.device.kid !== null && !$.model.busy
+				? $.set({ ...$.model, busy: true }).run(Undo.make({ kid: account.device.kid }))
+				: $.model
+		},
+		ClickedRevert: ($, { id }) => {
+			const { account } = $.reads
+			return account._tag === "SignedIn" && account.device.kid !== null && !$.model.busy
+				? $.set({ ...$.model, busy: true }).run(Revert.make({ kid: account.device.kid, id }))
+				: $.model
+		},
+	},
+	view: (h, model) => {
+		const { account } = h.reads
+		const kid =
+			account._tag === "SignedIn"
+				? account.device.family.kids.find((k) => k.id === account.device.kid)
+				: undefined
+		if (!kid)
+			return sx(h.div, undefined, ps.page).children(
+				PageHeader(h, { title: "Changes" }),
+				EmptyState(h, {
+					title: "Nothing is personalized yet",
+					hint: "Sign in, add a kid and connect your agent. What it changes for them is listed here, and you can put any of it back.",
+					actions:
+						account._tag === "SignedIn"
+							? ButtonLink(h, "#/kids", { tone: "primary" }).children("Add a kid")
+							: account.reachable
+								? ButtonLink(h, signInHref("changes"), { tone: "primary" }).children("Sign in")
+								: undefined,
+				}),
+			)
+		const changes = model.changes
+		return sx(h.div, undefined, ps.page).children(
+			PageHeader(h, {
+				title: "Changes",
+				description: `What was changed for ${kid.name}, newest first. The course itself never changes, so you can put any of it back.`,
+				actions:
+					changes !== null && changes.length > 0
+						? Button(h, {})
+								.disabled(model.busy)
+								.on("click", ChangesMessage.ClickedUndo())
+								.children("Undo last change")
+						: undefined,
+			}),
+			model.failed !== null &&
+				Callout(h, { tone: "danger", style: styles.note }, [
+					model.failed,
+					" ",
+					Button(h, { size: "sm" })
+						.on("click", ChangesMessage.ClickedRetry())
+						.children("Try again"),
+				]),
+			changes === null
+				? model.failed === null &&
+						SkeletonList(h, { label: "Loading changes", shape: "rows", count: 4 })
+				: changes.length === 0
+					? EmptyState(h, {
+							title: `Nothing is personalized for ${kid.name} yet`,
+							hint: `Ask your agent for something, such as “Make ${kid.name}'s next math lesson about dinosaurs.”`,
+							actions: ButtonLink(h, "#/connect", { tone: "primary" }).children(
+								"Connect your agent",
+							),
+						})
+					: sx(h.ul, undefined, styles.list).children(
+							changes.map((change, i) =>
+								sx(h.li, undefined, ps.card, styles.row)
+									.key(`${change.at}:${i}`)
+									.children(
+										sx(h.div, undefined, styles.words).children(
+											sx(h.a, undefined, styles.title)
+												.attr("href", hrefFor(change))
+												.children(change.title),
+											sx(h.span, undefined, styles.what).children(change.summary),
+											sx(h.span, undefined, styles.meta).children(
+												[
+													change.by,
+													new Date(change.at).toLocaleString(undefined, {
+														dateStyle: "medium",
+														timeStyle: "short",
+													}),
+												]
+													.filter(Boolean)
+													.join(" · "),
+											),
+										),
+										change.kind !== "lesson" &&
+											Badge(h, {}).children(change.kind === "unit" ? "Unit" : "Level"),
+										change.stands &&
+											Button(h, { size: "sm" })
+												.attr("aria-label", `Put back ${change.title}`)
+												.disabled(model.busy)
+												.on("click", ChangesMessage.ClickedRevert({ id: change.id }))
+												.children("Put back"),
+									),
+							),
+						),
+		)
+	},
+})
+
+export const ChangesPage = ChangesPageNoDeps.pipe(
+	Component.provide(Layer.mergeAll(LoadChanges.layer, Undo.layer, Revert.layer)),
+)

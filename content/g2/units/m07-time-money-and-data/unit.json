@@ -1,0 +1,110 @@
+{
+  "id": "g2-m07",
+  "number": 7,
+  "title": "Time, money and data",
+  "theme": "Tell time to five minutes with a.m. and p.m., count coins and bills to solve money stories, and show data on line plots, picture graphs and bar graphs.",
+  "lessons": ["g2-m07-l01", "g2-m07-l02", "g2-m07-l03", "g2-m07-l04", "g2-m07-l05", "g2-m07-l06", "g2-m07-l07"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g2-m07-check-01",
+      "prompt": "Set the paper clock to 8:35 (long hand on 7, short hand past halfway from 8 to 9). Say: 'What time is it? Write it like a digital clock.'",
+      "lookFor": "8:35, with the hour read from the short hand and the minutes counted by 5s.",
+      "ifNotYet": "Revisit g2-m07-l01. Play Count Around the Clock and Time Match for a week, a few minutes most days, then ask this item again on a new day.",
+      "standards": ["2.MD.C.7"],
+      "lessons": ["g2-m07-l01"]
+    },
+    {
+      "id": "g2-m07-check-02",
+      "prompt": "Put out 2 quarters, 1 dime, 2 nickels and 4 pennies, mixed up. Say: 'How much money is this? Write it.'",
+      "lookFor": "74¢, counted from the quarters (25, 50, 60, 65, 70, 71, 72, 73, 74) and written with ¢ after the number.",
+      "ifNotYet": "Revisit g2-m07-l03. Play Coin Cups for a week, sorting before counting, then ask again on a new day.",
+      "standards": ["2.MD.C.8"],
+      "lessons": ["g2-m07-l03"]
+    },
+    {
+      "id": "g2-m07-check-03",
+      "prompt": "Hand over 6 crayons or pencils and a ruler. Say: 'Measure each to the nearest inch and show the lengths on a line plot.'",
+      "lookFor": "Each length measured from 0 to the nearest inch, a line with evenly spaced whole numbers and the unit, and one X per crayon (6 in all).",
+      "ifNotYet": "Revisit g2-m07-l05. Play Line Plot Builder with sticky notes for a week, then ask again with new things to measure.",
+      "standards": ["2.MD.D.9"],
+      "lessons": ["g2-m07-l05"]
+    },
+    {
+      "id": "g2-m07-check-04",
+      "prompt": "Say: 'Here is some data: favorite color, red 3, blue 6, green 4, purple 5. Draw a bar graph of it.'",
+      "lookFor": "A title, a scale from 0 counting by ones, four labeled bars of the same width stopping at 3, 6, 4 and 5.",
+      "ifNotYet": "Revisit g2-m07-l06. Build bar graphs with sticky notes on a grid for a week before drawing them, then ask again.",
+      "standards": ["2.MD.D.10"],
+      "lessons": ["g2-m07-l06"]
+    },
+    {
+      "id": "g2-m07-check-05",
+      "prompt": "Say: 'We eat dinner at twenty past six. Write the time with a.m. or p.m. Then show it on the paper clock.'",
+      "lookFor": "6:20 p.m.; long hand on 4, short hand a little past 6.",
+      "ifNotYet": "Revisit g2-m07-l02. Play Day Line with your own family's times for a week, then ask again.",
+      "standards": ["2.MD.C.7"],
+      "lessons": ["g2-m07-l01", "g2-m07-l02"]
+    },
+    {
+      "id": "g2-m07-check-06",
+      "prompt": "Say: 'You have $1. You buy a muffin for 65¢. How much change do you get?'",
+      "lookFor": "35¢, by counting up from 65 to 100 or by 100 - 65, written with ¢.",
+      "ifNotYet": "Revisit g2-m07-l04. Play Shopkeeper Change with prices that end in 0 first, for a week, then ask again.",
+      "standards": ["2.MD.C.8"],
+      "lessons": ["g2-m07-l04"]
+    },
+    {
+      "id": "g2-m07-check-07",
+      "prompt": "Draw a bar graph: dogs 8, cats 5, fish 3, birds 6. Say: 'How many more dogs than cats? How many pets in all?'",
+      "lookFor": "3 more (8 - 5 = ? or 5 + ? = 8), and 22 in all.",
+      "ifNotYet": "Revisit g2-m07-l07. Play Line Up the Tops for a week, writing the number at the top of each bar before solving, then ask again.",
+      "standards": ["2.MD.D.10"],
+      "lessons": ["g2-m07-l07"]
+    },
+    {
+      "id": "g2-m07-check-08",
+      "prompt": "Draw a line plot of leaf lengths in centimeters: 2 X's above 5, 4 X's above 6, 1 X above 7 and 2 X's above 8. Say: 'How many leaves were measured? Which length came up most? How much longer is the longest leaf than the shortest?'",
+      "lookFor": "9 leaves; 6 centimeters; 3 centimeters longer.",
+      "ifNotYet": "Revisit g2-m07-l05. Read line plots together for a week, touching each X as you count, then ask again.",
+      "standards": ["2.MD.D.9"],
+      "lessons": ["g2-m07-l05"]
+    },
+    {
+      "id": "g2-m07-check-09",
+      "prompt": "Say: 'A book costs $7. Jo pays with a $10 bill. How much change does Jo get? Write it with the right sign.'",
+      "lookFor": "$3, with the $ in front of the number.",
+      "ifNotYet": "Revisit g2-m07-l04. Play Dollar Store Budget with the paper bills for a week, then ask again.",
+      "standards": ["2.MD.C.8"],
+      "lessons": ["g2-m07-l04"]
+    },
+    {
+      "id": "g2-m07-check-10",
+      "prompt": "Draw a bar graph with two bars: apples 9 and pears with no bar. Say: '17 children chose apples or pears. How tall should the pear bar be?'",
+      "lookFor": "8, from 9 + ? = 17 or 17 - 9 = ?, and the bar drawn to 8.",
+      "ifNotYet": "Revisit g2-m07-l07. Act out take-apart graphs with blocks: split the total into two piles and count the missing pile. Then ask again.",
+      "standards": ["2.MD.D.10"],
+      "lessons": ["g2-m07-l07"]
+    },
+    {
+      "id": "g2-m07-check-m1",
+      "prompt": "Say: 'The bakery opens at 7:45 a.m. Show that time on the paper clock. When it opens, you buy a roll for 40¢ and a juice for 35¢. How much do you spend?'",
+      "lookFor": "Long hand on 9 and short hand almost at 8; 75¢. Does your child keep the time and money units straight (a.m. for the time, ¢ for the money)?",
+      "ifNotYet": "Revisit g2-m07-l02 and g2-m07-l04. Tell one short story a day that has a time and a price in it, and ask for both answers with their units. Try the item again in a week.",
+      "standards": ["2.MD.C.7", "2.MD.C.8"],
+      "lessons": ["g2-m07-l02", "g2-m07-l04"]
+    },
+    {
+      "id": "g2-m07-check-m2",
+      "prompt": "Say: 'Measure 5 spoons to the nearest inch and make a line plot. Then use your line plot to draw a bar graph with one bar for each length.'",
+      "lookFor": "A correct line plot, and a bar graph whose bars match the number of X's above each length, with a scale from 0 counting by ones. Does your child see that both show the same data?",
+      "ifNotYet": "Revisit g2-m07-l05 and g2-m07-l06. Make one line plot and turn it into a bar graph together, bar by bar, then try the item again on a new day.",
+      "standards": ["2.MD.D.9", "2.MD.D.10"],
+      "lessons": ["g2-m07-l05", "g2-m07-l06"]
+    }
+  ]
+}

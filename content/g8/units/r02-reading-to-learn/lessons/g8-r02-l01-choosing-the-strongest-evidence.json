@@ -1,0 +1,172 @@
+{
+  "id": "g8-r02-l01",
+  "order": 1,
+  "title": "Choosing the strongest evidence",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.8.1", "RI.8.10"],
+  "objective": "Your child reads an article about the 1908 Tunguska explosion and tells what it says outright from what it only suggests. They rank several pieces of evidence and cite the evidence that most strongly supports each point, explaining what makes it stronger than the rest, and read long sections of a grade 8 science article aloud on their own.",
+  "objectiveChild": "I can cite the evidence that most strongly supports what a text says and what I infer from it, and explain why it is stronger than other evidence.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The article The Blast in the Forest, printed in large type",
+    "A cookie or cracker in its package",
+    "A mug",
+    "Highlighters in two colors",
+    "Index cards",
+    "Sticky notes",
+    "A staircase, or four steps drawn on paper",
+    "A red pencil",
+    "A pencil",
+    "A newspaper or news magazine"
+  ],
+  "vocabulary": [
+    {"word": "explicit", "meaning": "Stated outright in the text, so you can point to the words."},
+    {"word": "inference", "meaning": "A conclusion you work out by putting clues from the text together with what you know."},
+    {"word": "strongest evidence", "meaning": "The quote that proves a point best, because it fits that point and rules out other explanations."},
+    {"word": "airburst", "meaning": "An explosion of a space rock in the air, before it reaches the ground."},
+    {"word": "seismograph", "meaning": "An instrument that records shaking in the ground."},
+    {"word": "expedition", "meaning": "A trip made by a group of people for a purpose, such as to explore or study a place."}
+  ],
+  "prerequisites": ["g7-r02-l01"],
+  "checks": [
+    {
+      "id": "g8-r02-l01-c1",
+      "prompt": "Ask: 'What is the strongest evidence that the object exploded in the air instead of hitting the ground? Why is it stronger than the fireball or the missing crater?'",
+      "lookFor": "Your child quotes that \"at the very center, many trees were still standing\" with their branches torn away, and explains that only a blast from directly above leaves trees standing but stripped. The fireball shows only that something came from the sky; the missing crater could have other explanations, such as a crater hidden by a marsh.",
+      "ifNotYet": "Put the three quotes on the evidence ladder and ask of each 'Could this fit a different story, like a rock crashing into the ground?' Move down any card that could.",
+      "standards": ["RI.8.1"],
+      "milestone": "Cites the evidence that most strongly supports an inference and explains why it is strongest."
+    },
+    {
+      "id": "g8-r02-l01-c2",
+      "prompt": "Ask: 'The article never says Kulik was wrong. What can you infer, and which evidence most strongly supports it?'",
+      "lookFor": "Kulik was wrong that a meteorite crashed and left metal to mine. He expected \"a huge crater\" and metal \"worth mining,\" but \"There was no crater\" and \"he never found a large piece of meteorite.\" Your child separates what is stated from what they inferred.",
+      "ifNotYet": "Ask 'What did Kulik expect? Put your finger on it. What did he find? Put your finger on that.' Then ask what the two sentences show together.",
+      "standards": ["RI.8.1"],
+      "milestone": "Draws an inference the text does not state and cites the evidence that supports it most strongly."
+    },
+    {
+      "id": "g8-r02-l01-c3",
+      "prompt": "Ask your child to read An explosion in the air aloud on their own, then explain each paragraph.",
+      "lookFor": "Reads it with help on no more than two or three words, and explains that a space rock probably burst in the air, knocking trees outward and stripping the ones below, leaving no crater, and that scientists still disagree about whether it was an asteroid or a comet.",
+      "standards": ["RI.8.10"],
+      "ifNotYet": "Take turns reading paragraphs of a science article every day this week, with your child explaining each one before you go on.",
+      "milestone": "Reads and understands a grade 8 science article independently."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-r02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Choosing the strongest evidence",
+        "instructions_parent": "Reread the article, with your child reading the first two sections aloud on their own. Then read each question aloud and let your child answer in writing on the page. For questions marked with a star, quote the text word for word.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "When and where did the explosion happen? Is that stated outright or inferred?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "★ What happened to the man at Vanavara? Quote the text.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "★ What did Kulik expect to find? Quote the text.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The article never says that Kulik was disappointed. Infer it, and quote the evidence that most strongly supports your inference.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "★ Kwame says \"a ball of fire streak across the sky\" is the best proof that the explosion was enormous. Give a stronger quote and explain why it beats Kwame's.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Darius thinks the article only hints at why there was no crater. Is Darius right? Quote the text.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "★ Yuki is writing a museum label that says the object came from space, not from Earth. Which sentence should Yuki quote as proof? Explain your choice.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Rank these from strongest to weakest as evidence that scientists are not completely sure what the object was: \"Scientists still debate some details\"; \"Others think it was an icy comet\"; \"Most scientists today think that a space rock\". Explain your ranking.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Infer why the author includes the 2013 Chelyabinsk event. Give the evidence that most strongly supports your inference.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Your neighbor Mrs. Okafor calls Tunguska \"just a strange old story.\" Write her a paragraph that answers: \"Was the Tunguska event dangerous, or just strange?\" Use the two strongest pieces of evidence you can find, from two different sections, and explain why each is strong.", "answer": "lines", "lines": 5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read The Blast in the Forest together before this game. Your child tells what the article says outright from what it suggests, and picks the evidence that most strongly supports each inference.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "True evidence isn't always strong evidence. Today you'll pick the quote that proves a point best.",
+        "show": {"text": "Which evidence proves it best?"}
+      },
+      {
+        "type": "sort",
+        "say": "Does the article state this outright, or do you have to infer it?",
+        "bins": [{"text": "Stated outright"}, {"text": "Inferred"}],
+        "items": [
+          {"text": "There was no crater.", "bin": 0},
+          {"text": "Trees were knocked flat over more than 2,000 square kilometers.", "bin": 0},
+          {"text": "Kulik was wrong about what happened.", "bin": 1},
+          {"text": "Kulik was disappointed by what he found.", "bin": 1}
+        ],
+        "hints": [
+          "For each one, try to put your finger on a sentence that says it.",
+          "Does the article ever use the words wrong or disappointed about Kulik?"
+        ],
+        "praise": "Yes. You can point to the first two. The last two you worked out from clues."
+      },
+      {
+        "type": "choose",
+        "say": "Which evidence most strongly supports the idea that the object exploded in the air?",
+        "options": [
+          {"text": "People saw a ball of fire streak across the sky."},
+          {"text": "Kulik believed a giant iron meteorite had crashed there."},
+          {"text": "At the very center, trees were still standing, with their branches torn away."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which one could only happen if the blast came from directly above?",
+          "A fireball shows something came from the sky, but not where it exploded. What about the trees?"
+        ],
+        "praise": "Exactly. Standing, stripped trees mean the blast hit them from straight above."
+      },
+      {
+        "type": "choose",
+        "say": "Which evidence most strongly shows how powerful the explosion was?",
+        "options": [
+          {"text": "Several witnesses said it was brighter than the sun."},
+          {"text": "About 80 million trees were knocked flat."},
+          {"text": "Seismographs in Russia registered shaking in the ground."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Which one measures the actual damage the blast did?",
+          "Brightness and shaking show something happened. Which one shows how much it destroyed?"
+        ],
+        "praise": "Right. A measured count of damage is stronger than how bright something looked."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence most strongly shows that scientists are not certain what the object was?",
+        "options": [
+          {"text": "Scientists still debate some details."},
+          {"text": "This kind of event is called an airburst."},
+          {"text": "No human deaths were ever confirmed."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Which sentence talks about scientists disagreeing?",
+          "Look at the start of the last paragraph of An explosion in the air."
+        ],
+        "praise": "Yes. It says outright that scientists still argue."
+      },
+      {
+        "type": "order",
+        "say": "Put these in order, from the strongest evidence that the object came from space to the weakest.",
+        "items": [
+          {"text": "Tiny melted spheres in the soil hold metals far more common in space rocks."},
+          {"text": "Witnesses saw a ball of fire streak across the sky."},
+          {"text": "Kulik believed a giant iron meteorite had crashed there."}
+        ],
+        "hints": [
+          "Which one is physical material scientists tested? Which is only what someone believed?",
+          "Strongest is something measured, then something seen, then something only believed."
+        ],
+        "praise": "Great ranking. Tested material beats what people saw, and what people saw beats what one person believed."
+      },
+      {
+        "type": "done",
+        "say": "You chose evidence like a scientist: not just true, but strongest!",
+        "offscreen": "Tell your grown-up something you believe about your family, then give your single strongest piece of evidence for it."
+      }
+    ]
+  }
+}

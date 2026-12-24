@@ -1,0 +1,157 @@
+{
+  "id": "g8-m04-l03",
+  "order": 3,
+  "title": "Equations with fractions and decimals",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.EE.C.7.b", "MP6"],
+  "objective": "Your child solves linear equations whose coefficients are fractions or decimals, such as (1/2)x + 3 = (1/4)x + 5, (2/3)n − 1 = (1/2)n + 2, 0.6y + 1.5 = 0.2y + 3.1 and 1.25(k − 4) = 0.75k + 1. They either work with the fractions and decimals directly or multiply every term on both sides by a common denominator or a power of 10 to clear them, choose the cleaner path, and check with exact arithmetic.",
+  "objectiveChild": "I can solve an equation with fraction or decimal coefficients, by working with them or by clearing them first, and check my answer exactly.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A sheet of printer paper",
+    "Scissors",
+    "About 40 coins, buttons or dry beans",
+    "Index cards and a marker",
+    "Sticky notes",
+    "A pitcher or large jar",
+    "A 1-cup measure",
+    "Paper and a pencil",
+    "A calculator, for checking answers only"
+  ],
+  "vocabulary": [
+    {"word": "rational coefficient", "meaning": "A coefficient that can be written as a fraction, such as 1/2, −2/3, 0.6 or 1.25."},
+    {"word": "least common denominator", "meaning": "The smallest number that every denominator in the equation divides into evenly, such as 6 for halves and thirds."},
+    {"word": "clear the fractions", "meaning": "Multiply every term on both sides by a common denominator so that all the coefficients become whole numbers."},
+    {"word": "clear the decimals", "meaning": "Multiply every term on both sides by 10, 100 or 1,000 so that all the coefficients become whole numbers."},
+    {"word": "equivalent equation", "meaning": "An equation with exactly the same solution as the one you started with."}
+  ],
+  "prerequisites": ["g8-m04-l02", "g7-m06-l02"],
+  "checks": [
+    {
+      "id": "g8-m04-l03-c1",
+      "prompt": "Say: 'Solve (3/4)x − 2 = (1/2)x + 1. Tell me what you multiplied by and why.'",
+      "lookFor": "x = 12. Multiplying every term by 4 gives 3x − 8 = 2x + 4, so x = 12. Check: (3/4) × 12 − 2 = 9 − 2 = 7 and (1/2) × 12 + 1 = 6 + 1 = 7. Your child says 4 is the smallest number that both 4 and 2 divide into.",
+      "ifNotYet": "Write each term on its own sticky note and multiply each note by 4 out loud, including the 2 and the 1. Do one fraction equation a day for a week, clearing the fractions each time.",
+      "standards": ["8.EE.C.7.b"],
+      "milestone": "All checks right on one day, each checked with exact arithmetic."
+    },
+    {
+      "id": "g8-m04-l03-c2",
+      "prompt": "Say: 'Solve 1.2n + 0.6 = 0.4n + 3.8 and check it.'",
+      "lookFor": "n = 4. Either 0.8n = 3.2 directly, or multiply by 10 to get 12n + 6 = 4n + 38, so 8n = 32. Check: 1.2 × 4 + 0.6 = 5.4 and 0.4 × 4 + 3.8 = 5.4.",
+      "ifNotYet": "Multiply every term by 10 and say each new term out loud before writing it. Solve the whole-number equation, then check in the original decimals. Do one decimal equation a day for a week.",
+      "standards": ["8.EE.C.7.b"],
+      "milestone": "All checks right on one day, each checked with exact arithmetic."
+    },
+    {
+      "id": "g8-m04-l03-c3",
+      "prompt": "Say: 'Solve (n + 5)/3 = (n − 1)/2. Explain why you put parentheses in when you clear the fractions.'",
+      "lookFor": "n = 13. Multiplying both sides by 6 gives 2(n + 5) = 3(n − 1), so 2n + 10 = 3n − 3 and n = 13. Check: 18/3 = 6 and 12/2 = 6. Your child explains that the whole top of each fraction gets multiplied, not just its first term.",
+      "ifNotYet": "Rewrite each side as a fraction times a group: (1/3)(n + 5) = (1/2)(n − 1). Then multiply by 6 and distribute. Do one equation with a fraction bar over a sum a day for a week.",
+      "standards": ["8.EE.C.7.b", "MP6"],
+      "milestone": "All checks right on one day, each checked with exact arithmetic."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m04-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Equations with fractions and decimals",
+        "instructions_parent": "Your child writes an equation for each story, writes what they will multiply by (or that they'll keep the fractions or decimals), solves in the work space, writes the solution in the box and checks it exactly.",
+        "items": [
+          {"type": "problem", "text": "Aiyana spends a third of a gift card plus $2 in coins on a $6 book. How much was on the gift card?", "answer": "box", "box_width": 1.3, "work": 0.75},
+          {"type": "problem", "text": "Oluwaseun's water jug is 3/4 full. Sofía's jug is the same size and 1/2 full, until Sofía pours in 2 more cups. Now the jugs hold the same amount. How many cups does a full jug hold?", "answer": "box", "box_width": 1.3, "work": 0.75},
+          {"type": "problem", "text": "Farm stand A sells apples for $0.50 each plus $2.40 for a canvas bag. Farm stand B sells them for $0.30 each plus $3.20 for a basket. For how many apples do the two cost the same?", "answer": "box", "box_width": 1.3, "work": 0.75},
+          {"type": "problem", "text": "(2/5)m − 3 = (1/5)m + 1", "answer": "box", "box_width": 1.3, "work": 0.75},
+          {"type": "problem", "text": "1.5p − 4 = 0.5p + 2.5", "answer": "box", "box_width": 1.3, "work": 0.75},
+          {"type": "problem", "text": "(1/2)(w + 6) = (1/3)(w + 12)", "answer": "box", "box_width": 1.3, "work": 0.75},
+          {"type": "problem", "text": "0.4(t − 5) = 0.1t + 1", "answer": "box", "box_width": 1.3, "work": 0.75},
+          {"type": "problem", "text": "Dev and three friends share a box of donuts and split the price evenly after a $3 coupon. The next week, six friends share the same box and split its price plus a $1 tip evenly. Each person pays the same both weeks. What does the box cost?", "answer": "box", "box_width": 1.3, "work": 0.75},
+          {"type": "problem", "text": "−(2/3)a + 5 = (1/6)a − 5", "answer": "box", "box_width": 1.3, "work": 0.75},
+          {"type": "problem", "text": "2.5(2r − 1) = 3r + 0.5", "answer": "box", "box_width": 1.3, "work": 0.75}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Multiply every term on both sides by 4 to clear the fractions. Then solve as usual.", "show": [{"text": "(1/2)x + 3 = (1/4)x + 5"}, {"text": "2x + 12 = x + 20"}, {"text": "x = 8"}]},
+      {
+        "type": "choose",
+        "say": "What is the smallest number you can multiply every term by to clear the fractions in (2/3)n − 1 = (1/2)n + 2?",
+        "options": [{"text": "6"}, {"text": "5"}, {"text": "3"}, {"text": "2"}],
+        "answer": 0,
+        "hints": [
+          "The denominators are 3 and 2. The number has to divide evenly by both of them.",
+          "List the multiples of 3: 3, 6, 9. Which is the first one that 2 also divides into?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Multiply every term of (2/3)n − 1 = (1/2)n + 2 by 6. Which equation do you get?",
+        "options": [{"text": "4n − 1 = 3n + 2"}, {"text": "4n − 6 = 3n + 12"}, {"text": "4n − 6 = 3n + 2"}, {"text": "12n − 6 = 3n + 12"}],
+        "answer": 1,
+        "hints": [
+          "Every term gets multiplied, including the −1 and the 2. What is 6 times −1?",
+          "6 times 2/3 is 4, and 6 times 1/2 is 3. What are 6 times −1 and 6 times 2?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solve 0.6y + 1.5 = 0.2y + 3.1.",
+        "options": [{"text": "y = 4"}, {"text": "y = 0.4"}, {"text": "y = 1.6"}, {"text": "y = 6.4"}],
+        "answer": 0,
+        "hints": [
+          "Multiply every term by 10. What whole-number equation do you get?",
+          "6y + 15 = 2y + 31. Subtract 2y and 15 from both sides. What is 4y?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solve 1.25(k − 4) = 0.75k + 1.",
+        "options": [{"text": "k = 10"}, {"text": "k = 6"}, {"text": "k = 2.5"}, {"text": "k = 12"}],
+        "answer": 3,
+        "hints": [
+          "Distribute the 1.25 to both k and −4. What is 1.25 times 4?",
+          "1.25k − 5 = 0.75k + 1. Subtract 0.75k and add 5. What is 0.5k?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "You cleared the fractions and solved down to 6n = 42. What is n?",
+        "a": 6,
+        "b": 7,
+        "op": "×",
+        "unknown": "b",
+        "options": [6, 7, 36],
+        "answer": 7,
+        "hints": [
+          "6 times what number makes 42?",
+          "Count by 6s until you reach 42. How many 6s did you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy multiplied (1/3)x + 2 = 5 by 3 and wrote x + 2 = 15. What went wrong?",
+        "options": [
+          {"text": "Nothing. x + 2 = 15 is right, so x = 13."},
+          {"text": "Teddy should have multiplied by 1/3 instead, giving x + 2 = 5/3."},
+          {"text": "Teddy didn't multiply the 2. Every term gets multiplied, so it's x + 6 = 15, and x = 9."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Check Teddy's answer: is (1/3) times 13, plus 2, equal to 5?",
+          "To keep both sides equal, which terms must be multiplied by 3?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You cleared fractions and decimals, solved, and checked exactly.",
+        "offscreen": "Make up an equation with fractions on both sides for a grown-up, such as (1/2)x + 3 = (1/4)x + 5. Solve it yourself first, then check their answer by substituting."
+      }
+    ]
+  }
+}

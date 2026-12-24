@@ -1,0 +1,94 @@
+{
+  "id": "g3-m04",
+  "number": 4,
+  "title": "Two-step problems and patterns",
+  "theme": "Solve two-step word problems with all four operations, write them as one equation with a letter for the unknown, check answers by estimating and undoing, and find and explain patterns in the addition and multiplication tables.",
+  "lessons": ["g3-m04-l01", "g3-m04-l02", "g3-m04-l03", "g3-m04-l04", "g3-m04-l05", "g3-m04-l06", "g3-m04-l07"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g3-m04-check-01",
+      "prompt": "Say: 'A library cart has 72 books. 25 are put on shelves before lunch and 19 after lunch. How many books are still on the cart?' Ask your child to show both steps.",
+      "lookFor": "28: 25 + 19 = 44 and 72 - 44 = 28, or 72 - 25 = 47 and 47 - 19 = 28, with an answer sentence.",
+      "ifNotYet": "Revisit g3-m04-l01. Play Story Builder a few times a week, saying the hidden question before solving, then ask this item again on a new day.",
+      "standards": ["3.OA.D.8"],
+      "lessons": ["g3-m04-l01"]
+    },
+    {
+      "id": "g3-m04-check-02",
+      "prompt": "Say: 'Without adding, is 35 + 47 even or odd? How do you know?'",
+      "lookFor": "Even. Odd plus odd is even, because the two leftover ones make a pair.",
+      "ifNotYet": "Revisit g3-m04-l05. Play Table Detectives with the addition table for a week, building odd plus odd with counters, then ask again.",
+      "standards": ["3.OA.D.9"],
+      "lessons": ["g3-m04-l05"]
+    },
+    {
+      "id": "g3-m04-check-03",
+      "prompt": "Say: 'Grace buys 6 packs of batteries with 4 in each pack. She uses 7 batteries. How many are left? Which operation did you use for each step?'",
+      "lookFor": "17: 6 × 4 = 24 (multiply for equal groups), then 24 - 7 = 17 (subtract for the batteries used).",
+      "ifNotYet": "Revisit g3-m04-l02. Act out stories with bowls and counters for a week, naming the operation for each step, then ask again.",
+      "standards": ["3.OA.D.8"],
+      "lessons": ["g3-m04-l02"]
+    },
+    {
+      "id": "g3-m04-check-04",
+      "prompt": "Say: 'What is 4 × 8? Use 2 × 8 to explain how you know.'",
+      "lookFor": "32. 2 × 8 = 16, and 4 × 8 is double that, because 4 groups of 8 is 2 groups of 8 and 2 more groups of 8.",
+      "ifNotYet": "Revisit g3-m04-l06. Play Double Trouble for a week, then ask again.",
+      "standards": ["3.OA.D.9"],
+      "lessons": ["g3-m04-l06"]
+    },
+    {
+      "id": "g3-m04-check-05",
+      "prompt": "Say: 'Omar had some marbles. He got 3 bags with 7 marbles in each bag. Now he has 30 marbles. Write one equation with a letter for the marbles he had at first, then solve it.'",
+      "lookFor": "m + 3 × 7 = 30, and m = 9, because 3 × 7 = 21 and 9 + 21 = 30.",
+      "ifNotYet": "Revisit g3-m04-l03. Play Back-Seat Riddles for a week, writing an equation with a letter each round, then ask again.",
+      "standards": ["3.OA.D.8"],
+      "lessons": ["g3-m04-l03"]
+    },
+    {
+      "id": "g3-m04-check-06",
+      "prompt": "Say: 'Why is 4 times any number always even? Show me with 4 × 7.'",
+      "lookFor": "4 × 7 is 2 × 7 and 2 × 7 again, so the counters pair up with nothing left over: 28 is even. Your child says it works for any number because 4 groups always split into 2 equal halves.",
+      "ifNotYet": "Revisit g3-m04-l07. Play Pair Them Up for a week, then ask again.",
+      "standards": ["3.OA.D.9"],
+      "lessons": ["g3-m04-l07"]
+    },
+    {
+      "id": "g3-m04-check-07",
+      "prompt": "Write 68 - 24 + 19. Say: 'First estimate by rounding each number to the nearest ten. Then solve it exactly. Does your answer make sense?'",
+      "lookFor": "Estimate: 70 - 20 + 20 = 70. Exact: 68 - 24 = 44 and 44 + 19 = 63. Yes, 63 is close to 70.",
+      "ifNotYet": "Revisit g3-m04-l04. Play Estimate Showdown for a week, rounding on a hundred chart, then ask again.",
+      "standards": ["3.OA.D.8"],
+      "lessons": ["g3-m04-l04"]
+    },
+    {
+      "id": "g3-m04-check-08",
+      "prompt": "Point to 7 + 5 = 12 in the addition table. Say: 'Name two other facts in the table with a sum of 12. Why do they all make 12?'",
+      "lookFor": "Two facts such as 6 + 6, 8 + 4 or 9 + 3, and a reason: one number goes up 1 while the other goes down 1, so the total stays the same.",
+      "ifNotYet": "Revisit g3-m04-l05. Play Same Sum Hunt with counters for a week, then ask again.",
+      "standards": ["3.OA.D.9"],
+      "lessons": ["g3-m04-l05"]
+    },
+    {
+      "id": "g3-m04-check-m1",
+      "prompt": "Say: 'Ivy has 9 boxes with 6 pencils in each box. She gives 20 pencils to her class. How many pencils does she have left? Use a pattern to explain how you found 9 × 6.'",
+      "lookFor": "34: 9 × 6 = 54, then 54 - 20 = 34. For 9 × 6, your child uses a pattern such as 10 × 6 = 60 take away 6, or the 9s digits adding to 9.",
+      "ifNotYet": "Revisit g3-m04-l02 and g3-m04-l06. For a week, solve one 'packs, then some given away' story a day, finding each times fact with a table pattern. Then try the item again.",
+      "standards": ["3.OA.D.8", "3.OA.D.9"],
+      "lessons": ["g3-m04-l02", "g3-m04-l06"]
+    },
+    {
+      "id": "g3-m04-check-m2",
+      "prompt": "Say: 'Teddy says 7 boxes of 5 crayons, plus 8 more crayons, is 44 crayons. Use even and odd, and an estimate, to check Teddy. What is the right answer?'",
+      "lookFor": "Even and odd shows Teddy is wrong: 7 × 5 is odd (odd times odd) and odd plus 8 is odd, but 44 is even. The estimate (about 35 + 10 = 45) is close to 44, so it can't catch this one. The right answer is 35 + 8 = 43.",
+      "ifNotYet": "Revisit g3-m04-l04 and g3-m04-l07. For a week, check one answer a day both ways, with an estimate and with even and odd, and talk about which check caught the mistake. Then try the item again.",
+      "standards": ["3.OA.D.8", "3.OA.D.9"],
+      "lessons": ["g3-m04-l04", "g3-m04-l07"]
+    }
+  ]
+}

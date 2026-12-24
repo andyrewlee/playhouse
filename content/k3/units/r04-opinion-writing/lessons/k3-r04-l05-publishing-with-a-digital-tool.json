@@ -1,0 +1,180 @@
+{
+  "id": "k3-r04-l05",
+  "order": 5,
+  "title": "Publishing with a digital tool",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 16,
+  "standards": ["W.K.6", "SL.K.6"],
+  "objective": "With guidance, your child uses a digital tool to publish one of their opinion pieces: they make their picture in the app's draw activity or a simple tablet drawing app (or you photograph their paper drawing), then record themselves reading or telling their opinion and reason with the app's speak-and-record activity or a voice-recording app. They speak audibly and clearly, listen back, decide whether to record again, and choose a family member to share it with.",
+  "objectiveChild": "I can share my writing using a tablet or computer, and read it in a clear, strong voice.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "The read-aloud 'How Writers Share' (in this lesson)",
+    "A tablet, phone or computer with the program app (draw and speak-and-record), or any simple drawing app and voice-recording app",
+    "Your child's best opinion piece from their writing folder (the revised one from lesson 4 is ideal)",
+    "A pretend microphone (a hairbrush or spoon)",
+    "5 topic pictures drawn on scrap paper (snow, broccoli, puppies, rain, the bath)",
+    "A blanket or chair for the radio studio",
+    "'I can' record page (color a circle only for a skill your child has shown on two different days)"
+  ],
+  "manipulatives": ["k3-pr-things-i-can-do"],
+  "vocabulary": [
+    {
+      "word": "publish",
+      "meaning": "To get your writing ready and share it so other people can enjoy it."
+    },
+    {"word": "record", "meaning": "To save your voice so you can play it again."},
+    {"word": "audience", "meaning": "The people who will see or hear your work."},
+    {"word": "clear", "meaning": "Easy to hear and understand."}
+  ],
+  "checks": [
+    {
+      "id": "k3-r04-l05-c1",
+      "prompt": "'What does it mean to publish your writing?'",
+      "lookFor": "To get it ready and share it with other people (any similar answer).",
+      "ifNotYet": "Play Radio Show and Volume Ladder for a few days, then record again before the unit check. If the tool was the hard part, do one more practice where your child presses the buttons with your hand over theirs.",
+      "standards": ["W.K.6", "SL.K.6"],
+      "milestone": "3 of 4 correct, including the speaker voice item."
+    },
+    {
+      "id": "k3-r04-l05-c2",
+      "prompt": "'Show me which button records your voice.'",
+      "lookFor": "Your child points to or presses the record button.",
+      "ifNotYet": "Play Radio Show and Volume Ladder for a few days, then record again before the unit check. If the tool was the hard part, do one more practice where your child presses the buttons with your hand over theirs.",
+      "standards": ["W.K.6", "SL.K.6"],
+      "milestone": "3 of 4 correct, including the speaker voice item."
+    },
+    {
+      "id": "k3-r04-l05-c3",
+      "prompt": "'Show me your speaker voice: tell me something you like and why.'",
+      "lookFor": "A clear, audible opinion with a reason.",
+      "ifNotYet": "Play Radio Show and Volume Ladder for a few days, then record again before the unit check. If the tool was the hard part, do one more practice where your child presses the buttons with your hand over theirs.",
+      "standards": ["W.K.6", "SL.K.6"],
+      "milestone": "3 of 4 correct, including the speaker voice item."
+    },
+    {
+      "id": "k3-r04-l05-c4",
+      "prompt": "Play your child's recording. 'Can we hear every word? How do you know?'",
+      "lookFor": "Your child judges it (yes or no) and gives a sensible reason, such as 'I can hear all of it' or 'It was too quiet.'",
+      "ifNotYet": "Play Radio Show and Volume Ladder for a few days, then record again before the unit check. If the tool was the hard part, do one more practice where your child presses the buttons with your hand over theirs.",
+      "standards": ["W.K.6", "SL.K.6"],
+      "milestone": "3 of 4 correct, including the speaker voice item."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r04-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Ready to Publish!",
+        "instructions_parent": "Read each line to your child. In the first box they draw the picture they will publish. Write their opinion and reason on the second line as they tell it. They circle the tools you used. Go through the speaker voice checklist together after their recording and let them check each one. In the last box they draw their audience.",
+        "items": [
+          {"type": "draw-box", "prompt": "Draw the picture you will publish.", "lines": 0},
+          {"type": "free-text", "text": "My opinion: I like ______________ because ______________."},
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the tools we used to publish.",
+            "pictures": ["computer", "phone", "camera", "crayon", "pencil"]
+          },
+          {
+            "type": "free-text",
+            "text": "Speaker voice checklist:  Loud enough?   Slow and clear?   Faced the microphone?   Smiled?"
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Who is your audience? Draw them. Write or tell me their name.",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-things-i-can-do"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "draw",
+        "say": "Make the picture for your published writing. Draw the picture for your opinion piece. Add your best details."
+      },
+      {"type": "draw", "say": "Draw a cover for your writing with your name on it."},
+      {"type": "draw", "say": "Draw the person who will be your audience."},
+      {
+        "type": "say-aloud",
+        "say": "Use your speaker voice. Listen back. Try again if you want. Read or tell your opinion piece in your speaker voice."
+      },
+      {"type": "say-aloud", "say": "Tell why you chose this piece to publish."},
+      {
+        "type": "say-aloud",
+        "say": "Say a message to your audience: Hi! This is my writing. I hope you like it!"
+      },
+      {
+        "type": "choose",
+        "say": "Listen to the question. Tap the best answer. Which tool can record your voice?",
+        "options": [{"picture": "phone"}, {"picture": "spoon"}, {"picture": "shoe"}],
+        "answer": 0,
+        "hints": ["What can you talk into?", "Which one could you use to call Grandma?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which tool can take a picture of your drawing?",
+        "options": [{"picture": "fork"}, {"picture": "camera"}, {"picture": "sock"}],
+        "answer": 1,
+        "hints": ["What can you talk into?", "Which one could you use to call Grandma?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which voice is best for a recording?",
+        "options": [
+          {"picture": "small-mouse", "text": "A tiny whisper"},
+          {"picture": "angry", "text": "A big scream"},
+          {"picture": "happy", "text": "A clear speaker voice"}
+        ],
+        "answer": 2,
+        "hints": ["What can you talk into?", "Which one could you use to call Grandma?"]
+      },
+      {
+        "type": "choose",
+        "say": "After you record, what should you do?",
+        "options": [
+          {"picture": "ear", "text": "Listen to it"},
+          {"picture": "sleep", "text": "Go to sleep"},
+          {"picture": "cookie", "text": "Eat a snack"}
+        ],
+        "answer": 0,
+        "hints": ["What can you talk into?", "Which one could you use to call Grandma?"]
+      },
+      {
+        "type": "order",
+        "say": "Put the publishing steps in order. What do you do first?",
+        "items": [
+          {"picture": "crayon", "text": "Draw your picture"},
+          {"picture": "phone", "text": "Record your words"},
+          {"picture": "ear", "text": "Listen back"}
+        ],
+        "hints": [
+          "What do you make before you talk about it?",
+          "Can you listen back before you record?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the publishing steps in order. What do you do first?",
+        "items": [
+          {"picture": "phone", "text": "Record your words"},
+          {"picture": "ear", "text": "Listen back"},
+          {"picture": "family", "text": "Share it with your family"}
+        ],
+        "hints": [
+          "What do you do last, when it is ready?",
+          "Can you listen back before you record?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Radio Show: Your child is the radio host announcing today's opinions: 'Good morning! Today's opinion: snow days are the best because...' You are the listener calling in with your opinion. Practice the speaker voice: loud enough, slow and clear."
+      }
+    ]
+  }
+}

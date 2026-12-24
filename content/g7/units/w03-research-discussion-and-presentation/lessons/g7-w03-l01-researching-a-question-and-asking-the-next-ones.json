@@ -1,0 +1,182 @@
+{
+  "id": "g7-w03-l01",
+  "order": 1,
+  "title": "Researching a question and asking the next ones",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.7.7"],
+  "objective": "Your child carries out a short research project: they answer a focused question by pulling facts together from several sources, then notice what the sources left open or what surprised them, and write new questions that are related to the topic and focused enough for a short project. They choose one of those questions as the next step and explain why it is worth researching.",
+  "objectiveChild": "I can answer a research question using several sources, and then write new, related, focused questions for further research.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The sources The Great Stink of 1858, Bazalgette's Sewers and The Doctor and the Water Pump in this lesson, copied or printed so you can cut one copy apart",
+    "Scissors",
+    "A glue stick or tape",
+    "A pad of sticky notes",
+    "A sheet of paper for the question grid",
+    "A sheet of paper for a question log",
+    "A pencil",
+    "Two colored pencils",
+    "Index cards",
+    "A short nonfiction article or a page from a library book",
+    "A library book on a topic your child chooses",
+    "A computer or tablet for searches you do together"
+  ],
+  "vocabulary": [
+    {"word": "research question", "meaning": "A question that needs facts from several sources to answer, usually starting with How or Why."},
+    {"word": "synthesize", "meaning": "To pull facts from different sources together into one answer of your own."},
+    {"word": "further research", "meaning": "The next round of research, which starts from what your first round found or left open."},
+    {"word": "related question", "meaning": "A new question that grows out of what you found, so it stays connected to your topic."},
+    {"word": "focused question", "meaning": "A question about one clear thing that a few sources could answer in a short project."},
+    {"word": "open question", "meaning": "Something your sources raised but did not answer."}
+  ],
+  "prerequisites": ["g6-w03-l01", "g6-w03-l02"],
+  "checks": [
+    {
+      "id": "g7-w03-l01-c1",
+      "prompt": "Say: 'A student answered the question How did London end the Great Stink? Here are four questions they wrote for further research: What is the history of all the world's rivers? Did the sewage released at the outfalls harm the river east of London? What color were Bazalgette's bricks? Did the new sewers help end cholera in London, even though they were built to stop a smell? Which two are related and focused? Fix the other two, and then write one more question of your own from the sources.'",
+      "lookFor": "The outfall question and the cholera question named as related and focused; the rivers question named as too broad and narrowed to London, the Thames or the 1800s; the brick color question named as a one-fact or off-topic question and turned into a How or Why question that connects to the topic (for example 'How did Bazalgette's engineers build tunnels that are still in use 150 years later?'); and a new question that grows from something a source said or left open.",
+      "ifNotYet": "Play Question tree with the Great Stink, then ask about each new branch: 'Does this grow out of what we found? Could a few sources answer it?' Write two new questions together, one test at a time.",
+      "standards": ["W.7.7"],
+      "milestone": "Tells whether a further research question is related and focused, fixes it, and writes new ones from the sources."
+    },
+    {
+      "id": "g7-w03-l01-c2",
+      "prompt": "Look at your child's question log and source chart from day 2. Say: 'Tell me your question and answer it in three or four sentences, with source numbers. Then show me your list of further questions and tell me which one you would research next, and why.'",
+      "lookFor": "An answer that pulls facts from at least two sources into the same sentences or paragraph, each fact marked with its source number; at least three further questions that each grow from something a source said or left open, each about one clear thing; and a choice of the next question with a reason (it matters to the topic, sources probably exist, it fits a short project).",
+      "ifNotYet": "Sit together with the source chart. Circle one fact from each source that answers the question and join them into one sentence. Then point to each source and ask 'What did this leave open? What surprised you?' and turn each answer into a How or Why question.",
+      "standards": ["W.7.7"],
+      "milestone": "Carries out a short research project from several sources and generates related, focused questions for further research."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-w03-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Researching a question and asking the next ones",
+        "instructions_parent": "Your child writes each answer on the page; read the items aloud if that helps. Items 7 and 8 start your child's own project, which carries on in lessons 2 and 7; sit beside them for any online search. In 7, the source chart takes a fact per row, and the research question goes on the line below it.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Kofi's class is choosing questions for a two-week library project. Is each one ready for a short research project? Why or why not? (a) \"What is the history of cities?\" (b) \"In what year did Bazalgette's main system open?\" (c) \"How did London end the Great Stink of 1858?\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Write one sentence about the Great Stink that synthesizes facts from Source 1 and Source 2, with the source numbers in brackets.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Which source surprised you most? Write one open question it leaves.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "After reading the sources, Hana wrote three further questions. Related and focused, or not? Fix any that aren't. (a) \"Did the sewage released at the outfalls harm the river east of London?\" (b) \"What is everything about rivers?\" (c) \"What was John Snow's middle name?\"", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Source 3 says the sewers \"may have done something they were never designed to do.\" Write a further research question that starts from that sentence.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Tendai can only research one more question before the science fair. Rank these from best to weakest for that next project and explain your ranking: (a) \"How do London's Victorian sewers cope with today's population?\" (b) \"Why is London so big?\" (c) \"Did the sewers help end cholera in London?\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Choose a topic you are curious about and write a research question for it. With a grown-up beside you for any online search, find at least three sources of at least two kinds (a book or print source and a website, video or interview), and fill a source chart.", "answer": "lines", "visual": {"kind": "table", "rows": [["Source 1: name and kind", "Source 2: name and kind", "Source 3: name and kind"], ["", "", ""], ["", "", ""], ["", "", ""], ["", "", ""]]}, "lines": 1},
+          {"type": "write", "text": "Answer your question in a short paragraph that synthesizes at least two sources, with source numbers. Then list at least three related, focused questions for further research, and choose one as your next question with a reason.", "lines": 9}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read the three sources about the Great Stink together before this game. Your child picks a question several sources can answer, picks an answer that pulls sources together, sorts further questions, picks the question that grows from a surprise, orders the steps of a research project and picks the most focused next question.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A short research project answers one question from several sources. Then a good researcher asks: what did my sources leave open? Those are the next questions.",
+        "show": {"text": "Question. Several sources. Answer. Next questions."}
+      },
+      {
+        "type": "choose",
+        "say": "Which question is ready for a short research project with several sources?",
+        "options": [
+          {"text": "How did London end the Great Stink of 1858?"},
+          {"text": "What is the history of cities?"},
+          {"text": "In what month did the Great Stink begin?"}
+        ],
+        "answer": 0,
+        "hints": [
+          "A research question needs several sources but must still have a clear answer. Which one fits both?",
+          "One choice covers every city in history, and one is answered by a single month. Which one is left?"
+        ],
+        "praise": "Yes. It names one city, one event and one year, and it takes more than one source to answer."
+      },
+      {
+        "type": "choose",
+        "say": "Which answer to the Great Stink question pulls facts from more than one source?",
+        "options": [
+          {"text": "The Great Stink was very smelly."},
+          {"text": "Bazalgette used hundreds of millions of bricks."},
+          {"text": "After the smell reached Parliament in 1858, lawmakers paid for Joseph Bazalgette's plan, and his workers built intercepting sewers that carried waste east, away from the city."}
+        ],
+        "answer": 2,
+        "hints": [
+          "A strong answer joins facts from the encyclopedia page and the museum page. Which choice mentions both Parliament and the sewers?",
+          "One choice is a single fact from one source, and one has no facts at all."
+        ],
+        "praise": "Right. Parliament and the law come from Source 1, and the sewers and where they went come from Source 2."
+      },
+      {
+        "type": "sort",
+        "say": "Sort each question for further research: related and focused, or not ready?",
+        "bins": [{"text": "Related and focused"}, {"text": "Not ready"}],
+        "items": [
+          {"text": "Did the sewage released at the outfalls harm the river east of London?", "bin": 0},
+          {"text": "Did the new sewers help end cholera in London?", "bin": 0},
+          {"text": "How do Bazalgette's old tunnels cope with London's population today?", "bin": 0},
+          {"text": "What is the history of every disease?", "bin": 1},
+          {"text": "What was Bazalgette's favorite food?", "bin": 1},
+          {"text": "Is London a fun place to visit?", "bin": 1}
+        ],
+        "hints": [
+          "Ask two things about each: does it grow out of what the sources said, and could a few sources answer it?",
+          "Every disease is far too broad. Favorite food and fun to visit have nothing to do with the sewers. The other three each start from something a source said."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Source 3 says the sewers were built to stop a smell, yet cholera faded after they were built. Which further question grows from that surprise?",
+        "options": [
+          {"text": "Who invented the flush toilet?"},
+          {"text": "How did keeping sewage out of the water help end cholera in London?"},
+          {"text": "Why do people dislike bad smells?"}
+        ],
+        "answer": 1,
+        "hints": [
+          "The surprise is about the sewers and a disease. Which question is about both?",
+          "Toilets and smells in general drift away from the surprise. Which choice asks about cholera and the water?"
+        ],
+        "praise": "Yes. A good next question starts exactly where your sources surprised you."
+      },
+      {
+        "type": "order",
+        "say": "Put the steps of a short research project in order.",
+        "items": [
+          {"text": "Ask a focused research question"},
+          {"text": "Gather facts from several sources"},
+          {"text": "Answer the question by pulling the sources together"},
+          {"text": "Notice what surprised you or was left open"},
+          {"text": "Write related, focused questions for further research"},
+          {"text": "Choose the next question and explain why"}
+        ],
+        "hints": [
+          "You can't answer before you gather, and you can't ask what's next before you have an answer.",
+          "Question, gather, answer. Then look back at what was left open, turn it into questions, and pick one."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which question for further research is the most focused?",
+        "options": [
+          {"text": "How did the sewage released at the outfalls affect the Thames east of London in the 1870s?"},
+          {"text": "What about water?"},
+          {"text": "Tell me everything about the 1800s."}
+        ],
+        "answer": 0,
+        "hints": [
+          "A focused question names one thing, one place and often one time.",
+          "Two choices could fill a whole library. Which one names a place and a decade?"
+        ],
+        "praise": "Right. It names what, where and when, so a few sources could answer it."
+      },
+      {
+        "type": "done",
+        "say": "You answered a question from several sources and found the next questions to ask, like a real researcher!",
+        "offscreen": "After you learn something new today, tell a grown-up one related question it makes you want to research next."
+      }
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "id": "k2-u01-l06",
+  "order": 6,
+  "title": "Quick Looks 1 to 4",
+  "strand": "math",
+  "domain": "counting-cardinality",
+  "standards": ["K.CC.B.4.b", "K.CC.B.5"],
+  "skills": ["cc-subitize"],
+  "foundations": ["ELOF P-MATH 2", "CA PLF Number Sense 1.3"],
+  "objective": "I can see 1, 2, 3 or 4 dots in a quick look and say how many without counting.",
+  "objectiveChild": "I can see 1, 2, 3 or 4 dots in a quick look and say how many without counting.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "dot cards 1 to 4 in dice and scattered layouts",
+    "a sheet of paper or a book to cover cards",
+    "4 paper plates and a marker or stickers",
+    "a cup and 4 dried beans or buttons for Day 2"
+  ],
+  "manipulatives": ["dot-cards", "counters"],
+  "vocabulary": ["quick look", "how many", "I see 2 and 2", "pattern", "the same number"],
+  "review": ["k2-u01-l05"],
+  "checks": [
+    {
+      "id": "k2-u01-l06-check",
+      "prompt": "During a daily quick look, flash 5 cards (or cups of beans): 1, 2, 3, 4 and one scattered 3 or 4. Say: \"Quick look! How many?\"",
+      "lookFor": "says the right number for 4 or 5 of 5 flashes, quickly, without pointing or counting, including a scattered group; on 2 different days.",
+      "ifNotYet": "Almost: right for 1 to 3 every time, but counts or guesses for 4; or right with dice patterns but not scattered dots.\nNot yet: counts one by one even for 2, or guesses. Practice with 1 to 3 and a longer look.",
+      "standards": ["K.CC.B.4.b", "K.CC.B.5"],
+      "ifEasy": "Quick look 5. Add the dice 5 card: \"It's like 4 with one in the middle!\"",
+      "milestone": "Names groups of 1, 2, 3 and 4 dots or objects shown for about 2 seconds, without counting one by one, for 4 of 5 quick looks in both dice and scattered arrangements, on 2 different days, in 2 formats (dot cards and the Day 2 peekaboo cup or plates)."
+    }
+  ],
+  "printablePdfs": ["printables/u01/k2-u01-l06.pdf"],
+  "printableSpec": {
+    "page_title": "Quick Looks",
+    "instructions_for_parent": "For part 1, cover the dot cards with a sheet of paper. Uncover one card for about 2 seconds, then cover it again, and your child says how many. In part 2, your child may count to check. Read each line aloud.",
+    "sections": [
+      {
+        "type": "dot_card_row",
+        "prompt": "Quick look! Your grown-up shows one card at a time. Say how many, fast!",
+        "cards": [2, 4, 1, 3]
+      },
+      {
+        "type": "count_and_circle",
+        "prompt": "Look fast. How many? Circle the number.",
+        "items": [
+          {"picture": "ladybug", "count": 3, "choices": [2, 3, 4]},
+          {"picture": "flower", "count": 4, "choices": [3, 4, 5]},
+          {"picture": "ball", "count": 2, "choices": [1, 2, 3]}
+        ]
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Draw 4 dots any way you like. Can your grown-up see 4 in a quick look?",
+        "lines": 0
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Quick look! We look fast and see how many, without counting. This is 3.",
+        "show": {"dots": 3}
+      },
+      {
+        "type": "flash",
+        "say": "Quick look! How many dots?",
+        "dots": 2,
+        "layout": "dice",
+        "flashMs": 2000,
+        "options": [2, 3],
+        "answer": 2
+      },
+      {
+        "type": "flash",
+        "say": "Quick look! How many dots?",
+        "dots": 3,
+        "layout": "dice",
+        "flashMs": 2000,
+        "options": [1, 3],
+        "answer": 3
+      },
+      {
+        "type": "flash",
+        "say": "Quick look! How many dots?",
+        "dots": 1,
+        "layout": "random",
+        "flashMs": 1500,
+        "options": [1, 2, 4],
+        "answer": 1
+      },
+      {
+        "type": "flash",
+        "say": "Four looks like a window. How many dots?",
+        "dots": 4,
+        "layout": "dice",
+        "flashMs": 2000,
+        "options": [3, 4, 2],
+        "answer": 4
+      },
+      {
+        "type": "flash",
+        "say": "These dots are mixed up. How many?",
+        "dots": 3,
+        "layout": "random",
+        "flashMs": 2000,
+        "options": [2, 4, 3],
+        "answer": 3
+      },
+      {
+        "type": "choose",
+        "say": "Which card shows 4?",
+        "options": [{"dots": 4}, {"dots": 2}, {"dots": 3}],
+        "answer": 0
+      },
+      {
+        "type": "flash",
+        "say": "Mixed up again! How many dots?",
+        "dots": 4,
+        "layout": "random",
+        "flashMs": 2000,
+        "options": [4, 3, 1],
+        "answer": 4
+      },
+      {
+        "type": "show",
+        "say": "Now play quick look with your grown-up, with real dot cards!",
+        "show": {"dots": 2}
+      },
+      {"type": "done", "say": "You saw how many in a quick look, without counting!"}
+    ]
+  }
+}

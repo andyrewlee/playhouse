@@ -1,0 +1,46 @@
+# Unit check: What multiplication means
+
+## How to run the check
+
+Do the check after lesson 6, on a day when your child is rested. It takes about 20 minutes, one-on-one, and can be split over two days.
+
+- Call it a game: "Let's see everything you know about multiplying now."
+- Have cups, beans, grid paper, crayons, paper and a pencil on the table. Your child may use any of them or draw, unless the item says "without counting".
+- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
+- Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or right answer but no reason when a reason is asked) or **Not yet**.
+- Don't say "wrong". Say "Thanks, next one!" and keep going. Write down what your child says about how they solved it; that tells you more than the score.
+- Play the items in the order below. It mixes the skills on purpose.
+- This unit is about meaning and strategies, not speed. Knowing all the facts from memory comes in unit 3, so a slow but correct product with a good strategy is Got it.
+- **Ready to move on:** 8 or more of 10 marked Got it, and no more than one Not yet for either standard. For a standard that isn't there yet, use the "if not yet" game in its items for about a week, then check just that standard again on a new day.
+
+## The check
+
+1. **What a product means (3.OA.A.1).** Give your child cups and beans. "What does 6 × 4 mean? Show me, and tell me the product." **Answer:** 6 groups of 4, 24
+2. **Turn it around (3.OA.B.5).** "3 × 8 is 24. What is 8 × 3? How do you know without counting?" **Answer:** 24, because it's the same array turned
+3. **Tell a story for a product (3.OA.A.1).** "Tell me a story that 7 × 3 could be about. Then solve your story." **Answer:** Any story with 7 equal groups of 3, 21
+4. **Break apart (3.OA.B.5).** "Draw an array for 6 × 7. Break it apart into two easier facts to find the product." **Answer:** 42 (for example 6 × 5 + 6 × 2 = 30 + 12)
+5. **Array to equation (3.OA.A.1).** Draw 4 rows of 9 dots. "Write a times equation for this array. What is the product?" **Answer:** 4 × 9 = 36
+6. **Three factors (3.OA.B.5).** "What is 5 × 3 × 2? Which two did you multiply first, and why?" **Answer:** 30 (5 × 2 = 10, 3 × 10 = 30)
+7. **Times story or not (3.OA.A.1).** "Is this a times story? Ana has 4 red beads and 8 blue beads. Why or why not? Now change it so it is a times story." **Answer:** No, the groups aren't equal; for example "4 bags with 8 beads in each", 4 × 8 = 32
+8. **Use known facts (3.OA.B.5).** "8 × 5 is 40 and 8 × 2 is 16. Use those to find 8 × 7." **Answer:** 56 (40 + 16)
+9. **Mixed: stories and turn-arounds (3.OA.A.1, 3.OA.B.5).** "Tell me a story for 4 × 9 and a story for 9 × 4. Are the stories the same? Are the products the same?" **Answer:** Different stories, same product, 36
+10. **Mixed: array meaning and break apart (3.OA.A.1, 3.OA.B.5).** "Draw an array for 7 × 8. Tell me what the 7 and the 8 mean in your array. Then break it apart to find the product." **Answer:** 7 rows of 8; 56 (for example 7 × 5 + 7 × 3 = 35 + 21)
+
+## Record sheet
+
+Date: ____________
+
+| Item | Standard | Answer | Got it, Almost or Not yet | Notes |
+| --- | --- | --- | --- | --- |
+| 1 | 3.OA.A.1 | 6 groups of 4, 24 | | |
+| 2 | 3.OA.B.5 | 24 | | |
+| 3 | 3.OA.A.1 | 7 groups of 3, 21 | | |
+| 4 | 3.OA.B.5 | 42 | | |
+| 5 | 3.OA.A.1 | 4 × 9 = 36 | | |
+| 6 | 3.OA.B.5 | 30 | | |
+| 7 | 3.OA.A.1 | Not a times story; fixed story, 32 | | |
+| 8 | 3.OA.B.5 | 56 | | |
+| 9 | 3.OA.A.1, 3.OA.B.5 | Different stories, both 36 | | |
+| 10 | 3.OA.A.1, 3.OA.B.5 | 7 rows of 8, 56 | | |
+
+**Total Got it:** ______ of 10

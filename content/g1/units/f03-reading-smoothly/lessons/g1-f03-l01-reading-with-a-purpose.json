@@ -1,0 +1,117 @@
+{
+  "id": "g1-f03-l01",
+  "order": 1,
+  "title": "Reading with a purpose",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.1.4.a"],
+  "objective": "Your child learns that we always read for a reason: to find something out, to learn how to do something, or to enjoy a story. Before reading, your child sets a purpose with a question, then reads to answer it and tells you what the text said in their own words.",
+  "objectiveChild": "I can tell why I am reading, and I can tell what I found out.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The reading passage in this lesson, copied out in big print",
+    "A food box with cooking steps on the back",
+    "A strip of paper about as long as your arm",
+    "10 sticky notes",
+    "Crayons",
+    "A pencil",
+    "Three things to read from home",
+    "Three cans or boxes from the kitchen"
+  ],
+  "vocabulary": [
+    {"word": "purpose", "meaning": "The reason you are doing something. Your reading purpose is what you want to find out."},
+    {"word": "tadpole", "meaning": "A baby frog. It lives in water, has a tail and has no legs yet."},
+    {"word": "hatch", "meaning": "To come out of an egg."}
+  ],
+  "prerequisites": ["g1-f02-l06"],
+  "checks": [
+    {
+      "id": "g1-f03-l01-c1",
+      "prompt": "Before your child reads From Egg to Frog again, ask: 'What will you read to find out?' After reading, ask: 'How does a tadpole turn into a frog?'",
+      "lookFor": "Names a purpose before reading, such as 'how a frog grows'. After reading, tells the steps in order: egg, tadpole, back legs, front legs, the tail shrinks, frog.",
+      "ifNotYet": "Write the purpose question on a sticky note and put it at the top of the page. Read one part at a time, and after each part ask, 'Did that answer our question yet?'",
+      "standards": ["RF.1.4.a"],
+      "milestone": "Secure: sets a purpose and tells at least four steps in order without looking back."
+    },
+    {
+      "id": "g1-f03-l01-c2",
+      "prompt": "Write: 'Ben has a red kite. The wind is strong. The kite goes up and up!' Say: 'Read this to find out two things: what does Ben have, and why does it go up?'",
+      "lookFor": "Reads the sentences and answers: a red kite, because the wind is strong.",
+      "ifNotYet": "Read the question again before reading, then have your child put a finger on the sentence that answers each part.",
+      "standards": ["RF.1.4.a"],
+      "milestone": "Secure: both answers right after one reading."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-f03-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Reading with a purpose",
+        "instructions_parent": "Your child reads From Egg to Frog aloud first. Then they read each sentence and answer the question out loud, and you tick Done. For 4 they find the sentence in the story and underline it.",
+        "items": [
+          {"type": "passage", "part": "From Egg to Frog"},
+          {"type": "oral", "text": "Read: \"The eggs are in a pond.\" Where are the eggs?"},
+          {"type": "oral", "text": "Read: \"A tadpole has a long tail.\" What does a tadpole have?"},
+          {"type": "oral", "text": "Read: \"A frog can hop on land.\" What can a frog do?"},
+          {"type": "problem", "text": "You want to find out how frogs eat. Which sentence in the story tells you? Find it and underline it.", "answer": "none"},
+          {"type": "oral", "text": "Find out what Raj got from Gran. Read: \"Raj got a box from Gran. In it was a kite with a long tail.\" What was in the box?"},
+          {"type": "oral", "text": "Find out why the game stopped. Read: \"Lin kicked the ball. It went up on the shed, and the game had to stop.\" Why did the game stop?"},
+          {"type": "oral", "text": "Find out when you can eat the muffins. Read: \"Bake the muffins. Wait until they are not hot. Then eat!\" When can you eat them?"},
+          {"type": "oral", "text": "Pick a book from home. Say one question you want to answer, then read a page with your grown-up and answer it."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Good readers know why they read. Before you read, ask a question. Then read to find the answer.", "show": {"text": "Read to find out: how does a tadpole turn into a frog?"}},
+      {
+        "type": "choose",
+        "say": "You want to learn how to make a boat. Which one should you read?",
+        "options": [{"text": "How to Make a Box Boat"}, {"text": "Frogs in the Pond"}, {"text": "Max and the Lost Sock"}],
+        "answer": 0,
+        "hints": ["What do you want to learn about? Say it out loud.", "Read each title. Which title has the word boat in it?"]
+      },
+      {
+        "type": "choose",
+        "say": "Read: 'A tadpole has a long tail and no legs.' What does a tadpole have?",
+        "options": [{"text": "two legs"}, {"text": "a long tail"}, {"text": "a red hat"}],
+        "answer": 1,
+        "hints": ["Find the word has in the sentence. What comes right after it?", "The sentence says no legs. So which one can it not be?"]
+      },
+      {
+        "type": "order",
+        "say": "Put the frog's life in order, first to last.",
+        "items": [
+          {"text": "The eggs hatch."},
+          {"text": "The tadpole gets back legs."},
+          {"text": "The tadpole gets front legs."},
+          {"text": "The tail shrinks. It is a frog!"}
+        ],
+        "hints": ["What comes out of an egg? Start there.", "Which legs come first, the back legs or the front legs?"]
+      },
+      {
+        "type": "choose",
+        "say": "Read: 'The frog sat on a log. It snapped up a bug.' What did the frog eat?",
+        "options": [{"text": "a log"}, {"text": "a leaf"}, {"text": "a bug"}],
+        "answer": 2,
+        "hints": ["Read the second sentence again. What did the frog snap up?", "The frog sat on the log. Did it eat the thing it sat on?"]
+      },
+      {
+        "type": "sort",
+        "say": "Read each sentence. Is it about a tadpole or a frog?",
+        "bins": [{"text": "Tadpole"}, {"text": "Frog"}],
+        "items": [
+          {"text": "It has a long tail and no legs.", "bin": 0},
+          {"text": "It hops up on land.", "bin": 1},
+          {"text": "It swims like a little fish.", "bin": 0},
+          {"text": "It sits on a log and snaps up bugs.", "bin": 1}
+        ],
+        "hints": ["Does it have legs yet? A tadpole has none.", "A tadpole lives only in the pond. Which ones need legs?"]
+      },
+      {"type": "done", "say": "You read to find out, and you found out! Now let's read away from the screen.", "offscreen": "Pick a book or a box from the kitchen. Before reading, say one thing you want to find out. Read it with a grown-up and tell what you found."}
+    ]
+  }
+}

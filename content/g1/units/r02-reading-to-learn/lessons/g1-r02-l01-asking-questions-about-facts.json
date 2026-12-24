@@ -1,0 +1,188 @@
+{
+  "id": "g1-r02-l01",
+  "order": 1,
+  "title": "Asking and answering questions about facts",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.1.1", "RI.1.10"],
+  "objective": "Your child asks and answers who, what, where, when, why and how questions about the key details in an information text. They read a grade 1 text about squirrels with you, taking turns, and look back in the words to find and check each answer.",
+  "objectiveChild": "I can ask and answer questions about the important facts in a text.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The text Squirrels Get Ready for Winter in this lesson, copied or printed in large type",
+    "6 index cards",
+    "A marker",
+    "A pencil",
+    "Sticky notes",
+    "17 dried beans or nuts",
+    "A small bowl of dirt, sand or dry rice, or a towel",
+    "Two cups",
+    "A jar",
+    "Slips of paper"
+  ],
+  "vocabulary": [
+    {"word": "fact", "meaning": "Something true that you can check."},
+    {"word": "key detail", "meaning": "An important fact in a text, like what an animal does and why."},
+    {"word": "gather", "meaning": "Pick things up and bring them together in one place."},
+    {"word": "bury", "meaning": "Put something in a hole in the ground and cover it up."}
+  ],
+  "prerequisites": ["g1-r01-l01", "g1-r01-l06"],
+  "checks": [
+    {
+      "id": "g1-r02-l01-c1",
+      "prompt": "After reading Squirrels Get Ready for Winter, ask: 'Why do squirrels bury nuts in the fall? Show me the words that tell you.'",
+      "lookFor": "Your child says it is hard for a squirrel to find food in winter, and points to the sentence that says so.",
+      "ifNotYet": "Reread the second paragraph together, then ask a narrower question: 'Is it easy or hard to find food in winter?' Then ask why again.",
+      "standards": ["RI.1.1"],
+      "milestone": "Answers 2 of 2 questions and points to the words that prove each answer."
+    },
+    {
+      "id": "g1-r02-l01-c2",
+      "prompt": "Say: 'Now you ask me a question about squirrels that the text answers. Start with what, where or how.'",
+      "lookFor": "A real question about a key detail, such as 'What is a nest made of?' or 'How does a squirrel find its nuts?', and your child can find the answer in the text.",
+      "ifNotYet": "Hand your child a question-word card and start the question with them: 'What is...?' Let them finish it, then look for the answer together.",
+      "standards": ["RI.1.1"],
+      "milestone": "Asks 2 questions about key details and finds each answer in the text."
+    },
+    {
+      "id": "g1-r02-l01-c3",
+      "prompt": "Ask your child to read the last two paragraphs aloud with you, from 'Squirrels also build nests' to the end.",
+      "lookFor": "Your child reads most words on their own, with your help on a few harder words such as 'balance', and the reading makes sense.",
+      "ifNotYet": "Echo read: you read one sentence, then your child reads the same sentence. Read the same part again the next day.",
+      "standards": ["RI.1.10"],
+      "milestone": "Reads the part with support on no more than a few words."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-r02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Asking and answering questions about facts",
+        "instructions_parent": "Reread the text together, taking turns by paragraph. Then read each question aloud; your child writes a word or two on the line, or tells you and you write it. For at least three answers, ask \"Show me the sentence that proves it.\"",
+        "items": [
+          {"type": "passage", "part": "Squirrels Get Ready for Winter"},
+          {"type": "problem", "text": "What season is it when squirrels are very busy?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Kofi sees a squirrel in the park in the fall with its cheeks puffed out. What does the text say squirrels gather?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Where does a squirrel put a nut?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Why do squirrels save food in the fall?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "In January, Yuki sees a squirrel digging in the snow. What is it probably doing? How do you know?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "How does a squirrel find its nuts?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Rosa's family finds a tiny oak tree growing in the middle of their yard. How could a squirrel have planted it?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What is a squirrel's nest made of?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "On a cold, windy night, Malik wonders how squirrels stay warm. Name two things from the text that keep a squirrel warm.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write your own question about squirrels that starts with Why or How, and answer it from the text.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read Squirrels Get Ready for Winter together before this game. Your child answers questions about the text's key details.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Information texts teach true facts. Good readers ask questions and look for the answers in the words.",
+        "show": {"text": "Who? What? Where? When? Why? How?"}
+      },
+      {
+        "type": "story",
+        "say": "Listen to some facts about squirrels.",
+        "pages": [
+          {"say": "In the fall, squirrels bury nuts, because food is hard to find in winter.", "picture": "nut"},
+          {"say": "In winter, they dig the nuts back up. They remember where many are, and they sniff out more.", "picture": "snowflake"},
+          {"say": "Some nuts stay in the ground. In spring, some of them grow into new trees.", "picture": "tree"}
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why do squirrels bury nuts in the fall?",
+        "options": [
+          {"text": "They do not like nuts."},
+          {"text": "Food is hard to find in winter."},
+          {"text": "The nuts are too heavy to carry."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Think about winter. Is there a lot of food for a squirrel in winter, or a little?",
+          "The squirrel is getting ready for a season. What is hard about that season?"
+        ],
+        "praise": "Yes! Food is hard to find in winter, so squirrels save nuts in the fall."
+      },
+      {
+        "type": "choose",
+        "say": "How does a squirrel find its nuts in winter?",
+        "options": [
+          {"text": "A bird shows it."},
+          {"text": "It looks at a map."},
+          {"text": "It remembers and sniffs."}
+        ],
+        "answer": 2,
+        "hints": [
+          "The text talks about the squirrel's memory and one part of its face. Which part?",
+          "Which answer uses the squirrel's own brain and nose?"
+        ],
+        "praise": "Right. It remembers many spots, and its nose helps too."
+      },
+      {
+        "type": "choose",
+        "say": "What can happen to a nut the squirrel never digs up?",
+        "options": [
+          {"text": "It can grow into a tree."},
+          {"text": "It turns into a rock."},
+          {"text": "It flies away."}
+        ],
+        "answer": 0,
+        "hints": [
+          "A nut is a kind of seed. What can a seed in the ground do in spring?",
+          "Look back at the part about spring. What grows?"
+        ],
+        "praise": "Yes. Some lost nuts grow into new trees. You found that detail."
+      },
+      {
+        "type": "choose",
+        "say": "What is a squirrel's nest made of?",
+        "options": [{"text": "Mud and stones"}, {"text": "Snow and ice"}, {"text": "Twigs and leaves"}],
+        "answer": 2,
+        "hints": [
+          "The nest is high in a tree. What could a squirrel find up there to build with?",
+          "Look back at the sentence that starts 'A nest is made of'. What comes next?"
+        ],
+        "praise": "Twigs and leaves. You looked back and found it."
+      },
+      {
+        "type": "choose",
+        "say": "Which question does the text answer?",
+        "options": [
+          {"text": "What is the squirrel's name?"},
+          {"text": "What does a squirrel's tail do?"},
+          {"text": "What color is the squirrel's nest?"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Does the text name any one squirrel, or tell about squirrels in general?",
+          "The last paragraph tells about one part of a squirrel's body. Which part?"
+        ],
+        "praise": "Yes. The text tells that the tail keeps it warm and helps it balance."
+      },
+      {
+        "type": "order",
+        "say": "Put the squirrel's year in order.",
+        "items": [
+          {"text": "Fall: bury a nut"},
+          {"text": "Winter: dig nuts back up"},
+          {"text": "Spring: a lost nut sprouts"}
+        ],
+        "hints": [
+          "Which season comes right before winter?",
+          "The squirrel has to bury a nut before it can dig it up. Which card is first?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You asked and answered questions about squirrels!",
+        "offscreen": "Ask a grown-up one why question and one how question about an animal you saw today."
+      }
+    ]
+  }
+}

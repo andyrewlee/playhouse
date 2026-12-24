@@ -1,0 +1,26 @@
+{
+	"name": "@playhouse/server",
+	"private": true,
+	"type": "module",
+	"sideEffects": false,
+	"exports": {
+		"./*": "./src/*.ts"
+	},
+	"scripts": {
+		"build": "bun ../../tools/server-files.ts",
+		"test": "bun test",
+		"typecheck": "effect-tsgo tsc --noEmit"
+	},
+	"dependencies": {
+		"@alchemy.run/cloudflare": "catalog:",
+		"@playhouse/content": "workspace:*",
+		"@playhouse/curriculum": "workspace:*",
+		"@playhouse/family": "workspace:*",
+		"@playhouse/printables": "workspace:*",
+		"alchemy": "catalog:",
+		"effect": "catalog:"
+	},
+	"devDependencies": {
+		"@types/bun": "catalog:"
+	}
+}

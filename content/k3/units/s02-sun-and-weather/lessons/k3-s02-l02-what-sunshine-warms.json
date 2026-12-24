@@ -1,0 +1,121 @@
+{
+  "id": "k3-s02-l02",
+  "order": 2,
+  "title": "What sunshine warms",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["K-PS3-1"],
+  "objective": "Your child puts matching stones, sand, water and dark paper in the sun and in the shade, and feels each pair after about an hour. They find that sunshine warms what it lands on, and that some things warm up more than others.",
+  "objectiveChild": "I can tell what sunshine does to the ground, water and other things.",
+  "durationMin": 19,
+  "sessions": 2,
+  "materials": [
+    "Two stones about the same size",
+    "Two saucers of dry sand or soil",
+    "Two cups of water",
+    "Two pieces of dark paper",
+    "12 sheets of scrap paper",
+    "A die",
+    "Paper and crayons",
+    "A sunny day or a sunny windowsill"
+  ],
+  "vocabulary": [
+    { "word": "sunlight", "meaning": "The light that comes from the sun." },
+    { "word": "shade", "meaning": "A place where something blocks the sunlight." },
+    { "word": "warm", "meaning": "A little bit hot." },
+    { "word": "cool", "meaning": "A little bit cold." }
+  ],
+  "prerequisites": ["k3-s02-l01"],
+  "checks": [
+    {
+      "id": "k3-s02-l02-c1",
+      "prompt": "Hold up two spoons. Say: 'I'll leave this one in the sun and this one in the shade until after lunch. What will be different? Why?'",
+      "lookFor": "The one in the sun will be warmer, because the sun shines on it.",
+      "ifNotYet": "Do it with two stones for a few days. Swap them each day, and ask, 'Was it the stone or the spot?'",
+      "standards": ["K-PS3-1"],
+      "milestone": "Says what sunlight does to the things it lands on."
+    },
+    {
+      "id": "k3-s02-l02-c2",
+      "prompt": "Say: 'Dry sand and a cup of water both sat in the sun. What could you do to find out which one got warmer?'",
+      "lookFor": "Feels both, and may say to start them at the same time or leave them the same time.",
+      "ifNotYet": "Set out one saucer of sand and one cup of water. Feel them before and after, and say each time whether it's warmer, cooler or the same.",
+      "standards": ["K-PS3-1"],
+      "milestone": "Says what sunlight does to the things it lands on."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-s02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "What sunshine warms",
+        "instructions_parent": "Read each one aloud. Your child tells, circles or draws. In number 2, trace the edge of the shade together with a finger first.",
+        "items": [
+          { "type": "oral", "text": "Tell me what sunshine did to our stone." },
+          { "type": "problem", "text": "Circle the spot where the ground is warmer: A or B.", "answer": "none", "visual": { "kind": "figure", "width": 6, "height": 2.2, "shapes": [
+            { "rect": [0, 0, 6, 0.75], "fill": "grass" }, { "rect": [3.0, 0.05, 2.7, 0.6], "fill": "dark", "stroke": "none" },
+            { "circle": [0.6, 1.75, 0.3], "fill": "yellow" }, { "line": [1.0, 1.6, 1.5, 1.35], "width": 2 }, { "line": [0.85, 1.4, 1.15, 1.0], "width": 2 }, { "line": [0.55, 1.35, 0.55, 0.95], "width": 2 }, { "line": [1.02, 1.85, 1.6, 1.85], "width": 2 },
+            { "rect": [3.55, 0.55, 0.25, 0.8], "fill": "wood" }, { "circle": [3.3, 1.5, 0.42], "fill": "grass" }, { "circle": [4.05, 1.5, 0.42], "fill": "grass" }, { "circle": [3.68, 1.75, 0.42], "fill": "grass" },
+            { "circle": [1.6, 0.36, 0.24], "fill": "#ffffff" }, { "text": "A", "at": [1.6, 0.27], "size": 18, "bold": true, "align": "center" },
+            { "circle": [4.8, 0.36, 0.24], "fill": "#ffffff" }, { "text": "B", "at": [4.8, 0.27], "size": 18, "bold": true, "align": "center" } ] } },
+          { "type": "oral", "text": "Why does the lizard dive under the sand? Tell me or show me." },
+          { "type": "problem", "text": "Draw two things outside that the sun can warm.", "answer": "space", "space": 1.6 },
+          { "type": "choice", "text": "A cup of water and a black rock sat in the sun for one hour. Then Eli touched them. Which one do you think felt warmer?", "choices": ["the water", "the black rock"] }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 5,
+    "screens": [
+      { "type": "show", "say": "Sunshine warms the things it lands on.", "show": [{ "picture": "sun" }, { "picture": "rock" }] },
+      {
+        "type": "choose",
+        "say": "Two rocks are just the same. One sits in the sun. One sits in the shade. Which rock gets warmer?",
+        "options": [{ "text": "the one in the shade" }, { "text": "the one in the sun" }],
+        "answer": 1,
+        "hints": ["Which rock does the light land on?", "Sunlight warms what it touches. Which rock does it touch?"]
+      },
+      {
+        "type": "choose",
+        "say": "What warms the sand at the beach all day?",
+        "options": [{ "picture": "sun" }, { "picture": "moon" }, { "picture": "wind" }],
+        "answer": 0,
+        "hints": ["What shines on the sand in the daytime?", "It's big, bright and far away."]
+      },
+      {
+        "type": "choose",
+        "say": "You have bare feet, and the sand is hot. Where will your feet feel cooler?",
+        "options": [{ "text": "on sand in the sun" }, { "text": "on sand under a tree" }],
+        "answer": 1,
+        "hints": ["Where is the sunlight blocked?", "The tree keeps the sun off the sand. How would that sand feel?"]
+      },
+      {
+        "type": "choose",
+        "say": "Dry sand and a cup of water sat in the sun for one hour. Which one feels hotter on top?",
+        "options": [{ "text": "the water" }, { "text": "they are always the same" }, { "text": "the sand" }],
+        "answer": 2,
+        "hints": ["At the beach, which one makes you hop, and which one makes you squeal?", "Water warms up slowly. So which one got hot fast?"]
+      },
+      {
+        "type": "order",
+        "say": "A stone sits outside on a sunny day. What happens first, next and last?",
+        "items": [{ "text": "the stone is cool" }, { "text": "the sun shines on it" }, { "text": "the stone is warm" }],
+        "hints": ["How did the stone feel before the sun came up?", "Cool first. Then something shines on it. Then how does it feel?"]
+      },
+      {
+        "type": "sort",
+        "say": "It is a sunny day. Which spots will be warm, and which will be cool?",
+        "bins": [{ "text": "Warm" }, { "text": "Cool" }],
+        "items": [
+          { "text": "a rock in the sun", "bin": 0 },
+          { "text": "dirt under a bush", "bin": 1 },
+          { "text": "a sunny sidewalk", "bin": 0 },
+          { "text": "sand deep down", "bin": 1 }
+        ],
+        "hints": ["Does the sunlight land there?", "If the sun can't reach it, it stays cooler."]
+      },
+      { "type": "done", "say": "You know what sunshine can do!", "offscreen": "Find a sunny spot and a shady spot. Feel them both. Which is warmer?" }
+    ]
+  }
+}

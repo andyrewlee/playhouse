@@ -1,0 +1,137 @@
+{
+  "id": "g2-s03",
+  "number": 62,
+  "title": "Land and water on Earth",
+  "theme": "Where is Earth's water, and what shapes its land? Build landforms from a blanket, share out all the water on Earth, float an iceberg, and turn a model of land and water into a map that someone else can use.",
+  "lessons": [
+    "g2-s03-l01",
+    "g2-s03-l02",
+    "g2-s03-l03",
+    "g2-s03-l04"
+  ],
+  "guide": [
+    {
+      "heading": "Learn it yourself first",
+      "file": "parent-guide.md",
+      "nest": true
+    },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g2-s03-check-01",
+      "prompt": "Give your child a towel. Say: 'Make me a mountain, a valley and a plain, and show me where a river would go.'",
+      "lookFor": "High land with a top, low land between high places, and a flat part. The river runs through the low land.",
+      "ifNotYet": "Revisit g2-s03-l01. Build blanket land for five minutes a day, and roll a marble to find the river.",
+      "standards": [
+        "2-ESS2-2"
+      ],
+      "lessons": [
+        "g2-s03-l01"
+      ]
+    },
+    {
+      "id": "g2-s03-check-02",
+      "prompt": "Say: 'Think of all the water on Earth. Where is most of it? Could you drink it? Where would you go to find fresh water?'",
+      "lookFor": "Most is in the ocean, and it's too salty to drink. Fresh water is in rivers, lakes, ice and under the ground.",
+      "ifNotYet": "Revisit g2-s03-l02. Share out the jug again, with your child pouring and naming each glass.",
+      "standards": [
+        "2-ESS2-3"
+      ],
+      "lessons": [
+        "g2-s03-l02"
+      ]
+    },
+    {
+      "id": "g2-s03-check-03",
+      "prompt": "Put a bowl and a book on the floor. Say: 'Draw a map of these two things. The bowl is a lake and the book is a plain. Make a key.'",
+      "lookFor": "A view from above, with a round shape and a rectangle in the right places, and a key for lake and plain.",
+      "ifNotYet": "Revisit g2-s03-l04. Draw one thing from above every day while standing over it.",
+      "standards": [
+        "2-ESS2-2"
+      ],
+      "lessons": [
+        "g2-s03-l04"
+      ]
+    },
+    {
+      "id": "g2-s03-check-04",
+      "prompt": "Show a globe or map. Say: 'Find me a place where Earth's water is solid and a place where it's liquid. What makes the difference?'",
+      "lookFor": "Solid near a pole, in Greenland or on a high mountain; liquid in an ocean, river or lake. How cold it is makes the difference.",
+      "ifNotYet": "Revisit g2-s03-l03. Look for one white place and one blue place on the globe each day.",
+      "standards": [
+        "2-ESS2-3"
+      ],
+      "lessons": [
+        "g2-s03-l03"
+      ]
+    },
+    {
+      "id": "g2-s03-check-05",
+      "prompt": "Say: 'What's the difference between a river and a lake? And between a valley and a canyon?'",
+      "lookFor": "A river flows along to lower land, and a lake has land all around it. A canyon is a deep valley with steep sides.",
+      "ifNotYet": "Revisit g2-s03-l01 and g2-s03-l02. Make each one with hands or in damp sand, and say what changed from one to the other.",
+      "standards": [
+        "2-ESS2-2"
+      ],
+      "lessons": [
+        "g2-s03-l01",
+        "g2-s03-l02"
+      ]
+    },
+    {
+      "id": "g2-s03-check-06",
+      "prompt": "Say: 'In January a truck drives over a lake. In July a boat sails on the same lake. What happened to the water? Is there any liquid water under the truck?'",
+      "lookFor": "It was solid on top in winter and melted in spring. Yes, there is liquid water under the ice.",
+      "ifNotYet": "Revisit g2-s03-l03. Freeze a cup of water until it has a skin of ice, and look at it from the side.",
+      "standards": [
+        "2-ESS2-3"
+      ],
+      "lessons": [
+        "g2-s03-l03"
+      ]
+    },
+    {
+      "id": "g2-s03-check-07",
+      "prompt": "Show the simple map you drew, with brown bumps, a blue line across green, and a wide blue area. Say: 'Tell me what's on this map. Which way does the river flow? How do you know?'",
+      "lookFor": "Mountains, a plain, a river and a sea or lake. It flows from the mountains to the big water, because water runs downhill.",
+      "ifNotYet": "Revisit g2-s03-l04. Pour water down the model once more and draw the path with an arrow.",
+      "standards": [
+        "2-ESS2-2"
+      ],
+      "lessons": [
+        "g2-s03-l02",
+        "g2-s03-l04"
+      ]
+    },
+    {
+      "id": "g2-s03-check-m1",
+      "prompt": "Say: 'You're on an island in the ocean. There's a tall mountain with snow on top. Draw it. Where could you find water to drink, and how would it get to you?'",
+      "lookFor": "A drawing of land with sea all around it. The snow is fresh water; it melts and runs down as a stream. The sea is too salty.",
+      "ifNotYet": "Revisit g2-s03-l02 and g2-s03-l03. Draw a mountain and follow one snowflake down to the sea, naming solid, liquid, fresh and salty.",
+      "standards": [
+        "2-ESS2-2",
+        "2-ESS2-3"
+      ],
+      "lessons": [
+        "g2-s03-l02",
+        "g2-s03-l03"
+      ]
+    },
+    {
+      "id": "g2-s03-check-m2",
+      "prompt": "Say: 'I drew a map. My river starts at the sea, climbs a mountain and ends at the top. I colored the North Pole green for grass. What would you fix?'",
+      "lookFor": "The river should run from the mountain down to the sea. The North Pole should be white, for ice that floats on the ocean.",
+      "ifNotYet": "Revisit g2-s03-l03 and g2-s03-l04. Draw a map with two mistakes each day and let your child catch them.",
+      "standards": [
+        "2-ESS2-2",
+        "2-ESS2-3"
+      ],
+      "lessons": [
+        "g2-s03-l03",
+        "g2-s03-l04"
+      ]
+    }
+  ]
+}

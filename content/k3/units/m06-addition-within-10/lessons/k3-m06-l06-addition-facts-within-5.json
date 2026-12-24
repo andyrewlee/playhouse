@@ -1,0 +1,310 @@
+{
+  "id": "k3-m06-l06",
+  "order": 6,
+  "title": "Addition facts within 5",
+  "strand": "math",
+  "domain": "Math",
+  "week": 20,
+  "standards": ["K.OA.A.5"],
+  "objective": "Your child answers addition facts with totals up to 5 (like 2 + 1, 3 + 2, 4 + 0) quickly and correctly, without counting everything from 1. They use reasoning strategies they can explain: plus 0 stays the same, plus 1 is the next number, doubles (1 + 1, 2 + 2), turn-arounds (1 + 3 is the same as 3 + 1), and partners of 5 seen on their fingers or a five frame.",
+  "objectiveChild": "I can add numbers that make 5 or less quickly, using tricks I understand.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Two index cards cut in half to make paper dominoes",
+    "A marker",
+    "Ten frame mat (use the five frame on the page)",
+    "Two-color counters",
+    "Number cards 0 to 5 (two sets)",
+    "Spinners (1 to 3 face) with a pencil and paper clip",
+    "Paper and pencil",
+    "Two small toys as racers"
+  ],
+  "manipulatives": [
+    "k3-pr-ten-frame",
+    "k3-pr-counters",
+    "k3-pr-number-cards-0-20",
+    "k3-pr-dot-cards",
+    "k3-pr-spinners"
+  ],
+  "vocabulary": [
+    {"word": "fact", "meaning": "A small math problem we can know fast, like 2 + 2 = 4."},
+    {"word": "double", "meaning": "Two of the same number added together, like 2 + 2."},
+    {
+      "word": "turn-around",
+      "meaning": "Switching the order of the numbers. The total stays the same."
+    }
+  ],
+  "checks": [
+    {
+      "id": "k3-m06-l06-c1",
+      "prompt": "'What is 3 + 1?'",
+      "lookFor": "4",
+      "ifNotYet": "Keep playing the games below for a few minutes a day while you start the next lesson. Focus on the facts your child still counts out, and check again in a week.",
+      "standards": ["K.OA.A.5"],
+      "milestone": "4 of 5 correct without counting all from 1, on two different days."
+    },
+    {
+      "id": "k3-m06-l06-c2",
+      "prompt": "'What is 2 + 3?'",
+      "lookFor": "5",
+      "ifNotYet": "Keep playing the games below for a few minutes a day while you start the next lesson. Focus on the facts your child still counts out, and check again in a week.",
+      "standards": ["K.OA.A.5"],
+      "milestone": "4 of 5 correct without counting all from 1, on two different days."
+    },
+    {
+      "id": "k3-m06-l06-c3",
+      "prompt": "'What is 0 + 4?'",
+      "lookFor": "4",
+      "ifNotYet": "Keep playing the games below for a few minutes a day while you start the next lesson. Focus on the facts your child still counts out, and check again in a week.",
+      "standards": ["K.OA.A.5"],
+      "milestone": "4 of 5 correct without counting all from 1, on two different days."
+    },
+    {
+      "id": "k3-m06-l06-c4",
+      "prompt": "'What is 1 + 1?'",
+      "lookFor": "2",
+      "ifNotYet": "Keep playing the games below for a few minutes a day while you start the next lesson. Focus on the facts your child still counts out, and check again in a week.",
+      "standards": ["K.OA.A.5"],
+      "milestone": "4 of 5 correct without counting all from 1, on two different days."
+    },
+    {
+      "id": "k3-m06-l06-c5",
+      "prompt": "'Tell me two numbers that add to 5.'",
+      "lookFor": "Any of 0 + 5, 1 + 4, 2 + 3 and turn-arounds",
+      "ifNotYet": "Keep playing the games below for a few minutes a day while you start the next lesson. Focus on the facts your child still counts out, and check again in a week.",
+      "standards": ["K.OA.A.5"],
+      "milestone": "4 of 5 correct without counting all from 1, on two different days."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m06-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Facts to 5",
+        "instructions_parent": "Read each fact to your child. They can use the five frame and counters, or their fingers. They write the answer. Ask them to tell you which trick they used on two of them. There is no time limit.",
+        "items": [
+          {"type": "equation-blanks", "expression": "4 + 1 = __"},
+          {"type": "equation-blanks", "expression": "2 + 2 = __"},
+          {"type": "equation-blanks", "expression": "0 + 5 = __"},
+          {"type": "equation-blanks", "expression": "1 + 3 = __"},
+          {"type": "equation-blanks", "expression": "3 + 2 = __"},
+          {
+            "type": "fill-frame",
+            "number": 4,
+            "frame": "five",
+            "prompt": "Show a fact that makes 4. Write it: __ + __ = 4"
+          }
+        ]
+      }
+    ],
+    "manipulatives": [
+      "k3-pr-ten-frame",
+      "k3-pr-counters",
+      "k3-pr-number-cards-0-20",
+      "k3-pr-dot-cards",
+      "k3-pr-spinners"
+    ]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "build",
+        "say": "Show the fact. Red for the first number, yellow for the second. Make 4.",
+        "target": 4,
+        "container": "five-frame",
+        "item": "counter",
+        "twoColor": true,
+        "hints": [
+          "Put some red counters in first and count them. How many red did you put?",
+          "Now add yellow and count on from your red ones. Stop when you say 4. How many in all?"
+        ]
+      },
+      {
+        "type": "build",
+        "say": "Make 5.",
+        "target": 5,
+        "container": "five-frame",
+        "item": "counter",
+        "twoColor": true,
+        "hints": [
+          "Put some red counters in first and count them. How many red did you put?",
+          "Now add yellow and count on from your red ones. Stop when you say 5. How many in all?"
+        ]
+      },
+      {
+        "type": "build",
+        "say": "Make 3.",
+        "target": 3,
+        "container": "five-frame",
+        "item": "counter",
+        "twoColor": true,
+        "hints": [
+          "Put some red counters in first and count them. How many red did you put?",
+          "Now add yellow and count on from your red ones. Stop when you say 3. How many in all?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Use a smart trick. What's the answer?",
+        "a": 4,
+        "b": 1,
+        "op": "+",
+        "options": [4, 5, 6],
+        "answer": 5,
+        "hints": [
+          "Plus one means just one more. Say 4. What comes next?",
+          "Hold up 4 fingers. Put up one more. How many now?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Use a smart trick. What's the answer?",
+        "a": 2,
+        "b": 2,
+        "op": "+",
+        "options": [3, 4, 5],
+        "answer": 4,
+        "hints": [
+          "This is a double: 2 and 2. Can you show 2 on each hand?",
+          "Now count all the fingers you are holding up. How many?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Use a smart trick. What's the answer?",
+        "a": 3,
+        "b": 0,
+        "op": "+",
+        "options": [2, 3, 4],
+        "answer": 3,
+        "hints": [
+          "Plus zero means nothing more came. How many were there at the start?",
+          "If no more come, does the number change?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Use a smart trick. What's the answer?",
+        "a": 1,
+        "b": 3,
+        "op": "+",
+        "options": [3, 4, 5],
+        "answer": 4,
+        "hints": [
+          "Use your fingers. How many are in the first group? Hold up 1 fingers.",
+          "Now put up 3 more and count on from 1. How many fingers are up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Use a smart trick. What's the answer?",
+        "a": 3,
+        "b": 2,
+        "op": "+",
+        "options": [4, 5, 6],
+        "answer": 5,
+        "hints": [
+          "Use your fingers. How many are in the first group? Hold up 3 fingers.",
+          "Now put up 2 more and count on from 3. How many fingers are up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Use a smart trick. What's the answer?",
+        "a": 2,
+        "b": 1,
+        "op": "+",
+        "options": [2, 3, 4],
+        "answer": 3,
+        "hints": [
+          "Plus one means just one more. Say 2. What comes next?",
+          "Hold up 2 fingers. Put up one more. How many now?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which trick helps? Sort each fact.",
+        "bins": [{"text": "plus 1"}, {"text": "doubles"}],
+        "items": [
+          {"text": "3 + 1", "bin": 0},
+          {"text": "2 + 2", "bin": 1},
+          {"text": "4 + 1", "bin": 0},
+          {"text": "1 + 1", "bin": 1},
+          {"text": "2 + 1", "bin": 0}
+        ],
+        "hints": [
+          "Look at the second number. Is it a 0, a 1, or the same as the first number?",
+          "Which trick goes with that? Put the card in that group."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which trick helps? Sort each fact.",
+        "bins": [{"text": "plus 0"}, {"text": "plus 1"}],
+        "items": [
+          {"text": "4 + 0", "bin": 0},
+          {"text": "2 + 1", "bin": 1},
+          {"text": "0 + 3", "bin": 0},
+          {"text": "1 + 4", "bin": 1},
+          {"text": "5 + 0", "bin": 0}
+        ],
+        "hints": [
+          "Look at the second number. Is it a 0, a 1, or the same as the first number?",
+          "Which trick goes with that? Put the card in that group."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which trick helps? Sort each fact.",
+        "bins": [{"text": "doubles"}, {"text": "partners of 5"}],
+        "items": [
+          {"text": "2 + 3", "bin": 1},
+          {"text": "1 + 1", "bin": 0},
+          {"text": "4 + 1", "bin": 1},
+          {"text": "2 + 2", "bin": 0},
+          {"text": "3 + 2", "bin": 1}
+        ],
+        "hints": [
+          "Look at the second number. Is it a 0, a 1, or the same as the first number?",
+          "Which trick goes with that? Put the card in that group."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Find the fact that makes the number. Which one makes 5?",
+        "options": [{"text": "2 + 2"}, {"text": "4 + 1"}, {"text": "3 + 1"}],
+        "answer": 1,
+        "hints": [
+          "Try each fact on your fingers. How many does it make?",
+          "Which fact makes the number in the question?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one makes 4?",
+        "options": [{"text": "2 + 2"}, {"text": "3 + 2"}, {"text": "1 + 2"}],
+        "answer": 0,
+        "hints": [
+          "Try each fact on your fingers. How many does it make?",
+          "Which fact makes the number in the question?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one makes 3?",
+        "options": [{"text": "1 + 1"}, {"text": "4 + 0"}, {"text": "2 + 1"}],
+        "answer": 2,
+        "hints": [
+          "Try each fact on your fingers. How many does it make?",
+          "Which fact makes the number in the question?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Make 5 Go Fish: Deal 4 cards each and put the rest in a pile. On your turn, look for two cards in your hand that make 5 (like 2 and 3). If you have none, ask: 'Do you have a 4?' to go with your 1. If not, 'Go fish!' Each pair you make, say the fact aloud: '1 + 4 = 5.'"
+      }
+    ]
+  }
+}

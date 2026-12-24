@@ -1,0 +1,160 @@
+{
+  "id": "g4-m12-l02",
+  "order": 2,
+  "title": "Degrees: counting tiny turns",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.MD.C.5.b", "4.MD.C.5.a", "MP7"],
+  "objective": "Your child learns that an angle that turns through n one-degree angles measures n degrees, written n°. They find the degrees in a full turn (360°), a half turn (180°), a quarter turn (90°) and other fractions of a turn, and use the clock face, where neighboring hour marks are 30° apart, to count degrees.",
+  "objectiveChild": "I can tell how many degrees an angle measures by counting one-degree turns.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Two paper plates, or circles traced around a dinner plate",
+    "A marker",
+    "A strip of paper and a brass fastener, or a pencil, for a clock hand",
+    "A second pencil",
+    "Two dice",
+    "A clock with hands, or a drawing of one",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "degree", "meaning": "The unit for measuring angles. A one-degree angle is 1/360 of a full turn."},
+    {"word": "°", "meaning": "The sign for degrees. 90° means 90 degrees."},
+    {"word": "right angle", "meaning": "A quarter turn, 90°. It looks like the square corner of a sheet of paper."},
+    {"word": "straight angle", "meaning": "A half turn, 180°. Its two rays make a straight line."}
+  ],
+  "prerequisites": ["g4-m12-l01"],
+  "checks": [
+    {
+      "id": "g4-m12-l02-c1",
+      "prompt": "Say: 'An angle turns through 75 one-degree angles. How many degrees does it measure? How many one-degree angles are in a quarter turn?'",
+      "lookFor": "75°, and 90 one-degree angles in a quarter turn, because 360 ÷ 4 = 90.",
+      "ifNotYet": "Mark a paper plate clock with 12 hour marks. 'Each jump between neighboring marks is 30 one-degree angles, so 30°.' Count around by 30s to 90 together, then to 360. Count one turn a day for a week, then ask again.",
+      "standards": ["4.MD.C.5.b"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g4-m12-l02-c2",
+      "prompt": "Show a clock at 4:00. Say: 'How many degrees is the angle between the hands? How do you know?'",
+      "lookFor": "120°, because the hour hand is 4 hour marks from 12 and each mark is 30°, so 4 × 30 = 120.",
+      "ifNotYet": "Move the minute hand from 12 to 1 and say '30°'. Then 1 to 2: '60°'. Keep counting by 30s to 4. Practice one hour a day for a week, then ask again on a new day.",
+      "standards": ["4.MD.C.5.b", "4.MD.C.5.a"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m12-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Degrees: counting tiny turns",
+        "instructions_parent": "Your child writes each answer in degrees in the box. A paper plate clock helps with 5 and 9: each number on the clock is 30° from the next.",
+        "items": [
+          {"type": "problem", "text": "An angle turns through 60 one-degree angles. How many degrees does it measure?", "answer": "box"},
+          {"type": "problem", "text": "Aiyana lands a full spin on her skateboard. How many degrees did she turn?", "answer": "box"},
+          {"type": "problem", "text": "Dmitri jumps off a step and lands facing the other way: a half turn. How many degrees is that?", "answer": "box"},
+          {"type": "problem", "text": "How many degrees in a quarter turn?", "answer": "box"},
+          {"type": "problem", "text": "Lunch is at 12:00 and quiet reading is at 2:00. How many degrees apart are the 12 and the 2 on a clock face?", "answer": "box", "visual": {"kind": "clock", "size": 1.0}},
+          {"type": "problem", "text": "An angle measures 135°. How many one-degree angles does it turn through?", "answer": "box"},
+          {"type": "problem", "text": "A round cake is cut into 8 equal slices from the center. How many degrees is the point of each slice?", "answer": "box"},
+          {"type": "problem", "text": "How many degrees in a three-quarter turn?", "answer": "box"},
+          {"type": "problem", "text": "During Aiyana's swim lesson, the minute hand moves from 12 to 7. How many degrees does it turn?", "answer": "box", "visual": {"kind": "clock", "size": 1.0}},
+          {"type": "problem", "text": "An angle turns through 1/6 of a full turn. How many degrees is that?", "answer": "box"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "An angle that turns through 90 one-degree angles measures 90 degrees. We write it 90°. A full turn is 360°.", "show": [{"text": "90 one-degree angles"}, {"text": "90°"}]},
+      {
+        "type": "equation",
+        "say": "A full turn of 360° is shared into 4 equal quarter turns. How many degrees is a quarter turn?",
+        "a": 360,
+        "b": 4,
+        "op": "÷",
+        "options": [4, 90, 180],
+        "answer": 90,
+        "hints": [
+          "A full turn is 360°. How many quarter turns make a full turn?",
+          "36 ÷ 4 is 9. So what is 360 ÷ 4?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A clock face has 12 hour marks spread evenly around 360°. How many degrees are between neighboring marks?",
+        "a": 360,
+        "b": 12,
+        "op": "÷",
+        "options": [12, 30, 36],
+        "answer": 30,
+        "hints": [
+          "Share 360° equally into 12 jumps. What times 12 makes 360?",
+          "3 × 12 is 36. So what times 12 makes 360?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "The hour hand moves across 4 hour marks, 30° for each mark. How many degrees does it turn?",
+        "a": 4,
+        "b": 30,
+        "op": "×",
+        "options": [34, 90, 120],
+        "answer": 120,
+        "hints": [
+          "Count by 30s, once for each mark: 30, 60, and keep going.",
+          "4 × 3 is 12. So what is 4 × 30?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "An angle turns through 1/8 of a full turn. How many degrees does it measure?",
+        "options": [{"text": "60°"}, {"text": "80°"}, {"text": "45°"}],
+        "answer": 2,
+        "hints": [
+          "A full turn is 360°. Share it into 8 equal parts.",
+          "Half of a quarter turn is an eighth. A quarter turn is 90°. What is half of 90?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Count around a circle by 45°. Which numbers are missing?",
+        "from": 0,
+        "to": 360,
+        "step": 45,
+        "missing": [135, 270],
+        "options": [130, 135, 270, 275],
+        "hints": [
+          "Each jump adds 45. What is 90 + 45?",
+          "Look before the gap after 225. What is 225 + 45?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Leo says a three-quarter turn is 75°. How many degrees is a three-quarter turn really?",
+        "options": [{"text": "75°"}, {"text": "270°"}, {"text": "300°"}],
+        "answer": 1,
+        "hints": [
+          "How many degrees is a single quarter turn?",
+          "A three-quarter turn is 3 quarter turns. What is 3 × 90?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "An angle turns through 25 one-degree angles, and then 25 more. How many degrees does it measure in all?",
+        "options": [{"text": "50°"}, {"text": "25°"}, {"text": "52°"}],
+        "answer": 0,
+        "hints": [
+          "Each one-degree angle adds 1 degree. How many one-degree angles did it turn through altogether?",
+          "What is 25 + 25?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You counted tiny one-degree turns to find how many degrees an angle measures.",
+        "offscreen": "Look at a clock on the hour. Count by 30s from the 12 to the hour hand, and tell your grown-up how many degrees apart the hands are."
+      }
+    ]
+  }
+}

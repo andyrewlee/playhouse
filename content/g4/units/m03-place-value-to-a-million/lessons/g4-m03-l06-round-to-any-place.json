@@ -1,0 +1,154 @@
+{
+  "id": "g4-m03-l06",
+  "order": 6,
+  "title": "Round to any place",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NBT.A.3", "MP6"],
+  "objective": "Your child rounds whole numbers up to 1,000,000 to any place: ten, hundred, thousand, ten thousand or hundred thousand. They round one number to several places, handle numbers that roll over into the next place (996,500 to the nearest ten thousand is 1,000,000), and choose a sensible place to round to for a real situation.",
+  "objectiveChild": "I can round a number up to a million to any place I am asked.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Index cards for the four number cards and six target cards",
+    "Three long strips of paper for number lines",
+    "Sticky notes",
+    "The place-value chart and digit cards",
+    "A highlighter or colored pencil",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "rounding place", "meaning": "The place you are rounding to, such as the nearest hundred or the nearest ten thousand."},
+    {"word": "estimate", "meaning": "A close guess that is easy to work with, often made by rounding."},
+    {"word": "about", "meaning": "A word that tells you a number has been rounded: about 48,000 people."}
+  ],
+  "prerequisites": ["g4-m03-l05"],
+  "checks": [
+    {
+      "id": "g4-m03-l06-c1",
+      "prompt": "Say: 'Round 374,618 to the nearest hundred thousand, the nearest ten thousand and the nearest hundred.'",
+      "lookFor": "400,000 (past 350,000), 370,000 (before 375,000) and 374,600 (before 374,650). Your child names the two numbers for each place.",
+      "ifNotYet": "Highlight the rounding place each time and draw a quick number line with its two numbers and halfway. Round one number to three places each day for a week, then ask again.",
+      "standards": ["4.NBT.A.3"],
+      "milestone": "All checks right on one day, each with the two numbers it sits between."
+    },
+    {
+      "id": "g4-m03-l06-c2",
+      "prompt": "Say: 'Round 39,960 to the nearest hundred. Round 996,500 to the nearest ten thousand.'",
+      "lookFor": "40,000, because 39,960 is between 39,900 and 40,000 and past 39,950. 1,000,000, because 996,500 is between 990,000 and 1,000,000 and past 995,000.",
+      "ifNotYet": "Count on by the rounding place from just below the number (39,800, 39,900, 40,000) to find the next number before rounding. Practice two numbers with 9s a day for a week, then ask again.",
+      "standards": ["4.NBT.A.3"],
+      "milestone": "All checks right on one day, each with the two numbers it sits between."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m03-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Round to any place",
+        "instructions_parent": "Under each number line, your child writes the two numbers the dot sits between and the halfway number, then writes the rounded number in the box. They answer 9 and 10 on the lines.",
+        "items": [
+          {"type": "problem", "text": "A bakery sold 5,748 muffins this year. Round 5,748 to the nearest hundred.", "answer": "box", "box_width": 1.6, "visual": {"kind": "number-line", "from": 5700, "to": 5800, "step": 50.0, "labels": "none", "marks": [5748]}},
+          {"type": "problem", "text": "Round 72,465 to the nearest ten.", "answer": "box", "box_width": 1.6, "visual": {"kind": "number-line", "from": 72460, "to": 72470, "step": 5.0, "labels": "none", "marks": [72465]}},
+          {"type": "problem", "text": "A city has 238,605 people. Round 238,605 to the nearest hundred thousand.", "answer": "box", "box_width": 1.6, "visual": {"kind": "number-line", "from": 200000, "to": 300000, "step": 50000.0, "labels": "none", "marks": [238605]}},
+          {"type": "problem", "text": "Round the same city's 238,605 people to the nearest thousand.", "answer": "box", "box_width": 1.6, "visual": {"kind": "number-line", "from": 238000, "to": 239000, "step": 500.0, "labels": "none", "marks": [238605]}},
+          {"type": "problem", "text": "Round 461,250 to the nearest hundred.", "answer": "box", "box_width": 1.6, "visual": {"kind": "number-line", "from": 461200, "to": 461300, "step": 50.0, "labels": "none", "marks": [461250]}},
+          {"type": "problem", "text": "Round 819,999 to the nearest ten.", "answer": "box", "box_width": 1.6, "visual": {"kind": "number-line", "from": 819990, "to": 820000, "step": 5.0, "labels": "none", "marks": [819999]}},
+          {"type": "problem", "text": "Round 750,000 to the nearest hundred thousand.", "answer": "box", "box_width": 1.6, "visual": {"kind": "number-line", "from": 700000, "to": 800000, "step": 50000.0, "labels": "none", "marks": [750000]}},
+          {"type": "problem", "text": "A website had 963,000 visitors last month. Round 963,000 to the nearest hundred thousand.", "answer": "box", "box_width": 1.6, "visual": {"kind": "number-line", "from": 900000, "to": 1000000, "step": 50000.0, "labels": "none", "marks": [963000]}},
+          {"type": "problem", "text": "Round 547,382 to the nearest ten thousand, the nearest thousand and the nearest hundred.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write a number that rounds to 60,000 at the nearest ten thousand and to 64,000 at the nearest thousand.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To round to any place, find the two numbers it sits between at that place, then check the halfway point. 386,254 is past 350,000, so to the nearest hundred thousand it rounds to 400,000.", "show": [{"text": "300,000"}, {"text": "350,000"}, {"text": "400,000"}]},
+      {
+        "type": "choose",
+        "say": "Round 238,605 to the nearest hundred thousand.",
+        "options": [{"text": "300,000"}, {"text": "240,000"}, {"text": "200,000"}],
+        "answer": 2,
+        "hints": [
+          "Which two hundred thousands is 238,605 between?",
+          "Halfway between them is 250,000. Is 238,605 before it or past it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Round 5,748 to the nearest hundred.",
+        "options": [{"text": "5,800"}, {"text": "5,700"}, {"text": "6,000"}],
+        "answer": 1,
+        "hints": [
+          "Which two hundreds is 5,748 between?",
+          "Halfway between them is 5,750. Is 5,748 before it or past it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Round 72,465 to the nearest ten.",
+        "options": [{"text": "72,470"}, {"text": "72,460"}, {"text": "72,500"}],
+        "answer": 0,
+        "hints": [
+          "Which two tens is 72,465 between?",
+          "72,465 is exactly halfway between them. What do we do with a number that is exactly halfway?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "652,318 was rounded three ways. Which one is rounded to the nearest ten thousand?",
+        "options": [{"text": "652,000"}, {"text": "700,000"}, {"text": "650,000"}],
+        "answer": 2,
+        "hints": [
+          "A number rounded to the nearest ten thousand has zeros in the thousands place and every place to its right.",
+          "652,318 is between 650,000 and 660,000. Is it before or past 655,000?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Round 996,500 to the nearest ten thousand.",
+        "options": [{"text": "1,000,000"}, {"text": "990,000"}, {"text": "997,000"}],
+        "answer": 0,
+        "hints": [
+          "What ten thousand comes after 990,000?",
+          "Halfway between 990,000 and the next ten thousand is 995,000. Is 996,500 before it or past it?"
+        ],
+        "praise": "You rolled all the way up to one million."
+      },
+      {
+        "type": "sort",
+        "say": "Round each number to the nearest hundred. Put it in the right box.",
+        "bins": [{"text": "Rounds to 8,400"}, {"text": "Rounds to 8,500"}],
+        "items": [
+          {"text": "8,449", "bin": 0},
+          {"text": "8,450", "bin": 1},
+          {"text": "8,372", "bin": 0},
+          {"text": "8,516", "bin": 1},
+          {"text": "8,351", "bin": 0},
+          {"text": "8,549", "bin": 1}
+        ],
+        "hints": [
+          "For each number, find the two hundreds it sits between.",
+          "Look at the tens and ones together. 50 or more rounds up to the next hundred."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A town has 48,362 people. A sign shows the number rounded to the nearest thousand. What does the sign say?",
+        "options": [{"text": "49,000"}, {"text": "48,000"}, {"text": "50,000"}],
+        "answer": 1,
+        "hints": [
+          "Which two thousands is 48,362 between?",
+          "Halfway between them is 48,500. Is 48,362 before it or past it?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You rounded big numbers to any place.",
+        "offscreen": "Pick one big number with your grown-up and round it to the nearest ten, hundred, thousand and ten thousand. Which one would you use to tell a friend about it?"
+      }
+    ]
+  }
+}

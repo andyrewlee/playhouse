@@ -1,0 +1,246 @@
+{
+  "id": "g4-r02",
+  "number": 31,
+  "title": "Reading to learn",
+  "theme": "Explaining with details and inferences, main ideas and summaries, science words and school words, how a text is built, what happened and why in history and technology, firsthand and secondhand accounts, combining two texts, reasons and evidence, and reading timelines, diagrams and graphs, and reading stretch texts with fix-ups and a little help, with a reading log and a writing calendar.",
+  "lessons": ["g4-r02-l01", "g4-r02-l02", "g4-r02-l03", "g4-r02-l04", "g4-r02-l05", "g4-r02-l06", "g4-r02-l07", "g4-r02-l08"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g4-r02-check-01",
+      "prompt": "Read Sea Turtles: Ocean Travelers together. Ask: 'How does a mother sea turtle make her nest? Show me the sentences that tell you.'",
+      "lookFor": "At night she crawls onto a sandy beach, digs a deep hole with her back flippers, lays about 100 eggs, covers them with sand and crawls back to the sea. Your child points to the sentences in From Egg to Ocean.",
+      "ifNotYet": "Revisit g4-r02-l01. After each information text this week, ask one question the text answers directly and find the exact sentences together. Then redo this standard's items on a new day.",
+      "standards": ["RI.4.1"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r02-l01", "g4-r02-l02"]
+    },
+    {
+      "id": "g4-r02-check-02",
+      "prompt": "Point to From Egg to Ocean. Ask: 'What is the main idea of this part? How do the key details support it?'",
+      "lookFor": "Sea turtles start life in a nest of eggs on a beach and race to the ocean as hatchlings. Details: the mother lays about 100 eggs and leaves; they stay warm about two months; the hatchlings dig out and race to the water at night. Your child explains how each detail is part of that journey.",
+      "ifNotYet": "Revisit g4-r02-l02. Write a headline for each paragraph of an article, then one headline for the whole part. Then redo this standard's items on a new day.",
+      "standards": ["RI.4.2"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r02-l02"]
+    },
+    {
+      "id": "g4-r02-check-03",
+      "prompt": "Ask: 'What happens when hatchlings see bright lights from houses and streets, and why? Use the text.'",
+      "lookFor": "Hatchlings crawl toward the brightest horizon, which on a natural beach is over the water. Bright lights confuse them, so they crawl away from the sea toward roads and parking lots, where they can dry out or be run over.",
+      "ifNotYet": "Revisit g4-r02-l05. Make a cause and effect chain on cards for a science or history event and say because or as a result at each link. Then redo this standard's items on a new day.",
+      "standards": ["RI.4.3"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r02-l05"]
+    },
+    {
+      "id": "g4-r02-check-04",
+      "prompt": "Point to 'she lays a clutch, or group, of about 100 eggs' and to the word hatchlings. Ask: 'What do clutch and hatchlings mean here? Which clue helped you?'",
+      "lookFor": "Clutch: a group of eggs laid at one time, with the clue 'or group'. Hatchlings: baby turtles that have just broken out of their eggs, with the clue 'the baby turtles, called hatchlings' and the word part hatch.",
+      "ifNotYet": "Revisit g4-r02-l03. Play Word detective cards with any science book, naming the clue each time. Then redo this standard's items on a new day.",
+      "standards": ["RI.4.4"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r02-l03"]
+    },
+    {
+      "id": "g4-r02-check-05",
+      "prompt": "Point to Sea Turtles and Land Turtles. Ask: 'How is this part organized? Show me the signal words.'",
+      "lookFor": "Comparison: it tells how sea turtles and land turtles are alike and different. Signal words: both, however, different, unlike, but.",
+      "ifNotYet": "Revisit g4-r02-l04. Play Structure sort with recipes, articles and book pages. Then redo this standard's items on a new day.",
+      "standards": ["RI.4.5"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r02-l04"]
+    },
+    {
+      "id": "g4-r02-check-06",
+      "prompt": "Read The Night the Sand Moved together. Ask: 'Which text is a firsthand account and which is secondhand? How is the focus of each one different?'",
+      "lookFor": "Jonah's story is firsthand: he was there and tells what he saw and felt at one nest. Sea Turtles: Ocean Travelers is secondhand: it explains facts about all sea turtles, how they nest and why lights are a danger.",
+      "ifNotYet": "Revisit g4-r02-l06. With any news story that has an interview, ask 'Who was there? What does each person focus on?' Then redo this standard's items on a new day.",
+      "standards": ["RI.4.6"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r02-l06"]
+    },
+    {
+      "id": "g4-r02-check-07",
+      "prompt": "Show the timeline A nest's story. Ask: 'About how long after the eggs are laid do the hatchlings dig out? What does the timeline show that the text doesn't?'",
+      "lookFor": "About two months. The timeline shows all the events in order on one line, and adds that many years later a grown female may come back to nest on the same beach.",
+      "ifNotYet": "Revisit g4-r02-l05. Read a timeline in any history book or museum sign together, one mark at a time. Then redo this standard's items on a new day.",
+      "standards": ["RI.4.7"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r02-l05", "g4-r02-l07"]
+    },
+    {
+      "id": "g4-r02-check-08",
+      "prompt": "Point to Keep the Beach Dark. Ask: 'What is the author's point? What are the reasons, and what evidence supports each one?'",
+      "lookFor": "Point: beach towns where sea turtles nest should keep their beaches dark at night in nesting season. Reasons: lights put hatchlings in danger (volunteers found hatchlings crossing roads and parking lots after following lights); the solution is simple (towns that turn off lights or use dim, low, red or amber lights have hatchlings that find the sea).",
+      "ifNotYet": "Revisit g4-r02-l07. Draw a tree with the point on the trunk, reasons on the branches and evidence as leaves, for any ad or letter. Then redo this standard's items on a new day.",
+      "standards": ["RI.4.8"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r02-l07"]
+    },
+    {
+      "id": "g4-r02-check-09",
+      "prompt": "Ask: 'Why did the hatchlings in Jonah's story head for the silvery water, and why did one turn toward the house? Use information from both texts.'",
+      "lookFor": "Hatchlings crawl toward the brightest horizon (article); on Jonah's beach the moon was shining on the waves, so the water was brightest (Jonah). The porch light was brighter, so one turned toward it until the light went off. Your child joins information from both texts.",
+      "ifNotYet": "Revisit g4-r02-l06. Make two columns, one per text, and find part of the answer in each before saying it together. Then redo this standard's items on a new day.",
+      "standards": ["RI.4.9"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r02-l06"]
+    },
+    {
+      "id": "g4-r02-check-10",
+      "prompt": "Ask your child to read From Egg to Ocean aloud on their own.",
+      "lookFor": "Reads it with help on no more than two or three words and can tell you what the hatchlings do when they come out.",
+      "ifNotYet": "Revisit g4-r02-l01 and g4-r02-l03. Take turns reading paragraphs of a science or history text every day this week. Then redo this standard's items on a new day.",
+      "standards": ["RI.4.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r02-l01", "g4-r02-l03"]
+    },
+    {
+      "id": "g4-r02-check-11",
+      "prompt": "Ask: 'What do you think might happen to the hatchlings from a nest in a very hot summer? The text doesn't say. Which details help you infer?'",
+      "lookFor": "More of them would be female. Details: the eggs stay in the warm sand for about two months, and warmer sand produces more females.",
+      "ifNotYet": "Revisit g4-r02-l01. Ask 'What does the text say about warm sand? What would a hot summer do to the sand?' and put the two together. Then redo this standard's items on a new day.",
+      "standards": ["RI.4.1"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r02-l01", "g4-r02-l02"]
+    },
+    {
+      "id": "g4-r02-check-12",
+      "prompt": "Ask: 'Summarize Sea Turtles: Ocean Travelers in three or four sentences of your own.'",
+      "lookFor": "For example: Sea turtles are ocean reptiles that breathe air and have flippers instead of legs. Females lay their eggs in nests on beaches, and about two months later the hatchlings race to the sea at night. Bright lights can lead hatchlings the wrong way, so the author thinks beaches should stay dark in nesting season. The main idea first, key details in order, no opinions of the reader's own.",
+      "ifNotYet": "Revisit g4-r02-l02. Play Squeeze it down with any article. Then redo this standard's items on a new day.",
+      "standards": ["RI.4.2"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r02-l02"]
+    },
+    {
+      "id": "g4-r02-check-13",
+      "prompt": "Ask: 'Explain how sea turtle hatchlings get from their eggs to the ocean, step by step. Why do they wait just below the surface before coming out?'",
+      "lookFor": "They break out of their shells, dig up through the sand together, wait just below the surface, then burst out at night and race to the water. They wait until night because the sand is cooler and fewer birds and crabs are hunting.",
+      "ifNotYet": "Revisit g4-r02-l05. Lay the steps out on cards and say why at each one. Then redo this standard's items on a new day.",
+      "standards": ["RI.4.3"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r02-l05"]
+    },
+    {
+      "id": "g4-r02-check-14",
+      "prompt": "Point to horizon in Lost in the Lights and to nesting season in From Egg to Ocean. Ask: 'What do these mean? How did you figure them out?'",
+      "lookFor": "Horizon: the line where the sky seems to meet the land or sea, from the meaning right after the comma. Nesting season: the time of year when sea turtles come ashore to lay eggs, from the word parts nest and season and the sentences that follow.",
+      "ifNotYet": "Revisit g4-r02-l03. Use the guess variable game with words from any science text. Then redo this standard's items on a new day.",
+      "standards": ["RI.4.4"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r02-l03"]
+    },
+    {
+      "id": "g4-r02-check-15",
+      "prompt": "Point to Lost in the Lights. Ask: 'How is this part organized? Show me the signal words. How is that different from From Egg to Ocean?'",
+      "lookFor": "Cause and effect: lights cause hatchlings to crawl the wrong way (but, as a result). From Egg to Ocean is time order (first, next, then, about two months, when, then).",
+      "ifNotYet": "Revisit g4-r02-l04. Highlight signal words in four colors in any article and decide which structure each part mostly uses. Then redo this standard's items on a new day.",
+      "standards": ["RI.4.5"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r02-l04"]
+    },
+    {
+      "id": "g4-r02-check-16",
+      "prompt": "Ask: 'What information does Jonah give that the article doesn't? What does the article tell that Jonah couldn't know just from watching?'",
+      "lookFor": "Only Jonah: the sand sinking and wiggling like boiling water, the turtles fitting in his palm, the porch light going off, 87 hatchlings, how he felt. Only the article: seven kinds, the leatherback's weight, about 100 eggs, about two months, warm sand making more females, why lights are dangerous.",
+      "ifNotYet": "Revisit g4-r02-l06. Sort details from two accounts of the same event onto two colors of sticky notes. Then redo this standard's items on a new day.",
+      "standards": ["RI.4.6"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r02-l06"]
+    },
+    {
+      "id": "g4-r02-check-17",
+      "prompt": "Show the diagram Which way to the sea? Ask: 'Which way do the hatchlings crawl in each picture, and why? How does the diagram help you understand Lost in the Lights?'",
+      "lookFor": "In the dark-houses picture they crawl to the moonlit water; in the bright-houses picture they crawl toward the houses. The diagram shows the cause and effect at a glance: the arrows point to whatever is brightest.",
+      "ifNotYet": "Revisit g4-r02-l07. Read one sentence from Lost in the Lights, then find the same idea in the diagram together. Then redo this standard's items on a new day.",
+      "standards": ["RI.4.7"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r02-l05", "g4-r02-l07"]
+    },
+    {
+      "id": "g4-r02-check-18",
+      "prompt": "Read: 'Sea turtles are the smartest animals in the ocean.' Ask: 'What evidence does the author give for this? Does it help the argument?'",
+      "lookFor": "None; it is a claim without evidence, and nothing in the text shows turtles are smarter than other animals. It doesn't help the argument, which is about keeping hatchlings safe, and a careful reader shouldn't count it.",
+      "ifNotYet": "Revisit g4-r02-l07. After each sentence of an ad or letter, ask 'How do they know?' Then redo this standard's items on a new day.",
+      "standards": ["RI.4.8"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r02-l07"]
+    },
+    {
+      "id": "g4-r02-check-19",
+      "prompt": "Ask your child to write or tell a short paragraph: 'How can people help sea turtle hatchlings reach the ocean?' using information from both texts.",
+      "lookFor": "For example: keep beach lights off or dim, low and red or amber in nesting season, keep flashlights off near a nest, stay back and let the hatchlings crawl on their own, and protect nests with stakes and tape. At least one detail from each text.",
+      "ifNotYet": "Revisit g4-r02-l06. List what each text says about helping, then join the lists into one paragraph together. Then redo this standard's items on a new day.",
+      "standards": ["RI.4.9"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r02-l06"]
+    },
+    {
+      "id": "g4-r02-check-20",
+      "prompt": "Ask your child to read The Night the Sand Moved aloud on their own.",
+      "lookFor": "Reads it with help on no more than two or three words, and the reading sounds like talking.",
+      "ifNotYet": "Revisit g4-r02-l01 and g4-r02-l03. Read a short science or history text together each day this week, taking turns by paragraph. Then redo this standard's items on a new day.",
+      "standards": ["RI.4.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r02-l01", "g4-r02-l03"]
+    },
+    {
+      "id": "g4-r02-check-21",
+      "prompt": "Hand your child a story, play or book of poems from home that they haven't read. Ask them to give one page a light with the three questions, then read for 15 minutes on their own with the pit-stop card and tell you what happened and one thing the text never says outright.",
+      "lookFor": "A light with a reason from Words, Following or Knowing, 15 minutes of reading alone with driver fixes tried before any crew call, an accurate account of what happened, and an inference backed by a detail from the text.",
+      "ifNotYet": "Revisit g4-r02-l08. Read the first chapter together, choosing a driver fix at each hard sentence, then let your child read on alone with the card. Keep the log every day this week. Then redo this standard's items on a new day.",
+      "standards": ["RL.4.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r02-l08"]
+    },
+    {
+      "id": "g4-r02-check-22",
+      "prompt": "Ask your child to read the check poem Hatchling aloud on their own. Then ask: 'Who is speaking? What are the room made of sand and the ceiling falling in? Why does the poem say the waves knock me over twice?'",
+      "lookFor": "Reads it with no more than two or three words of help. A sea turtle hatchling is speaking. The room is the nest in the sand, and the ceiling falling in is the hatchlings digging out. Repeating the line shows the waves keep knocking the turtle down but it keeps going, so it is brave and determined.",
+      "ifNotYet": "Revisit g4-r02-l08. Read a short poem each day this week, first together and then alone, and ask who is speaking and what each picture really is. Then redo this standard's items on a new day.",
+      "standards": ["RL.4.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r02-l08"]
+    },
+    {
+      "id": "g4-r02-check-23",
+      "prompt": "Set a timer for 15 minutes. Ask your child to write, in one sitting, an explanation for a first grader of how sea turtle hatchlings find the ocean and why bright lights confuse them, using the check text.",
+      "lookFor": "A finished explanation in one sitting with at least three accurate facts from the check text in a sensible order, in words and sentences a first grader can follow.",
+      "ifNotYet": "Revisit g4-r02-l08. Do three timed quick writes this week in different subjects, each for a named reader, and read each one aloud to that reader. Then redo this standard's items on a new day.",
+      "standards": ["W.4.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r02-l08"]
+    },
+    {
+      "id": "g4-r02-check-24",
+      "prompt": "Ask: 'Show me your writing calendar and your firefly guide, or another piece you worked on for two weeks. What did you do in the research, reflection and revision sessions? Who tested it, and what did you change?'",
+      "lookFor": "Names a source used for research, a question thought about in reflection, a reader who tried the piece and a real change made in revision. The calendar also shows several quick pieces in different subjects.",
+      "ifNotYet": "Revisit g4-r02-l08. Plan the next long-haul piece together with one short job per session, and sit with your child for the test run and the revision session. Then redo this standard's items on a new day.",
+      "standards": ["W.4.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g4-r02-l08"]
+    },
+    {
+      "id": "g4-r02-check-m1",
+      "prompt": "Point to 'A sea turtle, unlike a land turtle, has long, flat flippers.' Ask: 'What does unlike mean here? How does that word help you know how the whole part is organized?'",
+      "lookFor": "Unlike means different from. It is a comparison signal word, like both and however, so it shows the part compares sea turtles and land turtles. Watch for: does your child work out the word from context and then connect it to the structure?",
+      "ifNotYet": "Revisit g4-r02-l03 and g4-r02-l04. In any information text, find one new signal word, work out its meaning from the sentence, then say which structure it signals. Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["RI.4.4", "RI.4.5"],
+      "lessons": ["g4-r02-l03", "g4-r02-l04"]
+    },
+    {
+      "id": "g4-r02-check-m2",
+      "prompt": "Ask: 'Could Jonah's firsthand story be used as evidence for the author's point in Keep the Beach Dark? Which part of it, and why?'",
+      "lookFor": "Yes: Jonah saw a hatchling turn toward a porch light and turn back toward the sea when the light went off, which supports the reason that lights put hatchlings in danger and that turning them off helps. Your child notices that it is one person's observation of one nest, so it is good support but not proof on its own.",
+      "ifNotYet": "Revisit g4-r02-l06 and g4-r02-l07. When you read an argument, look for a firsthand account of the same topic and ask 'Does what this person saw support the author's reasons?' Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["RI.4.6", "RI.4.8"],
+      "lessons": ["g4-r02-l06", "g4-r02-l07"]
+    }
+  ]
+}

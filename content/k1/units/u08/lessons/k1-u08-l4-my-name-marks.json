@@ -1,0 +1,157 @@
+{
+  "id": "k1-u08-l4",
+  "order": 4,
+  "title": "My Name Marks",
+  "strand": "literacy",
+  "domain": "prewriting",
+  "week": 32,
+  "standards": ["RF.K.1.d", "L.K.1.a"],
+  "skills": ["wr-own-name", "abc-letter-names-upper"],
+  "foundations": ["P-LIT 6", "P-LIT 3", "P-PMP 3"],
+  "objective": "Makes their own marks to stand for their name, then names the letters on their name card.",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "Name cards (to print)",
+    "letter tiles (to print)",
+    "a tray of salt or sand",
+    "short chunky crayons",
+    "one of your child's drawings with no name on it",
+    "big paper taped to a wall or table",
+    "a red card and a green card",
+    "4 feeling faces"
+  ],
+  "manipulatives": ["name-cards", "letter-tiles"],
+  "vocabulary": ["name", "marks", "letter", "my"],
+  "review": [
+    "k1-u01-l3",
+    "k1-u01-l4",
+    "k1-u02-l4",
+    "k1-u03-l2",
+    "k1-u03-l4",
+    "k1-u04-l4",
+    "k1-u06-l4"
+  ],
+  "prerequisites": ["k1-u03-l2", "k1-u06-l4"],
+  "checks": [
+    {
+      "id": "k1-u08-l4-check",
+      "prompt": "On a review day, give your child paper and a crayon. Say: \"Make your name marks. Then tell me the letters on your name card.\"",
+      "lookFor": "your child makes marks on their own and calls them their name, then names their first letter and at least one more on the card.",
+      "ifNotYet": "Not yet looks like: your child won't make marks for their name, or names no letters on the card. Not yet, offer name marks on every drawing for a week and name the card letters with tiles; got it, check again a week later.",
+      "standards": ["RF.K.1.d", "L.K.1.a"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u08-l4.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "My Name Marks",
+        "skill_ids": ["wr-own-name"],
+        "instruction_for_parent": "Your child makes their own marks for their name in the big box, any way they like. Write the date. No model, no tracing, no fixing. Print this page again in week 36.",
+        "layout": "free-draw",
+        "items": [
+          {
+            "prompt": "My name marks",
+            "picture_frame": true,
+            "date_line_for_parent": true,
+            "task": "make your own name marks"
+          }
+        ]
+      },
+      {
+        "title": "My Name Letters",
+        "skill_ids": ["abc-letter-names-upper"],
+        "instruction_for_parent": "Your child's name is printed big with a balloon over each letter. They name each letter and color its balloon.",
+        "layout": "sequence",
+        "items": [
+          {
+            "letters": "{{name_letters}}",
+            "picture": "star",
+            "task": "name each letter and color its balloon"
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. Today they make their own name marks, then name their name letters.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Watch her make marks for her name.",
+        "praise": "She made her own name marks. You can too!",
+        "parentCard": "Say: Any marks can be your name marks.",
+        "show": {"text": "{{child_name}}"}
+      },
+      {
+        "type": "choose",
+        "say": "Tap the letter that starts your name.",
+        "hints": [
+          "Hmm, let's look again.",
+          "Which one starts your name?",
+          "This one starts your name. Tap it!"
+        ],
+        "praise": "You found the first letter of your name.",
+        "parentCard": "Ask: What is that letter called?",
+        "options": [{"text": "{{child_name}}"}, {"picture": "letter-other-1"}],
+        "answer": 0
+      },
+      {
+        "type": "show",
+        "say": "What letter is this in your name?",
+        "hints": [
+          "Let's look again. What letter is this?",
+          "It's in your name. Is it this or that?",
+          "This letter is in your name. Say it with me."
+        ],
+        "praise": "You named a letter in your name.",
+        "parentCard": "Thumbs-up when your child says the letter name.",
+        "show": {"text": "{{child_name}}"}
+      },
+      {
+        "type": "say-aloud",
+        "say": "Make big name marks in the air!",
+        "hints": [
+          "Hold up your arm. Ready?",
+          "Swoop it up, down and round.",
+          "Watch your grown-up, then make yours."
+        ],
+        "praise": "You made big name marks in the air.",
+        "parentCard": "Thumbs-up when your child tries."
+      },
+      {
+        "type": "choose",
+        "say": "Tap your name.",
+        "hints": [
+          "Which card starts with your first letter?",
+          "Hold up your name card. Which one looks the same?",
+          "This one is your name. Tap it!"
+        ],
+        "praise": "You found your name.",
+        "parentCard": "Ask: How do you know it's yours?",
+        "options": [{"picture": "decoy-letter"}, {"text": "{{child_name}}"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Your letter is hiding. Tap the letter that starts your name.",
+        "hints": [
+          "Look at your name card. What is the first letter?",
+          "Is it this one, or this one?",
+          "This one starts your name. Tap it!"
+        ],
+        "praise": "You found the first letter of your name.",
+        "parentCard": "Ask: What is its name?",
+        "options": [{"picture": "letter-other-1"}, {"text": "{{child_name}}"}],
+        "answer": 1
+      },
+      {
+        "type": "done",
+        "say": "All done! Next time you make name marks on big paper.",
+        "offscreen": "Name marks in the air, in salt and with a crayon"
+      }
+    ]
+  }
+}

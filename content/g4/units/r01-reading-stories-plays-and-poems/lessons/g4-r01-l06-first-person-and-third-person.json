@@ -1,0 +1,170 @@
+{
+  "id": "g4-r01-l06",
+  "order": 6,
+  "title": "First person and third person",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.4.6", "RL.4.10"],
+  "objective": "Your child tells first-person narration (a character telling the story with I) from third-person narration (a narrator outside the story, using he, she, they and names). Comparing two tellings of the same event, they explain what each point of view lets the reader know and what it hides, and they read both versions aloud with expression.",
+  "objectiveChild": "I can tell whether a story is told in first person or third person, and explain how the point of view changes what I know.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Both versions of The Volcano, printed in large type",
+    "A paper towel tube",
+    "A stuffed animal",
+    "Two highlighters in different colors",
+    "Index cards",
+    "Two chairs",
+    "Slips of paper",
+    "A pencil",
+    "Eight books from your shelf or the library"
+  ],
+  "vocabulary": [
+    {"word": "narrator", "meaning": "The voice that tells the story."},
+    {"word": "point of view", "meaning": "Who is telling the story, and how much they can see and know."},
+    {"word": "first person", "meaning": "A character in the story tells it, using I, me and we."},
+    {"word": "third person", "meaning": "A narrator outside the story tells it, using he, she, they and the characters' names."},
+    {"word": "pronoun", "meaning": "A word that takes the place of a name, such as I, he, she or they."}
+  ],
+  "prerequisites": ["g4-r01-l05", "g3-r01-l06"],
+  "checks": [
+    {
+      "id": "g4-r01-l06-c1",
+      "prompt": "Point to each version of The Volcano in turn. Ask: 'Is this one told in first person or third person? Prove it with the pronouns.'",
+      "lookFor": "Version 1 is first person: Jada tells it with I and my ('I had planned the volcano', 'I stared at him'). Version 2 is third person: a narrator outside the story uses names and she, he and they ('Jada had planned', 'He studied the photographs').",
+      "ifNotYet": "Highlight every I and my in one color and every he, she and name in another. Ask 'Who is talking: someone in the story, or someone outside it?'",
+      "standards": ["RL.4.6"],
+      "milestone": "Identifies first- and third-person narration and proves it with pronouns."
+    },
+    {
+      "id": "g4-r01-l06-c2",
+      "prompt": "Ask: 'In Jada's version, Marcus just shrugs and walks off. What does the third-person version tell you about that shrug that Jada's version can't? Why can't it?'",
+      "lookFor": "In the third-person version, Marcus is worried he ruined everything and doesn't trust himself to speak. Jada's version can't show that because a first-person narrator only knows what they see, hear and think, and Jada can't see inside Marcus's head, so she thinks he doesn't care.",
+      "ifNotYet": "Act out the shrug. Ask 'If you were Jada, what would you think it means? Now read what Marcus is thinking in Version 2. Could Jada know that?'",
+      "standards": ["RL.4.6"],
+      "milestone": "Compares what two points of view reveal about the same event."
+    },
+    {
+      "id": "g4-r01-l06-c3",
+      "prompt": "Ask your child to read Version 1 aloud as if they were Jada telling the story.",
+      "lookFor": "Reads the whole version with help on no more than a few words, and the voice shows Jada's feelings: angry at the bright paint, surprised when Marcus answers.",
+      "ifNotYet": "Read a paragraph aloud in Jada's voice first, then have your child read it back. Practice the dialogue lines alone before the whole passage.",
+      "standards": ["RL.4.10"],
+      "milestone": "Reads a grade 4 story aloud accurately with expression that fits the narrator."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-r01-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "First person and third person",
+        "instructions_parent": "Your child rereads both versions first, reading Version 2 aloud alone. Read each question aloud; your child answers out loud, pointing to the words in the text, then writes a short answer on the lines.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Who tells Version 1? Which words prove it?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A soccer story says: \"Rafael kicked the ball and wondered if he'd missed. In the stands, his grandmother was hoping he would score.\" Is this first or third person? How can the narrator know both thoughts?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Esi writes in her journal: \"Kwame ate the last dumpling and grinned at me.\" First or third person? Careful!", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Rewrite \"I was so angry my face felt hot\" in third person.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What does Jada think the shrug means? Prove it with her words or actions.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What does the shrug really mean? Which version tells you?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name one thing in Version 2 that Jada's version can't tell. Why can't it?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name one thing Jada's version tells us that Version 2 does not.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "How are the two endings different?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Which version would you choose to tell this story, and why?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read both versions of The Volcano together before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "In first person, a character tells the story and says I. In third person, a narrator outside the story says he, she, they and the characters' names.",
+        "show": {"text": "First person: I, me, my. Third person: he, she, they, names."}
+      },
+      {
+        "type": "sort",
+        "say": "Is each sentence told in first person or third person?",
+        "bins": [{"text": "First person"}, {"text": "Third person"}],
+        "items": [
+          {"text": "I was so angry my face felt hot.", "bin": 0},
+          {"text": "He mixed his paints until midnight.", "bin": 1},
+          {"text": "I stared at him.", "bin": 0},
+          {"text": "Jada stared at him.", "bin": 1}
+        ],
+        "hints": [
+          "Look at the pronoun or name at the start of each sentence.",
+          "If the storyteller calls themself I, it's first person. If they say he or a name, who is talking?"
+        ],
+        "praise": "Yes. The pronouns tell you the point of view."
+      },
+      {
+        "type": "choose",
+        "say": "Why doesn't Jada's version tell us that Marcus read the library book at home?",
+        "options": [
+          {"text": "Marcus never read the book."},
+          {"text": "Jada wasn't there, and a first-person narrator only knows what they see, hear and think."},
+          {"text": "The book isn't important to the story."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Where was Marcus when he read the book? Where was Jada?",
+          "Can Jada tell us about something she didn't see?"
+        ],
+        "praise": "Right. A first-person narrator can only tell what they know."
+      },
+      {
+        "type": "choose",
+        "say": "In Jada's version, Marcus shrugs and walks off. What does the third-person version show about that shrug?",
+        "options": [
+          {"text": "He didn't care about the project at all."},
+          {"text": "He was tired from staying up late."},
+          {"text": "He was worried he had ruined everything and didn't trust himself to speak."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Find the shrug in Version 2. What does the next sentence tell you?",
+          "The third-person narrator can see inside Marcus's head. What is he feeling?"
+        ],
+        "praise": "Yes. The same shrug means something different once we know his thoughts."
+      },
+      {
+        "type": "choose",
+        "say": "Which version lets you know what both Jada and Marcus are thinking?",
+        "options": [
+          {"text": "The third-person version"},
+          {"text": "The first-person version told by Jada"}
+        ],
+        "answer": 0,
+        "hints": [
+          "In Jada's version, whose thoughts do we hear? Only hers, or Marcus's too?",
+          "Which narrator told us what Marcus noticed in the book and how he felt?"
+        ],
+        "praise": "Right. This third-person narrator knows both characters' thoughts."
+      },
+      {
+        "type": "choose",
+        "say": "Jada says, I should have asked him why. Why might the author tell the story in first person?",
+        "options": [
+          {"text": "So we feel Jada's anger and surprise from the inside, and learn the truth when she does."},
+          {"text": "So we know everything Marcus is thinking from the start."},
+          {"text": "So the story can have a cast of characters and stage directions."}
+        ],
+        "answer": 0,
+        "hints": [
+          "In first person, we only know what Jada knows. When does she find out why Marcus painted it that way?",
+          "When do we find out? Is it at the same moment?"
+        ],
+        "praise": "Yes. First person lets us live inside one character and be surprised along with her."
+      },
+      {
+        "type": "done",
+        "say": "You compared two points of view and saw how each one changes the story!",
+        "offscreen": "Tell someone at home about something that happened today in first person, with I. Then tell it again in third person, using your name."
+      }
+    ]
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "id": "g7-w01-l06",
+  "order": 6,
+  "title": "Transitions and conclusions in informative writing",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.7.2.c", "W.7.2.f"],
+  "objective": "Your child uses transitions that fit the relationship between ideas (sequence, cause and effect, comparison and contrast, example and restatement) to make an informative piece hold together, within sections and between them. Your child writes a concluding section that follows from the information: it touches every section, says why the topic matters, and adds no new facts and no opinion.",
+  "objectiveChild": "I can link the ideas in my informative writing with transitions that fit, and end with a conclusion that follows from the information.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "An empty aluminum soda can",
+    "An empty steel soup can, rinsed",
+    "A fridge magnet",
+    "The model piece Around Again: How an Aluminum Can Is Recycled in this lesson, copied or printed in large type",
+    "Index cards",
+    "A marker",
+    "Highlighters in four colors",
+    "Scissors",
+    "Lined paper",
+    "A pencil",
+    "Your child's informative piece from lessons 4 and 5"
+  ],
+  "vocabulary": [
+    {"word": "transition", "meaning": "A word, phrase or clause that shows how two ideas connect, such as next, as a result or unlike."},
+    {"word": "cohesion", "meaning": "The way a piece of writing holds together, so a reader moves smoothly from one idea and one section to the next."},
+    {"word": "sequence transition", "meaning": "A transition that shows the order of steps, such as first, next, after that and finally."},
+    {"word": "restatement", "meaning": "Saying an idea again in different, often simpler, words, signaled by in other words or that is."},
+    {"word": "concluding section", "meaning": "The ending of an informative piece. It sums up the main ideas of every section and says why the topic matters, with no new facts and no opinion."}
+  ],
+  "prerequisites": ["g7-w01-l05", "g7-w01-l03"],
+  "checks": [
+    {
+      "id": "g7-w01-l06-c1",
+      "prompt": "Write these sentences on paper: 'Glass bottles arrive at the plant. They are sorted by color. Clear glass is kept apart from green and brown glass. Colored glass cannot be made into clear glass. The glass is crushed into small pieces called cullet. The cullet is melted and formed into new bottles.' Say: 'Rewrite this so the ideas hold together, with at least four transitions of at least two kinds.'",
+      "lookFor": "At least four fitting transitions of two or more kinds, such as 'When glass bottles arrive at the plant, they are first sorted by color. Clear glass is kept apart from green and brown glass because colored glass cannot be made into clear glass. Next, the glass is crushed into small pieces called cullet. Finally, the cullet is melted and formed into new bottles.' Your child can name each one's job.",
+      "ifNotYet": "Mark a star between each pair of sentences. At each star, ask 'Is this the next step, a reason, a contrast or an example?' Write the job above the star, then pick a transition from that pile of cards.",
+      "standards": ["W.7.2.c"],
+      "milestone": "Links a sequence with fitting transitions of more than one kind."
+    },
+    {
+      "id": "g7-w01-l06-c2",
+      "prompt": "Say: 'A report on the moon has these sections: How the Moon Formed, Why the Moon Has Phases, and How the Moon Causes Tides. Write a concluding section for it.'",
+      "lookFor": "A conclusion that touches all three sections (formation, phases, tides) in a sentence or two, may say why the topic matters (for example, that the moon shapes life on Earth's coasts or helps people understand Earth's history), and adds no new facts and no opinion such as 'The moon is the coolest thing in space.'",
+      "ifNotYet": "Write the three headings on cards. Your child touches each one and says its main idea in a few words, then writes one or two sentences that hold all three, and a last sentence that answers 'Why should a reader care?'",
+      "standards": ["W.7.2.f"],
+      "milestone": "Writes an informative conclusion that touches every section and adds nothing new."
+    },
+    {
+      "id": "g7-w01-l06-c3",
+      "prompt": "Say: 'Read me your informative piece. Point to two transitions inside a section and one that links two sections. Then read me your conclusion and show me where each idea first appeared.'",
+      "lookFor": "Transitions that fit their jobs inside sections, at least one transition or linking sentence that connects one section to the next, and a conclusion that touches every section, says why the topic matters, and adds no new facts and no opinion.",
+      "ifNotYet": "Lay the transition cards beside each section, sorted by job. For the link between sections, ask 'How does this section connect to the one before?' For the conclusion, touch each heading and say its main idea before writing.",
+      "standards": ["W.7.2.c", "W.7.2.f"],
+      "milestone": "Uses transitions within and between sections and concludes with nothing new, without help."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-w01-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Transitions and conclusions in informative writing",
+        "instructions_parent": "Your child writes each answer on the page; read the items aloud if that helps. Item 9 works on your child's own informative piece from Day 1, so have that draft on the table.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Name the four kinds of transitions in informative writing and give one example of each.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Fill the blank: \"Frogs have smooth, wet skin. ___, toads have dry, bumpy skin.\" (Choose: Similarly, In contrast, Next.)", "answer": "none"},
+          {"type": "problem", "text": "Fill the blank: \"The Moon has very little atmosphere. ___, its surface is covered with craters that stay sharp for millions of years.\" (Choose: As a result, For example, Finally.)", "answer": "none"},
+          {"type": "problem", "text": "Fill the blank: \"Photosynthesis turns light energy into chemical energy. ___, plants use sunlight to make their own food.\" (Choose: Unlike, In other words, After that.)", "answer": "none"},
+          {"type": "problem", "text": "Yuki's little brother asked how caterpillars become butterflies. Rewrite Yuki's answer with at least three transitions: \"Caterpillars hatch from eggs. They eat leaves and grow. They form a chrysalis. They change inside it. They come out as butterflies.\"", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Rohan's report has the sections What a Glacier Is and How Glaciers Shape the Land. Write a first sentence for the second section that links it to the first.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name three things an informative conclusion does, and two things it never does.", "answer": "lines", "lines": 3},
+          {"type": "write", "text": "Write a concluding section for a report on hurricanes with the sections What Is a Hurricane?, How a Hurricane Forms, Measuring a Hurricane's Strength, Hurricanes, Typhoons and Cyclones, and When a Hurricane Reaches Land.", "lines": 6},
+          {"type": "write", "text": "Revise your own conclusion so that it touches every section, says why the topic matters and adds nothing new.", "lines": 6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Around Again: How an Aluminum Can Is Recycled together before this game. Your child orders the sorting steps, picks transitions for a contrast and a result, sorts transitions by job, chooses a conclusion that follows from the report and spots a conclusion's mistake.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Transitions show how ideas connect. A conclusion pulls every section together.",
+        "show": {"text": "first, next   |   because, as a result   |   unlike, similarly   |   for example, in other words"}
+      },
+      {
+        "type": "order",
+        "say": "Put the steps of the sorting line in the order Jonah describes them.",
+        "items": [
+          {"text": "Workers and machines pull out trash and large items."},
+          {"text": "Spinning screens lift paper and cardboard off the line."},
+          {"text": "A large magnet pulls steel cans away."},
+          {"text": "An eddy current separator pushes aluminum cans into their own bin."}
+        ],
+        "hints": [
+          "What has to come off the belt before anything can be sorted?",
+          "The magnet can only catch steel. What happens to the aluminum cans the magnet leaves behind?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Fill the blank: Steel cans stick to the magnet. ___, aluminum cans stay on the belt.",
+        "options": [{"text": "In contrast"}, {"text": "For example"}, {"text": "Next"}],
+        "answer": 0,
+        "hints": [
+          "Are the two sentences steps in order, an example, or a difference between two metals?",
+          "Sticking and not sticking are opposites. Which transition shows a difference?"
+        ],
+        "praise": "Yes. In contrast shows how steel and aluminum are different."
+      },
+      {
+        "type": "choose",
+        "say": "Fill the blank: Paper fibers get shorter each time paper is recycled. ___, paper gets weaker with each trip.",
+        "options": [{"text": "For example"}, {"text": "As a result"}, {"text": "Similarly"}],
+        "answer": 1,
+        "hints": [
+          "Does the second sentence give an example, show something alike, or tell what happens because of the first?",
+          "Shorter fibers cause weaker paper. Which transition shows a result?"
+        ],
+        "praise": "Right. As a result shows that weaker paper is caused by shorter fibers."
+      },
+      {
+        "type": "sort",
+        "say": "Does each transition show the order of steps, or a cause and its effect?",
+        "bins": [{"text": "Order of steps"}, {"text": "Cause and effect"}],
+        "items": [
+          {"text": "after that", "bin": 0},
+          {"text": "finally", "bin": 0},
+          {"text": "because", "bin": 1},
+          {"text": "so", "bin": 1}
+        ],
+        "hints": [
+          "Which words could start the next step in a recipe?",
+          "Jonah wrote: Aluminum is not attracted to magnets, so the cans stay on the belt. Is that a step or a reason?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which conclusion follows from Jonah's report?",
+        "options": [{"text": "From a bin to a sorting line, a furnace and a can factory, a used can returns as a new one, and because recycled aluminum needs far less energy, every can recycled saves energy and keeps the metal in use."}, {"text": "Also, glass bottles can be recycled too, and some states pay people five cents for each bottle they return."}, {"text": "I think anyone who throws a can in the trash is lazy."}],
+        "answer": 0,
+        "hints": [
+          "An informative conclusion sums up the sections and says why the topic matters.",
+          "Which choice adds new facts about glass, and which one gives an opinion?"
+        ],
+        "praise": "Yes. It touches every section, says why recycling matters and adds nothing new."
+      },
+      {
+        "type": "choose",
+        "say": "What is wrong with this conclusion? Aluminum recycling is an amazing process. Also, some states pay a deposit for each can returned.",
+        "options": [{"text": "It uses a transition."}, {"text": "It gives an opinion and adds a new fact the report never explained."}, {"text": "It is about aluminum."}],
+        "answer": 1,
+        "hints": [
+          "Is amazing a fact or a feeling? Did the report ever mention deposits?",
+          "A conclusion follows from the information. What doesn't follow here?"
+        ],
+        "praise": "Right. A conclusion adds no opinion and no new facts."
+      },
+      {
+        "type": "done",
+        "say": "You linked ideas with transitions that fit and found a conclusion that follows from the information!",
+        "offscreen": "Explain to a grown-up how you get ready for school, using first, next, because and finally."
+      }
+    ]
+  }
+}

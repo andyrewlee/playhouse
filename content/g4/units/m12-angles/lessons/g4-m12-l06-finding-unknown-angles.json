@@ -1,0 +1,160 @@
+{
+  "id": "g4-m12-l06",
+  "order": 6,
+  "title": "Finding unknown angles",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.MD.C.7", "MP4"],
+  "objective": "Your child finds an unknown angle in a diagram or a word problem by adding or subtracting. They use wholes they know (a right angle is 90°, a straight angle is 180°, a full turn is 360°), write an equation with a letter for the unknown angle, such as a + 35 = 90, and check that the answer makes sense.",
+  "objectiveChild": "I can write and solve an equation to find an unknown angle.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A door that stops against a wall or doorstop",
+    "Two sheets of paper with square corners",
+    "Scissors",
+    "A clear protractor",
+    "A ruler",
+    "The paper wedges from lesson 5",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "unknown angle", "meaning": "An angle whose measure you have to find. A letter, such as a or x, can stand for it."},
+    {"word": "equation", "meaning": "A number sentence with an equal sign, such as a + 35 = 90."},
+    {"word": "straight angle", "meaning": "An angle of 180°, whose two rays make a straight line."},
+    {"word": "full turn", "meaning": "All the way around a point: 360°."}
+  ],
+  "prerequisites": ["g4-m12-l05"],
+  "checks": [
+    {
+      "id": "g4-m12-l06-c1",
+      "prompt": "Draw a right angle (use the square corner) with a ray inside it. Label one part 28° and the other part x. Say: 'Write an equation and find x. How do you know your answer makes sense?'",
+      "lookFor": "x + 28 = 90 (or 90 - 28 = x), x = 62°, with a check such as '62 + 28 = 90' or measuring the part.",
+      "ifNotYet": "Point to the whole first: 'What is this whole angle?' Write 90 = 28 + ☐ under the drawing. Solve one diagram a day for a week, always naming the whole first, then ask again.",
+      "standards": ["4.MD.C.7"],
+      "milestone": "All 3 checks right on one day."
+    },
+    {
+      "id": "g4-m12-l06-c2",
+      "prompt": "Draw a straight line with a ray coming out of a point on it. Label one angle 115°. Say: 'What does the other angle measure? Write the equation you used.'",
+      "lookFor": "65°, with 180 - 115 = 65 or 115 + a = 180.",
+      "ifNotYet": "Lay a ruler along the straight line and ask 'How many degrees is a straight angle?' Then cover the 115° part with a card and solve. Do one straight-line problem a day for a week, then ask again.",
+      "standards": ["4.MD.C.7"],
+      "milestone": "All 3 checks right on one day."
+    },
+    {
+      "id": "g4-m12-l06-c3",
+      "prompt": "Say: 'A skater spins 150°, stops, then keeps spinning the same way until the whole spin is 360°. How many more degrees did the skater spin? Write an equation with a letter.'",
+      "lookFor": "210°, with an equation such as 150 + s = 360 or 360 - 150 = s.",
+      "ifNotYet": "Act it out: stand and turn a little less than a half turn, then finish the full turn. 'Which part do we know? Which part is unknown? What is the whole?' Draw a circle and shade the 150° part. Solve one turn story a day for a week, then ask again.",
+      "standards": ["4.MD.C.7"],
+      "milestone": "All 3 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m12-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Finding unknown angles",
+        "instructions_parent": "In the work space your child draws a quick sketch for each problem and writes an equation with a letter, then writes the answer in degrees in the box.",
+        "items": [
+          {"type": "problem", "text": "A right angle is split into 50° and x. Find x.", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "A straight angle is split into 100° and y. Find y.", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "A right angle is split into 15° and z. Find z.", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "Lucía's bedroom door was open 20°. Now it is open 85°. How many degrees did it turn?", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "A straight angle is split into three parts: 60°, 70° and w. Find w.", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "Arjun spins 180° on the ice, then keeps spinning the same way until the whole spin is 360°. How many more degrees?", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "Four angles meet around a point: 100°, 100°, 60° and a. Find a.", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "Yusuf's family ate some slices of a pizza cut from the center. The slices left make 225°. What angle do the eaten slices make?", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "Angle m and a 38° angle make a right angle. Write an equation and find m.", "answer": "lines", "lines": 1, "work": 0.4},
+          {"type": "problem", "text": "A fan blade turns 75° and then 75° more. How many more degrees until it has made a half turn?", "answer": "box", "work": 0.55}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To find an unknown angle, start with a whole you know. A right angle is 90°, a straight angle is 180° and a full turn is 360°. Subtract the part you know.", "show": [{"text": "90°"}, {"text": "180°"}, {"text": "360°"}]},
+      {
+        "type": "equation",
+        "say": "A right angle of 90° is split into two parts. A part is 25°. What is the other part?",
+        "a": 90,
+        "b": 25,
+        "op": "-",
+        "options": [55, 65, 75],
+        "answer": 65,
+        "hints": [
+          "The whole angle is a right angle. Do you add or subtract the part you know?",
+          "Count up from 25 to 30, then from 30 to 90. Add the two jumps."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A straight angle is 180°. A part of it is 48°. What is the missing part?",
+        "a": 48,
+        "b": 132,
+        "op": "+",
+        "unknown": "b",
+        "options": [122, 132, 142],
+        "answer": 132,
+        "hints": [
+          "48 plus what makes 180? Count up from 48 to 50 first.",
+          "From 48 to 50 is 2. From 50 to 180 is 130. Add the jumps."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A full turn of 360° is cut into slices. The slices you know make 250°. What angle is the rest?",
+        "a": 360,
+        "b": 250,
+        "op": "-",
+        "options": [110, 120, 210],
+        "answer": 110,
+        "hints": [
+          "The whole is a full turn. Subtract the part you know from it.",
+          "From 250 to 300 is 50. From 300 to 360 is 60. Add the jumps."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A door was open 25°. Now it is open 70°. How many degrees did it turn?",
+        "options": [{"text": "45°"}, {"text": "55°"}, {"text": "95°"}],
+        "answer": 0,
+        "hints": [
+          "The 70° is the whole and the 25° is a part. Is the turn you want the whole or the other part?",
+          "What is 70 - 25? Subtract the tens, then the ones."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A skater turns 90°, then keeps turning until the whole turn is 360°. How many more degrees did the skater turn?",
+        "a": 90,
+        "b": 270,
+        "op": "+",
+        "unknown": "b",
+        "options": [180, 270, 450],
+        "answer": 270,
+        "hints": [
+          "Is 360° the whole turn or a part of it?",
+          "How many 90° quarter turns make 360°? The skater already did the first quarter turn."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Angle a and a 35° angle together make a right angle. Which equation finds angle a?",
+        "options": [{"text": "a + 35 = 90"}, {"text": "a + 35 = 180"}, {"text": "a = 35 + 90"}],
+        "answer": 0,
+        "hints": [
+          "How many degrees is a right angle?",
+          "The two parts add up to the whole. Which equation has the parts on one side and the right angle on the other?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found unknown angles by starting from a whole you know.",
+        "offscreen": "Open a door partway. Estimate how many more degrees it would need to open to make a right angle with the wall."
+      }
+    ]
+  }
+}

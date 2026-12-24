@@ -1,0 +1,176 @@
+/**
+ * Kids, Changes and Connect in a simulated browser, over a stand-in for the server: signed out they
+ * say what signing in gives; signed in a kid is added, a change is put back, an agent is let go.
+ */
+import { GlobalRegistrator } from "@happy-dom/global-registrator"
+import { afterAll, beforeEach, describe, expect, test } from "bun:test"
+
+GlobalRegistrator.register({ url: "http://localhost/" })
+afterAll(() => GlobalRegistrator.unregister())
+
+const { act, mountApp, sleep } = await import("../shell/testing")
+const { pretendAccount } = await import("../account/Account")
+const { newDevice } = await import("../account/Device")
+const { audit } = await import("../a11y-audit")
+
+const KID = {
+	id: "kid1",
+	name: "Mia",
+	level: "k2" as const,
+	interests: ["dinosaurs"],
+	notes: "",
+	changes: 1,
+}
+const AGENT = {
+	id: "agent1",
+	client: "Claude Code",
+	mayWrite: false,
+	connectedAt: "2026-12-20T10:00:00.000Z",
+	lastUsedAt: null,
+}
+const CHANGE = {
+	at: "2026-12-21T10:00:00.000Z",
+	kind: "lesson",
+	id: "k2-u01-l01",
+	title: "Dinosaur rhymes",
+	summary: "New pictures",
+	by: "Claude Code",
+	stands: true,
+}
+let asked: Array<{ line: string; body: string }> = []
+let answers: Record<string, unknown> = {}
+globalThis.fetch = (async (input: RequestInfo | URL, init?: RequestInit) => {
+	const request = new Request(
+		new URL(String(input instanceof Request ? input.url : input), "http://localhost/"),
+		input instanceof Request ? input : init,
+	)
+	const line = `${request.method} ${new URL(request.url).pathname}`
+	asked.push({ line, body: await request.text() })
+	return line in answers ? Response.json(answers[line]) : new Response("no", { status: 503 })
+}) as typeof fetch
+
+const family = (kids: ReadonlyArray<typeof KID>) => ({
+	person: "ada@example.com",
+	kids,
+	agents: [AGENT],
+	pictures: [],
+})
+const signIn = (kids: ReadonlyArray<typeof KID>) =>
+	pretendAccount({
+		_tag: "SignedIn",
+		device: {
+			...newDevice("ada@example.com", "https://playhouse.example/mcp", family(kids)),
+			kid: kids[0]?.id ?? null,
+		},
+	})
+
+let app: Awaited<ReturnType<typeof mountApp>> | null = null
+const open = async (path: string) => {
+	await app?.unmount()
+	window.location.hash = `#/${path}`
+	const el = document.createElement("div")
+	document.body.replaceChildren(el)
+	app = await mountApp(el)
+	await act(() => sleep(60))
+}
+const main = () => document.querySelector("#main")!
+const press = async (name: string, within: ParentNode = document) => {
+	const button = [...within.querySelectorAll<HTMLButtonElement>("button")].find(
+		(b) =>
+			(b.getAttribute("aria-label") ?? b.textContent?.trim()) === name ||
+			b.textContent?.startsWith(`${name}Sav`),
+	)
+	if (!button) throw new Error(`No button "${name}" in: ${main().textContent}`)
+	await act(async () => {
+		button.click()
+		await sleep(60)
+	})
+}
+
+beforeEach(() => {
+	localStorage.clear()
+	asked = []
+	answers = {
+		"GET /api/kids/kid1/changes": [CHANGE, { ...CHANGE, summary: "Changed title", stands: false }],
+		"GET /api/family": family([KID]),
+	}
+})
+
+describe("signed out", () => {
+	test("each page says what signing in is for, and comes back to itself", async () => {
+		pretendAccount({ _tag: "SignedOut", reachable: true, was: null })
+		for (const path of ["kids", "changes", "connect"]) {
+			await open(path)
+			const link = main().querySelector<HTMLAnchorElement>('a[href^="/sign-in"]')!
+			expect(decodeURIComponent(link.getAttribute("href")!)).toBe(`/sign-in?then=/#/${path}`)
+			expect(audit(document.body)).toEqual([])
+		}
+	})
+	test("a copy with no server offers no sign-in", async () => {
+		pretendAccount({ _tag: "SignedOut", reachable: false, was: null })
+		await open("connect")
+		expect(document.querySelector('a[href^="/sign-in"]')).toBeNull()
+	})
+})
+
+describe("signed in", () => {
+	test("a kid needs a name, and is added with their level", async () => {
+		signIn([])
+		await open("kids")
+		expect(main().textContent).toContain("Who are you teaching?")
+		await press("Add a kid")
+		await press("Add kid")
+		expect(main().textContent).toContain("Give them a name")
+		expect(asked.filter((a) => a.line === "POST /api/kids")).toHaveLength(0)
+		const input = document.querySelector<HTMLInputElement>("#kid-name")!
+		await act(async () => {
+			input.value = "Mia"
+			input.dispatchEvent(new Event("input", { bubbles: true }))
+		})
+		expect(audit(document.body)).toEqual([])
+		await press("Add kid")
+		const post = asked.find((a) => a.line === "POST /api/kids")!
+		expect(JSON.parse(post.body)).toMatchObject({ name: "Mia", interests: [] })
+		// the stand-in refuses, so the form stays and says so
+		expect(main().textContent).toContain("Check your connection")
+		expect(document.querySelector<HTMLInputElement>("#kid-name")!.value).toBe("Mia")
+	})
+
+	test("removing a kid asks first", async () => {
+		signIn([KID])
+		await open("kids")
+		await press("Remove Mia", main())
+		expect(asked.some((a) => a.line.startsWith("DELETE"))).toBe(false)
+		expect(document.body.textContent).toContain("This can't be undone")
+	})
+
+	test("changes say what, who and when, and one can be put back", async () => {
+		signIn([KID])
+		await open("changes")
+		expect(main().textContent).toContain("Dinosaur rhymes")
+		expect(main().textContent).toContain("Claude Code")
+		expect(audit(document.body)).toEqual([])
+		// two changes to one lesson, one way back
+		expect(main().textContent).toContain("Changed title")
+		expect(main().querySelectorAll('[aria-label^="Put back"]')).toHaveLength(1)
+		answers["POST /api/kids/kid1/revert"] = []
+		await press("Put back Dinosaur rhymes")
+		expect(JSON.parse(asked.find((a) => a.line.endsWith("/revert"))!.body)).toEqual({
+			id: "k2-u01-l01",
+		})
+	})
+
+	test("connect gives this Playhouse's address and lists agents; letting one go asks first", async () => {
+		signIn([KID])
+		await open("connect")
+		expect(main().textContent).toContain(
+			"claude mcp add --transport http playhouse https://playhouse.example/mcp",
+		)
+		expect(main().textContent).toContain("Can only look")
+		expect(audit(document.body)).toEqual([])
+		await press("Disconnect Claude Code")
+		expect(asked.some((a) => a.line.startsWith("DELETE"))).toBe(false)
+		await press("Disconnect")
+		expect(asked.map((a) => a.line)).toContain("DELETE /api/agents/agent1")
+	})
+})

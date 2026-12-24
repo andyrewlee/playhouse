@@ -1,0 +1,171 @@
+{
+  "id": "g7-m04-l05",
+  "order": 5,
+  "title": "Fractions as decimals with long division",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.NS.A.2.d", "MP8"],
+  "objective": "Your child converts fractions and mixed numbers, positive and negative, to decimals by long division (3/8 = 0.375, −7/12 = −0.58333...). By keeping track of the remainders, they discover why every such decimal either ends (terminates) or falls into a block of digits that repeats forever: there are only so many possible remainders, so once one comes back, the digits repeat.",
+  "objectiveChild": "I can turn a fraction into a decimal with long division and explain why the decimal either ends or repeats.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Three small plates",
+    "Two $1 bills or paper slips marked $1",
+    "20 dimes or paper slips marked 10¢",
+    "20 pennies or paper slips marked 1¢",
+    "A calculator",
+    "Grid paper or lined paper turned sideways, for long division",
+    "A pencil with an eraser",
+    "Colored pencils",
+    "Index cards"
+  ],
+  "vocabulary": [
+    {"word": "terminating decimal", "meaning": "A decimal that ends, such as 0.375. After the last digit, every digit would be 0."},
+    {"word": "repeating decimal", "meaning": "A decimal with a block of digits that repeats forever, such as 0.4545..., where 45 repeats."},
+    {"word": "remainder", "meaning": "What is left over at a step of a division. In long division, the remainders decide the next digits."},
+    {"word": "bar notation", "meaning": "A short way to write a repeating decimal: a bar over the digits that repeat. 0.666... is written 0.6 with a bar over the 6."},
+    {"word": "long division", "meaning": "A way to divide step by step, one digit at a time, bringing down a 0 after the decimal point when needed."}
+  ],
+  "prerequisites": ["g7-m04-l03"],
+  "checks": [
+    {
+      "id": "g7-m04-l05-c1",
+      "prompt": "Say: 'Use long division to write 5/8 and −3/40 as decimals. Show me your remainders.'",
+      "lookFor": "0.625 and −0.075. The remainders for 5 ÷ 8 are 2, 4 and then 0, so it ends. Your child puts the sign in front for −3/40 and divides 3 by 40.",
+      "ifNotYet": "Set up 5.000 ÷ 8 on grid paper with one digit per square, and say each step out loud: divide, multiply, subtract, bring down a 0. Do one fraction with a denominator of 4, 8, 20 or 40 a day for a week.",
+      "standards": ["7.NS.A.2.d"],
+      "milestone": "All checks right on one day, with the remainders shown for at least one."
+    },
+    {
+      "id": "g7-m04-l05-c2",
+      "prompt": "Say: 'Write 7/9 and 5/11 as decimals. How do you know the digits will repeat forever?'",
+      "lookFor": "0.777... and 0.4545... (bar notation is fine). Your child points to a remainder that comes back (7 for 7/9; 5 for 5/11) and says that from then on the division does the same steps again.",
+      "ifNotYet": "Circle each remainder in color as your child works. After each step ask 'Have we seen this remainder before?' Do one repeating fraction a day for a week.",
+      "standards": ["7.NS.A.2.d", "MP8"],
+      "milestone": "All checks right on one day, with the remainders shown for at least one."
+    },
+    {
+      "id": "g7-m04-l05-c3",
+      "prompt": "Say: 'When you divide by 7, which remainders are possible? So could the decimal for a fraction with denominator 7 go on forever without repeating? Explain.'",
+      "lookFor": "Remainders can only be 0, 1, 2, 3, 4, 5 or 6. If a 0 comes up, the decimal ends; if not, there are only 6 other remainders, so one must come back within 6 steps and the digits repeat. So no, it can't go on forever without repeating.",
+      "ifNotYet": "Work 1 ÷ 7 together, listing the remainders in a row (3, 2, 6, 4, 5, 1). Ask 'Which remainders could ever appear? What happens when one comes back?' Ask again in a few days.",
+      "standards": ["7.NS.A.2.d", "MP8"],
+      "milestone": "All checks right on one day, with the remainders shown for at least one."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m04-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Fractions as decimals with long division",
+        "instructions_parent": "Your child divides by hand on the grids, circles the remainders, and checks with a calculator at the end. Have colored pencils ready for the remainders.",
+        "items": [
+          {"type": "info", "text": "Write each fraction as a decimal. Divide on the grid, one digit to a square, and circle each remainder. Put a bar over any digits that repeat."},
+          {"type": "problem", "text": "Mei's digital kitchen scale shows cups as decimals. What does it show for **1/8** cup?", "answer": "box", "box_width": 2.2, "visual": {"kind": "grid", "rows": 7, "cols": 20, "cell": 0.22}},
+          {"type": "problem", "text": "**7/20**", "answer": "box", "box_width": 2.2, "visual": {"kind": "grid", "rows": 5, "cols": 20, "cell": 0.22}},
+          {"type": "problem", "text": "Four pizzas are shared equally by 9 friends, so each gets **4/9** of a pizza.", "answer": "box", "box_width": 2.2, "visual": {"kind": "grid", "rows": 6, "cols": 20, "cell": 0.22}},
+          {"type": "problem", "text": "**5/6**", "answer": "box", "box_width": 2.2, "visual": {"kind": "grid", "rows": 7, "cols": 20, "cell": 0.22}},
+          {"type": "problem", "text": "A share price changed by **−9/16** of a dollar in one day.", "answer": "box", "box_width": 2.2, "visual": {"kind": "grid", "rows": 9, "cols": 20, "cell": 0.22}},
+          {"type": "problem", "text": "Oluwaseun's team scored in 3 of its 11 games: **3/11** of the games.", "answer": "box", "box_width": 2.2, "visual": {"kind": "grid", "rows": 7, "cols": 20, "cell": 0.22}},
+          {"type": "problem", "text": "**−1 4/15**", "answer": "box", "box_width": 2.2, "visual": {"kind": "grid", "rows": 7, "cols": 20, "cell": 0.22}},
+          {"type": "problem", "text": "**2/7**", "answer": "box", "box_width": 2.2, "visual": {"kind": "grid", "rows": 12, "cols": 20, "cell": 0.22}},
+          {"type": "problem", "text": "When you divide 1 by 13, what is the longest the repeating block could possibly be? Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Three thermometers in a freezer read −0.6 °C, −2/3 °C and −5/8 °C. Write them as decimals and put them in order from coldest to warmest.", "answer": "lines", "lines": 1, "work": 0.6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A fraction is a division. 3 divided by 8 is 0.375, and the division ends because the remainder reaches 0.", "show": [{"text": "3/8"}, {"text": "= 3 ÷ 8"}, {"text": "= 0.375"}]},
+      {
+        "type": "choose",
+        "say": "What is 5/8 as a decimal?",
+        "options": [{"text": "0.58"}, {"text": "0.625"}, {"text": "1.6"}, {"text": "0.6"}],
+        "answer": 1,
+        "hints": [
+          "Divide 5 by 8, not 8 by 5. 50 divided by 8 is 6 with 2 left over.",
+          "Bring down a 0: 20 divided by 8 is 2 with 4 left over. Then 40 divided by 8 is 5."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 2/3 as a decimal?",
+        "options": [{"text": "0.666... (the 6 repeats)"}, {"text": "0.23"}, {"text": "0.67, exactly"}, {"text": "1.5"}],
+        "answer": 0,
+        "hints": [
+          "Divide 2 by 3. 20 divided by 3 is 6 with 2 left over.",
+          "The remainder is 2 again, so the next step is the same as the last one. Does it ever stop?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Does each fraction's decimal form end, or repeat forever?",
+        "bins": [{"text": "Ends"}, {"text": "Repeats"}],
+        "items": [
+          {"text": "1/4", "bin": 0},
+          {"text": "3/5", "bin": 0},
+          {"text": "1/3", "bin": 1},
+          {"text": "7/8", "bin": 0},
+          {"text": "5/6", "bin": 1},
+          {"text": "2/11", "bin": 1},
+          {"text": "9/20", "bin": 0}
+        ],
+        "hints": [
+          "Divide each one. If a remainder of 0 shows up, the decimal ends.",
+          "Try 1/3: 10 divided by 3 is 3 with 1 left over, again and again, so it repeats. Check each of the others the same way."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "When you divide 1 by 7, the remainders are 3, 2, 6, 4, 5 and then 1 again. What happens next?",
+        "options": [
+          {"text": "The digits start repeating, because the division is back to where it started."},
+          {"text": "The division ends."},
+          {"text": "The digits keep changing forever and never repeat."}
+        ],
+        "answer": 0,
+        "hints": [
+          "The very first step was 1 divided by 7. What is the remainder now?",
+          "With the same remainder, the next steps are exactly the same as before, so the same digits come out."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is −7/12 as a decimal?",
+        "options": [{"text": "0.58333... (the 3 repeats)"}, {"text": "−0.712"}, {"text": "−1.714..."}, {"text": "−0.58333... (the 3 repeats)"}],
+        "answer": 3,
+        "hints": [
+          "The fraction is negative, so the decimal is negative. Now divide 7 by 12.",
+          "70 divided by 12 is 5 with 10 left over, 100 divided by 12 is 8 with 4 left over, and then 40 divided by 12 keeps giving 3 with 4 left over."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which fraction's decimal form repeats?",
+        "options": [{"text": "3/16"}, {"text": "7/25"}, {"text": "4/15"}],
+        "answer": 2,
+        "hints": [
+          "Divide each one. 3/16 is 0.1875 and 7/25 is 0.28. Do they end?",
+          "4 divided by 15: 40 divided by 15 is 2 with 10 left over, then 100 divided by 15 is 6 with 10 left over again."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Write each number as a decimal, then put them in order from least to greatest.",
+        "items": [{"text": "−2/3"}, {"text": "−5/8"}, {"text": "−0.6"}, {"text": "−1/2"}, {"text": "3/10"}],
+        "hints": [
+          "Negative 2/3 is negative 0.666... and negative 5/8 is negative 0.625.",
+          "For negative numbers, the one farther from 0 is less. Negative 0.666... is farthest left."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You turned fractions into decimals and explained why they end or repeat.",
+        "offscreen": "Pick a fraction with a denominator of 7, 9, 11 or 13, divide it by hand, and then check it on a calculator. Does the calculator show the whole repeating block?"
+      }
+    ]
+  }
+}

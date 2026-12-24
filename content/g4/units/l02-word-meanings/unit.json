@@ -1,0 +1,156 @@
+{
+  "id": "g4-l02",
+  "number": 51,
+  "title": "Word meanings",
+  "theme": "Context clues from definitions, examples and restatements, Greek and Latin roots and affixes, dictionaries, glossaries and thesauruses in print and online, similes and metaphors, idioms, adages and proverbs, and synonyms, antonyms and precise words.",
+  "lessons": ["g4-l02-l01", "g4-l02-l02", "g4-l02-l03", "g4-l02-l04", "g4-l02-l05", "g4-l02-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g4-l02-check-01",
+      "prompt": "Say: 'The tide pool was full of crustaceans, such as crabs, shrimp and barnacles. What are crustaceans? What kind of clue helped you?'",
+      "lookFor": "Sea animals with hard shells, like crabs, shrimp and barnacles, with the example clue (such as) named.",
+      "ifNotYet": "Revisit g4-l02-l01. Play the Clue kind challenge from that lesson with two new sentences a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.4.4.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l02-l01"]
+    },
+    {
+      "id": "g4-l02-check-02",
+      "prompt": "Say: 'Our cat is a statue when it watches birds through the window. Is that a simile or a metaphor? What does it mean?'",
+      "lookFor": "A metaphor, because it says the cat is a statue without like or as; it means the cat stays perfectly still.",
+      "ifNotYet": "Revisit g4-l02-l04. Play Figure it out for about a week, starting with similes, then redo this standard's items on a new day.",
+      "standards": ["L.4.5.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l02-l04"]
+    },
+    {
+      "id": "g4-l02-check-03",
+      "prompt": "Say: 'Auto means self, bio means life and graph means write. What is an autobiography? Tele means far and vis means see. What does television do?'",
+      "lookFor": "An autobiography is the story of a person's life written by that person; television shows pictures from far away. Your child names the meaning of each part.",
+      "ifNotYet": "Revisit g4-l02-l02. Play Root match from that lesson for about a week, 5 minutes on most days, then redo this standard's items on a new day.",
+      "standards": ["L.4.4.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l02-l02"]
+    },
+    {
+      "id": "g4-l02-check-04",
+      "prompt": "Mix up word cards for freezing, cool and cold. Say: 'Put these in order from least to most. Then tell me an antonym for freezing.'",
+      "lookFor": "cool, cold, freezing, and an antonym such as boiling, hot or burning.",
+      "ifNotYet": "Revisit g4-l02-l06. Play Word line stories for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.4.5.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l02-l06"]
+    },
+    {
+      "id": "g4-l02-check-05",
+      "prompt": "Show the sample entry for record from lesson g4-l02-l03. Say: 'Please record the temperature every morning. How do you say record here, and which meaning fits?'",
+      "lookFor": "ri-KORD, with the strong syllable second, and the verb meaning 1: to write something down so it is kept.",
+      "ifNotYet": "Revisit g4-l02-l03. Play the Guide word race from that lesson, choosing words with more than one meaning, for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.4.4.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l02-l03"]
+    },
+    {
+      "id": "g4-l02-check-06",
+      "prompt": "Say: 'The new game system cost an arm and a leg, so we decided to wait for a sale. What does cost an arm and a leg mean? How do you know?'",
+      "lookFor": "Was very expensive, with the clue that the family decided to wait for a sale.",
+      "ifNotYet": "Revisit g4-l02-l05. Play Figure it out with idiom cards for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.4.5.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l02-l05"]
+    },
+    {
+      "id": "g4-l02-check-07",
+      "prompt": "Say: 'Tell me what whined, quizzed and relieved each mean. Then use one of them in a sentence about your week.'",
+      "lookFor": "Whined: complained in a high, unhappy voice. Quizzed: asked lots of questions, one after another. Relieved: feeling better because a worry is gone. A sentence that uses one correctly.",
+      "ifNotYet": "Revisit g4-l02-l06. Reread The Missing Library Book together and act out each word, then use one precise action or feeling word a day at dinner for about a week. Redo this standard's items on a new day.",
+      "standards": ["L.4.6"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l02-l06"]
+    },
+    {
+      "id": "g4-l02-check-08",
+      "prompt": "Say: 'The mountain trail was treacherous. In other words, it was steep, icy and very dangerous. What does treacherous mean? Which words told you?'",
+      "lookFor": "Very dangerous, with the restatement after in other words named as the clue.",
+      "ifNotYet": "Revisit g4-l02-l01. Each day for about a week, say one sentence with a restatement clue (in other words, that is) and have your child find it, then redo this standard's items on a new day.",
+      "standards": ["L.4.4.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l02-l01"]
+    },
+    {
+      "id": "g4-l02-check-09",
+      "prompt": "Say: 'Struct means build and -ion means the act of. The construction of the new bridge took three years. What does construction mean? Does autumn have the root auto in it?'",
+      "lookFor": "The act of building something; autumn only looks like it has auto, because self doesn't fit its meaning.",
+      "ifNotYet": "Revisit g4-l02-l02. Make one word web a day for a root (struct, port, spect, graph) for about a week, checking each word's meaning, then redo this standard's items on a new day.",
+      "standards": ["L.4.4.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l02-l02"]
+    },
+    {
+      "id": "g4-l02-check-10",
+      "prompt": "Say: 'I like Grandma's garden. Grandma's garden was as colorful as a rainbow. Which sentence has a simile? What does the simile mean?'",
+      "lookFor": "The second sentence: the garden is compared to a rainbow, so it had lots of bright colors. In the first sentence, like means enjoy.",
+      "ifNotYet": "Revisit g4-l02-l04. Collect one simile or metaphor a day from books or songs for about a week and explain it, then redo this standard's items on a new day.",
+      "standards": ["L.4.5.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l02-l04"]
+    },
+    {
+      "id": "g4-l02-check-11",
+      "prompt": "Show the thesaurus entry for big from lesson g4-l02-l03. Say: 'Which word fits best: The blank winter coat would not fit in my backpack? Now find that word in the dictionary using guide words, and read me how to say it.'",
+      "lookFor": "Bulky, because it means big and hard to pack or carry. Your child finds it with guide words and reads the respelling, saying the strong syllable first (BUHL-kee).",
+      "ifNotYet": "Revisit g4-l02-l03. Each day for about a week, look up one word from your reading together, read the respelling aloud and choose the meaning that fits, then redo this standard's items on a new day.",
+      "standards": ["L.4.4.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l02-l03"]
+    },
+    {
+      "id": "g4-l02-check-12",
+      "prompt": "Say: 'Many hands make light work. What does this proverb mean? Tell me a time someone might say it.'",
+      "lookFor": "A job is easier and faster when many people help; a fitting time, such as when the whole family cleans up after a party.",
+      "ifNotYet": "Revisit g4-l02-l05. Play the Proverb match-up from that lesson for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.4.5.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l02-l05"]
+    },
+    {
+      "id": "g4-l02-check-13",
+      "prompt": "Say: 'Is timid a synonym or an antonym of brave? Stroll and sprint both mean to move on foot. How are they different?'",
+      "lookFor": "An antonym. A stroll is a slow, relaxed walk; a sprint is running as fast as you can.",
+      "ifNotYet": "Revisit g4-l02-l06. Play Opposite charades from that lesson and act out one set of movement words a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.4.5.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l02-l06"]
+    },
+    {
+      "id": "g4-l02-check-14",
+      "prompt": "Read How Bats Find Food in the Dark from lesson g4-l02-l03 aloud again. Say: 'Explain how a bat finds its food, using the words nocturnal, echolocation and prey.'",
+      "lookFor": "Many bats are nocturnal and hunt at night. They make high sounds and listen for echoes bouncing off their prey, such as moths, to tell where it is. All three words are used correctly.",
+      "ifNotYet": "Revisit g4-l02-l03. Play Glossary maker for about a week, using one science word from the passage each day, then redo this standard's items on a new day.",
+      "standards": ["L.4.6"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g4-l02-l03"]
+    },
+    {
+      "id": "g4-l02-check-m1",
+      "prompt": "Say: 'The thermostat was set too high, so the room grew hotter and hotter. Therm means heat. What do you think a thermostat does? Which clues helped you, the word part or the sentence?'",
+      "lookFor": "It controls how hot or warm a room gets. Your child uses both: therm means heat, and the sentence says it was set too high and the room got hotter.",
+      "ifNotYet": "Revisit g4-l02-l01 and g4-l02-l02. Each day for about a week, find one long word in reading and use both a word part and a sentence clue to explain it. Then try the mixed item again on a new day.",
+      "standards": ["L.4.4.a", "L.4.4.b"],
+      "lessons": ["g4-l02-l01", "g4-l02-l02"]
+    },
+    {
+      "id": "g4-l02-check-m2",
+      "prompt": "Say: 'Dad said, This homework is a piece of cake. You will fly through it like a rocket. Which part is an idiom and which is a simile? What do both mean?'",
+      "lookFor": "A piece of cake is an idiom meaning very easy. Fly through it like a rocket is a simile meaning you will finish very fast.",
+      "ifNotYet": "Revisit g4-l02-l04 and g4-l02-l05. Each day for about a week, say one sentence with an idiom and a simile together and have your child name and explain each. Then try the mixed item again on a new day.",
+      "standards": ["L.4.5.a", "L.4.5.b"],
+      "lessons": ["g4-l02-l04", "g4-l02-l05"]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "g8-s02",
+  "number": 61,
+  "title": "Rocks, time and plates",
+  "theme": "How do we know how old Earth is? Read the order of events in rock layers, follow a rock through all its changes, judge the evidence that continents move, and tell what was made slowly from what was made in a day.",
+  "lessons": ["g8-s02-l01", "g8-s02-l02", "g8-s02-l03", "g8-s02-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g8-s02-check-01",
+      "prompt": "Draw three flat layers, a bend that affects the lower two, and a crack through all three. Say: 'Put these events in order and tell me how you know.'",
+      "lookFor": "Two lower layers settle, they are bent, the third layer settles flat on top, then the crack cuts through everything. Gives a rule for each step.",
+      "ifNotYet": "Revisit g8-s02-l01. Build one dough cliff a day with three events and take turns working out the order.",
+      "standards": ["MS-ESS1-4"],
+      "lessons": ["g8-s02-l01"]
+    },
+    {
+      "id": "g8-s02-check-02",
+      "prompt": "Say: 'A cliff in Montana has a fossil snail just under an ash bed that is 80 million years old. The same snail turns up in a cliff in Texas, just above ash that is 84 million years old. What can you say about the snail, and about the two cliffs?'",
+      "lookFor": "The snail lived between 80 and 84 million years ago, and the layers with the snail in both cliffs are from about the same time.",
+      "ifNotYet": "Revisit g8-s02-l01. Slide the three paper cliffs together again and give the fern its two dates, then invent a new pair of cliffs.",
+      "standards": ["MS-ESS1-4"],
+      "lessons": ["g8-s02-l01"]
+    },
+    {
+      "id": "g8-s02-check-03",
+      "prompt": "Say: 'Start with a piece of granite on a mountaintop. Tell me two different things that could happen to it, and what energy drives each one.'",
+      "lookFor": "For example: weather breaks it into sand and rivers carry it away, driven by the sun; or it is buried, heated and squeezed into metamorphic rock, or melted, driven by Earth's inner heat.",
+      "ifNotYet": "Revisit g8-s02-l02. Put a finger on one kind of rock on the arrow map each day and follow two different arrows out of it.",
+      "standards": ["MS-ESS2-1"],
+      "lessons": ["g8-s02-l02"]
+    },
+    {
+      "id": "g8-s02-check-04",
+      "prompt": "Show: 60 km from the ridge, 2 million years old; 150 km, 5 million; 300 km, 10 million. Say: 'How fast is this seafloor moving, in centimeters a year? What does the pattern prove?'",
+      "lookFor": "30 km in a million years, or 3 centimeters a year. New floor forms at the ridge and moves away, so the plates are moving.",
+      "ifNotYet": "Revisit g8-s02-l03. Rebuild the paper seafloor, write ages on the stripes, and work out one speed at a time.",
+      "standards": ["MS-ESS2-3"],
+      "lessons": ["g8-s02-l03"]
+    },
+    {
+      "id": "g8-s02-check-05",
+      "prompt": "Say: 'Tell me one change to Earth's surface that is slow and huge, and one that is fast and small. How would you measure each?'",
+      "lookFor": "For example, a mountain range rising, measured by satellite over years; and a creek bank sliding in a storm, measured with a tape or photos before and after.",
+      "ifNotYet": "Revisit g8-s02-l04. Write changes on slips and sort them on a grid: fast or slow along one side, small or huge along the other.",
+      "standards": ["MS-ESS2-2"],
+      "lessons": ["g8-s02-l04"]
+    },
+    {
+      "id": "g8-s02-check-06",
+      "prompt": "Say: 'Someone says fossils of the same animal in Africa and South America only prove that the animal could swim. How would you answer? Use other evidence too.'",
+      "lookFor": "Mesosaurus was a small animal of shallow water and couldn't cross an ocean. The rocks and coastlines also match, glacier scratches are found in hot places, and the seafloor shows the ocean opening.",
+      "ifNotYet": "Revisit g8-s02-l03. Play Continents on Trial again and have your child argue the side against moving first.",
+      "standards": ["MS-ESS2-3"],
+      "lessons": ["g8-s02-l03"]
+    },
+    {
+      "id": "g8-s02-check-07",
+      "prompt": "Say: 'A beach loses 40 centimeters a year in quiet years. Then one storm takes 6 meters in a night. How many quiet years is that worth? Which matters more over a century that has three storms like it?'",
+      "lookFor": "15 years. Over a century the quiet years take about 40 meters and three storms take 18, so the slow change does more, but both matter.",
+      "ifNotYet": "Revisit g8-s02-l04. Work out one slow change after 1, 10 and 100 years and compare it with one fast change of your choice.",
+      "standards": ["MS-ESS2-2"],
+      "lessons": ["g8-s02-l04"]
+    },
+    {
+      "id": "g8-s02-check-08",
+      "prompt": "Hold up a rock or a picture of one with bent, shiny bands. Say: 'What probably happened to this, and what did not? How could it end up as sand on a beach?'",
+      "lookFor": "It was heated and squeezed but did not melt. It must be lifted to the surface, then weathered and carried by water to the coast.",
+      "ifNotYet": "Revisit g8-s02-l02. Fold warm chocolate again beside a melted piece, and ask which one has kept its stripes.",
+      "standards": ["MS-ESS2-1"],
+      "lessons": ["g8-s02-l02"]
+    },
+    {
+      "id": "g8-s02-check-m1",
+      "prompt": "Say: 'High on a mountain you find limestone full of sea fossils. An ash bed just under it is 200 million years old. Tell me how old the limestone is, how it formed, and how it got up there.'",
+      "lookFor": "Younger than 200 million years, because it lies above the ash. Shells settled in a sea, were buried and hardened. Plates pushed together and lifted it, a few millimeters a year.",
+      "ifNotYet": "Revisit all four lessons with the Everest passage in lesson 2. Tell it as a story with one sentence for each lesson.",
+      "standards": ["MS-ESS1-4", "MS-ESS2-1", "MS-ESS2-3"],
+      "lessons": ["g8-s02-l01", "g8-s02-l02", "g8-s02-l03"]
+    },
+    {
+      "id": "g8-s02-check-m2",
+      "prompt": "Say: 'The plates on each side of a fault slide past each other at an average of 3 centimeters a year, but the fault has been stuck for 150 years. What happens when it lets go? Is this a fast change or a slow one?'",
+      "lookFor": "It could jump about 4.5 meters in an earthquake (3 cm × 150 = 450 cm). It is both: slow, steady plate motion, released quickly.",
+      "ifNotYet": "Revisit g8-s02-l03 and g8-s02-l04. Push two books slowly past each other with a rubber band around them until they slip, and talk about what was slow and what was fast.",
+      "standards": ["MS-ESS2-2", "MS-ESS2-3"],
+      "lessons": ["g8-s02-l03", "g8-s02-l04"]
+    }
+  ]
+}

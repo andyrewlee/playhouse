@@ -1,0 +1,122 @@
+{
+  "id": "k3-m08",
+  "number": 8,
+  "title": "Counting to 100",
+  "theme": "Math",
+  "weeks": [25, 26, 27, 28],
+  "lessons": ["k3-m08-l01", "k3-m08-l02", "k3-m08-l03", "k3-m08-l04", "k3-m08-l05", "k3-m08-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "k3-m08-check-01",
+      "prompt": "'Count by tens to 100. March a step on each one!'",
+      "lookFor": "10, 20, 30, 40, 50, 60, 70, 80, 90, 100.",
+      "ifNotYet": "Revisit k3-m08-l01, k3-m08-l02, k3-m08-l03, k3-m08-l04, k3-m01-l01. Play: Counting walks: count steps up the stairs or to the mailbox, by ones; then count by tens as you clap (10, 20, 30...). Hundred chart hop (k3-pr-hundred-chart): your child drops a button on a number, you both count on from there to the end of the row. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.A.1"],
+      "milestone": "Secure (mastered): 5 or more of 6 points, with no item at 0 (about 80%). Developing: 3 to 4 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-m08-l01", "k3-m08-l02", "k3-m08-l03", "k3-m08-l04"]
+    },
+    {
+      "id": "k3-m08-check-04",
+      "prompt": "'Start at 27 and count to 35.'",
+      "lookFor": "28, 29, 30, 31, 32, 33, 34, 35.",
+      "ifNotYet": "Revisit k3-m08-l05, k3-m03-l05, k3-m06-l07. Play: Start-anywhere count: you say a number ('Start at 14!'), your child counts on until you say 'Freeze!' Number path race (k3-pr-number-path-game): they count on from their pawn's square, never from 1. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.A.2"],
+      "milestone": "Secure (mastered): 4 or more of 5 points, with no item at 0 (about 80%). Developing: 3 to 3 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-m08-l05"]
+    },
+    {
+      "id": "k3-m08-check-07",
+      "prompt": "'Write 14. Now 17. Now 20.'",
+      "lookFor": "14, 17, 20. Watch for 41 instead of 14: it's common, because we say 'four-teen'. Note it.",
+      "ifNotYet": "Revisit k3-m08-l06, k3-m02-l01, k3-m02-l02, k3-m02-l03. Play: Numeral writing with a finger in salt, sand or shaving cream, then on paper (k3-pr-number-writing). Say the start dot and the stroke out loud. Count-and-label: count a handful of pasta, write the number on a sticky note, check together. Include an empty bowl for 0. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.A.3"],
+      "milestone": "Secure (mastered): 4 or more of 5 points, with no item at 0 (about 80%). Developing: 3 to 3 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-m08-l06"]
+    },
+    {
+      "id": "k3-m08-check-02",
+      "prompt": "'Now count by ones as high as you can, up to 100. You can look at the hundred chart if you get stuck at a new ten.'",
+      "lookFor": "1 to 100 in order. Note where your child stops or stumbles; the change to a new ten (39, 40) is the usual tricky spot.",
+      "ifNotYet": "Revisit k3-m08-l01, k3-m08-l02, k3-m08-l03, k3-m08-l04, k3-m01-l01. Play: Counting walks: count steps up the stairs or to the mailbox, by ones; then count by tens as you clap (10, 20, 30...). Hundred chart hop (k3-pr-hundred-chart): your child drops a button on a number, you both count on from there to the end of the row. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.A.1"],
+      "milestone": "Secure (mastered): 5 or more of 6 points, with no item at 0 (about 80%). Developing: 3 to 4 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-m08-l01", "k3-m08-l02", "k3-m08-l03", "k3-m08-l04"]
+    },
+    {
+      "id": "k3-m08-check-05",
+      "prompt": "'Start at 58 and count to 63.'",
+      "lookFor": "59, 60, 61, 62, 63.",
+      "ifNotYet": "Revisit k3-m08-l05, k3-m03-l05, k3-m06-l07. Play: Start-anywhere count: you say a number ('Start at 14!'), your child counts on until you say 'Freeze!' Number path race (k3-pr-number-path-game): they count on from their pawn's square, never from 1. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.A.2"],
+      "milestone": "Secure (mastered): 4 or more of 5 points, with no item at 0 (about 80%). Developing: 3 to 3 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-m08-l05"]
+    },
+    {
+      "id": "k3-m08-check-08",
+      "prompt": "Put 13 objects in a line. 'Count them and write how many.'",
+      "lookFor": "13.",
+      "ifNotYet": "Revisit k3-m08-l06, k3-m02-l01, k3-m02-l02, k3-m02-l03. Play: Numeral writing with a finger in salt, sand or shaving cream, then on paper (k3-pr-number-writing). Say the start dot and the stroke out loud. Count-and-label: count a handful of pasta, write the number on a sticky note, check together. Include an empty bowl for 0. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.A.3"],
+      "milestone": "Secure (mastered): 4 or more of 5 points, with no item at 0 (about 80%). Developing: 3 to 3 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-m08-l06"]
+    },
+    {
+      "id": "k3-m08-check-03",
+      "prompt": "On the missing-numbers hundred chart, point to two blanks: the one after 36 and the one after 59. 'What number is hiding here?'",
+      "lookFor": "37 and 60.",
+      "ifNotYet": "Revisit k3-m08-l01, k3-m08-l02, k3-m08-l03, k3-m08-l04, k3-m01-l01. Play: Counting walks: count steps up the stairs or to the mailbox, by ones; then count by tens as you clap (10, 20, 30...). Hundred chart hop (k3-pr-hundred-chart): your child drops a button on a number, you both count on from there to the end of the row. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.A.1"],
+      "milestone": "Secure (mastered): 5 or more of 6 points, with no item at 0 (about 80%). Developing: 3 to 4 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-m08-l01", "k3-m08-l02", "k3-m08-l03", "k3-m08-l04"]
+    },
+    {
+      "id": "k3-m08-check-06",
+      "prompt": "'What number comes after 79?'",
+      "lookFor": "80.",
+      "ifNotYet": "Revisit k3-m08-l05, k3-m03-l05, k3-m06-l07. Play: Start-anywhere count: you say a number ('Start at 14!'), your child counts on until you say 'Freeze!' Number path race (k3-pr-number-path-game): they count on from their pawn's square, never from 1. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.A.2"],
+      "milestone": "Secure (mastered): 4 or more of 5 points, with no item at 0 (about 80%). Developing: 3 to 3 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-m08-l05"]
+    },
+    {
+      "id": "k3-m08-check-09",
+      "prompt": "Write 15, __, 17. 'Write the missing number.'",
+      "lookFor": "16.",
+      "ifNotYet": "Revisit k3-m08-l06, k3-m02-l01, k3-m02-l02, k3-m02-l03. Play: Numeral writing with a finger in salt, sand or shaving cream, then on paper (k3-pr-number-writing). Say the start dot and the stroke out loud. Count-and-label: count a handful of pasta, write the number on a sticky note, check together. Include an empty bowl for 0. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.A.3"],
+      "milestone": "Secure (mastered): 4 or more of 5 points, with no item at 0 (about 80%). Developing: 3 to 3 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-m08-l06"]
+    },
+    {
+      "id": "k3-m08-check-m1",
+      "prompt": "'Start at 12 and count to 17.' Then: 'Write the number you stopped on.'",
+      "lookFor": "12, 13, 14, 15, 16, 17; writes 17. Does your child write 17 as 1 then 7, not 7 then 1?",
+      "ifNotYet": "Revisit k3-m08-l05, k3-m08-l06. Play: Count on and write: pick a start card, count on a few numbers, then write where you landed. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["K.CC.A.2", "K.CC.A.3"],
+      "lessons": ["k3-m08-l05", "k3-m08-l06"]
+    },
+    {
+      "id": "k3-m08-check-m2",
+      "prompt": "'Count from 1, and I'll stop you somewhere.' Stop your child at 16. 'Write the number you just said.'",
+      "lookFor": "1 to 16 in order; writes 16. Does your child remember where they stopped?",
+      "ifNotYet": "Revisit k3-m08-l01, k3-m08-l02, k3-m08-l03, k3-m08-l04, k3-m08-l06. Play: Stop and write: count together, clap to stop, and your child writes the last number said. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["K.CC.A.1", "K.CC.A.3"],
+      "lessons": ["k3-m08-l01", "k3-m08-l02", "k3-m08-l03", "k3-m08-l04", "k3-m08-l06"]
+    }
+  ],
+  "manipulativePdfs": [
+    "printables/pdf/k3-pr-hundred-chart.pdf",
+    "printables/pdf/k3-pr-number-line-0-20.pdf",
+    "printables/pdf/k3-pr-ten-sticks.pdf",
+    "printables/pdf/k3-pr-ten-frame.pdf",
+    "printables/pdf/k3-pr-number-cards-0-20.pdf",
+    "printables/pdf/k3-pr-number-path-game.pdf",
+    "printables/pdf/k3-pr-number-writing.pdf",
+    "printables/pdf/k3-pr-double-ten-frame.pdf"
+  ]
+}

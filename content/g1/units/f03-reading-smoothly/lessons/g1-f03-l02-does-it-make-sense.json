@@ -1,0 +1,119 @@
+{
+  "id": "g1-f03-l02",
+  "order": 2,
+  "title": "Does it make sense?",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.1.4.c"],
+  "objective": "Your child learns to check each word they read against the rest of the sentence: does it make sense, and does it look right? When a word doesn't fit, your child stops, goes back to the start of the sentence, looks at all the letters and fixes it.",
+  "objectiveChild": "I can check that what I read makes sense, and fix it when it doesn't.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The reading passage in this lesson, copied out in big print",
+    "Teddy or another stuffed animal",
+    "A note for the fridge",
+    "An index card",
+    "A craft stick or spoon",
+    "Tape",
+    "4 paper strips",
+    "Sticky notes",
+    "Crayons",
+    "A pencil",
+    "10 dried beans or buttons",
+    "A picture book your child knows"
+  ],
+  "vocabulary": [
+    {"word": "make sense", "meaning": "To fit with the other words, so the sentence tells about something that could be real in the story."},
+    {"word": "reread", "meaning": "To go back and read a part again."},
+    {"word": "self-correct", "meaning": "To notice your own mistake and fix it, without anyone telling you."}
+  ],
+  "prerequisites": ["g1-f03-l01"],
+  "checks": [
+    {
+      "id": "g1-f03-l02-c1",
+      "prompt": "Write: 'Bess got in the boat.' Read it aloud wrong on purpose: 'Bess got in the bat.' Ask: 'Did I read it right? How do you know?'",
+      "lookFor": "Your child says it doesn't make sense, because you can't get in a bat, and points to the oa in boat to show it looks wrong too.",
+      "ifNotYet": "Ask the two questions one at a time: 'Can you get in a bat?' Then 'Look at the middle of the word. What letters do you see?' Do two more sentences like this each day.",
+      "standards": ["RF.1.4.c"],
+      "milestone": "Secure: catches the mistake and gives both reasons, sense and letters."
+    },
+    {
+      "id": "g1-f03-l02-c2",
+      "prompt": "While your child reads the passage Rain Day, notice any word read wrong. Wait at the end of the sentence before saying anything.",
+      "lookFor": "Your child stops by the end of the sentence, goes back and fixes the word without being told.",
+      "ifNotYet": "At the end of the sentence, tap the question card and ask, 'Did that make sense?' Let your child find and fix the word. Fade the tap over a few days.",
+      "standards": ["RF.1.4.c"],
+      "milestone": "Secure: fixes at least half of their own mistakes without a prompt."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-f03-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Does it make sense?",
+        "instructions_parent": "Your child reads Rain Day aloud first. Then they read each sentence. If a word is silly, they cross it out and write the word that makes sense in the box; if the sentence makes sense, they put a check in the box.",
+        "items": [
+          {"type": "passage", "part": "Rain Day"},
+          {"type": "problem", "text": "The fish swims in the pond.", "answer": "box"},
+          {"type": "problem", "text": "Hamid's cat sat on his hat.", "answer": "box"},
+          {"type": "problem", "text": "Elif rode her bake up the hill.", "answer": "box"},
+          {"type": "problem", "text": "Bess got in the bat and held the sail.", "answer": "box"},
+          {"type": "problem", "text": "At the picnic, Tomas ate the grapes.", "answer": "box"},
+          {"type": "problem", "text": "The whale has a big fan.", "answer": "box"},
+          {"type": "problem", "text": "The seal is eating a dish.", "answer": "box"},
+          {"type": "oral", "text": "Read: \"Mom put the cake in the pan.\" Cover cake. \"What word makes sense? Now check the letters.\""}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "When you read, check: does it make sense? Does it look right? If not, go back and read it again.", "show": {"text": "Does it make sense?"}},
+      {
+        "type": "choose",
+        "say": "Jake and Bess sat in the box blank. Which word makes sense in the blank?",
+        "options": [{"text": "boat"}, {"text": "bat"}, {"text": "beet"}],
+        "answer": 0,
+        "hints": ["Can two kids sit in a bat or a beet?", "Jake and Bess made something to sail in. Which word fits?"]
+      },
+      {
+        "type": "choose",
+        "say": "Read each sentence. Two of them make sense. Which ones?",
+        "options": [{"text": "Bess put on a red cape."}, {"text": "Bess put on a red cap."}, {"text": "Bess put on a red cup."}],
+        "answer": [0, 1],
+        "hints": ["Can you put on a cup? Can you put on a cape or a cap?", "Find the one that is silly. The other two are the ones that make sense."]
+      },
+      {
+        "type": "choose",
+        "say": "Max read: 'Mom fed the cat. The cat ate the dish.' One word is wrong. Which word should it be?",
+        "options": [{"text": "dish"}, {"text": "dash"}, {"text": "fish"}],
+        "answer": 2,
+        "hints": ["Can a cat eat a dish? Make a picture in your head.", "Look for a word that is a food a cat likes and looks a lot like dish."]
+      },
+      {
+        "type": "sort",
+        "say": "Read each sentence. Does it make sense, or does it need a fix?",
+        "bins": [{"text": "Makes sense"}, {"text": "Needs a fix"}],
+        "items": [
+          {"text": "The fish swims in the pond.", "bin": 0},
+          {"text": "The fish swims in the pan.", "bin": 1},
+          {"text": "I ride my bike up the hill.", "bin": 0},
+          {"text": "I ride my bake up the hill.", "bin": 1},
+          {"text": "We eat cake at the picnic.", "bin": 0},
+          {"text": "We eat coat at the picnic.", "bin": 1}
+        ],
+        "hints": ["Read each one and make a picture in your head. Could that happen?", "Can a fish swim in a pan? Can you eat a coat?"]
+      },
+      {
+        "type": "choose",
+        "say": "Jen read a word wrong, then stopped. What should Jen do next?",
+        "options": [{"text": "Skip it and keep going."}, {"text": "Go back and read the sentence again."}, {"text": "Shut the book."}],
+        "answer": 1,
+        "hints": ["If you skip the mistake, will the story make sense?", "Good readers go back. Which one says that?"]
+      },
+      {"type": "done", "say": "You checked that it made sense, and you fixed it! Now let's read away from the screen.", "offscreen": "Silly sentence switch: a grown-up reads a sentence with one silly word. You catch it and say the word that makes sense."}
+    ]
+  }
+}

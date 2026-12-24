@@ -1,0 +1,246 @@
+{
+  "id": "g2-l01",
+  "number": 50,
+  "title": "Grammar and punctuation",
+  "theme": "Group nouns and tricky plurals, myself and ourselves, irregular past verbs, adjectives and adverbs, building and joining sentences, apostrophes, spelling patterns and the dictionary, and letters with capitals, commas and formal or informal words.",
+  "lessons": ["g2-l01-l01", "g2-l01-l02", "g2-l01-l03", "g2-l01-l04", "g2-l01-l05", "g2-l01-l06", "g2-l01-l07", "g2-l01-l08"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g2-l01-check-01",
+      "prompt": "Say: 'Finish each one with a group noun: a ___ of sheep, a ___ of grapes, a ___ of soccer players.'",
+      "lookFor": "flock (herd is fine too); bunch; team.",
+      "ifNotYet": "Revisit g2-l01-l01. Play Group noun match with the group noun cards for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.2.1.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l01-l01"]
+    },
+    {
+      "id": "g2-l01-check-02",
+      "prompt": "Say: 'Write the short way for each: do not, I am, will not.'",
+      "lookFor": "don't, I'm, won't, each with the apostrophe where the letters were left out.",
+      "ifNotYet": "Revisit g2-l01-l05. Play Squeeze and snip with two contractions a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.2.2.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l01-l05"]
+    },
+    {
+      "id": "g2-l01-check-03",
+      "prompt": "Say: 'Finish these with the past of the verb. Yesterday I ___ on the porch (sit). The cat ___ under the bed (hide). Grandpa ___ us a joke (tell).'",
+      "lookFor": "sat; hid; told.",
+      "ifNotYet": "Revisit g2-l01-l02. Play Yesterday cards with four verbs a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.2.1.d"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l01-l02"]
+    },
+    {
+      "id": "g2-l01-check-04",
+      "prompt": "Write this sentence with no capitals and ask your child to fix it: 'we hiked in the rocky mountains on labor day.'",
+      "lookFor": "We hiked in the Rocky Mountains on Labor Day.",
+      "ifNotYet": "Revisit g2-l01-l07. Play Capital detective with the calendar, a map and food boxes for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.2.2.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l01-l07"]
+    },
+    {
+      "id": "g2-l01-check-05",
+      "prompt": "Say: 'One foot, two ___. One child, three ___. One mouse, lots of ___. One tooth, two ___. One fish, five ___.'",
+      "lookFor": "feet; children; mice; teeth; fish.",
+      "ifNotYet": "Revisit g2-l01-l01. Play One and lots snap for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.2.1.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l01-l01"]
+    },
+    {
+      "id": "g2-l01-check-06",
+      "prompt": "Say: 'Pick the right word. The baby is ___ (quiet or quietly). The baby sleeps ___ (quiet or quietly). How did you decide?'",
+      "lookFor": "quiet; quietly; and a reason: quiet describes the baby, quietly describes how it sleeps.",
+      "ifNotYet": "Revisit g2-l01-l03. Play Adverb charades, asking 'a thing or an action?' before each answer for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.2.1.e"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l01-l03"]
+    },
+    {
+      "id": "g2-l01-check-07",
+      "prompt": "Say: 'Write the greeting and the closing for a letter to your grandma.'",
+      "lookFor": "A greeting such as Dear Grandma, and a closing such as Love, each with a capital at the start and a comma after it.",
+      "ifNotYet": "Revisit g2-l01-l07. Write a short note to someone in the family each day and check the two commas before delivering it for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.2.2.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l01-l07"]
+    },
+    {
+      "id": "g2-l01-check-08",
+      "prompt": "Say: 'Fill in the gaps. I made this sandwich all by ___. We cleaned the kitchen by ___. The twins dressed ___.'",
+      "lookFor": "myself; ourselves; themselves.",
+      "ifNotYet": "Revisit g2-l01-l02. Play By myself, by ourselves with small jobs around the house for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.2.1.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l01-l02"]
+    },
+    {
+      "id": "g2-l01-check-09",
+      "prompt": "Say each word, then a sentence with it, and your child writes it: hedge, stage, coin, enjoy, patch.",
+      "lookFor": "4 or 5 of 5 spelled right, with dge, ge, oi, oy and tch in the right places.",
+      "ifNotYet": "Revisit g2-l01-l06. Play Pattern sort with one pattern pair a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.2.2.d"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l01-l06"]
+    },
+    {
+      "id": "g2-l01-check-10",
+      "prompt": "Say: 'Here is a short sentence: The dog barked. Make it longer by telling what kind of dog, where and when.'",
+      "lookFor": "One complete sentence with all three details, such as The fluffy dog barked at the gate this morning.",
+      "ifNotYet": "Revisit g2-l01-l04. Play Grow a sentence with a new two-word sentence each day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.2.1.f"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l01-l04"]
+    },
+    {
+      "id": "g2-l01-check-11",
+      "prompt": "Say: 'Tell me how you would ask your best friend to borrow a pencil. Now tell me how you would ask the librarian for help finding a book. What changed?'",
+      "lookFor": "A relaxed request to the friend and a polite, complete request to the librarian, and one difference named, such as please, whole sentences or no slang.",
+      "ifNotYet": "Revisit g2-l01-l07. Play Who's listening? with the message and listener cards for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.2.3.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l01-l07"]
+    },
+    {
+      "id": "g2-l01-check-12",
+      "prompt": "Write 'nois' on paper. Say: 'Someone spelled noise like this. Use the dictionary to check it and fix it.' Watch how your child looks it up.",
+      "lookFor": "Your child turns to the n words, uses the guide words to find the page, finds noise and writes it correctly.",
+      "ifNotYet": "Revisit g2-l01-l06 and g2-l01-l08. Play Guide Word Dash with five words a day for about a week, and Circle and Check race after any writing, then redo this standard's items on a new day.",
+      "standards": ["L.2.2.e"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l01-l06", "g2-l01-l08"]
+    },
+    {
+      "id": "g2-l01-check-13",
+      "prompt": "Say: 'Tell me a group noun for all the people who live in our house, and one for all the students in a classroom. Then use one in a sentence.'",
+      "lookFor": "family; class; and a sentence that uses one, such as Our family eats dinner at six.",
+      "ifNotYet": "Revisit g2-l01-l01. Name one group at each meal (a stack of plates, a bunch of bananas, our family) for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.2.1.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l01-l01"]
+    },
+    {
+      "id": "g2-l01-check-14",
+      "prompt": "Say: 'Write two words to show the bowl belongs to the cat. Now write two words to show the hat belongs to Lily.'",
+      "lookFor": "the cat's bowl; Lily's hat, with the apostrophe and s on the owner.",
+      "ifNotYet": "Revisit g2-l01-l05. Play Whose is it? labels around the house for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.2.2.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l01-l05"]
+    },
+    {
+      "id": "g2-l01-check-15",
+      "prompt": "Say: 'Finish this with the past of go and see: Yesterday I ___ to the store and ___ my friend.'",
+      "lookFor": "went; saw.",
+      "ifNotYet": "Revisit g2-l01-l02. Tell three things about each day at bedtime with tricky past verbs for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.2.1.d"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l01-l02"]
+    },
+    {
+      "id": "g2-l01-check-16",
+      "prompt": "Say this sentence twice and your child writes it: 'The children brushed their teeth.'",
+      "lookFor": "children and teeth spelled right, not childs or tooths.",
+      "ifNotYet": "Revisit g2-l01-l01. Write one short sentence with a tricky plural each day, with the pair cards on the table for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.2.1.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l01-l01"]
+    },
+    {
+      "id": "g2-l01-check-17",
+      "prompt": "Hand your child a toy animal. Say: 'Tell me one sentence with an adjective about the animal, and one sentence with an adverb about how it moves.'",
+      "lookFor": "A fitting adjective for the animal and a fitting adverb for its action, such as The fluffy bunny is small. The bunny hops quickly.",
+      "ifNotYet": "Revisit g2-l01-l03. Play Silly sentence swap with adjective and adverb cards for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.2.1.e"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l01-l03"]
+    },
+    {
+      "id": "g2-l01-check-18",
+      "prompt": "Say: 'Write the name of a holiday you like, the name of our state, and the name of a food you can find in our kitchen.'",
+      "lookFor": "Each name starts with a capital, such as Thanksgiving, Ohio and Sunny Crunch cereal (the word cereal can stay lowercase).",
+      "ifNotYet": "Revisit g2-l01-l07. Look for holidays on the calendar, places on a map and product names on boxes, and copy two a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.2.2.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l01-l07"]
+    },
+    {
+      "id": "g2-l01-check-19",
+      "prompt": "Say: 'Which is right: He fixed it hisself, or He fixed it himself? Then fill in the gap: The puppies tired ___ out.'",
+      "lookFor": "He fixed it himself; themselves.",
+      "ifNotYet": "Revisit g2-l01-l02. Say the whole family of -self words together each day (myself, yourself, himself, herself, itself, ourselves, themselves) for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.2.1.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l01-l02"]
+    },
+    {
+      "id": "g2-l01-check-20",
+      "prompt": "Say: 'Join these two sentences with and, but, or or so: It was cold. We wore our hats.' Then: 'Move the when part to the front: We had pizza after the game.'",
+      "lookFor": "It was cold, so we wore our hats. After the game, we had pizza.",
+      "ifNotYet": "Revisit g2-l01-l04. Play Sentence glue with the four joining word cards for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.2.1.f"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l01-l04"]
+    },
+    {
+      "id": "g2-l01-check-21",
+      "prompt": "Write this note with no commas and ask your child to add them: 'Dear Sam / Thanks for the book. / Your friend / Ava'",
+      "lookFor": "Dear Sam, and Your friend, with a comma after each and none after Ava.",
+      "ifNotYet": "Revisit g2-l01-l07. Fix one short note a day that you write without its commas for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.2.2.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l01-l07"]
+    },
+    {
+      "id": "g2-l01-check-22",
+      "prompt": "Say each word, then a sentence with it, and your child writes it: fudge, huge, soil, joy.",
+      "lookFor": "fudge, huge, soil, joy: 3 or 4 of 4, using dge after the short vowel, ge after the long vowel, oi in the middle and oy at the end.",
+      "ifNotYet": "Revisit g2-l01-l06. Keep a pattern notebook and add two words a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.2.2.d"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l01-l06"]
+    },
+    {
+      "id": "g2-l01-check-23",
+      "prompt": "Say: 'Change this to formal words for a note to your teacher: Hey, I gotta go home early today.'",
+      "lookFor": "A polite version, such as Good morning. I need to go home early today.",
+      "ifNotYet": "Revisit g2-l01-l07. Say one message a day two ways, to a pretend friend and a pretend principal for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.2.3.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l01-l07"]
+    },
+    {
+      "id": "g2-l01-check-24",
+      "prompt": "Say: 'Put these words in ABC order: bus, boy, back, bird.' Then show a dictionary page and ask: 'Would the word you are looking for be on this page? How do the guide words tell you?'",
+      "lookFor": "back, bird, boy, bus, with a reason about the second letter, and a correct yes or no that uses the guide words.",
+      "ifNotYet": "Revisit g2-l01-l06. Sort three words a day by their second letter and find one word a day with guide words for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.2.2.e"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l01-l06"]
+    },
+    {
+      "id": "g2-l01-check-m1",
+      "prompt": "Say: 'Write a short thank-you letter to Grandma for a gift. Use a greeting and a closing, one contraction, and one word that shows who owns something.'",
+      "lookFor": "A greeting and a closing, each with a comma; a contraction with its apostrophe in the right spot (I can't wait, I'm happy); and a possessive (Grandma's cookies, my dog's toy). Any holiday or place named has capitals.",
+      "ifNotYet": "Revisit g2-l01-l05 and g2-l01-l07. Each week for a few weeks, your child writes one real note or card to someone in the family and checks the commas and every apostrophe before it is sent. Then try the mixed item again on a new day.",
+      "standards": ["L.2.2.b", "L.2.2.c", "L.2.2.a"],
+      "lessons": ["g2-l01-l05", "g2-l01-l07"]
+    },
+    {
+      "id": "g2-l01-check-m2",
+      "prompt": "Say: 'Tell me about yesterday in one compound sentence. Use a tricky past verb, like ran, ate, saw or went, and an adverb that tells how.'",
+      "lookFor": "One complete sentence with two ideas joined by and, but, or or so, an irregular past verb and a fitting adverb, such as I ran quickly to the park, but it was closed.",
+      "ifNotYet": "Revisit g2-l01-l02, g2-l01-l03 and g2-l01-l04. At bedtime for about a week, your child tells one compound sentence about the day, and you ask, 'How did you do it?' to add an adverb. Then try the mixed item again on a new day.",
+      "standards": ["L.2.1.d", "L.2.1.e", "L.2.1.f"],
+      "lessons": ["g2-l01-l02", "g2-l01-l03", "g2-l01-l04"]
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "id": "g5-m09-l03",
+  "order": 3,
+  "title": "Cubic centimeters, inches, feet and made-up units",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.MD.C.4", "MP5"],
+  "objective": "Your child measures volume by counting unit cubes of different sizes: cubic centimeters (cm³), cubic inches (in³), cubic feet (ft³) and made-up units such as a die. They build a cubic inch and a cubic foot, choose a sensible unit for a job, write volumes with the right unit, and explain why the same box takes more small cubes than big cubes.",
+  "objectiveChild": "I can measure volume in cubic centimeters, cubic inches, cubic feet or a made-up cube and say which unit I used.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The paper cubic inch from lesson 1",
+    "Base-ten ones cubes, or grid paper with 1-centimeter squares",
+    "About 30 dice or sugar cubes",
+    "About 10 bigger cubes such as square wooden blocks",
+    "Newspaper or scrap paper for rolling into sticks",
+    "Tape",
+    "Scissors",
+    "A ruler with inches and centimeters",
+    "Three small boxes such as a tea box",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "cubic centimeter", "meaning": "The volume of a cube with edges 1 centimeter long, about the size of a fingertip. Written cm³."},
+    {"word": "cubic inch", "meaning": "The volume of a cube with edges 1 inch long. Written in³."},
+    {"word": "cubic foot", "meaning": "The volume of a cube with edges 1 foot long, about the size of a big box. Written ft³."},
+    {"word": "made-up unit", "meaning": "Any cube we choose as our unit, like a die or a sugar cube, when everyone uses the same one."}
+  ],
+  "prerequisites": ["g5-m09-l02"],
+  "checks": [
+    {
+      "id": "g5-m09-l03-c1",
+      "prompt": "Say: 'Would you measure the volume of a closet in cubic centimeters, cubic inches or cubic feet? Why? What about a small jewelry box?'",
+      "lookFor": "Cubic feet for the closet, because it is big and would take a huge number of small cubes; cubic centimeters or cubic inches for the jewelry box, because it is small.",
+      "ifNotYet": "Hold the paper cubic inch beside the cubic foot frame. Ask 'Which would you rather count to fill a closet?' Ask again on a new day with a bathtub and a pencil box.",
+      "standards": ["5.MD.C.4"],
+      "milestone": "All three checks right on one day, each with the unit written."
+    },
+    {
+      "id": "g5-m09-l03-c2",
+      "prompt": "Say: 'A box holds 40 dice packed with no gaps. Another person filled the same box with bigger blocks and got 10. Who measured it right?'",
+      "lookFor": "Both are right. The box has the same volume, but the units are different sizes: 40 dice or 10 blocks. Bigger units mean a smaller count.",
+      "ifNotYet": "Fill a small box with dice, then with bigger blocks, and compare the counts together. Ask 'Did the box change, or the unit?' Ask again in two days.",
+      "standards": ["5.MD.C.4"],
+      "milestone": "All three checks right on one day, each with the unit written."
+    },
+    {
+      "id": "g5-m09-l03-c3",
+      "prompt": "Show a drawing of a box packed with 3 layers, with 6 centimeter cubes in each layer. Say: 'Write its volume with the unit.'",
+      "lookFor": "18 cm³ (18 cubic centimeters), written with the cubic unit.",
+      "ifNotYet": "Count the layers together, then write the unit as a word first (cubic centimeters) and then as cm³. Ask again with a box of 2 layers, with 10 inch cubes in each layer.",
+      "standards": ["5.MD.C.4"],
+      "milestone": "All three checks right on one day, each with the unit written."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m09-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Cubic centimeters, inches, feet and made-up units",
+        "instructions_parent": "Your child writes every volume with its unit, either as a word (cubic inches) or with the small 3 (in³). Read the questions aloud if that helps.",
+        "items": [
+          {"type": "problem", "text": "Mei packs a small jewelry box with 20 one-centimeter cubes from a math kit. What is its volume?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "A box is packed with 2 layers, with 8 inch cubes in each layer. What is its volume?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "A storage closet is packed with 3 layers of 6 moving boxes. Each moving box is a cube with 1-foot edges. What is the volume of the space they fill?", "answer": "box", "box_width": 1.8},
+          {"type": "choice", "text": "Which is bigger?", "choices": ["1 cubic inch", "1 cubic centimeter"]},
+          {"type": "choice", "text": "Which unit would you use for a bedroom?", "choices": ["cubic centimeters", "cubic feet"]},
+          {"type": "problem", "text": "Dmitri fills a pencil box with 36 dice. Aroha fills the same pencil box with 12 wooden blocks. Which cube is bigger, the die or the block? How do you know?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write 15 cubic centimeters and 15 cubic feet with the small 3. Which is more space?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Chidi wrote the volume of a box as 24 in². What should Chidi write?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "A desk drawer is packed with 4 layers, with 9 inch cubes in each layer. What is its volume?", "answer": "box", "box_width": 1.8}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "We can count cubes of different sizes. A cube with 1 centimeter edges is 1 cubic centimeter, written cm³. There are cubic inches and cubic feet too.", "show": [{"text": "1 cm³"}, {"text": "1 in³"}, {"text": "1 ft³"}]},
+      {
+        "type": "choose",
+        "say": "Which unit makes the best sense for the volume of a closet?",
+        "options": [{"text": "cubic centimeters"}, {"text": "cubic feet"}, {"text": "square feet"}],
+        "answer": 1,
+        "hints": [
+          "Is a closet big or small? Would tiny cubes take a long time to count?",
+          "Square feet measure a floor, not the space above it. Which cubic unit is big?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A box is packed with 24 one-centimeter cubes. What is its volume?",
+        "options": [{"text": "24 cm²"}, {"text": "24 cm"}, {"text": "24 cm³"}],
+        "answer": 2,
+        "hints": [
+          "Is this a length, an area or a volume?",
+          "Volume uses cubic units. Which one has the little 3?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The same box is filled once with small cubes and once with big cubes. Which needs more cubes?",
+        "options": [{"text": "the small cubes"}, {"text": "the big cubes"}, {"text": "the same number of each"}],
+        "answer": 0,
+        "hints": [
+          "Which cube takes up more space by itself?",
+          "If each cube is smaller, do you need more of them or fewer to fill the box?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A drawer is packed with 2 layers, with 15 inch cubes in each layer. What is its volume in cubic inches?",
+        "a": 2,
+        "b": 15,
+        "op": "×",
+        "options": [17, 30, 45],
+        "answer": 30,
+        "hints": [
+          "How many inch cubes are in one layer?",
+          "There are 2 layers. Count by 15s, once for each layer."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Max filled a shoebox with 60 dice. Ana filled the same box with 20 blocks. Who measured the volume right?",
+        "options": [{"text": "Only Max"}, {"text": "Both, with different units"}, {"text": "Only Ana"}],
+        "answer": 1,
+        "hints": [
+          "Did the box change, or did the cube they used change?",
+          "Are the dice and the blocks the same size?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A toy chest holds 3 layers, with 4 foot cubes in each layer. What is its volume in cubic feet?",
+        "a": 3,
+        "b": 4,
+        "op": "×",
+        "options": [7, 12, 16],
+        "answer": 12,
+        "hints": [
+          "How many foot cubes are in each layer?",
+          "Count by 4s, once for each of the 3 layers."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You measured volume with cubic centimeters, inches, feet and made-up cubes.",
+        "offscreen": "Pick a box at home. Guess how many dice would fill it, then tell a grown-up whether cubic centimeters or cubic feet suits it better."
+      }
+    ]
+  }
+}

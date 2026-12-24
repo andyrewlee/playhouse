@@ -1,0 +1,146 @@
+{
+  "id": "g2-f01-l04",
+  "order": 4,
+  "title": "Vowel teams ou, ow, oi and oy",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.2.3.b"],
+  "objective": "Your child reads and spells words with four more vowel teams: ou and ow for the /ow/ sound in cloud and cow, and oi and oy for the /oy/ sound in coin and boy. Your child learns that oi and ou usually sit in the middle of a word while oy and ow usually come at the end, and that ow can also say long o, so your child tries both sounds of ow and keeps the one that makes sense.",
+  "objectiveChild": "I can read words with ou, ow, oi and oy.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A few coins",
+    "Index cards for four team cards: ou, ow, oi, oy",
+    "Index cards or paper squares for word cards, about 30",
+    "Two paper plates or sheets, one marked cow and one marked boy",
+    "A sheet of paper with three boxes labeled start, middle and end",
+    "A sheet of paper split into four squares labeled ou, ow, oi and oy",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "vowel team", "meaning": "Two letters that work together to make one vowel sound, like oi in coin."},
+    {"word": "middle or end", "meaning": "Where a team sits in a word. It helps you choose between two spellings of the same sound, like oi in the middle and oy at the end."},
+    {"word": "try both", "meaning": "When a team has two sounds, read the word one way, then the other, and keep the one that makes a real word."}
+  ],
+  "prerequisites": ["g2-f01-l03"],
+  "checks": [
+    {
+      "id": "g2-f01-l04-c1",
+      "prompt": "Write in a column: shout, brown, point, toy. 'Read these words to me.'",
+      "lookFor": "All four read correctly, with /ow/ in shout and brown and /oy/ in point and toy.",
+      "ifNotYet": "Make a key card for each team with a picture word (ou: cloud, ow: cow, oi: coin, oy: boy). Your child says the key word before reading each new word. Four words a day for about a week.",
+      "standards": ["RF.2.3.b"],
+      "milestone": "Secure: 4 of 4, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "g2-f01-l04-c2",
+      "prompt": "Say: 'Write these words: coin, boy, out.' Say each word twice.",
+      "lookFor": "coin with oi in the middle, boy with oy at the end, out with ou.",
+      "ifNotYet": "Before writing, your child asks, 'Is the sound in the middle or at the end?' and picks the team card. Practice three words a day.",
+      "standards": ["RF.2.3.b"],
+      "milestone": "Secure: all three spelled with the right team."
+    },
+    {
+      "id": "g2-f01-l04-c3",
+      "prompt": "Write: The crow sat on the town clock. 'Read this sentence to me. What does ow say in crow? In town?'",
+      "lookFor": "Reads the sentence correctly and says ow says o in crow and /ow/ in town.",
+      "ifNotYet": "Practice pairs side by side, one of each sound: grow and growl, show and shower, low and how. Your child reads each word both ways and keeps the real one.",
+      "standards": ["RF.2.3.b"],
+      "milestone": "Secure: sentence read and both sounds named without a hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-f01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Vowel teams ou, ow, oi and oy",
+        "instructions_parent": "Your child reads each word aloud and underlines the vowel team. For 1, 3, 6 and 8, read the words around it; your child reads the bold word. For 9 and 10, say the word and your child writes it: 9 is house, 10 is boil.",
+        "items": [
+          {"type": "problem", "text": "On the door at the store: Way **out**", "big": true, "answer": "none"},
+          {"type": "problem", "text": "how", "big": true, "answer": "none"},
+          {"type": "problem", "text": "Femi's bike chain needs **oil**.", "big": true, "answer": "none"},
+          {"type": "problem", "text": "joy", "big": true, "answer": "none"},
+          {"type": "problem", "text": "sound", "big": true, "answer": "none"},
+          {"type": "problem", "text": "The sad clown wears a **frown**.", "big": true, "answer": "none"},
+          {"type": "problem", "text": "point", "big": true, "answer": "none"},
+          {"type": "problem", "text": "Mei and Femi **enjoy** the fair.", "big": true, "answer": "none"},
+          {"type": "problem", "text": "What Femi built for the birds. Listen to the word. Write it.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What the water does before Mei adds the noodles. Listen to the word. Write it.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "ou and ow can say the sound in cloud and cow. oi and oy say the sound in coin and boy.", "show": [{"text": "ou"}, {"text": "ow"}, {"text": "oi"}, {"text": "oy"}]},
+      {
+        "type": "read-word",
+        "say": "Read the word. Then find its picture.",
+        "word": "mouse",
+        "options": [{"picture": "moth"}, {"picture": "mouse"}],
+        "answer": 1,
+        "hints": ["Find the team after the m. What does ou say in cloud?", "Read m, then ou as in cloud, then s. The e is silent."]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Then find its picture.",
+        "word": "coin",
+        "options": [{"picture": "coin"}, {"picture": "corn"}],
+        "answer": 0,
+        "hints": ["Look at the letters after the o. Is it oi or or?", "oi says the sound in boy. Read c, then oi, then n."]
+      },
+      {
+        "type": "choose",
+        "say": "Which word has the sound you hear in boy?",
+        "options": [{"text": "join"}, {"text": "jog"}, {"text": "joke"}],
+        "answer": 0,
+        "hints": ["Look at the letters after the o in each word.", "One word has a short o and one has silent e. Which one has o and i together?"]
+      },
+      {
+        "type": "sort",
+        "say": "Read each word. Does it have the sound in cow or the sound in boy?",
+        "bins": [{"text": "Sound in cow"}, {"text": "Sound in boy"}],
+        "items": [
+          {"text": "shout", "bin": 0},
+          {"text": "brown", "bin": 0},
+          {"text": "round", "bin": 0},
+          {"text": "soil", "bin": 1},
+          {"text": "toy", "bin": 1},
+          {"text": "point", "bin": 1}
+        ],
+        "hints": ["Find the team in each word first.", "ou and ow say the sound in cow. oi and oy say the sound in boy."]
+      },
+      {
+        "type": "choose",
+        "say": "oy usually comes at the end of a word. Which word is spelled the right way?",
+        "options": [{"text": "enjoi"}, {"text": "enjoy"}],
+        "answer": 1,
+        "hints": ["Where is the sound in this word: in the middle or at the end?", "The sound is at the end, so use the team that sits at the end."]
+      },
+      {
+        "type": "choose",
+        "say": "Read the sentence: The clown has a red nose. Which word in it has ow as in cow?",
+        "options": [{"text": "nose"}, {"text": "red"}, {"text": "clown"}],
+        "answer": 2,
+        "hints": ["Which words have the letters o and w together?", "Only one word has ow. Read it with the sound in cow."]
+      },
+      {
+        "type": "choose",
+        "say": "ow can say o, as in snow. Which word has ow saying o?",
+        "options": [{"text": "growl"}, {"text": "grow"}, {"text": "gown"}],
+        "answer": 1,
+        "hints": ["Read each word with the sound in cow first. Which one is not a real word that way?", "Now read that word with long o, as in snow."]
+      },
+      {
+        "type": "build-word",
+        "say": "Spell cloud. Use the team that sits in the middle.",
+        "word": "cloud",
+        "letters": ["c", "l", "o", "u", "d", "w"],
+        "hints": ["Say the sounds: /k/ /l/, then the sound in cow, then /d/.", "The sound is in the middle, so use ou, not ow."]
+      },
+      {"type": "done", "say": "You can read ou, ow, oi and oy! Now let's play away from the screen.", "offscreen": "Cow or boy: read word cards like loud, town, boil, joy, found and frown. Your child puts each one on the cow plate or the boy plate and points to the team."}
+    ]
+  }
+}

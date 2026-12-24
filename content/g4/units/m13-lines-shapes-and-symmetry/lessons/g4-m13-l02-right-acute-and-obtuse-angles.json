@@ -1,0 +1,145 @@
+{
+  "id": "g4-m13-l02",
+  "order": 2,
+  "title": "Right, acute and obtuse angles",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.G.A.1", "MP5"],
+  "objective": "Your child sees an angle as two rays that share an endpoint, called the vertex. They use the square corner of an index card to sort angles as right (a square corner), acute (smaller than a square corner) or obtuse (bigger than a square corner but less than a straight line), draw each kind, and find them in shapes.",
+  "objectiveChild": "I can draw right, acute and obtuse angles and find them in shapes.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "An index card with a square corner",
+    "Two pencils",
+    "A ruler",
+    "Plain paper",
+    "A pencil for drawing",
+    "A clock with hands, or a clock face drawn on paper",
+    "A die"
+  ],
+  "vocabulary": [
+    {"word": "angle", "meaning": "Two rays that start at the same point. The size of the angle is how wide it opens."},
+    {"word": "vertex", "meaning": "The point where the two rays of an angle meet."},
+    {"word": "right angle", "meaning": "An angle that makes a square corner, like the corner of a sheet of paper."},
+    {"word": "acute angle", "meaning": "An angle smaller than a right angle."},
+    {"word": "obtuse angle", "meaning": "An angle bigger than a right angle but smaller than a straight line."}
+  ],
+  "prerequisites": ["g4-m13-l01"],
+  "checks": [
+    {
+      "id": "g4-m13-l02-c1",
+      "prompt": "Give your child paper, a ruler and an index card. Say: 'Draw an acute angle, a right angle and an obtuse angle. Label each one, and show me how you checked.'",
+      "lookFor": "Three angles, each two rays from one vertex, labeled correctly, with the card's corner held at the vertex to check: inside the corner for acute, matching for right, past the edge for obtuse.",
+      "ifNotYet": "Open two pencils like a mouth from closed to wide, stopping at the card's corner, then before it and after it, naming each. Do it once a day for a week, then ask again.",
+      "standards": ["4.G.A.1"],
+      "milestone": "All three drawn and checked without help."
+    },
+    {
+      "id": "g4-m13-l02-c2",
+      "prompt": "Draw a triangle with one wide angle, about like a flattened tent. Say: 'Find each angle. Is it acute, right or obtuse? How do you know?'",
+      "lookFor": "One obtuse angle and two acute angles, each tested with the card corner at its vertex.",
+      "ifNotYet": "Color each angle's inside a different color first, so your child sees three separate angles. Test one angle a day on a new triangle for a week.",
+      "standards": ["4.G.A.1"],
+      "milestone": "Names all three angles of two different triangles."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m13-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Right, acute and obtuse angles",
+        "instructions_parent": "Your child needs a ruler and an index card (its corner is a right angle). They draw in the spaces and write the kind of angle for the clocks in 4 to 6.",
+        "items": [
+          {"type": "problem", "text": "Draw a right angle and mark it with a little square.", "answer": "space", "space": 0.9},
+          {"type": "problem", "text": "Aisha cuts a skinny slice of pizza. Draw the angle at the tip of the slice. Is it acute, right or obtuse?", "answer": "space", "space": 0.9},
+          {"type": "problem", "text": "Tomás opens a laptop past a square corner. Draw the angle between the screen and the keyboard. What kind of angle is it?", "answer": "space", "space": 0.9},
+          {"type": "problem", "text": "Aisha's swim lesson starts at 9:00. What kind of angle do the clock hands make then?", "answer": "box", "box_width": 1.6, "visual": {"kind": "clock", "hour": 9, "minute": 0, "size": 1.0}},
+          {"type": "problem", "text": "What kind of angle do the hands make at 2:00?", "answer": "box", "box_width": 1.6, "visual": {"kind": "clock", "hour": 2, "minute": 0, "size": 1.0}},
+          {"type": "problem", "text": "Tomás gets home from school at 4:00. What kind of angle do the clock hands make then?", "answer": "box", "box_width": 1.6, "visual": {"kind": "clock", "hour": 4, "minute": 0, "size": 1.0}},
+          {"type": "problem", "text": "Draw a rectangle. How many right angles does it have?", "answer": "box", "work": 0.9},
+          {"type": "problem", "text": "An angle measures 150°. Is it acute, right or obtuse?", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "Draw a triangle that has one obtuse angle. What kind are its other two angles?", "answer": "lines", "lines": 1, "work": 1.0},
+          {"type": "problem", "text": "Can you draw a triangle with three right angles? Try it and explain what happens.", "answer": "lines", "lines": 2, "work": 0.8}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "An angle is two rays that share an endpoint, the vertex. Compare it with a square corner.", "show": [{"text": "right: a square corner"}, {"text": "acute: smaller than a square corner"}, {"text": "obtuse: wider than a square corner"}]},
+      {
+        "type": "choose",
+        "say": "An angle fits inside the corner of an index card with room to spare. What kind of angle is it?",
+        "options": [{"text": "acute"}, {"text": "right"}, {"text": "obtuse"}],
+        "answer": 0,
+        "hints": [
+          "Is it smaller or bigger than a square corner?",
+          "Which word means smaller than a square corner?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each angle.",
+        "bins": [{"text": "Acute"}, {"text": "Right"}, {"text": "Obtuse"}],
+        "items": [
+          {"text": "the corner of a book", "bin": 1},
+          {"text": "clock hands at 1:00", "bin": 0},
+          {"text": "clock hands at 3:00", "bin": 1},
+          {"text": "clock hands at 5:00", "bin": 2},
+          {"text": "a 45° angle", "bin": 0},
+          {"text": "a 120° angle", "bin": 2}
+        ],
+        "hints": [
+          "A right angle is 90°, a square corner. Is this angle smaller, the same or wider?",
+          "Picture the clock. At 3:00 the hands make a square corner. Are the other times narrower or wider than that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which clock time makes an obtuse angle between the hands?",
+        "options": [{"text": "3:00"}, {"text": "4:00"}, {"text": "1:00"}],
+        "answer": 1,
+        "hints": [
+          "Which time makes a square corner? Start there.",
+          "As the hour hand moves past the 3, does the angle get wider or narrower?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Leo drew an angle with very long rays. He says it must be obtuse. Is he right?",
+        "options": [{"text": "Yes, long rays make a big angle"}, {"text": "No, an angle's size is how wide it opens"}],
+        "answer": 1,
+        "hints": [
+          "If you made the rays shorter, would the opening change?",
+          "Hold two pencils open a little. Slide your hands out along them. Did the opening get wider?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "An angle opens wider than a square corner but not as wide as a straight line. What kind is it?",
+        "options": [{"text": "acute"}, {"text": "right"}, {"text": "obtuse"}],
+        "answer": 2,
+        "hints": [
+          "Is it smaller or bigger than a right angle?",
+          "Acute means smaller than a right angle. What do we call one that is bigger?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the clock times in order, from the smallest angle between the hands to the widest.",
+        "items": [{"text": "1:00"}, {"text": "2:00"}, {"text": "3:00"}, {"text": "5:00"}],
+        "hints": [
+          "Picture the hour hand moving from 12 around to 6. Does the angle grow or shrink?",
+          "Which time is a square corner? Which times come before it?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You sorted angles as acute, right or obtuse by comparing them with a square corner.",
+        "offscreen": "Hunt for angles at home: open a door a little, to a square corner and very wide, and name each angle it makes with the wall."
+      }
+    ]
+  }
+}

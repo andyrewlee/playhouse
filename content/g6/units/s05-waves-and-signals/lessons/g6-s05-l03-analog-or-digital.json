@@ -1,0 +1,330 @@
+{
+  "id": "g6-s05-l03",
+  "order": 3,
+  "title": "Analog or digital?",
+  "strand": "science",
+  "domain": "Science",
+  "standards": [
+    "MS-PS4-3"
+  ],
+  "objective": "Your child copies a smooth line and a picture made of filled boxes again and again and compares the last copies. They combine this evidence with what they read to explain why digital signals are more reliable for sending and storing information.",
+  "objectiveChild": "I can explain why digital signals are more reliable, using my own test and what I read.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "12 sheets of thin paper for tracing",
+    "2 dark markers",
+    "6 sheets of grid paper",
+    "A flashlight",
+    "A cup of water for smudging",
+    "A timer and a die",
+    "A dial clock and a digital clock, if you have them"
+  ],
+  "vocabulary": [
+    {
+      "word": "signal",
+      "meaning": "Something that carries a message, such as a light, a sound or a radio wave."
+    },
+    {
+      "word": "analog",
+      "meaning": "Smooth, with any value possible."
+    },
+    {
+      "word": "digital",
+      "meaning": "Made of a few fixed values, such as 0 and 1."
+    },
+    {
+      "word": "noise",
+      "meaning": "Unwanted changes that get into a signal."
+    },
+    {
+      "word": "sample",
+      "meaning": "One measurement of a signal at one moment."
+    },
+    {
+      "word": "reliable",
+      "meaning": "Works the same way every time, with few mistakes."
+    }
+  ],
+  "prerequisites": [
+    "g6-s05-l01"
+  ],
+  "checks": [
+    {
+      "id": "g6-s05-l03-c1",
+      "prompt": "Say: 'A friend has a cassette tape that was copied from a copy. It hisses. Their song file, copied ten times, doesn't. Explain why.'",
+      "lookFor": "The tape is analog, so the hiss gets copied along with the music. The file is digital; each 1 or 0 can be read clearly and written fresh.",
+      "ifNotYet": "Do the boxes and the line again with three copies each. After every copy ask, 'Can you clean this up? How do you know?'",
+      "standards": [
+        "MS-PS4-3"
+      ],
+      "milestone": "Uses evidence from tests and reading to explain why digital signals are more reliable."
+    },
+    {
+      "id": "g6-s05-l03-c2",
+      "prompt": "Say: 'Tell me one thing that you saw and one thing that you read which both show that digital signals are more reliable. Is there anything that analog does better?'",
+      "lookFor": "Links the copying test to a fact from the reading, such as the instructions sent to Voyager. Analog keeps the smooth detail, or fades slowly and doesn't stop dead.",
+      "ifNotYet": "Read the Voyager passage again together, and stop at each place where a mistake would have mattered.",
+      "standards": [
+        "MS-PS4-3"
+      ],
+      "milestone": "Uses evidence from tests and reading to explain why digital signals are more reliable."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g6-s05-l03.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Analog or digital?",
+        "instructions_parent": "In 4, any sensible rule for the smudges is fine if your child sticks to it. In 7, look for an example, not only 'he's wrong'.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "What is the difference between an analog signal and a digital one?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Sort these: a clock with hands, a clock that shows numbers, a vinyl record, a text message, a glass thermometer.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "What is *noise* in a signal? Give an example.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "A row of boxes arrives like this: filled, empty, light gray smudge, filled, dark gray smudge. What would you write down? What did you have to decide?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "A song is copied 5 times from tape to tape, and 5 times from file to file. What do you conclude, and why does it happen?",
+            "answer": "lines",
+            "lines": 3,
+            "visual": {
+              "kind": "table",
+              "rows": [
+                [
+                  "Copy",
+                  "Faults on tape",
+                  "Faults in the file"
+                ],
+                [
+                  "1",
+                  "1",
+                  "0"
+                ],
+                [
+                  "2",
+                  "3",
+                  "0"
+                ],
+                [
+                  "3",
+                  "6",
+                  "0"
+                ],
+                [
+                  "4",
+                  "10",
+                  "0"
+                ],
+                [
+                  "5",
+                  "15",
+                  "0"
+                ]
+              ]
+            }
+          },
+          {
+            "type": "problem",
+            "text": "A digital photo of a circle looks like a staircase when you zoom in. Why? How could you make it look rounder, and what would that cost?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Tariq says, \"Digital signals never go wrong.\" Use an example to correct him.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "A doctor wants to send heart readings from an ambulance to the hospital. Would you choose analog or digital? Give two reasons, and one problem to plan for.",
+            "answer": "lines",
+            "lines": 4
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {
+        "type": "show",
+        "say": "A smooth signal can have any value. A digital signal has only a few.",
+        "show": [
+          {
+            "text": "analog: a smooth line"
+          },
+          {
+            "text": "digital: 1 0 1 1 0"
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Analog or digital?",
+        "bins": [
+          {
+            "text": "Analog"
+          },
+          {
+            "text": "Digital"
+          }
+        ],
+        "items": [
+          {
+            "text": "a clock with hands",
+            "bin": 0
+          },
+          {
+            "text": "a text message",
+            "bin": 1
+          },
+          {
+            "text": "a vinyl record",
+            "bin": 0
+          },
+          {
+            "text": "a barcode",
+            "bin": 1
+          },
+          {
+            "text": "a dimmer knob",
+            "bin": 0
+          }
+        ],
+        "hints": [
+          "Can it have any value in between?",
+          "If it has fixed steps or symbols, it is digital."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why did your sixth tracing look so different from the first?",
+        "options": [
+          {
+            "text": "Every wobble was copied, and new ones were added"
+          },
+          {
+            "text": "The paper shrank"
+          },
+          {
+            "text": "The marker ran out"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Could you tell a wobble from the real line?",
+          "The noise in a smooth signal gets copied too."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A box in your grid is smudged light gray. Boxes are filled or empty. What do you do?",
+        "options": [
+          {
+            "text": "Copy it gray"
+          },
+          {
+            "text": "Decide if it's nearer to empty or to filled"
+          },
+          {
+            "text": "Throw the picture away"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "How many choices are there for each box?",
+          "Pick the closest one, and the smudge is gone."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How can you make a digital picture look smoother?",
+        "options": [
+          {
+            "text": "Use fewer, bigger boxes"
+          },
+          {
+            "text": "Copy it more times"
+          },
+          {
+            "text": "Use more, smaller boxes"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "What made the staircase?",
+          "Smaller steps are closer to the real curve."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A video call freezes into blocks. What has happened?",
+        "options": [
+          {
+            "text": "Too much noise, so some 1s and 0s were lost"
+          },
+          {
+            "text": "The camera is analog"
+          },
+          {
+            "text": "The sound is too loud"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Does digital fade slowly or fail suddenly?",
+          "When too many 1s and 0s are lost, the picture breaks."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why could Voyager 1's instructions be sent again across 15 billion miles?",
+        "options": [
+          {
+            "text": "Space has no noise at all"
+          },
+          {
+            "text": "Someone carried them there"
+          },
+          {
+            "text": "Each part was only a 1 or a 0, so it could be read exactly"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "What is easy to tell apart, even when it's faint?",
+          "Two clear choices are easier to read than a smooth line."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You know why digital messages last!",
+        "offscreen": "Find three analog things and three digital things at home."
+      }
+    ]
+  }
+}

@@ -1,0 +1,223 @@
+/**
+ * A bot plays every mix of the building blocks to the end, using only what a player has: where things
+ * are, and hands, a hero or moves. If a mix can't be won, or stops, this fails.
+ */
+import { describe, expect, test } from "bun:test"
+import {
+	AIMS,
+	DOES_FOR,
+	PATHS_FOR,
+	YOU,
+	type Aim,
+	type Do,
+	type Path,
+	type PlayRound,
+	type You,
+} from "@playhouse/curriculum"
+import { HEIGHT, Play, STILL, type Input, type PlayEvent } from "./engine"
+import { fromRound } from "./questions"
+
+const ROUNDS: Readonly<Record<Aim, PlayRound>> = {
+	pick: {
+		aim: "pick",
+		say: "Which is 6?",
+		choices: [{ numeral: 4 }, { numeral: 6 }, { numeral: 8 }, { numeral: 5 }],
+		answer: 1,
+	},
+	every: {
+		aim: "every",
+		say: "Get every even number.",
+		fits: [2, 4, 6, 8].map((numeral) => ({ numeral })),
+		others: [1, 3, 5, 7, 9].map((numeral) => ({ numeral })),
+	},
+	order: {
+		aim: "order",
+		say: "Smallest first.",
+		items: [1, 3, 5, 8, 12].map((numeral) => ({ numeral })),
+	},
+	sort: {
+		aim: "sort",
+		say: "Even or odd?",
+		bins: [{ text: "even" }, { text: "odd" }],
+		items: [1, 2, 3, 4, 5].map((numeral) => ({ numeral, bin: numeral % 2 })),
+	},
+	make: { aim: "make", say: "Make 11.", target: 11, values: [3, 5, 2] },
+	do: { aim: "do", say: "Count by fives.", times: 8, from: 5, by: 5 },
+}
+
+interface Mix {
+	readonly you: You
+	readonly does: Do
+	readonly path: Path
+	readonly aim: Aim
+	readonly width: number
+}
+
+const play = ({ you, does, path, aim, width }: Mix, seed = 3) =>
+	new Play({
+		spec: { kind: "play", title: "t", you, do: does, things: { path } } as never,
+		questions: [fromRound(ROUNDS[aim]), fromRound(ROUNDS[aim])],
+		seed,
+		width,
+	})
+
+/** What a careful player does now. */
+function choose(game: Play, tick: number, by: "pointer" | "body"): Input {
+	if (game.phase !== "play") return STILL
+	if (game.you === "body") {
+		const right = game.options.find((option) => option.right)
+		return right && tick % 30 === 0 ? { ...STILL, moves: [right.move] } : STILL
+	}
+	const carried = game.things.find((thing) => thing.carried)
+	const goal = carried
+		? game.bins[game.binOf(carried.key)]
+		: game.things
+				.filter(
+					(thing) =>
+						game.isRight(thing.key) &&
+						!thing.wrong &&
+						thing.x > 20 &&
+						thing.x < game.width - 20 &&
+						thing.y > 20 &&
+						thing.y < HEIGHT - 20 &&
+						(game.path !== "come" || thing.r > 60),
+				)
+				.toSorted((a, b) => a.key.localeCompare(b.key))[0]
+	if (goal === undefined) return STILL
+	if (game.you === "hands")
+		return {
+			...STILL,
+			hands: [
+				{
+					id: "h",
+					x: goal.x,
+					y: goal.y,
+					by,
+					speed: 1500,
+					tap: by === "pointer" && tick % 20 === 0,
+				},
+			],
+		}
+	if (game.you === "hop") {
+		const hero = game.heroes[0]!
+		return { ...STILL, heroes: [{ player: 0, jump: goal.x > hero.x && goal.x - hero.x < 140 }] }
+	}
+	return { ...STILL, heroes: [{ player: 0, x: goal.x / game.width, y: goal.y / HEIGHT }] }
+}
+
+function run(game: Play, by: "pointer" | "body" = "body", most = 240) {
+	const events: PlayEvent[] = []
+	const dt = 1 / 30
+	let tick = 0
+	for (; tick * dt < most && game.phase !== "done"; tick++)
+		events.push(...game.step(dt, choose(game, tick, by)))
+	return { events, seconds: tick * dt, done: game.phase === "done" }
+}
+
+const mixes: Mix[] = YOU.flatMap((you) =>
+	DOES_FOR[you].flatMap((does) =>
+		PATHS_FOR[you].flatMap((path) =>
+			AIMS.flatMap((aim) => [1600, 620].map((width) => ({ you, does, path, aim, width }))),
+		),
+	),
+)
+
+describe("every mix of the blocks", () => {
+	test("is a game that can be won, on a wide screen and a phone", () => {
+		const stuck: string[] = []
+		for (const mix of mixes)
+			for (const by of mix.you === "hands" ? (["pointer", "body"] as const) : (["body"] as const)) {
+				const { done, events } = run(play(mix), by)
+				const last = events.at(-1)
+				const clean = last?.t === "done" && last.total === 2
+				if (!done || !clean) stuck.push(`${Object.values(mix).join(" ")} ${by}`)
+			}
+		expect(stuck).toEqual([])
+		expect(mixes.length).toBeGreaterThan(400)
+	}, 60_000)
+
+	test("things are never on top of each other, or too small to touch, when standing still would do", () => {
+		const bad: string[] = []
+		for (const mix of mixes) {
+			if (mix.you !== "hands" || mix.path === "come") continue
+			const game = play(mix)
+			for (let i = 0; i < 300; i++) {
+				game.step(1 / 30)
+				for (const [n, a] of game.things.entries()) {
+					if (a.r < 38) bad.push(`${mix.path} ${mix.aim} ${mix.width} is small: ${a.r.toFixed(0)}`)
+					for (const b of game.things.slice(n + 1))
+						if (Math.hypot(a.x - b.x, a.y - b.y) < Math.min(a.r, b.r) * 0.9)
+							bad.push(`${mix.path} ${mix.aim} ${mix.width} overlap`)
+				}
+			}
+		}
+		expect([...new Set(bad)]).toEqual([])
+	})
+})
+
+describe("what counts", () => {
+	const hands = (aim: Aim): Mix => ({
+		you: "hands",
+		does: "touch",
+		path: "still",
+		aim,
+		width: 1600,
+	})
+	const ready = (game: Play) => {
+		for (let i = 0; i < 40; i++) game.step(1 / 30)
+		return game
+	}
+
+	test("a wrong one is said, then fewer are left, then the right one lights up", () => {
+		const game = ready(play(hands("pick")))
+		const wrong = () => game.things.find((thing) => !game.isRight(thing.key) && !thing.wrong)!
+		game.act(wrong().key)
+		expect(game.step(0).map((event) => event.t)).toEqual(["wrong"])
+		expect(game.things).toHaveLength(4)
+		game.act(wrong().key)
+		game.step(0)
+		expect(game.things.length).toBeLessThan(4)
+		game.act(game.things.find((thing) => !game.isRight(thing.key))!.key)
+		game.step(0)
+		expect(
+			game.things.filter((thing) => thing.glow).every((thing) => game.isRight(thing.key)),
+		).toBe(true)
+		game.act(game.things.find((thing) => game.isRight(thing.key))!.key)
+		expect(game.step(0).find((event) => event.t === "round")).toMatchObject({ first: false })
+	})
+
+	test("make adds up out loud, won't go past the target, and starts again when stuck", () => {
+		const game = ready(
+			new Play({
+				spec: { you: "hands" },
+				questions: [fromRound({ aim: "make", say: "Make 11.", target: 11, values: [5, 3] })],
+				seed: 1,
+			}),
+		)
+		const take = (label: string) => {
+			game.act(game.things.find((thing) => thing.item.label === label)!.key)
+			return game.step(0)
+		}
+		expect(take("5")[0]).toMatchObject({ t: "right", say: "5" })
+		expect(take("5")[0]).toMatchObject({ t: "over" })
+		expect(game.progress.got).toBe(0)
+		take("5")
+		take("3")
+		expect(take("5")[0]).toMatchObject({ t: "wrong", say: "8 and 5 is more than 11." })
+		expect(take("3").map((event) => event.t)).toEqual(["right", "round"])
+	})
+
+	test("do counts by the step it is given", () => {
+		const { events } = run(play({ ...hands("do"), you: "body", path: "still" }))
+		expect(events.flatMap((event) => (event.t === "right" ? [event.say] : [])).slice(0, 4)).toEqual(
+			["5", "10", "15", "20"],
+		)
+	})
+
+	test("standing still under a wrong one is not an answer", () => {
+		const game = play({ you: "slide", does: "touch", path: "fall", aim: "pick", width: 1600 })
+		const events: PlayEvent[] = []
+		for (let i = 0; i < 1200; i++) events.push(...game.step(1 / 30, STILL))
+		expect(events.filter((event) => event.t === "wrong")).toEqual([])
+	})
+})

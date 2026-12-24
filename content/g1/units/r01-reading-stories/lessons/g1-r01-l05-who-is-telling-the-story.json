@@ -1,0 +1,160 @@
+{
+  "id": "g1-r01-l05",
+  "order": 5,
+  "title": "Who is telling the story?",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.1.6", "RL.1.1"],
+  "objective": "Your child identifies who is telling a story at different points: a character who says I, a different character who takes over, or a narrator outside the story. They use clue words such as I, my and me, and the words around quotation marks (said Dad), to tell who is talking.",
+  "objectiveChild": "I can tell who is telling the story at different parts.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The story The Missing Sock in this lesson",
+    "Two old socks",
+    "A marker",
+    "Two sticky notes labeled Tess and Pepper",
+    "A highlighter or crayon",
+    "4 index cards",
+    "Buttons for points",
+    "A picture book with talking characters"
+  ],
+  "vocabulary": [
+    {"word": "narrator", "meaning": "The one who tells the story."},
+    {
+      "word": "quotation marks",
+      "meaning": "Little marks around the exact words a character says out loud."
+    },
+    {"word": "character", "meaning": "A person or animal in a story."}
+  ],
+  "prerequisites": ["g1-r01-l04", "k3-r02-l02"],
+  "checks": [
+    {
+      "id": "g1-r01-l05-c1",
+      "prompt": "Point to Part 1, then Part 2, of The Missing Sock. Ask: 'Who is telling this part? How do you know?'",
+      "lookFor": "Tess tells Part 1 and Pepper tells Part 2, with a clue such as 'It says my name is Tess' or 'I wagged my tail, so it's the dog.'",
+      "ifNotYet": "Read the first sentence of each part aloud and ask: 'Who is the I here?' Put the matching sticky note on each part.",
+      "standards": ["RL.1.6"],
+      "milestone": "Names who is telling at 3 points in the story and gives a clue each time."
+    },
+    {
+      "id": "g1-r01-l05-c2",
+      "prompt": "Point to: 'Not since laundry day,' said Dad. Ask: 'Who is talking here? What tells you?'",
+      "lookFor": "Dad, because of the words 'said Dad' after the quotation marks.",
+      "ifNotYet": "Cover the words in quotation marks and read just 'said Dad'. Ask: 'Who said it?' Then uncover the words.",
+      "standards": ["RL.1.6", "RL.1.1"],
+      "milestone": "Names who is telling at 3 points in the story and gives a clue each time."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-r01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Who is telling the story?",
+        "instructions_parent": "Reread The Missing Sock together: you read Tess's part, and your child reads Pepper's part in a doggy voice. Then read each task aloud. Your child writes the name in the box or answers out loud.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Lucía's grandma read Part 1 in a doggy voice. Is that right? Who is telling Part 1?", "answer": "box", "box_width": 1.8},
+          {"type": "oral", "text": "What clue tells you?"},
+          {"type": "problem", "text": "Who says \"Dad, have you seen my striped sock?\"", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Who says \"Not since laundry day\"?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Who is telling Part 2?", "answer": "box", "box_width": 1.8},
+          {"type": "oral", "text": "What clue tells you?"},
+          {"type": "problem", "text": "In Part 2, who says \"Pepper! Is that my sock?\"", "answer": "box", "box_width": 1.8},
+          {"type": "oral", "text": "Mei says Rosa is telling Bean Day, because Rosa is in it. Read this sentence from lesson 1: \"Rosa poked five holes in the soft dirt.\" Is Mei right? Who is telling it?"},
+          {"type": "oral", "text": "Kwame, the boy next door, wants to hear what happened from Dad. Tell one sentence the way Dad might tell it, starting with \"I\"."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read The Missing Sock together before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Who is telling the story? Look for I and my. Look for the words that tell who is talking.",
+        "show": {"text": "I, my, me. said Dad."}
+      },
+      {
+        "type": "choose",
+        "say": "'My name is Tess, and this morning something strange happened.' Who is telling this part?",
+        "options": [{"text": "Dad"}, {"text": "Pepper"}, {"text": "Tess"}],
+        "answer": 2,
+        "hints": [
+          "The teller says 'my name is' someone. What name comes next?",
+          "When a character says I and my, that character is telling. What is the name?"
+        ],
+        "praise": "Yes, Tess. She said my name is Tess."
+      },
+      {
+        "type": "choose",
+        "say": "'Not since laundry day,' said Dad. Who is talking?",
+        "options": [{"text": "Pepper"}, {"text": "Dad"}, {"text": "Tess"}],
+        "answer": 1,
+        "hints": [
+          "Look at the words after the quotation marks. They tell who said it.",
+          "It says 'said' and then a name. What is the name?"
+        ],
+        "praise": "Right, Dad. The words said Dad tell you."
+      },
+      {
+        "type": "choose",
+        "say": "'I am Pepper, and I am a very good dog.' Who is telling now?",
+        "options": [
+          {"picture": "dog", "text": "Pepper"},
+          {"picture": "girl", "text": "Tess"},
+          {"picture": "dad", "text": "Dad"}
+        ],
+        "answer": 0,
+        "hints": [
+          "The teller says I am a very good what?",
+          "The dog in the story is named Pepper. Who is the I now?"
+        ],
+        "praise": "Yes! Now Pepper the dog is telling. The teller changed."
+      },
+      {
+        "type": "sort",
+        "say": "Who is telling each line? Sort them.",
+        "bins": [{"picture": "girl", "text": "Tess"}, {"picture": "dog", "text": "Pepper"}],
+        "items": [
+          {"text": "I put on my left sock.", "bin": 0},
+          {"text": "I wagged my tail.", "bin": 1},
+          {"text": "I looked in my backpack.", "bin": 0},
+          {"text": "I carried it to my bed in the hallway.", "bin": 1}
+        ],
+        "hints": [
+          "Would a dog put on a sock or look in a backpack?",
+          "Who has a tail and a bed in the hallway?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "'Pepper!' she said. 'Is that my sock?' Who is talking?",
+        "options": [{"text": "Tess"}, {"text": "Dad"}, {"text": "Pepper"}],
+        "answer": 0,
+        "hints": [
+          "Whose sock was missing?",
+          "The one talking is calling out to Pepper about her sock. Who lost a sock?"
+        ],
+        "praise": "Yes, Tess is talking, even though Pepper is telling this part."
+      },
+      {
+        "type": "choose",
+        "say": "From The Blanket Fort: 'Leo pressed his nose to the glass and sighed.' Who is telling this?",
+        "options": [{"text": "Leo"}, {"text": "A narrator outside the story"}, {"text": "Biscuit"}],
+        "answer": 1,
+        "hints": [
+          "Does it say I pressed my nose? Or his nose?",
+          "When the story says he and his, nobody in the story is the I. Who tells it then?"
+        ],
+        "praise": "Right. A narrator outside the story tells it, using he and his."
+      },
+      {
+        "type": "done",
+        "say": "You found who was telling the story!",
+        "offscreen": "In your next book, look for the word I. Is a character telling the story, or a narrator?"
+      }
+    ]
+  }
+}

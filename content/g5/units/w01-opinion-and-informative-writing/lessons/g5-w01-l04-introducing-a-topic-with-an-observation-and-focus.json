@@ -1,0 +1,172 @@
+{
+  "id": "g5-w01-l04",
+  "order": 4,
+  "title": "Introducing a topic with an observation and focus",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.5.2.a"],
+  "objective": "Your child introduces an informative topic clearly with a general observation (a big, true statement that leads into the topic) and a focus (the part of the topic this piece will explain). Your child groups related information logically into sections, and adds formatting such as headings, illustrations such as labeled diagrams, and multimedia such as a short video only when they help the reader understand.",
+  "objectiveChild": "I can start an informative piece with a general observation and a focus, group my information into sections and add headings, pictures or media that help my reader understand.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The model piece The Octopus: Escape Artist of the Sea in this lesson, copied or printed in large type",
+    "A kitchen funnel or a cone of rolled paper",
+    "A bowl",
+    "A cup of rice or dried beans",
+    "About 25 index cards",
+    "Three envelopes",
+    "Slips of scrap paper",
+    "A marker",
+    "Tape",
+    "Sticky notes",
+    "Colored pencils",
+    "Lined paper",
+    "A pencil",
+    "Two nonfiction books or magazines with pictures"
+  ],
+  "vocabulary": [
+    {"word": "informative writing", "meaning": "Writing that teaches the reader about a topic or explains how something works, without giving an opinion."},
+    {"word": "general observation", "meaning": "A big, true statement about the world that leads the reader into the topic."},
+    {"word": "focus", "meaning": "The part of the topic this piece will explain. It tells the reader exactly what they will learn."},
+    {"word": "section", "meaning": "A group of paragraphs about one part of the topic, often with a heading."},
+    {"word": "formatting", "meaning": "The way text looks on the page to help the reader, such as headings, bold words, lists and captions."},
+    {"word": "illustration", "meaning": "A picture, labeled diagram, map or chart that teaches part of the topic."},
+    {"word": "multimedia", "meaning": "Sound, video or a slideshow that adds to the writing, such as a short video of an animal moving."}
+  ],
+  "prerequisites": ["g5-w01-l03", "g4-w01-l04"],
+  "checks": [
+    {
+      "id": "g5-w01-l04-c1",
+      "prompt": "Say: 'Our topic is bats, and our focus is how bats find food in the dark. Which of these is a general observation that could lead into it? Most animals find food by looking for it. Bats are cute. Bats have fur.' Then say: 'Write an introduction with a general observation and a focus sentence.'",
+      "lookFor": "Picks 'Most animals find food by looking for it' as the general observation, and writes an introduction that moves from that big idea to bats and states the focus, such as 'Bats have a different trick. In this piece, you will learn how bats find food in the dark.'",
+      "ifNotYet": "Draw a funnel on paper: wide at the top for the big idea about the world, narrow at the bottom for the focus. Your child writes one sentence at each level, top to bottom.",
+      "standards": ["W.5.2.a"],
+      "milestone": "Introduces a topic with a general observation and a clear focus."
+    },
+    {
+      "id": "g5-w01-l04-c2",
+      "prompt": "Write these facts on cards: 'Sea turtles have flippers instead of feet.' 'A sea turtle cannot pull its head into its shell.' 'Sea turtles breathe air.' 'Female sea turtles crawl onto beaches to lay eggs.' 'Baby sea turtles hatch and head for the water.' 'Some sea turtles swim thousands of miles in their lives.' Say: 'Group the facts into sections, give each section a heading, and tell me one illustration and one multimedia idea that would help a reader. Why would each one help?'",
+      "lookFor": "Two or three logical groups, such as a sea turtle's body (flippers, head, breathing) and a sea turtle's life (eggs on beaches, hatchlings, long journeys), with fitting headings. An illustration that teaches (a labeled turtle, or a map of a long journey) and a multimedia idea that fits (a video of hatchlings heading for the water), each with a reason it helps understanding.",
+      "ifNotYet": "Ask of each card: 'Is this about the turtle's body or about what it does in its life?' Sort first, then name the groups. For pictures, ask 'What would be hard to understand from words alone?'",
+      "standards": ["W.5.2.a"],
+      "milestone": "Groups related information logically and chooses formatting, illustrations and multimedia that aid understanding."
+    },
+    {
+      "id": "g5-w01-l04-c3",
+      "prompt": "Say: 'Plan an informative piece about a topic you know well. Write a general observation and a focus, then plan two or three sections with headings and list the facts in each. Mark one spot where an illustration would help and say whether multimedia would help too.' Remind your child to leave out private details such as an address or the name of a school.",
+      "lookFor": "An introduction that moves from a general observation to a clear focus, sections with headings and related facts grouped under each, and an illustration placed where it teaches. Your child can explain why multimedia would or wouldn't help.",
+      "ifNotYet": "Your child writes each fact on its own sticky note first, then sorts the notes into piles before naming the sections. Write the focus last, once the sections are clear.",
+      "standards": ["W.5.2.a"],
+      "milestone": "Plans an informative piece with an observation, a focus, logical sections and useful features, without help."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-w01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Introducing a topic with an observation and focus",
+        "instructions_parent": "Read each item aloud with your child. They circle or write the answers. Problem 8 is the introduction for their own informative piece, which they can draft here or in their writing folder.",
+        "items": [
+          {"type": "problem", "text": "What is a general observation?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What does the focus of an informative piece tell the reader?", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Ravi is writing about how bees make honey. Which general observation could lead into his piece?", "choices": ["(a) Bees are scary.", "(b) Many animals store food to eat later."]},
+          {"type": "choice", "text": "Zainab is writing about volcanoes. Which sentence doesn't belong in her introduction?", "choices": ["(a) Volcanoes are found all over the world.", "(b) Volcanoes are the most awesome mountains ever.", "(c) In this piece, you'll learn how a volcano forms."]},
+          {"type": "info", "text": "- Sea turtles have flippers instead of feet.\n- A sea turtle cannot pull its head into its shell.\n- Sea turtles breathe air.\n- Female sea turtles crawl onto beaches to lay eggs.\n- Baby sea turtles hatch and head for the water.\n- Some sea turtles swim thousands of miles in their lives.", "title": "Sea turtle fact cards"},
+          {"type": "problem", "text": "Group the sea turtle fact cards above into sections. Write a heading for each section and the facts that go under it.", "answer": "lines", "lines": 5},
+          {"type": "problem", "text": "For your sea turtle sections, name one illustration and one multimedia idea that would help a reader, and say why each helps.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Felix's introduction about penguins is out of order. Put it from wide to narrow: \"In this piece, you'll learn how penguins stay warm.\" \"Animals that live in very cold places need ways to keep warm.\" \"Some penguins live in the coldest places on Earth.\"", "answer": "lines", "lines": 3},
+          {"type": "write", "text": "Write the introduction for your own informative piece, with a general observation and a focus.", "lines": 5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read The Octopus: Escape Artist of the Sea together before this game. Your child finds the general observation and the focus, orders the introduction, groups facts into sections and chooses the most helpful heading and media.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "An informative introduction starts wide, with a general observation about the world, then narrows to a focus: what this piece will explain.",
+        "show": {"text": "General observation, then focus"}
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is a general observation that leads into Sam's octopus piece?",
+        "options": [{"text": "Most sea animals that get hunted have some kind of armor."}, {"text": "An octopus has eight arms."}, {"text": "I think octopuses are the coolest animals."}],
+        "answer": 0,
+        "hints": [
+          "A general observation is a big, true statement about the world, not just about octopuses. Which sentence is about many animals?",
+          "One sentence is an opinion, and one is a single octopus fact. Which is left?"
+        ],
+        "praise": "Yes! It's a big, true idea about many sea animals, and it leads straight to the octopus."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence states Sam's focus?",
+        "options": [{"text": "Crabs have hard shells."}, {"text": "In this piece, you'll learn the three main tricks an octopus uses to escape."}, {"text": "The ocean is very big."}],
+        "answer": 1,
+        "hints": [
+          "The focus tells the reader exactly what this piece will explain. Which sentence tells you what you'll learn?",
+          "Which sentence names the octopus and what the piece is about?"
+        ],
+        "praise": "Right. The focus tells you exactly what the piece will teach."
+      },
+      {
+        "type": "order",
+        "say": "Put the sentences of Sam's introduction in order, from wide to narrow.",
+        "items": [
+          {"text": "Most sea animals that get hunted have some kind of armor."},
+          {"text": "The octopus has no shell, no bones and no school to hide in."},
+          {"text": "In this piece, you'll learn the three main tricks an octopus uses to escape."}
+        ],
+        "hints": [
+          "Which sentence is about many sea animals? That's the widest one.",
+          "The focus tells what you'll learn. Does it come first or last?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Group each fact into the section where it belongs.",
+        "bins": [{"text": "A Body That Squeezes"}, {"text": "A Body That Hides"}],
+        "items": [
+          {"text": "An octopus has no bones.", "bin": 0},
+          {"text": "It can slip through a crack much smaller than its body.", "bin": 0},
+          {"text": "It can change the color of its skin in less than a second.", "bin": 1},
+          {"text": "It can make its skin bumpy like a rock.", "bin": 1}
+        ],
+        "hints": [
+          "Is the fact about fitting into small spaces, or about blending in?",
+          "Color and bumpy skin help the octopus blend in. Bones and cracks are about squeezing."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which would help a reader understand the color-changing section the most?",
+        "options": [{"text": "A cartoon octopus wearing sunglasses"}, {"text": "A short video of an octopus changing color as it moves"}, {"text": "A photo of a beach"}],
+        "answer": 1,
+        "hints": [
+          "Color changing is hard to picture from words alone. Which choice shows it happening?",
+          "Which choice teaches something, not just decorates?"
+        ],
+        "praise": "Yes. A video shows the change happening, which words alone can't do."
+      },
+      {
+        "type": "choose",
+        "say": "These facts go together: the octopus squirts dark ink, the ink hides it, and it shoots away. Which heading fits best?",
+        "options": [{"text": "A Cloud of Ink"}, {"text": "Eight Arms"}, {"text": "Fun Facts"}],
+        "answer": 0,
+        "hints": [
+          "A heading names what every fact in the section is about. What do all three facts share?",
+          "Which heading tells exactly what the section teaches?"
+        ],
+        "praise": "Right. The heading names what all three facts share."
+      },
+      {
+        "type": "done",
+        "say": "You found the observation and the focus, grouped facts into sections and picked features that teach!",
+        "offscreen": "Pick an animal you know about. Tell a grown-up a general observation that could lead into it, and a focus for a piece."
+      }
+    ]
+  }
+}

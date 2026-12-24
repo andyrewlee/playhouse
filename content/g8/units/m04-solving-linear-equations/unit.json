@@ -1,0 +1,106 @@
+{
+  "id": "g8-m04",
+  "number": 4,
+  "title": "Solving linear equations",
+  "theme": "Solve linear equations in one variable with rational coefficients, including equations with the variable on both sides and equations that need the distributive property and collecting like terms; clear fractions and decimals; tell whether an equation has one solution, no solution or infinitely many by simplifying it to x = a, a = a or a = b; and write and solve equations for real comparisons.",
+  "lessons": ["g8-m04-l01", "g8-m04-l02", "g8-m04-l03", "g8-m04-l04", "g8-m04-l05"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g8-m04-check-01",
+      "prompt": "Say: 'Solve 8x − 3 = 5x + 12. Then check your answer in both sides.'",
+      "lookFor": "x = 5. Subtracting 5x gives 3x − 3 = 12, so 3x = 15. Check: 8 × 5 − 3 = 37 and 5 × 5 + 12 = 37.",
+      "ifNotYet": "Revisit g8-m04-l01. Act it out with envelopes and clips on both sides of a table, taking the same number of envelopes off each side. Do one equation with the variable on both sides a day for a week, then ask again.",
+      "standards": ["8.EE.C.7.b"],
+      "lessons": ["g8-m04-l01"]
+    },
+    {
+      "id": "g8-m04-check-02",
+      "prompt": "Say: 'Make up three linear equations: one with exactly one solution, one with no solution and one with infinitely many. Then simplify each one to show which is which.'",
+      "lookFor": "Examples: 3x + 1 = x + 7 simplifies to x = 3 (one solution); 3x + 1 = 3x + 7 simplifies to 1 = 7 (no solution); 3(x + 1) = 3x + 3 simplifies to 3 = 3 (infinitely many). Your child explains that the x terms decide whether there is exactly one solution, and the constants decide between none and infinitely many.",
+      "ifNotYet": "Revisit g8-m04-l04. Start from 2x + 5 = ___x + ___ and fill the blanks one way at a time, simplifying each. Build one equation of each type a day for a week.",
+      "standards": ["8.EE.C.7.a"],
+      "lessons": ["g8-m04-l04"]
+    },
+    {
+      "id": "g8-m04-check-03",
+      "prompt": "Say: 'Solve 5(x − 3) + 2x = 3(x + 1) and check it in the original equation.'",
+      "lookFor": "x = 4.5. The left side is 5x − 15 + 2x = 7x − 15 and the right side is 3x + 3, so 4x = 18 and x = 4.5. Check: 5 × 1.5 + 9 = 7.5 + 9 = 16.5 and 3 × 5.5 = 16.5.",
+      "ifNotYet": "Revisit g8-m04-l02. Draw arrows from each number in front of parentheses to every term inside, then highlight like terms in two colors. Do one equation with parentheses on both sides a day for a week.",
+      "standards": ["8.EE.C.7.b"],
+      "lessons": ["g8-m04-l02"]
+    },
+    {
+      "id": "g8-m04-check-04",
+      "prompt": "Say: 'Solve (1/3)x + 4 = (1/2)x − 1. Tell me what you multiplied by and why.'",
+      "lookFor": "x = 30. Multiplying every term by 6 gives 2x + 24 = 3x − 6, so x = 30. Check: 10 + 4 = 14 and 15 − 1 = 14. Your child says 6 is the smallest number both 3 and 2 divide into.",
+      "ifNotYet": "Revisit g8-m04-l03. Write each term on its own sticky note and multiply every note by 6, including 4 and −1. Do one fraction equation a day for a week.",
+      "standards": ["8.EE.C.7.b", "MP6"],
+      "lessons": ["g8-m04-l03"]
+    },
+    {
+      "id": "g8-m04-check-05",
+      "prompt": "Say: 'Tell me how many solutions each equation has, and prove it: 4(2n − 1) = 8n − 4; 4(2n − 1) = 8n − 1; 4(2n − 1) = 6n + 2.'",
+      "lookFor": "The first has infinitely many (−4 = −4). The second has no solution (−4 = −1). The third has one: 8n − 4 = 6n + 2 gives n = 3 (both sides are 20).",
+      "ifNotYet": "Revisit g8-m04-l04. Distribute the left side once and write 8n − 4 above all three right sides, then compare the n terms and the constants. Sort one set of three equations a day for a week.",
+      "standards": ["8.EE.C.7.a"],
+      "lessons": ["g8-m04-l04"]
+    },
+    {
+      "id": "g8-m04-check-06",
+      "prompt": "Say: 'Dog walker A charges a $20 sign-up fee plus $12 a walk. Dog walker B charges $16 a walk and no fee. Define a variable, write an equation, and find when they cost the same. Which is cheaper for 8 walks?'",
+      "lookFor": "Let w be the number of walks. 20 + 12w = 16w, so 20 = 4w and w = 5 walks, where both cost $80. For 8 walks, A costs $116 and B costs $128, so A is cheaper.",
+      "ifNotYet": "Revisit g8-m04-l05. Make a table of both costs for 0, 2, 5 and 8 walks first, then build each side of the equation from a column. Do one two-price story a day for a week.",
+      "standards": ["8.EE.C.7.b", "MP4"],
+      "lessons": ["g8-m04-l05"]
+    },
+    {
+      "id": "g8-m04-check-07",
+      "prompt": "Say: 'Solve 0.3(y + 10) = 0.5y − 1 and check it.'",
+      "lookFor": "y = 20. Distributing gives 0.3y + 3 = 0.5y − 1, so 4 = 0.2y and y = 20. Check: 0.3 × 30 = 9 and 0.5 × 20 − 1 = 9.",
+      "ifNotYet": "Revisit g8-m04-l03. Distribute first, then multiply every term by 10 to get 3y + 30 = 5y − 10. Do one decimal equation a day for a week.",
+      "standards": ["8.EE.C.7.b"],
+      "lessons": ["g8-m04-l03"]
+    },
+    {
+      "id": "g8-m04-check-08",
+      "prompt": "Say: 'Fill in the blank in 3(x + 4) = 3x + ___ to make an equation with infinitely many solutions, then one with no solution. Then change a different number so the equation has exactly one solution, and find it.'",
+      "lookFor": "12 gives infinitely many (12 = 12). Any other number, such as 10, gives no solution (12 = 10). Changing the 3x on the right to another coefficient gives one solution, for example 3(x + 4) = 2x + 12 gives x = 0, or 3(x + 4) = 5x + 12 also gives x = 0. Your child explains why the x terms must differ for exactly one solution.",
+      "ifNotYet": "Revisit g8-m04-l04. Distribute first to see 3x + 12 on the left, then compare it with the right side, term by term. Do one fill-in-the-blank equation a day for a week.",
+      "standards": ["8.EE.C.7.a", "MP3"],
+      "lessons": ["g8-m04-l04"]
+    },
+    {
+      "id": "g8-m04-check-09",
+      "prompt": "Say: 'Solve −3(2k + 1) = 2(k − 9) − 1.'",
+      "lookFor": "k = 2. Distributing gives −6k − 3 = 2k − 18 − 1, which is 2k − 19. Adding 6k gives −3 = 8k − 19, so 16 = 8k. Check: −3 × 5 = −15 and 2 × (−7) − 1 = −15.",
+      "ifNotYet": "Revisit g8-m04-l02. Say each sign out loud while distributing ('negative 3 times positive 1 is negative 3'), and collect the right side before moving anything. Do one equation with a negative in front of parentheses a day for a week.",
+      "standards": ["8.EE.C.7.b"],
+      "lessons": ["g8-m04-l02"]
+    },
+    {
+      "id": "g8-m04-check-10",
+      "prompt": "Say: 'Tank A has 750 liters and drains 25 liters a minute. Tank B has 150 liters and fills 15 liters a minute. When do they hold the same amount, and how much is that?'",
+      "lookFor": "Let t be the number of minutes. 750 − 25t = 150 + 15t, so 600 = 40t and t = 15 minutes. Both hold 375 liters (750 − 375 and 150 + 225).",
+      "ifNotYet": "Revisit g8-m04-l05. Ask 'Which tank is going down? So is its rate added or subtracted?' and make a table for 0, 5, 10 and 15 minutes. Do one filling-and-draining story a day for a week.",
+      "standards": ["8.EE.C.7.b", "MP4"],
+      "lessons": ["g8-m04-l05"]
+    },
+    {
+      "id": "g8-m04-check-m1",
+      "prompt": "Say: 'Here are two equations with the same left side. Solve each one, or say why it can't be solved: 2(3x − 4) − (x − 3) = 5x − 5 and 2(3x − 4) − (x − 3) = 4x + 1.'",
+      "lookFor": "The left side simplifies to 6x − 8 − x + 3 = 5x − 5. The first equation becomes 5x − 5 = 5x − 5, so it has infinitely many solutions. The second becomes 5x − 5 = 4x + 1, so x = 6 (both sides are 25). Does your child distribute the minus sign to both terms in (x − 3), and simplify before deciding?",
+      "ifNotYet": "Revisit g8-m04-l02 and g8-m04-l04. For a week, simplify one left side a day and then pair it with two right sides, one that matches it exactly and one that doesn't, and solve or classify each.",
+      "standards": ["8.EE.C.7.a", "8.EE.C.7.b"],
+      "lessons": ["g8-m04-l02", "g8-m04-l04"]
+    },
+    {
+      "id": "g8-m04-check-m2",
+      "prompt": "Say: 'Bakery A sells bagels for $1.25 each plus a $3 box fee. Bakery B sells bagels for $1.25 each plus $4.50 for delivery. When do they cost the same? Then Bakery B lowers its price to $1 a bagel. Now when do they cost the same?'",
+      "lookFor": "First: 3 + 1.25b = 4.5 + 1.25b gives 3 = 4.5, which is false, so they never cost the same and Bakery A is always $1.50 cheaper. Second: 3 + 1.25b = 4.5 + b gives 0.25b = 1.5, so b = 6 bagels, where both cost $10.50. Your child explains that equal prices per bagel made the first equation have no solution.",
+      "ifNotYet": "Revisit g8-m04-l04 and g8-m04-l05. For a week, take one two-price story a day, predict 'once, never or always' before writing the equation, then solve or classify it and compare with the prediction.",
+      "standards": ["8.EE.C.7.a", "8.EE.C.7.b", "MP4"],
+      "lessons": ["g8-m04-l04", "g8-m04-l05"]
+    }
+  ]
+}

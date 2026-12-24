@@ -1,0 +1,249 @@
+{
+  "id": "k3-m09-l03",
+  "order": 3,
+  "title": "Teen number equations: 10 + 4 = 14",
+  "strand": "math",
+  "domain": "Math",
+  "week": 29,
+  "standards": ["K.NBT.A.1"],
+  "objective": "Your child records teen numbers with equations in both forms (10 + 4 = 14 and 14 = 10 + 4), using the hide-zero cards and ten frames to see that the 1 in 14 means one ten.",
+  "objectiveChild": "I can write a teen number as ten plus some more, like 10 + 4 = 14.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Teen number hide-zero cards",
+    "Double ten frame mat",
+    "20 two-color counters",
+    "Equation symbol and number cards",
+    "Paper and a pencil",
+    "Two crayons",
+    "A shoebox with a lid",
+    "About 20 small toys"
+  ],
+  "manipulatives": [
+    "k3-pr-teen-cards",
+    "k3-pr-double-ten-frame",
+    "k3-pr-counters",
+    "k3-pr-equation-cards"
+  ],
+  "vocabulary": [
+    {"word": "equation", "meaning": "A number sentence with an equals sign, like 10 + 4 = 14."},
+    {"word": "equals", "meaning": "Is the same amount as."},
+    {"word": "plus", "meaning": "Put together with."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m09-l03-c1",
+      "prompt": "'What is 10 + 5?'",
+      "lookFor": "15",
+      "ifNotYet": "Play Hide-Zero Flip for a few more days, saying the equations aloud before writing.",
+      "standards": ["K.NBT.A.1"],
+      "milestone": "3 of 3 correct, or 2 of 3 with a quick self-correction."
+    },
+    {
+      "id": "k3-m09-l03-c2",
+      "prompt": "Write 16 = 10 + __. 'What goes in the blank?'",
+      "lookFor": "6",
+      "ifNotYet": "Play Hide-Zero Flip for a few more days, saying the equations aloud before writing.",
+      "standards": ["K.NBT.A.1"],
+      "milestone": "3 of 3 correct, or 2 of 3 with a quick self-correction."
+    },
+    {
+      "id": "k3-m09-l03-c3",
+      "prompt": "Show a double ten frame with 12. 'Tell me the equation.'",
+      "lookFor": "10 + 2 = 12 (or 12 = 10 + 2)",
+      "ifNotYet": "Play Hide-Zero Flip for a few more days, saying the equations aloud before writing.",
+      "standards": ["K.NBT.A.1"],
+      "milestone": "3 of 3 correct, or 2 of 3 with a quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m09-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Ten Plus More",
+        "instructions_parent": "Read each equation to your child. They can build each one on the double ten frame with counters before writing the answer in the blank.",
+        "items": [
+          {"type": "equation-blanks", "expression": "10 + 2 = __", "picture": "star"},
+          {"type": "equation-blanks", "expression": "10 + 6 = __", "picture": "star"},
+          {"type": "equation-blanks", "expression": "14 = 10 + __", "picture": "apple"},
+          {"type": "equation-blanks", "expression": "17 = __ + 7", "picture": "apple"},
+          {
+            "type": "fill-frame",
+            "number": 13,
+            "frame": "double-ten",
+            "prompt": "Color 13. Write: 10 + __ = 13"
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw 10 balloons and 5 more. Write the equation: 10 + __ = __",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": [
+      "k3-pr-teen-cards",
+      "k3-pr-double-ten-frame",
+      "k3-pr-counters",
+      "k3-pr-equation-cards"
+    ]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "equation",
+        "say": "Ten plus some more. What number does it make?",
+        "a": 10,
+        "b": 4,
+        "op": "+",
+        "options": [13, 14, 15],
+        "answer": 14,
+        "picture": "star",
+        "hints": [
+          "Picture a full ten frame. That is 10. How many extras are there?",
+          "Start at ten and count on, one number for each extra. Where do you stop?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Ten plus some more. What number does it make?",
+        "a": 10,
+        "b": 7,
+        "op": "+",
+        "options": [16, 17, 18],
+        "answer": 17,
+        "picture": "apple",
+        "hints": [
+          "Picture a full ten frame. That is 10. How many extras are there?",
+          "Start at ten and count on, one number for each extra. Where do you stop?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Ten plus some more. What number does it make?",
+        "a": 10,
+        "b": 1,
+        "op": "+",
+        "options": [10, 11, 12],
+        "answer": 11,
+        "picture": "ball",
+        "hints": [
+          "Picture a full ten frame. That is 10. How many extras are there?",
+          "Start at ten and count on, one number for each extra. Where do you stop?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Ten plus some more. What number does it make?",
+        "a": 10,
+        "b": 9,
+        "op": "+",
+        "options": [18, 19, 20],
+        "answer": 19,
+        "picture": "duck",
+        "hints": [
+          "Picture a full ten frame. That is 10. How many extras are there?",
+          "Start at ten and count on, one number for each extra. Where do you stop?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "The teen number is first. What goes with ten to make it?",
+        "a": 10,
+        "b": 3,
+        "op": "+",
+        "options": [2, 3, 4],
+        "answer": 3,
+        "unknown": "b",
+        "resultFirst": true,
+        "picture": "cookie",
+        "hints": [
+          "13 is ten and some more. Picture a full ten frame. How many extras make 13?",
+          "Count on from ten up to 13 and put up a finger for each number. How many fingers?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "The teen number is first. What goes with ten to make it?",
+        "a": 10,
+        "b": 6,
+        "op": "+",
+        "options": [5, 6, 7],
+        "answer": 6,
+        "unknown": "b",
+        "resultFirst": true,
+        "picture": "cookie",
+        "hints": [
+          "16 is ten and some more. Picture a full ten frame. How many extras make 16?",
+          "Count on from ten up to 16 and put up a finger for each number. How many fingers?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "The teen number is first. What goes with ten to make it?",
+        "a": 10,
+        "b": 8,
+        "op": "+",
+        "options": [7, 8, 9],
+        "answer": 8,
+        "unknown": "b",
+        "resultFirst": true,
+        "hints": [
+          "18 is ten and some more. Picture a full ten frame. How many extras make 18?",
+          "Count on from ten up to 18 and put up a finger for each number. How many fingers?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "The teen number is first. What goes with ten to make it?",
+        "a": 10,
+        "b": 2,
+        "op": "+",
+        "options": [1, 2, 3],
+        "answer": 2,
+        "unknown": "b",
+        "resultFirst": true,
+        "hints": [
+          "12 is ten and some more. Picture a full ten frame. How many extras make 12?",
+          "Count on from ten up to 12 and put up a finger for each number. How many fingers?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number sentence matches? Which one shows 15?",
+        "options": [{"text": "10 + 5"}, {"text": "10 + 1"}, {"text": "5 + 1"}],
+        "answer": 0,
+        "hints": [
+          "Every teen number has one ten. Which choice starts with 10?",
+          "Look at the extras in the number. Which choice adds that many to 10?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one shows 19?",
+        "options": [{"text": "1 + 9"}, {"text": "10 + 9"}, {"text": "10 + 10"}],
+        "answer": 1,
+        "hints": [
+          "Every teen number has one ten. Which choice starts with 10?",
+          "Look at the extras in the number. Which choice adds that many to 10?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "10 + 3 = ?",
+        "options": [{"numeral": 103}, {"numeral": 31}, {"numeral": 13}],
+        "answer": 2,
+        "hints": [
+          "Every teen number has one ten. Which choice starts with 10?",
+          "Look at the extras in the number. Which choice adds that many to 10?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Hide-Zero Flip: Turn the short cards 1 to 9 face down. Your child flips one, slides it onto the 10 card and reads the teen number. Then they say the equation: 'Ten plus 7 equals seventeen.' Take turns."
+      }
+    ]
+  }
+}

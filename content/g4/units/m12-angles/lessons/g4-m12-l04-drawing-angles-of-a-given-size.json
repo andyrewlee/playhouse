@@ -1,0 +1,142 @@
+{
+  "id": "g4-m12-l04",
+  "order": 4,
+  "title": "Drawing angles of a given size",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.MD.C.6", "MP6"],
+  "objective": "Your child sketches angles of a given size, such as 35° or 140°. With a protractor they draw a ray, put the center mark on its endpoint, mark a dot at the measure on the scale that starts at 0 on that ray, and draw the second ray. Without a protractor they make a quick sketch from benchmarks: 90° is a square corner, 45° is half of it, 180° is a straight line.",
+  "objectiveChild": "I can draw an angle of a given size with a protractor and sketch one from benchmarks.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A clear protractor",
+    "A ruler",
+    "Plain paper",
+    "A sharp pencil",
+    "8 index cards",
+    "A cereal box panel or a file folder",
+    "A bowl to trace",
+    "Scissors"
+  ],
+  "vocabulary": [
+    {"word": "sketch", "meaning": "A quick drawing that shows about the right size and shape."},
+    {"word": "benchmark angle", "meaning": "An angle you know by heart, such as 90°, 45° or 180°, used to judge or sketch others."},
+    {"word": "endpoint", "meaning": "The point where a ray starts. It becomes the angle's vertex."}
+  ],
+  "prerequisites": ["g4-m12-l03"],
+  "checks": [
+    {
+      "id": "g4-m12-l04-c1",
+      "prompt": "Say: 'Use the protractor and ruler to draw an angle of 70°. Then draw an angle of 125°.' Measure both yourself afterward.",
+      "lookFor": "Both angles within 2° of the target. The 70° angle is narrower than a square corner and the 125° angle is wider, and your child can say why.",
+      "ifNotYet": "Draw together, saying the steps: 'ray first, dot on the endpoint, zero on the ray, start at zero, dot at the number, ruler to join.' Draw two angles a day for a week, estimating each first, then ask again.",
+      "standards": ["4.MD.C.6"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g4-m12-l04-c2",
+      "prompt": "Take the protractor away. Say: 'Sketch an angle of about 45°, one of about 90° and one of about 170°. How did you decide how wide to make each one?'",
+      "lookFor": "A square corner for 90°, about half of it for 45°, and nearly a straight line for 170°, with a reason that uses benchmarks.",
+      "ifNotYet": "Fold the corner of a sheet of paper so the two edges meet: that fold makes 45°. Lay the paper corner and the fold on your child's sketches. Sketch three benchmark angles a day for a week, then ask again.",
+      "standards": ["4.MD.C.6"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m12-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Drawing angles of a given size",
+        "instructions_parent": "Your child uses a ruler and protractor for each drawing unless the task says sketch. Afterward, measure each angle together to check it.",
+        "items": [
+          {"type": "problem", "text": "A cake is cut into 4 equal slices. Draw a slice's 90° point.", "answer": "space", "space": 1.15},
+          {"type": "problem", "text": "Hana's kite string makes a 40° angle with the ground. Draw it.", "answer": "space", "space": 1.15},
+          {"type": "problem", "text": "Oluwaseun opens a laptop lid to 130°. Draw it.", "answer": "space", "space": 1.15},
+          {"type": "problem", "text": "Oluwaseun's skateboard ramp rises at 15°. Draw an angle of 15°.", "answer": "space", "space": 1.15},
+          {"type": "problem", "text": "Draw an angle of 165°.", "answer": "space", "space": 1.15},
+          {"type": "problem", "text": "Sketch an angle of about 45° without a protractor.", "answer": "space", "space": 1.0},
+          {"type": "problem", "text": "Sketch an angle of about 120° without a protractor.", "answer": "space", "space": 1.0},
+          {"type": "problem", "text": "Is a 95° angle narrower or wider than a square corner? Draw it.", "answer": "lines", "lines": 1, "work": 1.1},
+          {"type": "problem", "text": "Draw an angle of 75° on a ray that points up the page.", "answer": "space", "space": 1.5},
+          {"type": "problem", "text": "Draw an angle of 180°. What does it look like?", "answer": "lines", "lines": 1, "work": 0.8}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To draw an angle, draw a ray first. Put the center mark on its endpoint and the zero line on the ray. Mark a dot at the measure, then join the dot to the endpoint.", "show": [{"text": "draw a ray"}, {"text": "dot at the measure"}, {"text": "join with a ruler"}]},
+      {
+        "type": "choose",
+        "say": "You are drawing a 70° angle. The 0 of the inner scale is on your ray. Where do you make your dot?",
+        "options": [{"text": "At 70 on the outer scale"}, {"text": "At 110 on the inner scale"}, {"text": "At 70 on the inner scale"}],
+        "answer": 2,
+        "hints": [
+          "Which scale starts at 0 on your ray?",
+          "Stay on the scale you started from and count up to the measure you want."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sketch could show a 30° angle?",
+        "options": [{"text": "A square corner"}, {"text": "A thin angle, about a third of a square corner"}, {"text": "Almost a straight line"}],
+        "answer": 1,
+        "hints": [
+          "A square corner is 90°. Is 30° more or less than 90°?",
+          "How many 30° angles fit in a square corner?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You want to sketch a 150° angle. How wide should it be?",
+        "options": [{"text": "Wider than a square corner but less than a straight line"}, {"text": "Narrower than a square corner"}, {"text": "Wider than a straight line"}],
+        "answer": 0,
+        "hints": [
+          "A square corner is 90° and a straight line is 180°. Where does 150 fit?",
+          "Is 150 more than 90? Is it less than 180?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Kai wanted to draw a 120° angle. Kai measures the drawing and it is 105°. How many more degrees should it open?",
+        "a": 105,
+        "b": 15,
+        "op": "+",
+        "unknown": "b",
+        "options": [15, 25, 105],
+        "answer": 15,
+        "hints": [
+          "Count up from 105 to 110. How many degrees is that?",
+          "From 110 to 120 is 10 more. Add the two jumps."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ana wanted a 40° angle, but the drawing opens wider than a square corner. What most likely went wrong?",
+        "options": [{"text": "Ana drew the rays too long"}, {"text": "Nothing went wrong"}, {"text": "Ana made the dot on the wrong scale and drew 140°"}],
+        "answer": 2,
+        "hints": [
+          "Is 40° narrower or wider than a square corner?",
+          "At the spot marked 40 on one scale, what does the other scale say?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You fold a square corner exactly in half. What angle does the fold make with an edge?",
+        "options": [{"text": "30°"}, {"text": "45°"}, {"text": "90°"}],
+        "answer": 1,
+        "hints": [
+          "How many degrees is a square corner?",
+          "What is half of 90?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You drew angles with a protractor and sketched them from benchmarks.",
+        "offscreen": "Sketch an angle of about 60° without a protractor. Then measure it. How close did you get?"
+      }
+    ]
+  }
+}

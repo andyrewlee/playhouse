@@ -1,0 +1,126 @@
+{
+  "id": "g7-m05",
+  "number": 5,
+  "title": "Equivalent expressions",
+  "theme": "Use the properties of operations to add, subtract, expand and factor linear expressions with negative, fraction and decimal coefficients, subtract whole expressions by adding the opposite, and rewrite expressions in a different form to see how the quantities in a problem are related, such as a + 0.05a = 1.05a for an increase of 5%.",
+  "lessons": ["g7-m05-l01", "g7-m05-l02", "g7-m05-l03", "g7-m05-l04", "g7-m05-l05"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g7-m05-check-01",
+      "prompt": "Write 5x − 8 − 7x + 3. Say: 'Simplify this. Then check your answer with x = 1.'",
+      "lookFor": "−2x − 5. The check: 5 − 8 − 7 + 3 = −7, and −2 − 5 = −7. Your child keeps the minus sign with the 7x.",
+      "ifNotYet": "Revisit g7-m05-l01. Rewrite every subtraction as adding the opposite and circle each term with its sign before combining, using the paper algebra tiles if needed. Play Term Collector from the unit's activities a few times a week, then ask again on a new day.",
+      "standards": ["7.EE.A.1"],
+      "lessons": ["g7-m05-l01"]
+    },
+    {
+      "id": "g7-m05-check-02",
+      "prompt": "Say: 'A store marks up an item that costs p dollars by 25%. Write the new price as a sum, then as one term. What does the one-term form tell you?'",
+      "lookFor": "p + 0.25p and 1.25p. The one-term form says the new price is 1.25 times the old one, or 125% of it, so you can find it with one multiplication.",
+      "ifNotYet": "Revisit g7-m05-l05. Start with p = 100 (the markup is 25, the new price is 125) and ask 'What do you multiply 100 by to get 125?' Then write 1p + 0.25p. Play Percent Pairs from the unit's activities for a week, then ask again.",
+      "standards": ["7.EE.A.2"],
+      "lessons": ["g7-m05-l05"]
+    },
+    {
+      "id": "g7-m05-check-03",
+      "prompt": "Write −3(4y − 5) and (2/3)(6x + 9). Say: 'Expand both.'",
+      "lookFor": "−12y + 15 and 4x + 6. Your child multiplies the outside factor by every term inside and gets −3 × (−5) = +15.",
+      "ifNotYet": "Revisit g7-m05-l02. Draw an area rectangle with the outside factor as the height and one part for each term, and say each product's sign out loud. Expand one expression a day for a week, then ask again.",
+      "standards": ["7.EE.A.1"],
+      "lessons": ["g7-m05-l02"]
+    },
+    {
+      "id": "g7-m05-check-04",
+      "prompt": "Write 20n − 35 and −8x − 12. Say: 'Factor the first one using the greatest common factor. Factor the second one by pulling out −4. Expand to check both.'",
+      "lookFor": "5(4n − 7) and −4(2x + 3). The checks: 5 × 4n = 20n and 5 × (−7) = −35; −4 × 2x = −8x and −4 × 3 = −12.",
+      "ifNotYet": "Revisit g7-m05-l04. Write the factor in front of empty parentheses and ask about one term at a time: 'Negative 4 times what is −12?' Play Expand or Factor Dominoes from the unit's activities for a week, then ask again.",
+      "standards": ["7.EE.A.1"],
+      "lessons": ["g7-m05-l04"]
+    },
+    {
+      "id": "g7-m05-check-05",
+      "prompt": "Write (8a − 3) − (5a − 7). Say: 'Simplify this. Show the line where the parentheses come off.'",
+      "lookFor": "8a − 3 − 5a + 7, then 3a + 4. Your child changes the sign of both terms in the second expression.",
+      "ifNotYet": "Revisit g7-m05-l03. Build the second expression with tiles and flip every tile to the other color before pushing the groups together. Do one subtraction a day for a week, then ask again.",
+      "standards": ["7.EE.A.1"],
+      "lessons": ["g7-m05-l03"]
+    },
+    {
+      "id": "g7-m05-check-06",
+      "prompt": "Write (1/2)m + 4 − (3/4)m − 1.5. Say: 'Write this with as few terms as you can.'",
+      "lookFor": "−(1/4)m + 2.5 (or 2.5 − (1/4)m). Your child finds 2/4 − 3/4 = −1/4 and 4 − 1.5 = 2.5.",
+      "ifNotYet": "Revisit g7-m05-l01. Combine the coefficients on their own first, as plain signed fractions with a common denominator, then put the m back. Simplify one fraction or decimal expression a day for a week, then ask again.",
+      "standards": ["7.EE.A.1"],
+      "lessons": ["g7-m05-l01"]
+    },
+    {
+      "id": "g7-m05-check-07",
+      "prompt": "Say: 'A sweater costs d dollars and is 20% off. Explain why the sale price can be written d − 0.2d or 0.8d. What does each form tell a shopper?'",
+      "lookFor": "d − 0.2d shows the price with the discount of 20% of d taken off. 0.8d shows the shopper pays 80% of the price. They are equal because 1d − 0.2d = 0.8d.",
+      "ifNotYet": "Revisit g7-m05-l05. Work it with a $30 sweater first (the discount is $6, the sale price is $24, and 0.8 × 30 = 24), then put d back. Look at one sale sign a day for a week and write both forms, then ask again.",
+      "standards": ["7.EE.A.2"],
+      "lessons": ["g7-m05-l05"]
+    },
+    {
+      "id": "g7-m05-check-08",
+      "prompt": "Write 6 − 2(x − 4). Say: 'Write this as simply as you can.'",
+      "lookFor": "−2x + 14 (6 − 2x + 8). Your child multiplies −2 by both terms and does not subtract 6 − 2 first.",
+      "ifNotYet": "Revisit g7-m05-l02. Rewrite it as 6 + (−2)(x − 4) and draw arrows from the −2 to each term. Ask 'Negative 2 times negative 4 is what?' Do one of these a day for a week, then ask again.",
+      "standards": ["7.EE.A.1"],
+      "lessons": ["g7-m05-l02"]
+    },
+    {
+      "id": "g7-m05-check-09",
+      "prompt": "Say: 'A square picture frame has a perimeter of 4x + 20 inches. Rewrite the perimeter to show the length of one side, and explain.'",
+      "lookFor": "4(x + 5). A square has 4 equal sides, so each side is x + 5 inches.",
+      "ifNotYet": "Revisit g7-m05-l04. Draw a square and label each side with a question mark. Ask 'Four sides add up to 4x + 20. What is one side?' Make up one sharing story a day for a week, then ask again.",
+      "standards": ["7.EE.A.2"],
+      "lessons": ["g7-m05-l04"]
+    },
+    {
+      "id": "g7-m05-check-10",
+      "prompt": "Write 3(2k + 1) − 2(k − 5). Say: 'Write this as simply as you can. Check with k = 1.'",
+      "lookFor": "6k + 3 − 2k + 10 = 4k + 13. The check: 3(3) − 2(−4) = 9 + 8 = 17, and 4 + 13 = 17.",
+      "ifNotYet": "Revisit g7-m05-l03. Expand each part on its own line, writing the sign of the second multiplier (−2) as part of it, then combine. Do one a day for a week, then ask again.",
+      "standards": ["7.EE.A.1"],
+      "lessons": ["g7-m05-l03"]
+    },
+    {
+      "id": "g7-m05-check-11",
+      "prompt": "Write (1/2)x − 5 and 0.2y + 1.4. Say: 'Factor the first one by pulling out 1/2, and the second one by pulling out 0.2.'",
+      "lookFor": "(1/2)(x − 10) and 0.2(y + 7). Your child checks: (1/2) × 10 = 5 and 0.2 × 7 = 1.4.",
+      "ifNotYet": "Revisit g7-m05-l04. Ask 'One half times what is 5? Two tenths times what is 1.4?' and check each answer by multiplying. Do one fraction and one decimal factoring a day for a week, then ask again.",
+      "standards": ["7.EE.A.1"],
+      "lessons": ["g7-m05-l04"]
+    },
+    {
+      "id": "g7-m05-check-12",
+      "prompt": "Say: 'Three even numbers in a row are n, n + 2 and n + 4. Write their sum and rewrite it to show what it always equals.'",
+      "lookFor": "3n + 6 = 3(n + 2). The sum is always 3 times the middle number. A check: 4 + 6 + 8 = 18 = 3 × 6.",
+      "ifNotYet": "Revisit g7-m05-l05. Add a few sets of three even numbers in a row first and ask 'What do you notice about the total and the middle number?' Then write and factor the sum. Try one pattern a day for a week, then ask again.",
+      "standards": ["7.EE.A.2"],
+      "lessons": ["g7-m05-l05"]
+    },
+    {
+      "id": "g7-m05-check-m1",
+      "prompt": "Say: 'Phone plan A costs 25 + 0.10m dollars for m minutes. Plan B costs 10 + 0.15m dollars. Write and simplify an expression for how much more plan B costs than plan A. Then factor out 0.05 and tell me what the factored form shows.'",
+      "lookFor": "(10 + 0.15m) − (25 + 0.10m) = 0.05m − 15 = 0.05(m − 300). Plan B costs 5 cents more a minute but starts 15 dollars lower, and the factored form shows the difference is 0 at 300 minutes, so the plans cost the same then. Does your child change both signs when subtracting plan A, and say what the forms mean in words?",
+      "ifNotYet": "Revisit g7-m05-l03 and g7-m05-l05. Try m = 100 and m = 400 with plain numbers first (B − A is −10 and 5). For a week, compare two price rules a day: subtract them, simplify, and say what the result means. Then try the item again.",
+      "standards": ["7.EE.A.1", "7.EE.A.2", "MP2"],
+      "lessons": ["g7-m05-l03", "g7-m05-l04", "g7-m05-l05"]
+    },
+    {
+      "id": "g7-m05-check-m2",
+      "prompt": "Write 6(x + 2) − 2(x − 3). Say: 'Write this as simply as you can, then factor your answer using the greatest common factor. Check that the first and last expressions match when x = 1.'",
+      "lookFor": "6x + 12 − 2x + 6 = 4x + 18 = 2(2x + 9). The check: 6(3) − 2(−2) = 18 + 4 = 22, and 2(2 + 9) = 22. Does your child keep the sign of −2 times −3 right, and check the factoring by expanding?",
+      "ifNotYet": "Revisit g7-m05-l03 and g7-m05-l04. For a week, do one 'expand, combine, then factor' chain a day, writing one step per line and checking the first and last lines with a test value. Then try the item again.",
+      "standards": ["7.EE.A.1", "MP3", "MP7"],
+      "lessons": ["g7-m05-l03", "g7-m05-l04"]
+    }
+  ]
+}

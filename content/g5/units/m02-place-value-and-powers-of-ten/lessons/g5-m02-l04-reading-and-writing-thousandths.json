@@ -1,0 +1,152 @@
+{
+  "id": "g5-m02-l04",
+  "order": 4,
+  "title": "Reading and writing thousandths",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.NBT.A.3.a", "MP6"],
+  "objective": "Your child reads and writes decimals to thousandths three ways: as numerals (347.392), as number names (three hundred forty-seven and three hundred ninety-two thousandths) and in expanded form (3 × 100 + 4 × 10 + 7 × 1 + 3 × (1/10) + 9 × (1/100) + 2 × (1/1000)). They use 0 to hold empty places, such as in 5.07 and 0.305, and say \"and\" only for the decimal point.",
+  "objectiveChild": "I can read and write decimals to thousandths as numerals, in words and in expanded form.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The place value chart from lesson 1",
+    "Index cards with the digits 0 to 9",
+    "A coin or button to stand for the decimal point",
+    "The paper strips, small squares and slivers from lesson 1",
+    "18 blank index cards",
+    "A timer",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "numeral", "meaning": "A number written with digits, such as 4.056."},
+    {"word": "number name", "meaning": "A number written or said in words, such as four and fifty-six thousandths."},
+    {"word": "expanded form", "meaning": "A number written as the sum of what each digit is worth, such as 4 × 1 + 5 × (1/100) + 6 × (1/1000)."},
+    {"word": "thousandths", "meaning": "The third place to the right of the decimal point. 0.001 is one thousandth."}
+  ],
+  "prerequisites": ["g5-m02-l01", "g5-m02-l03"],
+  "checks": [
+    {
+      "id": "g5-m02-l04-c1",
+      "prompt": "Write 8.406. Say: 'Read this number out loud, then write it in words and in expanded form.'",
+      "lookFor": "Eight and four hundred six thousandths. 8 × 1 + 4 × (1/10) + 6 × (1/1000), or 8 + 0.4 + 0.006. No part for the hundredths, because that digit is 0.",
+      "ifNotYet": "Build 8.406 on the chart with cards and name each place under its card. Read the digits after the point as one whole number, then say the name of the last place. Practice one number a day for a week, then ask again.",
+      "standards": ["5.NBT.A.3.a"],
+      "milestone": "All three forms right, with the 0 handled."
+    },
+    {
+      "id": "g5-m02-l04-c2",
+      "prompt": "Say: 'Write the numeral for fifty-two and nine hundredths. Then write the numeral for 3 × 100 + 7 × (1/10) + 2 × (1/1000).'",
+      "lookFor": "52.09 and 300.702, with a 0 holding each empty place.",
+      "ifNotYet": "Draw an empty place value chart and fill each place from the words or the expanded form, writing 0 in any place that is not named. Do one of each a day for a week, then ask again.",
+      "standards": ["5.NBT.A.3.a"],
+      "milestone": "Places zeros correctly without being reminded."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Reading and writing thousandths",
+        "instructions_parent": "Your child writes each number in words, as a numeral or in expanded form. For problem 9 they also say the number aloud to you.",
+        "items": [
+          {"type": "problem", "text": "A snail crawled 0.7 meters. Write 0.7 in words.", "answer": "box", "box_width": 3.4},
+          {"type": "problem", "text": "Santiago's bag of apples weighs 2.48 pounds. Write 2.48 in words.", "answer": "box", "box_width": 3.4},
+          {"type": "problem", "text": "Write 0.019 in words.", "answer": "box", "box_width": 3.4},
+          {"type": "problem", "text": "The class pumpkin weighed six and three hundred four thousandths kilograms. Write the numeral.", "answer": "box"},
+          {"type": "problem", "text": "Write the numeral for eighty and eight thousandths.", "answer": "box"},
+          {"type": "problem", "text": "Write 5.62 in expanded form.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write 403.051 in expanded form.", "answer": "lines", "lines": 1},
+          {"type": "equation", "expression": "7 × 10 + 2 × (1/10) + 9 × (1/1000) = ___", "text": "Write the numeral."},
+          {"type": "problem", "text": "Mei's water bottle holds 1.5 liters. Write 1.5 with three digits after the decimal point, then say it in words.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fatima writes \"three hundred four thousandths\" as 300.004. Is Fatima right? Explain.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "347.392 is three hundred forty-seven and three hundred ninety-two thousandths. The word and stands for the decimal point.",
+        "show": {"text": "347.392"}
+      },
+      {
+        "type": "choose",
+        "say": "Which numeral is four and fifty-six thousandths?",
+        "options": [{"text": "4.056"}, {"text": "4.56"}, {"text": "456.4"}],
+        "answer": 0,
+        "hints": [
+          "The last digit of fifty-six thousandths must sit in which place?",
+          "Thousandths needs three digits after the decimal point. What goes in the tenths place?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How do you say 0.305?",
+        "options": [{"text": "three and five hundredths"}, {"text": "three hundred five thousandths"}, {"text": "thirty and five thousandths"}],
+        "answer": 1,
+        "hints": [
+          "Is there anything in the ones place? Then do you need the word and?",
+          "Read the digits after the point as one whole number. Then say the name of the last place."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the expanded form of 6.08?",
+        "options": [{"text": "6 × 1 + 8 × (1/10)"}, {"text": "6 × 10 + 8 × (1/100)"}, {"text": "6 × 1 + 8 × (1/100)"}],
+        "answer": 2,
+        "hints": [
+          "Which place is the 8 in?",
+          "The 0 holds the tenths place. So the 8 is eight of what?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "2 × 10 + 5 × 1 + 3 × (1/10) + 7 × (1/1000). Which number is it?",
+        "options": [{"text": "25.37"}, {"text": "25.307"}, {"text": "25.037"}],
+        "answer": 1,
+        "hints": [
+          "Is there a part for the hundredths?",
+          "Write a digit for every place, with a 0 for any place that has no part."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is the 9 worth in 41.239?",
+        "options": [{"text": "9 tenths"}, {"text": "9 hundredths"}, {"text": "9 thousandths"}],
+        "answer": 2,
+        "hints": [
+          "Count the places after the decimal point to reach the 9.",
+          "First place tenths, second place hundredths. What is the third place?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap every way to write 0.4.",
+        "options": [{"text": "four tenths"}, {"text": "0.40"}, {"text": "4 × (1/10)"}, {"text": "4 × (1/100)"}],
+        "answer": [0, 1, 2],
+        "hints": [
+          "Which ones mean 4 tenths?",
+          "Does a 0 at the end of a decimal change what it is worth?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Jay writes seventy and twelve thousandths as 70.12. Is Jay right?",
+        "options": [{"text": "No, it is 70.012"}, {"text": "Yes"}, {"text": "No, it is 0.7012"}],
+        "answer": 0,
+        "hints": [
+          "In 70.12, which place is the 2 in?",
+          "Twelve thousandths must end in the thousandths place. What holds the tenths place?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You read and wrote thousandths as numerals, in words and in expanded form.",
+        "offscreen": "Find a decimal on a food label, a sports score or a receipt. Read it out loud the right way, using and only for the decimal point."
+      }
+    ]
+  }
+}

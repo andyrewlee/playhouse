@@ -1,0 +1,146 @@
+{
+  "id": "g4-m13-l06",
+  "order": 6,
+  "title": "Lines of symmetry: fold and match",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.G.A.3", "MP5"],
+  "objective": "Your child learns that a line of symmetry is a line across a figure that folds it into two matching parts, one the mirror image of the other. They fold paper shapes and letters to test for symmetry, decide which figures are line-symmetric, and draw lines of symmetry with a ruler.",
+  "objectiveChild": "I can fold a shape to find a line of symmetry and draw it.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Plain paper",
+    "A few sheets of thin paper you can see through",
+    "Grid paper, if you have it",
+    "Scissors",
+    "A ruler",
+    "A pencil",
+    "A small mirror, if you have one",
+    "Slips of paper and a bowl",
+    "Washable paint or thick markers"
+  ],
+  "vocabulary": [
+    {"word": "line of symmetry", "meaning": "A line across a shape that folds it into two parts that match exactly."},
+    {"word": "line-symmetric", "meaning": "Having at least one line of symmetry."},
+    {"word": "mirror image", "meaning": "A copy that is flipped, like your reflection in a mirror."}
+  ],
+  "prerequisites": ["g4-m13-l05"],
+  "checks": [
+    {
+      "id": "g4-m13-l06-c1",
+      "prompt": "Cut out a paper heart and a paper rectangle. Say: 'Find a line of symmetry on each shape by folding. Then draw the line with a ruler.'",
+      "lookFor": "The heart folded down its middle from the dip to the point, the rectangle folded either the long way or the short way, with the halves matching exactly and the fold line drawn straight.",
+      "ifNotYet": "Fold slowly and hold the shape up to a window to see if the edges line up before creasing. Fold one new paper shape a day for a week, then ask again.",
+      "standards": ["4.G.A.3"],
+      "milestone": "Finds and draws a line of symmetry on two shapes without help."
+    },
+    {
+      "id": "g4-m13-l06-c2",
+      "prompt": "Write the capital letters A, F, M, P and U large with a ruler. Say: 'Which letters are line-symmetric? Draw the line of symmetry on each one that is.'",
+      "lookFor": "A, M and U, each with a line straight down the middle; F and P left without a line.",
+      "ifNotYet": "Trace each letter on thin paper, cut it out and fold it. Try two letters a day for a week, then ask again.",
+      "standards": ["4.G.A.3"],
+      "milestone": "Sorts five letters correctly and draws each line."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m13-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Lines of symmetry: fold and match",
+        "instructions_parent": "Your child draws in the spaces and writes the other answers on the lines. Folding paper, tracing, or a small mirror all help check symmetry.",
+        "items": [
+          {"type": "problem", "text": "Yusuf cuts a paper heart for a card. Draw a heart and its line of symmetry.", "answer": "space", "space": 1.0},
+          {"type": "problem", "text": "Is the capital letter A line-symmetric? Draw its line of symmetry.", "answer": "lines", "lines": 1, "work": 0.8},
+          {"type": "problem", "text": "Is the capital letter F line-symmetric?", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "Draw the line of symmetry on the capital letter B.", "answer": "space", "space": 0.8},
+          {"type": "problem", "text": "Name three capital letters that have a line of symmetry straight down the middle.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Name two capital letters that have no line of symmetry.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Lucía folds a rectangular placemat from one corner to the opposite corner. Is the fold a line of symmetry? Why or why not?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Yusuf starts a card by drawing half a tree against a fold line. Draw a line and half a tree touching it, then draw the other half so the line is a line of symmetry.", "answer": "space", "space": 1.3},
+          {"type": "problem", "text": "Draw a shape with 4 sides that has no line of symmetry.", "answer": "space", "space": 1.0},
+          {"type": "problem", "text": "Lucía is painting a sign with a 3-letter word whose letters all have a line of symmetry straight down the middle. Write a word like that. Is the whole word line-symmetric?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "A line of symmetry folds a shape into two parts that match exactly. A heart has one, straight down the middle.", "show": [{"shape": "heart"}, {"text": "fold here: both halves match"}]},
+      {
+        "type": "choose",
+        "say": "You fold a shape on a line and the two halves match exactly. What is the fold line called?",
+        "options": [{"text": "a ray"}, {"text": "a parallel line"}, {"text": "a line of symmetry"}],
+        "answer": 2,
+        "hints": [
+          "Which of these words means the two sides match?",
+          "A ray has one endpoint and parallel lines never meet. Which word is about matching halves?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which letters are line-symmetric? Tap every one that is.",
+        "options": [{"letter": "A"}, {"letter": "F"}, {"letter": "T"}],
+        "answer": [0, 2],
+        "hints": [
+          "Picture a line straight down the middle of each letter. Do the two sides match?",
+          "Picture folding F down the middle. Is there a matching arm on the left?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tia folds a rectangle from one corner to the opposite corner. The halves do not line up. Is that fold a line of symmetry?",
+        "options": [{"text": "Yes"}, {"text": "No"}],
+        "answer": 1,
+        "hints": [
+          "What has to happen to the two halves for a fold to be a line of symmetry?",
+          "Did Tia's halves land exactly on top of each other?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the capital letters.",
+        "bins": [{"text": "Line-symmetric"}, {"text": "Not line-symmetric"}],
+        "items": [
+          {"letter": "M", "bin": 0},
+          {"letter": "E", "bin": 0},
+          {"letter": "U", "bin": 0},
+          {"letter": "R", "bin": 1},
+          {"letter": "J", "bin": 1},
+          {"letter": "L", "bin": 1}
+        ],
+        "hints": [
+          "Try a fold straight down the middle first. Do the sides match?",
+          "Some letters fold across the middle instead, top onto bottom. Try E that way."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Half of a butterfly is drawn on one side of a line of symmetry. What should the other half look like?",
+        "options": [{"text": "the same half, flipped like in a mirror"}, {"text": "the same half, slid over without flipping"}, {"text": "a different shape"}],
+        "answer": 0,
+        "hints": [
+          "When you fold along the line, the new half has to land exactly on the old half.",
+          "Look in a mirror and raise your right hand. Which hand does your reflection raise?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Where is the line of symmetry on the capital letter T?",
+        "options": [{"text": "straight across the middle"}, {"text": "straight down the middle"}, {"text": "from corner to corner"}],
+        "answer": 1,
+        "hints": [
+          "If you fold T top onto bottom, does the bar land on the stem?",
+          "Fold it left onto right instead. Do the two arms match?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You folded and matched halves to find lines of symmetry.",
+        "offscreen": "Find something at home with a line of symmetry, like a spoon, a leaf or a cup, and show your grown-up where the line goes."
+      }
+    ]
+  }
+}

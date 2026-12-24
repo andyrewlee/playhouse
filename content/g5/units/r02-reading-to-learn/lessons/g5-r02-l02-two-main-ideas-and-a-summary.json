@@ -1,0 +1,186 @@
+{
+  "id": "g5-r02-l02",
+  "order": 2,
+  "title": "Two main ideas and a summary",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.5.2", "RI.5.1"],
+  "objective": "Your child finds two or more main ideas in a science article about coral reefs and explains how the key details support each one. They write a summary of the whole article in their own words and quote the text to back up their answers.",
+  "objectiveChild": "I can find two or more main ideas in a text, show which details support each one, and summarize the text.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The article Coral Reefs: Cities Under the Sea, printed in large type",
+    "Ten small kitchen and household things that sort into three groups, plus one odd one out",
+    "Three envelopes",
+    "Three index cards",
+    "Tape",
+    "Sticky notes",
+    "A sheet of paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "main idea", "meaning": "What a text or a part of a text is mostly about."},
+    {"word": "key detail", "meaning": "A fact or example that helps explain or prove a main idea."},
+    {"word": "summary", "meaning": "A short retelling in your own words that gives the main ideas and key details, without your opinions."},
+    {"word": "polyp", "meaning": "A tiny soft-bodied sea animal with tentacles; many polyps together make a coral."},
+    {"word": "algae", "meaning": "Simple living things, often tiny, that make food from sunlight the way plants do."},
+    {"word": "coral bleaching", "meaning": "When stressed coral pushes out its algae and turns white."}
+  ],
+  "prerequisites": ["g5-r02-l01", "g4-r02-l02"],
+  "checks": [
+    {
+      "id": "g5-r02-l02-c1",
+      "prompt": "Ask: 'What are two main ideas of Coral Reefs: Cities Under the Sea? For each one, tell me a key detail and how it supports the idea.'",
+      "lookFor": "Two of: reefs are built by polyps and algae (limestone cups pile up over thousands of years); reefs are full of life and help people (about a fourth of ocean animals live there; reefs break up big waves); warm water puts reefs in danger (hot water makes coral push out algae, bleach and maybe die). Your child says how each detail fits its idea.",
+      "ifNotYet": "Write a headline for each part together, then sort detail cards under the headlines and ask 'How does this detail help explain the headline?'",
+      "standards": ["RI.5.2"],
+      "milestone": "Determines two or more main ideas and explains how key details support them."
+    },
+    {
+      "id": "g5-r02-l02-c2",
+      "prompt": "Ask your child to summarize the whole article in three or four sentences.",
+      "lookFor": "The main ideas with their key details, in your child's own words, in a sensible order, with no opinions and no tiny details such as polyps being relatives of jellyfish.",
+      "ifNotYet": "Use the headline cards from day 1 and the frame 'Coral reefs are built by ___. They matter because ___. But ___.' Then try a summary of a different short article.",
+      "standards": ["RI.5.2"],
+      "milestone": "Summarizes an information text."
+    },
+    {
+      "id": "g5-r02-l02-c3",
+      "prompt": "Ask: 'Why would a reef have trouble growing in deep, dark water? Quote the sentence that helps you.'",
+      "lookFor": "The algae need sunlight to make food for the coral, and deep water is dark. Quote: \"Because the algae need sunlight, most reef-building corals grow in warm, clear, shallow water.\"",
+      "ifNotYet": "Ask 'What do the algae need? What does the coral get from the algae?' Then find the sentence in Tiny Builders together and copy it word for word.",
+      "standards": ["RI.5.1"],
+      "milestone": "Quotes accurately to support an inference."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-r02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Two main ideas and a summary",
+        "instructions_parent": "Reread the article together, with your child reading A Crowded City alone. Then read each task aloud and let your child write the answers. The summary in problem 10 uses their own words and no opinions.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "What is Tiny Builders mostly about?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Give two key details that support the main idea of Tiny Builders.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What is A Crowded City mostly about?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Tomasz lives in a beach town near a reef. Name a detail that shows how the reef helps towns like his.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What is Reefs in Trouble mostly about?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Aiyana wants to put \"Polyps are relatives of jellyfish\" in her short summary. Is it a main idea or a detail? Should she keep it? Why or why not?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name two main ideas of the whole article.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Tomasz's little brother says, \"This article is about fish.\" What would you tell him?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why do most reef-building corals grow in shallow water? Quote the sentence that tells you.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a summary of the whole article in three or four sentences for a cousin who has never seen a reef.", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Coral Reefs: Cities Under the Sea together before this game. Your child finds main ideas, matches key details to them, picks the best summary and finds a quote that proves a point.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A long text can have two or more main ideas. Key details hold up each one, and a summary puts the main ideas in your own words.",
+        "show": {"text": "Main idea 1 + Main idea 2 + key details = summary"}
+      },
+      {
+        "type": "choose",
+        "say": "What is the part called Tiny Builders mostly about?",
+        "options": [
+          {"text": "Polyps are relatives of jellyfish."},
+          {"text": "Many polyps are no bigger than a pencil eraser."},
+          {"text": "Tiny polyps and algae work together to build coral reefs."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Two of these are single facts from the part. Which choice covers both paragraphs?",
+          "The first paragraph is about polyps building. The second is about algae. Which choice includes both?"
+        ],
+        "praise": "Yes. That idea covers the whole part, not just one fact."
+      },
+      {
+        "type": "sort",
+        "say": "Which main idea does each key detail support?",
+        "bins": [{"text": "Reefs are full of life and help people"}, {"text": "Warm water puts reefs in danger"}],
+        "items": [
+          {"text": "About one fourth of all kinds of ocean animals live around reefs.", "bin": 0},
+          {"text": "Reefs break up big waves before they reach the shore.", "bin": 0},
+          {"text": "In hot water, coral pushes its algae out and turns white.", "bin": 1},
+          {"text": "If the water stays hot, the coral may starve and die.", "bin": 1}
+        ],
+        "hints": [
+          "Is the detail about something good reefs do, or something that hurts them?",
+          "Look back at A Crowded City and Reefs in Trouble. Which part is each detail from?"
+        ],
+        "praise": "Nice work. You matched each detail to the idea it holds up."
+      },
+      {
+        "type": "choose",
+        "say": "Which detail best supports this main idea: reefs are built slowly over a very long time?",
+        "options": [
+          {"text": "New polyps build on top of old limestone cups, layer upon layer, over thousands of years."},
+          {"text": "Fish dart in and out of cracks to hide from bigger fish."},
+          {"text": "The algae give coral most of its bright colors."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Which detail is about building?",
+          "Which detail tells how long it takes?"
+        ],
+        "praise": "Right. That detail shows both the building and the long time."
+      },
+      {
+        "type": "choose",
+        "say": "Which is the best summary of the whole article?",
+        "options": [
+          {"text": "Coral reefs are the most beautiful places on Earth, and everyone should visit one."},
+          {"text": "Reefs are built by tiny polyps and algae. They shelter many ocean animals and protect shores. Warm water can make coral bleach and die."},
+          {"text": "Polyps are relatives of jellyfish and are as small as a pencil eraser. Sea stars and octopuses live on reefs."}
+        ],
+        "answer": 1,
+        "hints": [
+          "A summary has the main ideas, not opinions. Which choice gives an opinion?",
+          "Which choice covers all three parts of the article, not just tiny details?"
+        ],
+        "praise": "Yes. It has every main idea, in a few words, with no opinions."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence does NOT belong in a summary of the article?",
+        "options": [
+          {"text": "Reefs protect beaches and towns from big waves."},
+          {"text": "Algae living inside coral make food from sunlight."},
+          {"text": "I think reefs are cooler than rainforests."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Did the author say all three of these?",
+          "A summary leaves out the reader's own opinions. Which sentence is someone's opinion?"
+        ],
+        "praise": "Good catch. A summary sticks to what the author says."
+      },
+      {
+        "type": "choose",
+        "say": "Which quote proves that a bleached coral can still be saved?",
+        "options": [
+          {"text": "\"Corals are sensitive to heat.\""},
+          {"text": "\"If the water cools soon, the algae can return, and the coral can recover.\""},
+          {"text": "\"Without its algae, the coral turns ghostly white.\""}
+        ],
+        "answer": 1,
+        "hints": [
+          "Which quote tells what can happen after a coral bleaches?",
+          "Look for a quote with the word recover."
+        ],
+        "praise": "Yes. That quote says it outright."
+      },
+      {
+        "type": "done",
+        "say": "You found main ideas, matched key details and picked a strong summary!",
+        "offscreen": "Tell your grown-up about your day yesterday in a three-sentence summary, with the two biggest ideas first."
+      }
+    ]
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "id": "g8-m07-l05",
+  "order": 5,
+  "title": "Sketching a graph from a story",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.F.B.5", "MP3"],
+  "objective": "Your child sketches the graph of a function from a description in words, such as a trip to the bus stop or a bathtub filling and draining. They break the story into time pieces, decide for each piece whether the graph increases, decreases or stays constant, how steep it is, and whether it is straight or curved, and they match stories to graphs and argue about which sketch fits best.",
+  "objectiveChild": "I can sketch a graph that matches a story, showing where it goes up, goes down or stays flat, how fast, and whether it curves.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A clear plastic bottle that narrows at the top, such as a 2-liter soda bottle",
+    "A 1-cup measuring cup",
+    "A funnel",
+    "A ruler",
+    "Masking tape",
+    "A marker",
+    "Grid paper",
+    "Plain paper",
+    "A pencil with an eraser",
+    "Colored pencils",
+    "Index cards",
+    "A clock or timer"
+  ],
+  "vocabulary": [
+    {"word": "sketch", "meaning": "A quick graph that shows the shape of a relationship (up, down, flat, steep, curved) without exact numbers."},
+    {"word": "qualitative", "meaning": "Describing what kind of change happens, such as faster or slower, rather than exactly how much."},
+    {"word": "interval", "meaning": "A stretch of x values, such as from 2 to 5 minutes, where the graph does one thing."},
+    {"word": "rate of change", "meaning": "How fast y changes as x changes. On a sketch it shows as steepness."}
+  ],
+  "prerequisites": ["g8-m07-l04"],
+  "checks": [
+    {
+      "id": "g8-m07-l05-c1",
+      "prompt": "Say: 'Jun walks from home to the bus stop at a steady pace for 5 minutes, waits 3 minutes for the bus, then rides the bus away from home for 10 minutes, much faster than walking. Sketch a graph of Jun's distance from home over time.'",
+      "lookFor": "Labeled axes (time across, distance from home up). A straight, gently rising piece from 0 to 5 minutes, a flat piece from 5 to 8 minutes, and a straight, much steeper rising piece from 8 to 18 minutes. The graph starts at (0, 0) and never goes down.",
+      "ifNotYet": "Break the story into three time pieces first and write 'up, flat or down?' and 'steep or gentle?' for each before drawing. Sketch one short story a day for a week, then ask again.",
+      "standards": ["8.F.B.5"],
+      "milestone": "All checks right on one day, with labeled axes and a reason for each piece."
+    },
+    {
+      "id": "g8-m07-l05-c2",
+      "prompt": "Say: 'A phone is plugged in at 20 percent. It charges quickly at first, then more and more slowly, and once it reaches 100 percent it stays there. Sketch the battery percent over time, and tell me which parts are linear and which are not.'",
+      "lookFor": "The graph starts at 20 on the y-axis, rises steeply and curves, getting less steep as it nears 100, then is a flat line at 100. The charging part is nonlinear (its steepness changes); the flat part at 100 percent is constant, a straight line.",
+      "ifNotYet": "Ask 'Is it charging at the same speed the whole time? What does slower look like on a graph?' Have your child draw the steep start and the gentle end as two short lines, then smooth them into a curve. Do one curved story a day for a week, then ask again.",
+      "standards": ["8.F.B.5", "MP3"],
+      "milestone": "All checks right on one day, with labeled axes and a reason for each piece."
+    },
+    {
+      "id": "g8-m07-l05-c3",
+      "prompt": "Say: 'A ball is dropped from a high window. Ellie sketches its height over time as a straight line going down to the ground. Is Ellie's sketch right? Convince me, and sketch a better one.'",
+      "lookFor": "Not quite. The ball falls faster and faster, so its height drops slowly at first and then more steeply. The better sketch starts high on the y-axis and curves downward, getting steeper until it reaches the ground. A straight line would mean the ball falls at the same speed the whole time.",
+      "ifNotYet": "Drop a small ball and ask 'Is it moving faster near the top or near the floor?' Then ask 'What does falling faster look like on a height graph?' Talk through one 'faster or slower' story a day for a week, then ask again.",
+      "standards": ["8.F.B.5", "MP3"],
+      "milestone": "All checks right on one day, with labeled axes and a reason for each piece."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m07-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Sketching a graph from a story",
+        "instructions_parent": "Read each story aloud. Your child sketches each graph in its box, labels both axes, and explains each piece: up, down or flat; steep or gentle; straight or curved.",
+        "items": [
+          {"type": "problem", "text": "Amira fills a bathtub, turns off the tap, then pulls the plug until it is empty. Sketch the water depth over time.", "answer": "space", "space": 1.2},
+          {"type": "problem", "text": "Jun walks to the bus stop for 5 minutes, waits 3 minutes, then rides the bus away from home for 10 minutes, much faster. Sketch his distance from home.", "answer": "space", "space": 1.2},
+          {"type": "problem", "text": "A kettle heats water from 20 to 100 degrees Celsius, boils for a while, then is switched off and cools, quickly at first and then slowly. Sketch the temperature.", "answer": "space", "space": 1.2},
+          {"type": "problem", "text": "Ravi rides his bike to a friend's house, stays an hour, then rides home faster. Sketch his distance from home.", "answer": "space", "space": 1.2},
+          {"type": "problem", "text": "A phone at 20 percent charges quickly at first, then more slowly, and stays at 100 percent once full. Sketch the battery percent.", "answer": "space", "space": 1.2},
+          {"type": "problem", "text": "A ball is dropped from a high window. Sketch its height over time.", "answer": "space", "space": 1.2},
+          {"type": "problem", "text": "Look at this sketch: up steeply, then flat, then down slowly to where it started. Write a story for it.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Sketch a graph with these features: increasing and linear from x = 0 to x = 4, then decreasing and nonlinear, getting less steep, until x = 10.", "answer": "space", "space": 1.2},
+          {"type": "problem", "text": "Ellie says the dropped ball's graph is a straight line, because the ball just goes down. Convince Ellie she is wrong.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To sketch a graph from a story, break the story into pieces of time. For each piece, decide: up, down or flat? Steep or gentle? Straight or curved?", "show": [{"text": "up, down or flat?"}, {"text": "steep or gentle?"}, {"text": "straight or curved?"}]},
+      {
+        "type": "choose",
+        "say": "Jun walks to the bus stop at a steady pace, waits for the bus, then rides the bus away from home much faster. Which graph of distance from home over time fits?",
+        "options": [{"text": "Up steeply, flat, then up gently"}, {"text": "Up gently, down, then up steeply"}, {"text": "Up gently, flat, then up steeply"}],
+        "answer": 2,
+        "hints": [
+          "While Jun waits, does the distance from home change? What does that look like?",
+          "Walking is slow and the bus is fast. Which part should be steeper?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Amira fills a bathtub, turns off the tap, then pulls the plug until the tub is empty. Which graph of water depth over time fits?",
+        "options": [{"text": "Up, flat, then down to zero"}, {"text": "Up, down, then flat"}, {"text": "Flat, up, then down"}],
+        "answer": 0,
+        "hints": [
+          "What happens to the depth first, while the tap is running?",
+          "After the tap is off and before the plug is pulled, does the depth change?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Ravi rides his bike from home to a friend's house, stays there, then rides home faster. Put the pieces of his distance from home graph in order.",
+        "items": [
+          {"text": "Increasing at a steady rate"},
+          {"text": "Constant"},
+          {"text": "Decreasing steeply back to 0"}
+        ],
+        "hints": [
+          "What does his distance from home do while he rides to the friend's house?",
+          "While he stays at the friend's house, does his distance from home change?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A ball is dropped from a window. Ellie sketches its height over time as a straight line going down. Is she right?",
+        "options": [{"text": "Yes: the ball goes down, so the graph is a straight line."}, {"text": "No: the ball falls faster and faster, so the graph curves down more and more steeply."}, {"text": "No: the graph should go up, because the ball speeds up."}],
+        "answer": 1,
+        "hints": [
+          "Does a falling ball move at the same speed the whole way, or does it speed up?",
+          "Speeding up means the height drops more each second. Does that make a straight line or a curve?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "A phone plugged in to charge goes up quickly at first, then more slowly, and stays at 100 percent once full. Sort the features: do they fit the battery graph?",
+        "bins": [{"text": "Fits the story"}, {"text": "Does not fit"}],
+        "items": [
+          {"text": "increasing at first", "bin": 0},
+          {"text": "nonlinear while charging", "bin": 0},
+          {"text": "constant at the end", "bin": 0},
+          {"text": "decreasing at the end", "bin": 1},
+          {"text": "steepest at the end", "bin": 1},
+          {"text": "a straight line all the way", "bin": 1}
+        ],
+        "hints": [
+          "Does the battery ever go down in this story?",
+          "Charging quickly then slowly means the graph gets less steep. Where is it steepest?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You sketched graphs from stories and checked that each piece showed the right direction, speed and shape.",
+        "offscreen": "Pick something you did today, like a walk or filling a water bottle. Sketch a graph of it, then have someone guess the story from your graph."
+      }
+    ]
+  }
+}

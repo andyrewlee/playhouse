@@ -1,0 +1,152 @@
+{
+  "id": "k2-u09-l04",
+  "order": 4,
+  "title": "Teach the Robot",
+  "strand": "math",
+  "domain": "computing",
+  "standards": ["PK.CS", "K.MD.B.3", "PK.SCI"],
+  "skills": ["md-sort-classify", "cc-how-many"],
+  "foundations": ["ELOF P-LC 7", "CA PLF Algebra and Functions 1.1"],
+  "objective": "I can teach a robot by showing it examples, and check its guesses because it can be wrong.",
+  "objectiveChild": "I can teach a robot by showing it examples, and check its guesses because it can be wrong.",
+  "durationMin": 16,
+  "sessions": 3,
+  "materials": [
+    "two baskets or bowls",
+    "4 pieces of fruit",
+    "4 small toys (one round and red, like a red ball)",
+    "toy animals or animal picture cards",
+    "a towel to be \"water\"",
+    "a box or cardboard to be a robot mask (optional)"
+  ],
+  "manipulatives": ["sort-mats", "picture-cards", "counters"],
+  "vocabulary": ["example", "group", "guess", "check", "machine"],
+  "review": ["k2-u01-l08", "k2-u08-l07", "k2-u09-l02"],
+  "checks": [
+    {
+      "id": "k2-u09-l04-check",
+      "prompt": "\"Teach the robot with 2 examples in each group. Now watch its guesses. Is each one right?\"",
+      "lookFor": "sorts the examples correctly, judges each guess, fixes the wrong one and gives a reason (\"It's gray like the whale, but it walks on land\").",
+      "ifNotYet": "Almost: judges the guesses and fixes them but can't say why yet.\nNot yet: agrees with every guess or can't sort the examples. Go back to sorting by one rule.",
+      "standards": ["PK.CS", "K.MD.B.3"],
+      "ifEasy": "Tricky examples: pick a test item that looks like the other group (a green toy frog with real green grapes). Can your child predict the robot's mistake before it happens?",
+      "milestone": "Sorts examples into 2 groups to teach the robot, says whether each robot guess is right, fixes a wrong guess by showing the right group, and says one reason the robot was wrong, on 2 different days, in 2 formats (grown-up robot game and the app's teach-the-robot screen)."
+    }
+  ],
+  "printablePdfs": ["printables/u09/k2-u09-l04.pdf"],
+  "printableSpec": {
+    "page_title": "Teach the Robot",
+    "instructions_for_parent": "Read each line aloud. Your child cuts out the pictures and glues each one under the right group, then circles the robot's wrong guess.",
+    "sections": [
+      {"type": "text", "text": "A robot learns from examples. It can be wrong, so we check."},
+      {
+        "type": "sort_mat",
+        "prompt": "Teach the robot: fruit or toys? Cut and sort.",
+        "categories": ["Fruit", "Toys"],
+        "pictures": ["apple", "ball", "banana", "car", "cherry", "teddy bear"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "The robot put these in the water group. Circle the one that is wrong.",
+        "pictures": ["whale", "fish", "elephant"],
+        "answer": ["elephant"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Circle the things that are alive.",
+        "pictures": ["robot", "cat", "car", "tree"],
+        "answer": ["cat", "tree"]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Some computers learn from examples. Then they guess. They can be wrong!",
+        "show": {"picture": "robot"}
+      },
+      {
+        "type": "sort",
+        "say": "Which animals live in the water? Which live on land?",
+        "hints": ["Can this animal swim all day, or does it walk?"],
+        "bins": [{"picture": "water"}, {"picture": "tree"}],
+        "items": [
+          {"picture": "whale", "bin": 0},
+          {"picture": "dog", "bin": 1},
+          {"picture": "fish", "bin": 0},
+          {"picture": "cow", "bin": 1}
+        ]
+      },
+      {
+        "type": "teach-robot",
+        "say": "Teach the robot: water animals or land animals?",
+        "groups": [{"picture": "water", "text": "Water"}, {"picture": "tree", "text": "Land"}],
+        "examples": [
+          {"picture": "whale", "group": 0, "looks": ["gray", "big"]},
+          {"picture": "fish", "group": 0, "looks": ["orange", "fins"]},
+          {"picture": "dog", "group": 1, "looks": ["brown", "legs"]},
+          {"picture": "cow", "group": 1, "looks": ["black", "legs"]}
+        ],
+        "tests": [
+          {"picture": "shark", "group": 0, "looks": ["gray", "fins"]},
+          {"picture": "elephant", "group": 1, "looks": ["gray", "big", "legs"]},
+          {"picture": "horse", "group": 1, "looks": ["gray", "legs"]}
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Is a robot always right?",
+        "hints": ["Did the robot put the elephant in the water?"],
+        "options": [{"picture": "thumbs-up"}, {"picture": "no-sign"}],
+        "answer": 1
+      },
+      {
+        "type": "count",
+        "say": "Count the toys in the toy box. How many?",
+        "hints": ["Touch each ball once. What number did you stop on?"],
+        "picture": "ball",
+        "count": 4,
+        "arrangement": "line",
+        "options": [3, 4, 5],
+        "answer": 4
+      },
+      {
+        "type": "teach-robot",
+        "say": "Teach the robot: fruit or toys?",
+        "groups": [{"picture": "basket", "text": "Fruit"}, {"picture": "box", "text": "Toys"}],
+        "examples": [
+          {"picture": "apple", "group": 0, "looks": ["red", "round"]},
+          {"picture": "car", "group": 1, "looks": ["blue", "wheels"]},
+          {"picture": "banana", "group": 0, "looks": ["yellow", "long"]},
+          {"picture": "teddy", "group": 1, "looks": ["brown", "soft"]}
+        ],
+        "tests": [
+          {"picture": "cherry", "group": 0, "looks": ["red", "small"]},
+          {"picture": "ball", "group": 1, "looks": ["red", "round"]},
+          {"picture": "drum", "group": 1, "looks": ["red", "round"]}
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A robot is a machine. Is it alive, like a cat?",
+        "hints": ["Does a robot eat, sleep and grow like a cat?"],
+        "options": [{"picture": "thumbs-up"}, {"picture": "no-sign"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Which one is alive?",
+        "hints": ["Which one eats and grows?"],
+        "options": [{"picture": "robot"}, {"picture": "cat"}, {"picture": "car"}],
+        "answer": 1
+      },
+      {
+        "type": "say-aloud",
+        "say": "Play robot with a grown-up! Teach them with examples, then check their guesses."
+      },
+      {"type": "done", "say": "You taught the robot with examples and checked its guesses."}
+    ]
+  }
+}

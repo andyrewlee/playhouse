@@ -1,0 +1,159 @@
+{
+  "id": "g8-m08-l06",
+  "order": 6,
+  "title": "Dilations with coordinates",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.G.A.3", "MP6"],
+  "objective": "Your child learns that a dilation moves every point along a line from a center point, multiplying its distance from the center by a scale factor, and that a dilation centered at the origin multiplies both coordinates by the scale factor: (x, y) → (kx, ky). They dilate figures by scale factors greater than 1 and between 0 and 1, describe the effect with coordinates (lengths are multiplied by the scale factor, angles and parallel sides stay the same), and explain why a dilated figure is not congruent to the original unless the scale factor is 1.",
+  "objectiveChild": "I can dilate a figure using coordinates, and describe what a dilation changes and what it keeps.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Grid paper with axes drawn from 0 to 12 in both directions",
+    "A ruler marked in centimeters",
+    "A protractor",
+    "Colored pencils",
+    "A sharp pencil",
+    "A flashlight or a phone light",
+    "A small cardboard triangle",
+    "Index cards",
+    "A marker"
+  ],
+  "vocabulary": [
+    {"word": "dilation", "meaning": "A transformation that moves every point along the line from a center point, so its distance from the center is multiplied by the same scale factor. It makes a scaled copy."},
+    {"word": "center of dilation", "meaning": "The fixed point that every other point moves toward or away from. It is the only point that doesn't move."},
+    {"word": "scale factor", "meaning": "The number every distance from the center, and every length, is multiplied by. More than 1 enlarges the figure; between 0 and 1 shrinks it."},
+    {"word": "enlargement", "meaning": "A dilation with a scale factor greater than 1."},
+    {"word": "reduction", "meaning": "A dilation with a scale factor between 0 and 1."}
+  ],
+  "prerequisites": ["g8-m08-l03", "g8-m08-l05", "g7-m07-l01"],
+  "checks": [
+    {
+      "id": "g8-m08-l06-c1",
+      "prompt": "Say: 'A triangle has corners (1, 2), (4, 2) and (1, 6). Dilate it by a scale factor of 3, centered at the origin. Give the image's corners and side lengths. What happens to the angles?'",
+      "lookFor": "(3, 6), (12, 6) and (3, 18), using the rule (x, y) → (3x, 3y). The sides of 3, 4 and 5 units become 9, 12 and 15 units. The angles stay the same, including the right angle.",
+      "ifNotYet": "Draw a line from the origin through each corner, measure from the origin to the corner, and mark three times that distance along the same line. Then compare with the rule. Dilate one figure a day for a week, then ask again.",
+      "standards": ["8.G.A.3", "MP6"],
+      "milestone": "All checks right on one day, with the rule written and the side lengths and angles compared."
+    },
+    {
+      "id": "g8-m08-l06-c2",
+      "prompt": "Say: 'A square has corners (2, 2), (6, 2), (6, 6) and (2, 6). Dilate it by a scale factor of 1/2, centered at the origin. Is the image a square? Is it congruent to the original? Explain.'",
+      "lookFor": "(1, 1), (3, 1), (3, 3) and (1, 3). It is a square, because the right angles stay 90° and the sides stay equal to each other, but its sides are 2 units instead of 4. It is not congruent, because rigid motions can't change a length.",
+      "ifNotYet": "Plot both squares and lay a tracing of the small one on the big one: it can't cover it. Then count the side lengths. Do one reduction a day for a week, then ask again.",
+      "standards": ["8.G.A.3"],
+      "milestone": "All checks right on one day, with the rule written and the side lengths and angles compared."
+    },
+    {
+      "id": "g8-m08-l06-c3",
+      "prompt": "Say: 'One rule is (x, y) → (x + 2, y + 2) and another is (x, y) → (2x, 2y). Which is a dilation and which is a translation? Apply both to the segment from (1, 3) to (4, 3). Which keeps its length?'",
+      "lookFor": "The first is a translation 2 right and 2 up: the image runs from (3, 5) to (6, 5), still 3 units long. The second is a dilation by 2: the image runs from (2, 6) to (8, 6), 6 units long. Only the translation keeps the length.",
+      "ifNotYet": "Plot both images in different colors and count their lengths. Ask 'Did the rule add or multiply?' Compare one pair of rules a day for a week, then ask again.",
+      "standards": ["8.G.A.3", "MP6"],
+      "milestone": "All checks right on one day, with the rule written and the side lengths and angles compared."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m08-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Dilations with coordinates",
+        "instructions_parent": "Every dilation is centered at the origin. Your child writes the rule before using it and draws the image for problem 4 on the grid.",
+        "items": [
+          {"type": "problem", "text": "Yusuf designs a sticker on a grid with one corner at (4, 1). The print shop enlarges it by a scale factor of 3. Where is that corner now?", "answer": "box"},
+          {"type": "problem", "text": "Dilate (−6, 8) by a scale factor of 1/2.", "answer": "box"},
+          {"type": "problem", "text": "Dilate (2, −5) by a scale factor of 2.", "answer": "box"},
+          {"type": "problem", "text": "A triangle has corners (1, 1), (5, 1) and (1, 4). Dilate it by a scale factor of 2. Give the image's corners. Its sides were 4, 3 and 5 units. What are the image's sides?", "answer": "lines", "lines": 2, "visual": {"kind": "coordinate", "size": 10, "segments": [{"x1": 1, "y1": 1, "x2": 5, "y2": 1}, {"x1": 5, "y1": 1, "x2": 1, "y2": 4}, {"x1": 1, "y1": 4, "x2": 1, "y2": 1}], "points": [{"x": 1, "y": 1, "label": "(1, 1)"}, {"x": 5, "y": 1, "label": "(5, 1)"}, {"x": 1, "y": 4, "label": "(1, 4)"}]}},
+          {"type": "problem", "text": "On a map app, a café at (9, 3) moves to (3, 1) when you zoom out, centered at the origin. What is the scale factor?", "answer": "box"},
+          {"type": "problem", "text": "A photo is 7 cm wide. Keiko prints it as a dilation by a scale factor of 4. How wide is the print?", "answer": "box"},
+          {"type": "problem", "text": "An angle of 38° is dilated by a scale factor of 1.5. What does its image measure?", "answer": "box"},
+          {"type": "problem", "text": "Which of these rules are dilations? (a) (x, y) → (5x, 5y) (b) (x, y) → (x + 5, y + 5) (c) (x, y) → (5x, y) (d) (x, y) → (0.25x, 0.25y)", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Olu's poster shows a 3 cm by 4 cm photo dilated by a scale factor of 3. What are the enlarged photo's side lengths and area? How many times the original area is that?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A figure is dilated by a scale factor of 2, and then the image is dilated by a scale factor of 1/2. How does the final image compare with the original? Is it congruent?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "A dilation centered at the origin multiplies both coordinates by the scale factor. Lengths are multiplied by the scale factor, but angles stay the same.", "show": [{"text": "dilation: (x, y) → (kx, ky)"}, {"text": "lengths are multiplied by k"}, {"text": "angles and parallel sides stay the same"}]},
+      {
+        "type": "choose",
+        "say": "Dilate the point (3, −2) by a scale factor of 4, centered at the origin. Where does it land?",
+        "options": [{"text": "(7, 2)"}, {"text": "(12, −8)"}, {"text": "(12, −2)"}],
+        "answer": 1,
+        "hints": [
+          "Does a dilation add the scale factor or multiply by it?",
+          "Multiply both coordinates by the scale factor, not just one."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A side of a triangle is 5 units long. The triangle is dilated by a scale factor of 3. How many units long is the image of that side?",
+        "a": 5,
+        "b": 3,
+        "op": "×",
+        "options": [8, 15, 53],
+        "answer": 15,
+        "hints": [
+          "Will a scale factor of 3 make the side longer or shorter?",
+          "Every length is multiplied by the scale factor."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "A figure is dilated by a scale factor of 2. Which properties stay the same, and which change?",
+        "bins": [{"text": "Stays the same"}, {"text": "Changes"}],
+        "items": [
+          {"text": "the angle measures", "bin": 0},
+          {"text": "which sides are parallel", "bin": 0},
+          {"text": "the shape", "bin": 0},
+          {"text": "the side lengths", "bin": 1},
+          {"text": "the perimeter", "bin": 1},
+          {"text": "the area", "bin": 1}
+        ],
+        "hints": [
+          "A dilation makes a scaled copy. What did a scaled copy keep last year, and what did it change?",
+          "The lengths double. Which properties depend on lengths?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A triangle is dilated by a scale factor of 1/2. Is the image congruent to the original triangle?",
+        "options": [{"text": "Yes. Its angles are the same."}, {"text": "Yes. It is the same shape."}, {"text": "No. Its sides are half as long, so no rigid motion can move it onto the original."}],
+        "answer": 2,
+        "hints": [
+          "Congruent figures need every matching side to be equal. Are they?",
+          "Rigid motions keep lengths. Can any of them turn a short side into a long one?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which rule describes a dilation centered at the origin?",
+        "options": [{"text": "(x, y) → (3x, 3y)"}, {"text": "(x, y) → (x + 3, y + 3)"}, {"text": "(x, y) → (3x, y)"}],
+        "answer": 0,
+        "hints": [
+          "Does a dilation add a number or multiply by one?",
+          "A dilation must stretch the figure the same amount in every direction. What has to happen to both coordinates?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The point (8, 6) is dilated, centered at the origin, and its image is (4, 3). What is the scale factor?",
+        "options": [{"text": "2"}, {"text": "1/2"}, {"text": "4"}],
+        "answer": 1,
+        "hints": [
+          "Did the point move closer to the origin or farther away? Is the scale factor more than 1 or less?",
+          "What do you multiply 8 by to get 4?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You dilated figures with coordinates, found scale factors, and saw that dilations keep angles but change lengths.",
+        "offscreen": "Shine a flashlight on a small cardboard shape so its shadow falls on a wall. Move the shape closer to the light and farther away. The flashlight is the center of a dilation. Does the shadow keep its angles? Does it keep its size?"
+      }
+    ]
+  }
+}

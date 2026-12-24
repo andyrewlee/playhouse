@@ -1,0 +1,186 @@
+{
+  "id": "g6-r02-l04",
+  "order": 4,
+  "title": "Technical, figurative and connotative words",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.6.4", "RI.6.10"],
+  "objective": "Your child works out the meanings of technical terms such as trilateration and atomic clock, figurative phrases such as \"the heartbeat of the system,\" and words chosen for their connotation, such as track and broadcast, as they are used in an article about how GPS works. They also read a demanding technology article aloud on their own and explain it with its technical words.",
+  "objectiveChild": "I can work out technical words, figurative phrases and the feelings words carry in a science or technology text, and read it on my own.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The article How GPS Knows Where You Are, printed in large type",
+    "An index card with four words: heartbeat, orbit, broadcast, spy on",
+    "Three cups",
+    "A ball of string or a tape measure",
+    "A sheet of paper with three columns headed Technical, Figurative and Feeling",
+    "Highlighters in three colors",
+    "Index cards",
+    "A coin",
+    "Two pencils"
+  ],
+  "vocabulary": [
+    {"word": "technical term", "meaning": "A word with a special meaning in one subject, such as science or engineering."},
+    {"word": "figurative language", "meaning": "Words that mean more than their exact meaning, often by comparing one thing to another."},
+    {"word": "connotation", "meaning": "The feeling or idea a word carries beyond its dictionary meaning."},
+    {"word": "context", "meaning": "The words and sentences around a word that help show what it means."},
+    {"word": "satellite", "meaning": "An object that circles a planet; here, a machine launched into space to circle the Earth."},
+    {"word": "trilateration", "meaning": "Finding a position from its distances to several known points."}
+  ],
+  "prerequisites": ["g6-r02-l03", "g5-r02-l03"],
+  "checks": [
+    {
+      "id": "g6-r02-l04-c1",
+      "prompt": "Point to trilateration and constellation. Ask: 'What do these words mean in this article? Which clues helped you?'",
+      "lookFor": "Trilateration: finding a position from distances to several points, from the sentence that defines it and the prefix tri. Constellation: the group of GPS satellites around the Earth, from the sentence saying engineers borrowed the word for a group of stars.",
+      "ifNotYet": "Have your child read the sentence before and after each word and ask 'Does the author explain it? Is there a word part you know?'",
+      "standards": ["RI.6.4"],
+      "milestone": "Determines technical meanings from context."
+    },
+    {
+      "id": "g6-r02-l04-c2",
+      "prompt": "Ask: 'What does the author mean by \"the heartbeat of GPS\"? And why say the satellites \"only broadcast\" instead of saying they \"track\" people?'",
+      "lookFor": "Precise time keeps the whole system working, as a heartbeat keeps a body alive, and is steady like a ticking clock. Track suggests someone following you; broadcast is neutral and accurate, because the satellites only send signals and cannot know who is listening.",
+      "ifNotYet": "Ask 'Can a system really have a heartbeat? What does a heart do for a body?' Then put track, locate and spy on in order from neutral to threatening together.",
+      "standards": ["RI.6.4"],
+      "milestone": "Explains figurative and connotative meanings."
+    },
+    {
+      "id": "g6-r02-l04-c3",
+      "prompt": "Ask your child to read Time is distance aloud on their own, then explain how a receiver finds its distance from a satellite.",
+      "lookFor": "Reads it with help on no more than two or three words, and explains that the receiver compares when the signal was sent with when it arrived and uses that time and the speed of light to calculate the distance.",
+      "ifNotYet": "Read the section aloud first while your child follows, then have them read it to you one paragraph at a time, explaining each paragraph before going on.",
+      "standards": ["RI.6.10"],
+      "milestone": "Reads and understands a grade 6 technology text independently."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-r02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Technical, figurative and connotative words",
+        "instructions_parent": "Reread the article, with your child reading Time is distance and The heartbeat of the system aloud on their own. Then read each question aloud; your child writes the answers on the lines.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "What does orbit mean in \"travel in orbit around the Earth\"?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What does constellation mean in this article? How is that different from its everyday meaning?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What is trilateration? Which clue in the text helps you?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What are atomic clocks, according to the article?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Chidi's little sister hears that satellites are \"calling out the time\" and pictures them shouting. What does the phrase mean literally?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What does the author mean by \"Precise time is the heartbeat of GPS\"? Why is this comparison a good fit?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What is the \"giant imaginary sphere\"? Why does the author call it imaginary?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Esperanza's family drives 300 kilometers to visit cousins, following the car's map screen. What does \"pile up by kilometers every day\" mean, and why would it matter on that trip?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Arjun's uncle won't use a map app because he says the satellites \"spy on\" him. Put these words in order from most neutral to most negative: track, spy on, locate. Then explain why the author says the satellites \"only broadcast.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Freya's dad listens to the same radio station in the car every morning. The article compares the satellites to a radio station that \"cannot tell who is tuned in.\" What does this comparison help readers understand?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read How GPS Knows Where You Are together before this game. Your child works out technical terms from context, sorts technical terms from figurative phrases, explains a figurative phrase and ranks words by connotation.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Words in science texts can be technical, figurative or chosen for their feeling. Context helps you tell which.",
+        "show": {"text": "Technical, figurative, connotative"}
+      },
+      {
+        "type": "choose",
+        "say": "What does constellation mean in this article?",
+        "options": [
+          {"text": "A pattern of stars in the night sky"},
+          {"text": "The group of GPS satellites arranged around the Earth"},
+          {"text": "A map app on a phone"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Read the sentences just before the word. What is the author describing?",
+          "The author says engineers borrowed the word. What did they borrow it for?"
+        ],
+        "praise": "Yes. In this article the word has its technical meaning."
+      },
+      {
+        "type": "choose",
+        "say": "What is trilateration?",
+        "options": [
+          {"text": "Finding a position from distances to several points"},
+          {"text": "Launching three satellites at once"},
+          {"text": "Correcting the clock in a phone"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Find the sentence that ends with the word trilateration. What method does it describe?",
+          "Tri means three. What did the three satellites help the receiver find?"
+        ],
+        "praise": "Right. The author defined it right in the sentence."
+      },
+      {
+        "type": "sort",
+        "say": "Is each one a technical term or figurative language?",
+        "bins": [{"text": "Technical term"}, {"text": "Figurative language"}],
+        "items": [
+          {"text": "atomic clock", "bin": 0},
+          {"text": "orbit", "bin": 0},
+          {"text": "the heartbeat of GPS", "bin": 1},
+          {"text": "satellites calling out the time", "bin": 1}
+        ],
+        "hints": [
+          "Could it be true word for word, or is it a comparison?",
+          "Can a machine really call out, or a system really have a heart?"
+        ],
+        "praise": "Nice sorting. You can tell science words from comparisons."
+      },
+      {
+        "type": "choose",
+        "say": "What does the author mean by \"Precise time is the heartbeat of GPS\"?",
+        "options": [
+          {"text": "The satellites have hearts that beat."},
+          {"text": "Exact time keeps the whole system working, as a heart keeps a body alive."},
+          {"text": "GPS works faster when you are excited."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Can a system really have a heartbeat? So the author is comparing.",
+          "What happens to a body if the heart stops? What would happen to GPS without exact time?"
+        ],
+        "praise": "Exactly. The comparison shows how much everything depends on precise time."
+      },
+      {
+        "type": "order",
+        "say": "Put these words in order from most neutral to most negative.",
+        "items": [
+          {"text": "locate"},
+          {"text": "track"},
+          {"text": "spy on"}
+        ],
+        "hints": [
+          "Which word just means find where something is?",
+          "Which word sounds sneaky and secret?"
+        ],
+        "praise": "Well done. Words with the same meaning can carry very different feelings."
+      },
+      {
+        "type": "choose",
+        "say": "Why does the author say the satellites only broadcast?",
+        "options": [
+          {"text": "To show that the satellites send signals out and cannot follow anyone"},
+          {"text": "To show that the satellites are like television shows"},
+          {"text": "To make GPS sound more dangerous"}
+        ],
+        "answer": 0,
+        "hints": [
+          "What worry does the author mention just before this word?",
+          "Can the satellites receive anything from your phone?"
+        ],
+        "praise": "Yes. The neutral word fits the facts better than track."
+      },
+      {
+        "type": "done",
+        "say": "You worked out technical words, figurative phrases and the feelings words carry!",
+        "offscreen": "Find one strong word in an ad or a headline. Tell your grown-up a plainer word that means the same thing."
+      }
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "id": "k1-u03-m2",
+  "order": 2,
+  "title": "Big and Little",
+  "strand": "math",
+  "domain": "measurement",
+  "week": 10,
+  "standards": ["K.MD.A.1", "K.MD.A.2"],
+  "skills": ["md-attributes-describe", "md-compare-direct", "md-order-objects", "lv-opposites"],
+  "foundations": ["P-MATH 8"],
+  "objective": "Compares two objects and says which is bigger and which is littler.",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "2 stuffed animals of very different sizes",
+    "Big-and-Little picture cards (to print)",
+    "Big and Little printable (to print)",
+    "crayons",
+    "a big bowl and a little bowl",
+    "big red and green cards",
+    "4 feelings faces"
+  ],
+  "manipulatives": ["big-little-cards"],
+  "vocabulary": ["big", "little", "bigger", "littler"],
+  "review": ["k1-u01-m2"],
+  "prerequisites": ["k1-u01-m1"],
+  "checks": [
+    {
+      "id": "k1-u03-m2-check",
+      "prompt": "On a later day, during play, put two household things of clearly different sizes side by side, like a big and a little spoon. Say: Which one is bigger? Which one is littler?",
+      "lookFor": "on their own they point to the right one for both, and say \"big\" or \"little\" for at least one, with 2 different pairs.",
+      "ifNotYet": "Not yet looks like: your child gets \"big\" but mixes up \"little,\" or picks the same one twice. A week of the Scaffold moves, then try again.",
+      "standards": ["K.MD.A.1", "K.MD.A.2"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u03-m2.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Color the Big One",
+        "skill_ids": ["md-compare-direct", "md-attributes-describe"],
+        "instruction_for_parent": "Point to each pair. Your child colors the big one in rows 1 and 2, and the little one in rows 3 and 4.",
+        "layout": "pairs",
+        "items": [
+          {"pictures": ["dog", "dog"], "sizes": ["large", "small"], "task": "color the big one"},
+          {"pictures": ["cat", "cat"], "sizes": ["small", "large"], "task": "color the big one"},
+          {
+            "pictures": ["fish", "fish"],
+            "sizes": ["large", "small"],
+            "task": "color the little one"
+          },
+          {
+            "pictures": ["duck", "duck"],
+            "sizes": ["small", "large"],
+            "task": "color the little one"
+          }
+        ]
+      },
+      {
+        "title": "Three Bears",
+        "skill_ids": ["md-order-objects", "md-compare-direct"],
+        "instruction_for_parent": "Cut out the 3 bears. Help your child line them up from little to big. Say: little, bigger, biggest.",
+        "layout": "cut-out",
+        "items": [
+          {"pictures": ["bear"], "sizes": ["small"], "task": "little bear"},
+          {"pictures": ["bear"], "sizes": ["medium"], "task": "middle bear"},
+          {"pictures": ["bear"], "sizes": ["large"], "task": "big bear"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. Today: big and little. Hold up a big and a little toy first.",
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Tap the BIG dog.",
+        "hints": [
+          "Hmm, let's look again.",
+          "Look at these two. Which one is bigger?",
+          "This one is big! Now you tap the big dog."
+        ],
+        "praise": "You found the big dog. It takes up lots of space!",
+        "parentCard": "Ask: Is the other dog big or little?",
+        "options": [{"picture": "dog", "size": 1}, {"picture": "dog", "size": 0.5}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Tap the little fish.",
+        "hints": [
+          "Hmm, let's look again.",
+          "Which fish is tiny?",
+          "This one is little. Now you tap it!"
+        ],
+        "praise": "You found the little fish. It's so small!",
+        "parentCard": "Pinch your fingers to show little.",
+        "options": [{"picture": "fish", "size": 1}, {"picture": "fish", "size": 0.5}],
+        "answer": 1
+      },
+      {
+        "type": "place",
+        "say": "Put the middle bear in the middle.",
+        "hints": [
+          "Hmm, let's listen again.",
+          "The empty spot glows. Little, middle, big.",
+          "Watch it slide in. Now you do it."
+        ],
+        "praise": "Little, bigger, biggest! You lined up the bears.",
+        "parentCard": "Say the sizes with your child as you point.",
+        "items": [{"picture": "bear", "size": 0.75, "name": "the middle bear"}],
+        "spots": [
+          {"picture": "bear", "size": 0.5, "name": "the little bear"},
+          {"empty": true, "name": "between the little and the big bear"},
+          {"picture": "bear", "size": 1, "name": "the big bear"}
+        ],
+        "answer": [1]
+      },
+      {
+        "type": "show",
+        "say": "Is the elephant big or little?",
+        "hints": [
+          "Let's look again.",
+          "Look at the elephant next to the mouse.",
+          "The elephant is BIG! Say big."
+        ],
+        "praise": "You said the elephant is big.",
+        "parentCard": "Tap thumbs-up when your child answers. Ask: and the mouse?",
+        "show": {"picture": "elephant"}
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's find big and little things at home.",
+        "offscreen": "Big bowl, little bowl and three bears in a row"
+      }
+    ]
+  }
+}

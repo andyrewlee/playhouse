@@ -1,0 +1,208 @@
+{
+  "id": "g1-m01-l01",
+  "order": 1,
+  "title": "Count on and count back",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["1.OA.C.5", "1.OA.C.6"],
+  "objective": "Your child adds by counting on from a number (9 + 3: 10, 11, 12) and subtracts by counting back (15 - 2: 14, 13), within 20. They learn that adding 1, 2 or 3 is the same as counting on 1, 2 or 3 numbers, and that the start number is never counted again.",
+  "objectiveChild": "I can count on to add and count back to subtract.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "21 sheets of paper or paper plates numbered 0 to 20",
+    "A thick marker",
+    "Tape",
+    "A mug",
+    "12 small crackers or dried beans",
+    "A number path 0 to 20 drawn on a long strip of paper",
+    "6 index cards",
+    "A pencil",
+    "A crayon",
+    "A button or coin for each player",
+    "A picture book with page numbers",
+    "A die"
+  ],
+  "vocabulary": [
+    {"word": "count on", "meaning": "Start at a number and keep counting up from there to add."},
+    {"word": "count back", "meaning": "Start at a number and count down to take some away."},
+    {"word": "start number", "meaning": "The number you begin on. You don't count it again."}
+  ],
+  "prerequisites": ["k3-m06-l07", "k3-m08-l05"],
+  "checks": [
+    {
+      "id": "g1-m01-l01-c1",
+      "prompt": "Say: 'Put 9 in your head. Count on 3. What number do you land on?'",
+      "lookFor": "12, said as '10, 11, 12' without starting from 1 and without saying 9 again.",
+      "ifNotYet": "Go back to the floor number line for two days. Stand on 9, then hop and say one number for each hop, with fingers up for each hop.",
+      "standards": ["1.OA.C.5", "1.OA.C.6"],
+      "milestone": "2 of 2 checks right on one day, with the first counted number being the one after the start."
+    },
+    {
+      "id": "g1-m01-l01-c2",
+      "prompt": "Say: 'What is 15 - 2? Count back.'",
+      "lookFor": "13, said as '14, 13'.",
+      "ifNotYet": "Play Page Jumper (in this lesson's hands-on activities) with jumps of 1 and 2 until the first number back comes easily.",
+      "standards": ["1.OA.C.5", "1.OA.C.6"],
+      "milestone": "2 of 2 checks right on one day, with the first counted number being the one after the start."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-m01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Count on and count back",
+        "instructions_parent": "Your child writes each answer in the box. They can count on or back along the number path, use fingers, or just know it. Read the story problems aloud if they need help.",
+        "items": [
+          {"type": "info", "text": "Number path", "visual": {"kind": "number-line", "from": 0, "to": 20, "step": 1, "labels": "all", "label_every": 1}},
+          {"type": "equation", "expression": "5 + 2 = ___"},
+          {"type": "equation", "text": "Amara has 10 stickers and gets 3 more. How many does Amara have now?", "expression": "10 + 3 = ___"},
+          {"type": "equation", "expression": "9 + 3 = ___"},
+          {"type": "equation", "text": "16 people are on the bus. 2 more get on. How many are on the bus now?", "expression": "16 + 2 = ___"},
+          {"type": "equation", "expression": "8 - 1 = ___"},
+          {"type": "equation", "text": "Kenji has 12 crackers and eats 2. How many are left?", "expression": "12 - 2 = ___"},
+          {"type": "equation", "expression": "15 - 3 = ___"},
+          {"type": "equation", "expression": "6 + 3 = ___"},
+          {"type": "equation", "text": "Lucía is reading page 18 and flips back 3 pages. What page is she on?", "expression": "18 - 3 = ___"},
+          {"type": "problem", "text": "Tariq is on step 11 of the stairs. He climbs up 3, then goes down 2. What step is he on?", "answer": "box"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Today we count on to add and count back to take away.", "show": {"text": "9 + 3"}},
+      {
+        "type": "number-line",
+        "say": "Start on 9. Hop 3 forward.",
+        "from": 0,
+        "to": 20,
+        "missing": [12],
+        "options": [11, 12, 13],
+        "hints": [
+          "Put your finger on 9. Your first hop lands on the next number. Which number is that?",
+          "Hold up a finger for each hop as you say the numbers. Where are you after 3 hops?"
+        ],
+        "praise": "You started on 9 and counted only the hops."
+      },
+      {
+        "type": "number-line",
+        "say": "Start on 14. Hop 2 forward.",
+        "from": 0,
+        "to": 20,
+        "missing": [16],
+        "options": [15, 16, 17],
+        "hints": [
+          "Put your finger on 14. Don't count 14 again. Where does the first hop land?",
+          "Say the numbers you land on, with a finger up for each. Stop after 2 hops."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Start on 15. Hop 3 back.",
+        "from": 0,
+        "to": 20,
+        "missing": [12],
+        "options": [12, 13, 18],
+        "hints": [
+          "Going back means the numbers get smaller. Which number comes just before 15?",
+          "That was the first hop back. Keep going, a finger for each hop, until you have hopped 3 times."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Start on 11. Hop 2 back.",
+        "from": 0,
+        "to": 20,
+        "missing": [9],
+        "options": [8, 9, 10],
+        "hints": [
+          "Which number comes just before 11?",
+          "That was the first hop back. Where does the second hop land?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Count on to add. 8 plus 3?",
+        "a": 8,
+        "b": 3,
+        "op": "+",
+        "options": [10, 11, 12],
+        "answer": 11,
+        "hints": [
+          "Put 8 in your head. Don't count it again. What comes after 8?",
+          "Hold up 3 fingers and say a number for each finger, starting after 8. Where do you stop?"
+        ],
+        "praise": "You counted on from 8 instead of starting over."
+      },
+      {
+        "type": "equation",
+        "say": "Count on 2. What is 6 plus 2?",
+        "a": 6,
+        "b": 2,
+        "op": "+",
+        "options": [7, 8, 9],
+        "answer": 8,
+        "hints": [
+          "Put 6 in your head. What comes after 6?",
+          "That was the first count. Say the next number too. Where do you stop?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Count back to take away. 13 minus 2?",
+        "a": 13,
+        "b": 2,
+        "op": "-",
+        "options": [10, 11, 12],
+        "answer": 11,
+        "hints": [
+          "Start at 13. Going back, which number comes just before 13?",
+          "That was the first count back. Say the number before that. Where do you stop?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "17 take away 3. Count back 3.",
+        "a": 17,
+        "b": 3,
+        "op": "-",
+        "options": [13, 14, 15],
+        "answer": 14,
+        "hints": [
+          "Start at 17. Which number comes just before it?",
+          "Hold up 3 fingers. Fold a finger down for each number you say going back. Where are you when they are all down?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "We add 3 to 12 by counting on. Which counting is right?",
+        "options": [{"text": "12, 13, 14"}, {"text": "13, 14, 15"}],
+        "answer": 1,
+        "hints": [
+          "When you count on, do you say the start number again?",
+          "Which list starts with the number just after 12?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Count on. 7 plus 3?",
+        "a": 7,
+        "b": 3,
+        "op": "+",
+        "options": [9, 10, 11],
+        "answer": 10,
+        "hints": [
+          "Put 7 in your head. What comes next?",
+          "Say a number for each of 3 fingers, starting after 7. Where do you stop?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You counted on and counted back like a pro.",
+        "offscreen": "On the stairs: stand on step 4, say 'plus 3' and climb, saying 5, 6, 7. Then say 'take away 2' and walk down, saying 6, 5."
+      }
+    ]
+  }
+}

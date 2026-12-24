@@ -1,0 +1,120 @@
+{
+  "id": "g7-h02-l03",
+  "order": 3,
+  "title": "Two worlds collide",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.Geo.8.6-8", "D2.His.6.6-8"],
+  "objective": "Your child sorts foods and animals by which side of the Atlantic they came from, maps what crossed after 1492 and what it changed, and compares a Spanish and a Nahua account to see how each writer's position shaped the record.",
+  "objectiveChild": "I can explain what crossed the Atlantic after 1492 and how it changed people's lives, and how a writer's point of view shapes a source.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "21 slips of paper",
+    "A world map to draw on",
+    "Tonight's dinner menu",
+    "Colored pencils",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "Columbian Exchange", "meaning": "The movement of plants, animals, diseases and people between the Americas and the rest of the world after 1492." },
+    { "word": "Taíno", "meaning": "The people who lived on many Caribbean islands when Columbus came, and whose descendants live there and elsewhere today." },
+    { "word": "Nahua", "meaning": "Peoples of central Mexico who speak Nahuatl, among them the Mexica, often called Aztecs." },
+    { "word": "epidemic", "meaning": "A disease that spreads quickly to very many people." },
+    { "word": "codex", "meaning": "A book written by hand." }
+  ],
+  "prerequisites": ["g7-h01-l04", "g7-h02-l02"],
+  "checks": [
+    {
+      "id": "g7-h02-l03-c1",
+      "prompt": "Say: 'Tell me about one plant, one animal and one disease that crossed the Atlantic after 1492. For each, how did it change where or how people lived?'",
+      "lookFor": "Such as potatoes feeding more people in Europe, horses letting Plains nations follow bison, and smallpox killing so many people that whole towns shrank or emptied.",
+      "ifNotYet": "Follow one thing at a time on the map: 'Where was it in 1491? Who carried it? What was different for a family there a hundred years later?'",
+      "standards": ["D2.Geo.8.6-8"],
+      "milestone": "Explains how living things and disease changed settlement and movement."
+    },
+    {
+      "id": "g7-h02-l03-c2",
+      "prompt": "Say: 'Cortés wrote to his king about conquering Mexico, and made himself the hero. Nahua writers gave a whole chapter to the sickness. Why the difference?'",
+      "lookFor": "Cortés wanted the king's favor, so he gave himself the credit. The Nahua writers recorded what their own people had suffered and remembered.",
+      "ifNotYet": "Each of you writes two sentences about the same event at home. Compare what each left out and why, then come back to Cortés.",
+      "standards": ["D2.His.6.6-8"],
+      "milestone": "Explains how a writer's perspective shapes what a source includes."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-h02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Two worlds collide",
+        "instructions_parent": "Put the slips, the map and the sources away first. In 4, one reason must not be about germs. In 7, look for a reason to trust and a reason to be careful.",
+        "items": [
+          { "type": "problem", "text": "What was the Columbian Exchange?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name three things that went from the Americas to the rest of the world, and three that came to the Americas.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw an arrow map of the Atlantic. Show one food, one animal and one disease, and write by each what it changed.", "answer": "space", "space": 2.8 },
+          { "type": "problem", "text": "Why did diseases kill so many people in the Americas? Give two reasons, and only one may be about germs.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "How did the horse change where or how some Plains nations lived?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why did Cortés's letters make his Indigenous allies look like helpers and not partners?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Give one reason to trust the Nahua account of 1520, and one reason to be careful with it.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A company's website and a former worker's blog tell the story of the same factory fire. What would you expect each to include and leave out? What third source would you look for?", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "For thousands of years these grew on only one side of the ocean. Which side, do you think?", "show": [{ "text": "tomato" }, { "text": "wheat" }, { "text": "potato" }] },
+      {
+        "type": "sort",
+        "say": "Where was it first grown or tamed?",
+        "bins": [{ "text": "The Americas" }, { "text": "Europe, Asia or Africa" }],
+        "items": [
+          { "text": "potato", "bin": 0 },
+          { "text": "horse", "bin": 1 },
+          { "text": "chili pepper", "bin": 0 },
+          { "text": "wheat", "bin": 1 },
+          { "text": "cacao for chocolate", "bin": 0 }
+        ],
+        "hints": ["Which of these did the Mexica and the Inca have before 1492?", "Knights rode them and bakers baked with it, long before Columbus."]
+      },
+      {
+        "type": "choose",
+        "say": "Why was smallpox so deadly in the Americas?",
+        "options": [{ "text": "The weather there was colder" }, { "text": "It was a new kind made in America" }, { "text": "People had never met it, so they had no protection" }],
+        "answer": 2,
+        "hints": ["Had anyone's grandparents there ever had it?", "In Europe, many adults had already had it as children."]
+      },
+      {
+        "type": "choose",
+        "say": "Besides disease, what else killed people or drove them from their homes?",
+        "options": [{ "text": "Forced labor and war" }, { "text": "Too many tomatoes" }, { "text": "Horses eating the corn" }],
+        "answer": 0,
+        "hints": ["What did the Spanish want people to do in the mines?", "Germs were one cause. What did people do to people?"]
+      },
+      {
+        "type": "choose",
+        "say": "In his letters to the king, Cortés made his Indigenous allies look like mere helpers. What is the best reason?",
+        "options": [{ "text": "He never met them" }, { "text": "He wanted the credit" }, { "text": "The king already knew" }],
+        "answer": 1,
+        "hints": ["What did he hope the king would give him?", "If someone else did much of the work, how does that make him look?"]
+      },
+      {
+        "type": "place",
+        "say": "Match each thing that crossed the ocean with a change it caused.",
+        "items": [{ "text": "potatoes go to Europe" }, { "text": "horses come to the Plains" }, { "text": "smallpox comes to Mexico" }],
+        "spots": [{ "text": "bison hunted on horseback" }, { "text": "whole towns shrink" }, { "text": "small fields feed more people" }],
+        "answer": [2, 0, 1],
+        "hints": ["Which one is a food, and what does more food do?", "Which one makes people sick? Which one can you ride?"]
+      },
+      {
+        "type": "choose",
+        "say": "Nahua writers told of the war decades later, working for a Spanish friar. What should a historian do with their account?",
+        "options": [{ "text": "Ignore it, because it is late" }, { "text": "Use it, and compare it with others" }, { "text": "Believe every word" }],
+        "answer": 1,
+        "hints": ["Does any source tell everything?", "They knew the language and the elders. They had limits too."]
+      },
+      { "type": "done", "say": "You can say what crossed the ocean, what it changed, and who told the story.", "offscreen": "Pick one dish you love. Which side of the ocean did each part come from?" }
+    ]
+  }
+}

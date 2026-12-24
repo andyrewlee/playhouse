@@ -1,0 +1,180 @@
+{
+  "id": "g3-w02-l06",
+  "order": 6,
+  "title": "Typing, publishing and writing together",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.3.6", "W.3.10"],
+  "objective": "With your guidance and support, your child uses a computer to produce and publish the unit story: typing with fingers on the home row, using Shift for capitals, Enter for new paragraphs and quotation marks for dialogue, saving the file, adding a picture and making a title page. Your child also writes a story together with a partner, takes turns, gives credit, keeps private information private and lets a grown-up do the sharing. Publishing takes two or three days, finishing the long project the unit started.",
+  "objectiveChild": "I can type my story with good keyboarding habits, publish it and write together with a partner safely.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A computer or tablet with a keyboard and a simple writing program",
+    "Your child's revised and edited unit story from lesson 4",
+    "A sheet of paper with the keyboard's home row keys written on it",
+    "A paper keyboard drawn on a sheet of paper",
+    "A marker",
+    "A printer or a way for you to send writing to family",
+    "Crayons or colored pencils for a cover picture",
+    "A writing partner for day 2",
+    "10 index cards",
+    "A timer"
+  ],
+  "vocabulary": [
+    {"word": "keyboarding", "meaning": "Typing with the right fingers on the right keys, so you can type without hunting for each letter."},
+    {"word": "home row", "meaning": "The middle row of letter keys where your fingers rest: A S D F for the left hand and J K L ; for the right."},
+    {"word": "publish", "meaning": "To make a finished copy of your writing and share it with readers."},
+    {"word": "collaborate", "meaning": "To work on something together with someone else, sharing ideas and taking turns."},
+    {"word": "credit", "meaning": "Saying who made something, such as writing 'by Ava and Leo' or 'picture by Grandma'."}
+  ],
+  "prerequisites": ["g3-w02-l05", "g3-w02-l04"],
+  "checks": [
+    {
+      "id": "g3-w02-l06-c1",
+      "prompt": "Sit beside your child at the computer. Say: 'Type the first two paragraphs of your story. Keep your fingers on the home row, use Shift for capitals, Enter for a new paragraph and quotation marks around dialogue. Then save it with a name we'll remember.'",
+      "lookFor": "Fingers start on the home row and both hands are used, capitals made with Shift, spaces between words, a new paragraph made with Enter, quotation marks typed around dialogue, and the file saved with a clear name, with your help if needed.",
+      "ifNotYet": "Practice the home row for 5 minutes a day this week with short words such as sad, fall, ask and salad. Type one sentence at a time together, naming each key you use. Try again on a new day.",
+      "standards": ["W.3.6"],
+      "milestone": "Types two paragraphs with good keyboarding habits and saves the file, with only the support the standard expects."
+    },
+    {
+      "id": "g3-w02-l06-c2",
+      "prompt": "Ask: 'You and your cousin want to write a story together on the computer and send it to Grandma. How do you share the work? How do you show who wrote it? What do you check before it is sent? Who sends it, and what do you do when you finish?'",
+      "lookFor": "Taking turns or each writing parts, listening to each other's ideas, both first names on the title page, a check for private information (no last names, address, school or passwords), a grown-up sends or shares it, and logging off or closing the program.",
+      "ifNotYet": "Write one short story with a partner this week, a paragraph each, and name each step out loud as you do it. Then ask the questions again.",
+      "standards": ["W.3.6"],
+      "milestone": "Describes how to write with a partner, give credit, protect private information and let a grown-up share."
+    },
+    {
+      "id": "g3-w02-l06-c3",
+      "prompt": "Over two or three days, your child finishes typing and publishes the unit story as a book. Say: 'Make a title page, add at least one picture, check it on the screen and print it.'",
+      "lookFor": "A finished book: a title page with the title and the author's first name, the whole story typed in paragraphs, at least one picture placed near the part it shows, spell checker underlines checked one at a time, and the book printed or shared with a grown-up.",
+      "ifNotYet": "Break publishing into small daily jobs on the writing calendar: one day typing, one day pictures and title page, one day checking and printing. Do the first job together.",
+      "standards": ["W.3.10", "W.3.6"],
+      "milestone": "Finishes and publishes a story over several days, using digital tools with your guidance."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-w02-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Typing, publishing and writing together",
+        "instructions_parent": "Items 1 to 5 happen at the keyboard and the rest with a writing partner; your child ticks Done as each task is finished and writes short answers for 1, 5 and 8.",
+        "items": [
+          {"type": "problem", "text": "Find the home row with your eyes closed. Which two keys have bumps?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Type these words from the home row: sad, fall, ask, salad."},
+          {"type": "oral", "text": "Type this sentence with the capitals and the end mark: \"Dad and Sal ask for a salad.\""},
+          {"type": "oral", "text": "Type this line of dialogue: \"Look at the kite!\" Femi said."},
+          {"type": "problem", "text": "Which key do you press to start a new paragraph? Which key goes between words?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "With your partner, write a short story together on the computer: each of you types one paragraph, taking turns. Read each other's paragraph before you write the next one."},
+          {"type": "oral", "text": "Make a title page for the partner story that gives both writers credit."},
+          {"type": "problem", "text": "Before you print or share the partner story, check it for private information. What are you looking for?", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "Finish typing the unit story over the next day or two, add a picture and a title page, check it and print it with a grown-up."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Do this game after a first try at the keyboard. Your child finds the home row bumps, makes capitals with Shift, sorts Enter from the space bar and makes safe choices about publishing and writing together.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Writers use computers to type, publish and write with others. Your fingers start on the home row.",
+        "show": {"text": "A S D F   J K L ;"}
+      },
+      {
+        "type": "choose",
+        "say": "Which two keys have little bumps to help your fingers find the home row without looking?",
+        "options": [{"text": "F and J"}, {"text": "A and ;"}, {"text": "Q and P"}],
+        "answer": 0,
+        "hints": [
+          "Your pointer fingers rest on the bumps. Which keys are under your pointer fingers?",
+          "The left pointer finger goes on F. Where does the right one go?"
+        ],
+        "praise": "Yes! F and J have bumps, so your pointer fingers can find home without looking."
+      },
+      {
+        "type": "choose",
+        "say": "How do you type a capital letter?",
+        "options": [
+          {"text": "Press the letter two times."},
+          {"text": "Press Enter, then the letter."},
+          {"text": "Hold Shift with one pinky and press the letter with the other hand."}
+        ],
+        "answer": 2,
+        "hints": [
+          "There is a special key you hold down to make capitals. What is it called?",
+          "Look for the choice with Shift."
+        ],
+        "praise": "Right. Hold Shift with one pinky, and the other hand presses the letter."
+      },
+      {
+        "type": "sort",
+        "say": "Which key do you use? Sort each job.",
+        "bins": [{"text": "Enter"}, {"text": "Space bar"}],
+        "items": [
+          {"text": "To start a new paragraph", "bin": 0},
+          {"text": "Between two words", "bin": 1},
+          {"text": "When a new character starts talking", "bin": 0},
+          {"text": "After a comma", "bin": 1}
+        ],
+        "hints": [
+          "Enter moves down to a new line. The space bar makes a space on the same line.",
+          "Does this job need a new line, or just a space?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The spell checker underlined Biscuit, the name of your puppy. What should you do?",
+        "options": [
+          {"text": "Change it to the first word the computer suggests."},
+          {"text": "Check it. Names are often marked wrong, so keep it if it is spelled right."},
+          {"text": "Delete the whole sentence."}
+        ],
+        "answer": 1,
+        "hints": [
+          "The computer is a helper, and it can be wrong. Does it know your puppy's name?",
+          "Which choice says to check before changing?"
+        ],
+        "praise": "Yes. You checked instead of trusting the computer, and kept the right spelling."
+      },
+      {
+        "type": "choose",
+        "say": "Your writing partner wants to post your story online for anyone to see. What should you do first?",
+        "options": [
+          {"text": "Post it right away."},
+          {"text": "Add your phone number so readers can call you."},
+          {"text": "Ask a grown-up, and check that there are no last names, addresses or school names in it."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Some information should stay private. Who should help decide where your story goes?",
+          "Which choice asks a grown-up and checks for private information?"
+        ],
+        "praise": "Right. A grown-up helps you share, and private information stays private."
+      },
+      {
+        "type": "choose",
+        "say": "You and your cousin wrote a story together. How should the title page show who wrote it?",
+        "options": [
+          {"text": "By Ava and Leo"},
+          {"text": "By Ava, because I typed it"},
+          {"text": "No names at all"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Giving credit means naming everyone who made it. Who wrote the story?",
+          "Which choice names both writers, with first names only?"
+        ],
+        "praise": "Yes. Both writers get credit, with first names only."
+      },
+      {
+        "type": "done",
+        "say": "You typed, published and wrote together like a real author!",
+        "offscreen": "Practice the home row for 5 minutes: type sad, dad, fall, ask and salad without looking at your fingers."
+      }
+    ]
+  }
+}

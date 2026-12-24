@@ -1,0 +1,152 @@
+{
+  "id": "g2-m03-l03",
+  "order": 3,
+  "title": "Count and skip-count to 1,000",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.NBT.A.2", "MP7"],
+  "objective": "Your child counts by ones from any number up to 1,000, crossing tens and hundreds the right way (399, 400, 401). They skip-count by 5s, 10s and 100s from any number, and notice which digit changes each time.",
+  "objectiveChild": "I can count and skip-count by 5s, 10s and 100s up to 1,000.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A thick book with more than 200 pages",
+    "Sticky notes",
+    "A marker",
+    "The paper place-value pieces",
+    "A place-value mat",
+    "About 10 nickels and 10 dimes, or buttons in two colors",
+    "A die",
+    "Paper and pencils"
+  ],
+  "vocabulary": [
+    {"word": "skip-count", "meaning": "Count by jumping the same amount each time, such as 5, 10, 15, 20."},
+    {"word": "thousand", "meaning": "Ten hundreds. One thousand is written 1,000."},
+    {"word": "count on", "meaning": "Start at a number and keep counting from there instead of starting at 1."}
+  ],
+  "prerequisites": ["g2-m03-l02", "g1-m03-l01"],
+  "checks": [
+    {
+      "id": "g2-m03-l03-c1",
+      "prompt": "Say: 'Start at 396 and count to 405.'",
+      "lookFor": "396, 397, 398, 399, 400, 401, 402, 403, 404, 405, with no made-up number after 399.",
+      "ifNotYet": "Write the numbers on a number path and count across a new hundred every day for a week (198 to 203, 597 to 604).",
+      "standards": ["2.NBT.A.2"],
+      "milestone": "All checks right on one day, crossing each hundred without a pause."
+    },
+    {
+      "id": "g2-m03-l03-c2",
+      "prompt": "Say: 'Count by 10s from 470 to 530.'",
+      "lookFor": "470, 480, 490, 500, 510, 520, 530. Your child goes from 490 to 500, not to 4100.",
+      "ifNotYet": "Lay tens strips next to 4 hundred squares and add one strip at a time while counting by tens, trading ten strips for a square at 500. Do this a few times in a week.",
+      "standards": ["2.NBT.A.2"],
+      "milestone": "All checks right on one day, crossing each hundred without a pause."
+    },
+    {
+      "id": "g2-m03-l03-c3",
+      "prompt": "Say: 'Count by 5s from 235 to 265.' Then: 'Count by 100s from 150 to 950.'",
+      "lookFor": "235, 240, 245, 250, 255, 260, 265, and 150, 250, 350, 450, 550, 650, 750, 850, 950.",
+      "ifNotYet": "Play Skip-Count Relay (in this unit's activities) with one kind of jump at a time for a week, then try again.",
+      "standards": ["2.NBT.A.2"],
+      "milestone": "All checks right on one day, crossing each hundred without a pause."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m03-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Count and skip-count to 1,000",
+        "instructions_parent": "Your child says each number aloud and writes the next two in the blanks. Watch for the turn at a new ten or hundred, like 299 to 300.",
+        "items": [
+          {"type": "problem", "text": "Count by 1s: 506, 507, 508, ___, ___", "answer": "none"},
+          {"type": "problem", "text": "Pages in a book: 297, 298, 299, ___, ___", "answer": "none"},
+          {"type": "problem", "text": "Count by 10s: 340, 350, 360, ___, ___", "answer": "none"},
+          {"type": "problem", "text": "Count by 10s: 670, 680, 690, ___, ___", "answer": "none"},
+          {"type": "problem", "text": "Count by 5s: 405, 410, 415, ___, ___", "answer": "none"},
+          {"type": "problem", "text": "Nadia drops nickels in a jar and counts by 5s:\n185, 190, 195, ___, ___", "answer": "none"},
+          {"type": "problem", "text": "Count by 100s: 200, 300, 400, ___, ___", "answer": "none"},
+          {"type": "problem", "text": "Count by 100s: 125, 225, 325, ___, ___", "answer": "none"},
+          {"type": "problem", "text": "A class counts reading minutes by 10s:\n960, 970, 980, ___, ___", "answer": "none"},
+          {"type": "problem", "text": "Raffle tickets, counting back by 1s:\n402, 401, 400, ___, ___", "answer": "none"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Count by tens: 380, 390, 400, 410. After 9 tens comes a new hundred.", "show": {"text": "380, 390, 400, 410"}},
+      {
+        "type": "choose",
+        "say": "397, 398, 399, what comes next?",
+        "options": [{"text": "400"}, {"text": "300"}, {"text": "3100"}],
+        "answer": 0,
+        "hints": [
+          "399 has 9 tens and 9 ones. One more one makes ten ones. What happens to the tens?",
+          "Ten tens make a new hundred. How many hundreds will there be now?"
+        ],
+        "praise": "You crossed into a new hundred."
+      },
+      {
+        "type": "number-line",
+        "say": "Count by fives. Which numbers are missing?",
+        "from": 230,
+        "to": 280,
+        "step": 5,
+        "missing": [245, 265],
+        "options": [244, 245, 265],
+        "hints": [
+          "Counting by fives, the ones digit goes 0, 5, 0, 5. What comes after 240?",
+          "Say the numbers from 255 by fives. What comes after 260?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "470, 480, 490, what comes next?",
+        "options": [{"text": "4100"}, {"text": "491"}, {"text": "500"}],
+        "answer": 2,
+        "hints": [
+          "We are counting by tens. 490 has 9 tens. What do ten tens make?",
+          "After 9 tens, the tens go back to 0 and the hundreds go up by one. How many hundreds?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Count by 100s: 160, 260, 360, what comes next?",
+        "options": [{"text": "370"}, {"text": "460"}, {"text": "1360"}],
+        "answer": 1,
+        "hints": [
+          "Counting by hundreds, only one digit changes. Which digit changed from 160 to 260?",
+          "Add one more hundred to 360. The tens and ones stay the same."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Count by tens. Put these numbers in order, smallest first.",
+        "items": [{"numeral": 780}, {"numeral": 790}, {"numeral": 800}, {"numeral": 810}],
+        "hints": [
+          "Which number has the fewest hundreds? Start there.",
+          "After 9 tens comes a new hundred. Where does the number with 8 hundreds go?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Count by tens to one thousand. Which numbers are missing?",
+        "from": 960,
+        "to": 1000,
+        "step": 10,
+        "missing": [980, 1000],
+        "options": [980, 1000, 9100],
+        "hints": [
+          "What comes after 970 when you count by tens?",
+          "After 990 comes ten hundreds. That number has four digits."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You counted all the way to 1,000.",
+        "offscreen": "Count a jar of coins: nickels by 5s, dimes by 10s. Or count by hundreds while you clap, all the way to 1,000."
+      }
+    ]
+  }
+}

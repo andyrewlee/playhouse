@@ -1,0 +1,144 @@
+{
+  "id": "g7-m01-l03",
+  "order": 3,
+  "title": "The constant of proportionality",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.RP.A.2.b", "MP2"],
+  "objective": "Your child finds the constant of proportionality, the unit rate that every pair of a proportional relationship shares, in five places: a table (y ÷ x in any row), a graph (the y-value at x = 1, or y ÷ x for any point), an equation (the number multiplying x in y = kx), a diagram such as a double number line, and a description in words. They say what the constant means with its units, and notice that switching which quantity is x gives the reciprocal.",
+  "objectiveChild": "I can find the constant of proportionality in a table, a graph, an equation, a diagram or a story.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A tape measure",
+    "Masking tape or a sock to mark a start line",
+    "A shelf tag, receipt or package with a unit price",
+    "Grid paper",
+    "A ruler",
+    "Index cards and a marker",
+    "Paper and a pencil",
+    "A calculator for checking"
+  ],
+  "vocabulary": [
+    {"word": "constant of proportionality", "meaning": "The number you multiply x by to get y in a proportional relationship. It is the unit rate, often called k."},
+    {"word": "k", "meaning": "The letter people often use for the constant of proportionality, as in y = kx."},
+    {"word": "double number line", "meaning": "Two number lines lined up so that the numbers above and below each tick mark go together."},
+    {"word": "coefficient", "meaning": "The number multiplying a variable. In y = 4.5x, the coefficient of x is 4.5."}
+  ],
+  "prerequisites": ["g7-m01-l02", "g7-m01-l01"],
+  "checks": [
+    {
+      "id": "g7-m01-l03-c1",
+      "prompt": "Write a table: tickets 2, 5, 7 and cost $18, $45, $63. Say: 'What is the constant of proportionality? What does it mean?'",
+      "lookFor": "9, because 18 ÷ 2 = 45 ÷ 5 = 63 ÷ 7 = 9. It means $9 per ticket: each ticket costs $9. Your child names the units.",
+      "ifNotYet": "Add a 'y ÷ x' column and fill it in. Ask 'What is the cost of 1 ticket?' and add a row for 1 ticket. Find the constant in one table a day for a week, then ask again.",
+      "standards": ["7.RP.A.2.b"],
+      "milestone": "All checks right on one day, with the meaning of the constant said in words."
+    },
+    {
+      "id": "g7-m01-l03-c2",
+      "prompt": "Draw a line from (0, 0) through (4, 6) on grid paper. Label the x-axis 'minutes' and the y-axis 'laps'. Say: 'What is the constant of proportionality, and where can you see it on the graph?'",
+      "lookFor": "1.5 (or 3/2) laps per minute: 6 ÷ 4 = 1.5. On the graph it is the y-value where x = 1, the point (1, 1.5). Your child may also use (2, 3).",
+      "ifNotYet": "Put a finger on x = 1, slide up to the line and read across. Check it by dividing the y of another point by its x. Read one graph a day for a week, then ask again.",
+      "standards": ["7.RP.A.2.b"],
+      "milestone": "All checks right on one day, with the meaning of the constant said in words."
+    },
+    {
+      "id": "g7-m01-l03-c3",
+      "prompt": "Say: 'A machine fills 150 bottles every 6 minutes. What is the constant of proportionality if bottles are y and minutes are x? What is it if minutes are y and bottles are x? And what is the constant in the equation y = 0.8x?'",
+      "lookFor": "25 bottles per minute; 1/25 (0.04) minute per bottle; 0.8. Your child explains that switching x and y gives the reciprocal.",
+      "ifNotYet": "Write 'y ÷ x' with the quantity names above each letter before dividing. For an equation, circle the number in front of x. Do one story and one equation a day for a week, then ask again.",
+      "standards": ["7.RP.A.2.b", "MP2"],
+      "milestone": "All checks right on one day, with the meaning of the constant said in words."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The constant of proportionality",
+        "instructions_parent": "Your child gives each constant with its units, where the problem has units. Have them divide y by x every time, and check the tables by dividing in every column.",
+        "items": [
+          {"type": "problem", "text": "Zainab's family buys museum tickets: 2, 5 or 7 tickets cost $18, $45, $63. What is the constant of proportionality?", "answer": "box", "box_width": 2.0, "visual": {"kind": "table", "rows": [["Tickets", "2", "5", "7"], ["Cost", "$18", "$45", "$63"]], "header": false, "min_cell": 0.6}},
+          {"type": "problem", "text": "On a hike, hours 1/2, 2, 3 and miles walked 2, 8, 12. What is the constant?", "answer": "box", "box_width": 2.0, "visual": {"kind": "table", "rows": [["Hours", "1/2", "2", "3"], ["Miles walked", "2", "8", "12"]], "header": false, "min_cell": 0.6}},
+          {"type": "problem", "text": "A proportional graph goes through (0, 0) and (5, 20). What is the constant?", "answer": "box", "visual": {"kind": "coordinate", "size": 6, "y_step": 4, "segments": [{"x1": 0, "y1": 0, "x2": 6, "y2": 24}], "points": [{"x": 0, "y": 0}, {"x": 5, "y": 20}]}},
+          {"type": "problem", "text": "A proportional graph goes through (0, 0) and (3, 2). What is the constant?", "answer": "box", "visual": {"kind": "coordinate", "size": 6, "segments": [{"x1": 0, "y1": 0, "x2": 6, "y2": 4}], "points": [{"x": 0, "y": 0}, {"x": 3, "y": 2}]}},
+          {"type": "problem", "text": "What is the constant in y = 7x?", "answer": "box"},
+          {"type": "problem", "text": "At Haru's school store, the cost c of n stickers is c = 1.25n. What is the constant, and what does it mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A bottling machine fills 150 bottles every 6 minutes. What is the constant in bottles per minute?", "answer": "box", "work": 0.5, "box_width": 2.0},
+          {"type": "problem", "text": "A double number line shows cups of flour 0, 3, 6, 9 above cookies 0, 36, 72, 108. Find the cookies per cup of flour and the cups of flour per cookie.", "answer": "lines", "lines": 2, "visual": {"kind": "double-number-line", "top": {"label": "Cups of flour", "values": ["0", "3", "6", "9"]}, "bottom": {"label": "Cookies", "values": ["0", "36", "72", "108"]}}},
+          {"type": "problem", "text": "Marisol pays $1.50 for 3/4 yard of ribbon. What is the cost per yard?", "answer": "box", "work": 0.6, "box_width": 2.0},
+          {"type": "problem", "text": "Mei says the constant for the point (4, 10) on a proportional graph is 0.4. What did Mei do, and what is the constant?", "answer": "lines", "lines": 2, "visual": {"kind": "coordinate", "size": 6, "y_step": 2, "segments": [{"x1": 0, "y1": 0, "x2": 4.8, "y2": 12}], "points": [{"x": 0, "y": 0}, {"x": 4, "y": 10}]}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "The constant of proportionality is the unit rate every pair shares: y divided by x. In y = 3x it is 3, and on the graph it is the y-value at x = 1.", "show": [{"text": "k = y ÷ x"}, {"text": "y = kx"}, {"text": "the point (1, k)"}]},
+      {
+        "type": "choose",
+        "say": "A proportional table has x 2, 5, 8 and y 7, 17.5, 28. What is the constant of proportionality?",
+        "options": [{"text": "3.5"}, {"text": "5"}, {"text": "2/7"}],
+        "answer": 0,
+        "hints": [
+          "Divide y by x in the first row.",
+          "Check that the other rows give the same number."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A proportional graph goes through (0, 0) and (6, 4). What is the constant of proportionality, y divided by x?",
+        "options": [{"text": "3/2"}, {"text": "4"}, {"text": "2/3"}],
+        "answer": 2,
+        "hints": [
+          "Which number in (6, 4) is x, and which is y?",
+          "Divide the y-value by the x-value and simplify."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In the equation c = 4.5n, where c is cost and n is pounds of cheese, what is the constant of proportionality?",
+        "options": [{"text": "c"}, {"text": "4.5 dollars per pound"}, {"text": "n pounds"}],
+        "answer": 1,
+        "hints": [
+          "In y = kx, k is the number multiplying the variable. What number multiplies n here?",
+          "What does that number mean for 1 pound of cheese?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A printer prints 90 pages in 6 minutes. What is the constant of proportionality in pages per minute?",
+        "options": [{"text": "15"}, {"text": "1/15"}, {"text": "96"}],
+        "answer": 0,
+        "hints": [
+          "Pages per minute means pages for each minute. Which number goes on top?",
+          "Divide the pages by the minutes."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each one by its constant of proportionality, y divided by x.",
+        "bins": [{"text": "k = 4"}, {"text": "k = 1/4"}],
+        "items": [
+          {"text": "y = 4x", "bin": 0},
+          {"text": "Table: x 3, 5 and y 12, 20", "bin": 0},
+          {"text": "y = 0.25x", "bin": 1},
+          {"text": "Line through (0, 0) and (8, 2)", "bin": 1},
+          {"text": "16 miles in 4 hours, miles per hour", "bin": 0},
+          {"text": "1 cup of juice for 4 cups of water, juice per cup of water", "bin": 1}
+        ],
+        "hints": [
+          "For each one, find y divided by x, or the number multiplying x.",
+          "Is y bigger than x, or smaller? A k of 4 makes y bigger."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found the constant of proportionality in tables, graphs, equations and stories.",
+        "offscreen": "Find a price per unit on a store shelf tag. That number is a constant of proportionality. What are x and y?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "id": "k3-r02-l03",
+  "order": 3,
+  "title": "Storybooks and poems",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 6,
+  "standards": ["RL.K.5", "PK.CS"],
+  "objective": "Your child recognizes two common kinds of text by how they look and sound. They tell a poem by its short lines, verses, rhyming words and strong beat, and a storybook by its characters, problem, and beginning, middle and end told in sentences, and they say one reason for their choice.",
+  "objectiveChild": "I can tell if I am hearing a poem or a storybook.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "The poem in this lesson, Puddle Day",
+    "The story Poppy Bakes a Cake from lesson k3-r01-l03 (or any storybook she knows)",
+    "2 large sheets of paper, to copy the first two verses of the poem and a few lines of the story",
+    "A marker",
+    "Picture cards for rhymes",
+    "A basket of 6 books, some of poems or nursery rhymes and some stories",
+    "8 sheets of scrap paper for puddles",
+    "Optional: a poetry collection from the suggested list"
+  ],
+  "manipulatives": ["k3-pr-picture-cards"],
+  "vocabulary": [
+    {
+      "word": "poem",
+      "meaning": "Writing with short lines that often rhyme and have a beat, like a song without music."
+    },
+    {
+      "word": "storybook",
+      "meaning": "A book that tells a story with characters, a problem and an ending."
+    },
+    {"word": "rhyme", "meaning": "Words that sound the same at the end, like boat and coat."},
+    {"word": "verse", "meaning": "A small group of lines in a poem, like a little block."}
+  ],
+  "checks": [
+    {
+      "id": "k3-r02-l03-c1",
+      "prompt": "Read the first verse of Puddle Day. 'Is this a poem or a story? How do you know?'",
+      "lookFor": "Poem; it rhymes, has short lines or a beat",
+      "ifNotYet": "Read one short poem a day for a week (nursery rhymes count) and say together 'Poem! It rhymes and has a beat' before checking again.",
+      "standards": ["RL.K.5", "PK.CS"],
+      "milestone": "3 of 4 correct, including both 'poem or story' items with a reason."
+    },
+    {
+      "id": "k3-r02-l03-c2",
+      "prompt": "Read the first lines of Poppy Bakes a Cake. 'Poem or story? How do you know?'",
+      "lookFor": "Story; it has characters and a problem (or sentences, no rhyme)",
+      "ifNotYet": "Read one short poem a day for a week (nursery rhymes count) and say together 'Poem! It rhymes and has a beat' before checking again.",
+      "standards": ["RL.K.5", "PK.CS"],
+      "milestone": "3 of 4 correct, including both 'poem or story' items with a reason."
+    },
+    {
+      "id": "k3-r02-l03-c3",
+      "prompt": "'Tell me two words from the poem that rhyme.'",
+      "lookFor": "Any pair: plop/stop, boom/room, coat/boat, along/song, through/blue, everywhere/hair, round/ground",
+      "ifNotYet": "Read one short poem a day for a week (nursery rhymes count) and say together 'Poem! It rhymes and has a beat' before checking again.",
+      "standards": ["RL.K.5", "PK.CS"],
+      "milestone": "3 of 4 correct, including both 'poem or story' items with a reason."
+    },
+    {
+      "id": "k3-r02-l03-c4",
+      "prompt": "'What is a verse?'",
+      "lookFor": "A group of lines in a poem (a little block with space around it)",
+      "ifNotYet": "Read one short poem a day for a week (nursery rhymes count) and say together 'Poem! It rhymes and has a beat' before checking again.",
+      "standards": ["RL.K.5", "PK.CS"],
+      "milestone": "3 of 4 correct, including both 'poem or story' items with a reason."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Poem or Story?",
+        "instructions_parent": "Read each line to your child. For the matching, say the names of the pictures and they draw a line between the two that rhyme. For the cut-and-sort, read each card aloud; they glue it under Poem or Story.",
+        "items": [
+          {
+            "type": "match-lines",
+            "prompt": "Draw a line between the rhyming pictures.",
+            "left": ["pic:mop", "pic:goat", "pic:chair"],
+            "right": ["pic:pear", "pic:top", "pic:boat"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the picture that rhymes with rain.",
+            "pictures": ["sun", "train", "cup"]
+          },
+          {
+            "type": "cut-sort",
+            "prompt": "Cut out the cards. Glue each one under Poem or Story.",
+            "categories": ["Poem", "Story"],
+            "cards": [
+              {"text": "short lines that rhyme", "picture": "music"},
+              {"text": "characters and a problem", "picture": "rabbit"},
+              {"text": "a beat you can clap", "picture": "clap"},
+              {"text": "a beginning, middle and end", "picture": "book"}
+            ]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw Poppy on Puddle Day. Say a rhyming pair from the poem to a grown-up.",
+            "lines": 0
+          },
+          {"type": "draw-box", "prompt": "Draw your favorite storybook character.", "lines": 1}
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-picture-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Listen. Is it from a poem or a story? Pitter, patter, on the roof. Pitter, patter, plop! Poem or story?",
+        "options": [{"picture": "music", "text": "poem"}, {"picture": "book", "text": "story"}],
+        "answer": 0,
+        "hints": [
+          "Clap it with me. Does it have a beat?",
+          "Do the end words sound the same, like plop and stop?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Poppy looked at the mess. Flour on the table. Eggs on the floor. Her lip wobbled. Poem or story?",
+        "options": [{"picture": "music", "text": "poem"}, {"picture": "book", "text": "story"}],
+        "answer": 1,
+        "hints": [
+          "Clap it with me. Does it have a beat?",
+          "Do the end words sound the same, like plop and stop?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Then the clouds roll far away, sun comes peeking through. Look up high, a rainbow smiles, red and green and blue! Poem or story?",
+        "options": [{"picture": "music", "text": "poem"}, {"picture": "book", "text": "story"}],
+        "answer": 0,
+        "hints": [
+          "Clap it with me. Does it have a beat?",
+          "Do the end words sound the same, like plop and stop?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one has short lines, rhyming words and a beat?",
+        "options": [
+          {"picture": "music", "text": "a poem"},
+          {"picture": "book", "text": "a storybook"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Clap it with me. Does it have a beat?",
+          "Do the end words sound the same, like plop and stop?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Poems have rhyming words. Listen and tap the picture that rhymes. Pitter, patter, plop! Which picture rhymes with plop? What rhymes with plop?",
+        "options": [{"picture": "mop"}, {"picture": "sun"}, {"picture": "cat"}],
+        "answer": 0,
+        "hints": [
+          "Say the word slowly. What sound is at the end?",
+          "Say both words. Do they end the same way?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Out she hops into the rain, with a paper boat. Which picture rhymes with boat? What rhymes with boat?",
+        "options": [{"picture": "fish"}, {"picture": "goat"}, {"picture": "bed"}],
+        "answer": 1,
+        "hints": [
+          "Say the word slowly. What sound is at the end?",
+          "Say both words. Do they end the same way?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Poppy jumps in every one, water in her hair! Which picture rhymes with hair? What rhymes with hair?",
+        "options": [{"picture": "chair"}, {"picture": "dog"}, {"picture": "cup"}],
+        "answer": 0,
+        "hints": [
+          "Say the word slowly. What sound is at the end?",
+          "Say both words. Do they end the same way?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A rainbow smiles, red and green and blue! Which picture rhymes with blue? What rhymes with blue?",
+        "options": [{"picture": "hat"}, {"picture": "shoe"}, {"picture": "pig"}],
+        "answer": 1,
+        "hints": [
+          "Say the word slowly. What sound is at the end?",
+          "Say both words. Do they end the same way?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Rain is falling on the town. Which picture rhymes with rain? What rhymes with rain?",
+        "options": [{"picture": "train"}, {"picture": "box"}, {"picture": "sun"}],
+        "answer": 0,
+        "hints": [
+          "Say the word slowly. What sound is at the end?",
+          "Say both words. Do they end the same way?"
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Say it out loud. Your grown-up will listen. Say the first verse of Puddle Day with your grown-up. Clap the beat!"
+      },
+      {"type": "say-aloud", "say": "Tell one way a poem is different from a storybook."},
+      {
+        "type": "say-aloud",
+        "say": "Make up a rhyme: Poppy saw a big black cat, sitting on a... what?"
+      },
+      {
+        "type": "next-word",
+        "say": "Finish the line of the poem. What word comes next?",
+        "words": "Out she hops into the rain, with a paper",
+        "options": [
+          {"picture": "jacket", "text": "coat"},
+          {"picture": "boat", "text": "boat"},
+          {"picture": "goat", "text": "goat"}
+        ],
+        "answer": 1,
+        "robot": "A talking computer guessed coat, because coat was in the poem just before. That guess was wrong! Talking computers guess the next word, and they can be wrong, so we check the words.",
+        "hints": ["What did Poppy take out into the rain to sail?", "Which one floats on water?"]
+      },
+      {
+        "type": "next-word",
+        "say": "Hickory, dickory, dock. The mouse ran up the... what comes next?",
+        "words": "Hickory, dickory, dock. The mouse ran up the",
+        "options": [
+          {"picture": "sock", "text": "sock"},
+          {"picture": "rock", "text": "rock"},
+          {"picture": "clock", "text": "clock"}
+        ],
+        "answer": 2,
+        "hints": [
+          "All three rhyme with dock. Which one is in the rhyme you know?",
+          "What goes tick, tock?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Puddle Poem Parade: March around the room (or outside in real puddles) saying Puddle Day, stomping on the beat. Stop on the rhyming word at the end of each verse and shout it together."
+      }
+    ]
+  }
+}

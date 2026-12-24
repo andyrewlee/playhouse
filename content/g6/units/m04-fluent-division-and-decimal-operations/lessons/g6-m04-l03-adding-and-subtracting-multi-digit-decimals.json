@@ -1,0 +1,153 @@
+{
+  "id": "g6-m04-l03",
+  "order": 3,
+  "title": "Adding and subtracting multi-digit decimals",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.NS.B.3", "MP6"],
+  "objective": "Your child adds and subtracts multi-digit decimals to thousandths with the standard algorithm, such as 34.7 + 8.256 = 42.956 and 300 - 27.483 = 272.517. They line up the decimal points so each place meets the same place, write zeros in empty places, regroup across the decimal point, and check each answer with an estimate and with the opposite operation.",
+  "objectiveChild": "I can add and subtract any decimals by lining up the decimal points, and check my answer with an estimate.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A metric tape measure or meter stick",
+    "A cutting board",
+    "A broom",
+    "A hardcover book",
+    "A 2-meter piece of string or ribbon",
+    "Scissors",
+    "Grid paper",
+    "A pencil",
+    "A deck of cards",
+    "A store receipt",
+    "A sticky note"
+  ],
+  "vocabulary": [
+    {"word": "decimal point", "meaning": "The dot that separates the whole number part from the parts smaller than one."},
+    {"word": "thousandths", "meaning": "The third place to the right of the decimal point. 0.001 is one thousandth."},
+    {"word": "placeholder zero", "meaning": "A 0 written in an empty place, such as 34.7 written as 34.700. It does not change the value."},
+    {"word": "regroup", "meaning": "Trade 1 of a place for 10 of the next smaller place, or 10 of a place for 1 of the next bigger place."}
+  ],
+  "prerequisites": ["g6-m04-l02", "g5-m04-l02"],
+  "checks": [
+    {
+      "id": "g6-m04-l03-c1",
+      "prompt": "Say: 'Add 26.8 + 9.457. Estimate first, then show me how you lined up the numbers.'",
+      "lookFor": "36.257, with the decimal points lined up, 26.8 written as 26.800 (or the empty places understood as zeros), and an estimate of about 27 + 9 = 36.",
+      "ifNotYet": "Draw a place-value chart with columns for tens, ones, tenths, hundredths and thousandths, and have your child write each digit in its column before adding. Do one sum a day for a week, then ask again.",
+      "standards": ["6.NS.B.3"],
+      "milestone": "All checks right on one day, each with an estimate."
+    },
+    {
+      "id": "g6-m04-l03-c2",
+      "prompt": "Say: 'Subtract 200 - 64.37. Then check your answer with addition.'",
+      "lookFor": "135.63, with 200 written as 200.00, regrouping across the zeros, and the check 135.63 + 64.37 = 200.00.",
+      "ifNotYet": "Use money: you have $200 and spend $64.37. Count up from $64.37 to $65, then to $100, then to $200, and add the jumps (0.63 + 35 + 100). Then do it again in columns. Try one a day for a week.",
+      "standards": ["6.NS.B.3", "MP6"],
+      "milestone": "All checks right on one day, each with an estimate."
+    },
+    {
+      "id": "g6-m04-l03-c3",
+      "prompt": "Write 12.36 + 4.5 = 12.81. Say: 'Morgan got this answer. What would you say to Morgan?'",
+      "lookFor": "Morgan lined up the right ends, so the 5 tenths was added as 5 hundredths. Lining up the decimal points gives 16.86. An estimate shows it too: 12 + 5 = 17.",
+      "ifNotYet": "Have your child read each number aloud with its place names ('4 and 5 tenths') and write it on grid paper with the decimal points in one column. Check one wrong answer a day for a week.",
+      "standards": ["6.NS.B.3"],
+      "milestone": "All checks right on one day, each with an estimate."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m04-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Adding and subtracting multi-digit decimals",
+        "instructions_parent": "Your child estimates first, then rewrites each problem on the grid with the decimal points lined up (one digit to a square), solves it, and checks with the opposite operation. Problems get harder as they go.",
+        "items": [
+          {"type": "problem", "text": "A tomato seedling is 6.45 cm tall. It grows 3.8 cm in a week. How tall is it now?", "answer": "box", "box_width": 1.6, "visual": {"kind": "grid", "rows": 4, "cols": 10, "cell": 0.2}},
+          {"type": "problem", "text": "17.09 + 4.926", "answer": "box", "big": true, "box_width": 1.6, "visual": {"kind": "grid", "rows": 4, "cols": 10, "cell": 0.2}},
+          {"type": "problem", "text": "Lucía's family plans a 52.3 km bike ride. They stop for lunch after 18.67 km. How far do they still have to ride?", "answer": "box", "box_width": 1.6, "visual": {"kind": "grid", "rows": 4, "cols": 10, "cell": 0.2}},
+          {"type": "problem", "text": "0.875 + 12.4 + 3.06", "answer": "box", "big": true, "box_width": 1.6, "visual": {"kind": "grid", "rows": 5, "cols": 10, "cell": 0.2}},
+          {"type": "problem", "text": "Chidi has $90 in birthday money and buys a book for $6.25. How much money is left?", "answer": "box", "box_width": 1.6, "visual": {"kind": "grid", "rows": 4, "cols": 10, "cell": 0.2}},
+          {"type": "problem", "text": "103.04 − 57.618", "answer": "box", "big": true, "box_width": 1.6, "visual": {"kind": "grid", "rows": 4, "cols": 10, "cell": 0.2}},
+          {"type": "problem", "text": "248.5 + 76.375", "answer": "box", "big": true, "box_width": 1.6, "visual": {"kind": "grid", "rows": 4, "cols": 10, "cell": 0.2}},
+          {"type": "problem", "text": "1,000 − 0.007", "answer": "box", "big": true, "box_width": 1.6, "visual": {"kind": "grid", "rows": 4, "cols": 10, "cell": 0.2}},
+          {"type": "problem", "text": "Esperanza runs 100 meters in 12.48 seconds at one track meet and in 11.9 seconds at the next. How much faster is the second time?", "answer": "box", "box_width": 1.6, "visual": {"kind": "grid", "rows": 4, "cols": 10, "cell": 0.2}},
+          {"type": "problem", "text": "Dmitri adds 7.6 + 2.35 and gets 3.11. Is Dmitri right? Fix it and explain the mistake.", "answer": "lines", "lines": 2, "visual": {"kind": "grid", "rows": 4, "cols": 10, "cell": 0.2}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Line up the decimal points, and write zeros so every number has the same places. Then add like whole numbers.", "show": [{"text": "34.700"}, {"text": "+ 8.256"}, {"text": "42.956"}]},
+      {
+        "type": "choose",
+        "say": "What is 6.45 + 3.8?",
+        "options": [{"text": "6.83"}, {"text": "9.25"}, {"text": "10.25"}],
+        "answer": 2,
+        "hints": [
+          "Write 3.8 as 3.80. Which digit of each number is in the tenths place?",
+          "Add the tenths: do they make more than one whole? Where does the extra one go?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 125.6 - 48.79?",
+        "options": [{"text": "123.19"}, {"text": "76.81"}, {"text": "86.81"}],
+        "answer": 1,
+        "hints": [
+          "Write 125.6 as 125.60. Can you take 9 hundredths from 0 hundredths without regrouping?",
+          "Estimate: about 126 - 49. Which answer is close to that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 300 - 27.483?",
+        "options": [{"text": "272.517"}, {"text": "273.483"}, {"text": "282.517"}],
+        "answer": 0,
+        "hints": [
+          "Write 300 as 300.000. Which places need to be regrouped before you can subtract?",
+          "Check with addition: which answer plus 27.483 makes exactly 300?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Morgan says 12.36 + 4.5 = 12.81. What went wrong?",
+        "options": [
+          {"text": "Nothing. Morgan is right."},
+          {"text": "Morgan subtracted instead of adding. It is 7.86."},
+          {"text": "Morgan lined up the right ends, not the decimal points. It is 16.86."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Estimate: about 12 + 5. Is 12.81 close to that?",
+          "In 4.5, is the 5 worth 5 tenths or 5 hundredths? Where did Morgan add it?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these decimals from least to greatest.",
+        "items": [{"text": "0.875"}, {"text": "3.06"}, {"text": "3.6"}, {"text": "12.4"}],
+        "hints": [
+          "Compare the whole number parts first. Which number has the fewest ones?",
+          "Two numbers have 3 ones. Write them with the same places, as 3.06 and 3.60. Which is less?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the best estimate for 58.4 - 19.637?",
+        "options": [{"text": "about 39"}, {"text": "about 3.9"}, {"text": "about 390"}],
+        "answer": 0,
+        "hints": [
+          "Round each number to the nearest whole number. What are they?",
+          "Is the difference closer to 4, to 40 or to 400?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You added and subtracted decimals by lining up the decimal points, regrouping across places, and checking with estimates.",
+        "offscreen": "Look at a store receipt together. Add the prices of three items, then find the change from a $20 bill."
+      }
+    ]
+  }
+}

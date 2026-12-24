@@ -1,0 +1,134 @@
+{
+  "id": "k2-u03-l07",
+  "order": 7,
+  "title": "More, Fewer, Same",
+  "strand": "math",
+  "domain": "counting-cardinality",
+  "standards": ["K.CC.C.6"],
+  "skills": ["cc-compare-groups"],
+  "foundations": ["ELOF P-MATH 4", "CA PLF Number Sense 2.1"],
+  "objective": "I can tell which group has more, which has fewer, or if they are the same, by matching and by counting.",
+  "objectiveChild": "I can tell which group has more, which has fewer, or if they are the same, by matching and by counting.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "2 kinds of small things (toy animals and blocks, or bears and fish counters)",
+    "dog and bone cutouts or any 2 kinds of counters",
+    "a long strip of paper or a ruler to line things up on",
+    "dot cards 1-6",
+    "building blocks for Day 2"
+  ],
+  "manipulatives": ["counters", "dot-cards", "numeral-cards"],
+  "vocabulary": [
+    "more",
+    "fewer",
+    "the same",
+    "match",
+    "partner",
+    "one each",
+    "leftover",
+    "count to check",
+    "more than",
+    "fewer than",
+    "as many as",
+    "equal"
+  ],
+  "review": ["k2-u03-l06", "k2-u03-l05", "k2-u01-l07", "k2-u02-l05"],
+  "checks": [
+    {
+      "id": "k2-u03-l07-check",
+      "prompt": "During play, set out 5 bears and 3 fish (or any two groups). Say: \"Are there more bears or more fish? How do you know?\" Then set out 4 and 4. \"More, fewer or the same?\" Then the trick: 4 spread out and 5 bunched up.",
+      "lookFor": "Answers all three correctly, matches or counts without being told how, uses \"more\" and \"same\" (and \"fewer\" with a little help), and is not fooled by the spread-out row (or checks it by matching).",
+      "ifNotYet": "Almost: Gets the first two with a reminder to match or count, but is fooled by the spread-out row.\nNot yet: Guesses, or can't match one to one even with the box mat.",
+      "standards": ["K.CC.C.6"],
+      "ifEasy": "Bigger groups: Up to 10, with the spread-out trick. \"Count to check.\"",
+      "milestone": "Compares two groups of up to 6 by matching one to one and by counting, using the words more, fewer and same, on 2 different days in 2 formats (match-up and a card game)."
+    }
+  ],
+  "printablePdfs": ["printables/u03/k2-u03-l07.pdf"],
+  "printableSpec": {
+    "page_title": "Feed the Animals",
+    "instructions_for_parent": "Read each line aloud. Show your child how to draw a line from one picture to one picture in the other group (one each!). Leftovers mean that group has more. Then count both groups to check.",
+    "sections": [
+      {
+        "type": "compare_groups",
+        "prompt": "Draw a line from each dog to one bone. Circle the group with MORE.",
+        "left": {"picture": "dog", "count": 4},
+        "right": {"picture": "bone", "count": 3},
+        "ask": "more"
+      },
+      {
+        "type": "compare_groups",
+        "prompt": "Match each bird to one worm. Circle the group with FEWER.",
+        "left": {"picture": "bird", "count": 5},
+        "right": {"picture": "worm", "count": 2},
+        "ask": "fewer"
+      },
+      {
+        "type": "compare_groups",
+        "prompt": "Match each cat to one fish. Are they the SAME? Count to check.",
+        "left": {"picture": "cat", "count": 5},
+        "right": {"picture": "fish", "count": 5},
+        "ask": "same"
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Every dog needs one bone. If a dog is left without a bone, there are more dogs than bones.",
+        "show": {"picture": "dog"}
+      },
+      {
+        "type": "choose",
+        "say": "Which card has more dots?",
+        "options": [{"dots": 1}, {"dots": 5}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Which card has fewer dots?",
+        "options": [{"dots": 6}, {"dots": 2}],
+        "answer": 1
+      },
+      {
+        "type": "count",
+        "say": "Count the dogs. How many dogs?",
+        "picture": "dog",
+        "count": 4,
+        "arrangement": "line",
+        "options": [3, 4, 5],
+        "answer": 4
+      },
+      {"type": "say-aloud", "say": "There are 4 dogs. Make the bones the same!"},
+      {
+        "type": "build",
+        "say": "Put out one bone for each dog.",
+        "target": 4,
+        "container": "plate",
+        "item": "bone"
+      },
+      {
+        "type": "choose",
+        "say": "Tap the card with the same number: 3 dots.",
+        "options": [{"dots": 5}, {"dots": 3}, {"dots": 1}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Which has more dots? Look carefully.",
+        "options": [{"dots": 4}, {"dots": 3}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Which has more dots, 5 or 6?",
+        "options": [{"dots": 6}, {"dots": 5}],
+        "answer": 0
+      },
+      {"type": "done", "say": "You found more, fewer and the same! Every dog got a bone."}
+    ]
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "id": "g4-h02-l01",
+  "order": 1,
+  "title": "Reasons to go",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.His.14.3-5", "D2.Geo.8.3-5"],
+  "objective": "Your child sorts what pushed, pulled or forced different people across the Atlantic, picks a settlement site from its resources, and compares it with the real choice at Jamestown. They explain in a chain of causes how water, tobacco and land shaped what happened next.",
+  "objectiveChild": "I can explain why different people crossed the ocean, and how rivers and land shaped where they settled.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "A calendar",
+    "5 index cards",
+    "12 slips of paper",
+    "A big sheet of paper",
+    "A pencil and a blue crayon",
+    "A map of your area",
+    "Sticky notes"
+  ],
+  "vocabulary": [
+    { "word": "colony", "meaning": "A place ruled by a country far away." },
+    { "word": "push", "meaning": "Something that makes people want to leave a place." },
+    { "word": "pull", "meaning": "Something that makes people want to go to a place." },
+    { "word": "indentured servant", "meaning": "A person who signed a contract to work for a number of years in return for the voyage." },
+    { "word": "natural resource", "meaning": "Something from nature that people use, such as water, wood or soil." }
+  ],
+  "prerequisites": ["g4-r02-l01"],
+  "checks": [
+    {
+      "id": "g4-h02-l01-c1",
+      "prompt": "Say: 'Tobacco from Virginia sold well in England. What did that cause? Give me two results, and tell me who was hurt.'",
+      "lookFor": "Planters wanted more land, so they took Powhatan land; and more workers, so they used indentured servants and enslaved Africans.",
+      "ifNotYet": "Write 'Tobacco sells well' in the middle of a page and draw one arrow a day out of it, saying 'so' each time. Then ask again.",
+      "standards": ["D2.His.14.3-5"],
+      "milestone": "Explains causes and results of settling in the colonies."
+    },
+    {
+      "id": "g4-h02-l01-c2",
+      "prompt": "Draw a coast with a river. Say: 'You are choosing a place for a new settlement. Where will you put it? What will you use from the land and water there?'",
+      "lookFor": "Picks a place for its resources, such as fresh water, deep water for ships, wood or soil, and gives a reason for each.",
+      "ifNotYet": "Look at a map together and find three towns that sit beside water. Ask what each one could use the water for, then draw the coast again.",
+      "standards": ["D2.Geo.8.3-5"],
+      "milestone": "Connects where people settle to the natural resources there."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-h02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Reasons to go",
+        "instructions_parent": "Put the map and the passage away first. Your child writes from memory; read a question aloud if that helps. In 5, look for labels that name what people would use. In 7, look for an answer to both halves of the question.",
+        "items": [
+          { "type": "problem", "text": "What is a colony?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Name one thing that pushed people out of England or Europe, and one thing that pulled people toward the colonies.", "answer": "lines", "lines": 2 },
+          { "type": "choice", "text": "Which of these people did not choose to cross the ocean?", "choices": ["a Pilgrim family", "a captured African", "a Virginia Company man"] },
+          { "type": "problem", "text": "Give two reasons the colonists chose the Jamestown site.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a riverside spot that would have been better for people to live in than Jamestown. Label three things it has.", "answer": "space", "space": 1.8 },
+          { "type": "problem", "text": "Finish the chain: Tobacco sold well in England, so ____________________________, so ____________________________.", "answer": "none" },
+          { "type": "problem", "text": "Omar says, \"People came to the colonies for religious freedom.\" What is right about that, and what is missing?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A new settlement has clean water and rich soil, but the nearest deep river is four days' walk away. What problem will it have? What might people do about it?", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "In the 1600s, people crossed the Atlantic Ocean for very different reasons. What do you remember?", "show": [{ "text": "push" }, { "text": "pull" }, { "text": "forced" }] },
+      {
+        "type": "sort",
+        "say": "Did it push people away from home, or pull them toward a colony?",
+        "bins": [{ "text": "Push" }, { "text": "Pull" }],
+        "items": [
+          { "text": "jailed for their religion", "bin": 0 },
+          { "text": "hope of finding gold", "bin": 1 },
+          { "text": "no work at home", "bin": 0 },
+          { "text": "an offer of land", "bin": 1 }
+        ],
+        "hints": ["Is it about the place they left, or the place they were going?", "Trouble at home pushes. A promise somewhere else pulls."]
+      },
+      {
+        "type": "choose",
+        "say": "Who crossed the ocean without choosing to?",
+        "options": [
+          { "text": "Africans captured and sold" },
+          { "text": "men hoping to find gold" },
+          { "text": "people who signed a work contract" }
+        ],
+        "answer": 0,
+        "hints": ["Who had someone else decide for them?", "Signing a contract, even a hard one, is agreeing. Being captured is not."]
+      },
+      {
+        "type": "choose",
+        "say": "Why did early settlers want deep water right beside the bank?",
+        "options": [
+          { "text": "It is safer to drink" },
+          { "text": "Crops grow in it" },
+          { "text": "Big ships could come close" }
+        ],
+        "answer": 2,
+        "hints": ["How did tools and food arrive from England?", "Think of what gets stuck in shallow water."]
+      },
+      {
+        "type": "choose",
+        "say": "Jamestown was easy to defend and good for ships. What made it a hard place to live?",
+        "options": [
+          { "text": "It was too far from any water" },
+          { "text": "The river water made people sick" },
+          { "text": "There were no trees" }
+        ],
+        "answer": 1,
+        "hints": ["What does every person need every day?", "The river there was partly salty. What happens if you drink it?"]
+      },
+      {
+        "type": "order",
+        "say": "Put the chain in order, from cause to result.",
+        "items": [
+          { "text": "Rolfe plants tobacco" },
+          { "text": "Tobacco sells well in England" },
+          { "text": "Planters want more fields" },
+          { "text": "They take more Powhatan land" }
+        ],
+        "hints": ["Which one has to happen before anything can be sold?", "Say 'so' between them. Does each one lead to the next?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is the fairest summary?",
+        "options": [
+          { "text": "Everyone came for religious freedom" },
+          { "text": "Everyone came to get rich" },
+          { "text": "Some came for faith or work, and some were forced" }
+        ],
+        "answer": 2,
+        "hints": ["Can you think of a person who doesn't fit the sentence?", "Watch out for the word 'everyone'."]
+      },
+      { "type": "done", "say": "You can explain why people came, and who had no choice.", "offscreen": "Ask a grown-up: why do we live where we live? Was it a push, a pull or both?" }
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "g1-m06",
+  "number": 6,
+  "title": "Shapes and equal shares",
+  "theme": "Tell what makes a shape that shape, build and draw shapes, put flat and solid shapes together into new shapes, and split circles and rectangles into halves and fourths.",
+  "lessons": ["g1-m06-l01", "g1-m06-l02", "g1-m06-l03", "g1-m06-l04", "g1-m06-l05", "g1-m06-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g1-m06-check-01",
+      "prompt": "Show a long, thin yellow triangle lying on its side and a red square. Say: 'Which one is a triangle? How do you know? Does the color matter?'",
+      "lookFor": "The yellow shape, because it is closed and has 3 straight sides. Color, size and the way it is turned don't matter.",
+      "ifNotYet": "Revisit g1-m06-l01. Play Shape Judge from that lesson a few times a week, asking for a reason every time, then ask this item again on a new day.",
+      "standards": ["1.G.A.1"],
+      "lessons": ["g1-m06-l01"]
+    },
+    {
+      "id": "g1-m06-check-02",
+      "prompt": "Give your child 4 matching triangles cut from squares. Say: 'Make a square from 2 triangles. Make another square. Now put your 2 squares together. What shape did you make?'",
+      "lookFor": "Two squares, each from 2 triangles, joined into a rectangle, and your child names the rectangle.",
+      "ifNotYet": "Revisit g1-m06-l03. Play Build It Bigger from that lesson for a week, naming the new shape at each step, then ask again.",
+      "standards": ["1.G.A.2"],
+      "lessons": ["g1-m06-l03"]
+    },
+    {
+      "id": "g1-m06-check-03",
+      "prompt": "Give your child a paper rectangle and a crayon. Say: 'Draw a line that splits this into 2 equal shares. What is each share called?'",
+      "lookFor": "A line through the middle making 2 matching parts, and each part named a half, or half of the rectangle.",
+      "ifNotYet": "Revisit g1-m06-l05. Fold paper rectangles and circles into halves each day for a week, checking that the parts match, then ask again.",
+      "standards": ["1.G.A.3"],
+      "lessons": ["g1-m06-l05"]
+    },
+    {
+      "id": "g1-m06-check-04",
+      "prompt": "Give your child straws and play dough, or dot paper and a pencil. Say: 'Build or draw a rectangle. Show me why it is a rectangle.'",
+      "lookFor": "A closed shape with 4 straight sides and 4 square corners, checked with the corner of a sheet of paper.",
+      "ifNotYet": "Revisit g1-m06-l02. Play Dot-to-Dot Shapes from that lesson for a week, checking every corner, then ask again.",
+      "standards": ["1.G.A.1"],
+      "lessons": ["g1-m06-l02"]
+    },
+    {
+      "id": "g1-m06-check-05",
+      "prompt": "Put out cubes, a cylinder and a cone. Say: 'Put 2 cubes together in a row. What solid shape did you make? Now build a rocket. Which solids did you use?'",
+      "lookFor": "A rectangular prism from the 2 cubes, and a cone on top of a cylinder for the rocket.",
+      "ifNotYet": "Revisit g1-m06-l04. Play Solid Shape Builders from this unit's activities for a week, naming each piece, then ask again.",
+      "standards": ["1.G.A.2"],
+      "lessons": ["g1-m06-l04"]
+    },
+    {
+      "id": "g1-m06-check-06",
+      "prompt": "Give your child a paper circle and a crayon. Say: 'Split this circle into 4 equal shares. What is each share called? Tell me another name.'",
+      "lookFor": "Two lines through the middle making 4 matching parts, each named a fourth and a quarter.",
+      "ifNotYet": "Revisit g1-m06-l06. Fold circles in half and in half again for a week, naming each share a fourth and a quarter, then ask again.",
+      "standards": ["1.G.A.3"],
+      "lessons": ["g1-m06-l06"]
+    },
+    {
+      "id": "g1-m06-check-07",
+      "prompt": "Show two same-size paper circles, one cut into halves and one cut into fourths. Say: 'Would you get more pizza with a half or with a fourth? Why?'",
+      "lookFor": "A half, because the same circle cut into more equal shares makes smaller shares.",
+      "ifNotYet": "Revisit g1-m06-l06. Play Pizza Party from this unit's activities for a week, stacking a fourth on a half each time, then ask again.",
+      "standards": ["1.G.A.3"],
+      "lessons": ["g1-m06-l06"]
+    },
+    {
+      "id": "g1-m06-check-m1",
+      "prompt": "Give your child a paper square. Say: 'Split this square into halves so that each half is a triangle. How do you know each half is a triangle? How do you know they are halves?'",
+      "lookFor": "A line from corner to corner. Each half is closed with 3 straight sides, and the 2 triangles are the same size. Does your child give both reasons?",
+      "ifNotYet": "Revisit g1-m06-l01 and g1-m06-l05. Cut squares corner to corner for a week, checking the triangle rule on each piece and laying one piece on the other. Then try the item again.",
+      "standards": ["1.G.A.1", "1.G.A.3"],
+      "lessons": ["g1-m06-l01", "g1-m06-l05"]
+    },
+    {
+      "id": "g1-m06-check-m2",
+      "prompt": "Give your child 4 matching quarter-circles. Say: 'Build a whole circle. What is each piece called as a share of the circle? Which is bigger, one of these pieces or half of the circle?'",
+      "lookFor": "A circle from the 4 pieces, each named a fourth or a quarter, and half of the circle is bigger. Does your child use the pieces they built to explain?",
+      "ifNotYet": "Revisit g1-m06-l03 and g1-m06-l06. Build circles from halves and from quarters for a week and stack the pieces to compare. Then try the item again.",
+      "standards": ["1.G.A.2", "1.G.A.3"],
+      "lessons": ["g1-m06-l03", "g1-m06-l06"]
+    }
+  ]
+}

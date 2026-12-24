@@ -1,0 +1,193 @@
+{
+  "id": "g2-r01-l07",
+  "order": 7,
+  "title": "Two versions of one story",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.2.9", "RL.2.2"],
+  "objective": "Your child compares and contrasts two versions of the same story from different cultures, a Cinderella tale from France and one from China, telling what is the same and what is different in the characters, the magic, the events and the endings. They retell each version and tell the central message the two share.",
+  "objectiveChild": "I can compare two versions of the same story and tell how they are alike and different.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The tales Cinderella and Yeh-Shen in this lesson",
+    "Two hula hoops or two loops of yarn",
+    "Sticky notes",
+    "A pencil",
+    "A shoe from the closet",
+    "Two sheets of paper for bingo cards",
+    "Eighteen paper slips",
+    "A handful of dried beans or pennies",
+    "A scarf",
+    "A cup",
+    "A spoon"
+  ],
+  "vocabulary": [
+    {"word": "version", "meaning": "One way of telling a story. The same story can have many versions."},
+    {"word": "compare", "meaning": "Tell how two things are the same."},
+    {"word": "contrast", "meaning": "Tell how two things are different."},
+    {"word": "culture", "meaning": "The ways of life, stories and traditions of a group of people."}
+  ],
+  "prerequisites": ["g2-r01-l06", "g1-r01-l07"],
+  "checks": [
+    {
+      "id": "g2-r01-l07-c1",
+      "prompt": "Ask: 'Tell me two ways Cinderella and Yeh-Shen are the same, and two ways they are different.'",
+      "lookFor": "Same: a kind girl treated badly by her stepfamily, magic help, a big party, a lost slipper, a ruler searches and the slipper fits. Different: a fairy godmother versus magic fish bones, glass versus golden slippers, a ball versus a spring festival, a prince versus a king, running at midnight versus running from the stepsister, France versus China.",
+      "ifNotYet": "Use the two circles. Read one detail at a time from each tale and ask 'Is this in both stories or only one?' Then ask for two sames and two differents again.",
+      "standards": ["RL.2.9"],
+      "milestone": "Gives at least two specific likenesses and two specific differences with details from both versions."
+    },
+    {
+      "id": "g2-r01-l07-c2",
+      "prompt": "Ask: 'Retell Yeh-Shen in four or five sentences. What lesson do both tales teach?'",
+      "lookFor": "A retell in order (the fish friend, the stepmother kills the fish, the magic bones, the festival and the lost slipper, the king finds Yeh-Shen) and a shared message such as 'kindness is rewarded' or 'a kind person who is treated unfairly can still find happiness'.",
+      "ifNotYet": "Retell with the five events on sticky notes. For the lesson, ask 'Were both girls kind? What happened to them in the end?'",
+      "standards": ["RL.2.2", "RL.2.9"],
+      "milestone": "Retells a version in order and names a message both versions share."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-r01-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Two versions of one story",
+        "instructions_parent": "Reread both tales, your child reading Yeh-Shen aloud with your help on hard words. Read each task aloud. Your child answers out loud and writes a few words on the line.",
+        "items": [
+          {"type": "passage", "part": "Cinderella (a tale told in France)"},
+          {"type": "passage", "part": "Yeh-Shen (a tale told in China)"},
+          {"type": "problem", "text": "Where was each version told?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "How are both girls treated by their stepfamilies?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Who helps Cinderella? Who helps Yeh-Shen?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Sofia says the two slippers are the same. Is Sofia right? How are they different?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Where does each girl wear her slipper: what big event?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Why does Cinderella run away? Why does Yeh-Shen run away?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Who searches for each girl?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "How are the endings alike, and how are they different?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Your grandma knows only Cinderella. Retell Yeh-Shen for your grandma in four or five sentences.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Kwame has read only Cinderella. Tell Kwame one way Yeh-Shen is like it, using both, and one way it is different, using but.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Cinderella and Yeh-Shen together before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "People in many cultures tell their own version of the same story. To compare versions, we look for what is the same and what is different.",
+        "show": {"text": "Cinderella from France. Yeh-Shen from China."}
+      },
+      {
+        "type": "choose",
+        "say": "In both stories, who treats the girl unkindly?",
+        "options": [{"text": "The king"}, {"text": "Her stepfamily"}, {"text": "A wise old man"}],
+        "answer": 1,
+        "hints": [
+          "Who made Cinderella scrub floors? Who gave Yeh-Shen the hardest work?",
+          "Both girls lived with a stepmother. Was she kind?"
+        ],
+        "praise": "Yes. That is one way the two versions are the same."
+      },
+      {
+        "type": "choose",
+        "say": "Who gives each girl magic help?",
+        "options": [
+          {"text": "A fairy godmother helps Cinderella. Magic fish bones help Yeh-Shen."},
+          {"text": "A mouse helps both girls."},
+          {"text": "The prince helps both girls."}
+        ],
+        "answer": 0,
+        "hints": [
+          "What did Cinderella's helper carry? What did the old man tell Yeh-Shen to keep?",
+          "One helper has a wand. The other was once a fish with golden eyes."
+        ],
+        "praise": "Right. Both get magic help, but from different helpers."
+      },
+      {
+        "type": "sort",
+        "say": "Which story is it in? Sort each detail.",
+        "bins": [{"text": "Cinderella"}, {"text": "Yeh-Shen"}, {"text": "Both"}],
+        "items": [
+          {"text": "glass slippers", "bin": 0},
+          {"text": "a fish with golden eyes", "bin": 1},
+          {"text": "a pumpkin coach", "bin": 0},
+          {"text": "a spring festival", "bin": 1},
+          {"text": "a lost slipper", "bin": 2},
+          {"text": "a stepmother", "bin": 2}
+        ],
+        "hints": [
+          "Think about the magic in each story. Which one had a pumpkin? Which one had a fish?",
+          "Did both girls lose a slipper? Did both have a stepmother?"
+        ],
+        "praise": "Great sorting. You found the sames and the differences."
+      },
+      {
+        "type": "choose",
+        "say": "Why does each girl run away and lose a slipper?",
+        "options": [
+          {"text": "Both run because they are tired."},
+          {"text": "Both run because it starts to rain."},
+          {"text": "Cinderella runs because the magic ends at midnight. Yeh-Shen runs because she is afraid her stepsister knows her."}
+        ],
+        "answer": 2,
+        "hints": [
+          "What did the fairy godmother warn Cinderella about?",
+          "Who was staring at Yeh-Shen at the festival?"
+        ],
+        "praise": "Yes. The same event happens for different reasons."
+      },
+      {
+        "type": "choose",
+        "say": "How are the endings alike?",
+        "options": [
+          {"text": "In both, the slipper fits and the girl marries a ruler."},
+          {"text": "In both, the girl goes back to scrubbing floors."},
+          {"text": "In both, the stepsister marries the prince."}
+        ],
+        "answer": 0,
+        "hints": [
+          "What happens when each girl tries on the slipper?",
+          "Who does Cinderella marry? Who does Yeh-Shen marry? Are they both rulers?"
+        ],
+        "praise": "Right. Both endings wrap up the same way."
+      },
+      {
+        "type": "choose",
+        "say": "How are the endings different?",
+        "options": [
+          {"text": "Only Yeh-Shen's slipper fits."},
+          {"text": "Cinderella marries a prince, and Yeh-Shen marries a king."},
+          {"text": "Cinderella's story happens in China."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Did both slippers fit?",
+          "Who searched for Cinderella? Who searched for Yeh-Shen?"
+        ],
+        "praise": "Yes. A small difference, but a real one."
+      },
+      {
+        "type": "choose",
+        "say": "What central message do both versions share?",
+        "options": [
+          {"text": "Fish make good pets."},
+          {"text": "Always leave parties early."},
+          {"text": "Kindness is rewarded, even when others are unkind."}
+        ],
+        "answer": 2,
+        "hints": [
+          "What were both girls like, even when they were treated badly?",
+          "What happened to both kind girls at the end?"
+        ],
+        "praise": "Yes. Two cultures, one big message."
+      },
+      {
+        "type": "done",
+        "say": "You compared two versions of the same story!",
+        "offscreen": "Think of another story you know, like The Three Little Pigs. Tell your grown-up a new version with one big change."
+      }
+    ]
+  }
+}

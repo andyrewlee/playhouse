@@ -1,0 +1,119 @@
+{
+  "id": "g7-h03-l04",
+  "order": 4,
+  "title": "Empires and colonies",
+  "strand": "history",
+  "domain": "Economics",
+  "standards": ["D2.Eco.14.6-8", "D2.Geo.4.6-8"],
+  "objective": "Your child works out how tariffs changed the price of Indian and British cloth, and draws how decisions in Europe changed land and daily life in the colonies, and how people resisted.",
+  "objectiveChild": "I can explain how a tariff changes who sells and who buys, and how a decision far away can change the land and people's lives.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A map of Africa with today's borders",
+    "Two sheets of drawing paper",
+    "Colored pencils",
+    "Scrap paper for sums"
+  ],
+  "vocabulary": [
+    { "word": "imperialism", "meaning": "Taking control of other lands and ruling them." },
+    { "word": "colony", "meaning": "A land ruled by another country." },
+    { "word": "tariff", "meaning": "A tax on goods brought in from another country." },
+    { "word": "trade barrier", "meaning": "Any rule that makes it harder or dearer to trade across a border." },
+    { "word": "cash crop", "meaning": "A crop grown to be sold, not to be eaten by the people who grow it." },
+    { "word": "treaty", "meaning": "A written agreement between governments." }
+  ],
+  "prerequisites": ["g7-h03-l03"],
+  "checks": [
+    {
+      "id": "g7-h03-l04-c1",
+      "prompt": "Say: 'Foreign shoes cost $40 and home-made ones cost $50. The government puts a 50 percent tariff on foreign shoes. What happens to the price, to shoe makers here, to shoe makers there, and to shoppers?'",
+      "lookFor": "Foreign shoes now cost $60. Makers here sell more, makers there sell fewer, and shoppers pay more than before.",
+      "ifNotYet": "Redo the London and Calcutta prices with coins. Ask 'Who smiles when this tax starts? Who frowns?'",
+      "standards": ["D2.Eco.14.6-8"],
+      "milestone": "Explains how trade barriers influence trade between nations."
+    },
+    {
+      "id": "g7-h03-l04-c2",
+      "prompt": "Say: 'People in Europe wanted cotton and rubber. Choose one place that was colonized and tell me how that changed the land there, and an ordinary day for a family.'",
+      "lookFor": "A change to the land, such as one crop, cut forest, canals or a railroad to the port, and a change to daily life, such as less food, forced work, taxes in money or lost land.",
+      "ifNotYet": "Take out the before and after maps. Follow one change at a time from the decision to the field to the kitchen.",
+      "standards": ["D2.Geo.4.6-8"],
+      "milestone": "Explains how economic decisions affect environments and daily lives near and far."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-h03-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Empires and colonies",
+        "instructions_parent": "Turn the Day 1 maps face down. In 3, look for two separate reasons. In 6, a short answer is enough.",
+        "items": [
+          { "type": "problem", "text": "What is a tariff, and what is it for?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A foreign bowl costs $20. A home-made one costs $26. The government puts a 50 percent tariff on foreign bowls. What does the foreign bowl cost now, and which one will most people buy?", "answer": "space", "space": 1.0 },
+          { "type": "problem", "text": "In the early 1800s, why could Indian weavers sell less and less cloth in Britain? Give two reasons.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Draw a \"before\" and \"after\" map of a valley that is made to grow one crop for sale far away. Label three changes.", "answer": "space", "space": 2.8 },
+          { "type": "problem", "text": "Why did many colonial railroads run from the inland to a port and not from town to town?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "How did wanting bicycle tires in Europe change daily life in the Congo?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "What was the difference between the two versions of Article 17, and why did it matter?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Country A puts a 25 percent tariff on bicycles from Country B, and B answers with a tariff on A's corn. Name one group in each country that gains or loses, and explain.", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "One country set the tax on cloth at both ends of the trip. Whose cloth do you think won?", "show": [{ "text": "Indian cloth into Britain: a high tax" }, { "text": "British cloth into India: a low tax" }] },
+      {
+        "type": "choose",
+        "say": "A foreign plate costs $10. A 40 percent tariff is added. What does it cost now?",
+        "options": [{ "text": "$6" }, { "text": "$14" }, { "text": "$40" }],
+        "answer": 1,
+        "hints": ["Find 40 percent of 10 first.", "The tariff is added to the price."]
+      },
+      {
+        "type": "sort",
+        "say": "A country puts a high tariff on foreign cloth. Who gains there, and who loses?",
+        "bins": [{ "text": "Gains" }, { "text": "Loses" }],
+        "items": [
+          { "text": "cloth makers at home", "bin": 0 },
+          { "text": "shoppers at home", "bin": 1 },
+          { "text": "weavers abroad", "bin": 1 },
+          { "text": "the government that collects the tax", "bin": 0 }
+        ],
+        "hints": ["Who pays the higher price? Who faces less competition?", "Weavers abroad sell less. The tax money goes to someone."]
+      },
+      {
+        "type": "choose",
+        "say": "Why could Britain set the tariff in India too?",
+        "options": [{ "text": "India asked it to" }, { "text": "All countries share one tariff" }, { "text": "It ruled India" }],
+        "answer": 2,
+        "hints": ["Who made the laws in a colony?", "Think of a runner who also places the hurdles."]
+      },
+      {
+        "type": "place",
+        "say": "Match each decision with what it changed in the valley.",
+        "items": [{ "text": "Plant only cotton" }, { "text": "Dig canals" }, { "text": "Build a railroad to the port" }],
+        "spots": [{ "text": "more mosquitoes and malaria" }, { "text": "goods leave, but towns aren't joined" }, { "text": "families must buy their food" }],
+        "answer": [2, 0, 1],
+        "hints": ["What can't you eat? What does still water breed?", "Where does the railroad begin, and where does it end?"]
+      },
+      {
+        "type": "choose",
+        "say": "In Amharic, Article 17 said that Menelik could use Italy to speak for him. What did the Italian version say?",
+        "options": [{ "text": "That he agreed to" }, { "text": "That he must never" }, { "text": "Nothing at all" }],
+        "answer": 0,
+        "hints": ["Italy used it to claim that Ethiopia was under its control.", "One version was an offer. The other was a promise."]
+      },
+      {
+        "type": "choose",
+        "say": "What did the victory at Adwa show?",
+        "options": [{ "text": "Every colony could easily win" }, { "text": "An African country could defeat a European army and stay independent" }, { "text": "Italy ruled Ethiopia" }],
+        "answer": 1,
+        "hints": ["What did the new treaty of October 1896 say?", "Ethiopia had mountains, rifles, a large army and time. Did everyone?"]
+      },
+      { "type": "done", "say": "You can follow a rule from a far-off office to a field and a kitchen.", "offscreen": "Pick one thing with cotton, cocoa or rubber in it. Where was it grown, and who decided that?" }
+    ]
+  }
+}

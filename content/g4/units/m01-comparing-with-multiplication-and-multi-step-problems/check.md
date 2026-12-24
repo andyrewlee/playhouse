@@ -1,0 +1,46 @@
+# Unit check: Comparing with multiplication and multi-step problems
+
+## How to run the check
+
+Do the check after lesson 6, on a day when your child is rested. It takes about 25 minutes, one-on-one, and can be split over two days.
+
+- Call it a challenge: "Let's see how well you can solve comparison and multi-step problems now."
+- Have paper strips, beans, cups, paper and a pencil on the table. Your child may draw, build or write anything they like.
+- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
+- Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or the right number without the reason or equation the item asks for) or **Not yet**.
+- Don't say "wrong". Say "Thanks, next one!" and keep going. Write down what your child says about how they solved it; that tells you more than the score.
+- Play the items in the order below. It mixes the skills on purpose.
+- The times facts in these items are all within 10 × 10. A slow but correct fact is fine; this check is about choosing what to do and making sense of the answer.
+- **Ready to move on:** 8 or more of 10 marked Got it, and no more than one Not yet for any standard. For a standard that isn't there yet, use the "if not yet" game in its items for about a week, then check just that standard again on a new day.
+
+## The check
+
+1. **Read a comparison (4.OA.A.1).** Write 42 = 6 × 7. "Read this as a times-as-many sentence. Now read it a second way." **Answer:** 42 is 6 times as many as 7; 42 is 7 times as many as 6
+2. **Find the bigger amount (4.OA.A.2).** "A goldfish is 3 inches long. A koi fish is 8 times as long. Draw a strip diagram, write an equation with a letter for the unknown, and find the length of the koi." **Answer:** 8 × 3 = k, 24 inches
+3. **Round up a remainder (4.OA.A.3).** "29 kids are going on a field trip. Each van holds 6 kids. How many vans do they need? Why?" **Answer:** 5 vans (29 ÷ 6 = 4 R5, the 5 kids need a van too)
+4. **Write a comparison as an equation (4.OA.A.1).** "Write an equation for this sentence: sixty-three is 9 times as many as 7." **Answer:** 63 = 9 × 7
+5. **Times or more (4.OA.A.2).** "Sara has 9 books. Ty has 4 times as many books as Sara. Ana has 4 more books than Sara. How many books do Ty and Ana each have?" **Answer:** Ty 36 (4 × 9), Ana 13 (9 + 4)
+6. **One equation for a two-step problem (4.OA.A.3).** "Noah has 50 dollars. He buys 3 books that cost 8 dollars each. Write one equation with a letter for the money he has left, then solve it." **Answer:** 50 - 3 × 8 = m, 26 dollars
+7. **Find the smaller amount (4.OA.A.2).** "A building is 56 feet tall. That is 8 times as tall as a shed. How tall is the shed? How did you know whether to multiply or divide?" **Answer:** 7 feet (56 ÷ 8), divide because 56 is the bigger amount
+8. **Is it reasonable? (4.OA.A.3).** "A store had 412 apples. It sold 189 on Monday and 96 on Tuesday. Leo says 317 apples are left. Estimate: is Leo's answer reasonable? Then find the exact answer." **Answer:** No, the estimate is about 100; exact answer 127
+9. **Mixed: comparison inside a multi-step problem (4.OA.A.2, 4.OA.A.3).** "Ella saved 7 dollars. Her brother saved 4 times as much. Together they want a game that costs 50 dollars. How much more money do they need? Write equations with letters as you go." **Answer:** Brother 28, together 35, they need 15 dollars more
+10. **Mixed: comparison and a remainder (4.OA.A.1, 4.OA.A.3).** "On a trip there are 6 times as many students as teachers. There are 8 teachers. Write the comparison as an equation and find the number of students. Each van holds 9 people, students and teachers. How many vans do they need?" **Answer:** s = 6 × 8 = 48 students; 56 people; 56 ÷ 9 = 6 R2, so 7 vans
+
+## Record sheet
+
+Date: ____________
+
+| Item | Standard | Answer | Got it, Almost or Not yet | Notes |
+| --- | --- | --- | --- | --- |
+| 1 | 4.OA.A.1 | 42 is 6 times as many as 7, and 7 times as many as 6 | | |
+| 2 | 4.OA.A.2 | 8 × 3 = k, 24 inches | | |
+| 3 | 4.OA.A.3 | 5 vans | | |
+| 4 | 4.OA.A.1 | 63 = 9 × 7 | | |
+| 5 | 4.OA.A.2 | Ty 36, Ana 13 | | |
+| 6 | 4.OA.A.3 | 50 - 3 × 8 = m, 26 dollars | | |
+| 7 | 4.OA.A.2 | 7 feet | | |
+| 8 | 4.OA.A.3 | Not reasonable; 127 | | |
+| 9 | 4.OA.A.2, 4.OA.A.3 | 15 dollars | | |
+| 10 | 4.OA.A.1, 4.OA.A.3 | 48 students, 7 vans | | |
+
+**Total Got it:** ______ of 10

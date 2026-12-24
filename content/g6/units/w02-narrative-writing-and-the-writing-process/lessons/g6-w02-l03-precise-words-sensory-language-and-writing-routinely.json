@@ -1,0 +1,175 @@
+{
+  "id": "g6-w02-l03",
+  "order": 3,
+  "title": "Precise words, sensory language and writing routinely",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.6.3.d", "W.6.10"],
+  "objective": "Your child replaces vague words with precise nouns and verbs, chooses descriptive details that are relevant to the moment and the character, and uses sensory language so the reader experiences events instead of being told about them. Your child also starts a writing routine: short quick writes in a single sitting on most days alongside the weeks-long unit story.",
+  "objectiveChild": "I can use precise words, relevant details and sensory language to convey experiences, and I can write routinely in short sittings and over long stretches.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A paper bag",
+    "4 or 5 kitchen things with strong smells, sounds or textures",
+    "A lemon or an orange",
+    "Blackout and The Bridge Test from lessons 1 and 2",
+    "The unit story draft from the writing folder",
+    "A notebook for quick writes",
+    "A calendar page for marking quick writes",
+    "A timer",
+    "Lined paper",
+    "A pencil and a colored pencil"
+  ],
+  "vocabulary": [
+    {"word": "precise", "meaning": "Exact. A precise word names exactly what you mean, such as hammering instead of falling hard, or a crocodile with a bent tail instead of a toy."},
+    {"word": "vague", "meaning": "Fuzzy or general. Vague words like nice, stuff, thing, good and went make the reader guess."},
+    {"word": "sensory language", "meaning": "Words that let the reader see, hear, smell, taste or touch what is happening."},
+    {"word": "relevant", "meaning": "Connected to what matters right now. A relevant detail is one the character would really notice in that moment and that helps the story."},
+    {"word": "quick write", "meaning": "A short piece written in one sitting, usually 10 to 25 minutes, without stopping to fix spelling."},
+    {"word": "routine", "meaning": "Something done regularly, like writing on most days of the week."}
+  ],
+  "prerequisites": ["g6-w02-l02"],
+  "checks": [
+    {
+      "id": "g6-w02-l03-c1",
+      "prompt": "Write this on paper: 'We went to the beach. It was really nice. There was a lot of stuff in the water. I saw something cool. We had fun.' Say: 'Rewrite it with precise words and sensory language so a reader knows exactly what it was like. Use at least three senses and two precise verbs, and replace every vague word.'",
+      "lookFor": "Every vague word replaced (went, nice, stuff, something, cool, fun) with precise nouns and verbs, details from at least three senses that fit a beach, and at least two precise verbs (such as waded, crunched, scuttled).",
+      "ifNotYet": "Circle each vague word first. For each one, ask 'Exactly what? Exactly how?' and list three precise options before choosing one. Then fill a five-senses chart for the beach and pick one detail from three rows.",
+      "standards": ["W.6.3.d"],
+      "milestone": "Replaces vague words with precise ones and adds sensory details from three senses, without help."
+    },
+    {
+      "id": "g6-w02-l03-c2",
+      "prompt": "Read aloud: 'My heart pounded as the principal opened the door. The hallway had beige tiles, a water fountain that was installed in 1998, eleven lockers painted blue and a poster about recycling.' Ask: 'Which details are relevant to this moment, and which would you cut? Rewrite the second sentence with details the character would really notice when they are nervous.'",
+      "lookFor": "Your child keeps the pounding heart and cuts the installation year, the locker count and probably the poster, explaining that a nervous character wouldn't count lockers. The rewrite uses details that fit the feeling, such as the click of the principal's shoes or the buzz of the lights.",
+      "ifNotYet": "Ask about each detail: 'Would you notice this if you were nervous? Does it help the reader feel what the character feels?' Keep only the details that get two yeses.",
+      "standards": ["W.6.3.d"],
+      "milestone": "Chooses relevant descriptive details and cuts ones that don't fit the moment."
+    },
+    {
+      "id": "g6-w02-l03-c3",
+      "prompt": "Set a timer for 15 minutes. Say: 'Quick write: the most surprising thing you've ever found. Keep your pencil moving the whole time and don't stop to fix spelling.' Afterward, ask: 'How is this different from the unit story you've been working on for a week?'",
+      "lookFor": "Your child starts within a minute, writes steadily for the full 15 minutes and finishes a short, complete piece. They explain that a quick write is done in one sitting with no time for revising, while the unit story has time for planning, drafting and revising over days.",
+      "ifNotYet": "Start with 8 minutes and a list of three possible topics to choose from. Add two minutes each day this week and mark each quick write on the calendar.",
+      "standards": ["W.6.10"],
+      "milestone": "Writes steadily for 15 minutes in one sitting and explains the difference between short and long writing."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-w02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Precise words, sensory language and writing routinely",
+        "instructions_parent": "Read each item aloud with your child; they write on the page. Item 9 is a 12-minute quick write on lined paper, and item 10 is done on their unit story draft in colored pencil.",
+        "items": [
+          {"type": "problem", "text": "Replace the vague verb with three precise ones that each paint a different picture: \"The cat went across the yard.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name the sense: \"The bus brakes squealed.\"", "answer": "box", "box_width": 2},
+          {"type": "problem", "text": "Name the sense: \"The orange peel was sticky and smelled sharp.\"", "answer": "box", "box_width": 2},
+          {"type": "problem", "text": "Rewrite with precise nouns: \"At the picnic, Nkechi ate some food and drank something.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Cross out the detail that isn't relevant: \"Hiding behind the shed during hide-and-seek, I held my breath. Footsteps crunched closer on the gravel. The shed had been built by my uncle in 2019.\"", "answer": "none"},
+          {"type": "problem", "text": "Write one sentence about rain using a comparison with like or as.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Rewrite with sensory language from three senses: \"The bakery was nice.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "A character is late for a test and running through the school. Write two relevant details they would notice and one detail they would not.", "answer": "lines", "lines": 3},
+          {"type": "oral", "text": "Quick write: set a timer for 12 minutes and write about a time you were waiting for something. Keep your pencil moving and use at least two senses."},
+          {"type": "oral", "text": "Zoom in on the most important moment of your unit story draft. In colored pencil, replace at least three vague words and add two relevant sensory details."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Your child picks the most precise verb, sorts vague and precise words, sorts sensory details by sense, picks the detail that fits the moment and tells a quick write from a long project.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Precise words name exactly what you mean. Sensory language lets the reader see, hear, smell, taste and touch. Relevant details are the ones that matter right now.",
+        "show": {"text": "Not 'rain fell hard'. 'Rain was hammering the gutters.'"}
+      },
+      {
+        "type": "choose",
+        "say": "Leo was tired of building and wanted to watch the storm. Which verb is the most precise? Leo ___ his nose against the window.",
+        "options": [
+          {"text": "put"},
+          {"text": "had"},
+          {"text": "pressed"}
+        ],
+        "answer": 2,
+        "hints": [
+          "A precise verb lets you picture exactly how Leo moved. Which word lets you see it?",
+          "Which word tells you his nose was squished against the glass?"
+        ],
+        "praise": "Yes! Pressed lets you see his nose flattened on the glass. Put and had could mean almost anything."
+      },
+      {
+        "type": "sort",
+        "say": "Sort each phrase: vague or precise?",
+        "bins": [{"text": "Vague"}, {"text": "Precise"}],
+        "items": [
+          {"text": "some stuff on the table", "bin": 0},
+          {"text": "a nice sound", "bin": 0},
+          {"text": "it went really fast", "bin": 0},
+          {"text": "a shoebox of cardboard animals", "bin": 1},
+          {"text": "sand hissed into the bucket", "bin": 1},
+          {"text": "a crocodile with a bent tail", "bin": 1}
+        ],
+        "hints": [
+          "Could you draw it exactly from the words alone? If not, it's vague.",
+          "Look for words like stuff, nice and really. They make the reader guess."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sensory language: sort each detail by the sense it uses.",
+        "bins": [{"text": "Sound"}, {"text": "Smell"}, {"text": "Touch"}],
+        "items": [
+          {"text": "Somebody's sneaker squeaked on the gym floor.", "bin": 0},
+          {"text": "Thunder rumbled away toward the next town.", "bin": 0},
+          {"text": "The kitchen smelled like burnt popcorn.", "bin": 1},
+          {"text": "The hallway smelled like wet cardboard.", "bin": 1},
+          {"text": "The metal railing was so cold it stung my palm.", "bin": 2},
+          {"text": "The wool blanket scratched against my cheek.", "bin": 2}
+        ],
+        "hints": [
+          "Ask: do I hear it, smell it or feel it on my skin?",
+          "Squeaked and rumbled are sounds. Stung and scratched are felt."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The lights just went out, and Sam is trying to find a scared little brother in the dark. Which detail is the most relevant to this moment?",
+        "options": [
+          {"text": "The kitchen cabinets had been painted white two summers ago."},
+          {"text": "Leo's breathing was fast and shallow, the way it gets right before he cries."},
+          {"text": "The toaster cost thirty dollars at a store across town."}
+        ],
+        "answer": 1,
+        "hints": [
+          "In the dark, Sam can't see much. What would Sam hear and care about right now?",
+          "Which detail is about the brother Sam is trying to find?"
+        ],
+        "praise": "Right. Sam can hear it in the dark, and it shows how scared Leo is. The paint and the price don't matter right now."
+      },
+      {
+        "type": "choose",
+        "say": "Which piece of writing is meant to be done in a single sitting?",
+        "options": [
+          {"text": "A 15-minute journal entry about this morning's thunderstorm."},
+          {"text": "A story drafted, shared with a partner, revised and typed over three weeks."},
+          {"text": "A report with interviews and notes from five sources, written over a month."}
+        ],
+        "answer": 0,
+        "hints": [
+          "A single sitting means you start and finish in one go, without coming back another day.",
+          "Which one has a time that fits inside one afternoon?"
+        ],
+        "praise": "Yes. A quick write is done in one sitting. The story and the report take time for research, reflection and revision."
+      },
+      {
+        "type": "done",
+        "say": "Your words are getting sharper!",
+        "offscreen": "Do a five-minute quick write about the room you're in, using three senses and no vague words."
+      }
+    ]
+  }
+}

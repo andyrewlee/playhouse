@@ -1,0 +1,177 @@
+{
+  "id": "g8-r02-l03",
+  "order": 3,
+  "title": "Comparisons, analogies and categories",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.8.3"],
+  "objective": "Your child reads an article about the war of the currents between Edison's direct current and the alternating current of Tesla and Westinghouse. They analyze how the author connects and distinguishes people, ideas and events through comparisons, analogies and categories, and judge what each analogy explains and where it breaks down.",
+  "objectiveChild": "I can explain how an author connects and tells apart people, ideas and events with comparisons, analogies and categories.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The article Two Kinds of Current, printed in large type",
+    "A battery",
+    "A phone charger",
+    "A lamp",
+    "A flashlight",
+    "A mixing bowl of water at the kitchen sink",
+    "Highlighters in three colors",
+    "Index cards",
+    "A sheet of paper with a two-column chart",
+    "About 12 small household objects",
+    "Two sheets of paper to use as bins",
+    "A timer",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "distinction", "meaning": "A difference that an author points out between two people, ideas or events."},
+    {"word": "analogy", "meaning": "A comparison that explains something new by matching its parts to something familiar."},
+    {"word": "category", "meaning": "A group of things that share a feature, used to sort and compare them."},
+    {"word": "direct current", "meaning": "Electricity that flows steadily in one direction, as from a battery."},
+    {"word": "alternating current", "meaning": "Electricity that reverses direction over and over, as from a wall outlet."},
+    {"word": "transformer", "meaning": "A device that raises or lowers the voltage of alternating current."}
+  ],
+  "prerequisites": ["g8-r02-l02", "g7-r02-l03"],
+  "checks": [
+    {
+      "id": "g8-r02-l03-c1",
+      "prompt": "Ask: 'What does the water-in-a-pipe analogy compare, what does it help you understand, and where does it break down?'",
+      "lookFor": "Electricity in a wire compared with water in a pipe: voltage is the water pressure and current is the amount of water flowing. It helps explain voltage and current. It breaks down for AC, which reverses direction 60 times a second, while water in a pipe flows one way.",
+      "ifNotYet": "Draw a pipe and a wire side by side and label the matching parts together. Then ask 'Does water in a pipe ever turn around 60 times a second?'",
+      "standards": ["RI.8.3"],
+      "milestone": "Analyzes how an analogy connects ideas and where it breaks down."
+    },
+    {
+      "id": "g8-r02-l03-c2",
+      "prompt": "Ask: 'How does the author connect and distinguish Edison, Tesla and Westinghouse?'",
+      "lookFor": "Tesla designed the AC motor and system; Westinghouse, a businessman, bought Tesla's patents in 1888 and built AC systems; Edison had invested heavily in DC, which explains why his side campaigned against AC. The author distinguishes Edison's fair point about deadly wires from his side's unfair tactics.",
+      "ifNotYet": "Make a card for each person with what they did and what they wanted, then draw arrows between the cards and ask 'What connects these two?'",
+      "standards": ["RI.8.3"],
+      "milestone": "Analyzes connections and distinctions between people in an informational text."
+    },
+    {
+      "id": "g8-r02-l03-c3",
+      "prompt": "Ask: 'How do the categories in Two winners after all change the answer to Which current won?'",
+      "lookFor": "The author sorts uses into AC (wall outlets, delivering power) and DC (batteries, solar panels, electronics, some long undersea cables), which shows each current fits different jobs, so the conclusion becomes \"It depends on the job.\"",
+      "ifNotYet": "Sort the uses from the last section into two piles together, then ask 'Does one pile look empty? So did DC really lose?'",
+      "standards": ["RI.8.3"],
+      "milestone": "Explains how an author uses categories to make distinctions and shape a conclusion."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-r02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Comparisons, analogies and categories",
+        "instructions_parent": "Reread the article, with your child reading it all aloud. Then read each question aloud and let your child answer in writing on the page.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Name two ways the article distinguishes DC from AC.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What does the water-in-a-pipe analogy compare? Match voltage and current to their parts.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Ingrid says the water analogy works perfectly for both kinds of current. Is Ingrid right? Explain where it breaks down.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Nikhil's little sister asks why power companies need transformers. Explain the shipping company analogy to her in your own words. What does it help her understand?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "How are Tesla and Westinghouse connected? How are they different?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Why does the author mention that Edison \"had invested heavily in DC\"? What connection does it make?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "The author writes \"He had a point.\" What distinction is the author making about Edison's warnings?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "At Niagara Falls, Chen reads a sign about the 1896 power line to Buffalo. How does that event connect to the weakness of DC described earlier?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Sort these into AC and DC: a laptop's insides, a wall outlet, a solar panel, the Chicago fair in 1893.", "answer": "none", "visual": {"kind": "table", "rows": [["AC", "DC"], ["", ""], ["", ""], ["", ""]], "size": 15, "min_cell": 2.6}},
+          {"type": "problem", "text": "For a history fair, Oluwaseun must explain why \"Which current won?\" has no simple answer. Write the paragraph: how does the author use comparisons, analogies and categories to change \"AC won\" into \"It depends on the job\"?", "answer": "lines", "lines": 5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Two Kinds of Current together before this game. Your child matches the parts of an analogy, finds where it breaks down, sorts uses of electricity into categories and explains how the people in the story are connected.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Authors connect and separate ideas with comparisons, analogies and categories. Let's see how this author does it.",
+        "show": {"text": "Compare, analogy, category"}
+      },
+      {
+        "type": "choose",
+        "say": "In the water-in-a-pipe analogy, what does voltage match?",
+        "options": [
+          {"text": "The amount of water flowing through the pipe"},
+          {"text": "The water pressure, the push behind the flow"},
+          {"text": "The pipe itself"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Reread the last sentence of the first paragraph of Edison's direct current.",
+          "Current is the amount of water moving. What is the push behind it?"
+        ],
+        "praise": "Yes. Voltage is the push, like water pressure."
+      },
+      {
+        "type": "choose",
+        "say": "Where does the water-in-a-pipe analogy break down?",
+        "options": [
+          {"text": "Alternating current reverses direction many times a second, but water in a pipe flows one way."},
+          {"text": "Wires are made of copper, and pipes can be made of copper too."},
+          {"text": "Water and electricity both move."}
+        ],
+        "answer": 0,
+        "hints": [
+          "An analogy breaks where the two things stop matching. Which choice names a difference?",
+          "How does alternating current move? Does water in a pipe do that?"
+        ],
+        "praise": "Exactly. The analogy fits direct current better than alternating current."
+      },
+      {
+        "type": "sort",
+        "say": "Sort each use into the kind of current it uses, according to the article.",
+        "bins": [{"text": "Alternating current"}, {"text": "Direct current"}],
+        "items": [
+          {"text": "An American wall outlet", "bin": 0},
+          {"text": "Power sent from Niagara Falls to Buffalo in 1896", "bin": 0},
+          {"text": "The insides of a phone", "bin": 1},
+          {"text": "A solar panel", "bin": 1},
+          {"text": "A battery", "bin": 1}
+        ],
+        "hints": [
+          "Look in the last section and in A battle for the public.",
+          "Batteries and solar panels produce one kind. Wall outlets give the other."
+        ],
+        "praise": "Nice sorting. Each current has its own jobs."
+      },
+      {
+        "type": "choose",
+        "say": "Why does the author tell us that Edison had invested heavily in DC?",
+        "options": [
+          {"text": "To show that Edison was the richest inventor of his time."},
+          {"text": "To explain why Edison's side fought so hard against AC."},
+          {"text": "To prove that DC was safer than AC."}
+        ],
+        "answer": 1,
+        "hints": [
+          "What did Edison stand to lose if AC won?",
+          "Read the sentences right after it. What did his side do?"
+        ],
+        "praise": "Right. His money in DC connects to his campaign against AC."
+      },
+      {
+        "type": "choose",
+        "say": "How does the author distinguish Tesla from Westinghouse?",
+        "options": [
+          {"text": "Tesla designed the AC motor; Westinghouse was the businessman who bought the patents and built systems."},
+          {"text": "Tesla supported DC; Westinghouse supported AC."},
+          {"text": "Tesla built Pearl Street Station; Westinghouse lit the Chicago fair."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Both were on the same side. What different job did each one do?",
+          "Reread the second paragraph of the Alternating current section."
+        ],
+        "praise": "Yes. Same side, different roles: inventor and businessman."
+      },
+      {
+        "type": "done",
+        "say": "You found the comparisons, tested the analogies and sorted the categories!",
+        "offscreen": "Make up an analogy for something hard, like how the internet works. Ask your grown-up to find where it breaks."
+      }
+    ]
+  }
+}

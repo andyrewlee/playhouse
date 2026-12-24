@@ -1,0 +1,156 @@
+{
+  "id": "g4-m08-l05",
+  "order": 5,
+  "title": "Subtract mixed numbers",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NF.B.3.c", "MP1"],
+  "objective": "Your child subtracts mixed numbers with like denominators. When there are enough pieces, they subtract the wholes and the fractions (4 5/6 - 1 2/6 = 3 3/6). When there are not, they trade one whole for pieces first (3 1/4 = 2 5/4, so 3 1/4 - 1 3/4 = 1 2/4), or rename both as fractions (13/4 - 7/4 = 6/4). They check each answer by adding.",
+  "objectiveChild": "I can subtract mixed numbers that have the same denominator, even when I need to trade a whole for pieces.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "4 paper circles traced from a plate",
+    "Scissors",
+    "Paper strips of the same length",
+    "16 index cards",
+    "A ruler with eighths of an inch",
+    "A long strip of paper or ribbon",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "difference", "meaning": "The answer when you subtract. The difference of 4 5/6 and 1 2/6 is 3 3/6."},
+    {"word": "trade a whole", "meaning": "Break one whole into its pieces so you have enough to take away, such as 3 1/4 = 2 5/4."},
+    {"word": "like denominators", "meaning": "Denominators that are the same, so the pieces are the same size."},
+    {"word": "check by adding", "meaning": "Add your answer to the number you took away. If you get the number you started with, the answer is right."}
+  ],
+  "prerequisites": ["g4-m08-l04"],
+  "checks": [
+    {
+      "id": "g4-m08-l05-c1",
+      "prompt": "Write 5 7/10 - 2 3/10 on paper. Say: 'Find the difference, then check it by adding.'",
+      "lookFor": "3 4/10, checked with 3 4/10 + 2 3/10 = 5 7/10.",
+      "ifNotYet": "Build 5 7/10 with strips and take away 2 wholes and 3 tenths. Ask 'How many wholes are left? How many tenths?' Do one a day for a week, then ask again.",
+      "standards": ["4.NF.B.3.c"],
+      "milestone": "All checks right on one day, each with a check by adding."
+    },
+    {
+      "id": "g4-m08-l05-c2",
+      "prompt": "Write 5 2/5 - 1 4/5 on paper. Say: 'There aren't enough fifths to take 4 away. What can you do? Find the difference.'",
+      "lookFor": "Trade a whole: 5 2/5 = 4 7/5, and 4 7/5 - 1 4/5 = 3 3/5. Or rename: 27/5 - 9/5 = 18/5 = 3 3/5.",
+      "ifNotYet": "Build 5 2/5 with strips and cut one whole strip into 5 loose fifths. Ask 'How many loose fifths now? Can you take 4 away?' Ask again on a new day with eighths.",
+      "standards": ["4.NF.B.3.c"],
+      "milestone": "All checks right on one day, each with a check by adding."
+    },
+    {
+      "id": "g4-m08-l05-c3",
+      "prompt": "Write 4 - 1 5/8 on paper. Say: 'Find the difference and tell me how you did it.'",
+      "lookFor": "2 3/8. Your child trades a whole (4 = 3 8/8, and 3 8/8 - 1 5/8 = 2 3/8) or counts up from 1 5/8 (3/8 to make 2, then 2 more).",
+      "ifNotYet": "Write 4 as 3 and 8/8 together, using a whole eighths strip. Ask 'Now can you take 5/8 away?' Ask again on a new day with 5 - 2 1/5.",
+      "standards": ["4.NF.B.3.c"],
+      "milestone": "All checks right on one day, each with a check by adding."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m08-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Subtract mixed numbers",
+        "instructions_parent": "Your child solves each problem in the work space, trading a whole for fraction parts when needed, and checks by adding the answer back.",
+        "items": [
+          {"type": "problem", "answer": "none", "text": "3 4/5 - 1 1/5 = ___", "work": 0.55},
+          {"type": "problem", "answer": "none", "text": "Kwame had 5 7/8 yards of rope and used 2 3/8 yards for a tire swing. How much rope is left? 5 7/8 - 2 3/8 = ___", "work": 0.55},
+          {"type": "problem", "answer": "none", "text": "4 9/10 - 4 2/10 = ___", "work": 0.55},
+          {"type": "problem", "answer": "none", "text": "There were 2 1/3 pans of lasagna at the potluck, and 1 2/3 pans got eaten. How much is left? 2 1/3 - 1 2/3 = ___", "work": 0.55},
+          {"type": "problem", "answer": "none", "text": "4 1/6 - 2 5/6 = ___", "work": 0.55},
+          {"type": "problem", "answer": "none", "text": "6 3/8 - 3 7/8 = ___", "work": 0.55},
+          {"type": "problem", "answer": "none", "text": "Nadia made 3 liters of lemonade and has poured 1 1/4 liters. How much is left? 3 - 1 1/4 = ___", "work": 0.55},
+          {"type": "problem", "answer": "none", "text": "A fun run is 6 kilometers long. Farid has run 2 7/10 kilometers. How far is left? 6 - 2 7/10 = ___", "work": 0.55},
+          {"type": "problem", "answer": "none", "text": "5 2/12 - 2 9/12 = ___", "work": 0.55},
+          {"type": "problem", "text": "Teddy says 4 1/5 - 2 3/5 = 2 2/5. Is Teddy right? Explain.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To take 1 3/4 from 3 1/4, trade one whole for 4 fourths. 3 1/4 is the same as 2 5/4. Now take away: 2 5/4 - 1 3/4 = 1 2/4.", "show": [{"text": "3 1/4 = 2 5/4"}, {"text": "2 5/4 - 1 3/4 = 1 2/4"}]},
+      {
+        "type": "choose",
+        "say": "What is 4 5/6 - 1 2/6?",
+        "options": [{"text": "3 3/6"}, {"text": "3 3/0"}, {"text": "5 7/6"}],
+        "answer": 0,
+        "hints": [
+          "Take away the wholes, then take away the sixths.",
+          "4 - 1 wholes, and 5 sixths - 2 sixths. The pieces stay sixths."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Trade one whole for fourths. Which is the same as 3 1/4?",
+        "options": [{"text": "2 1/4"}, {"text": "2 5/4"}, {"text": "3 5/4"}],
+        "answer": 1,
+        "hints": [
+          "One whole is 4 fourths. If you take one whole away from 3, how many wholes are left?",
+          "Add the 4 fourths from the whole to the 1/4 you already had."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 3 1/4 - 1 3/4?",
+        "options": [{"text": "2 2/4"}, {"text": "1 2/4"}, {"text": "1 3/4"}],
+        "answer": 1,
+        "hints": [
+          "There is only 1 fourth. Trade a whole for fourths first. What is 3 1/4 now?",
+          "3 1/4 is 2 5/4. Take away 1 whole and 3 fourths."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the same as 5 written with eighths?",
+        "options": [{"text": "4 8/8"}, {"text": "5 8/8"}, {"text": "4 1/8"}],
+        "answer": 0,
+        "hints": [
+          "Trade one of the 5 wholes for eighths. How many wholes are left?",
+          "One whole is 8 eighths. Which one has one less whole and a full set of eighths?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 5 - 2 3/8?",
+        "options": [{"text": "3 3/8"}, {"text": "2 5/8"}, {"text": "3 5/8"}],
+        "answer": 1,
+        "hints": [
+          "Write 5 as 4 8/8 first.",
+          "Take away 2 wholes and 3 eighths from 4 8/8."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Rename as fifths: 3 2/5 is 17/5 and 1 4/5 is 9/5. What is 17/5 - 9/5?",
+        "options": [{"text": "8/5"}, {"text": "8/0"}, {"text": "26/5"}],
+        "answer": 0,
+        "hints": [
+          "Start with 17 fifths and take away 9 fifths.",
+          "The pieces stay fifths. How many fifths are left?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Max says 4 2/6 - 1 5/6 = 2 3/6. Which addition checks Max's answer?",
+        "options": [{"text": "2 3/6 + 1 5/6"}, {"text": "4 2/6 + 1 5/6"}, {"text": "2 3/6 + 4 2/6"}],
+        "answer": 0,
+        "hints": [
+          "To check a subtraction, add the answer to the number you took away.",
+          "The answer is 2 3/6 and the part taken away is 1 5/6."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You subtracted mixed numbers and traded wholes for pieces.",
+        "offscreen": "Fill a cup with 2 1/4 cups of rice using a 1/4 cup scoop. Scoop out 3/4 cup. How much is left? Check by measuring."
+      }
+    ]
+  }
+}

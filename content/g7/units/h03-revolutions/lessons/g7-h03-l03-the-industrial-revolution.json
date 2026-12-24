@@ -1,0 +1,118 @@
+{
+  "id": "g7-h03-l03",
+  "order": 3,
+  "title": "The Industrial Revolution",
+  "strand": "history",
+  "domain": "Economics",
+  "standards": ["D2.Eco.13.6-8", "D2.Eco.1.6-8"],
+  "objective": "Your child runs a paper notebook factory three ways and measures productivity, then uses mill workers' accounts and wage data to explain how rising output can raise living standards and how people's choices decide who gains.",
+  "objectiveChild": "I can explain how making more in less time can raise living standards, and how one choice affects workers, owners and a town.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "40 sheets of scrap paper, cut in half",
+    "A stapler, a ruler and pencils",
+    "A timer",
+    "30 coins and two dice",
+    "One helper, if you can find one"
+  ],
+  "vocabulary": [
+    { "word": "Industrial Revolution", "meaning": "The change from making goods by hand to making them with machines in factories." },
+    { "word": "productivity", "meaning": "How much each worker makes in a certain time." },
+    { "word": "standard of living", "meaning": "How well people can live: food, housing, health, goods and free time." },
+    { "word": "real wage", "meaning": "What your pay can buy." },
+    { "word": "strike", "meaning": "When workers stop work together to ask for a change." }
+  ],
+  "prerequisites": ["g7-h02-l01", "g7-h02-l04"],
+  "checks": [
+    {
+      "id": "g7-h03-l03-c1",
+      "prompt": "Say: 'A country's farmers grow three times as much food with the same number of people as they did long ago. How could that raise the standard of living for people who have never been on a farm?'",
+      "lookFor": "More food for the same work makes food cheaper and frees people to do other jobs, so everyone can have more goods, services or free time.",
+      "ifNotYet": "Go back to the notebook graph. Ask 'If two people can make what four made, what can the other two do now?'",
+      "standards": ["D2.Eco.13.6-8"],
+      "milestone": "Explains why living standards rise as productivity improves."
+    },
+    {
+      "id": "g7-h03-l03-c2",
+      "prompt": "Say: 'A mill owner in 1836 decides to raise the rent that workers pay for their rooms. Who feels it, and how? Think of the workers, the business and the town.'",
+      "lookFor": "Workers can buy less and may strike; the owner gains at first but loses work or good workers; shops and families in the town have less money coming in.",
+      "ifNotYet": "Put three names in a triangle: worker, owner, town. Draw an arrow for each effect and talk about one arrow at a time.",
+      "standards": ["D2.Eco.1.6-8"],
+      "milestone": "Explains how an economic decision affects individuals, businesses and society."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-h03-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The Industrial Revolution",
+        "instructions_parent": "Clear the notebooks and the graph away first. In 3, let your child show each step. In 8, look for effects on all three groups.",
+        "items": [
+          { "type": "problem", "text": "What was the Industrial Revolution, and where did it begin?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What does *productivity* mean?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Four workers make 48 toys in 2 hours. With a new tool, the same four make 72 toys in 2 hours. How many toys per worker per hour is that, before and after? By what percent did it rise?", "answer": "space", "space": 1.4 },
+          { "type": "problem", "text": "Explain how higher productivity can raise a country's standard of living.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Between 1780 and 1840, output per British worker rose about 46 percent, and real wages about 12 percent. What does that tell you?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a flow chart that starts \"One spinner can make far more thread\" and shows at least two people or groups who gain and one who is harmed.", "answer": "space", "space": 2.4 },
+          { "type": "problem", "text": "How did the law of 1833 change life for some children and for some mill owners?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A café buys a machine that makes drinks twice as fast. Describe two different choices the owner could make, and how each would affect workers, customers and the café.", "answer": "lines", "lines": 5 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "The same worker, with a better tool, makes twice as much in an hour. Where could the extra go?", "show": [{ "text": "lower prices" }, { "text": "higher pay" }, { "text": "profit" }] },
+      {
+        "type": "choose",
+        "say": "Three workers make 30 baskets in 2 hours. How many is that per worker per hour?",
+        "options": [{ "text": "5" }, { "text": "10" }, { "text": "15" }],
+        "answer": 0,
+        "hints": ["First find how many worker-hours there were.", "3 workers for 2 hours is 6 worker-hours. Now divide 30 by 6."]
+      },
+      {
+        "type": "sort",
+        "say": "Which of these raise productivity?",
+        "bins": [{ "text": "More per hour" }, { "text": "Just more hours" }],
+        "items": [
+          { "text": "a machine that spins many threads at once", "bin": 0 },
+          { "text": "staying two hours later", "bin": 1 },
+          { "text": "dividing the work into steps", "bin": 0 },
+          { "text": "working on Sunday too", "bin": 1 }
+        ],
+        "hints": ["Does each hour make more, or are there only more hours?", "A longer day gives more in total. Does each hour change?"]
+      },
+      {
+        "type": "choose",
+        "say": "Why can higher productivity raise the standard of living?",
+        "options": [{ "text": "Everyone has to work longer" }, { "text": "Things become harder to find" }, { "text": "More is made with the same work, so people can have more" }],
+        "answer": 2,
+        "hints": ["If one hour makes two shirts, what may happen to the price of a shirt?", "Think of the notebooks. What could you do with the extra?"]
+      },
+      {
+        "type": "choose",
+        "say": "From 1780 to 1840 output per worker rose 46 percent and real wages only 12 percent. What is the best reading?",
+        "options": [{ "text": "Workers got all of the gain" }, { "text": "Workers made much more but got little of the gain" }, { "text": "Workers made less" }],
+        "answer": 1,
+        "hints": ["Compare the two numbers. Which grew faster?", "If you made 46 percent more and your pay could buy 12 percent more, who got the rest?"]
+      },
+      {
+        "type": "order",
+        "say": "Put Harriet's story in order.",
+        "items": [{ "text": "She starts work at ten" }, { "text": "The company makes workers pay more for room and board" }, { "text": "She leads her room out on strike" }, { "text": "Her mother loses her job" }],
+        "hints": ["What made the workers angry?", "Her mother was punished for what Harriet had done. So which came first?"]
+      },
+      {
+        "type": "place",
+        "say": "Who feels it, and how? Match each decision with its effect.",
+        "items": [{ "text": "The owner cuts pay" }, { "text": "Parliament bars children under nine" }, { "text": "The mill lowers its cloth price" }],
+        "spots": [{ "text": "families can buy more clothes" }, { "text": "workers can buy less" }, { "text": "owners need older workers" }],
+        "answer": [1, 2, 0],
+        "hints": ["Follow the money for each one. Who has more, and who has less?", "Which decision is about age? Which one is about what you pay in a shop?"]
+      },
+      { "type": "done", "say": "You can explain how making more can help people, and why it doesn't always reach them.", "offscreen": "Time one chore two ways. What will you do with the minutes you save?" }
+    ]
+  }
+}

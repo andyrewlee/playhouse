@@ -1,0 +1,180 @@
+{
+  "id": "g8-w03-l04",
+  "order": 4,
+  "title": "Judging arguments and spotting irrelevant evidence",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.8.9.b", "SL.8.3"],
+  "objective": "Your child lays out the argument in an essay, from its main claim to each specific claim and its evidence, and writes an evaluation of it: is the reasoning sound, is the evidence relevant and sufficient, and where has the writer brought in evidence that is true but beside the point? By ear, they lay out a speaker's argument and judge it the same way, catching irrelevant evidence as they listen.",
+  "objectiveChild": "I can lay out an argument, judge whether its reasoning is sound and its evidence relevant and sufficient, and catch irrelevant evidence, in writing and by ear.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The essay Oakdale Needs a Tool Library in this lesson, copied or printed in large type",
+    "The speech Keep E-Bikes Off the River Trail in this lesson, for you to read aloud",
+    "About 20 index cards",
+    "An index card listing four reasoning checks",
+    "A red pen",
+    "Lined paper",
+    "A pencil",
+    "A timer",
+    "A short opinion piece, editorial or recorded speech from a newspaper, news site or public meeting, two printed copies if you can"
+  ],
+  "vocabulary": [
+    {"word": "delineate", "meaning": "To lay out the parts of an argument clearly: the main claim, each specific claim and the support under it."},
+    {"word": "sound reasoning", "meaning": "Thinking that really leads from the evidence to the claim, with no leap or trick."},
+    {"word": "relevant evidence", "meaning": "Evidence that actually supports the specific claim it is under, not just something on the same general topic."},
+    {"word": "irrelevant evidence", "meaning": "A fact that may be true and interesting but does not prove the claim; writers sometimes slip it in to make an argument look stronger."},
+    {"word": "sufficient", "meaning": "Enough evidence, of good enough quality, to convince a careful person who starts out disagreeing."},
+    {"word": "hasty generalization", "meaning": "Jumping from one or two examples to a claim about a whole group."},
+    {"word": "rate", "meaning": "A count compared with how many chances there were, such as collisions per 1,000 riders; a raw count alone can mislead."}
+  ],
+  "prerequisites": ["g8-w03-l03", "g7-w03-l04"],
+  "checks": [
+    {
+      "id": "g8-w03-l04-c1",
+      "prompt": "Say: 'Write a paragraph that lays out and evaluates Priya's argument in Oakdale Needs a Tool Library. Name the claim and each reason, judge whether the reasoning is sound and the evidence relevant and sufficient, and point out any evidence that is irrelevant.'",
+      "lookFor": "The claim (the Oakdale library should lend tools); the demand reason judged strongest (268 of 412 card holders, about 65 percent, plus Millbrook's 3,100 loans in its first year); the drill statistic judged insufficient (13 minutes is unsourced, from a poster, and too neat to trust without checking); the 3.3 million year old stone tools named as true but irrelevant; the director's support judged relevant; the answer to the objection judged relevant but from one town (97 percent returned on time); and the throwaway town ending named as a slippery slope; with 'because' after each judgment and an overall evaluation.",
+      "ifNotYet": "Fill in the argument map together first. Under each reason, ask three questions in order: 'Does this evidence prove this reason, or is it just on the same topic? Is there enough? Does the reasoning lead to the claim without a leap?' Write one sentence per reason from the answers.",
+      "standards": ["W.8.9.b"],
+      "milestone": "Delineates and evaluates an argument in a nonfiction text in writing, judging soundness, relevance and sufficiency, and recognizing irrelevant evidence."
+    },
+    {
+      "id": "g8-w03-l04-c2",
+      "prompt": "Read Keep E-Bikes Off the River Trail aloud once, without showing it. Your child may jot short notes. Ask: 'What is Marcus's main claim? Lay out his specific claims. For each one, is the reasoning sound, is the evidence relevant and sufficient, and did he bring in anything irrelevant?'",
+      "lookFor": "The main claim (ban e-bikes from the river trail); speed on a narrow shared trail judged relevant and sound; 9 of 14 collisions judged relevant but not sufficient without knowing how many riders use e-bikes (a count, not a rate); lithium mining named as irrelevant to trail safety; the grandfather story named as a hasty generalization about all teenage riders; and 'everyone knows' named as no evidence at all.",
+      "ifNotYet": "Read the speech again one claim at a time, pausing after each. Ask 'What did he claim? What did he give to prove it? Is it about trail safety?' and write each claim on a card. Then play Claim court this week.",
+      "standards": ["SL.8.3"],
+      "milestone": "Delineates a speaker's argument and claims by ear, evaluating reasoning and evidence and recognizing irrelevant evidence."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-w03-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Judging arguments and spotting irrelevant evidence",
+        "instructions_parent": "Reread Priya's essay together. Read the speech aloud again for items 5 to 7, without showing it; only the essay is printed here. For item 8, have a short opinion piece or recorded speech ready; the argument map goes in the work space.",
+        "items": [
+          {"type": "passage", "numbered": true, "part": "Oakdale Needs a Tool Library (an opinion essay by Priya, grade 8, from the Oakdale Middle School newspaper, written for this lesson)"},
+          {"type": "problem", "text": "Main claim, specific claim or evidence?\n(a) ______________ \"A tool library would save families money.\"\n(b) ______________ \"268 of the 412 card holders said they would borrow a tool.\"\n(c) ______________ \"The Oakdale Public Library should start a tool library.\"", "answer": "none"},
+          {"type": "problem", "text": "Nadia, who sits on the library board, wants one number before the vote. What percent of the surveyed card holders said they would borrow a tool? Round to the nearest whole percent. Why is \"said they would\" weaker than \"did\"?", "answer": "lines", "lines": 3, "work": 0.6},
+          {"type": "problem", "text": "Explain why the stone tools paragraph is irrelevant, even though it is true.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Hamid, the school paper's editor, sends the essay back to Priya. Rewrite Priya's money paragraph so its evidence is sufficient. What kind of source would you look for?", "answer": "lines", "lines": 5},
+          {"type": "problem", "text": "(By ear) What is Marcus's main claim? List his specific claims.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "(By ear) Which of Marcus's points is irrelevant? Which is a hasty generalization? Explain each.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Council member Tanaka asks the parks department for one more fact. Suppose it found that 2 out of every 10 riders on the trail were on e-bikes. Would Marcus's 9 of 14 collisions be stronger or weaker evidence? What if 7 out of every 10 riders were on e-bikes?", "answer": "lines", "lines": 4, "work": 0.6},
+          {"type": "problem", "text": "Read a short opinion piece or listen to a recorded speech. Make an argument map, then write a paragraph that lays out and evaluates the argument, naming any irrelevant evidence.", "answer": "lines", "lines": 5, "work": 2.2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "parentIntro": "Read Oakdale Needs a Tool Library together, and read Keep E-Bikes Off the River Trail aloud, before this game. Your child finds Priya's claim, sorts evidence into relevant and irrelevant, judges the drill statistic, sorts reasoning into sound and flawed, decides what Marcus's collision count is missing and picks a sentence that evaluates rather than lists.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Lay out the argument: claim, specific claims, evidence. Then judge it. Is the reasoning sound? Is the evidence relevant and sufficient? Is anything true but beside the point?",
+        "show": {"text": "Claim. Support. Sound? Relevant? Sufficient? Irrelevant?"}
+      },
+      {
+        "type": "choose",
+        "say": "What is Priya's main claim?",
+        "options": [
+          {"text": "The oldest stone tools are about 3.3 million years old."},
+          {"text": "Millbrook's tool library lent 3,100 tools in its first year."},
+          {"text": "The Oakdale Public Library should start a tool library that lends tools to card holders."}
+        ],
+        "answer": 2,
+        "hints": [
+          "The main claim is what the whole essay is trying to get the reader to do.",
+          "Two choices are pieces of evidence from inside the essay. What does Priya ask the library to do?"
+        ],
+        "praise": "Yes. Every reason in the essay is supposed to hold up that claim."
+      },
+      {
+        "type": "sort",
+        "say": "Sort each piece of evidence from the essay and the speech: relevant to its claim, or irrelevant?",
+        "bins": [{"text": "Relevant"}, {"text": "Irrelevant"}],
+        "items": [
+          {"text": "268 of 412 card holders said they would borrow a tool at least once a year.", "bin": 0},
+          {"text": "The oldest stone tools ever found are about 3.3 million years old.", "bin": 1},
+          {"text": "Millbrook says 97 percent of its tools came back on time.", "bin": 0},
+          {"text": "E-bikes can reach 20 miles an hour on a trail 8 feet wide.", "bin": 0},
+          {"text": "Lithium for e-bike batteries is mined in ways that can harm the land.", "bin": 1},
+          {"text": "The library director offered a corner of the basement for the tools.", "bin": 0}
+        ],
+        "hints": [
+          "Ask of each one: does it actually prove the specific claim it supports, or is it only about the same general topic?",
+          "Ancient stone tools say nothing about whether Oakdale should lend tools now. Lithium mining says nothing about whether e-bikes are safe on this trail."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Priya says the average drill is used for only 13 minutes in its whole life. How strong is that evidence?",
+        "options": [
+          {"text": "Very strong, because it is a number."},
+          {"text": "Weak: she saw it on a poster, gives no source, and nobody could easily measure it, so a careful reader would need to check it before trusting it."},
+          {"text": "Irrelevant, because drills are not tools."}
+        ],
+        "answer": 1,
+        "hints": [
+          "A number is only as good as its source. Who measured it, and how?",
+          "Drills are tools, so it is on topic. But where did the number come from, and how could anyone know it?"
+        ],
+        "praise": "Right. It is relevant, but a number with no source isn't sufficient evidence."
+      },
+      {
+        "type": "sort",
+        "say": "Sort each piece of reasoning: sound, or flawed?",
+        "bins": [{"text": "Sound reasoning"}, {"text": "Flawed reasoning"}],
+        "items": [
+          {"text": "Most card holders surveyed said they would borrow tools, so a tool library would get used.", "bin": 0},
+          {"text": "My grandfather was nearly hit by a teenager on an e-bike, so teenagers on e-bikes are reckless.", "bin": 1},
+          {"text": "Without a tool library, Oakdale will become a throwaway town with overflowing landfills.", "bin": 1},
+          {"text": "Fast bikes on a narrow trail crowded with walkers raise the chance of collisions.", "bin": 0},
+          {"text": "Everyone knows e-bike riders don't care about anyone else.", "bin": 1}
+        ],
+        "hints": [
+          "Check each one: does one example stand for a whole group? Is there a chain of disasters with no evidence? Is everyone knows standing in for proof?",
+          "A survey of many people and the link between speed, a narrow trail and collisions really lead to their conclusions. The other three leap."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Marcus says 9 of the 14 collisions on the trail last summer involved e-bikes. What would you most need to know before calling that evidence sufficient?",
+        "options": [
+          {"text": "What share of all trail riders were on e-bikes, so you can tell whether they had more collisions than you'd expect."},
+          {"text": "What color the e-bikes were."},
+          {"text": "Nothing. A count always proves the claim."}
+        ],
+        "answer": 0,
+        "hints": [
+          "A count only means something when you compare it with how many chances there were.",
+          "If almost everyone on the trail rode an e-bike, would 9 of 14 be surprising? What if very few did?"
+        ],
+        "praise": "Yes. You need a rate, not just a count, to know whether e-bikes are really riskier."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence evaluates Marcus's argument instead of just listing it?",
+        "options": [
+          {"text": "Marcus talks about e-bikes, lithium and his grandfather."},
+          {"text": "Marcus's point about lithium mining is irrelevant, because the harm of mining has nothing to do with whether e-bikes are safe on the river trail."},
+          {"text": "Marcus wants to ban e-bikes from the trail."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Evaluating means judging a part of the argument and saying because.",
+          "Two choices describe the speech without judging it. Which one names a problem and explains it?"
+        ],
+        "praise": "Exactly. It names irrelevant evidence and explains why it doesn't belong."
+      },
+      {
+        "type": "done",
+        "say": "You laid out and judged two arguments and caught evidence that didn't belong!",
+        "offscreen": "Next time you hear an ad or a speech, tell a grown-up one piece of evidence and whether it is really relevant."
+      }
+    ]
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "id": "g6-l02-l01",
+  "order": 1,
+  "title": "Context clues in sentences and paragraphs",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.6.4.a"],
+  "objective": "Your child uses context to work out a word or phrase they don't know. They read for the overall meaning of the whole sentence and the sentences around it, not just the words next door, and they use the word's position and job in the sentence (is it naming something, showing an action, or describing?) as a clue. They also choose the right meaning of a word that has several, based on how it is used.",
+  "objectiveChild": "I can use the meaning of a sentence or paragraph, and a word's job in the sentence, to work out what the word means.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Index cards",
+    "Small sticky notes",
+    "Three highlighters in different colors",
+    "Paper and a pencil",
+    "Paper strips",
+    "A chapter book your child is reading",
+    "A newspaper or magazine",
+    "A timer"
+  ],
+  "vocabulary": [
+    {"word": "context", "meaning": "The words, sentences and situation around a word, which help show what it means."},
+    {"word": "overall meaning", "meaning": "What a whole sentence or paragraph is mostly saying, taken together."},
+    {"word": "function", "meaning": "The job a word does in a sentence, such as naming a thing (noun), showing an action (verb) or describing (adjective or adverb)."},
+    {"word": "part of speech", "meaning": "The kind of word something is because of its job: noun, verb, adjective, adverb and so on."},
+    {"word": "multiple-meaning word", "meaning": "A word with more than one meaning, such as bail or table; the context shows which meaning fits."},
+    {"word": "meticulous", "meaning": "Very careful about every small detail."}
+  ],
+  "prerequisites": ["g5-l02-l01", "g5-l02-l07"],
+  "checks": [
+    {
+      "id": "g6-l02-l01-c1",
+      "prompt": "Say: 'The old lighthouse keeper was meticulous. Every brass knob was polished, every log entry was written in neat print, and the lamp was cleaned at exactly six o'clock each evening. What does meticulous mean? Which sentences gave you the clue?'",
+      "lookFor": "Very careful about every small detail. Your child points to the second sentence, with its three examples of careful work, and explains that together they show the overall meaning.",
+      "ifNotYet": "Ask, 'What did the keeper do with the knobs? The log? The lamp? What do all three have in common?' Then try two more short paragraphs where the clue is in the next sentence.",
+      "standards": ["L.6.4.a"],
+      "milestone": "Secure: a fitting meaning and the clue sentences named, with no hint."
+    },
+    {
+      "id": "g6-l02-l01-c2",
+      "prompt": "Say: 'The jury will deliberate for as long as it takes to reach a fair decision. What part of speech is deliberate here, and how do you know? What does it mean?'",
+      "lookFor": "A verb, because it comes right after will and tells what the jury will do. It means to think carefully and talk something over before deciding. A bonus is noticing that deliberate can also be an adjective (a deliberate choice, meaning on purpose).",
+      "ifNotYet": "Cover deliberate and ask, 'The jury will blank. What kind of word fits after will: a thing, an action or a describing word?' Then play the nonsense word game from Day 1 for a few minutes.",
+      "standards": ["L.6.4.a"],
+      "milestone": "Secure: verb named with a reason from its position, and a fitting meaning, with no hint."
+    },
+    {
+      "id": "g6-l02-l01-c3",
+      "prompt": "Say: 'The cut on Omar's knee was only superficial, so the nurse cleaned it and put on a bandage instead of sending him for stitches. What does superficial mean here? How does the rest of the sentence help?'",
+      "lookFor": "On the surface only, not deep. The cut needed just a bandage instead of stitches, so it can't have been deep.",
+      "ifNotYet": "Ask, 'What kind of cut needs stitches? What kind needs only a bandage? So what kind was Omar's?' Then try one more sentence where the effect gives the clue.",
+      "standards": ["L.6.4.a"],
+      "milestone": "Secure: the meaning, with the bandage-not-stitches clue explained, with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-l02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Context clues in sentences and paragraphs",
+        "instructions_parent": "Read each item aloud with your child. For each one, your child writes the meaning and where the clue was: the overall meaning of the paragraph, or the word's job.",
+        "items": [
+          {"type": "problem", "text": "The cafeteria was in pandemonium. Trays crashed to the floor, kids shouted over each other, and a runaway hamster raced under the tables. What does pandemonium mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Amara's grandfather is frugal. He fixes old shoes instead of buying new ones, saves bread bags, and turns off every light he isn't using. What does frugal mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The engineers will reinforce the old bridge with steel beams. What part of speech is reinforce, how do you know, and what does it mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The tree frog was camouflaged so well against the bark that Tomasz stared at the trunk for a full minute before he spotted it. What does camouflaged mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The storm left the town desolate. The streets were empty, the shops were boarded up, and the only sound was the wind. What does desolate mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Jaylen tried to bait his little sister into an argument, but she just smiled and kept reading. What does bait mean here, and what else can bait mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The quorbish snarf grindled slowly over the plimp. For each made-up word, say its job.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Coach Okafor praised the team's tenacity. Even when they were down by ten points with two minutes left, nobody gave up, and they kept running hard to the final whistle. What does tenacity mean?", "answer": "lines", "lines": 2},
+          {"type": "write", "text": "Write a short paragraph of two or three sentences that gives a clue for the word gregarious (friendly and liking to be with other people) without using the word friendly.", "lines": 4},
+          {"type": "problem", "text": "Find a new word in your own book where the clue is in a nearby sentence. Copy the sentences, underline the clue and write your guess.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Context clues can be anywhere: in the same sentence, in the next sentence, or in the word's job. Ask what the whole passage is saying, and what job the word is doing.", "show": {"text": "Overall meaning: what is the whole sentence or paragraph saying? Function: is the word naming, acting or describing?"}},
+      {
+        "type": "choose",
+        "say": "Mrs. Ortiz's garden had been parched all August. The soil cracked, the leaves curled, and the tomatoes shriveled on the vine. When rain finally came, the plants seemed to sigh with relief. What does parched mean?",
+        "options": [{"text": "very dry"}, {"text": "flooded"}, {"text": "shady and cool"}],
+        "answer": 0,
+        "hints": ["The clue isn't in the first sentence. Read the second one. What happened to the soil and the leaves?", "Cracked soil, curled leaves, and relief when it finally rained. What had the garden been missing?"],
+        "praise": "Yes. You used the whole paragraph, not just one sentence."
+      },
+      {
+        "type": "choose",
+        "say": "The tired hikers trudged up the muddy hill. What job does trudged do in this sentence?",
+        "options": [{"text": "It names a thing."}, {"text": "It shows what the hikers did."}, {"text": "It describes the hill."}],
+        "answer": 1,
+        "hints": ["Who is the sentence about? Now find the word that tells what they did.", "Trudged comes right after the hikers and ends in -ed, like walked. What kind of word is that?"],
+        "praise": "Right. Trudged is a verb: a slow, heavy kind of walking."
+      },
+      {
+        "type": "sort",
+        "say": "These made-up words have no meaning, but their position shows their job. Sort each one.",
+        "bins": [{"text": "Names a thing (noun)"}, {"text": "Shows an action (verb)"}, {"text": "Describes a noun (adjective)"}],
+        "items": [
+          {"text": "glimp: The glimp rolled under the couch.", "bin": 0},
+          {"text": "vorp: A tiny vorp sat on the windowsill.", "bin": 0},
+          {"text": "splonk: My brother will splonk the dishes after dinner.", "bin": 1},
+          {"text": "flurch: Please don't flurch the paint before it dries.", "bin": 1},
+          {"text": "drindy: We tiptoed across the drindy floor.", "bin": 2},
+          {"text": "quirble: The quirble kitten hid behind the curtain.", "bin": 2}
+        ],
+        "hints": ["Look at the word just before the made-up word. After the or a, a word often names a thing. After will or don't, it is usually an action.", "If the made-up word sits between the and a real thing, like floor or kitten, it is describing that thing."],
+        "praise": "Great sorting. You read a word's job from where it sits."
+      },
+      {
+        "type": "choose",
+        "say": "Water poured through a crack in the old rowboat, so the crew had to bail fast to keep it from sinking. What does bail mean here?",
+        "options": [{"text": "money paid so someone can leave jail before a trial"}, {"text": "scoop water out with a bucket or can"}, {"text": "give up on a plan at the last minute"}],
+        "answer": 1,
+        "hints": ["All three are real meanings of bail. What is the problem in this sentence?", "Water is coming into the boat and they want it not to sink. Which meaning solves that problem?"],
+        "praise": "Yes. The situation picks the meaning of a word that has several."
+      },
+      {
+        "type": "choose",
+        "say": "At first the new student seemed aloof. She sat alone at lunch, didn't answer when people said hello, and kept her eyes on her book. Later we learned she was just nervous and missed her old school. What did aloof seem to mean?",
+        "options": [{"text": "cool and distant, keeping away from others"}, {"text": "loud and full of jokes"}, {"text": "sick and tired"}],
+        "answer": 0,
+        "hints": ["Read the second sentence. What did the student do at lunch and when people said hello?", "Sitting alone and not answering hello. How would that look to the other students?"],
+        "praise": "Right. The paragraph's examples showed what aloof looks like."
+      },
+      {
+        "type": "choose",
+        "say": "Eight hours of sleep can bolster your memory before a big test. Which clue best shows that bolster is a verb?",
+        "options": [{"text": "It ends in -er, like teacher."}, {"text": "It comes right after can and tells what sleep does."}, {"text": "It is near the start of the sentence."}],
+        "answer": 1,
+        "hints": ["Ask what the sleep does. Which word answers that?", "Words after can, will and should are usually actions. Does that fit bolster?"],
+        "praise": "Yes. Its position after can shows it is an action. Bolster means to make stronger."
+      },
+      {
+        "type": "choose",
+        "say": "Our class decided to table the plan for a class pet until after the winter break. What does table mean here?",
+        "options": [{"text": "a piece of furniture with legs"}, {"text": "a chart of numbers in rows and columns"}, {"text": "put off talking about something until later"}],
+        "answer": 2,
+        "hints": ["Here table comes after to. Is it naming a thing or showing an action?", "The class waited until after the break. Which meaning is an action that fits that?"],
+        "praise": "Right. Its job as a verb ruled out the noun meanings."
+      },
+      {"type": "done", "say": "You used whole paragraphs and word jobs to unlock new words!", "offscreen": "In your next read-aloud, stop at one new word. Your child reads the sentence before and after, says what job the word does, and gives a meaning."}
+    ]
+  }
+}

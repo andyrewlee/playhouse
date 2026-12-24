@@ -1,0 +1,154 @@
+{
+  "id": "g7-m10-l07",
+  "order": 7,
+  "title": "Designing and running a simulation",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.SP.C.8.c", "MP5"],
+  "objective": "Your child designs and uses a simulation to estimate the probability of a compound event that is hard to count: they choose a chance tool with the same probabilities as the real situation (a coin, a number cube or random digits), decide what one trial is and what counts as a success, run many trials and find the relative frequency. For example, if a treasure chest in a video game holds a golden sword 20% of the time, the digits 0 and 1 can stand for a sword, and 5 digits are one trial of opening 5 chests.",
+  "objectiveChild": "I can design a simulation with coins, number cubes or random digits and use it to estimate the probability of a compound event.",
+  "durationMin": 45,
+  "sessions": 2,
+  "materials": [
+    "Index cards cut into 10 slips, numbered 0 to 9",
+    "A paper bag",
+    "A number cube",
+    "A coin",
+    "A calculator",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "simulation", "meaning": "An experiment with a chance tool that acts out a real situation, so you can estimate a probability without doing the real thing."},
+    {"word": "random digits", "meaning": "Digits from 0 to 9 picked so that each one is equally likely every time, such as slips drawn from a bag and put back."},
+    {"word": "trial", "meaning": "One full run of the simulation, from start to finish, for one result."},
+    {"word": "success", "meaning": "A trial in which the event you care about happens. It doesn't have to be a good thing."},
+    {"word": "with replacement", "meaning": "Putting the slip back in the bag after each draw, so the chances stay the same every time."}
+  ],
+  "prerequisites": ["g7-m10-l06", "g7-m10-l03"],
+  "checks": [
+    {
+      "id": "g7-m10-l07-c1",
+      "prompt": "Say: 'Each cereal box has one of 6 different toys, all equally likely, and one of them is a dinosaur. Design a simulation with a number cube to estimate the chance that 3 boxes have at least one dinosaur. What is one trial, and what counts as a success?'",
+      "lookFor": "Let 6 stand for the dinosaur (any one face works). One trial is 3 rolls, one for each box. A success is a trial with at least one 6. Run many trials and divide the successes by the trials. (The exact answer is 91/216, about 0.42, so a good simulation gives something near that.)",
+      "ifNotYet": "Talk through the real situation first: 'What's the chance one box has the dinosaur? What tool has a 1 in 6 chance?' Then act out one trial together with the cube, saying 'box 1, box 2, box 3'. Design one simulation a day for a week.",
+      "standards": ["7.SP.C.8.c"],
+      "milestone": "All checks right on one day, with the trial and the success named clearly."
+    },
+    {
+      "id": "g7-m10-l07-c2",
+      "prompt": "Say: '40% of blood donors have type A blood. We use random digits, and 0, 1, 2 and 3 mean type A. One trial reads digits until the first 0 to 3. Here are 10 trials, with a slash between trials: 7 2 / 1 / 5 8 9 0 / 4 3 / 6 6 7 4 9 2 / 0 / 8 1 / 9 5 3 / 2 / 7 4 8 5 1. Estimate the probability that at least 4 donors are needed to find one with type A.'",
+      "lookFor": "The trials need 2, 1, 4, 2, 6, 1, 2, 3, 1 and 5 donors. Three trials (5 8 9 0, then 6 6 7 4 9 2, then 7 4 8 5 1) need at least 4, so the estimate is 3/10 = 0.3. Your child says that 10 trials is too few for a trustworthy estimate.",
+      "ifNotYet": "Go through one trial digit by digit: 'Is 5 type A? Is 8? Is 9? Is 0?' and count donors on your fingers. Then do the next trial together. Act out a few trials a day for a week with the digit slips.",
+      "standards": ["7.SP.C.8.c"],
+      "milestone": "All checks right on one day, with the trial and the success named clearly."
+    },
+    {
+      "id": "g7-m10-l07-c3",
+      "prompt": "Say: 'A player makes 70% of free throws. Design a simulation with random digits to estimate the chance they make both of their next 2 free throws. Then tell me why you'd want 100 trials instead of 10.'",
+      "lookFor": "Let 7 of the 10 digits stand for a make, such as 0 to 6, and 7, 8 and 9 for a miss. One trial is 2 digits. A success is when both digits are 0 to 6. More trials give a relative frequency closer to the true chance. (The exact answer is 0.49.)",
+      "ifNotYet": "Ask 'What part of the digits should be makes? How many digits is that?' Write the 10 digits and circle the makes. Then act out a trial: 'First shot, second shot.' Ask again in a few days.",
+      "standards": ["7.SP.C.8.c", "MP5"],
+      "milestone": "All checks right on one day, with the trial and the success named clearly."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m10-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Designing and running a simulation",
+        "instructions_parent": "For every design, your child names the tool, one trial and a success. For problems 4 to 7, they mark each trial that counts as a success, then write the estimate as a fraction and a decimal in the box.",
+        "items": [
+          {"type": "problem", "text": "A soccer player scores on half of their penalty kicks. Which chance tool could simulate one kick?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "An event has a 1/6 chance each time. Which chance tool could simulate it?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "An event has a 30% chance each time. Using random digits 0 to 9, which digits could stand for the event?", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "A blood bank needs one donor with type A blood, and 40% of donors have it. Digits 0 to 3 mean type A, and a trial reads digits until the first 0 to 3. Here are 10 trials, with a slash between trials: 7 2 / 1 / 5 8 9 0 / 4 3 / 6 6 7 4 9 2 / 0 / 8 1 / 9 5 3 / 2 / 7 4 8 5 1. Estimate the probability that at least 4 donors are needed.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Marisol makes 70% of free throws. Digits 0 to 6 mean a make. Each trial is 2 digits. Here are 10 trials: 3 5 / 8 1 / 0 6 / 9 2 / 4 7 / 2 3 / 5 8 / 6 4 / 7 0 / 1 9. Estimate the probability that Marisol makes both shots.", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "You guess on a 4-question true-or-false quiz. A coin flip stands for each question, and heads means right. Here are 8 trials: HHTH, TTHT, HHHH, THTT, HTHT, TTTT, HHTT, THHH. Estimate the probability of getting at least 3 right.", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Each cereal box has 1 of 6 toys, all equally likely, and a 6 on a number cube stands for the dinosaur toy. One trial is 3 rolls, for 3 boxes. Here are 6 trials: 2 5 6 / 1 3 4 / 6 6 2 / 4 4 1 / 5 2 3 / 3 6 5. Estimate the probability of at least one dinosaur in 3 boxes.", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "The exact answer to problem 4 is 0.216, and the exact answer to problem 5 is 0.49. Why are the simulation estimates different from these? What would you do to get closer?", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A simulation uses a chance tool with the same probabilities as the real situation. Decide what one trial is and what counts as a success, run many trials, and divide the successes by the trials.", "show": [{"text": "70% chance: digits 0 to 6"}, {"text": "1/2 chance: a coin"}, {"text": "1/6 chance: a number cube"}]},
+      {
+        "type": "choose",
+        "say": "A player makes 70% of free throws. Using random digits 0 to 9, which plan acts out one shot?",
+        "options": [{"text": "0 to 7 means a make; 8 and 9 mean a miss"}, {"text": "0 to 6 means a miss; 7, 8 and 9 mean a make"}, {"text": "0 to 6 means a make; 7, 8 and 9 mean a miss"}],
+        "answer": 2,
+        "hints": [
+          "What part of all the digits should stand for a make? How many digits is that?",
+          "Count the digits in each plan that mean a make. Which plan has 7 of the 10?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You guess on a true-or-false question. Which tool simulates whether your guess is right?",
+        "options": [{"text": "Roll a number cube: 6 means right"}, {"text": "Flip a coin: heads means right"}, {"text": "Spin a spinner with 3 equal parts: one part means right"}],
+        "answer": 1,
+        "hints": [
+          "What is the chance of guessing right on a true-or-false question?",
+          "Which tool gives a success with that same chance?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "40% of donors have type A blood. Digits 0 to 3 mean type A. One trial reads digits until the first 0 to 3. The trial is 8, 5, 1. How many donors were needed?",
+        "options": [{"text": "3"}, {"text": "1"}, {"text": "2"}],
+        "answer": 0,
+        "hints": [
+          "Each digit stands for one donor. Is 8 type A? Is 5?",
+          "Count every digit you read, up to and including the first type A digit."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Digits 0 to 3 mean type A. Which trials needed at least 4 donors?",
+        "bins": [{"text": "At least 4 donors"}, {"text": "Fewer than 4 donors"}],
+        "items": [
+          {"text": "7, 2", "bin": 1},
+          {"text": "5, 8, 9, 0", "bin": 0},
+          {"text": "6, 6, 7, 4, 9, 2", "bin": 0},
+          {"text": "1", "bin": 1},
+          {"text": "9, 5, 3", "bin": 1}
+        ],
+        "hints": [
+          "Each digit is one donor, and the trial stops at the first type A digit. How many digits are in each trial?",
+          "Does a trial with 3 digits need at least 4 donors?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In 50 trials of the donor simulation, 11 trials needed at least 4 donors. What is the estimated probability?",
+        "options": [{"text": "0.11"}, {"text": "0.22"}, {"text": "0.5"}],
+        "answer": 1,
+        "hints": [
+          "The estimate is successes divided by trials. How many trials were there?",
+          "What is 11 divided by 50 as a decimal? Think of it as 22 out of 100."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps of designing and running a simulation in order.",
+        "items": [
+          {"text": "Pick a chance tool with the same probabilities as the real situation"},
+          {"text": "Decide what one trial is and what counts as a success"},
+          {"text": "Run many trials and record each result"},
+          {"text": "Divide the number of successes by the number of trials"}
+        ],
+        "hints": [
+          "Can you run a trial before you have a tool?",
+          "Which step needs all the results to be recorded?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You designed simulations and used them to estimate probabilities of compound events.",
+        "offscreen": "Use a coin to simulate guessing on a 4-question true-or-false quiz. Do 10 trials. In how many did you get at least 3 right?"
+      }
+    ]
+  }
+}

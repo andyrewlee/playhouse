@@ -1,0 +1,168 @@
+{
+  "id": "g4-w02-l05",
+  "order": 5,
+  "title": "Writing for a task, a purpose and an audience",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.4.4", "W.4.10"],
+  "objective": "Before writing, your child names the task (what kind of writing), the audience (who will read it) and the purpose (why), and shapes how much detail to include and how to organize it to fit. Your child checks that the writing is clear and coherent, with every part connected to the purpose. Your child writes routinely: quick writes in a single sitting and longer pieces over several days with time to reflect and revise, for many tasks, purposes and readers.",
+  "objectiveChild": "I can name who I'm writing for and why, shape my writing to fit, and write both quick pieces and longer ones.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The three model pieces about the giant pumpkin in this lesson, copied or printed in large type",
+    "A grocery list",
+    "A birthday or holiday card",
+    "A recipe card or the directions on a box",
+    "A phone showing a text message",
+    "3 index cards labeled Task, Audience and Purpose",
+    "A jar and slips of paper for a writing job jar",
+    "Scissors",
+    "A notebook for quick writes",
+    "A timer",
+    "A calendar page for two weeks",
+    "Lined paper",
+    "A pencil",
+    "Your child's unit story from lessons 1 to 4"
+  ],
+  "vocabulary": [
+    {"word": "task", "meaning": "The kind of writing you are doing, like a story, a letter, a note or instructions."},
+    {"word": "audience", "meaning": "The person or people who will read your writing."},
+    {"word": "purpose", "meaning": "Why you are writing: to tell a story, to entertain, to explain, to thank, to persuade or to share news."},
+    {"word": "coherent", "meaning": "When every part of a piece connects and makes sense together, so the reader can follow it easily."},
+    {"word": "quick write", "meaning": "A short piece written in one sitting, often 10 to 15 minutes, without stopping to fix things."}
+  ],
+  "prerequisites": ["g4-w02-l04"],
+  "checks": [
+    {
+      "id": "g4-w02-l05-c1",
+      "prompt": "Say: 'Here are two writing jobs: a note to a neighbor asking if you can walk their dog this summer, and a scary campfire story for your friends. For each one, tell me the task, the audience and the purpose. Then write the first three or four sentences of each.'",
+      "lookFor": "Note: task a short note, audience the neighbor, purpose to ask politely and show you're responsible; a greeting, a clear request and a reason or two. Story: task a story, audience friends, purpose to entertain with a scare; a spooky setting and a hint of danger right away. Each opening has the shape, detail and words that fit its reader.",
+      "ifNotYet": "Hold up the Task, Audience and Purpose cards one at a time and have your child answer each aloud before writing. Then ask 'What will this reader want to know first?'",
+      "standards": ["W.4.4"],
+      "milestone": "Names the task, audience and purpose and shapes the writing to fit them, with only the guidance the standard expects."
+    },
+    {
+      "id": "g4-w02-l05-c2",
+      "prompt": "Say: 'Something happened: our family found a lost dog and returned it to its owner. Write it two ways: a two-sentence message for a family group chat that a grown-up will send, and the first paragraph of a story for a 6-year-old.'",
+      "lookFor": "A short message with the key news and one detail, no private information, written for adults who want the news fast; and a story opening with short sentences, simple words and something fun, like a sound word or a repeating line. The two pieces have different lengths, organization and words because their readers and purposes differ.",
+      "ifNotYet": "Fill in the TAP cards for each piece first. Read the model pieces about the pumpkin again and ask 'Which one is most like this job?'",
+      "standards": ["W.4.4"],
+      "milestone": "Writes one event two ways, each clear and suited to its reader and purpose."
+    },
+    {
+      "id": "g4-w02-l05-c3",
+      "prompt": "Set a timer for 15 minutes. Say: 'Pull a job from the writing job jar and write it in one sitting. Name the TAP at the top first.' Afterward, ask: 'Which piece on our writing calendar takes many days instead? Why?'",
+      "lookFor": "Your child writes the TAP, starts within a minute, writes steadily for 15 minutes and finishes a short, complete piece for that job. They explain that the unit story takes many days because it is planned, drafted, revised, edited and published, with time to think in between.",
+      "ifNotYet": "Start with 8 minutes and add a minute each day this week. Keep the calendar on the fridge and tick off each quick write and each step of the unit story together.",
+      "standards": ["W.4.10"],
+      "milestone": "Writes a complete quick write in one sitting and explains the difference between short and long writing."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-w02-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Writing for a task, a purpose and an audience",
+        "instructions_parent": "Read each item aloud if it helps. Your child circles an answer or writes on the lines, as the item says. For problem 7, have a writing job jar ready and a timer set for 12 minutes; problem 8 uses your child's writing calendar.",
+        "items": [
+          {"type": "problem", "text": "What does TAP stand for?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Esi writes directions so her babysitter can make her favorite grilled cheese. What is the purpose of the directions?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Takumi is writing a story with lots of sound words and a line that repeats. Who might his audience be?", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Which organization fits a letter to a pen pal in another country?", "choices": ["(a) a greeting, the news in paragraphs and a closing", "(b) numbered steps"]},
+          {"type": "problem", "text": "Take out the sentence that breaks coherence: \"Our class went to the aquarium. We saw a sea turtle as long as my arm. My favorite color is green. The jellyfish glowed pink under the lights.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write a two-sentence text message (for a grown-up to send) telling an aunt that you lost a tooth today. Then write the first two sentences of a story about it for a kindergartner.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Pull a job from the writing job jar. Write the TAP, then do a 12-minute quick write.", "answer": "lines", "lines": 8},
+          {"type": "oral", "text": "Look at your writing calendar. Tell a grown-up which pieces are short and which take many days, and why."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read the three pumpkin pieces together before this game. Your child names purposes, picks openings that fit a reader, sorts quick and longer writing jobs and finds what breaks a piece's coherence.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Before you write, name your TAP: the task, the audience and the purpose. Then shape your writing to fit.",
+        "show": {"text": "Task?  Audience?  Purpose?"}
+      },
+      {
+        "type": "choose",
+        "say": "Theo writes a note to Grandpa about the giant pumpkin grown from Grandpa's seeds. What is the main purpose?",
+        "options": [{"text": "To explain how to grow pumpkins"}, {"text": "To share the news and say thank you"}, {"text": "To scare Grandpa"}],
+        "answer": 1,
+        "hints": [
+          "Grandpa sent the seeds. Why would Theo write to him?",
+          "Which purpose fits a note to someone who gave you a gift?"
+        ],
+        "praise": "Yes! Grandpa wants the news, and the seeds were his gift."
+      },
+      {
+        "type": "choose",
+        "say": "Which opening fits a bedtime story for a 5-year-old?",
+        "options": [
+          {"text": "Pumpkins belong to the same plant family as squash and cucumbers."},
+          {"text": "Dear Grandpa, thanks for the seeds."},
+          {"text": "Once there was a tiny seed. It was small, small, small. But it had a BIG idea."}
+        ],
+        "answer": 2,
+        "hints": [
+          "A 5-year-old needs short sentences and simple words. Which opening has them?",
+          "Which one sounds fun to read aloud at bedtime?"
+        ],
+        "praise": "Right. Short sentences, a repeating word and a little mystery fit a young listener."
+      },
+      {
+        "type": "sort",
+        "say": "Sort each writing job: a quick write in one sitting, or a longer piece over several days.",
+        "bins": [{"text": "Quick write (one sitting)"}, {"text": "Longer piece (several days)"}],
+        "items": [
+          {"text": "A thank-you note to a neighbor", "bin": 0},
+          {"text": "A story you plan, draft, revise, edit and publish", "bin": 1},
+          {"text": "A journal entry about your day", "bin": 0},
+          {"text": "A typed and illustrated book for your cousin", "bin": 1}
+        ],
+        "hints": [
+          "A quick write is short and done in 10 to 15 minutes. Which jobs are short?",
+          "A longer piece goes through steps like revising and publishing. Which jobs need those?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Theo's note thanks Grandpa for the seeds. Which sentence breaks the note's coherence because it doesn't connect to the purpose?",
+        "options": [
+          {"text": "The pumpkin weighs as much as our dog."},
+          {"text": "My math test is on Friday."},
+          {"text": "We planted your seeds in the sunniest corner of the yard."}
+        ],
+        "answer": 1,
+        "hints": [
+          "A coherent piece keeps every sentence connected to its purpose. Which sentence is not about the pumpkin or the seeds?",
+          "Would Grandpa wonder why one of these sentences is in a thank-you note about pumpkins?"
+        ],
+        "praise": "Yes. The math test has nothing to do with the pumpkin, so it doesn't belong in this note."
+      },
+      {
+        "type": "choose",
+        "say": "The garden club wants to know how Theo grew the pumpkin, so they can try it. Which way of organizing fits best?",
+        "options": [
+          {"text": "Steps in order, from planting the seed to picking the pumpkin"},
+          {"text": "A rhyming poem with no facts"},
+          {"text": "A list of Theo's favorite foods"}
+        ],
+        "answer": 0,
+        "hints": [
+          "The readers want to do it themselves. What do they need to know first, next and last?",
+          "Which choice helps someone follow along and grow a pumpkin too?"
+        ],
+        "praise": "Right. Steps in order suit readers who want to try it themselves."
+      },
+      {
+        "type": "done",
+        "say": "You shaped your writing for its reader and purpose!",
+        "offscreen": "Pick a writing job from the jar and tell a grown-up its TAP before you write."
+      }
+    ]
+  }
+}

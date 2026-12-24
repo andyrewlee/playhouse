@@ -1,0 +1,169 @@
+{
+  "id": "g7-w01-l05",
+  "order": 5,
+  "title": "Developing a topic with relevant evidence and precise language",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.7.2.b", "W.7.2.d"],
+  "objective": "Your child develops each section of an informative piece with relevant facts, definitions, concrete details, exact quotations and examples, and cuts anything that doesn't teach about the section's topic. Your child replaces vague words with precise ones and uses the subject-specific vocabulary an expert would use, explaining each expert word for the reader where it first appears.",
+  "objectiveChild": "I can develop my topic with relevant facts, definitions, details, quotations and examples, and use precise words an expert would use.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A pillowcase or bag with one kitchen tool inside, such as a garlic press or a whisk",
+    "The two drafts of Letters That Changed the World in this lesson, copied or printed in large type",
+    "Index cards",
+    "A marker",
+    "Highlighters in five colors",
+    "Lined paper",
+    "A pencil",
+    "Your child's plan and introduction from lesson 4",
+    "The source on your child's informative topic from lesson 4"
+  ],
+  "vocabulary": [
+    {"word": "relevant", "meaning": "Closely connected to the section's topic, so it helps teach that topic."},
+    {"word": "concrete detail", "meaning": "A specific detail a reader can picture, such as 'two columns of 42 lines on every page.'"},
+    {"word": "quotation", "meaning": "Someone's exact words, inside quotation marks, with the speaker or writer named."},
+    {"word": "precise word", "meaning": "An exact word that says just what you mean, such as compositor instead of a guy."},
+    {"word": "subject-specific vocabulary", "meaning": "The words experts in a subject use, such as movable type, alloy and manuscript in the history of printing."},
+    {"word": "appositive", "meaning": "A word or phrase set off by commas that explains the word right before it, as in 'a manuscript, a book copied by hand.'"}
+  ],
+  "prerequisites": ["g7-w01-l04"],
+  "checks": [
+    {
+      "id": "g7-w01-l05-c1",
+      "prompt": "Write this section on paper: 'Coral reefs. Coral reefs are really pretty. They're in the ocean. Lots of stuff lives there. My friend went snorkeling once.' Say: 'Develop this section for a report. Cut anything that doesn't teach about coral reefs, and add a definition, a concrete detail, an example of a real reef and a quotation from a credible source, in quotation marks with the source named.'",
+      "lookFor": "'Really pretty' and the snorkeling sentence cut. A definition such as 'A coral reef is an underwater structure built over many years from the hard skeletons of tiny animals called coral polyps,' a concrete detail such as bright fish hiding among branching coral, an example such as the Great Barrier Reef off Australia, and an exact quotation with its source named. Check any fact you aren't sure of together.",
+      "ifNotYet": "Make five labeled cards: Fact, Definition, Concrete detail, Quotation, Example. Find one of each in a book or credible website with your child, then write the section from the cards.",
+      "standards": ["W.7.2.b"],
+      "milestone": "Develops a section with several kinds of relevant information and cuts what doesn't belong."
+    },
+    {
+      "id": "g7-w01-l05-c2",
+      "prompt": "Write this on paper: 'Your body has a thing that fights germs. When germs get in, some cells go after them, and your body makes stuff that remembers the germs for next time.' Say: 'Rewrite this with precise words a scientist would use, and explain each expert word for the reader where it first appears.'",
+      "lookFor": "Vague words replaced and expert words explained, such as 'The immune system is the body's defense against germs that cause disease. When germs enter the body, white blood cells, the cells that fight infection, attack them. The body also makes antibodies, proteins that recognize a germ and help the body fight it faster if it returns.'",
+      "ifNotYet": "Circle each vague word together (thing, stuff, some cells). For each one, look up the expert word in a science book, then explain it with an appositive: the word, a comma, and what it means.",
+      "standards": ["W.7.2.d"],
+      "milestone": "Replaces vague words with precise, subject-specific ones and explains each where it first appears."
+    },
+    {
+      "id": "g7-w01-l05-c3",
+      "prompt": "Say: 'Read me one section of your own informative piece. Point to each kind of information you used, and to each expert word and how you explained it.'",
+      "lookFor": "At least three kinds of relevant information (facts, definitions, concrete details, quotations, examples), any quotation exact and credited, no off-topic sentences, and at least two subject-specific words used correctly and explained where they first appear.",
+      "ifNotYet": "Highlight each kind of information in its own color. A section with only one or two colors needs more. Then circle any word a younger child wouldn't know and add a short explanation right after it.",
+      "standards": ["W.7.2.b", "W.7.2.d"],
+      "milestone": "Writes a section with three kinds of information and two explained expert words, without help."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-w01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Developing a topic with relevant evidence and precise language",
+        "instructions_parent": "Your child writes each answer on the page; read the items aloud if that helps. Item 9 works on your child's own informative piece from Day 1, so have that draft on the table; the lines here hold the new section.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Name five kinds of information that can develop an informative topic.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name the kind of information: \"The Gutenberg Bible had two columns of 42 lines on each page.\"", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "Name the kind of information: \"A scribe is a person trained to copy texts by hand.\"", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "Rewrite with precise words: \"Some guy in the 1800s came up with a thing that let you talk to people far away through a wire.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Explain the expert word in this sentence with an appositive: \"The ship's hull was damaged.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Jae-won's report has a section called \"How Bees Make Honey.\" Which sentence does not belong? (a) \"Worker bees collect nectar, a sugary liquid made by flowers.\" (b) \"Bees fan their wings to dry the nectar into thick honey.\" (c) \"My uncle is allergic to bee stings.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fix this quotation: Benjamin Franklin said that an investment in knowledge is good.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Isabela wrote this for a health class poster. Circle the vague words and replace each one: \"The heart is a big thing that moves blood around a lot.\"", "answer": "lines", "lines": 3},
+          {"type": "write", "text": "Develop a second section of your own informative piece with at least three kinds of information and two explained expert words.", "lines": 9}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read both drafts of Letters That Changed the World together before this game. Your child sorts relevant from off-topic sentences, names a kind of information, picks precise wording, finds a sentence that explains an expert word, chooses a quotation done correctly and sorts vague from precise words.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Develop a topic with facts, definitions, concrete details, quotations and examples, in the precise words an expert would use.",
+        "show": {"text": "Facts   |   Definitions   |   Concrete details   |   Quotations   |   Examples"}
+      },
+      {
+        "type": "sort",
+        "say": "Does each sentence belong in the section How Gutenberg's Press Worked?",
+        "bins": [{"text": "Relevant"}, {"text": "Doesn't belong"}],
+        "items": [
+          {"text": "A hand mold let workers cast thousands of identical metal letters.", "bin": 0},
+          {"text": "Gutenberg made an oil-based ink that stuck to metal type.", "bin": 0},
+          {"text": "I went to a museum once and it was fun.", "bin": 1},
+          {"text": "I think printing is the best invention ever.", "bin": 1}
+        ],
+        "hints": [
+          "Ask of each one: does it teach how the press worked?",
+          "A memory about a fun trip and an opinion don't teach the reader anything about the press."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What kind of information is this? Movable type is a set of small blocks, each with one raised letter, that can be arranged into words and rearranged.",
+        "options": [{"text": "A definition"}, {"text": "A quotation"}, {"text": "An opinion"}],
+        "answer": 0,
+        "hints": [
+          "Are these someone's exact words in quotation marks, a feeling, or an explanation of what a term means?",
+          "The sentence begins Movable type is. What does that kind of sentence do?"
+        ],
+        "praise": "Yes. It explains exactly what movable type is, so it is a definition."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is the most precise?",
+        "options": [{"text": "A guy made a thing that printed lots of stuff."}, {"text": "Johannes Gutenberg built a printing press that could make hundreds of identical pages."}, {"text": "Someone invented printing a long time ago, and it was a big deal."}],
+        "answer": 1,
+        "hints": [
+          "Precise writing names exactly who, what and how many.",
+          "Which sentence gives a real name, a real machine and a number?"
+        ],
+        "praise": "Right. A name, an exact machine and a number make it precise."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence uses an expert word and explains it for the reader?",
+        "options": [{"text": "Before printing, every book was a manuscript."}, {"text": "Before printing, books were kind of hard to get."}, {"text": "Before printing, every book was a manuscript, a book copied by hand."}],
+        "answer": 2,
+        "hints": [
+          "Look for the word an expert would use. Which choice also tells you what it means?",
+          "The explanation can come right after the word, set off by a comma."
+        ],
+        "praise": "Yes. The phrase after the comma explains manuscript right where it first appears."
+      },
+      {
+        "type": "choose",
+        "say": "Which quotation is done correctly?",
+        "options": [{"text": "Printing changed the whole face and state of things throughout the world."}, {"text": "In 1620, Francis Bacon wrote that printing, gunpowder and the compass \"have changed the whole face and state of things throughout the world.\""}, {"text": "Francis Bacon said \"printing is totally amazing.\""}],
+        "answer": 1,
+        "hints": [
+          "A correct quotation names who said it and puts their exact words in quotation marks.",
+          "One choice has no speaker or marks, and one changes the words. Which one is left?"
+        ],
+        "praise": "Right. The writer is named and the exact words are inside quotation marks."
+      },
+      {
+        "type": "sort",
+        "say": "Is each word vague, or precise and subject-specific?",
+        "bins": [{"text": "Vague"}, {"text": "Precise"}],
+        "items": [
+          {"text": "stuff", "bin": 0},
+          {"text": "compositor", "bin": 1},
+          {"text": "a lot", "bin": 0},
+          {"text": "alloy", "bin": 1}
+        ],
+        "hints": [
+          "Could the word mean almost anything? Then it is vague.",
+          "Compositor and alloy are words a printing expert would use. What do stuff and a lot tell you?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You chose relevant information, precise words and an exact quotation, just like Ana's revision!",
+        "offscreen": "Pick an object in your kitchen. Tell a grown-up its exact name, one expert word about how it works, and what that word means."
+      }
+    ]
+  }
+}

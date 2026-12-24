@@ -1,0 +1,117 @@
+{
+  "id": "g1-h04-l02",
+  "order": 2,
+  "title": "Choosing has a cost",
+  "strand": "history",
+  "domain": "Economics",
+  "standards": ["D2.Eco.2.K-2"],
+  "objective": "Your child spends six hours of a pretend Saturday and says what each choice gives them and what it makes them give up. They name benefits and costs of everyday decisions, and see that even something free has a cost.",
+  "objectiveChild": "I can tell what I get and what I give up when I choose.",
+  "durationMin": 22,
+  "sessions": 3,
+  "materials": [
+    "6 coins or buttons",
+    "8 slips of paper with things to do and their hours",
+    "2 small treats",
+    "12 small things from around the house",
+    "8 dry beans",
+    "Paper, a pencil and crayons"
+  ],
+  "vocabulary": [
+    { "word": "cost", "meaning": "What you give up to get something." },
+    { "word": "benefit", "meaning": "Something good that you get from a choice." },
+    { "word": "decide", "meaning": "To make up your mind." },
+    { "word": "worth it", "meaning": "When what you get matters more to you than what you give up." }
+  ],
+  "prerequisites": ["g1-h04-l01"],
+  "checks": [
+    {
+      "id": "g1-h04-l02-c1",
+      "prompt": "Say: 'We can go to the pool or have a friend over this afternoon. Pick one. What do you get? What does it cost you?'",
+      "lookFor": "A choice, something good about it, and the other choice named as the cost.",
+      "ifNotYet": "Offer one 'this or that' each day with things you can hold, and put the other one away in plain sight.",
+      "standards": ["D2.Eco.2.K-2"],
+      "milestone": "Names what is good about a choice and what is given up."
+    },
+    {
+      "id": "g1-h04-l02-c2",
+      "prompt": "Say: 'Someone wants to give us a pony for free. What would be good about it? What would it cost us?'",
+      "lookFor": "At least one benefit and at least one cost, such as food, space, money or time.",
+      "ifNotYet": "Make the two lists for something your child knows well, such as a pet or a bike.",
+      "standards": ["D2.Eco.2.K-2"],
+      "milestone": "Names what is good about a choice and what is given up."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-h04-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Choosing has a cost",
+        "instructions_parent": "Read each question aloud. Give your child time to think, and ask, \"What makes you say that?\" In 3 and 6, many answers can be right.",
+        "items": [
+          { "type": "problem", "text": "What does it mean that a choice has a cost, even when it's free?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Omar had two tickets left and picked the goats. What did he give up?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Name one good thing about having a dog, and one cost of having one.", "answer": "lines", "lines": 2 },
+          { "type": "choice", "text": "Lin can go to a party or to the lake with Grandpa on Sunday. She wants both. She picks the lake. What did it cost her?", "choices": ["the lake", "the party", "nothing"] },
+          { "type": "problem", "text": "Draw a choice that you made this week. Show what you got and what you gave up.", "answer": "space", "space": 1.9 },
+          { "type": "problem", "text": "A store gives away a free drum. What could it cost the family that takes it home?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Ravi and Bea both have an hour. Ravi reads, and Bea climbs a tree. Did one of them choose wrong? Why?", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "When you pick one thing, you give up another. That is the cost of choosing.", "show": [{ "text": "I get" }, { "text": "I give up" }] },
+      {
+        "type": "choose",
+        "say": "You can have the red kite or the blue one. You take the red kite. What did you give up?",
+        "options": [{ "text": "the red kite" }, { "text": "nothing" }, { "text": "the blue kite" }],
+        "answer": 2,
+        "hints": ["Which one goes back on the shelf?", "What would you have now if you hadn't picked red?"]
+      },
+      {
+        "type": "sort",
+        "say": "You get a puppy. Is it something good about it, or a cost?",
+        "bins": [{ "text": "Something good" }, { "text": "A cost" }],
+        "items": [
+          { "text": "a friend to play with", "bin": 0 },
+          { "text": "walks in the cold rain", "bin": 1 },
+          { "text": "a warm nose on your hand", "bin": 0 },
+          { "text": "money for dog food", "bin": 1 }
+        ],
+        "hints": ["Does it give you something, or take something?", "Would you say 'Hooray' or 'Oh well'?"]
+      },
+      {
+        "type": "choose",
+        "say": "A show is free. It takes one hour, and you miss tree climbing. What is true?",
+        "options": [{ "text": "It costs nothing, because it is free." }, { "text": "It costs you the tree climbing." }, { "text": "It costs a dollar." }],
+        "answer": 1,
+        "hints": ["Cost isn't only money. What did you give up?", "What would you have done in that hour?"]
+      },
+      {
+        "type": "choose",
+        "say": "You have 2 tickets. A ride is 2, and a snack is 2. Can you have both?",
+        "options": [{ "text": "No, I have to choose one." }, { "text": "Yes, both." }],
+        "answer": 0,
+        "hints": ["How many tickets would you need for both?", "Two and two is four. How many do you have?"]
+      },
+      {
+        "type": "choose",
+        "say": "Two friends have the same hour. One bakes, and one naps. Who is right?",
+        "options": [{ "text": "only the baker" }, { "text": "only the napper" }, { "text": "maybe both" }],
+        "answer": 2,
+        "hints": ["Do they both like the same things?", "Each one weighs what they get and what they give up."]
+      },
+      {
+        "type": "choose",
+        "say": "What is a smart thing to ask before you choose?",
+        "options": [{ "text": "Which one is the loudest?" }, { "text": "What do I get, and what do I give up?" }, { "text": "What did I eat last week?" }],
+        "answer": 1,
+        "hints": ["There are two sides to look at.", "One side is good things. What is on the other side?"]
+      },
+      { "type": "done", "say": "You can see the hidden cost of a choice!", "offscreen": "Next time you pick something, say out loud what it cost you." }
+    ]
+  }
+}

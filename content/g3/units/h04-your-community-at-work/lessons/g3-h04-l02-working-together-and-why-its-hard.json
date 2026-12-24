@@ -1,0 +1,121 @@
+{
+  "id": "g3-h04-l02",
+  "order": 2,
+  "title": "Working together, and why it's hard",
+  "strand": "history",
+  "domain": "Civics",
+  "standards": ["D2.Civ.6.3-5"],
+  "objective": "Your child does jobs that need several people, names what a group gains and what it costs, and compares how families, workplaces, volunteers and governments cope with the hard parts.",
+  "objectiveChild": "I can explain what people gain by working together and what makes it hard.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "A paper cup",
+    "A rubber band and 4 pieces of string",
+    "Paper towels, and a book to hang",
+    "20 blocks, cards or cups",
+    "Slips of paper",
+    "6 pieces of yarn or strips of cloth",
+    "A map that shows Peru",
+    "A timer, paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "cooperate", "meaning": "To work together for the same goal." },
+    { "word": "benefit", "meaning": "Something good that you get." },
+    { "word": "challenge", "meaning": "Something that is hard and has to be worked out." },
+    { "word": "volunteer", "meaning": "Someone who chooses to help without being paid." }
+  ],
+  "prerequisites": ["g3-h04-l01"],
+  "checks": [
+    {
+      "id": "g3-h04-l02-c1",
+      "prompt": "Say: 'Think of a family making dinner and a town council planning a park. What does each gain by working together? What makes it hard for each?'",
+      "lookFor": "A gain and a difficulty for each, such as many hands but arguing over whose turn it is, and a park for everyone but a long time to agree.",
+      "ifNotYet": "After a shared chore, fill in 'The group gave us ____. It cost us ____.' Do it for a few days, then ask about a store or a council.",
+      "standards": ["D2.Civ.6.3-5"],
+      "milestone": "Explains how working together helps people and what makes it difficult."
+    },
+    {
+      "id": "g3-h04-l02-c2",
+      "prompt": "Say: 'Five people volunteer to clean a park. Two of them stop coming. What problem does that cause, and what could the others do that's fair?'",
+      "lookFor": "More work for the rest and hurt feelings. Suggests something fair, such as asking why, agreeing on jobs, finding more people or choosing a smaller goal.",
+      "ifNotYet": "Play Tower with Terms again, and after it ask 'Was anyone left with all the work? What would have fixed that?'",
+      "standards": ["D2.Civ.6.3-5"],
+      "milestone": "Explains how working together helps people and what makes it difficult."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-h04-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Working together, and why it's hard",
+        "instructions_parent": "Put the lists and the passage away first. In 5, look for a benefit and a problem for each group. In 6, the fix should be fair to the one who is watching, too.",
+        "items": [
+          { "type": "problem", "text": "Name two good things about working in a group.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name two things that make working in a group hard.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "How do people make a bridge out of something as weak as grass?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why couldn't the best bridge builder in the village do it alone?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Choose two of these, and tell one benefit and one problem of working together in each: a family, a workplace, volunteers, a government.", "answer": "lines", "lines": 5 },
+          { "type": "problem", "text": "Four friends paint a fence. One of them mostly watches. What problem is this? What could the group do about it that is fair?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "When would you rather do something alone than in a group? Why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a job that takes at least three people. Label what each one does, and write what would go wrong if one of them stopped.", "answer": "space", "space": 2.3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "A group can do things nobody could do alone. It also has costs. Let's look at both.", "show": [{ "text": "what we gain" }, { "text": "what it costs" }] },
+      {
+        "type": "sort",
+        "say": "Is it something a group gains, or something that makes it hard?",
+        "bins": [{ "text": "Gain" }, { "text": "Makes it hard" }],
+        "items": [
+          { "text": "more hands", "bin": 0 },
+          { "text": "people disagree", "bin": 1 },
+          { "text": "many different skills", "bin": 0 },
+          { "text": "some do less than their share", "bin": 1 },
+          { "text": "waiting for everyone", "bin": 1 }
+        ],
+        "hints": ["Think of the cup and the strings. What helped? What was annoying?", "Would you miss this if you worked alone, or be glad it was gone?"]
+      },
+      {
+        "type": "order",
+        "say": "Put the making of the grass bridge in order.",
+        "items": [{ "text": "Families twist thin cords" }, { "text": "Cords are twisted into thick cables" }, { "text": "Cables are pulled across the canyon" }, { "text": "Weavers make the sides and floor" }],
+        "hints": ["What comes first, the thin or the thick?", "You can't weave the sides until something is hanging there."]
+      },
+      {
+        "type": "choose",
+        "say": "A town council needs five months to agree on a new playground. Why does it take so long?",
+        "options": [{ "text": "Councils always meet in secret" }, { "text": "Playgrounds are against the law" }, { "text": "Many people with different ideas must be heard" }],
+        "answer": 2,
+        "hints": ["Would one person alone decide faster?", "What do they get in return for the time?"]
+      },
+      {
+        "type": "choose",
+        "say": "Nobody in a group says they disagree, but two people look unhappy. What is a good thing to do?",
+        "options": [{ "text": "Ask each person what they really think" }, { "text": "Hurry up before they speak" }, { "text": "Decide that they don't matter" }],
+        "answer": 0,
+        "hints": ["Does quiet always mean yes?", "What might the group find out if it asked?"]
+      },
+      {
+        "type": "place",
+        "say": "Each kind of group has its own way to get people to do their part. Match them.",
+        "items": [{ "text": "a restaurant" }, { "text": "volunteers at a food bank" }, { "text": "a government" }],
+        "spots": [{ "text": "laws and votes" }, { "text": "pay and a boss" }, { "text": "a promise and wanting to help" }],
+        "answer": [1, 2, 0],
+        "hints": ["Who gets paid?", "Which group can make a law?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which job is probably better to do alone?",
+        "options": [{ "text": "carrying a piano" }, { "text": "writing in your own diary" }, { "text": "playing a soccer match" }],
+        "answer": 1,
+        "hints": ["Which one needs only your thoughts?", "Would more hands help, or get in the way?"]
+      },
+      { "type": "done", "say": "You can see both sides of working together.", "offscreen": "Do one chore with somebody today. Then say one thing that was better with two, and one that was harder." }
+    ]
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "id": "g1-m05-l04",
+  "order": 4,
+  "title": "Tell time to the hour",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["1.MD.B.3", "MP7"],
+  "objective": "Your child reads an analog clock to the hour: the short hand points to the hour and the long hand points straight up to 12. They say the time as '4 o'clock' and read and write it the digital way, 4:00.",
+  "objectiveChild": "I can tell and write the time to the hour.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A paper plate clock: a paper plate with the numbers 1 to 12 written around it",
+    "Two paper hands, one short and one long",
+    "A brass paper fastener to hold the hands",
+    "A real analog clock or watch, if you have one",
+    "A digital clock, such as an oven or microwave clock",
+    "Index cards",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "hour hand", "meaning": "The short hand. It points to the hour."},
+    {"word": "minute hand", "meaning": "The long hand. At an o'clock time it points straight up to 12."},
+    {"word": "o'clock", "meaning": "Words we say when it is exactly the hour, like 4 o'clock."},
+    {"word": "digital clock", "meaning": "A clock that shows the time with numbers only, like 4:00."}
+  ],
+  "prerequisites": ["g1-m05-l03", "g1-m03-l05"],
+  "checks": [
+    {
+      "id": "g1-m05-l04-c1",
+      "prompt": "Set the paper plate clock to 8 o'clock. Say: 'What time does the clock show? How do you know?' Then: 'Write it the digital way.'",
+      "lookFor": "'8 o'clock, because the short hand points to 8 and the long hand points to 12', and writes 8:00.",
+      "ifNotYet": "Play Clock Says (in this lesson's hands-on activities) for a few days, always naming the short hand first: 'The short hand tells the hour.'",
+      "standards": ["1.MD.B.3"],
+      "milestone": "Both checks right on one day, without mixing up the hands."
+    },
+    {
+      "id": "g1-m05-l04-c2",
+      "prompt": "Write 11:00 on a card. Say: 'Show me this time on the paper plate clock.'",
+      "lookFor": "Your child points the short hand at 11 and the long hand at 12.",
+      "ifNotYet": "Set the plate clock to match the oven clock each time it shows an o'clock time for a week, saying which hand goes where.",
+      "standards": ["1.MD.B.3"],
+      "milestone": "Both checks right on one day, without mixing up the hands."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-m05-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Tell time to the hour",
+        "instructions_parent": "Read the problems aloud and keep the paper plate clock nearby. Your child writes each time on the line or in the box, shows 5 and 6 on the plate clock, and draws both hands on the clock in 9, the short hand clearly shorter.",
+        "items": [
+          {"type": "problem", "text": "The kitchen clock shows when Arjun gets home from the park. The short hand points to 4 and the long hand points to 12. What time is it?", "answer": "box", "visual": {"kind": "clock", "size": 1.3, "hour": 4, "minute": 0}},
+          {"type": "problem", "text": "Mei's story time at the library starts when the short hand points to 9 and the long hand points to 12. What time does it start?", "answer": "box", "visual": {"kind": "clock", "size": 1.3, "hour": 9, "minute": 0}},
+          {"type": "problem", "text": "Soccer practice is at 6 o'clock. Write it the digital way.", "answer": "box"},
+          {"type": "problem", "text": "Write 10 o'clock the digital way.", "answer": "box"},
+          {"type": "oral", "text": "Read this time: **1:00**. Show it on the plate clock."},
+          {"type": "oral", "text": "Read this time: **8:00**. Show it on the plate clock."},
+          {"type": "problem", "text": "At 2 o'clock, where does the long hand point?", "answer": "box"},
+          {"type": "problem", "text": "Arjun says it's 12 o'clock. The short hand is on 6 and the long hand is on 12. Is Arjun right? What time is it?", "answer": "lines", "lines": 1, "visual": {"kind": "clock", "size": 1.3, "hour": 6, "minute": 0}},
+          {"type": "problem", "text": "The bread comes out of the oven at 11:00. Draw the hands on the clock.", "answer": "none", "visual": {"kind": "clock", "size": 1.3}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "The long hand points to 12. The short hand points to 4. It is 4 o'clock.", "show": [{"picture": "clock"}, {"text": "4:00"}]},
+      {
+        "type": "choose",
+        "say": "Which hand tells the hour?",
+        "options": [{"text": "The short hand"}, {"text": "The long hand"}],
+        "answer": 0,
+        "hints": [
+          "At an o'clock time, one hand always points straight up to 12. Is that hand long or short?",
+          "The hand that points to the hour number is the other one. Which is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The long hand points to 12. The short hand points to 7. What time is it?",
+        "options": [{"text": "7:00"}, {"text": "12:00"}, {"text": "12:07"}],
+        "answer": 0,
+        "hints": [
+          "Which hand tells the hour, the long one or the short one?",
+          "The short hand points to the hour. When the long hand is on 12, the minutes part is :00."
+        ],
+        "praise": "The short hand tells the hour. It's 7 o'clock."
+      },
+      {
+        "type": "choose",
+        "say": "The short hand points to 2. The long hand points to 12. What time is it?",
+        "options": [{"text": "12:00"}, {"text": "2:00"}, {"text": "2:12"}],
+        "answer": 1,
+        "hints": [
+          "Look at the short hand first. What number does it point to?",
+          "The long hand on 12 means exactly the hour, so the time ends in :00."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The clock says 9:00. Where does the long hand point?",
+        "options": [{"text": "To 9"}, {"text": "To 12"}, {"text": "To 6"}],
+        "answer": 1,
+        "hints": [
+          "9:00 is exactly 9 o'clock. Where does the long hand point at any o'clock time?",
+          "The short hand points to 9. The long hand points straight up. What number is at the top?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ben sees the long hand on 12 and the short hand on 3. Ben says it is 12 o'clock. What time is it really?",
+        "options": [{"text": "3 o'clock"}, {"text": "12 o'clock"}],
+        "answer": 0,
+        "hints": [
+          "Ben read the long hand. Which hand tells the hour?",
+          "Read the short hand. What number does it point to?"
+        ],
+        "praise": "You caught Ben's mix-up. The short hand tells the hour."
+      },
+      {
+        "type": "choose",
+        "say": "How do we write 6 o'clock on a digital clock?",
+        "options": [{"text": "6:12"}, {"text": "12:06"}, {"text": "6:00"}],
+        "answer": 2,
+        "hints": [
+          "On a digital clock, the hour comes first, before the two dots.",
+          "At an o'clock time, the numbers after the two dots are both zeros."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these times in order, from the earliest in the morning to the latest.",
+        "items": [{"text": "7:00"}, {"text": "9:00"}, {"text": "11:00"}],
+        "hints": [
+          "Which hour comes first in the morning? Look at the number before the two dots.",
+          "After that one, which hour comes next when you count up?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You can tell time to the hour.",
+        "offscreen": "Look at a clock when you eat lunch. Is it an o'clock time? Where are the hands?"
+      }
+    ]
+  }
+}

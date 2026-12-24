@@ -1,0 +1,134 @@
+{
+  "id": "g5-l01-l05",
+  "order": 5,
+  "title": "Commas: lists, openers, yes and no, tag questions and names",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.5.2.a", "L.5.2.b", "L.5.2.c"],
+  "objective": "Your child uses commas to separate items in a series, to set off an introductory word, phrase or clause from the rest of the sentence, and to set off yes and no, a tag question at the end of a sentence, and the name of a person spoken to directly. Your child explains how each comma helps the reader, including how a missing comma can change the meaning.",
+  "objectiveChild": "I can use commas in lists, after openers, and around yes, no, tag questions and names of people I'm talking to.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A bowl of dried beans or paper clips",
+    "Sticky notes",
+    "20 index cards",
+    "A marker",
+    "A highlighter",
+    "A red pencil",
+    "Slips of paper",
+    "Lined paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "series", "meaning": "A list of three or more words or groups of words in a sentence: apples, pears, and plums."},
+    {"word": "introductory element", "meaning": "A word, phrase or clause at the start of a sentence that comes before the main part: However, After lunch, When the bell rang."},
+    {"word": "tag question", "meaning": "A short question added to the end of a statement: It's cold, isn't it?"},
+    {"word": "direct address", "meaning": "Speaking to someone by name in a sentence: Sam, please sit down."},
+    {"word": "clause", "meaning": "A group of words with a subject and a verb: when the bell rang."}
+  ],
+  "prerequisites": ["g5-l01-l04", "g4-l01-l01"],
+  "checks": [
+    {
+      "id": "g5-l01-l05-c1",
+      "prompt": "Say this twice and your child writes it: 'After the game we bought pretzels lemonade and popcorn.'",
+      "lookFor": "After the game, we bought pretzels, lemonade, and popcorn. The comma before and is this program's choice; accept it left out if your child is consistent.",
+      "ifNotYet": "Play Comma beans for a few days with one list sentence and one opener sentence a day, placing a bean wherever a reader should pause.",
+      "standards": ["L.5.2.a", "L.5.2.b"],
+      "milestone": "Secure: the opener comma and the series commas in place."
+    },
+    {
+      "id": "g5-l01-l05-c2",
+      "prompt": "Say this twice and your child writes it: 'Yes I finished my chores Mom. You saw the clean kitchen didn't you?'",
+      "lookFor": "Yes, I finished my chores, Mom. You saw the clean kitchen, didn't you?",
+      "ifNotYet": "For a few days, write one short note to a family member that starts with their name, and check the comma after the name and after yes or no.",
+      "standards": ["L.5.2.c"],
+      "milestone": "Secure: all three commas in place."
+    },
+    {
+      "id": "g5-l01-l05-c3",
+      "prompt": "Write: 'Let's eat Grandpa!' and 'Let's eat, Grandpa!' Ask: 'What does each one mean? Why does the comma matter?'",
+      "lookFor": "Without the comma, Grandpa is what we're eating. With the comma, we are talking to Grandpa and inviting him to eat. The comma sets off the name of the person spoken to.",
+      "ifNotYet": "For a few days, read one silly no-comma sentence a day (Let's call Ava) and talk about the two meanings.",
+      "standards": ["L.5.2.c"],
+      "milestone": "Secure: both meanings explained with the reason for the comma."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-l01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Commas: lists, openers, yes and no, tag questions and names",
+        "instructions_parent": "The sentences are printed with no commas. Your child adds each missing comma right on the sentence. A comma before \"and\" in a list is fine either way, as long as they are consistent.",
+        "items": [
+          {"type": "problem", "text": "Our flag is red white and blue.", "answer": "none", "big": true},
+          {"type": "problem", "text": "Before breakfast I walk the dog.", "answer": "none", "big": true},
+          {"type": "problem", "text": "No I haven't seen your hat.", "answer": "none", "big": true},
+          {"type": "problem", "text": "Mr. Okafor may I ask a question?", "answer": "none", "big": true},
+          {"type": "problem", "text": "You live near the library don't you?", "answer": "none", "big": true},
+          {"type": "problem", "text": "Although it was windy we flew the kite.", "answer": "none", "big": true},
+          {"type": "problem", "text": "Soo-ah bought pencils erasers glue sticks and a ruler.", "answer": "none", "big": true},
+          {"type": "problem", "text": "Thanks for the ride Aunt Nadia.", "answer": "none", "big": true},
+          {"type": "problem", "text": "Which sentence needs no comma: \"Ravi is my neighbor.\" or \"Ravi come here.\"? Add the comma to the other one.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write one sentence that uses a comma after yes or no, a name, and a tag question.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Commas help readers pause in the right places: in lists, after openers, and around yes, no, tag questions and names.", "show": {"text": "Yes, Nora, we packed tents, snacks, and maps, didn't we?"}},
+      {
+        "type": "choose",
+        "say": "Which sentence uses commas correctly in the list?",
+        "options": [{"text": "We need eggs, flour, and sugar."}, {"text": "We need, eggs flour and sugar."}, {"text": "We need eggs flour, and, sugar."}],
+        "answer": 0,
+        "hints": ["What are the items in the list?", "Commas go between the items, not before the list starts."]
+      },
+      {
+        "type": "choose",
+        "say": "Where does the comma go? After the storm the sky turned pink.",
+        "options": [{"text": "After, the storm the sky turned pink."}, {"text": "After the storm, the sky turned pink."}, {"text": "After the storm the sky, turned pink."}],
+        "answer": 1,
+        "hints": ["Which words are the opener, before the main sentence starts?", "The main sentence is the sky turned pink. Put the comma just before it."]
+      },
+      {
+        "type": "choose",
+        "say": "Which one shows that you are talking to Grandma?",
+        "options": [{"text": "Let's eat Grandma!"}, {"text": "Let's eat, Grandma!"}],
+        "answer": 1,
+        "hints": ["When we talk to someone by name, a comma sets the name off.", "Which sentence has a comma before Grandma?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence uses a comma before the tag question?",
+        "options": [{"text": "You, finished your homework didn't you?"}, {"text": "You finished your homework didn't you?"}, {"text": "You finished your homework, didn't you?"}],
+        "answer": 2,
+        "hints": ["Find the short question tacked on at the end.", "The tag question is didn't you. The comma goes right before it."]
+      },
+      {
+        "type": "sort",
+        "say": "Why does each sentence have its comma? Sort them.",
+        "bins": [{"text": "List"}, {"text": "Opener"}, {"text": "Yes, no or name"}],
+        "items": [{"text": "We saw owls, foxes, and deer.", "bin": 0}, {"text": "Before dinner, we fed the cat.", "bin": 1}, {"text": "Ana, come see this!", "bin": 2}, {"text": "I packed socks, shirts, and shorts.", "bin": 0}, {"text": "When the bell rang, we ran outside.", "bin": 1}, {"text": "No, I didn't take it.", "bin": 2}],
+        "hints": ["Are there three or more items in a row?", "Does the sentence start with words that come before the main part, or with a yes, a no or a name?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is written correctly?",
+        "options": [{"text": "No thank, you."}, {"text": "No, thank you."}, {"text": "No thank you."}],
+        "answer": 1,
+        "hints": ["No is the answer, and thank you is the rest of the sentence.", "A comma goes right after yes or no."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence needs no comma added?",
+        "options": [{"text": "Is that you Kai?"}, {"text": "Kai is that you?"}, {"text": "Kai is my cousin."}],
+        "answer": 2,
+        "hints": ["In which sentences is someone speaking to Kai?", "When Kai is only being talked about, not talked to, no comma is needed."]
+      },
+      {"type": "done", "say": "You used commas to help readers pause in lists, after openers, and around yes, no, tags and names.", "offscreen": "Write a short note to someone in your family that starts with their name and a comma."}
+    ]
+  }
+}

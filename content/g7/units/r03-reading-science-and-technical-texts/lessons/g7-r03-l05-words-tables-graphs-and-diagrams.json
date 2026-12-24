@@ -1,0 +1,578 @@
+{
+  "id": "g7-r03-l05",
+  "order": 5,
+  "title": "Words, tables, graphs and diagrams",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": [
+    "RST.6-8.7"
+  ],
+  "objective": "Your child integrates quantitative and technical information given in words in a science text about cooling drinks with the same information shown in a table, a line graph and a labeled diagram of a vacuum bottle. They check each number in the words against the table and the graph, explain what each visual form shows best, and add data from their own cooling test.",
+  "objectiveChild": "I can connect the numbers and ideas in a science text's words with the same information in a table, a graph or a diagram.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The text Keeping Cocoa Hot, with its table, graph and diagram, printed in large type",
+    "Two matching mugs, and a third for the activity",
+    "A small plate to cover a mug",
+    "Warm tap water",
+    "A measuring cup",
+    "A kitchen thermometer, if you have one",
+    "A timer",
+    "Colored pencils",
+    "18 index cards",
+    "A towel and a sheet of foil"
+  ],
+  "vocabulary": [
+    {
+      "word": "integrate",
+      "meaning": "Put information from different places together so it makes one picture."
+    },
+    {
+      "word": "line graph",
+      "meaning": "A graph that shows how a number changes, with points joined by lines."
+    },
+    {
+      "word": "diagram",
+      "meaning": "A labeled drawing that shows the parts of something and how it works."
+    },
+    {
+      "word": "conduction",
+      "meaning": "Heat passing through materials that touch."
+    },
+    {
+      "word": "convection",
+      "meaning": "Heat carried away by moving air or liquid."
+    },
+    {
+      "word": "vacuum",
+      "meaning": "A space with almost no air or other matter in it."
+    }
+  ],
+  "prerequisites": [
+    "g7-r03-l04",
+    "g7-m01-l05"
+  ],
+  "checks": [
+    {
+      "id": "g7-r03-l05-c1",
+      "prompt": "Ask: 'The text says that at 30 minutes the covered mug was 9 degrees warmer than the open one. Show me that in the table and on the graph.'",
+      "lookFor": "Table: 50 for the mug with lid and 41 for the open mug at 30 minutes; 50 − 41 = 9. Graph: at 30 minutes on the bottom axis, the covered mug's line is above the open mug's line, about 9 degrees higher.",
+      "ifNotYet": "Lay a ruler under the 30-minute row and point to each column heading before reading. On the graph, go straight up from 30 and mark where you cross each line.",
+      "standards": [
+        "RST.6-8.7"
+      ],
+      "milestone": "Integrates numbers given in words with the same data in a table and a graph."
+    },
+    {
+      "id": "g7-r03-l05-c2",
+      "prompt": "Ask: 'Using the diagram and the text together, explain why the vacuum bottle lost only 3 degrees in an hour.'",
+      "lookFor": "Points to each part and links it to a sentence: the vacuum gap has almost no air, so heat can hardly cross by conduction or convection; the shiny walls reflect infrared rays back; the stopper keeps steam and warm air in. Ties it to the table (70 to 67) or the flat line on the graph.",
+      "ifNotYet": "Read Inside a vacuum bottle one sentence at a time, and after each one ask 'Point to that part on the diagram. Which kind of heat loss does it stop?'",
+      "standards": [
+        "RST.6-8.7"
+      ],
+      "milestone": "Integrates technical information in words with a diagram that shows it visually."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g7-r03-l05.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Words, tables, graphs and diagrams",
+        "instructions_parent": "Your child rereads the text with its table, graph and diagram on their own, then answers. Every answer should point to where in the words, table, graph or diagram it came from.",
+        "items": [
+          {
+            "type": "passage",
+            "numbered": true,
+            "figures": {
+              "Graph: Cooling": {
+                "kind": "coordinate",
+                "size": 12,
+                "x_step": 5,
+                "y_step": 5,
+                "y_start": 20,
+                "label_every": 2,
+                "x_label": "Minutes",
+                "y_label": "Temperature (°C)",
+                "segments": [
+                  {
+                    "x1": 0,
+                    "y1": 70,
+                    "x2": 10,
+                    "y2": 57
+                  },
+                  {
+                    "x1": 10,
+                    "y1": 57,
+                    "x2": 20,
+                    "y2": 48
+                  },
+                  {
+                    "x1": 20,
+                    "y1": 48,
+                    "x2": 30,
+                    "y2": 41
+                  },
+                  {
+                    "x1": 30,
+                    "y1": 41,
+                    "x2": 40,
+                    "y2": 36
+                  },
+                  {
+                    "x1": 40,
+                    "y1": 36,
+                    "x2": 50,
+                    "y2": 32
+                  },
+                  {
+                    "x1": 50,
+                    "y1": 32,
+                    "x2": 60,
+                    "y2": 29
+                  },
+                  {
+                    "x1": 0,
+                    "y1": 70,
+                    "x2": 10,
+                    "y2": 62
+                  },
+                  {
+                    "x1": 10,
+                    "y1": 62,
+                    "x2": 20,
+                    "y2": 55
+                  },
+                  {
+                    "x1": 20,
+                    "y1": 55,
+                    "x2": 30,
+                    "y2": 50
+                  },
+                  {
+                    "x1": 30,
+                    "y1": 50,
+                    "x2": 40,
+                    "y2": 45
+                  },
+                  {
+                    "x1": 40,
+                    "y1": 45,
+                    "x2": 50,
+                    "y2": 41
+                  },
+                  {
+                    "x1": 50,
+                    "y1": 41,
+                    "x2": 60,
+                    "y2": 38
+                  },
+                  {
+                    "x1": 0,
+                    "y1": 70,
+                    "x2": 10,
+                    "y2": 70
+                  },
+                  {
+                    "x1": 10,
+                    "y1": 70,
+                    "x2": 20,
+                    "y2": 69
+                  },
+                  {
+                    "x1": 20,
+                    "y1": 69,
+                    "x2": 30,
+                    "y2": 69
+                  },
+                  {
+                    "x1": 30,
+                    "y1": 69,
+                    "x2": 40,
+                    "y2": 68
+                  },
+                  {
+                    "x1": 40,
+                    "y1": 68,
+                    "x2": 50,
+                    "y2": 68
+                  },
+                  {
+                    "x1": 50,
+                    "y1": 68,
+                    "x2": 60,
+                    "y2": 67
+                  }
+                ],
+                "points": [
+                  {
+                    "x": 60,
+                    "y": 29,
+                    "label": "Open mug"
+                  },
+                  {
+                    "x": 60,
+                    "y": 38,
+                    "label": "Mug with lid"
+                  },
+                  {
+                    "x": 60,
+                    "y": 67,
+                    "label": "Vacuum bottle"
+                  }
+                ]
+              },
+              "Diagram: Inside": {
+                "kind": "figure",
+                "width": 6.2,
+                "height": 2.5,
+                "shapes": [
+                  {
+                    "rect": [
+                      0.6,
+                      0.2,
+                      1.6,
+                      1.8
+                    ],
+                    "fill": "gray",
+                    "stroke": "dark",
+                    "width": 1
+                  },
+                  {
+                    "rect": [
+                      0.72,
+                      0.32,
+                      1.36,
+                      1.68
+                    ],
+                    "fill": "white",
+                    "stroke": "none"
+                  },
+                  {
+                    "rect": [
+                      0.85,
+                      0.45,
+                      1.1,
+                      1.55
+                    ],
+                    "fill": "light",
+                    "stroke": "dark",
+                    "width": 1
+                  },
+                  {
+                    "rect": [
+                      0.92,
+                      0.52,
+                      0.96,
+                      1.15
+                    ],
+                    "fill": "water",
+                    "stroke": "none"
+                  },
+                  {
+                    "rect": [
+                      0.85,
+                      1.95,
+                      1.1,
+                      0.4
+                    ],
+                    "fill": "wood",
+                    "stroke": "dark",
+                    "width": 1
+                  },
+                  {
+                    "line": [
+                      1.95,
+                      2.15,
+                      2.6,
+                      2.15
+                    ],
+                    "width": 0.8
+                  },
+                  {
+                    "text": "Stopper keeps steam and warm air in",
+                    "at": [
+                      2.7,
+                      2.1
+                    ],
+                    "size": 9.5
+                  },
+                  {
+                    "line": [
+                      1.95,
+                      1.75,
+                      2.6,
+                      1.75
+                    ],
+                    "width": 0.8
+                  },
+                  {
+                    "text": "Shiny walls reflect heat rays back",
+                    "at": [
+                      2.7,
+                      1.7
+                    ],
+                    "size": 9.5
+                  },
+                  {
+                    "line": [
+                      2.0,
+                      1.15,
+                      2.6,
+                      1.15
+                    ],
+                    "width": 0.8
+                  },
+                  {
+                    "text": "Vacuum gap: almost no air, so heat can't",
+                    "at": [
+                      2.7,
+                      1.18
+                    ],
+                    "size": 9.5
+                  },
+                  {
+                    "text": "cross by conduction or convection",
+                    "at": [
+                      2.7,
+                      1.0
+                    ],
+                    "size": 9.5
+                  },
+                  {
+                    "line": [
+                      1.5,
+                      0.8,
+                      2.6,
+                      0.55
+                    ],
+                    "width": 0.8
+                  },
+                  {
+                    "text": "Hot drink",
+                    "at": [
+                      2.7,
+                      0.5
+                    ],
+                    "size": 9.5
+                  },
+                  {
+                    "text": "Outer wall",
+                    "at": [
+                      1.4,
+                      0.02
+                    ],
+                    "size": 9,
+                    "align": "center"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "type": "problem",
+            "text": "The text says the open mug \"lost 13 degrees in the first 10 minutes.\" Which two numbers in the table show this?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Without reading the labels, how can you tell which line on the graph belongs to the vacuum bottle?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "The text says the open mug \"cooled fastest at the start.\" Where on the graph can you see this?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Hamid takes cocoa in a mug with a lid on an hour-long bus ride. Going by the table, how many degrees will it lose? Is that closer to the open mug's loss or the vacuum bottle's?",
+            "answer": "lines",
+            "lines": 2,
+            "work": 0.8
+          },
+          {
+            "type": "problem",
+            "text": "Farida writes, \"At 40 minutes, the open mug was 45°C.\" Check the sentence against the table. What did Farida do wrong?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Find the text's claim about the vacuum bottle in both the table and the graph.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Which part of the diagram stops heat from crossing by conduction and convection? Quote the sentence in the text that explains it.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Lucía leaves an open mug of 70°C cocoa on the counter in a 21°C kitchen, like the test. Use the graph's shape to predict: at 70 minutes, would it be closer to 27°C or to 15°C? Explain.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Your cousin has three questions. Which form, words, table, graph or diagram, is best for each? (a) What was the exact temperature of the covered mug at 20 minutes? ___ (b) Which drink cooled fastest? ___ (c) Why does the vacuum bottle work? ___",
+            "answer": "none"
+          },
+          {
+            "type": "write",
+            "text": "Write two sentences, with numbers from the table, that describe the covered mug's line on the graph.",
+            "lines": 4
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read Keeping Cocoa Hot together, with its table, graph and diagram. Your child matches sentences to the table, picks lines on the graph, catches a misread number and links each part of the vacuum bottle to the heat loss it stops.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "The same results can be told in words, a table, a graph and a diagram. Strong readers move between all four.",
+        "show": {
+          "text": "Words, table, graph, diagram"
+        }
+      },
+      {
+        "type": "choose",
+        "say": "The text says the open mug lost 13 degrees in the first 10 minutes. Which table numbers prove it?",
+        "options": [
+          {
+            "text": "70 and 57"
+          },
+          {
+            "text": "57 and 48"
+          },
+          {
+            "text": "70 and 62"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Look in the Open mug column only.",
+          "Which numbers are at 0 minutes and 10 minutes? What is their difference?"
+        ],
+        "praise": "Yes. 70 − 57 = 13. The words gave the difference, and the table gave the two readings."
+      },
+      {
+        "type": "choose",
+        "say": "On the graph, which line belongs to the vacuum bottle?",
+        "options": [
+          {
+            "text": "The line that drops steeply, then levels off"
+          },
+          {
+            "text": "The line that slopes down steadily"
+          },
+          {
+            "text": "The line that stays almost flat near 70°C"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "The bottle lost only 3 degrees in an hour. Would its line drop a lot or a little?",
+          "A line that barely drops looks almost flat."
+        ],
+        "praise": "Right. A flat line means almost no change, just what the table shows: 70 to 67."
+      },
+      {
+        "type": "choose",
+        "say": "Ben writes: At 40 minutes, the open mug was 45°C. What went wrong?",
+        "options": [
+          {
+            "text": "Nothing. The table says 45°C."
+          },
+          {
+            "text": "He read the Mug with lid column. The open mug was 36°C."
+          },
+          {
+            "text": "He read the 50-minute row. The open mug was 45°C then."
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Find the 40-minute row. What does each column say?",
+          "45 is in the 40-minute row, but under which heading?"
+        ],
+        "praise": "Good catch. Checking the column heading keeps the words and the table in agreement."
+      },
+      {
+        "type": "sort",
+        "say": "Which part of the vacuum bottle stops each kind of heat loss?",
+        "bins": [
+          {
+            "text": "Vacuum gap"
+          },
+          {
+            "text": "Shiny walls"
+          },
+          {
+            "text": "Stopper"
+          }
+        ],
+        "items": [
+          {
+            "text": "Conduction through the walls",
+            "bin": 0
+          },
+          {
+            "text": "Convection in the air between the walls",
+            "bin": 0
+          },
+          {
+            "text": "Infrared rays given off by the drink",
+            "bin": 1
+          },
+          {
+            "text": "Steam escaping from the top",
+            "bin": 2
+          }
+        ],
+        "hints": [
+          "Reread Inside a vacuum bottle and match each sentence to a label on the diagram.",
+          "Rays are reflected. Steam leaves from the top. What is left for the gap?"
+        ],
+        "praise": "Nice. You joined the words and the diagram to explain how the bottle works."
+      },
+      {
+        "type": "choose",
+        "say": "Which form shows best, at a glance, that the open mug cooled fastest at the start?",
+        "options": [
+          {
+            "text": "The graph"
+          },
+          {
+            "text": "The diagram"
+          },
+          {
+            "text": "The list of materials"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Where can you see steep and flat parts?",
+          "Fast cooling looks like a steep drop. Which form shows steepness?"
+        ],
+        "praise": "Yes. The graph turns the table's numbers into a shape you can see."
+      },
+      {
+        "type": "done",
+        "say": "You moved between words, numbers, lines and pictures, and made them agree!",
+        "offscreen": "Find a chart or graph in a book, a newspaper or a weather app. Tell your grown-up what it shows in one sentence, with one number."
+      }
+    ]
+  }
+}

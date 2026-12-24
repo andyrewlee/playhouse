@@ -1,0 +1,129 @@
+{
+  "id": "k1-u08-l1",
+  "order": 1,
+  "title": "Letter Parade",
+  "strand": "literacy",
+  "domain": "letters",
+  "week": 29,
+  "standards": ["RF.K.1.d"],
+  "skills": ["abc-letter-names-upper"],
+  "foundations": ["P-LIT 3"],
+  "objective": "Names the letters your child has learned when they are mixed up.",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "Letter cards (to print)",
+    "your child's name card (to print)",
+    "letter tiles (to print)",
+    "a red card and a green card",
+    "4 feeling faces",
+    "a pot and spoon or toy drum",
+    "a shoebox",
+    "crayons"
+  ],
+  "manipulatives": ["letter-cards", "name-cards", "letter-tiles"],
+  "vocabulary": ["letter", "parade", "leader", "mixed up"],
+  "review": ["k1-u01-l3", "k1-u03-l2", "k1-u04-l2", "k1-u05-l2", "k1-u06-l2", "k1-u07-l2"],
+  "prerequisites": ["k1-u03-l2", "k1-u06-l2"],
+  "checks": [
+    {
+      "id": "k1-u08-l1-check",
+      "prompt": "During a floor parade on a review day, hold up 6 mixed cards: 3 name letters, 3 of M, S, A, T, P, I. Say: \"Who's marching now?\"",
+      "lookFor": "your child names at least 5 of 6 with no choices.",
+      "ifNotYet": "Not yet looks like: your child needs two choices or your model for most cards. Not yet, play the two-choice parade and note missed letters for week 33; got it, check again a week later.",
+      "standards": ["RF.K.1.d"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u08-l1.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Letter Parade Flags",
+        "skill_ids": ["abc-letter-names-upper"],
+        "instruction_for_parent": "Call one letter at a time in mixed order. Your child finds that flag, names the letter and colors the flag.",
+        "layout": "grid",
+        "items": [
+          {"letter": "M", "task": "name it and color the flag"},
+          {"letter": "T", "task": "name it and color the flag"},
+          {"letter": "I", "task": "name it and color the flag"},
+          {"letter": "S", "task": "name it and color the flag"}
+        ]
+      },
+      {
+        "title": "My Name Parade",
+        "skill_ids": ["abc-letter-names-upper"],
+        "instruction_for_parent": "Your child's name is printed big with a balloon over each letter. They name each letter left to right and color its balloon.",
+        "layout": "sequence",
+        "items": [
+          {
+            "letters": "{{name_letters}}",
+            "picture": "star",
+            "task": "name each letter and color its balloon"
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. The letters march in a mixed-up parade. They name the ones they know.",
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Tap the letter that starts your name.",
+        "hints": [
+          "Hmm, let's look again.",
+          "Which one starts your name?",
+          "This one starts your name. Tap it!"
+        ],
+        "praise": "You found the letter that starts your name.",
+        "parentCard": "Ask: Where else is that letter in your name?",
+        "options": [{"text": "{{child_name}}"}, {"picture": "letter-other-1"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Tap the M. M, {sound:m}, moon.",
+        "hints": [
+          "Hmm, let's look again.",
+          "M has two pointy hills. Which one?",
+          "This is M. Tap M."
+        ],
+        "praise": "You found M, with its two pointy hills.",
+        "parentCard": "Draw an M in the air together.",
+        "options": [{"letter": "M"}, {"letter": "I"}],
+        "answer": 0
+      },
+      {
+        "type": "show",
+        "say": "Who's marching now? Tell your grown-up.",
+        "hints": [
+          "Let's look again. What letter is this?",
+          "Is it S or A?",
+          "This is S, {sound:s}, sun. You say S."
+        ],
+        "praise": "You said S. S is curvy like a snake.",
+        "parentCard": "Thumbs-up when your child says the name.",
+        "show": {"letter": "S"}
+      },
+      {
+        "type": "choose",
+        "say": "Tap the P. P, {sound:p}, pig.",
+        "hints": [
+          "Hmm, let's look again.",
+          "P is a tall line with a bump. Which one?",
+          "This is P. Tap P."
+        ],
+        "praise": "You found P, a tall line with a round bump.",
+        "parentCard": "Ask: Can you find a P in this room?",
+        "options": [{"letter": "A"}, {"letter": "P"}],
+        "answer": 1
+      },
+      {
+        "type": "done",
+        "say": "All done! Next time the letters march on the floor.",
+        "offscreen": "Letter parade on the floor"
+      }
+    ]
+  }
+}

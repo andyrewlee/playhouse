@@ -1,0 +1,147 @@
+{
+  "id": "k1-u03-l4",
+  "order": 4,
+  "title": "Round and Round",
+  "strand": "literacy",
+  "domain": "prewriting",
+  "week": 12,
+  "standards": ["L.K.1.a"],
+  "skills": ["pmp-fine-motor", "wr-grip-posture"],
+  "foundations": ["P-PMP 3"],
+  "objective": "Draws a closed circle after watching an adult draw one.",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "circle playdough mat (to print)",
+    "ball stroke card (to print)",
+    "Round and Round printable (to print)",
+    "short fat crayons",
+    "playdough",
+    "a tray of salt or sand",
+    "big paper taped to a wall",
+    "a scarf or ribbon",
+    "big red and green cards",
+    "4 feelings faces"
+  ],
+  "manipulatives": ["playdough-mats", "stroke-cards"],
+  "vocabulary": ["circle", "round", "start", "close"],
+  "review": ["k1-u02-l4", "k1-u02-m1"],
+  "prerequisites": ["k1-u01-l4", "k1-u02-l4", "k1-u02-m1"],
+  "checks": [
+    {
+      "id": "k1-u03-l4-check",
+      "prompt": "On a later day, during drawing time, draw a circle on blank paper while your child watches. Give them a crayon. Say: Can you make one like mine?",
+      "lookFor": "on their own, a round shape whose ends meet or nearly meet, 2 of 3 tries.",
+      "ifNotYet": "Not yet looks like: a spiral, a scribble, an open C or a line. A week of sand, playdough and arm circles.",
+      "standards": ["L.K.1.a"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u03-l4.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Round and Round",
+        "skill_ids": ["pmp-fine-motor"],
+        "instruction_for_parent": "Finger only today. Your child puts a finger on the green dot and goes round to the dot again. Say: Start at the dot, round, and home.",
+        "layout": "trace",
+        "items": [
+          {
+            "stroke": "circle",
+            "size_cm": 10,
+            "start_dot": "top",
+            "pictures": ["ball"],
+            "task": "finger-trace a ball for the puppy"
+          },
+          {
+            "stroke": "circle",
+            "size_cm": 10,
+            "start_dot": "top",
+            "pictures": ["hen"],
+            "task": "finger-trace a nest for the hen"
+          }
+        ]
+      },
+      {
+        "title": "A Pond for Duck",
+        "skill_ids": ["pmp-fine-motor", "wr-grip-posture"],
+        "instruction_for_parent": "Draw one circle in the model box while your child watches. Then they draw a big pond for the duck with a short crayon. No lines to stay inside.",
+        "layout": "free-draw",
+        "items": [
+          {
+            "pictures": ["duck"],
+            "model": "circle",
+            "task": "draw a big circle pond around or near the duck"
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. They watch a circle being drawn, then go round with their finger.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Watch. Start at the dot. Round and home!",
+        "praise": "You watched the circle close.",
+        "parentCard": "Draw a circle in the air with your child as it plays.",
+        "show": {"picture": "top"}
+      },
+      {
+        "type": "trace",
+        "say": "Help Ladybug go round to her leaf.",
+        "hints": [
+          "Hmm, let's listen again.",
+          "Follow the round path. The leaf glows at the start.",
+          "Watch Ladybug go round. Now you do it."
+        ],
+        "praise": "You went all the way round and back home.",
+        "parentCard": "Say: round, round, home.",
+        "glyph": "O",
+        "case": "upper"
+      },
+      {
+        "type": "trace",
+        "say": "Roll the ball round the pond.",
+        "hints": [
+          "Hmm, let's listen again.",
+          "Start at the green dot and keep going round.",
+          "Watch the ball go round. Now you roll it."
+        ],
+        "praise": "You closed the circle round the pond.",
+        "parentCard": "Point to the start dot first.",
+        "glyph": "O",
+        "case": "upper"
+      },
+      {
+        "type": "say-aloud",
+        "say": "Draw a big circle in the air!",
+        "hints": [
+          "Let's listen again.",
+          "Point your finger. Start up high.",
+          "Watch your grown-up. Round and round, back home!"
+        ],
+        "praise": "You drew a big circle in the air.",
+        "parentCard": "Do it with your child. Tap thumbs-up when their circle closes."
+      },
+      {
+        "type": "trace",
+        "say": "Fly the bee round the flower and home again.",
+        "hints": [
+          "Where does the bee start?",
+          "Go round and round. Did the bee get back to the dot?",
+          "Watch: round and home. Now you fly it!"
+        ],
+        "praise": "Round and home! Your bee made a closed circle.",
+        "parentCard": "Ask: Did the bee get back home?",
+        "glyph": "O",
+        "case": "upper"
+      },
+      {
+        "type": "done",
+        "say": "All done! Next time, sand and crayons.",
+        "offscreen": "Big arm circles, sand ponds, playdough snake, then a crayon pond"
+      }
+    ]
+  }
+}

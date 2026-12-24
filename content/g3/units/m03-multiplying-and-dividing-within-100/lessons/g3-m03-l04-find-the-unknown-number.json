@@ -1,0 +1,179 @@
+{
+  "id": "g3-m03-l04",
+  "order": 4,
+  "title": "Find the unknown number",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.OA.A.4", "MP2"],
+  "objective": "Your child finds the unknown whole number in a multiplication or division equation with three numbers, wherever the unknown sits: 8 × ? = 48, ? ÷ 6 = 7, 5 = ? ÷ 3 or 6 × 6 = ?. They read each equation as a question, use a times fact to answer it and check by putting the number back in.",
+  "objectiveChild": "I can find the missing number in a times or division equation and check it.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "6 opaque cups",
+    "About 60 dried beans, crackers or cereal pieces",
+    "Small sticky notes",
+    "Index cards",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "equation", "meaning": "A number sentence with an equal sign, which says both sides are worth the same. 8 × 6 = 48 is an equation."},
+    {"word": "unknown", "meaning": "The number we don't know yet. We show it with a symbol, like ?, an empty box or a letter."},
+    {"word": "equal sign", "meaning": "The sign =. It means 'is the same amount as', not 'the answer comes next'."}
+  ],
+  "prerequisites": ["g3-m03-l03", "g3-m02-l04"],
+  "checks": [
+    {
+      "id": "g3-m03-l04-c1",
+      "prompt": "Write 8 × ? = 48 and ? ÷ 6 = 7. Say: 'What number goes in place of each question mark? How do you know?'",
+      "lookFor": "6, because 8 × 6 = 48, and 42, because 6 × 7 = 42 so 42 ÷ 6 = 7.",
+      "ifNotYet": "Read each equation aloud as a question ('8 times what is 48?') and build it with counters. Do two a day for a week, then ask again.",
+      "standards": ["3.OA.A.4"],
+      "milestone": "All checks right on one day, each answer checked by putting it back in."
+    },
+    {
+      "id": "g3-m03-l04-c2",
+      "prompt": "Write 5 = ? ÷ 3 and 36 = 4 × ?. Say: 'Find the unknown in each one, then check it.'",
+      "lookFor": "15, checked with 15 ÷ 3 = 5, and 9, checked with 4 × 9 = 36. Your child is not thrown by the equal sign coming first.",
+      "ifNotYet": "Play Cover-Up Equations (in this lesson's hands-on activities) with the equal sign on the left for a week. Then ask again.",
+      "standards": ["3.OA.A.4"],
+      "milestone": "All checks right on one day, each answer checked by putting it back in."
+    },
+    {
+      "id": "g3-m03-l04-c3",
+      "prompt": "Write 56 ÷ ? = 8. Say: 'What is the unknown? Tell me the question this equation asks.'",
+      "lookFor": "7, and a question such as '56 divided by what makes 8?' or '8 times what makes 56?'.",
+      "ifNotYet": "Write each new equation's fact family next to it for a week, so your child sees which times fact holds the unknown. Then ask again.",
+      "standards": ["3.OA.A.4"],
+      "milestone": "All checks right on one day, each answer checked by putting it back in."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m03-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Find the unknown number",
+        "instructions_parent": "Read the story problems aloud if that helps. Your child writes the unknown number in each box, then checks it with the matching times or division fact, out loud or in the margin.",
+        "items": [
+          {"type": "equation", "text": "Chidi lays 24 stickers in 3 equal rows. How many in each row?", "expression": "3 × ___ = 24"},
+          {"type": "equation", "expression": "___ × 5 = 35"},
+          {"type": "equation", "expression": "6 × 9 = ___"},
+          {"type": "equation", "text": "28 children make teams of 7. How many teams?", "expression": "28 ÷ ___ = 7"},
+          {"type": "equation", "text": "Ingrid shares some grapes among 8 friends, and each gets 4. How many grapes were there?", "expression": "___ ÷ 8 = 4"},
+          {"type": "equation", "expression": "9 = ___ ÷ 2"},
+          {"type": "equation", "text": "64 crayons fill 8 boxes, the same number in each. How many crayons in a box?", "expression": "64 = 8 × ___"},
+          {"type": "equation", "expression": "6 = 42 ÷ ___"},
+          {"type": "equation", "expression": "___ ÷ 9 = 9"},
+          {"type": "problem", "text": "Elena says 40 ÷ ___ = 5, so the unknown is 35. Is Elena right? Fix it and check.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "The ? stands for a number we don't know yet. 8 × ? = 48 asks: 8 times what makes 48?", "show": {"text": "8 × ? = 48"}},
+      {
+        "type": "equation",
+        "say": "8 × ? = 48. What number is hiding?",
+        "a": 8,
+        "b": 6,
+        "op": "×",
+        "unknown": "b",
+        "options": [5, 6, 40],
+        "answer": 6,
+        "hints": [
+          "Count by 8s to 48, and keep track of how many 8s you say.",
+          "8 × 5 is 40. Add one more 8. Do you have 48 now?"
+        ],
+        "praise": "You read the equation as a question and answered it."
+      },
+      {
+        "type": "equation",
+        "say": "? ÷ 6 = 7. What number shared into 6 equal groups makes 7 in each group?",
+        "a": 42,
+        "b": 6,
+        "op": "÷",
+        "unknown": "a",
+        "options": [13, 36, 42],
+        "answer": 42,
+        "hints": [
+          "There are 6 groups with 7 in each. Which times fact tells about that?",
+          "Count by 7s, 6 times. Hold up a finger for each 7."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "5 = ? ÷ 3. What number divided by 3 makes 5?",
+        "a": 15,
+        "b": 3,
+        "op": "÷",
+        "unknown": "a",
+        "resultFirst": true,
+        "options": [8, 15, 18],
+        "answer": 15,
+        "hints": [
+          "The equal sign says both sides are the same. Which number splits into 3 equal groups of 5?",
+          "3 groups of 5 is 3 × 5. Count by 5s, 3 times."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "56 ÷ ? = 8. What is the unknown number?",
+        "a": 56,
+        "b": 7,
+        "op": "÷",
+        "unknown": "b",
+        "options": [6, 7, 9],
+        "answer": 7,
+        "hints": [
+          "Think: 8 times what makes 56?",
+          "8 × 5 is 40 and 8 × 2 is 16. How many 8s is that?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "36 = 4 × ?. What is the unknown number?",
+        "a": 4,
+        "b": 9,
+        "op": "×",
+        "unknown": "b",
+        "resultFirst": true,
+        "options": [8, 9, 32],
+        "answer": 9,
+        "hints": [
+          "Read it as: 4 times what makes 36? Count by 4s.",
+          "4 × 10 is 40. Take away one 4 from 40. How many 4s are left?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "6 × 6 = ?. Sometimes the unknown is the product.",
+        "a": 6,
+        "b": 6,
+        "op": "×",
+        "options": [12, 36, 66],
+        "answer": 36,
+        "hints": [
+          "It is a square fact. What is 5 × 6? Then add one more group.",
+          "5 × 6 is 30. Count on 6 more from 30."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What number makes 7 × ? = 63 true?",
+        "options": [{"numeral": 8}, {"numeral": 9}, {"numeral": 56}],
+        "answer": 1,
+        "hints": [
+          "Count by 7s to 63, and keep track of how many 7s you say.",
+          "7 × 10 is 70. 63 is one 7 less than 70. How many 7s is that?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found unknown numbers in all kinds of equations and checked them.",
+        "offscreen": "Write three equations with a sticky note covering one number. Ask a grown-up to find the hidden numbers, then check their answers."
+      }
+    ]
+  }
+}

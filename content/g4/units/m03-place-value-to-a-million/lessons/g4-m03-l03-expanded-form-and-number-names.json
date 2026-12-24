@@ -1,0 +1,153 @@
+{
+  "id": "g4-m03-l03",
+  "order": 3,
+  "title": "Expanded form and number names",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NBT.A.2", "4.NBT.A.1"],
+  "objective": "Your child writes any number up to 1,000,000 in three ways: with digits (305,670), with a number name (three hundred five thousand, six hundred seventy) and in expanded form (300,000 + 5,000 + 600 + 70), and moves between them. They also rename numbers by regrouping, such as 34 thousands and 6 hundreds as 34,600, using the fact that each place is ten of the place to its right.",
+  "objectiveChild": "I can write a big number with digits, with words and in expanded form.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The place-value chart and digit cards",
+    "Paper place-value disks",
+    "Index cards for arrow cards: 9 cards each for the hundred thousands, ten thousands, thousands, hundreds, tens and ones",
+    "Scissors",
+    "A stuffed animal to play Teddy",
+    "15 index cards for the game",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "standard form", "meaning": "A number written with digits, such as 305,670."},
+    {"word": "expanded form", "meaning": "A number written as the sum of what each digit is worth: 300,000 + 5,000 + 600 + 70."},
+    {"word": "number name", "meaning": "A number written in words: three hundred five thousand, six hundred seventy."}
+  ],
+  "prerequisites": ["g4-m03-l02"],
+  "checks": [
+    {
+      "id": "g4-m03-l03-c1",
+      "prompt": "Write 630,074. Say: 'Write this number in expanded form and with its number name.'",
+      "lookFor": "600,000 + 30,000 + 70 + 4, and six hundred thirty thousand, seventy-four. No parts for the places with a 0.",
+      "ifNotYet": "Build the number with arrow cards, then pull the cards apart and write each card as one part of the sum. Do two numbers a day for a week, then ask again.",
+      "standards": ["4.NBT.A.2"],
+      "milestone": "All checks right on one day, with zeros handled correctly."
+    },
+    {
+      "id": "g4-m03-l03-c2",
+      "prompt": "Write 500,000 + 2,000 + 90 + 1. Say: 'Write this as a number with digits.'",
+      "lookFor": "502,091, with zeros in the ten thousands and hundreds places.",
+      "ifNotYet": "Stack the matching arrow cards on top of each other to see the number. Then write it on blanks with a comma, putting a 0 in each place with no card. Practice for a week, then ask again.",
+      "standards": ["4.NBT.A.2"],
+      "milestone": "All checks right on one day, with zeros handled correctly."
+    },
+    {
+      "id": "g4-m03-l03-c3",
+      "prompt": "Say: 'What number is 25 thousands and 4 hundreds? How many hundreds is 1,200?'",
+      "lookFor": "25,400, and 12 hundreds. Your child explains that 10 hundreds make a thousand.",
+      "ifNotYet": "Build 12 hundreds disks, trade 10 of them for a thousands disk and read the number. Do a few of these over the week, then ask again.",
+      "standards": ["4.NBT.A.1"],
+      "milestone": "All checks right on one day, with zeros handled correctly."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m03-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Expanded form and number names",
+        "instructions_parent": "Your child writes expanded forms and number names on the lines and numbers in the boxes. Remind them that a zero digit gets no part in expanded form.",
+        "items": [
+          {"type": "problem", "text": "A school's fun run raised $4,215. Write 4,215 in expanded form.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write 36,904 in expanded form.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write 580,027 in expanded form.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write 20,000 + 4,000 + 300 + 6 with digits.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Write 700,000 + 5,000 + 60 with digits.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Write 900,000 + 9 with digits.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "A stadium has sixty thousand, four hundred eleven seats. Write that number in expanded form.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A house costs $403,250. Write the number name for 403,250, as you would on a check.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A recycling center packs cans in bags of 1,000 and boxes of 100. Today it filled 52 bags and 3 boxes. How many cans is that? Write it with digits.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Craft sticks come in packs of 100. Dev has 15 packs. How many sticks is that? How many packs would 4,700 sticks fill?", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Expanded form shows what each digit is worth, added together.", "show": {"text": "305,670 = 300,000 + 5,000 + 600 + 70"}},
+      {
+        "type": "choose",
+        "say": "Which is the expanded form of 48,092?",
+        "options": [{"text": "40,000 + 8,000 + 90 + 2"}, {"text": "40,000 + 8,000 + 900 + 2"}, {"text": "4,000 + 800 + 90 + 2"}],
+        "answer": 0,
+        "hints": [
+          "Which place holds the 0? A place with a 0 needs no part in the sum.",
+          "The 9 is in the tens place. What is 9 tens worth?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number is 600,000 + 20,000 + 7,000 + 400 + 5?",
+        "options": [{"text": "620,745"}, {"text": "627,405"}, {"text": "62,745"}],
+        "answer": 1,
+        "hints": [
+          "Which place has no part in the sum? That place gets a 0.",
+          "There are 6 hundred thousands, 2 ten thousands and 7 thousands before the comma. What three digits come after the comma?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is seventy thousand, three hundred eight in expanded form?",
+        "options": [{"text": "70,000 + 3,000 + 8"}, {"text": "7,000 + 300 + 8"}, {"text": "70,000 + 300 + 8"}],
+        "answer": 2,
+        "hints": [
+          "Seventy thousand is the part before the comma. How do you write it with digits?",
+          "Three hundred eight is the part after the comma. Is the 3 worth 3 hundreds or 3 thousands?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number is the same as 34 thousands and 6 hundreds?",
+        "options": [{"text": "3,460"}, {"text": "34,600"}, {"text": "340,600"}],
+        "answer": 1,
+        "hints": [
+          "34 thousands go before the comma. How do you write that part?",
+          "After the comma you need hundreds, tens and ones. How many of each?"
+        ],
+        "praise": "You put the thousands before the comma and the hundreds after it."
+      },
+      {
+        "type": "sort",
+        "say": "Find the 5 in each number. Is it worth 5,000 or 50,000?",
+        "bins": [{"text": "The 5 is worth 5,000"}, {"text": "The 5 is worth 50,000"}],
+        "items": [
+          {"text": "45,210", "bin": 0},
+          {"text": "152,908", "bin": 1},
+          {"text": "85,000", "bin": 0},
+          {"text": "350,412", "bin": 1},
+          {"text": "5,317", "bin": 0},
+          {"text": "958,001", "bin": 1}
+        ],
+        "hints": [
+          "Find the 5 in each number. Is it right before the comma, or one place further left?",
+          "A 5 right before the comma is in the thousands place. One place to its left is the ten thousands place."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In 444,444, the 4 in the thousands place is worth 4,000. What is the 4 just to its left worth?",
+        "options": [{"text": "400"}, {"text": "4,400"}, {"text": "40,000"}],
+        "answer": 2,
+        "hints": [
+          "A digit is worth ten times what it would be worth in the place to its right. What is ten 4,000s?",
+          "The place to the left of the thousands is the ten thousands. How do you write 4 ten thousands?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You wrote big numbers with digits, words and expanded form.",
+        "offscreen": "Pick a big number you see today and say it three ways: with digits, with words and as a sum of what each digit is worth."
+      }
+    ]
+  }
+}

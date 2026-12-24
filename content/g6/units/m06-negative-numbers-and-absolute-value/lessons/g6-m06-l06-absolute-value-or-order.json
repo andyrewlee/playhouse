@@ -1,0 +1,154 @@
+{
+  "id": "g6-m06-l06",
+  "order": 6,
+  "title": "Absolute value or order?",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.NS.C.7.d", "MP3"],
+  "objective": "Your child learns to tell a statement about order (which number is greater or less) apart from a statement about absolute value (which amount is bigger in size). For negative numbers the two point opposite ways: a balance less than −30 dollars is a debt greater than 30 dollars, and −60 feet is lower than −20 feet but farther from sea level. They translate between the two kinds of statement and explain which one a situation is asking about.",
+  "objectiveChild": "I can tell whether a statement is about order or about absolute value, and explain why a balance less than −30 dollars means a debt greater than 30 dollars.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Masking tape",
+    "A marker",
+    "Sticky notes",
+    "Small paper squares for IOU slips",
+    "Index cards",
+    "Two colored pencils",
+    "A hairbrush or spoon to use as a microphone",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "order statement", "meaning": "A statement about where numbers sit on the number line, using greater than or less than. −50 < −30 is an order statement."},
+    {"word": "absolute value statement", "meaning": "A statement about how big amounts are, no matter their direction. |−50| > |−30| says −50 is farther from 0."},
+    {"word": "balance", "meaning": "How much money is in an account. A negative balance means money is owed."},
+    {"word": "elevation", "meaning": "How high or low a place is compared with sea level. Lower elevation means a smaller (more negative) number."}
+  ],
+  "prerequisites": ["g6-m06-l04", "g6-m06-l05"],
+  "checks": [
+    {
+      "id": "g6-m06-l06-c1",
+      "prompt": "Say: 'An account balance is less than −30 dollars. Give me two balances it could be. Is the debt more than 30 dollars or less than 30 dollars? Explain.'",
+      "lookFor": "Balances such as −31 or −50 dollars. The debt is more than 30 dollars, because a balance farther left than −30 is farther from 0, so its absolute value is greater than 30.",
+      "ifNotYet": "Mark −30 on the number line. Ask 'Which way is less than −30?' and have your child point to some balances there, then measure each one's distance from 0 with string. Do one money story a day for a week.",
+      "standards": ["6.NS.C.7.d", "MP3"],
+      "milestone": "All checks right on one day, with each answer naming whether it is about order or about absolute value."
+    },
+    {
+      "id": "g6-m06-l06-c2",
+      "prompt": "Write −12 and −4. Say: 'Write one true statement about their order and one true statement about their absolute values. Why do the signs point different ways?'",
+      "lookFor": "−12 < −4 and |−12| > |−4|. −12 is farther left, so it is less, but it is also farther from 0, so its absolute value is greater.",
+      "ifNotYet": "Place both numbers on the number line in one color, then draw their distances to 0 in another color. Ask 'Which is farther left? Which line is longer?' Do one pair a day for a week.",
+      "standards": ["6.NS.C.7.d"],
+      "milestone": "All checks right on one day, with each answer naming whether it is about order or about absolute value."
+    },
+    {
+      "id": "g6-m06-l06-c3",
+      "prompt": "Say: 'Riley says −60 feet is greater than −20 feet because 60 is bigger than 20. What does Riley probably mean, and how should Riley say it correctly?'",
+      "lookFor": "Riley means −60 feet is deeper, farther from sea level: |−60| > |−20|. But as numbers, −60 < −20, because −60 is lower. Your child says both statements and which one is about depth.",
+      "ifNotYet": "Put both elevations on the wall number line. Ask 'Which is lower? Which is farther from sea level?' Talk through one pair of elevations a day for a week.",
+      "standards": ["6.NS.C.7.d", "MP3"],
+      "milestone": "All checks right on one day, with each answer naming whether it is about order or about absolute value."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m06-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Absolute value or order?",
+        "instructions_parent": "Your child answers each problem and, where asked, says whether the statement is about order (which number is less) or about absolute value (how far from 0).",
+        "items": [
+          {"type": "problem", "text": "Write an order statement and an absolute value statement for −9 and −2.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A balance is greater than −65 dollars but below 0. Is the debt more than or less than 65 dollars?", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "Which is the bigger debt: a balance of −18 dollars or −81 dollars?", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "Which is colder: −14 °C or −4 °C? Is that about order or about absolute value?", "answer": "box", "box_width": 1.9},
+          {"type": "problem", "text": "A submarine is deeper than 200 meters. Write its elevation as an inequality.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Name a temperature that is less than −13 °C. How many degrees below zero is it?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Is \"−3 is farther from 0 than 2\" true? Is it about order or absolute value?", "answer": "box", "box_width": 1.9},
+          {"type": "problem", "text": "Yusuf's balance is −40 dollars and Hana's is −15 dollars. Write one true sentence about whose balance is lower and one about who owes more.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "True or false: if a < b < 0, then |a| > |b|. Explain with an example.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A weather report says \"temperatures will fall below −20 °C\". Rewrite it using the words \"more than\" and \"below zero\".", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "A balance less than negative 30 dollars is a debt of more than 30 dollars. For negative numbers, order and size point opposite ways.", "show": [{"text": "−50 < −30"}, {"text": "|−50| > |−30|"}]},
+      {
+        "type": "choose",
+        "say": "Which balance shows a debt of more than 30 dollars?",
+        "options": [{"text": "−25 dollars"}, {"text": "+30 dollars"}, {"text": "−45 dollars"}],
+        "answer": 2,
+        "hints": [
+          "A debt is a negative balance. Which balances are negative?",
+          "For each negative balance, how far is it from 0? Which distance is more than 30?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "These statements are about negative 12 and negative 4. Which two statements are both true?",
+        "options": [{"text": "−12 < −4 and |−12| > |−4|"}, {"text": "−12 > −4 and |−12| > |−4|"}, {"text": "−12 < −4 and |−12| < |−4|"}],
+        "answer": 0,
+        "hints": [
+          "First the order: which number is farther left on the number line?",
+          "Now the absolute values: which number is farther from 0?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is each statement about order or about absolute value?",
+        "bins": [{"text": "About order"}, {"text": "About absolute value"}],
+        "items": [
+          {"text": "It is colder today than yesterday", "bin": 0},
+          {"text": "The diver is more than 20 meters below the surface", "bin": 1},
+          {"text": "The balance dropped below −30 dollars", "bin": 0},
+          {"text": "The debt is greater than 30 dollars", "bin": 1},
+          {"text": "−7 °C is warmer than −10 °C", "bin": 0},
+          {"text": "The temperature is 15 degrees away from zero", "bin": 1}
+        ],
+        "hints": [
+          "Does the statement say which is higher, lower, warmer or colder? Or does it say how big or how far?",
+          "Words like below, colder and warmer compare positions. Words like more than 20 meters, debt and away from zero describe a size."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The temperature is less than negative 10 degrees. Which must be true?",
+        "options": [{"text": "It is less than 10 degrees below zero"}, {"text": "It is more than 10 degrees below zero"}, {"text": "It is between negative 10 and 0 degrees"}],
+        "answer": 1,
+        "hints": [
+          "Name a temperature that is less than negative 10. Is it above or below negative 10 on a thermometer?",
+          "How far below zero is the temperature you named?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Riley says negative 60 feet is greater than negative 20 feet because 60 is bigger. What is a correct way to say what Riley means?",
+        "options": [{"text": "−60 feet is deeper: |−60| > |−20|, but −60 < −20"}, {"text": "−60 > −20, so negative 60 feet is higher"}, {"text": "|−60| < |−20|, so negative 60 feet is closer to sea level"}],
+        "answer": 0,
+        "hints": [
+          "Is negative 60 feet higher or lower than negative 20 feet?",
+          "Which elevation is farther from sea level? That is a statement about absolute value."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which account is in more debt, a balance of negative 75 dollars or negative 120 dollars?",
+        "options": [{"text": "−75 dollars, because −75 > −120"}, {"text": "They are in the same amount of debt"}, {"text": "−120 dollars, because |−120| > |−75|"}],
+        "answer": 2,
+        "hints": [
+          "More debt is about the size of the amount owed. Is that order or absolute value?",
+          "Find how far each balance is from 0. Which is farther?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You told order statements apart from absolute value statements, even when they point opposite ways.",
+        "offscreen": "Listen for words like deeper, colder, owes more and lower this week. Ask yourself: is that about order or about size?"
+      }
+    ]
+  }
+}

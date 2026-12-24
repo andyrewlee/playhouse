@@ -1,0 +1,161 @@
+{
+  "id": "k2-u04-l06",
+  "order": 6,
+  "title": "Numerals 6 to 10",
+  "strand": "math",
+  "domain": "counting-cardinality",
+  "standards": ["K.CC.A.3", "K.CC.B.5"],
+  "skills": ["cc-numeral-recognize"],
+  "items": [
+    "cc-numeral-recognize.6",
+    "cc-numeral-recognize.7",
+    "cc-numeral-recognize.8",
+    "cc-numeral-recognize.9",
+    "cc-numeral-recognize.10"
+  ],
+  "foundations": ["ELOF P-MATH 5", "CA PLF Number Sense 1.2"],
+  "objective": "I can read the numbers 6, 7, 8, 9 and 10 and match each one to a group.",
+  "objectiveChild": "I can read the numbers 6, 7, 8, 9 and 10 and match each one to a group.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "numeral cards 0-10",
+    "about 60 small objects (dried beans, buttons, cereal or small building bricks)",
+    "5 small cups or paper muffin liners",
+    "a marker and 5 sticky notes or slips of paper",
+    "a basket of real fruit or toy food"
+  ],
+  "manipulatives": ["numeral-cards", "dot-cards", "five-frame", "race-board", "counters"],
+  "vocabulary": [
+    "number",
+    "numeral",
+    "six",
+    "seven",
+    "eight",
+    "nine",
+    "ten",
+    "one more",
+    "staircase",
+    "match",
+    "how many",
+    "zero means none"
+  ],
+  "review": ["k2-u04-l05", "k2-u02-l06", "k2-u03-l05", "k2-u01-l06"],
+  "checks": [
+    {
+      "id": "k2-u04-l06-check",
+      "prompt": "During the Day 2 game or the fruit basket, mix numeral cards 6 to 10 with 2 and 4. \"What number is this?\" for each. Then make a group of 8 and a group of 6. \"Find the card that matches this group.\"",
+      "lookFor": "Names 6, 7, 8, 9 and 10 in mixed order and matches both groups to the right card by counting.",
+      "ifNotYet": "Almost: Names most, but mixes 6 and 9, or needs the dot card to name 7 to 10; matches with help.\nNot yet: Names 1 or 2 of the new numerals, even with a choice of two.",
+      "standards": ["K.CC.A.3"],
+      "ifEasy": "Number order: Mix cards 0 to 10 and lay them in order. Then turn one face down: \"Which number is hiding?\"",
+      "milestone": "Reads 6, 7, 8, 9 and 10 in mixed order and matches each to a set of that many, in 4 of 5 tries on 2 different days, in 2 formats (seed cups or the race board, and the app or printable)."
+    }
+  ],
+  "printablePdfs": ["printables/u04/k2-u04-l06.pdf"],
+  "printableSpec": {
+    "page_title": "Numbers 6 to 10",
+    "instructions_for_parent": "Read each line aloud. Your child touches and counts each group, then circles the matching number. Name the numerals together: 6 has a round tummy, 8 is a snowman, 9 has a round head on top, 10 is a 1 and a 0. Writing these numbers is optional.",
+    "sections": [
+      {
+        "type": "count_and_circle",
+        "prompt": "Count each group. Circle the number that tells how many.",
+        "items": [
+          {"picture": "apple", "count": 6, "choices": [9, 6, 3]},
+          {"picture": "pear", "count": 8, "choices": [8, 3, 6]},
+          {"picture": "cherry", "count": 9, "choices": [6, 9, 2]}
+        ]
+      },
+      {
+        "type": "dot_card_row",
+        "prompt": "Quick look! How many dots? Say the number.",
+        "cards": [7, 10, 6, 8]
+      },
+      {
+        "type": "number_line",
+        "prompt": "Say the numbers from 1 to 10. Say the missing numbers. Write them if you like.",
+        "from": 1,
+        "to": 10,
+        "blanks": [6, 8, 9]
+      },
+      {"type": "draw_box", "prompt": "Draw 7 seeds in the garden. Count them out loud.", "lines": 0}
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "This is 6. Six has a round tummy at the bottom.",
+        "show": {"numeral": "6"}
+      },
+      {
+        "type": "count",
+        "say": "Count the pears. How many?",
+        "hints": ["Touch each pear once. What was the last number you said?"],
+        "picture": "pear",
+        "count": 6,
+        "arrangement": "line",
+        "options": [6, 3],
+        "answer": 6
+      },
+      {"type": "show", "say": "This is 8. It looks like a snowman.", "show": {"numeral": "8"}},
+      {
+        "type": "count",
+        "say": "Count the cherries. How many?",
+        "hints": ["Count each cherry once. Which numeral matches the last number?"],
+        "picture": "cherry",
+        "count": 8,
+        "arrangement": "ten-frame",
+        "options": [6, 8],
+        "answer": 8
+      },
+      {
+        "type": "show",
+        "say": "This is 9. Nine has its round head at the top.",
+        "show": {"numeral": "9"}
+      },
+      {
+        "type": "choose",
+        "say": "Tap the 9.",
+        "hints": ["Which one has its round part at the top?"],
+        "options": [{"numeral": "6"}, {"numeral": "9"}],
+        "answer": 1
+      },
+      {
+        "type": "show",
+        "say": "This is 7. A line across, then a slide down.",
+        "show": {"numeral": "7"}
+      },
+      {
+        "type": "count",
+        "say": "Count the carrots. How many?",
+        "hints": ["Count slowly. Which numeral matches the last number you said?"],
+        "picture": "carrot",
+        "count": 7,
+        "arrangement": "line",
+        "options": [7, 10, 4],
+        "answer": 7
+      },
+      {"type": "show", "say": "This is 10. Ten is a 1 and a 0 together.", "show": {"numeral": "10"}},
+      {
+        "type": "count",
+        "say": "Count the strawberries. How many?",
+        "hints": ["Is the ten frame full? How many make a full ten frame?"],
+        "picture": "strawberry",
+        "count": 10,
+        "arrangement": "ten-frame",
+        "options": [8, 10, 6],
+        "answer": 10
+      },
+      {
+        "type": "choose",
+        "say": "Tap the 8.",
+        "hints": ["Which numeral looks like a snowman?"],
+        "options": [{"numeral": "8"}, {"numeral": "6"}, {"numeral": "9"}],
+        "answer": 0
+      },
+      {"type": "done", "say": "You read 6, 7, 8, 9 and 10, and you counted to check!"}
+    ]
+  }
+}

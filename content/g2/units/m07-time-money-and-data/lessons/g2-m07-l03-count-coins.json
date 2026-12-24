@@ -1,0 +1,155 @@
+{
+  "id": "g2-m07-l03",
+  "order": 3,
+  "title": "Count coins",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.MD.C.8", "MP7"],
+  "objective": "Your child knows the penny (1¢), nickel (5¢), dime (10¢) and quarter (25¢), and finds the value of a mixed group of coins by starting with the coins worth the most and counting on. They solve short word problems about coins and write amounts with the cent sign after the number, such as 47¢.",
+  "objectiveChild": "I can count coins and write how many cents with the ¢ sign.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "Real coins: 4 quarters, 10 dimes, 10 nickels and 20 pennies",
+    "4 small cups or bowls",
+    "Tape or sticky notes for cup labels",
+    "Two dice",
+    "A pencil and paper"
+  ],
+  "vocabulary": [
+    {"word": "cent", "meaning": "The smallest amount of money in the United States. A penny is 1 cent."},
+    {"word": "¢", "meaning": "The cent sign. It goes after the number: 25¢ means 25 cents."},
+    {"word": "value", "meaning": "How much a coin or a group of coins is worth."},
+    {"word": "count on", "meaning": "Start from the number you have and keep counting from there."}
+  ],
+  "prerequisites": ["g2-m07-l01", "g2-m03-l03"],
+  "checks": [
+    {
+      "id": "g2-m07-l03-c1",
+      "prompt": "Put out 1 quarter, 2 dimes, 1 nickel and 3 pennies, mixed up. Say: 'How much money is this? Write it with the cent sign.'",
+      "lookFor": "53¢, counted from the biggest coin: 25, 35, 45, 50, 51, 52, 53, and written with ¢ after the number.",
+      "ifNotYet": "Play Coin Cups (in this lesson's hands-on activities) for a few minutes a day for a week, sorting the coins into cups before counting.",
+      "standards": ["2.MD.C.8"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g2-m07-l03-c2",
+      "prompt": "Say: 'Show me 36¢ with coins. Now show 36¢ a different way.'",
+      "lookFor": "Two correct sets, such as 1 quarter, 1 dime and 1 penny, and 3 dimes, 1 nickel and 1 penny.",
+      "ifNotYet": "Show 25¢ three ways together (a quarter; 2 dimes and a nickel; 5 nickels), then try 36¢ again on a new day.",
+      "standards": ["2.MD.C.8"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g2-m07-l03-c3",
+      "prompt": "Say: 'Maya has 3 dimes and 2 nickels in her pocket. How many cents does she have?'",
+      "lookFor": "40¢, counted as 10, 20, 30, 35, 40.",
+      "ifNotYet": "Act the story out with real coins for a few days before telling it without coins.",
+      "standards": ["2.MD.C.8"],
+      "milestone": "3 of 3 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m07-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Count coins",
+        "instructions_parent": "Your child counts each set of coins, starting with the coin worth the most, and writes the total with ¢. Real coins help for any problem. For 7 and 10 they draw coins as circles with their values inside.",
+        "items": [
+          {"type": "problem", "text": "The tooth fairy left 4 dimes under Kwame's pillow. How much money is that?", "answer": "box", "visual": {"kind": "coins", "coins": ["dime", "dime", "dime", "dime"]}},
+          {"type": "problem", "text": "6 nickels", "answer": "box", "visual": {"kind": "coins", "coins": ["nickel", "nickel", "nickel", "nickel", "nickel", "nickel"]}},
+          {"type": "problem", "text": "Ingrid finds 1 quarter and 3 pennies in the couch. How much did she find?", "answer": "box", "visual": {"kind": "coins", "coins": ["quarter", "penny", "penny", "penny"]}},
+          {"type": "problem", "text": "2 dimes, 1 nickel and 2 pennies", "answer": "box", "visual": {"kind": "coins", "coins": ["dime", "dime", "nickel", "penny", "penny"]}},
+          {"type": "problem", "text": "3 quarters", "answer": "box", "visual": {"kind": "coins", "coins": ["quarter", "quarter", "quarter"]}},
+          {"type": "problem", "text": "A parking meter takes 1 quarter, 2 dimes and 1 nickel. How much went in?", "answer": "box", "visual": {"kind": "coins", "coins": ["quarter", "dime", "dime", "nickel"]}},
+          {"type": "problem", "text": "Show 41¢ with the fewest coins you can. Draw them.", "answer": "space", "space": 0.9},
+          {"type": "problem", "text": "Farah has 5 dimes. Her brother Oskar has 2 quarters. Who has more money?", "answer": "box", "box_width": 2.6},
+          {"type": "problem", "text": "Hiro's piggy bank has 2 quarters, 3 dimes and 4 pennies. How much money is in it?", "answer": "box", "visual": [{"kind": "coins", "coins": ["quarter", "quarter", "dime", "dime", "dime"]}, {"kind": "coins", "coins": ["penny", "penny", "penny", "penny"]}]},
+          {"type": "problem", "text": "Show 60¢ two different ways. Draw the coins.", "answer": "space", "space": 1.0}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A penny is 1 cent. A nickel is 5 cents. A dime is 10 cents. A quarter is 25 cents.", "show": [{"text": "penny 1¢"}, {"text": "nickel 5¢"}, {"text": "dime 10¢"}, {"text": "quarter 25¢"}]},
+      {
+        "type": "choose",
+        "say": "Which coin is worth 10¢?",
+        "options": [{"text": "penny"}, {"text": "nickel"}, {"text": "dime"}, {"text": "quarter"}],
+        "answer": 2,
+        "hints": [
+          "This coin is the smallest in size, but it is not worth the least.",
+          "A nickel is 5¢. Which coin is worth the same as two nickels?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Leo has 3 dimes and 4 pennies. How many cents does Leo have?",
+        "options": [{"text": "7¢"}, {"text": "34¢"}, {"text": "43¢"}],
+        "answer": 1,
+        "hints": [
+          "Count the dimes by 10s. How many cents are the dimes worth?",
+          "Now count on 1 for each penny from there."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ana has a quarter and 2 dimes. How many cents does Ana have?",
+        "options": [{"text": "27¢"}, {"text": "45¢"}, {"text": "50¢"}],
+        "answer": 1,
+        "hints": [
+          "Start with the quarter, because it's worth the most. What do you say first?",
+          "From 25, count on 10 for each dime. Where do you land?"
+        ],
+        "praise": "You started with the quarter and counted on. That's the fast way."
+      },
+      {
+        "type": "choose",
+        "say": "Count these coins: 2 quarters, 1 nickel and 3 pennies. What is the total?",
+        "options": [{"text": "53¢"}, {"text": "58¢"}, {"text": "63¢"}],
+        "answer": 1,
+        "hints": [
+          "Count the quarters first: 25, 50. Then count on 5 for the nickel.",
+          "After the nickel, count on 1 for each penny. Where do you stop?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which set of coins makes 30¢?",
+        "options": [{"text": "1 quarter and 1 nickel"}, {"text": "3 nickels"}, {"text": "2 dimes and 1 penny"}],
+        "answer": 0,
+        "hints": [
+          "Count each set, starting with its biggest coin.",
+          "3 nickels is 5, 10, 15. Is that enough? Try the quarter and the nickel."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Kai has 4 dimes. Lena has 1 quarter and 2 nickels. Who has more money?",
+        "options": [{"text": "Kai"}, {"text": "Lena"}, {"text": "They have the same"}],
+        "answer": 0,
+        "hints": [
+          "More coins doesn't always mean more money. Count Kai's dimes by 10s.",
+          "Now count Lena's coins: start at 25 and count on by 5s. Whose number is bigger?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How do you write forty-five cents?",
+        "options": [{"text": "45¢"}, {"text": "$45"}, {"text": "¢45"}],
+        "answer": 0,
+        "hints": [
+          "The dollar sign is for dollars. Is forty-five cents dollars or cents?",
+          "The cent sign goes after the number, like 10¢. Which card does that?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You counted coins, biggest first. That's how cashiers do it too.",
+        "offscreen": "Empty a coin jar or a purse with your grown-up. Sort the coins and count a handful."
+      }
+    ]
+  }
+}

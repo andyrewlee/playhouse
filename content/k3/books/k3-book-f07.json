@@ -1,0 +1,23 @@
+{
+  "id": "k3-book-f07",
+  "unit": "k3-f07",
+  "title": "Meg the Red Hen",
+  "decodable_patterns": ["CVC short a (van, tan, hat)", "CVC short e (Meg, red, hen, pen)", "CVC short i (in, sit, big, pit)", "CVC short o (not, box)", "CVC short u (Bud, tub, hut)"],
+  "sight_words": ["a", "the", "is", "said", "come", "here", "see", "can", "and", "to", "for", "me"],
+  "pages": [
+    {"text": "Meg is a red hen. Meg can sit in a pen.", "picture_idea": "Meg, a little red hen with bright eyes, sitting in her pen.", "picture": "hen"},
+    {"text": "Bud said, \"Come here, Meg!\"", "picture_idea": "Bud standing by the pen, calling with hands around the mouth."},
+    {"text": "Bud can not see Meg. Meg is not here!", "picture_idea": "Bud looking into the empty pen, puzzled."},
+    {"text": "Is Meg in the big tub? Meg is not in the tub.", "picture_idea": "Bud peeking into a big metal wash tub. It is empty.", "picture": "tub"},
+    {"text": "Is Meg in the red van? Meg is not in the van.", "picture_idea": "Bud looking through the window of Mom's red van.", "picture": "van"},
+    {"text": "Is Meg in the box? It is Pat!", "picture_idea": "Bud opening a box. Pat the cat is napping inside.", "picture": "box"},
+    {"text": "Is Meg in the pit? It is Big Pig!", "picture_idea": "Bud looking into the pit. Big Pig waves from the mud.", "picture": "pig"},
+    {"text": "Meg is in the hut! Meg sat in the tan hat.", "picture_idea": "Meg sitting snugly in Nat's tan hat inside the hen hut. Nat the rat peeks in, laughing.", "picture": "hut"},
+    {"text": "\"Come, Meg!\" said Bud. \"Mom got a bun for me!\" Bud and Meg ran to Mom.", "picture_idea": "Bud carrying Meg to Mom, who holds out a warm bun. Behind a log at the edge of the woods, two pointy orange ears and a bushy tail poke out."}
+  ],
+  "questions": [
+    "Who could Bud not find? Where did Bud look?",
+    "Where was Meg the whole time? What was she sitting in?",
+    "Look at the last picture. Who is hiding behind the log? Do you think it is a friend? Why?"
+  ]
+}

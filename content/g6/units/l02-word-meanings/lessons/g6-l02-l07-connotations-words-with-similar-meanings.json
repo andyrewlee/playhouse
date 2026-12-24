@@ -1,0 +1,149 @@
+{
+  "id": "g6-l02-l07",
+  "order": 7,
+  "title": "Connotations: words with similar meanings",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.6.5.c"],
+  "objective": "Your child tells apart the connotations, the feelings and associations, of words that have similar denotations, or dictionary meanings, such as stingy, scrimping, economical, unwasteful and thrifty. They sort words as positive, neutral or negative, line them up from one feeling to another, choose the word that fits a purpose and audience, and notice how writers use connotation to persuade.",
+  "objectiveChild": "I can tell how words with almost the same meaning give different feelings, and choose the word that says exactly what I mean.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Index cards",
+    "A marker",
+    "Two long strips of paper for word lines",
+    "Three sticky notes",
+    "A student dictionary",
+    "A thesaurus, if you have one",
+    "A few ads, product labels or online reviews",
+    "Paper and a pencil",
+    "Colored pencils",
+    "A stapler, a sock and a spoon"
+  ],
+  "vocabulary": [
+    {"word": "denotation", "meaning": "A word's dictionary meaning, what it plainly names or describes."},
+    {"word": "connotation", "meaning": "The feelings and ideas a word brings with it, beyond its dictionary meaning; it can be positive, neutral or negative."},
+    {"word": "positive", "meaning": "Giving a good or pleasant feeling."},
+    {"word": "neutral", "meaning": "Giving neither a good nor a bad feeling."},
+    {"word": "negative", "meaning": "Giving a bad or unpleasant feeling."},
+    {"word": "thrifty", "meaning": "Careful and wise with money, not wasting it; a compliment."}
+  ],
+  "prerequisites": ["g6-l02-l03", "g6-l02-l06"],
+  "checks": [
+    {
+      "id": "g6-l02-l07-c1",
+      "prompt": "Say: 'Stingy, scrimping, economical, unwasteful and thrifty all describe not spending much. Put them on a word line from most negative to most positive, and explain the two ends.'",
+      "lookFor": "Stingy at the negative end: unwilling to spend or share even when you should. Thrifty at the positive end: wise and careful with money. Scrimping sits near stingy (cutting back hard, often because you have to), with economical and unwasteful in the middle. Small differences in the middle are fine when your child gives a reason.",
+      "ifNotYet": "Ask, 'Which word would you want someone to call you? Which would hurt your feelings?' Place those two first, then the rest. Practice with one more set, such as smell, odor, aroma and stench.",
+      "standards": ["L.6.5.c"],
+      "milestone": "Secure: stingy and thrifty at the right ends, with reasons, and a sensible middle, with no hint."
+    },
+    {
+      "id": "g6-l02-l07-c2",
+      "prompt": "Say: 'Describe the same dog at an animal shelter in two sentences: once so a family wants to adopt it, and once so they don't. Keep the facts the same and change only the words.'",
+      "lookFor": "Two sentences with the same facts and opposite connotations, such as 'Max is an energetic, playful pup who loves company' and 'Max is a hyper, wild dog who demands attention.' Your child names the word pairs they swapped.",
+      "ifNotYet": "Give two word pairs to start (energetic or hyper, curious or nosy) and ask which one the shelter would use. Then have your child write one sentence each way.",
+      "standards": ["L.6.5.c"],
+      "milestone": "Secure: two sentences with the same facts and different connotations, with no hint."
+    },
+    {
+      "id": "g6-l02-l07-c3",
+      "prompt": "Say: 'An ad says: Our lemonade has a bold flavor. A review says: The lemonade tastes harsh. Could they be describing the same taste? What does each word make you think?'",
+      "lookFor": "Yes, both can describe a strong, sharp taste (a similar denotation). Bold is positive and makes the taste sound exciting; harsh is negative and makes it sound unpleasant. The writers chose words to match what they wanted you to think.",
+      "ifNotYet": "Ask, 'What do bold and harsh have in common? Which one would you want on your lemonade stand sign?' Then compare one more pair from a real label or review.",
+      "standards": ["L.6.5.c"],
+      "milestone": "Secure: the shared meaning and the different feelings both explained, with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-l02-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Connotations: words with similar meanings",
+        "instructions_parent": "Read each item aloud with your child; they write the answers. Have a thesaurus at hand for item 9 and a real ad or label for item 10.",
+        "items": [
+          {"type": "problem", "text": "What denotation do these words share: chuckle, giggle, cackle? Which one has the most negative connotation?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Put in order from most negative to most positive: scrawny, thin, slender.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Sort as positive, neutral or negative: youthful, young, childish.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which word should Marisol use in a thank-you note to her swim coach: demanding or challenging? Why?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Thandiwe is writing the website for her family's restaurant. Rewrite this sentence to make it sound appealing, without changing the facts: \"The restaurant is old, crowded and loud.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Rewrite this sentence to make the same trip sound bad: \"Our family took a simple, quiet trip to a peaceful lake.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A character in a story is described as \"frugal\" on one page and \"miserly\" on another. How has the writer's view of the character changed?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "A toy box says \"Bursting with color!\" What is the plain denotation, and what feeling does bursting add?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Use a thesaurus to find three words for walk. Put them in a sentence each that shows a different feeling (proud, tired, sneaky).", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Find two words in a real ad or label chosen for their positive connotation. Write a neutral word with a similar denotation for each.", "answer": "none", "visual": {"kind": "table", "rows": [["Word chosen for its positive connotation", "A neutral word with a similar denotation"], ["", ""], ["", ""]], "size": 14, "min_cell": 3.3}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Words can share a denotation, a dictionary meaning, and still carry different connotations, or feelings. Thrifty is a compliment. Stingy is not.", "show": {"text": "Not spending much: stingy, scrimping, economical, unwasteful, thrifty. Same basic meaning, different feelings."}},
+      {
+        "type": "choose",
+        "say": "Stingy and thrifty have similar denotations. What basic meaning do they share?",
+        "options": [{"text": "spending little money"}, {"text": "being very rich"}, {"text": "giving lots of gifts"}],
+        "answer": 0,
+        "hints": ["Forget the feelings for a moment. What do a stingy person and a thrifty person both do with money?", "Both of them hold on to their money. Which choice matches that?"],
+        "praise": "Yes. That shared meaning is the denotation."
+      },
+      {
+        "type": "choose",
+        "say": "Which word for careful with money gives the most positive feeling?",
+        "options": [{"text": "stingy"}, {"text": "thrifty"}, {"text": "cheap"}],
+        "answer": 1,
+        "hints": ["Which of these would you like someone to call you?", "Stingy and cheap sound like you won't share. Which word sounds wise instead?"],
+        "praise": "Right. Thrifty is a compliment; stingy and cheap are not."
+      },
+      {
+        "type": "order",
+        "say": "These words all name something you notice with your nose. Put them in order from most unpleasant to most pleasant.",
+        "items": [{"text": "stench"}, {"text": "smell"}, {"text": "aroma"}],
+        "hints": ["Which one would you use for a garbage truck on a hot day?", "Which one would you use for fresh bread? Put the plain word in the middle."],
+        "praise": "Yes. Stench is negative, smell is neutral, and aroma is positive."
+      },
+      {
+        "type": "sort",
+        "say": "Each pair has a similar meaning. Sort each word by its feeling.",
+        "bins": [{"text": "Positive"}, {"text": "Negative"}],
+        "items": [
+          {"text": "inquisitive", "bin": 0},
+          {"text": "nosy", "bin": 1},
+          {"text": "determined", "bin": 0},
+          {"text": "stubborn", "bin": 1},
+          {"text": "confident", "bin": 0},
+          {"text": "arrogant", "bin": 1}
+        ],
+        "hints": ["Match the pairs first: inquisitive and nosy, determined and stubborn, confident and arrogant.", "In each pair, which word would a teacher use to praise someone?"],
+        "praise": "Great sorting. You heard the feeling under each word."
+      },
+      {
+        "type": "choose",
+        "say": "Ms. Lee wants to praise a student who kept asking smart questions in science class. Which word should she use?",
+        "options": [{"text": "nosy"}, {"text": "pushy"}, {"text": "inquisitive"}],
+        "answer": 2,
+        "hints": ["She wants to praise the student. Which words would feel like a complaint?", "Nosy and pushy sound annoying. Which word means eager to learn, in a good way?"],
+        "praise": "Right. The purpose, praise, decided the word."
+      },
+      {
+        "type": "choose",
+        "say": "Two ads describe the same small apartment. Which one is trying to get you to rent it?",
+        "options": [{"text": "A cramped apartment with a tiny kitchen."}, {"text": "A cozy apartment with a compact kitchen."}],
+        "answer": 1,
+        "hints": ["Both ads say the apartment is small. Which words make small sound nice?", "Cramped sounds uncomfortable. How does cozy sound?"],
+        "praise": "Yes. Same facts, warmer words. That's connotation at work."
+      },
+      {
+        "type": "choose",
+        "say": "One news story calls the people outside city hall a mob. Another calls them a crowd. What does the word mob suggest?",
+        "options": [{"text": "The people were wild and maybe dangerous."}, {"text": "The people were calm and friendly."}, {"text": "Exactly how many people were there."}],
+        "answer": 0,
+        "hints": ["Crowd just means a lot of people. What extra feeling does mob add?", "Would you feel safe walking past a mob? What does that tell you about the word?"],
+        "praise": "Right. Mob carries a negative feeling that crowd doesn't, so readers should notice the word choice."
+      },
+      {"type": "done", "say": "You heard the feelings inside words and chose the exact one you meant!", "offscreen": "Find one ad or product label at home. Circle two words chosen for their positive feelings, and think of a plain or negative word with the same meaning."}
+    ]
+  }
+}

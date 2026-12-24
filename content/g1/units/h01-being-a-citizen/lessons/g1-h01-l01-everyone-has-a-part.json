@@ -1,0 +1,120 @@
+{
+  "id": "g1-h01-l01",
+  "order": 1,
+  "title": "Everyone has a part",
+  "strand": "history",
+  "domain": "Civics",
+  "standards": ["D2.Civ.2.K-2"],
+  "objective": "Your child moves water to a pretend fire alone and then in a line, and finds that sharing the work gets it done sooner. They explain how many people, and not only leaders, keep a community going, and name a real part of their own.",
+  "objectiveChild": "I can tell how different people help a community, and what my part is.",
+  "durationMin": 22,
+  "sessions": 3,
+  "materials": [
+    "6 plastic cups",
+    "Water",
+    "2 bowls",
+    "A towel",
+    "A clock that shows seconds",
+    "6 slips of paper",
+    "12 dry beans",
+    "A die",
+    "Paper, a pencil and crayons"
+  ],
+  "vocabulary": [
+    { "word": "community", "meaning": "People who share a place and look after it." },
+    { "word": "citizen", "meaning": "A member of a community or a country who takes part." },
+    { "word": "leader", "meaning": "A person who helps a group decide what to do." },
+    { "word": "volunteer", "meaning": "A person who does a job to help, and isn't paid." }
+  ],
+  "prerequisites": ["k3-h01-l03"],
+  "checks": [
+    {
+      "id": "g1-h01-l01-c1",
+      "prompt": "Say: 'Our town has a leader. Who else keeps it going? Tell me about three people and what would happen if each one stopped.'",
+      "lookFor": "Three people or jobs besides the leader, each with something that would go wrong without them.",
+      "ifNotYet": "Each day, point out one person at work and ask what would happen if nobody did that for a month.",
+      "standards": ["D2.Civ.2.K-2"],
+      "milestone": "Explains how people who aren't leaders keep a community going."
+    },
+    {
+      "id": "g1-h01-l01-c2",
+      "prompt": "Say: 'In a bucket line, some people passed empty buckets. Was that an important part? How do you know? What part do you have?'",
+      "lookFor": "Yes, because the line stops with no buckets to fill. Then a real part of their own.",
+      "ifNotYet": "Run the water line again and leave the empty cups at the fire. Ask what went wrong.",
+      "standards": ["D2.Civ.2.K-2"],
+      "milestone": "Explains how people who aren't leaders keep a community going."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-h01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Everyone has a part",
+        "instructions_parent": "Read each question aloud. Spelling doesn't matter here. In 5, look for three people doing three different things.",
+        "items": [
+          { "type": "problem", "text": "What is a community?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Name three people who help a town run and are not its leader.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "In a bucket line, why did someone have to pass the empty buckets back?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Two friends carried water faster than one. Why?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Draw people doing three different parts to get a park ready for a picnic.", "answer": "space", "space": 1.8 },
+          { "type": "problem", "text": "The mayor is away for a week. Will the town still work? Tell why.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Ada says, \"I'm only six. I don't have a part.\" What would you tell her?", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "A town is like a long line of helpers. Let's see who is in it.", "show": [{ "text": "you" }, { "text": "me" }, { "text": "everyone" }] },
+      {
+        "type": "choose",
+        "say": "Who can help a community?",
+        "options": [{ "text": "only the leader" }, { "text": "only grown-ups" }, { "text": "everyone in it" }],
+        "answer": 2,
+        "hints": ["Think of a kid who picks up litter. Does that help?", "Leaders help, and grown-ups help. Is anyone left out?"]
+      },
+      {
+        "type": "choose",
+        "say": "A bucket line fights a fire. No one passes the empty buckets back. What happens?",
+        "options": [{ "text": "The fire goes out sooner." }, { "text": "The line runs out of buckets to fill." }, { "text": "Nothing changes." }],
+        "answer": 1,
+        "hints": ["Where do all the empty buckets pile up?", "You need a bucket at the water to fill it."]
+      },
+      {
+        "type": "sort",
+        "say": "Is it a way to help the community, or not?",
+        "bins": [{ "text": "Helps" }, { "text": "Doesn't help" }],
+        "items": [
+          { "text": "driving the bus", "bin": 0 },
+          { "text": "leaving trash in the park", "bin": 1 },
+          { "text": "visiting a sick neighbor", "bin": 0 },
+          { "text": "breaking a swing", "bin": 1 }
+        ],
+        "hints": ["Would the town be better or worse if many people did it?", "Who has to fix it afterward?"]
+      },
+      {
+        "type": "choose",
+        "say": "No one stocks the shelves at the store for a month. Who would notice?",
+        "options": [{ "text": "people who need food" }, { "text": "only the mayor" }, { "text": "nobody" }],
+        "answer": 0,
+        "hints": ["What would you see on the shelves?", "Who goes to the store?"]
+      },
+      {
+        "type": "choose",
+        "say": "Everyone says, 'Someone else will do it.' What happens to the job?",
+        "options": [{ "text": "It gets done twice." }, { "text": "It doesn't get done." }, { "text": "The leader likes it." }],
+        "answer": 1,
+        "hints": ["If each person waits, who starts?", "Count how many people are doing the job."]
+      },
+      {
+        "type": "choose",
+        "say": "What is a volunteer?",
+        "options": [{ "text": "a person who helps and isn't paid" }, { "text": "a person who tells everyone what to do" }, { "text": "a person who is new in town" }],
+        "answer": 0,
+        "hints": ["Does this person work for money?", "They choose to help."]
+      },
+      { "type": "done", "say": "You know that a town needs everyone's part, and yours is one!", "offscreen": "Do one small thing today that someone would miss if you didn't do it." }
+    ]
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "id": "g6-m06-l02",
+  "order": 2,
+  "title": "Opposites on the number line",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.NS.C.6.a", "MP7"],
+  "objective": "Your child learns that a number and its opposite sit at the same distance from 0 on opposite sides of the number line (4 and −4), that the opposite of the opposite of a number is the number itself (−(−3) = 3), and that 0 is its own opposite. They read the minus sign in front of a number or a bracket as 'the opposite of' and use folding and flipping on a number line to explain why.",
+  "objectiveChild": "I can find the opposite of a number on the number line and explain why the opposite of an opposite is the number I started with.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A long strip of paper, about 1 meter, for a number line from −10 to 10",
+    "A ruler",
+    "A marker",
+    "A small hand mirror or compact mirror",
+    "A mug to lean the mirror on",
+    "2 small coins or game tokens",
+    "Index cards",
+    "A stuffed animal to play Teddy",
+    "Masking tape",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "opposite", "meaning": "The number the same distance from 0 on the other side of the number line. The opposite of 6 is −6, and the opposite of −6 is 6."},
+    {"word": "number line", "meaning": "A line with numbers spaced evenly. Numbers get greater to the right (or up) and less to the left (or down)."},
+    {"word": "the opposite of sign", "meaning": "A minus sign in front of a number or a bracket can be read 'the opposite of'. So −(−3) reads 'the opposite of negative 3', which is 3."},
+    {"word": "zero", "meaning": "The number in the middle of the number line. It is neither positive nor negative, and it is its own opposite."}
+  ],
+  "prerequisites": ["g6-m06-l01"],
+  "checks": [
+    {
+      "id": "g6-m06-l02-c1",
+      "prompt": "Say: 'What is the opposite of 9? What is the opposite of −2.5? Show me on the number line where each pair is.'",
+      "lookFor": "−9 and 2.5. Your child points to each number and its opposite and shows they are the same distance from 0 on opposite sides.",
+      "ifNotYet": "Fold the paper number line at 0 so the two halves meet, and ask 'Which number lands on top of 9?' Fold and find two opposites a day for a week, then ask again.",
+      "standards": ["6.NS.C.6.a"],
+      "milestone": "All checks right on one day, with each answer shown or explained on the number line."
+    },
+    {
+      "id": "g6-m06-l02-c2",
+      "prompt": "Write −(−7). Say: 'Read this out loud and tell me what number it is. Then convince me with the number line.'",
+      "lookFor": "'The opposite of negative 7', which is 7. Your child starts at −7, flips to the other side of 0 and lands on 7, the number they started with in the middle.",
+      "ifNotYet": "Work from the inside out with a token: put it on 7, flip it across 0 for the first sign (−7), and flip it again for the second sign. Ask 'Where did it end up?' Do two of these a day for a week.",
+      "standards": ["6.NS.C.6.a", "MP7"],
+      "milestone": "All checks right on one day, with each answer shown or explained on the number line."
+    },
+    {
+      "id": "g6-m06-l02-c3",
+      "prompt": "Say: 'What is the opposite of 0? Is there any other number that is its own opposite? How do you know?'",
+      "lookFor": "0 is its own opposite, and no other number is: every other number is some distance from 0, so its opposite is on the other side.",
+      "ifNotYet": "Put a token on 0 and fold the number line at 0. Ask 'Where does 0 land?' Then try 1 and 0.5. Ask again after a few days.",
+      "standards": ["6.NS.C.6.a"],
+      "milestone": "All checks right on one day, with each answer shown or explained on the number line."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m06-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Opposites on the number line",
+        "instructions_parent": "Your child can use the number line at the top for any problem: an opposite is the same distance from 0 on the other side. For problem 5 they mark the point on its own number line.",
+        "items": [
+          {"type": "info", "text": "Use this number line for any problem.", "visual": {"kind": "number-line", "from": -10, "to": 10, "step": 1, "label_every": 2}},
+          {"type": "problem", "text": "An elevator goes up 12 floors. Write the opposite move as a number.", "answer": "box"},
+          {"type": "problem", "text": "What is the opposite of −1?", "answer": "box"},
+          {"type": "problem", "text": "What is the opposite of 0?", "answer": "box"},
+          {"type": "problem", "text": "Write −(−15) as a single number.", "answer": "box"},
+          {"type": "problem", "text": "What is the opposite of 3/4? Where is it on the number line?", "answer": "box", "visual": {"kind": "number-line", "from": -1, "to": 1, "denominator": 4, "labels": "wholes"}},
+          {"type": "problem", "text": "Write −(−(−8)) as a single number.", "answer": "box"},
+          {"type": "problem", "text": "A tide gauge reads −0.6 meters at low tide. At high tide it reads the opposite. What does it read at high tide?", "answer": "box"},
+          {"type": "problem", "text": "Chloé's toy car is parked 7 squares to the left of 0 on a floor number line. Where is the opposite spot?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Is −(−(−(−1))) positive or negative? Explain without flipping four times.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Two hikers start at a trail sign marked 0 and walk the same distance in opposite directions. They end up 18 km apart. What numbers mark their spots?", "answer": "box", "box_width": 1.6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Opposites are the same distance from 0, on opposite sides. The opposite of 4 is negative 4, and the opposite of negative 4 is 4.", "show": [{"text": "−4"}, {"text": "0"}, {"text": "4"}]},
+      {
+        "type": "number-line",
+        "say": "This number line goes from negative 5 to 5. Fill in the missing numbers.",
+        "from": -5,
+        "to": 5,
+        "missing": [-4, -1, 3],
+        "options": [-4, -1, 3, 4, 1],
+        "hints": [
+          "Numbers to the left of 0 are negative. Count left from 0 one step at a time.",
+          "Each number on the left matches its opposite on the right. Look across 0 for a partner."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is the opposite of negative 7?",
+        "options": [{"text": "−7"}, {"text": "7"}, {"text": "0"}],
+        "answer": 1,
+        "hints": [
+          "Is negative 7 to the left of 0 or to the right of 0?",
+          "The opposite is the same distance from 0 on the other side. Which side is that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What number is the opposite of the opposite of 9?",
+        "options": [{"text": "−9"}, {"text": "0"}, {"text": "9"}],
+        "answer": 2,
+        "hints": [
+          "Start with the inside. What is the opposite of 9?",
+          "Now flip that number across 0 one more time. Where do you land?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Where is each number: left of 0, right of 0, or at 0?",
+        "bins": [{"text": "Left of 0"}, {"text": "Right of 0"}, {"text": "At 0"}],
+        "items": [
+          {"text": "−6", "bin": 0},
+          {"text": "−(−2)", "bin": 1},
+          {"text": "the opposite of 0", "bin": 2},
+          {"text": "the opposite of 8", "bin": 0},
+          {"text": "11", "bin": 1},
+          {"text": "−(−(−1))", "bin": 0}
+        ],
+        "hints": [
+          "Read each minus sign as 'the opposite of' and work from the inside out.",
+          "Every flip across 0 changes the side. Two flips bring a number back to the side it started on."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ana says 0 has no opposite. Is Ana right?",
+        "options": [{"text": "No. 0 is its own opposite."}, {"text": "Yes. Only positive numbers have opposites."}, {"text": "No. The opposite of 0 is 1."}],
+        "answer": 0,
+        "hints": [
+          "How far is 0 from 0? Then how far from 0 must its opposite be?",
+          "Which number is no distance at all from 0?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which pair of numbers are opposites?",
+        "options": [{"text": "−3 and −(−(−3))"}, {"text": "−3.5 and 3.5"}, {"text": "2 and 1/2"}],
+        "answer": 1,
+        "hints": [
+          "Opposites are on different sides of 0. Which pairs have one number on each side?",
+          "Work out −(−(−3)) from the inside. Is it on the same side as −3?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found opposites and flipped numbers across 0, even twice.",
+        "offscreen": "Play opposites at dinner: one person says a number, and the other says its opposite as fast as they can. Try 0 once and see who notices."
+      }
+    ]
+  }
+}

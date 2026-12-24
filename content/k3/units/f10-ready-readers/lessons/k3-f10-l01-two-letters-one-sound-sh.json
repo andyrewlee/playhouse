@@ -1,0 +1,316 @@
+{
+  "id": "k3-f10-l01",
+  "order": 1,
+  "title": "Two letters, one sound: sh",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 29,
+  "standards": ["RF.K.1.b", "PK.CS"],
+  "objective": "Your child learns that s and h written together make one new sound, /sh/, not /s/ plus /h/. They hear /sh/ at the beginning and end of words, map sh to one sound box (ship has 4 letters but 3 sounds), and read and spell sh words such as ship, shop, shed, shut, fish, dish, wish and cash. This is a preview of 1st grade digraph work, built on their solid knowledge of every single consonant sound.",
+  "objectiveChild": "I can read sh words like ship and fish.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Letter tiles, including s, h and the sh tile",
+    "Sound boxes",
+    "Three pennies or counters",
+    "Word cards: ship, shop, shed, shut, fish, dish, wish, cash, sip, sat",
+    "Two dolls or stuffed animals",
+    "Two dish towels",
+    "A small dish",
+    "A fish cracker",
+    "Scrap-paper cards",
+    "A marker",
+    "Two baskets or bags",
+    "Sticky notes"
+  ],
+  "manipulatives": [
+    "k3-pr-letter-tiles",
+    "k3-pr-sound-boxes",
+    "k3-pr-picture-cards",
+    "k3-pr-word-cards"
+  ],
+  "vocabulary": [
+    {"word": "digraph", "meaning": "Two letters that team up to make one sound."},
+    {"word": "sh", "meaning": "The quiet sound, like when you say shh to a sleeping baby."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f10-l01-c1",
+      "prompt": "Show the sh tile. 'What sound do these two letters make together?'",
+      "lookFor": "/sh/",
+      "ifNotYet": "Move on anyway, since the next lessons review sh with ch and th. Play Shh, Baby! for a minute each day this week.",
+      "standards": ["RF.K.1.b", "PK.CS"],
+      "milestone": "3 of 4 correct. This is a 1st grade preview; move on even if your child is still shaky."
+    },
+    {
+      "id": "k3-f10-l01-c2",
+      "prompt": "Show ship. 'Read it.'",
+      "lookFor": "ship",
+      "ifNotYet": "Move on anyway, since the next lessons review sh with ch and th. Play Shh, Baby! for a minute each day this week.",
+      "standards": ["RF.K.1.b", "PK.CS"],
+      "milestone": "3 of 4 correct. This is a 1st grade preview; move on even if your child is still shaky."
+    },
+    {
+      "id": "k3-f10-l01-c3",
+      "prompt": "Show fish. 'Read it.'",
+      "lookFor": "fish",
+      "ifNotYet": "Move on anyway, since the next lessons review sh with ch and th. Play Shh, Baby! for a minute each day this week.",
+      "standards": ["RF.K.1.b", "PK.CS"],
+      "milestone": "3 of 4 correct. This is a 1st grade preview; move on even if your child is still shaky."
+    },
+    {
+      "id": "k3-f10-l01-c4",
+      "prompt": "'How many sounds in shop?'",
+      "lookFor": "3 (/sh/ /o/ /p/)",
+      "ifNotYet": "Move on anyway, since the next lessons review sh with ch and th. Play Shh, Baby! for a minute each day this week.",
+      "standards": ["RF.K.1.b", "PK.CS"],
+      "milestone": "3 of 4 correct. This is a 1st grade preview; move on even if your child is still shaky."
+    },
+    {
+      "id": "k3-f10-l01-c5",
+      "prompt": "Bonus, not counted in the mastery rule: 'The robot says seal starts with /sh/, because it lives in the water like a ship.' Is the robot right?",
+      "lookFor": "No. Seal starts with /s/. The robot looked at the water, not the first sound.",
+      "ifNotYet": "Move on anyway, since the next lessons review sh with ch and th. Play Shh, Baby! for a minute each day this week.",
+      "standards": ["PK.CS", "RF.K.1.b"],
+      "milestone": "3 of 4 correct. This is a 1st grade preview; move on even if your child is still shaky."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f10-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Two Letters, One Sound: sh",
+        "instructions_parent": "Read each direction to your child. For the sound boxes, they say the word slowly and write one sound in each box; sh goes together in one box. For the matching and sentences, they read the words themselves. If they get stuck, put a finger to your lips as a reminder of the /sh/ sound.",
+        "items": [
+          {
+            "type": "trace-write",
+            "glyphs": ["sh", "sh", "sh", "sh"],
+            "prompt": "Trace and write. Say /sh/ each time."
+          },
+          {"type": "word-boxes", "picture": "ship", "boxes": 3},
+          {"type": "word-boxes", "picture": "fish", "boxes": 3},
+          {
+            "type": "match-lines",
+            "prompt": "Read the word. Draw a line to its picture.",
+            "left": ["ship", "fish", "dish"],
+            "right": ["pic:dish", "pic:ship", "pic:fish"]
+          },
+          {
+            "type": "read-sentence",
+            "sentence": "A fish is in a dish.",
+            "prompt": "Read it. Draw it."
+          }
+        ]
+      }
+    ],
+    "manipulatives": [
+      "k3-pr-letter-tiles",
+      "k3-pr-sound-boxes",
+      "k3-pr-picture-cards",
+      "k3-pr-word-cards"
+    ]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Read the word. Tap its picture.",
+        "word": "cap",
+        "options": [{"picture": "cap"}, {"picture": "cape"}, {"picture": "can"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Tap its picture.",
+        "word": "bone",
+        "options": [{"picture": "bone"}, {"picture": "box"}, {"picture": "cone"}],
+        "answer": 0,
+        "hints": [
+          "Peek at the end of the word first. Is there a silent e?",
+          "A silent e makes the vowel say its name. Say each sound and slide. Which picture is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen. Tap the one with the /sh/ sound. /sh/... ship, sun, cat Which one starts with /sh/?",
+        "options": [{"picture": "ship"}, {"picture": "sun"}, {"picture": "cat"}],
+        "answer": 0,
+        "phoneme": "sh",
+        "hints": [
+          "Say each picture name slowly. What sound do you hear first?",
+          "Say the sound again, then say each picture name. Which one starts the same way?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/sh/... sock, sheep, mop Which one starts with /sh/?",
+        "options": [{"picture": "sock"}, {"picture": "sheep"}, {"picture": "mop"}],
+        "answer": 1,
+        "phoneme": "sh",
+        "hints": [
+          "Say each picture name slowly. What sound do you hear first?",
+          "Say the sound again, then say each picture name. Which one starts the same way?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/sh/... fan, bus, shoe Which one starts with /sh/?",
+        "options": [{"picture": "fan"}, {"picture": "bus"}, {"picture": "shoe"}],
+        "answer": 2,
+        "phoneme": "sh",
+        "hints": [
+          "Say each picture name slowly. What sound do you hear first?",
+          "Say the sound again, then say each picture name. Which one starts the same way?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/sh/... fish, fox, pig Which one ends with /sh/?",
+        "options": [{"picture": "fish"}, {"picture": "fox"}, {"picture": "pig"}],
+        "answer": 0,
+        "phoneme": "sh",
+        "hints": [
+          "Say each picture name slowly. What sound do you hear at the very end?",
+          "Stretch the end of each word. Which one ends with the sound you heard?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/sh/... duck, dog, dish Which one ends with /sh/?",
+        "options": [{"picture": "duck"}, {"picture": "dog"}, {"picture": "dish"}],
+        "answer": 2,
+        "phoneme": "sh",
+        "hints": [
+          "Say each picture name slowly. What sound do you hear at the very end?",
+          "Stretch the end of each word. Which one ends with the sound you heard?"
+        ]
+      },
+      {
+        "type": "teach-robot",
+        "say": "Teach the robot to sort pictures by their first sound. Does it start with /sh/ like ship, or /s/ like sun? Teach the robot with your examples, and check its guesses.",
+        "groups": [{"text": "sh"}, {"letter": "s"}],
+        "examples": [
+          {"picture": "ship", "group": 0, "looks": ["starts with sh", "water", "blue"]},
+          {"picture": "shoe", "group": 0, "looks": ["starts with sh", "wear", "brown"]},
+          {"picture": "sun", "group": 1, "looks": ["starts with s", "sky", "yellow"]},
+          {"picture": "sock", "group": 1, "looks": ["starts with s", "wear", "red"]}
+        ],
+        "tests": [
+          {"picture": "shell", "group": 0, "looks": ["starts with sh", "water", "white"]},
+          {"picture": "seal", "group": 1, "looks": ["starts with s", "water", "blue"]},
+          {"picture": "sheep", "group": 0, "looks": ["starts with sh", "white", "soft"]}
+        ],
+        "hints": [
+          "Say the picture name slowly. Do you hear shh at the start?",
+          "Does it start like ship or like sun?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the sounds. Tap the word.",
+        "parts": ["sh", "i", "p"],
+        "options": [{"picture": "ship"}, {"picture": "sit"}, {"picture": "pig"}],
+        "answer": 0,
+        "hints": [
+          "Listen again. What sound do you hear first? Which pictures start that way?",
+          "Now say the sounds faster and faster, with no stops. Which word do they make?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the sounds. Tap the word.",
+        "parts": ["f", "i", "sh"],
+        "options": [{"picture": "fin"}, {"picture": "fish"}, {"picture": "six"}],
+        "answer": 1,
+        "hints": [
+          "Listen again. What sound do you hear first? Which pictures start that way?",
+          "Now say the sounds faster and faster, with no stops. Which word do they make?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the sounds. Tap the word.",
+        "parts": ["d", "i", "sh"],
+        "options": [{"picture": "dig"}, {"picture": "duck"}, {"picture": "dish"}],
+        "answer": 2,
+        "hints": [
+          "Listen again. What sound do you hear first? Which pictures start that way?",
+          "Now say the sounds faster and faster, with no stops. Which word do they make?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Build the word. Sh is one sound. Make the word ship.",
+        "word": "ship",
+        "letters": ["sh", "i", "p", "s"],
+        "hints": [
+          "Say ship slowly. How many sounds do you hear?",
+          "Which tile has two letters that make one sound? Where does that sound go?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word fish.",
+        "word": "fish",
+        "letters": ["f", "i", "sh", "s"],
+        "hints": [
+          "Say fish slowly. How many sounds do you hear?",
+          "Which tile has two letters that make one sound? Where does that sound go?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word dish.",
+        "word": "dish",
+        "letters": ["d", "i", "sh", "h"],
+        "hints": [
+          "Say dish slowly. How many sounds do you hear?",
+          "Which tile has two letters that make one sound? Where does that sound go?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Tap its picture.",
+        "word": "ship",
+        "options": [{"picture": "ship"}, {"picture": "sit"}, {"picture": "shell"}],
+        "answer": 0,
+        "hints": [
+          "Find the letter team first. What one sound do those two letters make?",
+          "Now slide the rest of the sounds after it. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Tap its picture.",
+        "word": "fish",
+        "options": [{"picture": "fin"}, {"picture": "fish"}, {"picture": "dish"}],
+        "answer": 1,
+        "hints": [
+          "Find the letter team first. What one sound do those two letters make?",
+          "Now slide the rest of the sounds after it. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Quick check: find the letter team first. Read the word and tap its picture.",
+        "word": "dish",
+        "options": [{"picture": "fish"}, {"picture": "dish"}, {"picture": "dig"}],
+        "answer": 1,
+        "hints": [
+          "Find the letter team first. What one sound do those two letters make?",
+          "Now slide the rest of the sounds after it. Which picture is it?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Shh, Baby!: Tuck the teddy in for a nap. Say words one at a time: ship, sun, shoe, sock, fish, fox. If the word has /sh/, your child whispers 'Shh!' with a finger to their lips. If not, they say the word in a normal voice. If they get one wrong, the baby 'wakes up' and you both giggle and try again."
+      }
+    ]
+  }
+}

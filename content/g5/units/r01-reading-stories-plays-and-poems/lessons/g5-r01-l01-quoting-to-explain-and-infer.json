@@ -1,0 +1,170 @@
+{
+  "id": "g5-r01-l01",
+  "order": 1,
+  "title": "Quoting to explain and infer",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.5.1", "RL.5.10"],
+  "objective": "Your child quotes a story accurately, word for word and inside quotation marks, both to explain what the text says outright and to back up an inference the text only hints at. They read a grade 5 story aloud, taking turns with you, and finish with a part they read on their own.",
+  "objectiveChild": "I can quote a story's exact words to explain what it says and to prove what I infer.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The story The Radio on the Top Shelf, printed in large type",
+    "A note stuck on the fridge",
+    "Two cookies or another small snack",
+    "Sticky notes",
+    "Index cards",
+    "A highlighter",
+    "A pencil",
+    "Paper for keeping score"
+  ],
+  "vocabulary": [
+    {
+      "word": "quote",
+      "meaning": "To copy an author's exact words, inside quotation marks, to show where your idea comes from."
+    },
+    {"word": "accurate", "meaning": "Exactly right, with no words changed, added or left out."},
+    {"word": "explicit", "meaning": "Said outright in the words of the text."},
+    {
+      "word": "inference",
+      "meaning": "An idea you work out from clues in the text and what you already know, which the text does not say outright."
+    },
+    {"word": "evidence", "meaning": "The words in the text that prove your answer."}
+  ],
+  "prerequisites": ["g4-r01-l01"],
+  "checks": [
+    {
+      "id": "g5-r01-l01-c1",
+      "prompt": "Ask: 'How long had Mrs. Petrova's radio been silent, and whose was it first? Answer with a quote from the story.'",
+      "lookFor": "Your child quotes word for word: \"It hasn't made a sound in twenty years\" and \"It was my mother's,\" and says the quotes show the radio had been silent for twenty years and belonged to Mrs. Petrova's mother.",
+      "ifNotYet": "Find Mrs. Petrova's first words together and point at each word as your child copies it onto a card. Compare the card with the page, word by word, then ask the question again.",
+      "standards": ["RL.5.1"],
+      "milestone": "Quotes the text accurately to explain what it says outright."
+    },
+    {
+      "id": "g5-r01-l01-c2",
+      "prompt": "Ask: 'What did Mr. Haddad do for a living? The story never says it all at once. Give me your inference and two quotes that support it.'",
+      "lookFor": "He repaired radios, or ran a shop that fixed old radios. Quotes such as \"I kept every tube from my shop,\" \"Thirty-one years,\" or the way he names the radio's age and finds the dead tube right away. Each quote is word for word.",
+      "ifNotYet": "Ask 'What did he keep in his shoebox? What did he call the place he kept them from? What kind of shop would have radio tubes?' Highlight each clue, then put the inference into one sentence with a quote.",
+      "standards": ["RL.5.1"],
+      "milestone": "Draws an inference and supports it with two accurate quotes."
+    },
+    {
+      "id": "g5-r01-l01-c3",
+      "prompt": "Ask your child to read The Radio on the Top Shelf aloud from 'The next Saturday' to the end.",
+      "lookFor": "Reads the part on their own with help on no more than three words, pauses at commas and periods, and reads Mr. Haddad's lines in a voice that fits him.",
+      "ifNotYet": "Read each paragraph aloud first, then have your child read the same paragraph back. Try the whole part alone on another day.",
+      "standards": ["RL.5.10"],
+      "milestone": "Reads a grade 5 story passage aloud accurately and with expression."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-r01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Quoting to explain and infer",
+        "instructions_parent": "Your child reads from \"The next Saturday\" to the end alone, then answers with the story beside them. Read any task aloud. Check every quote against the page, word by word, before you mark it right.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Quote the sentence that tells what Lena mostly did as a volunteer.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Kwame is writing a review of this story and wants Mrs. Petrova's exact words about miracles. Write the quote for him.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What did the other volunteers call Mr. Haddad? Quote the words.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Keiko tells her book club, \"The story says Mr. Haddad never spoke.\" Is Keiko right? Fix the quote.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "How did Mr. Haddad feel when Lena asked about his shop? Give your inference and one quote.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "How does Mrs. Petrova feel when the music plays? Quote two details that show it.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why does Mr. Haddad say \"You do it\" instead of turning the knob himself? Give an inference and a quote.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Lena \"had a feeling her screw-sorting days were over.\" What does she think will happen next? Quote the line that gave her that idea.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read The Radio on the Top Shelf together before this game, and keep it nearby so your child can check each quote against the page.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "When you explain a story, quote it: copy the author's exact words inside quotation marks. Quote for what the text says outright, and for what you infer.",
+        "show": {"text": "\"Exact words\" + what they show = strong evidence"}
+      },
+      {
+        "type": "choose",
+        "say": "Mrs. Petrova tells how long the radio has been silent. Which of these quotes her accurately?",
+        "options": [
+          {"text": "\"It hasn't worked for about twenty years or so.\""},
+          {"text": "\"It has been quiet for thirty-one years.\""},
+          {"text": "\"It hasn't made a sound in twenty years.\""}
+        ],
+        "answer": 2,
+        "hints": [
+          "Find Mrs. Petrova's first words in the story. What does she say about a sound?",
+          "A quote must match the page word for word. Which one has no words changed?"
+        ],
+        "praise": "Yes. An accurate quote matches the text exactly."
+      },
+      {
+        "type": "choose",
+        "say": "The story never says it outright. What kind of shop did Mr. Haddad most likely have?",
+        "options": [{"text": "A shoe store"}, {"text": "A radio repair shop"}, {"text": "A bakery"}],
+        "answer": 1,
+        "hints": [
+          "What does he keep in his shoebox, and where did they come from?",
+          "He knows the radio's age and finds the dead tube at once. What kind of work teaches that?"
+        ],
+        "praise": "Right. You put the clues together to make an inference."
+      },
+      {
+        "type": "choose",
+        "say": "Which quote best supports the inference that Mr. Haddad once repaired radios?",
+        "options": [
+          {"text": "\"I kept every tube from my shop.\""},
+          {"text": "\"Next Saturday, bring a notebook.\""},
+          {"text": "\"Maybe Mr. Haddad could look at it.\""}
+        ],
+        "answer": 0,
+        "hints": [
+          "Which quote talks about radio parts?",
+          "Tubes are radio parts. Who would keep a whole shoebox of them?"
+        ],
+        "praise": "Yes. That quote ties radio parts to his shop."
+      },
+      {
+        "type": "sort",
+        "say": "Is each idea stated outright in the story, or inferred from clues?",
+        "bins": [{"text": "Stated outright"}, {"text": "Inferred"}],
+        "items": [
+          {"text": "The radio belonged to Mrs. Petrova's mother.", "bin": 0},
+          {"text": "Mrs. Petrova is deeply moved when the music plays.", "bin": 1},
+          {"text": "Mr. Haddad had a shop for thirty-one years.", "bin": 0},
+          {"text": "Mr. Haddad plans to teach Lena more repairs.", "bin": 1}
+        ],
+        "hints": [
+          "For each idea, can you point to one sentence that says exactly that?",
+          "Mrs. Petrova says \"It was my mother's.\" Does the story ever say \"she was moved\", or does it show her hands and eyes?"
+        ],
+        "praise": "Yes. You can tell what the text says from what it hints at."
+      },
+      {
+        "type": "choose",
+        "say": "Mr. Haddad tells Lena to be gentle with old things. Which quote copies his words exactly?",
+        "options": [
+          {"text": "\"Old things forgive slowly.\""},
+          {"text": "\"Old things heal slowly.\""},
+          {"text": "\"Old things forget slowly.\""}
+        ],
+        "answer": 0,
+        "hints": [
+          "Find the paragraph where he says \"Gently\" each time her hands rush.",
+          "Read the very next sentence he says. Which word comes after \"Old things\"?"
+        ],
+        "praise": "Right. One changed word changes the quote, so we always check."
+      },
+      {
+        "type": "done",
+        "say": "You quoted the story accurately, for what it says and for what you inferred!",
+        "offscreen": "Pick a favorite line from a book you are reading. Copy it onto a card word for word, then trade with a grown-up and check each other's copies."
+      }
+    ]
+  }
+}

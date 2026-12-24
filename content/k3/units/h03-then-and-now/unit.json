@@ -1,0 +1,78 @@
+{
+  "id": "k3-h03",
+  "number": 72,
+  "title": "Then and now",
+  "theme": "How was life different long ago? Hang your own life on a string, interview a grown-up, read the clues in old things, and spend wash day the way people did a hundred years ago.",
+  "lessons": ["k3-h03-l01", "k3-h03-l02", "k3-h03-l03", "k3-h03-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "k3-h03-check-01",
+      "prompt": "Mix up four photos or drawings from your child's life. Say: 'Put these in order, from the longest ago to now. How did you decide?'",
+      "lookFor": "All four in order, with a clue such as size or what they could do then.",
+      "ifNotYet": "Revisit k3-h03-l01. Compare two photos a day and find the clue that shows which was longer ago.",
+      "standards": ["D2.His.1.K-2"],
+      "lessons": ["k3-h03-l01"]
+    },
+    {
+      "id": "k3-h03-check-02",
+      "prompt": "Say: 'Think about the grown-up we interviewed. What was different when they were little? What was the same?'",
+      "lookFor": "One true difference and one true thing that's the same.",
+      "ifNotYet": "Revisit k3-h03-l02. Trade one short story about being little each night, and ask 'Same or different?'",
+      "standards": ["D2.His.2.K-2"],
+      "lessons": ["k3-h03-l02"]
+    },
+    {
+      "id": "k3-h03-check-03",
+      "prompt": "Put out a photo, an old object and a card. Say: 'What kind of clue about the past is each of these? What's another kind?'",
+      "lookFor": "A picture, a thing and writing. Another kind is a person telling.",
+      "ifNotYet": "Revisit k3-h03-l03. Sort one new clue a day into the four spots on the table.",
+      "standards": ["D2.His.9.K-2"],
+      "lessons": ["k3-h03-l03"]
+    },
+    {
+      "id": "k3-h03-check-04",
+      "prompt": "Say: 'A child from a hundred years ago sees you take ice from the freezer. What might they think? What do you think about it?'",
+      "lookFor": "They would be amazed or excited. To us it's ordinary, because we have it every day.",
+      "ifNotYet": "Revisit k3-h03-l04. Play the visitor from long ago in a different room each day.",
+      "standards": ["D2.His.4.K-2"],
+      "lessons": ["k3-h03-l04"]
+    },
+    {
+      "id": "k3-h03-check-05",
+      "prompt": "Say: 'Tell me three things that you did yesterday, in order. Use first, next and last.'",
+      "lookFor": "Three true things in the right order.",
+      "ifNotYet": "Revisit k3-h03-l01. Draw three small pictures of the day each evening and line them up.",
+      "standards": ["D2.His.1.K-2"],
+      "lessons": ["k3-h03-l01"]
+    },
+    {
+      "id": "k3-h03-check-06",
+      "prompt": "Say: 'How do we keep milk cold now? How did many families do it about a hundred years ago?'",
+      "lookFor": "An electric fridge now, and an icebox with a block of ice then.",
+      "ifNotYet": "Revisit k3-h03-l04. Read 'Here Comes the Iceman!' again and keep something cold in a box with ice for an afternoon.",
+      "standards": ["D2.His.2.K-2"],
+      "lessons": ["k3-h03-l04"]
+    },
+    {
+      "id": "k3-h03-check-m1",
+      "prompt": "Say: 'How was wash day different long ago? How do you think people felt at the end of it? How do you feel on wash day?'",
+      "lookFor": "It was all done by hand and took most of a day. People were probably tired, or proud. Now a machine does most of it.",
+      "ifNotYet": "Revisit k3-h03-l02 and k3-h03-l04. Do another job by hand together, and ask an older person how they felt about their chores.",
+      "standards": ["D2.His.2.K-2", "D2.His.4.K-2"],
+      "lessons": ["k3-h03-l02", "k3-h03-l04"]
+    },
+    {
+      "id": "k3-h03-check-m2",
+      "prompt": "Say: 'You find a box. In it are a baby's shoe, a photo of the same child in school, and a letter that the child wrote when they were grown up. Which came first, next and last? Which one is writing?'",
+      "lookFor": "Shoe, photo, letter. The letter is writing.",
+      "ifNotYet": "Revisit k3-h03-l01 and k3-h03-l03. Put three real family clues in order, and name the kind of each one.",
+      "standards": ["D2.His.1.K-2", "D2.His.9.K-2"],
+      "lessons": ["k3-h03-l01", "k3-h03-l03"]
+    }
+  ]
+}

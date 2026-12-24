@@ -1,0 +1,155 @@
+{
+  "id": "g4-m06-l04",
+  "order": 4,
+  "title": "Division with area models",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NBT.B.6", "MP4"],
+  "objective": "Your child uses arrays and area models to divide: the dividend is the area of a rectangle, the divisor is one side, and the quotient is the missing side. They fill the rectangle in friendly parts (4 × 20 = 80, then 4 × 4 = 16, so 96 ÷ 4 = 24), add the parts of the side, and show any remainder as the area left outside the rectangle.",
+  "objectiveChild": "I can draw an area model to find a missing side and divide.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Centimeter grid paper, or plain paper with a grid drawn on it",
+    "A ruler",
+    "Colored pencils",
+    "Scissors",
+    "Index cards and a marker",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "array", "meaning": "Things set out in equal rows. 3 rows of 16 dots is an array of 48."},
+    {"word": "area", "meaning": "How many square units cover a flat shape. A rectangle's area is its length times its width."},
+    {"word": "area model", "meaning": "A rectangle drawn to show multiplication or division. For division, the area and one side are known, and you find the other side."},
+    {"word": "friendly part", "meaning": "A piece that is easy to multiply, such as 4 × 20 or 6 × 100."}
+  ],
+  "prerequisites": ["g4-m06-l03"],
+  "checks": [
+    {
+      "id": "g4-m06-l04-c1",
+      "prompt": "Say: 'A rectangle has an area of 276 square centimeters. One side is 6 centimeters. Draw an area model to find the other side.'",
+      "lookFor": "46 centimeters. The model has a part 6 × 40 = 240 and a part 6 × 6 = 36, and 40 + 6 = 46.",
+      "ifNotYet": "Draw the 6 side first. Ask 'How many 6s fit in 276 if you count by tens of sixes: 60, 120, 180, 240?' Draw one part at a time. Do one area model a day for a week, then ask again.",
+      "standards": ["4.NBT.B.6"],
+      "milestone": "All checks right on one day, with a labeled model."
+    },
+    {
+      "id": "g4-m06-l04-c2",
+      "prompt": "Say: 'Use an area model to find 295 ÷ 5. Tell me what each part means.'",
+      "lookFor": "59. One part is 5 × 50 = 250, the other is 5 × 9 = 45, and 50 + 9 = 59. Other friendly parts are fine if the side adds to 59.",
+      "ifNotYet": "Start with the biggest friendly part together: 'What times 5 is close to 295 but not over?' Then find the rest. Do one area model a day for a week.",
+      "standards": ["4.NBT.B.6"],
+      "milestone": "All checks right on one day, with a labeled model."
+    },
+    {
+      "id": "g4-m06-l04-c3",
+      "prompt": "Say: 'Draw an area model for 270 ÷ 4. What is the quotient? What is the remainder, and where is it in your drawing?'",
+      "lookFor": "67 R2. Parts 4 × 60 = 240 and 4 × 7 = 28 make 268, and the 2 left over is drawn or written outside the rectangle.",
+      "ifNotYet": "Ask 'How much of 270 have your parts covered?' and 'Is what's left enough for another strip of 4?' Do one model with a remainder a day for a week.",
+      "standards": ["4.NBT.B.6"],
+      "milestone": "All checks right on one day, with a labeled model."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m06-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Division with area models",
+        "instructions_parent": "Your child draws an area model or an array for every problem in the work space, then writes the quotient in the blank.",
+        "items": [
+          {"type": "problem", "answer": "none", "text": "52 ÷ 4 = ___", "work": 0.8},
+          {"type": "problem", "answer": "none", "text": "92 ÷ 4 = ___", "work": 0.8},
+          {"type": "problem", "answer": "none", "text": "84 ÷ 6 = ___", "work": 0.8},
+          {"type": "problem", "answer": "none", "text": "318 ÷ 6 = ___", "work": 0.8},
+          {"type": "problem", "answer": "none", "text": "A patio has 196 square tiles laid in 7 equal rows. Each row has ___ tiles.", "work": 0.8},
+          {"type": "problem", "answer": "none", "text": "365 ÷ 5 = ___", "work": 0.8},
+          {"type": "problem", "answer": "none", "text": "Lucía's class covers a wall with 728 sticky notes in 7 equal rows. Each row has ___ notes.", "work": 0.8},
+          {"type": "problem", "answer": "none", "text": "330 ÷ 4 = ___", "work": 0.8},
+          {"type": "problem", "text": "A garden has an area of 342 square feet. It is 9 feet wide. How long is it?", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "Oren drew 4 × 40 and 4 × 2 for 168 ÷ 4. Draw a different area model for 168 ÷ 4. Do you get the same answer?", "answer": "lines", "lines": 1, "work": 1.2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "An area model for 96 ÷ 4. The side is 4. 4 × 20 = 80 and 4 × 4 = 16 fill the area of 96, so the other side is 20 + 4 = 24.", "show": [{"text": "4 × 20 = 80"}, {"text": "4 × 4 = 16"}, {"text": "96 ÷ 4 = 24"}]},
+      {
+        "type": "equation",
+        "say": "48 dots are set out in 3 equal rows. How many dots are in each row?",
+        "a": 48,
+        "b": 3,
+        "op": "÷",
+        "options": [15, 16, 18],
+        "answer": 16,
+        "hints": [
+          "Put 10 dots in each row first. How many dots have you used?",
+          "How many dots are still left to share into the 3 rows? How many more go in each row?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A rectangle has an area of 252 square units and a side of 6. How long is the other side?",
+        "a": 6,
+        "b": 42,
+        "op": "×",
+        "unknown": "b",
+        "options": [24, 42, 46],
+        "answer": 42,
+        "hints": [
+          "Count by sixties: how many tens of sixes fit in 252? Make that the first part of the rectangle.",
+          "6 × 40 = 240. How much area is left? What times 6 makes that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "To find 435 ÷ 5 with an area model, which first part covers the most of 435 without going over?",
+        "options": [{"text": "5 × 80 = 400"}, {"text": "5 × 9 = 45"}, {"text": "5 × 100 = 500"}],
+        "answer": 0,
+        "hints": [
+          "Is any part bigger than 435? That one can't fit.",
+          "Of the parts that fit, which covers more of 435?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 435 ÷ 5?",
+        "a": 435,
+        "b": 5,
+        "op": "÷",
+        "options": [78, 87, 807],
+        "answer": 87,
+        "hints": [
+          "Start with the part 5 × 80 = 400. How much of 435 is left?",
+          "What times 5 makes 35? Add that to 80."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "An area model for 728 ÷ 7 has two parts: 7 × 100 = 700 and 7 × 4 = 28. What is 728 ÷ 7?",
+        "options": [{"text": "14"}, {"text": "104"}, {"text": "1004"}],
+        "answer": 1,
+        "hints": [
+          "The lengths along the top of the rectangle are the parts of the quotient. What are they?",
+          "Add the two lengths along the top."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "An area model for 230 ÷ 4 has two parts: 4 × 50 = 200 and 4 × 7 = 28. What is 230 ÷ 4?",
+        "options": [{"text": "57"}, {"text": "50 R30"}, {"text": "57 R2"}],
+        "answer": 2,
+        "hints": [
+          "How much of 230 do the two parts cover together?",
+          "How much of 230 is outside the rectangle? Is it enough for another strip of 4?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You drew area models: a known side, friendly parts, and the missing side is the quotient.",
+        "offscreen": "On grid paper, draw a rectangle with an area of 72 squares and one side of 4 squares. How long is the other side?"
+      }
+    ]
+  }
+}

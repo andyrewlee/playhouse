@@ -1,0 +1,131 @@
+{
+  "id": "g3-h02-l04",
+  "order": 4,
+  "title": "Whose point of view?",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.His.4.3-5"],
+  "objective": "Your child explains why people in the Roman world saw the same empire so differently, by asking what each gained and lost, and notices whose views were written down and whose are missing.",
+  "objectiveChild": "I can explain why people who lived at the same time saw the same thing in different ways.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "A mug or box with a different picture on each side",
+    "5 index cards",
+    "10 slips of paper",
+    "A picture book you know well",
+    "Paper and a pencil",
+    "A timer"
+  ],
+  "vocabulary": [
+    { "word": "point of view", "meaning": "How someone sees things, from their own place, needs and beliefs." },
+    { "word": "fact", "meaning": "Something that can be checked and shown to be true." },
+    { "word": "province", "meaning": "A land ruled by Rome outside Italy." },
+    { "word": "conquer", "meaning": "To take over a land by force." }
+  ],
+  "prerequisites": ["g3-h02-l03"],
+  "checks": [
+    {
+      "id": "g3-h02-l04-c1",
+      "prompt": "Say: 'Rome builds a new harbor in a town it has conquered. Why might a ship owner and a fishing family see it differently?'",
+      "lookFor": "Gives a reason for each that comes from what they gain or lose, such as more cargo for the ship owner, and lost beach or new taxes for the family.",
+      "ifNotYet": "Draw a two-column chart, gains and losses, for one person a day. Then ask 'So what would they say about it?'",
+      "standards": ["D2.His.4.3-5"],
+      "milestone": "Explains why people in the same period had different points of view."
+    },
+    {
+      "id": "g3-h02-l04-c2",
+      "prompt": "Say: 'A Roman book says that people in a far-off land were happy to be ruled by Rome. What would you ask before you believed it?'",
+      "lookFor": "Asks who wrote it, what they wanted, whether the people themselves said so, or what other evidence there is.",
+      "ifNotYet": "Put the mug between you and describe only your own side. Ask 'How could we find out about the other side?' Then go back to the Roman book.",
+      "standards": ["D2.His.4.3-5"],
+      "milestone": "Explains why people in the same period had different points of view."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-h02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Whose point of view?",
+        "instructions_parent": "Put the cards and the passage away first. Look for a \"because\" for each person. In 6, both people should have a sensible reason.",
+        "items": [
+          { "type": "problem", "text": "What is a point of view?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why did Aristides praise the Roman Empire? Give one reason.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why might a farmer in Britain have hated it? Give one reason.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Who wrote down the speech of Calgacus? Why does that matter?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Which of these is a fact, and which is a point of view? \"The Romans built aqueducts.\" \"The Romans were the greatest people ever.\"", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a new bridge over a river, with two people who feel differently about it. Write what each one says and why.", "answer": "space", "space": 2.2 },
+          { "type": "problem", "text": "A town in Roman times gets a new fort beside it. How might a baker and a shepherd see it differently? Use the word **because**.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "You want to know what people really thought of the Romans in Britain. We have books by Romans and nothing written by the Britons. What could you do, and what should you be careful about?", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "People who live at the same time can see the same thing in different ways. Ask what each one gains and loses.", "show": [{ "text": "Who gains?" }, { "text": "Who loses?" }, { "text": "Who wrote it down?" }] },
+      {
+        "type": "place",
+        "say": "A Roman road is built. Match each person with what they might say.",
+        "items": [{ "text": "a trader" }, { "text": "a farmer whose field was cut in two" }, { "text": "a man forced to break the stones" }],
+        "spots": [{ "text": "This took my freedom" }, { "text": "This took my land" }, { "text": "This helps me sell my oil" }],
+        "answer": [2, 1, 0],
+        "hints": ["What did each person gain or lose?", "Who needs to move goods from place to place?"]
+      },
+      {
+        "type": "sort",
+        "say": "Is it a fact we can check, or a point of view?",
+        "bins": [{ "text": "Fact" }, { "text": "Point of view" }],
+        "items": [
+          { "text": "Rome built roads", "bin": 0 },
+          { "text": "Rome made life better", "bin": 1 },
+          { "text": "Rome collected taxes", "bin": 0 },
+          { "text": "Romans were robbers", "bin": 1 }
+        ],
+        "hints": ["Would everyone who lived then agree?", "Which ones could you prove with something from the ground or a list?"]
+      },
+      {
+        "type": "choose",
+        "say": "A Roman writer made up a speech for an enemy leader. What does the speech tell us best?",
+        "options": [
+          { "text": "The exact words of the enemy" },
+          { "text": "What the Roman writer was thinking about" },
+          { "text": "Nothing at all" }
+        ],
+        "answer": 1,
+        "hints": ["Whose words are they really?", "He wasn't there. But he did choose every word."]
+      },
+      {
+        "type": "choose",
+        "say": "A soldier and a shepherd disagree about a new fort. What should a historian ask?",
+        "options": [
+          { "text": "Which of them is lying?" },
+          { "text": "Who shouted louder?" },
+          { "text": "How did the fort change each one's life?" }
+        ],
+        "answer": 2,
+        "hints": ["Could both of them be telling the truth?", "People see things from where they stand. What did each one gain or lose?"]
+      },
+      {
+        "type": "choose",
+        "say": "Why do we have so few words from people whom Rome enslaved?",
+        "options": [
+          { "text": "Most had no chance to write books that lasted" },
+          { "text": "They had nothing to say" },
+          { "text": "They agreed with everything Rome did" }
+        ],
+        "answer": 0,
+        "hints": ["Who had the time, money and schooling to write books?", "If someone's words are missing, does that mean they had no opinion?"]
+      },
+      {
+        "type": "choose",
+        "say": "A farmer hated a road. Then he began to sell his grain along it, and he liked it. What changed his point of view?",
+        "options": [{ "text": "The road got shorter" }, { "text": "What the road did for him" }, { "text": "The road turned into a river" }],
+        "answer": 1,
+        "hints": ["It's the same road. What is different in the farmer's life?", "Look at what he gains now that he didn't before."]
+      },
+      { "type": "done", "say": "You can look at one thing through many eyes.", "offscreen": "Ask someone at home to tell you about a day you both remember. What did they notice that you didn't?" }
+    ]
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "id": "k3-m06-l05",
+  "order": 5,
+  "title": "Writing addition equations",
+  "strand": "math",
+  "domain": "Math",
+  "week": 19,
+  "standards": ["K.OA.A.1", "K.OA.A.2"],
+  "objective": "Your child matches a story, a set of objects or a drawing to an addition equation within 10, builds the equation with number and symbol cards, and writes it (for example 4 + 2 = 6). They read it aloud and tell what each number stands for in the story. They also read and accept equations written the other way, like 6 = 4 + 2.",
+  "objectiveChild": "I can write an addition equation to match a story.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Equation symbol and number cards (+, = and 0 to 10)",
+    "Three index cards or paper squares",
+    "3 crackers and 2 grapes",
+    "Three small plates",
+    "A few small toys",
+    "Two-color counters",
+    "Paper and pencil",
+    "12 paper squares for the memory game"
+  ],
+  "manipulatives": ["k3-pr-equation-cards", "k3-pr-counters", "k3-pr-number-bond-mat"],
+  "vocabulary": [
+    {"word": "equation", "meaning": "A math sentence with an equals sign."},
+    {"word": "plus (+)", "meaning": "The sign that means we are adding."},
+    {"word": "equals (=)", "meaning": "The sign that means 'is the same amount as'."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m06-l05-c1",
+      "prompt": "'2 frogs sit on a log. 2 more hop on. Write the equation.'",
+      "lookFor": "2 + 2 = 4",
+      "ifNotYet": "Spend one more day building equations with cards next to counters before writing them, and use the two-plate balance for the equals sign.",
+      "standards": ["K.OA.A.1", "K.OA.A.2"],
+      "milestone": "3 of 3 correct, or 2 of 3 with quick self-correction."
+    },
+    {
+      "id": "k3-m06-l05-c2",
+      "prompt": "Point to 5 + 1 = 6. 'What could the 1 mean in a story?'",
+      "lookFor": "Any story where 1 more came or 1 was in the second group",
+      "ifNotYet": "Spend one more day building equations with cards next to counters before writing them, and use the two-plate balance for the equals sign.",
+      "standards": ["K.OA.A.1", "K.OA.A.2"],
+      "milestone": "3 of 3 correct, or 2 of 3 with quick self-correction."
+    },
+    {
+      "id": "k3-m06-l05-c3",
+      "prompt": "Show 9 = 6 + 3. 'Is this true?'",
+      "lookFor": "Yes, 6 and 3 make the same amount as 9",
+      "ifNotYet": "Spend one more day building equations with cards next to counters before writing them, and use the two-plate balance for the equals sign.",
+      "standards": ["K.OA.A.1", "K.OA.A.2"],
+      "milestone": "3 of 3 correct, or 2 of 3 with quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m06-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Write the Equation",
+        "instructions_parent": "Read each line to your child. For each picture or story, they fill in the blanks to make the equation. Let them use counters on the table to check. For the last box, they draw a picture for the equation shown.",
+        "items": [
+          {"type": "equation-blanks", "expression": "__ + __ = 5", "picture": "duck"},
+          {"type": "equation-blanks", "expression": "4 + 3 = __", "picture": "apple"},
+          {
+            "type": "free-text",
+            "text": "2 kites fly. 4 more kites go up. Write the equation: __ + __ = __"
+          },
+          {"type": "equation-blanks", "expression": "8 = 6 + __", "picture": "star"},
+          {
+            "type": "draw-box",
+            "prompt": "Draw a math drawing for 3 + 5 = 8. Tell a story about it.",
+            "lines": 0
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-equation-cards", "k3-pr-counters", "k3-pr-number-bond-mat"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "sort",
+        "say": "Match each story to its equation.",
+        "bins": [{"text": "3 + 2 = 5"}, {"text": "4 + 4 = 8"}, {"text": "1 + 5 = 6"}],
+        "items": [
+          {"text": "3 ducks and 2 more come", "bin": 0},
+          {"text": "4 cars and 4 more drive in", "bin": 1},
+          {"text": "1 bird and 5 more fly in", "bin": 2}
+        ],
+        "hints": [
+          "Find the numbers in the story. Which equation has the same numbers?",
+          "Check the total. Does the equation say how many in all?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Match each story to its equation.",
+        "bins": [{"text": "2 + 5 = 7"}, {"text": "6 + 3 = 9"}, {"text": "4 + 1 = 5"}],
+        "items": [
+          {"text": "2 red apples and 5 green apples", "bin": 0},
+          {"text": "6 fish and 3 more swim in", "bin": 1},
+          {"text": "4 cats and 1 dog", "bin": 2}
+        ],
+        "hints": [
+          "Find the numbers in the story. Which equation has the same numbers?",
+          "Check the total. Does the equation say how many in all?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Match each story to its equation.",
+        "bins": [{"text": "3 + 3 = 6"}, {"text": "5 + 2 = 7"}, {"text": "2 + 2 = 4"}],
+        "items": [
+          {"text": "3 cookies and 3 more", "bin": 0},
+          {"text": "5 kites and 2 more go up", "bin": 1},
+          {"text": "2 dogs and 2 cats", "bin": 2}
+        ],
+        "hints": [
+          "Find the numbers in the story. Which equation has the same numbers?",
+          "Check the total. Does the equation say how many in all?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Listen to the story. Which number completes the equation? 3 cookies are on a plate. 3 more cookies are added. How many cookies now?",
+        "a": 3,
+        "b": 3,
+        "op": "+",
+        "options": [5, 6, 7],
+        "answer": 6,
+        "picture": "cookie",
+        "hints": [
+          "This is a double: 3 and 3. Can you show 3 on each hand?",
+          "Now count all the fingers you are holding up. How many?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A bear has 1 fish. It catches 4 more fish. How many fish does it have now?",
+        "a": 1,
+        "b": 4,
+        "op": "+",
+        "options": [4, 5, 6],
+        "answer": 5,
+        "picture": "fish",
+        "hints": [
+          "Count the pictures. How many are in the first group? Hold up 1 fingers.",
+          "Now put up 4 more and count on from 1. How many fingers are up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "2 kites are in the sky. 3 more kites go up. How many kites now?",
+        "a": 2,
+        "b": 3,
+        "op": "+",
+        "options": [4, 5, 6],
+        "answer": 5,
+        "picture": "kite",
+        "hints": [
+          "Count the pictures. How many are in the first group? Hold up 2 fingers.",
+          "Now put up 3 more and count on from 2. How many fingers are up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "There are 5 cars and 2 trucks. How many in all?",
+        "a": 5,
+        "b": 2,
+        "op": "+",
+        "options": [6, 7, 8],
+        "answer": 7,
+        "picture": "car",
+        "hints": [
+          "Count the pictures. How many are in the first group? Hold up 5 fingers.",
+          "Now put up 2 more and count on from 5. How many fingers are up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Equals means the same amount. What number makes it true?",
+        "a": 5,
+        "b": 2,
+        "op": "+",
+        "options": [1, 2, 3],
+        "answer": 2,
+        "unknown": "b",
+        "resultFirst": true,
+        "picture": "ball",
+        "hints": [
+          "The whole is 7. One part is 5. Hold up 5 fingers. How many more fingers make 7?",
+          "Count on from 5 up to 7, one finger for each number. How many fingers did you put up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Equals means the same amount. What number makes it true?",
+        "a": 3,
+        "b": 3,
+        "op": "+",
+        "options": [2, 3, 4],
+        "answer": 3,
+        "unknown": "a",
+        "resultFirst": true,
+        "picture": "ball",
+        "hints": [
+          "The whole is 6. One part is 3. How many more than 3 do you need to make 6?",
+          "Hold up 3 fingers. Count on up to 6, one finger for each number. How many more did you put up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Equals means the same amount. What number makes it true?",
+        "a": 4,
+        "b": 4,
+        "op": "+",
+        "options": [7, 8, 9],
+        "answer": 8,
+        "picture": "ball",
+        "hints": [
+          "This is a double: 4 and 4. Can you show 4 on each hand?",
+          "Now count all the fingers you are holding up. How many?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Equals means the same amount. What number makes it true?",
+        "a": 2,
+        "b": 2,
+        "op": "+",
+        "options": [3, 4, 5],
+        "answer": 4,
+        "resultFirst": true,
+        "picture": "ball",
+        "hints": [
+          "This is a double: 2 and 2. Can you show 2 on each hand?",
+          "Now count all the fingers you are holding up. How many?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Equation Match: You set out two groups of toys. Your child builds the equation with cards. Then swap: you build an equation with cards and they set out toys to match. Mix in one 'backward' equation like 7 = 4 + 3."
+      }
+    ]
+  }
+}

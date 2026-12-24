@@ -1,0 +1,158 @@
+{
+  "id": "g7-m09-l02",
+  "order": 2,
+  "title": "Choosing a random sample",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.SP.A.1", "MP5"],
+  "objective": "Your child chooses a random sample in a planned way: number every member of the population, use a random tool (slips in a bag, dice, a table of random digits) to pick numbers, skip repeats and numbers that belong to no one, and stop at the sample size. They compare a sample picked by eye with a random sample from the same 36 words and explain why the random one is the fairer picture of the population.",
+  "objectiveChild": "I can choose a random sample with dice, slips or random digits so that every member has the same chance.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "An index card with the 36-word grid from Prep",
+    "Two dice of different colors",
+    "Small slips of paper and a bag",
+    "Index cards and a marker",
+    "A calculator",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "random sample", "meaning": "A sample chosen so that every member of the population has the same chance of being picked."},
+    {"word": "sampling frame", "meaning": "The full list of the population that you pick from, with a number for every member."},
+    {"word": "random digits", "meaning": "A list of digits from 0 to 9 in no pattern, where each digit is equally likely to come next, used to pick numbers at random."},
+    {"word": "sample size", "meaning": "How many members are in the sample."}
+  ],
+  "prerequisites": ["g7-m09-l01"],
+  "checks": [
+    {
+      "id": "g7-m09-l02-c1",
+      "prompt": "Write 7485 2605 7479 3809 2752. Say: 'A club has 40 members, numbered 01 to 40. Read these random digits two at a time to pick a random sample of 4 members. Which members are picked?'",
+      "lookFor": "Members 26, 05, 38 and 09. The pairs 74, 85, 74 and 79 are skipped because no member has those numbers.",
+      "ifNotYet": "Draw a line after every two digits first, then cross out each pair above 40. Pick one small sample from a row of random digits a day for a week.",
+      "standards": ["7.SP.A.1", "MP5"],
+      "milestone": "Reads the digits in pairs and skips numbers that belong to no one."
+    },
+    {
+      "id": "g7-m09-l02-c2",
+      "prompt": "Say: 'Jade numbers 11 kids from 2 to 12, rolls two dice and adds them to pick one kid at random. Is that fair? Convince me, and say a fair way.'",
+      "lookFor": "Not fair. A sum of 7 can be rolled 6 ways (1 and 6, 2 and 5, 3 and 4, and the reverses), but 2 and 12 can each be rolled only 1 way, so the kid numbered 7 is picked far more often. A fair way: 11 slips with their names in a well-mixed bag.",
+      "ifNotYet": "Make a 6 by 6 table of the sums of two dice together and count how many squares say 7 and how many say 2. Then roll and add 20 times and tally the sums.",
+      "standards": ["7.SP.A.1"],
+      "milestone": "Explains that some sums are more likely and gives an equal-chance method."
+    },
+    {
+      "id": "g7-m09-l02-c3",
+      "prompt": "Say: 'Tell me, step by step, how you would choose a random sample of 10 of the 250 families in a neighborhood.'",
+      "lookFor": "Get a list of all 250 families and number them 1 to 250 (or 001 to 250). Use a random tool, such as slips in a bag, a random number generator, or random digits read three at a time. Skip repeats and numbers over 250. Stop when there are 10 families.",
+      "ifNotYet": "Lay out the five step cards from Day 1 and have your child put them in order, then retell them for a new population each day for a week.",
+      "standards": ["7.SP.A.1", "MP5"],
+      "milestone": "Gives all the steps: a full numbered list, a random tool, skipping, stopping."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m09-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Choosing a random sample",
+        "instructions_parent": "The word grid from the lesson is printed at the top for problems 1, 2, 8 and 9. Your child writes each answer in full sentences, and for problems 3 and 4 crosses out the pairs of digits they skip.",
+        "items": [
+          {"type": "info", "text": "Rows are numbered down the left and columns across the top.", "title": "The word grid", "visual": {"kind": "table", "rows": [["", "1", "2", "3", "4", "5", "6"], ["1", "On", "cold", "mornings", "the", "river", "fog"], ["2", "drifts", "across", "our", "valley", "and", "hides"], ["3", "barns", "fences", "and", "roads", "until", "the"], ["4", "sun", "climbs", "high", "enough", "to", "burn"], ["5", "it", "away", "while", "farmers", "sip", "tea"], ["6", "and", "listen", "for", "geese", "passing", "overhead"]], "min_cell": 0.5}},
+          {"type": "problem", "text": "Which word is at row 3, column 2? At row 6, column 6? What are the row and column of \"tea\"?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Explain why rolling two dice and adding them is not a fair way to pick a word from the grid.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A club's 40 members are numbered 01 to 40. Use the random digits 7485 2605 7479 3809 2752 to pick a random sample of 5 members.", "answer": "box", "box_width": 2.4},
+          {"type": "problem", "text": "Now the club has 60 members, numbered 01 to 60. Use the random digits 7485 2605 7479 3809 2752 5309 to pick a random sample of 6 members.", "answer": "box", "box_width": 2.6},
+          {"type": "problem", "text": "To pick from 250 families numbered 001 to 250, how many random digits would you read at a time? Why?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Kai writes the names of 120 students on slips, but some slips are big and some are tiny, and he doesn't mix them. Why is that a problem? How would you fix it?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A teacher picks the students whose last names start with A, B, C or D. Is that a random sample of the class? Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Your random sample of 6 words from the grid has lengths 3, 3, 2, 4, 3 and 2. Its mean is far below 4.5. Did you do something wrong? Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The word \"and\" is in 3 squares of the grid, and \"valley\" is in 1. When you roll for one square, is getting an \"and\" more likely than getting \"valley\"? Is that fair?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write the steps you would follow to pick a random sample of 8 songs from a playlist of 75 songs.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To choose a random sample, number every member of the population, use a random tool to pick numbers, skip repeats and numbers nobody has, and stop when you have enough.", "show": [{"text": "1. Number every member"}, {"text": "2. Pick numbers with a random tool"}, {"text": "3. Skip repeats"}, {"text": "4. Stop at the sample size"}]},
+      {
+        "type": "order",
+        "say": "Put the steps for choosing a random sample in order.",
+        "items": [
+          {"text": "Get a list of every member of the population"},
+          {"text": "Give each member a number"},
+          {"text": "Use a random tool to pick numbers"},
+          {"text": "Skip repeats and numbers nobody has"},
+          {"text": "Stop when you have enough members"}
+        ],
+        "hints": [
+          "You can't number the members until you have them all in one list. What comes first?",
+          "The random tool picks numbers, so the members need numbers before it starts. What do you do with a number you already picked?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "36 words are written in a grid of 6 rows and 6 columns. Which way gives every word the same chance of being picked?",
+        "options": [{"text": "Roll two dice and add them to get the word's number"}, {"text": "Roll a red die for the row and a blue die for the column"}, {"text": "Pick the words that catch your eye"}],
+        "answer": 1,
+        "hints": [
+          "With two dice added, can you ever roll a 1? Can you ever reach word number 20?",
+          "A red die and a blue die give 6 times 6 = 36 different pairs, one for each square. Does each pair come up equally often?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "30 students are numbered 01 to 30. Read these random digits two at a time: 52 60 18 15 90 83 01 66 13. Which students are picked?",
+        "options": [{"text": "52, 60, 18 and 15"}, {"text": "5, 2, 6 and 0"}, {"text": "18, 15, 01 and 13"}],
+        "answer": 2,
+        "hints": [
+          "No student is numbered above 30. Which pairs should you skip?",
+          "Cross out 52, 60, 90, 83 and 66. Which pairs are left?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "While picking 6 words from the grid, you roll row 2, column 4 a second time. What should you do?",
+        "options": [{"text": "Skip it and roll again"}, {"text": "Count that word twice"}, {"text": "Stop the sample there"}],
+        "answer": 0,
+        "hints": [
+          "That word is already in your sample. Should one word get to be in the sample twice?",
+          "You still need 6 different words. How do you get another one?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each way of choosing: every member has the same chance, or some members are more likely?",
+        "bins": [{"text": "Every member has the same chance"}, {"text": "Some members are more likely"}],
+        "items": [
+          {"text": "Draw names from a well-mixed bag of every name", "bin": 0},
+          {"text": "Pick the words that look the most interesting", "bin": 1},
+          {"text": "A computer picks random numbers from the full numbered list", "bin": 0},
+          {"text": "Ask whoever walks by first", "bin": 1},
+          {"text": "Roll one die for the row and one for the column of a 6 by 6 grid", "bin": 0},
+          {"text": "Choose the students sitting in the front row", "bin": 1}
+        ],
+        "hints": [
+          "For each one, ask: could a person or a word that is quiet, plain or far away be picked just as easily?",
+          "A person choosing by eye or by what's handy leans toward some members. Which ways use a tool that doesn't care which member it picks?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A sample of words picked because they stood out had a mean length of about 6.8 letters. A random sample of 6 words had a mean of 5 letters. The whole grid's mean is 4.5 letters. Why was the picked-by-eye sample so far off?",
+        "options": [{"text": "Long words stand out, so the eye picked too many of them"}, {"text": "Random samples always give exactly the right answer"}, {"text": "6 words is too many for a sample"}],
+        "answer": 0,
+        "hints": [
+          "Which words catch your eye in a sentence: 'it' and 'to', or 'mornings' and 'overhead'?",
+          "If the sample has too many long words, is its mean too big or too small? The random sample was off too, but by how much?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You chose random samples with dice and random digits, and saw why picking by eye leans one way.",
+        "offscreen": "Number the books on one shelf at home. Use slips in a bag to pick 5 at random. Would the 5 you'd pick by eye be different?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "id": "g5-m07-l03",
+  "order": 3,
+  "title": "How many unit fractions fit",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.NF.B.7.b", "MP4"],
+  "objective": "Your child understands dividing a whole number by a unit fraction as asking how many of those pieces fit in the whole number. For example, 3 ÷ (1/4) asks how many fourths fit in 3, and with strips or a number line they count 4 fourths in each whole, 12 in all. They read each division as a 'how many fit' question before solving it.",
+  "objectiveChild": "I can show how many unit fractions fit in a whole number with strips or a number line.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Painter's tape",
+    "Sticky notes",
+    "Paper strips",
+    "A ruler with inches and centimeters",
+    "Index cards",
+    "A marker",
+    "A crayon",
+    "A spoon",
+    "A timer",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "dividend", "meaning": "The number being divided. In 3 ÷ (1/4), the dividend is 3, the amount you start with."},
+    {"word": "divisor", "meaning": "The number you divide by. In 3 ÷ (1/4), the divisor is 1/4, the size of each piece."},
+    {"word": "how many fit", "meaning": "One way to read a division: 3 ÷ (1/4) asks how many 1/4 pieces fit in 3."},
+    {"word": "whole number", "meaning": "A counting number or zero, such as 0, 1, 2, 3, with no fraction part."}
+  ],
+  "prerequisites": ["g5-m07-l02", "g4-m09-l02"],
+  "checks": [
+    {
+      "id": "g5-m07-l03-c1",
+      "prompt": "Draw a number line from 0 to 2. Say: 'How many thirds fit in 2? Show me on the line and write the division.'",
+      "lookFor": "Each whole marked in 3 thirds, 6 jumps counted, and 2 ÷ (1/3) = 6.",
+      "ifNotYet": "Mark the first whole in thirds together and count the jumps, then ask 'The second whole is the same size. How many thirds fit in it?' Do one line a day for a week, then ask again.",
+      "standards": ["5.NF.B.7.b"],
+      "milestone": "Both checks right on one day, each with a model and the division written."
+    },
+    {
+      "id": "g5-m07-l03-c2",
+      "prompt": "Write 4 ÷ (1/2) on paper. Say: 'Say this division as a question. Then answer it with a drawing.'",
+      "lookFor": "'How many halves fit in 4?' and 8, with 4 wholes each split into 2 halves.",
+      "ifNotYet": "Ask 'How many half cups fill 1 cup?' and pour to check. Then ask about 2 cups, then 4. Ask again on a new day.",
+      "standards": ["5.NF.B.7.b"],
+      "milestone": "Both checks right on one day, each with a model and the division written."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m07-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How many unit fractions fit",
+        "instructions_parent": "Your child thinks of each division as a \"how many fit\" question, such as how many thirds fit in 1, and writes the answer in the box. A paper strip or a quick number line in the margin helps.",
+        "items": [
+          {"type": "equation", "expression": "1 ÷ (1/3) = ___"},
+          {"type": "equation", "expression": "2 ÷ (1/2) = ___", "text": "How many 1/2-hour episodes fit in Amara's 2-hour car ride?"},
+          {"type": "equation", "expression": "6 ÷ (1/2) = ___"},
+          {"type": "equation", "expression": "2 ÷ (1/4) = ___", "text": "Yusuf runs laps on a 1/4-mile track. How many laps make 2 miles?"},
+          {"type": "equation", "expression": "3 ÷ (1/3) = ___"},
+          {"type": "equation", "expression": "4 ÷ (1/4) = ___"},
+          {"type": "equation", "expression": "6 ÷ (1/3) = ___"},
+          {"type": "equation", "expression": "2 ÷ (1/6) = ___", "text": "Amara's party sub is 2 feet long. How many 1/6-foot slices (2 inches each) can be cut from it?"},
+          {"type": "problem", "text": "Which is greater, 7 ÷ (1/2) or 7 ÷ (1/5)? Explain without solving.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write the division that this question asks, then answer it: \"How many 1/8-inch marks fit in 2 inches on a ruler?\"", "answer": "box", "box_width": 2.2, "visual": {"kind": "ruler", "length": 2, "unit": "in", "marks": 8}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "3 ÷ (1/4) asks: how many fourths fit in 3? Each whole holds 4 fourths, so 3 wholes hold 12 fourths.", "show": [{"text": "3 ÷ (1/4)"}, {"text": "="}, {"text": "12"}]},
+      {
+        "type": "choose",
+        "say": "How many halves fit in 1 whole?",
+        "options": [{"numeral": "2"}, {"numeral": "1"}, {"numeral": "4"}],
+        "answer": 0,
+        "hints": [
+          "Cut a strip in half. How many pieces do you have?",
+          "Halves are the pieces you get when you cut a whole into how many equal parts?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "How many thirds fit in 2 wholes? Each whole holds 3 thirds.",
+        "a": 2,
+        "b": 3,
+        "op": "×",
+        "options": [5, 6, 9],
+        "answer": 6,
+        "hints": [
+          "Count the thirds in the first whole.",
+          "The second whole holds just as many. Add the two wholes together."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which question means the same as 4 ÷ (1/5)?",
+        "options": [{"text": "What is 1/5 of 4?"}, {"text": "How many fifths fit in 4?"}, {"text": "What is 4 split into 5 parts?"}],
+        "answer": 1,
+        "hints": [
+          "The divisor is 1/5. Is it the number of parts, or the size of each piece?",
+          "Dividing by a piece size asks how many of those pieces fit."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "5 ÷ (1/2) = ?",
+        "options": [{"text": "2 1/2"}, {"text": "7"}, {"text": "10"}],
+        "answer": 2,
+        "hints": [
+          "How many halves fit in one whole?",
+          "Each of the 5 wholes holds that many halves. Count them all."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "How many sixths fit in 3 wholes?",
+        "a": 3,
+        "b": 6,
+        "op": "×",
+        "options": [9, 18, 36],
+        "answer": 18,
+        "hints": [
+          "How many sixths are in one whole?",
+          "There are 3 wholes, each with that many sixths. Multiply."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Is 2 ÷ (1/4) more or less than 2?",
+        "options": [{"text": "Less than 2"}, {"text": "More than 2"}],
+        "answer": 1,
+        "hints": [
+          "How many fourths fit in just one whole?",
+          "Small pieces fit many times. Do more or fewer than 2 fourths fit in 2 wholes?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found how many unit fractions fit in whole numbers.",
+        "offscreen": "Use a 1/4 cup to fill a 1 cup measure with rice. Count the scoops. How many would fill 3 cups?"
+      }
+    ]
+  }
+}

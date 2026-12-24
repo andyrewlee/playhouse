@@ -1,0 +1,106 @@
+{
+  "id": "k3-h03-l02",
+  "order": 2,
+  "title": "When my grown-ups were little",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.His.2.K-2"],
+  "objective": "Your child interviews a grown-up about being little, guessing the answers first. They compare that time with their own life, and tell one thing that changed and one thing that stayed the same.",
+  "objectiveChild": "I can tell what was different long ago and what is still the same.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": ["About 1 meter of string", "A banana or a block", "6 small cards and 12 scraps of paper", "Paper and crayons", "A grown-up to interview"],
+  "vocabulary": [
+    { "word": "interview", "meaning": "To ask someone questions to learn about them." },
+    { "word": "then", "meaning": "At that time, long ago." },
+    { "word": "now", "meaning": "At this time, today." },
+    { "word": "change", "meaning": "To become different." }
+  ],
+  "prerequisites": ["k3-h03-l01"],
+  "checks": [
+    {
+      "id": "k3-h03-l02-c1",
+      "prompt": "Say: 'Think about our interview. What was different when they were little? What was the same as for you?'",
+      "lookFor": "One true difference and one true thing that's the same, both from the interview.",
+      "ifNotYet": "Tell one short story a day about when you were little. After each, ask 'Same as you, or different?'",
+      "standards": ["D2.His.2.K-2"],
+      "milestone": "Compares life in the past with life today."
+    },
+    {
+      "id": "k3-h03-l02-c2",
+      "prompt": "Say: 'Long ago a family had one phone, and it stayed on the wall. Now people carry phones with them. What was hard about the old way? Was anything good about it?'",
+      "lookFor": "Tells something hard, such as waiting for a turn or not being able to walk away, and something good, such as sharing it or never losing it.",
+      "ifNotYet": "Use the phone on a string again for a whole afternoon of pretend calls, and talk about it at the end.",
+      "standards": ["D2.His.2.K-2"],
+      "milestone": "Compares life in the past with life today."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-h03-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "When my grown-ups were little",
+        "instructions_parent": "Read each one aloud. Your child tells, circles and draws. In number 4 the left box is for then and the right box is for now. You can write a few words under each picture.",
+        "items": [
+          { "type": "oral", "text": "Who did we interview? Tell me one thing that was different when they were little." },
+          { "type": "oral", "text": "Tell me one thing that is the same for you and for them." },
+          { "type": "problem", "text": "Which phone is from long ago? Circle it. What clue tells you?", "answer": "none", "visual": { "kind": "figure", "width": 6, "height": 1.75, "shapes": [
+            { "rect": [1.1, 0.1, 0.8, 1.5], "fill": "dark" }, { "rect": [1.18, 0.28, 0.64, 1.14], "fill": "sky" },
+            { "rect": [3.7, 0.1, 1.4, 1.15], "fill": "color" }, { "rect": [3.45, 1.32, 1.9, 0.26], "fill": "color" }, { "circle": [4.4, 0.65, 0.46], "fill": "#ffffff" },
+            { "circle": [4.4, 0.98, 0.07], "fill": "dark" }, { "circle": [4.63, 0.88, 0.07], "fill": "dark" }, { "circle": [4.73, 0.65, 0.07], "fill": "dark" }, { "circle": [4.63, 0.42, 0.07], "fill": "dark" },
+            { "circle": [4.4, 0.32, 0.07], "fill": "dark" }, { "circle": [4.17, 0.42, 0.07], "fill": "dark" }, { "circle": [4.07, 0.65, 0.07], "fill": "dark" }, { "circle": [4.17, 0.88, 0.07], "fill": "dark" } ] } },
+          { "type": "problem", "text": "Draw how a child played long ago. Then draw how you play now.", "answer": "none", "visual": { "kind": "figure", "width": 6, "height": 2.0, "shapes": [
+            { "rect": [0.05, 0.05, 2.85, 1.6], "fill": "#ffffff" }, { "rect": [3.1, 0.05, 2.85, 1.6], "fill": "#ffffff" }, { "text": "then", "at": [0.1, 1.76], "size": 14 }, { "text": "now", "at": [3.15, 1.76], "size": 14 } ] } },
+          { "type": "oral", "text": "Ella says, \"Long ago, children had no phones to play on, so they never had any fun.\" What would you tell her? How do you know?" }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 5,
+    "screens": [
+      { "type": "show", "say": "Your grown-ups were little once! Some things have changed, and some are still the same.", "show": [{ "picture": "grandma" }, { "picture": "kid" }] },
+      {
+        "type": "choose",
+        "say": "The old phone was tied to the wall by a cord. What couldn't you do with it?",
+        "options": [{ "text": "talk to a friend" }, { "text": "say hello" }, { "text": "take it to the park" }],
+        "answer": 2,
+        "hints": ["How far did the cord let you go?", "It had to stay in the kitchen. Which one is far from the kitchen?"]
+      },
+      {
+        "type": "choose",
+        "say": "How can you find out what your grandma played when she was little?",
+        "options": [{ "text": "Ask her" }, { "text": "Guess" }, { "text": "Look under the bed" }],
+        "answer": 0,
+        "hints": ["Who was there when it happened?", "She remembers it! What could you do?"]
+      },
+      {
+        "type": "sort",
+        "say": "Is it something children only do now, or something they did long ago too?",
+        "bins": [{ "text": "Only now" }, { "text": "Long ago too" }],
+        "items": [
+          { "text": "Make a video call on a phone", "bin": 0 },
+          { "text": "Play tag", "bin": 1 },
+          { "text": "Play a game on a tablet", "bin": 0 },
+          { "text": "Sing a song", "bin": 1 }
+        ],
+        "hints": ["Does it need something that was invented not long ago?", "You don't need any machine to run or to sing."]
+      },
+      {
+        "type": "choose",
+        "say": "Which question will get the best story from Grandpa?",
+        "options": [{ "text": "Were you little?" }, { "text": "What did you do when it snowed?" }, { "text": "Did you eat?" }],
+        "answer": 1,
+        "hints": ["Which one can't be answered with just yes?", "Good questions often begin with what, how or why."]
+      },
+      {
+        "type": "choose",
+        "say": "Your family's one phone rings, long ago. Nobody is home. What happens?",
+        "options": [{ "text": "It rings, and nobody answers" }, { "text": "It takes a picture" }, { "text": "It finds you at the store" }],
+        "answer": 0,
+        "hints": ["Could that phone leave the wall?", "It stayed at home, and the people were out."]
+      },
+      { "type": "done", "say": "You know about then and now!", "offscreen": "Ask someone older than you: What did you play when it rained?" }
+    ]
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "id": "g3-m07-l02",
+  "order": 2,
+  "title": "How many minutes passed?",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.MD.A.1", "MP4"],
+  "objective": "Your child measures time intervals in minutes: how much time passes from a start time to an end time. They draw an open number line, hop from the start time to the next five minutes or the next hour, hop on to the end time, and add the hops. They work with intervals that cross the hour, such as 2:45 to 3:20, and give the answer in minutes.",
+  "objectiveChild": "I can find how many minutes pass from one time to another with hops on a number line.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The paper plate clock with minute marks from lesson 1",
+    "A stuffed animal and a small blanket",
+    "6 paper strips about 50 centimeters long",
+    "Two colored pencils",
+    "A kitchen timer or a phone clock",
+    "A die",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "start time", "meaning": "The time something begins."},
+    {"word": "end time", "meaning": "The time something finishes."},
+    {"word": "elapsed time", "meaning": "How much time goes by from the start time to the end time."},
+    {"word": "open number line", "meaning": "A line you draw without a ruler, marking only the times you need and the hops between them."}
+  ],
+  "prerequisites": ["g3-m07-l01"],
+  "checks": [
+    {
+      "id": "g3-m07-l02-c1",
+      "prompt": "Say: 'A soccer game started at 2:45 and ended at 3:20. Draw a number line and show how many minutes the game lasted.'",
+      "lookFor": "A hop of 15 minutes from 2:45 to 3:00 and a hop of 20 minutes from 3:00 to 3:20, added to 35 minutes.",
+      "ifNotYet": "Move the long hand on the paper clock from 2:45 to 3:00, counting by 5s, then on to 3:20. Draw the hops after each move. Do one interval a day this way for a week, then ask again.",
+      "standards": ["3.MD.A.1"],
+      "milestone": "All checks right on one day, each with a number line."
+    },
+    {
+      "id": "g3-m07-l02-c2",
+      "prompt": "Say: 'Bath time went from 7:12 to 7:41. How many minutes was that?'",
+      "lookFor": "29 minutes, by hops such as 7:12 to 7:40 (28) and 7:40 to 7:41 (1), or 7:12 to 7:15 (3), to 7:40 (25), to 7:41 (1).",
+      "ifNotYet": "Practice hopping to the next five-minute time first (7:12 to 7:15 is 3 minutes) with the paper clock beside the number line, then ask with a new pair of times.",
+      "standards": ["3.MD.A.1"],
+      "milestone": "All checks right on one day, each with a number line."
+    },
+    {
+      "id": "g3-m07-l02-c3",
+      "prompt": "Write 3:10 - 2:45 = 65 on paper. Say: 'Teddy subtracted the times like plain numbers and got 65 minutes. Is Teddy right? Show me why.'",
+      "lookFor": "No. An hour has 60 minutes, not 100, so the times can't be subtracted like 310 - 245. On a number line it is 15 + 10 = 25 minutes.",
+      "ifNotYet": "Turn the long hand from 2:45 to 3:10 on the clock while your child counts the minutes, and compare with Teddy's 65. Ask again on a new day with 4:20 - 3:50.",
+      "standards": ["3.MD.A.1"],
+      "milestone": "All checks right on one day, each with a number line."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m07-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How many minutes passed?",
+        "instructions_parent": "Your child draws a quick number line in each work space, jumping to the next hour when it helps, and writes the number of minutes in the box. Read 9 and 10 aloud if that helps.",
+        "items": [
+          {"type": "problem", "text": "Nadia's bath: from 5:10 to 5:45", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "From 8:20 to 8:53", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "Kwame's soccer practice: from 1:40 to 2:00", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "From 3:35 to 4:10", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "Bread bakes in the oven: from 9:48 to 10:15", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "From 6:25 p.m. to 7:05 p.m.", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "Mei's family eats at the noodle shop: from 11:37 a.m. to 12:16 p.m.", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "From 2:15 to 3:30", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "Which takes longer: a bike ride from 1:50 to 2:25, or a swim from 3:05 to 3:38? By how many minutes?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "Teddy says it is 60 minutes from 4:45 to 5:05, because 505 − 445 = 60. Is Teddy right? Fix it.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To find how many minutes passed, hop on a number line. From 2:40 to 3:00 is 20 minutes. From 3:00 to 3:15 is 15 more. That is 35 minutes in all.", "show": [{"text": "2:40"}, {"text": "3:00"}, {"text": "3:15"}]},
+      {
+        "type": "choose",
+        "say": "Start at 4:10. End at 4:35. How many minutes passed?",
+        "options": [{"numeral": 25}, {"numeral": 35}, {"numeral": 45}],
+        "answer": 0,
+        "hints": [
+          "Both times are in the 4 o'clock hour. How far is it from 10 minutes to 35 minutes?",
+          "Hop from 4:10 to 4:30. That is 20. How many more minutes to 4:35?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "You hop 15 minutes to the hour, then 20 minutes more. How many minutes passed in all?",
+        "a": 15,
+        "b": 20,
+        "op": "+",
+        "options": [30, 35, 45],
+        "answer": 35,
+        "hints": [
+          "Add the two hops. Start with the bigger hop, 20.",
+          "20 and 10 is 30. How many are left of the 15 to add?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A movie starts at 6:50 p.m. and ends at 7:40 p.m. How long is the movie?",
+        "options": [{"text": "90 minutes"}, {"text": "50 minutes"}, {"text": "10 minutes"}],
+        "answer": 1,
+        "hints": [
+          "Hop from 6:50 to 7:00 first. How many minutes is that hop?",
+          "That hop is 10 minutes. From 7:00 to 7:40 is 40 more. What do the hops make together?"
+        ],
+        "praise": "You hopped to the hour first, then on to the end time."
+      },
+      {
+        "type": "choose",
+        "say": "Lunch began at 11:52 and ended at 12:21. How many minutes was lunch?",
+        "options": [{"numeral": 31}, {"numeral": 29}, {"numeral": 69}],
+        "answer": 1,
+        "hints": [
+          "Hop from 11:52 to 12:00. How many minutes is that?",
+          "That hop is 8 minutes. From 12:00 to 12:21 is 21 more. Add the hops."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which time is 45 minutes after 9:30?",
+        "options": [{"text": "9:75"}, {"text": "10:45"}, {"text": "10:15"}],
+        "answer": 2,
+        "hints": [
+          "Hop from 9:30 to 10:00. How many minutes did you use up?",
+          "That hop is 30 minutes. You have 15 minutes left to hop past 10:00. Where do you land?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A timer is set for 40 minutes. 25 minutes have gone by. How many minutes are left?",
+        "a": 40,
+        "b": 25,
+        "op": "-",
+        "options": [15, 25, 65],
+        "answer": 15,
+        "hints": [
+          "Count up from 25 to 40. How far is it from 25 to 30?",
+          "25 to 30 is 5, and 30 to 40 is 10. Add those."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "A walk starts at 3:00. These are the minutes after 3:00, counted by 5s. Which are missing?",
+        "from": 0,
+        "to": 40,
+        "step": 5,
+        "missing": [15, 30],
+        "options": [15, 30, 33],
+        "hints": [
+          "Count by 5s from 0. What comes after 10?",
+          "Counting by 5s, every number ends in 0 or 5. Which option does not?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found how many minutes passed by hopping on a number line.",
+        "offscreen": "Write down the time you start and finish something today, such as a bath or a game, and find how many minutes it took."
+      }
+    ]
+  }
+}

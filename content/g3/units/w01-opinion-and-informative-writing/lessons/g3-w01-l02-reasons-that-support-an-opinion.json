@@ -1,0 +1,160 @@
+{
+  "id": "g3-w01-l02",
+  "order": 2,
+  "title": "Reasons that support an opinion",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.3.1.b", "W.3.1.a"],
+  "objective": "Your child gives reasons that truly support an opinion and backs each one up with a detail or an example. When the opinion is about a story, your child introduces the text and takes the reasons and details from the story itself.",
+  "objectiveChild": "I can give strong reasons for my opinion and back up each reason with a detail or an example.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The story Pip and the Storm and the review Pip Is the Real Hero in this lesson, copied or printed in large type",
+    "Two made-up flashlight reviews on scrap paper",
+    "19 index cards",
+    "A marker",
+    "Two bowls",
+    "Sticky notes in two colors",
+    "Lined paper",
+    "A pencil",
+    "Two highlighters in different colors",
+    "A timer",
+    "A picture book your child knows well",
+    "A book your child has read recently"
+  ],
+  "vocabulary": [
+    {"word": "reason", "meaning": "Why you think what you think. A strong reason would make sense to other people, not just to you."},
+    {"word": "support", "meaning": "To hold something up. A reason supports an opinion when it shows why the opinion makes sense."},
+    {"word": "detail", "meaning": "A small, exact piece of information that backs up a reason, such as something that happens in a story."},
+    {"word": "example", "meaning": "One real case that shows what you mean."},
+    {"word": "evidence", "meaning": "Proof. In an opinion about a story, the evidence is what the story says or shows."}
+  ],
+  "prerequisites": ["g3-w01-l01"],
+  "checks": [
+    {
+      "id": "g3-w01-l02-c1",
+      "prompt": "Say: 'Which character in Pip and the Storm do you think matters most, Pip or Mr. Alder? Write an opinion piece. Introduce the story, give two reasons, and back up each reason with a detail from the story.'",
+      "lookFor": "An introduction that names the story and states an opinion, two different reasons that fit it, and a detail from the story under each reason, such as Pip finding the open window or Mr. Alder lighting the lamp.",
+      "ifNotYet": "Write each reason on a sticky note, then reread the story together and ask 'Where does the story show that?' Stick the detail note under its reason, then write.",
+      "standards": ["W.3.1.b", "W.3.1.a"],
+      "milestone": "Gives two reasons that fit the opinion, each backed by a detail from the story, without help."
+    },
+    {
+      "id": "g3-w01-l02-c2",
+      "prompt": "Read aloud the opinion 'Our family should walk to the store instead of driving' and these reasons: 'Walking is good exercise.' 'I like the color of our car.' 'We would save gas.' 'Because I said so.' Ask: 'Which reasons support the opinion, and which don't? Pick one strong reason and give an example for it.'",
+      "lookFor": "Keeps exercise and saving gas; rejects the car color and 'because I said so'; adds an example, such as 'We could walk the 10 minutes to the store and get our legs moving.'",
+      "ifNotYet": "Read each reason after the words 'We should walk because...' and ask 'Would that convince Grandma?' Sort them into two piles together.",
+      "standards": ["W.3.1.b"],
+      "milestone": "Sorts strong and weak reasons and adds a fitting example to a strong one."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-w01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Reasons that support an opinion",
+        "instructions_parent": "Reread the story and Sam's piece first. Read each item aloud if that helps; your child circles the answers for 1 to 4 and writes the rest. Items 7 and 8 need a book your child has read, and the piece in 8 can go on to extra paper.",
+        "items": [
+          {"type": "passage"},
+          {"type": "choice", "text": "Tomás thinks kids should help with the dishes. Strong or weak reason? \"It teaches kids to help their family.\"", "choices": ["strong", "weak"]},
+          {"type": "choice", "text": "Strong or weak reason for the same opinion? \"Dishes are round.\"", "choices": ["strong", "weak"]},
+          {"type": "choice", "text": "Ife says, \"Fall is the best season.\" Which is a reason, not just the opinion said again?", "choices": ["(a) \"Fall is the greatest.\"", "(b) \"In fall you can jump in piles of crunchy leaves.\""]},
+          {"type": "choice", "text": "Grandpa Wen's reason for getting a dog is \"Dogs keep you active.\" Which example backs it up?", "choices": ["(a) \"A dog needs a walk every day, so you walk too.\"", "(b) \"Dogs have tails.\""]},
+          {"type": "problem", "text": "The opinion is \"Pip is the real hero.\" Find one more detail in the story that supports it, one that Sam didn't use.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The opinion is \"The lighthouse is an exciting setting.\" Give one reason and one detail from the story.", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "Hold up the book. Say your opinion of it, then two reasons with one detail from the book for each."},
+          {"type": "write", "text": "Write an opinion piece about the book: an introduction that names it and tells what it's about, your opinion, two reasons in separate paragraphs, each with a detail from the book, and a closing sentence.", "lines": 10}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Pip and the Storm and the review Pip Is the Real Hero together before this game. Your child picks strong reasons, finds details from the story that back them up and orders a body paragraph.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A reason tells why you think something. A detail or an example backs up the reason.",
+        "show": {"text": "Opinion. Reason. Detail."}
+      },
+      {
+        "type": "choose",
+        "say": "The opinion is: our family should walk to the park on Saturdays. Which is the strongest reason?",
+        "options": [{"text": "Because I want to."}, {"text": "The park has a name."}, {"text": "Walking gives us exercise and fresh air."}],
+        "answer": 2,
+        "hints": [
+          "A strong reason would make sense to someone else, not just to you. Which one would convince a grown-up?",
+          "Which reason tells something good that walking to the park does for the family?"
+        ],
+        "praise": "Yes! Exercise and fresh air are real reasons that would convince other people."
+      },
+      {
+        "type": "sort",
+        "say": "The opinion is: Pip is brave. Sort the sentences from the story. Which ones support the opinion, and which don't?",
+        "bins": [{"text": "Supports the opinion"}, {"text": "Does not support it"}],
+        "items": [
+          {"text": "Pip climbs to the top room even though it scares Pip most.", "bin": 0},
+          {"text": "Pip creeps up the ladder in the storm with ears flat.", "bin": 0},
+          {"text": "Pip is a small gray cat.", "bin": 1},
+          {"text": "The lighthouse has a hundred steps.", "bin": 1}
+        ],
+        "hints": [
+          "Brave means doing something even when you are scared. Which sentences show Pip doing that?",
+          "Read each one after the words: Pip is brave because. Does it make sense?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which detail from the story best backs up the reason: Pip solves a problem?",
+        "options": [{"text": "Pip finds the open window and yowls until Mr. Alder shuts it."}, {"text": "Mr. Alder is old and his knees are slow."}, {"text": "The sailors bring Pip a fish."}],
+        "answer": 0,
+        "hints": [
+          "The reason is about solving a problem. What was the problem in the story?",
+          "The lamp kept going out because of the wind. Which detail tells how the wind got in and who found it?"
+        ],
+        "praise": "Right. That detail shows exactly how Pip solved the problem."
+      },
+      {
+        "type": "choose",
+        "say": "The opinion is: soccer is the best sport. Which one is a real reason, not just the opinion said again?",
+        "options": [{"text": "Soccer is the greatest."}, {"text": "Anyone can play soccer with just a ball and an open field."}, {"text": "Soccer is the best sport ever."}],
+        "answer": 1,
+        "hints": [
+          "Two of these just say the opinion again in new words. Which one tells why?",
+          "Which one tells something true about soccer that makes it a good sport for lots of people?"
+        ],
+        "praise": "Yes! It gives the reader a new idea, not the same opinion in new words."
+      },
+      {
+        "type": "order",
+        "say": "Put this body paragraph in order: the reason first, then a detail, then a second detail.",
+        "items": [
+          {"text": "Another reason is that Pip solves the problem."},
+          {"text": "Mr. Alder could not find what was letting the wind in."},
+          {"text": "Pip found the open window and yowled until he shut it."}
+        ],
+        "hints": [
+          "Which sentence says Another reason is? A paragraph starts with its reason.",
+          "What happens first in the story: Mr. Alder can't find the problem, or Pip finds it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The opinion is: every kid should learn to ride a bike. Which example best backs up the reason that biking is good exercise?",
+        "options": [{"text": "A ride around the block gets your heart pumping and your legs working."}, {"text": "Bikes come in many colors."}, {"text": "My cousin has a bike."}],
+        "answer": 0,
+        "hints": [
+          "The reason is about exercise. Which example is about your body?",
+          "Which example shows what biking does for your heart and legs?"
+        ],
+        "praise": "Right! A clear example makes the reason easy to believe."
+      },
+      {
+        "type": "done",
+        "say": "You found strong reasons and backed them up with details!",
+        "offscreen": "Tell a grown-up your opinion about a book you love, with two reasons and one detail from the book for each."
+      }
+    ]
+  }
+}

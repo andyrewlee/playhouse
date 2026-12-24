@@ -1,0 +1,263 @@
+{
+  "id": "k3-m10-l05",
+  "order": 5,
+  "title": "Count the groups and put them in order",
+  "strand": "math",
+  "domain": "Math",
+  "week": 33,
+  "standards": ["K.MD.B.3"],
+  "objective": "After sorting objects into categories, your child counts each category (10 or fewer), writes or shows the count, and orders the categories by count: which has the most, which has the fewest, and whether any are the same. They show the counts on a simple picture graph.",
+  "objectiveChild": "I can count how many are in each group and put the groups in order from fewest to most.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Picture graph mat",
+    "Sorting mats and sorting cards",
+    "7 toy cars",
+    "4 blocks",
+    "9 crayons",
+    "A pencil",
+    "Sticky notes",
+    "A stuffed toy",
+    "A bowl of snack mix with 3 kinds",
+    "2 small plates",
+    "Paper"
+  ],
+  "manipulatives": ["k3-pr-graph-mat", "k3-pr-sorting-mats"],
+  "vocabulary": [
+    {"word": "most", "meaning": "The group with the biggest number."},
+    {"word": "fewest", "meaning": "The group with the smallest number."},
+    {
+      "word": "graph",
+      "meaning": "A picture that shows how many are in each group, so we can compare quickly."
+    }
+  ],
+  "checks": [
+    {
+      "id": "k3-m10-l05-c1",
+      "prompt": "Show 3 groups: 5 blocks, 8 blocks, 2 blocks. 'How many in each?'",
+      "lookFor": "5, 8, 2",
+      "ifNotYet": "Make one more graph with just two groups, then try three again in a few days.",
+      "standards": ["K.MD.B.3"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m10-l05-c2",
+      "prompt": "'Which group has the most?'",
+      "lookFor": "The group of 8",
+      "ifNotYet": "Make one more graph with just two groups, then try three again in a few days.",
+      "standards": ["K.MD.B.3"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m10-l05-c3",
+      "prompt": "'Which has the fewest?'",
+      "lookFor": "The group of 2",
+      "ifNotYet": "Make one more graph with just two groups, then try three again in a few days.",
+      "standards": ["K.MD.B.3"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m10-l05-c4",
+      "prompt": "'Put them in order from fewest to most.'",
+      "lookFor": "2, 5, 8",
+      "ifNotYet": "Make one more graph with just two groups, then try three again in a few days.",
+      "standards": ["K.MD.B.3"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m10-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Count the Groups",
+        "instructions_parent": "Read each line to your child. They count each group of pictures (crossing each one off as they count) and write the number. Then they answer the question at the bottom by circling.",
+        "items": [
+          {"type": "count-write", "picture": "star", "count": 6},
+          {"type": "count-write", "picture": "heart", "count": 9},
+          {"type": "count-write", "picture": "moon", "count": 3},
+          {
+            "type": "circle-picture",
+            "prompt": "Which group had the most? Circle it.",
+            "pictures": ["star", "heart", "moon"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Which group had the fewest? Circle it.",
+            "pictures": ["star", "heart", "moon"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Write the groups in order from fewest to most: __ __ __",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-graph-mat", "k3-pr-sorting-mats"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "count",
+        "say": "Count the group. How many?",
+        "picture": "car",
+        "count": 7,
+        "options": [6, 7, 8],
+        "answer": 7,
+        "arrangement": "line",
+        "hints": [
+          "Start at the first one on the left. Touch each one once as you count. Did you skip any?",
+          "Count again slowly and stop on the last one. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count the group. How many?",
+        "picture": "block",
+        "count": 4,
+        "options": [4, 5, 3],
+        "answer": 4,
+        "arrangement": "line",
+        "hints": [
+          "Start at the first one on the left. Touch each one once as you count. Did you skip any?",
+          "Count again slowly and stop on the last one. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count the group. How many?",
+        "picture": "crayon",
+        "count": 9,
+        "options": [10, 8, 9],
+        "answer": 9,
+        "arrangement": "line",
+        "hints": [
+          "Start at the first one on the left. Touch each one once as you count. Did you skip any?",
+          "Count again slowly and stop on the last one. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count the group. How many?",
+        "picture": "apple",
+        "count": 5,
+        "options": [5, 6, 4],
+        "answer": 5,
+        "arrangement": "scatter",
+        "hints": [
+          "Touch each one once. Count the ones on this side first. How many so far?",
+          "Now count the rest, one touch for each. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Look at the two groups. Answer the question. Which group has more?",
+        "options": [{"picture": "dog", "dots": 6}, {"picture": "cat", "dots": 3}],
+        "answer": 0,
+        "hints": [
+          "Match them up in your head: one from this side, one from that side. Which side has some left over?",
+          "Count each group. Which number comes later when you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which group has fewer?",
+        "options": [{"picture": "fish", "dots": 8}, {"picture": "frog", "dots": 10}],
+        "answer": 0,
+        "hints": [
+          "Match them up in your head: one from this side, one from that side. Which side runs out first?",
+          "Count each group. Which number comes first when you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Are they the same? Tap 'the same', or the group with more.",
+        "options": [
+          {"picture": "bird", "dots": 5},
+          {"picture": "bee", "dots": 5},
+          {"text": "the same"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Count each group. Did you get the same number both times?",
+          "Match them up, one from each side. Are any left over? Where?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the groups in order from fewest to most.",
+        "items": [
+          {"picture": "ball", "text": "2 balls"},
+          {"picture": "car", "text": "6 cars"},
+          {"picture": "block", "text": "9 blocks"}
+        ],
+        "hints": [
+          "Read the number on each card. Which one is the smallest?",
+          "Count from 1 out loud. Which number do you say first? Put that card first."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the groups in order from fewest to most.",
+        "items": [
+          {"picture": "lemon", "text": "3 lemons"},
+          {"picture": "pear", "text": "5 pears"},
+          {"picture": "apple", "text": "8 apples"}
+        ],
+        "hints": [
+          "Read the number on each card. Which one is the smallest?",
+          "Count from 1 out loud. Which number do you say first? Put that card first."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the groups in order from fewest to most.",
+        "items": [
+          {"picture": "dog", "text": "4 dogs"},
+          {"picture": "cat", "text": "7 cats"},
+          {"picture": "fish", "text": "10 fish"}
+        ],
+        "hints": [
+          "Read the number on each card. Which one is the smallest?",
+          "Count from 1 out loud. Which number do you say first? Put that card first."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen. 3 kids like apples, 7 bananas, 5 grapes. Which fruit has the most votes?",
+        "options": [{"picture": "apple"}, {"picture": "banana"}, {"picture": "grapes"}],
+        "answer": 1,
+        "hints": [
+          "Listen to the numbers again: 3 apples, 7 bananas, 5 grapes. Which number is biggest? Smallest?",
+          "Picture the three groups as towers. Which tower is tallest? Shortest?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which fruit has the fewest votes?",
+        "options": [{"picture": "apple"}, {"picture": "banana"}, {"picture": "grapes"}],
+        "answer": 0,
+        "hints": [
+          "Listen to the numbers again: 3 apples, 7 bananas, 5 grapes. Which number is biggest? Smallest?",
+          "Picture the three groups as towers. Which tower is tallest? Shortest?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many kids like grapes?",
+        "options": [{"numeral": 3}, {"numeral": 7}, {"numeral": 5}],
+        "answer": 2,
+        "hints": [
+          "Listen to the numbers again: 3 apples, 7 bananas, 5 grapes. Which number is biggest? Smallest?",
+          "Picture the three groups as towers. Which tower is tallest? Shortest?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Family Survey: Your child asks family members (or stuffed animals!) 'Which fruit do you like best?' and colors a square in that column for each answer. Count each column and tell everyone which fruit won."
+      }
+    ]
+  }
+}

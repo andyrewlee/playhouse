@@ -1,0 +1,146 @@
+{
+  "id": "g4-m10-l05",
+  "order": 5,
+  "title": "Compare decimals",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NF.C.7", "MP3"],
+  "objective": "Your child compares two decimals to hundredths by reasoning about their size: comparing the tenths first, then the hundredths, renaming 0.5 as 0.50 when that helps, and checking with a hundredths grid, a number line or coins. They record each comparison with >, = or < and explain it, and learn why a decimal with more digits is not always greater (0.5 > 0.45).",
+  "objectiveChild": "I can compare two decimals, like 0.5 and 0.45, write >, = or <, and explain how I know.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Paper hundredths grids",
+    "Colored pencils",
+    "10 dimes",
+    "20 pennies",
+    "The masking tape number line from 0 to 1 from the last lesson",
+    "Sticky notes",
+    "Index cards",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "compare", "meaning": "Decide which of two numbers is greater, or whether they are equal."},
+    {"word": "greater than (>)", "meaning": "The sign that says the first number is more: 0.6 > 0.58."},
+    {"word": "less than (<)", "meaning": "The sign that says the first number is less: 0.07 < 0.7."},
+    {"word": "equal (=)", "meaning": "The sign that says both numbers name the same amount: 0.3 = 0.30."}
+  ],
+  "prerequisites": ["g4-m10-l04"],
+  "checks": [
+    {
+      "id": "g4-m10-l05-c1",
+      "prompt": "Write 0.5 and 0.45 on paper. Say: 'Which is greater? Write it with >, = or <, and explain how you know.'",
+      "lookFor": "0.5 > 0.45, with a reason about size: 0.5 has 5 tenths and 0.45 has 4, or 0.5 = 0.50 and 50 hundredths is more than 45 hundredths, or a grid or number line that shows it.",
+      "ifNotYet": "Shade both on two hundredths grids and lay them side by side. Then write 0.5 as 0.50. Play Decimal War (in this unit's activities) for a week, then ask again.",
+      "standards": ["4.NF.C.7"],
+      "milestone": "All checks right on one day, each with a reason about size."
+    },
+    {
+      "id": "g4-m10-l05-c2",
+      "prompt": "Write 0.07 and 0.7 on paper. Say: 'Write >, = or < between them. Prove it two ways.'",
+      "lookFor": "0.07 < 0.7, proved two ways, such as 7 pennies against 7 dimes, 7 small squares against 7 columns, or 0.07 near 0 and 0.7 near 1 on the line.",
+      "ifNotYet": "Build both with coins and ask 'Which would you rather have?' Then mark both on the number line. Ask again with 0.04 and 0.4 on a new day.",
+      "standards": ["4.NF.C.7"],
+      "milestone": "All checks right on one day, each with a reason about size."
+    },
+    {
+      "id": "g4-m10-l05-c3",
+      "prompt": "Write 0.3 and 0.30 on paper. Say: 'Write >, = or < between them, and explain.'",
+      "lookFor": "0.3 = 0.30, because 3 tenths is 30 hundredths; the zero adds no hundredths.",
+      "ifNotYet": "Shade 0.3 and 0.30 on two grids, or trade 3 dimes for 30 pennies. Ask 'Did the amount change?' Ask again with 0.8 and 0.80 on a new day.",
+      "standards": ["4.NF.C.7"],
+      "milestone": "All checks right on one day, each with a reason about size."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m10-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Compare decimals",
+        "instructions_parent": "Your child writes >, = or < in each box for 1 to 6 and tells you a short reason. A hundredths grid, coins or a number line help on any problem.",
+        "items": [
+          {"type": "equation", "expression": "0.4 ___ 0.7"},
+          {"type": "equation", "expression": "0.36 ___ 0.63"},
+          {"type": "equation", "expression": "0.9 ___ 0.85"},
+          {"type": "equation", "expression": "0.2 ___ 0.20"},
+          {"type": "equation", "expression": "0.05 ___ 0.5"},
+          {"type": "equation", "expression": "0.74 ___ 0.7"},
+          {"type": "problem", "text": "Three bags of sunflower seeds weigh 0.3 kg, 0.03 kg and 0.33 kg. Put them in order from lightest to heaviest.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fatima says 0.6 < 0.59 because 59 has more digits. Is Fatima right? Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Wei's red ribbon is 0.48 meter long and the blue ribbon is 0.5 meter long. Which ribbon is longer?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A pack of gum costs more than 0.6 of a dollar and less than 0.7 of a dollar. What could it cost? Write it as a decimal.", "answer": "box"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "To compare decimals, look at the tenths first. 0.5 has 5 tenths and 0.45 has only 4 tenths, so 0.5 is greater, even though 0.45 has more digits.", "show": [{"text": "0.5"}, {"text": ">"}, {"text": "0.45"}]},
+      {
+        "type": "choose",
+        "say": "Which is greater, 0.6 or 0.58?",
+        "options": [{"text": "0.6"}, {"text": "0.58"}, {"text": "They are equal"}],
+        "answer": 0,
+        "hints": [
+          "How many tenths does each decimal have?",
+          "Write 0.6 as hundredths. Then compare the hundredths."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Pick the true sentence.",
+        "options": [{"text": "0.07 > 0.7"}, {"text": "0.07 < 0.7"}, {"text": "0.07 = 0.7"}],
+        "answer": 1,
+        "hints": [
+          "Think of coins. Which is 7 dimes and which is 7 pennies?",
+          "On the number line, which one is near 0 and which is near 1?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sign makes this true? 0.3 _ 0.30",
+        "options": [{"text": ">"}, {"text": "<"}, {"text": "="}],
+        "answer": 2,
+        "hints": [
+          "Write 0.3 as hundredths. How many hundredths is it?",
+          "Does a zero in the hundredths place add any hundredths?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Kai says 0.45 > 0.5 because 45 is more than 5. Is Kai right?",
+        "options": [{"text": "Yes"}, {"text": "No, 0.45 < 0.5"}, {"text": "No, they are equal"}],
+        "answer": 1,
+        "hints": [
+          "Is the 5 in 0.5 five ones, five tenths or five hundredths?",
+          "Write 0.5 with two digits after the point. Now compare the hundredths."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the decimals in order from least to greatest.",
+        "items": [{"text": "0.09"}, {"text": "0.2"}, {"text": "0.25"}, {"text": "0.6"}],
+        "hints": [
+          "Which decimal has no tenths at all?",
+          "Rename each one as hundredths, then order those numbers."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Lena's plant grew 0.9 of a centimeter. Omar's plant grew 0.85 of a centimeter. Whose plant grew more?",
+        "options": [{"text": "Lena's"}, {"text": "Omar's"}, {"text": "They grew the same"}],
+        "answer": 0,
+        "hints": [
+          "Compare the tenths first. How many tenths did each plant grow?",
+          "Write 0.9 as hundredths and compare it with 85 hundredths."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You compared decimals by their size and proved it.",
+        "offscreen": "Write two decimals on paper for your grown-up to compare. Make one of them a trick, like 0.4 and 0.38."
+      }
+    ]
+  }
+}

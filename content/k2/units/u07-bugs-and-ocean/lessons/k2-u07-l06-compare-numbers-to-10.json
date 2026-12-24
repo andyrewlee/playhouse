@@ -1,0 +1,153 @@
+{
+  "id": "k2-u07-l06",
+  "order": 6,
+  "title": "Which Is More? Compare Numbers to 10",
+  "strand": "math",
+  "domain": "counting-cardinality",
+  "standards": ["K.CC.C.6", "K.CC.C.7"],
+  "skills": ["cc-compare-numerals", "cc-compare-groups"],
+  "foundations": [
+    "ELOF P-MATH 4",
+    "ELOF P-MATH 5",
+    "CA PLF Number Sense 2.1",
+    "CA PLF Number Sense 1.2"
+  ],
+  "objective": "I can tell which number is more, and check with counters or the number path.",
+  "objectiveChild": "I can tell which number is more, and check with counters or the number path.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "numeral cards 1-10",
+    "20 counters (or cereal, buttons, pasta)",
+    "2 ten frames",
+    "the 1-20 number path",
+    "2 small toys (a toy fish and a toy bug)",
+    "2 plates for \"fish tanks\"",
+    "10 sheets of paper and tape for Day 2"
+  ],
+  "manipulatives": ["numeral-cards", "counters", "ten-frame", "number-path", "dot-cards"],
+  "vocabulary": ["more, most", "the same, equal", "match, partner, extra", "compare"],
+  "review": ["k2-u07-l05", "k2-u04-l07", "k2-u04-l06", "k2-u03-l07"],
+  "checks": [
+    {
+      "id": "k2-u07-l06-check",
+      "prompt": "On Day 2 or 3, during play: Numerals: show pairs 3 and 8, 9 and 6, 5 and 5, 2 and 10, 7 and 4. \"Which is more? How do you know?\" Got it: 4 of 5 right, with a way to check (path, counters or counting). Almost: right on far-apart pairs, unsure on close ones, or right but can't show how. Not yet: picks by guessing; go back to building groups to 5 and matching them up. Groups: put 8 buttons in a long spread-out row and 9 buttons bunched up. \"Which has more?\" Got it: counts or matches to find 9. Not yet: picks the long row because it looks bigger; play the matching game for another week. Record what you saw on the unit check sheet .",
+      "lookFor": "Given two numerals from 1 to 10, says which is more (or that they are the same) and checks it with counters or the number path, 4 of 5 pairs; and compares two groups of up to 10 objects by matching or counting; on 2 different days, in 2 formats.",
+      "ifNotYet": "Numbers far apart. Compare 2 and 9, 1 and 8. Then 3 and 6. Leave close pairs (6 and 7) for later.",
+      "standards": ["K.CC.C.6", "K.CC.C.7"],
+      "ifEasy": "How many more? \"7 is more than 4. How many more?\" Count the counters with no partners (3).",
+      "milestone": "Given two numerals from 1 to 10, says which is more (or that they are the same) and checks it with counters or the number path, 4 of 5 pairs; and compares two groups of up to 10 objects by matching or counting; on 2 different days, in 2 formats."
+    }
+  ],
+  "printablePdfs": ["printables/u07/k2-u07-l06.pdf"],
+  "printableSpec": {
+    "page_title": "Which Is More?",
+    "instructions_for_parent": "Read each line to your child. For the groups, your child can draw lines to match one to one, then circle the group with extras. For the number path, the number that comes later when we count is more.",
+    "sections": [
+      {
+        "type": "compare_groups",
+        "prompt": "Count the ants and the bees. Circle the group that has MORE.",
+        "left": {"picture": "ant", "count": 7},
+        "right": {"picture": "bee", "count": 4},
+        "ask": "more"
+      },
+      {
+        "type": "compare_groups",
+        "prompt": "Count the fish and the crabs. Circle the group that has FEWER.",
+        "left": {"picture": "fish", "count": 6},
+        "right": {"picture": "crab", "count": 9},
+        "ask": "fewer"
+      },
+      {
+        "type": "number_line",
+        "prompt": "Write the missing numbers. Then point to 3 and 8. Which one comes later? Circle the number that is more.",
+        "from": 1,
+        "to": 10,
+        "blanks": [3, 6, 8]
+      },
+      {
+        "type": "dot_card_row",
+        "prompt": "Circle the card with more dots. Then circle the card with fewer dots in a different color.",
+        "cards": [5, 9]
+      },
+      {
+        "type": "compare_groups",
+        "prompt": "Count the ladybugs and the snails. Match them up with lines. Are they the same?",
+        "left": {"picture": "ladybug", "count": 8},
+        "right": {"picture": "snail", "count": 8},
+        "ask": "same"
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Draw 2 fish in one tank and 7 fish in the other. Circle the tank with more.",
+        "lines": 0
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Seven is more than four. When we count, seven comes later. One, two, three, four, five, six, seven!",
+        "show": {"numeral": "7"}
+      },
+      {
+        "type": "choose",
+        "say": "Which one has more dots?",
+        "options": [{"dots": 3}, {"dots": 7}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Which number is more, two or nine?",
+        "options": [{"numeral": "2"}, {"numeral": "9"}],
+        "answer": 1
+      },
+      {
+        "type": "build",
+        "say": "Build six fish in the ten frame.",
+        "target": 6,
+        "container": "ten-frame",
+        "item": "fish"
+      },
+      {
+        "type": "choose",
+        "say": "Which number is more, six or four?",
+        "options": [{"numeral": "6"}, {"numeral": "4"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Which number is fewer, five or eight?",
+        "options": [{"numeral": "8"}, {"numeral": "5"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Which number is the most: three, ten, or six?",
+        "options": [{"numeral": "3"}, {"numeral": "10"}, {"numeral": "6"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Which card shows the same as five?",
+        "options": [{"dots": 4}, {"dots": 5}, {"dots": 6}],
+        "answer": 1
+      },
+      {
+        "type": "count",
+        "say": "Tap each crab as you count. How many crabs?",
+        "picture": "crab",
+        "count": 8,
+        "arrangement": "ten-frame",
+        "options": [7, 8, 9],
+        "answer": 8
+      },
+      {
+        "type": "done",
+        "say": "You compared numbers! The number that comes later when we count is more."
+      }
+    ]
+  }
+}

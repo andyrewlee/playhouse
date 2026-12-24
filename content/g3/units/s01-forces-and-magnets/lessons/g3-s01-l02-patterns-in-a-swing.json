@@ -1,0 +1,115 @@
+{
+  "id": "g3-s01-l02",
+  "order": 2,
+  "title": "Patterns in a swing",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["3-PS2-2"],
+  "objective": "Your child counts how many times a washer on a string swings in 15 seconds and finds that weight and a bigger pull hardly matter, while a longer string means fewer swings. They use the pattern in their table to predict the count for a string they haven't tried.",
+  "objectiveChild": "I can find a pattern in how something swings and use it to predict what will happen next.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "String, tape and scissors",
+    "A pencil",
+    "A paper clip",
+    "3 metal washers, nuts or keys of about the same size",
+    "A ruler or tape measure with centimeters",
+    "A clock, watch or phone that counts seconds",
+    "A rolled pair of socks",
+    "A die",
+    "Paper"
+  ],
+  "vocabulary": [
+    { "word": "pendulum", "meaning": "Something that hangs from a point and swings back and forth." },
+    { "word": "pattern", "meaning": "Something that happens in a regular way, so you can tell what comes next." },
+    { "word": "predict", "meaning": "To say what you think will happen, using what you already know." },
+    { "word": "motion", "meaning": "The way something moves." }
+  ],
+  "prerequisites": ["g3-s01-l01"],
+  "checks": [
+    {
+      "id": "g3-s01-l02-c1",
+      "prompt": "Show your child their table of string lengths and swings. Point to a length between two they tested. Say: 'How many swings do you predict? What in the table tells you?'",
+      "lookFor": "A number between the counts on either side, with the reason that longer strings make fewer swings.",
+      "ifNotYet": "Put the table in order from shortest to longest and read the counts aloud together. Test one new length a day for a week, always writing the guess first.",
+      "standards": ["3-PS2-2"],
+      "milestone": "Finds a pattern in a motion and uses it to predict."
+    },
+    {
+      "id": "g3-s01-l02-c2",
+      "prompt": "Set up the washer pendulum. Say: 'Show me how you would find out if a heavier weight changes the count. What will you measure?'",
+      "lookFor": "Counts swings in the same amount of time with 1 washer and then 3, keeping the string length the same.",
+      "ifNotYet": "Change the string and the washers at once and ask, 'Which one did it? Can we tell?' Then let your child run it again with one change.",
+      "standards": ["3-PS2-2"],
+      "milestone": "Finds a pattern in a motion and uses it to predict."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-s01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Patterns in a swing",
+        "instructions_parent": "Put the table and the passage away first. Your child works from memory; read a question aloud if that helps. In 3, the reason matters more than the exact number.",
+        "items": [
+          { "type": "problem", "text": "What counts as one full swing of a pendulum?", "answer": "lines", "lines": 1 },
+          { "type": "choice", "text": "You want a pendulum to make more swings in 15 seconds. What should you change?", "choices": ["use a shorter string", "use a heavier weight", "pull it back a little farther"] },
+          { "type": "problem", "text": "A pendulum made 17 swings with a 20 centimeter string, 12 with a 40 centimeter string and 10 with a 60 centimeter string, all in the same amount of time. Predict the count for 50 centimeters. How did you decide?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw two pendulums side by side. Make A swing more times in a minute than B. Label them.", "answer": "space", "space": 1.6 },
+          { "type": "problem", "text": "Leo tested 1 washer on a short string and 3 washers on a long string. He says, \"Heavier pendulums swing slower.\" What is wrong with his test?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A pendulum clock is running slow. Should its pendulum be made longer or shorter? Why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Two empty playground swings have chains of the same length. Ana pulls one back a little and the other a bit farther, and lets go of both at once. What will you notice about their timing?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A ball is dropped. It bounces up 80 centimeters, then 40, then 20. If the pattern goes on, how high is the next bounce? How do you know?", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "A pendulum hangs and swings, out and back. Let's use its pattern to tell the future.", "show": [{ "text": "out" }, { "text": "back" }] },
+      {
+        "type": "choose",
+        "say": "Two weights hang on strings. Which one makes more swings in 15 seconds?",
+        "options": [{ "text": "the one on a long string" }, { "text": "the one on a short string" }, { "text": "they tie" }],
+        "answer": 1,
+        "hints": ["Picture both. Which one looks busy, and which one looks lazy?", "A longer string takes more time for each swing."]
+      },
+      {
+        "type": "choose",
+        "say": "A washer swings on a string. You hang 2 more washers in the same spot. What happens to its beat?",
+        "options": [{ "text": "it stays about the same" }, { "text": "it gets much faster" }, { "text": "it gets much slower" }],
+        "answer": 0,
+        "hints": ["Did the string get longer or shorter?", "The string sets the beat, not the weight."]
+      },
+      {
+        "type": "order",
+        "say": "These are string lengths. Put them in order, from the most swings in a minute to the fewest.",
+        "items": [{ "text": "10 cm" }, { "text": "30 cm" }, { "text": "60 cm" }, { "text": "90 cm" }],
+        "hints": ["Which string would make the busiest swing?", "Shorter strings make more swings. Start with the shortest."]
+      },
+      {
+        "type": "choose",
+        "say": "A 20 cm string gave 17 swings. A 40 cm string gave 12. What is the best guess for 30 cm?",
+        "options": [{ "text": "10" }, { "text": "20" }, { "text": "14" }],
+        "answer": 2,
+        "hints": ["30 is between 20 and 40. Where should its count be?", "Look for a number between 12 and 17."]
+      },
+      {
+        "type": "choose",
+        "say": "A ball bounces 60 cm high, then 30, then 15. What will the next bounce be?",
+        "options": [{ "text": "higher than 15 cm" }, { "text": "lower than 15 cm" }, { "text": "15 cm again" }],
+        "answer": 1,
+        "hints": ["Are the bounces getting bigger or smaller?", "Each bounce is lower than the one before it."]
+      },
+      {
+        "type": "choose",
+        "say": "You want to know if weight changes the beat of a pendulum. What must stay the same?",
+        "options": [{ "text": "the string length" }, { "text": "the number of washers" }, { "text": "nothing" }],
+        "answer": 0,
+        "hints": ["Which thing are you testing? That's the one that changes.", "If the string changed too, you couldn't tell which one mattered."]
+      },
+      { "type": "done", "say": "You can use a pattern to predict what's next!", "offscreen": "Find something at home that hangs. Guess how many times it will swing in 15 seconds, then ask a grown-up if you may test it." }
+    ]
+  }
+}

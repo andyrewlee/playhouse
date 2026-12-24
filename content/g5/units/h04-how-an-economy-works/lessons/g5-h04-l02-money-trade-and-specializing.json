@@ -1,0 +1,311 @@
+{
+  "id": "g5-h04-l02",
+  "order": 2,
+  "title": "Money, trade and specializing",
+  "strand": "history",
+  "domain": "Economics",
+  "standards": [
+    "D2.Eco.5.3-5",
+    "D2.Eco.4.3-5",
+    "D2.Eco.14.3-5",
+    "D2.Eco.15.3-5"
+  ],
+  "objective": "Your child solves a barter puzzle, shows with numbers why specializing pays, and traces goods from around the world. They read about the ship that blocked the Suez Canal, and explain how trade makes nations depend on each other and affects people differently.",
+  "objectiveChild": "I can explain why people use money, specialize and trade, and who gains and loses.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "4 barter cards and 28 slips",
+    "20 coins",
+    "A world map or globe and 10 sticky notes",
+    "Eight things with labels",
+    "A timer and a calculator",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {
+      "word": "barter",
+      "meaning": "Trading things for things, without money."
+    },
+    {
+      "word": "specialize",
+      "meaning": "To do mostly one kind of work."
+    },
+    {
+      "word": "trade",
+      "meaning": "Giving something to get something else."
+    },
+    {
+      "word": "interdependent",
+      "meaning": "Relying on each other."
+    },
+    {
+      "word": "import",
+      "meaning": "To bring goods in from another country."
+    },
+    {
+      "word": "goods",
+      "meaning": "Things that people make or grow, and sell."
+    }
+  ],
+  "prerequisites": [
+    "g5-h04-l01"
+  ],
+  "checks": [
+    {
+      "id": "g5-h04-l02-c1",
+      "prompt": "Give three people's cards aloud: 'A tailor has a coat and wants cheese. A dairy farmer has cheese and wants a chair. A carpenter has a chair and wants a coat.' Say: 'Why is it hard for them to trade, and how would coins help?'",
+      "lookFor": "Sees that no two of them match, and explains that coins let each one sell to anyone and buy from anyone.",
+      "ifNotYet": "Make a new three-person puzzle each day. Solve it by swapping, then with coins.",
+      "standards": [
+        "D2.Eco.5.3-5"
+      ],
+      "milestone": "Explains how money makes trading easier."
+    },
+    {
+      "id": "g5-h04-l02-c2",
+      "prompt": "Say: 'One of you is quick at cooking and slow at cleaning. The other is the opposite. Why might you each do one job? What might go wrong?'",
+      "lookFor": "Says that both jobs get done sooner, and names a risk, such as one person being ill or getting bored.",
+      "ifNotYet": "Try it with two real chores: share both, then do one each. Time it.",
+      "standards": [
+        "D2.Eco.4.3-5"
+      ],
+      "milestone": "Explains why people specialize and trade."
+    },
+    {
+      "id": "g5-h04-l02-c3",
+      "prompt": "Hold up something made in another country. Say: 'How do we depend on the people who made it, and how do they depend on us? Who gains from this trade, and who may be hurt?'",
+      "lookFor": "Says that we need their goods and they need customers, and names a group that gains and one that may lose.",
+      "ifNotYet": "Choose one label a day. Name a person on each side, and say what each wants.",
+      "standards": [
+        "D2.Eco.14.3-5",
+        "D2.Eco.15.3-5"
+      ],
+      "milestone": "Explains how trade links nations and affects people differently."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g5-h04-l02.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Money, trade and specializing",
+        "instructions_parent": "A calculator is fine for checking 2 and 5. In 8, each of the three people needs a sensible effect, and more than one answer can be right.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "You have apples and want a haircut. Why might barter be hard? How does money help?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "In an hour, Mia can wash 4 cars or mow 1 lawn. Leo can wash 1 car or mow 4 lawns. Each works for two hours. How many cars and lawns get done if each spends one hour on each job? How many if each does only their best job?",
+            "answer": "box"
+          },
+          {
+            "type": "problem",
+            "text": "Give two reasons why people specialize.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "What is one risk of making only one thing?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "In central Mexico in 1545, a turkey hen cost 100 cacao beans and a turkey egg cost 3. How many eggs could you buy with 30 beans? What made cacao beans work as money?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Name something that your family uses from another country. Why might it have been made there and not here?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "How did one stuck ship in Egypt make trouble for people on other continents?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Bananas from far away get much cheaper. Tell how this may affect a shopper, a banana worker, and someone near you who grows a different fruit.",
+            "answer": "lines",
+            "lines": 4
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Why do people use money, and buy things from far away?",
+        "show": [
+          {
+            "text": "swap"
+          },
+          {
+            "text": "coins"
+          },
+          {
+            "text": "ships"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A fisher has fish and wants shoes. The shoemaker wants eggs. What is the trouble?",
+        "options": [
+          {
+            "text": "Fish are too cheap"
+          },
+          {
+            "text": "The shoemaker doesn't want what the fisher has"
+          },
+          {
+            "text": "The shoes don't fit"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Would the shoemaker say yes to a fish?",
+          "In barter, both people have to want what the other has."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In an hour, Ana bakes 6 loaves or weaves 2 baskets. Ben bakes 2 loaves or weaves 6 baskets. Who should bake?",
+        "options": [
+          {
+            "text": "Ana"
+          },
+          {
+            "text": "Ben"
+          },
+          {
+            "text": "They should both do half"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Who makes more loaves in an hour?",
+          "If Ana weaves, how many loaves are lost?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ana bakes for two hours and Ben weaves for two hours. How much do they make altogether?",
+        "options": [
+          {
+            "text": "8 loaves and 8 baskets"
+          },
+          {
+            "text": "6 loaves and 6 baskets"
+          },
+          {
+            "text": "12 loaves and 12 baskets"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Ana bakes 6 loaves each hour. How many in two?",
+          "Now do the same for Ben and the baskets."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What does it mean that two countries are interdependent?",
+        "options": [
+          {
+            "text": "They have the same flag"
+          },
+          {
+            "text": "They share one border"
+          },
+          {
+            "text": "Each relies on the other"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Depend means to rely on. What does inter mean?",
+          "Think of the coffee growers and the tractor makers."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Cheap sneakers arrive from overseas. Who is likely to be glad?",
+        "bins": [
+          {
+            "text": "Likely glad"
+          },
+          {
+            "text": "Likely worried"
+          }
+        ],
+        "items": [
+          {
+            "text": "a family buying shoes",
+            "bin": 0
+          },
+          {
+            "text": "a sneaker maker here",
+            "bin": 1
+          },
+          {
+            "text": "the company that ships them",
+            "bin": 0
+          },
+          {
+            "text": "a shop that sells only local sneakers",
+            "bin": 1
+          }
+        ],
+        "hints": [
+          "Will this person sell more, pay less, or lose customers?",
+          "Think about each person's pocket."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the story of a cotton shirt in order.",
+        "items": [
+          {
+            "text": "A farmer grows cotton"
+          },
+          {
+            "text": "A mill spins it into cloth"
+          },
+          {
+            "text": "A factory sews the shirt"
+          },
+          {
+            "text": "A ship carries it across the sea"
+          },
+          {
+            "text": "A shop sells it"
+          }
+        ],
+        "hints": [
+          "What has to exist before there can be cloth?",
+          "The shirt is sewn before it sails."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You know why trade happens, and who feels it.",
+        "offscreen": "Find three labels at home. Which came the farthest?"
+      }
+    ]
+  }
+}

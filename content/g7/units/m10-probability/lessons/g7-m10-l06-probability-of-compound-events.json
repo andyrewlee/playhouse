@@ -1,0 +1,144 @@
+{
+  "id": "g7-m10-l06",
+  "order": 6,
+  "title": "Probability of compound events",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.SP.C.8.a", "MP1"],
+  "objective": "Your child learns that, just as for a single event, the probability of a compound event is the fraction of outcomes in the sample space for which the event happens, as long as those outcomes are equally likely. They find chances such as a sum of 7 with two number cubes (6/36 = 1/6), all heads in three flips (1/8) and heads with a number greater than 4 (2/12 = 1/6), and they explain why a list of results that are not equally likely, such as the sums 2 to 12, gives wrong answers.",
+  "objectiveChild": "I can find the probability of a compound event as the fraction of outcomes in the sample space where it happens.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Two number cubes in different colors",
+    "Three coins",
+    "The two-cube table from the last lesson, or a new one on grid paper",
+    "Colored pencils",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "compound event", "meaning": "An event made of two or more chance parts, such as rolling two number cubes."},
+    {"word": "favorable outcome", "meaning": "An outcome in the event you care about. For 'a sum of 3' with two number cubes, the favorable outcomes are (1, 2) and (2, 1)."},
+    {"word": "probability of an event", "meaning": "The number of favorable outcomes divided by the number of outcomes in the sample space, when the outcomes are equally likely."},
+    {"word": "at least one", "meaning": "One or more. 'At least one head' in three flips includes one, two or three heads."}
+  ],
+  "prerequisites": ["g7-m10-l05"],
+  "checks": [
+    {
+      "id": "g7-m10-l06-c1",
+      "prompt": "Say: 'You roll two number cubes. What is the probability of a sum of 8? Of a sum greater than 10? Show me the outcomes you counted.'",
+      "lookFor": "A sum of 8: (2, 6), (3, 5), (4, 4), (5, 3), (6, 2), so 5/36. A sum greater than 10: (5, 6), (6, 5), (6, 6), so 3/36 = 1/12. Your child uses the 36-outcome table.",
+      "ifNotYet": "Color the boxes for the event in the two-cube table, count the colored boxes, then write 'colored boxes over 36'. Do one two-cube event a day for a week, then ask again.",
+      "standards": ["7.SP.C.8.a"],
+      "milestone": "All checks right on one day, with the outcomes shown."
+    },
+    {
+      "id": "g7-m10-l06-c2",
+      "prompt": "Say: 'You flip a coin three times. What is the probability of getting at least two heads? Of getting at least one tail?'",
+      "lookFor": "At least two heads: HHH, HHT, HTH, THH, so 4/8 = 1/2. At least one tail: every outcome except HHH, so 7/8. Your child shows the 8 outcomes in a tree or a list.",
+      "ifNotYet": "Draw the tree together, then circle the paths that fit. Ask 'Does HHH have at least two heads? Does it have at least one tail?' Do one coin-flip event a day for a week.",
+      "standards": ["7.SP.C.8.a"],
+      "milestone": "All checks right on one day, with the outcomes shown."
+    },
+    {
+      "id": "g7-m10-l06-c3",
+      "prompt": "Say: 'Mia says: when you roll two number cubes, the sum can be 2, 3, 4 and so on up to 12. That's 11 sums, so the chance of a sum of 7 is 1/11. What's wrong with Mia's thinking? What is the real probability?'",
+      "lookFor": "The 11 sums are not equally likely: a sum of 2 happens in only one way, (1, 1), but a sum of 7 happens in six ways. Using the 36 equally likely outcomes, a sum of 7 is 6/36 = 1/6.",
+      "ifNotYet": "Have your child count how many boxes in the table give a sum of 2 and how many give a sum of 7. Ask 'If 7 has more boxes, can its chance be the same as 2's?' Ask again in a few days.",
+      "standards": ["7.SP.C.8.a", "MP3"],
+      "milestone": "All checks right on one day, with the outcomes shown."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m10-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Probability of compound events",
+        "instructions_parent": "For every problem, your child shows the sample space (a list, a table or a tree), circles the outcomes in the event and writes the probability in simplest form in the box. They fill in the two-cube table once and use it for problems 5, 6 and 7.",
+        "items": [
+          {"type": "problem", "text": "You flip two coins. What is the probability of two heads?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Ravi and Ama each flip a coin. What is the probability that one gets heads and the other gets tails?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Three friends each flip a coin. What is the probability of exactly two heads?", "answer": "box", "work": 1.1},
+          {"type": "problem", "text": "You flip a coin three times. What is the probability of at least one head?", "answer": "box", "work": 0.5},
+          {"type": "info", "text": "Fill in the sum of the two cubes in each square. Use it for problems 5, 6 and 7.", "title": "Two number cubes", "visual": {"kind": "table", "rows": [["1st \\ 2nd", "1", "2", "3", "4", "5", "6"], ["1", "", "", "", "", "", ""], ["2", "", "", "", "", "", ""], ["3", "", "", "", "", "", ""], ["4", "", "", "", "", "", ""], ["5", "", "", "", "", "", ""], ["6", "", "", "", "", "", ""]], "min_cell": 0.7}},
+          {"type": "problem", "text": "You roll two number cubes. What is the probability of a sum of 5?", "answer": "box", "work": 0.3},
+          {"type": "problem", "text": "You roll two number cubes. What is the probability of a sum of 8?", "answer": "box", "work": 0.3},
+          {"type": "problem", "text": "In a board game, rolling doubles with two number cubes lets you roll again. What is the probability of doubles?", "answer": "box", "work": 0.3},
+          {"type": "problem", "text": "To choose a chore, you flip a coin and roll a number cube. What is the probability of tails and an even number?", "answer": "box", "work": 0.8},
+          {"type": "problem", "text": "A spinner with the numbers 1, 2, 3 and 4 in equal sections is spun twice. What is the probability that the two numbers add to 5?", "answer": "box", "work": 0.8, "visual": {"kind": "spinner", "size": 1.3, "sections": ["1", "2", "3", "4"]}},
+          {"type": "problem", "text": "Zainab says the chance of rolling a sum of 7 with two number cubes is 1/11, because there are 11 possible sums. Explain the mistake and give the right probability.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "The probability of a compound event is the number of outcomes where it happens divided by the number of outcomes in the sample space. The outcomes must be equally likely.", "show": [{"text": "Two flips: HH, HT, TH, TT"}, {"text": "One of each: HT and TH"}, {"text": "Probability: 2/4 = 1/2"}]},
+      {
+        "type": "choose",
+        "say": "You roll two number cubes. What is the probability of rolling doubles?",
+        "options": [{"text": "1/36"}, {"text": "1/6"}, {"text": "1/12"}],
+        "answer": 1,
+        "hints": [
+          "How many outcomes are in the two-cube table? Which boxes are doubles?",
+          "Count the doubles, write them over the total, and simplify."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You flip a coin three times. What is the probability that all three flips are heads?",
+        "options": [{"text": "1/8"}, {"text": "1/3"}, {"text": "3/8"}],
+        "answer": 0,
+        "hints": [
+          "How many paths does the tree for three flips have?",
+          "How many of those paths are heads, heads, heads?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You flip a coin and roll a number cube. What is the probability of heads and a number greater than 4?",
+        "options": [{"text": "1/3"}, {"text": "1/2"}, {"text": "1/6"}],
+        "answer": 2,
+        "hints": [
+          "List the sample space: H1 through H6 and T1 through T6. How many outcomes?",
+          "Which outcomes have heads and a 5 or a 6? Write them over the total and simplify."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You roll two number cubes. What is the probability of a sum of 7?",
+        "options": [{"text": "6/36"}, {"text": "1/11"}, {"text": "7/36"}],
+        "answer": 0,
+        "hints": [
+          "Are the sums from 2 to 12 equally likely, or are the 36 boxes of the table equally likely?",
+          "Find the boxes where the two numbers add to 7. How many are there?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A spinner is half red and half blue. You spin it twice. What is the probability that both spins land on the same color?",
+        "options": [{"text": "1/3"}, {"text": "1/4"}, {"text": "1/2"}],
+        "answer": 2,
+        "hints": [
+          "List the outcomes of two spins: red red, red blue, and so on. How many are there?",
+          "Which outcomes have the same color twice?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "You roll two number cubes. Put these events in order from least likely to most likely.",
+        "items": [{"text": "A sum of 12"}, {"text": "A sum of 4"}, {"text": "A sum of 7"}, {"text": "A sum greater than 3"}],
+        "hints": [
+          "For each event, count its boxes in the two-cube table.",
+          "Which event has only one box? Which has almost every box?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found probabilities of compound events by counting outcomes in the sample space.",
+        "offscreen": "Play a board game with two number cubes. Before each roll, figure out the probability of getting the sum you need."
+      }
+    ]
+  }
+}

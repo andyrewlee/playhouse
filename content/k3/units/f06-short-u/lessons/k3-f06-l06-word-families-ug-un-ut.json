@@ -1,0 +1,263 @@
+{
+  "id": "k3-f06-l06",
+  "order": 6,
+  "title": "Word families: -ug, -un, -ut",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 19,
+  "standards": ["RF.K.2.c", "RF.K.3.b"],
+  "objective": "Your child blends a first sound with a word-family ending (/h/ + ug = hug), splits spoken words into first sound and ending (sun = /s/ + un), reads words in the -ug, -un and -ut families, and sorts them, including mixed sorts with earlier families such as -ig and -op.",
+  "objectiveChild": "I can read and make words in the -ug, -un and -ut families.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Letter tiles (u, g, n, t, b, r, h, m, j, s, f, c, d)",
+    "Word cards: -ug, -un, -ut families, plus pig, wig, mop, top, cat and hat",
+    "Picture cards: bug, rug, hug, mug, jug, sun, run, nut, hut",
+    "Three paper cups labeled -ug, -un, -ut (family houses)",
+    "A mug",
+    "A toy bug or a paper bug",
+    "A bath mat or small rug",
+    "A cup",
+    "3 index cards",
+    "Paper",
+    "A pencil"
+  ],
+  "manipulatives": [
+    "k3-pr-letter-tiles",
+    "k3-pr-word-cards",
+    "k3-pr-sorting-mats",
+    "k3-pr-picture-cards"
+  ],
+  "vocabulary": [
+    {"word": "word family", "meaning": "Words that end the same way, like bug, rug and hug."},
+    {"word": "tug", "meaning": "To pull hard."},
+    {"word": "bun", "meaning": "A small, round piece of bread."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f06-l06-c1",
+      "prompt": "Say: '/r/... un. What word?'",
+      "lookFor": "run",
+      "ifNotYet": "One more day of slide-on blending with one family at a time, then retry.",
+      "standards": ["RF.K.2.c", "RF.K.3.b"],
+      "milestone": "4 of 4, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-f06-l06-c2",
+      "prompt": "Say: 'Chop the word mug into its first sound and its ending.'",
+      "lookFor": "/m/... ug",
+      "ifNotYet": "One more day of slide-on blending with one family at a time, then retry.",
+      "standards": ["RF.K.2.c", "RF.K.3.b"],
+      "milestone": "4 of 4, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-f06-l06-c3",
+      "prompt": "Show 'cut'. 'Read it. What family?'",
+      "lookFor": "cut, the -ut family",
+      "ifNotYet": "One more day of slide-on blending with one family at a time, then retry.",
+      "standards": ["RF.K.2.c", "RF.K.3.b"],
+      "milestone": "4 of 4, or 3 of 4 with quick self-correction."
+    },
+    {
+      "id": "k3-f06-l06-c4",
+      "prompt": "Show 'hut' and 'hat'. 'Read both. Are they in the same family?'",
+      "lookFor": "hut, hat; no (-ut and -at)",
+      "ifNotYet": "One more day of slide-on blending with one family at a time, then retry.",
+      "standards": ["RF.K.2.c", "RF.K.3.b"],
+      "milestone": "4 of 4, or 3 of 4 with quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f06-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Word Family Houses: -ug, -un, -ut",
+        "instructions_parent": "Read each direction to your child. For the cut-and-sort, they read each word card themselves before gluing it under its family. For the circle row, say each picture's name; they circle the ones in the -ug family. In the last box they write one more word in any u family and draw it.",
+        "items": [
+          {
+            "type": "cut-sort",
+            "prompt": "Cut out the words. Read each one. Glue it in its family house.",
+            "categories": ["-ug", "-un", "-ut"],
+            "cards": [
+              {"text": "hug"},
+              {"text": "jug"},
+              {"text": "sun"},
+              {"text": "bun"},
+              {"text": "nut"},
+              {"text": "but"}
+            ]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the pictures in the -ug family.",
+            "pictures": ["bug", "sun", "mug", "nut", "rug"]
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Read the word. Draw a line to its picture.",
+            "left": ["hut", "run", "hug"],
+            "right": ["pic:hug", "pic:hut", "pic:run"]
+          },
+          {"type": "word-boxes", "picture": "nut", "boxes": 3},
+          {"type": "draw-box", "prompt": "Write a new word for one family. Draw it.", "lines": 1}
+        ]
+      }
+    ],
+    "manipulatives": [
+      "k3-pr-letter-tiles",
+      "k3-pr-word-cards",
+      "k3-pr-sorting-mats",
+      "k3-pr-picture-cards"
+    ]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Look at the middle letter. Read the word and tap its picture.",
+        "word": "hut",
+        "options": [{"picture": "hat"}, {"picture": "hot"}, {"picture": "hut"}],
+        "answer": 2,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Look at the middle letter. Read the word and tap its picture.",
+        "word": "cup",
+        "options": [{"picture": "cap"}, {"picture": "cup"}, {"picture": "cat"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the first sound and the ending. Tap the picture.",
+        "parts": ["h", "ug"],
+        "options": [{"picture": "hug"}, {"picture": "hut"}, {"picture": "hat"}],
+        "answer": 0,
+        "hints": [
+          "Say the two parts closer and closer together. What word do you hear?",
+          "Now say them fast, with no stop in the middle. Which picture is it?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the first sound and the ending. Tap the picture.",
+        "parts": ["s", "un"],
+        "options": [{"picture": "sit"}, {"picture": "sun"}, {"picture": "run"}],
+        "answer": 1,
+        "hints": [
+          "Say the two parts closer and closer together. What word do you hear?",
+          "Now say them fast, with no stop in the middle. Which picture is it?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the first sound and the ending. Tap the picture.",
+        "parts": ["n", "ut"],
+        "options": [{"picture": "net"}, {"picture": "nut"}, {"picture": "hut"}],
+        "answer": 1,
+        "hints": [
+          "Say the two parts closer and closer together. What word do you hear?",
+          "Now say them fast, with no stop in the middle. Which picture is it?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the first sound and the ending. Tap the picture.",
+        "parts": ["j", "ug"],
+        "options": [{"picture": "jam"}, {"picture": "mug"}, {"picture": "jug"}],
+        "answer": 2,
+        "hints": [
+          "Say the two parts closer and closer together. What word do you hear?",
+          "Now say them fast, with no stop in the middle. Which picture is it?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word. Change the first letter to make a new word. Make the word rug.",
+        "word": "rug",
+        "letters": ["r", "u", "g", "b", "m"],
+        "hints": [
+          "Say rug slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of rug? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word run.",
+        "word": "run",
+        "letters": ["r", "u", "n", "s", "f"],
+        "hints": [
+          "Say run slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of run? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word hut.",
+        "word": "hut",
+        "letters": ["h", "u", "t", "n", "c"],
+        "hints": [
+          "Say hut slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of hut? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Read each word. Put it in its family house.",
+        "bins": [{"text": "-ug"}, {"text": "-un"}, {"text": "-ut"}],
+        "items": [
+          {"text": "rug", "bin": 0},
+          {"text": "fun", "bin": 1},
+          {"text": "cut", "bin": 2},
+          {"text": "tug", "bin": 0},
+          {"text": "bun", "bin": 1},
+          {"text": "hut", "bin": 2}
+        ],
+        "hints": ["Cover the first letter. What ending is left?", "Which house has that ending?"]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to the word. Which picture rhymes with it? dug Which one rhymes with dug?",
+        "options": [{"picture": "mug"}, {"picture": "dog"}, {"picture": "sun"}],
+        "answer": 0,
+        "hints": [
+          "Say dug. Now say each picture name. Which one sounds like dug at the end?",
+          "Listen to the end of dug: -ug. Which picture ends with -ug too?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "fun Which one rhymes with fun?",
+        "options": [{"picture": "fan"}, {"picture": "run"}, {"picture": "nut"}],
+        "answer": 1,
+        "hints": [
+          "Say fun. Now say each picture name. Which one sounds like fun at the end?",
+          "Listen to the end of fun: -un. Which picture ends with -un too?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "but Which one rhymes with but?",
+        "options": [{"picture": "bug"}, {"picture": "hut"}, {"picture": "bat"}],
+        "answer": 1,
+        "hints": [
+          "Say but. Now say each picture name. Which one sounds like but at the end?",
+          "Listen to the end of but: -ut. Which picture ends with -ut too?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Family Flip: Put one chunk on the table and stack first-letter tiles face down. Your child flips one, slides it on, blends, and says 'real' or 'silly'. Tally the real words for each family."
+      }
+    ]
+  }
+}

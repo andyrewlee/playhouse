@@ -1,0 +1,142 @@
+{
+  "id": "g4-m12-l03",
+  "order": 3,
+  "title": "Measuring angles with a protractor",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.MD.C.6", "MP5"],
+  "objective": "Your child measures angles in whole degrees with a protractor. They estimate first by comparing the angle with a right angle, put the protractor's center mark on the vertex, line up the zero line with a ray, and read the scale that starts at 0 on that ray. The estimate tells them which of the two numbers on the protractor is the right one.",
+  "objectiveChild": "I can measure an angle with a protractor and check it with an estimate.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A clear protractor that shows 0 to 180 on two scales",
+    "A ruler",
+    "A sheet of paper with a square corner",
+    "A stuffed animal to play Teddy",
+    "Paper",
+    "A sharp pencil for each player"
+  ],
+  "vocabulary": [
+    {"word": "protractor", "meaning": "A tool shaped like half a circle, marked from 0° to 180°, for measuring and drawing angles."},
+    {"word": "center mark", "meaning": "The small mark or hole in the middle of the protractor's straight edge. It goes on the vertex."},
+    {"word": "zero line", "meaning": "The line on the protractor that runs from 0 through the center mark. It goes on one ray."},
+    {"word": "scale", "meaning": "A row of numbers on a measuring tool. A protractor has two, one counting from each side."},
+    {"word": "estimate", "meaning": "A careful guess, made before measuring, to check your answer."}
+  ],
+  "prerequisites": ["g4-m12-l02"],
+  "checks": [
+    {
+      "id": "g4-m12-l03-c1",
+      "prompt": "Draw an angle of 65° (measure it yourself first) with rays at least 3 inches long. Say: 'Is this angle more or less than a right angle? Now measure it with the protractor and tell me each step.'",
+      "lookFor": "'Less than a right angle', then center mark on the vertex, zero line on a ray, the scale that starts at 0 on that ray, and 65°. An answer within 1° counts as right.",
+      "ifNotYet": "Do the steps together, saying them out loud: 'dot on the vertex, zero on a ray, start at zero, read where the other ray crosses.' Put a small sticker or pencil dot on the 0 your child starts from. Measure two angles a day for a week, then ask again.",
+      "standards": ["4.MD.C.6"],
+      "milestone": "2 of 2 checks right on one day, each within 1°."
+    },
+    {
+      "id": "g4-m12-l03-c2",
+      "prompt": "Draw an angle of 130°. Say: 'Measure this angle. The protractor shows two numbers where the ray crosses. How do you know which one to use?'",
+      "lookFor": "130°, with a reason such as 'it's wider than a right angle, so it has to be more than 90, not 50' or 'I started from the 0 on my ray'.",
+      "ifNotYet": "Hold the square corner of a sheet of paper in the angle first. 'Is it wider or narrower than the corner?' Then read both numbers and pick the one that matches. Do one angle a day for a week this way, then ask again.",
+      "standards": ["4.MD.C.6"],
+      "milestone": "2 of 2 checks right on one day, each within 1°."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m12-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Measuring angles with a protractor",
+        "instructions_parent": "Print this page at 100% so the angles measure true. For each angle, your child writes an estimate first, then measures with a protractor and writes the measure. Extend the rays with a ruler if the protractor needs longer ones.",
+        "items": [
+          {"type": "problem", "answer": "none", "text": "Angle A, Farah's picture frame.      Estimate: ___      Measure: ___", "visual": {"kind": "angle", "degrees": 90}},
+          {"type": "problem", "answer": "none", "text": "Angle B, a slice of 8-slice pizza.      Estimate: ___      Measure: ___", "visual": {"kind": "angle", "degrees": 45}},
+          {"type": "problem", "answer": "none", "text": "Angle C, a 3-blade ceiling fan.      Estimate: ___      Measure: ___", "visual": {"kind": "angle", "degrees": 120}},
+          {"type": "problem", "answer": "none", "text": "Angle D, Tomás's toy car ramp.      Estimate: ___      Measure: ___", "visual": {"kind": "angle", "degrees": 20}},
+          {"type": "problem", "answer": "none", "text": "Angle E, an open laptop lid.      Estimate: ___      Measure: ___", "visual": {"kind": "angle", "degrees": 160}},
+          {"type": "problem", "answer": "none", "text": "Angle F      Estimate: ___      Measure: ___", "visual": {"kind": "angle", "degrees": 75}},
+          {"type": "problem", "answer": "none", "text": "Angle G      Estimate: ___      Measure: ___", "visual": {"kind": "angle", "degrees": 105}},
+          {"type": "problem", "answer": "none", "text": "Angle H      Estimate: ___      Measure: ___", "visual": {"kind": "angle", "degrees": 138}},
+          {"type": "problem", "text": "Which of your eight angles are wider than a right angle?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "A ray crosses 35 on one scale. What does the other scale read at that spot?", "answer": "box"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To measure an angle, put the protractor's center mark on the vertex and the zero line on a ray. Read the scale that starts at 0 on that ray.", "show": [{"text": "center mark on the vertex"}, {"text": "zero line on a ray"}, {"text": "start at 0"}]},
+      {
+        "type": "choose",
+        "say": "Where does the protractor's center mark go?",
+        "options": [{"text": "On the vertex"}, {"text": "On the end of a ray"}, {"text": "Anywhere along a ray"}],
+        "answer": 0,
+        "hints": [
+          "We measure an angle with a circle centered at a special point. Which point?",
+          "The point where the two rays meet is called what?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A ray lies on 0 of the outer scale. The other ray crosses 50 on the outer scale and 130 on the inner scale. How big is the angle?",
+        "options": [{"text": "130°"}, {"text": "50°"}, {"text": "180°"}],
+        "answer": 1,
+        "hints": [
+          "Which scale has its 0 on the first ray?",
+          "Follow that same scale from 0 to the second ray. Which number does it reach?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Before measuring, you see the angle is wider than a right angle. The two scales read 65 and 115. What does the angle measure?",
+        "options": [{"text": "65°"}, {"text": "90°"}, {"text": "115°"}],
+        "answer": 2,
+        "hints": [
+          "A right angle is 90°. Is a wider angle more or less than 90°?",
+          "Which of the two numbers is more than 90?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The angle is narrower than a right angle. The two scales read 40 and 140. What does the angle measure?",
+        "options": [{"text": "140°"}, {"text": "40°"}, {"text": "100°"}],
+        "answer": 1,
+        "hints": [
+          "Is a narrower angle more or less than 90°?",
+          "Which of the two numbers is less than 90?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "At every spot on a protractor, the inner and outer scales add to 180. The outer scale reads 72. What does the inner scale read?",
+        "a": 72,
+        "b": 108,
+        "op": "+",
+        "unknown": "b",
+        "options": [98, 108, 118],
+        "answer": 108,
+        "hints": [
+          "72 plus what makes 180? Count up from 72 to 80 first.",
+          "From 72 to 80 is 8. From 80 to 180 is 100. Add those."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sam lined up a ray with 20 on the scale, not with 0. The other ray crosses 85 on the same scale. How big is the angle?",
+        "options": [{"text": "65°"}, {"text": "85°"}, {"text": "105°"}],
+        "answer": 0,
+        "hints": [
+          "Sam started counting at 20 instead of 0. How many degrees are there from 20 to 85?",
+          "What is 85 - 20?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You measured angles with a protractor and checked each one with an estimate.",
+        "offscreen": "Draw three angles with a ruler. Estimate each one, then measure it with the protractor. How close were your estimates?"
+      }
+    ]
+  }
+}

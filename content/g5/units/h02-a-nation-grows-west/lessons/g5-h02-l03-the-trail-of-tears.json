@@ -1,0 +1,299 @@
+{
+  "id": "g5-h02-l03",
+  "order": 3,
+  "title": "The Trail of Tears",
+  "strand": "history",
+  "domain": "History",
+  "standards": [
+    "D2.His.5.3-5",
+    "D2.His.12.3-5"
+  ],
+  "objective": "Your child listens to Cherokee women, President Jackson and Chief John Ross, writes questions about how the sources fit together, and learns how the Cherokee Nation resisted removal, was forced west and rebuilt. They explain how people's situations shaped what they said.",
+  "objectiveChild": "I can ask good questions about sources, and explain why people saw Cherokee removal so differently.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "3 sheets of paper for the sources",
+    "Paper, a pencil and three colors",
+    "A map of the United States",
+    "About 20 sticky notes",
+    "The unit timeline and 6 slips",
+    "A chart of the Cherokee syllabary from a library book or museum website"
+  ],
+  "vocabulary": [
+    {
+      "word": "removal",
+      "meaning": "Forcing a people to leave their land."
+    },
+    {
+      "word": "syllabary",
+      "meaning": "A set of written signs. Each one stands for a syllable, such as ma or no."
+    },
+    {
+      "word": "treaty",
+      "meaning": "A written agreement between nations."
+    },
+    {
+      "word": "petition",
+      "meaning": "A written request to people in power, signed by those who agree."
+    },
+    {
+      "word": "constitution",
+      "meaning": "The written rules for how a nation is governed."
+    },
+    {
+      "word": "resist",
+      "meaning": "To fight against something, with words, laws or actions."
+    }
+  ],
+  "prerequisites": [
+    "g5-h02-l02"
+  ],
+  "checks": [
+    {
+      "id": "g5-h02-l03-c1",
+      "prompt": "Say: 'Some Cherokee leaders signed the 1835 treaty, though most of the nation was against it. What was happening at the time that helps explain why a few signed, and why most refused?'",
+      "lookFor": "Georgia was taking land and the president wouldn't enforce the Court's decision, so a few thought leaving was the only way to survive. Most refused because it was their home and the signers had no right to speak for them.",
+      "ifNotYet": "Write 'what was happening' and 'what they thought' as two columns. Fill in one person or group a day.",
+      "standards": [
+        "D2.His.5.3-5"
+      ],
+      "milestone": "Connects what people thought to what was happening around them."
+    },
+    {
+      "id": "g5-h02-l03-c2",
+      "prompt": "Read these aloud: 'The mothers beg their chiefs to sell no more land (1817). The president tells Congress removal is going well (1830).' Say: 'What two questions would you ask about these sources and how they fit with what happened later?'",
+      "lookFor": "Asks real questions that link the sources to each other or to removal, such as 'Did the chiefs listen?' or 'Had the president heard from the Cherokee women?'",
+      "ifNotYet": "Lay out any two sources each day. Take turns asking questions that begin with 'Why', 'Who' or 'What happened after'.",
+      "standards": [
+        "D2.His.12.3-5"
+      ],
+      "milestone": "Asks questions that connect sources to events."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g5-h02-l03.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The Trail of Tears",
+        "instructions_parent": "Read the questions through together and leave time. In 5, explaining a view isn't the same as agreeing with it. In 6, look for questions about both sources at once. In 8, check that today's Cherokee people are there.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "Name three things the Cherokee Nation had by 1830 that show it was a nation with its own government and culture.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "What did the Indian Removal Act make possible?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "How did the Cherokee fight removal? Give two ways.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Why did many white Georgians and President Jackson want the Cherokee to leave?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Most Cherokee protested the 1835 treaty, but a few signed it. What did the few believe, and why?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Here are two sources: a map of land given out by lottery in Georgia in 1832, and a letter from a Cherokee farmer in 1833. Write two questions you would ask about how they fit together.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "A textbook says, \"The Cherokee moved west in 1838.\" What is wrong with the word *moved*? Rewrite the sentence.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Draw a sign for a museum about the Cherokee Nation. Include one thing about the past, one about today, and one question for visitors to think about.",
+            "answer": "space",
+            "space": 2
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "The Cherokee Nation fought to keep its homeland. Let's remember how, and what happened.",
+        "show": [
+          {
+            "text": "petition"
+          },
+          {
+            "text": "newspaper"
+          },
+          {
+            "text": "court"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sequoyah made one sign for each syllable. Why did that help his people?",
+        "options": [
+          {
+            "text": "Many people could learn to read quickly"
+          },
+          {
+            "text": "It kept the English from learning math"
+          },
+          {
+            "text": "It made the language older"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "What could they print once many people could read?",
+          "Think of letters, laws and the Cherokee Phoenix."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why did many white Georgians want Cherokee land?",
+        "options": [
+          {
+            "text": "They had nowhere to live"
+          },
+          {
+            "text": "For cotton farms and gold"
+          },
+          {
+            "text": "The Cherokee had offered it as a gift"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "What was found there around the time of the Removal Act?",
+          "Which crop made landowners rich?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Was this a way of resisting removal, or a way of forcing it?",
+        "bins": [
+          {
+            "text": "Resisting"
+          },
+          {
+            "text": "Forcing"
+          }
+        ],
+        "items": [
+          {
+            "text": "going to the Supreme Court",
+            "bin": 0
+          },
+          {
+            "text": "soldiers sent to farms",
+            "bin": 1
+          },
+          {
+            "text": "a petition with thousands of names",
+            "bin": 0
+          },
+          {
+            "text": "a treaty signed by men no one had chosen",
+            "bin": 1
+          }
+        ],
+        "hints": [
+          "Who did it, and what did they want?",
+          "Resisting means working to stop something."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these in order, from first to last.",
+        "items": [
+          {
+            "text": "The Cherokee Phoenix is first printed"
+          },
+          {
+            "text": "Congress passes the Indian Removal Act"
+          },
+          {
+            "text": "The Cherokee win in the Supreme Court"
+          },
+          {
+            "text": "Soldiers force families from their homes"
+          },
+          {
+            "text": "A new government meets at Tahlequah"
+          }
+        ],
+        "hints": [
+          "The newspaper came first, in 1828.",
+          "They won in court before they were forced out. That is what makes it so unjust."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which question connects two sources: a 1835 treaty and a protest against it?",
+        "options": [
+          {
+            "text": "What color was the paper?"
+          },
+          {
+            "text": "Who won the war?"
+          },
+          {
+            "text": "Did the men who signed have the right to speak for the nation?"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Which question needs both sources to answer?",
+          "One paper says yes and thousands of people say no. What would you want to know?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is true today?",
+        "options": [
+          {
+            "text": "The Cherokee Nation has its own government in Oklahoma"
+          },
+          {
+            "text": "There are no Cherokee people left"
+          },
+          {
+            "text": "Everyone went back to Georgia in 1840"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "What would you see on street signs in Tahlequah?",
+          "They rebuilt after 1839. Did they stop?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You listened to many voices, and asked good questions.",
+        "offscreen": "Tell someone at home about Sequoyah and Ayoka, and what their people did with writing."
+      }
+    ]
+  }
+}

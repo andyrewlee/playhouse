@@ -1,0 +1,299 @@
+{
+  "id": "g5-h04-l03",
+  "order": 3,
+  "title": "Run a small business",
+  "strand": "history",
+  "domain": "Economics",
+  "standards": [
+    "D2.Eco.7.3-5",
+    "D2.Eco.13.3-5",
+    "D2.Eco.6.3-5"
+  ],
+  "objective": "Your child runs a timed paper workshop to see how tools and know-how raise output, then finds the price that earns the most profit. They work out whether training pays, and read how Madam C. J. Walker built a company by teaching others.",
+  "objectiveChild": "I can work out a profit, and show how tools and skills help people make more and earn more.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "At least 60 pieces of scrap paper",
+    "2 pairs of scissors, 2 rulers and 2 pencils",
+    "A card template, 5 cm by 15 cm",
+    "A timer and a die",
+    "40 coins",
+    "A calculator and paper for accounts"
+  ],
+  "vocabulary": [
+    {
+      "word": "profit",
+      "meaning": "The money left after the costs are paid."
+    },
+    {
+      "word": "revenue",
+      "meaning": "All the money that a business takes in."
+    },
+    {
+      "word": "productivity",
+      "meaning": "How much someone makes in a certain time."
+    },
+    {
+      "word": "capital good",
+      "meaning": "Something used to make other things, such as an oven."
+    },
+    {
+      "word": "human capital",
+      "meaning": "The skill and knowledge that people have."
+    }
+  ],
+  "prerequisites": [
+    "g5-h04-l02"
+  ],
+  "checks": [
+    {
+      "id": "g5-h04-l03-c1",
+      "prompt": "Say: 'You sell kites. They cost you $4 each. At $6 you'd sell 10, and at $9 you'd sell 5. Which price would you choose? What would other sellers do if you did really well?'",
+      "lookFor": "Works out $20 and $25, chooses $9, and says that others would start selling kites to get some of that profit.",
+      "ifNotYet": "Do one two-price problem a day with coins. Take the costs out first, then compare.",
+      "standards": [
+        "D2.Eco.7.3-5"
+      ],
+      "milestone": "Explains how profit affects what sellers do."
+    },
+    {
+      "id": "g5-h04-l03-c2",
+      "prompt": "Say: 'Two people dig ditches. One has a shovel and one has a digger. Later, one takes a class on driving diggers. What changed what they can do?'",
+      "lookFor": "Says that the digger is a capital good that lets someone dig more in the same time, and that the class adds skill to use it well.",
+      "ifNotYet": "At each meal, point to one tool and one skill that got the food to the table.",
+      "standards": [
+        "D2.Eco.13.3-5"
+      ],
+      "milestone": "Shows how tools and skills raise productivity."
+    },
+    {
+      "id": "g5-h04-l03-c3",
+      "prompt": "Say: 'Why would somebody spend a year learning to be an electrician, when they could earn money right now?'",
+      "lookFor": "Says that the skill lets them do more and better work, and likely earn more later, enough to make up for the cost and the lost time.",
+      "ifNotYet": "Ask one adult a day what they trained for, what it cost, and whether it paid off.",
+      "standards": [
+        "D2.Eco.6.3-5"
+      ],
+      "milestone": "Explains why people invest in skills."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g5-h04-l03.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Run a small business",
+        "instructions_parent": "Your child should show the sums for 5 and 7. In 4 and 8, look for a link between the skill and what it lets someone do.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "A stand takes in $30 and spends $18. What is its profit?",
+            "answer": "lines",
+            "lines": 1
+          },
+          {
+            "type": "problem",
+            "text": "A shop sells $200 worth of cakes in a week. The owner says, \"I made $200!\" What should you ask?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Sam can knit 2 hats in a day by hand and 8 with a knitting machine. What kind of thing is the machine? What did it do to Sam's productivity?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Give an example of human capital that you're building now. How might it help you later?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Buttons cost $1 each to make. At $2 you'd sell 30. At $3 you'd sell 20. At $4 you'd sell 8. Which price earns the most profit? Show your work.",
+            "answer": "box"
+          },
+          {
+            "type": "problem",
+            "text": "Snow shovels are suddenly earning big profits. What will other sellers probably do? What may happen to the price after that?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "A course costs $90. It raises your pay from $12 an hour to $15. How many hours until the extra pay covers the cost?",
+            "answer": "box"
+          },
+          {
+            "type": "problem",
+            "text": "How did Madam C. J. Walker use both a capital good and human capital to grow her business?",
+            "answer": "lines",
+            "lines": 3
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "You ran a workshop. What makes a business grow?",
+        "show": [
+          {
+            "text": "price"
+          },
+          {
+            "text": "tools"
+          },
+          {
+            "text": "skill"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A stand takes in $30 and spends $18. What is the profit?",
+        "options": [
+          {
+            "text": "$30"
+          },
+          {
+            "text": "$48"
+          },
+          {
+            "text": "$12"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Profit is what is left. Left after what?",
+          "30 minus 18."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is it a capital good or human capital?",
+        "bins": [
+          {
+            "text": "Capital good"
+          },
+          {
+            "text": "Human capital"
+          }
+        ],
+        "items": [
+          {
+            "text": "an oven",
+            "bin": 0
+          },
+          {
+            "text": "knowing how to bake",
+            "bin": 1
+          },
+          {
+            "text": "a sewing machine",
+            "bin": 0
+          },
+          {
+            "text": "years of practice",
+            "bin": 1
+          }
+        ],
+        "hints": [
+          "Can you touch it, or is it inside a person?",
+          "Capital goods are things that help you make other things."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Pins cost $1 each to make. At which price do you earn the most?",
+        "options": [
+          {
+            "text": "$2, and sell 10"
+          },
+          {
+            "text": "$3, and sell 8"
+          },
+          {
+            "text": "$5, and sell 2"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Take $1 off each price. That's what you keep from each pin.",
+          "Try 1 × 10, then 2 × 8, then 4 × 2."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Hats are earning big profits this winter. What will other sellers probably do?",
+        "options": [
+          {
+            "text": "Start to sell hats"
+          },
+          {
+            "text": "Stop selling hats"
+          },
+          {
+            "text": "Give their shops away"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "What are sellers hoping for?",
+          "If you saw your neighbor doing well with hats, what would you try?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A course costs $60, and you earn $4 more an hour afterward. When has it paid for itself?",
+        "options": [
+          {
+            "text": "After 60 hours"
+          },
+          {
+            "text": "After 4 hours"
+          },
+          {
+            "text": "After 15 hours"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "How many fours are in 60?",
+          "Each hour pays back $4 of the cost."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What did Madam C. J. Walker's schools give her sales agents?",
+        "options": [
+          {
+            "text": "Human capital"
+          },
+          {
+            "text": "Free houses"
+          },
+          {
+            "text": "A capital good"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "What did the women leave with that they didn't have before?",
+          "Skill and knowledge have a name in this lesson."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You can find the profit and spot what helps people make more.",
+        "offscreen": "Ask someone who works which tool they would hate to lose, and which skill."
+      }
+    ]
+  }
+}

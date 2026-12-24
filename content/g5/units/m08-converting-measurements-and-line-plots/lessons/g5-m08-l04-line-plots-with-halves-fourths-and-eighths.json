@@ -1,0 +1,166 @@
+{
+  "id": "g5-m08-l04",
+  "order": 4,
+  "title": "Line plots with halves, fourths and eighths",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.MD.B.2", "MP4"],
+  "objective": "Your child measures objects to the nearest 1/8 inch, renames halves and fourths as eighths, and makes a line plot with an X for each measurement. They use the plot to solve problems with fraction operations: the difference between the longest and shortest objects, how much longer one length is than another, and the total length of all the objects of one size (3 × 2 3/4 = 8 1/4 inches).",
+  "objectiveChild": "I can make a line plot of measurements in halves, fourths and eighths and use it to solve fraction problems.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A ruler with eighth-inch marks",
+    "10 or more used crayons of different lengths",
+    "A long strip of paper for the line plot",
+    "Small sticky notes for the X marks",
+    "An index card",
+    "Scissors",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "line plot", "meaning": "A number line with an X above it for each measurement, so you can see how many of each size there are."},
+    {"word": "data", "meaning": "Facts or measurements you collect, like the lengths of 10 leaves."},
+    {"word": "equivalent fractions", "meaning": "Fractions that name the same amount, such as 3/4 and 6/8."},
+    {"word": "range", "meaning": "How far apart the biggest and smallest measurements are. You find it by subtracting the smallest from the biggest."}
+  ],
+  "prerequisites": ["g5-m08-l03", "g4-m11-l06"],
+  "checks": [
+    {
+      "id": "g5-m08-l04-c1",
+      "prompt": "Give your child these lengths in inches: 1 1/2, 1 3/4, 1 1/8, 1 1/2, 2, 1 3/4, 1 1/2, 1 5/8. Say: 'Make a line plot from 1 to 2 inches marked in eighths.'",
+      "lookFor": "A number line from 1 to 2 with all nine eighth marks, 3 Xs at 1 1/2 (1 4/8), 2 Xs at 1 3/4 (1 6/8), and one X each at 1 1/8, 1 5/8 and 2: 8 Xs in all.",
+      "ifNotYet": "Lay the ruler under the paper strip and copy its eighth marks onto the line. Rename each half and fourth as eighths before placing it. Make a small plot of 5 measurements a day for a week, then ask again.",
+      "standards": ["5.MD.B.2"],
+      "milestone": "All checks right on one day."
+    },
+    {
+      "id": "g5-m08-l04-c2",
+      "prompt": "Using the same plot, say: 'How much longer is the longest object than the shortest one? What is the total length of all the 1 1/2 inch objects?'",
+      "lookFor": "7/8 inch (2 - 1 1/8 = 7/8) and 4 1/2 inches (3 × 1 1/2 = 4 1/2, or 1 1/2 + 1 1/2 + 1 1/2).",
+      "ifNotYet": "Count the eighth marks between the shortest and longest Xs with a finger. For the total, lay three 1 1/2 inch paper strips end to end and measure. Ask again on a new day.",
+      "standards": ["5.MD.B.2"],
+      "milestone": "All checks right on one day."
+    },
+    {
+      "id": "g5-m08-l04-c3",
+      "prompt": "Say: 'Teddy put an X for 2 3/4 inches at 2 3/8 on a plot marked in eighths. Is Teddy right?'",
+      "lookFor": "No. 3/4 = 6/8, so the X goes at 2 6/8. Teddy kept the 3 and changed only the denominator.",
+      "ifNotYet": "Fold a paper strip into fourths, then into eighths, and look at where 3/4 lands. Ask 'How many eighths fit in 3 fourths?' Ask again on a new day.",
+      "standards": ["5.MD.B.2"],
+      "milestone": "All checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m08-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Line plots with halves, fourths and eighths",
+        "instructions_parent": "All the problems use the pencil data in the box. Your child renames the lengths in eighths, makes the line plot with one X for each pencil, then answers the questions from the plot.",
+        "items": [
+          {"type": "info", "text": "4 1/2,   5,   4 3/8,   5 1/4,   4 1/2,   4 7/8,   5,   4 1/2,   5 1/4,   4 3/4", "title": "Lengths of the 10 pencils in Ingrid's art box, in inches"},
+          {"type": "problem", "text": "Rename every length in eighths.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Make a line plot from 4 to 5 1/4 inches, marked in eighths.", "answer": "none", "visual": [{"kind": "array", "rows": 3, "cols": 0}, {"kind": "line-plot", "from": 4, "to": 5.25, "denominator": 8, "xs": []}]},
+          {"type": "problem", "text": "Which length is most common? How many pencils have it?", "answer": "box", "box_width": 2.2},
+          {"type": "problem", "text": "How much longer is the longest pencil than the shortest?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "How many pencils are longer than 4 3/4 inches?", "answer": "box"},
+          {"type": "problem", "text": "What is the total length of the 4 1/2 inch pencils?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "How much longer is a 4 7/8 inch pencil than a 4 1/2 inch pencil?", "answer": "box"},
+          {"type": "problem", "text": "What is the total length of the two 5 1/4 inch pencils?", "answer": "box"},
+          {"type": "problem", "text": "If Ingrid laid all the 5 inch and 5 1/4 inch pencils end to end, how long would the row be?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Ingrid finds one more pencil, 4 5/8 inches long. Where does its X go? Does the difference between the longest and shortest change?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "On a line plot, each X is one measurement. On a plot marked in eighths, write halves and fourths as eighths: one half is 4 eighths and three fourths is 6 eighths.", "show": [{"text": "1/2 = 4/8"}, {"text": "3/4 = 6/8"}]},
+      {
+        "type": "choose",
+        "say": "A leaf is 2 3/4 inches long. Where does its X go on a line plot marked in eighths?",
+        "options": [{"text": "2 3/8"}, {"text": "2 6/8"}, {"text": "2 4/8"}],
+        "answer": 1,
+        "hints": [
+          "How many eighths are in one fourth?",
+          "Each fourth is 2 eighths. How many eighths are in 3 fourths?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "On the plot, the longest leaf is 3 1/4 inches and the shortest is 2 1/8 inches. What is the difference between them?",
+        "options": [{"text": "1 1/8 inches"}, {"text": "1 3/8 inches"}, {"text": "5 3/8 inches"}],
+        "answer": 0,
+        "hints": [
+          "Write 3 1/4 in eighths first. How many eighths is 1/4?",
+          "Subtract 2 1/8 from 3 2/8: the wholes, then the eighths."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Each inch has 8 eighths. How many eighths are in 3 inches?",
+        "a": 3,
+        "b": 8,
+        "op": "×",
+        "options": [11, 24, 38],
+        "answer": 24,
+        "hints": [
+          "Count the eighths in 1 inch, then in 2 inches.",
+          "Each of the 3 inches has 8 eighths. Multiply."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Three leaves are each 2 3/4 inches long. What is their total length?",
+        "options": [{"text": "6 3/4 inches"}, {"text": "8 1/4 inches"}, {"text": "8 3/4 inches"}],
+        "answer": 1,
+        "hints": [
+          "Multiply the wholes: 3 × 2. Then multiply the fractions: 3 × 3/4.",
+          "3 × 3/4 is 9/4. How many wholes and fourths is 9/4? Add that to 6."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which length can NOT go on a line plot marked in eighths?",
+        "options": [{"text": "2 5/8"}, {"text": "3 1/8"}, {"text": "3 1/3"}],
+        "answer": 2,
+        "hints": [
+          "Eighths come from cutting an inch in half, then in half again, then in half again.",
+          "Halves, fourths and eighths can all be written as eighths. Which fraction part is not a half, a fourth or an eighth?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the leaf lengths: shorter than 2 1/2 inches, or 2 1/2 inches and longer.",
+        "bins": [{"text": "Shorter than 2 1/2 in"}, {"text": "2 1/2 in or longer"}],
+        "items": [
+          {"text": "2 3/8 in", "bin": 0},
+          {"text": "2 5/8 in", "bin": 1},
+          {"text": "2 1/4 in", "bin": 0},
+          {"text": "2 3/4 in", "bin": 1},
+          {"text": "2 4/8 in", "bin": 1}
+        ],
+        "hints": [
+          "Write 2 1/2 as eighths. How many eighths is one half?",
+          "2 1/2 is 2 4/8. Write each length in eighths and compare it with 2 4/8."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How much longer is a 3 inch leaf than a 2 5/8 inch leaf?",
+        "options": [{"text": "3/8 inch"}, {"text": "5/8 inch"}, {"text": "1 3/8 inches"}],
+        "answer": 0,
+        "hints": [
+          "Count up from 2 5/8 to 3 in eighths.",
+          "3 is the same as 2 8/8. Subtract 2 5/8."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You made line plots in eighths and solved problems with the data.",
+        "offscreen": "Measure 6 spoons, pencils or toys to the nearest eighth of an inch. Make a line plot and find the difference between the longest and the shortest."
+      }
+    ]
+  }
+}

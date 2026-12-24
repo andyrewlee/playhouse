@@ -1,0 +1,130 @@
+{
+  "id": "k3-f02",
+  "number": 12,
+  "title": "How Print Works and Hearing Sounds",
+  "theme": "Phonics and Word Reading",
+  "weeks": [3, 4, 5, 6],
+  "lessons": ["k3-f02-l01", "k3-f02-l02", "k3-f02-l03", "k3-f02-l04", "k3-f02-l05", "k3-f02-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "k3-f02-check-01",
+      "prompt": "Open the book to a page with 2 lines. 'Show me where I start reading. Which way do I go? Where do I go next?'",
+      "lookFor": "Top-left first word, left to right, return sweep to the next line.",
+      "ifNotYet": "Revisit k3-f02-l01. Play: Finger-point reading: you read a big-print page while your child moves their finger under the words, left to right, then back to the next line. They 'read' a familiar book to a stuffed animal, turning pages one at a time. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.1.a"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f02-l01"]
+    },
+    {
+      "id": "k3-f02-check-03",
+      "prompt": "Read the sentence strip 'I see a big dog.' while pointing. Then: 'Now you point while I read it again.'",
+      "lookFor": "5 points, one on each word, in time with your voice.",
+      "ifNotYet": "Revisit k3-f02-l02. Play: Voice-print match: write a short sentence, read it while your child points to each word; then they point while you read. Cut a sentence into word cards and rebuild it together. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.1.b"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f02-l02"]
+    },
+    {
+      "id": "k3-f02-check-04",
+      "prompt": "'I'll read it again. Point to the word I say last.' Then 'Which word says big?' (Hint: count along.)",
+      "lookFor": "'dog' (last word); 'big' (4th word).",
+      "ifNotYet": "Revisit k3-f02-l02. Play: Voice-print match: write a short sentence, read it while your child points to each word; then they point while you read. Cut a sentence into word cards and rebuild it together. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.1.b"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f02-l02"]
+    },
+    {
+      "id": "k3-f02-check-05",
+      "prompt": "'How many words are in this sentence? Count them.'",
+      "lookFor": "5.",
+      "ifNotYet": "Revisit k3-f02-l03. Play: Spaghetti spaces: your child puts a dry noodle in each space between words on a sentence strip. Count the words in a sentence on fingers, then count them on the page. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.1.c"],
+      "milestone": "Secure (mastered): 2 or more of 2 points, with no item at 0 (about 80%). Developing: 1 to 1 points, or any item at 0. Not yet: fewer than 1 points.",
+      "lessons": ["k3-f02-l03"]
+    },
+    {
+      "id": "k3-f02-check-07",
+      "prompt": "'I'll say a word in two parts; you put it together. /m/ ... at. /s/ ... un. /p/ ... ig.'",
+      "lookFor": "Mat, sun, pig.",
+      "ifNotYet": "Revisit k3-f02-l04. Play: Onset-rime slide: say /m/ ... at and slide your hands together: 'mat!' Word family wheel: change the first sound to make new -at, -ig, -op words. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.2.c"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f02-l04"]
+    },
+    {
+      "id": "k3-f02-check-08",
+      "prompt": "'Now you break it. Say dog in two parts: the first sound, and the rest.' Then 'hen'.",
+      "lookFor": "/d/ ... og; /h/ ... en.",
+      "ifNotYet": "Revisit k3-f02-l04. Play: Onset-rime slide: say /m/ ... at and slide your hands together: 'mat!' Word family wheel: change the first sound to make new -at, -ig, -op words. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.2.c"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f02-l04"]
+    },
+    {
+      "id": "k3-f02-check-09",
+      "prompt": "'What's the first sound in fan? The last sound in bus? The middle sound in pig?'",
+      "lookFor": "/f/, /s/, /i/.",
+      "ifNotYet": "Revisit k3-f02-l05, k3-f02-l06. Play: Sound boxes (k3-pr-sound-boxes): push a counter into a box for each sound in cat, sun, pig. I-spy by sound: 'I spy something that ends with /p/.' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.2.d"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f02-l05", "k3-f02-l06"]
+    },
+    {
+      "id": "k3-f02-check-02",
+      "prompt": "Close the book and hand it to your child's upside down. 'Get the book ready to read and show me the first page of the story. Now turn to the next page.'",
+      "lookFor": "Turns it right side up, opens from the front, turns pages one at a time.",
+      "ifNotYet": "Revisit k3-f02-l01. Play: Finger-point reading: you read a big-print page while your child moves their finger under the words, left to right, then back to the next line. They 'read' a familiar book to a stuffed animal, turning pages one at a time. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.1.a"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f02-l01"]
+    },
+    {
+      "id": "k3-f02-check-06",
+      "prompt": "'Put your finger in each space between the words.'",
+      "lookFor": "4 spaces.",
+      "ifNotYet": "Revisit k3-f02-l03. Play: Spaghetti spaces: your child puts a dry noodle in each space between words on a sentence strip. Count the words in a sentence on fingers, then count them on the page. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.1.c"],
+      "milestone": "Secure (mastered): 2 or more of 2 points, with no item at 0 (about 80%). Developing: 1 to 1 points, or any item at 0. Not yet: fewer than 1 points.",
+      "lessons": ["k3-f02-l03"]
+    },
+    {
+      "id": "k3-f02-check-10",
+      "prompt": "Sound boxes: 'Say sun slowly and push a counter for each sound.' Then: 'I'll say sounds, you say the word: /c/ /a/ /t/.'",
+      "lookFor": "/s/ /u/ /n/ (3 counters); cat.",
+      "ifNotYet": "Revisit k3-f02-l05, k3-f02-l06. Play: Sound boxes (k3-pr-sound-boxes): push a counter into a box for each sound in cat, sun, pig. I-spy by sound: 'I spy something that ends with /p/.' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.2.d"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f02-l05", "k3-f02-l06"]
+    },
+    {
+      "id": "k3-f02-check-m1",
+      "prompt": "Write 'I see a big dog.' 'How many words? Now point to the word big. What's the middle sound in big?'",
+      "lookFor": "5 words; points to big; the short i sound. Does your child use the spaces to count the words?",
+      "ifNotYet": "Revisit k3-f02-l03, k3-f02-l05, k3-f02-l06. Play: Count and sound: write a short sentence, count the words, then pick one word and find its middle sound. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["RF.K.1.c", "RF.K.2.d"],
+      "lessons": ["k3-f02-l03", "k3-f02-l05", "k3-f02-l06"]
+    },
+    {
+      "id": "k3-f02-check-m2",
+      "prompt": "Open a book to a page with two lines. 'Show me where I start and which way I go.' Then: 'Put these parts together: /k/ ... at.'",
+      "lookFor": "Top left, left to right, then down to the next line; cat. Does your child sweep back to the start of the second line?",
+      "ifNotYet": "Revisit k3-f02-l01, k3-f02-l04. Play: Point and blend: your child shows where to start reading a page, then blends a word you say in two parts. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["RF.K.1.a", "RF.K.2.c"],
+      "lessons": ["k3-f02-l01", "k3-f02-l04"]
+    }
+  ],
+  "manipulativePdfs": [
+    "printables/pdf/k3-pr-book-parts.pdf",
+    "printables/pdf/k3-pr-sentence-builder.pdf",
+    "printables/pdf/k3-pr-writing-paper.pdf",
+    "printables/pdf/k3-pr-picture-cards.pdf",
+    "printables/pdf/k3-pr-sound-boxes.pdf",
+    "printables/pdf/k3-pr-letter-cards.pdf",
+    "printables/pdf/k3-pr-counters.pdf"
+  ]
+}

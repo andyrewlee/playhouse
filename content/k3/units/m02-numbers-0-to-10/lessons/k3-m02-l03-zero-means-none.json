@@ -1,0 +1,242 @@
+{
+  "id": "k3-m02-l03",
+  "order": 3,
+  "title": "Zero means none",
+  "strand": "math",
+  "domain": "Math",
+  "week": 4,
+  "standards": ["K.CC.A.3", "K.CC.B.4.a"],
+  "objective": "Your child knows zero is a number that means 'none', writes 0 for an empty group, finds 0 before 1 on the number line, and starts counting objects at 'one' (not 'zero') while pairing each object with one number name.",
+  "objectiveChild": "I can show zero and write 0 when there are none.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "A jar with a lid",
+    "3 crackers or small cookies",
+    "Number cards 0 to 20 (use 0 to 5)",
+    "Number line 0 to 10",
+    "4 small bowls",
+    "4 cups",
+    "6 small toys",
+    "Sticky notes",
+    "Pencil and paper"
+  ],
+  "manipulatives": ["k3-pr-number-cards-0-20", "k3-pr-number-line-0-10", "k3-pr-ten-frame"],
+  "vocabulary": [
+    {"word": "zero", "meaning": "The number for none at all."},
+    {"word": "none", "meaning": "Not even one."},
+    {"word": "empty", "meaning": "Nothing is inside."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m02-l03-c1",
+      "prompt": "Show an empty bowl. 'How many? Write it.'",
+      "lookFor": "Zero; your child writes 0",
+      "ifNotYet": "Spend one more day with the eat-it-to-zero game and silly zero questions before the next lesson.",
+      "standards": ["K.CC.A.3", "K.CC.B.4.a"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m02-l03-c2",
+      "prompt": "'What number comes before 1 on the number line?'",
+      "lookFor": "0",
+      "ifNotYet": "Spend one more day with the eat-it-to-zero game and silly zero questions before the next lesson.",
+      "standards": ["K.CC.A.3", "K.CC.B.4.a"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m02-l03-c3",
+      "prompt": "Line up 3 toys. 'Count them.' Listen to the first number.",
+      "lookFor": "1, 2, 3 (starting at one)",
+      "ifNotYet": "Spend one more day with the eat-it-to-zero game and silly zero questions before the next lesson.",
+      "standards": ["K.CC.A.3", "K.CC.B.4.a"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m02-l03-c4",
+      "prompt": "'You have 4 grapes and you eat them all. How many are left?'",
+      "lookFor": "0",
+      "ifNotYet": "Spend one more day with the eat-it-to-zero game and silly zero questions before the next lesson.",
+      "standards": ["K.CC.A.3", "K.CC.B.4.a"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Zero Means None",
+        "instructions_parent": "Read each line to your child. They trace and write 0, starting at the top. For the counting rows, they circle or write how many; some boxes are empty on purpose, so the answer is 0. For the countdown, they write the missing number. For the last box, read the prompt and they draw.",
+        "items": [
+          {
+            "type": "trace-write",
+            "glyphs": ["0", "0", "0", "0"],
+            "prompt": "Trace, then write. Start at the top and curve around."
+          },
+          {"type": "count-circle", "picture": "cat", "count": 0, "choices": [0, 1, 2]},
+          {"type": "count-write", "picture": "apple", "count": 3},
+          {"type": "count-write", "picture": "fish", "count": 0},
+          {
+            "type": "missing-number",
+            "sequence": [3, 2, 1, null],
+            "prompt": "Count down. Write the missing number."
+          },
+          {"type": "draw-box", "prompt": "Draw a fish bowl with 0 fish in it.", "lines": 0}
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-number-cards-0-20", "k3-pr-number-line-0-10", "k3-pr-ten-frame"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "count",
+        "say": "How many are in the basket? Tap the number. None means zero.",
+        "picture": "apple",
+        "count": 3,
+        "options": [0, 2, 3],
+        "answer": 3,
+        "arrangement": "scatter",
+        "hints": [
+          "Touch each one once. Count the ones on this side first. How many so far?",
+          "Now count the rest, one touch for each. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "How many are in the basket? Tap the number. None means zero.",
+        "picture": "apple",
+        "count": 0,
+        "options": [0, 1, 2],
+        "answer": 0,
+        "arrangement": "scatter",
+        "hints": [
+          "Touch each one once. Count the ones on this side first. How many so far?",
+          "Now count the rest, one touch for each. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "How many are in the basket? Tap the number. None means zero.",
+        "picture": "fish",
+        "count": 1,
+        "options": [0, 1, 2],
+        "answer": 1,
+        "arrangement": "line",
+        "hints": [
+          "Start at the first one on the left. Touch each one once as you count. Did you skip any?",
+          "Count again slowly and stop on the last one. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "How many are in the basket? Tap the number. None means zero.",
+        "picture": "fish",
+        "count": 0,
+        "options": [1, 0, 5],
+        "answer": 0,
+        "arrangement": "line",
+        "hints": [
+          "Start at the first one on the left. Touch each one once as you count. Did you skip any?",
+          "Count again slowly and stop on the last one. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "How many are in the basket? Tap the number. None means zero.",
+        "picture": "star",
+        "count": 5,
+        "options": [0, 4, 5],
+        "answer": 5,
+        "arrangement": "dice",
+        "hints": [
+          "Picture the dots again. Did they make a shape you know, like a line, a triangle or a square?",
+          "How many dots are in that shape? Was there one in the middle?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Count down for the rocket! Which number is missing?",
+        "from": 3,
+        "to": 0,
+        "missing": [0],
+        "options": [0, 1, 2],
+        "hints": [
+          "These numbers go down, like a rocket countdown. Say them out loud. What do you say in the gap?",
+          "Count down from 1. What do you say next?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Count down for the rocket! Which number is missing?",
+        "from": 5,
+        "to": 0,
+        "missing": [3],
+        "options": [2, 3, 4],
+        "hints": [
+          "These numbers go down, like a rocket countdown. Say them out loud. What do you say in the gap?",
+          "Count down from 4. What do you say next?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Count down for the rocket! Which number is missing?",
+        "from": 0,
+        "to": 3,
+        "missing": [2],
+        "options": [1, 2, 3],
+        "hints": [
+          "Point to each number and count along out loud. What do you say in the gap?",
+          "What comes just after 1? Say 1, then the next number."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Count down for the rocket! Which number is missing?",
+        "from": 0,
+        "to": 3,
+        "missing": [0],
+        "options": [0, 1, 2],
+        "hints": [
+          "Read the numbers out loud. What number comes just before them?",
+          "Count up to 1. What did you say just before 1?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Silly questions! Tap the number. How many elephants are in your bed?",
+        "options": [{"numeral": 0}, {"numeral": 1}, {"numeral": 5}],
+        "answer": 0,
+        "hints": [
+          "Think about the real thing. Are there any at all?",
+          "If there are none, what number do we say?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You have 2 cookies. You eat 2. How many are left?",
+        "options": [{"numeral": 2}, {"numeral": 0}, {"numeral": 1}],
+        "answer": 1,
+        "hints": [
+          "Think about the real thing. Are there any at all?",
+          "If there are none, what number do we say?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many noses do you have?",
+        "options": [{"numeral": 0}, {"numeral": 2}, {"numeral": 1}],
+        "answer": 2,
+        "hints": [
+          "Think about the real thing. Are there any at all?",
+          "If there are none, what number do we say?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Empty or Not: While your child closes their eyes, put 0 to 3 toys under each cup. They lift each cup, say how many, and put the right number card on top. Always include at least one empty cup."
+      }
+    ]
+  }
+}

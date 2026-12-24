@@ -1,0 +1,113 @@
+{
+  "id": "k3-s02-l04",
+  "order": 4,
+  "title": "Storm coming",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["K-ESS3-2"],
+  "objective": "Your child asks questions about a real forecast and says how it helps people get ready for severe weather. They pack a storm bag, visit the family's safe place, and know to go inside when they hear thunder.",
+  "objectiveChild": "I can ask about the forecast and help my family get ready for a storm.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A real weather forecast",
+    "A backpack or bag",
+    "A flashlight",
+    "A bottle of water",
+    "A snack that keeps",
+    "A blanket",
+    "A small game or book",
+    "A few silly things that don't belong",
+    "14 scraps of paper",
+    "Paper and crayons"
+  ],
+  "vocabulary": [
+    { "word": "forecast", "meaning": "A careful guess about the weather that is coming." },
+    { "word": "storm", "meaning": "Strong weather, with a lot of wind, rain or snow." },
+    { "word": "thunder", "meaning": "The loud boom that lightning makes." },
+    { "word": "safe place", "meaning": "The spot at home where you go in a storm." }
+  ],
+  "prerequisites": ["k3-s02-l01"],
+  "checks": [
+    {
+      "id": "k3-s02-l04-c1",
+      "prompt": "Show your child today's forecast. Say: 'What would you like to ask about it? How could it help us today?'",
+      "lookFor": "Asks one real question, such as 'When will it rain?', and names one thing the forecast helps you decide.",
+      "ifNotYet": "Look at the forecast each morning. You ask one question, then your child asks one. Do one thing because of it, and say so.",
+      "standards": ["K-ESS3-2"],
+      "milestone": "Asks about forecasts and says how to get ready for a storm."
+    },
+    {
+      "id": "k3-s02-l04-c2",
+      "prompt": "Say: 'The forecast says that thunderstorms are coming at four o'clock. What can we do before then? What do we do when we hear thunder?'",
+      "lookFor": "One way to get ready, such as finding the flashlight or bringing in toys, and going inside when there's thunder.",
+      "ifNotYet": "Act it out. Pound the floor for thunder, and go to your safe place together. Do it once a day until going in is quick.",
+      "standards": ["K-ESS3-2"],
+      "milestone": "Asks about forecasts and says how to get ready for a storm."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-s02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Storm coming",
+        "instructions_parent": "Read each one aloud. Write down your child's question in number 4 just the way they say it. If number 2 isn't right, stop and practice that rule together.",
+        "items": [
+          { "type": "oral", "text": "What is a forecast? Tell me in your own words." },
+          { "type": "choice", "text": "You hear thunder at the playground. Circle where to go.", "choices": ["under a tree", "in a tent", "inside a building"] },
+          { "type": "problem", "text": "Draw two things for a storm bag. Tell me why you need them.", "answer": "space", "space": 1.9 },
+          { "type": "problem", "text": "The forecast says a big snowstorm is coming tomorrow. Think of a question to ask the forecaster.", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "The forecast says it will be very windy tonight. There are toys and an umbrella on the porch. What should the family do, and when?" }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 5,
+    "screens": [
+      { "type": "show", "say": "A forecast tells what weather may be coming, so we can get ready.", "show": [{ "picture": "cloud" }, { "picture": "calendar" }] },
+      {
+        "type": "choose",
+        "say": "The forecast says rain today. What should you take with you?",
+        "options": [{ "picture": "umbrella" }, { "picture": "sled" }, { "picture": "pan" }],
+        "answer": 0,
+        "hints": ["What will be falling from the sky?", "Which one keeps you dry?"]
+      },
+      {
+        "type": "choose",
+        "say": "Boom! You hear thunder. Where should you go?",
+        "options": [{ "picture": "tree" }, { "picture": "tent" }, { "picture": "house" }],
+        "answer": 2,
+        "hints": ["Which one has a strong roof and walls?", "When you hear thunder, go inside a real building."]
+      },
+      {
+        "type": "choose",
+        "say": "The storm made the lights go out. Which one would help you see?",
+        "options": [{ "text": "a blanket" }, { "text": "a flashlight" }, { "text": "a snack" }],
+        "answer": 1,
+        "hints": ["It is dark. What do you need?", "Which one makes light?"]
+      },
+      {
+        "type": "choose",
+        "say": "When is the best time to pack a storm bag?",
+        "options": [{ "text": "before the storm" }, { "text": "in the middle of the storm" }],
+        "answer": 0,
+        "hints": ["Why do people look at a forecast?", "The forecast tells you early. When should you get ready?"]
+      },
+      {
+        "type": "choose",
+        "say": "The forecast said it might rain, but it didn't. What does that tell us?",
+        "options": [{ "text": "the forecaster makes the weather" }, { "text": "a forecast is a good guess, not a promise" }],
+        "answer": 1,
+        "hints": ["Can anyone be sure about tomorrow?", "A forecast tells what will probably happen. Can a good guess be wrong?"]
+      },
+      {
+        "type": "order",
+        "say": "A storm is on the way. What comes first, next and last?",
+        "items": [{ "text": "hear the forecast" }, { "text": "get ready" }, { "text": "stay inside while it storms" }],
+        "hints": ["What tells you that a storm may be coming?", "First you find out. Then what do you do before it comes?"]
+      },
+      { "type": "done", "say": "You know how to be ready!", "offscreen": "Show someone at home where the flashlight is. Does it work?" }
+    ]
+  }
+}

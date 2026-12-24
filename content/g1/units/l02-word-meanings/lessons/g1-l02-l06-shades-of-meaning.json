@@ -1,0 +1,123 @@
+{
+  "id": "g1-l02-l06",
+  "order": 6,
+  "title": "Shades of meaning",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.1.5.d"],
+  "objective": "With your help, your child tells apart words that mean almost the same thing. For action words, your child acts out the difference in how it is done (look, peek, glance, stare; walk, march, tiptoe, stomp). For describing words, your child lines them up from weaker to stronger (big, huge, gigantic; warm, hot, boiling).",
+  "objectiveChild": "I can tell how words that mean almost the same are different, and act them out.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "14 index cards or paper strips",
+    "A marker",
+    "A long strip of paper for a word line",
+    "Tape",
+    "A small box with a lid",
+    "A cookie or another small treat",
+    "Paper and a dark crayon"
+  ],
+  "vocabulary": [
+    {"word": "shades of meaning", "meaning": "Small differences between words that mean almost the same, like light blue and dark blue."},
+    {"word": "peek", "meaning": "To look quickly, often from a hiding place, so no one sees you."},
+    {"word": "glance", "meaning": "To look very quickly, then look away."},
+    {"word": "stare", "meaning": "To look at something for a long time without looking away."},
+    {"word": "tiptoe", "meaning": "To walk very quietly on your toes."},
+    {"word": "gigantic", "meaning": "Very, very big, even bigger than huge."}
+  ],
+  "prerequisites": ["g1-l02-l05"],
+  "checks": [
+    {
+      "id": "g1-l02-l06-c1",
+      "prompt": "Say: 'Show me how to peek. Now show me how to stare. What is different?'",
+      "lookFor": "A quick, hidden look for peek and a long look without looking away for stare, and your child says the difference (quick and secret, or long).",
+      "ifNotYet": "Play Act it out for a few days with one set of words at a time (look, peek, glance, stare; then walk, march, tiptoe, stomp).",
+      "standards": ["L.1.5.d"],
+      "milestone": "Secure: acts out both words and tells the difference."
+    },
+    {
+      "id": "g1-l02-l06-c2",
+      "prompt": "Mix up word cards for big, gigantic and huge. Say: 'Put these in order from a little bit big to the biggest.'",
+      "lookFor": "big, huge, gigantic.",
+      "ifNotYet": "Use the word line for a week with one set a day (warm, hot, boiling; cool, cold, freezing), holding your hands apart to show how strong each word is.",
+      "standards": ["L.1.5.d"],
+      "milestone": "Secure: all three in order with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-l02-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Shades of meaning",
+        "instructions_parent": "Read each item aloud. Your child acts out 1 and 3, circles the word for 2, 4 and 9, writes the words in order for 5 and 6, fills in the blanks for 7 and 8, and tells you a sentence for 10.",
+        "items": [
+          {"type": "oral", "text": "Act out peek. Then act out stare."},
+          {"type": "choice", "text": "Which is quicker?", "choices": ["glance", "stare"]},
+          {"type": "oral", "text": "Act out tiptoe and then stomp."},
+          {"type": "choice", "text": "Dev saw a whale at the aquarium. Which word is stronger?", "choices": ["big", "huge"]},
+          {"type": "problem", "text": "Put in order from a little to a lot: hot, warm, boiling.\n_____ , _____ , _____", "answer": "none"},
+          {"type": "problem", "text": "Put in order from a little to a lot: gigantic, big, huge.\n_____ , _____ , _____", "answer": "none"},
+          {"type": "problem", "text": "Fill in peeked or stared: Rosa lay on the grass and ___ at the clouds for a long, long time.", "answer": "none"},
+          {"type": "problem", "text": "Fill in tiptoed or stomped: Tariq was so mad about losing the game that he ___ up the stairs.", "answer": "none"},
+          {"type": "choice", "text": "Bea got a puppy for her birthday! Which word is stronger than happy?", "choices": ["glad", "thrilled"]},
+          {"type": "oral", "text": "Tell me a sentence about an animal using one of today's words."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Some words mean almost the same, but not quite. Peek, glance and stare are all ways to look.", "show": {"text": "look: peek, glance, stare"}},
+      {
+        "type": "choose",
+        "say": "Which word means to look at something for a long time without looking away?",
+        "options": [{"text": "glance"}, {"text": "stare"}, {"text": "peek"}],
+        "answer": 1,
+        "hints": ["Which way of looking is long, not quick?", "When you can't take your eyes off a magic trick, which word is that?"]
+      },
+      {
+        "type": "choose",
+        "say": "You hide behind the door and look out for just a second, so no one sees you. Which word fits?",
+        "options": [{"text": "peek"}, {"text": "stare"}, {"text": "march"}],
+        "answer": 0,
+        "hints": ["Is it a long look or a quick look?", "Which looking word goes with hiding?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word means to walk very quietly on your toes?",
+        "options": [{"text": "stomp"}, {"text": "march"}, {"text": "tiptoe"}],
+        "answer": 2,
+        "hints": ["Which way of walking makes almost no sound?", "Which word has a part of your foot in it?"]
+      },
+      {
+        "type": "choose",
+        "say": "The giant ___ across the bridge. Boom! Boom! Boom!",
+        "options": [{"text": "tiptoed"}, {"text": "stomped"}, {"text": "peeked"}],
+        "answer": 1,
+        "hints": ["Was the giant quiet or loud?", "Which way of walking makes a boom?"]
+      },
+      {
+        "type": "order",
+        "say": "Put the words in order, from a little bit big to the very biggest.",
+        "items": [{"text": "big"}, {"text": "huge"}, {"text": "gigantic"}],
+        "hints": ["Which word is the plain one, not very strong?", "Which word means bigger than huge?"]
+      },
+      {
+        "type": "order",
+        "say": "Put the words in order, from a little bit warm to the very hottest.",
+        "items": [{"text": "warm"}, {"text": "hot"}, {"text": "boiling"}],
+        "hints": ["Which one is nice for a bath, and not too hot?", "Which one is so hot that water bubbles?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word is stronger than cold?",
+        "options": [{"text": "cool"}, {"text": "warm"}, {"text": "freezing"}],
+        "answer": 2,
+        "hints": ["Is cool more cold than cold, or less?", "Which word is so cold that water turns to ice?"]
+      },
+      {"type": "done", "say": "You found the small differences between words!", "offscreen": "Act it out: call out a way to move, such as march, tiptoe, stomp or stroll, and your child moves that way across the room. Then swap."}
+    ]
+  }
+}

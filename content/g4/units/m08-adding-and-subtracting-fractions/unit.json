@@ -1,0 +1,110 @@
+{
+  "id": "g4-m08",
+  "number": 8,
+  "title": "Adding and subtracting fractions",
+  "theme": "Add and subtract fractions as joining and separating parts of the same whole, break a fraction into a sum of fractions with the same denominator in more than one way, rename, add and subtract mixed numbers with like denominators, and solve story problems with drawings and equations.",
+  "lessons": ["g4-m08-l01", "g4-m08-l02", "g4-m08-l03", "g4-m08-l04", "g4-m08-l05", "g4-m08-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g4-m08-check-01",
+      "prompt": "Draw a strip split into sixths. Say: 'Use the strip to show 2/6 + 3/6 by joining pieces, and 5/6 - 4/6 by separating pieces. Why does the denominator stay 6?'",
+      "lookFor": "5/6 and 1/6, shown by shading and crossing out sixths. Your child says the pieces are all sixths, so only the number of pieces changes.",
+      "ifNotYet": "Revisit g4-m08-l01. Play Strip Snack Bar (in lesson 1) for a week, saying every fraction as a number of pieces ('2 sixths plus 3 sixths'), then ask this item again on a new day.",
+      "standards": ["4.NF.B.3.a"],
+      "lessons": ["g4-m08-l01"]
+    },
+    {
+      "id": "g4-m08-check-02",
+      "prompt": "Write 6/8 on paper. Say: 'Write 6/8 as a sum of eighths in three different ways. Write an equation for each.'",
+      "lookFor": "Any three true equations with only eighths, such as 6/8 = 1/8 + 5/8, 6/8 = 3/8 + 3/8 and 6/8 = 2/8 + 2/8 + 2/8.",
+      "ifNotYet": "Revisit g4-m08-l02. Play Fraction Bags (in lesson 2) for a week, writing the equation for every split, then ask again.",
+      "standards": ["4.NF.B.3.b"],
+      "lessons": ["g4-m08-l02"]
+    },
+    {
+      "id": "g4-m08-check-03",
+      "prompt": "Write 4 2/5 + 1 4/5 on paper. Say: 'Find the sum. Make sure the fraction part is less than 1.'",
+      "lookFor": "5 6/5 = 6 1/5. Your child adds the wholes and the fifths, then makes a new whole from 5 of the 6 fifths.",
+      "ifNotYet": "Revisit g4-m08-l04. Play Mixed Number Dice (in lesson 4) for a week, asking 'Can you make another whole?' every round, then ask again.",
+      "standards": ["4.NF.B.3.c"],
+      "lessons": ["g4-m08-l04"]
+    },
+    {
+      "id": "g4-m08-check-04",
+      "prompt": "Say: 'Pia painted 3/8 of a fence on Saturday and 4/8 of the same fence on Sunday. How much of the fence has she painted? How much is left to paint? Draw it and write equations.'",
+      "lookFor": "3/8 + 4/8 = 7/8 painted and 8/8 - 7/8 = 1/8 left, with a strip in eighths, answered in sentences.",
+      "ifNotYet": "Revisit g4-m08-l06. Play Story Cards Swap (in lesson 6) for a week, drawing a strip for every story, then ask again.",
+      "standards": ["4.NF.B.3.d"],
+      "lessons": ["g4-m08-l06"]
+    },
+    {
+      "id": "g4-m08-check-05",
+      "prompt": "Say: 'Teddy says 3/5 + 1/5 = 4/10. Is Teddy right? Prove it with a drawing.'",
+      "lookFor": "No. 3/5 + 1/5 = 4/5. A strip in fifths with 4 shaded is most of the strip, but 4/10 is less than half. The pieces stay fifths.",
+      "ifNotYet": "Revisit g4-m08-l01. Lay loose fifths on a whole strip for a week, solving one sum a day and asking 'Did the pieces get smaller?', then ask again.",
+      "standards": ["4.NF.B.3.a"],
+      "lessons": ["g4-m08-l01"]
+    },
+    {
+      "id": "g4-m08-check-06",
+      "prompt": "Write 2 3/4 on paper. Say: 'Break 2 3/4 into wholes and fourths, write each whole in fourths, and write it as one fraction.'",
+      "lookFor": "2 3/4 = 1 + 1 + 3/4 = 4/4 + 4/4 + 3/4 = 11/4.",
+      "ifNotYet": "Revisit g4-m08-l03. Play Build the Wholes (in lesson 3) for a week, writing every step as an equation, then ask again.",
+      "standards": ["4.NF.B.3.b"],
+      "lessons": ["g4-m08-l03"]
+    },
+    {
+      "id": "g4-m08-check-07",
+      "prompt": "Write 5 1/6 - 2 4/6 on paper. Say: 'Find the difference, then check it by adding.'",
+      "lookFor": "Trade a whole: 5 1/6 = 4 7/6, and 4 7/6 - 2 4/6 = 2 3/6. Check: 2 3/6 + 2 4/6 = 4 7/6 = 5 1/6.",
+      "ifNotYet": "Revisit g4-m08-l05. Play Trade or Not? (in lesson 5) for a week, cutting a strip into pieces for each trade, then ask again.",
+      "standards": ["4.NF.B.3.c"],
+      "lessons": ["g4-m08-l05"]
+    },
+    {
+      "id": "g4-m08-check-08",
+      "prompt": "Say: 'A trail is 4 miles long. Ty has hiked 2 5/8 miles. How much farther does Ty have to go? Draw it, write an equation and answer in a sentence.'",
+      "lookFor": "2 5/8 + ? = 4 or 4 - 2 5/8 = ?, so 1 3/8 miles. The drawing shows the hiked part and the missing part of the trail.",
+      "ifNotYet": "Revisit g4-m08-l06. Draw a number line from 0 to 4 marked in eighths and mark 2 5/8 together. Solve one missing part story a day for a week, then ask again.",
+      "standards": ["4.NF.B.3.d"],
+      "lessons": ["g4-m08-l06"]
+    },
+    {
+      "id": "g4-m08-check-09",
+      "prompt": "Write 1 3/4 + 2 2/4 on paper. Say: 'Rename both as fourths and add them. Then write the answer as a mixed number.'",
+      "lookFor": "7/4 + 10/4 = 17/4 = 4 1/4.",
+      "ifNotYet": "Revisit g4-m08-l03 and g4-m08-l04. Play Scoop It (in lesson 3) for a week, writing each scoop total in fourths, then ask again.",
+      "standards": ["4.NF.B.3.c"],
+      "lessons": ["g4-m08-l03", "g4-m08-l04"]
+    },
+    {
+      "id": "g4-m08-check-10",
+      "prompt": "Say: 'A recipe needs 2 1/4 cups of milk. Gina has poured 3/4 cup. How much more milk does she need? Write an equation with a box for the unknown.'",
+      "lookFor": "3/4 + ? = 2 1/4 or 2 1/4 - 3/4 = ?, so 1 2/4 cups more.",
+      "ifNotYet": "Revisit g4-m08-l06. Play Kitchen Stories (in lesson 6) for a week, acting out a missing part story each time, then ask again.",
+      "standards": ["4.NF.B.3.d"],
+      "lessons": ["g4-m08-l06"]
+    },
+    {
+      "id": "g4-m08-check-m1",
+      "prompt": "Say: 'A roll of tape had 5 1/4 yards. Ali used 1 3/4 yards, then 2 2/4 yards. How much tape is left? Draw it, write equations and answer in a sentence.'",
+      "lookFor": "5 1/4 - 1 3/4 = 3 2/4, then 3 2/4 - 2 2/4 = 1, so 1 yard is left (or 1 3/4 + 2 2/4 = 4 1/4 used, and 5 1/4 - 4 1/4 = 1). Does your child trade a whole for the first subtraction and keep the story straight?",
+      "ifNotYet": "Revisit g4-m08-l05 and g4-m08-l06. Draw the roll as one long strip and mark each use on it. Solve one two-step mixed number story a day for a week, then ask again.",
+      "standards": ["4.NF.B.3.c", "4.NF.B.3.d"],
+      "lessons": ["g4-m08-l05", "g4-m08-l06"]
+    },
+    {
+      "id": "g4-m08-check-m2",
+      "prompt": "Say: 'Show me with a strip why 3/8 + 4/8 = 7/8. Then break 7/8 into three parts in a way that is different from 3/8 and 4/8, and write the equation.'",
+      "lookFor": "A strip in eighths with 3 and then 4 pieces joined, explained as same-size pieces counted, then any true three-part equation in eighths, such as 7/8 = 1/8 + 2/8 + 4/8.",
+      "ifNotYet": "Revisit g4-m08-l01 and g4-m08-l02. Use 7 loose eighth pieces: join them in two piles, then split them into three. Do one fraction a day for a week, then ask again.",
+      "standards": ["4.NF.B.3.a", "4.NF.B.3.b"],
+      "lessons": ["g4-m08-l01", "g4-m08-l02"]
+    }
+  ]
+}

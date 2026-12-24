@@ -1,0 +1,167 @@
+{
+  "id": "g6-m10-l05",
+  "order": 5,
+  "title": "Tables, graphs and equations together",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.EE.C.9", "MP3"],
+  "objective": "Your child moves freely between a story, a table, an equation and a graph for the same relationship, and matches them. They compare two relationships (Tank A rises 3 centimeters a minute from empty, Tank B starts at 8 centimeters and rises 1 a minute), find where they are equal, and argue with evidence from the table or graph about which is greater and when. They choose the representation that best answers a question.",
+  "objectiveChild": "I can show one relationship as a story, a table, an equation and a graph, and use them to compare and convince.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Index cards and a marker",
+    "Graph paper",
+    "A ruler",
+    "Colored pencils in two colors",
+    "Two tall clear glasses or vases the same shape",
+    "Masking tape",
+    "A pitcher of water",
+    "A tray or the sink",
+    "A towel",
+    "A die",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "representation", "meaning": "One way of showing a relationship: a story, a table, an equation or a graph."},
+    {"word": "intersect", "meaning": "To cross or meet. Two graphs intersect at the point where both relationships give the same y for the same x."},
+    {"word": "evidence", "meaning": "Facts that prove a claim, such as rows of a table or points on a graph."},
+    {"word": "claim", "meaning": "A statement you say is true and then back up with evidence."}
+  ],
+  "prerequisites": ["g6-m10-l04", "g6-m10-l02"],
+  "checks": [
+    {
+      "id": "g6-m10-l05-c1",
+      "prompt": "Say: 'Tank A starts empty and its water rises 3 centimeters a minute. Tank B starts with 8 centimeters of water and rises 1 centimeter a minute. Write an equation for each, make a table for 0 to 6 minutes, and tell me when they are the same height and which is higher after that.'",
+      "lookFor": "Tank A: h = 3m, heights 0, 3, 6, 9, 12, 15, 18. Tank B: h = m + 8, heights 8, 9, 10, 11, 12, 13, 14. Both are 12 centimeters at 4 minutes, and after that Tank A is higher, because it rises faster.",
+      "ifNotYet": "Make the two tables side by side and have your child circle the row where the heights match. Ask 'Who is ahead in each row? When does that change?' Do one pair of tables a day for a week, then ask again.",
+      "standards": ["6.EE.C.9", "MP3"],
+      "milestone": "All checks right on one day, each with evidence from a table or a graph."
+    },
+    {
+      "id": "g6-m10-l05-c2",
+      "prompt": "Draw a graph with the points (0, 0), (2, 10) and (4, 20) on a straight line. Say: 'Write a table, an equation and a story that all match this graph.'",
+      "lookFor": "A table with at least three rows, such as x: 0, 1, 2, 3, 4 and y: 0, 5, 10, 15, 20. The equation y = 5x. A story where one quantity is 5 times the other, such as $5 for each hour of yard work.",
+      "ifNotYet": "Start with the table: read the three points into rows, then ask 'What do you do to 2 to get 10? Does it work for 4 and 20?' Then make up the story together. Do one graph a day for a week, then ask again.",
+      "standards": ["6.EE.C.9", "MP3"],
+      "milestone": "All checks right on one day, each with evidence from a table or a graph."
+    },
+    {
+      "id": "g6-m10-l05-c3",
+      "prompt": "Say: 'Someone says y = x + 6 and y = 6x have the same graph, because both have a 6 in them. Convince them they are wrong.'",
+      "lookFor": "Evidence from a table or graph: at x = 0, y = x + 6 gives 6 and y = 6x gives 0; at x = 2 they give 8 and 12. One starts at (0, 6) and the other at (0, 0), and y = 6x is much steeper.",
+      "ifNotYet": "Make a short table for both equations together and ask 'Are the rows the same?' Practice the sentence frame 'That can't be right, because when x is ___, ...' with one claim a day for a week, then ask again.",
+      "standards": ["6.EE.C.9", "MP3"],
+      "milestone": "All checks right on one day, each with evidence from a table or a graph."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m10-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Tables, graphs and equations together",
+        "instructions_parent": "For every claim, your child gives evidence from a table, a graph or the equation. They fill in the tables for problems 2 and 4.",
+        "items": [
+          {"type": "problem", "text": "A graph has the points (0, 4), (1, 5), (2, 6) and (3, 7). Write its equation.", "answer": "box", "visual": {"kind": "coordinate", "size": 8, "points": [{"x": 0, "y": 4}, {"x": 1, "y": 5}, {"x": 2, "y": 6}, {"x": 3, "y": 7}]}},
+          {"type": "problem", "text": "Make a table for y = 8x for x = 0, 1, 2, 3, and describe its graph.", "answer": "lines", "lines": 1, "visual": {"kind": "table", "rows": [["x", "0", "1", "2", "3"], ["y", "", "", "", ""]], "min_cell": 0.6}},
+          {"type": "problem", "text": "Write a story that matches y = x + 4.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "In a board game, Farah starts with 0 points and scores 2 points each round: p = 2r. Mattias starts with 5 points and scores 1 point each round: p = r + 5. Make tables for rounds 0 to 6. When are they tied?", "answer": "box", "visual": {"kind": "table", "rows": [["Round", "0", "1", "2", "3", "4", "5", "6"], ["Farah", "", "", "", "", "", "", ""], ["Mattias", "", "", "", "", "", "", ""]], "min_cell": 0.6}},
+          {"type": "problem", "text": "In problem 4, who is ahead after round 6, and by how much?", "answer": "box"},
+          {"type": "problem", "text": "A phone game gives 3 points a level (y = 3x). Another starts you with 15 points and gives 1 point a level (y = x + 15). Which gives more points after 10 levels?", "answer": "box"},
+          {"type": "problem", "text": "Hamid says the graph of y = 2x goes through (2, 1). What would you tell Hamid?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Which representation would you use to find y when x is 250 for y = x + 37? Find it.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A graph has the points (1, 9), (2, 18) and (3, 27) on a straight line. What is y when x is 0? Write the equation.", "answer": "lines", "lines": 1, "visual": {"kind": "coordinate", "size": 10, "y_step": 3, "x_label": "x", "y_label": "y", "segments": [{"x1": 1, "y1": 9, "x2": 3, "y2": 27}], "points": [{"x": 1, "y": 9}, {"x": 2, "y": 18}, {"x": 3, "y": 27}]}},
+          {"type": "problem", "text": "A line starts at (0, 3) and goes up 1 for every 1 across. Write its equation and find y when x is 20.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Tank A starts empty and rises 3 centimeters a minute. Tank B starts at 8 centimeters and rises 1 centimeter a minute. Their tables, equations and graphs all show the same thing: they are both 12 centimeters at 4 minutes.", "show": [{"text": "Tank A: h = 3m"}, {"text": "Tank B: h = m + 8"}, {"text": "at m = 4, both are 12"}]},
+      {
+        "type": "choose",
+        "say": "A graph has the points (0, 2), (1, 3), (2, 4) and (3, 5). Which equation matches the graph?",
+        "options": [{"text": "y = 2x"}, {"text": "y = x + 3"}, {"text": "y = x + 2"}],
+        "answer": 2,
+        "hints": [
+          "Start with the point (0, 2). Which equations give y = 2 when x = 0?",
+          "Now test (3, 5) in the equation that is left. Is y always 2 more than x?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which table matches the equation y = 4x?",
+        "options": [{"text": "x: 1, 2, 3 and y: 5, 6, 7"}, {"text": "x: 1, 2, 3 and y: 4, 8, 12"}, {"text": "x: 1, 2, 3 and y: 4, 5, 6"}],
+        "answer": 1,
+        "hints": [
+          "Every table starts with x = 1 and y = 4 or 5. Look at the row x = 2. What should y be?",
+          "4 times 2 is 8, and 4 times 3 is 12."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tank A has h = 3m and Tank B has h = m + 8. After how many minutes are the two tanks the same height?",
+        "options": [{"text": "4 minutes"}, {"text": "8 minutes"}, {"text": "3 minutes"}],
+        "answer": 0,
+        "hints": [
+          "Make a table for both tanks for 0 to 5 minutes. Look for a row where the heights match.",
+          "At 3 minutes Tank A is 9 and Tank B is 11. Try the next minute."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Someone says Tank B will always be higher, because it started higher. Is that claim right?",
+        "options": [{"text": "No: after 4 minutes, Tank A is higher."}, {"text": "Yes: Tank B is always higher."}, {"text": "Yes: the tanks never reach the same height."}],
+        "answer": 0,
+        "hints": [
+          "Find both heights at 6 minutes.",
+          "Tank A rises 3 centimeters a minute and Tank B only 1. What happens to the gap between them?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the equations: does the graph start at the point (0, 0) or not?",
+        "bins": [{"text": "Starts at (0, 0)"}, {"text": "Does not start at (0, 0)"}],
+        "items": [
+          {"text": "y = 7x", "bin": 0},
+          {"text": "d = 65t", "bin": 0},
+          {"text": "c = 9t", "bin": 0},
+          {"text": "y = x + 3", "bin": 1},
+          {"text": "h = m + 8", "bin": 1},
+          {"text": "y = 20 − x", "bin": 1}
+        ],
+        "hints": [
+          "Put 0 in for the independent variable in each equation. What do you get?",
+          "Any number times 0 is 0. What is 0 + 3, 0 + 8 and 20 − 0?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "For the relationship y = x + 37, which representation is best for finding y when x is 1,000?",
+        "options": [{"text": "a graph from 0 to 10"}, {"text": "a table from 0 to 10"}, {"text": "the equation"}],
+        "answer": 2,
+        "hints": [
+          "Does the graph or the table go as far as 1,000?",
+          "Which one lets you put in any value of x you like?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A gym charges 7 dollars a visit. Which graph matches the cost c for v visits?",
+        "options": [{"text": "a line from (0, 7) through (1, 8) and (2, 9)"}, {"text": "a line from (0, 0) through (1, 7) and (2, 14)"}, {"text": "a line from (0, 0) through (7, 1) and (14, 2)"}],
+        "answer": 1,
+        "hints": [
+          "Write the equation first: c = 7v. What is the cost for 0 visits? For 1 visit?",
+          "In a point (v, c), the visits come first and the cost second."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You matched stories, tables, equations and graphs, compared two relationships and backed up your claims with evidence.",
+        "offscreen": "Pick two ways to save money: starting with nothing and saving 3 dollars a week, or starting with 8 dollars and saving 1 dollar a week. When would they be equal?"
+      }
+    ]
+  }
+}

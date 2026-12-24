@@ -1,0 +1,164 @@
+{
+  "id": "g4-m03-l05",
+  "order": 5,
+  "title": "Round to the nearest thousand and ten thousand",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NBT.A.3", "MP7"],
+  "objective": "Your child rounds whole numbers to the nearest thousand and the nearest ten thousand by finding the two thousands (or ten thousands) the number sits between and checking which side of the halfway point it is on. A number exactly halfway rounds up, so 7,500 rounds to 8,000.",
+  "objectiveChild": "I can round a big number to the nearest thousand or ten thousand.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Masking tape or a long piece of string",
+    "Small sticky notes",
+    "The place-value chart and digit cards",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "round", "meaning": "Find a nearby number that is easier to work with. 4,670 rounded to the nearest thousand is 5,000."},
+    {"word": "halfway", "meaning": "The point exactly in the middle of two numbers. Halfway between 4,000 and 5,000 is 4,500."},
+    {"word": "nearest thousand", "meaning": "The number that ends in 000 that is closest to your number."}
+  ],
+  "prerequisites": ["g4-m03-l04", "g3-m05-l02"],
+  "checks": [
+    {
+      "id": "g4-m03-l05-c1",
+      "prompt": "Say: 'Round 28,513 to the nearest thousand. Round 6,481 to the nearest thousand. Tell me the two thousands each one is between.'",
+      "lookFor": "28,513 is between 28,000 and 29,000 and rounds to 29,000, because it is past 28,500. 6,481 is between 6,000 and 7,000 and rounds to 6,000, because it is before 6,500.",
+      "ifNotYet": "Draw a number line from the lower thousand to the higher one, mark the halfway point, and place the number with a sticky note before rounding. Do two a day for a week, then ask again.",
+      "standards": ["4.NBT.A.3"],
+      "milestone": "All checks right on one day, each with the two numbers it sits between."
+    },
+    {
+      "id": "g4-m03-l05-c2",
+      "prompt": "Say: 'A stadium holds 54,926 people. Round that to the nearest ten thousand, and then to the nearest thousand.'",
+      "lookFor": "50,000 to the nearest ten thousand, because 54,926 is before 55,000. 55,000 to the nearest thousand, because 54,926 is past 54,500.",
+      "ifNotYet": "Make two number lines, 50,000 to 60,000 and 54,000 to 55,000, and place the number on each. Play Round It, Win It from this unit's activities for a week, then ask again.",
+      "standards": ["4.NBT.A.3"],
+      "milestone": "All checks right on one day, each with the two numbers it sits between."
+    },
+    {
+      "id": "g4-m03-l05-c3",
+      "prompt": "Say: 'Round 65,000 to the nearest ten thousand. Why?'",
+      "lookFor": "70,000. 65,000 is exactly halfway between 60,000 and 70,000, and a number exactly halfway rounds up.",
+      "ifNotYet": "Practice a few exactly-halfway numbers (4,500; 25,000; 7,500) on a number line, saying the rule each time. Then ask again on a new day.",
+      "standards": ["4.NBT.A.3"],
+      "milestone": "All checks right on one day, each with the two numbers it sits between."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m03-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Round to the nearest thousand and ten thousand",
+        "instructions_parent": "Under each number line, your child writes the two numbers the dot sits between and the halfway number, then writes the rounded number in the box.",
+        "items": [
+          {"type": "problem", "text": "The town library has 3,280 picture books. Round 3,280 to the nearest thousand.", "answer": "box", "box_width": 1.6, "visual": {"kind": "number-line", "from": 3000, "to": 4000, "step": 500.0, "labels": "none", "marks": [3280]}},
+          {"type": "problem", "text": "Round 6,500 to the nearest thousand.", "answer": "box", "box_width": 1.6, "visual": {"kind": "number-line", "from": 6000, "to": 7000, "step": 500.0, "labels": "none", "marks": [6500]}},
+          {"type": "problem", "text": "A marathon had 18,712 runners. Round 18,712 to the nearest thousand.", "answer": "box", "box_width": 1.6, "visual": {"kind": "number-line", "from": 18000, "to": 19000, "step": 500.0, "labels": "none", "marks": [18712]}},
+          {"type": "problem", "text": "Round 40,499 to the nearest thousand.", "answer": "box", "box_width": 1.6, "visual": {"kind": "number-line", "from": 40000, "to": 41000, "step": 500.0, "labels": "none", "marks": [40499]}},
+          {"type": "problem", "text": "Chiara's cooking video has 99,600 views. Round 99,600 to the nearest thousand.", "answer": "box", "box_width": 1.6, "visual": {"kind": "number-line", "from": 99000, "to": 100000, "step": 500.0, "labels": "none", "marks": [99600]}},
+          {"type": "problem", "text": "Round 52,000 to the nearest ten thousand.", "answer": "box", "box_width": 1.6, "visual": {"kind": "number-line", "from": 50000, "to": 60000, "step": 5000.0, "labels": "none", "marks": [52000]}},
+          {"type": "problem", "text": "A stadium holds 86,390 fans. Round 86,390 to the nearest ten thousand.", "answer": "box", "box_width": 1.6, "visual": {"kind": "number-line", "from": 80000, "to": 90000, "step": 5000.0, "labels": "none", "marks": [86390]}},
+          {"type": "problem", "text": "Round 235,000 to the nearest ten thousand.", "answer": "box", "box_width": 1.6, "visual": {"kind": "number-line", "from": 230000, "to": 240000, "step": 5000.0, "labels": "none", "marks": [235000]}},
+          {"type": "problem", "text": "Round 304,998 to the nearest ten thousand.", "answer": "box", "box_width": 1.6, "visual": {"kind": "number-line", "from": 300000, "to": 310000, "step": 5000.0, "labels": "none", "marks": [304998]}},
+          {"type": "problem", "text": "Kalani rounded 74,500 to the nearest ten thousand and got 80,000, because \"74,500 rounds to 75,000 first\". Is Kalani right? Fix it.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To round 4,670 to the nearest thousand, find the two thousands it sits between. Halfway between 4,000 and 5,000 is 4,500.", "show": [{"text": "4,000"}, {"text": "4,500"}, {"text": "5,000"}]},
+      {
+        "type": "number-line",
+        "say": "Which number is halfway between 4000 and 5000?",
+        "from": 4000,
+        "to": 5000,
+        "step": 100,
+        "missing": [4500],
+        "options": [4400, 4500, 4600],
+        "hints": [
+          "Count the jumps of 100 from 4000 to 5000. How many jumps are there?",
+          "Halfway is the same number of jumps from each end. Take 5 jumps of 100 from 4000."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Round 4,670 to the nearest thousand.",
+        "options": [{"text": "4,000"}, {"text": "5,000"}, {"text": "4,700"}],
+        "answer": 1,
+        "hints": [
+          "4,670 is between 4,000 and the next thousand. Is it past the halfway point?",
+          "The halfway point is 4,500. Which thousand is 4,670 closer to?"
+        ],
+        "praise": "4,670 is past 4,500, so it rounds up."
+      },
+      {
+        "type": "choose",
+        "say": "Round 23,481 to the nearest thousand.",
+        "options": [{"text": "24,000"}, {"text": "20,000"}, {"text": "23,000"}],
+        "answer": 2,
+        "hints": [
+          "Which two thousands is 23,481 between?",
+          "Halfway between them is 23,500. Is 23,481 before it or past it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Round 67,512 to the nearest ten thousand.",
+        "options": [{"text": "70,000"}, {"text": "60,000"}, {"text": "68,000"}],
+        "answer": 0,
+        "hints": [
+          "Ten thousands go 10,000, 20,000, 30,000 and on. Which two is 67,512 between?",
+          "Halfway between 60,000 and 70,000 is 65,000. Is 67,512 before it or past it?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Round each number to the nearest ten thousand. Put it in the right box.",
+        "bins": [{"text": "Rounds to 30,000"}, {"text": "Rounds to 40,000"}],
+        "items": [
+          {"text": "34,999", "bin": 0},
+          {"text": "35,000", "bin": 1},
+          {"text": "26,400", "bin": 0},
+          {"text": "38,210", "bin": 1},
+          {"text": "31,750", "bin": 0},
+          {"text": "44,999", "bin": 1}
+        ],
+        "hints": [
+          "For each number, find the two ten thousands it sits between.",
+          "The halfway point between 30,000 and 40,000 is 35,000. Numbers from 35,000 up to 44,999 round to 40,000."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Round 9,602 to the nearest thousand.",
+        "options": [{"text": "9,000"}, {"text": "10,000"}, {"text": "9,600"}],
+        "answer": 1,
+        "hints": [
+          "9,602 is between 9,000 and the next thousand. What comes after 9 thousands?",
+          "Halfway is 9,500. Is 9,602 before it or past it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A rounding app says 145,300 rounded to the nearest ten thousand is 140,000. Apps can be wrong, so check. Is the app right?",
+        "options": [{"text": "No, it rounds to 150,000"}, {"text": "Yes, the app is right"}],
+        "answer": 0,
+        "hints": [
+          "Which two ten thousands is 145,300 between?",
+          "Halfway between 140,000 and 150,000 is 145,000. Is 145,300 before it or past it?"
+        ],
+        "praise": "You checked the app and caught its mistake."
+      },
+      {
+        "type": "done",
+        "say": "You rounded to the nearest thousand and ten thousand.",
+        "offscreen": "Find a big number today, such as the miles on a car or the price of a big item, and round it to the nearest thousand with your grown-up."
+      }
+    ]
+  }
+}

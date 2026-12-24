@@ -1,0 +1,325 @@
+{
+  "id": "g6-s04-l03",
+  "order": 3,
+  "title": "Keep the heat in",
+  "strand": "science",
+  "domain": "Science",
+  "standards": [
+    "MS-PS3-3",
+    "MS-ETS1-1"
+  ],
+  "objective": "Your child writes a precise design brief, with goals, limits and effects on people and nature. They design, build and test a sleeve that slows heat leaving a warm drink, using what they know about conduction, convection and radiation.",
+  "objectiveChild": "I can write a clear design brief, then build and test something that slows heat down.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "3 matching mugs or glass jars",
+    "A kitchen thermometer and a timer",
+    "Warm tap water and a measuring cup",
+    "A wool sock, newspaper and cotton balls",
+    "Foil, bubble wrap and cardboard",
+    "Tape and rubber bands",
+    "2 ice cubes and 2 plates",
+    "Pennies for the auction"
+  ],
+  "vocabulary": [
+    {
+      "word": "conduction",
+      "meaning": "Heat passing by touch, from particle to particle."
+    },
+    {
+      "word": "convection",
+      "meaning": "Heat carried by moving air or liquid."
+    },
+    {
+      "word": "radiation",
+      "meaning": "Heat that travels as light, even through empty space."
+    },
+    {
+      "word": "insulator",
+      "meaning": "A material that slows heat down."
+    },
+    {
+      "word": "criteria",
+      "meaning": "What a design has to do, best said with a number."
+    },
+    {
+      "word": "vacuum",
+      "meaning": "A space with almost nothing in it, not even air."
+    }
+  ],
+  "prerequisites": [
+    "g6-s02-l04",
+    "g6-s01-l02"
+  ],
+  "checks": [
+    {
+      "id": "g6-s04-l03-c1",
+      "prompt": "Say: 'Here is a paper cup of hot soup. Improve it. Show me which way heat gets out, and what each thing you add does about it.'",
+      "lookFor": "A lid for moving air and steam, a layer that traps air for the sides, and something under the base. Names at least two of the three ways that heat travels.",
+      "ifNotYet": "Hold a warm mug and find the heat with your hand at the side, top and base. Block one at a time, and check with the thermometer.",
+      "standards": [
+        "MS-PS3-3"
+      ],
+      "milestone": "Writes a testable design brief, then builds and tests a device that slows heat."
+    },
+    {
+      "id": "g6-s04-l03-c2",
+      "prompt": "Say: 'The town wants a good bus shelter for winter. Turn that into a proper brief for me.'",
+      "lookFor": "Criteria with numbers, such as 5 degrees warmer than outside and room for 8 people; limits such as cost or space; and an effect on people or nature.",
+      "ifNotYet": "Take a wish that someone in the family has and turn it into one criterion, one limit and one effect. Do one a day for a week.",
+      "standards": [
+        "MS-ETS1-1"
+      ],
+      "milestone": "Writes a testable design brief, then builds and tests a device that slows heat."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g6-s04-l03.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Keep the heat in",
+        "instructions_parent": "For 6 and 7, there are many good answers. Look for numbers that could be checked, and for a reason beside each part of the drawing.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "Name the three ways that heat travels, with an example of each.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "What do wool, foam and feathers have in common that makes them good insulators?",
+            "answer": "lines",
+            "lines": 1
+          },
+          {
+            "type": "problem",
+            "text": "Bea wraps a cold can of juice in a wool sock and says that it will stay cold longer. Her brother says that the wool will warm it up. Who is right? Why?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Three mugs start at 48 °C. The table shows them after 15 minutes. How much did each one lose? What did the lid do?",
+            "answer": "lines",
+            "lines": 3,
+            "visual": {
+              "kind": "table",
+              "rows": [
+                [
+                  "Mug",
+                  "After 15 minutes"
+                ],
+                [
+                  "Bare",
+                  "37 °C"
+                ],
+                [
+                  "Sleeve",
+                  "41 °C"
+                ],
+                [
+                  "Sleeve and lid",
+                  "44 °C"
+                ]
+              ]
+            }
+          },
+          {
+            "type": "problem",
+            "text": "The brief says, \"Lose no more than 5 °C in 15 minutes, and cost less than $1.\" The sleeve with a lid costs $1.40. Does it meet the brief? What could they do?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Write a brief for a box that delivers ice cream by bicycle: two criteria with numbers, two limits and one effect on people or nature.",
+            "answer": "lines",
+            "lines": 5
+          },
+          {
+            "type": "problem",
+            "text": "Draw a design for that box, and label the road that each part blocks.",
+            "answer": "space",
+            "space": 2.2
+          },
+          {
+            "type": "problem",
+            "text": "A vacuum flask keeps drinks hot for hours, but it's heavy, costs $25 and lasts for years. A foam cup costs 5 cents and is used once. When would each be the better choice? Give reasons for both.",
+            "answer": "lines",
+            "lines": 4
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Heat moves from warmer to cooler in three ways.",
+        "show": [
+          {
+            "text": "conduction"
+          },
+          {
+            "text": "convection"
+          },
+          {
+            "text": "radiation"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You wrap an ice cube in a wool mitten. What happens?",
+        "options": [
+          {
+            "text": "It melts faster"
+          },
+          {
+            "text": "It melts more slowly"
+          },
+          {
+            "text": "The wool freezes"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Does wool make heat, or slow it down?",
+          "It slows the heat that is getting in."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which way is the heat traveling?",
+        "bins": [
+          {
+            "text": "By touch"
+          },
+          {
+            "text": "Moving air or water"
+          },
+          {
+            "text": "As light"
+          }
+        ],
+        "items": [
+          {
+            "text": "a spoon getting hot in soup",
+            "bin": 0
+          },
+          {
+            "text": "warm air rising from a heater",
+            "bin": 1
+          },
+          {
+            "text": "the sun warming your face",
+            "bin": 2
+          },
+          {
+            "text": "a hot pan warming your hand from the side",
+            "bin": 2
+          },
+          {
+            "text": "bare feet on cold tile",
+            "bin": 0
+          }
+        ],
+        "hints": [
+          "Are the two things touching?",
+          "If it can cross empty space, it is radiation."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why are feathers, foam and wool good insulators?",
+        "options": [
+          {
+            "text": "They trap still air"
+          },
+          {
+            "text": "They are warm"
+          },
+          {
+            "text": "They are soft"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "What is in all those tiny gaps?",
+          "Still air passes heat along slowly."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is a goal you can test?",
+        "options": [
+          {
+            "text": "Keeps soup nice and hot"
+          },
+          {
+            "text": "Is the best lunch box"
+          },
+          {
+            "text": "Keeps soup above 50 °C for 2 hours"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Which one has numbers?",
+          "Two people could check it and agree."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A vacuum flask has almost nothing between its two walls. Which ways does that stop?",
+        "options": [
+          {
+            "text": "Conduction and convection"
+          },
+          {
+            "text": "Only radiation"
+          },
+          {
+            "text": "None of them"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Which ways need particles?",
+          "Touch and moving air both need stuff. The shiny coat deals with radiation."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A sleeve works well but costs twice the limit. What's the best next step?",
+        "options": [
+          {
+            "text": "Pretend that it met the brief"
+          },
+          {
+            "text": "Look for a cheaper material and test again"
+          },
+          {
+            "text": "Give up"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Did it meet every line of the brief?",
+          "Change one thing and test it again."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You can slow down heat!",
+        "offscreen": "Find one thing at home that keeps heat in or out. Which way does it block?"
+      }
+    ]
+  }
+}

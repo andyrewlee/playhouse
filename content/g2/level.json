@@ -1,0 +1,997 @@
+{
+  "id": "g2",
+  "name": "Grade 2",
+  "ages": "7 to 8",
+  "summary": "Every Common Core Grade 2 math and English language arts standard: place value to 1,000, adding and subtracting within 1,000, measuring, time and money, vowel teams and longer words, and writing paragraphs. Science and history: materials, habitats, land and water, local government, the first peoples of North America, people who changed things, and trade.",
+  "guide": [
+    "README.md",
+    {
+      "heading": "Scope and sequence",
+      "file": "scope-and-sequence.md",
+      "nest": true
+    },
+    {
+      "heading": "Readiness check",
+      "file": "readiness-check.md",
+      "nest": true
+    },
+    { "heading": "When reading is slow to come", "file": "when-reading-is-slow.md", "nest": true },
+    { "heading": "Handwriting and typing", "file": "handwriting-and-typing.md", "nest": true }
+  ],
+  "readiness": [
+    {
+      "id": "g2-ready-01",
+      "prompt": "'Answer as fast as you can: 8 + 7, 14 - 6, 9 + 4, 17 - 8, 6 + 7, 11 - 5, 7 + 9, 13 - 4.'",
+      "lookFor": "15, 8, 13, 9, 13, 6, 16, 9, each in about 3 seconds, without counting on fingers one at a time. By the end of Grade 2, every sum of two one-digit numbers should be known by heart.",
+      "ifNotYet": "Go back to Grade 2 unit M01, lessons 1 and 3 (Doubles, near doubles and make a ten; Know your facts by heart). Play a fact game for 5 minutes a day, such as flipping two cards and saying the sum, and put the facts your child still counts on a short list to practice. Check these facts again in 2 weeks.",
+      "standards": [
+        "2.OA.B.2"
+      ]
+    },
+    {
+      "id": "g2-ready-02",
+      "prompt": "'What is 15 - 7? Tell me how you figured it out in your head.'",
+      "lookFor": "8. A strong answer uses a fact your child knows: 7 + 8 = 15, so 15 - 7 = 8, or 15 - 5 is 10 and 2 more makes 8. Write down which way your child used.",
+      "ifNotYet": "Go back to unit M01, lesson 2 (Subtract in your head). Say a subtraction and ask 'What addition fact helps?' Do 5 a day, 3 or 4 days a week.",
+      "standards": [
+        "2.OA.B.2"
+      ]
+    },
+    {
+      "id": "g2-ready-03",
+      "prompt": "Put out 13 counters. 'Is this an odd or an even number? Show me how you know.' Then put out 16 counters and ask the same. Then: 'Write 16 as a double.'",
+      "lookFor": "13 is odd: in pairs, one counter has no partner. 16 is even: every counter has a partner (or counting by 2s lands on 16). 16 = 8 + 8.",
+      "ifNotYet": "Go back to unit M02, lessons 1 and 3 (Odd and even with pairs; Even numbers are doubles). Pair up socks, shoes or blocks, and ask 'Does every one have a partner?' Then write the even numbers as doubles.",
+      "standards": [
+        "2.OA.C.3"
+      ]
+    },
+    {
+      "id": "g2-ready-04",
+      "prompt": "Draw 3 rows of 5 dots, lined up in columns. 'How many dots are there? Write an addition sentence that matches.'",
+      "lookFor": "15. 5 + 5 + 5 = 15 (adding the rows) or 3 + 3 + 3 + 3 + 3 = 15 (adding the columns).",
+      "ifNotYet": "Go back to unit M02, lessons 4 and 5 (Arrays: add the rows; Add by rows or by columns). Find arrays at home (egg cartons, muffin pans, windows) and write an addition sentence for each one.",
+      "standards": [
+        "2.OA.C.4"
+      ]
+    },
+    {
+      "id": "g2-ready-05",
+      "prompt": "'Some birds sat on a fence. 18 more birds came. Now there are 45 birds. How many birds were on the fence at first? Write a number sentence with a box for the number you don't know, then solve it.'",
+      "lookFor": "27. The number sentence is something like ☐ + 18 = 45 or 45 - 18 = ☐. A quick drawing (a bar or tens and ones) is a good sign.",
+      "ifNotYet": "Go back to unit M01, lesson 4 (Story problems with the unknown anywhere). Act out one story a day with counters, and draw a bar with a box for the missing part before solving.",
+      "standards": [
+        "2.OA.A.1"
+      ]
+    },
+    {
+      "id": "g2-ready-06",
+      "prompt": "'Mia read 34 pages. Leo read 52 pages. How many fewer pages did Mia read than Leo?'",
+      "lookFor": "18. Watch for subtracting (52 - 34) or counting up from 34 to 52, and not adding the two numbers.",
+      "ifNotYet": "Go back to unit M01, lesson 5 (How many more, how many fewer). Line up two rows of blocks and ask 'How many more?' and 'How many fewer?' about the same two rows.",
+      "standards": [
+        "2.OA.A.1"
+      ]
+    },
+    {
+      "id": "g2-ready-07",
+      "prompt": "'A class had 26 crayons. They got a box of 24 more crayons. Then they lost 15. How many crayons do they have now?'",
+      "lookFor": "35: 26 + 24 = 50, then 50 - 15 = 35. Your child may write two number sentences or one with a box for the answer.",
+      "ifNotYet": "Go back to unit M01, lesson 6 (Two-step story problems). Solve the first step, say what it tells you, then solve the second. Write one two-step story together each week.",
+      "standards": [
+        "2.OA.A.1"
+      ]
+    },
+    {
+      "id": "g2-ready-08",
+      "prompt": "Write 347. 'What does the 3 stand for? The 4? The 7?' Then: 'How many tens make one hundred?' Then write 600: 'How many hundreds, tens and ones are in 600?'",
+      "lookFor": "3 hundreds (300), 4 tens (40) and 7 ones. Ten tens make one hundred. 600 is 6 hundreds, 0 tens and 0 ones.",
+      "ifNotYet": "Go back to unit M03, lessons 1 and 2 (Hundreds, tens and ones; Hundreds from 100 to 900). Bundle 100 craft sticks into tens and then a hundred, and build numbers from bundles and single sticks.",
+      "standards": [
+        "2.NBT.A.1.a",
+        "2.NBT.A.1.b"
+      ]
+    },
+    {
+      "id": "g2-ready-09",
+      "prompt": "'Count from 596 to 612.' Then: 'Skip-count by 5s from 35 to 80. By 10s from 230 to 320. By 100s from 100 to 1,000.'",
+      "lookFor": "596, 597, 598, 599, 600, 601 and on to 612 with no slip at 600. 35, 40, 45 and on to 80. 230, 240 and on to 320. 100, 200 and on to 1,000.",
+      "ifNotYet": "Go back to unit M03, lesson 3 (Count and skip-count to 1,000). Count across a hundred (from 395 to 410, from 795 to 810) while you walk or tidy up, and skip-count by 5s, 10s and 100s from different starting numbers.",
+      "standards": [
+        "2.NBT.A.2"
+      ]
+    },
+    {
+      "id": "g2-ready-10",
+      "prompt": "'Write the numbers I say: 408, 760, 915.' Then write 523: 'Write this number in words, and in expanded form.' Then: 'What number is 700 + 4?'",
+      "lookFor": "408, 760 and 915, with the zeros in the right places. Five hundred twenty-three, and 500 + 20 + 3. 700 + 4 is 704.",
+      "ifNotYet": "Go back to unit M03, lessons 4 and 5 (Read and write numbers to 1,000; Expanded form). Use place value cards or a three-column chart (hundreds, tens, ones) and write one number three ways each day.",
+      "standards": [
+        "2.NBT.A.3"
+      ]
+    },
+    {
+      "id": "g2-ready-11",
+      "prompt": "Write: 452 __ 425, 381 __ 418, 690 __ 609, 709 __ 709. 'Write >, < or = in each blank. How do you know?'",
+      "lookFor": "452 > 425, 381 < 418, 690 > 609, 709 = 709. A strong answer compares the hundreds first, then the tens when the hundreds are the same.",
+      "ifNotYet": "Go back to unit M03, lesson 6 (Compare three-digit numbers). Build both numbers with hundreds, tens and ones, then compare place by place, starting with the hundreds.",
+      "standards": [
+        "2.NBT.A.4"
+      ]
+    },
+    {
+      "id": "g2-ready-12",
+      "prompt": "'Add these and show me how: 47 + 36, and 58 + 27.'",
+      "lookFor": "83 and 85, with a new ten made from the ones (7 + 6 = 13, so 1 more ten). Any place value way is fine: tens and ones, a drawing, or a written method.",
+      "ifNotYet": "Go back to unit M04, lessons 1 and 2 (Add tens and ones; Make a new ten when you add). Use tens and ones blocks or a drawing until making the new ten feels easy, then try it on paper.",
+      "standards": [
+        "2.NBT.B.5"
+      ]
+    },
+    {
+      "id": "g2-ready-13",
+      "prompt": "'Subtract and show me how: 62 - 28, and 90 - 46.' Then: 'What is 73 - 68? Can adding help?'",
+      "lookFor": "34 and 44, breaking a ten when there aren't enough ones. For 73 - 68, counting up: 68 + 2 = 70, 70 + 3 = 73, so 5.",
+      "ifNotYet": "Go back to unit M04, lessons 3 to 5 (Subtract tens and ones; Break a ten when you subtract; Use addition to subtract). Act out breaking a ten with bundled sticks, and check each subtraction by adding.",
+      "standards": [
+        "2.NBT.B.5"
+      ]
+    },
+    {
+      "id": "g2-ready-14",
+      "prompt": "'Add: 23 + 18 + 37 + 12. Tell me how you did it.'",
+      "lookFor": "90. A strong answer looks for friendly pairs first: 23 + 37 = 60 and 18 + 12 = 30, so 90.",
+      "ifNotYet": "Go back to unit M04, lessons 6 and 7 (Add three numbers in any order; Add up to four numbers). Play a store game with four prices and look for pairs that make a ten before adding.",
+      "standards": [
+        "2.NBT.B.6"
+      ]
+    },
+    {
+      "id": "g2-ready-15",
+      "prompt": "'What is 10 more than 486? 10 less than 503? 100 more than 729? 100 less than 150?' Ask your child to answer without writing.",
+      "lookFor": "496, 493, 829, 50, said without counting by ones.",
+      "ifNotYet": "Go back to unit M05, lesson 1 (Add or subtract 10 or 100 in your head). On a hundreds chart or with blocks, show that only the tens digit (or the hundreds digit) changes. Play it as a quick car game.",
+      "standards": [
+        "2.NBT.B.8"
+      ]
+    },
+    {
+      "id": "g2-ready-16",
+      "prompt": "'Add 256 + 178. Show me with a drawing of hundreds, tens and ones, or write it.'",
+      "lookFor": "434. 6 + 8 = 14 ones makes a new ten, and 5 + 7 + 1 = 13 tens makes a new hundred. The drawing or the written work should show both.",
+      "ifNotYet": "Go back to unit M05, lessons 2 and 3 (Add hundreds, tens and ones; Add and make a new ten or hundred). Draw squares for hundreds, sticks for tens and dots for ones, and trade 10 ones for a ten and 10 tens for a hundred.",
+      "standards": [
+        "2.NBT.B.7"
+      ]
+    },
+    {
+      "id": "g2-ready-17",
+      "prompt": "'Subtract 503 - 247. Show me how.'",
+      "lookFor": "256. With no tens in 503, your child breaks a hundred into 10 tens, then a ten into 10 ones (4 hundreds, 9 tens, 13 ones), or counts up from 247 (247 + 3 = 250, + 250 = 500, + 3 = 503).",
+      "ifNotYet": "Go back to unit M05, lesson 4 (Subtract and break apart a ten or hundred). Build 503 with blocks and act out the trades before writing anything.",
+      "standards": [
+        "2.NBT.B.7"
+      ]
+    },
+    {
+      "id": "g2-ready-18",
+      "prompt": "Write 38 + 45 and 40 + 43. 'Do these have the same answer? Explain why, using tens and ones.' Then: 'How could adding help you check that 503 - 247 = 256?'",
+      "lookFor": "Yes, both are 83: 2 ones moved from 45 to 38 make 40 + 43, and moving them doesn't change the total. Check by adding 256 + 247 to get back 503.",
+      "ifNotYet": "Go back to unit M05, lesson 6 (Explain why a strategy works). After each problem, ask 'Why does that work?' and help your child say it with tens and ones or a drawing.",
+      "standards": [
+        "2.NBT.B.9"
+      ]
+    },
+    {
+      "id": "g2-ready-19",
+      "prompt": "Give your child a ruler. 'Measure this book in inches.' Then: 'Which tool would you use to measure the length of a room: a ruler, a yardstick or a measuring tape? Why?'",
+      "lookFor": "Lines up the end of the book with 0, not the edge of the ruler, and reads the nearest inch. Picks a yardstick or measuring tape for the room, because a ruler is too short.",
+      "ifNotYet": "Go back to unit M06, lessons 1 and 2 (Measure with a ruler; Choose the right tool). Measure three things a day, and ask which tool fits before measuring.",
+      "standards": [
+        "2.MD.A.1"
+      ]
+    },
+    {
+      "id": "g2-ready-20",
+      "prompt": "Cut a paper strip exactly 10 inches long ahead of time. 'Measure this strip in inches. Now measure it in centimeters. Why is the number of centimeters bigger?'",
+      "lookFor": "10 inches and about 25 centimeters. Centimeters are smaller than inches, so it takes more of them to cover the same strip.",
+      "ifNotYet": "Go back to unit M06, lesson 3 (Same length, two units). Measure the same thing with big paper clips and small paper clips, then with inches and centimeters, and talk about why the numbers differ.",
+      "standards": [
+        "2.MD.A.2"
+      ]
+    },
+    {
+      "id": "g2-ready-21",
+      "prompt": "'Without measuring, about how long is a crayon in centimeters? About how tall is a door in feet? About how long is a bed in meters? About how long is a spoon in inches?'",
+      "lookFor": "Close estimates: a crayon about 8 to 10 centimeters, a door about 7 feet (6 to 8 is fine), a bed about 2 meters, a spoon about 6 inches (5 to 8 is fine).",
+      "ifNotYet": "Go back to unit M06, lesson 4 (Estimate, then measure). Find benchmarks on your body (a fingertip is about 1 centimeter, a big step is about 1 meter), estimate first, then measure and see how close you were.",
+      "standards": [
+        "2.MD.A.3"
+      ]
+    },
+    {
+      "id": "g2-ready-22",
+      "prompt": "Cut two paper strips ahead of time, one 15 centimeters and one 9 centimeters long. 'Measure both strips in centimeters. How much longer is the long one?'",
+      "lookFor": "15 centimeters and 9 centimeters, so 6 centimeters longer, said with the unit.",
+      "ifNotYet": "Go back to unit M06, lesson 5 (How much longer?). Line up two things at the same starting point and measure the extra part, then check by subtracting.",
+      "standards": [
+        "2.MD.A.4"
+      ]
+    },
+    {
+      "id": "g2-ready-23",
+      "prompt": "'A ribbon is 64 inches long. Kai cuts off 28 inches. How long is the ribbon now? Draw it, and write a number sentence.'",
+      "lookFor": "36 inches. A drawing of the ribbon with the cut part marked, and 64 - 28 = ☐ or 28 + ☐ = 64.",
+      "ifNotYet": "Go back to unit M06, lesson 6 (Length story problems). Act out length problems with string or tape, and draw a ruler or a bar before solving.",
+      "standards": [
+        "2.MD.B.5"
+      ]
+    },
+    {
+      "id": "g2-ready-24",
+      "prompt": "Draw a number line from 0 to 100, marked every 10. 'Show 35 + 20 with jumps. Now show 80 - 45.'",
+      "lookFor": "Starts at 35 and jumps 2 tens to 55. Starts at 80 and jumps back 45 (4 tens and 5 ones) to 35.",
+      "ifNotYet": "Go back to unit M06, lesson 7 (Lengths on a number line). Lay a measuring tape on the floor as a number line and hop the jumps with a toy.",
+      "standards": [
+        "2.MD.B.6"
+      ]
+    },
+    {
+      "id": "g2-ready-25",
+      "prompt": "Set a clock with hands to 4:25, then to 8:50. 'What time is it? Write it the way a digital clock shows it.' Then: 'We eat breakfast at 7:15. Is that a.m. or p.m.? What about bedtime at 8:30?'",
+      "lookFor": "4:25 and 8:50, counting the minutes by 5s. Breakfast is 7:15 a.m., bedtime is 8:30 p.m.",
+      "ifNotYet": "Go back to unit M07, lessons 1 and 2 (Tell time to five minutes; a.m. and p.m.). Ask the time a few times a day, counting the minute hand by 5s, and say a.m. or p.m. with it.",
+      "standards": [
+        "2.MD.C.7"
+      ]
+    },
+    {
+      "id": "g2-ready-26",
+      "prompt": "Put out 2 quarters, 1 dime, 3 nickels and 4 pennies. 'How much money is this? Write it with the right symbol.' Then: 'You have two $5 bills and three $1 bills. How many dollars?' Then: 'A toy costs 65¢. You pay with 3 quarters. How much change do you get?'",
+      "lookFor": "79¢ (50, 60, 65, 70, 75, 76, 77, 78, 79). $13. 10¢ in change.",
+      "ifNotYet": "Go back to unit M07, lessons 3 and 4 (Count coins; Money story problems). Play store with real coins: sort them biggest first, count on, and make change for small prices.",
+      "standards": [
+        "2.MD.C.8"
+      ]
+    },
+    {
+      "id": "g2-ready-27",
+      "prompt": "Cut six paper strips ahead of time: 3, 4, 4, 5, 5 and 5 inches long. 'Measure each strip to the nearest inch. Then make a line plot of the lengths.'",
+      "lookFor": "A number line marked 3, 4 and 5 inches with one X over 3, two over 4 and three over 5. Bonus: 'Most strips are 5 inches long.'",
+      "ifNotYet": "Go back to unit M07, lesson 5 (Measure and make a line plot). Measure the family's shoes or pencils, then put an X for each one on a line plot together.",
+      "standards": [
+        "2.MD.D.9"
+      ]
+    },
+    {
+      "id": "g2-ready-28",
+      "prompt": "'Our family voted for a fruit: apple 6, banana 3, grape 8, pear 4. Make a bar graph.' Then: 'How many more people chose grape than banana? How many votes in all?'",
+      "lookFor": "A bar graph with four labeled bars, a title and a scale counting by 1s. 5 more. 21 votes.",
+      "ifNotYet": "Go back to unit M07, lessons 6 and 7 (Draw picture graphs and bar graphs; Solve problems with a bar graph). Take a small survey (favorite snack, color of cars going by) and make a graph of it each week.",
+      "standards": [
+        "2.MD.D.10"
+      ]
+    },
+    {
+      "id": "g2-ready-29",
+      "prompt": "'Draw a shape with 5 sides and 5 angles. What is it called? Now draw a hexagon, and a quadrilateral that is not a square.' Then: 'How many faces does a cube have, and what shape are they?'",
+      "lookFor": "A pentagon. A hexagon with 6 sides. Any 4-sided shape that isn't a square. A cube has 6 faces, all squares of the same size.",
+      "ifNotYet": "Go back to unit M08, lessons 1 to 3 (Sides and angles name a shape; Draw shapes from clues; Cubes and their faces). Give shape clues ('4 sides, only 2 of them the same length') for your child to draw, and count the faces of a box or a die.",
+      "standards": [
+        "2.G.A.1"
+      ]
+    },
+    {
+      "id": "g2-ready-30",
+      "prompt": "Draw a rectangle. 'Split this rectangle into 3 rows and 4 columns of same-size squares. How many squares are there?'",
+      "lookFor": "12 squares in 3 equal rows of 4, all about the same size, with no gaps.",
+      "ifNotYet": "Go back to unit M08, lesson 4 (Rows and columns of squares). Cover a rectangle with square sticky notes or crackers, then draw it.",
+      "standards": [
+        "2.G.A.2"
+      ]
+    },
+    {
+      "id": "g2-ready-31",
+      "prompt": "Give your child a paper circle and 2 same-size paper rectangles. 'Fold the circle into 2 equal shares. What is each share called? Now show thirds and fourths by drawing.' Then: 'Cut one rectangle into fourths that are long strips, and the other into fourths that are small rectangles. Are the fourths the same size?'",
+      "lookFor": "Halves, thirds and fourths, with the whole as 2 halves, 3 thirds or 4 fourths. Yes: each piece is one fourth of the same whole, even though the shapes are different.",
+      "ifNotYet": "Go back to unit M08, lessons 5 and 6 (Halves, thirds and fourths; Equal shares can look different). Cut toast, pancakes or paper into equal shares two different ways and lay the pieces on top of each other.",
+      "standards": [
+        "2.G.A.3"
+      ]
+    },
+    {
+      "id": "g2-ready-32",
+      "prompt": "'Which is greater: 100 more than 358, or 10 less than 470? Write the two numbers with >, < or = between them.'",
+      "lookFor": "458 < 460 (or 460 > 458), so 10 less than 470 is greater.",
+      "ifNotYet": "If finding 10 or 100 more or less was hard, go back to unit M05, lesson 1; if comparing was, go back to unit M03, lesson 6. Play it as a game: one of you names a number and a change, the other works it out, and you compare.",
+      "standards": [
+        "2.NBT.B.8",
+        "2.NBT.A.4"
+      ]
+    },
+    {
+      "id": "g2-ready-33",
+      "prompt": "Put out 3 quarters and 2 dimes. 'A snack costs 68¢. If you buy it with this money, how much is left?'",
+      "lookFor": "95¢ in all, and 95 - 68 = 27¢ left.",
+      "ifNotYet": "If counting the coins was hard, go back to unit M07, lesson 3; if the subtracting was, go back to unit M04, lesson 4. Play store with prices under a dollar and real coins.",
+      "standards": [
+        "2.MD.C.8",
+        "2.NBT.B.5"
+      ]
+    },
+    {
+      "id": "g2-ready-34",
+      "prompt": "Draw a bar graph titled Bikes at the Park: red 7, blue 12, green 5, black 9. 'How many bikes are there in all? How many more blue and green bikes are there together than black bikes?'",
+      "lookFor": "33 bikes. 12 + 5 = 17, and 17 - 9 = 8 more.",
+      "ifNotYet": "Go back to unit M07, lesson 7 (Solve problems with a bar graph) and unit M01, lesson 6 (Two-step story problems). Ask one two-step question about each graph you make together.",
+      "standards": [
+        "2.MD.D.10",
+        "2.OA.A.1"
+      ]
+    },
+    {
+      "id": "g2-ready-35",
+      "prompt": "Draw a rectangle. 'Split it into 4 rows and 5 columns of same-size squares. How many squares? Write an addition sentence with equal numbers that matches.'",
+      "lookFor": "20 squares, and 5 + 5 + 5 + 5 = 20 (or 4 + 4 + 4 + 4 + 4 = 20).",
+      "ifNotYet": "Go back to unit M08, lesson 4 for splitting the rectangle and unit M02, lesson 4 for adding the rows. Draw rectangles on grid paper and write the addition for each.",
+      "standards": [
+        "2.OA.C.4",
+        "2.G.A.2"
+      ]
+    },
+    {
+      "id": "g2-ready-36",
+      "prompt": "Set a clock with hands to 7:35. 'Count by 5s around the clock to tell me the time.'",
+      "lookFor": "Says 5, 10, 15, 20, 25, 30, 35 as the finger moves from the 1 to the 7, and then 7:35.",
+      "ifNotYet": "Go back to unit M07, lesson 1 (Tell time to five minutes) and unit M03, lesson 3 (Count and skip-count to 1,000). Skip-count by 5s around a paper plate clock until it is quick.",
+      "standards": [
+        "2.MD.C.7",
+        "2.NBT.A.2"
+      ]
+    },
+    {
+      "id": "g2-ready-37",
+      "prompt": "Write: cap, cape, kit, kite, hop, hope, cub, cube, met, meet, cot, coat. 'Read these words to me. Is the vowel sound long or short?'",
+      "lookFor": "Reads each word right. Short, long, short, long, short, long, short, long, short, long, short, long.",
+      "ifNotYet": "Go back to Grade 2 unit F01, lesson 1 (Long or short? Reading one-syllable words). Write word pairs like hop and hope on cards, read them, and sort them into long and short piles.",
+      "standards": [
+        "RF.2.3.a"
+      ]
+    },
+    {
+      "id": "g2-ready-38",
+      "prompt": "Write: light, tie, grow, toe, glue, chew, paint, sleep, coat. 'Read these words to me.'",
+      "lookFor": "Reads each word right: the vowel team says the long sound (igh and ie as in light and tie, ow and oe as in grow and toe, ue and ew as in glue and chew).",
+      "ifNotYet": "Go back to unit F01, lesson 2 (More long vowel teams: igh, ie, ow, oe, ue and ew). Make a vowel team chart on the fridge and hunt for words with each team in books.",
+      "standards": [
+        "RF.2.3.b"
+      ]
+    },
+    {
+      "id": "g2-ready-39",
+      "prompt": "Write: moon, book, haul, saw, cloud, cow, coin, toy. 'Read these words to me.'",
+      "lookFor": "Reads each word right: oo as in moon and as in book, au and aw as in haul and saw, ou and ow as in cloud and cow, oi and oy as in coin and toy.",
+      "ifNotYet": "Go back to unit F01, lessons 3 and 4 (The two sounds of oo, and au and aw; Vowel teams ou, ow, oi and oy). Sort word cards by the vowel sound they make, not just by the letters.",
+      "standards": [
+        "RF.2.3.b"
+      ]
+    },
+    {
+      "id": "g2-ready-40",
+      "prompt": "Write: raincoat, seaweed, explain, delight, robot, music, tiger, pony. 'Read these words to me.'",
+      "lookFor": "Reads each word right, breaking it into syllables (rain-coat, ro-bot) and saying the long vowel.",
+      "ifNotYet": "Go back to unit F01, lessons 5 and 6 (Two-syllable words with long vowels; Open syllables in two-syllable words). Clap the syllables, draw a line between them, read each part, then the whole word.",
+      "standards": [
+        "RF.2.3.c"
+      ]
+    },
+    {
+      "id": "g2-ready-41",
+      "prompt": "Write: unlock, repaint, dislike, misplace, preheat, hopeful, careless, slowly, teacher. 'Read these words to me.'",
+      "lookFor": "Reads each word right, seeing the prefix or suffix as one chunk and the base word inside it.",
+      "ifNotYet": "Go back to unit F02, lessons 1 to 3 (Prefixes un- and re-; Prefixes dis-, mis- and pre-; Suffixes -ful, -less, -ly and -er). Cover the prefix or suffix with a finger, read the base word, then read the whole word.",
+      "standards": [
+        "RF.2.3.d"
+      ]
+    },
+    {
+      "id": "g2-ready-42",
+      "prompt": "Write: hoping, biggest, happily, cried, stopped. 'Read these words to me. What is the base word in each one?'",
+      "lookFor": "Reads hoping (not hopping), biggest, happily, cried and stopped, and names hope, big, happy, cry and stop.",
+      "ifNotYet": "Go back to unit F02, lesson 4 (When the base word changes). Build words with letter cards: show how the e drops, the y changes to i or the last letter doubles.",
+      "standards": [
+        "RF.2.3.d"
+      ]
+    },
+    {
+      "id": "g2-ready-43",
+      "prompt": "Write: city, cup, giant, goat, head, bead, sky, baby. 'Read these words to me.'",
+      "lookFor": "Reads each word right: c says /s/ in city and /k/ in cup, g says /j/ in giant and /g/ in goat, ea says short e in head and long e in bead, y says long i in sky and long e in baby.",
+      "ifNotYet": "Go back to unit F02, lesson 5 (Letters with two sounds: c, g, ea and y). When a word doesn't sound right, try the letter's other sound and see which one makes a real word.",
+      "standards": [
+        "RF.2.3.e"
+      ]
+    },
+    {
+      "id": "g2-ready-44",
+      "prompt": "Write: because, been, both, buy, does, many, pull, their, would, write, again, laugh. 'Read these words as fast as you can.'",
+      "lookFor": "Reads each word right, in about 3 seconds or less, without sounding it out.",
+      "ifNotYet": "Go back to unit F02, lesson 6 (Tricky words for second grade). Put 5 tricky words on cards, read them each day, and swap a word out once it is quick for 3 days in a row.",
+      "standards": [
+        "RF.2.3.f"
+      ]
+    },
+    {
+      "id": "g2-ready-45",
+      "prompt": "Give your child The Wobbly Bike (in the readiness check guide). 'Read this story to yourself. Then tell me what Nia's problem was and how it was solved.'",
+      "lookFor": "Reads it alone and says Nia kept falling off her new bike and wanted to quit, and her brother helped her practice one step at a time until she could ride.",
+      "ifNotYet": "Go back to unit F03, lesson 1 (Reading with a purpose). Before each read, give your child a question to read for, and talk about the answer afterward.",
+      "standards": [
+        "RF.2.4.a"
+      ]
+    },
+    {
+      "id": "g2-ready-46",
+      "prompt": "'Now read the story out loud to me, the way a storyteller would.' Keep count of the words your child misses.",
+      "lookFor": "No more than 12 words missed out of about 240 (about 95 in 100 right), in phrases at a smooth, talking pace (around 100 words a minute is typical at the end of 2nd grade), with a voice that changes for the talking and the exclamation marks.",
+      "ifNotYet": "Go back to unit F03, lessons 2, 3 and 5 (Reading in phrases; Reading with expression; Read it again). Reread one short text 3 times over a week, timing a minute, and chart how it gets smoother.",
+      "standards": [
+        "RF.2.4.b"
+      ]
+    },
+    {
+      "id": "g2-ready-47",
+      "prompt": "While your child reads, if a word comes out that doesn't make sense (like brave for brakes), wait. If your child reads every word right, write: Nia rubbed her knee and sat in the grass. Read it aloud as 'Nia rubbed her knee and sat in the glass' and ask: 'Did that make sense? Read it yourself and fix it.'",
+      "lookFor": "Stops, rereads and fixes the word without being asked (or as soon as you ask 'Did that make sense?'), and says how the rest of the sentence helped.",
+      "ifNotYet": "Go back to unit F03, lessons 4 and 6 (Catch it and fix it; Use the clues and reread). Make a game of it: read aloud with a silly mistake on purpose and your child catches it.",
+      "standards": [
+        "RF.2.4.c"
+      ]
+    },
+    {
+      "id": "g2-ready-48",
+      "prompt": "'In The Wobbly Bike, who helped Nia? Where did they go to practice, and when? Why did Nia want to go home? How did Omar help her?'",
+      "lookFor": "Omar, her big brother. The flat path in Maple Park, on Saturday morning. She fell and thought she couldn't do it. He held the seat, had her practice the brakes, and then let go.",
+      "ifNotYet": "Go back to unit R01, lesson 1 (Asking and answering questions about key details). After a story, take turns asking each other who, what, where, when, why and how questions.",
+      "standards": [
+        "RL.2.1"
+      ]
+    },
+    {
+      "id": "g2-ready-49",
+      "prompt": "'How did Nia act and feel when she fell off? How did she feel at the end? What made her change?'",
+      "lookFor": "When she fell, she felt she couldn't do it and wanted to go home. At the end she felt proud and brave. She changed because Omar helped her try one small step at a time and she kept going.",
+      "ifNotYet": "Go back to unit R01, lesson 3 (How characters respond to big events). As you read, stop at a big event and ask 'How does the character feel? What do they do about it?'",
+      "standards": [
+        "RL.2.3"
+      ]
+    },
+    {
+      "id": "g2-ready-50",
+      "prompt": "'What do we find out at the beginning of the story? How does the ending finish the story?'",
+      "lookFor": "The beginning tells who the story is about (Nia and her new bike) and her problem (she is nervous to ride). The ending finishes it: she rides alone, stops at the bottom of the hill, and writes about her day.",
+      "ifNotYet": "Go back to unit R01, lesson 2 (How a story begins and ends). After a story, ask 'What did the beginning tell us?' and 'How do we know the story is over?'",
+      "standards": [
+        "RL.2.5"
+      ]
+    },
+    {
+      "id": "g2-ready-51",
+      "prompt": "'At the start, how does Omar feel about riding a bike? How does Nia feel? Why do they see it so differently?'",
+      "lookFor": "Omar thinks riding is easy; Nia thinks it is hard and is nervous. Omar already knows how to ride, and Nia is just learning.",
+      "ifNotYet": "Go back to unit R01, lesson 4 (Different points of view, different voices). When two characters disagree, ask 'What does each one think? Why?'",
+      "standards": [
+        "RL.2.6"
+      ]
+    },
+    {
+      "id": "g2-ready-52",
+      "prompt": "Open any picture storybook your child knows and point to one picture. 'What does this picture tell you about the characters, the place or what is happening that the words don't say?'",
+      "lookFor": "Names something only the picture shows, such as a character's face showing a feeling, the time of day or a detail of the place, and connects it to the story.",
+      "ifNotYet": "Go back to unit R01, lesson 3 (How characters respond to big events). Read a picture book page with the pictures covered, then uncover them and ask what the pictures added.",
+      "standards": [
+        "RL.2.7"
+      ]
+    },
+    {
+      "id": "g2-ready-53",
+      "prompt": "Give your child the poem Bike Song (in the readiness check guide). 'Read the poem to me. Which words rhyme? Which line repeats? Find words next to each other that start with the same sound. How do those words help the poem?'",
+      "lookFor": "Rhymes: round and ground, pond and beyond, round and sound, fast and last. The repeated line is Pedal, pedal, round and round. Same starting sounds: bumping, bouncing; past the puddles; past the pine; whooshing wind and wheels; brave blue bike. These give the poem a beat like pedaling and make it fun to say.",
+      "ifNotYet": "Go back to unit R01, lesson 5 (Rhythm, rhyme and repeated lines). Clap the beat of a poem or song together, and hunt for rhymes and same-sound words.",
+      "standards": [
+        "RL.2.4"
+      ]
+    },
+    {
+      "id": "g2-ready-54",
+      "prompt": "Give your child The Lion and the Mouse (in the readiness check guide). 'Read this fable to yourself. Then tell me the story from the beginning to the end. What lesson does it teach?'",
+      "lookFor": "Reads it with little or no help, then retells it in order: the lion catches the mouse and lets her go, the lion is caught in a net, the mouse chews the ropes and frees him. The lesson: be kind to everyone, because even a small friend can be a big help.",
+      "ifNotYet": "Go back to unit R01, lesson 6 (Fables and folktales: retell and find the lesson). Read short fables together and ask 'What did the character learn? What should we learn?'",
+      "standards": [
+        "RL.2.2",
+        "RL.2.10"
+      ]
+    },
+    {
+      "id": "g2-ready-55",
+      "prompt": "Read The Elephants and the Mice (in the readiness check guide) aloud to your child. 'This is another telling of the same old story, from a different place. How are the two stories the same? How are they different?'",
+      "lookFor": "Same: small mice free big animals from hunters' nets by chewing the ropes, and the lesson is that small friends can help big ones. Different: one mouse and a lion in one, many mice and a herd of elephants in the other; the elephants help the mice first by taking a new path, while the lion lets the mouse go; one comes from ancient Greece, the other from India.",
+      "ifNotYet": "Go back to unit R01, lesson 7 (Two versions of one story). After reading two versions of a tale, fill in a same-and-different chart together.",
+      "standards": [
+        "RL.2.9"
+      ]
+    },
+    {
+      "id": "g2-ready-56",
+      "prompt": "Give your child How a Bike Works (in the readiness check guide). 'Read this to me. I'll help if you get stuck.'",
+      "lookFor": "Reads the whole text with only a little help on harder words, and can tell you a fact from it afterward.",
+      "ifNotYet": "Go back to unit R02, lessons 1 and 4 (Asking and answering questions about facts; Figuring out science words and phrases). Read a fact book together a few times a week, taking turns reading pages.",
+      "standards": [
+        "RI.2.10"
+      ]
+    },
+    {
+      "id": "g2-ready-57",
+      "prompt": "'What makes the back wheel of a bike turn? Where are the brake levers? Why should you squeeze the brakes gently?'",
+      "lookFor": "The chain turns the back wheel (the pedals turn a gear, the gear pulls the chain). On the handlebars. So you don't stop too fast.",
+      "ifNotYet": "Go back to unit R02, lesson 1 (Asking and answering questions about facts). Before reading a fact text, write one question; after, find the answer and point to it.",
+      "standards": [
+        "RI.2.1"
+      ]
+    },
+    {
+      "id": "g2-ready-58",
+      "prompt": "'What is this whole text mostly about? Now look at section 3. What is that part mostly about?' Then: 'Why do you think the author wrote it? What does the author want to explain?'",
+      "lookFor": "Mostly about how a bike works (its parts, how it moves and stops, and riding safely). Section 3 is about how a bike stops. The author wants to explain how a bike moves and stops, and how to ride safely.",
+      "ifNotYet": "Go back to unit R02, lesson 2 (Main topic, paragraph focus and the author's purpose). After each paragraph, ask 'What was that part mostly about?' and give it a short title, and with each fact text ask 'What question is the author answering for us?'",
+      "standards": [
+        "RI.2.2",
+        "RI.2.6"
+      ]
+    },
+    {
+      "id": "g2-ready-59",
+      "prompt": "'What happens after you push the pedals? Tell me the steps in order, all the way to the bike moving.'",
+      "lookFor": "The pedals turn the front gear, the gear's teeth pull the chain around, the chain turns the back gear and the back wheel, and the bike moves forward.",
+      "ifNotYet": "Go back to unit R02, lesson 3 (How events and ideas connect). Act out steps with arrows on sticky notes: one step causes the next.",
+      "standards": [
+        "RI.2.3"
+      ]
+    },
+    {
+      "id": "g2-ready-60",
+      "prompt": "'Read section 2 again. What does gear mean? What does the author mean by your legs are the bike's engine?'",
+      "lookFor": "A gear is a wheel with teeth around its edge. The legs push the pedals, and that push is what makes the bike go, the way an engine makes a car go.",
+      "ifNotYet": "Go back to unit R02, lesson 4 (Figuring out science words and phrases). When you meet a new science word, look for the sentence that explains it, then say it in your own words.",
+      "standards": [
+        "RI.2.4"
+      ]
+    },
+    {
+      "id": "g2-ready-61",
+      "prompt": "'Which section would you read to find out how a bike stops? Use the index: which section tells about helmets? Why are some words in bold? Where can you check what a bold word means? What does the caption under the diagram tell you?'",
+      "lookFor": "Section 3, Stopping. Section 4. Bold words are important words that are in the glossary. The glossary. The caption says that when you push the pedals, the chain carries the push to the back wheel.",
+      "ifNotYet": "Go back to unit R02, lesson 5 (Using text features to find facts fast). Play a race with a fact book: 'Find the page about ... using the headings or the index.'",
+      "standards": [
+        "RI.2.5"
+      ]
+    },
+    {
+      "id": "g2-ready-62",
+      "prompt": "'Look at the diagram. How does it help you understand how a bike moves, more than the words alone?'",
+      "lookFor": "It shows the parts in order with arrows (pedal, front gear, chain, back gear, back wheel), so you can see how the push moves from the pedals to the wheel.",
+      "ifNotYet": "Go back to unit R02, lesson 6 (How a diagram helps explain a machine). Look at a diagram together and point along the arrows while you say what each part does.",
+      "standards": [
+        "RI.2.7"
+      ]
+    },
+    {
+      "id": "g2-ready-63",
+      "prompt": "'The author says you should always wear a helmet. What reasons does the author give?'",
+      "lookFor": "A helmet protects your head if you fall, and its foam soaks up a bump so your head doesn't take the hit.",
+      "ifNotYet": "Go back to unit R02, lesson 7 (Reasons and two texts on one topic). Find the author's big idea, then put a finger on each reason that backs it up.",
+      "standards": [
+        "RI.2.8"
+      ]
+    },
+    {
+      "id": "g2-ready-64",
+      "prompt": "Give your child Bikes Then and Now (in the readiness check guide) to read. 'How did bikes change, and why? What important points are in both bike texts? What does each one tell that the other doesn't?'",
+      "lookFor": "First bikes had no pedals and were slow, then pedals went on the front wheel and a giant wheel made them fast but easy to fall off, then same-size wheels and a chain made them safer. Both texts say bikes have pedals and a chain that turns the back wheel. How a Bike Works tells how the parts work and how to ride safely; Bikes Then and Now tells how bikes changed over time.",
+      "ifNotYet": "Go back to unit R02, lesson 7 (Reasons and two texts on one topic) and lesson 3 (How events and ideas connect). Read two short texts on one topic and fill in a chart: in both, only in the first, only in the second.",
+      "standards": [
+        "RI.2.9",
+        "RI.2.3"
+      ]
+    },
+    {
+      "id": "g2-ready-65",
+      "prompt": "Write on a card: 'Nia rode 18 blocks on Saturday and 25 blocks on Sunday. Omar rode 50 blocks. How many more blocks did Omar ride than Nia?' 'Read this by yourself, then solve it.'",
+      "lookFor": "Reads it with no help and answers 7: 18 + 25 = 43, and 50 - 43 = 7.",
+      "ifNotYet": "If reading was the hard part, go back to unit F03, lesson 1; if the math was, go back to unit M01, lesson 6. Write one short story problem a day for your child to read and solve.",
+      "standards": [
+        "RF.2.4.a",
+        "2.OA.A.1"
+      ]
+    },
+    {
+      "id": "g2-ready-66",
+      "prompt": "'Read what Omar says first, then what Nia says when she falls, in a different voice for each one.'",
+      "lookFor": "Every word right, with Omar sounding sure and cheerful ('Riding is easy!') and Nia sounding upset ('I can't do it').",
+      "ifNotYet": "Go back to unit R01, lesson 4 (Different points of view, different voices) and unit F03, lesson 3 (Reading with expression). Read the talking parts of a story as a play, each of you taking a character.",
+      "standards": [
+        "RL.2.6",
+        "RF.2.4.b"
+      ]
+    },
+    {
+      "id": "g2-ready-67",
+      "prompt": "'In The Wobbly Bike, Nia squeezed the brakes at the bottom of the hill. Use How a Bike Works to tell me what happened inside the bike when she did.'",
+      "lookFor": "Each brake lever pulled a wire, the wire pressed the brake pads against the wheel, and the rubbing slowed the wheel until the bike stopped.",
+      "ifNotYet": "Go back to unit R01, lesson 1 for the story detail and unit R02, lesson 3 for the steps. When a story mentions something real, look it up in a fact book together.",
+      "standards": [
+        "RL.2.1",
+        "RI.2.3"
+      ]
+    },
+    {
+      "id": "g2-ready-68",
+      "prompt": "'In How a Bike Works, find the word handlebars. What two smaller words are in it? What are handlebars?'",
+      "lookFor": "Handle and bars. The bars you hold with your hands to steer the bike.",
+      "ifNotYet": "Go back to unit L02, lesson 4 (Compound words) and unit R02, lesson 4 (Figuring out science words and phrases). Hunt for long words in a fact book and look for two words inside them.",
+      "standards": [
+        "RI.2.4",
+        "L.2.4.d"
+      ]
+    },
+    {
+      "id": "g2-ready-69",
+      "prompt": "Write: unsafe, reread, unpack. 'Read each word. Then tell me what it means.'",
+      "lookFor": "Reads each word right. Unsafe means not safe, reread means read again, and unpack means take things out (the opposite of pack).",
+      "ifNotYet": "Go back to unit F02, lesson 1 (Prefixes un- and re-) and unit L02, lesson 2 (Prefixes change the meaning). Make a prefix game: say a word, add un- or re-, and say what the new word means.",
+      "standards": [
+        "RF.2.3.d",
+        "L.2.4.b"
+      ]
+    },
+    {
+      "id": "g2-ready-70",
+      "prompt": "'Which story did you like more, The Wobbly Bike or The Lion and the Mouse? Write your opinion and give your reasons.' Your child writes on their own.",
+      "lookFor": "Names the stories, states an opinion, gives at least two reasons joined with linking words such as because, and and also, and ends with a concluding sentence.",
+      "ifNotYet": "Go back to Grade 2 unit W01, lesson 1 (Opinion pieces: reasons and linking words). Write a short opinion together each week: topic, opinion, two reasons with linking words, ending.",
+      "standards": [
+        "W.2.1"
+      ]
+    },
+    {
+      "id": "g2-ready-71",
+      "prompt": "Read the opinion piece back together. Ask one question, such as 'What else could you tell me about why you liked it?' 'Add that to your writing.' Then: 'Check your capitals, end marks and spelling.'",
+      "lookFor": "Stays on the topic and adds a reason or detail that answers your question. Finds and fixes at least two of their own capital, end mark or spelling mistakes.",
+      "ifNotYet": "Go back to unit W01, lessons 4 and 5 (Revising: staying on topic and making it stronger; Editing with a checklist). After each piece, ask one question, add one sentence, then check it with a short editing checklist.",
+      "standards": [
+        "W.2.5"
+      ]
+    },
+    {
+      "id": "g2-ready-72",
+      "prompt": "'Write about a time you learned to do something new. Tell what happened in order, and what you did, thought and felt.'",
+      "lookFor": "Several events in order with time words (first, next, then, after that), what your child did, thought and felt, a few details, and an ending that wraps it up.",
+      "ifNotYet": "Go back to unit W01, lesson 3 (Telling a true story: actions, thoughts and feelings). Tell the story out loud first, holding up a finger for each event, then add one feeling or thought to each part as you write.",
+      "standards": [
+        "W.2.3"
+      ]
+    },
+    {
+      "id": "g2-ready-73",
+      "prompt": "'Write to teach someone about a topic you know a lot about, like an animal, a game or a place.'",
+      "lookFor": "Names the topic in the first sentence, gives several facts and at least one definition ('A den is a home for ...'), and ends with a concluding sentence.",
+      "ifNotYet": "Go back to unit W01, lesson 2 (Informative pieces: facts and definitions). Make a fact list first, choose one word to define, then write a sentence for each fact.",
+      "standards": [
+        "W.2.2"
+      ]
+    },
+    {
+      "id": "g2-ready-74",
+      "prompt": "Sit beside your child at a computer or tablet, in a writing app that doesn't need the internet. 'Type your opinion piece. Then add a picture or a title, and read it to me as your writing partner.'",
+      "lookFor": "Types the piece with help as needed (finding keys, making capitals), adds a title or a picture, saves it, and listens to one suggestion from you.",
+      "ifNotYet": "Go back to unit W01, lesson 6 (Publishing with digital tools and a writing partner). Type one short piece a week together and print it or read it aloud to family.",
+      "standards": [
+        "W.2.6"
+      ]
+    },
+    {
+      "id": "g2-ready-75",
+      "prompt": "'Why did the old bikes with a giant front wheel go fast but make people fall? Find the answer in Bikes Then and Now and show me where you found it.'",
+      "lookFor": "The big wheel made them fast, but riders sat way up high, so they often fell off. Points to that part of the text.",
+      "ifNotYet": "Go back to unit W02, lesson 6 (Shared research: a report from several sources). Ask a question, then look for the answer in a book and put a finger on the sentence that answers it.",
+      "standards": [
+        "W.2.8"
+      ]
+    },
+    {
+      "id": "g2-ready-76",
+      "prompt": "'Let's write a short report together called Bikes Long Ago and Today. You find two facts in Bikes Then and Now and two in How a Bike Works, and we write them under two headings.'",
+      "lookFor": "Finds four true facts from the two texts, puts each under the right heading, and helps write the sentences.",
+      "ifNotYet": "Go back to unit W02, lesson 6 (Shared research: a report from several sources). Pick a topic, read two short books on it together, and fill a fact sheet with two headings before writing.",
+      "standards": [
+        "W.2.7"
+      ]
+    },
+    {
+      "id": "g2-ready-77",
+      "prompt": "Read this aloud while your child just listens: 'Our town is having a bike parade on Saturday, June 5. It starts at 10 o'clock in the morning at the library and ends at the fire station. Decorate your bike with streamers or balloons. Everyone who rides must wear a helmet. After the parade, there will be free lemonade.' 'Tell me what you heard.'",
+      "lookFor": "Retells the key details: a bike parade on Saturday, June 5, at 10 in the morning, from the library to the fire station, decorate your bike, wear a helmet, lemonade after.",
+      "ifNotYet": "Go back to unit W02, lesson 3 (Retelling key ideas from what you hear and watch). Retell short things you hear together, like a weather report or a phone message, using who, what, when and where.",
+      "standards": [
+        "SL.2.2"
+      ]
+    },
+    {
+      "id": "g2-ready-78",
+      "prompt": "Tell your child about something you did when you were a child, in 3 or 4 sentences, leaving out some details. 'Ask me questions to find out more.' Later, give a direction that is not clear: 'Please put the thing over there.' Wait.",
+      "lookFor": "Asks at least two questions that gather more information, such as 'Where were you?', 'Who was with you?' or 'What happened next?' For the direction, asks for a clearer explanation, such as 'Which thing?' or 'Where do you mean?'",
+      "ifNotYet": "Go back to unit W02, lesson 2 (Asking questions to clear things up and learn more). Take turns telling a short story and asking three questions about it, and play a game of silly directions where your child asks a question whenever something isn't clear.",
+      "standards": [
+        "SL.2.3",
+        "SL.2.1.c"
+      ]
+    },
+    {
+      "id": "g2-ready-79",
+      "prompt": "Talk about The Wobbly Bike. Start with: 'I think Omar was a good big brother.' Keep going for at least four turns each.",
+      "lookFor": "Links comments to what was said before ('I agree, because ...', 'And also, like you said ...'), staying on the topic.",
+      "ifNotYet": "Go back to unit W02, lesson 1 (Discussion rules and linking comments). At meals, practice starting a comment with 'I agree with you because' or 'I want to add'.",
+      "standards": [
+        "SL.2.1.b"
+      ]
+    },
+    {
+      "id": "g2-ready-80",
+      "prompt": "Watch during the whole check: does your child listen while you talk, wait for a turn, speak one at a time and stay on the topic?",
+      "lookFor": "Listens, waits and stays on topic most of the time, with no more than one or two interruptions in a sitting.",
+      "ifNotYet": "Go back to unit W02, lesson 1 (Discussion rules and linking comments). Use a talking object at meals: only the person holding it talks, then it is passed on.",
+      "standards": [
+        "SL.2.1.a"
+      ]
+    },
+    {
+      "id": "g2-ready-81",
+      "prompt": "'Tell me about a time you tried something hard. Tell what happened, with details, so I can picture it.'",
+      "lookFor": "Tells events in order, with facts and describing details, in complete sentences, in a clear voice you can hear easily.",
+      "ifNotYet": "Go back to unit W02, lesson 4 (Telling an experience clearly). Before telling, plan on fingers: beginning, middle, end, plus one detail you could see or hear.",
+      "standards": [
+        "SL.2.4"
+      ]
+    },
+    {
+      "id": "g2-ready-82",
+      "prompt": "'Tell me in a whole sentence: which part of a bike turns the back wheel? What did Omar do first to help Nia?'",
+      "lookFor": "Answers in complete sentences, such as 'The chain turns the back wheel.' and 'Omar held the back of the seat.'",
+      "ifNotYet": "Go back to unit W02, lesson 4 (Telling an experience clearly). When your child answers with one word, ask 'Can you tell me that in a whole sentence?'",
+      "standards": [
+        "SL.2.6"
+      ]
+    },
+    {
+      "id": "g2-ready-83",
+      "prompt": "Use a voice recorder on a phone or tablet that works without the internet. 'Record yourself reading Bike Song.' Play it back together. Then: 'Draw a picture to go with the hard thing you told me about.'",
+      "lookFor": "Makes a clear recording with expression, and draws a picture that shows something from the story they told, such as how they felt.",
+      "ifNotYet": "Go back to unit W02, lesson 5 (Recording stories and poems, and adding pictures). Record a poem a week and listen back, and add a drawing to a story your child tells.",
+      "standards": [
+        "SL.2.5"
+      ]
+    },
+    {
+      "id": "g2-ready-84",
+      "prompt": "'Finish these: a ___ of fish, a ___ of cows, a ___ of birds.' Then: 'One foot, two ___. One child, two ___. One tooth, two ___. One mouse, two ___. One fish, two ___.'",
+      "lookFor": "School, herd, flock (or group). Feet, children, teeth, mice, fish.",
+      "ifNotYet": "Go back to Grade 2 unit L01, lesson 1 (Group nouns and irregular plurals). Play 'One, two!': you say one of something, your child says two of it.",
+      "standards": [
+        "L.2.1.a",
+        "L.2.1.b"
+      ]
+    },
+    {
+      "id": "g2-ready-85",
+      "prompt": "'Finish these: I made the card all by ___. We cleaned the room by ___. You can do it ___.' Then: 'Today I sit; yesterday I ___. Today I hide; yesterday I ___. Today I tell; yesterday I ___.' Go on with ride, write, catch and feel.",
+      "lookFor": "Myself, ourselves, yourself. Sat, hid, told, rode, wrote, caught, felt (not sitted or hided).",
+      "ifNotYet": "Go back to unit L01, lesson 2 (Myself, ourselves and irregular past verbs). Keep a short list of tricky past words and use them in a 'yesterday' game, and say what you did 'by myself' at bedtime.",
+      "standards": [
+        "L.2.1.c",
+        "L.2.1.d"
+      ]
+    },
+    {
+      "id": "g2-ready-86",
+      "prompt": "'Pick the right word: The (quiet or quietly) mouse crept (quiet or quietly). The dog barked (loud or loudly). Then tell me which word tells about the mouse, and which tells how it crept.'",
+      "lookFor": "Quiet mouse, crept quietly, barked loudly. Quiet describes the mouse (a thing); quietly tells how it crept (an action).",
+      "ifNotYet": "Go back to unit L01, lesson 3 (Adjectives and adverbs). Act out sentences: 'walk slowly', 'a slow walk', and talk about which word describes the action.",
+      "standards": [
+        "L.2.1.e"
+      ]
+    },
+    {
+      "id": "g2-ready-87",
+      "prompt": "'Join these into one sentence: Nia fell off her bike. She got back on.' Then: 'Make this sentence say more: The bike stopped.' Then: 'Say this another way, starting with After lunch: Nia rode to the oak tree after lunch.'",
+      "lookFor": "Nia fell off her bike, but she got back on (or and, so). Adds details, such as The blue bike stopped quickly at the bottom of the hill. After lunch, Nia rode to the oak tree.",
+      "ifNotYet": "Go back to unit L01, lesson 4 (Building simple and compound sentences). Write short sentences on strips, join them with and, but or so, and move phrases around.",
+      "standards": [
+        "L.2.1.f"
+      ]
+    },
+    {
+      "id": "g2-ready-88",
+      "prompt": "Write: on thanksgiving we drove to lake michigan and drank fizzy fox lemonade. 'Fix the capitals.'",
+      "lookFor": "On Thanksgiving we drove to Lake Michigan and drank Fizzy Fox lemonade.",
+      "ifNotYet": "Go back to unit L01, lesson 7 (Letters, capitals and formal or informal English). Make a list of holidays, places and product names from your week and check their capitals.",
+      "standards": [
+        "L.2.2.a"
+      ]
+    },
+    {
+      "id": "g2-ready-89",
+      "prompt": "'Write a short thank-you note to someone in our family.'",
+      "lookFor": "A greeting with a comma (Dear Grandma,), a sentence or two, and a closing with a comma (Love, or Your grandchild,) followed by their name.",
+      "ifNotYet": "Go back to unit L01, lesson 7 (Letters, capitals and formal or informal English). Write one short note a week to a family member, and circle the commas after the greeting and closing.",
+      "standards": [
+        "L.2.2.b"
+      ]
+    },
+    {
+      "id": "g2-ready-90",
+      "prompt": "'Write the short way: do not, it is, we will, can not.' Then: 'Write this the short way: the bike that belongs to Nia. The bowl that belongs to the dog.'",
+      "lookFor": "Don't, it's, we'll, can't. Nia's bike. The dog's bowl.",
+      "ifNotYet": "Go back to unit L01, lesson 5 (Apostrophes in contractions and possessives). Squeeze two words together on letter cards, swap the missing letters for an apostrophe, and label things at home with 's.",
+      "standards": [
+        "L.2.2.c"
+      ]
+    },
+    {
+      "id": "g2-ready-91",
+      "prompt": "'Spell these words. You haven't practiced them, so use what you know: bridge, fright, throat, stain, crown, shook.' Then: 'Pick a word you aren't sure of and check it in the dictionary.'",
+      "lookFor": "Uses learned patterns: bridge (dge like badge), fright (igh like night), throat (oa like boat), stain (ai like rain), crown (ow like cow), shook (oo like book). Finds the word in a children's dictionary by its first letters and fixes it if needed.",
+      "ifNotYet": "Go back to unit L01, lesson 6 (Spelling patterns and the dictionary). When spelling a new word, ask 'What word do you know that sounds the same?' and check one word a day in the dictionary.",
+      "standards": [
+        "L.2.2.d",
+        "L.2.2.e"
+      ]
+    },
+    {
+      "id": "g2-ready-92",
+      "prompt": "'How would you say hello to a friend at the park? How would you say hello to the principal of a school? Which is formal: Hey, gimme that! or May I please have that?'",
+      "lookFor": "A casual hello to a friend ('Hi!' or 'Hey!'), a polite one to a principal ('Good morning, how are you?'). May I please have that? is formal.",
+      "ifNotYet": "Go back to unit L01, lesson 7 (Letters, capitals and formal or informal English). Act out the same request to a friend and to a librarian, and talk about what changes.",
+      "standards": [
+        "L.2.3.a"
+      ]
+    },
+    {
+      "id": "g2-ready-93",
+      "prompt": "'Listen: The trail was so steep that we had to push our bikes up the hill. What does steep mean? Which words helped you?'",
+      "lookFor": "Going up sharply, hard to climb. The clues are push our bikes and up the hill.",
+      "ifNotYet": "Go back to unit L02, lesson 1 (Clues in the sentence). When you read a new word, cover it and ask what word could fit, then check the clues around it.",
+      "standards": [
+        "L.2.4.a"
+      ]
+    },
+    {
+      "id": "g2-ready-94",
+      "prompt": "'You know the word teach. What is a teacher? You know farm. What is a farmer? You know add. What do you think addition means?'",
+      "lookFor": "A person who teaches. A person who farms. Adding numbers together, or what you do when you add.",
+      "ifNotYet": "Go back to unit L02, lesson 3 (Root words and word families). Build word families on paper (play, player, playful, replay) and say what each means.",
+      "standards": [
+        "L.2.4.c"
+      ]
+    },
+    {
+      "id": "g2-ready-95",
+      "prompt": "'What is a raincoat? A bookshelf? A toothbrush? A sunflower? How did you figure them out?'",
+      "lookFor": "A coat for the rain, a shelf for books, a brush for teeth, a flower that looks like the sun (or turns toward the sun). Uses the two smaller words.",
+      "ifNotYet": "Go back to unit L02, lesson 4 (Compound words). Make compound words from word cards (rain + bow, sun + light) and guess each meaning before checking.",
+      "standards": [
+        "L.2.4.d"
+      ]
+    },
+    {
+      "id": "g2-ready-96",
+      "prompt": "'Find gear in the glossary of How a Bike Works. What does it say?' Then: 'Look up coast in the dictionary. Which meaning fits this sentence: We coasted down the hill?'",
+      "lookFor": "A wheel with teeth around its edge. Finds coast by its first letters and picks the meaning that fits: to move along without pedaling or pushing, not the land by the sea.",
+      "ifNotYet": "Go back to unit L02, lesson 5 (Glossaries and dictionaries). Look up one new word a day together and read all its meanings before choosing the one that fits.",
+      "standards": [
+        "L.2.4.e"
+      ]
+    },
+    {
+      "id": "g2-ready-97",
+      "prompt": "'Name a food that is crunchy, one that is juicy and one that is sour. Name something at home that is fragile.' Then: 'Use a word you learned from our reading to tell me about Nia's ride down the hill.'",
+      "lookFor": "Real examples, such as crunchy crackers, a juicy orange, a sour lemon, a fragile glass. A sentence with a word from the reading or a describing word, such as 'Nia rolled down the hill bravely and stopped smoothly.'",
+      "ifNotYet": "Go back to unit L02, lessons 6 and 1 (Words in real life; Clues in the sentence). At snack time, pick the best describing word for each food, and use one new word from a book in a sentence each day.",
+      "standards": [
+        "L.2.5.a",
+        "L.2.6"
+      ]
+    },
+    {
+      "id": "g2-ready-98",
+      "prompt": "'Put these in order from gentlest to strongest: throw, hurl, toss. Act them out with a soft ball.' Then: 'Put these in order from least hot to most hot: boiling, warm, hot.'",
+      "lookFor": "Toss, throw, hurl, acted out softer to harder. Warm, hot, boiling.",
+      "ifNotYet": "Go back to unit L02, lesson 7 (Shades of meaning). Line up word cards from weakest to strongest (whisper, talk, shout) and act each one out.",
+      "standards": [
+        "L.2.5.b"
+      ]
+    },
+    {
+      "id": "g2-ready-99",
+      "prompt": "'Use the diagram in How a Bike Works to write a few sentences that teach how pedals make a bike move. Use the word gear and tell what it means.'",
+      "lookFor": "Names the topic, explains the steps in order (pedals, front gear, chain, back gear, back wheel), defines a gear as a wheel with teeth, and ends with a closing sentence.",
+      "ifNotYet": "Go back to unit W01, lesson 2 (Informative pieces: facts and definitions) and unit R02, lesson 6 (How a diagram helps explain a machine). Point along a diagram's arrows while saying each step, then write a sentence for each one.",
+      "standards": [
+        "W.2.2",
+        "RI.2.7",
+        "RI.2.3"
+      ]
+    },
+    {
+      "id": "g2-ready-100",
+      "prompt": "'Think of a shape. Describe it so I can guess it, without saying its name.'",
+      "lookFor": "Clear details in whole sentences about sides, angles or faces (for example 'It has 6 sides and 6 angles'), enough for you to guess the shape.",
+      "ifNotYet": "Go back to unit M08, lesson 1 for naming shapes by sides and angles and unit W02, lesson 4 for describing. Take turns describing shapes hidden in a bag.",
+      "standards": [
+        "SL.2.4",
+        "2.G.A.1"
+      ]
+    },
+    {
+      "id": "g2-ready-101",
+      "prompt": "Look back at the true story your child wrote. 'Show me two past tense words that don't end in -ed. Is there a place where you could use a word with an apostrophe, like didn't or my friend's?'",
+      "lookFor": "Finds words like rode, fell or felt, and uses or fixes a contraction or possessive with the apostrophe in the right place.",
+      "ifNotYet": "Go back to unit L01, lessons 2 and 5 (Myself, ourselves and irregular past verbs; Apostrophes in contractions and possessives) and unit W01, lesson 5 (Editing with a checklist). Reread one piece of writing a week, hunting for these words.",
+      "standards": [
+        "W.2.3",
+        "L.2.1.d",
+        "L.2.2.c"
+      ]
+    },
+    {
+      "id": "g2-ready-102",
+      "prompt": "Set a clock with hands to 4:30. 'Write a note inviting a friend to a Fourth of July picnic at Pine Lake at the time on the clock. It's in the afternoon.'",
+      "lookFor": "A greeting and a closing with commas, Fourth of July and Pine Lake with capitals, and the time written as 4:30 p.m.",
+      "ifNotYet": "Go back to unit L01, lesson 7 for letters and capitals and unit M07, lesson 2 for a.m. and p.m. Write real invitations or notes for family plans together.",
+      "standards": [
+        "L.2.2.a",
+        "L.2.2.b",
+        "2.MD.C.7"
+      ]
+    },
+    {
+      "id": "g2-ready-103",
+      "prompt": "Say: chips, orange, pretzel, watermelon, cracker, peach, popcorn. 'Sort these foods into crunchy and juicy. Then make a picture graph of the two groups. How many more crunchy foods are there?'",
+      "lookFor": "Crunchy: chips, pretzel, cracker, popcorn (4). Juicy: orange, watermelon, peach (3). A picture graph with one picture for each food, and 1 more crunchy food.",
+      "ifNotYet": "Go back to unit L02, lesson 6 (Words in real life) and unit M07, lesson 6 (Draw picture graphs and bar graphs). Sort snacks by how they taste or feel, then graph them.",
+      "standards": [
+        "L.2.5.a",
+        "2.MD.D.10"
+      ]
+    },
+    {
+      "id": "g2-ready-104",
+      "prompt": "'The word quick is inside quickly. What does quickly mean? Now finish this: The ___ rabbit ran ___.' Use quick and quickly.",
+      "lookFor": "Quickly means in a quick way, fast. The quick rabbit ran quickly: quick tells about the rabbit, quickly tells how it ran.",
+      "ifNotYet": "Go back to unit L02, lesson 3 (Root words and word families) and unit L01, lesson 3 (Adjectives and adverbs). Make word pairs like slow and slowly, soft and softly, and use both in one sentence.",
+      "standards": [
+        "L.2.4.c",
+        "L.2.1.e"
+      ]
+    },
+    {
+      "id": "g2-ready-105",
+      "prompt": "Write boy and boil, and have your child read them. 'Now spell these: toy, coin, join, enjoy, soil.'",
+      "lookFor": "Reads both words. Spells toy, coin, join, enjoy and soil, with oy at the end of a word and oi in the middle.",
+      "ifNotYet": "Go back to unit F01, lesson 4 (Vowel teams ou, ow, oi and oy) and unit L01, lesson 6 (Spelling patterns and the dictionary). Sort oi and oy words into two columns and notice where in the word each one comes.",
+      "standards": [
+        "RF.2.3.b",
+        "L.2.2.d"
+      ]
+    }
+  ]
+}

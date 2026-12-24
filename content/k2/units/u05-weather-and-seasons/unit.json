@@ -1,0 +1,222 @@
+{
+  "id": "k2-u05",
+  "number": 5,
+  "title": "Weather & Seasons",
+  "theme": "Sun, rain, wind and snow; the four seasons that repeat every year",
+  "weeks": [17, 18, 19, 20],
+  "lessons": [
+    "k2-u05-l01",
+    "k2-u05-l02",
+    "k2-u05-l03",
+    "k2-u05-l04",
+    "k2-u05-l05",
+    "k2-u05-l06",
+    "k2-u05-l07",
+    "k2-u05-l08",
+    "k2-u05-l09"
+  ],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    {"heading": "Unit check for understanding", "file": "check-for-understanding.md"}
+  ],
+  "checks": [
+    {
+      "id": "k2-u05-c01",
+      "prompt": "Listen and hop to the picture. /m/ ... /ap/. (Then /b/ ... /ug/, /s/ ... /un/, /h/ ... /en/, /d/ ... /og/.)\n\nYou need: picture cards sun, bug, map, hat, hen, dog; paper puddles or floor space",
+      "lookFor": "Blends and picks the right picture for 4 of 5 words, including hen when hat is also shown.",
+      "ifNotYet": "Blend syllables (rain ... bow) for a week, then onset-rime with stretchy first sounds and 2 pictures.",
+      "standards": ["RF.K.2.c"],
+      "milestone": "blends onset and rime of one-syllable words with picture choices",
+      "skills": ["pa-onset-rime"],
+      "lessons": ["k2-u05-l01"]
+    },
+    {
+      "id": "k2-u05-c06",
+      "prompt": "How many beans under here? Show me the number card.\n\nYou need: 2 socks or mittens, 3 beans, numeral cards 0-5",
+      "lookFor": "Says zero for the empty mitten and picks the 0 card.",
+      "ifNotYet": "Empty-and-fill games with a cup; say 'zero means none' each time it is empty.",
+      "standards": ["K.CC.A.3"],
+      "milestone": "knows zero means none and reads the numeral 0",
+      "skills": ["cc-zero"],
+      "lessons": ["k2-u05-l05"]
+    },
+    {
+      "id": "k2-u05-c02",
+      "prompt": "What's this letter? What sound does it make? Find the letter this picture starts with.\n\nYou need: letter cards B b U u m s a t; picture cards ball, umbrella, bear, up; flashlight (optional)",
+      "lookFor": "Names all 4 cards, says /b/ and /u/, and matches 3 of 4 pictures to b or u.",
+      "ifNotYet": "One letter at a time with a real object (ball, umbrella), 2 minutes a day; check again in 2 weeks.",
+      "standards": ["RF.K.1.d", "RF.K.3.a", "RF.K.3.b"],
+      "milestone": "names B b U u and says /b/ and short /u/",
+      "skills": [
+        "abc-letter-names-upper",
+        "abc-letter-names-lower",
+        "ph-consonant-sounds",
+        "ph-short-vowels"
+      ],
+      "lessons": ["k2-u05-l02"]
+    },
+    {
+      "id": "k2-u05-c07",
+      "prompt": "Four are under the mitten. I added one more. How many now? (Then 6, 2 and 8.)\n\nYou need: a mitten or sock, 10 beans",
+      "lookFor": "Says the next number without lifting or recounting for 3 of 4 tries.",
+      "ifNotYet": "Stay within 1 to 5 with beans in sight; count together after each new bean.",
+      "standards": ["K.CC.B.4.c"],
+      "milestone": "says the next number for one more without recounting",
+      "skills": ["cc-one-more"],
+      "lessons": ["k2-u05-l05"]
+    },
+    {
+      "id": "k2-u05-c03",
+      "prompt": "Kite or jar? Tell me the first sound. Which other letter says /k/ too?\n\nYou need: letter cards K k J j C c; paper kite; jar; picture cards key, jet, king, juice, cat",
+      "lookFor": "Names all 4 cards, sorts 4 of 5 pictures (cat on the kite counts), and says c for the other /k/ letter.",
+      "ifNotYet": "Teach K alone with a real key for a week, then J with a jar.",
+      "standards": ["RF.K.1.d", "RF.K.3.a"],
+      "milestone": "names K k J j, says /k/ and /j/, knows c and k can both say /k/",
+      "skills": ["abc-letter-names-upper", "abc-letter-names-lower", "ph-consonant-sounds"],
+      "lessons": ["k2-u05-l03"]
+    },
+    {
+      "id": "k2-u05-c08",
+      "prompt": "There are 5 snowballs. 3 are in this bowl. How many are hiding in the other bowl? Shake and spill: tell me the partners.\n\nYou need: 5 cotton balls or two-color counters, 2 bowls, a cup, part-whole mat",
+      "lookFor": "Finds the hidden part for 2 of 3 tries (fingers are fine) and says at least 3 different pairs that make 5.",
+      "ifNotYet": "Partners of 3 and 4 first, with both parts in sight on the five frame.",
+      "standards": ["K.OA.A.3"],
+      "milestone": "breaks 5 into two parts in more than one way and finds a hidden part",
+      "skills": ["oa-decompose"],
+      "lessons": ["k2-u05-l06"]
+    },
+    {
+      "id": "k2-u05-c04",
+      "prompt": "Every big letter has a little partner. Can you find each one a partner?\n\nYou need: letter cards C S O P K U B A M R, upper and lower",
+      "lookFor": "Matches 8 of 10 or more, including at least 2 pairs that look different.",
+      "ifNotYet": "Look-alike pairs only, 3 at a time, saying both names: big C, little c.",
+      "standards": ["RF.K.1.d"],
+      "milestone": "matches uppercase and lowercase letters",
+      "skills": ["abc-letter-case-match"],
+      "lessons": ["k2-u05-l04"]
+    },
+    {
+      "id": "k2-u05-c09",
+      "prompt": "Pull one out. What shape is it? How do you know?\n\nYou need: paper bag; shape cards hexagon, oval, rhombus (turned or small), circle, square, triangle",
+      "lookFor": "Names the three new shapes even when turned and gives a reason based on sides, corners or stretch.",
+      "ifNotYet": "One new shape a week with a real object (pencil end, egg, kite).",
+      "standards": ["K.G.A.2", "K.G.B.4"],
+      "milestone": "names hexagon, oval and rhombus in any size or turn and tells why",
+      "skills": ["geo-shapes-2d-name", "geo-shape-attributes"],
+      "lessons": ["k2-u05-l07"]
+    },
+    {
+      "id": "k2-u05-c05",
+      "prompt": "Artists sign their work. Can you write your name on your picture?\n\nYou need: a drawing, a crayon, the name card nearby",
+      "lookFor": "Writes all the letters in order, capital first letter, mostly lowercase, readable, mostly starting at the top; reversals are fine.",
+      "ifNotYet": "Name puzzle from name-card, then write the first 2 letters; save a dated sample.",
+      "standards": ["L.K.1.a"],
+      "milestone": "writes first name with an uppercase first letter and lowercase letters",
+      "skills": ["wr-own-name"],
+      "lessons": ["k2-u05-l04"]
+    },
+    {
+      "id": "k2-u05-c10",
+      "prompt": "I spy a shape. Your turn: spy a shape and tell me where it is.\n\nYou need: none (any room or a walk)",
+      "lookFor": "Names 2 or more real objects with a shape word and a position word.",
+      "ifNotYet": "Hold a shape card next to a real object and compare; model full I-spy sentences on walks.",
+      "standards": ["K.G.A.1"],
+      "milestone": "describes real objects with shape names and position words",
+      "skills": ["geo-shapes-in-world", "geo-position-words"],
+      "lessons": ["k2-u05-l07"]
+    },
+    {
+      "id": "k2-u05-c13",
+      "prompt": "Name and sound, as fast as you can!\n\nYou need: lowercase letter cards m s a t p i n c o d g h f l e r",
+      "lookFor": "Names 12 or more and gives sounds for 10 or more.",
+      "ifNotYet": "Start with the letters in your child's name, 2 letters a week, as letters of the day.",
+      "standards": ["RF.K.1.d", "RF.K.3.a", "RF.K.3.b"],
+      "milestone": "spaced review: names and sounds for letters m s a t p i n c o d g h f l e r",
+      "skills": [
+        "abc-letter-names-upper",
+        "abc-letter-names-lower",
+        "ph-consonant-sounds",
+        "ph-short-vowels"
+      ],
+      "lessons": [
+        "k2-u01-l02",
+        "k2-u01-l03",
+        "k2-u02-l02",
+        "k2-u02-l03",
+        "k2-u03-l02",
+        "k2-u03-l03",
+        "k2-u04-l02",
+        "k2-u04-l03"
+      ]
+    },
+    {
+      "id": "k2-u05-c11",
+      "prompt": "Can you make the train longer? Keep the pattern going. What's under my hand?\n\nYou need: pattern tiles or blocks in 3 colors",
+      "lookFor": "Extends all three types by at least one full repeat and fills a missing piece.",
+      "ifNotYet": "Copy first, tile under tile, then extend ABB only; chant the pattern aloud.",
+      "standards": ["MP7", "MP8"],
+      "milestone": "extends ABB, AAB and ABC repeating patterns and fills a gap",
+      "skills": ["pat-extend", "pat-recognize-copy"],
+      "lessons": ["k2-u05-l08"]
+    },
+    {
+      "id": "k2-u05-c14",
+      "prompt": "What did we see on our walk? (Write the list as your child tells it, then point to one thing: Tell me more about it.)\n\nYou need: a short walk or outing; paper and a pencil",
+      "lookFor": "Recalls at least 3 things from the outing without choices and adds a detail to one.",
+      "ifNotYet": "Look out a window for 2 minutes, turn away and ask with a choice of two (Did we see a bird or a cat?); collect 3 treasures on the next walk as reminders.",
+      "standards": ["W.K.8", "SL.K.4"],
+      "milestone": "recalls an experience to answer a question, adding a detail",
+      "skills": ["wr-recall-gather", "sl-describe"],
+      "lessons": ["k2-u05-l09"]
+    },
+    {
+      "id": "k2-u05-c12",
+      "prompt": "What's the part that repeats? Show me one train car.\n\nYou need: the ABB tile train from c11, short paper strips",
+      "lookFor": "Puts a strip under one full unit (red, blue, blue) or says it.",
+      "ifNotYet": "Fine to leave for k2-u08-l08; keep saying 'the part that repeats' while extending patterns.",
+      "standards": ["MP7", "MP8"],
+      "milestone": "shows or says the part that repeats in a pattern",
+      "skills": ["pat-identify-unit"],
+      "lessons": ["k2-u05-l08"]
+    },
+    {
+      "id": "k2-u05-m1",
+      "prompt": "5 letter cards: B, b, U, K, j. Say: Sort them: big letters here, little letters there. How many big? How many little? So 5 is how many and how many?\n\nYou need: letter cards B, b, U, K, j",
+      "lookFor": "Sorts B, U, K and b, j, names them, and says \"3 and 2 make 5\".",
+      "ifNotYet": "Play Big and Little Match one day and Hide and Seek 5 the next. Try the mix again next week.",
+      "standards": ["RF.K.1.d", "K.OA.A.3"],
+      "milestone": "sorts big and little letters and says the two parts of 5",
+      "skills": ["abc-letter-case-match", "oa-decompose"],
+      "lessons": ["k2-u05-l04", "k2-u05-l06"]
+    },
+    {
+      "id": "k2-u05-m2",
+      "prompt": "Shape cards: circles and hexagons (or triangles). Say: Here's circle, hexagon, hexagon, circle, hexagon, hexagon. What comes next? Tell me the shapes as you go.\n\nYou need: shape cards: circles and hexagons",
+      "lookFor": "Keeps the ABB pattern going for 3 more cards and names circle and hexagon.",
+      "ifNotYet": "Clap and say ABB patterns aloud while building, and go on a shape hunt on the next walk.",
+      "standards": ["MP7", "K.G.A.2"],
+      "milestone": "makes an ABB pattern with shapes and names the shapes",
+      "skills": ["pat-extend", "pat-create", "geo-shapes-2d-name"],
+      "lessons": ["k2-u05-l08", "k2-u05-l07"]
+    }
+  ],
+  "manipulativePdfs": [
+    "manipulatives/picture-cards.pdf",
+    "manipulatives/rhyme-cards.pdf",
+    "manipulatives/letter-cards.pdf",
+    "manipulatives/handwriting-paper.pdf",
+    "manipulatives/name-card.pdf",
+    "manipulatives/ten-frame.pdf",
+    "manipulatives/five-frame.pdf",
+    "manipulatives/numeral-cards.pdf",
+    "manipulatives/counters.pdf",
+    "manipulatives/number-path.pdf",
+    "manipulatives/part-whole-mat.pdf",
+    "manipulatives/dot-cards.pdf",
+    "manipulatives/shape-cards.pdf",
+    "manipulatives/position-cards.pdf",
+    "manipulatives/pattern-tiles.pdf",
+    "manipulatives/story-cards.pdf"
+  ]
+}

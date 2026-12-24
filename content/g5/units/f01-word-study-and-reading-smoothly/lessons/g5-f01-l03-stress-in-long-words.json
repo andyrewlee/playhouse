@@ -1,0 +1,133 @@
+{
+  "id": "g5-f01-l03",
+  "order": 3,
+  "title": "Where the stress goes in long words",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.5.3.a", "RF.5.4.c"],
+  "objective": "Your child learns that one syllable in every long word is stressed (said louder and longer), that unstressed vowels often fade to a soft /uh/ sound called the schwa, and that some suffixes move the stress: with ic, ity, tion, sion and cian, the stress lands on the syllable just before the suffix. Your child reads word families where the stress shifts, such as photograph, photography and photographic, and uses a long word plan with a last step, flexing the stress, to read unfamiliar words accurately in a list and in a sentence, where the sentence confirms the reading.",
+  "objectiveChild": "I can find the stressed syllable in a long word and move the stress until the word sounds right.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A metal pot or plastic bowl",
+    "A wooden spoon",
+    "Index cards for word cards, about 30",
+    "Sticky notes",
+    "Paper and a pencil",
+    "A chapter book your child is reading"
+  ],
+  "vocabulary": [
+    {"word": "stressed syllable", "meaning": "The part of a word you say a little louder and longer than the rest, like PHO in photograph."},
+    {"word": "schwa", "meaning": "The soft, quick /uh/ sound a vowel often makes in a syllable that isn't stressed, like the a in about."},
+    {"word": "flex the stress", "meaning": "Try saying a word with the stress on a different syllable until it sounds like a word you know."}
+  ],
+  "prerequisites": ["g5-f01-l02"],
+  "checks": [
+    {
+      "id": "g5-f01-l03-c1",
+      "prompt": "Write in a column: electricity, competition, photography, curiosity, academic, historical. 'Read each word, then tap the table on the stressed syllable as you say it again.'",
+      "lookFor": "All six read correctly with the stress in the right place: e-lec-TRIC-i-ty, com-pe-TI-tion, pho-TOG-ra-phy, cu-ri-OS-i-ty, ac-a-DEM-ic, his-TOR-i-cal.",
+      "ifNotYet": "Practice one suffix a day (ity, then tion, then ic): read three words with it, clapping on the syllable just before the suffix. Do this for about a week, then try a new list.",
+      "standards": ["RF.5.3.a"],
+      "milestone": "Secure: all six read correctly, with the stress right in at least five, without a hint."
+    },
+    {
+      "id": "g5-f01-l03-c2",
+      "prompt": "Write: 'The photographer was famous for her original pictures of volcanoes.' 'Read this sentence to me.' If your child stumbles on a long word, wait, then ask: 'Does that sound like a word you know? Does it fit the sentence?'",
+      "lookFor": "Your child reads photographer (pho-TOG-ra-pher) and original (o-RIG-i-nal) correctly, either the first time or by flexing the stress and checking that the word fits the sentence.",
+      "ifNotYet": "Write one sentence a day with a long word in it. Your child reads the word alone first, tries the stress two ways, then reads the sentence and decides which one fits. Do this for about a week.",
+      "standards": ["RF.5.3.a", "RF.5.4.c"],
+      "milestone": "Secure: both long words read correctly, with any slip fixed using the sentence, without a hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-f01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Where the stress goes in long words",
+        "instructions_parent": "For words 1 to 6 your child reads the word aloud and underlines the stressed syllable. For sentences 7 to 9 they read the sentence aloud and underline the stressed syllable in each long word. Tick Done when the stress is in the right place.",
+        "items": [
+          {"type": "oral", "text": "electric", "big": true},
+          {"type": "oral", "text": "electrical", "big": true},
+          {"type": "oral", "text": "economic", "big": true},
+          {"type": "oral", "text": "possibility", "big": true},
+          {"type": "oral", "text": "originality", "big": true},
+          {"type": "oral", "text": "photographic", "big": true},
+          {"type": "oral", "text": "Farida's athletic soccer team trained hard for the competition."},
+          {"type": "oral", "text": "At the museum, Dmitri watched a geologist make a careful identification of each rock."},
+          {"type": "oral", "text": "Mrs. Begay's class took a historical tour of the community."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "In every long word, one syllable is said louder and longer. That is the stressed syllable. PHO to graph. But add a suffix, and the stress can move: pho TOG ra phy.", "show": [{"text": "PHO to graph"}, {"text": "pho TOG ra phy"}, {"text": "pho to GRAPH ic"}]},
+      {
+        "type": "choose",
+        "say": "Which syllable is stressed in electricity?",
+        "options": [{"text": "e"}, {"text": "lec"}, {"text": "tric"}, {"text": "i"}],
+        "answer": 2,
+        "hints": ["Find the suffix at the end of the word. It is ity.", "With ity, the stress lands on the syllable just before it. Which syllable comes right before i, t, y?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which way of saying curiosity is right?",
+        "options": [{"text": "cu ri OS i ty"}, {"text": "CU ri os i ty"}, {"text": "cu RI os i ty"}],
+        "answer": 0,
+        "hints": ["Curiosity ends in the suffix ity. Where does ity put the stress?", "Say each choice out loud. Which one sounds like a word you know?"]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the words by where the stress goes.",
+        "bins": [{"text": "stress on the first syllable"}, {"text": "stress on the second syllable"}],
+        "items": [
+          {"text": "history", "bin": 0},
+          {"text": "photograph", "bin": 0},
+          {"text": "curious", "bin": 0},
+          {"text": "historical", "bin": 1},
+          {"text": "photography", "bin": 1},
+          {"text": "academy", "bin": 1}
+        ],
+        "hints": ["Say each word out loud and tap the table on the loudest part.", "History and historical are a family. Does the stress stay in the same place in both?"]
+      },
+      {
+        "type": "choose",
+        "say": "In the word about, the first syllable isn't stressed. How does its a sound?",
+        "options": [{"text": "long a, as in cake"}, {"text": "/uh/, a soft, quick sound"}, {"text": "short a, as in cat"}],
+        "answer": 1,
+        "hints": ["Say about the way you would in a sentence. Listen to the very first sound.", "Vowels in syllables that aren't stressed often fade to a lazy sound. Which choice is soft and quick?"]
+      },
+      {
+        "type": "choose",
+        "say": "Read: The photographer took a picture of the whole team. Which way of saying photographer makes it a word you know?",
+        "options": [{"text": "pho TOG ra pher"}, {"text": "PHO to graph er"}],
+        "answer": 0,
+        "hints": ["Say each choice out loud. Which one sounds like a word people really say?", "It is in the same family as photography, and the stress sits in the same place."]
+      },
+      {
+        "type": "choose",
+        "say": "Mia read competition with the stress on pete, like compete. It didn't sound right. What should she do?",
+        "options": [{"text": "Keep going, because it is close enough."}, {"text": "Try the stress on a different syllable and listen for a word she knows."}, {"text": "Skip the word and hope it doesn't matter."}],
+        "answer": 1,
+        "hints": ["When a long word sounds strange, what can you change about how you say it?", "The suffix tion pulls the stress to the syllable just before it. What should Mia try?"]
+      },
+      {
+        "type": "order",
+        "say": "Put the syllables of historical in order.",
+        "items": [{"text": "his"}, {"text": "tor"}, {"text": "i"}, {"text": "cal"}],
+        "hints": ["Historical starts like history.", "The suffix cal comes last. Which syllable comes just before it?"]
+      },
+      {
+        "type": "choose",
+        "say": "Read: The scientific team found an original map in the library. Which word has its stress on the third syllable?",
+        "options": [{"text": "original"}, {"text": "library"}, {"text": "scientific"}],
+        "answer": 2,
+        "hints": ["Say each word out loud and tap the table on the loudest part.", "One of the words ends in ic. Where does ic put the stress?"]
+      },
+      {"type": "done", "say": "You can find the stress in long words and move it until the word sounds right! Now let's play away from the screen.", "offscreen": "Stress hunt: find three long words in a book. Read each one, then clap on its stressed syllable."}
+    ]
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "id": "g6-m10-l01",
+  "order": 1,
+  "title": "Independent and dependent variables",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.EE.C.9", "MP2"],
+  "objective": "Your child finds two quantities in a situation that change together, decides which one depends on the other, and names them with letters (w for walks, m for money). They say the relationship in a sentence with 'depends on', make a table from a rule in words, and write the rule as an equation for the dependent variable, such as m = 8w.",
+  "objectiveChild": "I can tell which quantity depends on the other and write an equation that shows how.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A loaf of sliced bread or 12 paper squares",
+    "Two big plates",
+    "Index cards and a marker",
+    "Paper and a pencil",
+    "A magnet or tape"
+  ],
+  "vocabulary": [
+    {"word": "variable", "meaning": "A letter that stands for a quantity that can change, such as w for the number of walks."},
+    {"word": "independent variable", "meaning": "The quantity you choose or that changes on its own. In a table it usually goes first."},
+    {"word": "dependent variable", "meaning": "The quantity that changes because the other one changes. Its value depends on the independent variable."},
+    {"word": "relationship", "meaning": "The rule that connects two quantities, said in words, shown in a table or written as an equation."}
+  ],
+  "prerequisites": ["g5-m10-l04", "g5-m01-l06"],
+  "checks": [
+    {
+      "id": "g6-m10-l01-c1",
+      "prompt": "Say: 'A hose fills a pool. The two quantities are the minutes the hose runs and the gallons of water in the pool. Which is the independent variable and which is the dependent variable? Tell me with a sentence that uses depends on.'",
+      "lookFor": "Minutes is independent and gallons is dependent: 'The gallons in the pool depend on how many minutes the hose runs.' Your child explains that you choose how long to run the hose, and the water follows.",
+      "ifNotYet": "Ask 'Which one could you decide on before you start? Which one do you have to wait and see?' Practice with one everyday pair a day for a week (minutes of reading and pages read, slices bought and cost), then ask again.",
+      "standards": ["6.EE.C.9"],
+      "milestone": "All checks right on one day, with a reason for each choice."
+    },
+    {
+      "id": "g6-m10-l01-c2",
+      "prompt": "Say: 'A movie ticket costs $9. Let t be the number of tickets and c be the total cost. Make a table for 0 to 4 tickets, then write an equation for c.'",
+      "lookFor": "t: 0, 1, 2, 3, 4 and c: 0, 9, 18, 27, 36. The equation c = 9t, with c alone on one side. Your child can say what the 9 means (dollars for each ticket).",
+      "ifNotYet": "Fill in the table first and ask 'What did you do to the number of tickets to get the cost, every time?' Write that action with the letters. Do one price story a day for a week, then ask again.",
+      "standards": ["6.EE.C.9", "MP2"],
+      "milestone": "All checks right on one day, with a reason for each choice."
+    },
+    {
+      "id": "g6-m10-l01-c3",
+      "prompt": "Say: 'Someone says that in m = 8w, m is the independent variable because it is the bigger number. What would you tell them?'",
+      "lookFor": "Size doesn't decide it. m is dependent because its value comes from w: you pick the number of walks, and the money follows. The variable alone on one side of the equation is the dependent one.",
+      "ifNotYet": "Make a table for m = 8w and ask 'Which row did you fill in first, w or m? Which one did you work out from the other?' Talk through one equation a day for a week, then ask again.",
+      "standards": ["6.EE.C.9", "MP2"],
+      "milestone": "All checks right on one day, with a reason for each choice."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m10-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Independent and dependent variables",
+        "instructions_parent": "For each story, your child names both variables with letters and says which one is independent before answering. They fill in the tables for problems 4 and 8.",
+        "items": [
+          {"type": "problem", "text": "A plant grows. Which is independent: the days since planting or the height of the plant?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A phone plays a video. Which is dependent: the minutes of video watched or the percent of battery left?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Gel pens cost $2 each at the school book fair. Write a \"depends on\" sentence about the number of pens and the total cost.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Gel pens cost $2 each. Make a table for p = 0 to 5 pens and the cost c.", "answer": "none", "visual": {"kind": "table", "rows": [["p", "0", "1", "2", "3", "4", "5"], ["c", "", "", "", "", "", ""]], "min_cell": 0.6}},
+          {"type": "problem", "text": "Write an equation for c in problem 4.", "answer": "box"},
+          {"type": "problem", "text": "A bike rental costs $6 an hour. Write an equation for the cost c of h hours.", "answer": "box"},
+          {"type": "problem", "text": "Use your equation from problem 6 to find the cost of 4 hours and of 9 hours.", "answer": "box"},
+          {"type": "problem", "text": "Aisha is always 3 years older than Bilal. Let b be Bilal's age and a be Aisha's age. Make a table for b = 5, 6, 7, 8 and write an equation for a.", "answer": "box", "visual": {"kind": "table", "rows": [["b", "5", "6", "7", "8"], ["a", "", "", "", ""]], "min_cell": 0.6}},
+          {"type": "problem", "text": "In y = 7x, which variable is dependent? Find y when x = 6.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write your own story that matches m = 5n. Say what m and n stand for and which one is dependent.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Sam earns 8 dollars for each dog walk. The money depends on the number of walks, so walks is the independent variable and money is the dependent variable.", "show": [{"text": "walks w: 0, 1, 2, 3"}, {"text": "money m: $0, $8, $16, $24"}, {"text": "m = 8w"}]},
+      {
+        "type": "choose",
+        "say": "A hose fills a pool. Which quantity is the dependent variable?",
+        "options": [{"text": "the minutes the hose runs"}, {"text": "the gallons of water in the pool"}],
+        "answer": 1,
+        "hints": [
+          "Which one could you decide on before you turn the hose on?",
+          "The one you decide on is independent. The other one changes because of it."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Each pair of quantities changes together. Put each quantity in its place: independent or dependent.",
+        "bins": [{"text": "Independent"}, {"text": "Dependent"}],
+        "items": [
+          {"text": "number of tickets bought", "bin": 0},
+          {"text": "total cost of the tickets", "bin": 1},
+          {"text": "hours of driving", "bin": 0},
+          {"text": "miles driven", "bin": 1},
+          {"text": "days since planting", "bin": 0},
+          {"text": "height of the plant", "bin": 1}
+        ],
+        "hints": [
+          "For each pair, ask: which one could I choose first?",
+          "The cost, the miles and the height each change because of the other quantity in their pair."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sam earns 8 dollars for each walk. Which equation gives the money m for w walks?",
+        "options": [{"text": "m = 8w"}, {"text": "w = 8m"}, {"text": "m = w + 8"}],
+        "answer": 0,
+        "hints": [
+          "Try 2 walks in each equation. Sam should get 16 dollars. Which equation gives that?",
+          "The money is 8 times the number of walks, and the money goes alone on one side."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is true about Sam's walks and money?",
+        "options": [{"text": "The money depends on the number of walks."}, {"text": "The number of walks depends on the money."}],
+        "answer": 0,
+        "hints": [
+          "Does Sam choose how many dogs to walk, or choose how much money to get?",
+          "The money is worked out from the walks, so which one depends on the other?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Sam's money goes up by 8 dollars with every walk. Which amounts are missing?",
+        "from": 0,
+        "to": 40,
+        "step": 8,
+        "missing": [24, 32],
+        "options": [24, 30, 32],
+        "hints": [
+          "Count by 8 from 0: 8, 16, and then?",
+          "16 plus 8 is the first missing number. Add 8 again for the second."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Sam gets 8 dollars a walk, times 7 walks. How many dollars is that?",
+        "a": 8,
+        "b": 7,
+        "op": "×",
+        "options": [15, 56, 64],
+        "answer": 56,
+        "hints": [
+          "Use m = 8w with w = 7. What do you multiply?",
+          "8 × 7 is the same as 7 × 8. Count by 8 seven times."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found which quantity depends on the other, named them with letters and wrote the rule as an equation.",
+        "offscreen": "Find two things at home that change together, like minutes in the oven and the temperature of a muffin. Say which one depends on the other."
+      }
+    ]
+  }
+}

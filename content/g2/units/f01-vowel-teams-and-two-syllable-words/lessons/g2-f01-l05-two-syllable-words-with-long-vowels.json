@@ -1,0 +1,133 @@
+{
+  "id": "g2-f01-l05",
+  "order": 5,
+  "title": "Two-syllable words with long vowels",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.2.3.c"],
+  "objective": "Your child decodes regularly spelled two-syllable words whose syllables have long vowels spelled with vowel teams or silent e, such as rainbow, sailboat, mistake, inside and explain. Your child finds the vowel sounds (a team counts as one), splits the word between the consonants in the middle, reads each part with its long vowel and puts the parts together.",
+  "objectiveChild": "I can read long words with vowel teams and silent e by splitting them into syllables.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "Small cards for word parts, about 25",
+    "Paper strips for word strips, about 6",
+    "Index cards for word cards, about 20",
+    "Child-safe scissors",
+    "A crayon",
+    "A timer",
+    "Two buttons",
+    "Tape",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "syllable", "meaning": "A part of a word with one vowel sound. Rainbow has two: rain and bow."},
+    {"word": "split", "meaning": "To break a word into its syllables so you can read one part at a time."},
+    {"word": "compound word", "meaning": "A word made of two smaller words, like sail and boat in sailboat."}
+  ],
+  "prerequisites": ["g2-f01-l04", "g1-f02-l04"],
+  "checks": [
+    {
+      "id": "g2-f01-l05-c1",
+      "prompt": "Write in a column: sailboat, mistake, highway, explain. 'Read these words to me.'",
+      "lookFor": "Reads 4 of 4 with the long vowels: sail-boat, mis-take, high-way, ex-plain. Splitting first is fine as long as the whole word comes out.",
+      "ifNotYet": "Cut each word between the syllables. Your child reads each piece, then pushes the pieces together and reads the word. Do three words a day for about a week.",
+      "standards": ["RF.2.3.c"],
+      "milestone": "Secure: 4 of 4, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "g2-f01-l05-c2",
+      "prompt": "Write: raincoat, inside, seaweed. 'Draw a line where each word splits. Then read it.'",
+      "lookFor": "rain | coat, in | side, sea | weed, each read with the long vowel in the right part.",
+      "ifNotYet": "Color the vowel teams and silent e first, so your child sees each team as one vowel sound. Then point to the consonants between the vowel sounds and split there. Practice two words a day.",
+      "standards": ["RF.2.3.c"],
+      "milestone": "Secure: splits and reads all three without a hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-f01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Two-syllable words with long vowels",
+        "instructions_parent": "Your child draws a split line between the two parts of each word, then reads it aloud. For 1, 4, 5 and 7, read the words around it; your child splits and reads the bold word. For 9 and 10, say the word and your child writes it one part at a time: 9 is sunshine, 10 is oatmeal.",
+        "items": [
+          {"type": "problem", "text": "Esther's yellow **raincoat**", "big": true, "answer": "none"},
+          {"type": "problem", "text": "mailbox", "big": true, "answer": "none"},
+          {"type": "problem", "text": "bedtime", "big": true, "answer": "none"},
+          {"type": "problem", "text": "Arjun's family drives on the **highway**.", "big": true, "answer": "none"},
+          {"type": "problem", "text": "Esther's birthday party **invite**", "big": true, "answer": "none"},
+          {"type": "problem", "text": "complain", "big": true, "answer": "none"},
+          {"type": "problem", "text": "At the zoo: the **reptile** house", "big": true, "answer": "none"},
+          {"type": "problem", "text": "subway", "big": true, "answer": "none"},
+          {"type": "problem", "text": "What Esther hopes for on picnic day. Listen to the word. Write it.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Arjun's hot breakfast. Listen to the word. Write it.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To read a long word, find the vowel sounds. A vowel team counts as one. Split between the consonants in the middle. Rain, bow. Rainbow.", "show": [{"text": "rain"}, {"text": "bow"}]},
+      {
+        "type": "choose",
+        "say": "Where does sailboat split into syllables?",
+        "options": [{"text": "sa | ilboat"}, {"text": "sail | boat"}, {"text": "sailb | oat"}],
+        "answer": 1,
+        "hints": ["Find the two vowel teams. Each team stays together.", "The teams are ai and oa. Split between the l and the b."]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word one part at a time. Then find its picture.",
+        "word": "rainbow",
+        "options": [{"picture": "raindrop"}, {"picture": "rainbow"}],
+        "answer": 1,
+        "hints": ["Both pictures start with rain. Read the second part.", "The second part is b, then ow as in snow."]
+      },
+      {
+        "type": "choose",
+        "say": "Where does mistake split into syllables?",
+        "options": [{"text": "mist | ake"}, {"text": "m | istake"}, {"text": "mis | take"}],
+        "answer": 2,
+        "hints": ["Find the vowels. The silent e stays with the last part.", "Two consonants, s and t, sit between the vowel sounds. Split between them."]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word one part at a time. Then find its picture.",
+        "word": "snowman",
+        "options": [{"picture": "snowman"}, {"picture": "snowball"}],
+        "answer": 0,
+        "hints": ["Both pictures start with snow. Read the second part.", "The second part has a short a: /m/ /a/ /n/."]
+      },
+      {
+        "type": "choose",
+        "say": "Read the parts: ex, plain. Which word do they make?",
+        "options": [{"text": "explain"}, {"text": "explore"}, {"text": "expect"}],
+        "answer": 0,
+        "hints": ["All three start with ex. Read the second part of each word.", "Look for the word whose second part has the ai team."]
+      },
+      {
+        "type": "build-word",
+        "say": "Spell inside. Spell in, then spell side.",
+        "word": "inside",
+        "letters": ["i", "n", "s", "i", "d", "e", "a"],
+        "hints": ["Spell the first part, in. It has a short i.", "The second part, side, has a long i. It needs a silent e."]
+      },
+      {
+        "type": "choose",
+        "say": "How many vowel sounds are in seaweed?",
+        "options": [{"numeral": 2}, {"numeral": 4}, {"numeral": 3}],
+        "answer": 0,
+        "hints": ["Find the vowel teams. Does a team make one sound, or a sound for each letter?", "ea makes one sound and ee makes one sound. Count the teams."]
+      },
+      {
+        "type": "choose",
+        "say": "Which word has a long vowel in both syllables?",
+        "options": [{"text": "sunset"}, {"text": "napkin"}, {"text": "daydream"}],
+        "answer": 2,
+        "hints": ["Split each word and look for vowel teams or silent e.", "Two words have short vowels closed in by consonants. Which one has a team in each part?"]
+      },
+      {"type": "done", "say": "You can read long words with long vowels! Now let's play away from the screen.", "offscreen": "Split and read: write mailbox, cupcake and highway on paper strips. Your child cuts each word between the syllables, reads the parts, then puts them back together and reads the word."}
+    ]
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "id": "k3-c01-l05",
+  "order": 5,
+  "title": "If this, then that",
+  "strand": "world",
+  "domain": "Extra: Computer Science and AI",
+  "week": 21,
+  "standards": ["PK.CS", "K.MD.B.3"],
+  "objective": "Your child follows conditionals: 'If this is true, then do that.' They match conditions to actions (if it rains, take an umbrella), decide what a rule says when the 'if' is not true, and act as a sorting machine that puts each object in a group by a rule, which is the Kindergarten classifying standard K.MD.B.3.",
+  "objectiveChild": "I can follow an if-then rule and sort things by a rule.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Two bowls or boxes for sorting",
+    "10 to 12 small mixed objects: some red and some not red (toys, blocks, crayons, fruit)",
+    "A red crayon to mark one bowl",
+    "A cup of water",
+    "Sticky notes",
+    "An index card and a crayon",
+    "A red, a yellow and a green circle of paper (or crayons) for the traffic light game",
+    "A towel for a finish line",
+    "Sorting mats and sorting cards"
+  ],
+  "manipulatives": ["k3-pr-sorting-mats"],
+  "vocabulary": [
+    {"word": "if", "meaning": "A word that starts a rule: if this happens..."},
+    {"word": "then", "meaning": "What you do when the 'if' part is true."},
+    {"word": "rule", "meaning": "Words that tell you what to do every time."}
+  ],
+  "checks": [
+    {
+      "id": "k3-c01-l05-c1",
+      "prompt": "'If it is raining, what do we take?'",
+      "lookFor": "An umbrella (or raincoat).",
+      "ifNotYet": "Play traffic lights and red or not red sorting for a few days, asking the 'if' part as a yes or no question.",
+      "standards": ["PK.CS", "K.MD.B.3"],
+      "milestone": "4 of 4, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-c01-l05-c2",
+      "prompt": "'Rule: if the cup is empty, fill it. The cup is full. Do we fill it? Why?'",
+      "lookFor": "No, because it is not empty.",
+      "ifNotYet": "Play traffic lights and red or not red sorting for a few days, asking the 'if' part as a yes or no question.",
+      "standards": ["PK.CS", "K.MD.B.3"],
+      "milestone": "4 of 4, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-c01-l05-c3",
+      "prompt": "Give 6 objects. 'If it is red, it goes here. If not, it goes there.'",
+      "lookFor": "All 6 sorted by the rule.",
+      "ifNotYet": "Play traffic lights and red or not red sorting for a few days, asking the 'if' part as a yes or no question.",
+      "standards": ["PK.CS", "K.MD.B.3"],
+      "milestone": "4 of 4, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-c01-l05-c4",
+      "prompt": "'How many in each group? Which has more?'",
+      "lookFor": "Counts each group correctly and names the bigger one.",
+      "ifNotYet": "Play traffic lights and red or not red sorting for a few days, asking the 'if' part as a yes or no question.",
+      "standards": ["PK.CS", "K.MD.B.3"],
+      "milestone": "4 of 4, or 3 of 4 with a quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-c01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "If This, Then That",
+        "instructions_parent": "Read each part to your child. They draw a line from each 'if' picture to what you need, then cut out the cards and glue them in Red or Not red. In the box, they draw what they do if it is sunny.",
+        "items": [
+          {
+            "type": "match-lines",
+            "prompt": "If this happens, then what do you need? Draw a line.",
+            "left": ["pic:rain", "pic:night", "pic:snowflake"],
+            "right": ["pic:lamp", "pic:hat-winter", "pic:umbrella"]
+          },
+          {
+            "type": "cut-sort",
+            "prompt": "Rule: if it is red, it goes in Red. If not, Not red.",
+            "categories": ["Red", "Not red"],
+            "cards": [
+              {"picture": "apple"},
+              {"picture": "banana"},
+              {"picture": "strawberry"},
+              {"picture": "frog"}
+            ]
+          },
+          {"type": "draw-box", "prompt": "If it is sunny, then I ... Draw it.", "lines": 1}
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-sorting-mats"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "sort",
+        "say": "If this happens, then what do you need? Match them.",
+        "bins": [{"picture": "umbrella"}, {"picture": "hat-winter"}, {"picture": "lamp"}],
+        "items": [
+          {"picture": "rain", "bin": 0},
+          {"picture": "snowflake", "bin": 1},
+          {"picture": "night", "bin": 2}
+        ],
+        "hints": ["Start with the rain. What keeps you dry?", "What do you need when it is dark?"]
+      },
+      {
+        "type": "sort",
+        "say": "If this happens, then what do you need? Match them.",
+        "bins": [{"picture": "firetruck"}, {"picture": "toothbrush"}, {"picture": "bed"}],
+        "items": [
+          {"picture": "fire", "bin": 0},
+          {"picture": "teeth", "bin": 1},
+          {"picture": "sleepy", "bin": 2}
+        ],
+        "hints": ["If there is a fire, who comes to help?", "If you are sleepy, where do you go?"]
+      },
+      {
+        "type": "choose",
+        "say": "Follow the rule. Rule: if the light is green, then we go. The light is green! What do we do?",
+        "options": [
+          {"picture": "walk", "text": "Go"},
+          {"picture": "sleep", "text": "Sleep"},
+          {"picture": "eat", "text": "Eat"}
+        ],
+        "answer": 0,
+        "hints": ["What does green tell us to do?"]
+      },
+      {
+        "type": "choose",
+        "say": "Rule: if the cup is empty, then fill it. The cup is full. Do we fill it?",
+        "options": [{"picture": "thumbs-up", "text": "Yes"}, {"picture": "no-sign", "text": "No"}],
+        "answer": 1,
+        "hints": [
+          "Look at the 'if' part. Is the cup empty?",
+          "The cup is full, so is the 'if' true?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Rule: if it is raining, then take an umbrella. It is raining! Do we take an umbrella?",
+        "options": [{"picture": "thumbs-up", "text": "Yes"}, {"picture": "no-sign", "text": "No"}],
+        "answer": 0,
+        "hints": [
+          "Is it raining? Yes or no?",
+          "When the 'if' part is true, the 'then' part happens."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "You are a sorting machine. Rule: if it is red, it goes in Red. If not, it goes in Not red.",
+        "bins": [{"text": "Red"}, {"text": "Not red"}],
+        "items": [
+          {"picture": "apple", "bin": 0},
+          {"picture": "banana", "bin": 1},
+          {"picture": "strawberry", "bin": 0},
+          {"picture": "frog", "bin": 1},
+          {"picture": "tomato", "bin": 0},
+          {"picture": "leaf", "bin": 1}
+        ],
+        "hints": [
+          "Look at one picture at a time. Is it red? Yes or no?",
+          "Yes goes in Red. No goes in Not red."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "New rule: if it can fly, it goes in Can fly. If not, it goes in Can't fly.",
+        "bins": [{"text": "Can fly"}, {"text": "Can't fly"}],
+        "items": [
+          {"picture": "bird", "bin": 0},
+          {"picture": "dog", "bin": 1},
+          {"picture": "airplane", "bin": 0},
+          {"picture": "snail", "bin": 1},
+          {"picture": "bee", "bin": 0},
+          {"picture": "car", "bin": 1}
+        ],
+        "hints": ["Ask about each one: can it fly? Yes or no?", "Does a car fly? Where does it go?"]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Traffic Light Walk: Hold up a color: green means walk, yellow means walk slowly, red means freeze. Then add a twist rule: 'If I hold up two colors, then hop.' Let your child be the light for you."
+      }
+    ]
+  }
+}

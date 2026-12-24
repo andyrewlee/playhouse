@@ -1,0 +1,160 @@
+{
+  "id": "g2-m07-l01",
+  "order": 1,
+  "title": "Tell time to five minutes",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.MD.C.7", "MP7"],
+  "objective": "Your child reads a clock with hands to the nearest five minutes and writes the time the way a digital clock shows it (4:35). They use the short hand for the hour and count by 5s around the numbers for the minutes, and they read the hour right even when the short hand is almost at the next number.",
+  "objectiveChild": "I can tell time to five minutes on a clock with hands and write it like a digital clock.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A paper plate clock with numbers 1 to 12 and two paper hands held on with a brass fastener",
+    "12 small sticky notes",
+    "A marker",
+    "16 index cards",
+    "A digital clock in the house, such as on the oven or microwave",
+    "A real clock with hands, if you have one",
+    "A pencil and paper"
+  ],
+  "vocabulary": [
+    {"word": "hour hand", "meaning": "The short hand. It tells the hour."},
+    {"word": "minute hand", "meaning": "The long hand. It tells how many minutes after the hour."},
+    {"word": "minute", "meaning": "A short bit of time. There are 60 minutes in one hour."},
+    {"word": "digital clock", "meaning": "A clock that shows the time with numbers only, like 4:35."}
+  ],
+  "prerequisites": ["g1-m05-l05", "g2-m03-l03"],
+  "checks": [
+    {
+      "id": "g2-m07-l01-c1",
+      "prompt": "Set the paper clock to 3:40 (short hand a little past halfway between 3 and 4, long hand on 8). Say: 'What time does it show? Write it like a digital clock.'",
+      "lookFor": "3:40, written with a colon. Your child counts by 5s to the 8 or knows it, and reads the hour as 3, not 4.",
+      "ifNotYet": "Play Count Around the Clock (in this lesson's hands-on activities) for a few minutes a day for a week, then set a new time.",
+      "standards": ["2.MD.C.7"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g2-m07-l01-c2",
+      "prompt": "Write 10:15 on a sticky note. Say: 'Show me 10:15 on the paper clock.'",
+      "lookFor": "The long hand on 3 and the short hand just past 10, not right on 10 and not on 3.",
+      "ifNotYet": "Do Step 4 of Day 1 again with times at :05, :10 and :15 only, where the short hand is still close to the hour.",
+      "standards": ["2.MD.C.7"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g2-m07-l01-c3",
+      "prompt": "Set the paper clock to 6:55 (short hand almost at 7, long hand on 11). Say: 'What time is it? How do you know the hour?'",
+      "lookFor": "6:55, with a reason such as 'the short hand hasn't got to 7 yet'.",
+      "ifNotYet": "Move the hands slowly from 6:00 to 7:00 together, stopping every 5 minutes to say the time, so your child sees the short hand creep toward 7. Try again on a new day.",
+      "standards": ["2.MD.C.7"],
+      "milestone": "3 of 3 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m07-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Tell time to five minutes",
+        "instructions_parent": "Your child reads each clock and writes the answer. For 8 and 9 they draw the hands on the blank clock: a long minute hand and a short hour hand. Ask them to say the hour first, then count the minutes by 5s.",
+        "items": [
+          {"type": "problem", "text": "The long hand points to 4. How many minutes after the hour?", "answer": "box"},
+          {"type": "problem", "text": "Hana's swim lesson starts when the long hand points to 9. How many minutes after the hour is that?", "answer": "box"},
+          {"type": "problem", "text": "The cookies come out at 35 minutes after the hour. Which number will the long hand point to?", "answer": "box"},
+          {"type": "problem", "text": "Soccer practice starts now. The short hand is just past 5. The long hand points to 3. What time is it?", "answer": "box", "visual": {"kind": "clock", "hour": 5, "minute": 15, "size": 1.15}},
+          {"type": "problem", "text": "The short hand is about halfway between 7 and 8. The long hand points to 6. What time is it?", "answer": "box", "visual": {"kind": "clock", "hour": 7, "minute": 30, "size": 1.15}},
+          {"type": "problem", "text": "The bakery clock's short hand is between 11 and 12. The long hand points to 8. What time is it?", "answer": "box", "visual": {"kind": "clock", "hour": 11, "minute": 40, "size": 1.15}},
+          {"type": "problem", "text": "The short hand is almost at 10. The long hand points to 11. What time is it?", "answer": "box", "visual": {"kind": "clock", "hour": 9, "minute": 55, "size": 1.15}},
+          {"type": "problem", "text": "Set the clock to 12:20. Draw the hands.", "answer": "none", "visual": {"kind": "clock", "size": 1.15}},
+          {"type": "problem", "text": "Diego's bus comes at 8:05. Set the clock to 8:05. Draw the hands.", "answer": "none", "visual": {"kind": "clock", "size": 1.15}},
+          {"type": "choice", "text": "Auntie Noor arrives at 3:50 and Uncle Kofi at 4:10. Which time is later? Circle it.", "choices": ["3:50", "4:10"]}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "The long hand tells the minutes. Each number on the clock is 5 more minutes: 5, 10, 15, 20.", "show": [{"text": "1 is 5 minutes"}, {"text": "2 is 10 minutes"}, {"text": "3 is 15 minutes"}]},
+      {
+        "type": "number-line",
+        "say": "Count by 5s all the way around the clock. Which minutes are missing?",
+        "from": 0,
+        "to": 60,
+        "step": 5,
+        "missing": [25, 40, 50],
+        "options": [24, 25, 40, 50],
+        "hints": [
+          "Point to each mark and count by 5s from 0. What do you say after 20?",
+          "Counting by 5s, every number ends in 0 or 5. Which option does not?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The long hand points to 7. How many minutes after the hour is that?",
+        "options": [{"numeral": 7}, {"numeral": 30}, {"numeral": 35}],
+        "answer": 2,
+        "hints": [
+          "Start at the 1 and count by 5s, touching each number until you reach the 7.",
+          "At the 6 you have 30 minutes. Count one more 5. Where do you land?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The short hand is just past 4. The long hand points to 2. What time is it?",
+        "options": [{"text": "4:10"}, {"text": "2:20"}, {"text": "4:02"}],
+        "answer": 0,
+        "hints": [
+          "The short hand tells the hour. Which number has it just passed?",
+          "The long hand on 2 means count by 5s two times. How many minutes is that?"
+        ],
+        "praise": "You used the short hand for the hour and counted by 5s for the minutes."
+      },
+      {
+        "type": "choose",
+        "say": "The short hand is between 8 and 9. The long hand points to 9. What time is it?",
+        "options": [{"text": "9:45"}, {"text": "8:45"}, {"text": "8:09"}],
+        "answer": 1,
+        "hints": [
+          "Has the short hand reached 9 yet? Which hour is it still?",
+          "Count by 5s from the 1 to the 9. How many minutes is that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "It is 6:25. Where does the long hand point?",
+        "options": [{"text": "To the 5"}, {"text": "To the 6"}, {"text": "To the 25"}],
+        "answer": 0,
+        "hints": [
+          "Is there a 25 on the clock? The long hand has to point to a number that is there.",
+          "Count by 5s around the clock: 5, 10, 15, 20, 25. Which number were you touching when you said 25?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The short hand is almost at 3. The long hand points to 11. What time is it?",
+        "options": [{"text": "3:55"}, {"text": "2:55"}, {"text": "11:15"}],
+        "answer": 1,
+        "hints": [
+          "Almost at 3 means it has not got to 3 yet. Which hour is it still?",
+          "The long hand on 11 is one number before the top. Count by 5s to the 11. How many minutes?"
+        ],
+        "praise": "You read the hour carefully, even with the short hand so close to the next number."
+      },
+      {
+        "type": "order",
+        "say": "Put these times in order, from the earliest to the latest.",
+        "items": [{"text": "7:05"}, {"text": "7:20"}, {"text": "7:35"}, {"text": "7:50"}],
+        "hints": [
+          "They are all in the 7 o'clock hour. Look at the minutes. Which is the smallest?",
+          "More minutes after 7 means later. Put the minutes in order from small to big."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You told time to five minutes. Great counting by 5s.",
+        "offscreen": "Next time you see a clock with hands, tell your grown-up the time, then check it on a digital clock."
+      }
+    ]
+  }
+}

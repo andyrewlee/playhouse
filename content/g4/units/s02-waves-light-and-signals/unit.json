@@ -1,0 +1,149 @@
+{
+  "id": "g4-s02",
+  "number": 61,
+  "title": "Waves, light and signals",
+  "theme": "How do waves carry energy and messages? Make waves in water, rope and paper, trace the path of light into the eye, and send a picture through a closed door with a code.",
+  "lessons": [
+    "g4-s02-l01",
+    "g4-s02-l02",
+    "g4-s02-l03",
+    "g4-s02-l04"
+  ],
+  "guide": [
+    {
+      "heading": "Learn it yourself first",
+      "file": "parent-guide.md",
+      "nest": true
+    },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g4-s02-check-01",
+      "prompt": "Say: 'A beach ball floats far from shore, where the waves don't break. Wave after wave goes past. What does the ball do? What do the waves carry?'",
+      "lookFor": "It bobs up and down near the same place. The waves carry energy, not the water or the ball.",
+      "ifNotYet": "Revisit g4-s02-l01. Mark the cork's place with tape and make ten waves, once a day, with your child predicting first.",
+      "standards": [
+        "4-PS4-1"
+      ],
+      "lessons": [
+        "g4-s02-l01"
+      ]
+    },
+    {
+      "id": "g4-s02-check-02",
+      "prompt": "Hand over paper and a pencil. Say: 'Draw a wave with its resting line. Label an amplitude and a wavelength. Now draw another with the same wavelength and a bigger amplitude.'",
+      "lookFor": "Amplitude runs from the resting line to a crest and wavelength from crest to crest. The second wave is taller, with its crests the same distance apart.",
+      "ifNotYet": "Revisit g4-s02-l02. Make two strips with the wave machine, changing only how far the marker moves, and label both.",
+      "standards": [
+        "4-PS4-1"
+      ],
+      "lessons": [
+        "g4-s02-l02"
+      ]
+    },
+    {
+      "id": "g4-s02-check-03",
+      "prompt": "Say: 'It's night, and you're reading under a lamp. Draw how the light lets you see the page.'",
+      "lookFor": "Arrows go from the lamp to the page and from the page to the eye.",
+      "ifNotYet": "Revisit g4-s02-l03. Stretch the yarn from lamp to page to cheek and add the arrows by hand, then draw it.",
+      "standards": [
+        "4-PS4-2"
+      ],
+      "lessons": [
+        "g4-s02-l03"
+      ]
+    },
+    {
+      "id": "g4-s02-check-04",
+      "prompt": "Say: 'Clap means dark and tap means white. Send me this row: dark, white, white, dark, dark. Now tell me a shorter way to send a row that has 10 white squares.'",
+      "lookFor": "Clap, tap, tap, clap, clap. A shorter way is to say a number, such as '10 white'.",
+      "ifNotYet": "Revisit g4-s02-l04. Send one row a day both ways and count the signals each way needs.",
+      "standards": [
+        "4-PS4-3"
+      ],
+      "lessons": [
+        "g4-s02-l04"
+      ]
+    },
+    {
+      "id": "g4-s02-check-05",
+      "prompt": "Say: 'You made a code with a flashlight. How would you find out if long flashes or short flashes make fewer mistakes? Tell me your whole test.'",
+      "lookFor": "Same picture or message, same people, place and distance, and only the flash length changes. Tries each more than once, counts mistakes, and uses the result to improve the code.",
+      "ifNotYet": "Revisit g4-s02-l04. Plan an unfair test on purpose, find what's wrong with it, and fix one thing at a time.",
+      "standards": [
+        "3-5-ETS1-3"
+      ],
+      "lessons": [
+        "g4-s02-l04"
+      ]
+    },
+    {
+      "id": "g4-s02-check-06",
+      "prompt": "Say: 'My cat hides behind the couch. The room is bright. Why can't I see her? Tell me two ways I could, without moving the couch.'",
+      "lookFor": "Light bouncing off the cat is blocked by the couch. Move to where the path is clear, or use a mirror to send the light to the eye.",
+      "ifNotYet": "Revisit g4-s02-l03. Hide a toy behind a book and find it with a mirror, saying the path of the light each time.",
+      "standards": [
+        "4-PS4-2"
+      ],
+      "lessons": [
+        "g4-s02-l03"
+      ]
+    },
+    {
+      "id": "g4-s02-check-07",
+      "prompt": "Say: 'A ship at night needs to tell another ship it needs help. It could use a flashing light or a horn. Compare them. When would each one be better?'",
+      "lookFor": "Light works at a distance in the clear and in noise, but fog or a hill blocks it. A horn works in fog and around corners, but it's hard to hear far away or in a storm. Both need a pattern that both ships know.",
+      "ifNotYet": "Revisit g4-s02-l04. List three ways to send one message, and for each say when it would fail.",
+      "standards": [
+        "4-PS4-3"
+      ],
+      "lessons": [
+        "g4-s02-l04"
+      ]
+    },
+    {
+      "id": "g4-s02-check-08",
+      "prompt": "Say: 'Two teams sent the same picture. Team A took 40 seconds and had 9 wrong squares. Team B took 60 seconds and had 1. Which code would you work on, and what would you change and test next?'",
+      "lookFor": "Any choice with a reason from the numbers, and one change to test next in the same way as before.",
+      "ifNotYet": "Revisit g4-s02-l04. Look at your own table of times and mistakes, choose one change, and run it again.",
+      "standards": [
+        "3-5-ETS1-3"
+      ],
+      "lessons": [
+        "g4-s02-l04"
+      ]
+    },
+    {
+      "id": "g4-s02-check-m1",
+      "prompt": "Say: 'Lightning flashes, and then thunder makes the window buzz. Tell me what waves carried to your eyes and to the window. How could the thunder's wave be bigger?'",
+      "lookFor": "Light came straight from the lightning into the eyes. Sound carried energy through the air and shook the window. Louder thunder has a bigger amplitude, and so more energy.",
+      "ifNotYet": "Revisit g4-s02-l01 and g4-s02-l03. Bang a pot softly and loudly beside the rice drum, and say which wave has the bigger amplitude.",
+      "standards": [
+        "4-PS4-1",
+        "4-PS4-2"
+      ],
+      "lessons": [
+        "g4-s02-l01",
+        "g4-s02-l02",
+        "g4-s02-l03"
+      ]
+    },
+    {
+      "id": "g4-s02-check-m2",
+      "prompt": "Say: 'You want to send a smiley face from your window to your friend's window at night. Explain your code, how the light gets to your friend's eye, and how you'd test and improve it.'",
+      "lookFor": "Cuts the picture into squares with a signal for each. Light goes from the flashlight straight to the friend's eye. Tests it with the same picture, counts mistakes and changes one thing.",
+      "ifNotYet": "Revisit g4-s02-l03 and g4-s02-l04. Do it for real across a dark room with a 4 by 4 picture.",
+      "standards": [
+        "4-PS4-2",
+        "4-PS4-3",
+        "3-5-ETS1-3"
+      ],
+      "lessons": [
+        "g4-s02-l03",
+        "g4-s02-l04"
+      ]
+    }
+  ]
+}

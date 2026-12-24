@@ -1,0 +1,130 @@
+{
+  "id": "k3-s01-l03",
+  "order": 3,
+  "title": "Change its path",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["K-PS2-2"],
+  "objective": "Your child turns a rolling ball with a push from the side, then builds a slanted bumper that sends the ball around a corner to a hidden cup. They test it with five rolls, look at the hits and misses, and say whether it works and what to change.",
+  "objectiveChild": "I can make a rolling ball go a new way, and test if my idea works.",
+  "durationMin": 19,
+  "sessions": 2,
+  "materials": [
+    "A ball about the size of an orange, or a tennis ball",
+    "A big cardboard box",
+    "Four plastic cups",
+    "Two or three hardcover books",
+    "A wooden spoon",
+    "Tape",
+    "Paper and crayons"
+  ],
+  "vocabulary": [
+    { "word": "path", "meaning": "The way something goes, from start to end." },
+    { "word": "bumper", "meaning": "Something that bounces a thing and sends it a new way." },
+    { "word": "test", "meaning": "Something you try to find out what happens." }
+  ],
+  "prerequisites": ["k3-s01-l02"],
+  "checks": [
+    {
+      "id": "k3-s01-l03-c1",
+      "prompt": "Put a block on the floor, off to the side. Say: 'I'll roll the ball straight. Use this book to send it to the block.' Roll four times and make a mark for each hit or miss.",
+      "lookFor": "Slants the book so the ball turns toward the block, and moves the book after a miss.",
+      "ifNotYet": "Be the ball. Walk to the book and turn toward the block. Then turn the book together and try again the next day.",
+      "standards": ["K-PS2-2"],
+      "milestone": "Builds something that changes a path, and uses tests to say if it works."
+    },
+    {
+      "id": "k3-s01-l03-c2",
+      "prompt": "Draw two rows: 4 smiles and 1 line, then 2 smiles and 3 lines. Say: 'A smile is a hit. Which bumper works better? How do you know?'",
+      "lookFor": "Picks the first row because it has more hits.",
+      "ifNotYet": "Match the smiles in the two rows one to one and ask which has more. Then make rows like these with your own rolls.",
+      "standards": ["K-PS2-2"],
+      "milestone": "Builds something that changes a path, and uses tests to say if it works."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-s01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Change its path",
+        "instructions_parent": "Read each one aloud. You need a ball for number 1. In number 4, count the smiles together if that helps. Any bumper that makes sense is right in number 5.",
+        "items": [
+          { "type": "oral", "text": "Roll a ball slowly. Give it one push to change its path." },
+          { "type": "problem", "text": "A ball is rolling straight and nothing touches it. Circle the path it will take: A or B.", "answer": "none", "visual": { "kind": "figure", "width": 6, "height": 1.35, "shapes": [
+            { "circle": [0.5, 0.35, 0.25], "fill": "yellow" }, { "line": [0.85, 0.35, 1.7, 0.35], "width": 3 },
+            { "line": [1.9, 0.35, 4.9, 0.35], "arrow": "end", "dash": true, "width": 2 }, { "text": "A", "at": [5.2, 0.26], "size": 20, "bold": true },
+            { "line": [1.9, 0.45, 2.8, 0.55, 3.5, 0.8, 3.9, 1.15], "arrow": "end", "dash": true, "width": 2 }, { "text": "B", "at": [4.1, 1.08], "size": 20, "bold": true } ] } },
+          { "type": "oral", "text": "How did Rosie keep the ball out of the net? Tell me with your hands." },
+          { "type": "problem", "text": "A smile is a hit. A line is a miss. Circle the bumper that works better.", "answer": "none", "visual": { "kind": "figure", "width": 6, "height": 1.3, "shapes": [
+            { "text": "Bumper 1", "at": [0.1, 0.9], "size": 15 },
+            { "circle": [1.8, 0.97, 0.22] }, { "line": [1.69, 0.93, 1.76, 0.86, 1.84, 0.86, 1.91, 0.93] }, { "circle": [1.73, 1.04, 0.02], "fill": "dark" }, { "circle": [1.87, 1.04, 0.02], "fill": "dark" },
+            { "line": [2.4, 0.97, 2.8, 0.97], "width": 3 }, { "line": [3.2, 0.97, 3.6, 0.97], "width": 3 }, { "line": [4.0, 0.97, 4.4, 0.97], "width": 3 }, { "line": [4.8, 0.97, 5.2, 0.97], "width": 3 },
+            { "text": "Bumper 2", "at": [0.1, 0.22], "size": 15 },
+            { "circle": [1.8, 0.29, 0.22] }, { "line": [1.69, 0.25, 1.76, 0.18, 1.84, 0.18, 1.91, 0.25] }, { "circle": [1.73, 0.36, 0.02], "fill": "dark" }, { "circle": [1.87, 0.36, 0.02], "fill": "dark" },
+            { "circle": [2.6, 0.29, 0.22] }, { "line": [2.49, 0.25, 2.56, 0.18, 2.64, 0.18, 2.71, 0.25] }, { "circle": [2.53, 0.36, 0.02], "fill": "dark" }, { "circle": [2.67, 0.36, 0.02], "fill": "dark" },
+            { "line": [3.2, 0.29, 3.6, 0.29], "width": 3 },
+            { "circle": [4.2, 0.29, 0.22] }, { "line": [4.09, 0.25, 4.16, 0.18, 4.24, 0.18, 4.31, 0.25] }, { "circle": [4.13, 0.36, 0.02], "fill": "dark" }, { "circle": [4.27, 0.36, 0.02], "fill": "dark" },
+            { "circle": [5.0, 0.29, 0.22] }, { "line": [4.89, 0.25, 4.96, 0.18, 5.04, 0.18, 5.11, 0.25] }, { "circle": [4.93, 0.36, 0.02], "fill": "dark" }, { "circle": [5.07, 0.36, 0.02], "fill": "dark" } ] } },
+          { "type": "problem", "text": "The ball has to get to the star, but there's a wall in the way. Draw a bumper. Then draw the ball's path.", "answer": "none", "visual": { "kind": "figure", "width": 6, "height": 1.4, "shapes": [
+            { "rect": [0, 0, 6, 1.4], "stroke": "soft" },
+            { "circle": [0.6, 0.5, 0.25], "fill": "yellow" }, { "rect": [2.8, 0.02, 0.3, 0.85], "fill": "stone" }, { "text": "wall", "at": [2.95, 0.94], "size": 12, "align": "center" },
+            { "poly": [5.2, 0.85, 5.28, 0.62, 5.52, 0.62, 5.33, 0.47, 5.4, 0.24, 5.2, 0.38, 5.0, 0.24, 5.07, 0.47, 4.88, 0.62, 5.12, 0.62], "fill": "yellow" } ] } }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 5,
+    "screens": [
+      { "type": "show", "say": "A rolling ball goes straight until something pushes it a new way.", "show": { "picture": "ball" } },
+      {
+        "type": "choose",
+        "say": "A ball rolls across a flat floor. Nothing touches it. How does it go?",
+        "options": [{ "text": "straight" }, { "text": "around a corner" }],
+        "answer": 0,
+        "hints": ["Can a ball turn all by itself?", "It needs a push from the side to turn. Did it get one?"]
+      },
+      {
+        "type": "choose",
+        "say": "The ball is rolling to the tree. You want it to go to the house. What should you do?",
+        "options": [{ "text": "wait for it to turn" }, { "text": "push it from the side" }],
+        "answer": 1,
+        "hints": ["Will the ball turn on its own?", "A push can change its path. Where should the push come from?"]
+      },
+      {
+        "type": "choose",
+        "say": "A ball hits a wall and bounces off. What pushed the ball the new way?",
+        "options": [{ "text": "the ball did" }, { "text": "nothing did" }, { "text": "the wall did" }],
+        "answer": 2,
+        "hints": ["What was the ball touching when it turned?", "Push on a wall. Feel it push back on your hands?"]
+      },
+      {
+        "type": "choose",
+        "say": "You rolled the ball five times, and it missed every time. What should you do next?",
+        "options": [{ "text": "change one thing and test again" }, { "text": "say it works" }, { "text": "roll with your eyes shut" }],
+        "answer": 0,
+        "hints": ["Is your idea doing its job yet?", "Misses are clues. What do builders do with a clue?"]
+      },
+      {
+        "type": "choose",
+        "say": "One bumper hit the cup 1 time. Another bumper hit it 4 times. Both had five rolls. Which one works better?",
+        "options": [{ "dots": 1 }, { "dots": 4 }],
+        "answer": 1,
+        "hints": ["Do you want more hits or fewer hits?", "Which is more, 1 or 4?"]
+      },
+      {
+        "type": "sort",
+        "say": "Does it change the ball's path, or not?",
+        "bins": [{ "text": "New path" }, { "text": "Same path" }],
+        "items": [
+          { "text": "a kick from the side", "bin": 0 },
+          { "text": "shouting at it", "bin": 1 },
+          { "text": "a slanted book", "bin": 0 },
+          { "text": "looking at it", "bin": 1 }
+        ],
+        "hints": ["Which ones really push on the ball?", "Shouting and looking don't push the ball. A kick does."]
+      },
+      { "type": "done", "say": "You can change a path!", "offscreen": "Roll a ball into a corner. Point first: where will it come out?" }
+    ]
+  }
+}

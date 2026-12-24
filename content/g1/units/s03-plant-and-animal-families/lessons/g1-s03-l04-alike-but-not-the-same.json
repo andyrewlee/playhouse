@@ -1,0 +1,117 @@
+{
+  "id": "g1-s03-l04",
+  "order": 4,
+  "title": "Alike but not the same",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["1-LS3-1"],
+  "objective": "Your child looks closely at beans and leaves of one kind, finds what they share and what makes each one different, and uses that to explain that young plants and animals are like their parents but not exactly the same.",
+  "objectiveChild": "I can tell how young plants and animals are like their parents and how they are different.",
+  "durationMin": 22,
+  "sessions": 3,
+  "materials": [
+    "A handful of dried pinto beans",
+    "6 leaves from the same plant",
+    "A ruler",
+    "A picture of an animal with its young",
+    "A coin",
+    "Paper and crayons"
+  ],
+  "vocabulary": [
+    { "word": "alike", "meaning": "The same in some ways." },
+    { "word": "different", "meaning": "Not the same." },
+    { "word": "young", "meaning": "New babies of an animal or a plant." },
+    { "word": "calf", "meaning": "A baby giraffe, cow or elephant." }
+  ],
+  "prerequisites": ["g1-s03-l03"],
+  "checks": [
+    {
+      "id": "g1-s03-l04-c1",
+      "prompt": "Show a picture of an animal with its young. Say: 'How is the young one like its parent? How is it not the same? What did you look at to tell?'",
+      "lookFor": "At least one thing that is alike and one that is different, both of which can be seen in the picture.",
+      "ifNotYet": "Look at one feature at a time: size, color, ears, tail. Say 'same' or 'different' for each, then ask the whole question again.",
+      "standards": ["1-LS3-1"],
+      "milestone": "Uses what they see to tell how young are like their parents but not the same."
+    },
+    {
+      "id": "g1-s03-l04-c2",
+      "prompt": "Put out three leaves from one plant and one leaf from another kind. Say: 'Which leaf doesn't belong to this plant? How do you know, if the others aren't all the same?'",
+      "lookFor": "Finds the odd leaf by a big thing such as its shape, and says the others differ only in small things such as size.",
+      "ifNotYet": "Trace each leaf. Compare the outlines first, and then the sizes. Try it with new leaves in a few days.",
+      "standards": ["1-LS3-1"],
+      "milestone": "Uses what they see to tell how young are like their parents but not the same."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-s03-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Alike but not the same",
+        "instructions_parent": "Read each question aloud. In 5, look for puppies that share something with their mother and also have something of their own.",
+        "items": [
+          { "type": "problem", "text": "You plant a pinto bean. What kind of plant will grow?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Two leaves come from the same tree. Will they be exactly the same? Tell why you think so.", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "Tell two ways that a kitten is like its mother." },
+          { "type": "oral", "text": "Tell one way that a kitten may be different from its mother." },
+          { "type": "problem", "text": "Here is a mother dog: brown, with long ears and one white foot. Draw two of her puppies. Make them like her, but not just the same.", "answer": "space", "space": 1.7 },
+          { "type": "problem", "text": "An egg is in a nest. A robin laid it. Could a duck hatch out of it? How do you know?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Luis sees two brown rabbits and says, \"They look the same, so they are the same.\" What could he look at to tell them apart?", "answer": "lines", "lines": 1 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Young animals and plants are like their parents. Are they just the same?", "show": [{ "picture": "dog" }, { "picture": "pup" }] },
+      {
+        "type": "choose",
+        "say": "A cat has babies. What will they be?",
+        "options": [{ "text": "puppies" }, { "text": "kittens" }, { "text": "any animal at all" }],
+        "answer": 1,
+        "hints": ["Young animals are the same kind as their parents.", "What do we call baby cats?"]
+      },
+      {
+        "type": "choose",
+        "say": "A brown dog has four puppies. What will they look like?",
+        "options": [{ "text": "They will all look just the same." }, { "text": "They will look like ducks." }, { "text": "They will be alike, but not all the same." }],
+        "answer": 2,
+        "hints": ["Have you seen puppies in a litter? Were they all one color?", "They share a mother, but each one is its own puppy."]
+      },
+      {
+        "type": "choose",
+        "say": "You plant a sunflower seed. What will grow?",
+        "options": [{ "text": "a sunflower" }, { "text": "a rose" }, { "text": "a carrot" }],
+        "answer": 0,
+        "hints": ["What kind of plant did the seed come from?", "Young plants are the same kind as their parent."]
+      },
+      {
+        "type": "sort",
+        "say": "A calf and its mother are both giraffes. Will this be the same for both, or could it be different?",
+        "bins": [{ "text": "Same" }, { "text": "Could be different" }],
+        "items": [
+          { "text": "has four legs", "bin": 0 },
+          { "text": "the shape of each spot", "bin": 1 },
+          { "text": "has a long neck", "bin": 0 },
+          { "text": "how tall it is now", "bin": 1 }
+        ],
+        "hints": ["Do all giraffes have this?", "Small things can change from one giraffe to the next."]
+      },
+      {
+        "type": "choose",
+        "say": "Two leaves grew on the same tree. What is most likely true?",
+        "options": [{ "text": "They have a like shape, but not the same size." }, { "text": "They are exactly the same." }, { "text": "One is a pine needle and one is a tulip leaf." }],
+        "answer": 0,
+        "hints": ["Think of the big thing, the shape, and a small thing, the size.", "Things from one tree are alike, but not copies."]
+      },
+      {
+        "type": "choose",
+        "say": "Two rabbits look alike. How can you tell them apart?",
+        "options": [{ "text": "You can't." }, { "text": "Look closely for small things." }, { "text": "Count their legs." }],
+        "answer": 1,
+        "hints": ["Do both rabbits have the same number of legs?", "Think of how you could find one bean in a crowd."]
+      },
+      { "type": "done", "say": "Alike, but not the same. You looked closely!", "offscreen": "Find two leaves from the same plant. Tell one way they are alike and one way they are not." }
+    ]
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "id": "g5-m08-l02",
+  "order": 2,
+  "title": "Customary conversions with fractions and leftovers",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.MD.A.1", "MP6"],
+  "objective": "Your child converts customary units of length (inches, feet, yards), weight (ounces, pounds), liquid volume (cups, pints, quarts, gallons) and time (minutes, hours) in both directions. Going to a smaller unit, they multiply, including fractions of a unit (2 1/4 lb = 36 oz). Going to a bigger unit, they divide and write the leftover as a smaller unit or as a fraction (30 in = 2 ft 6 in = 2 1/2 ft).",
+  "objectiveChild": "I can change customary units to bigger or smaller units and write the leftover as a fraction or a smaller unit.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A 12 inch ruler",
+    "A tape measure",
+    "Masking tape",
+    "A marker",
+    "A 1 pound box of butter with four sticks, or a drawing of one",
+    "A clock with hands, or a paper plate clock",
+    "Sticky notes",
+    "Index cards",
+    "Paper and a pencil", "For the games: two dice, a 1 cup measure, a towel, and pint, quart and gallon containers"
+  ],
+  "vocabulary": [
+    {"word": "customary units", "meaning": "The units used every day in the United States, such as inches, feet, pounds, cups and gallons."},
+    {"word": "remainder", "meaning": "What is left over after you make as many whole groups as you can. In 30 inches there are 2 whole feet and 6 inches left over."},
+    {"word": "mixed number", "meaning": "A whole number and a fraction together, such as 2 1/2 feet."},
+    {"word": "conversion factor", "meaning": "The number of small units in one big unit, such as 12 inches in a foot or 16 ounces in a pound."}
+  ],
+  "prerequisites": ["g5-m08-l01", "g4-m11-l02"],
+  "checks": [
+    {
+      "id": "g5-m08-l02-c1",
+      "prompt": "Write on paper: 54 in = ? ft. Say: 'Write the answer two ways: in feet and inches, and as a mixed number of feet.'",
+      "lookFor": "4 ft 6 in and 4 1/2 ft. Your child makes 4 groups of 12 inches, has 6 inches left, and says 6 inches is 6/12 or 1/2 of a foot.",
+      "ifNotYet": "Lay a ruler down four times along a 54 inch strip of paper and look at the leftover. Ask 'What part of a foot is left?' Do one leftover conversion a day for a week, then ask again.",
+      "standards": ["5.MD.A.1"],
+      "milestone": "All checks right on one day, with a reason for each."
+    },
+    {
+      "id": "g5-m08-l02-c2",
+      "prompt": "Say: 'A puppy weighs 2 3/4 pounds. How many ounces is that?'",
+      "lookFor": "44 oz. Your child finds 2 × 16 = 32 and 3/4 of 16 = 12, then adds: 32 + 12 = 44.",
+      "ifNotYet": "Draw two bars of 16 ounces and a third bar split into fourths of 16. Ask 'How many ounces in each fourth? In three fourths?' Ask again on a new day.",
+      "standards": ["5.MD.A.1"],
+      "milestone": "All checks right on one day, with a reason for each."
+    },
+    {
+      "id": "g5-m08-l02-c3",
+      "prompt": "Say: 'Teddy says 2 feet 6 inches is the same as 2.6 feet. Is Teddy right?'",
+      "lookFor": "No. 6 inches is half a foot, so 2 ft 6 in = 2 1/2 ft = 2.5 ft. A foot has 12 inches, not 10, so the inches can't go straight after the decimal point.",
+      "ifNotYet": "Show a 12 inch ruler and point to 6 inches. Ask 'What fraction of the ruler is this? Is it 6 tenths?' Ask again on a new day.",
+      "standards": ["5.MD.A.1"],
+      "milestone": "All checks right on one day, with a reason for each."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m08-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Customary conversions with fractions and leftovers",
+        "instructions_parent": "Your child fills in each box. For problems 5 and 6 they write the answer both ways: with a leftover, then as a mixed number.",
+        "items": [
+          {"type": "equation", "text": "Yusuf's skateboard ramp is 5 ft long.", "expression": "5 ft = ___ in"},
+          {"type": "equation", "expression": "3 lb = ___ oz"},
+          {"type": "equation", "expression": "9 yd = ___ ft"},
+          {"type": "equation", "expression": "3 gal = ___ qt"},
+          {"type": "equation", "text": "Zainab's little brother is 45 inches tall.", "expression": "45 in = ___ ft ___ in = ___ ft"},
+          {"type": "equation", "text": "A cantaloupe weighs 40 oz.", "expression": "40 oz = ___ lb ___ oz = ___ lb"},
+          {"type": "equation", "text": "Swim practice lasts 2/3 of an hour.", "expression": "2/3 hr = ___ min"},
+          {"type": "equation", "expression": "3 1/4 gal = ___ qt"},
+          {"type": "equation", "expression": "9 c = ___ pt"},
+          {"type": "problem", "text": "Lucía's cape pattern needs 80 inches of fabric. Lucía has 2 1/3 yards. Which is longer, 2 1/3 yards or 80 inches? By how much?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "12 inches make 1 foot. 30 inches is 2 feet with 6 inches left over. 6 inches is half a foot, so 30 inches is 2 and a half feet.", "show": [{"text": "30 in = 2 ft 6 in"}, {"text": "30 in = 2 1/2 ft"}]},
+      {
+        "type": "equation",
+        "say": "Each foot is 12 inches. How many inches are in 4 feet?",
+        "a": 4,
+        "b": 12,
+        "op": "×",
+        "options": [16, 36, 48],
+        "answer": 48,
+        "hints": [
+          "Is an inch bigger or smaller than a foot? Will there be more inches or fewer?",
+          "You need 12 inches for each of the 4 feet. Multiply."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Change 30 inches to feet.",
+        "options": [{"text": "2.6 ft"}, {"text": "2 1/2 ft"}, {"text": "3 1/2 ft"}],
+        "answer": 1,
+        "hints": [
+          "How many whole feet fit in 30 inches? Count by 12: 12, 24. What is left over?",
+          "The leftover inches are part of a foot. What fraction of 12 inches is 6 inches?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A puppy weighs 2 1/4 pounds. How many ounces is that?",
+        "options": [{"text": "32 oz"}, {"text": "9 oz"}, {"text": "36 oz"}],
+        "answer": 2,
+        "hints": [
+          "A pound is 16 ounces. How many ounces are in 2 pounds?",
+          "Now find 1/4 of 16 ounces and add it on."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A pitcher holds 12 cups. There are 2 cups in a pint. How many pints does the pitcher hold?",
+        "a": 12,
+        "b": 2,
+        "op": "÷",
+        "options": [6, 10, 24],
+        "answer": 6,
+        "hints": [
+          "Is a pint bigger or smaller than a cup? Will there be more pints or fewer?",
+          "Make groups of 2 cups. How many groups of 2 are in 12?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the same as 10 quarts?",
+        "options": [{"text": "2 gallons 2 quarts"}, {"text": "2.2 gallons"}, {"text": "40 gallons"}],
+        "answer": 0,
+        "hints": [
+          "4 quarts make 1 gallon. Is a gallon bigger or smaller than a quart?",
+          "How many whole gallons fit in 10 quarts? How many quarts are left over?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A movie is 135 minutes long. How long is that in hours?",
+        "options": [{"text": "1 3/4 hours"}, {"text": "2 1/4 hours"}, {"text": "2.35 hours"}],
+        "answer": 1,
+        "hints": [
+          "An hour is 60 minutes. How many whole hours fit in 135 minutes?",
+          "After 2 hours, 15 minutes are left. What fraction of 60 minutes is 15 minutes?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these lengths in order from shortest to longest.",
+        "items": [{"text": "20 in"}, {"text": "2 ft"}, {"text": "1 yd"}, {"text": "40 in"}],
+        "hints": [
+          "Change them all to inches first. A foot is 12 inches and a yard is 36 inches.",
+          "2 feet is 24 inches. Where does 24 go between 20 and 40?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You changed customary units and wrote the leftovers as fractions.",
+        "offscreen": "Measure your height in inches. Write it in feet and inches, and as a mixed number of feet."
+      }
+    ]
+  }
+}

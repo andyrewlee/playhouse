@@ -1,0 +1,309 @@
+{
+  "id": "k3-f05-l02",
+  "order": 2,
+  "title": "Short a, i or o?",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 14,
+  "standards": ["RF.K.3.d", "RF.K.3.b", "PK.CS"],
+  "objective": "Your child reads sets of words that differ only in the vowel (hat/hit/hot, tap/tip/top, pat/pit/pot, map/mop), names the letter that is different and its sound, and sorts words by their middle sound /a/, /i/ or /o/.",
+  "objectiveChild": "I can tell hat, hit and hot apart by the middle letter.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Letter tiles (a, i, o, h, t, p, m, s, d, g, b, l)",
+    "Word cards: short a, i and o",
+    "Three-group sorting mat",
+    "Picture cards: hat, hot, map, mop, pot, pan, pin, top",
+    "Three bowls or plates labeled a, i, o",
+    "Sticky notes and a pencil",
+    "A cooking pot",
+    "A hat",
+    "A die"
+  ],
+  "manipulatives": [
+    "k3-pr-letter-tiles",
+    "k3-pr-word-cards",
+    "k3-pr-sorting-mats",
+    "k3-pr-picture-cards"
+  ],
+  "vocabulary": [
+    {"word": "vowel", "meaning": "The voice letter in the middle: a, i or o so far."},
+    {
+      "word": "triplets",
+      "meaning": "Three words that are almost the same, with just one letter different."
+    },
+    {"word": "same", "meaning": "Just alike."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f05-l02-c1",
+      "prompt": "Show 'tip'. 'Read it.'",
+      "lookFor": "tip",
+      "ifNotYet": "Play body vowels and the three-bowl sort for another day with pictures, then words.",
+      "standards": ["RF.K.3.d", "RF.K.3.b", "PK.CS"],
+      "milestone": "4 of 4, or 3 of 4 with self-correction."
+    },
+    {
+      "id": "k3-f05-l02-c2",
+      "prompt": "Show 'top'. 'Read it.'",
+      "lookFor": "top",
+      "ifNotYet": "Play body vowels and the three-bowl sort for another day with pictures, then words.",
+      "standards": ["RF.K.3.d", "RF.K.3.b", "PK.CS"],
+      "milestone": "4 of 4, or 3 of 4 with self-correction."
+    },
+    {
+      "id": "k3-f05-l02-c3",
+      "prompt": "Show 'hat' and 'hot'. 'Which letter is different? What sounds?'",
+      "lookFor": "The middle letter: a says /a/, o says /o/",
+      "ifNotYet": "Play body vowels and the three-bowl sort for another day with pictures, then words.",
+      "standards": ["RF.K.3.d", "RF.K.3.b", "PK.CS"],
+      "milestone": "4 of 4, or 3 of 4 with self-correction."
+    },
+    {
+      "id": "k3-f05-l02-c4",
+      "prompt": "Say 'sip'. 'What's the middle sound? Which letter?'",
+      "lookFor": "/i/, the letter i",
+      "ifNotYet": "Play body vowels and the three-bowl sort for another day with pictures, then words.",
+      "standards": ["RF.K.3.d", "RF.K.3.b", "PK.CS"],
+      "milestone": "4 of 4, or 3 of 4 with self-correction."
+    },
+    {
+      "id": "k3-f05-l02-c5",
+      "prompt": "Bonus, not counted in the mastery rule: build t, o, p and say 'Robot built tip.' Which letter is wrong?",
+      "lookFor": "o is wrong. It should be i: t, i, p.",
+      "ifNotYet": "Play body vowels and the three-bowl sort for another day with pictures, then words.",
+      "standards": ["PK.CS", "RF.K.3.d"],
+      "milestone": "4 of 4, or 3 of 4 with self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f05-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "a, i or o?",
+        "instructions_parent": "Read each direction to your child. For the word boxes, say the picture's name slowly and they write a letter for each sound; listen especially for the middle. For the cut-and-sort, they read each word themselves before gluing. The sentence at the end they read by themselves, then draw.",
+        "items": [
+          {"type": "word-boxes", "picture": "hat", "boxes": 3},
+          {"type": "word-boxes", "picture": "hot", "boxes": 3},
+          {"type": "word-boxes", "picture": "pot", "boxes": 3},
+          {
+            "type": "cut-sort",
+            "prompt": "Cut out the words. Read each one. Glue it under a, i or o.",
+            "categories": ["a", "i", "o"],
+            "cards": [
+              {"text": "pat"},
+              {"text": "pit"},
+              {"text": "pot"},
+              {"text": "sap"},
+              {"text": "sip"},
+              {"text": "mop"}
+            ]
+          },
+          {"type": "read-sentence", "sentence": "The pot is hot.", "prompt": "Read it. Draw it."}
+        ]
+      }
+    ],
+    "manipulatives": [
+      "k3-pr-letter-tiles",
+      "k3-pr-word-cards",
+      "k3-pr-sorting-mats",
+      "k3-pr-picture-cards"
+    ]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Read the word sound by sound. Then tap its picture.",
+        "word": "log",
+        "options": [{"picture": "leg"}, {"picture": "log"}, {"picture": "lid"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word sound by sound. Then tap its picture.",
+        "word": "pot",
+        "options": [{"picture": "pot"}, {"picture": "pan"}, {"picture": "pin"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to the word. Tap the picture that matches. hot Which one is hot?",
+        "options": [{"picture": "hat"}, {"picture": "hot"}],
+        "answer": 1,
+        "hints": [
+          "Listen to the word again. What vowel sound is in the middle?",
+          "Say each picture name. Which one has that middle sound?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "mop Which one is mop?",
+        "options": [{"picture": "map"}, {"picture": "mop"}],
+        "answer": 1,
+        "hints": [
+          "Listen to the word again. What vowel sound is in the middle?",
+          "Say each picture name. Which one has that middle sound?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "pan Which one is pan?",
+        "options": [{"picture": "pin"}, {"picture": "pan"}, {"picture": "pot"}],
+        "answer": 1,
+        "hints": [
+          "Listen to the word again. What vowel sound is in the middle?",
+          "Say each picture name. Which one has that middle sound?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Build the word. Watch out for the middle letter! Make the word top.",
+        "word": "top",
+        "letters": ["t", "o", "p", "a", "i"],
+        "hints": [
+          "Say top slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of top? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word pin.",
+        "word": "pin",
+        "letters": ["p", "i", "n", "a", "o"],
+        "hints": [
+          "Say pin slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of pin? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word hat.",
+        "word": "hat",
+        "letters": ["h", "a", "t", "i", "o"],
+        "hints": [
+          "Say hat slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of hat? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word log.",
+        "word": "log",
+        "letters": ["l", "o", "g", "a", "i"],
+        "hints": [
+          "Say log slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of log? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "The robot built a word, but one letter is wrong. Find it and fix it. The robot wanted to build hot. Which letter is wrong?",
+        "steps": [{"letter": "h"}, {"letter": "a"}, {"letter": "t"}],
+        "wrong": 1,
+        "fix": {"letter": "o"},
+        "hints": [
+          "Say hot slowly. What sound is in the middle?",
+          "Which vowel says /o/? Is that the one the robot used?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "The robot wanted to build tip. Which letter is wrong?",
+        "steps": [{"letter": "t"}, {"letter": "o"}, {"letter": "p"}],
+        "wrong": 1,
+        "fix": {"letter": "i"},
+        "hints": [
+          "Say tip slowly. What sound is in the middle?",
+          "Which vowel says /i/? Is that the one the robot used?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Look at the middle letter. Read the word and tap its picture.",
+        "word": "map",
+        "options": [{"picture": "mop"}, {"picture": "map"}, {"picture": "mug"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Look at the middle letter. Read the word and tap its picture.",
+        "word": "mop",
+        "options": [{"picture": "map"}, {"picture": "mug"}, {"picture": "mop"}],
+        "answer": 2,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Look at the middle letter. Read the word and tap its picture.",
+        "word": "pot",
+        "options": [{"picture": "pot"}, {"picture": "pan"}, {"picture": "pin"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Read each word. Is the middle sound /a/, /i/ or /o/?",
+        "bins": [{"letter": "a"}, {"letter": "i"}, {"letter": "o"}],
+        "items": [
+          {"text": "hat", "bin": 0},
+          {"text": "hit", "bin": 1},
+          {"text": "hot", "bin": 2},
+          {"text": "tap", "bin": 0},
+          {"text": "tip", "bin": 1},
+          {"text": "top", "bin": 2}
+        ],
+        "hints": [
+          "Find the vowel in the word. Which letter is it?",
+          "Say the word. Does its middle sound match that vowel?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Quick check: look at the middle letter. Read the word and tap its picture.",
+        "word": "hat",
+        "options": [{"picture": "hot"}, {"picture": "hat"}, {"picture": "hut"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Quick check: look at the middle letter. Read the word and tap its picture.",
+        "word": "dog",
+        "options": [{"picture": "dig"}, {"picture": "dog"}, {"picture": "bag"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Vowel Swap: Your child builds 'hat'. You call a vowel: 'Make it o!' They swap and read 'hot'. 'Make it i!' 'hit'. Then they call the vowels and you swap."
+      }
+    ]
+  }
+}

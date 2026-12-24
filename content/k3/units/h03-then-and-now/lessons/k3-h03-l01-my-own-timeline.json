@@ -1,0 +1,99 @@
+{
+  "id": "k3-h03-l01",
+  "order": 1,
+  "title": "My own timeline",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.His.1.K-2"],
+  "objective": "Your child puts events from their own life in order on a string, from the longest ago to now. They use clues such as size and what they could do then, and tell the story with first, next, then and now.",
+  "objectiveChild": "I can put things that happened to me in order.",
+  "durationMin": 18,
+  "sessions": 2,
+  "materials": ["Five or six photos or small things from your child's life", "About 2 meters of string or yarn", "Clothespins or tape", "About 24 small blank cards", "Crayons"],
+  "vocabulary": [
+    { "word": "timeline", "meaning": "A line that shows things in the order they happened." },
+    { "word": "before", "meaning": "Earlier than something else." },
+    { "word": "after", "meaning": "Later than something else." },
+    { "word": "future", "meaning": "The time that hasn't happened yet." }
+  ],
+  "prerequisites": ["k3-h02-l04"],
+  "checks": [
+    {
+      "id": "k3-h03-l01-c1",
+      "prompt": "Give your child four photos or drawings from their life, mixed up. Say: 'Put these in order, from the longest ago to now. How did you decide?'",
+      "lookFor": "Puts all four in order, and gives a clue such as 'I was little there' or 'I couldn't walk yet'.",
+      "ifNotYet": "Compare just two each day: 'Which was longer ago? What's the clue?' Then try three, and then four.",
+      "standards": ["D2.His.1.K-2"],
+      "milestone": "Puts several events in order and tells how they know."
+    },
+    {
+      "id": "k3-h03-l01-c2",
+      "prompt": "Say: 'Tell me about yesterday, with first, next and last.'",
+      "lookFor": "Tells three things that happened, in the right order.",
+      "ifNotYet": "Draw three quick pictures of the day each evening, and have your child line them up and tell them.",
+      "standards": ["D2.His.1.K-2"],
+      "milestone": "Puts several events in order and tells how they know."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-h03-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "My own timeline",
+        "instructions_parent": "Read each one aloud. In number 2 your child writes 1, 2 and 3 in the boxes. Help with the numbers if they ask.",
+        "items": [
+          { "type": "oral", "text": "Tell me three things from your life, in order. Start with the longest ago." },
+          { "type": "problem", "text": "Write 1, 2 and 3 in the boxes to show what came first, next and last.", "answer": "none", "visual": { "kind": "figure", "width": 6, "height": 2.0, "shapes": [
+            { "rect": [0.3, 0.7, 1.5, 0.3], "fill": "ground" }, { "line": [1.05, 1.0, 1.05, 1.55], "width": 3 }, { "circle": [1.05, 1.66, 0.13], "fill": "yellow" },
+            { "circle": [1.05, 1.86, 0.11], "fill": "water" }, { "circle": [1.05, 1.46, 0.11], "fill": "water" }, { "circle": [0.85, 1.66, 0.11], "fill": "water" }, { "circle": [1.25, 1.66, 0.11], "fill": "water" },
+            { "rect": [2.25, 0.7, 1.5, 0.3], "fill": "ground" }, { "circle": [3.0, 0.86, 0.1], "fill": "dark" },
+            { "rect": [4.2, 0.7, 1.5, 0.3], "fill": "ground" }, { "line": [4.95, 1.0, 4.95, 1.3], "width": 3 }, { "poly": [4.95, 1.2, 5.25, 1.45, 5.05, 1.2], "fill": "grass" }, { "poly": [4.95, 1.2, 4.65, 1.45, 4.85, 1.2], "fill": "grass" },
+            { "rect": [0.83, 0.08, 0.45, 0.45], "fill": "#ffffff" }, { "rect": [2.78, 0.08, 0.45, 0.45], "fill": "#ffffff" }, { "rect": [4.73, 0.08, 0.45, 0.45], "fill": "#ffffff" } ] } },
+          { "type": "choice", "text": "Which ring in a tree is the oldest?", "choices": ["the one in the middle", "the one by the bark"] },
+          { "type": "problem", "text": "Draw something from before you could read, and something from this week. Put them in order.", "answer": "space", "space": 1.4 },
+          { "type": "oral", "text": "Ravi says, \"First I rode my bike, then I learned to walk.\" What's wrong with his story? How do you know?" }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 5,
+    "screens": [
+      { "type": "show", "say": "A timeline shows what happened first, next and last.", "show": [{ "picture": "baby" }, { "picture": "kid" }, { "picture": "grandma" }] },
+      {
+        "type": "order",
+        "say": "Which came first in this life? Put them in order.",
+        "items": [{ "picture": "baby" }, { "picture": "kid" }, { "picture": "grandma" }],
+        "hints": ["How does everybody start out?", "First very small, then a child. Who is the oldest?"]
+      },
+      {
+        "type": "order",
+        "say": "Put this in order: seed, sprout, sunflower.",
+        "items": [{ "picture": "seed" }, { "picture": "sprout" }, { "picture": "sunflower" }],
+        "hints": ["What do you put in the ground?", "The flower comes last. What pokes up out of the soil before that?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one did you do first in your life?",
+        "options": [{ "text": "ride a bike" }, { "text": "crawl" }, { "text": "read a word" }],
+        "answer": 1,
+        "hints": ["Which one can a baby do?", "Think about before you could walk."]
+      },
+      {
+        "type": "choose",
+        "say": "You cut across a tree and see rings. Which ring is from when the tree was little?",
+        "options": [{ "text": "the ring in the middle" }, { "text": "the ring by the bark" }],
+        "answer": 0,
+        "hints": ["Does a tree add new wood on the inside, or on the outside?", "New rings go around the old ones. So where is the oldest?"]
+      },
+      {
+        "type": "choose",
+        "say": "Kim lost a tooth. After that, she got a kitten. Which happened before?",
+        "options": [{ "text": "getting the kitten" }, { "text": "losing the tooth" }],
+        "answer": 1,
+        "hints": ["Before means earlier.", "I said after that, she got a kitten. So what had already happened?"]
+      },
+      { "type": "done", "say": "You can put a story in order!", "offscreen": "Tell someone three things about today: first, next and last." }
+    ]
+  }
+}

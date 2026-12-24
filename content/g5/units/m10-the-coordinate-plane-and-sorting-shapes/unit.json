@@ -1,0 +1,106 @@
+{
+  "id": "g5-m10",
+  "number": 10,
+  "title": "The coordinate plane and sorting shapes",
+  "theme": "Build a coordinate plane from two perpendicular number lines, locate and name points with ordered pairs, graph maps and real data in the first quadrant and say what each point means, then see that properties pass down from a family of shapes to every shape inside it and sort shapes into a hierarchy.",
+  "lessons": ["g5-m10-l01", "g5-m10-l02", "g5-m10-l03", "g5-m10-l04", "g5-m10-l05", "g5-m10-l06"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g5-m10-check-01",
+      "prompt": "Hand your child graph paper and a ruler. Say: 'Draw a coordinate plane with both axes numbered 0 to 10. Label the origin, the x-axis and the y-axis. Then plot A at (2, 7) and B at (7, 2), and tell me how you traveled to each one.'",
+      "lookFor": "Two perpendicular axes meeting at 0, with equal spacing and the origin labeled (0, 0). A is 2 units along the x-axis and then 7 units in the direction of the y-axis; B is 7 along and 2 up. Your child says they are different points because the order matters.",
+      "ifNotYet": "Revisit g5-m10-l01. Build the masking tape grid on the floor again and walk each point from the origin, saying 'along the x-axis first, then up'. Play Living Room Grid (in lesson 1) for a week, then ask again on a new day.",
+      "standards": ["5.G.A.1"],
+      "lessons": ["g5-m10-l01"]
+    },
+    {
+      "id": "g5-m10-check-02",
+      "prompt": "Say: 'Every rectangle has 4 right angles and 2 pairs of parallel sides. A square is a rectangle. What do you know about the angles and sides of every square, without measuring? Why?'",
+      "lookFor": "Every square has 4 right angles and 2 pairs of parallel sides, because squares are rectangles and anything true of all rectangles is true of all squares.",
+      "ifNotYet": "Revisit g5-m10-l05. Lay a square card on a rectangle card and check the corners with an index card, then say the rule out loud: 'A square is a rectangle, so it gets everything a rectangle has.' Play Pass It Down (in lesson 5) for a week, then ask again on a new day.",
+      "standards": ["5.G.B.3"],
+      "lessons": ["g5-m10-l05"]
+    },
+    {
+      "id": "g5-m10-check-03",
+      "prompt": "Draw a park map on graph paper. The gate is at the origin, the x-axis points east, the y-axis points north and each unit is 1 block. Mark the pond at (6, 3) and the playground at (2, 5). Say: 'What do the pond's coordinates tell you about where it is? How many blocks east of the playground is the pond?'",
+      "lookFor": "The pond is 6 blocks east and 3 blocks north of the gate. It is 4 blocks east of the playground, from 6 - 2 = 4, using the x-coordinates.",
+      "ifNotYet": "Revisit g5-m10-l03. Put a toy at the gate and walk it to each place along the grid lines, saying 'east first, then north'. Play Treasure Map Hunt (in this unit's activities) for a week, then ask again on a new day.",
+      "standards": ["5.G.A.2"],
+      "lessons": ["g5-m10-l03"]
+    },
+    {
+      "id": "g5-m10-check-04",
+      "prompt": "Write these names on six cards: quadrilateral, trapezoid, parallelogram, rectangle, rhombus, square. Say: 'Arrange the cards in a family tree, with the biggest family at the top and lines down to the families inside it. Explain where you put the square.'",
+      "lookFor": "Quadrilateral at the top, then trapezoid, then parallelogram, then rectangle and rhombus side by side, with square under both of them, because a square is a rectangle and a rhombus at the same time.",
+      "ifNotYet": "Revisit g5-m10-l06. Build the tree again with real shape cards under each name card, moving each shape as far down as it can go. Play Shape Family Tree (in this unit's activities) for a week, then ask again on a new day.",
+      "standards": ["5.G.B.4"],
+      "lessons": ["g5-m10-l06"]
+    },
+    {
+      "id": "g5-m10-check-05",
+      "prompt": "Say: 'Plot (0, 4) and (4, 0). Which axis is each one on? Then a rectangle has vertices at (1, 2), (8, 2) and (8, 6). Where is the fourth vertex?'",
+      "lookFor": "(0, 4) is on the y-axis and (4, 0) is on the x-axis. The fourth vertex is (1, 6): it shares its x-coordinate with (1, 2) and its y-coordinate with (8, 6).",
+      "ifNotYet": "Revisit g5-m10-l02. Say 'a 0 means don't move that way' and walk each point from the origin. For the rectangle, plot the three vertices and slide a ruler along each side to see where the missing corner must go. Practice one missing corner a day for a week, then ask again.",
+      "standards": ["5.G.A.1"],
+      "lessons": ["g5-m10-l02"]
+    },
+    {
+      "id": "g5-m10-check-06",
+      "prompt": "Write this table: Week 0, 1, 2, 3, 4 and Height in centimeters 2, 5, 8, 11, 14. Say: 'Graph the plant's height. Label both axes. Then tell me what the point (3, 11) means, and what (0, 2) means.'",
+      "lookFor": "Axes labeled weeks (x) and height in centimeters (y), with an even scale, and the five points plotted. (3, 11) means after 3 weeks the plant was 11 centimeters tall; (0, 2) means it was 2 centimeters tall at the start.",
+      "ifNotYet": "Revisit g5-m10-l04. Write each column of the table as an ordered pair first, plot it, and say a sentence for it: 'After ___ weeks, the plant was ___ centimeters tall.' Graph one small table a day for a week, then ask again.",
+      "standards": ["5.G.A.2"],
+      "lessons": ["g5-m10-l04"]
+    },
+    {
+      "id": "g5-m10-check-07",
+      "prompt": "Say: 'Teddy says: every rectangle has 4 right angles, and rectangles are parallelograms, so every parallelogram has 4 right angles. Is Teddy right? Draw a shape to show me.'",
+      "lookFor": "No. Properties pass down from a family to the shapes inside it, not up. Your child draws a slanted parallelogram with no right angles to prove it.",
+      "ifNotYet": "Revisit g5-m10-l05. Push a rectangle drawn on a paper strip over so it leans, and check the corners with an index card. Say 'down, never up' at every property for a week, then ask again on a new day.",
+      "standards": ["5.G.B.3"],
+      "lessons": ["g5-m10-l05"]
+    },
+    {
+      "id": "g5-m10-check-08",
+      "prompt": "Draw a rhombus with no right angles. Say: 'Give me every name from our family tree that fits this shape. Which name is the most exact?'",
+      "lookFor": "Quadrilateral, trapezoid, parallelogram and rhombus; rhombus is the most exact. Not rectangle or square, because it has no right angles.",
+      "ifNotYet": "Revisit g5-m10-l06. Start the shape at the top of the tree and ask the question on each branch ('Does it have 4 right angles?') to see how far down it goes. Play Who Am I? (in lesson 6) for a week, then ask again.",
+      "standards": ["5.G.B.4"],
+      "lessons": ["g5-m10-l06"]
+    },
+    {
+      "id": "g5-m10-check-09",
+      "prompt": "Show a graph of a hike with these points: (0, 0), (1, 3), (2, 6), (3, 8), (4, 8). The x-axis is hours and the y-axis is miles walked. Say: 'How far had the hikers walked after 2 hours? What happened between hour 3 and hour 4? How do you know?'",
+      "lookFor": "6 miles after 2 hours. Between hour 3 and hour 4 they stopped: the miles stayed at 8, so the points are level.",
+      "ifNotYet": "Revisit g5-m10-l04. Read each point aloud as a sentence ('after 3 hours, 8 miles') before answering. Practice reading one graph a day for a week, then ask again on a new day.",
+      "standards": ["5.G.A.2"],
+      "lessons": ["g5-m10-l04"]
+    },
+    {
+      "id": "g5-m10-check-10",
+      "prompt": "Say: 'Plot (3, 8) and (3, 2). How far apart are they? How can you tell without counting squares?'",
+      "lookFor": "6 units. Both points have the x-coordinate 3, so they are on the same vertical line, and 8 - 2 = 6.",
+      "ifNotYet": "Revisit g5-m10-l02. Plot the points, count the units between them once, then circle the coordinate that stays the same and subtract the ones that change. Practice one pair a day for a week, then ask again.",
+      "standards": ["5.G.A.1"],
+      "lessons": ["g5-m10-l02"]
+    },
+    {
+      "id": "g5-m10-check-m1",
+      "prompt": "Say: 'Plot (1, 1), (5, 1), (5, 4) and (1, 4), and join them in order. What shape did you make? Give every name from our family tree that fits it, and the most exact one.'",
+      "lookFor": "Four points plotted correctly, making a shape 4 units across and 3 units up. It is a quadrilateral, a trapezoid, a parallelogram and a rectangle, and rectangle is the most exact. It is not a square or a rhombus, because its sides are 4 and 3 units long.",
+      "ifNotYet": "Revisit g5-m10-l01 and g5-m10-l06. Plot the points one at a time, then find each side's length from the coordinates, check the corners with an index card and walk the shape down the family tree. Practice one plotted shape a day for a week. Try the item again in a week.",
+      "standards": ["5.G.A.1", "5.G.B.4"],
+      "lessons": ["g5-m10-l01", "g5-m10-l06"]
+    },
+    {
+      "id": "g5-m10-check-m2",
+      "prompt": "Say: 'On a garden map, each unit is 1 meter. A flower bed has corners at (2, 3), (6, 3), (6, 7) and (2, 7). Plot it. How long is each side, in meters? The gardener says the bed is a square. Name two properties the bed must have because every square is a rectangle.'",
+      "lookFor": "Each side is 4 meters (6 - 2 = 4 and 7 - 3 = 4). Because a square is a rectangle, the bed has 4 right angles and 2 pairs of parallel sides (or opposite sides of equal length).",
+      "ifNotYet": "Revisit g5-m10-l03 and g5-m10-l05. Find each side from the coordinates, then lay a rectangle card and a square card side by side and list what the rectangle has. Practice one map shape a day for a week. Try the item again in a week.",
+      "standards": ["5.G.A.2", "5.G.B.3"],
+      "lessons": ["g5-m10-l03", "g5-m10-l05"]
+    }
+  ]
+}

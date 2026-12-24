@@ -1,0 +1,136 @@
+{
+  "id": "g5-l01-l02",
+  "order": 2,
+  "title": "Correlative conjunctions: either and or, neither and nor",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.5.1.e", "L.5.3.a"],
+  "objective": "Your child uses correlative conjunctions, the joining words that work in pairs: either and or, neither and nor, both and and, not only and but also, whether and or. Your child keeps each pair together, puts the same kind of words after each half, and uses the pairs to combine two short sentences into one smooth sentence.",
+  "objectiveChild": "I can use pairs of joining words like either and or, neither and nor, and both and and to combine sentences.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Two snacks, such as crackers and grapes",
+    "A small plate",
+    "22 index cards",
+    "A marker",
+    "Paper strips",
+    "Scissors",
+    "Tape",
+    "Lined paper",
+    "A pencil",
+    "Four stuffed animals",
+    "Colored markers"
+  ],
+  "vocabulary": [
+    {"word": "correlative conjunctions", "meaning": "Joining words that work as a pair, with one word before each idea: either and or, neither and nor, both and and, not only and but also, whether and or."},
+    {"word": "either and or", "meaning": "A pair that shows a choice of one: either pizza or tacos."},
+    {"word": "neither and nor", "meaning": "A pair that says no to both: neither pizza nor tacos."},
+    {"word": "both and and", "meaning": "A pair that says yes to both: both pizza and tacos."},
+    {"word": "not only and but also", "meaning": "A pair that adds a second, often bigger, idea: not only fast but also careful."},
+    {"word": "combine", "meaning": "To join two short sentences into one, so the writing flows and nothing is repeated."}
+  ],
+  "prerequisites": ["g5-l01-l01"],
+  "checks": [
+    {
+      "id": "g5-l01-l02-c1",
+      "prompt": "Say: 'Finish each sentence with the right partner word. Either we leave now ___ we miss the bus. Neither the map ___ the compass was in the bag. Not only did we win, ___ we also scored a record.'",
+      "lookFor": "or; nor; but.",
+      "ifNotYet": "Play Find my partner for a few days, matching each first word to its partner and saying a sentence with the pair.",
+      "standards": ["L.5.1.e"],
+      "milestone": "Secure: all three partners right."
+    },
+    {
+      "id": "g5-l01-l02-c2",
+      "prompt": "Say: 'Combine each pair into one sentence with a pair of joining words. Jada plays the violin. Jada plays the piano. And: Dad didn't bring an umbrella. Dad didn't bring a coat.'",
+      "lookFor": "Jada plays both the violin and the piano (or not only the violin but also the piano). Dad brought neither an umbrella nor a coat.",
+      "ifNotYet": "For a few days, write two short sentences that repeat words on paper strips, cut out the repeated words and tape the rest together with a pair of joining words.",
+      "standards": ["L.5.1.e", "L.5.3.a"],
+      "milestone": "Secure: both combined with a fitting pair and nothing repeated."
+    },
+    {
+      "id": "g5-l01-l02-c3",
+      "prompt": "Write: 'You can either ride your bike or we could walk.' Ask: 'Something is uneven in this sentence. Fix it so the words after either and the words after or match.'",
+      "lookFor": "A balanced version such as Either you can ride your bike or we can walk, or You can either ride your bike or walk.",
+      "ifNotYet": "For a few days, point to the words right after each half of a pair and ask, 'Are they the same kind of words?' until the matching becomes a habit.",
+      "standards": ["L.5.1.e"],
+      "milestone": "Secure: the sentence fixed so both halves match."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-l01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Correlative conjunctions: either and or, neither and nor",
+        "instructions_parent": "Your child fills in each blank or writes the new sentence on the lines.",
+        "items": [
+          {"type": "problem", "text": "Finish the pair: Either Haruto sets the table ___ he washes the dishes.", "answer": "none"},
+          {"type": "problem", "text": "Finish the pair: Neither the pencils ___ the markers were in the drawer.", "answer": "none"},
+          {"type": "problem", "text": "Finish the pair: ___ Amara's aunt and her uncle came to the school play.", "answer": "none"},
+          {"type": "problem", "text": "Fix the pair: Neither the movie or the book was scary.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Combine with both and and: Ines plays chess. Ines plays checkers.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Combine with neither and nor: The corner store didn't sell batteries. The corner store didn't sell tape.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Combine with not only and but also: The community garden is pretty. The community garden is full of tomatoes.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Balance it: We will either go to the beach or the zoo is where we will go.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a sentence with whether and or about a choice you have to make.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write two short sentences about animals, then combine them with a pair of your choice.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Some joining words come in pairs. Either goes with or. Neither goes with nor. Both goes with and.", "show": {"text": "We can have either soup or salad."}},
+      {
+        "type": "choose",
+        "say": "Which word finishes the pair? Neither the cat ___ the dog woke up.",
+        "options": [{"text": "nor"}, {"text": "or"}, {"text": "and"}],
+        "answer": 0,
+        "hints": ["The sentence starts with neither. Which word is its partner?", "Neither and nor both start with n. Which option is it?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word starts the pair? ___ Sam and Lee play the drums, so our house is loud.",
+        "options": [{"text": "Either"}, {"text": "Both"}, {"text": "Neither"}],
+        "answer": 1,
+        "hints": ["The pair ends with and. Which first word goes with and?", "Our house is loud, so do both play, one plays, or neither plays?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence combines these two best? We can bake cookies. We can bake a pie.",
+        "options": [{"text": "We can bake neither cookies or a pie."}, {"text": "We can either bake cookies or a pie we can bake."}, {"text": "We can bake either cookies or a pie."}],
+        "answer": 2,
+        "hints": ["Check each pair. Is neither ever paired with or?", "Which sentence says each idea once, with the same kind of words after each half of the pair?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence uses the pair correctly?",
+        "options": [{"text": "Not only did it rain, but it also hailed."}, {"text": "Not only did it rain, or it also hailed."}, {"text": "Not only did it rain, nor it hailed."}],
+        "answer": 0,
+        "hints": ["Not only has a partner. Is it or, nor, or but also?", "Find the sentence with but and also after not only."]
+      },
+      {
+        "type": "order",
+        "say": "Put the parts in order to make a sentence with either and or.",
+        "items": [{"text": "Either"}, {"text": "we leave now,"}, {"text": "or"}, {"text": "we miss the bus."}],
+        "hints": ["Which word in a pair comes first?", "Either, then the first choice, then or, then the second choice."]
+      },
+      {
+        "type": "choose",
+        "say": "What does this sentence mean? Neither Ava nor Ben finished the puzzle.",
+        "options": [{"text": "Only Ava finished it."}, {"text": "Ava and Ben both finished it."}, {"text": "Ava and Ben both did not finish it."}],
+        "answer": 2,
+        "hints": ["Neither and nor say no to how many people?", "If it is no to Ava and no to Ben, who finished?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which pair fits? I can't decide ___ to read the mystery ___ the space book first.",
+        "options": [{"text": "both, and"}, {"text": "whether, or"}, {"text": "neither, nor"}],
+        "answer": 1,
+        "hints": ["Is this about a choice between two things, or doing both?", "Which pair goes with deciding between two choices?"]
+      },
+      {"type": "done", "say": "You used pairs of joining words to make smooth, balanced sentences.", "offscreen": "Tell someone two things you would like for dinner using either and or, and two things you don't want using neither and nor."}
+    ]
+  }
+}

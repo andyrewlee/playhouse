@@ -1,0 +1,180 @@
+{
+  "id": "g8-w03-l05",
+  "order": 5,
+  "title": "Preparing for discussion and making decisions together",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["SL.8.1.a", "SL.8.1.b"],
+  "objective": "Your child comes to a discussion prepared: they read and mark an article, gather evidence on more than one side and write questions that probe the ideas, then use that preparation explicitly during the talk to dig deeper and reflect. They also help the group agree on rules for respectful discussion and for making a decision, set specific goals with deadlines, track progress toward them, and define and carry out roles.",
+  "objectiveChild": "I can come to a discussion prepared, use my evidence to probe and reflect, and help the group follow rules, track goals and deadlines, carry out roles and reach a decision.",
+  "durationMin": 45,
+  "sessions": 2,
+  "materials": [
+    "The article Should We Stop Changing the Clocks? in this lesson, copied or printed in large type, one copy for each person",
+    "Index cards for prep cards",
+    "A sheet of paper for a goal tracker",
+    "Four role cards made from index cards",
+    "Highlighters in two colors",
+    "A pencil for each person",
+    "A timer",
+    "Sticky notes",
+    "A third person for the discussion if you can, such as a sibling, a grandparent on a video call or a friend",
+    "A short article on a different debatable question for day 2"
+  ],
+  "vocabulary": [
+    {"word": "prepared", "meaning": "Having read or researched the topic before a discussion, with notes and evidence ready to use."},
+    {"word": "probe", "meaning": "To ask questions that dig under an idea, such as what it assumes, what evidence supports it or what would happen if it were wrong."},
+    {"word": "reflect", "meaning": "To think out loud about how an idea fits with what you read and what you believed before."},
+    {"word": "collegial", "meaning": "Respectful and cooperative, the way good coworkers treat each other even when they disagree."},
+    {"word": "consensus", "meaning": "A decision everyone in the group can accept, even if it isn't anyone's first choice."},
+    {"word": "goal tracker", "meaning": "A list of the group's goals with a deadline for each, checked partway through to see whether the group is on track."},
+    {"word": "role", "meaning": "A job one person does to help the whole discussion work, such as facilitator or progress tracker."}
+  ],
+  "prerequisites": ["g8-w03-l04", "g7-w03-l05"],
+  "checks": [
+    {
+      "id": "g8-w03-l05-c1",
+      "prompt": "The day before a discussion, hand over a short article on a debatable question and say only: 'We'll discuss this tomorrow.' In the discussion, ask the question, then a harder follow-up. At the end ask: 'Show me where you used your preparation. Did anything in our talk change or deepen what you thought when you read it?'",
+      "lookFor": "The article marked, with evidence on more than one side and at least one probing question ready; preparation used explicitly in the talk (a paragraph pointed to, a number cited, a line quoted); at least one question that probes an idea (what it assumes, what supports it, what would happen if it were wrong); and a reflection that connects what was said to the reading.",
+      "ifNotYet": "Prepare together once: mark the article side by side, fill one prep card each with two pieces of evidence for each side and one probing question. In the talk, model it: 'In paragraph 4 it says...' Then hand the next article over alone.",
+      "standards": ["SL.8.1.a"],
+      "milestone": "Comes to discussions prepared and refers explicitly to evidence to probe and reflect on ideas."
+    },
+    {
+      "id": "g8-w03-l05-c2",
+      "prompt": "Before a 20 minute discussion that ends in a group decision, say: 'Set us up: help us agree on rules for discussing and for deciding, set three goals with deadlines, and give each person a role.' Give your child the progress tracker role and give no reminders. Afterward ask: 'Which goals did we meet on time? How did we reach our decision? What would you change next time?'",
+      "lookFor": "Rules for respectful talk and a clear rule for deciding (try for consensus by a set minute, then a vote, with the other view recorded); three specific goals with deadlines; a role with a clear job for each person; your child checking progress against the deadlines partway through without being reminded and helping the group adjust; and an honest reflection with a specific change.",
+      "ifNotYet": "Set up together: write two rules for talk and one for deciding, then three goals with minute deadlines on the tracker. Set a timer to buzz at each deadline as a reminder the first time, then take the timer away next time.",
+      "standards": ["SL.8.1.b"],
+      "milestone": "Follows rules for collegial discussion and decision-making, tracks progress toward specific goals and deadlines, and defines and carries out individual roles."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-w03-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Preparing for discussion and making decisions together",
+        "instructions_parent": "Reread the article together. Then your child answers each item in writing on the page. Items 7 and 8 use the article you found for day 2; item 8 is the discussion itself, so tick Done when the group has recorded its decision.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Turn each into a probing question:\n(a) \"Do you like daylight saving time?\" \n(b) \"The 1974 experiment ended.\" ", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Paragraph 4 says heart attacks rose about 24 percent on the Monday after the spring change. Does that evidence support permanent daylight time, permanent standard time, or neither? Explain.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Write two rules for respectful discussion and one rule for making a decision when the group disagrees.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Thandiwe's student council wrote these goals for a meeting about the school dance. Rewrite each goal so it is specific and has a deadline:\n(a) \"Talk about safety.\" \n(b) \"Decide eventually.\" ", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Kwame's book club planned a 20 minute discussion: 6 minutes for positions, 7 minutes for the strongest point against each view and 5 minutes to decide. How many minutes are left for wrapping up? If positions take 9 minutes instead, what should the tracker suggest?", "answer": "lines", "lines": 3, "work": 0.6},
+          {"type": "info", "text": "facilitator, progress tracker, evidence checker, recorder", "title": "The roles"},
+          {"type": "problem", "text": "Match each job to a role:\n(a) ________________ \"We haven't heard from Bao yet.\"\n(b) ________________ \"Which paragraph is that from?\"\n(c) ________________ \"Three minutes until our decision deadline.\"\n(d) ________________ \"So the decision is permanent standard time, and Elif disagreed because of evening light.\"", "answer": "none"},
+          {"type": "problem", "text": "Read the day 2 article and fill a prep card: a starting position, two pieces of evidence for each side with paragraph numbers, and two probing questions.", "answer": "lines", "lines": 6},
+          {"type": "oral", "text": "Hold a discussion of the day 2 article that ends in a decision. Your child sets up the rules, goals, deadlines and roles, and acts as progress tracker without reminders."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Should We Stop Changing the Clocks? together before this game. Your child picks the prep card note that will help most, sorts probing questions from ones that stop the talk, matches jobs to discussion roles, picks a goal with a real deadline, orders the steps of reaching a group decision and decides what a progress tracker should do when a goal is slipping.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Come prepared and use your evidence to dig deeper. Then help the group run well: rules, roles, goals with deadlines and a fair way to decide.",
+        "show": {"text": "Prepare. Probe. Reflect. Rules, roles, goals, decide."}
+      },
+      {
+        "type": "choose",
+        "say": "Which prep card note will help most in the discussion?",
+        "options": [
+          {"text": "Clocks are annoying."},
+          {"text": "Paragraph 4: fatal car crashes rose about 6 percent the week after the spring change. Ask: would permanent daylight time or permanent standard time fix that?"},
+          {"text": "I read it."}
+        ],
+        "answer": 1,
+        "hints": [
+          "A useful prep note gives evidence you can point to and a question to push the talk deeper.",
+          "One note is only a feeling, and one says nothing at all. Which one has a paragraph, a number and a question?"
+        ],
+        "praise": "Yes. It names where the evidence is and plans a question that probes it."
+      },
+      {
+        "type": "sort",
+        "say": "Sort each question: does it probe the ideas, or stop the talk?",
+        "bins": [{"text": "Probes the ideas"}, {"text": "Stops the talk"}],
+        "items": [
+          {"text": "If we stayed on daylight time all year, what would winter mornings be like in a city like Detroit?", "bin": 0},
+          {"text": "Do you like the clocks?", "bin": 1},
+          {"text": "The article says the 1974 experiment ended within a year. What does that tell us about permanent daylight time?", "bin": 0},
+          {"text": "Can we talk about something else?", "bin": 1},
+          {"text": "Is saving about half a percent of electricity worth an hour of lost sleep?", "bin": 0},
+          {"text": "Isn't it obvious?", "bin": 1}
+        ],
+        "hints": [
+          "A probing question digs under an idea: what it means, what supports it, what would happen if it were true.",
+          "Questions about Detroit mornings, the 1974 experiment and the electricity savings all use evidence from the article. The others can be answered in one word or close the talk."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which role does each job belong to?",
+        "bins": [{"text": "Facilitator"}, {"text": "Progress tracker"}, {"text": "Evidence checker"}],
+        "items": [
+          {"text": "Makes sure everyone gets a turn to speak", "bin": 0},
+          {"text": "Says how many minutes are left before each deadline", "bin": 1},
+          {"text": "Asks where in the article a claim comes from", "bin": 2},
+          {"text": "Moves the group to the next question", "bin": 0},
+          {"text": "Checks off each goal as Done, Partly or Not yet", "bin": 1},
+          {"text": "Points out when a number is used wrongly", "bin": 2}
+        ],
+        "hints": [
+          "The facilitator runs the conversation. The progress tracker watches the goals and the clock. The evidence checker watches the facts.",
+          "Turns and moving on belong to the facilitator. Minutes and checking off goals belong to the tracker. Sources and numbers belong to the evidence checker."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which goal is specific and has a deadline?",
+        "options": [
+          {"text": "By minute 8, each person states a position with two pieces of evidence from the article."},
+          {"text": "Have a good talk."},
+          {"text": "Talk about clocks for a while."}
+        ],
+        "answer": 0,
+        "hints": [
+          "A specific goal says exactly what to get done, and a deadline says by when.",
+          "Two choices can never be checked off. Which one could the tracker mark Done or Not yet at a certain minute?"
+        ],
+        "praise": "Right. Anyone could check at minute 8 whether it was done."
+      },
+      {
+        "type": "order",
+        "say": "Put the steps for reaching a group decision in order.",
+        "items": [
+          {"text": "Agree on how you will decide before you start"},
+          {"text": "Everyone states a position with evidence"},
+          {"text": "Discuss the strongest point against each position"},
+          {"text": "Try for a choice everyone can accept"},
+          {"text": "If there is no agreement by the deadline, vote"},
+          {"text": "Record the decision and the other view"}
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "It's minute 14. The goal was to discuss the strongest point against each view by minute 15, but the group is still repeating its positions. What should the progress tracker do?",
+        "options": [
+          {"text": "Say nothing, because it would be rude to interrupt."},
+          {"text": "End the discussion now."},
+          {"text": "Say that one minute is left for that goal, and suggest each person name the strongest point against their own view."}
+        ],
+        "answer": 2,
+        "hints": [
+          "The tracker's job is to help the group reach its goals, not to stay silent or stop the talk.",
+          "Which choice names the deadline and gives the group a way to get back on track?"
+        ],
+        "praise": "Exactly. A good tracker names the time and offers a next step."
+      },
+      {
+        "type": "done",
+        "say": "You prepared, probed and helped run a discussion that reached a decision!",
+        "offscreen": "At your next family decision, offer to be the progress tracker and set goals with deadlines."
+      }
+    ]
+  }
+}

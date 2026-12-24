@@ -1,0 +1,110 @@
+{
+  "id": "g2-m01",
+  "number": 1,
+  "title": "Fact fluency and word problems",
+  "theme": "Add and subtract within 20 in your head, know the sums by heart, and solve one- and two-step story problems within 100.",
+  "lessons": ["g2-m01-l01", "g2-m01-l02", "g2-m01-l03", "g2-m01-l04", "g2-m01-l05", "g2-m01-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g2-m01-check-01",
+      "prompt": "Say: 'What is 7 + 8? How do you know?'",
+      "lookFor": "15, with a strategy such as '7 + 7 is 14, and 1 more' or '8 and 2 is 10, and 5 more'. No counting by ones.",
+      "ifNotYet": "Revisit g2-m01-l01. Play Double Trouble and Ten Frame Flash for a week, a few minutes most days, then ask again on a new day.",
+      "standards": ["2.OA.B.2"],
+      "lessons": ["g2-m01-l01"]
+    },
+    {
+      "id": "g2-m01-check-02",
+      "prompt": "Say: 'Jada had 36 shells. She found some more. Now she has 42. How many did she find? Write an equation with a ? for the number you don't know.'",
+      "lookFor": "6, with an equation such as 36 + ? = 42 and a bar model or counting up from 36 to 40, then to 42.",
+      "ifNotYet": "Revisit g2-m01-l04. Play Bean Cup Stories for a week, drawing the bar for each story, then ask again on a new day.",
+      "standards": ["2.OA.A.1"],
+      "lessons": ["g2-m01-l04"]
+    },
+    {
+      "id": "g2-m01-check-03",
+      "prompt": "Say: 'What is 15 - 7? Which adding fact helps?'",
+      "lookFor": "8, because 7 + 8 = 15.",
+      "ifNotYet": "Revisit g2-m01-l02. Play Hide and Think with 15 counters for a week, saying the adding fact each time, then ask again on a new day.",
+      "standards": ["2.OA.B.2"],
+      "lessons": ["g2-m01-l02"]
+    },
+    {
+      "id": "g2-m01-check-04",
+      "prompt": "Say: 'Sam has 32 marbles. Sam has 9 more marbles than Theo. How many marbles does Theo have?'",
+      "lookFor": "23, with a reason such as 'Sam has more, so Theo has 9 fewer: 32 - 9 = 23'. Watch for 41, which means your child added because they heard 'more'.",
+      "ifNotYet": "Revisit g2-m01-l05. Play Tower Compare for a week, always asking 'Who has more?' first, then ask again on a new day.",
+      "standards": ["2.OA.A.1"],
+      "lessons": ["g2-m01-l05"]
+    },
+    {
+      "id": "g2-m01-check-05",
+      "prompt": "Say these one at a time, quickly: '9 + 6, 8 + 4, 6 + 7, 5 + 9, 8 + 8.'",
+      "lookFor": "15, 12, 13, 14, 16, each within about 3 seconds, without fingers or counting.",
+      "ifNotYet": "Revisit g2-m01-l03. Put any slow fact in the Learning box and practice the box for 2 minutes a day for two weeks, then ask again.",
+      "standards": ["2.OA.B.2"],
+      "lessons": ["g2-m01-l03"]
+    },
+    {
+      "id": "g2-m01-check-06",
+      "prompt": "Say: 'Leo had 15 grapes. He ate 7. Then his mom gave him 30 more. How many grapes does Leo have now?'",
+      "lookFor": "38, with two steps such as 15 - 7 = 8 and 8 + 30 = 38.",
+      "ifNotYet": "Revisit g2-m01-l06. Draw one three-box story comic a day for a week, with a number under each box, then ask again on a new day.",
+      "standards": ["2.OA.A.1"],
+      "lessons": ["g2-m01-l06"]
+    },
+    {
+      "id": "g2-m01-check-07",
+      "prompt": "Say: 'What is 16 - 9? Go back to ten or think addition, and tell me how.'",
+      "lookFor": "7, with a reason such as '9 + 7 = 16' or '9 up to 10 is 1, then 6 more to 16'.",
+      "ifNotYet": "Revisit g2-m01-l02. Play Back to Ten Race for a week, then ask again on a new day.",
+      "standards": ["2.OA.B.2"],
+      "lessons": ["g2-m01-l02"]
+    },
+    {
+      "id": "g2-m01-check-08",
+      "prompt": "Say: 'Some kids were in the pool. 7 got out. Now 34 kids are in the pool. How many kids were in the pool at first?'",
+      "lookFor": "41, with an equation such as ? - 7 = 34 and a reason such as 'put the 7 back: 34 + 7 = 41'.",
+      "ifNotYet": "Revisit g2-m01-l04. Act out missing-start stories with beans under a cup for a week, then draw the bar with the ? on top. Ask again on a new day.",
+      "standards": ["2.OA.A.1"],
+      "lessons": ["g2-m01-l04"]
+    },
+    {
+      "id": "g2-m01-check-09",
+      "prompt": "Say: '8 + 6 = 14. Tell me the other three facts in its family.'",
+      "lookFor": "6 + 8 = 14, 14 - 8 = 6 and 14 - 6 = 8.",
+      "ifNotYet": "Revisit g2-m01-l03. Build one fact family a day with two colors of counters for a week, turning the line around and covering each color, then ask again.",
+      "standards": ["2.OA.B.2"],
+      "lessons": ["g2-m01-l03"]
+    },
+    {
+      "id": "g2-m01-check-10",
+      "prompt": "Say: 'Ava had 40 stickers. She gave 10 to her brother and some to her friend. Now she has 22. How many did she give her friend?'",
+      "lookFor": "8, by first finding 40 - 10 = 30, then 30 - ? = 22.",
+      "ifNotYet": "Revisit g2-m01-l06. Tell two-step stories in two pieces for a week, stopping after the first piece for an answer, then ask again on a new day.",
+      "standards": ["2.OA.A.1"],
+      "lessons": ["g2-m01-l06"]
+    },
+    {
+      "id": "g2-m01-check-m1",
+      "prompt": "Say: 'Kai has 8 red cars and 9 blue cars. How many cars does Kai have in all? Solve it in your head and tell me your trick.'",
+      "lookFor": "17, with a fact strategy such as '8 + 8 is 16, and 1 more' or '9 and 1 is 10, and 7 more'. Does your child know to add without being told?",
+      "ifNotYet": "Revisit g2-m01-l01 and g2-m01-l04. Tell one put-together story a day with two numbers from 6 to 9, and ask 'What is your trick?' after each. Try the item again in a week.",
+      "standards": ["2.OA.A.1", "2.OA.B.2"],
+      "lessons": ["g2-m01-l01", "g2-m01-l04"]
+    },
+    {
+      "id": "g2-m01-check-m2",
+      "prompt": "Say: 'Lily read 14 pages. Omar read 6 pages. How many more pages did Lily read? Solve it in your head and tell me the fact that helped.'",
+      "lookFor": "8, with a fact such as '6 + 8 = 14' or '14 - 4 is 10, then 2 more back is 8'.",
+      "ifNotYet": "Revisit g2-m01-l02 and g2-m01-l05. Compare two cube towers within 20 each day for a week and ask 'What adding fact helps?' Try the item again in a week.",
+      "standards": ["2.OA.A.1", "2.OA.B.2"],
+      "lessons": ["g2-m01-l02", "g2-m01-l05"]
+    }
+  ]
+}

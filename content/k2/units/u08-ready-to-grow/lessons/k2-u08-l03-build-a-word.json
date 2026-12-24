@@ -1,0 +1,139 @@
+{
+  "id": "k2-u08-l03",
+  "order": 3,
+  "title": "Build a Word: am, at, sat",
+  "strand": "literacy",
+  "domain": "letters-sounds",
+  "standards": ["RF.K.2.d", "RF.K.3.a", "L.K.2.d", "L.K.1.a"],
+  "skills": ["pa-phoneme-segment", "ph-cvc-decode", "ph-letter-sound-concept"],
+  "foundations": ["ELOF P-LIT 3", "ELOF P-LIT 6", "CA PLF Reading 3.3"],
+  "objective": "I can build a word with letter tiles: one letter for each sound.",
+  "objectiveChild": "I can build a word with letter tiles: one letter for each sound.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "letter tiles m s a t (two of a and t if you have them)",
+    "the uppercase S letter card",
+    "the 2-box and 3-box sound box mats with 3 tokens",
+    "a small stuffed animal or toy to be \"Sam\"",
+    "a dish towel or placemat to be the mat",
+    "4 sticky notes and a marker"
+  ],
+  "manipulatives": ["letter-tiles", "sound-boxes", "letter-cards"],
+  "vocabulary": ["build", "tile", "sound / letter", "touch and read", "word"],
+  "review": ["k2-u08-l01", "k2-u01-l02", "k2-u01-l03", "k2-u07-l01"],
+  "checks": [
+    {
+      "id": "k2-u08-l03-check",
+      "prompt": "On Day 2 or in Week 4, ask your child to build \"at\" and then \"sat\" with the four tiles and the mat, and to touch and read each one.",
+      "lookFor": "picks the right tile for each sound (any order of tries is fine) and touches and blends each word, with no more than one hint.",
+      "ifNotYet": "Almost: builds the words with help on one or two tiles, or builds them but needs you to blend with them.\nNot yet: cannot yet choose the tile for a sound. That is fine; this is a preview. Keep playing token splitting (k2-u08-l01) and letter-sound games (k2-u08-l02).",
+      "standards": ["RF.K.2.d", "RF.K.3.a", "L.K.2.d"],
+      "ifEasy": "Add a fifth tile, p: build \"map\", \"tap\", \"pat\", \"sap\". Keep the letter set small; the goal is joy, not a long word list.",
+      "milestone": "With your modeling, builds at, am and sat with letter tiles by choosing a tile for each sound, then touches each tile and blends the word, on 2 different days in 2 formats (sound box mat and sticky-note labels). This is a preview: success with help is the goal; reading and spelling words alone is a K3 goal."
+    }
+  ],
+  "printablePdfs": ["printables/u08/k2-u08-l03.pdf"],
+  "printableSpec": {
+    "page_title": "I Can Build Words!",
+    "instructions_for_parent": "Read each line aloud. Use the letter tiles m, s, a, t beside the page. Say each sound as your child works. This page is a happy preview, not a test.",
+    "sections": [
+      {"type": "text", "text": "Our word letters: m  s  a  t"},
+      {
+        "type": "picture_match",
+        "prompt": "Draw a line from each letter to the picture that starts with its sound.",
+        "left": ["letter:m", "letter:s", "letter:a", "letter:t"],
+        "right": ["moon", "sun", "apple", "tiger"]
+      },
+      {
+        "type": "letter_find",
+        "prompt": "Find every a. Say aaa each time!",
+        "target": "a",
+        "letters": "matsatamsatmatas"
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Make a big A and a little a all by yourself, as big as you like. Then color them in.",
+        "lines": 0
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Build sat with your tiles. Draw Sam sitting on a mat. A grown-up writes: Sam sat. Copy a letter you know!",
+        "lines": 1
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "These letters can build words! M says mmm. S says sss. A says aaa. T says t.",
+        "show": {"letter": "m s a t"}
+      },
+      {
+        "type": "choose",
+        "say": "Tap the letter that says aaa.",
+        "phoneme": "a",
+        "options": [{"letter": "a"}, {"letter": "m"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Tap the letter that says t.",
+        "phoneme": "t",
+        "options": [{"letter": "s"}, {"letter": "t"}, {"letter": "m"}],
+        "answer": 1
+      },
+      {
+        "type": "show",
+        "say": "Listen: aaa, t. At! The letters a and t build the word at.",
+        "show": {"letter": "a t"}
+      },
+      {
+        "type": "choose",
+        "say": "Build sat! It starts with sss. Tap that letter.",
+        "phoneme": "s",
+        "options": [{"letter": "s"}, {"letter": "t"}, {"letter": "a"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Which letter says aaa in the middle of sat?",
+        "phoneme": "a",
+        "options": [{"letter": "m"}, {"letter": "a"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Sat ends with t. Tap the last letter.",
+        "phoneme": "t",
+        "options": [{"letter": "a"}, {"letter": "t"}, {"letter": "s"}],
+        "answer": 1
+      },
+      {
+        "type": "show",
+        "say": "Touch and read: sss, aaa, t. Sat! You built sat!",
+        "show": {"letter": "s a t"}
+      },
+      {
+        "type": "choose",
+        "say": "Magic trick! Sat to mat. Which letter goes first? Mmm.",
+        "phoneme": "m",
+        "options": [{"letter": "m"}, {"letter": "s"}],
+        "answer": 0
+      },
+      {
+        "type": "blend",
+        "say": "One more robot word: mmm, aaa, p. Which is it?",
+        "parts": ["m", "a", "p"],
+        "options": [{"picture": "map"}, {"picture": "cat"}],
+        "answer": 0
+      },
+      {
+        "type": "done",
+        "say": "You built words with letters! At, sat and mat. You are a word builder!"
+      }
+    ]
+  }
+}

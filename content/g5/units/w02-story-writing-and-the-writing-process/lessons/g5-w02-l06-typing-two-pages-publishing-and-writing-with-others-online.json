@@ -1,0 +1,186 @@
+{
+  "id": "g5-w02-l06",
+  "order": 6,
+  "title": "Typing two pages, publishing and writing with others online",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.5.6", "W.5.10"],
+  "objective": "With some guidance from you, your child uses a computer to produce and publish the unit story: typing at least two pages in a single sitting, formatting it with a title page, paragraphs and their own picture, saving it and having you share it privately with chosen family. Your child also uses a shared online document that you set up to write and give feedback with a family member, keeping private information private. Looking back over the writing folder, your child explains how writing over weeks differs from writing in one sitting.",
+  "objectiveChild": "I can type two pages in one sitting, publish my story, write with others online safely and kindly, and explain how long and short writing jobs differ.",
+  "durationMin": 35,
+  "sessions": 2,
+  "materials": [
+    "A computer or tablet with a keyboard and a simple writing program",
+    "A strip of paper with the home row letters",
+    "Your child's revised and edited unit story from lesson 5",
+    "A timer",
+    "A shared online document that you set up and share only with family you choose",
+    "A family member who will write back, such as a cousin, an aunt or a grandparent",
+    "A paper keyboard drawn on paper for each player",
+    "10 index cards for word cards",
+    "Paper and colored pencils for a cover picture",
+    "A printer, or a way for you to send writing privately to family",
+    "The writing folder and the quick write notebook"
+  ],
+  "vocabulary": [
+    {"word": "keyboarding", "meaning": "Typing with the right fingers on the right keys, starting from the home row, so you can type without hunting for each letter."},
+    {"word": "publish", "meaning": "To get finished writing ready for readers and share it, by printing it as a book or having a grown-up send it."},
+    {"word": "shared document", "meaning": "A file online that more than one person can read and write in, from different places."},
+    {"word": "comment", "meaning": "A note added beside someone's writing in a shared document, to give feedback without changing their words."},
+    {"word": "private information", "meaning": "Facts that strangers should never get, like your last name, address, school, phone number, birthday and passwords."}
+  ],
+  "prerequisites": ["g5-w02-l05"],
+  "checks": [
+    {
+      "id": "g5-w02-l06-c1",
+      "prompt": "Sit beside your child at the computer or tablet, with a normal-size font and double spacing. Say: 'In this one sitting, type at least two pages of your unit story from your edited paper copy. Start on the home row, use both hands, Shift for capitals and Enter for new paragraphs, and save the file with a clear name. You may stand and stretch for a minute halfway.'",
+      "lookFor": "At least two full pages (about 500 words) typed in a single sitting, fingers starting on the home row and both hands used, capitals with Shift, a new paragraph for each new speaker, dialogue punctuation, and the file saved with a clear name.",
+      "ifNotYet": "Build stamina over the week: one page on day 1, a page and a half on day 2, two pages on day 3. Warm up with 3 minutes of home row words each day, and let your child read the paper copy aloud quietly while typing.",
+      "standards": ["W.5.6"],
+      "milestone": "Types at least two pages in a single sitting with keyboarding habits, with only the guidance the standard expects."
+    },
+    {
+      "id": "g5-w02-l06-c2",
+      "prompt": "Ask: 'You and your cousin are writing a story together in a shared online document that I set up. How do you take turns? Show me a comment you would leave on their part. What would you never type in the story or a comment? What do you do if a comment shows up from someone you don't know, or with a link in it? Who decides who can see the story, and what do you do when you finish?'",
+      "lookFor": "Taking turns writing parts and reading each other's parts; a kind, specific comment such as a praise, a question or a polish; never typing a last name, address, school, phone number, birthday or password; not clicking an unknown link or replying to a stranger, and telling a grown-up right away; the grown-up controls the sharing; saving and logging off.",
+      "ifNotYet": "Write a round-robin story in the shared document this week, sitting beside your child and naming each step aloud. Then ask the questions again on a new day.",
+      "standards": ["W.5.6"],
+      "milestone": "Explains how to write and give feedback with others online safely and kindly."
+    },
+    {
+      "id": "g5-w02-l06-c3",
+      "prompt": "After the unit story is published, open the writing folder and the quick write notebook together. Ask: 'Which pieces did you write in one sitting? Which took weeks? What could you do in the long one that you couldn't do in a quick write? Who was each piece for, and why did you write it?'",
+      "lookFor": "A finished, published story worked on over several weeks, and an explanation that quick writes take one sitting while the unit story had time for planning, feedback, reflection, rewriting and revision, with a reader and a purpose named for at least three pieces.",
+      "ifNotYet": "Lay the unit story's pages out in order on the table, from the plan to the published copy, and talk through what happened at each step. Then do the same with two quick writes.",
+      "standards": ["W.5.10"],
+      "milestone": "Publishes a long piece and explains the difference between writing over a long and a short time frame, for different tasks, purposes and audiences."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-w02-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Typing two pages, publishing and writing with others online",
+        "instructions_parent": "Read each item aloud with your child. They circle or write the answers. Problems 7 and 8 happen at the computer; tick Done when each is finished. For problem 9 they fill in the chart.",
+        "items": [
+          {"type": "problem", "text": "Which keys are on the home row?", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Fine to share or keep private? Your first name on a title page.", "choices": ["fine to share", "keep private"]},
+          {"type": "choice", "text": "Fine to share or keep private? Your phone number.", "choices": ["fine to share", "keep private"]},
+          {"type": "problem", "text": "A comment from someone you don't know shows up with a link. What do you do?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a kind, specific comment for this paragraph by a cousin: \"The kids opened the old trunk. Inside was a map with a red X and a note that said DON'T.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Put these in order: save the file; type the story; add a title page; a grown-up shares it; fix typing mistakes on the screen.", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "Type at least two pages of the unit story in one sitting. Save the file with a clear name."},
+          {"type": "oral", "text": "Read the typed story on the screen and fix typing mistakes. Add the title page and your picture."},
+          {"type": "problem", "text": "Name three pieces of writing from this unit. For each one, tell how long it took, who it was for and why you wrote it.", "answer": "none", "visual": {"kind": "table", "rows": [["Piece of writing", "How long it took", "Who it was for", "Why I wrote it"], ["", "", "", ""], ["", "", "", ""], ["", "", "", ""]], "min_cell": 1.5, "size": 16}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Do this game on a day your child types. Your child picks good typing habits, sorts what is safe to share from what stays private, chooses kind comments and safe choices online, orders the publishing steps and thinks about long and short writing.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Writers use computers to type, publish and write with others. Fingers start on the home row, and private information stays private.",
+        "show": {"text": "A S D F   J K L ;"}
+      },
+      {
+        "type": "choose",
+        "say": "You're typing two pages in one sitting. Which plan works best?",
+        "options": [
+          {"text": "Hunt for each key with one finger."},
+          {"text": "Keep fingers on the home row, type from your edited paper copy and take one short stretch break."},
+          {"text": "Type as fast as you can without looking at your copy."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Two pages takes stamina. Which plan uses all your fingers and a careful copy?",
+          "Where do your fingers start, and what do you type from?"
+        ],
+        "praise": "Yes! Home row, a clean copy to read from and a quick stretch help you go the distance."
+      },
+      {
+        "type": "sort",
+        "say": "You're sharing a story online with family. Sort each thing: fine to share, or keep private?",
+        "bins": [{"text": "Fine to share"}, {"text": "Keep private"}],
+        "items": [
+          {"text": "Your first name on the title page", "bin": 0},
+          {"text": "Your home address", "bin": 1},
+          {"text": "The story's title", "bin": 0},
+          {"text": "Your password", "bin": 1},
+          {"text": "The name of your school", "bin": 1}
+        ],
+        "hints": [
+          "Private information is anything that could help a stranger find you or get into your accounts.",
+          "Could a stranger use it to find your home or school, or to sign in as you? Then keep it private."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Your cousin wrote the next part of your shared story. Which comment is kind and helpful?",
+        "options": [
+          {"text": "This part is boring."},
+          {"text": "Fix it."},
+          {"text": "The talking parrot made me laugh! What if the parrot gives the kids a clue about the map?"}
+        ],
+        "answer": 2,
+        "hints": [
+          "A kind, helpful comment says what works and suggests one thing. Which one does both?",
+          "Which comment would you be glad to get?"
+        ],
+        "praise": "Right. It names what works and gives a specific idea, just like a praise and a polish."
+      },
+      {
+        "type": "choose",
+        "say": "A comment shows up in your story from a name you don't know. It says, 'Click here for free game coins!' What do you do?",
+        "options": [
+          {"text": "Don't click or reply, and tell a grown-up right away."},
+          {"text": "Click the link to see what it is."},
+          {"text": "Reply and ask who they are."}
+        ],
+        "answer": 0,
+        "hints": [
+          "You don't know who sent it. Is it safe to click a link from a stranger?",
+          "Who should handle something strange online?"
+        ],
+        "praise": "Yes. Don't click, don't reply, and tell a grown-up. Not everything online is true or safe."
+      },
+      {
+        "type": "order",
+        "say": "Put the publishing steps in order.",
+        "items": [
+          {"text": "Type the revised and edited story."},
+          {"text": "Read it on the screen and fix typing mistakes."},
+          {"text": "Add a title page with your first name and your own picture."},
+          {"text": "Save the file with a clear name."},
+          {"text": "A grown-up checks it and shares it with family you chose."}
+        ],
+        "hints": [
+          "You can't fix typing mistakes until the story is typed.",
+          "Sharing comes last, after it's checked and saved."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What could you do in your weeks-long unit story that you couldn't do in a 10-minute quick write?",
+        "options": [
+          {"text": "Write without stopping."},
+          {"text": "Plan, get feedback, think it over, rewrite a scene and revise."},
+          {"text": "Use a pencil."}
+        ],
+        "answer": 1,
+        "hints": [
+          "A long piece gives you time between sittings. What can you do with that time?",
+          "Which choice names steps of the writing process that need more than one day?"
+        ],
+        "praise": "Right. Time lets a writer reflect, get feedback and come back with fresh eyes."
+      },
+      {
+        "type": "done",
+        "say": "You typed, published and wrote with others safely!",
+        "offscreen": "When you finish on a computer or tablet, save your work and log off. Tell a grown-up you did it."
+      }
+    ]
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "id": "g5-r02-l03",
+  "order": 3,
+  "title": "Science words and academic words",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.5.4", "RI.5.10"],
+  "objective": "Your child works out the meanings of science words such as magma, vent and dormant and academic words such as accumulate, monitor and eventually in a grade 5 article about volcanoes, naming the clue each time. They read two parts of the article aloud on their own.",
+  "objectiveChild": "I can work out what science words and academic words mean from clues in a text.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The article Volcanoes: Windows into Earth, printed in large type",
+    "A small plastic bottle of fizzy water",
+    "A towel",
+    "16 index cards",
+    "Highlighters in two colors",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "context clue", "meaning": "A hint in the words around a new word that helps you work out what it means."},
+    {"word": "academic word", "meaning": "A word used in many school subjects, such as predict, accumulate or monitor."},
+    {"word": "magma", "meaning": "Melted rock deep beneath Earth's surface."},
+    {"word": "accumulate", "meaning": "To build up or pile up little by little."},
+    {"word": "dormant", "meaning": "Quiet or resting for now, but able to become active again."},
+    {"word": "monitor", "meaning": "To keep a close watch on something over time."}
+  ],
+  "prerequisites": ["g5-r02-l02", "g5-f01-l02"],
+  "checks": [
+    {
+      "id": "g5-r02-l03-c1",
+      "prompt": "Point to dormant and extinct in Awake, Asleep or Gone for Good. Ask: 'What do these words mean here? Which clues helped you?'",
+      "lookFor": "Dormant: quiet now but could erupt again, from the comparison to a sleeping bear, \"resting, not gone\". Extinct: never expected to erupt again, from \"in contrast\" and the reason that its supply of magma is cut off.",
+      "ifNotYet": "Read the bear comparison together and ask 'Is a sleeping bear gone? So is a dormant volcano gone?' Then find the words in contrast and ask 'What is extinct being compared against?'",
+      "standards": ["RI.5.4"],
+      "milestone": "Works out subject-specific words from context and names the clue."
+    },
+    {
+      "id": "g5-r02-l03-c2",
+      "prompt": "Point to accumulates and monitor. Ask: 'What do these words mean? Are they science words or academic words? Use one of them in a sentence about something that isn't a volcano.'",
+      "lookFor": "Accumulates: builds up. Monitor: keep a close watch on. Both are academic words, found by the restatement after or. A correct sentence of your child's own, such as 'Snow accumulated on the car.'",
+      "ifNotYet": "Point to the comma and the word or after each one and ask 'What does the author say right after the word?' Then make up two sentences together about home or school.",
+      "standards": ["RI.5.4"],
+      "milestone": "Works out general academic words from context and uses them."
+    },
+    {
+      "id": "g5-r02-l03-c3",
+      "prompt": "Ask your child to read Watching for Warning Signs aloud on their own, then tell you how volcanologists can tell an eruption may be coming.",
+      "lookFor": "Reads with help on no more than two or three words, and explains the signs: many small earthquakes, the ground swelling, and changes in the gases.",
+      "ifNotYet": "Take turns reading paragraphs of a science text every day this week, then try this part again.",
+      "standards": ["RI.5.10"],
+      "milestone": "Reads a grade 5 science text proficiently on their own."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-r02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Science words and academic words",
+        "instructions_parent": "Reread the article together, with your child reading Watching for Warning Signs and Building New Land alone. For each word in items 1 to 8 your child writes the meaning and names the clue that helped, such as a definition, a restatement or a comparison.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "magma", "answer": "box", "box_width": 5.0},
+          {"type": "problem", "text": "vent", "answer": "box", "box_width": 5.0},
+          {"type": "problem", "text": "Nalani's dad says, \"Don't let the dishes accumulate.\" In the article, what does accumulates mean? Name the clue.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Ingrid's grandpa says his doctor will monitor his heart. In the article, what does monitor mean? Name the clue.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "dormant", "answer": "box", "box_width": 5.0},
+          {"type": "problem", "text": "Farid's little sister thinks extinct means a volcano is asleep. What does extinct really mean? Name the clue.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "volcanologists", "answer": "box", "box_width": 5.0},
+          {"type": "problem", "text": "eventually", "answer": "box", "box_width": 5.0},
+          {"type": "problem", "text": "Which of these are science words and which are academic words: lava, predict, crust, accumulate, eruption, monitor?", "answer": "none", "visual": {"kind": "table", "rows": [["Science words", "Academic words"], ["", ""], ["", ""], ["", ""]], "min_cell": 2.0}},
+          {"type": "problem", "text": "Write one sentence of your own that uses predict or accumulate about sports, money or chores.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Volcanoes: Windows into Earth together before this game. Your child works out science words and academic words from clues and sorts the two kinds.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Science words belong mostly to science. Academic words show up in every subject. Authors often leave a clue to help you work out both.",
+        "show": {"text": "magma, vent, dormant | accumulate, monitor, predict"}
+      },
+      {
+        "type": "choose",
+        "say": "This melted rock, called magma, slowly rises toward the surface. What does magma mean?",
+        "options": [
+          {"text": "Melted rock deep under the ground"},
+          {"text": "A mountain that blows its top"},
+          {"text": "Hot gas in the sky"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Look at the words just before 'called magma.' What is being called magma?",
+          "The sentence says 'This melted rock, called magma.' What does called tell you?"
+        ],
+        "praise": "Yes. The author gave the definition right in the sentence."
+      },
+      {
+        "type": "choose",
+        "say": "As more magma accumulates, or builds up, the pressure grows. What does accumulates mean?",
+        "options": [
+          {"text": "Cools down"},
+          {"text": "Disappears"},
+          {"text": "Builds up"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Look for a comma and the word or right after accumulates.",
+          "The words after or say the same thing in easier words."
+        ],
+        "praise": "Right. The words after or restate the meaning."
+      },
+      {
+        "type": "choose",
+        "say": "A dormant volcano is quiet now but could erupt again; like a sleeping bear, it is resting, not gone. What does dormant mean?",
+        "options": [
+          {"text": "Never able to erupt again"},
+          {"text": "Resting for now, but able to wake up"},
+          {"text": "Erupting right now"}
+        ],
+        "answer": 1,
+        "hints": [
+          "What is a dormant volcano compared to?",
+          "Is a sleeping bear gone for good, or just resting?"
+        ],
+        "praise": "Yes. The comparison to a sleeping bear gave it away."
+      },
+      {
+        "type": "sort",
+        "say": "Sort the words. Is each one mostly a science word, or an academic word you could use in any subject?",
+        "bins": [{"text": "Science word"}, {"text": "Academic word"}],
+        "items": [
+          {"text": "lava", "bin": 0},
+          {"text": "crust", "bin": 0},
+          {"text": "predict", "bin": 1},
+          {"text": "monitor", "bin": 1}
+        ],
+        "hints": [
+          "Could you use the word in a math or history lesson?",
+          "You could predict a math answer or a story ending. Could you use crust in a history lesson the same way?"
+        ],
+        "praise": "Good sorting. You can tell subject words from words for every subject."
+      },
+      {
+        "type": "choose",
+        "say": "Scientists who study volcanoes are called volcanologists. Which word part helps you?",
+        "options": [
+          {"text": "-ologist, as in biologist, someone who studies something"},
+          {"text": "vol-, as in volume, how loud something is"},
+          {"text": "-ist, as in artist, someone who paints"}
+        ],
+        "answer": 0,
+        "hints": [
+          "The word starts with volcano. What is left at the end?",
+          "What does a biologist or a geologist do?"
+        ],
+        "praise": "Yes. Volcano plus -ologist means someone who studies volcanoes."
+      },
+      {
+        "type": "choose",
+        "say": "An extinct volcano, in contrast, is not expected to erupt ever again. What does the phrase in contrast tell you?",
+        "options": [
+          {"text": "The next idea is the same as the last one."},
+          {"text": "The next idea is an example."},
+          {"text": "The next idea is different from the last one."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Is an extinct volcano like a dormant one, or not like it?",
+          "Contrast means showing a difference. What does the phrase warn the reader about?"
+        ],
+        "praise": "Right. In contrast signals a difference, so extinct is unlike dormant."
+      },
+      {
+        "type": "done",
+        "say": "You worked out science words and academic words from clues!",
+        "offscreen": "Use accumulate, monitor or predict at dinner tonight, in a sentence about your day."
+      }
+    ]
+  }
+}

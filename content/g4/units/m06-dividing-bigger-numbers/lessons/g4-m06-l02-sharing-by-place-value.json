@@ -1,0 +1,163 @@
+{
+  "id": "g4-m06-l02",
+  "order": 2,
+  "title": "Sharing by place value",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NBT.B.6", "MP5"],
+  "objective": "Your child divides two- and three-digit numbers by a one-digit number by sharing place-value disks, biggest place first, and trading a disk that won't share fairly for 10 of the next smaller place. They record each step with numbers and explain why 312 ÷ 4 = 78.",
+  "objectiveChild": "I can share a number by place value, trading when I need to, to divide.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Paper place-value disks for 1, 10 and 100, about 30 of each",
+    "4 cups or small plates",
+    "A bowl for the bank",
+    "A die",
+    "About 150 craft sticks or straws",
+    "Rubber bands",
+    "3 small bowls",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "share", "meaning": "Split into equal groups so each group gets the same amount."},
+    {"word": "trade", "meaning": "Swap one disk for 10 of the next smaller place, such as 1 hundred for 10 tens. The amount stays the same."},
+    {"word": "place value", "meaning": "What a digit is worth because of where it is. In 456 the 4 is worth 4 hundreds."},
+    {"word": "equal groups", "meaning": "Groups that each have exactly the same amount."}
+  ],
+  "prerequisites": ["g4-m06-l01"],
+  "checks": [
+    {
+      "id": "g4-m06-l02-c1",
+      "prompt": "Say: 'Share 72 equally into 3 cups with your disks. Tell me each time you trade.'",
+      "lookFor": "24. Your child shares 2 tens into each cup, trades the 1 leftover ten for 10 ones, has 12 ones, and shares 4 ones into each cup.",
+      "ifNotYet": "Do it together, saying 'Can every cup get one more ten? No? Then trade.' Share one two-digit number with a trade each day for a week, then ask again.",
+      "standards": ["4.NBT.B.6"],
+      "milestone": "All checks right on one day, with each trade explained."
+    },
+    {
+      "id": "g4-m06-l02-c2",
+      "prompt": "Say: 'Find 474 ÷ 3. Share the disks and write down what you did at each place.'",
+      "lookFor": "158. 1 hundred each with 1 left; trade it for 10 tens, so 17 tens, 5 each with 2 left; trade them, so 24 ones, 8 each.",
+      "ifNotYet": "Write the three places on the chart and share one place at a time, writing what is left before moving on. Do one three-digit share a day for a week, then ask again.",
+      "standards": ["4.NBT.B.6"],
+      "milestone": "All checks right on one day, with each trade explained."
+    },
+    {
+      "id": "g4-m06-l02-c3",
+      "prompt": "Say: 'How would you start 348 ÷ 4? There are only 3 hundreds and 4 cups.'",
+      "lookFor": "Trade the 3 hundreds for 30 tens, so there are 34 tens to share. Each cup gets 8 tens, and the quotient is 87.",
+      "ifNotYet": "Put 3 hundred disks and 4 cups on the table. Ask 'Can every cup get a hundred?' Then trade together and keep going. Do one 'can't share the first place' problem a day for a week.",
+      "standards": ["4.NBT.B.6"],
+      "milestone": "All checks right on one day, with each trade explained."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m06-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Sharing by place value",
+        "instructions_parent": "Your child may use place value disks. For 6 to 9, they show in the work space what happens at each place, including any trades.",
+        "items": [
+          {"type": "equation", "expression": "48 ÷ 2 = ___"},
+          {"type": "equation", "expression": "93 ÷ 3 = ___"},
+          {"type": "equation", "expression": "64 ÷ 4 = ___"},
+          {"type": "equation", "expression": "85 ÷ 5 = ___"},
+          {"type": "equation", "expression": "96 ÷ 6 = ___"},
+          {"type": "problem", "answer": "none", "text": "368 ÷ 2 = ___", "work": 0.7},
+          {"type": "problem", "answer": "none", "text": "Tariq shares 525 marbles equally into 5 bags and says each bag gets 15. Is Tariq right? Each bag gets ___ marbles.", "work": 0.7},
+          {"type": "problem", "answer": "none", "text": "A school splits 744 new pencils equally among 3 grades. Each grade gets ___ pencils.", "work": 0.7},
+          {"type": "problem", "answer": "none", "text": "Amara puts 256 stickers on 4 album pages, the same number on each page. Each page gets ___ stickers.", "work": 0.7},
+          {"type": "problem", "text": "A library shares 375 books equally among 5 classrooms. How many books does each classroom get?", "answer": "box", "work": 0.6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Share the biggest place first. If a disk won't share fairly, trade it for 10 of the next smaller place and keep sharing.", "show": [{"text": "1 hundred = 10 tens"}, {"text": "1 ten = 10 ones"}]},
+      {
+        "type": "equation",
+        "say": "Share 84 equally into 4 groups. How many in each group?",
+        "a": 84,
+        "b": 4,
+        "op": "÷",
+        "options": [12, 21, 24],
+        "answer": 21,
+        "hints": [
+          "Share the tens first. How many tens does each group get?",
+          "Now share the ones. How many ones does each group get?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Share 72 equally into 3 groups. How many in each group?",
+        "a": 72,
+        "b": 3,
+        "op": "÷",
+        "options": [21, 24, 34],
+        "answer": 24,
+        "hints": [
+          "Share the tens into 3 groups. How many tens does each get, and how many tens are left over?",
+          "Trade the leftover ten for 10 ones. How many ones do you have to share now?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You share 456 into 3 groups. Each group gets 1 hundred, and 1 hundred is left. What do you do with it?",
+        "options": [{"text": "Throw it away"}, {"text": "Trade it for 10 tens"}, {"text": "Give it to one group"}],
+        "answer": 1,
+        "hints": [
+          "Would it be fair to give the extra hundred to one group?",
+          "A hundred is the same amount as how many tens? Could you share those?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 456 ÷ 3?",
+        "a": 456,
+        "b": 3,
+        "op": "÷",
+        "options": [125, 152, 1502],
+        "answer": 152,
+        "hints": [
+          "After the hundreds are shared and the extra hundred is traded, how many tens do you have?",
+          "Share those tens into 3 groups. Then share the ones."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps for sharing 72 into 3 groups in order.",
+        "items": [
+          {"text": "Share the tens: 2 tens each, 1 ten left"},
+          {"text": "Trade the leftover ten for 10 ones"},
+          {"text": "Share the ones: 12 ones, 4 each"},
+          {"text": "Each group has 24"}
+        ],
+        "hints": [
+          "Which place do you share first?",
+          "You can't share the ones until you trade. Which step comes right before sharing the ones?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Share 312 equally into 4 groups. How many in each group?",
+        "a": 312,
+        "b": 4,
+        "op": "÷",
+        "options": [78, 87, 708],
+        "answer": 78,
+        "hints": [
+          "Can 3 hundreds be shared into 4 groups? What do you trade them for? How many tens is that with the 1 ten?",
+          "Share 31 tens into 4 groups: 7 tens each. Trade the leftover tens for ones and share the ones."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You shared the biggest place first and traded when a disk wouldn't share. That is how division works for any big number.",
+        "offscreen": "Make 9 piles of 10 beans and 6 loose beans. Share them into 4 cups, piles first."
+      }
+    ]
+  }
+}

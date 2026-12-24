@@ -1,0 +1,315 @@
+{
+  "id": "k3-m10-l01",
+  "order": 1,
+  "title": "What can we measure?",
+  "strand": "math",
+  "domain": "Math",
+  "week": 31,
+  "standards": [
+    "K.MD.A.1"
+  ],
+  "objective": "Your child names measurable attributes (length, height, weight, capacity) and describes several of them for one object using words like long, short, tall, heavy, light, holds a lot, holds a little. They can also tell that things like color and name are not measured.",
+  "objectiveChild": "I can tell things we can measure about an object, like how long, how tall, how heavy, or how much it holds.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Measure and compare cards",
+    "One of your child's boots or a big shoe",
+    "A pillowcase or tote bag for a mystery bag",
+    "A spoon",
+    "A cup",
+    "A sock",
+    "A book",
+    "A small toy",
+    "A glass of water",
+    "A towel",
+    "A pencil",
+    "Scrap paper",
+    "12 dried beans",
+    "3 paper squares",
+    "A crayon"
+  ],
+  "manipulatives": [
+    "k3-pr-measure-cards"
+  ],
+  "vocabulary": [
+    {
+      "word": "measure",
+      "meaning": "Find out how big, long, heavy or full something is."
+    },
+    {
+      "word": "long / short",
+      "meaning": "How far it goes from one end to the other."
+    },
+    {
+      "word": "tall",
+      "meaning": "How high it goes from the bottom to the top."
+    },
+    {
+      "word": "heavy / light",
+      "meaning": "How hard it pulls down when you hold it."
+    },
+    {
+      "word": "holds",
+      "meaning": "How much can fit inside it."
+    }
+  ],
+  "checks": [
+    {
+      "id": "k3-m10-l01-c1",
+      "prompt": "Hand your child a book. 'Tell me one thing we can measure about this book.'",
+      "lookFor": "How long, tall, wide or heavy it is",
+      "ifNotYet": "Keep using the four gestures in daily talk ('That's a tall glass!') for a few days before the next lesson.",
+      "standards": [
+        "K.MD.A.1"
+      ],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m10-l01-c2",
+      "prompt": "'Can we measure how much water a bowl holds?'",
+      "lookFor": "Yes",
+      "ifNotYet": "Keep using the four gestures in daily talk ('That's a tall glass!') for a few days before the next lesson.",
+      "standards": [
+        "K.MD.A.1"
+      ],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m10-l01-c3",
+      "prompt": "'Can we measure what color a ball is?'",
+      "lookFor": "No",
+      "ifNotYet": "Keep using the four gestures in daily talk ('That's a tall glass!') for a few days before the next lesson.",
+      "standards": [
+        "K.MD.A.1"
+      ],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m10-l01-c4",
+      "prompt": "Hand your child a cup. 'Tell me two things we could measure.'",
+      "lookFor": "Any two of how tall, how heavy, how much it holds",
+      "ifNotYet": "Keep using the four gestures in daily talk ('That's a tall glass!') for a few days before the next lesson.",
+      "standards": [
+        "K.MD.A.1"
+      ],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/k3-m10-l01.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "What Can We Measure?",
+        "instructions_parent": "Read each line to your child and name the pictures. They circle the pictures that answer the question, or draw in the box.",
+        "items": [
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the things that can hold water.",
+            "pictures": [
+              "cup",
+              "bucket",
+              "pencil",
+              "bowl"
+            ]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the things that are tall.",
+            "pictures": [
+              "giraffe",
+              "tree",
+              "ant",
+              "ladder"
+            ]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the things that are heavy.",
+            "pictures": [
+              "feather",
+              "elephant",
+              "car",
+              "leaf"
+            ]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw something long.",
+            "lines": 0
+          },
+          {
+            "type": "free-text",
+            "text": "Grown-up: hold up a spoon. Ask your child to tell you 2 things they could measure about it. Write their words here: ________"
+          }
+        ]
+      }
+    ],
+    "manipulatives": [
+      "k3-pr-measure-cards"
+    ]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Listen and tap the picture. Which one is long? Tap the long one.",
+        "options": [
+          {
+            "picture": "snake"
+          },
+          {
+            "picture": "ant"
+          },
+          {
+            "picture": "coin"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Listen to the question again. Is it asking about long, tall, heavy or holding water?",
+          "Picture the real things side by side. Which one fits that word best?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is tall? Tap the tall one.",
+        "options": [
+          {
+            "picture": "mouse"
+          },
+          {
+            "picture": "giraffe"
+          },
+          {
+            "picture": "frog"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Listen to the question again. Is it asking about long, tall, heavy or holding water?",
+          "Picture the real things side by side. Which one fits that word best?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is heavy? Tap the heavy one.",
+        "options": [
+          {
+            "picture": "feather"
+          },
+          {
+            "picture": "leaf"
+          },
+          {
+            "picture": "elephant"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Listen to the question again. Is it asking about long, tall, heavy or holding water?",
+          "Picture the real things side by side. Which one fits that word best?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one can hold water? Tap the one that holds water.",
+        "options": [
+          {
+            "picture": "cup"
+          },
+          {
+            "picture": "fork"
+          },
+          {
+            "picture": "pencil"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Listen to the question again. Is it asking about long, tall, heavy or holding water?",
+          "Picture the real things side by side. Which one fits that word best?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What can we measure? What could we measure about a shoe?",
+        "options": [
+          {
+            "text": "How long it is"
+          },
+          {
+            "text": "What color it is"
+          },
+          {
+            "text": "What its name is"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Can you check it with a ruler, a balance or a cup? Then you can measure it.",
+          "Color, names and owners can't be measured. Which choice is left?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What could we measure about a bucket?",
+        "options": [
+          {
+            "text": "If it is pretty"
+          },
+          {
+            "text": "How much water it holds"
+          },
+          {
+            "text": "Who owns it"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Can you check it with a ruler, a balance or a cup? Then you can measure it.",
+          "Color, names and owners can't be measured. Which choice is left?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What could we measure about a rock?",
+        "options": [
+          {
+            "text": "If it is gray"
+          },
+          {
+            "text": "Where we found it"
+          },
+          {
+            "text": "How heavy it is"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Can you check it with a ruler, a balance or a cup? Then you can measure it.",
+          "Color, names and owners can't be measured. Which choice is left?"
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Be a measuring detective! Pick something near you. Tell two things you could measure about it."
+      },
+      {
+        "type": "say-aloud",
+        "say": "Tell me something that is very heavy."
+      },
+      {
+        "type": "say-aloud",
+        "say": "Tell me something that holds a lot."
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Measuring Walk: Walk around the house. Your child picks something and says 'I can measure how ___ it is' for at least two attributes. Use the four gestures. Find something that holds a lot and something very light."
+      }
+    ]
+  }
+}

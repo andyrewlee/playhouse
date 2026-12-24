@@ -1,0 +1,335 @@
+{
+  "id": "g7-r03-l07",
+  "order": 7,
+  "title": "Experiment and text on the same topic",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": [
+    "RST.6-8.9",
+    "RST.6-8.10"
+  ],
+  "objective": "Your child runs a simple drop experiment and reads a science text on the same question, whether heavy things fall faster, then compares and contrasts the information gained from the experiment (and, with a grown-up, a short video of the Apollo 15 hammer and feather drop) with the information gained from the text. They read the full text independently and review their science reading log, setting a goal for reading grade 6 to 8 science texts on their own.",
+  "objectiveChild": "I can compare what I learn from an experiment or a video with what I learn from reading about the same topic, and I can read science texts on my own.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The text Do Heavy Things Fall Faster?, printed in large type",
+    "A hardcover book bigger than a sheet of paper",
+    "Several sheets of paper",
+    "Two balls of the same size but different weights",
+    "7 paper coffee filters, if you have them",
+    "About ten safe, unbreakable household objects",
+    "Paper and a pencil",
+    "The science reading log from lesson 1"
+  ],
+  "vocabulary": [
+    {
+      "word": "air resistance",
+      "meaning": "The push of air against a moving object, which slows it down."
+    },
+    {
+      "word": "gravity",
+      "meaning": "The pull that draws objects toward Earth, or toward the Moon."
+    },
+    {
+      "word": "vacuum chamber",
+      "meaning": "A sealed room or container with nearly all the air pumped out."
+    },
+    {
+      "word": "observation",
+      "meaning": "What you notice with your own senses during an experiment."
+    },
+    {
+      "word": "compare and contrast",
+      "meaning": "Tell how two things are alike and how they are different."
+    },
+    {
+      "word": "independently",
+      "meaning": "On your own, without help."
+    }
+  ],
+  "prerequisites": [
+    "g7-r03-l06",
+    "g7-r03-l01"
+  ],
+  "checks": [
+    {
+      "id": "g7-r03-l07-c1",
+      "prompt": "Ask: 'What did you learn from your drops that the text didn't tell you, what did the text tell you that your drops couldn't show, and where do they agree?'",
+      "lookFor": "Only the experiment: for example, the sheet on top of the book rides down with it, or what one thud sounds like. Only the text: the reason (air resistance), the Moon and vacuum chamber tests, 9.8 meters per second every second, the history. Both: heavy and light balls land together, a crumpled sheet lands with the book, a flat sheet falls slowly.",
+      "ifNotYet": "Fill in the three-column chart together, one drop at a time, finding the sentence in the text (if any) that talks about each drop.",
+      "standards": [
+        "RST.6-8.9"
+      ],
+      "milestone": "Compares and contrasts information from an experiment with information from a text on the same topic."
+    },
+    {
+      "id": "g7-r03-l07-c2",
+      "prompt": "Ask: 'Your flat sheet fell slower than the book. Does your experiment disagree with the text? Explain.'",
+      "lookFor": "No real disagreement: the text says air resistance slows a flat sheet because of its large surface for its weight, and that weight makes no difference without air. The crumpled sheet, same weight, landed with the book.",
+      "ifNotYet": "Drop the flat sheet and the book, then crumple the same sheet and drop again. Ask 'Did the weight change? What did?' and find the sentence in The real reason for the feather.",
+      "standards": [
+        "RST.6-8.9"
+      ],
+      "milestone": "Explains an apparent mismatch between an experiment and a text."
+    },
+    {
+      "id": "g7-r03-l07-c3",
+      "prompt": "Ask your child to read A hammer and a feather on the Moon aloud on their own, explain it, then show you their reading log and their goal.",
+      "lookFor": "Reads with help on no more than two or three words; explains that with almost no air on the Moon, the hammer and feather fell together, more slowly than on Earth. The log shows regular independent reads, and the goal names how often, how long and what kind of science text.",
+      "ifNotYet": "Keep the log going with shorter, well-illustrated science texts, and read the first page together before your child reads on alone.",
+      "standards": [
+        "RST.6-8.10"
+      ],
+      "milestone": "Reads and understands grades 6 to 8 science texts independently and keeps up the routine."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g7-r03-l07.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Experiment and text on the same topic",
+        "instructions_parent": "Your child rereads the text on their own and keeps the day 1 observation chart nearby, then answers. Question 7 asks you to watch a short video of the Apollo 15 hammer and feather drop together, if you can; question 9 needs the reading log.",
+        "items": [
+          {
+            "type": "passage",
+            "numbered": true
+          },
+          {
+            "type": "info",
+            "title": "Observation chart from day 1",
+            "text": "Fill this in as you drop each pair.",
+            "visual": {
+              "kind": "table",
+              "rows": [
+                [
+                  "Pair",
+                  "What I predicted",
+                  "What I saw and heard"
+                ],
+                [
+                  "Book and flat sheet",
+                  "",
+                  ""
+                ],
+                [
+                  "Book and crumpled sheet",
+                  "",
+                  ""
+                ],
+                [
+                  "Heavy ball and light ball",
+                  "",
+                  ""
+                ],
+                [
+                  "Sheet lying on top of the book",
+                  "",
+                  ""
+                ]
+              ]
+            }
+          },
+          {
+            "type": "problem",
+            "text": "What did your experiment show about the two balls? Does the text agree? Quote it.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "In your experiment, the flat sheet fell much more slowly than the book. Does that prove Aristotle right? Use the text to explain.",
+            "answer": "lines",
+            "lines": 4
+          },
+          {
+            "type": "problem",
+            "text": "Name one thing you learned from the experiment that the text does not tell you.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Name two things you learned from the text that your experiment could not show you, and say why it couldn't.",
+            "answer": "lines",
+            "lines": 4
+          },
+          {
+            "type": "problem",
+            "text": "How is Galileo's ramp experiment, as the text describes it, like your drop experiment? How is it different?",
+            "answer": "lines",
+            "lines": 4
+          },
+          {
+            "type": "problem",
+            "text": "Tomás drops a heavy stack of four coffee filters and a single filter. The stack lands first. Does this prove the text wrong? Explain, using the words air resistance and shape.",
+            "answer": "lines",
+            "lines": 4
+          },
+          {
+            "type": "problem",
+            "text": "With a grown-up, watch a video of the Apollo 15 hammer and feather drop. What did watching add that reading the text did not? If you can't watch it, answer: what might a video show that the text can't?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "write",
+            "text": "Write a short paragraph comparing and contrasting what you learned from your experiment and from the text. Use at least one \"both,\" one \"only the experiment\" and one \"only the text.\"",
+            "lines": 6
+          },
+          {
+            "type": "problem",
+            "text": "Reading log review: how many entries have you logged this unit? ___ How many say none in the Help column? ___ My goal for next month: ___ science reads a week, ___ minutes each, reading ___.",
+            "answer": "none"
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Do the drops from day 1 and read Do Heavy Things Fall Faster? first. Your child sorts what came from the experiment, the text or both, decides which source best answers which question and explains a surprising result with the text.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "An experiment shows you; a text tells you. Each one gives you something the other can't.",
+        "show": {
+          "text": "Experiment, text, or both?"
+        }
+      },
+      {
+        "type": "sort",
+        "say": "Where did you learn each thing: from your drops, from the text, or from both?",
+        "bins": [
+          {
+            "text": "Only the experiment"
+          },
+          {
+            "text": "Both"
+          },
+          {
+            "text": "Only the text"
+          }
+        ],
+        "items": [
+          {
+            "text": "A sheet lying on top of a book rides down with it.",
+            "bin": 0
+          },
+          {
+            "text": "A crumpled sheet and a book land together.",
+            "bin": 1
+          },
+          {
+            "text": "Heavy and light balls of the same size land together.",
+            "bin": 1
+          },
+          {
+            "text": "On the Moon, a hammer and a feather fell together.",
+            "bin": 2
+          },
+          {
+            "text": "A falling object gains about 9.8 meters per second every second.",
+            "bin": 2
+          }
+        ],
+        "hints": [
+          "Could you have seen it in your kitchen? Does the text also say it?",
+          "The Moon and exact speeds were out of reach for your drops. What did you see that the text never mentions?"
+        ],
+        "praise": "Nice. You know what each source gave you."
+      },
+      {
+        "type": "choose",
+        "say": "Your flat sheet fell slower than the book. What does the text say explains it?",
+        "options": [
+          {
+            "text": "The book is heavier, so it falls faster."
+          },
+          {
+            "text": "Air resistance slows the sheet because it has a large surface for its weight."
+          },
+          {
+            "text": "Gravity is weaker on paper."
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Find The real reason for the feather.",
+          "When you crumpled the same sheet, the weight stayed the same. What changed?"
+        ],
+        "praise": "Right. The text explains what the experiment showed."
+      },
+      {
+        "type": "choose",
+        "say": "Which question can only the text answer, not your kitchen experiment?",
+        "options": [
+          {
+            "text": "What happens to a hammer and a feather with no air at all?"
+          },
+          {
+            "text": "Does a crumpled sheet land with a book?"
+          },
+          {
+            "text": "Does a sheet on top of a book stay on?"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Which one needs a place with no air?",
+          "Can you take the air out of your kitchen?"
+        ],
+        "praise": "Exactly. The text brings you the Moon test, which no kitchen can."
+      },
+      {
+        "type": "choose",
+        "say": "A heavy stack of coffee filters lands before a single filter. What's the best explanation, using the text?",
+        "options": [
+          {
+            "text": "It proves heavier things always fall faster, so the text is wrong."
+          },
+          {
+            "text": "The single filter was dropped from higher up."
+          },
+          {
+            "text": "Same shape, but the stack is heavier for its surface, so air resistance slows it less."
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Is there air in your kitchen?",
+          "The text says air resistance depends on size and shape. Compare the surface each one has for its weight."
+        ],
+        "praise": "Yes. The text's no-difference rule is for when there is no air."
+      },
+      {
+        "type": "choose",
+        "say": "Why might watching the Apollo 15 video convince someone more than reading about it?",
+        "options": [
+          {
+            "text": "Because videos are always right."
+          },
+          {
+            "text": "Because the video explains air resistance in detail."
+          },
+          {
+            "text": "Because you see the hammer and feather fall side by side and land together."
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "What can your eyes do in a video that they can't do on a page?",
+          "Which choice is about seeing it happen?"
+        ],
+        "praise": "Right. Seeing is strong evidence, and the text adds the reasons."
+      },
+      {
+        "type": "done",
+        "say": "You compared what you saw with what you read, and learned more from both!",
+        "offscreen": "Look back at your science reading log with your grown-up. Count your reads and set a goal for next month."
+      }
+    ]
+  }
+}

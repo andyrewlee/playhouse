@@ -1,0 +1,94 @@
+{
+  "id": "g1-m04",
+  "number": 4,
+  "title": "Adding and subtracting with tens",
+  "theme": "Find 10 more and 10 less in your head, add tens to tens and ones to ones, make a new ten when the ones fill up, subtract tens from tens, and explain how you solved it.",
+  "lessons": ["g1-m04-l01", "g1-m04-l02", "g1-m04-l03", "g1-m04-l04", "g1-m04-l05", "g1-m04-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g1-m04-check-01",
+      "prompt": "Write 46. Say: 'What is 10 more than 46? What is 10 less? How do you know?'",
+      "lookFor": "56 and 36, said without counting by ones, and a reason such as 'one ten more, so the 4 tens become 5 tens and the 6 ones stay'.",
+      "ifNotYet": "Revisit g1-m04-l01. Play Ten Up, Ten Down with bundles a few times a week, then ask this item again on a new day.",
+      "standards": ["1.NBT.C.5"],
+      "lessons": ["g1-m04-l01"]
+    },
+    {
+      "id": "g1-m04-check-02",
+      "prompt": "Write 34 + 20. Say: 'Solve it. Show me with bundles or a drawing.'",
+      "lookFor": "54. Your child adds 2 bundles to the 3 bundles and leaves the 4 loose sticks alone.",
+      "ifNotYet": "Revisit g1-m04-l02. Play Bundle Buddies for a week, saying 'tens with tens' each round, then ask again.",
+      "standards": ["1.NBT.C.4"],
+      "lessons": ["g1-m04-l02"]
+    },
+    {
+      "id": "g1-m04-check-03",
+      "prompt": "Write 80 - 50. Say: 'Solve it. Show me how you know.'",
+      "lookFor": "30, by taking 5 bundles from 8 bundles, crossing out 5 of 8 long lines, or jumping back 5 rows on the chart.",
+      "ifNotYet": "Revisit g1-m04-l03. Play Bundle Takeaway for a week, saying each subtraction in tens, then ask again.",
+      "standards": ["1.NBT.C.6"],
+      "lessons": ["g1-m04-l03"]
+    },
+    {
+      "id": "g1-m04-check-04",
+      "prompt": "Write 52 + 6. Say: 'Solve it. Which digits did you add?'",
+      "lookFor": "58, adding 6 to the 2 ones and keeping the 5 tens. Not 112.",
+      "ifNotYet": "Revisit g1-m04-l04. Play Roll and Add with the tens and ones mat for a week, then ask again.",
+      "standards": ["1.NBT.C.4"],
+      "lessons": ["g1-m04-l04"]
+    },
+    {
+      "id": "g1-m04-check-05",
+      "prompt": "Say: 'What is 10 more than 90?' Then: 'What is 10 less than 17?'",
+      "lookFor": "100 and 7, without counting by ones.",
+      "ifNotYet": "Revisit g1-m04-l01. Build 90 and 17 with bundles and add or take one bundle, with other numbers like them, for a week. Then ask again.",
+      "standards": ["1.NBT.C.5"],
+      "lessons": ["g1-m04-l01"]
+    },
+    {
+      "id": "g1-m04-check-06",
+      "prompt": "Write 47 + 5. Say: 'Solve it. Did you make a new ten?'",
+      "lookFor": "52. Your child bands 10 loose sticks into a new ten, or says '47 and 3 is 50, and 2 more is 52'.",
+      "ifNotYet": "Revisit g1-m04-l05. Play Bundle Up for a week, shouting 'Bundle up!' at every new ten, then ask again.",
+      "standards": ["1.NBT.C.4"],
+      "lessons": ["g1-m04-l05"]
+    },
+    {
+      "id": "g1-m04-check-07",
+      "prompt": "Say: 'What is 60 - 60? What is 90 - 20?'",
+      "lookFor": "0 and 70, worked out in tens (9 tens take away 2 tens is 7 tens).",
+      "ifNotYet": "Revisit g1-m04-l03. Play Tens Fact Families for a week, then ask again.",
+      "standards": ["1.NBT.C.6"],
+      "lessons": ["g1-m04-l03"]
+    },
+    {
+      "id": "g1-m04-check-08",
+      "prompt": "Write 38 + 40. Say: 'Solve it. Show me with a drawing and tell me what you did.'",
+      "lookFor": "78, with a drawing of 7 long lines and 8 dots and a reason such as '3 tens and 4 tens is 7 tens, and the 8 ones stay'.",
+      "ifNotYet": "Revisit g1-m04-l02 and g1-m04-l06. Play Which Way? for a week, explaining each problem, then ask again.",
+      "standards": ["1.NBT.C.4"],
+      "lessons": ["g1-m04-l02", "g1-m04-l06"]
+    },
+    {
+      "id": "g1-m04-check-m1",
+      "prompt": "Say: 'Start at 25. Add 10. Then add 7. What number do you have now? Tell me how.'",
+      "lookFor": "35, then 42. Does your child add the 10 without counting by ones, and then make a new ten (35 + 5 = 40, then 2 more)?",
+      "ifNotYet": "Revisit g1-m04-l01 and g1-m04-l05. Play Chart Hop Race and Bundle Up for a week, then try the item again.",
+      "standards": ["1.NBT.C.5", "1.NBT.C.4"],
+      "lessons": ["g1-m04-l01", "g1-m04-l05"]
+    },
+    {
+      "id": "g1-m04-check-m2",
+      "prompt": "Write 90 - 30 = ___. Say: 'Solve it. Then, in your head, what is 10 more than your answer? How do you know?'",
+      "lookFor": "60, then 70. Does your child work in tens for the subtraction, and find 10 more without counting by ones?",
+      "ifNotYet": "Revisit g1-m04-l03 and g1-m04-l01. Play Bundle Takeaway for a week, and after each round ask for 10 more and 10 less than what is left. Then try the item again.",
+      "standards": ["1.NBT.C.6", "1.NBT.C.5"],
+      "lessons": ["g1-m04-l03", "g1-m04-l01"]
+    }
+  ]
+}

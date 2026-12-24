@@ -1,0 +1,178 @@
+{
+  "id": "g1-r02-l04",
+  "order": 4,
+  "title": "Figuring out new words",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.1.4", "RI.1.10"],
+  "objective": "Your child asks and answers questions to work out what new words and phrases in an information text mean, using clue words nearby, what the text compares them to and what they already know. They read a grade 1 text about the Moon with you, taking turns.",
+  "objectiveChild": "I can ask questions to figure out what a new word means.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The text The Moon in this lesson, copied or printed in large type",
+    "A flashlight",
+    "A small mirror",
+    "A ball, such as a tennis ball",
+    "Sticky notes",
+    "A pencil",
+    "Paper",
+    "Crayons",
+    "Play dough or a pan of flour",
+    "A few marbles or small stones",
+    "Two or three books from the shelf"
+  ],
+  "vocabulary": [
+    {"word": "clue", "meaning": "A hint that helps you figure something out."},
+    {"word": "reflect", "meaning": "When light bounces off something, like off a mirror."},
+    {"word": "orbit", "meaning": "The path one thing takes as it goes around and around another thing."},
+    {"word": "crater", "meaning": "A round hole in the ground made when something crashed into it."}
+  ],
+  "prerequisites": ["g1-r02-l03"],
+  "checks": [
+    {
+      "id": "g1-r02-l04-c1",
+      "prompt": "Point to the word orbit in The Moon. Ask: 'What does orbit mean? What question did you ask to figure it out?'",
+      "lookFor": "The path the Moon takes going around Earth, with a question such as 'What does the sentence before it say?' and the clue 'moves in a big circle around Earth'.",
+      "ifNotYet": "Read the sentence before orbit aloud and ask a narrower question: 'Where does the Moon move?' Then: 'So what is this path called?'",
+      "standards": ["RI.1.4"],
+      "milestone": "Explains 2 new words and names the clue or question that helped."
+    },
+    {
+      "id": "g1-r02-l04-c2",
+      "prompt": "Point to the phrase 'a thin curved sliver, like a fingernail clipping'. Ask: 'What does sliver mean here? How do you know?'",
+      "lookFor": "A thin, curved piece, with the clues thin and curved, or the comparison to a fingernail clipping.",
+      "ifNotYet": "Show your child a fingernail and ask 'What shape is the white tip?' Then reread the phrase together.",
+      "standards": ["RI.1.4"],
+      "milestone": "Uses a clue in the text to explain a phrase."
+    },
+    {
+      "id": "g1-r02-l04-c3",
+      "prompt": "Ask your child to read the paragraph that starts 'The Moon is covered' aloud.",
+      "lookFor": "Your child reads most words on their own, with your help on a few harder words such as 'craters', and the reading makes sense.",
+      "ifNotYet": "Echo read: you read one sentence, then your child reads it. Read the same paragraph again the next day.",
+      "standards": ["RI.1.10"],
+      "milestone": "Reads the paragraph with support on no more than a few words."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-r02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Figuring out new words",
+        "instructions_parent": "Reread The Moon together, taking turns by paragraph. Then read each item aloud. For each word, your child tells you the meaning and the clue that helped, and you tick Done. They circle for 1, write for 4 and write their own sentence for 10.",
+        "items": [
+          {"type": "passage", "part": "The Moon"},
+          {"type": "choice", "text": "Nia says the Moon glows like a lamp. Does the Moon make its own light?", "choices": ["yes", "no"]},
+          {"type": "oral", "text": "What does reflects mean? What clue helped?"},
+          {"type": "oral", "text": "What is an orbit?"},
+          {"type": "problem", "text": "Hiro wants to watch the Moon travel all the way around Earth one time. About how long will that take?", "answer": "box", "box_width": 2.4},
+          {"type": "oral", "text": "What is a full moon?"},
+          {"type": "oral", "text": "What does sliver mean? What is it compared to?"},
+          {"type": "oral", "text": "What is a phase?"},
+          {"type": "oral", "text": "Farah looks at the Moon through a telescope and sees lots of round holes. What are they called, and what made them?"},
+          {"type": "oral", "text": "Zainab wants to visit the Moon someday. What will she need to wear, and why?"},
+          {"type": "problem", "text": "Use one of the new words in your own sentence about the Moon.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read The Moon together before this game. Your child uses clues in the text to work out new words.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "When you meet a new word, ask a question. What words are near it? What does it look like? What do I already know?",
+        "show": {"picture": "moon"}
+      },
+      {
+        "type": "choose",
+        "say": "Sunlight bounces off the Moon. The Moon reflects the sun's light. What does reflects mean?",
+        "options": [
+          {"text": "Makes its own light"},
+          {"text": "Bounces light back"},
+          {"text": "Hides from the light"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Look at the sentence before it. What does sunlight do when it hits the Moon?",
+          "The text says it is like a mirror. What does light do when it hits a mirror?"
+        ],
+        "praise": "Yes. Reflects means the light bounces back, like off a mirror."
+      },
+      {
+        "type": "choose",
+        "say": "The Moon moves in a big circle around Earth. This path is called an orbit. What is an orbit?",
+        "options": [
+          {"text": "A hole in the ground"},
+          {"text": "A kind of space rock"},
+          {"text": "A path around something"}
+        ],
+        "answer": 2,
+        "hints": [
+          "What does the sentence before it say the Moon does?",
+          "The text says, 'This path is called an orbit.' What path?"
+        ],
+        "praise": "Right. An orbit is the path the Moon takes around Earth."
+      },
+      {
+        "type": "choose",
+        "say": "Most craters on the Moon were made when space rocks crashed into it. What are craters?",
+        "options": [{"text": "Round holes"}, {"text": "Tall mountains"}, {"text": "Bright lights"}],
+        "answer": 0,
+        "hints": [
+          "Think about a rock crashing into soft dirt. What would it leave behind?",
+          "Look back at the text. Read the words right before 'called craters'."
+        ],
+        "praise": "Yes. A crash leaves a round hole. You used the clues in the text."
+      },
+      {
+        "type": "choose",
+        "say": "Some nights we see a thin curved sliver, like a fingernail clipping. What is a sliver?",
+        "options": [
+          {"text": "A big round ball"},
+          {"text": "A thin, curved piece"},
+          {"text": "A dark cloud"}
+        ],
+        "answer": 1,
+        "hints": [
+          "What two describing words come right before sliver?",
+          "Think of the white tip you clip off a fingernail. Is it big and round, or thin and curved?"
+        ],
+        "praise": "Yes. The describing words and the fingernail were your clues."
+      },
+      {
+        "type": "choose",
+        "say": "Each shape the Moon seems to have is called a phase. Which one is a phase?",
+        "options": [{"text": "Full moon"}, {"text": "Space suit"}, {"text": "Gray dust"}],
+        "answer": 0,
+        "hints": [
+          "A phase is a shape we see. Which answer names a Moon shape?",
+          "The text says some nights the Moon looks round and bright. What is that called?"
+        ],
+        "praise": "Right. A full moon is one phase, and a thin sliver is another."
+      },
+      {
+        "type": "sort",
+        "say": "Which questions help you figure out a new word?",
+        "bins": [{"text": "Helps"}, {"text": "Does not help"}],
+        "items": [
+          {"text": "What words are near it?", "bin": 0},
+          {"text": "What color is my shirt?", "bin": 1},
+          {"text": "What is it compared to?", "bin": 0},
+          {"text": "How many pages are in the book?", "bin": 1}
+        ],
+        "hints": [
+          "Read the card. Does it ask about the new word or the words around it?",
+          "Your shirt and the number of pages tell you nothing about the word. Which cards are left?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You figured out new words with clues and questions!",
+        "offscreen": "Look at the Moon tonight with a grown-up, if you can see it. Which phase is it?"
+      }
+    ]
+  }
+}

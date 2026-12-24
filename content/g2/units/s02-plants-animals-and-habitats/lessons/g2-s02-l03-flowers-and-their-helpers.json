@@ -1,0 +1,79 @@
+{
+  "id": "g2-s02-l03",
+  "order": 3,
+  "title": "Flowers and their helpers",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["2-LS2-2"],
+  "objective": "Your child acts as a bee in a model with two paper flowers and two colored powders, and sees the powder move from one to the other. They explain how animals carry pollen between flowers, and why the plant needs it to make seeds.",
+  "objectiveChild": "I can use a model to show how an animal helps a flower make seeds.",
+  "durationMin": 25,
+  "sessions": 3,
+  "materials": [
+    "Two small cups and colored paper",
+    "A teaspoon each of cocoa and cornmeal, or two other safe powders",
+    "Sticky tape",
+    "6 small treats or beads",
+    "A fuzzy glove or a cotton ball",
+    "A real flower with big parts, if you can get one",
+    "A die",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "pollen", "meaning": "A fine powder made by flowers. It is needed to make seeds." },
+    { "word": "nectar", "meaning": "A sweet drink inside a flower." },
+    { "word": "pollination", "meaning": "The moving of pollen to the part of a flower where seeds can start." },
+    { "word": "pollinator", "meaning": "An animal that carries pollen from flower to flower." }
+  ],
+  "prerequisites": ["g2-s02-l02"],
+  "checks": [
+    {
+      "id": "g2-s02-l03-c1",
+      "prompt": "Set out the glove, the two paper flowers and some powder. Say: 'Use these to show me how a bee helps flowers make seeds. Tell me what each thing stands for.'",
+      "lookFor": "The glove (bee) goes in for nectar, picks up powder (pollen), and leaves some on the sticky top of the second flower. Then a seed can form.",
+      "ifNotYet": "Move the glove yourself, slowly, while your child tells the story. Stop between the flowers and ask, 'What's on the bee right now?'",
+      "standards": ["2-LS2-2"],
+      "milestone": "Models how an animal moves seeds or pollen and explains why it helps the plant."
+    },
+    {
+      "id": "g2-s02-l03-c2",
+      "prompt": "Say: 'A farmer's melon plants have flowers, but no insects can get into the greenhouse. What will happen? What could the farmer do?'",
+      "lookFor": "Few or no melons, because no pollen gets moved. The farmer could let bees in or move the pollen by hand, such as with a brush.",
+      "ifNotYet": "Tell Edmond's story again in your own words, and ask 'What was missing on the island? What did he do about it?'",
+      "standards": ["2-LS2-2"],
+      "milestone": "Models how an animal moves seeds or pollen and explains why it helps the plant."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-s02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Flowers and their helpers",
+        "instructions_parent": "Put the model and the drawing away first. In 4 your child writes 1, 2 and 3 on the lines. In 7, any true difference is right.",
+        "items": [
+          { "type": "problem", "text": "What is pollen?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Why does a bee visit a flower?", "answer": "lines", "lines": 1 },
+          { "type": "choice", "text": "A bee flies from one poppy to another. What does it carry without meaning to?", "choices": ["seeds", "pollen", "honey"] },
+          { "type": "problem", "text": "Put these in order. Write 1, 2 and 3.\n___ A seed grows.\n___ A bee gets dusty in a flower.\n___ Pollen rubs off on another flower.", "answer": "none" },
+          { "type": "problem", "text": "A garden has lots of squash flowers but no insects. What do you think will happen to the squash? Why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "In our model, what did the powder stand for? What did the glove stand for?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What is one way that the model was not like a real bee and flower?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Some flowers open only at night. They are white and smell strong. What kind of animal might visit them? Draw one such flower with its visitor.", "answer": "space", "space": 1.6 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Flowers and animals do each other a favor. Do you remember how?", "show": [{ "picture": "bee" }, { "picture": "flower" }, { "picture": "butterfly" }] },
+      { "type": "choose", "say": "What does a flower need so that it can make seeds?", "options": [{ "text": "honey" }, { "text": "a nest" }, { "text": "pollen" }], "answer": 2, "hints": ["What was the dusty powder in the flower?", "Bees carry it from one flower to the next."] },
+      { "type": "choose", "say": "Why does a bee go into a flower?", "options": [{ "text": "to find food" }, { "text": "to help the plant on purpose" }, { "text": "to hide a seed" }], "answer": 0, "hints": ["What is at the bottom of many flowers?", "The bee doesn't know it's helping. It's hungry."] },
+      { "type": "order", "say": "What happens? Put it in order.", "items": [{ "text": "A bee gets dusty in a flower" }, { "text": "The bee flies to another flower" }, { "text": "Pollen rubs off" }, { "text": "A seed starts to grow" }], "hints": ["What does the bee do first, before it flies away?", "The seed can only start after the pollen gets there."] },
+      { "type": "sort", "say": "Is the animal moving pollen or moving seeds?", "bins": [{ "text": "Pollen" }, { "text": "Seeds" }], "items": [{ "text": "a dusty bee in a flower", "bin": 0 }, { "text": "a dog with burrs in its fur", "bin": 1 }, { "text": "a bat drinking from a flower", "bin": 0 }, { "text": "a squirrel burying a nut", "bin": 1 }], "hints": ["Is there a flower, or has the seed already been made?", "Flower visitors carry powder. What do burrs and nuts hold?"] },
+      { "type": "choose", "say": "A plant is full of flowers, but it never makes any fruit. What might be missing?", "options": [{ "text": "a taller fence" }, { "text": "animals to carry pollen" }, { "text": "a bigger flower" }], "answer": 1, "hints": ["What has to happen between the flower and the fruit?", "Something must move the pollen. What usually does that?"] },
+      { "type": "choose", "say": "Which one could NOT carry pollen from flower to flower?", "options": [{ "text": "a hummingbird" }, { "text": "a moth" }, { "text": "a fence post" }], "answer": 2, "hints": ["What does a pollinator have to do?", "Which one can't move?"] },
+      { "type": "done", "say": "You know the flower's secret!", "offscreen": "Name three foods in your kitchen that began as a flower." }
+    ]
+  }
+}

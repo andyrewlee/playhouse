@@ -1,0 +1,161 @@
+{
+  "id": "g8-l02-l02",
+  "order": 2,
+  "title": "Roots and affixes: precede, recede, secede",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.8.4.b"],
+  "objective": "Your child uses Greek and Latin roots and affixes as clues to a word's meaning. They watch one root, cede (go or yield), change meaning with each prefix (precede, recede, secede, concede, intercede, exceed), learn the root families cred (believe) and duc (lead) and the Greek parts phil, anthrop and morph, and always check the meaning the parts suggest against the sentence.",
+  "objectiveChild": "I can use Greek and Latin roots, prefixes and suffixes to make a strong guess at a word's meaning and check it in the sentence.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Index cards in three colors, or white cards and three colored markers",
+    "A marker for each player, in different colors",
+    "Scissors",
+    "A large sheet of paper for a word tree",
+    "Two coins",
+    "A timer",
+    "Paper and a pencil",
+    "A student dictionary",
+    "Junk mail, a newspaper or food labels"
+  ],
+  "vocabulary": [
+    {"word": "root", "meaning": "The main part of a word that carries its core meaning, often from Greek or Latin, such as cede (go or yield) or cred (believe)."},
+    {"word": "prefix", "meaning": "A word part added to the front of a root that changes its meaning, such as pre- (before), re- (back) or se- (apart)."},
+    {"word": "suffix", "meaning": "A word part added to the end that often changes the word's job, such as -ible (able to be) or -ity (the state of being)."},
+    {"word": "affix", "meaning": "Any prefix or suffix."},
+    {"word": "secede", "meaning": "To formally leave a group, such as a country or an organization."},
+    {"word": "incredulous", "meaning": "Not able or willing to believe something; showing disbelief."}
+  ],
+  "prerequisites": ["g8-l02-l01"],
+  "checks": [
+    {
+      "id": "g8-l02-l02-c1",
+      "prompt": "Say: 'Pre- means before, re- means back, se- means apart, and cede means go. Tell me what precede, recede and secede each mean. Then use one of them in a sentence about history.'",
+      "lookFor": "Precede means to come or go before. Recede means to move back or away, as floodwaters or a hairline recede. Secede means to formally withdraw from a group or country. A fitting sentence, such as: In 1860 and 1861, eleven Southern states voted to secede from the United States.",
+      "ifNotYet": "Lay out the prefix cards and the cede card from Day 1. Your child builds each word, says prefix plus root aloud (apart plus go), then checks the meaning in a sentence. Try again with concede and intercede.",
+      "standards": ["L.8.4.b"],
+      "milestone": "Secure: all three meanings and a correct sentence, with no hint."
+    },
+    {
+      "id": "g8-l02-l02-c2",
+      "prompt": "Say: 'Cred means believe and -ulous means tending to. My little cousin is so credulous that he believed me when I said the moon is made of cheese. What does credulous mean? What would incredulous mean?'",
+      "lookFor": "Credulous means believing things too easily. Incredulous adds in-, meaning not, so it means not able or willing to believe, showing disbelief. Your child uses the cousin's belief to confirm credulous.",
+      "ifNotYet": "Ask, 'What does cred mean? Did the cousin believe a silly thing? So is credulous believing too easily or not believing?' Then add in- to the card and ask what changes.",
+      "standards": ["L.8.4.b"],
+      "milestone": "Secure: both meanings from the parts, confirmed by the sentence, with no hint."
+    },
+    {
+      "id": "g8-l02-l02-c3",
+      "prompt": "Say: 'Duc means lead, and de- can mean from. The detective saw the muddy boots and the open window and deduced that the thief came in through the garden. What does deduce mean? How does the sentence check what the word parts suggest?'",
+      "lookFor": "To reach a conclusion by reasoning from evidence, to lead your thinking from the clues to an answer. The sentence checks it: the detective goes from the boots and the window to a conclusion about the garden.",
+      "ifNotYet": "Ask, 'What did the detective notice? What did the detective decide? Where did the clues lead?' Then make a duc word tree with deduce, conductor, aqueduct and abduct.",
+      "standards": ["L.8.4.b"],
+      "milestone": "Secure: a fitting meaning from the parts and a sentence check, with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-l02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Roots and affixes: precede, recede, secede",
+        "instructions_parent": "Your child works through the page and writes each answer on the lines. Ask your child to say the parts aloud before writing, such as \"before plus go.\"",
+        "items": [
+          {"type": "info", "text": "For each one, split the word into parts, give a meaning, and check it in the sentence."},
+          {"type": "problem", "text": "Pre- means before. The storm clouds that precede a tornado often turn green. What does precede mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Re- means back. As the glacier receded over thousands of years, it left a valley full of lakes. What does recede mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Con- means with or together. Even after the tests, the scientist would not concede that her first idea was wrong. What does concede mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Ex- means out or beyond. Do not exceed two pills a day. What does exceed mean, and how many -ceed words are there?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Cred means believe and -ible means able to be. The jury found the witness credible because her story matched the video. What does credible mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Dis- means not or the opposite of. The scientist's fake data discredited all of his earlier work. What does discredit mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Duc means lead and in- means in or into. The team will induct three new players into its hall of fame. What does induct mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Mis- means hate and anthrop means human. In the story, the old misanthrope lived alone and shouted at anyone who came near his gate. What is a misanthrope?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Meta- means change and morph means shape. Inside its chrysalis, a monarch caterpillar's metamorphosis into a butterfly takes about two weeks. What is a metamorphosis?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Ante- means before. In grammar, the antecedent of a pronoun is the noun the pronoun refers to. In \"Maya lost her keys,\" what is the antecedent of her, and why does the word antecedent make sense?", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "One root, many prefixes. Cede means go or yield. Change the prefix and the meaning changes.", "show": {"text": "pre + cede = go before. re + cede = go back. se + cede = go apart. Build the meaning from the parts, then check it in the sentence."}},
+      {
+        "type": "choose",
+        "say": "Se- means apart and cede means go. In 1860 and 1861, eleven Southern states voted to secede from the United States. What does secede mean?",
+        "options": [{"text": "to formally withdraw from a group or country"}, {"text": "to join a group for the first time"}, {"text": "to come before something else"}],
+        "answer": 0,
+        "hints": ["Put the parts together: apart plus go.", "The states voted to go apart from the United States. Which choice says that?"],
+        "praise": "Yes. Apart plus go: the states tried to leave the country."
+      },
+      {
+        "type": "choose",
+        "say": "Re- means back. Which sentence uses recede correctly?",
+        "options": [{"text": "A short speech will recede the concert."}, {"text": "After the storm, the floodwaters began to recede from the streets."}, {"text": "Our team will recede the other team in the standings."}],
+        "answer": 1,
+        "hints": ["Recede means go back. In which sentence does something move back or away?", "Can water go back from the streets? Can a speech go back the concert?"],
+        "praise": "Right. Floodwaters recede when they move back."
+      },
+      {
+        "type": "sort",
+        "say": "Sort each word by the meaning of its root.",
+        "bins": [{"text": "go or yield (ced, cess)"}, {"text": "believe (cred)"}, {"text": "lead (duc, duct)"}],
+        "items": [
+          {"text": "precede", "bin": 0},
+          {"text": "concession", "bin": 0},
+          {"text": "intercede", "bin": 0},
+          {"text": "credible", "bin": 1},
+          {"text": "incredulous", "bin": 1},
+          {"text": "discredit", "bin": 1},
+          {"text": "deduce", "bin": 2},
+          {"text": "aqueduct", "bin": 2},
+          {"text": "abduct", "bin": 2}
+        ],
+        "hints": ["Look for ced, cess, cred, duc or duct hidden inside each word.", "Concession hides cess. Aqueduct hides duct. Discredit hides cred."],
+        "praise": "Great sorting. You found the root inside every word."
+      },
+      {
+        "type": "choose",
+        "say": "In- means not, cred means believe, and -ulous means tending to. When I told my brother I had cleaned my room without being asked, he gave me an incredulous look. What kind of look?",
+        "options": [{"text": "a proud, happy look"}, {"text": "a sleepy, bored look"}, {"text": "a look that shows he did not believe it"}],
+        "answer": 2,
+        "hints": ["Put the parts together: not plus believe.", "Would a brother be surprised by a room cleaned without being asked? Which look fits not believing?"],
+        "praise": "Yes. Incredulous means showing disbelief."
+      },
+      {
+        "type": "choose",
+        "say": "Phil means love, anthrop means human, and -y makes a noun. Her philanthropy paid for three new libraries. What is philanthropy?",
+        "options": [{"text": "giving money or help to make other people's lives better"}, {"text": "the study of ancient humans"}, {"text": "a fear of large crowds"}],
+        "answer": 0,
+        "hints": ["Put the parts together: love of humans.", "Paying for libraries for other people. Which choice shows love of people?"],
+        "praise": "Right. Love of people, shown by giving."
+      },
+      {
+        "type": "choose",
+        "say": "Only three common words end in -ceed. Which word is spelled correctly?",
+        "options": [{"text": "exceed"}, {"text": "excede"}, {"text": "exseed"}],
+        "answer": 0,
+        "hints": ["The three -ceed words are exceed, proceed and succeed.", "Every other word from this root ends in -cede, like precede. Exceed is one of the three."],
+        "praise": "Yes. Exceed, proceed and succeed are the only common -ceed words."
+      },
+      {
+        "type": "choose",
+        "say": "Un- means not, pre- means before, cede means go, and -ent makes a describing word. The town got 30 inches of snow in one day, an unprecedented amount. What does unprecedented mean?",
+        "options": [{"text": "expected every winter"}, {"text": "never having happened before"}, {"text": "measured very carefully"}],
+        "answer": 1,
+        "hints": ["Start in the middle: precede means go before. A precedent is something that went before.", "Un- means not. So nothing like it went before. Which choice says that?"],
+        "praise": "Right. Nothing like it had ever come before."
+      },
+      {
+        "type": "choose",
+        "say": "A- means without and morph means shape. The jellyfish drifted past, an amorphous blob of pale jelly. Which meaning fits the word and the sentence?",
+        "options": [{"text": "brightly colored"}, {"text": "moving very fast"}, {"text": "having no clear shape"}],
+        "answer": 2,
+        "hints": ["Put the parts together: without plus shape.", "A blob drifting past. Does a blob have a clear shape?"],
+        "praise": "Yes. The parts and the sentence agree: without a shape."
+      },
+      {"type": "done", "say": "You built meanings from Greek and Latin parts and checked each one!", "offscreen": "Hunt for cede, cess, cred or duc words on signs, labels and in the news this week, and explain each one from its parts."}
+    ]
+  }
+}

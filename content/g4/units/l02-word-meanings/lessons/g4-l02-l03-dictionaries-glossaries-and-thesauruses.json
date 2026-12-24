@@ -1,0 +1,143 @@
+{
+  "id": "g4-l02-l03",
+  "order": 3,
+  "title": "Dictionaries, glossaries and thesauruses",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.4.4.c", "L.4.6"],
+  "objective": "Your child looks up words in a print dictionary, a book's glossary, a thesaurus and, with you beside them, a digital dictionary. They use guide words to find a word fast, read the pronunciation respelling to say it, choose the one numbered meaning that fits the sentence, and use a thesaurus to find the most precise word. Along the way they learn science words from an original passage about how bats find food (nocturnal, mammal, echolocation, prey) and use them to explain the idea.",
+  "objectiveChild": "I can look up a word in a dictionary, glossary or thesaurus to find how to say it and the exact meaning that fits.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A children's dictionary or student dictionary",
+    "A children's thesaurus, if you have one",
+    "A tablet or computer with a children's dictionary, used together with you, if you have one",
+    "A timer or a phone stopwatch",
+    "20 index cards",
+    "Six slips of paper",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "guide words", "meaning": "The two words at the top of a dictionary page: the first and last words on that page."},
+    {"word": "pronunciation", "meaning": "How to say a word, shown in a dictionary with a respelling and a mark for the strong syllable."},
+    {"word": "glossary", "meaning": "A small dictionary at the back of a book with only that book's important words, meaning what they mean in that book."},
+    {"word": "thesaurus", "meaning": "A book or website that lists words with similar meanings (synonyms) and often opposites (antonyms)."},
+    {"word": "nocturnal", "meaning": "Awake and active at night."},
+    {"word": "echolocation", "meaning": "Finding things by making sounds and listening for the echoes that bounce back."}
+  ],
+  "prerequisites": ["g4-l02-l02", "g4-r02-l03"],
+  "checks": [
+    {
+      "id": "g4-l02-l03-c1",
+      "prompt": "Show the sample entry for record. Say: 'Jada broke the school record for the long jump. How do you say record here, and which meaning fits?'",
+      "lookFor": "REK-erd, with the strong syllable first, and meaning 2 of the noun: the best that has ever been done. Your child says why the other meanings don't fit.",
+      "ifNotYet": "Read each numbered meaning aloud and put it in the sentence: 'Jada broke the school written account?' Ask which one makes sense. Then point to the respelling for the noun and say it together.",
+      "standards": ["L.4.4.c"],
+      "milestone": "Secure: the right pronunciation and meaning, with a reason, no hint."
+    },
+    {
+      "id": "g4-l02-l03-c2",
+      "prompt": "Open a dictionary to any page. Say: 'Read me the guide words. Then tell me whether the word tornado would be on this page, before it, or after it, and how you know.'",
+      "lookFor": "Your child reads both guide words and compares tornado with them letter by letter to decide before, on or after.",
+      "ifNotYet": "Compare one letter at a time: 'Does tornado come before or after the first guide word? What about the last one?' Play Guide word race for a few days.",
+      "standards": ["L.4.4.c"],
+      "milestone": "Secure: the right answer with a letter-by-letter reason, no hint."
+    },
+    {
+      "id": "g4-l02-l03-c3",
+      "prompt": "After reading How Bats Find Food in the Dark, say: 'Explain how a bat finds a moth at night, using the words nocturnal, echolocation and prey.'",
+      "lookFor": "A clear explanation such as: Many bats are nocturnal, so they hunt at night. They use echolocation: they make high sounds and listen for echoes bouncing off their prey, like a moth, to tell where it is.",
+      "ifNotYet": "Go back to the glossary together and read the three entries. Then ask one step at a time: 'When does the bat hunt? What does it send out? What comes back?'",
+      "standards": ["L.4.6"],
+      "milestone": "Secure: all three words used correctly in the explanation, with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-l02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Dictionaries, glossaries and thesauruses",
+        "instructions_parent": "Have a children's dictionary on hand, and use the bat passage, its glossary and the sample entries on this page. Your child writes short answers, tells you 9 aloud, and does 10 with you on a digital dictionary.",
+        "items": [
+          {"type": "passage"},
+          {"type": "choice", "text": "The guide words on a page are lamp and lane. Which of these words is on the page?", "choices": ["lake", "land", "lap"]},
+          {"type": "problem", "text": "Look up thermometer in your dictionary. Write its respelling and clap its syllables. Which syllable is strong?", "answer": "lines", "lines": 1},
+          {"type": "info", "title": "Sample dictionary entry", "text": "**record** noun (REK-erd) 1. a written account of what happened. 2. the best that has ever been done: She set a record for the fastest mile. 3. a flat disc that plays music. verb (ri-KORD) 1. to write something down so it is kept. 2. to store sounds or pictures so they can be played later."},
+          {"type": "problem", "text": "\"Wen's band will record a new song tomorrow.\" How do you say record here, and which meaning fits?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Look up the word bark. How many meanings does it have? Which one fits \"The bark of the old oak tree was rough and cracked\"?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "In the bat glossary, what does mammal mean? Name two mammals that are not bats.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Is a moth a bat's prey, or is a bat a moth's prey? Explain.", "answer": "lines", "lines": 2},
+          {"type": "info", "title": "Sample thesaurus entry", "text": "**big** adjective: large, huge, enormous, giant, vast, bulky, massive. Antonyms: small, little, tiny."},
+          {"type": "problem", "text": "Use the thesaurus entry for big. Diego wrote in his zoo journal: \"The ___ elephant was the largest animal at the zoo.\" Choose the best word and say why.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Why would a glossary be the best place to look up echolocation while you read the bat passage?", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "Using the words nocturnal, echolocation and echo, explain to someone in your family how bats find food."},
+          {"type": "oral", "text": "With your grown-up, look up one word in a digital dictionary. Listen to the pronunciation. Then tell one rule for staying safe while you look things up online."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A dictionary entry tells you how to say a word and what it means. When a word has more than one meaning, read them all and choose the one that fits your sentence.", "show": {"text": "record (REK-erd) noun 1. a written account 2. the best ever done"}},
+      {
+        "type": "choose",
+        "say": "A dictionary page has the guide words bat and beach at the top. Which word is on this page?",
+        "options": [{"text": "bake"}, {"text": "bead"}, {"text": "bay"}],
+        "answer": 2,
+        "hints": ["All four words start with b. Look at the second letter of each.", "Bat and bay both start with b, a. Compare the third letters, t and y. Then compare bead with beach."],
+        "praise": "Yes. Bay comes after bat and before beach in ABC order."
+      },
+      {
+        "type": "choose",
+        "say": "The dictionary says desert is DEZ-ert when it means a dry, sandy place, and di-ZURT when it means to leave someone who needs you. The captain would never desert the crew. How do you say desert here?",
+        "options": [{"text": "di-ZURT"}, {"text": "DEZ-ert"}],
+        "answer": 0,
+        "hints": ["Is the sentence about a dry, sandy place, or about leaving someone?", "The captain would never leave the crew. Which respelling goes with that meaning?"],
+        "praise": "Right. The meaning told you which way to say it."
+      },
+      {
+        "type": "choose",
+        "say": "Record: 1. a written account of what happened. 2. the best that has ever been done. 3. a flat disc that plays music. Jada broke the school record for the long jump. Which meaning fits?",
+        "options": [{"text": "a written account"}, {"text": "the best that has ever been done"}, {"text": "a disc that plays music"}],
+        "answer": 1,
+        "hints": ["Put each meaning into the sentence. Which one makes sense with broke and long jump?", "Can you break a long-jump disc? What do people mean when they break a record in sports?"],
+        "praise": "Yes. You tried each meaning in the sentence and kept the one that fit."
+      },
+      {
+        "type": "choose",
+        "say": "A thesaurus lists these words for big: bulky, vast, heavy. Which one fits best in this sentence? The blank desert stretched for hundreds of miles.",
+        "options": [{"text": "bulky"}, {"text": "vast"}, {"text": "heavy"}],
+        "answer": 1,
+        "hints": ["Is the desert big because it weighs a lot, or because it spreads out over a huge space?", "Bulky and heavy are for things you could try to lift. Which word is for a space that goes on and on?"],
+        "praise": "Right. Vast means very wide and spread out, the precise word for a desert."
+      },
+      {
+        "type": "choose",
+        "say": "Many bats are nocturnal. They sleep during the day and hunt at night. What does nocturnal mean?",
+        "options": [{"text": "able to fly"}, {"text": "eating only fruit"}, {"text": "awake and active at night"}],
+        "answer": 2,
+        "hints": ["Read the second sentence. When do the bats sleep, and when do they hunt?", "Which choice is about the time of day an animal is awake?"],
+        "praise": "Yes. The restatement in the next sentence told you."
+      },
+      {
+        "type": "choose",
+        "say": "A bat makes high sounds and listens for the echoes that bounce back from a moth. This is called echolocation. What is echolocation?",
+        "options": [{"text": "finding things by listening to echoes of your own sounds"}, {"text": "seeing in the dark with big eyes"}, {"text": "smelling food from far away"}],
+        "answer": 0,
+        "hints": ["What does the bat send out, and what comes back?", "The word has echo in it. Which choice is about echoes?"],
+        "praise": "Right. Echo plus location: finding where things are with echoes."
+      },
+      {
+        "type": "choose",
+        "say": "You and your grown-up are looking up a word on a dictionary website. A box pops up asking for your name and home address to win a prize. What should you do?",
+        "options": [{"text": "close it and tell your grown-up"}, {"text": "type them in quickly"}, {"text": "type in a friend's name instead"}],
+        "answer": 0,
+        "hints": ["Is your home address something to share with a website you don't know?", "Who should decide what to do when something unexpected pops up online?"],
+        "praise": "Yes. Keep personal information private and let your grown-up know."
+      },
+      {"type": "done", "say": "You found how to say words and the exact meaning that fits!", "offscreen": "Look up one word from your reading in a dictionary. Read your grown-up its respelling and every meaning, then choose the one that fits."}
+    ]
+  }
+}

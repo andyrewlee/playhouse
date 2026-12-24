@@ -1,0 +1,142 @@
+{
+  "id": "g5-m07-l01",
+  "order": 1,
+  "title": "Sharing a unit fraction",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.NF.B.7.a", "MP4"],
+  "objective": "Your child understands dividing a unit fraction by a whole number as sharing it into equal parts, and uses a strip or a drawing to find the size of each part. For example, (1/2) ÷ 3 means half of a strip split into 3 equal parts, and each part is 1/6 of the whole strip. They learn to name every answer as a fraction of the whole, not of the piece they started with.",
+  "objectiveChild": "I can split a unit fraction into equal parts and tell what fraction of the whole each part is.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A tortilla or a slice of bread",
+    "A butter knife",
+    "Paper strips 24 centimeters long",
+    "A ruler with centimeters",
+    "Colored pencils",
+    "Index cards",
+    "Scissors",
+    "A cereal bowl to trace",
+    "A marker",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "unit fraction", "meaning": "A fraction with 1 on top, such as 1/2, 1/3 or 1/5. It names one equal piece of a whole."},
+    {"word": "dividend", "meaning": "The number being divided. In (1/2) ÷ 3, the dividend is 1/2."},
+    {"word": "divisor", "meaning": "The number you divide by. In (1/2) ÷ 3, the divisor is 3, the number of equal parts."},
+    {"word": "quotient", "meaning": "The answer to a division. In (1/2) ÷ 3 = 1/6, the quotient is 1/6."},
+    {"word": "the whole", "meaning": "The one thing all the fractions are parts of, such as the whole strip or the whole pizza."}
+  ],
+  "prerequisites": ["g4-m09-l04", "g4-m07-l01"],
+  "checks": [
+    {
+      "id": "g5-m07-l01-c1",
+      "prompt": "Hand your child a paper strip. Say: 'Fold to show (1/3) ÷ 2. What fraction of the whole strip is one of your parts?'",
+      "lookFor": "One third folded or marked into 2 equal parts, and 1/6, because splitting every third the same way makes 6 parts in the whole.",
+      "ifNotYet": "Ask 'If you split the other thirds the same way, how many parts would the whole strip have?' Fold all three thirds together and count. Try (1/2) ÷ 2 the same way, then ask again on a new day.",
+      "standards": ["5.NF.B.7.a"],
+      "milestone": "Both checks right on one day, each with a drawing or fold that shows the whole."
+    },
+    {
+      "id": "g5-m07-l01-c2",
+      "prompt": "Draw a rectangle and shade 1/4 of it. Say: 'Split the shaded part into 3 equal parts. What is (1/4) ÷ 3? Is it more or less than 1/4?'",
+      "lookFor": "1/12, less than 1/4. Your child extends the lines across the other fourths, or counts 4 × 3 = 12 parts in the whole.",
+      "ifNotYet": "Extend the splitting lines across the whole rectangle with a ruler and count the small parts together. Ask 'Can sharing something make each part bigger than what you started with?' Ask again on a new day.",
+      "standards": ["5.NF.B.7.a"],
+      "milestone": "Both checks right on one day, each with a drawing or fold that shows the whole."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m07-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Sharing a unit fraction",
+        "instructions_parent": "Each strip is one whole with the unit fraction shaded. Your child splits the shaded part into the number of equal shares, then writes how much of the whole one share is.",
+        "items": [
+          {"type": "equation", "expression": "(1/2) ÷ 2 = ___", "text": "Kofi and Hana share half a sandwich equally. How much of the whole sandwich does each get?", "visual": {"kind": "fraction", "shape": "bar", "parts": 2, "shaded": 1, "width": 3.2}},
+          {"type": "equation", "expression": "(1/2) ÷ 4 = ___", "visual": {"kind": "fraction", "shape": "bar", "parts": 2, "shaded": 1, "width": 3.2}},
+          {"type": "equation", "expression": "(1/3) ÷ 3 = ___", "text": "1/3 of a pan of cornbread is left, and 3 cousins share it equally. How much of the whole pan does each cousin get?", "visual": {"kind": "fraction", "shape": "bar", "parts": 3, "shaded": 1, "width": 3.2}},
+          {"type": "equation", "expression": "(1/4) ÷ 6 = ___", "visual": {"kind": "fraction", "shape": "bar", "parts": 4, "shaded": 1, "width": 3.2}},
+          {"type": "equation", "expression": "(1/3) ÷ 4 = ___", "visual": {"kind": "fraction", "shape": "bar", "parts": 3, "shaded": 1, "width": 3.2}},
+          {"type": "equation", "expression": "(1/5) ÷ 2 = ___", "text": "A garden has 5 equal rows. Hana splits one row, 1/5 of the garden, into 2 equal parts for beans and peas. What fraction of the whole garden is each part?", "visual": {"kind": "fraction", "shape": "bar", "parts": 5, "shaded": 1, "width": 3.2}},
+          {"type": "equation", "expression": "(1/2) ÷ 6 = ___", "visual": {"kind": "fraction", "shape": "bar", "parts": 2, "shaded": 1, "width": 3.2}},
+          {"type": "equation", "expression": "(1/6) ÷ 2 = ___", "visual": {"kind": "fraction", "shape": "bar", "parts": 6, "shaded": 1, "width": 3.2}},
+          {"type": "problem", "text": "Which is greater, (1/3) ÷ 2 or (1/2) ÷ 3? Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Kofi shares half a granola bar equally with 3 friends, so 4 people share it. What fraction of the whole bar does each person get?", "answer": "box", "work": 0.6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Dividing 1/2 by 3 means sharing half of something into 3 equal parts. Split the other half the same way and the whole has 6 parts, so each part is 1/6.", "show": [{"text": "(1/2) ÷ 3"}, {"text": "="}, {"text": "1/6"}]},
+      {
+        "type": "choose",
+        "say": "A strip is cut into halves. The first half is split into 3 equal parts. Split the other half the same way. How many equal parts does the whole strip have now?",
+        "options": [{"numeral": "3"}, {"numeral": "6"}, {"numeral": "5"}],
+        "answer": 1,
+        "hints": [
+          "How many parts are in the first half?",
+          "There are two halves, and each has 3 parts. How many parts in all?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "So what fraction of the whole strip is each small part? (1/2) ÷ 3 = ?",
+        "options": [{"text": "1/6"}, {"text": "1/3"}, {"text": "3/2"}],
+        "answer": 0,
+        "hints": [
+          "How many small parts fill the whole strip?",
+          "Each part is 1 of those equal parts. Put 1 over the number of parts in the whole."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which drawing matches (1/3) ÷ 2?",
+        "options": [{"text": "One half split into 3 equal parts"}, {"text": "One third and 2 more thirds"}, {"text": "One third split into 2 equal parts"}],
+        "answer": 2,
+        "hints": [
+          "What are you starting with: a third or a half?",
+          "Dividing by 2 means splitting into 2 equal parts. Which drawing splits a third?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "(1/3) ÷ 2 = ?",
+        "options": [{"text": "1/6"}, {"text": "2/3"}, {"text": "1/5"}],
+        "answer": 0,
+        "hints": [
+          "Picture every third of the strip split into 2 parts. How many parts in the whole?",
+          "3 thirds with 2 parts in each. Each part is 1 out of how many?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "(1/4) ÷ 2 = ?",
+        "options": [{"text": "1/2"}, {"text": "1/8"}, {"text": "2/4"}],
+        "answer": 1,
+        "hints": [
+          "Should the answer be bigger or smaller than 1/4?",
+          "Split all 4 fourths into 2 parts each. How many parts in the whole?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Is (1/2) ÷ 3 more or less than 1/2?",
+        "options": [{"text": "More than 1/2"}, {"text": "Equal to 1/2"}, {"text": "Less than 1/2"}],
+        "answer": 2,
+        "hints": [
+          "You share half a strip among 3. Does each share get bigger or smaller than the half?",
+          "Each of the 3 parts is only a piece of the half. Is a piece of the half more than the half?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You shared unit fractions into equal parts and named each part as a fraction of the whole.",
+        "offscreen": "Fold a paper napkin in half, then fold one half into 4 equal parts. What fraction of the whole napkin is one part?"
+      }
+    ]
+  }
+}

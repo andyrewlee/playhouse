@@ -1,0 +1,94 @@
+{
+  "id": "g3-m03",
+  "number": 3,
+  "title": "Multiplying and dividing within 100",
+  "theme": "Learn every times fact with strategies until it comes from memory, divide by thinking of the times fact, find the unknown number in any multiplication or division, multiply by multiples of 10, and solve equal-group, array and measurement problems with a drawing and an equation.",
+  "lessons": ["g3-m03-l01", "g3-m03-l02", "g3-m03-l03", "g3-m03-l04", "g3-m03-l05", "g3-m03-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g3-m03-check-01",
+      "prompt": "Say these one at a time and wait about 3 seconds for each: 'What is 6 × 8? 4 × 7? 5 × 9? 3 × 6?'",
+      "lookFor": "48, 28, 45 and 18, each in about 3 seconds without counting on fingers. Your child can say a quick reason for any of them, such as 'double 4 × 6 is 48'.",
+      "ifNotYet": "Revisit g3-m03-l01 and g3-m03-l02. Play Fact War from this unit's activities for a week, a few minutes most days, saying the strategy for any slow fact. Then ask again on a new day.",
+      "standards": ["3.OA.C.7"],
+      "lessons": ["g3-m03-l01", "g3-m03-l02"]
+    },
+    {
+      "id": "g3-m03-check-02",
+      "prompt": "Write ? ÷ 4 = 9 and 7 × ? = 42. Say: 'What number goes in place of each question mark? How do you know?'",
+      "lookFor": "36, because 4 × 9 = 36, and 6, because 7 × 6 = 42.",
+      "ifNotYet": "Revisit g3-m03-l04. Play Mystery Number from this unit's activities for a week, writing each riddle as an equation with a ?. Then ask again on a new day.",
+      "standards": ["3.OA.A.4"],
+      "lessons": ["g3-m03-l04"]
+    },
+    {
+      "id": "g3-m03-check-03",
+      "prompt": "Write 7 × 30 and 9 × 60. Say: 'Find each product. How many tens is each one?'",
+      "lookFor": "7 × 30 is 21 tens, which is 210. 9 × 60 is 54 tens, which is 540.",
+      "ifNotYet": "Revisit g3-m03-l05. Play Tens Builder from this unit's activities for a week, building each product with tens strips before writing it. Then ask again.",
+      "standards": ["3.NBT.A.3"],
+      "lessons": ["g3-m03-l05"]
+    },
+    {
+      "id": "g3-m03-check-04",
+      "prompt": "Say: '63 chairs are set out in 9 equal rows. How many chairs are in each row? Draw it, write an equation with a ? for the unknown, and solve it.'",
+      "lookFor": "A drawing of 9 rows, an equation such as 63 ÷ 9 = ? or 9 × ? = 63, and the answer in a sentence: 'There are 7 chairs in each row.'",
+      "ifNotYet": "Revisit g3-m03-l06. Solve one Story Cards problem a day for a week from this unit's activities, always drawing first. Then ask again on a new day.",
+      "standards": ["3.OA.A.3"],
+      "lessons": ["g3-m03-l06"]
+    },
+    {
+      "id": "g3-m03-check-05",
+      "prompt": "Say: 'What is 7 × 8? What is 9 × 7? What is 81 ÷ 9? What is 42 ÷ 7?'",
+      "lookFor": "56, 63, 9 and 6, each in a few seconds. For a division your child may say the times fact they used, such as 'because 7 × 6 = 42'.",
+      "ifNotYet": "Revisit g3-m03-l03. Keep a short pile of the facts your child still finds slow and practice them for a few minutes a day for a week, with the 9s and 7s strategies from that lesson. Then ask again.",
+      "standards": ["3.OA.C.7"],
+      "lessons": ["g3-m03-l03"]
+    },
+    {
+      "id": "g3-m03-check-06",
+      "prompt": "Write 4 = ? ÷ 8 and 45 = 5 × ?. Say: 'Find the unknown number in each one and check it.'",
+      "lookFor": "32, checked with 8 × 4 = 32, and 9, checked with 5 × 9 = 45. Your child is not confused by the equal sign coming first.",
+      "ifNotYet": "Revisit g3-m03-l04. For a week, write two equations a day with the answer on the left, read each aloud as a question ('What number divided by 8 is 4?'), then solve. Then ask again.",
+      "standards": ["3.OA.A.4"],
+      "lessons": ["g3-m03-l04"]
+    },
+    {
+      "id": "g3-m03-check-07",
+      "prompt": "Say: 'A ribbon is 30 inches long. It is cut into pieces that are each 5 inches long. How many pieces are there? Draw a bar and write an equation.'",
+      "lookFor": "A bar marked off in 5-inch parts, an equation such as 30 ÷ 5 = ? or 5 × ? = 30, and the answer 6 pieces.",
+      "ifNotYet": "Revisit g3-m03-l06. Measure and cut paper strips into equal pieces with a ruler a few times this week, writing the equation each time. Then ask again.",
+      "standards": ["3.OA.A.3"],
+      "lessons": ["g3-m03-l06"]
+    },
+    {
+      "id": "g3-m03-check-08",
+      "prompt": "Say: 'What is 8 × 50? Why does the answer have two zeros?'",
+      "lookFor": "400. 8 × 5 = 40, so 8 × 5 tens is 40 tens, and 40 tens is 400. One zero comes from the tens and one from the 40.",
+      "ifNotYet": "Revisit g3-m03-l05. Practice products like 4 × 50, 6 × 50 and 5 × 80 with tens strips for a week, saying how many tens each time. Then ask again.",
+      "standards": ["3.NBT.A.3"],
+      "lessons": ["g3-m03-l05"]
+    },
+    {
+      "id": "g3-m03-check-m1",
+      "prompt": "Say: 'What is 6 × 7?' Then: 'Use that fact to find 6 × 70. Tell me how you know.'",
+      "lookFor": "42, then 420, because 6 × 7 tens is 42 tens, and 42 tens is 420.",
+      "ifNotYet": "Revisit g3-m03-l02 and g3-m03-l05. For a week, pair a fact with its tens partner each day (3 × 8 and 3 × 80, 6 × 4 and 6 × 40), saying both. Then try the item again.",
+      "standards": ["3.OA.C.7", "3.NBT.A.3"],
+      "lessons": ["g3-m03-l02", "g3-m03-l05"]
+    },
+    {
+      "id": "g3-m03-check-m2",
+      "prompt": "Say: '72 crayons are packed in boxes of 8. Write an equation with a ? for the number of boxes, then find the ?.'",
+      "lookFor": "72 ÷ 8 = ? or 8 × ? = 72, and ? = 9, so there are 9 boxes.",
+      "ifNotYet": "Revisit g3-m03-l04 and g3-m03-l06. For a week, turn one story a day into an equation with a ? before solving it, and say what the ? stands for. Then try the item again.",
+      "standards": ["3.OA.A.3", "3.OA.A.4"],
+      "lessons": ["g3-m03-l04", "g3-m03-l06"]
+    }
+  ]
+}

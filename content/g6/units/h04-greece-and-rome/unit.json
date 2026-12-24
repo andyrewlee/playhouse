@@ -1,0 +1,114 @@
+{
+  "id": "g6-h04",
+  "number": 73,
+  "title": "Greece and Rome",
+  "theme": "Where did our ideas of government begin? Test a vote against a lottery, map who could say no in Rome, follow roads that carried grain, letters and new faiths, and argue about why an empire ended.",
+  "lessons": ["g6-h04-l01", "g6-h04-l02", "g6-h04-l03", "g6-h04-l04"],
+  "guide": [
+    {
+      "heading": "Learn it yourself first",
+      "file": "parent-guide.md",
+      "nest": true
+    },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g6-h04-check-01",
+      "prompt": "Say: 'Athens is called the birthplace of democracy. How did citizens take part? How is that like and unlike the United States today?'",
+      "lookFor": "They voted on laws in person, and many offices and juries were filled by lot. Like: such as votes or juries. Unlike: such as elected lawmakers, a written constitution, and a vote for women.",
+      "ifNotYet": "Revisit g6-h04-l01. Fill in the table with Athens and the United States today, a row a day.",
+      "standards": ["D2.Civ.5.6-8"],
+      "lessons": ["g6-h04-l01"]
+    },
+    {
+      "id": "g6-h04-check-02",
+      "prompt": "Say: 'A hospital needs a surgeon, a team needs somebody to carry the bags this week, and a town must choose the name of its park. How would you decide each one, and why?'",
+      "lookFor": "Surgeon: choose for skill. Bags: by lot or turns. Park: a vote. Reasons fit the job. Other choices count if well defended.",
+      "ifNotYet": "Revisit g6-h04-l01. Make one small decision a day at home by a different method, and talk about how it went.",
+      "standards": ["D2.Civ.11.6-8"],
+      "lessons": ["g6-h04-l01"]
+    },
+    {
+      "id": "g6-h04-check-03",
+      "prompt": "Say: 'Name a power of a Roman consul and what limited it. Then name a power of the U.S. Congress and what limits that.'",
+      "lookFor": "Consul: led the army or state; limited by the other consul, a one-year term or a veto. Congress: makes laws; limited by the president's veto and by the courts.",
+      "ifNotYet": "Revisit g6-h04-l02. Draw one office a day with a green arrow for what it can do and a red one for who can stop it.",
+      "standards": ["D2.Civ.4.6-8"],
+      "lessons": ["g6-h04-l02"]
+    },
+    {
+      "id": "g6-h04-check-04",
+      "prompt": "Say: 'People in the city of Rome wanted silver coins and cheap bread. Describe one change that each wish caused far away.'",
+      "lookFor": "Silver: mines in Spain worked by enslaved people, hillsides dug away, lead in Greenland's ice. Bread: wheat fields in Egypt, more ships and ports.",
+      "ifNotYet": "Revisit g6-h04-l03. Lay one decision card and two effect cards on the map each day.",
+      "standards": ["D2.Geo.4.6-8"],
+      "lessons": ["g6-h04-l03"]
+    },
+    {
+      "id": "g6-h04-check-05",
+      "prompt": "Say: 'Explain how these are connected: Jewish communities in many cities, Paul's letters, and Constantine's decision in 313.'",
+      "lookFor": "Paul was a Jew who spoke in synagogues across the empire and wrote to small groups of Christians. The faith spread from such groups until Constantine made it legal.",
+      "ifNotYet": "Revisit g6-h04-l03. Tie a string between two of the seven event slips a day, and say how one mattered to the other.",
+      "standards": ["D2.His.1.6-8"],
+      "lessons": ["g6-h04-l03"]
+    },
+    {
+      "id": "g6-h04-check-06",
+      "prompt": "Say: 'Here are two causes of Rome's trouble in the west: civil wars, and attacks from outside. Which mattered more? Give your reason, and say how one made the other worse.'",
+      "lookFor": "Either choice, with a comparison, such as that civil wars used up the soldiers who should have guarded the borders, so attacks succeeded.",
+      "ifNotYet": "Revisit g6-h04-l04. Play the province game again, and ask after each year what pushed what.",
+      "standards": ["D2.His.15.6-8"],
+      "lessons": ["g6-h04-l04"]
+    },
+    {
+      "id": "g6-h04-check-07",
+      "prompt": "Say: 'Make your case: was 476 a real turning point? Give a claim, two facts, a reason, and what someone on the other side would say.'",
+      "lookFor": "A clear claim either way. Facts such as no new western emperor, the east lasting until 1453, the Senate still meeting, or kings ruling the west. A reason, and a fair rival view.",
+      "ifNotYet": "Revisit g6-h04-l04. Use the four slips, claim, evidence, because and someone might say, one a day.",
+      "standards": ["D2.His.16.6-8"],
+      "lessons": ["g6-h04-l04"]
+    },
+    {
+      "id": "g6-h04-check-m1",
+      "prompt": "Say: 'In a made-up country the president can cancel any court ruling. What would a Roman tribune warn about? Which part of the U.S. system is meant to prevent this?'",
+      "lookFor": "One person would have too much power, like a king. In the United States courts are a separate branch, and the president can't cancel their rulings.",
+      "ifNotYet": "Revisit g6-h04-l02. Trace one invented law through start it, carry it out, judge it, and cover up one part at a time.",
+      "standards": ["D2.Civ.4.6-8", "D2.Civ.5.6-8"],
+      "lessons": ["g6-h04-l02"]
+    },
+    {
+      "id": "g6-h04-check-m2",
+      "prompt": "Say: 'Athens could send a man away by ostracism. Rome gave its consuls a partner and a one-year term. Which is the better protection against a tyrant? What does the United States use?'",
+      "lookFor": "Either choice with a reason, such as that limits work before anyone is harmed, while ostracism may punish someone innocent. The U.S. uses terms, elections, separate branches and removal by Congress after impeachment.",
+      "ifNotYet": "Revisit g6-h04-l01 and g6-h04-l02. Reread the passage about the names in the well and ask who was protected and who was at risk.",
+      "standards": ["D2.Civ.11.6-8", "D2.Civ.5.6-8"],
+      "lessons": ["g6-h04-l01", "g6-h04-l02"]
+    },
+    {
+      "id": "g6-h04-check-m3",
+      "prompt": "Say: 'In 439 the Vandals took Carthage and the rich farms around it. How would that change life in the city of Rome? How could it help to bring down the empire in the west?'",
+      "lookFor": "Less grain and tax would reach Rome, so bread would be short or dear, and fewer soldiers could be paid. That would make other lands harder to hold.",
+      "ifNotYet": "Revisit g6-h04-l03 and g6-h04-l04. Take away one province in the game, and follow the coins.",
+      "standards": ["D2.Geo.4.6-8", "D2.His.15.6-8"],
+      "lessons": ["g6-h04-l03", "g6-h04-l04"]
+    },
+    {
+      "id": "g6-h04-check-m4",
+      "prompt": "Say: 'Somebody claims, 'Rome's roads helped to hold the empire together, and also helped to change it.' Defend this with two events or facts.'",
+      "lookFor": "Hold together: such as armies, messages, taxes or trade moved along them. Change: such as new faiths, sickness or attackers used the same routes. The link to the claim is clear.",
+      "ifNotYet": "Revisit g6-h04-l03 and g6-h04-l04. Draw a road with arrows in both directions, and add one thing a day that moved each way.",
+      "standards": ["D2.His.1.6-8", "D2.His.16.6-8"],
+      "lessons": ["g6-h04-l03", "g6-h04-l04"]
+    },
+    {
+      "id": "g6-h04-check-m5",
+      "prompt": "Say: 'A chess club closed after ten years. The leader moved away in May. Members had been dropping out for three years. The room's rent went up in April. Which cause mattered most? Make a short argument and answer someone who disagrees.'",
+      "lookFor": "Any cause, with a comparison such as that steady losses meant the club couldn't cope with the rent or the leader's leaving, and a fair answer to another view.",
+      "ifNotYet": "Revisit g6-h04-l04. Take one small thing that went wrong this week, and rank three causes for it.",
+      "standards": ["D2.His.15.6-8", "D2.His.16.6-8"],
+      "lessons": ["g6-h04-l04"]
+    }
+  ]
+}

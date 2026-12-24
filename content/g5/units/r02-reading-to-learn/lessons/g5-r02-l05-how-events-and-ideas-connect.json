@@ -1,0 +1,190 @@
+{
+  "id": "g5-r02-l05",
+  "order": 5,
+  "title": "How events and ideas connect in history",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.5.3"],
+  "objective": "Your child explains how the people, events and ideas in a history text about the first railroad across the United States are connected: why two companies raced, how the Civil War and the mountains affected each one, how the telegraph and the railroad worked together, and how the railroad changed life for settlers and for Native American nations. Every explanation uses specific information from the text.",
+  "objectiveChild": "I can explain how people, events and ideas in a history text are connected, using specific information from the text.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The text The Race to Join a Nation, printed in large type",
+    "A calendar",
+    "Masking tape or a long strip of paper for a floor track",
+    "Two small game pieces",
+    "A sheet of paper folded into two columns",
+    "Strips of paper for a paper chain",
+    "Tape or a stapler",
+    "Index cards",
+    "A large sheet of paper",
+    "Markers",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "relationship", "meaning": "The way two people, events or ideas are connected or affect each other."},
+    {"word": "consequence", "meaning": "Something that happens because of something else; a result."},
+    {"word": "immigrant", "meaning": "A person who moves to a new country to live there."},
+    {"word": "telegraph", "meaning": "A machine that sent messages as electric signals along wires, before telephones."},
+    {"word": "prairie", "meaning": "A wide, flat land covered with grass and few trees."},
+    {"word": "territory", "meaning": "An area of the United States that was not yet a state."}
+  ],
+  "prerequisites": ["g5-r02-l04", "g4-r02-l05"],
+  "checks": [
+    {
+      "id": "g5-r02-l05-c1",
+      "prompt": "Ask: 'Why did the Central Pacific and the Union Pacific race each other? Explain the connection with information from the text.'",
+      "lookFor": "The government gave the companies land and loans for every mile of track they laid. Because each mile meant more land and money, each company built as fast as it could.",
+      "ifNotYet": "Read the paragraph about how the government paid together and ask 'What did a company get for one more mile? So what would it want to do?'",
+      "standards": ["RI.5.3"],
+      "milestone": "Explains a cause and effect relationship in a history text with specific information."
+    },
+    {
+      "id": "g5-r02-l05-c2",
+      "prompt": "Ask: 'How did the Civil War and the Sierra Nevada affect the two companies differently?'",
+      "lookFor": "The war slowed the Union Pacific because workers and supplies were hard to find; when it ended in 1865, soldiers and Irish immigrants joined and it built miles a day. The Sierra Nevada slowed the Central Pacific: Chinese immigrant workers blasted tunnels through granite, sometimes less than a foot a day, through snowstorms.",
+      "ifNotYet": "Fill in a two-column chart together, one company per column, and ask 'What slowed this one down? What sped it up?'",
+      "standards": ["RI.5.3"],
+      "milestone": "Explains how events affected different people or groups, using specific details."
+    },
+    {
+      "id": "g5-r02-l05-c3",
+      "prompt": "Ask: 'How did the railroad affect Plains nations? Explain the chain of events.'",
+      "lookFor": "Settlers and hunters came west by train; the buffalo herds that many Plains nations depended on for food, clothing and shelter were nearly wiped out; Native peoples were pushed off more and more of their land.",
+      "ifNotYet": "Build the paper chain again, one link at a time, saying so between links, and check that each link causes the next.",
+      "standards": ["RI.5.3"],
+      "milestone": "Explains a chain of related events and their effects on people."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-r02-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How events and ideas connect in history",
+        "instructions_parent": "Reread the text together, with your child reading Different Challenges alone. Then read each task aloud and let your child write the answers, using specific information from the text.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "In 1858, Hamid's great-great-grandmother wanted to move from Ohio to California. Why would she have wished for a railroad across the country?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Which company built east, and which built west? Where did each start?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why did the two companies race?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What slowed down the Central Pacific?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Seamus was an Irish immigrant who left the army in 1865. What slowed the Union Pacific at first, and how did workers like Seamus speed it up later?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Compare the challenges the two companies faced.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "How did the telegraph and the railroad work together on May 10, 1869?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "In 1870, Lucía's family ran a farm in Nebraska. How did the railroad help farms, settlers and businesses like theirs? Give two specific effects.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Explain the chain of events that connected the railroad to Plains nations losing their land.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Why do you think the author ends with \"the railroad did not bring good news for everyone\"? What relationship does that part show?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read The Race to Join a Nation together before this game. Your child explains how events, people and ideas in the text are connected.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "In history, events, people and ideas are connected. One thing causes another, and the same event can affect different groups in different ways.",
+        "show": {"text": "Land for every mile -> a race -> tracks meet in 1869"}
+      },
+      {
+        "type": "choose",
+        "say": "Why did the two railroad companies race each other?",
+        "options": [
+          {"text": "They got land and loans for every mile of track they laid."},
+          {"text": "The winner got a golden spike to keep."},
+          {"text": "The workers wanted to go home sooner."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Look at how the government paid the companies.",
+          "What did each company get for one more mile of track?"
+        ],
+        "praise": "Yes. The way they were paid caused the race."
+      },
+      {
+        "type": "choose",
+        "say": "How did the end of the Civil War affect the Union Pacific?",
+        "options": [
+          {"text": "It had to stop building."},
+          {"text": "Former soldiers and Irish immigrants joined, and it built much faster."},
+          {"text": "It moved its start to California."}
+        ],
+        "answer": 1,
+        "hints": [
+          "While the war went on, what was hard to find?",
+          "Read the part that starts 'When the war ended in 1865.' Who joined the crews?"
+        ],
+        "praise": "Right. One event, the end of the war, changed another, the speed of building."
+      },
+      {
+        "type": "order",
+        "say": "Put these events in the order they happened.",
+        "items": [
+          {"text": "Congress passes a law to build the railroad."},
+          {"text": "The Central Pacific starts building east from Sacramento."},
+          {"text": "The Civil War ends, and more workers join the Union Pacific."},
+          {"text": "A golden spike is tapped in at Promontory Summit."},
+          {"text": "New towns grow along the tracks."}
+        ],
+        "hints": [
+          "What had to happen before anyone could start building?",
+          "The golden spike was in 1869. Which events came before it, and which came after?"
+        ],
+        "praise": "Nice work. Getting the order right helps you see what caused what."
+      },
+      {
+        "type": "sort",
+        "say": "Which company faced each challenge?",
+        "bins": [{"text": "Central Pacific"}, {"text": "Union Pacific"}],
+        "items": [
+          {"text": "Steep, rocky mountains right away", "bin": 0},
+          {"text": "Tunnels through solid granite", "bin": 0},
+          {"text": "Few workers while the war went on", "bin": 1},
+          {"text": "Long stretches of flat prairie", "bin": 1}
+        ],
+        "hints": [
+          "Which company started in California, near the Sierra Nevada?",
+          "Which company started in Nebraska and crossed the plains?"
+        ],
+        "praise": "Good sorting. You compared how the two companies' challenges were different."
+      },
+      {
+        "type": "choose",
+        "say": "How were the telegraph and the railroad connected?",
+        "options": [
+          {"text": "Trains carried telegraph machines to every house."},
+          {"text": "The telegraph was invented after the railroad was finished."},
+          {"text": "Telegraph wires ran beside the tracks, so news of the golden spike crossed the country almost instantly."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Find the part of The Golden Spike about wires.",
+          "What one word was sent, and how fast did it travel?"
+        ],
+        "praise": "Yes. Two technologies worked together."
+      },
+      {
+        "type": "choose",
+        "say": "Which chain of events connects the railroad to Plains nations losing their land?",
+        "options": [
+          {"text": "Settlers and hunters came by train, the buffalo were nearly wiped out, and Native peoples were pushed off their land."},
+          {"text": "Snowstorms buried the camps, so the buffalo moved away."},
+          {"text": "The golden spike was tapped in, so cities rang bells."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Read the last paragraph. Who arrived by train?",
+          "What did many Plains nations depend on, and what happened to it?"
+        ],
+        "praise": "Right. Each link caused the next one."
+      },
+      {
+        "type": "done",
+        "say": "You explained how events, people and ideas in history connect!",
+        "offscreen": "Ask a grown-up about something that changed in your town or family. Make a chain: what caused it, and what did it lead to?"
+      }
+    ]
+  }
+}

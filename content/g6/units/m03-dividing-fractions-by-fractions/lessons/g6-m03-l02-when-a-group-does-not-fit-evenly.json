@@ -1,0 +1,173 @@
+{
+  "id": "g6-m03-l02",
+  "order": 2,
+  "title": "When a group does not fit evenly",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.NS.A.1", "MP7"],
+  "objective": "Your child divides fractions when the groups don't come out even, and names the leftover as a fraction of one group: 2 ÷ (3/4) is 2 groups of 3/4 with 1/2 left over, and 1/2 is 2/3 of a group, so the quotient is 2 2/3. They rewrite both fractions with a common denominator to see the structure: (2/3) ÷ (3/4) = (8/12) ÷ (9/12) = 8/9, because 8 twelfths is 8/9 of a group of 9 twelfths. They predict whether a quotient is more or less than 1 before working it out.",
+  "objectiveChild": "I can divide fractions when the groups don't fit evenly and name the leftover as part of a group.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "About 2 cups of dry rice",
+    "Two bowls",
+    "A 1 cup measure with fraction lines",
+    "A 1/4 cup measure",
+    "A 1/2 cup measure",
+    "A clear glass",
+    "A marker",
+    "Paper strips of the same length",
+    "A ruler",
+    "Colored pencils",
+    "Index cards",
+    "A coin",
+    "A recipe with fraction amounts",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "common denominator", "meaning": "A denominator two fractions share. 2/3 and 3/4 can both be written in twelfths: 8/12 and 9/12."},
+    {"word": "partial group", "meaning": "A leftover that is not a full group. It is named as a fraction of one group, not of one whole."},
+    {"word": "mixed number", "meaning": "A whole number and a fraction together, such as 2 2/3."},
+    {"word": "equivalent fractions", "meaning": "Fractions that name the same amount, such as 2/3 and 8/12."}
+  ],
+  "prerequisites": ["g6-m03-l01"],
+  "checks": [
+    {
+      "id": "g6-m03-l02-c1",
+      "prompt": "Write 2 ÷ (3/4). Say: 'Draw it. How many full groups of 3/4 fit in 2? What part of a group is left over? What is the quotient?'",
+      "lookFor": "2 2/3. Two groups of 3/4 make 1 1/2, and 1/2 is left. In fourths, the leftover is 2 fourths and a full group is 3 fourths, so it is 2/3 of a group.",
+      "ifNotYet": "Mark the strips in fourths and color each group of 3 fourths a different color. Ask 'How many fourths are left? How many fourths does a full group need?' Do one leftover problem a day for a week, then ask again.",
+      "standards": ["6.NS.A.1", "MP7"],
+      "milestone": "All checks right on one day, each leftover named as part of a group."
+    },
+    {
+      "id": "g6-m03-l02-c2",
+      "prompt": "Say: 'Find (2/3) ÷ (3/4) by writing both fractions with the same denominator. Then check by multiplying.'",
+      "lookFor": "(8/12) ÷ (9/12) = 8/9, because 8 twelfths is 8 of the 9 twelfths a full group needs. Check: (8/9) × (3/4) = 24/36 = 2/3.",
+      "ifNotYet": "List the twelfths together: 2/3 is how many twelfths? 3/4 is how many twelfths? Then ask 'Is there a full group of 9 twelfths in 8 twelfths?' Practice one pair of fractions a day for a week, then ask again.",
+      "standards": ["6.NS.A.1", "MP7"],
+      "milestone": "All checks right on one day, each leftover named as part of a group."
+    },
+    {
+      "id": "g6-m03-l02-c3",
+      "prompt": "Write (5/8) ÷ (7/8) and (7/8) ÷ (5/8). Say: 'Without working them out, which quotient is more than 1 and which is less than 1? How do you know?'",
+      "lookFor": "(7/8) ÷ (5/8) is more than 1 and (5/8) ÷ (7/8) is less than 1. A full group of 7/8 doesn't fit in 5/8, but a full group of 5/8 fits in 7/8 with some left. (The quotients are 5/7 and 7/5.)",
+      "ifNotYet": "Shade 5/8 and 7/8 on two strips side by side and ask 'Does a whole group of 7/8 fit in 5/8?' Compare one pair a day for a week, then ask again.",
+      "standards": ["6.NS.A.1", "MP7"],
+      "milestone": "All checks right on one day, each leftover named as part of a group."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m03-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "When a group does not fit evenly",
+        "instructions_parent": "For problems 1 to 8 your child first writes \"more than 1\" or \"less than 1\", then solves with a diagram or a common denominator in the work space and checks with multiplication. The answer goes in the box.",
+        "items": [
+          {"type": "problem", "text": "Oksana has 1 cup of yogurt, and one smoothie uses 2/3 cup. How many smoothies can Oksana make?", "answer": "box", "work": 0.8},
+          {"type": "problem", "text": "Dev's dog eats 3/5 of a can of food a day. How many days do 2 cans last?", "answer": "box", "work": 0.8},
+          {"type": "problem", "text": "(1/3) ÷ (3/4)", "answer": "box", "big": true, "work": 0.8},
+          {"type": "problem", "text": "(3/4) ÷ (5/8)", "answer": "box", "big": true, "work": 0.8},
+          {"type": "problem", "text": "Amara has 2/3 yard of fabric, and a pillow cover needs 5/6 yard. How much of a pillow cover can Amara make?", "answer": "box", "work": 0.8},
+          {"type": "problem", "text": "Tomás has 7/8 pound of ground beef and makes burgers that use 1/4 pound each. How many burgers?", "answer": "box", "work": 0.8},
+          {"type": "problem", "text": "(4/5) ÷ (2/3)", "answer": "box", "big": true, "work": 0.8},
+          {"type": "problem", "text": "(3/5) ÷ (9/10)", "answer": "box", "big": true, "work": 0.8},
+          {"type": "problem", "text": "Nilufar's bottle holds 3/4 liter of juice. Each glass holds 1/3 liter. How many glasses can Nilufar fill? Say what the fraction part of your answer means.", "answer": "lines", "lines": 2, "work": 0.6},
+          {"type": "problem", "text": "Without working them out, sort into less than 1, equal to 1 and more than 1: (3/8) ÷ (1/2), (5/6) ÷ (1/3), (2/5) ÷ (2/5).", "answer": "none", "visual": {"kind": "table", "rows": [["less than 1", "equal to 1", "more than 1"], ["", "", ""]], "min_cell": 1.9}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "2 ÷ (3/4): two groups of 3/4 make 1 1/2, and 1/2 is left. The 1/2 is 2/3 of a group of 3/4, so 2 ÷ (3/4) = 2 2/3.", "show": [{"text": "2 ÷ (3/4)"}, {"text": "= 2 2/3"}]},
+      {
+        "type": "choose",
+        "say": "In 2 ÷ (3/4), two full groups of 3/4 fit, and 1/2 is left over. What part of a group of 3/4 is that 1/2?",
+        "options": [{"text": "1/2 of a group"}, {"text": "3/4 of a group"}, {"text": "2/3 of a group"}],
+        "answer": 2,
+        "hints": [
+          "Write 1/2 and 3/4 in fourths. How many fourths is each?",
+          "A full group needs 3 fourths, and you have 2 fourths. What fraction of a full group is that?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Two thirds is the same as how many twelfths? Each third is 4 twelfths.",
+        "a": 2,
+        "b": 4,
+        "op": "×",
+        "options": [6, 8, 9],
+        "answer": 8,
+        "hints": [
+          "Cut each third into 4 equal pieces. How many pieces are in each third?",
+          "You have two thirds, and each holds 4 twelfths. Count the twelfths in both."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "(2/3) ÷ (3/4) is the same as 8 twelfths ÷ 9 twelfths. What is the quotient?",
+        "options": [{"text": "8/9"}, {"text": "9/8"}, {"text": "1/12"}],
+        "answer": 0,
+        "hints": [
+          "A full group is 9 twelfths. Do you have a full group?",
+          "You have 8 of the 9 twelfths a full group needs. What fraction of a group is that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "(1/2) ÷ (3/4) = ?",
+        "options": [{"text": "3/8"}, {"text": "2/3"}, {"text": "1 1/2"}],
+        "answer": 1,
+        "hints": [
+          "Write 1/2 in fourths. How many fourths is it?",
+          "A full group is 3 fourths. What fraction of a full group do you have?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is the quotient less than 1 or more than 1? Compare the dividend with the divisor before you work anything out.",
+        "bins": [{"text": "Less than 1"}, {"text": "More than 1"}],
+        "items": [
+          {"text": "(1/2) ÷ (3/4)", "bin": 0},
+          {"text": "(3/4) ÷ (1/2)", "bin": 1},
+          {"text": "(5/8) ÷ (7/8)", "bin": 0},
+          {"text": "2 ÷ (3/4)", "bin": 1},
+          {"text": "(2/3) ÷ (3/4)", "bin": 0},
+          {"text": "(7/8) ÷ (1/4)", "bin": 1}
+        ],
+        "hints": [
+          "If the dividend is smaller than the divisor, can a whole group fit?",
+          "Compare the two fractions first. Which one is bigger, the dividend or the divisor?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ana says 2 ÷ (3/4) = 2 1/2, because two groups make 1 1/2 and 1/2 is left. What would you tell Ana?",
+        "options": [{"text": "The 1/2 left is 2/3 of a group, so the answer is 2 2/3."}, {"text": "Ana is right."}, {"text": "The answer is 1 1/2, the length of the two groups."}],
+        "answer": 0,
+        "hints": [
+          "The quotient counts groups of 3/4, not wholes. How big is the leftover compared with one group?",
+          "Check Ana's answer: does 2 1/2 groups of 3/4 make 2?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "(5/6) ÷ (1/4) = ?",
+        "options": [{"text": "5/24"}, {"text": "3 1/3"}, {"text": "3 1/2"}],
+        "answer": 1,
+        "hints": [
+          "Write both fractions in twelfths.",
+          "How many groups of 3 twelfths fit in 10 twelfths, and what part of a group is left?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You divided fractions when the groups didn't fit evenly, and named the leftover as part of a group.",
+        "offscreen": "Draw a strip for 1 whole cut into fourths. How many full groups of 3/4 fit, and what part of a group is left? Write 1 ÷ (3/4) as a mixed number."
+      }
+    ]
+  }
+}

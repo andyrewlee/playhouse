@@ -1,0 +1,158 @@
+{
+  "id": "g5-m04-l03",
+  "order": 3,
+  "title": "Multiply a decimal by a whole number",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.NBT.B.7", "MP8"],
+  "objective": "Your child multiplies a decimal to hundredths by a whole number, such as 6 × 0.7 or 3 × 2.45. They see the product as equal groups of tenths or hundredths (6 groups of 7 tenths is 42 tenths, or 4.2), use an area model to multiply each place, and estimate to check that the decimal point is in a sensible place.",
+  "objectiveChild": "I can multiply a decimal by a whole number by thinking in tenths and hundredths and checking with an estimate.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "4 index cards with the products for the odd-one-out hook",
+    "About 20 dimes, real or paper",
+    "About 20 pennies, real or paper",
+    "A few paper dollar bills",
+    "12 coin-group cards on index cards",
+    "A die",
+    "Two dice",
+    "Grid paper",
+    "A pencil",
+    "An index card for the price box"
+  ],
+  "vocabulary": [
+    {"word": "product", "meaning": "The answer when you multiply."},
+    {"word": "equal groups", "meaning": "Groups that all have the same amount. 3 × 0.4 means 3 groups of 0.4."},
+    {"word": "area model", "meaning": "A rectangle split into parts, one for each place, so you can multiply the parts and add them up."},
+    {"word": "estimate", "meaning": "A close guess made with friendly numbers, to see about how big the answer should be."}
+  ],
+  "prerequisites": ["g5-m04-l02", "g4-m05-l02"],
+  "checks": [
+    {
+      "id": "g5-m04-l03-c1",
+      "prompt": "Say: 'What is 4 × 0.6? Show me with disks or a drawing, and explain.'",
+      "lookFor": "2.4, shown as 4 groups of 6 tenths, which is 24 tenths, and 24 tenths is 2 ones and 4 tenths.",
+      "ifNotYet": "Build each group with tenth disks and count the tenths out loud, trading every 10 tenths for 1 one. Do two problems a day this way for a week, then try again.",
+      "standards": ["5.NBT.B.7", "MP8"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g5-m04-l03-c2",
+      "prompt": "Say: 'A ticket costs $3.45. How much do 3 tickets cost? Show me your area model.'",
+      "lookFor": "$10.35, from 3 × 3 = 9, 3 × 0.4 = 1.2 and 3 × 0.05 = 0.15, added together, with an estimate of about 3 × $3.50 = $10.50.",
+      "ifNotYet": "Draw the area model with your child: one box each for the ones, tenths and hundredths. Multiply one box at a time, using coins for each box if it helps. Try again on a new day.",
+      "standards": ["5.NBT.B.7", "MP8"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m04-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Multiply a decimal by a whole number",
+        "instructions_parent": "Your child estimates first, then multiplies by naming the unit (5 × 7 tenths is 35 tenths) or with a quick area model, and writes each product in the box. Dimes and pennies on the table help with problems 1 to 5. For problem 10 they explain Rashid's mistake.",
+        "items": [
+          {"type": "equation", "expression": "2 × 0.4 = ___"},
+          {"type": "equation", "expression": "3 × 0.3 = ___"},
+          {"type": "equation", "expression": "5 × 0.7 = ___"},
+          {"type": "equation", "expression": "4 × 0.08 = ___"},
+          {"type": "equation", "text": "A sticker costs $0.15. Sione buys 6 stickers. How much does Sione pay?", "expression": "6 × 0.15 = ___"},
+          {"type": "equation", "expression": "3 × 1.6 = ___"},
+          {"type": "equation", "text": "One lap of the park path is 2.35 km. Amaru runs 4 laps. How far is that?", "expression": "4 × 2.35 = ___"},
+          {"type": "equation", "text": "A food bank packs 7 bags of rice that each weigh 3.08 kg. How much rice is that?", "expression": "7 × 3.08 = ___"},
+          {"type": "problem", "text": "Pens cost $1.75 each. Freya buys 6 pens for her art club. How much do they cost?", "answer": "box", "work": 0.8},
+          {"type": "problem", "text": "Rashid says 8 × 0.5 = 0.40. Is Rashid right? Fix it.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "3 × 0.4 means 3 groups of 4 tenths. That is 12 tenths, which is 1 one and 2 tenths.",
+        "show": {"text": "3 × 0.4 = 1.2"}
+      },
+      {
+        "type": "equation",
+        "say": "6 groups of 7 tenths. How many tenths in all?",
+        "a": 6,
+        "b": 7,
+        "op": "×",
+        "options": [13, 42, 67],
+        "answer": 42,
+        "hints": [
+          "How many groups are there? How many tenths are in each group?",
+          "Multiply the number of groups by the tenths in each group."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "So 6 × 0.7 is 42 tenths. Which decimal is 42 tenths?",
+        "options": [{"text": "42"}, {"text": "4.2"}, {"text": "0.42"}],
+        "answer": 1,
+        "hints": [
+          "Every 10 tenths make 1 one. How many ones can you make from 42 tenths?",
+          "Four groups of 10 tenths make 4 ones. How many tenths are left over?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 4 × 0.35?",
+        "options": [{"text": "0.14"}, {"text": "14"}, {"text": "1.4"}],
+        "answer": 2,
+        "hints": [
+          "4 groups of 35 hundredths. How many hundredths is that?",
+          "100 hundredths make 1 whole. How many wholes can you make, and how many tenths are left?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Use an area model: 3 × 2.45 is 3 × 2 plus 3 × 0.4 plus 3 × 0.05. What is the product?",
+        "options": [{"text": "7.35"}, {"text": "6.135"}, {"text": "7.215"}],
+        "answer": 0,
+        "hints": [
+          "Work out each part: 3 × 2, then 3 groups of 4 tenths, then 3 groups of 5 hundredths.",
+          "The parts are 6, then 12 tenths, then 15 hundredths. Write each as a decimal and add them in columns."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Muffins cost $1.25 each. How much do 4 muffins cost?",
+        "options": [{"text": "$4.80"}, {"text": "$0.50"}, {"text": "$5.00"}],
+        "answer": 2,
+        "hints": [
+          "4 dollars for the dollar parts. Then 4 groups of 25 cents. How many cents is that?",
+          "4 quarters make a dollar. Add that dollar to the 4 dollars."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Estimate first. Which is the sensible answer for 7 × 3.9?",
+        "options": [{"text": "2.73"}, {"text": "27.3"}, {"text": "273"}],
+        "answer": 1,
+        "hints": [
+          "3.9 is almost 4. What is 7 × 4?",
+          "The product should be a little less than 28. Which choice is close to that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Zoe says 5 × 0.6 = 0.30. What do you think?",
+        "options": [{"text": "Zoe is wrong. 5 groups of 6 tenths is 30 tenths, which is 3."}, {"text": "Zoe is right."}, {"text": "Zoe is wrong. It is 0.11."}],
+        "answer": 0,
+        "hints": [
+          "0.6 is more than half. What is 5 groups of a half?",
+          "5 groups of 6 tenths. How many tenths is that, and how many ones do they make?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You multiplied decimals by thinking in groups of tenths and hundredths, and you checked with estimates.",
+        "offscreen": "Pick something with a price, such as a snack for $1.35. Work out what 3 of them would cost with an area model, and estimate first."
+      }
+    ]
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "id": "k3-c01-l01",
+  "order": 1,
+  "title": "Step by step: instructions in order",
+  "strand": "world",
+  "domain": "Extra: Computer Science and AI",
+  "week": 17,
+  "standards": ["PK.CS", "SL.K.6"],
+  "objective": "Your child learns that an algorithm is a list of steps in order, like a recipe. They put the steps of everyday jobs (brushing teeth, making a sandwich, planting a seed) in order, spot a missing step, and give clear, exact spoken instructions to a pretend robot that does only what it is told.",
+  "objectiveChild": "I can put steps in order and give a robot exact instructions.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "2 slices of bread, or 2 squares of cardboard as pretend bread",
+    "A jar of jam or another spread your family uses",
+    "A butter knife, for the grown-up",
+    "A plate",
+    "4 index cards or paper scraps",
+    "Crayons",
+    "A small toy that is easy to hide",
+    "Paper for tally marks",
+    "Tape"
+  ],
+  "vocabulary": [
+    {"word": "step", "meaning": "One small thing you do. Lots of steps make a whole job."},
+    {"word": "order", "meaning": "Which step comes first, next and last."},
+    {
+      "word": "algorithm",
+      "meaning": "A list of steps in order that gets a job done, like a recipe. Computers follow algorithms."
+    },
+    {
+      "word": "robot",
+      "meaning": "A machine that follows instructions. It is not alive and only does what it is told."
+    }
+  ],
+  "checks": [
+    {
+      "id": "k3-c01-l01-c1",
+      "prompt": "Lay out mixed cards: seed, water, sprout. 'Put these in order.'",
+      "lookFor": "Seed, water, sprout.",
+      "ifNotYet": "Play the silly robot game with two-step jobs for a few days, then try three steps again.",
+      "standards": ["PK.CS", "SL.K.6"],
+      "milestone": "4 of 4, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-c01-l01-c2",
+      "prompt": "'Tell me the steps to brush your teeth.'",
+      "lookFor": "At least three steps in a workable order, such as paste, brush, rinse.",
+      "ifNotYet": "Play the silly robot game with two-step jobs for a few days, then try three steps again.",
+      "standards": ["PK.CS", "SL.K.6"],
+      "milestone": "4 of 4, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-c01-l01-c3",
+      "prompt": "'Wash your hands: water, then ..., then dry. What is missing?'",
+      "lookFor": "Soap (rub with soap).",
+      "ifNotYet": "Play the silly robot game with two-step jobs for a few days, then try three steps again.",
+      "standards": ["PK.CS", "SL.K.6"],
+      "milestone": "4 of 4, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-c01-l01-c4",
+      "prompt": "'Be my robot boss: tell me how to put this toy in the box.' Follow the words exactly.",
+      "lookFor": "Clear, exact steps, such as 'Pick up the car. Put it in the box.'",
+      "ifNotYet": "Play the silly robot game with two-step jobs for a few days, then try three steps again.",
+      "standards": ["PK.CS", "SL.K.6"],
+      "milestone": "4 of 4, or 3 of 4 with a quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-c01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Steps in Order",
+        "instructions_parent": "Read each part to your child. For the top part, they cut out the three cards and glue them under First, Next and Last. Then they circle what goes on first, and draw the last step of brushing teeth.",
+        "items": [
+          {
+            "type": "cut-sort",
+            "prompt": "Grow a plant. Cut out the cards and glue them in order.",
+            "categories": ["1 First", "2 Next", "3 Last"],
+            "cards": [{"picture": "plant"}, {"picture": "seed"}, {"picture": "water"}]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Getting dressed: what goes on first? Circle it.",
+            "pictures": ["shoe", "sock"]
+          },
+          {"type": "draw-box", "prompt": "Brushing teeth: draw the last step.", "lines": 0}
+        ]
+      }
+    ],
+    "manipulatives": []
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "order",
+        "say": "Put the steps in order. What comes first?",
+        "items": [
+          {"picture": "toothbrush", "text": "Put paste on the brush"},
+          {"picture": "teeth", "text": "Brush"},
+          {"picture": "cup", "text": "Rinse"}
+        ],
+        "hints": [
+          "What do you need on the brush before you can brush?",
+          "Rinsing comes at the very end. What comes before it?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps in order. What comes first?",
+        "items": [
+          {"picture": "seed", "text": "Plant the seed"},
+          {"picture": "water", "text": "Water it"},
+          {"picture": "plant", "text": "It grows"}
+        ],
+        "hints": [
+          "Can a plant grow before the seed is in the dirt?",
+          "What does a seed need after it is planted?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps in order. What comes first?",
+        "items": [
+          {"picture": "bread", "text": "Get the bread"},
+          {"picture": "jam", "text": "Spread the jam"},
+          {"picture": "eat", "text": "Eat it"}
+        ],
+        "hints": [
+          "Where does the jam go? What do you need first?",
+          "Eating is the very last step. What comes before it?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps in order. What comes first?",
+        "items": [
+          {"picture": "sock", "text": "Put on socks"},
+          {"picture": "shoe", "text": "Put on shoes"},
+          {"picture": "snowman", "text": "Go out and play"}
+        ],
+        "hints": [
+          "Could you put socks on over your shoes?",
+          "Which goes on your feet first, socks or shoes?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Find the missing step. Wash your hands: turn on the water, then ... what comes next?",
+        "options": [{"picture": "soap"}, {"picture": "cake"}, {"picture": "bed"}],
+        "answer": 0,
+        "hints": ["What do you rub on your hands to get them clean?", "Which one makes bubbles?"]
+      },
+      {
+        "type": "choose",
+        "say": "Make a jam sandwich: get the bread, ... then eat it. What is missing?",
+        "options": [{"picture": "jam"}, {"picture": "sock"}, {"picture": "ball"}],
+        "answer": 0,
+        "hints": ["What goes on the bread in a jam sandwich?", "Which one can you spread?"]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy says: put on your shoes, then your socks. Is Teddy right?",
+        "options": [{"picture": "thumbs-up", "text": "Yes"}, {"picture": "no-sign", "text": "No"}],
+        "answer": 1,
+        "hints": [
+          "Try it in your head: shoes on first. Can the socks go on now?",
+          "Which goes on your feet first?"
+        ]
+      },
+      {
+        "type": "program",
+        "say": "Robot steps! Tap the arrows to tell the bunny each step, then press Go.",
+        "grid": {"size": 3, "start": {"row": 1, "col": 0}, "goal": {"row": 1, "col": 2}},
+        "hints": [
+          "Which way is the carrot?",
+          "Count the squares to the carrot. Tap one arrow for each square."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Robot Sandwich: You are the robot and do exactly what your child says, step by step. Leave out what they leave out (no bread out yet means you spread jam on the plate, pretend). Laugh together, fix the steps, and try again until the sandwich is made. Then they can be the robot for you."
+      }
+    ]
+  }
+}

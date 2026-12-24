@@ -1,0 +1,146 @@
+{
+  "id": "g4-m01-l05",
+  "order": 5,
+  "title": "Making sense of remainders",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.OA.A.3", "MP2"],
+  "objective": "Your child divides with a remainder (38 ÷ 5 = 7 R3) and decides what the remainder means in the story: round up when everyone or everything needs a place, drop it when only full groups count, or give the remainder itself as the answer when the question asks what is left over.",
+  "objectiveChild": "I can divide with a remainder and decide what the remainder means in the story.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "About 50 dried beans",
+    "8 paper cups, an egg carton or a muffin tin",
+    "A stuffed animal",
+    "Paper",
+    "A pencil",
+    "Two dice",
+    "4 index cards"
+  ],
+  "vocabulary": [
+    {"word": "remainder", "meaning": "What is left over when you share or group and there aren't enough for another full group. 26 ÷ 4 is 6 with 2 left over."},
+    {"word": "quotient", "meaning": "The answer to a division problem, the number of groups or the number in each group."},
+    {"word": "R", "meaning": "Short for remainder. 6 R2 means 6 with 2 left over."},
+    {"word": "round up", "meaning": "Go to the next whole number, so 4 full vans and some extra kids means 5 vans."}
+  ],
+  "prerequisites": ["g4-m01-l04", "g3-m02-l06"],
+  "checks": [
+    {
+      "id": "g4-m01-l05-c1",
+      "prompt": "Say: '29 kids are going on a trip. Each van holds 6 kids. How many vans are needed? Why?'",
+      "lookFor": "5 vans. Your child finds 29 ÷ 6 = 4 R5 and says the 5 extra kids need a van too, so they round up.",
+      "ifNotYet": "Act it out with 29 beans and cups that hold 6. Ask 'Can the 5 kids stay home?' Do one round-up story with beans each day for a week.",
+      "standards": ["4.OA.A.3"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g4-m01-l05-c2",
+      "prompt": "Say: 'You have 50 inches of ribbon. Each bow takes 8 inches. How many bows can you make? How much ribbon is left over?'",
+      "lookFor": "6 bows, with 2 inches left over. 50 ÷ 8 = 6 R2, and the 2 inches can't make another bow.",
+      "ifNotYet": "Mark a strip of paper in 8-inch pieces with a ruler and count the pieces. Ask 'Is the last piece long enough for a bow?' Do one drop-the-remainder story a day for a week.",
+      "standards": ["4.OA.A.3"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g4-m01-l05-c3",
+      "prompt": "Say: 'Dad puts 45 cookies in bags of 6. He eats the cookies that don't fill a bag. How many cookies does Dad eat?'",
+      "lookFor": "3 cookies. 45 ÷ 6 = 7 R3, and the question asks about the leftovers, so the remainder is the answer.",
+      "ifNotYet": "Act it out with 45 beans. Point to the leftovers: 'Which beans is the question asking about?' Do one leftover story a day for a week.",
+      "standards": ["4.OA.A.3"],
+      "milestone": "3 of 3 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Making sense of remainders",
+        "instructions_parent": "Read each problem aloud. Your child writes the division with R, decides whether to round up, drop the remainder or use the leftovers, and writes the answer. Problem 9 is told aloud. For problem 10 your child first writes one equation with a letter.",
+        "items": [
+          {"type": "equation", "expression": "17 ÷ 3 = ___"},
+          {"type": "equation", "expression": "47 ÷ 6 = ___"},
+          {"type": "problem", "text": "25 kids sit at tables of 4. How many tables are needed?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Farah has 40 dollars. Sticker packs cost 6 dollars. How many packs can she buy?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "33 pencils are shared equally by 5 kids. The teacher keeps the extra pencils. How many does the teacher keep?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A tent sleeps 3 people. 20 people go camping. How many tents do they need?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A baker has 58 muffins and fills boxes of 9. How many full boxes can she make?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "52 days is how many full weeks? How many extra days?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Tell a story for 23 ÷ 4 where the answer is 6."},
+          {"type": "problem", "text": "4 soccer teams of 11 and 3 coaches ride in 8-seat vans. How many vans? Write an equation with a letter first.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "26 ÷ 4 is 6 with 2 left over. We write 6 R2. What we do with the 2 depends on the story.", "show": [{"text": "26 ÷ 4 = 6 R2"}, {"text": "R means remainder"}]},
+      {
+        "type": "choose",
+        "say": "What is 38 ÷ 5?",
+        "options": [{"text": "7 R3"}, {"text": "8 R2"}, {"text": "7 R2"}],
+        "answer": 0,
+        "hints": [
+          "How many 5s fit in 38 without going over?",
+          "Count by 5s up to 38 without going past it. Then how many are left over?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "30 kids ride to a game in cars. Each car holds 4 kids. How many cars are needed so every kid gets a ride?",
+        "options": [{"text": "7 cars"}, {"text": "8 cars"}, {"text": "2 cars"}],
+        "answer": 1,
+        "hints": [
+          "How many cars can you fill all the way with 30 kids?",
+          "Are some kids still without a ride? What do they need?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Books cost 4 dollars each. You have 30 dollars. How many books can you buy?",
+        "options": [{"text": "7 books"}, {"text": "8 books"}, {"text": "2 books"}],
+        "answer": 0,
+        "hints": [
+          "How many 4-dollar books fit in 30 dollars?",
+          "After you buy them, is there enough money left for one more book?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mia shares 30 grapes equally among 4 friends. She eats the grapes that are left over. How many grapes does Mia eat?",
+        "options": [{"text": "7 grapes"}, {"text": "8 grapes"}, {"text": "2 grapes"}],
+        "answer": 2,
+        "hints": [
+          "How many grapes does each friend get?",
+          "After sharing, how many grapes are not given out?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A question asks how many boxes you can fill all the way. What do you do with the remainder?",
+        "options": [{"text": "Round up: add one more box"}, {"text": "Drop it: the leftovers can't fill a box"}, {"text": "The remainder is the answer"}],
+        "answer": 1,
+        "hints": [
+          "Do the leftovers make a full box?",
+          "The question only counts full boxes. Should the leftovers count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "45 people come to a party. Each table seats 6 people. How many tables are needed?",
+        "options": [{"text": "7 tables"}, {"text": "3 tables"}, {"text": "8 tables"}],
+        "answer": 2,
+        "hints": [
+          "How many tables can you fill all the way? How many people are left standing?",
+          "Do the people left over need a table too?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You divided with remainders and decided what each remainder meant. Always ask: what happens to the leftovers?",
+        "offscreen": "Share a handful of crackers or beans equally with your grown-up and decide together what to do with the leftovers."
+      }
+    ]
+  }
+}

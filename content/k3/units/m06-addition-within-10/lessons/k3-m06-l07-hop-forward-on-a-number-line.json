@@ -1,0 +1,243 @@
+{
+  "id": "k3-m06-l07",
+  "order": 7,
+  "title": "Hop forward on a number line",
+  "strand": "math",
+  "domain": "Math",
+  "week": 20,
+  "standards": ["K.OA.A.2", "K.CC.A.2"],
+  "objective": "Your child starts at any number from 0 to 9 on a 0-to-10 number line and counts forward from it (not from 1) as they hop, to solve addition stories and equations within 10, such as '5 + 3: start at 5, hop 3, land on 8'. They know the first hop lands on the next number, so the starting number is not counted as a hop.",
+  "objectiveChild": "I can start on a number and hop forward to add.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Number line 0 to 10",
+    "Masking tape or painter's tape for a floor number line",
+    "Paper squares or sticky notes numbered 0 to 10",
+    "A small toy to be the 'hopper' (frog, bunny or car)",
+    "A stuffed animal to be Teddy",
+    "A pencil",
+    "Six cards, two each numbered 1, 2 and 3",
+    "Stairs, if you have them"
+  ],
+  "manipulatives": ["k3-pr-number-line-0-10", "k3-pr-number-path-game"],
+  "vocabulary": [
+    {
+      "word": "number line",
+      "meaning": "Numbers in order on a line, with the same space between each one."
+    },
+    {"word": "hop", "meaning": "One jump to the next number."},
+    {"word": "count on", "meaning": "Start at a number and keep counting from there."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m06-l07-c1",
+      "prompt": "'Start at 6 and count on to 10.'",
+      "lookFor": "6, 7, 8, 9, 10",
+      "ifNotYet": "Spend another day on the floor line with hops of 1 or 2, and practice 'start at __ and count to __' during the day.",
+      "standards": ["K.OA.A.2", "K.CC.A.2"],
+      "milestone": "3 of 3 correct, with the first hop landing on the next number."
+    },
+    {
+      "id": "k3-m06-l07-c2",
+      "prompt": "On the number line: 'Start on 3. Hop 4. Where do you land?'",
+      "lookFor": "7",
+      "ifNotYet": "Spend another day on the floor line with hops of 1 or 2, and practice 'start at __ and count to __' during the day.",
+      "standards": ["K.OA.A.2", "K.CC.A.2"],
+      "milestone": "3 of 3 correct, with the first hop landing on the next number."
+    },
+    {
+      "id": "k3-m06-l07-c3",
+      "prompt": "'5 cars are parked. 2 more drive in. Use the number line. How many now?'",
+      "lookFor": "7",
+      "ifNotYet": "Spend another day on the floor line with hops of 1 or 2, and practice 'start at __ and count to __' during the day.",
+      "standards": ["K.OA.A.2", "K.CC.A.2"],
+      "milestone": "3 of 3 correct, with the first hop landing on the next number."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m06-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Hop and Add",
+        "instructions_parent": "Read each line to your child. On each number line, they put their finger on the start number, draw a little arc for each hop, and circle where they land. Then they write the answer.",
+        "items": [
+          {"type": "number-line", "from": 0, "to": 10, "prompt": "Start on 4. Hop 2. 4 + 2 = __"},
+          {"type": "number-line", "from": 0, "to": 10, "prompt": "Start on 5. Hop 4. 5 + 4 = __"},
+          {"type": "number-line", "from": 0, "to": 10, "prompt": "Start on 7. Hop 1. 7 + 1 = __"},
+          {
+            "type": "missing-number",
+            "sequence": [5, 6, null, 8, null],
+            "prompt": "Count on. Fill in the missing numbers."
+          },
+          {
+            "type": "number-line",
+            "from": 0,
+            "to": 10,
+            "prompt": "3 frogs sit on a log. 3 more hop on. Start on 3 and hop. How many frogs now? __"
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-number-line-0-10", "k3-pr-number-path-game"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "number-line",
+        "say": "Put the frog on the start number. Hop. Where does it land? Start on 5. Hop 3 forward.",
+        "from": 0,
+        "to": 10,
+        "missing": [8],
+        "options": [7, 8, 9],
+        "hints": [
+          "Put your finger on 5. Don't count 5 again. Hop forward one space at a time. How many hops will you make?",
+          "Count the hops out loud as you go: one, two... Which number are you on after 3 hops?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Start on 2. Hop 4 forward.",
+        "from": 0,
+        "to": 10,
+        "missing": [6],
+        "options": [5, 6, 7],
+        "hints": [
+          "Put your finger on 2. Don't count 2 again. Hop forward one space at a time. How many hops will you make?",
+          "Count the hops out loud as you go: one, two... Which number are you on after 4 hops?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Start on 6. Hop 1 forward.",
+        "from": 0,
+        "to": 10,
+        "missing": [7],
+        "options": [6, 7, 8],
+        "hints": [
+          "Put your finger on 6. Don't count 6 again. Hop forward one space at a time. How many hops will you make?",
+          "Count the hops out loud as you go: one, two... Which number are you on after 1 hop?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Start on 7. Hop 3 forward.",
+        "from": 0,
+        "to": 10,
+        "missing": [10],
+        "options": [8, 9, 10],
+        "hints": [
+          "Put your finger on 7. Don't count 7 again. Hop forward one space at a time. How many hops will you make?",
+          "Count the hops out loud as you go: one, two... Which number are you on after 3 hops?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Start on 4. Hop 2 forward.",
+        "from": 0,
+        "to": 10,
+        "missing": [6],
+        "options": [5, 6, 7],
+        "hints": [
+          "Put your finger on 4. Don't count 4 again. Hop forward one space at a time. How many hops will you make?",
+          "Count the hops out loud as you go: one, two... Which number are you on after 2 hops?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Count on. What number comes next?",
+        "from": 4,
+        "to": 7,
+        "missing": [6],
+        "options": [5, 6, 7],
+        "hints": [
+          "Point to each number and count along out loud. What do you say in the gap?",
+          "What comes just after 5? Say 5, then the next number."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Count on. What number comes next?",
+        "from": 6,
+        "to": 9,
+        "missing": [9],
+        "options": [8, 9, 10],
+        "hints": [
+          "Point to each number and count along out loud. What do you say in the gap?",
+          "What comes just after 8? Say 8, then the next number."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Count on. What number comes next?",
+        "from": 3,
+        "to": 6,
+        "missing": [4],
+        "options": [3, 4, 5],
+        "hints": [
+          "Point to each number and count along out loud. What do you say in the gap?",
+          "What comes just after 3? Say 3, then the next number."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Count on. What number comes next?",
+        "from": 7,
+        "to": 10,
+        "missing": [9],
+        "options": [8, 9, 10],
+        "hints": [
+          "Point to each number and count along out loud. What do you say in the gap?",
+          "What comes just after 8? Say 8, then the next number."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Listen to the story. Start on the first number. Hop on. 4 kids are on the playground. 3 more kids come. How many kids now?",
+        "a": 4,
+        "b": 3,
+        "op": "+",
+        "options": [6, 7, 8],
+        "answer": 7,
+        "picture": "kid",
+        "hints": [
+          "Count the pictures. How many are in the first group? Hold up 4 fingers.",
+          "Now put up 3 more and count on from 4. How many fingers are up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "6 balloons are at the party. Grandma brings 2 more. How many balloons now?",
+        "a": 6,
+        "b": 2,
+        "op": "+",
+        "options": [7, 8, 9],
+        "answer": 8,
+        "picture": "balloon",
+        "hints": [
+          "Count the pictures. How many are in the first group? Hold up 6 fingers.",
+          "Now put up 2 more and count on from 6. How many fingers are up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "3 bunnies are in the garden. 2 more bunnies hop in. How many bunnies now?",
+        "a": 3,
+        "b": 2,
+        "op": "+",
+        "options": [4, 5, 6],
+        "answer": 5,
+        "picture": "rabbit",
+        "hints": [
+          "Count the pictures. How many are in the first group? Hold up 3 fingers.",
+          "Now put up 2 more and count on from 3. How many fingers are up?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Number path race: Spin, then move your pawn that many squares, saying the numbers on the squares you land on ('4... 5, 6'), not '1, 2'. After each move, say the addition: 'I was on 4, I moved 2, now I'm on 6.'"
+      }
+    ]
+  }
+}

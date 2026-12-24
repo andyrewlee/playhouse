@@ -1,0 +1,77 @@
+{
+  "id": "g2-h03-l04",
+  "order": 4,
+  "title": "Why did it change?",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.His.16.K-2"],
+  "objective": "Your child solves a puddle mystery by weighing reasons with clues. Then they weigh possible reasons why the bus law in Montgomery, Alabama, changed in 1956, and say which are more likely and why.",
+  "objectiveChild": "I can pick the more likely reason for a change and give a clue for it.",
+  "durationMin": 25,
+  "sessions": 3,
+  "materials": [
+    "A little water and an ice cube",
+    "20 coins or buttons and a jar",
+    "12 index cards and a marker",
+    "Paper and a pencil",
+    "20 beans"
+  ],
+  "vocabulary": [
+    { "word": "boycott", "meaning": "When many people stop buying or using something until it is made fair." },
+    { "word": "likely", "meaning": "Having good clues that it is true." },
+    { "word": "clue", "meaning": "Something that helps you find out what happened." },
+    { "word": "fare", "meaning": "The money you pay to ride a bus." },
+    { "word": "Supreme Court", "meaning": "The highest court in the United States." }
+  ],
+  "prerequisites": ["g2-h03-l02"],
+  "checks": [
+    {
+      "id": "g2-h03-l04-c1",
+      "prompt": "Say: 'Here are three reasons the bus law might have changed: people stayed off the buses for a year, the court said it was wrong, it was a cold winter. Which are more likely? How do you know?'",
+      "lookFor": "Picks the first two and gives a clue for each, such as lost fares or the judges' decision. Says there is no clue that the cold mattered.",
+      "ifNotYet": "Read the passage again with the reason cards on the table. Each time you meet a clue, put a bean on the card it helps.",
+      "standards": ["D2.His.16.K-2"],
+      "milestone": "Selects more likely reasons for a historical change."
+    },
+    {
+      "id": "g2-h03-l04-c2",
+      "prompt": "Say: 'A bakery that was always empty now has a long line. Give me two reasons. Which is more likely, and what clue would you look for?'",
+      "lookFor": "Two reasons that could be true, a choice, and a clue that would back it up.",
+      "ifNotYet": "Do one small mystery a day: three reasons, look for clues, then put the reasons on a line from not likely to very likely.",
+      "standards": ["D2.His.16.K-2"],
+      "milestone": "Weighs reasons by the clues for each."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-h03-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Why did it change?",
+        "instructions_parent": "Put the cards, coins and passage away first. In 4 and 6, the reason or clue counts as much as the choice.",
+        "items": [
+          { "type": "problem", "text": "What was unfair about the bus law in Montgomery?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What did thousands of people do about it?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Name two ways that they got to work.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Which is a more likely reason that the bus company was worried: it was losing fares every day, or it was winter? Why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Someone says, \"The law changed because Rosa Parks was tired.\" Is that the whole story? What would you add?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "The town pool closed for a week in July. Which reason is more likely: nobody likes to swim, or the pump broke? What clue would you look for?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "The school garden used to be bare, and now it's full of flowers. Give two possible reasons. Circle the one you think is more likely.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw one clue that shows why the bus law changed. Write what it shows.", "answer": "space", "space": 2.0 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "When something changes, ask why. Then look for clues.", "show": [{ "picture": "bus" }, { "picture": "coin" }] },
+      { "type": "choose", "say": "The dog is wet, and the hose is on. What is the most likely reason?", "options": [{ "text": "The dog swam in the sea" }, { "text": "It snowed" }, { "text": "The hose sprayed the dog" }], "answer": 2, "hints": ["What clue can you see near the dog?", "Which reason fits a hose that's on?"] },
+      { "type": "choose", "say": "What did many Black riders in Montgomery do about the unfair bus law?", "options": [{ "text": "They stopped riding" }, { "text": "They bought buses" }, { "text": "They moved to the sea" }], "answer": 0, "hints": ["Why were the buses almost empty?", "They walked and shared cars instead."] },
+      { "type": "sort", "say": "Is there a clue that this helped to change the bus law?", "bins": [{ "text": "Yes, a clue" }, { "text": "No clue" }], "items": [{ "text": "Thousands of people walked", "bin": 0 }, { "text": "The buses were painted", "bin": 1 }, { "text": "Judges said it was wrong", "bin": 0 }, { "text": "The drivers liked music", "bin": 1 }], "hints": ["Think of the story. Which things were in it?", "Feet and judges were in it. Paint and music weren't."] },
+      { "type": "order", "say": "Put the story in order.", "items": [{ "text": "Rosa Parks is arrested" }, { "text": "People stop riding the buses" }, { "text": "The Supreme Court decides" }, { "text": "People sit where they like" }], "hints": ["What happened four days before the buses were empty?", "The judges had to decide before the rule changed."] },
+      { "type": "choose", "say": "A shop closed. Which clue would help you most to find out why?", "options": [{ "text": "the color of the door" }, { "text": "a sign that says: We moved to Oak Street" }, { "text": "a bird on the roof" }], "answer": 1, "hints": ["Which one tells you something about the shop?", "Which can you read a reason in?"] },
+      { "type": "choose", "say": "Was Rosa Parks the only reason that the bus law changed?", "options": [{ "text": "Yes, it was only her" }, { "text": "No, nobody helped" }, { "text": "No, thousands of people and a court case mattered too" }], "answer": 2, "hints": ["Who walked for over a year?", "Who went to the judges?"] },
+      { "type": "done", "say": "You weigh reasons with clues!", "offscreen": "Find one thing at home that changed. Give three reasons, then your best one." }
+    ]
+  }
+}

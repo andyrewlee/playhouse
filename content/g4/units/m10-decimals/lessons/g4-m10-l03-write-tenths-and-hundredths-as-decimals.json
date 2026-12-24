@@ -1,0 +1,154 @@
+{
+  "id": "g4-m10-l03",
+  "order": 3,
+  "title": "Write tenths and hundredths as decimals",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NF.C.6", "MP6"],
+  "objective": "Your child writes fractions with denominator 10 or 100 in decimal notation, using a place value chart with a tenths place and a hundredths place after the decimal point: 7/10 = 0.7, 62/100 = 0.62 and 7/100 = 0.07. They read decimals with place value words (sixty-two hundredths), see that 0.5 and 0.50 name the same amount, and describe lengths and money as decimals, such as 0.62 meter for 62 centimeters.",
+  "objectiveChild": "I can write a fraction with 10 or 100 on the bottom as a decimal, like 0.62 for 62/100.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A store receipt with prices",
+    "A place value chart drawn on paper with ones, tenths and hundredths",
+    "2 dollar bills or paper dollars",
+    "10 dimes",
+    "20 pennies",
+    "Index cards",
+    "Paper hundredths grids",
+    "A meter stick or a tape measure with centimeters",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "decimal", "meaning": "A way to write tenths and hundredths using places after a decimal point, such as 0.7 or 0.62."},
+    {"word": "decimal point", "meaning": "The dot that separates the whole number from the parts smaller than one."},
+    {"word": "tenths place", "meaning": "The first place to the right of the decimal point. It tells how many tenths."},
+    {"word": "hundredths place", "meaning": "The second place to the right of the decimal point. It tells how many hundredths."}
+  ],
+  "prerequisites": ["g4-m10-l02", "g4-m03-l02"],
+  "checks": [
+    {
+      "id": "g4-m10-l03-c1",
+      "prompt": "Write 62/100, 7/10 and 7/100 on paper. Say: 'Write each one as a decimal, and read it to me.'",
+      "lookFor": "0.62 (sixty-two hundredths), 0.7 (seven tenths) and 0.07 (seven hundredths), with the 7 in the right place each time.",
+      "ifNotYet": "Write each fraction in the place value chart first: how many tenths, how many hundredths. Then copy the digits across with the decimal point. Do three cards a day for a week, then ask again.",
+      "standards": ["4.NF.C.6"],
+      "milestone": "All checks right on one day, with the place of each digit explained."
+    },
+    {
+      "id": "g4-m10-l03-c2",
+      "prompt": "Write 0.4 and 0.40. Say: 'Read each one. Are they the same amount? How do you know?'",
+      "lookFor": "Four tenths and forty hundredths, and yes, they are the same: 4/10 = 40/100, or 4 dimes is 40 pennies, or the same grid is shaded.",
+      "ifNotYet": "Shade 0.4 and 0.40 on two grids and lay them side by side. Ask 'Did the zero add anything?' Ask again on a new day with 0.6 and 0.60.",
+      "standards": ["4.NF.C.6"],
+      "milestone": "All checks right on one day, with the place of each digit explained."
+    },
+    {
+      "id": "g4-m10-l03-c3",
+      "prompt": "Hand your child a string or a strip 35 centimeters long and a meter stick. Say: 'A meter is 100 centimeters. How long is this, in meters, as a decimal?'",
+      "lookFor": "0.35 meter, because 35 centimeters is 35/100 of a meter.",
+      "ifNotYet": "Lay the strip on the meter stick and ask 'What fraction of the meter is it?' Write 35/100 first, then the decimal. Measure one thing a day in meters for a week, then ask again.",
+      "standards": ["4.NF.C.6"],
+      "milestone": "All checks right on one day, with the place of each digit explained."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m10-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Write tenths and hundredths as decimals",
+        "instructions_parent": "Your child writes each answer in the box or on the line and reads problem 5 aloud to you. A place value chart, coins or a hundredths grid help on any problem.",
+        "items": [
+          {"type": "problem", "text": "Write 4/10 as a decimal.", "answer": "box"},
+          {"type": "problem", "text": "Write 38/100 as a decimal.", "answer": "box"},
+          {"type": "problem", "text": "Write 6/100 as a decimal.", "answer": "box"},
+          {"type": "problem", "text": "Write 0.9 as a fraction.", "answer": "box"},
+          {"type": "problem", "text": "Write 0.27 as a fraction, and read it aloud.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A pencil at the school store costs 3/10 + 8/100 of a dollar. Write the price as a decimal of a dollar.", "answer": "box"},
+          {"type": "problem", "text": "Are 0.6 and 0.60 the same amount? Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Yuki's crayon is 9 centimeters long. How long is it in meters, as a decimal?", "answer": "box"},
+          {"type": "problem", "text": "Dmitri wrote 5/100 as 0.5. Is Dmitri right? Explain.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Nour's piggy bank holds 1 dollar, 2 dimes and 5 pennies. Write the amount as a decimal number of dollars.", "answer": "box", "box_width": 1.6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Tenths and hundredths have their own places after the decimal point. 62/100 is 6 tenths and 2 hundredths, written 0.62 and read sixty-two hundredths.", "show": [{"text": "62/100"}, {"text": "="}, {"text": "0.62"}]},
+      {
+        "type": "choose",
+        "say": "How do you write 7/10 as a decimal?",
+        "options": [{"text": "0.07"}, {"text": "7.10"}, {"text": "0.7"}],
+        "answer": 2,
+        "hints": [
+          "Tenths go in the first place after the decimal point. How many tenths are there?",
+          "There are no hundredths, so you need only one digit after the point."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How do you write 7/100 as a decimal?",
+        "options": [{"text": "0.7"}, {"text": "0.07"}, {"text": "7.100"}],
+        "answer": 1,
+        "hints": [
+          "Is 7/100 more or less than 1 tenth? So how many tenths does it have?",
+          "Put a zero in the tenths place. Where does the 7 go?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How do you read 0.08?",
+        "options": [{"text": "8 hundredths"}, {"text": "8 tenths"}, {"text": "80 hundredths"}],
+        "answer": 0,
+        "hints": [
+          "Which place is the 8 in, the first or the second place after the point?",
+          "The second place after the point is the hundredths place. How many are there?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort them. Which ones name the same amount as 0.3?",
+        "bins": [{"text": "Same as 0.3"}, {"text": "Not the same as 0.3"}],
+        "items": [
+          {"text": "3/10", "bin": 0},
+          {"text": "0.30", "bin": 0},
+          {"text": "3/100", "bin": 1},
+          {"text": "30/100", "bin": 0},
+          {"text": "0.03", "bin": 1}
+        ],
+        "hints": [
+          "0.3 is 3 tenths. Which ones are 3 tenths, or 30 hundredths?",
+          "Look at the tenths place in each decimal. Is it a 3?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A pencil is 15 centimeters long. A meter is 100 centimeters. How long is the pencil in meters?",
+        "options": [{"text": "1.5 meters"}, {"text": "0.15 meter"}, {"text": "15 meters"}],
+        "answer": 1,
+        "hints": [
+          "What fraction of a meter is 15 centimeters?",
+          "Write 15/100 as a decimal. How many places come after the point for hundredths?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You have 4 dimes and 5 pennies. Write that part of a dollar as a decimal.",
+        "options": [{"text": "0.45"}, {"text": "4.5"}, {"text": "0.405"}],
+        "answer": 0,
+        "hints": [
+          "Dimes are tenths of a dollar and pennies are hundredths. How many of each?",
+          "Put the tenths in the first place after the point and the hundredths in the second."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You wrote tenths and hundredths as decimals.",
+        "offscreen": "Find a price tag or a receipt. Read one price to your grown-up and say how many tenths and hundredths of a dollar are after the point."
+      }
+    ]
+  }
+}

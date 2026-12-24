@@ -1,0 +1,189 @@
+{
+  "id": "g3-r02-l08",
+  "order": 8,
+  "title": "A reading plan, a reading log and a writing routine",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.3.10", "RI.3.10", "W.3.10"],
+  "objective": "Your child reads a short play and a how-to text at the high end of grade 3 difficulty on their own, fixes hard parts with a Stuck card and proves they understood each one. They plan a year of reading across stories, plays, poems, history, science and how-to texts, use a one-page test to find stretch books they can read alone, and keep a reading log with proof. They also set up a writing routine of one-sitting pieces and a longer piece built over a week with research, reflection and revision, for different readers and reasons.",
+  "objectiveChild": "I can read stories, plays, poems and true books on my own, fix the parts that confuse me, keep a reading log with proof, and write both quick pieces and longer ones I revise.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The texts The Puddle Question and How to Make a Rain Gauge in this lesson, printed or copied",
+    "Six things to read from around the house, one of each kind",
+    "An index card for the Stuck card",
+    "A sheet of paper folded into six boxes for the reading year map",
+    "A sheet of paper ruled into six columns for the reading log",
+    "Sticky notes",
+    "A timer",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "stretch book", "meaning": "A book that is a little hard for you but that you can still read and understand on your own."},
+    {"word": "stage directions", "meaning": "Words in a play, often in slanted type, that tell what the actors do and where the play happens."},
+    {"word": "how-to text", "meaning": "A true text that tells how to make or do something, usually in steps."},
+    {"word": "reading log", "meaning": "A list of what you read, with the date, the minutes and proof that you understood."},
+    {"word": "revise", "meaning": "To change your writing to make it clearer or better."},
+    {"word": "audience", "meaning": "The person or people who will read your writing."}
+  ],
+  "prerequisites": ["g3-r02-l07", "g3-r01-l05"],
+  "checks": [
+    {
+      "id": "g3-r02-l08-c1",
+      "prompt": "Hand your child a story, play or poem book from home that they haven't read. They do the one-page test, then read for 15 minutes alone and tell you what happened, showing a page that proves it.",
+      "lookFor": "Uses the test to call the book easy, stretch or too hard; for a stretch book, reads alone using the Stuck card at least once and retells what happened in order, pointing to the proof.",
+      "ifNotYet": "Read the first chapter together, taking turns by page, then let your child read the next one alone with a stop-and-say after each page. Keep the log going every day this week.",
+      "standards": ["RL.3.10"],
+      "milestone": "Reads literature at the high end of grade 3 on their own and proves they understood it."
+    },
+    {
+      "id": "g3-r02-l08-c2",
+      "prompt": "Your child reads one page of a science, history or how-to book alone, then tells you two things they learned and shows the sentences that say so.",
+      "lookFor": "Two accurate facts, each with its sentence, and a fix-up your child can name for any hard part.",
+      "ifNotYet": "Choose a page with headings. Your child reads one paragraph at a time and says what it taught before going on.",
+      "standards": ["RI.3.10"],
+      "milestone": "Reads grade 3 science, history and how-to texts on their own and proves they understood them."
+    },
+    {
+      "id": "g3-r02-l08-c3",
+      "prompt": "Ask: 'Show me your writing calendar. Which piece did you finish in one sitting, and which took a week? Who is each one for, and why did you write it? What did you change on the revision day?'",
+      "lookFor": "At least one one-sitting piece and one longer piece, a reader and a reason for each, and a real change made during revision.",
+      "ifNotYet": "Plan the next two weeks together on the calendar with one long piece only, and sit beside your child on its revise day to read it aloud.",
+      "standards": ["W.3.10"],
+      "milestone": "Writes routinely in one sitting and over longer times, for different tasks, readers and reasons."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-r02-l08.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "A reading plan, a reading log and a writing routine",
+        "instructions_parent": "Your child rereads both texts on their own first, with the Stuck card beside them. Read each question aloud if needed; your child writes the answers on the lines.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Write the kind of text next to each: The Puddle Question; How to Make a Rain Gauge; a book of sea poems; a book about the first railroad across the United States; a book about volcanoes; a mystery chapter book.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Why does Grandpa say a puddle is \"a terrible ruler\"? Copy the words that tell you.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "In The Puddle Question, what do the slanted words inside parentheses tell you?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why should a rain gauge be away from trees and roofs?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Where does the 0 on the ruler go, and why?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Jun opens a new book to a middle page, holds up 6 fingers and can't say what happened. What should Jun do?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "\"Line up the 0 with the inside bottom of the jar\" doesn't make sense to you. Name two things from the Stuck card you could try.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write one reading log line for something you read today, with a Proof sentence.", "answer": "none", "visual": {"kind": "table", "rows": [["Date", "Title", "Kind", "Minutes", "Easy or Stretch", "Proof"], ["", "", "", "", "", ""]]}},
+          {"type": "problem", "text": "Which of these fit in one sitting, and which take a week or more? A thank-you note to a neighbor; a poem about thunder; a report on a week of rain, checked and fixed before you share it; a letter to the town about the giant puddle at the bus stop, with facts you collect first.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Plan your Rain Report: who is it for, and why? What will you do on the research, reflection and revision days?", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read The Puddle Question and How to Make a Rain Gauge before this game. Your child sorts texts into kinds, chooses fix-ups and stretch books, picks a log line with real proof and sorts writing jobs by how long they take.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Grade 3 readers read stories, plays and poems, and true books about history, science and how to do things. They fix the hard parts, prove they understood, and write every week.",
+        "show": {"text": "Read it. Fix it. Prove it. Write it."}
+      },
+      {
+        "type": "sort",
+        "say": "Is each text made-up literature or a true information text?",
+        "bins": [{"text": "Story, play or poem"}, {"text": "History, science or how-to"}],
+        "items": [
+          {"text": "The Puddle Question, a play with characters and stage directions", "bin": 0},
+          {"text": "A poem about the sea", "bin": 0},
+          {"text": "How to Make a Rain Gauge, with numbered steps", "bin": 1},
+          {"text": "A book about the first railroad across the United States", "bin": 1},
+          {"text": "A chapter book about a girl who solves mysteries", "bin": 0},
+          {"text": "A book about how volcanoes form", "bin": 1}
+        ],
+        "hints": [
+          "Made-up texts have characters and a story or rhythm. True texts teach facts.",
+          "Numbered steps, railroads in history and volcanoes are all things you learn facts about."
+        ],
+        "praise": "Yes. You know all six kinds, so you can keep every one on your reading map."
+      },
+      {
+        "type": "choose",
+        "say": "Rosa reads a sentence in the rain gauge steps, and it doesn't make sense. What should she try first?",
+        "options": [
+          {"text": "Skip to the end of the book."},
+          {"text": "Close the book and pick a new one."},
+          {"text": "Reread the sentence slowly."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Look at the first line of the Stuck card.",
+          "Which choice gives the same sentence a second chance?"
+        ],
+        "praise": "Right. A slow reread fixes a lot of hard sentences."
+      },
+      {
+        "type": "choose",
+        "say": "Eli opens a new book to a middle page. He misses 3 words, but he can tell what happened on the page. What kind of book is it for him?",
+        "options": [
+          {"text": "Too hard. He should put it away."},
+          {"text": "A stretch book he can read alone with the Stuck card."},
+          {"text": "Too easy for him."}
+        ],
+        "answer": 1,
+        "hints": [
+          "The one-page test says 2 to 4 fingers is a stretch, if you can still tell what happened.",
+          "Eli held up 3 fingers and could tell the page. Which choice matches that?"
+        ],
+        "praise": "Yes. That book is at the high end for Eli, and he can handle it."
+      },
+      {
+        "type": "choose",
+        "say": "Why must a rain gauge have straight sides?",
+        "options": [
+          {"text": "So an inch of water in the jar means an inch of rain really fell."},
+          {"text": "So it looks nice in the yard."},
+          {"text": "So it holds more water than a vase."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Find the part of the how-to called Why the sides must be straight.",
+          "What happens to rain that falls into a wide top and a narrow bottom?"
+        ],
+        "praise": "Right. You found the reason in the text, not just a guess."
+      },
+      {
+        "type": "choose",
+        "say": "Which reading log line proves the reader understood?",
+        "options": [
+          {"text": "The Puddle Question. 10 minutes. It was good."},
+          {"text": "I read a play today."},
+          {"text": "The Puddle Question. Grandpa says a puddle can't measure rain, so the kids decide to make a rain gauge."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Could someone who never read the play write the line?",
+          "Which line tells what actually happened in the play?"
+        ],
+        "praise": "Yes. A proof line tells what happened, so anyone can see you understood."
+      },
+      {
+        "type": "sort",
+        "say": "Can you finish each writing job in one sitting, or does it take a week or more?",
+        "bins": [{"text": "One sitting"}, {"text": "A week or more"}],
+        "items": [
+          {"text": "A thank-you note to a neighbor", "bin": 0},
+          {"text": "A poem about thunder", "bin": 0},
+          {"text": "A rain report with a week of measuring, checked and fixed before you share it", "bin": 1},
+          {"text": "A letter to the town about a giant puddle, with facts you collect first", "bin": 1}
+        ],
+        "hints": [
+          "Does the job need facts you have to collect over many days?",
+          "The rain report needs a week of measuring. What else needs facts gathered first?"
+        ],
+        "praise": "Good sorting. Writers do both kinds every week."
+      },
+      {
+        "type": "done",
+        "say": "You read on your own, fixed the hard parts and planned your writing!",
+        "offscreen": "Pick the emptiest box on your reading map and find a book for it. Then write today's log line with a proof sentence."
+      }
+    ]
+  }
+}

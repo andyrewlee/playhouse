@@ -1,0 +1,191 @@
+/**
+ * A unit's course page in Effect UI (`#/unit/<id>`): the warm-up check and what it last showed, the
+ * unit's lessons with how secure each is, the unit guide, activities, the unit check and the
+ * manipulatives to print.
+ *
+ * It keeps no state of its own: the attempt log, the played lessons, the warm-up results and the
+ * settings come through the shared atoms, and a press asks the host for another page.
+ */
+import { Button } from "@playhouse/uicontext/Button"
+import * as stylex from "@stylexjs/stylex"
+import { Schema } from "effect"
+import type { View } from "effect/ui"
+import { Html } from "effect/ui/html"
+import { ps } from "../../components/parentStyles"
+import { courseLevel, courseUnit } from "../../course/data"
+import { reviewState } from "../../engine/mastery"
+import { warmupGame, warmupSummary, type WarmupRecord } from "../../engine/warmup"
+import { isExtra, isExtraUnit } from "../../parent/extras"
+import { levelSeeds } from "../../parent/plan"
+import { Attempts, Played, Settings, Warmups } from "../atoms"
+import { Crumbs } from "../shared/Crumbs"
+import { FamilyNote } from "../shared/FamilyNote"
+import { sx } from "../sx"
+import { CoursePageEvents, CoursePageMessage } from "./LevelPage"
+import {
+	Checks,
+	enc,
+	ExtraChip,
+	FamilyPages,
+	FileLinks,
+	lessonPath,
+	MasteryChip,
+	Missing,
+	SampleNote,
+	Sections,
+} from "./parts"
+
+type Unit = NonNullable<ReturnType<typeof courseUnit>>
+
+const styles = stylex.create({
+	row: { paddingBlock: 12 },
+	rowMain: { display: "flex", alignItems: "center", gap: 14, minWidth: 0 },
+	/** The lesson's place in the unit, in a small round badge. */
+	num: {
+		flexShrink: 0,
+		width: 34,
+		height: 34,
+		borderRadius: 999,
+		display: "grid",
+		placeItems: "center",
+		fontSize: "0.9rem",
+		fontWeight: 700,
+		color: "var(--primary)",
+		backgroundColor: "var(--primary-wash)",
+	},
+	rowLink: { display: "inline-flex", alignItems: "center", fontWeight: 600, minHeight: 44 },
+})
+
+/**
+ * The unit warm-up (docs/socratic-teaching.md section 1): a button that plays 3 to 5 quick items,
+ * easy to hard, and what the last one showed: lessons to skim and lessons to take care with.
+ */
+function WarmupCard(h: Html.H<CoursePageMessage>, unit: Unit, record: WarmupRecord | undefined) {
+	const items = warmupGame(unit.lessons)
+	if (items.length === 0) return null
+	const titles = (ids: string[]) =>
+		ids.map((i) => unit.lessons.find((l) => l.id === i)?.title ?? i).join(", ")
+	const sum = record ? warmupSummary(unit.lessons, record.marks) : null
+	return sx(h.section, undefined, ps.card, ps.cta)
+		.attr("aria-labelledby", "warmup-title")
+		.children(
+			h.div.children(
+				h.b.id("warmup-title").children("Warm-up check"),
+				sx(h.span, undefined, ps.block, ps.small, ps.muted).children(
+					`${items.length} quick tasks, easy to hard, to see what your child already knows. No help and no teaching, and it doesn't count toward progress.`,
+				),
+				sum &&
+					record &&
+					sx(h.div, undefined, ps.small)
+						.attr("aria-live", "polite")
+						.children(
+							sx(h.p, undefined, ps.ctaText).children(`Last warm-up: ${record.day}.`),
+							sum.skim.length > 0 &&
+								sx(h.p, undefined, ps.ctaText).children(
+									h.b.children("Can skim:"),
+									` ${titles(sum.skim)}.`,
+								),
+							sum.care.length > 0 &&
+								sx(h.p, undefined, ps.ctaText).children(
+									h.b.children("Take care with:"),
+									` ${titles(sum.care)}.`,
+								),
+						),
+			),
+			Button(h, { tone: record ? "neutral" : "primary" })
+				.on("click", CoursePageMessage.ClickedPage({ path: `warmup/${enc(unit.id)}` }))
+				.children(record ? "Warm up again" : "Warm-up check"),
+		)
+}
+
+type CoursePageMessage = typeof CoursePageMessage.Type
+
+export const UnitPage = Html.component({
+	name: "UnitPage",
+	props: Schema.Struct({ id: Schema.String }),
+	model: Schema.Null,
+	message: CoursePageMessage,
+	events: CoursePageEvents,
+	reads: { attempts: Attempts, played: Played, warmups: Warmups, settings: Settings },
+}).make({
+	init: () => null,
+	update: {
+		ClickedPage: ($, { path }) => $.emit(CoursePageEvents.RequestedPage({ path })),
+	},
+	view: (h) => {
+		const { attempts, played, warmups, settings } = h.reads
+		const unit = courseUnit(h.props.id)
+		if (!unit) return Missing(h, "unit", CoursePageMessage.ClickedPage({ path: "library" }))
+		const level = courseLevel(unit.level)!
+		const seeds = levelSeeds(unit.level, attempts)
+		const name = settings.name
+		const titled = (title: string, body: View.Input<CoursePageMessage>, key: string) => [
+			sx(h.h2, undefined, ps.sectionTitle)
+				.key(`${key}-title`)
+				.attrs({ id: `${key}-title`, tabindex: "-1" })
+				.children(title),
+			h.div.key(key).children(body),
+		]
+		return sx(h.div, undefined, ps.page).children(
+			Crumbs(h, [
+				["Library", "#/library"],
+				[level.name, `#/level/${level.id}`],
+				[`Unit ${unit.number}`, `#/unit/${enc(unit.id)}`],
+			]),
+			h.h1.children(`Unit ${unit.number}: ${unit.title}`),
+			unit.theme && sx(h.p, undefined, ps.muted).children(unit.theme),
+			FamilyNote(h, { unitId: unit.id }),
+			isExtraUnit(unit) &&
+				sx(h.p, "extra-note", ps.extraNote).children(
+					ExtraChip(h, true),
+					" An optional unit. Do these lessons whenever your child is keen, in any order. Skipping them never puts you behind.",
+				),
+			SampleNote(h, unit.level),
+			WarmupCard(h, unit, warmups[unit.id]),
+			sx(h.h2, undefined, ps.sectionTitle).children("Lessons"),
+			sx(h.ul, undefined, ps.stack).children(
+				// Where reading and math take turns, week by week, as the plan does.
+				unit.lessons
+					.toSorted((a, b) => (a.week ?? 0) - (b.week ?? 0))
+					.map((l, i) => {
+						const st = reviewState(attempts, l.id, l.level, seeds[l.id])
+						return sx(h.li, "lesson-link", ps.card, ps.lessonRow, styles.row)
+							.key(l.id)
+							.children(
+								sx(h.span, undefined, styles.rowMain).children(
+									sx(h.span, undefined, styles.num)
+										.attr("aria-hidden", "true")
+										.children(String(i + 1)),
+									h.span.children(
+										sx(h.a, undefined, styles.rowLink)
+											.attr("href", `#/${lessonPath(l.id)}`)
+											.children(l.title),
+										l.week
+											? sx(h.span, undefined, ps.block, ps.small, ps.muted).children(
+													`Week ${l.week}`,
+												)
+											: null,
+									),
+								),
+								sx(h.span, undefined, ps.small).children(
+									isExtra(l) && !isExtraUnit(unit) && ExtraChip(h),
+									played[l.id] ? sx(h.span, undefined, ps.muted).children("Played · ") : null,
+									MasteryChip(h, st.mastery),
+								),
+							)
+					}),
+			),
+			unit.guide.length > 0 && titled("Unit guide", Sections(h, unit.guide, name), "guide"),
+			unit.activities.length > 0 &&
+				titled("Activities", Sections(h, unit.activities, name), "activities"),
+			unit.checks.length > 0 && titled("Unit check", Checks(h, unit.checks, name), "checks"),
+			unit.manipulativePdfs.length > 0 &&
+				titled(
+					"Manipulatives to print",
+					FileLinks(h, unit.manipulativePdfs, "Manipulative PDFs"),
+					"pdfs",
+				),
+			FamilyPages(h, unit.pages, "Your family's manipulatives", "section", unit.id),
+		)
+	},
+})

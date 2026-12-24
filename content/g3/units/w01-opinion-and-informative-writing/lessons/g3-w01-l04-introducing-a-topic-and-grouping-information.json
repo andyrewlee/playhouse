@@ -1,0 +1,158 @@
+{
+  "id": "g3-w01-l04",
+  "order": 4,
+  "title": "Introducing a topic and grouping information",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.3.2.a"],
+  "objective": "Your child begins an informative piece with an introduction that names the topic and tells the reader what they will learn. Your child sorts facts into groups that belong together, gives each group a heading and its own section, and adds a picture, such as a labeled drawing, where it helps the reader understand.",
+  "objectiveChild": "I can introduce a topic, sort my facts into groups with headings and add a picture that helps my reader.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The model piece Sea Turtles: Ocean Travelers in this lesson, copied or printed in large type",
+    "A tray of about 20 mixed household things with one pen and one key among them",
+    "28 index cards",
+    "3 sheets of paper for sorting mats",
+    "Sticky notes",
+    "A timer",
+    "Lined paper",
+    "A pencil",
+    "Colored pencils or crayons",
+    "A real object to draw, such as a bicycle, a plant or a sneaker"
+  ],
+  "vocabulary": [
+    {"word": "informative writing", "meaning": "Writing that teaches the reader about a topic with true information, not opinions."},
+    {"word": "topic", "meaning": "What a piece of writing is all about."},
+    {"word": "group", "meaning": "To put facts that belong together in the same place, such as all the facts about food."},
+    {"word": "heading", "meaning": "A short title above a section that tells the reader what that section is about."},
+    {"word": "illustration", "meaning": "A picture, drawing or diagram that helps the reader understand the words."},
+    {"word": "label", "meaning": "A word on a drawing with a line pointing to the part it names."}
+  ],
+  "prerequisites": ["g3-w01-l03", "g2-w01-l02"],
+  "checks": [
+    {
+      "id": "g3-w01-l04-c1",
+      "prompt": "Write these facts on cards: 'Many owls hunt at night.' 'Many owls live in trees.' 'Owls eat mice.' 'Some owls live in barns.' 'Owls swallow small animals whole.' 'Some owls nest in holes in the ground.' Say: 'Sort these into groups, give each group a heading, then write an introduction for a piece about owls.'",
+      "lookFor": "Two groups, food or hunting (hunting at night, eating mice, swallow whole) and homes (trees, barns, holes in the ground), each with a fitting heading, and an introduction that names the topic and tells what the reader will learn.",
+      "ifNotYet": "Ask about one card at a time: 'Is this about what owls eat, or where owls live?' Make two piles first, then name each pile together.",
+      "standards": ["W.3.2.a"],
+      "milestone": "Groups the facts correctly, writes two fitting headings and an introduction that previews the groups."
+    },
+    {
+      "id": "g3-w01-l04-c2",
+      "prompt": "Say: 'Plan an informative piece about something you know well, such as a sport, a pet or a place. Write an introduction, two or three headings with facts under each, and draw one picture with labels that would help your reader.'",
+      "lookFor": "An introduction that names the topic and previews what's coming, two or three headings that each name a group, facts under each heading that belong there, and a labeled drawing that teaches something.",
+      "ifNotYet": "Brainstorm facts onto sticky notes first, then sort the notes into piles on the table before writing any headings.",
+      "standards": ["W.3.2.a"],
+      "milestone": "Plans a piece with an introduction, grouped facts under headings and a labeled picture."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-w01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Introducing a topic and grouping information",
+        "instructions_parent": "Read each item aloud if that helps. Your child circles the answers for 1 to 3 and writes the rest; the plan in 7 has room for a labeled drawing.",
+        "items": [
+          {"type": "choice", "text": "Which is an informative introduction for Mei's report?", "choices": ["(a) \"Frogs are the best!\"", "(b) \"Frogs live on every continent except Antarctica. In this piece, you will learn how frogs grow and what they eat.\""]},
+          {"type": "choice", "text": "Kwame's section has these facts: \"Bats sleep in caves. Some bats sleep in hollow trees.\" Which heading fits?", "choices": ["(a) Where Bats Sleep", "(b) What Bats Eat"]},
+          {"type": "choice", "text": "Which fact does not belong under the heading \"How Plants Get Water\"?", "choices": ["(a) Roots take in water from the soil.", "(b) Water moves up the stem.", "(c) Some flowers are red."]},
+          {"type": "problem", "text": "Rania is writing a guide about the family's new puppy. Sort these facts into two groups and name each group: \"Dogs need a walk every day.\" \"Dogs can hear sounds people can't.\" \"Dogs need fresh water.\" \"A dog's nose is very good at smelling.\"", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "You are writing about the steps of making a sandwich. Would a drawing of each step help? Why?", "answer": "lines", "lines": 2},
+          {"type": "write", "text": "Write an introduction for an informative piece about your town or neighborhood that tells what your reader will learn.", "lines": 3},
+          {"type": "problem", "text": "Plan an informative piece about a topic you know well: an introduction, two or three headings and at least two facts under each. Add one labeled drawing.", "answer": "lines", "lines": 7, "work": 1.8}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read Sea Turtles: Ocean Travelers together before this game. Your child picks strong introductions, sorts facts into groups, matches headings and chooses a helpful picture.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "An informative piece introduces a topic, then puts facts that go together in groups, each with a heading.",
+        "show": {"text": "Introduction. Heading. Facts."}
+      },
+      {
+        "type": "choose",
+        "say": "Which is the best introduction for an informative piece about penguins?",
+        "options": [{"text": "Penguins are so cute."}, {"text": "I went to the zoo on Saturday."}, {"text": "Penguins are birds that cannot fly, but they are amazing swimmers. In this piece, you will learn where penguins live and what they eat."}],
+        "answer": 2,
+        "hints": [
+          "Informative writing teaches. Which one names the topic and tells what you will learn?",
+          "One is an opinion and one is about the writer's day. Which one is about penguins and has true facts?"
+        ],
+        "praise": "Yes! It names the topic, gives an interesting fact and tells the reader what's coming."
+      },
+      {
+        "type": "sort",
+        "say": "Sort the sea turtle facts into two groups: their bodies and what they eat.",
+        "bins": [{"text": "A Body Built for Swimming"}, {"text": "What Sea Turtles Eat"}],
+        "items": [
+          {"text": "Sea turtles have flippers instead of feet.", "bin": 0},
+          {"text": "A hard shell protects a sea turtle's body.", "bin": 0},
+          {"text": "Green sea turtles eat sea grass.", "bin": 1},
+          {"text": "Leatherback sea turtles eat jellyfish.", "bin": 1}
+        ],
+        "hints": [
+          "Is the fact about a part of the turtle, or about food?",
+          "Flippers and a shell are body parts. Sea grass and jellyfish are food."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which heading fits these facts? Penguins dive for fish. They also eat squid and tiny animals called krill.",
+        "options": [{"text": "Where Penguins Live"}, {"text": "What Penguins Eat"}, {"text": "Penguin Chicks"}],
+        "answer": 1,
+        "hints": [
+          "What do fish, squid and krill have in common for a penguin?",
+          "The facts are all about food. Which heading is about food?"
+        ],
+        "praise": "Right. A heading names what every fact in the section is about."
+      },
+      {
+        "type": "choose",
+        "say": "Which fact does not belong in a section called Where Penguins Live?",
+        "options": [{"text": "Many penguins live in cold, icy places far to the south."}, {"text": "Some penguins live on warm, rocky beaches."}, {"text": "Penguins eat fish."}],
+        "answer": 2,
+        "hints": [
+          "Read the heading again. Is each fact about a place?",
+          "Which fact is about food instead of a place?"
+        ],
+        "praise": "Yes! That fact belongs in a food section, so the reader finds it where it fits."
+      },
+      {
+        "type": "choose",
+        "say": "You are writing about the parts of a plant. Which illustration would help your reader most?",
+        "options": [{"text": "A drawing of a plant with the roots, stem, leaves and flower labeled"}, {"text": "A drawing of your best friend"}, {"text": "A drawing of a race car"}],
+        "answer": 0,
+        "hints": [
+          "A helpful picture shows what the words teach. What is the piece about?",
+          "Which drawing shows plant parts and names them with labels?"
+        ],
+        "praise": "Right. A labeled drawing lets the reader see each part the words describe."
+      },
+      {
+        "type": "order",
+        "say": "Put the parts of an informative piece in order.",
+        "items": [
+          {"text": "Introduction: names the topic and what you will learn"},
+          {"text": "Section 1: a heading and facts that go together"},
+          {"text": "Section 2: a new heading and a new group of facts"},
+          {"text": "Conclusion: wraps up the topic"}
+        ],
+        "hints": [
+          "What tells the reader the topic before anything else?",
+          "What comes last, after all the groups of facts?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You introduced topics and grouped facts under headings!",
+        "offscreen": "Tell a grown-up three facts about an animal you know, then say which two facts belong in the same group."
+      }
+    ]
+  }
+}

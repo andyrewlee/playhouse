@@ -1,0 +1,179 @@
+{
+  "id": "g8-m05-l05",
+  "order": 5,
+  "title": "Systems with no solution or infinitely many",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.EE.C.8.b", "8.EE.C.8.a", "MP3"],
+  "objective": "Your child learns that a system of two linear equations can have exactly one solution (lines that cross), no solution (parallel lines) or infinitely many solutions (the same line). They recognize simple cases by inspection, such as 3x + 2y = 5 and 3x + 2y = 6, which can't both be true, compare slopes and y-intercepts, and interpret what happens when solving algebraically ends in a false statement such as 3 = −1 or a true one such as −6 = −6.",
+  "objectiveChild": "I can tell whether a system has one solution, no solution or infinitely many, by looking at it, by graphing or by solving, and explain why.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Graph paper",
+    "A ruler",
+    "Two colored pencils",
+    "Two uncooked spaghetti strands or two straws",
+    "Index cards",
+    "A die",
+    "Paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "parallel lines", "meaning": "Lines in the same plane that never meet. Two lines are parallel when they have the same slope and different y-intercepts."},
+    {"word": "no solution", "meaning": "No ordered pair makes both equations true. The graphs are parallel lines."},
+    {"word": "infinitely many solutions", "meaning": "Every point on the line makes both equations true, because the two equations describe the same line."},
+    {"word": "by inspection", "meaning": "By looking carefully at the equations and reasoning, without working all the steps."},
+    {"word": "equivalent equations", "meaning": "Equations with exactly the same solutions, such as x + y = 4 and 2x + 2y = 8."}
+  ],
+  "prerequisites": ["g8-m05-l03", "g8-m05-l04"],
+  "checks": [
+    {
+      "id": "g8-m05-l05-c1",
+      "prompt": "Say: 'Without solving, how many solutions does the system x + y = 7 and x + y = 9 have? Convince me.'",
+      "lookFor": "No solution. Your child explains that x + y can't be 7 and 9 at the same time, so no pair works. The lines are parallel: both have slope −1, with y-intercepts 7 and 9.",
+      "ifNotYet": "Ask 'Can you find two numbers that add to 7 and also add to 9?' Let your child try a few pairs. Then graph both lines to see they never meet. Practice one inspection system a day for a week.",
+      "standards": ["8.EE.C.8.b", "MP3"],
+      "milestone": "All checks right on one day, each answer explained with the equations or the graph."
+    },
+    {
+      "id": "g8-m05-l05-c2",
+      "prompt": "Say: 'How many solutions does y = −3x + 4 and 6x + 2y = 8 have? How do you know?'",
+      "lookFor": "Infinitely many. Your child rewrites the second equation: 2y = −6x + 8, so y = −3x + 4, which is the same line as the first. Or they substitute: 6x + 2(−3x + 4) = 8 gives 8 = 8, which is always true.",
+      "ifNotYet": "Have your child solve the second equation for y step by step, then compare it with the first. Ask 'Same slope? Same y-intercept?' Practice one 'secretly the same line' system a day for a week.",
+      "standards": ["8.EE.C.8.b"],
+      "milestone": "All checks right on one day, each answer explained with the equations or the graph."
+    },
+    {
+      "id": "g8-m05-l05-c3",
+      "prompt": "Say: 'Solve y = 4x − 1 and 8x − 2y = 5 by substitution. What does your result mean for the graphs?'",
+      "lookFor": "8x − 2(4x − 1) = 5 gives 8x − 8x + 2 = 5, so 2 = 5, which is false. There is no solution: the lines are parallel, both with slope 4 (the second is y = 4x − 2.5).",
+      "ifNotYet": "Work the substitution together and stop at 2 = 5. Ask 'Is there any x that makes 2 equal 5?' Then graph both lines. Practice one system that ends in a false statement a day for a week.",
+      "standards": ["8.EE.C.8.b", "8.EE.C.8.a"],
+      "milestone": "All checks right on one day, each answer explained with the equations or the graph."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m05-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Systems with no solution or infinitely many",
+        "instructions_parent": "For 1 to 5, your child decides by inspection or by comparing slopes and y-intercepts, and explains on the line. For 6 to 8, they solve in the work space and explain the result.",
+        "items": [
+          {"type": "problem", "text": "On the same day at the same cafe, Freya's receipt says 2 juices and 1 bagel cost $7, and Arjun's says 2 juices and 1 bagel cost $9: 2x + y = 7 and 2x + y = 9. How many solutions? What does that tell you?", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "Bo-ra has $25 and saves $10 a week, and her brother has $40 and also saves $10 a week: y = 10x + 25 and y = 10x + 40. Will they ever have the same amount?", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "y = 3x − 1 and 6x − 2y = 2", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "Chidi's note says 1 sandwich and 4 apples cost $6. His sister's note for the same shop says 2 sandwiches and 8 apples cost $12: x + 4y = 6 and 2x + 8y = 12. Can you find the prices? Why or why not?", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "y = x + 1 and y = −x + 1", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "Solve by substitution: y = 2x + 4 and 6x − 3y = 9", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "problem", "text": "Solve by substitution: y = −2x + 3 and 4x + 2y = 6", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "problem", "text": "Climbing gym A charges $6 for shoes plus $3 an hour, and gym B includes shoes but charges $5 an hour: y = 3x + 6 and y = 5x. How many solutions? Find it and say what it means.", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "problem", "text": "Write a second equation to go with y = 5x − 2 so that the system has (a) no solution, (b) infinitely many solutions, (c) exactly one solution.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Teddy says 2x + 3y = 6 and 4x + 6y = 15 has infinitely many solutions because the second equation is the first one doubled. Is Teddy right? Explain.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Not every system has exactly one solution. 3x + 2y = 5 and 3x + 2y = 6 have none, because 3x + 2y can't be two different numbers. Their lines are parallel.", "show": [{"text": "Lines cross: one solution"}, {"text": "Parallel lines: no solution"}, {"text": "Same line: infinitely many"}]},
+      {
+        "type": "sort",
+        "say": "How many solutions does each system have? Sort them.",
+        "bins": [{"text": "Exactly one"}, {"text": "No solution"}, {"text": "Infinitely many"}],
+        "items": [
+          {"text": "y = 2x + 3 and y = −2x + 3", "bin": 0},
+          {"text": "y = 5x and y = −5x", "bin": 0},
+          {"text": "y = 2x + 3 and y = 2x − 1", "bin": 1},
+          {"text": "x + y = 4 and 2x + 2y = 10", "bin": 1},
+          {"text": "x + y = 4 and 2x + 2y = 8", "bin": 2},
+          {"text": "y = −x + 6 and 3x + 3y = 18", "bin": 2}
+        ],
+        "hints": [
+          "Compare the slopes first. Different slopes mean the lines cross once.",
+          "Same slope: are the y-intercepts the same too? Write each equation as y = mx + b, or divide through by 2 or 3."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solving a system by substitution, you reach 3 = −1. What does that tell you?",
+        "options": [
+          {"text": "The solution is (3, −1)."},
+          {"text": "There are infinitely many solutions."},
+          {"text": "No solution. The lines are parallel."},
+          {"text": "x = 3"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Is 3 = −1 ever true? Does it depend on x?",
+          "If no value of x can make it true, can any point be on both lines?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solving a system, you reach −6 = −6. What does that tell you?",
+        "options": [
+          {"text": "No solution. The lines are parallel."},
+          {"text": "Infinitely many solutions. Both equations are the same line."},
+          {"text": "The solution is (−6, −6)."},
+          {"text": "x = 0"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Is −6 = −6 true? Does it depend on what x is?",
+          "If every x makes it true, how many points are on both lines?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which system has no solution?",
+        "options": [
+          {"text": "y = 4x + 1 and y = 4x − 2"},
+          {"text": "y = 4x + 1 and y = −4x + 1"},
+          {"text": "y = 4x + 1 and 8x − 2y = −2"},
+          {"text": "y = x + 1 and y = 4x + 1"}
+        ],
+        "answer": 0,
+        "hints": [
+          "No solution means parallel: the same slope but different y-intercepts.",
+          "Rewrite 8x − 2y = −2 as y = mx + b before you compare it."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which system has infinitely many solutions?",
+        "options": [
+          {"text": "x − 2y = 3 and 3x − 6y = 9"},
+          {"text": "x − 2y = 3 and 3x − 6y = 6"},
+          {"text": "x − 2y = 3 and x + 2y = 3"},
+          {"text": "x − 2y = 3 and 2x − y = 3"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Infinitely many means the second equation is the first one in disguise.",
+          "Multiply every term of x − 2y = 3 by 3. Which choice matches exactly?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy says y = 3x + 2 and 6x − 2y = −4 have no solution because the slopes are the same. What would you tell Teddy?",
+        "options": [
+          {"text": "The y-intercepts match too: 6x − 2y = −4 is y = 3x + 2. It is the same line, so there are infinitely many solutions."},
+          {"text": "Teddy is right. Same slope always means no solution."},
+          {"text": "The lines cross only at (0, 2)."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Same slope means parallel or the same line. What else do you need to compare?",
+          "Solve 6x − 2y = −4 for y. What is its y-intercept?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You told one solution, no solution and infinitely many apart, by inspection, by graphing and by solving.",
+        "offscreen": "Lay two straws on a table to show each kind of system: crossing, parallel and on top of each other. Make up an equation pair for each."
+      }
+    ]
+  }
+}

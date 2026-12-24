@@ -1,0 +1,158 @@
+{
+  "id": "g3-m04-l07",
+  "order": 7,
+  "title": "Why 4 times a number is always even",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.OA.D.9", "MP3", "MP7"],
+  "objective": "Your child explains why some patterns must always be true: 2 times or 4 times any number is even, any product with an even factor is even, and odd times odd is odd. They prove a pattern with pairs of counters and the break apart idea (4 × 7 is 2 × 7 and 2 × 7 again), use a single example to show a claim is false, and use even and odd to catch mistakes.",
+  "objectiveChild": "I can explain why a pattern is always true, like why 4 times a number is always even.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "50 dried beans",
+    "The multiplication table from lesson 6",
+    "Colored pencils or crayons",
+    "Index cards",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "always", "meaning": "True every single time, for every number, not just the ones you tried."},
+    {"word": "prove", "meaning": "Show with a reason why something must be true."},
+    {"word": "counterexample", "meaning": "One example that shows a claim is not always true."}
+  ],
+  "prerequisites": ["g3-m04-l06", "g3-m04-l05"],
+  "checks": [
+    {
+      "id": "g3-m04-l07-c1",
+      "prompt": "Say: 'Why is 4 times any number always even? Show me with 4 × 7.'",
+      "lookFor": "A reason such as: 4 × 7 is 2 × 7 and 2 × 7 again, two equal halves, so the counters pair up with none left over. Or: 4 groups can be put together two by two, so every counter has a partner. 4 × 7 = 28, even.",
+      "ifNotYet": "Lay out 4 rows of 7 counters. Push row 1 next to row 2 and row 3 next to row 4, and match counters across the rows. Ask 'Is any counter left without a partner?' Try 4 × 3 and 4 × 5 the same way this week.",
+      "standards": ["3.OA.D.9"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g3-m04-l07-c2",
+      "prompt": "Say: 'Without multiplying, is 7 × 5 even or odd? Is 6 × 9 even or odd? How do you know?'",
+      "lookFor": "7 × 5 is odd, because odd times odd is odd. 6 × 9 is even, because 6 is even and any product with an even factor is even.",
+      "ifNotYet": "Build 7 rows of 5 and 6 rows of 9 with counters and pair them up. Color the even products in the multiplication table and look at which rows and columns are all colored. Ask again on a new day.",
+      "standards": ["3.OA.D.9"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m04-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Why 4 times a number is always even",
+        "instructions_parent": "For 1 to 4, your child circles even or odd without multiplying and tells you how they know. For 5 to 9 they write an explanation or a counterexample on the lines.",
+        "items": [
+          {"type": "choice", "text": "4 × 9", "choices": ["even", "odd"]},
+          {"type": "choice", "text": "5 × 7", "choices": ["even", "odd"]},
+          {"type": "choice", "text": "6 × 3", "choices": ["even", "odd"]},
+          {"type": "choice", "text": "9 × 9", "choices": ["even", "odd"]},
+          {"type": "problem", "text": "Explain why 4 times any number is even.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Ayaan has 2 bags with the same number of marbles in each bag. Explain why his total is always even, whatever that number is.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Thandiwe says 7 × 8 = 54. Can even and odd catch the mistake? What is 7 × 8?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Rustam says, \"Every product in the 5s row ends in 5.\" Find a counterexample.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "4 + 5 + 6 is 15, which is 3 × 5. 7 + 8 + 9 is 24, which is 3 × 8. Is the sum of three numbers in a row always 3 times the middle number? Explain.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "4 times a number is always even. 4 groups make 2 equal halves, so every counter has a partner.",
+        "show": {"text": "4 × 7 = 2 × 7 + 2 × 7"}
+      },
+      {
+        "type": "choose",
+        "say": "Is 4 × 7 even or odd?",
+        "options": [{"text": "Odd"}, {"text": "Even"}],
+        "answer": 1,
+        "hints": [
+          "4 × 7 is 2 × 7 and 2 × 7 again. Two equal halves: can they pair up?",
+          "4 × 7 is 28. Is 28 even?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why is 4 times a number always even?",
+        "options": [{"text": "Because 4 is a small number."}, {"text": "Because 7 is odd."}, {"text": "4 groups split into 2 equal halves, so everything pairs up."}],
+        "answer": 2,
+        "hints": [
+          "Picture 4 rows of counters. Can you match row 1 with row 2 and row 3 with row 4?",
+          "If every counter has a partner, the number is even. Which reason talks about partners or halves?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Even or odd? Sort the products.",
+        "bins": [{"text": "Even"}, {"text": "Odd"}],
+        "items": [
+          {"text": "6 × 3", "bin": 0},
+          {"text": "3 × 5", "bin": 1},
+          {"text": "2 × 9", "bin": 0},
+          {"text": "7 × 9", "bin": 1},
+          {"text": "5 × 8", "bin": 0},
+          {"text": "9 × 1", "bin": 1}
+        ],
+        "hints": [
+          "Look at the two numbers you multiply. Is either one even?",
+          "If one number is even, the product is even. If both are odd, the product is odd."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Odd times odd. What kind of number do you get?",
+        "options": [{"text": "Always odd"}, {"text": "Always even"}],
+        "answer": 0,
+        "hints": [
+          "Try 3 × 5 and 7 × 9. Are the products even or odd?",
+          "3 × 5 is 15 and 7 × 9 is 63. Are those even?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy says 6 × 5 is 35. Use even and odd to catch the mistake.",
+        "options": [{"text": "6 × 5 must be odd, so 35 fits."}, {"text": "6 is even, so 6 × 5 must be even, and 35 is odd."}],
+        "answer": 1,
+        "hints": [
+          "Is 6 even or odd? What does that tell you about 6 × 5?",
+          "A product with an even number in it is even. Is 35 even?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "8 times 7 must be even. Work it out: what is 8 times 7?",
+        "a": 8,
+        "b": 7,
+        "op": "×",
+        "options": [56, 54, 63],
+        "answer": 56,
+        "hints": [
+          "Double 4 × 7. What is 4 × 7?",
+          "4 × 7 is 28. What is 28 and 28?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which product is odd?",
+        "options": [{"text": "3 × 7"}, {"text": "4 × 7"}, {"text": "2 × 7"}],
+        "answer": 0,
+        "hints": [
+          "A product is odd only when both numbers are odd.",
+          "Look at 3, 4 and 2. Which one is odd?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You explained why patterns are always true and used them to catch mistakes.",
+        "offscreen": "Make a claim like 'every number in the 5s row ends in 5.' Ask a grown-up to find one example that proves it false, or show why it is always true."
+      }
+    ]
+  }
+}

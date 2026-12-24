@@ -1,0 +1,148 @@
+{
+  "id": "g1-m05-l03",
+  "order": 3,
+  "title": "Measure with units end to end",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["1.MD.A.2", "MP6"],
+  "objective": "Your child measures how long something is by laying copies of a shorter object, such as paper clips or blocks, end to end with no gaps and no overlaps, and counts them. They say the length as a number of units (the book is 9 paper clips long) and know every unit has to be the same size.",
+  "objectiveChild": "I can measure how long something is with paper clips laid end to end.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "About 30 paper clips of the same size",
+    "About 20 LEGO bricks or small blocks of the same size",
+    "A few bigger paper clips",
+    "A toy about the length of a book, such as a toy dinosaur",
+    "Things to measure: a book, a pencil, a spoon, a shoe, a TV remote",
+    "A die",
+    "Sticky notes",
+    "A strip of cardboard from a cereal box",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "measure", "meaning": "Find out how long something is with a number."},
+    {"word": "unit", "meaning": "The thing you lay down over and over to measure, like one paper clip."},
+    {"word": "end to end", "meaning": "Each one starts right where the last one stops."},
+    {"word": "gap", "meaning": "An empty space between two things."},
+    {"word": "overlap", "meaning": "When one thing lies on top of another."}
+  ],
+  "prerequisites": ["g1-m05-l02"],
+  "checks": [
+    {
+      "id": "g1-m05-l03-c1",
+      "prompt": "Hand your child a pencil and a pile of same-size paper clips. Say: 'How many paper clips long is this pencil? Show me.'",
+      "lookFor": "Your child lines up the first clip with the end of the pencil, lays clips end to end with no gaps or overlaps to the other end, counts them and says 'The pencil is __ paper clips long.'",
+      "ifNotYet": "Play Clip Trains (in this lesson's hands-on activities) for a few days, saying 'start at the end, touch, touch, touch' as each clip goes down.",
+      "standards": ["1.MD.A.2"],
+      "milestone": "Both checks right on one day, with no gaps or overlaps."
+    },
+    {
+      "id": "g1-m05-l03-c2",
+      "prompt": "Lay paper clips along a book with big gaps between them. Say: 'I measured this book. It is 5 clips long. Did I measure it the right way? Fix it.'",
+      "lookFor": "Your child says there are gaps, pushes the clips together end to end, adds clips to reach the end, and gives the new count.",
+      "ifNotYet": "Do the Fix My Measuring step from Day 1 with a gap one day and an overlap the next, for a week. Then try again.",
+      "standards": ["1.MD.A.2"],
+      "milestone": "Both checks right on one day, with no gaps or overlaps."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-m05-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Measure with units end to end",
+        "instructions_parent": "Have a pencil, a spoon, a book, a crayon, same-size paper clips and same-size bricks on hand. Your child measures 1 to 5 and writes the number in the box; help them write the sentences for 5, 6 and 9. Read 6 to 9 aloud.",
+        "items": [
+          {"type": "problem", "text": "How many paper clips long is a pencil?", "answer": "box"},
+          {"type": "problem", "text": "How many paper clips long is a spoon?", "answer": "box"},
+          {"type": "problem", "text": "How many bricks long is a book?", "answer": "box"},
+          {"type": "problem", "text": "How many bricks long is your foot?", "answer": "box"},
+          {"type": "problem", "text": "Measure a crayon with clips. Then measure it with bricks. Which number is bigger? Why?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Femi measured a library book and left gaps between the clips. What should Femi do?", "answer": "lines", "lines": 2},
+          {"type": "choice", "text": "Lucía's sneaker is 9 clips long. Her sock is 7 clips long. Which is longer?", "choices": ["the sneaker", "the sock"]},
+          {"type": "choice", "text": "A hair ribbon is 5 bricks long. A shoelace is 8 bricks long. Which is shorter?", "choices": ["the hair ribbon", "the shoelace"]},
+          {"type": "problem", "text": "Femi measured a toy box with 3 big blocks and 2 little blocks and said \"5 blocks long\". Is that fair? Why or why not?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "To measure, lay units end to end. No gaps and no overlaps.", "show": {"text": "no gaps, no overlaps"}},
+      {
+        "type": "count",
+        "say": "The crayon is as long as this line of blocks laid end to end. How many blocks long is the crayon?",
+        "picture": "block",
+        "count": 6,
+        "arrangement": "line",
+        "options": [5, 6, 7],
+        "answer": 6,
+        "hints": [
+          "Touch each block once as you count. Start at the first block.",
+          "Count again slowly and stop at the last block. What number did you say last?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which way of measuring is right?",
+        "options": [{"text": "Clips with gaps between them"}, {"text": "Clips end to end, touching"}, {"text": "Clips lying on top of each other"}],
+        "answer": 1,
+        "hints": [
+          "Should there be empty spaces between the clips?",
+          "Should clips lie on top of each other? Find the one with no spaces and no clips on top."
+        ],
+        "praise": "End to end, touching, with no gaps and no overlaps."
+      },
+      {
+        "type": "count",
+        "say": "The spoon is as long as these cubes laid end to end. How many cubes long is the spoon?",
+        "picture": "cube",
+        "count": 8,
+        "arrangement": "line",
+        "options": [7, 8, 9],
+        "answer": 8,
+        "hints": [
+          "Touch each cube once as you count it.",
+          "Count again from the first cube and stop at the last one. What number did you land on?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Leo left gaps between his paper clips when he measured a book. What should Leo do?",
+        "options": [{"text": "Push the clips together"}, {"text": "Make the gaps bigger"}, {"text": "Count faster"}],
+        "answer": 0,
+        "hints": [
+          "Is a gap part of the book's length that a clip should cover?",
+          "Each clip should start right where the last one stops. Which choice does that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Rosa measured her desk with big blocks and little blocks mixed together. Is that a fair way to measure?",
+        "options": [{"text": "Yes, any blocks work"}, {"text": "No, the units should all be the same size"}],
+        "answer": 1,
+        "hints": [
+          "If one block is big and one is little, does each one count for the same length?",
+          "Fair measuring uses copies of the same thing. Which answer says that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The shoe is 9 paper clips long. The sock is 7 paper clips long. Which one is longer?",
+        "options": [{"text": "The shoe"}, {"text": "The sock"}],
+        "answer": 0,
+        "hints": [
+          "Which number is bigger, 9 or 7?",
+          "More clips of the same size means it goes farther. Which one took more clips?"
+        ],
+        "praise": "More clips of the same size means longer."
+      },
+      {
+        "type": "done",
+        "say": "You measured with units end to end.",
+        "offscreen": "Measure your shoe with paper clips. Then measure a grown-up's shoe. Whose is more clips long?"
+      }
+    ]
+  }
+}

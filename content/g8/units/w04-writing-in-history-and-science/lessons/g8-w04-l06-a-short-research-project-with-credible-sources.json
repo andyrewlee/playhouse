@@ -1,0 +1,180 @@
+{
+  "id": "g8-w04-l06",
+  "order": 6,
+  "title": "A short research project with credible sources",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["WHST.6-8.7", "WHST.6-8.8"],
+  "objective": "Your child conducts a short research project to answer a history and science question, how families kept food cold before electric refrigerators, and then a question of their own, drawing on several sources and generating additional related, focused questions that open several avenues of exploration. They gather relevant information from print and digital sources with effective search terms, assess each source's credibility and accuracy, quote or paraphrase the data and conclusions of others without plagiarism, and cite every source in MLA format.",
+  "objectiveChild": "I can answer a research question from several sources, judge which sources to trust, quote and paraphrase with citations, and grow new focused questions to explore next.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The four sources about keeping food cold in this lesson, copied or printed",
+    "12 index cards for note cards",
+    "12 index cards for the source game",
+    "A sheet of paper for a source chart",
+    "A card with the MLA pattern for a web page and a book",
+    "A sheet of paper for a question tree",
+    "Markers",
+    "A pencil",
+    "A timer",
+    "A computer or tablet for searches you do together, or a library visit"
+  ],
+  "vocabulary": [
+    {"word": "research question", "meaning": "A question small enough to answer from a few good sources."},
+    {"word": "search terms", "meaning": "The words you type into a search engine or library catalog; names of real things and dates get precise results."},
+    {"word": "credibility", "meaning": "How much you can trust a source, based on who made it, what they know, when and why."},
+    {"word": "accuracy", "meaning": "Whether a source's facts are right, which you check by comparing it with other trusted sources."},
+    {"word": "paraphrase", "meaning": "Someone else's idea in your own words and your own sentence shape, with credit."},
+    {"word": "plagiarism", "meaning": "Using someone else's words, data or ideas without giving them credit."},
+    {"word": "citation", "meaning": "The credit for a source: the author's name in the text, and a full entry in the Works Cited list."},
+    {"word": "icebox", "meaning": "A wooden cabinet lined with metal that kept food cold with a block of ice, used before electric refrigerators."}
+  ],
+  "prerequisites": ["g8-w04-l05", "g8-w03-l01", "g8-w03-l02"],
+  "checks": [
+    {
+      "id": "g8-w04-l06-c1",
+      "prompt": "Say: 'Write a short answer to our research question that uses at least two sources, with a citation for each fact. Then show me your question tree: three branches, a focused question on each, and the one you would research next.'",
+      "lookFor": "An answer that combines facts from at least two credible sources (cutting ice in winter, icehouses packed with sawdust, the iceman and the icebox, refrigerators common by the 1930s and 1940s), each credited; and at least three branches (such as science, technology, people, places), each with a related question small enough for a few sources, and a next avenue chosen with a reason.",
+      "ifNotYet": "Write one sentence from Source A and one from Source B together, each with its author's name. For the tree, offer the branch names and ask 'What would you wonder about here, after what you learned?'",
+      "standards": ["WHST.6-8.7"],
+      "milestone": "Conducts a short research project to answer a question, drawing on several sources and generating additional related, focused questions."
+    },
+    {
+      "id": "g8-w04-l06-c2",
+      "prompt": "Say: 'Give me a precise search for this question. Rank the four sources by credibility with a reason for each, and show me one claim that is not accurate and which sources prove it. Then write one quotation, one paraphrased conclusion and the Works Cited list.'",
+      "lookFor": "Precise search terms (such as icebox ice harvesting 1800s); A and B ranked above C and D with reasons; Source C's 'only kings had it' or 'before 1950, nobody' shown wrong by A and B; a quotation in quotation marks with the author's name; a paraphrased conclusion in new words and shape, credited; and two MLA entries in alphabetical order: Calloway, Ruth. \"Harvesting Winter.\" Lakeview Historical Society Museum, 2023. Ortiz, Daniel. Cold Comfort: Food and Ice Before Refrigerators. Brightwater Press, 2018.",
+      "ifNotYet": "Judge one source at a time with two questions: 'Who made it?' and 'Does it match Source A?' For the paraphrase, turn the source over, say the idea aloud, then write it. Fill the MLA card one blank at a time.",
+      "standards": ["WHST.6-8.8"],
+      "milestone": "Gathers information with effective search terms, assesses credibility and accuracy, quotes or paraphrases data and conclusions without plagiarism, and cites in a standard format."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-w04-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "A short research project with credible sources",
+        "instructions_parent": "Keep the four sources on the table. Your child writes each answer on the page. Item 8 starts your child's own project: sit beside them for any online search, or go to the library together.",
+        "items": [
+          {"type": "problem", "text": "Put these searches in order from least to most precise:\n(a) icehouse sawdust insulation\n(b) ice\n(c) how ice was stored long ago", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Give two reasons Source B is credible and one question you would still ask about it.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Source C says \"only kings had\" ice. Which sources show this is inaccurate, and how?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Which is data and which is a conclusion?\n(a) ______________ \"In 1833 one of his ships carried ice all the way to Calcutta.\"\n(b) ______________ \"Cold storage changed the American diet long before electricity reached the kitchen.\"", "answer": "none"},
+          {"type": "problem", "text": "Marisol copied this sentence from Source B into a report with no quotation marks and no credit: \"Sawdust worked so well because it traps air, and still air is a poor conductor of heat.\" Fix it.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Write the MLA entry for a book called Ice on the River by Grace Kim, published by Northfield Press in 2020.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Yusuf's great-grandmother grew up on a farm with a root cellar. Add two related, focused questions to Yusuf's research question: \"How did people preserve food before canning was invented?\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Start your own short research project. Write your question, three sets of search terms, at least three sources in a source chart, two note cards with citations, a Works Cited list, and a question tree with at least three branches.", "answer": "lines", "lines": 6, "visual": [{"kind": "card", "title": "MLA Works Cited pattern", "text": "Web page: Last name, First name. \"Title of Page.\" Website, Year.\nBook: Last name, First name. Title of Book. Publisher, Year.\nIn the text: (Last name) after the borrowed fact or idea."}, {"kind": "table", "rows": [["Source", "Who made it?", "When?", "Why?", "Facts match?", "Trust 1 to 5"], ["", "", "", "", "", ""], ["", "", "", "", "", ""], ["", "", "", "", "", ""]], "size": 15, "min_cell": 1.0}]}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read the four sources about keeping food cold together before this game. Your child picks the most precise search, sorts details into reasons to trust and warning signs, catches an inaccurate claim, picks a true paraphrase with credit, picks a correct MLA entry and picks a focused follow-up question.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Research means searching well, judging every source, giving credit for words, data and ideas, and ending with new questions worth exploring.",
+        "show": {"text": "Search. Judge. Credit. Answer. Ask again."}
+      },
+      {
+        "type": "choose",
+        "say": "Which search will most likely find how families kept food cold in the 1800s?",
+        "options": [
+          {"text": "old fridge"},
+          {"text": "cold"},
+          {"text": "icebox ice harvesting 1800s"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Precise searches use the names of real things and a time period.",
+          "Old fridge might bring up used refrigerators for sale, and cold is far too broad. Which one names the thing and the time?"
+        ],
+        "praise": "Yes. Icebox, ice harvesting and 1800s point straight at what you need."
+      },
+      {
+        "type": "sort",
+        "say": "Reason to trust a source, or a warning sign?",
+        "bins": [{"text": "Reason to trust"}, {"text": "Warning sign"}],
+        "items": [
+          {"text": "Written by a named museum curator", "bin": 0},
+          {"text": "The page is selling coolers", "bin": 1},
+          {"text": "Its facts match a historian's book", "bin": 0},
+          {"text": "My great grandpa said so, in a comment", "bin": 1},
+          {"text": "Published in 2018 by a press", "bin": 0},
+          {"text": "Capital letters and no author or date", "bin": 1}
+        ],
+        "hints": [
+          "Ask who made it, what they know, when, why, and whether the facts match other sources.",
+          "Named experts, dates and matching facts are reasons to trust. Selling, hearsay, shouting and no author are warning signs."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Source C says nobody could keep food cold before 1950. What do Sources A and B show?",
+        "options": [
+          {"text": "Source C is right, because it is very sure."},
+          {"text": "Source C is wrong: A and B describe families keeping food in iceboxes in the 1800s, and B says refrigerators became common in the 1930s and 1940s."},
+          {"text": "We can't tell who is right."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Accuracy is about whether facts match other credible sources, not how sure a source sounds.",
+          "What do A and B say families used in the 1800s? When does B say refrigerators became common?"
+        ],
+        "praise": "Right. Two credible sources agree with each other and not with Source C."
+      },
+      {
+        "type": "choose",
+        "say": "Source B says: Sawdust worked so well because it traps air, and still air is a poor conductor of heat. Which is a true paraphrase with credit?",
+        "options": [
+          {"text": "Because sawdust holds pockets of still air, which slows the flow of heat, it kept stored ice frozen (Ortiz)."},
+          {"text": "Sawdust worked so well because it holds air, and still air is a bad conductor of heat."},
+          {"text": "Sawdust worked so well because it traps air, and still air is a poor conductor of heat (Ortiz)."}
+        ],
+        "answer": 0,
+        "hints": [
+          "A paraphrase changes the words and the sentence shape, and it still gives credit.",
+          "One choice swaps two words with no credit. One copies the sentence without quotation marks. Which one is new words, a new shape and a citation?"
+        ],
+        "praise": "Yes. New words, a new shape, the same idea, and Ortiz gets the credit."
+      },
+      {
+        "type": "choose",
+        "say": "Which Works Cited entry for Source A follows MLA format?",
+        "options": [
+          {"text": "Harvesting Winter, a museum page by Ruth Calloway."},
+          {"text": "Calloway, Ruth. \"Harvesting Winter.\" Lakeview Historical Society Museum, 2023."},
+          {"text": "Ruth Calloway, 2023, Lakeview, Harvesting Winter."}
+        ],
+        "answer": 1,
+        "hints": [
+          "MLA starts with the last name, then the first name, then the title in quotation marks.",
+          "After the title come the website and the year. Which choice follows Last, First. \"Title.\" Website, Year?"
+        ],
+        "praise": "Exactly. Last name first, the page title in quotation marks, then the website and the year."
+      },
+      {
+        "type": "choose",
+        "say": "Which follow-up question is related, focused and could be answered in a few sources?",
+        "options": [
+          {"text": "Why does sawdust slow the melting of ice?"},
+          {"text": "Everything about the history of food"},
+          {"text": "Is ice cool?"}
+        ],
+        "answer": 0,
+        "hints": [
+          "A good follow-up grows out of what you learned and is small enough for a short project.",
+          "One is far too big, and one isn't a research question. Which one opens a science avenue you could answer?"
+        ],
+        "praise": "Yes. It grows out of your sources and opens a science branch you can really answer."
+      },
+      {
+        "type": "done",
+        "say": "You researched like a historian and a scientist: precise searches, trusted sources, credit for every idea and new questions to chase!",
+        "offscreen": "Pick one question from your question tree. With a grown-up, find one book or website that might answer it, and write down who made it."
+      }
+    ]
+  }
+}

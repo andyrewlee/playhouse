@@ -1,0 +1,229 @@
+{
+  "id": "k3-r05-l04",
+  "order": 4,
+  "title": "Write an all-about book",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 19,
+  "standards": ["W.K.2", "L.K.2.c"],
+  "objective": "Your child turns the bird research into a short all-about book: a cover with a title that names the topic ('All About Birds by ...'), and three fact pages, each with a drawing and a sentence. They write the sentences themselves using a sentence starter ('Birds have...', 'Birds can...', 'Birds eat...'), the sight words they know, and a letter for each consonant and short-vowel sound they hear in the key word (invented spelling such as 'wrms' for worms is expected and celebrated).",
+  "objectiveChild": "I can write an all-about book with a picture and words on every page.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Informative writing frame (all-about book pages), 4 pages",
+    "The bird research organizers from lessons 2 and 3",
+    "Sound boxes mat",
+    "20 counters or pennies",
+    "Alphabet and sound chart",
+    "An index card with the word Birds written on it",
+    "4 sticky notes for the hook pages",
+    "Paper for the word cards",
+    "An index card and tape for the library card",
+    "A stapler",
+    "Crayons and a pencil",
+    "Optional: About Birds by Cathryn Sill or Bugs Are Insects by Anne Rockwell (library)"
+  ],
+  "manipulatives": [
+    "k3-pr-writing-frames",
+    "k3-pr-sound-boxes",
+    "k3-pr-alphabet-chart",
+    "k3-pr-research-organizer"
+  ],
+  "vocabulary": [
+    {"word": "all-about book", "meaning": "A book that tells true facts about one topic."},
+    {"word": "title", "meaning": "The name of a book. It goes on the cover."},
+    {"word": "author", "meaning": "The person who writes the words."},
+    {"word": "stretch a word", "meaning": "Say it slowly so you can hear every sound."}
+  ],
+  "checks": [
+    {
+      "id": "k3-r05-l04-c1",
+      "prompt": "Hold up your child's book. 'What is your book all about? How can I tell from the cover?'",
+      "lookFor": "Birds; the title says All About Birds.",
+      "ifNotYet": "That's fine for now. Keep doing a little sound-box spelling daily in the foundations lessons (F06 and F07 practice the same skill), and let your child write one sentence about something they like each day, with you stretching words alongside them.",
+      "standards": ["W.K.2", "L.K.2.c"],
+      "milestone": "3 of 4 correct, and the book has a cover plus 3 fact pages with pictures and words."
+    },
+    {
+      "id": "k3-r05-l04-c2",
+      "prompt": "Open to a page. 'Read me this page. Does your picture match?'",
+      "lookFor": "Reads or tells the fact and points to the matching picture.",
+      "ifNotYet": "That's fine for now. Keep doing a little sound-box spelling daily in the foundations lessons (F06 and F07 practice the same skill), and let your child write one sentence about something they like each day, with you stretching words alongside them.",
+      "standards": ["W.K.2", "L.K.2.c"],
+      "milestone": "3 of 4 correct, and the book has a cover plus 3 fact pages with pictures and words."
+    },
+    {
+      "id": "k3-r05-l04-c3",
+      "prompt": "'Write the word bug.' (say it slowly once if needed)",
+      "lookFor": "b-u-g, or at least b and g.",
+      "ifNotYet": "That's fine for now. Keep doing a little sound-box spelling daily in the foundations lessons (F06 and F07 practice the same skill), and let your child write one sentence about something they like each day, with you stretching words alongside them.",
+      "standards": ["W.K.2", "L.K.2.c"],
+      "milestone": "3 of 4 correct, and the book has a cover plus 3 fact pages with pictures and words."
+    },
+    {
+      "id": "k3-r05-l04-c4",
+      "prompt": "'Write the word worm.'",
+      "lookFor": "At least w and m (for example wm, wrm, werm). Any sound-based spelling is a pass.",
+      "ifNotYet": "That's fine for now. Keep doing a little sound-box spelling daily in the foundations lessons (F06 and F07 practice the same skill), and let your child write one sentence about something they like each day, with you stretching words alongside them.",
+      "standards": ["W.K.2", "L.K.2.c"],
+      "milestone": "3 of 4 correct, and the book has a cover plus 3 fact pages with pictures and words."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r05-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Writer's Warm-Up: Stretch and Write",
+        "instructions_parent": "Read each item to your child. For the sound boxes, say the picture word slowly together, then they write one letter in each box. For the sentence, they read it themselves (all words are ones they have learned) and draw it. The last box is a practice page for their book: they draw and write 'Birds have...' or 'Birds can...' and finish it by sounds.",
+        "items": [
+          {
+            "type": "trace-write",
+            "glyphs": ["B", "B", "b", "b"],
+            "prompt": "Birds starts with B. Trace, then write."
+          },
+          {"type": "word-boxes", "picture": "bug", "boxes": 3},
+          {"type": "word-boxes", "picture": "nut", "boxes": 3},
+          {"type": "word-boxes", "picture": "log", "boxes": 3},
+          {
+            "type": "read-sentence",
+            "sentence": "I see a bug.",
+            "prompt": "Read it. Draw a bird looking at the bug."
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Birds have ____. or Birds can ____. Draw it and write it.",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-writing-frames", "k3-pr-sound-boxes", "k3-pr-alphabet-chart"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Listen to the first sound. Which picture starts the same way? bird Which starts like bird?",
+        "options": [{"picture": "ball"}, {"picture": "cat"}, {"picture": "sun"}],
+        "answer": 0,
+        "hints": [
+          "Say both words slowly. Do they start with the same sound?",
+          "Does it start with the same sound as the word you heard?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "nest Which starts like nest?",
+        "options": [{"picture": "fish"}, {"picture": "net"}, {"picture": "pig"}],
+        "answer": 1,
+        "hints": [
+          "Say both words slowly. Do they start with the same sound?",
+          "Does it start with the same sound as the word you heard?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "feather Which starts like feather?",
+        "options": [{"picture": "fan"}, {"picture": "dog"}, {"picture": "hat"}],
+        "answer": 0,
+        "hints": [
+          "Say both words slowly. Do they start with the same sound?",
+          "Does it start with the same sound as the word you heard?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "worm Which starts like worm?",
+        "options": [{"picture": "cup"}, {"picture": "bus"}, {"picture": "web"}],
+        "answer": 2,
+        "hints": [
+          "Say both words slowly. Do they start with the same sound?",
+          "Does it start with the same sound as the word you heard?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "seed Which starts like seed?",
+        "options": [{"picture": "sun"}, {"picture": "map"}, {"picture": "top"}],
+        "answer": 0,
+        "hints": [
+          "Say both words slowly. Do they start with the same sound?",
+          "Does it start with the same sound as the word you heard?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Birds eat these! Build the word, one letter for each sound. Make the word bug.",
+        "word": "bug",
+        "letters": ["b", "u", "g", "a", "t"],
+        "hints": ["Say the word slowly. What is the first sound?", "What sound comes at the end?"]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word nut.",
+        "word": "nut",
+        "letters": ["n", "u", "t", "o", "m"],
+        "hints": ["Say the word slowly. What is the first sound?", "What sound comes at the end?"]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word log.",
+        "word": "log",
+        "letters": ["l", "o", "g", "i", "s"],
+        "hints": ["Say the word slowly. What is the first sound?", "What sound comes at the end?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which picture matches the words on the page? Birds make nests.",
+        "options": [{"picture": "nest"}, {"picture": "cake"}, {"picture": "bus"}],
+        "answer": 0,
+        "hints": ["Listen to the words again. What do they say?", "Which picture shows that?"]
+      },
+      {
+        "type": "choose",
+        "say": "Birds eat worms.",
+        "options": [{"picture": "shoe"}, {"picture": "worm"}, {"picture": "car"}],
+        "answer": 1,
+        "hints": ["Listen to the words again. What do they say?", "Which picture shows that?"]
+      },
+      {
+        "type": "choose",
+        "say": "Birds have feathers.",
+        "options": [{"picture": "rock"}, {"picture": "ball"}, {"picture": "feather"}],
+        "answer": 2,
+        "hints": ["Listen to the words again. What do they say?", "Which picture shows that?"]
+      },
+      {
+        "type": "choose",
+        "say": "Baby birds hatch from eggs.",
+        "options": [{"picture": "egg"}, {"picture": "apple"}, {"picture": "hat"}],
+        "answer": 0,
+        "hints": ["Listen to the words again. What do they say?", "Which picture shows that?"]
+      },
+      {
+        "type": "trace",
+        "say": "Trace the letters and words for your bird book. Trace B.",
+        "glyph": "B",
+        "case": "upper"
+      },
+      {
+        "type": "trace",
+        "say": "Now write have, one letter at a time. Trace h.",
+        "glyph": "h",
+        "case": "lower"
+      },
+      {"type": "trace", "say": "Trace a.", "glyph": "a", "case": "lower"},
+      {"type": "trace", "say": "Trace v.", "glyph": "v", "case": "lower"},
+      {"type": "trace", "say": "Trace e. You wrote have!", "glyph": "e", "case": "lower"},
+      {"type": "trace", "say": "Now write can. Trace c.", "glyph": "c", "case": "lower"},
+      {"type": "trace", "say": "Trace a.", "glyph": "a", "case": "lower"},
+      {"type": "trace", "say": "Trace n. You wrote can!", "glyph": "n", "case": "lower"},
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Snail talk: Take turns saying bird words 'slow like a snail' (wwwwooorrrmmm) while sliding a hand slowly down your arm, then fast like a rabbit (worm!). Your child counts the sounds they hear on their fingers."
+      }
+    ]
+  }
+}

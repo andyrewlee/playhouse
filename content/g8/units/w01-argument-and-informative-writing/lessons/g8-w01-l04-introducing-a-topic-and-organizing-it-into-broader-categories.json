@@ -1,0 +1,189 @@
+{
+  "id": "g8-w01-l04",
+  "order": 4,
+  "title": "Introducing a topic and organizing it into broader categories",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.8.2.a"],
+  "objective": "Your child introduces an informative topic clearly with a preview of what is to follow, and organizes the ideas, concepts and information into broader categories with subcategories inside each. Your child adds headings and subheadings, graphics such as tables and labeled diagrams, and multimedia only where they help a reader understand.",
+  "objectiveChild": "I can introduce a topic, preview what's coming, organize my ideas into big categories with smaller parts inside, and add headings, graphics and media that really help.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Twelve things from the kitchen, such as cans, rice, pasta, flour, cereal and crackers",
+    "The model piece Coral Reefs: Living Walls Under the Sea in this lesson, printed in large type",
+    "A large sheet of paper",
+    "Sticky notes",
+    "Index cards",
+    "Two markers",
+    "A phone stopwatch",
+    "Two or three nonfiction books or magazines with graphics",
+    "Lined paper",
+    "A pencil",
+    "A nonfiction book, encyclopedia article or credible web page on your child's informative topic",
+    "A folder for your child's writing"
+  ],
+  "vocabulary": [
+    {"word": "preview", "meaning": "A sentence in the introduction that tells the reader the main parts of the piece, in order."},
+    {"word": "broader category", "meaning": "A big part of a topic that holds several smaller, related ideas, such as Reefs in Danger holding bleaching, ocean chemistry and pollution."},
+    {"word": "subcategory", "meaning": "A smaller idea that fits inside a broader category, often marked with a subheading."},
+    {"word": "subheading", "meaning": "A smaller title inside a section that names one subcategory."},
+    {"word": "graphic", "meaning": "A table, chart, diagram, map or timeline that teaches something words alone teach less well."},
+    {"word": "multimedia", "meaning": "Sound, video, animation or slides that add to a piece of writing, such as a video of a reef before and after bleaching."}
+  ],
+  "prerequisites": ["g8-w01-l01"],
+  "checks": [
+    {
+      "id": "g8-w01-l04-c1",
+      "prompt": "Write these subheadings on cards and mix them up: 'Igneous rock,' 'Sedimentary rock,' 'Metamorphic rock,' 'Weathering,' 'Erosion,' 'Melting and cooling,' 'Building stone,' 'Gravel for roads,' 'Minerals in phones.' Say: 'Group these into three broader categories for a report called Rocks and the Rock Cycle. Name each category, put them in an order that makes sense, and write a one-sentence preview.'",
+      "lookFor": "Three named categories such as Kinds of Rock (igneous, sedimentary, metamorphic), How Rocks Change (weathering, erosion, melting and cooling) and How People Use Rocks (building stone, gravel, minerals in phones), a sensible order your child can explain, and a preview such as 'This report explains the three kinds of rock, how rocks change from one kind to another and how people use them.'",
+      "ifNotYet": "Give the three category names and have your child place the cards, using the test 'One example of [category] is [card].' Then have your child write the preview from the three names.",
+      "standards": ["W.8.2.a"],
+      "milestone": "Organizes information into broader categories with a matching preview."
+    },
+    {
+      "id": "g8-w01-l04-c2",
+      "prompt": "Say: 'A report on the human heart has these parts: The Heart's Four Chambers, How Blood Travels Through the Body, and Keeping the Heart Healthy. For each part, tell me whether a graphic or a piece of multimedia would help, which one, and why.'",
+      "lookFor": "Choices with reasons, such as a labeled diagram for the chambers (it shows where each chamber is), an animation or flowchart of blood moving through the heart, lungs and body (it shows movement and order), and a table or nothing for healthy habits (only if it teaches something the words don't). Your child explains that a graphic must teach, not just decorate.",
+      "ifNotYet": "For each part, ask 'Is this hard to picture from words? Does it show movement, parts or numbers to compare?' Match parts to a diagram, movement to an animation and comparisons to a table.",
+      "standards": ["W.8.2.a"],
+      "milestone": "Chooses formatting, graphics and media that help and explains why."
+    },
+    {
+      "id": "g8-w01-l04-c3",
+      "prompt": "Say: 'Read me the introduction to your informative piece and show me your plan. Tell me your broader categories, what's inside each, and where your graphic goes.'",
+      "lookFor": "An introduction with a hook, a clear topic and a preview that names the broad categories in the same order as the plan, with no opinion. Two or three broad categories, each with subcategories that clearly belong, and a graphic placed where it teaches.",
+      "ifNotYet": "Draw an empty tree with one box on top, three below and two under each. Your child fills it from the fact cards, then writes the preview by reading the three middle boxes aloud.",
+      "standards": ["W.8.2.a"],
+      "milestone": "Introduces and organizes an informative piece into broader categories, without help."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-w01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Introducing a topic and organizing it into broader categories",
+        "instructions_parent": "Your child works through the page and writes each answer on the lines. Read any item aloud if it helps. For items 1 and 5, your child names each category at the top of a column and writes the items under it. Item 9 is done on your child's own informative piece; tick Done when it is finished.",
+        "items": [
+          {"type": "problem", "text": "Zainab is making a poster for the nature center. Sort into two broader categories and name them: \"eagles hunt by sight,\" \"bats use echoes to find insects,\" \"owls hear prey under snow,\" \"hummingbirds hover to sip nectar,\" \"geese fly in a V to save energy,\" \"swifts can stay in the air for months.\"", "answer": "none", "visual": {"kind": "table", "rows": [["Name: ____________", "Name: ____________"], ["", ""], ["", ""], ["", ""], ["", ""]], "size": 15, "min_cell": 3.2}},
+          {"type": "choice", "text": "Which preview best fits a report with the parts How Vaccines Work, Developing a Vaccine and Vaccines in History?", "choices": ["(a) \"Vaccines are amazing.\"", "(b) \"This report explains how vaccines train the body, how scientists develop and test them, and how they have changed history.\"", "(c) \"This report is about vaccines and other things about them.\""]},
+          {"type": "problem", "text": "Which subheading does not belong under the category Parts of a Cell? Nucleus, cell membrane, mitochondria, Robert Hooke.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Where should the subheading you removed in item 3 go instead? Name a category it would fit.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Emeka's report on the Moon has nine sections in a row: Gravity, Tides, Phases, Craters, Maria, Apollo 11, Apollo 13, Lunar Rovers, Eclipses. Group them into three broader categories and name each.", "answer": "none", "visual": {"kind": "table", "rows": [["Name: __________", "Name: __________", "Name: __________"], ["", "", ""], ["", "", ""], ["", "", ""], ["", "", ""]], "size": 15, "min_cell": 2.15}},
+          {"type": "problem", "text": "For Emeka's Moon report in item 5, which graphic would help most for Phases, and why?", "answer": "lines", "lines": 2},
+          {"type": "choice", "text": "Sione is writing a report on how earthquakes travel through the ground. Which piece of multimedia would help?", "choices": ["(a) a song about earthquakes", "(b) an animation of waves moving outward from the focus", "(c) a photo of a seismologist smiling"]},
+          {"type": "problem", "text": "Write an introduction for the Moon report from item 5, with a hook, the topic and a preview of your three categories.", "answer": "lines", "lines": 5},
+          {"type": "oral", "text": "Finish the tree and the introduction for your own informative piece if you didn't on day 1, and decide where your graphic goes."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Coral Reefs: Living Walls Under the Sea together before this game. Your child picks the preview that matches Jonah's parts, sorts subheadings into broader categories, orders the parts, finds a subheading in the wrong place and chooses the graphic that teaches best.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A clear informative piece previews its big categories, and each category holds smaller, related parts.",
+        "show": {"text": "Topic  ->  Broad categories  ->  Subcategories"}
+      },
+      {
+        "type": "choose",
+        "say": "Which preview matches the three parts of Jonah's report?",
+        "options": [
+          {"text": "This report explains what builds a reef, the main kinds of reefs and the dangers reefs face today."},
+          {"text": "This report explains polyps, algae, fringing reefs, barrier reefs, atolls, bleaching and parrotfish."},
+          {"text": "Coral reefs are the most beautiful places on Earth."}
+        ],
+        "answer": 0,
+        "hints": [
+          "A preview names the big parts, not every small detail. Which one is a long list, and which one is an opinion?",
+          "Which preview names exactly three parts in the order Jonah wrote them?"
+        ],
+        "praise": "Yes! It names the broad categories in order, so the reader knows the plan."
+      },
+      {
+        "type": "sort",
+        "say": "Which broader category does each subheading belong in?",
+        "bins": [{"text": "The Builders"}, {"text": "Kinds of Reefs"}, {"text": "Reefs in Danger"}],
+        "items": [
+          {"text": "Coral polyps", "bin": 0},
+          {"text": "Algae partners", "bin": 0},
+          {"text": "Barrier reefs", "bin": 1},
+          {"text": "Atolls", "bin": 1},
+          {"text": "Warming water and bleaching", "bin": 2},
+          {"text": "Pollution and overfishing", "bin": 2}
+        ],
+        "hints": [
+          "Try the test: 'One example of this category is...' Does each subheading make sense there?",
+          "Living things that make a reef are builders, shapes of reefs are kinds, and things that harm reefs are dangers."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the parts of Jonah's report in order, the way the preview promises.",
+        "items": [
+          {"text": "Introduction with a preview"},
+          {"text": "Part 1: The Builders"},
+          {"text": "Part 2: Kinds of Reefs"},
+          {"text": "Part 3: Reefs in Danger"},
+          {"text": "Conclusion"}
+        ],
+        "hints": [
+          "The preview names the parts in order: builders, kinds, dangers. What comes before and after them?",
+          "A reader needs to know what builds a reef before learning the shapes reefs take and what harms them."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Under the category Kinds of Reefs, which subheading is in the wrong place?",
+        "options": [
+          {"text": "Fringing reefs"},
+          {"text": "Atolls"},
+          {"text": "Bleaching"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Say 'One example of a kind of reef is...' before each one. Which one doesn't make sense?",
+          "Which subheading is about something that harms a reef, not a shape of reef?"
+        ],
+        "praise": "Right. It belongs under Reefs in Danger, since it harms reefs."
+      },
+      {
+        "type": "choose",
+        "say": "Which graphic would teach the most in Part 1, about coral polyps?",
+        "options": [
+          {"text": "A photo of Jonah wearing a snorkel"},
+          {"text": "A labeled diagram showing a polyp's mouth, tentacles and limestone cup"},
+          {"text": "A pie chart of Jonah's favorite ocean animals"}
+        ],
+        "answer": 1,
+        "hints": [
+          "A graphic should teach something about the section's topic. Which ones are about Jonah instead?",
+          "Which graphic shows the parts of a polyp that are hard to picture from words?"
+        ],
+        "praise": "Yes. A labeled diagram shows the parts in a way words alone can't."
+      },
+      {
+        "type": "choose",
+        "say": "Why did Jonah put the three kinds of reefs in a table?",
+        "options": [
+          {"text": "Every report must have a table."},
+          {"text": "Tables make a report longer."},
+          {"text": "A table lets a reader compare where each kind grows and an example, side by side."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Is a table ever required? Does length help a reader?",
+          "What does a reader want to do with three kinds of reef that a table makes easy?"
+        ],
+        "praise": "Right. Jonah chose the table because it helps the reader compare."
+      },
+      {
+        "type": "done",
+        "say": "You matched a preview to its parts, sorted ideas into broad categories and chose a graphic that teaches!",
+        "offscreen": "Open a nonfiction book or a website menu with a grown-up. Name its big categories and one smaller part inside each."
+      }
+    ]
+  }
+}

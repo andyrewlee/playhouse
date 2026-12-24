@@ -1,0 +1,234 @@
+{
+  "id": "k3-f02-l06",
+  "order": 6,
+  "title": "Blend and segment three sounds",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 6,
+  "standards": ["RF.K.2.d"],
+  "objective": "Your child blends three spoken sounds into a word (/m/ /a/ /p/ makes map) without pictures to help, and segments a spoken CVC word into its three sounds, pushing one counter into a sound box for each sound (sun: /s/ /u/ /n/).",
+  "objectiveChild": "I can put three sounds together to make a word, and break a word into its three sounds.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Sound boxes mat (3 boxes)",
+    "Counters, or 3 pennies, buttons or beans",
+    "Picture cards (CVC words)",
+    "Letter cards s, u, n, m, a and p",
+    "A toy robot, or a box with a robot face drawn on it",
+    "Paper and a marker for the race path and word cards",
+    "Two small toys as racers"
+  ],
+  "manipulatives": ["k3-pr-sound-boxes", "k3-pr-counters", "k3-pr-picture-cards"],
+  "vocabulary": [
+    {"word": "blend", "meaning": "Push sounds together to make a word."},
+    {"word": "segment", "meaning": "Break a word into its sounds, like robot talk."},
+    {
+      "word": "sound box",
+      "meaning": "A box for each sound in a word. We push a counter into a box for every sound."
+    }
+  ],
+  "checks": [
+    {
+      "id": "k3-f02-l06-c1",
+      "prompt": "'/f/ /a/ /n/. What word?' (no pictures)",
+      "lookFor": "fan",
+      "ifNotYet": "Needs more time: blending is required for F03. If your child blends 3 or fewer, spend 3 to 5 more days on robot talk with pictures, starting with stretchy sounds, before starting F03 lesson 1. If blending is secure but segmenting is shaky, start F03 and keep sound boxes as a daily 3-minute warm-up; they'll practice segmenting again in F03 lessons 2 and 4. Also check their F01 notes: they need about 8 to 10 consonant sounds plus short a, including m, s, t, p, n and c, to start F03.",
+      "standards": ["RF.K.2.d"],
+      "milestone": "4 of 5 correct, including at least 2 of the 3 blends. Blending without pictures is the gate for starting F03."
+    },
+    {
+      "id": "k3-f02-l06-c2",
+      "prompt": "'/d/ /o/ /g/. What word?'",
+      "lookFor": "dog",
+      "ifNotYet": "Needs more time: blending is required for F03. If your child blends 3 or fewer, spend 3 to 5 more days on robot talk with pictures, starting with stretchy sounds, before starting F03 lesson 1. If blending is secure but segmenting is shaky, start F03 and keep sound boxes as a daily 3-minute warm-up; they'll practice segmenting again in F03 lessons 2 and 4. Also check their F01 notes: they need about 8 to 10 consonant sounds plus short a, including m, s, t, p, n and c, to start F03.",
+      "standards": ["RF.K.2.d"],
+      "milestone": "4 of 5 correct, including at least 2 of the 3 blends. Blending without pictures is the gate for starting F03."
+    },
+    {
+      "id": "k3-f02-l06-c3",
+      "prompt": "'/h/ /e/ /n/. What word?'",
+      "lookFor": "hen",
+      "ifNotYet": "Needs more time: blending is required for F03. If your child blends 3 or fewer, spend 3 to 5 more days on robot talk with pictures, starting with stretchy sounds, before starting F03 lesson 1. If blending is secure but segmenting is shaky, start F03 and keep sound boxes as a daily 3-minute warm-up; they'll practice segmenting again in F03 lessons 2 and 4. Also check their F01 notes: they need about 8 to 10 consonant sounds plus short a, including m, s, t, p, n and c, to start F03.",
+      "standards": ["RF.K.2.d"],
+      "milestone": "4 of 5 correct, including at least 2 of the 3 blends. Blending without pictures is the gate for starting F03."
+    },
+    {
+      "id": "k3-f02-l06-c4",
+      "prompt": "'Push a counter for each sound in map.'",
+      "lookFor": "/m/ /a/ /p/, 3 counters",
+      "ifNotYet": "Needs more time: blending is required for F03. If your child blends 3 or fewer, spend 3 to 5 more days on robot talk with pictures, starting with stretchy sounds, before starting F03 lesson 1. If blending is secure but segmenting is shaky, start F03 and keep sound boxes as a daily 3-minute warm-up; they'll practice segmenting again in F03 lessons 2 and 4. Also check their F01 notes: they need about 8 to 10 consonant sounds plus short a, including m, s, t, p, n and c, to start F03.",
+      "standards": ["RF.K.2.d"],
+      "milestone": "4 of 5 correct, including at least 2 of the 3 blends. Blending without pictures is the gate for starting F03."
+    },
+    {
+      "id": "k3-f02-l06-c5",
+      "prompt": "'Push a counter for each sound in sun.'",
+      "lookFor": "/s/ /u/ /n/, 3 counters",
+      "ifNotYet": "Needs more time: blending is required for F03. If your child blends 3 or fewer, spend 3 to 5 more days on robot talk with pictures, starting with stretchy sounds, before starting F03 lesson 1. If blending is secure but segmenting is shaky, start F03 and keep sound boxes as a daily 3-minute warm-up; they'll practice segmenting again in F03 lessons 2 and 4. Also check their F01 notes: they need about 8 to 10 consonant sounds plus short a, including m, s, t, p, n and c, to start F03.",
+      "standards": ["RF.K.2.d"],
+      "milestone": "4 of 5 correct, including at least 2 of the 3 blends. Blending without pictures is the gate for starting F03."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f02-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Robot Sounds",
+        "instructions_parent": "Name each picture with your child's first. For each set of boxes, they say the word, then say each sound slowly and color in one box (or draw a dot) for each sound, left to right. If they know the letter for a sound, they may write it in the box, but they don't have to; this is listening work. For the last item, you robot-talk a word and they draw it.",
+        "items": [
+          {"type": "word-boxes", "picture": "sun", "boxes": 3},
+          {"type": "word-boxes", "picture": "cat", "boxes": 3},
+          {"type": "word-boxes", "picture": "pig", "boxes": 3},
+          {"type": "word-boxes", "picture": "bed", "boxes": 3},
+          {"type": "draw-box", "prompt": "Listen to the robot: /d/ /o/ /g/. Draw it!", "lines": 0}
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-sound-boxes", "k3-pr-counters", "k3-pr-picture-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Listen to the two parts. Push them together. Tap the picture. /k/ ... at What word is it?",
+        "options": [{"picture": "cat"}, {"picture": "hat"}, {"picture": "cup"}],
+        "answer": 0,
+        "phoneme": "k",
+        "hints": [
+          "Say the parts again, closer together. What do you hear?",
+          "Now say them fast, with no stops. Which picture is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/h/ ... at What word is it?",
+        "options": [{"picture": "bat"}, {"picture": "hat"}, {"picture": "hen"}],
+        "answer": 1,
+        "phoneme": "h",
+        "hints": [
+          "Say the parts again, closer together. What do you hear?",
+          "Now say them fast, with no stops. Which picture is it?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "The robot says three sounds. Push them together. Tap the picture.",
+        "parts": ["s", "u", "n"],
+        "options": [{"picture": "sun"}, {"picture": "bus"}, {"picture": "nut"}],
+        "answer": 0,
+        "hints": [
+          "Listen again. What sound do you hear first? Which pictures start that way?",
+          "Now say the sounds faster and faster, with no stops. Which word do they make?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "The robot says three sounds. Push them together. Tap the picture.",
+        "parts": ["m", "a", "p"],
+        "options": [{"picture": "mop"}, {"picture": "map"}, {"picture": "cap"}],
+        "answer": 1,
+        "hints": [
+          "Listen again. What sound do you hear first? Which pictures start that way?",
+          "Now say the sounds faster and faster, with no stops. Which word do they make?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "The robot says three sounds. Push them together. Tap the picture.",
+        "parts": ["d", "o", "g"],
+        "options": [{"picture": "dog"}, {"picture": "log"}, {"picture": "bug"}],
+        "answer": 0,
+        "hints": [
+          "Listen again. What sound do you hear first? Which pictures start that way?",
+          "Now say the sounds faster and faster, with no stops. Which word do they make?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "The robot says three sounds. Push them together. Tap the picture.",
+        "parts": ["b", "e", "d"],
+        "options": [{"picture": "bag"}, {"picture": "red"}, {"picture": "bed"}],
+        "answer": 2,
+        "hints": [
+          "Listen again. What sound do you hear first? Which pictures start that way?",
+          "Now say the sounds faster and faster, with no stops. Which word do they make?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "The robot says three sounds. Push them together. Tap the picture.",
+        "parts": ["p", "i", "g"],
+        "options": [{"picture": "pig"}, {"picture": "pin"}, {"picture": "wig"}],
+        "answer": 0,
+        "hints": [
+          "Listen again. What sound do you hear first? Which pictures start that way?",
+          "Now say the sounds faster and faster, with no stops. Which word do they make?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "The robot says three sounds. Push them together. Tap the picture.",
+        "parts": ["f", "a", "n"],
+        "options": [{"picture": "van"}, {"picture": "fan"}, {"picture": "fin"}],
+        "answer": 1,
+        "hints": [
+          "Listen again. What sound do you hear first? Which pictures start that way?",
+          "Now say the sounds faster and faster, with no stops. Which word do they make?"
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Be a robot! Say each sound in the word. Robot-talk the word 'map'."
+      },
+      {"type": "say-aloud", "say": "Robot-talk the word 'sun'."},
+      {"type": "say-aloud", "say": "Robot-talk the word 'hat'."},
+      {"type": "say-aloud", "say": "Give your grown-up a robot riddle!"},
+      {
+        "type": "choose",
+        "say": "Say the word like a robot. Count the sounds. How many sounds in 'cat'?",
+        "options": [{"numeral": 2}, {"numeral": 3}, {"numeral": 4}],
+        "answer": 1,
+        "hints": [
+          "Say it like a robot, one sound at a time. What sounds do you hear?",
+          "Hold up a finger for each sound. How many fingers?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many sounds in 'up'?",
+        "options": [{"numeral": 2}, {"numeral": 3}, {"numeral": 1}],
+        "answer": 0,
+        "hints": [
+          "Say it like a robot, one sound at a time. What sounds do you hear?",
+          "Hold up a finger for each sound. How many fingers?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Quick check: say the word like a robot. How many sounds? How many sounds in 'hen'?",
+        "options": [{"numeral": 1}, {"numeral": 2}, {"numeral": 3}],
+        "answer": 2,
+        "hints": [
+          "Say it like a robot, one sound at a time. What sounds do you hear?",
+          "Hold up a finger for each sound. How many fingers?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many sounds in 'bus'?",
+        "options": [{"numeral": 3}, {"numeral": 4}, {"numeral": 2}],
+        "answer": 0,
+        "hints": [
+          "Say it like a robot, one sound at a time. What sounds do you hear?",
+          "Hold up a finger for each sound. How many fingers?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Robot riddles: 'You wear it on your head: /h/ /a/ /t/.' Your child blends it. Then they make a robot riddle for you. Take turns."
+      }
+    ]
+  }
+}

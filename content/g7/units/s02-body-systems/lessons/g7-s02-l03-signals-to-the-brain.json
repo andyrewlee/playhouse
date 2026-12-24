@@ -1,0 +1,141 @@
+{
+  "id": "g7-s02-l03",
+  "order": 3,
+  "title": "Signals to the brain",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-LS1-8"],
+  "objective": "Your child measures reaction time to sight, sound and touch with a falling ruler and explains the path from receptor to nerves to brain to muscle. They tell apart signals that are acted on at once and signals that are stored as memories.",
+  "objectiveChild": "I can trace a signal from my senses to my brain and out to a muscle, and explain what else the brain can do with it.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A 30-centimeter ruler",
+    "A banknote or a strip of paper the same size",
+    "A table and a chair",
+    "A tray, a cloth and 12 small things from around the house",
+    "A timer",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "receptor", "meaning": "A cell, or part of one, that detects something such as light or pressure and turns it into a signal." },
+    { "word": "neuron", "meaning": "A nerve cell. It carries electric signals and passes them on." },
+    { "word": "reaction time", "meaning": "The time between something happening and your body starting to act." },
+    { "word": "reflex", "meaning": "A fast action ordered by the spinal cord without waiting for the brain." },
+    { "word": "spinal cord", "meaning": "The thick bundle of nerves in your back that joins the brain to the body." },
+    { "word": "hippocampus", "meaning": "A part of the brain needed to store new memories of facts and events." }
+  ],
+  "prerequisites": ["g7-s02-l01"],
+  "checks": [
+    {
+      "id": "g7-s02-l03-c1",
+      "prompt": "Toss a rolled sock to your child. Say: 'You caught it. Tell me everything that happened between my hand and yours.'",
+      "lookFor": "Light from the sock reaches receptors in the eye; a signal goes along nerves to the brain; the brain works out where it's going; signals go out to arm and hand muscles.",
+      "ifNotYet": "Act it out with one person for each stop, passing a slip of paper along. Then have your child tell it alone with a finger moving along their own body.",
+      "standards": ["MS-LS1-8"],
+      "milestone": "Explains how senses send signals to the brain for action or memory."
+    },
+    {
+      "id": "g7-s02-l03-c2",
+      "prompt": "Say: 'You smell smoke. What might your brain do with that signal right now? What might it do with it for next year?'",
+      "lookFor": "Right now: act, such as get up and check. For later: store it as a memory, so that the smell is recognized or the place remembered.",
+      "ifNotYet": "Pick three things from today and ask of each 'Did you act on it, store it, both or neither?'",
+      "standards": ["MS-LS1-8"],
+      "milestone": "Explains how senses send signals to the brain for action or memory."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-s02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Signals to the brain",
+        "instructions_parent": "Papers away. The time table is printed with problem 4. In 6, look for a complete path with no step left out.",
+        "items": [
+          { "type": "problem", "text": "What does a receptor do? Name one in your eye or skin and what it detects.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Number these 1 to 5 in order.\n___ A muscle pulls.\n___ The brain works out what it means.\n___ Light reaches the eye.\n___ A signal travels along nerves to the brain.\n___ A signal travels to the hand.", "answer": "none" },
+          { "type": "problem", "text": "Why did we do five drops for each sense, and not one?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Zoe catches the ruler at 21, 18, 34, 19 and 20 cm. Leave out the best and the worst, and find the mean of the rest. About what reaction time is that?", "visual": { "kind": "table", "rows": [["Ruler fell", "5 cm", "10 cm", "15 cm", "20 cm", "25 cm"], ["Time", "0.10 s", "0.14 s", "0.17 s", "0.20 s", "0.23 s"]] }, "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "You touch a hot pan, and your hand jerks away before you feel pain. Explain how that can happen.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Draw the path of a signal from a phone buzzing in your pocket to you taking it out.", "answer": "space", "space": 2.2 },
+          { "type": "problem", "text": "Eli says, \"My eyes see, and my brain just stores the pictures.\" How would you correct him?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A driver going 25 meters per second looks down at a phone for 1 second, and the brake lights ahead come on just as they look down. After looking up, they need 0.7 seconds more to see the lights and press the pedal. How far does the car go from the moment the lights come on until the brakes start? Which parts of the path couldn't work while the driver was looking down?", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Your brain sits in the dark. All it gets is signals. Let's trace some.", "show": [{ "text": "eye" }, { "text": "brain" }, { "text": "hand" }] },
+      {
+        "type": "order",
+        "say": "A ball flies at you. Put the steps in order.",
+        "items": [
+          { "text": "Light from the ball reaches your eye" },
+          { "text": "A signal runs along nerves to the brain" },
+          { "text": "The brain works out where it will go" },
+          { "text": "A signal runs to your arm muscles" },
+          { "text": "Your hand goes up" }
+        ],
+        "hints": ["What reaches your body first?", "The brain has to get a signal before it can send one."]
+      },
+      {
+        "type": "choose",
+        "say": "What travels from your ear to your brain when someone calls your name?",
+        "options": [
+          { "text": "The sound itself" },
+          { "text": "Air" },
+          { "text": "Electric signals along nerves" }
+        ],
+        "answer": 2,
+        "hints": ["Could a sound wave travel along a nerve?", "Receptors in the ear change the sound into something nerves can carry."]
+      },
+      {
+        "type": "choose",
+        "say": "Your hand jerks off a hot stove before you feel the pain. Why?",
+        "options": [
+          { "text": "Your spinal cord gave the order without waiting for the brain" },
+          { "text": "Your hand decided by itself" },
+          { "text": "Your eyes saw the heat" }
+        ],
+        "answer": 0,
+        "hints": ["Which is closer to your hand along the nerves, the spinal cord or the brain?", "It's called a reflex."]
+      },
+      {
+        "type": "choose",
+        "say": "One ruler drop gives 8 cm. Four others give about 20 cm. What is the best explanation for the 8?",
+        "options": [
+          { "text": "Your nerves got faster for one try" },
+          { "text": "The ruler fell more slowly" },
+          { "text": "You guessed when it would drop" }
+        ],
+        "answer": 2,
+        "hints": ["Is a result far from all the others usually your true speed?", "How could someone start closing their hand before the ruler moves?"]
+      },
+      {
+        "type": "sort",
+        "say": "Is the brain mostly acting right now, or storing for later?",
+        "bins": [{ "text": "Acting now" }, { "text": "Storing" }],
+        "items": [
+          { "text": "ducking under a branch", "bin": 0 },
+          { "text": "learning a friend's address", "bin": 1 },
+          { "text": "braking at a red light", "bin": 0 },
+          { "text": "practicing a song", "bin": 1 }
+        ],
+        "hints": ["Does it matter in the next second, or next week?", "Practice is for later. Ducking can't wait."]
+      },
+      {
+        "type": "choose",
+        "say": "H.M. got better at a skill each day but never remembered practicing. What does that show?",
+        "options": [
+          { "text": "He was only pretending to forget" },
+          { "text": "There is more than one kind of memory" },
+          { "text": "His hand had a memory cell in it" }
+        ],
+        "answer": 1,
+        "hints": ["What could he still learn, and what couldn't he?", "Skills were stored. Events weren't."]
+      },
+      { "type": "done", "say": "You can trace a signal all the way in and all the way out!", "offscreen": "Drop a ruler for someone else at home and work out their reaction time." }
+    ]
+  }
+}

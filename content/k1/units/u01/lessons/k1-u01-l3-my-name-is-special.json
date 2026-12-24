@@ -1,0 +1,130 @@
+{
+  "id": "k1-u01-l3",
+  "order": 3,
+  "title": "My Name Is Special",
+  "strand": "literacy",
+  "domain": "letters",
+  "week": 3,
+  "standards": ["RF.K.1.b", "RF.K.1.d"],
+  "skills": ["print-own-name"],
+  "foundations": ["P-LIT 2", "P-LIT 3"],
+  "objective": "Finds own written name among 2 to 4 name cards.",
+  "objectiveChild": "Your name is special. Let's find it!",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "name cards (to print)",
+    "tape",
+    "a photo of your child or a small mirror",
+    "Find My Name page (to print)",
+    "crayons",
+    "music for freeze dance"
+  ],
+  "manipulatives": ["name-cards"],
+  "vocabulary": ["name", "letters", "first", "find", "match"],
+  "review": ["k1-u01-m1"],
+  "prerequisites": ["k1-u01-l1"],
+  "checks": [
+    {
+      "id": "k1-u01-l3-check",
+      "prompt": "in play, lay out your child's uppercase card and 2 decoys in a row. Say: Can you give me your name card? Mix the order and ask again.",
+      "lookFor": "your child picks their own card both times among 2 decoys (stretch: 3).",
+      "ifNotYet": "Not yet looks like: your child guesses, or finds it only with your pointing. If they got it, add a decoy with the same first letter. If not yet, play name jump with one very different decoy on review days.",
+      "standards": ["RF.K.1.b", "RF.K.1.d"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u01-l3.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Find My Name",
+        "skill_ids": ["print-own-name"],
+        "instruction_for_parent": "Each row shows your child's name and one other name in big uppercase. Ask: Which one says your name? They color their name. The last box shows their name two ways: just say both say their name.",
+        "layout": "pairs",
+        "items": [
+          {"names": ["{{child_name}}", "decoy-short"], "task": "color your name"},
+          {"names": ["decoy-long", "{{child_name}}"], "task": "color your name"},
+          {"names": ["{{child_name}}", "decoy-other"], "task": "color your name"},
+          {
+            "names": ["{{child_name}}", "{{child_name}}"],
+            "case": ["upper", "as-written"],
+            "task": "both say your name: color both"
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child with their real name card. Today: finding their own name.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "This says {{child_name}}. These are your letters!",
+        "hints": [
+          "Watch the letters light up.",
+          "Each letter lights up, left to right.",
+          "Your name, {{child_name}}. Say it with me."
+        ],
+        "praise": "That is your name.",
+        "parentCard": "Run your finger under your child's real card as the letters light up.",
+        "show": {"text": "{{child_name}}"}
+      },
+      {
+        "type": "choose",
+        "say": "Find your name. Tap {{child_name}}.",
+        "hints": [
+          "Hmm, let's look again.",
+          "Look at the first letter of your name.",
+          "This one says {{child_name}}. Tap it!"
+        ],
+        "praise": "You found your name, {{child_name}}!",
+        "parentCard": "Ask: How did you know it was yours?",
+        "options": [{"text": "{{child_name}}"}, {"picture": "decoy-letter"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Your name moved! Can you find it?",
+        "hints": [
+          "Hmm, let's look again.",
+          "Which one starts like your name?",
+          "Here it is. Tap {{child_name}}!"
+        ],
+        "praise": "You found your name again, in a new spot.",
+        "parentCard": "Hold your child's real card up next to the screen to compare.",
+        "options": [{"picture": "decoy-letter"}, {"text": "{{child_name}}"}],
+        "answer": 1
+      },
+      {
+        "type": "say-aloud",
+        "say": "Point to your first letter. Say it together.",
+        "hints": [
+          "Let's look at your name again.",
+          "Find the very first letter.",
+          "Your grown-up says it first. Now you say it."
+        ],
+        "praise": "You said the first letter of your name.",
+        "parentCard": "Say the letter name together. Tap thumbs-up when your child has said it."
+      },
+      {
+        "type": "choose",
+        "say": "Your name is hiding again. Which one is yours?",
+        "hints": [
+          "Which card starts with your first letter?",
+          "Hold up your card. Which one looks the same?",
+          "This one says {{child_name}}. Tap it!"
+        ],
+        "praise": "You found your name by its letters.",
+        "parentCard": "Ask: How do you know that one is yours?",
+        "options": [{"picture": "decoy-letter"}, {"text": "{{child_name}}"}],
+        "answer": 1
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's play name hide-and-seek.",
+        "offscreen": "Name hide-and-seek"
+      }
+    ]
+  }
+}

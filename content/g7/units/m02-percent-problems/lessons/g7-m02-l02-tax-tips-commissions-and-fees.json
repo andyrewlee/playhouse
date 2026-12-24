@@ -1,0 +1,151 @@
+{
+  "id": "g7-m02-l02",
+  "order": 2,
+  "title": "Tax, tips, commissions and fees",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.RP.A.3", "MP4"],
+  "objective": "Your child solves multistep money problems with sales tax, tips, commissions and fees. They find the extra amount (8% tax on $35 is $2.80), find the total in one step with a multiplier (1.08 × $35 = $37.80), and work backward from a total to the price before tax or from earnings to sales.",
+  "objectiveChild": "I can find tax, tips, commissions and fees, and work backward from a total.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A store or restaurant receipt that shows the subtotal, tax and total",
+    "A $20 bill, a $10 bill and a $5 bill, real or paper",
+    "8 quarters and 8 dimes",
+    "A menu from a restaurant or a takeout flyer",
+    "Index cards and a marker",
+    "Two dice",
+    "A calculator for checking answers, if you have one",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "sales tax", "meaning": "Money added to a price for the government. It is a percent of the price, such as 8%."},
+    {"word": "tip", "meaning": "Extra money given for good service, often 15% to 20% of the bill."},
+    {"word": "commission", "meaning": "Money a salesperson earns as a percent of what they sell. A 5% commission on $2,000 of sales is $100."},
+    {"word": "fee", "meaning": "A charge for a service, sometimes a percent of the amount, such as a 3% fee to send money."},
+    {"word": "multiplier", "meaning": "One number that gives the total in one step. Adding 8% tax is the same as multiplying by 1.08."}
+  ],
+  "prerequisites": ["g7-m02-l01"],
+  "checks": [
+    {
+      "id": "g7-m02-l02-c1",
+      "prompt": "Say: 'Dinner costs $62 and you leave an 18% tip. How much is the tip, and what is the total? Then show the total with one multiplication.'",
+      "lookFor": "The tip is 0.18 × 62 = $11.16 and the total is $73.16. In one step: 1.18 × 62 = 73.16.",
+      "ifNotYet": "Ask 'What is 10% of $62? What is 20%? So about how much is 18%?' Then write 0.18 × 62. Have your child figure the tip on a real or pretend bill each day for a week, then ask again.",
+      "standards": ["7.RP.A.3", "MP4"],
+      "milestone": "All checks right on one day, with the units and a reasonable estimate."
+    },
+    {
+      "id": "g7-m02-l02-c2",
+      "prompt": "Say: 'Jordan earns a 5% commission. Last month Jordan earned $340 in commission. How much did Jordan sell?'",
+      "lookFor": "$6,800. 340 = 0.05 × s, so s = 340 ÷ 0.05 = 6,800. Check: 5% of $6,800 is $340.",
+      "ifNotYet": "Ask 'Is $340 the part or the whole? Will the sales be bigger or smaller than $340?' Write the equation with a box for the sales. Do one work-backward problem a day for a week, then ask again.",
+      "standards": ["7.RP.A.3"],
+      "milestone": "All checks right on one day, with the units and a reasonable estimate."
+    },
+    {
+      "id": "g7-m02-l02-c3",
+      "prompt": "Say: 'A jacket costs $40 and the sales tax is 7%. Someone says the total is $40.07. What would you say to them?'",
+      "lookFor": "They added 7 cents instead of 7%. 7% of $40 is 0.07 × 40 = $2.80, so the total is $42.80, or 1.07 × 40 = 42.80.",
+      "ifNotYet": "Ask 'What is 1% of $40? So what is 7%?' Write the multiplier 1.07 and say what each part means (1 for the price, 0.07 for the tax). Find the tax on one receipt a day for a week, then ask again.",
+      "standards": ["7.RP.A.3", "MP4"],
+      "milestone": "All checks right on one day, with the units and a reasonable estimate."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Tax, tips, commissions and fees",
+        "instructions_parent": "Your child estimates first, then writes an equation or a multiplier in the work space and solves. Money is rounded to the nearest cent. Where a problem asks for two amounts, both go in the box.",
+        "items": [
+          {"type": "problem", "text": "What is a 10% tip on a $34 bill?", "answer": "box", "work": 0.6, "box_width": 1.6},
+          {"type": "problem", "text": "Diego's family has a $45 bill at a taco restaurant and leaves a 20% tip. What are the tip and the total?", "answer": "box", "work": 0.7, "box_width": 2.4},
+          {"type": "problem", "text": "A $25 board game has 6% sales tax. What are the tax and the total?", "answer": "box", "work": 0.7, "box_width": 2.4},
+          {"type": "problem", "text": "Oksana buys $60 soccer cleats with 8.5% sales tax. What are the tax and the total?", "answer": "box", "work": 0.7, "box_width": 2.4},
+          {"type": "problem", "text": "A salesperson earns a 4% commission on $2,500 of sales. How much is the commission?", "answer": "box", "work": 0.6, "box_width": 1.6},
+          {"type": "problem", "text": "A real estate agent earns a 3% commission on a $240,000 house. How much is the commission?", "answer": "box", "work": 0.6, "box_width": 1.6},
+          {"type": "problem", "text": "Tevita's aunt sends $350 to family in another country, and the service charges a 2% fee. What is the fee, and what is the total she pays?", "answer": "box", "work": 0.7, "box_width": 2.4},
+          {"type": "problem", "text": "A delivery app adds a 15% service fee and a $3 delivery fee to a $28 order. What is the total?", "answer": "box", "work": 0.8, "box_width": 1.6},
+          {"type": "problem", "text": "With 5% sales tax, the total is $84. What was the price before tax? Explain why taking 5% off $84 gives the wrong price.", "answer": "box", "work": 1.0, "box_width": 1.6},
+          {"type": "problem", "text": "A salesperson earns $300 a week plus a 7% commission on sales. One week they earned $510. How much did they sell?", "answer": "box", "work": 0.9, "box_width": 1.6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Tax, tips, commissions and fees are all a percent of a base amount. 8% tax on $35 is 0.08 × 35, which is $2.80. The total is the price plus the tax, or 1.08 × 35, which is $37.80.", "show": [{"text": "tax = 0.08 × $35 = $2.80"}, {"text": "total = 1.08 × $35 = $37.80"}]},
+      {
+        "type": "choose",
+        "say": "A meal costs $40. How much is a 15% tip?",
+        "options": [{"text": "$4"}, {"text": "$15"}, {"text": "$6"}],
+        "answer": 2,
+        "hints": [
+          "Start with 10% of $40. Then find 5%, which is half of 10%.",
+          "15% is 10% plus 5%. Add those two amounts."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A $25 shirt has 8% sales tax. What is the total cost?",
+        "options": [{"text": "$27"}, {"text": "$25.08"}, {"text": "$33"}],
+        "answer": 0,
+        "hints": [
+          "First find the tax: 0.08 × 25. Is it dollars or cents?",
+          "Add the tax to the $25 price, or multiply 25 by 1.08."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sam sells $3,000 of furniture and earns a 6% commission. How much commission does Sam earn?",
+        "options": [{"text": "$18"}, {"text": "$180"}, {"text": "$1,800"}],
+        "answer": 1,
+        "hints": [
+          "1% of $3,000 is $30. You need 6 of those.",
+          "Multiply 0.06 × 3,000. A commission is part of the sales, so it should be much less than $3,000."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which expression gives the total for a $52 meal with a 20% tip?",
+        "options": [{"text": "0.20 × 52"}, {"text": "1.20 × 52"}, {"text": "52 + 20"}],
+        "answer": 1,
+        "hints": [
+          "The total is the meal plus the tip. Which expression includes the whole $52 and the tip?",
+          "The meal is 100% and the tip is 20%, so the total is 120% of the meal. Write 120% as a decimal."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "With 5% sales tax, a bike costs $210 in all. What was the price before tax?",
+        "options": [{"text": "$199.50"}, {"text": "$220.50"}, {"text": "$200"}],
+        "answer": 2,
+        "hints": [
+          "$210 is the price plus the tax, so it is 105% of the price. Write 210 = 1.05 × p.",
+          "Divide 210 by 1.05. Check: does your price plus 5% give $210?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Does each expression give only the extra amount, or the total with the extra included?",
+        "bins": [{"text": "Extra amount only"}, {"text": "Total with the extra"}],
+        "items": [
+          {"text": "0.15 × 40", "bin": 0},
+          {"text": "1.15 × 40", "bin": 1},
+          {"text": "40 + 0.15 × 40", "bin": 1},
+          {"text": "0.08 × 25", "bin": 0},
+          {"text": "25 × 1.08", "bin": 1},
+          {"text": "15% of 40", "bin": 0}
+        ],
+        "hints": [
+          "Does the expression keep the whole price, the 100%, in it?",
+          "A multiplier more than 1, or the price plus a part, gives the total. A multiplier less than 1 gives just the extra."
+        ]
+      },
+      {"type": "done", "say": "You found tax, tips, commissions and fees, used a multiplier for the total, and worked backward from a total to a price.", "offscreen": "Next time you eat out or get takeout, figure the tip together before the bill is paid, and check the tax on the receipt."}
+    ]
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "id": "g1-r01-l01",
+  "order": 1,
+  "title": "Asking and answering questions about a story",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.1.1", "RL.1.10"],
+  "objective": "Your child asks and answers who, what, where, when, why and how questions about the key details of a story. They read a grade 1 story with you, taking turns with the reading, and look back in the text to find and check their answers.",
+  "objectiveChild": "I can ask and answer questions about the important parts of a story.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The story Bean Day in this lesson, copied or printed in large type",
+    "12 index cards or paper squares",
+    "A marker",
+    "A pencil",
+    "Sticky notes",
+    "A small cup of dried beans",
+    "A die",
+    "A toy or stuffed animal"
+  ],
+  "vocabulary": [
+    {"word": "question", "meaning": "Something you ask when you want to know or find out."},
+    {
+      "word": "key detail",
+      "meaning": "An important part of a story, like who is in it, where it happens or what goes wrong."
+    },
+    {
+      "word": "look back",
+      "meaning": "Go back to the words in the story to find or check an answer."
+    }
+  ],
+  "prerequisites": ["k3-r01-l01"],
+  "checks": [
+    {
+      "id": "g1-r01-l01-c1",
+      "prompt": "After reading Bean Day, ask: 'Why did Rosa frown on Tuesday? Show me the words that tell you.'",
+      "lookFor": "Your child says she saw only dirt and thought the seeds were lost, and points to the sentences about seeing only dirt.",
+      "ifNotYet": "Reread the Monday and Tuesday part together, then ask a narrower question: 'What did Rosa see on Tuesday?' Then ask why again.",
+      "standards": ["RL.1.1"],
+      "milestone": "Answers 2 of 2 questions and points to the words in the story that prove each answer."
+    },
+    {
+      "id": "g1-r01-l01-c2",
+      "prompt": "Say: 'Now you ask me a question about the story that starts with where, when or how many.'",
+      "lookFor": "A real question about the story, such as 'Where did they plant the beans?' or 'How many seeds did Rosa plant?', and your child knows the answer.",
+      "ifNotYet": "Hand your child a question-word card and say the first part with them: 'Where did...?' Let them finish the question.",
+      "standards": ["RL.1.1"],
+      "milestone": "Asks 2 questions about key details and can answer them from the story."
+    },
+    {
+      "id": "g1-r01-l01-c3",
+      "prompt": "Ask your child to read the Friday part of Bean Day aloud with you, from 'So Rosa kept watering' to the end.",
+      "lookFor": "Your child reads most words on their own, with you helping on a few harder words, and the reading makes sense.",
+      "ifNotYet": "Echo read: you read one sentence, then your child reads the same sentence. Do the same part again the next day.",
+      "standards": ["RL.1.10"],
+      "milestone": "Reads the part with support on no more than a few words."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-r01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Asking and answering questions about a story",
+        "instructions_parent": "Reread Bean Day together, taking turns by paragraph. Then read each question aloud; your child writes a word or two on the line, or tells you and you write it. Ask \"Show me where it says that\" for at least three of them.",
+        "items": [
+          {"type": "passage", "part": "Bean Day"},
+          {"type": "problem", "text": "Who are the two people in the story?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What did Rosa carry to the backyard?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Where did they plant the seeds?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Amara says Rosa planted ten seeds. Is Amara right?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What did Rosa see on Monday and Tuesday?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Why did Rosa frown?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Kenji's beans are slow to sprout. What would Grandpa say?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Tomás says the sprouts came up on Monday. Is Tomás right?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write your own question about the story that starts with How or Why, and answer it.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read Bean Day together before this game. Your child answers questions about the story's key details.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Good readers ask questions about a story. Who? What? Where? When? Why? How?",
+        "show": {"text": "Who? What? Where? When? Why? How?"}
+      },
+      {
+        "type": "story",
+        "say": "Listen to Bean Day again.",
+        "pages": [
+          {
+            "say": "On Saturday, Rosa and Grandpa planted five bean seeds by the fence.",
+            "picture": "seed"
+          },
+          {
+            "say": "On Monday and Tuesday, Rosa saw only dirt. She thought the seeds were lost.",
+            "picture": "sad"
+          },
+          {
+            "say": "On Friday, five tiny green sprouts poked up out of the dirt!",
+            "picture": "sprout"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Who helped Rosa plant the beans?",
+        "options": [{"text": "Her grandpa"}, {"text": "Her teacher"}, {"text": "Her friend"}],
+        "answer": 0,
+        "hints": [
+          "Think about who carried the bag of seeds.",
+          "Rosa went out to the backyard with someone in her family. Who was it?"
+        ],
+        "praise": "Yes! Grandpa helped. You remembered who was in the story."
+      },
+      {
+        "type": "choose",
+        "say": "Where did Rosa plant the seeds?",
+        "options": [{"text": "In a pot"}, {"text": "By the fence"}, {"text": "At school"}],
+        "answer": 1,
+        "hints": [
+          "Grandpa said beans like to climb. What can a bean climb on?",
+          "Grandpa said, 'Right here, by the...' What came next?"
+        ],
+        "praise": "Right, by the fence, so the beans can climb it."
+      },
+      {
+        "type": "choose",
+        "say": "How many seeds did Rosa plant?",
+        "options": [{"text": "two seeds"}, {"text": "ten seeds"}, {"text": "five seeds"}],
+        "answer": 2,
+        "hints": [
+          "Rosa poked one hole for each seed. How many holes did she poke?",
+          "Count the sprouts that came up on Friday. That is the same number."
+        ],
+        "praise": "Five seeds, and five sprouts came up. You found the detail."
+      },
+      {
+        "type": "choose",
+        "say": "Why did Rosa frown on Tuesday?",
+        "options": [
+          {"text": "She saw only dirt."},
+          {"text": "It was raining."},
+          {"text": "She lost her watering can."}
+        ],
+        "answer": 0,
+        "hints": [
+          "What did Rosa see when she ran to the fence on Tuesday?",
+          "Rosa said, 'Maybe the seeds are lost.' What did she see that made her think that?"
+        ],
+        "praise": "Yes. She saw only dirt, so she worried. You explained why."
+      },
+      {
+        "type": "choose",
+        "say": "When did the sprouts come up?",
+        "options": [{"text": "On Monday"}, {"text": "On Friday"}, {"text": "On Saturday"}],
+        "answer": 1,
+        "hints": [
+          "On Monday and Tuesday, did Rosa see sprouts or dirt?",
+          "The sprouts came on the last day Rosa ran to the fence. What day was it?"
+        ],
+        "praise": "On Friday. You kept track of the days."
+      },
+      {
+        "type": "sort",
+        "say": "Sort the cards. Does it ask a question or tell something?",
+        "bins": [{"text": "Asks"}, {"text": "Tells"}],
+        "items": [
+          {"text": "Where did Rosa go?", "bin": 0},
+          {"text": "Rosa poked five holes.", "bin": 1},
+          {"text": "Why did Grandpa smile?", "bin": 0},
+          {"text": "The beans will climb.", "bin": 1}
+        ],
+        "hints": [
+          "Read the card. Does it end with a question mark?",
+          "A question starts with a word like where or why. Does this card?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You asked and answered questions about Bean Day!",
+        "offscreen": "Ask a grown-up one where question and one why question about a story you read today."
+      }
+    ]
+  }
+}

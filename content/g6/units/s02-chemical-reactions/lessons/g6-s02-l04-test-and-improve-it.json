@@ -1,0 +1,309 @@
+{
+  "id": "g6-s02-l04",
+  "order": 4,
+  "title": "Test and improve it",
+  "strand": "science",
+  "domain": "Science",
+  "standards": [
+    "MS-PS1-6",
+    "MS-ETS1-3"
+  ],
+  "objective": "Your child tests three versions of a chemical warmer or cooler, each with one change, and records the data in one table. They work out what each change did, combine the best parts into a new version, and test that too.",
+  "objectiveChild": "I can compare test results from several designs and combine the best parts into a better one.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "The warmer or cooler from the last lesson, with its brief",
+    "3 percent hydrogen peroxide and yeast, or vinegar and baking soda",
+    "Three mugs of about the same size and a tray",
+    "A metal quarter-cup measure (more than one if you have them)",
+    "A dish towel, foil and rubber bands",
+    "A kitchen thermometer and a timer",
+    "Safety glasses",
+    "Paper, tape and paper clips"
+  ],
+  "vocabulary": [
+    {
+      "word": "version",
+      "meaning": "One try at a design. Each new one changes something."
+    },
+    {
+      "word": "data",
+      "meaning": "The measurements and facts you collect."
+    },
+    {
+      "word": "variable",
+      "meaning": "Something that can change in a test."
+    },
+    {
+      "word": "trade-off",
+      "meaning": "Giving up some of one good thing to get more of another."
+    },
+    {
+      "word": "wind tunnel",
+      "meaning": "A box or tube that blows air past a model so that people can measure it."
+    }
+  ],
+  "prerequisites": [
+    "g6-s02-l03"
+  ],
+  "checks": [
+    {
+      "id": "g6-s02-l04-c1",
+      "prompt": "Show this table: cooler 1 falls 5 °C and lasts 4 minutes; cooler 2 (more baking soda) falls 8 °C and lasts 4 minutes; cooler 3 (a towel around it) falls 5 °C and lasts 11 minutes. Say: 'Design cooler 4. What do you expect? What do you do next?'",
+      "lookFor": "More baking soda and a towel. About 8 °C for about 11 minutes. Then test it, because parts don't always add up.",
+      "ifNotYet": "Go back to your own table and cover all but two columns. Ask 'What changed? What did it do?' for each pair before you combine anything.",
+      "standards": [
+        "MS-ETS1-3"
+      ],
+      "milestone": "Compares test data from several designs and combines the best parts."
+    },
+    {
+      "id": "g6-s02-l04-c2",
+      "prompt": "Say: 'Tell me how your warmer or cooler works, what you changed after the first test, and why the data told you to.'",
+      "lookFor": "Names the process and which way the heat moves, gives one change and the numbers before and after, and says what the change did.",
+      "ifNotYet": "Run version 1 and the best version side by side once more. Your child reads the numbers aloud and finishes the sentence 'I kept this part because...'.",
+      "standards": [
+        "MS-PS1-6",
+        "MS-ETS1-3"
+      ],
+      "milestone": "Compares test data from several designs and combines the best parts."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g6-s02-l04.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Test and improve it",
+        "instructions_parent": "Put the tables from the first two days away. Problems 4 and 5 use the numbers in problem 3. For 5 and 8, look for a reason and not one particular answer.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "Why do you change only one thing at a time when you test designs?",
+            "answer": "lines",
+            "lines": 1
+          },
+          {
+            "type": "problem",
+            "text": "What does it mean to combine the best features of several designs? What must you do afterward?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Three hand warmers were tested. What did the towel do? What did the extra yeast do?",
+            "answer": "lines",
+            "lines": 2,
+            "visual": {
+              "kind": "table",
+              "rows": [
+                [
+                  "Warmer",
+                  "Warms by",
+                  "Lasts"
+                ],
+                [
+                  "A",
+                  "12 °C",
+                  "5 minutes"
+                ],
+                [
+                  "B: A with a towel around it",
+                  "12 °C",
+                  "15 minutes"
+                ],
+                [
+                  "C: A with twice the yeast",
+                  "18 °C",
+                  "6 minutes"
+                ]
+              ]
+            }
+          },
+          {
+            "type": "problem",
+            "text": "Use the results in problem 3 to design warmer D. What would you predict for its temperature and time?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Someone tests warmer D, and it warms by only 13 °C. Give one possible reason and one test to check it.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Nadia runs the same cooler twice and gets a fall of 6 °C and then 7 °C. Her friend's cooler falls by 7 °C. Has her friend made a better cooler? Explain.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Draw a table that you could use to compare three paper airplanes for distance and for landing without a crash. Leave it blank, but fill in the headings.",
+            "answer": "space",
+            "space": 1.7
+          },
+          {
+            "type": "problem",
+            "text": "A company tests four lunch bags. The one that keeps food coldest costs $40 and weighs 6 pounds. Should it win? Say what else you'd need to know.",
+            "answer": "lines",
+            "lines": 3
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Build, measure, change one thing, measure again. That is how designs get better.",
+        "show": [
+          {
+            "text": "build"
+          },
+          {
+            "text": "test"
+          },
+          {
+            "text": "change"
+          },
+          {
+            "text": "test again"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Version 2 has more yeast and a towel. It works better than version 1. Which change helped?",
+        "options": [
+          {
+            "text": "The yeast"
+          },
+          {
+            "text": "The towel"
+          },
+          {
+            "text": "You can't tell"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "How many things changed at once?",
+          "With two changes, either one could be the reason."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Lunch bag 1 stays cold for 2 hours. With thicker walls: 4 hours. With a tighter lid: 3 hours. What should bag 4 have?",
+        "options": [
+          {
+            "text": "Thin walls and the old lid"
+          },
+          {
+            "text": "Thick walls and a tight lid"
+          },
+          {
+            "text": "Only a new color"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Which changes made it stay cold longer?",
+          "Take the best part from each test."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You combined the two best parts. What now?",
+        "options": [
+          {
+            "text": "Test the new version"
+          },
+          {
+            "text": "Stop, it must be the best"
+          },
+          {
+            "text": "Throw away the data"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Do good parts always work well together?",
+          "You don't know until you've measured it."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The same cooler falls 6 degrees, then 7 degrees. Another falls 7 degrees. Is the other one better?",
+        "options": [
+          {
+            "text": "Yes, 7 is more than 6"
+          },
+          {
+            "text": "No, 6 is better"
+          },
+          {
+            "text": "You can't be sure; the difference is no bigger than the wobble"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "How much did the first cooler change all by itself?",
+          "Run each one a few more times before you decide."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps in order.",
+        "items": [
+          {
+            "text": "say what success means"
+          },
+          {
+            "text": "build and test a first version"
+          },
+          {
+            "text": "test versions with one change each"
+          },
+          {
+            "text": "combine the best parts and test again"
+          }
+        ],
+        "hints": [
+          "What do you need before you can judge a test?",
+          "You can't combine parts until you know what each one does."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why did the Wright brothers test small metal wings in a box?",
+        "options": [
+          {
+            "text": "Small wings can carry people"
+          },
+          {
+            "text": "They could test many shapes quickly and change one thing at a time"
+          },
+          {
+            "text": "They were afraid of flying"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "How long does it take to build a whole glider?",
+          "A cheap, quick test lets you learn more."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You can let the data choose!",
+        "offscreen": "Pick something you make often, such as a sandwich. Change one thing and find out if it's better."
+      }
+    ]
+  }
+}

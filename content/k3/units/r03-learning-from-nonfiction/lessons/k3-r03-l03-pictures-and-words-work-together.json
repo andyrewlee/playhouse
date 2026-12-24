@@ -1,0 +1,211 @@
+{
+  "id": "k3-r03-l03",
+  "order": 3,
+  "title": "Pictures and words work together",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 10,
+  "standards": ["RI.K.7"],
+  "objective": "With prompting, your child describes how an illustration connects to the words on its page: they point to the part of the picture that shows what the words said ('There's the root, going down'), tell something the picture shows that the words did not say, and know that a label names a part of a picture.",
+  "objectiveChild": "I can tell how a picture shows what the words in a true book say.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "The read-aloud 'From a Tiny Seed' (in this lesson)",
+    "4 big dry beans, such as kidney or lima beans",
+    "A cup of water for soaking 2 beans overnight",
+    "6 sticky notes or index cards with your quick drawings of the six pictures described in the text",
+    "A few small sticky notes for labels",
+    "A paper towel",
+    "A zip-top bag",
+    "Tape",
+    "Primary writing paper with a picture box",
+    "A nonfiction book with photos or labeled pictures",
+    "10 buttons or coins for Peek Under the Flap"
+  ],
+  "manipulatives": ["k3-pr-writing-paper"],
+  "vocabulary": [
+    {"word": "illustration", "meaning": "A picture in a book that helps tell or teach."},
+    {"word": "label", "meaning": "A word with a line or arrow that names part of a picture."},
+    {
+      "word": "root",
+      "meaning": "The part of a plant that grows down into the dirt and drinks water."
+    },
+    {"word": "sprout", "meaning": "When a seed starts to grow, it sprouts."}
+  ],
+  "checks": [
+    {
+      "id": "k3-r03-l03-c1",
+      "prompt": "Show card 3. 'The words said a root grows down. Point to the root.'",
+      "lookFor": "Your child points to the root going down.",
+      "ifNotYet": "Do two more short picture walks in real nonfiction books this week, asking only 'Where is that in the picture?' after each sentence, before the next lesson.",
+      "standards": ["RI.K.7"],
+      "milestone": "3 of 4 correct, including the label question."
+    },
+    {
+      "id": "k3-r03-l03-c2",
+      "prompt": "Point to a label on any card. 'What is this word with the arrow for?'",
+      "lookFor": "It names that part of the picture (it is a label).",
+      "ifNotYet": "Do two more short picture walks in real nonfiction books this week, asking only 'Where is that in the picture?' after each sentence, before the next lesson.",
+      "standards": ["RI.K.7"],
+      "milestone": "3 of 4 correct, including the label question."
+    },
+    {
+      "id": "k3-r03-l03-c3",
+      "prompt": "Show card 5. 'What does this picture show that the words did not say?'",
+      "lookFor": "Any true extra detail, such as the color of the leaves or how many leaves there are.",
+      "ifNotYet": "Do two more short picture walks in real nonfiction books this week, asking only 'Where is that in the picture?' after each sentence, before the next lesson.",
+      "standards": ["RI.K.7"],
+      "milestone": "3 of 4 correct, including the label question."
+    },
+    {
+      "id": "k3-r03-l03-c4",
+      "prompt": "'Why do true books have pictures?'",
+      "lookFor": "Any sensible answer: to show us what the words say, to help us learn more, to show what things look like.",
+      "ifNotYet": "Do two more short picture walks in real nonfiction books this week, asking only 'Where is that in the picture?' after each sentence, before the next lesson.",
+      "standards": ["RI.K.7"],
+      "milestone": "3 of 4 correct, including the label question."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r03-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Pictures and Words",
+        "instructions_parent": "Read each set of words to your child. For the circle rows, they circle the picture that shows what the words say. For the drawing boxes, they draw a picture for the words; help them add the label by saying the word slowly so they can write the sounds they hear (any sounds they write are fine). The trace row is for labels.",
+        "items": [
+          {
+            "type": "circle-picture",
+            "prompt": "Words: 'The sun shines on the leaves.' Circle the picture that shows it.",
+            "pictures": ["sun", "moon", "snowflake"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Words: 'The plant needs a drink.' Circle the picture that shows it.",
+            "pictures": ["pizza", "water", "ball"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Words: 'A root grows down into the soil.' Draw it. Add a label: root.",
+            "lines": 1
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Words: 'The plant grows a flower.' Draw it. Add something the words did not say.",
+            "lines": 1
+          },
+          {"type": "trace-write", "glyphs": ["root", "leaf", "seed"], "prompt": "Trace the labels."}
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-writing-paper"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Listen. Tap the picture that shows what the words say. This is a seed. It is small and has a hard coat. Which picture goes with these words?",
+        "options": [{"picture": "seed"}, {"picture": "flower"}, {"picture": "tree"}],
+        "answer": 0,
+        "hints": [
+          "Listen to the words again. What do they talk about?",
+          "Which picture shows that part?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Rain makes the soil wet, so the seed can soak up water. Which picture goes with these words?",
+        "options": [{"picture": "sun"}, {"picture": "rain"}, {"picture": "snowflake"}],
+        "answer": 1,
+        "hints": [
+          "Listen to the words again. What do they talk about?",
+          "Which picture shows that part?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Green leaves open up and soak up the sunlight. Which picture goes with these words?",
+        "options": [{"picture": "leaf"}, {"picture": "apple"}, {"picture": "rock"}],
+        "answer": 0,
+        "hints": [
+          "Listen to the words again. What do they talk about?",
+          "Which picture shows that part?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The plant grows a pretty flower. Which picture goes with these words?",
+        "options": [{"picture": "seed"}, {"picture": "carrot"}, {"picture": "flower"}],
+        "answer": 2,
+        "hints": [
+          "Listen to the words again. What do they talk about?",
+          "Which picture shows that part?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Some roots are good to eat. This root is orange and grows under the ground. Which picture goes with these words?",
+        "options": [{"picture": "banana"}, {"picture": "carrot"}, {"picture": "apple"}],
+        "answer": 1,
+        "hints": [
+          "Listen to the words again. What do they talk about?",
+          "Which picture shows that part?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the pictures in order to show how the plant grows.",
+        "items": [
+          {"picture": "seed", "text": "A seed in the soil"},
+          {"picture": "rain", "text": "Rain soaks the seed"},
+          {"picture": "plant", "text": "Green leaves open"},
+          {"picture": "flower", "text": "The plant grows flowers"}
+        ],
+        "hints": [
+          "What has to happen before a plant can grow?",
+          "Which comes first, the seed or the leaves?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the pictures in order to show how the plant grows.",
+        "items": [
+          {"picture": "seed", "text": "A pumpkin seed"},
+          {"picture": "plant", "text": "A little pumpkin plant"},
+          {"picture": "pumpkin", "text": "A big pumpkin"}
+        ],
+        "hints": [
+          "What has to happen before a plant can grow?",
+          "Which comes first, the seed or the leaves?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the pictures in order to show how the plant grows.",
+        "items": [
+          {"picture": "seed", "text": "A seed"},
+          {"picture": "plant", "text": "A small sprout"},
+          {"picture": "tree", "text": "A tall tree"}
+        ],
+        "hints": [
+          "What has to happen before a plant can grow?",
+          "Which comes first, the seed or the leaves?"
+        ]
+      },
+      {
+        "type": "draw",
+        "say": "Listen to the words. Draw a picture that shows them. A root grows down, down, down into the dirt. Draw it."
+      },
+      {"type": "draw", "say": "A green shoot pushes up out of the soil toward the sun. Draw it."},
+      {
+        "type": "draw",
+        "say": "A bean plant has flowers and long green bean pods. Draw it, and add one thing the words did not say."
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Bean window: Tape the bag with the bean and damp towel to a sunny window. Every two days your child draws what they see on writing paper, and you help them label 'root' and 'shoot' when they appear. At the end, line up their drawings: they are their own nonfiction pictures."
+      }
+    ]
+  }
+}

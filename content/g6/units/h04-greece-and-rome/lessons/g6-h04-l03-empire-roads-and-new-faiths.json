@@ -1,0 +1,134 @@
+{
+  "id": "g6-h04-l03",
+  "order": 3,
+  "title": "Empire, roads and new faiths",
+  "strand": "history",
+  "domain": "Geography",
+  "standards": ["D2.Geo.4.6-8", "D2.His.1.6-8"],
+  "objective": "Your child traces how decisions in Rome changed land and lives far away, and links events that explain how Judaism carried on and Christianity spread through the empire.",
+  "objectiveChild": "I can explain how Rome's roads and choices changed faraway places, and connect the events that helped faiths spread.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A map of the Roman Empire and some string",
+    "About 30 slips of paper",
+    "A path of 20 squares, 2 tokens and a die",
+    "A shallow box, sand, gravel, flat stones and water"
+  ],
+  "vocabulary": [
+    { "word": "empire", "meaning": "Many lands and peoples under one ruler." },
+    { "word": "Torah", "meaning": "The holiest texts of Judaism, the first five books of the Hebrew Bible." },
+    { "word": "covenant", "meaning": "A lasting promise. Jews believe that God made one with them." },
+    { "word": "synagogue", "meaning": "A place where Jews meet to pray, study and gather." },
+    { "word": "persecute", "meaning": "To treat people cruelly because of what they believe or who they are." },
+    { "word": "apostle", "meaning": "One of the early followers who carried the message about Jesus." }
+  ],
+  "prerequisites": ["g6-h03-l04", "g6-h04-l02"],
+  "checks": [
+    {
+      "id": "g6-h04-l03-c1",
+      "prompt": "Say: 'Rome wanted silver, grain and quick roads for the army. Choose one. How did it change land and daily life near Rome and far away?'",
+      "lookFor": "One decision with effects in more than one place, such as wheat fields in Egypt and ships at sea, or mines and enslaved labor in Spain and lead in Greenland's ice. Says who gained and who paid.",
+      "ifNotYet": "Take one decision card a day, and lay an effect card near Rome and one far from it on the map.",
+      "standards": ["D2.Geo.4.6-8"],
+      "milestone": "Traces how an economic choice changes places near and far."
+    },
+    {
+      "id": "g6-h04-l03-c2",
+      "prompt": "Say: 'Connect these for me: Roman roads, Jewish communities in many cities, Paul's letters, and Constantine in 313.'",
+      "lookFor": "Paul, a Jew, traveled the roads and seas and spoke first in synagogues; his letters linked small groups; the faith grew until Constantine made it legal. Beliefs are told fairly.",
+      "ifNotYet": "Lay out just two slips a day, put a string between them and say how one mattered to the other.",
+      "standards": ["D2.His.1.6-8"],
+      "milestone": "Explains connections among events in a wider setting."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-h04-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Empire, roads and new faiths",
+        "instructions_parent": "Keep the web of strings out of sight. A plain map is fine. In 4 and 5, look for beliefs told as Jews or Christians would tell them.",
+        "items": [
+          { "type": "problem", "text": "Why did Rome build its main roads? Name two other uses that people found for them.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "News goes 1,480 miles at 37 miles a day. How many days does it take?", "answer": "space", "space": 1.0 },
+          { "type": "problem", "text": "\"Rome needed grain.\" Name an effect in Egypt and an effect at sea.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What do Jews believe about God, in your own words? How did Jewish life go on after the Temple was destroyed?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "What do Christians believe about Jesus? Give two things that helped their faith to spread.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "What did Constantine change in 313? What did Theodosius change in 380?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "In the made-up land of Tal, the capital decides that every home must have blue tiles. Blue clay is found only in the far hills of Ede. Describe two effects in Ede, one good and one bad. Then name an idea that might travel back along the clay road.", "answer": "lines", "lines": 4 },
+          { "type": "problem", "text": "Draw a web with **Roman roads** in the middle and at least four linked events or changes. Write on each line how they're connected.", "answer": "space", "space": 2.4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "Rome's army built roads to move soldiers. Letters, goods and beliefs moved along them too.", "show": [{ "text": "soldiers" }, { "text": "letters" }, { "text": "beliefs" }] },
+      {
+        "type": "sort",
+        "say": "Rome gives free grain to many of its citizens. Where is each effect felt?",
+        "bins": [{ "text": "In the city of Rome" }, { "text": "Far away" }],
+        "items": [
+          { "text": "Fields in Egypt grow wheat for export", "bin": 1 },
+          { "text": "Citizens line up for grain", "bin": 0 },
+          { "text": "Farmers by the Nile load ships", "bin": 1 },
+          { "text": "The emperor is cheered in the streets", "bin": 0 }
+        ],
+        "hints": ["Where did the grain grow? Where was it eaten?", "Egypt sent the grain. People in Rome received it."]
+      },
+      {
+        "type": "choose",
+        "say": "Scientists found more lead in layers of Greenland ice from Roman times. What is the best explanation?",
+        "options": [
+          { "text": "Romans lived in Greenland" },
+          { "text": "Smoke from smelting silver drifted there" },
+          { "text": "The ice is made of lead" }
+        ],
+        "answer": 1,
+        "hints": ["What did Rome want for its coins?", "Silver ore held lead, and wind carried the dust far away."]
+      },
+      {
+        "type": "sort",
+        "say": "Which faith does each sentence describe?",
+        "bins": [{ "text": "Judaism" }, { "text": "Christianity" }],
+        "items": [
+          { "text": "Followers believe that Jesus is the Son of God", "bin": 1 },
+          { "text": "The Torah is at the center, and the Temple stood in Jerusalem", "bin": 0 },
+          { "text": "Paul wrote letters to its groups in many cities", "bin": 1 },
+          { "text": "People meet to pray and study in a synagogue", "bin": 0 }
+        ],
+        "hints": ["Who meets in a synagogue?", "Jews follow the Torah. Christians follow Jesus."]
+      },
+      {
+        "type": "order",
+        "say": "Put these in order, earliest first.",
+        "items": [{ "text": "Paul writes letters" }, { "text": "Rome destroys the Temple" }, { "text": "Constantine allows Christian worship" }, { "text": "Christianity becomes the official religion" }],
+        "hints": ["Paul wrote in the 50s, and the Temple fell in 70.", "Legal came before official: 313, then 380."]
+      },
+      {
+        "type": "choose",
+        "say": "Why could one letter reach people from many lands in the empire?",
+        "options": [
+          { "text": "Many of them shared the Greek language" },
+          { "text": "Everybody could read minds" },
+          { "text": "Letters were delivered free to every home" }
+        ],
+        "answer": 0,
+        "hints": ["What do you need besides a road?", "A traveler could be understood in many cities by speaking Greek."]
+      },
+      {
+        "type": "choose",
+        "say": "A message goes 30 miles a day. How far does it get in 12 days?",
+        "options": [
+          { "text": "42 miles" },
+          { "text": "300 miles" },
+          { "text": "360 miles" }
+        ],
+        "answer": 2,
+        "hints": ["Multiply the daily distance by the days.", "30 times 10 is 300. Add 2 more days."]
+      },
+      { "type": "done", "say": "You can follow a decision from Rome to the edge of the world!", "offscreen": "Find something in your home that changed a place far away. How?" }
+    ]
+  }
+}

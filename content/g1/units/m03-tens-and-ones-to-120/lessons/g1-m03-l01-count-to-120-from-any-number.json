@@ -1,0 +1,146 @@
+{
+  "id": "g1-m03-l01",
+  "order": 1,
+  "title": "Count to 120 from any number",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["1.NBT.A.1", "MP7"],
+  "objective": "Your child counts on by ones from any number up to 120, without going back to 1. They cross each new ten smoothly (59, 60, 61) and keep going past 100 the right way: 99, 100, 101 and 109, 110, 111, never 1010.",
+  "objectiveChild": "I can count to 120, starting at any number.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A 120 chart on paper: 12 rows of 10 boxes, numbered 1 to 120",
+    "A clear cup",
+    "About 30 dried beans or pennies",
+    "A small toy to hop along the chart",
+    "Sticky notes",
+    "Index cards",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "count on", "meaning": "Start at any number and keep saying the numbers that come next."},
+    {"word": "hundred", "meaning": "The number after 99. It is ten tens."},
+    {"word": "120 chart", "meaning": "A chart of the numbers 1 to 120 in rows of ten."}
+  ],
+  "prerequisites": ["g1-m01-l01", "k3-m08-l05"],
+  "checks": [
+    {
+      "id": "g1-m03-l01-c1",
+      "prompt": "Say: 'Start at 96 and count to 104.'",
+      "lookFor": "96, 97, 98, 99, 100, 101, 102, 103, 104, with no number skipped or made up at 100.",
+      "ifNotYet": "Hop the toy along the 120 chart from 95 to 105 for a few days, saying each number, then try again without the chart.",
+      "standards": ["1.NBT.A.1"],
+      "milestone": "Both counts right on one day, with no help at 100 or 110."
+    },
+    {
+      "id": "g1-m03-l01-c2",
+      "prompt": "Say: 'Start at 107 and count to 120.'",
+      "lookFor": "107, 108, 109, 110, 111 and on to 120, saying 'one hundred ten', not 'one hundred nine, one thousand ten'.",
+      "ifNotYet": "Point to the last row of the 120 chart and read it together every day for a week: 'one hundred eleven, one hundred twelve'. Then try again.",
+      "standards": ["1.NBT.A.1"],
+      "milestone": "Both counts right on one day, with no help at 100 or 110."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-m03-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Count to 120 from any number",
+        "instructions_parent": "Your child counts each run aloud, then writes the missing numbers in the boxes. They can use the 120 chart for problems 1 to 5 and should try the rest without it.",
+        "items": [
+          {"type": "equation", "expression": "18 ___ ___ ___ ___ ___ ___ 25", "text": "Count from 18 to 25."},
+          {"type": "equation", "expression": "46 ___ ___ ___ ___ ___ ___ 53", "text": "Count from 46 to 53."},
+          {"type": "equation", "expression": "77 ___ ___ ___ ___ ___ ___ 84", "text": "Aiko is counting pennies into her piggy bank. She is at 77. Count on to 84."},
+          {"type": "equation", "expression": "97 ___ ___ ___ ___ ___ 103", "text": "Count from 97 to 103."},
+          {"type": "problem", "text": "Tomás is on page 99 of his dinosaur book. What page comes next?", "answer": "box"},
+          {"type": "equation", "expression": "105 ___ ___ ___ ___ ___ ___ 112", "text": "Count from 105 to 112."},
+          {"type": "problem", "text": "At the school play, Grandpa sits in seat 109. Grandma sits in the next seat. What is her seat number?", "answer": "box"},
+          {"type": "problem", "text": "What number comes after 119?", "answer": "box"},
+          {"type": "equation", "expression": "113 ___ ___ ___ ___ ___ ___ 120", "text": "Count from 113 to 120."},
+          {"type": "problem", "text": "Tomás has counted 88 beans into a jar. He drops in 15 more, counting each one. What number does he say last?", "answer": "box"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Today we count past 100, all the way to 120.", "show": {"text": "99, 100, 101"}},
+      {
+        "type": "number-line",
+        "say": "Count on from 95. Which numbers are missing?",
+        "from": 95,
+        "to": 105,
+        "missing": [100, 101],
+        "options": [100, 101, 1000],
+        "hints": [
+          "Say the numbers out loud from 95. What comes right after 99?",
+          "After that new number, keep counting by ones, the way 0 is followed by 1, 2, 3."
+        ],
+        "praise": "You counted right over the top of 99."
+      },
+      {
+        "type": "number-line",
+        "say": "Count on from 104. Which numbers are missing?",
+        "from": 104,
+        "to": 114,
+        "missing": [109, 110],
+        "options": [109, 110, 1010],
+        "hints": [
+          "Say the numbers out loud from 104. What comes after 108?",
+          "Think of 8, 9 and the next ten. Count 98, 99, 100, then say the same kind of numbers after 108."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Count on from 112. Which numbers are missing?",
+        "from": 112,
+        "to": 120,
+        "missing": [116, 120],
+        "options": [116, 120, 200],
+        "hints": [
+          "Say the numbers from 112. What comes after 115?",
+          "The last one comes after 119. Think of 18, 19, 20. What comes after 119?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Count on from 56. Which number is missing?",
+        "from": 56,
+        "to": 64,
+        "missing": [60],
+        "options": [51, 60, 70],
+        "hints": [
+          "Say the numbers from 56. What comes after 59?",
+          "After 9 ones comes a new ten. 50 is 5 tens. What is the next ten after 50?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Lily counted 107, 108, 109, 1010. Which number comes after 109?",
+        "options": [{"text": "110"}, {"text": "1010"}, {"text": "200"}],
+        "answer": 0,
+        "hints": [
+          "Is 1010 a number we say when we count to 120? Look at the last rows of the 120 chart in your head.",
+          "After 99 comes 100. After 109 comes the next ten after 100. Which one has 3 digits and starts with 11?"
+        ],
+        "praise": "You found Lily's mistake and fixed it."
+      },
+      {
+        "type": "order",
+        "say": "Put these numbers in counting order.",
+        "items": [{"numeral": 99}, {"numeral": 101}, {"numeral": 110}, {"numeral": 120}],
+        "hints": [
+          "Which number do you say first when you count? Find the one with only 2 digits.",
+          "The others all start with 1 hundred. Look at the next digit: which is smaller, 0, 1 or 2?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You counted all the way to 120.",
+        "offscreen": "On a walk, count your steps out loud starting at 95, one number per step, and stop at 120."
+      }
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "id": "k2-u06-l07",
+  "order": 7,
+  "title": "Take-From Stories",
+  "strand": "math",
+  "domain": "operations",
+  "standards": ["K.OA.A.1", "K.OA.A.2"],
+  "skills": ["oa-word-problems", "oa-add-subtract-meaning", "mp-model"],
+  "foundations": ["ELOF P-MATH 6", "CA PLF Number Sense 2.2", "CA PLF Number Sense 2.4"],
+  "objective": "I can act out a story where some go away, and tell how many now.",
+  "objectiveChild": "I can act out a story where some go away, and tell how many now.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "10 counters or small toys",
+    "the five-frame mat (the fire truck or the chef's tray)",
+    "a small cup or bowl (the 'gone' cup)",
+    "numeral cards 0 to 5",
+    "5 real crackers or grapes (warm-up)",
+    "a toy kitchen or 5 play-dough 'muffins' (Day 2)"
+  ],
+  "manipulatives": ["five-frame", "ten-frame", "counters", "numeral-cards"],
+  "vocabulary": [
+    "at the start",
+    "and then",
+    "how many now",
+    "went away",
+    "take away",
+    "left",
+    "still there",
+    "fewer",
+    "less",
+    "smaller",
+    "gone",
+    "zero",
+    "none"
+  ],
+  "review": ["k2-u06-l06", "k2-u05-l05", "k2-u04-l07", "k2-u02-l06"],
+  "checks": [
+    {
+      "id": "k2-u06-l07-check",
+      "prompt": "During play this week, tell 5 take-from stories starting with 5 or fewer (for example 5 take away 2, 4 take away 1, 3 take away 3, 5 take away 4, 2 take away 1). Let your child use counters or fingers.",
+      "lookFor": "acts out 4 of 5, removes the right number, counts what is left, and answers correctly, including zero.",
+      "ifNotYet": "Almost: gets the answer when you prompt each step, or gets 2 or 3 of 5.\nNot yet: adds instead of taking away, or can't give the number left. Go back to \"1 goes away\" stories with real toys and starting numbers of 3.",
+      "standards": ["K.OA.A.1", "K.OA.A.2"],
+      "ifEasy": "Ask the second question: \"How many went away?\" Your child counts the \"gone\" cup.",
+      "milestone": "Acts out 4 of 5 take-from stories starting with 5 or fewer, using counters or fingers, and answers 'How many now?' correctly (including zero), on 3 different days, in 2 formats (story mat and fingers, the Day 2 bakery or the app)."
+    }
+  ],
+  "printablePdfs": ["printables/u06/k2-u06-l07.pdf"],
+  "printableSpec": {
+    "page_title": "And Then Some Went Away!",
+    "instructions_for_parent": "Read each story aloud. Your child acts it out first with real counters or fingers: put out the starting number, then take some away. The pictures show what is LEFT after the story; your child counts them to check and circles how many now. In the last box, your child draws 4 cookies, crosses out 1, and tells how many are left (3).",
+    "sections": [
+      {
+        "type": "count_and_circle",
+        "prompt": "The chef baked 5 muffins. And then 2 were eaten. Here are the muffins left. How many now?",
+        "items": [{"picture": "muffin", "count": 3, "choices": [2, 3, 5]}]
+      },
+      {
+        "type": "count_and_circle",
+        "prompt": "3 letters were in the mailbox. And then the mail carrier took 2 out. Here is what is left. How many now?",
+        "items": [{"picture": "envelope", "count": 1, "choices": [1, 2, 3]}]
+      },
+      {
+        "type": "count_and_circle",
+        "prompt": "The farmer had 4 apples. And then a horse ate 1. Here are the apples left. How many now?",
+        "items": [{"picture": "apple", "count": 3, "choices": [3, 4, 5]}]
+      },
+      {"type": "draw_box", "prompt": "Draw 4 cookies. Cross out 1. How many now?", "lines": 0}
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "story",
+        "say": "",
+        "pages": [
+          {"say": "At the start, the chef baked 5 muffins.", "picture": "chef"},
+          {"say": "And then the chef gave 2 muffins away.", "picture": "muffin"},
+          {"say": "How many now? 1, 2, 3. Three muffins left!", "picture": "muffin"}
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count the muffins left. How many now?",
+        "picture": "muffin",
+        "count": 3,
+        "arrangement": "line",
+        "options": [2, 3],
+        "answer": 3
+      },
+      {
+        "type": "show",
+        "say": "4 kids sit on the rug. And then 1 goes home.",
+        "show": {"picture": "kid"}
+      },
+      {
+        "type": "choose",
+        "say": "4, and then 1 goes away. How many now?",
+        "options": [{"dots": 5}, {"dots": 3}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "5 ducks, and then 3 swim away. How many now?",
+        "options": [{"dots": 2}, {"dots": 3}, {"dots": 5}],
+        "answer": 0
+      },
+      {
+        "type": "build",
+        "say": "Put 5 apples on the plate.",
+        "target": 5,
+        "container": "plate",
+        "item": "apple"
+      },
+      {
+        "type": "choose",
+        "say": "The farmer eats 1 apple. How many now?",
+        "options": [{"numeral": 6}, {"numeral": 4}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "3 cookies. Then all 3 are eaten. How many now?",
+        "options": [{"numeral": 3}, {"numeral": 0}, {"numeral": 1}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "2 letters, and then 1 is delivered. How many now?",
+        "options": [{"dots": 1}, {"dots": 2}, {"dots": 3}],
+        "answer": 0
+      },
+      {"type": "done", "say": "You acted out every story! Some went away, so there were fewer."}
+    ]
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "id": "k2-u02-l06",
+  "order": 6,
+  "title": "Numerals 0 to 5",
+  "strand": "math",
+  "domain": "counting-cardinality",
+  "standards": ["K.CC.A.3"],
+  "skills": ["cc-numeral-recognize", "cc-zero"],
+  "items": [
+    "cc-numeral-recognize.0",
+    "cc-numeral-recognize.1",
+    "cc-numeral-recognize.2",
+    "cc-numeral-recognize.3",
+    "cc-numeral-recognize.4",
+    "cc-numeral-recognize.5"
+  ],
+  "foundations": ["ELOF P-MATH 5", "CA PLF Number Sense 1.2"],
+  "objective": "I can read the numbers 0 to 5 and match each one to that many things. Zero means none.",
+  "objectiveChild": "I can read the numbers 0 to 5 and match each one to that many things. Zero means none.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "numeral cards 0-5",
+    "dot cards 0-5 (dice layout)",
+    "6 small bowls or cups (or an egg carton)",
+    "sticky notes and a marker",
+    "a small pile of dry pasta",
+    "cereal or buttons (15 or more)",
+    "a plate"
+  ],
+  "manipulatives": ["numeral-cards", "dot-cards", "five-frame"],
+  "vocabulary": [
+    "numeral",
+    "number",
+    "zero",
+    "none",
+    "how many",
+    "match",
+    "same",
+    "in order",
+    "one",
+    "two",
+    "three",
+    "four",
+    "five"
+  ],
+  "review": ["k2-u01-l06", "k2-u02-l05", "k2-u01-l07"],
+  "checks": [
+    {
+      "id": "k2-u02-l06-check",
+      "prompt": "During numeral bowls, the house hunt or the app, show the numeral cards 0 to 5 in mixed order. Ask, \"What number is this?\" Then, \"Put this many in the bowl\" (or \"Find the dot card that matches\").",
+      "lookFor": "names 5 of 6 numerals in mixed order and makes or matches the right set, including an empty set for 0.",
+      "ifNotYet": "Almost: names the numerals in order (0, 1, 2...) but not mixed, or names them and needs help making the set.\nNot yet: guesses at numeral names. Use the numeral-on-dots support every day, starting with 1, 2 and 3.",
+      "standards": ["K.CC.A.3"],
+      "ifEasy": "Numerals 6 to 10. Add 6, 7 and 8 cards to the bowls game. (These are taught in Unit 4, so treat it as a preview.)",
+      "milestone": "Names the numerals 0 to 5 in mixed order and matches each to a set or dot card, 5 of 6 correct, on 2 different days, in 2 formats (numeral bowls and the Day 2 house hunt or app)."
+    }
+  ],
+  "printablePdfs": ["printables/u02/k2-u02-l06.pdf"],
+  "printableSpec": {
+    "page_title": "Numerals 0 to 5",
+    "instructions_for_parent": "Read each line aloud. Your child counts each group and circles the numeral that tells how many. An empty box means 0. In the last box, you write a numeral from 0 to 5 and your child draws that many circles.",
+    "sections": [
+      {
+        "type": "count_and_circle",
+        "prompt": "Count. Circle the numeral that tells how many.",
+        "items": [
+          {"picture": "apple", "count": 3, "choices": [2, 3, 5]},
+          {"picture": "car", "count": 5, "choices": [4, 1, 5]},
+          {"picture": "ball", "count": 0, "choices": [0, 1, 3]},
+          {"picture": "duck", "count": 1, "choices": [1, 4, 2]},
+          {"picture": "cookie", "count": 4, "choices": [3, 4, 0]},
+          {"picture": "star", "count": 2, "choices": [5, 0, 2]}
+        ]
+      },
+      {
+        "type": "dot_card_row",
+        "prompt": "Point to each card. Say how many dots. Find the numeral card that matches.",
+        "cards": [2, 5, 0, 4, 1, 3]
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Your grown-up writes a numeral from 0 to 5 here. Draw that many circles.",
+        "lines": 0
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "This is the numeral 3. It means three things.",
+        "show": {"numeral": "3"}
+      },
+      {
+        "type": "choose",
+        "say": "Tap the numeral 2.",
+        "hints": ["Which numeral has a curve and a flat bottom?"],
+        "options": [{"numeral": "2"}, {"numeral": "5"}],
+        "answer": 0
+      },
+      {
+        "type": "count",
+        "say": "Count the ducks. Tap the numeral.",
+        "picture": "duck",
+        "count": 4,
+        "arrangement": "line",
+        "options": [4, 1],
+        "answer": 4
+      },
+      {"type": "show", "say": "This is zero. Zero means none.", "show": {"numeral": "0"}},
+      {
+        "type": "choose",
+        "say": "Tap the numeral that means none.",
+        "hints": ["Which one is round and empty, like an empty plate?"],
+        "options": [{"numeral": "4"}, {"numeral": "0"}, {"numeral": "1"}],
+        "answer": 1
+      },
+      {
+        "type": "flash",
+        "say": "Quick look! How many dots?",
+        "dots": 3,
+        "layout": "dice",
+        "flashMs": 2000,
+        "options": [3, 5],
+        "answer": 3
+      },
+      {
+        "type": "choose",
+        "say": "Tap the numeral 5.",
+        "hints": ["Which numeral has a hat on top and a round tummy?"],
+        "options": [{"numeral": "3"}, {"numeral": "5"}, {"numeral": "2"}],
+        "answer": 1
+      },
+      {
+        "type": "count",
+        "say": "Count the cars. Tap the numeral.",
+        "picture": "car",
+        "count": 2,
+        "arrangement": "scatter",
+        "options": [2, 4, 0],
+        "answer": 2
+      },
+      {"type": "show", "say": "This is the numeral 4.", "show": {"numeral": "4"}},
+      {
+        "type": "build",
+        "say": "Put 4 apples on the plate.",
+        "target": 4,
+        "container": "plate",
+        "item": "apple"
+      },
+      {"type": "done", "say": "You matched numerals to things. Now go hunt for numerals at home!"}
+    ]
+  }
+}

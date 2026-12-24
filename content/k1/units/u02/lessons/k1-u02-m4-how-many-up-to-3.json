@@ -1,0 +1,107 @@
+{
+  "id": "k1-u02-m4",
+  "order": 4,
+  "title": "How Many? Up to 3",
+  "strand": "math",
+  "domain": "counting",
+  "week": 8,
+  "standards": ["K.CC.B.4.b", "K.CC.B.5"],
+  "skills": ["cc-cardinality", "cc-how-many", "cc-zero"],
+  "foundations": ["P-MATH 3"],
+  "objective": "Counts up to 3 objects and answers how many with the last number said.",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "music for freeze dance",
+    "4 feeling faces drawn on a card",
+    "3 cups or spoons",
+    "3 counters (to print)",
+    "counting mat (to print)",
+    "How Many page (to print)",
+    "a small basket",
+    "3 small toys"
+  ],
+  "manipulatives": ["counters", "counting-mats"],
+  "vocabulary": ["how many", "count", "one", "two", "three", "none"],
+  "review": ["k1-u01-m3", "k1-u01-m4"],
+  "prerequisites": ["k1-u01-m3", "k1-u01-m4"],
+  "checks": [
+    {
+      "id": "k1-u02-m4-check",
+      "prompt": "on a review day, at snack or toy time, put out 3 things in a row. Say: Can you count these? How many are there? Then try a set of 2.",
+      "lookFor": "on their own, they touch each thing once while counting and answer \"how many?\" with the last number, without counting again, for both sets.",
+      "ifNotYet": "Not yet looks like: your child recounts, gives a different number, or skips or doubles. Not yet goes back to sets of 1 and 2 with the Scaffold moves on review days.",
+      "standards": ["K.CC.B.4.b", "K.CC.B.5"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u02-m4.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "How Many?",
+        "skill_ids": ["cc-cardinality", "cc-how-many"],
+        "instruction_for_parent": "Point to one box. Your child puts a counter on each picture as they count. Ask: How many? They answer with the last number. No writing.",
+        "layout": "grid",
+        "items": [
+          {"pictures": ["cup", "cup"], "count": 2, "task": "count and say how many"},
+          {"pictures": ["apple", "apple", "apple"], "count": 3, "task": "count and say how many"},
+          {"pictures": ["shoe"], "count": 1, "task": "count and say how many"},
+          {"pictures": ["spoon", "spoon", "spoon"], "count": 3, "task": "count and say how many"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 3,
+    "parentIntro": "Sit beside your child. Count, then say how many. Touch each one on the screen with them.",
+    "screens": [
+      {
+        "type": "count",
+        "say": "Touch and count the ducks. How many?",
+        "hints": [
+          "Let's count again. Touch each duck.",
+          "Touch each duck and count with me. What was the last number you said?",
+          "1, 2. Two ducks! You say it: two."
+        ],
+        "praise": "Two ducks! The last number told you.",
+        "parentCard": "Thumbs up if your child says two, not a recount.",
+        "picture": "duck",
+        "count": 2,
+        "arrangement": "line",
+        "options": [1, 2, 3],
+        "answer": 2
+      },
+      {
+        "type": "choose",
+        "say": "Tap the plate with 3 apples.",
+        "hints": [
+          "Hmm, let's look again. Which plate has 3?",
+          "Count this plate with me.",
+          "1, 2, 3. This plate has three. Tap it."
+        ],
+        "praise": "You found three apples!",
+        "parentCard": "Ask: How many on the other plate?",
+        "options": [{"picture": "apples-1"}, {"picture": "apples-3"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Tap the plate with none.",
+        "hints": [
+          "Hmm, let's look again. Which plate has none?",
+          "Which plate is all gone?",
+          "This plate has none. All gone! Tap it."
+        ],
+        "praise": "None! You found the empty plate.",
+        "parentCard": "Say: none, all gone.",
+        "options": [{"picture": "apples-2"}, {"picture": "plate-empty"}],
+        "answer": 1
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's count things at home.",
+        "offscreen": "Counting Basket"
+      }
+    ]
+  }
+}

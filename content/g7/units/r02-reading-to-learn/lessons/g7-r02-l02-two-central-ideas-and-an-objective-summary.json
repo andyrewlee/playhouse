@@ -1,0 +1,188 @@
+{
+  "id": "g7-r02-l02",
+  "order": 2,
+  "title": "Two central ideas and an objective summary",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.7.2", "RI.7.1"],
+  "objective": "Your child determines two central ideas in an article about the Great Stink of 1858 and London's new sewers, and analyzes how each idea is introduced, built and paid off over the course of the text, citing evidence for each. They write an objective summary that covers both ideas in their own words with no opinions.",
+  "objectiveChild": "I can find two central ideas in a text, show how each one develops from section to section, and write a summary with none of my opinions in it.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The article The Great Stink, printed in large type",
+    "Two pieces of yarn or string in two colors",
+    "Tape or clothespins",
+    "Sticky notes",
+    "Index cards",
+    "A red pencil",
+    "A pencil",
+    "A scrap of paper",
+    "Two articles from a newspaper or magazine",
+    "A timer"
+  ],
+  "vocabulary": [
+    {"word": "central idea", "meaning": "A big point a text keeps showing and building, said as a full sentence, not just a topic."},
+    {"word": "develop", "meaning": "To build an idea over a text: plant it, add to it and pay it off."},
+    {"word": "objective summary", "meaning": "A short, accurate retelling of a text's main ideas and key points in your own words, with none of your opinions."},
+    {"word": "miasma theory", "meaning": "The old, wrong idea that diseases spread through foul-smelling air."},
+    {"word": "sewage", "meaning": "Waste water from toilets, sinks and drains."},
+    {"word": "intercepting sewer", "meaning": "A large sewer that catches waste from smaller sewers before it reaches a river."}
+  ],
+  "prerequisites": ["g7-r02-l01", "g6-r02-l02"],
+  "checks": [
+    {
+      "id": "g7-r02-l02-c1",
+      "prompt": "Ask: 'What are two central ideas of The Great Stink? Give one piece of evidence for each.'",
+      "lookFor": "Two full-sentence ideas such as: it took a crisis the powerful could not ignore to make London fix its sewers (\"In about eighteen days, Parliament passed a law\"); the sewers ended cholera outbreaks even though they were built to fight the wrong cause (\"they stopped a disease that spread through water instead\").",
+      "ifNotYet": "Ask 'Why did London finally act in 1858?' and 'Did the sewers work for the reason their builders thought?' Turn each answer into a sentence, then find a quote for it.",
+      "standards": ["RI.7.2", "RI.7.1"],
+      "milestone": "Determines two central ideas and supports each with evidence."
+    },
+    {
+      "id": "g7-r02-l02-c2",
+      "prompt": "Ask: 'How does the idea about the wrong theory of disease develop over the course of the article? Where is it planted, where does it grow and where does it pay off?'",
+      "lookFor": "Planted in A river full of waste (the miasma theory and John Snow's pump), grows in Parliament holds its nose (lawmakers fear the smell is deadly), pays off in An unexpected cure (the 1866 outbreak shows the disease was in the water, and the sewers worked by keeping sewage out of drinking water).",
+      "ifNotYet": "Highlight every mention of cholera, smell or water together, then put the highlights in order and ask 'What changes from the first one to the last one?'",
+      "standards": ["RI.7.2"],
+      "milestone": "Analyzes how a central idea develops over the course of a text."
+    },
+    {
+      "id": "g7-r02-l02-c3",
+      "prompt": "Ask your child to summarize the article in four or five sentences, then read it back and check it for opinions.",
+      "lookFor": "Covers both central ideas and the key events in order (the Great Stink, the quick law, Bazalgette's sewers, the 1866 outbreak and the water conclusion), in your child's own words, with no opinion words.",
+      "ifNotYet": "Use the section headlines as the skeleton of the summary, then read it aloud one sentence at a time asking 'Is this the text, or is this me?'",
+      "standards": ["RI.7.2"],
+      "milestone": "Writes an objective summary of an informational text."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-r02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Two central ideas and an objective summary",
+        "instructions_parent": "Reread the article, with your child reading Parliament holds its nose and An unexpected cure aloud. Then read each question aloud and let your child answer in writing.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "What was the Great Stink, and what caused it?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why had the sewers been emptying into the Thames?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What is the miasma theory, according to the article?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What did John Snow find in 1854, and what did he conclude?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Quote the sentence that shows how fast Parliament acted once the smell reached it.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name one central idea of the article. Give two details, from two different sections, that develop it.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Hiroshi tells his class that the article has only one central idea: London fixed its sewers. Name the second central idea, and explain where the article first plants it and where it pays off.", "answer": "lines", "lines": 5},
+          {"type": "problem", "text": "Which section develops both central ideas at once? Explain how.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Oluwaseun wrote this sentence for a class history wiki: \"The foolish lawmakers waited for years and only acted when their own noses suffered.\" Rewrite it so it is objective.", "answer": "lines", "lines": 2},
+          {"type": "write", "text": "Your neighbor Mr. Lindgren missed a TV documentary about London's sewers. Write him an objective summary of the article in five or six sentences that covers both central ideas.", "lines": 6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read The Great Stink together before this game. Your child picks the two central ideas, chooses a detail that develops one of them, sorts details by the idea they build, picks an objective summary sentence and orders the steps in one idea's development.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Many articles carry two big ideas at once. Today you'll find both, watch each one grow and summarize without opinions.",
+        "show": {"text": "Two central ideas, traced from start to finish"}
+      },
+      {
+        "type": "choose",
+        "say": "Which pair states two central ideas of The Great Stink?",
+        "options": [
+          {"text": "Sewers. Cholera."},
+          {"text": "A crisis that reached Parliament finally made London fix its sewers. The sewers ended cholera outbreaks even though they were built to fight the wrong cause."},
+          {"text": "The main system opened in 1865. More than 300 million bricks were used."}
+        ],
+        "answer": 1,
+        "hints": [
+          "A central idea is a full sentence about what the text keeps showing. Which choice is only topics? Which is only details?",
+          "Which pair could be supported by evidence from several sections of the article?"
+        ],
+        "praise": "Yes. Those are full ideas, and each one runs through several sections."
+      },
+      {
+        "type": "choose",
+        "say": "Which detail pays off the idea that the sewers worked for a different reason than their builders thought?",
+        "options": [
+          {"text": "Officials who studied the 1866 outbreak concluded that the disease was in the water."},
+          {"text": "Workers built embankments that made room for roads and gardens on top."},
+          {"text": "Lawmakers soaked the curtains of Parliament in chloride of lime."}
+        ],
+        "answer": 0,
+        "hints": [
+          "The builders thought cholera spread through bad air. Which detail shows what really spread it?",
+          "Look in the last section, An unexpected cure."
+        ],
+        "praise": "Right. That detail shows the real cause was water, so the sewers worked in an unexpected way."
+      },
+      {
+        "type": "sort",
+        "say": "Which central idea does each detail build?",
+        "bins": [{"text": "A crisis made London act"}, {"text": "The sewers worked despite a wrong theory"}],
+        "items": [
+          {"text": "For years the plans had stalled over the cost.", "bin": 0},
+          {"text": "Parliament passed a law in about eighteen days.", "bin": 0},
+          {"text": "Most doctors believed cholera spread through foul-smelling air.", "bin": 1},
+          {"text": "John Snow argued that cholera spread through dirty water.", "bin": 1}
+        ],
+        "hints": [
+          "Ask for each detail: is it about why and how fast London acted, or about what caused cholera?",
+          "Details about delay and speed build the first idea. Details about air and water build the second."
+        ],
+        "praise": "Nice work. You matched each detail to the idea it helps build."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence belongs in an objective summary?",
+        "options": [
+          {"text": "The lawmakers were selfish and only cared once their own noses suffered."},
+          {"text": "Bazalgette's amazing sewers were the best thing ever built in London."},
+          {"text": "After the smell reached Parliament, lawmakers passed a law to rebuild London's sewers."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Look for words that show feelings or judgments, like selfish or amazing.",
+          "Which sentence only reports what the article says happened?"
+        ],
+        "praise": "Exactly. It reports the text accurately with no opinion words."
+      },
+      {
+        "type": "order",
+        "say": "Put the development of the second central idea in order, as the article builds it.",
+        "items": [
+          {"text": "Most experts believe cholera spreads through bad air."},
+          {"text": "John Snow argues that it spreads through dirty water."},
+          {"text": "Parliament acts because it fears the smell is deadly."},
+          {"text": "The 1866 outbreak shows the disease was in the water."}
+        ],
+        "hints": [
+          "What did people believe before anyone disagreed?",
+          "The idea pays off in the last section. Which event comes last?"
+        ],
+        "praise": "Well done. You traced the idea from where it is planted to where it pays off."
+      },
+      {
+        "type": "choose",
+        "say": "Which section develops both central ideas at the same time?",
+        "options": [
+          {"text": "Bazalgette's plan"},
+          {"text": "Parliament holds its nose"},
+          {"text": "The last paragraph about the new tunnel"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Which section shows a crisis making people act quickly?",
+          "In that same section, why were the lawmakers afraid of the smell?"
+        ],
+        "praise": "Yes. It shows the crisis and the belief that bad air carried disease, all at once."
+      },
+      {
+        "type": "done",
+        "say": "You found two central ideas, traced how each grew and kept your summary objective!",
+        "offscreen": "Tell your grown-up about a show or game you like: two big ideas it is about, then a three-sentence summary with no opinions."
+      }
+    ]
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "id": "g7-s04-l01",
+  "order": 1,
+  "title": "One parent or two?",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-LS3-2", "MS-LS1-4"],
+  "objective": "Your child models reproduction with one parent and with two, and uses a Punnett square to predict chances. They explain why one way gives copies and the other gives variety, and argue with evidence how plant parts and animal behavior raise the odds of having young.",
+  "objectiveChild": "I can model why some young are copies and others are a mix, and explain how plants and animals raise their chances of having young.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A coin and a die",
+    "16 small cards and about 45 slips of paper",
+    "Colored pencils and graph paper",
+    "A strawberry and a flower to look at, if you can"
+  ],
+  "vocabulary": [
+    { "word": "asexual reproduction", "meaning": "Making young from one parent. The young have the same genes as the parent." },
+    { "word": "sexual reproduction", "meaning": "Making young from two parents, each giving half of the genes." },
+    { "word": "allele", "meaning": "One version of a gene, such as the horned or hornless version." },
+    { "word": "Punnett square", "meaning": "A small table that shows which pairs of alleles the young could get, and how likely each is." },
+    { "word": "pollination", "meaning": "Pollen landing on the part of a flower that leads to its eggs." }
+  ],
+  "prerequisites": ["g7-s01-l04"],
+  "checks": [
+    {
+      "id": "g7-s04-l01-c1",
+      "prompt": "Say: 'One rabbit is Bb and the other is Bb. B is brown and wins over b, white. Show me all the ways a baby can turn out, and tell me the chance of white. Then tell me how that's different from a plant that grew from a cutting.'",
+      "lookFor": "A square with BB, Bb, Bb, bb and 1 in 4 for white. A cutting has one parent, so it has the same genes and there's nothing to work out.",
+      "ifNotYet": "Flip two coins marked B and b twenty times, tally the pairs, and fill in the square from the tally.",
+      "standards": ["MS-LS3-2"],
+      "milestone": "Models why offspring of one parent are copies and offspring of two parents vary."
+    },
+    {
+      "id": "g7-s04-l01-c2",
+      "prompt": "Say: 'A bird spends weeks building a nest and guarding it. A plant spends a lot of its sugar on nectar that it never uses. Argue that each is worth it.'",
+      "lookFor": "The nest and guarding mean that more eggs survive; the nectar brings insects that move pollen, so more seeds form. Names evidence that would show it, such as counting with and without.",
+      "ifNotYet": "Go back to the bee numbers. Ask 'How many fruits with bees, and how many without? So what did the nectar buy?'",
+      "standards": ["MS-LS1-4"],
+      "milestone": "Argues with evidence how behaviors and structures raise the odds of reproduction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-s04-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "One parent or two?",
+        "instructions_parent": "Put the cards away. In 4, ask for the reason behind each answer.",
+        "items": [
+          { "type": "problem", "text": "A new potato plant grows from a piece of an old potato. How do its genes compare with the old plant's? What is this kind of reproduction called?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "How much of its genes does a puppy get from each parent? Why do puppies in one litter differ?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "In zibs, L (long tail) wins over l (short tail). One parent is Ll and the other is ll. Draw a Punnett square. What is the chance of a long tail?", "answer": "space", "space": 1.4 },
+          { "type": "problem", "text": "Those two parents have 12 young. About how many should have long tails? Would you be surprised by 5? By 0?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Two spotted zibs have a plain one. What letters must the parents have? How do you know?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Nearly all of the bananas in many supermarkets are copies of one kind of plant. Give one advantage and one danger.", "answer": "lines", "lines": 2 },
+          { "type": "match", "text": "Match each to how it raises the chance of having young.", "left": ["sweet-smelling flower", "burr with hooks", "penguin holds its egg", "frog calls all night"], "right": ["spreads seeds", "brings a mate", "brings insects", "keeps young warm"] },
+          { "type": "problem", "text": "Here are results for 40 flowers of one plant. Write a claim, the evidence and the reasoning. What had to be kept the same?", "visual": { "kind": "table", "rows": [["", "Flowers", "Fruits"], ["Bees kept off", "20", "6"], ["Bees let in", "20", "17"]] }, "answer": "lines", "lines": 5 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "Some young have one parent. Some have two. Let's see what difference it makes.", "show": [{ "text": "one parent: a copy" }, { "text": "two parents: a mix" }] },
+      {
+        "type": "sort",
+        "say": "Is it a copy of one parent, or a mix of two?",
+        "bins": [{ "text": "A copy" }, { "text": "A mix" }],
+        "items": [
+          { "text": "a strawberry plant from a runner", "bin": 0 },
+          { "text": "a kitten", "bin": 1 },
+          { "text": "a bacterium that splits", "bin": 0 },
+          { "text": "a chick from an egg", "bin": 1 }
+        ],
+        "hints": ["Ask how many parents gave genes.", "Runners and splitting need only one parent."]
+      },
+      {
+        "type": "choose",
+        "say": "One parent is Hh and the other is Hh. H is horns. What is the chance of a young one with no horns, hh?",
+        "options": [{ "text": "0" }, { "text": "1 in 4" }, { "text": "3 in 4" }],
+        "answer": 1,
+        "hints": ["Draw the four boxes.", "How many of the four boxes have two small letters?"]
+      },
+      {
+        "type": "choose",
+        "say": "Both parents have horns, and one young zib has none. How?",
+        "options": [
+          { "text": "Each parent carried an h that didn't show" },
+          { "text": "It lost its horns" },
+          { "text": "It isn't possible" }
+        ],
+        "answer": 0,
+        "hints": ["What do the letters Hh look like on the outside?", "A small h can hide behind a capital H. What if the young one gets two?"]
+      },
+      {
+        "type": "choose",
+        "say": "A new disease hits a field where every plant is a copy of one plant. What is most likely?",
+        "options": [
+          { "text": "About half will die" },
+          { "text": "Each plant will react in its own way" },
+          { "text": "They'll all do about the same, well or badly" }
+        ],
+        "answer": 2,
+        "hints": ["What happened to the four copies when you rolled?", "Same genes, same weak point."]
+      },
+      {
+        "type": "choose",
+        "say": "Which test would show that blue things cause more visits to a bower?",
+        "options": [
+          { "text": "Look at one very blue bower" },
+          { "text": "Add blue things to some bowers, not others, and count the visits" },
+          { "text": "Ask which bower is prettiest" }
+        ],
+        "answer": 1,
+        "hints": ["A fair test changes one thing.", "You need something to compare with."]
+      },
+      {
+        "type": "place",
+        "say": "Match each one to what it helps with.",
+        "items": [{ "text": "nectar" }, { "text": "tasty fruit" }, { "text": "nest" }],
+        "spots": [{ "text": "keeps eggs safe" }, { "text": "brings insects with pollen" }, { "text": "gets seeds carried away" }],
+        "answer": [1, 2, 0],
+        "hints": ["Who comes for each one, and what do they carry off?", "Bees drink nectar. Birds eat fruit and drop the seeds."]
+      },
+      { "type": "done", "say": "You can tell copies from mixes, and work out the chances!", "offscreen": "Look inside a real flower. Find the pollen, and find the place where pollen has to land." }
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "id": "g7-h04-l01",
+  "order": 1,
+  "title": "World War I",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.His.15.6-8", "D2.His.14.6-8"],
+  "objective": "Your child orders the events of July 1914, separates the spark from deep causes, weighs which had the most influence, and explains effects of the war in Europe and beyond.",
+  "objectiveChild": "I can explain what set off World War I, argue which cause mattered most, and name effects that reached around the world.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "16 slips of paper, some in a second color",
+    "10 dominoes or small books",
+    "A map of Europe in 1914",
+    "20 coins or beans and a die",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "alliance", "meaning": "A promise between countries to help each other, often in war." },
+    { "word": "militarism", "meaning": "The belief that a country should build up strong forces and be ready to use them." },
+    { "word": "nationalism", "meaning": "Strong loyalty to one's nation, sometimes placed above everything else." },
+    { "word": "mobilize", "meaning": "To call up soldiers and get an army ready to fight." },
+    { "word": "spark", "meaning": "The event that sets something off, when deeper causes are already there." }
+  ],
+  "prerequisites": ["g7-h03-l04", "g7-h03-l01"],
+  "checks": [
+    {
+      "id": "g7-h04-l01-c1",
+      "prompt": "Say: 'A book claims that a driver's wrong turn caused World War I. How much weight would you give that, compared with alliances, arms or the choices leaders made in July?'",
+      "lookFor": "Treats the wrong turn and shooting as the spark that decided when, gives more weight to at least one deeper cause or decision, and says why it outweighs the spark.",
+      "ifNotYet": "Lay out the event cards and take one away at a time. Ask 'What would each leader do now?' Then give out 10 coins again.",
+      "standards": ["D2.His.15.6-8"],
+      "milestone": "Evaluates the relative influence of causes."
+    },
+    {
+      "id": "g7-h04-l01-c2",
+      "prompt": "Say: 'Tell me two causes of World War I and two effects. One effect must be on people who lived outside Europe.'",
+      "lookFor": "Two true causes, such as alliances and nationalism, and two effects, one of them outside Europe, such as colonial soldiers and carriers dying, or people beginning to question colonial rule.",
+      "ifNotYet": "Draw the pond with its three rings and fill one ring each day.",
+      "standards": ["D2.His.14.6-8"],
+      "milestone": "Explains multiple causes and effects."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-h04-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "World War I",
+        "instructions_parent": "Put the cards and coins away first. In 5, any cause can win if the reason is good and another cause is weighed against it.",
+        "items": [
+          { "type": "problem", "text": "What happened in Sarajevo on June 28, 1914?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What was Germany's \"blank check\", and why did it matter?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Explain how alliances could turn a war between two countries into a war among many.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Draw a diagram with a spark, three deep causes, and arrows that show how they connect.", "answer": "space", "space": 2.6 },
+          { "type": "problem", "text": "Which deep cause do you think had the most influence? Give a reason, and say why another had less.", "answer": "lines", "lines": 4 },
+          { "type": "problem", "text": "Name an effect of the war on Europe and an effect on people outside Europe.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why did the war plans of 1914 make it harder for leaders to stop and talk?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Two friends stop speaking after one of them spills a drink. A third friend says, \"It wasn't about the drink.\" What kinds of causes should they look for, and how could they decide which mattered most?", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "A shooting in June. A world at war by August. What happened in between?", "show": [{ "text": "June 28" }, { "text": "37 days" }, { "text": "August 4" }] },
+      {
+        "type": "order",
+        "say": "Put the crisis in order, from first to last.",
+        "items": [{ "text": "The archduke is shot" }, { "text": "Germany promises to back Austria-Hungary" }, { "text": "Austria-Hungary declares war on Serbia" }, { "text": "Russia calls up its army" }, { "text": "Britain declares war" }],
+        "hints": ["Before it attacked Serbia, Austria-Hungary asked a strong friend for help.", "Russia moved after its friend Serbia was attacked. Britain came in last, over Belgium."]
+      },
+      {
+        "type": "sort",
+        "say": "Is it the spark, or fuel that was already there?",
+        "bins": [{ "text": "Spark" }, { "text": "Fuel" }],
+        "items": [
+          { "text": "the shooting in Sarajevo", "bin": 0 },
+          { "text": "alliances", "bin": 1 },
+          { "text": "rivalry over empires", "bin": 1 },
+          { "text": "a race to build warships", "bin": 1 }
+        ],
+        "hints": ["Which one happened on a single day?", "Fuel builds up over years."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence weighs the causes best?",
+        "options": [{ "text": "The shooting decided when, but the alliances and war plans made it spread" }, { "text": "Everything was a cause" }, { "text": "The driver took a wrong turn" }],
+        "answer": 0,
+        "hints": ["Which one says what each cause did?", "Look for a comparison between two causes."]
+      },
+      {
+        "type": "choose",
+        "say": "Italy had an alliance too, but it stayed out in 1914. What does that tell you?",
+        "options": [{ "text": "Alliances meant nothing" }, { "text": "Italy was not a country yet" }, { "text": "An alliance pushed leaders, but they still had a choice" }],
+        "answer": 2,
+        "hints": ["Did the promise force Italy in?", "Dominoes can't decide. What can people do?"]
+      },
+      {
+        "type": "choose",
+        "say": "Why did so many soldiers from India and Africa fight in this war?",
+        "options": [{ "text": "They lived next to Serbia" }, { "text": "They were ruled by countries that were at war" }, { "text": "They started it" }],
+        "answer": 1,
+        "hints": ["Who ruled India in 1914?", "When an empire goes to war, who goes with it?"]
+      },
+      {
+        "type": "place",
+        "say": "Match each effect with where it was felt.",
+        "items": [{ "text": "blamed and made to pay" }, { "text": "its emperor fell in a revolution in 1917" }, { "text": "sent soldiers, but wasn't given its freedom" }],
+        "spots": [{ "text": "India" }, { "text": "Germany" }, { "text": "Russia" }],
+        "answer": [1, 2, 0],
+        "hints": ["Who lost, and what did the treaty at Versailles say?", "The Tsar ruled one of these. Britain ruled another."]
+      },
+      { "type": "done", "say": "You can tell the spark from the fuel, and weigh them.", "offscreen": "Think of a quarrel in a book you like. What was the spark? What was the fuel?" }
+    ]
+  }
+}

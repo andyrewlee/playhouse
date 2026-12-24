@@ -1,0 +1,191 @@
+{
+  "id": "g8-w01-l01",
+  "order": 1,
+  "title": "Introducing a claim and distinguishing it from opposing claims",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.8.1.a"],
+  "objective": "Your child writes an introduction that states a precise claim, names the opposing and alternate claims a reader is likely to hold and shows exactly how the writer's claim differs from each. Your child organizes the reasons, the evidence and the answers to the other claims in a logical order and can explain why each part sits where it does.",
+  "objectiveChild": "I can introduce my claim, name the other claims people make and show exactly how mine is different, and organize my argument in an order I can explain.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Two copies of the model piece Riverton Should Let Students Ride City Buses for Free in this lesson, printed in large type",
+    "Four paper plates or sheets of paper",
+    "Slices of pizza, cookies or another treat",
+    "14 quarters or paper slips",
+    "Sticky notes in three colors",
+    "Index cards",
+    "A marker",
+    "Scissors",
+    "Masking tape",
+    "A phone timer",
+    "10 coins",
+    "Lined paper",
+    "A pencil",
+    "A folder for your child's writing"
+  ],
+  "vocabulary": [
+    {"word": "claim", "meaning": "The main point a writer argues for. It is precise enough that a reasonable person could disagree with it."},
+    {"word": "opposing claim", "meaning": "A claim that rejects yours, such as 'Fares should stay the same for everyone' when you argue for free student rides. It is also called a counterclaim."},
+    {"word": "alternate claim", "meaning": "A different answer to the same problem, such as a half-price pass instead of free rides."},
+    {"word": "distinguish", "meaning": "To show exactly how two things differ. A writer distinguishes a claim by naming another claim and stating the difference, not just saying that people disagree."},
+    {"word": "rebuttal", "meaning": "The part of an argument that answers an opposing or alternate claim with reasons and evidence."},
+    {"word": "logical order", "meaning": "An order a writer chooses on purpose and can defend, such as saving the strongest reason for last or answering an objection where the reader is already thinking about it."}
+  ],
+  "prerequisites": ["g7-w01-l01"],
+  "checks": [
+    {
+      "id": "g8-w01-l01-c1",
+      "prompt": "Say each claim and ask your child for the strongest opposing claim, one alternate claim and a sentence that distinguishes the first claim from the alternate: 'Our school should replace paper textbooks with tablets.' 'Our town should turn the empty lot on Main Street into a farmers market.' 'Our family should limit screens to one hour on school nights.'",
+      "lookFor": "An opposing claim with a real reason, such as 'Paper textbooks are cheaper and never run out of battery,' an alternate claim that offers a different fix, such as 'The school should buy tablets only for subjects whose books change often,' and a distinguishing sentence such as 'Unlike buying tablets for a few subjects, a full switch would lighten every backpack.'",
+      "ifNotYet": "Ask 'Who would say no, and why?' for the opposing claim, then 'What is a third idea that is neither yes nor no?' for the alternate. Give the frame 'Unlike ___, my claim ___' for the distinguishing sentence.",
+      "standards": ["W.8.1.a"],
+      "milestone": "Names opposing and alternate claims and states how a claim differs from them."
+    },
+    {
+      "id": "g8-w01-l01-c2",
+      "prompt": "Write these on separate cards and mix them up. Claim: 'Our school should start a free after-school tutoring program run by high school volunteers.' Reasons: 'Many students need homework help that families cannot always give.' 'Volunteers would gain experience and service hours.' Evidence: 'In a survey of 300 students, 118 said they often get stuck on homework with no one to ask.' 'The high school requires 40 service hours to graduate.' Opposing claim: 'The school cannot supervise one more program after hours.' Alternate claim: 'The school should pay for an online tutoring website instead.' Say: 'Build an outline a reader could follow. Where does each of the other claims go, and why there?'",
+      "lookFor": "The claim at the top, each reason with its own evidence beneath it, the opposing claim followed by a response, the alternate claim answered where it fits (such as beside the first reason, since an online site also offers homework help) and a placement your child can explain.",
+      "ifNotYet": "Lay out Daniel's reverse outline from Day 1 beside the cards and ask 'Where did Daniel answer the half-price pass? Why there? Which of your reasons is the online site closest to?'",
+      "standards": ["W.8.1.a"],
+      "milestone": "Organizes reasons, evidence and answers to two other claims in an order they can explain."
+    },
+    {
+      "id": "g8-w01-l01-c3",
+      "prompt": "Say: 'Read me the introduction for your own argument. Then tell me where you will answer each other claim you named, and why.'",
+      "lookFor": "An introduction with a hook and background, a precise claim, at least one opposing or alternate claim named fairly, a sentence that shows exactly how the claim differs, and a preview. A plan for answering each other claim, with a reason for each placement.",
+      "ifNotYet": "Write four labels down the side of a page: My claim, Their claim, The difference, Where I answer it. Your child fills in each one aloud, you jot key words, and then your child rewrites the introduction from the notes.",
+      "standards": ["W.8.1.a"],
+      "milestone": "Writes an introduction that distinguishes the claim from other claims, without help."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-w01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Introducing a claim and distinguishing it from opposing claims",
+        "instructions_parent": "Your child works through the page and writes each answer on the lines. Read any item aloud if it helps. Item 9 is done on your child's own argument; tick Done when the introduction and outline are finished.",
+        "items": [
+          {"type": "problem", "text": "Haruto tells the town council: \"Our town should build a covered skate park behind the community center.\" Write the strongest opposing claim.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "For Haruto's claim in item 1, write an alternate claim.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write one sentence that distinguishes Haruto's claim in item 1 from your alternate claim in item 2. Use unlike or while.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Nadia's school squeezes 600 students into one 30-minute lunch. Label each claim as claim, opposing claim or alternate claim, if Nadia's claim is \"Our school should serve lunch in two shorter periods instead of one long one\":\n(a) ______________ \"Our school should keep one lunch period, because two periods would cut into class time.\"\n(b) ______________ \"Our school should serve lunch in two shorter periods instead of one long one.\"\n(c) ______________ \"Our school should keep one lunch period but add a second serving line.\"", "answer": "none"},
+          {"type": "choice", "text": "Which sentence distinguishes Nadia's claim most clearly?", "choices": ["(a) \"There are other ideas, but mine is better.\"", "(b) \"Some people might not like this idea.\"", "(c) \"Adding a second serving line would shorten the wait, but only two lunch periods would also make the crowded cafeteria safe and calm.\""]},
+          {"type": "problem", "text": "Find the claim, the opposing claim and the alternate claim in this introduction: \"Every spring, the town floods the low end of Cedar Street. Some residents say the town should simply rebuild the road higher. Others want to buy out the homes and turn the land into a park. The town should instead build a rain garden and wider storm drains, which would protect the homes and keep the road where it is.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Put these parts in a logical order and explain your choice: Conclusion. Reason: costs less than rebuilding (answer the alternate claim here). Introduction. Opposing claim and response. Reason: protects homes (the strongest reason).", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Kofi wrote this introduction for a letter to the principal, and it has a problem. Find it and fix it: \"Some people disagree about recess. But I think middle school students should have recess.\"", "answer": "lines", "lines": 4},
+          {"type": "oral", "text": "Finish the introduction for your own argument if you didn't on day 1. Then make an outline that shows where you will answer each other claim, and write one sentence explaining each choice."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Riverton Should Let Students Ride City Buses for Free together before this game. Your child finds Daniel's claim, picks the sentence that distinguishes it from the half-price pass, sorts claims, orders Daniel's outline and explains where Daniel answers the cost objection.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A strong argument states a precise claim and shows exactly how it differs from the other claims people make.",
+        "show": {"text": "My claim   |   Their claims   |   The difference"}
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is Daniel's claim?",
+        "options": [
+          {"text": "A round trip on the bus costs $3.50."},
+          {"text": "Riverton should let every student under 18 ride city buses for free."},
+          {"text": "Some council members argue that fares should stay the same for everyone."}
+        ],
+        "answer": 1,
+        "hints": [
+          "A claim is what the writer wants to happen. Which sentence is a plain fact, and which reports someone else's view?",
+          "Look for the sentence that says what Daniel thinks the city should do."
+        ],
+        "praise": "Yes! That is the claim: precise, arguable and about something the city could actually do."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence best distinguishes Daniel's claim from the half-price pass?",
+        "options": [
+          {"text": "Some people have other ideas about bus fares."},
+          {"text": "The half-price pass is a bad idea."},
+          {"text": "Unlike a half-price pass, which still costs $315 a year and needs an application, free rides remove both the cost and the paperwork."}
+        ],
+        "answer": 2,
+        "hints": [
+          "To distinguish, a sentence has to name the other claim and say how it differs. Which sentences only wave at the other idea?",
+          "Which sentence tells a reader what the pass would do and what free rides would do differently?"
+        ],
+        "praise": "Right. It names the other claim, grants what it does and shows the exact difference."
+      },
+      {
+        "type": "sort",
+        "say": "Is each one Daniel's claim, an opposing claim or an alternate claim?",
+        "bins": [{"text": "Daniel's claim"}, {"text": "Opposing claim"}, {"text": "Alternate claim"}],
+        "items": [
+          {"text": "Students under 18 should ride city buses for free.", "bin": 0},
+          {"text": "Fares should stay the same for everyone.", "bin": 1},
+          {"text": "Students should get a half-price bus pass.", "bin": 2},
+          {"text": "The city cannot afford to give up any fare money.", "bin": 1},
+          {"text": "The schools should run their own after-school vans instead.", "bin": 2}
+        ],
+        "hints": [
+          "Ask of each one: does it say no to free rides, or does it offer a different fix for the same problem?",
+          "Keeping fares the same and protecting fare money both reject Daniel's idea. A pass and school vans are other solutions."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the parts of Daniel's argument in the order Daniel wrote them.",
+        "items": [
+          {"text": "Introduction: the claim, the two other ideas and a preview"},
+          {"text": "Reason 1: reaching the library, college and jobs"},
+          {"text": "Reason 2: saving families money, with the half-price pass answered"},
+          {"text": "Reason 3: building lifelong riders"},
+          {"text": "The cost objection, granted and answered"},
+          {"text": "Conclusion and a call to the city council"}
+        ],
+        "hints": [
+          "The introduction comes first and the conclusion last. Which reason does Daniel call most important?",
+          "Daniel answers the cost objection once the reader knows all three benefits. Where does that put it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why does Daniel answer the half-price pass inside the paragraph about saving money?",
+        "options": [
+          {"text": "The reader is already thinking about cost there, so the difference is easy to see."},
+          {"text": "Alternate claims always go in the second paragraph."},
+          {"text": "Daniel ran out of room in the introduction."}
+        ],
+        "answer": 0,
+        "hints": [
+          "What is the main difference between a half-price pass and free rides?",
+          "Is Daniel following a fixed rule, or putting the answer where the reader needs it?"
+        ],
+        "praise": "Yes. Daniel placed the answer on purpose, where it fits the reader's thinking."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence about the cost objection is fair and distinguishes Daniel's claim?",
+        "options": [
+          {"text": "People who worry about cost just don't care about students."},
+          {"text": "The real question is not whether free rides cost something, but whether $180,000 a year is worth reaching hundreds of students."},
+          {"text": "Money doesn't matter when it comes to buses."}
+        ],
+        "answer": 1,
+        "hints": [
+          "A fair answer grants what is true about the objection. Which sentences pretend there is no cost, or insult people?",
+          "Which sentence admits the cost and then says what the real disagreement is about?"
+        ],
+        "praise": "Right. Daniel grants the cost and moves the argument to where the claims truly differ."
+      },
+      {
+        "type": "done",
+        "say": "You found the claim, sorted the other claims and explained how Daniel set his claim apart!",
+        "offscreen": "Pick a problem at home or school. Tell a grown-up your claim, one opposing claim and one alternate claim, and say how yours is different from each."
+      }
+    ]
+  }
+}

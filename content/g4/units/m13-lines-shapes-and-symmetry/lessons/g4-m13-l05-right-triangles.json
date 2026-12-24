@@ -1,0 +1,143 @@
+{
+  "id": "g4-m13-l05",
+  "order": 5,
+  "title": "Right triangles",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.G.A.2", "MP3"],
+  "objective": "Your child learns that a right triangle is a triangle with one right angle, and recognizes right triangles in any position, big or small, turned or flipped. They sort triangles into right, acute and obtuse, find right triangles inside other shapes, and explain why a triangle can never have two right angles.",
+  "objectiveChild": "I can recognize right triangles and explain how I know.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Index cards for cutting triangles",
+    "An index card kept whole as the corner tester",
+    "Two sheets of scrap paper",
+    "Scissors",
+    "A ruler",
+    "A pencil",
+    "A red colored pencil"
+  ],
+  "vocabulary": [
+    {"word": "right triangle", "meaning": "A triangle with one right angle."},
+    {"word": "acute triangle", "meaning": "A triangle whose three angles are all acute."},
+    {"word": "obtuse triangle", "meaning": "A triangle with one obtuse angle."}
+  ],
+  "prerequisites": ["g4-m13-l04"],
+  "checks": [
+    {
+      "id": "g4-m13-l05-c1",
+      "prompt": "Draw five triangles: two right triangles turned in different directions (one with the square corner at the top), one acute triangle and two obtuse triangles. Say: 'Which ones are right triangles? Show me how you know.'",
+      "lookFor": "Both right triangles chosen, including the turned one, with the card's corner fitting exactly in one angle of each, and the other three left out.",
+      "ifNotYet": "Have your child test every corner of every triangle with the card before deciding, and mark any right angle with a small square. Turn the page each time. Do three triangles a day for a week, then ask again.",
+      "standards": ["4.G.A.2"],
+      "milestone": "Finds every right triangle, in any position, on two days."
+    },
+    {
+      "id": "g4-m13-l05-c2",
+      "prompt": "Say: 'Can a triangle have two right angles? Try to draw one and tell me what happens.'",
+      "lookFor": "No, with a reason such as 'the two sides coming up from the square corners are parallel, so they never meet to close the triangle.'",
+      "ifNotYet": "Draw a segment and stand a perpendicular side up from each end together. Ask 'Will these two sides ever meet?' Connect it to parallel lines from lesson 3, then ask again another day.",
+      "standards": ["4.G.A.2"],
+      "milestone": "Explains in their own words with the word parallel."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m13-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Right triangles",
+        "instructions_parent": "Your child draws in the spaces with a ruler and writes the other answers on the page. Scissors and a paper square help with problem 6.",
+        "items": [
+          {"type": "problem", "text": "Draw a right triangle and mark the right angle.", "answer": "space", "space": 1.0},
+          {"type": "problem", "text": "Draw a right triangle with the right angle at the top.", "answer": "space", "space": 1.0},
+          {"type": "problem", "text": "Chidi builds a skateboard ramp. Its side is a triangle with angles of 90°, 70° and 20°. Is it a right triangle?", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "A triangle has angles of 80°, 60° and 40°. What kind of triangle is it?", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "A triangle has angles of 110°, 40° and 30°. What kind of triangle is it?", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "Ingrid cuts a square cracker from one corner to the opposite corner. How many right triangles does Ingrid get?", "answer": "box"},
+          {"type": "problem", "text": "Draw a rectangle and one line so the rectangle is split into 2 right triangles.", "answer": "space", "space": 1.0},
+          {"type": "problem", "text": "Can a triangle have two obtuse angles? Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Chidi leans a ladder against the garage wall, which stands straight up from the flat driveway. What kind of triangle do the ladder, the wall and the driveway make?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Ingrid wants to cut a square sandwich into 4 right triangles with two straight cuts. Draw the square and the two cuts.", "answer": "space", "space": 1.1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "A right triangle has one right angle. It can be turned any way and still be a right triangle.", "show": [{"text": "right triangle: one square corner"}, {"text": "acute triangle: all angles acute"}, {"text": "obtuse triangle: one obtuse angle"}]},
+      {
+        "type": "choose",
+        "say": "A triangle has one square corner. What kind of triangle is it?",
+        "options": [{"text": "acute triangle"}, {"text": "obtuse triangle"}, {"text": "right triangle"}],
+        "answer": 2,
+        "hints": [
+          "What do we call a square corner?",
+          "The triangle is named for its special angle. Which name matches a square corner?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the triangles.",
+        "bins": [{"text": "Right triangle"}, {"text": "Not a right triangle"}],
+        "items": [
+          {"text": "angles 90°, 60° and 30°", "bin": 0},
+          {"text": "angles 60°, 60° and 60°", "bin": 1},
+          {"text": "angles 120°, 30° and 30°", "bin": 1},
+          {"text": "angles 90°, 45° and 45°", "bin": 0},
+          {"text": "half of a rectangle, cut corner to corner", "bin": 0}
+        ],
+        "hints": [
+          "A right angle measures 90°. Does the triangle have one?",
+          "Cut a rectangle corner to corner in your mind. Which corners of the rectangle does each half keep?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Cut a rectangle from one corner to the opposite corner. What do you get?",
+        "options": [{"text": "2 right triangles"}, {"text": "2 acute triangles"}, {"text": "2 squares"}],
+        "answer": 0,
+        "hints": [
+          "The cut goes straight across. How many sides does each piece have?",
+          "Each piece keeps one corner of the rectangle. What kind of corner was that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Can a triangle have two right angles?",
+        "options": [{"text": "Yes, if it is big enough"}, {"text": "No, the two sides would be parallel and never meet"}],
+        "answer": 1,
+        "hints": [
+          "Draw a segment and stand a side straight up at each end. Which way do those two sides go?",
+          "Lines that go the same way and never meet are called what? Can they close a triangle?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which triangle has three acute angles?",
+        "options": [{"text": "angles 90°, 50° and 40°"}, {"text": "angles 100°, 40° and 40°"}, {"text": "angles 70°, 60° and 50°"}],
+        "answer": 2,
+        "hints": [
+          "An acute angle is less than 90°. Check every angle, not just one.",
+          "Cross out any triangle with an angle of 90° or more. Which is left?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sam says a triangle is a right triangle only when the square corner is at the bottom. Is Sam right?",
+        "options": [{"text": "Yes, it has to sit on its square corner"}, {"text": "No, turning a triangle does not change its angles"}],
+        "answer": 1,
+        "hints": [
+          "Cut out a right triangle and turn it. Did any angle change size?",
+          "Does the card's corner still fit after you turn it?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found right triangles in any position and explained why a triangle has only one right angle.",
+        "offscreen": "Fold a square napkin in half from one corner to the opposite corner. Show your grown-up the right triangle you made and where its right angle is."
+      }
+    ]
+  }
+}

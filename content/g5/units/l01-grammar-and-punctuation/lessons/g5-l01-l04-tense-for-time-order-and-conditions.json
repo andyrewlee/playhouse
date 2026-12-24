@@ -1,0 +1,138 @@
+{
+  "id": "g5-l01-l04",
+  "order": 4,
+  "title": "Verb tense for time, order and conditions, and fixing tense shifts",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.5.1.c", "L.5.1.d"],
+  "objective": "Your child chooses verb tenses on purpose to show different times (past, present, future), sequences (which event came first), states (being, knowing, belonging) and conditions (if it rains, we will stay in; if I had a boat, I would sail). Your child also finds and fixes inappropriate shifts in verb tense, where a piece of writing slips from past to present or back for no reason, and tells them apart from shifts that show a real change in time.",
+  "objectiveChild": "I can choose verb tenses to show when and if things happen, and fix a tense that slips by mistake.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A toy car",
+    "A cutting board or big hardcover book",
+    "Three books",
+    "10 blocks or plastic cups",
+    "The paper timeline from lesson 3",
+    "Sticky notes",
+    "A highlighter",
+    "A red pencil",
+    "Lined paper",
+    "A pencil",
+    "A short story your child wrote this year",
+    "Two paper bags",
+    "16 slips of paper"
+  ],
+  "vocabulary": [
+    {"word": "verb tense", "meaning": "The form of a verb that shows when an action happens: walked, walk, will walk, had walked and so on."},
+    {"word": "sequence", "meaning": "The order in which events happen."},
+    {"word": "state", "meaning": "A verb that tells how something is, rather than an action: be, seem, know, believe, own, belong."},
+    {"word": "condition", "meaning": "An if part that has to be true for something else to happen: If it rains, we will stay inside."},
+    {"word": "tense shift", "meaning": "A change from one tense to another. A shift is wrong when the time hasn't really changed."}
+  ],
+  "prerequisites": ["g5-l01-l03"],
+  "checks": [
+    {
+      "id": "g5-l01-l04-c1",
+      "prompt": "Say: 'Finish each sentence with the right form of the verb. If it snows tomorrow, we ___ (build) a snowman. If I had a million dollars, I ___ (buy) a farm. Before the party started, we ___ (hang) the balloons.'",
+      "lookFor": "will build (a real possibility); would buy (imagined); had hung (finished first).",
+      "ifNotYet": "Play If machine for a few days with two if-sentences a day, one real and one imagined, saying will or would aloud.",
+      "standards": ["L.5.1.c"],
+      "milestone": "Secure: all three right."
+    },
+    {
+      "id": "g5-l01-l04-c2",
+      "prompt": "Write: 'Last Saturday we went to the lake. We rent a canoe and paddled to the island. A heron watches us from a log.' Ask your child to find and fix the tense shifts.",
+      "lookFor": "rent becomes rented and watches becomes watched, so the whole story stays in the past.",
+      "ifNotYet": "For a few days, highlight every verb in one short paragraph and check that each one belongs to the same time as the first verb.",
+      "standards": ["L.5.1.d"],
+      "milestone": "Secure: both shifts found and fixed."
+    },
+    {
+      "id": "g5-l01-l04-c3",
+      "prompt": "Write: 'I lived in Ohio when I was little, but now I live in Texas.' Ask: 'This sentence changes tense. Is that a mistake? Why or why not?'",
+      "lookFor": "Not a mistake: the time really changes, from when I was little (past) to now (present).",
+      "ifNotYet": "For a few days, read pairs of sentences, one with a time-word change and one without, and ask 'Did the time really change?'",
+      "standards": ["L.5.1.d", "L.5.1.c"],
+      "milestone": "Secure: says it is fine and names the time words as the reason."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-l01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Verb tense for time, order and conditions, and fixing tense shifts",
+        "instructions_parent": "Your child writes the verb in each blank or the fixed sentence on the lines. For problem 7 they circle the better verb. Read the sentences aloud with them if that helps.",
+        "items": [
+          {"type": "problem", "text": "Finish the real condition: If you water the plant, it ___ (grow).", "answer": "none"},
+          {"type": "problem", "text": "Finish the imagined condition: If I were a bird, I ___ (fly) to Hawaii.", "answer": "none"},
+          {"type": "problem", "text": "Show the order with had: When the firefighters arrived, the neighbors ___ (put) out the small fire.", "answer": "none"},
+          {"type": "problem", "text": "Fix the shift: Yesterday Chen opens the gate and walked to the barn.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fix the shift: The crowd cheered as Esperanza crosses the finish line.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Is this shift fine? Explain. Dinosaurs lived long ago, but birds live all over the world today.", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Pick the better verb: I ___ you.", "choices": ["believe", "am believing"]},
+          {"type": "problem", "text": "Finish with your own idea: If it is sunny on Saturday, ___.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Finish with your own idea: If I could talk to animals, ___.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fix every shift in this paragraph: Last winter the pond froze. We put on our skates and glide across the ice. My brother falls, but he laughed. We stay until dark.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Verb tense tells when, in what order, and if. Keep the tense steady unless the time really changes.", "show": {"text": "If it rains, we will stay inside."}},
+      {
+        "type": "choose",
+        "say": "Which one fits? If it snows tomorrow, we ___ a snowman.",
+        "options": [{"text": "will build"}, {"text": "built"}, {"text": "had built"}],
+        "answer": 0,
+        "hints": ["Tomorrow is in the future. Could it really happen?", "A real if about the future uses which helping verb?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one fits? If I had wings, I ___ over the ocean.",
+        "options": [{"text": "will fly"}, {"text": "would fly"}, {"text": "fly"}],
+        "answer": 1,
+        "hints": ["Do you really have wings, or is this imagined?", "An imagined if uses which helping verb, will or would?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence has a tense shift that needs fixing?",
+        "options": [{"text": "Yesterday Jo walked to the store and buys milk."}, {"text": "Yesterday Jo walked to the store and bought milk."}, {"text": "Every day Jo walks to the store and buys milk."}],
+        "answer": 0,
+        "hints": ["Find the two verbs in each sentence. Do they match in time?", "Yesterday means past. Which sentence has a present verb after yesterday?"]
+      },
+      {
+        "type": "choose",
+        "say": "Fix the shift. Last night the wind howled, and the shutters ___.",
+        "options": [{"text": "bang"}, {"text": "banged"}, {"text": "will bang"}],
+        "answer": 1,
+        "hints": ["Howled is past. What time should the second verb be?", "Which choice is past tense?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence changes tense for a good reason?",
+        "options": [{"text": "Last summer we go camping and saw a bear."}, {"text": "The dog barks all night and kept us awake."}, {"text": "I lived in Ohio last year, but now I live in Texas."}],
+        "answer": 2,
+        "hints": ["In which sentence do the time words change, too?", "Last year and now are two different times. Which sentence has both?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one shows the bus left first? When we reached the stop, the bus ___.",
+        "options": [{"text": "had left"}, {"text": "leaves"}, {"text": "is leaving"}],
+        "answer": 0,
+        "hints": ["Reached is past. Was the bus already gone?", "An action finished before another past action uses had."]
+      },
+      {
+        "type": "choose",
+        "say": "This verb tells a state, not an action. Which one sounds right? This old bike ___ to my cousin.",
+        "options": [{"text": "belongs"}, {"text": "is belonging"}],
+        "answer": 0,
+        "hints": ["Is belonging something you do for a while, or something that just is?", "State verbs like know, own and belong usually skip the -ing form."]
+      },
+      {"type": "done", "say": "You chose tenses to show time, order and if, and you fixed tenses that slipped.", "offscreen": "Tell someone one thing you will do if it is sunny tomorrow and one thing you would do if you could fly."}
+    ]
+  }
+}

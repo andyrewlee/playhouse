@@ -1,0 +1,165 @@
+{
+  "id": "g2-m02-l01",
+  "order": 1,
+  "title": "Odd and even with pairs",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.OA.C.3", "MP7"],
+  "objective": "Your child tells whether a group of up to 20 objects has an odd or an even number by putting the objects in pairs. If every object has a partner, the number is even; if one is left over, the number is odd. They say how many pairs they made and whether anything was left over.",
+  "objectiveChild": "I can put things in pairs to tell if a group has an odd or an even number.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "9 socks: 4 matched pairs and 1 single sock",
+    "20 buttons or dried beans in a bowl",
+    "A sheet of paper folded in half and labeled Odd and Even",
+    "Small scraps of paper",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "pair", "meaning": "Two things that go together, like two socks."},
+    {"word": "even", "meaning": "A number of things that all have a partner, with none left over."},
+    {"word": "odd", "meaning": "A number of things that make pairs with one left over."},
+    {"word": "left over", "meaning": "The one with no partner after you make pairs."}
+  ],
+  "prerequisites": ["g1-m02-l02", "g1-m01-l01"],
+  "checks": [
+    {
+      "id": "g2-m02-l01-c1",
+      "prompt": "Give your child 13 buttons. Say: 'Is 13 odd or even? Show me with pairs.'",
+      "lookFor": "Odd. Your child makes 6 pairs and points to the 1 button left over.",
+      "ifNotYet": "Line the buttons up in two rows, side by side, like partners holding hands. Count the partners, then look for one with no partner. Do two groups a day this way for a week.",
+      "standards": ["2.OA.C.3"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g2-m02-l01-c2",
+      "prompt": "Scatter 16 counters on the table. Say: 'Is this group odd or even? How do you know?'",
+      "lookFor": "Even, because the counters make 8 pairs with none left over. Your child pairs them before deciding.",
+      "ifNotYet": "Start with smaller groups (6, 7, 8, 9) and pair them with socks or shoes before counters. Then try 16 again on a new day.",
+      "standards": ["2.OA.C.3"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Odd and even with pairs",
+        "instructions_parent": "Have about 20 counters (beans or coins) on hand. For each number your child counts out that many, pairs them up, and writes odd or even with the number of pairs, like \"even, 2 pairs\".",
+        "items": [
+          {"type": "problem", "text": "**4** counters.    Odd or even? ______    Pairs: ___", "answer": "none"},
+          {"type": "problem", "text": "**5** shoes by the door.\nOdd or even? ______    Pairs: ___", "answer": "none"},
+          {"type": "problem", "text": "**8** counters.    Odd or even? ______    Pairs: ___", "answer": "none"},
+          {"type": "problem", "text": "**11** kids in line for the slide.\nOdd or even? ______    Pairs: ___", "answer": "none"},
+          {"type": "problem", "text": "**10** counters.    Odd or even? ______    Pairs: ___", "answer": "none"},
+          {"type": "problem", "text": "**13** grapes in a bowl.\nOdd or even? ______    Pairs: ___", "answer": "none"},
+          {"type": "problem", "text": "**18** counters.    Odd or even? ______    Pairs: ___", "answer": "none"},
+          {"type": "problem", "text": "**19** stickers on a page.\nOdd or even? ______    Pairs: ___", "answer": "none"},
+          {"type": "problem", "text": "Draw 16 dots in two rows. Odd or even? ___", "answer": "space", "space": 1.1},
+          {"type": "problem", "text": "Amara has 15 toy cars and wants every car to have a partner car. Can Amara do it? Tell why.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Put things in pairs. If every one has a partner, the number is even. If one is left over, the number is odd.",
+        "show": {"text": "Pairs, none left over: even. One left over: odd."}
+      },
+      {
+        "type": "count",
+        "say": "The socks are lined up in pairs. How many socks?",
+        "picture": "sock",
+        "count": 8,
+        "arrangement": "array",
+        "columns": 2,
+        "options": [7, 8, 9],
+        "answer": 8,
+        "hints": [
+          "Touch one pair at a time and count by 2s.",
+          "Count the socks on the left side, then keep counting on the right side."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "8 socks make 4 pairs, and no sock is left over. Is 8 odd or even?",
+        "options": [{"text": "Odd"}, {"text": "Even"}],
+        "answer": 1,
+        "hints": [
+          "Does every sock have a partner?",
+          "Even means every one has a partner. Odd means one is left over. Which fits these socks?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count the shoes. Some are in pairs. How many shoes?",
+        "picture": "shoe",
+        "count": 7,
+        "arrangement": "array",
+        "columns": 2,
+        "options": [6, 7, 8],
+        "answer": 7,
+        "hints": [
+          "Count the pairs first, then the shoe at the end.",
+          "Each full row has 2 shoes. Count on 1 for the shoe with no partner."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "7 shoes make 3 pairs, and 1 shoe is left over. Is 7 odd or even?",
+        "options": [{"text": "Even"}, {"text": "Odd"}],
+        "answer": 1,
+        "hints": [
+          "Is any shoe left without a partner?",
+          "Think of the rule. What does one left over tell you?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mia puts 12 buttons in pairs. How many buttons are left over?",
+        "options": [{"numeral": 0}, {"numeral": 1}, {"numeral": 2}],
+        "answer": 0,
+        "hints": [
+          "Make pairs as you count: 2, 4, 6 and keep going. Do you land on 12?",
+          "12 buttons make 6 pairs. Is any button without a partner?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the numbers. Odd numbers have one left over. Even numbers make pairs with none left over.",
+        "bins": [{"text": "Odd"}, {"text": "Even"}],
+        "items": [
+          {"numeral": 5, "bin": 0},
+          {"numeral": 10, "bin": 1},
+          {"numeral": 9, "bin": 0},
+          {"numeral": 14, "bin": 1},
+          {"numeral": 3, "bin": 0},
+          {"numeral": 16, "bin": 1}
+        ],
+        "hints": [
+          "Make pairs in your head or with your fingers for each number.",
+          "Try 5 first: 2 pairs, and how many left over?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which group can be put in pairs with none left over?",
+        "options": [{"text": "11 apples"}, {"text": "13 apples"}, {"text": "18 apples"}],
+        "answer": 2,
+        "hints": [
+          "Picture pairing each group. Which groups have one apple without a partner?",
+          "11 and 13 each have one left over. Check the last group."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You used pairs to tell odd numbers from even numbers.",
+        "offscreen": "Find the shoes by the door. Put them in pairs. Is the number of shoes odd or even?"
+      }
+    ]
+  }
+}

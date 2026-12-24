@@ -1,0 +1,154 @@
+{
+  "id": "g5-m09-l05",
+  "order": 5,
+  "title": "Volume formulas for real boxes",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.MD.C.5.b", "MP4"],
+  "objective": "Your child uses the formulas V = l × w × h and V = b × h, where b is the area of the base, to find the volume of right rectangular prisms with whole-number edges. They solve real-world problems about fish tanks, garden beds, cereal boxes and sandboxes, choose the formula that fits the facts given, and answer with the right cubic unit.",
+  "objectiveChild": "I can use V = l × w × h or V = b × h to find the volume of a box and give the answer in cubic units.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A cereal box",
+    "A shoebox",
+    "A ruler with inches and centimeters",
+    "A tape measure",
+    "Grid paper with 1-inch squares",
+    "Index cards",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "formula", "meaning": "A rule written with letters that works every time. V = l × w × h is a formula for volume."},
+    {"word": "V = l × w × h", "meaning": "Volume equals length times width times height."},
+    {"word": "V = b × h", "meaning": "Volume equals the area of the base times the height. The b stands for the base area."},
+    {"word": "dimensions", "meaning": "The measurements of a solid: its length, width and height."}
+  ],
+  "prerequisites": ["g5-m09-l04"],
+  "checks": [
+    {
+      "id": "g5-m09-l05-c1",
+      "prompt": "Say: 'A fish tank is 20 inches long, 10 inches wide and 12 inches high. Use a formula to find how much water it can hold.'",
+      "lookFor": "V = l × w × h = 20 × 10 × 12 = 2,400 cubic inches, written with the unit.",
+      "ifNotYet": "Find the base area first (20 × 10 = 200 square inches), then multiply by the height. Draw the tank with its three labels. Ask again on a new day with a tank 10 by 5 by 6 inches.",
+      "standards": ["5.MD.C.5.b"],
+      "milestone": "All three checks right on one day, each with the formula and the unit written."
+    },
+    {
+      "id": "g5-m09-l05-c2",
+      "prompt": "Say: 'A raised garden bed has a base area of 32 square feet and is 2 feet deep. How many cubic feet of soil fill it? Which formula did you use?'",
+      "lookFor": "V = b × h = 32 × 2 = 64 cubic feet. Your child chooses V = b × h because the base area is given.",
+      "ifNotYet": "Ask 'What does b stand for? Do we already know it?' Write V = b × h and fill in the numbers together. Ask again in two days with a base of 15 square feet and a depth of 3 feet.",
+      "standards": ["5.MD.C.5.b"],
+      "milestone": "All three checks right on one day, each with the formula and the unit written."
+    },
+    {
+      "id": "g5-m09-l05-c3",
+      "prompt": "Hand your child a real box from the kitchen. Say: 'Measure it to the nearest whole centimeter or inch, and find its volume with a formula.'",
+      "lookFor": "Three measurements rounded to whole units, multiplied with V = l × w × h, and an answer in cubic centimeters or cubic inches that matches the unit measured.",
+      "ifNotYet": "Measure one edge together and write it with its label, then let your child measure the other two. Multiply together. Try a second box on a new day.",
+      "standards": ["5.MD.C.5.b"],
+      "milestone": "All three checks right on one day, each with the formula and the unit written."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m09-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Volume formulas for real boxes",
+        "instructions_parent": "For each problem your child writes the formula (V = l × w × h or V = b × h), the numbers, and the answer with its unit, such as V = 5 × 4 × 3 = 60 cm³.",
+        "items": [
+          {"type": "problem", "text": "A box is 5 cm long, 4 cm wide and 3 cm high. What is its volume?", "answer": "lines", "lines": 1, "visual": {"kind": "shapes", "shapes": [{"name": "rectangular-prism", "label": "5 cm by 4 cm by 3 cm"}], "size": 1.1}},
+          {"type": "problem", "text": "A box has a base area of 20 square inches and a height of 6 inches. What is its volume?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Amara's sandbox is 6 feet long, 5 feet wide and 1 foot deep. How many cubic feet of sand fill it?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A fish tank is 24 inches long, 10 inches wide and 12 inches high. How much water can it hold?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A raised garden bed is 8 feet long, 4 feet wide and 2 feet deep. How many cubic feet of soil fill it?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A cereal box has a base area of 140 square centimeters and is 30 centimeters tall. What is its volume?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Haruto's garden storage shed is 6 by 5 by 4 feet and Lucía's is 10 by 3 by 3 feet. Which holds more? By how much?", "answer": "lines", "lines": 2, "work": 0.6},
+          {"type": "problem", "text": "A cube has edges of 7 centimeters. What is its volume?", "answer": "lines", "lines": 1, "visual": {"kind": "shapes", "shapes": [{"name": "cube", "label": "edges of 7 cm"}], "size": 1.1}},
+          {"type": "problem", "text": "Keanu says a box 9 inches by 4 inches by 2 inches has a volume of 36 cubic inches. Fix Keanu's answer.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Two formulas find the volume of a box. V = l × w × h uses length, width and height. V = b × h uses the area of the base and the height.", "show": [{"text": "V = l × w × h"}, {"text": "V = b × h"}]},
+      {
+        "type": "equation",
+        "say": "A garden bed has a base area of 32 square feet and is 2 feet high. What is its volume in cubic feet?",
+        "a": 32,
+        "b": 2,
+        "op": "×",
+        "options": [34, 64, 96],
+        "answer": 64,
+        "hints": [
+          "Which formula uses the base area?",
+          "In V = b × h, b is the base area and h is the height. Multiply them."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A fish tank is 20 inches long, 10 inches wide and 12 inches high. What is its volume?",
+        "options": [{"text": "42 cubic inches"}, {"text": "2,400 cubic inches"}, {"text": "200 cubic inches"}],
+        "answer": 1,
+        "hints": [
+          "Multiply the length and the width first. What is the base area?",
+          "Now multiply the base area by the height."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A cereal box has a base area of 140 square centimeters and a height of 30 centimeters. What is its volume in cubic centimeters?",
+        "a": 140,
+        "b": 30,
+        "op": "×",
+        "options": [170, 420, 4200],
+        "answer": 4200,
+        "hints": [
+          "Which formula fits when you know the base area?",
+          "Find 140 × 3, then think about the zero in 30."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A box has a base area of 50 square inches and a height of 4 inches. What is its volume?",
+        "options": [{"text": "200 cubic inches"}, {"text": "54 cubic inches"}, {"text": "200 square inches"}],
+        "answer": 0,
+        "hints": [
+          "Should you add or multiply the base area and the height?",
+          "Volume is measured in which kind of unit?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which box holds more: one that is 6 by 5 by 4 feet, or one that is 10 by 3 by 3 feet?",
+        "options": [{"text": "the 6 by 5 by 4 box"}, {"text": "the 10 by 3 by 3 box"}, {"text": "they hold the same"}],
+        "answer": 0,
+        "hints": [
+          "Find the volume of the first box with V = l × w × h.",
+          "Now find the volume of the second box, then compare."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A storage box has a base area of 4 square feet and a height of 3 feet. What is its volume in cubic feet?",
+        "a": 4,
+        "b": 3,
+        "op": "×",
+        "options": [7, 12, 16],
+        "answer": 12,
+        "hints": [
+          "What does b stand for in V = b × h?",
+          "Multiply the base area by the height."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You used volume formulas to solve real problems.",
+        "offscreen": "Measure a box at home to the nearest whole inch or centimeter. Use a formula to find its volume and tell a grown-up how you did it."
+      }
+    ]
+  }
+}

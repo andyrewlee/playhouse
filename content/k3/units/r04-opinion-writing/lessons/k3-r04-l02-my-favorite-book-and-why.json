@@ -1,0 +1,181 @@
+{
+  "id": "k3-r04-l02",
+  "order": 2,
+  "title": "My favorite book and why",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 14,
+  "standards": ["W.K.1", "L.K.2.a"],
+  "objective": "Your child names a book they like (the title), state their opinion with a reason ('My favorite book is ___. I like it because ___') through drawing, telling and writing, and they use a capital letter for the first word of their sentence and for the word I.",
+  "objectiveChild": "I can tell my favorite book and why I like it, and start my sentence with a capital letter.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "The read-aloud 'Two Book Reviews' (in this lesson)",
+    "4 of your child's books from the shelf",
+    "A small bag or backpack",
+    "Opinion writing frame (My favorite book is... I like it because...)",
+    "An index card or a strip of cereal box for the shelf card",
+    "A red crayon",
+    "A pencil",
+    "A highlighter",
+    "Sticky notes",
+    "6 paper strips",
+    "A marker",
+    "Uppercase and lowercase letter cards (m, i, t, s)",
+    "A pretend microphone (a hairbrush or spoon)"
+  ],
+  "manipulatives": ["k3-pr-writing-frames", "k3-pr-letter-cards"],
+  "vocabulary": [
+    {"word": "title", "meaning": "The name of a book."},
+    {"word": "because", "meaning": "The word that tells why."},
+    {
+      "word": "capital letter",
+      "meaning": "The big letter. We use it to start a sentence and to write the word I."
+    },
+    {
+      "word": "sentence",
+      "meaning": "A group of words that tells a whole idea. It starts with a capital letter and ends with a dot."
+    }
+  ],
+  "checks": [
+    {
+      "id": "k3-r04-l02-c1",
+      "prompt": "'Tell me your favorite book and why you like it.'",
+      "lookFor": "A title and a reason with because, such as 'My favorite book is Corduroy. I like it because he finds his button.'",
+      "ifNotYet": "Practice the sentence aloud at bedtime for a few nights ('My favorite book tonight is ___ because ___') and do one more page with the capitals in a different color to trace, before the next lesson.",
+      "standards": ["W.K.1", "L.K.2.a"],
+      "milestone": "3 of 4 correct, including telling your child's book and a reason."
+    },
+    {
+      "id": "k3-r04-l02-c2",
+      "prompt": "Write 'i like dogs.' 'What needs to be fixed?'",
+      "lookFor": "The I should be a capital (and it starts the sentence).",
+      "ifNotYet": "Practice the sentence aloud at bedtime for a few nights ('My favorite book tonight is ___ because ___') and do one more page with the capitals in a different color to trace, before the next lesson.",
+      "standards": ["W.K.1", "L.K.2.a"],
+      "milestone": "3 of 4 correct, including telling your child's book and a reason."
+    },
+    {
+      "id": "k3-r04-l02-c3",
+      "prompt": "'When do we use a capital letter?'",
+      "lookFor": "At the start of a sentence, and for the word I.",
+      "ifNotYet": "Practice the sentence aloud at bedtime for a few nights ('My favorite book tonight is ___ because ___') and do one more page with the capitals in a different color to trace, before the next lesson.",
+      "standards": ["W.K.1", "L.K.2.a"],
+      "milestone": "3 of 4 correct, including telling your child's book and a reason."
+    },
+    {
+      "id": "k3-r04-l02-c4",
+      "prompt": "'Write the word I for me.'",
+      "lookFor": "A capital I.",
+      "ifNotYet": "Practice the sentence aloud at bedtime for a few nights ('My favorite book tonight is ___ because ___') and do one more page with the capitals in a different color to trace, before the next lesson.",
+      "standards": ["W.K.1", "L.K.2.a"],
+      "milestone": "3 of 4 correct, including telling your child's book and a reason."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r04-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "My Favorite Book",
+        "instructions_parent": "Read each line to your child. Write the book title they tell you in the first box (or they copy it from the cover). They draw their favorite part and tell you their reason; write it on the lines, leaving the capital I for them. They trace the capital I row and match each small letter to its capital.",
+        "items": [
+          {"type": "free-text", "text": "My favorite book is ______________________."},
+          {
+            "type": "draw-box",
+            "prompt": "Draw your favorite part. I like it because ___.",
+            "lines": 2
+          },
+          {
+            "type": "trace-write",
+            "glyphs": ["I", "I", "I", "I"],
+            "prompt": "The word I is always a capital. Trace it."
+          },
+          {
+            "type": "trace-write",
+            "glyphs": ["My", "My"],
+            "prompt": "A sentence starts with a capital letter. Trace My."
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Match each small letter to its capital.",
+            "left": ["m", "i", "t", "s"],
+            "right": ["S", "M", "T", "I"]
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-writing-frames", "k3-pr-letter-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Look closely at the letters. Tap the one written the right way. Which word I is written the right way?",
+        "options": [{"letter": "i"}, {"letter": "I"}],
+        "answer": 1,
+        "hints": [
+          "Does a sentence start with a big letter or a small one?",
+          "Is the word I a tall line with a hat and shoes?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence starts the right way?",
+        "options": [{"text": "I like the cat."}, {"text": "i like the cat."}],
+        "answer": 0,
+        "hints": [
+          "Does a sentence start with a big letter or a small one?",
+          "Is the word I a tall line with a hat and shoes?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence starts the right way?",
+        "options": [{"text": "my dog is big."}, {"text": "My dog is big."}],
+        "answer": 1,
+        "hints": [
+          "Does a sentence start with a big letter or a small one?",
+          "Is the word I a tall line with a hat and shoes?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence starts the right way?",
+        "options": [{"text": "The sun is hot."}, {"text": "the sun is hot."}],
+        "answer": 0,
+        "hints": [
+          "Does a sentence start with a big letter or a small one?",
+          "Is the word I a tall line with a hat and shoes?"
+        ]
+      },
+      {
+        "type": "trace",
+        "say": "Trace the capital letters that start a sentence. Trace I.",
+        "glyph": "I",
+        "case": "upper"
+      },
+      {"type": "trace", "say": "Trace M.", "glyph": "M", "case": "upper"},
+      {"type": "trace", "say": "Trace T.", "glyph": "T", "case": "upper"},
+      {
+        "type": "say-aloud",
+        "say": "Tell about your favorite book. Then listen to yourself. Say: My favorite book is... and tell the title."
+      },
+      {"type": "say-aloud", "say": "Tell why you like it. Start with: I like it because..."},
+      {
+        "type": "say-aloud",
+        "say": "Tell your favorite part of the book, like you are telling a friend."
+      },
+      {
+        "type": "draw",
+        "say": "Draw your favorite book. Draw the front cover of your favorite book."
+      },
+      {"type": "draw", "say": "Draw your favorite part of the book."},
+      {"type": "draw", "say": "Draw yourself reading your favorite book."},
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Capital Hunt: Open a page of a familiar book. Your child finds the capital letter at the start of each sentence and every word I, and taps it. Count how many they found."
+      }
+    ]
+  }
+}

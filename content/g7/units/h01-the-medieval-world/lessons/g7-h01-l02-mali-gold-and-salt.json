@@ -1,0 +1,121 @@
+{
+  "id": "g7-h01-l02",
+  "order": 2,
+  "title": "Mali, gold and salt",
+  "strand": "history",
+  "domain": "Economics",
+  "standards": ["D2.Eco.6.6-8", "D2.Geo.11.6-8"],
+  "objective": "Your child runs two small auctions to see what extra gold does to prices, and uses supply, demand and the lay of the land to explain the trade in salt and gold across the Sahara.",
+  "objectiveChild": "I can use supply and demand to explain a price, and show how the land decides what places trade.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "60 dried beans",
+    "30 slips of paper",
+    "A map of Africa",
+    "A big sheet of paper and three crayons",
+    "A pinch of salt",
+    "A die",
+    "Two grocery receipts or store ads"
+  ],
+  "vocabulary": [
+    { "word": "supply", "meaning": "How much of something is for sale." },
+    { "word": "demand", "meaning": "How much of something people want and can pay for." },
+    { "word": "scarce", "meaning": "Hard to get, because there is less than people want." },
+    { "word": "mansa", "meaning": "The title of the ruler of Mali." },
+    { "word": "caravan", "meaning": "A group of people and animals traveling together across dry land to trade." }
+  ],
+  "prerequisites": ["g7-h01-l01", "g7-m02-l04"],
+  "checks": [
+    {
+      "id": "g7-h01-l02-c1",
+      "prompt": "Say: 'A ship full of silver lands in a small port, and the sailors spend it all. No new goods come in. What happens to prices there, and why?'",
+      "lookFor": "Prices go up. There is more silver but the same amount of goods, so buyers bid more and each coin buys less.",
+      "ifNotYet": "Run the two bean auctions again with three cookies. Ask after each one 'What changed: the cookies or the beans?'",
+      "standards": ["D2.Eco.6.6-8"],
+      "milestone": "Explains a price change with supply and demand."
+    },
+    {
+      "id": "g7-h01-l02-c2",
+      "prompt": "Draw three bands and label them coast, desert, and grassland with gold. Say: 'Draw the trade, and tell me why the land made it happen.'",
+      "lookFor": "Salt goes south from the desert, gold goes north, and cloth or glass goes south from the coast. Each place sends what its land gives and wants what it lacks.",
+      "ifNotYet": "Ask for one band at a time: 'What does this land give? What can't you get here?' Draw the arrow only after both answers.",
+      "standards": ["D2.Geo.11.6-8"],
+      "milestone": "Links the environment of places to a pattern of trade."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-h01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Mali, gold and salt",
+        "instructions_parent": "Put the map, the beans and the passage away first. Your child writes from memory. In 3, 5 and 8, look for the words supply or demand used to explain, not only named.",
+        "items": [
+          { "type": "problem", "text": "What do *supply* and *demand* mean?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw the three bands of land from the Mediterranean to the Niger. Show one good that each sent and one it wanted.", "answer": "space", "space": 2.4 },
+          { "type": "problem", "text": "Why did gold lose some of its value in Cairo after 1324?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Salt sold for about 9 mithqals a load in Walata and about 25 in the king's city. Give two reasons.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A caravan is lost in a sandstorm and half the town's salt never comes. What happens to the price of salt? Is that a change in supply or in demand?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Who dug the salt at Taghaza, and why does it matter to say so?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "How did the land itself decide where trading towns such as Timbuktu grew?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A new game sells out at $60, and people resell it for $140. A month later the company ships 100,000 more. Explain both prices, and predict the third.", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "In the 1300s, caravans crossed the Sahara with two treasures. What were they, and which way did each one go?", "show": [{ "text": "gold" }, { "text": "salt" }] },
+      {
+        "type": "choose",
+        "say": "A king hands out piles of gold in a city. No new goods arrive. What happens to prices?",
+        "options": [{ "text": "They rise" }, { "text": "They fall" }, { "text": "They stay the same" }],
+        "answer": 0,
+        "hints": ["Now everyone has more to bid with. Are there more robes to buy?", "Think of an auction where each bidder's purse suddenly gets fuller."]
+      },
+      {
+        "type": "sort",
+        "say": "Will the price of salt go up or down?",
+        "bins": [{ "text": "Up" }, { "text": "Down" }],
+        "items": [
+          { "text": "a caravan is lost", "bin": 0 },
+          { "text": "a new mine opens nearby", "bin": 1 },
+          { "text": "thousands more people move in", "bin": 0 },
+          { "text": "three caravans come at once", "bin": 1 }
+        ],
+        "hints": ["Does it change how much salt there is, or how many people want it?", "Scarcer or more wanted pushes a price up. Plentiful pushes it down."]
+      },
+      {
+        "type": "place",
+        "say": "Put each good on the land it came from.",
+        "items": [{ "text": "salt slabs" }, { "text": "gold dust" }, { "text": "glass and cloth" }],
+        "spots": [{ "text": "Mediterranean coast" }, { "text": "land by the Niger" }, { "text": "Sahara" }],
+        "answer": [2, 1, 0],
+        "hints": ["Which one lay under the sand?", "Mali's mines were in the south, in the grassland."]
+      },
+      {
+        "type": "choose",
+        "say": "Why did a load of salt cost more in the king's city than in Walata, at the desert's edge?",
+        "options": [{ "text": "The salt was purer there" }, { "text": "Nobody there wanted salt" }, { "text": "It was scarcer and costlier to bring" }],
+        "answer": 2,
+        "hints": ["Was it a different kind of salt?", "Walata was nearer the mines. What does each extra week of travel add?"]
+      },
+      {
+        "type": "choose",
+        "say": "The price of umbrellas jumps when it starts to rain. What changed?",
+        "options": [{ "text": "The supply shrank" }, { "text": "The demand grew" }, { "text": "The umbrellas got better" }],
+        "answer": 1,
+        "hints": ["Are there fewer umbrellas in the shop than a minute ago?", "Who wants one now that didn't before?"]
+      },
+      {
+        "type": "choose",
+        "say": "Al-Umari wrote about Mansa Musa's visit some twelve years later. How did he learn about it?",
+        "options": [{ "text": "He traveled with the king" }, { "text": "He asked people who had been there" }, { "text": "He made it up" }],
+        "answer": 1,
+        "hints": ["Was he in Cairo in 1324?", "He came later, and people were still talking."]
+      },
+      { "type": "done", "say": "You can explain a price with supply and demand.", "offscreen": "Find something in a store that costs less now than in another season. Explain why to someone at home." }
+    ]
+  }
+}

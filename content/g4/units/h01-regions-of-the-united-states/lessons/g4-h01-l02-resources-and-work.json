@@ -1,0 +1,138 @@
+{
+  "id": "g4-h01-l02",
+  "order": 2,
+  "title": "Resources and work",
+  "strand": "history",
+  "domain": "Economics",
+  "standards": ["D2.Eco.3.3-5", "D2.Geo.11.3-5"],
+  "objective": "Your child sorts what it takes to make toast into natural resources, physical capital and human capital, then tests moving beans by spoon and by tray. They use the Erie Canal to explain how a link to faraway places changed the work people did in western New York.",
+  "objectiveChild": "I can name three kinds of resources, and explain how a new connection changes the work people do.",
+  "durationMin": 36,
+  "sessions": 3,
+  "materials": [
+    "Bread and a toaster",
+    "60 dried beans",
+    "A teaspoon",
+    "A small tray or baking dish",
+    "Two bowls",
+    "A timer",
+    "Slips of paper and a pencil",
+    "A die"
+  ],
+  "vocabulary": [
+    { "word": "natural resource", "meaning": "Something from nature that people use, such as soil, water or iron." },
+    { "word": "physical capital", "meaning": "Tools, machines and buildings that people made to help them make other things." },
+    { "word": "human capital", "meaning": "What people know and can do." },
+    { "word": "canal", "meaning": "A waterway that people dig for boats or for watering land." },
+    { "word": "goods", "meaning": "Things people make or grow to use or sell." }
+  ],
+  "prerequisites": ["g4-h01-l01"],
+  "checks": [
+    {
+      "id": "g4-h01-l02-c1",
+      "prompt": "Say: 'Think about a haircut. What natural resources, physical capital and human capital does it take?'",
+      "lookFor": "Natural: water. Physical capital: scissors, a chair, a mirror. Human capital: knowing how to cut hair.",
+      "ifNotYet": "Sort one thing a day, such as soup or a bike ride to school, into nature, tools and know-how. Then ask about the haircut again.",
+      "standards": ["D2.Eco.3.3-5"],
+      "milestone": "Tells the three kinds of resources apart."
+    },
+    {
+      "id": "g4-h01-l02-c2",
+      "prompt": "Say: 'After the Erie Canal opened, farmers near Rochester grew more wheat. Later many of them switched to fruit and milk. What made each change happen?'",
+      "lookFor": "First it became cheap to send wheat to the city. Later cheap wheat from Ohio and other places farther west came down the same canal.",
+      "ifNotYet": "Put the slips for the Rochester farmer, the Ohio farmer and the city baker on a line. Move beans between them by 'canal' and ask who sells the most each time.",
+      "standards": ["D2.Geo.11.3-5"],
+      "milestone": "Explains how links with other places change the work in a place."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-h01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Resources and work",
+        "instructions_parent": "Close the lesson and cover the drawings first. In 1 and 2, plain words are fine if the proper names won't come. In 8, look for a change in work and what caused it.",
+        "items": [
+          { "type": "problem", "text": "Name the three kinds of resources, and give one example of each.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Sort these for a wooden chair: a saw, a tree, knowing how to join two pieces of wood.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Why did more farmers in western New York start to grow wheat after 1825?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Later, why did many of them stop? What did they do instead?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Which kind of resource was the Erie Canal: natural resource, physical capital or human capital? Explain.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a map with two towns and something that connects them. Label what each town makes and sends to the other.", "answer": "space", "space": 1.8 },
+          { "type": "problem", "text": "Hugo says, \"To start a bakery, all you need is money.\" What would you tell him?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A mountain town mines coal. A new highway links it to a big city, and people start driving up to ski. Predict two ways the town's work might change.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Making anything takes three kinds of resources. Can you still name them?", "show": [{ "text": "nature" }, { "text": "tools" }, { "text": "know-how" }] },
+      {
+        "type": "sort",
+        "say": "What does it take to make bread? Sort the resources.",
+        "bins": [{ "text": "Natural resource" }, { "text": "Physical capital" }, { "text": "Human capital" }],
+        "items": [
+          { "text": "wheat", "bin": 0 },
+          { "text": "an oven", "bin": 1 },
+          { "text": "a baker's skill", "bin": 2 },
+          { "text": "water", "bin": 0 },
+          { "text": "a delivery truck", "bin": 1 }
+        ],
+        "hints": ["Did it come from nature, from a factory, or from learning?", "Capital that people built is physical. Capital inside people is human."]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is human capital?",
+        "options": [{ "text": "a nurse's training" }, { "text": "a hospital bed" }, { "text": "a river" }],
+        "answer": 0,
+        "hints": ["Which one does a person carry around inside?", "Human capital is what people know and can do."]
+      },
+      {
+        "type": "choose",
+        "say": "Why did farmers near Rochester grow more wheat after the Erie Canal opened?",
+        "options": [
+          { "text": "The canal made the soil richer" },
+          { "text": "The governor ordered them to" },
+          { "text": "It got much cheaper to send wheat to the city" }
+        ],
+        "answer": 2,
+        "hints": ["Remember the spoon and the tray. What changed?", "The cost of moving a ton of wheat fell from about $100 to about $10."]
+      },
+      {
+        "type": "order",
+        "say": "Put the story of Rochester in order.",
+        "items": [
+          { "text": "Wagons haul wheat at a high price" },
+          { "text": "The Erie Canal opens" },
+          { "text": "Wheat and flour boom" },
+          { "text": "Cheaper western wheat arrives" },
+          { "text": "Farmers turn to fruit and milk" }
+        ],
+        "hints": ["What was moving wheat like before there was a canal?", "Something had to go wrong with wheat before farmers switched. What was it?"]
+      },
+      {
+        "type": "choose",
+        "say": "A new railway reaches a small farm town. Which change is most likely?",
+        "options": [
+          { "text": "Nothing changes, because trains only pass by" },
+          { "text": "Farmers sell to cities farther away" },
+          { "text": "The town runs out of soil" }
+        ],
+        "answer": 1,
+        "hints": ["What can people in the town do now that they couldn't before?", "Think about where their goods can go."]
+      },
+      {
+        "type": "choose",
+        "say": "Someone has plenty of money but no oven, no flour and no baker. Can they make bread today?",
+        "options": [
+          { "text": "Yes, money is all you need" },
+          { "text": "No, money has to be turned into resources first" }
+        ],
+        "answer": 1,
+        "hints": ["What would the money have to buy?", "You can't knead a dollar bill."]
+      },
+      { "type": "done", "say": "You can see the resources inside everyday things.", "offscreen": "Pick one thing at dinner. Name something from nature, a tool and a skill that it took." }
+    ]
+  }
+}

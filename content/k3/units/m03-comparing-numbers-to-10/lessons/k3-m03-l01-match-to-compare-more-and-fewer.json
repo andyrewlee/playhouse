@@ -1,0 +1,256 @@
+{
+  "id": "k3-m03-l01",
+  "order": 1,
+  "title": "Match to compare: more and fewer",
+  "strand": "math",
+  "domain": "Math",
+  "week": 7,
+  "standards": ["K.CC.C.6"],
+  "objective": "Your child compares two groups of up to 10 objects by pairing them one to one (lining them up in two rows or drawing lines between pictures). They use the leftovers to say which group has more and which has fewer, and say 'the same' when every object has a partner.",
+  "objectiveChild": "I can match things one to one to find which group has more or fewer.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "7 stuffed animals or dolls",
+    "5 plastic or paper cups",
+    "A tray",
+    "A bowl of dry pasta",
+    "A bowl of buttons",
+    "Paper with 5 dogs and 3 bones drawn on it",
+    "Pencil",
+    "A coin",
+    "A sticky note"
+  ],
+  "manipulatives": ["k3-pr-counters", "k3-pr-sorting-mats"],
+  "vocabulary": [
+    {"word": "match", "meaning": "Give each one a partner from the other group."},
+    {"word": "more", "meaning": "The group with leftovers that don't have partners."},
+    {"word": "fewer", "meaning": "The group that ran out first."},
+    {"word": "equal", "meaning": "The same number. Every one has a partner."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m03-l01-c1",
+      "prompt": "Show 6 blocks and 4 cars. 'Match them. Which has more?'",
+      "lookFor": "The blocks",
+      "ifNotYet": "Practice the tea party and Heads More, Tails Fewer games with groups up to 5 for 2 more days before the next lesson.",
+      "standards": ["K.CC.C.6"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m03-l01-c2",
+      "prompt": "'Which has fewer?'",
+      "lookFor": "The cars",
+      "ifNotYet": "Practice the tea party and Heads More, Tails Fewer games with groups up to 5 for 2 more days before the next lesson.",
+      "standards": ["K.CC.C.6"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m03-l01-c3",
+      "prompt": "Show 5 cups and 5 spoons. 'More, fewer or equal?'",
+      "lookFor": "Equal (the same)",
+      "ifNotYet": "Practice the tea party and Heads More, Tails Fewer games with groups up to 5 for 2 more days before the next lesson.",
+      "standards": ["K.CC.C.6"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m03-l01-c4",
+      "prompt": "'How did matching help you?'",
+      "lookFor": "The leftovers show which has more",
+      "ifNotYet": "Practice the tea party and Heads More, Tails Fewer games with groups up to 5 for 2 more days before the next lesson.",
+      "standards": ["K.CC.C.6"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m03-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Match and Compare",
+        "instructions_parent": "Read each line to your child. They draw a line from each picture on the left to one picture on the right. Then they circle the group that has more, or circle both groups and say 'equal' if every one has a partner. For the last box, read the prompt and they draw.",
+        "items": [
+          {
+            "type": "match-lines",
+            "prompt": "Give each dog a bone. Circle the group with more.",
+            "left": ["pic:dog", "pic:dog", "pic:dog", "pic:dog", "pic:dog"],
+            "right": ["pic:bone", "pic:bone", "pic:bone"]
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Give each bee a flower. Circle the group with fewer.",
+            "left": ["pic:bee", "pic:bee", "pic:bee"],
+            "right": [
+              "pic:flower",
+              "pic:flower",
+              "pic:flower",
+              "pic:flower",
+              "pic:flower",
+              "pic:flower"
+            ]
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Give each rabbit a carrot. More, fewer, or equal?",
+            "left": ["pic:rabbit", "pic:rabbit", "pic:rabbit", "pic:rabbit"],
+            "right": ["pic:carrot", "pic:carrot", "pic:carrot", "pic:carrot"]
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Give each girl a balloon. Circle the group with more.",
+            "left": [
+              "pic:girl",
+              "pic:girl",
+              "pic:girl",
+              "pic:girl",
+              "pic:girl",
+              "pic:girl",
+              "pic:girl"
+            ],
+            "right": ["pic:balloon", "pic:balloon", "pic:balloon", "pic:balloon", "pic:balloon"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw 4 kids. Draw fewer hats than kids. Draw lines to match.",
+            "lines": 0
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-counters", "k3-pr-sorting-mats"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Match them up in your mind. Which group has more? Tap it.",
+        "options": [{"picture": "dog", "dots": 5}, {"picture": "bone", "dots": 3}],
+        "answer": 0,
+        "hints": [
+          "Match them up in your head: one from this side, one from that side. Which side has some left over?",
+          "Count each group. Which number comes later when you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Match them up in your mind. Which group has more? Tap it.",
+        "options": [{"picture": "bee", "dots": 4}, {"picture": "flower", "dots": 7}],
+        "answer": 1,
+        "hints": [
+          "Match them up in your head: one from this side, one from that side. Which side has some left over?",
+          "Count each group. Which number comes later when you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Match them up in your mind. Which group has more? Tap it.",
+        "options": [{"picture": "cat", "dots": 9}, {"picture": "fish", "dots": 6}],
+        "answer": 0,
+        "hints": [
+          "Match them up in your head: one from this side, one from that side. Which side has some left over?",
+          "Count each group. Which number comes later when you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Match them up in your mind. Which group has more? Tap it.",
+        "options": [{"picture": "rabbit", "dots": 6}, {"picture": "carrot", "dots": 8}],
+        "answer": 1,
+        "hints": [
+          "Match them up in your head: one from this side, one from that side. Which side has some left over?",
+          "Count each group. Which number comes later when you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which group has fewer? Tap it, or tap 'same' if they're equal.",
+        "options": [
+          {"picture": "girl", "dots": 6},
+          {"picture": "balloon", "dots": 4},
+          {"text": "the same"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Match them up in your head: one from this side, one from that side. Which side runs out first?",
+          "Count each group. Which number comes first when you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which group has fewer? Tap it, or tap 'same' if they're equal.",
+        "options": [
+          {"picture": "bird", "dots": 3},
+          {"picture": "worm", "dots": 5},
+          {"text": "the same"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Match them up in your head: one from this side, one from that side. Which side runs out first?",
+          "Count each group. Which number comes first when you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which group has fewer? Tap it, or tap 'same' if they're equal.",
+        "options": [
+          {"picture": "cup", "dots": 7},
+          {"picture": "spoon", "dots": 7},
+          {"text": "the same"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Count each group. Did you get the same number both times?",
+          "Match them up, one from each side. Are any left over? Where?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which group has fewer? Tap it, or tap 'same' if they're equal.",
+        "options": [
+          {"picture": "car", "dots": 10},
+          {"picture": "house", "dots": 8},
+          {"text": "the same"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Match them up in your head: one from this side, one from that side. Which side runs out first?",
+          "Count each group. Which number comes first when you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to the story and think about matching. There are 5 kids and 4 chairs. Does every kid get a chair?",
+        "options": [{"text": "Yes, every kid gets one"}, {"text": "No, one kid has no chair"}],
+        "answer": 1,
+        "hints": [
+          "Picture them in two lines, one under the other. Does each one have a partner?",
+          "Which group has some left with no partner? That group has more."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "There are 6 dogs and 6 bones. Each dog gets one bone. Are any bones left over?",
+        "options": [{"text": "No, they are equal"}, {"text": "Yes, 1 is left over"}],
+        "answer": 0,
+        "hints": [
+          "Picture them in two lines, one under the other. Does each one have a partner?",
+          "Which group has some left with no partner? That group has more."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "There are 3 bunnies and 5 carrots. Which has more?",
+        "options": [{"text": "The bunnies"}, {"text": "The carrots"}, {"text": "They are the same"}],
+        "answer": 1,
+        "hints": [
+          "Picture them in two lines, one under the other. Does each one have a partner?",
+          "Which group has some left with no partner? That group has more."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Partner Up: You each grab a handful of a different kind. Line them up in two rows, one partner right under the other. Whoever has leftovers says 'I have more!' If it's equal, high five."
+      }
+    ]
+  }
+}

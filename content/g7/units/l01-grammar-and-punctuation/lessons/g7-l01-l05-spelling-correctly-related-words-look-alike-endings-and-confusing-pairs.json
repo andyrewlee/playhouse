@@ -1,0 +1,140 @@
+{
+  "id": "g7-l01-l05",
+  "order": 5,
+  "title": "Spelling correctly: related words, look-alike endings and confusing pairs",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.7.2.b"],
+  "objective": "Your child spells grade 7 words correctly by reasoning instead of guessing. They use a related word to find an unclear vowel or a silent letter (compose shows the o in composition; muscular shows the c in muscle), choose between look-alike endings (-able or -ible, -ant or -ent, -cede, -ceed or -sede) with rules and a dictionary, and keep commonly confused pairs straight (lose and loose, advice and advise, compliment and complement, stationary and stationery, dessert and desert) with memory tricks and a personal spelling list.",
+  "objectiveChild": "I can use related words, ending rules and memory tricks to spell tricky words correctly.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Index cards",
+    "A marker",
+    "Sticky notes",
+    "Lined paper",
+    "A pencil",
+    "A highlighter",
+    "A dictionary",
+    "A small notebook for a personal spelling list"
+  ],
+  "vocabulary": [
+    {"word": "related word", "meaning": "A word from the same family that shares a root, such as compose and composition. Saying the related word can reveal a letter you can't hear in the other one."},
+    {"word": "unstressed vowel", "meaning": "A vowel in a weak syllable that sounds like uh, so you can't tell from listening whether it is a, e, i, o or u, as in the o of composition."},
+    {"word": "silent letter", "meaning": "A letter you write but don't hear, such as the g in sign or the c in muscle."},
+    {"word": "suffix", "meaning": "A word part added to the end of a word that changes its meaning or job, such as -able, -ible, -ant or -ence."},
+    {"word": "commonly confused words", "meaning": "Pairs of words that look or sound almost alike but mean different things, such as lose and loose."}
+  ],
+  "prerequisites": ["g7-l01-l04"],
+  "checks": [
+    {
+      "id": "g7-l01-l05-c1",
+      "prompt": "Say each word, then a sentence with it, and your child writes it: composition, president, muscular, signature, grammar, democracy. Then ask: 'Pick two of these and tell me which related word helped you.'",
+      "lookFor": "composition, president, muscular, signature, grammar, democracy: 5 or 6 of 6, and two related words named, such as compose for composition, preside for president, grammatical for grammar or democratic for democracy.",
+      "ifNotYet": "Play Word families for a few days with three pairs a day, saying the related word aloud before writing the hard one.",
+      "standards": ["L.7.2.b"],
+      "milestone": "Secure: 5 or 6 of 6 correct, with a related word explained."
+    },
+    {
+      "id": "g7-l01-l05-c2",
+      "prompt": "Say each word, then a sentence with it, and your child writes it: comfortable, visible, magnificent, significant, exceed, precede. Then ask: 'How did you decide between -able and -ible, and between -ent and -ant?'",
+      "lookFor": "comfortable, visible, magnificent, significant, exceed, precede: 5 or 6 of 6. Your child explains that comfort is a whole word so it takes -able while vis is not, and that the soft c in magnificent takes -ent while the hard c in significant takes -ant.",
+      "ifNotYet": "For a few days, your child sorts four ending cards a day into -able and -ible or -ant and -ent piles, says the rule for each, and checks two in the dictionary.",
+      "standards": ["L.7.2.b"],
+      "milestone": "Secure: 5 or 6 of 6 correct, with one ending rule explained."
+    },
+    {
+      "id": "g7-l01-l05-c3",
+      "prompt": "Write: 'Try not to loose the stationary, and take my advise: give the chef a complement.' Ask your child to fix every word a spell checker would miss and give a memory trick for one of them.",
+      "lookFor": "Try not to lose the stationery, and take my advice: give the chef a compliment. Four fixes: lose, stationery, advice, compliment. A memory trick such as stationery has e for envelope, or compliment has i for I like your shoes.",
+      "ifNotYet": "Play Pair snap for a few days with three pairs a day, saying each memory trick aloud.",
+      "standards": ["L.7.2.b"],
+      "milestone": "Secure: all four fixed, with one memory trick explained."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-l01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Spelling correctly: related words, look-alike endings and confusing pairs",
+        "instructions_parent": "Your child writes each answer on the page. For 10, read this sentence aloud slowly while your child writes it: \"Yusuf's band played a magnificent composition, and the audience was visibly moved.\"",
+        "items": [
+          {"type": "problem", "text": "Write a related word that helps, then fill the blank: comp_sition.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write a related word that helps, then fill the blank: pres_dent.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which letter is silent in muscle? Write the related word that proves it.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Add -able or -ible: depend___, ed___, fashion___.", "answer": "none"},
+          {"type": "problem", "text": "Add -ant or -ent: magnific___, signific___, innoc___.", "answer": "none"},
+          {"type": "problem", "text": "Add -cede, -ceed or -sede: pro___, con___, super___.", "answer": "none"},
+          {"type": "problem", "text": "Choose lose or loose: \"Dagny's coat has a ___ button. Sew it on before you ___ it on the bus.\"", "answer": "none"},
+          {"type": "problem", "text": "Fix the spelling: \"Chidi bought envelopes at the stationary store, and the desert menu at the diner had pie.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Paloma's older brother gave Paloma some advise about tryouts. Fix the word, then write a memory trick for advice and advise.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write the sentence your grown-up reads aloud.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "When you can't hear a letter, say a related word. The family shows the hidden letter.", "show": {"text": "sign and signature. muscle and muscular. compose and composition. preside and president."}},
+      {
+        "type": "choose",
+        "say": "Which related word helps you remember the silent g in sign?",
+        "options": [{"text": "sigh"}, {"text": "signature"}, {"text": "sing"}],
+        "answer": 1,
+        "hints": ["Which choice is in the same family as sign, with a meaning about signing your name?", "Say each choice aloud. In which one can you hear the g?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which spelling of the word for a piece of writing or music is correct?",
+        "options": [{"text": "composition"}, {"text": "compasition"}, {"text": "compisition"}],
+        "answer": 0,
+        "hints": ["What do you do when you write a piece of music? You com... what?", "Say compose. Which vowel do you hear clearly after the p?"]
+      },
+      {
+        "type": "sort",
+        "say": "Which letter fills the blank: a for -able, or i for -ible?",
+        "bins": [{"text": "a: -able"}, {"text": "i: -ible"}],
+        "items": [
+          {"text": "comfort_ble", "bin": 0},
+          {"text": "depend_ble", "bin": 0},
+          {"text": "accept_ble", "bin": 0},
+          {"text": "vis_ble", "bin": 1},
+          {"text": "poss_ble", "bin": 1},
+          {"text": "terr_ble", "bin": 1}
+        ],
+        "hints": ["Cover the ending. Is the part before it a whole word you know?", "A whole word such as comfort usually takes -able. A part that isn't a word, such as vis, usually takes -ible."]
+      },
+      {
+        "type": "choose",
+        "say": "Which spelling is correct? The c sounds like s.",
+        "options": [{"text": "magnificant"}, {"text": "magnifisent"}, {"text": "magnificent"}],
+        "answer": 2,
+        "hints": ["The s sound is spelled with a c in this word. Which choices keep the c?", "A soft c, one that sounds like s, is followed by e, not a."]
+      },
+      {
+        "type": "choose",
+        "say": "Which word is spelled correctly?",
+        "options": [{"text": "excede"}, {"text": "exceed"}, {"text": "exsede"}],
+        "answer": 1,
+        "hints": ["Only one English word ends in -sede, and it's supersede.", "Only three words end in -ceed: proceed, succeed and the word that means go beyond."]
+      },
+      {
+        "type": "choose",
+        "say": "My tooth is wiggly. Which word finishes the sentence? My tooth is blank.",
+        "options": [{"text": "loose"}, {"text": "lose"}],
+        "answer": 0,
+        "hints": ["One word means not tight. The other means to misplace something.", "The word that means not tight rhymes with goose."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is spelled correctly?",
+        "options": [{"text": "The coach gave us good advise."}, {"text": "The coach adviced us well."}, {"text": "The coach gave us good advice."}],
+        "answer": 2,
+        "hints": ["Is the word here a thing you are given, or the action of giving it?", "The noun, the thing you get, ends in -ice, like a slice of advice. The verb ends in -ise."]
+      },
+      {"type": "done", "say": "You used related words, ending rules and memory tricks to spell like a detective.", "offscreen": "Add one tricky word from today to your personal spelling list, with the related word or memory trick that helps you."}
+    ]
+  }
+}

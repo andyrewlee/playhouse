@@ -1,0 +1,133 @@
+{
+  "id": "g8-s05-l04",
+  "order": 4,
+  "title": "Design, test, improve",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-ESS3-3", "MS-ETS1-4"],
+  "objective": "Your child builds a model river in a pan and a trap to catch its trash, tests it with numbers, and improves it through at least three versions, changing one thing at a time. They report which version is best, what the trade-off was, and what the model leaves out.",
+  "objectiveChild": "I can use data from a model to improve my design again and again.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A roasting pan or long plastic box, and a book to prop it up",
+    "A 1-quart pitcher, a tub, a strainer and towels",
+    "40 small floating pieces of trash",
+    "10 grains of dry rice or small lentils",
+    "A mesh produce bag, craft sticks, foil, straws and string",
+    "Modeling clay and tape",
+    "A timer and a calculator",
+    "40 coins or counters"
+  ],
+  "vocabulary": [
+    { "word": "iterate", "meaning": "To go around the loop again: build, test, look at the data and improve." },
+    { "word": "prototype", "meaning": "An early version of a design, made to be tested." },
+    { "word": "trade-off", "meaning": "When making one thing better makes something else worse." },
+    { "word": "model", "meaning": "A smaller or simpler version of something, used to test ideas." }
+  ],
+  "prerequisites": ["g8-s05-l03", "g8-s04-l03"],
+  "checks": [
+    {
+      "id": "g8-s05-l04-c1",
+      "prompt": "Show the design log. Say: 'Tell me the story of your versions. Why did you make each change, and what did the data say?'",
+      "lookFor": "Each change has a reason that comes from a test, one thing changed at a time, and numbers are compared. Admits it when a version did worse.",
+      "ifNotYet": "Try paper airplanes: one change, three throws, one average. Keep the log for a few days until the pattern is a habit.",
+      "standards": ["MS-ETS1-4"],
+      "milestone": "Builds a model that gives data for testing and improving a design again and again."
+    },
+    {
+      "id": "g8-s05-l04-c2",
+      "prompt": "Say: 'How would a trap like yours help a real river? What could go wrong, and what would you keep measuring?'",
+      "lookFor": "It stops litter before the sea. Names a side effect such as blocking fish or flooding, and something to monitor, such as pieces caught after each storm.",
+      "ifNotYet": "Reread the end of the passage and ask, 'What did they count? How did the counting help?'",
+      "standards": ["MS-ESS3-3"],
+      "milestone": "Designs a way to monitor and reduce a human effect on the environment."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-s05-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Design, test, improve",
+        "instructions_parent": "A calculator is fine. In 3, check each version against all three goals. In 8, look for clear steps and a reason for each.",
+        "items": [
+          { "type": "problem", "text": "Why do engineers build a small model before the real thing? Give two reasons.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Version 1 caught 18 of 40 pieces. Version 2 caught 26 of 40. What percent is each? By how many percentage points did it improve?", "answer": "lines", "lines": 1, "work": 0.6 },
+          {
+            "type": "problem",
+            "text": "The goal is to catch at least 80 percent, let at least 8 fish through, and pass the water within 30 seconds. Which version meets all three? What's wrong with each of the others?",
+            "answer": "lines",
+            "lines": 3,
+            "visual": {
+              "kind": "table",
+              "rows": [
+                ["Version", "Trash caught", "Fish through (of 10)", "Seconds"],
+                ["A", "60 percent", "10", "14"],
+                ["B", "95 percent", "3", "48"],
+                ["C", "85 percent", "9", "26"]
+              ]
+            }
+          },
+          { "type": "problem", "text": "Ben changed the mesh, the angle and the height all at once, and his trap got better. What's the problem?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What is a trade-off? Give an example from your own trap or from the table.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What two weak points did the first trash wheel show? How did the 2014 design fix them?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Your trap catches 80 percent in the pan. Name two things about a real river that the model leaves out, and say how each could change the result.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Version 4 did worse than version 3. Write what you'd do next, step by step, and say why version 4 wasn't a waste of time.", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "The first version is a question. The test is the answer.", "show": [{ "text": "build" }, { "text": "test" }, { "text": "improve" }] },
+      {
+        "type": "order",
+        "say": "Put one trip around the loop in order.",
+        "items": [{ "text": "build a version" }, { "text": "test it and count" }, { "text": "look at the numbers" }, { "text": "change one thing" }],
+        "hints": ["You need something to test first.", "The numbers tell you what to change."]
+      },
+      {
+        "type": "choose",
+        "say": "A trap caught 20 of 40 pieces. What percent is that?",
+        "options": [{ "text": "20 percent" }, { "text": "50 percent" }, { "text": "80 percent" }],
+        "answer": 1,
+        "hints": ["What fraction of 40 is 20?", "It's half."]
+      },
+      {
+        "type": "choose",
+        "say": "Why change only one thing between tests?",
+        "options": [{ "text": "So you know what made the difference" }, { "text": "Because it's less work" }, { "text": "So the trap looks the same" }],
+        "answer": 0,
+        "hints": ["If you change three things and it improves, what do you know?", "One change, one reason."]
+      },
+      {
+        "type": "choose",
+        "say": "A finer net catches more trash but stops the fish. What is this called?",
+        "options": [{ "text": "a baseline" }, { "text": "a failure" }, { "text": "a trade-off" }],
+        "answer": 2,
+        "hints": ["One thing got better, and another got worse.", "You trade one for the other."]
+      },
+      {
+        "type": "sort",
+        "say": "Is the test fair or unfair?",
+        "bins": [{ "text": "Fair" }, { "text": "Unfair" }],
+        "items": [
+          { "text": "same water each time", "bin": 0 },
+          { "text": "less trash for version 2", "bin": 1 },
+          { "text": "same tilt each time", "bin": 0 },
+          { "text": "pour faster for version 1", "bin": 1 }
+        ],
+        "hints": ["What should be the only difference between tests?", "Everything but the design should stay the same."]
+      },
+      {
+        "type": "choose",
+        "say": "Version 3 is worse than version 2. What now?",
+        "options": [{ "text": "Give up" }, { "text": "Hide the result" }, { "text": "Go back to version 2 and try a different change" }],
+        "answer": 2,
+        "hints": ["Did you learn something from it?", "You still have your best version."]
+      },
+      { "type": "done", "say": "That's how good things get better.", "offscreen": "Find something at home that must have had many versions. What did they improve?" }
+    ]
+  }
+}

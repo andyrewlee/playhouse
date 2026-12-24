@@ -1,0 +1,114 @@
+{
+  "id": "g1-s04-l02",
+  "order": 2,
+  "title": "The changing moon",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["1-ESS1-1"],
+  "objective": "Your child puts eight moon shapes in order, sees that they make a ring that repeats about once a month, and uses the pattern to predict the next shape. They start a moon log and check their guesses against the real sky.",
+  "objectiveChild": "I can tell what the moon will look like next.",
+  "durationMin": 22,
+  "sessions": 3,
+  "materials": [
+    "Paper circles traced around a cup",
+    "A dark crayon",
+    "A sheet with 30 small circles",
+    "Tape",
+    "A button",
+    "A cloth bag",
+    "Round crackers",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "moon", "meaning": "The big ball of rock that goes around the Earth." },
+    { "word": "full moon", "meaning": "When the moon looks like a whole bright circle." },
+    { "word": "new moon", "meaning": "When you can't see the moon's bright side at all." },
+    { "word": "crescent", "meaning": "A thin, curved moon." },
+    { "word": "month", "meaning": "About 30 days." }
+  ],
+  "prerequisites": ["g1-s04-l01"],
+  "checks": [
+    {
+      "id": "g1-s04-l02-c1",
+      "prompt": "Mix up the moon circles. Hold up the half moon that is bright on the right. Say: 'This was last night. Show me the next three.'",
+      "lookFor": "Nearly full, full, then nearly full with the dark curve on the right.",
+      "ifNotYet": "Lay out the growing half first, from dark to full, and say 'more, more, more.' Then lay out the shrinking half. Play it as a ring for a few days.",
+      "standards": ["1-ESS1-1"],
+      "milestone": "Puts the moon's shapes in order and predicts what comes next."
+    },
+    {
+      "id": "g1-s04-l02-c2",
+      "prompt": "Look at the moon log together. Say: 'What pattern do you see? What will it look like in one week? When could we see a full moon again?'",
+      "lookFor": "It grows and then shrinks. A sensible guess for next week, and about a month from one full moon to the next.",
+      "ifNotYet": "Keep adding to the log each clear night. At the end of each week, ask 'More than last week, or less?'",
+      "standards": ["1-ESS1-1"],
+      "milestone": "Puts the moon's shapes in order and predicts what comes next."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-s04-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The changing moon",
+        "instructions_parent": "Read each question aloud. In 3, ask your child to tell you about the shape and the bright part of each moon. In 7, a day or two either way is fine.",
+        "items": [
+          { "type": "problem", "text": "Does the moon always look the same? Tell what you have seen.", "answer": "lines", "lines": 2 },
+          { "type": "choice", "text": "The moon is a thin curve tonight, and it's growing. What will you see in about a week?", "choices": ["a half moon", "no moon", "the same thin curve"] },
+          { "type": "problem", "text": "Draw three moons in order: a thin one, a half and a full one.", "answer": "space", "space": 1.3 },
+          { "type": "choice", "text": "Tonight the moon is full. Will it look bigger or smaller in the next few nights?", "choices": ["bigger", "smaller"] },
+          { "type": "choice", "text": "About how long does it take to go from one full moon to the next?", "choices": ["a day", "a week", "a month"] },
+          { "type": "problem", "text": "Theo sees the moon at ten in the morning. His sister says, \"You can't. The moon is only out at night.\" Who is right? How do you know?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "There's a full moon on May 1. Your family wants to camp under another full moon. When should you go? How did you work it out?", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "The moon looks a bit different each night. But it follows a pattern!", "show": { "picture": "moon" } },
+      {
+        "type": "order",
+        "say": "The moon is growing. Put the shapes in order.",
+        "items": [{ "text": "no moon to see" }, { "text": "a thin curve" }, { "text": "a half moon" }, { "text": "a full moon" }],
+        "hints": ["Start with the least light.", "Each one has a bit more light than the one before."]
+      },
+      {
+        "type": "choose",
+        "say": "The moon is full tonight. What will it do in the next nights?",
+        "options": [{ "text": "stay full all month" }, { "text": "go dark at once" }, { "text": "get a bit smaller each night" }],
+        "answer": 2,
+        "hints": ["It grew bit by bit. How do you think it shrinks?", "After full, you see a bit less each night."]
+      },
+      {
+        "type": "choose",
+        "say": "How long is it from one full moon to the next?",
+        "options": [{ "text": "about a week" }, { "text": "about a month" }, { "text": "about a year" }],
+        "answer": 1,
+        "hints": ["It has to shrink all the way and grow all the way back.", "The word sounds a bit like moon."]
+      },
+      {
+        "type": "choose",
+        "say": "Can you ever see the moon in the day?",
+        "options": [{ "text": "Yes, on many days." }, { "text": "No, never." }, { "text": "Only when it snows." }],
+        "answer": 0,
+        "hints": ["Have you seen a pale moon in a blue sky?", "The moon can be up when the sun is up."]
+      },
+      {
+        "type": "choose",
+        "say": "It is a clear night, and the moon looks like a half circle. What is true?",
+        "options": [{ "text": "Half of the moon broke off." }, { "text": "The moon is still a whole ball." }, { "text": "A cloud ate it." }],
+        "answer": 1,
+        "hints": ["Does the moon change, or just how much of it we see lit up?", "We see the part that the sun lights up."]
+      },
+      {
+        "type": "choose",
+        "say": "You want to know what the moon will look like next week. What helps the most?",
+        "options": [{ "text": "a guess with my eyes shut" }, { "text": "the color of the grass" }, { "text": "the moon's pattern" }],
+        "answer": 2,
+        "hints": ["What does the moon do in the same way each month?", "If you know the order, you know what comes next."]
+      },
+      { "type": "done", "say": "You know the moon's pattern!", "offscreen": "Look for the moon today. Is it growing or shrinking? Look again in two days to find out." }
+    ]
+  }
+}

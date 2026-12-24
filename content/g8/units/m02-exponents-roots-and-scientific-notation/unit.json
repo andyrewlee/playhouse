@@ -1,0 +1,106 @@
+{
+  "id": "g8-m02",
+  "number": 2,
+  "title": "Exponents, roots and scientific notation",
+  "theme": "Discover and explain the properties of integer exponents, including zero and negative exponents, solve x² = p and x³ = p with square and cube roots and explain why √2 is irrational, estimate huge and tiny quantities as a single digit times a power of 10 and compare them, and add, subtract, multiply and divide in scientific notation, reading calculator output and choosing sensible units.",
+  "lessons": ["g8-m02-l01", "g8-m02-l02", "g8-m02-l03", "g8-m02-l04", "g8-m02-l05", "g8-m02-l06"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g8-m02-check-01",
+      "prompt": "Write 6⁴ × 6³, 10⁹ ÷ 10⁵ and (7²)³. Say: 'Write each one as a single power. Then show me why one of them works by writing out the factors.'",
+      "lookFor": "6⁷, 10⁴ and 7⁶, with one shortcut explained by factors, such as four 6s and three 6s making seven 6s.",
+      "ifNotYet": "Revisit g8-m02-l01. Write every power out as a row of factors in two colors and count before using any shortcut. Do two problems a day for a week, then ask again.",
+      "standards": ["8.EE.A.1"],
+      "lessons": ["g8-m02-l01"]
+    },
+    {
+      "id": "g8-m02-check-02",
+      "prompt": "Say: 'Estimate 2,900,000,000 and 0.0000048 each as a single digit times a power of 10.'",
+      "lookFor": "3 × 10⁹ and 5 × 10⁻⁶. Your child rounds to one digit first and counts places from that digit.",
+      "ifNotYet": "Revisit g8-m02-l04. Write each number on a place value chart, round to the first digit, and count the places to the ones place. Do one big and one small number a day for a week.",
+      "standards": ["8.EE.A.3"],
+      "lessons": ["g8-m02-l04"]
+    },
+    {
+      "id": "g8-m02-check-03",
+      "prompt": "Write x² = 169 and x³ = 216. Say: 'Solve each equation, and tell me why one has two solutions and the other has one. Then find √(49/64).'",
+      "lookFor": "x = 13 or x = −13; x = 6 only, because (−6)³ is −216. √(49/64) = 7/8.",
+      "ifNotYet": "Revisit g8-m02-l03. Check each candidate by multiplying it out, negatives included, and build small squares and cubes with blocks. Do one square and one cube equation a day for a week.",
+      "standards": ["8.EE.A.2"],
+      "lessons": ["g8-m02-l03"]
+    },
+    {
+      "id": "g8-m02-check-04",
+      "prompt": "Write (5 × 10⁷)(8 × 10⁻³) and (9 × 10⁵) ÷ (1.8 × 10⁻²). Say: 'Find each one in scientific notation.'",
+      "lookFor": "40 × 10⁴, rewritten as 4 × 10⁵. 9 ÷ 1.8 = 5 and 10⁵ ÷ 10⁻² = 10⁷, so 5 × 10⁷.",
+      "ifNotYet": "Revisit g8-m02-l05. Color the coefficients and the powers of 10 differently, work each color separately, then fix the coefficient. Do one product and one quotient a day for a week.",
+      "standards": ["8.EE.A.4"],
+      "lessons": ["g8-m02-l05"]
+    },
+    {
+      "id": "g8-m02-check-05",
+      "prompt": "Write 4⁻³, 12⁰ and 5³ × 5⁻⁵. Say: 'Find each value. Then convince me that 12⁰ has to be 1.'",
+      "lookFor": "1/64, 1 and 5⁻² = 1/25. A real argument: 12² ÷ 12² is 144 ÷ 144 = 1, and the dividing rule says it is 12⁰; or the pattern 144, 12, then 12 ÷ 12 = 1.",
+      "ifNotYet": "Revisit g8-m02-l02. Build the pattern ladder for the base, dividing by it on each step down. Do one ladder a day for a week, then ask again.",
+      "standards": ["8.EE.A.1", "MP7"],
+      "lessons": ["g8-m02-l02"]
+    },
+    {
+      "id": "g8-m02-check-06",
+      "prompt": "Write (7.4 × 10⁶) − (9 × 10⁵). Say: 'Find the difference in scientific notation. Then: a calculator shows 2.7E8. What number is that?'",
+      "lookFor": "74 × 10⁵ − 9 × 10⁵ = 65 × 10⁵ = 6.5 × 10⁶. 2.7E8 means 2.7 × 10⁸, which is 270,000,000.",
+      "ifNotYet": "Revisit g8-m02-l06. Write both numbers in standard form and subtract the usual way, then do it again with matching powers of 10 beside it. Do one sum or difference and one calculator reading a day for a week.",
+      "standards": ["8.EE.A.4", "MP6"],
+      "lessons": ["g8-m02-l06"]
+    },
+    {
+      "id": "g8-m02-check-07",
+      "prompt": "Say: 'Between which two decimals with two decimal places is √2? Then convince me that √2 is irrational.'",
+      "lookFor": "Between 1.41 and 1.42, because 1.41² = 1.9881 and 1.42² = 2.0164. An argument such as: no whole number squares to 2, and a fraction in lowest terms with a bottom bigger than 1 still has a bottom bigger than 1 when squared, so its square can't be 2.",
+      "ifNotYet": "Revisit g8-m02-l03. Square decimals closer and closer to √2 together, then square a few fractions such as 7/5 and 17/12 and look at the bottoms. Come back to the argument after a few days.",
+      "standards": ["8.EE.A.2", "MP3"],
+      "lessons": ["g8-m02-l03"]
+    },
+    {
+      "id": "g8-m02-check-08",
+      "prompt": "Say: 'A blue whale's mass is about 2 × 10⁵ kilograms and a mouse's is about 2 × 10⁻² kilograms. How many times as heavy is the whale?'",
+      "lookFor": "2 ÷ 2 = 1 and 10⁵ ÷ 10⁻² = 10⁷, so 10⁷, which is 10,000,000 times as heavy.",
+      "ifNotYet": "Revisit g8-m02-l04. Split every comparison into two boxes, the digits and the powers of 10, and write out the subtraction of exponents. Do one comparison a day for a week.",
+      "standards": ["8.EE.A.3"],
+      "lessons": ["g8-m02-l04"]
+    },
+    {
+      "id": "g8-m02-check-09",
+      "prompt": "Write (−3)⁴, −3⁴ and (2 × 5)⁴. Say: 'Find each value. Why are the first two different?'",
+      "lookFor": "81, −81 and 2⁴ × 5⁴ = 16 × 625 = 10,000 (or 10⁴). In (−3)⁴ the base is −3, with four negative factors; in −3⁴ only the 3 is raised to the 4th power, and then the opposite is taken.",
+      "ifNotYet": "Revisit g8-m02-l01. Write each power out as factors and circle what is inside the parentheses. Read −3⁴ aloud as 'the opposite of 3 to the 4th'. Do one pair a day for a week.",
+      "standards": ["8.EE.A.1"],
+      "lessons": ["g8-m02-l01"]
+    },
+    {
+      "id": "g8-m02-check-10",
+      "prompt": "Say: 'Hair grows about 4 × 10⁻⁴ meters a day. Write that in a more sensible unit. Then the Moon is about 3.8 × 10⁸ meters away: write that in kilometers.'",
+      "lookFor": "0.4 millimeters a day (4 × 10⁻⁴ × 10³ = 4 × 10⁻¹). 3.8 × 10⁵ kilometers, or 380,000 kilometers. Your child explains why each unit makes the number easier to picture.",
+      "ifNotYet": "Revisit g8-m02-l06. Use a unit ladder (kilometers, meters, millimeters) with the power of 10 on each step, and change one step at a time. Do one conversion a day for a week.",
+      "standards": ["8.EE.A.4"],
+      "lessons": ["g8-m02-l06"]
+    },
+    {
+      "id": "g8-m02-check-m1",
+      "prompt": "Say: 'Find 0.00007 × 0.003 by writing both numbers in scientific notation. Then tell me what the power of 10 in your answer means as a fraction.'",
+      "lookFor": "(7 × 10⁻⁵)(3 × 10⁻³) = 21 × 10⁻⁸ = 2.1 × 10⁻⁷. The exponents add (−5 + (−3) = −8), and 10⁻⁷ means 1/10⁷, one ten-millionth, so the answer is 0.00000021.",
+      "ifNotYet": "Revisit g8-m02-l02 and g8-m02-l05. For a week, have your child write one small decimal a day in scientific notation and say its power of 10 as a fraction, then multiply two of them. Then try the item again.",
+      "standards": ["8.EE.A.1", "8.EE.A.4"],
+      "lessons": ["g8-m02-l02", "g8-m02-l05"]
+    },
+    {
+      "id": "g8-m02-check-m2",
+      "prompt": "Say: 'A square field has an area of 4 × 10⁶ square meters, and a square tile has an area of 9 × 10⁻⁴ square meters. Find the side length of each. About how many times as long is the field's side as the tile's side?'",
+      "lookFor": "√(4 × 10⁶) = 2 × 10³ = 2,000 meters, and √(9 × 10⁻⁴) = 3 × 10⁻² = 0.03 meters. 2 ÷ 3 is about 0.67 and 10³ ÷ 10⁻² = 10⁵, so about 0.67 × 10⁵, which is about 7 × 10⁴ (about 67,000) times as long.",
+      "ifNotYet": "Revisit g8-m02-l03 and g8-m02-l04. For a week, find the side of one square a day from an area written with a power of 10 (check by squaring), and compare two of them with the two-box method. Then try the item again.",
+      "standards": ["8.EE.A.2", "8.EE.A.3"],
+      "lessons": ["g8-m02-l03", "g8-m02-l04"]
+    }
+  ]
+}

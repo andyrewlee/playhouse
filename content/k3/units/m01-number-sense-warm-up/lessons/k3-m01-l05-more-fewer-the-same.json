@@ -1,0 +1,212 @@
+{
+  "id": "k3-m01-l05",
+  "order": 5,
+  "title": "More, fewer, the same",
+  "strand": "math",
+  "domain": "Math",
+  "week": 3,
+  "standards": ["K.CC.C.6"],
+  "objective": "Your child compares two groups of up to 8 objects and says which has more, which has fewer, or that they are the same, by lining them up to match or by counting. They are not fooled when the smaller group has bigger objects or is spread out wider.",
+  "objectiveChild": "I can tell which group has more, which has fewer, or if they are the same.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Two plates",
+    "5 big crackers",
+    "17 small cereal pieces",
+    "Paper",
+    "A crayon",
+    "Dot cards 1 to 10",
+    "20 two-color counters (or beans)",
+    "4 big toys (stuffed animals, cars)",
+    "8 small blocks",
+    "8 spoons",
+    "10 buttons"
+  ],
+  "manipulatives": ["k3-pr-counters", "k3-pr-dot-cards"],
+  "vocabulary": [
+    {"word": "more", "meaning": "The group that has extra; a bigger number of things."},
+    {"word": "fewer", "meaning": "The group with not as many things."},
+    {"word": "the same", "meaning": "Both groups have just as many. Every one has a partner."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m01-l05-c1",
+      "prompt": "Show 3 big toys and 5 small blocks. 'Which has more?'",
+      "lookFor": "The blocks (5)",
+      "ifNotYet": "Practice Spares Win for 1 to 2 more days, then go on; unit M03 teaches comparing step by step. If your child aced the trick question on day 1, skip the day 2 practice page and move on to unit M02.",
+      "standards": ["K.CC.C.6"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m01-l05-c2",
+      "prompt": "Show 6 counters in a long row and 6 in a short row. 'More, fewer, or the same?'",
+      "lookFor": "The same",
+      "ifNotYet": "Practice Spares Win for 1 to 2 more days, then go on; unit M03 teaches comparing step by step. If your child aced the trick question on day 1, skip the day 2 practice page and move on to unit M02.",
+      "standards": ["K.CC.C.6"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m01-l05-c3",
+      "prompt": "Show 4 spoons and 2 forks. 'Which has fewer?'",
+      "lookFor": "The forks",
+      "ifNotYet": "Practice Spares Win for 1 to 2 more days, then go on; unit M03 teaches comparing step by step. If your child aced the trick question on day 1, skip the day 2 practice page and move on to unit M02.",
+      "standards": ["K.CC.C.6"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m01-l05-c4",
+      "prompt": "'How did you know?'",
+      "lookFor": "Your child matched them up or counted",
+      "ifNotYet": "Practice Spares Win for 1 to 2 more days, then go on; unit M03 teaches comparing step by step. If your child aced the trick question on day 1, skip the day 2 practice page and move on to unit M02.",
+      "standards": ["K.CC.C.6"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "More, Fewer, Same",
+        "instructions_parent": "Read each line to your child. In the matching rows, they draw a line from each picture on the left to one picture on the right, then circle the group that has more (or says 'same' if every one has a partner). For the counting rows, they circle how many. For the last box, read the prompt and they draw.",
+        "items": [
+          {
+            "type": "match-lines",
+            "prompt": "Give each cat a bowl. Circle the group that has more.",
+            "left": ["pic:cat", "pic:cat", "pic:cat", "pic:cat", "pic:cat"],
+            "right": ["pic:bowl", "pic:bowl", "pic:bowl"]
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Give each bee a flower. More, fewer, or the same?",
+            "left": ["pic:bee", "pic:bee", "pic:bee", "pic:bee"],
+            "right": ["pic:flower", "pic:flower", "pic:flower", "pic:flower"]
+          },
+          {"type": "count-circle", "picture": "elephant", "count": 3, "choices": [3, 4, 5]},
+          {"type": "count-circle", "picture": "mouse", "count": 6, "choices": [5, 6, 7]},
+          {
+            "type": "free-text",
+            "text": "Which had more, the elephants or the mice? Circle it: elephants   mice"
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw 3 cookies on one plate. Draw more cookies on the other plate.",
+            "lines": 0
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-counters", "k3-pr-dot-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Which group has more? Tap it.",
+        "options": [{"picture": "dog", "dots": 3}, {"picture": "dog", "dots": 6}],
+        "answer": 1,
+        "hints": [
+          "Match them up in your head: one from this side, one from that side. Which side has some left over?",
+          "Count each group. Which number comes later when you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which group has more? Tap it.",
+        "options": [{"picture": "elephant", "dots": 4}, {"picture": "mouse", "dots": 7}],
+        "answer": 1,
+        "hints": [
+          "Match them up in your head: one from this side, one from that side. Which side has some left over?",
+          "Count each group. Which number comes later when you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which group has more? Tap it.",
+        "options": [{"picture": "apple", "dots": 8}, {"picture": "apple", "dots": 5}],
+        "answer": 0,
+        "hints": [
+          "Match them up in your head: one from this side, one from that side. Which side has some left over?",
+          "Count each group. Which number comes later when you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which group has fewer? Tap it.",
+        "options": [{"picture": "fish", "dots": 2}, {"picture": "fish", "dots": 5}],
+        "answer": 0,
+        "hints": [
+          "Match them up in your head: one from this side, one from that side. Which side runs out first?",
+          "Count each group. Which number comes first when you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which group has fewer? Tap it.",
+        "options": [{"picture": "bee", "dots": 7}, {"picture": "flower", "dots": 4}],
+        "answer": 1,
+        "hints": [
+          "Match them up in your head: one from this side, one from that side. Which side runs out first?",
+          "Count each group. Which number comes first when you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which group has fewer? Tap it.",
+        "options": [{"picture": "car", "dots": 6}, {"picture": "truck", "dots": 3}],
+        "answer": 1,
+        "hints": [
+          "Match them up in your head: one from this side, one from that side. Which side runs out first?",
+          "Count each group. Which number comes first when you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Same number? Tap 'same', or tap the group with more.",
+        "options": [
+          {"picture": "cat", "dots": 4},
+          {"picture": "cat", "dots": 4},
+          {"text": "the same"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Count each group. Did you get the same number both times?",
+          "Match them up, one from each side. Are any left over? Where?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Same number? Tap 'same', or tap the group with more.",
+        "options": [
+          {"picture": "star", "dots": 5},
+          {"picture": "star", "dots": 6},
+          {"text": "the same"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Count each group. Did you get the same number both times?",
+          "Match them up, one from each side. Are any left over? Where?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Same number? Tap 'same', or tap the group with more.",
+        "options": [
+          {"picture": "ball", "dots": 6},
+          {"picture": "ball", "dots": 6},
+          {"text": "the same"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Count each group. Did you get the same number both times?",
+          "Match them up, one from each side. Are any left over? Where?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Who Has More?: Split the cards. Each of you turns one over. Whoever has more dots says 'I have more!' and takes both. If they're the same, say 'Same!' and turn over another."
+      }
+    ]
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "id": "g5-m07-l02",
+  "order": 2,
+  "title": "Divide a unit fraction by a whole number",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.NF.B.7.a", "MP7"],
+  "objective": "Your child computes a unit fraction divided by a whole number, such as (1/3) ÷ 4 = 1/12, by seeing that every piece of the whole is split, so the whole has 3 × 4 = 12 parts. They check each quotient with multiplication, the way they check whole-number division: (1/12) × 4 = 4/12 = 1/3. They also show the division on a number line.",
+  "objectiveChild": "I can divide a unit fraction by a whole number and check my answer with multiplication.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A plate to trace",
+    "Paper and a pencil",
+    "A ruler with centimeters",
+    "Colored pencils",
+    "Index cards",
+    "Painter's tape",
+    "A marker"
+  ],
+  "vocabulary": [
+    {"word": "quotient", "meaning": "The answer to a division. In (1/3) ÷ 4 = 1/12, the quotient is 1/12."},
+    {"word": "related multiplication", "meaning": "A multiplication that undoes a division and checks it. 12 ÷ 3 = 4 goes with 4 × 3 = 12, and (1/3) ÷ 4 = 1/12 goes with 4 × (1/12) = 1/3."},
+    {"word": "inverse operations", "meaning": "Two operations that undo each other, like multiplying and dividing."},
+    {"word": "number line", "meaning": "A line with numbers marked in order, where each fraction is a point a certain distance from 0."}
+  ],
+  "prerequisites": ["g5-m07-l01"],
+  "checks": [
+    {
+      "id": "g5-m07-l02-c1",
+      "prompt": "Write (1/5) ÷ 3 on paper. Say: 'Find the quotient, then write a multiplication that proves it.'",
+      "lookFor": "1/15, checked with 3 × (1/15) = 3/15 = 1/5.",
+      "ifNotYet": "Draw the fifths on a strip and split every fifth into 3 parts together, counting 15 parts. Then put 3 of those parts side by side and ask 'Do they fill one fifth?' Ask again on a new day with (1/4) ÷ 3.",
+      "standards": ["5.NF.B.7.a"],
+      "milestone": "All checks right on one day, each quotient with its multiplication check."
+    },
+    {
+      "id": "g5-m07-l02-c2",
+      "prompt": "Draw a number line from 0 to 1 marked in halves. Say: 'Show (1/2) ÷ 4 on this line. Where does the answer land? Name it.'",
+      "lookFor": "The space from 0 to 1/2 split into 4 equal jumps, the first jump landing at 1/8, with the whole line now marked in 8 equal parts.",
+      "ifNotYet": "Mark the space from 1/2 to 1 the same way so the whole line shows 8 parts, then count the jumps from 0. Do one number line a day for a week, then ask again.",
+      "standards": ["5.NF.B.7.a"],
+      "milestone": "All checks right on one day, each quotient with its multiplication check."
+    },
+    {
+      "id": "g5-m07-l02-c3",
+      "prompt": "Say: 'Rosa says (1/6) ÷ 2 = 1/3. Check Rosa's answer with multiplication. Is Rosa right?'",
+      "lookFor": "No. 2 × (1/3) = 2/3, which is not 1/6. The answer is 1/12, because 2 × (1/12) = 2/12 = 1/6.",
+      "ifNotYet": "Ask 'Should sharing 1/6 make each part bigger or smaller than 1/6? Is 1/3 bigger or smaller?' Check two wrong answers and one right answer with multiplication together, then ask again on a new day.",
+      "standards": ["5.NF.B.7.a"],
+      "milestone": "All checks right on one day, each quotient with its multiplication check."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m07-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Divide a unit fraction by a whole number",
+        "instructions_parent": "Your child writes each quotient, then fills in the multiplication that checks it. For problem 9 they split each third on the number line into 2 equal spaces and mark the answer.",
+        "items": [
+          {"type": "equation", "expression": "(1/2) ÷ 2 = ___   because   2 × ___ = 1/2"},
+          {"type": "equation", "expression": "(1/3) ÷ 2 = ___   because   2 × ___ = 1/3", "text": "Tomás has 1/3 of an hour of screen time and splits it equally between 2 games. What fraction of an hour does each game get?"},
+          {"type": "equation", "expression": "(1/4) ÷ 4 = ___   because   4 × ___ = 1/4"},
+          {"type": "equation", "expression": "(1/5) ÷ 3 = ___   because   3 × ___ = 1/5"},
+          {"type": "equation", "expression": "(1/6) ÷ 2 = ___   because   2 × ___ = 1/6", "text": "The last 1/6 of a pizza is split equally between Mei and a cousin. How much of the whole pizza does each get?"},
+          {"type": "equation", "expression": "(1/8) ÷ 3 = ___   because   3 × ___ = 1/8"},
+          {"type": "equation", "expression": "(1/3) ÷ 6 = ___   because   6 × ___ = 1/3"},
+          {"type": "equation", "expression": "(1/10) ÷ 10 = ___   because   10 × ___ = 1/10", "text": "A trail crew of 10 shares 1/10 of a kilometer of trail equally to clean. How much of a kilometer does each person clean?"},
+          {"type": "problem", "text": "Show (1/3) ÷ 3 on a number line from 0 to 1.", "answer": "box", "visual": {"kind": "number-line", "from": 0, "to": 1, "denominator": 3}},
+          {"type": "problem", "text": "Mei says (1/2) ÷ 5 = 5/2. Check with multiplication and explain what went wrong.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To find (1/3) ÷ 4, split every third into 4 parts. The whole has 3 × 4 = 12 parts, so (1/3) ÷ 4 = 1/12. Check: 4 × (1/12) = 4/12 = 1/3.", "show": [{"text": "(1/3) ÷ 4 = 1/12"}, {"text": "4 × (1/12) = 1/3"}]},
+      {
+        "type": "equation",
+        "say": "To divide a fifth by 4, split every fifth into 4 parts. How many parts does the whole have?",
+        "a": 5,
+        "b": 4,
+        "op": "×",
+        "options": [9, 20, 54],
+        "answer": 20,
+        "hints": [
+          "How many fifths are in the whole?",
+          "Each of those fifths has 4 parts. Multiply, don't add."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "So (1/5) ÷ 4 = ?",
+        "options": [{"text": "1/9"}, {"text": "1/20"}, {"text": "4/5"}],
+        "answer": 1,
+        "hints": [
+          "How many equal parts does the whole have now?",
+          "One part is 1 out of all those parts. Should it be smaller than 1/5?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which multiplication checks that (1/6) ÷ 2 = 1/12?",
+        "options": [{"text": "2 × (1/12) = 1/6"}, {"text": "2 × (1/6) = 1/3"}, {"text": "6 × 2 = 12"}],
+        "answer": 0,
+        "hints": [
+          "The division asks: what times 2 makes 1/6?",
+          "Multiply the quotient by the divisor. Do you get back to 1/6?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "(1/8) ÷ 2 = ?",
+        "options": [{"text": "1/4"}, {"text": "1/10"}, {"text": "1/16"}],
+        "answer": 2,
+        "hints": [
+          "Should the answer be bigger or smaller than 1/8?",
+          "Split all 8 eighths into 2 parts each. How many parts in the whole?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy says (1/4) ÷ 2 = 1/2. Check it with multiplication. Is Teddy right?",
+        "options": [{"text": "Yes, the quotient is 1/2"}, {"text": "No, the quotient is 1/8"}],
+        "answer": 1,
+        "hints": [
+          "What is 2 × (1/2)? Is that 1/4?",
+          "Split each fourth into 2 parts. How many parts does the whole have?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these quotients in order from greatest to least.",
+        "items": [{"text": "(1/2) ÷ 2"}, {"text": "(1/2) ÷ 3"}, {"text": "(1/2) ÷ 5"}],
+        "hints": [
+          "Half shared by more people means each part is what?",
+          "Find each quotient: halves split into 2, 3 and 5 parts. Bigger pieces come first."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You divided unit fractions by whole numbers and checked each quotient with multiplication.",
+        "offscreen": "Ask a grown-up to pick a unit fraction and a whole number. Find the quotient, then prove it with multiplication."
+      }
+    ]
+  }
+}

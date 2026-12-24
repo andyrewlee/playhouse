@@ -1,0 +1,150 @@
+{
+  "id": "g6-m12-l04",
+  "order": 4,
+  "title": "One number for the center: mean and median",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.SP.A.3", "MP2"],
+  "objective": "Your child learns that a measure of center sums up all the values of a data set with one number. They find the mean as a fair share (level off stacks of 3, 7, 4, 6 and 5 cubes to 5 each, or add the values and divide: 25 ÷ 5 = 5) and the median as the middle value in order, including a data set with two middle values (2, 4, 4, 5, 7, 8 has a median of 4.5). They see that one far-out value pulls the mean but barely moves the median, and choose the measure that better describes what is typical.",
+  "objectiveChild": "I can find the mean and the median of a data set and explain how each one sums up all the values with one number.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "About 40 wrapped candies, crackers or pennies",
+    "Six small plates or paper cups",
+    "Small sticky notes",
+    "Paper and a pencil",
+    "A calculator"
+  ],
+  "vocabulary": [
+    {"word": "measure of center", "meaning": "One number that sums up all the values in a data set by telling what is typical, such as the mean or the median."},
+    {"word": "mean", "meaning": "The fair share: add all the values and divide by how many values there are. It is the value each one would have if the total were shared out equally."},
+    {"word": "median", "meaning": "The middle value when the values are put in order. With two middle values, it is halfway between them."},
+    {"word": "outlier", "meaning": "A value far away from the rest of the data."}
+  ],
+  "prerequisites": ["g6-m12-l02", "g6-m12-l03"],
+  "checks": [
+    {
+      "id": "g6-m12-l04-c1",
+      "prompt": "Write 3, 9, 4, 10, 4. Say: 'Find the mean and the median of this data. Show how you found each one.'",
+      "lookFor": "Mean 6: 3 + 9 + 4 + 10 + 4 = 30 and 30 ÷ 5 = 6 (or leveling off stacks of cubes). Median 4: in order 3, 4, 4, 9, 10, the middle value is 4.",
+      "ifNotYet": "Build the values as stacks of cubes and level them off to find the mean, then line the stacks up from shortest to tallest to find the median. Do one small data set a day for a week, building first and then using numbers.",
+      "standards": ["6.SP.A.3"],
+      "milestone": "Both measures right on one day, with the steps shown."
+    },
+    {
+      "id": "g6-m12-l04-c2",
+      "prompt": "Say: 'Nia scored 8, 10, 10, 12 and 30 points in five basketball games. The mean is 14 and the median is 10. Which one better describes a typical game for Nia? Why?'",
+      "lookFor": "The median, 10. Four of the five games were 8 to 12 points. The 30-point game is an outlier that pulls the mean up to 14, which is more than Nia scored in any game but one.",
+      "ifNotYet": "Plot the five games on a number line and mark 10 and 14. Ask 'How many games were near 10? How many were near 14?' Then cover the 30 and find the mean of the other four. Do one data set with an outlier a day for a week.",
+      "standards": ["6.SP.A.3", "MP2"],
+      "milestone": "Chooses the median and explains it with the outlier."
+    },
+    {
+      "id": "g6-m12-l04-c3",
+      "prompt": "Write 10, 2, 8, 6. Say: 'Find the median. Then tell me in your own words what a measure of center does.'",
+      "lookFor": "Median 7: in order 2, 6, 8, 10, the two middle values are 6 and 8, and halfway between is 7. A measure of center sums up all the values with one number that tells what is typical.",
+      "ifNotYet": "Write the values in order on sticky notes and remove one from each end until two are left. Ask 'What number is halfway between these two?' Find one median of an even-sized list a day for a week.",
+      "standards": ["6.SP.A.3"],
+      "milestone": "Right median and a clear sentence about what a measure of center does."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m12-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "One number for the center: mean and median",
+        "instructions_parent": "Your child shows the total and the division for each mean, and writes the values in order for each median. A calculator is fine for checking.",
+        "items": [
+          {"type": "problem", "text": "Kofi walked the neighbor's dog 6, 9, 3 and 6 blocks on four days. Find the mean.", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Find the median of 6, 9, 3, 6.", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Mei's five library books have 12, 15, 9, 10 and 14 chapters. Find the mean number of chapters.", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Find the median of 12, 15, 9, 10, 14.", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Find the median of 3, 9, 4, 10, 4, 6.", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Find the mean of 3, 9, 4, 10, 4, 6.", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Four friends bring $5, $6, $7 and $22 to the county fair. Find the mean and the median. Which one better describes how much a typical friend has? Why?", "answer": "lines", "work": 0.5, "lines": 2},
+          {"type": "problem", "text": "The mean of Yusuf's 5 test scores is 80. What is the total of the 5 scores?", "answer": "box"},
+          {"type": "problem", "text": "Over four days, Ines picked a mean of 7 tomatoes a day: 5, 6 and 8 on the first three days. How many tomatoes were picked on the fourth day?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Explain why the mean is called a \"fair share\".", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "A measure of center sums up all the values with one number. The mean is the fair share. The median is the middle value in order.", "show": [{"text": "Mean: add the values, divide by how many"}, {"text": "Median: the middle value in order"}]},
+      {
+        "type": "equation",
+        "say": "5 stacks hold 25 cubes in all. Share the cubes equally among the stacks. How many cubes in each? That is the mean.",
+        "a": 25,
+        "b": 5,
+        "op": "÷",
+        "options": [4, 5, 6],
+        "answer": 5,
+        "hints": [
+          "How many cubes are there in all? How many stacks share them?",
+          "Divide the total by the number of stacks. What times 5 makes 25?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is the median of 9, 2, 7, 4, 6?",
+        "options": [{"text": "7"}, {"text": "6"}, {"text": "4"}],
+        "answer": 1,
+        "hints": [
+          "First put the values in order from least to greatest.",
+          "In order, the list has a value with two values on each side of it. Which value is that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is the median of 8, 4, 2, 7, 5, 4?",
+        "options": [{"text": "4.5"}, {"text": "4"}, {"text": "5"}],
+        "answer": 0,
+        "hints": [
+          "Put the six values in order. Which two are in the middle?",
+          "When there are two middle values, the median is halfway between them. What is halfway between those two?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Nia's 5 basketball games add up to 70 points. Share the points equally among the games. What is the mean?",
+        "a": 70,
+        "b": 5,
+        "op": "÷",
+        "options": [10, 12, 14],
+        "answer": 14,
+        "hints": [
+          "The mean is the total shared equally. What is the total, and how many games share it?",
+          "What times 5 makes 70? Try 10 times 5 first, then add more."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Nia scored 8, 10, 10, 12 and 30 points. The mean is 14 and the median is 10. Which better describes a typical game?",
+        "options": [{"text": "The mean, because the mean is always better."}, {"text": "Neither, because the games are all different."}, {"text": "The median, because the 30 pulls the mean up above almost every game."}],
+        "answer": 2,
+        "hints": [
+          "How many of the games were close to 10? How many were close to 14?",
+          "One game is far from the others. Which measure does that one game pull, and which does it barely move?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What does a measure of center do?",
+        "options": [{"text": "It sums up all the values with one number that tells what is typical."}, {"text": "It tells how far apart the values are."}, {"text": "It counts how many values there are."}],
+        "answer": 0,
+        "hints": [
+          "Think of the mean and the median. What do they each tell you about the data?",
+          "Center is about what is typical. Which choice is about what is typical?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found means and medians and chose the one that best describes what is typical.",
+        "offscreen": "Find the mean and median number of letters in the first names of the people in your family."
+      }
+    ]
+  }
+}

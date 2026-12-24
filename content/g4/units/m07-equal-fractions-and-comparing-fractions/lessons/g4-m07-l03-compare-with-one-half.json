@@ -1,0 +1,152 @@
+{
+  "id": "g4-m07-l03",
+  "order": 3,
+  "title": "Compare with one half",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NF.A.2", "MP3"],
+  "objective": "Your child compares two fractions with different numerators and different denominators by comparing each one to 1/2. A fraction is more than 1/2 when more than half of its parts are counted, so 4/6 > 1/2 > 3/8 and 4/6 > 3/8. They record the result with >, = or < and explain their reasoning, and they learn that a bigger denominator does not mean a bigger fraction.",
+  "objectiveChild": "I can tell whether a fraction is more or less than 1/2 and use that to compare two fractions.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "4 paper strips",
+    "A ruler",
+    "Index cards",
+    "Sticky notes",
+    "Paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "benchmark", "meaning": "A number you know well and use to compare other numbers to, such as 1/2."},
+    {"word": "greater than (>)", "meaning": "The sign that shows the first number is bigger, as in 4/6 > 3/8."},
+    {"word": "less than (<)", "meaning": "The sign that shows the first number is smaller, as in 3/8 < 4/6."},
+    {"word": "compare", "meaning": "Decide which amount is bigger, or whether they are equal, and say how you know."}
+  ],
+  "prerequisites": ["g4-m07-l02"],
+  "checks": [
+    {
+      "id": "g4-m07-l03-c1",
+      "prompt": "Write 3/8 and 5/6 on paper. Say: 'Which is greater? Write it with >, = or <, and tell me how you know without making the denominators the same.'",
+      "lookFor": "3/8 < 5/6, because 3 of 8 is less than half (half of 8 is 4) and 5 of 6 is more than half (half of 6 is 3).",
+      "ifNotYet": "For each fraction ask 'What is half of the denominator?' and write it under the fraction, then 'Is the numerator more or less than that?' Compare one pair a day for a week, then ask again.",
+      "standards": ["4.NF.A.2"],
+      "milestone": "All checks right on one day, each with a reason that uses 1/2."
+    },
+    {
+      "id": "g4-m07-l03-c2",
+      "prompt": "Say: 'Sort these into less than 1/2, equal to 1/2 and more than 1/2: 2/5, 6/12, 7/10, 3/8, 4/6.'",
+      "lookFor": "Less: 2/5, 3/8. Equal: 6/12. More: 7/10, 4/6.",
+      "ifNotYet": "Draw each fraction on a same-length strip with the halfway point marked in red. 'Does the shading pass the red mark?' Sort one card at a time like this, then ask again on a new day.",
+      "standards": ["4.NF.A.2"],
+      "milestone": "All checks right on one day, each with a reason that uses 1/2."
+    },
+    {
+      "id": "g4-m07-l03-c3",
+      "prompt": "Say: 'Kai says 2/10 > 3/4 because 10 is bigger than 4. Is Kai right? Explain.'",
+      "lookFor": "No. 2/10 is less than half and 3/4 is more than half, so 2/10 < 3/4. A bigger denominator means smaller pieces, not a bigger fraction.",
+      "ifNotYet": "Draw 2/10 and 3/4 on same-length strips and lay them side by side. 'Which shaded part is longer? Why are the tenths so small?' Ask again with 2/8 and 2/3.",
+      "standards": ["4.NF.A.2"],
+      "milestone": "All checks right on one day, each with a reason that uses 1/2."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m07-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Compare with one half",
+        "instructions_parent": "Your child writes >, = or < in each box and tells you the reason using 1/2, like \"3/8 is less than half because half of 8 is 4.\"",
+        "items": [
+          {"type": "equation", "expression": "5/12 ___ 1/2"},
+          {"type": "equation", "expression": "4/5 ___ 1/2"},
+          {"type": "equation", "expression": "5/10 ___ 1/2"},
+          {"type": "equation", "expression": "2/6 ___ 5/8", "text": "Lucia's water bottle is 2/6 full. Ade's matching bottle is 5/8 full."},
+          {"type": "equation", "expression": "7/12 ___ 1/3"},
+          {"type": "equation", "expression": "3/10 ___ 2/3", "text": "Yara has finished 3/10 of a puzzle. Felipe has finished 2/3 of the same puzzle."},
+          {"type": "equation", "expression": "5/6 ___ 4/10"},
+          {"type": "equation", "expression": "3/6 ___ 4/8"},
+          {"type": "problem", "text": "Zainab read 2/4 of a book. Tomás read 3/5 of the same book. Who read more? How do you know?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Kai says 3/8 > 2/3 because 3 is more than 2 and 8 is more than 3. Is Kai right? Fix it.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A fraction is more than 1/2 when more than half of its parts are counted. 3/8 is less than half, and 4/6 is more than half, so 3/8 < 4/6.", "show": [{"text": "3/8"}, {"text": "<"}, {"text": "1/2"}, {"text": "<"}, {"text": "4/6"}]},
+      {
+        "type": "choose",
+        "say": "Is 5/8 more or less than 1/2?",
+        "options": [{"text": "More than 1/2"}, {"text": "Less than 1/2"}, {"text": "Equal to 1/2"}],
+        "answer": 0,
+        "hints": [
+          "What is half of 8 parts?",
+          "Half of 8 parts is 4 parts. Is 5 parts more or less than 4 parts?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each fraction: less than 1/2 or more than 1/2.",
+        "bins": [{"text": "Less than 1/2"}, {"text": "More than 1/2"}],
+        "items": [
+          {"text": "2/5", "bin": 0},
+          {"text": "4/6", "bin": 1},
+          {"text": "3/10", "bin": 0},
+          {"text": "3/4", "bin": 1},
+          {"text": "5/12", "bin": 0},
+          {"text": "7/10", "bin": 1}
+        ],
+        "hints": [
+          "For each fraction, find half of the denominator. Is the numerator above or below that?",
+          "Half of 5 is two and a half, so 2 is below it. Half of 12 is 6. Keep going this way."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is greater: 3/8 or 4/6?",
+        "options": [{"text": "3/8"}, {"text": "4/6"}],
+        "answer": 1,
+        "hints": [
+          "Is 3/8 more or less than 1/2? What about 4/6?",
+          "Half of 8 is 4, and half of 6 is 3. Compare each numerator with its half."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sign makes this true? 2/5 ? 7/12",
+        "options": [{"text": ">"}, {"text": "="}, {"text": "<"}],
+        "answer": 2,
+        "hints": [
+          "Is 2/5 more or less than 1/2?",
+          "2/5 is less than half. Half of 12 is 6, so is 7/12 more or less than half?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sign makes this true? 5/10 ? 6/12",
+        "options": [{"text": ">"}, {"text": "="}, {"text": "<"}],
+        "answer": 1,
+        "hints": [
+          "Is 5/10 more than, less than or exactly 1/2?",
+          "Half of 10 is 5, and half of 12 is 6. What does that tell you about both fractions?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Kai says 2/10 is greater than 3/4 because 10 is bigger than 4. Is Kai right?",
+        "options": [{"text": "No, 2/10 is less than 1/2 and 3/4 is more than 1/2"}, {"text": "Yes, a bigger denominator means a bigger fraction"}, {"text": "Yes, 2/10 has more parts"}],
+        "answer": 0,
+        "hints": [
+          "Does a bigger denominator make bigger pieces or smaller pieces?",
+          "Compare each fraction with 1/2. Half of 10 is 5, and half of 4 is 2."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You compared fractions by checking each one against 1/2.",
+        "offscreen": "Fill two same-size glasses with water, one less than half full and one more than half full. Ask someone to guess fractions for each."
+      }
+    ]
+  }
+}

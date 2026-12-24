@@ -1,0 +1,163 @@
+{
+  "id": "g6-m10-l03",
+  "order": 3,
+  "title": "Graphing two variables",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.EE.C.9", "MP4"],
+  "objective": "Your child graphs a relationship from its equation and table, with the independent variable on the horizontal axis and the dependent variable on the vertical axis, each labeled with its name and unit. They explain what a point means in the story, see that y = kx starts at (0, 0) and y = x + k starts at (0, k), read new values from the graph, and connect the steepness of the line to the number in the equation.",
+  "objectiveChild": "I can graph two variables that change together and explain what the points mean.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Painter's tape or string",
+    "Sticky notes in two colors",
+    "A marker",
+    "A ball of string or yarn",
+    "Graph paper",
+    "A ruler",
+    "Colored pencils in two colors",
+    "A die",
+    "Index cards",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "horizontal axis", "meaning": "The number line that goes across the bottom of a graph. The independent variable goes here."},
+    {"word": "vertical axis", "meaning": "The number line that goes up the side of a graph. The dependent variable goes here."},
+    {"word": "ordered pair", "meaning": "Two numbers in parentheses, (x, y), that name one point: go across x, then up y."},
+    {"word": "scale", "meaning": "How much each grid line stands for on an axis, such as 1 week or 5 dollars."}
+  ],
+  "prerequisites": ["g6-m10-l02", "g5-m10-l04"],
+  "checks": [
+    {
+      "id": "g6-m10-l03-c1",
+      "prompt": "Give your child graph paper. Say: 'Make a table for y = 3x with x from 0 to 4, then graph it. What do you notice about the points?'",
+      "lookFor": "Points (0, 0), (1, 3), (2, 6), (3, 9) and (4, 12), plotted across then up. The points lie on a straight line that starts at (0, 0) and goes up 3 for every 1 across.",
+      "ifNotYet": "Plot the first two points together, saying 'across x, then up y' out loud. Ask 'Before you plot (2, 6), where do you think it will land?' Graph one small table a day for a week, then ask again.",
+      "standards": ["6.EE.C.9", "MP4"],
+      "milestone": "All checks right on one day, with labeled axes."
+    },
+    {
+      "id": "g6-m10-l03-c2",
+      "prompt": "Say: 'A plant is 4 centimeters tall and grows 1 centimeter a day, so h = d + 4. Which variable goes on which axis? Where does the graph start? Graph days 0 to 6.'",
+      "lookFor": "Days d across, height h up, each axis labeled with its unit. The graph starts at (0, 4), not at (0, 0), and reaches (6, 10). Your child explains that the plant was already 4 centimeters tall on day 0.",
+      "ifNotYet": "Ask 'How tall was the plant before any days passed? Which point shows that?' Make the table first and plot it row by row. Do one plus graph a day for a week, then ask again.",
+      "standards": ["6.EE.C.9", "MP4"],
+      "milestone": "All checks right on one day, with labeled axes."
+    },
+    {
+      "id": "g6-m10-l03-c3",
+      "prompt": "On the graph of y = 3x, point to (2, 6). Say: 'Each bag holds 3 apples. x is the number of bags and y is the number of apples. What does this point mean? Is (5, 14) on this graph?'",
+      "lookFor": "Two bags hold 6 apples. (5, 14) is not on the graph, because 3 × 5 is 15, not 14. Your child can check a point with the equation without plotting it.",
+      "ifNotYet": "Say the meaning of each point in the table out loud with the units ('1 bag, 3 apples'). Then put a point into the equation and ask 'Is that true?' Do a few points a day for a week, then ask again.",
+      "standards": ["6.EE.C.9", "MP4"],
+      "milestone": "All checks right on one day, with labeled axes."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m10-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Graphing two variables",
+        "instructions_parent": "Your child fills in the tables, then graphs both on the one grid under problem 2, the second line in another color. They label both axes with the variable names every time.",
+        "items": [
+          {"type": "problem", "text": "Nia earns $2 for each bag of leaves raked: y = 2x, where x is the bags. Make a table for x = 0, 1, 2, 3, 4, 5.", "answer": "none", "visual": {"kind": "table", "rows": [["x", "0", "1", "2", "3", "4", "5"], ["y", "", "", "", "", "", ""]], "min_cell": 0.6}},
+          {"type": "problem", "text": "Graph your table from problem 1.", "answer": "none", "visual": {"kind": "coordinate", "size": 12}},
+          {"type": "problem", "text": "Tavita already has $3 and earns $1 for each bag: y = x + 3. Make a table for x = 0, 1, 2, 3, 4, 5, and graph it on the same axes in another color.", "answer": "none", "visual": {"kind": "table", "rows": [["x", "0", "1", "2", "3", "4", "5"], ["y", "", "", "", "", "", ""]], "min_cell": 0.6}},
+          {"type": "problem", "text": "Where does each graph cross the vertical axis?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which graph is steeper?", "answer": "box"},
+          {"type": "problem", "text": "The two graphs meet at one point. Which point is it? Find it in both tables.", "answer": "box"},
+          {"type": "problem", "text": "A hose fills a fish tank with 4 liters of water each minute. Write an equation for the liters L after m minutes, and name the point for 5 minutes.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Is (7, 30) on the graph of L = 4m? How do you know?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "On the graph of y = x + 3, what is x when y is 11?", "answer": "box"},
+          {"type": "problem", "text": "A graph shows the points (0, 0), (1, 7), (2, 14) and (3, 21). Write its equation.", "answer": "box", "visual": {"kind": "coordinate", "size": 5, "y_step": 7, "x_label": "x", "y_label": "y", "points": [{"x": 0, "y": 0}, {"x": 1, "y": 7}, {"x": 2, "y": 14}, {"x": 3, "y": 21}]}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Jo saves 5 dollars a week, so s = 5w. Each row of the table is a point: weeks go across and savings go up.", "show": [{"text": "(0, 0)  (1, 5)  (2, 10)  (3, 15)"}, {"text": "across: weeks w"}, {"text": "up: savings s"}]},
+      {
+        "type": "choose",
+        "say": "Jo's savings s depend on the weeks w. Which variable goes on the horizontal axis?",
+        "options": [{"text": "w, the weeks"}, {"text": "s, the savings"}],
+        "answer": 0,
+        "hints": [
+          "Which variable is independent, the one that changes on its own?",
+          "The independent variable goes across the bottom of the graph."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which point is on the graph of s = 5w?",
+        "options": [{"text": "(20, 4)"}, {"text": "(4, 9)"}, {"text": "(4, 20)"}],
+        "answer": 2,
+        "hints": [
+          "The first number is w and the second is s. Put each first number into s = 5w.",
+          "5 × 4 is 20. Which point has 4 first and 20 second?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A plant is 4 centimeters tall and grows 1 centimeter a day, so h = d + 4. Where does its graph start, on day 0?",
+        "options": [{"text": "(0, 0)"}, {"text": "(0, 4)"}, {"text": "(4, 0)"}],
+        "answer": 1,
+        "hints": [
+          "On day 0, how tall is the plant?",
+          "The point is (days, height). Put d = 0 into h = d + 4."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps for graphing a relationship in order.",
+        "items": [
+          {"text": "Make a table from the equation"},
+          {"text": "Draw and label two axes that fit the numbers in the table"},
+          {"text": "Plot each row as a point"},
+          {"text": "Read a new value from the graph"}
+        ],
+        "hints": [
+          "What do you need before you have anything to plot?",
+          "You need axes before you can plot, and points before you can read the graph."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "On the graph of y = 3x, you move 1 to the right. How far up do you move to reach the next point?",
+        "options": [{"text": "3 up"}, {"text": "1 up"}, {"text": "4 up"}],
+        "answer": 0,
+        "hints": [
+          "Find y when x is 1 and when x is 2. How much did y change?",
+          "Each time x goes up by 1, you add one more 3."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two lines start at (0, 0): y = 2x and y = 5x. Which line is steeper?",
+        "options": [{"text": "y = 2x"}, {"text": "y = 5x"}, {"text": "they are equally steep"}],
+        "answer": 1,
+        "hints": [
+          "Find y for x = 1 on each line. Which one climbs higher?",
+          "The line that goes up more for each step across is steeper."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Use s = 5w. After how many weeks will Jo have saved 35 dollars?",
+        "options": [{"text": "30 weeks"}, {"text": "40 weeks"}, {"text": "7 weeks"}],
+        "answer": 2,
+        "hints": [
+          "On the graph, find 35 on the savings axis and go across to the line. Then look down.",
+          "5 times what number makes 35?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You graphed two variables, labeled the axes and read what the points mean.",
+        "offscreen": "Graph how many cups of water you drink by each hour of one afternoon. Is it a straight line? Why or why not?"
+      }
+    ]
+  }
+}

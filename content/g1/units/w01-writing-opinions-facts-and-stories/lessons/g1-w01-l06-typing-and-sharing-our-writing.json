@@ -1,0 +1,151 @@
+{
+  "id": "g1-w01-l06",
+  "order": 6,
+  "title": "Typing and sharing our writing",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.1.6", "W.1.5"],
+  "objective": "With you guiding, your child uses digital tools to publish a piece of writing: typing it with spaces, capitals and periods, adding a picture, checking it on the screen and sharing it privately with a family reader. Part of the typing is done together, so your child also writes with someone else and responds to that person's ideas.",
+  "objectiveChild": "I can use a computer, with a grown-up, to type my writing and share it safely.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A computer or tablet with a simple writing program",
+    "A printer or a way to send a message to family, used by a grown-up",
+    "A finished piece of writing from this unit",
+    "Your child's drawing for the piece",
+    "Paper",
+    "A marker",
+    "A pencil",
+    "Crayons",
+    "4 sticky notes",
+    "12 index cards"
+  ],
+  "vocabulary": [
+    {"word": "digital tool", "meaning": "A tool that uses a computer or a screen, like a tablet, a keyboard or a printer."},
+    {"word": "publish", "meaning": "Get your writing ready and share it with readers."},
+    {"word": "space bar", "meaning": "The long key that puts a space between words."},
+    {"word": "private", "meaning": "Something you keep to yourself and your family, like your address or a password."}
+  ],
+  "prerequisites": ["g1-w01-l05", "g1-w01-l02"],
+  "checks": [
+    {
+      "id": "g1-w01-l06-c1",
+      "prompt": "Sit with your child at the computer or tablet. Say: 'Type the first two sentences of your piece.'",
+      "lookFor": "Spaces between words, a capital letter made with shift, a period at the end of each sentence, and backspace used to fix a mistake.",
+      "ifNotYet": "Play Paper keyboard for a few days, then type one sentence together, taking turns word by word.",
+      "standards": ["W.1.6"],
+      "milestone": "Types two sentences with spaces, a capital and periods, with a grown-up nearby."
+    },
+    {
+      "id": "g1-w01-l06-c2",
+      "prompt": "Ask: 'We want to share your writing with Grandpa. What tool could we use? What should we check before we share it, and who helps you?'",
+      "lookFor": "Names a way to share (print it, send it with a grown-up), says to check for private things such as an address, last name or password, and says a grown-up helps.",
+      "ifNotYet": "Sort OK to share and Keep private cards together, then publish one more piece with you naming each step out loud.",
+      "standards": ["W.1.6"],
+      "milestone": "Names a sharing tool, a privacy check and asking a grown-up."
+    },
+    {
+      "id": "g1-w01-l06-c3",
+      "prompt": "Type a page together, taking turns by sentence. Make one suggestion, such as 'What if we add a fact about what it eats?'",
+      "lookFor": "Your child listens to the idea and either adds it or says why not, and keeps the page on its topic.",
+      "ifNotYet": "Offer the idea as a choice of two: 'Add what it eats, or where it sleeps?' Then type the one your child picks.",
+      "standards": ["W.1.5", "W.1.6"],
+      "milestone": "Responds to a partner's idea while writing together."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-w01-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Typing and sharing our writing",
+        "instructions_parent": "Do 1 to 6 away from the screen: read them aloud and your child writes or answers out loud. For 5 they put a check in one column for each thing. Do 7 and 8 at the computer or tablet with you beside them.",
+        "items": [
+          {"type": "problem", "text": "Which key makes a space between words?", "answer": "box", "box_width": 1.9},
+          {"type": "problem", "text": "Which key do you hold down to make a capital letter?", "answer": "box", "box_width": 1.9},
+          {"type": "problem", "text": "Which key takes back the last letter you typed?", "answer": "box", "box_width": 1.9},
+          {"type": "problem", "text": "Grandma lives far away and wants to read your story. Name two digital tools that can help you write it or get it to her.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "OK to share, or keep private? Check one for each.", "answer": "none", "visual": {"kind": "table", "rows": [["", "OK to share", "Keep private"], ["(a) your favorite animal", "", ""], ["(b) your home address", "", ""], ["(c) a drawing of your dog", "", ""], ["(d) your password", "", ""]], "min_cell": 1.4}},
+          {"type": "oral", "text": "Tariq said \"I like my dog\" into the tablet, and it typed \"I like my dock.\" What should Tariq do?"},
+          {"type": "oral", "text": "Write with someone: type a page for a family fact book together. Take turns: one person types a sentence, then the other. Listen to one idea from your partner and use it or say why not."},
+          {"type": "oral", "text": "Publish your page: add a picture, check it for private information, then print it or send it, with a grown-up, to a family reader."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 5,
+    "parentIntro": "A short game about keyboards and sharing safely. Do the typing itself with your child on a real computer or tablet.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Writers use digital tools to type, add pictures and share. A grown-up helps us share safely.",
+        "show": {"text": "Type. Check. Share."}
+      },
+      {
+        "type": "choose",
+        "say": "Which key makes a space between words?",
+        "options": [{"text": "space bar"}, {"text": "shift"}, {"text": "backspace"}],
+        "answer": 0,
+        "hints": [
+          "It is the longest key on the keyboard.",
+          "Its name has the word space in it."
+        ],
+        "praise": "Yes! The space bar puts a space between words."
+      },
+      {
+        "type": "choose",
+        "say": "Which key do you hold to make a capital letter?",
+        "options": [{"text": "period"}, {"text": "shift"}, {"text": "space bar"}],
+        "answer": 1,
+        "hints": [
+          "You hold this key down and press a letter at the same time.",
+          "It is not the space bar or the period. Which one is left?"
+        ],
+        "praise": "Right. Hold shift and press a letter to make a capital."
+      },
+      {
+        "type": "sort",
+        "say": "Sort them. OK to share, or keep private?",
+        "bins": [{"text": "OK to share"}, {"text": "Keep private"}],
+        "items": [
+          {"text": "my favorite animal", "bin": 0},
+          {"text": "my home address", "bin": 1},
+          {"text": "a drawing of a dog", "bin": 0},
+          {"text": "my password", "bin": 1}
+        ],
+        "hints": [
+          "Private things could help a stranger find you or get into your things.",
+          "An address tells where you live. A password opens your account. Keep those private."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You said I like my dog. The computer typed I like my dock. What should you do?",
+        "options": [{"text": "Share it anyway."}, {"text": "Read it and fix it."}, {"text": "Turn off the computer."}],
+        "answer": 1,
+        "hints": [
+          "Computers can make mistakes. What does a writer do with a mistake?",
+          "Which answer checks the writing?"
+        ],
+        "praise": "Yes. A computer can be wrong, so we read it and fix it."
+      },
+      {
+        "type": "choose",
+        "say": "Who should help you before you share your writing online?",
+        "options": [{"text": "A grown-up at home"}, {"text": "Nobody"}, {"text": "Someone you meet online"}],
+        "answer": 0,
+        "hints": [
+          "Sharing online is a job we do with someone we trust.",
+          "Who keeps you safe at home?"
+        ],
+        "praise": "Right. Always ask a grown-up you know before you share."
+      },
+      {
+        "type": "done",
+        "say": "You know how to type, check and share safely!",
+        "offscreen": "Type one sentence of a message to family with a grown-up beside you."
+      }
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "id": "g1-m01",
+  "number": 1,
+  "title": "Adding and subtracting within 20",
+  "theme": "Count on, make a ten, think addition, and solve story problems within 20.",
+  "lessons": ["g1-m01-l01", "g1-m01-l02", "g1-m01-l03", "g1-m01-l04", "g1-m01-l05", "g1-m01-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g1-m01-check-01",
+      "prompt": "Say: 'What is 9 + 3? Count on, and say the numbers you count.'",
+      "lookFor": "12, counted as '10, 11, 12' from 9, not from 1.",
+      "ifNotYet": "Revisit g1-m01-l01. Play Hop to the Top for a week, a few minutes most days, then ask this item again on a new day.",
+      "standards": ["1.OA.C.5"],
+      "lessons": ["g1-m01-l01"]
+    },
+    {
+      "id": "g1-m01-check-02",
+      "prompt": "Say: 'What is 8 + 5? How do you know?'",
+      "lookFor": "13, with a reason such as '8 and 2 make 10, and 3 more is 13'.",
+      "ifNotYet": "Revisit g1-m01-l02. Play Closest to Fifteen and Fish for a Ten for a week, then ask again on a new day.",
+      "standards": ["1.OA.C.6"],
+      "lessons": ["g1-m01-l02"]
+    },
+    {
+      "id": "g1-m01-check-03",
+      "prompt": "Say: '3 + 9 is 12. What is 9 + 3? How do you know?'",
+      "lookFor": "12 right away, because it's the same numbers turned around. No counting.",
+      "ifNotYet": "Revisit g1-m01-l03. Play Kitchen Drawer Totals for a week, then ask again on a new day.",
+      "standards": ["1.OA.B.3"],
+      "lessons": ["g1-m01-l03"]
+    },
+    {
+      "id": "g1-m01-check-04",
+      "prompt": "Say: 'Maya has 7 shells. She finds some more. Now she has 12. How many did she find?'",
+      "lookFor": "5, with a reason such as '7 + 5 = 12' or counting up from 7 to 12.",
+      "ifNotYet": "Revisit g1-m01-l05. Play Sock Puzzle Stories for a week, then ask again on a new day.",
+      "standards": ["1.OA.A.1"],
+      "lessons": ["g1-m01-l05"]
+    },
+    {
+      "id": "g1-m01-check-05",
+      "prompt": "Say: 'To find 13 - 9, what do you add to 9 to make 13?'",
+      "lookFor": "4, so 13 - 9 = 4.",
+      "ifNotYet": "Revisit g1-m01-l04. Play Bottle Pin Take-Away for a week, then ask again on a new day.",
+      "standards": ["1.OA.B.4"],
+      "lessons": ["g1-m01-l04"]
+    },
+    {
+      "id": "g1-m01-check-06",
+      "prompt": "Say: 'What is 15 - 2? Count back.'",
+      "lookFor": "13, counted as '14, 13'.",
+      "ifNotYet": "Revisit g1-m01-l01. Play Page Jumper for a week, then ask again on a new day.",
+      "standards": ["1.OA.C.5"],
+      "lessons": ["g1-m01-l01"]
+    },
+    {
+      "id": "g1-m01-check-07",
+      "prompt": "Say these one at a time, quickly: '6 + 4, 9 - 3, 7 + 2, 8 - 5.'",
+      "lookFor": "10, 6, 9, 3, each within a few seconds and without counting from 1.",
+      "ifNotYet": "Revisit g1-m01-l02 and g1-m01-l04. Do two minutes of facts within 10 a day for a week (ten partners and fact families), then ask again.",
+      "standards": ["1.OA.C.6"],
+      "lessons": ["g1-m01-l02", "g1-m01-l04"]
+    },
+    {
+      "id": "g1-m01-check-08",
+      "prompt": "Write 4 + 7 + 6. Say: 'Which two numbers would you add first? What is the total?'",
+      "lookFor": "4 and 6 first to make 10, then 7 more: 17.",
+      "ifNotYet": "Revisit g1-m01-l03. Play Swap for a Ten for a week, then ask again on a new day.",
+      "standards": ["1.OA.B.3"],
+      "lessons": ["g1-m01-l03"]
+    },
+    {
+      "id": "g1-m01-check-09",
+      "prompt": "Say: 'Leo has 14 stickers. Ana has 9 stickers. How many more stickers does Leo have?'",
+      "lookFor": "5, by lining up, drawing bars or thinking '9 + 5 = 14'.",
+      "ifNotYet": "Revisit g1-m01-l06. Play Taller Tower Points for a week, then ask again on a new day.",
+      "standards": ["1.OA.A.1"],
+      "lessons": ["g1-m01-l06"]
+    },
+    {
+      "id": "g1-m01-check-10",
+      "prompt": "Say: 'What is 12 - 8? Tell me the addition fact that helps.'",
+      "lookFor": "4, because 8 + 4 = 12.",
+      "ifNotYet": "Revisit g1-m01-l04. Draw a bond and its four facts for 8, 4 and 12 and play Missing Part Hunt, then ask again on a new day.",
+      "standards": ["1.OA.B.4"],
+      "lessons": ["g1-m01-l04", "g1-m01-l06"]
+    },
+    {
+      "id": "g1-m01-check-m1",
+      "prompt": "Say: 'Ben has 4 apples. He gets 9 more. How many apples does Ben have now? Which number did you start counting from?'",
+      "lookFor": "13, starting from 9 because it is bigger (or making a ten). Does your child turn the numbers around without being told?",
+      "ifNotYet": "Revisit g1-m01-l03 and g1-m01-l05. Tell one add-to story a day where the smaller number comes first, and ask 'Which number would you start from?' Try the item again in a week.",
+      "standards": ["1.OA.A.1", "1.OA.B.3"],
+      "lessons": ["g1-m01-l03", "g1-m01-l05"]
+    },
+    {
+      "id": "g1-m01-check-m2",
+      "prompt": "Say: 'Find 11 - 7 by counting on from 7 to 11. How many numbers did you say after 7?'",
+      "lookFor": "4 (8, 9, 10, 11), so 11 - 7 = 4. Does your child stop at 11 and count the numbers said, not the start?",
+      "ifNotYet": "Revisit g1-m01-l01 and g1-m01-l04. Count up on the floor number line from the smaller number to the bigger, a finger for each hop, for a week. Then try the item again.",
+      "standards": ["1.OA.C.5", "1.OA.B.4"],
+      "lessons": ["g1-m01-l01", "g1-m01-l04"]
+    }
+  ]
+}

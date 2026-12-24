@@ -1,0 +1,169 @@
+{
+  "id": "g3-m06-l05",
+  "order": 5,
+  "title": "Whole numbers as fractions",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.NF.A.3.c", "3.NF.A.2.b", "MP7"],
+  "objective": "Your child learns that some fractions are whole numbers. They see that 4/4 and 1 are the same point on a number line, as are 2/2, 3/3, 6/6 and 8/8. They write whole numbers as fractions with 1 on the bottom (3 = 3/1), read fractions such as 6/1 as whole numbers, and find fractions such as 8/4 = 2 by counting fourths past 1 on a number line.",
+  "objectiveChild": "I can show that 4/4 is the same as 1 and write whole numbers as fractions, like 3 = 3/1.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The fraction strips from lesson 1",
+    "A ruler with centimeters",
+    "3 long strips of paper taped end to end, for a number line from 0 to 3",
+    "6 paper plates or paper circles the same size",
+    "A small toy to hop along the line",
+    "A stuffed animal",
+    "Scissors",
+    "Sticky notes",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "whole number", "meaning": "A counting number or 0, such as 0, 1, 2, 3 and so on, with no fraction part."},
+    {"word": "one whole", "meaning": "All the equal parts of one thing put together. 4/4 and 8/8 are each one whole."},
+    {"word": "equivalent", "meaning": "Equal in size or amount. 4/4 is equivalent to 1."}
+  ],
+  "prerequisites": ["g3-m06-l04", "g3-m06-l03"],
+  "checks": [
+    {
+      "id": "g3-m06-l05-c1",
+      "prompt": "Show a number line from 0 to 1 split into fourths, labeled 1/4, 2/4 and 3/4. Say: 'What fraction goes at the same point as 1? Why?'",
+      "lookFor": "4/4, because four lengths of 1/4 from 0 land on 1, so 4/4 and 1 are the same point.",
+      "ifNotYet": "Hop a toy from 0, one fourth at a time, counting '1/4, 2/4, 3/4, 4/4'. 'Where did you land?' Do the same with thirds and sixths for a week, then ask again.",
+      "standards": ["3.NF.A.3.c"],
+      "milestone": "All checks right on one day, with a model or number line as the reason."
+    },
+    {
+      "id": "g3-m06-l05-c2",
+      "prompt": "Say: 'Write 4 as a fraction. Then tell me what whole number 7/1 is.'",
+      "lookFor": "4/1 (4 wholes, each whole is 1 part), and 7, because 7/1 is 7 wholes.",
+      "ifNotYet": "Put out 4 whole paper plates. 'Each plate is in just 1 part. How many parts of size 1 whole do we have?' Write 4/1 under the plates. Do one whole number a day for a week, then ask again.",
+      "standards": ["3.NF.A.3.c"],
+      "milestone": "All checks right on one day, with a model or number line as the reason."
+    },
+    {
+      "id": "g3-m06-l05-c3",
+      "prompt": "Show a number line from 0 to 2 split into fourths. Say: 'Start at 0 and mark off 8 lengths of 1/4. Where do you land? What whole number is that?'",
+      "lookFor": "8/4, at the point 2, so 8/4 = 2.",
+      "ifNotYet": "Hop the toy and say each fourth out loud, pausing at 4/4: 'This is 1.' Keep going to 8/4. Hop one fraction past 1 a day for a week, then ask again.",
+      "standards": ["3.NF.A.2.b", "3.NF.A.3.c"],
+      "milestone": "All checks right on one day, with a model or number line as the reason."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m06-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Whole numbers as fractions",
+        "instructions_parent": "Your child fills in the boxes (a box over 8 is the missing top number) and labels the number line in problem 6. Strips, the number line or a quick drawing all help; read 10 aloud if that helps.",
+        "items": [
+          {"type": "equation", "expression": "3/3 = ___", "text": "A pie is cut into 3 equal slices, and the family eats all 3. How many whole pies is that?"},
+          {"type": "equation", "expression": "1 = ___ / 8", "text": "A pizza has 8 equal slices. Write the whole pizza as eighths."},
+          {"type": "problem", "text": "Write 6 as a fraction with 1 on the bottom.", "answer": "box"},
+          {"type": "problem", "text": "What whole number is 9/1?", "answer": "box"},
+          {"type": "choice", "text": "Which of these equal 1? Circle them.", "choices": ["2/2", "2/8", "6/6", "1/6"]},
+          {"type": "problem", "text": "On a number line from 0 to 2 in halves, label every mark.", "answer": "none", "visual": {"kind": "number-line", "from": 0, "to": 2, "denominator": 2, "labels": "ends", "blank": [0.5, 1, 1.5, 2]}},
+          {"type": "equation", "expression": "8/4 = ___"},
+          {"type": "problem", "text": "Malia cuts 2 sandwiches into thirds for a picnic. How many thirds are in 2 wholes?", "answer": "box"},
+          {"type": "equation", "expression": "3 = ___ / 2", "text": "Coach cuts 3 oranges in half for the team. How many halves?"},
+          {"type": "problem", "text": "Rohan says 5/5 and 5/1 are the same. Is Rohan right? Explain.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A fraction can be a whole number. Four fourths make a whole, so 4/4 = 1. And 3/1 means 3 wholes, so 3/1 = 3.", "show": [{"text": "4/4 = 1"}, {"text": "3/1 = 3"}]},
+      {
+        "type": "choose",
+        "say": "Which fraction is the same as one whole?",
+        "options": [{"text": "1/6"}, {"text": "6/6"}, {"text": "6/1"}],
+        "answer": 1,
+        "hints": [
+          "How many sixths fill a whole strip?",
+          "Count by sixths on your strip until it is full. What fraction is the whole strip?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "On a number line, which number is at the same point as 4/4?",
+        "options": [{"text": "1"}, {"text": "4"}, {"text": "0"}],
+        "answer": 0,
+        "hints": [
+          "Start at 0 and mark off four lengths of a fourth. Where do you land?",
+          "How many fourths fill the space from 0 to the next whole number?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Write 5 as a fraction with 1 on the bottom.",
+        "options": [{"text": "1/5"}, {"text": "5/5"}, {"text": "5/1"}],
+        "answer": 2,
+        "hints": [
+          "When the bottom number is 1, each whole is in just one part. How many wholes do you have?",
+          "The top number counts the parts. How many whole parts make 5?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Each whole has 4 fourths. How many fourths are in 3 wholes?",
+        "a": 3,
+        "b": 4,
+        "op": "×",
+        "options": [7, 12, 16],
+        "answer": 12,
+        "hints": [
+          "How many fourths are in the first whole?",
+          "Count by 4s, once for each whole."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What whole number is 8/1?",
+        "options": [{"text": "8"}, {"text": "1"}, {"text": "9"}],
+        "answer": 0,
+        "hints": [
+          "The bottom number says how many equal parts make a whole. Here each part is a whole.",
+          "So 8/1 means 8 parts, and each part is a whole. How many wholes?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "There are 12 fourths. Every 4 fourths make a whole. How many wholes is that?",
+        "a": 12,
+        "b": 4,
+        "op": "÷",
+        "options": [3, 4, 8],
+        "answer": 3,
+        "hints": [
+          "Put the fourths into groups, with 4 fourths in each whole.",
+          "Count by 4s up to 12. How many groups did you make?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the fractions: is it one whole or not?",
+        "bins": [{"text": "One whole"}, {"text": "Not one whole"}],
+        "items": [
+          {"text": "3/3", "bin": 0},
+          {"text": "1/2", "bin": 1},
+          {"text": "8/8", "bin": 0},
+          {"text": "6/8", "bin": 1},
+          {"text": "2/2", "bin": 0}
+        ],
+        "hints": [
+          "A fraction is one whole when all the equal parts are counted.",
+          "Look at the top and bottom numbers. When are they the same?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found fractions that are whole numbers.",
+        "offscreen": "Cut 2 paper plates into fourths. Count all the fourths and say how many wholes they make."
+      }
+    ]
+  }
+}

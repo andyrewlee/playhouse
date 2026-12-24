@@ -1,0 +1,185 @@
+{
+  "id": "g2-r01-l04",
+  "order": 4,
+  "title": "Different points of view, different voices",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.2.6", "RL.2.3"],
+  "objective": "Your child notices that characters in the same story can see the same thing in different ways, and explains each character's point of view with a reason from the text. They show those differences by reading each character's dialogue aloud in a different voice, and describe how each character responds to the problem.",
+  "objectiveChild": "I can tell how characters see things differently and read each character's words in a different voice.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The story The Last Pancake in this lesson",
+    "Three chairs",
+    "Thirteen index cards",
+    "A marker",
+    "Tape",
+    "A paper plate",
+    "Three different colored crayons",
+    "A scrap of paper",
+    "A phone that records"
+  ],
+  "vocabulary": [
+    {"word": "point of view", "meaning": "How a character thinks and feels about something that happens."},
+    {"word": "dialogue", "meaning": "The words characters say out loud, inside quotation marks."},
+    {"word": "reason", "meaning": "Why a character thinks or wants something."},
+    {"word": "expression", "meaning": "Reading with feeling so your voice sounds like the character."}
+  ],
+  "prerequisites": ["g2-r01-l03", "g1-r01-l05", "g1-f03-l04"],
+  "checks": [
+    {
+      "id": "g2-r01-l04-c1",
+      "prompt": "Ask: 'Nora, Sam and Dad each had a different idea about the last pancake. What did each one think, and why?'",
+      "lookFor": "Nora wanted it because she had a soccer game and needed energy; Sam wanted it because it looked like a dinosaur; Dad wanted to save it for Mom because she worked late and hadn't eaten.",
+      "ifNotYet": "Make a name card for each character. Reread one character's lines at a time and ask 'What does this person want? Why?' Lay the reason under the card.",
+      "standards": ["RL.2.6"],
+      "milestone": "Gives each character's point of view with a reason from the text."
+    },
+    {
+      "id": "g2-r01-l04-c2",
+      "prompt": "Ask your child to read the lines of Nora, Sam and Dad aloud, with a different voice for each.",
+      "lookFor": "Sam sounds loud and excited, Nora sounds tired or grumpy, and Dad sounds calm and low, matching clue words such as groaned, shouted and in a calm, low voice.",
+      "ifNotYet": "Read each line first in the right voice and let your child echo it. Point to the clue word after each line: 'It says shouted. How does a shout sound?'",
+      "standards": ["RL.2.6"],
+      "milestone": "Reads dialogue with a voice that fits each character, using the clue words."
+    },
+    {
+      "id": "g2-r01-l04-c3",
+      "prompt": "Ask: 'How did Nora respond when Sam and Dad wanted the pancake too? How did she respond at the end?'",
+      "lookFor": "At first she crossed her arms and said she needed it more; at the end she uncrossed her arms, said thanks and offered Mom her orange juice.",
+      "ifNotYet": "Act out Nora's crossed arms and uncrossed arms together. Ask what each one shows, then find the sentences.",
+      "standards": ["RL.2.3"],
+      "milestone": "Describes a character's response to the problem at two points in the story with details."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-r01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Different points of view, different voices",
+        "instructions_parent": "Reread The Last Pancake together: your child reads the narrator and you read the talking parts in voices, then switch. Read each task aloud. Your child answers out loud and writes a few words on the line.",
+        "items": [
+          {"type": "passage", "part": "The Last Pancake"},
+          {"type": "problem", "text": "Who wants the last pancake?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Zainab says Nora just wants the pancake because she is greedy. Is Zainab right? Why does Nora think she should have it?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Felix thinks Sam wants it because he is the hungriest. Is Felix right? Why does Sam want it?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What does Dad think, and why?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Read Nora's first line in a voice that fits. What word told you how to say it?"},
+          {"type": "oral", "text": "Read Dad's first line in a voice that fits. What words told you how to say it?"},
+          {"type": "problem", "text": "Sam roars two times before Mom cuts the pancake. How is the second roar different, and why?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "How does Nora respond when Dad wants to save the pancake for Mom?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What is Mom's point of view, and how does it solve the problem?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Your grandpa missed breakfast. Retell it for Grandpa in two sentences the way Sam would tell it, starting with \"I\".", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read The Last Pancake together, with a different voice for each character, before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Characters can see the same thing in different ways. That is their point of view. When you read their words aloud, give each one a different voice.",
+        "show": {"text": "Nora. Sam. Dad. One pancake."}
+      },
+      {
+        "type": "choose",
+        "say": "Why does Nora think she should get the last pancake?",
+        "options": [{"text": "It looks like a dinosaur."}, {"text": "She has a soccer game and needs energy."}, {"text": "She hasn't eaten yet."}],
+        "answer": 1,
+        "hints": [
+          "Read what Nora says after she reaches for the pancake.",
+          "What does Nora have in an hour?"
+        ],
+        "praise": "Yes. That is Nora's point of view, with her reason."
+      },
+      {
+        "type": "choose",
+        "say": "Why does Sam want the last pancake?",
+        "options": [{"text": "He has a soccer game."}, {"text": "He worked late last night."}, {"text": "It looks like a dinosaur."}],
+        "answer": 2,
+        "hints": [
+          "What shape is the bump on the pancake?",
+          "Sam says he is the biggest dinosaur kid. What does he think the pancake looks like?"
+        ],
+        "praise": "Right. Sam sees a dinosaur pancake."
+      },
+      {
+        "type": "choose",
+        "say": "What does Dad think should happen to the pancake, and why?",
+        "options": [
+          {"text": "He wants to eat it himself."},
+          {"text": "Save it for Mom, because she worked late and hasn't eaten."},
+          {"text": "Give it to Sam, because Sam is the youngest."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Read what Dad says in his calm, low voice.",
+          "Who was Dad saving the pancake for? Where had that person been all night?"
+        ],
+        "praise": "Yes. Dad sees it differently from both kids."
+      },
+      {
+        "type": "sort",
+        "say": "Who would say it? Sort each line by the character's point of view.",
+        "bins": [{"text": "Nora"}, {"text": "Sam"}, {"text": "Dad"}],
+        "items": [
+          {"text": "I need lots of energy for my game.", "bin": 0},
+          {"text": "Dinosaur pancakes are the best!", "bin": 1},
+          {"text": "Let's save it for Mom.", "bin": 2},
+          {"text": "Roar! It's mine!", "bin": 1},
+          {"text": "But I need it more!", "bin": 0}
+        ],
+        "hints": [
+          "Who cares about the game? Who cares about dinosaurs? Who is thinking about Mom?",
+          "Who roars in the story? Who crosses her arms and argues?"
+        ],
+        "praise": "Nice. You matched each line to the right point of view."
+      },
+      {
+        "type": "choose",
+        "say": "How should you read Sam's line: 'No fair! It looks like a dinosaur!'",
+        "options": [{"text": "In a loud, excited voice"}, {"text": "In a calm, low voice"}, {"text": "In a sleepy, quiet voice"}],
+        "answer": 0,
+        "hints": [
+          "The story says Sam shouted and was bouncing in his chair.",
+          "How does someone sound when they shout and bounce?"
+        ],
+        "praise": "Yes! A loud, bouncy voice fits Sam."
+      },
+      {
+        "type": "choose",
+        "say": "How should you read Dad's line: 'Hold on, you two.'",
+        "options": [{"text": "In a loud, silly voice"}, {"text": "In a sleepy, yawning voice"}, {"text": "In a calm, low voice"}],
+        "answer": 2,
+        "hints": [
+          "Look at the words right after Dad's line. They tell how he said it.",
+          "Is Dad shouting, yawning or trying to calm everyone down?"
+        ],
+        "praise": "Right. The words in a calm, low voice tell you how Dad sounds."
+      },
+      {
+        "type": "choose",
+        "say": "Mom sees the pancake differently from everyone else. What is her point of view?",
+        "options": [
+          {"text": "She is very hungry and wants it all."},
+          {"text": "She is too sleepy for a big breakfast, so she shares it."},
+          {"text": "She thinks pancakes are only for dinosaurs."}
+        ],
+        "answer": 1,
+        "hints": [
+          "What does Mom do when she comes into the kitchen?",
+          "Mom says, 'I'm too sleepy for a big breakfast.' What does she do with the pancake?"
+        ],
+        "praise": "Yes. Mom's point of view helped solve the problem."
+      },
+      {
+        "type": "done",
+        "say": "You found four points of view and gave them four voices!",
+        "offscreen": "Read a page with talking in it to your grown-up. Use a different voice for each character."
+      }
+    ]
+  }
+}

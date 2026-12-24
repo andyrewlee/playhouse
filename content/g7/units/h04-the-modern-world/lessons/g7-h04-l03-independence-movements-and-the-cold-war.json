@@ -1,0 +1,121 @@
+{
+  "id": "g7-h04-l03",
+  "order": 3,
+  "title": "Independence movements and the Cold War",
+  "strand": "history",
+  "domain": "Civics",
+  "standards": ["D2.Civ.14.6-8", "D2.His.5.6-8"],
+  "objective": "Your child compares how India, Ghana, Algeria and Kenya became independent with how people press for change today, places the new countries in the Cold War, and explains why one government's view of its past changed.",
+  "objectiveChild": "I can compare ways people changed their societies then and now, and explain how and why a view of the past changed.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A pinch of salt",
+    "12 slips of paper",
+    "A world map",
+    "Coins or sticky notes in two colors",
+    "A die",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "independence", "meaning": "When a country rules itself." },
+    { "word": "boycott", "meaning": "To refuse, together, to buy or use something as a way of pressing for change." },
+    { "word": "civil disobedience", "meaning": "Breaking an unjust law openly and peacefully, and accepting the punishment." },
+    { "word": "Cold War", "meaning": "The long contest between the United States and the Soviet Union after 1945, in which they never fought each other directly." },
+    { "word": "non-aligned", "meaning": "Not joining either side in the Cold War." },
+    { "word": "partition", "meaning": "Dividing a land into separate countries." }
+  ],
+  "prerequisites": ["g7-h03-l04", "g7-h04-l02"],
+  "checks": [
+    {
+      "id": "g7-h04-l03-c1",
+      "prompt": "Say: 'In 1930 people in India broke the salt law together. Today a group wants a company to stop polluting a river. Compare how people pressed for change then with what this group could do now. What's alike, and what's different?'",
+      "lookFor": "A likeness, such as many people acting together to put on pressure or get attention, and a difference, such as votes, courts or phones today, and jail without a vote then.",
+      "ifNotYet": "Lay out the eight method slips and ask 'Could they do it in 1930? Can this group do it now? What does it cost them?'",
+      "standards": ["D2.Civ.14.6-8"],
+      "milestone": "Compares past and present means of changing society."
+    },
+    {
+      "id": "g7-h04-l03-c2",
+      "prompt": "Say: 'In the 1950s the British government denied abuse in Kenya's camps. In 2013 it said that it regretted torture there. The events hadn't changed. What had?'",
+      "lookFor": "At least one real cause, such as survivors going to court, hidden files coming to light, historians' work, a new generation, or a different relationship with independent Kenya.",
+      "ifNotYet": "Draw two speech bubbles with the dates in them and write one 'because' between them each day.",
+      "standards": ["D2.His.5.6-8"],
+      "milestone": "Explains how and why perspectives changed over time."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-h04-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Independence movements and the Cold War",
+        "instructions_parent": "Leave the world map out. In 7, look for a cause and not only two dates. In 8, any two methods are fine if your child says how each puts on pressure.",
+        "items": [
+          { "type": "problem", "text": "Why did Gandhi choose salt?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name three methods that independence movements used.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "How were the roads to independence of Ghana and Algeria different? Give one likely reason.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "What was the Cold War, and why was it called \"cold\"?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a map or a diagram that shows the two sides in the Cold War and the countries that tried to belong to neither.", "answer": "space", "space": 2.4 },
+          { "type": "problem", "text": "The Salt March didn't end the salt law. Name two things that it did change.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "How did the British government's view of what happened in Kenya change between the 1950s and 2013, and why?", "answer": "lines", "lines": 4 },
+          { "type": "problem", "text": "Your town plans to close its only library. Choose one method from history and one modern method. Say how each would work, and which you'd begin with.", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "These people wanted their countries to be free. They had no vote. What could they do?", "show": [{ "text": "march" }, { "text": "strike" }, { "text": "boycott" }] },
+      {
+        "type": "choose",
+        "say": "Why was salt such a clever choice for Gandhi's protest?",
+        "options": [{ "text": "Everyone needed it, and anyone could break the law peacefully" }, { "text": "It was worth more than gold" }, { "text": "The British didn't like salt" }],
+        "answer": 0,
+        "hints": ["Who uses salt? How often?", "Did you need weapons or money to pick it up from a beach?"]
+      },
+      {
+        "type": "place",
+        "say": "Match each country with how it became independent.",
+        "items": [{ "text": "Ghana, 1957" }, { "text": "Algeria, 1962" }, { "text": "India, 1947" }],
+        "spots": [{ "text": "a war of nearly eight years" }, { "text": "strikes, a boycott, and an election won from prison" }, { "text": "thirty years of marches and breaking unjust laws" }],
+        "answer": [1, 0, 2],
+        "hints": ["Nkrumah was in jail when he won his election. Which country was his?", "One of these had many French settlers and a long war."]
+      },
+      {
+        "type": "sort",
+        "say": "Then, now, or both? Sort the ways to press for change.",
+        "bins": [{ "text": "Used then and now" }, { "text": "Only possible now" }],
+        "items": [
+          { "text": "marching", "bin": 0 },
+          { "text": "posting a video from a phone", "bin": 1 },
+          { "text": "boycotting a company", "bin": 0 },
+          { "text": "an online petition", "bin": 1 }
+        ],
+        "hints": ["Which ones need the internet?", "People in India refused to buy British cloth. What's that called?"]
+      },
+      {
+        "type": "choose",
+        "say": "Why do we call it the Cold War?",
+        "options": [{ "text": "It was fought in winter" }, { "text": "The two giants never fought each other directly" }, { "text": "It was a quarrel about ice" }],
+        "answer": 1,
+        "hints": ["Did American and Soviet armies go to war with each other?", "They spied, threatened and backed others. What didn't they do?"]
+      },
+      {
+        "type": "choose",
+        "say": "What did it mean for a new country to be non-aligned?",
+        "options": [{ "text": "It joined the Soviet Union" }, { "text": "It joined the United States" }, { "text": "It tried not to belong to either side" }],
+        "answer": 2,
+        "hints": ["They'd only just become free. Did they want a new boss?", "Non means not."]
+      },
+      {
+        "type": "choose",
+        "say": "Which one explains why Britain's view of the Kenya camps changed?",
+        "options": [{ "text": "It was 2013" }, { "text": "Survivors went to court, and hidden files came out" }, { "text": "The events changed" }],
+        "answer": 1,
+        "hints": ["A date isn't a cause.", "What did people do that brought new evidence?"]
+      },
+      { "type": "done", "say": "You can compare how people change things, then and now.", "offscreen": "Find one rule near you that people are trying to change. How are they doing it?" }
+    ]
+  }
+}

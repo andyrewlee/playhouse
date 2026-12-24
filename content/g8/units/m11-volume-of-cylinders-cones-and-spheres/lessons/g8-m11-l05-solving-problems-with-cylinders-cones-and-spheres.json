@@ -1,0 +1,143 @@
+{
+  "id": "g8-m11-l05",
+  "order": 5,
+  "title": "Solving problems with cylinders, cones and spheres",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.G.C.9", "MP4"],
+  "objective": "Your child models real objects with cylinders, cones and spheres and solves multi-step problems: the volume of composite solids such as silos, capsules and ice cream cones, how long a tank takes to fill, which container is the better buy, and what happens when one shape is melted or poured into another. They choose the right formula for each part, add or subtract parts, and judge whether the answer makes sense for the real object.",
+  "objectiveChild": "I can break a real object into cylinders, cones and spheres and use their volumes to solve problems about filling, pouring and buying.",
+  "durationMin": 45,
+  "sessions": 2,
+  "materials": [
+    "An ice cream cone or a paper cone cup",
+    "A scoop of ice cream or a ball of play dough",
+    "About half a cup of play dough or clay (two small tubs)",
+    "A bottle, vase or jar with an odd shape",
+    "A measuring jug marked in milliliters",
+    "Water",
+    "A ruler",
+    "Colored pencils",
+    "Two dice",
+    "Paper and a pencil",
+    "A calculator"
+  ],
+  "vocabulary": [
+    {"word": "composite solid", "meaning": "A solid made of two or more simple solids put together, such as a cylinder with a cone on top."},
+    {"word": "model", "meaning": "A simpler shape or equation that stands for a real object so you can work with it."},
+    {"word": "rate", "meaning": "How much of one thing happens for each unit of another, such as liters per minute."},
+    {"word": "unit price", "meaning": "The cost of one unit, such as the cost of one cubic centimeter. It shows which choice is the better buy."},
+    {"word": "capacity", "meaning": "How much a container can hold."}
+  ],
+  "prerequisites": ["g8-m11-l04", "g8-m11-l03"],
+  "checks": [
+    {
+      "id": "g8-m11-l05-c1",
+      "prompt": "Say: 'A grain silo is a cylinder with a radius of 5 m and a height of 12 m, topped by a hemisphere with the same radius. How much grain fills it?'",
+      "lookFor": "Cylinder: 25π × 12 = 300π. Hemisphere: half of 4/3 × 125π, about 83.33π. Total about 383.33π, about 1,203.67 cubic meters. Your child sketches the two parts and finds each before adding.",
+      "ifNotYet": "Draw the silo and color the two parts. Write 'Cylinder: ___' and 'Dome: ___' on two lines before adding. Do one composite solid a day for a week, then ask again.",
+      "standards": ["8.G.C.9", "MP4"],
+      "milestone": "Both checks right on one day, with each part found on its own line and a sentence answer."
+    },
+    {
+      "id": "g8-m11-l05-c2",
+      "prompt": "Say: 'A popcorn bucket is a cylinder with a diameter of 16 cm and a height of 20 cm and costs $4. A popcorn cone has a diameter of 24 cm and a height of 24 cm and costs $5. Which is the better buy?'",
+      "lookFor": "Bucket: 64π × 20 = 1,280π, about 4,019.2 cubic cm, about 1,004.8 cubic cm per dollar. Cone: 1/3 × 144π × 24 = 1,152π, about 3,617.28 cubic cm, about 723.46 cubic cm per dollar. The bucket is the better buy.",
+      "ifNotYet": "Make a table with columns for shape, volume, price and volume per dollar. Fill in one row at a time. Compare two real containers from the kitchen each day for a week, then ask again.",
+      "standards": ["8.G.C.9"],
+      "milestone": "Both checks right on one day, with each part found on its own line and a sentence answer."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m11-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Solving problems with cylinders, cones and spheres",
+        "instructions_parent": "Your child sketches the object in the work space, labels each part, finds each part's volume, and answers with a sentence. Use 3.14 for π.",
+        "items": [
+          {"type": "problem", "text": "A medicine capsule is a cylinder with a radius of 2 mm and a length of 6 mm, with a hemisphere on each end. Find its volume.", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "Hana's ice cream cone has a radius of 2 in and a height of 6 in, with a hemisphere scoop of radius 2 in on top. Find the total volume.", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "A grain silo is a cylinder with a radius of 3 m and a height of 10 m, with a cone roof 2 m tall. Find its volume.", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "A pipe is 100 cm long. Its outside radius is 5 cm and its inside radius is 4 cm. How much material is the pipe made of?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "Yusuf fills the family's round wading pool, 3 m across, to a depth of 0.4 m. The hose adds 15 liters a minute. About how long does it take to fill?", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "A cylinder of clay with a radius of 3 cm and a height of 4 cm is rolled into a ball. What is the ball's radius?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "At Amara's corner store, Can A has a radius of 3 cm and a height of 12 cm and costs $1.00. Can B has a radius of 4 cm and a height of 10 cm and costs $1.50. Which is the better buy?", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "A cone-shaped funnel with a radius of 6 cm and a height of 10 cm is full of water. It drains into a cylinder with a radius of 6 cm. How deep is the water?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "Dmitri's snow globe is a sphere with a radius of 5 cm. The figure inside takes up 50 cubic cm. How much water fills the rest?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "A spherical tank has a radius of 3 m. A cylindrical tank has a radius of 3 m and a height of 4 m. Which holds more?", "answer": "lines", "lines": 1, "work": 0.6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Break a real object into simple solids, find each volume, then add or subtract.", "show": [{"text": "cylinder: πr²h"}, {"text": "cone: 1/3 × πr²h"}, {"text": "sphere: 4/3 × πr³"}]},
+      {
+        "type": "choose",
+        "say": "A scoop of ice cream is a hemisphere. Which formula gives its volume?",
+        "options": [{"text": "4/3 × πr³"}, {"text": "2/3 × πr³"}, {"text": "1/3 × πr²h"}],
+        "answer": 1,
+        "hints": [
+          "A hemisphere is half of a sphere. What is the sphere formula?",
+          "Half of 4/3 is 4/6. Write that fraction in simplest form."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "An ice cream cone has a radius of 3 cm and a height of 10 cm, and a hemisphere scoop with a radius of 3 cm sits on top. What is the total volume?",
+        "options": [{"text": "48π cubic cm"}, {"text": "30π cubic cm"}, {"text": "66π cubic cm"}],
+        "answer": 0,
+        "hints": [
+          "Find the cone and the scoop separately. Is the scoop a whole ball or half of one?",
+          "The cone is 30π and the whole ball would be 36π. Add the cone and half the ball."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A silo is a cylinder with a radius of 3 m and a height of 5 m, with a cone roof 4 m tall on top. What is its total volume?",
+        "options": [{"text": "81π cubic meters"}, {"text": "45π cubic meters"}, {"text": "57π cubic meters"}],
+        "answer": 2,
+        "hints": [
+          "Find the cylinder first, then the cone roof. Did you take one third for the cone?",
+          "The cylinder is 45π. The roof is one third of 9π × 4. Add them."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A round tank holds 942 liters of water. A hose fills it at 6 liters each minute. How many minutes does it take to fill?",
+        "a": 942,
+        "b": 6,
+        "op": "÷",
+        "options": [157, 948, 5652],
+        "answer": 157,
+        "hints": [
+          "Each minute adds the same amount. How many equal groups of that amount make the whole tank?",
+          "Divide the tank's volume by the liters each minute."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which solid is the best model for each real thing?",
+        "bins": [{"text": "cylinder"}, {"text": "cone"}, {"text": "sphere"}],
+        "items": [
+          {"text": "water in a round swimming pool", "bin": 0},
+          {"text": "soup in a can", "bin": 0},
+          {"text": "a pile of sand poured from above", "bin": 1},
+          {"text": "juice in a pointed paper cup", "bin": 1},
+          {"text": "air in a basketball", "bin": 2},
+          {"text": "air in a soap bubble", "bin": 2}
+        ],
+        "hints": [
+          "Does it have two flat circle ends, one circle and a point, or no flat parts at all?",
+          "A can and a pool have two flat circles. A pile and a pointed cup come to a point. A ball and a bubble are round all over."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You modeled real objects with cylinders, cones and spheres and solved problems about filling, pouring and buying.",
+        "offscreen": "Next time you buy ice cream, popcorn or a drink in a round container, estimate its volume and work out which size is the better buy."
+      }
+    ]
+  }
+}

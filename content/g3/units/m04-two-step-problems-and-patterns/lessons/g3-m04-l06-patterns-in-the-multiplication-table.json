@@ -1,0 +1,154 @@
+{
+  "id": "g3-m04-l06",
+  "order": 6,
+  "title": "Patterns in the multiplication table",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.OA.D.9", "MP7", "MP8"],
+  "objective": "Your child makes a multiplication table from 1 × 1 to 10 × 10 and finds patterns in it: the table matches on both sides of the square numbers, the 4s are double the 2s, the 5s end in 0 or 5, and the digits of the 9s add to 9. They explain the patterns with the strategies from unit 1: turn it around, and break apart.",
+  "objectiveChild": "I can find patterns in the multiplication table and use them to explain and find products.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Grid paper or a ruler to draw an 11 by 11 grid",
+    "1 or 2 empty egg cartons that hold 12",
+    "40 dried beans",
+    "Colored pencils or crayons",
+    "Index cards",
+    "A die",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "multiplication table", "meaning": "A chart that shows the product of every pair of numbers along its top and side."},
+    {"word": "product", "meaning": "The answer when you multiply."},
+    {"word": "double", "meaning": "Two times as many."}
+  ],
+  "prerequisites": ["g3-m04-l05", "g3-m01-l06"],
+  "checks": [
+    {
+      "id": "g3-m04-l06-c1",
+      "prompt": "Say: 'What is 4 × 8? Use 2 × 8 to explain how you know.'",
+      "lookFor": "32. Your child says 2 × 8 is 16 and 4 × 8 is double that, because 4 groups of 8 is 2 groups of 8 and 2 more groups of 8.",
+      "ifNotYet": "Make 2 rows of 8 counters, then another 2 rows of 8 below them. Ask 'How many rows now? How many counters?' Point to the 2s and 4s rows in the table and compare them for a week.",
+      "standards": ["3.OA.D.9"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g3-m04-l06-c2",
+      "prompt": "Say: 'Could 48 be in the 5s row of the multiplication table? How do you know?'",
+      "lookFor": "No. Your child says every product in the 5s row ends in 0 or 5, because counting by 5s goes 5, 10, 15, 20 and so on.",
+      "ifNotYet": "Count by 5s together, writing each number, and circle the last digit of each. Ask 'Which digits keep showing up?' Try one 'Could it be in this row?' question each day.",
+      "standards": ["3.OA.D.9"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m04-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Patterns in the multiplication table",
+        "instructions_parent": "Your child uses the multiplication table on the page for 1 and 2, and can check other answers on it. For the rest they use a pattern and explain it on the lines.",
+        "items": [
+          {"type": "info", "title": "Multiplication table", "text": "", "visual": {"kind": "table", "rows": [["×", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10"], ["1", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10"], ["2", "2", "4", "6", "8", "10", "12", "14", "16", "18", "20"], ["3", "3", "6", "9", "12", "15", "18", "21", "24", "27", "30"], ["4", "4", "8", "12", "16", "20", "24", "28", "32", "36", "40"], ["5", "5", "10", "15", "20", "25", "30", "35", "40", "45", "50"], ["6", "6", "12", "18", "24", "30", "36", "42", "48", "54", "60"], ["7", "7", "14", "21", "28", "35", "42", "49", "56", "63", "70"], ["8", "8", "16", "24", "32", "40", "48", "56", "64", "72", "80"], ["9", "9", "18", "27", "36", "45", "54", "63", "72", "81", "90"], ["10", "10", "20", "30", "40", "50", "60", "70", "80", "90", "100"]], "min_cell": 0.45, "size": 11}},
+          {"type": "problem", "text": "Write the 6s row, from 6 × 1 to 6 × 10.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Compare the 6s row with the 3s row. What do you notice?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A box of crayons has 2 rows of 8. Mariam has 2 boxes, which is 4 rows of 8. Use 2 × 8 to find how many crayons she has.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Pool tickets cost 7 dollars each. Use 10 × 7 to find what 9 tickets cost for Jae-won's birthday party.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Check 9 × 8 = 72 with the 9s digit pattern.", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Bruno counts his nickels by 5s. Which of these totals in cents could he reach? Circle them.", "choices": ["40", "45", "52", "65"]},
+          {"type": "problem", "text": "Find 6 × 7 by doubling 3 × 7.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Find every place in the table where 24 appears.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Explain why the table matches on both sides of the square numbers.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {
+        "type": "show",
+        "say": "The multiplication table is full of patterns too. Each one has a reason.",
+        "show": {"text": "3 × 8 = 24 and 8 × 3 = 24"}
+      },
+      {
+        "type": "choose",
+        "say": "The 5s row goes 5, 10, 15, 20... What comes next?",
+        "options": [{"numeral": 30}, {"numeral": 25}, {"numeral": 24}],
+        "answer": 1,
+        "hints": [
+          "Each product in the 5s row is 5 more than the one before.",
+          "What is 20 and 5 more?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Products in the 5s row end in 0 or 5. Which product can be in the 5s row?",
+        "options": [{"numeral": 35}, {"numeral": 32}, {"numeral": 27}],
+        "answer": 0,
+        "hints": [
+          "Look at the last digit of each number.",
+          "Which number ends in 0 or 5?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "4 × 7 is double 2 × 7. 2 × 7 is 14. What is 4 × 7?",
+        "options": [{"numeral": 21}, {"numeral": 16}, {"numeral": 28}],
+        "answer": 2,
+        "hints": [
+          "Double means two times as many. What is 14 and 14?",
+          "10 and 10 is 20, 4 and 4 is 8. What is 20 and 8?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 9 times 6? Think of 6 tens, then take away a 6.",
+        "a": 9,
+        "b": 6,
+        "op": "×",
+        "options": [54, 56, 45],
+        "answer": 54,
+        "hints": [
+          "6 tens is 60. That's 10 sixes, one more six than you need.",
+          "What is 60 take away 6?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The 9s row starts 9, 18, 27, 36, 45. What do you notice about the digits?",
+        "options": [{"text": "The two digits add up to 9."}, {"text": "Every product is even."}, {"text": "Every product ends in 9."}],
+        "answer": 0,
+        "hints": [
+          "Add the digits of 18: 1 + 8. Now try 27.",
+          "1 + 8 is 9 and 2 + 7 is 9. Does 3 + 6 make 9 too?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In the table, 3 × 8 and 8 × 3 both show 24. Why are they the same?",
+        "options": [{"text": "Because 8 is the bigger number."}, {"text": "3 rows of 8 turned on its side is 8 rows of 3."}],
+        "answer": 1,
+        "hints": [
+          "Picture 3 rows of 8 counters. What do you see if you turn the paper sideways?",
+          "Turning an array doesn't add or take away any counters. Does the total change?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which row of the multiplication table has only even products?",
+        "options": [{"text": "The 3s row"}, {"text": "The 5s row"}, {"text": "The 4s row"}],
+        "answer": 2,
+        "hints": [
+          "Say the start of each row: 3, 6, 9... and 4, 8, 12... and 5, 10, 15...",
+          "Which row never has an odd number in it?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found patterns in the multiplication table and used them to find products.",
+        "offscreen": "Pick a row of your multiplication table. Find a pattern in it and explain it to a grown-up."
+      }
+    ]
+  }
+}

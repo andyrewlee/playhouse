@@ -1,0 +1,165 @@
+{
+  "id": "g8-r02-l06",
+  "order": 6,
+  "title": "Answering the other side and judging an argument",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.8.6", "RI.8.8"],
+  "objective": "Your child reads an opinion piece by a school nurse arguing for permanent standard time and determines her point of view and purpose. They analyze how she acknowledges and responds to conflicting evidence and opposing views, then trace her argument and judge whether the reasoning is sound, whether the evidence is relevant and sufficient, and where irrelevant evidence has been brought in.",
+  "objectiveChild": "I can explain how an author answers conflicting evidence and views, and judge whether an argument's evidence is relevant and enough, catching evidence that doesn't belong.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The opinion piece Set Our Clocks by the Sun, printed in large type",
+    "A phone weather app or newspaper with tomorrow's sunrise time",
+    "Sticky notes",
+    "A large sheet of paper with an argument map drawn on it",
+    "Highlighters in two colors",
+    "Index cards",
+    "A red pencil",
+    "A timer",
+    "A letter to the editor or an ad",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "point of view", "meaning": "Where an author stands on a topic: who they are and what they care about."},
+    {"word": "acknowledge", "meaning": "To admit that another view or piece of evidence exists, and often that part of it is true."},
+    {"word": "conflicting evidence", "meaning": "Facts or findings that point the other way from the author's claim."},
+    {"word": "relevant", "meaning": "About the exact claim being made."},
+    {"word": "sufficient", "meaning": "Enough to make a claim convincing."},
+    {"word": "irrelevant evidence", "meaning": "A fact brought into an argument that does not actually help prove the claim."}
+  ],
+  "prerequisites": ["g8-r02-l05", "g7-r02-l06"],
+  "checks": [
+    {
+      "id": "g8-r02-l06-c1",
+      "prompt": "Ask: 'What is Gloria Hendricks's point of view and purpose? How does she acknowledge and respond to evidence and views that conflict with hers?'",
+      "lookFor": "A school nurse and mother of two teenagers who wants readers to ask for permanent standard time. She admits that supporters of permanent daylight time point to evening light for businesses, sports and families and to research that robberies drop when evenings are lighter (\"I do not dismiss those findings\"), and answers that in winter it costs an hour of morning darkness when children go to school. She also answers people who want to keep switching: switching brings the spring crash risk every year.",
+      "ifNotYet": "Read the paragraph that begins 'Supporters of permanent daylight time.' Ask 'What do they say? What does she admit? What word turns to her answer?'",
+      "standards": ["RI.8.6"],
+      "milestone": "Determines an author's point of view and purpose and analyzes how the author acknowledges and responds to conflicting evidence or viewpoints."
+    },
+    {
+      "id": "g8-r02-l06-c2",
+      "prompt": "Ask: 'Trace the argument. Which evidence is relevant and strong, which is irrelevant, and which proves less than it seems?'",
+      "lookFor": "Claim: choose permanent standard time. Strong and relevant: the sleep doctors' position, morning light and the body clock, dark mornings at bus stops, the 1974 experiment. Irrelevant: Benjamin Franklin's 1784 joke. Proves less than it seems: the 6 percent crash statistic, which supports ending the switch but not choosing standard over daylight time. Unsupported: \"a disaster for every family in this state.\"",
+      "ifNotYet": "Fill in the argument map together and ask of each card 'Is this about which time our state should choose? Would it still be true under the other option?'",
+      "standards": ["RI.8.8"],
+      "milestone": "Traces and evaluates an argument, judging relevance and sufficiency and recognizing irrelevant evidence."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-r02-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Answering the other side and judging an argument",
+        "instructions_parent": "Reread the piece, with your child reading it aloud. Then read each question aloud and let your child answer in writing on the page.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "What is the author's point of view? Give two details that show it.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What is her purpose? Quote the sentence that asks readers to act.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What evidence does she admit the supporters of permanent daylight time have?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Dmitri says she just brushes off the robbery research. Is Dmitri right? How does she respond to that evidence, and is her response convincing?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Nadia's family wants to keep switching clocks because they're used to it. What does the author say to people like them?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "State her claim and her three numbered reasons.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Is the American Academy of Sleep Medicine relevant and credible evidence? Explain.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Tae-yang's uncle says the 6 percent crash statistic settles it: standard time wins. Does that statistic support choosing standard time over daylight time? Explain carefully.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Find the piece of irrelevant evidence in the paragraph that begins \"There are more reasons.\" Why might she have included it anyway?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Lucía has to judge this piece for her debate club. Write the paragraph Lucía could give: name the argument's strongest evidence, its weakest or irrelevant evidence, and how well the author handles the other side.", "answer": "lines", "lines": 5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Set Our Clocks by the Sun together before this game. Your child names the author's purpose, finds how she responds to the other side and sorts her evidence into relevant and irrelevant.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A fair arguer answers the other side, and a careful reader checks whether every fact belongs. Let's do both.",
+        "show": {"text": "Answer the other side. Check every fact."}
+      },
+      {
+        "type": "choose",
+        "say": "What is Gloria Hendricks's purpose?",
+        "options": [
+          {"text": "To explain how daylight saving time was invented."},
+          {"text": "To persuade readers to ask for permanent standard time."},
+          {"text": "To describe her work as a school nurse."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Read the last paragraph. What does she ask readers to do?",
+          "She mentions her job, but what does she want to happen?"
+        ],
+        "praise": "Yes. She writes to persuade, and she says exactly what she wants."
+      },
+      {
+        "type": "choose",
+        "say": "How does she respond to research that robberies drop when evenings are lighter?",
+        "options": [
+          {"text": "She says the research is fake."},
+          {"text": "She ignores it completely."},
+          {"text": "She admits it, then says the winter evening light costs an hour of dark mornings for children."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Find the sentence I do not dismiss those findings.",
+          "What comes right after the word But in that paragraph?"
+        ],
+        "praise": "Right. She acknowledges the evidence and answers it with a trade-off."
+      },
+      {
+        "type": "sort",
+        "say": "Is this evidence relevant to choosing standard time over daylight time, or irrelevant?",
+        "bins": [{"text": "Relevant"}, {"text": "Irrelevant"}],
+        "items": [
+          {"text": "Sleep doctors have called for permanent standard time.", "bin": 0},
+          {"text": "In 1974 the country tried daylight time all winter and dropped it.", "bin": 0},
+          {"text": "Students would wait for buses in the dark.", "bin": 0},
+          {"text": "Benjamin Franklin was only joking in a 1784 letter.", "bin": 1}
+        ],
+        "hints": [
+          "Ask of each one: does it help decide which time our state should choose?",
+          "Does a joke from 1784 tell us which time is healthier or safer today?"
+        ],
+        "praise": "Nice catch. A famous name doesn't make a fact relevant."
+      },
+      {
+        "type": "choose",
+        "say": "Why doesn't the 6 percent crash statistic prove that standard time is better than daylight time?",
+        "options": [
+          {"text": "Because the study is too old."},
+          {"text": "Because it is about the switch, and permanent daylight time would end the switch too."},
+          {"text": "Because car crashes have nothing to do with sleep."}
+        ],
+        "answer": 1,
+        "hints": [
+          "When did the crashes rise? Right after what?",
+          "Would there still be a spring switch under permanent daylight time?"
+        ],
+        "praise": "Exactly. It supports ending the switch, but not choosing between the two options."
+      },
+      {
+        "type": "choose",
+        "say": "Which claim has no evidence behind it?",
+        "options": [
+          {"text": "Permanent daylight time would be a disaster for every family in this state."},
+          {"text": "Hawaii and most of Arizona have stayed on standard time all year."},
+          {"text": "Our bodies' internal clocks are set mostly by morning light."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Which choice is a fact you could check? Which is a sweeping prediction?",
+          "Every family? How could she know that?"
+        ],
+        "praise": "Yes. A sweeping claim needs far more than one person's experience."
+      },
+      {
+        "type": "done",
+        "say": "You judged an argument fairly: how it answers the other side and whether every fact belongs!",
+        "offscreen": "Next time your family disagrees, admit one thing the other person got right, then explain why you still disagree."
+      }
+    ]
+  }
+}

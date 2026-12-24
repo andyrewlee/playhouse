@@ -1,0 +1,172 @@
+{
+  "id": "g6-m03-l05",
+  "order": 5,
+  "title": "Story problems with fraction division",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.NS.A.1", "MP1", "MP3"],
+  "objective": "Your child solves real-world problems that divide fractions by fractions: how many 3/4-cup servings are in 2/3 cup of yogurt (8/9 of a serving), how wide a strip of land 3/4 mile long with an area of 1/2 square mile is (2/3 mile), and how many full batches 2 cups of flour make. For each, they decide whether the story divides or multiplies, picture it, estimate, write the equation, solve, check, and answer in a sentence with units that makes sense in the story. They also judge other people's answers and explain what went wrong.",
+  "objectiveChild": "I can solve story problems that divide fractions, and explain why my answer makes sense in the story.",
+  "durationMin": 45,
+  "sessions": 2,
+  "materials": [
+    "A yogurt cup or other container",
+    "Sticky notes",
+    "A 1 cup measure with fraction lines",
+    "A 1/4 cup measure",
+    "A glass",
+    "Water",
+    "Index cards and a marker",
+    "Grid paper or plain paper",
+    "A ruler",
+    "A recipe with fraction amounts",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "equation", "meaning": "A number sentence with an equals sign that matches a story, such as (2/3) ÷ (3/4) = 8/9."},
+    {"word": "context", "meaning": "The story around a problem. An answer has to make sense in its context, with the right unit."},
+    {"word": "area", "meaning": "The amount of flat space inside a shape, measured in square units. A rectangle's area is its length times its width."},
+    {"word": "reasonable", "meaning": "Sensible for the story. 8 bags of trail mix is reasonable; 8/9 of a bag is not a full bag."}
+  ],
+  "prerequisites": ["g6-m03-l04", "g6-m03-l03"],
+  "checks": [
+    {
+      "id": "g6-m03-l05-c1",
+      "prompt": "Say: 'How many 3/4-cup servings are in 2/3 cup of yogurt? Write the equation, solve it, and tell me what the answer means.'",
+      "lookFor": "(2/3) ÷ (3/4) = 8/9. There is not a full serving: 2/3 cup is 8/9 of one serving. Check: (8/9) × (3/4) = 24/36 = 2/3.",
+      "ifNotYet": "Measure it: pour 2/3 cup of water toward the 3/4 line of a measuring cup and ask 'Did it reach a full serving? About how much of one?' Then write the equation. Do one story a day for a week, then ask again.",
+      "standards": ["6.NS.A.1", "MP1"],
+      "milestone": "All checks right on one day, each with an equation and an answer in a sentence."
+    },
+    {
+      "id": "g6-m03-l05-c2",
+      "prompt": "Say: 'A rectangle has an area of 2 1/4 square feet and a width of 3/4 foot. How long is it? Check your answer by finding the area.'",
+      "lookFor": "3 feet. (2 1/4) ÷ (3/4) = (9/4) × (4/3) = 36/12 = 3. Check: 3 × (3/4) = 9/4 = 2 1/4 square feet.",
+      "ifNotYet": "Start with whole numbers: 'A rectangle has an area of 12 square feet and a width of 3 feet. How long?' Then write length × 3/4 = 2 1/4 and ask what is missing. Do one rectangle a day for a week, then ask again.",
+      "standards": ["6.NS.A.1", "MP1"],
+      "milestone": "All checks right on one day, each with an equation and an answer in a sentence."
+    },
+    {
+      "id": "g6-m03-l05-c3",
+      "prompt": "Write (3/4) ÷ (1/6). Say: 'Write a story problem that this division answers. Then solve it, and explain to me why your story is a division and not a multiplication.'",
+      "lookFor": "4 1/2. A story such as 'How many 1/6-cup scoops are in 3/4 cup?' (4 1/2 scoops) or '3/4 mile is 1/6 of a race. How long is the race?' (4 1/2 miles). Your child explains that the story asks how many groups fit, or for the whole from a part.",
+      "ifNotYet": "Give a story frame: 'How many ___ of 1/6 ___ are in 3/4 ___?' and let your child fill in a food or a length. Write one story a day for a week, then ask again.",
+      "standards": ["6.NS.A.1", "MP3"],
+      "milestone": "All checks right on one day, each with an equation and an answer in a sentence."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m03-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Story problems with fraction division",
+        "instructions_parent": "Your child follows the five steps in the box for each story, using the work space, and writes the answer as a sentence with a unit on the line. In problem 8, they decide first whether to divide or multiply.",
+        "items": [
+          {"type": "info", "visual": {"kind": "card", "title": "The five steps", "text": "1. Read: what is the whole, what is the group?  ·  2. Picture it.  ·  3. Estimate.\n4. Write the equation and solve.  ·  5. Check, and answer in a sentence."}},
+          {"type": "problem", "text": "Hamid has 5 cups of popcorn and fills paper cones that hold 5/8 cup each. How many cones?", "answer": "lines", "lines": 1, "work": 1.0},
+          {"type": "problem", "text": "Wanjiru has 3 3/4 yards of ribbon. Each bow uses 5/8 yard. How many bows?", "answer": "lines", "lines": 1, "work": 1.0},
+          {"type": "problem", "text": "How many 3/4-cup servings are in 1/2 cup of oatmeal?", "answer": "lines", "lines": 1, "work": 1.0},
+          {"type": "problem", "text": "A rug has an area of 2/3 square yard and is 4/5 yard wide. How long is it?", "answer": "lines", "lines": 1, "work": 1.0},
+          {"type": "problem", "text": "A 3/4-liter bottle of water fills 5/6 of a vase. How much does the whole vase hold?", "answer": "lines", "lines": 1, "work": 1.0},
+          {"type": "problem", "text": "A board is 7 1/2 feet long. How many pieces 5/8 foot long can you cut from it?", "answer": "lines", "lines": 1, "work": 1.0},
+          {"type": "problem", "text": "Gulnara has 2 1/2 cups of flour. A batch needs 3/4 cup. How many full batches can Gulnara make, and how much flour is left?", "answer": "lines", "lines": 1, "work": 1.0},
+          {"type": "problem", "text": "Divide or multiply? A pancake recipe needs 3/4 cup of milk, and you make 1/3 of the recipe. How much milk?", "answer": "lines", "lines": 1, "work": 1.0},
+          {"type": "problem", "text": "Mónica hikes 4 1/2 miles in 1 1/2 hours. How far does Mónica hike in 1 hour?", "answer": "lines", "lines": 1, "work": 1.0},
+          {"type": "problem", "text": "Write a story for (3/4) ÷ (1/6) and solve it.", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 10,
+    "screens": [
+      {"type": "show", "say": "Read, picture, estimate, solve, check. How many 3/4-cup servings are in 2/3 cup of yogurt? (2/3) ÷ (3/4) = 8/9, so there is 8/9 of a serving.", "show": [{"text": "(2/3) ÷ (3/4) = 8/9"}, {"text": "8/9 of a serving"}]},
+      {
+        "type": "sort",
+        "say": "Does each story divide or multiply? Sort them.",
+        "bins": [{"text": "Divide"}, {"text": "Multiply"}],
+        "items": [
+          {"text": "How many 3/4-cup scoops are in 6 cups?", "bin": 0},
+          {"text": "What is 3/4 of 6 cups?", "bin": 1},
+          {"text": "2/3 of a jar holds 1/2 cup. How much does the whole jar hold?", "bin": 0},
+          {"text": "You eat 1/2 of a 2/3-cup bowl. How much do you eat?", "bin": 1},
+          {"text": "A rectangle has an area of 1/2 square meter and a length of 3/4 meter. How wide is it?", "bin": 0}
+        ],
+        "hints": [
+          "Is the whole amount known, or are you looking for it? Are you asking how many groups fit?",
+          "A story that takes a fraction OF a known amount multiplies. A story that asks how many fit, or for the whole from a part, divides."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A garden bed has an area of 1/2 square meter. It is 3/4 meter long. How wide is it?",
+        "options": [{"text": "3/8 meter"}, {"text": "2/3 meter"}, {"text": "1 1/2 meters"}],
+        "answer": 1,
+        "hints": [
+          "Length times width is area. Which number is missing in (3/4) × ? = 1/2?",
+          "Divide the area by the length: (1/2) ÷ (3/4)."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Lin has 5 1/4 yards of ribbon. Each bow uses 3/4 yard. How many bows can Lin make?",
+        "options": [{"text": "7"}, {"text": "3 15/16"}, {"text": "4"}],
+        "answer": 0,
+        "hints": [
+          "Write 5 1/4 in fourths. How many fourths is it?",
+          "Each bow takes 3 fourths. How many groups of 3 fourths fit?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You have 2 cups of flour. A batch of muffins needs 3/4 cup. How many full batches can you make?",
+        "options": [{"text": "2 2/3"}, {"text": "3"}, {"text": "2"}],
+        "answer": 2,
+        "hints": [
+          "First find 2 ÷ (3/4) as a mixed number.",
+          "The question asks for full batches. Can part of a batch count as a full one?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A 2/3-liter bottle of water fills 4/5 of a vase. How much water does the whole vase hold?",
+        "options": [{"text": "5/6 liter"}, {"text": "8/15 liter"}, {"text": "1 1/5 liters"}],
+        "answer": 0,
+        "hints": [
+          "Should the whole vase hold more or less than 2/3 liter?",
+          "4 fifths of the vase hold 2/3 liter. Find 1 fifth, then 5 fifths, or find (2/3) ÷ (4/5)."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sam says (7 1/2) ÷ (5/8) must be less than 7 1/2, because dividing makes numbers smaller. Is Sam right?",
+        "options": [{"text": "Yes. Dividing always makes a number smaller."}, {"text": "No. The answer is 4 11/16."}, {"text": "No. 5/8 is less than 1, so more than 7 1/2 pieces fit. The answer is 12."}],
+        "answer": 2,
+        "hints": [
+          "How many pieces of 5/8 fit in 1 whole: more or less than 1 piece?",
+          "Solve it: (15/2) × (8/5). Is the answer more or less than 7 1/2?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "How many 3/4-cup servings are in 6 cups? Put the steps in order.",
+        "items": [
+          {"text": "The whole is 6 cups, and each group is 3/4 cup."},
+          {"text": "Estimate: 3/4 is less than 1, so more than 6 servings."},
+          {"text": "Write it: 6 ÷ (3/4) = 6 × (4/3)."},
+          {"text": "Solve: 24/3 = 8 servings."},
+          {"text": "Check: 8 × (3/4) = 6 cups."}
+        ],
+        "hints": [
+          "What do you need to know before you can estimate or write anything?",
+          "You estimate before you solve, and you check after you have an answer."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You solved story problems that divide fractions, and made sure every answer made sense in its story.",
+        "offscreen": "Find a recipe at home. Choose an amount, such as 3/4 cup of milk, and ask: how many 1/4-cup or 1/3-cup scoops would that take?"
+      }
+    ]
+  }
+}

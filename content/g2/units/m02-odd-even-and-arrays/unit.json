@@ -1,0 +1,78 @@
+{
+  "id": "g2-m02",
+  "number": 2,
+  "title": "Odd, even and arrays",
+  "theme": "Tell odd from even by pairing and counting by 2s, write even numbers as doubles, and add the rows and columns of arrays.",
+  "lessons": ["g2-m02-l01", "g2-m02-l02", "g2-m02-l03", "g2-m02-l04", "g2-m02-l05", "g2-m02-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g2-m02-check-01",
+      "prompt": "Put out 15 counters. Say: 'Is this group odd or even? Show me with pairs.'",
+      "lookFor": "Odd. Your child makes 7 pairs and points to the 1 counter left over.",
+      "ifNotYet": "Revisit g2-m02-l01. Play Partner Line-Up for a week, a few minutes most days, then ask this item again on a new day.",
+      "standards": ["2.OA.C.3"],
+      "lessons": ["g2-m02-l01"]
+    },
+    {
+      "id": "g2-m02-check-02",
+      "prompt": "Build an array of 3 rows of 4 counters. Say: 'How many in all? Write a sum of equal addends.'",
+      "lookFor": "4 + 4 + 4 = 12, with one 4 for each row.",
+      "ifNotYet": "Revisit g2-m02-l04. Play Array Builder for a week, covering all but one row at a time, then ask again on a new day.",
+      "standards": ["2.OA.C.4"],
+      "lessons": ["g2-m02-l04"]
+    },
+    {
+      "id": "g2-m02-check-03",
+      "prompt": "Say: 'Count by 2s from 0 to 20.' Then: 'Is 18 odd or even? Is 11 odd or even? How do you know?'",
+      "lookFor": "0, 2, 4 up to 20 without slips. 18 is even because you say it; 11 is odd because you skip it.",
+      "ifNotYet": "Revisit g2-m02-l02. Color the even numbers on a 0 to 20 path while counting by 2s each day for a week, then ask again.",
+      "standards": ["2.OA.C.3"],
+      "lessons": ["g2-m02-l02"]
+    },
+    {
+      "id": "g2-m02-check-04",
+      "prompt": "Build an array of 2 rows of 5 counters. Say: 'Write a sum for the rows and a sum for the columns. What is the total?'",
+      "lookFor": "5 + 5 = 10 and 2 + 2 + 2 + 2 + 2 = 10. The total is 10 both ways.",
+      "ifNotYet": "Revisit g2-m02-l05. Play Turn the Tray for a week, then ask again on a new day.",
+      "standards": ["2.OA.C.4"],
+      "lessons": ["g2-m02-l05"]
+    },
+    {
+      "id": "g2-m02-check-05",
+      "prompt": "Write 14 = __ + __ and 20 = __ + __. Say: 'Fill in two equal addends for each.'",
+      "lookFor": "14 = 7 + 7 and 20 = 10 + 10.",
+      "ifNotYet": "Revisit g2-m02-l03. Share counters onto two plates and play Odd or Even Share for a week, then ask again.",
+      "standards": ["2.OA.C.3"],
+      "lessons": ["g2-m02-l03"]
+    },
+    {
+      "id": "g2-m02-check-06",
+      "prompt": "Say: 'A garden has 4 rows of tulips with 5 tulips in each row. How many tulips? Draw the array and write an equation.'",
+      "lookFor": "An array of 4 rows of 5 and 5 + 5 + 5 + 5 = 20 (or 4 + 4 + 4 + 4 + 4 = 20). Answer: 20 tulips.",
+      "ifNotYet": "Revisit g2-m02-l06. Tell one array story a day and have your child build it with counters before drawing, for a week.",
+      "standards": ["2.OA.C.4"],
+      "lessons": ["g2-m02-l06"]
+    },
+    {
+      "id": "g2-m02-check-m1",
+      "prompt": "Build an array of 2 rows of 4 counters. Say: 'Add the rows. Is the total odd or even? Write it as two equal addends.'",
+      "lookFor": "4 + 4 = 8. 8 is even, and 8 = 4 + 4. Does your child notice that an array with 2 rows always shows a double?",
+      "ifNotYet": "Revisit g2-m02-l03 and g2-m02-l04. Build 2-row arrays (2 rows of 3, 4 and 5) and write each as a double. Try the item again in a week.",
+      "standards": ["2.OA.C.3", "2.OA.C.4"],
+      "lessons": ["g2-m02-l03", "g2-m02-l04"]
+    },
+    {
+      "id": "g2-m02-check-m2",
+      "prompt": "Say: 'Sam plants 5 rows of carrots with 3 carrots in each row. How many carrots? Can Sam share them equally between two neighbors with none left over?'",
+      "lookFor": "3 + 3 + 3 + 3 + 3 = 15. No: 15 is odd, so each neighbor gets 7 and 1 is left over.",
+      "ifNotYet": "Revisit g2-m02-l06 and g2-m02-l01. Build the array, then pair up the counters to see the leftover. Try the item again in a week.",
+      "standards": ["2.OA.C.4", "2.OA.C.3"],
+      "lessons": ["g2-m02-l06", "g2-m02-l01"]
+    }
+  ]
+}

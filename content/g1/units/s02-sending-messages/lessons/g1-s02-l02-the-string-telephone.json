@@ -1,0 +1,117 @@
+{
+  "id": "g1-s02-l02",
+  "order": 2,
+  "title": "The string telephone",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["1-PS4-4", "1-PS4-1"],
+  "objective": "Your child builds a telephone from two cups and a string, tests it loose and tight, and feels the string shake. They explain that a voice makes the cup and the string vibrate, and that the shaking becomes sound again at the other end.",
+  "objectiveChild": "I can build a string telephone and tell how my voice gets to the other end.",
+  "durationMin": 22,
+  "sessions": 3,
+  "materials": [
+    "2 paper or thin plastic cups",
+    "Smooth, thin string that doesn't stretch",
+    "2 paper clips",
+    "A sharp pencil or pin for the grown-up",
+    "Tape",
+    "3 chairs",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "tight", "meaning": "Pulled straight, with no droop." },
+    { "word": "loose", "meaning": "Not pulled tight. A loose string droops." },
+    { "word": "thread", "meaning": "A very thin string." },
+    { "word": "vibration", "meaning": "A very fast shake, back and forth." }
+  ],
+  "prerequisites": ["g1-s02-l01", "g1-s01-l02"],
+  "checks": [
+    {
+      "id": "g1-s02-l02-c1",
+      "prompt": "Hand your child the string telephone in a heap. Say: 'Set this up so that I can hear you whisper. Tell me what you're doing and why.'",
+      "lookFor": "Pulls the string straight, keeps it from touching anything, whispers into the cup, and says it must be tight.",
+      "ifNotYet": "Make a checklist with three pictures: straight, touching nothing, cup on ear. Use it together once a day.",
+      "standards": ["1-PS4-4"],
+      "milestone": "Builds and uses a sound device, and says how the sound travels."
+    },
+    {
+      "id": "g1-s02-l02-c2",
+      "prompt": "Say: 'I hum into this cup. What shakes first? What shakes next? How does it get to your ear?'",
+      "lookFor": "The cup shakes, then the string, then the other cup, and then the ear hears it.",
+      "ifNotYet": "Hum while your child touches the first cup, then the string, then the second cup. Say each one together, then ask again.",
+      "standards": ["1-PS4-1"],
+      "milestone": "Builds and uses a sound device, and says how the sound travels."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-s02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The string telephone",
+        "instructions_parent": "Put the telephone away first and read each question aloud. For 3, your child writes 1 to 4 in the boxes. In 5, ask what makes one work and the other not.",
+        "items": [
+          { "type": "problem", "text": "You talk into the cup. What does your voice make the cup do?", "answer": "lines", "lines": 1 },
+          { "type": "choice", "text": "Should the string be loose or tight?", "choices": ["loose", "tight"] },
+          { "type": "problem", "text": "What happens first? Write 1, 2, 3 and 4 in the boxes.", "answer": "none", "visual": { "kind": "table", "rows": [["What happens", "Number"], ["The string shakes.", ""], ["You talk.", ""], ["Your friend hears.", ""], ["Your friend's cup shakes.", ""]] } },
+          { "type": "problem", "text": "Ada talks to Max on the string telephone. Finn pinches the string. What will Max hear? Why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a string telephone that will work and one that will not.", "answer": "space", "space": 1.6 },
+          { "type": "problem", "text": "A spider's eyes are not much use in the web. How does she know that a bug is there?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Tess wants to talk to her friend around a corner. The string bends and rubs on the wall. Will it work well? What could they do?", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Two cups and a string can carry your voice. How does it work?", "show": [{ "picture": "cup" }, { "picture": "ear" }] },
+      {
+        "type": "choose",
+        "say": "Which string telephone works best?",
+        "options": [{ "text": "one with a droopy string" }, { "text": "one with a tight string" }, { "text": "one with a cut string" }],
+        "answer": 1,
+        "hints": ["When you tug a droopy rope, does the far end move?", "The shaking has to get all the way along."]
+      },
+      {
+        "type": "order",
+        "say": "You talk into a cup phone. Put your voice's trip in order.",
+        "items": [{ "text": "My cup shakes." }, { "text": "The string shakes." }, { "text": "The other cup shakes." }, { "text": "My friend hears me." }],
+        "hints": ["Which part is closest to your mouth?", "The string is between the two cups."]
+      },
+      {
+        "type": "choose",
+        "say": "What goes along the string?",
+        "options": [{ "text": "shaking" }, { "text": "tiny words" }, { "text": "light" }],
+        "answer": 0,
+        "hints": ["What would you feel if you touched the string?", "It feels like a tickle."]
+      },
+      {
+        "type": "choose",
+        "say": "Someone pinches the string while you talk. What happens?",
+        "options": [{ "text": "Your voice gets louder." }, { "text": "The string gets longer." }, { "text": "Your friend can't hear you." }],
+        "answer": 2,
+        "hints": ["What does a pinch do to a shaking string?", "If the shaking stops, does the sound get there?"]
+      },
+      {
+        "type": "choose",
+        "say": "A spider sits in her web and does not look. How does she know that a fly is there?",
+        "options": [{ "text": "The fly calls her name." }, { "text": "She feels the threads shake." }, { "text": "She smells smoke." }],
+        "answer": 1,
+        "hints": ["Her legs rest on the threads. What does the fly do to them?", "It is like your finger on the string of a cup phone."]
+      },
+      {
+        "type": "sort",
+        "say": "Will it help the cup phone work, or stop it?",
+        "bins": [{ "text": "Helps" }, { "text": "Stops it" }],
+        "items": [
+          { "text": "pull the string straight", "bin": 0 },
+          { "text": "let it rub on a wall", "bin": 1 },
+          { "text": "talk into the cup", "bin": 0 },
+          { "text": "hold the string in your fist", "bin": 1 }
+        ],
+        "hints": ["Can the string still shake?", "Anything that touches the string soaks up the shaking."]
+      },
+      { "type": "done", "say": "You know how a cup phone works!", "offscreen": "Put your ear on a table. Ask someone to scratch the far end. What do you hear?" }
+    ]
+  }
+}

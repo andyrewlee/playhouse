@@ -1,0 +1,160 @@
+{
+  "id": "g4-m08-l06",
+  "order": 6,
+  "title": "Fraction story problems",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NF.B.3.d", "MP4"],
+  "objective": "Your child solves story problems that add and subtract fractions and mixed numbers of the same whole with like denominators. They decide whether the story joins, separates, compares or has a missing part, draw a strip diagram or a number line, write an equation with a box for the unknown, and answer in a sentence with units.",
+  "objectiveChild": "I can solve story problems that add and subtract fractions by drawing a picture and writing an equation.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "4 paper strips of the same length",
+    "Tape",
+    "A small toy or a coin",
+    "Colored pencils",
+    "Index cards",
+    "A 1/4 cup measure",
+    "A 1 cup measure",
+    "Dry rice",
+    "3 bowls",
+    "A ruler",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "strip diagram", "meaning": "A long rectangle drawn to show the parts and the whole in a story, also called a tape diagram."},
+    {"word": "unknown", "meaning": "The number the story asks you to find. In an equation it can be a box, such as 2/8 + ? = 7/8."},
+    {"word": "compare", "meaning": "Find how much more or how much less one amount is than another, by subtracting."},
+    {"word": "units", "meaning": "What the numbers measure, such as miles, cups or hours. A good answer says the units."}
+  ],
+  "prerequisites": ["g4-m08-l05", "g4-m08-l01"],
+  "checks": [
+    {
+      "id": "g4-m08-l06-c1",
+      "prompt": "Say: 'Maya walked 1 3/8 miles in the morning and 2 6/8 miles in the afternoon. How far did she walk in all? Draw it, write an equation and answer in a sentence.'",
+      "lookFor": "A strip or number line with two parts, 1 3/8 + 2 6/8 = 4 1/8, and 'Maya walked 4 1/8 miles.'",
+      "ifNotYet": "Ask 'Is this story joining or separating? What are the two parts?' Draw a strip with two parts together and label them. Solve one story a day for a week, then ask again.",
+      "standards": ["4.NF.B.3.d"],
+      "milestone": "All checks right on one day, each with a drawing, an equation and a sentence."
+    },
+    {
+      "id": "g4-m08-l06-c2",
+      "prompt": "Say: 'A bag holds 9/10 of a kilogram of rice. After dinner is cooked, 3/10 of a kilogram is left. How much rice was used? Write an equation with a box for the unknown.'",
+      "lookFor": "9/10 - ? = 3/10 or 3/10 + ? = 9/10, so 6/10 of a kilogram was used.",
+      "ifNotYet": "Draw a strip in tenths with 9 shaded. Ask 'Which part is left? Which part was used?' Ask again on a new day with a missing part story in sixths.",
+      "standards": ["4.NF.B.3.d"],
+      "milestone": "All checks right on one day, each with a drawing, an equation and a sentence."
+    },
+    {
+      "id": "g4-m08-l06-c3",
+      "prompt": "Say: 'Leo's plant is 3 1/4 inches tall. Ava's plant is 5 inches tall. How much taller is Ava's plant?'",
+      "lookFor": "5 - 3 1/4 = 1 3/4, or 3 1/4 + ? = 5, so Ava's plant is 1 3/4 inches taller. Your child sees that a comparing story subtracts.",
+      "ifNotYet": "Draw two bars, one for each plant, lined up on the left. Ask 'Which part of Ava's bar sticks out past Leo's?' Ask again on a new day.",
+      "standards": ["4.NF.B.3.d"],
+      "milestone": "All checks right on one day, each with a drawing, an equation and a sentence."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m08-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Fraction story problems",
+        "instructions_parent": "Read each story aloud. In the work space your child draws a strip or a number line and writes an equation with a box for the unknown, then answers in a sentence on the line.",
+        "items": [
+          {"type": "problem", "text": "Joon used 2/5 of a bag of soil in the morning and 1/5 of the same bag in the afternoon. How much of the bag did he use?", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "A lasagna was cut into 12 equal pieces. 11/12 of it is left after dinner. The family eats 4/12 more for lunch the next day. How much of the lasagna is left?", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "Nora has 1/4 of a puzzle left to finish. What fraction of the puzzle has she finished?", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "A bottle had 6/8 of a liter of water. After soccer practice, 1/8 of a liter is left. How much water did Emeka drink?", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "Kai rode his bike 2 3/10 miles to the library and 2 3/10 miles back home. How far did he ride in all?", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "A board is 6 1/4 feet long. Dad cuts off 2 3/4 feet. How long is the piece that is left?", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "Ivy's cat weighs 9 5/8 pounds. Her dog weighs 15 pounds. How much more does the dog weigh than the cat?", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "Lior practiced piano for 3/4 of an hour on Monday, 2/4 of an hour on Tuesday and 3/4 of an hour on Wednesday. How long did he practice in all?", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "A recipe needs 2 2/3 cups of flour. Zoe has already added 1 1/3 cups. How much more flour does she need to add?", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "Write your own story problem for 3 1/6 - 1 5/6, then solve it.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "In a story problem, first decide: does it join, separate or compare? Then draw it and write an equation. Ana ran 2/6 of a mile, then 3/6 more. 2/6 + 3/6 = 5/6. She ran 5/6 of a mile.", "show": [{"text": "2/6 + 3/6 = 5/6"}]},
+      {
+        "type": "choose",
+        "say": "Sam ate 3/8 of a pizza. Kim ate 2/8 of the same pizza. Which equation shows how much they ate in all?",
+        "options": [{"text": "3/8 + 2/8 = ?"}, {"text": "3/8 - 2/8 = ?"}, {"text": "3/8 + ? = 2/8"}],
+        "answer": 0,
+        "hints": [
+          "Does this story join parts or take a part away?",
+          "In all means put the two parts together."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A ribbon is 9/10 of a meter long. Lila cuts off 4/10 of a meter. How much ribbon is left?",
+        "options": [{"text": "13/10 of a meter"}, {"text": "5/10 of a meter"}, {"text": "5/0 of a meter"}],
+        "answer": 1,
+        "hints": [
+          "Does this story join or separate?",
+          "Start with 9 tenths and take 4 tenths away. The pieces stay tenths."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ben's bucket holds 2 1/4 gallons of water. He adds 1 3/4 gallons. How much water is in the bucket now?",
+        "options": [{"text": "3 4/8 gallons"}, {"text": "3 gallons"}, {"text": "4 gallons"}],
+        "answer": 2,
+        "hints": [
+          "Add the wholes, then add the fourths.",
+          "1/4 + 3/4 makes a whole. Add that whole to the other wholes."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Rae has read 3/5 of her book. What fraction of the book does she still have to read?",
+        "options": [{"text": "2/5"}, {"text": "3/5"}, {"text": "8/5"}],
+        "answer": 0,
+        "hints": [
+          "The whole book is 5/5. What part is not read yet?",
+          "5 fifths take away 3 fifths. How many fifths are left?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Leo's plant is 3 1/4 inches tall. Ava's plant is 5 inches tall. How much taller is Ava's plant?",
+        "options": [{"text": "2 1/4 inches"}, {"text": "1 3/4 inches"}, {"text": "8 1/4 inches"}],
+        "answer": 1,
+        "hints": [
+          "How much taller means compare. Do you add or subtract?",
+          "Write 5 as 4 4/4, then take away 3 1/4."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tom walked 1 2/3 miles before lunch. He walked 4 miles in all that day. Which equation fits the story?",
+        "options": [{"text": "1 2/3 + 4 = ?"}, {"text": "1 2/3 + ? = 4"}, {"text": "4 + ? = 1 2/3"}],
+        "answer": 1,
+        "hints": [
+          "Which number is the whole day? Which is one part?",
+          "One part plus the missing part makes the whole day."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mia drank 1/3 of a carton of milk. Her brother drank 1/3 of a different, bigger carton. Can you add 1/3 + 1/3 to find how much of one carton they drank?",
+        "options": [{"text": "Yes, it is 2/3 of a carton"}, {"text": "No, the cartons are different wholes"}],
+        "answer": 1,
+        "hints": [
+          "Are both fractions parts of the same whole?",
+          "A third of a big carton is more milk than a third of a small one."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You solved fraction stories with drawings and equations.",
+        "offscreen": "Make up a fraction story about your day for a grown-up to solve. Check their drawing and equation."
+      }
+    ]
+  }
+}

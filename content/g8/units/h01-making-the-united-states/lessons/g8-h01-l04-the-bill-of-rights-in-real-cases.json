@@ -1,0 +1,117 @@
+{
+  "id": "g8-h01-l04",
+  "order": 4,
+  "title": "The Bill of Rights in real cases",
+  "strand": "history",
+  "domain": "Civics",
+  "standards": ["D2.Civ.12.6-8", "D2.Civ.10.6-8"],
+  "objective": "Your child judges three real cases about students and compares their rulings with the Supreme Court's. They weigh rights against other needs, test whether a rule fits the problem it was made for, and explain why Clarence Gideon got a second trial.",
+  "objectiveChild": "I can judge a case by weighing both sides, and say whether a rule really fixes its problem.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "Three sheets of paper for the case files",
+    "10 slips of paper",
+    "10 coins",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "amendment", "meaning": "A change or addition to the Constitution." },
+    { "word": "Bill of Rights", "meaning": "The first ten amendments, which protect people's rights against the government." },
+    { "word": "precedent", "meaning": "An earlier decision that courts use as a guide." },
+    { "word": "counsel", "meaning": "A lawyer who advises and speaks for someone in court." },
+    { "word": "public defender", "meaning": "A lawyer paid by the public to defend people who can't afford one." }
+  ],
+  "prerequisites": ["g8-h01-l03"],
+  "checks": [
+    {
+      "id": "g8-h01-l04-c1",
+      "prompt": "Say: 'A library bans everyone under 16 because a few teenagers were loud. What problem is it trying to fix? Is it a good rule? What would you do?'",
+      "lookFor": "Names the problem as noise, sees that the ban punishes people who did nothing, and offers a rule that fits better, such as asking loud people of any age to leave.",
+      "ifNotYet": "Take one real rule a day and fill in the four boxes: the problem, what might happen, who gains and loses, a smaller rule.",
+      "standards": ["D2.Civ.12.6-8"],
+      "milestone": "Judges rules and cases by their purpose, their effects and the rights involved."
+    },
+    {
+      "id": "g8-h01-l04-c2",
+      "prompt": "Say: 'A school wants to search every backpack every morning. What would a parent, a student and the principal each care about? What principle should help them decide?'",
+      "lookFor": "Gives a fair interest for each, such as safety, privacy or time, and names a principle, such as a search needing a reason, equal treatment or the common good.",
+      "ifNotYet": "Pick a family disagreement. Write what each person wants, then one principle you all accept, and see if it helps.",
+      "standards": ["D2.Civ.10.6-8"],
+      "milestone": "Judges rules and cases by their purpose, their effects and the rights involved."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-h01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The Bill of Rights in real cases",
+        "instructions_parent": "Case files away. In 6, 7 and 8 the reason matters more than the ruling, as long as your child deals fairly with the other side.",
+        "items": [
+          { "type": "problem", "text": "What is the Bill of Rights, and when was it added to the Constitution?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "The First Amendment stops the government from limiting speech. Name someone it does not stop.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "What did the Court say a school must show before it stops a student's quiet protest?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Police need stronger proof than a school does before searching. Why might a court treat a school differently?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why did the Supreme Court give Clarence Gideon a new trial? Did it say he was innocent?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a balance scale for the Des Moines armband case. Put two reasons on each side.", "answer": "space", "space": 1.6 },
+          { "type": "problem", "text": "A town bans all skateboarding on every street because two people were knocked down outside the library. What problem is it trying to solve? Is the rule a good way to solve it? Suggest a better one.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A public school lets students wear shirts that support its sports teams but bans all shirts about politics. A student is sent home for a shirt about protecting a local river. Nobody was disturbed. How would you rule? Give a reason, and one good point for the other side.", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Rights sound simple until two people need different things. You be the judge.", "show": [{ "text": "a right" }, { "text": "a reason to limit it" }] },
+      {
+        "type": "sort",
+        "say": "Does the First Amendment stop this person or group from limiting speech?",
+        "bins": [{ "text": "Yes, it's government" }, { "text": "No, it's private" }],
+        "items": [
+          { "text": "a city council", "bin": 0 },
+          { "text": "a game website", "bin": 1 },
+          { "text": "a public school", "bin": 0 },
+          { "text": "a parent", "bin": 1 }
+        ],
+        "hints": ["Who is paid for by taxes and run by the public?", "The Bill of Rights holds back the government, not families or companies."]
+      },
+      {
+        "type": "choose",
+        "say": "Students wear armbands as a quiet protest. Class goes on as usual. Can a public school suspend them?",
+        "options": [{ "text": "Yes, if the principal dislikes the message" }, { "text": "Yes, if anyone is offended" }, { "text": "No, not without real disruption" }],
+        "answer": 2,
+        "hints": ["Did anything stop the class from learning?", "In 1969 the Court said that fear of trouble isn't enough."]
+      },
+      {
+        "type": "choose",
+        "say": "A vice principal has good reason to think a student has cigarettes in her bag. May the school search it?",
+        "options": [{ "text": "Yes, with reasonable grounds" }, { "text": "No, never" }, { "text": "Yes, any bag at any time for no reason" }],
+        "answer": 0,
+        "hints": ["Does the Fourth Amendment ban all searches, or only some?", "It bans unreasonable searches. A school needs a real reason."]
+      },
+      {
+        "type": "choose",
+        "say": "Why did Clarence Gideon get a second trial?",
+        "options": [{ "text": "New evidence proved he was innocent" }, { "text": "He had no lawyer the first time" }, { "text": "The judge had been rude" }],
+        "answer": 1,
+        "hints": ["What did he ask the judge for?", "The Court said a trial isn't fair if a poor person must face it with no lawyer."]
+      },
+      {
+        "type": "choose",
+        "say": "People keep leaving trash at one picnic table. Which rule fits the problem best?",
+        "options": [{ "text": "Close the whole park" }, { "text": "Ban all food in the city" }, { "text": "Put a bin and a sign at that table" }],
+        "answer": 2,
+        "hints": ["How big is the problem? How big is each rule?", "A good rule fixes the problem and touches as little else as it can."]
+      },
+      {
+        "type": "choose",
+        "say": "What makes a judge's rule fair?",
+        "options": [{ "text": "It works the same for people you like and people you don't" }, { "text": "It lets your side win" }, { "text": "Everybody is happy with it" }],
+        "answer": 0,
+        "hints": ["Try it with a message you can't stand. Does it still hold?", "Someone always loses a case. Fair means the same test for everyone."]
+      },
+      { "type": "done", "say": "You ruled with reasons. That's what judges do.", "offscreen": "Find a posted rule in your town. What problem do you think came first?" }
+    ]
+  }
+}

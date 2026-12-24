@@ -1,0 +1,161 @@
+{
+  "id": "g3-m01-l01",
+  "order": 1,
+  "title": "Equal groups and the times sign",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.OA.A.1", "MP2"],
+  "objective": "Your child learns that multiplication counts equal groups: 5 × 7 means 5 groups with 7 in each group, and the product is the total. They read and write multiplication equations, say which number is the number of groups and which is the number in each group, and find the total by skip counting.",
+  "objectiveChild": "I can explain that 5 × 7 means 5 groups of 7 and find the total.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "4 pairs of socks",
+    "8 paper cups",
+    "About 60 dried beans",
+    "A bowl",
+    "10 index cards",
+    "A marker",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "equal groups", "meaning": "Groups that all have the same number of things in them."},
+    {"word": "multiply", "meaning": "Find the total of some equal groups."},
+    {"word": "factor", "meaning": "One of the numbers you multiply. In 5 × 7, the factors are 5 and 7."},
+    {"word": "product", "meaning": "The answer when you multiply. In 5 × 7 = 35, the product is 35."}
+  ],
+  "prerequisites": ["g2-m02-l06", "g2-m02-l04"],
+  "checks": [
+    {
+      "id": "g3-m01-l01-c1",
+      "prompt": "Give your child cups and beans. Say: 'Show me 4 × 6. How many beans are there in all? How do you know?'",
+      "lookFor": "4 cups with 6 beans in each, and 24, found by skip counting by 6s (6, 12, 18, 24). Your child says '4 groups of 6'.",
+      "ifNotYet": "Build it together, saying 'one group of 6' as each cup is filled. Do one cups-and-beans fact a day for a week, always saying 'groups of' out loud, then ask again.",
+      "standards": ["3.OA.A.1"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g3-m01-l01-c2",
+      "prompt": "Draw 3 circles with 5 dots in each. Say: 'Write a multiplication equation for my drawing. What does each number mean?'",
+      "lookFor": "3 × 5 = 15, with 'there are 3 groups' and '5 in each group'.",
+      "ifNotYet": "Point to one circle: 'How many in this group?' Then 'How many groups?' Write the two numbers first, then the × sign between them. Practice with two drawings a day for a week.",
+      "standards": ["3.OA.A.1"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g3-m01-l01-c3",
+      "prompt": "Say: 'What does 6 × 2 mean? Is it the same as 6 + 2?'",
+      "lookFor": "'6 groups of 2', which is 12, and 'No, 6 + 2 is only 8.'",
+      "ifNotYet": "Build 6 × 2 with cups and beans next to 6 + 2 with two piles. Count both. Ask 'Which one has 6 groups?' Repeat with 4 × 3 and 4 + 3, then ask again on a new day.",
+      "standards": ["3.OA.A.1"],
+      "milestone": "3 of 3 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Equal groups and the times sign",
+        "instructions_parent": "Read the problems aloud if your child wants help. They write each answer on the page and draw circles and dots in the space when it helps. Have cups and beans nearby for building a fact.",
+        "items": [
+          {"type": "problem", "text": "Draw 2 × 4. What is the product?", "answer": "space", "space": 1.3},
+          {"type": "problem", "text": "Amara packs 4 lunch bags with 5 grapes in each bag. Write a times equation for the grapes.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What does 3 × 6 mean? What is the total?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Kenji's bike shop has 5 tricycles. Each tricycle has 3 wheels. Write the equation.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Is 2 × 7 the same as 2 + 7? Find both.", "answer": "lines", "lines": 1},
+          {"type": "equation", "expression": "6 × 5 = ___", "text": "Find the product. Say what each number means."},
+          {"type": "problem", "text": "A drawing has 7 circles with 2 dots in each. Write the equation.", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Which is more juice boxes?", "choices": ["4 packs of 3", "3 packs of 5"]},
+          {"type": "problem", "text": "Write a times equation with a product of 12. Say what the groups could be.", "answer": "lines", "lines": 1},
+          {"type": "equation", "expression": "8 × 4 = ___", "text": "Kenji gives his dog 4 treats a day for 8 days. Skip count to find 8 × 4."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Multiplication counts equal groups. 3 × 4 means 3 groups with 4 in each group.", "show": [{"text": "3 × 4"}, {"text": "3 groups of 4"}]},
+      {
+        "type": "equation",
+        "say": "How many apples in 3 groups of 5?",
+        "a": 3,
+        "b": 5,
+        "op": "×",
+        "options": [8, 15, 35],
+        "answer": 15,
+        "picture": "apple",
+        "hints": [
+          "How many groups are there? How many apples are in each group?",
+          "Count by 5s, one count for each group."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What does 4 × 6 mean?",
+        "options": [{"text": "4 groups of 6"}, {"text": "4 + 6"}, {"text": "6 groups of 6"}],
+        "answer": 0,
+        "hints": [
+          "The first number tells how many groups. How many groups are in 4 × 6?",
+          "The second number tells how many are in each group. Which card has both numbers in the right places?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which list shows equal groups?",
+        "options": [{"text": "4, 3, 5"}, {"text": "4, 4, 4"}, {"text": "2, 4, 6"}],
+        "answer": 1,
+        "hints": [
+          "Equal groups all have the same number in them. Look at each list.",
+          "In which list is every number the same?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "There are 5 bags with 2 oranges in each bag. How many oranges are there?",
+        "a": 5,
+        "b": 2,
+        "op": "×",
+        "options": [7, 10, 12],
+        "answer": 10,
+        "picture": "orange",
+        "hints": [
+          "How many bags are there? Each bag is one group.",
+          "Count by 2s, one count for each bag."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "6 groups of 4. How many in all?",
+        "a": 6,
+        "b": 4,
+        "op": "×",
+        "options": [10, 24, 28],
+        "answer": 24,
+        "picture": "strawberry",
+        "hints": [
+          "Is this 6 + 4, or 6 groups of 4?",
+          "Count by 4s six times. Use your fingers to keep track of the groups."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 7 × 3? Think 7 groups of 3.",
+        "a": 7,
+        "b": 3,
+        "op": "×",
+        "options": [10, 21, 24],
+        "answer": 21,
+        "hints": [
+          "How many groups? How many in each group?",
+          "Count by 3s and hold up a finger for each group until you have 7 fingers up."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found the total of equal groups. That is what multiplying means.",
+        "offscreen": "Find equal groups at home, like socks in pairs or eggs in a carton, and say them as a times fact."
+      }
+    ]
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "id": "g3-s03-l04",
+  "order": 4,
+  "title": "When a place changes",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["3-LS4-4"],
+  "objective": "Your child puts a road through a paper forest, tests three plans to help the deer, and compares how many are hit, how many reach the river and what each plan costs. They judge how good a solution is, including who it leaves out.",
+  "objectiveChild": "I can judge how well a plan helps plants and animals when their home changes.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "A large sheet of paper",
+    "A strip of dark paper or tape",
+    "10 dried beans or small toys",
+    "A die",
+    "10 coins",
+    "10 slips of paper",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "habitat", "meaning": "The place where a living thing finds the water, food and shelter it needs." },
+    { "word": "solution", "meaning": "A way to fix a problem." },
+    { "word": "drought", "meaning": "A long time with much less rain than usual." },
+    { "word": "wildlife", "meaning": "Animals and plants that live on their own, without people looking after them." }
+  ],
+  "prerequisites": ["g3-s03-l02"],
+  "checks": [
+    {
+      "id": "g3-s03-l04-c1",
+      "prompt": "Show your child the table of plans. Say: 'Someone says the fence is best, because no deer was hit. What do you say?'",
+      "lookFor": "The fence stops deer from being hit but keeps them from the river. Points to the numbers, and names what a better plan does.",
+      "ifNotYet": "Run the fence plan again and follow one deer through a whole day. Then ask, 'What else should we count besides who was hit?'",
+      "standards": ["3-LS4-4"],
+      "milestone": "Judges how good a solution is when a habitat changes."
+    },
+    {
+      "id": "g3-s03-l04-c2",
+      "prompt": "Say: 'A beach is lit up at night, and baby sea turtles crawl toward the lights and not the sea. One plan is to turn off the lights in hatching season. Another is to carry every baby to the sea by hand. What is good and bad about each?'",
+      "lookFor": "A strength and a weakness for each, such as the first helps every turtle but people lose their lights, and the second needs many helpers and could miss some or harm them.",
+      "ifNotYet": "Use the four questions from Day 2 on one small plan a day, such as putting out water for birds in a dry summer.",
+      "standards": ["3-LS4-4"],
+      "milestone": "Judges how good a solution is when a habitat changes."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-s03-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "When a place changes",
+        "instructions_parent": "Put the map, the table and the reading away first. Your child works from memory; read a question aloud if that helps. In 5, 7 and 8 there is more than one right answer. Mark the reasons.",
+        "items": [
+          { "type": "problem", "text": "When a habitat changes, what are three things that can happen to the animals that live there?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A new road runs between a forest and a river. How could that hurt deer even if no deer is ever hit?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name one good thing and one bad thing about building only a fence.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why did scientists in Banff have to wait years before they could say whether the bridges worked for grizzly bears?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A town tried two plans to help turtles cross a road. Plan A: 20 turtles tried, 18 got across, cost $9,000. Plan B: 20 turtles tried, 10 got across, cost $500. Which plan would you choose? Give a reason, and one thing against your choice.", "answer": "lines", "lines": 3, "visual": { "kind": "table", "rows": [["Plan", "Tried", "Got across", "Cost"], ["A", "20", "18", "$9,000"], ["B", "20", "10", "$500"]] } },
+          { "type": "problem", "text": "Draw a place before and after a change. Show one living thing that does better after the change and one that does worse.", "answer": "space", "space": 2 },
+          { "type": "problem", "text": "A pond is drying up because of a long drought. Someone says, \"Let's move all the fish to the next lake.\" Name one question you should ask before you do it, and say why.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A wood is cut down for a parking lot, and 50 birds lose their nests. Come up with a plan to help the birds. Then say how you would find out whether it works.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "When a place changes, living things may stay, move or die. People can try to help. How good is the plan?", "show": [{ "text": "stay" }, { "text": "move" }, { "text": "die" }] },
+      {
+        "type": "choose",
+        "say": "A road cuts a forest off from the only river. What is the biggest problem for the deer?",
+        "options": [{ "text": "They can't safely reach water" }, { "text": "The road is ugly" }, { "text": "There are too many trees" }],
+        "answer": 0,
+        "hints": ["What do deer need every day?", "The river is on the other side now."]
+      },
+      {
+        "type": "choose",
+        "say": "A fence stops every deer from being hit. What does it also do?",
+        "options": [{ "text": "It gives them more food" }, { "text": "It makes the cars slower" }, { "text": "It keeps them from the other side" }],
+        "answer": 2,
+        "hints": ["Think about where the deer want to go.", "A wall that keeps you safe can also keep you out."]
+      },
+      {
+        "type": "sort",
+        "say": "A field is flooded and becomes a pond. Who does better, and who does worse?",
+        "bins": [{ "text": "Better" }, { "text": "Worse" }],
+        "items": [
+          { "text": "ducks", "bin": 0 },
+          { "text": "field mice", "bin": 1 },
+          { "text": "frogs", "bin": 0 },
+          { "text": "wheat", "bin": 1 }
+        ],
+        "hints": ["Who likes to live in water?", "Field mice need dry burrows, and wheat drowns in deep water."]
+      },
+      {
+        "type": "choose",
+        "say": "A new animal bridge was finished last month, and no bears have used it. What should people do?",
+        "options": [{ "text": "Take it down" }, { "text": "Keep watching for a few years" }, { "text": "Push the bears across" }],
+        "answer": 1,
+        "hints": ["Would you trust something strange right away?", "Some wary animals need years to get used to it."]
+      },
+      {
+        "type": "choose",
+        "say": "Plan A helps 9 of 10 frogs. Plan B helps 4 of 10 frogs. They cost the same. Which is better, by the evidence?",
+        "options": [{ "text": "Plan A" }, { "text": "Plan B" }, { "text": "There is no way to tell" }],
+        "answer": 0,
+        "hints": ["The cost is the same, so what is left to compare?", "Which plan helps more of the frogs?"]
+      },
+      {
+        "type": "choose",
+        "say": "What is the best way to find out if nest boxes help the birds?",
+        "options": [{ "text": "Ask if the boxes look nice" }, { "text": "Put up one box and guess" }, { "text": "Count the nests before and after" }],
+        "answer": 2,
+        "hints": ["What would be evidence that it worked?", "You need something to compare with."]
+      },
+      { "type": "done", "say": "You can judge a plan like a scientist!", "offscreen": "Find a place near you that has changed. Who lives there now, and who used to?" }
+    ]
+  }
+}

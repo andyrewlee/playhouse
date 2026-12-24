@@ -1,0 +1,171 @@
+{
+  "id": "g5-m10-l03",
+  "order": 3,
+  "title": "Maps on the coordinate plane",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.G.A.2", "MP4"],
+  "objective": "Your child uses the first quadrant of the coordinate plane as a map: the origin is a starting place, the x-axis points east, the y-axis points north and each unit stands for a block or a meter. They plot places, explain what each place's coordinates mean on the map, and solve problems about how far apart places are and how far a walk along the grid lines is.",
+  "objectiveChild": "I can plot places on a map grid, tell what their coordinates mean, and work out how far it is from one place to another.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Graph paper",
+    "Tape",
+    "Six small objects such as LEGO bricks or bottle caps",
+    "Sticky notes",
+    "A toy car or a coin for each player",
+    "Index cards",
+    "A die",
+    "A ruler",
+    "Colored pencils",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {
+      "word": "first quadrant",
+      "meaning": "The part of the coordinate plane where both coordinates are 0 or more: up and to the right of the origin."
+    },
+    {
+      "word": "scale",
+      "meaning": "What one unit on the map stands for in real life, such as 1 block or 1 meter."
+    },
+    {
+      "word": "context",
+      "meaning": "The real situation the numbers are about, like a town or a garden."
+    },
+    {"word": "route", "meaning": "The way you travel from one place to another."}
+  ],
+  "prerequisites": ["g5-m10-l02"],
+  "checks": [
+    {
+      "id": "g5-m10-l03-c1",
+      "prompt": "Show the town map from Day 1 (the town square at the origin, east along the x-axis, north along the y-axis, 1 block per unit). Say: 'The bakery is at (8, 4). What do those numbers tell you about where the bakery is?'",
+      "lookFor": "The bakery is 8 blocks east and 4 blocks north of the town square, with the directions and the unit said.",
+      "ifNotYet": "Walk the toy from the town square to the bakery, saying 'one block east' at each grid line, then 'one block north'. Explain one place on the map a day for a week, then ask again.",
+      "standards": ["5.G.A.2"],
+      "milestone": "All checks right on one day, with the meaning of the coordinates said in map words."
+    },
+    {
+      "id": "g5-m10-l03-c2",
+      "prompt": "Say: 'A post office is 2 blocks north of the pool at (5, 1). Plot it and write its coordinates. How many blocks is it from the library at (5, 6)?'",
+      "lookFor": "The post office is at (5, 3), because north changes only the y-coordinate. It is 3 blocks from the library, from 6 - 3 = 3.",
+      "ifNotYet": "Ask 'Which axis points north?' before moving, then move the toy and read the new coordinates. Add one new place to the map a day for a week, then ask again.",
+      "standards": ["5.G.A.2"],
+      "milestone": "All checks right on one day, with the meaning of the coordinates said in map words."
+    },
+    {
+      "id": "g5-m10-l03-c3",
+      "prompt": "Say: 'Walking only along the streets, how many blocks is it from the school at (2, 6) to the pool at (5, 1)? Show me your route.'",
+      "lookFor": "8 blocks: 3 blocks east (5 - 2) and 5 blocks south (6 - 1), in either order, with the route traced on the grid lines.",
+      "ifNotYet": "Trace the route with a finger and mark the corner where it turns. Find each part separately, then add. Plan one route a day for a week, then ask again.",
+      "standards": ["5.G.A.2"],
+      "milestone": "All checks right on one day, with the meaning of the coordinates said in map words."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m10-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Maps on the coordinate plane",
+        "instructions_parent": "This is the town map from Day 1: each unit is 1 block, east is along the x-axis and north is up the y-axis. Your child plots the garden for problem 6 on the map. Problem 9 is a backyard plan, not the town map.",
+        "items": [
+          {"type": "info", "title": "Town map", "visual": {"kind": "coordinate", "size": 10, "points": [{"x": 0, "y": 0, "label": "Town square"}, {"x": 2, "y": 6, "label": "School"}, {"x": 5, "y": 6, "label": "Library"}, {"x": 5, "y": 1, "label": "Pool"}, {"x": 8, "y": 4, "label": "Bakery"}, {"x": 8, "y": 9, "label": "Park"}]}},
+          {"type": "problem", "text": "What is at (5, 6)?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "What do the coordinates of the park, (8, 9), mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "How many blocks apart are the school and the library?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "How many blocks apart are the bakery and the park?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Mr. Okafor waits at a bus stop 4 blocks north of the town square. Write the bus stop's coordinates.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Lucía plants a community garden 2 blocks east of the school. Plot it and write its coordinates.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Walking along the streets, how many blocks is it from the town square to the bakery?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Walking along the streets, how many blocks is it from the pool to the park?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "On a backyard plan, each unit is 1 meter. Grandpa Wei builds a fence from (2, 3) to (9, 3). How long is the fence?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Nadia says the pool at (5, 1) is closer to the town square than the school at (2, 6), counting blocks along the streets. Is Nadia right?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "A coordinate plane can be a map. Put a starting place at the origin, let the x-axis point east and the y-axis point north. Then (6, 3) means 6 units east and 3 units north of the start.",
+        "show": [{"text": "origin: the start"}, {"text": "x-axis: east"}, {"text": "y-axis: north"}]
+      },
+      {
+        "type": "choose",
+        "say": "On a town map, the town square is at the origin, the x-axis points east, the y-axis points north and each unit is 1 block. The bakery is at (8, 4). What does that tell you?",
+        "options": [
+          {"text": "4 blocks east and 8 blocks north of the town square"},
+          {"text": "8 blocks east and 4 blocks north of the town square"},
+          {"text": "12 blocks from the town square in a straight line"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Which coordinate goes with the x-axis, and which way does the x-axis point on this map?",
+          "The first number tells the blocks east. The second number tells the blocks north."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "On the same map, the school is at (2, 6) and the library is at (5, 6). How many blocks apart are they?",
+        "options": [{"text": "3 blocks"}, {"text": "6 blocks"}, {"text": "7 blocks"}],
+        "answer": 0,
+        "hints": [
+          "Which coordinate is the same for both places? So which way do you walk between them?",
+          "How many blocks east is it from 2 to 5?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The library is at (5, 6) and the pool is at (5, 1). How do you walk from the library to the pool?",
+        "options": [
+          {"text": "5 blocks north"},
+          {"text": "1 block west"},
+          {"text": "5 blocks south"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which coordinate changes from the library to the pool? Does it get bigger or smaller?",
+          "A smaller y-coordinate means you move away from north. How far is it from 6 down to 1?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You walk from the school at (2, 6) east to the corner at (5, 6), then south to the pool at (5, 1). How many blocks do you walk in all?",
+        "options": [{"text": "7 blocks"}, {"text": "8 blocks"}, {"text": "15 blocks"}],
+        "answer": 1,
+        "hints": [
+          "The walk has two parts. How many blocks east is the first part, from 2 to 5?",
+          "How many blocks south is the second part, from 6 to 1? Put the two parts together."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A fire station is 3 blocks west of the bakery at (8, 4). Where should you plot it?",
+        "options": [{"text": "(11, 4)"}, {"text": "(5, 4)"}, {"text": "(8, 1)"}],
+        "answer": 1,
+        "hints": [
+          "Walking west moves you along which axis: toward the origin or away from it?",
+          "Walking west changes the x-coordinate. Does it get bigger or smaller, and by how much?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "On a garden plan, each unit is 1 meter. A row of beans starts at (1, 2) and ends at (1, 9). How long is the row?",
+        "options": [{"text": "7 meters"}, {"text": "9 meters"}, {"text": "10 meters"}],
+        "answer": 0,
+        "hints": [
+          "Which coordinate is the same at both ends? Which one changes?",
+          "How far is it from 2 up to 9?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You used the coordinate plane as a map and found how far apart places are.",
+        "offscreen": "Draw a map of a pretend town on graph paper with five places. Write each place's coordinates, then ask a grown-up to find the route from one to another."
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+# Unit check: Area, surface area and volume
+
+## How to run the check
+
+Do the check after lesson 6, on a day when your child is rested. It takes about 50 minutes, one-on-one, and works well split over two days (items 1 to 7, then items 8 to 14).
+
+- Call it a challenge: "Let's see every shape you can measure now."
+- Have on the table: grid paper with axes drawn from −8 to 8, plain paper, scissors, a ruler, an index card for square corners, about 30 blocks, colored pencils, paper and a pencil. Your child may sketch, cut, build or count for any item unless the item says otherwise.
+- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
+- Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the sketch, second method or reason the item asks for) or **Not yet**.
+- Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; how they find heights, label pieces and check their work tells you more than the answer alone.
+- Play the items in the order below. It mixes the lessons on purpose.
+- **Ready to move on:** 12 or more of 14 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use the "if not yet" idea in that item for about a week, then check just those items again on a new day.
+
+## The check
+
+1. **Parallelogram (6.G.A.1).** "A parallelogram has a base of 12 cm, a slanted side of 7 cm and a height of 5 cm. What is its area? Why not use the 7?" **Answer:** 60 square cm; the slanted side is not the height
+2. **Rectangle from coordinates (6.G.A.3).** "Plot (−2, 4), (6, 4), (6, −1) and (−2, −1). Find the side lengths, perimeter and area." **Answer:** 8 by 5 units; perimeter 26 units; area 40 square units
+3. **Net of a box (6.G.A.4).** "A box is 6 in by 4 in by 3 in. Sketch its net and find its surface area." **Answer:** 108 square in
+4. **Fraction cubes (6.G.A.2).** "A box is 2 in by 1 1/2 in by 1/2 in. How many half-inch cubes fill it? What is its volume?" **Answer:** 12 cubes, 1 1/2 cubic in
+5. **Triangle (6.G.A.1).** "A triangle has a base of 14 in and a height of 9 in. What is its area? Why take half?" **Answer:** 63 square in; two copies make a parallelogram
+6. **L-shaped room (6.G.A.1).** "A 12 ft by 10 ft room has a 4 ft by 5 ft corner missing. What is its area? Check a second way." **Answer:** 100 square ft
+7. **Missing corner (6.G.A.3).** "Three corners of a rectangle are (−3, −2), (−3, 4) and (5, 4). Find the fourth corner and the area." **Answer:** (5, −2); 48 square units
+8. **Square pyramid (6.G.A.4).** "A square pyramid has a base 8 cm on each side and triangle faces with a height of 5 cm. Find its surface area." **Answer:** 144 square cm
+9. **V = B × h (6.G.A.2).** "A fish tank is 2 1/2 ft by 1 ft by 1 1/2 ft. Use V = B × h. What is B?" **Answer:** B = 2 1/2 square ft; V = 3 3/4 cubic ft
+10. **Trapezoid (6.G.A.1).** "A trapezoid has parallel sides of 5 m and 11 m and a height of 6 m. Find its area two ways." **Answer:** 48 square m
+11. **Triangular prism (6.G.A.4).** "A triangular prism has right triangle ends with sides 6, 8 and 10 cm and is 12 cm long. Find its surface area." **Answer:** 336 square cm
+12. **Fraction cube (6.G.A.2).** "A cube has edges of 3/4 in. How many quarter-inch cubes fill it? What is its volume?" **Answer:** 27 cubes, 27/64 cubic in
+13. **Mixed: a triangle on the coordinate plane (6.G.A.3, 6.G.A.1, MP2).** "A triangle has corners at (−4, −2), (4, −2) and (1, 5). Find a base and a height from the coordinates, then the area." **Answer:** Base 8, height 7, area 28 square units
+14. **Mixed: filling and covering (6.G.A.4, 6.G.A.2, MP4).** "A box is 4 in by 2 1/2 in by 2 in. How much does it hold, and how much cardboard makes it?" **Answer:** 20 cubic in; 46 square in
+
+## Record sheet
+
+Date: ____________
+
+| Item | Lesson | Answer | Got it, Almost or Not yet | Notes |
+| --- | --- | --- | --- | --- |
+| 1 | g6-m11-l01 | 60 square cm | | |
+| 2 | g6-m11-l04 | 26 units around, 40 square units | | |
+| 3 | g6-m11-l05 | 108 square in | | |
+| 4 | g6-m11-l06 | 12 cubes, 1 1/2 cubic in | | |
+| 5 | g6-m11-l02 | 63 square in | | |
+| 6 | g6-m11-l03 | 100 square ft | | |
+| 7 | g6-m11-l04 | (5, −2), 48 square units | | |
+| 8 | g6-m11-l05 | 144 square cm | | |
+| 9 | g6-m11-l06 | 3 3/4 cubic ft | | |
+| 10 | g6-m11-l03 | 48 square m | | |
+| 11 | g6-m11-l05 | 336 square cm | | |
+| 12 | g6-m11-l06 | 27/64 cubic in | | |
+| 13 | g6-m11-l04, g6-m11-l02 | 28 square units | | |
+| 14 | g6-m11-l05, g6-m11-l06 | 20 cubic in, 46 square in | | |
+
+**Total Got it:** ______ of 14

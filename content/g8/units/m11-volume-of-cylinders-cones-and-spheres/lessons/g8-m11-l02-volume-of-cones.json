@@ -1,0 +1,140 @@
+{
+  "id": "g8-m11-l02",
+  "order": 2,
+  "title": "Volume of cones",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.G.C.9", "MP3"],
+  "objective": "Your child builds a paper cone and a paper cylinder with the same base and the same height, pours rice from one to the other, and finds that it takes 3 cones to fill the cylinder. From that they explain why the volume of a cone is V = 1/3 × πr²h, use it with a radius, a diameter or a slant height (with the Pythagorean theorem from earlier this year), and solve real problems with cups, funnels and piles of sand.",
+  "objectiveChild": "I can explain why a cone holds one third as much as a cylinder with the same base and height, and use that to find a cone's volume.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "2 sheets of thin cardboard or card stock",
+    "Scissors",
+    "Tape",
+    "A drinking glass or jar lid to trace a circle",
+    "About 2 cups of dry rice, lentils or sand",
+    "A tray or baking sheet to catch spills",
+    "A 1-cup measuring cup",
+    "A ruler",
+    "Index cards",
+    "Paper and a pencil",
+    "A calculator"
+  ],
+  "vocabulary": [
+    {"word": "cone", "meaning": "A solid with one circle base and a curved side that comes to a point, called the apex."},
+    {"word": "height of a cone", "meaning": "The straight distance from the apex down to the center of the base, at a right angle to the base."},
+    {"word": "slant height", "meaning": "The distance from the apex down the side of the cone to the edge of the base. It is longer than the height."},
+    {"word": "apex", "meaning": "The point at the top of a cone."},
+    {"word": "one third", "meaning": "One of three equal parts. A cone holds one third as much as the cylinder with the same base and height."}
+  ],
+  "prerequisites": ["g8-m11-l01"],
+  "checks": [
+    {
+      "id": "g8-m11-l02-c1",
+      "prompt": "Say: 'A paper cup shaped like a cone has a radius of 3 cm and a height of 8 cm. Find its volume. How many full cups can you pour from a 1-liter bottle of water?'",
+      "lookFor": "1/3 × 9π × 8 = 24π, about 75.36 cubic cm, which is about 75.36 mL. 1,000 ÷ 75.36 is about 13.3, so 13 full cups. Your child finds the base area first and takes one third.",
+      "ifNotYet": "Pour rice from the paper cone into the paper cylinder again, counting the cones aloud. Then write the cylinder's volume first and divide it by 3. Do one cone a day for a week, then ask again.",
+      "standards": ["8.G.C.9", "MP3"],
+      "milestone": "Both checks right on one day, with the one third explained, not just used."
+    },
+    {
+      "id": "g8-m11-l02-c2",
+      "prompt": "Say: 'A cone has a radius of 6 cm and a slant height of 10 cm. Find its height and its volume.'",
+      "lookFor": "The height, the radius and the slant height make a right triangle, so h × h + 36 = 100, h × h = 64 and h = 8 cm. V = 1/3 × 36π × 8 = 96π, about 301.44 cubic cm.",
+      "ifNotYet": "Draw the cone from the side as a triangle and shade the right triangle inside it: height up the middle, radius along the bottom, slant height on the outside. Label the slant height as the longest side. Do one slant height problem a day for a week, then ask again.",
+      "standards": ["8.G.C.9"],
+      "milestone": "Both checks right on one day, with the one third explained, not just used."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m11-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Volume of cones",
+        "instructions_parent": "Your child finds the base area, then the matching cylinder, then takes one third. Give exact answers with π and approximate answers with 3.14.",
+        "items": [
+          {"type": "problem", "text": "A cone has a radius of 3 cm and a height of 5 cm. Find its volume.", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "A cone has a radius of 6 in and a height of 10 in. Find its volume.", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "A cone has a diameter of 8 cm and a height of 9 cm. Find its volume.", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "A cone's base has an area of 30 square cm and its height is 7 cm. Find its volume.", "answer": "lines", "lines": 1, "work": 0.4},
+          {"type": "problem", "text": "A cylinder holds 270 cubic cm. How much does a cone with the same base and height hold?", "answer": "lines", "lines": 1, "work": 0.4},
+          {"type": "problem", "text": "The cone-shaped paper cups at Mei's water cooler have a radius of 4 cm and a height of 6 cm. How many full cups can Mei pour from a 2-liter bottle?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "A pile of gravel at a job site where Tomás's mom works is a cone with a diameter of 10 m and a height of 3 m. How much gravel is in the pile?", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "Rosa's party hat is a cone with a radius of 5 cm and a slant height of 13 cm. Find its height and how much space is inside it.", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "Which holds more: a cone with a radius of 6 and a height of 9, or a cylinder with a radius of 3 and a height of 12?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "Imani says a cone with a radius of 6 and a height of 4 has a volume of 16π. Find Imani's mistake and the right answer.", "answer": "lines", "lines": 2, "work": 0.4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "It takes 3 cones to fill a cylinder with the same base and the same height. So a cone's volume is one third of the cylinder's.", "show": [{"text": "cylinder: V = πr²h"}, {"text": "cone: V = 1/3 × πr²h"}]},
+      {
+        "type": "equation",
+        "say": "A cylinder holds 90 cubic centimeters. It takes 3 cones with the same base and height to fill it. How many cubic centimeters does each cone hold?",
+        "a": 90,
+        "b": 3,
+        "op": "÷",
+        "options": [30, 87, 270],
+        "answer": 30,
+        "hints": [
+          "The cylinder is shared equally among the cones. How many cones are there?",
+          "Divide the cylinder's volume by the number of cones."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A cone has a radius of 3 units and a height of 5 units. What is its exact volume?",
+        "options": [{"text": "45π cubic units"}, {"text": "15π cubic units"}, {"text": "5π cubic units"}],
+        "answer": 1,
+        "hints": [
+          "Find the volume of the cylinder with the same base and height first. Then what part of it is the cone?",
+          "The cylinder would be 45π. A cone is one third of that."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A cone has a diameter of 6 units and a height of 8 units. What is its exact volume?",
+        "options": [{"text": "96π cubic units"}, {"text": "72π cubic units"}, {"text": "24π cubic units"}],
+        "answer": 2,
+        "hints": [
+          "Did you use the radius? What is half of the diameter?",
+          "With a radius of 3, the cylinder would be 9π × 8 = 72π. Now take one third."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A cone has a radius of 6 units and a slant height of 10 units. What is its exact volume?",
+        "options": [{"text": "96π cubic units"}, {"text": "120π cubic units"}, {"text": "288π cubic units"}],
+        "answer": 0,
+        "hints": [
+          "The formula needs the height, not the slant height. The height, the radius and the slant height make a right triangle. Which side is longest?",
+          "The height times itself plus 36 makes 100, so the height is 8. Now use one third × 36π × 8."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these solids in order from the smallest volume to the largest.",
+        "items": [
+          {"text": "cone: radius 3, height 4"},
+          {"text": "cylinder: radius 2, height 4"},
+          {"text": "cone: radius 6, height 2"},
+          {"text": "cylinder: radius 3, height 4"}
+        ],
+        "hints": [
+          "Find each exact volume as a number times π. Remember the one third for the cones.",
+          "The two cylinders are 16π and 36π. The cones are 12π and 24π."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You explained why a cone holds one third of its matching cylinder, and found cone volumes from a radius, a diameter and a slant height.",
+        "offscreen": "Find something cone-shaped at home, such as a funnel, an ice cream cone or a party hat. Measure its radius and height and work out how much it holds."
+      }
+    ]
+  }
+}

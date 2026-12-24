@@ -1,0 +1,176 @@
+{
+  "id": "k2-u04-l02",
+  "order": 2,
+  "title": "Meet F and L",
+  "strand": "literacy",
+  "domain": "letters-sounds",
+  "standards": ["RF.K.1.d", "RF.K.3.a", "L.K.1.a", "RF.K.2.d"],
+  "skills": ["abc-letter-names-upper", "abc-letter-names-lower", "ph-consonant-sounds"],
+  "items": [
+    "abc-letter-names-upper.F",
+    "abc-letter-names-upper.L",
+    "abc-letter-names-lower.f",
+    "abc-letter-names-lower.l",
+    "ph-consonant-sounds.f",
+    "ph-consonant-sounds.l"
+  ],
+  "foundations": ["ELOF P-LIT 3", "CA PLF Reading 3.2", "CA PLF Reading 3.3"],
+  "objective": "I can name F and L, say their sounds, and find them.",
+  "objectiveChild": "I can name F and L, say their sounds, and find them.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "letter cards F f L l plus o d n c m s",
+    "picture cards for f and l",
+    "a tissue",
+    "small hand mirror",
+    "two paper lunch bags",
+    "a marker",
+    "a shallow tray with flour or salt (or paper and a crayon)",
+    "a real lemon and a fork if you have them",
+    "a cereal or cracker box for Day 2"
+  ],
+  "manipulatives": ["letter-cards", "picture-cards", "handwriting-paper"],
+  "vocabulary": [
+    "letter",
+    "name",
+    "sound",
+    "uppercase (big)",
+    "lowercase (little)",
+    "first sound",
+    "teeth on lip",
+    "tongue up",
+    "tall line",
+    "curve",
+    "line across"
+  ],
+  "review": ["k2-u04-l01", "k2-u03-l02", "k2-u02-l03", "k2-u01-l02"],
+  "checks": [
+    {
+      "id": "k2-u04-l02-check",
+      "prompt": "During the Day 2 hunt or any later game, point to F, f, L and l (mixed with t, i and o). \"What's this letter? What does it say?\" Then show two pictures: \"Which one starts with /f/: fish or log?\" and \"Which one starts with /l/: fork or leaf?\"",
+      "lookFor": "Names all four and says /f/ and /l/ (an \"uh\" is okay for now). Picks the right picture for each sound.",
+      "ifNotYet": "Almost: Names the letters but needs the key picture for the sound, or mixes l with 1 or I.\nNot yet: Names one or neither, even with a choice of two.",
+      "standards": ["RF.K.1.d", "RF.K.3.a"],
+      "ifEasy": "Odd one out: \"Fish, fan, lemon. Which one starts with a different sound?\"",
+      "milestone": "Names F, f, L and l and gives /f/ and /l/ on 2 different days, in 2 formats (the letter bags game and the Day 2 box hunt or app), and makes f and l freehand."
+    }
+  ],
+  "printablePdfs": ["printables/u04/k2-u04-l02.pdf"],
+  "printableSpec": {
+    "page_title": "F and L",
+    "instructions_for_parent": "Read each line aloud. Say the name and the sound together: F says /f/ (teeth on lip, blow, fffff), L says /l/ (tongue up, lllll). Name each picture before your child circles. Stop while it is still fun.",
+    "sections": [
+      {
+        "type": "picture_choice_row",
+        "prompt": "Circle the pictures that start with /f/, like fffish.",
+        "pictures": ["fish", "lion", "fan", "sun"],
+        "answer": ["fish", "fan"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Circle the pictures that start with /l/, like llleaf.",
+        "pictures": ["leaf", "fox", "ladder", "moon"],
+        "answer": ["leaf", "ladder"]
+      },
+      {
+        "type": "letter_find",
+        "prompt": "Find every little f. Circle it. Say /f/ each time.",
+        "target": "f",
+        "letters": "ftlfhfoftfdf"
+      },
+      {
+        "type": "letter_find",
+        "prompt": "Find every little l. Circle it. Say /l/ each time.",
+        "target": "l",
+        "letters": "lilflthlolnl"
+      },
+      {
+        "type": "picture_match",
+        "prompt": "Draw a line from each letter to a picture that starts with its sound.",
+        "left": ["letter:f", "letter:l", "letter:m"],
+        "right": ["fork", "lemon", "moon"]
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Draw a fish or a leaf. Next to it, make a big F or L all by yourself.",
+        "lines": 0
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "This is the letter F. F says the sound fff, like fish.",
+        "phoneme": "f",
+        "show": {"letter": "F f"}
+      },
+      {"type": "listen", "say": "Put your top teeth on your lip and blow. Say fff.", "phoneme": "f"},
+      {
+        "type": "choose",
+        "say": "Which one starts with fff?",
+        "phoneme": "f",
+        "hints": ["Teeth on your lip and blow. Which word starts like that?"],
+        "options": [{"picture": "fish"}, {"picture": "lion"}],
+        "answer": 0
+      },
+      {
+        "type": "show",
+        "say": "This is the letter L. L says the sound lll, like lemon.",
+        "phoneme": "l",
+        "show": {"letter": "L l"}
+      },
+      {"type": "listen", "say": "Put your tongue up behind your teeth. Say lll.", "phoneme": "l"},
+      {
+        "type": "choose",
+        "say": "Which one starts with lll?",
+        "phoneme": "l",
+        "hints": ["Sing la, la, la. Which word starts like la?"],
+        "options": [{"picture": "fork"}, {"picture": "lemon"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Tap the letter that says fff.",
+        "phoneme": "f",
+        "hints": ["Which letter looks like a fishing hook?"],
+        "options": [{"letter": "f"}, {"letter": "t"}, {"letter": "l"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Tap the letter that says lll.",
+        "phoneme": "l",
+        "hints": ["Which letter is just one tall line?"],
+        "options": [{"letter": "m"}, {"letter": "s"}, {"letter": "l"}],
+        "answer": 2
+      },
+      {
+        "type": "sort",
+        "say": "Feed the letters. Put each picture with its first sound.",
+        "bins": [{"letter": "f"}, {"letter": "l"}],
+        "items": [
+          {"picture": "fan", "bin": 0},
+          {"picture": "leaf", "bin": 1},
+          {"picture": "fox", "bin": 0},
+          {"picture": "log", "bin": 1}
+        ]
+      },
+      {
+        "type": "trace",
+        "say": "Make a little f. Curve over, slide down, cross it.",
+        "glyph": "f",
+        "case": "lower"
+      },
+      {
+        "type": "trace",
+        "say": "Make a big L. Down, then along the bottom.",
+        "glyph": "L",
+        "case": "upper"
+      },
+      {"type": "done", "say": "You know F and L! F says fff and L says lll."}
+    ]
+  }
+}

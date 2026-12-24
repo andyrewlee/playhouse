@@ -1,0 +1,134 @@
+{
+  "id": "g4-h01-l01",
+  "order": 1,
+  "title": "One country, many regions",
+  "strand": "history",
+  "domain": "Geography",
+  "standards": ["D2.Geo.3.3-5", "D2.Geo.6.3-5"],
+  "objective": "Your child spreads 100 beans over paper cut to the size of four regions and sees how unevenly people really live. They explain a crowded place and an empty one using the land and the people, and choose the right scale of map for a question.",
+  "objectiveChild": "I can explain why some places are crowded and some aren't, and pick the best map to find out.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "Plain paper and scissors",
+    "A playing card",
+    "100 dried beans or small coins",
+    "20 beans of a second kind",
+    "Maps of the country, your state and your town, or an online map",
+    "A die",
+    "A pencil"
+  ],
+  "vocabulary": [
+    { "word": "region", "meaning": "An area whose places have something in common." },
+    { "word": "scale", "meaning": "How much of the world a map squeezes onto the page." },
+    { "word": "population", "meaning": "How many people live in a place." },
+    { "word": "environment", "meaning": "The land, water, weather, plants and animals of a place." },
+    { "word": "culture", "meaning": "The ways of life a group of people share, such as language, food and beliefs." },
+    { "word": "census", "meaning": "A count of everyone who lives in a country." }
+  ],
+  "prerequisites": ["g3-h01-l04"],
+  "checks": [
+    {
+      "id": "g4-h01-l01-c1",
+      "prompt": "Say: 'One map shows the whole country. Another shows just our town. Give me a question each one can answer that the other can't.'",
+      "lookFor": "The country map answers a question about regions, distance or where cities are. The town map answers one about streets or buildings.",
+      "ifNotYet": "Zoom an online map in and out over your home. At each stop ask 'What can I see now that I couldn't before?' Then ask again tomorrow.",
+      "standards": ["D2.Geo.3.3-5"],
+      "milestone": "Chooses the right scale of map for a question."
+    },
+    {
+      "id": "g4-h01-l01-c2",
+      "prompt": "Point to a place on a map where cities are close together and one with few towns. Say: 'Why might more people live here than there? Give me a reason about the land and a reason about people.'",
+      "lookFor": "A land reason such as water, a harbor, soil or climate, and a people reason such as jobs, relatives, language or history.",
+      "ifNotYet": "Pick one town a day. Ask 'What brought the first people?' and then 'What made others follow them?' Keep the two answers apart.",
+      "standards": ["D2.Geo.6.3-5"],
+      "milestone": "Explains how the land and people's ways of life affect where people live."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-h01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "One country, many regions",
+        "instructions_parent": "Put the maps, the papers and the passage away first. In 5 and 8, look for a reason about the land and a reason about people. Any sensible prediction in 8 is fine if it has a because.",
+        "items": [
+          { "type": "problem", "text": "What is a region?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "The West has about half of the country's land. Does it have about half of the people? How do you know?", "answer": "lines", "lines": 2 },
+          { "type": "choice", "text": "You want to see which parts of the country have big cities close together. Which map would help most?", "choices": ["a map of your street", "a map of your town", "a map of the whole country"] },
+          { "type": "problem", "text": "What can a town map show that a map of the country can't? Give two examples.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name one thing about the land and one thing about people that can make a place crowded.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a made-up island with a river, a harbor and a desert. Put 10 dots where you think people would live, and write a reason beside two of the groups.", "answer": "space", "space": 2 },
+          { "type": "problem", "text": "Bea looks at a map of Alaska and says, \"Hardly anyone lives there, so there can't be anything important there.\" What would you tell her?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A town in a dry place has 300 people. A new pipe brings plenty of water, and a hospital opens. Predict what the town will be like in 20 years, and say why.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "The country can be divided into regions. Let's see what you remember about where people live.", "show": [{ "text": "Northeast" }, { "text": "Midwest" }, { "text": "South" }, { "text": "West" }] },
+      {
+        "type": "choose",
+        "say": "The West has about half of the country's land. How many of the country's people live there?",
+        "options": [{ "text": "about half" }, { "text": "fewer than a quarter" }, { "text": "almost all" }],
+        "answer": 1,
+        "hints": ["Does more land always mean more people?", "Think of Alaska: huge, with less than one bean out of 100."]
+      },
+      {
+        "type": "choose",
+        "say": "You want to know which towns are near the ocean. Which map helps most?",
+        "options": [{ "text": "a map of one street" }, { "text": "a map of one park" }, { "text": "a map of the state" }],
+        "answer": 2,
+        "hints": ["Which map would show both the coast and the towns?", "You need to see a large area, not small details."]
+      },
+      {
+        "type": "sort",
+        "say": "Why might a place grow? Is the reason about the land or about the people?",
+        "bins": [{ "text": "The land" }, { "text": "The people" }],
+        "items": [
+          { "text": "a deep harbor", "bin": 0 },
+          { "text": "relatives already there", "bin": 1 },
+          { "text": "rich soil", "bin": 0 },
+          { "text": "neighbors who speak your language", "bin": 1 }
+        ],
+        "hints": ["Would it be there if no people had ever come?", "Harbors and soil are part of the environment. Families and languages are part of culture."]
+      },
+      {
+        "type": "sort",
+        "say": "Which map would you use to find it?",
+        "bins": [{ "text": "Town map" }, { "text": "Country map" }],
+        "items": [
+          { "text": "the way to the library", "bin": 0 },
+          { "text": "which states touch Canada", "bin": 1 },
+          { "text": "the name of the next street", "bin": 0 },
+          { "text": "the longest rivers", "bin": 1 }
+        ],
+        "hints": ["Is it small and close, or big and far across?", "Streets disappear when you zoom out. Whole states disappear when you zoom in."]
+      },
+      {
+        "type": "choose",
+        "say": "A dry county has oil, big ranches and very few people. What best explains the few people?",
+        "options": [
+          { "text": "Drinking water is hard to get" },
+          { "text": "Nobody has heard of it" },
+          { "text": "Small counties are always empty" }
+        ],
+        "answer": 0,
+        "hints": ["What does every family need every single day?", "Oil wells can run without many people. Can people live without water?"]
+      },
+      {
+        "type": "choose",
+        "say": "One map has four regions and another has seven. What does that tell you?",
+        "options": [
+          { "text": "One of them must be wrong" },
+          { "text": "The land has changed shape" },
+          { "text": "People draw regions for different reasons" }
+        ],
+        "answer": 2,
+        "hints": ["Who decides where a region ends?", "A map of weather and a map of food would have different lines. Could both be useful?"]
+      },
+      { "type": "done", "say": "You can read where people live, and say why.", "offscreen": "Look at any map tonight. Find the most crowded place on it and the emptiest, and guess why." }
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "g4-s02-l02",
+  "order": 2,
+  "title": "Tall waves, long waves",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["4-PS4-1"],
+  "objective": "Your child draws waves with a moving strip of paper, changes their height and length one at a time, and measures and labels amplitude and wavelength.",
+  "objectiveChild": "I can make, measure and label a wave's amplitude and wavelength.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "Long strips of paper, about 10 cm wide (at least 6, and 10 more for the game)",
+    "A marker or soft pencil",
+    "A ruler with centimeters",
+    "A book",
+    "A rope or jump rope",
+    "Sticky tape and scissors"
+  ],
+  "vocabulary": [
+    { "word": "amplitude", "meaning": "How high a wave rises above its resting line." },
+    { "word": "wavelength", "meaning": "The distance from the top of one wave to the top of the next." },
+    { "word": "crest", "meaning": "The top of a wave." },
+    { "word": "trough", "meaning": "The bottom of a wave." },
+    { "word": "resting line", "meaning": "The level where everything would be if there were no wave." },
+    { "word": "tsunami", "meaning": "A very long, fast ocean wave, most often started by an earthquake under the sea." }
+  ],
+  "prerequisites": ["g4-s02-l01"],
+  "checks": [
+    {
+      "id": "g4-s02-l02-c1",
+      "prompt": "Say: 'Draw me a wave with a small amplitude and a long wavelength. Under it, draw one with a big amplitude and a short wavelength. Label both words on one of them.'",
+      "lookFor": "The first is low with crests far apart; the second is tall with crests close together. Amplitude runs from the resting line to a crest, and wavelength from crest to crest.",
+      "ifNotYet": "Fold a strip along its middle for the resting line. Make one wave with the paper strip machine, then change only its height. Ask which word changed. Do the length the next day.",
+      "standards": ["4-PS4-1"],
+      "milestone": "Models a wave and labels its amplitude and wavelength."
+    },
+    {
+      "id": "g4-s02-l02-c2",
+      "prompt": "Hand your child one end of a rope. Say: 'Make waves. Now make them taller, but keep them the same length. Which waves have more energy? How can I tell at my end?'",
+      "lookFor": "Moves the hand farther each way at the same beat. The taller waves have more energy, and pull harder at the other end.",
+      "ifNotYet": "Count a steady beat aloud while your child makes small swings, then wide swings, to the same count. Ask what your hand would feel each time.",
+      "standards": ["4-PS4-1"],
+      "milestone": "Models a wave and labels its amplitude and wavelength."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-s02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Tall waves, long waves",
+        "instructions_parent": "Give your child a ruler. In 3 and 6, check where each measurement starts and stops.",
+        "items": [
+          { "type": "problem", "text": "What is the amplitude of a wave?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "What is the wavelength of a wave?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Draw a wave with at least three crests. Draw the resting line, and label one amplitude and one wavelength.", "answer": "space", "space": 1.6 },
+          { "type": "problem", "text": "Look at the table. What is the same about the two waves? What is different? Which took more energy to make?", "answer": "lines", "lines": 3, "visual": { "kind": "table", "header": true, "rows": [["Wave", "Rises above the resting line", "Crest to crest"], ["A", "2 cm", "10 cm"], ["B", "5 cm", "10 cm"]] } },
+          { "type": "choice", "text": "Leo pulls the paper faster while Ana keeps the marker's beat and reach the same. What happens to the wave?", "choices": ["The wavelength gets longer", "The amplitude gets bigger", "Both get smaller"] },
+          { "type": "problem", "text": "Draw two waves that have the same wavelength but different amplitudes.", "answer": "space", "space": 1.8 },
+          { "type": "problem", "text": "In deep water, a tsunami can pass under a ship and nobody notices. Explain why.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "You are shaking a rope and want taller waves that are the same length as before. What should you change, and what should you keep the same?", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Every wave has a height and a length. Let's use the science words for them.", "show": [{ "text": "amplitude" }, { "text": "wavelength" }] },
+      {
+        "type": "choose",
+        "say": "You measure from one crest to the next crest. What did you measure?",
+        "options": [{ "text": "Amplitude" }, { "text": "Wavelength" }, { "text": "Energy" }],
+        "answer": 1,
+        "hints": ["Did you measure up, or along?", "One of the words has length hiding inside it."]
+      },
+      {
+        "type": "choose",
+        "say": "Where do you start when you measure amplitude?",
+        "options": [{ "text": "At the bottom of the wave" }, { "text": "At the next wave" }, { "text": "At the resting line" }],
+        "answer": 2,
+        "hints": ["Where would the water be if there were no wave?", "Amplitude is how far the wave rises from that level."]
+      },
+      {
+        "type": "sort",
+        "say": "What does each one change about a rope wave?",
+        "bins": [{ "text": "Amplitude" }, { "text": "Wavelength" }],
+        "items": [
+          { "text": "Swing your hand wider, same beat", "bin": 0 },
+          { "text": "Wiggle to a quicker beat, same reach", "bin": 1 },
+          { "text": "Swing your hand less far, same beat", "bin": 0 },
+          { "text": "Wiggle to a slower beat, same reach", "bin": 1 }
+        ],
+        "hints": ["Does it make the wave taller, or squeeze the crests together?", "A wider swing makes a taller wave. A new beat moves the crests closer or farther apart."]
+      },
+      {
+        "type": "choose",
+        "say": "Two rope waves are the same length. One is much taller. Which carries more energy?",
+        "options": [{ "text": "The taller one" }, { "text": "The lower one" }, { "text": "They carry the same" }],
+        "answer": 0,
+        "hints": ["Which one made your arm work harder?", "You put more energy in to make a bigger amplitude."]
+      },
+      {
+        "type": "choose",
+        "say": "A tsunami is far out in the deep ocean. What is it like there?",
+        "options": [{ "text": "Very tall and very short" }, { "text": "Low, with crests very far apart" }, { "text": "Tall, and easy to see from a ship" }],
+        "answer": 1,
+        "hints": ["Would a ship's crew notice it?", "It rises only a foot or two. What about the distance to the next crest?"]
+      },
+      {
+        "type": "choose",
+        "say": "Wave A rises 3 cm and its crests are 12 cm apart. Wave B rises 3 cm and its crests are 6 cm apart. What is different?",
+        "options": [{ "text": "Only the wavelength" }, { "text": "Only the amplitude" }, { "text": "Both" }],
+        "answer": 0,
+        "hints": ["Compare the first number in each wave, then the second.", "Both rise 3 cm. So which measurement changed?"]
+      },
+      { "type": "done", "say": "You can describe any wave with two words!", "offscreen": "Draw a wave for a mouse and a wave for an elephant. Which has the bigger amplitude? Tell someone why." }
+    ]
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "id": "k2-u06-l08",
+  "order": 8,
+  "title": "Heavy, Light, Holds More",
+  "strand": "math",
+  "domain": "measurement-data",
+  "standards": ["K.MD.A.1", "K.MD.A.2", "K.MD.B.3"],
+  "skills": ["md-compare-direct", "md-attributes-describe"],
+  "foundations": ["ELOF P-MATH 8", "CA PLF Measurement 1.1"],
+  "objective": "I can tell which thing is heavier or lighter, and which container holds more.",
+  "objectiveChild": "I can tell which thing is heavier or lighter, and which container holds more.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "a plastic clothes hanger, 2 plastic grocery bags or 2 paper cups with string (a hanger balance)",
+    "pairs of household things: a can of food and a sponge, a shoe and a sock, a book and a crayon, a potato and a big balloon or pillow",
+    "3 or 4 containers of different sizes (a mug, a bowl, a small cup, a pot)",
+    "dry rice, beans or water, and a scoop or spoon",
+    "a tray or towel for spills",
+    "the sort mat"
+  ],
+  "manipulatives": ["sort-mats", "measuring-strips"],
+  "vocabulary": [
+    "heavy",
+    "heavier",
+    "light",
+    "lighter",
+    "the same",
+    "balance",
+    "pulls down",
+    "holds more",
+    "holds less",
+    "full",
+    "empty",
+    "pour",
+    "scoop",
+    "overflow",
+    "test",
+    "check"
+  ],
+  "review": ["k2-u04-l08", "k2-u03-l07", "k2-u05-l07", "k2-u01-l08"],
+  "checks": [
+    {
+      "id": "k2-u06-l08-check",
+      "prompt": "During play this week, give your child 5 pairs (3 for weight, 2 for capacity) and ask, \"Which is heavier? Which is lighter?\" or \"Which holds more? How can you find out?\"",
+      "lookFor": "compares 4 of 5 pairs correctly by hefting, balancing or pouring, and uses the words heavier, lighter and holds more (or holds less).",
+      "ifNotYet": "Almost: compares correctly but uses \"bigger\" for everything, or gets it right only with very different pairs.\nNot yet: answers by size alone, or can't say which is heavier after testing. Go back to very different pairs, one idea a day, and model the words.",
+      "standards": ["K.MD.A.1", "K.MD.A.2"],
+      "ifEasy": "Order 3 things from lightest to heaviest using the balance (two at a time).",
+      "milestone": "Compares the weight of 2 objects by hefting or with a balance and the capacity of 2 containers by pouring, and uses the words heavier, lighter and holds more correctly for 4 of 5 pairs, on 3 different days, in 2 formats (Mail Carrier packages and the Day 2 water game or the app)."
+    }
+  ],
+  "printablePdfs": ["printables/u06/k2-u06-l08.pdf"],
+  "printableSpec": {
+    "page_title": "Heavy, Light, Holds More",
+    "instructions_for_parent": "Read each line aloud and talk about each picture: 'Would it be heavy to carry? Would it hold a lot of water?' For the sort, cut out the squares together; your child glues each one under the elephant (heavy) or the feather (light). Answers can differ if your child explains a good reason.",
+    "sections": [
+      {
+        "type": "picture_choice_row",
+        "prompt": "The mail carrier lifts both. Circle the heavier one.",
+        "pictures": ["pumpkin", "feather"],
+        "answer": ["pumpkin"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Big doesn't always mean heavy! Circle the heavier one.",
+        "pictures": ["balloon", "potato"],
+        "answer": ["potato"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "The firefighter needs lots of water. Circle the one that holds more.",
+        "pictures": ["cup", "bucket"],
+        "answer": ["bucket"]
+      },
+      {
+        "type": "sort_mat",
+        "prompt": "Cut and sort. Heavy like an elephant, or light like a feather?",
+        "categories": ["elephant", "feather"],
+        "pictures": ["tractor", "firetruck", "house", "leaf", "balloon", "snowflake"]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Heavy things pull down. Light things are easy to lift.",
+        "show": {"picture": "elephant"}
+      },
+      {
+        "type": "choose",
+        "say": "Which one is heavier?",
+        "options": [{"picture": "pumpkin"}, {"picture": "feather"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Which one is lighter?",
+        "options": [{"picture": "truck"}, {"picture": "leaf"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Tricky! Big doesn't mean heavy. Which is heavier?",
+        "options": [{"picture": "balloon"}, {"picture": "potato"}],
+        "answer": 1
+      },
+      {
+        "type": "show",
+        "say": "Pour the cup into the bucket. Not full! The bucket holds more.",
+        "show": {"picture": "bucket"}
+      },
+      {
+        "type": "choose",
+        "say": "Which one holds more water?",
+        "options": [{"picture": "cup"}, {"picture": "bucket"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "The chef makes soup. Which holds more soup?",
+        "options": [{"picture": "spoon"}, {"picture": "pot"}, {"picture": "cup"}],
+        "answer": 1
+      },
+      {
+        "type": "sort",
+        "say": "Heavy like the elephant, or light like the feather?",
+        "bins": [{"picture": "elephant"}, {"picture": "feather"}],
+        "items": [
+          {"picture": "tractor", "bin": 0},
+          {"picture": "leaf", "bin": 1},
+          {"picture": "firetruck", "bin": 0},
+          {"picture": "snowflake", "bin": 1}
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is heavier?",
+        "options": [{"picture": "mouse"}, {"picture": "horse"}, {"picture": "feather"}],
+        "answer": 1
+      },
+      {"type": "done", "say": "You tested and compared like a real measurer!"}
+    ]
+  }
+}

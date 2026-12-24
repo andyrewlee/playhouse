@@ -1,0 +1,145 @@
+{
+  "id": "k1-u03-l2",
+  "order": 2,
+  "title": "My Name Letters",
+  "strand": "literacy",
+  "domain": "letters",
+  "week": 10,
+  "standards": ["RF.K.1.d"],
+  "skills": ["abc-letter-names-upper", "print-own-name", "ph-letter-sound-concept"],
+  "foundations": ["P-LIT 3"],
+  "objective": "Names the first letter of own name and builds own name with letter tiles from a model.",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "your child's name card (to print)",
+    "letter tiles for your child's name (to print)",
+    "your child's first-letter card plus 2 other letter cards (to print)",
+    "Build My Name printable (to print)",
+    "an envelope",
+    "a stuffed animal",
+    "playdough",
+    "big red and green cards",
+    "4 feelings faces"
+  ],
+  "manipulatives": ["name-cards", "letter-tiles", "letter-cards"],
+  "vocabulary": ["letter", "first", "name", "match"],
+  "review": ["k1-u01-l3"],
+  "prerequisites": ["k1-u01-l3"],
+  "checks": [
+    {
+      "id": "k1-u03-l2-check",
+      "prompt": "During play on a later day, put out 3 letter cards, including your child's first letter. Say: Which one starts your name? What's its name? Then hand them the tiles and name card.",
+      "lookFor": "your child points to and names their first letter on their own, and matches each tile to the model (help with order is fine).",
+      "ifNotYet": "Not yet looks like: your child can't name it, or you place most tiles. Hide-and-seek most days for a week, then try again.",
+      "standards": ["RF.K.1.d"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u03-l2.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Build My Name",
+        "skill_ids": ["print-own-name", "abc-letter-names-upper"],
+        "instruction_for_parent": "Your child puts a matching tile in the box under each letter of their name, left to right. Name each letter as it lands.",
+        "layout": "mat",
+        "items": [
+          {
+            "model": "{{child_name}}",
+            "letters": "{{name_letters}}",
+            "boxes": "one per letter",
+            "task": "match a tile under each letter"
+          }
+        ]
+      },
+      {
+        "title": "My Letter",
+        "skill_ids": ["abc-letter-names-upper", "ph-letter-sound-concept"],
+        "instruction_for_parent": "Your child presses playdough balls along their big first letter, starting at the top. Say its name, sound and keyword together.",
+        "layout": "mat",
+        "items": [
+          {
+            "letter": "first of {{name_letters}}",
+            "size": "fills the page",
+            "start_dot": true,
+            "task": "cover with playdough balls"
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. They meet the first letter of their name: its name, sound and a keyword.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "This is your name. Your first letter says {sound:first}.",
+        "praise": "That's your letter: its name, its sound, its word.",
+        "parentCard": "Say the name, sound and keyword with your child once.",
+        "show": {"picture": "up"}
+      },
+      {
+        "type": "choose",
+        "say": "Tap the first letter of your name.",
+        "hints": [
+          "Hmm, let's look again.",
+          "Look at your name. Which letter comes first?",
+          "This one starts your name. Tap it!"
+        ],
+        "praise": "You found the first letter of your name.",
+        "parentCard": "Say the letter's name together.",
+        "options": [{"text": "{{child_name}}"}, {"picture": "decoy-letter"}],
+        "answer": 0
+      },
+      {
+        "type": "place",
+        "say": "Match each letter to your name.",
+        "hints": [
+          "Hmm, let's listen again.",
+          "Look for the same shape. The next spot glows.",
+          "Watch: it goes here. Now you slide it."
+        ],
+        "praise": "You built your whole name, letter by letter!",
+        "parentCard": "Name each letter as it lands. Your child can echo you.",
+        "items": [{"picture": "letter-first-initial", "name": "the first letter of your name"}],
+        "spots": [
+          {"text": "{{child_name}}", "name": "your name"},
+          {"empty": true, "name": "the spot under your name"}
+        ],
+        "answer": [1],
+        "layout": "column"
+      },
+      {
+        "type": "show",
+        "say": "What is the name of your letter?",
+        "hints": [
+          "Let's look again.",
+          "It starts your name.",
+          "Listen: here's its name. Say it with me!"
+        ],
+        "praise": "You said the name of your letter.",
+        "parentCard": "Tap thumbs-up when your child says the letter name, even an echo.",
+        "show": {"text": "the first of {{name_letters}}, big"}
+      },
+      {
+        "type": "choose",
+        "say": "Your letter moved! Tap your first letter.",
+        "hints": [
+          "Look at your name card. What is the first letter?",
+          "Which one looks just like the first letter on your card?",
+          "This is your first letter. Tap it!"
+        ],
+        "praise": "You found your letter in a new spot.",
+        "parentCard": "Ask: What is your letter's name?",
+        "options": [{"picture": "decoy-letter"}, {"text": "{{child_name}}"}],
+        "answer": 1
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's build your name with tiles.",
+        "offscreen": "Name train and letter hide-and-seek"
+      }
+    ]
+  }
+}

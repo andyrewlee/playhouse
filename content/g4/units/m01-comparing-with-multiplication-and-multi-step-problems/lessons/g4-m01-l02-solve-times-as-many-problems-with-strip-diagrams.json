@@ -1,0 +1,158 @@
+{
+  "id": "g4-m01-l02",
+  "order": 2,
+  "title": "Solve times-as-many problems with strip diagrams",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.OA.A.2", "MP4"],
+  "objective": "Your child solves word problems that compare by times as many. They draw a strip diagram, write an equation with a letter for the unknown, and decide whether to multiply (to find the bigger amount) or divide (to find the smaller amount, or how many times as many).",
+  "objectiveChild": "I can draw a strip diagram and write an equation to solve a times-as-many problem.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A tape measure or a ruler",
+    "A pencil",
+    "Scissors",
+    "Scrap paper or newspaper",
+    "Masking tape",
+    "A toothbrush",
+    "About 50 dried beans",
+    "15 index cards",
+    "A deck of playing cards"
+  ],
+  "vocabulary": [
+    {"word": "unknown", "meaning": "The number in a problem that you don't know yet and have to find."},
+    {"word": "letter for the unknown", "meaning": "A letter, like n, that stands for the unknown number in an equation, as in 4 × 9 = n."},
+    {"word": "times as many", "meaning": "Made of copies of another amount. 15 is 3 times as many as 5."},
+    {"word": "strip diagram", "meaning": "A drawing of equal bars that shows how two amounts compare."}
+  ],
+  "prerequisites": ["g4-m01-l01", "g3-m04-l03"],
+  "checks": [
+    {
+      "id": "g4-m01-l02-c1",
+      "prompt": "Say: 'A small dog weighs 8 pounds. A big dog weighs 6 times as much. Draw a strip diagram, write an equation with a letter for the unknown, and find how much the big dog weighs.'",
+      "lookFor": "One strip of 8 and a row of 6 strips of 8, an equation such as 6 × 8 = d, and d = 48 pounds.",
+      "ifNotYet": "Build it with paper strips first: one strip for the small dog, then copy it for the big dog. Ask 'Which dog is bigger? Will that number be bigger or smaller than 8?' Do one problem like this each day for a week.",
+      "standards": ["4.OA.A.2"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g4-m01-l02-c2",
+      "prompt": "Say: 'A tree is 32 feet tall. That is 4 times as tall as a bush. How tall is the bush? Write an equation with a letter.'",
+      "lookFor": "32 ÷ 4 = b or 4 × b = 32, and b = 8 feet. Your child says the 32 is the bigger amount, so they divide.",
+      "ifNotYet": "Draw a long bar labeled 32 and split it into 4 equal parts. Ask 'Which part is the bush?' Before each problem for a week, ask 'Do you know the big amount or the small one?'",
+      "standards": ["4.OA.A.2"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g4-m01-l02-c3",
+      "prompt": "Say: 'Mia read 42 pages. Jo read 7 pages. How many times as many pages did Mia read?'",
+      "lookFor": "6 times, from 42 ÷ 7 = 6 or t × 7 = 42. Your child can show it as 6 strips of 7.",
+      "ifNotYet": "Lay out strips of 7 one at a time until you reach 42, counting the strips together. Ask 'How many 7s did it take?' Practice with one how-many-times question a day for a week.",
+      "standards": ["4.OA.A.2"],
+      "milestone": "3 of 3 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Solve times-as-many problems with strip diagrams",
+        "instructions_parent": "Read each problem aloud. In the work space your child draws a strip diagram and writes an equation with a letter for the unknown, then writes the answer as a sentence on the line.",
+        "items": [
+          {"type": "problem", "text": "A puppy is 6 inches tall. Its mother is 3 times as tall. How tall is the mother?", "answer": "lines", "lines": 1, "work": 0.85},
+          {"type": "problem", "text": "Hana has 7 marbles. Tomás has 5 times as many. How many marbles does Tomás have?", "answer": "lines", "lines": 1, "work": 0.85},
+          {"type": "problem", "text": "A pool is 50 feet long. That is 5 times as long as a hot tub. How long is the hot tub?", "answer": "lines", "lines": 1, "work": 0.85},
+          {"type": "problem", "text": "A cooler holds 36 cups of lemonade. That is 9 times as much as a pitcher holds. How much does the pitcher hold?", "answer": "lines", "lines": 1, "work": 0.85},
+          {"type": "problem", "text": "A movie ticket costs 9 dollars. A concert ticket costs 8 times as much. How much is the concert ticket?", "answer": "lines", "lines": 1, "work": 0.85},
+          {"type": "problem", "text": "Kwame picked 45 strawberries. His little sister picked 5. How many times as many did Kwame pick?", "answer": "lines", "lines": 1, "work": 0.85},
+          {"type": "problem", "text": "A bus carries 56 people. A van carries 8. How many times as many people does the bus carry?", "answer": "lines", "lines": 1, "work": 0.85},
+          {"type": "problem", "text": "A ribbon is 4 feet long. A rope is 10 times as long. Then the rope is cut into 5 equal pieces. How long is each piece?", "answer": "lines", "lines": 1, "work": 0.85}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To find the bigger amount, multiply. To find the smaller amount, or how many times, divide.", "show": [{"text": "bigger amount: multiply"}, {"text": "smaller amount or how many times: divide"}]},
+      {
+        "type": "equation",
+        "say": "A cat weighs 9 pounds. A dog weighs 5 times as much as the cat. How many pounds does the dog weigh?",
+        "a": 5,
+        "b": 9,
+        "op": "×",
+        "options": [14, 45, 54],
+        "answer": 45,
+        "hints": [
+          "Does the dog weigh more or less than the cat? Will you multiply or divide?",
+          "The dog is 5 copies of the cat. Count by 9s, one count for each copy."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A long rope is 48 feet. That is 6 times as long as a jump rope. How many feet long is the jump rope?",
+        "a": 48,
+        "b": 6,
+        "op": "÷",
+        "options": [8, 42, 54],
+        "answer": 8,
+        "hints": [
+          "Is 48 the long rope or the short one? Do you need the bigger or the smaller amount?",
+          "Split 48 into 6 equal parts. What times 6 makes 48?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Sam has 63 stamps. Kit has 7 stamps. Sam has how many times as many stamps as Kit?",
+        "a": 63,
+        "b": 7,
+        "op": "÷",
+        "options": [9, 56, 70],
+        "answer": 9,
+        "hints": [
+          "How many copies of Kit's 7 stamps fit into Sam's 63?",
+          "Count by 7s until you reach 63. How many counts did you make?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A pack holds 8 crayons. A box holds 4 times as many crayons as the pack. Which equation finds c, the crayons in the box?",
+        "options": [{"text": "c = 8 ÷ 4"}, {"text": "c = 8 + 4"}, {"text": "c = 4 × 8"}],
+        "answer": 2,
+        "hints": [
+          "Does the box hold more or fewer crayons than the pack?",
+          "The box is 4 copies of the pack. Which sign makes copies?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A giraffe is 18 feet tall. That is 3 times as tall as a fence. Which equation finds f, the height of the fence?",
+        "options": [{"text": "18 × 3 = f"}, {"text": "18 ÷ 3 = f"}, {"text": "18 - 3 = f"}],
+        "answer": 1,
+        "hints": [
+          "Which is taller, the giraffe or the fence? Is 18 the bigger amount or the smaller one?",
+          "Split the giraffe's 18 feet into 3 equal parts. Which sign splits into equal parts?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A toy car costs 6 dollars. A toy train costs 8 times as much as the car. How many dollars does the train cost?",
+        "a": 8,
+        "b": 6,
+        "op": "×",
+        "options": [14, 42, 48],
+        "answer": 48,
+        "hints": [
+          "Does the train cost more or less than the car? Multiply or divide?",
+          "Find 8 copies of 6. Count by 6s eight times."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You solved times-as-many problems. First ask: am I finding the bigger amount or the smaller one?",
+        "offscreen": "Find two things at home where one is about 2 or 3 times as big as the other, and tell your grown-up a times-as-many problem about them."
+      }
+    ]
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "id": "g8-m10-l04",
+  "order": 4,
+  "title": "Right triangles in three dimensions",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.G.B.7", "MP4"],
+  "objective": "Your child finds right triangles hiding inside solid shapes and uses the Pythagorean theorem in three dimensions. They find the longest straight line inside a box in two steps (the diagonal across the bottom, then the diagonal up through the box), see why that is the same as √(length² + width² + height²), and find the height or slant height of square pyramids and cones. They model real questions, such as whether an umbrella fits flat in a suitcase or a pole fits in a car trunk.",
+  "objectiveChild": "I can find right triangles inside boxes, pyramids and cones and use them to find lengths in three dimensions.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A cardboard box, such as a shoebox",
+    "A long kitchen item, such as a wooden spoon or a rolling pin",
+    "A piece of string about 1 meter long",
+    "A ruler marked in centimeters",
+    "A tape measure",
+    "Masking tape",
+    "A paper party hat or a cone rolled from paper",
+    "Paper",
+    "A pencil",
+    "A calculator with a square root key",
+    "Four dice"
+  ],
+  "vocabulary": [
+    {"word": "rectangular prism", "meaning": "A box shape: a solid with six rectangle faces that meet at square corners."},
+    {"word": "face diagonal", "meaning": "A line across one flat face of a solid, from one corner to the opposite corner of that face."},
+    {"word": "space diagonal", "meaning": "A line through the inside of a box from one corner to the opposite corner, the longest straight line that fits inside."},
+    {"word": "slant height", "meaning": "The distance from the top point of a pyramid or cone down its slanted side to the middle of the bottom edge (for a pyramid) or to the edge of the base (for a cone)."},
+    {"word": "apex", "meaning": "The top point of a pyramid or cone."}
+  ],
+  "prerequisites": ["g8-m10-l03"],
+  "checks": [
+    {
+      "id": "g8-m10-l04-c1",
+      "prompt": "Say: 'A box is 9 cm long, 12 cm wide and 8 cm tall. What is the longest straight line that fits inside it? Name the two right triangles you used.'",
+      "lookFor": "The bottom diagonal: 81 + 144 = 225, so 15 cm, from a right triangle on the bottom face. Then a standing right triangle with legs 15 and 8: 225 + 64 = 289, so 17 cm. Or in one step: 81 + 144 + 64 = 289.",
+      "ifNotYet": "Use the real box. Stretch string across the bottom and tape it, then stretch a second string from that corner up to the top corner, and point to the square corner between them. Find one box diagonal a day for a week, sketching both triangles, then ask again.",
+      "standards": ["8.G.B.7", "MP4"],
+      "milestone": "Both checks right on one day, without hints, with each right triangle sketched."
+    },
+    {
+      "id": "g8-m10-l04-c2",
+      "prompt": "Say: 'A square pyramid has a base 12 m on each side and a slant height of 10 m. How tall is it?'",
+      "lookFor": "A right triangle from the apex straight down to the center of the base, then out to the middle of a base edge. Its bottom leg is half of 12, which is 6, and its hypotenuse is the slant height, 10. 100 − 36 = 64, so the pyramid is 8 m tall.",
+      "ifNotYet": "Fold a paper square pyramid or look at a picture of one and trace the hidden triangle with a finger: down the middle, out to the edge, up the slant. Ask 'Which side is the hypotenuse?' Do one pyramid or cone a day for a week, then ask again.",
+      "standards": ["8.G.B.7"],
+      "milestone": "Both checks right on one day, without hints, with each right triangle sketched."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m10-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Right triangles in three dimensions",
+        "instructions_parent": "Your child sketches the solid in the work space, draws the right triangle (or both of them) inside it, and marks the square corner. They give exact and rounded answers when the answer is not a whole number.",
+        "items": [
+          {"type": "problem", "text": "A box is 6 cm by 8 cm by 24 cm. Find the diagonal across the 6 by 8 bottom, then the longest straight line inside the box.", "answer": "lines", "lines": 1, "work": 0.8},
+          {"type": "problem", "text": "A box is 2 by 3 by 6 inches. Find the longest straight line inside it.", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "A cube has edges of 10 cm. Find a face diagonal and the space diagonal, to the nearest tenth.", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "Mei wants to pack a 30 cm knitting needle in a box that is 12 by 16 by 21 cm. Will it fit inside lying straight?", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "A square pyramid has a base 16 m on each side and is 15 m tall. Find its slant height.", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "A square pyramid has a base 14 feet on each side and a slant height of 25 feet. How tall is it?", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "Oskar hangs a party streamer from one corner of the floor to the opposite corner of the ceiling, pulled straight. The room is 12 feet by 16 feet with a 10 foot ceiling. How long is the streamer, to the nearest tenth?", "answer": "box", "work": 0.8},
+          {"type": "problem", "text": "A paper snow-cone cup has a radius of 5 cm and a slant height of 13 cm. How tall is it?", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "A gift box has a 9 by 12 inch bottom, and a 25 inch tube of wrapping paper just fits from a bottom corner to the opposite top corner. How tall is the box?", "answer": "box", "work": 0.8},
+          {"type": "problem", "text": "Explain why the space diagonal of a box is √(length² + width² + height²).", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Inside a box, the diagonal across the bottom and an upright edge make a right triangle. Its hypotenuse is the longest line inside the box.", "show": [{"text": "bottom: d² = l² + w²"}, {"text": "through the box: D² = d² + h²"}, {"text": "D² = l² + w² + h²"}]},
+      {
+        "type": "choose",
+        "say": "A box is 3 inches long, 4 inches wide and 12 inches tall. How long is the diagonal across the bottom?",
+        "options": [{"text": "7 inches"}, {"text": "5 inches"}, {"text": "12 inches"}],
+        "answer": 1,
+        "hints": [
+          "The bottom is a 3 by 4 rectangle. Its diagonal is the hypotenuse of a right triangle with which legs?",
+          "Add 3 squared and 4 squared, then take the square root."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The same box has a bottom diagonal of 5 inches and a height of 12 inches. What is the longest straight line that fits inside it?",
+        "options": [{"text": "13 inches"}, {"text": "17 inches"}, {"text": "19 inches"}],
+        "answer": 0,
+        "hints": [
+          "The bottom diagonal and the upright edge meet at a square corner. Which line is the hypotenuse?",
+          "Add 5 squared and 12 squared, then take the square root."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "In another box, the bottom diagonal squared is 100 and the height squared is 576. What is the space diagonal squared?",
+        "a": 100,
+        "b": 576,
+        "op": "+",
+        "options": [676, 476, 26],
+        "answer": 676,
+        "hints": [
+          "The bottom diagonal and the height are the legs of the standing right triangle. What do you do with the squares of the legs?",
+          "Add the two squares together."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A square pyramid has a base 10 m on each side and is 12 m tall. How long is the slant height, from the top to the middle of a base edge?",
+        "options": [{"text": "about 15.6 m"}, {"text": "17 m"}, {"text": "13 m"}],
+        "answer": 2,
+        "hints": [
+          "The hidden right triangle goes from the top straight down to the center of the base, then out to the middle of an edge. How far is it from the center to the middle of an edge?",
+          "That bottom leg is half of 10. Add its square to 12 squared, then take the square root."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A suitcase is 20 inches long, 14 inches wide and 9 inches deep. About how long is the longest straight line inside it?",
+        "options": [{"text": "about 24.4 inches"}, {"text": "43 inches"}, {"text": "about 26.0 inches"}],
+        "answer": 2,
+        "hints": [
+          "First find the bottom diagonal squared: 20 squared plus 14 squared. Is that the longest line, or is there one more step?",
+          "Add 9 squared to 596, then take the square root."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A party hat is a cone with a radius of 5 cm and a slant height of 13 cm. How tall is it?",
+        "options": [{"text": "12 cm"}, {"text": "about 13.9 cm"}, {"text": "8 cm"}],
+        "answer": 0,
+        "hints": [
+          "Picture a line from the tip straight down to the center of the base. It makes a right triangle with the radius and the slant height. Which is the hypotenuse?",
+          "The slant height is the hypotenuse, so subtract: 169 − 25."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found right triangles inside boxes, pyramids and cones and used them to find lengths in three dimensions.",
+        "offscreen": "Measure a box at home. Predict the longest straight line inside it, then check with a piece of string stretched from one bottom corner to the opposite top corner."
+      }
+    ]
+  }
+}

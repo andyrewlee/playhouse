@@ -1,0 +1,155 @@
+{
+  "id": "k2-u07-l04",
+  "order": 4,
+  "title": "Poems, Rhymes and Counting Words",
+  "strand": "literacy",
+  "domain": "books-print",
+  "standards": ["RL.K.10", "RF.K.1.c", "RF.K.2.a", "RL.K.5", "RL.K.4", "PK.CS"],
+  "skills": [
+    "rc-engage-read-aloud",
+    "rc-text-types",
+    "pa-rhyme-produce",
+    "pa-word-awareness",
+    "rc-unknown-words",
+    "lv-vocabulary-growth"
+  ],
+  "foundations": [
+    "ELOF P-LIT 5",
+    "ELOF P-LIT 2",
+    "ELOF P-LIT 1",
+    "CA PLF Reading 5.1",
+    "CA PLF Reading 1.1"
+  ],
+  "objective": "I can say a poem with actions, finish a rhyme, and count the words in a short sentence.",
+  "objectiveChild": "I can say a poem with actions, finish a rhyme, and count the words in a short sentence.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "our poem \"Little Ant, Little Fish\" written in big print on paper",
+    "a sticky note",
+    "5 small counters or cereal pieces",
+    "rhyme cards fox box bee tree snail whale dish fish frog log shell bell",
+    "a marker"
+  ],
+  "manipulatives": ["rhyme-cards", "five-frame", "counters"],
+  "vocabulary": ["poem", "rhyme", "word", "space", "sentence", "line"],
+  "review": ["k2-u07-l01", "k2-u02-l01", "k2-u01-l01", "k2-u02-l04"],
+  "checks": [
+    {
+      "id": "k2-u07-l04-check",
+      "prompt": "On Day 2 or 3, during play: Poem and rhyme: say a known line and pause for the rhyme: \"Little fish, little fish, swimming in the sea, wiggle your tail and swim back to...\" Got it: fills in \"me\" and joins in the actions. Almost: joins in with you but does not fill the pause alone. Not yet: does not join in yet; keep saying the poem daily for a week, it will come. Counting words: \"Push one counter for each word: The crab is red.\" Got it: 4, and 3 of 4 sentences right. Almost: right on 2-word and 3-word sentences, skips \"the\" or \"a\" in longer ones. Not yet: pushes counters without matching words; go back to stomping words with toys. Record what you saw on the unit check sheet .",
+      "lookFor": "Joins in a known poem with actions and fills in a missing rhyming word; counts the words in a spoken 3- or 4-word sentence by pushing one counter per word, 3 of 4 sentences, on 2 different days.",
+      "ifNotYet": "Fill in, don't produce. Keep pausing at the rhyme in the poem; that is easier than thinking up a rhyme alone.",
+      "standards": ["RL.K.10", "RF.K.1.c", "RF.K.2.a"],
+      "ifEasy": "Make up a new verse together: \"Little bee, little bee, buzzing in a ___ (tree).\" Write your child's verse under the poem.",
+      "milestone": "Joins in a known poem with actions and fills in a missing rhyming word; counts the words in a spoken 3- or 4-word sentence by pushing one counter per word, 3 of 4 sentences, on 2 different days."
+    }
+  ],
+  "printablePdfs": ["printables/u07/k2-u07-l04.pdf"],
+  "printableSpec": {
+    "page_title": "Little Ant, Little Fish",
+    "instructions_for_parent": "Read the poem aloud and point under each word. Pause so your child can say the rhyming word. For the word-counting boxes, say the sentence slowly; your child colors or stamps one box for each word.",
+    "sections": [
+      {"type": "text", "text": "Little ant, little ant, marching in a line,"},
+      {"type": "text", "text": "one, two, three, four, marching just fine."},
+      {"type": "text", "text": "Little fish, little fish, swimming in the sea,"},
+      {"type": "text", "text": "wiggle your tail and swim back to me!"},
+      {
+        "type": "picture_match",
+        "prompt": "Draw a line between the pictures that rhyme.",
+        "left": ["bee", "fox", "snail", "frog"],
+        "right": ["tree", "box", "whale", "log"]
+      },
+      {
+        "type": "ten_frame",
+        "prompt": "Color one box for each word. Left: I see a crab. Right: Bugs can fly.",
+        "frames": [{"filled": 0, "size": 5}, {"filled": 0, "size": 5}]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "story",
+        "say": "",
+        "pages": [
+          {
+            "say": "Little ant, little ant, marching in a line, one, two, three, four, marching just fine.",
+            "picture": "ant"
+          },
+          {
+            "say": "Little fish, little fish, swimming in the sea, wiggle your tail and swim back to me!",
+            "picture": "fish"
+          }
+        ]
+      },
+      {
+        "type": "listen",
+        "say": "Say it with me: Little fish, little fish, swimming in the sea.",
+        "word": "Little fish, little fish, swimming in the sea"
+      },
+      {
+        "type": "choose",
+        "say": "Marching is a new word. It means walking with big steps, in a line. Which one shows walking?",
+        "hints": ["Which one is moving with feet, step by step?"],
+        "options": [{"picture": "walk"}, {"picture": "sleep"}, {"picture": "swim"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Which one rhymes with sea?",
+        "options": [{"picture": "tree"}, {"picture": "fish"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Which one rhymes with fox?",
+        "options": [{"picture": "box"}, {"picture": "cup"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Which one rhymes with snail?",
+        "options": [{"picture": "dog"}, {"picture": "sun"}, {"picture": "whale"}],
+        "answer": 2
+      },
+      {
+        "type": "show",
+        "say": "A sentence is made of words. Listen and count the words: Bugs. Can. Fly. That's three words.",
+        "show": {"dots": 3}
+      },
+      {
+        "type": "build",
+        "say": "One fish for each word: I. See. A. Fish.",
+        "target": 4,
+        "container": "five-frame",
+        "item": "fish"
+      },
+      {
+        "type": "choose",
+        "say": "Listen: Ants. Dig. How many words?",
+        "options": [{"dots": 2}, {"dots": 4}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Listen: The. Crab. Is. Red. How many words?",
+        "options": [{"dots": 2}, {"dots": 3}, {"dots": 4}],
+        "answer": 2
+      },
+      {
+        "type": "next-word",
+        "say": "Twinkle, twinkle, little... what comes next?",
+        "hints": ["What twinkles up in the night sky?"],
+        "words": "Twinkle, twinkle, little",
+        "options": [{"picture": "car"}, {"picture": "star"}, {"picture": "cake"}],
+        "answer": 1
+      },
+      {
+        "type": "done",
+        "say": "You listened to the ends of words to find rhymes, and you counted one word at a time."
+      }
+    ]
+  }
+}

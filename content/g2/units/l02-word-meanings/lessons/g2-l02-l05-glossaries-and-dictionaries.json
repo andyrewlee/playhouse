@@ -1,0 +1,136 @@
+{
+  "id": "g2-l02-l05",
+  "order": 5,
+  "title": "Glossaries and dictionaries",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.2.4.e", "L.2.4.a"],
+  "objective": "Your child uses a glossary at the back of a nonfiction text and a beginning dictionary, in print and, with you beside them, on a screen, to find or check what a word means. Your child finds the word using ABC order and guide words, reads the meanings, and uses the sentence the word came from to choose the meaning that fits (bark of a dog or bark of a tree).",
+  "objectiveChild": "I can look up a word in a glossary or a dictionary and pick the meaning that fits my sentence.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A beginning dictionary or children's dictionary",
+    "A nonfiction book with a glossary, if you have one",
+    "A pad of sticky notes",
+    "9 index cards",
+    "A marker",
+    "Paper",
+    "A pencil",
+    "A phone timer or a kitchen timer",
+    "A tablet or computer with a children's dictionary, used together with you, if you have one"
+  ],
+  "vocabulary": [
+    {"word": "glossary", "meaning": "A small list of hard words from one book, with their meanings, usually at the back."},
+    {"word": "dictionary", "meaning": "A book or website that lists many words in ABC order and tells what they mean."},
+    {"word": "entry word", "meaning": "The word in dark print that a dictionary explains."},
+    {"word": "guide words", "meaning": "The two words at the top of a dictionary page: the first and last words on that page."},
+    {"word": "definition", "meaning": "A sentence that tells what a word means."}
+  ],
+  "prerequisites": ["g2-l02-l04", "g2-l01-l06"],
+  "checks": [
+    {
+      "id": "g2-l02-l05-c1",
+      "prompt": "Read Busy Bees together. Say: 'Find the word nectar in the glossary and read me what it means.'",
+      "lookFor": "Your child turns to the glossary, finds nectar using ABC order and reads that it is a sweet liquid inside flowers.",
+      "ifNotYet": "Each day, look up one bold word from a nonfiction book in its glossary together. Your child says the first letter, then decides whether to look near the start, middle or end.",
+      "standards": ["L.2.4.e"],
+      "milestone": "Secure: finds the word and reads the meaning with no hint."
+    },
+    {
+      "id": "g2-l02-l05-c2",
+      "prompt": "Show the bark entry: '1. the short, loud sound a dog makes. 2. the rough outside covering of a tree.' Say: 'The bark on the old tree was rough and gray. Which meaning fits?'",
+      "lookFor": "Meaning 2, with the clue tree or rough.",
+      "ifNotYet": "Play Which meaning? with one word a day (bat, ring, fall, light), saying a sentence and reading both meanings.",
+      "standards": ["L.2.4.a", "L.2.4.e"],
+      "milestone": "Secure: picks the right meaning and names a clue, with no hint."
+    },
+    {
+      "id": "g2-l02-l05-c3",
+      "prompt": "Say: 'The guide words on a page are fall and fish. Would farm be on that page? Would fly?'",
+      "lookFor": "farm yes, because far comes after fal and before fis; fly no, because fl comes after fi.",
+      "ifNotYet": "Practice ABC order to the second letter with word cards for a few days (bat, bee, bird, boat), then try guide words again.",
+      "standards": ["L.2.4.e"],
+      "milestone": "Secure: both answers right with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-l02-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Glossaries and dictionaries",
+        "instructions_parent": "Use Busy Bees and its glossary, printed here, the sample dictionary page and your own children's dictionary. Read each question aloud; your child writes or circles each answer. Keep any device with a dictionary beside you, not in your child's hands.",
+        "items": [
+          {"type": "passage", "part": "Busy Bees"},
+          {"type": "passage", "part": "Glossary"},
+          {"type": "info", "title": "Sample dictionary page", "visual": {"kind": "card", "title": "fall / fish (guide words)", "text": "**fall** 1. to drop down to the ground. 2. the season after summer, when many leaves drop from trees.\n**fan** 1. a machine that blows air to cool you. 2. a person who likes a team, a singer or a book very much.\n**fawn** a young deer.\n**feather** one of the light, soft parts that cover a bird's body.\n**fish** an animal that lives in water and breathes with gills."}},
+          {"type": "problem", "text": "In Busy Bees, find the glossary. What does **hive** mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Put these words in ABC order: pollen, bee, honey.\n______  ______  ______", "answer": "none"},
+          {"type": "problem", "text": "Which comes first in a dictionary: **fawn** or **feather**? Why?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The guide words on a page are **fall** and **fish**.\nIs fan on that page? ______\nIs fox on that page? ______", "answer": "none"},
+          {"type": "choice", "text": "Look up fan. The crowd's fans cheered when the team scored. Which meaning fits?", "choices": ["meaning 1", "meaning 2"]},
+          {"type": "choice", "text": "Look up fall. Diego watched a red leaf fall from the maple tree. Which meaning fits?", "choices": ["meaning 1", "meaning 2"]},
+          {"type": "problem", "text": "Look up the word **ring** in your dictionary. How many meanings does it have? ______", "answer": "none"},
+          {"type": "problem", "text": "Choose the meaning of **ring** for this sentence: Hana's grandma wears a gold ring.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Why might a word be in the dictionary but not in a book's glossary?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Nkechi wants to look up a word, and the website asks for a full name first. What should Nkechi do?", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "A dictionary tells what words mean. Some words have more than one meaning, so we use the sentence to choose.", "show": {"text": "bark: 1. the short, loud sound a dog makes. 2. the rough outside covering of a tree."}},
+      {
+        "type": "choose",
+        "say": "The bark on the old oak tree felt rough. Which meaning of bark fits this sentence?",
+        "options": [{"text": "1. the sound a dog makes"}, {"text": "2. the outside covering of a tree"}],
+        "answer": 1,
+        "hints": ["Is there a dog in the sentence?", "Which meaning talks about a tree?"]
+      },
+      {
+        "type": "choose",
+        "say": "What is a glossary?",
+        "options": [{"text": "a list of hard words from one book, with their meanings"}, {"text": "the name of the person who wrote the book"}, {"text": "the first page of a story"}],
+        "answer": 0,
+        "hints": ["A glossary helps you with words. Which choice is about words and meanings?", "Where in a nonfiction book do you look to find what a bold word means?"]
+      },
+      {
+        "type": "choose",
+        "say": "In a book about bees, where would you look to find what nectar means?",
+        "options": [{"text": "the cover"}, {"text": "the glossary"}, {"text": "the title"}],
+        "answer": 1,
+        "hints": ["Which part of the book lists words and their meanings?", "Nectar is a bold word in the book. Bold words are explained in the..."]
+      },
+      {
+        "type": "choose",
+        "say": "Which word would come first in a dictionary: honey, hive or hatch?",
+        "options": [{"text": "honey"}, {"text": "hive"}, {"text": "hatch"}],
+        "answer": 2,
+        "hints": ["They all start with h. Look at the second letter of each word.", "The second letters are o, i and a. Which comes first in the alphabet?"]
+      },
+      {
+        "type": "order",
+        "say": "Put these words in ABC order, the way a glossary lists them.",
+        "items": [{"text": "hive"}, {"text": "nectar"}, {"text": "pollen"}],
+        "hints": ["Look at the first letter of each word: h, n and p.", "Which comes first in the alphabet: h, n or p?"]
+      },
+      {
+        "type": "choose",
+        "say": "The guide words on a dictionary page are bee and bend. Which word is on that page?",
+        "options": [{"text": "beach"}, {"text": "begin"}, {"text": "bird"}],
+        "answer": 1,
+        "hints": ["Words on the page come after bee and before bend in ABC order.", "Look at the third letter. Bee has e, bend has n. Which word has a third letter between e and n?"]
+      },
+      {
+        "type": "choose",
+        "say": "You and your grown-up are using a dictionary website. A box pops up and asks for your name and where you live. What should you do?",
+        "options": [{"text": "type them in"}, {"text": "make up a name and type it"}, {"text": "stop and show your grown-up"}],
+        "answer": 2,
+        "hints": ["Is your name and address private information?", "Who should decide what to do when a website asks about you?"]
+      },
+      {"type": "done", "say": "You found words and chose the right meanings, like a real word expert!", "offscreen": "Pick one new word from today's reading and look it up together in a dictionary. Read every meaning and choose the one that fits."}
+    ]
+  }
+}

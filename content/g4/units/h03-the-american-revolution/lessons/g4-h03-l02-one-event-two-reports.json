@@ -1,0 +1,141 @@
+{
+  "id": "g4-h03-l02",
+  "order": 2,
+  "title": "One event, two reports",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.His.10.3-5", "D2.His.12.3-5"],
+  "objective": "Your child compares two real reports of the first shots at Lexington, one by the militia captain and one by a British officer. They mark where the reports agree and clash, suggest why, and write questions that would help a historian learn more.",
+  "objectiveChild": "I can compare two reports of the same event, and ask questions that would help me find out more.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "Paper and pencils",
+    "Two colored pencils or highlighters",
+    "A spoon and an apple",
+    "8 to 10 small objects",
+    "3 cups",
+    "A large book to use as a screen",
+    "A timer"
+  ],
+  "vocabulary": [
+    { "word": "militia", "meaning": "Ordinary people who train to fight in an emergency." },
+    { "word": "witness", "meaning": "Someone who saw or heard something happen." },
+    { "word": "disperse", "meaning": "To spread out and leave." },
+    { "word": "provocation", "meaning": "Something done to make someone else angry or make them attack." },
+    { "word": "rebel", "meaning": "A person who fights against the government in charge." },
+    { "word": "evidence", "meaning": "Facts and clues that help show what is true." }
+  ],
+  "prerequisites": ["g4-h03-l01"],
+  "checks": [
+    {
+      "id": "g4-h03-l02-c1",
+      "prompt": "Say: 'Captain Parker and Major Pitcairn both wrote about Lexington. Tell me one thing their reports agree on and one thing they don't.'",
+      "lookFor": "Agree: each ordered his men not to fire, or the British soldiers fired. Disagree: whether the militia fired first.",
+      "ifNotYet": "Read one sentence from each report a day, side by side. Ask 'Same or different?' and add it to the three boxes.",
+      "standards": ["D2.His.10.3-5"],
+      "milestone": "Compares what two sources say about the same event."
+    },
+    {
+      "id": "g4-h03-l02-c2",
+      "prompt": "Say: 'You have both reports in front of you. What two questions would you ask to get closer to what really happened?'",
+      "lookFor": "Questions that point to evidence: who else was there, what each could see, when it was written, or what the writer wanted.",
+      "ifNotYet": "Act out a new 20-second scene, compare two reports of it, and ask 'What would you need to know to settle this?' Then go back to Lexington.",
+      "standards": ["D2.His.12.3-5"],
+      "milestone": "Asks useful questions about several sources."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-h03-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "One event, two reports",
+        "instructions_parent": "Keep the two reports folded for 1 to 4, and hand them over for 5. In 7 and 8, look for careful thinking about how we could know. There is no need to choose a side.",
+        "items": [
+          { "type": "problem", "text": "Who was John Parker? Who was John Pitcairn?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What order did both men say they gave?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "What is the biggest thing the two reports disagree about?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why did the colonists want their papers to reach London before General Gage's?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Look at the two reports. Copy one word or phrase from each that shows which side the writer was on.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw the green from above, with the militia, the soldiers and the wall. Mark a place where someone could stand and miss part of what happened.", "answer": "space", "space": 1.9 },
+          { "type": "problem", "text": "Two witnesses disagree about a bike crash. Zoe says, \"Then the truth must be exactly in the middle.\" What would you tell her?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Someone finds a letter written that week by a woman whose window faced the green. Write three questions you would ask about it before you trusted it.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Two men described the first shots of the Revolution, and their stories didn't match. How do historians handle that?", "show": [{ "text": "agree" }, { "text": "disagree" }, { "text": "don't know" }] },
+      {
+        "type": "choose",
+        "say": "Captain Parker and Major Pitcairn were on opposite sides at Lexington. What did both men say?",
+        "options": [
+          { "text": "My own side fired first" },
+          { "text": "I told my men not to fire" },
+          { "text": "Nobody was hurt" }
+        ],
+        "answer": 1,
+        "hints": ["What order did each say he gave?", "Neither man blamed his own side. Both said they had tried to stop something. What?"]
+      },
+      {
+        "type": "sort",
+        "say": "Whose side would use these words for the men on the green?",
+        "bins": [{ "text": "Colonists" }, { "text": "British officers" }],
+        "items": [
+          { "text": "our Militia", "bin": 0 },
+          { "text": "the rebels", "bin": 1 },
+          { "text": "our neighbors", "bin": 0 },
+          { "text": "men fighting their king", "bin": 1 }
+        ],
+        "hints": ["Which words sound friendly, and which sound like blame?", "A person who fights the government is a rebel to that government."]
+      },
+      {
+        "type": "choose",
+        "say": "Two honest people give different reports of a crash. What could explain it?",
+        "options": [
+          { "text": "They stood in different places" },
+          { "text": "One of them must be lying" },
+          { "text": "The crash didn't happen" }
+        ],
+        "answer": 0,
+        "hints": ["Could you see everything from one spot?", "Remember writing down what happened in the spoon scene. Did anyone lie?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which question would help most to find out who fired first at Lexington?",
+        "options": [
+          { "text": "What color was the captain's coat?" },
+          { "text": "How far is Lexington from London?" },
+          { "text": "Who else was there, and what did they see?" }
+        ],
+        "answer": 2,
+        "hints": ["Which answer could give you new evidence?", "Look for a question that leads to another witness."]
+      },
+      {
+        "type": "choose",
+        "say": "Why did the colonists rush their reports to London on a fast ship?",
+        "options": [
+          { "text": "To have their version heard first" },
+          { "text": "To win a sailing prize" },
+          { "text": "Because paper spoils at sea" }
+        ],
+        "answer": 0,
+        "hints": ["General Gage was sending a report too. What did it say?", "People often believe the first story they hear."]
+      },
+      {
+        "type": "choose",
+        "say": "Who fired the first shot at Lexington?",
+        "options": [
+          { "text": "The militia, for certain" },
+          { "text": "The British, for certain" },
+          { "text": "Historians still aren't sure" }
+        ],
+        "answer": 2,
+        "hints": ["Did the two reports agree on it?", "'We don't know' can be the most honest answer. Is there proof for either side?"]
+      },
+      { "type": "done", "say": "You can hold two reports side by side and stay fair.", "offscreen": "Ask two people about the same moment today. What matches? What doesn't?" }
+    ]
+  }
+}

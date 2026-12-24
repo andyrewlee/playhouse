@@ -1,0 +1,304 @@
+{
+  "id": "g8-h04-l04",
+  "order": 4,
+  "title": "Trade-offs we argue about",
+  "strand": "history",
+  "domain": "Economics",
+  "standards": [
+    "D2.Eco.2.6-8",
+    "D2.Eco.8.6-8",
+    "D2.Eco.15.6-8",
+    "D2.Civ.11.6-8"
+  ],
+  "objective": "Your child weighs a tariff and a higher minimum wage by their benefits and costs for different groups, using dated evidence. They spot external costs and benefits, state the best case for each side, and compare how a family, a town and Congress decide.",
+  "objectiveChild": "I can give the best case for both sides of a hard question, and say who gains, who pays and who decides.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "20 coins or counters",
+    "About 20 slips of paper",
+    "A coin and a timer",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {
+      "word": "trade-off",
+      "meaning": "Giving up one good thing to get another."
+    },
+    {
+      "word": "tariff",
+      "meaning": "A tax on goods from other countries."
+    },
+    {
+      "word": "external cost",
+      "meaning": "A cost that lands on someone outside the deal."
+    },
+    {
+      "word": "external benefit",
+      "meaning": "A benefit that reaches someone outside the deal."
+    },
+    {
+      "word": "minimum wage",
+      "meaning": "The lowest hourly pay the law allows."
+    },
+    {
+      "word": "alternative",
+      "meaning": "Another choice you could make."
+    }
+  ],
+  "prerequisites": [
+    "g8-h04-l03"
+  ],
+  "checks": [
+    {
+      "id": "g8-h04-l04-c1",
+      "prompt": "Say: 'A town could build a bigger road, run more buses or do nothing about traffic. Who gains and who pays for each? Include somebody who isn't using the road.'",
+      "lookFor": "Compares at least two choices by their effect on different groups, and names an external cost or benefit, such as noise, cleaner air or quieter streets.",
+      "ifNotYet": "Take one real plan and fill in 'who gains, who pays, who wasn't asked' each day.",
+      "standards": [
+        "D2.Eco.2.6-8",
+        "D2.Eco.8.6-8"
+      ],
+      "milestone": "Weighs public choices fairly and knows who decides."
+    },
+    {
+      "id": "g8-h04-l04-c2",
+      "prompt": "Say: 'Give me the strongest case for a tariff on imported shoes, then the strongest case against.'",
+      "lookFor": "For: jobs, skills or towns at home, or fair competition. Against: higher prices for buyers, tariffs in return. Neither side sounds foolish.",
+      "ifNotYet": "Read the washing machine cards again and make one more argument for the weaker pile.",
+      "standards": [
+        "D2.Eco.15.6-8"
+      ],
+      "milestone": "Weighs public choices fairly and knows who decides."
+    },
+    {
+      "id": "g8-h04-l04-c3",
+      "prompt": "Say: 'A new rule about noise: how would it be decided in our family, in our town and in Congress?'",
+      "lookFor": "Describes three procedures, such as talking it over, a council vote after a hearing, and votes in two houses with a president's signature, and says why they differ.",
+      "ifNotYet": "Follow one real decision in the news and note each step that it goes through.",
+      "standards": [
+        "D2.Civ.11.6-8"
+      ],
+      "milestone": "Weighs public choices fairly and knows who decides."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g8-h04-l04.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Trade-offs we argue about",
+        "instructions_parent": "In 4, ask your child to count the zeros again. In 7, score the fairness of both cases, not the choice.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "What is an external cost? What is an external benefit? Give an example of each that isn't in the lesson.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "What is a tariff? Who usually gains from one, and who usually pays?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Why did the price of dryers go up when only washers had a tariff?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "A tariff on bicycles raises prices by $20 each. People buy 100,000 bikes, and 200 jobs are saved. What is the total extra cost to buyers? What is the cost for each job?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Draw a chart with three groups touched by a higher minimum wage. Show with arrows whether each one probably gains, loses, or could do either.",
+            "answer": "space",
+            "space": 1.8
+          },
+          {
+            "type": "problem",
+            "text": "How would each of these decide on a new rule: a family, a town and Congress? Give one difference that matters.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Your city may charge drivers $5 to enter downtown. Write the best case for it and the best case against it, then your own decision.",
+            "answer": "lines",
+            "lines": 6
+          },
+          {
+            "type": "problem",
+            "text": "\"The study proves that all tariffs are wrong.\" What is the problem with that sentence?",
+            "answer": "lines",
+            "lines": 2
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Two good things. You can't have all of both. What do you give up?",
+        "show": [
+          {
+            "text": "gain"
+          },
+          {
+            "text": "cost"
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is it an external cost or an external benefit?",
+        "bins": [
+          {
+            "text": "External cost"
+          },
+          {
+            "text": "External benefit"
+          }
+        ],
+        "items": [
+          {
+            "text": "smoke drifting over a town",
+            "bin": 0
+          },
+          {
+            "text": "a neighbor's tree that shades you",
+            "bin": 1
+          },
+          {
+            "text": "a loud party next door",
+            "bin": 0
+          },
+          {
+            "text": "bees that help the next farm",
+            "bin": 1
+          }
+        ],
+        "hints": [
+          "Is the person outside the deal better off or worse off?",
+          "Ask who would say thank you, and who would complain."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is a tariff?",
+        "options": [
+          {
+            "text": "A tax on goods from other countries"
+          },
+          {
+            "text": "A ban on all trade"
+          },
+          {
+            "text": "A gift to shoppers"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "It's collected when goods come into the country.",
+          "It usually makes imported things cost more."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "After the 2018 tariff on washing machines, dryers cost more too. Why?",
+        "options": [
+          {
+            "text": "Dryers had a tariff as well"
+          },
+          {
+            "text": "Shops sell them in pairs at matching prices"
+          },
+          {
+            "text": "Dryers got better"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "What do people often buy with a washer?",
+          "Shops spread the extra cost over both."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the fairest way to describe someone who disagrees with you?",
+        "options": [
+          {
+            "text": "They haven't thought about it"
+          },
+          {
+            "text": "They want to hurt people"
+          },
+          {
+            "text": "They care most about a different good thing"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Which one would they agree with?",
+          "Most hard questions are between two good things."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which question can evidence answer by itself?",
+        "options": [
+          {
+            "text": "Did prices go up after the tariff?"
+          },
+          {
+            "text": "Is a town's way of life worth higher prices?"
+          },
+          {
+            "text": "What matters most?"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Which one could you measure?",
+          "The other two depend on what you value."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the path of a law in Congress in order.",
+        "items": [
+          {
+            "text": "Someone writes a bill"
+          },
+          {
+            "text": "Both houses vote for it"
+          },
+          {
+            "text": "The president signs it"
+          },
+          {
+            "text": "It takes effect"
+          }
+        ],
+        "hints": [
+          "It starts as an idea on paper.",
+          "The signature comes after the votes."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You gave both sides their best case. That's rare.",
+        "offscreen": "What do you two disagree about? Swap sides for one minute."
+      }
+    ]
+  }
+}

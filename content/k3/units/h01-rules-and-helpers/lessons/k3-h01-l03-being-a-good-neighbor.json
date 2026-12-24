@@ -1,0 +1,99 @@
+{
+  "id": "k3-h01-l03",
+  "order": 3,
+  "title": "Being a good neighbor",
+  "strand": "history",
+  "domain": "Civics",
+  "standards": ["D2.Civ.7.K-2"],
+  "objective": "Your child acts out helping, sharing, telling the truth and taking turns in a group such as story time, and then does one real kind thing for someone. They tell how it helps the other person.",
+  "objectiveChild": "I can show what a good neighbor does.",
+  "durationMin": 18,
+  "sessions": 2,
+  "materials": ["A bag of rolled-up socks", "Four small toy people or animals", "A picture book", "A few blocks", "A die", "7 coins", "Paper and crayons"],
+  "vocabulary": [
+    { "word": "neighbor", "meaning": "Someone who lives near you or shares a place with you." },
+    { "word": "honest", "meaning": "Telling the truth, even when it's hard." },
+    { "word": "share", "meaning": "To let others have some or have a turn." }
+  ],
+  "prerequisites": ["k3-h01-l02"],
+  "checks": [
+    {
+      "id": "k3-h01-l03-c1",
+      "prompt": "Set two toys in front of a book. Say: 'It's story time. Duck can't see because Bear is in front. Show me what a good neighbor would do.'",
+      "lookFor": "Makes Bear move over, make room or ask Duck what would help, and tells how Duck feels after.",
+      "ifNotYet": "Act out one tiny problem with toys each evening. Have your child be the toy with the problem first, then the helper.",
+      "standards": ["D2.Civ.7.K-2"],
+      "milestone": "Shows helping, sharing, honesty and turn-taking in a group."
+    },
+    {
+      "id": "k3-h01-l03-c2",
+      "prompt": "Say: 'You rip a page in a library book, and nobody sees. What could you do? Why?'",
+      "lookFor": "Tells the librarian or a grown-up, or offers to help fix it, and says something about honesty or the next reader.",
+      "ifNotYet": "When something small breaks at home, tell your own mistake out loud: 'I did that. Here's how I'll fix it.' Ask again in a few days.",
+      "standards": ["D2.Civ.7.K-2"],
+      "milestone": "Shows helping, sharing, honesty and turn-taking in a group."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-h01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Being a good neighbor",
+        "instructions_parent": "Read each one aloud. Have two toys and one block ready for number 1. Your child shows, circles, draws or tells, and you can write down their words.",
+        "items": [
+          { "type": "oral", "text": "Show me, with two toys, how to share one block." },
+          { "type": "choice", "text": "You knocked over Ana's tower by mistake. What should you do first?", "choices": ["hide", "tell her and help", "laugh"] },
+          { "type": "problem", "text": "Draw a good neighbor helping someone.", "answer": "space", "space": 2.0 },
+          { "type": "oral", "text": "Someone takes every book from a free book box and never brings any back. What happens to the next person?" },
+          { "type": "oral", "text": "You're at story time. A new boy is standing alone by the door. What could you do? Why?" }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 5,
+    "screens": [
+      { "type": "show", "say": "Good neighbors help, share and tell the truth. Let's see what you would do.", "show": [{ "picture": "home" }, { "picture": "hug" }] },
+      {
+        "type": "choose",
+        "say": "A neighbor's grocery bag rips, and apples roll everywhere. What would a good neighbor do?",
+        "options": [{ "text": "Help pick them up" }, { "text": "Eat one" }, { "text": "Walk away" }],
+        "answer": 0,
+        "hints": ["What does the neighbor need right now?", "Which one gets the apples back in a bag?"]
+      },
+      {
+        "type": "choose",
+        "say": "You broke a friend's crayon by accident, and nobody saw. What is honest?",
+        "options": [{ "text": "Hide it" }, { "text": "Blame the dog" }, { "text": "Say, I broke it. I'm sorry." }],
+        "answer": 2,
+        "hints": ["Which one is the truth?", "Being honest means you tell, even when nobody saw."]
+      },
+      {
+        "type": "choose",
+        "say": "Bear keeps the ball all day long. How does Duck feel?",
+        "options": [{ "picture": "happy" }, { "picture": "sad" }],
+        "answer": 1,
+        "hints": ["Did Duck get a turn?", "How would you feel if you waited all day?"]
+      },
+      {
+        "type": "order",
+        "say": "Oops, you spilled a friend's milk! Put it in order.",
+        "items": [{ "text": "The milk spills" }, { "text": "You tell your friend" }, { "text": "You clean it up together" }],
+        "hints": ["What happened before anything else?", "First the spill. Before you can fix it together, your friend needs to know."]
+      },
+      {
+        "type": "sort",
+        "say": "Who is being a good neighbor at the library?",
+        "bins": [{ "text": "Good neighbor" }, { "text": "Not yet" }],
+        "items": [
+          { "text": "Makes room on the rug", "bin": 0 },
+          { "text": "Draws in the books", "bin": 1 },
+          { "text": "Waits for a turn", "bin": 0 },
+          { "text": "Grabs a book from someone", "bin": 1 }
+        ],
+        "hints": ["Would the next person be glad?", "Think about the others at the library. Does this help them or make it harder?"]
+      },
+      { "type": "done", "say": "You know how to be a good neighbor!", "offscreen": "Do one small kind thing before supper. See if anyone notices." }
+    ]
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "id": "g8-l01-l05",
+  "order": 5,
+  "title": "Commas, ellipses and dashes for pauses, breaks and omissions",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.8.2.a", "L.8.2.b"],
+  "objective": "Your child uses punctuation to show a pause or a break: a comma for a short, natural pause (Well, I suppose so), an ellipsis for trailing off, hesitating or building suspense (I was going to call you, but... never mind), and a dash for a sudden break or interruption (I was going to call you--wait, is that smoke?). They also use an ellipsis to show that words have been left out of a quotation (The world will little note ... what we say here), and they check that a shortened quotation keeps the writer's meaning. In this program a dash is typed as two hyphens; by hand it is one long line.",
+  "objectiveChild": "I can use commas, ellipses and dashes to show pauses and breaks, and use an ellipsis to show words left out of a quotation.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A phone stopwatch",
+    "Index cards",
+    "A marker",
+    "A strip of paper",
+    "Scissors",
+    "Tape",
+    "Sticky notes",
+    "Lined paper",
+    "A pencil",
+    "A red pencil",
+    "A short paragraph from a book or article your child is reading"
+  ],
+  "vocabulary": [
+    {"word": "pause", "meaning": "A short stop in a sentence, often shown with a comma: Honestly, I forgot."},
+    {"word": "ellipsis", "meaning": "Three periods in a row (...). It shows a speaker trailing off or hesitating, or it shows that words were left out of a quotation."},
+    {"word": "dash", "meaning": "A long line that shows a sudden break, an interruption or a dramatic side comment. In this program it is typed as two hyphens: like--this."},
+    {"word": "interruption", "meaning": "A break when a speaker is cut off or suddenly changes direction: Don't touch the--"},
+    {"word": "omission", "meaning": "Something left out. An ellipsis marks an omission in a quotation."},
+    {"word": "quotation", "meaning": "Someone's exact words, inside quotation marks. You may shorten a quotation only if you show the cut and keep the meaning."}
+  ],
+  "prerequisites": ["g8-l01-l04"],
+  "checks": [
+    {
+      "id": "g8-l01-l05-c1",
+      "prompt": "Write: 'We opened the box and inside was nothing.' Ask your child to punctuate it twice, once with a dash for a sudden break and once with an ellipsis for slow suspense, and to explain how each one sounds different.",
+      "lookFor": "We opened the box and inside was--nothing (a quick, sharp break, like a surprise). We opened the box and inside was... nothing (a slow, drawn-out pause, like suspense or disappointment). Your child explains the difference in timing and feeling.",
+      "ifNotYet": "Play Read it like the mark for a few days with three lines a day, reading each aloud with the pause its mark calls for.",
+      "standards": ["L.8.2.a"],
+      "milestone": "Secure: both versions punctuated correctly, with the difference explained."
+    },
+    {
+      "id": "g8-l01-l05-c2",
+      "prompt": "Write this line from Abraham Lincoln's Gettysburg Address (1863): 'The world will little note, nor long remember what we say here, but it can never forget what they did here.' Ask your child to quote it without the words nor long remember, using an ellipsis, and to check that the meaning stayed the same.",
+      "lookFor": "The world will little note ... what we say here, but it can never forget what they did here. The ellipsis replaces the cut words (with the comma), the sentence still reads correctly, and the meaning is unchanged.",
+      "ifNotYet": "For a few days, your child shortens one long sentence from a book by cutting a phrase in the middle, marks the cut with an ellipsis, and reads both versions aloud to check the meaning.",
+      "standards": ["L.8.2.b"],
+      "milestone": "Secure: the ellipsis in the right place and the sentence still correct."
+    },
+    {
+      "id": "g8-l01-l05-c3",
+      "prompt": "Write a review: 'This phone is not worth the money, even though the camera is excellent.' Then write an ad that quotes it: 'This phone is ... excellent.' Ask: 'Is the ad's quotation honest? Explain.'",
+      "lookFor": "No. The ellipsis is placed correctly, but the cut changes the meaning: the reviewer said the phone is not worth the money and praised only the camera. An ellipsis may leave words out but must never change what the writer meant.",
+      "ifNotYet": "For a few days, look at movie posters, book covers or ads with quoted praise together, and talk about what the full review might have said.",
+      "standards": ["L.8.2.b"],
+      "milestone": "Secure: says it is dishonest because the meaning changed."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-l01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Commas, ellipses and dashes for pauses, breaks and omissions",
+        "instructions_parent": "Your child works through the page and writes each answer on the lines. For 1 to 5, your child adds the mark in the printed sentence and writes the reason on the line.",
+        "items": [
+          {"type": "info", "text": "For 1 to 5, add the mark that fits (comma, ellipsis or dash) and give the reason."},
+          {"type": "problem", "text": "Actually I changed my mind about the movie.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "If only I had studied a little more", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Grandpa's old truck the one with no heater finally died.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "I reached into the bag and pulled out a snake?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "\"Wait don't hang up!\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Shorten with an ellipsis, cutting the words in brackets: \"The museum, [which opened in 1923 and was rebuilt after a fire,] holds over two thousand paintings.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Shorten with an ellipsis, cutting the words in brackets: \"Bats are not blind, [as many people believe,] and some species can see quite well.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A review of the Lakeview Diner says: \"The food is fresh, but the service is terribly slow.\" A blog post quotes it as: \"The food is fresh ... the service is ... slow.\" Is it honest? Why?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Write two lines of dialogue: one where a speaker is interrupted, and one where a speaker trails off.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Explain the difference between \"We won--barely.\" and \"We won... barely.\"", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "A comma is a short pause. An ellipsis trails off. A dash breaks in suddenly. Here a dash is typed as two hyphens.", "show": {"text": "Comma: Well, I guess so. Ellipsis: I guess... so. Dash: I guess--wait, what was that?"}},
+      {
+        "type": "choose",
+        "say": "Which line shows a speaker being cut off suddenly?",
+        "options": [{"text": "\"Don't step on the rake,\" Dad said."}, {"text": "\"Don't step on the--\" Too late."}, {"text": "\"Don't step on the...\" Jo's voice faded."}],
+        "answer": 1,
+        "hints": ["Which mark shows a sharp, sudden break rather than a slow fade?", "An ellipsis fades out. A dash stops short."]
+      },
+      {
+        "type": "choose",
+        "say": "Which line shows a speaker trailing off because they are unsure?",
+        "options": [{"text": "I thought the answer was--hey, look at that!"}, {"text": "I thought the answer was seven."}, {"text": "I thought the answer was... actually, I don't know."}],
+        "answer": 2,
+        "hints": ["Which line sounds like someone slowing down and losing confidence?", "Three periods in a row show a pause that trails off."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence uses commas correctly to set off a short pause in the middle?",
+        "options": [{"text": "The answer, I think, is twelve."}, {"text": "The answer I think, is twelve."}, {"text": "The answer, I think is twelve."}],
+        "answer": 0,
+        "hints": ["I think interrupts the sentence. How many commas does an interruption in the middle need?", "Put one comma before the interrupting words and one after them."]
+      },
+      {
+        "type": "choose",
+        "say": "The full sentence is: The fire, which started in a bakery on Pudding Lane, burned for four days. Which quotation shows correctly that words were left out?",
+        "options": [{"text": "\"The fire burned for four days.\""}, {"text": "\"The fire ... burned for four days.\""}, {"text": "\"The fire, which started in a bakery ... days.\""}],
+        "answer": 1,
+        "hints": ["When you leave words out of a quotation, you must show the gap. Which choices show it?", "The shortened sentence still has to make sense when you read it aloud."]
+      },
+      {
+        "type": "choose",
+        "say": "The full review is: The ending is not believable, and the acting is weak, but the costumes are stunning. Which shortened quotation is honest?",
+        "options": [{"text": "\"The ending is ... believable.\""}, {"text": "\"The acting is ... stunning.\""}, {"text": "\"The ending is not believable ... but the costumes are stunning.\""}],
+        "answer": 2,
+        "hints": ["An honest cut leaves out words but keeps the writer's meaning. What did the reviewer really think of the ending and the acting?", "Two of the choices turn a complaint into praise."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence uses dashes correctly for a sudden side comment?",
+        "options": [{"text": "My brother--who never cleans, washed the car."}, {"text": "My brother--who never cleans--washed the car."}, {"text": "My--brother who never cleans--washed the car."}],
+        "answer": 1,
+        "hints": ["The side comment is who never cleans. Where does it start and stop?", "A side comment in the middle needs the same mark on both sides."]
+      },
+      {"type": "done", "say": "You used commas, ellipses and dashes to show pauses and breaks, and an ellipsis to show words left out.", "offscreen": "Say one sentence that trails off and one that gets interrupted. Then write both with the right marks."}
+    ]
+  }
+}

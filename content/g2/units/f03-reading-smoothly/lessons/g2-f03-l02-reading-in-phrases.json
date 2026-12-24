@@ -1,0 +1,114 @@
+{
+  "id": "g2-f03-l02",
+  "order": 2,
+  "title": "Reading in phrases",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.2.4.b"],
+  "objective": "Your child learns to read aloud accurately and at a good rate: every word and ending right, long words broken into chunks, and words grouped into phrases instead of read one at a time. Your child learns that a good rate sounds like talking, pausing a little at commas and slowing down only at a hard part.",
+  "objectiveChild": "I can read every word right and read in phrases, at a pace that sounds like talking.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The reading passage in this lesson, copied out in big print with space between the lines",
+    "A strip of paper with the story's first sentence on it",
+    "A pencil",
+    "An index card or bookmark to slide under each line",
+    "13 index cards or paper slips for phrase cards",
+    "A favorite picture book"
+  ],
+  "vocabulary": [
+    {"word": "phrase", "meaning": "A small group of words that go together, like on a cool fall morning."},
+    {"word": "rate", "meaning": "How fast you read. A good rate sounds like talking, not like a robot or a race car."},
+    {"word": "accurate", "meaning": "Exactly right. Accurate reading says every word just as it is on the page."}
+  ],
+  "prerequisites": ["g2-f03-l01", "g2-f01-l05"],
+  "checks": [
+    {
+      "id": "g2-f03-l02-c1",
+      "prompt": "Your child reads the part of The Corn Maze from 'Then Theo spotted' to 'Rosa did not know.' aloud. Keep a tally of words skipped, added or read wrong and not fixed, and listen for phrases.",
+      "lookFor": "No more than 2 uncorrected mistakes, every ending read (spotted, dashed, looked), and words grouped in phrases at a talking pace, with small pauses at commas.",
+      "ifNotYet": "Draw scoops under the phrases in pencil and have your child read along the scoops for a few days. Then read the same part again without the scoops and compare the tally.",
+      "standards": ["RF.2.4.b"],
+      "milestone": "Secure: 2 or fewer uncorrected mistakes and phrased reading on a first read of a new part."
+    },
+    {
+      "id": "g2-f03-l02-c2",
+      "prompt": "Write: 'After lunch, the twins raced down the hill to feed the ducks at the pond.' 'Read this to me at a talking pace.'",
+      "lookFor": "Every word right, a small pause at the comma, and phrases such as 'down the hill' and 'at the pond' read together, not word by word.",
+      "ifNotYet": "Read it to your child in phrases first, then together, then your child alone. Do one new sentence like this each day.",
+      "standards": ["RF.2.4.b"],
+      "milestone": "Secure: the sentence read accurately and in phrases on the first or second try."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-f03-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Reading in phrases",
+        "instructions_parent": "First your child rereads The Corn Maze, printed here. For 1 to 6 they draw scoops under the phrases, then read each sentence aloud at a talking pace while you keep a tally of uncorrected mistakes. Do 7 to 9 aloud.",
+        "items": [
+          {"type": "passage", "part": "The Corn Maze"},
+          {"type": "problem", "text": "The corn was tall and green.", "big": true, "answer": "none"},
+          {"type": "problem", "text": "At the gate, a farmer gave Rosa a map.", "big": true, "answer": "none"},
+          {"type": "problem", "text": "On Saturday morning, Wen and her grandma walked to the farmers market.", "big": true, "answer": "none"},
+          {"type": "problem", "text": "Rosa unfolded the map and traced the path.", "big": true, "answer": "none"},
+          {"type": "problem", "text": "After soccer practice, Farah drank a whole bottle of cold water.", "big": true, "answer": "none"},
+          {"type": "problem", "text": "Slowly and carefully, Dev carried the birthday cake with seven candles to the table.", "big": true, "answer": "none"},
+          {"type": "oral", "text": "The page says: \"Rosa unfolded the map.\" Read this: \"Rosa folded the map.\" What is different?"},
+          {"type": "oral", "text": "The page says: \"They walked back slowly.\" Read this: \"They walked back.\" What is missing?"},
+          {"type": "oral", "text": "Read the last four lines of the story to a toy or a pet, at a talking pace, with no tally."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Smooth readers read in phrases, little groups of words that go together. A comma means a tiny pause.", "show": {"text": "On a cool fall morning, / Rosa and Theo / went to the farm."}},
+      {
+        "type": "choose",
+        "say": "Which way splits the sentence into phrases that go together?",
+        "options": [{"text": "The corn stalks / were taller / than Dad."}, {"text": "The corn / stalks were / taller than / Dad."}, {"text": "The / corn stalks were taller than / Dad."}],
+        "answer": 0,
+        "hints": ["Say each way out loud. Which one sounds like talking?", "What were taller than Dad? Keep those words together."]
+      },
+      {
+        "type": "choose",
+        "say": "The page says: Rosa unfolded the map. Which reading is exactly right?",
+        "options": [{"text": "Rosa folded the map."}, {"text": "Rosa unfolded a map."}, {"text": "Rosa unfolded the map."}],
+        "answer": 2,
+        "hints": ["Look at the start of the long word. Is there a prefix?", "Now check the word just before map. Is it a or the?"]
+      },
+      {
+        "type": "choose",
+        "say": "The page says: Then Theo spotted a bright orange pumpkin. Ana read: Then Theo spotted an orange pumpkin. What did Ana do?",
+        "options": [{"text": "She skipped a word."}, {"text": "She read an ending wrong."}, {"text": "She read every word right."}],
+        "answer": 0,
+        "hints": ["Point to each word on the page while you say Ana's words. Where does your finger get stuck?", "Look at the words between a and orange."]
+      },
+      {
+        "type": "choose",
+        "say": "What should your voice do at a comma?",
+        "options": [{"text": "stop and start a new sentence"}, {"text": "take a tiny pause"}, {"text": "go faster"}],
+        "answer": 1,
+        "hints": ["A period ends a sentence. Does a comma end a sentence?", "Read: When she caught up, she looked around. Where did your voice rest for a moment?"]
+      },
+      {
+        "type": "choose",
+        "say": "How fast should you read a story out loud?",
+        "options": [{"text": "as fast as you can"}, {"text": "one word at a time, with a stop after each"}, {"text": "like talking, slowing down at a hard part"}],
+        "answer": 2,
+        "hints": ["Would a listener understand you if you raced?", "Would a story be fun to hear if it stopped after every word?"]
+      },
+      {
+        "type": "order",
+        "say": "Put the phrases in order to make the sentence: At the first scarecrow, they turned left and walked on.",
+        "items": [{"text": "At the first scarecrow,"}, {"text": "they turned left"}, {"text": "and walked on."}],
+        "hints": ["Which phrase starts with a capital letter? It goes first.", "Which phrase has the period? It goes last."]
+      },
+      {"type": "say-aloud", "say": "Read this to your grown-up in phrases, at a talking pace: When she caught up, she looked around. There was corn on every side.", "hints": ["Read it once, sliding your finger under each phrase: When she caught up, / she looked around.", "Now read it again, a little smoother, with a tiny pause at the comma."]},
+      {"type": "done", "say": "You read in phrases, and every word was right! Now let's read away from the screen.", "offscreen": "Read The Corn Maze to someone at home. Read it in phrases, like you are telling the story."}
+    ]
+  }
+}

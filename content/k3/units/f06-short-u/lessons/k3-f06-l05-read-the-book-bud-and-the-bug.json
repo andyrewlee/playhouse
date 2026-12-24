@@ -1,0 +1,272 @@
+{
+  "id": "k3-f06-l05",
+  "order": 5,
+  "title": "Read the book: Bud and the Bug",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 18,
+  "standards": ["RF.K.4"],
+  "objective": "Your child reads the 8-page decodable book 'Bud and the Bug' themselves, blending short a, i, o and u words and reading the snap words (including look, said, you and have) in a snap, reads the talking parts with expression, and retells the story, including where the bug went and how it ended.",
+  "objectiveChild": "I can read the book Bud and the Bug and tell where the bug went.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Decodable mini-book 'Bud and the Bug' (fold and staple)",
+    "Last unit's mini-book 'Hop, Dog, Hop'",
+    "Sight word cards: the 16 snap words so far",
+    "Word cards: Bud, kid, Dot, Pat, sun, bug, mug, rug, hid, dug, up, nap, Mom",
+    "Letter tiles",
+    "Sticky notes",
+    "Crayons",
+    "A paper bug",
+    "5 index cards",
+    "A mug",
+    "A cup",
+    "A towel or small rug",
+    "A plastic tub",
+    "A hat",
+    "A clean old sock"
+  ],
+  "manipulatives": ["k3-pr-decodable-books", "k3-pr-sight-word-cards", "k3-pr-word-cards"],
+  "vocabulary": [
+    {"word": "kid", "meaning": "A child, like you."},
+    {"word": "rug", "meaning": "A soft cloth that covers part of the floor."},
+    {
+      "word": "dug",
+      "meaning": "Moved things out of the way to make a hole, like digging. Yesterday Bud dug."
+    }
+  ],
+  "checks": [
+    {
+      "id": "k3-f06-l05-c1",
+      "prompt": "Open to page 4. 'Read this page.'",
+      "lookFor": "Bud ran to the mug. The bug hid in a rug.",
+      "ifNotYet": "Echo read for two more days and practice missed words on cards, then recheck.",
+      "standards": ["RF.K.4"],
+      "milestone": "Both pages read with no more than 1 uncorrected error each, and both questions answered."
+    },
+    {
+      "id": "k3-f06-l05-c2",
+      "prompt": "Open to page 8. 'Read this page.'",
+      "lookFor": "\"Pat, you have a bug!\" said Mom. Pat and the bug had a nap.",
+      "ifNotYet": "Echo read for two more days and practice missed words on cards, then recheck.",
+      "standards": ["RF.K.4"],
+      "milestone": "Both pages read with no more than 1 uncorrected error each, and both questions answered."
+    },
+    {
+      "id": "k3-f06-l05-c3",
+      "prompt": "'Who said \"Look in the rug\"?'",
+      "lookFor": "Mom",
+      "ifNotYet": "Echo read for two more days and practice missed words on cards, then recheck.",
+      "standards": ["RF.K.4"],
+      "milestone": "Both pages read with no more than 1 uncorrected error each, and both questions answered."
+    },
+    {
+      "id": "k3-f06-l05-c4",
+      "prompt": "'Tell me the story: first, next, then, last.'",
+      "lookFor": "Bud saw a bug, it sat on a mug, hid in the rug, Bud dug, and the bug landed on Pat. Pat and the bug had a nap.",
+      "ifNotYet": "Echo read for two more days and practice missed words on cards, then recheck.",
+      "standards": ["RF.K.4"],
+      "milestone": "Both pages read with no more than 1 uncorrected error each, and both questions answered."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f06-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Bud and the Bug: After Reading",
+        "instructions_parent": "Read each direction to your child. They read the sentences themselves (they are from the book) and draw. For the matching, they read each word and draw a line to its picture. The last box is for them to draw where they think the bug will go next and write a word about it.",
+        "items": [
+          {
+            "type": "read-sentence",
+            "sentence": "The bug sat on a mug.",
+            "prompt": "Read it. Draw it."
+          },
+          {
+            "type": "read-sentence",
+            "sentence": "\"Pat, you have a bug!\" said Mom.",
+            "prompt": "Read it. Draw it."
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Read the word. Draw a line to the picture.",
+            "left": ["kid", "rug", "sun"],
+            "right": ["pic:sun", "pic:kid", "pic:rug"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Where will the bug go next? Draw it. Write a word.",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-decodable-books", "k3-pr-sight-word-cards", "k3-pr-word-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Warm up with your snap words. Listen. Tap the word I say. Tap the word: you.",
+        "word": "you",
+        "options": [{"text": "my"}, {"text": "you"}, {"text": "to"}],
+        "answer": 1,
+        "hints": [
+          "Look at the first letter of each word. you starts with y. Which words start with y?",
+          "Now look at the last letter. you ends with u. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: said.",
+        "word": "said",
+        "options": [{"text": "said"}, {"text": "sad"}, {"text": "see"}],
+        "answer": 0,
+        "hints": [
+          "Look at the first letter of each word. said starts with s. Which words start with s?",
+          "Now check every letter, one at a time: s, a, i, d. Which word has all of them?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read each word from the book. Tap its picture.",
+        "word": "kid",
+        "options": [{"picture": "kit"}, {"picture": "kid"}, {"picture": "lid"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read each word from the book. Tap its picture.",
+        "word": "bug",
+        "options": [{"picture": "bag"}, {"picture": "bug"}, {"picture": "bus"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read each word from the book. Tap its picture.",
+        "word": "mug",
+        "options": [{"picture": "mug"}, {"picture": "mop"}, {"picture": "map"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read each word from the book. Tap its picture.",
+        "word": "rug",
+        "options": [{"picture": "rat"}, {"picture": "ram"}, {"picture": "rug"}],
+        "answer": 2,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read each word from the book. Tap its picture.",
+        "word": "sun",
+        "options": [{"picture": "sun"}, {"picture": "sit"}, {"picture": "sad"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "story",
+        "say": "Let's read Bud and the Bug! Point to each word. Bud and the Bug",
+        "pages": [
+          {
+            "say": "Bud is a kid. Bud and Dot sat in the sun.",
+            "text": "Bud is a kid. Bud and Dot sat in the sun.",
+            "picture": "kid"
+          },
+          {
+            "say": "Look! Bud can see a bug. It is a big bug.",
+            "text": "Look! Bud can see a bug. It is a big bug.",
+            "picture": "bug"
+          },
+          {"say": "The bug sat on a mug.", "text": "The bug sat on a mug.", "picture": "mug"},
+          {
+            "say": "Bud ran to the mug. The bug hid in a rug.",
+            "text": "Bud ran to the mug. The bug hid in a rug.",
+            "picture": "rug"
+          },
+          {"say": "\"Look in the rug,\" said Mom.", "text": "\"Look in the rug,\" said Mom."},
+          {
+            "say": "Bud dug and dug in the rug. Dot dug and dug.",
+            "text": "Bud dug and dug in the rug. Dot dug and dug.",
+            "picture": "dig"
+          },
+          {
+            "say": "Up, up, up! The bug is on Pat!",
+            "text": "Up, up, up! The bug is on Pat!",
+            "picture": "up"
+          },
+          {
+            "say": "\"Pat, you have a bug!\" said Mom. Pat and the bug had a nap.",
+            "text": "\"Pat, you have a bug!\" said Mom. Pat and the bug had a nap."
+          }
+        ]
+      },
+      {
+        "type": "order",
+        "say": "What happened first, next and last? Put them in order.",
+        "items": [
+          {"picture": "mug", "text": "The bug sat on a mug."},
+          {"picture": "rug", "text": "The bug hid in a rug."},
+          {"picture": "cat", "text": "The bug is on Pat!"}
+        ],
+        "hints": [
+          "What happened at the very start?",
+          "What happened at the very end? Put that last, then fill in the middle."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Answer a question about the book. Who is Bud?",
+        "options": [{"picture": "kid"}, {"picture": "bug"}, {"picture": "cat"}],
+        "answer": 0,
+        "hints": [
+          "Think back to the book. What happened in that part?",
+          "Find that page and read it again. What does it say?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Where did the bug hide?",
+        "options": [{"text": "in a cup"}, {"text": "in a rug"}, {"text": "in a hat"}],
+        "answer": 1,
+        "hints": [
+          "Think back to the book. What happened in that part?",
+          "Find that page and read it again. Which answer does it give?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What did Mom say?",
+        "options": [{"text": "You have a bug!"}, {"text": "I like the sun!"}],
+        "answer": 0,
+        "hints": [
+          "Think back to the book. What happened in that part?",
+          "Find that page and read it again. Which answer does it give?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Act it out: Your child is Bud and you are Mom (or the other way round). Read each page and act it: put the bug on the mug, hide it in the rug, dig, and pop it up onto Pat (a toy cat or a pillow). Say Mom's lines with feeling."
+      }
+    ]
+  }
+}

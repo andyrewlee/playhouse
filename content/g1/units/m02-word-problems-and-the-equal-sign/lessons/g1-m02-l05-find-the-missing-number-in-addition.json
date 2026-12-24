@@ -1,0 +1,183 @@
+{
+  "id": "g1-m02-l05",
+  "order": 5,
+  "title": "Find the missing number in addition",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["1.OA.D.8", "MP7"],
+  "objective": "Your child finds the unknown number in an addition equation with three numbers, wherever the unknown is: 6 + 6 = ?, 8 + ? = 11, ? + 4 = 9, and with the total first, as in 15 = 9 + ?. They count on, use a ten or think of a fact they know, and check by reading the finished equation to see that it is true.",
+  "objectiveChild": "I can find the missing number in an addition equation and check that it makes the equation true.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A mug or yogurt tub you can't see through",
+    "20 buttons or dried beans",
+    "Sticky notes",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "unknown", "meaning": "The number we don't know yet, shown with a ? or a box."},
+    {
+      "word": "missing number",
+      "meaning": "The number that goes in the empty spot to make the equation true."
+    },
+    {"word": "count on", "meaning": "Start at a number and count up from there."}
+  ],
+  "prerequisites": ["g1-m02-l04", "g1-m01-l04"],
+  "checks": [
+    {
+      "id": "g1-m02-l05-c1",
+      "prompt": "Write 8 + ? = 11. Say: 'What number makes this true? How do you know?'",
+      "lookFor": "3, by counting on from 8 to 11 or thinking '8 and 2 is 10, and 1 more'. Your child reads 8 + 3 = 11 to check.",
+      "ifNotYet": "Play Cup Count On: 8 counters showing, some hidden under the cup, 11 in all. Count on from 8 to 11 and lift the cup to check. Do a few each day for a week.",
+      "standards": ["1.OA.D.8"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g1-m02-l05-c2",
+      "prompt": "Write 6 + 6 = ? and then ? + 4 = 9. Say: 'What is the missing number in each?'",
+      "lookFor": "12, then 5. Your child does not answer 13 for the second one by adding 4 and 9.",
+      "ifNotYet": "For ? + 4 = 9, put 4 counters out and add counters one at a time until there are 9. Ask 'Is the 9 a part or the total?'",
+      "standards": ["1.OA.D.8"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g1-m02-l05-c3",
+      "prompt": "Write 15 = 9 + ?. Say: 'What number goes in the box?'",
+      "lookFor": "6, because 9 + 6 is 15. Your child reads the total first without getting confused.",
+      "ifNotYet": "Read it aloud as '15 is the same as 9 plus what?' and model it on the balance or two plates. Then try 10 = 7 + ? and 12 = 8 + ?.",
+      "standards": ["1.OA.D.8"],
+      "milestone": "3 of 3 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-m02-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Find the missing number in addition",
+        "instructions_parent": "Your child finds each missing number, writes it in the box, and reads the finished equation aloud to check that it is true. Counters or fingers are fine.",
+        "items": [
+          {"type": "equation", "expression": "5 + 3 = ___"},
+          {"type": "equation", "expression": "7 + ___ = 10", "text": "Ife sets the table for 10. 7 plates are out. How many more?"},
+          {"type": "equation", "expression": "___ + 2 = 8"},
+          {"type": "equation", "expression": "9 + 9 = ___"},
+          {"type": "equation", "expression": "6 + ___ = 13", "text": "Marisol needs 13 beads. 6 are on. How many more?"},
+          {"type": "equation", "expression": "12 = 8 + ___"},
+          {"type": "equation", "expression": "___ + 7 = 16", "text": "Arjun got 7 stickers and now has 16. How many before?"},
+          {"type": "equation", "expression": "14 = ___ + 5"},
+          {"type": "equation", "expression": "4 + ___ = 20", "text": "Soo-jin read 4 of 20 pages. How many pages to go?"},
+          {"type": "equation", "expression": "___ + 9 = 17"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "A question mark stands for a missing number. Find the number that makes the equation true.",
+        "show": {"text": "8 + ? = 11"}
+      },
+      {
+        "type": "equation",
+        "say": "8 plus what makes 11?",
+        "a": 8,
+        "b": 3,
+        "op": "+",
+        "unknown": "b",
+        "options": [2, 3, 4],
+        "answer": 3,
+        "hints": [
+          "Start at 8. How many hops to get to 11?",
+          "Count up: 9, 10, 11. How many numbers did you say?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "6 plus 6 is how many?",
+        "a": 6,
+        "b": 6,
+        "op": "+",
+        "options": [11, 12, 13],
+        "answer": 12,
+        "hints": [
+          "6 + 6 is a double. Do you know a double close to it?",
+          "5 + 5 is 10. Each 5 grows by 1. How much bigger is the total?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What number plus 4 makes 9?",
+        "a": 5,
+        "b": 4,
+        "op": "+",
+        "unknown": "a",
+        "options": [4, 5, 13],
+        "answer": 5,
+        "hints": [
+          "Is 9 a part or the total? So is the missing number bigger or smaller than 9?",
+          "Turn it around: 4 plus what makes 9? Count up from 4."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "15 is the same as 9 plus what?",
+        "a": 9,
+        "b": 6,
+        "op": "+",
+        "unknown": "b",
+        "resultFirst": true,
+        "options": [5, 6, 7],
+        "answer": 6,
+        "hints": [
+          "9 needs 1 to make 10. How many more from 10 to 15?",
+          "Add the 1 you used to make 10 and the rest you counted up to 15."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "7 plus what makes 15?",
+        "a": 7,
+        "b": 8,
+        "op": "+",
+        "unknown": "b",
+        "options": [7, 8, 9],
+        "answer": 8,
+        "hints": [
+          "7 needs 3 to make 10. Then how many more to get to 15?",
+          "Put the 3 and the 5 together."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What number plus 5 makes 12?",
+        "a": 7,
+        "b": 5,
+        "op": "+",
+        "unknown": "a",
+        "options": [6, 7, 17],
+        "answer": 7,
+        "hints": [
+          "Is 12 a part or the total?",
+          "Turn it around: 5 plus what makes 12? Count up from 5."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number makes this true? 10 = 4 + ?",
+        "options": [{"numeral": 14}, {"numeral": 5}, {"numeral": 6}],
+        "answer": 2,
+        "hints": [
+          "Ten partners: what goes with 4 to make 10?",
+          "Say 4, then put up a finger for each number up to 10. How many fingers?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found missing numbers in every spot.",
+        "offscreen": "Hide some counters under a cup and leave some out. Tell your grown-up the total. Can they find the hidden number?"
+      }
+    ]
+  }
+}

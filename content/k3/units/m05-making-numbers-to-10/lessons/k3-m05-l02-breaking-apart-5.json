@@ -1,0 +1,188 @@
+{
+  "id": "k3-m05-l02",
+  "order": 2,
+  "title": "Breaking apart 5",
+  "strand": "math",
+  "domain": "Math",
+  "week": 15,
+  "standards": ["K.OA.A.3"],
+  "objective": "Your child finds every way to split 5 objects into two groups (5 and 0, 4 and 1, 3 and 2, and the turn-arounds) and records each split with a drawing or an equation such as 5 = 3 + 2.",
+  "objectiveChild": "I can break 5 into two parts in different ways.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "5 small toys as ducklings",
+    "2 plates",
+    "Two-color counters (or 5 beans colored on one side)",
+    "A cup for shaking counters",
+    "Number bond mat",
+    "Paper",
+    "Pencil",
+    "3 pennies and 3 buttons as markers",
+    "Two crayons or two colors of washable paint"
+  ],
+  "manipulatives": ["k3-pr-number-bond-mat", "k3-pr-counters"],
+  "vocabulary": [
+    {"word": "part", "meaning": "Some of the whole group."},
+    {"word": "whole", "meaning": "All of them together."},
+    {"word": "equals", "meaning": "Is the same amount as."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m05-l02-c1",
+      "prompt": "Show 5 counters. Cover 2. 'How many are under my hand?'",
+      "lookFor": "3",
+      "ifNotYet": "Spend one more day with the shake-and-spill game on a five frame before the next lesson.",
+      "standards": ["K.OA.A.3"],
+      "milestone": "3 of 3 correct, or 2 of 3 with quick self-correction."
+    },
+    {
+      "id": "k3-m05-l02-c2",
+      "prompt": "'Tell me two numbers that make 5.'",
+      "lookFor": "Any of 0+5, 1+4, 2+3 (or turn-arounds)",
+      "ifNotYet": "Spend one more day with the shake-and-spill game on a five frame before the next lesson.",
+      "standards": ["K.OA.A.3"],
+      "milestone": "3 of 3 correct, or 2 of 3 with quick self-correction."
+    },
+    {
+      "id": "k3-m05-l02-c3",
+      "prompt": "Point to 5 = 1 + __ written on paper. 'What goes here?'",
+      "lookFor": "4",
+      "ifNotYet": "Spend one more day with the shake-and-spill game on a five frame before the next lesson.",
+      "standards": ["K.OA.A.3"],
+      "milestone": "3 of 3 correct, or 2 of 3 with quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m05-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Ways to Make 5",
+        "instructions_parent": "Read each line to your child. They color some dots red and the rest yellow, then write the two numbers.",
+        "items": [
+          {
+            "type": "fill-frame",
+            "number": 5,
+            "frame": "five",
+            "prompt": "Color some red and the rest yellow. 5 = __ + __"
+          },
+          {
+            "type": "fill-frame",
+            "number": 5,
+            "frame": "five",
+            "prompt": "Find a different way. 5 = __ + __"
+          },
+          {"type": "equation-blanks", "expression": "5 = 4 + __", "picture": "apple"},
+          {"type": "equation-blanks", "expression": "5 = __ + 3", "picture": "apple"},
+          {"type": "draw-box", "prompt": "Draw 5 balloons. Circle 2 of them. Write: 5 = 2 + __"}
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-number-bond-mat", "k3-pr-counters"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "build",
+        "say": "Put 5 counters on the frame. Make some red and some yellow. Make 5.",
+        "target": 5,
+        "container": "five-frame",
+        "item": "counter",
+        "twoColor": true,
+        "hints": [
+          "Put some red counters in first and count them. How many red did you put?",
+          "Now add yellow and count on from your red ones. Stop when you say 5. How many in all?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "How many are hiding? The whole is 5.",
+        "a": 3,
+        "b": 2,
+        "op": "+",
+        "options": [1, 2, 3],
+        "answer": 2,
+        "unknown": "b",
+        "resultFirst": true,
+        "picture": "teddy",
+        "hints": [
+          "The whole is 5. One part is 3. Hold up 3 fingers. How many more fingers make 5?",
+          "Count on from 3 up to 5, one finger for each number. How many fingers did you put up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "How many are hiding? The whole is 5.",
+        "a": 4,
+        "b": 1,
+        "op": "+",
+        "options": [0, 1, 2],
+        "answer": 1,
+        "unknown": "b",
+        "resultFirst": true,
+        "picture": "teddy",
+        "hints": [
+          "The whole is 5. One part is 4. Hold up 4 fingers. How many more fingers make 5?",
+          "Count on from 4 up to 5, one finger for each number. How many fingers did you put up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "How many are hiding? The whole is 5.",
+        "a": 0,
+        "b": 5,
+        "op": "+",
+        "options": [4, 5, 6],
+        "answer": 5,
+        "unknown": "b",
+        "resultFirst": true,
+        "picture": "teddy",
+        "hints": [
+          "The whole is 5. One part is 0. Hold up 0 fingers. How many more fingers make 5?",
+          "Count on from 0 up to 5, one finger for each number. How many fingers did you put up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "How many are hiding? The whole is 5.",
+        "a": 2,
+        "b": 3,
+        "op": "+",
+        "options": [2, 3, 4],
+        "answer": 3,
+        "unknown": "b",
+        "resultFirst": true,
+        "picture": "teddy",
+        "hints": [
+          "The whole is 5. One part is 2. Hold up 2 fingers. How many more fingers make 5?",
+          "Count on from 2 up to 5, one finger for each number. How many fingers did you put up?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one makes 5? Which pair makes 5?",
+        "options": [{"text": "2 and 3"}, {"text": "2 and 2"}, {"text": "1 and 2"}],
+        "answer": 0,
+        "hints": [
+          "Hold up the first number on one hand and the second on the other. How many fingers in all?",
+          "Does that make 5? Try the next pair the same way."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which pair makes 5?",
+        "options": [{"text": "3 and 3"}, {"text": "4 and 1"}, {"text": "4 and 0"}],
+        "answer": 1,
+        "hints": [
+          "Hold up the first number on one hand and the second on the other. How many fingers in all?",
+          "Does that make 5? Try the next pair the same way."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Hiding Bear: Hide some of 5 toys under a bowl and show the rest. Your child says how many are hiding, then lifts the bowl to check. Take turns being the hider."
+      }
+    ]
+  }
+}

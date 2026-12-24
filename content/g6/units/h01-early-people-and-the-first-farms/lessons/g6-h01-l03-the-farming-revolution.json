@@ -1,0 +1,136 @@
+{
+  "id": "g6-h01-l03",
+  "order": 3,
+  "title": "The farming revolution",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.His.1.6-8", "D2.His.2.6-8"],
+  "objective": "Your child models how wild wheat slowly became a crop, links the start of farming to the end of the ice age, settled villages and growing numbers of people, and sorts what changed from what went on as before.",
+  "objectiveChild": "I can explain how farming began, what it led to, and what stayed the same.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "30 pennies or other two-sided coins",
+    "50 dry beans",
+    "A cup and a large plate",
+    "8 slips of paper for the cards",
+    "The world map from the last lesson",
+    "A slice of bread or a tortilla",
+    "A die, paper and a pencil",
+    "Two clean flat stones or a mortar and pestle, a little uncooked rice or wheat, and a sieve"
+  ],
+  "vocabulary": [
+    { "word": "forager", "meaning": "A person who lives by hunting, fishing and gathering wild food." },
+    { "word": "Fertile Crescent", "meaning": "The arc of land in the Middle East where some of the first farming began." },
+    { "word": "domestication", "meaning": "The slow change of a plant or animal as it lives with people for many generations." },
+    { "word": "continuity", "meaning": "Something that goes on as before while other things change." },
+    { "word": "surplus", "meaning": "More than people need right now, so some can be stored." }
+  ],
+  "prerequisites": ["g6-h01-l02"],
+  "checks": [
+    {
+      "id": "g6-h01-l03-c1",
+      "prompt": "Say: 'Start with the end of the ice age and finish with the first towns. Link at least three events in between, and tell me why each one led to the next.'",
+      "lookFor": "A chain with reasons, such as warmer, steadier climate, so more wild grain, so people settled, so they sowed extra, so more people could be fed, so villages grew.",
+      "ifNotYet": "Write four events on slips. Your child lays them out and says 'so' between each pair. If a 'so' doesn't work, ask what is missing in the middle.",
+      "standards": ["D2.His.1.6-8"],
+      "milestone": "Links the start of farming to other events around it."
+    },
+    {
+      "id": "g6-h01-l03-c2",
+      "prompt": "Say: 'When people became farmers, which of these changed, which went on, and which was some of each: storing grain, telling stories, hunting?'",
+      "lookFor": "Storing a year of grain is a change, telling stories went on, and hunting is some of each: it went on but mattered less.",
+      "ifNotYet": "Do it with your own family first. Pick a move, a new baby or a new school and sort what changed and what went on. Then try the farming cards again.",
+      "standards": ["D2.His.2.6-8"],
+      "milestone": "Sorts events as change, continuity or both, with a reason."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-h01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The farming revolution",
+        "instructions_parent": "Put the cards, the chain and the passage away first. In 8, look for events that follow from one another, not for one right story.",
+        "items": [
+          { "type": "problem", "text": "What is a forager?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "How do wild wheat and farmed wheat differ in what happens to the ripe seeds?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "In the seed game, nobody picked out the beans. Why did the beans win anyway?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "How do scientists know that farming began in several places and not just one? Give one reason.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Write **change**, **continuity** or **both** for each, as farming began.", "answer": "none", "visual": { "kind": "table", "rows": [["What", "Change, continuity or both?"], ["Storing a year of food", ""], ["Hunting", ""], ["Caring for the dead", ""], ["Owning fields", ""]] } },
+          { "type": "problem", "text": "What did the bones of Abu Hureyra show about farm work? Give two clues.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a loop with at least three arrows that shows why it was hard to stop farming once a village had grown.", "answer": "space", "space": 2.2 },
+          { "type": "problem", "text": "In a made-up valley, people fish in a rich river and live there all year. The river moves away. Some families leave, and some plant beans. Link three events to explain how this valley might look 500 years later. Say one thing that probably stays the same.", "answer": "lines", "lines": 5 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Nobody planned the farming revolution. So how did it happen?", "show": [{ "text": "wild" }, { "text": "farmed" }] },
+      {
+        "type": "choose",
+        "say": "A few wild wheat plants hold on to their ripe seeds. Why did they become common in people's fields?",
+        "options": [
+          { "text": "They grew taller than the rest" },
+          { "text": "Their seeds were still there to be gathered and sown" },
+          { "text": "Farmers disliked the other kind" }
+        ],
+        "answer": 1,
+        "hints": ["Where are the other plants' seeds by harvest time?", "Seeds that fall on the ground never get into the basket."]
+      },
+      {
+        "type": "choose",
+        "say": "Farming began in Mexico and in China. What is the best explanation?",
+        "options": [
+          { "text": "People in each place worked it out for themselves" },
+          { "text": "Chinese farmers sailed over to teach it" },
+          { "text": "Everyone met in one place first" }
+        ],
+        "answer": 0,
+        "hints": ["What lay between them, and did they grow the same plants?", "Different crops and a wide ocean point to separate beginnings."]
+      },
+      {
+        "type": "order",
+        "say": "Put these in the order they happened in the Fertile Crescent.",
+        "items": [{ "text": "Foragers gather wild grain" }, { "text": "People plant fields" }, { "text": "Large towns grow" }],
+        "hints": ["What has to be there before you can plant it?", "Wild grain was gathered long before farming. Large towns needed a lot of food first."]
+      },
+      {
+        "type": "sort",
+        "say": "As farming began, was this a change or a continuity?",
+        "bins": [{ "text": "Change" }, { "text": "Continuity" }],
+        "items": [
+          { "text": "families own fields", "bin": 0 },
+          { "text": "people tell stories", "bin": 1 },
+          { "text": "goats live with people", "bin": 0 },
+          { "text": "people mourn their dead", "bin": 1 }
+        ],
+        "hints": ["Would a forager's child have known this too?", "Continuity goes on as before. A change is new."]
+      },
+      {
+        "type": "choose",
+        "say": "Why couldn't a big farming village simply go back to gathering wild food?",
+        "options": [
+          { "text": "Everyone had forgotten what plants were" },
+          { "text": "Wild food had all become poisonous" },
+          { "text": "There were too many people for the wild food nearby" }
+        ],
+        "answer": 2,
+        "hints": ["What happened to the number of people once there were fields?", "Fields feed more people than wild land the same size."]
+      },
+      {
+        "type": "choose",
+        "say": "Many early farmers' skeletons show worn teeth and strained knees. What does that suggest?",
+        "options": [
+          { "text": "Farming fed more people but was hard on bodies" },
+          { "text": "Farming made everybody healthier" },
+          { "text": "Farmers never ate grain" }
+        ],
+        "answer": 0,
+        "hints": ["How was grain turned into flour?", "Kneeling to grind strained the joints, and grit from the stones wore down teeth."]
+      },
+      { "type": "done", "say": "You can explain a revolution that nobody noticed!", "offscreen": "Ask someone: what did our family start doing that we could never go back from now?" }
+    ]
+  }
+}

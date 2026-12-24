@@ -1,0 +1,320 @@
+{
+  "id": "k3-m10-l06",
+  "order": 6,
+  "title": "Kindergarten math celebration",
+  "strand": "math",
+  "domain": "Math",
+  "week": 33,
+  "standards": ["K.OA.A.5", "K.CC.A.1", "PK.CS"],
+  "objective": "A joyful year-end review. Your child counts to 100 by ones and by tens and answers addition and subtraction facts within 5 quickly (about 3 seconds each), using strategies they already know. Their performance here also tells you they are ready for the end-of-kindergarten readiness check.",
+  "objectiveChild": "I can show off my math: count to 100 and solve quick facts to 5.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Hundred chart",
+    "Equation symbol and number cards",
+    "The 1 to 5 spinner",
+    "A paper clip",
+    "A pencil",
+    "'I can' record page",
+    "10 paper cups",
+    "100 cereal pieces",
+    "6 balloons",
+    "A marker",
+    "A homemade certificate",
+    "Music your child loves",
+    "2 five frames drawn on paper",
+    "10 counters",
+    "Paper arrow cards",
+    "A cupcake or toy cake"
+  ],
+  "manipulatives": [
+    "k3-pr-hundred-chart",
+    "k3-pr-equation-cards",
+    "k3-pr-spinners",
+    "k3-pr-things-i-can-do"
+  ],
+  "vocabulary": [
+    {"word": "fact", "meaning": "A small math sentence you know quickly, like 2 + 3 = 5."},
+    {"word": "celebrate", "meaning": "Have fun because you worked hard and learned a lot."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m10-l06-c1",
+      "prompt": "'Count to 100 by tens.'",
+      "lookFor": "10, 20, 30 ... 100",
+      "ifNotYet": "That's fine. Note which facts were slow and play Fact Spin a few minutes a day. Count to 100 at routine times. Then give the readiness check in the assessments folder a week or two later.",
+      "standards": ["K.OA.A.5", "K.CC.A.1"],
+      "milestone": "8 of 10 facts correct and quick; counts to 100 by ones and by tens with at most one self-corrected slip."
+    },
+    {
+      "id": "k3-m10-l06-c2",
+      "prompt": "'Count from 85 to 100 by ones.'",
+      "lookFor": "85, 86 ... 99, 100",
+      "ifNotYet": "That's fine. Note which facts were slow and play Fact Spin a few minutes a day. Count to 100 at routine times. Then give the readiness check in the assessments folder a week or two later.",
+      "standards": ["K.OA.A.5", "K.CC.A.1"],
+      "milestone": "8 of 10 facts correct and quick; counts to 100 by ones and by tens with at most one self-corrected slip."
+    },
+    {
+      "id": "k3-m10-l06-c3",
+      "prompt": "'What is 2 + 2?'",
+      "lookFor": "4 (quickly)",
+      "ifNotYet": "That's fine. Note which facts were slow and play Fact Spin a few minutes a day. Count to 100 at routine times. Then give the readiness check in the assessments folder a week or two later.",
+      "standards": ["K.OA.A.5", "K.CC.A.1"],
+      "milestone": "8 of 10 facts correct and quick; counts to 100 by ones and by tens with at most one self-corrected slip."
+    },
+    {
+      "id": "k3-m10-l06-c4",
+      "prompt": "'What is 5 - 1?'",
+      "lookFor": "4 (quickly)",
+      "ifNotYet": "That's fine. Note which facts were slow and play Fact Spin a few minutes a day. Count to 100 at routine times. Then give the readiness check in the assessments folder a week or two later.",
+      "standards": ["K.OA.A.5", "K.CC.A.1"],
+      "milestone": "8 of 10 facts correct and quick; counts to 100 by ones and by tens with at most one self-corrected slip."
+    },
+    {
+      "id": "k3-m10-l06-c5",
+      "prompt": "'What is 3 + 2?'",
+      "lookFor": "5 (quickly)",
+      "ifNotYet": "That's fine. Note which facts were slow and play Fact Spin a few minutes a day. Count to 100 at routine times. Then give the readiness check in the assessments folder a week or two later.",
+      "standards": ["K.OA.A.5", "K.CC.A.1"],
+      "milestone": "8 of 10 facts correct and quick; counts to 100 by ones and by tens with at most one self-corrected slip."
+    },
+    {
+      "id": "k3-m10-l06-c6",
+      "prompt": "Put a toy 2 squares to the right and 1 square down. Ask: 'Which arrows get you there? How many of each?'",
+      "lookFor": "Your child plans 2 right arrows and 1 down arrow, in an order that works, and walks it.",
+      "ifNotYet": "That's fine. Note which facts were slow and play Fact Spin a few minutes a day. Count to 100 at routine times. Then give the readiness check in the assessments folder a week or two later.",
+      "standards": ["PK.CS", "K.OA.A.5", "K.CC.A.1"],
+      "milestone": "8 of 10 facts correct and quick; counts to 100 by ones and by tens with at most one self-corrected slip."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m10-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "My Math Year",
+        "instructions_parent": "Read each line to your child. This page is a keepsake, so let them decorate it. For the facts, they can use fingers or draw dots if they need to.",
+        "items": [
+          {"type": "equation-blanks", "expression": "3 + 2 = __", "picture": "balloon"},
+          {"type": "equation-blanks", "expression": "4 - 2 = __", "picture": "balloon"},
+          {"type": "equation-blanks", "expression": "5 = 1 + __", "picture": "star"},
+          {
+            "type": "missing-number",
+            "sequence": [70, 80, 90, null],
+            "prompt": "Count by tens. Write the missing number."
+          },
+          {"type": "draw-box", "prompt": "My favorite math this year was...", "lines": 2},
+          {
+            "type": "free-text",
+            "text": "I can count to 100, add and take away, and name shapes! Name: ______________ Date: ______"
+          }
+        ]
+      }
+    ],
+    "manipulatives": [
+      "k3-pr-hundred-chart",
+      "k3-pr-equation-cards",
+      "k3-pr-spinners",
+      "k3-pr-things-i-can-do"
+    ]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "equation",
+        "say": "Quick facts! How fast can you say it?",
+        "a": 2,
+        "b": 3,
+        "op": "+",
+        "options": [4, 5, 6],
+        "answer": 5,
+        "hints": [
+          "Use your fingers. How many are in the first group? Hold up 2 fingers.",
+          "Now put up 3 more and count on from 2. How many fingers are up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Quick facts! How fast can you say it?",
+        "a": 4,
+        "b": 1,
+        "op": "-",
+        "options": [2, 3, 4],
+        "answer": 3,
+        "hints": [
+          "Take away one means the number just before. Count up to the start number. What did you say just before it?",
+          "Hold up 4 fingers and fold down 1. How many are still up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Quick facts! How fast can you say it?",
+        "a": 1,
+        "b": 3,
+        "op": "+",
+        "options": [3, 4, 5],
+        "answer": 4,
+        "hints": [
+          "Use your fingers. How many are in the first group? Hold up 1 fingers.",
+          "Now put up 3 more and count on from 1. How many fingers are up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Quick facts! How fast can you say it?",
+        "a": 5,
+        "b": 2,
+        "op": "-",
+        "options": [2, 3, 4],
+        "answer": 3,
+        "hints": [
+          "Use your fingers. How many were there at the start? Hold up 5 fingers.",
+          "Now fold down 2 fingers. How many are still up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Quick facts! How fast can you say it?",
+        "a": 0,
+        "b": 5,
+        "op": "+",
+        "options": [4, 5, 6],
+        "answer": 5,
+        "hints": [
+          "Use your fingers. How many are in the first group? Hold up 0 fingers.",
+          "Now put up 5 more and count on from 0. How many fingers are up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Quick facts! How fast can you say it?",
+        "a": 3,
+        "b": 3,
+        "op": "-",
+        "options": [0, 1, 2],
+        "answer": 0,
+        "hints": [
+          "Start with 3. If all 3 go away, are any left?",
+          "Hold up fingers for the start, then fold them all down. How many are still up?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Count to 100! Which number is missing?",
+        "from": 40,
+        "to": 70,
+        "missing": [60],
+        "step": 10,
+        "options": [59, 60, 61],
+        "hints": [
+          "Each number is ten more than the one before. Read them out loud. What goes in the gap?",
+          "What is ten more than 50? Picture one more bundle of ten."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Count to 100! Which number is missing?",
+        "from": 80,
+        "to": 100,
+        "missing": [100],
+        "step": 10,
+        "options": [100, 101, 110],
+        "hints": [
+          "Each number is ten more than the one before. Read them out loud. What goes in the gap?",
+          "What is ten more than 90? Picture one more bundle of ten."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Count to 100! Which number is missing?",
+        "from": 58,
+        "to": 61,
+        "missing": [60],
+        "options": [59, 60, 61],
+        "hints": [
+          "Point to each number and count along out loud. What do you say in the gap?",
+          "What comes just after 59? Say 59, then the next number."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Count to 100! Which number is missing?",
+        "from": 97,
+        "to": 100,
+        "missing": [99],
+        "options": [98, 99, 100],
+        "hints": [
+          "Point to each number and count along out loud. What do you say in the gap?",
+          "What comes just after 98? Say 98, then the next number."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Party stories! Listen and solve. There are 3 balloons at the party. 2 more balloons come. How many balloons now?",
+        "a": 3,
+        "b": 2,
+        "op": "+",
+        "options": [4, 5, 6],
+        "answer": 5,
+        "picture": "balloon",
+        "hints": [
+          "Count the pictures. How many are in the first group? Hold up 3 fingers.",
+          "Now put up 2 more and count on from 3. How many fingers are up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "There are 5 cupcakes. We eat 2. How many cupcakes are left?",
+        "a": 5,
+        "b": 2,
+        "op": "-",
+        "options": [2, 3, 4],
+        "answer": 3,
+        "picture": "cake",
+        "hints": [
+          "Count the pictures. How many were there at the start? Hold up 5 fingers.",
+          "Now fold down 2 fingers. How many are still up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "4 friends are dancing. 1 more friend joins. How many friends are dancing?",
+        "a": 4,
+        "b": 1,
+        "op": "+",
+        "options": [4, 5, 6],
+        "answer": 5,
+        "picture": "dance",
+        "hints": [
+          "Plus one means just one more. Say 4. What comes next?",
+          "Hold up 4 fingers. Put up one more. How many now?"
+        ]
+      },
+      {
+        "type": "draw",
+        "say": "Show what you learned! Draw your favorite math thing you learned this year."
+      },
+      {"type": "draw", "say": "Draw a picture that shows 2 + 3."},
+      {"type": "draw", "say": "Draw yourself as a 1st grader doing math."},
+      {
+        "type": "program",
+        "say": "Party time! Program the bunny to the cake. Help the bunny reach the cake. It needs 2 squares to the right, then 3 squares down. Plan the arrows, then press Go.",
+        "grid": {
+          "size": 4,
+          "start": {"row": 0, "col": 0},
+          "goal": {"row": 3, "col": 2},
+          "goalPicture": "cake"
+        },
+        "hints": [
+          "How many squares to the right before the bunny is above the cake?",
+          "Now count the squares down to the cake. How many down arrows?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Balloon Fact Pop: Toss a balloon back and forth. Whoever catches it reads the fact and answers. When all the facts are answered, pop or keep the balloons. Write new facts for next time."
+      }
+    ]
+  }
+}

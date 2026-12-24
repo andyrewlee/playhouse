@@ -1,0 +1,119 @@
+{
+  "id": "g3-s04-l02",
+  "order": 2,
+  "title": "Climates of the world",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["3-ESS2-2"],
+  "objective": "Your child shines a flashlight straight and at a slant to see why places near the equator are warmer, and uses real temperatures and rainfall to describe the climates of six places. They tell climate, what is usual over many years, from weather, what is happening now.",
+  "objectiveChild": "I can use information to describe the climates of different parts of the world.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "A flashlight",
+    "Squared paper and a pencil",
+    "A globe or a ball, and a world map if you have one",
+    "16 slips of paper",
+    "A die and a coin",
+    "A ruler"
+  ],
+  "vocabulary": [
+    { "word": "climate", "meaning": "The weather a place usually has over many years." },
+    { "word": "weather", "meaning": "What the air is doing in a place right now." },
+    { "word": "equator", "meaning": "The imaginary line around the middle of the Earth." },
+    { "word": "pole", "meaning": "One of the two ends of the Earth: the North Pole and the South Pole." },
+    { "word": "fog", "meaning": "A cloud that touches the ground, made of tiny drops of water." }
+  ],
+  "prerequisites": ["g3-s04-l01"],
+  "checks": [
+    {
+      "id": "g3-s04-l02-c1",
+      "prompt": "Show your child the climate table with the names covered. Point to one row. Say: 'Describe this climate to me. Would you find it near the equator or near a pole? What tells you?'",
+      "lookFor": "Says how warm and how wet it is through the year, using the numbers, and links heat all year to the equator or cold to the poles.",
+      "ifNotYet": "Take one row a day and answer three questions out loud: How warm in January? How warm in July? How wet?",
+      "standards": ["3-ESS2-2"],
+      "milestone": "Describes climates around the world from information."
+    },
+    {
+      "id": "g3-s04-l02-c2",
+      "prompt": "Say: 'Tell me one thing about our weather today and one thing about our climate. What's the difference?'",
+      "lookFor": "Weather is what is happening now. Climate is what is usual here over many years, such as snowy winters or dry summers.",
+      "ifNotYet": "Each morning, say one sentence that starts 'Today it is' and one that starts 'Here it is usually', and talk about whether they match.",
+      "standards": ["3-ESS2-2"],
+      "milestone": "Describes climates around the world from information."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-s04-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Climates of the world",
+        "instructions_parent": "Put the flashlight, the climate table and the reading away first. Your child works from memory and from the small table in 4. Read a question aloud if that helps.",
+        "items": [
+          { "type": "problem", "text": "What is climate? How is it different from weather?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A flashlight shines straight down and then at a slant. Which spot is larger, and which is brighter?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why are places near the equator usually warmer than places near the poles?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "These are the January and July temperatures and the yearly rain of three cities. A: 80°F, 81°F, 100 inches. B: 20°F, 74°F, 35 inches. C: 60°F, 92°F, 2 inches. Which city has cold winters and warm summers? Which is warm and wet all year? How do you know?", "answer": "lines", "lines": 3, "visual": { "kind": "table", "rows": [["City", "January", "July", "Rain in a year"], ["A", "80°F", "81°F", "100 inches"], ["B", "20°F", "74°F", "35 inches"], ["C", "60°F", "92°F", "2 inches"]] } },
+          { "type": "problem", "text": "Aswan and Kuala Lumpur can both be very hot. How are their climates different?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a fog net at work. Use arrows to show where the water comes from and where it goes.", "answer": "space", "space": 1.9 },
+          { "type": "problem", "text": "Lena says, \"It rained in Aswan the day I was there, so it has a rainy climate.\" What is wrong with that?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "You're sent to live in a place you've never heard of. Write three questions about its climate that would help you decide what to bring and how to build your house.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Weather is what is happening now. Climate is what usually happens, year after year.", "show": [{ "text": "weather: now" }, { "text": "climate: usually" }] },
+      {
+        "type": "sort",
+        "say": "Weather or climate?",
+        "bins": [{ "text": "Weather" }, { "text": "Climate" }],
+        "items": [
+          { "text": "It is raining on our picnic", "bin": 0 },
+          { "text": "This desert gets almost no rain", "bin": 1 },
+          { "text": "The wind is strong this morning", "bin": 0 },
+          { "text": "Winters there are long and cold", "bin": 1 }
+        ],
+        "hints": ["Is it about right now, or about most years?", "This morning is weather. Winters, year after year, are climate."]
+      },
+      {
+        "type": "choose",
+        "say": "You tip a flashlight so the light hits the paper at a slant. What happens to the spot?",
+        "options": [{ "text": "It gets smaller and brighter" }, { "text": "It gets larger and dimmer" }, { "text": "It stays the same" }],
+        "answer": 1,
+        "hints": ["Does the same light cover more paper or less?", "Light that is spread out is weaker on each square."]
+      },
+      {
+        "type": "choose",
+        "say": "Why is it colder near the poles?",
+        "options": [{ "text": "Sunlight comes in at a slant and spreads out" }, { "text": "The poles are much farther from the sun" }, { "text": "The sun is a different sun there" }],
+        "answer": 0,
+        "hints": ["Think about the flashlight on the ball.", "Near the top of the ball, the light slides in sideways."]
+      },
+      {
+        "type": "choose",
+        "say": "A place is 81 degrees in January, 82 in July and gets 112 inches of rain. What is its climate?",
+        "options": [{ "text": "cold and dry" }, { "text": "hot summers and snowy winters" }, { "text": "hot and wet all year" }],
+        "answer": 2,
+        "hints": ["Does the temperature change much in the year?", "112 inches of rain is taller than a grown-up."]
+      },
+      {
+        "type": "choose",
+        "say": "In a town in Chile, January is warm and July is cold. Why is that?",
+        "options": [{ "text": "Someone mixed up the months" }, { "text": "Seasons are flipped in the southern half of the world" }, { "text": "It is near the equator" }],
+        "answer": 1,
+        "hints": ["Which half of the world is Chile in?", "When it is summer in the north, it is winter in the south."]
+      },
+      {
+        "type": "choose",
+        "say": "A dry village hangs big nets on a hill to get water. What do the nets catch?",
+        "options": [{ "text": "rain from storms" }, { "text": "sea spray" }, { "text": "tiny drops of fog" }],
+        "answer": 2,
+        "hints": ["What floats sideways on the wind above the hills?", "A spider web does the same on a misty morning."]
+      },
+      { "type": "done", "say": "You can describe a climate, near or far!", "offscreen": "Pick a food in your kitchen. Find out where it grew, and guess what the climate is like there." }
+    ]
+  }
+}

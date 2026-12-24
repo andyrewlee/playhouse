@@ -1,0 +1,142 @@
+{
+  "id": "g3-m06",
+  "number": 6,
+  "title": "Fractions",
+  "theme": "Name equal parts with unit fractions, build fractions from them, place fractions on the number line, find equivalent fractions and whole numbers written as fractions, and compare fractions with the same numerator or denominator.",
+  "lessons": ["g3-m06-l01", "g3-m06-l02", "g3-m06-l03", "g3-m06-l04", "g3-m06-l05", "g3-m06-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g3-m06-check-01",
+      "prompt": "Hand your child the eighths strip. Say: 'Point to one part. What fraction of the whole strip is it? How do you know?'",
+      "lookFor": "1/8, because the whole strip is split into 8 equal parts and this is one of them.",
+      "ifNotYet": "Revisit g3-m06-l01. Play Fair Share or Not? and Fraction Strip Match from that lesson for a week, saying 'one of ___ equal parts' each time, then ask again on a new day.",
+      "standards": ["3.NF.A.1"],
+      "lessons": ["g3-m06-l01"]
+    },
+    {
+      "id": "g3-m06-check-02",
+      "prompt": "Draw a line with 0 at the left and 1 about 24 centimeters away. Say: 'Split the space from 0 to 1 into fourths. Label the point where the first fourth ends.'",
+      "lookFor": "Three marks making 4 equal spaces, and 1/4 written at the end of the first space, not at 0.",
+      "ifNotYet": "Revisit g3-m06-l03. Lay the fourths strip on the line to place the marks, and play Fraction Hopscotch from that lesson for a week, then ask again.",
+      "standards": ["3.NF.A.2.a"],
+      "lessons": ["g3-m06-l03"]
+    },
+    {
+      "id": "g3-m06-check-03",
+      "prompt": "Write 3/6 __ 5/6. Say: 'Write >, = or < in the blank. Explain why.'",
+      "lookFor": "<, because sixths are the same size and 3 parts is fewer than 5 parts.",
+      "ifNotYet": "Revisit g3-m06-l06. Build both fractions with two copies of the sixths strip, then play Fraction War from that lesson for a week, then ask again.",
+      "standards": ["3.NF.A.3.d"],
+      "lessons": ["g3-m06-l06"]
+    },
+    {
+      "id": "g3-m06-check-04",
+      "prompt": "Say: 'Fill in the missing number: 1/2 = ?/8. Show me with your strips why it's true.'",
+      "lookFor": "4, shown by laying 4 eighths under 1 half and seeing that they end at the same place.",
+      "ifNotYet": "Revisit g3-m06-l04. Play Equivalent Fraction Hunt from that lesson for a week and cook Quarter-Cup Pancakes once, then ask again.",
+      "standards": ["3.NF.A.3.b"],
+      "lessons": ["g3-m06-l04"]
+    },
+    {
+      "id": "g3-m06-check-05",
+      "prompt": "Draw a rectangle split into 4 equal parts and shade 3. Say: 'What fraction is shaded? What does each number mean?'",
+      "lookFor": "3/4: the whole has 4 equal parts, and 3 parts of size 1/4 are shaded.",
+      "ifNotYet": "Revisit g3-m06-l02. Count the shaded parts by fourths together, then play Fraction Grab from that lesson for a week, then ask again.",
+      "standards": ["3.NF.A.1"],
+      "lessons": ["g3-m06-l02"]
+    },
+    {
+      "id": "g3-m06-check-06",
+      "prompt": "Say: 'Write 6 as a fraction. Then tell me what fraction of eighths equals 1 whole.'",
+      "lookFor": "6/1 (6 wholes, each in 1 part), and 8/8.",
+      "ifNotYet": "Revisit g3-m06-l05. Play Plate Wholes from that lesson for a week, writing each count of wholes with 1 on the bottom, then ask again.",
+      "standards": ["3.NF.A.3.c"],
+      "lessons": ["g3-m06-l05"]
+    },
+    {
+      "id": "g3-m06-check-07",
+      "prompt": "Give your child a number line from 0 to 1 marked in eighths with no labels. Say: 'Start at 0 and mark off 5 lengths of 1/8. Where do you land? Label it.'",
+      "lookFor": "5/8, at the fifth mark after 0, found by counting hops (spaces), not marks.",
+      "ifNotYet": "Revisit g3-m06-l03. Hop a toy from 0, saying each eighth out loud, and play Fraction Clothesline from that lesson for a week, then ask again.",
+      "standards": ["3.NF.A.2.b"],
+      "lessons": ["g3-m06-l03"]
+    },
+    {
+      "id": "g3-m06-check-08",
+      "prompt": "Put the thirds and sixths number lines one above the other, lined up at 0 and 1. Say: 'Which sixth is at the same point as 2/3? What does that tell you about the two fractions?'",
+      "lookFor": "4/6, and 'they are equivalent, because they are at the same point on the number line.'",
+      "ifNotYet": "Revisit g3-m06-l04. Lay a ruler straight down from each thirds mark to the sixths line, and find one matching point a day for a week, then ask again.",
+      "standards": ["3.NF.A.3.a"],
+      "lessons": ["g3-m06-l04"]
+    },
+    {
+      "id": "g3-m06-check-09",
+      "prompt": "Write 2/3 __ 2/8. Say: 'Write >, = or < in the blank. Explain why.'",
+      "lookFor": ">, because both fractions have 2 parts, and thirds are bigger parts than eighths.",
+      "ifNotYet": "Revisit g3-m06-l06. Play Who Got More? from that lesson, asking 'same size parts, or same number of parts?' before each comparison, for a week, then ask again.",
+      "standards": ["3.NF.A.3.d"],
+      "lessons": ["g3-m06-l06"]
+    },
+    {
+      "id": "g3-m06-check-10",
+      "prompt": "Show a number line from 0 to 2 marked in fourths. Say: 'What whole number is 8/4? And what whole number is 5/1?'",
+      "lookFor": "8/4 is at the point 2, so 8/4 = 2. 5/1 = 5, because it is 5 wholes.",
+      "ifNotYet": "Revisit g3-m06-l05. Hop fourths along the number line past 1, saying 'that's 1' at 4/4, and play Whole Number Snap from that lesson for a week, then ask again.",
+      "standards": ["3.NF.A.3.c"],
+      "lessons": ["g3-m06-l05"]
+    },
+    {
+      "id": "g3-m06-check-11",
+      "prompt": "Shade 1/4 of one paper strip and 2/8 of another strip the same length. Say: 'Are these two fractions equivalent? How can you tell?'",
+      "lookFor": "Yes, because the shaded parts are the same size (they end at the same place).",
+      "ifNotYet": "Revisit g3-m06-l04. Line up the strips at the left and compare the ends of the shaded parts. Do one same-size check a day for a week, then ask again.",
+      "standards": ["3.NF.A.3.a"],
+      "lessons": ["g3-m06-l04"]
+    },
+    {
+      "id": "g3-m06-check-12",
+      "prompt": "Draw a line from 0 to 1. Say: 'Split it into sixths. Where does the first part end? How do you know your parts are equal?'",
+      "lookFor": "Six equal spaces (measured or matched to the sixths strip) with 1/6 at the end of the first space.",
+      "ifNotYet": "Revisit g3-m06-l03. Mark one number line a day with a strip or a ruler for a week, checking that every space is the same length, then ask again.",
+      "standards": ["3.NF.A.2.a"],
+      "lessons": ["g3-m06-l03"]
+    },
+    {
+      "id": "g3-m06-check-13",
+      "prompt": "Give your child a number line from 0 to 1 marked in thirds with no labels. Say: 'Show me 2/3. How many lengths of 1/3 did you mark off?'",
+      "lookFor": "Two lengths of 1/3 from 0, ending at the second mark, labeled 2/3.",
+      "ifNotYet": "Revisit g3-m06-l03. Hop a toy from 0 one third at a time, and play Fraction Hopscotch with thirds from that lesson for a week, then ask again.",
+      "standards": ["3.NF.A.2.b"],
+      "lessons": ["g3-m06-l03"]
+    },
+    {
+      "id": "g3-m06-check-14",
+      "prompt": "Say: 'Ava says 3/4 = 6/8. Is Ava right? Draw a picture to explain.'",
+      "lookFor": "Yes, with two same-sized rectangles or strips: one in fourths with 3 shaded, one in eighths with 6 shaded, and the shaded parts the same size.",
+      "ifNotYet": "Revisit g3-m06-l04. Draw a rectangle in fourths, shade 3, then split each fourth in half with a pencil line and count again. Draw one pair a day for a week, then ask again.",
+      "standards": ["3.NF.A.3.b"],
+      "lessons": ["g3-m06-l04"]
+    },
+    {
+      "id": "g3-m06-check-m1",
+      "prompt": "Draw a line with 0 at the left and 1 about 24 centimeters away. Say: 'Split the space from 0 to 1 into fourths and label every mark, including 1. Is there another name for the point 1? Why?'",
+      "lookFor": "Four equal spaces labeled 1/4, 2/4, 3/4 and 4/4 at the point 1, with the reason that four lengths of 1/4 from 0 land exactly on 1. Does your child make the spaces equal and start counting after 0?",
+      "ifNotYet": "Revisit g3-m06-l03 and g3-m06-l05. For a week, hop along a number line by fourths, then thirds, saying each fraction and pausing at 1 to say its fraction name. Then try the item again.",
+      "standards": ["3.NF.A.2.a", "3.NF.A.3.c"],
+      "lessons": ["g3-m06-l03", "g3-m06-l05"]
+    },
+    {
+      "id": "g3-m06-check-m2",
+      "prompt": "Give your child two copies of the sixths strip. Say: 'Shade 2/6 on one strip and 5/6 on the other. What does each number in 5/6 mean? Which fraction is greater? Write it with a sign.'",
+      "lookFor": "2 parts and 5 parts shaded; 5/6 means 5 parts of size 1/6; and 2/6 < 5/6 (or 5/6 > 2/6) because the parts are the same size and 5 is more parts. Does your child explain with the parts, not just the numbers?",
+      "ifNotYet": "Revisit g3-m06-l02 and g3-m06-l06. For a week, build two fractions with the same denominator each day, say what each number means, and compare them with a sign. Then try the item again.",
+      "standards": ["3.NF.A.1", "3.NF.A.3.d"],
+      "lessons": ["g3-m06-l02", "g3-m06-l06"]
+    }
+  ]
+}

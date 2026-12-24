@@ -1,0 +1,139 @@
+{
+  "id": "g5-l01-l07",
+  "order": 7,
+  "title": "Sentence style and varieties of English",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.5.3.a", "L.5.3.b"],
+  "objective": "Your child expands, combines and shortens sentences for meaning, reader interest and style: adding details that tell when, where, how or why, joining choppy sentences, and cutting extra or repeated words. Your child also compares and contrasts the varieties of English that characters use in a story, play or poem: dialects (the words and grammar of a place or community, such as fixing to for about to) and registers (formal or everyday language chosen for the situation), and explains what each variety shows about a character.",
+  "objectiveChild": "I can make sentences longer, shorter or smoother on purpose, and compare the different ways characters speak in a story or play.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The play The Trail Map from this lesson, copied or printed in large type",
+    "A dressed-up hat or scarf",
+    "A ball cap",
+    "Paper strips",
+    "Scissors",
+    "Tape",
+    "Highlighters in two colors",
+    "A die",
+    "Index cards",
+    "Slips of paper",
+    "Lined paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "expand", "meaning": "To make a sentence longer by adding details that tell when, where, how, why or what kind."},
+    {"word": "combine", "meaning": "To join two or more short sentences into one smooth sentence."},
+    {"word": "shorten", "meaning": "To cut extra or repeated words so a sentence says the same thing more clearly."},
+    {"word": "dialect", "meaning": "The way people from a certain place or community speak, with some of their own words, grammar and sounds, such as y'all or fixing to."},
+    {"word": "register", "meaning": "How formal or everyday your language is, chosen to fit who you are talking to and the situation."},
+    {"word": "standard English", "meaning": "The formal kind of English used in most schoolbooks, news reports and official writing."}
+  ],
+  "prerequisites": ["g5-l01-l06", "g5-l01-l02"],
+  "checks": [
+    {
+      "id": "g5-l01-l07-c1",
+      "prompt": "Say: 'Do three things. Expand: The bird sang. Combine: The trail was steep. The trail was rocky. Shorten: At this point in time, we are currently waiting for the bus that is late.'",
+      "lookFor": "An expanded sentence with at least two details, such as At dawn, a small brown bird sang from the fence; a combined sentence, such as The trail was steep and rocky; a shortened sentence, such as We are waiting for the late bus.",
+      "ifNotYet": "Play Sentence stretch and squeeze for a few days with one sentence to stretch and one to squeeze each day.",
+      "standards": ["L.5.3.a"],
+      "milestone": "Secure: all three done with the meaning kept."
+    },
+    {
+      "id": "g5-l01-l07-c2",
+      "prompt": "Show The Trail Map. Ask: 'How does Grandpa Earl talk, and how does Ranger Diaz talk? Give one example of each and tell me what their words show about them.'",
+      "lookFor": "Grandpa uses his dialect, such as y'all, I reckon, fixing to or might could, which shows where he grew up; the ranger uses formal standard English, such as Please stay on the trail, which fits her job talking to visitors.",
+      "ifNotYet": "For a few days, read one page of dialogue from a book and ask, 'Where might this character be from, and how formal are they being?'",
+      "standards": ["L.5.3.b"],
+      "milestone": "Secure: an accurate example from each character with what it shows."
+    },
+    {
+      "id": "g5-l01-l07-c3",
+      "prompt": "Ask: 'In the play, Tess talks one way to Milo and another way to the ranger. Compare the two, and tell me why she changes.'",
+      "lookFor": "With Milo she uses everyday words like No way, so cool and gonna; with the ranger she uses formal words like Yes, ma'am and Could you please. She changes her register to fit the person and the situation.",
+      "ifNotYet": "For a few days, take one piece of news and say it two ways together, to a friend and to a teacher, then talk about what changed.",
+      "standards": ["L.5.3.b"],
+      "milestone": "Secure: one example of each register and the reason for the change."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-l01-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Sentence style and varieties of English",
+        "instructions_parent": "Problems 1 to 6 are sentence practice. Problems 7 to 10 use the play printed above, so read it together first, with your child taking a part or two.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Expand with when and where: The kids laughed.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Expand with what kind and how: A cat jumped.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Combine: Tavita's soup was hot. Tavita's soup was spicy.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Combine: Carmen's aunt is a pilot. She flies to Alaska every month.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Shorten: Due to the fact that it was raining, we stayed inside the house.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Shorten: The movie was really, really long and it went on for a long time.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "In the play, what does Grandpa mean by \"Hold your horses\"?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write one line Tess says to Milo and one line she says to the ranger. How are they different?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Rewrite Ranger Diaz's line \"Please stay on the trail\" the way Milo might say it to Tess.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Explain in two sentences why the author gave Grandpa Earl a dialect.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Writers stretch, join and trim sentences on purpose. Characters in stories speak in different ways too.", "show": {"text": "Well, y'all, I reckon we're fixing to have a fine day."}},
+      {
+        "type": "choose",
+        "say": "Which sentence adds when and where? The dog barked.",
+        "options": [{"text": "The dog barked loudly."}, {"text": "At midnight, the dog barked at the gate."}, {"text": "The big dog barked."}],
+        "answer": 1,
+        "hints": ["Which choice tells a time?", "At midnight tells when. At the gate tells where."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence combines these best? The owl hooted. The owl was in the oak tree.",
+        "options": [{"text": "The owl hooted, the owl was in the oak tree."}, {"text": "The owl in the oak tree hooted."}, {"text": "The owl hooted and the owl was in the oak."}],
+        "answer": 1,
+        "hints": ["Which choice says the owl only once?", "Move in the oak tree next to owl and cut the repeat."]
+      },
+      {
+        "type": "choose",
+        "say": "Which shortened sentence keeps the meaning? At this point in time, we are currently waiting.",
+        "options": [{"text": "We are waiting now."}, {"text": "We wait at this point currently."}, {"text": "We waited."}],
+        "answer": 0,
+        "hints": ["At this point in time and currently both mean the same short word. Which one?", "Which choice keeps the meaning that the waiting is happening now?"]
+      },
+      {
+        "type": "choose",
+        "say": "In the play, Grandpa says, We're fixing to have us a fine day. What does fixing to mean?",
+        "options": [{"text": "about to"}, {"text": "repairing"}, {"text": "finished"}],
+        "answer": 0,
+        "hints": ["Is anything broken in the sentence?", "The hike hasn't started yet. The family is getting ready to start. What does that mean?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which line uses a formal register?",
+        "options": [{"text": "Hey, what's up?"}, {"text": "Good morning. May I help you find something?"}, {"text": "No way, that's so cool!"}],
+        "answer": 1,
+        "hints": ["Which line sounds like someone at work talking to a visitor?", "Formal language uses complete sentences and polite words like may and please."]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the lines from the play. Everyday talk, or formal talk?",
+        "bins": [{"text": "Everyday"}, {"text": "Formal"}],
+        "items": [{"text": "I'm gonna take a million pictures.", "bin": 0}, {"text": "Please stay on the trail.", "bin": 1}, {"text": "Race you!", "bin": 0}, {"text": "Could you please tell us which trail is the safest?", "bin": 1}],
+        "hints": ["Which lines would you say to a cousin?", "Which lines would you say to a ranger you just met?"]
+      },
+      {
+        "type": "choose",
+        "say": "Why does an author write a character's words in a dialect?",
+        "options": [{"text": "to show where the character is from and who they are"}, {"text": "because the author made spelling mistakes"}, {"text": "to make the story shorter"}],
+        "answer": 0,
+        "hints": ["What did Grandpa's words tell you about him?", "Dialect is a real way people speak. What does it help readers know about a character?"]
+      },
+      {"type": "done", "say": "You stretched, joined and trimmed sentences, and you compared the ways characters speak.", "offscreen": "Tell the same news two ways, once to a friend and once to a teacher, and notice what changes."}
+    ]
+  }
+}

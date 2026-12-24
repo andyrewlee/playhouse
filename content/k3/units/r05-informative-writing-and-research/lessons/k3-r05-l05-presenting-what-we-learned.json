@@ -1,0 +1,182 @@
+{
+  "id": "k3-r05-l05",
+  "order": 5,
+  "title": "Presenting what we learned",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 19,
+  "standards": ["SL.K.4", "SL.K.5", "SL.K.6"],
+  "objective": "Your child presents them All About Birds book to a small audience (family, a video call, or a row of stuffed animals). They name the topic first, tell their facts in a voice everyone can hear, show their pictures and one extra visual (a labeled bird drawing or a 'bird museum' of real things), add a detail when prompted, and answer one question from the audience.",
+  "objectiveChild": "I can share my bird book in a loud, clear voice and show my pictures.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Your child's finished All About Birds book from lesson 4",
+    "A large sheet of paper for the labeled bird poster",
+    "Markers",
+    "Sticky notes",
+    "A paper strip for the voice-o-meter",
+    "Teddy and 2 or 3 other stuffed animals for a practice audience",
+    "The Bird Wonder Chart and research organizers",
+    "'I can' record page (color a circle only for a skill your child has shown on two different days)",
+    "A die",
+    "10 tokens (feathers, buttons or pennies)",
+    "Optional 'bird museum' items: a feather, seeds, twigs, the nest from lesson 3"
+  ],
+  "manipulatives": ["k3-pr-writing-paper", "k3-pr-things-i-can-do", "k3-pr-research-organizer"],
+  "vocabulary": [
+    {"word": "present", "meaning": "To show and tell what you know to other people."},
+    {"word": "audience", "meaning": "The people who watch and listen."},
+    {"word": "label", "meaning": "A word that names part of a picture."},
+    {"word": "practice", "meaning": "Doing something again and again to get ready."}
+  ],
+  "checks": [
+    {
+      "id": "k3-r05-l05-c1",
+      "prompt": "Watch the start. Does your child name the topic first?",
+      "lookFor": "Yes: 'This is all about birds' or similar.",
+      "ifNotYet": "Plan another small 'show' later in the week (sharing your child's book with a neighbor, a cousin or at bedtime). Speaking skills grow with repeated, low-pressure chances, and the R06 lessons end with sharing again.",
+      "standards": ["SL.K.4", "SL.K.5", "SL.K.6"],
+      "milestone": "All 4 with at most one reminder, or 3 of 4 if the missing one is eye contact."
+    },
+    {
+      "id": "k3-r05-l05-c2",
+      "prompt": "Sit across the room. Can you hear every fact?",
+      "lookFor": "Yes, at least 3 facts in a clear presenting voice.",
+      "ifNotYet": "Plan another small 'show' later in the week (sharing your child's book with a neighbor, a cousin or at bedtime). Speaking skills grow with repeated, low-pressure chances, and the R06 lessons end with sharing again.",
+      "standards": ["SL.K.4", "SL.K.5", "SL.K.6"],
+      "milestone": "All 4 with at most one reminder, or 3 of 4 if the missing one is eye contact."
+    },
+    {
+      "id": "k3-r05-l05-c3",
+      "prompt": "Does your child show their pictures or poster while they talk?",
+      "lookFor": "Yes, your child holds pages to the side or points to the poster.",
+      "ifNotYet": "Plan another small 'show' later in the week (sharing your child's book with a neighbor, a cousin or at bedtime). Speaking skills grow with repeated, low-pressure chances, and the R06 lessons end with sharing again.",
+      "standards": ["SL.K.4", "SL.K.5", "SL.K.6"],
+      "milestone": "All 4 with at most one reminder, or 3 of 4 if the missing one is eye contact."
+    },
+    {
+      "id": "k3-r05-l05-c4",
+      "prompt": "Ask: 'What do birds use to build a nest?'",
+      "lookFor": "A sensible answer from the research: twigs, grass, mud, string.",
+      "ifNotYet": "Plan another small 'show' later in the week (sharing your child's book with a neighbor, a cousin or at bedtime). Speaking skills grow with repeated, low-pressure chances, and the R06 lessons end with sharing again.",
+      "standards": ["SL.K.4", "SL.K.5", "SL.K.6"],
+      "milestone": "All 4 with at most one reminder, or 3 of 4 if the missing one is eye contact."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r05-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "My Presentation Plan",
+        "instructions_parent": "Read each item aloud. Your child draws and circles; you write any words they tell you. Do the match together: read a part on the left, then the jobs on the right, and they draw a line. Fill in the last box after the presentation.",
+        "items": [
+          {"type": "free-text", "text": "I will start by saying: This is all about ________."},
+          {
+            "type": "circle-picture",
+            "prompt": "Who will you present to? Circle them.",
+            "pictures": ["family", "grandma", "grandpa", "teddy"]
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Match each part of a bird to its job.",
+            "left": ["feathers", "beak", "wings"],
+            "right": ["fly", "pick up food", "stay warm"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw your visual: a big bird. Write the first letter of each label.",
+            "lines": 1
+          },
+          {
+            "type": "draw-box",
+            "prompt": "After: draw the person who asked you a question. What did they ask?",
+            "lines": 2
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-writing-paper", "k3-pr-things-i-can-do"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "sort",
+        "say": "Does it help people listen? Sort the cards.",
+        "bins": [{"text": "Helps people listen"}, {"text": "Makes it hard"}],
+        "items": [
+          {"text": "Use a loud, clear voice", "bin": 0},
+          {"text": "Whisper", "bin": 1},
+          {"text": "Show the pictures", "bin": 0},
+          {"text": "Hide the book", "bin": 1},
+          {"text": "Look at the people", "bin": 0},
+          {"text": "Turn your back", "bin": 1}
+        ],
+        "hints": [
+          "Could your friends hear and see you if you did that?",
+          "Does it help people listen, or make it hard?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Think about Leo's Big Share. The first time, Leo whispered. Could his friends hear him?",
+        "options": [{"text": "Yes"}, {"text": "No"}],
+        "answer": 1,
+        "hints": [
+          "What did Leo do on his first try, and on his second try?",
+          "What did Grandma teach Leo to do?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What should Leo say first?",
+        "options": [
+          {"text": "This is all about frogs."},
+          {"text": "The end."},
+          {"text": "I like pizza."}
+        ],
+        "answer": 0,
+        "hints": [
+          "What did Leo do on his first try, and on his second try?",
+          "What did Grandma teach Leo to do?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How did Leo feel at the end?",
+        "options": [{"picture": "happy"}, {"picture": "sad"}, {"picture": "angry"}],
+        "answer": 0,
+        "hints": [
+          "What did Leo do on his first try, and on his second try?",
+          "What did Grandma teach Leo to do?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Where should you hold your book?",
+        "options": [
+          {"text": "In front of your face"},
+          {"text": "To the side, so people can see"},
+          {"text": "Behind your back"}
+        ],
+        "answer": 1,
+        "hints": [
+          "What did Leo do on his first try, and on his second try?",
+          "What did Grandma teach Leo to do?"
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Practice your presentation. Use your presenting voice! Say your first sentence: This is all about birds."
+      },
+      {"type": "say-aloud", "say": "Tell one fact and pretend to show the picture."},
+      {"type": "say-aloud", "say": "Tell your favorite bird fact and why you like it."},
+      {"type": "say-aloud", "say": "Answer this question: What do baby birds eat?"},
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Voice-o-meter: Say 'Birds have feathers' at each level: 1 whisper, 2 talking voice, 3 presenting voice, 4 shouting. Your child points to the level as you say it, then you call a number and they say it at that level. Presenting is always a 3."
+      }
+    ]
+  }
+}

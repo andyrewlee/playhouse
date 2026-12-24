@@ -1,0 +1,226 @@
+{
+  "id": "k3-r08-l02",
+  "order": 2,
+  "title": "Opposites",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 28,
+  "standards": ["L.K.5.b"],
+  "objective": "Your child names and acts out the opposites of common describing words (big/little, hot/cold, fast/slow, happy/sad, wet/dry, full/empty, loud/quiet) and action words (push/pull, open/close, laugh/cry, give/take, start/stop), and uses an opposite to explain what a word means ('Empty means not full').",
+  "objectiveChild": "I can tell the opposite of a word, like hot and cold or push and pull.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Read-aloud poem 'Opposite Day' (in this lesson)",
+    "Two matching cups",
+    "Water",
+    "A dish towel",
+    "Opposites pair cards",
+    "A door",
+    "A drawer",
+    "A light switch",
+    "A toy car",
+    "Optional picture book: Opposites by Sandra Boynton"
+  ],
+  "manipulatives": ["k3-pr-word-meaning-cards"],
+  "vocabulary": [
+    {"word": "opposite", "meaning": "A word that means the other way, as different as can be."},
+    {"word": "empty", "meaning": "Nothing inside."},
+    {"word": "full", "meaning": "No room for any more."}
+  ],
+  "checks": [
+    {
+      "id": "k3-r08-l02-c1",
+      "prompt": "'What is the opposite of up?'",
+      "lookFor": "down",
+      "ifNotYet": "Spend another session acting out opposites with real objects around the house before the next lesson.",
+      "standards": ["L.K.5.b"],
+      "milestone": "4 of 5 correct, including at least one action word."
+    },
+    {
+      "id": "k3-r08-l02-c2",
+      "prompt": "'What is the opposite of push? Show me.'",
+      "lookFor": "pull (your child pulls)",
+      "ifNotYet": "Spend another session acting out opposites with real objects around the house before the next lesson.",
+      "standards": ["L.K.5.b"],
+      "milestone": "4 of 5 correct, including at least one action word."
+    },
+    {
+      "id": "k3-r08-l02-c3",
+      "prompt": "'What is the opposite of wet?'",
+      "lookFor": "dry",
+      "ifNotYet": "Spend another session acting out opposites with real objects around the house before the next lesson.",
+      "standards": ["L.K.5.b"],
+      "milestone": "4 of 5 correct, including at least one action word."
+    },
+    {
+      "id": "k3-r08-l02-c4",
+      "prompt": "'What is the opposite of open?'",
+      "lookFor": "close or shut",
+      "ifNotYet": "Spend another session acting out opposites with real objects around the house before the next lesson.",
+      "standards": ["L.K.5.b"],
+      "milestone": "4 of 5 correct, including at least one action word."
+    },
+    {
+      "id": "k3-r08-l02-c5",
+      "prompt": "'What does quiet mean? Use an opposite.'",
+      "lookFor": "Not loud.",
+      "ifNotYet": "Spend another session acting out opposites with real objects around the house before the next lesson.",
+      "standards": ["L.K.5.b"],
+      "milestone": "4 of 5 correct, including at least one action word."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r08-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Opposites Match",
+        "instructions_parent": "Name every picture with your child's first. For the matching item, they draw a line from each picture to its opposite and say both words. For the circling items, read the direction; they circle the picture that is the opposite. For the drawing, they draw a full cup and an empty cup (or a full and empty basket), and you write 'full' and 'empty' under them as they say the words.",
+        "items": [
+          {
+            "type": "match-lines",
+            "prompt": "Draw a line to the opposite.",
+            "left": ["pic:hot", "pic:happy", "pic:fast-cheetah", "pic:big-elephant"],
+            "right": ["pic:sad", "pic:small-mouse", "pic:cold", "pic:slow-snail"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the opposite of night.",
+            "pictures": ["moon", "sun", "star"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the opposite of laugh.",
+            "pictures": ["clap", "cry", "dance"]
+          },
+          {"type": "draw-box", "prompt": "Draw something full. Draw something empty.", "lines": 1},
+          {
+            "type": "draw-box",
+            "prompt": "Draw yourself pushing something. Then draw yourself pulling something.",
+            "lines": 0
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-word-meaning-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "sort",
+        "say": "Match each picture to its opposite.",
+        "bins": [{"picture": "cold"}, {"picture": "sad"}, {"picture": "small-mouse"}],
+        "items": [
+          {"picture": "hot", "bin": 0},
+          {"picture": "happy", "bin": 1},
+          {"picture": "big-elephant", "bin": 2}
+        ],
+        "hints": [
+          "Act out the first picture. What is the other way?",
+          "Which picture is as different as can be?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Match each picture to its opposite.",
+        "bins": [{"picture": "slow-snail"}, {"picture": "cry"}, {"picture": "moon"}],
+        "items": [
+          {"picture": "fast-cheetah", "bin": 0},
+          {"picture": "laugh", "bin": 1},
+          {"picture": "sun", "bin": 2}
+        ],
+        "hints": [
+          "Act out the first picture. What is the other way?",
+          "Which picture is as different as can be?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Match each picture to its opposite.",
+        "bins": [{"text": "down"}, {"text": "close"}, {"text": "pull"}, {"text": "dry"}],
+        "items": [
+          {"text": "up", "bin": 0},
+          {"text": "open", "bin": 1},
+          {"text": "push", "bin": 2},
+          {"text": "wet", "bin": 3}
+        ],
+        "hints": [
+          "Act out the first picture. What is the other way?",
+          "Which picture is as different as can be?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen. Tap the opposite. The app will read each choice. What is the opposite of full?",
+        "options": [{"text": "empty"}, {"text": "cup"}, {"text": "big"}],
+        "answer": 0,
+        "hints": [
+          "Act out the word. What would the other way be?",
+          "Is it the same, or as different as can be?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is the opposite of start?",
+        "options": [{"text": "go"}, {"text": "stop"}, {"text": "run"}],
+        "answer": 1,
+        "hints": [
+          "Act out the word. What would the other way be?",
+          "Is it the same, or as different as can be?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is the opposite of loud?",
+        "options": [{"text": "drum"}, {"text": "noisy"}, {"text": "quiet"}],
+        "answer": 2,
+        "hints": [
+          "Act out the word. What would the other way be?",
+          "Is it the same, or as different as can be?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is the opposite of give?",
+        "options": [{"text": "take"}, {"text": "gift"}, {"text": "share"}],
+        "answer": 0,
+        "hints": [
+          "Act out the word. What would the other way be?",
+          "Is it the same, or as different as can be?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to the sentence and tap the picture that shows the opposite. The snowman is cold. Tap something that is the opposite of cold. Which is hot?",
+        "options": [{"picture": "snowflake"}, {"picture": "fire"}, {"picture": "ice"}],
+        "answer": 1,
+        "hints": ["What is the word in the sentence?", "Which picture is the other way from that?"]
+      },
+      {
+        "type": "choose",
+        "say": "The mouse is little. Tap something that is the opposite of little. Which is big?",
+        "options": [{"picture": "big-elephant"}, {"picture": "ant"}, {"picture": "bee"}],
+        "answer": 0,
+        "hints": ["What is the word in the sentence?", "Which picture is the other way from that?"]
+      },
+      {
+        "type": "choose",
+        "say": "Mia felt sad. Then her friend came to play. Tap the picture that shows the opposite of sad. Which is happy?",
+        "options": [{"picture": "cry"}, {"picture": "happy"}, {"picture": "sleepy"}],
+        "answer": 1,
+        "hints": ["What is the word in the sentence?", "Which picture is the other way from that?"]
+      },
+      {
+        "type": "say-aloud",
+        "say": "I say a word. You say the opposite, in a whole sentence. The door is open. Tell me the opposite."
+      },
+      {"type": "say-aloud", "say": "The puppy is wet. Tell me the opposite."},
+      {"type": "say-aloud", "say": "What does empty mean? Use the opposite to explain."},
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Opposite Simon Says: You give a direction, but your child has to do the opposite. 'Simon says stand up!' They sit down. 'Simon says be loud!' They whisper. 'Simon says open your eyes!' They close them. Then they are Simon and you do the opposites."
+      }
+    ]
+  }
+}

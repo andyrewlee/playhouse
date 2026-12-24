@@ -1,0 +1,167 @@
+{
+  "id": "k3-c01-l02",
+  "order": 2,
+  "title": "Program the bunny: arrows on a grid",
+  "strand": "world",
+  "domain": "Extra: Computer Science and AI",
+  "week": 18,
+  "standards": ["PK.CS", "K.G.A.1", "K.CC.B.5"],
+  "objective": "Your child programs a path with arrows: up, down, left and right. They plan the whole path first, count the squares, run it, and fix it if it bumps a rock. This practices position and direction words (K.G.A.1) and counting steps (K.CC.B.5).",
+  "objectiveChild": "I can use arrows to program a path and count the steps.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Masking tape (or chalk outside) to make a 3 by 3 grid of squares on the floor",
+    "A paper sign that says window, taped to the wall",
+    "A small toy to be the bunny",
+    "A toy carrot or block for the goal",
+    "8 arrow cards: draw big arrows on index cards or paper",
+    "A small sticker for your child's right hand",
+    "Paper and a pencil",
+    "A second small toy for the game",
+    "5 crackers or paper carrots",
+    "A pillow to be a rock"
+  ],
+  "manipulatives": ["k3-pr-position-cards"],
+  "vocabulary": [
+    {"word": "program", "meaning": "Steps written for a computer or robot to follow."},
+    {"word": "arrow", "meaning": "A sign that points the way: up, down, left or right."},
+    {"word": "path", "meaning": "The way you go to get from one place to another."}
+  ],
+  "checks": [
+    {
+      "id": "k3-c01-l02-c1",
+      "prompt": "Hold up each arrow card. 'Which way does it point?'",
+      "lookFor": "Up, down, left, right (left and right can still be shaky).",
+      "ifNotYet": "Practice straight-line paths (no turns) for a few days, counting out loud, then add one turn.",
+      "standards": ["PK.CS", "K.G.A.1", "K.CC.B.5"],
+      "milestone": "3 of 4, with the arrows and the step count matching."
+    },
+    {
+      "id": "k3-c01-l02-c2",
+      "prompt": "On the tape grid, carrot two squares to the right. 'Lay the arrows.'",
+      "lookFor": "Right, right.",
+      "ifNotYet": "Practice straight-line paths (no turns) for a few days, counting out loud, then add one turn.",
+      "standards": ["PK.CS", "K.G.A.1", "K.CC.B.5"],
+      "milestone": "3 of 4, with the arrows and the step count matching."
+    },
+    {
+      "id": "k3-c01-l02-c3",
+      "prompt": "'How many steps is right, right, down?'",
+      "lookFor": "3.",
+      "ifNotYet": "Practice straight-line paths (no turns) for a few days, counting out loud, then add one turn.",
+      "standards": ["PK.CS", "K.G.A.1", "K.CC.B.5"],
+      "milestone": "3 of 4, with the arrows and the step count matching."
+    },
+    {
+      "id": "k3-c01-l02-c4",
+      "prompt": "Put a pillow rock in the way. 'Plan a path around the rock.'",
+      "lookFor": "A path that goes around, such as down, right, right, up.",
+      "ifNotYet": "Practice straight-line paths (no turns) for a few days, counting out loud, then add one turn.",
+      "standards": ["PK.CS", "K.G.A.1", "K.CC.B.5"],
+      "milestone": "3 of 4, with the arrows and the step count matching."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-c01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Arrow Paths",
+        "instructions_parent": "Read each part to your child. Match each arrow to its word (read the words aloud). For the paths, they read the arrows with a finger, count them and write how many steps. In the box, they draw three squares in a row with a bunny in the first and a carrot in the last, then draw the arrows.",
+        "items": [
+          {
+            "type": "match-lines",
+            "prompt": "Match each arrow to its word.",
+            "left": ["↑", "→", "↓", "←"],
+            "right": ["right", "up", "left", "down"]
+          },
+          {"type": "free-text", "text": "Bunny path: → → ↓   How many steps? ____"},
+          {"type": "free-text", "text": "Bunny path: ↑ ↑ ↑ → →   How many steps? ____"},
+          {
+            "type": "draw-box",
+            "prompt": "Draw 3 squares in a row: bunny, empty, carrot. Draw the arrows.",
+            "lines": 0
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-position-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Which arrow? The carrot is up. Which arrow points up?",
+        "options": [{"text": "↓"}, {"text": "↑"}, {"text": "→"}],
+        "answer": 1,
+        "hints": ["Point to the sky. Which arrow points the same way?"]
+      },
+      {
+        "type": "choose",
+        "say": "The bunny needs to go right, right, down. How many steps is that?",
+        "options": [{"numeral": 2}, {"numeral": 3}, {"numeral": 4}],
+        "answer": 1,
+        "hints": [
+          "Hold up one finger for each arrow: right, right, down.",
+          "How many fingers are up?"
+        ]
+      },
+      {
+        "type": "program",
+        "say": "Program the bunny. Plan all the arrows, then press Go. The carrot is in the same row. How many squares away is it?",
+        "grid": {"size": 3, "start": {"row": 1, "col": 0}, "goal": {"row": 1, "col": 2}},
+        "hints": ["Which way is the carrot?", "Count the squares between the bunny and the carrot."]
+      },
+      {
+        "type": "program",
+        "say": "This carrot is down in the corner. Plan the path.",
+        "grid": {"size": 3, "start": {"row": 0, "col": 0}, "goal": {"row": 2, "col": 2}},
+        "hints": [
+          "Does the bunny need to go down, across, or both?",
+          "Try going across first. How many squares? Then down: how many?"
+        ]
+      },
+      {
+        "type": "program",
+        "say": "Now the carrot is at the top. Which arrow will you use?",
+        "grid": {"size": 4, "start": {"row": 3, "col": 0}, "goal": {"row": 0, "col": 0}},
+        "hints": ["Is the carrot above the bunny or below it?", "Count the squares going up."]
+      },
+      {
+        "type": "program",
+        "say": "Oh no, a rock! Plan a path around it.",
+        "grid": {
+          "size": 4,
+          "start": {"row": 0, "col": 0},
+          "goal": {"row": 0, "col": 3},
+          "rocks": [{"row": 0, "col": 2}]
+        },
+        "hints": [
+          "The bunny can't hop on the rock. Could it go down a row, then across?",
+          "Go down one, across past the rock, then up."
+        ]
+      },
+      {
+        "type": "program",
+        "say": "The dog wants its bone. Find a path that misses the rocks.",
+        "grid": {
+          "size": 5,
+          "start": {"row": 4, "col": 0},
+          "goal": {"row": 0, "col": 4},
+          "rocks": [{"row": 3, "col": 1}, {"row": 2, "col": 2}, {"row": 1, "col": 3}],
+          "character": "dog",
+          "goalPicture": "bone"
+        },
+        "hints": [
+          "Can the dog go all the way up the side first?",
+          "Up, up, up, up, then across to the bone."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Tape Grid Bunny: Your child lays arrow cards in a row to plan the bunny's path to the carrot, then moves the bunny one square per card, counting out loud. If it misses, find the card that went wrong together and fix it."
+      }
+    ]
+  }
+}

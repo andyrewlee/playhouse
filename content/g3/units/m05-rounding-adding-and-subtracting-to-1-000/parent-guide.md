@@ -1,0 +1,62 @@
+# Learn it yourself first
+
+You learned to "carry the one" and "borrow from next door", and you may never have been told what was really going on. The answer is simple: you were making change. Once you see that, every step in this unit explains itself.
+
+## The big idea in plain words
+
+In our number system, ten of anything makes one of the next thing. Ten pennies make a dime. Ten dimes make a dollar. So 347 is 3 hundreds, 4 tens and 7 ones, just as $3.47 can be 3 dollars, 4 dimes and 7 pennies.
+
+**Adding.** Add pennies to pennies, dimes to dimes and dollars to dollars. If you end up with 13 pennies, swap ten of them for a dime, and 3 are left. That small 1 you write at the top of the next column *is* the dime. The lessons call this a trade.
+
+**Subtracting.** Start by asking, "Is there enough?" If you need to take 8 ones and have only 3, cut one ten into 10 ones. Now you have 13. Nothing was lost. You only have the same number in smaller pieces.
+
+The tricky case is a zero in the middle. In 503 there are no loose tens to cut, so go to the hundreds. Cut 1 hundred into 10 tens, then cut 1 of those tens into 10 ones. That leaves 4 hundreds, 9 tens and 13 ones. That's where the mysterious 9 comes from.
+
+**Rounding** means finding the nearest friendly number. 347 sits between 340 and 350. It's 7 steps from one and 3 from the other, so it rounds to 350. What if a number is exactly halfway, like 345? People have agreed to round up. To round to the nearest *hundred*, ask which side of 350 you're on. 347 is below it, so it rounds to 300.
+
+Rounding is useful because it gives you a quick guess *before* you calculate. That guess catches big mistakes.
+
+Finally, not every problem needs columns. For 498 + 267, move 2 from the second number to the first and you have 500 + 265. Your child learns to look first, then choose.
+
+## See it worked
+
+**503 - 268**
+
+Think out loud: "First a guess. That's about 500 - 300, so the answer should be somewhere near 200."
+
+"Ones: can I take 8 from 3? No. I need more ones, but there are no tens to cut. So I cut a hundred into 10 tens, and one of those tens into 10 ones. Now I have 4 hundreds, 9 tens and 13 ones."
+
+"13 - 8 is 5. 9 tens minus 6 tens is 3 tens. 4 hundreds minus 2 hundreds is 2 hundreds. That makes 235, which is close enough to my guess to believe. To check: 235 + 268 = 503. Yes."
+
+**602 - 198**
+
+"198 is nearly 200. If I add 2 to *both* numbers, the gap between them stays the same, like two people who both have a birthday. 604 - 200 = 404. Done."
+
+## Words you'll hear
+
+- **place value**: what a digit is worth because of where it sits
+- **trade**: swap ten of one unit for one of the next; you may know it as carrying
+- **break apart a ten or hundred**: swap one for ten smaller ones; you may know it as borrowing
+- **round**: find the nearest ten or hundred
+- **halfway point**: the middle between two tens or hundreds, such as 350
+- **estimate**: a rough answer made with rounded numbers
+- **sum and difference**: the answers to adding and subtracting
+- **friendly number**: one that is easy to work with, like 500
+
+## What children get wrong, and why
+
+- **"531 - 249 is 318."** In every column they take the smaller digit from the bigger one, because "big take away small" has been true until now. Ask at each column: "Is there enough on *top*?"
+- **Rounding 449 to 450, and then to 500.** Each step looks right alone. But 449 is below 450, so the nearest hundred is 400. Round the original number once.
+- **Using 500 + 269 for 498 + 267.** They remember making 500, but not that the 2 had to come *from* the other pile. Use two piles of pennies and slide 2 across.
+
+## Try it yourself
+
+1. Round 682 to the nearest ten and to the nearest hundred.
+2. Work out 700 - 356.
+3. Your child says 386 + 247 = 533. Use rounding to hundreds to see whether that could be right, then find the exact answer.
+
+**Answers:** 1. 680 and 700. 2. 344: 700 becomes 6 hundreds, 9 tens and 10 ones, and 344 + 356 = 700. 3. 400 + 200 = 600, so 533 looks low. The exact answer is 633. The traded hundred was forgotten.
+
+## Where this fits
+
+Your child added and subtracted with three digits in Grade 2. The goal now is to do it smoothly and to check it. Grade 4 uses the same trades with numbers up to a million. If "cutting a ten" is a puzzle, put the pencil away and use dimes and pennies until it isn't.

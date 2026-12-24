@@ -1,0 +1,160 @@
+{
+  "id": "g7-m07-l05",
+  "order": 5,
+  "title": "One triangle, many or none",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.G.A.2", "MP3"],
+  "objective": "Your child draws triangles from angle and side measures with a ruler and protractor, and with a geometry app if you have one. They tear the corners off a triangle to see that its angles add to 180°, then sort conditions by how many triangles they give: three angles that add to 180° give many triangles (scaled copies of one another), two sides and the angle between them or two angles and the side between them give exactly one, and conditions that break a rule give none. They meet one case, two sides and an angle not between them, that can give two different triangles.",
+  "objectiveChild": "I can draw triangles from angles and sides and tell whether the conditions give one triangle, more than one, or none.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A protractor",
+    "A ruler marked in centimeters",
+    "A compass for drawing circles",
+    "Plain paper",
+    "Scissors",
+    "Colored pencils",
+    "Index cards",
+    "A marker",
+    "A pencil",
+    "A free geometry app on a computer or tablet, if you have one"
+  ],
+  "vocabulary": [
+    {"word": "protractor", "meaning": "A tool for measuring and drawing angles in degrees."},
+    {"word": "included angle", "meaning": "The angle between two given sides, where they meet at a corner."},
+    {"word": "included side", "meaning": "The side between two given angles, joining their corners."},
+    {"word": "angle sum of a triangle", "meaning": "The three angles of any triangle add up to 180°."},
+    {"word": "condition", "meaning": "A fact a shape has to fit, such as a side length or an angle measure."}
+  ],
+  "prerequisites": ["g7-m07-l04", "g7-m07-l01"],
+  "checks": [
+    {
+      "id": "g7-m07-l05-c1",
+      "prompt": "Say: 'Can you draw a triangle with angles of 50°, 60° and 70°? How many different ones? Can you draw one with angles of 50°, 60° and 80°?'",
+      "lookFor": "Yes, and many: the angles add to 180°, so the shape is set but not the size. All of them are scaled copies of one another. None with 50°, 60° and 80°, because those add to 190°, and a triangle's angles always add to 180°.",
+      "ifNotYet": "Have your child draw a 50° and a 60° angle at the ends of a 4 cm base and again at the ends of an 8 cm base, then measure the third angle in each. Tear the corners off a paper triangle to see the 180°. Try one set of three angles a day for a week, then ask again.",
+      "standards": ["7.G.A.2", "MP3"],
+      "milestone": "All checks right on one day, with each triangle drawn and the count (one, many or none) explained."
+    },
+    {
+      "id": "g7-m07-l05-c2",
+      "prompt": "Say: 'Draw a triangle with sides of 5 cm and 7 cm and an angle of 40° between them. Measure the third side. Could someone else's triangle look different?'",
+      "lookFor": "Your child draws the 40° angle, measures 5 cm along one side and 7 cm along the other, and joins the ends. The third side is about 4.5 cm. Everyone who follows these conditions gets the same triangle, so it is exactly one triangle.",
+      "ifNotYet": "Practice drawing a 40° angle with the protractor first, then mark the two lengths along its sides. Draw the same triangle yourself and lay one on the other. Draw one triangle from two sides and the angle between them a day for a week, then ask again.",
+      "standards": ["7.G.A.2"],
+      "milestone": "All checks right on one day, with each triangle drawn and the count (one, many or none) explained."
+    },
+    {
+      "id": "g7-m07-l05-c3",
+      "prompt": "Say: 'Draw a 6 cm side with an angle of 50° at one end and 60° at the other. How many triangles fit these conditions? What is the third angle?'",
+      "lookFor": "Exactly one triangle: the two angle sides cross at only one point. The third angle is 70°, because 180 − 50 − 60 = 70. Your child checks it with the protractor.",
+      "ifNotYet": "Draw the base and the two angles together, using a long ray from each end so the rays clearly cross. Then subtract from 180 to predict the third angle before measuring. Draw one triangle like this a day for a week, then ask again.",
+      "standards": ["7.G.A.2", "MP3"],
+      "milestone": "All checks right on one day, with each triangle drawn and the count (one, many or none) explained."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m07-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "One triangle, many or none",
+        "instructions_parent": "For each problem, your child answers \"one\", \"more than one\" or \"none\" and gives a reason. When there is a triangle to draw (problems 4, 5 and 9), they draw it in the work space with a ruler and protractor.",
+        "items": [
+          {"type": "problem", "text": "Angles of 35°, 65° and 80°.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Angles of 90°, 45° and 55°.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Two angles in a triangle-shaped roof truss are 50° and 70°. What is the third angle?", "answer": "box"},
+          {"type": "problem", "text": "On Amira's sail sketch, two edges are 4 cm and 6 cm with a 90° angle between them. Draw it and measure the third side.", "answer": "lines", "lines": 1, "work": 2.0},
+          {"type": "problem", "text": "On a park map, two lookout towers are 7 cm apart. Rangers spot smoke at angles of 40° and 65° from the line between the towers. What is the angle at the smoke?", "answer": "lines", "lines": 1, "work": 1.8},
+          {"type": "problem", "text": "A 5 cm side with angles of 100° and 90° at its ends.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Angles of 60°, 60° and 60°.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Can a triangle have two right angles? Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A 30° angle, an 8 cm side along one ray, and a 5 cm side opposite the 30° angle. Draw every triangle that fits.", "answer": "lines", "lines": 1, "work": 2.4},
+          {"type": "problem", "text": "Siobhan says \"If I know all three angles, I know the triangle exactly.\" What would you tell Siobhan?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Some conditions give exactly one triangle, some give many, and some give none. A triangle's three angles always add to 180°.", "show": [{"text": "exactly one"}, {"text": "more than one"}, {"text": "none"}]},
+      {
+        "type": "sort",
+        "say": "How many triangles fit these conditions?",
+        "bins": [{"text": "Exactly one"}, {"text": "More than one"}, {"text": "None"}],
+        "items": [
+          {"text": "Sides 3 cm, 4 cm and 5 cm", "bin": 0},
+          {"text": "Sides 6 cm and 8 cm with a 50° angle between them", "bin": 0},
+          {"text": "Angles 30° and 70° with a 5 cm side between them", "bin": 0},
+          {"text": "Angles 40°, 60° and 80°", "bin": 1},
+          {"text": "Angles 90°, 60° and 50°", "bin": 2},
+          {"text": "Sides 2 cm, 3 cm and 9 cm", "bin": 2}
+        ],
+        "hints": [
+          "For three angles, do they add to 180°? If they do, is the size fixed?",
+          "Two sides with the angle between them, or two angles with the side between them, can only close up one way."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Can a triangle have angles of 100°, 50° and 40°?",
+        "options": [{"text": "Yes, exactly one triangle."}, {"text": "Yes, many triangles."}, {"text": "No. They add to 190°, but a triangle's angles add to 180°."}],
+        "answer": 2,
+        "hints": [
+          "What must the three angles of a triangle add up to?",
+          "Add 100, 50 and 40 and compare."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "In triangle ABC, angle A and angle B add up to 110 degrees. How many degrees is angle C?",
+        "a": 180,
+        "b": 110,
+        "op": "-",
+        "options": [70, 110, 290],
+        "answer": 70,
+        "hints": [
+          "What do all three angles of a triangle add up to?",
+          "Take the two angles you know away from 180."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mia and Ben each draw a triangle with angles of 30°, 60° and 90°. Mia's longest side is 10 cm and Ben's is 4 cm. Who drew it correctly?",
+        "options": [{"text": "Only Mia, because a triangle with those angles has just one size."}, {"text": "Both. Three angles fix the shape but not the size, so the triangles are scaled copies."}, {"text": "Neither, because those angles can't make a triangle."}],
+        "answer": 1,
+        "hints": [
+          "Do 30°, 60° and 90° add to 180°?",
+          "In a scaled copy, do the angles change? Does the size?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which conditions always give exactly one triangle?",
+        "options": [{"text": "Two sides and the angle between them"}, {"text": "Three angles that add to 180°"}, {"text": "Two sides that add to 20 cm"}],
+        "answer": 0,
+        "hints": [
+          "Which conditions leave the size free to change?",
+          "If you draw the angle and mark both sides along it, how many ways can you join the ends?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A side is 8 cm long, with an angle of 120° at one end and 70° at the other. How many triangles fit?",
+        "options": [{"text": "None. 120° + 70° is already more than 180°, so the sides spread apart and never meet."}, {"text": "Exactly one triangle."}, {"text": "Many triangles of different sizes."}],
+        "answer": 0,
+        "hints": [
+          "Add the two angles. How much is left for the third angle?",
+          "Can a triangle's angles add to more than 180°?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You sorted conditions into one triangle, many triangles or none, and drew triangles from angles and sides.",
+        "offscreen": "Cut out any paper triangle, tear off its three corners and line them up point to point. What do the three angles make together?"
+      }
+    ]
+  }
+}

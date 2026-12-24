@@ -1,0 +1,162 @@
+{
+  "id": "k2-u04-l07",
+  "order": 7,
+  "title": "Ten Frames to 10",
+  "strand": "math",
+  "domain": "counting-cardinality",
+  "standards": ["K.CC.B.4.a", "K.CC.B.4.b", "K.CC.B.5", "K.OA.A.4", "K.CC.A.2", "MP7"],
+  "skills": ["nbt-ten-frame", "cc-subitize", "oa-make-ten", "mp-structure"],
+  "foundations": [
+    "ELOF P-MATH 2",
+    "ELOF P-MATH 3",
+    "CA PLF Number Sense 1.4",
+    "CA PLF Number Sense 2.3"
+  ],
+  "objective": "I can show numbers to 10 on a ten frame and see them as 5 and some more.",
+  "objectiveChild": "I can show numbers to 10 on a ten frame and see them as 5 and some more.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "an empty egg carton (cut off 2 cups so 10 are left) or the ten-frame mat",
+    "10 small \"eggs\" (cotton balls, pom-poms, beans or two-color counters)",
+    "numeral cards 5-10",
+    "scissors (adult)",
+    "sidewalk chalk and 10 small rocks or leaves for Day 2"
+  ],
+  "manipulatives": ["ten-frame", "five-frame", "counters", "dot-cards", "numeral-cards"],
+  "vocabulary": [
+    "ten frame",
+    "row",
+    "full",
+    "empty",
+    "five",
+    "ten",
+    "five and some more",
+    "top row first",
+    "how many more to make 10?",
+    "quick look",
+    "How did you see it?"
+  ],
+  "review": ["k2-u03-l05", "k2-u04-l06", "k2-u03-l07", "k2-u02-l08"],
+  "checks": [
+    {
+      "id": "k2-u04-l07-check",
+      "prompt": "During the Day 2 garden bed or the Egg Carton Shake, ask your child to build 8 and then 6 in a ten frame. Then flash ten-frame dot cards 7, 10 and 9 for 2 seconds each.",
+      "lookFor": "Builds 8 and 6, top row first, and says them as \"5 and 3\" and \"5 and 1.\" Names the flashed frames without counting each dot.",
+      "ifNotYet": "Almost: Builds them correctly but counts every dot from 1 to say how many; or names 10 and 5 fast but counts for 7 and 9.\nNot yet: Fills the frame randomly or loses count, even with help.",
+      "standards": ["K.CC.B.4.a", "K.CC.B.4.b", "K.CC.B.5"],
+      "ifEasy": "How many more to make 10? Show 6. \"How many empty boxes? 6 and 4 make 10.\" Try 7, 8, 9.",
+      "milestone": "Builds 6 to 10 on a ten frame (top row first) and says the amount as 5 and some more, and names a flashed ten frame from 5 to 10 without counting one by one, in 4 of 5 tries on 2 different days, in 2 formats (egg carton and the app or printable)."
+    }
+  ],
+  "printablePdfs": ["printables/u04/k2-u04-l07.pdf"],
+  "printableSpec": {
+    "page_title": "Ten Frame Eggs",
+    "instructions_for_parent": "Read each line aloud. A full row is 5. Encourage your child to say each amount as '5 and some more' instead of counting from 1. For the drawing frame, draw dots in the empty boxes, filling the bottom row left to right.",
+    "sections": [
+      {
+        "type": "ten_frame",
+        "prompt": "How many? Say it the fast way: 5 and some more.",
+        "frames": [
+          {"filled": 7, "size": 10},
+          {"filled": 9, "size": 10},
+          {"filled": 6, "size": 10},
+          {"filled": 10, "size": 10}
+        ]
+      },
+      {
+        "type": "ten_frame",
+        "prompt": "The top row is full: 5. Draw 3 more dots. How many now?",
+        "frames": [{"filled": 5, "size": 10}]
+      },
+      {
+        "type": "dot_card_row",
+        "prompt": "Quick look! A grown-up covers each card, lifts the hand for a peek, and covers it again. How many?",
+        "cards": [8, 5, 10, 7]
+      },
+      {
+        "type": "ten_frame",
+        "prompt": "Count the empty boxes. How many more to make 10?",
+        "frames": [{"filled": 8, "size": 10}, {"filled": 9, "size": 10}]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "This is a ten frame. Two rows of 5 make 10 boxes.",
+        "show": {"dots": 10}
+      },
+      {
+        "type": "build",
+        "say": "Fill the top row. Put in 5 eggs.",
+        "target": 5,
+        "container": "ten-frame",
+        "item": "egg"
+      },
+      {
+        "type": "flash",
+        "say": "Quick look! How many?",
+        "hints": ["Is the top row full? How many is a full row?"],
+        "dots": 5,
+        "layout": "ten-frame",
+        "flashMs": 2000,
+        "options": [5, 3],
+        "answer": 5
+      },
+      {"type": "show", "say": "A full row is 5. Then 2 more. 5 and 2 make 7!", "show": {"dots": 7}},
+      {
+        "type": "flash",
+        "say": "Quick look! How many?",
+        "hints": ["Five on top. How many more on the bottom? Count on from 5."],
+        "dots": 7,
+        "layout": "ten-frame",
+        "flashMs": 2000,
+        "options": [7, 9],
+        "answer": 7
+      },
+      {
+        "type": "build",
+        "say": "Make 8. Fill the top row first.",
+        "target": 8,
+        "container": "ten-frame",
+        "item": "egg"
+      },
+      {
+        "type": "flash",
+        "say": "Quick look! How many?",
+        "hints": ["Five on top. Count on from 5 for the bottom row."],
+        "dots": 9,
+        "layout": "ten-frame",
+        "flashMs": 2000,
+        "options": [6, 9, 10],
+        "answer": 9
+      },
+      {
+        "type": "flash",
+        "say": "Quick look! How many?",
+        "hints": ["Five on top and how many more? What is one more than 5?"],
+        "dots": 6,
+        "layout": "ten-frame",
+        "flashMs": 2000,
+        "options": [8, 4, 6],
+        "answer": 6
+      },
+      {
+        "type": "build",
+        "say": "Fill it all the way. Make 10!",
+        "target": 10,
+        "container": "ten-frame",
+        "item": "strawberry"
+      },
+      {
+        "type": "show",
+        "say": "Here are 8 eggs and 2 empty boxes. 8 and 2 make 10!",
+        "show": {"dots": 8}
+      },
+      {"type": "done", "say": "You saw 5 and some more on the ten frame!"}
+    ]
+  }
+}

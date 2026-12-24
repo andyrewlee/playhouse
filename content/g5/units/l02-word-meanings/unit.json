@@ -1,0 +1,152 @@
+{
+  "id": "g5-l02",
+  "number": 51,
+  "title": "Word meanings",
+  "theme": "Context clues from cause and effect and comparisons, Greek and Latin affixes and roots, dictionaries, glossaries and thesauruses in print and online, similes and metaphors in context, idioms, adages and proverbs, synonyms, antonyms and homographs, and signal words such as however, although and moreover.",
+  "lessons": ["g5-l02-l01", "g5-l02-l02", "g5-l02-l03", "g5-l02-l04", "g5-l02-l05", "g5-l02-l06", "g5-l02-l07"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g5-l02-check-01",
+      "prompt": "Say: 'Because the old bridge was so rickety, the town put up a sign telling trucks to cross the river somewhere else. What does rickety mean? What kind of clue helped you?'",
+      "lookFor": "Weak and shaky, likely to break, with a cause-and-effect clue named: because the bridge was rickety, trucks were sent another way.",
+      "ifNotYet": "Revisit g5-l02-l01. Play the Clue swap game from that lesson with two new sentences a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.5.4.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g5-l02-l01"]
+    },
+    {
+      "id": "g5-l02-check-02",
+      "prompt": "Say: 'By the end of the hot afternoon, the upstairs hallway was an oven. What two things are compared? What does the metaphor mean here?'",
+      "lookFor": "The hallway and an oven; they share being very hot, so the hallway was uncomfortably hot.",
+      "ifNotYet": "Revisit g5-l02-l04. Use the three-question card from that lesson (What is compared? What do they share? What does it mean here?) on one simile or metaphor a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.5.5.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g5-l02-l04"]
+    },
+    {
+      "id": "g5-l02-check-03",
+      "prompt": "Say: 'Bio means life, degrade means break down and -able means can be. What is a biodegradable cup? Which part of the word told you the most?'",
+      "lookFor": "A cup that can be broken down over time by living things in nature, such as tiny living things in soil. Your child names the meaning of each part.",
+      "ifNotYet": "Revisit g5-l02-l02. Play Root builders from that lesson for about a week, 5 minutes on most days, then redo this standard's items on a new day.",
+      "standards": ["L.5.4.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g5-l02-l02"]
+    },
+    {
+      "id": "g5-l02-check-04",
+      "prompt": "Write: 'The soldier was wounded in the battle. The kite string wound around the tree branch.' Say: 'Read both sentences aloud. How do you say wound in each one, and what does it mean? What do we call two words like these?'",
+      "lookFor": "WOOND (hurt) in the first and WOWND, like round (wrapped or twisted around) in the second. They are homographs: spelled the same, with different meanings and here different sounds.",
+      "ifNotYet": "Revisit g5-l02-l06. Play Homograph pairs from that lesson with two pairs a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.5.5.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g5-l02-l06"]
+    },
+    {
+      "id": "g5-l02-check-05",
+      "prompt": "Show the dictionary entry for present from lesson g5-l02-l03. Say: 'The mayor will present the award at noon. How do you say present in this sentence, and which meaning fits?'",
+      "lookFor": "prih-ZENT, with the strong syllable second, and meaning 3: to give or show something in a formal way.",
+      "ifNotYet": "Revisit g5-l02-l03. Each day for about a week, look up one word with more than one meaning, read the respelling aloud and choose the meaning that fits a sentence you say, then redo this standard's items on a new day.",
+      "standards": ["L.5.4.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g5-l02-l03"]
+    },
+    {
+      "id": "g5-l02-check-06",
+      "prompt": "Say: 'I wanted to sleep late on the day of the big library book sale, and Grandma said, The early bird catches the worm. What does the proverb mean, and why did she say it?'",
+      "lookFor": "People who start early get the best chance or the best things. Grandma meant that if I got there early, I could get the best books before they were gone.",
+      "ifNotYet": "Revisit g5-l02-l05. Play Saying match-up from that lesson for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.5.5.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g5-l02-l05"]
+    },
+    {
+      "id": "g5-l02-check-07",
+      "prompt": "Read How a Leaf Makes Food from lesson g5-l02-l03 aloud again. Say: 'Explain how a leaf makes food, using the words photosynthesis, chlorophyll and carbon dioxide.'",
+      "lookFor": "In photosynthesis, a plant uses light energy to turn water and carbon dioxide into sugar for food, and gives off oxygen. Chlorophyll is the green material in leaves that catches the light. All three words are used correctly.",
+      "ifNotYet": "Revisit g5-l02-l03. Play Glossary builders for about a week, using one science word from the passage each day, then redo this standard's items on a new day.",
+      "standards": ["L.5.6"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g5-l02-l03"]
+    },
+    {
+      "id": "g5-l02-check-08",
+      "prompt": "Say: 'Unlike the jagged rocks at the bottom of the cliff, the stones on the beach were smooth and round. What does jagged mean? Which word signaled the clue, and what kind of clue is it?'",
+      "lookFor": "Rough, with sharp, uneven points and edges. Unlike signals a contrast, a kind of comparison clue: jagged is the opposite of smooth and round.",
+      "ifNotYet": "Revisit g5-l02-l01. Each day for about a week, say one sentence with a comparison or contrast signal (like, similar to, unlike, but) and have your child find the signal and the meaning, then redo this standard's items on a new day.",
+      "standards": ["L.5.4.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g5-l02-l01"]
+    },
+    {
+      "id": "g5-l02-check-09",
+      "prompt": "Say: 'Sym means together and phon means sound. What is a symphony? Then tell me: does the word pretty have the prefix pre-, meaning before?'",
+      "lookFor": "Sounds put together: a long piece of music played by many instruments together, as by an orchestra. Pretty does not have the prefix pre-, because before doesn't fit its meaning; it only looks alike.",
+      "ifNotYet": "Revisit g5-l02-l02. Make one word web a day for a root or prefix (phon, graph, port, pre-, inter-) for about a week, checking that each word's meaning really fits, then redo this standard's items on a new day.",
+      "standards": ["L.5.4.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g5-l02-l02"]
+    },
+    {
+      "id": "g5-l02-check-10",
+      "prompt": "Say: 'Which one is a simile: The stars were diamonds in the sky, or The stars sparkled like tiny diamonds? Now this: Our new swim coach is a drill sergeant. What does the metaphor mean here?'",
+      "lookFor": "The second sentence is the simile, because it uses like. The coach is very strict and makes the swimmers work hard.",
+      "ifNotYet": "Revisit g5-l02-l04. Collect one simile or metaphor a day from books, songs or shows for about a week and explain what it means in that place, then redo this standard's items on a new day.",
+      "standards": ["L.5.5.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g5-l02-l04"]
+    },
+    {
+      "id": "g5-l02-check-11",
+      "prompt": "Show the thesaurus entry for said from lesson g5-l02-l03. Say: 'Which word fits best: The principal blank the winners of the science fair over the loudspeaker? Now find that word in the dictionary using guide words, and read me how to say it.'",
+      "lookFor": "Announced, because it means told everyone in a public, official way. Your child finds announce with guide words and reads the respelling with the strong syllable second (uh-NOUNS).",
+      "ifNotYet": "Revisit g5-l02-l03. Each day for about a week, pick one plain word from your child's writing, find a more precise synonym in a thesaurus, then check its meaning in a dictionary. Redo this standard's items on a new day.",
+      "standards": ["L.5.4.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g5-l02-l03"]
+    },
+    {
+      "id": "g5-l02-check-12",
+      "prompt": "Say: 'At the start of the party nobody talked, until Lena told a funny story and broke the ice. What does broke the ice mean? How do you know?'",
+      "lookFor": "Made people feel relaxed enough to start talking; the clue is that nobody talked until the story.",
+      "ifNotYet": "Revisit g5-l02-l05. Play Idiom charades from that lesson for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.5.5.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g5-l02-l05"]
+    },
+    {
+      "id": "g5-l02-check-13",
+      "prompt": "Say: 'The museum showed ancient tools next to modern ones. Ancient and modern are antonyms. What does ancient mean, and how does knowing modern help? Then: slender and scrawny are synonyms. Which one would you use to say something kind about someone, and why?'",
+      "lookFor": "Ancient means very, very old; modern means new or of today, so ancient must be the opposite. Slender, because it sounds graceful, while scrawny sounds too thin and weak.",
+      "ifNotYet": "Revisit g5-l02-l06. Play Word line stories for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.5.5.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g5-l02-l06"]
+    },
+    {
+      "id": "g5-l02-check-14",
+      "prompt": "Read Where Does Rain Come From? from lesson g5-l02-l07 aloud again. Say: 'Explain the water cycle using evaporation, condensation and precipitation. Use the signal words as a result and however at least once each.'",
+      "lookFor": "The sun heats water and it evaporates into water vapor. The vapor rises and cools, and as a result it condenses into tiny drops that make clouds. The drops join and fall as precipitation. As a result shows a cause leading to an effect; however shows a contrast. All the words are used correctly.",
+      "ifNotYet": "Revisit g5-l02-l07. Play Signal word relay for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.5.6"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g5-l02-l07"]
+    },
+    {
+      "id": "g5-l02-check-m1",
+      "prompt": "Say: 'Hydr means water and de- can mean take away. The runners drank plenty of water because they did not want to become dehydrated in the heat. What does dehydrated mean? Which clues helped you, the word parts, the sentence or both?'",
+      "lookFor": "Having lost too much water from the body. Your child uses both: hydr means water and de- means take away, and the cause-and-effect clue says the runners drank water so it would not happen.",
+      "ifNotYet": "Revisit g5-l02-l01 and g5-l02-l02. Each day for about a week, find one long word in reading and use both a word part and a sentence clue to explain it. Then try the mixed item again on a new day.",
+      "standards": ["L.5.4.a", "L.5.4.b"],
+      "lessons": ["g5-l02-l01", "g5-l02-l02"]
+    },
+    {
+      "id": "g5-l02-check-m2",
+      "prompt": "Say: 'Coach said: Don't count your chickens before they hatch. That other team is a freight train in the second half. Which part is a proverb and which is a metaphor? What does each one mean here?'",
+      "lookFor": "Don't count your chickens before they hatch is the proverb: don't be sure you've won before it happens. The other team is a freight train is the metaphor: in the second half they are powerful and very hard to stop.",
+      "ifNotYet": "Revisit g5-l02-l04 and g5-l02-l05. Each day for about a week, say one sentence with a saying and a simile or metaphor together, and have your child name and explain each. Then try the mixed item again on a new day.",
+      "standards": ["L.5.5.a", "L.5.5.b"],
+      "lessons": ["g5-l02-l04", "g5-l02-l05"]
+    }
+  ]
+}

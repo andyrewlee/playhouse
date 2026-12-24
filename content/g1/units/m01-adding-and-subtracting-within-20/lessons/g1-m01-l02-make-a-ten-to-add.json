@@ -1,0 +1,191 @@
+{
+  "id": "g1-m01-l02",
+  "order": 2,
+  "title": "Make a ten to add",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["1.OA.C.6", "MP7"],
+  "objective": "Your child knows the pairs that make 10 (ten partners) and uses them to add across 10 by breaking one number apart: 8 + 5 is 8 + 2 + 3, which is 10 + 3, so 13. They show the move on a double ten frame and then say it in words.",
+  "objectiveChild": "I can make a ten to add bigger numbers.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "An egg carton that holds 12",
+    "Scissors",
+    "About 10 pieces each of two dried pasta shapes",
+    "Paper",
+    "A pencil",
+    "A deck of playing cards"
+  ],
+  "vocabulary": [
+    {"word": "ten partners", "meaning": "Two numbers that make 10 together, like 7 and 3."},
+    {"word": "make a ten", "meaning": "Move some counters to fill a ten frame so you have 10 and some more."},
+    {"word": "break apart", "meaning": "Split a number into two smaller parts, like 5 into 2 and 3."}
+  ],
+  "prerequisites": ["g1-m01-l01", "k3-m09-l03"],
+  "checks": [
+    {
+      "id": "g1-m01-l02-c1",
+      "prompt": "Say: 'What goes with 7 to make 10? What goes with 4?'",
+      "lookFor": "3 and 6, said quickly, without counting on fingers from 1.",
+      "ifNotYet": "Play Fish for a Ten (in this lesson's hands-on activities) for a few minutes a day for a week.",
+      "standards": ["1.OA.C.6"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g1-m01-l02-c2",
+      "prompt": "Say: 'What is 8 + 5? Show me how you make a ten on the ten frames.'",
+      "lookFor": "13. Your child moves 2 of the 5 counters to fill the first frame and says '10 and 3 is 13'.",
+      "ifNotYet": "Do the ten frame move with 9 + something for a few days, where only 1 counter has to move, then try 8 + something.",
+      "standards": ["1.OA.C.6"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g1-m01-l02-c3",
+      "prompt": "Say: 'What is 9 + 6? Tell me how you know without the ten frames.'",
+      "lookFor": "15, with a reason such as '9 and 1 is 10, and 5 more is 15'.",
+      "ifNotYet": "Go back to the ten frames for a few more days, saying each step out loud as the counters move.",
+      "standards": ["1.OA.C.6"],
+      "milestone": "3 of 3 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-m01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Make a ten to add",
+        "instructions_parent": "Problems 1 to 3 are ten partners; the rest cross 10. Your child can fill the ten frames with counters or dots to make a ten first, then writes each answer in the box.",
+        "items": [
+          {"type": "info", "text": "Ten frames to use", "visual": [{"kind": "grid", "rows": 2, "cols": 5, "cell": 0.4}, {"kind": "grid", "rows": 2, "cols": 5, "cell": 0.4}]},
+          {"type": "equation", "text": "Nia's egg carton holds 10. It has 7 eggs. How many more eggs fit?", "expression": "7 + ___ = 10"},
+          {"type": "equation", "expression": "4 + ___ = 10"},
+          {"type": "equation", "expression": "1 + ___ = 10"},
+          {"type": "equation", "expression": "9 + 3 = ___"},
+          {"type": "equation", "text": "Oskar has 9 toy cars and gets 5 for his birthday. How many cars now?", "expression": "9 + 5 = ___"},
+          {"type": "equation", "expression": "8 + 3 = ___"},
+          {"type": "equation", "text": "Mei picks 8 strawberries, then 6 more. How many strawberries?", "expression": "8 + 6 = ___"},
+          {"type": "equation", "expression": "7 + 4 = ___"},
+          {"type": "equation", "expression": "6 + 5 = ___"},
+          {"type": "equation", "text": "Diego says 7 + 6 is 10 + 6, so 16. What did Diego forget? Write the right answer.", "expression": "7 + 6 = ___"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Ten partners make 10. 8 and 2 make 10.", "show": {"text": "8 + 2 = 10"}},
+      {
+        "type": "equation",
+        "say": "8 plus what makes 10?",
+        "a": 8,
+        "b": 2,
+        "op": "+",
+        "unknown": "b",
+        "options": [1, 2, 3],
+        "answer": 2,
+        "hints": [
+          "Picture a ten frame with 8 counters. How many boxes are empty?",
+          "Say 8, then put up a finger for each number up to 10. How many fingers?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What goes with 6 to make 10?",
+        "a": 6,
+        "b": 4,
+        "op": "+",
+        "unknown": "b",
+        "options": [3, 4, 5],
+        "answer": 4,
+        "hints": [
+          "Show 6 fingers. How many fingers are still down?",
+          "Say 6, then count up to 10. How many numbers did you say after 6?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "9 plus 4?",
+        "a": 9,
+        "b": 4,
+        "op": "+",
+        "options": [12, 13, 14],
+        "answer": 13,
+        "hints": [
+          "9 needs 1 more to make 10. Take 1 from the 4. What is left of the 4?",
+          "So 9 plus 4 is the same as 10 plus 3. What is 10 plus 3?"
+        ],
+        "praise": "You made a ten first. That's a strong strategy."
+      },
+      {
+        "type": "equation",
+        "say": "8 plus 5?",
+        "a": 8,
+        "b": 5,
+        "op": "+",
+        "options": [12, 13, 14],
+        "answer": 13,
+        "hints": [
+          "8 needs 2 more to make 10. Break the 5 into 2 and what?",
+          "Now you have 10 and 3 more. What number is that?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "7 plus 5?",
+        "a": 7,
+        "b": 5,
+        "op": "+",
+        "options": [11, 12, 13],
+        "answer": 12,
+        "hints": [
+          "7 needs 3 to make 10. Break the 5 into 3 and 2.",
+          "Now you have 10 and 2 more. What number is that?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "9 plus 7?",
+        "a": 9,
+        "b": 7,
+        "op": "+",
+        "options": [15, 16, 17],
+        "answer": 16,
+        "hints": [
+          "9 needs 1 more to make 10. Take 1 from the 7. What is left?",
+          "Now you have 10 and 6 more. What number is that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "8 plus 6. Which way makes a ten first?",
+        "options": [{"text": "10 + 4"}, {"text": "10 + 6"}, {"text": "10 + 2"}],
+        "answer": 0,
+        "hints": [
+          "8 needs how many to make 10?",
+          "Take 2 from the 6. How many are left over to add to 10?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Do the two numbers make 10? Sort them.",
+        "bins": [{"text": "Makes 10"}, {"text": "Not 10"}],
+        "items": [
+          {"text": "3 + 7", "bin": 0},
+          {"text": "4 + 5", "bin": 1},
+          {"text": "8 + 2", "bin": 0},
+          {"text": "6 + 3", "bin": 1}
+        ],
+        "hints": [
+          "Count on from the first number. Do you land on 10?",
+          "Ten partners are 1 and 9, 2 and 8, 3 and 7, 4 and 6, 5 and 5. Which cards are on that list?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You made tens to add. Nice work.",
+        "offscreen": "Play Ten Partner Snap: turn over a number card and say its ten partner as fast as you can."
+      }
+    ]
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "id": "k3-r06-l02",
+  "order": 2,
+  "title": "First, next, last",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 21,
+  "standards": ["W.K.3", "L.K.1.f"],
+  "objective": "Your child plans their true story from lesson 1 as three quick sketches (first, next, last) and says a complete sentence for each box ('First, I put on my boots.'). In shared work with you they expand a short sentence by adding who, what or where ('I slid.' becomes 'I slid down the big hill on my red sled.'). You write their sentences on sticky notes; they will write them themselves next lesson.",
+  "objectiveChild": "I can draw my story in three boxes and say a whole sentence for each one.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "A crunchy apple in a lunch bag or lidded box",
+    "4 paper strips with I, ate, a crunchy apple, at snack time",
+    "A stretchy hair tie or rubber band for 'stretch a sentence'",
+    "Narrative writing frame (three boxes: first, next, last), or paper folded into three boxes",
+    "Your child's story folder with their traced story hand from lesson 1",
+    "Sticky notes, a pencil and crayons",
+    "A basket of small toys",
+    "A phone camera",
+    "Optional: Peter's Chair by Ezra Jack Keats or Shortcut by Donald Crews (library)"
+  ],
+  "manipulatives": ["k3-pr-writing-frames", "k3-pr-sentence-builder"],
+  "vocabulary": [
+    {
+      "word": "sketch",
+      "meaning": "A quick drawing to help you remember. It doesn't have to be fancy."
+    },
+    {"word": "sentence", "meaning": "Words that tell a whole idea: who and what they did."},
+    {"word": "first, next, last", "meaning": "Words that tell the order things happened."},
+    {"word": "stretch a sentence", "meaning": "Add more words so people can picture it."}
+  ],
+  "checks": [
+    {
+      "id": "k3-r06-l02-c1",
+      "prompt": "'Tell me what happens first, next and last in your story.' (point to your child's sketches)",
+      "lookFor": "3 events in order that match your child's sketches.",
+      "ifNotYet": "Practice saying whole sentences about pictures for a few days (picture books work well: 'Tell me a sentence about this page'). Keep your child's sketches; they can use them again in lesson 3.",
+      "standards": ["W.K.3", "L.K.1.f"],
+      "milestone": "3 of 4 correct, including a complete sentence for their own sketch."
+    },
+    {
+      "id": "k3-r06-l02-c2",
+      "prompt": "'Say a whole sentence about your first picture.'",
+      "lookFor": "A complete sentence, such as 'First, I put on my boots.'",
+      "ifNotYet": "Practice saying whole sentences about pictures for a few days (picture books work well: 'Tell me a sentence about this page'). Keep your child's sketches; they can use them again in lesson 3.",
+      "standards": ["W.K.3", "L.K.1.f"],
+      "milestone": "3 of 4 correct, including a complete sentence for their own sketch."
+    },
+    {
+      "id": "k3-r06-l02-c3",
+      "prompt": "'The dog. Is that a whole sentence? Make it whole.'",
+      "lookFor": "No; your child adds an action: 'The dog ran.' (any complete sentence).",
+      "ifNotYet": "Practice saying whole sentences about pictures for a few days (picture books work well: 'Tell me a sentence about this page'). Keep your child's sketches; they can use them again in lesson 3.",
+      "standards": ["W.K.3", "L.K.1.f"],
+      "milestone": "3 of 4 correct, including a complete sentence for their own sketch."
+    },
+    {
+      "id": "k3-r06-l02-c4",
+      "prompt": "'Make this longer: I ran.'",
+      "lookFor": "Adds where, when or who: 'I ran to the park with my brother.'",
+      "ifNotYet": "Practice saying whole sentences about pictures for a few days (picture books work well: 'Tell me a sentence about this page'). Keep your child's sketches; they can use them again in lesson 3.",
+      "standards": ["W.K.3", "L.K.1.f"],
+      "milestone": "3 of 4 correct, including a complete sentence for their own sketch."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r06-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "First, Next, Last",
+        "instructions_parent": "Read each item aloud. For the three boxes, your child sketches something they did today (or a story you read) in order, then say a sentence for each box; write their words on the lines, or let them write the first sound of each word. For the stretch box, read the sentence and help them add a part.",
+        "items": [
+          {"type": "draw-box", "prompt": "First, ...", "lines": 1},
+          {"type": "draw-box", "prompt": "Next, ...", "lines": 1},
+          {"type": "draw-box", "prompt": "Last, ... (How did you feel?)", "lines": 1},
+          {
+            "type": "circle-picture",
+            "prompt": "In My Wiggly Tooth, what made the tooth come out?",
+            "pictures": ["apple", "cake", "carrot"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Stretch it! 'The dog ran.' Where did the dog run? Draw it and tell the longer sentence.",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-writing-frames", "k3-pr-sentence-builder"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "order",
+        "say": "Put the pictures in order: first, next, last.",
+        "items": [
+          {"picture": "tooth", "text": "First, the tooth is wiggly."},
+          {"picture": "apple", "text": "Next, a big bite of apple."},
+          {"picture": "happy", "text": "Last, a big proud smile."}
+        ],
+        "hints": ["What happened at the very start of the story?", "What happened at the very end?"]
+      },
+      {
+        "type": "order",
+        "say": "Put the pictures in order: first, next, last.",
+        "items": [
+          {"picture": "bread", "text": "First, get the bread."},
+          {"picture": "cheese", "text": "Next, add the cheese."},
+          {"picture": "eat", "text": "Last, eat it!"}
+        ],
+        "hints": ["What happened at the very start of the story?", "What happened at the very end?"]
+      },
+      {
+        "type": "order",
+        "say": "Put the pictures in order: first, next, last.",
+        "items": [
+          {"picture": "snowflake", "text": "First, roll a big snowball."},
+          {"picture": "hat-winter", "text": "Next, put a hat on it."},
+          {"picture": "snowman", "text": "Last, you have a snowman!"}
+        ],
+        "hints": ["What happened at the very start of the story?", "What happened at the very end?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one tells a whole idea? Listen and tap. Which one is a whole sentence?",
+        "options": [{"text": "The big dog."}, {"text": "The big dog ran fast."}],
+        "answer": 1,
+        "hints": ["Does it tell who and what they did?", "Read both. Which one tells a whole idea?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is a whole sentence?",
+        "options": [{"text": "I can hop."}, {"text": "Hop on the."}],
+        "answer": 0,
+        "hints": ["Does it tell who and what they did?", "Read both. Which one tells a whole idea?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is a whole sentence?",
+        "options": [{"text": "At the park."}, {"text": "We go to the park."}],
+        "answer": 1,
+        "hints": ["Does it tell who and what they did?", "Read both. Which one tells a whole idea?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence helps you picture it more?",
+        "options": [{"text": "I ate."}, {"text": "I ate a red apple at lunch."}],
+        "answer": 1,
+        "hints": ["Does it tell who and what they did?", "Read both. Which one tells a whole idea?"]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Stretch the sentence! Add who, what or where. Stretch this sentence: I ran. Where did you run?"
+      },
+      {"type": "say-aloud", "say": "Stretch this sentence: The cat sat. Where did the cat sit?"},
+      {
+        "type": "say-aloud",
+        "say": "Stretch this sentence: I played. What did you play, and who was with you?"
+      },
+      {"type": "say-aloud", "say": "Say the first sentence of your own story."},
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Stretch-a-sentence with toys: Make a toy do something and say a short sentence ('Bear jumped.'). Your child stretches the band and adds a part ('Bear jumped on the bed.'). Stretch again ('Bear jumped on the bed at night.'). Take turns."
+      }
+    ]
+  }
+}

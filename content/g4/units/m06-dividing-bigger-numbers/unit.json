@@ -1,0 +1,126 @@
+{
+  "id": "g4-m06",
+  "number": 6,
+  "title": "Dividing bigger numbers",
+  "theme": "Divide numbers up to four digits by one-digit numbers, with quotients and remainders, using place value, breaking apart, area models and how multiplication and division relate, and check every answer.",
+  "lessons": ["g4-m06-l01", "g4-m06-l02", "g4-m06-l03", "g4-m06-l04", "g4-m06-l05", "g4-m06-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g4-m06-check-01",
+      "prompt": "Say: 'What is 4,900 ÷ 7? Tell me the basic fact you used and what unit you were counting.'",
+      "lookFor": "700, because 4,900 is 49 hundreds and 49 ÷ 7 = 7, so 7 hundreds.",
+      "ifNotYet": "Revisit g4-m06-l01. Share 28 hundred disks into 7 cups, saying the unit out loud, and play Payday Keep or Give from that lesson for a week, then ask again.",
+      "standards": ["4.NBT.B.6", "MP7"],
+      "lessons": ["g4-m06-l01"]
+    },
+    {
+      "id": "g4-m06-check-02",
+      "prompt": "Say: 'Find 173 ÷ 3. Then show me how you know it's right.'",
+      "lookFor": "57 R2, checked by 3 × 57 = 171 and 171 + 2 = 173, with the remainder less than 3.",
+      "ifNotYet": "Revisit g4-m06-l03. Share 173 with disks into 3 cups, then write the check together. Play Remainder Roll from that lesson for a week, then ask again.",
+      "standards": ["4.NBT.B.6", "MP6"],
+      "lessons": ["g4-m06-l03"]
+    },
+    {
+      "id": "g4-m06-check-03",
+      "prompt": "Say: 'A rectangle has an area of 282 square centimeters. One side is 6 centimeters. Draw an area model to find the other side.'",
+      "lookFor": "47 centimeters, with parts such as 6 × 40 = 240 and 6 × 7 = 42, and 40 + 7 along the top.",
+      "ifNotYet": "Revisit g4-m06-l04. Draw the side of 6 first and list tens of sixes (60, 120, 180, 240) to choose a first part. Play Mystery Side Cards from that lesson for a week, then ask again.",
+      "standards": ["4.NBT.B.6", "MP4"],
+      "lessons": ["g4-m06-l04"]
+    },
+    {
+      "id": "g4-m06-check-04",
+      "prompt": "Say: 'Share 459 equally into 3 cups with your disks. Tell me each time you trade.'",
+      "lookFor": "153. 1 hundred each with 1 left, traded for 10 tens to make 15 tens, 5 each, then 9 ones, 3 each.",
+      "ifNotYet": "Revisit g4-m06-l02. Ask 'Can every cup get one more?' at each place, and play Fair Share Bank from that lesson for a week, then ask again.",
+      "standards": ["4.NBT.B.6", "MP5"],
+      "lessons": ["g4-m06-l02"]
+    },
+    {
+      "id": "g4-m06-check-05",
+      "prompt": "Say: 'Find 376 ÷ 8 by breaking 376 into two parts you can divide by 8. Write the equations.'",
+      "lookFor": "47, for example 320 ÷ 8 = 40 and 56 ÷ 8 = 7, and 40 + 7 = 47.",
+      "ifNotYet": "Revisit g4-m06-l05. List tens of eights (80, 160, 240, 320) and pick a part from the list. Play Break-Apart Race from that lesson for a week, then ask again.",
+      "standards": ["4.NBT.B.6", "MP3"],
+      "lessons": ["g4-m06-l05"]
+    },
+    {
+      "id": "g4-m06-check-06",
+      "prompt": "Say: 'Estimate 5,418 ÷ 6, then find the exact answer. Why is there a 0 in it?'",
+      "lookFor": "About 900 (5,400 ÷ 6). Exact: 903, because the 1 ten can't be shared into 6 groups, so each group gets 0 tens.",
+      "ifNotYet": "Revisit g4-m06-l06. Share it with disks and ask at the tens place 'Does each cup get a ten?' Play Zero Hunter from that lesson for a week, then ask again.",
+      "standards": ["4.NBT.B.6", "MP1"],
+      "lessons": ["g4-m06-l06"]
+    },
+    {
+      "id": "g4-m06-check-07",
+      "prompt": "Write 2,100 ÷ 3 = 70. Say: 'Teddy wrote this. Is Teddy right? How do you know?'",
+      "lookFor": "No. 2,100 is 21 hundreds and 21 ÷ 3 = 7, so 700. Or: 3 × 70 = 210, not 2,100.",
+      "ifNotYet": "Revisit g4-m06-l01. Check Teddy with multiplication and find the unit with disks. Build one Fact Family Ladder from that lesson a day for a week, then ask again.",
+      "standards": ["4.NBT.B.6", "MP7"],
+      "lessons": ["g4-m06-l01"]
+    },
+    {
+      "id": "g4-m06-check-08",
+      "prompt": "Write 93 ÷ 7 = 12 R9. Say: 'Ben wrote this. Is Ben right? What would you tell Ben?'",
+      "lookFor": "No. The remainder 9 is more than 7, so another group fits. The answer is 13 R2: 7 × 13 = 91 and 91 + 2 = 93.",
+      "ifNotYet": "Revisit g4-m06-l03. Put 9 beans beside 7 cups and ask 'Can every cup get one more?' Compare each remainder to the divisor every day for a week, then ask again.",
+      "standards": ["4.NBT.B.6", "MP6"],
+      "lessons": ["g4-m06-l03"]
+    },
+    {
+      "id": "g4-m06-check-09",
+      "prompt": "Say: 'Find 844 ÷ 7 by taking away friendly groups of 7. Keep track of how many groups you take.'",
+      "lookFor": "120 R4: 7 × 100 = 700 (144 left), then 7 × 20 = 140 (4 left), and 100 + 20 = 120.",
+      "ifNotYet": "Revisit g4-m06-l05. Write the ladder together and play Friendly Group Shop from that lesson for a week, then ask again.",
+      "standards": ["4.NBT.B.6", "MP3"],
+      "lessons": ["g4-m06-l05"]
+    },
+    {
+      "id": "g4-m06-check-10",
+      "prompt": "Say: 'A school has 1,450 stickers to share equally among 7 classes. How many stickers does each class get? How many are left over?'",
+      "lookFor": "207 each, 1 left over. 7 × 207 = 1,449 and 1,449 + 1 = 1,450, close to the estimate 1,400 ÷ 7 = 200.",
+      "ifNotYet": "Revisit g4-m06-l06. Estimate together first, then divide with your child's favorite strategy and check. Play Four-Digit Draw from that lesson for a week, then ask again.",
+      "standards": ["4.NBT.B.6", "MP1"],
+      "lessons": ["g4-m06-l06"]
+    },
+    {
+      "id": "g4-m06-check-11",
+      "prompt": "Say: 'Use an area model to find 415 ÷ 5. Tell me what each part means.'",
+      "lookFor": "83, for example 5 × 80 = 400 and 5 × 3 = 15, with 80 + 3 along the top.",
+      "ifNotYet": "Revisit g4-m06-l04. Ask 'What times 5 is close to 415 but not over?' and draw one part at a time. Play Cut and Check Rectangles from that lesson for a week, then ask again.",
+      "standards": ["4.NBT.B.6", "MP4"],
+      "lessons": ["g4-m06-l04"]
+    },
+    {
+      "id": "g4-m06-check-12",
+      "prompt": "Say: 'How would you start 316 ÷ 4? There are only 3 hundreds and 4 cups. Finish it.'",
+      "lookFor": "Trade the 3 hundreds for 30 tens, so 31 tens: 7 each, 3 left. Trade for ones: 36 ones, 9 each. 316 ÷ 4 = 79.",
+      "ifNotYet": "Revisit g4-m06-l02. Put 3 hundred disks beside 4 cups and ask 'Can every cup get a hundred?' Play Bundle and Share from that lesson for a week, then ask again.",
+      "standards": ["4.NBT.B.6", "MP5"],
+      "lessons": ["g4-m06-l02"]
+    },
+    {
+      "id": "g4-m06-check-m1",
+      "prompt": "Say: 'Draw an area model for 290 ÷ 4. Then check your answer with multiplication. Where is the remainder in your drawing, and where is it in your check?'",
+      "lookFor": "72 R2, with parts such as 4 × 70 = 280 and 4 × 2 = 8, the 2 drawn outside the rectangle, and the check 4 × 72 = 288 and 288 + 2 = 290. Does your child see that the rectangle is the 4 × 72 in the check and the leftover area is the + 2?",
+      "ifNotYet": "Revisit g4-m06-l04 and g4-m06-l03. For a week, draw one area model with a remainder a day and write its check right under it, pointing to the same numbers in both. Then try the item again.",
+      "standards": ["4.NBT.B.6", "MP4", "MP6"],
+      "lessons": ["g4-m06-l04", "g4-m06-l03"]
+    },
+    {
+      "id": "g4-m06-check-m2",
+      "prompt": "Say: 'Use a basic fact to estimate 4,215 ÷ 7. Then find the exact quotient and remainder, and check it.'",
+      "lookFor": "Estimate: 4,200 ÷ 7 = 600, because 42 hundreds ÷ 7 = 6 hundreds. Exact: 602 R1, with a 0 in the tens place. Check: 7 × 602 = 4,214 and 4,214 + 1 = 4,215. Does your child name the unit in the estimate and use the estimate to judge the answer?",
+      "ifNotYet": "Revisit g4-m06-l01 and g4-m06-l06. For a week, estimate one four-digit division a day with a basic fact and its unit, then divide and compare the answer to the estimate. Then try the item again.",
+      "standards": ["4.NBT.B.6", "MP7", "MP1"],
+      "lessons": ["g4-m06-l01", "g4-m06-l06"]
+    }
+  ]
+}

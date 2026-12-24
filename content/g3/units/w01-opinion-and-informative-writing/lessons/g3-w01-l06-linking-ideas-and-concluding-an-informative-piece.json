@@ -1,0 +1,164 @@
+{
+  "id": "g3-w01-l06",
+  "order": 6,
+  "title": "Linking ideas and concluding an informative piece",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.3.2.c", "W.3.2.d"],
+  "objective": "Your child connects the ideas inside each section of an informative piece with linking words and phrases such as also, another, and, more and but. Your child ends the piece with a concluding statement or section that wraps up the main ideas, and finishes a whole informative piece from introduction to conclusion.",
+  "objectiveChild": "I can connect ideas in a section with also, another, and, more and but, and end my informative piece with a strong conclusion.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The model piece Octopuses: Escape Artists of the Sea in this lesson, copied or printed in large type",
+    "Index cards",
+    "A marker",
+    "A sheet of paper cut into 8 long strips",
+    "Tape",
+    "5 sheets of paper for hopscotch",
+    "A highlighter",
+    "Lined paper",
+    "A pencil",
+    "Your child's penguin piece from lessons 4 and 5",
+    "A short nonfiction picture book with headings"
+  ],
+  "vocabulary": [
+    {"word": "linking words", "meaning": "Words that connect ideas, such as also, another, and, more and but."},
+    {"word": "also", "meaning": "A linking word that adds one more fact of the same kind."},
+    {"word": "another", "meaning": "A linking word that brings in one more example or way, as in another way or another fact."},
+    {"word": "but", "meaning": "A linking word that shows something different or surprising is coming."},
+    {"word": "concluding section", "meaning": "The last part of a piece. It wraps up the main ideas so the reader remembers them."}
+  ],
+  "prerequisites": ["g3-w01-l05", "g3-w01-l03"],
+  "checks": [
+    {
+      "id": "g3-w01-l06-c1",
+      "prompt": "Write this section on paper: 'Staying Safe. An octopus can change color. An octopus can squirt ink. Many animals hunt octopuses. An octopus can hide in tiny cracks.' Say: 'Rewrite it so the ideas are linked. Use at least three of these: also, another, and, more, but.'",
+      "lookFor": "The facts stay in the section and are joined with fitting linking words, for example 'Many animals hunt octopuses, but an octopus has more than one way to stay safe. It can change color, and it can also squirt ink. Another trick is hiding in tiny cracks.'",
+      "ifNotYet": "Lay out the five linking word cards. For each gap, ask 'Are you adding one more of the same, showing a difference, or bringing in a new example?' Your child picks the card that does that job.",
+      "standards": ["W.3.2.c"],
+      "milestone": "Links the ideas in a section with at least three linking words, each used correctly."
+    },
+    {
+      "id": "g3-w01-l06-c2",
+      "prompt": "Read aloud Sea Turtles: Ocean Travelers from lesson 4 without its last section. Say: 'Write a new concluding section that wraps up the main ideas. Don't add any new facts.'",
+      "lookFor": "A concluding statement or short section that names or sums up the main ideas (the body, food, how hatchlings begin) and adds no new facts. A closing thought for the reader is a plus.",
+      "ifNotYet": "List the headings on a sheet of paper. Your child writes a few words for each heading, then joins them into one or two sentences that start with a wrap-up phrase such as 'From ___ to ___'.",
+      "standards": ["W.3.2.d"],
+      "milestone": "Writes a conclusion that sums up the main ideas of every section with nothing new."
+    },
+    {
+      "id": "g3-w01-l06-c3",
+      "prompt": "Say: 'Finish your informative piece from lessons 4 and 5. Every section needs linking words that connect its facts, and the piece needs a concluding section.'",
+      "lookFor": "A complete piece: an introduction, sections with headings, facts linked with at least three different linking words, and a concluding statement or section that wraps up the main ideas.",
+      "ifNotYet": "Finish one section at a time over two days. Before writing the conclusion, have your child say the main idea of each section aloud.",
+      "standards": ["W.3.2.c", "W.3.2.d"],
+      "milestone": "Completes an informative piece with linked ideas in each section and a conclusion, without help."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-w01-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Linking ideas and concluding an informative piece",
+        "instructions_parent": "Read each item aloud if that helps. Your child writes a linking word on each blank, circles the better conclusion in 7 and writes the rest on the lines.",
+        "items": [
+          {"type": "problem", "text": "Zainab is writing about owls. Fill in a linking word: \"Many owls hunt at night. They ________ sleep during the day.\"", "answer": "none"},
+          {"type": "problem", "text": "Fill in a linking word: \"Most birds can fly, ________ penguins cannot.\"", "answer": "none"},
+          {"type": "problem", "text": "Oskar's family is saving water. Fill in a linking word: \"One way is to turn off the tap while they brush. ________ way is to take shorter showers.\"", "answer": "none"},
+          {"type": "problem", "text": "Fill in a linking word: \"Cats have sharp claws ________ sharp teeth.\"", "answer": "none"},
+          {"type": "problem", "text": "Use more in a sentence that adds to this one: \"A library lends books.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which linking word is wrong here, and what should it be? \"Elephants have big ears, but they also have long trunks.\"", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Which is a better concluding section for a piece about how plants grow?", "choices": ["(a) \"Plants need sunlight, water and soil to grow, and they grow from tiny seeds into tall plants. Next time you see a garden, think about everything each plant needed.\"", "(b) \"Also, some plants have thorns.\""]},
+          {"type": "write", "text": "Kai's class is making a poster about dogs. Link the facts in this section with at least three linking words: \"Dogs: Great Noses. Dogs smell much better than people. Dogs can find lost people by smell. Dogs can sniff out food. Dogs cannot see colors as well as people.\"", "lines": 5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read Octopuses: Escape Artists of the Sea together before this game. Your child picks linking words that connect ideas, sorts facts into sections and chooses a strong concluding section.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Linking words connect the ideas inside a section. Also and and add more of the same. Another brings one more. But shows a difference.",
+        "show": {"text": "also   another   and   more   but"}
+      },
+      {
+        "type": "choose",
+        "say": "An octopus has eight arms. It ___ has three hearts. Which linking word fits?",
+        "options": [{"text": "but"}, {"text": "another"}, {"text": "also"}],
+        "answer": 2,
+        "hints": [
+          "Three hearts is one more surprising fact about its body. Which word adds one more of the same?",
+          "Read it with each word. Which one sounds like it is adding a fact?"
+        ],
+        "praise": "Yes! Also adds one more fact of the same kind."
+      },
+      {
+        "type": "choose",
+        "say": "An octopus has a soft body with no bones, ___ it does have a hard beak. Which linking word fits?",
+        "options": [{"text": "but"}, {"text": "also"}, {"text": "more"}],
+        "answer": 0,
+        "hints": [
+          "No bones, then something hard. Is the second idea the same, or different and surprising?",
+          "Which linking word shows a difference?"
+        ],
+        "praise": "Right. But tells the reader that something different is coming."
+      },
+      {
+        "type": "choose",
+        "say": "One way an octopus stays safe is changing color. ___ way is squirting ink. Which linking word fits?",
+        "options": [{"text": "But"}, {"text": "Another"}, {"text": "Also"}],
+        "answer": 1,
+        "hints": [
+          "The writer is giving a second way. Which word goes right before the word way?",
+          "Which word means one more?"
+        ],
+        "praise": "Yes! Another brings in one more way to stay safe."
+      },
+      {
+        "type": "choose",
+        "say": "An octopus can change its color, ___ it can change the bumpy look of its skin. Which linking word fits?",
+        "options": [{"text": "and"}, {"text": "but"}, {"text": "another"}],
+        "answer": 0,
+        "hints": [
+          "Both ideas are about how an octopus changes how it looks. Are they the same kind of idea?",
+          "Which little word joins two ideas that go together?"
+        ],
+        "praise": "Right. And joins two ideas that belong together."
+      },
+      {
+        "type": "sort",
+        "say": "Sort the octopus facts into the right section.",
+        "bins": [{"text": "An Amazing Body"}, {"text": "Staying Safe"}],
+        "items": [
+          {"text": "An octopus has three hearts.", "bin": 0},
+          {"text": "An octopus has no bones.", "bin": 0},
+          {"text": "An octopus can squirt a cloud of dark ink.", "bin": 1},
+          {"text": "An octopus can hide in a tiny crack between rocks.", "bin": 1}
+        ],
+        "hints": [
+          "Is the fact about what an octopus's body is like, or about getting away from danger?",
+          "Hearts and bones are body parts. Ink and hiding help it escape."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the best concluding section for a piece about an octopus's body and how it stays safe?",
+        "options": [{"text": "Also, sharks have lots of teeth."}, {"text": "Octopuses have eight arms."}, {"text": "With their soft bodies, three hearts and clever tricks for hiding, octopuses are some of the most surprising animals in the sea."}],
+        "answer": 2,
+        "hints": [
+          "A conclusion wraps up the main ideas. Which one talks about both the body and staying safe?",
+          "Which one sums up without adding a brand-new fact?"
+        ],
+        "praise": "Yes. It wraps up both sections and leaves the reader with one big idea."
+      },
+      {
+        "type": "done",
+        "say": "You linked ideas and wrote strong conclusions for informative pieces!",
+        "offscreen": "Teach a grown-up two facts about an animal, linked with also or but, and end with a wrap-up sentence."
+      }
+    ]
+  }
+}

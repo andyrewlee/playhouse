@@ -1,0 +1,295 @@
+{
+  "id": "k3-f02-l05",
+  "order": 5,
+  "title": "First, middle and last sounds",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 5,
+  "standards": ["RF.K.2.d"],
+  "objective": "In spoken three-sound words (CVC words such as cat, dog, sun), your child isolates and says the first sound (/k/), the last sound (/t/) and the middle vowel sound (/a/). They say each as a sound, not a letter name, and can point to the letter that makes the first or last sound.",
+  "objectiveChild": "I can hear and say the first, middle and last sound in a word like cat.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Three cups, blocks or toy train cars in a row (engine, middle car, caboose)",
+    "Picture cards (short vowel CVC words)",
+    "Lowercase letter cards",
+    "Three small toys or coins",
+    "A die",
+    "A basket"
+  ],
+  "manipulatives": ["k3-pr-sound-boxes", "k3-pr-picture-cards", "k3-pr-letter-cards"],
+  "vocabulary": [
+    {"word": "first", "meaning": "At the very beginning. The engine of the train."},
+    {"word": "middle", "meaning": "In between the first and the last."},
+    {"word": "last", "meaning": "At the very end. The caboose of the train."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f02-l05-c1",
+      "prompt": "'What is the first sound in net?'",
+      "lookFor": "/n/",
+      "ifNotYet": "Needs more time: if first and last sounds are secure but the middle isn't, go on to lesson 6 and keep 2 minutes of middle-sound practice (a and o only) every day; F03 needs short a in the middle. If first or last sounds are shaky too, repeat day 2 of this lesson and recheck.",
+      "standards": ["RF.K.2.d"],
+      "milestone": "4 of 5 correct, said as sounds, not letter names. The middle /a/ item must be correct before F03."
+    },
+    {
+      "id": "k3-f02-l05-c2",
+      "prompt": "'What is the last sound in cup?'",
+      "lookFor": "/p/",
+      "ifNotYet": "Needs more time: if first and last sounds are secure but the middle isn't, go on to lesson 6 and keep 2 minutes of middle-sound practice (a and o only) every day; F03 needs short a in the middle. If first or last sounds are shaky too, repeat day 2 of this lesson and recheck.",
+      "standards": ["RF.K.2.d"],
+      "milestone": "4 of 5 correct, said as sounds, not letter names. The middle /a/ item must be correct before F03."
+    },
+    {
+      "id": "k3-f02-l05-c3",
+      "prompt": "'What is the last sound in bed?'",
+      "lookFor": "/d/",
+      "ifNotYet": "Needs more time: if first and last sounds are secure but the middle isn't, go on to lesson 6 and keep 2 minutes of middle-sound practice (a and o only) every day; F03 needs short a in the middle. If first or last sounds are shaky too, repeat day 2 of this lesson and recheck.",
+      "standards": ["RF.K.2.d"],
+      "milestone": "4 of 5 correct, said as sounds, not letter names. The middle /a/ item must be correct before F03."
+    },
+    {
+      "id": "k3-f02-l05-c4",
+      "prompt": "'What is the middle sound in hat?'",
+      "lookFor": "/a/",
+      "ifNotYet": "Needs more time: if first and last sounds are secure but the middle isn't, go on to lesson 6 and keep 2 minutes of middle-sound practice (a and o only) every day; F03 needs short a in the middle. If first or last sounds are shaky too, repeat day 2 of this lesson and recheck.",
+      "standards": ["RF.K.2.d"],
+      "milestone": "4 of 5 correct, said as sounds, not letter names. The middle /a/ item must be correct before F03."
+    },
+    {
+      "id": "k3-f02-l05-c5",
+      "prompt": "'What is the middle sound in top?'",
+      "lookFor": "/o/",
+      "ifNotYet": "Needs more time: if first and last sounds are secure but the middle isn't, go on to lesson 6 and keep 2 minutes of middle-sound practice (a and o only) every day; F03 needs short a in the middle. If first or last sounds are shaky too, repeat day 2 of this lesson and recheck.",
+      "standards": ["RF.K.2.d"],
+      "milestone": "4 of 5 correct, said as sounds, not letter names. The middle /a/ item must be correct before F03."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f02-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Sound Train",
+        "instructions_parent": "Name every picture first. Read each direction aloud and say the sound clearly (say the sound, not the letter name). Your child circles the pictures that have that sound in the right spot. For the cut and sort, they say each word slowly and listen to the middle sound.",
+        "items": [
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the pictures that START with /b/.",
+            "pictures": ["bus", "cat", "bed", "bat", "sun"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the pictures that END with /t/.",
+            "pictures": ["hat", "net", "dog", "cat", "pig"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the pictures with /a/ in the MIDDLE.",
+            "pictures": ["fan", "box", "map", "hen", "bag"]
+          },
+          {
+            "type": "cut-sort",
+            "prompt": "Cut out the pictures. Glue each one under its middle sound.",
+            "categories": ["/a/ like apple", "/u/ like up"],
+            "cards": [
+              {"picture": "cat"},
+              {"picture": "sun"},
+              {"picture": "van"},
+              {"picture": "bug"},
+              {"picture": "hat"},
+              {"picture": "bus"}
+            ]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw something that ends with /g/ (like dog or bug).",
+            "lines": 0
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-sound-boxes", "k3-pr-picture-cards", "k3-pr-letter-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Listen for the first sound. Tap the picture that starts with it. /m/ Which one starts with /m/?",
+        "options": [{"picture": "map"}, {"picture": "cat"}, {"picture": "sun"}],
+        "answer": 0,
+        "phoneme": "m",
+        "hints": [
+          "Say each picture name slowly. What sound do you hear first?",
+          "Say the sound again, then say each picture name. Which one starts the same way?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/p/ Which one starts with /p/?",
+        "options": [{"picture": "bed"}, {"picture": "pig"}, {"picture": "dog"}],
+        "answer": 1,
+        "phoneme": "p",
+        "hints": [
+          "Say each picture name slowly. What sound do you hear first?",
+          "Say the sound again, then say each picture name. Which one starts the same way?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/n/ Which one starts with /n/?",
+        "options": [{"picture": "net"}, {"picture": "ten"}, {"picture": "map"}],
+        "answer": 0,
+        "phoneme": "n",
+        "hints": [
+          "Say each picture name slowly. What sound do you hear first?",
+          "Say the sound again, then say each picture name. Which one starts the same way?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen for the last sound. Tap the picture that ends with it. /t/ Which one ends with /t/?",
+        "options": [{"picture": "cat"}, {"picture": "can"}, {"picture": "cap"}],
+        "answer": 0,
+        "phoneme": "t",
+        "hints": [
+          "Say each picture name slowly. What sound do you hear at the very end?",
+          "Stretch the end of each word. Which one ends with the sound you heard?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/s/ Which one ends with /s/?",
+        "options": [{"picture": "sun"}, {"picture": "bus"}, {"picture": "bug"}],
+        "answer": 1,
+        "phoneme": "s",
+        "hints": [
+          "Say each picture name slowly. What sound do you hear at the very end?",
+          "Stretch the end of each word. Which one ends with the sound you heard?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/g/ Which one ends with /g/?",
+        "options": [{"picture": "dog"}, {"picture": "doll"}, {"picture": "duck"}],
+        "answer": 0,
+        "phoneme": "g",
+        "hints": [
+          "Say each picture name slowly. What sound do you hear at the very end?",
+          "Stretch the end of each word. Which one ends with the sound you heard?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/n/ Which one ends with /n/?",
+        "options": [{"picture": "hen"}, {"picture": "hat"}, {"picture": "net"}],
+        "answer": 0,
+        "phoneme": "n",
+        "hints": [
+          "Say each picture name slowly. What sound do you hear at the very end?",
+          "Stretch the end of each word. Which one ends with the sound you heard?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Say each word. Sort it by its middle sound.",
+        "bins": [{"text": "/a/ in the middle"}, {"text": "/o/ in the middle"}],
+        "items": [
+          {"picture": "cat", "bin": 0},
+          {"picture": "dog", "bin": 1},
+          {"picture": "map", "bin": 0},
+          {"picture": "fox", "bin": 1},
+          {"picture": "van", "bin": 0},
+          {"picture": "box", "bin": 1}
+        ],
+        "hints": [
+          "Say the word like a stretchy snake. What sound is in the middle?",
+          "Is that the sound on the first house or the second?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Say each word. Sort it by its middle sound.",
+        "bins": [{"text": "/a/ in the middle"}, {"text": "/u/ in the middle"}],
+        "items": [
+          {"picture": "hat", "bin": 0},
+          {"picture": "bug", "bin": 1},
+          {"picture": "fan", "bin": 0},
+          {"picture": "sun", "bin": 1},
+          {"picture": "bag", "bin": 0},
+          {"picture": "mug", "bin": 1}
+        ],
+        "hints": [
+          "Say the word like a stretchy snake. What sound is in the middle?",
+          "Is that the sound on the first house or the second?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Say each word. Sort it by its middle sound.",
+        "bins": [{"text": "/o/ in the middle"}, {"text": "/e/ in the middle"}],
+        "items": [
+          {"picture": "log", "bin": 0},
+          {"picture": "bed", "bin": 1},
+          {"picture": "fox", "bin": 0},
+          {"picture": "hen", "bin": 1},
+          {"picture": "dog", "bin": 0},
+          {"picture": "net", "bin": 1}
+        ],
+        "hints": [
+          "Say the word like a stretchy snake. What sound is in the middle?",
+          "Is that the sound on the first house or the second?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen for the middle sound. Tap the picture with it. /a/ Which one has /a/ in the middle?",
+        "options": [{"picture": "dog"}, {"picture": "hat"}, {"picture": "bug"}],
+        "answer": 1,
+        "phoneme": "a",
+        "hints": [
+          "Say each picture name like a stretchy snake. What sound is in the middle?",
+          "Which picture has the same middle sound as the one you heard?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/o/ Which one has /o/ in the middle?",
+        "options": [{"picture": "fox"}, {"picture": "fan"}, {"picture": "bed"}],
+        "answer": 0,
+        "phoneme": "o",
+        "hints": [
+          "Say each picture name like a stretchy snake. What sound is in the middle?",
+          "Which picture has the same middle sound as the one you heard?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Quick check: listen for the middle sound. Tap the picture with it. /u/ Which one has /u/ in the middle?",
+        "options": [{"picture": "bag"}, {"picture": "sun"}, {"picture": "box"}],
+        "answer": 1,
+        "phoneme": "u",
+        "hints": [
+          "Say each picture name like a stretchy snake. What sound is in the middle?",
+          "Which picture has the same middle sound as the one you heard?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/e/ Which one has /e/ in the middle?",
+        "options": [{"picture": "pig"}, {"picture": "cat"}, {"picture": "bed"}],
+        "answer": 2,
+        "phoneme": "e",
+        "hints": [
+          "Say each picture name like a stretchy snake. What sound is in the middle?",
+          "Which picture has the same middle sound as the one you heard?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Sound train: Say a CVC word. Point to a car (engine, middle or caboose). Your child says the sound that rides in that car. Then they point and you answer."
+      }
+    ]
+  }
+}

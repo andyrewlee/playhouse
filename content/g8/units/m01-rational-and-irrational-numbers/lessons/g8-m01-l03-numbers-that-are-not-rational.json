@@ -1,0 +1,170 @@
+{
+  "id": "g8-m01-l03",
+  "order": 3,
+  "title": "Numbers that are not rational",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.NS.A.1", "MP3"],
+  "objective": "Your child meets numbers whose decimal expansions never end and never repeat, and learns that they are called irrational, because they can't be written as a fraction of two integers. They build a square with an area of exactly 2 on grid paper and see that its side, √2 = 1.41421356..., is a length that exists but no fraction hits exactly. They learn that π and the square roots of whole numbers that aren't perfect squares are irrational, see why 22/7 and 3.14 are only close to π, and sort numbers as rational or irrational with a reason.",
+  "objectiveChild": "I can tell whether a number is rational or irrational and explain how I know from its decimal expansion.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Two square sticky notes",
+    "Scissors",
+    "A ruler",
+    "Grid paper",
+    "A round lid or can",
+    "A piece of string",
+    "Index cards",
+    "A calculator",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "irrational number", "meaning": "A number that can't be written as a fraction of two integers. Its decimal expansion never ends and never repeats. Examples: √2 and π."},
+    {"word": "square root", "meaning": "The positive square root of a number n, written √n, is the positive number that multiplies by itself to make n. √9 = 3, because 3 × 3 = 9."},
+    {"word": "perfect square", "meaning": "A number that is a whole number times itself, such as 1, 4, 9, 16 and 25. Its square root is a whole number."},
+    {"word": "pi (π)", "meaning": "The distance around any circle divided by the distance across it. π = 3.14159265..., and its decimal never ends or repeats."},
+    {"word": "real numbers", "meaning": "All the rational and irrational numbers together: every point on the number line."}
+  ],
+  "prerequisites": ["g8-m01-l02"],
+  "checks": [
+    {
+      "id": "g8-m01-l03-c1",
+      "prompt": "Write √25, √26, 0.454545..., 0.454554555... and −13/4. Say: 'Sort these into rational and irrational, and give a reason for each.'",
+      "lookFor": "Rational: √25 = 5, 0.454545... (the block 45 repeats, so it is 5/11) and −13/4 (already a fraction). Irrational: √26 (26 is not a perfect square) and 0.454554555... (the strings of 5s keep growing, so no block repeats).",
+      "ifNotYet": "Make a two-column card, 'Ends or repeats: rational' and 'Never ends, never repeats: irrational'. For each number, first ask 'Can I write it as a fraction?' and then 'What does its decimal do?' Sort five new numbers a day for a week.",
+      "standards": ["8.NS.A.1", "MP3"],
+      "milestone": "All checks right on one day, with a reason given for each answer."
+    },
+    {
+      "id": "g8-m01-l03-c2",
+      "prompt": "Say: 'Jamal says every decimal that never ends is irrational. Is Jamal right? Then tell me whether 22/7 is equal to π.'",
+      "lookFor": "No: 1/3 = 0.333... never ends but is rational, because it repeats. An irrational number never ends and never repeats. 22/7 is not π: 22/7 = 3.142857142857... is rational and repeats, while π = 3.14159... is irrational. They differ in the thousandths place.",
+      "ifNotYet": "Write 1/3, 22/7 and π as decimals on one card, one under the other, and ask 'Which ones repeat? Where do 22/7 and π first differ?' Ask again in a few days.",
+      "standards": ["8.NS.A.1", "MP3"],
+      "milestone": "All checks right on one day, with a reason given for each answer."
+    },
+    {
+      "id": "g8-m01-l03-c3",
+      "prompt": "Say: 'A calculator shows √7 as 2.645751311. Does that prove √7 is rational, since it shows a decimal that ends? Explain.'",
+      "lookFor": "No. The calculator only has room for about 10 digits and rounds the last one. 7 is not a perfect square, so √7 is irrational, and its decimal goes on forever without repeating. Your child might check: 2.645751311 × 2.645751311 is very close to 7 but not exactly 7.",
+      "ifNotYet": "Square the calculator's answer by hand or on the calculator and look at the result. Ask 'Is it exactly 7?' Then compare with √9 = 3, which squares to exactly 9. Ask again in a few days.",
+      "standards": ["8.NS.A.1"],
+      "milestone": "All checks right on one day, with a reason given for each answer."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Numbers that are not rational",
+        "instructions_parent": "Your child writes \"rational\" or \"irrational\" for each number and gives a one-line reason.",
+        "items": [
+          {"type": "problem", "text": "A square garden with an area of 81 square meters has sides √81 meters long.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A square patio with an area of 80 square feet has sides √80 feet long.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Farah's puppy weighs 5.2 kilograms.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "0.818181... (81 repeats)", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "0.818118111811118... (one more 1 each time)", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "√(9/16)", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "−√12", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Diego's old math book calls 355/113 a great stand-in for π. A calculator shows it as 3.14159292....", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A round track with a radius of 1 kilometer is 2π kilometers around.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Make up an irrational number between 0.5 and 0.6, and explain why it is irrational.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Some decimals never end and never repeat. Those numbers can't be written as fractions, so we call them irrational.", "show": [{"text": "√2 = 1.41421356..."}, {"text": "π = 3.14159265..."}, {"text": "0.1010010001..."}]},
+      {
+        "type": "sort",
+        "say": "Is each number rational or irrational?",
+        "bins": [{"text": "Rational"}, {"text": "Irrational"}],
+        "items": [
+          {"text": "22/7", "bin": 0},
+          {"text": "π", "bin": 1},
+          {"text": "√16", "bin": 0},
+          {"text": "√5", "bin": 1},
+          {"text": "0.121212... (12 repeats)", "bin": 0},
+          {"text": "0.1010010001... (one more 0 each time)", "bin": 1},
+          {"text": "−7", "bin": 0},
+          {"text": "3.14", "bin": 0}
+        ],
+        "hints": [
+          "Ask of each one: can it be written as a fraction of two integers? If its decimal ends or repeats, it can.",
+          "√16 is 4, because 4 × 4 = 16. But no whole number times itself makes 5. And 22/7 and 3.14 are fractions that are only close to π."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why is 0.1010010001... irrational, even though it follows a pattern?",
+        "options": [
+          {"text": "No block of digits repeats over and over, because the strings of 0s keep getting longer."},
+          {"text": "Because it never ends."},
+          {"text": "It has a pattern, so it is really rational."}
+        ],
+        "answer": 0,
+        "hints": [
+          "1/3 = 0.333... never ends either, and it is rational. So never ending isn't enough. What else does an irrational number need?",
+          "Look for a block that repeats exactly: 10, then 100, then 1000. Is it ever the same block again?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A calculator shows √7 as 2.645751311. Which is true?",
+        "options": [
+          {"text": "√7 is exactly 2.645751311, so it is rational."},
+          {"text": "√7 is irrational; the calculator rounded a decimal that never ends or repeats."},
+          {"text": "√7 repeats the block 2645751311 forever."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Is 7 a perfect square? Which whole number times itself makes 7?",
+          "A calculator only has room for about 10 digits. If you square 2.645751311, do you get exactly 7?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number is irrational?",
+        "options": [{"text": "√36"}, {"text": "0.3737... (37 repeats)"}, {"text": "√10"}, {"text": "√(4/9)"}],
+        "answer": 2,
+        "hints": [
+          "Work out the ones you can: √36 is 6, and √(4/9) is 2/3, because 2/3 × 2/3 = 4/9.",
+          "0.3737... repeats, so it is 37/99. Is 10 a perfect square?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number is rational?",
+        "options": [{"text": "√49"}, {"text": "π"}, {"text": "√3"}, {"text": "0.2020020002..."}],
+        "answer": 0,
+        "hints": [
+          "Which of these can be written as a fraction of two integers?",
+          "Is 49 a perfect square? Which whole number times itself makes 49?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Leah says 22/7 equals π. Is Leah right?",
+        "options": [
+          {"text": "Yes. 22/7 is just another way to write π."},
+          {"text": "No. 22/7 = 3.142857... is rational and repeats, but π = 3.14159... never repeats."},
+          {"text": "Yes. Both are about 3.14, so they are equal."}
+        ],
+        "answer": 1,
+        "hints": [
+          "22/7 is a fraction of two integers. So is it rational or irrational?",
+          "Divide 22 by 7 and compare it with π = 3.14159... digit by digit. Where do they first differ?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You met irrational numbers and sorted numbers into rational and irrational with reasons.",
+        "offscreen": "Wrap a string around a round lid, then lay it along the lid's width. About how many widths fit? That number is π, and no fraction is exactly equal to it."
+      }
+    ]
+  }
+}

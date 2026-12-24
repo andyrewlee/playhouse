@@ -1,0 +1,189 @@
+{
+  "id": "g7-w02-l02",
+  "order": 2,
+  "title": "Dialogue, pacing and description that develop characters and events",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.7.3.b"],
+  "objective": "Your child uses dialogue, pacing and description on purpose to develop experiences, events and characters. Dialogue reveals who characters are and what they mean but don't say (subtext), description shows how they respond under pressure, and pacing shrinks unimportant time and stretches important moments with scene and summary, sentence length and paragraph breaks. Your child shows two characters responding differently to the same event and drafts the unit story.",
+  "objectiveChild": "I can use dialogue with subtext, description that shows how characters respond, and pacing that shrinks and stretches time to develop my characters and events.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The model story Dead Air in this lesson, printed in large type",
+    "A ruler",
+    "A strip of paper about 30 centimeters long",
+    "12 slips of paper",
+    "The story arc plan from lesson 1",
+    "An index card",
+    "A timer",
+    "A plastic cup",
+    "Lined paper",
+    "A pencil",
+    "The writing folder"
+  ],
+  "vocabulary": [
+    {"word": "dialogue", "meaning": "The words characters say to each other, written inside quotation marks, with a new paragraph for each new speaker."},
+    {"word": "subtext", "meaning": "What a character really means or feels underneath the words they say, shown by actions, pauses and details."},
+    {"word": "beat", "meaning": "A small action written right beside a line of dialogue, such as a character pushing a plate away, that shows how they feel."},
+    {"word": "pacing", "meaning": "How fast or slow a story moves: shrinking time that doesn't matter and stretching the moments that do."},
+    {"word": "scene", "meaning": "A part of a story told moment by moment, with dialogue and details, as if the reader were there."},
+    {"word": "summary", "meaning": "A part of a story that covers a lot of time quickly, in a sentence or two."}
+  ],
+  "prerequisites": ["g7-w02-l01"],
+  "checks": [
+    {
+      "id": "g7-w02-l02-c1",
+      "prompt": "Read aloud: 'Nora and her older brother Felix finished the jigsaw puzzle. One piece was missing. Nora was annoyed. Felix was secretly hiding it as a joke. They argued. Then he gave it back.' Say: 'Rewrite this as a scene that develops both characters. Use at least four lines of dialogue, a beat that shows subtext, and description that shows each one's response without naming the feelings.'",
+      "lookFor": "A scene with at least four lines of correctly punctuated dialogue, new paragraphs for new speakers, at least one beat where a character's words and actions don't match (such as Felix saying 'Maybe the dog ate it' while keeping one hand in his pocket), feelings shown, not named, and two characters who come across as different people.",
+      "ifNotYet": "Act the scene out together first, with your child as Nora and you as Felix. Then your child writes down one line each of you said and one thing each of you did. Ask 'What did Felix say? What did his hand do? Do they match?' Try again the next day.",
+      "standards": ["W.7.3.b"],
+      "milestone": "Develops two characters in a scene with dialogue, subtext and description, without help."
+    },
+    {
+      "id": "g7-w02-l02-c2",
+      "prompt": "Read aloud: 'We waited in line at the amusement park for an hour and twenty minutes. Then we got on the roller coaster. It went up the big hill and down. It was scary. Then we got off.' Say: 'Fix the pacing. Shrink the wait into one sentence and stretch the top of the hill over at least six sentences or short paragraphs, with two senses and at least one one-line paragraph.'",
+      "lookFor": "The wait in one sentence; the top of the hill stretched with short sentences or paragraphs, at least one one-line paragraph, two senses (such as the clack of the chain and the wind), a response shown, not named, and the story speeding up again as the coaster drops.",
+      "ifNotYet": "Draw a pacing line for the flat version together, then mark where the longest gap should go. Ask 'What do you hear at the top? What do your hands do? What does the person beside you say?' Write each answer as its own sentence. Try again the next day.",
+      "standards": ["W.7.3.b"],
+      "milestone": "Shrinks unimportant time and stretches an important moment with sentence and paragraph length."
+    },
+    {
+      "id": "g7-w02-l02-c3",
+      "prompt": "Ask: 'In Dead Air, how do Lucía and Dev respond differently when the interview won't play? Point to one line of dialogue and one action for each. How has each of them changed by the end, and how does the writer show it without saying so?'",
+      "lookFor": "Dev talks and jokes (the owls line, the hum) while his knee rattles the stand; Lucía goes silent, then turns her cards face down and tells the story without them. By the end, Lucía adds a card that says Say something true and Dev brings a stack of cards he wrote himself, so each one has taken on a little of the other's way. Your child points to the text for each claim.",
+      "ifNotYet": "Fill in a Says, Does and Means chart for both characters together, one row at a time, rereading the paragraphs from 'She clicked play' to 'I was there'. Then reread the last two paragraphs and ask 'What does each new card tell us?'",
+      "standards": ["W.7.3.b"],
+      "milestone": "Explains how a writer uses dialogue and description to develop two characters, with evidence."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-w02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Dialogue, pacing and description that develop characters and events",
+        "instructions_parent": "Your child writes each answer on the page; read the items aloud if that helps. For 10, have their unit story draft on the table and tick Done when they have marked it.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Name the three tools in this lesson, and say in a few words what each one does for a story.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Fast or slow? \"The rest of the semester went by in a blur of quizzes and rainy bus rides.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fast or slow? \"The ball hit the rim. It rolled once around. Twice. Then it dropped out.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What is the subtext? \"'Great idea,' Maya said, and went back to her phone.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Rewrite with dialogue and a beat instead of the named feeling: \"Andre was jealous that his friend got the lead in the play.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Fix the punctuation and paragraphing of this dialogue: Are you coming asked Dad I'll be there in a minute Jess called back", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Write two lines of dialogue between two characters who disagree, where neither says what they really want.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Shrink this into one sentence: \"We packed the car. We drove for three hours. We stopped twice for gas. We got lost once. We finally reached the campsite.\"", "answer": "lines", "lines": 2},
+          {"type": "write", "text": "Stretch this moment into at least six sentences or short paragraphs with dialogue, two senses and at least one one-line paragraph: \"The fire alarm went off in the middle of the math test.\"", "lines": 9},
+          {"type": "oral", "text": "Continue drafting your unit story. Then underline one place where you shrank time and put a box around the moment you stretched."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Dead Air together before this game. Your child picks dialogue that does a job, sorts summary from scene, reads the subtext in a line, compares Lucía and Dev, puts a stretched moment in order and chooses where to slow down.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Three tools develop characters and events: dialogue, description and pacing. Grade 7 writers add subtext: what a character means under what they say.",
+        "show": {"text": "Dialogue. Description. Pacing. And subtext: what they mean under what they say."}
+      },
+      {
+        "type": "choose",
+        "say": "Which line of dialogue does the most work, revealing a character and moving the story forward?",
+        "options": [
+          {"text": "\"Hi,\" said Ben. \"Hi,\" said Ava. \"How are you?\" \"Good.\""},
+          {"text": "\"It is a sunny day today,\" said Ben."},
+          {"text": "\"I already told Coach you'd take my spot in the relay,\" Ben said. \"You're welcome, by the way.\""}
+        ],
+        "answer": 2,
+        "hints": [
+          "Dialogue does a job when it shows who a character is or changes what happens next. Which line does both?",
+          "Which line changes Ava's day and shows what kind of person Ben is?"
+        ],
+        "praise": "Yes! We learn Ben acts first and asks later, and now Ava is running a relay she didn't plan on."
+      },
+      {
+        "type": "sort",
+        "say": "Is it summary, covering a lot of time fast, or scene, moment by moment?",
+        "bins": [{"text": "Summary (fast)"}, {"text": "Scene (slow)"}],
+        "items": [
+          {"text": "She practiced it twice on Saturday and three times on Sunday night.", "bin": 0},
+          {"text": "For the rest of the year, they hosted every Monday.", "bin": 0},
+          {"text": "Three weeks of rain later, the garden was a swamp.", "bin": 0},
+          {"text": "She clicked again. A little wheel spun on the screen. The sound meter didn't move.", "bin": 1},
+          {"text": "\"Actually,\" she said, and her voice came out smaller than she meant it to.", "bin": 1}
+        ],
+        "hints": [
+          "Summary covers days, weeks or years in a sentence. Scene shows a few seconds up close.",
+          "Ask: how much time passes in this sentence? Seconds, or days?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "\"Relax,\" Dev said. \"Half the school isn't even listening.\" Later, his knee bounces so hard the microphone stand rattles. What is the subtext?",
+        "options": [
+          {"text": "Dev is more nervous than he admits, and he jokes to cover it."},
+          {"text": "Dev doesn't care about the broadcast at all."},
+          {"text": "Dev thinks Lucía is a bad host."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Subtext is the gap between words and actions. What do Dev's words say? What does his knee say?",
+          "Would someone who truly didn't care have a bouncing knee?"
+        ],
+        "praise": "Right. His words say relax, but his body says panic. Catching that gap is reading subtext, and writing it is how characters get layers."
+      },
+      {
+        "type": "choose",
+        "say": "When the interview won't play, how do Lucía and Dev respond differently?",
+        "options": [
+          {"text": "They both stay completely silent until Mr. Halvorsen comes back."},
+          {"text": "Dev fills the silence with jokes and a hum, while Lucía freezes, then puts her cards away and tells the story herself."},
+          {"text": "Lucía tells jokes, and Dev reads the cards."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Find the lines about owls and humming. Who says them?",
+          "Who turns the cards face down and says 'I was there'?"
+        ],
+        "praise": "Yes. Same problem, two different responses, and each response tells you who that person is."
+      },
+      {
+        "type": "order",
+        "say": "Put this stretched moment in order, so time slows down the way it does in Dead Air.",
+        "items": [
+          {"text": "She clicked play."},
+          {"text": "Nothing."},
+          {"text": "She clicked again. A little wheel spun on the screen."},
+          {"text": "One second."},
+          {"text": "Two."}
+        ],
+        "hints": [
+          "What has to happen before anything can go wrong?",
+          "The seconds count up. What comes after she clicks again?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Kai's story covers a whole camping trip. Which part should Kai stretch out the most?",
+        "options": [
+          {"text": "Loading the car and the three-hour drive."},
+          {"text": "Setting up the tent on the first night."},
+          {"text": "The moment Kai hears something large moving outside the tent at 2 a.m."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Writers slow down the moment with the most tension. Which part would make a reader hold their breath?",
+          "Which part can't be told in one sentence without losing the excitement?"
+        ],
+        "praise": "Yes. The drive can be one sentence. The sound outside the tent deserves slow motion."
+      },
+      {
+        "type": "done",
+        "say": "You used dialogue, description and pacing like a real writer!",
+        "offscreen": "Tell a grown-up one line someone said today that meant something different from its words, and how a writer could show it."
+      }
+    ]
+  }
+}

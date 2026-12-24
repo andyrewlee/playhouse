@@ -1,0 +1,175 @@
+{
+  "id": "g7-h03",
+  "number": 72,
+  "title": "Revolutions",
+  "theme": "When do people remake their world? Pair the lines of two declarations, weigh how Haiti won its freedom, run a paper factory, and follow a tariff from London to a weaver's town.",
+  "lessons": [
+    "g7-h03-l01",
+    "g7-h03-l02",
+    "g7-h03-l03",
+    "g7-h03-l04"
+  ],
+  "guide": [
+    {
+      "heading": "Learn it yourself first",
+      "file": "parent-guide.md",
+      "nest": true
+    },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g7-h03-check-01",
+      "prompt": "Say: 'The American Declaration says governments get their just powers from the consent of the governed. What does that mean, and what was it a change from?'",
+      "lookFor": "The people's agreement gives a government its right to rule. Before, kings said that their power came from God or from their birth.",
+      "ifNotYet": "Revisit g7-h03-l01. Pair the quotation slips again and put each into everyday words.",
+      "standards": [
+        "D2.Civ.8.6-8"
+      ],
+      "lessons": [
+        "g7-h03-l01"
+      ]
+    },
+    {
+      "id": "g7-h03-check-02",
+      "prompt": "Say: 'Give me one cause of the French Revolution that built up for years, one that came suddenly, and one effect. Show me how they connect.'",
+      "lookFor": "Such as unfair taxes for years and the failed harvest of 1788, which made bread cost most of a worker's pay and turned anger into action; an effect such as the Declaration, the republic or the Terror.",
+      "ifNotYet": "Revisit g7-h03-l01. Sort the cause slips and draw arrows between those that made one another worse.",
+      "standards": [
+        "D2.His.14.6-8"
+      ],
+      "lessons": [
+        "g7-h03-l01"
+      ]
+    },
+    {
+      "id": "g7-h03-check-03",
+      "prompt": "Say: 'A book on world history leaves Haiti out. Write two questions to the author that would show why Haiti's revolution matters, and answer one of them.'",
+      "lookFor": "Two questions about importance, such as who had ever done this before or whom it frightened or inspired, and one answered with a fact.",
+      "ifNotYet": "Revisit g7-h03-l02. Use the question starters How many, How long, Who still and What if.",
+      "standards": [
+        "D2.His.3.6-8"
+      ],
+      "lessons": [
+        "g7-h03-l02"
+      ]
+    },
+    {
+      "id": "g7-h03-check-04",
+      "prompt": "Say: 'Name two causes that helped Haiti's fighters defeat Napoleon's army. Which had more weight, and why?'",
+      "lookFor": "Two causes, such as united fighters under skilled leaders, fear that slavery was returning, or yellow fever, and a reason for ranking one above the other.",
+      "ifNotYet": "Revisit g7-h03-l02. Tell the story without one card, then without the other.",
+      "standards": [
+        "D2.His.15.6-8"
+      ],
+      "lessons": [
+        "g7-h03-l02"
+      ]
+    },
+    {
+      "id": "g7-h03-check-05",
+      "prompt": "Say: 'Three bakers make 90 loaves in 3 hours. With a new oven the same three make 180 in 3 hours. What happened to productivity, and how could that make the town better off?'",
+      "lookFor": "It doubled, from 10 to 20 loaves per baker per hour. Bread can cost less, bakers can earn more or work fewer hours, so people can have more.",
+      "ifNotYet": "Revisit g7-h03-l03. Run the notebook line once more and work out notebooks per worker per minute.",
+      "standards": [
+        "D2.Eco.13.6-8"
+      ],
+      "lessons": [
+        "g7-h03-l03"
+      ]
+    },
+    {
+      "id": "g7-h03-check-06",
+      "prompt": "Say: 'A mill gets faster machines. The owner could fire half of the workers, or keep them all and cut the price of cloth. Tell me who feels each choice, and how.'",
+      "lookFor": "Firing: those workers lose pay, shops in town lose customers, the owner's costs fall. Keeping them and cutting the price: buyers gain, the mill may sell more, workers keep their jobs.",
+      "ifNotYet": "Revisit g7-h03-l03. Draw the triangle of worker, owner and town, and add one arrow at a time.",
+      "standards": [
+        "D2.Eco.1.6-8"
+      ],
+      "lessons": [
+        "g7-h03-l03"
+      ]
+    },
+    {
+      "id": "g7-h03-check-07",
+      "prompt": "Say: 'A foreign hat sells for $30 and a local one for $36. The government adds a 30 percent tariff to foreign hats. What's the new price, and what will probably happen to trade in hats?'",
+      "lookFor": "$39. More people buy the local hat, so fewer foreign hats come in. Shoppers pay more than before.",
+      "ifNotYet": "Revisit g7-h03-l04. Work the London cloth prices again with coins.",
+      "standards": [
+        "D2.Eco.14.6-8"
+      ],
+      "lessons": [
+        "g7-h03-l04"
+      ]
+    },
+    {
+      "id": "g7-h03-check-08",
+      "prompt": "Say: 'A company on another continent wants cotton from a valley where families grow their own food. Tell me two changes to the land and one to supper.'",
+      "lookFor": "Such as cotton in the best fields, trees cut, a canal or a railroad to the port; families must buy food and may go hungry when prices change.",
+      "ifNotYet": "Revisit g7-h03-l04. Draw the before and after maps of a new valley.",
+      "standards": [
+        "D2.Geo.4.6-8"
+      ],
+      "lessons": [
+        "g7-h03-l04"
+      ]
+    },
+    {
+      "id": "g7-h03-check-m1",
+      "prompt": "Say: 'The words \"free and equal\" were written in America and in France. How did the people of Haiti show what those words had left out? Why does that make Haiti significant?'",
+      "lookFor": "Both countries kept slavery or limited rights while declaring equality. Enslaved people in Haiti made the words true for themselves and ended slavery, which challenged slaveholders everywhere.",
+      "ifNotYet": "Revisit g7-h03-l01 and l02. Read 'Men are born free' as a planter, a free person of color and an enslaved person might have heard it.",
+      "standards": [
+        "D2.Civ.8.6-8",
+        "D2.His.3.6-8"
+      ],
+      "lessons": [
+        "g7-h03-l01",
+        "g7-h03-l02"
+      ]
+    },
+    {
+      "id": "g7-h03-check-m2",
+      "prompt": "Say: 'Choose the French or the Haitian Revolution. Give two causes and two effects. Which cause weighs more, and what makes you sure?'",
+      "lookFor": "Two causes and two effects that are true and linked, and one cause ranked above the other with a reason.",
+      "ifNotYet": "Revisit g7-h03-l01 and l02. Take one cause card away and tell the story again.",
+      "standards": [
+        "D2.His.14.6-8",
+        "D2.His.15.6-8"
+      ],
+      "lessons": [
+        "g7-h03-l01",
+        "g7-h03-l02"
+      ]
+    },
+    {
+      "id": "g7-h03-check-m3",
+      "prompt": "Say: 'By the 1830s British machine-made cloth was cheap, and Britain also put high tariffs on Indian cloth. How did each of these hurt Indian weavers?'",
+      "lookFor": "Machines raised output per worker, so British cloth could sell for less. Tariffs made Indian cloth dearer in Britain. Weavers lost buyers in both places.",
+      "ifNotYet": "Revisit g7-h03-l03 and l04. Do the London price twice: once with only the tariff, and once with only the cheaper British cloth.",
+      "standards": [
+        "D2.Eco.13.6-8",
+        "D2.Eco.14.6-8"
+      ],
+      "lessons": [
+        "g7-h03-l03",
+        "g7-h03-l04"
+      ]
+    },
+    {
+      "id": "g7-h03-check-m4",
+      "prompt": "Say: 'A shopper in 1850 buys a cheap cotton shirt. Follow it backward. Who was affected by the choices that made it cheap, near and far?'",
+      "lookFor": "Links mill workers with long hours and low pay, owners with profits, people enslaved in the American South or farmers in India or Egypt growing cotton, and changes to land there.",
+      "ifNotYet": "Revisit g7-h03-l03 and l04. Trace a shirt of your own backward, one step a day.",
+      "standards": [
+        "D2.Eco.1.6-8",
+        "D2.Geo.4.6-8"
+      ],
+      "lessons": [
+        "g7-h03-l03",
+        "g7-h03-l04"
+      ]
+    }
+  ]
+}

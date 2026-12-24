@@ -1,0 +1,121 @@
+{
+  "id": "k1-u01-l1",
+  "order": 1,
+  "title": "Book Buddies",
+  "strand": "literacy",
+  "domain": "print",
+  "week": 1,
+  "standards": ["RF.K.1.a", "RI.K.5", "RL.K.10"],
+  "skills": ["print-book-handling", "rc-engage-read-aloud"],
+  "foundations": ["P-LIT 2", "P-LIT 5"],
+  "objective": "Holds a book right side up, finds the front cover and turns pages one at a time.",
+  "objectiveChild": "Books have a front door. Let's open it and turn one page at a time.",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "3 favorite board books including the book of the week (From Head to Toe)",
+    "1 teddy or doll as a book buddy",
+    "Book Buddies page (to print)",
+    "crayons",
+    "music for freeze dance"
+  ],
+  "vocabulary": ["book", "cover", "front", "page", "turn", "upside down"],
+  "checks": [
+    {
+      "id": "k1-u01-l1-check",
+      "prompt": "during a normal read, hand your child a book upside down, back cover up. Say: Can you get this book ready to read to teddy?",
+      "lookFor": "your child turns it right way up, finds the front, opens it and turns 3 pages one at a time.",
+      "ifNotYet": "Not yet looks like: your child opens from the back, leaves it upside down or flips many pages at once. If they got it, they hold the bedtime book every night. If not yet, replay teddy's turn on a review day with their most familiar book.",
+      "standards": ["RF.K.1.a", "RI.K.5", "RL.K.10"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u01-l1.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Book Buddies",
+        "skill_ids": ["print-book-handling"],
+        "instruction_for_parent": "Each box shows one picture twice, once upside down. Ask: Which one is right way up? Your child points and colors it.",
+        "layout": "pairs",
+        "items": [
+          {
+            "pictures": ["book", "book"],
+            "orientation": ["upright", "upside-down"],
+            "task": "color the book that is right way up"
+          },
+          {
+            "pictures": ["teddy", "teddy"],
+            "orientation": ["upside-down", "upright"],
+            "task": "color the teddy that is right way up"
+          },
+          {
+            "pictures": ["dog", "dog"],
+            "orientation": ["upside-down", "upright"],
+            "task": "color the dog that is right way up"
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child with a real book in your lap. Today: right way up, front cover, one page at a time.",
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Tap the book that is right way up.",
+        "hints": [
+          "Hmm, let's look again.",
+          "Look at the pictures. Which book looks right?",
+          "This one is right way up. Tap it!"
+        ],
+        "praise": "You found the book that is right way up.",
+        "parentCard": "Turn your real book upside down. Ask: Is my book ready?",
+        "options": [{"picture": "book-upright"}, {"picture": "book-upside-down"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Tap the front of the book.",
+        "hints": [
+          "Hmm, let's look again.",
+          "The front has the big picture.",
+          "This is the front door. Tap the front!"
+        ],
+        "praise": "You found the front cover, the front door of the book.",
+        "parentCard": "Ask: Where is the front of our real book?",
+        "options": [{"picture": "book-front-cover"}, {"picture": "book-back-cover"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Tap the corner to turn one page.",
+        "hints": [
+          "Hmm, let's look again.",
+          "The corner is glowing, right here.",
+          "Watch me pinch the corner. Now you tap it!"
+        ],
+        "praise": "You turned one page. A new picture!",
+        "parentCard": "Ask: What do you see on this new page?",
+        "options": [{"picture": "page-words"}, {"picture": "page-corner"}],
+        "answer": 1
+      },
+      {
+        "type": "say-aloud",
+        "say": "Tell your grown-up what you see.",
+        "hints": [
+          "Let's look at the picture again.",
+          "Point to something you like.",
+          "I see a dog. Now you tell what you see."
+        ],
+        "praise": "You told about the picture. That is book talk!",
+        "parentCard": "Repeat your child's words and add one more. Tap thumbs-up when they talk."
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's read a real book with teddy.",
+        "offscreen": "Read to teddy"
+      }
+    ]
+  }
+}

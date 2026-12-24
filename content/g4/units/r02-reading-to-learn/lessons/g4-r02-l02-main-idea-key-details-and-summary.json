@@ -1,0 +1,187 @@
+{
+  "id": "g4-r02-l02",
+  "order": 2,
+  "title": "Main idea, key details and summary",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.4.2", "RI.4.1"],
+  "objective": "Your child finds the main idea of a science text about earthworms and of each of its parts, and explains how the key details support it. They write a short summary in their own words that keeps the main idea and the most important details and leaves out small details and opinions.",
+  "objectiveChild": "I can find the main idea of a text, explain how the key details support it, and sum it up in a few sentences of my own.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The text Earthworms: Small Workers Under Our Feet, printed in large type",
+    "Strips of paper",
+    "An envelope",
+    "Index cards",
+    "A pencil",
+    "A trowel",
+    "A paper towel",
+    "A cup of garden soil, if you have some",
+    "A short article or information book"
+  ],
+  "vocabulary": [
+    {"word": "main idea", "meaning": "What a whole text or one part of it is mostly about."},
+    {"word": "key detail", "meaning": "An important fact that helps prove or explain the main idea."},
+    {"word": "summary", "meaning": "A short retelling of a text in your own words, with the main idea and the most important details."},
+    {"word": "segment", "meaning": "One of the ring-shaped sections an earthworm's body is made of."},
+    {"word": "nutrients", "meaning": "The things in food or soil that living things need to grow and stay healthy."},
+    {"word": "castings", "meaning": "The waste an earthworm leaves behind, full of nutrients for plants."}
+  ],
+  "prerequisites": ["g4-r02-l01"],
+  "checks": [
+    {
+      "id": "g4-r02-l02-c1",
+      "prompt": "Ask: 'What is the main idea of the whole text? Which two key details support it best, and how?'",
+      "lookFor": "Earthworms are small animals that do important work keeping soil healthy for plants. Details: their tunnels let air and water reach roots, and their castings turn dead leaves into nutrients. Your child says how each detail proves the main idea.",
+      "ifNotYet": "Write a headline for each part on a card first. Ask 'What do all four headlines have in common?' Then ask which facts show worms helping the soil.",
+      "standards": ["RI.4.2"],
+      "milestone": "States the main idea of a whole text and explains how key details support it."
+    },
+    {
+      "id": "g4-r02-l02-c2",
+      "prompt": "Ask your child to summarize the part Recyclers of the Soil in two or three sentences of their own.",
+      "lookFor": "For example: Earthworms eat soil and dead leaves. Their waste, called castings, is full of nutrients, so worms turn dead plants into food for living plants. No small details such as 'at night', no opinions, and mostly your child's own words.",
+      "ifNotYet": "Cross out the small details together with a pencil, then ask 'What's left? Say it as if you were telling a friend who hasn't read it.'",
+      "standards": ["RI.4.2"],
+      "milestone": "Summarizes a part of a text in their own words with the main idea and key details, without opinions."
+    },
+    {
+      "id": "g4-r02-l02-c3",
+      "prompt": "Ask: 'Why does the author say lots of worms usually means healthy soil? Explain with details from two parts of the text.'",
+      "lookFor": "Worms dig tunnels that let air and water in, and their castings add nutrients, so soil with many worms is loose, wet enough and rich for plants. Details come from Tunnel Diggers and Recyclers of the Soil.",
+      "ifNotYet": "Ask 'What do worms do in Tunnel Diggers? What do they do in Recyclers of the Soil? How would both of those change the soil?'",
+      "standards": ["RI.4.1"],
+      "milestone": "Explains a statement in the text by joining details from two parts."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-r02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Main idea, key details and summary",
+        "instructions_parent": "Reread the text together, with your child reading Tunnel Diggers and A Sign of Healthy Soil alone. Read each question aloud; your child answers out loud, pointing to the words in the text, then writes a short answer on the lines.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "What is the main idea of A Body Built for the Dark?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What is the main idea of Tunnel Diggers?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What is the main idea of Recyclers of the Soil?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What is the main idea of the whole text?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name two key details that support the main idea of the whole text, and explain how each one supports it.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Tomás wants to put \"Earthworms have no eyes, but their skin can sense light\" in his summary of the whole text. Should he? Why or why not?", "answer": "lines", "lines": 2},
+          {"type": "choice", "text": "Aisha wrote these three sentences for her summary. Which one does not belong in a summary, and why?", "choices": ["(a) Worms dig tunnels that let in air and water.", "(b) I think worms are slimy.", "(c) Castings are full of nutrients."]},
+          {"type": "problem", "text": "Dmitri wants to know why his garden needs worms. Summarize Tunnel Diggers for him in one or two sentences.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Wren finds a worm on a hot sidewalk at noon. Use details from the text to explain why the worm is in danger.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a summary of the whole text in three or four sentences of your own.", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Earthworms: Small Workers Under Our Feet together before this game. Your child finds main ideas, picks key details and chooses the best summary.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "The main idea is what a text is mostly about. Key details prove it. A summary tells the main idea and the most important details in your own words.",
+        "show": {"text": "Summary = main idea + key details, in my own words"}
+      },
+      {
+        "type": "choose",
+        "say": "What is the main idea of the whole earthworm text?",
+        "options": [
+          {"text": "Earthworms have no eyes."},
+          {"text": "Earthworms are small animals that do important work keeping soil healthy for plants."},
+          {"text": "Some gardeners keep worms in bins."}
+        ],
+        "answer": 1,
+        "hints": [
+          "A main idea covers the whole text, not one fact.",
+          "Which choice fits all four parts: body, tunnels, recycling and healthy soil?"
+        ],
+        "praise": "Yes. That main idea covers every part of the text."
+      },
+      {
+        "type": "choose",
+        "say": "What is the main idea of the part Tunnel Diggers?",
+        "options": [
+          {"text": "Worm tunnels let air and water into the soil, which helps plant roots grow."},
+          {"text": "Rain runs off soil that is packed tight."},
+          {"text": "Worms move by stretching and squeezing."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Which choice is about tunnels and what they do?",
+          "One choice is only a small detail from the end of the part. Which choice sums up the whole part?"
+        ],
+        "praise": "Right. You found what the whole part is mostly about."
+      },
+      {
+        "type": "sort",
+        "say": "The main idea is that worms keep soil healthy. Is each detail a key detail for that main idea, or interesting but not key?",
+        "bins": [{"text": "Key detail"}, {"text": "Interesting, not key"}],
+        "items": [
+          {"text": "Worm tunnels let air and rain into the soil.", "bin": 0},
+          {"text": "Castings are full of nutrients plants need.", "bin": 0},
+          {"text": "An earthworm's body has many segments.", "bin": 1},
+          {"text": "Earthworms have no lungs.", "bin": 1}
+        ],
+        "hints": [
+          "Ask about each detail: does it show worms helping the soil?",
+          "Segments and lungs tell about the worm's body. Do they show the soil getting healthier?"
+        ],
+        "praise": "Good thinking. Key details prove the main idea."
+      },
+      {
+        "type": "choose",
+        "say": "Which is the best summary of the part Recyclers of the Soil?",
+        "options": [
+          {"text": "Worms eat dirt, which is pretty gross, but I like them anyway."},
+          {"text": "Earthworms eat soil and dead leaves and leave castings full of nutrients, so they turn dead plants into food for living plants."},
+          {"text": "Some kinds of worms pull leaves into their tunnels at night to eat later, and food passes through their bodies."}
+        ],
+        "answer": 1,
+        "hints": [
+          "A summary has no opinions and leaves out small details.",
+          "Which choice gives the main idea of the part: turning dead plants into food for living ones?"
+        ],
+        "praise": "Yes. Short, in order, and no opinions. That's a summary."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence does NOT belong in a summary of the earthworm text?",
+        "options": [
+          {"text": "Worm tunnels let air and water into the soil."},
+          {"text": "Worms turn dead leaves into nutrients."},
+          {"text": "I think worms are the best animals in the garden."}
+        ],
+        "answer": 2,
+        "hints": [
+          "A summary tells what the text says, not what the reader thinks.",
+          "Which sentence tells someone's opinion?"
+        ],
+        "praise": "Right. Opinions stay out of a summary."
+      },
+      {
+        "type": "order",
+        "say": "Put these summary sentences in the same order as the text.",
+        "items": [
+          {"text": "An earthworm's body is built for dark, damp soil."},
+          {"text": "Its tunnels let air and water reach plant roots."},
+          {"text": "It turns dead leaves into castings full of nutrients."},
+          {"text": "So lots of worms usually means healthy soil."}
+        ],
+        "hints": [
+          "Look at the order of the headings in the text.",
+          "The text starts with the worm's body and ends with healthy soil. What comes in the middle?"
+        ],
+        "praise": "You kept the summary in the text's order. Nice work."
+      },
+      {
+        "type": "done",
+        "say": "You found main ideas and wrote a summary in your own words!",
+        "offscreen": "Tell your grown-up the whole worm text in three sentences, without looking. Then check: did you leave out anything important?"
+      }
+    ]
+  }
+}

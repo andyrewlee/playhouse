@@ -1,0 +1,116 @@
+{
+  "id": "g1-f03-l05",
+  "order": 5,
+  "title": "Practice makes smooth",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.1.4.b", "RF.1.4.a"],
+  "objective": "Your child reads the same short story three times over two days and hears it get better: fewer stumbles, a steadier pace and more expression each time. A simple chart shows the change. After each reading your child tells what the story was about, so smooth reading always stays tied to understanding.",
+  "objectiveChild": "I can read a story again and again until it sounds smooth, and I can tell what it is about.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The reading passage in this lesson, copied out in big print",
+    "3 paper cups",
+    "About 20 pennies or buttons",
+    "2 sheets of paper",
+    "A crayon",
+    "A pencil",
+    "A die",
+    "A bean and a button for game tokens",
+    "A sticky note",
+    "A picture book"
+  ],
+  "vocabulary": [
+    {"word": "repeated reading", "meaning": "Reading the same story again and again so it gets smoother each time."},
+    {"word": "stumble", "meaning": "A spot where you stop, get stuck or read a word wrong."},
+    {"word": "smooth", "meaning": "Reading that flows like talking, without bumps and stops."}
+  ],
+  "prerequisites": ["g1-f03-l04", "g1-f03-l01"],
+  "checks": [
+    {
+      "id": "g1-f03-l05-c1",
+      "prompt": "Your child reads The Snail and the Bee for the third time. Count stumbles and listen to the pace and the voices.",
+      "lookFor": "Fewer stumbles than the first reading (no more than 2), a steady talking pace, and a proud, fast voice for the bee and a calm voice for the snail.",
+      "ifNotYet": "Practice one paragraph at a time: you read it, your child echoes it, then your child reads it alone twice. Put the paragraphs back together the next day.",
+      "standards": ["RF.1.4.b"],
+      "milestone": "Secure: 2 or fewer stumbles and clear expression on the third reading."
+    },
+    {
+      "id": "g1-f03-l05-c2",
+      "prompt": "After the reading, cover the page. 'What happened in the story? Why did the snail get to the top of the hill?'",
+      "lookFor": "Tells the main events in order (the snail goes up the hill, the bee zips past and brags, the bee stops to rest, the snail gets to the top) and says the snail got there because it did not stop.",
+      "ifNotYet": "Ask one small question at a time: 'Who went up the hill? Who zipped past? What did the bee do at the end?' Then put the answers together.",
+      "standards": ["RF.1.4.a"],
+      "milestone": "Secure: tells three events in order and gives the reason."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-f03-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Practice makes smooth",
+        "instructions_parent": "Your child reads The Snail and the Bee for the third time while you count stumbles; fill in the chart in problem 8. Then fold the story out of sight and read 1 to 5 aloud; your child writes or tells the answers. Help with spelling.",
+        "items": [
+          {"type": "passage", "part": "The Snail and the Bee"},
+          {"type": "problem", "text": "Who went up the hill?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Who zipped past?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "What did the bee say to the snail?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What did the bee do at the end?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Why did the snail get to the top?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Dev rode his bike up a big hill. Read what Dev said at the top, in a proud voice: \"I did it! I got to the top!\""},
+          {"type": "oral", "text": "Hana is on a long hike. Read what she said, in a slow, calm voice: \"I will get there. Step by step.\""},
+          {"type": "problem", "text": "Look at the chart. How many stumbles were in Read 1? In Read 3? What changed?\nRead 1: ___ Read 3: ___", "answer": "none", "visual": {"kind": "table", "rows": [["", "Read 1", "Read 2", "Read 3"], ["Stumbles", "", "", ""]], "min_cell": 1.1}},
+          {"type": "oral", "text": "Read the last two paragraphs one more time, as if you are reading to a little cousin at bedtime."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Each time you read a story again, it gets smoother. Fewer bumps, more expression, and you still know what it means.", "show": {"text": "Read it. Read it again. Read it one more time!"}},
+      {
+        "type": "choose",
+        "say": "Why do good readers read a story more than once?",
+        "options": [{"text": "to make it smoother and know it better"}, {"text": "because they read it wrong"}, {"text": "to go as fast as they can"}],
+        "answer": 0,
+        "hints": ["Think about your reading chart. What happened the second time you read?", "Is the point to race, or to sound good and understand?"]
+      },
+      {
+        "type": "choose",
+        "say": "Kim read a story three times. First read: 6 stumbles. Second read: 3 stumbles. Third read: 1 stumble. Which read was the smoothest?",
+        "options": [{"text": "the first read"}, {"text": "the second read"}, {"text": "the third read"}],
+        "answer": 2,
+        "hints": ["A stumble is a bump. Is a smooth read one with lots of bumps or few?", "Find the read with the fewest stumbles."]
+      },
+      {
+        "type": "choose",
+        "say": "The bee said: Zip, zip! I am quick! How should you read that?",
+        "options": [{"text": "in a sad, slow voice"}, {"text": "in a fast, proud voice"}, {"text": "in a sleepy voice"}],
+        "answer": 1,
+        "hints": ["Look at the exclamation marks. Are they calm or strong?", "The bee is bragging that it is quick. How does a bragging bee sound?"]
+      },
+      {
+        "type": "order",
+        "say": "Put the story in order, first to last.",
+        "items": [
+          {"text": "The snail went up the hill bit by bit."},
+          {"text": "A bee zipped past and said it was quick."},
+          {"text": "The bee had to rest on a stick."},
+          {"text": "The snail got to the top at sunset."}
+        ],
+        "hints": ["Who starts going up the hill?", "Did the bee rest before or after it zipped past the snail?"]
+      },
+      {
+        "type": "choose",
+        "say": "Why did the snail get to the top of the hill?",
+        "options": [{"text": "It was quick."}, {"text": "It did not stop."}, {"text": "The bee gave it a ride."}],
+        "answer": 1,
+        "hints": ["Was the snail quick? What did the story say?", "Read what the snail said at the end: I am not quick, but..."]
+      },
+      {"type": "say-aloud", "say": "Read this to your grown-up, smooth and with expression: The snail did not stop. I will get there, it said.", "hints": ["Read it once slowly, pointing under each word.", "Now read it again, like the calm snail would say it."]},
+      {"type": "done", "say": "Your reading got smoother each time! Now let's read away from the screen.", "offscreen": "Read The Snail and the Bee one more time and add a sticker to your reading chart."}
+    ]
+  }
+}

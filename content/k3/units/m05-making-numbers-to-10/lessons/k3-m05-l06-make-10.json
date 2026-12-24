@@ -1,0 +1,334 @@
+{
+  "id": "k3-m05-l06",
+  "order": 6,
+  "title": "Make 10",
+  "strand": "math",
+  "domain": "Math",
+  "week": 17,
+  "standards": ["K.OA.A.4"],
+  "objective": "Given any number from 1 to 9, your child finds how many more make 10 by using a ten frame (counting the empty boxes), their fingers or a drawing, and records it as an equation such as 6 + 4 = 10. By the end they know several 'ten partners' quickly (5 and 5, 9 and 1, 8 and 2).",
+  "objectiveChild": "I can find the number that makes 10 with any number from 1 to 9.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "An egg carton with 2 cups cut off (a homemade ten frame)",
+    "10 pom-poms, plastic eggs or balled-up socks",
+    "Ten frame mat",
+    "Two-color counters (or 10 beans or buttons in two colors)",
+    "Number cards 0 to 10 (use 1 to 9, two sets)",
+    "Paper",
+    "Pencil",
+    "10 toys and a basket"
+  ],
+  "manipulatives": ["k3-pr-ten-frame", "k3-pr-counters", "k3-pr-number-cards-0-20"],
+  "vocabulary": [
+    {"word": "ten partners", "meaning": "Two numbers that make 10 together, like 7 and 3."},
+    {"word": "how many more", "meaning": "How many we still need to add to get to the number."},
+    {"word": "empty boxes", "meaning": "The spaces on the ten frame with no counter in them."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m05-l06-c1",
+      "prompt": "Show 7 on a ten frame. 'How many more make 10?'",
+      "lookFor": "3",
+      "ifNotYet": "Play Fish for Ten and the finger game a few minutes a day during the addition unit. Ten partners will keep coming back there, so your child doesn't need to have them all before moving on.",
+      "standards": ["K.OA.A.4"],
+      "milestone": "4 of 5 correct. Using fingers or the ten frame is fine."
+    },
+    {
+      "id": "k3-m05-l06-c2",
+      "prompt": "'What goes with 9 to make 10?'",
+      "lookFor": "1",
+      "ifNotYet": "Play Fish for Ten and the finger game a few minutes a day during the addition unit. Ten partners will keep coming back there, so your child doesn't need to have them all before moving on.",
+      "standards": ["K.OA.A.4"],
+      "milestone": "4 of 5 correct. Using fingers or the ten frame is fine."
+    },
+    {
+      "id": "k3-m05-l06-c3",
+      "prompt": "'What goes with 4 to make 10?'",
+      "lookFor": "6",
+      "ifNotYet": "Play Fish for Ten and the finger game a few minutes a day during the addition unit. Ten partners will keep coming back there, so your child doesn't need to have them all before moving on.",
+      "standards": ["K.OA.A.4"],
+      "milestone": "4 of 5 correct. Using fingers or the ten frame is fine."
+    },
+    {
+      "id": "k3-m05-l06-c4",
+      "prompt": "Point to 2 + __ = 10. 'What goes here?'",
+      "lookFor": "8",
+      "ifNotYet": "Play Fish for Ten and the finger game a few minutes a day during the addition unit. Ten partners will keep coming back there, so your child doesn't need to have them all before moving on.",
+      "standards": ["K.OA.A.4"],
+      "milestone": "4 of 5 correct. Using fingers or the ten frame is fine."
+    },
+    {
+      "id": "k3-m05-l06-c5",
+      "prompt": "'Tell me two numbers that make 10.'",
+      "lookFor": "Any ten partner pair (1+9, 2+8, 3+7, 4+6, 5+5 or turn-arounds)",
+      "ifNotYet": "Play Fish for Ten and the finger game a few minutes a day during the addition unit. Ten partners will keep coming back there, so your child doesn't need to have them all before moving on.",
+      "standards": ["K.OA.A.4"],
+      "milestone": "4 of 5 correct. Using fingers or the ten frame is fine."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m05-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Make 10",
+        "instructions_parent": "Read each line to your child. On each ten frame, they color the given number red, then color the empty boxes yellow and count them. That count is the ten partner they write in the blank.",
+        "items": [
+          {
+            "type": "fill-frame",
+            "number": 7,
+            "frame": "ten",
+            "prompt": "Color 7 red. Color the empty boxes yellow. 7 + __ = 10"
+          },
+          {
+            "type": "fill-frame",
+            "number": 4,
+            "frame": "ten",
+            "prompt": "Color 4 red. Color the empty boxes yellow. 4 + __ = 10"
+          },
+          {
+            "type": "fill-frame",
+            "number": 9,
+            "frame": "ten",
+            "prompt": "Color 9 red. Color the empty boxes yellow. 9 + __ = 10"
+          },
+          {"type": "equation-blanks", "expression": "5 + __ = 10", "picture": "star"},
+          {"type": "equation-blanks", "expression": "10 = 2 + __", "picture": "star"},
+          {
+            "type": "draw-box",
+            "prompt": "Draw 6 apples. Draw more apples to make 10. Write: 6 + __ = 10",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-ten-frame", "k3-pr-counters", "k3-pr-number-cards-0-20"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "count",
+        "say": "Quick look! How many counters? How many empty boxes?",
+        "picture": "apple",
+        "count": 6,
+        "options": [5, 6, 7],
+        "answer": 6,
+        "arrangement": "ten-frame",
+        "hints": [
+          "Look at the top row. Is it full? A full row is 5.",
+          "Start at 5 and count on the ones in the bottom row. What number do you land on?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Quick look! How many counters? How many empty boxes?",
+        "picture": "apple",
+        "count": 8,
+        "options": [7, 8, 9],
+        "answer": 8,
+        "arrangement": "ten-frame",
+        "hints": [
+          "Look at the top row. Is it full? A full row is 5.",
+          "Start at 5 and count on the ones in the bottom row. What number do you land on?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Quick look! How many counters? How many empty boxes?",
+        "picture": "apple",
+        "count": 3,
+        "options": [3, 4, 7],
+        "answer": 3,
+        "arrangement": "ten-frame",
+        "hints": [
+          "Look at the top row. Is it full, or are some boxes empty?",
+          "Touch each one in the row as you count. What number do you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Quick look! How many counters? How many empty boxes?",
+        "picture": "apple",
+        "count": 9,
+        "options": [8, 9, 10],
+        "answer": 9,
+        "arrangement": "ten-frame",
+        "hints": [
+          "Look at the top row. Is it full? A full row is 5.",
+          "Start at 5 and count on the ones in the bottom row. What number do you land on?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "How many more make 10? Count the empty boxes.",
+        "a": 6,
+        "b": 4,
+        "op": "+",
+        "options": [3, 4, 5],
+        "answer": 4,
+        "unknown": "b",
+        "picture": "star",
+        "hints": [
+          "Picture a ten frame with 6 filled. How many boxes are still empty?",
+          "Count on from 6 up to 10 and put up a finger for each number. How many fingers?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "How many more make 10? Count the empty boxes.",
+        "a": 8,
+        "b": 2,
+        "op": "+",
+        "options": [1, 2, 3],
+        "answer": 2,
+        "unknown": "b",
+        "picture": "star",
+        "hints": [
+          "Picture a ten frame with 8 filled. How many boxes are still empty?",
+          "Count on from 8 up to 10 and put up a finger for each number. How many fingers?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "How many more make 10? Count the empty boxes.",
+        "a": 3,
+        "b": 7,
+        "op": "+",
+        "options": [6, 7, 8],
+        "answer": 7,
+        "unknown": "b",
+        "picture": "star",
+        "hints": [
+          "Picture a ten frame with 3 filled. How many boxes are still empty?",
+          "Count on from 3 up to 10 and put up a finger for each number. How many fingers?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "How many more make 10? Count the empty boxes.",
+        "a": 9,
+        "b": 1,
+        "op": "+",
+        "options": [0, 1, 2],
+        "answer": 1,
+        "unknown": "b",
+        "resultFirst": true,
+        "picture": "star",
+        "hints": [
+          "Picture a ten frame with 9 filled. How many boxes are still empty?",
+          "Count on from 9 up to 10 and put up a finger for each number. How many fingers?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "How many more make 10? Count the empty boxes.",
+        "a": 5,
+        "b": 5,
+        "op": "+",
+        "options": [4, 5, 6],
+        "answer": 5,
+        "unknown": "b",
+        "hints": [
+          "Picture a ten frame with 5 filled. How many boxes are still empty?",
+          "Count on from 5 up to 10 and put up a finger for each number. How many fingers?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "How many more make 10? Count the empty boxes.",
+        "a": 2,
+        "b": 8,
+        "op": "+",
+        "options": [7, 8, 9],
+        "answer": 8,
+        "unknown": "b",
+        "resultFirst": true,
+        "hints": [
+          "Picture a ten frame with 2 filled. How many boxes are still empty?",
+          "Count on from 2 up to 10 and put up a finger for each number. How many fingers?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Listen to the story. How many more make 10? A crayon box holds 10 crayons. There are 7 crayons in the box. How many more crayons fill the box?",
+        "a": 7,
+        "b": 3,
+        "op": "+",
+        "options": [2, 3, 4],
+        "answer": 3,
+        "unknown": "b",
+        "picture": "crayon",
+        "hints": [
+          "Picture a ten frame with 7 filled. How many boxes are still empty?",
+          "Count on from 7 up to 10 and put up a finger for each number. How many fingers?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "10 eggs fit in the carton. There are 4 eggs in it. How many more eggs fill the carton?",
+        "a": 4,
+        "b": 6,
+        "op": "+",
+        "options": [5, 6, 7],
+        "answer": 6,
+        "unknown": "b",
+        "picture": "egg",
+        "hints": [
+          "Picture a ten frame with 4 filled. How many boxes are still empty?",
+          "Count on from 4 up to 10 and put up a finger for each number. How many fingers?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Teddy wants 10 stickers. Teddy has 8 stickers. How many more does Teddy need?",
+        "a": 8,
+        "b": 2,
+        "op": "+",
+        "options": [1, 2, 3],
+        "answer": 2,
+        "unknown": "b",
+        "picture": "teddy",
+        "hints": [
+          "Picture a ten frame with 8 filled. How many boxes are still empty?",
+          "Count on from 8 up to 10 and put up a finger for each number. How many fingers?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Find the ten partner. Which number goes with 6 to make 10?",
+        "options": [{"numeral": 3}, {"numeral": 4}, {"numeral": 5}],
+        "answer": 1,
+        "hints": [
+          "Put the first number on a ten frame in your head. How many boxes are empty?",
+          "Count on from that number up to 10 on your fingers. How many fingers?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number goes with 1 to make 10?",
+        "options": [{"numeral": 9}, {"numeral": 8}, {"numeral": 10}],
+        "answer": 0,
+        "hints": [
+          "Put the first number on a ten frame in your head. How many boxes are empty?",
+          "Count on from that number up to 10 on your fingers. How many fingers?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which two numbers make 10?",
+        "options": [{"text": "7 and 2"}, {"text": "4 and 5"}, {"text": "7 and 3"}],
+        "answer": 2,
+        "hints": [
+          "Put the first number on a ten frame in your head. How many boxes are empty?",
+          "Count on from that number up to 10 on your fingers. How many fingers?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Egg Carton Ten: Put some toys in the cups. Your child says how many more make 10, then fills the empty cups to check. Take turns being the one who fills first."
+      }
+    ]
+  }
+}

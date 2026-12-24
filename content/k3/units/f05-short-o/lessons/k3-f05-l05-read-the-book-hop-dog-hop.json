@@ -1,0 +1,272 @@
+{
+  "id": "k3-f05-l05",
+  "order": 5,
+  "title": "Read the book: Hop, Dog, Hop",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 15,
+  "standards": ["RF.K.4"],
+  "objective": "Your child reads the 8-page decodable book 'Hop, Dog, Hop' themselves, blending short a, i and o words and reading the snap words in a snap, reads with the right voice at periods and exclamation points, and retells what Dot the dog did and why Dot needed a rest.",
+  "objectiveChild": "I can read the book Hop, Dog, Hop and tell what Dot did.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Decodable mini-book 'Hop, Dog, Hop' (fold and staple)",
+    "Sight word cards: the 12 snap words so far",
+    "Word cards: dog, Dot, hop, log, top, hot, pit, sip, nap, cot, Pat",
+    "Letter tiles (h, o, p, t)",
+    "Crayons",
+    "A sticky note and a pencil for the hop tally",
+    "Seven cushions or pillows",
+    "A folded blanket to be the 'cot'",
+    "Two small toys to be racers",
+    "Three stuffed animals"
+  ],
+  "manipulatives": ["k3-pr-decodable-books", "k3-pr-sight-word-cards", "k3-pr-word-cards"],
+  "vocabulary": [
+    {"word": "log", "meaning": "A big piece of a tree trunk lying on the ground."},
+    {"word": "cot", "meaning": "A small bed that folds up."},
+    {"word": "sip", "meaning": "A small drink."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f05-l05-c1",
+      "prompt": "Open to page 3. 'Read this page.'",
+      "lookFor": "Dot can hop on a log. Dot can hop to the top.",
+      "ifNotYet": "Echo read for two more days and practice missed words on cards. Rereading is the best practice.",
+      "standards": ["RF.K.4"],
+      "milestone": "Both pages read with no more than 1 uncorrected error each, and both questions answered."
+    },
+    {
+      "id": "k3-f05-l05-c2",
+      "prompt": "Open to page 6. 'Read this page.'",
+      "lookFor": "Dot is hot. Big Pig is not hot. We go in.",
+      "ifNotYet": "Echo read for two more days and practice missed words on cards. Rereading is the best practice.",
+      "standards": ["RF.K.4"],
+      "milestone": "Both pages read with no more than 1 uncorrected error each, and both questions answered."
+    },
+    {
+      "id": "k3-f05-l05-c3",
+      "prompt": "'Why did Dot sip and nap?'",
+      "lookFor": "Dot was hot (from hopping).",
+      "ifNotYet": "Echo read for two more days and practice missed words on cards. Rereading is the best practice.",
+      "standards": ["RF.K.4"],
+      "milestone": "Both pages read with no more than 1 uncorrected error each, and both questions answered."
+    },
+    {
+      "id": "k3-f05-l05-c4",
+      "prompt": "'Tell me the story: first, next, last.'",
+      "lookFor": "Dot hopped (on a log, to the top, onto Big Pig), got hot, then had a sip and a nap on the cot with Pat.",
+      "ifNotYet": "Echo read for two more days and practice missed words on cards. Rereading is the best practice.",
+      "standards": ["RF.K.4"],
+      "milestone": "Both pages read with no more than 1 uncorrected error each, and both questions answered."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f05-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Hop, Dog, Hop: After Reading",
+        "instructions_parent": "Read each direction to your child. They read the sentences themselves (they are from the book) and draw. For the matching, they read each word and draw a line to its picture. The last box is for their favorite part.",
+        "items": [
+          {
+            "type": "read-sentence",
+            "sentence": "Dot can hop on a log.",
+            "prompt": "Read it. Draw it."
+          },
+          {
+            "type": "read-sentence",
+            "sentence": "Dot and Pat nap on my cot.",
+            "prompt": "Read it. Draw it."
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Read the word. Draw a line to the picture.",
+            "left": ["dog", "hot", "log"],
+            "right": ["pic:log", "pic:dog", "pic:hot"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw your favorite part. Write a word about it.",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-decodable-books", "k3-pr-sight-word-cards", "k3-pr-word-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Warm up with your snap words. Listen. Tap the word I say. Tap the word: go.",
+        "word": "go",
+        "options": [{"text": "to"}, {"text": "go"}, {"text": "dog"}],
+        "answer": 1,
+        "hints": [
+          "Look at the first letter of each word. go starts with g. Which words start with g?",
+          "Now look at the last letter. go ends with o. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: can.",
+        "word": "can",
+        "options": [{"text": "can"}, {"text": "cat"}, {"text": "and"}],
+        "answer": 0,
+        "hints": [
+          "Look at the first letter of each word. can starts with c. Which words start with c?",
+          "Now look at the last letter. can ends with n. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read each word from the book. Tap its picture.",
+        "word": "dog",
+        "options": [{"picture": "dog"}, {"picture": "dig"}, {"picture": "cat"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read each word from the book. Tap its picture.",
+        "word": "log",
+        "options": [{"picture": "leg"}, {"picture": "lid"}, {"picture": "log"}],
+        "answer": 2,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read each word from the book. Tap its picture.",
+        "word": "hot",
+        "options": [{"picture": "hat"}, {"picture": "hot"}, {"picture": "hut"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read each word from the book. Tap its picture.",
+        "word": "cot",
+        "options": [{"picture": "cat"}, {"picture": "cup"}, {"picture": "cot"}],
+        "answer": 2,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read each word from the book. Tap its picture.",
+        "word": "hop",
+        "options": [{"picture": "hop"}, {"picture": "hat"}, {"picture": "hug"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "story",
+        "say": "Let's read Hop, Dog, Hop! Point to each word as you read. Hop, Dog, Hop",
+        "pages": [
+          {
+            "say": "I see my dog. My dog is Dot.",
+            "text": "I see my dog. My dog is Dot.",
+            "picture": "dog"
+          },
+          {
+            "say": "Dot can hop. Hop, Dog, hop!",
+            "text": "Dot can hop. Hop, Dog, hop!",
+            "picture": "hop"
+          },
+          {
+            "say": "Dot can hop on a log. Dot can hop to the top.",
+            "text": "Dot can hop on a log. Dot can hop to the top.",
+            "picture": "log"
+          },
+          {
+            "say": "Dot can hop to the pit. Big Pig is in the pit.",
+            "text": "Dot can hop to the pit. Big Pig is in the pit."
+          },
+          {
+            "say": "Hop, hop, hop! Dot is on Big Pig!",
+            "text": "Hop, hop, hop! Dot is on Big Pig!",
+            "picture": "pig"
+          },
+          {
+            "say": "Dot is hot. Big Pig is not hot. We go in.",
+            "text": "Dot is hot. Big Pig is not hot. We go in.",
+            "picture": "hot"
+          },
+          {"say": "Dot can sip and sip.", "text": "Dot can sip and sip.", "picture": "bowl"},
+          {
+            "say": "Dot and Pat nap on my cot.",
+            "text": "Dot and Pat nap on my cot.",
+            "picture": "cot"
+          }
+        ]
+      },
+      {
+        "type": "order",
+        "say": "What happened first, next and last? Put them in order.",
+        "items": [
+          {"picture": "log", "text": "Dot can hop on a log."},
+          {"picture": "hot", "text": "Dot is hot."},
+          {"picture": "cot", "text": "Dot and Pat nap on my cot."}
+        ],
+        "hints": [
+          "What happened at the very start?",
+          "What happened at the very end? Put that last, then fill in the middle."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Answer a question about the book. Who is Dot?",
+        "options": [{"picture": "cat"}, {"picture": "dog"}, {"picture": "pig"}],
+        "answer": 1,
+        "hints": [
+          "Think back to the book. What happened in that part?",
+          "Find that page and read it again. What does it say?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What did Dot hop on?",
+        "options": [{"text": "a log"}, {"text": "a pig"}, {"text": "a hat"}],
+        "answer": 0,
+        "hints": [
+          "Think back to the book. What happened in that part?",
+          "Find that page and read it again. Which answer does it give?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why did Dot need a nap?",
+        "options": [
+          {"picture": "hot-face", "text": "Dot is hot."},
+          {"picture": "sad", "text": "Dot is sad."},
+          {"picture": "cat", "text": "Dot is a cat."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Think back to the book. What happened in that part?",
+          "Find that page and read it again. Which answer does it give?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Be Dot: You read each page and your child acts it out as Dot: hopping, hopping onto the cushion, panting, sipping, napping. Then they read and you act."
+      }
+    ]
+  }
+}

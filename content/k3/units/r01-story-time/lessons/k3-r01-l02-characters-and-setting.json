@@ -1,0 +1,226 @@
+{
+  "id": "k3-r01-l02",
+  "order": 2,
+  "title": "Characters and setting",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 1,
+  "standards": ["RL.K.3"],
+  "objective": "With prompting, your child names the characters in a story (the people or animals it is about) and describes the setting (where and when it happens) using details they heard, such as 'a snowy hill in the morning'. They notice when the setting changes.",
+  "objectiveChild": "I can tell who is in a story and where it happens.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "The read-aloud story in this lesson, Poppy and the Snowy Hill",
+    "3 stuffed animals to play Poppy, Ollie and Benny",
+    "Teddy or another soft toy",
+    "A pillow",
+    "A white towel or pillowcase",
+    "A cardboard box or a chair for Poppy's house",
+    "Story map (characters and setting boxes)",
+    "Sorting mat (two groups)",
+    "7 paper scraps with quick drawings of a rabbit, owl, bear, grandma, hill, house and sled",
+    "12 index cards for Who-Where Pairs",
+    "Crayons",
+    "2 picture books for Setting Detectives",
+    "A few dry beans",
+    "Optional: one of the suggested picture books from the library"
+  ],
+  "manipulatives": ["k3-pr-story-map", "k3-pr-sorting-mats"],
+  "vocabulary": [
+    {"word": "character", "meaning": "A person or animal in a story."},
+    {"word": "setting", "meaning": "Where and when a story happens."},
+    {"word": "cozy", "meaning": "Warm, comfy and snug."}
+  ],
+  "checks": [
+    {
+      "id": "k3-r01-l02-c1",
+      "prompt": "'Who are the characters in Poppy and the Snowy Hill?'",
+      "lookFor": "Poppy, Ollie, Benny (and Grandma); at least two",
+      "ifNotYet": "Read one more familiar book and fill in the story map together, stopping after each page to ask 'Who is here? Where are they?' before going on.",
+      "standards": ["RL.K.3"],
+      "milestone": "3 of 4 correct, with no choices offered."
+    },
+    {
+      "id": "k3-r01-l02-c2",
+      "prompt": "'Where did the story start?'",
+      "lookFor": "On the snowy hill (in the morning)",
+      "ifNotYet": "Read one more familiar book and fill in the story map together, stopping after each page to ask 'Who is here? Where are they?' before going on.",
+      "standards": ["RL.K.3"],
+      "milestone": "3 of 4 correct, with no choices offered."
+    },
+    {
+      "id": "k3-r01-l02-c3",
+      "prompt": "'Where did it end?'",
+      "lookFor": "Inside Poppy's cozy house, by the fire",
+      "ifNotYet": "Read one more familiar book and fill in the story map together, stopping after each page to ask 'Who is here? Where are they?' before going on.",
+      "standards": ["RL.K.3"],
+      "milestone": "3 of 4 correct, with no choices offered."
+    },
+    {
+      "id": "k3-r01-l02-c4",
+      "prompt": "Draw a quick sled on paper. 'Is the sled a character?'",
+      "lookFor": "No, it is a thing Poppy uses (it doesn't talk or act)",
+      "ifNotYet": "Read one more familiar book and fill in the story map together, stopping after each page to ask 'Who is here? Where are they?' before going on.",
+      "standards": ["RL.K.3"],
+      "milestone": "3 of 4 correct, with no choices offered."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Who and Where",
+        "instructions_parent": "Read each line to your child. They circle, match with a line, or draw. For the matching, say: 'Draw a line from each friend to the thing they had in the story.'",
+        "items": [
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the characters in Poppy and the Snowy Hill.",
+            "pictures": ["rabbit", "lion", "owl", "bear"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle where the story starts.",
+            "pictures": ["beach", "hill", "farm"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle where the story ends.",
+            "pictures": ["house", "school", "boat"]
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Match each friend to what they had.",
+            "left": ["pic:rabbit", "pic:bear", "pic:owl"],
+            "right": ["pic:scarf", "pic:sled", "pic:snowman"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw your favorite character in their setting. Tell a grown-up who and where.",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-story-map", "k3-pr-sorting-mats"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "sort",
+        "say": "Sort the characters and the setting places.",
+        "bins": [{"text": "Characters"}, {"text": "Setting"}],
+        "items": [
+          {"picture": "rabbit", "text": "Poppy", "bin": 0},
+          {"picture": "hill", "text": "the snowy hill", "bin": 1},
+          {"picture": "owl", "text": "Ollie", "bin": 0},
+          {"picture": "house", "text": "the cozy house", "bin": 1}
+        ],
+        "hints": [
+          "Is it someone, or a place?",
+          "Could it talk or move by itself? Then it is a character."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the characters and the setting places.",
+        "bins": [{"text": "Characters"}, {"text": "Setting"}],
+        "items": [
+          {"picture": "bear", "text": "Benny", "bin": 0},
+          {"picture": "fire", "text": "by the fire", "bin": 1},
+          {"picture": "grandma", "text": "Grandma", "bin": 0},
+          {"picture": "snowflake", "text": "out in the snow", "bin": 1}
+        ],
+        "hints": [
+          "Is it someone, or a place?",
+          "Could it talk or move by itself? Then it is a character."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the characters and the setting places.",
+        "bins": [{"text": "Characters"}, {"text": "Setting"}],
+        "items": [
+          {"picture": "hill", "text": "the big hill", "bin": 1},
+          {"picture": "grandma", "text": "Grandma", "bin": 0},
+          {"picture": "tree", "text": "the tall tree", "bin": 1},
+          {"picture": "owl", "text": "Ollie the owl", "bin": 0}
+        ],
+        "hints": [
+          "Is it someone, or a place?",
+          "Could it talk or move by itself? Then it is a character."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to a bit of a story. Tap the setting. The waves splashed. Poppy dug in the sand with her bucket and found a pretty shell. Where is Poppy?",
+        "options": [{"picture": "beach"}, {"picture": "hill"}, {"picture": "school"}],
+        "answer": 0,
+        "hints": [
+          "Listen again. What things did you hear in that part?",
+          "Would you find those things at a beach, on a hill or at a school?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ollie sat on a high branch, next to his nest, and looked down at the ground far below. Where is Ollie?",
+        "options": [{"picture": "tree"}, {"picture": "bus"}, {"picture": "house"}],
+        "answer": 0,
+        "hints": [
+          "Listen again. What things did you hear in that part?",
+          "Would you find those things at a beach, on a hill or at a school?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Benny hung up his backpack and sat at his desk. The teacher said, good morning, class! Where is Benny?",
+        "options": [{"picture": "farm"}, {"picture": "school"}, {"picture": "beach"}],
+        "answer": 1,
+        "hints": [
+          "Listen again. What things did you hear in that part?",
+          "Would you find those things at a beach, on a hill or at a school?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The cows mooed, the pigs rolled in the mud, and the tractor rumbled by the barn. Where does this happen?",
+        "options": [{"picture": "farm"}, {"picture": "lake"}, {"picture": "school"}],
+        "answer": 0,
+        "hints": [
+          "Listen again. What things did you hear in that part?",
+          "Would you find those things at a beach, on a hill or at a school?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Think about Poppy and the Snowy Hill. Who is a character in the snowy story?",
+        "options": [{"picture": "bear"}, {"picture": "lion"}, {"picture": "pig"}],
+        "answer": 0,
+        "hints": ["Who played in the snow?", "Was that animal in Poppy's snowy story?"]
+      },
+      {
+        "type": "choose",
+        "say": "Who else is a character in the snowy story?",
+        "options": [{"picture": "cow"}, {"picture": "fish"}, {"picture": "owl"}],
+        "answer": 2,
+        "hints": ["Who played in the snow?", "Was that animal in Poppy's snowy story?"]
+      },
+      {
+        "type": "choose",
+        "say": "Where were Poppy and her friends at the end of the story?",
+        "options": [
+          {"picture": "beach", "text": "at the beach"},
+          {"picture": "house", "text": "in Poppy's cozy house"},
+          {"picture": "school", "text": "at school"}
+        ],
+        "answer": 1,
+        "hints": ["Who played in the snow?", "Was that animal in Poppy's snowy story?"]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Shoebox Setting: Together make a setting for a story: a snowy hill from a pillow and white towel, or a beach from a yellow blanket. Your child picks toy characters and tells a tiny story that happens there. Ask: 'Who are your characters? What is your setting?'"
+      }
+    ]
+  }
+}

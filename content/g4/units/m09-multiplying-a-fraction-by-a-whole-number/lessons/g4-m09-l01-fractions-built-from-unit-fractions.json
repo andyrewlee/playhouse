@@ -1,0 +1,155 @@
+{
+  "id": "g4-m09-l01",
+  "order": 1,
+  "title": "Fractions built from unit fractions",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NF.B.4.a", "MP7"],
+  "objective": "Your child sees every fraction a/b as a copies of the unit fraction 1/b. With paper pieces they build 5/4 from five 1/4 pieces and write it two ways: 5/4 = 1/4 + 1/4 + 1/4 + 1/4 + 1/4 and 5/4 = 5 × 1/4. This is the idea that makes multiplying a fraction by a whole number make sense later in the unit.",
+  "objectiveChild": "I can show that 5/4 is 5 copies of 1/4 and write it as 5 × 1/4.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "7 quarters or other matching coins",
+    "Paper strips of the same length",
+    "A ruler",
+    "Scissors",
+    "Index cards",
+    "Dried beans",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "unit fraction", "meaning": "A fraction with 1 on top, such as 1/4. It is one equal piece of a whole."},
+    {"word": "numerator", "meaning": "The top number of a fraction. It tells how many unit fractions you have."},
+    {"word": "denominator", "meaning": "The bottom number of a fraction. It tells how many equal pieces make one whole, so it names the size of each piece."},
+    {"word": "multiple", "meaning": "What you get when you take a number some whole number of times. 5/4 is a multiple of 1/4, because it is 5 × 1/4."}
+  ],
+  "prerequisites": ["g4-m07-l01"],
+  "checks": [
+    {
+      "id": "g4-m09-l01-c1",
+      "prompt": "Write 5/6 on paper. Say: 'Write 5/6 as an addition of unit fractions. Then write it as a whole number times a unit fraction.'",
+      "lookFor": "5/6 = 1/6 + 1/6 + 1/6 + 1/6 + 1/6 and 5/6 = 5 × 1/6.",
+      "ifNotYet": "Lay out five 1/6 pieces from a paper strip and count them aloud: '1 sixth, 2 sixths...'. Write one addition and one multiplication for each count. Ask again on a new day with 3/8.",
+      "standards": ["4.NF.B.4.a"],
+      "milestone": "All checks right on one day, each written both ways."
+    },
+    {
+      "id": "g4-m09-l01-c2",
+      "prompt": "Give your child two paper strips, each cut into 4 equal pieces. Say: 'Use the pieces to show 7/4. Is it more or less than 1 whole? Write it as a multiplication.'",
+      "lookFor": "7 pieces, each 1/4: one whole strip and 3 more pieces, so more than 1 whole, and 7/4 = 7 × 1/4.",
+      "ifNotYet": "Build 4/4 first and lay it on a whole strip: 'How many fourths make 1 whole?' Then add one piece at a time up to 7, saying each fraction. Ask again on a new day.",
+      "standards": ["4.NF.B.4.a"],
+      "milestone": "All checks right on one day, each written both ways."
+    },
+    {
+      "id": "g4-m09-l01-c3",
+      "prompt": "Say: 'Teddy says 3/5 = 3 × 1/3. Is Teddy right? Fix it if you need to.'",
+      "lookFor": "No. 3/5 is 3 pieces that are each one fifth, so 3/5 = 3 × 1/5. The denominator names the unit fraction.",
+      "ifNotYet": "Ask 'What size is each piece in 3/5? How many of them are there?' Write 'size' under the denominator and 'how many' over the numerator. Ask again with 4/6.",
+      "standards": ["4.NF.B.4.a"],
+      "milestone": "All checks right on one day, each written both ways."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m09-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Fractions built from unit fractions",
+        "instructions_parent": "Read the stories aloud if that helps. Your child writes each answer in the box or on the line, and can use the paper fraction pieces or the quarters from Day 1 for any problem.",
+        "items": [
+          {"type": "equation", "expression": "5/6 = ___ × 1/6"},
+          {"type": "equation", "expression": "3/10 = 3 × ___"},
+          {"type": "problem", "text": "A pizza is cut into 6 equal slices, and Amara eats 4 of them. Write the fraction Amara ate, 4/6, as an addition of unit fractions.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Kenji pays with 7 dimes, and each dime is 1/10 of a dollar. Write 1/10 + 1/10 + 1/10 + 1/10 + 1/10 + 1/10 + 1/10 as a fraction and as a multiplication.", "answer": "lines", "lines": 1},
+          {"type": "equation", "expression": "7 × 1/12 = ___"},
+          {"type": "equation", "expression": "6/5 = ___ × ___"},
+          {"type": "problem", "text": "A baker uses a 1/3 cup scoop of flour 9 times. 9 × 1/3 = ? How many whole cups is that?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which unit fraction is 11/8 built from, and how many of them?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A chocolate bar has 6 equal squares. Dev eats 7 squares from two bars. Is 7/6 of a bar more or less than 1 bar? How do you know?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Farah says 4/10 = 10 × 1/4. Fix Farah's equation.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "5/4 is 5 pieces, and each piece is 1/4. So 5/4 = 1/4 + 1/4 + 1/4 + 1/4 + 1/4, and 5/4 = 5 × 1/4.", "show": [{"text": "1/4 + 1/4 + 1/4 + 1/4 + 1/4"}, {"text": "5/4 = 5 × 1/4"}]},
+      {
+        "type": "choose",
+        "say": "Which unit fraction is 3/8 built from?",
+        "options": [{"text": "1/3"}, {"text": "1/2"}, {"text": "1/8"}],
+        "answer": 2,
+        "hints": [
+          "A unit fraction has 1 on top. What size are the pieces in 3/8?",
+          "The denominator names the size of each piece. Eighths means each piece is one eighth."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which equation is true?",
+        "options": [{"text": "7/10 = 10 × 1/7"}, {"text": "7/10 = 7 × 1/10"}, {"text": "7/10 = 7 × 1/7"}],
+        "answer": 1,
+        "hints": [
+          "What size are the pieces in 7/10? How many pieces are there?",
+          "7/10 is some number of tenths. Find the equation that counts tenths."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "4 × 1/6 = ?",
+        "options": [{"text": "4/6"}, {"text": "4/24"}, {"text": "1/24"}],
+        "answer": 0,
+        "hints": [
+          "4 × 1/6 means 4 pieces that are each one sixth. Does the size of the pieces change?",
+          "Count the sixths: 1 sixth, 2 sixths, 3 sixths... How many sixths after 4 pieces?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "1/3 + 1/3 + 1/3 + 1/3 + 1/3. Which is the same amount?",
+        "options": [{"text": "5 × 1/3"}, {"text": "3 × 1/5"}, {"text": "1/15"}],
+        "answer": 0,
+        "hints": [
+          "How many times is 1/3 added?",
+          "Adding the same piece again and again is multiplying. Which one takes 1/3 that many times?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "9/4 = ? × 1/4",
+        "options": [{"text": "4"}, {"text": "13"}, {"text": "9"}],
+        "answer": 2,
+        "hints": [
+          "Each piece is one fourth. How many fourths are in 9/4?",
+          "The numerator counts the pieces. Read the top number of 9/4."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is true about 5/4?",
+        "options": [{"text": "It is less than 1"}, {"text": "It is more than 1"}, {"text": "It equals 1"}],
+        "answer": 1,
+        "hints": [
+          "How many fourths make 1 whole?",
+          "4 fourths make 1 whole. Does 5/4 have more fourths than that, or fewer?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these in order from least to greatest. Count the unit fractions in each.",
+        "items": [{"text": "2 × 1/5"}, {"text": "4/5"}, {"text": "6 × 1/5"}, {"text": "8/5"}],
+        "hints": [
+          "Write each one as a number of fifths.",
+          "2 × 1/5 is 2 fifths and 6 × 1/5 is 6 fifths. Order them by how many fifths."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You built fractions from unit fractions and wrote them as multiplication.",
+        "offscreen": "Pick a fraction such as 7/8. Write it as an addition of unit fractions and as a multiplication, then show a grown-up."
+      }
+    ]
+  }
+}

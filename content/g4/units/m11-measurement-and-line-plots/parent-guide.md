@@ -1,0 +1,72 @@
+# Learn it yourself first
+
+Somewhere in your kitchen is a recipe in grams, a scale in ounces and a child asking how long until dinner. You change units all the time. What trips people up is the moment of deciding: do I multiply or divide? There's one question that settles it, and you'll have it in a minute.
+
+## The big idea in plain words
+
+Picture filling a bathtub. You could use buckets or teacups. With teacups, you'd need far more of them. The water is the same. **The smaller the unit, the bigger the number.**
+
+So when you change a big unit into a small one, multiply. One meter is 100 centimeters, so 6 meters is 6 × 100 = 600 centimeters. All year, your child goes in this direction only, from larger to smaller.
+
+What do you multiply by? That's the part to remember, and it depends on the units:
+
+- 1 kilometer = 1,000 meters, and 1 meter = 100 centimeters
+- 1 kilogram = 1,000 grams, and 1 liter = 1,000 milliliters
+- 1 pound = 16 ounces
+- 1 hour = 60 minutes, and 1 minute = 60 seconds
+
+*Kilo* means a thousand, which helps. Time is the odd one. It doesn't run on tens, so 1 hour 30 minutes isn't 1.30 hours. It's 60 + 30 = 90 minutes.
+
+Before calculating in a word problem, get everything into the same unit. You can't take 1,200 meters from 2 kilometers until the 2 kilometers has become 2,000 meters.
+
+The unit also turns two old ideas into **formulas**. For a rectangle, the area is length × width, because that counts the rows of squares inside. The perimeter is 2 × length + 2 × width, because there are two of each side. Knowing the formula lets you work backward. If the area is 54 and one side is 9, the other must be 6.
+
+At the end, your child measures to the nearest **eighth of an inch** and puts the results on a line plot, a number line with an X for each thing measured. Then they add and subtract the fractions they find there.
+
+## See it worked
+
+**"A jug holds 2 liters. Six cups of 250 milliliters are poured out. How much is left?"**
+
+Think out loud: "Liters and milliliters, so they don't match. The smaller unit is milliliters. 2 liters is 2 × 1,000 = 2,000 milliliters."
+
+"Poured out: 6 × 250. Four 250s make 1,000, and two more make 500. That's 1,500. Then 2,000 - 1,500 = 500 milliliters left. That's half a liter, a couple of cups. It sounds right."
+
+**"A garden has a perimeter of 30 meters. It is 9 meters long. How wide is it?"**
+
+"Around the outside there are two lengths and two widths. The two lengths take 18. 30 - 18 = 12, and that's for *both* widths. So each is 6 meters."
+
+"Check: 9 + 6 + 9 + 6 = 30. Yes."
+
+**How many minutes is 3/4 of an hour?**
+
+"A quarter of what? Of 60 minutes. 60 ÷ 4 = 15. Three of those make 45 minutes."
+
+## Words you'll hear
+
+- **convert**: change from one unit to another
+- **metric units**: meters, grams, liters and their relatives
+- **mass**: how much matter something has, in grams or kilograms
+- **two-column table**: a list pairing the big unit with the small one, such as 1 and 60, 2 and 120
+- **formula**: a rule written with words or letters, such as A = l × w
+- **perimeter**: the distance around the outside
+- **area**: the space inside, in square units
+- **line plot**: Xs above a number line, showing measurements
+- **interval**: the time between two moments
+
+## What children get wrong, and why
+
+- **"6 meters is 6 hundredths of a centimeter."** A smaller unit sounds as if it should give a smaller number. Bring back the teacups: do you need more of them, or fewer?
+- **Multiplying everything by 100.** It works for meters and for cents, so it feels like *the* converting number. Ask first, "How many of these fit in one of those?" and point at a clock or a bottle.
+- **"A quarter of an hour is 25 minutes."** A quarter means 25 with money. Fold a paper clock into four and count the minutes in one part.
+
+## Try it yourself
+
+1. How many ounces are in 3 pounds?
+2. How many minutes are in 2 hours 15 minutes?
+3. A rug is 8 feet by 5 feet. What are its area and its perimeter?
+
+**Answers:** 1. 48 ounces. 2. 135 minutes: 120 and 15. 3. The area is 40 square feet, and the perimeter is 26 feet.
+
+## Where this fits
+
+This unit gathers the year's multiplying, fractions and decimals and sends them out to do some work. Grade 5 converts in both directions. If the arithmetic gets in the way, choose smaller numbers and keep the thinking. And let your child weigh, pour and time real things, because units only make sense after you've held them.

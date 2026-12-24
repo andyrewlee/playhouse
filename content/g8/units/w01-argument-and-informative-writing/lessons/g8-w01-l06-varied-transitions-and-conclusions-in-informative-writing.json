@@ -1,0 +1,193 @@
+{
+  "id": "g8-w01-l06",
+  "order": 6,
+  "title": "Varied transitions and conclusions in informative writing",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.8.2.c", "W.8.2.f"],
+  "objective": "Your child uses fitting and varied transitions (words, phrases and clauses for sequence, cause and effect, comparison and contrast, example, addition and restatement) to make the relationships among ideas clear, within sections and between them. Your child writes a concluding section that follows from the information and supports it, pulling every section together and showing why the topic matters, with no new facts and no opinion.",
+  "objectiveChild": "I can link the ideas in my informative writing with transitions that fit and don't repeat, build bridges between sections, and end with a conclusion that follows from the information.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A phone or tablet with a touchscreen",
+    "A glove",
+    "A pencil with an eraser",
+    "A baby carrot",
+    "A metal spoon",
+    "A plastic pen cap",
+    "A damp paper towel",
+    "The model piece How a Touchscreen Feels Your Finger in this lesson, printed in large type",
+    "Index cards",
+    "A marker",
+    "Sticky notes",
+    "A nonfiction book with headings",
+    "A timer",
+    "Lined paper",
+    "A pencil",
+    "Your child's informative piece from lessons 4 and 5"
+  ],
+  "vocabulary": [
+    {"word": "transition", "meaning": "A word, phrase or clause that shows how two ideas connect, such as once, as a result, whereas or in other words."},
+    {"word": "varied transitions", "meaning": "Transitions of different kinds and forms, each fitting its job, so a reader sees the real connection and doesn't hear the same word over and over."},
+    {"word": "cohesion", "meaning": "The way a piece of writing holds together, so a reader moves smoothly from one idea and one section to the next."},
+    {"word": "bridge sentence", "meaning": "A sentence at the start of a section that links it to the section before, answering 'Why are we talking about this now?'"},
+    {"word": "restatement", "meaning": "Saying an idea again in different, often simpler, words, signaled by in other words, that is or put simply."},
+    {"word": "concluding section", "meaning": "The ending of an informative piece. It pulls every section together and says why the topic matters, with no new facts and no opinion."}
+  ],
+  "prerequisites": ["g8-w01-l05", "g8-w01-l03"],
+  "checks": [
+    {
+      "id": "g8-w01-l06-c1",
+      "prompt": "Write this on paper: 'A seed is planted in soil. Then it soaks up water. Then the seed coat splits. Then a root grows down. Then a shoot grows up. Then the shoot reaches the light. Then leaves open. Then the leaves make food from sunlight.' Say: 'Rewrite this so the ideas hold together, with at least five transitions of at least three kinds, including one clause, and no transition used twice.'",
+      "lookFor": "At least five fitting transitions of three or more kinds, none repeated, with at least one clause, such as 'Once a seed is planted in soil, it soaks up water until the seed coat splits. First, a root grows down; then a shoot grows up toward the surface. As soon as the shoot reaches the light, its leaves open, which means the plant can now make its own food from sunlight.' Your child can name each transition's job.",
+      "ifNotYet": "Mark a star between each pair of sentences and write the job above it: next step, result or something else. Then pick a different card from the right pile for each star, setting each card aside once used.",
+      "standards": ["W.8.2.c"],
+      "milestone": "Uses fitting, varied transitions of several kinds and forms."
+    },
+    {
+      "id": "g8-w01-l06-c2",
+      "prompt": "Say: 'A report on blood has these sections: What Blood Is Made Of, How Blood Moves Through the Body, and Why Blood Types Matter for Transfusions. Write a concluding section for it.'",
+      "lookFor": "A concluding section that touches all three sections (what blood is made of, how it moves, why blood types matter) in a few sentences, may say why the topic matters (for example, that understanding blood helps doctors save lives), and adds no new facts and no opinion such as 'Blood is gross but interesting.'",
+      "ifNotYet": "Write the three headings on cards. Your child touches each one and says its main idea in a few words, then writes sentences that hold all three, and a last sentence that answers 'Why should a reader care?'",
+      "standards": ["W.8.2.f"],
+      "milestone": "Writes an informative conclusion that touches every section and adds nothing new."
+    },
+    {
+      "id": "g8-w01-l06-c3",
+      "prompt": "Say: 'Read me your informative piece. Point to three different kinds of transitions inside sections and one bridge between sections. Then read me your conclusion and show me where each idea first appeared.'",
+      "lookFor": "Varied transitions that fit their jobs, with no word repeated in a row, at least one bridge sentence linking two sections, and a concluding section that touches every section, says why the topic matters, and adds no new facts and no opinion.",
+      "ifNotYet": "Lay the transition piles beside each section, sorted by job. For the bridge, ask 'Why are we talking about this now?' For the conclusion, touch each heading and say its main idea before writing.",
+      "standards": ["W.8.2.c", "W.8.2.f"],
+      "milestone": "Links and concludes an informative piece with varied transitions and nothing new, without help."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-w01-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Varied transitions and conclusions in informative writing",
+        "instructions_parent": "Your child works through the page and writes each answer on the lines. Read any item aloud if it helps. Item 9 is done aloud with your child's own informative piece; tick Done when it is checked.",
+        "items": [
+          {"type": "problem", "text": "Name the job of each transition:\n(a) in other words ________________\n(b) whereas ________________\n(c) once ________________\n(d) which is why ________________\n(e) for instance ________________", "answer": "none"},
+          {"type": "problem", "text": "Fill the blank in Noor's pond report with a contrast transition: \"Frogs have smooth, moist skin. ___, toads usually have dry, bumpy skin.\"", "answer": "none"},
+          {"type": "problem", "text": "Join with a clause that shows cause and effect: \"Sound needs something to travel through. Sound cannot travel through the vacuum of space.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Rewrite with at least three different transitions: \"Water evaporates from the ocean. Then the vapor rises and cools. Then it condenses into clouds. Then the drops grow heavy. Then they fall as rain.\"", "answer": "lines", "lines": 4},
+          {"type": "choice", "text": "Which transition fits? \"Bats find insects in the dark by echolocation. ___, they make high-pitched sounds and listen for the echoes that bounce back.\"", "choices": ["(a) In contrast", "(b) In other words", "(c) As a result"]},
+          {"type": "problem", "text": "Write a bridge sentence for Keoni's report, between a section called How Bees Make Honey and a section called Why Bees Are Disappearing.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What is wrong with Ilse's conclusion to a report on the water cycle? \"The water cycle is really cool. Also, about 97 percent of Earth's water is salt water.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a concluding section for Thandiwe's report, which has these sections: What Earthquakes Are, How Scientists Measure Them, How Buildings Are Designed to Survive Them.", "answer": "lines", "lines": 5},
+          {"type": "oral", "text": "Read your own informative piece aloud. Check that no transition repeats in a row, that each one matches its job, that every section has a bridge into it, and that the conclusion touches every section with nothing new."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read How a Touchscreen Feels Your Finger together before this game. Your child picks transitions for a contrast and a restatement, sorts transitions by job, orders the steps of touch detection, picks a bridge sentence and chooses the conclusion that follows from Ravi's report.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Varied transitions show the real connection between ideas: the next step, a cause, a contrast, an example or the same idea in simpler words.",
+        "show": {"text": "Once ...   As a result ...   Whereas ...   For instance ...   In other words ..."}
+      },
+      {
+        "type": "choose",
+        "say": "Which transition fits? 'A resistive screen responds to pressure from anything. A capacitive screen, ___, responds to a change in charge, not to pressure.'",
+        "options": [
+          {"text": "for instance"},
+          {"text": "in contrast"},
+          {"text": "as a result"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Is the second sentence an example of the first, a result of it, or different from it?",
+          "Which transition shows that two screens work in opposite ways?"
+        ],
+        "praise": "Yes! The two screens work differently, so a contrast transition fits."
+      },
+      {
+        "type": "choose",
+        "say": "Which transition fits? 'The screen is covered with a grid of tiny charged points. ___, it is like a sheet of graph paper made of sensors.'",
+        "options": [
+          {"text": "In other words"},
+          {"text": "However"},
+          {"text": "Finally"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Does the second sentence disagree, finish a process, or say the same idea more simply?",
+          "Which transition signals a restatement?"
+        ],
+        "praise": "Right. The second sentence restates the idea with a picture a reader can imagine."
+      },
+      {
+        "type": "sort",
+        "say": "What job does each transition do?",
+        "bins": [{"text": "Sequence"}, {"text": "Cause and effect"}, {"text": "Contrast"}],
+        "items": [
+          {"text": "Within a fraction of a second", "bin": 0},
+          {"text": "Once a finger comes close", "bin": 0},
+          {"text": "Which is why", "bin": 1},
+          {"text": "Because the human body conducts electricity", "bin": 1},
+          {"text": "Whereas", "bin": 2},
+          {"text": "Unlike", "bin": 2}
+        ],
+        "hints": [
+          "Ask of each one: does it show when, show why, or show a difference?",
+          "Time words belong to sequence. Because and which is why show causes and results. Whereas and unlike show differences."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps of detecting a touch in order, as Ravi explains them.",
+        "items": [
+          {"text": "The controller measures the charge at every crossing point."},
+          {"text": "A fingertip comes close and changes the charge nearby."},
+          {"text": "The controller compares new and old measurements."},
+          {"text": "It calculates the location from the row and column."},
+          {"text": "It sends the location to the processor, which decides what the touch means."}
+        ],
+        "hints": [
+          "The controller has to be measuring before a finger arrives. What does a finger change?",
+          "After the change, the controller compares, then calculates, then passes the location on."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is the best bridge into the section When Touchscreens Get Confused?",
+        "options": [
+          {"text": "Touchscreens are everywhere now."},
+          {"text": "Next, here is another section."},
+          {"text": "The same features that make capacitive screens sensitive can also fool them."}
+        ],
+        "answer": 2,
+        "hints": [
+          "A bridge points back to what the reader just learned and forward to the new section. Which choices do neither?",
+          "Which sentence connects how capacitive screens work to the problems they have?"
+        ],
+        "praise": "Yes. It links what the reader knows to what comes next."
+      },
+      {
+        "type": "choose",
+        "say": "Which ending follows from Ravi's report and supports it?",
+        "options": [
+          {"text": "Touchscreens are the best invention ever, and everyone should have one."},
+          {"text": "A capacitive screen measures changes in charge across a transparent grid, which lets it sense light touches and many fingers but also explains why gloves and raindrops confuse it."},
+          {"text": "Some new screens can even sense how hard you press, using special sensors."}
+        ],
+        "answer": 1,
+        "hints": [
+          "An informative conclusion has no opinion and no new facts. Which endings break those rules?",
+          "Which ending touches the grid, how a touch is sensed, the comparison and the confusion?"
+        ],
+        "praise": "Right. It pulls the sections together with nothing new and no opinion."
+      },
+      {
+        "type": "done",
+        "say": "You chose varied transitions, built a bridge between sections and picked a conclusion that follows from the information!",
+        "offscreen": "Explain to a grown-up how something at home works, like a toaster or a faucet, using at least four different transitions and no then twice in a row."
+      }
+    ]
+  }
+}

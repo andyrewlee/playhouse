@@ -1,0 +1,233 @@
+{
+  "id": "k3-r06-l04",
+  "order": 4,
+  "title": "Spelling by sounds",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 22,
+  "standards": ["L.K.2.c", "L.K.2.d"],
+  "objective": "Your child spells words for their story by stretching them slowly, listening for each sound in order, and writing a letter for each consonant and short-vowel sound they hear (L.K.2c). CVC words such as 'hot', 'fun' and 'bed' are spelled with all three sounds; longer words get a phonetically sensible spelling ('sled' as 'sld' or 'sled', 'outside' as 'awtsid'). They do this on their own while writing, without asking you to spell each word.",
+  "objectiveChild": "I can spell words by listening for each sound and writing a letter for it.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "A short grocery list on the fridge with a blank line",
+    "Sound boxes mat (3- and 4-box) and 4 counters",
+    "Letter tiles",
+    "Alphabet and sound chart",
+    "Your child's story folder (sketches and the First sentence they wrote)",
+    "A pencil, crayons and a few index cards",
+    "12 pennies for each player",
+    "A basket of small things with short names (cup, pen, hat, sock, lid, toy bus, block)",
+    "Paper, an envelope and a stamp for a real note",
+    "A spoon to use as a pretend microphone",
+    "Optional: Rocket Writes a Story by Tad Hills or Ralph Tells a Story by Abby Hanlon (library)"
+  ],
+  "manipulatives": ["k3-pr-sound-boxes", "k3-pr-letter-tiles", "k3-pr-alphabet-chart"],
+  "vocabulary": [
+    {"word": "sound", "meaning": "The noise a letter makes, like /m/ for m."},
+    {"word": "stretch", "meaning": "Say a word slowly, like a snail, so you hear every sound."},
+    {"word": "spell", "meaning": "Write the letters that make a word."},
+    {
+      "word": "book spelling",
+      "meaning": "The way a word is spelled in books. We learn it little by little."
+    }
+  ],
+  "checks": [
+    {
+      "id": "k3-r06-l04-c1",
+      "prompt": "'Write pig.'",
+      "lookFor": "p-i-g (all three sounds in order).",
+      "ifNotYet": "Do 3 sound-box words a day for a week, using counters and then tiles, before writing. The F07 and F08 lessons give extra spelling practice alongside this.",
+      "standards": ["L.K.2.c", "L.K.2.d"],
+      "milestone": "3 of 4 correct, with all three sounds in at least 2 of the CVC words."
+    },
+    {
+      "id": "k3-r06-l04-c2",
+      "prompt": "'Write sun.'",
+      "lookFor": "s-u-n.",
+      "ifNotYet": "Do 3 sound-box words a day for a week, using counters and then tiles, before writing. The F07 and F08 lessons give extra spelling practice alongside this.",
+      "standards": ["L.K.2.c", "L.K.2.d"],
+      "milestone": "3 of 4 correct, with all three sounds in at least 2 of the CVC words."
+    },
+    {
+      "id": "k3-r06-l04-c3",
+      "prompt": "'Write bed.'",
+      "lookFor": "b-e-d (b-a-d or b-i-d shows the strategy with a vowel mix-up; count it as partly correct).",
+      "ifNotYet": "Do 3 sound-box words a day for a week, using counters and then tiles, before writing. The F07 and F08 lessons give extra spelling practice alongside this.",
+      "standards": ["L.K.2.c", "L.K.2.d"],
+      "milestone": "3 of 4 correct, with all three sounds in at least 2 of the CVC words."
+    },
+    {
+      "id": "k3-r06-l04-c4",
+      "prompt": "Choose a longer word from your child's story. 'Write it by sounds.'",
+      "lookFor": "At least the first and last sounds, with other sounds a bonus.",
+      "ifNotYet": "Do 3 sound-box words a day for a week, using counters and then tiles, before writing. The F07 and F08 lessons give extra spelling practice alongside this.",
+      "standards": ["L.K.2.c", "L.K.2.d"],
+      "milestone": "3 of 4 correct, with all three sounds in at least 2 of the CVC words."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r06-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Spell It by Sounds",
+        "instructions_parent": "For each sound-box picture, say the word together slowly, then your child writes one letter in each box. Don't correct their letters; praise each sound they get. In the last box they draw something from their story and spell its name by sounds.",
+        "items": [
+          {"type": "word-boxes", "picture": "hen", "boxes": 3},
+          {"type": "word-boxes", "picture": "sun", "boxes": 3},
+          {"type": "word-boxes", "picture": "dog", "boxes": 3},
+          {"type": "word-boxes", "picture": "bed", "boxes": 3},
+          {
+            "type": "draw-box",
+            "prompt": "Draw something from your story. Say its name slowly and write a letter for every sound.",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-sound-boxes", "k3-pr-letter-tiles", "k3-pr-alphabet-chart"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "build-word",
+        "say": "Say the word slowly. Build it with one letter for each sound. Make the word hen.",
+        "word": "hen",
+        "letters": ["h", "e", "n", "a", "t"],
+        "hints": [
+          "Say the word slowly, like a snail. What is the first sound?",
+          "What sound do you hear in the middle?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word sun.",
+        "word": "sun",
+        "letters": ["s", "u", "n", "i", "p"],
+        "hints": [
+          "Say the word slowly, like a snail. What is the first sound?",
+          "What sound do you hear in the middle?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word pig.",
+        "word": "pig",
+        "letters": ["p", "i", "g", "o", "d"],
+        "hints": [
+          "Say the word slowly, like a snail. What is the first sound?",
+          "What sound do you hear in the middle?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word fox.",
+        "word": "fox",
+        "letters": ["f", "o", "x", "e", "b"],
+        "hints": [
+          "Say the word slowly, like a snail. What is the first sound?",
+          "What sound do you hear in the middle?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word bed.",
+        "word": "bed",
+        "letters": ["b", "e", "d", "u", "m"],
+        "hints": [
+          "Say the word slowly, like a snail. What is the first sound?",
+          "What sound do you hear in the middle?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen for the last sound. Tap the picture that ends with it. Which one ends with /t/? Which ends with /t/?",
+        "options": [{"picture": "hat"}, {"picture": "bus"}, {"picture": "pig"}],
+        "answer": 0,
+        "phoneme": "t",
+        "hints": [
+          "Say the word slowly. What is the very last sound?",
+          "Does it end like the sound you heard?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one ends with /g/? Which ends with /g/?",
+        "options": [{"picture": "cup"}, {"picture": "bug"}, {"picture": "sun"}],
+        "answer": 1,
+        "phoneme": "g",
+        "hints": [
+          "Say the word slowly. What is the very last sound?",
+          "Does it end like the sound you heard?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one ends with /n/? Which ends with /n/?",
+        "options": [{"picture": "hen"}, {"picture": "dog"}, {"picture": "cat"}],
+        "answer": 0,
+        "phoneme": "n",
+        "hints": [
+          "Say the word slowly. What is the very last sound?",
+          "Does it end like the sound you heard?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one ends with /p/? Which ends with /p/?",
+        "options": [{"picture": "bed"}, {"picture": "fox"}, {"picture": "cup"}],
+        "answer": 2,
+        "phoneme": "p",
+        "hints": [
+          "Say the word slowly. What is the very last sound?",
+          "Does it end like the sound you heard?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen for the middle sound. Tap the picture with it. Which one has /e/ in the middle? Which has /e/ in the middle?",
+        "options": [{"picture": "bed"}, {"picture": "pig"}, {"picture": "sun"}],
+        "answer": 0,
+        "phoneme": "e",
+        "hints": [
+          "Say the word slowly. What sound is in the middle?",
+          "Does the middle sound match?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one has /u/ in the middle? Which has /u/ in the middle?",
+        "options": [{"picture": "cat"}, {"picture": "tub"}, {"picture": "hen"}],
+        "answer": 1,
+        "phoneme": "u",
+        "hints": [
+          "Say the word slowly. What sound is in the middle?",
+          "Does the middle sound match?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one has /o/ in the middle? Which has /o/ in the middle?",
+        "options": [{"picture": "fox"}, {"picture": "pin"}, {"picture": "bug"}],
+        "answer": 0,
+        "phoneme": "o",
+        "hints": [
+          "Say the word slowly. What sound is in the middle?",
+          "Does the middle sound match?"
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Talk like a snail! Say each word very slowly. Say 'fun' slowly like a snail. How many sounds?"
+      },
+      {"type": "say-aloud", "say": "Say 'jump' slowly like a snail. How many sounds?"},
+      {"type": "say-aloud", "say": "Say a word from your story slowly like a snail."},
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Snail talk, rabbit talk: You say a word in 'snail talk' (/m/ /o/ /p/) and your child says it in 'rabbit talk' (mop!). Then switch: you say the word fast and they stretch it into sounds, holding up a finger for each."
+      }
+    ]
+  }
+}

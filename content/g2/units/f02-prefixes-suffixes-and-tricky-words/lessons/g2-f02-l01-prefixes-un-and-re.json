@@ -1,0 +1,141 @@
+{
+  "id": "g2-f02-l01",
+  "order": 1,
+  "title": "Prefixes un- and re-",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.2.3.d"],
+  "objective": "Your child decodes words that start with the common prefixes un- and re- (unlock, unpack, unhappy, redo, refill, retell). Your child covers the prefix, reads the base word, then adds the prefix back and reads the whole word. Your child also checks that what is left is a real word, so uncle and ready are not read as prefix words.",
+  "objectiveChild": "I can read long words that start with un- and re- by finding the base word.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "12 base word cards (index cards cut in half): lock, pack, tie, safe, kind, zip, do, fill, tell, read, paint, play",
+    "2 prefix cards in a different color: un- and re-",
+    "4 trap word cards: uncle, under, ready, real",
+    "A backpack or zipper bag with a small snack zipped inside",
+    "A shoe with laces",
+    "A cup and a jug of water",
+    "3 crayons",
+    "A sticky note to cover the prefix",
+    "Paper and a pencil",
+    "A timer"
+  ],
+  "vocabulary": [
+    {"word": "prefix", "meaning": "A word part added to the front of a base word that changes what it means, like un- in unlock."},
+    {"word": "base word", "meaning": "The word in the middle that you already know. Lock is the base word in unlock."},
+    {"word": "un-", "meaning": "A prefix that means not, or the opposite. Unsafe means not safe."},
+    {"word": "re-", "meaning": "A prefix that means again. Reread means read again."}
+  ],
+  "prerequisites": ["g2-f01-l06"],
+  "checks": [
+    {
+      "id": "g2-f02-l01-c1",
+      "prompt": "Write in a column: unlock, refill, unsafe, retell, unpack, replay. 'Read these words to me.'",
+      "lookFor": "Reads 6 of 6, saying the prefix and base word as one smooth word, not as two separate words.",
+      "ifNotYet": "Cover the prefix with a sticky note. Your child reads the base word, then you peel the note off and they add un or re. Practice four words a day with the prefix cards for about a week.",
+      "standards": ["RF.2.3.d"],
+      "milestone": "Secure: 6 of 6, or 5 of 6 with a quick self-correction."
+    },
+    {
+      "id": "g2-f02-l01-c2",
+      "prompt": "Write: 'I will unzip my bag and reread my book.' 'Read this sentence to me. Which words have a prefix? What is the base word in each?'",
+      "lookFor": "Reads the sentence, names unzip and reread, and gives zip and read as the base words.",
+      "ifNotYet": "Read one short sentence a day with a prefix word in it. Your child frames the base word with two fingers before reading the whole word.",
+      "standards": ["RF.2.3.d"],
+      "milestone": "Secure: reads the sentence and names both base words without a hint."
+    },
+    {
+      "id": "g2-f02-l01-c3",
+      "prompt": "Write: uncle, unkind, real, repaint. 'Which of these have a prefix? How do you know?'",
+      "lookFor": "Unkind and repaint have a prefix. Your child explains that kind and paint are real words, but cle and al are not, so uncle and real have no prefix.",
+      "ifNotYet": "Play Real word or not: cover the first two letters of a word card and ask, 'Is what's left a word?' Do five cards a day, mixing prefix words with words like under, uncle, real and ready.",
+      "standards": ["RF.2.3.d"],
+      "milestone": "Secure: picks both prefix words and gives the reason."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-f02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Prefixes un- and re-",
+        "instructions_parent": "Your child reads each word aloud, underlines the base word and circles the prefix if there is one. For 5 to 8, read the start of the line aloud; your child reads only the word in bold. Watch for a word with no prefix. For 9 and 10 they read the sentence aloud and point to the words with prefixes.",
+        "items": [
+          {"type": "problem", "text": "unlock", "big": true, "answer": "none"},
+          {"type": "problem", "text": "redo", "big": true, "answer": "none"},
+          {"type": "problem", "text": "unsafe", "big": true, "answer": "none"},
+          {"type": "problem", "text": "refill", "big": true, "answer": "none"},
+          {"type": "problem", "text": "Mei's knotted shoelace: **untie**", "big": true, "answer": "none"},
+          {"type": "problem", "text": "A word on Kwame's spelling list: **under**", "big": true, "answer": "none"},
+          {"type": "problem", "text": "Mei's library book is so good: **reread**", "big": true, "answer": "none"},
+          {"type": "problem", "text": "Kwame's face when the pool closed: **unhappy**", "big": true, "answer": "none"},
+          {"type": "oral", "text": "Kwame, please retell the story and then unpack the box.", "big": true},
+          {"type": "oral", "text": "The tag game was unsafe by the pond, so Mei had to replay it in the yard.", "big": true}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Lock is the base word. Add the prefix un, and it says unlock. Find the base word first, then add the prefix.", "show": [{"text": "un"}, {"text": "lock"}, {"text": "unlock"}]},
+      {
+        "type": "choose",
+        "say": "Which word has the prefix un?",
+        "options": [{"text": "lock"}, {"text": "unlock"}, {"text": "locked"}],
+        "answer": 1,
+        "hints": ["Look at the front of each word. What letters come before lock?", "The prefix un is two letters at the very start: u and n."]
+      },
+      {
+        "type": "choose",
+        "say": "Which word means to read again?",
+        "options": [{"text": "read"}, {"text": "reading"}, {"text": "reread"}],
+        "answer": 2,
+        "hints": ["The prefix re means again. Which word has re in front of read?", "Cover the first re in each word. Which word still says read after you cover it?"]
+      },
+      {
+        "type": "sort",
+        "say": "Read each word. Does it start with the prefix un or the prefix re?",
+        "bins": [{"text": "un"}, {"text": "re"}],
+        "items": [
+          {"text": "unpack", "bin": 0},
+          {"text": "refill", "bin": 1},
+          {"text": "untie", "bin": 0},
+          {"text": "replay", "bin": 1},
+          {"text": "unsafe", "bin": 0},
+          {"text": "retell", "bin": 1}
+        ],
+        "hints": ["Cover the base word with your finger. What two letters are left at the front?", "Is it u and n, or r and e?"]
+      },
+      {
+        "type": "choose",
+        "say": "Only one of these has a prefix. Cover the first two letters. Which one leaves a real word?",
+        "options": [{"text": "unzip"}, {"text": "uncle"}, {"text": "under"}],
+        "answer": 0,
+        "hints": ["Cover un in each word. Read what is left: cle, zip, der.", "Only one of those is a word you know. Which one?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word says unhappy?",
+        "options": [{"text": "happy"}, {"text": "happily"}, {"text": "unhappy"}],
+        "answer": 2,
+        "hints": ["Unhappy starts with a prefix. Which words start with u?", "Look for un, then the base word happy."]
+      },
+      {
+        "type": "build-word",
+        "say": "Spell refill. Start with the prefix, then the base word fill.",
+        "word": "refill",
+        "letters": ["r", "e", "f", "i", "l", "l", "u", "n"],
+        "hints": ["The prefix re comes first: r, e.", "Now spell fill: f, i, l, l."]
+      },
+      {
+        "type": "choose",
+        "say": "Read each sentence. Which one makes sense?",
+        "options": [{"text": "It is cold, so I will unpack my hat."}, {"text": "We got home, so I will unpack my bag."}, {"text": "It is cold, so I will repaint my hat."}],
+        "answer": 1,
+        "hints": ["Read each sentence out loud. Think about what un and re mean.", "Unpack means take things out. When do you take things out of a bag?"]
+      },
+      {"type": "done", "say": "You can read words with un and re! Now let's play away from the screen.", "offscreen": "Prefix flip: lay down a base word card like lock. Your child puts the un card in front and reads the new word, then tries re. Is relock a word too?"}
+    ]
+  }
+}

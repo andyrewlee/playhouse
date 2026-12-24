@@ -1,0 +1,139 @@
+{
+  "id": "k1-u03-l1",
+  "order": 1,
+  "title": "Clap the Animal Names",
+  "strand": "literacy",
+  "domain": "phonological",
+  "week": 9,
+  "standards": ["RF.K.2.b"],
+  "skills": ["pa-syllable-count"],
+  "foundations": ["P-LIT 1"],
+  "objective": "Claps the syllables in 1- and 2-syllable animal names.",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "3 or 4 toy animals",
+    "syllable picture cards (to print)",
+    "One Clap or Two printable (to print)",
+    "a small drum or a pot and wooden spoon",
+    "big red and green cards",
+    "4 feelings faces",
+    "a stuffed animal for the turtle story"
+  ],
+  "manipulatives": ["syllable-cards"],
+  "vocabulary": ["clap", "beat", "part", "slow"],
+  "review": ["k1-u02-l3", "k1-u01-l2"],
+  "prerequisites": ["k1-u02-l3"],
+  "checks": [
+    {
+      "id": "k1-u03-l1-check",
+      "prompt": "On a later day, during play, hold up 5 mixed 1- and 2-beat animal cards, one at a time. Say each name once; your child claps it.",
+      "lookFor": "your child claps the right number of beats for 4 of the 5 on their own.",
+      "ifNotYet": "Not yet looks like: your child's claps don't match the parts, or they need you to clap along. A week of the Scaffold moves, then try again.",
+      "standards": ["RF.K.2.b"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u03-l1.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "One Clap or Two?",
+        "skill_ids": ["pa-syllable-count"],
+        "instruction_for_parent": "Lay this mat flat. Your child picks an animal card. Say the name slowly together and clap. They put it on the side with the same number of hands.",
+        "layout": "mat",
+        "items": [
+          {"pictures": ["hand"], "label": "1 clap", "task": "one-clap animals here"},
+          {"pictures": ["hand", "hand"], "label": "2 claps", "task": "two-clap animals here"}
+        ]
+      },
+      {
+        "title": "Animal Cards",
+        "skill_ids": ["pa-syllable-count"],
+        "instruction_for_parent": "Cut on the dashed lines. Say each name first, then clap it together.",
+        "layout": "cut-out",
+        "items": [
+          {"pictures": ["fish"], "syllables": 1, "task": "clap: fish"},
+          {"pictures": ["monkey"], "syllables": 2, "task": "clap: mon-key"},
+          {"pictures": ["cow"], "syllables": 1, "task": "clap: cow"},
+          {"pictures": ["turtle"], "syllables": 2, "task": "clap: tur-tle"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. Today we clap animal names. Clap along with every word.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Listen. Fish. One clap!",
+        "praise": "You heard one beat in fish.",
+        "parentCard": "Clap once with your child: fish.",
+        "show": {"picture": "fish"}
+      },
+      {
+        "type": "show",
+        "say": "Listen. Mon-key. Two claps!",
+        "praise": "Mon-key has two parts. You heard both.",
+        "parentCard": "Clap twice with your child: mon-key.",
+        "show": {"picture": "monkey"}
+      },
+      {
+        "type": "choose",
+        "say": "Tap the animal with two claps.",
+        "hints": [
+          "Hmm, let's listen again.",
+          "Cow. Tur-tle. Which one has two claps?",
+          "Tur (clap) tle (clap). Tap the turtle."
+        ],
+        "praise": "You found tur-tle. Two claps!",
+        "parentCard": "Say both names slowly with your child before they tap.",
+        "options": [{"picture": "cow"}, {"picture": "turtle"}],
+        "answer": 1
+      },
+      {
+        "type": "show",
+        "say": "Clap and say tiger with your grown-up.",
+        "hints": [
+          "Let's listen again.",
+          "Say it slowly. Ti... ger.",
+          "Ti (clap) ger (clap). Two claps. Your turn!"
+        ],
+        "praise": "You clapped two times for ti-ger.",
+        "parentCard": "Tap thumbs-up when your child claps two beats, even with your help.",
+        "show": {"picture": "tiger"}
+      },
+      {
+        "type": "choose",
+        "say": "Tap the animal with one clap.",
+        "hints": [
+          "Say them slowly. Ze... bra. Cat. Which one is one clap?",
+          "Clap zebra, then clap cat. Which one is just one clap?",
+          "Cat has one clap. Tap the cat."
+        ],
+        "praise": "Cat: one clap!",
+        "parentCard": "Ask: How many claps for zebra?",
+        "options": [{"picture": "zebra"}, {"picture": "cat"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Tap the animal with two claps.",
+        "hints": [
+          "Say them in a robot voice. Dog. Ti... ger. Which has two parts?",
+          "Clap dog, then clap tiger. Which one has two claps?",
+          "Ti-ger. Two claps! Tap the tiger."
+        ],
+        "praise": "Ti-ger. You heard two claps.",
+        "parentCard": "Ask: How do you know tiger has two?",
+        "options": [{"picture": "dog"}, {"picture": "tiger"}],
+        "answer": 1
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's clap animal names off the screen.",
+        "offscreen": "One clap or two? mat and animal drum"
+      }
+    ]
+  }
+}

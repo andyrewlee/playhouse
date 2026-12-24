@@ -1,0 +1,189 @@
+{
+  "id": "g5-s04-l04",
+  "order": 4,
+  "title": "Stars of the seasons",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["5-ESS1-2"],
+  "objective": "Your child walks around a lamp in a room with a star pattern on each wall, charts which patterns are seen in the evening in each season, and explains that our view changes because the Earth goes around the sun.",
+  "objectiveChild": "I can chart which stars we see in each season and explain why they change.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "A lamp without its shade",
+    "4 sheets of paper with star patterns, and tape",
+    "A strip of paper with 12 boxes",
+    "Crayons and a pencil",
+    "12 slips with the months, and a die",
+    "A globe or world map",
+    "Dried beans and dark paper"
+  ],
+  "vocabulary": [
+    { "word": "constellation", "meaning": "A group of stars that people see as a picture." },
+    { "word": "orbit", "meaning": "The path of one thing around another in space." },
+    { "word": "season", "meaning": "One of the four parts of the year." },
+    { "word": "star cluster", "meaning": "A group of stars that are close together in space." }
+  ],
+  "prerequisites": ["g5-s04-l03"],
+  "checks": [
+    {
+      "id": "g5-s04-l04-c1",
+      "prompt": "Say: 'On July nights we see Scorpius, and in January we see Orion. Use this lamp and yourself to show me why.'",
+      "lookFor": "Stands on one side of the lamp for July and the other for January, turns their back to the lamp for night, and says that the Earth goes around the sun.",
+      "ifNotYet": "Use only two walls. Stop at each and ask 'Where's the lamp? Where's your back?' before asking what they see.",
+      "standards": ["5-ESS1-2"],
+      "milestone": "Charts seasonal stars and explains the pattern with the Earth's orbit."
+    },
+    {
+      "id": "g5-s04-l04-c2",
+      "prompt": "Give your child a strip of 12 months. Say: 'Leo is a spring pattern in the evening sky. Color it in for this year. When will we see it again, and how do you know?'",
+      "lookFor": "Colors March to May, and says next spring, because the Earth comes back to the same place in its orbit every year.",
+      "ifNotYet": "Walk one full year around the lamp and name the month at each wall. Then walk a second year, and ask what's different.",
+      "standards": ["5-ESS1-2"],
+      "milestone": "Charts seasonal stars and explains the pattern with the Earth's orbit."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-s04-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Stars of the seasons",
+        "instructions_parent": "Take down the pictures first. It's fine if your child stands up and walks around an imaginary sun. In question 4, check where Orion is and which half of each Earth is shaded.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "How long does the Earth take to go around the sun once?",
+            "answer": "lines",
+            "lines": 1
+          },
+          {
+            "type": "problem",
+            "text": "Why can't you see Orion in the evening in July?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Do the stars in Orion change their places in the pattern from winter to summer?",
+            "answer": "lines",
+            "lines": 1
+          },
+          {
+            "type": "problem",
+            "text": "Draw the sun, the Earth in December and the Earth in June. Add Orion on the correct side, and shade the night half of each Earth.",
+            "answer": "space",
+            "space": 2.8
+          },
+          {
+            "type": "problem",
+            "text": "A sky watcher in Ohio counts the hours that Orion is up in the dark: December, 11 hours; March, 5; June, 0; September, 4. Draw a bar graph.",
+            "answer": "lines",
+            "lines": 1,
+            "visual": {
+              "kind": "bar-graph",
+              "labels": ["December", "March", "June", "September"],
+              "values": [0, 0, 0, 0],
+              "max": 12,
+              "step": 2,
+              "blank": true,
+              "title": "Hours that Orion is up in the dark"
+            }
+          },
+          {
+            "type": "problem",
+            "text": "Use the graph in number 5. What would you expect for next December? Why?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Match each pattern to its cause, \"Earth spins\" or \"Earth goes around the sun\": day and night; different stars in different seasons; shadows that change through the day.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Somebody finds an old diary with no date. It says, \"Tonight at 9:00 the hunter Orion stood high in the south, and it was bitterly cold.\" The writer lived in Canada. What time of year was it? How sure are you, and what makes you sure?",
+            "answer": "lines",
+            "lines": 3
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Some stars fill the winter sky and are gone by summer. Where do they go?",
+        "show": [{"text": "winter"}, {"text": "summer"}]
+      },
+      {
+        "type": "choose",
+        "say": "Why can't you see Orion on a July evening?",
+        "options": [
+          { "text": "It burned out" },
+          { "text": "It's in the same direction as the sun" },
+          { "text": "It moved away from the Earth" }
+        ],
+        "answer": 1,
+        "hints": [
+          "Was the picture still on the wall when you stood across the lamp?",
+          "It's up in the daytime, and the bright sky hides it."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which motion of the Earth causes it?",
+        "bins": [{"text": "Spins once a day"}, {"text": "Goes around the sun once a year"}],
+        "items": [
+          { "text": "day and night", "bin": 0 },
+          { "text": "Orion comes back each winter", "bin": 1 },
+          { "text": "shadows move from west to east", "bin": 0 },
+          { "text": "Scorpius shows on summer evenings", "bin": 1 }
+        ],
+        "hints": ["Does it repeat every day or every year?", "One spin takes 24 hours. One trip takes a year."]
+      },
+      {
+        "type": "choose",
+        "say": "You see Leo in the evening this April. When will you see it there again?",
+        "options": [{"text": "next April"}, {"text": "in 10 years"}, {"text": "never"}],
+        "answer": 0,
+        "hints": ["How long does one trip around the sun take?", "In a year, the Earth is back in the same place."]
+      },
+      {
+        "type": "choose",
+        "say": "From winter to summer, what happens to the pattern of the stars in Orion?",
+        "options": [
+          { "text": "The stars spread out" },
+          { "text": "The pattern flips over and changes shape" },
+          { "text": "The pattern stays the same" }
+        ],
+        "answer": 2,
+        "hints": ["Did the dots on the paper move?", "Our view changes. The pattern doesn't."]
+      },
+      {
+        "type": "order",
+        "say": "Start in winter. In what order do these fill the evening sky?",
+        "items": [{"text": "Orion"}, {"text": "Leo"}, {"text": "Scorpius"}, {"text": "Pegasus"}],
+        "hints": [
+          "Which one belongs to winter?",
+          "Winter, spring, summer, fall: the hunter, the lion, the scorpion, the winged horse."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "It's midnight. Which way are you facing if you look straight up?",
+        "options": [{"text": "toward the sun"}, {"text": "away from the sun"}, {"text": "toward the North Pole"}],
+        "answer": 1,
+        "hints": ["In the model, where was your back at midnight?", "Our side of the Earth has turned away from the sun."]
+      },
+      {
+        "type": "done",
+        "say": "You know why the stars change with the seasons!",
+        "offscreen": "Look up on the next clear night. Remember one pattern, and check on it again in a month."
+      }
+    ]
+  }
+}

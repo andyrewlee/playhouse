@@ -1,0 +1,155 @@
+{
+  "id": "k1-u08-l3",
+  "order": 3,
+  "title": "My Book About Me",
+  "strand": "literacy",
+  "domain": "writing",
+  "week": 31,
+  "standards": ["W.K.2", "RF.K.1.a"],
+  "skills": ["wr-dictate", "wr-informative", "ph-emergent-reading", "print-directionality"],
+  "foundations": ["P-LIT 6", "P-LIT 2"],
+  "objective": "Makes a book with drawings and dictated words and 'reads' it back, pointing to the print.",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "Book pages (to print)",
+    "crayons",
+    "a baby photo of your child and a recent photo",
+    "your child's name card (to print)",
+    "a red card and a green card",
+    "4 feeling faces",
+    "stapler or yarn"
+  ],
+  "manipulatives": ["name-cards"],
+  "vocabulary": ["book", "cover", "words", "author", "baby", "growing"],
+  "review": ["k1-u01-l1", "k1-u01-l3", "k1-u02-l2", "k1-u05-l4", "k1-u07-l4"],
+  "prerequisites": ["k1-u07-l4", "k1-u02-l2"],
+  "checks": [
+    {
+      "id": "k1-u08-l3-check",
+      "prompt": "On a review day, open a finished page. Say: \"Read this page to me. Show me where the words are.\"",
+      "lookFor": "your child points to the print (not the picture), moves their finger left to right and tells about their page.",
+      "ifNotYet": "Not yet looks like: your child points to the picture or moves their finger any which way. Not yet, read their book together daily with your finger guiding theirs; got it, check again a week later.",
+      "standards": ["W.K.2", "RF.K.1.a"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u08-l3.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "My Book About Me",
+        "skill_ids": ["wr-dictate", "wr-informative"],
+        "instruction_for_parent": "Cover page. Your child glues their name card on the line or makes their own name marks, and draws themselves in the frame.",
+        "layout": "free-draw",
+        "items": [
+          {
+            "text": "My Book About Me by {{child_name}}",
+            "picture_frame": true,
+            "task": "glue name card and draw yourself"
+          }
+        ]
+      },
+      {
+        "title": "Book Pages",
+        "skill_ids": ["wr-dictate", "ph-emergent-reading"],
+        "instruction_for_parent": "One page a day. Your child draws, you write their exact words, then they read it back with their finger under the words.",
+        "layout": "free-draw",
+        "items": [
+          {
+            "prompt": "This is me.",
+            "picture_frame": true,
+            "writing_lines_for_parent": 2,
+            "task": "draw and tell"
+          },
+          {
+            "prompt": "When I was a baby...",
+            "picture": "baby",
+            "picture_frame": true,
+            "writing_lines_for_parent": 2,
+            "task": "glue a photo or draw, then tell"
+          },
+          {
+            "prompt": "Now I can...",
+            "picture_frame": true,
+            "writing_lines_for_parent": 2,
+            "task": "draw and tell"
+          },
+          {
+            "prompt": "I like...",
+            "picture_frame": true,
+            "writing_lines_for_parent": 2,
+            "task": "draw and tell"
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. These screens show how words in a book work. Then you make their real book.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Watch the finger read the words.",
+        "praise": "You watched the finger go under each word.",
+        "parentCard": "Sweep your finger in the air the same way.",
+        "show": {"picture": "book-page-girl-with-ball"}
+      },
+      {
+        "type": "choose",
+        "say": "Tap the words.",
+        "hints": [
+          "Hmm, let's look again.",
+          "The words are the little black marks.",
+          "These are the words. Tap them."
+        ],
+        "praise": "You found the words. Words tell what it says.",
+        "parentCard": "Ask: What does the picture show?",
+        "options": [{"picture": "page-words"}, {"picture": "page-picture"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Where do we start reading?",
+        "hints": [
+          "Hmm, let's look again.",
+          "We start on this side.",
+          "We start here, with the first word. Tap it."
+        ],
+        "praise": "You started at the first word.",
+        "parentCard": "Read it together, finger under each word.",
+        "options": [{"picture": "first-word-left"}, {"picture": "last-word-right"}],
+        "answer": 0
+      },
+      {
+        "type": "say-aloud",
+        "say": "What will your book page show?",
+        "hints": [
+          "Tell your grown-up your idea.",
+          "Maybe you, your toy or your family?",
+          "I could draw me with my ball. What about you?"
+        ],
+        "praise": "What a great idea for your book.",
+        "parentCard": "Thumbs-up when your child tells you their idea."
+      },
+      {
+        "type": "choose",
+        "say": "Tap the part you draw.",
+        "hints": [
+          "Do we draw the words or the picture?",
+          "Which part has colors and shapes?",
+          "This is the picture. Tap it."
+        ],
+        "praise": "You found the picture. The words go under it.",
+        "parentCard": "Ask: Where do your words go?",
+        "options": [{"picture": "page-words"}, {"picture": "page-picture"}],
+        "answer": 1
+      },
+      {
+        "type": "done",
+        "say": "All done! Next time you make your book about you.",
+        "offscreen": "Make the cover and page 1 of My Book About Me"
+      }
+    ]
+  }
+}

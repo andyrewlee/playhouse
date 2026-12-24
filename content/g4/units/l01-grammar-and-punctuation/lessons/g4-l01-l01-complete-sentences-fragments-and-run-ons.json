@@ -1,0 +1,134 @@
+{
+  "id": "g4-l01-l01",
+  "order": 1,
+  "title": "Complete sentences: fixing fragments and run-ons",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.4.1.f", "L.4.2.c"],
+  "objective": "Your child writes complete sentences, each with a subject, a predicate and a whole thought, and finds and fixes fragments (pieces that can't stand alone) and run-ons (two sentences crammed together). Your child joins two complete sentences into a compound sentence with a comma before and, but or or, and leaves the comma out when only one side is a complete sentence.",
+  "objectiveChild": "I can write complete sentences, fix fragments and run-ons, and put a comma before and, but or or when I join two sentences.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A sheet of paper",
+    "A marker",
+    "8 paper strips",
+    "Scissors",
+    "Tape",
+    "A pencil",
+    "Lined paper",
+    "20 slips of paper",
+    "A chapter book your child knows"
+  ],
+  "vocabulary": [
+    {"word": "subject", "meaning": "The part of a sentence that tells who or what the sentence is about."},
+    {"word": "predicate", "meaning": "The part of a sentence that tells what the subject does or is. It always has a verb."},
+    {"word": "fragment", "meaning": "A piece of a sentence written as if it were whole. It is missing a subject, a verb or a complete thought."},
+    {"word": "run-on", "meaning": "Two or more sentences crammed together without the right punctuation or joining word."},
+    {"word": "compound sentence", "meaning": "Two complete sentences joined by a comma and a joining word such as and, but or or."},
+    {"word": "coordinating conjunction", "meaning": "A joining word that links two equal parts, such as and, but, or, so and yet."}
+  ],
+  "prerequisites": ["g3-l01-l05", "g4-w01-l03"],
+  "checks": [
+    {
+      "id": "g4-l01-l01-c1",
+      "prompt": "Write: 'After the soccer game ended.' and 'My cousin and her dog.' Ask: 'Are these sentences? Fix each one so it is complete.'",
+      "lookFor": "Your child says both are fragments, says what is missing (the first is not a complete thought, the second has no verb) and fixes each, such as After the soccer game ended, we got pizza. My cousin and her dog walked to the park.",
+      "ifNotYet": "Play Fragment rescue for a few days with two strips a day, asking 'Who or what? Did what? Is the thought finished?' for each one.",
+      "standards": ["L.4.1.f"],
+      "milestone": "Secure: both named as fragments and fixed into complete sentences."
+    },
+    {
+      "id": "g4-l01-l01-c2",
+      "prompt": "Write: 'The power went out we found the flashlight.' Ask: 'What is wrong? Fix it two different ways.'",
+      "lookFor": "It is a run-on. Two fixes, such as The power went out. We found the flashlight. And: The power went out, but we found the flashlight (or so we found, or and we found).",
+      "ifNotYet": "Read one run-on aloud a day for a few days and listen for the place your voice wants to stop. Mark the spot, then fix it with a period or with a comma and a joining word.",
+      "standards": ["L.4.1.f", "L.4.2.c"],
+      "milestone": "Secure: two correct fixes, with the comma before the joining word."
+    },
+    {
+      "id": "g4-l01-l01-c3",
+      "prompt": "Write: 'Ella fed the cat and Sam walked the dog.' and 'Ella fed the cat and walked the dog.' Ask: 'Which one needs a comma? Where does it go, and why?'",
+      "lookFor": "The first: Ella fed the cat, and Sam walked the dog. Both sides are complete sentences. The second has no second subject, so it gets no comma.",
+      "ifNotYet": "For a few days, cover the word and in a sentence and ask, 'Can each side stand alone?' Only then add the comma.",
+      "standards": ["L.4.2.c"],
+      "milestone": "Secure: the comma in the right sentence and place, with the reason."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-l01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Complete sentences: fixing fragments and run-ons",
+        "instructions_parent": "Read the directions aloud if it helps. Your child writes each answer in the blank, on the line or by circling.",
+        "items": [
+          {"type": "choice", "text": "Complete or fragment? The pool opens at ten on Saturdays.", "choices": ["complete", "fragment"]},
+          {"type": "choice", "text": "Complete or fragment? Because Imani forgot her library card.", "choices": ["complete", "fragment"]},
+          {"type": "problem", "text": "Fix the fragment: The bag of marshmallows on the top shelf.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fix the run-on with a period: Tomas plays goalie he blocked six shots on Saturday.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fix the run-on with a comma and but: Hana saved $12 the scooter costs $40.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Add a comma if it needs one: We can walk to the library or we can ride our bikes.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Add a comma if it needs one: Kwame fed the chickens and collected nine eggs.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fix this run-on with a comma and so: The trail was muddy, we wore our rain boots.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Join with a comma and the best joining word: The movie was two hours long. I enjoyed every minute.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write a three-sentence note to a grandparent about your week. Use one compound sentence and no fragments or run-ons.", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A complete sentence has a subject, a verb and a whole thought. To join two sentences, use a comma and a joining word.", "show": {"text": "The rain stopped, and the sun came out."}},
+      {
+        "type": "choose",
+        "say": "Which one is a complete sentence?",
+        "options": [{"text": "Ran across the yard after the ball."}, {"text": "Because the gate was open."}, {"text": "The puppy ran across the yard."}],
+        "answer": 2,
+        "hints": ["Which one tells who did the running?", "Which one doesn't leave you waiting to hear more?"]
+      },
+      {
+        "type": "sort",
+        "say": "Sort them: complete sentence or fragment?",
+        "bins": [{"text": "Complete sentence"}, {"text": "Fragment"}],
+        "items": [{"text": "The bus was late.", "bin": 0}, {"text": "Under the big oak tree.", "bin": 1}, {"text": "Close the door.", "bin": 0}, {"text": "After we ate lunch.", "bin": 1}, {"text": "My brother and his friend.", "bin": 1}, {"text": "We waited.", "bin": 0}],
+        "hints": ["For each one, ask: does it have a verb, and is the thought finished?", "Close the door is a command. The subject you is hidden, so it counts as complete."]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is a run-on?",
+        "options": [{"text": "The rain stopped, and the sun came out."}, {"text": "The rain stopped the sun came out."}, {"text": "The rain stopped. The sun came out."}],
+        "answer": 1,
+        "hints": ["Read each one aloud. Where would your voice want to stop?", "Which one has two sentences crammed together with nothing between them?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one fixes this run-on? I wanted to play outside it was too cold.",
+        "options": [{"text": "I wanted to play outside, but it was too cold."}, {"text": "I wanted to play outside, it was too cold."}, {"text": "I wanted to play outside but, it was too cold."}],
+        "answer": 0,
+        "hints": ["A comma alone can't hold two sentences together. Which ones have a joining word too?", "Does the comma go before the joining word or after it?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence needs a comma before and?",
+        "options": [{"text": "Mia painted a boat and Leo drew a map."}, {"text": "Mia painted a boat and a map."}, {"text": "Mia painted all morning and drew all afternoon."}],
+        "answer": 0,
+        "hints": ["Cover the word and. In which sentence can both sides stand alone?", "Which sentence has a second subject after and?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which joining word fits? Do you want to read now, ___ do you want to play a game first?",
+        "options": [{"text": "and"}, {"text": "or"}, {"text": "but"}],
+        "answer": 1,
+        "hints": ["Is the question giving a choice, adding more or showing a surprise?", "Which joining word gives a choice between two things?"]
+      },
+      {
+        "type": "order",
+        "say": "Put the parts in order to make a compound sentence.",
+        "items": [{"text": "The storm knocked out the power,"}, {"text": "so we"}, {"text": "played cards by candlelight."}],
+        "hints": ["Which part starts with a capital letter?", "Which part ends with a period?"]
+      },
+      {"type": "done", "say": "You fixed fragments and run-ons and placed your commas like a careful editor.", "offscreen": "Find one compound sentence in your book and check that it has a comma before the joining word."}
+    ]
+  }
+}

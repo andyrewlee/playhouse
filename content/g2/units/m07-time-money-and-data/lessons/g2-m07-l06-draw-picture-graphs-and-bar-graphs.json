@@ -1,0 +1,164 @@
+{
+  "id": "g2-m07-l06",
+  "order": 6,
+  "title": "Draw picture graphs and bar graphs",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.MD.D.10", "MP4"],
+  "objective": "Your child collects data with up to four categories, records it in a tally table, and draws both a picture graph (one picture for each one) and a bar graph with a scale that counts by ones. Each graph gets a title and labels, and your child reads both to say how many are in each category and in all.",
+  "objectiveChild": "I can draw a picture graph and a bar graph to show data.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A handful of about 20 small things in up to four colors, such as blocks, buttons or crayons",
+    "Graph paper or paper with a grid drawn on it",
+    "Crayons or colored pencils",
+    "4 index cards",
+    "Sticky notes",
+    "A deck of playing cards",
+    "A die",
+    "A ruler",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "category", "meaning": "One group in your data, like 'red' or 'dogs'."},
+    {"word": "tally table", "meaning": "A table where you make one mark for each answer, in bundles of 5."},
+    {"word": "picture graph", "meaning": "A graph that uses one picture for each thing counted."},
+    {"word": "bar graph", "meaning": "A graph that uses bars. The number where a bar stops tells how many."},
+    {"word": "scale", "meaning": "The numbers along the side of a bar graph. Here they count by ones."}
+  ],
+  "prerequisites": ["g2-m07-l05", "g1-m05-l06"],
+  "checks": [
+    {
+      "id": "g2-m07-l06-c1",
+      "prompt": "Give your child this data: 'Favorite fruit: apple 4, banana 6, grapes 3, orange 5.' Say: 'Draw a picture graph. Each picture stands for 1.'",
+      "lookFor": "A title, four labeled rows (or columns), the right number of same-size pictures in each, lined up so rows can be compared.",
+      "ifNotYet": "Build the graph with sticky notes on a grid first, one note per answer, then copy it onto paper. Do this with new data a few times over a week.",
+      "standards": ["2.MD.D.10"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g2-m07-l06-c2",
+      "prompt": "Say: 'Now show the same fruit data as a bar graph.'",
+      "lookFor": "A title, a scale starting at 0 and counting by 1s with evenly spaced numbers, labels for the four fruits, bars of the same width ending exactly at 4, 6, 3 and 5.",
+      "ifNotYet": "Draw the scale together on graph paper, one box for each number, and have your child color one box for each answer. Try a new set of data on a new day.",
+      "standards": ["2.MD.D.10"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g2-m07-l06-c3",
+      "prompt": "Point to your child's bar graph. Say: 'How many people answered in all? How do you know?'",
+      "lookFor": "18, by adding the four bars (4 + 6 + 3 + 5), for example by making a ten first.",
+      "ifNotYet": "Write the number at the top of each bar before adding. Practice adding three and four numbers from the adding unit for a few days.",
+      "standards": ["2.MD.D.10"],
+      "milestone": "3 of 3 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m07-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Draw picture graphs and bar graphs",
+        "instructions_parent": "First your child collects their own data with up to four groups (car colors, favorite seasons or sock colors) and makes a picture graph and a bar graph on paper. Then they draw the snack bars on this page and answer the questions as you read them aloud.",
+        "items": [
+          {"type": "info", "title": "Our Snacks", "text": "Ahmed's class voted for a favorite snack. Draw the bars for this data on the graph.", "visual": [{"kind": "table", "rows": [["apples", "crackers", "carrots", "grapes"], ["5", "8", "3", "6"]]}, {"kind": "bar-graph", "labels": ["apples", "crackers", "carrots", "grapes"], "values": [5, 8, 3, 6], "max": 8, "step": 1, "blank": true, "title": "Our Snacks"}]},
+          {"type": "problem", "text": "In a picture graph where each picture is 1, how many pictures go in the crackers row?", "answer": "box"},
+          {"type": "problem", "text": "Which numbers go up the side of the bar graph? Where does it start?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Where does the carrots bar stop?", "answer": "box"},
+          {"type": "problem", "text": "Ahmed's class will buy the most of the top snack. Which snack has the tallest bar?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Which snack has the shortest bar?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Two snacks together got 11 votes. Which two could they be?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "How many children voted in all?", "answer": "box"},
+          {"type": "problem", "text": "Elena drew the grapes bar up to 7. What should Elena fix?", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A picture graph uses one picture for each thing. A bar graph uses bars, and the numbers up the side count by ones.", "show": [{"text": "Picture graph: 1 picture for 1 thing"}, {"text": "Bar graph: 0, 1, 2, 3, 4, 5"}]},
+      {
+        "type": "sort",
+        "say": "Sort the fruit by color before we graph it: red or yellow.",
+        "bins": [{"text": "Red"}, {"text": "Yellow"}],
+        "items": [
+          {"picture": "strawberry", "bin": 0},
+          {"picture": "banana", "bin": 1},
+          {"picture": "cherry", "bin": 0},
+          {"picture": "lemon", "bin": 1}
+        ],
+        "hints": [
+          "Look at each fruit. What color is it?",
+          "Strawberries and cherries are red. Where do the other two go?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The tally for grapes is one bundle of 5 and 1 more mark. In a picture graph where each picture stands for 1, how many pictures go in the grapes row?",
+        "options": [{"numeral": 5}, {"numeral": 6}, {"numeral": 7}],
+        "answer": 1,
+        "hints": [
+          "A bundle of tally marks has 5 marks. Each mark is one answer.",
+          "Count on from 5 for the extra mark."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which numbers should go up the side of a bar graph that counts by ones?",
+        "options": [{"text": "0, 1, 2, 3, 4, 5"}, {"text": "0, 2, 4, 6, 8"}, {"text": "1, 3, 4, 7, 9"}],
+        "answer": 0,
+        "hints": [
+          "Counting by ones means each number is 1 more than the one below it.",
+          "Check each list. Does it go up by 1 every time, starting at 0?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Your bar graph shows 3 red blocks and 5 blue blocks. Where should the blue bar stop?",
+        "options": [{"text": "At the line for 5"}, {"text": "At the line for 6"}, {"text": "Between 4 and 5"}],
+        "answer": 0,
+        "hints": [
+          "The number where a bar stops tells how many. How many blue blocks are there?",
+          "Start the bar at 0 and color one space for each blue block. Where do you stop?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A bar graph has bars for cat, dog, fish and bird. Which title fits it best?",
+        "options": [{"text": "Our Favorite Pets"}, {"text": "How Tall We Are"}, {"text": "Things in the Kitchen"}],
+        "answer": 0,
+        "hints": [
+          "A title tells what the whole graph is about. What do cat, dog, fish and bird have in common?",
+          "They're all animals people keep at home."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A bar graph shows 5 chose red, 3 chose blue, 4 chose green and 2 chose yellow. How many people answered in all?",
+        "options": [{"numeral": 12}, {"numeral": 14}, {"numeral": 15}],
+        "answer": 1,
+        "hints": [
+          "Every answer is in one bar, so add all four bars.",
+          "Look for bars that make 10 together first, such as 5, 3 and 2. Then add the one that is left."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy's picture graph has 4 big apples in one row and 4 small bananas squeezed together in the next row. Teddy says there are more apples. Is Teddy right?",
+        "options": [{"text": "Yes, the apple row is longer"}, {"text": "No, there are 4 of each"}, {"text": "No, there are more bananas"}],
+        "answer": 1,
+        "hints": [
+          "Count the pictures in each row. Don't look at how long the row is.",
+          "Pictures in a graph should be the same size and lined up. Why does that matter?"
+        ],
+        "praise": "You counted instead of trusting how long the row looked."
+      },
+      {
+        "type": "done",
+        "say": "You drew picture graphs and bar graphs. Data is easier to see in a graph.",
+        "offscreen": "Ask four people in your family to pick a favorite: summer, fall, winter or spring. Make a bar graph of the answers."
+      }
+    ]
+  }
+}

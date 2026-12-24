@@ -1,0 +1,297 @@
+{
+  "id": "g6-s04-l01",
+  "order": 1,
+  "title": "Speed matters most",
+  "strand": "science",
+  "domain": "Science",
+  "standards": [
+    "MS-PS3-1"
+  ],
+  "objective": "Your child rolls balls of different masses, at different speeds, into a cup and measures how far it slides. They graph the pattern and find that kinetic energy doubles when mass doubles but becomes four times as great when speed doubles.",
+  "objectiveChild": "I can use graphs to show how kinetic energy depends on mass and on speed.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A ramp about 1 meter long with a groove",
+    "A golf ball and a ping-pong ball",
+    "A light cup with a doorway cut in the rim",
+    "Books, tape and a ruler",
+    "Graph paper and two colored pencils",
+    "Dough or clay and a marble",
+    "Dice"
+  ],
+  "vocabulary": [
+    {
+      "word": "kinetic energy",
+      "meaning": "The energy that something has because it is moving."
+    },
+    {
+      "word": "speed",
+      "meaning": "How far something goes in a certain time."
+    },
+    {
+      "word": "mass",
+      "meaning": "How much matter is in something."
+    },
+    {
+      "word": "squared",
+      "meaning": "Multiplied by itself. 3 squared is 3 × 3."
+    },
+    {
+      "word": "joule",
+      "meaning": "A unit for energy. Lifting a small apple 1 meter takes about 1 joule."
+    }
+  ],
+  "prerequisites": [
+    "g6-s03-l02"
+  ],
+  "checks": [
+    {
+      "id": "g6-s04-l01-c1",
+      "prompt": "Show two graphs, one straight and one that curves upward. Say: 'One is energy and mass. The other is energy and speed. Which is which, and how do you know?'",
+      "lookFor": "The straight one is mass, because doubling the mass doubles the energy. The curved one is speed, because doubling the speed gives four times as much.",
+      "ifNotYet": "Build a 1 by 1, a 2 by 2 and a 3 by 3 square from coins or tiles. Match each one to a speed, then plot the totals.",
+      "standards": [
+        "MS-PS3-1"
+      ],
+      "milestone": "Reads and draws graphs showing how kinetic energy grows with mass and with speed."
+    },
+    {
+      "id": "g6-s04-l01-c2",
+      "prompt": "Say: 'A ball at speed 2 slides a cup 12 centimeters. How far at speed 4? How far at speed 2 with twice the mass?'",
+      "lookFor": "About 48 centimeters at speed 4, and about 24 centimeters with twice the mass.",
+      "ifNotYet": "Run the ramp from 5 and 20 centimeters again and lay the paper strips side by side. Do one 'what if' question a day.",
+      "standards": [
+        "MS-PS3-1"
+      ],
+      "milestone": "Reads and draws graphs showing how kinetic energy grows with mass and with speed."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g6-s04-l01.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Speed matters most",
+        "instructions_parent": "Graphs away. In 6, check that the sentence explains the shape of the graph. In 8, ask to see each step of the multiplying.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "What two things decide how much kinetic energy something has?",
+            "answer": "lines",
+            "lines": 1
+          },
+          {
+            "type": "problem",
+            "text": "A skateboarder goes three times as fast as before. How many times as much kinetic energy do they have?",
+            "answer": "box",
+            "work": 0.4
+          },
+          {
+            "type": "problem",
+            "text": "Two identical carts roll at the same speed. One carries a load that makes it 5 times as heavy as the other. Compare their kinetic energies.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "A ball going at speed 1 pushes a cup 6 centimeters. About how far will it push the cup at speed 2? At speed 3?",
+            "answer": "box",
+            "box_width": 2.2,
+            "work": 0.5
+          },
+          {
+            "type": "problem",
+            "text": "Look at these results from a test. Would a graph of them be straight or curved? What would you predict for mass 5?",
+            "answer": "lines",
+            "lines": 2,
+            "visual": {
+              "kind": "table",
+              "rows": [
+                [
+                  "Mass",
+                  "Cup slides"
+                ],
+                [
+                  "1",
+                  "8 cm"
+                ],
+                [
+                  "2",
+                  "16 cm"
+                ],
+                [
+                  "3",
+                  "24 cm"
+                ]
+              ]
+            }
+          },
+          {
+            "type": "problem",
+            "text": "Sketch a graph of kinetic energy (up the side) against speed (along the bottom). Explain its shape in one sentence.",
+            "answer": "space",
+            "space": 2.2
+          },
+          {
+            "type": "problem",
+            "text": "Mia says, \"A car at 40 has twice the energy of a car at 20, so it takes twice as far to stop.\" Correct her.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Use *mass × speed × speed* to compare a 2 kilogram drone flying at 10 meters a second with a 10 kilogram dog running at 5 meters a second. Which has more kinetic energy? What does that tell you about rules for drones?",
+            "answer": "lines",
+            "lines": 4
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Twice the mass has twice the energy. Twice the speed has four times the energy.",
+        "show": [
+          {
+            "text": "mass × 2: energy × 2"
+          },
+          {
+            "text": "speed × 2: energy × 4"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A scooter goes twice as fast as before. How much kinetic energy does it have now?",
+        "options": [
+          {
+            "text": "2 times as much"
+          },
+          {
+            "text": "4 times as much"
+          },
+          {
+            "text": "8 times as much"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Speed counts twice.",
+          "Work out 2 × 2."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A wagon at the same speed now has 3 times the mass. How much kinetic energy does it have?",
+        "options": [
+          {
+            "text": "3 times as much"
+          },
+          {
+            "text": "6 times as much"
+          },
+          {
+            "text": "9 times as much"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Does mass count once or twice?",
+          "Mass gives a straight line: 3 times the mass, 3 times the energy."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A ball at speed 1 pushes a cup 5 centimeters. How far does it push it at speed 3?",
+        "options": [
+          {
+            "text": "15 centimeters"
+          },
+          {
+            "text": "30 centimeters"
+          },
+          {
+            "text": "45 centimeters"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "What is 3 × 3?",
+          "It has 9 times the energy, so 9 times 5."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What does a graph of energy against speed look like?",
+        "options": [
+          {
+            "text": "A straight line"
+          },
+          {
+            "text": "A curve that gets steeper"
+          },
+          {
+            "text": "A flat line"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Speeds 1, 2 and 3 give 1, 4 and 9. How big are the jumps?",
+          "The jumps get bigger, so the line bends up."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Work out mass × speed × speed. Put them in order from least to most.",
+        "items": [
+          {
+            "text": "mass 4, speed 1"
+          },
+          {
+            "text": "mass 3, speed 2"
+          },
+          {
+            "text": "mass 1, speed 4"
+          },
+          {
+            "text": "mass 2, speed 3"
+          }
+        ],
+        "hints": [
+          "Multiply by the speed twice.",
+          "The answers are 4, 12, 16 and 18."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which would cut a truck's kinetic energy the most?",
+        "options": [
+          {
+            "text": "Half the speed"
+          },
+          {
+            "text": "Half the load"
+          },
+          {
+            "text": "Half the fuel"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Which one counts twice?",
+          "Half the speed leaves only a quarter of the energy."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You know why speed matters most!",
+        "offscreen": "Next time you pass a speed limit sign, tell someone what doubling the speed would do."
+      }
+    ]
+  }
+}

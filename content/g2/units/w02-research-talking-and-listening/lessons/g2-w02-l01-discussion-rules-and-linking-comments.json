@@ -1,0 +1,152 @@
+{
+  "id": "g2-w02-l01",
+  "order": 1,
+  "title": "Discussion rules and linking comments",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["SL.2.1.a", "SL.2.1.b"],
+  "objective": "Your child agrees on discussion rules with the family and follows them: getting a turn respectfully, listening to others and speaking one at a time about the topic. In a talk with two or more other people, your child links a comment to what others said, such as 'I agree with Dad, and Mom's idea fits too, because...'.",
+  "objectiveChild": "I can follow our talk rules and link my ideas to what other people said.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A large index card or sheet of paper for the talk rules",
+    "4 index cards for the linking cards",
+    "A marker",
+    "A talking object, such as a wooden spoon",
+    "A stuffed animal to voice",
+    "A third talker, such as a brother, sister or another grown-up",
+    "Paper for tally marks"
+  ],
+  "vocabulary": [
+    {"word": "discussion", "meaning": "A talk where people share ideas about one topic and listen to each other."},
+    {"word": "topic", "meaning": "What the talk is about."},
+    {"word": "get the floor", "meaning": "To get your turn to talk in a polite way."},
+    {"word": "link", "meaning": "To join your idea to what someone else said."},
+    {"word": "agree, disagree", "meaning": "To think the same as someone, or to think differently and say why."}
+  ],
+  "prerequisites": ["g2-w01-l06"],
+  "checks": [
+    {
+      "id": "g2-w02-l01-c1",
+      "prompt": "At a meal with at least two other people, start a talk: 'What should we do on the next rainy day?' Watch for about 4 minutes without reminders.",
+      "lookFor": "Your child waits for a pause or raises a hand before speaking, looks at whoever is talking, doesn't talk over anyone and keeps every comment on rainy days.",
+      "ifNotYet": "Read the talk rules card aloud before the next meal and use the talking object for a week. Praise each rule you see your child follow by naming it.",
+      "standards": ["SL.2.1.a"],
+      "milestone": "Follows all four talk rules for a 4-minute discussion without reminders."
+    },
+    {
+      "id": "g2-w02-l01-c2",
+      "prompt": "In the same talk, after two other people have each given an idea, ask your child: 'What do you think? Tell us how your idea fits with what we said.'",
+      "lookFor": "A comment that names or links to what two other people said, such as 'Dad wants to bake and Grandma wants a puzzle. We could do both, because the cookies need time in the oven.'",
+      "ifNotYet": "Hand your child a linking card and say the two ideas back slowly: 'Dad said bake. Grandma said puzzle. Which card fits?' Try again the next day.",
+      "standards": ["SL.2.1.b"],
+      "milestone": "Links a comment to the remarks of two other speakers."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-w02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Discussion rules and linking comments",
+        "instructions_parent": "Read each item aloud and let your child answer out loud, then tick Done. Items 7 and 8 are a real 4-minute discussion with two other people.",
+        "items": [
+          {"type": "oral", "text": "Say our four talk rules from memory."},
+          {"type": "oral", "text": "Grandma is in the middle of a story about her first job, and you remember something funny. What do you do?"},
+          {"type": "oral", "text": "Your family is talking about what fruit to buy at the market. Kofi says, \"Did you know my tooth is loose?\" Which rule did Kofi forget?"},
+          {"type": "oral", "text": "Mom says, \"I like apples because they crunch.\" Link to what Mom said."},
+          {"type": "oral", "text": "Dad says, \"Let's go to the library on Saturday.\" Mei says, \"Yes, and the library has a puppet show at 10!\" Link to both of them."},
+          {"type": "oral", "text": "Isabela says, \"Summer is the best season because we can swim at the lake.\" You think winter is best. Disagree kindly, with a reason."},
+          {"type": "oral", "text": "Have a 4-minute discussion with two other people: \"What animal would be the best class pet?\" Follow all four rules."},
+          {"type": "oral", "text": "In that discussion, link to two people's ideas at least once."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "parentIntro": "Play after making your talk rules together. Your child practices getting a turn politely, staying on the topic and linking ideas to what others said.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "In a good discussion, we follow our talk rules and link our ideas to what other people said.",
+        "show": {"text": "Wait. Listen. Link."}
+      },
+      {
+        "type": "choose",
+        "say": "Dad is telling about the zoo trip. You want to add something. What is a respectful way to get a turn?",
+        "options": [{"text": "Talk louder than Dad."}, {"text": "Start talking about your new shoes."}, {"text": "Wait for him to finish, then ask, 'Can I add something?'"}],
+        "answer": 2,
+        "hints": [
+          "Respectful means the other person gets to finish. Which choice lets Dad finish?",
+          "Look for the choice that waits and then asks."
+        ],
+        "praise": "Yes. You waited for a pause and asked for a turn."
+      },
+      {
+        "type": "sort",
+        "say": "Sort them. Which ones follow our talk rules, and which ones break them?",
+        "bins": [{"text": "Follows the rules"}, {"text": "Breaks the rules"}],
+        "items": [
+          {"text": "Looking at the person who is talking", "bin": 0},
+          {"text": "Talking while someone else talks", "bin": 1},
+          {"text": "Waiting for a pause to speak", "bin": 0},
+          {"text": "Changing to a new topic in the middle", "bin": 1}
+        ],
+        "hints": [
+          "Our rules are: wait, listen, one at a time, and stay on the topic.",
+          "Talking over someone and changing the topic break the rules."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The family is talking about what to plant in the garden. Which comment stays on the topic?",
+        "options": [{"text": "My friend has a new bike."}, {"text": "Dad said tomatoes. I think we should plant carrots too, because we eat lots of them."}, {"text": "Can we watch a movie later?"}],
+        "answer": 1,
+        "hints": [
+          "The topic is the garden. Which comment is about plants?",
+          "Look for the comment that talks about something to grow."
+        ],
+        "praise": "Right. Your comment stayed on the garden and linked to Dad's idea."
+      },
+      {
+        "type": "choose",
+        "say": "Mia said, 'I liked the penguins best.' Sam said, 'The penguins were funny when they slid on their bellies.' Which comment links to both of them?",
+        "options": [{"text": "I liked the monkeys."}, {"text": "Penguins can't fly."}, {"text": "I agree with Mia, and Sam is right that the sliding was the best part."}],
+        "answer": 2,
+        "hints": [
+          "Which comment talks about what Mia said and what Sam said?",
+          "Look for a comment that names both people."
+        ],
+        "praise": "Yes. You linked your comment to two people's remarks."
+      },
+      {
+        "type": "choose",
+        "say": "Which words help you link your idea to what someone else said?",
+        "options": [{"text": "I agree with Grandma because..."}, {"text": "Anyway, guess what?"}, {"text": "Stop talking."}],
+        "answer": 0,
+        "hints": [
+          "Linking words name the person and what they said.",
+          "Which choice names someone and gives a reason?"
+        ],
+        "praise": "Yes. 'I agree with... because' links your idea to theirs."
+      },
+      {
+        "type": "choose",
+        "say": "Grandpa says, 'I think we should go to the beach.' You think the park is better. What is a kind way to disagree?",
+        "options": [{"text": "That's a bad idea."}, {"text": "Say nothing and frown."}, {"text": "I disagree with Grandpa, because the park has shade and the beach is very hot today."}],
+        "answer": 2,
+        "hints": [
+          "Kind disagreeing names the idea and gives a reason.",
+          "Which choice has the word because?"
+        ],
+        "praise": "Right. You disagreed kindly and gave a reason."
+      },
+      {
+        "type": "done",
+        "say": "You followed the talk rules and linked your ideas!",
+        "offscreen": "At dinner, link one comment to what two people said."
+      }
+    ]
+  }
+}

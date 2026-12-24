@@ -1,0 +1,287 @@
+{
+  "id": "g6-s02-l03",
+  "order": 3,
+  "title": "Design a warmer or a cooler",
+  "strand": "science",
+  "domain": "Science",
+  "standards": [
+    "MS-PS1-6"
+  ],
+  "objective": "Your child measures how three kitchen mixtures change temperature and sorts them into those that give off heat and those that take it in. They write a design brief with criteria that can be tested, and build and measure a first version of a chemical warmer or cooler.",
+  "objectiveChild": "I can design a device that warms or cools something with a chemical process, and test it with numbers.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "2 bottles (16 ounces each) of 3 percent hydrogen peroxide",
+    "3 packets of dry yeast",
+    "Baking soda and white vinegar",
+    "Epsom salt",
+    "A tall mug and a tray",
+    "A small metal measuring cup (a quarter cup)",
+    "A kitchen thermometer and a timer",
+    "Measuring spoons",
+    "Safety glasses",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {
+      "word": "exothermic",
+      "meaning": "Gives off heat."
+    },
+    {
+      "word": "endothermic",
+      "meaning": "Takes in heat from what is around it."
+    },
+    {
+      "word": "criteria",
+      "meaning": "What a design must do. The best ones have a number."
+    },
+    {
+      "word": "limits",
+      "meaning": "What holds a design back, such as cost, time, materials and safety. Also called constraints."
+    },
+    {
+      "word": "brief",
+      "meaning": "A short plan that says what the job is, who it's for and what counts as success."
+    }
+  ],
+  "prerequisites": [
+    "g6-s02-l02"
+  ],
+  "checks": [
+    {
+      "id": "g6-s02-l03-c1",
+      "prompt": "Show these numbers: mixture P goes from 20 °C to 31 °C, and mixture Q from 20 °C to 13 °C. Say: 'Which would you use to make a lunch cooler? Where does the heat go? What else would you want to know?'",
+      "lookFor": "Q. It takes heat from the food and the air around it. Then a question such as how long it stays cold, whether it makes gas, whether it's safe, or what it costs.",
+      "ifNotYet": "Run the baking soda cup again with a hand wrapped around it. Draw arrows for the heat while your child is feeling it, and name the kind of process each time.",
+      "standards": [
+        "MS-PS1-6"
+      ],
+      "milestone": "Designs a device that warms or cools by a chemical process, with criteria that can be tested."
+    },
+    {
+      "id": "g6-s02-l03-c2",
+      "prompt": "Say: 'Write a brief for a warmer for a bus driver's hands: two things it must do, with numbers, and two limits.'",
+      "lookFor": "Two criteria that can be measured, such as warming by 10 °C and lasting 20 minutes, and two limits, such as no leaks, cost, or a safe top temperature.",
+      "ifNotYet": "Turn one vague wish a day into a test: 'a warm coat' becomes 'keeps a cup of water above 25 °C for an hour'. Then ask for a new brief.",
+      "standards": [
+        "MS-PS1-6"
+      ],
+      "milestone": "Designs a device that warms or cools by a chemical process, with criteria that can be tested."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g6-s02-l03.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Design a warmer or a cooler",
+        "instructions_parent": "Notes away. For 6 to 8 there are many good answers. Look for numbers that could be measured and dangers taken seriously.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "What is an exothermic process? What is an endothermic one?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "A cup of vinegar is at 21 °C. After baking soda is added it's at 15 °C. By how much did the temperature change? Which kind of process is it?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "You hold an ice pack that has just been squeezed, and it feels cold. Which way is heat moving?",
+            "answer": "lines",
+            "lines": 1
+          },
+          {
+            "type": "problem",
+            "text": "Draw a cup-in-a-cup *warmer*. Label the reaction, the thing being warmed and what it's made of, and use arrows for the heat.",
+            "answer": "space",
+            "space": 1.8
+          },
+          {
+            "type": "problem",
+            "text": "Three mixtures start at 20 °C. After 5 minutes X is at 34 °C, Y is at 12 °C and Z is at 22 °C. Which would you use to cool a sting? Which to warm a hand? Which for neither?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Zuri's brief says, \"My hand warmer must be really good and not dangerous.\" Rewrite it with two criteria that can be tested and one limit.",
+            "answer": "lines",
+            "lines": 4
+          },
+          {
+            "type": "problem",
+            "text": "Why did grinding the magnesium into powder make a better heater?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "A vet needs to keep a kitten warm on a 30-minute drive, with no electricity. Name two criteria and one danger that a chemical warmer would need to deal with.",
+            "answer": "lines",
+            "lines": 3
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Some reactions give off heat. Others take it in.",
+        "show": [
+          {
+            "text": "exothermic: heat goes out"
+          },
+          {
+            "text": "endothermic: heat goes in"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A mixture drops from 21 to 14 degrees with no ice in it. What kind of process is it?",
+        "options": [
+          {
+            "text": "exothermic"
+          },
+          {
+            "text": "endothermic"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Is it giving off heat or taking it in?",
+          "It got colder because it took heat from the liquid around it."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You hold a chemical ice pack. Which way does the heat move?",
+        "options": [
+          {
+            "text": "From your hand into the pack"
+          },
+          {
+            "text": "From the pack into your hand"
+          },
+          {
+            "text": "It doesn't move"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Heat always goes from warmer to cooler. Which is warmer?",
+          "Your hand feels cold because it is losing heat."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which goal could you test?",
+        "options": [
+          {
+            "text": "It must be really warm"
+          },
+          {
+            "text": "It must be a good warmer"
+          },
+          {
+            "text": "It must warm the water by 5 degrees in 5 minutes"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Which one could two people check and agree on?",
+          "A number and a time make it something you can measure."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Criteria or limits?",
+        "bins": [
+          {
+            "text": "What it must do"
+          },
+          {
+            "text": "What holds it back"
+          }
+        ],
+        "items": [
+          {
+            "text": "cool the drink by 5 degrees",
+            "bin": 0
+          },
+          {
+            "text": "cost less than one dollar",
+            "bin": 1
+          },
+          {
+            "text": "stay cold for 20 minutes",
+            "bin": 0
+          },
+          {
+            "text": "use only things from the kitchen",
+            "bin": 1
+          }
+        ],
+        "hints": [
+          "Does it say what success looks like?",
+          "Money, materials and time to build are limits."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Yeast in hydrogen peroxide warms up. Where does the heat come from?",
+        "options": [
+          {
+            "text": "The reaction gives off more energy than it takes in"
+          },
+          {
+            "text": "The air in the kitchen"
+          },
+          {
+            "text": "The yeast is hot to begin with"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Nothing was plugged in. What was changing in the cup?",
+          "Breaking up costs energy and joining gives it back. Which was bigger?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A mixture fizzes hard. Why must it never be sealed in a jar?",
+        "options": [
+          {
+            "text": "It would stop working"
+          },
+          {
+            "text": "The jar would melt"
+          },
+          {
+            "text": "The gas could build up and burst the jar"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "What are the bubbles full of?",
+          "If the gas can't get out, it pushes harder and harder."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You can put a reaction to work!",
+        "offscreen": "Find a hand warmer, an ice pack or a picture of one. Which way does the heat go?"
+      }
+    ]
+  }
+}

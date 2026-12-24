@@ -1,0 +1,162 @@
+{
+  "id": "g7-l02-l01",
+  "order": 1,
+  "title": "Context clues for words and phrases",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.7.4.a"],
+  "objective": "Your child uses context to work out a word or a whole phrase they don't know. They gather clues from the overall meaning of a paragraph, whether the clues come before the word, after it, or after a turn word such as however that corrects a first impression, and they use a word's position, ending and job in the sentence to narrow its meaning. They also work out idioms such as a drop in the bucket from the situation.",
+  "objectiveChild": "I can use the meaning of a whole paragraph, turn words, and a word's job in the sentence to work out what a word or phrase means.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Paper",
+    "Scissors",
+    "Index cards",
+    "A marker",
+    "A pot half full of water",
+    "A spoon",
+    "Sticky notes",
+    "Two highlighters in different colors",
+    "A pencil",
+    "A timer",
+    "A novel and a nonfiction book from home"
+  ],
+  "vocabulary": [
+    {"word": "context", "meaning": "The words, sentences and situation around a word or phrase, which help show what it means."},
+    {"word": "overall meaning", "meaning": "What a whole sentence or paragraph is mostly saying, when you put all its details together."},
+    {"word": "turn word", "meaning": "A word such as however, though, but or instead that tells you the writer is about to change direction or correct an idea."},
+    {"word": "function", "meaning": "The job a word does in a sentence: naming a thing (noun), showing an action (verb), describing a noun (adjective) or telling how, when or where (adverb)."},
+    {"word": "idiom", "meaning": "A phrase whose meaning is different from the meanings of its separate words, such as a drop in the bucket."},
+    {"word": "futile", "meaning": "Having no useful result; pointless, because it can't work."}
+  ],
+  "prerequisites": ["g6-l02-l01", "g6-l02-l04"],
+  "checks": [
+    {
+      "id": "g7-l02-l01-c1",
+      "prompt": "Say: 'Ms. Ruiz was adamant that the class would finish the mural by Friday. When students asked for more time, she said no. When rain cancelled their Tuesday session, she moved it to lunch. Nothing was going to change her mind. What does adamant mean? Which sentences gave you the clue?'",
+      "lookFor": "Refusing to change your mind; completely firm. Your child points to the sentences after the word (saying no, moving the session, nothing would change her mind) and explains that together they show the overall meaning.",
+      "ifNotYet": "Ask, 'What did Ms. Ruiz do when students asked for more time? When it rained? What do both show about her?' Then try two more short paragraphs where the clues come after the word.",
+      "standards": ["L.7.4.a"],
+      "milestone": "Secure: a fitting meaning and the clue sentences named, with no hint."
+    },
+    {
+      "id": "g7-l02-l01-c2",
+      "prompt": "Say: 'If I lose the chess match, my coach will console me. What job does console do here, and how do you know? What does it mean? Then tell me what console means in: My cousin got a new game console.'",
+      "lookFor": "A verb, because it comes after will and tells what the coach will do; it means to comfort someone who is sad or disappointed. In the second sentence it is a noun, a thing: a machine for playing video games.",
+      "ifNotYet": "Cover console and ask, 'My coach will blank me. What kind of word fits after will: a thing, an action or a describer?' Then play Phrase charades or the nonsense sentences from Day 1 for a few minutes.",
+      "standards": ["L.7.4.a"],
+      "milestone": "Secure: both jobs named with a reason from position, and both meanings, with no hint."
+    },
+    {
+      "id": "g7-l02-l01-c3",
+      "prompt": "Say: 'The first-time cook cut corners. He skipped soaking the beans, used half the spices and baked the bread for twenty minutes instead of forty. The meal was a disappointment. What does cut corners mean here? How does the paragraph show it?'",
+      "lookFor": "Did something the quick or easy way by skipping steps, so the result was worse. The paragraph lists the skipped steps and says the meal was a disappointment. Your child explains the phrase from the situation, not from the words cut and corners.",
+      "ifNotYet": "Ask, 'What did the cook leave out? Did that make the meal better or worse? So what kind of shortcut is cutting corners?' Then work out one more idiom from a situation, such as back to square one.",
+      "standards": ["L.7.4.a"],
+      "milestone": "Secure: the meaning of the phrase, explained from the situation, with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-l02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Context clues for words and phrases",
+        "instructions_parent": "Your child reads each item and writes the meaning on the lines. Have them say where the clue was each time: before the word, after it, after a turn word, or in the word's job in the sentence.",
+        "items": [
+          {"type": "info", "text": "For each item, give the meaning and tell where the clue was: before, after, after a turn word, or the word's job."},
+          {"type": "problem", "text": "After the long drought, the harvest was meager. The family's twenty apple trees gave only enough fruit to fill one small basket, and the corn barely reached their knees. What does meager mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Usually our dog greets us at the door, jumping and barking. Since her surgery, though, she has been lethargic. She sleeps most of the day and only lifts her head when we call her. What does lethargic mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The museum will document every step of the restoration with photographs. What part of speech is document here, how do you know, and what does it mean?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "After forgetting his science notebook three times this week, Femi knew he was on thin ice with his teacher. What does on thin ice mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The sky turned a strange green, the birds went silent, and a low rumble rolled across the hills. The ominous signs sent the campers hurrying back to their cabin. What does ominous mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Our neighbors frequent the farmers market every Saturday morning. What job does frequent do here, and what does it mean?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "The flimbish trantles grolped noisily under the drimmy sporn. Name the job of each made-up word and the clue you used.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Many people thought the small bakery would close for good after the fire. Instead, the owners sold bread from a folding table on the sidewalk the very next week, and by spring they had reopened in a new building. Their resilient spirit inspired the whole street. What does resilient mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Amara jumped the gun and started celebrating before the judges had finished adding the scores. When the results were announced, her robotics team had come in second. What does jumped the gun mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a short paragraph of three sentences that gives clues for the word wary (careful and watchful because something might be dangerous) without using the word careful. Put at least one clue in a different sentence from the word.", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Clues can come before the word, after it, or after a turn word like however. And a word's position and ending show its job.", "show": {"text": "Gather every detail. Watch for turn words. Name the word's job. For a phrase, ask what is really happening."}},
+      {
+        "type": "choose",
+        "say": "Marcus ran across the field, tossed the kite from the slide and even climbed onto the picnic table. Every time, the kite flopped onto the grass. Finally he admitted that his efforts were futile. What does futile mean?",
+        "options": [{"text": "useless, with no good result"}, {"text": "exciting and fun"}, {"text": "careful and well planned"}],
+        "answer": 0,
+        "hints": ["The clues come before the word. What happened every time Marcus tried?", "He tried three ways and the kite always fell. What word describes efforts like that?"],
+        "praise": "Yes. You gathered the clues that came before the word."
+      },
+      {
+        "type": "choose",
+        "say": "Everyone expected the new coach to be harsh. By the end of the week, though, the team learned she was affable: she stayed late to help, joked between drills, and never raised her voice. What does affable mean?",
+        "options": [{"text": "strict and harsh"}, {"text": "friendly and easy to talk to"}, {"text": "nervous and shy"}],
+        "answer": 1,
+        "hints": ["Find the turn word. Which part of the paragraph comes after it?", "Staying late, joking, never yelling. Do those details sound harsh?"],
+        "praise": "Right. You caught the turn word and used the details after it."
+      },
+      {
+        "type": "choose",
+        "say": "The town needed 2 million dollars to rebuild the bridge. The bake sale raised 600 dollars. It was a drop in the bucket. What does the phrase a drop in the bucket mean here?",
+        "options": [{"text": "a very small amount compared with what is needed"}, {"text": "a mistake that spills money"}, {"text": "exactly enough to finish the job"}],
+        "answer": 0,
+        "hints": ["Forget water for a moment. How does 600 dollars compare with 2 million?", "The bake sale helped, but only a tiny bit. Which meaning says that?"],
+        "praise": "Yes. You worked out the idiom from the situation, not the separate words."
+      },
+      {
+        "type": "sort",
+        "say": "These made-up words have no meaning, but their position and ending show their job. Sort each one.",
+        "bins": [{"text": "Noun (names a thing)"}, {"text": "Verb (shows an action)"}, {"text": "Adjective (describes a noun)"}, {"text": "Adverb (tells how)"}],
+        "items": [
+          {"text": "sporn: The trantles hid under the sporn.", "bin": 0},
+          {"text": "wollers: The hungry wollers waited by the door.", "bin": 0},
+          {"text": "grolped: The trantles grolped all night.", "bin": 1},
+          {"text": "drindle: Tomorrow the wollers will drindle home.", "bin": 1},
+          {"text": "flimbish: The flimbish trantles were asleep.", "bin": 2},
+          {"text": "bramish: We stepped over a bramish puddle.", "bin": 2},
+          {"text": "plindly: The trantles moved plindly across the yard.", "bin": 3},
+          {"text": "snurfily: She answered snurfily and walked away.", "bin": 3}
+        ],
+        "hints": ["Look at the ending first. What jobs do -ed, -ly and -ish usually give a word?", "After the or a word that describes, a word often names a thing. After will, it is usually an action."],
+        "praise": "Great sorting. You read each word's job from its position and its ending."
+      },
+      {
+        "type": "choose",
+        "say": "Kenji is the most articulate member of the debate team. What job does articulate do here, and what does it mean?",
+        "options": [{"text": "It describes Kenji: able to express ideas clearly."}, {"text": "It shows an action: to bend at a joint."}, {"text": "It names a thing: a team captain."}],
+        "answer": 0,
+        "hints": ["Which word does articulate tell you something about?", "Kenji is the most blank member. A word after the most usually describes. Which choice describes Kenji?"],
+        "praise": "Yes. Here it's an adjective. As a verb, articulate means to put an idea into clear words."
+      },
+      {
+        "type": "choose",
+        "say": "The internet at the cabin was sporadic. It worked for ten minutes on Monday morning, then not again until Wednesday night, and then only for an hour. What does sporadic mean?",
+        "options": [{"text": "very fast"}, {"text": "happening only now and then, at uneven times"}, {"text": "working all day and night"}],
+        "answer": 1,
+        "hints": ["The clues come after the word. When did the internet work?", "Ten minutes Monday, nothing until Wednesday night. Is that steady or on and off?"],
+        "praise": "Right. You read on to find clues after the word."
+      },
+      {
+        "type": "choose",
+        "say": "Two neighbors argued for weeks about fallen branches. Notes were taped to doors and voices got louder each Saturday. Things came to a head when one called the city and the other hired a lawyer. What does came to a head mean?",
+        "options": [{"text": "calmed down and ended peacefully"}, {"text": "reached the most serious point, where something had to happen"}, {"text": "started for the very first time"}],
+        "answer": 1,
+        "hints": ["Was the argument getting better or worse each week?", "Calling the city and hiring a lawyer are big steps. What point had the fight reached?"],
+        "praise": "Yes. The situation showed the meaning of the whole phrase."
+      },
+      {
+        "type": "choose",
+        "say": "The climbers will scale the cliff at dawn. Which meaning of scale fits this sentence?",
+        "options": [{"text": "a machine for weighing things"}, {"text": "one of the thin plates on a fish's skin"}, {"text": "to climb up something steep"}],
+        "answer": 2,
+        "hints": ["Scale comes after will. Is it naming a thing or showing an action here?", "Two choices are things. Which choice is an action climbers could do to a cliff?"],
+        "praise": "Right. Its job as a verb ruled out the noun meanings."
+      },
+      {"type": "done", "say": "You used whole paragraphs, turn words and word jobs to unlock new words and phrases!", "offscreen": "In your next read-aloud, stop at one new word or phrase. Your child reads two sentences on, names any turn word or the word's job, and gives a meaning."}
+    ]
+  }
+}

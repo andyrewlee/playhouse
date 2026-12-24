@@ -1,0 +1,129 @@
+{
+  "id": "g2-m04-l06",
+  "order": 6,
+  "title": "Add three numbers in any order",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.NBT.B.6", "MP7"],
+  "objective": "Your child adds three two-digit numbers, such as 26 + 35 + 14. They know the numbers can be added in any order and grouped any way, so they look for two that make a tens number first (26 + 14 = 40), or add all the tens and then all the ones.",
+  "objectiveChild": "I can add three two-digit numbers in the order that makes it easiest.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "About 250 dried beans or dry pasta",
+    "Six small cups",
+    "A bowl",
+    "Sticky notes",
+    "Paper tens strips and ones squares",
+    "A place-value mat: a sheet of paper with two columns labeled Tens and Ones",
+    "Index cards",
+    "A pencil and paper"
+  ],
+  "vocabulary": [
+    {"word": "any order", "meaning": "You can add numbers in any order and the total stays the same. 26 + 35 + 14 is the same as 26 + 14 + 35."},
+    {"word": "partners", "meaning": "Two numbers that are easy to add together, like 26 and 14, which make 40."},
+    {"word": "total", "meaning": "How many there are in all after you add."}
+  ],
+  "prerequisites": ["g2-m04-l05", "g2-m04-l02"],
+  "checks": [
+    {
+      "id": "g2-m04-l06-c1",
+      "prompt": "Write 23 + 18 + 27. Say: 'Which two will you add first? Why? What is the total?'",
+      "lookFor": "68. Your child adds 23 + 27 first because the ones make 10 (50), then adds 18.",
+      "ifNotYet": "Play Partner Hunt (in this lesson's hands-on activities) for a week, circling partners that make a tens number before adding. Then ask again.",
+      "standards": ["2.NBT.B.6"],
+      "milestone": "Both checks right on one day, with a reason for the order chosen."
+    },
+    {
+      "id": "g2-m04-l06-c2",
+      "prompt": "Write 32 + 15 + 41. Say: 'Add all the tens, then all the ones. What is the total?'",
+      "lookFor": "88: 30 + 10 + 40 = 80 and 2 + 5 + 1 = 8.",
+      "ifNotYet": "Build three numbers a day with strips and squares for a week, pushing all the tens together and all the ones together before adding. Then ask again.",
+      "standards": ["2.NBT.B.6"],
+      "milestone": "Both checks right on one day, with a reason for the order chosen."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m04-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Add three numbers in any order",
+        "instructions_parent": "For each problem ask \"Which two will you add first?\" Your child can circle the partners that make a ten, then writes the total. Read the stories in problems 2, 4, 6 and 8 aloud, and listen to the reason for problem 10.",
+        "items": [
+          {"type": "equation", "expression": "10 + 20 + 30 = ___"},
+          {"type": "equation", "text": "Soo-ah collected 14 leaves on Friday, 16 on Saturday and 23 on Sunday. How many leaves in all?", "expression": "14 + 16 + 23 = ___"},
+          {"type": "equation", "expression": "32 + 25 + 11 = ___"},
+          {"type": "equation", "text": "Emeka scored 27, 15 and 13 points in three basketball games. How many points in all?", "expression": "27 + 15 + 13 = ___"},
+          {"type": "equation", "expression": "18 + 44 + 22 = ___"},
+          {"type": "equation", "text": "A farm stand sold 35 peaches, 26 plums and 15 pears. How many pieces of fruit?", "expression": "35 + 26 + 15 = ___"},
+          {"type": "equation", "expression": "41 + 19 + 37 = ___"},
+          {"type": "problem", "text": "Chloe found 24 shells on Monday, 31 on Tuesday and 16 on Wednesday. How many shells did Chloe find in all?", "answer": "box", "work": 0.9},
+          {"type": "equation", "expression": "38 + 27 + 12 = ___"},
+          {"type": "equation", "text": "Solve. Which two did you add first? Why?", "expression": "46 + 29 + 54 = ___"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "26 plus 35 plus 14. Add the partners 26 and 14 first. They make 40. 40 plus 35 is 75.", "show": {"text": "26 + 35 + 14 = 75"}},
+      {
+        "type": "choose",
+        "say": "Look at 17, 25 and 13. Which two are partners that make a tens number?",
+        "options": [{"text": "17 + 13"}, {"text": "17 + 25"}, {"text": "25 + 13"}],
+        "answer": 0,
+        "hints": [
+          "Look at the ones digits: 7, 5 and 3. Which two ones make 10?",
+          "7 needs 3 to make 10. Which number ends in 3?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 17 plus 25 plus 13?",
+        "options": [{"numeral": 45}, {"numeral": 55}, {"numeral": 65}],
+        "answer": 1,
+        "hints": [
+          "Add the partners 17 and 13 first. What tens number do they make?",
+          "Now add 25 to that tens number."
+        ],
+        "praise": "You found partners first."
+      },
+      {
+        "type": "choose",
+        "say": "Add 21 plus 34 plus 42. Add the tens, then the ones. What is the total?",
+        "options": [{"numeral": 79}, {"numeral": 87}, {"numeral": 97}],
+        "answer": 2,
+        "hints": [
+          "20 and 30 and 40 make how many?",
+          "1 and 4 and 2 make how many ones? Put the tens and ones together."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Do 28 plus 16 plus 12 and 28 plus 12 plus 16 have the same total?",
+        "options": [{"text": "No"}, {"text": "Yes"}],
+        "answer": 1,
+        "hints": [
+          "Are the same three numbers in both?",
+          "Does changing the order change how many there are in all?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 45 plus 18 plus 22?",
+        "options": [{"numeral": 85}, {"numeral": 75}, {"numeral": 95}],
+        "answer": 0,
+        "hints": [
+          "Which two are easy to add first? Try 18 and 22.",
+          "18 and 22 make 40. Add 45 to 40."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You added three numbers in the easiest order.",
+        "offscreen": "Count three handfuls of beans and add the three numbers. Look for partners first."
+      }
+    ]
+  }
+}

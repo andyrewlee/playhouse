@@ -1,0 +1,183 @@
+{
+  "id": "g5-w02-l02",
+  "order": 2,
+  "title": "Dialogue, description and pacing",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.5.3.b"],
+  "objective": "Your child uses dialogue, description and pacing to develop the events of a story and show how characters respond. They write dialogue that does a job, describe actions, faces and thoughts instead of naming feelings, speed through time that doesn't matter and slow down the moments that do. Then they draft the unit story from the plan in lesson 1.",
+  "objectiveChild": "I can use dialogue, description and pacing to develop events and show how my characters respond.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The model scene The Ticket in this lesson, printed in large type",
+    "Your child's story plan from lesson 1",
+    "A jacket with pockets",
+    "A folded slip of paper for a pretend ticket",
+    "10 index cards",
+    "2 highlighters in different colors",
+    "Lined paper",
+    "A pencil",
+    "A timer"
+  ],
+  "vocabulary": [
+    {"word": "dialogue", "meaning": "The words characters say out loud, written inside quotation marks."},
+    {"word": "description", "meaning": "Words that help a reader see and feel what is happening: actions, faces, gestures, thoughts and details of the place."},
+    {"word": "pacing", "meaning": "How fast or slow a story moves. Writers speed through time that doesn't matter and slow down for the moments that do."},
+    {"word": "summarize", "meaning": "To tell a long stretch of time in a sentence or two, such as 'The drive took forty minutes.'"},
+    {"word": "respond", "meaning": "How a character reacts to an event: what they say, do, think and show on their face."}
+  ],
+  "prerequisites": ["g5-w02-l01"],
+  "checks": [
+    {
+      "id": "g5-w02-l02-c1",
+      "prompt": "Read aloud: 'Kai's science project fell off the table. It broke. Kai was upset. His dad helped him. Kai felt better.' Say: 'Rewrite this so the reader can see the event and how Kai and his dad respond. Use dialogue, description of actions, faces or thoughts, and slow down the moment it falls.'",
+      "lookFor": "The fall slowed down over several sentences (what Kai sees, hears and thinks as it happens), at least two lines of dialogue in quotation marks that show each character's response, and actions, a face or a thought that show Kai is upset without the word upset.",
+      "ifNotYet": "Play Freeze frame: act out the moment the project falls, and freeze. Ask 'What do you see? Hear? What is Kai thinking? What does his face do?' Write one sentence for each answer, then add what Dad says.",
+      "standards": ["W.5.3.b"],
+      "milestone": "Develops an event with dialogue, description and a slowed-down moment that shows how characters respond, without help."
+    },
+    {
+      "id": "g5-w02-l02-c2",
+      "prompt": "Read aloud this plan: 'Mila waits three weeks for her tryout day. She eats breakfast and rides to the gym. At the tryout, she has one shot left to make the team. She shoots. Then she goes home.' Ask: 'Which part would you speed up, and which would you slow down? Why?' Then say: 'Write the whole thing with a good pace.'",
+      "lookFor": "The three weeks, breakfast, the ride and going home each summarized in a sentence or two, and the last shot slowed down over at least five sentences with actions, a thought, a sensory detail and a line of dialogue. Your child explains that the shot matters most to what Mila wants.",
+      "ifNotYet": "Draw a pacing line: a long box for the moment that matters most and tiny boxes for the rest. Ask 'Where would a movie camera go slow motion?' Write the tiny boxes first in one sentence each, then fill the long box.",
+      "standards": ["W.5.3.b"],
+      "milestone": "Chooses what to speed up and slow down and paces a story to match, without help."
+    },
+    {
+      "id": "g5-w02-l02-c3",
+      "prompt": "Say: 'Two friends hear that their soccer game is canceled because of rain. Write the moment, and show how each one responds differently, with dialogue and description. Don't use the words happy, sad, mad or excited.'",
+      "lookFor": "Two clearly different responses (for example one relieved and one disappointed), each shown with at least one line of dialogue and an action, gesture, face or thought, with no feeling words named.",
+      "ifNotYet": "Act it out together, each taking a character. Freeze after each line and ask 'What is your face doing? What are your hands doing?' Write down what you both did, then turn it into sentences.",
+      "standards": ["W.5.3.b"],
+      "milestone": "Shows two characters responding differently to one event, using dialogue and description."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-w02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Dialogue, description and pacing",
+        "instructions_parent": "Read each item aloud with your child. They circle or write the answers. Problem 9 continues the unit story in their writing folder; tick Done when the slow-motion part is drafted and highlighted.",
+        "items": [
+          {"type": "problem", "text": "What is pacing?", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Speed up or slow down? \"Riding the bus to school on an ordinary Tuesday.\"", "choices": ["speed up", "slow down"]},
+          {"type": "choice", "text": "Speed up or slow down? \"The moment you open the envelope that says whether you got into the art camp.\"", "choices": ["speed up", "slow down"]},
+          {"type": "problem", "text": "Write one sentence that summarizes a long car trip to a lake.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Rewrite to show, not tell: \"Jada was scared of the thunder.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Which line of dialogue does a job, and what is the job? (a) \"Hey.\" \"Hey.\" (b) \"Mom said if the dog digs up the garden one more time, he goes back to the shelter.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write two lines of dialogue for two characters who just found out the pool is closed: one who is relieved and one who is disappointed. Add an action for each.", "answer": "lines", "lines": 4},
+          {"type": "write", "text": "Write a slowed-down moment of at least five sentences: a kid stands at the top of a tall water slide. Use an action, something seen, something heard, a thought and a line of dialogue.", "lines": 6},
+          {"type": "oral", "text": "Keep drafting the unit story. When you reach the most exciting part, write it in slow motion. Then highlight one part you sped up and one part you slowed down."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read The Ticket together before this game. Your child picks sentences that slow a moment down, sorts what to speed up and slow down, picks dialogue that does a job and finds description that shows a feeling.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Writers develop events with dialogue, description and pacing. They speed through time that doesn't matter and slow down the moments that do.",
+        "show": {"text": "Speed up: The drive took forty minutes.   Slow down: Empty."}
+      },
+      {
+        "type": "sort",
+        "say": "Owen is going to visit his grandma by train. Sort each part: speed it up or slow it down?",
+        "bins": [{"text": "Speed it up"}, {"text": "Slow it down"}],
+        "items": [
+          {"text": "The forty-minute drive to the station", "bin": 0},
+          {"text": "The moment Owen finds his pocket empty", "bin": 1},
+          {"text": "Packing his bag the night before", "bin": 0},
+          {"text": "Finding the ticket as the train pulls in", "bin": 1}
+        ],
+        "hints": [
+          "Slow down the moments that matter most to what Owen wants. What does he want?",
+          "Owen wants to get on the train. Which moments decide whether he will?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentences slow down a big moment?",
+        "options": [
+          {"text": "Sofia jumped off the high dive, and it was scary."},
+          {"text": "Sofia curled her toes over the edge of the board. Below, the water glittered, so far away. Don't look down, she told herself. She looked down."},
+          {"text": "Sofia went to the pool and jumped off the high dive and swam to the side."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Slowing down means spending more sentences on one moment. Which choice stays on one moment the longest?",
+          "Which choice tells what Sofia does, sees and thinks before she jumps?"
+        ],
+        "praise": "Yes! Four sentences for a few seconds: an action, something she sees and a thought. That's slow motion."
+      },
+      {
+        "type": "choose",
+        "say": "Which line of dialogue moves the story forward?",
+        "options": [
+          {"text": "\"Hi, Bea.\" \"Hi, Owen.\" \"How are you?\" \"Fine.\""},
+          {"text": "\"If we miss this train, Grandma waits at the station alone for an hour.\""},
+          {"text": "\"I like trains a lot.\""}
+        ],
+        "answer": 1,
+        "hints": [
+          "Good dialogue does a job: it shows a character or raises the stakes. Which line makes the problem matter more?",
+          "Which line tells us what will happen if Owen doesn't find the ticket?"
+        ],
+        "praise": "Right. That line raises the stakes, so the reader cares whether Owen finds the ticket."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence shows that Owen is nervous without using the word nervous?",
+        "options": [
+          {"text": "Owen was very nervous."},
+          {"text": "Owen felt nervous and worried."},
+          {"text": "Owen's voice cracked on her name, and his face went hot."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Showing means telling what a character does, says or shows on their face. Which choice does that?",
+          "Two choices name the feeling. Which one makes you picture it instead?"
+        ],
+        "praise": "Yes. A cracking voice and a hot face let the reader feel Owen's nerves without being told."
+      },
+      {
+        "type": "choose",
+        "say": "Owen panics when his ticket is missing. Which line shows that his sister Bea responds in a different way?",
+        "options": [
+          {"text": "His sister didn't even look up from her book. \"Did you check your back pocket?\""},
+          {"text": "Bea screamed and dropped her book on the floor."},
+          {"text": "\"Oh no, oh no, oh no!\" Bea cried."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Owen panics. A different response would be calm. Which line is calm?",
+          "Which line shows Bea staying still and asking a sensible question?"
+        ],
+        "praise": "Right. Bea stays calm, and the difference between the two responses makes the scene more interesting."
+      },
+      {
+        "type": "order",
+        "say": "Put this paced scene in order: fast at first, then slow at the important moment.",
+        "items": [
+          {"text": "The drive to the station took forty minutes."},
+          {"text": "At the ticket gate, Owen reached into his jacket pocket."},
+          {"text": "Empty."},
+          {"text": "He tried the other pocket. A gum wrapper. A pebble."},
+          {"text": "\"Bea,\" he whispered. \"I had it in the car.\""}
+        ],
+        "hints": [
+          "Fast parts come first, to get the reader to the important place. Which sentence covers the most time?",
+          "Owen can't find the pocket empty until he reaches into it."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You used dialogue, description and pacing like a real writer!",
+        "offscreen": "Tell a grown-up about a moment from your day in slow motion: what you saw, heard, did and thought."
+      }
+    ]
+  }
+}

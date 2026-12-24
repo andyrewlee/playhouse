@@ -1,0 +1,136 @@
+{
+  "id": "g6-h01-l01",
+  "order": 1,
+  "title": "How we know about people before writing",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.His.10.6-8", "D2.His.11.6-8"],
+  "objective": "Your child explains why the record of people before writing has gaps, and uses clues such as soil layers, materials and similar finds to infer who made an object, when, where and for whom, saying how sure they are.",
+  "objectiveChild": "I can work out where an old object probably came from, and say what the evidence can't tell me.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "12 slips of paper",
+    "6 index cards for the clues",
+    "A ruler marked in centimeters",
+    "Paper and a pencil",
+    "About 16 small household things that would last or rot",
+    "A deep clear container, rice, oats and dry beans"
+  ],
+  "vocabulary": [
+    { "word": "prehistory", "meaning": "The time before people in a place left written records." },
+    { "word": "artifact", "meaning": "A thing that people made or used." },
+    { "word": "archaeologist", "meaning": "A person who studies the past by finding and examining the things people left." },
+    { "word": "limitation", "meaning": "Something that a source or a set of evidence can't tell us." },
+    { "word": "infer", "meaning": "To work something out from clues when nobody tells you directly." }
+  ],
+  "prerequisites": ["g5-h01-l01"],
+  "checks": [
+    {
+      "id": "g6-h01-l01-c1",
+      "prompt": "Say: 'At a camp 20,000 years old, diggers found stone points and animal bones, but no clothes, ropes or baskets. What can they say about those missing things, and why?'",
+      "lookFor": "They can only say none were found. Hide, rope and baskets usually rot, so the people may well have had them.",
+      "ifNotYet": "Go back to the kitchen slips. Take away what would rot, one slip at a time, and ask after each, 'Did we stop having it, or did the ground lose it?'",
+      "standards": ["D2.His.10.6-8"],
+      "milestone": "Names a gap in the record and says what caused it."
+    },
+    {
+      "id": "g6-h01-l01-c2",
+      "prompt": "Say: 'A shell bead with no label is found far from the sea, in a layer with charcoal 9,000 years old. Beads just like it come from a coast 200 km away. Where was it probably from, about when, and who might it have been for?'",
+      "lookFor": "Probably made near that coast, because the beads match; about 9,000 years old, from the charcoal. Perhaps for someone to wear or trade, which is less certain.",
+      "ifNotYet": "Lay out two of the flute clue cards and ask what each one adds. Then give a new object with just an age clue and a place clue.",
+      "standards": ["D2.His.11.6-8"],
+      "milestone": "Infers a maker, date, place and audience from other evidence."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-h01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How we know about people before writing",
+        "instructions_parent": "Put the cards and passage away first. For 5 and 6, a sensible answer with a clue behind it is right, even if it is worded differently from the key.",
+        "items": [
+          { "type": "problem", "text": "What is an artifact? Give one example you didn't use this week.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name two materials that usually last thousands of years and two that usually rot. What could save the ones that rot?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Someone says, \"Stone Age people made everything from stone.\" What is wrong with that?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "How did scientists work out where the copper in Ötzi's axe came from?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A digger finds a small clay lamp with no writing on it. It lay in a layer with charcoal dated to 3,000 years ago. Its clay matches a riverbank 60 km away, and the same kind of lamp is common in tombs near that river. Suggest a likely date, where it was made and what it was for. Give a clue for each.", "answer": "lines", "lines": 4 },
+          { "type": "problem", "text": "In problem 5, which of your three answers are you least sure of, and why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a cross-section of the ground with three layers. Put a coin in the top layer, a pot in the middle and a stone blade in the bottom one. Label the oldest layer and say how you know.", "answer": "space", "space": 2.2 },
+          { "type": "problem", "text": "At one site, diggers find 400 stone tools and no baskets. Write what they can safely say about baskets, and one kind of evidence they could look for.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "For most of human history, nobody wrote anything down. Let's see how well you can read things instead.", "show": [{ "text": "bone" }, { "text": "stone" }, { "text": "clay" }] },
+      {
+        "type": "sort",
+        "say": "Buried in damp soil for 5,000 years: what usually lasts, and what usually rots?",
+        "bins": [{ "text": "Usually lasts" }, { "text": "Usually rots" }],
+        "items": [
+          { "text": "stone blade", "bin": 0 },
+          { "text": "reed basket", "bin": 1 },
+          { "text": "fired clay pot", "bin": 0 },
+          { "text": "leather shoe", "bin": 1 },
+          { "text": "loaf of bread", "bin": 1 }
+        ],
+        "hints": ["Which of these did a plant or an animal grow?", "Tiny living things in wet soil eat plants, skins and food. They can't eat stone or fired clay."]
+      },
+      {
+        "type": "choose",
+        "say": "A site has hundreds of stone tools and no wooden ones. What is the best conclusion?",
+        "options": [
+          { "text": "The people never used wood" },
+          { "text": "There were no trees nearby" },
+          { "text": "Wooden tools may have rotted away" }
+        ],
+        "answer": 2,
+        "hints": ["What happens to wood in damp ground?", "Not finding something doesn't prove it was never there."]
+      },
+      {
+        "type": "choose",
+        "say": "Three layers of soil lie one on top of another, never disturbed. Where is the oldest object?",
+        "options": [{ "text": "in the bottom layer" }, { "text": "in the middle layer" }, { "text": "in the top layer" }],
+        "answer": 0,
+        "hints": ["Which layer had to be there first?", "Each new layer settles on top of the ones before it."]
+      },
+      {
+        "type": "choose",
+        "say": "You want to know where the metal in an old axe was mined. What would help most?",
+        "options": [
+          { "text": "Weighing the axe" },
+          { "text": "Comparing its metal with ore from different mines" },
+          { "text": "Asking who owns it now" }
+        ],
+        "answer": 1,
+        "hints": ["Which of these brings in another source to compare with?", "Ore from different places has a different mix of traces in it."]
+      },
+      {
+        "type": "choose",
+        "say": "An axe's copper came from a mine 500 km away from where the axe was found. What do we know for sure?",
+        "options": [
+          { "text": "The owner walked to the mine" },
+          { "text": "The owner bought it from a miner" },
+          { "text": "The copper made the journey somehow" }
+        ],
+        "answer": 2,
+        "hints": ["Could it have passed through several people's hands?", "The metal shows where it began. It doesn't show who carried it."]
+      },
+      {
+        "type": "choose",
+        "say": "Which question about a 40,000-year-old flute is hardest to answer from the ground?",
+        "options": [
+          { "text": "What is it made of?" },
+          { "text": "What tune did people play on it?" },
+          { "text": "Which layer was it in?" }
+        ],
+        "answer": 1,
+        "hints": ["Which of these left something you could hold or measure?", "Sound is gone as soon as it is made."]
+      },
+      { "type": "done", "say": "You can read a thing with no words on it, and say what it leaves out!", "offscreen": "Choose one object in your home. Tell someone what it would say about you in 5,000 years, and what it would get wrong." }
+    ]
+  }
+}

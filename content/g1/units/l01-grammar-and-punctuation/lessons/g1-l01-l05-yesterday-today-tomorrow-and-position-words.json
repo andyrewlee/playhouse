@@ -1,0 +1,136 @@
+{
+  "id": "g1-l01-l05",
+  "order": 5,
+  "title": "Yesterday, today, tomorrow and position words",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.1.1.e", "L.1.1.i"],
+  "objective": "Your child uses verbs to show when something happens: in the past (Yesterday I walked home), the present (Today I walk home) and the future (Tomorrow I will walk home). Your child uses common prepositions, the small words that tell where or when, such as under, beside, toward, beyond, before, after and during.",
+  "objectiveChild": "I can tell when something happens and use words like toward, beyond and during.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "3 sticky notes",
+    "A marker",
+    "A toy car or a small ball",
+    "A chair",
+    "A box or basket",
+    "A stuffed animal or another small toy",
+    "3 index cards",
+    "A pillow",
+    "A towel",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "past", "meaning": "Already happened, like yesterday. Many past verbs end in ed: walked, jumped."},
+    {"word": "present", "meaning": "Happening now or every day: I walk, she walks."},
+    {"word": "future", "meaning": "Has not happened yet, like tomorrow: I will walk."},
+    {"word": "preposition", "meaning": "A small word that tells where or when, like under, toward, beyond or during."},
+    {"word": "toward", "meaning": "In the direction of something, getting closer to it."},
+    {"word": "beyond", "meaning": "Past something and farther away, on the other side of it."},
+    {"word": "during", "meaning": "While something else is happening, like during lunch."}
+  ],
+  "prerequisites": ["g1-l01-l04"],
+  "checks": [
+    {
+      "id": "g1-l01-l05-c1",
+      "prompt": "Say: 'Finish these with the word play. Yesterday I ___. Today I ___. Tomorrow I ___.'",
+      "lookFor": "played; play; will play.",
+      "ifNotYet": "Make the three cards Yesterday, Today and Tomorrow. Your child stands on a card and says a sentence that fits it, with one verb a day for a few days (jump, cook, paint).",
+      "standards": ["L.1.1.e"],
+      "milestone": "Secure: all three times right with a new verb."
+    },
+    {
+      "id": "g1-l01-l05-c2",
+      "prompt": "Give your child a toy. Say: 'Move the toy toward the door. Now put it beside the chair. Now tell me what you did during lunch today, using the word during.'",
+      "lookFor": "The toy moves closer to the door, ends up next to the chair, and your child says a sentence such as 'I drank milk during lunch.'",
+      "ifNotYet": "Play Where Is Bear? for a few days with two position words at a time, then add one new word each day.",
+      "standards": ["L.1.1.i"],
+      "milestone": "Secure: follows both directions and uses during correctly."
+    },
+    {
+      "id": "g1-l01-l05-c3",
+      "prompt": "Say: 'Tell me one thing you did yesterday and one thing you will do tomorrow.'",
+      "lookFor": "A past verb for yesterday (I went, I baked) and will plus a verb for tomorrow (I will go).",
+      "ifNotYet": "Every evening for a week, ask 'What did you do today?' and 'What will you do tomorrow?' and repeat your child's answer with the right verb.",
+      "standards": ["L.1.1.e"],
+      "milestone": "Secure: past and future verbs right in your child's own sentences."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-l01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Yesterday, today, tomorrow and position words",
+        "instructions_parent": "Read each item aloud. Your child writes the missing word in the blank, rewrites the sentence for 3 and 4, and writes their own sentence for 9.",
+        "items": [
+          {"type": "problem", "text": "Finish it: Today I jump. Yesterday I ___.", "answer": "none"},
+          {"type": "problem", "text": "Finish it: Today I paint. Tomorrow I ___.", "answer": "none"},
+          {"type": "problem", "text": "Fix the verb: Yesterday I play tag with my cousin Dev.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Fix the verb: Tomorrow Ines and I went to the aquarium.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Fill in under or over: The plane flew ___ our house.", "answer": "none"},
+          {"type": "problem", "text": "Fill in toward or beyond: The puppy ran ___ me and licked my hand.", "answer": "none"},
+          {"type": "problem", "text": "Fill in during or beyond: I fell asleep ___ the long car ride.", "answer": "none"},
+          {"type": "problem", "text": "Fill in toward or beyond: Grandpa Sol lives far away, ___ the big hills.", "answer": "none"},
+          {"type": "problem", "text": "Write one sentence about something you will do tomorrow, using one where word.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "The verb tells when. Yesterday I walked. Today I walk. Tomorrow I will walk.", "show": [{"text": "Yesterday I walked."}, {"text": "Today I walk."}, {"text": "Tomorrow I will walk."}]},
+      {
+        "type": "choose",
+        "say": "Which words fit: Yesterday I ___ home.",
+        "options": [{"text": "walk"}, {"text": "walked"}, {"text": "will walk"}],
+        "answer": 1,
+        "hints": ["Did yesterday already happen, or has it not happened yet?", "For something that already happened, which verb has ed at the end?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which words fit: Tomorrow we ___ a cake.",
+        "options": [{"text": "baked"}, {"text": "bakes"}, {"text": "will bake"}],
+        "answer": 2,
+        "hints": ["Has tomorrow happened yet?", "For something that has not happened yet, which choice has the word will?"]
+      },
+      {
+        "type": "sort",
+        "say": "Did it already happen, or will it happen? Sort the sentences.",
+        "bins": [{"text": "Already happened"}, {"text": "Will happen"}],
+        "items": [{"text": "I jumped.", "bin": 0}, {"text": "I will jump.", "bin": 1}, {"text": "She played.", "bin": 0}, {"text": "We will play.", "bin": 1}],
+        "hints": ["Does the verb end in ed, or does it have will before it?", "Will means it has not happened yet. Which sentences have will?"]
+      },
+      {
+        "type": "choose",
+        "say": "The car drives closer and closer to the house. Which word fits: The car drives ___ the house.",
+        "options": [{"text": "toward"}, {"text": "during"}],
+        "answer": 0,
+        "hints": ["Is the car getting closer, or is something happening at the same time?", "Which word means in the direction of something?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word fits: We ate popcorn ___ the movie.",
+        "options": [{"text": "during"}, {"text": "beyond"}, {"text": "under"}],
+        "answer": 0,
+        "hints": ["Did we eat popcorn at the same time the movie was on?", "Which word means while something is happening?"]
+      },
+      {
+        "type": "choose",
+        "say": "The ball flew past the fence and landed far away on the other side. Which word fits: The ball flew ___ the fence.",
+        "options": [{"text": "during"}, {"text": "beyond"}],
+        "answer": 1,
+        "hints": ["Did the ball stop at the fence, or go past it?", "Which word means past something and farther away?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word fits: The cat hid ___ the bed, down low where it was dark.",
+        "options": [{"text": "over"}, {"text": "during"}, {"text": "under"}],
+        "answer": 2,
+        "hints": ["Was the cat up high or down low?", "Which word means below something?"]
+      },
+      {"type": "done", "say": "You told when and where! Let's hide a toy and give clues.", "offscreen": "Where is bear? Hide a toy while your child covers their eyes. Give clues with position words (It is under something, beside the couch), then your child tells you where they looked, using past verbs."}
+    ]
+  }
+}

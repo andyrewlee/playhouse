@@ -1,0 +1,180 @@
+{
+  "id": "k3-c01-l06",
+  "order": 6,
+  "title": "Sort it, count it, graph it",
+  "strand": "world",
+  "domain": "Extra: Computer Science and AI",
+  "week": 22,
+  "standards": ["PK.CS", "K.MD.B.3"],
+  "objective": "Your child collects data the way a computer does: sorts things into groups, counts each group, shows the counts on a picture graph, and uses the graph to answer questions (which has the most, which has the fewest). This is the Kindergarten data standard K.MD.B.3.",
+  "objectiveChild": "I can sort things, count each group and read a picture graph.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Picture graph mat",
+    "A handful of mixed small things in 3 kinds, 10 or fewer of each (big blocks, toy animals, crayons)",
+    "A bag or towel to hide the pile",
+    "Teddy or another stuffed animal",
+    "Paper",
+    "Crayons",
+    "A small bag of colored cereal or fruit snacks",
+    "A cup"
+  ],
+  "manipulatives": ["k3-pr-graph-mat"],
+  "vocabulary": [
+    {
+      "word": "data",
+      "meaning": "Facts we collect, like how many of each thing there are. Computers keep lots of data."
+    },
+    {
+      "word": "graph",
+      "meaning": "A picture that shows how many are in each group, so we can compare quickly."
+    },
+    {"word": "most", "meaning": "The group with the biggest number."},
+    {"word": "fewest", "meaning": "The group with the smallest number."}
+  ],
+  "checks": [
+    {
+      "id": "k3-c01-l06-c1",
+      "prompt": "Mixed objects of 3 kinds. 'Sort them.'",
+      "lookFor": "Three groups, nothing in the wrong place.",
+      "ifNotYet": "Make a two-group graph a few times, then try three groups again.",
+      "standards": ["PK.CS", "K.MD.B.3"],
+      "milestone": "4 of 4, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-c01-l06-c2",
+      "prompt": "'How many in each group?'",
+      "lookFor": "Correct count for each (10 or fewer).",
+      "ifNotYet": "Make a two-group graph a few times, then try three groups again.",
+      "standards": ["PK.CS", "K.MD.B.3"],
+      "milestone": "4 of 4, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-c01-l06-c3",
+      "prompt": "'Which group has the most? The fewest?'",
+      "lookFor": "Names the biggest and the smallest group.",
+      "ifNotYet": "Make a two-group graph a few times, then try three groups again.",
+      "standards": ["PK.CS", "K.MD.B.3"],
+      "milestone": "4 of 4, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-c01-l06-c4",
+      "prompt": "Show a graph with 5 dogs and 3 cats. 'Which has more? How do you know?'",
+      "lookFor": "Dogs; 5 is more, or the dog column is taller.",
+      "ifNotYet": "Make a two-group graph a few times, then try three groups again.",
+      "standards": ["PK.CS", "K.MD.B.3"],
+      "milestone": "4 of 4, or 3 of 4 with a quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-c01-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Our Picture Graph",
+        "instructions_parent": "Read each part to your child. They count each group and write the number, then circle the group with the most. In the box, they draw a quick picture graph of their favorite snacks or toys.",
+        "items": [
+          {"type": "count-write", "picture": "apple", "count": 4},
+          {"type": "count-write", "picture": "banana", "count": 2},
+          {"type": "count-write", "picture": "grapes", "count": 6},
+          {
+            "type": "circle-picture",
+            "prompt": "Which fruit has the most? Circle it.",
+            "pictures": ["apple", "banana", "grapes"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Make a picture graph: draw one square for each toy in 2 groups.",
+            "lines": 0
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-graph-mat"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "sort",
+        "say": "Sort the data. Animals here, food there.",
+        "bins": [{"text": "Animals"}, {"text": "Food"}],
+        "items": [
+          {"picture": "dog", "bin": 0},
+          {"picture": "apple", "bin": 1},
+          {"picture": "cat", "bin": 0},
+          {"picture": "cheese", "bin": 1},
+          {"picture": "fish", "bin": 0},
+          {"picture": "bread", "bin": 1},
+          {"picture": "cow", "bin": 0}
+        ],
+        "hints": [
+          "Look at one picture. Can you eat it, or is it an animal?",
+          "A dog is an animal. Where does it go?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count each group on the graph. How many children voted for dogs?",
+        "picture": "dog",
+        "count": 5,
+        "options": [4, 5, 6],
+        "answer": 5,
+        "arrangement": "line",
+        "hints": ["Touch each dog as you count.", "What number did you say on the last dog?"]
+      },
+      {
+        "type": "count",
+        "say": "How many voted for cats?",
+        "picture": "cat",
+        "count": 3,
+        "options": [2, 3, 4],
+        "answer": 3,
+        "arrangement": "line",
+        "hints": ["Touch each cat once.", "Start at the first cat: 1..."]
+      },
+      {
+        "type": "count",
+        "say": "How many voted for fish?",
+        "picture": "fish",
+        "count": 7,
+        "options": [6, 7, 8],
+        "answer": 7,
+        "arrangement": "line",
+        "hints": ["Point to each fish as you count.", "Count again slowly and say the last number."]
+      },
+      {
+        "type": "choose",
+        "say": "Look at the two groups. Answer the question. Which group has more?",
+        "options": [{"picture": "apple", "dots": 6}, {"picture": "banana", "dots": 4}],
+        "answer": 0,
+        "hints": ["Count the apples. Now count the bananas.", "Which number is bigger?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which group has fewer?",
+        "options": [{"picture": "car", "dots": 7}, {"picture": "ball", "dots": 3}],
+        "answer": 1,
+        "hints": ["Count each group. Which number is smaller?"]
+      },
+      {
+        "type": "choose",
+        "say": "Read the graph. 5 votes for dogs, 3 for cats, 7 for fish. Which pet has the most votes?",
+        "options": [{"picture": "dog"}, {"picture": "cat"}, {"picture": "fish"}],
+        "answer": 2,
+        "hints": ["Which number is biggest: 5, 3 or 7?", "Which column would be the tallest?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which pet has the fewest votes?",
+        "options": [{"picture": "dog"}, {"picture": "cat"}, {"picture": "fish"}],
+        "answer": 1,
+        "hints": ["Which number is smallest: 5, 3 or 7?"]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Family Vote Graph: Your child asks family members (or stuffed animals) 'Which fruit do you like best?' and colors one square in that column for each answer. Count each column, say which has the most and the fewest, and tell everyone the result."
+      }
+    ]
+  }
+}

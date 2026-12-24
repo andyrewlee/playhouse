@@ -1,0 +1,132 @@
+{
+  "id": "k2-u03-l08",
+  "order": 8,
+  "title": "Where Is It? Position Words",
+  "strand": "math",
+  "domain": "geometry",
+  "standards": ["K.G.A.1", "PK.CS", "L.K.1.e"],
+  "skills": ["geo-position-words", "lv-prepositions"],
+  "items": [
+    "geo-position-words.on",
+    "geo-position-words.under",
+    "geo-position-words.next-to",
+    "geo-position-words.behind",
+    "geo-position-words.in-front-of",
+    "geo-position-words.between"
+  ],
+  "foundations": ["ELOF P-MATH 10", "CA PLF Geometry 2.1"],
+  "objective": "I can use words like on, under, next to, behind, in front of and between to tell where something is.",
+  "objectiveChild": "I can use words like on, under, next to, behind, in front of and between to tell where something is.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "a stuffed animal",
+    "a shoebox or small box",
+    "2 more small toys",
+    "a chair",
+    "a blanket or pillows for Day 2",
+    "position cards"
+  ],
+  "manipulatives": ["position-cards", "shape-cards", "pattern-tiles"],
+  "vocabulary": [
+    "on",
+    "under",
+    "next to",
+    "beside",
+    "behind",
+    "in front of",
+    "between",
+    "in the middle",
+    "inside",
+    "above",
+    "below",
+    "where"
+  ],
+  "review": ["k2-u03-l07", "k2-u02-l07", "k2-u02-l08"],
+  "checks": [
+    {
+      "id": "k2-u03-l08-check",
+      "prompt": "In play, ask your child to put Bear (or any toy) under, next to, behind, in front of and between (2 cups). Then put Bear somewhere yourself and Say: \"Where is Bear?\" Do this for on and behind.",
+      "lookFor": "Places the toy correctly for at least 5 of 6 words, and says at least 3 different where-words to describe placements.",
+      "ifNotYet": "Almost: Places the toy correctly but describes by pointing or \"there,\" or mixes up in front of and behind.\nNot yet: Gets on and under but not the others, even with a choice of two.",
+      "standards": ["K.G.A.1", "L.K.1.e"],
+      "ifEasy": "More words: inside, outside, above, below, beside, over, around. Use the inside and above position cards.",
+      "milestone": "Follows and uses on, under, next to, behind, in front of and between (placing a toy and describing where it is) on 2 different days, in 2 formats (toy and box, then hide-and-find or obstacle course)."
+    }
+  ],
+  "printablePdfs": ["printables/u03/k2-u03-l08.pdf"],
+  "printableSpec": {
+    "page_title": "Where Is It?",
+    "instructions_for_parent": "Read each line aloud and act it out with a toy first. Your child draws the first thing, then adds the second thing in the right place. Then ask: Where is it? Listen for the where-word. Any drawing that shows the idea is great.",
+    "sections": [
+      {"type": "text", "text": "On, under, next to, behind, in front of, between."},
+      {"type": "draw_box", "prompt": "Draw a box. Draw a cat ON the box.", "lines": 0},
+      {"type": "draw_box", "prompt": "Draw a table. Draw a dog UNDER the table.", "lines": 0},
+      {"type": "draw_box", "prompt": "Draw two trees. Draw a bird BETWEEN the trees.", "lines": 0}
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Where words tell where something is. On, under, next to, behind, in front of, between.",
+        "show": {"picture": "teddy bear"}
+      },
+      {"type": "listen", "say": "Say it with me: under.", "word": "under"},
+      {
+        "type": "show",
+        "say": "Let's move! Stand up. Put your hand on your head. Now put your hands behind your back.",
+        "show": {"picture": "run"}
+      },
+      {
+        "type": "story",
+        "say": "",
+        "pages": [
+          {"say": "Hen lost her hat again! Is it under the bed? No!", "picture": "bed"},
+          {"say": "Is it behind the door? No!", "picture": "door"},
+          {"say": "Is it next to the lamp? No!", "picture": "lamp"},
+          {"say": "Is it in the box? Yes! Hen's hat is in the box.", "picture": "box"}
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Where did Hen look first? Under the...",
+        "options": [{"picture": "bed"}, {"picture": "tree"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Hen looked behind something. Tap the thing Hen looked behind.",
+        "options": [{"picture": "box"}, {"picture": "door"}, {"picture": "lamp"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "The bird is on the tree. Tap what it's on.",
+        "options": [{"picture": "tree"}, {"picture": "car"}],
+        "answer": 0
+      },
+      {
+        "type": "show",
+        "say": "Get a toy and a box. Put the toy under the box. Now put it next to the box. Tell a grown-up where it is!",
+        "show": {"picture": "box"}
+      },
+      {
+        "type": "program",
+        "say": "Help the rabbit get to the carrot. Go around the rock!",
+        "hints": ["The rock is below the rabbit. Which way can it go first?"],
+        "grid": {
+          "size": 3,
+          "start": {"row": 0, "col": 0},
+          "goal": {"row": 2, "col": 1},
+          "rocks": [{"row": 1, "col": 0}]
+        }
+      },
+      {
+        "type": "done",
+        "say": "You know where words! On, under, next to, behind, in front of and between."
+      }
+    ]
+  }
+}

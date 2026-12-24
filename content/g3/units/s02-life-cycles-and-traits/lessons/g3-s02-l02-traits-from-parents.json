@@ -1,0 +1,118 @@
+{
+  "id": "g3-s02-l02",
+  "order": 2,
+  "title": "Traits from parents",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["3-LS3-1"],
+  "objective": "Your child invents a family of creatures with a coin, counts which traits the babies got from each parent, and measures how beans from one bag vary. They use the data to show that young inherit traits from their parents and that members of a group still differ.",
+  "objectiveChild": "I can use data to show which traits come from parents and how a family can still be different.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "A coin",
+    "Paper, and crayons or colored pencils",
+    "20 dried beans from one bag",
+    "A ruler with millimeters",
+    "4 index cards",
+    "10 leaves from one plant (optional)"
+  ],
+  "vocabulary": [
+    { "word": "trait", "meaning": "Something about a living thing that you can notice or measure, such as fur color or leaf shape." },
+    { "word": "inherit", "meaning": "To get a trait from your parents when your life begins." },
+    { "word": "offspring", "meaning": "The young of a plant or animal." },
+    { "word": "variation", "meaning": "The differences between members of the same kind." }
+  ],
+  "prerequisites": ["g3-s02-l01"],
+  "checks": [
+    {
+      "id": "g3-s02-l02-c1",
+      "prompt": "Show your child the Zib table and drawings. Say: 'Use this data to prove two things: that the babies got their traits from their parents, and that the family varies.'",
+      "lookFor": "Points to traits in the babies that match A or B, and to numbers or drawings that show the babies are not all the same.",
+      "ifNotYet": "Color A's traits red and B's traits blue on each baby, then make two more babies and ask where each trait came from.",
+      "standards": ["3-LS3-1"],
+      "milestone": "Uses data to show that traits are inherited and that they vary within a group."
+    },
+    {
+      "id": "g3-s02-l02-c2",
+      "prompt": "Say: 'A white hen and a black rooster had 10 chicks. 6 were black, 3 were white and 1 was speckled. All 10 had yellow legs like their parents. What did the chicks inherit? What varied?'",
+      "lookFor": "All inherited yellow legs. Feather color varied: some like each parent, and one that looked like neither.",
+      "ifNotYet": "Sort any group of living things, such as leaves from one plant, by what is the same in all of them and what is different, then ask again with a new family.",
+      "standards": ["3-LS3-1"],
+      "milestone": "Uses data to show that traits are inherited and that they vary within a group."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-s02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Traits from parents",
+        "instructions_parent": "Put the reading and the Zib drawings away first. Read a question aloud if that helps. In 4, let your child use the table and say how they know; in 7 and 8 the reason is what counts.",
+        "items": [
+          { "type": "problem", "text": "What is an inherited trait?", "answer": "lines", "lines": 2 },
+          { "type": "choice", "text": "Which of these did a puppy inherit from its parents: its floppy ears, its red collar, or knowing its name?", "choices": ["its floppy ears", "its red collar", "knowing its name"] },
+          { "type": "problem", "text": "Two rabbits have six babies, and no two look exactly alike. Why not?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A gray mother cat and a black father cat had 8 kittens. 5 were gray and 3 were black. 7 had short tails like both parents, and 1 had a long tail. Which trait, color or tail, varied more? How do you know?", "answer": "lines", "lines": 2, "visual": { "kind": "table", "rows": [["Trait", "Kittens"], ["gray fur", "5"], ["black fur", "3"], ["short tail", "7"], ["long tail", "1"]] } },
+          { "type": "problem", "text": "Mendel's purple pea plants had some young with white flowers. Where did the white come from?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw two leaves from the same tree that show one trait they share and one trait that varies. Label both.", "answer": "space", "space": 1.6 },
+          { "type": "problem", "text": "Omar says, \"Girl puppies look like the mother and boy puppies look like the father.\" How could you use a real litter to test his idea?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A farmer wants sheep with thick wool. She has some sheep with thick wool and some with thin. Which should she choose as parents, and can she be sure about every lamb? Explain.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "A trait is something you can notice about a living thing. Many traits come from parents. Let's look at some families.", "show": [{ "text": "trait" }, { "text": "inherit" }] },
+      {
+        "type": "sort",
+        "say": "Did the dog inherit this, or not?",
+        "bins": [{ "text": "Inherited" }, { "text": "Not inherited" }],
+        "items": [
+          { "text": "curly fur", "bin": 0 },
+          { "text": "a blue leash", "bin": 1 },
+          { "text": "four legs", "bin": 0 },
+          { "text": "a trick it learned", "bin": 1 }
+        ],
+        "hints": ["Was the puppy born with the plan for it?", "Things that were bought or taught didn't come from the parents."]
+      },
+      {
+        "type": "choose",
+        "say": "Two spotted cats have five kittens. What is the best guess?",
+        "options": [{ "text": "All five are exact copies of the mother" }, { "text": "All five are cats, but they differ a little" }, { "text": "We can't know anything about them" }],
+        "answer": 1,
+        "hints": ["What do you know for sure about any kitten?", "Each kitten gets its own mix from its two parents."]
+      },
+      {
+        "type": "choose",
+        "say": "Of 10 chicks, 10 have yellow legs, 6 are black and 4 are white. Which trait varies?",
+        "options": [{ "text": "leg color" }, { "text": "both" }, { "text": "feather color" }],
+        "answer": 2,
+        "hints": ["Which trait is the same for every chick?", "To vary means to be different from one to the next. Which has two kinds?"]
+      },
+      {
+        "type": "choose",
+        "say": "Two pea plants with purple flowers have some young with white flowers. What is the best explanation?",
+        "options": [{ "text": "The parents carried white without showing it" }, { "text": "Someone painted the flowers" }, { "text": "Flower color doesn't come from parents" }],
+        "answer": 0,
+        "hints": ["Think about the plants that came before the parents.", "A trait can hide for a while and then come back."]
+      },
+      {
+        "type": "choose",
+        "say": "Who does a baby animal get its inherited traits from?",
+        "options": [{ "text": "Only from the mother" }, { "text": "Girls from the mother, boys from the father" }, { "text": "From both parents" }],
+        "answer": 2,
+        "hints": ["Think about two different parents and one baby with a mix.", "Boy or girl, every baby gets half its plan from each parent."]
+      },
+      {
+        "type": "choose",
+        "say": "You measure 20 beans from one bag. What will you most likely find?",
+        "options": [{ "text": "Most are close in size, with a few longer and shorter" }, { "text": "All are exactly the same length" }, { "text": "Every one is a different kind of bean" }],
+        "answer": 0,
+        "hints": ["Are brothers and sisters exactly alike?", "Same kind, so they are close. But members of a group vary."]
+      },
+      { "type": "done", "say": "You can read a family's traits like a detective!", "offscreen": "Find a group of living things that are the same kind, such as leaves on a bush. Name one trait they share and one that varies." }
+    ]
+  }
+}

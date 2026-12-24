@@ -1,0 +1,146 @@
+{
+  "id": "k2-u07-l01",
+  "order": 1,
+  "title": "Blend 3 Sounds",
+  "strand": "literacy",
+  "domain": "phonological-awareness",
+  "standards": ["RF.K.2.d"],
+  "skills": ["pa-phoneme-blend"],
+  "foundations": ["ELOF P-LIT 1", "CA PLF Reading 2.2"],
+  "objective": "I can listen to 3 sounds and push them together to make a word.",
+  "objectiveChild": "I can listen to 3 sounds and push them together to make a word.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "a toy or puppet to be the \"Robot Bug\"",
+    "a small box or bag",
+    "picture cards sun fan map van net nut cat cup dog pig log bus bat",
+    "a family photo for \"mom\"",
+    "a toy bug or a quick drawing of one",
+    "3 small cups or 3 sticky notes"
+  ],
+  "manipulatives": ["picture-cards", "sound-boxes"],
+  "vocabulary": ["sound", "blend / push together", "stretch", "first, middle, last", "word"],
+  "review": ["k2-u06-l01", "k2-u05-l01", "k2-u03-l01"],
+  "checks": [
+    {
+      "id": "k2-u07-l01-check",
+      "prompt": "During the You do round or on Day 2, use 5 words, each with 3 picture choices: m-a-p, n-u-t, f-a-n, d-o-g, v-a-n.",
+      "lookFor": "blends 4 of 5 into the right word, without you repeating the sounds more than once.",
+      "ifNotYet": "Almost: gets the word after you say the sounds a second time, closer together, or gets 3 of 5.\nNot yet: says only the first sound, or picks pictures by chance. Go back to onset-rime (\"/m/... an\") and try again next week.",
+      "standards": ["RF.K.2.d"],
+      "ifEasy": "No pictures: say the sounds and let your child say the word from memory alone. Use bug and ocean words: b-u-g, w-e-b, f-i-sh (fish has 3 sounds: /f/ /i/ /sh/), sh-e-ll.",
+      "milestone": "Blends 3 separate sounds into the right word, choosing from 2 to 3 pictures, for 4 of 5 words on 2 different days, in 2 formats (Robot Bug and sound boxes)."
+    }
+  ],
+  "printablePdfs": ["printables/u07/k2-u07-l01.pdf"],
+  "printableSpec": {
+    "page_title": "Robot Bug Sounds",
+    "instructions_for_parent": "Say each word in Robot Bug sounds, with a short gap: sss... uuu... nnn. Your child blends the sounds and circles the picture. Say stop sounds (p, t, k, d, g, b) short and crisp with no 'uh'.",
+    "sections": [
+      {
+        "type": "picture_choice_row",
+        "prompt": "Listen: sss... uuu... nnn. Circle the word.",
+        "pictures": ["sun", "dog"],
+        "answer": ["sun"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Listen: fff... aaa... nnn. Circle the word.",
+        "pictures": ["cat", "fan", "bug"],
+        "answer": ["fan"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Listen: vvv... aaa... nnn. Circle the word.",
+        "pictures": ["van", "nut", "pig"],
+        "answer": ["van"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Listen: nnn... ehh... t. Circle the word.",
+        "pictures": ["sun", "web", "net"],
+        "answer": ["net"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Listen: b... uuu... g. Circle the word.",
+        "pictures": ["bug", "bus", "cup"],
+        "answer": ["bug"]
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Draw a bug. Then say bug in Robot Bug sounds: b... uuu... g.",
+        "lines": 0
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Hi! I'm Robot Bug. I talk in little sounds. Listen: sss, uuu, nnn. Push them together: sun!",
+        "show": {"picture": "sun"}
+      },
+      {
+        "type": "listen",
+        "say": "Say it with me, slowly, then fast: sss, uuu, nnn. Sun!",
+        "word": "sun"
+      },
+      {
+        "type": "blend",
+        "say": "Listen: fff, aaa, nnn. Which one is it?",
+        "parts": ["f", "a", "n"],
+        "options": [{"picture": "fan"}, {"picture": "dog"}],
+        "answer": 0
+      },
+      {
+        "type": "blend",
+        "say": "Listen: mmm, ooo, mmm. Which one is it?",
+        "parts": ["m", "o", "m"],
+        "options": [{"picture": "cat"}, {"picture": "mom"}],
+        "answer": 1
+      },
+      {
+        "type": "blend",
+        "say": "Listen: vvv, aaa, nnn. Which one is it?",
+        "parts": ["v", "a", "n"],
+        "options": [{"picture": "van"}, {"picture": "sun"}],
+        "answer": 0
+      },
+      {
+        "type": "blend",
+        "say": "Listen: nnn, uuu, t. Which one is it?",
+        "parts": ["n", "u", "t"],
+        "options": [{"picture": "net"}, {"picture": "pig"}, {"picture": "nut"}],
+        "answer": 2
+      },
+      {
+        "type": "blend",
+        "say": "Listen: k, aaa, t. Which one is it?",
+        "parts": ["c", "a", "t"],
+        "options": [{"picture": "cat"}, {"picture": "cup"}, {"picture": "fan"}],
+        "answer": 0
+      },
+      {
+        "type": "blend",
+        "say": "Listen: b, uuu, g. Which one is it?",
+        "parts": ["b", "u", "g"],
+        "options": [{"picture": "bus"}, {"picture": "bug"}, {"picture": "web"}],
+        "answer": 1
+      },
+      {
+        "type": "blend",
+        "say": "Listen: d, ooo, g. Which one is it?",
+        "parts": ["d", "o", "g"],
+        "options": [{"picture": "log"}, {"picture": "pig"}, {"picture": "dog"}],
+        "answer": 2
+      },
+      {
+        "type": "done",
+        "say": "Beep boop! You listened to each sound and pushed them together into a word."
+      }
+    ]
+  }
+}

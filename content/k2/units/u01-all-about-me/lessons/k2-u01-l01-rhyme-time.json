@@ -1,0 +1,138 @@
+{
+  "id": "k2-u01-l01",
+  "order": 1,
+  "title": "Rhyme Time: Do They Rhyme?",
+  "strand": "literacy",
+  "domain": "phonological-awareness",
+  "standards": ["RF.K.2.a", "PK.CS"],
+  "skills": ["pa-rhyme-recognize"],
+  "foundations": ["ELOF P-LIT 1"],
+  "objective": "I can tell if two words rhyme.",
+  "objectiveChild": "I can tell if two words rhyme.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "rhyme cards (cat/hat, goat/boat, moon/spoon, bee/tree, fox/box, cake/snake, nose/rose, frog/log)",
+    "4 or 5 picture cards that do not rhyme with them (sun, dog, cup, fish, bed)",
+    "a stuffed animal or puppet",
+    "a basket or bowl",
+    "the \"This Is Me\" poem in the unit guide"
+  ],
+  "manipulatives": ["rhyme-cards", "picture-cards"],
+  "vocabulary": ["rhyme", "the end of the word", "same / different", "listen"],
+  "checks": [
+    {
+      "id": "k2-u01-l01-check",
+      "prompt": "During the hop game or the card game, say 5 pairs: 3 that rhyme and 2 that don't, with at least one \"same start\" pair (cap ... cup). Say: \"Do these rhyme? ___ ... ___.\"",
+      "lookFor": "4 or 5 of 5 right, without pictures, including the \"same start\" pair, on 2 different days.",
+      "ifNotYet": "Almost: right with picture cards but not yet with spoken words only, or fooled by \"same start\" pairs.\nNot yet: mostly guessing (thumbs up for everything) even with pictures.",
+      "standards": ["RF.K.2.a"],
+      "ifEasy": "Odd one out: say three words and your child names the one that doesn't rhyme: \"cat, hat, sun.\" Then make it tricky: \"cat, hat, cap.\"",
+      "milestone": "Tells whether two spoken words rhyme for 4 of 5 pairs, including pairs that start with the same sound (cat, cup), on 2 different days, in 2 formats (with picture cards and with spoken words only)."
+    }
+  ],
+  "printablePdfs": ["printables/u01/k2-u01-l01.pdf"],
+  "printableSpec": {
+    "page_title": "Rhyme Time",
+    "instructions_for_parent": "Say each picture's name with your child before each part (the small gray word under it tells you the name). Rhyming words sound the same at the end, like cat and hat. Read each line aloud. Helping is fine; this is practice, not a test.",
+    "sections": [
+      {
+        "type": "picture_match",
+        "prompt": "Draw a line from each picture to the picture it rhymes with.",
+        "left": ["cat", "goat", "moon", "bee"],
+        "right": ["hat", "boat", "spoon", "tree"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Say 'fox.' Circle the picture that rhymes with fox.",
+        "pictures": ["sun", "box", "fish"],
+        "answer": ["box"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Say 'cake.' Circle the picture that rhymes with cake.",
+        "pictures": ["snake", "car", "cup"],
+        "answer": ["snake"]
+      },
+      {"type": "draw_box", "prompt": "Cat and hat rhyme! Draw a cat wearing a hat.", "lines": 0}
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Rhyming words sound the same at the end. Cat, hat. Cat and hat rhyme!",
+        "show": {"picture": "cat"}
+      },
+      {"type": "listen", "say": "Say it with me: cat, hat.", "word": "cat hat"},
+      {
+        "type": "choose",
+        "say": "Which one rhymes with cat?",
+        "options": [{"picture": "hat"}, {"picture": "sun"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Which one rhymes with goat?",
+        "options": [{"picture": "dog"}, {"picture": "boat"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Which one rhymes with moon?",
+        "options": [{"picture": "fish"}, {"picture": "spoon"}, {"picture": "car"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Which one rhymes with bee?",
+        "options": [{"picture": "bed"}, {"picture": "cup"}, {"picture": "tree"}],
+        "answer": 2
+      },
+      {
+        "type": "story",
+        "say": "",
+        "pages": [
+          {
+            "say": "This is me, from head to toes. Here are my eyes, and here's my nose.",
+            "picture": "nose"
+          },
+          {
+            "say": "I have two hands. I clap, clap, clap! I put them in my lap, lap, lap.",
+            "picture": "hand"
+          },
+          {
+            "say": "I have two feet. They stomp the ground. I have two ears to hear a sound.",
+            "picture": "foot"
+          },
+          {
+            "say": "I have a mouth to smile and say: This is me! Hip, hip, hooray!",
+            "picture": "lips"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Clap and lap rhyme. Which one rhymes with clap?",
+        "options": [{"picture": "hand"}, {"picture": "map"}, {"picture": "sock"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Which one rhymes with nose?",
+        "options": [{"picture": "nest"}, {"picture": "sun"}, {"picture": "rose"}],
+        "answer": 2
+      },
+      {
+        "type": "next-word",
+        "say": "Hickory, dickory, dock. The mouse ran up the... what comes next?",
+        "hints": ["What has a tick-tock sound and rhymes with dock?"],
+        "words": "Hickory, dickory, dock. The mouse ran up the",
+        "options": [{"picture": "clock"}, {"picture": "cake"}, {"picture": "sun"}],
+        "answer": 0
+      },
+      {"type": "done", "say": "You listened to the ends of words. That is how you find a rhyme!"}
+    ]
+  }
+}

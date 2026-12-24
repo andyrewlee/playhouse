@@ -1,0 +1,165 @@
+{
+  "id": "g8-m01-l04",
+  "order": 4,
+  "title": "Estimating square roots",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.NS.A.2", "MP6"],
+  "objective": "Your child uses rational approximations to pin down irrational square roots. First they trap a square root between two whole numbers using perfect squares (√50 is between 7 and 8, because 49 < 50 < 64), then squeeze it between tenths and hundredths by squaring decimals (1.41² = 1.9881 and 1.42² = 2.0164, so √2 is between 1.41 and 1.42). They judge which end a square root is closer to and give an estimate with the right precision.",
+  "objectiveChild": "I can trap a square root between two whole numbers, then between two tenths and two hundredths, and explain how I know.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "50 pennies or dried beans",
+    "Grid paper",
+    "Paper and a pencil",
+    "A long strip of paper for a number line",
+    "Index cards",
+    "A calculator for squaring decimals and for checking",
+    "Masking tape",
+    "A tape measure"
+  ],
+  "vocabulary": [
+    {"word": "perfect square", "meaning": "A whole number times itself, such as 49 = 7 × 7 or 64 = 8 × 8. Perfect squares are the landmarks for estimating square roots."},
+    {"word": "rational approximation", "meaning": "A fraction or ending decimal that is close to an irrational number, such as 1.41 for √2."},
+    {"word": "squeeze", "meaning": "To trap a number between two values that get closer and closer together, such as between 1.4 and 1.5, then between 1.41 and 1.42."},
+    {"word": "estimate", "meaning": "A value that is close to the exact one, found with good reasoning and checked."},
+    {"word": "squared", "meaning": "Multiplied by itself. 1.4 squared, written 1.4², is 1.4 × 1.4 = 1.96."}
+  ],
+  "prerequisites": ["g8-m01-l03"],
+  "checks": [
+    {
+      "id": "g8-m01-l04-c1",
+      "prompt": "Say: 'Between which two whole numbers is √75? Which one is it closer to? Convince me.'",
+      "lookFor": "Between 8 and 9, because 8² = 64 and 9² = 81, and 75 is between them. Closer to 9, because 75 is 6 away from 81 but 11 away from 64. (√75 = 8.66....)",
+      "ifNotYet": "Write the perfect squares from 1 to 144 in a row on a strip and have your child find where 75 fits. Then ask 'Which square root sits right above and right below?' Do one square root a day for a week.",
+      "standards": ["8.NS.A.2"],
+      "milestone": "All checks right on one day, with the squares written out for at least one."
+    },
+    {
+      "id": "g8-m01-l04-c2",
+      "prompt": "Say: 'Squeeze √5 between two tenths, and then between two hundredths. Show me the squares you used.'",
+      "lookFor": "2.2² = 4.84 and 2.3² = 5.29, so √5 is between 2.2 and 2.3. Then 2.23² = 4.9729 and 2.24² = 5.0176, so √5 is between 2.23 and 2.24. Your child squares the decimals on either side of 5.",
+      "ifNotYet": "Make a two-column table, 'Guess' and 'Guess squared', and add one row at a time, asking 'Too big or too small?' after each. Do one square root to tenths a day for a week, then try hundredths.",
+      "standards": ["8.NS.A.2", "MP6"],
+      "milestone": "All checks right on one day, with the squares written out for at least one."
+    },
+    {
+      "id": "g8-m01-l04-c3",
+      "prompt": "Say: 'Without a calculator, between which two tenths is √120? Explain.'",
+      "lookFor": "Between 10.9 and 11.0. 11² = 121 is just above 120, so √120 is just under 11. 10.9² = 118.81 is below 120. (√120 = 10.954....)",
+      "ifNotYet": "Start from the nearest perfect square (121) and ask 'Is √120 a little more or a little less than 11?' Then square 10.9 together on paper. Try a new one, such as √99, in a few days.",
+      "standards": ["8.NS.A.2", "MP6"],
+      "milestone": "All checks right on one day, with the squares written out for at least one."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Estimating square roots",
+        "instructions_parent": "Your child works on the page and may use the calculator only to square decimals. The work spaces are for squaring and comparing.",
+        "items": [
+          {"type": "problem", "text": "Between which two whole numbers is √40? Which is it closer to?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A square poster has an area of 99 square inches. Between which two whole numbers is its side, √99 inches? Which is it closer to?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Kwame is building a square deck with an area of 150 square feet. Between which two whole numbers is its side, √150 feet? Which is it closer to?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Squeeze √3 between two tenths.", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "Squeeze √3 between two hundredths.", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "Mei wants a square vegetable bed with an area of 20 square feet. Squeeze its side, √20 feet, between two tenths. Which is it closer to?", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "Squeeze √90 between two tenths.", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "Put these in order from least to greatest without a calculator: √50, 7.2, 7, √48.", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "A square garden has an area of 45 square meters. How long is each side, to the nearest tenth of a meter?", "answer": "box", "box_width": 1.6, "work": 0.8},
+          {"type": "problem", "text": "Kai says √200 is about 100. Explain the mistake and give a better estimate.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "1.4 squared is 1.96 and 1.5 squared is 2.25. So √2 is between 1.4 and 1.5.", "show": [{"text": "1.4² = 1.96"}, {"text": "√2"}, {"text": "1.5² = 2.25"}]},
+      {
+        "type": "equation",
+        "say": "Perfect squares are landmarks. What is 13 times 13?",
+        "a": 13,
+        "b": 13,
+        "op": "×",
+        "options": [169, 156, 196],
+        "answer": 169,
+        "hints": [
+          "Split it up: 13 × 10 and 13 × 3. What is each part?",
+          "Add the two parts: 130 and 39."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "The square root of 50 lies between the two missing whole numbers. Which numbers are missing?",
+        "from": 0,
+        "to": 10,
+        "missing": [7, 8],
+        "options": [6, 7, 8, 9],
+        "hints": [
+          "Which perfect square is just below 50, and which is just above it?",
+          "49 is just below 50 and 64 is just above. What are their square roots?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Between which two tenths is √10?",
+        "options": [{"text": "3.1 and 3.2"}, {"text": "3.2 and 3.3"}, {"text": "3.0 and 3.1"}, {"text": "5.0 and 5.1"}],
+        "answer": 0,
+        "hints": [
+          "√10 is a little more than √9. What is √9?",
+          "Square 3.1 and 3.2. Is 10 between those two squares?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is each square root between 4 and 5, or between 5 and 6?",
+        "bins": [{"text": "Between 4 and 5"}, {"text": "Between 5 and 6"}],
+        "items": [
+          {"text": "√17", "bin": 0},
+          {"text": "√26", "bin": 1},
+          {"text": "√24", "bin": 0},
+          {"text": "√35", "bin": 1},
+          {"text": "√20", "bin": 0},
+          {"text": "√30", "bin": 1}
+        ],
+        "hints": [
+          "Square the landmarks: 4 × 4, 5 × 5 and 6 × 6.",
+          "The numbers from 16 to 25 go in the first bin, and the numbers from 25 to 36 go in the second."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the best estimate of √30?",
+        "options": [{"text": "5.1"}, {"text": "6"}, {"text": "15"}, {"text": "5.5"}],
+        "answer": 3,
+        "hints": [
+          "√25 = 5 and √36 = 6. Is 30 closer to 25 or to 36, or near the middle?",
+          "30 is 5 above 25 and 6 below 36, so √30 is a little less than halfway from 5 to 6. Which option fits that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "1.41 squared is 1.9881 and 1.42 squared is 2.0164. What does that tell you about √2?",
+        "options": [
+          {"text": "It is exactly 1.41."},
+          {"text": "It is between 1.41 and 1.42."},
+          {"text": "It is between 1.9881 and 2.0164."},
+          {"text": "It is more than 1.42."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Is 2 between 1.9881 and 2.0164? Those are the squares, not the square roots.",
+          "If 2 is between the two squares, then √2 is between the two numbers that were squared."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You trapped square roots between whole numbers, tenths and hundredths, and checked by squaring.",
+        "offscreen": "Pick a whole number between 50 and 100 that isn't a perfect square. Estimate its square root to the tenths without a calculator, then check."
+      }
+    ]
+  }
+}

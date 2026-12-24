@@ -1,0 +1,130 @@
+{
+  "id": "g1-l01-l07",
+  "order": 7,
+  "title": "Spelling patterns and tricky words",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.1.2.d", "L.1.2.e"],
+  "objective": "Your child spells words with common first grade patterns correctly (ck in duck, sh in ship, a silent e in cake, ee in tree) and spells common tricky words from memory (said, was, they, have, come, one, of). When your child meets a new word they haven't been taught, they spell it by its sounds, writing a letter or letter team for every sound they hear.",
+  "objectiveChild": "I can spell pattern words and tricky words, and sound out new words.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "Paper with rows of 3 sound boxes",
+    "5 buttons or dry beans",
+    "8 index cards",
+    "A marker",
+    "A sheet of paper folded into 3 columns",
+    "A pencil and a crayon"
+  ],
+  "vocabulary": [
+    {"word": "spelling pattern", "meaning": "A group of letters that often go together to spell a sound, like ck at the end of duck or ee in tree."},
+    {"word": "tricky word", "meaning": "A word that does not spell the way it sounds, like said or was. We learn it by heart."},
+    {"word": "sound it out", "meaning": "Say a word slowly and write a letter or letter team for every sound you hear."},
+    {"word": "silent e", "meaning": "An e at the end of a word that makes no sound but makes the vowel say its name, as in cake."}
+  ],
+  "prerequisites": ["g1-l01-l06", "g1-f02-l06", "g1-f01-l04"],
+  "checks": [
+    {
+      "id": "g1-l01-l07-c1",
+      "prompt": "Say each word, then use it in a sentence, and ask your child to write it: duck, ship, cake, tree.",
+      "lookFor": "All four spelled correctly: ck in duck, sh in ship, the silent e in cake, ee in tree.",
+      "ifNotYet": "Sort pattern word cards into piles (ck, sh, silent e, ee) for a few days, reading each one, then spell two from each pile a day.",
+      "standards": ["L.1.2.d"],
+      "milestone": "Secure: 4 of 4 pattern words spelled correctly."
+    },
+    {
+      "id": "g1-l01-l07-c2",
+      "prompt": "Say: 'Write these tricky words: said, was, they, have.'",
+      "lookFor": "All four spelled correctly from memory.",
+      "ifNotYet": "Practice two tricky words a day with Look, say, cover, write, check, and hide them around the house to find and read.",
+      "standards": ["L.1.2.d"],
+      "milestone": "Secure: 4 of 4, or 3 of 4 with your child fixing the last one on their own."
+    },
+    {
+      "id": "g1-l01-l07-c3",
+      "prompt": "Say: 'Here is a word we haven't practiced: pumpkin. Write it the best you can by its sounds.'",
+      "lookFor": "A letter for every sound, in order, such as pumpkin or pumcin. The spelling does not need to be correct.",
+      "ifNotYet": "Say the word slowly together and push a button for each sound first, then write one letter or letter team for each button.",
+      "standards": ["L.1.2.e"],
+      "milestone": "Secure: every sound has a letter, in order, with sensible letter choices."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-l01-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Spelling patterns and tricky words",
+        "instructions_parent": "Say each word, then a short sentence with it, then the word again; your child writes it on the line. The words are: back, chop, bike, sheep, was, said, they, come, one, and for 10, elephant.",
+        "items": [
+          {"type": "problem", "answer": "lines", "lines": 1},
+          {"type": "problem", "answer": "lines", "lines": 1},
+          {"type": "problem", "answer": "lines", "lines": 1},
+          {"type": "problem", "answer": "lines", "lines": 1},
+          {"type": "problem", "answer": "lines", "lines": 1},
+          {"type": "problem", "answer": "lines", "lines": 1},
+          {"type": "problem", "answer": "lines", "lines": 1},
+          {"type": "problem", "answer": "lines", "lines": 1},
+          {"type": "problem", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A word you haven't practiced. Spell it by its sounds.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Some words follow patterns, like duck, ship and cake. Some are tricky, like said and was. New words, we sound out.", "show": [{"text": "duck  ship  cake"}, {"text": "said  was  they"}]},
+      {
+        "type": "build-word",
+        "say": "Spell duck. Tap the letters in order.",
+        "word": "duck",
+        "letters": ["d", "u", "c", "k", "g"],
+        "hints": ["Say duck slowly. What sound comes at the end?", "After a short vowel, the /k/ sound at the end is often two letters. Which two?"]
+      },
+      {
+        "type": "build-word",
+        "say": "Spell ship. Tap the letters in order.",
+        "word": "ship",
+        "letters": ["s", "h", "i", "p", "c"],
+        "hints": ["What two letters make the /sh/ sound?", "After /sh/, what is the vowel sound in ship?"]
+      },
+      {
+        "type": "build-word",
+        "say": "Spell cake. Tap the letters in order.",
+        "word": "cake",
+        "letters": ["c", "a", "k", "e", "t"],
+        "hints": ["Does the a in cake say its name?", "When a says its name like this, what silent letter goes at the end?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one spells said?",
+        "options": [{"text": "sed"}, {"text": "sayd"}, {"text": "said"}],
+        "answer": 2,
+        "hints": ["Said is a tricky word. Is it spelled the way it sounds?", "The tricky part is in the middle. Which choice has a and i in the middle?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one spells they?",
+        "options": [{"text": "thay"}, {"text": "they"}, {"text": "the"}],
+        "answer": 1,
+        "hints": ["They starts with th. What letters come after th?", "The end of they is spelled with e and one more letter. Which choice has it?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one spells was?",
+        "options": [{"text": "was"}, {"text": "wuz"}, {"text": "waz"}],
+        "answer": 0,
+        "hints": ["Was is a tricky word. Does it have a u in it?", "Its tricky part is an a and an s. Which choice has both?"]
+      },
+      {
+        "type": "choose",
+        "say": "Max sounded out a new word: dinosaur. Which try has a letter for every sound?",
+        "options": [{"text": "dinosor"}, {"text": "dnsr"}, {"text": "doso"}],
+        "answer": 0,
+        "hints": ["Say dinosaur slowly. How many vowel sounds do you hear?", "Which try has a vowel in every part: di, no, sor?"]
+      },
+      {"type": "done", "say": "You spelled patterns, tricky words and a big new word! Let's write some on paper.", "offscreen": "Spelling sort: write pattern words and tricky words on cards. Your child sorts them into Sound it out and Know by heart, reads each, then turns one over and spells it from memory."}
+    ]
+  }
+}

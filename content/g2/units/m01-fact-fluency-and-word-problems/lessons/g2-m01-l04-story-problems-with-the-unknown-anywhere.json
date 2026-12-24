@@ -1,0 +1,174 @@
+{
+  "id": "g2-m01-l04",
+  "order": 4,
+  "title": "Story problems with the unknown anywhere",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.OA.A.1", "MP4"],
+  "objective": "Your child solves one-step story problems within 100 where something is added, taken away, put together or taken apart, with the unknown at the start, in the change or at the end (some kids at the pool, 6 go home, 27 are left: how many at first?). They draw a bar model, a long bar for the whole split into its parts, and write an equation with a ? for the unknown.",
+  "objectiveChild": "I can solve story problems with numbers up to 100, even when the start or the change is missing.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "5 small zip bags or cups",
+    "70 dried beans",
+    "A cup to hide beans under",
+    "Index cards",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "bar model", "meaning": "A drawing of a long bar for the whole amount, split into the parts."},
+    {"word": "whole", "meaning": "All of it: both parts together."},
+    {"word": "part", "meaning": "Some of the whole."},
+    {"word": "unknown", "meaning": "The number the story doesn't tell you. We write it as ?."}
+  ],
+  "prerequisites": ["g2-m01-l03", "g1-m01-l05"],
+  "checks": [
+    {
+      "id": "g2-m01-l04-c1",
+      "prompt": "Say: 'Jada had 27 stickers. She got some more. Now she has 35. How many did she get? Draw it and write an equation.'",
+      "lookFor": "8, with a bar model (35 for the whole, 27 and ? for the parts) and an equation such as 27 + ? = 35.",
+      "ifNotYet": "Draw the bar together for three missing-change stories a day for a week. Ask 'Which number is the whole?' before anything else.",
+      "standards": ["2.OA.A.1"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g2-m01-l04-c2",
+      "prompt": "Say: 'Some birds were at the feeder. 8 flew away. Now 25 are left. How many birds were there at first? Write an equation with a ? for the number you don't know.'",
+      "lookFor": "33, with an equation such as ? - 8 = 25 and a reason such as 'put the 8 back: 25 + 8 = 33'.",
+      "ifNotYet": "Act out missing-start stories with beans under a cup, then draw the bar with the whole as the ?.",
+      "standards": ["2.OA.A.1"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g2-m01-l04-c3",
+      "prompt": "Say: 'There are 50 crayons in a box. 30 are blue and the rest are red. How many are red?'",
+      "lookFor": "20, with a reason such as '30 + 20 = 50' or counting up by tens.",
+      "ifNotYet": "Use the hundred chart: start on 30 and hop down a row at a time to 50, counting the tens.",
+      "standards": ["2.OA.A.1"],
+      "milestone": "3 of 3 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Story problems with the unknown anywhere",
+        "instructions_parent": "Read each story aloud. In the work space your child draws a bar, writes an equation with a ? for the unknown, then writes the answer in the box.",
+        "items": [
+          {"type": "problem", "text": "26 people are in line for the water slide. 3 more join the line. How many people are in line now?", "answer": "box", "work": 0.9},
+          {"type": "problem", "text": "48 kids are at a birthday party. 8 kids go home early. How many kids are still at the party?", "answer": "box", "work": 0.9},
+          {"type": "problem", "text": "A jar has 60 beads. 40 are green and the rest are yellow. How many are yellow?", "answer": "box", "work": 0.9},
+          {"type": "problem", "text": "Kofi had 15 trading cards. He got some more for his birthday. Now he has 23. How many did he get?", "answer": "box", "work": 0.9},
+          {"type": "problem", "text": "There were 32 books on the library cart. Sofia shelved some. Now 28 are left on the cart. How many did Sofia shelve?", "answer": "box", "work": 0.9},
+          {"type": "problem", "text": "Some ducks were on a pond. 7 more ducks landed. Now there are 21. How many ducks were on the pond at first?", "answer": "box", "work": 0.9},
+          {"type": "problem", "text": "Grandpa Ruiz had some stamps. He used 9 on holiday cards. Now he has 30 left. How many stamps did he have at first?", "answer": "box", "work": 0.9},
+          {"type": "problem", "text": "An apple tree has 37 red apples and 6 green apples. How many apples are on the tree in all?", "answer": "box", "work": 0.9}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A story can hide the start, the change or the end. Find the ? first.", "show": {"text": "? - 6 = 27"}},
+      {
+        "type": "equation",
+        "say": "Ben has 34 marbles. He wins 5 more. How many marbles does Ben have now?",
+        "a": 34,
+        "b": 5,
+        "op": "+",
+        "options": [38, 39, 40],
+        "answer": 39,
+        "hints": [
+          "Does Ben end up with more marbles or fewer?",
+          "Start at 34 and count on 5. Say each number as you go."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Some kids were at the pool. 6 kids went home. Now 27 kids are left. How many kids were at the pool at first?",
+        "a": 33,
+        "b": 6,
+        "op": "-",
+        "unknown": "a",
+        "options": [21, 32, 33],
+        "answer": 33,
+        "hints": [
+          "If the 6 kids came back, would there be more kids or fewer?",
+          "Start at 27 and count on 6: 28, 29, 30, and keep going."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Ana has 48 beads. 40 are red and the rest are blue. How many beads are blue?",
+        "a": 40,
+        "b": 8,
+        "op": "+",
+        "unknown": "b",
+        "options": [8, 12, 88],
+        "answer": 8,
+        "hints": [
+          "The 48 beads are the whole. Which part do you know?",
+          "40 plus what makes 48?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "There were 63 leaves on a branch. The wind blew some off. Now 57 leaves are left. How many blew off?",
+        "a": 63,
+        "b": 6,
+        "op": "-",
+        "unknown": "b",
+        "options": [4, 6, 7],
+        "answer": 6,
+        "hints": [
+          "Did the group get bigger or smaller? The leaves that blew off are the part that went away.",
+          "Count up from 57 to 60, then from 60 to 63. Add those hops."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Some cars are in a parking lot. 20 more cars drive in. Now there are 45 cars. How many cars were there at the start?",
+        "a": 25,
+        "b": 20,
+        "op": "+",
+        "unknown": "a",
+        "options": [25, 35, 65],
+        "answer": 25,
+        "hints": [
+          "What do you know: how many came in, and how many at the end?",
+          "20 plus what makes 45? Count back 2 tens from 45."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mia had 24 shells. She found some more. Now she has 31. Which equation fits the story?",
+        "options": [{"text": "24 + ? = 31"}, {"text": "31 + 24 = ?"}, {"text": "24 - ? = 31"}],
+        "answer": 0,
+        "hints": [
+          "Did Mia start with 24 or end with 24?",
+          "She found more. Is that adding or taking away? Which number is missing?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A class has 18 girls and 9 boys. How many kids are in the class in all?",
+        "a": 18,
+        "b": 9,
+        "op": "+",
+        "options": [26, 27, 28],
+        "answer": 27,
+        "hints": [
+          "Put the two parts together. Do you add or take away?",
+          "18 needs 2 to make 20. Break the 9 into 2 and 7."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found the ? at the start, in the middle and at the end.",
+        "offscreen": "Tell your grown-up a story where the start is missing. Can they draw the bar and solve it?"
+      }
+    ]
+  }
+}

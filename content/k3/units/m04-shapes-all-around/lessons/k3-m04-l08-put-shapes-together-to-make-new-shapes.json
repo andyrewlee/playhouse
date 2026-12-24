@@ -1,0 +1,239 @@
+{
+  "id": "k3-m04-l08",
+  "order": 8,
+  "title": "Put shapes together to make new shapes",
+  "strand": "math",
+  "domain": "Math",
+  "week": 13,
+  "standards": ["K.G.B.6"],
+  "objective": "Your child combines pattern blocks and paper shapes to make larger shapes (2 squares make a rectangle, 2 triangles make a rhombus or a square, 2 trapezoids or 6 triangles make a hexagon), fills outline puzzles, and names the new shape they made.",
+  "objectiveChild": "I can put small shapes together to make a bigger shape.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "A slice of toast or a square sticky note",
+    "A butter knife or scissors",
+    "Paper pattern blocks and outline puzzles",
+    "Paper",
+    "A pencil",
+    "A die",
+    "A big book to stand up as a wall",
+    "Wooden or plastic pattern blocks or tangrams if you have them"
+  ],
+  "manipulatives": ["k3-pr-pattern-blocks", "k3-pr-shape-cards"],
+  "vocabulary": [
+    {"word": "put together", "meaning": "Join shapes edge to edge with no gaps and no overlaps."},
+    {
+      "word": "rhombus",
+      "meaning": "A shape with 4 sides all the same length that looks like a slanted square. The blue pattern block."
+    },
+    {
+      "word": "trapezoid",
+      "meaning": "A 4-sided shape with one long side and one short side across from it. The red pattern block."
+    },
+    {"word": "cover", "meaning": "Fill a shape completely so no space shows."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m04-l08-c1",
+      "prompt": "Give your child 2 squares. 'Make a new shape. What is it?'",
+      "lookFor": "A rectangle",
+      "ifNotYet": "Spend one more day on outline puzzles with every piece's lines drawn in, then try again. Move on to the unit check after that.",
+      "standards": ["K.G.B.6"],
+      "milestone": "3 of 4 correct, including at least 2 of the building items."
+    },
+    {
+      "id": "k3-m04-l08-c2",
+      "prompt": "Give your child 2 trapezoids. 'Make a hexagon.'",
+      "lookFor": "Your child joins the long sides to make a hexagon.",
+      "ifNotYet": "Spend one more day on outline puzzles with every piece's lines drawn in, then try again. Move on to the unit check after that.",
+      "standards": ["K.G.B.6"],
+      "milestone": "3 of 4 correct, including at least 2 of the building items."
+    },
+    {
+      "id": "k3-m04-l08-c3",
+      "prompt": "Give your child 2 triangles. 'Make a shape with 4 sides.'",
+      "lookFor": "A rhombus (from 2 green triangles) or a square (from 2 right triangles)",
+      "ifNotYet": "Spend one more day on outline puzzles with every piece's lines drawn in, then try again. Move on to the unit check after that.",
+      "standards": ["K.G.B.6"],
+      "milestone": "3 of 4 correct, including at least 2 of the building items."
+    },
+    {
+      "id": "k3-m04-l08-c4",
+      "prompt": "'How many green triangles cover a hexagon?'",
+      "lookFor": "6 (your child may check by covering it)",
+      "ifNotYet": "Spend one more day on outline puzzles with every piece's lines drawn in, then try again. Move on to the unit check after that.",
+      "standards": ["K.G.B.6"],
+      "milestone": "3 of 4 correct, including at least 2 of the building items."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m04-l08.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Shapes Make Shapes",
+        "instructions_parent": "Read each line to your child. Let them use the paper pattern blocks on top of the page to test their ideas before they draw lines or color.",
+        "items": [
+          {
+            "type": "shapes",
+            "prompt": "Draw a line to cut this square into 2 triangles.",
+            "shapes": [{"shape": "square", "rotation": 0, "size": "large"}]
+          },
+          {
+            "type": "shapes",
+            "prompt": "Draw a line to cut this rectangle into 2 squares.",
+            "shapes": [{"shape": "rectangle", "rotation": 0, "size": "large"}]
+          },
+          {
+            "type": "shapes",
+            "prompt": "Cover this hexagon with green triangles. Draw lines to show them. How many did it take?",
+            "shapes": [{"shape": "hexagon", "rotation": 0, "size": "large"}]
+          },
+          {
+            "type": "shapes",
+            "prompt": "Circle the shape that 2 red trapezoids make.",
+            "shapes": [
+              {"shape": "square", "rotation": 0, "size": "medium"},
+              {"shape": "hexagon", "rotation": 0, "size": "medium"},
+              {"shape": "circle", "rotation": 0, "size": "medium"}
+            ]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Make a picture from shapes (a house, a robot or a rocket). Tell a grown-up the shapes you used.",
+            "lines": 0
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-pattern-blocks", "k3-pr-shape-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Put the shapes together in your mind. What new shape is it? Two squares side by side make which shape? Tap it.",
+        "options": [
+          {"shape": "triangle", "size": 1},
+          {"shape": "rectangle", "size": 1},
+          {"shape": "circle", "size": 1}
+        ],
+        "answer": 1,
+        "hints": [
+          "Picture the pieces side by side. What does the outside of both together look like?",
+          "Count the sides of the new outside shape. Which shape has that many sides?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two red trapezoids put together make which shape?",
+        "options": [
+          {"shape": "hexagon", "size": 1},
+          {"shape": "square", "size": 1},
+          {"shape": "triangle", "rotate": 180, "size": 1}
+        ],
+        "answer": 0,
+        "hints": [
+          "Picture the pieces side by side. What does the outside of both together look like?",
+          "Count the sides of the new outside shape. Which shape has that many sides?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two green triangles put together make which shape?",
+        "options": [
+          {"shape": "circle", "size": 0.75},
+          {"shape": "hexagon", "size": 0.75},
+          {"shape": "rhombus", "size": 0.75}
+        ],
+        "answer": 2,
+        "hints": [
+          "Picture the pieces side by side. What does the outside of both together look like?",
+          "Count the sides of the new outside shape. Which shape has that many sides?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "I cut a square from corner to corner. What 2 shapes did I get? Tap one.",
+        "options": [
+          {"shape": "triangle", "rotate": 45, "size": 0.75},
+          {"shape": "circle", "size": 0.75},
+          {"shape": "rectangle", "size": 0.75}
+        ],
+        "answer": 0,
+        "hints": [
+          "Picture the pieces side by side. What does the outside of both together look like?",
+          "Count the sides of the new outside shape. Which shape has that many sides?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Four small squares put together make which shape?",
+        "options": [
+          {"shape": "trapezoid", "size": 1},
+          {"shape": "square", "size": 1},
+          {"shape": "triangle", "size": 1}
+        ],
+        "answer": 1,
+        "hints": [
+          "Picture the pieces side by side. What does the outside of both together look like?",
+          "Count the sides of the new outside shape. Which shape has that many sides?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many pieces does it take? Listen and choose. How many green triangles cover the yellow hexagon?",
+        "options": [{"numeral": 2}, {"numeral": 3}, {"numeral": 6}],
+        "answer": 2,
+        "hints": [
+          "Picture the hexagon. How many of the small pieces fit around the middle?",
+          "Count them one at a time in your head, turning each piece to fit. How many did you use?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many blue rhombuses cover the yellow hexagon?",
+        "options": [{"numeral": 3}, {"numeral": 4}, {"numeral": 6}],
+        "answer": 0,
+        "hints": [
+          "Picture the hexagon. How many of the small pieces fit around the middle?",
+          "Count them one at a time in your head, turning each piece to fit. How many did you use?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many red trapezoids cover the yellow hexagon?",
+        "options": [{"numeral": 1}, {"numeral": 2}, {"numeral": 3}],
+        "answer": 1,
+        "hints": [
+          "Picture the hexagon. How many of the small pieces fit around the middle?",
+          "Count them one at a time in your head, turning each piece to fit. How many did you use?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many squares do you need to make a rectangle like a domino?",
+        "options": [{"numeral": 2}, {"numeral": 5}, {"numeral": 1}],
+        "answer": 0,
+        "hints": [
+          "Picture the hexagon. How many of the small pieces fit around the middle?",
+          "Count them one at a time in your head, turning each piece to fit. How many did you use?"
+        ]
+      },
+      {
+        "type": "draw",
+        "say": "Make a picture out of shapes. Draw a house: a square with a triangle on top for the roof."
+      },
+      {"type": "draw", "say": "Draw a rocket using a rectangle and a triangle."},
+      {
+        "type": "draw",
+        "say": "Draw a flower with a hexagon in the middle and triangles all around it."
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Cover the hexagon: Cover the yellow hexagon in as many ways as your child can find: 2 reds, 3 blues, 6 greens, then mixes like 1 red and 3 greens. Count the pieces each time."
+      }
+    ]
+  }
+}

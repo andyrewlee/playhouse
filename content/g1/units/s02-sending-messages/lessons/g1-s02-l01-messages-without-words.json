@@ -1,0 +1,118 @@
+{
+  "id": "g1-s02-l01",
+  "order": 1,
+  "title": "Messages without words",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["1-PS4-4"],
+  "objective": "Your child sends a message through a shut door with claps or taps, finds out that it fails without an agreed code, and then designs a code that works. They tell when sound is the better signal and when light is.",
+  "objectiveChild": "I can make a code and send a message without words.",
+  "durationMin": 22,
+  "sessions": 3,
+  "materials": [
+    "A room with a door that shuts",
+    "A pot and a spoon",
+    "A flashlight",
+    "3 slips of paper",
+    "5 small things to fetch",
+    "Paper and crayons",
+    "Tape"
+  ],
+  "vocabulary": [
+    { "word": "message", "meaning": "Something you want to tell someone." },
+    { "word": "signal", "meaning": "A sound, light or move that sends a message." },
+    { "word": "code", "meaning": "Rules that tell what each signal means." },
+    { "word": "whistle", "meaning": "A high, clear sound you make with your lips and breath." }
+  ],
+  "prerequisites": ["g1-s01-l04"],
+  "checks": [
+    {
+      "id": "g1-s02-l01-c1",
+      "prompt": "Say: 'Make a code with two messages. Send me one from the next room. Tell me first what I need to know.'",
+      "lookFor": "Two signals that are easy to tell apart, a meaning for each, and both people know them before the sending starts.",
+      "ifNotYet": "Use a code with one signal for a few days, such as two knocks for dinner. Then let your child add the second.",
+      "standards": ["1-PS4-4"],
+      "milestone": "Makes a code of sounds or lights and sends a message with it."
+    },
+    {
+      "id": "g1-s02-l01-c2",
+      "prompt": "Say: 'You are in the yard and I am at the window, and it is shut. How could you signal to me? What if I was not looking?'",
+      "lookFor": "A light or a wave works if you are looking. If you are not looking, a sound such as a knock on the glass is better.",
+      "ifNotYet": "Try it. Stand at a window and look away while your child waves, then while they knock. Ask 'Which one got to me?'",
+      "standards": ["1-PS4-4"],
+      "milestone": "Makes a code of sounds or lights and sends a message with it."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-s02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Messages without words",
+        "instructions_parent": "Read each question aloud. Many answers can be right for 2, 3, 6 and 7. Ask your child to tell you what each signal means.",
+        "items": [
+          { "type": "problem", "text": "What is a code?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Name one sound that tells people something, and what it tells them.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Name one light that tells people something, and what it tells them.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Lily claps 4 times. Her dad hears it, but he doesn't know what to do. What is missing?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Your friend is on the other side of a shut door. Should you send a message with a flashlight or by knocking? Why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a code card for a dog walker: a signal for \"sit\" and a signal for \"come.\"", "answer": "space", "space": 1.5 },
+          { "type": "problem", "text": "The baby is sleeping in the room, and you can see your mom through the window. How could you send her a message? What would she need to know first?", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "A sound or a light can carry a message. Both people need to know the code!", "show": [{ "picture": "bell" }, { "picture": "go-light" }] },
+      {
+        "type": "choose",
+        "say": "You clap two times. Your friend doesn't know what it means. What do you both need?",
+        "options": [{ "text": "a louder clap" }, { "text": "a code" }, { "text": "a longer arm" }],
+        "answer": 1,
+        "hints": ["Your friend heard you. What didn't your friend know?", "You need a rule you both know, like 2 claps means come."]
+      },
+      {
+        "type": "sort",
+        "say": "Does it send its message with sound or with light?",
+        "bins": [{ "text": "Sound" }, { "text": "Light" }],
+        "items": [
+          { "text": "a doorbell", "bin": 0 },
+          { "text": "a stoplight", "bin": 1 },
+          { "text": "an oven beep", "bin": 0 },
+          { "text": "a lighthouse", "bin": 1 }
+        ],
+        "hints": ["Would you use your ears or your eyes?", "If you shut your eyes, would you still get the message?"]
+      },
+      {
+        "type": "choose",
+        "say": "Your friend is behind a thick, shut door. How can you signal?",
+        "options": [{ "text": "Shine a flashlight." }, { "text": "Wave your hand." }, { "text": "Knock on the door." }],
+        "answer": 2,
+        "hints": ["What does a door do to light?", "Which one can your friend hear?"]
+      },
+      {
+        "type": "choose",
+        "say": "The code is: 1 tap means stop, 3 taps means go. You hear tap, tap, tap. What do you do?",
+        "options": [{ "text": "go" }, { "text": "stop" }, { "text": "sit" }],
+        "answer": 0,
+        "hints": ["How many taps did you hear?", "Look for 3 taps in the code."]
+      },
+      {
+        "type": "choose",
+        "say": "Which two signals are the easiest to tell apart?",
+        "options": [{ "text": "8 claps and 9 claps" }, { "text": "1 clap and 4 claps" }, { "text": "6 claps and 7 claps" }],
+        "answer": 1,
+        "hints": ["Which would you mix up if you heard them fast?", "Look for two numbers that are small and not close together."]
+      },
+      {
+        "type": "choose",
+        "say": "The baby is asleep. Your mom can see you. Which signal is best?",
+        "options": [{ "text": "bang a pot" }, { "text": "ring a bell" }, { "text": "blink a flashlight" }],
+        "answer": 2,
+        "hints": ["Which one makes no sound?", "Your mom can see you, so light will get to her."]
+      },
+      { "type": "done", "say": "You are a code maker!", "offscreen": "Make a family signal that means dinner is ready. Tell everyone the code." }
+    ]
+  }
+}

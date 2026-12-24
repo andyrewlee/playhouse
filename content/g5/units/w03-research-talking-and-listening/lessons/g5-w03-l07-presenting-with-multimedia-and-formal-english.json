@@ -1,0 +1,174 @@
+{
+  "id": "g5-w03-l07",
+  "order": 7,
+  "title": "Presenting with multimedia and formal English",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["SL.5.4", "SL.5.5", "SL.5.6"],
+  "objective": "Your child presents their research as an organized report and gives a short opinion talk, putting ideas in a logical order and supporting main ideas with facts and relevant, descriptive details, while speaking clearly at an understandable pace. They add multimedia, such as a diagram, a chart or a short sound, and visual displays only where these help develop the main ideas. They adapt their speech to different situations and listeners, using formal English when presenting and relaxed language when chatting.",
+  "objectiveChild": "I can give an organized report or opinion talk clearly, add pictures, charts or sounds that help my main ideas, and change how I speak to fit the situation.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The model presentation Honeybees: Small Insects, Big Teamwork in this lesson, copied or printed in large type",
+    "Your child's written report and source list from lesson 2",
+    "Index cards",
+    "Poster paper or large sheets of paper",
+    "Markers and colored pencils",
+    "A phone, tablet or computer that can record sound, used with a grown-up",
+    "A timer",
+    "A small audience, such as family members or a grandparent on a video call"
+  ],
+  "vocabulary": [
+    {"word": "report", "meaning": "A talk that shares information about a topic, organized into parts."},
+    {"word": "opinion talk", "meaning": "A talk that states what you think and supports it with reasons and evidence."},
+    {"word": "logical order", "meaning": "An order that makes sense, so each part leads to the next."},
+    {"word": "pace", "meaning": "How fast or slow you speak."},
+    {"word": "multimedia", "meaning": "Adding more than words, such as pictures, charts, sounds or short video, to a presentation."},
+    {"word": "visual display", "meaning": "Something listeners can look at, such as a labeled diagram, a chart, a map or a photo."},
+    {"word": "formal English", "meaning": "Careful, complete speech for presenting to an audience, with no slang or fillers."},
+    {"word": "adapt", "meaning": "To change how you speak to fit who is listening and why."}
+  ],
+  "prerequisites": ["g5-w03-l06", "g5-w03-l02"],
+  "checks": [
+    {
+      "id": "g5-w03-l07-c1",
+      "prompt": "Say: 'Give us a 2 minute report on your research topic, using only your speaking cards and your visual.' Then say: 'Now give a 1 minute opinion talk: should every family have a garden? Give your opinion, two reasons and support for each.'",
+      "lookFor": "A report with an opening that hooks the listener and names the topic, sections in a logical order with facts and descriptive details, and a conclusion; an opinion talk with a clear opinion, two reasons in a sensible order, each with support, and a closing; both spoken clearly, loud enough and at a pace you can follow, with pauses between parts.",
+      "ifNotYet": "Rehearse one card at a time, with a breath and a pause between cards. For the opinion talk, give three cards: My opinion, Reason 1 and its support, Reason 2 and its support.",
+      "standards": ["SL.5.4"],
+      "milestone": "Reports on a topic and presents an opinion in a logical order with facts and details, speaking clearly at an understandable pace."
+    },
+    {
+      "id": "g5-w03-l07-c2",
+      "prompt": "Ask: 'Which visual and which sound or other media did you add to your report? How does each one help a main idea?' Then say: 'Explain one fact from your report three ways: as you would in your presentation, to a 5-year-old cousin, and to a friend while you play.'",
+      "lookFor": "A visual and a piece of media that each connect to a main idea, with a reason ('The diagram shows how the cells are six-sided, which is hard to picture from words'); no private information in any recording; a formal version for the presentation, a simple version with short words for the young child, and a relaxed version for the friend.",
+      "ifNotYet": "Hold up each part of the presentation and ask 'Which main idea does this help? Would the report be harder to follow without it?' For adapting, play Who's listening? with five listeners.",
+      "standards": ["SL.5.5", "SL.5.6"],
+      "milestone": "Adds multimedia and visual displays that develop main ideas, and adapts speech to the situation, using formal English when it fits."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-w03-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Presenting with multimedia and formal English",
+        "instructions_parent": "Problems 1 to 6 get ready for presentation night; problems 7 to 9 are the night itself, so tick Done as each one happens. Your child writes the three speaking cards for problem 6 on the lines, then copies them onto index cards.",
+        "items": [
+          {"type": "problem", "text": "Put these parts of a report in a logical order: conclusion, hook and preview, second section, first section, thank you and questions.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Change into formal English for a presentation: \"So, yeah, bees are, like, super busy and stuff.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Arjun is giving a talk about where snow leopards live. Which helps his main idea: a map, a funny sticker or his favorite song? Why?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Freya's little brother is 5. Say this fact so he understands it: \"The queen bee lays all the eggs in the colony.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name two things that must never go in a recording you make for a presentation.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Plan a 1 minute opinion talk: \"Should our family get a pet?\" or another question you choose. Write three speaking cards: opinion, reason 1 with support, reason 2 with support. Write the opinion card on the first line and one reason with its support on each of the others.", "answer": "lines", "lines": 3},
+          {"type": "oral", "text": "Give your research report to your audience, with your visuals and any sound, in formal English, using only your speaking cards."},
+          {"type": "oral", "text": "Give your 1 minute opinion talk to the same audience."},
+          {"type": "oral", "text": "Afterward, chat with your audience informally about how it went, and notice how your way of talking changes."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Honeybees: Small Insects, Big Teamwork together before this game. Your child picks a strong opening, orders the parts of a talk, chooses a visual and a sound that help main ideas, sorts formal and informal situations, adapts a sentence for a young listener and picks a good speaking pace.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A strong presentation is organized, spoken clearly, uses pictures and sounds that help the main ideas, and fits the audience.",
+        "show": {"text": "Logical order. Clear pace. Helpful media. Right words for the audience."}
+      },
+      {
+        "type": "choose",
+        "say": "Which is the strongest opening for a report about honeybees?",
+        "options": [{"text": "Um, okay, so, bees I guess."}, {"text": "Imagine a city of 60,000 workers where everyone has a job and no one gives orders. That city is a beehive, and today I will explain how it works."}, {"text": "Bees have five eyes."}],
+        "answer": 1,
+        "hints": [
+          "A strong opening hooks the listener and tells what the whole talk is about. Which one does both?",
+          "One sounds unsure, and one jumps straight to a single fact. Which one previews the whole report?"
+        ],
+        "praise": "Yes! It catches interest with a surprising picture and tells the audience what's coming."
+      },
+      {
+        "type": "order",
+        "say": "Put the parts of an opinion talk in a logical order.",
+        "items": [
+          {"text": "A hook and your opinion"},
+          {"text": "Your first reason, with facts or details"},
+          {"text": "Your second reason, with facts or details"},
+          {"text": "A conclusion that restates your opinion"},
+          {"text": "Thank the audience and invite questions"}
+        ],
+        "hints": [
+          "Listeners need to know your opinion before they hear the reasons. What comes first?",
+          "The reasons come in the middle. What two things close the talk?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Your main idea is that bees build their comb from six-sided wax cells. Which visual display helps most?",
+        "options": [{"text": "A sticker of a smiling cartoon bee"}, {"text": "A photo of your bedroom"}, {"text": "A close-up diagram of a piece of comb with one six-sided cell labeled"}],
+        "answer": 2,
+        "hints": [
+          "A helpful visual shows something about the main idea that is hard to picture from words alone.",
+          "Which picture actually shows the shape of the cells?"
+        ],
+        "praise": "Right. The diagram shows what words can't, so it develops the main idea."
+      },
+      {
+        "type": "choose",
+        "say": "You could play one short sound during your bee report. Which one helps a main idea?",
+        "options": [{"text": "A few seconds of buzzing recorded at Rosa's hives, with her permission, while you explain how bees fan their wings to make honey"}, {"text": "Loud music playing through the whole talk"}, {"text": "A recording of you saying your full name and your school"}],
+        "answer": 0,
+        "hints": [
+          "Which sound is about bees and fits a main idea, without distracting?",
+          "Music distracts, and your name and school are private information that never goes in a recording. Which one helps?"
+        ],
+        "praise": "Yes. A short, real sound brings the main idea to life and keeps private information out."
+      },
+      {
+        "type": "sort",
+        "say": "Does each situation call for formal English, or is relaxed talk fine?",
+        "bins": [{"text": "Formal English"}, {"text": "Relaxed talk is fine"}],
+        "items": [
+          {"text": "Presenting your research to the family on presentation night", "bin": 0},
+          {"text": "Building a fort with your cousin", "bin": 1},
+          {"text": "Giving a speech at a library contest", "bin": 0},
+          {"text": "Joking with a friend at lunch", "bin": 1},
+          {"text": "Asking a librarian for help finding a book for your research", "bin": 0},
+          {"text": "Telling your sister about a funny video", "bin": 1}
+        ],
+        "hints": [
+          "Are you presenting or asking an adult you don't know well for help, or chatting with people close to you?",
+          "Presentations, speeches and polite requests to a librarian are formal. Chats and jokes with family and friends can be relaxed."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You are explaining pollination to your 5-year-old cousin. Which sentence fits that listener best?",
+        "options": [{"text": "When a bee visits flowers, yellow dust sticks to its fuzzy body, and that dust helps the flowers grow fruit, like apples!"}, {"text": "Pollination is the transfer of pollen grains between flowers, which allows fertilization."}, {"text": "Bees do pollen stuff, whatever."}],
+        "answer": 0,
+        "hints": [
+          "A young child needs short, simple words and a picture they can imagine. Which sentence gives that?",
+          "One sentence uses hard science words, and one is careless. Which one is clear, kind and still true?"
+        ],
+        "praise": "Right. Adapting means choosing words that fit your listener, while keeping the facts true."
+      },
+      {
+        "type": "choose",
+        "say": "Which way of speaking helps listeners follow your report?",
+        "options": [{"text": "Read your whole paper fast, looking down the whole time."}, {"text": "Speak clearly at a steady pace, look up at your audience and pause between sections."}, {"text": "Whisper so you don't get nervous."}],
+        "answer": 1,
+        "hints": [
+          "Listeners need to hear every word and have time to think. Which choice gives them that?",
+          "Too fast and too quiet both make it hard to follow. Which one is steady, clear and looks at the audience?"
+        ],
+        "praise": "Yes. A steady pace, eye contact and short pauses help listeners take in each part."
+      },
+      {
+        "type": "done",
+        "say": "You planned an organized presentation with helpful media, and you know how to fit your words to your audience!",
+        "offscreen": "Tell a grown-up about your day as a formal report, then tell it again as you would to a little kid."
+      }
+    ]
+  }
+}

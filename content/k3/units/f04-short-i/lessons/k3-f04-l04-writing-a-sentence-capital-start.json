@@ -1,0 +1,238 @@
+{
+  "id": "k3-f04-l04",
+  "order": 4,
+  "title": "Writing a sentence: capital start",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 11,
+  "standards": ["L.K.2.a", "L.K.2.c", "L.K.2.d"],
+  "objective": "Your child writes a short sentence such as 'I see a pig.' with a capital letter at the start, a capital I whenever they write the word I, finger spaces between words, and a letter for each sound they hear in the short a and short i words.",
+  "objectiveChild": "I can write a sentence that starts with a capital letter.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Primary writing paper",
+    "Sticky notes",
+    "Letter cards: T, t, S, s, P, p, I, i",
+    "A craft stick or clothespin with a face drawn on it (the 'space man')",
+    "A toy pig or cat",
+    "A pot lid",
+    "A map",
+    "Sentence builder strips",
+    "Sound boxes",
+    "A shoebox",
+    "Pencil and crayons"
+  ],
+  "manipulatives": [
+    "k3-pr-writing-paper",
+    "k3-pr-sentence-builder",
+    "k3-pr-sound-boxes",
+    "k3-pr-handwriting"
+  ],
+  "vocabulary": [
+    {
+      "word": "capital letter",
+      "meaning": "A big letter, like the boss letter, that starts a sentence."
+    },
+    {"word": "lowercase letter", "meaning": "A small letter. Most letters in a word are small."},
+    {"word": "finger space", "meaning": "A little gap between words, as wide as your finger."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f04-l04-c1",
+      "prompt": "Write 'the pig is big.' 'What's wrong?'",
+      "lookFor": "The first word needs a capital T.",
+      "ifNotYet": "Keep using the sentence frame and the space man for a few more days in other lessons; recheck at the end of the unit.",
+      "standards": ["L.K.2.a", "L.K.2.c", "L.K.2.d"],
+      "milestone": "3 of 4 correct, including the capital-start item."
+    },
+    {
+      "id": "k3-f04-l04-c2",
+      "prompt": "Ask: 'Is the word I a capital or small letter when it's by itself?'",
+      "lookFor": "Always a capital.",
+      "ifNotYet": "Keep using the sentence frame and the space man for a few more days in other lessons; recheck at the end of the unit.",
+      "standards": ["L.K.2.a", "L.K.2.c", "L.K.2.d"],
+      "milestone": "3 of 4 correct, including the capital-start item."
+    },
+    {
+      "id": "k3-f04-l04-c3",
+      "prompt": "Say: 'Write the word fin.'",
+      "lookFor": "fin (all three sounds)",
+      "ifNotYet": "Keep using the sentence frame and the space man for a few more days in other lessons; recheck at the end of the unit.",
+      "standards": ["L.K.2.a", "L.K.2.c", "L.K.2.d"],
+      "milestone": "3 of 4 correct, including the capital-start item."
+    },
+    {
+      "id": "k3-f04-l04-c4",
+      "prompt": "Say: 'Write: I see a cat.'",
+      "lookFor": "I see a cat. with capital I, spaces and a dot (cat spelled with three sounds)",
+      "ifNotYet": "Keep using the sentence frame and the space man for a few more days in other lessons; recheck at the end of the unit.",
+      "standards": ["L.K.2.a", "L.K.2.c", "L.K.2.d"],
+      "milestone": "3 of 4 correct, including the capital-start item."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f04-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "My Sentence",
+        "instructions_parent": "Read each direction to your child. For the fix-it line, read the sentence aloud while they look for the mistake, and they rewrite it correctly underneath. For the last box, they say their own sentence, write it with finger spaces, and draw it. Accept sound spellings and praise every sound they write.",
+        "items": [
+          {
+            "type": "trace-write",
+            "glyphs": ["I", "I", "T", "T"],
+            "prompt": "Trace and write capital I and capital T."
+          },
+          {
+            "type": "read-sentence",
+            "sentence": "I see a pig.",
+            "prompt": "Read it. Circle the capital letter. Draw it."
+          },
+          {
+            "type": "free-text",
+            "text": "Fix it! the cat is big.  (Write it again with a capital at the start.)"
+          },
+          {
+            "type": "free-text",
+            "text": "Fix it! Tim and i sit.  (Write it again with a capital I.)"
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Write your own sentence: I like the ___. Draw it.",
+            "lines": 2
+          }
+        ]
+      }
+    ],
+    "manipulatives": [
+      "k3-pr-writing-paper",
+      "k3-pr-sentence-builder",
+      "k3-pr-sound-boxes",
+      "k3-pr-handwriting"
+    ]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Listen. Tap the word I say. Tap the word: to.",
+        "word": "to",
+        "options": [{"text": "the"}, {"text": "a"}, {"text": "to"}],
+        "answer": 2,
+        "hints": [
+          "Look at the first letter of each word. to starts with t. Which words start with t?",
+          "Now look at the last letter. to ends with o. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: and.",
+        "word": "and",
+        "options": [{"text": "an"}, {"text": "and"}, {"text": "at"}],
+        "answer": 1,
+        "hints": [
+          "Look at the first letter of each word. and starts with a. Which words start with a?",
+          "Now look at the last letter. and ends with d. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "trace",
+        "say": "Trace the capital letters that start sentences. Trace I.",
+        "glyph": "I",
+        "case": "upper"
+      },
+      {"type": "trace", "say": "Trace T.", "glyph": "T", "case": "upper"},
+      {
+        "type": "trace",
+        "say": "Now write The. It starts with a capital T. Trace T.",
+        "glyph": "T",
+        "case": "upper"
+      },
+      {"type": "trace", "say": "Trace h.", "glyph": "h", "case": "lower"},
+      {"type": "trace", "say": "Trace e. You wrote The!", "glyph": "e", "case": "lower"},
+      {
+        "type": "choose",
+        "say": "Which sentence starts the right way? Look at the first letter. Which one starts with a capital?",
+        "options": [{"text": "the cat is big."}, {"text": "The cat is big."}],
+        "answer": 1,
+        "hints": [
+          "What is the very first letter of each one?",
+          "Which one starts with a big letter?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the words in order. The capital letter goes first.",
+        "items": [{"letter": "I"}, {"text": "see"}, {"letter": "a"}, {"text": "pig."}],
+        "hints": [
+          "Which word starts with a capital letter? That one goes first.",
+          "Which word has the end mark? That one goes last. Read it to check."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the words in order. The capital letter goes first.",
+        "items": [{"text": "The"}, {"text": "cat"}, {"text": "is"}, {"text": "big."}],
+        "hints": [
+          "Which word starts with a capital letter? That one goes first.",
+          "Which word has the end mark? That one goes last. Read it to check."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Spell the word. Drag a letter for each sound. Make the word pig.",
+        "word": "pig",
+        "letters": ["p", "i", "g", "a"],
+        "hints": [
+          "Say pig slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of pig? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word bat.",
+        "word": "bat",
+        "letters": ["b", "a", "t", "i"],
+        "hints": [
+          "Say bat slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of bat? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word wig.",
+        "word": "wig",
+        "letters": ["w", "i", "g", "a"],
+        "hints": [
+          "Say wig slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of wig? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Quick check: which sentence starts the right way? Which one is right?",
+        "options": [{"text": "I see a pig."}, {"text": "i see a pig."}],
+        "answer": 0,
+        "hints": [
+          "Look at the very first letter of each one. Is it a capital?",
+          "Now look for the word I and any names. Do they start with capitals too?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is right?",
+        "options": [{"text": "tim and i sit."}, {"text": "Tim and I sit."}],
+        "answer": 1,
+        "hints": [
+          "Look at the very first letter of each one. Is it a capital?",
+          "Now look for the word I and any names. Do they start with capitals too?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Silly Sentence Fix-it: You build a sentence with a mistake (lowercase start, lowercase i, or words squashed together). Your child is the fixer. Then they build one with a mistake for you to fix."
+      }
+    ]
+  }
+}

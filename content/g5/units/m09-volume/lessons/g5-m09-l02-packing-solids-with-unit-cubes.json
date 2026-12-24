@@ -1,0 +1,150 @@
+{
+  "id": "g5-m09-l02",
+  "order": 2,
+  "title": "Packing solids with unit cubes",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.MD.C.3.b", "MP7"],
+  "objective": "Your child learns that a solid packed with n unit cubes, with no gaps and no overlaps, has a volume of n cubic units. They build solids of different shapes from cubes, count cubes in layers (including cubes they can't see in a drawing), explain why gaps and overlaps make a count wrong, and see that different shapes can have the same volume.",
+  "objectiveChild": "I can find the volume of a solid by counting the unit cubes that fill it with no gaps or overlaps.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "About 30 same-size cubes such as dice, sugar cubes or square building blocks",
+    "A small open container the cubes nearly fill",
+    "Grid paper",
+    "Colored pencils",
+    "Index cards",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "pack", "meaning": "Fill a space with cubes, pushed together so they touch."},
+    {"word": "gap", "meaning": "Empty space left between cubes. A gap is space the count misses."},
+    {"word": "overlap", "meaning": "When two pieces take up the same space. An overlap counts the same space twice."},
+    {"word": "layer", "meaning": "One flat level of cubes. A solid can be stacked in layers, like floors of a building."}
+  ],
+  "prerequisites": ["g5-m09-l01"],
+  "checks": [
+    {
+      "id": "g5-m09-l02-c1",
+      "prompt": "Build a solid that is 2 layers high, with 6 cubes in each layer. Say: 'What is the volume of this solid? How did you count?'",
+      "lookFor": "12 cubic units. Your child counts one layer (6) and doubles it, or counts all the cubes, and gives the unit.",
+      "ifNotYet": "Lift off the top layer and count it, then count the bottom layer. Put it back together and ask 'How many cubes in all?' Ask again on a new day with 3 layers of 4.",
+      "standards": ["5.MD.C.3.b"],
+      "milestone": "All three checks right on one day, each with the cubic unit."
+    },
+    {
+      "id": "g5-m09-l02-c2",
+      "prompt": "Put 8 cubes loosely in a box, with gaps between them. Say: 'Is the volume of the inside of this box 8 cubic units? Why or why not?'",
+      "lookFor": "No. Your child explains that the gaps are empty space inside the box too, so the box holds more than 8 cubic units. To measure it, the cubes must be packed with no gaps.",
+      "ifNotYet": "Push the cubes together and add more until the box is full. Count again and compare. Ask again in two days with a different box.",
+      "standards": ["5.MD.C.3.b"],
+      "milestone": "All three checks right on one day, each with the cubic unit."
+    },
+    {
+      "id": "g5-m09-l02-c3",
+      "prompt": "Say: 'Build two solids that look different but both have a volume of 10 cubic units. How do you know they are equal?'",
+      "lookFor": "Two different shapes, each made of 10 packed cubes, such as a 2 by 5 slab and a staircase of 1, 2, 3 and 4 cubes. Your child counts both to show 10 cubes each.",
+      "ifNotYet": "Build one shape with 10 cubes, then take it apart and rebuild the same 10 cubes into a new shape. Ask 'Did the volume change?' Ask again on a new day.",
+      "standards": ["5.MD.C.3.b"],
+      "milestone": "All three checks right on one day, each with the cubic unit."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m09-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Packing solids with unit cubes",
+        "instructions_parent": "Read the problems aloud if that helps. Your child may build any of them with small cubes, sugar cubes or dice, then writes the volume in cubic units. Problem 8 has space to draw.",
+        "items": [
+          {"type": "problem", "text": "Fatima lines up 7 sugar cubes in a row. Each sugar cube is a unit cube. What is the volume of the row?", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "A solid has 2 layers with 5 cubes in each layer. What is its volume?", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "A solid has 3 layers with 6 cubes in each layer. What is its volume?", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "Tomás builds a staircase of unit cubes with steps of 1, 2 and 3 cubes. What is its volume?", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "Ravi tosses 12 dice into a small tin. They slide around with gaps between them. Is the volume of the inside of the tin 12 cubic units? Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Solid A is 4 layers of 3 cubes. Solid B is 2 layers of 6 cubes. Which has the greater volume?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A gift box is packed tight with 4 layers of 10 caramels. Each caramel is a unit cube. What is the volume of the box?", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "Draw two different solids that each have a volume of 8 cubic units.", "answer": "space", "space": 1.6},
+          {"type": "problem", "text": "Oksana counted 15 cubes in a solid, but two of them overlap in the same space. Is the volume 15 cubic units? Explain.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A solid packed with unit cubes, with no gaps and no overlaps, has a volume equal to the number of cubes. 12 cubes packed tight make 12 cubic units.", "show": [{"text": "no gaps"}, {"text": "no overlaps"}, {"text": "12 cubes = 12 cubic units"}]},
+      {
+        "type": "equation",
+        "say": "A solid has 2 layers with 9 unit cubes in each layer. How many cubic units is its volume?",
+        "a": 2,
+        "b": 9,
+        "op": "×",
+        "options": [11, 18, 27],
+        "answer": 18,
+        "hints": [
+          "How many cubes are in one layer?",
+          "There are 2 equal layers. Count by 9s, once for each layer."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A box has 10 unit cubes inside, with gaps between them. Is the box's volume 10 cubic units?",
+        "options": [{"text": "Yes, it is always the number of cubes"}, {"text": "No, the gaps are space inside the box too"}],
+        "answer": 1,
+        "hints": [
+          "Is the empty space between the cubes part of the box?",
+          "Did the cubes fill every bit of the box?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solid A is 3 layers of 4 cubes. Solid B is 2 layers of 6 cubes. Which is true?",
+        "options": [{"text": "A has the bigger volume"}, {"text": "B has the bigger volume"}, {"text": "They have the same volume"}],
+        "answer": 2,
+        "hints": [
+          "How many cubes are in solid A?",
+          "Now count the cubes in solid B, then compare."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A staircase has steps of 1, 2, 3 and 4 unit cubes. What is its volume?",
+        "options": [{"text": "10 cubic units"}, {"text": "4 cubic units"}, {"text": "24 cubic units"}],
+        "answer": 0,
+        "hints": [
+          "How many cubes are in each step?",
+          "Put the cubes of all the steps together."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A box is packed tight with 3 layers, with 8 unit cubes in each layer. What is its volume in cubic units?",
+        "a": 3,
+        "b": 8,
+        "op": "×",
+        "options": [11, 24, 32],
+        "answer": 24,
+        "hints": [
+          "How many cubes are in each layer?",
+          "Count by 8s, once for each of the 3 layers."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy built a solid and pushed two cubes into the same spot so they overlap. Teddy counted every cube. Is Teddy's volume right?",
+        "options": [{"text": "Yes, every cube was counted"}, {"text": "No, the overlap counts the same space twice"}],
+        "answer": 1,
+        "hints": [
+          "Can two cubes really fill the same space?",
+          "If space is counted twice, is the count too big or too small?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found volume by counting packed cubes, layer by layer.",
+        "offscreen": "Build a solid with 12 cubes. Then build a different shape with the same 12 cubes and tell a grown-up why the volume is the same."
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "k3-book-f09",
+  "unit": "k3-f09",
+  "title": "Jake and the Kite",
+  "decodable_patterns": ["CVC words with all five short vowels (got, red, sad, Bud, tug, bob, fox)", "Open syllables where the vowel says its name (go, no, he)", "Silent e with a: a_e (Jake, lake, came, gave)", "Silent e with i: i_e (kite, dive, pine, fine)", "Silent e with o: o_e (home)", "Silent e with u: u_e (cute)"],
+  "sight_words": ["a", "and", "are", "can", "down", "go", "here", "is", "look", "play", "said", "she", "the", "they", "to", "what", "you"],
+  "pages": [
+    {"text": "The fox is Jake. Jake got a kite. It is a red kite.", "picture_idea": "Jake the fox holding a red kite with a long tail.", "picture": "kite"},
+    {"text": "Jake and Bud go to the lake.", "picture_idea": "Jake and Bud walking down to a blue lake, with Big Pig following.", "picture": "lake"},
+    {"text": "Up, up, up! The kite is up!", "picture_idea": "The red kite flying high over the lake."},
+    {"text": "Look! The kite can dive and bob.", "picture_idea": "The kite swooping down and bobbing back up in the wind."},
+    {"text": "No, no! The kite came down.", "picture_idea": "The kite falling toward the trees."},
+    {"text": "It is in a pine. Jake is sad.", "picture_idea": "The kite stuck high in a pine tree. Jake looks up, ears down.", "picture": "pine"},
+    {"text": "Big Pig gave the pine a tug. Here is the kite!", "picture_idea": "Big Pig pushing the pine tree with a strong shove; the kite floats down."},
+    {"text": "Jake is not sad. He can go and play.", "picture_idea": "Jake smiling and running with the kite again."},
+    {"text": "Meg came. She said, \"What a cute kite!\"", "picture_idea": "Meg the red hen arriving and admiring the kite."},
+    {"text": "They ran home. \"You are a fine kite,\" said Jake.", "picture_idea": "Jake, Bud, Big Pig and Meg heading home. Down at the lake, a big red ship bobs by the dock.", "picture": "home"}
+  ],
+  "questions": [
+    "Where did Jake and Bud go with the kite?",
+    "What happened to the kite, and how did Big Pig help?",
+    "How did Jake feel when the kite came down? How did he feel at the end? What do you see at the lake in the last picture?"
+  ]
+}

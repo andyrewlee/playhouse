@@ -1,0 +1,146 @@
+{
+  "id": "k2-u03-l06",
+  "order": 6,
+  "title": "Dice Patterns to 6",
+  "strand": "math",
+  "domain": "counting-cardinality",
+  "standards": ["K.CC.B.4.b", "K.CC.B.5"],
+  "skills": ["cc-subitize"],
+  "foundations": ["ELOF P-MATH 2", "CA PLF Number Sense 1.3"],
+  "objective": "I can look at dice dots and know how many fast, up to 6.",
+  "objectiveChild": "I can look at dice dots and know how many fast, up to 6.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "dot cards 1-6 in the dice layout",
+    "a die from a board game (or a homemade paper cube)",
+    "12 counters or dried beans",
+    "a paper ladybug or a paper plate",
+    "five-frame mat for the warm-up",
+    "race board 1-10 for Day 2"
+  ],
+  "manipulatives": ["dot-cards", "counters", "five-frame", "race-board", "numeral-cards"],
+  "vocabulary": [
+    "die",
+    "dice",
+    "dots",
+    "quick look",
+    "how many",
+    "pattern",
+    "square",
+    "corner",
+    "middle",
+    "line",
+    "3 and 3",
+    "4 and 1",
+    "more"
+  ],
+  "review": ["k2-u03-l05", "k2-u01-l06", "k2-u02-l06"],
+  "checks": [
+    {
+      "id": "k2-u03-l06-check",
+      "prompt": "In Quick Look or the dice race, flash dice cards 3, 4, 5, 6 and 2 (about 2 seconds each). Say: \"How many?\"",
+      "lookFor": "Says 1 to 4 instantly and 5 and 6 by the pattern (4 of 5 correct), without counting one by one.",
+      "ifNotYet": "Almost: Instantly sees 1 to 4 but counts 5 and 6, or needs a longer look.\nNot yet: Counts every card, including 2 and 3, or answers wrong even after counting.",
+      "standards": ["K.CC.B.4.b", "K.CC.B.5"],
+      "ifEasy": "Scattered dots: Use the scattered-dot cards from dot-cards (1 to 6). \"No pattern this time! How did you see it?\"",
+      "milestone": "Names dice patterns 1-4 instantly and 5 and 6 by their pattern (not one-by-one counting) on 2 different days, in 2 formats (flash cards and a dice game)."
+    }
+  ],
+  "printablePdfs": ["printables/u03/k2-u03-l06.pdf"],
+  "printableSpec": {
+    "page_title": "Ladybug Dice",
+    "instructions_for_parent": "Read each line aloud. Cover the dot cards with a sheet of paper and slide it away from one card at a time for a quick look, then let your child say how many before checking. Seeing the pattern counts more than speed.",
+    "sections": [
+      {
+        "type": "dot_card_row",
+        "prompt": "Quick look! Say how many dots. Then touch and count to check.",
+        "cards": [2, 4, 1, 3]
+      },
+      {
+        "type": "dot_card_row",
+        "prompt": "Find the 5 and the 6. How did you see them? (4 and 1, 3 and 3)",
+        "cards": [5, 6, 4, 5, 6]
+      },
+      {
+        "type": "count_and_circle",
+        "prompt": "Count the ladybugs. Circle the number.",
+        "items": [
+          {"picture": "ladybug", "count": 6, "choices": [4, 6, 5]},
+          {"picture": "ladybug", "count": 3, "choices": [3, 1, 6]}
+        ]
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Draw a big ladybug. Give it 5 spots in a dice pattern: one in each corner and one in the middle.",
+        "lines": 0
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "This is how 4 looks on a die. A square! 2 on top and 2 on the bottom.",
+        "show": {"dots": 4}
+      },
+      {
+        "type": "flash",
+        "say": "Quick look! How many dots?",
+        "dots": 2,
+        "layout": "dice",
+        "flashMs": 2000,
+        "options": [2, 3],
+        "answer": 2
+      },
+      {
+        "type": "flash",
+        "say": "Quick look! How many dots?",
+        "dots": 4,
+        "layout": "dice",
+        "flashMs": 2000,
+        "options": [5, 4],
+        "answer": 4
+      },
+      {
+        "type": "show",
+        "say": "This is 5. It's the 4 square with one more in the middle. 4 and 1 make 5.",
+        "show": {"dots": 5}
+      },
+      {
+        "type": "flash",
+        "say": "Quick look! How many dots?",
+        "dots": 5,
+        "layout": "dice",
+        "flashMs": 2000,
+        "options": [4, 5, 6],
+        "answer": 5
+      },
+      {"type": "show", "say": "This is 6. Two lines of 3. 3 and 3 make 6.", "show": {"dots": 6}},
+      {
+        "type": "flash",
+        "say": "Quick look! How many dots?",
+        "dots": 6,
+        "layout": "dice",
+        "flashMs": 2000,
+        "options": [6, 5, 3],
+        "answer": 6
+      },
+      {
+        "type": "choose",
+        "say": "Tap the die that shows 3.",
+        "options": [{"dots": 3}, {"dots": 5}, {"dots": 1}],
+        "answer": 0
+      },
+      {
+        "type": "build",
+        "say": "Can you put 6 ladybugs in two lines of 3?",
+        "target": 6,
+        "container": "plate",
+        "item": "ladybug"
+      },
+      {"type": "done", "say": "You can read dice fast, just like a game player!"}
+    ]
+  }
+}

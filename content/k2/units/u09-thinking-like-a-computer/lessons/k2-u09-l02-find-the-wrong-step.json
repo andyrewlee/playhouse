@@ -1,0 +1,156 @@
+{
+  "id": "k2-u09-l02",
+  "order": 2,
+  "title": "Find the Wrong Step",
+  "strand": "math",
+  "domain": "computing",
+  "standards": ["PK.CS", "K.G.A.1"],
+  "skills": ["geo-position-words"],
+  "foundations": ["ELOF P-ATL 6", "ELOF P-ATL 9"],
+  "objective": "I can find the wrong step in a plan and fix it.",
+  "objectiveChild": "I can find the wrong step in a plan and fix it.",
+  "durationMin": 16,
+  "sessions": 3,
+  "materials": [
+    "a sock",
+    "a shoe",
+    "a toy rabbit or any small toy",
+    "a paper carrot",
+    "the 3 by 3 floor grid from lesson 1",
+    "a cushion for a rock",
+    "3 or 4 sticky notes with arrows drawn on them",
+    "a stuffed animal to be Teddy"
+  ],
+  "manipulatives": ["story-cards", "position-cards"],
+  "vocabulary": ["bug", "debug", "test", "fix"],
+  "review": ["k2-u09-l01", "k2-u03-l09", "k2-u04-l04"],
+  "checks": [
+    {
+      "id": "k2-u09-l02-check",
+      "prompt": "\"Here's my plan. Run it. Which step is wrong? Fix it and test it.\"",
+      "lookFor": "finds the wrong step in a 3- or 4-step plan, says or shows the fix, and runs it again to check.",
+      "ifNotYet": "Almost: finds the wrong step with a hint (\"Look after the second hop\") or fixes it but doesn't check.\nNot yet: can't find the step even when the plan runs slowly. Go back to 2-step plans and silly steps.",
+      "standards": ["PK.CS", "K.G.A.1"],
+      "ifEasy": "Two bugs: a 5-step plan with two wrong steps. Your child finds and fixes both.",
+      "milestone": "Watches a 3- or 4-step plan go wrong, points to the wrong step and says or shows the fix, on 2 different days, in 2 formats (floor grid or picture steps, and the app)."
+    }
+  ],
+  "printablePdfs": ["printables/u09/k2-u09-l02.pdf"],
+  "printableSpec": {
+    "page_title": "Find the Wrong Step",
+    "instructions_for_parent": "Read each line aloud. Your child circles the step that doesn't belong, then tells you what should go there instead.",
+    "sections": [
+      {"type": "text", "text": "A bug is a wrong step. Find it and fix it!"},
+      {
+        "type": "picture_choice_row",
+        "prompt": "Bedtime: bath, shoe, bed. Circle the silly step.",
+        "pictures": ["bath", "shoe", "bed"],
+        "answer": ["shoe"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Grow a flower: seed, fire, flower. Circle the silly step.",
+        "pictures": ["seed", "fire", "flower"],
+        "answer": ["fire"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "What should go there instead? Circle it.",
+        "pictures": ["drop", "cake", "car"],
+        "answer": ["drop"]
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Draw a plan with a silly step for a grown-up to find.",
+        "lines": 0
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Sometimes a plan has a wrong step. Finding it is called debugging.",
+        "show": {"picture": "robot"}
+      },
+      {
+        "type": "debug",
+        "say": "The robot's bedtime plan. One step is silly. Tap it.",
+        "hints": ["Which one do you not do before bed?"],
+        "steps": [
+          {"picture": "bath", "name": "take a bath"},
+          {"picture": "shoe", "name": "put on shoes"},
+          {"picture": "bed", "name": "go to bed"}
+        ],
+        "wrong": 1,
+        "fix": {"picture": "toothbrush", "name": "brush teeth"}
+      },
+      {
+        "type": "debug",
+        "say": "The robot's flower plan. Which step is wrong?",
+        "hints": ["What does a seed need to grow? Does fire help?"],
+        "steps": [
+          {"picture": "seed", "name": "plant a seed"},
+          {"picture": "fire", "name": "light a fire"},
+          {"picture": "flower", "name": "see the flower"}
+        ],
+        "wrong": 1,
+        "fix": {"picture": "drop", "name": "give it water"}
+      },
+      {"type": "show", "say": "Arrow plans can have bugs too.", "show": {"picture": "rabbit"}},
+      {
+        "type": "debug",
+        "say": "The rabbit missed the carrot. Which arrow is wrong?",
+        "hints": ["Where is the carrot? Which arrow points away from it?"],
+        "steps": [{"arrow": "right"}, {"arrow": "down"}],
+        "wrong": 1,
+        "fix": {"arrow": "right"},
+        "grid": {"size": 3, "start": {"row": 0, "col": 0}, "goal": {"row": 0, "col": 2}}
+      },
+      {
+        "type": "debug",
+        "say": "Missed again! Find the wrong arrow.",
+        "hints": ["The carrot is below the rabbit. Which arrow does not go down?"],
+        "steps": [{"arrow": "down"}, {"arrow": "left"}],
+        "wrong": 1,
+        "fix": {"arrow": "down"},
+        "grid": {"size": 3, "start": {"row": 0, "col": 0}, "goal": {"row": 2, "col": 0}}
+      },
+      {
+        "type": "choose",
+        "say": "Teddy's plan: eat the cake, then bake the cake. Is Teddy right?",
+        "hints": ["Can you eat a cake before it's baked?"],
+        "options": [{"picture": "thumbs-up"}, {"picture": "no-sign"}],
+        "answer": 1
+      },
+      {
+        "type": "debug",
+        "say": "Around the rock! One arrow is wrong. Tap it.",
+        "hints": ["After two hops, the rabbit is at the top. Can it go up from there?"],
+        "steps": [{"arrow": "right"}, {"arrow": "right"}, {"arrow": "up"}, {"arrow": "down"}],
+        "wrong": 2,
+        "fix": {"arrow": "down"},
+        "grid": {
+          "size": 3,
+          "start": {"row": 0, "col": 0},
+          "goal": {"row": 2, "col": 2},
+          "rocks": [{"row": 1, "col": 1}]
+        }
+      },
+      {
+        "type": "program",
+        "say": "Your turn to plan. Then press Go and check it.",
+        "hints": ["The rock is right above the rabbit. Which way can it go first?"],
+        "grid": {
+          "size": 3,
+          "start": {"row": 2, "col": 0},
+          "goal": {"row": 0, "col": 2},
+          "rocks": [{"row": 1, "col": 0}]
+        }
+      },
+      {"type": "say-aloud", "say": "Make a plan with a silly step. Can your grown-up find the bug?"},
+      {"type": "done", "say": "You found the wrong steps and fixed them. That's debugging!"}
+    ]
+  }
+}

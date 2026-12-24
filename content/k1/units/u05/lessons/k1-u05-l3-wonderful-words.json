@@ -1,0 +1,152 @@
+{
+  "id": "k1-u05-l3",
+  "order": 3,
+  "title": "Wonderful Words",
+  "strand": "literacy",
+  "domain": "vocabulary",
+  "week": 19,
+  "standards": ["L.K.5.c", "L.K.6", "RL.K.4"],
+  "skills": ["lv-vocabulary-growth", "rc-unknown-words", "lv-real-life-words"],
+  "foundations": ["P-LC 6"],
+  "objective": "Learns and uses 2 to 3 new words from a read-aloud book.",
+  "objectiveChild": "Books have wonderful words in them. This week we catch three: tracks, crunch and slide!",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "The Snowy Day by Ezra Jack Keats or another snow or rain picture book",
+    "a few crackers or a bag of cereal",
+    "a baking tray with a thin layer of flour or salt",
+    "socks",
+    "Wonderful Words pages (to print)",
+    "crayons",
+    "a 4-face feelings card (happy, sad, mad, scared)"
+  ],
+  "vocabulary": ["tracks", "crunch", "slide"],
+  "review": ["k1-u03-l3", "k1-u04-l3"],
+  "prerequisites": ["k1-u03-l3"],
+  "checks": [
+    {
+      "id": "k1-u05-l3-check",
+      "prompt": "A day or two later, without the book, play and listen. Say: Show me how you make tracks. Then: Say: What sound does a cracker make? Then: Say: Can you slide like Peter?",
+      "lookFor": "your child shows or tells the meaning of at least 2 of the 3 words, and during the week you hear them use one on their own.",
+      "ifNotYet": "Not yet looks like: your child looks unsure, or acts out only one. If not yet, reread the book, act the words out and use them daily. Reading before a nap or bedtime helps them keep them.",
+      "standards": ["L.K.5.c", "L.K.6", "RL.K.4"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u05-l3.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Wonderful Words",
+        "skill_ids": ["lv-vocabulary-growth", "rc-unknown-words"],
+        "instruction_for_parent": "Point to each picture and say its word and kid meaning. Your child colors the picture and tells you one thing about it. The printed word is for you; they do not need to read it.",
+        "layout": "grid",
+        "items": [
+          {
+            "word": "tracks",
+            "pictures": ["foot"],
+            "meaning": "the marks feet leave behind",
+            "task": "color and tell"
+          },
+          {
+            "word": "crunch",
+            "pictures": ["apple"],
+            "meaning": "a crackly sound when you step on snow or bite something crispy",
+            "task": "color and tell"
+          },
+          {
+            "word": "slide",
+            "pictures": ["penguin"],
+            "meaning": "move smoothly without lifting your feet",
+            "task": "color and tell"
+          }
+        ]
+      },
+      {
+        "title": "Make Tracks in the Snow",
+        "skill_ids": ["lv-real-life-words"],
+        "instruction_for_parent": "Say: Let's make tracks across the snowy hill! Your child taps crayon dots from the snowman to the tree, like footsteps. Any dots count.",
+        "layout": "free-draw",
+        "items": [
+          {
+            "pictures": ["snowman", "tree"],
+            "task": "tap crayon dots across the page to make tracks"
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child with the book open. Today's words: tracks, crunch and slide.",
+    "screens": [
+      {
+        "type": "listen",
+        "say": "Listen! Crunch, crunch, crunch in the snow.",
+        "hints": [
+          "Tap the big button to hear it again.",
+          "Crunch is a crackly sound.",
+          "Crunch! Say crunch with me."
+        ],
+        "praise": "You listened to the crunch sound.",
+        "parentCard": "Say crunch together and bite a cracker.",
+        "word": "crunch-snow-footsteps"
+      },
+      {
+        "type": "choose",
+        "say": "Which one goes crunch when you bite it?",
+        "hints": [
+          "Hmm, let's look again.",
+          "Crunch is crackly. Is a banana crackly?",
+          "The apple goes crunch! Tap the apple."
+        ],
+        "praise": "You found the apple. Apples go crunch!",
+        "parentCard": "Ask: What else goes crunch?",
+        "options": [{"picture": "apple"}, {"picture": "banana"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Which one can slide down the snow?",
+        "hints": [
+          "Hmm, let's look again.",
+          "Slide means move smoothly, wheee! Can a house move?",
+          "The penguin slides on its tummy. Tap it!"
+        ],
+        "praise": "You found the penguin. It slides on its tummy!",
+        "parentCard": "Slide your hand down your child's arm. Say slide together.",
+        "options": [{"picture": "penguin"}, {"picture": "house"}],
+        "answer": 0
+      },
+      {
+        "type": "say-aloud",
+        "say": "Tell your grown-up a wonderful word.",
+        "hints": [
+          "Tracks, crunch or slide. Which one?",
+          "Remember the cracker? It went...",
+          "I like crunch! Now you say one."
+        ],
+        "praise": "You said a wonderful word. You can use it today!",
+        "parentCard": "Tap thumbs-up when your child says any of the three words. Add one sentence with it."
+      },
+      {
+        "type": "choose",
+        "say": "Which one makes tracks in the snow?",
+        "hints": [
+          "Tracks are marks we leave when we walk. What do we walk with?",
+          "Can a cloud walk in the snow?",
+          "Feet make tracks. Tap the foot."
+        ],
+        "praise": "Feet make tracks in the snow!",
+        "parentCard": "Ask: What else makes tracks?",
+        "options": [{"picture": "cloud"}, {"picture": "foot"}],
+        "answer": 1
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's go make tracks of our own.",
+        "offscreen": "Make tracks in the flour tray"
+      }
+    ]
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "id": "g6-m13-l06",
+  "order": 6,
+  "title": "Choosing measures to fit the data",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.SP.B.5.d", "MP3"],
+  "objective": "Your child chooses which measures of center and variation to report from the shape of the distribution and the setting. For roughly symmetric data with no outliers, the mean and the MAD use every value and describe it well. For skewed data or data with outliers, the median and the IQR are not pulled by the extreme values. When a question is about fair shares or totals, the mean fits whatever the shape. They defend each choice with numbers, such as allowances whose mean of 13 dollars is higher than 9 of the 10 values while the median is 9 dollars.",
+  "objectiveChild": "I can choose the measures of center and variation that fit a data set's shape and setting, and explain my choice.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A tape measure at least 8 feet long",
+    "Masking tape",
+    "Coins or buttons",
+    "Small sticky notes",
+    "Index cards and a marker",
+    "A calculator",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "symmetric", "meaning": "A distribution whose left and right sides are about mirror images. Its mean and median are close together."},
+    {"word": "skewed", "meaning": "A distribution with a long tail on one side. Skewed right has its tail toward the greater values; skewed left toward the lesser values."},
+    {"word": "resistant measure", "meaning": "A measure that is not pulled much by outliers or a long tail, such as the median and the IQR."},
+    {"word": "setting", "meaning": "The real situation the data comes from and the question someone wants answered with it."}
+  ],
+  "prerequisites": ["g6-m13-l05", "g6-m13-l04"],
+  "checks": [
+    {
+      "id": "g6-m13-l06-c1",
+      "prompt": "Write 10 kids' weekly allowances in dollars: 5, 5, 6, 8, 8, 10, 10, 10, 12, 56. Say: 'Find the mean and the median. Which better describes a typical allowance? Which measure of variation would you report with it?'",
+      "lookFor": "Mean 130 ÷ 10 = 13 dollars, median 9 dollars (halfway between 8 and 10). The median, because the 56 pulls the mean above 9 of the 10 values. Report the IQR (Q1 6, Q3 10, IQR 4 dollars) with it, since the MAD is pulled up by the 56 too.",
+      "ifNotYet": "Make a dot plot and mark the mean and the median with two colors. Ask 'How many kids get more than the mean? Is that typical?' Work through one data set with an outlier a day for a week.",
+      "standards": ["6.SP.B.5.d", "MP3"],
+      "milestone": "Picks the median and the IQR and defends the choice with the outlier."
+    },
+    {
+      "id": "g6-m13-l06-c2",
+      "prompt": "Write a basketball team's points in 8 games: 46, 48, 49, 49, 51, 51, 52, 54. Say: 'What shape is this data? Which pair of measures would you report, and why?'",
+      "lookFor": "Close to symmetric with no outliers (mean 400 ÷ 8 = 50 and median 50 match). The mean and the MAD (distances 4, 2, 1, 1, 1, 1, 2, 4, total 16, MAD 2 points), because they use every game and nothing pulls them.",
+      "ifNotYet": "Plot the points and fold the number line at 50 to see the two sides match. Ask 'Is there anything for the mean to be pulled toward?' Sort data set cards by shape for a week.",
+      "standards": ["6.SP.B.5.d"],
+      "milestone": "Names the shape and picks the mean and the MAD with a reason."
+    },
+    {
+      "id": "g6-m13-l06-c3",
+      "prompt": "Say: 'Six friends washed cars and earned different amounts. They want to split all the money evenly. Which measure of center tells how much each friend gets? Does it matter if one friend earned far more than the others?'",
+      "lookFor": "The mean, because it is the fair share of the total: add all the money and divide by 6. The outlier doesn't change the choice here, because the question is about sharing the total, not about a typical friend.",
+      "ifNotYet": "Act it out with coins: pile up everyone's money, then share it into 6 equal piles. Ask 'Which measure did we just find?' Talk through one setting a day for a week.",
+      "standards": ["6.SP.B.5.d", "MP3"],
+      "milestone": "Picks the measure from the question being asked, not only from the shape."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m13-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Choosing measures to fit the data",
+        "instructions_parent": "For problems 1 to 3, your child names the shape, chooses a measure of center and a measure of variation, and explains the choice. Rule of thumb: mean and MAD for symmetric data with no outliers, median and IQR for skewed data or outliers.",
+        "items": [
+          {"type": "problem", "text": "Goals Valentina's soccer team scored in 9 games: 2, 3, 3, 4, 4, 4, 5, 5, 6.", "answer": "lines", "work": 0.5, "lines": 2},
+          {"type": "problem", "text": "Home prices on one street, in thousands of dollars: 200, 220, 230, 240, 250, 900. Find the mean and the median first.", "answer": "lines", "work": 0.6, "lines": 2},
+          {"type": "problem", "text": "Scores of 7 students in Rashida's study group on a science test: 45, 85, 88, 90, 92, 93, 95. Find the mean and the median first.", "answer": "lines", "work": 0.6, "lines": 2},
+          {"type": "problem", "text": "Which measure of variation would you report for problem 2? Find it.", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "A coach wants to describe a typical runner's mile time. One runner tripped and fell. Which measure of center should the coach use?", "answer": "box"},
+          {"type": "problem", "text": "Four friends paid 6, 8, 9 and 25 dollars for their lunches and want to split the total evenly. How much does each pay? Which measure is that?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Explain why the mean is pulled toward the tail of a skewed distribution.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The heights of 25 sixth graders make a mound shape that is close to symmetric. Which pair of measures would you report?", "answer": "box"},
+          {"type": "problem", "text": "A data set has a mean of 30 and a median of 22. Which way is it most likely skewed? How do you know?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "True or false: \"The median is always better than the mean.\" Explain with an example.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Choose measures to fit the data. Symmetric with no outliers: the mean and the MAD. Skewed or with outliers: the median and the IQR. A question about fair shares or totals: the mean.", "show": [{"text": "Symmetric: mean and MAD"}, {"text": "Skewed or outliers: median and IQR"}, {"text": "Fair share of a total: mean"}]},
+      {
+        "type": "choose",
+        "say": "Allowances in dollars: 5, 5, 6, 8, 8, 10, 10, 10, 12, 56. The mean is 13 and the median is 9. Which better describes a typical allowance?",
+        "options": [{"text": "The mean, 13 dollars"}, {"text": "The median, 9 dollars"}, {"text": "Both describe it equally well"}],
+        "answer": 1,
+        "hints": [
+          "How many of the 10 kids get more than 13 dollars?",
+          "One allowance is far from the rest. Which measure does it pull, and which measure stays near most of the kids?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which pair of measures fits each data set best?",
+        "bins": [{"text": "Mean and MAD"}, {"text": "Median and IQR"}],
+        "items": [
+          {"text": "Symmetric, with no outliers", "bin": 0},
+          {"text": "Skewed right, with a long tail", "bin": 1},
+          {"text": "One value far from all the rest", "bin": 1},
+          {"text": "Mound shaped, with the mean and median about equal", "bin": 0},
+          {"text": "Home prices on a street with one mansion", "bin": 1},
+          {"text": "Heights of 30 sixth graders, close to symmetric", "bin": 0}
+        ],
+        "hints": [
+          "Is there anything in the data that could pull the mean away from most of the values?",
+          "A long tail or an outlier pulls the mean and the MAD. When nothing pulls them, they use every value and work well."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A data set has a mean of 30 and a median of 22. What shape is it most likely?",
+        "options": [{"text": "Skewed right"}, {"text": "Skewed left"}, {"text": "Symmetric"}],
+        "answer": 0,
+        "hints": [
+          "The mean is pulled toward the long tail. Is the mean above or below the median here?",
+          "The mean is higher, so some large values are pulling it up. Which side are those large values on?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A team scored 46, 48, 49, 49, 51, 51, 52 and 54 points. The mean and median are both 50, and the MAD is 2. Which summary fits best?",
+        "options": [{"text": "A median of 50 points with no measure of variation"}, {"text": "The range only, 8 points"}, {"text": "A mean of 50 points with a MAD of 2 points"}],
+        "answer": 2,
+        "hints": [
+          "Is the data symmetric or skewed? Does it have outliers?",
+          "A good summary gives a center and a variation. When nothing pulls the mean, which pair uses every value?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Five friends will split a restaurant bill evenly. Which measure of center tells what each one pays?",
+        "options": [{"text": "The mean, because it is the fair share of the total"}, {"text": "The median, because it ignores the most expensive meal"}, {"text": "The IQR, because it shows the middle half"}],
+        "answer": 0,
+        "hints": [
+          "Splitting evenly means adding everything up and sharing it. Which measure is found that way?",
+          "The IQR is not a measure of center at all. Of the other two, which one is built from the total?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Test scores: 45, 85, 88, 90, 92, 93, 95. The mean is 84 and the median is 90. Which is the best description?",
+        "options": [{"text": "Skewed right, so report the mean, 84"}, {"text": "Skewed left, so report the median, 90"}, {"text": "Symmetric, so report the mean, 84"}],
+        "answer": 1,
+        "hints": [
+          "Which value is far from the rest? Is it a low score or a high score?",
+          "The tail is toward the lesser values. Which measure of center is not pulled toward that tail?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You chose measures to fit each data set's shape and setting, and you explained why.",
+        "offscreen": "Find a number in the news or on a website that says \"average\". Ask: is it the mean or the median? Would the other one tell a different story?"
+      }
+    ]
+  }
+}

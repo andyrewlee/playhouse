@@ -1,0 +1,115 @@
+{
+  "id": "g2-f03-l05",
+  "order": 5,
+  "title": "Read it again",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.2.4.b", "RF.2.4.a"],
+  "objective": "Your child reads the same story several times over two days, counting the words read right in one minute and charting how each reading gets more accurate, smoother and more expressive. After each reading your child tells back what happened, so the story's meaning grows along with the smoothness.",
+  "objectiveChild": "I can read a story again and again until it sounds smooth, and tell what it is about each time.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The reading passage in this lesson, copied out in big print, without the bracket numbers",
+    "A timer or a clock with a second hand",
+    "Paper for a reading chart",
+    "A pencil",
+    "A crayon",
+    "A short page from a book your child knows",
+    "A sticky note"
+  ],
+  "vocabulary": [
+    {"word": "reread", "meaning": "To read something again. Each time, the reading gets smoother."},
+    {"word": "smooth", "meaning": "Reading with no bumps: the right words, in phrases, at a talking pace, with expression."},
+    {"word": "tell back", "meaning": "To tell in your own words what you just read."}
+  ],
+  "prerequisites": ["g2-f03-l03", "g2-f03-l02"],
+  "checks": [
+    {
+      "id": "g2-f03-l05-c1",
+      "prompt": "Pick a paragraph of The Snow Fort your child has not practiced much, or a paragraph from a new book. Your child reads it aloud three times in a row. Listen closely to the first and third readings.",
+      "lookFor": "The third reading is clearly better than the first: fewer slips, phrases instead of single words, and expression that fits the characters.",
+      "ifNotYet": "Do the I read, we read, you read steps before the second reading: you read it with expression, you read it together, then your child reads alone. Chart three readings a day for a week.",
+      "standards": ["RF.2.4.b"],
+      "milestone": "Secure: the third reading has no more than 1 uncorrected slip and sounds like talking."
+    },
+    {
+      "id": "g2-f03-l05-c2",
+      "prompt": "After your child's third reading of The Snow Fort, cover it and ask: 'Why did the first fort fall down? What did Eli and Grace do differently the second time?'",
+      "lookFor": "Answers in their own words: the walls were too thin at the top and the window made them weak; they made the bottoms wide and strong, put smaller balls on top and made a small, low window.",
+      "ifNotYet": "After each rereading, ask just one question and let your child look back to find the answer. Add a new question after the next reading.",
+      "standards": ["RF.2.4.a"],
+      "milestone": "Secure: both answers given without looking back."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-f03-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Read it again",
+        "instructions_parent": "Do these in order with The Snow Fort, printed here, and keep the bar chart from day 1. Your child circles tricky words right in the story. You time the one-minute reads; they count the words read right, write the number and color a bar on the chart.",
+        "items": [
+          {"type": "passage", "part": "The Snow Fort"},
+          {"type": "oral", "text": "Read the whole story once to warm up, with no timer."},
+          {"type": "oral", "text": "Tell back: Who is in the story, and where are they?"},
+          {"type": "problem", "text": "Find three words that slowed you down yesterday. Circle them, chunk them and read each one three times.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Reading 4: a one-minute timed read from the start. Count the words read right and color a bar.\nWords read right: ___", "answer": "none"},
+          {"type": "oral", "text": "Tell back: Why did the first fort fall down?"},
+          {"type": "problem", "text": "Reading 5: a one-minute timed read. Color a bar.\nWords read right: ___", "answer": "none"},
+          {"type": "oral", "text": "Tell back: What did Eli and Grace change the second time?"},
+          {"type": "oral", "text": "Read the last four paragraphs to someone in the family with expression, with no timer."},
+          {"type": "problem", "text": "Look at all your bars. Which reading was the smoothest, and why?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Each time you read a story again, it gets smoother, and you understand it better.", "show": {"text": "Read it. Read it again. Read it one more time!"}},
+      {
+        "type": "choose",
+        "say": "Why do good readers read a story more than once?",
+        "options": [{"text": "to make it smoother and understand it better"}, {"text": "because they read it wrong"}, {"text": "to go as fast as they can"}],
+        "answer": 0,
+        "hints": ["Think about your reading chart. What happened on your second reading?", "Is the point to race, or to sound good and understand the story?"]
+      },
+      {
+        "type": "choose",
+        "say": "Kim read a page three times. First reading: 7 slips. Second reading: 4 slips. Third reading: 1 slip. Which reading was the smoothest?",
+        "options": [{"text": "the first reading"}, {"text": "the second reading"}, {"text": "the third reading"}],
+        "answer": 2,
+        "hints": ["A slip is a bump. Does a smooth reading have lots of bumps or only a few?", "Find the reading with the fewest slips."]
+      },
+      {
+        "type": "choose",
+        "say": "Why did the first snow fort fall down?",
+        "options": [{"text": "A dog knocked it over."}, {"text": "The walls were too thin at the top."}, {"text": "The sun melted it."}],
+        "answer": 1,
+        "hints": ["Was there a dog or a sunny sky in the story?", "Grace looked at the part still standing. What did she say about the walls?"]
+      },
+      {
+        "type": "choose",
+        "say": "What did Eli and Grace change when they built the fort again?",
+        "options": [{"text": "They made a bigger window."}, {"text": "They built it inside the house."}, {"text": "They made the bottom of each wall wide and strong."}],
+        "answer": 2,
+        "hints": ["Did the second fort have a bigger window or a smaller one?", "Think about what Grace said held up the first time. What did they make stronger?"]
+      },
+      {
+        "type": "order",
+        "say": "Put the story in order, first to last.",
+        "items": [{"text": "Eli and Grace built a tall fort."}, {"text": "Grace dug a window near the top."}, {"text": "Half of the fort fell down."}, {"text": "They built it again, thicker at the bottom."}],
+        "hints": ["What did Eli and Grace do first, after the storm?", "Did the fort fall before or after Grace dug the window?"]
+      },
+      {
+        "type": "choose",
+        "say": "At the end, Grace said: Just like reading a story again. What did she mean?",
+        "options": [{"text": "Doing something again can make it better."}, {"text": "Snow forts are made of books."}, {"text": "Reading is cold."}],
+        "answer": 0,
+        "hints": ["Was the second fort better or worse than the first?", "What happens to your reading when you read a story again?"]
+      },
+      {"type": "say-aloud", "say": "Read this to your grown-up, smooth and with expression: So we build it again, said Eli, but thicker this time.", "hints": ["Read it once slowly, pointing under each word.", "Now read it again the way Eli would say it, sure and ready to try."]},
+      {"type": "done", "say": "Your reading got smoother each time, and you knew the story better! Now let's read away from the screen.", "offscreen": "Read The Snow Fort one more time and add a bar to your reading chart."}
+    ]
+  }
+}

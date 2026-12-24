@@ -1,0 +1,161 @@
+{
+  "id": "g7-m06-l03",
+  "order": 3,
+  "title": "Equations with parentheses",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.EE.B.4.a", "MP3"],
+  "objective": "Your child solves equations of the form p(x + q) = r, such as 2(w + 6) = 54, 4(y − 2.5) = 18 and −5(k + 3) = 20, in two ways: dividing both sides by p first, or using the distributive property first and then solving px + pq = r. They compare the two methods, choose the easier one for the numbers in front of them, and check every solution by substitution.",
+  "objectiveChild": "I can solve an equation like p(x + q) = r in two ways and explain which way is easier.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "String or yarn",
+    "Scissors",
+    "A ruler",
+    "Tape",
+    "Index cards and a marker",
+    "Sticky notes",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "parentheses", "meaning": "The curved brackets ( ) that group part of an expression so it is treated as one amount, as in 2(w + 6)."},
+    {"word": "distributive property", "meaning": "Multiplying a sum by a number is the same as multiplying each part and adding: 2(w + 6) = 2w + 12."},
+    {"word": "perimeter", "meaning": "The distance all the way around a shape. For a rectangle it is 2 times the sum of the length and the width."},
+    {"word": "equivalent equations", "meaning": "Equations that have the same solution, such as 2(w + 6) = 54 and w + 6 = 27."}
+  ],
+  "prerequisites": ["g7-m06-l02"],
+  "checks": [
+    {
+      "id": "g7-m06-l03-c1",
+      "prompt": "Say: 'Solve 4(x − 3) = 22 two ways: divide first, then distribute first. Do you get the same answer?'",
+      "lookFor": "x = 8.5 both ways. Divide first: x − 3 = 5.5, so x = 8.5. Distribute first: 4x − 12 = 22, 4x = 34, x = 8.5. Check: 4(8.5 − 3) = 4 × 5.5 = 22.",
+      "ifNotYet": "Do one method a day. On the first day, cover the parentheses with a sticky note and ask '4 times what is 22?' On the next, distribute first and solve the two-step equation. Then compare.",
+      "standards": ["7.EE.B.4.a", "MP3"],
+      "milestone": "All checks right on one day, each checked by substitution."
+    },
+    {
+      "id": "g7-m06-l03-c2",
+      "prompt": "Say: 'A rectangle has a perimeter of 54 centimeters and a length of 6 centimeters. Write and solve an equation for its width. Then find the width with arithmetic only, and compare.'",
+      "lookFor": "2(w + 6) = 54, so w + 6 = 27 and w = 21 cm. Arithmetic: half the perimeter is 54 ÷ 2 = 27 for one length and one width, and 27 − 6 = 21. Your child notices the same steps in the same order.",
+      "ifNotYet": "Draw the rectangle and label all four sides (6, w, 6, w). Ask 'How much do one length and one width add to?' before writing the equation. Do one perimeter problem a day for a week.",
+      "standards": ["7.EE.B.4.a"],
+      "milestone": "All checks right on one day, each checked by substitution."
+    },
+    {
+      "id": "g7-m06-l03-c3",
+      "prompt": "Say: 'Solve −6(y + 2.5) = 9.'",
+      "lookFor": "y = −4. Dividing both sides by −6 gives y + 2.5 = −1.5, so y = −4. Check: −6(−4 + 2.5) = −6 × (−1.5) = 9.",
+      "ifNotYet": "Ask 'What number times −6 is 9?' and find −1.5 first, writing it under the parentheses. Then solve y + 2.5 = −1.5 on a number line. Do one equation with a negative p a day for a week.",
+      "standards": ["7.EE.B.4.a"],
+      "milestone": "All checks right on one day, each checked by substitution."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m06-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Equations with parentheses",
+        "instructions_parent": "Your child solves each equation by the method they choose (divide first or distribute first), says why, and checks by substitution. For problems 1 and 5, they solve both ways in the work space.",
+        "items": [
+          {"type": "problem", "text": "2(x + 5) = 26", "answer": "box", "work": 0.9},
+          {"type": "problem", "text": "Six teammates each use a $3-off coupon on the same T-shirt and pay $42 in all. Solve 6(n − 3) = 42 to find the regular price of a shirt.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Tomás pays $17 for 5 water bottles, each with a $1.20 deposit added. Solve 5(y + 1.2) = 17 to find the price of one bottle before the deposit.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "(1/3)(k − 6) = 4", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "−3(m + 4) = 21", "answer": "box", "work": 0.9},
+          {"type": "problem", "text": "0.5(p + 7) = −1.5", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "(3/4)(w − 2) = 6", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "−2(t − 5.5) = −13", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "A rectangle has a perimeter of 37 cm and a width of 4.5 cm. Write and solve an equation for its length.", "answer": "box", "work": 0.9},
+          {"type": "problem", "text": "Mei and two friends each buy a sandwich and a $1.75 drink. They spend $27.75 in all. Write and solve an equation for the price of one sandwich.", "answer": "box", "work": 0.9}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A rectangle has a perimeter of 54 centimeters and a length of 6 centimeters. Its width w fits 2(w + 6) = 54. Divide both sides by 2, then subtract 6.", "show": [{"text": "2(w + 6) = 54"}, {"text": "w + 6 = 27"}, {"text": "w = 21"}]},
+      {
+        "type": "choose",
+        "say": "Solve 3(x + 4) = 27.",
+        "options": [{"text": "x = 5"}, {"text": "x = 9"}, {"text": "x = 23"}, {"text": "x = 13"}],
+        "answer": 0,
+        "hints": [
+          "Divide both sides by 3. What is x + 4 equal to?",
+          "x + 4 = 9. What do you subtract from both sides?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solve 4(y − 2.5) = 18.",
+        "options": [{"text": "y = 2"}, {"text": "y = 7"}, {"text": "y = 4.5"}, {"text": "y = 5.125"}],
+        "answer": 1,
+        "hints": [
+          "Divide both sides by 4 first. What is 18 divided by 4?",
+          "y − 2.5 = 4.5. What number minus 2.5 is 4.5?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which of these is a correct first step for solving 6(x + 2) = 30?",
+        "bins": [{"text": "Correct first step"}, {"text": "Not a correct step"}],
+        "items": [
+          {"text": "x + 2 = 5", "bin": 0},
+          {"text": "6x + 12 = 30", "bin": 0},
+          {"text": "6x + 2 = 30", "bin": 1},
+          {"text": "x + 2 = 24", "bin": 1},
+          {"text": "6(x) = 28", "bin": 1}
+        ],
+        "hints": [
+          "Dividing both sides by 6 or using the distributive property are both allowed. Which steps do one of those correctly?",
+          "When you distribute, the 6 multiplies both x and 2. When you divide by 6, the 30 must be divided too."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solve −5(k + 3) = 20.",
+        "options": [{"text": "k = 1"}, {"text": "k = −1"}, {"text": "k = −7"}, {"text": "k = 7"}],
+        "answer": 2,
+        "hints": [
+          "Divide both sides by −5. Is 20 divided by −5 positive or negative?",
+          "k + 3 = −4. What number plus 3 is −4? Use a number line if it helps."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps in order to solve −5(k + 3) = 20 by distributing first.",
+        "items": [
+          {"text": "−5(k + 3) = 20"},
+          {"text": "Distribute: −5k − 15 = 20"},
+          {"text": "Add 15 to both sides: −5k = 35"},
+          {"text": "Divide both sides by −5: k = −7"},
+          {"text": "Check: −5(−7 + 3) = −5 × (−4) = 20"}
+        ],
+        "hints": [
+          "The distributive property gets rid of the parentheses. Does that come first or last?",
+          "After distributing, it is a two-step equation: undo the subtracting, then the multiplying, then check."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Four friends each pay for a ticket plus a $2.50 fee. They pay $58 in all. If t is the price of one ticket, which equation and answer fit?",
+        "options": [
+          {"text": "4t + 2.5 = 58, so t = 13.875"},
+          {"text": "t + 2.5 = 58, so t = 55.5"},
+          {"text": "4(t + 2.5) = 58, so t = 12"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Does each friend pay the fee, or is the fee paid only once?",
+          "Each friend pays t + 2.5, and there are 4 friends. Check each answer: does it make $58?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You solved equations with parentheses two ways and checked your answers.",
+        "offscreen": "Measure the perimeter of a rectangular table or rug and one of its sides. Write an equation like 2(w + L) = P to find the other side, then measure it to check."
+      }
+    ]
+  }
+}

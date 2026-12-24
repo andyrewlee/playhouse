@@ -1,0 +1,155 @@
+{
+  "id": "g6-m09-l05",
+  "order": 5,
+  "title": "Writing equations for real problems",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.EE.B.6", "6.EE.B.7", "MP4"],
+  "objective": "Your child solves real-world problems with a four-part plan: define a variable, write an equation of the form x + p = q or px = q, solve it, and check the answer in the story. They decide whether a story is about a part and a total (add) or equal groups and a fraction of a total (multiply), and they work with whole numbers, decimals, fractions and mixed numbers.",
+  "objectiveChild": "I can write an equation for a real problem, solve it, and check that my answer makes sense in the story.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A sheet of paper for a pretend receipt",
+    "Sticky notes",
+    "A marker",
+    "An index card",
+    "A paper strip",
+    "Scrap paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "define a variable", "meaning": "Say exactly what the letter stands for, with units, such as 'Let t be the price of a ticket in dollars.'"},
+    {"word": "equation", "meaning": "A math sentence that says two amounts are equal, such as t + 6.75 = 23.50."},
+    {"word": "reasonable", "meaning": "Makes sense in the story. A ticket that costs $1,000 for a museum is not a reasonable answer."},
+    {"word": "model", "meaning": "A drawing or equation that shows how the amounts in a story fit together."}
+  ],
+  "prerequisites": ["g6-m09-l04", "g6-m09-l02"],
+  "checks": [
+    {
+      "id": "g6-m09-l05-c1",
+      "prompt": "Say: 'A museum ticket and a guidebook cost $23.50 together. The guidebook costs $6.75. Define a variable, write an equation and solve it.'",
+      "lookFor": "Let t be the price of the ticket in dollars. t + 6.75 = 23.50, so t = 16.75. The ticket costs $16.75. Check: 16.75 + 6.75 = 23.50.",
+      "ifNotYet": "Draw a bar for the $23.50 total split into the ticket and the guidebook, and ask 'Which part do we know?' Do one part-and-total story a day for a week, then ask again.",
+      "standards": ["6.EE.B.6", "6.EE.B.7"],
+      "milestone": "All checks right on one day, each with a defined variable, an equation and a check."
+    },
+    {
+      "id": "g6-m09-l05-c2",
+      "prompt": "Say: 'Jun has read 2/3 of a book. That is 120 pages. Write and solve an equation for the number of pages in the book.'",
+      "lookFor": "Let b be the number of pages in the book. (2/3)b = 120, so b = 180. Each third is 60 pages, and 3 thirds are 180. Check: 2/3 of 180 is 120.",
+      "ifNotYet": "Draw a bar in thirds, shade 2 of them and write 120 across the shading. Ask 'How many pages in one third?' Do one fraction-of-a-total story a day for a week, then ask again.",
+      "standards": ["6.EE.B.6", "6.EE.B.7"],
+      "milestone": "All checks right on one day, each with a defined variable, an equation and a check."
+    },
+    {
+      "id": "g6-m09-l05-c3",
+      "prompt": "Say: 'Pens come in packs of 12. A teacher needs 84 pens. Is this an adding story or a multiplying story? Write and solve an equation.'",
+      "lookFor": "A multiplying story: equal packs. Let n be the number of packs. 12n = 84, so n = 7 packs. Check: 12 × 7 = 84.",
+      "ifNotYet": "Ask 'Are we putting two different amounts together, or counting equal groups?' Sort a few story cards into adding and multiplying each day for a week, then ask again.",
+      "standards": ["6.EE.B.6", "6.EE.B.7"],
+      "milestone": "All checks right on one day, each with a defined variable, an equation and a check."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m09-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Writing equations for real problems",
+        "instructions_parent": "For each story, your child writes what the variable stands for, writes an equation and solves it on the lines, then checks the answer in the story. Read a story aloud if the reading slows them down.",
+        "items": [
+          {"type": "problem", "text": "Kwame and his sister have 47 shells together. Kwame has 19. How many does his sister have?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "6 equal bags hold 4.5 kilograms of flour in all. How much is in each bag?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A bus ride costs $2.75. Ngozi spent $22 on rides. How many rides?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A trail is 5.5 kilometers long. Esperanza has walked 1.6 kilometers. How far is left?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "3/5 of a class walks to school. That is 18 students. How many students are in the class?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A recipe uses 3/4 cup of sugar per batch. You have 4 1/2 cups. How many batches can you make?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A board was 8 1/4 feet long. After a piece was cut off, 5 1/2 feet are left. How long was the piece?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The temperature rose 7.5 degrees to reach 64 degrees. What was it before?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "4 friends split a bill equally, and each pays $13.25. Write an equation using a fraction, and find the bill.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write and solve your own story for 2.5x = 10.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "To solve a story problem, say what the letter stands for, write an equation, solve it, and check the answer in the story.", "show": [{"text": "1. Let t be..."}, {"text": "2. Write an equation"}, {"text": "3. Solve"}, {"text": "4. Check in the story"}]},
+      {
+        "type": "order",
+        "say": "Put the steps for solving a story problem in order.",
+        "items": [
+          {"text": "Say what the letter stands for"},
+          {"text": "Write an equation"},
+          {"text": "Solve the equation"},
+          {"text": "Check the answer in the story"}
+        ],
+        "hints": [
+          "Can you write an equation before you know what the letter means?",
+          "You can only check an answer once you have one. Which step comes last?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tom and his sister have 47 shells together. Tom has 19. Which equation finds s, the number of shells the sister has?",
+        "options": [{"text": "19s = 47"}, {"text": "s + 19 = 47"}, {"text": "s = 47 + 19"}],
+        "answer": 1,
+        "hints": [
+          "Is this a story about a part and a total, or about equal groups?",
+          "The sister's shells plus Tom's shells make the total. Which equation says that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "6 equal bags hold 4.5 kilograms of flour in all. How much flour is in each bag?",
+        "options": [{"text": "1.5 kilograms"}, {"text": "27 kilograms"}, {"text": "0.75 kilogram"}],
+        "answer": 2,
+        "hints": [
+          "Write 6b = 4.5. Should each bag hold more or less than 4.5 kilograms?",
+          "Divide both sides by 6. Think of 4.5 as 45 tenths shared by 6."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "3/5 of a class walks to school. That is 18 students. How many students are in the class?",
+        "options": [{"text": "30 students"}, {"text": "10.8 students"}, {"text": "21 students"}],
+        "answer": 0,
+        "hints": [
+          "Can a class have part of a student? Which choice can't be right?",
+          "Draw a bar in fifths. 3 fifths are 18 students. How many students is one fifth?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which kind of equation fits each story?",
+        "bins": [{"text": "x + p = q"}, {"text": "px = q"}],
+        "items": [
+          {"text": "Some money plus $12 makes $40", "bin": 0},
+          {"text": "4 equal pieces make 10 meters", "bin": 1},
+          {"text": "Rides at $2.75 each cost $22 in all", "bin": 1},
+          {"text": "A plant grew 3.8 cm to reach 21.5 cm", "bin": 0}
+        ],
+        "hints": [
+          "Is the story putting two amounts together, or counting equal groups?",
+          "Words like each and equal pieces mean groups of the same size. Which kind of equation multiplies?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "4 friends split a bill equally, and each pays $13.25. Which equation finds the bill, b?",
+        "options": [{"text": "b + 4 = 13.25"}, {"text": "(1/4)b = 13.25"}, {"text": "13.25b = 4"}],
+        "answer": 1,
+        "hints": [
+          "Each friend pays one part of the bill. What fraction of the bill is that?",
+          "One fourth of the bill is $13.25. Which equation says that?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You wrote equations for real stories, solved them, and checked each answer in the story.",
+        "offscreen": "Make up a story about something you bought or made this week that fits x + p = q, and another that fits px = q. Ask a grown-up to solve them."
+      }
+    ]
+  }
+}

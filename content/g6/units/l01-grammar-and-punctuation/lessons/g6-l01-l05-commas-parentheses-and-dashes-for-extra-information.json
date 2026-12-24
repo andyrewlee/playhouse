@@ -1,0 +1,130 @@
+{
+  "id": "g6-l01-l05",
+  "order": 5,
+  "title": "Commas, parentheses and dashes for extra information",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.6.2.a"],
+  "objective": "Your child uses commas, parentheses or dashes to set off nonrestrictive and parenthetical elements: extra information that could be removed without changing which person or thing is meant, such as an appositive (Ms. Lin, our coach, blew the whistle), a which or who clause, or an interrupter such as however. They tell extra information from information the sentence needs (Students who finish early may read), which takes no commas, and they choose among commas, parentheses and dashes for the effect they want.",
+  "objectiveChild": "I can set off extra information with commas, parentheses or dashes, and leave out the marks when the information is needed.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A birthday card or folded index card",
+    "Four mugs, one with a chip or sticker",
+    "A dish towel",
+    "Paper strips",
+    "Sticky notes",
+    "Lined paper",
+    "A pencil",
+    "Two or three family photos",
+    "Index cards",
+    "Scissors",
+    "Tape"
+  ],
+  "vocabulary": [
+    {"word": "nonrestrictive element", "meaning": "Extra information in a sentence that could be removed without changing which person or thing is meant. It is set off with commas, parentheses or dashes."},
+    {"word": "restrictive element", "meaning": "Information the sentence needs to tell which person or thing is meant. It takes no commas: The students who signed up early got seats."},
+    {"word": "parenthetical element", "meaning": "A word or phrase that interrupts a sentence to add a comment or aside, such as however, for example or I think."},
+    {"word": "appositive", "meaning": "A noun phrase that renames the noun right before it: Dr. Ruiz, our dentist, ..."},
+    {"word": "parentheses", "meaning": "The curved marks ( ) that set off a quiet side note."},
+    {"word": "dash", "meaning": "A long line that sets off extra information with emphasis or marks a sudden break. In this lesson it is typed as two hyphens (--); by hand, draw one long line."}
+  ],
+  "prerequisites": ["g6-l01-l04"],
+  "checks": [
+    {
+      "id": "g6-l01-l05-c1",
+      "prompt": "Write without commas: 'Mount Everest which is the tallest mountain above sea level sits on the border of Nepal and China.' and 'The students who signed up early got front-row seats.' Ask: 'Which sentence needs commas? Add them and explain why the other one doesn't.'",
+      "lookFor": "Mount Everest, which is the tallest mountain above sea level, sits on the border of Nepal and China. The which clause is extra: there is only one Mount Everest. The second sentence takes no commas, because who signed up early tells which students got the seats.",
+      "ifNotYet": "Play Sentence surgery for a few days with two sentences a day, one with extra information and one with needed information, doing the take-it-out test on each.",
+      "standards": ["L.6.2.a"],
+      "milestone": "Secure: the right sentence punctuated, with the take-it-out test as the reason."
+    },
+    {
+      "id": "g6-l01-l05-c2",
+      "prompt": "Say: 'Write this sentence three ways, once with commas, once with parentheses and once with dashes: Our new puppy a ten-week-old beagle chewed my shoe. Tell me how each one feels different.'",
+      "lookFor": "Our new puppy, a ten-week-old beagle, chewed my shoe. Our new puppy (a ten-week-old beagle) chewed my shoe. Our new puppy--a ten-week-old beagle--chewed my shoe. Commas are neutral, parentheses make it a quiet side note, and dashes make it stand out.",
+      "ifNotYet": "Play Whisper, talk, shout for a few days with one sentence a day, reading each version in the matching voice.",
+      "standards": ["L.6.2.a"],
+      "milestone": "Secure: all three punctuated in pairs, with a difference in effect named."
+    },
+    {
+      "id": "g6-l01-l05-c3",
+      "prompt": "Say these twice and your child writes them: 'The museum however was closed on Monday.' Then: 'Dr. Okafor our family doctor moved to a new office.'",
+      "lookFor": "The museum, however, was closed on Monday. Dr. Okafor, our family doctor, moved to a new office. A mark on both sides of each interrupter (dashes or parentheses around our family doctor are also correct).",
+      "ifNotYet": "For a few days, your child writes one sentence a day with an interrupter in the middle and checks that the marks come in a pair.",
+      "standards": ["L.6.2.a"],
+      "milestone": "Secure: both punctuated with a mark on each side."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-l01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Commas, parentheses and dashes for extra information",
+        "instructions_parent": "Your child copies and punctuates each sentence, or writes \"no commas\" and explains why.",
+        "items": [
+          {"type": "problem", "text": "Our principal Mr. Achebe announced the winners of the poster contest.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The girl who won the spelling bee is in my class.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The Pacific Ocean which covers about a third of Earth's surface is the largest ocean.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "My favorite snack I'll admit is cold pizza.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The bike that has a flat tire belongs to Kenji.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Rewrite with parentheses: Our science fair project a model volcano won second place.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Rewrite with dashes for emphasis: The answer a single missing comma had been in front of us the whole time.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Fix the mistake: The bus, which was late again had to take a detour.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write one sentence about a place you have visited with a which clause set off by commas.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write two sentences about your friends: one where a who clause needs commas, and one where it doesn't.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Extra information gets a mark on each side. Commas are neutral, parentheses whisper, and dashes shout.", "show": {"text": "Ms. Lin, our coach, blew the whistle. Ms. Lin (our coach) blew the whistle. Ms. Lin--our coach--blew the whistle."}},
+      {
+        "type": "choose",
+        "say": "Which sentence sets off the extra information correctly?",
+        "options": [{"text": "Ms. Lin, our coach blew the whistle."}, {"text": "Ms. Lin our coach, blew the whistle."}, {"text": "Ms. Lin, our coach, blew the whistle."}],
+        "answer": 2,
+        "hints": ["Which words could you take out and still know who blew the whistle?", "Extra information in the middle of a sentence needs a comma on both sides."]
+      },
+      {
+        "type": "choose",
+        "say": "In which sentence does the clause tell which ones, so it takes no commas?",
+        "options": [{"text": "Students who finish early may read quietly."}, {"text": "My mom, who is a nurse, works at night."}, {"text": "Lake Superior, which is very cold, borders Canada."}],
+        "answer": 0,
+        "hints": ["Take out each who or which clause. In which sentence do you no longer know who is meant?", "If the clause is needed to point out which people, it takes no commas."]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the sentences. Is the clause extra and needs commas, or needed and takes none?",
+        "bins": [{"text": "Extra: needs commas"}, {"text": "Needed: no commas"}],
+        "items": [{"text": "Jupiter which is the largest planet has dozens of moons.", "bin": 0}, {"text": "The book that I borrowed is overdue.", "bin": 1}, {"text": "My best friend who lives next door has a trampoline.", "bin": 0}, {"text": "Anyone who wants pizza should raise a hand.", "bin": 1}],
+        "hints": ["Take out the clause. Do you still know exactly which person or thing is meant?", "There is only one Jupiter and only one best friend, so those clauses are extra."]
+      },
+      {
+        "type": "choose",
+        "say": "A writer wants a side note to feel quiet, like a whisper. Which marks fit best?",
+        "options": [{"text": "dashes"}, {"text": "parentheses"}, {"text": "a period"}],
+        "answer": 1,
+        "hints": ["Which marks make extra words stand out, and which tuck them away?", "Dashes shout. The quiet marks are curved."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence uses dashes correctly?",
+        "options": [{"text": "The winner--my little sister--held up the trophy."}, {"text": "The winner--my little sister held up the trophy."}, {"text": "The--winner my little sister--held up the trophy."}],
+        "answer": 0,
+        "hints": ["Find the extra words. What do they rename?", "Dashes around extra words in the middle of a sentence come in a pair, one on each side."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence sets off the interrupting word correctly?",
+        "options": [{"text": "The test however, was easier than we expected."}, {"text": "The test, however, was easier than we expected."}, {"text": "The, test however was easier than we expected."}],
+        "answer": 1,
+        "hints": ["Which word interrupts the sentence? Read the sentence without it.", "An interrupter in the middle needs a comma on each side."]
+      },
+      {"type": "done", "say": "You set off extra information and left needed information alone.", "offscreen": "Find one sentence in a newspaper or magazine with commas, parentheses or dashes around extra information, and read it aloud without the extra part."}
+    ]
+  }
+}

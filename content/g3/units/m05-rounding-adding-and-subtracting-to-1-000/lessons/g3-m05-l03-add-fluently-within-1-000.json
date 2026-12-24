@@ -1,0 +1,188 @@
+{
+  "id": "g3-m05-l03",
+  "order": 3,
+  "title": "Add fluently within 1,000",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.NBT.A.2"],
+  "objective": "Your child adds three-digit numbers with sums up to 1,000 accurately and with growing speed. They use two place-value methods, adding by place (300 + 200, 80 + 40, 6 + 7) and the column method with a small 1 for each new ten or hundred, and they explain every trade. Sums with two trades, a 0 in the middle and a total of exactly 1,000 are included.",
+  "objectiveChild": "I can add three-digit numbers quickly and correctly, and explain each new ten or hundred.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "10 one-dollar bills or paper slips",
+    "20 dimes or paper slips",
+    "20 pennies or paper slips",
+    "A sheet of paper for the counting mat",
+    "Grid paper or lined paper turned sideways",
+    "Digit cards 0 to 9",
+    "A few snacks",
+    "A pencil and paper"
+  ],
+  "vocabulary": [
+    {
+      "word": "regroup",
+      "meaning": "To trade 10 of one place for 1 of the next place, like 10 tens for 1 hundred."
+    },
+    {"word": "sum", "meaning": "The answer when you add."},
+    {"word": "fluently", "meaning": "Quickly, correctly and in a way you can explain."}
+  ],
+  "prerequisites": ["g3-m05-l02", "g2-m05-l03"],
+  "checks": [
+    {
+      "id": "g3-m05-l03-c1",
+      "prompt": "Write 476 + 358 in columns. Say: 'Add these the written way. What does each small 1 stand for?'",
+      "lookFor": "834. The small 1 over the tens is a new ten made from 14 ones; the small 1 over the hundreds is a new hundred made from 13 tens.",
+      "ifNotYet": "Do the sum with place-value pieces beside the written sum, writing each small 1 only when you trade pieces. Do one sum a day like this for a week.",
+      "standards": ["3.NBT.A.2"],
+      "milestone": "All checks right on one day, each in under two minutes."
+    },
+    {
+      "id": "g3-m05-l03-c2",
+      "prompt": "Say: 'Find 245 + 397 by adding by place: hundreds, then tens, then ones. Then check with the column way.'",
+      "lookFor": "500 + 130 + 12 = 642, and the same 642 the column way.",
+      "ifNotYet": "Write the three part-sums on three lines before adding them: 200 + 300, 40 + 90, 5 + 7. Practice with one sum a day for a week.",
+      "standards": ["3.NBT.A.2"],
+      "milestone": "All checks right on one day, each in under two minutes."
+    },
+    {
+      "id": "g3-m05-l03-c3",
+      "prompt": "Say: 'What is 625 + 375? Tell me what happens in each place.'",
+      "lookFor": "1,000. The ones make 10, which is a new ten; the tens make 10 with it, which is a new hundred; the hundreds make 10 with it, which is a thousand.",
+      "ifNotYet": "Build both numbers with pieces and make each trade, then build 1,000 as 10 hundred squares. Try 450 + 550 and 199 + 801 the same way.",
+      "standards": ["3.NBT.A.2"],
+      "milestone": "All checks right on one day, each in under two minutes."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m05-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Add fluently within 1,000",
+        "instructions_parent": "Your child adds in columns under each line, or uses the other written way from the lesson on scrap paper. Read problems 7 to 10 aloud if that helps.",
+        "items": [
+          {"type": "vertical", "numbers": ["324", "152"], "op": "+"},
+          {"type": "vertical", "numbers": ["437", "248"], "op": "+"},
+          {"type": "vertical", "numbers": ["562", "271"], "op": "+"},
+          {"type": "vertical", "numbers": ["389", "246"], "op": "+"},
+          {"type": "vertical", "numbers": ["495", "307"], "op": "+"},
+          {"type": "vertical", "numbers": ["658", "79"], "op": "+"},
+          {"type": "problem", "text": "Rosa fits 277 puzzle pieces on Saturday and 723 on Sunday. How many pieces is that?", "answer": "box", "work": 0.9},
+          {"type": "problem", "text": "A bakery sells 146 bagels on Friday, 238 on Saturday and 315 on Sunday. How many bagels in all?", "answer": "box", "work": 1.1},
+          {"type": "problem", "text": "Kwame's school library has 467 picture books and 385 chapter books. How many books does it have?", "answer": "box", "work": 0.9},
+          {"type": "problem", "text": "The third grade collected 548 cans in October and 376 in November. Bashir says that's 824 cans. Is Bashir right? Fix it and say what was forgotten.", "answer": "lines", "lines": 2, "work": 0.8}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Add hundreds to hundreds, tens to tens and ones to ones. Trade when a place gets 10 or more.",
+        "show": [{"text": "386 + 247"}, {"text": "500 + 120 + 13"}]
+      },
+      {
+        "type": "equation",
+        "say": "What is 386 plus 247?",
+        "a": 386,
+        "b": 247,
+        "op": "+",
+        "options": [523, 633, 5133],
+        "answer": 633,
+        "hints": [
+          "Add the ones: 6 and 7. Do you need to trade?",
+          "Add the tens with the new ten: 1 and 8 and 4. Trade again, then add the hundreds."
+        ],
+        "praise": "Two trades, and you kept track of both."
+      },
+      {
+        "type": "choose",
+        "say": "Which is the same as 458 + 367?",
+        "options": [
+          {"text": "700 + 110 + 15"},
+          {"text": "700 + 11 + 15"},
+          {"text": "800 + 110 + 15"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Add the hundreds first: 4 hundreds and 3 hundreds.",
+          "Now the tens: 5 tens and 6 tens is 11 tens. How much is 11 tens worth?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 275 plus 349?",
+        "a": 275,
+        "b": 349,
+        "op": "+",
+        "options": [524, 614, 624],
+        "answer": 624,
+        "hints": [
+          "Ones: 5 and 9 make 14. Write the 4 and trade 10 ones for a ten.",
+          "Tens: 7 and 4 and the new 1 make 12 tens. Trade 10 tens for a hundred. Did you add it to the hundreds?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 606 plus 297?",
+        "a": 606,
+        "b": 297,
+        "op": "+",
+        "options": [803, 893, 903],
+        "answer": 903,
+        "hints": [
+          "Ones: 6 and 7 make 13. What do you write, and what do you trade?",
+          "Tens: 0 and 9 and the new 1 make 10 tens. What do you trade now?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 468 plus 532?",
+        "a": 468,
+        "b": 532,
+        "op": "+",
+        "options": [900, 990, 1000],
+        "answer": 1000,
+        "hints": [
+          "8 and 2 make 10 ones. Trade them for a ten. How many tens now?",
+          "6 tens and 3 tens and the new ten make 10 tens. Trade them for a hundred. How many hundreds now?"
+        ],
+        "praise": "Ten hundreds make one thousand."
+      },
+      {
+        "type": "choose",
+        "say": "Sam added 568 + 274 and got 732. What did Sam forget?",
+        "options": [
+          {"text": "To add the new ten and the new hundred"},
+          {"text": "To add the ones"},
+          {"text": "Nothing, Sam is right"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Add the ones: 8 and 4. What do you write, and what do you trade?",
+          "Now add the tens with the new ten. Do you get the same tens digit as Sam?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 709 plus 186?",
+        "a": 709,
+        "b": 186,
+        "op": "+",
+        "options": [885, 895, 995],
+        "answer": 895,
+        "hints": [
+          "Ones: 9 and 6 make 15. Trade 10 ones for a ten.",
+          "Tens: 0 and 8 and the new 1. Then add the hundreds: 7 and 1."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You added big numbers and explained every trade.",
+        "offscreen": "Add the prices of two things in cents, or two page numbers, and tell your grown-up each trade you make."
+      }
+    ]
+  }
+}

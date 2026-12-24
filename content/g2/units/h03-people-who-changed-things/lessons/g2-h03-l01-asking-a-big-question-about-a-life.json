@@ -1,0 +1,76 @@
+{
+  "id": "g2-h03-l01",
+  "order": 1,
+  "title": "Asking a big question about a life",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.His.3.K-2"],
+  "objective": "Your child sorts questions with quick answers from questions that need a story, and writes big questions about Wangari Maathai and the women who planted trees with her. They see how one person's idea grows when others join.",
+  "objectiveChild": "I can ask a big question about someone who changed things.",
+  "durationMin": 25,
+  "sessions": 3,
+  "materials": [
+    "32 beans, coins or buttons",
+    "A twig or seed",
+    "Slips of paper and a pencil",
+    "A globe or world map",
+    "A die"
+  ],
+  "vocabulary": [
+    { "word": "big question", "meaning": "A question that needs reasons or a story to answer it." },
+    { "word": "movement", "meaning": "Many people working together to change something." },
+    { "word": "seedling", "meaning": "A baby plant or tree." },
+    { "word": "interview", "meaning": "To ask someone questions and listen to the answers." }
+  ],
+  "prerequisites": ["g2-h02-l03"],
+  "checks": [
+    {
+      "id": "g2-h03-l01-c1",
+      "prompt": "Say: 'Think of anyone, now or long ago, who changed something. Ask three questions about them. Which one is the biggest?'",
+      "lookFor": "Three questions, with at least one why or how question about the change or the people who helped, and your child can say why it is the biggest.",
+      "ifNotYet": "Play window or door with two questions at each meal. Then change one window into a door by starting it with why or how.",
+      "standards": ["D2.His.3.K-2"],
+      "milestone": "Asks big questions about people who changed things."
+    },
+    {
+      "id": "g2-h03-l01-c2",
+      "prompt": "Say: 'Wangari Maathai had an idea, and thousands of women planted trees. Ask one question for her and a different one for them.'",
+      "lookFor": "Two different questions that fit, such as 'What gave you the idea?' and 'Why did you join in?'",
+      "ifNotYet": "Lay out the 32 beans. Point to the first one and ask 'What would you ask this one?', then point to the last.",
+      "standards": ["D2.His.3.K-2"],
+      "milestone": "Asks questions about groups as well as leaders."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-h03-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Asking a big question about a life",
+        "instructions_parent": "Put the slips and passage away first. In 5 and 6 many answers are right. Try each question on yourself: how much could you say?",
+        "items": [
+          { "type": "problem", "text": "What is the difference between a small question and a big question?", "answer": "lines", "lines": 2 },
+          { "type": "choice", "text": "Which is the big question?", "choices": ["When did she plant the first trees?", "Why did so many people help her?"] },
+          { "type": "problem", "text": "What problem did women in the countryside tell Wangari about?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What did Wangari and the women do about it?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Change this into a big question: \"Did people try to stop her?\"", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Three neighbors turned an empty lot into a garden. Write two big questions you would ask them.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Lee says, \"Wangari planted 51 million trees all by herself.\" What would you tell Lee?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw one person with an idea in the middle of the box. Show how the idea spreads to others.", "answer": "space", "space": 2.0 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "One small tree can start something big. So can one good question.", "show": [{ "picture": "sprout" }, { "picture": "tree" }] },
+      { "type": "sort", "say": "Quick answer, or does it need a story?", "bins": [{ "text": "Quick answer" }, { "text": "Needs a story" }], "items": [{ "text": "Where was she born?", "bin": 0 }, { "text": "Why did she keep going?", "bin": 1 }, { "text": "What year was it?", "bin": 0 }, { "text": "How did others join in?", "bin": 1 }], "hints": ["Could you answer it with one word or a number?", "Why and how questions usually need a story."] },
+      { "type": "choose", "say": "Pick the biggest question about a man who started a town garden.", "options": [{ "text": "What is his name?" }, { "text": "How old is he?" }, { "text": "What made him start?" }], "answer": 2, "hints": ["Which one would take him a while to answer?", "Two of these have quick answers."] },
+      { "type": "choose", "say": "Wangari Maathai saw that trees were gone and streams were dry. What did she do?", "options": [{ "text": "She got people to plant trees" }, { "text": "She moved to the moon" }, { "text": "She sold firewood" }], "answer": 0, "hints": ["What was missing from the land?", "She started with seven small ones."] },
+      { "type": "choose", "say": "1 person brings 1 friend. Now there are 2. If each brings one more, how many people are there?", "options": [{ "text": "3" }, { "text": "4" }, { "text": "10" }], "answer": 1, "hints": ["How many friends will 2 people bring?", "2 people and 2 new friends."] },
+      { "type": "choose", "say": "Who planted the millions of trees in Kenya?", "options": [{ "text": "Wangari, alone" }, { "text": "a machine" }, { "text": "thousands of people who joined her" }], "answer": 2, "hints": ["Could one person plant that many?", "She had the idea. Who helped?"] },
+      { "type": "choose", "say": "How can you make this question bigger: Did she like trees?", "options": [{ "text": "Why did trees matter to her?" }, { "text": "Did she like bushes?" }, { "text": "Was it Monday?" }], "answer": 0, "hints": ["What word could start a bigger question?", "Look for the one that asks for a reason."] },
+      { "type": "done", "say": "You ask questions that open doors!", "offscreen": "Ask someone at home: What is something you helped to change? Then ask how." }
+    ]
+  }
+}

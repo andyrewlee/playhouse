@@ -1,0 +1,132 @@
+{
+  "id": "g1-m02-l01",
+  "order": 1,
+  "title": "Three-number stories",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["1.OA.A.2", "MP4"],
+  "objective": "Your child solves story problems that put three groups together, with totals of 20 or less (4 red apples, 3 green apples and 5 yellow apples: how many in all?). They act the story out with counters, draw it, and write an equation with a ? for the total, such as 4 + 3 + 5 = ?.",
+  "objectiveChild": "I can solve a story problem with three numbers by acting it out, drawing it and writing an equation.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "An empty egg carton for 12 eggs",
+    "20 small toys or counters",
+    "Three small bowls",
+    "Paper and a pencil",
+    "Index cards",
+    "A die"
+  ],
+  "vocabulary": [
+    {"word": "story problem", "meaning": "A short story with a math question at the end."},
+    {"word": "in all", "meaning": "All the groups counted together."},
+    {"word": "equation", "meaning": "A number sentence with an equal sign, like 4 + 3 + 5 = 12."}
+  ],
+  "prerequisites": ["g1-m01-l05", "g1-m01-l03"],
+  "checks": [
+    {
+      "id": "g1-m02-l01-c1",
+      "prompt": "Say: 'Nia has 2 red balls, 6 blue balls and 4 green balls. How many balls does Nia have in all? Show me how you know.'",
+      "lookFor": "12, shown with counters, a drawing or the equation 2 + 6 + 4 = 12, with all three groups counted.",
+      "ifNotYet": "Act out one three-group story a day with toys in three bowls for a week, then pour the bowls together and count to check.",
+      "standards": ["1.OA.A.2"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g1-m02-l01-c2",
+      "prompt": "Say: '5 kids are on a bus. 3 more kids get on. Then 5 more kids get on. How many kids are on the bus now? Write an equation.'",
+      "lookFor": "13, with an equation such as 5 + 3 + 5 = 13 or 5 + 3 + 5 = ? solved as 13.",
+      "ifNotYet": "Draw the bus story in three parts, one part for each group that gets on, then write a number under each part and add.",
+      "standards": ["1.OA.A.2"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-m02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Three-number stories",
+        "instructions_parent": "Read each story aloud. Your child writes an equation with a ? on the line, then solves it and writes the answer in the box. Have counters on hand, or let them draw in the work space.",
+        "items": [
+          {"type": "problem", "text": "At the vet's waiting room there are 2 cats, 3 dogs and 1 rabbit. How many pets are waiting?\nEquation: ______________", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Kwame has 4 red cars, 4 blue cars and 2 green cars. How many cars in all?\nEquation: ______________", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "6 kids are on the slide. 3 kids are on the swings. 2 kids are in the sandbox. How many kids in all?\nEquation: ______________", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "5 bees sit on a flower. 5 more bees come. Then 3 more bees come. How many bees now?\nEquation: ______________", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "A fruit cup has 7 strawberries, 3 grapes and 6 melon cubes. How many pieces of fruit in all?\nEquation: ______________", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Mei reads 4 pages before lunch, 8 pages after lunch and 2 pages at bedtime. How many pages does Mei read?\nEquation: ______________", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "A library cart has 9 chapter books, 1 cookbook and 8 picture books. How many books in all?\nEquation: ______________", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "At a birthday party there are 6 red, 6 blue and 7 yellow balloons. How many balloons? Then make up your own balloon story with three colors.\nEquation: ______________", "answer": "box", "work": 0.5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Some stories have three groups. Add all three groups to find how many in all.",
+        "show": {"text": "4 + 3 + 5 = ?"}
+      },
+      {
+        "type": "choose",
+        "say": "Ana picks 4 red apples, 3 green apples and 5 yellow apples. How many apples does Ana pick in all?",
+        "options": [{"numeral": 11}, {"numeral": 12}, {"numeral": 13}],
+        "answer": 1,
+        "hints": [
+          "How many groups of apples are there? Say the three numbers.",
+          "Add 4 and 3 first. Then count on 5 more."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "3 birds sit on a fence. 5 more birds land. Then 2 more birds land. How many birds are on the fence now?",
+        "options": [{"numeral": 9}, {"numeral": 10}, {"numeral": 8}],
+        "answer": 1,
+        "hints": [
+          "Start with 3 birds. How many land the first time?",
+          "3 and 5 make 8. How many more land after that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Max has 6 blue blocks, 2 red blocks and 7 green blocks. Which equation fits the story?",
+        "options": [{"text": "6 + 2 + 7 = ?"}, {"text": "6 + 2 = ?"}, {"text": "7 - 2 = ?"}],
+        "answer": 0,
+        "hints": [
+          "How many groups of blocks does Max have?",
+          "The story puts all the groups together. Which equation has all three numbers?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Kim has 5 stickers. Sam has 5 stickers. Lee has 4 stickers. How many stickers do they have in all?",
+        "options": [{"numeral": 13}, {"numeral": 15}, {"numeral": 14}],
+        "answer": 2,
+        "hints": [
+          "Two of the numbers are the same. Which ones? Doubles are quick.",
+          "5 and 5 make 10. Then add the stickers Lee has."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "On a walk, Jay sees 8 ducks, 2 frogs and 6 fish. How many animals does Jay see in all?",
+        "options": [{"numeral": 16}, {"numeral": 15}, {"numeral": 14}],
+        "answer": 0,
+        "hints": ["Look for two numbers that make 10.", "8 and 2 make 10. What is 10 and 6 more?"]
+      },
+      {
+        "type": "choose",
+        "say": "A cup has 7 crayons. A box has 3 crayons. A bag has 9 crayons. How many crayons are there in all?",
+        "options": [{"numeral": 18}, {"numeral": 19}, {"numeral": 20}],
+        "answer": 1,
+        "hints": ["Which two numbers make 10?", "7 and 3 make 10. Now add the crayons in the bag."]
+      },
+      {
+        "type": "done",
+        "say": "You solved stories with three groups.",
+        "offscreen": "Find three kinds of toys in your room. Count each kind, then tell your grown-up a story about how many in all."
+      }
+    ]
+  }
+}

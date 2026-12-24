@@ -1,0 +1,45 @@
+# Unit check: Adding, subtracting, multiplying and dividing decimals
+
+## How to run the check
+
+Do the check after lesson 6, on a day when your child is rested. It takes about 25 minutes, one-on-one, and can be split over two days.
+
+- Call it a game: "Let's see how well you can work with decimals now."
+- Have grid paper, a pencil, two hundredths grids, the place-value disks and some coins on the table. Write each problem on paper for your child, across the page, so that lining up the places is part of the job. Your child may use disks, coins, a grid or a drawing for any item.
+- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
+- Mark each item on the record sheet: **Got it** (right, with a sensible explanation, without help), **Almost** (right with one hint, or a small slip your child finds and fixes alone) or **Not yet**.
+- Don't say "wrong". Say "Thanks, next one!" and keep going. Keep your child's written work: where the decimal point and the zeros went shows exactly where any trouble is.
+- Play the items in the order below. It mixes the four operations on purpose.
+- **Ready to move on:** 8 or more of 10 marked Got it, and no two Not yet items from the same lesson. For any lesson that is not there yet, use the "if not yet" game in that item for about a week, then check just those items again on a new day.
+
+## The check
+
+1. **Add (5.NBT.B.7).** "Write 4.7 + 2.85 in columns and add. How did you line it up?" **Answer:** 7.55; decimal points lined up, tenths under tenths
+2. **Multiply by a whole number (5.NBT.B.7).** "What is 6 × 0.8? Draw it or build it, and explain." **Answer:** 4.8; 6 groups of 8 tenths is 48 tenths
+3. **Subtract from a whole number (5.NBT.B.7).** "Subtract 9 - 3.47. Show the zeros you wrote, then check with addition." **Answer:** 5.53; 9.00, and 5.53 + 3.47 = 9.00
+4. **Multiply tenths by tenths (5.NBT.B.7).** "Show 0.6 × 0.4 on a hundredths grid. What is the product?" **Answer:** 0.24; 24 boxes in the overlap, each a hundredth
+5. **Divide by a whole number (5.NBT.B.7).** "Share 7.8 equally among 3. What did you do with the leftover?" **Answer:** 2.6; the leftover one becomes 10 tenths, 18 tenths ÷ 3 = 6 tenths
+6. **Divide by a decimal (5.NBT.B.7).** "What is 2.8 ÷ 0.4? Explain using tenths, then check." **Answer:** 7; 28 tenths ÷ 4 tenths, and 7 × 0.4 = 2.8
+7. **Multiply money (5.NBT.B.7).** "Notebooks cost $2.35 each. How much do 4 cost? Estimate first." **Answer:** $9.40; estimate about $10
+8. **Multiply decimals (5.NBT.B.7).** "Multiply 2.4 × 1.5. Estimate first, then explain where the decimal point goes." **Answer:** 3.6; estimate about 4
+9. **Mixed: add, then subtract (5.NBT.B.7).** "You have $10. You buy a book for $4.85 and a pen for $1.30. How much is left?" **Answer:** $4.85 + $1.30 = $6.15, then $10.00 - $6.15 = $3.85
+10. **Mixed: multiply, then divide (5.NBT.B.7).** "4 friends buy 3 sandwiches at $4.20 each and split the cost equally. How much does each pay?" **Answer:** 3 × $4.20 = $12.60, then $12.60 ÷ 4 = $3.15
+
+## Record sheet
+
+Date: ____________
+
+| Item | Lesson | Answer | Got it, Almost or Not yet | Notes |
+| --- | --- | --- | --- | --- |
+| 1 | g5-m04-l01 | 7.55 | | |
+| 2 | g5-m04-l03 | 4.8 | | |
+| 3 | g5-m04-l02 | 5.53 | | |
+| 4 | g5-m04-l04 | 0.24 | | |
+| 5 | g5-m04-l05 | 2.6 | | |
+| 6 | g5-m04-l06 | 7 | | |
+| 7 | g5-m04-l03 | $9.40 | | |
+| 8 | g5-m04-l04 | 3.6 | | |
+| 9 | g5-m04-l01, g5-m04-l02 | $3.85 | | |
+| 10 | g5-m04-l03, g5-m04-l05 | $3.15 | | |
+
+**Total Got it:** ______ of 10

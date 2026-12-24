@@ -1,0 +1,165 @@
+{
+  "id": "g5-m05-l06",
+  "order": 6,
+  "title": "Fraction story problems with unlike denominators",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.NF.A.2", "MP4"],
+  "objective": "Your child solves word problems that add and subtract fractions and mixed numbers of the same whole, including unlike denominators, and some with two steps. They draw a bar model, write an equation with a symbol for the unknown, estimate with benchmark fractions, solve, and check that the answer is reasonable. They also notice when two fractions are of different wholes and can't simply be added.",
+  "objectiveChild": "I can solve fraction story problems with a model and an equation, and use benchmarks to check that my answer makes sense.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Oat cereal",
+    "Raisins",
+    "Sunflower seeds",
+    "A 2-cup liquid measuring cup",
+    "Measuring cups for 1/4 cup, 1/3 cup and 1/2 cup",
+    "A dinner plate",
+    "A dessert plate",
+    "2 paper circles traced from the plates",
+    "A bowl",
+    "3 cups of dry rice",
+    "Index cards",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "bar model", "meaning": "A drawing of a story with bars for the amounts, so you can see what is known and what is missing."},
+    {"word": "unknown", "meaning": "The number the story asks you to find. In an equation it can be written as a box or a question mark."},
+    {"word": "same whole", "meaning": "Fractions of one thing, like parts of one pizza. You can only add the fractions if they come from the same whole or same-size wholes."}
+  ],
+  "prerequisites": ["g5-m05-l05", "g5-m05-l04"],
+  "checks": [
+    {
+      "id": "g5-m05-l06-c1",
+      "prompt": "Say: 'A trail mix uses 3/4 cup of oats and 2/3 cup of raisins. How many cups is that in all? Estimate first.'",
+      "lookFor": "An estimate of about 1 1/2 cups (both are a bit more than 1/2). Exactly 9/12 + 8/12 = 17/12 = 1 5/12 cups, with an equation such as 3/4 + 2/3 = ?.",
+      "ifNotYet": "Draw two bars, one for each ingredient, and a bracket over both for the total. Do one joining story a day this way for a week, then ask again.",
+      "standards": ["5.NF.A.2", "MP4"],
+      "milestone": "All checks right on one day, each with an equation and an estimate."
+    },
+    {
+      "id": "g5-m05-l06-c2",
+      "prompt": "Say: 'Max has 2 1/4 cups of flour. The recipe needs 3 1/2 cups. How much more flour does Max need? Write an equation first.'",
+      "lookFor": "An equation such as 2 1/4 + ? = 3 1/2 or 3 1/2 - 2 1/4 = ?. The answer is 3 2/4 - 2 1/4 = 1 1/4 cups.",
+      "ifNotYet": "Draw one long bar for 3 1/2 cups and a shorter bar for 2 1/4 cups under it, and shade the gap. Practice with two 'how much more' stories a day for a week.",
+      "standards": ["5.NF.A.2"],
+      "milestone": "All checks right on one day, each with an equation and an estimate."
+    },
+    {
+      "id": "g5-m05-l06-c3",
+      "prompt": "Say: 'Al ate 1/4 of a pizza. Bea ate 1/3 of the same pizza. How much of the pizza is left?'",
+      "lookFor": "5/12 of the pizza. Your child finds how much was eaten (3/12 + 4/12 = 7/12) and takes it from the whole (12/12 - 7/12 = 5/12), or subtracts one share at a time.",
+      "ifNotYet": "Draw a circle or a bar cut into twelfths, shade Al's 3 twelfths and Bea's 4 twelfths in two colors, and count what's left. Then write the two steps as equations.",
+      "standards": ["5.NF.A.2", "MP4"],
+      "milestone": "All checks right on one day, each with an equation and an estimate."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m05-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Fraction story problems with unlike denominators",
+        "instructions_parent": "In each work space your child draws a quick model, writes an equation and an estimate, then solves and writes the answer with its unit in the box. Problem 10 needs only an explanation.",
+        "items": [
+          {"type": "problem", "text": "Tia walked 1/2 mile to the park, then 1/3 mile to the store. How far did Tia walk?", "answer": "box", "box_width": 1.6, "work": 0.9},
+          {"type": "problem", "text": "A pitcher has 7/8 quart of juice. Max drinks 1/4 quart. How much is left?", "answer": "box", "box_width": 1.6, "work": 0.9},
+          {"type": "problem", "text": "A smoothie uses 3/4 cup of mango and 5/6 cup of yogurt. How many cups is that in all?", "answer": "box", "box_width": 1.6, "work": 0.9},
+          {"type": "problem", "text": "Ines read 1/4 of a book on Saturday and 1/3 of it on Sunday. How much of the book is left to read?", "answer": "box", "box_width": 1.6, "work": 0.9},
+          {"type": "problem", "text": "Rosa's ribbon is 3 1/2 feet long. Mai's is 2 5/6 feet long. How much longer is Rosa's?", "answer": "box", "box_width": 1.6, "work": 0.9},
+          {"type": "problem", "text": "Yusuf needs 2 1/4 yards of fabric for a costume and has 1 2/3 yards. How much more does Yusuf need?", "answer": "box", "box_width": 1.6, "work": 0.9},
+          {"type": "problem", "text": "Kim's plant was 4 3/8 inches tall. It grew 1 3/4 inches. How tall is it now?", "answer": "box", "box_width": 1.6, "work": 0.9},
+          {"type": "problem", "text": "A trail is 3 1/2 miles long. Jen hiked 1 1/3 miles in the morning and 1 3/4 miles in the afternoon. How much of the trail is left?", "answer": "box", "box_width": 1.6, "work": 0.9},
+          {"type": "problem", "text": "Dev says 1/2 cup of milk and 3/4 cup of water make 4/6 cup. Is that reasonable? Find the right amount.", "answer": "lines", "lines": 1, "work": 0.8},
+          {"type": "problem", "text": "Lucía drank 1/2 of a small bottle of water. Sione drank 1/2 of a big bottle. Did they drink 1 whole bottle? Explain.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Ben has 1 2/3 cups of flour. The recipe needs 2 1/4 cups. In twelfths, 1 8/12 + ? = 2 3/12. Ben needs 7/12 cup more, a little more than 1/2 cup.",
+        "show": [{"text": "1 2/3 + ? = 2 1/4"}, {"text": "1 8/12 + ? = 2 3/12"}, {"text": "? = 7/12"}]
+      },
+      {
+        "type": "choose",
+        "say": "Tia walked 1/2 mile to the park and then 1/3 mile to the store. How far did Tia walk?",
+        "options": [{"text": "2/5 mile"}, {"text": "5/6 mile"}, {"text": "1/6 mile"}],
+        "answer": 1,
+        "hints": [
+          "Join the two distances. What size pieces fit halves and thirds?",
+          "1/2 is 3/6 and 1/3 is 2/6. Add them."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Rosa's ribbon is 3 1/2 feet long. Mai's ribbon is 2 5/6 feet long. Which equation finds how much longer Rosa's ribbon is?",
+        "options": [{"text": "3 1/2 - 2 5/6 = ?"}, {"text": "3 1/2 + 2 5/6 = ?"}, {"text": "2 5/6 - 3 1/2 = ?"}],
+        "answer": 0,
+        "hints": [
+          "Comparing how much longer means finding the gap between the two lengths.",
+          "Start with the longer ribbon and take away the shorter one."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How much longer is Rosa's 3 1/2 foot ribbon than Mai's 2 5/6 foot ribbon?",
+        "options": [{"text": "1 1/3 feet"}, {"text": "2/3 foot"}, {"text": "6 1/3 feet"}],
+        "answer": 1,
+        "hints": [
+          "In sixths it is 3 3/6 - 2 5/6. Do you need to trade a whole?",
+          "Trade: 2 9/6 - 2 5/6. What is left?"
+        ],
+        "praise": "2/3 foot. You traded a whole and took the right part away."
+      },
+      {
+        "type": "choose",
+        "say": "Al ate 1/4 of a pizza. Bea ate 1/3 of the same pizza. How much of the pizza is left?",
+        "options": [{"text": "5/12"}, {"text": "7/12"}, {"text": "2/7"}],
+        "answer": 0,
+        "hints": [
+          "First find how much they ate together, in twelfths.",
+          "They ate 3/12 + 4/12 = 7/12. How much of 12/12 is left?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A jug holds 2 3/4 quarts of juice. Kim pours out 1 1/2 quarts. How much juice is left?",
+        "options": [{"text": "1 1/4 quarts"}, {"text": "1 1/2 quarts"}, {"text": "4 1/4 quarts"}],
+        "answer": 0,
+        "hints": [
+          "Is juice being joined or taken away? Rename 1/2 in fourths.",
+          "2 3/4 - 1 2/4. Subtract the fourths, then the wholes."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Dev says 1/2 cup of milk and 3/4 cup of water make 4/6 cup. Is that reasonable?",
+        "options": [{"text": "No, 1/2 + 3/4 is more than 1"}, {"text": "Yes, 4/6 is close to 1/2"}],
+        "answer": 0,
+        "hints": [
+          "Is 3/4 more or less than 1/2?",
+          "1/2 and something more than 1/2 must make more than 1. Is 4/6 more than 1?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Nia ate 1/2 of a small pizza. Omar ate 1/2 of a large pizza. Did they eat 1 whole pizza?",
+        "options": [{"text": "Yes, 1/2 + 1/2 = 1"}, {"text": "No, the halves are from different wholes"}],
+        "answer": 1,
+        "hints": [
+          "Is half of a small pizza the same amount as half of a large pizza?",
+          "You can only add fractions of the same whole."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You solved fraction stories with models and equations, and checked that the answers made sense.",
+        "offscreen": "Make up a fraction story about a recipe for a grown-up to solve. Use two different denominators, and check their equation and their estimate."
+      }
+    ]
+  }
+}

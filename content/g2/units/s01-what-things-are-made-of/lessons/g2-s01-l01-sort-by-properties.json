@@ -1,0 +1,78 @@
+{
+  "id": "g2-s01-l01",
+  "order": 1,
+  "title": "Sort by properties",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["2-PS1-1"],
+  "objective": "Your child tests eight household materials by bending them, wetting them and holding them up to the light. They describe each by its properties, and sort the same set in more than one way.",
+  "objectiveChild": "I can test what a material is like and sort things by their properties.",
+  "durationMin": 25,
+  "sessions": 3,
+  "materials": [
+    "Three spoons made of metal, wood and plastic",
+    "Foil, baking paper, a paper towel and cotton cloth",
+    "A clear plastic bag, cardboard, a rubber band and a wooden stick",
+    "A cup of water and a straw or teaspoon",
+    "A flashlight or a bright window",
+    "Two loops of string",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "material", "meaning": "The stuff a thing is made of, such as wood, glass or cloth." },
+    { "word": "object", "meaning": "A thing, such as a spoon or a chair." },
+    { "word": "property", "meaning": "Something you can see, feel or test about a material, such as bendy or shiny." },
+    { "word": "absorb", "meaning": "To soak up." }
+  ],
+  "prerequisites": ["g1-s01-l04"],
+  "checks": [
+    {
+      "id": "g2-s01-l01-c1",
+      "prompt": "Put out foil, a sock, a coin and a plastic bag. Say: 'Sort these into two groups and tell me your rule. Now sort them a different way.'",
+      "lookFor": "Two sorts, each with a rule that is a property, such as bends or doesn't bend, shiny or not shiny, soaks up water or doesn't.",
+      "ifNotYet": "Play Guess My Rule for five minutes a day. You sort first with easy rules such as shiny, then let your child be the Sorter.",
+      "standards": ["2-PS1-1"],
+      "milestone": "Describes and sorts materials by properties they have tested."
+    },
+    {
+      "id": "g2-s01-l01-c2",
+      "prompt": "Say: 'I want to know which of these three papers soaks up the most water. How could we find out in a fair way?'",
+      "lookFor": "Uses pieces of the same size, the same amount of water and the same time, then compares what happened.",
+      "ifNotYet": "Do an unfair test on purpose: a huge puddle on one paper and one drop on another. Ask 'Is that fair? What should we keep the same?'",
+      "standards": ["2-PS1-1"],
+      "milestone": "Describes and sorts materials by properties they have tested."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-s01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Sort by properties",
+        "instructions_parent": "Put the test table and the reading away first. Read a problem aloud if that helps. Any sort is right in 6 if the rule fits every thing in it.",
+        "items": [
+          { "type": "problem", "text": "What is a property of a material? Give one example.", "answer": "lines", "lines": 2 },
+          { "type": "choice", "text": "A cup is made of glass. Which word names the material?", "choices": ["cup", "glass"] },
+          { "type": "choice", "text": "A drop of water sinks into a cloth. What would a drop do on a plastic bag?", "choices": ["sink in", "sit on top"] },
+          { "type": "problem", "text": "Write two properties of foil.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Sort these by what they are made of: a metal key, a wooden ruler, a steel nail, a pencil. Make two groups.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Now sort these a different way: a rubber band, a brick, a sock, a glass jar. Say your rule.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Omar says, \"A window is hard, so it can't break.\" What would you tell him?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Pick something in the room. Draw it, and label what it is made of and two properties.", "answer": "space", "space": 1.6 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Every thing is made of some kind of stuff. Let's see what you know about materials.", "show": [{ "picture": "spoon" }, { "picture": "key" }, { "picture": "sock" }] },
+      { "type": "choose", "say": "Which word names a material, not an object?", "options": [{ "text": "chair" }, { "text": "wood" }, { "text": "ladder" }], "answer": 1, "hints": ["Which word tells what something is made of?", "You can sit on a chair and climb a ladder. Which one is the stuff they could both be made of?"] },
+      { "type": "sort", "say": "Does it soak up water, or keep water out?", "bins": [{ "text": "Soaks it up" }, { "text": "Keeps it out" }], "items": [{ "text": "paper towel", "bin": 0 }, { "text": "plastic bag", "bin": 1 }, { "text": "cotton sock", "bin": 0 }, { "text": "foil", "bin": 1 }], "hints": ["Imagine one drop of water on it. Does the drop stay standing?", "Which ones could you use to dry your hands?"] },
+      { "type": "choose", "say": "Which one is a property of rubber?", "options": [{ "text": "It is a boot" }, { "text": "It is on sale" }, { "text": "It is stretchy" }], "answer": 2, "hints": ["A property is something you can test about the stuff.", "What does rubber do when you pull on it?"] },
+      { "type": "place", "say": "Put each thing with what it is made of.", "items": [{ "text": "a window" }, { "text": "a key" }, { "text": "a T-shirt" }], "spots": [{ "text": "metal" }, { "text": "cotton" }, { "text": "glass" }], "answer": [2, 0, 1], "hints": ["Think about how each one feels.", "Which stuff can you see through?"] },
+      { "type": "choose", "say": "Ana put foil and cloth in one group. What could her rule be?", "options": [{ "text": "They both bend" }, { "text": "They are both shiny" }, { "text": "They both soak up water" }], "answer": 0, "hints": ["The rule must be true for both of them.", "What can you do with your hands to foil and also to cloth?"] },
+      { "type": "choose", "say": "You want to know which cloth soaks up the most. What makes the test fair?", "options": [{ "text": "Give your favorite more water" }, { "text": "Give each one the same water" }, { "text": "Just look at them" }], "answer": 1, "hints": ["If one gets more water, can you compare them?", "Only one thing should be different: the cloth."] },
+      { "type": "done", "say": "You can describe what things are made of!", "offscreen": "Find something at home made of two materials. Tell someone why it needs both." }
+    ]
+  }
+}

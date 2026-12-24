@@ -1,0 +1,169 @@
+{
+  "id": "k3-r04-l01",
+  "order": 1,
+  "title": "Draw and tell what I like",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 13,
+  "standards": ["W.K.1", "SL.K.5"],
+  "objective": "Your child chooses a topic, states an opinion about it out loud ('I like the park'), draws it, and adds at least two details to their drawing that tell more (what they do there, colors, people). They dictate their opinion sentence for you to write under the picture, and they write the word I themselves.",
+  "objectiveChild": "I can draw and tell what I like, and add details to my picture.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "The read-aloud 'The Best Place in the World' (in this lesson)",
+    "Opinion writing frame (I like...)",
+    "Primary writing paper with a picture box",
+    "Crayons",
+    "A pencil",
+    "A scrap of paper for your mystery drawing",
+    "A marker",
+    "A folder to keep your child writing in all unit (their writing folder)",
+    "A die",
+    "Three sticky notes"
+  ],
+  "manipulatives": ["k3-pr-writing-paper", "k3-pr-writing-frames"],
+  "vocabulary": [
+    {
+      "word": "opinion",
+      "meaning": "What you think or how you feel about something. People can have different opinions."
+    },
+    {"word": "favorite", "meaning": "The one you like best of all."},
+    {"word": "detail", "meaning": "A little extra part that shows more."},
+    {
+      "word": "writer",
+      "meaning": "Someone who puts ideas on paper with pictures and words. You are a writer!"
+    }
+  ],
+  "checks": [
+    {
+      "id": "k3-r04-l01-c1",
+      "prompt": "'What is an opinion?'",
+      "lookFor": "What you think or like (any similar answer).",
+      "ifNotYet": "Do another day of 'tell, draw, add one detail' with you asking one question at a time, before the favorite-book lesson.",
+      "standards": ["W.K.1", "SL.K.5"],
+      "milestone": "3 of 4 correct, including the detail question."
+    },
+    {
+      "id": "k3-r04-l01-c2",
+      "prompt": "'Tell me your opinion about a food.'",
+      "lookFor": "A stated opinion, such as 'I like pasta.'",
+      "ifNotYet": "Do another day of 'tell, draw, add one detail' with you asking one question at a time, before the favorite-book lesson.",
+      "standards": ["W.K.1", "SL.K.5"],
+      "milestone": "3 of 4 correct, including the detail question."
+    },
+    {
+      "id": "k3-r04-l01-c3",
+      "prompt": "Point to your child's drawing. 'Show me a detail you added. What does it tell?'",
+      "lookFor": "Your child points to a detail and explains it, such as 'That's the ball my cat plays with.'",
+      "ifNotYet": "Do another day of 'tell, draw, add one detail' with you asking one question at a time, before the favorite-book lesson.",
+      "standards": ["W.K.1", "SL.K.5"],
+      "milestone": "3 of 4 correct, including the detail question."
+    },
+    {
+      "id": "k3-r04-l01-c4",
+      "prompt": "'If I like apples and you like bananas, is one of us wrong?'",
+      "lookFor": "No. We have different opinions.",
+      "ifNotYet": "Do another day of 'tell, draw, add one detail' with you asking one question at a time, before the favorite-book lesson.",
+      "standards": ["W.K.1", "SL.K.5"],
+      "milestone": "3 of 4 correct, including the detail question."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r04-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "I Like...",
+        "instructions_parent": "Read each line to your child. In the circle row there is no wrong answer: they circle the things they like and tell you why for one of them. They trace the words I and like (they know them from phonics). In the drawing boxes, they draw and add details, then tell you their sentence. Write it on the line, leaving the I for them to write.",
+        "items": [
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the things you like! (There is no wrong answer. It's your opinion.)",
+            "pictures": ["pizza", "dog", "rain", "soccer", "spider", "ice"]
+          },
+          {
+            "type": "trace-write",
+            "glyphs": ["I", "I", "I"],
+            "prompt": "Trace the word I. It is always a tall capital."
+          },
+          {"type": "trace-write", "glyphs": ["like", "like"], "prompt": "Trace the word like."},
+          {
+            "type": "draw-box",
+            "prompt": "Draw a food you like. Add 2 details. Tell me your words: I like ___.",
+            "lines": 1
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw a place you like. Put yourself in the picture. Tell me your words: I like ___.",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-writing-paper", "k3-pr-writing-frames"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Listen to each opinion. Tap what the person likes. I like to play in the snow. I build a snowman with a carrot nose. What does this person like?",
+        "options": [{"picture": "beach"}, {"picture": "snowman"}, {"picture": "pizza"}],
+        "answer": 1,
+        "hints": [
+          "Listen again. What did the person say they like?",
+          "Which picture goes with what they talked about?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "My favorite food is round and cheesy. I like it with lots of tomato sauce. What does this person like?",
+        "options": [{"picture": "pizza"}, {"picture": "banana"}, {"picture": "egg"}],
+        "answer": 0,
+        "hints": [
+          "Listen again. What did the person say they like?",
+          "Which picture goes with what they talked about?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "I like to go fast on two wheels. I wear my helmet and pedal down the path. What does this person like?",
+        "options": [{"picture": "bicycle"}, {"picture": "bed"}, {"picture": "boat"}],
+        "answer": 0,
+        "hints": [
+          "Listen again. What did the person say they like?",
+          "Which picture goes with what they talked about?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "I like animals that live in the ocean. My favorite one is huge and sings songs. What does this person like?",
+        "options": [{"picture": "lion"}, {"picture": "dog"}, {"picture": "whale"}],
+        "answer": 2,
+        "hints": [
+          "Listen again. What did the person say they like?",
+          "Which picture goes with what they talked about?"
+        ]
+      },
+      {
+        "type": "draw",
+        "say": "Draw what you like. Add details that show more. Draw a food you like. Add a plate, a fork, or who is eating with you."
+      },
+      {"type": "draw", "say": "Draw an animal you like. Show where it lives and what it is doing."},
+      {
+        "type": "draw",
+        "say": "Draw a place you like to go. Add yourself in the picture doing something fun."
+      },
+      {
+        "type": "say-aloud",
+        "say": "Tell your opinion. Then listen to yourself. Tell what food you like best. Start with: I like..."
+      },
+      {"type": "say-aloud", "say": "Tell about the picture you drew. What details did you add?"},
+      {"type": "say-aloud", "say": "Tell what the best place in the world is for you."},
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Opinion game at lunch: Everyone at the table says an opinion about the food, starting with 'I like' or 'I don't like'. Then each person points to one thing on their plate and adds a detail: 'I like the crunchy carrots.'"
+      }
+    ]
+  }
+}

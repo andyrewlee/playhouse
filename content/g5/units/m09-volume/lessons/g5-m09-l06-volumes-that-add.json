@@ -1,0 +1,141 @@
+{
+  "id": "g5-m09-l06",
+  "order": 6,
+  "title": "Volumes that add",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.MD.C.5.c", "MP1"],
+  "objective": "Your child finds the volume of a solid made of two right rectangular prisms that touch but don't overlap, such as an L shape or a step shape. They split the solid into two boxes, find each volume with a formula and add the two volumes. They see that different ways of splitting give the same total, explain why multiplying the outside measurements of an L shape gives too much, and solve real-world problems such as a pool with a deep end and a shallow end.",
+  "objectiveChild": "I can find the volume of a solid made of two boxes by finding each box's volume and adding.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "About 30 same-size cubes in two colors, or with stickers to mark one color",
+    "A shoebox and a tissue box",
+    "A cereal box to hide behind",
+    "Grid paper",
+    "Colored pencils",
+    "A ruler or tape measure",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "composite solid", "meaning": "A solid made by putting two or more simpler solids together, like an L made of two boxes."},
+    {"word": "decompose", "meaning": "Break a shape into smaller parts that are easier to measure."},
+    {"word": "non-overlapping", "meaning": "Touching without sharing any space, so no part is counted twice."},
+    {"word": "right rectangular prism", "meaning": "A box shape with six rectangle faces and square corners."}
+  ],
+  "prerequisites": ["g5-m09-l05"],
+  "checks": [
+    {
+      "id": "g5-m09-l06-c1",
+      "prompt": "Draw an L-shaped solid made of a box 4 by 3 by 2 units beside a box 2 by 3 by 2 units. Say: 'What is the volume of the whole solid? Show your work.'",
+      "lookFor": "4 × 3 × 2 = 24 and 2 × 3 × 2 = 12, so 24 + 12 = 36 cubic units.",
+      "ifNotYet": "Build the two boxes from cubes in two colors and push them together. Find each volume, then count the whole solid to check the sum. Ask again on a new day with a different L.",
+      "standards": ["5.MD.C.5.c"],
+      "milestone": "All three checks right on one day, with both parts found and added."
+    },
+    {
+      "id": "g5-m09-l06-c2",
+      "prompt": "Build a step shape: a bottom box 5 by 3 by 2 cubes with a box 2 by 3 by 2 cubes on one end of it. Say: 'Find the volume by splitting it one way. Then split it a different way. Do you get the same answer?'",
+      "lookFor": "Split flat: 30 + 12 = 42. Split upright: a tall part 2 by 3 by 4 = 24 and a short part 3 by 3 by 2 = 18, and 24 + 18 = 42. Both ways give 42 cubic units.",
+      "ifNotYet": "Draw one split line on the drawing and color the two parts. Find each part, then try a second line together. Ask again in two days.",
+      "standards": ["5.MD.C.5.c"],
+      "milestone": "All three checks right on one day, with both parts found and added."
+    },
+    {
+      "id": "g5-m09-l06-c3",
+      "prompt": "Say: 'A pool has a deep part 10 feet long, 8 feet wide and 5 feet deep, and a shallow part 10 feet long, 8 feet wide and 3 feet deep. How many cubic feet of water fill the whole pool?'",
+      "lookFor": "Deep part 10 × 8 × 5 = 400 cubic feet, shallow part 10 × 8 × 3 = 240 cubic feet, total 640 cubic feet.",
+      "ifNotYet": "Draw the pool from the side as two boxes and label each one. Solve one part at a time, then add. Ask again on a new day with a step stool problem.",
+      "standards": ["5.MD.C.5.c"],
+      "milestone": "All three checks right on one day, with both parts found and added."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m09-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Volumes that add",
+        "instructions_parent": "In each space your child sketches the solid, labels the two parts with their measurements, finds each part's volume and adds them. Then they write the total with its unit in the box.",
+        "items": [
+          {"type": "problem", "text": "A solid is made of two boxes with volumes of 20 cubic feet and 15 cubic feet. What is its volume?", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "An L shape is a box 3 by 2 by 2 units beside a box 1 by 2 by 2 units. What is its volume?", "answer": "box", "box_width": 1.6, "work": 0.9},
+          {"type": "problem", "text": "A step shape has a bottom box 5 by 3 by 2 units and a top box 2 by 3 by 2 units. What is its volume?", "answer": "box", "box_width": 1.6, "work": 0.9},
+          {"type": "problem", "text": "Find the volume of the step shape in problem 3 by splitting it a different way: a tall part 2 by 3 by 4 and a short part 3 by 3 by 2.", "answer": "box", "box_width": 1.6, "work": 0.9},
+          {"type": "problem", "text": "Zainab's community pool has a deep part 10 feet by 8 feet by 5 feet and a shallow part 10 feet by 8 feet by 3 feet. How many cubic feet of water fill it?", "answer": "box", "box_width": 1.6, "work": 0.9},
+          {"type": "problem", "text": "Nikolai builds two raised garden beds in an L. One is 8 feet by 2 feet by 1 foot and the other is 4 feet by 2 feet by 1 foot. How much soil fills both?", "answer": "box", "box_width": 1.6, "work": 0.9},
+          {"type": "problem", "text": "Rohan's step stool has a bottom block 12 inches by 10 inches by 6 inches and a top block 6 inches by 10 inches by 6 inches. What is its volume?", "answer": "box", "box_width": 1.6, "work": 0.9},
+          {"type": "problem", "text": "A cardboard play castle is a tower 2 feet by 2 feet by 5 feet and a wall 6 feet by 1 foot by 3 feet. What is its volume?", "answer": "box", "box_width": 1.6, "work": 0.9},
+          {"type": "problem", "text": "Esi found the volume of the step shape in problem 3 as 5 × 3 × 4 = 60 cubic units. Explain what Esi did wrong.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To find the volume of a solid made of two boxes that don't overlap, find the volume of each box and add. A box of 30 cubic units with a box of 12 on top makes 42 cubic units.", "show": [{"text": "30 + 12 = 42"}]},
+      {
+        "type": "equation",
+        "say": "The first part of a solid has a volume of 24 cubic feet and the second part has a volume of 18 cubic feet. What is the volume of the whole solid?",
+        "a": 24,
+        "b": 18,
+        "op": "+",
+        "options": [6, 42, 52],
+        "answer": 42,
+        "hints": [
+          "Do the two parts share any space?",
+          "Put the two volumes together. Add the tens, then the ones."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "An L-shaped solid is a box 4 by 3 by 2 beside a box 2 by 3 by 2. What is its volume?",
+        "options": [{"text": "36 cubic units"}, {"text": "24 cubic units"}, {"text": "288 cubic units"}],
+        "answer": 0,
+        "hints": [
+          "Find the volume of the first box.",
+          "Find the volume of the second box. Then put the two volumes together."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why can't you multiply the longest length, width and height of an L-shaped solid to find its volume?",
+        "options": [{"text": "It counts empty space that is not part of the solid"}, {"text": "It always gives the right answer"}, {"text": "L-shaped solids have no volume"}],
+        "answer": 0,
+        "hints": [
+          "Picture a box drawn around the whole L. Is all of that box filled?",
+          "What is in the empty corner of the L?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A pool has a deep part of 400 cubic feet and a shallow part of 240 cubic feet. What is the volume of the whole pool?",
+        "a": 400,
+        "b": 240,
+        "op": "+",
+        "options": [160, 600, 640],
+        "answer": 640,
+        "hints": [
+          "Do you join the two parts or take one away?",
+          "Add the hundreds, then the tens."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Lena splits a step shape into parts of 30 and 12 cubic units. Omar splits the same shape into parts of 24 and 18 cubic units. Who is right?",
+        "options": [{"text": "Both of them"}, {"text": "Only Lena"}, {"text": "Only Omar"}],
+        "answer": 0,
+        "hints": [
+          "What is the total of Lena's two parts?",
+          "What is the total of Omar's two parts? Compare them."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You split solids into boxes and added their volumes.",
+        "offscreen": "Build an L shape from cubes. Split it into two boxes, find each volume and tell a grown-up the total."
+      }
+    ]
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "id": "g5-m08-l05",
+  "order": 5,
+  "title": "Sharing a total evenly with line plot data",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.MD.B.2", "MP2"],
+  "objective": "Your child uses a line plot of liquid amounts in eighths of a liter to find the total, then finds how much each container would hold if the total were poured out evenly: 3 liters in 8 beakers is 3/8 liter each. They multiply to total the Xs at one mark (3 × 1/4 = 3/4), divide a whole number to share (3 ÷ 8 = 3/8), and divide a unit fraction by a whole number (1/2 ÷ 4 = 1/8).",
+  "objectiveChild": "I can use a line plot to find a total and share it out evenly.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "8 clear cups of the same size",
+    "A 1/4 cup measure",
+    "A 1/2 cup measure",
+    "A 1 cup measure",
+    "A large bowl",
+    "Water",
+    "A towel",
+    "Sticky notes",
+    "Two paper strips for the line plots",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "total", "meaning": "The amount you get when you put everything together."},
+    {"word": "fair share", "meaning": "The amount each one gets when a total is split so every part is the same."},
+    {"word": "redistribute", "meaning": "Move amounts around so they come out evenly, such as pouring water between cups until every cup holds the same."},
+    {"word": "liter", "meaning": "A metric unit of liquid volume, a little more than a quart."}
+  ],
+  "prerequisites": ["g5-m08-l04"],
+  "checks": [
+    {
+      "id": "g5-m08-l05-c1",
+      "prompt": "Draw a line plot from 0 to 1 liter in eighths with these Xs: 1 at 1/8, 1 at 3/8, 1 at 1/2 and 1 at 1. Say: 'These are 4 beakers of water. What is the total? If we pour it so every beaker has the same amount, how much is in each?'",
+      "lookFor": "Total 2 liters (1/8 + 3/8 + 4/8 + 8/8 = 16/8 = 2). Each beaker gets 2 ÷ 4 = 1/2 liter.",
+      "ifNotYet": "Act it out with 4 clear cups and water in fourths or eighths of a cup. Pour everything into a bowl, measure the total, and share it back out. Do one sharing problem a day for a week, then ask again.",
+      "standards": ["5.MD.B.2"],
+      "milestone": "All checks right on one day, with the total and the share explained."
+    },
+    {
+      "id": "g5-m08-l05-c2",
+      "prompt": "Say: 'A line plot shows 4 Xs at 3/8 liter. What is the total of those four beakers?'",
+      "lookFor": "4 × 3/8 = 12/8 = 1 4/8 = 1 1/2 liters.",
+      "ifNotYet": "Draw four bars, each split into eighths with 3 shaded. Ask 'How many eighths are shaded in all? How many wholes is that?' Ask again on a new day.",
+      "standards": ["5.MD.B.2"],
+      "milestone": "All checks right on one day, with the total and the share explained."
+    },
+    {
+      "id": "g5-m08-l05-c3",
+      "prompt": "Say: 'One beaker holds 1/2 liter. We pour it evenly into 3 cups. How much is in each cup?'",
+      "lookFor": "1/2 ÷ 3 = 1/6 liter. Your child explains that 3 cups of 1/6 make 3/6 = 1/2.",
+      "ifNotYet": "Draw a bar for 1 liter, shade half, and split the shaded half into 3 equal parts. Ask 'What part of the whole liter is one of those parts?' Ask again on a new day.",
+      "standards": ["5.MD.B.2"],
+      "milestone": "All checks right on one day, with the total and the share explained."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m08-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Sharing a total evenly with line plot data",
+        "instructions_parent": "Problems 1 to 6 use the yarn data in the box. Your child makes the line plot, then answers each question, showing the fraction work in the work space. Problems 7 to 10 stand on their own.",
+        "items": [
+          {"type": "info", "text": "1/2,   3/4,   1,   1/2,   1 1/4,   1", "title": "Lengths of 6 pieces of yarn left over from Malia's knitting, in feet"},
+          {"type": "problem", "text": "Make a line plot from 0 to 1 1/2 feet, marked in fourths.", "answer": "none", "visual": [{"kind": "array", "rows": 3, "cols": 0}, {"kind": "line-plot", "from": 0, "to": 1.5, "denominator": 4, "xs": []}]},
+          {"type": "problem", "text": "How many pieces are 1/2 foot long? What is their total length?", "answer": "box", "box_width": 2.2},
+          {"type": "problem", "text": "What is the total length of all 6 pieces?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "If all the yarn were tied together and cut into 6 equal pieces, how long would each piece be? (Ignore the knots.)", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "How much longer is the longest piece than the shortest?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Malia cuts the two 1 foot pieces into pieces 1/4 foot long for tassels. How many small pieces is that?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Six bowls hold 1/8, 1/8, 1/4, 1/4, 1/2 and 3/4 cup of rice. What is the total? What is the fair share for each bowl?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "Elif shares 1/4 cup of sunflower seeds evenly between 2 flower pots. How much does each pot get?", "answer": "box"},
+          {"type": "problem", "text": "A rain plot has 5 Xs at 3/8 inch. What is the total rain on those days?", "answer": "box", "work": 0.5, "visual": {"kind": "line-plot", "from": 0, "to": 1, "denominator": 8, "xs": [0.375, 0.375, 0.375, 0.375, 0.375], "title": "Rain (inches)"}},
+          {"type": "problem", "text": "Four jars hold 1/4, 1/2, 1/2 and 3/4 liter of lemonade. Kofi says the fair share is 1/2 liter. Is Kofi right? Show how you know.", "answer": "lines", "lines": 2, "work": 0.5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To share a total evenly, first add all the amounts on the line plot. Then divide the total by the number of containers.", "show": [{"text": "total ÷ number of beakers = fair share"}]},
+      {
+        "type": "choose",
+        "say": "Three beakers each hold 1/4 liter. What is the total in those three beakers?",
+        "options": [{"text": "3/4 liter"}, {"text": "3/12 liter"}, {"text": "1/12 liter"}],
+        "answer": 0,
+        "hints": [
+          "That is 3 groups of 1/4. Count by fourths: one fourth, two fourths...",
+          "3 × 1/4 means 3 pieces that are each a fourth. Does the size of the pieces change?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Eight beakers hold 3 liters of water in all. If you pour it so every beaker has the same amount, how much is in each one?",
+        "options": [{"text": "8/3 liters"}, {"text": "3/8 liter"}, {"text": "5 liters"}],
+        "answer": 1,
+        "hints": [
+          "Will each beaker get more than 1 liter or less? There are more beakers than liters.",
+          "3 liters shared by 8 is 3 ÷ 8. A division can be written as a fraction: the number shared goes on top."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A beaker has 1/8 liter. The fair share is 3/8 liter. How much water must you add to it?",
+        "options": [{"text": "1/2 liter"}, {"text": "3/64 liter"}, {"text": "1/4 liter"}],
+        "answer": 2,
+        "hints": [
+          "Count up in eighths from 1/8 to 3/8.",
+          "You add 2 eighths. What is 2/8 in simplest form?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two beakers hold 1/2 liter each and one holds 3/4 liter. What is the total in those three beakers?",
+        "options": [{"text": "1 3/4 liters"}, {"text": "1 1/4 liters"}, {"text": "1 1/2 liters"}],
+        "answer": 0,
+        "hints": [
+          "Start with the two halves. What do 1/2 and 1/2 make?",
+          "Add 3/4 to that whole."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "24 eighths of a liter are shared evenly by 8 beakers. How many eighths does each beaker get?",
+        "a": 24,
+        "b": 8,
+        "op": "÷",
+        "options": [3, 16, 32],
+        "answer": 3,
+        "hints": [
+          "Share the eighths out one at a time, like dealing cards to 8 beakers.",
+          "How many groups of 8 are in 24?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Pour 1/2 liter evenly into 4 cups. How much is in each cup?",
+        "options": [{"text": "2 liters"}, {"text": "1/6 liter"}, {"text": "1/8 liter"}],
+        "answer": 2,
+        "hints": [
+          "Each cup gets less than the 1/2 liter you started with. Which answers are less than 1/2?",
+          "Split each half of a liter into 4 equal parts. How many of those parts make a whole liter?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Three beakers hold 1/4, 1/2 and 3/4 liter. Teddy says that shared evenly, each beaker gets 3/4 liter. What is the real fair share?",
+        "options": [{"text": "3/4 liter, Teddy is right"}, {"text": "1/2 liter"}, {"text": "1 1/2 liters"}],
+        "answer": 1,
+        "hints": [
+          "Find the total first: 1/4 + 1/2 + 3/4.",
+          "The total is 1 1/2 liters, or 6 fourths. Share 6 fourths among 3 beakers."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You used line plots to find totals and share them out evenly.",
+        "offscreen": "Pour different amounts of water into 4 cups with a 1/4 cup measure. Find the total, then pour it out so every cup has the same amount."
+      }
+    ]
+  }
+}

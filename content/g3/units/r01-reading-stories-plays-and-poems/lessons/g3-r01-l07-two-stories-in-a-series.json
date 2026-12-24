@@ -1,0 +1,184 @@
+{
+  "id": "g3-r01-l07",
+  "order": 7,
+  "title": "Two stories in a series",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.3.9", "RL.3.2"],
+  "objective": "Your child reads two stories by the same author about the same characters, like two books in a series. They compare and contrast the stories' settings, plots and themes, and explain each story's central message with the key details that show it.",
+  "objectiveChild": "I can compare the settings, plots and themes of two stories in a series.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The two Badger and Wren stories in this lesson",
+    "A large sheet of paper for a comparison chart",
+    "Two pieces of yarn or string",
+    "Sticky notes",
+    "Two colored pencils",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "series", "meaning": "A set of books or stories by the same author about the same characters."},
+    {"word": "setting", "meaning": "Where and when a story happens."},
+    {"word": "plot", "meaning": "What happens in a story: the problem, the events and how it ends."},
+    {"word": "theme", "meaning": "The big idea or lesson a story is about, such as friendship or being brave."},
+    {"word": "compare and contrast", "meaning": "Tell how things are alike and how they are different."}
+  ],
+  "prerequisites": ["g3-r01-l06", "g3-r01-l03", "g2-r01-l07"],
+  "checks": [
+    {
+      "id": "g3-r01-l07-c1",
+      "prompt": "Ask: 'How are the settings of The Long Nap and The Deep Water different?'",
+      "lookFor": "The Long Nap happens in winter, at Badger's burrow under the hill, with snow. The Deep Water happens in summer, at the river on the hottest day.",
+      "ifNotYet": "Reread the first sentence of each story. Ask 'When is it? Where are they?' and write the answers in two columns.",
+      "standards": ["RL.3.9"],
+      "milestone": "Contrasts the settings of two stories in a series with details."
+    },
+    {
+      "id": "g3-r01-l07-c2",
+      "prompt": "Ask: 'How are the plots of the two stories alike? How are their themes alike and different?'",
+      "lookFor": "Plots: in both, Badger and Wren want different things, Wren chooses to put Badger first, and it ends well for both. Themes: both are about being a good friend; The Long Nap is about putting a friend's needs first, and The Deep Water is about being patient while a friend learns something hard.",
+      "ifNotYet": "Ask the same three questions for each story: 'What does Wren want? What does Badger want? What does Wren decide to do?' Then compare the answers side by side.",
+      "standards": ["RL.3.9"],
+      "milestone": "Compares the plots and themes of two stories in a series."
+    },
+    {
+      "id": "g3-r01-l07-c3",
+      "prompt": "Ask: 'What is the central message of The Deep Water? Which key details show it?'",
+      "lookFor": "Being patient helps a friend be brave, or small steps help you learn something hard. Details: Wren decided pushing would not help; Badger went in up to his ankles, then his knees, then paddled with a log; it took all summer; Wren never laughed; Badger swam across by himself.",
+      "ifNotYet": "Ask 'What did Wren choose not to say? What did she do instead, day by day? What happened in the end?' Then ask what the story teaches.",
+      "standards": ["RL.3.2"],
+      "milestone": "States the central message and the key details that convey it."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-r01-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Two stories in a series",
+        "instructions_parent": "Reread both stories; your child reads The Deep Water aloud. Keep the setting, plot and theme chart from Day 1 nearby. Read each task aloud; your child writes a short answer on the lines.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Who wrote both stories, and who are the characters in both?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What is the setting of The Long Nap?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What is the setting of The Deep Water?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What is the problem in The Long Nap? How is it solved?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What is the problem in The Deep Water? How is it solved?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Name one way the two plots are alike.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Name one trait Badger shows in both stories, with proof from each.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What is the central message of each story? Give one key detail for each.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "How are the two themes alike? How are they different?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Plan a third Badger and Wren story: give its setting, its problem and a theme that would fit the series.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read both Badger and Wren stories together before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Books in a series have the same characters and the same author. To compare two stories, look at the setting, the plot and the theme.",
+        "show": {"text": "Setting. Plot. Theme."}
+      },
+      {
+        "type": "sort",
+        "say": "Which story does each setting detail come from?",
+        "bins": [{"text": "The Long Nap"}, {"text": "The Deep Water"}],
+        "items": [
+          {"text": "The first snow falls.", "bin": 0},
+          {"text": "The hottest day of summer", "bin": 1},
+          {"text": "Badger's burrow under the hill", "bin": 0},
+          {"text": "The shallow part of the river", "bin": 1},
+          {"text": "Sledding all winter long", "bin": 0}
+        ],
+        "hints": [
+          "One story happens when it is cold. The other happens when it is hot.",
+          "Where would you find snow? Where would you find shallow water to splash in?"
+        ],
+        "praise": "Yes. Same characters, very different settings."
+      },
+      {
+        "type": "choose",
+        "say": "How are the plots of the two stories alike?",
+        "options": [
+          {"text": "In both, Badger and Wren want different things, and Wren puts Badger first."},
+          {"text": "In both, Badger and Wren go sledding."},
+          {"text": "In both, Wren learns to swim."}
+        ],
+        "answer": 0,
+        "hints": [
+          "In each story, what does Wren want, and what does Badger want?",
+          "Who changes plans to help the other one, in both stories?"
+        ],
+        "praise": "Right. The plots follow the same pattern, like many books in a series."
+      },
+      {
+        "type": "choose",
+        "say": "Which trait does Badger show in both stories?",
+        "options": [
+          {"text": "He is loud and silly."},
+          {"text": "He is a bit grumpy and careful at first."},
+          {"text": "He loves cold water."}
+        ],
+        "answer": 1,
+        "hints": [
+          "How does Badger answer Wren when she wakes him? How does he act at the river bank?",
+          "He growls in one story and only dips one toe in the other."
+        ],
+        "praise": "Yes. In a series, characters keep their traits from book to book."
+      },
+      {
+        "type": "choose",
+        "say": "What is the central message of The Long Nap?",
+        "options": [
+          {"text": "Sledding is the best winter game."},
+          {"text": "Always wake up your friends."},
+          {"text": "A good friend thinks about what the other friend needs."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Wren wanted to sled, but Badger needed sleep. What did Wren decide?",
+          "What did Wren do every morning and every evening all winter?"
+        ],
+        "praise": "Right. Wren gave up what she wanted so Badger could have what he needed."
+      },
+      {
+        "type": "choose",
+        "say": "What is the central message of The Deep Water?",
+        "options": [
+          {"text": "Being patient helps a friend be brave and learn something hard."},
+          {"text": "Rivers are dangerous, so never go near one."},
+          {"text": "Badgers are better swimmers than birds."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Did Badger learn to swim in one day? How long did it take?",
+          "What did Wren do instead of saying That's silly?"
+        ],
+        "praise": "Yes. Small steps and a patient friend made the difference."
+      },
+      {
+        "type": "choose",
+        "say": "In The Deep Water, Wren remembers waking Badger in winter. Why does that sentence matter for the series?",
+        "options": [
+          {"text": "It shows the story happens before The Long Nap."},
+          {"text": "It shows Wren learned from the first story, so this story builds on it."},
+          {"text": "It shows Wren likes winter more than summer."}
+        ],
+        "answer": 1,
+        "hints": [
+          "What happened when Wren kept waking Badger in The Long Nap?",
+          "Because she remembers, what does Wren decide not to do at the river?"
+        ],
+        "praise": "Right. In a series, what characters learn in one book can carry into the next."
+      },
+      {
+        "type": "done",
+        "say": "You compared two stories in a series: settings, plots and themes!",
+        "offscreen": "Make up a title for a third Badger and Wren story. Tell your grown-up its setting and its problem."
+      }
+    ]
+  }
+}

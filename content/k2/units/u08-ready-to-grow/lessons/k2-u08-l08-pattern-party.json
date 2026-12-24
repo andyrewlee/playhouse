@@ -1,0 +1,185 @@
+{
+  "id": "k2-u08-l08",
+  "order": 8,
+  "title": "Pattern Party: Make and Describe",
+  "strand": "math",
+  "domain": "patterns",
+  "standards": ["MP7", "MP8", "PK.CS"],
+  "skills": ["pat-create", "pat-identify-unit"],
+  "foundations": [
+    "ELOF P-MATH 7",
+    "CA PLF Algebra and Functions 2.1",
+    "CA PLF Algebra and Functions 2.2"
+  ],
+  "objective": "I can make my own pattern, say the part that repeats, and show the same pattern a new way.",
+  "objectiveChild": "I can make my own pattern, say the part that repeats, and show the same pattern a new way.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "pattern tiles (two or three colors and shapes)",
+    "a strip of paper about 2 inches wide",
+    "crayons",
+    "a bowl of two-color cereal or dry pasta and a piece of yarn or string",
+    "blocks or toys in 2-3 kinds",
+    "music",
+    "an optional party hat"
+  ],
+  "manipulatives": ["pattern-tiles", "counters", "shape-cards"],
+  "vocabulary": [
+    "pattern",
+    "repeat",
+    "the part that repeats (the core)",
+    "pattern code",
+    "extend",
+    "designer"
+  ],
+  "review": ["k2-u02-l08", "k2-u05-l08", "k2-u05-l07", "k2-u07-l08"],
+  "checks": [
+    {
+      "id": "k2-u08-l08-check",
+      "prompt": "\"Make your own pattern. Show me the part that repeats. Now show me the same pattern with claps and stomps.\"",
+      "lookFor": "makes a pattern with at least 2 full repeats, frames or says the core, and translates it into moves or sounds with the same structure.",
+      "ifNotYet": "Almost: makes and extends a pattern but needs help to name the core or translate it.\nNot yet: makes a row without a repeat. Go back to extending ABB and AAB patterns (k2-u05-l08) and making AB patterns (k2-u02-l08).",
+      "standards": ["MP7", "MP8"],
+      "ifEasy": "Translate on paper. Your child turns a tile pattern into a drawn pattern with different shapes (red, red, blue becomes star, star, heart).",
+      "milestone": "Makes their own AB, AAB, ABB or ABC pattern with at least 2 full repeats, names the part that repeats (the core), and copies the same pattern in a different way (with sounds, body moves or letter names like A A B), on 2 different days."
+    }
+  ],
+  "printablePdfs": ["printables/u08/k2-u08-l08.pdf"],
+  "printableSpec": {
+    "page_title": "Pattern Party!",
+    "instructions_for_parent": "Read each line aloud. Your child says each pattern out loud ('red, blue, red, blue...'), then draws what comes next in the empty boxes. Ask: 'What part repeats?'",
+    "sections": [
+      {
+        "type": "pattern_strip",
+        "prompt": "What comes next? Draw it. (A B)",
+        "sequence": [
+          "circle-red",
+          "square-blue",
+          "circle-red",
+          "square-blue",
+          "circle-red",
+          "square-blue",
+          "?",
+          "?"
+        ]
+      },
+      {
+        "type": "pattern_strip",
+        "prompt": "What comes next? Draw it. (A B B)",
+        "sequence": [
+          "star-yellow",
+          "heart-red",
+          "heart-red",
+          "star-yellow",
+          "heart-red",
+          "heart-red",
+          "?",
+          "?",
+          "?"
+        ]
+      },
+      {
+        "type": "pattern_strip",
+        "prompt": "What comes next? Draw it. (A A B)",
+        "sequence": ["apple", "apple", "banana", "apple", "apple", "banana", "?", "?", "?"]
+      },
+      {
+        "type": "pattern_strip",
+        "prompt": "What comes next? Draw it. (A B C)",
+        "sequence": [
+          "triangle-green",
+          "square-orange",
+          "circle-purple",
+          "triangle-green",
+          "square-orange",
+          "circle-purple",
+          "?",
+          "?",
+          "?"
+        ]
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Party time! Design your own pattern. Draw it so it repeats 2 times. Circle the part that repeats.",
+        "lines": 0
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Welcome to the pattern party! A pattern is something that repeats again and again.",
+        "show": {"shape": "star"}
+      },
+      {
+        "type": "pattern",
+        "say": "Red, blue, red, blue, red, blue. What comes next?",
+        "sequence": [
+          "circle-red",
+          "circle-blue",
+          "circle-red",
+          "circle-blue",
+          "circle-red",
+          "circle-blue"
+        ],
+        "options": ["circle-red", "circle-blue"],
+        "answer": 0
+      },
+      {
+        "type": "pattern",
+        "say": "Blue square, blue square, yellow triangle. What comes next?",
+        "sequence": ["square-blue", "square-blue", "triangle-yellow", "square-blue", "square-blue"],
+        "options": ["triangle-yellow", "square-blue"],
+        "answer": 0
+      },
+      {
+        "type": "pattern",
+        "say": "Apple, banana, banana. Apple, banana, banana. What comes next?",
+        "sequence": ["apple", "banana", "banana", "apple", "banana", "banana"],
+        "options": ["banana", "apple"],
+        "answer": 1
+      },
+      {
+        "type": "pattern",
+        "say": "Star, heart, circle. Star, heart... what comes next?",
+        "sequence": ["star-red", "heart-purple", "circle-green", "star-red", "heart-purple"],
+        "options": ["circle-green", "star-red", "heart-purple"],
+        "answer": 0
+      },
+      {
+        "type": "show",
+        "say": "Red, red, blue is the part that repeats. Red, red, blue. Red, red, blue. The pattern code is A, A, B!",
+        "show": {"shape": "circle"}
+      },
+      {
+        "type": "listen",
+        "say": "Let's make that pattern with our bodies. Clap, clap, stomp! Clap, clap, stomp! Your turn!",
+        "word": "clap clap stomp"
+      },
+      {"type": "say-aloud", "say": "Clap, clap, stomp is like yellow, yellow, green!"},
+      {
+        "type": "pattern",
+        "say": "Yellow, yellow, green, yellow, yellow... what comes next?",
+        "sequence": ["heart-yellow", "heart-yellow", "heart-green", "heart-yellow", "heart-yellow"],
+        "options": ["heart-yellow", "heart-green"],
+        "answer": 1
+      },
+      {
+        "type": "show",
+        "say": "Now you are the pattern designer! Make your own pattern with things at home. Then dance it!",
+        "show": {"shape": "heart"}
+      },
+      {
+        "type": "program",
+        "say": "Hop, hop, hop to the carrot! Try the Repeat block.",
+        "hints": ["How many hops to the right? Count the squares."],
+        "grid": {"size": 4, "start": {"row": 0, "col": 0}, "goal": {"row": 0, "col": 3}},
+        "loops": true
+      },
+      {"type": "done", "say": "Pattern party! You made and named patterns. Let's dance!"}
+    ]
+  }
+}

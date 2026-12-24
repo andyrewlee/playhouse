@@ -1,0 +1,151 @@
+{
+  "id": "g3-m09-l06",
+  "order": 6,
+  "title": "Area of shapes made of rectangles",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.MD.C.7.d", "MP1"],
+  "objective": "Your child finds the area of a shape made of rectangles, such as an L or a T, by splitting it into rectangles that don't overlap, finding the area of each and adding them. They see that different splits give the same total, that overlapping parts count some space twice, and they use this to solve real problems such as the floor of an L-shaped room or a patio.",
+  "objectiveChild": "I can split a shape made of rectangles into parts that don't overlap and add their areas.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The paper squares from lesson 1",
+    "Grid paper",
+    "Crayons in three colors",
+    "A ruler or a strip of cardboard for straight lines",
+    "Teddy or another stuffed animal",
+    "A dish towel",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "shape made of rectangles", "meaning": "A shape, such as an L, that can be cut into rectangles."},
+    {"word": "split", "meaning": "Cut a shape into smaller parts with straight lines."},
+    {"word": "overlap", "meaning": "When two parts cover some of the same space."},
+    {"word": "floor plan", "meaning": "A drawing of a room or a house seen from above."}
+  ],
+  "prerequisites": ["g3-m09-l05"],
+  "checks": [
+    {
+      "id": "g3-m09-l06-c1",
+      "prompt": "Draw an L shape on grid paper: a 5 by 2 rectangle along the bottom with a 2 by 2 rectangle on top of its left end. Say: 'What is the area of this shape? Show how you split it.'",
+      "lookFor": "14 square units, with a split line and two equations such as 5 × 2 = 10 and 2 × 2 = 4, then 10 + 4 = 14.",
+      "ifNotYet": "Color the bottom rectangle one color and the top one another color. 'What are the sides of the first color? Its area? The second?' Then add. Do one L shape a day for a week.",
+      "standards": ["3.MD.C.7.d"],
+      "milestone": "2 of 3 checks right on one day."
+    },
+    {
+      "id": "g3-m09-l06-c2",
+      "prompt": "Say: 'A patio is shaped like an L. It splits into a rectangle 6 feet by 4 feet and a rectangle 3 feet by 2 feet. How many square feet is the patio?'",
+      "lookFor": "24 + 6 = 30 square feet, with both multiplications and the unit.",
+      "ifNotYet": "Sketch the patio together and label the sides of each part. Write each area inside its part, then add. Solve one floor plan problem a day for a week.",
+      "standards": ["3.MD.C.7.d"],
+      "milestone": "2 of 3 checks right on one day."
+    },
+    {
+      "id": "g3-m09-l06-c3",
+      "prompt": "Draw the L shape from the first check again. Outline two rectangles on it: the 5 by 2 bottom and the whole 2 by 4 left side, which cover the bottom left corner twice. Say: 'I got 10 + 8 = 18. Is that the area? What went wrong?'",
+      "lookFor": "'No. The two rectangles overlap, so a 2 by 2 part was counted twice. The area is 14 square units.'",
+      "ifNotYet": "Color each rectangle you used, one at a time. 'Which squares did we color twice?' Count them. Redo the split so nothing overlaps. Try it again with a new L the next day.",
+      "standards": ["3.MD.C.7.d"],
+      "milestone": "2 of 3 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m09-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Area of shapes made of rectangles",
+        "instructions_parent": "Your child splits each shaded shape into rectangles that don't overlap (drawing a line on it), writes an equation for each part and adds. Each small square is one unit; problem 9 is drawn on the empty grid.",
+        "items": [
+          {"type": "problem", "text": "An L shape made of a 3 by 4 rectangle and a 2 by 2 rectangle", "answer": "lines", "lines": 1, "visual": {"kind": "grid", "rows": 4, "cols": 5, "cell": 0.18, "cells": [[0, 0], [0, 1], [0, 2], [1, 0], [1, 1], [1, 2], [2, 0], [2, 1], [2, 2], [3, 0], [3, 1], [3, 2], [2, 3], [2, 4], [3, 3], [3, 4]]}},
+          {"type": "problem", "text": "An L shape made of a 5 by 2 rectangle and a 2 by 3 rectangle", "answer": "lines", "lines": 1, "visual": {"kind": "grid", "rows": 5, "cols": 5, "cell": 0.18, "cells": [[3, 0], [3, 1], [3, 2], [3, 3], [3, 4], [4, 0], [4, 1], [4, 2], [4, 3], [4, 4], [0, 0], [0, 1], [1, 0], [1, 1], [2, 0], [2, 1]]}},
+          {"type": "problem", "text": "A T shape: a 1 by 6 rectangle on top of a 3 by 2 rectangle", "answer": "lines", "lines": 1, "visual": {"kind": "grid", "rows": 4, "cols": 6, "cell": 0.18, "cells": [[0, 0], [0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [1, 2], [1, 3], [2, 2], [2, 3], [3, 2], [3, 3]]}},
+          {"type": "problem", "text": "A step shape: a 4 by 4 square with a 3 by 2 rectangle beside it", "answer": "lines", "lines": 1, "visual": {"kind": "grid", "rows": 4, "cols": 6, "cell": 0.18, "cells": [[0, 0], [0, 1], [0, 2], [0, 3], [1, 0], [1, 1], [1, 2], [1, 3], [2, 0], [2, 1], [2, 2], [2, 3], [3, 0], [3, 1], [3, 2], [3, 3], [1, 4], [1, 5], [2, 4], [2, 5], [3, 4], [3, 5]]}},
+          {"type": "problem", "text": "Nadia's patio is an L shape made of a rectangle 6 feet by 4 feet and a rectangle 3 feet by 2 feet. How many square feet is the patio?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Hiroshi's two garden beds sit side by side with no gap: one is 5 meters by 3 meters and one is 5 meters by 4 meters. What is the total area? Can you find it with one multiplication too?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A U shape: a 6 by 2 rectangle along the bottom, with a 2 by 4 rectangle standing on each end. What is its area?", "answer": "lines", "lines": 1, "visual": {"kind": "grid", "rows": 6, "cols": 6, "cell": 0.18, "cells": [[4, 0], [4, 1], [4, 2], [4, 3], [4, 4], [4, 5], [5, 0], [5, 1], [5, 2], [5, 3], [5, 4], [5, 5], [0, 0], [0, 1], [1, 0], [1, 1], [2, 0], [2, 1], [3, 0], [3, 1], [0, 4], [0, 5], [1, 4], [1, 5], [2, 4], [2, 5], [3, 4], [3, 5]]}},
+          {"type": "problem", "text": "Teddy split the L from Step 2 into a 6 by 2 rectangle and a 2 by 5 rectangle and got 22 square units. Fix Teddy's work.", "answer": "lines", "lines": 1, "visual": {"kind": "grid", "rows": 5, "cols": 6, "cell": 0.18, "cells": [[3, 0], [3, 1], [3, 2], [3, 3], [3, 4], [3, 5], [4, 0], [4, 1], [4, 2], [4, 3], [4, 4], [4, 5], [0, 0], [0, 1], [1, 0], [1, 1], [2, 0], [2, 1]]}},
+          {"type": "problem", "text": "Draw your own shape made of two rectangles with an area of 20 square units.", "answer": "none", "visual": {"kind": "grid", "rows": 5, "cols": 16, "cell": 0.2}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "An L shape can be split into two rectangles that don't overlap. Find each area, then add the areas.", "show": [{"text": "4 × 3 = 12"}, {"text": "2 × 5 = 10"}, {"text": "12 + 10 = 22 square units"}]},
+      {
+        "type": "equation",
+        "say": "An L-shaped rug splits into a part of 12 square feet and a part of 10 square feet, with no overlap. What is the area of the whole rug in square feet?",
+        "a": 12,
+        "b": 10,
+        "op": "+",
+        "options": [20, 22, 120],
+        "answer": 22,
+        "hints": [
+          "The two parts don't overlap. Do you add or multiply their areas?",
+          "Add the tens first, then add the ones."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "An L shape splits into a 3 by 4 rectangle and a 2 by 2 rectangle. What is the area of the L shape in square units?",
+        "options": [{"numeral": 12}, {"numeral": 16}, {"numeral": 24}],
+        "answer": 1,
+        "hints": [
+          "Find each rectangle's area first. What is 3 × 4? What is 2 × 2?",
+          "Now add the two areas together."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which split works for finding the area of an L shape?",
+        "options": [{"text": "Two rectangles that don't overlap"}, {"text": "Two rectangles that overlap"}, {"text": "One rectangle that covers extra space"}],
+        "answer": 0,
+        "hints": [
+          "If two parts overlap, some squares get counted twice. Is that OK?",
+          "Every square should be counted exactly once, and no extra space. Which split does that?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A floor plan has a kitchen of 24 square meters and a hall of 6 square meters side by side. What is the total area in square meters?",
+        "a": 24,
+        "b": 6,
+        "op": "+",
+        "options": [18, 30, 144],
+        "answer": 30,
+        "hints": [
+          "The kitchen and the hall don't overlap. What do you do with their two areas?",
+          "Count on 6 from 24."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A T shape is a 1 by 6 rectangle on top of a 3 by 2 rectangle. What is its area in square units?",
+        "options": [{"numeral": 9}, {"numeral": 18}, {"numeral": 12}],
+        "answer": 2,
+        "hints": [
+          "What is the area of the top part? What is the area of the bottom part?",
+          "Add the area of the top part and the area of the bottom part."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ella splits an L shape two ways with no overlaps. One way she gets 10 + 6. The other way she gets 8 + 8. Can both be right?",
+        "options": [{"text": "No, only one way can be right"}, {"text": "Yes, both give the same area"}],
+        "answer": 1,
+        "hints": [
+          "Add each pair. What is 10 + 6? What is 8 + 8?",
+          "The L shape didn't change. Should its area change when you split it a new way?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You split shapes into rectangles and added their areas.",
+        "offscreen": "Draw a floor plan of a room or a dream treehouse made of rectangles. Find its area."
+      }
+    ]
+  }
+}

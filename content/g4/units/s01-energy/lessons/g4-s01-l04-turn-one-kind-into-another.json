@@ -1,0 +1,125 @@
+{
+  "id": "g4-s01-l04",
+  "order": 4,
+  "title": "Turn one kind into another",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["4-PS3-4", "4-ESS3-1"],
+  "objective": "Your child designs, tests and improves a small windmill that turns moving air into lift, and compares how using coal, oil, wind and sun helps people and affects the Earth.",
+  "objectiveChild": "I can build a machine that changes one kind of energy into another, and compare where our energy comes from.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "A wooden skewer (an adult snips off the point)",
+    "A drinking straw that the skewer spins in easily",
+    "A cork or a ball of firm modeling clay",
+    "4 toothpicks and 2 index cards",
+    "1 meter of thread, a small paper cup and 10 paper clips",
+    "A stack of books and sticky tape",
+    "Scissors and a ruler",
+    "A big piece of stiff cardboard for fanning",
+    "A die",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "convert", "meaning": "To change from one form to another." },
+    { "word": "generator", "meaning": "A machine that turns motion into electric current." },
+    { "word": "fossil fuel", "meaning": "Coal, oil or natural gas, formed from living things over millions of years." },
+    { "word": "renewable", "meaning": "Not used up, because nature keeps supplying it, as with wind and sunlight." },
+    { "word": "turbine", "meaning": "A machine with blades that wind, water or steam can spin." },
+    { "word": "pollution", "meaning": "Something harmful put into the air, water or land." }
+  ],
+  "prerequisites": ["g4-s01-l02", "g4-s01-l03"],
+  "checks": [
+    {
+      "id": "g4-s01-l04-c1",
+      "prompt": "Put the windmill out. Say: 'Tell me how the energy changes as this works. Then make one change to improve it, and prove that it's better.'",
+      "lookFor": "Names the chain (moving air, spinning blades, lifted cup). Changes one thing, tests both versions the same way and compares.",
+      "ifNotYet": "Say the chain together with a finger on each part. Then offer two blades and ask 'How can we find out which is better, and be fair?'",
+      "standards": ["4-PS3-4"],
+      "milestone": "Builds, tests and improves a device that changes energy from one form to another."
+    },
+    {
+      "id": "g4-s01-l04-c2",
+      "prompt": "Say: 'A town can burn coal or build wind turbines. Tell me where each one gets its energy, one thing that's good about it and one thing it does to the Earth.'",
+      "lookFor": "Coal is dug from the ground, holds a lot of energy and works any time, but pollutes the air and can harm land. Wind isn't used up and makes no smoke, but it stops, and blades can kill birds and bats.",
+      "ifNotYet": "Make the two-sided table again with just these two rows, and fill it in together from the story of Samsø. Ask again in a few days.",
+      "standards": ["4-ESS3-1"],
+      "milestone": "Explains where energy and fuels come from and how using them affects the environment."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-s01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Turn one kind into another",
+        "instructions_parent": "Put the table and passage away. The windmill may stay out. In 6, take any true answers. In 8, look for a reason that fits a calm, sunny valley.",
+        "items": [
+          { "type": "problem", "text": "What does it mean to say that energy changes form? Give one example.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "In our windmill, what did the moving air's energy turn into?", "answer": "lines", "lines": 1 },
+          { "type": "match", "text": "Match each machine to what it mostly turns electric current into.", "left": ["lamp", "fan", "toaster"], "right": ["heat", "light", "motion"] },
+          { "type": "problem", "text": "Ben's windmill spins, but the cup doesn't rise. He makes the blades bigger, changes the thread and moves the books, and now it works. What can't Ben tell? What should he have done?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Where does coal come from? Why can it run out when wind can't?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Give one good thing and one harmful thing about using wind, and one of each about burning coal.", "answer": "none", "visual": { "kind": "table", "header": true, "rows": [["", "Good", "Harmful"], ["Wind", "", ""], ["Coal", "", ""]] } },
+          { "type": "problem", "text": "Draw a machine that turns the energy in moving water into light. Label each place where the energy changes.", "answer": "space", "space": 1.8 },
+          { "type": "problem", "text": "A town in a deep, calm valley has bright sun nearly every day. The mayor wants to copy Samsø exactly. What advice would you give, and why?", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "Machines change energy from one kind to another. Let's think about how.", "show": [{ "text": "in" }, { "text": "machine" }, { "text": "out" }] },
+      {
+        "type": "place",
+        "say": "Each machine runs on electric current. What does it mostly make?",
+        "items": [{ "text": "lamp" }, { "text": "fan" }, { "text": "toaster" }, { "text": "doorbell" }],
+        "spots": [{ "text": "sound" }, { "text": "heat" }, { "text": "light" }, { "text": "motion" }],
+        "answer": [2, 3, 1, 0],
+        "hints": ["What do you switch each one on for?", "One you see by, one you hear, one moves air and one browns bread."]
+      },
+      {
+        "type": "order",
+        "say": "Follow the energy from the wind to your lamp.",
+        "items": [{ "text": "Wind blows" }, { "text": "Blades spin" }, { "text": "A generator makes current" }, { "text": "A lamp lights up" }],
+        "hints": ["What does the wind push first?", "The generator has to be turned by something. Current comes before light."]
+      },
+      {
+        "type": "choose",
+        "say": "Your windmill is too slow. What is the best next step?",
+        "options": [{ "text": "Change one thing, then test it the same way" }, { "text": "Change everything at once" }, { "text": "Fan harder and call it fixed" }],
+        "answer": 0,
+        "hints": ["If it gets better, will you know why?", "A fair test has one change. Which choice has just one?"]
+      },
+      {
+        "type": "sort",
+        "say": "Will it run out, or will nature keep supplying it?",
+        "bins": [{ "text": "Can run out" }, { "text": "Keeps coming" }],
+        "items": [
+          { "text": "coal", "bin": 0 },
+          { "text": "wind", "bin": 1 },
+          { "text": "oil", "bin": 0 },
+          { "text": "sunlight", "bin": 1 },
+          { "text": "natural gas", "bin": 0 }
+        ],
+        "hints": ["Which ones took millions of years to form underground?", "Fossil fuels are used far faster than they form. Wind and sunlight arrive again and again."]
+      },
+      {
+        "type": "choose",
+        "say": "Which is a true problem with wind turbines?",
+        "options": [{ "text": "They fill the air with smoke" }, { "text": "They use up the wind" }, { "text": "They make no current when it is calm" }],
+        "answer": 2,
+        "hints": ["What does a windmill need so that it can turn?", "Nothing burns in a turbine, and the wind comes back. What happens on a still day?"]
+      },
+      {
+        "type": "choose",
+        "say": "What does burning coal add to the air that warms the Earth's climate?",
+        "options": [{ "text": "wind" }, { "text": "carbon dioxide" }, { "text": "electric current" }],
+        "answer": 1,
+        "hints": ["It is a gas you can't see.", "This gas traps heat. Coal, oil and natural gas all give it off when they burn."]
+      },
+      { "type": "done", "say": "You know how machines change energy!", "offscreen": "Find out one place your home's electricity comes from. What is good about it? What is a problem?" }
+    ]
+  }
+}

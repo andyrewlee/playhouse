@@ -1,0 +1,158 @@
+{
+  "id": "g3-w01-l05",
+  "order": 5,
+  "title": "Developing a topic with facts, definitions and details",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.3.2.b"],
+  "objective": "Your child develops each section of an informative piece with facts, definitions and details. Your child explains special words for the reader, adds details such as numbers, descriptions and examples that make a fact clearer, and keeps opinions out.",
+  "objectiveChild": "I can teach my topic with facts, explain special words with definitions and add details that make my facts clear.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The model piece Frogs: Two Lives in One in this lesson, copied or printed in large type",
+    "A kitchen tool such as a whisk, a ladle or a garlic press, in a paper bag",
+    "A ruler",
+    "Three highlighters in different colors",
+    "Index cards",
+    "Sticky notes",
+    "An envelope",
+    "Lined paper",
+    "A pencil",
+    "Your child's penguin mats and section from lesson 4",
+    "A nonfiction book about an animal, if you have one"
+  ],
+  "vocabulary": [
+    {"word": "fact", "meaning": "Something true that can be checked, in a book or by looking or measuring."},
+    {"word": "definition", "meaning": "A sentence that tells what a word means, so a reader who doesn't know the word can understand it."},
+    {"word": "detail", "meaning": "Extra information, such as a number, a description or an example, that makes a fact clearer."},
+    {"word": "develop", "meaning": "To build up a topic by adding more facts, definitions and details, so the reader learns more."},
+    {"word": "source", "meaning": "Where information comes from, such as a book, an expert or a trusted website a grown-up picks."}
+  ],
+  "prerequisites": ["g3-w01-l04"],
+  "checks": [
+    {
+      "id": "g3-w01-l05-c1",
+      "prompt": "Write this section on paper: 'Bats. Bats fly at night. Bats are cool.' Say: 'Develop this section. Take out anything that isn't a fact, add a definition of a special word and add two details.'",
+      "lookFor": "Takes out 'Bats are cool' as an opinion, keeps the fact, adds a definition (for example 'Bats are mammals. A mammal is an animal with fur or hair that feeds its babies milk.') and two details, such as what bats eat or where they sleep, that you can check together.",
+      "ifNotYet": "Highlight in three colors together: facts in one, words to define in another, places for a detail in the third. Ask 'What would a reader want to know next?'",
+      "standards": ["W.3.2.b"],
+      "milestone": "Removes the opinion and adds a definition and two details without help."
+    },
+    {
+      "id": "g3-w01-l05-c2",
+      "prompt": "Say: 'Pick one section from your plan in lesson 4 and write it out. Use at least three facts, one definition and one detail with a number or a description.'",
+      "lookFor": "A section with a heading, three or more facts that fit it, a definition of a word a reader might not know, and at least one detail that makes a fact clearer. No opinions.",
+      "ifNotYet": "Write the section's facts on cards first. Then ask for each card 'Is there a word your reader might not know? Can you tell how many, how big or what it looks like?'",
+      "standards": ["W.3.2.b"],
+      "milestone": "Writes a developed section with facts, a definition and a detail."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-w01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Developing a topic with facts, definitions and details",
+        "instructions_parent": "Read each item aloud if that helps. Your child circles the answers for 1 to 3 and 5, and writes the rest on the lines.",
+        "items": [
+          {"type": "choice", "text": "Nadia's report says, \"Spiders have eight legs.\" Fact or opinion?", "choices": ["fact", "opinion"]},
+          {"type": "choice", "text": "Nadia's report also says, \"Spiders are scary.\" Fact or opinion?", "choices": ["fact", "opinion"]},
+          {"type": "choice", "text": "Which sentence is a definition?", "choices": ["(a) \"A pond is a small body of still water.\"", "(b) \"Ponds are nice.\""]},
+          {"type": "problem", "text": "Hiro found an empty nest in the backyard maple. Write a definition of the word \"nest\" for a reader who doesn't know it.", "answer": "lines", "lines": 2},
+          {"type": "choice", "text": "Which detail makes this fact clearer: \"Elephants are big\"?", "choices": ["(a) \"An adult elephant can weigh more than a car.\"", "(b) \"I like elephants.\""]},
+          {"type": "problem", "text": "Which word in this sentence should the writer define? \"Bears hibernate in winter.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Add a detail with a number to this fact: \"A spider spins a web.\" (Hint: think about how many legs it uses, or how many threads.)", "answer": "lines", "lines": 2},
+          {"type": "write", "text": "Develop this thin section: \"Cats. Cats have whiskers. Cats are awesome.\" Take out the opinion, define one word and add two details.", "lines": 5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Frogs: Two Lives in One together before this game. Your child finds definitions, sorts facts from opinions, picks details that develop a fact and orders a paragraph.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Develop your topic with facts, definitions and details. A definition explains a word. A detail makes a fact clearer.",
+        "show": {"text": "Facts. Definitions. Details."}
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is a definition?",
+        "options": [{"text": "Frogs are fun to watch."}, {"text": "A tadpole is a young frog that lives in water."}, {"text": "I saw a frog last summer."}],
+        "answer": 1,
+        "hints": [
+          "A definition tells what a word means. Which sentence explains a word?",
+          "Look for a sentence that says a word is something."
+        ],
+        "praise": "Yes! It tells the reader exactly what a tadpole is."
+      },
+      {
+        "type": "sort",
+        "say": "Informative writing uses facts, not opinions. Sort these sentences about frogs.",
+        "bins": [{"text": "Fact"}, {"text": "Opinion"}],
+        "items": [
+          {"text": "Frogs lay their eggs in water.", "bin": 0},
+          {"text": "A frog catches insects with its sticky tongue.", "bin": 0},
+          {"text": "Frogs are the cutest animals.", "bin": 1},
+          {"text": "Tadpoles look silly.", "bin": 1}
+        ],
+        "hints": [
+          "Could you check it in a science book? Then it's a fact.",
+          "Could someone disagree with it? Then it's an opinion."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which detail best develops this fact: a frog's back legs are strong?",
+        "options": [{"text": "They help a frog jump far and swim fast."}, {"text": "Ponds can be muddy."}, {"text": "Some people keep fish as pets."}],
+        "answer": 0,
+        "hints": [
+          "A detail tells more about the same fact. Which one is about a frog's legs?",
+          "Which detail tells what the strong legs let a frog do?"
+        ],
+        "praise": "Right. That detail shows the reader why strong back legs matter."
+      },
+      {
+        "type": "choose",
+        "say": "The sentence is: the tadpole goes through metamorphosis. Which word should the writer define for the reader?",
+        "options": [{"text": "the"}, {"text": "goes"}, {"text": "metamorphosis"}],
+        "answer": 2,
+        "hints": [
+          "Which word would a reader who is new to frogs not know?",
+          "Which word is a special science word?"
+        ],
+        "praise": "Yes. A special word like that needs a definition, such as: a big change in body shape as an animal grows up."
+      },
+      {
+        "type": "order",
+        "say": "Put this paragraph in order: the fact first, then the definition, then a detail.",
+        "items": [
+          {"text": "Tadpoles breathe with gills."},
+          {"text": "Gills are body parts that let an animal breathe underwater."},
+          {"text": "Later, the tadpole grows lungs and can breathe air."}
+        ],
+        "hints": [
+          "Which sentence names the special word gills for the first time?",
+          "Which sentence explains what gills are? It comes right after the word is used."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence gives the reader the most exact detail?",
+        "options": [{"text": "Many frogs lay hundreds of eggs at a time."}, {"text": "Frogs lay eggs."}, {"text": "Eggs are interesting."}],
+        "answer": 0,
+        "hints": [
+          "An exact detail tells how many, how big or what kind. Which one tells how many?",
+          "Which sentence has a number word in it?"
+        ],
+        "praise": "Right. Hundreds tells the reader exactly how many, so the fact is clearer."
+      },
+      {
+        "type": "done",
+        "say": "You developed a topic with facts, definitions and details!",
+        "offscreen": "Teach a grown-up one fact about frogs, define one special word and add a detail."
+      }
+    ]
+  }
+}

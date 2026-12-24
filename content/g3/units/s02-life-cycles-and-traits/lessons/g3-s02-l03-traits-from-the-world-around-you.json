@@ -1,0 +1,122 @@
+{
+  "id": "g3-s02-l03",
+  "order": 3,
+  "title": "Traits from the world around you",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["3-LS3-2"],
+  "objective": "Your child compares lentils from one bag grown in light and in the dark, measures how they differ, and sees the pale ones turn green in the light. They use the evidence to explain that the environment can change traits, not only parents.",
+  "objectiveChild": "I can use evidence to explain how the world around a living thing can change its traits.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "Whole brown or green lentils",
+    "2 clear cups, with soil or paper towels",
+    "A dark cupboard and a bright window (start 7 days ahead)",
+    "A ruler, paper and crayons",
+    "A small sticker",
+    "A die"
+  ],
+  "vocabulary": [
+    { "word": "environment", "meaning": "Everything around a living thing, such as light, food, water, warmth and other creatures." },
+    { "word": "evidence", "meaning": "What you see or measure that helps show whether an idea is true." },
+    { "word": "chlorophyll", "meaning": "The green stuff in leaves that lets a plant use light to make food." },
+    { "word": "seedling", "meaning": "A very young plant that has just come up from a seed." }
+  ],
+  "prerequisites": ["g3-s02-l02"],
+  "checks": [
+    {
+      "id": "g3-s02-l03-c1",
+      "prompt": "Put both cups of lentils in front of your child. Say: 'Someone tells you these are two different kinds of plant. Use your evidence to show what really happened.'",
+      "lookFor": "Same bag, same day and same water, with only the light different, and the pale ones turned green when they were moved.",
+      "ifNotYet": "Let your child plant a new pair of cups and choose where each one goes. Ask each day, 'What's the same? What's different?'",
+      "standards": ["3-LS3-2"],
+      "milestone": "Uses evidence to explain that the environment can change traits."
+    },
+    {
+      "id": "g3-s02-l03-c2",
+      "prompt": "Say: 'A flamingo chick is gray. Its parents are pink. When it grows up and eats the same food they do, it turns pink too. A flamingo that doesn't get that food turns pale. What does this tell you about pink?'",
+      "lookFor": "The pink depends on food, which is part of the environment, as well as on being a flamingo.",
+      "ifNotYet": "Play the left hand, right hand game from Day 2 with five new traits a day, and ask 'How could we tell?' for one of them.",
+      "standards": ["3-LS3-2"],
+      "milestone": "Uses evidence to explain that the environment can change traits."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-s02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Traits from the world around you",
+        "instructions_parent": "Put the cups, the table and the reading away first. Your child works from memory; read a question aloud if that helps. In 7 and 8 there are several good answers. Look for a reason.",
+        "items": [
+          { "type": "problem", "text": "What does **environment** mean?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Two seeds come from the same plant. One is grown in a sunny window and one in a dark closet. Describe how each might look after a week.", "answer": "lines", "lines": 3 },
+          { "type": "choice", "text": "Which one was changed by its environment?", "choices": ["a flamingo that turns pink from its food", "a kitten born with four legs", "a tulip that grows tulip leaves"] },
+          { "type": "problem", "text": "A dog lost part of its ear in an accident. Will its puppies be born with part of an ear missing? Why or why not?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Ella watered plant A every day in the sun and plant B once a week in the shade. Plant A grew taller. She says, \"It was the sun.\" What is wrong with her test?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a Siamese cat that has lived in a very warm place all its life next to one from a cold place. Show how they might differ.", "answer": "space", "space": 1.8 },
+          { "type": "problem", "text": "Two puppies from the same litter went to different homes. A year later one is much heavier than the other. Give one reason from the environment and one reason they might have inherited.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A tree on a windy hilltop is short and leans to one side. Is that inherited, or did the wind do it? Plan a way to find out with seeds from that tree.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Traits can come from parents. The world around a living thing can change them too. Can you tell which is which?", "show": [{ "text": "parents" }, { "text": "environment" }] },
+      {
+        "type": "sort",
+        "say": "Where did this trait come from?",
+        "bins": [{ "text": "From parents" }, { "text": "From the environment" }],
+        "items": [
+          { "text": "a cat's scar", "bin": 1 },
+          { "text": "a zebra's stripes", "bin": 0 },
+          { "text": "a leaf turned yellow in the dark", "bin": 1 },
+          { "text": "a rabbit's long ears", "bin": 0 }
+        ],
+        "hints": ["Was it part of the plan it was born with, or did something happen to it?", "Stripes and long ears run in the family. Scars and lost light don't."]
+      },
+      {
+        "type": "choose",
+        "say": "Two lentils from one bag grow, one in a cupboard and one in a window. What will the cupboard one look like after a week?",
+        "options": [{ "text": "short and dark green" }, { "text": "tall, thin and pale" }, { "text": "just like the other one" }],
+        "answer": 1,
+        "hints": ["What is missing in a cupboard?", "It stretches to look for light, and it needs light to turn green."]
+      },
+      {
+        "type": "choose",
+        "say": "You move the pale plant to a sunny window. What will most likely happen?",
+        "options": [{ "text": "It starts to turn green" }, { "text": "It stays pale, because it is a pale kind" }, { "text": "It shrinks back to a seed" }],
+        "answer": 0,
+        "hints": ["Why was it pale to begin with?", "Its seed could always make green. It was only waiting for light."]
+      },
+      {
+        "type": "choose",
+        "say": "A dog gets a haircut, and then has puppies. What will their fur be like?",
+        "options": [{ "text": "short, because hers is short now" }, { "text": "no fur at all" }, { "text": "the kind of fur they inherit from their parents" }],
+        "answer": 2,
+        "hints": ["Did the haircut change the plan she passes on?", "Things that happen to a parent's body aren't handed down."]
+      },
+      {
+        "type": "choose",
+        "say": "Siamese cats grow dark fur where the skin is cool. Which part will be darkest?",
+        "options": [{ "text": "the belly" }, { "text": "the ears" }, { "text": "the back" }],
+        "answer": 1,
+        "hints": ["Which parts of you get cold first in winter?", "Look for the part that sticks out into the air."]
+      },
+      {
+        "type": "choose",
+        "say": "You want to know if light changes how seeds grow. What is the fairest test?",
+        "options": [
+          { "text": "Same seeds, same water, one cup in light and one in the dark" },
+          { "text": "Different seeds, one in light and one in the dark" },
+          { "text": "Same seeds, one with light and water and one with neither" }
+        ],
+        "answer": 0,
+        "hints": ["How many things should be different?", "Only the light should change. Keep the seeds and the water alike."]
+      },
+      { "type": "done", "say": "You know that parents aren't the whole story!", "offscreen": "Find something the world has changed, such as a leaning tree or a faded curtain. Say how you could prove what did it." }
+    ]
+  }
+}

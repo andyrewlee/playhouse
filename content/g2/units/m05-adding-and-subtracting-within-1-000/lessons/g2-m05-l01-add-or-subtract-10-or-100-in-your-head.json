@@ -1,0 +1,179 @@
+{
+  "id": "g2-m05-l01",
+  "order": 1,
+  "title": "Add or subtract 10 or 100 in your head",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.NBT.B.8", "MP7"],
+  "objective": "Your child adds or subtracts 10 or 100 to a number from 100 to 900 in their head, without counting by ones. They notice that adding or taking away 10 changes the tens digit and adding or taking away 100 changes the hundreds digit, and they handle the tricky ones that cross a hundred, such as 395 + 10 = 405.",
+  "objectiveChild": "I can add or take away 10 or 100 in my head.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "About 10 one-dollar bills, or paper slips marked $1",
+    "15 dimes, or paper circles marked 10¢",
+    "10 pennies",
+    "A bowl",
+    "A towel",
+    "Index cards with three-digit numbers",
+    "Eight action cards: two each of +10, -10, +100 and -100",
+    "The paper place-value pieces",
+    "9 sheets of paper labeled 100 to 900",
+    "A pencil and paper"
+  ],
+  "vocabulary": [
+    {"word": "mentally", "meaning": "In your head, without writing it down or counting on fingers."},
+    {
+      "word": "digit",
+      "meaning": "One of the signs 0 to 9 that we use to write numbers. 345 has three digits."
+    },
+    {
+      "word": "tens digit",
+      "meaning": "The middle digit of a three-digit number. It tells how many tens."
+    }
+  ],
+  "prerequisites": ["g2-m03-l03", "g2-m03-l05"],
+  "checks": [
+    {
+      "id": "g2-m05-l01-c1",
+      "prompt": "Write 374. Say: 'What is 10 more? What is 100 more? Try it in your head, without counting by ones.'",
+      "lookFor": "384 and 474, said quickly. Your child explains that 10 more changes the tens digit and 100 more changes the hundreds digit.",
+      "ifNotYet": "Build the number with place-value pieces each day for a week, add one tens strip or one hundred square, and say which digit changed. Then try again without the pieces.",
+      "standards": ["2.NBT.B.8"],
+      "milestone": "All checks right on one day, including one that crosses a hundred."
+    },
+    {
+      "id": "g2-m05-l01-c2",
+      "prompt": "Write 650. Say: 'What is 10 less? What is 100 less? How do you know?'",
+      "lookFor": "640 and 550, with a reason such as 'one ten went away, so the 5 tens became 4 tens'.",
+      "ifNotYet": "Play Flip and Change (in this lesson's hands-on activities) with only the -10 and -100 cards for a week.",
+      "standards": ["2.NBT.B.8"],
+      "milestone": "All checks right on one day, including one that crosses a hundred."
+    },
+    {
+      "id": "g2-m05-l01-c3",
+      "prompt": "Say: 'What is 298 + 10? What is 803 - 10?'",
+      "lookFor": "308 and 793. Your child explains that 9 tens and 1 more ten make a new hundred, and that 803 has no tens, so a hundred is broken into 10 tens first.",
+      "ifNotYet": "Build 298 and add a tens strip, then trade 10 tens for a hundred square. Do one crossing like this each day for a week.",
+      "standards": ["2.NBT.B.8"],
+      "milestone": "All checks right on one day, including one that crosses a hundred."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m05-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Add or subtract 10 or 100 in your head",
+        "instructions_parent": "Read the story problems aloud if that helps. Your child writes each answer without counting by ones. If they get stuck, ask \"Which coin are we adding, a dime or a dollar? Which digit changes?\" and let them check with coins.",
+        "items": [
+          {"type": "equation", "expression": "340 + 10 = ___"},
+          {"type": "equation", "expression": "340 + 100 = ___"},
+          {"type": "equation", "text": "Kofi has 615 cents and spends a dime. How many cents are left?", "expression": "615 - 10 = ___"},
+          {"type": "equation", "expression": "615 - 100 = ___"},
+          {"type": "equation", "expression": "278 + 10 = ___"},
+          {"type": "equation", "text": "A library has 902 books. 100 go to classrooms. How many stay?", "expression": "902 - 100 = ___"},
+          {"type": "equation", "expression": "490 + 10 = ___"},
+          {"type": "equation", "text": "Mei's puzzle has 703 pieces. 10 are lost. How many are left?", "expression": "703 - 10 = ___"},
+          {"type": "equation", "text": "Rafael's book has 856 pages. He has 100 to go. What page is he on?", "expression": "___ + 100 = 856"},
+          {"type": "problem", "text": "Nia says 395 + 10 = 3105. Is Nia right? Fix it.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Add 10 and only the tens digit goes up by 1. 345 plus 10 is 355.",
+        "show": {"text": "345 + 10 = 355"}
+      },
+      {
+        "type": "equation",
+        "say": "What is 462 plus 10?",
+        "a": 462,
+        "b": 10,
+        "op": "+",
+        "options": [463, 472, 562],
+        "answer": 472,
+        "hints": [
+          "Adding 10 adds one ten. Which digit tells the tens in 462?",
+          "The tens digit is 6. One more ten makes how many tens?"
+        ],
+        "praise": "You changed only the tens digit. No counting by ones!"
+      },
+      {
+        "type": "equation",
+        "say": "What is 538 plus 100?",
+        "a": 538,
+        "b": 100,
+        "op": "+",
+        "options": [548, 539, 638],
+        "answer": 638,
+        "hints": [
+          "Adding 100 adds one hundred. Which digit tells the hundreds?",
+          "The hundreds digit is 5. What digit comes after 5? The tens and ones stay the same."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 750 take away 10?",
+        "a": 750,
+        "b": 10,
+        "op": "-",
+        "options": [650, 740, 749],
+        "answer": 740,
+        "hints": [
+          "Taking away 10 takes away one ten. Which digit changes?",
+          "The tens digit is 5. What is one less than 5?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 821 take away 100?",
+        "a": 821,
+        "b": 100,
+        "op": "-",
+        "options": [721, 811, 921],
+        "answer": 721,
+        "hints": [
+          "Taking away 100 takes away one hundred. Which digit changes?",
+          "The hundreds digit is 8. Take one hundred away. The 2 and the 1 stay."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "286 plus what makes 386?",
+        "a": 286,
+        "b": 100,
+        "op": "+",
+        "unknown": "b",
+        "options": [1, 10, 100],
+        "answer": 100,
+        "hints": [
+          "Compare 286 and 386 digit by digit. Which digit changed?",
+          "Only the hundreds digit went up, by 1. What number do you add to make that happen?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 395 plus 10?",
+        "a": 395,
+        "b": 10,
+        "op": "+",
+        "options": [305, 396, 405],
+        "answer": 405,
+        "hints": [
+          "395 has 9 tens. Add one more ten. How many tens is that?",
+          "10 tens make a new hundred. How many hundreds now, and how many tens are left?"
+        ],
+        "praise": "You made a new hundred. That is the tricky kind!"
+      },
+      {
+        "type": "done",
+        "say": "You added and took away tens and hundreds in your head.",
+        "offscreen": "Pick a house number or a page number and say 10 more, 10 less, 100 more and 100 less."
+      }
+    ]
+  }
+}

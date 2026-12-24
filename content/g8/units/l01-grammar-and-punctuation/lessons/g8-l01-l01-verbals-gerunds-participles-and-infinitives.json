@@ -1,0 +1,136 @@
+{
+  "id": "g8-l01-l01",
+  "order": 1,
+  "title": "Verbals: gerunds, participles and infinitives",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.8.1.a"],
+  "objective": "Your child learns the three verbals, words made from verbs that do the job of another part of speech: gerunds are -ing words working as nouns (Skateboarding takes balance), participles are -ing, -ed or -en words working as adjectives (the frozen pond, a barking dog), and infinitives are to plus a verb, working as nouns, adjectives or adverbs (To win was the goal; a book to read; We left early to beat the traffic). They explain what each verbal does in a particular sentence and tell a verbal apart from the sentence's real verb.",
+  "objectiveChild": "I can find gerunds, participles and infinitives in a sentence and explain the job each one does.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Sticky notes",
+    "A marker",
+    "A dish towel",
+    "Three cereal bowls",
+    "A mug",
+    "Index cards",
+    "Lined paper",
+    "A pencil",
+    "A colored pencil",
+    "A family photo (printed or on a phone)"
+  ],
+  "vocabulary": [
+    {"word": "verbal", "meaning": "A word made from a verb that does a different job in the sentence, as a noun, an adjective or an adverb. It is not the sentence's main verb."},
+    {"word": "gerund", "meaning": "An -ing verbal that works as a noun: it can be a subject or an object. Swimming is my favorite sport."},
+    {"word": "participle", "meaning": "A verbal that works as an adjective and describes a noun. It usually ends in -ing, -ed or -en: a howling wind, a cracked screen, a stolen bike."},
+    {"word": "infinitive", "meaning": "To plus the base form of a verb (to run, to forgive). It can work as a noun, an adjective or an adverb."},
+    {"word": "verbal phrase", "meaning": "A verbal together with the words that go with it, all doing one job: Fixing old radios is Grandpa's hobby."}
+  ],
+  "prerequisites": ["g7-l01-l01"],
+  "checks": [
+    {
+      "id": "g8-l01-l01-c1",
+      "prompt": "Write: 'Running a marathon takes months of training.' Ask: 'Find the two verbals, name each one and tell me its job. Then find the real verb.'",
+      "lookFor": "Running a marathon is a gerund phrase working as the subject (a noun job). Training is also a gerund, the object of the preposition of (a noun job). The real verb is takes.",
+      "ifNotYet": "For a few days, your child underlines the real verb first in one sentence from a book, then hunts for any -ing word left over and asks, 'Is it naming a thing or describing one?'",
+      "standards": ["L.8.1.a"],
+      "milestone": "Secure: both gerunds named with their jobs, and takes named as the verb."
+    },
+    {
+      "id": "g8-l01-l01-c2",
+      "prompt": "Write: 'The team needed a player to guard the tall center.' and 'The coach blew the whistle to stop the game.' Ask: 'Both have an infinitive phrase. What job does each one do, and how can you prove it?'",
+      "lookFor": "To guard the tall center works as an adjective: it tells which player (or what kind of player). To stop the game works as an adverb: it tells why the coach blew the whistle. Proof is the question each phrase answers.",
+      "ifNotYet": "Play Verbal detective for a few days with two infinitive cards a day, asking 'which one?' and 'why?' for each before deciding.",
+      "standards": ["L.8.1.a"],
+      "milestone": "Secure: both jobs right, each proved with a question."
+    },
+    {
+      "id": "g8-l01-l01-c3",
+      "prompt": "Write three sentences: 'The barking dog woke us.' 'Barking at squirrels is the dog's hobby.' 'The dog is barking again.' Ask: 'Which barking is a participle, which is a gerund, and which is not a verbal at all? Explain each.'",
+      "lookFor": "In the first, barking is a participle: it describes the dog. In the second, barking (at squirrels) is a gerund: it is the subject. In the third, is barking is the real verb (a helping verb plus -ing), so it is not a verbal.",
+      "ifNotYet": "For a few days, your child writes one -ing word three ways (a participle, a gerund and a main verb with a helper) and labels each.",
+      "standards": ["L.8.1.a"],
+      "milestone": "Secure: all three right with a reason for each."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-l01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Verbals: gerunds, participles and infinitives",
+        "instructions_parent": "Your child works through the page and writes each answer on the lines. For 1 to 8, your child underlines each verbal in the sentence, then writes its type and its job on the line.",
+        "items": [
+          {"type": "info", "text": "For 1 to 8, underline each verbal, name it (gerund, participle or infinitive) and write its job."},
+          {"type": "problem", "text": "Reading before bed calms me down.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The howling wind kept us awake.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Amara went to the library to return two overdue books.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Kenji loves drawing comics for the school paper.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Bored by the forty-minute delay, the audience started to whisper.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Nadia has a three-minute speech to write tonight.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The stolen bike was found two blocks from the park.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "To become a pilot is Dev's dream.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write one sentence where flying is a gerund and one where flying is a participle.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Explain why \"The bus is leaving\" has no verbal.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A verbal is a verb doing another word's job. A gerund works as a noun, a participle works as an adjective, and an infinitive is to plus a verb.", "show": {"text": "Gerund: Hiking builds strength. Participle: The exhausted hikers rested. Infinitive: We hoped to reach the top."}},
+      {
+        "type": "choose",
+        "say": "Which sentence uses a gerund, an -ing word working as a noun?",
+        "options": [{"text": "Skateboarding takes balance."}, {"text": "Mia is skateboarding home."}, {"text": "The girl skateboarding past us waved."}],
+        "answer": 0,
+        "hints": ["A gerund names a thing, the way a noun does. In which sentence is the -ing word what the sentence is about?", "Ask what takes balance. If the answer is an -ing word, that word is a gerund."]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each sentence by the kind of verbal in it.",
+        "bins": [{"text": "Gerund: a noun job"}, {"text": "Participle: an adjective job"}, {"text": "Infinitive: to plus a verb"}],
+        "items": [
+          {"text": "Cooking dinner is my job.", "bin": 0},
+          {"text": "Ravi enjoys reading mysteries.", "bin": 0},
+          {"text": "Look at the cracked screen.", "bin": 1},
+          {"text": "A smiling baby waved at us.", "bin": 1},
+          {"text": "We packed water to drink.", "bin": 2},
+          {"text": "To finish first was Lena's goal.", "bin": 2}
+        ],
+        "hints": ["Find the word made from a verb. Does it start with to, does it describe a noun, or does it name a thing?", "Cracked and smiling describe nouns. Cooking and reading name activities. To drink and to finish start with to."]
+      },
+      {
+        "type": "choose",
+        "say": "In 'We stopped at the store to buy ice,' what job does to buy ice do?",
+        "options": [{"text": "It names a thing, like a noun."}, {"text": "It describes the store, like an adjective."}, {"text": "It tells why we stopped, like an adverb."}],
+        "answer": 2,
+        "hints": ["Which question does the phrase answer: what, which one, or why?", "Does it tell which store, or the reason for stopping?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence has a participle describing a noun?",
+        "options": [{"text": "We are freezing out here."}, {"text": "The frozen pond glittered."}, {"text": "To freeze water, put it outside."}],
+        "answer": 1,
+        "hints": ["A participle sits next to a noun and tells what kind. Which verb form describes a thing?", "Are, a helping verb, makes freezing part of the main verb. To freeze is an infinitive."]
+      },
+      {
+        "type": "choose",
+        "say": "In 'The kids are swimming in the lake,' is swimming a verbal?",
+        "options": [{"text": "Yes. It is a gerund."}, {"text": "Yes. It is a participle describing the kids."}, {"text": "No. It is part of the real verb, are swimming."}],
+        "answer": 2,
+        "hints": ["Look right before swimming. Is there a helping verb such as is, are or was?", "When a helping verb comes first, the -ing word is part of the sentence's main verb, not a verbal."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence uses an infinitive as its subject?",
+        "options": [{"text": "To forgive takes courage."}, {"text": "Mia wants to forgive Sam."}, {"text": "Mia has a reason to forgive Sam."}],
+        "answer": 0,
+        "hints": ["The subject is what the sentence is about, and it usually comes before the verb. In which sentence does the infinitive come before the verb?", "In the other two, Mia is the subject, and the infinitive comes after the verb."]
+      },
+      {"type": "done", "say": "You found gerunds, participles and infinitives and named the job each one does.", "offscreen": "Find one sentence in your book with a verbal. Name it and say its job."}
+    ]
+  }
+}

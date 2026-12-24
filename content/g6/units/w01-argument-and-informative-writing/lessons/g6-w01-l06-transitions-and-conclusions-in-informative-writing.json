@@ -1,0 +1,170 @@
+{
+  "id": "g6-w01-l06",
+  "order": 6,
+  "title": "Transitions and conclusions in informative writing",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.6.2.c", "W.6.2.f"],
+  "objective": "Your child uses transitions that fit the relationship between ideas in an informative piece: first, next and finally for a sequence; because and as a result for cause and effect; in contrast, similarly and unlike for comparisons; and for example for an example. Your child ends the piece with a concluding statement or section that follows from the information: it sums up the key points and may say why they matter, with no new facts and no opinion.",
+  "objectiveChild": "I can use transitions that show how my ideas connect and write a conclusion that follows from the information I explained.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The model piece From River to Faucet: How Cities Clean Drinking Water in this lesson, printed in large type",
+    "A clear jar or glass with a lid or plate to cover it",
+    "A spoonful of garden soil",
+    "Index cards",
+    "A marker",
+    "Highlighters in four colors",
+    "Lined paper",
+    "A pencil",
+    "Your child's informative piece from lessons 4 and 5"
+  ],
+  "vocabulary": [
+    {"word": "transition", "meaning": "A word, phrase or clause that shows how one idea connects to the next."},
+    {"word": "sequence", "meaning": "The order in which steps or events happen."},
+    {"word": "cause and effect", "meaning": "One thing (the cause) makes another thing (the effect) happen."},
+    {"word": "similarly", "meaning": "In the same way; it shows that two things are alike."},
+    {"word": "in contrast", "meaning": "On the other hand; it shows that two things are different."},
+    {"word": "concluding section", "meaning": "The last part of an informative piece. It sums up the key information and may say why it matters, with nothing new."}
+  ],
+  "prerequisites": ["g6-w01-l05", "g6-w01-l03"],
+  "checks": [
+    {
+      "id": "g6-w01-l06-c1",
+      "prompt": "Write these sentences on paper: 'Sunlight looks white. It is made of many colors. Sunlight enters a raindrop. It bends. Each color bends by a different amount. The colors spread apart. We see a rainbow.' Say: 'Rewrite this so the ideas are linked, with at least four transitions of at least two different kinds.'",
+      "lookFor": "At least four transitions that fit, of two or more kinds, such as 'Although sunlight looks white, it is actually made of many colors. When sunlight enters a raindrop, it bends. Because each color bends by a slightly different amount, the colors spread apart. As a result, we see a rainbow.' Your child can name the relationship each one shows.",
+      "ifNotYet": "Lay out transition cards sorted by job: order, cause and effect, contrast, example. Between each pair of sentences, ask 'What's the relationship: does one come after, cause, or differ from the other?' and choose a card for that job.",
+      "standards": ["W.6.2.c"],
+      "milestone": "Links ideas with transitions that fit the relationship between them."
+    },
+    {
+      "id": "g6-w01-l06-c2",
+      "prompt": "Read aloud Messages on a Wire from lesson 5 without its last paragraph. Say: 'Write a new concluding section for Kai's report. No opinions and no new facts.'",
+      "lookFor": "A concluding section that follows from the information: it sums up all three sections (what the telegraph was, how it worked, how it changed communication), may say why it matters, and adds no new facts and no opinion.",
+      "ifNotYet": "Your child reads each heading aloud and says one sentence about each section from memory. Write the three sentences down, then your child joins them into a short paragraph and adds one sentence about why the telegraph mattered.",
+      "standards": ["W.6.2.f"],
+      "milestone": "Writes a concluding section that wraps up every section with nothing new and no opinion."
+    },
+    {
+      "id": "g6-w01-l06-c3",
+      "prompt": "Say: 'Revise your informative piece from lessons 4 and 5. Add transitions inside each section and between sections, at least five in all of at least three kinds, then write a concluding section.'",
+      "lookFor": "At least five transitions that fit, of at least three kinds, with at least one linking two sections, and a concluding section that sums up every section, may say why the topic matters, and adds no new facts and no opinion.",
+      "ifNotYet": "Your child writes one transition on a sticky note at the start of each section that connects it to the section before. Then they touch each heading and say one sentence about it before writing the conclusion.",
+      "standards": ["W.6.2.c", "W.6.2.f"],
+      "milestone": "Completes an informative piece with clear transitions and a concluding section, without help."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-w01-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Transitions and conclusions in informative writing",
+        "instructions_parent": "Read each item aloud with your child; they fill the blanks and write the answers. Item 10 is done on their own informative piece, read aloud to you.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "What kind of relationship does as a result show?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Name two transitions that show order.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fill the blank with similarly or in contrast: \"Frogs lay their eggs in water. ___, turtles lay their eggs on land.\"", "answer": "none"},
+          {"type": "problem", "text": "Fill the blank with because or for example: \"Some animals change color with the seasons. ___, the arctic fox's fur turns white in winter.\"", "answer": "none"},
+          {"type": "problem", "text": "Fill the blank with similarly or in contrast: \"Bats use sound to find insects in the dark. ___, dolphins use sound to find fish in murky water.\"", "answer": "none"},
+          {"type": "problem", "text": "Nadia saw ice on the pond at the park and wrote these notes. Link them with at least two transitions: \"Ice forms on top of a pond. Ice is lighter than liquid water. Fish can survive under the ice all winter.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What's wrong with how Arjun ended a report on the solar system? \"That was the solar system. Also, Pluto used to be called a planet.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What's wrong with this conclusion for a report on how vaccines work? \"Vaccines are the best invention in history.\"", "answer": "lines", "lines": 2},
+          {"type": "write", "text": "Hana's report has the sections What Is a Tornado?, How Tornadoes Form and Staying Safe in a Tornado. Write a concluding section for it.", "lines": 5},
+          {"type": "oral", "text": "Finish your own informative piece and read it aloud. Point to each transition and name its job."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read From River to Faucet together before this game. Your child puts the water treatment steps in order, chooses transitions for cause and effect and for contrast, sorts transitions by job and chooses and judges conclusions.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Transitions show sequence, cause and effect, comparison and contrast, and examples.",
+        "show": {"text": "first   as a result   in contrast   for example"}
+      },
+      {
+        "type": "order",
+        "say": "Put the steps for cleaning drinking water in the order Rosa explains them.",
+        "items": [
+          {"text": "Add chemicals that stick to dirt"},
+          {"text": "Mix gently so clumps called floc form"},
+          {"text": "Let the heavy floc sink to the bottom"},
+          {"text": "Filter the water through sand, gravel and charcoal"},
+          {"text": "Add chlorine to kill the germs that remain"}
+        ],
+        "hints": [
+          "Clumps can't form until something sticks to the dirt. What comes first?",
+          "Germs are killed at the very end, so the water stays safe in the pipes. What comes just before that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The floc is heavy. Blank, it sinks to the bottom of the tank. Which transition fits the blank?",
+        "options": [{"text": "As a result"}, {"text": "In contrast"}, {"text": "For example"}],
+        "answer": 0,
+        "hints": [
+          "Does the floc sink because it is heavy, or is sinking different from being heavy?",
+          "Which transition shows an effect?"
+        ],
+        "praise": "Yes. Being heavy causes the floc to sink, so as a result fits."
+      },
+      {
+        "type": "choose",
+        "say": "Water from rivers and lakes collects soil and germs from the land. Blank, groundwater is filtered naturally as it seeps through soil. Which transition fits the blank?",
+        "options": [{"text": "Similarly"}, {"text": "In contrast"}, {"text": "Finally"}],
+        "answer": 1,
+        "hints": [
+          "Are the two kinds of water being described as alike or as different?",
+          "One collects dirt, and one is cleaned by the soil. Which transition shows a difference?"
+        ],
+        "praise": "Right. In contrast shows that groundwater is different from river water."
+      },
+      {
+        "type": "sort",
+        "say": "Does each transition show order, or show that things are alike or different?",
+        "bins": [{"text": "Shows order"}, {"text": "Shows alike or different"}],
+        "items": [
+          {"text": "next", "bin": 0},
+          {"text": "finally", "bin": 0},
+          {"text": "similarly", "bin": 1},
+          {"text": "unlike", "bin": 1}
+        ],
+        "hints": [
+          "Which words could you use to number the steps of a recipe?",
+          "Similarly means in the same way, and unlike means different from."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the best concluding section for Rosa's report?",
+        "options": [{"text": "Clean tap water is the result of careful science. Step by step, treatment plants clump dirt, let it settle, filter the water and kill germs, so water from a river or an aquifer is safe by the time it reaches the faucet."}, {"text": "Everyone should drink eight glasses of water a day."}, {"text": "Also, some cities add fluoride to their water to protect teeth."}],
+        "answer": 0,
+        "hints": [
+          "An informative conclusion wraps up the information. Which choice talks about the steps Rosa explained?",
+          "Which choice adds no opinion and no new fact?"
+        ],
+        "praise": "Yes. It sums up the steps and says why they matter, with nothing new."
+      },
+      {
+        "type": "choose",
+        "say": "What is wrong with this ending for Rosa's report? That's how water gets cleaned. The end.",
+        "options": [{"text": "It gives an opinion."}, {"text": "It doesn't sum up any of the information or say why it matters."}, {"text": "It adds a new fact."}],
+        "answer": 1,
+        "hints": [
+          "Does the ending mention any step, or John Snow, or the two kinds of water?",
+          "A conclusion should follow from the information. What does this one leave the reader with?"
+        ],
+        "praise": "Right. It stops instead of wrapping up what the reader learned."
+      },
+      {
+        "type": "done",
+        "say": "You linked ideas with transitions and picked a conclusion that follows from the information!",
+        "offscreen": "Explain to a grown-up how you get ready for bed, using first, next, because and finally, then sum it up in one sentence."
+      }
+    ]
+  }
+}

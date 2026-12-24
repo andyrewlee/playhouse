@@ -1,0 +1,207 @@
+{
+  "id": "k3-c01-l08",
+  "order": 8,
+  "title": "The guessing machine: how talking computers guess words",
+  "strand": "world",
+  "domain": "Extra: Computer Science and AI",
+  "week": 24,
+  "standards": ["PK.CS", "RF.K.2.a", "SL.K.3"],
+  "objective": "Your child learns how talking computers (chatbots and voice helpers) make sentences: they guess the next word from lots of words they have seen before. Your child guesses the last word of familiar rhymes (hearing rhymes, RF.K.2a), learns that a guess can sound sure and still be wrong, and practices checking a claim by asking a grown-up or looking it up together (asking questions to get information, SL.K.3). The computer is a machine, not a living thing.",
+  "objectiveChild": "I can guess the next word in a rhyme, and I know a talking computer guesses words too, so we check what it says.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "A favorite nursery rhyme book, or the rhymes in this lesson",
+    "A shoebox or tissue box with a face drawn on it (the 'guessing machine')",
+    "6 index cards and crayons, or the syllable and rhyme cards",
+    "Paper and a crayon for points"
+  ],
+  "manipulatives": ["k3-pr-syllable-rhyme-cards"],
+  "vocabulary": [
+    {"word": "guess", "meaning": "An answer when you are not sure. A guess can be wrong."},
+    {"word": "rhyme", "meaning": "Words that end with the same sound, like star and car."},
+    {"word": "check", "meaning": "Find out if something is really true, by asking or looking."},
+    {
+      "word": "alive",
+      "meaning": "Living things grow, eat and breathe, like dogs, people and trees. A computer is not alive."
+    }
+  ],
+  "checks": [
+    {
+      "id": "k3-c01-l08-c1",
+      "prompt": "'Twinkle, twinkle, little...'",
+      "lookFor": "Star.",
+      "ifNotYet": "Play the rhyme and 'catch the machine' games a few more times, keeping to rhymes your child knows well.",
+      "standards": ["PK.CS", "RF.K.2.a", "SL.K.3"],
+      "milestone": "4 of 4, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-c01-l08-c2",
+      "prompt": "'Do star and car rhyme?' Then 'Do moon and cat rhyme?'",
+      "lookFor": "Yes, then no.",
+      "ifNotYet": "Play the rhyme and 'catch the machine' games a few more times, keeping to rhymes your child knows well.",
+      "standards": ["PK.CS", "RF.K.2.a", "SL.K.3"],
+      "milestone": "4 of 4, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-c01-l08-c3",
+      "prompt": "In a robot voice: 'Cats can fly.' 'Is that true? How could we check?'",
+      "lookFor": "No; ask a grown-up or look in a book.",
+      "ifNotYet": "Play the rhyme and 'catch the machine' games a few more times, keeping to rhymes your child knows well.",
+      "standards": ["PK.CS", "RF.K.2.a", "SL.K.3"],
+      "milestone": "4 of 4, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-c01-l08-c4",
+      "prompt": "'Is a talking computer alive?'",
+      "lookFor": "No, it is a machine.",
+      "ifNotYet": "Play the rhyme and 'catch the machine' games a few more times, keeping to rhymes your child knows well.",
+      "standards": ["PK.CS", "RF.K.2.a", "SL.K.3"],
+      "milestone": "4 of 4, or 3 of 4 with a quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-c01-l08.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The Guessing Machine",
+        "instructions_parent": "Read each part to your child. They circle the word that comes next in the rhyme, then draw lines between the pictures that rhyme. In the box, they draw something that is not alive, like a robot or a phone.",
+        "items": [
+          {
+            "type": "circle-picture",
+            "prompt": "Twinkle, twinkle, little... Circle what comes next.",
+            "pictures": ["car", "star", "cake"]
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Draw a line between the pictures that rhyme.",
+            "left": ["pic:star", "pic:moon", "pic:boat"],
+            "right": ["pic:goat", "pic:car", "pic:spoon"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw something that is not alive, like a robot or a phone.",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-syllable-rhyme-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "next-word",
+        "say": "Guess the next word, like a talking computer does. Twinkle, twinkle, little... what comes next?",
+        "words": "Twinkle, twinkle, little",
+        "options": [{"picture": "car"}, {"picture": "star"}, {"picture": "cake"}],
+        "answer": 1,
+        "hints": ["Sing it: twinkle, twinkle, little...", "It shines in the sky at night."]
+      },
+      {
+        "type": "next-word",
+        "say": "Jack and Jill went up the... what comes next?",
+        "words": "Jack and Jill went up the",
+        "options": [{"picture": "hill"}, {"picture": "bus"}, {"picture": "cat"}],
+        "answer": 0,
+        "hints": ["Where did Jack and Jill go up to get water?"]
+      },
+      {
+        "type": "next-word",
+        "say": "Hickory, dickory, dock. The mouse ran up the... what comes next?",
+        "words": "Hickory, dickory, dock. The mouse ran up the",
+        "options": [{"picture": "dog"}, {"picture": "tree"}, {"picture": "clock"}],
+        "answer": 2,
+        "hints": ["Dock... what rhymes with dock?", "It goes tick, tock."]
+      },
+      {
+        "type": "next-word",
+        "say": "Hey diddle diddle, the cow jumped over the... what comes next?",
+        "words": "Hey diddle diddle, the cow jumped over the",
+        "options": [{"picture": "moon"}, {"picture": "sun"}, {"picture": "car"}],
+        "answer": 0,
+        "hints": ["It is up in the sky at night."]
+      },
+      {
+        "type": "next-word",
+        "say": "Row, row, row your... what comes next?",
+        "words": "Row, row, row your",
+        "options": [{"picture": "goat"}, {"picture": "boat"}, {"picture": "bike"}],
+        "answer": 1,
+        "robot": "Goat rhymes with boat, but the song says boat. A guessing machine can pick a word that sounds right and still be wrong, so we check.",
+        "hints": ["What do you row on the water?", "Goat rhymes, but does a goat go on the water?"]
+      },
+      {
+        "type": "choose",
+        "say": "A talking computer said something. Is it true? Let's check. A talking computer says: 'Cats can fly.' Is that true?",
+        "options": [{"picture": "thumbs-up", "text": "Yes"}, {"picture": "no-sign", "text": "No"}],
+        "answer": 1,
+        "hints": ["Have you ever seen a cat fly?", "Cats have legs and fur, no wings."]
+      },
+      {
+        "type": "choose",
+        "say": "A talking computer says: 'Fish live in water.' Is that true?",
+        "options": [{"picture": "thumbs-up", "text": "Yes"}, {"picture": "no-sign", "text": "No"}],
+        "answer": 0,
+        "hints": ["Where do fish swim?"]
+      },
+      {
+        "type": "choose",
+        "say": "A talking computer sounds very sure. Does that mean it is always right?",
+        "options": [{"picture": "thumbs-up", "text": "Yes"}, {"picture": "no-sign", "text": "No"}],
+        "answer": 1,
+        "hints": [
+          "Did our guessing machine ever sound sure and get it wrong?",
+          "Sounding sure is not the same as being right. We check."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You are not sure if something a computer said is true. What can you do?",
+        "options": [
+          {"picture": "kid", "text": "Ask a grown-up"},
+          {"picture": "sleep", "text": "Go to sleep"},
+          {"picture": "no-sign", "text": "Nothing"}
+        ],
+        "answer": 0,
+        "hints": ["Who can help us find out if it's true?"]
+      },
+      {
+        "type": "choose",
+        "say": "Rhyme time. Which one rhymes with star?",
+        "options": [{"picture": "car"}, {"picture": "sun"}, {"picture": "dog"}],
+        "answer": 0,
+        "hints": ["Say them: star, car. Star, sun. Which sounds the same at the end?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one rhymes with moon?",
+        "options": [{"picture": "spoon"}, {"picture": "cat"}, {"picture": "bus"}],
+        "answer": 0,
+        "hints": ["Say them: moon, spoon. Moon, cat. Which ends the same?"]
+      },
+      {
+        "type": "sort",
+        "say": "Alive or not alive? A computer is a machine.",
+        "bins": [{"text": "Alive"}, {"text": "Not alive"}],
+        "items": [
+          {"picture": "dog", "bin": 0},
+          {"picture": "robot", "bin": 1},
+          {"picture": "tree", "bin": 0},
+          {"picture": "phone", "bin": 1},
+          {"picture": "kid", "bin": 0},
+          {"picture": "car", "bin": 1}
+        ],
+        "hints": [
+          "Does it grow and eat? Then it is alive.",
+          "Does a robot eat and grow? Where does it go?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Catch the Guessing Machine: You are the guessing machine. Say rhymes and stop before the last word, then guess it in a very sure robot voice. Get some right and some silly. Your child shouts 'Let's check!' and says the right word. Then swap: your child is the machine."
+      }
+    ]
+  }
+}

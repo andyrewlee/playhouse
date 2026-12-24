@@ -1,0 +1,167 @@
+{
+  "id": "g6-m02-l02",
+  "order": 2,
+  "title": "Finding a percent of a quantity",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.RP.A.3.c", "MP4"],
+  "objective": "Your child finds a percent of a quantity as a rate per 100: 30% of 80 means 30/100 × 80, which is 24. They use double number lines and tape diagrams, build percents from benchmarks (10% of 80 is 8, so 30% is 24; 35% is 25% plus 10%), and find percents greater than 100% (150% of 40 is 60) in real problems about discounts, tips and surveys.",
+  "objectiveChild": "I can find a percent of a number with a double number line, benchmarks or multiplication.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "About 90 dried beans, pasta pieces or cereal",
+    "A bowl and a cup",
+    "Index cards and a marker",
+    "A strip of paper about 60 cm long",
+    "A restaurant receipt or store flyer, if you have one",
+    "A ruler",
+    "Colored pencils",
+    "A die",
+    "Paper and a pencil",
+    "A calculator for checking, if you have one"
+  ],
+  "vocabulary": [
+    {"word": "percent of a quantity", "meaning": "A part of an amount, found as a rate per 100. 30% of 80 means 30/100 × 80."},
+    {"word": "double number line", "meaning": "Two number lines drawn together, one for percents and one for the amount, where numbers that line up go together."},
+    {"word": "tape diagram", "meaning": "A bar split into equal parts to show how a whole is shared."},
+    {"word": "discount", "meaning": "The amount taken off a price. A 15% discount on $40 takes off $6."}
+  ],
+  "prerequisites": ["g6-m02-l01", "g5-m06-l02"],
+  "checks": [
+    {
+      "id": "g6-m02-l02-c1",
+      "prompt": "Say: 'What is 40% of 75? Show me with a double number line or a tape diagram.'",
+      "lookFor": "30. A tape of 75 split into 10 parts of 7.5 has 4 parts shaded, 4 × 7.5 = 30. Or 40/100 × 75 = 3,000/100 = 30. Or 20% is 15, so 40% is 30.",
+      "ifNotYet": "Find 10% first: 'Split 75 into 10 equal parts. How big is each part?' Then take 4 parts. Do one percent with a tape diagram each day for a week, then ask again.",
+      "standards": ["6.RP.A.3.c", "MP4"],
+      "milestone": "All checks right on one day, with a model or the steps for each."
+    },
+    {
+      "id": "g6-m02-l02-c2",
+      "prompt": "Say: 'A $60 jacket is 35% off. How much money do you save? How much do you pay?'",
+      "lookFor": "You save $21 and pay $39. 10% of 60 is 6, so 30% is 18; 5% is 3; 18 + 3 = 21. Then 60 - 21 = 39.",
+      "ifNotYet": "Ask 'What is 10% of 60? What is half of that?' Build 35% from 10%, 10%, 10% and 5%. Read one sale sign together each day for a week, then ask again.",
+      "standards": ["6.RP.A.3.c"],
+      "milestone": "All checks right on one day, with a model or the steps for each."
+    },
+    {
+      "id": "g6-m02-l02-c3",
+      "prompt": "Say: 'Find 120% of 45. Before you work it out, tell me whether the answer will be more or less than 45, and why.'",
+      "lookFor": "More than 45, because 120% is more than the whole. 100% is 45 and 20% is 9, so 120% is 54.",
+      "ifNotYet": "Draw a double number line from 0% to 100% matched with 0 to 45, then extend it past 100%. Ask 'Where does 120% go?' Ask again on a new day.",
+      "standards": ["6.RP.A.3.c"],
+      "milestone": "All checks right on one day, with a model or the steps for each."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Finding a percent of a quantity",
+        "instructions_parent": "Your child writes each answer in the box and shows a double number line, a tape diagram or the steps in the work space. The tables in problems 8 and 10 start from 100%; they can fill in the 10% and 5% columns to build the answer.",
+        "items": [
+          {"type": "problem", "text": "50% of 48", "answer": "box", "big": true, "work": 0.5},
+          {"type": "problem", "text": "10% of 350", "answer": "box", "big": true, "work": 0.5},
+          {"type": "problem", "text": "1% of 900", "answer": "box", "big": true, "work": 0.5},
+          {"type": "problem", "text": "25% of 36", "answer": "box", "big": true, "work": 0.6},
+          {"type": "problem", "text": "Malik says 30% of 70 is 40, because 70 minus 30 is 40. Is Malik right? Find 30% of 70.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "An $80 bike helmet has 5% sales tax. How much is the tax?", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Rohan has finished 75% of the 120 levels in a video game. How many levels is that?", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Amara's family leaves a 15% tip on a $40 meal. How much is the tip?", "answer": "box", "visual": {"kind": "table", "rows": [["percent", "100%", "10%", "5%", "15%"], ["dollars", "$40", "", "", ""]], "header": false, "min_cell": 0.7}},
+          {"type": "problem", "text": "Zara's class sold 120% of its goal of 50 raffle tickets. How many tickets did the class sell?", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "A school has 520 students, and 65% of them walk to school. How many students walk?", "answer": "box", "work": 0.4, "visual": {"kind": "table", "rows": [["percent", "100%", "50%", "10%", "5%", "65%"], ["students", "520", "", "", "", ""]], "header": false, "min_cell": 0.7}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "30% of 80 means 30/100 × 80. Split 80 into 10 equal parts of 8. Each part is 10%, so 30% is 3 parts, which is 24.", "show": [{"text": "30% of 80"}, {"text": "10% of 80 = 8"}, {"text": "30% of 80 = 24"}]},
+      {
+        "type": "equation",
+        "say": "What is 10% of 80? Divide 80 by 10.",
+        "a": 80,
+        "b": 10,
+        "op": "÷",
+        "options": [8, 70, 800],
+        "answer": 8,
+        "hints": [
+          "10% means 10 out of 100, which is one tenth. What is one tenth of 80?",
+          "Split 80 into 10 equal parts. How big is each part?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Each tenth of the amount is 8. Take 3 of those tenths. How much is that?",
+        "a": 3,
+        "b": 8,
+        "op": "×",
+        "options": [11, 24, 38],
+        "answer": 24,
+        "hints": [
+          "You are taking 3 equal parts. How big is each part?",
+          "3 groups of 8. Count 8, 16, then one more 8."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 25% of 64?",
+        "options": [{"text": "25"}, {"text": "16"}, {"text": "39"}],
+        "answer": 1,
+        "hints": [
+          "25% is a benchmark. What fraction is 25 out of 100?",
+          "25% is 1/4. Split 64 into 4 equal parts. How big is one part?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A $40 shirt is 15% off. How many dollars do you save?",
+        "options": [{"text": "$15"}, {"text": "$34"}, {"text": "$6"}],
+        "answer": 2,
+        "hints": [
+          "Find 10% of $40 first. Then find 5%, which is half of 10%.",
+          "10% of $40 is $4 and 5% is $2. Add them to get 15%."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "This line counts 0 to 60 in steps of 10% of 60. Find the missing numbers.",
+        "from": 0,
+        "to": 60,
+        "step": 6,
+        "missing": [18, 42],
+        "options": [18, 20, 40, 42],
+        "hints": [
+          "10% of 60 is 6, so each jump is 6. What comes after 12?",
+          "Start at 0 and count up by 6, touching each mark as you go. Which marks have no number?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 150% of 40?",
+        "options": [{"text": "60"}, {"text": "20"}, {"text": "190"}],
+        "answer": 0,
+        "hints": [
+          "150% is 100% and 50% more. What is 100% of 40?",
+          "100% of 40 is 40 and 50% of 40 is 20. Add them."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these amounts in order from least to greatest.",
+        "items": [{"text": "10% of 90"}, {"text": "50% of 20"}, {"text": "25% of 48"}, {"text": "200% of 7"}],
+        "hints": [
+          "Work out each one first. 10% of 90 is 9. What is half of 20?",
+          "25% of 48 is 12 and 200% of 7 is 14. Now order 9, 10, 12 and 14."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found percents of numbers by finding 10%, 25% or 50% first and building from there.",
+        "offscreen": "Next time you see a sale sign or a tip line on a receipt, find 10% of the price in your head, then work out the real percent."
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "g2-h01-l04",
+  "order": 4,
+  "title": "People who made their town better",
+  "strand": "history",
+  "domain": "Civics",
+  "standards": ["D2.Civ.14.K-2"],
+  "objective": "Your child gets a wheeled toy up a curb without lifting it, then learns how students in Berkeley won ramps at street corners. They describe three times people improved their communities and what those people did that was alike.",
+  "objectiveChild": "I can tell how people made their towns better, long ago and not so long ago.",
+  "durationMin": 25,
+  "sessions": 3,
+  "materials": [
+    "A toy with wheels",
+    "Two thick books of the same height",
+    "Stiff cardboard, long and short pieces",
+    "Tape and a ruler",
+    "Paper and a pencil",
+    "A die and 5 coins"
+  ],
+  "vocabulary": [
+    { "word": "community", "meaning": "The people who live in a place and share it." },
+    { "word": "curb cut", "meaning": "A small ramp where a sidewalk meets the street." },
+    { "word": "wheelchair", "meaning": "A chair with wheels that a person uses to get around." },
+    { "word": "improve", "meaning": "To make better." }
+  ],
+  "prerequisites": ["g2-h01-l03"],
+  "checks": [
+    {
+      "id": "g2-h01-l04-c1",
+      "prompt": "Say: 'Tell me about two times when people made their town better. What was the problem each time, and what did they do?'",
+      "lookFor": "Two true stories, each with a problem and an action, such as fires and a club with buckets, or high curbs and students who asked the city council.",
+      "ifNotYet": "Tell one story a day with three small drawings: the problem, the people, the change. The next day, let your child tell it from the drawings.",
+      "standards": ["D2.Civ.14.K-2"],
+      "milestone": "Describes how people improved their communities at different times."
+    },
+    {
+      "id": "g2-h01-l04-c2",
+      "prompt": "Go to a place that is hard to use, such as a heavy door or a high shelf. Say: 'Who is this hard for? If you wanted to change it for everybody, how would you start?'",
+      "lookFor": "Names a person or group it is hard for, and a sensible first step, such as asking them, getting others to help or telling whoever is in charge.",
+      "ifNotYet": "Roll the wheeled toy along with you on errands for a few days, and stop wherever it gets stuck. Ask 'Who could fix this?'",
+      "standards": ["D2.Civ.14.K-2"],
+      "milestone": "Suggests how people could improve a place today."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-h01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "People who made their town better",
+        "instructions_parent": "Put the cards and passage away first. In 6, look for something both groups did, not just the names. In 7, any real step counts.",
+        "items": [
+          { "type": "problem", "text": "What is a curb cut?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "What problem did Ed Roberts and his friends have?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Who did they ask to fix it?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Name two kinds of people, besides people in wheelchairs, who use curb cuts.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Put these in order from longest ago to newest: curb cuts in Berkeley, Franklin's fire company, Peterborough's town library.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Think of any two of those groups. What did they do that was the same?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "The water fountain in the park is too high for little kids. Write two things people could do to change that.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a place with a problem and the same place after somebody fixed it. Write who it helps.", "answer": "space", "space": 2.0 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Towns get better when people notice a problem and do something about it.", "show": [{ "text": "notice" }, { "text": "ask" }, { "text": "change" }] },
+      { "type": "choose", "say": "A sidewalk ends in a high step. Who would find it hardest to cross?", "options": [{ "text": "a person who uses a wheelchair" }, { "text": "a person who is jogging" }, { "text": "a person with a hat" }], "answer": 0, "hints": ["Who needs smooth ground to move?", "Wheels can't climb a step."] },
+      { "type": "choose", "say": "Which ramp is easiest to push a heavy cart up?", "options": [{ "text": "a short, steep one" }, { "text": "stairs" }, { "text": "a long, gentle one" }], "answer": 2, "hints": ["Think of your cardboard ramps. Which took one finger?", "The steeper it is, the harder you push."] },
+      { "type": "order", "say": "Three towns got better. Put them in order, longest ago first.", "items": [{ "text": "A fire club with buckets, 1736" }, { "text": "A library for the whole town, 1833" }, { "text": "Ramps at the street corners, 1971" }], "hints": ["Look at the years. Which number is smallest?", "The seventeen hundreds came first. The nineteen hundreds are closest to today."] },
+      { "type": "choose", "say": "Students in Berkeley wanted ramps on city streets. Who could decide that for the city?", "options": [{ "text": "a toy company" }, { "text": "the city council" }, { "text": "a wheelchair maker" }], "answer": 1, "hints": ["Who looks after the streets everybody shares?", "It is the group that votes on what a city will do."] },
+      { "type": "sort", "say": "Would this help change a town, or not?", "bins": [{ "text": "Helps" }, { "text": "Doesn't help" }], "items": [{ "text": "writing to the town", "bin": 0 }, { "text": "waiting for somebody else", "bin": 1 }, { "text": "asking neighbors to join in", "bin": 0 }, { "text": "giving up after one no", "bin": 1 }], "hints": ["Does it let other people know about the problem?", "People who changed their towns spoke up and kept going."] },
+      { "type": "choose", "say": "Ramps were made for people in wheelchairs. Then what happened?", "options": [{ "text": "Nobody else could use them" }, { "text": "They helped many other people too" }, { "text": "The city took them all away" }], "answer": 1, "hints": ["Who pushes a stroller? Who pulls a suitcase?", "Anything with wheels rolls better on a ramp."] },
+      { "type": "done", "say": "You know how people make towns better!", "offscreen": "Find a ramp near home. Count how many different kinds of people or wheels go up it." }
+    ]
+  }
+}

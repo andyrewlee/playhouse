@@ -1,0 +1,147 @@
+{
+  "id": "g5-l02-l05",
+  "order": 5,
+  "title": "Idioms, adages and proverbs",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.5.5.b"],
+  "objective": "Your child recognizes common idioms, whose meaning is different from their words (on thin ice, bite off more than you can chew, a blessing in disguise), and works out each one from the situation around it. They explain common adages and proverbs, old sayings that give advice or state a truth (haste makes waste, actions speak louder than words), say when someone might use one, and tell idioms apart from sayings.",
+  "objectiveChild": "I can recognize and explain common idioms, adages and proverbs and tell when people use them.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Index cards in two colors, or white cards and two colored markers",
+    "A marker",
+    "Blank index cards",
+    "A scrap of paper for a pretend note",
+    "A small bag or bowl for drawing cards",
+    "A timer or a phone stopwatch",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "idiom", "meaning": "A group of words whose meaning is different from the meanings of the words one by one: under the weather means sick."},
+    {"word": "proverb", "meaning": "A short, well-known saying that gives advice or tells a truth about life: look before you leap."},
+    {"word": "adage", "meaning": "An old saying that many people have believed for a long time: honesty is the best policy. Many sayings are both adages and proverbs."},
+    {"word": "literal meaning", "meaning": "What the words say, one by one."},
+    {"word": "figurative meaning", "meaning": "What the words really mean when people use them together."},
+    {"word": "haste", "meaning": "Hurrying too much."}
+  ],
+  "prerequisites": ["g5-l02-l04"],
+  "checks": [
+    {
+      "id": "g5-l02-l05-c1",
+      "prompt": "Say: 'Mia signed up for four clubs, soccer and guitar lessons, and her mom told her not to bite off more than she could chew. What does the idiom mean? Which part of the situation told you?'",
+      "lookFor": "Don't take on more than you can handle; the clue is that Mia signed up for so many activities at once.",
+      "ifNotYet": "Ask, 'What would happen if you put a huge bite of sandwich in your mouth? How is that like Mia's fall?' Then try two more idioms in short situations.",
+      "standards": ["L.5.5.b"],
+      "milestone": "Secure: the meaning and the clue from the situation, with no hint."
+    },
+    {
+      "id": "g5-l02-l05-c2",
+      "prompt": "Say: 'What does the proverb Actions speak louder than words mean? Tell me a time when someone might say it.'",
+      "lookFor": "What you do shows more about you than what you say; a fitting time, such as when a friend keeps promising to help but never does.",
+      "ifNotYet": "Ask, 'Which tells you more about a friend: saying I'll help, or actually helping?' Then match the proverb to one of two situations you give.",
+      "standards": ["L.5.5.b"],
+      "milestone": "Secure: the meaning and a fitting time, with no hint."
+    },
+    {
+      "id": "g5-l02-l05-c3",
+      "prompt": "Say: 'Which is an idiom and which is a proverb: Haste makes waste, or Hit the books? How can you tell?'",
+      "lookFor": "Hit the books is an idiom meaning study hard; its words don't mean what they say. Haste makes waste is a proverb, a saying that gives advice: rushing causes mistakes.",
+      "ifNotYet": "Ask, 'Does someone really hit books? Does the other one give advice about life?' Then sort four more cards together.",
+      "standards": ["L.5.5.b"],
+      "milestone": "Secure: both named correctly with a reason, with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-l02-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Idioms, adages and proverbs",
+        "instructions_parent": "Read each item aloud with your child. For 1 to 4 they write what the idiom means. For 5 to 8 they write what the saying means and when someone might say it. For 9 they circle the saying that fits.",
+        "items": [
+          {"type": "problem", "text": "Yusuf has been hitting the books all week before the science test.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Our cousins live so far away that we only see them once in a blue moon.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Stop beating around the bush and tell me what happened to the cake.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "\"I've said I'm sorry,\" Ingrid told her friend. \"The ball is in your court now.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Actions speak louder than words.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Don't judge a book by its cover.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Don't count your chickens before they hatch.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Honesty is the best policy.", "answer": "lines", "lines": 2},
+          {"type": "choice", "text": "Nora and her brother couldn't solve the puzzle alone, but together they finished in ten minutes. Which saying fits?", "choices": ["Two heads are better than one", "Haste makes waste", "Better late than never"]},
+          {"type": "problem", "text": "Write a short real-life moment where someone might say \"Better late than never.\"", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "An idiom means something different from its words. Under the weather means sick. An adage or a proverb is an old saying that gives advice or tells a truth. Actions speak louder than words.", "show": {"text": "Idiom: under the weather means sick. Proverb: Actions speak louder than words."}},
+      {
+        "type": "choose",
+        "say": "I'm on thin ice with my teacher after forgetting my homework twice this week. What does on thin ice mean?",
+        "options": [{"text": "ice skating on a pond"}, {"text": "in a risky spot, close to getting in trouble"}, {"text": "feeling very cold"}],
+        "answer": 1,
+        "hints": ["What could happen if you walk on thin ice?", "Forgetting homework twice could lead to what? Which choice matches that danger?"],
+        "praise": "Yes. Thin ice could crack, and one more missed homework could mean trouble."
+      },
+      {
+        "type": "choose",
+        "say": "Mia wanted to join four clubs, play soccer and learn guitar this fall. Her mom warned her not to bite off more than she could chew. What does the idiom mean?",
+        "options": [{"text": "don't take on more than you can handle"}, {"text": "don't eat too fast"}, {"text": "don't try anything new"}],
+        "answer": 0,
+        "hints": ["Is this really about food? What is Mia trying to do?", "Too big a bite is too much to chew. What is too much for Mia?"],
+        "praise": "Right. The situation shows it's about too many activities, not food."
+      },
+      {
+        "type": "choose",
+        "say": "Don't count your chickens before they hatch. When would someone say this proverb?",
+        "options": [{"text": "when a friend is feeding chickens on a farm"}, {"text": "when a friend finishes chores early"}, {"text": "when a friend spends prize money before the contest is even over"}],
+        "answer": 2,
+        "hints": ["Not every egg hatches. What is the advice about being sure too soon?", "Which friend is acting as if something good already happened before it really has?"],
+        "praise": "Yes. The proverb warns: don't be sure of something before it happens."
+      },
+      {
+        "type": "sort",
+        "say": "Is it an idiom, or an adage or proverb? Sort them.",
+        "bins": [{"text": "Idiom"}, {"text": "Adage or proverb"}],
+        "items": [
+          {"text": "break the ice", "bin": 0},
+          {"text": "hit the books", "bin": 0},
+          {"text": "a blessing in disguise", "bin": 0},
+          {"text": "Actions speak louder than words.", "bin": 1},
+          {"text": "The early bird catches the worm.", "bin": 1},
+          {"text": "Honesty is the best policy.", "bin": 1}
+        ],
+        "hints": ["A proverb or adage is a whole saying that gives advice or tells a truth about life.", "An idiom is a phrase you use inside a sentence, and its words don't mean what they say. Which ones give advice?"],
+        "praise": "Great sorting. You can tell a phrase with a hidden meaning from a saying with advice."
+      },
+      {
+        "type": "choose",
+        "say": "Dev spent an hour picking the perfect paint color, then rushed the painting and dripped paint all over the floor. Which proverb fits?",
+        "options": [{"text": "Better late than never."}, {"text": "Haste makes waste."}, {"text": "Two heads are better than one."}],
+        "answer": 1,
+        "hints": ["What went wrong for Dev?", "Haste means hurrying too much. Which saying is about rushing causing a mess?"],
+        "praise": "Right. Dev's rushing made a mess. Haste makes waste."
+      },
+      {
+        "type": "choose",
+        "say": "Losing the first game was a blessing in disguise, because the team practiced harder and won the next five. What does a blessing in disguise mean?",
+        "options": [{"text": "a gift wrapped in a costume"}, {"text": "a trick someone plays on you"}, {"text": "something that seems bad at first but turns out good"}],
+        "answer": 2,
+        "hints": ["Was losing good or bad at first? What happened because of it?", "A disguise hides what something really is. What was hiding inside the loss?"],
+        "praise": "Yes. The loss looked bad but led to something good."
+      },
+      {
+        "type": "choose",
+        "say": "What does the saying Don't judge a book by its cover mean?",
+        "options": [{"text": "don't decide what something or someone is like just from how it looks"}, {"text": "always read a book before you buy it"}, {"text": "books with plain covers are the best ones"}],
+        "answer": 0,
+        "hints": ["Is this saying only about books?", "A plain cover can hide a great story. How could that be true of people or things?"],
+        "praise": "Right. It's about people and things, not just books."
+      },
+      {"type": "done", "say": "You explained idioms, adages and proverbs like a pro!", "offscreen": "Listen for an idiom or a saying today, at home, on a show or in a book. Your child explains what it means and why the person said it."}
+    ]
+  }
+}

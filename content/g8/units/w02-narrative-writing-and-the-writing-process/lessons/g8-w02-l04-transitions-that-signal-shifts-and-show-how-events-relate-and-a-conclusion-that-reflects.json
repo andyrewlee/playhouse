@@ -1,0 +1,181 @@
+{
+  "id": "g8-w02-l04",
+  "order": 4,
+  "title": "Transitions that signal shifts and show how events relate, and a conclusion that reflects",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.8.3.c", "W.8.3.e"],
+  "objective": "Your child uses a variety of transition words, phrases and clauses to show the order of events, to signal shifts from one time frame or setting to another, and to show how experiences and events relate through cause, contrast and echo. Your child ends a narrative with a conclusion that follows from the events and reflects on what they meant, often by echoing the beginning with something changed.",
+  "objectiveChild": "I can use transitions to show order, signal shifts in time and place, and show how events connect, and I can write a conclusion that follows from my story and reflects on what it meant.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Transition cards made from index cards in three colors",
+    "A piece of string or yarn about 1 meter long",
+    "Sticky notes",
+    "4 index cards for the ending court",
+    "The model stories Swarm and Inventory from lessons 1 and 2",
+    "The unit story draft",
+    "A sheet of paper",
+    "Colored pencils",
+    "Lined paper",
+    "A pencil",
+    "Coins"
+  ],
+  "vocabulary": [
+    {"word": "transition", "meaning": "A word, phrase or clause that connects one part of a story to the next and tells the reader when, where or how things connect."},
+    {"word": "transition clause", "meaning": "A transition with its own subject and verb, such as 'When I was six,' or 'As soon as the bell rang,'."},
+    {"word": "time frame", "meaning": "The stretch of time a part of the story happens in, such as the present, two summers ago or years later."},
+    {"word": "flashback", "meaning": "A jump back to an earlier time, with a signal going in and a signal coming back."},
+    {"word": "relationship transition", "meaning": "A transition that shows how two events connect, such as because of that, unlike the last time or just as."},
+    {"word": "echo ending", "meaning": "A conclusion that brings back something from the beginning, changed, so the reader feels how far the character has come."}
+  ],
+  "prerequisites": ["g8-w02-l02", "g8-w02-l01"],
+  "checks": [
+    {
+      "id": "g8-w02-l04-c1",
+      "prompt": "Say: 'Write these events as a short narrative with a different transition for each, including at least two transition clauses. Signal the jump back in time and the return, the cut to another setting at the same moment, and show how two events relate. Jamal is about to give his first speech as class president. He remembers stuttering through a book report in third grade. At the same moment, his mom is parking outside the school. Jamal gives the speech.'",
+      "lookFor": "Four or more different, fitting transitions with at least two clauses (such as 'As Jamal stepped up to the microphone' or 'When he was eight'), a clear signal into the memory and back out (such as 'Now'), a cut that signals the new place and the same moment (such as 'At that moment, out in the parking lot'), a transition that shows how the two speeches relate (such as 'Unlike that day in third grade'), and an order that is easy to follow.",
+      "ifNotYet": "Draw the events on a timeline together, with the memory as a loop below the line and the mom as a second line above it. Your child chooses a card from the right pile for each arrow on the timeline. Then write it again the next day.",
+      "standards": ["W.8.3.c"],
+      "milestone": "Uses varied transitions, including clauses, to show order, signal shifts in time frame and setting, and show how events relate."
+    },
+    {
+      "id": "g8-w02-l04-c2",
+      "prompt": "Read aloud the opening of Swarm, stopping after the first two paragraphs, then the last paragraph. Ask: 'How does this conclusion follow from the events and reflect on them? What does it echo from the beginning, and what has changed?' Then say: 'Write a different conclusion for Swarm that also follows, reflects and echoes. No dream, no luck and no lecture.'",
+      "lookFor": "Your child explains that the notebook line follows from Kai's calm catch, echoes the trust and the notebook from the opening, and shows that Nana trusted Kai, which Kai only understands years later. The new conclusion grows out of the events, reflects through a detail from this story (such as Kai sitting on the porch steps the next morning watching the new hive without flinching) and echoes something from the start.",
+      "ifNotYet": "Ask the four ending questions one at a time: 'Does it follow? Does it reflect? Does it tie back? Does it trust the reader?' Find the first mention of the notebook and the porch steps together, then ask 'What could Kai do with one of these at the end that shows the change?' Try again the next day.",
+      "standards": ["W.8.3.e"],
+      "milestone": "Explains how a conclusion follows from and reflects on events, and writes one that echoes the beginning."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-w02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Transitions that signal shifts and show how events relate, and a conclusion that reflects",
+        "instructions_parent": "Your child works through the page and writes each answer on the lines. Read any item aloud if it helps. For item 10, have your child's unit story at hand; they read the first and last paragraphs aloud, write the sentence here and revise the ending in the draft if nothing echoes.",
+        "items": [
+          {"type": "problem", "text": "Name the three jobs transitions do in this lesson, with an example of each.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Which job? \"Meanwhile, back at the house, the oven timer was ringing.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which job? \"Because of that phone call, Lucas never trusted a group chat again.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which job? \"As soon as the referee blew the whistle, the crowd went silent.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write one sentence that signals a jump back in time and one that brings the reader back to the present, for a story about a girl finding her old swing set at her grandparents' farm.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Join these two events with a transition that shows contrast: \"Last year, Devon forgot every line in the play. This year, Devon helped the new kids learn theirs.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Replace each then with a different transition, including one clause: \"We got to the trailhead. Then we started hiking. Then it started raining. Then we found a cave. Then we waited.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Why is this a weak conclusion? \"Suddenly, the lost dog walked through the door by itself, and everyone was happy, and the lesson is to never give up.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a conclusion for this story that follows from the events, reflects through a detail and echoes the beginning: \"Opening: Ty's grandfather hands him a fishing rod and says, 'Patience is the only bait that works.' Events: Ty catches nothing all morning, tangles his line and almost quits, then watches his grandfather sit perfectly still for an hour.\"", "answer": "lines", "lines": 5},
+          {"type": "problem", "text": "Read your unit story's first and last paragraphs aloud back to back. Write one sentence explaining what echoes and what has changed, and revise the ending if nothing does.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Do this game after the Day 1 lesson. Your child sorts transitions into three jobs, picks a clear way into a flashback, picks a transition that shows contrast, puts the moments of Swarm in the order they really happened and picks conclusions that follow, reflect and tie back.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Transitions do three jobs: show order, signal a shift in time or place, and show how events relate. A strong conclusion follows from the events and reflects on what they meant.",
+        "show": {"text": "Order. Shift. Relate. Then end with an echo."}
+      },
+      {
+        "type": "sort",
+        "say": "Which job does each transition do?",
+        "bins": [{"text": "Shows order"}, {"text": "Signals a shift in time or place"}, {"text": "Shows how events relate"}],
+        "items": [
+          {"text": "As soon as the bell rang,", "bin": 0},
+          {"text": "Finally,", "bin": 0},
+          {"text": "Three years earlier,", "bin": 1},
+          {"text": "Meanwhile, across town,", "bin": 1},
+          {"text": "Because of that one mistake,", "bin": 2},
+          {"text": "Unlike the last time,", "bin": 2}
+        ],
+        "hints": [
+          "Ask of each one: does it move us forward, jump to another time or place, or connect two events?",
+          "Because and unlike connect two events. Earlier and across town take us somewhere else."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence takes the reader into a flashback most clearly?",
+        "options": [
+          {"text": "Two summers ago, she had stood knee-deep in the lake for an hour, refusing to put her face in."},
+          {"text": "Then she was at the lake."},
+          {"text": "She was at the lake and it was scary."}
+        ],
+        "answer": 0,
+        "hints": [
+          "A flashback needs a door in that tells the reader we've gone back in time. Which one has a time signal?",
+          "Which sentence uses a phrase that says when, and a verb form that shows it happened before?"
+        ],
+        "praise": "Yes. 'Two summers ago' and 'had stood' open a clear door into the past."
+      },
+      {
+        "type": "choose",
+        "say": "Which transition shows how Devon's two years relate? ___, Devon spent this year's rehearsals helping the new kids learn their lines.",
+        "options": [
+          {"text": "Next"},
+          {"text": "Unlike last year, when he forgot every line"},
+          {"text": "On Tuesday"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Two of these only say when. Which one connects this year to last year?",
+          "Which transition shows a contrast between then and now?"
+        ],
+        "praise": "Right. The contrast shows how far Devon has come, which is where the meaning is."
+      },
+      {
+        "type": "order",
+        "say": "Swarm doesn't tell events in the order they happened. Put these moments in the order they really happened.",
+        "items": [
+          {"text": "Kai is stung twice at a picnic at age six."},
+          {"text": "On the first morning, Nana warns that scared people swat."},
+          {"text": "At 2:15 on Thursday, Hive 2 swarms."},
+          {"text": "At 3:50, Nana finds the swarm in the box."},
+          {"text": "Years later, Kai reads Nana's notebook page."}
+        ],
+        "hints": [
+          "Which moment happened before the summer at Nana's even began?",
+          "Which moment happened after the summer was long over?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A story opens with Ty's grandfather saying, 'Patience is the only bait that works.' Ty catches nothing all morning and almost quits. Which conclusion follows, reflects and echoes the opening?",
+        "options": [
+          {"text": "Suddenly a giant fish jumped into the boat, and Ty learned that you should never give up."},
+          {"text": "Then they went home and had dinner, and the next day was Sunday."},
+          {"text": "Ty stopped reeling in every two minutes. When the line finally twitched, he didn't jerk it. He waited, the way his grandfather did."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which ending comes from luck, and which ends with a lecture? Cross those out.",
+          "Which ending shows Ty acting differently because of his grandfather's words at the start?"
+        ],
+        "praise": "Yes. It follows from Ty watching his grandfather, shows the change through action and echoes the patience line without stating a moral."
+      },
+      {
+        "type": "choose",
+        "say": "Inventory ends with Nadia putting the anchor button in her pocket. Why does that detail work as part of the conclusion?",
+        "options": [
+          {"text": "It tells the reader that anchors are used on boats."},
+          {"text": "It ties back to the button she picked up earlier without knowing why, and shows she has decided what to carry."},
+          {"text": "It is a random detail that adds color."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Where else in the story does the anchor button appear?",
+          "Nadia thinks the day is about deciding who would carry things. What is she carrying at the end?"
+        ],
+        "praise": "Right. The button is an echo with a change: at first she didn't know why she held it, and at the end she does."
+      },
+      {
+        "type": "done",
+        "say": "You connected events like a real writer!",
+        "offscreen": "Read the first and last paragraphs of your unit story aloud to a grown-up and tell them what echoes and what has changed."
+      }
+    ]
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "id": "g6-l01-l01",
+  "order": 1,
+  "title": "Pronoun case: subjective, objective and possessive",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.6.1.a"],
+  "objective": "Your child learns that a pronoun changes form, or case, depending on its job in the sentence: subjective case (I, we, he, she, they, who) for the subject, objective case (me, us, him, her, them, whom) after a verb or a preposition, and possessive case (my, mine, its, their, theirs, whose) to show ownership. They use the cover-up test on pairs such as Dev and I, the finish-the-thought test on comparisons such as taller than I am, and they spell possessive pronouns without apostrophes.",
+  "objectiveChild": "I can choose the right case of a pronoun for its job in a sentence and explain how I know.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Index cards",
+    "A marker",
+    "Three sheets of paper labeled Subject, Object and Owner",
+    "A pair of socks rolled into a ball",
+    "Sticky notes",
+    "Lined paper",
+    "A pencil",
+    "A wooden spoon"
+  ],
+  "vocabulary": [
+    {"word": "pronoun", "meaning": "A word that stands in for a noun, such as she, them or ours."},
+    {"word": "case", "meaning": "The form a pronoun takes to show its job in the sentence: subjective, objective or possessive."},
+    {"word": "subjective case", "meaning": "The form a pronoun takes when it is the subject, the one doing the action: I, you, he, she, it, we, they, who."},
+    {"word": "objective case", "meaning": "The form a pronoun takes when it receives the action or comes after a preposition such as to, for, with or between: me, you, him, her, it, us, them, whom."},
+    {"word": "possessive case", "meaning": "The form a pronoun takes to show who owns something: my, mine, your, yours, his, her, hers, its, our, ours, their, theirs, whose."},
+    {"word": "antecedent", "meaning": "The noun a pronoun stands for. In Mara lost her keys, Mara is the antecedent of her."}
+  ],
+  "prerequisites": ["g5-l01-l01"],
+  "checks": [
+    {
+      "id": "g6-l01-l01-c1",
+      "prompt": "Say: 'Pick the right pronoun in each sentence and tell me how you know. Dev and (I, me) built the model. Coach gave the award to Lena and (I, me). Between you and (I, me), the movie was too long.'",
+      "lookFor": "I, me, me. I is part of the subject (cover Dev and: I built). Me comes after the preposition to, and after the preposition between, so both need the objective case.",
+      "ifNotYet": "Play Case court for a few days, five cards a day, and say the cover-up version of each sentence aloud before choosing.",
+      "standards": ["L.6.1.a"],
+      "milestone": "Secure: all three right with a reason, without a hint."
+    },
+    {
+      "id": "g6-l01-l01-c2",
+      "prompt": "Write: 'The team lost it's first game, but the next win was all there's. Who's jacket is on the bus?' Ask your child to fix the pronouns and explain each change.",
+      "lookFor": "its first game; all theirs; Whose jacket. Possessive pronouns never take an apostrophe; it's means it is and who's means who is.",
+      "ifNotYet": "For a few days, write one it's or its sentence and one who's or whose sentence, and test each by saying it is or who is in its place.",
+      "standards": ["L.6.1.a"],
+      "milestone": "Secure: all three fixed with a correct reason."
+    },
+    {
+      "id": "g6-l01-l01-c3",
+      "prompt": "Say: 'Finish each sentence for formal writing. My brother runs faster than ___. The principal thanked ___ volunteers. ___ volunteers stayed late.'",
+      "lookFor": "than I (finish the thought: than I run, or than I do); thanked us volunteers; We volunteers stayed late.",
+      "ifNotYet": "For a few days, say one comparison a day and finish the thought out loud (taller than I am), and drop the noun from one we or us sentence a day.",
+      "standards": ["L.6.1.a"],
+      "milestone": "Secure: all three right without a hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-l01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Pronoun case: subjective, objective and possessive",
+        "instructions_parent": "Read each sentence aloud with your child. They circle or write the right pronoun and write its case in the box: subjective, objective or possessive.",
+        "items": [
+          {"type": "problem", "text": "Choose: (She, Her) and Kwame finished the science fair poster at midnight.", "answer": "box", "box_width": 2.2},
+          {"type": "problem", "text": "Choose: Coach Tavita asked Ines and (I, me) to carry the water jug.", "answer": "box", "box_width": 2.2},
+          {"type": "problem", "text": "Choose: Please keep this secret between you and (I, me).", "answer": "box", "box_width": 2.2},
+          {"type": "problem", "text": "Fix: The bird built it's nest in the gutter.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fix: Who's idea was it to paint the fence purple?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Choose: (We, Us) sixth graders sold 140 cupcakes at the bake sale.", "answer": "box", "box_width": 2.2},
+          {"type": "problem", "text": "Finish for formal writing: Nobody on the swim team swims faster than ___.", "answer": "none"},
+          {"type": "problem", "text": "Fix: The tent with the broken zipper is there's, not our's.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Choose: To (who, whom) should I give the permission slip?", "answer": "box", "box_width": 2.2},
+          {"type": "problem", "text": "Write one sentence of your own that uses a pair with I and one that uses a pair with me.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A pronoun changes its form to fit its job. Subjects, objects and owners each get their own case.", "show": {"text": "Subject: I, we, they, who. Object: me, us, them, whom. Owner: my, our, its, their, whose."}},
+      {
+        "type": "choose",
+        "say": "Which sentence is correct?",
+        "options": [{"text": "Maria and I painted the fence."}, {"text": "Maria and me painted the fence."}, {"text": "Me and Maria painted the fence."}],
+        "answer": 0,
+        "hints": ["Cover the words Maria and. Which pronoun sounds right alone before painted?", "The pronoun is part of the subject, so it needs the subjective case."]
+      },
+      {
+        "type": "choose",
+        "say": "Pick the pronoun for the blank. The librarian handed the new books to Theo and ___.",
+        "options": [{"text": "I"}, {"text": "me"}, {"text": "myself"}],
+        "answer": 1,
+        "hints": ["Is the pronoun doing the action, or does it come after the word to?", "After a preposition such as to, a pronoun takes the objective case."]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each pronoun by its case.",
+        "bins": [{"text": "Subjective"}, {"text": "Objective"}, {"text": "Possessive"}],
+        "items": [{"text": "they", "bin": 0}, {"text": "him", "bin": 1}, {"text": "theirs", "bin": 2}, {"text": "we", "bin": 0}, {"text": "us", "bin": 1}, {"text": "whose", "bin": 2}],
+        "hints": ["Which pronouns could start a sentence and do the action?", "Which ones show that something belongs to someone?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence shows ownership correctly?",
+        "options": [{"text": "The cat licked it's paw."}, {"text": "The cat licked its' paw."}, {"text": "The cat licked its paw."}],
+        "answer": 2,
+        "hints": ["Read it's as it is. Does the cat licked it is paw make sense?", "Possessive pronouns such as his, ours and theirs never use an apostrophe."]
+      },
+      {
+        "type": "choose",
+        "say": "Finish the sentence for formal writing: My cousin is taller than ___ am.",
+        "options": [{"text": "me"}, {"text": "myself"}, {"text": "I"}],
+        "answer": 2,
+        "hints": ["The pronoun is the subject of the verb am. Who am?", "Subjects take the subjective case."]
+      },
+      {
+        "type": "choose",
+        "say": "Pick the pronoun for the blank. ___ sixth graders organized the food drive.",
+        "options": [{"text": "Us"}, {"text": "We"}, {"text": "Our"}],
+        "answer": 1,
+        "hints": ["Drop the words sixth graders and read the sentence with each choice.", "The pronoun is the subject of organized. Which choice is subjective?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which question is written correctly?",
+        "options": [{"text": "Whose turn is it?"}, {"text": "Who's turn is it?"}, {"text": "Whos turn is it?"}],
+        "answer": 0,
+        "hints": ["Read who's as who is. Does who is turn is it make sense?", "The question asks about ownership of a turn. Which word is the possessive form?"]
+      },
+      {"type": "done", "say": "You matched every pronoun to its job: subject, object or owner.", "offscreen": "Listen for one me and I mix-up in a show or a conversation today, and tell a grown-up the cover-up test that fixes it."}
+    ]
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "id": "g6-s01-l03",
+  "order": 3,
+  "title": "Heating and cooling curves",
+  "strand": "science",
+  "domain": "Science",
+  "standards": [
+    "MS-PS1-4"
+  ],
+  "objective": "Your child heats ice, records the temperature each minute and graphs it. They explain the flat part of the curve as heat that pulls particles loose instead of speeding them up, and use the shape of a curve to predict and identify changes of state.",
+  "objectiveChild": "I can read a heating curve and explain where the heat goes when the temperature stays flat.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "2 cups of crushed ice and a quarter cup of cold water",
+    "A small saucepan and a wooden spoon",
+    "A kitchen thermometer that reads down to freezing",
+    "A stove, run by an adult",
+    "A timer",
+    "Graph paper, a ruler and a pencil",
+    "Three dice"
+  ],
+  "vocabulary": [
+    {
+      "word": "heating curve",
+      "meaning": "A graph that shows how temperature changes with time as something is heated."
+    },
+    {
+      "word": "melting point",
+      "meaning": "The temperature at which a solid turns to liquid."
+    },
+    {
+      "word": "change of state",
+      "meaning": "A change such as melting, freezing or boiling. The stuff is still the same stuff."
+    },
+    {
+      "word": "heat",
+      "meaning": "Energy that moves from something hotter to something cooler."
+    },
+    {
+      "word": "evaporate",
+      "meaning": "To change from a liquid to a gas."
+    }
+  ],
+  "prerequisites": [
+    "g6-s01-l02"
+  ],
+  "checks": [
+    {
+      "id": "g6-s01-l03-c1",
+      "prompt": "Sketch a curve that rises, goes flat at 30 °C and then rises again. Say: 'This is a solid being heated. Tell me its story, and what its particles are doing on each part.'",
+      "lookFor": "The solid warms and its particles jiggle faster; at 30 °C it melts and the heat pulls the particles out of place, so their speed doesn't change; then the liquid warms and they speed up again.",
+      "ifNotYet": "Go back to the ice graph and put two word cards on it, 'speeding up' and 'breaking loose'. Then sketch one new curve a day and tell its story together.",
+      "standards": [
+        "MS-PS1-4"
+      ],
+      "milestone": "Reads a heating curve and says what the particles do on each part."
+    },
+    {
+      "id": "g6-s01-l03-c2",
+      "prompt": "Say: 'Two pots of water are boiling, one gently and one hard. Which one cooks an egg faster? How could we check?'",
+      "lookFor": "Neither, or hardly any difference: both are at the boiling temperature. Your child suggests measuring both pots with a thermometer.",
+      "ifNotYet": "Do it with an adult at the stove: read the boiling water on medium, then on high. Ask what the extra heat is doing, and look at how much steam there is.",
+      "standards": [
+        "MS-PS1-4"
+      ],
+      "milestone": "Reads a heating curve and says what the particles do on each part."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g6-s01-l03.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Heating and cooling curves",
+        "instructions_parent": "Put the graph and the reading away first. Your child needs a ruler for 5. In 5, check the shape and the temperatures. How long each part is doesn't matter.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "What does temperature tell you about the particles in a substance?",
+            "answer": "lines",
+            "lines": 1
+          },
+          {
+            "type": "problem",
+            "text": "While ice is melting in a warm pan, is heat going into the ice? Does its temperature rise?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "On a heating curve, what is happening to a substance where the line is flat?",
+            "answer": "lines",
+            "lines": 1
+          },
+          {
+            "type": "problem",
+            "text": "Tamika heats a frozen block of a mystery substance. It warms from 5 °C to 17 °C, stays at 17 °C for 6 minutes, then climbs to 40 °C. What is its melting point? How do you know?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Sketch a heating curve for ice that starts at -10 °C and ends as water at 30 °C. Label each part *solid*, *melting* or *liquid*.",
+            "answer": "space",
+            "space": 2
+          },
+          {
+            "type": "problem",
+            "text": "Two pans hold ice water with plenty of ice in it. One is on low heat and the other is on high. After 2 minutes both still have ice. Which one is hotter? Explain.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Luis says, \"Freezing makes things cold, so freezing water takes heat out of a tree.\" What is wrong with his idea?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "A drinks stand needs to keep bottles cold all afternoon. Would you choose 5 pounds of ice at 0 °C or 5 pounds of water at 0 °C? Explain, using what you know about melting.",
+            "answer": "lines",
+            "lines": 3
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {
+        "type": "show",
+        "say": "A heating curve shows temperature going up as time goes by. Sometimes it goes flat.",
+        "show": [
+          {
+            "text": "slope: getting hotter"
+          },
+          {
+            "text": "flat: changing state"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A pan of ice and water sits on a low burner. There is still ice in it. What does the thermometer do?",
+        "options": [
+          {
+            "text": "It stays near 0 degrees Celsius"
+          },
+          {
+            "text": "It rises steadily"
+          },
+          {
+            "text": "It falls"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "What did your own graph do while there was ice?",
+          "The heat is busy melting the ice, not speeding up the water."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Where does the heat go while ice melts?",
+        "options": [
+          {
+            "text": "Into making the particles bigger"
+          },
+          {
+            "text": "It leaks away and does nothing"
+          },
+          {
+            "text": "Into pulling the particles out of their places"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "What has to change for a solid to become a liquid?",
+          "In a solid each particle is held in place. Something must break it loose."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Wax warms to 55 degrees, stays at 55 for four minutes, then warms again. What is 55 degrees?",
+        "options": [
+          {
+            "text": "Its boiling point, because it stopped"
+          },
+          {
+            "text": "Its melting point"
+          },
+          {
+            "text": "The hottest it can get"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "What was the solid wax doing during the flat part?",
+          "It kept getting hotter afterward, as a liquid."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Heat ice from the freezer until it boils. Put the parts of the graph in order.",
+        "items": [
+          {
+            "text": "ice gets warmer"
+          },
+          {
+            "text": "ice melts, flat line"
+          },
+          {
+            "text": "water gets warmer"
+          },
+          {
+            "text": "water boils, flat line"
+          }
+        ],
+        "hints": [
+          "What is the state at the very start?",
+          "Slope, flat, slope, flat."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What happens to the heat when water freezes?",
+        "options": [
+          {
+            "text": "The water takes in heat"
+          },
+          {
+            "text": "Nothing"
+          },
+          {
+            "text": "The water gives off heat"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Melting takes heat in. What is freezing?",
+          "That is how ice keeps an orange tree from getting colder than freezing."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Your pasta water is boiling. You turn the burner up. What happens?",
+        "options": [
+          {
+            "text": "The water boils away faster at the same temperature"
+          },
+          {
+            "text": "The water gets much hotter"
+          },
+          {
+            "text": "The bubbles turn into air"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Boiling is a flat part of the graph. What does flat mean?",
+          "Extra heat makes more steam. It doesn't raise the temperature."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You can read the story in a heating curve!",
+        "offscreen": "Put a thermometer in a glass of ice water. Check it now and in ten minutes. What do you expect?"
+      }
+    ]
+  }
+}

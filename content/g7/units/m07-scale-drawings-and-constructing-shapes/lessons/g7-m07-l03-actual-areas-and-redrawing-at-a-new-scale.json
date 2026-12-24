@@ -1,0 +1,157 @@
+{
+  "id": "g7-m07-l03",
+  "order": 3,
+  "title": "Actual areas and redrawing at a new scale",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.G.A.1", "MP6"],
+  "objective": "Your child finds actual areas from a scale drawing, either by changing the lengths to real lengths first or by knowing what one square on the drawing stands for, and discovers that when lengths are multiplied by a scale factor, areas are multiplied by the scale factor times itself. They redraw a scale drawing at a different scale by finding the real lengths and dividing by the new scale, and predict whether the new drawing will be bigger or smaller.",
+  "objectiveChild": "I can find real areas from a scale drawing and redraw a drawing at a different scale.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Grid paper with 1 cm squares",
+    "About 30 square tiles of one size, such as square crackers, sticky notes or paper squares",
+    "Index cards",
+    "A ruler marked in centimeters",
+    "Colored pencils",
+    "A calculator",
+    "Paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "area", "meaning": "How many unit squares it takes to cover a flat shape, measured in square units such as square centimeters or square meters."},
+    {"word": "square meter", "meaning": "The area of a square that is 1 meter on each side."},
+    {"word": "scale factor squared", "meaning": "The scale factor times itself. It tells how many times the area grows or shrinks in a scaled copy."},
+    {"word": "redraw at a new scale", "meaning": "Make a new scale drawing of the same real object with a different scale, so it is bigger or smaller on paper."}
+  ],
+  "prerequisites": ["g7-m07-l02"],
+  "checks": [
+    {
+      "id": "g7-m07-l03-c1",
+      "prompt": "Say: 'A park is drawn at the scale 1 cm represents 50 m. On the drawing it is a 6 cm by 3 cm rectangle. What is the area of the real park?'",
+      "lookFor": "45,000 square meters: the real park is 300 m by 150 m, and 300 × 150 = 45,000. Your child may check another way: the drawing is 18 square cm, each square cm stands for 50 × 50 = 2,500 square meters, and 18 × 2,500 = 45,000.",
+      "ifNotYet": "Have your child write the real length and width beside the drawing before multiplying anything. Draw one 1 cm square and label each side '50 m' to show it stands for a 50 m by 50 m square. Find one real area a day for a week, then ask again.",
+      "standards": ["7.G.A.1", "MP6"],
+      "milestone": "All checks right on one day, with square units named and the area checked a second way."
+    },
+    {
+      "id": "g7-m07-l03-c2",
+      "prompt": "Say: 'Redraw that same park at the scale 1 cm represents 100 m. What are its lengths on the new drawing? How does its area on paper compare with the first drawing?'",
+      "lookFor": "3 cm by 1.5 cm (300 ÷ 100 and 150 ÷ 100). Its area on paper is 4.5 square cm, a quarter of 18, because both lengths are half as long.",
+      "ifNotYet": "Write the real lengths first, then divide each by 100. Draw both rectangles on grid paper and count how many small ones fit in the big one. Redraw one plan at a new scale a day for a week, then ask again.",
+      "standards": ["7.G.A.1"],
+      "milestone": "All checks right on one day, with square units named and the area checked a second way."
+    },
+    {
+      "id": "g7-m07-l03-c3",
+      "prompt": "Say: 'A shape has an area of 5 square inches. A scaled copy has a scale factor of 3. What is the area of the copy? Convince me with a drawing.'",
+      "lookFor": "45 square inches, because the area is multiplied by 3 × 3 = 9. Your child draws a small square and shows that 9 copies of it fit in a square 3 times as long on each side.",
+      "ifNotYet": "On grid paper, draw a 1 by 1 square and its copies with scale factors 2 and 3, and count the small squares inside (4 and 9). Do one area question a day for a week, then ask again.",
+      "standards": ["7.G.A.1", "MP6"],
+      "milestone": "All checks right on one day, with square units named and the area checked a second way."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m07-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Actual areas and redrawing at a new scale",
+        "instructions_parent": "Your child writes the real lengths next to the drawn ones and names square units in every area answer. In problems 6 and 7 they redraw the plan on the grid at the new scale.",
+        "items": [
+          {"type": "problem", "text": "A school library is 4 cm by 5 cm on a plan at 1 cm represents 3 m. What is the area of the real library?", "answer": "box", "work": 0.45, "box_width": 1.8},
+          {"type": "problem", "text": "A plan uses the scale 1 cm represents 10 m. How many square meters does one square centimeter on the plan stand for?", "answer": "box", "work": 0.35, "box_width": 1.8},
+          {"type": "problem", "text": "On Kwame's town map, a park is 8 cm by 5 cm, and the scale is 1 cm represents 50 m. What is the area of the real park?", "answer": "box", "work": 0.45, "box_width": 2.0},
+          {"type": "problem", "text": "A 3 by 5 rectangle is copied with a scale factor of 4. What is the area of the copy?", "answer": "box", "work": 0.35, "box_width": 1.8},
+          {"type": "problem", "text": "A shape has an area of 36 square inches. A scaled copy has a scale factor of 1/2. What is the area of the copy?", "answer": "box", "work": 0.35, "box_width": 1.8},
+          {"type": "problem", "text": "Mei's vegetable garden is 10 cm by 7 cm on a plan at 1 cm represents 2 m. Mei redraws it at 1 cm represents 5 m. What are the new lengths?", "answer": "box", "visual": {"kind": "grid", "rows": 4, "cols": 8, "cell": 0.25, "label": "Each square stands for 1 cm."}, "box_width": 2.0},
+          {"type": "problem", "text": "A room is 5 cm by 4 cm on a drawing at 1:100. Redraw it at 1:50. What are the new lengths?", "answer": "box", "visual": {"kind": "grid", "rows": 8, "cols": 11, "cell": 0.25, "label": "Each square stands for 1 cm."}, "box_width": 2.0},
+          {"type": "problem", "text": "A plan at 1 cm represents 4 m is redrawn at 1 cm represents 2 m. Is the new drawing bigger or smaller on paper? What happens to its area on paper?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Lucia has two photos, 4 in by 6 in and 8 in by 12 in. Lucia says the big one uses twice as much paper. Is that right?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A soccer field is drawn at 1 cm represents 10 m as a rectangle 10.5 cm by 6.8 cm. What is the area of the real field?", "answer": "box", "work": 0.45, "box_width": 2.0}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "When every length is multiplied by a scale factor, the area is multiplied by the scale factor times itself. A 1 cm square on a plan at 1 cm represents 2 m stands for a 2 m by 2 m square: 4 square meters.", "show": [{"text": "lengths × 2"}, {"text": "area × 2 × 2 = area × 4"}]},
+      {
+        "type": "equation",
+        "say": "On a plan, each centimeter stands for 5 real meters. A square centimeter on the plan stands for a real square. How many square meters is that real square?",
+        "a": 5,
+        "b": 5,
+        "op": "×",
+        "options": [5, 10, 25],
+        "answer": 25,
+        "hints": [
+          "How long is each side of the real square?",
+          "The real square is 5 m on every side. Multiply its length by its width."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A floor plan uses the scale 1 cm represents 2 m. A room is 5 cm by 4 cm on the plan. What is the area of the real room?",
+        "options": [{"text": "80 square meters"}, {"text": "40 square meters"}, {"text": "20 square meters"}],
+        "answer": 0,
+        "hints": [
+          "What are the real length and the real width of the room?",
+          "The real room is 10 m by 8 m. Multiply them."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A photo 4 inches by 6 inches is enlarged with a scale factor of 2, to 8 inches by 12 inches. How many times as much area does the enlargement have?",
+        "options": [{"text": "2 times as much"}, {"text": "8 times as much"}, {"text": "4 times as much"}],
+        "answer": 2,
+        "hints": [
+          "Find the area of each photo.",
+          "Divide the big area by the small area. Is it the scale factor, or the scale factor times itself?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A shape has an area of 7 square cm. A scaled copy has a scale factor of 3. What is the area of the copy?",
+        "options": [{"text": "21 square cm"}, {"text": "63 square cm"}, {"text": "10 square cm"}],
+        "answer": 1,
+        "hints": [
+          "If every length is 3 times as long, how many copies of the small shape fit inside the big one?",
+          "Multiply the area by 3 × 3."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A garden 12 m by 8 m is drawn at the scale 1 cm represents 2 m, so the drawing is 6 cm by 4 cm. Redraw it at the scale 1 cm represents 4 m. What are the new lengths?",
+        "options": [{"text": "3 cm by 2 cm"}, {"text": "6 cm by 4 cm"}, {"text": "12 cm by 8 cm"}],
+        "answer": 0,
+        "hints": [
+          "Start from the real garden. How many 4 m pieces fit in 12 m?",
+          "Divide both real lengths by 4."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "A plan drawn at 1 cm represents 10 m is redrawn at a new scale. Will the new drawing be bigger or smaller on paper?",
+        "bins": [{"text": "New drawing is bigger"}, {"text": "New drawing is smaller"}],
+        "items": [
+          {"text": "1 cm represents 5 m", "bin": 0},
+          {"text": "1 cm represents 2 m", "bin": 0},
+          {"text": "2 cm represents 10 m", "bin": 0},
+          {"text": "1 cm represents 20 m", "bin": 1},
+          {"text": "1 cm represents 50 m", "bin": 1},
+          {"text": "1 cm represents 100 m", "bin": 1}
+        ],
+        "hints": [
+          "Think of a real wall 100 m long. How many centimeters is it on the old plan?",
+          "How many centimeters is that 100 m wall at each new scale? More centimeters means a bigger drawing."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found real areas from scale drawings and redrew a plan at a new scale.",
+        "offscreen": "Draw a 1 cm square, then squares 2 cm and 3 cm on a side. Count how many 1 cm squares fit in each. What pattern do you see?"
+      }
+    ]
+  }
+}

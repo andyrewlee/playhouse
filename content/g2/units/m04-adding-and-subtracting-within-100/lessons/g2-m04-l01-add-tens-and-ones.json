@@ -1,0 +1,142 @@
+{
+  "id": "g2-m04-l01",
+  "order": 1,
+  "title": "Add tens and ones",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.NBT.B.5", "MP7"],
+  "objective": "Your child adds two two-digit numbers when the ones make less than 10, such as 34 + 25. They break each number into tens and ones, add tens to tens and ones to ones, and put the parts back together, or jump by tens and then ones on an open number line.",
+  "objectiveChild": "I can add two-digit numbers by adding tens to tens and ones to ones.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "Paper tens strips and ones squares",
+    "A place-value mat: a sheet of paper with two columns labeled Tens and Ones",
+    "An empty cookie tin, box or bowl",
+    "Two dice",
+    "Sticky notes",
+    "Index cards",
+    "Paper for open number lines",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "sum", "meaning": "The answer when you add. In 34 + 25 = 59, the sum is 59."},
+    {"word": "break apart", "meaning": "Split a number into its tens and ones. 34 breaks apart into 30 and 4."},
+    {"word": "open number line", "meaning": "A line you draw with no numbers on it yet. You write numbers on it as you jump."}
+  ],
+  "prerequisites": ["g2-m03-l05", "g2-m01-l01"],
+  "checks": [
+    {
+      "id": "g2-m04-l01-c1",
+      "prompt": "Write 43 + 25. Say: 'Solve it. Tell me what you did with the tens and what you did with the ones.'",
+      "lookFor": "68, with a reason such as '40 and 20 is 60, 3 and 5 is 8, so 68'. No counting on by ones.",
+      "ifNotYet": "Build both numbers with tens strips and ones squares every day for a week, pushing the tens together and the ones together before writing the sum. Then ask again.",
+      "standards": ["2.NBT.B.5"],
+      "milestone": "Both checks right on one day, with a tens and ones reason."
+    },
+    {
+      "id": "g2-m04-l01-c2",
+      "prompt": "Write 32 + 57. Say: 'Show me on an open number line.'",
+      "lookFor": "89. Your child starts at 57 or 32, makes jumps of ten (or one jump of the tens), then jumps the ones, and labels where each jump lands.",
+      "ifNotYet": "Hop the jumps on the paper hundred chart first (down a row for each ten, right for each one), then draw the same jumps on a line. Do two a day for a week.",
+      "standards": ["2.NBT.B.5"],
+      "milestone": "Both checks right on one day, with a tens and ones reason."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m04-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Add tens and ones",
+        "instructions_parent": "Your child writes each answer, using paper strips, breaking apart or a number line as they like. For a few, ask \"What did you do with the tens? What did you do with the ones?\" Read the stories in problems 2, 5, 8 and 10 aloud, and listen to the story your child makes up for problem 6.",
+        "items": [
+          {"type": "equation", "expression": "23 + 14 = ___"},
+          {"type": "equation", "text": "Amara has 41 beads and buys a bag of 36 more. How many beads does Amara have now?", "expression": "41 + 36 = ___"},
+          {"type": "equation", "expression": "52 + 30 = ___"},
+          {"type": "equation", "expression": "65 + 24 = ___"},
+          {"type": "equation", "text": "Kenji's class collected 17 cans on Monday and 71 cans on Tuesday. How many cans in all?", "expression": "17 + 71 = ___"},
+          {"type": "equation", "text": "Solve. Then tell a story that goes with it.", "expression": "33 + 45 = ___"},
+          {"type": "equation", "expression": "60 + 38 = ___"},
+          {"type": "problem", "text": "Lucía read 42 pages on Monday and 35 pages on Tuesday. How many pages did she read in all?", "answer": "box", "work": 0.9},
+          {"type": "equation", "expression": "26 + ___ = 69"},
+          {"type": "equation", "text": "Tariq's team scored 54 points in the first half and 45 in the second half. What was the final score?", "expression": "54 + 45 = ___"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "34 plus 25. Tens first: 30 and 20 make 50. Then ones: 4 and 5 make 9. 50 and 9 make 59.", "show": {"text": "34 + 25 = 59"}},
+      {
+        "type": "equation",
+        "say": "42 plus 35 is what number?",
+        "a": 42,
+        "b": 35,
+        "op": "+",
+        "options": [67, 77, 87],
+        "answer": 77,
+        "hints": [
+          "Add the tens first. 40 and 30 make how many?",
+          "Now add the ones, 2 and 5. Put the tens and the ones together."
+        ],
+        "praise": "You added tens to tens and ones to ones."
+      },
+      {
+        "type": "equation",
+        "say": "53 plus 26 is what number?",
+        "a": 53,
+        "b": 26,
+        "op": "+",
+        "options": [69, 79, 97],
+        "answer": 79,
+        "hints": [
+          "50 and 20 make how many tens?",
+          "3 ones and 6 ones make how many ones?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which shows 61 plus 28 broken into tens and ones?",
+        "options": [{"text": "60 + 20 and 1 + 8"}, {"text": "6 + 2 and 1 + 8"}, {"text": "60 + 8 and 1 + 20"}],
+        "answer": 0,
+        "hints": [
+          "The 6 in 61 is in the tens place. What is it worth?",
+          "The 2 in 28 is in the tens place too. Which choice keeps tens with tens?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "45 plus what number makes 87?",
+        "a": 45,
+        "b": 42,
+        "op": "+",
+        "unknown": "b",
+        "options": [32, 42, 43],
+        "answer": 42,
+        "hints": [
+          "How many tens does 4 tens need to get to 8 tens?",
+          "How many ones does 5 need to get to 7?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "16 plus 72 is what number? Start with the bigger number.",
+        "a": 16,
+        "b": 72,
+        "op": "+",
+        "options": [78, 88, 98],
+        "answer": 88,
+        "hints": [
+          "Start at 72 and jump 1 ten. Where do you land?",
+          "Now jump the 6 ones from 82."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You added tens to tens and ones to ones.",
+        "offscreen": "Pick two page numbers in a book and add them, tens first and then ones."
+      }
+    ]
+  }
+}

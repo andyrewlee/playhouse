@@ -1,0 +1,191 @@
+{
+  "id": "k3-m01-l03",
+  "order": 3,
+  "title": "How many? Counting up to 10",
+  "strand": "math",
+  "domain": "Math",
+  "week": 2,
+  "standards": ["K.CC.B.4.b", "K.CC.B.5"],
+  "objective": "Your child counts a group of up to 10 objects (in a line, in rows, in a circle, or scattered) and answers 'How many?' with the last number they said, without counting again. They can say the total in a full sentence: 'There are 8 cars.'",
+  "objectiveChild": "I can count up to 10 things and tell how many.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "10 toy cars or 10 small toys of one kind",
+    "A sock or small bag",
+    "A sticker or one toy that looks different",
+    "Number cards 0 to 20 (use 1 to 10)",
+    "Paper",
+    "A crayon",
+    "A dish towel",
+    "Ten frame mat",
+    "A pot and a wooden spoon (optional)"
+  ],
+  "manipulatives": ["k3-pr-ten-frame", "k3-pr-number-cards-0-20"],
+  "vocabulary": [
+    {"word": "how many", "meaning": "The number that tells all of them together."},
+    {"word": "total", "meaning": "How many there are in all."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m01-l03-c1",
+      "prompt": "Line up 7 blocks. Your child counts. 'How many blocks?'",
+      "lookFor": "7, without recounting",
+      "ifNotYet": "Move on (this idea comes back in unit M02), but use the count-sweep-say routine every day. If your child was solid on day 1, skip the extra day 2 practice and go on to quick looks.",
+      "standards": ["K.CC.B.4.b", "K.CC.B.5"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m01-l03-c2",
+      "prompt": "Scatter 10 buttons. 'How many buttons?'",
+      "lookFor": "10, counted with tracking",
+      "ifNotYet": "Move on (this idea comes back in unit M02), but use the count-sweep-say routine every day. If your child was solid on day 1, skip the extra day 2 practice and go on to quick looks.",
+      "standards": ["K.CC.B.4.b", "K.CC.B.5"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m01-l03-c3",
+      "prompt": "Arrange 8 toys in a circle. 'How many toys?'",
+      "lookFor": "8, stopping where your child started",
+      "ifNotYet": "Move on (this idea comes back in unit M02), but use the count-sweep-say routine every day. If your child was solid on day 1, skip the extra day 2 practice and go on to quick looks.",
+      "standards": ["K.CC.B.4.b", "K.CC.B.5"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m01-l03-c4",
+      "prompt": "'I counted 1, 2, 3, 4, 5, 6. How many are there?'",
+      "lookFor": "6",
+      "ifNotYet": "Move on (this idea comes back in unit M02), but use the count-sweep-say routine every day. If your child was solid on day 1, skip the extra day 2 practice and go on to quick looks.",
+      "standards": ["K.CC.B.4.b", "K.CC.B.5"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How Many?",
+        "instructions_parent": "Read each line to your child. They count each group, crossing off each picture as they count, then circle the number that tells how many. Ask 'How many?' after each one and let them answer in a sentence. For the last box, they draw the shapes and you can write the number they say.",
+        "items": [
+          {"type": "count-circle", "picture": "car", "count": 6, "choices": [5, 6, 7]},
+          {"type": "count-circle", "picture": "flower", "count": 8, "choices": [6, 8, 9]},
+          {"type": "count-circle", "picture": "fish", "count": 9, "choices": [7, 9, 10]},
+          {"type": "count-circle", "picture": "cookie", "count": 10, "choices": [8, 9, 10]},
+          {"type": "draw-box", "prompt": "Draw 7 circles. Count them. How many?", "lines": 1}
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-ten-frame", "k3-pr-number-cards-0-20"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "count",
+        "say": "Count them all. How many are there?",
+        "picture": "car",
+        "count": 7,
+        "options": [6, 7, 8],
+        "answer": 7,
+        "arrangement": "line",
+        "hints": [
+          "Start at the first one on the left. Touch each one once as you count. Did you skip any?",
+          "Count again slowly and stop on the last one. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count them all. How many are there?",
+        "picture": "cookie",
+        "count": 9,
+        "options": [8, 9, 10],
+        "answer": 9,
+        "arrangement": "array",
+        "columns": 3,
+        "hints": [
+          "Count one row at a time, like reading a book. How many are in the top row?",
+          "Keep counting into the next row. What number do you say on the very last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count them all. How many are there?",
+        "picture": "flower",
+        "count": 8,
+        "options": [7, 8, 9],
+        "answer": 8,
+        "arrangement": "circle",
+        "hints": [
+          "Pick one to start on and remember it. Where will you stop?",
+          "Count around until you get back to your first one. What was the last number you said?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count them all. How many are there?",
+        "picture": "frog",
+        "count": 10,
+        "options": [9, 10, 11],
+        "answer": 10,
+        "arrangement": "scatter",
+        "hints": [
+          "Touch each one once. Count the ones on this side first. How many so far?",
+          "Now count the rest, one touch for each. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "Count them all. How many are there?",
+        "picture": "teddy",
+        "count": 6,
+        "options": [5, 6, 7],
+        "answer": 6,
+        "arrangement": "scatter",
+        "hints": [
+          "Touch each one once. Count the ones on this side first. How many so far?",
+          "Now count the rest, one touch for each. What number did you say on the last one?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to how Bear counted. How many are there? Bear counted the apples: 1, 2, 3, 4, 5. How many apples are there?",
+        "options": [{"numeral": 1}, {"numeral": 5}, {"numeral": 6}],
+        "answer": 1,
+        "hints": [
+          "Listen to the last number Bear said. What was it?",
+          "Count along with Bear and stop on the last one. Is that how many there are?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Bear counted the fish: 1, 2, 3, 4, 5, 6, 7, 8. How many fish are there?",
+        "options": [{"numeral": 8}, {"numeral": 7}, {"numeral": 9}],
+        "answer": 0,
+        "hints": [
+          "Listen to the last number Bear said. What was it?",
+          "Count along with Bear and stop on the last one. Is that how many there are?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Bear counted the stars: 1, 2, 3. How many stars are there?",
+        "options": [{"numeral": 1}, {"numeral": 2}, {"numeral": 3}],
+        "answer": 2,
+        "hints": [
+          "Listen to the last number Bear said. What was it?",
+          "Count along with Bear and stop on the last one. Is that how many there are?"
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Count something near you and tell me how many! Count your fingers on one hand. Say: 'There are ___ fingers.'"
+      },
+      {"type": "say-aloud", "say": "Count the windows in your room. How many?"},
+      {"type": "say-aloud", "say": "Count 10 toys and say how many in all."},
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Grab Bag: Your child grabs a handful, counts, says how many in a sentence, and finds the number card. Then it's your turn; they check your count."
+      }
+    ]
+  }
+}

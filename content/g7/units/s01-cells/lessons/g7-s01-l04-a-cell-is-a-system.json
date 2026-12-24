@@ -1,0 +1,135 @@
+{
+  "id": "g7-s01-l04",
+  "order": 4,
+  "title": "A cell is a system",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-LS1-2"],
+  "objective": "Your child runs a paper model of a cell that builds proteins, breaks one part at a time, and traces how each failure spreads. They explain how the nucleus, ribosomes, mitochondria and membrane depend on one another.",
+  "objectiveChild": "I can explain how the parts of a cell work together, and trace what goes wrong when one part fails.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "About 40 each of dry beans, coins and short pasta",
+    "An envelope, a long string and an egg cup",
+    "Small slips and scraps of paper (about 90 in all)",
+    "A timer",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "system", "meaning": "Parts that depend on one another and together do something no part can do alone." },
+    { "word": "protein", "meaning": "A chain of small pieces, folded into a shape, that does a job in the body." },
+    { "word": "amino acid", "meaning": "One of the small pieces that proteins are built from." },
+    { "word": "ribosome", "meaning": "The tiny builder in a cell that links amino acids in the order the recipe gives." },
+    { "word": "DNA", "meaning": "The material in the nucleus that stores the cell's instructions." },
+    { "word": "insulin", "meaning": "A protein that tells cells to take in sugar from the blood." }
+  ],
+  "prerequisites": ["g7-s01-l03"],
+  "checks": [
+    {
+      "id": "g7-s01-l04-c1",
+      "prompt": "Say: 'A drug stops oxygen from getting into a cell. Nothing else is touched. Tell me what happens next, and after that, and after that.'",
+      "lookFor": "Mitochondria can't make much energy, so the ribosomes can't link pieces into proteins, so the cell can't do its work or repair itself and it may die.",
+      "ifNotYet": "Run the paper cell with no oxygen slips. At each stall ask 'What are you waiting for? Who makes that?' and draw an arrow for every answer.",
+      "standards": ["MS-LS1-2"],
+      "milestone": "Explains how the parts of a cell work together as a system."
+    },
+    {
+      "id": "g7-s01-l04-c2",
+      "prompt": "Say: 'Which matters more to a cell, the nucleus or the membrane? Argue one side. Now argue the other.'",
+      "lookFor": "Says what each does for the rest (instructions; letting supplies in and waste out) and ends up seeing that neither can do without the other.",
+      "ifNotYet": "Take each part out of the paper cell for one run. Ask 'What stopped, and how long did it take?'",
+      "standards": ["MS-LS1-2"],
+      "milestone": "Explains how the parts of a cell work together as a system."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-s01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "A cell is a system",
+        "instructions_parent": "Clear the game away first. In 4 and 6, look for a chain: one part affects the next.",
+        "items": [
+          { "type": "problem", "text": "What makes something a system, and not just a pile of parts?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Number these 1 to 4 in the order they happen.\n___ The ribosome links the pieces.\n___ The recipe is copied in the nucleus.\n___ The finished chain folds.\n___ The copy leaves the nucleus.", "answer": "none" },
+          { "type": "problem", "text": "In our paper cell one sugar slip and one oxygen slip together gave 4 scraps, and a protein cost 8. How many sugar slips would you need for 5 proteins?", "answer": "space", "space": 0.9 },
+          { "type": "problem", "text": "A poison stops mitochondria from working. The membrane, the nucleus and the ribosomes are unharmed. Why does the cell stop making proteins?", "answer": "lines", "lines": 3 },
+          { "type": "match", "text": "Draw a line from each breakdown to what you'd see.", "left": ["wrong recipe in the nucleus", "membrane lets in no sugar"], "right": ["work stops soon", "work goes on, products fail"] },
+          { "type": "problem", "text": "Draw a cell and use arrows to show how a sugar molecule outside it ends up helping to build a protein.", "answer": "space", "space": 2.2 },
+          { "type": "problem", "text": "Kofi says, \"The nucleus is the boss of the cell. The rest just does what it's told.\" Give one piece of evidence against this.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Muscle cells of the heart have a great many more mitochondria than skin cells. Fat cells hold one big drop of fat, with the nucleus pushed to the side. What does each design tell you about the cell's job?", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "A cell is like a tiny workshop. Every part depends on the others.", "show": [{ "text": "recipe" }, { "text": "energy" }, { "text": "builder" }, { "text": "door" }] },
+      {
+        "type": "order",
+        "say": "Put the steps for making a protein in order.",
+        "items": [
+          { "text": "Copy the recipe in the nucleus" },
+          { "text": "Carry the copy to a ribosome" },
+          { "text": "Link the pieces in a chain" },
+          { "text": "Fold the chain into its shape" }
+        ],
+        "hints": ["The builder needs something before it can start. What?", "First the copy, then the trip, then the building. When could it fold?"]
+      },
+      {
+        "type": "place",
+        "say": "Put each part on its job.",
+        "items": [{ "text": "nucleus" }, { "text": "ribosome" }, { "text": "mitochondrion" }, { "text": "membrane" }],
+        "spots": [{ "text": "builds proteins" }, { "text": "controls what goes in and out" }, { "text": "keeps the instructions" }, { "text": "gets energy from sugar" }],
+        "answer": [2, 0, 3, 1],
+        "hints": ["Start with the one you're surest of.", "In the bakery, which part is the recipe book, the cook, the oven and the back door?"]
+      },
+      {
+        "type": "choose",
+        "say": "The mitochondria in a cell stop working. What happens at the ribosomes?",
+        "options": [
+          { "text": "Nothing, they are a separate part" },
+          { "text": "They soon stop building, because each link costs energy" },
+          { "text": "They build faster to make up for it" }
+        ],
+        "answer": 1,
+        "hints": ["What did every piece in the chain cost?", "No energy scraps, no links."]
+      },
+      {
+        "type": "choose",
+        "say": "There is one mistake in the recipe in the nucleus. What will the cell do?",
+        "options": [
+          { "text": "Stop and wait for a new recipe" },
+          { "text": "Fix the protein at the ribosome" },
+          { "text": "Go on building, and the proteins may come out wrong" }
+        ],
+        "answer": 2,
+        "hints": ["Does the ribosome know what the recipe should say?", "The builder follows the copy exactly, mistakes and all."]
+      },
+      {
+        "type": "choose",
+        "say": "Why do your cells need oxygen?",
+        "options": [
+          { "text": "Mitochondria use it to get energy from sugar" },
+          { "text": "It fills cells up so they stay round" },
+          { "text": "Only lungs need oxygen" }
+        ],
+        "answer": 0,
+        "hints": ["Which part of the paper cell used the oxygen slips?", "It went in with sugar, and energy came out."]
+      },
+      {
+        "type": "choose",
+        "say": "Bacteria can make human insulin if they are given the human recipe. What does that show?",
+        "options": [
+          { "text": "Bacteria get diabetes" },
+          { "text": "Bacteria and people read the same kind of instructions" },
+          { "text": "Bacteria are made of human cells" }
+        ],
+        "answer": 1,
+        "hints": ["What does a cell need to have to follow a recipe from another living thing?", "If you can cook from a friend's recipe card, you must read the same language."]
+      },
+      { "type": "done", "say": "You can trace a problem from one part of a cell to the next!", "offscreen": "Pick a machine at home. Name three parts it depends on, and what you'd notice first if each one failed." }
+    ]
+  }
+}

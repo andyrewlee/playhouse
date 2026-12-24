@@ -1,0 +1,222 @@
+{
+  "id": "k3-m09-l01",
+  "order": 1,
+  "title": "Ten and some more",
+  "strand": "math",
+  "domain": "Math",
+  "week": 28,
+  "standards": ["K.NBT.A.1"],
+  "objective": "Your child builds numbers 11 to 19 with real objects as a group of exactly ten plus some extra ones, and says each one as 'ten and ___ more' (13 is ten and 3 more).",
+  "objectiveChild": "I can show a teen number as one group of ten and some more.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "20 straws, craft sticks or unsharpened pencils",
+    "2 rubber bands",
+    "Number cards 11 to 19",
+    "Paper and a crayon",
+    "Ten frame mats, one for each player",
+    "About 40 dried beans in a bowl",
+    "10 pennies or buttons for points"
+  ],
+  "manipulatives": ["k3-pr-ten-frame", "k3-pr-counters", "k3-pr-number-cards-0-20"],
+  "vocabulary": [
+    {"word": "ten", "meaning": "A group of exactly this many: all your fingers."},
+    {"word": "ones", "meaning": "Single things that are not in the group of ten."},
+    {"word": "teen number", "meaning": "A number from 11 to 19. It is one ten and some ones."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m09-l01-c1",
+      "prompt": "Show a bundle of 10 and 6 loose sticks. 'How many sticks?'",
+      "lookFor": "16, counting on from 10",
+      "ifNotYet": "Repeat Grab a Teen for two more days before the next lesson, staying with 11 to 15.",
+      "standards": ["K.NBT.A.1"],
+      "milestone": "3 of 3 correct, or 2 of 3 with a quick self-correction."
+    },
+    {
+      "id": "k3-m09-l01-c2",
+      "prompt": "'Build 12 with the bundle and loose sticks.'",
+      "lookFor": "Bundle plus 2 loose",
+      "ifNotYet": "Repeat Grab a Teen for two more days before the next lesson, staying with 11 to 15.",
+      "standards": ["K.NBT.A.1"],
+      "milestone": "3 of 3 correct, or 2 of 3 with a quick self-correction."
+    },
+    {
+      "id": "k3-m09-l01-c3",
+      "prompt": "'18 is ten and how many more?'",
+      "lookFor": "8",
+      "ifNotYet": "Repeat Grab a Teen for two more days before the next lesson, staying with 11 to 15.",
+      "standards": ["K.NBT.A.1"],
+      "milestone": "3 of 3 correct, or 2 of 3 with a quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m09-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Ten and Some More",
+        "instructions_parent": "Read each line to your child. For the frames, they color the top ten frame all one color and the extra another color, then write how many extra. For the counting boxes, they circle a group of 10 first, then count on.",
+        "items": [
+          {
+            "type": "fill-frame",
+            "number": 13,
+            "frame": "double-ten",
+            "prompt": "Color 13. 13 is ten and __ more."
+          },
+          {
+            "type": "fill-frame",
+            "number": 16,
+            "frame": "double-ten",
+            "prompt": "Color 16. 16 is ten and __ more."
+          },
+          {"type": "count-write", "picture": "balloon", "count": 14},
+          {"type": "count-write", "picture": "cookie", "count": 11},
+          {
+            "type": "draw-box",
+            "prompt": "Draw a bundle of ten sticks and 5 more sticks. What number did you make? __",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-ten-frame", "k3-pr-counters", "k3-pr-number-cards-0-20"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "count",
+        "say": "One full ten and some more. How many in all?",
+        "picture": "apple",
+        "count": 13,
+        "options": [3, 13, 31],
+        "answer": 13,
+        "arrangement": "ten-frame",
+        "hints": [
+          "Is the first frame full? A full frame is 10.",
+          "Start at ten and count on, one number for each extra. What number do you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "One full ten and some more. How many in all?",
+        "picture": "star",
+        "count": 16,
+        "options": [16, 6, 15],
+        "answer": 16,
+        "arrangement": "ten-frame",
+        "hints": [
+          "Is the first frame full? A full frame is 10.",
+          "Start at ten and count on, one number for each extra. What number do you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "One full ten and some more. How many in all?",
+        "picture": "ball",
+        "count": 11,
+        "options": [10, 12, 11],
+        "answer": 11,
+        "arrangement": "ten-frame",
+        "hints": [
+          "Is the first frame full? A full frame is 10.",
+          "Start at ten and count on, one number for each extra. What number do you say on the last one?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "One full ten and some more. How many in all?",
+        "picture": "duck",
+        "count": 18,
+        "options": [8, 18, 19],
+        "answer": 18,
+        "arrangement": "ten-frame",
+        "hints": [
+          "Is the first frame full? A full frame is 10.",
+          "Start at ten and count on, one number for each extra. What number do you say on the last one?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teen numbers are ten and some more. 14 is ten and how many more?",
+        "options": [{"numeral": 1}, {"numeral": 4}, {"numeral": 10}],
+        "answer": 1,
+        "hints": [
+          "Teen numbers have one full ten. Say the number. How many extras come after ten?",
+          "Hold up ten fingers in your head, then the extras. Which number matches?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ten and 7 more is which number?",
+        "options": [{"numeral": 17}, {"numeral": 70}, {"numeral": 7}],
+        "answer": 0,
+        "hints": [
+          "Teen numbers have one full ten. Say the number. How many extras come after ten?",
+          "Hold up ten fingers in your head, then the extras. Which number matches?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "19 is ten and how many more?",
+        "options": [{"numeral": 1}, {"numeral": 10}, {"numeral": 9}],
+        "answer": 2,
+        "hints": [
+          "Teen numbers have one full ten. Say the number. How many extras come after ten?",
+          "Hold up ten fingers in your head, then the extras. Which number matches?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ten and 2 more is which number?",
+        "options": [{"numeral": 20}, {"numeral": 12}, {"numeral": 2}],
+        "answer": 1,
+        "hints": [
+          "Teen numbers have one full ten. Say the number. How many extras come after ten?",
+          "Hold up ten fingers in your head, then the extras. Which number matches?"
+        ]
+      },
+      {
+        "type": "build",
+        "say": "Fill the top ten frame. Extras go on the bottom frame. Make 12.",
+        "target": 12,
+        "container": "double-ten-frame",
+        "item": "counter",
+        "twoColor": true,
+        "hints": [
+          "Fill the top frame first. How many make a full frame?",
+          "Now count on from ten as you put the extras on the bottom frame. Stop when you say 12. Did you stop there?"
+        ]
+      },
+      {
+        "type": "build",
+        "say": "Make 15.",
+        "target": 15,
+        "container": "double-ten-frame",
+        "item": "counter",
+        "twoColor": true,
+        "hints": [
+          "Fill the top frame first. How many make a full frame?",
+          "Now count on from ten as you put the extras on the bottom frame. Stop when you say 15. Did you stop there?"
+        ]
+      },
+      {
+        "type": "build",
+        "say": "Make 17.",
+        "target": 17,
+        "container": "double-ten-frame",
+        "item": "counter",
+        "twoColor": true,
+        "hints": [
+          "Fill the top frame first. How many make a full frame?",
+          "Now count on from ten as you put the extras on the bottom frame. Stop when you say 17. Did you stop there?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Grab a Teen: Your child grabs a big handful of counters. Fill the ten frame first, then put the extras beside it. Say it together: 'Ten and 4 more is fourteen.' If they grab fewer than 11, grab again."
+      }
+    ]
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "id": "k1-u07-m2",
+  "order": 2,
+  "title": "Next To, Behind, In Front",
+  "strand": "math",
+  "domain": "position",
+  "week": 26,
+  "standards": ["K.G.A.1"],
+  "skills": ["geo-position-words"],
+  "foundations": ["P-MATH 10"],
+  "objective": "Places toys next to, behind and in front of things when asked.",
+  "objectiveChild": "Where is Teddy hiding? Next to the pot, behind the pot or in front of the pot!",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "Position cards (to print)",
+    "a teddy or small toy animal",
+    "a flower pot",
+    "big cup or shoebox",
+    "a toy bug or bee",
+    "feelings faces (to print)",
+    "music and pose cards (to print)",
+    "crayons"
+  ],
+  "manipulatives": ["position-cards", "pose-cards", "feelings-faces"],
+  "vocabulary": ["next to", "behind", "in front of", "where", "beside"],
+  "review": ["k1-u02-m3", "k1-u03-m5"],
+  "prerequisites": ["k1-u02-m3"],
+  "checks": [
+    {
+      "id": "k1-u07-m2-check",
+      "prompt": "Run it during play on a review day. Put a toy and a box in front of your child and give one direction at a time. Say: \"Put the toy next to the box.\" Then: \"Behind the box.\" Then: \"In front of the box.\"",
+      "lookFor": "your child places the toy right for 2 of the 3 words on their own, in any order, with no pointing from you.",
+      "ifNotYet": "Not yet looks like: your child gets one right, or needs you to point. Play the body game with just the tricky word for a week. Keep the words in review at 1, 3, 7 and 14 days, mixing in in, on and under.",
+      "standards": ["K.G.A.1"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u07-m2.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Where Is the Bee?",
+        "skill_ids": ["geo-position-words"],
+        "instruction_for_parent": "Each box shows the bee in two places. Say where the bee should be. Your child colors the bee in that place.",
+        "layout": "grid",
+        "items": [
+          {
+            "pictures": ["flower", "bee"],
+            "mover": "bee",
+            "positions": ["next to", "on top"],
+            "task": "color the bee next to the flower"
+          },
+          {
+            "pictures": ["tree", "bee"],
+            "mover": "bee",
+            "positions": ["behind", "in front of"],
+            "task": "color the bee behind the tree"
+          },
+          {
+            "pictures": ["bucket", "bee"],
+            "mover": "bee",
+            "positions": ["in front of", "next to"],
+            "task": "color the bee in front of the bucket"
+          },
+          {
+            "pictures": ["house", "bee"],
+            "mover": "bee",
+            "positions": ["behind", "next to"],
+            "task": "color the bee next to the house"
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit next to your child. Today: next to, behind and in front of. Hide a toy behind a cup first.",
+    "screens": [
+      {
+        "type": "place",
+        "say": "Put the bee next to the flower.",
+        "hints": [
+          "Hmm, let's try again.",
+          "Next to means right beside. Look at the glowing spot.",
+          "Watch. Right beside. Now you slide the bee there."
+        ],
+        "praise": "You put the bee right beside the flower.",
+        "parentCard": "Ask: Where is the bee now?",
+        "items": [{"picture": "bee", "name": "the bee"}],
+        "spots": [
+          {"picture": "flower", "name": "the flower"},
+          {"empty": true, "name": "next to the flower"}
+        ],
+        "answer": [1]
+      },
+      {
+        "type": "choose",
+        "say": "Which bunny is behind the carrot?",
+        "hints": [
+          "Hmm, let's look again.",
+          "Which bunny is hiding at the back?",
+          "This bunny is behind. The carrot hides it. Tap it."
+        ],
+        "praise": "You found the bunny hiding behind the carrot.",
+        "parentCard": "Hide a toy behind something real.",
+        "options": [{"picture": "bunny-behind-carrot"}, {"picture": "bunny-in-front-carrot"}],
+        "answer": 0
+      },
+      {
+        "type": "place",
+        "say": "Put Teddy in front of the pot.",
+        "hints": [
+          "Hmm, let's try again.",
+          "In front means closer to you. Look at the glowing spot.",
+          "Watch. Closer to you. Now you slide Teddy there."
+        ],
+        "praise": "You put Teddy in front. Now we can see all of Teddy.",
+        "parentCard": "Ask: Can you see all of Teddy?",
+        "items": [{"picture": "teddy", "name": "Teddy"}],
+        "spots": [
+          {"picture": "pot", "name": "the pot"},
+          {"empty": true, "name": "in front of the pot"}
+        ],
+        "answer": [1],
+        "layout": "column"
+      },
+      {
+        "type": "say-aloud",
+        "say": "Tell your grown-up where the bee is.",
+        "hints": [
+          "Look at the bee.",
+          "Is the bee next to the flower, or behind it?",
+          "The bee is next to the flower. You say it."
+        ],
+        "praise": "You told where the bee is!",
+        "parentCard": "Tap thumbs-up when your child says any position word."
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's play hide and seek with Teddy.",
+        "offscreen": "Garden Bug Hide and Seek"
+      }
+    ]
+  }
+}

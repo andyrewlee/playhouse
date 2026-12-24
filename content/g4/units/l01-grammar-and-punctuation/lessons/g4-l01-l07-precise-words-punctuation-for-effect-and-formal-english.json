@@ -1,0 +1,136 @@
+{
+  "id": "g4-l01-l07",
+  "order": 7,
+  "title": "Precise words, punctuation for effect, and formal or informal English",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.4.3.a", "L.4.3.b", "L.4.3.c"],
+  "objective": "Your child replaces vague words (nice, good, stuff, went, said) with precise ones that say exactly what they mean (sprinted, whispered, a golden retriever). Your child chooses punctuation for effect: an exclamation point for real excitement or danger, a question to make the reader wonder, and an ellipsis or a very short sentence for suspense. Your child tells apart moments that call for formal English, such as presenting to a group or writing to an adult they don't know, from moments where informal talk is fine, such as chatting with friends in a small group.",
+  "objectiveChild": "I can pick exact words, use punctuation to make my writing exciting, and tell when to use formal English and when everyday talk is fine.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Three similar cups",
+    "A book",
+    "2 paper strips",
+    "6 small squares of paper",
+    "26 index cards",
+    "A marker",
+    "Sticky notes",
+    "A pencil",
+    "Lined paper",
+    "A one-minute timer"
+  ],
+  "vocabulary": [
+    {"word": "precise", "meaning": "Exact. A precise word says exactly what you mean: sprinted instead of went."},
+    {"word": "vague", "meaning": "Not clear or exact: nice, good, thing and stuff are vague words."},
+    {"word": "ellipsis", "meaning": "Three dots (...) that show a pause, a trailing off or something left unsaid."},
+    {"word": "effect", "meaning": "The feeling or result a writer wants a reader to have, such as excitement, surprise or suspense."},
+    {"word": "formal English", "meaning": "Careful, complete language for presentations, reports and messages to people you don't know well."},
+    {"word": "informal English", "meaning": "Relaxed, everyday language for talking with friends and family."}
+  ],
+  "prerequisites": ["g4-l01-l06", "g4-w01-l05"],
+  "checks": [
+    {
+      "id": "g4-l01-l07-c1",
+      "prompt": "Write: 'The nice dog went across the yard and got the thing.' Say: 'Rewrite it with precise words so I can picture it exactly. Tell me why you chose two of your words.'",
+      "lookFor": "Vague words replaced with exact ones, such as The shaggy sheepdog bounded across the yard and snatched the frisbee, and reasons that name what each word shows.",
+      "ifNotYet": "Play Word upgrade for a few days with one plain sentence a day, swapping one vague word at a time.",
+      "standards": ["L.4.3.a"],
+      "milestone": "Secure: at least three vague words replaced, with a reason for two."
+    },
+    {
+      "id": "g4-l01-l07-c2",
+      "prompt": "Write: 'I opened the closet door and saw a huge spider.' Say: 'Change the punctuation, and you may split it into two sentences, to build suspense. Then tell me why your change works.'",
+      "lookFor": "A version such as I opened the closet door and saw... a huge spider! or I opened the closet door. Something moved. A huge spider! with a reason such as the dots make the reader wait.",
+      "ifNotYet": "For a few days, read one exciting page aloud and point out each exclamation point, ellipsis and short sentence, asking 'What does it make you feel?'",
+      "standards": ["L.4.3.b"],
+      "milestone": "Secure: a change that builds suspense and a reason that names the effect."
+    },
+    {
+      "id": "g4-l01-l07-c3",
+      "prompt": "Say: 'Tell me which is formal and which is informal, and why: giving your science report to the class, and planning a fort with your cousin. Then say the opening of the science report the formal way.'",
+      "lookFor": "The report is formal, the fort planning is informal, with reasons such as audience and purpose, and a formal opening such as Good morning. Today I will explain how plants drink water.",
+      "ifNotYet": "Play Two ways to say it for a few days, saying one idea to a friend and then to a group of grown-ups.",
+      "standards": ["L.4.3.c"],
+      "milestone": "Secure: both sorted with a reason and a formal opening given."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-l01-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Precise words, punctuation for effect, and formal or informal English",
+        "instructions_parent": "Read the directions aloud if it helps. Your child writes each answer in the blank, on the line or by circling.",
+        "items": [
+          {"type": "problem", "text": "Replace the vague word with a precise verb: The rabbit went into its hole.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Replace the vague word with a precise verb: \"Be quiet,\" said the librarian.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Replace the vague words: Arjun saw a big thing at the zoo.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Replace the vague words: Chloe's birthday cake was good.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Add punctuation for suspense: I reached into the dark bag and felt something cold and slimy", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Which sentence needs an exclamation point?", "choices": ["We ate lunch at noon.", "The kitchen is on fire."]},
+          {"type": "problem", "text": "Rewrite this as one long sentence followed by one very short sentence: The night was quiet, and nothing moved, and then the dog barked.", "answer": "lines", "lines": 2},
+          {"type": "choice", "text": "Formal or informal? Writing a thank-you letter to a visiting scientist.", "choices": ["formal", "informal"]},
+          {"type": "choice", "text": "Formal or informal? Telling your best friend Malik about a funny video.", "choices": ["formal", "informal"]},
+          {"type": "problem", "text": "Rewrite formally for a class presentation: So, um, volcanoes are, like, super hot mountains and stuff.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Precise words help a reader see exactly what you mean. Punctuation can add feeling. Formal English is for presenting, and informal talk is for friends.", "show": {"text": "The puppy sprinted across the yard and..."}},
+      {
+        "type": "choose",
+        "say": "Which word is most precise? The dog ___ across the yard to catch the ball.",
+        "options": [{"text": "went"}, {"text": "sprinted"}, {"text": "moved"}],
+        "answer": 1,
+        "hints": ["Which word helps you picture how fast the dog moved?", "Went and moved could mean slow or fast. Which word can only mean fast?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence gives a clearer picture?",
+        "options": [{"text": "We ate warm cinnamon pancakes with blueberries."}, {"text": "We ate some good stuff for breakfast."}],
+        "answer": 0,
+        "hints": ["Which sentence lets you picture the food?", "Good and stuff are vague words. Which sentence uses exact words instead?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word gives the most exact meaning? The baby ___ softly in the crib.",
+        "options": [{"text": "made a noise"}, {"text": "did something"}, {"text": "whimpered"}],
+        "answer": 2,
+        "hints": ["Which choice tells you exactly what sound the baby made?", "Made a noise and did something are vague. Which one is a single exact verb?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence makes the reader wait for a surprise?",
+        "options": [{"text": "I opened the box and saw... a kitten!"}, {"text": "I opened the box and saw a kitten."}],
+        "answer": 0,
+        "hints": ["Read both aloud. In which one does your voice pause before the surprise?", "Which punctuation makes a pause: three dots or a plain period?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence really needs an exclamation point?",
+        "options": [{"text": "My shirt is blue!"}, {"text": "Watch out for the hot pot!"}, {"text": "The library opens at nine!"}],
+        "answer": 1,
+        "hints": ["Which sentence shows danger or strong feeling?", "Which one would you shout to keep someone safe?"]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each moment: formal English or informal talk?",
+        "bins": [{"text": "Formal"}, {"text": "Informal"}],
+        "items": [{"text": "Giving a report to the class", "bin": 0}, {"text": "Joking with your cousin", "bin": 1}, {"text": "Writing to a museum to ask a question", "bin": 0}, {"text": "Planning a game with friends", "bin": 1}, {"text": "Presenting a project to judges", "bin": 0}, {"text": "Chatting in a small group at lunch", "bin": 1}],
+        "hints": ["Who is listening? Friends and family, or a group or people you don't know well?", "Presenting and writing to people you don't know call for careful language. Which ones are those?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the better way to begin a talk in front of a group?",
+        "options": [{"text": "Hey guys, so like, bats are super cool."}, {"text": "Good morning. Today I will tell you about bats."}],
+        "answer": 1,
+        "hints": ["Which one sounds like chatting with a friend, and which sounds like presenting?", "A presentation uses complete sentences and no fillers like so and like. Which one does that?"]
+      },
+      {"type": "done", "say": "You chose exact words, used punctuation for effect and matched your language to your audience.", "offscreen": "Tell someone about your day twice: once like you are texting a friend, and once like you are giving a report."}
+    ]
+  }
+}

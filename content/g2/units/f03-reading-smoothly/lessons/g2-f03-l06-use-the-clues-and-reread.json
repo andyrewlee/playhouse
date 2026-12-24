@@ -1,0 +1,128 @@
+{
+  "id": "g2-f03-l06",
+  "order": 6,
+  "title": "Use the clues and reread",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.2.4.c", "RF.2.4.a"],
+  "objective": "Your child learns to use context to read and understand words that can be said two ways (read and read, wind and wind, tear and tear, close and close) and to work out the meaning of a new word from the sentences around it. Your child also learns to notice when they are mixed up about a story and go back and reread to fix it.",
+  "objectiveChild": "I can use the words around a word to read it and understand it, and go back and reread when I'm mixed up.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The reading passage in this lesson, copied out in big print",
+    "16 index cards for two-way word sentences",
+    "A pencil",
+    "Sticky notes or small paper squares",
+    "Paper for keeping score",
+    "A children's dictionary, if you have one"
+  ],
+  "vocabulary": [
+    {"word": "context clue", "meaning": "A word or sentence nearby that helps you read or understand a word."},
+    {"word": "two-way word", "meaning": "A word spelled the same that can be said two ways, like read and read, with two meanings."},
+    {"word": "reread", "meaning": "To go back and read a part again, to fix a word or to understand better."}
+  ],
+  "prerequisites": ["g2-f03-l04", "g2-f03-l05"],
+  "checks": [
+    {
+      "id": "g2-f03-l06-c1",
+      "prompt": "Write: 'The wind blew the kite up high. Wind the string so it doesn't get in a knot.' 'Read these to me. How did you know how to say each wind?'",
+      "lookFor": "Reads the first wind with a short i (like win) and the second with a long i (like find), and explains from the sentence: wind that blows a kite is air; you wind a string by turning it around.",
+      "ifNotYet": "Read each sentence both ways and ask, 'Which one makes sense?' Play Two-way word detective with one pair a day for a week.",
+      "standards": ["RF.2.4.c"],
+      "milestone": "Secure: both words said right, with a reason from the sentence."
+    },
+    {
+      "id": "g2-f03-l06-c2",
+      "prompt": "After your child reads The Sailboat Race, ask: 'How did Grandpa fix the sail? What was the string for?' If your child isn't sure, ask only: 'Where could you find out?'",
+      "lookFor": "Goes back to the story on their own, rereads, and answers: he patched the tear with tape; to pull the boat back to shore.",
+      "ifNotYet": "Point to the paragraph that holds the answer and say, 'Reread this part, then tell me.' Next time, let your child find the paragraph.",
+      "standards": ["RF.2.4.c", "RF.2.4.a"],
+      "milestone": "Secure: rereads without being told to, and gives both answers."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-f03-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Use the clues and reread",
+        "instructions_parent": "First your child rereads The Sailboat Race, printed here. For 1 to 8 they read each sentence aloud, say the bold word the right way and tell you the clue that helped. For 9 and 10 they look back in the story and write the answer.",
+        "items": [
+          {"type": "passage", "part": "The Sailboat Race"},
+          {"type": "oral", "text": "Did you **read** the note I left yesterday?"},
+          {"type": "oral", "text": "Please **read** this sign to me."},
+          {"type": "oral", "text": "The **wind** made the trees sway."},
+          {"type": "oral", "text": "Kai helped his grandma **wind** the yarn into a ball."},
+          {"type": "oral", "text": "Sit **close** to me so you can see the book."},
+          {"type": "oral", "text": "**Close** the gate so the dog stays in."},
+          {"type": "oral", "text": "Nia's kite has a **tear**, so it won't fly."},
+          {"type": "problem", "text": "The ice skater **glided** across the pond. What does glided mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Story question: Why did Ava take a bow? If you aren't sure, go back and reread.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Story question: Read the story's last paragraph again. What does Grandpa want to do next year?", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Some words can be said two ways. Use the words around them as clues. If you get mixed up, go back and reread.", "show": {"text": "She saw a tear in the sail. A tear rolled down her cheek."}},
+      {
+        "type": "choose",
+        "say": "Read: Ava saw a small tear in the sail. What does tear mean in this sentence?",
+        "options": [{"text": "a rip or a hole"}, {"text": "a drop of water from your eye"}],
+        "answer": 0,
+        "hints": ["Where is the tear? Look at the words after it.", "Can a sail cry? What could be wrong with a sail?"]
+      },
+      {
+        "type": "choose",
+        "say": "Read: A tear rolled down her cheek. What does tear mean in this sentence?",
+        "options": [{"text": "a rip or a hole"}, {"text": "a drop of water from your eye"}],
+        "answer": 1,
+        "hints": ["Where is the tear now? Find the word cheek.", "What rolls down your cheek when you are sad?"]
+      },
+      {
+        "type": "choose",
+        "say": "Read: Ava set her boat in the water close to the dock. What does close mean here?",
+        "options": [{"text": "near"}, {"text": "shut"}],
+        "answer": 0,
+        "hints": ["Can you shut a boat to a dock?", "Is the boat far from the dock, or just a little way from it?"]
+      },
+      {
+        "type": "choose",
+        "say": "Read: The wind filled Ava's sail, and her little boat glided across the lake. What does glided mean?",
+        "options": [{"text": "sank to the bottom"}, {"text": "moved smoothly and easily"}, {"text": "stopped still"}],
+        "answer": 1,
+        "hints": ["The wind filled the sail. What does a boat do when the wind fills its sail?", "Read the next sentence: It passed one boat, then two. Was the boat moving?"]
+      },
+      {
+        "type": "sort",
+        "say": "Read each sentence. Is read about the past, said like red, or about now or later, said like reed?",
+        "bins": [{"text": "Already happened"}, {"text": "Now or later"}],
+        "items": [
+          {"text": "Yesterday Ava read the rules.", "bin": 0},
+          {"text": "I like to read every night.", "bin": 1},
+          {"text": "We read that book last week.", "bin": 0},
+          {"text": "Will you read to me?", "bin": 1}
+        ],
+        "hints": ["Look for time clue words like yesterday, last week or will.", "If it already happened, read sounds like the color red."]
+      },
+      {
+        "type": "choose",
+        "say": "Read: Then Ava wound a long string onto a spool, so she could pull the boat back to shore. What was the string for?",
+        "options": [{"text": "to tie up her hair"}, {"text": "to fix the sail"}, {"text": "to pull the boat back"}],
+        "answer": 2,
+        "hints": ["Read the part after the word so. It tells why.", "What did Ava want to do with the boat after the race?"]
+      },
+      {
+        "type": "choose",
+        "say": "You finish a page and you're mixed up about why Ava cried. What should you do?",
+        "options": [{"text": "Guess and keep going."}, {"text": "Skip to the end."}, {"text": "Go back and reread the part just before she cried."}],
+        "answer": 2,
+        "hints": ["If you guess, will you know what really happened?", "The answer is in words you already read. Where should you look?"]
+      },
+      {"type": "say-aloud", "say": "Read this to your grown-up: On race day, the wind was strong. Ava saw a small tear in the sail. Then tell what tear means here.", "hints": ["Read it once. Which way did you say tear? Does it rhyme with hair or with here?", "Where is the tear? Use that clue and read it again."]},
+      {"type": "done", "say": "You used the clues and went back to reread, like a real reading detective! Now let's read away from the screen.", "offscreen": "Two-way word detective: a grown-up writes a sentence with read, wind, tear or close. You find the clue and read it the right way."}
+    ]
+  }
+}

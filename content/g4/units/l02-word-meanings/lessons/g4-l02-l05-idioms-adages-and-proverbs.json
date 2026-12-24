@@ -1,0 +1,146 @@
+{
+  "id": "g4-l02-l05",
+  "order": 5,
+  "title": "Idioms, adages and proverbs",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.4.5.b"],
+  "objective": "Your child recognizes and explains common idioms, such as break the ice, let the cat out of the bag and cost an arm and a leg, whose meaning is different from what the words say. They also recognize and explain common adages and proverbs, short old sayings that give advice or state a truth, such as look before you leap and many hands make light work, and tell when someone might say one.",
+  "objectiveChild": "I can explain what common idioms, adages and proverbs mean and when people use them.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Index cards",
+    "A marker",
+    "Five sheets of paper folded like greeting cards",
+    "Crayons or colored pencils",
+    "A small bag or bowl for drawing cards",
+    "A strip of paper for a game track",
+    "Two buttons or coins for game pieces"
+  ],
+  "vocabulary": [
+    {"word": "idiom", "meaning": "A group of words that means something different from what the words say: break the ice means start a friendly conversation."},
+    {"word": "proverb", "meaning": "A short, well-known saying that gives advice or tells something people believe is true: look before you leap."},
+    {"word": "adage", "meaning": "An old saying that people have repeated for a long time. Adage and proverb mean almost the same thing."},
+    {"word": "advice", "meaning": "An idea about what someone should do."},
+    {"word": "let the cat out of the bag", "meaning": "To tell a secret, often by accident."}
+  ],
+  "prerequisites": ["g4-l02-l04"],
+  "checks": [
+    {
+      "id": "g4-l02-l05-c1",
+      "prompt": "Say: 'On the first day of camp, the counselor played a silly game to break the ice. What does break the ice mean? How do you know it isn't about real ice?'",
+      "lookFor": "To help people who don't know each other start talking and feel comfortable. Your child points to clues such as first day and a silly game, and says there's no real ice at camp.",
+      "ifNotYet": "Ask, 'How do people feel on the first day with new kids? What would a silly game do?' Then draw the literal picture and the real meaning side by side.",
+      "standards": ["L.4.5.b"],
+      "milestone": "Secure: the meaning with a clue from the sentence, no hint."
+    },
+    {
+      "id": "g4-l02-l05-c2",
+      "prompt": "Say: 'Ben wanted to quit piano, but his teacher said, Practice makes perfect. What does that proverb mean, and why did the teacher say it?'",
+      "lookFor": "If you keep practicing, you get better and better. The teacher wanted Ben to keep going because practice would help him improve.",
+      "ifNotYet": "Ask, 'What gets better when you do it again and again? Can you think of something you got better at by practicing?'",
+      "standards": ["L.4.5.b"],
+      "milestone": "Secure: the advice and the reason it fits, with no hint."
+    },
+    {
+      "id": "g4-l02-l05-c3",
+      "prompt": "Say: 'Tell me the difference between an idiom and a proverb, and give me one of each.'",
+      "lookFor": "An idiom is a phrase whose meaning is different from its words (a piece of cake means easy). A proverb is a whole saying that gives advice or a truth (look before you leap). Any fitting examples.",
+      "ifNotYet": "Lay out three idiom cards and three proverb cards and ask, 'Which ones give you advice? Which ones are phrases that mean something different from the words?'",
+      "standards": ["L.4.5.b"],
+      "milestone": "Secure: a clear difference and a correct example of each, with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-l02-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Idioms, adages and proverbs",
+        "instructions_parent": "Read each one aloud. Your child writes what the idiom or proverb means. For 6 to 8 they also write when someone might say it, and they tell you problem 10 aloud.",
+        "items": [
+          {"type": "problem", "text": "The math test was a piece of cake. I finished in ten minutes.", "answer": "box", "box_width": 2.6},
+          {"type": "problem", "text": "Grandpa is under the weather, so he's staying in bed today.", "answer": "box", "box_width": 2.6},
+          {"type": "problem", "text": "Hana is on the fence about which movie to watch; both look good.", "answer": "box", "box_width": 2.6},
+          {"type": "problem", "text": "We only eat at that fancy restaurant once in a blue moon.", "answer": "box", "box_width": 2.6},
+          {"type": "problem", "text": "Ravi was in hot water after he left the gate open and the dog ran away.", "answer": "box", "box_width": 2.6},
+          {"type": "problem", "text": "Actions speak louder than words.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The early bird catches the worm.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Two heads are better than one.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Is \"spill the beans\" an idiom or a proverb? How do you know?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Tell about a time in your own life when \"practice makes perfect\" was true."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "An idiom means something different from what its words say. A proverb, also called an adage, is an old saying that gives advice. Use the sentence to work out the meaning.", "show": {"text": "Idiom: a piece of cake means easy. Proverb: Look before you leap."}},
+      {
+        "type": "choose",
+        "say": "Our trip to the water park cost an arm and a leg. Mom said we'd have to save up before we go again. What does cost an arm and a leg mean?",
+        "options": [{"text": "was very expensive"}, {"text": "made us very sore"}, {"text": "was free"}],
+        "answer": 0,
+        "hints": ["Did anyone really lose an arm? Read what Mom said next.", "Why would the family need to save up? What does that tell you about the price?"],
+        "praise": "Yes. It cost a lot of money. The clue was saving up."
+      },
+      {
+        "type": "choose",
+        "say": "Jamal let the cat out of the bag and told his sister about her surprise party. What does let the cat out of the bag mean?",
+        "options": [{"text": "let a pet go outside"}, {"text": "told a secret"}, {"text": "forgot to bring a gift"}],
+        "answer": 1,
+        "hints": ["Was there a real cat? What did Jamal tell his sister?", "A surprise party is supposed to be kept quiet. What did Jamal do?"],
+        "praise": "Right. He told the secret, so the surprise was ruined."
+      },
+      {
+        "type": "sort",
+        "say": "Is each one an idiom or a proverb? Sort them.",
+        "bins": [{"text": "Idiom: a phrase with a hidden meaning"}, {"text": "Proverb: a saying that gives advice"}],
+        "items": [
+          {"text": "break the ice", "bin": 0},
+          {"text": "Practice makes perfect.", "bin": 1},
+          {"text": "a piece of cake", "bin": 0},
+          {"text": "Look before you leap.", "bin": 1},
+          {"text": "hold your horses", "bin": 0},
+          {"text": "Don't judge a book by its cover.", "bin": 1}
+        ],
+        "hints": ["Proverbs are whole sayings that tell you what to do or what is true.", "Does it give advice you could follow, or is it a phrase that means something like easy or wait?"],
+        "praise": "Great sorting. You can tell a phrase with a hidden meaning from a saying with advice."
+      },
+      {
+        "type": "choose",
+        "say": "Look before you leap. What advice does this proverb give?",
+        "options": [{"text": "always look down when you jump"}, {"text": "never try anything new"}, {"text": "think carefully before you act"}],
+        "answer": 2,
+        "hints": ["Is this proverb really only about jumping?", "What could go wrong if you jump into something without looking first? What should you do instead?"],
+        "praise": "Yes. Think it through before you do something big."
+      },
+      {
+        "type": "choose",
+        "say": "Don't count your chickens before they hatch. When would someone say this?",
+        "options": [{"text": "when a friend plans how to spend lemonade money before the stand has even opened"}, {"text": "when someone is buying eggs at the store"}, {"text": "when a farmer is feeding the hens"}],
+        "answer": 0,
+        "hints": ["The proverb isn't really about chickens. It's about counting on something before it happens.", "Which friend is counting on something that hasn't happened yet?"],
+        "praise": "Right. Don't count on something until it really happens."
+      },
+      {
+        "type": "choose",
+        "say": "Grandma said, 'Many hands make light work,' and the whole family helped clear the table. What does she mean?",
+        "options": [{"text": "the dishes are not heavy"}, {"text": "a job is easier when lots of people help"}, {"text": "wash your hands before dinner"}],
+        "answer": 1,
+        "hints": ["What did the whole family do after she said it?", "Light here means easy. What makes a job easy?"],
+        "praise": "Yes. With many helpers, the job feels easy."
+      },
+      {
+        "type": "choose",
+        "say": "Mia started opening presents before the guests sat down. 'Hold your horses!' said Dad. What did Dad mean?",
+        "options": [{"text": "wait and slow down"}, {"text": "go and ride a horse"}, {"text": "open them faster"}],
+        "answer": 0,
+        "hints": ["Are there horses at the party? What was Mia doing too soon?", "What would Dad want Mia to do until the guests sat down?"],
+        "praise": "Right. Hold your horses means wait and be patient."
+      },
+      {"type": "done", "say": "You cracked the code of idioms and proverbs!", "offscreen": "Pick one idiom. Draw its silly literal meaning on one side of a folded paper and what it really means on the other."}
+    ]
+  }
+}

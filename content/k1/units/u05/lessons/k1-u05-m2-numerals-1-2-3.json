@@ -1,0 +1,161 @@
+{
+  "id": "k1-u05-m2",
+  "order": 2,
+  "title": "Numerals 1, 2, 3",
+  "strand": "math",
+  "domain": "numerals",
+  "week": 18,
+  "standards": ["K.CC.A.3", "K.CC.B.4.a"],
+  "skills": ["cc-numeral-recognize"],
+  "foundations": ["P-MATH 5", "P-MATH 3"],
+  "objective": "Matches the numerals 1, 2 and 3 to groups of that many.",
+  "objectiveChild": "This is how we write 3. It means three things, like 3 raindrops!",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "numeral cards 1 2 and 3 (to print)",
+    "6 counters (to print)",
+    "dot cards 1 to 3 (to print)",
+    "Weather Station pages (to print)",
+    "scissors for you",
+    "crayons",
+    "a 4-face feelings card (happy, sad, mad, scared)"
+  ],
+  "manipulatives": ["numeral-cards", "counters", "dot-cards"],
+  "vocabulary": ["number", "one", "two", "three", "match", "weather"],
+  "review": ["k1-u04-m4", "k1-u02-m4"],
+  "prerequisites": ["k1-u02-m4", "k1-u05-m1"],
+  "checks": [
+    {
+      "id": "k1-u05-m2-check",
+      "prompt": "During play on another day, put out three groups of toys: 1, 2 and 3. Give your child the numeral cards in a mixed order. Say: Can you put each number with its group?",
+      "lookFor": "your child matches all three, then does it again after you shuffle the groups.",
+      "ifNotYet": "Not yet looks like: your child matches 1 but mixes 2 and 3, or puts cards down at random. If not yet, play the weather station with only 1 and 3 for a few days, then add 2 back.",
+      "standards": ["K.CC.A.3", "K.CC.B.4.a"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u05-m2.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Match the Weather",
+        "skill_ids": ["cc-numeral-recognize"],
+        "instruction_for_parent": "Cut out the 1, 2 and 3 tiles ahead of time. Point to a group and count it together, touching each picture. Your child puts the matching number tile on it. No writing.",
+        "layout": "cut-out",
+        "items": [
+          {
+            "pictures": ["sun"],
+            "count": 1,
+            "numeral": "1",
+            "task": "place the matching number tile"
+          },
+          {
+            "pictures": ["mitten"],
+            "count": 2,
+            "numeral": "2",
+            "task": "place the matching number tile"
+          },
+          {
+            "pictures": ["umbrella"],
+            "count": 3,
+            "numeral": "3",
+            "task": "place the matching number tile"
+          },
+          {"tiles": ["1", "2", "3"], "task": "number tiles to cut out"}
+        ]
+      },
+      {
+        "title": "Weather Station Clouds",
+        "skill_ids": ["cc-numeral-recognize"],
+        "instruction_for_parent": "Each cloud shows a number. Say the number. Your child puts that many raindrop counters on the cloud, counting with you.",
+        "layout": "mat",
+        "items": [
+          {"pictures": ["cloud"], "numeral": "1", "task": "put 1 raindrop on the cloud"},
+          {"pictures": ["cloud"], "numeral": "2", "task": "put 2 raindrops on the cloud"},
+          {"pictures": ["cloud"], "numeral": "3", "task": "put 3 raindrops on the cloud"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child with the 1, 2 and 3 cards. Today: numbers that match groups.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Watch! The number 3 means three raindrops.",
+        "hints": [
+          "Watch the raindrops fall again.",
+          "Count them with me. One, two, three.",
+          "Three raindrops. The 3 matches!"
+        ],
+        "praise": "You watched 3 raindrops match the number 3.",
+        "parentCard": "Hold up your 3 card. Count 3 fingers together.",
+        "show": [
+          {"numeral": 3},
+          {"picture": "raindrop"},
+          {"picture": "raindrop"},
+          {"picture": "raindrop"}
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the number 1.",
+        "hints": [
+          "Hmm, let's look again.",
+          "One is a straight line. Which one?",
+          "This is 1. Tap the 1!"
+        ],
+        "praise": "You found 1. One straight line means one thing.",
+        "parentCard": "Ask: Can you show me 1 finger?",
+        "options": [{"numeral": 1}, {"numeral": 3}],
+        "answer": 0
+      },
+      {
+        "type": "place",
+        "say": "Drag the 2 to the two clouds.",
+        "hints": [
+          "Hmm, let's look again.",
+          "Count the clouds. One, two.",
+          "Two clouds. Watch, then drag the 2 here!"
+        ],
+        "praise": "You put 2 with two clouds. They match!",
+        "parentCard": "Touch and count the clouds on screen together.",
+        "items": [{"numeral": 2, "name": "the 2"}],
+        "spots": [{"picture": "cloud", "dots": 2, "name": "the two clouds"}],
+        "answer": [0]
+      },
+      {
+        "type": "choose",
+        "say": "Which group goes with the 3?",
+        "hints": [
+          "Hmm, let's look again.",
+          "Let's count. Which group has three?",
+          "One, two, three umbrellas. Tap this one!"
+        ],
+        "praise": "You matched 3 with three umbrellas!",
+        "parentCard": "Ask: How do you know it's 3?",
+        "options": [{"picture": "umbrella-1"}, {"picture": "umbrella-3"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Tap the number 3.",
+        "hints": [
+          "Hmm, let's look again.",
+          "Three has two round bumps. Which one?",
+          "This is 3. Tap the 3!"
+        ],
+        "praise": "You found 3, even next to 2. You looked carefully!",
+        "parentCard": "Flip your real 3 card. Check the dots together.",
+        "options": [{"numeral": 2}, {"numeral": 3}],
+        "answer": 1
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's play weather station with real raindrops.",
+        "offscreen": "Weather station counting"
+      }
+    ]
+  }
+}

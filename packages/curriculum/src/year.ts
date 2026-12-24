@@ -1,0 +1,811 @@
+/**
+ * A year of homeschool, worked out from the course and what a family has marked done.
+ *
+ * Each level has a few tracks that run side by side (math, English, science and history). A track is a list
+ * of steps, one step for one day: a lesson that takes three days is three steps, and each unit ends with a
+ * day for its check. The plan is 36 weeks of 5 days. A track gets as many days a week as it needs to finish
+ * in that time, and the rest of its days are for practice, so there is room to be sick, slow or curious.
+ *
+ * Nothing here is a deadline. The next step is always the next one not done, whatever the date.
+ *
+ * Pure functions, used by the app's Today and Year pages and by the tools a family's agent has.
+ */
+import type { CourseLesson, CourseLevel, CourseUnit } from "./course"
+import { gradeOfLevel, isElementary, LEVEL_IDS, LEVEL_NAMES } from "./levels"
+import type { LogEntry } from "./log"
+import type { LevelId } from "./types"
+
+export const YEAR_WEEKS = 36
+export const YEAR_DAYS = 180
+
+export type TrackId = "lessons" | "phonics" | "math" | "english" | "world"
+
+/** One day's work in a track. */
+export interface Step {
+	/** What the log keeps: "g3-m06-l02:1" (day 1 of a lesson) or "g3-m06:check". */
+	readonly key: string
+	readonly track: TrackId
+	readonly unitId: string
+	/** The year-end check of this level: is the child ready for the next one? */
+	readonly ready?: LevelId
+	/** None for a unit's check. */
+	readonly lessonId?: string
+	/** Which day of the lesson this is, from 1. */
+	readonly session: number
+	readonly sessions: number
+	readonly minutes: number
+}
+
+export interface Track {
+	readonly id: TrackId
+	readonly name: string
+	readonly steps: readonly Step[]
+	/** Steps a week, so the track ends within the year. */
+	readonly perWeek: number
+}
+
+export const SUBJECT_IDS = [
+	"english",
+	"math",
+	"science",
+	"history",
+	"arts",
+	"movement",
+	"other",
+] as const
+export type SubjectId = (typeof SUBJECT_IDS)[number]
+export const SUBJECT_NAMES: Readonly<Record<SubjectId, string>> = {
+	english: "English language arts",
+	math: "Math",
+	science: "Science",
+	history: "History and social studies",
+	arts: "Art and music",
+	movement: "Health and movement",
+	other: "Other",
+}
+
+// ---------------------------------------------------------------- tracks
+
+/** The letter that names a unit's strand from Kindergarten up: "g3-m06" is "m". */
+const letterOf = (unitId: string): string => /^[^-]+-([a-z])\d/.exec(unitId)?.[1] ?? ""
+
+/**
+ * Lists woven into one, each spread evenly over the whole, so reading, writing, language and word study run
+ * side by side all year. `after` keeps a lesson behind the ones it builds on.
+ */
+function weave<A>(
+	lists: ReadonlyArray<readonly A[]>,
+	after: (item: A, placed: Set<A>) => boolean,
+): A[] {
+	const queues = lists.filter((l) => l.length > 0).map((l) => ({ l, at: 0 }))
+	const out: A[] = []
+	const placed = new Set<A>()
+	const total = queues.reduce((n, q) => n + q.l.length, 0)
+	while (out.length < total) {
+		const waiting = queues
+			.filter((q) => q.at < q.l.length)
+			.sort((a, b) => (a.at + 0.5) / a.l.length - (b.at + 0.5) / b.l.length)
+		const q = waiting.find((w) => after(w.l[w.at]!, placed)) ?? waiting[0]!
+		const item = q.l[q.at++]!
+		out.push(item)
+		placed.add(item)
+	}
+	return out
+}
+
+/** Science and history units by turns, each kept whole, so what a child knows about a topic can build. */
+function byTurns<A>(a: readonly A[], b: readonly A[]): A[] {
+	const out: A[] = []
+	for (let i = 0; i < Math.max(a.length, b.length); i++) {
+		if (a[i]) out.push(a[i]!)
+		if (b[i]) out.push(b[i]!)
+	}
+	return out
+}
+
+const CHECK_MINUTES = 30
+/** The year-end check is long, so it takes days: this many for math, then for English, each after its last unit. */
+const READY_DAYS = { k3: { math: 2, english: 2 }, grades: { math: 3, english: 4 } } as const
+const READY_MINUTES = 40
+/** Grades 7 and 8 need about an hour for each of those days. */
+const LONG_READY_MINUTES = 60
+/** Grade 7 and 8 unit checks are 40 to 50 minutes of work, so they take two days. */
+const LONG_CHECKS: ReadonlySet<LevelId> = new Set<LevelId>(["g7", "g8"])
+/** Before Kindergarten a check is a few games, and a sitting is short. */
+const PLAY_CHECK_MINUTES = 15
+
+function stepsOf(
+	track: TrackId,
+	lessons: readonly CourseLesson[],
+	checked: ReadonlySet<string>,
+	checkMinutes: number,
+	checkDays = 1,
+): Step[] {
+	const left = new Map<string, number>()
+	for (const l of lessons) left.set(l.unitId, (left.get(l.unitId) ?? 0) + 1)
+	return lessons.flatMap((l) => {
+		const sessions = Math.max(1, l.sessions ?? 1)
+		const steps: Step[] = Array.from({ length: sessions }, (_, i) => ({
+			key: `${l.id}:${i + 1}`,
+			track,
+			unitId: l.unitId,
+			lessonId: l.id,
+			session: i + 1,
+			sessions,
+			minutes: l.durationMin,
+		}))
+		const rest = left.get(l.unitId)! - 1
+		left.set(l.unitId, rest)
+		if (rest === 0 && checked.has(l.unitId))
+			for (let day = 1; day <= checkDays; day++)
+				steps.push({
+					key: `${l.unitId}:check${day > 1 ? `-${day}` : ""}`,
+					track,
+					unitId: l.unitId,
+					session: day,
+					sessions: checkDays,
+					minutes: checkMinutes,
+				})
+		return steps
+	})
+}
+
+/**
+ * Letters and numbers side by side: inside each unit the two take turns, so every week has both, two lessons
+ * on one day are never the same one, and a lesson's days fall on different days, which is what makes it stick.
+ */
+function sideBySide(steps: readonly Step[], isMath: (lessonId: string) => boolean): Step[] {
+	const units = new Map<string, Step[]>()
+	for (const s of steps) units.set(s.unitId, [...(units.get(s.unitId) ?? []), s])
+	return [...units.values()].flatMap((unit) => {
+		const lessons = unit.filter((s) => s.lessonId)
+		const turns = weave(
+			[lessons.filter((s) => !isMath(s.lessonId!)), lessons.filter((s) => isMath(s.lessonId!))],
+			() => true,
+		)
+		// One list is longer, so now and then a lesson meets its own next day: the step after goes between.
+		for (let i = 0; i + 2 < turns.length; i++)
+			if (turns[i]!.lessonId === turns[i + 1]!.lessonId)
+				turns.splice(i + 1, 2, turns[i + 2]!, turns[i + 1]!)
+		return [...turns, ...unit.filter((s) => !s.lessonId)]
+	})
+}
+
+export interface TracksOptions {
+	/** Lessons left out of the year: the optional extras. */
+	readonly skip?: ((lesson: CourseLesson) => boolean) | undefined
+	/** The level's lessons in the order a family meets them, for the levels before Kindergarten. */
+	readonly order?: readonly CourseLesson[] | undefined
+}
+
+/** The level's tracks. A unit ends with a day for its check: a sit-down one, or games before Kindergarten. */
+export function tracksOf(level: CourseLevel, options: TracksOptions = {}): Track[] {
+	const keep = (l: CourseLesson) => !options.skip?.(l)
+	const make = (id: TrackId, name: string, lessons: CourseLesson[]): Track[] => {
+		if (lessons.length === 0) return []
+		const checked = new Set(lessons.map((l) => l.unitId))
+		const play = id === "lessons"
+		const inOrder = stepsOf(
+			id,
+			lessons,
+			checked,
+			play ? PLAY_CHECK_MINUTES : CHECK_MINUTES,
+			LONG_CHECKS.has(level.id) ? 2 : 1,
+		)
+		const math = new Set(lessons.filter((l) => l.strand === "math").map((l) => l.id))
+		// Pre-K 3 already takes letters and numbers by turns; Pre-K 4 lists a unit's letters, then its numbers.
+		const steps = level.id === "k2" ? sideBySide(inOrder, (lesson) => math.has(lesson)) : inOrder
+		// The year ends with one look back over all of it: math after math's last unit, English after English's.
+		const ready = (key: string, session: number, sessions: number, minutes: number): Step => ({
+			key,
+			track: id,
+			unitId: lessons.at(-1)!.unitId,
+			ready: level.id,
+			session,
+			sessions,
+			minutes,
+		})
+		if (play) steps.push(ready(`${level.id}-ready:check`, 1, 1, PLAY_CHECK_MINUTES * 2))
+		if (id === "math" || id === "english") {
+			const days = READY_DAYS[level.id === "k3" ? "k3" : "grades"][id]
+			for (let day = 1; day <= days; day++)
+				steps.push(
+					ready(
+						`${level.id}-ready-${id}:${day}`,
+						day,
+						days,
+						LONG_CHECKS.has(level.id) ? LONG_READY_MINUTES : READY_MINUTES,
+					),
+				)
+		}
+		return [{ id, name, steps, perWeek: Math.max(1, Math.ceil(steps.length / YEAR_WEEKS)) }]
+	}
+	if (level.id !== "k3" && !isElementary(level.id)) {
+		const all = options.order ?? level.units.flatMap((u) => u.lessons)
+		return make("lessons", "Lesson", all.filter(keep))
+	}
+	const units = [...level.units].sort((a, b) => a.number - b.number)
+	const lessonsOf = (letters: string) =>
+		units.filter((u) => letters.includes(letterOf(u.id))).flatMap((u) => u.lessons.filter(keep))
+	const after = (l: CourseLesson, placed: Set<CourseLesson>) => {
+		const ids = new Set([...placed].map((p) => p.id))
+		const english = /^[^-]+-[frwl]\d/
+		return l.prerequisites.every(
+			(p) => !p.startsWith(`${level.id}-`) || !english.test(p) || ids.has(p),
+		)
+	}
+	const world = byTurns(
+		units.filter((u) => letterOf(u.id) === "s"),
+		units.filter((u) => letterOf(u.id) === "h"),
+	).flatMap((u) => u.lessons.filter(keep))
+	return [
+		...(level.id === "k3" ? make("phonics", "Phonics", lessonsOf("f")) : []),
+		...make("math", "Math", lessonsOf("m")),
+		...make(
+			"english",
+			level.id === "k3" ? "Books and writing" : "English",
+			weave((level.id === "k3" ? ["r"] : ["f", "r", "w", "l"]).map(lessonsOf), after),
+		),
+		...make("world", "Science and history", world),
+	]
+}
+
+// ---------------------------------------------------------------- what is done
+
+/** Every step a family has done. A lesson played with nothing logged for it counts as done on all its days. */
+export function doneKeys(
+	tracks: readonly Track[],
+	log: readonly LogEntry[],
+	touched: ReadonlySet<string> = new Set(),
+): Set<string> {
+	const out = new Set(log.map((e) => e.key))
+	const logged = new Set([...out].map((k) => k.split(":")[0]!))
+	for (const t of tracks)
+		for (const s of t.steps)
+			if (s.lessonId && touched.has(s.lessonId) && !logged.has(s.lessonId)) out.add(s.key)
+	return out
+}
+
+/** Lessons with every one of their days done. */
+export function doneLessons(tracks: readonly Track[], done: ReadonlySet<string>): Set<string> {
+	const out = new Set<string>()
+	const open = new Set<string>()
+	for (const t of tracks)
+		for (const s of t.steps) if (s.lessonId) (done.has(s.key) ? out : open).add(s.lessonId)
+	for (const id of open) out.delete(id)
+	return out
+}
+
+/**
+ * The next `n` steps of a track: the first ones not done after the furthest one done, then any gaps left
+ * behind. `from` is the lesson a placement or the family chose to start at; what is before it comes last.
+ */
+export function nextSteps(
+	track: Track,
+	done: ReadonlySet<string>,
+	n: number,
+	from?: string,
+): Step[] {
+	const { steps } = track
+	const start = Math.max(0, from ? steps.findIndex((s) => s.lessonId === from) : 0)
+	let furthest = start - 1
+	for (let i = start; i < steps.length; i++) if (done.has(steps[i]!.key)) furthest = i
+	// Go back for the rest of a lesson that was begun before going on.
+	const begun = steps.findIndex(
+		(s, i) =>
+			i >= start &&
+			i < furthest &&
+			!done.has(s.key) &&
+			s.session > 1 &&
+			done.has(`${s.lessonId}:${s.session - 1}`),
+	)
+	const order = [
+		...(begun >= 0 ? steps.slice(begun, begun + 1) : []),
+		...steps.slice(furthest + 1),
+		...steps.slice(start, furthest + 1),
+		...steps.slice(0, start),
+	]
+	const seen = new Set<string>()
+	const out: Step[] = []
+	for (const s of order) {
+		if (out.length >= n) break
+		if (done.has(s.key) || seen.has(s.key)) continue
+		seen.add(s.key)
+		out.push(s)
+	}
+	return out
+}
+
+// ---------------------------------------------------------------- the day
+
+/** How many steps fall on Monday to Friday, for each number of steps a week. */
+const PATTERNS: readonly (readonly number[])[] = [
+	[0, 0, 0, 0, 0],
+	[0, 0, 1, 0, 0],
+	[0, 1, 0, 1, 0],
+	[1, 0, 1, 0, 1],
+	[1, 1, 1, 1, 0],
+]
+
+/** Steps of a track on a school day, 0 (Monday) to 4 (Friday). */
+export function stepsOn(perWeek: number, weekday: number): number {
+	const whole = Math.floor(perWeek / 5)
+	return whole + PATTERNS[perWeek % 5]![weekday]!
+}
+
+/** A daily habit beside the lessons: the parts of a school day that aren't units. */
+export interface Habit {
+	readonly id: string
+	readonly title: string
+	readonly minutes: number
+	readonly subject: SubjectId
+	readonly text: string
+}
+
+/** Its line in the log. The grade is in it, so each grade's weeks start at the first. */
+export const wordKey = (level: LevelId): string => `words:${level}`
+/** The weekly math mix's line in the log, in the grade the child does math in. */
+export const mixKey = (level: LevelId): string => `mix:${level}`
+/** The weekly talk about a whole book, in the grade the child does English in. */
+export const bookKey = (level: LevelId): string => `book:${level}`
+/** A habit's name without the grade. */
+export const habitKind = (key: string): string => /^(words|mix|book):/.exec(key)?.[1] ?? key
+/** Whole books and the math mix start in Grade 2: Grade 1 is for learning to read. */
+const hasWeekly = (level: LevelId): boolean => (gradeOfLevel(level) ?? 0) >= 2
+const WORD_WORK: Omit<Habit, "id"> = {
+	title: "Word work",
+	minutes: 10,
+	subject: "english",
+	text: "One spelling a week, a little every day: read it, build it, write it. Open it for today's words.",
+}
+
+/**
+ * A little real writing every day, a different kind each weekday. The What Works Clearinghouse guide on
+ * elementary writing (17) asks for daily time to write; the lessons teach how, and this is where it's used.
+ */
+const WRITING: readonly string[] = [
+	"A few lines about something that really happened. Drawing first is fine. Don't fix the spelling: ask one question about it.",
+	"What did science or history show? Your child explains it in their own words, with a labeled drawing.",
+	"Something for somebody: a letter, a list, a sign, a card, the rules of a game.",
+	"The long piece that goes with this season's book, one step more. In Grade 1, whatever they like.",
+	"Pick the best page of the week, make one part better, and read it out loud to someone.",
+]
+const WRITING_OLDER: readonly string[] = [
+	"A page about the book they are reading: a line worth copying out, and why.",
+	"Science or history in their own words, with the notes closed. Then open them and fix what's wrong.",
+	"One side of an argument from dinner or the news, with the best reason first and the other side answered.",
+	"The long piece that goes with this season's book. Open it for this week's step.",
+	"Read this week's pages out loud. Cut a sentence, fix a paragraph, and show it to someone.",
+]
+const writing = (grade: number, weekday: number): Habit => ({
+	id: "write",
+	title: "Write something",
+	minutes: grade <= 1 ? 10 : grade <= 2 ? 15 : grade <= 5 ? 20 : 25,
+	subject: "english",
+	text: (grade <= 5 ? WRITING : WRITING_OLDER)[weekday % 5]!,
+})
+
+/** The habits of a level's day. What the research on reading, practice and memory asks for, kept short. */
+export function habitsOf(
+	level: LevelId,
+	weekday: number,
+	english: LevelId = level,
+	math: LevelId = level,
+): Habit[] {
+	const grade = gradeOfLevel(level) ?? 0
+	if (!isElementary(level)) {
+		const k = level === "k3"
+		return [
+			{
+				id: "read-aloud",
+				title: "Read aloud together",
+				minutes: k ? 20 : 15,
+				subject: "english",
+				text: "Read a story or a fact book. Stop once or twice to wonder about something. Read favorites again.",
+			},
+			{
+				id: "song",
+				title: "A song or a rhyme",
+				minutes: 5,
+				subject: "arts",
+				text: k
+					? "Sing a song or say a rhyme together. Clap the beats."
+					: "Sing a counting song or say a nursery rhyme together.",
+			},
+			{
+				id: "make",
+				title: "Draw, build or pretend",
+				minutes: k ? 20 : 25,
+				subject: "arts",
+				text: "Crayons, blocks, dough or dressing up. Let your child lead, and talk about what they are making.",
+			},
+			{
+				id: "move",
+				title: "Play outside",
+				minutes: 60,
+				subject: "movement",
+				text: "Run, climb, throw and dig. An hour or more over the day.",
+			},
+		]
+	}
+	const older = grade >= 6
+	const out: Habit[] = [
+		weekday === 4 && hasWeekly(math)
+			? {
+					id: mixKey(math),
+					title: "Weekly math mix",
+					minutes: grade <= 2 ? 20 : 30,
+					subject: "math",
+					text: "One page of problems, old and new in any order. Deciding what kind each one is does half the teaching.",
+				}
+			: {
+					id: "practice",
+					title: "Quick practice",
+					minutes: 10,
+					subject: "math",
+					text:
+						grade <= 5
+							? "The Review game, then a round of math facts. Mixing old and new is what makes it stick."
+							: "The Review game, with questions from earlier units mixed up on purpose, then a round of math facts.",
+				},
+		...(isElementary(english)
+			? [
+					{
+						...WORD_WORK,
+						id: wordKey(english),
+						...(gradeOfLevel(english)! >= 6
+							? {
+									text: "A root or a few strong words a week, a little every day. Open it for today's.",
+								}
+							: {}),
+					},
+				]
+			: []),
+		...(weekday === 3 && hasWeekly(english)
+			? [
+					{
+						id: bookKey(english),
+						title: "Talk about the book",
+						minutes: 20,
+						subject: "english" as const,
+						text: "The whole book you are reading together. Open it for this week's part, good questions, and what to listen for.",
+					},
+				]
+			: []),
+		writing(grade, weekday),
+		{
+			id: "own-reading",
+			title: "Reading on their own",
+			minutes: grade <= 2 ? 15 : grade <= 5 ? 25 : 30,
+			subject: "english",
+			text:
+				grade <= 2
+					? "A book your child can mostly read, out loud to you. Help with a hard word after they have tried it."
+					: "A book your child picked. Ask one real question about it afterward.",
+		},
+		{
+			id: "read-aloud",
+			title: "Read aloud together",
+			minutes: older ? 15 : 20,
+			subject: "english",
+			text: older
+				? "Yes, still. A novel, a poem or a news story a bit above what they'd pick alone, read by either of you, then talked about."
+				: "A book harder than they could read alone. This is where big words and big ideas come from.",
+		},
+		weekday % 2 === 0
+			? {
+					id: "move",
+					title: "Move",
+					minutes: 60,
+					subject: "movement",
+					text: "An hour of running, riding, swimming, dancing or a sport, over the day.",
+				}
+			: {
+					id: "make",
+					title: "Art or music",
+					minutes: 30,
+					subject: "arts",
+					text: "Draw, paint, build, sing or play an instrument. Open it for this week's idea.",
+				},
+	]
+	return out
+}
+
+/** What a track asks for on a day with no new lesson, so math and English happen every day. */
+export interface PracticeDay {
+	readonly track: TrackId
+	readonly title: string
+	readonly text: string
+	readonly minutes: number
+}
+function practiceDay(track: Track, level: LevelId): PracticeDay | undefined {
+	const minutes = (gradeOfLevel(level) ?? 0) <= 2 ? 20 : 30
+	if (track.id === "math")
+		return {
+			track: "math",
+			title: "Math practice day",
+			text: "No new lesson. Go back to problems your child missed, play one of this unit's math games, or catch up.",
+			minutes,
+		}
+	if (track.id === "lessons")
+		return {
+			track: "lessons",
+			title: "Play it again",
+			text: "No new lesson. Pick a game from this unit's activities, do one your child liked again, or let them teach it to a stuffed animal.",
+			minutes: 10,
+		}
+	if (track.id === "english" && level !== "k3")
+		return {
+			track: "english",
+			title: "Reading and writing day",
+			text: "No new lesson. Finish or polish a piece of writing, or read a longer stretch and talk about it.",
+			minutes,
+		}
+	return undefined
+}
+
+/** One line of the day's list. */
+export type Block =
+	| {
+			readonly kind: "step"
+			readonly key: string
+			readonly track: Track
+			readonly step: Step
+			readonly done: boolean
+	  }
+	| {
+			readonly kind: "practice"
+			readonly key: string
+			readonly practice: PracticeDay
+			readonly done: boolean
+	  }
+	| { readonly kind: "habit"; readonly key: string; readonly habit: Habit; readonly done: boolean }
+
+export interface DayPlan {
+	readonly day: string
+	/** 0 Monday to 4 Friday. On a weekend it is Monday's list, to do then or now. */
+	readonly weekday: number
+	readonly weekend: boolean
+	readonly blocks: readonly Block[]
+	readonly minutes: number
+	/** Units that start with this day's steps: their parent guides are worth reading the evening before. */
+	readonly starting: readonly string[]
+}
+
+export interface PlanInput {
+	readonly level: LevelId
+	/** The grade its words and whole books come from, when English isn't from `level`. */
+	readonly english?: LevelId | undefined
+	/** The grade its math mix comes from, when math isn't from `level`. */
+	readonly math?: LevelId | undefined
+	readonly tracks: readonly Track[]
+	readonly log: readonly LogEntry[]
+	/** Lessons with something played or answered before today, for families who never tap Done. */
+	readonly touched?: ReadonlySet<string> | undefined
+	/** Where each track starts: a lesson id. */
+	readonly starts?: Partial<Record<TrackId, string>> | undefined
+	/** YYYY-MM-DD. */
+	readonly today: string
+}
+
+/** 0 Monday to 6 Sunday. */
+export const weekdayOf = (day: string): number => (new Date(`${day}T12:00:00Z`).getUTCDay() + 6) % 7
+
+/**
+ * The list for a day. It is worked out from what was done before that day, so marking a thing done ticks it
+ * and never makes the list grow.
+ */
+export function planDay(input: PlanInput): DayPlan {
+	const { level, tracks, log, today } = input
+	const actual = weekdayOf(today)
+	const weekend = actual > 4
+	const weekday = weekend ? 0 : actual
+	const before = doneKeys(
+		tracks,
+		log.filter((e) => e.day < today),
+		input.touched,
+	)
+	const now = new Set(log.filter((e) => e.day === today).map((e) => e.key))
+	const weekly = habitsOf(level, weekday, input.english, input.math)
+	const lessons = tracks.flatMap((track): Block[] => {
+		// A track starts on whatever day a family does.
+		const begun = track.steps.some((s) => before.has(s.key))
+		const n = Math.max(stepsOn(track.perWeek, weekday), begun ? 0 : 1)
+		const steps = nextSteps(track, before, n, input.starts?.[track.id])
+		if (steps.length > 0)
+			return steps.map((step) => ({
+				kind: "step",
+				key: step.key,
+				track,
+				step,
+				done: now.has(step.key),
+			}))
+		// On a Friday with no lesson, the weekly mix is the practice.
+		const practice =
+			track.id === "math" && weekly.some((h) => habitKind(h.id) === "mix")
+				? undefined
+				: practiceDay(track, level)
+		const key = `practice:${track.id}`
+		return practice ? [{ kind: "practice", key, practice, done: now.has(key) }] : []
+	})
+	const habits = weekly.map((habit): Block => ({
+		kind: "habit",
+		key: habit.id,
+		habit,
+		done: now.has(habit.id),
+	}))
+	// A quick review warms up the day, and the rest of the habits follow the lessons.
+	const warmsUp = (b: Block) => b.key === "practice" || habitKind(b.key) === "mix"
+	const blocks = [...habits.filter(warmsUp), ...lessons, ...habits.filter((b) => !warmsUp(b))]
+	const first = new Map<string, string>()
+	for (const t of tracks)
+		for (const s of t.steps) if (!first.has(s.unitId)) first.set(s.unitId, s.key)
+	return {
+		day: today,
+		weekday,
+		weekend,
+		blocks,
+		minutes: blocks.reduce((n, b) => n + minutesOf(b), 0),
+		starting: blocks.flatMap((b) =>
+			b.kind === "step" && first.get(b.step.unitId) === b.step.key ? [b.step.unitId] : [],
+		),
+	}
+}
+
+export const minutesOf = (b: Block): number =>
+	b.kind === "step" ? b.step.minutes : b.kind === "practice" ? b.practice.minutes : b.habit.minutes
+
+/** The school day after `day`. */
+export function nextSchoolDay(day: string): string {
+	const d = new Date(`${day}T12:00:00Z`)
+	do d.setUTCDate(d.getUTCDate() + 1)
+	while (d.getUTCDay() === 0 || d.getUTCDay() === 6)
+	return d.toISOString().slice(0, 10)
+}
+
+// ---------------------------------------------------------------- the year
+
+export interface UnitWeeks {
+	readonly unitId: string
+	readonly track: TrackId
+	/** The weeks it falls in when a family does every step on its day. */
+	readonly from: number
+	readonly to: number
+	readonly steps: number
+	readonly done: number
+}
+
+/** Each unit of a track with its weeks, in the order they start. */
+export function unitWeeks(track: Track, done: ReadonlySet<string>): UnitWeeks[] {
+	const out = new Map<string, { from: number; to: number; steps: number; done: number }>()
+	track.steps.forEach((s, i) => {
+		const week = Math.floor(i / track.perWeek) + 1
+		const u = out.get(s.unitId) ?? { from: week, to: week, steps: 0, done: 0 }
+		u.to = week
+		u.steps++
+		if (done.has(s.key)) u.done++
+		out.set(s.unitId, u)
+	})
+	return [...out].map(([unitId, u]) => ({ unitId, track: track.id, ...u }))
+}
+
+/** The week of the plan a track has reached: 1 at the start. */
+export function weekReached(track: Track, done: ReadonlySet<string>): number {
+	const n = track.steps.filter((s) => done.has(s.key)).length
+	return Math.min(YEAR_WEEKS, Math.floor(n / track.perWeek) + 1)
+}
+
+// ---------------------------------------------------------------- the record
+
+/** The subject a log entry counts toward. */
+export function subjectOf(
+	entry: LogEntry,
+	strandOf: (lessonOrUnit: string) => string | undefined,
+): SubjectId {
+	if (entry.subject) return entry.subject
+	if (entry.key === "practice" || entry.key === "practice:math") return "math"
+	if (entry.key === "practice:english" || entry.key === "practice:lessons") return "english"
+	const habit = HABIT_SUBJECT[habitKind(entry.key)]
+	if (habit) return habit
+	const strand = strandOf(entry.key.split(":")[0]!)
+	if (strand === "math" || strand === "science" || strand === "history") return strand
+	if (strand === "literacy") return "english"
+	return "other"
+}
+const HABIT_SUBJECT: Readonly<Record<string, SubjectId>> = {
+	words: "english",
+	book: "english",
+	mix: "math",
+	write: "english",
+	"own-reading": "english",
+	"read-aloud": "english",
+	song: "arts",
+	make: "arts",
+	move: "movement",
+}
+
+export interface Hours {
+	/** Days with anything on them. */
+	readonly days: number
+	readonly minutes: number
+	readonly bySubject: Readonly<Record<SubjectId, number>>
+}
+
+/** Days and minutes between two dates (both counted), in all and by subject. */
+export function hoursOf(
+	log: readonly LogEntry[],
+	from: string,
+	to: string,
+	strandOf: (lessonOrUnit: string) => string | undefined,
+): Hours {
+	const bySubject = Object.fromEntries(SUBJECT_IDS.map((s) => [s, 0])) as Record<SubjectId, number>
+	const days = new Set<string>()
+	let minutes = 0
+	for (const e of log) {
+		if (e.day < from || e.day > to || e.minutes <= 0) continue
+		days.add(e.day)
+		minutes += e.minutes
+		bySubject[subjectOf(e, strandOf)] += e.minutes
+	}
+	return { days: days.size, minutes, bySubject }
+}
+
+/** The school year a day falls in, July to June: "2026-07-01" to "2027-06-30". */
+export function schoolYearOf(day: string): { from: string; to: string; name: string } {
+	const [y, m] = day.split("-").map(Number) as [number, number]
+	const start = m >= 7 ? y : y - 1
+	return { from: `${start}-07-01`, to: `${start + 1}-06-30`, name: `${start} to ${start + 1}` }
+}
+
+/** "Ready for Grade 4? The year-end check" */
+const readyName = (level: string, subject?: string): string => {
+	const next = LEVEL_IDS[(LEVEL_IDS as readonly string[]).indexOf(level) + 1]
+	return `Ready for ${next ? LEVEL_NAMES[next] : "high school"}? The year-end check${subject === "math" ? ": math" : subject === "english" ? ": English" : ""}`
+}
+
+/** What a step is called: "Unit fractions: one equal part · day 1 of 2" or "Unit check: Fractions". */
+export function stepName(
+	step: Step,
+	lesson: CourseLesson | undefined,
+	unit: CourseUnit | undefined,
+): string {
+	const day = step.sessions > 1 ? ` · day ${step.session} of ${step.sessions}` : ""
+	if (step.ready) return `${readyName(step.ready, step.track)}${day}`
+	if (!step.lessonId) return `Unit check: ${unit?.title ?? step.unitId}${day}`
+	const title = lesson?.title ?? step.lessonId
+	return `${title}${day}`
+}
+
+const HABIT_NAMES: Readonly<Record<string, string>> = {
+	practice: "Quick practice",
+	"practice:math": "Math practice day",
+	"practice:english": "Reading and writing day",
+	"practice:lessons": "Played it again",
+	words: "Word work",
+	book: "Talked about the book",
+	mix: "Weekly math mix",
+	write: "Writing",
+	"own-reading": "Reading on their own",
+	"read-aloud": "Read aloud together",
+	song: "A song or a rhyme",
+	make: "Art or music",
+	move: "Moving and playing",
+}
+
+/** What a log entry was, in words. */
+export function entryName(
+	e: LogEntry,
+	lessons: ReadonlyMap<string, CourseLesson>,
+	units: ReadonlyMap<string, CourseUnit>,
+): string {
+	if (e.title) return e.title
+	const habit = HABIT_NAMES[habitKind(e.key)]
+	if (habit) return habit
+	const [id = "", part = ""] = e.key.split(":")
+	const ready = /^(\w+)-ready(?:-(\w+))?$/.exec(id)
+	if (ready) return readyName(ready[1]!, ready[2])
+	if (part.startsWith("check")) return `Unit check: ${units.get(id)?.title ?? id}`
+	const lesson = lessons.get(id)
+	const title = lesson?.title ?? id
+	return (lesson?.sessions ?? 1) > 1 ? `${title} · day ${part}` : title
+}

@@ -1,0 +1,171 @@
+{
+  "id": "g6-m10-l02",
+  "order": 2,
+  "title": "Writing equations from tables",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.EE.C.9", "MP7"],
+  "objective": "Your child reads a table of two variables, finds the rule that turns each x into its y (times a number, plus a number or minus a number), and writes it as an equation such as y = 6x or y = x + 7. They test the equation on every row, not just the first one, and go back the other way: make a table from an equation and find a missing value in either column.",
+  "objectiveChild": "I can find the rule in a table, write it as an equation and test it on every row.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "An empty cereal box or shoebox",
+    "Scissors",
+    "Index cards and a marker",
+    "Sticky notes",
+    "A calculator for checking",
+    "Paper and a pencil",
+    "A measuring cup with ounce marks",
+    "A ruler with inches and centimeters"
+  ],
+  "vocabulary": [
+    {"word": "input", "meaning": "A value of the independent variable that you put into the rule, often called x."},
+    {"word": "output", "meaning": "The value of the dependent variable that the rule gives back, often called y."},
+    {"word": "constant", "meaning": "A number in an equation that stays the same in every row, such as the 6 in y = 6x or the 7 in y = x + 7."},
+    {"word": "test", "meaning": "To put a row of the table into the equation and see whether it makes a true statement."}
+  ],
+  "prerequisites": ["g6-m10-l01"],
+  "checks": [
+    {
+      "id": "g6-m10-l02-c1",
+      "prompt": "Write a table with x: 3, 4, 7, 10 and y: 15, 20, 35, 50. Say: 'Write an equation for y. Then show me that it works for every row.'",
+      "lookFor": "y = 5x, tested on all four rows: 5 × 3 = 15, 5 × 4 = 20, 5 × 7 = 35, 5 × 10 = 50. Your child doesn't stop after one row.",
+      "ifNotYet": "Ask 'What do you do to 3 to get 15? Does the same thing turn 4 into 20?' Divide each y by its x on a calculator and look for a number that repeats. Do one table a day for a week, then ask again.",
+      "standards": ["6.EE.C.9", "MP7"],
+      "milestone": "All checks right on one day, with every row tested."
+    },
+    {
+      "id": "g6-m10-l02-c2",
+      "prompt": "Write a table with x: 0, 1, 2, 3 and y: 6, 7, 8, 9. Say: 'Write an equation for y, and use it to find y when x is 25.'",
+      "lookFor": "y = x + 6, and y = 31 when x = 25. Your child notices that y is always 6 more than x and that y = 6x fails (6 × 1 is not 7).",
+      "ifNotYet": "Have your child subtract x from y in every row on sticky notes. Ask 'What do you notice about the answers?' Do one plus table and one times table a day for a week, then ask again.",
+      "standards": ["6.EE.C.9", "MP7"],
+      "milestone": "All checks right on one day, with every row tested."
+    },
+    {
+      "id": "g6-m10-l02-c3",
+      "prompt": "Write a table with x: 1, 2, 3 and y: 3, 6, 9. Say: 'Someone says the equation is y = x + 2, because 1 + 2 = 3. What would you tell them?'",
+      "lookFor": "The equation fits the first row only: 2 + 2 is 4, not 6. The equation that fits every row is y = 3x. Your child explains why one row is not enough.",
+      "ifNotYet": "Test the equation together row by row, writing a check mark or a cross beside each row. Ask 'How many crosses does it take to show an equation is wrong?' Do one test a day for a week, then ask again.",
+      "standards": ["6.EE.C.9", "MP7"],
+      "milestone": "All checks right on one day, with every row tested."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m10-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Writing equations from tables",
+        "instructions_parent": "For each table, your child writes the equation and then tests it on every row, ticking each row that works. They fill in the empty tables for problems 5, 6 and 10.",
+        "items": [
+          {"type": "problem", "text": "Write the equation for the table.", "answer": "box", "visual": {"kind": "table", "rows": [["x", "1", "2", "3", "4"], ["y", "4", "8", "12", "16"]], "min_cell": 0.6}},
+          {"type": "problem", "text": "Tomás is 9 years older than Lucía. x is Lucía's age and y is Tomás's age. Write the equation.", "answer": "box", "visual": {"kind": "table", "rows": [["x", "1", "2", "3", "4"], ["y", "10", "11", "12", "13"]], "min_cell": 0.6}},
+          {"type": "problem", "text": "A box holds 9 granola bars. x is the number of boxes and y is the number of bars. Write the equation.", "answer": "box", "visual": {"kind": "table", "rows": [["x", "2", "4", "6", "8"], ["y", "18", "36", "54", "72"]], "min_cell": 0.6}},
+          {"type": "problem", "text": "Write the equation for the table.", "answer": "box", "visual": {"kind": "table", "rows": [["x", "5", "8", "11", "20"], ["y", "17", "20", "23", "32"]], "min_cell": 0.6}},
+          {"type": "problem", "text": "Make a table for y = x + 15 with x = 0, 1, 2, 3.", "answer": "none", "visual": {"kind": "table", "rows": [["x", "0", "1", "2", "3"], ["y", "", "", "", ""]], "min_cell": 0.6}},
+          {"type": "problem", "text": "Make a table for y = 12x with x = 1, 2, 5, 10.", "answer": "none", "visual": {"kind": "table", "rows": [["x", "1", "2", "5", "10"], ["y", "", "", "", ""]], "min_cell": 0.6}},
+          {"type": "problem", "text": "Yuki's pay p for h hours of babysitting is in the table. Write an equation for p, then find the pay for 8 hours.", "answer": "lines", "lines": 1, "visual": {"kind": "table", "rows": [["h", "2", "3", "5"], ["p", "30", "45", "75"]], "min_cell": 0.6}},
+          {"type": "problem", "text": "Rafael has a sheet of 24 stickers. g is the number given away and s is the number left. Write an equation for s.", "answer": "box", "visual": {"kind": "table", "rows": [["g", "0", "4", "8"], ["s", "24", "20", "16"]], "min_cell": 0.6}},
+          {"type": "problem", "text": "Dmitri says the table fits y = x + 1. Show which row proves it wrong, and give the right equation.", "answer": "lines", "lines": 2, "visual": {"kind": "table", "rows": [["x", "1", "2", "3"], ["y", "2", "4", "6"]], "min_cell": 0.6}},
+          {"type": "problem", "text": "As x goes up by 1, which equation's y goes up faster, y = 3x or y = x + 3? Make a short table for each to show it.", "answer": "lines", "lines": 1, "visual": {"kind": "table", "rows": [["x", "1", "2", "3", "4"], ["y = 3x", "", "", "", ""], ["y = x + 3", "", "", "", ""]], "min_cell": 0.6}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "In this table, every y is 6 times its x. So the equation is y equals 6x, and it works for every row.", "show": [{"text": "x: 1, 2, 3, 4"}, {"text": "y: 6, 12, 18, 24"}, {"text": "y = 6x"}]},
+      {
+        "type": "choose",
+        "say": "A table has x: 1, 2, 3, 4 and y: 5, 10, 15, 20. Which equation fits every row?",
+        "options": [{"text": "y = x + 4"}, {"text": "y = 5x"}, {"text": "y = x + 5"}],
+        "answer": 1,
+        "hints": [
+          "Test each equation with the second row, x = 2 and y = 10. Which ones still work?",
+          "What do you multiply 2 by to get 10? Does the same number work for 3 and 15?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A table has x: 2, 3, 4, 5 and y: 9, 10, 11, 12. Which equation fits every row?",
+        "options": [{"text": "y = x + 7"}, {"text": "y = x + 9"}, {"text": "y = 3x"}],
+        "answer": 0,
+        "hints": [
+          "Subtract x from y in each row. What do you get each time?",
+          "y is always the same amount more than x. How much more is 9 than 2?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Someone says the table x: 1, 2, 3 and y: 3, 6, 9 fits y = x + 2. Which row shows the equation is wrong?",
+        "options": [{"text": "the row x = 1, y = 3"}, {"text": "no row: the equation fits"}, {"text": "the row x = 2, y = 6"}],
+        "answer": 2,
+        "hints": [
+          "Put x = 1 into y = x + 2. Do you get 3? Now try x = 2.",
+          "2 + 2 is 4. Is 4 the y in that row?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which pairs (x, y) fit the equation y = 4x? Sort them.",
+        "bins": [{"text": "Fits y = 4x"}, {"text": "Does not fit"}],
+        "items": [
+          {"text": "(3, 12)", "bin": 0},
+          {"text": "(5, 20)", "bin": 0},
+          {"text": "(0, 0)", "bin": 0},
+          {"text": "(6, 10)", "bin": 1},
+          {"text": "(2, 6)", "bin": 1},
+          {"text": "(7, 11)", "bin": 1}
+        ],
+        "hints": [
+          "For each pair, multiply the first number by 4. Do you get the second number?",
+          "4 × 6 is 24, so does (6, 10) fit? Check 4 × 2 and 4 × 7 the same way."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "The rule is y = 6x. When x is 9, what is y?",
+        "a": 6,
+        "b": 9,
+        "op": "×",
+        "options": [15, 54, 69],
+        "answer": 54,
+        "hints": [
+          "6x means 6 times x. What number goes in for x?",
+          "Count by 6 nine times, or use 9 × 6."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "The rule is y = 6x, and y is 48. What is x?",
+        "a": 6,
+        "b": 8,
+        "op": "×",
+        "unknown": "b",
+        "options": [6, 8, 42],
+        "answer": 8,
+        "hints": [
+          "6 times what number makes 48?",
+          "Count by 6 until you reach 48. How many sixes did you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A table has x: 4, 6, 10 and y: 28, 42, 70. Which equation fits every row?",
+        "options": [{"text": "y = x + 24"}, {"text": "y = 6x"}, {"text": "y = 7x"}],
+        "answer": 2,
+        "hints": [
+          "The x values skip some numbers, so look at each row on its own. What times 4 is 28?",
+          "Test that rule on 6 and 10. Does it give 42 and 70?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found the rule in each table, wrote it as an equation and tested it on every row.",
+        "offscreen": "Look at a price list or a recipe. Make a table for 1, 2, 3 and 4 of something and write the equation for the total."
+      }
+    ]
+  }
+}

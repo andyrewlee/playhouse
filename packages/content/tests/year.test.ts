@@ -1,0 +1,369 @@
+/** The school-year planner (packages/curriculum year.ts) over the real course. */
+import { describe, expect, test } from "bun:test"
+import {
+	childTracks,
+	doneKeys,
+	entryName,
+	habitsOf,
+	subjectLevelsOf,
+	hoursOf,
+	isElementary,
+	levelOrder,
+	nextSchoolDay,
+	nextSteps,
+	planDay,
+	type LevelId,
+	schoolYearOf,
+	stepName,
+	stepsOn,
+	tracksOf,
+	unitWeeks,
+	YEAR_DAYS,
+	YEAR_WEEKS,
+	type LogEntry,
+	type Track,
+} from "@playhouse/curriculum"
+import { buildCourse, ImportReport } from "../src"
+
+const course = buildCourse(undefined, new ImportReport())
+const level = (id: string) => course.levels.find((l) => l.id === id)!
+const MONDAY = "2026-09-07"
+const upTo = (track: Track, n: number, day = "2026-09-01"): LogEntry[] =>
+	track.steps.slice(0, n).map((s) => ({ day, key: s.key, minutes: s.minutes }))
+
+describe("the year's tracks", () => {
+	test("every lesson that isn't skipped is in exactly one track, on every day it takes", () => {
+		for (const l of course.levels) {
+			const steps = tracksOf(l).flatMap((t) => t.steps)
+			expect(new Set(steps.map((s) => s.key)).size).toBe(steps.length)
+			const planned = new Set(steps.map((s) => s.lessonId))
+			const missing = l.units
+				.flatMap((u) => u.lessons)
+				.filter((x) => !planned.has(x.id) && !/-c\d/.test(x.id))
+			expect(missing.map((x) => x.id)).toEqual([])
+		}
+	})
+
+	test("every track ends within the year, at five days of new work a week or fewer from Kindergarten", () => {
+		for (const l of course.levels)
+			for (const t of tracksOf(l)) {
+				expect(Math.ceil(t.steps.length / t.perWeek)).toBeLessThanOrEqual(YEAR_WEEKS)
+				if (l.id === "k3" || isElementary(l.id)) expect(t.perWeek).toBeLessThanOrEqual(5)
+			}
+	})
+
+	test("no English lesson comes before one it builds on", () => {
+		for (const l of course.levels) {
+			const english = tracksOf(l).find((t) => t.id === "english")
+			if (!english) continue
+			const order = [...new Set(english.steps.flatMap((s) => s.lessonId ?? []))]
+			const early = l.units
+				.flatMap((u) => u.lessons)
+				.filter((x) => order.includes(x.id))
+				.flatMap((x) =>
+					x.prerequisites
+						.filter((p) => order.includes(p) && order.indexOf(p) > order.indexOf(x.id))
+						.map((p) => `${x.id} before ${p}`),
+				)
+			expect(early).toEqual([])
+		}
+	})
+
+	test("Pre-K 4 has letters and numbers every week, and never one lesson twice in a day", () => {
+		const k2 = level("k2")
+		const [track] = childTracks(k2, {})
+		const strand = new Map(k2.units.flatMap((u) => u.lessons.map((l) => [l.id, l.strand])))
+		for (const unit of k2.units) {
+			const steps = track!.steps.filter((s) => s.unitId === unit.id && s.lessonId)
+			if (steps.length === 0) continue
+			// Side by side steps are what a two-lesson day takes.
+			const together = steps.filter((s, i) => s.lessonId === steps[i + 1]?.lessonId)
+			expect(together.map((s) => s.key)).toEqual([])
+			const week = new Set(steps.slice(0, track!.perWeek).map((s) => strand.get(s.lessonId!)))
+			expect([unit.id, [...week].sort((a, b) => String(a).localeCompare(String(b)))]).toEqual([
+				unit.id,
+				["literacy", "math"],
+			])
+		}
+	})
+
+	test("before Kindergarten a unit's check is a short day of games", () => {
+		for (const id of ["k1", "k2"]) {
+			const steps = tracksOf(level(id))[0]!.steps
+			const u02 = steps.filter((s) => s.unitId === `${id}-u02`)
+			expect(u02.at(-1)).toMatchObject({ key: `${id}-u02:check`, minutes: 15 })
+		}
+	})
+
+	test("a unit ends with its check, and its weeks run in order", () => {
+		const math = tracksOf(level("g3")).find((t) => t.id === "math")!
+		const m06 = math.steps.filter((s) => s.unitId === "g3-m06")
+		expect(m06.at(-1)!.key).toBe("g3-m06:check")
+		expect(m06[1]).toMatchObject({ key: "g3-m06-l01:2", session: 2, sessions: 2 })
+		const weeks = unitWeeks(math, new Set())
+		for (const [i, u] of weeks.entries())
+			expect(u.from).toBeGreaterThanOrEqual(weeks[i - 1]?.from ?? 1)
+	})
+})
+
+describe("Kindergarten's order", () => {
+	test("goes week by week, with science and history after, which have no weeks", () => {
+		const order = levelOrder(level("k3"))
+		const weeks = order.map((l) => l.week)
+		const dated = weeks.filter((w) => w !== undefined)
+		expect(dated.length).toBeGreaterThan(150)
+		expect(weeks.slice(0, dated.length)).toEqual([...dated].sort((a, b) => a - b))
+	})
+})
+
+describe("the year-end check", () => {
+	test("closes every level's year, once, and says what comes next", () => {
+		for (const l of course.levels) {
+			const ready = tracksOf(l).flatMap((t) => t.steps.filter((s) => s.ready))
+			const days = (subject: string, n: number) =>
+				Array.from({ length: n }, (_, i) => `${l.id}-ready-${subject}:${i + 1}`)
+			expect(ready.map((s) => s.key)).toEqual(
+				l.id === "k1" || l.id === "k2"
+					? [`${l.id}-ready:check`]
+					: l.id === "k3"
+						? [...days("math", 2), ...days("english", 2)]
+						: [...days("math", 3), ...days("english", 4)],
+			)
+			expect(l.readiness.length).toBeGreaterThan(0)
+			// Each part comes after the last lesson and check of its own subject.
+			for (const id of new Set(ready.map((s) => s.track))) {
+				const steps = tracksOf(l).find((t) => t.id === id)!.steps
+				const first = steps.findIndex((s) => s.ready)
+				expect(steps.slice(first).every((s) => s.ready)).toBe(true)
+			}
+		}
+		const last = (id: string) =>
+			tracksOf(level(id))
+				.flatMap((t) => t.steps)
+				.find((s) => s.ready)!
+		expect(stepName(last("g3"), undefined, undefined)).toBe(
+			"Ready for Grade 4? The year-end check: math · day 1 of 3",
+		)
+		expect(stepName(last("g8"), undefined, undefined)).toContain("high school")
+		expect(
+			entryName({ day: MONDAY, key: "k2-ready:check", minutes: 40 }, new Map(), new Map()),
+		).toContain("Ready for Kindergarten?")
+		expect(
+			entryName({ day: MONDAY, key: "g3-ready-english:2", minutes: 40 }, new Map(), new Map()),
+		).toBe("Ready for Grade 4? The year-end check: English")
+	})
+
+	test("Grade 7 and 8 unit checks take two days, and others one", () => {
+		for (const [id, days] of [
+			["g6", 1],
+			["g7", 2],
+			["g8", 2],
+		] as const) {
+			const steps = tracksOf(level(id)).flatMap((t) => t.steps)
+			const unit = level(id).units[0]!.id
+			const checks = steps.filter((s) => s.unitId === unit && !s.lessonId && !s.ready)
+			expect(checks.map((s) => s.key)).toEqual([`${unit}:check`, `${unit}:check-2`].slice(0, days))
+		}
+	})
+})
+
+describe("the day", () => {
+	const g3 = level("g3")
+	const tracks = tracksOf(g3)
+	const plan = (log: LogEntry[], today = MONDAY, touched?: Set<string>) =>
+		planDay({ level: "g3", tracks, log, today, touched })
+
+	test("math and English are on every school day, as a lesson or as practice", () => {
+		for (let i = 0; i < 5; i++) {
+			const day = plan([], `2026-09-${String(7 + i).padStart(2, "0")}`)
+			for (const id of ["math", "english"])
+				expect(
+					day.blocks.some(
+						(b) =>
+							(b.kind === "step" && b.track.id === id) ||
+							(b.kind === "practice" && b.practice.track === id),
+					),
+				).toBe(true)
+		}
+	})
+
+	test("ticking a thing ticks it and doesn't change the list", () => {
+		const before = plan([])
+		const key = before.blocks[1]!.key
+		const after = plan([{ day: MONDAY, key, minutes: 30 }])
+		expect(after.blocks.map((b) => b.key)).toEqual(before.blocks.map((b) => b.key))
+		expect(after.blocks.filter((b) => b.done).map((b) => b.key)).toEqual([key])
+	})
+
+	test("a day off changes nothing: the next step waits", () => {
+		const math = tracks.find((t) => t.id === "math")!
+		const log = upTo(math, 3)
+		const on = (day: string) =>
+			plan(log, day).blocks.flatMap((b) =>
+				b.kind === "step" && b.track.id === "math" ? b.key : [],
+			)
+		expect(on(MONDAY)).toEqual([math.steps[3]!.key])
+		expect(on("2026-10-12")).toEqual([math.steps[3]!.key])
+	})
+
+	test("a lesson played before anything was ever ticked counts as done", () => {
+		const math = tracks.find((t) => t.id === "math")!
+		const first = math.steps[0]!.lessonId!
+		const next = plan([], MONDAY, new Set([first])).blocks.find(
+			(b) => b.kind === "step" && b.track.id === "math",
+		)!
+		expect(next.key.startsWith(first)).toBe(false)
+	})
+
+	test("a track starts on whatever day a family does, then keeps its own days", () => {
+		const friday = "2026-09-11"
+		// Four days a week, without the optional computing lessons.
+		const k1 = childTracks(level("k1"), {})
+		const has = (log: LogEntry[], today: string) =>
+			planDay({ level: "k1", tracks: k1, log, today }).blocks.some((b) => b.kind === "step")
+		expect(has([], friday)).toBe(true)
+		expect(has(upTo(k1[0]!, 1), friday)).toBe(false)
+		expect(has(upTo(k1[0]!, 1), "2026-09-14")).toBe(true)
+	})
+
+	test("a weekend shows Monday's list", () => {
+		expect(plan([], "2026-09-12")).toMatchObject({ weekend: true, weekday: 0 })
+		expect(nextSchoolDay("2026-09-11")).toBe("2026-09-14")
+	})
+
+	test("the first day of a unit says so, for the parent guide the night before", () => {
+		expect(plan([]).starting).toContain("g3-m01")
+	})
+
+	test("a family who does every list for 180 days finishes the level", () => {
+		for (const l of course.levels) {
+			const all = tracksOf(l)
+			const log: LogEntry[] = []
+			const done = new Set<string>()
+			let day = MONDAY
+			for (let i = 0; i < YEAR_DAYS; i++) {
+				const weekday = i % 5
+				for (const t of all)
+					for (const s of nextSteps(t, done, stepsOn(t.perWeek, weekday))) {
+						log.push({ day, key: s.key, minutes: s.minutes })
+						done.add(s.key)
+					}
+				day = nextSchoolDay(day)
+			}
+			const left = all.flatMap((t) => t.steps.filter((s) => !done.has(s.key)))
+			expect(left.map((s) => s.key)).toEqual([])
+			expect(doneKeys(all, log).size).toBe(log.length)
+		}
+	})
+})
+
+describe("where to go next in a track", () => {
+	const math = tracksOf(level("g3")).find((t) => t.id === "math")!
+
+	test("goes back for the second day of a lesson that was begun", () => {
+		const done = new Set([math.steps[0]!.key, math.steps[2]!.key])
+		expect(nextSteps(math, done, 1)[0]!.key).toBe(math.steps[1]!.key)
+	})
+
+	test("starts where the family chose, and keeps what came before for last", () => {
+		const start = math.steps.find((s) => s.unitId === "g3-m03")!
+		const order = nextSteps(math, new Set(), math.steps.length, start.lessonId)
+		expect(order[0]!.key).toBe(start.key)
+		expect(order).toHaveLength(math.steps.length)
+		expect(order.at(-1)!.unitId).toBe("g3-m02")
+	})
+})
+
+describe("the record", () => {
+	test("counts days and minutes by subject", () => {
+		const strand = (id: string) =>
+			level("g3")
+				.units.flatMap((u) => u.lessons)
+				.find((l) => l.id === id || l.unitId === id)?.strand
+		const log: LogEntry[] = [
+			{ day: "2026-09-07", key: "g3-m01-l01:1", minutes: 30 },
+			{ day: "2026-09-07", key: "g3-m01:check", minutes: 30 },
+			{ day: "2026-09-07", key: "read-aloud", minutes: 20 },
+			{ day: "2026-09-08", key: "g3-r01-l01:1", minutes: 30 },
+			{ day: "2026-09-08", key: "other:zoo", minutes: 90, title: "Zoo", subject: "science" },
+			{ day: "2026-01-08", key: "move", minutes: 60 },
+		]
+		const year = schoolYearOf("2026-12-23")
+		expect(year).toEqual({ from: "2026-07-01", to: "2027-06-30", name: "2026 to 2027" })
+		const h = hoursOf(log, year.from, year.to, strand)
+		expect(h.days).toBe(2)
+		expect(h.minutes).toBe(200)
+		expect(h.bySubject).toMatchObject({ math: 60, english: 50, science: 90, movement: 0 })
+	})
+
+	test("every level has reading aloud and moving in its week", () => {
+		for (const l of course.levels) {
+			const week = [0, 1, 2, 3, 4].flatMap((d) => habitsOf(l.id, d).map((x) => x.id))
+			expect(week).toContain("read-aloud")
+			expect(week).toContain("move")
+			expect(week).toContain("make")
+		}
+	})
+})
+
+describe("the once-a-week parts", () => {
+	const on = (level: LevelId, today: string) => {
+		const found = course.levels.find((l) => l.id === level)!
+		return planDay({ level, tracks: tracksOf(found), log: [], today }).blocks.map((b) => b.key)
+	}
+	const THURSDAY = "2026-09-10"
+	const FRIDAY = "2026-09-11"
+	test("a book talk on Thursday, and the math mix first thing on Friday in place of practice", () => {
+		expect(on("g3", THURSDAY)).toContain("book:g3")
+		const friday = on("g3", FRIDAY)
+		expect(friday[0]).toBe("mix:g3")
+		expect(friday).not.toContain("practice")
+		expect(friday).not.toContain("practice:math")
+		expect(on("g3", "2026-09-09").join()).not.toMatch(/mix|book/)
+	})
+	test("Grade 1 has neither, and each comes from the grade its subject does", () => {
+		expect([...on("g1", THURSDAY), ...on("g1", FRIDAY)].join()).not.toMatch(/mix:|book:/)
+		expect(habitsOf("g4", 4, "g4", "g5").map((h) => h.id)).toContain("mix:g5")
+		expect(habitsOf("g4", 3, "g3", "g5").map((h) => h.id)).toContain("book:g3")
+		expect(habitsOf("g2", 4, "g1", "g1").map((h) => h.id)).toContain("practice")
+	})
+})
+
+describe("a subject from another grade", () => {
+	const level = (id: string) => course.levels.find((l) => l.id === id)!
+	const ids = (l: string, apart?: Parameters<typeof childTracks>[1]["apart"]) =>
+		childTracks(level(l), { apart })
+
+	test("math from Grade 5 in a Grade 4 year, with its own pace and year-end check", () => {
+		const tracks = ids("g4", { math: level("g5") })
+		expect(tracks.map((t) => t.name)).toEqual(["Math, Grade 5", "English", "Science and history"])
+		const math = tracks[0]!
+		const own = ids("g5").find((t) => t.id === "math")!
+		expect(math.steps).toEqual(own.steps)
+		expect(math.perWeek).toBe(own.perWeek)
+		expect(tracks[1]).toEqual(ids("g4").find((t) => t.id === "english")!)
+	})
+
+	test("reading from Kindergarten in a Grade 1 year brings its phonics", () => {
+		expect(ids("g1", { english: level("k3") }).map((t) => t.id)).toEqual([
+			"math",
+			"phonics",
+			"english",
+			"world",
+		])
+	})
+
+	test("word work comes from the grade English does", () => {
+		expect(habitsOf("k3", 0).some((x) => x.id.startsWith("words"))).toBe(false)
+		expect(habitsOf("g6", 0).map((x) => x.id)).toContain("words:g6")
+		expect(habitsOf("g6", 0, "g4").map((x) => x.id)).toContain("words:g4")
+	})
+
+	test("only grades that have subjects count, and the child's own is no change", () => {
+		expect(subjectLevelsOf("g4", { math: "g5", english: "g4", world: "k1" })).toEqual({
+			math: "g5",
+		})
+		expect(subjectLevelsOf("k2", { math: "g5" })).toEqual({})
+		expect(subjectLevelsOf("g4", "nonsense")).toEqual({})
+	})
+})

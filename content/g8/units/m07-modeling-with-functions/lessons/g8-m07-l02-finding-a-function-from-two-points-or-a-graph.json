@@ -1,0 +1,146 @@
+{
+  "id": "g8-m07-l02",
+  "order": 2,
+  "title": "Finding a function from two points or a graph",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.F.B.4", "MP2"],
+  "objective": "Your child finds the rate of change and the initial value of a linear function from just two (x, y) values or from a graph. They divide the change in y by the change in x to get the rate, work back to x = 0 to get the initial value, write y = mx + b, check it with the other point, and say what both numbers mean in the situation.",
+  "objectiveChild": "I can find a linear function from two points or from its graph, and explain what its rate of change and initial value mean.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A thick rubber band",
+    "A paper clip",
+    "A zip-top sandwich bag",
+    "12 identical AA batteries or quarters",
+    "Tape",
+    "A ruler",
+    "An index card and a marker",
+    "Grid paper",
+    "Colored pencils",
+    "Paper and a pencil",
+    "A calculator for checking",
+    "A deck of playing cards",
+    "A clock"
+  ],
+  "vocabulary": [
+    {"word": "ordered pair", "meaning": "Two numbers (x, y) that go together, such as (3, 205) for 3 hours and $205."},
+    {"word": "change in y over change in x", "meaning": "The rate of change found from two points: subtract the y values, subtract the x values in the same order, and divide."},
+    {"word": "slope", "meaning": "The steepness of a line, which is the same number as its rate of change."},
+    {"word": "y-intercept", "meaning": "The point where a line crosses the y-axis, (0, b). Its y value is the initial value."}
+  ],
+  "prerequisites": ["g8-m07-l01"],
+  "checks": [
+    {
+      "id": "g8-m07-l02-c1",
+      "prompt": "Say: 'A plumber charges the same call-out fee for every job plus the same price per hour. A 3-hour job costs $205 and a 5-hour job costs $315. Find the rate of change and the initial value, write the function, and say what each number means.'",
+      "lookFor": "The rate of change is (315 − 205) ÷ (5 − 3) = 110 ÷ 2 = 55 dollars per hour. Working back 3 hours: 205 − 3 × 55 = 205 − 165 = 40, so the call-out fee is $40. c = 55h + 40. Check: 55 × 5 + 40 = 315.",
+      "ifNotYet": "Write the two points one above the other and subtract straight down, both rows. Then step back from 3 hours to 0 hours one hour at a time. Do one two-point story a day for a week, then ask again.",
+      "standards": ["8.F.B.4"],
+      "milestone": "All checks right on one day, with a check using the other point."
+    },
+    {
+      "id": "g8-m07-l02-c2",
+      "prompt": "On grid paper, draw a line from (0, 6) through (4, 16), with gigabytes of data on the x-axis and the monthly phone bill in dollars on the y-axis. Say: 'Find the rate of change and the initial value from the graph. Write the function and say what each number means.'",
+      "lookFor": "The initial value is 6, where the line crosses the y-axis: a $6 base charge with no data. The rate of change is (16 − 6) ÷ (4 − 0) = 2.5 dollars per gigabyte. The function is c = 2.5g + 6.",
+      "ifNotYet": "Put a finger on the y-axis and ask 'What is the bill for 0 gigabytes?' Then draw the step from (0, 6) to (4, 16): 4 across and 10 up. Do one graph a day for a week, then ask again.",
+      "standards": ["8.F.B.4", "MP2"],
+      "milestone": "All checks right on one day, with a check using the other point."
+    },
+    {
+      "id": "g8-m07-l02-c3",
+      "prompt": "Say: 'A candle burns down at a steady rate. It is 21 cm tall after 2 hours and 15 cm tall after 5 hours. Write a function for its height h after t hours. How tall was it before it was lit? After how many hours will it burn out?'",
+      "lookFor": "The rate of change is (15 − 21) ÷ (5 − 2) = −6 ÷ 3 = −2 cm per hour. Two hours before, it was 21 + 4 = 25 cm, so h = −2t + 25 and the candle started 25 cm tall. It burns out when −2t + 25 = 0, after 12.5 hours.",
+      "ifNotYet": "Ask 'Is the candle getting taller or shorter? So is the rate positive or negative?' Then find the change in height and the change in time. Do one decreasing story a day for a week, then ask again.",
+      "standards": ["8.F.B.4"],
+      "milestone": "All checks right on one day, with a check using the other point."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m07-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Finding a function from two points or a graph",
+        "instructions_parent": "Your child finds the rate of change and the initial value in the work space, then checks each function with the point they did not use. When there is a story, they say what each number means.",
+        "items": [
+          {"type": "problem", "text": "A line goes through (2, 11) and (6, 23). Find the rate of change and the initial value, and write the function.", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "A line goes through (1, 40) and (4, 25). Write the function.", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "A plumber charges $205 for 3 hours and $315 for 5 hours. Write the function and say what each number means.", "answer": "lines", "lines": 2, "work": 0.7},
+          {"type": "problem", "text": "A graph of a phone bill crosses the y-axis at (0, 6) and passes through (4, 16), with gigabytes on the x-axis. Write the function.", "answer": "box", "box_width": 1.8, "work": 0.6},
+          {"type": "problem", "text": "A graph of pages left in a book goes from (0, 120) down to (8, 0), with days on the x-axis. Write the function and say what each number means.", "answer": "lines", "lines": 2, "work": 0.5},
+          {"type": "problem", "text": "A candle is 21 cm tall after 2 hours and 15 cm tall after 5 hours. Write the function. When does it burn out?", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "A taxi ride of 4 miles costs $13.20 and a ride of 10 miles costs $27.60, with the same starting fee. Write the function.", "answer": "box", "box_width": 1.8, "work": 0.8},
+          {"type": "problem", "text": "A line goes through (−2, 9) and (4, −3). Write the function.", "answer": "box", "box_width": 1.8, "work": 0.8},
+          {"type": "problem", "text": "Eli found the plumber's hourly price by dividing 315 by 5 and got $63. Convince Eli that this is wrong.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Two points are enough to find a linear function. The rate of change is the change in y divided by the change in x. Then work back to x equals 0 to find the initial value.", "show": [{"text": "rate = change in y ÷ change in x"}, {"text": "initial value: y when x = 0"}]},
+      {
+        "type": "choose",
+        "say": "A plumber charges $205 for a 3-hour job and $315 for a 5-hour job, with the same fee on every job. What is the rate of change?",
+        "options": [{"text": "$63 per hour"}, {"text": "$55 per hour"}, {"text": "$110 per hour"}],
+        "answer": 1,
+        "hints": [
+          "How much more does the longer job cost, and how many more hours is it?",
+          "Divide the extra dollars by the extra hours."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The same plumber charges $55 per hour. A 3-hour job costs $205. What is the initial value, and what does it mean?",
+        "options": [{"text": "$40, a call-out fee for coming to the house"}, {"text": "$55, the cost of each hour"}, {"text": "$205, the cost of a 3-hour job"}],
+        "answer": 0,
+        "hints": [
+          "The initial value is the cost for 0 hours. How much of the $205 pays for the 3 hours of work?",
+          "Take the cost of 3 hours of work away from $205. What is left over?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A candle is 21 cm tall after 2 hours of burning and 15 cm tall after 5 hours. Which function gives its height h after t hours?",
+        "options": [{"text": "h = 2t + 17"}, {"text": "h = −2t + 21"}, {"text": "h = −2t + 25"}],
+        "answer": 2,
+        "hints": [
+          "Is the candle getting taller or shorter? Should the rate of change be positive or negative?",
+          "Two hours before it was 21 cm tall, how tall was the candle?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A phone bill's graph crosses the y-axis at (0, 6) and passes through (4, 16), with gigabytes on the x-axis and dollars on the y-axis. What is the rate of change?",
+        "options": [{"text": "$4 per gigabyte"}, {"text": "$0.40 per gigabyte"}, {"text": "$2.50 per gigabyte"}],
+        "answer": 2,
+        "hints": [
+          "From the y-axis to the second point, how far across and how far up does the line go?",
+          "Divide how far up by how far across."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps for finding a linear function from two points in order.",
+        "items": [
+          {"text": "Subtract to find the change in y and the change in x"},
+          {"text": "Divide the change in y by the change in x"},
+          {"text": "Work back to x = 0 to find the initial value"},
+          {"text": "Write y = mx + b"},
+          {"text": "Check the function with the other point"}
+        ],
+        "hints": [
+          "You need the rate of change before you can work back to x = 0. Which step finds the rate?",
+          "Checking always comes after the function is written."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found linear functions from two points and from graphs, and you checked them with the other point.",
+        "offscreen": "Look at two bills for the same service, such as two months of a phone or water bill with different amounts used. Can you find the fixed fee and the price per unit?"
+      }
+    ]
+  }
+}

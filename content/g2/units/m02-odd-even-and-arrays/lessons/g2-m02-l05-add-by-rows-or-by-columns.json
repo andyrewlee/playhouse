@@ -1,0 +1,160 @@
+{
+  "id": "g2-m02-l05",
+  "order": 5,
+  "title": "Add by rows or by columns",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.OA.C.4", "MP3"],
+  "objective": "Your child finds the total of an array with up to 5 rows and 5 columns by adding the rows and by adding the columns, and writes both as sums of equal addends: 3 rows of 4 is 4 + 4 + 4 = 12, and its 4 columns of 3 are 3 + 3 + 3 + 3 = 12. They explain why both ways give the same total.",
+  "objectiveChild": "I can add an array by rows or by columns and get the same total.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A muffin pan with a button in each cup, or 3 rows of 4 circles drawn on paper",
+    "A stuffed animal to play Teddy",
+    "Three 5 by 5 grids drawn on paper",
+    "Two crayons of different colors",
+    "A spare sheet of paper for covering",
+    "25 buttons or dried beans",
+    "12 index cards with dot arrays drawn on them",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "column", "meaning": "A line of things going up and down."},
+    {"word": "sum", "meaning": "The total you get when you add."},
+    {"word": "equal addends", "meaning": "Addends that are all the same number, like 3 + 3 + 3 + 3."}
+  ],
+  "prerequisites": ["g2-m02-l04"],
+  "checks": [
+    {
+      "id": "g2-m02-l05-c1",
+      "prompt": "Build an array of 2 rows of 5 counters. Say: 'Write a sum for the rows. Now write a sum for the columns. What is the total?'",
+      "lookFor": "5 + 5 = 10 for the rows and 2 + 2 + 2 + 2 + 2 = 10 for the columns.",
+      "ifNotYet": "Color the columns of a drawn array in two alternating colors so each column stands out, and write one addend under each column. Practice with small arrays for a week.",
+      "standards": ["2.OA.C.4"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g2-m02-l05-c2",
+      "prompt": "Write 4 + 4 + 4 and 3 + 3 + 3 + 3. Say: 'Could these two sums be the same array? Show me with counters.'",
+      "lookFor": "Yes. Your child builds 3 rows of 4 and shows the 4 columns of 3; both sums are 12.",
+      "ifNotYet": "Build 3 rows of 4, add the rows, then turn the array a quarter turn on the table and add the rows again.",
+      "standards": ["2.OA.C.4"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m02-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Add by rows or by columns",
+        "instructions_parent": "For each array your child writes a sum for the rows and a sum for the columns, like 3 + 3 = 6 and 2 + 2 + 2 = 6. Have them trace a row, then a column, with a finger first. For problem 9 they can draw the array first.",
+        "items": [
+          {"type": "problem", "text": "Rows: ______________\nColumns: ______________", "answer": "none", "visual": {"kind": "array", "rows": 2, "cols": 2}},
+          {"type": "problem", "text": "Rows: ______________\nColumns: ______________", "answer": "none", "visual": {"kind": "array", "rows": 2, "cols": 3}},
+          {"type": "problem", "text": "Rows: ______________\nColumns: ______________", "answer": "none", "visual": {"kind": "array", "rows": 3, "cols": 2}},
+          {"type": "problem", "text": "Box of doughnuts. Rows: ______________\nColumns: ______________", "answer": "none", "visual": {"kind": "array", "rows": 2, "cols": 5}},
+          {"type": "problem", "text": "Chocolate bar. Rows: ______________\nColumns: ______________", "answer": "none", "visual": {"kind": "array", "rows": 3, "cols": 4}},
+          {"type": "problem", "text": "Rows: ______________\nColumns: ______________", "answer": "none", "visual": {"kind": "array", "rows": 4, "cols": 5}},
+          {"type": "problem", "text": "Story time chairs. Rows: ______________\nColumns: ______________", "answer": "none", "visual": {"kind": "array", "rows": 5, "cols": 3}},
+          {"type": "problem", "text": "Rows: ______________\nColumns: ______________", "answer": "none", "visual": {"kind": "array", "rows": 5, "cols": 4}},
+          {"type": "problem", "text": "Write a columns sum for an array whose rows sum is 2 + 2 + 2 + 2.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Dmitri says an array has rows 3 + 3 + 3 + 3 + 3 and columns 5 + 5 + 5. Is Dmitri right? What is the total?", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "You can add an array by rows or by columns. 3 rows of 4 is 4 + 4 + 4. Its 4 columns of 3 are 3 + 3 + 3 + 3. Both make 12.",
+        "show": {"text": "4 + 4 + 4 = 3 + 3 + 3 + 3"}
+      },
+      {
+        "type": "count",
+        "say": "How many hearts? Add the columns this time.",
+        "picture": "heart",
+        "count": 15,
+        "arrangement": "array",
+        "columns": 5,
+        "options": [8, 15, 18],
+        "answer": 15,
+        "hints": [
+          "How many hearts are in one column, from top to bottom?",
+          "There are 5 columns of 3. Add 3 + 3 + 3 + 3 + 3."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "An array has 2 rows of 4. Which sum adds its columns?",
+        "options": [{"text": "4 + 4"}, {"text": "2 + 2 + 2 + 2"}, {"text": "2 + 4"}],
+        "answer": 1,
+        "hints": [
+          "A column goes up and down. How many are in each column?",
+          "There are 4 columns. Write the number in one column 4 times."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "3 rows of 5 is 5 + 5 + 5. Which sum adds the same array by columns?",
+        "options": [{"text": "3 + 3 + 3"}, {"text": "5 + 3"}, {"text": "3 + 3 + 3 + 3 + 3"}],
+        "answer": 2,
+        "hints": [
+          "Each row has 5, so how many columns are there?",
+          "Each column has 3, one from each row. Write a 3 for every column."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Is 4 + 4 + 4 the same total as 3 + 3 + 3 + 3?",
+        "options": [{"text": "Yes"}, {"text": "No"}],
+        "answer": 0,
+        "hints": [
+          "Work out 4 + 4 + 4 first.",
+          "Now work out 3 + 3 + 3 + 3. Are the two totals the same?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "How many coins? Add the rows or the columns.",
+        "picture": "coin",
+        "count": 16,
+        "arrangement": "array",
+        "columns": 4,
+        "options": [12, 16, 20],
+        "answer": 16,
+        "hints": [
+          "How many coins in one row? How many rows?",
+          "4 + 4 is 8. Add the other two rows of 4."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A box holds 5 columns of 4 crayons. How many crayons fit in the box?",
+        "options": [{"numeral": 9}, {"numeral": 20}, {"numeral": 24}],
+        "answer": 1,
+        "hints": [
+          "Write a 4 for each column: 4 + 4 + 4 + 4 + 4.",
+          "4 + 4 is 8, and two more columns make 16. Add the last column."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Kai adds the rows of an array: 2 + 2 + 2. Which sum adds its columns?",
+        "options": [{"text": "3 + 3"}, {"text": "2 + 3"}, {"text": "2 + 2"}],
+        "answer": 0,
+        "hints": [
+          "2 + 2 + 2 means 3 rows of 2. How many columns does that make?",
+          "Each column has one from every row. How many are in each column?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You added arrays by rows and by columns and got the same total.",
+        "offscreen": "Build an array with your counters. Add the rows, then add the columns. Did you get the same total?"
+      }
+    ]
+  }
+}

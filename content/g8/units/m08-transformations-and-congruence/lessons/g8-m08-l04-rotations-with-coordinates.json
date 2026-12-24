@@ -1,0 +1,158 @@
+{
+  "id": "g8-m08-l04",
+  "order": 4,
+  "title": "Rotations with coordinates",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.G.A.3", "MP8"],
+  "objective": "Your child rotates figures 90° and 180° around the origin and describes each rotation with coordinates. By rotating several points with tracing paper and looking for the pattern, they find the rules (x, y) → (−y, x) for 90° counterclockwise, (x, y) → (−x, −y) for 180° and (x, y) → (y, −x) for 90° clockwise, explain why the 90° rule works, and use the rules forward and backward.",
+  "objectiveChild": "I can rotate a figure 90° or 180° around the origin using coordinate rules, and explain why the rules work.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Grid paper with axes drawn from −8 to 8 in both directions",
+    "Tracing paper or baking parchment",
+    "A pushpin",
+    "A piece of cardboard to pin into",
+    "A phone with a photo on it",
+    "An index card, for checking square corners",
+    "A ruler",
+    "A die",
+    "Colored pencils",
+    "A sharp pencil",
+    "Paper for a before and after table"
+  ],
+  "vocabulary": [
+    {"word": "origin", "meaning": "The point (0, 0), where the x-axis and the y-axis cross."},
+    {"word": "clockwise", "meaning": "Turning the same way as the hands of a clock: from the top toward the right."},
+    {"word": "counterclockwise", "meaning": "Turning the opposite way from the hands of a clock: from the top toward the left. Mathematicians count angles of rotation this way unless they say otherwise."},
+    {"word": "quarter turn", "meaning": "A rotation of 90°."},
+    {"word": "half turn", "meaning": "A rotation of 180°. Clockwise and counterclockwise half turns land in the same place."}
+  ],
+  "prerequisites": ["g8-m08-l03", "g8-m08-l02"],
+  "checks": [
+    {
+      "id": "g8-m08-l04-c1",
+      "prompt": "Say: 'Rotate the point (4, 1) around the origin 90° counterclockwise, then 180°, then 90° clockwise. Give all three images and the rule you used for each.'",
+      "lookFor": "(−1, 4) with (x, y) → (−y, x); (−4, −1) with (x, y) → (−x, −y); (1, −4) with (x, y) → (y, −x). Your child checks one by pinning tracing paper at the origin.",
+      "ifNotYet": "Draw the staircase from the origin to the point (4 right, 1 up) on tracing paper and turn it with the pin. Read where each step now points. Rotate one point three ways a day for a week, then ask again.",
+      "standards": ["8.G.A.3", "MP8"],
+      "milestone": "All checks right on one day, with each rule named and one image checked with tracing paper."
+    },
+    {
+      "id": "g8-m08-l04-c2",
+      "prompt": "Say: 'A triangle has corners (2, 0), (6, 0) and (6, 3). Rotate it 180° around the origin. Give the image's corners. Then explain why a half turn gives the same image as reflecting across the x-axis and then the y-axis.'",
+      "lookFor": "(−2, 0), (−6, 0) and (−6, −3). Your child explains that a half turn changes the sign of both coordinates, and each reflection changes the sign of one of them, so the two reflections together do the same.",
+      "ifNotYet": "Do both on separate grids with tracing paper and lay them on top of each other. Then write the coordinates after each reflection in a table. Do one half turn a day for a week, then ask again.",
+      "standards": ["8.G.A.3"],
+      "milestone": "All checks right on one day, with each rule named and one image checked with tracing paper."
+    },
+    {
+      "id": "g8-m08-l04-c3",
+      "prompt": "Say: 'A point was rotated 90° counterclockwise around the origin and landed on (−3, 5). Where did it start? How can you check?'",
+      "lookFor": "(5, 3). Your child undoes the move with a 90° clockwise rotation, (x, y) → (y, −x), and checks that rotating (5, 3) 90° counterclockwise gives (−3, 5).",
+      "ifNotYet": "Plot (−3, 5), pin tracing paper at the origin and turn it a quarter turn clockwise to see where the point came from. Do one backward rotation a day for a week, then ask again.",
+      "standards": ["8.G.A.3", "MP8"],
+      "milestone": "All checks right on one day, with each rule named and one image checked with tracing paper."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m08-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Rotations with coordinates",
+        "instructions_parent": "Every rotation is around the origin. Your child names the rule before using it, draws problem 6 on the grid, and checks at least two answers with tracing paper.",
+        "items": [
+          {"type": "problem", "text": "On a merry-go-round with its center at the origin, a painted horse sits at (6, 2). The ride turns halfway around. Where is the horse now?", "answer": "box"},
+          {"type": "problem", "text": "Rotate (3, 5) 90° counterclockwise.", "answer": "box"},
+          {"type": "problem", "text": "In a tile-turning puzzle game, a gem at (3, 5) turns 90° clockwise around the center square at the origin. Where does the gem land?", "answer": "box"},
+          {"type": "problem", "text": "Rotate (−4, −1) 90° counterclockwise.", "answer": "box"},
+          {"type": "problem", "text": "Rotate (0, 7) 90° clockwise.", "answer": "box"},
+          {"type": "problem", "text": "A triangle has corners (1, 1), (5, 1) and (1, 4). Rotate it 90° counterclockwise. Give the image's corners and the lengths of its two shorter sides.", "answer": "lines", "lines": 1, "visual": {"kind": "coordinate", "min": -5, "size": 5, "segments": [{"x1": 1, "y1": 1, "x2": 5, "y2": 1}, {"x1": 5, "y1": 1, "x2": 1, "y2": 4}, {"x1": 1, "y1": 4, "x2": 1, "y2": 1}], "points": [{"x": 1, "y": 1, "label": "(1, 1)"}, {"x": 5, "y": 1, "label": "(5, 1)"}, {"x": 1, "y": 4, "label": "(1, 4)"}]}},
+          {"type": "problem", "text": "Nia turns a phone photo around its center, the origin. A sticker moves from (2, −3) to (3, 2). Which rotation did Nia do?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Rotate (5, 2) 90° counterclockwise, then rotate the image 90° counterclockwise again. Where does it end up? What single rotation does the same?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Dmitri spins a game board halfway around its center, the origin. Dmitri's token is now at (−7, 4). Where was it before the spin?", "answer": "box"},
+          {"type": "problem", "text": "Convince me: three quarter turns counterclockwise do the same thing as one quarter turn clockwise. Test it with the point (1, 0), then explain.", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Rotations around the origin have coordinate rules. A quarter turn counterclockwise swaps the coordinates and changes the sign of the new first one.", "show": [{"text": "90° counterclockwise: (x, y) → (−y, x)"}, {"text": "180°: (x, y) → (−x, −y)"}, {"text": "90° clockwise: (x, y) → (y, −x)"}]},
+      {
+        "type": "choose",
+        "say": "Rotate the point (3, 1) 180° around the origin. Where does it land?",
+        "options": [{"text": "(−3, −1)"}, {"text": "(−3, 1)"}, {"text": "(1, 3)"}],
+        "answer": 0,
+        "hints": [
+          "A half turn sends a point to the opposite side of the origin. Which quarter of the plane is that?",
+          "A half turn changes the sign of both coordinates."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Rotate the point (4, 2) 90° counterclockwise around the origin. Where does it land?",
+        "options": [{"text": "(−2, 4)"}, {"text": "(2, −4)"}, {"text": "(−4, −2)"}],
+        "answer": 0,
+        "hints": [
+          "The point starts in the upper right. A quarter turn counterclockwise moves it to which quarter of the plane?",
+          "Swap the two coordinates, then change the sign of the new first one."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Rotate the point (−1, 6) 90° clockwise around the origin. Where does it land?",
+        "options": [{"text": "(−6, −1)"}, {"text": "(6, 1)"}, {"text": "(1, −6)"}],
+        "answer": 1,
+        "hints": [
+          "The point starts in the upper left. A quarter turn clockwise moves it to which quarter of the plane?",
+          "The clockwise rule is (x, y) → (y, −x). What is −x when x is −1?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Each move is a rotation around the origin. Sort them by the rotation.",
+        "bins": [{"text": "90° counterclockwise"}, {"text": "180°"}, {"text": "90° clockwise"}],
+        "items": [
+          {"text": "(x, y) → (−y, x)", "bin": 0},
+          {"text": "(2, 5) → (−5, 2)", "bin": 0},
+          {"text": "(x, y) → (−x, −y)", "bin": 1},
+          {"text": "(3, −4) → (−3, 4)", "bin": 1},
+          {"text": "(x, y) → (y, −x)", "bin": 2},
+          {"text": "(1, 6) → (6, −1)", "bin": 2}
+        ],
+        "hints": [
+          "Do the coordinates swap places, or do they stay in the same order?",
+          "If they stay in order and both change sign, it is a half turn. If they swap, which one changes sign?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A point has two positive coordinates, so it is in the upper right quarter of the plane. It is rotated 90° counterclockwise around the origin. Where does it land?",
+        "options": [{"text": "in the lower right quarter"}, {"text": "in the lower left quarter"}, {"text": "in the upper left quarter"}],
+        "answer": 2,
+        "hints": [
+          "Counterclockwise turns from the right side up toward the top. Where does a point on the positive x-axis go?",
+          "Use the rule (x, y) → (−y, x). What are the signs of −y and x?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which single move gives the same image as reflecting across the x-axis and then across the y-axis?",
+        "options": [{"text": "a rotation of 90° clockwise around the origin"}, {"text": "a translation"}, {"text": "a rotation of 180° around the origin"}],
+        "answer": 2,
+        "hints": [
+          "Each reflection changes the sign of one coordinate. What do the two reflections together do?",
+          "Which rotation changes the sign of both coordinates and doesn't swap them?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You rotated points and figures around the origin with coordinate rules, and used the rules forward and backward.",
+        "offscreen": "Turn a book a quarter turn on the table, then another, then another. After how many quarter turns is it back where it started? Which single turn is the same as three quarter turns counterclockwise?"
+      }
+    ]
+  }
+}

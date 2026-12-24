@@ -1,0 +1,140 @@
+{
+  "id": "g2-m04-l03",
+  "order": 3,
+  "title": "Subtract tens and ones",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.NBT.B.5", "MP7"],
+  "objective": "Your child subtracts a two-digit number from a two-digit number when there are enough ones to take away, such as 78 - 35. They take away tens from tens and ones from ones, or jump back by tens and then ones on an open number line, and check the answer by adding.",
+  "objectiveChild": "I can subtract two-digit numbers by taking away tens and then ones.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "18 dimes and 18 pennies, or paper tens strips and ones squares",
+    "A sticky note",
+    "A small thing to sell, such as a pencil sharpener or a toy car",
+    "Index cards",
+    "A hundred chart (1 to 100) drawn on paper",
+    "Two dice",
+    "Two small toys",
+    "Paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "difference", "meaning": "The answer when you subtract. In 78 - 35 = 43, the difference is 43."},
+    {"word": "jump back", "meaning": "Move to the left on a number line to take away."},
+    {"word": "check", "meaning": "Add the answer and the number you took away. You should get back the number you started with."}
+  ],
+  "prerequisites": ["g2-m04-l02", "g1-m04-l03"],
+  "checks": [
+    {
+      "id": "g2-m04-l03-c1",
+      "prompt": "Write 76 - 43. Say: 'Solve it. Tell me what you took away first.'",
+      "lookFor": "33, with a reason such as '76 take away 40 is 36, take away 3 more is 33' or '7 tens take away 4 tens is 3 tens, 6 ones take away 3 ones is 3 ones'.",
+      "ifNotYet": "Build each problem with strips and squares and take the pieces away with your hands, every day for a week. Then ask again.",
+      "standards": ["2.NBT.B.5"],
+      "milestone": "Both checks right on one day, including the check by adding."
+    },
+    {
+      "id": "g2-m04-l03-c2",
+      "prompt": "Write 89 - 54. Say: 'Solve it, then check your answer by adding.'",
+      "lookFor": "35, then 35 + 54 = 89. Your child knows the check worked because it came back to 89.",
+      "ifNotYet": "Play Take It Back (in this lesson's hands-on activities) for a week, adding back after every subtraction. Then ask again.",
+      "standards": ["2.NBT.B.5"],
+      "milestone": "Both checks right on one day, including the check by adding."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m04-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Subtract tens and ones",
+        "instructions_parent": "Your child writes each answer, using coins, a drawing or a number line, and checks at least three by adding. Read the stories in problems 2, 4, 8 and 9 aloud, and ask why problem 6 is quick.",
+        "items": [
+          {"type": "equation", "expression": "47 - 23 = ___"},
+          {"type": "equation", "text": "Mei had 68 cents and spent 35 cents on a juice box. How much does Mei have left?", "expression": "68 - 35 = ___"},
+          {"type": "equation", "expression": "79 - 40 = ___"},
+          {"type": "equation", "text": "86 kids are at the park, and 52 go home for lunch. How many are still at the park?", "expression": "86 - 52 = ___"},
+          {"type": "equation", "expression": "95 - 63 = ___"},
+          {"type": "equation", "text": "Solve. Why is this one quick?", "expression": "57 - 54 = ___"},
+          {"type": "equation", "expression": "74 - 21 = ___"},
+          {"type": "problem", "text": "Wren had 88 stickers and gave 46 to a friend. How many stickers does Wren have left?", "answer": "box", "work": 0.9},
+          {"type": "equation", "text": "Rashid's book has 99 pages. He has 45 pages left to read. How many has he read?", "expression": "99 - ___ = 45"},
+          {"type": "equation", "text": "Subtract, then check by adding.", "expressions": ["65 - 22 = ___", "___ + 22 = ___"]}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "78 minus 35. Take away 3 tens: 78 becomes 48. Take away 5 ones: 48 becomes 43.", "show": {"text": "78 - 35 = 43"}},
+      {
+        "type": "equation",
+        "say": "86 minus 24 is what number?",
+        "a": 86,
+        "b": 24,
+        "op": "-",
+        "options": [52, 62, 72],
+        "answer": 62,
+        "hints": [
+          "Take away the tens first. 86 minus 20 is how many?",
+          "Now take 4 ones away from 66."
+        ],
+        "praise": "You took away tens, then ones."
+      },
+      {
+        "type": "equation",
+        "say": "59 minus 37 is what number?",
+        "a": 59,
+        "b": 37,
+        "op": "-",
+        "options": [12, 22, 32],
+        "answer": 22,
+        "hints": [
+          "5 tens take away 3 tens is how many tens?",
+          "9 ones take away 7 ones is how many ones?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "To solve 67 minus 42, jump back 4 tens from 67 first. Where do you land?",
+        "options": [{"numeral": 27}, {"numeral": 63}, {"numeral": 25}],
+        "answer": 0,
+        "hints": [
+          "Count back by tens from 67: 57, 47 and so on. How many jumps is 4 tens?",
+          "After 3 jumps you are on 37. Jump one more ten."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "95 minus what number leaves 61?",
+        "a": 95,
+        "b": 34,
+        "op": "-",
+        "unknown": "b",
+        "options": [34, 36, 44],
+        "answer": 34,
+        "hints": [
+          "How many tens do you take from 9 tens to leave 6 tens?",
+          "How many ones do you take from 5 ones to leave 1 one?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "48 minus 23 is 25. Which addition checks it?",
+        "options": [{"text": "25 + 23 = 48"}, {"text": "48 + 23 = 71"}, {"text": "25 + 48 = 73"}],
+        "answer": 0,
+        "hints": [
+          "A check adds the answer to the number you took away. What did you take away?",
+          "Look for the fact that comes back to the number you started with."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You took away tens, then ones, and checked by adding.",
+        "offscreen": "Count the pages left in a book you are reading. Subtract the page you are on from the last page."
+      }
+    ]
+  }
+}

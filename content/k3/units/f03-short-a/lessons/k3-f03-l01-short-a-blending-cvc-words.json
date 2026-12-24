@@ -1,0 +1,306 @@
+{
+  "id": "k3-f03-l01",
+  "order": 1,
+  "title": "Short a: blending CVC words",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 7,
+  "standards": ["RF.K.3.b", "RF.K.2.d"],
+  "objective": "Your child reads printed short a consonant-vowel-consonant words (sat, man, cat, map) by saying the sound of each letter from left to right and blending the sounds into a word. They read words they have never seen, and even made-up words like 'zat', by blending, not by guessing.",
+  "objectiveChild": "I can read words like sat, man and cat by saying each sound and blending them.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Letter tiles: a, m, s, t, c, p, n, f, h, r, b",
+    "Word cards (F03 short a set)",
+    "Picture cards (short a)",
+    "A whiteboard or paper and a marker",
+    "3 paper lunch bags",
+    "Sticky notes",
+    "A placemat",
+    "A small toy person",
+    "A paper fan folded from scrap paper",
+    "6 plastic cups"
+  ],
+  "manipulatives": ["k3-pr-letter-tiles", "k3-pr-word-cards", "k3-pr-picture-cards"],
+  "vocabulary": [
+    {"word": "blend", "meaning": "Say the sounds and push them together to make a word."},
+    {"word": "short a", "meaning": "The /a/ sound in apple and cat."},
+    {
+      "word": "sound and slide",
+      "meaning": "Touch each letter and say its sound, then slide your finger under the word and say it fast."
+    }
+  ],
+  "checks": [
+    {
+      "id": "k3-f03-l01-c1",
+      "prompt": "Show the card 'man'. 'Read this word.'",
+      "lookFor": "man",
+      "ifNotYet": "If your child reads 3 or fewer, spend 2 or 3 more days on stretchy-sound words (sat, man, fan) and 2-letter words (am, at) before lesson 2. If they say sounds correctly but can't blend, go back to robot riddles from F02 lesson 6 for 2 minutes before each lesson.",
+      "standards": ["RF.K.3.b", "RF.K.2.d"],
+      "milestone": "4 of 5 read by blending, without pictures, including the made-up word."
+    },
+    {
+      "id": "k3-f03-l01-c2",
+      "prompt": "Show 'sat'.",
+      "lookFor": "sat",
+      "ifNotYet": "If your child reads 3 or fewer, spend 2 or 3 more days on stretchy-sound words (sat, man, fan) and 2-letter words (am, at) before lesson 2. If they say sounds correctly but can't blend, go back to robot riddles from F02 lesson 6 for 2 minutes before each lesson.",
+      "standards": ["RF.K.3.b", "RF.K.2.d"],
+      "milestone": "4 of 5 read by blending, without pictures, including the made-up word."
+    },
+    {
+      "id": "k3-f03-l01-c3",
+      "prompt": "Show 'cat'.",
+      "lookFor": "cat",
+      "ifNotYet": "If your child reads 3 or fewer, spend 2 or 3 more days on stretchy-sound words (sat, man, fan) and 2-letter words (am, at) before lesson 2. If they say sounds correctly but can't blend, go back to robot riddles from F02 lesson 6 for 2 minutes before each lesson.",
+      "standards": ["RF.K.3.b", "RF.K.2.d"],
+      "milestone": "4 of 5 read by blending, without pictures, including the made-up word."
+    },
+    {
+      "id": "k3-f03-l01-c4",
+      "prompt": "Show 'map'.",
+      "lookFor": "map",
+      "ifNotYet": "If your child reads 3 or fewer, spend 2 or 3 more days on stretchy-sound words (sat, man, fan) and 2-letter words (am, at) before lesson 2. If they say sounds correctly but can't blend, go back to robot riddles from F02 lesson 6 for 2 minutes before each lesson.",
+      "standards": ["RF.K.3.b", "RF.K.2.d"],
+      "milestone": "4 of 5 read by blending, without pictures, including the made-up word."
+    },
+    {
+      "id": "k3-f03-l01-c5",
+      "prompt": "Show the made-up word 'dat'. 'This is a silly word. Read it.'",
+      "lookFor": "dat (rhymes with cat)",
+      "ifNotYet": "If your child reads 3 or fewer, spend 2 or 3 more days on stretchy-sound words (sat, man, fan) and 2-letter words (am, at) before lesson 2. If they say sounds correctly but can't blend, go back to robot riddles from F02 lesson 6 for 2 minutes before each lesson.",
+      "standards": ["RF.K.3.b", "RF.K.2.d"],
+      "milestone": "4 of 5 read by blending, without pictures, including the made-up word."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f03-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "I Can Read Short a Words",
+        "instructions_parent": "This is your child's first reading page. Don't read the words for them. They touch each letter, say its sound and slide to read the word, then draw a line to its picture. For the sort, they read each word card and decide if it is an animal or a thing (read the two headings to them). For the last item, they read the sentence (Sam is a name, so it starts with a big S) and draw it.",
+        "items": [
+          {
+            "type": "match-lines",
+            "prompt": "Read the word. Draw a line to its picture.",
+            "left": ["cat", "fan", "map"],
+            "right": ["pic:map", "pic:cat", "pic:fan"]
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Read the word. Draw a line to its picture.",
+            "left": ["hat", "van", "pan"],
+            "right": ["pic:pan", "pic:hat", "pic:van"]
+          },
+          {
+            "type": "cut-sort",
+            "prompt": "Cut out the words. Read each one. Is it an animal or a thing?",
+            "categories": ["Animal", "Thing"],
+            "cards": [
+              {"text": "rat"},
+              {"text": "map"},
+              {"text": "bat"},
+              {"text": "can"},
+              {"text": "ram"},
+              {"text": "cap"}
+            ]
+          },
+          {"type": "read-sentence", "sentence": "Sam ran.", "prompt": "Read it. Draw Sam."}
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-letter-tiles", "k3-pr-word-cards", "k3-pr-picture-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "blend",
+        "say": "The robot says three sounds. Push them together. Tap the picture.",
+        "parts": ["d", "o", "g"],
+        "options": [{"picture": "dog"}, {"picture": "log"}, {"picture": "bug"}],
+        "answer": 0,
+        "hints": [
+          "Listen again. What sound do you hear first? Which pictures start that way?",
+          "Now say the sounds faster and faster, with no stops. Which word do they make?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "The robot says three sounds. Push them together. Tap the picture.",
+        "parts": ["b", "e", "d"],
+        "options": [{"picture": "bag"}, {"picture": "red"}, {"picture": "bed"}],
+        "answer": 2,
+        "hints": [
+          "Listen again. What sound do you hear first? Which pictures start that way?",
+          "Now say the sounds faster and faster, with no stops. Which word do they make?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the sounds. Blend them. Tap the picture.",
+        "parts": ["m", "a", "p"],
+        "options": [{"picture": "map"}, {"picture": "mop"}, {"picture": "cap"}],
+        "answer": 0,
+        "hints": [
+          "Listen again. What sound do you hear first? Which pictures start that way?",
+          "Now say the sounds faster and faster, with no stops. Which word do they make?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the sounds. Blend them. Tap the picture.",
+        "parts": ["f", "a", "n"],
+        "options": [{"picture": "van"}, {"picture": "fan"}, {"picture": "pan"}],
+        "answer": 1,
+        "hints": [
+          "Listen again. What sound do you hear first? Which pictures start that way?",
+          "Now say the sounds faster and faster, with no stops. Which word do they make?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the sounds. Blend them. Tap the picture.",
+        "parts": ["c", "a", "t"],
+        "options": [{"picture": "cat"}, {"picture": "hat"}, {"picture": "cup"}],
+        "answer": 0,
+        "hints": [
+          "Listen again. What sound do you hear first? Which pictures start that way?",
+          "Now say the sounds faster and faster, with no stops. Which word do they make?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the sounds. Blend them. Tap the picture.",
+        "parts": ["r", "a", "t"],
+        "options": [{"picture": "bat"}, {"picture": "rat"}, {"picture": "ram"}],
+        "answer": 1,
+        "hints": [
+          "Listen again. What sound do you hear first? Which pictures start that way?",
+          "Now say the sounds faster and faster, with no stops. Which word do they make?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the sounds. Blend them. Tap the picture.",
+        "parts": ["m", "a", "n"],
+        "options": [{"picture": "man"}, {"picture": "can"}, {"picture": "map"}],
+        "answer": 0,
+        "hints": [
+          "Listen again. What sound do you hear first? Which pictures start that way?",
+          "Now say the sounds faster and faster, with no stops. Which word do they make?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Say each sound, then slide. Tap its picture.",
+        "word": "cat",
+        "options": [{"picture": "cat"}, {"picture": "bat"}, {"picture": "hat"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Say each sound, then slide. Tap its picture.",
+        "word": "van",
+        "options": [{"picture": "fan"}, {"picture": "van"}, {"picture": "man"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Say each sound, then slide. Tap its picture.",
+        "word": "hat",
+        "options": [{"picture": "hat"}, {"picture": "cap"}, {"picture": "cat"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Say each sound, then slide. Tap its picture.",
+        "word": "pan",
+        "options": [{"picture": "can"}, {"picture": "fan"}, {"picture": "pan"}],
+        "answer": 2,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Say each sound, then slide. Tap its picture.",
+        "word": "bat",
+        "options": [{"picture": "rat"}, {"picture": "bat"}, {"picture": "bag"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Say each sound, then slide. Tap its picture.",
+        "word": "map",
+        "options": [{"picture": "map"}, {"picture": "man"}, {"picture": "cap"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to the word. Tap the word you heard. Tap the word 'sat'.",
+        "options": [{"text": "sat"}, {"text": "mat"}, {"text": "sap"}],
+        "answer": 0,
+        "hints": [
+          "Listen to the word again. What sound does it start with?",
+          "Now listen to the middle sound. Which word has the right letter there?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the word 'man'.",
+        "options": [{"text": "map"}, {"text": "fan"}, {"text": "man"}],
+        "answer": 2,
+        "hints": [
+          "Listen to the word again. What sound does it start with?",
+          "Now listen to the middle sound. Which word has the right letter there?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the word 'tap'.",
+        "options": [{"text": "pat"}, {"text": "tap"}, {"text": "tan"}],
+        "answer": 1,
+        "hints": [
+          "Listen to the word again. What sound does it start with?",
+          "Now listen to the middle sound. Which word has the right letter there?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the word 'ran'.",
+        "options": [{"text": "ran"}, {"text": "rat"}, {"text": "can"}],
+        "answer": 0,
+        "hints": [
+          "Listen to the word again. What sound does it start with?",
+          "Now listen to the middle sound. Which word has the right letter there?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Read and run: Your child reads a word card, then runs to find the thing it names (a pan in the kitchen, a hat on a hook). Tape picture cards up for words without a real object."
+      }
+    ]
+  }
+}

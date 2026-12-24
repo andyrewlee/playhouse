@@ -1,0 +1,136 @@
+{
+  "id": "g4-m02-l04",
+  "order": 4,
+  "title": "Prime or composite?",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.OA.B.4", "MP3"],
+  "objective": "Your child learns that a prime number has exactly one factor pair, 1 and itself, and a composite number has more than one. They decide whether numbers up to 100 are prime or composite by looking for a second factor pair, learn that 1 is neither, and find the primes up to 100 on a hundred chart.",
+  "objectiveChild": "I can tell whether a number up to 100 is prime or composite and explain why.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "30 small paper squares, all the same size",
+    "A hundred chart drawn on paper",
+    "Colored pencils or crayons in 4 colors",
+    "Index cards",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "prime number", "meaning": "A whole number bigger than 1 with exactly two factors, 1 and itself. 7 is prime: only 1 × 7 makes 7."},
+    {"word": "composite number", "meaning": "A whole number with more than two factors. 8 is composite: 1 × 8 and 2 × 4 both make 8."},
+    {"word": "neither", "meaning": "Not one and not the other. The number 1 is neither prime nor composite."}
+  ],
+  "prerequisites": ["g4-m02-l03", "g4-m02-l02"],
+  "checks": [
+    {
+      "id": "g4-m02-l04-c1",
+      "prompt": "Say: 'Is 39 prime or composite? How do you know?'",
+      "lookFor": "Composite, because 3 × 13 = 39, so it has a factor pair besides 1 × 39.",
+      "ifNotYet": "Try factors in order together: 2 (39 is odd, so no), 3 (count by 3s or break it into 30 and 9, both multiples of 3, so yes). Each day for a week, test one prime and one composite number, then ask again.",
+      "standards": ["4.OA.B.4"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g4-m02-l04-c2",
+      "prompt": "Say: 'Tell me all the prime numbers between 40 and 60. Is 1 prime?'",
+      "lookFor": "41, 43, 47, 53 and 59. 1 is not prime: it is neither prime nor composite, because its only factor is 1.",
+      "ifNotYet": "Make the hundred chart sieve together and read off the uncrossed numbers from 40 to 60. Keep the chart on the fridge and ask one number a day for a week, then ask again.",
+      "standards": ["4.OA.B.4"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Prime or composite?",
+        "instructions_parent": "For 1 to 5 and 7, your child writes prime, composite or neither in the box, and for each composite number adds a factor pair other than 1 and itself. They answer 6 and 8 to 10 on the lines.",
+        "items": [
+          {"type": "problem", "text": "5", "answer": "box", "big": true, "box_width": 2.6},
+          {"type": "problem", "text": "12", "answer": "box", "big": true, "box_width": 2.6},
+          {"type": "problem", "text": "17", "answer": "box", "big": true, "box_width": 2.6},
+          {"type": "problem", "text": "25", "answer": "box", "big": true, "box_width": 2.6},
+          {"type": "problem", "text": "31", "answer": "box", "big": true, "box_width": 2.6},
+          {"type": "problem", "text": "Lina has 57 stickers. Can she put them in equal rows, with more than 1 row? Write prime or composite and a factor pair.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "1", "answer": "box", "big": true, "box_width": 2.6},
+          {"type": "problem", "text": "Jersey numbers on Lucía's team go from 60 to 80. Which jersey numbers are prime?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Nikolai says every odd number is prime. Find an odd number that shows Nikolai is wrong, and prove it.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A baker can always pack an even number of rolls bigger than 2 into 2 equal rows. Use that to explain why 2 is the only even prime number.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "A prime number has just one factor pair: 1 and itself. 13 is prime, because only 1 × 13 makes 13.",
+        "show": {"text": "13 = 1 × 13"}
+      },
+      {
+        "type": "choose",
+        "say": "Is 21 prime or composite?",
+        "options": [{"text": "Prime"}, {"text": "Composite"}],
+        "answer": 1,
+        "hints": [
+          "Does 21 have a factor pair besides 1 × 21?",
+          "Try 3. Count by 3s: 3, 6, 9, 12, 15, 18. What comes next?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number is prime?",
+        "options": [{"numeral": 27}, {"numeral": 29}, {"numeral": 33}],
+        "answer": 1,
+        "hints": [
+          "A prime has no factor pair except 1 and itself. Try 3 as a factor of each number.",
+          "3 × 9 = 27 and 3 × 11 = 33. Does 3, or any other number, go into the last one?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the numbers: prime or composite?",
+        "bins": [{"text": "Prime"}, {"text": "Composite"}],
+        "items": [
+          {"numeral": 7, "bin": 0},
+          {"numeral": 9, "bin": 1},
+          {"numeral": 11, "bin": 0},
+          {"numeral": 15, "bin": 1},
+          {"numeral": 23, "bin": 0},
+          {"numeral": 49, "bin": 1}
+        ],
+        "hints": [
+          "A prime has only 1 and itself as factors. Can you find another factor pair?",
+          "9 is 3 × 3 and 49 is 7 × 7. What about 15?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Is 1 prime, composite or neither?",
+        "options": [{"text": "Prime"}, {"text": "Composite"}, {"text": "Neither"}],
+        "answer": 2,
+        "hints": [
+          "A prime has exactly two different factors. How many factors does 1 have?",
+          "1 × 1 is the only way to make 1. Is that two different factors, or more?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number is composite?",
+        "options": [{"numeral": 31}, {"numeral": 37}, {"numeral": 51}],
+        "answer": 2,
+        "hints": [
+          "Look for a factor pair besides 1 and the number. Try 3 for each one.",
+          "Count by 3s from 30: 33, 36, 39, 42, 45, 48. What comes next?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You sorted prime and composite numbers and explained how you know.",
+        "offscreen": "Open a calendar and pick three dates. Is each one prime, composite or neither? Tell a grown-up how you know."
+      }
+    ]
+  }
+}

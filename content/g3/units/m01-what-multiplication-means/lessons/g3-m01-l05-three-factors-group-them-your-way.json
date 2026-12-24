@@ -1,0 +1,137 @@
+{
+  "id": "g3-m01-l05",
+  "order": 5,
+  "title": "Three factors: group them your way",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.OA.B.5", "MP7"],
+  "objective": "Your child multiplies three factors and learns that they can multiply any two first: 3 × 5 × 2 is 15 × 2 or 3 × 10, and both are 30. They use this to make facts easier, looking for a pair that makes 10, and to break a factor apart, such as 4 × 6 as 2 × 2 × 6. The formal name, the associative property, is not needed.",
+  "objectiveChild": "I can multiply three numbers by choosing which two to multiply first.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "About 60 dried beans",
+    "3 small plates",
+    "2 egg cartons",
+    "4 index cards",
+    "A marker",
+    "Three dice",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "factor", "meaning": "One of the numbers you multiply. 3 × 5 × 2 has three factors."},
+    {"word": "group them", "meaning": "Choose which two factors to multiply first."},
+    {"word": "double", "meaning": "Multiply by 2, or add a number to itself."}
+  ],
+  "prerequisites": ["g3-m01-l04"],
+  "checks": [
+    {
+      "id": "g3-m01-l05-c1",
+      "prompt": "Say: 'What is 2 × 9 × 5? Which two would you multiply first, and why?'",
+      "lookFor": "90, by multiplying 2 × 5 = 10 first and then 9 × 10 = 90. Any order that gives 90 with a reason is right.",
+      "ifNotYet": "Build a smaller one first: 2 × 3 × 5 as 2 plates, each with 3 rows of 5 beans. 'Find the 2 and the 5. What do they make?' Do one three-factor fact with a 2 and a 5 each day for a week, then ask again.",
+      "standards": ["3.OA.B.5"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g3-m01-l05-c2",
+      "prompt": "Say: 'Show me two ways to find 3 × 2 × 4. Do they give the same product?'",
+      "lookFor": "24 both ways, such as 6 × 4 = 24 and 3 × 8 = 24, and 'yes, the same'.",
+      "ifNotYet": "Build 3 plates, each with 2 rows of 4 beans. Count it as 3 plates of 8, then as 6 rows of 4. Write each way. Practice one fact a day two ways for a week.",
+      "standards": ["3.OA.B.5"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Three factors: group them your way",
+        "instructions_parent": "Your child finds each product and can write the first step next to it (like 2 × 5 = 10) to show which two factors they multiplied first. Read the word problems aloud if that helps.",
+        "items": [
+          {"type": "equation", "expression": "2 × 3 × 2 = ___"},
+          {"type": "equation", "expression": "5 × 2 × 4 = ___"},
+          {"type": "equation", "expression": "7 × 2 × 5 = ___", "text": "Farah has 7 bags. Each bag holds 2 boxes of crayons with 5 crayons in each box. How many crayons?"},
+          {"type": "equation", "expression": "2 × 6 × 5 = ___"},
+          {"type": "equation", "expression": "4 × 5 = 2 × 2 × 5 = ___", "text": "What is it?"},
+          {"type": "equation", "expression": "3 × 3 × 3 = ___", "text": "Tomas plants 3 garden boxes. Each box has 3 rows with 3 seeds in each row. How many seeds?"},
+          {"type": "equation", "expression": "2 × 8 × 5 = ___", "text": "A bakery packs muffins in boxes of 2 rows of 5. Tomas buys 8 boxes. How many muffins?"},
+          {"type": "problem", "text": "A shelf has 3 boxes. Each box has 2 rows of 4 toy cars. How many toy cars?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Find 2 × 4 × 5 two different ways.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Farah says 3 × 2 × 5 is 10. What mistake did Farah make? What is the right product?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "With three factors, you can multiply any two first. 3 × 5 × 2 is 3 × 10.", "show": [{"text": "3 × 5 × 2"}, {"text": "3 × 10 = 30"}]},
+      {
+        "type": "choose",
+        "say": "In 3 × 5 × 2, which two factors make an easy 10?",
+        "options": [{"text": "3 × 5"}, {"text": "5 × 2"}, {"text": "3 × 2"}],
+        "answer": 1,
+        "hints": [
+          "Multiply each pair. Which pair gives a product of 10?",
+          "Counting by 5s two times gets you to 10. Which pair has a 5 and a 2?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 3 × 5 × 2?",
+        "options": [{"text": "10"}, {"text": "30"}, {"text": "35"}],
+        "answer": 1,
+        "hints": [
+          "Multiply 5 × 2 first. What do you get?",
+          "Now you have 3 groups of 10. Count by 10s three times."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "One box has 2 rows of 5 cookies. How many cookies are in 4 boxes?",
+        "options": [{"text": "11"}, {"text": "20"}, {"text": "40"}],
+        "answer": 2,
+        "hints": [
+          "How many cookies are in one box? Multiply the rows by the number in each row.",
+          "Each box holds 10 cookies. Count by 10s for 4 boxes."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the same as 4 × 6?",
+        "options": [{"text": "2 + 2 + 6"}, {"text": "2 × 2 × 6"}, {"text": "4 × 2 × 6"}],
+        "answer": 1,
+        "hints": [
+          "4 is the same as 2 × 2. Which card uses that?",
+          "Check each card. Which product is 24, the same as 4 × 6?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 2 × 7 × 5?",
+        "options": [{"text": "14"}, {"text": "35"}, {"text": "70"}],
+        "answer": 2,
+        "hints": [
+          "Look for a pair that makes 10. Which two factors do it?",
+          "2 × 5 is 10. Now find 7 groups of 10."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ella says 2 × 3 × 4 is 24. Max says it is 9. Who is right?",
+        "options": [{"text": "Ella"}, {"text": "Max"}],
+        "answer": 0,
+        "hints": [
+          "Did Max multiply or add? What is 2 + 3 + 4?",
+          "Multiply 2 × 3 first. Then multiply that by 4. Whose answer do you get?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You grouped factors to make them easy. Look for a 10 first.",
+        "offscreen": "Find something packed in boxes with rows inside, like an egg carton, and work out how many are in two of them."
+      }
+    ]
+  }
+}

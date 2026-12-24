@@ -1,0 +1,161 @@
+{
+  "id": "g5-m06-l03",
+  "order": 3,
+  "title": "A fraction of a fraction",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.NF.B.4.a", "MP7"],
+  "objective": "Your child multiplies a fraction by a fraction by folding and shading paper: for (2/3) × (4/5), they shade 4/5 of a sheet one way and 2/3 of it the other way, and see that 8 of the 15 equal pieces are shaded twice, so the product is 8/15. They notice the pattern (multiply the tops, multiply the bottoms) and explain it with the rows and columns of the folded paper.",
+  "objectiveChild": "I can multiply two fractions and show why it works with folded paper.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Several sheets of plain paper",
+    "Colored pencils in yellow and blue",
+    "A ruler",
+    "Index cards and a marker",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "numerator", "meaning": "The top number of a fraction. It counts how many parts you have."},
+    {"word": "denominator", "meaning": "The bottom number of a fraction. It tells how many equal parts make one whole."},
+    {"word": "double-shaded", "meaning": "Colored both times. In a folded-paper model, the double-shaded part is the product."},
+    {"word": "product", "meaning": "The answer to a multiplication."}
+  ],
+  "prerequisites": ["g5-m06-l02"],
+  "checks": [
+    {
+      "id": "g5-m06-l03-c1",
+      "prompt": "Give your child a sheet of paper and two colored pencils. Say: 'Fold and shade to show (1/2) × (3/4). What fraction of the paper is shaded twice?'",
+      "lookFor": "3/8. Your child shades 3 of 4 columns, then shades half of the paper in rows across them, and counts 3 double-shaded pieces out of 8 equal pieces.",
+      "ifNotYet": "Shade the 3/4 together first. Then ask 'Now fold the paper the other way in half. Which half of the shaded part will you color again?' Fold one paper a day for a week, then ask again.",
+      "standards": ["5.NF.B.4.a"],
+      "milestone": "All checks right on one day, with a drawing for each."
+    },
+    {
+      "id": "g5-m06-l03-c2",
+      "prompt": "Say: 'What is (2/3) × (4/5)? Why is the denominator of the answer 15?'",
+      "lookFor": "8/15. The paper is split into 3 rows and 5 columns, which makes 15 equal pieces, and 2 rows of 4 pieces are shaded twice.",
+      "ifNotYet": "Fold a paper into 3 rows and 5 columns and count the pieces together before shading. Ask 'How many pieces make the whole?' Fold one product a day for a week.",
+      "standards": ["5.NF.B.4.a"],
+      "milestone": "All checks right on one day, with a drawing for each."
+    },
+    {
+      "id": "g5-m06-l03-c3",
+      "prompt": "Write (1/2) × (1/3) = 2/5. Say: 'Ben wrote this. Is Ben right? What would you tell Ben?'",
+      "lookFor": "No. Ben added the tops and the bottoms. Half of one third is 1/6, and the product is less than both fractions.",
+      "ifNotYet": "Fold a paper into thirds, shade one third, then fold it in half the other way and count. Ask 'Can half of 1/3 be bigger than 1/3?' Check one wrong answer a day for a week.",
+      "standards": ["5.NF.B.4.a"],
+      "milestone": "All checks right on one day, with a drawing for each."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m06-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "A fraction of a fraction",
+        "instructions_parent": "For problems 1 to 5 your child uses the matching unit square: they split it one way for the first fraction and the other way for the second, shades the overlap, and writes the product. After that they may use the pattern: multiply the tops and multiply the bottoms.",
+        "items": [
+          {"type": "info", "title": "Unit squares for problems 1 to 5", "visual": {"kind": "shapes", "shapes": [{"name": "square", "label": "1"}, {"name": "square", "label": "2"}, {"name": "square", "label": "3"}, {"name": "square", "label": "4"}, {"name": "square", "label": "5"}], "size": 1.7}},
+          {"type": "equation", "expression": "(1/2) × (1/2) = ___"},
+          {"type": "equation", "expression": "(1/2) × (1/4) = ___"},
+          {"type": "equation", "expression": "(1/3) × (2/5) = ___"},
+          {"type": "equation", "expression": "(3/4) × (2/5) = ___"},
+          {"type": "equation", "expression": "(3/4) × (1/2) = ___"},
+          {"type": "equation", "text": "5/6 of a pizza is left, and Mele's family eats 3/4 of what is left. What fraction of the whole pizza do they eat?", "expression": "(3/4) × (5/6) = ___"},
+          {"type": "equation", "expression": "(5/4) × (2/3) = ___"},
+          {"type": "problem", "text": "Fatima's garden is 3/4 planted, and 2/3 of the planted part is tomatoes. What fraction of the whole garden is tomatoes?", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "A granola recipe needs 1/2 cup of oats. Dmitri makes 1/3 of the recipe. How many cups of oats does Dmitri need?", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Write your own story for (1/4) × (2/3) and solve it.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "(1/2) × (3/4) means 1/2 of 3/4. Shade 3/4 of a paper, then half of that. The double-shaded part is 3 of 8 equal pieces, so the product is 3/8.", "show": [{"text": "(1/2) × (3/4)"}, {"text": "= 3/8"}]},
+      {
+        "type": "equation",
+        "say": "A sheet of paper is folded into 3 rows and 5 columns. How many equal pieces are there?",
+        "a": 3,
+        "b": 5,
+        "op": "×",
+        "options": [8, 15, 35],
+        "answer": 15,
+        "hints": [
+          "How many pieces are in each row? How many rows are there?",
+          "Multiply the rows by the pieces in each row."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Now shade 4 of the columns, then shade 2 of the rows across them. The double-shaded part is 2 rows of 4 pieces. How many pieces is that?",
+        "a": 2,
+        "b": 4,
+        "op": "×",
+        "options": [6, 8, 24],
+        "answer": 8,
+        "hints": [
+          "How many rows are double-shaded? How many pieces are in each of those rows?",
+          "Count the pieces in one double-shaded row, then keep counting the next row."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "So what is (2/3) × (4/5)?",
+        "options": [{"text": "6/8"}, {"text": "6/15"}, {"text": "8/15"}],
+        "answer": 2,
+        "hints": [
+          "How many equal pieces make the whole paper? That is the bottom number.",
+          "How many pieces are shaded twice? That is the top number."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is (1/3) × (1/4)?",
+        "options": [{"text": "1/12"}, {"text": "1/7"}, {"text": "2/7"}],
+        "answer": 0,
+        "hints": [
+          "Fold a paper into 3 rows and 4 columns. How many equal pieces are there?",
+          "One row and one column cross in just one piece. What fraction of the paper is that piece?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is (3/4) × (5/6)?",
+        "options": [{"text": "8/10"}, {"text": "15/24"}, {"text": "15/10"}],
+        "answer": 1,
+        "hints": [
+          "Multiply the numerators. How many pieces are shaded twice?",
+          "Multiply the denominators. How many pieces make the whole?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy says (1/2) × (1/3) = 2/5. Is Teddy right?",
+        "options": [{"text": "Yes. Add the tops and add the bottoms."}, {"text": "No. Half of one third is 1/5."}, {"text": "No. Half of one third is 1/6."}],
+        "answer": 2,
+        "hints": [
+          "Can half of 1/3 be bigger than 1/3? Is 2/5 bigger than 1/3?",
+          "Cut each third into 2 equal halves. How many pieces make the whole now?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which story matches (2/3) × (3/4)?",
+        "options": [{"text": "3/4 of a pan of lasagna is left, and you eat 2/3 of what is left."}, {"text": "You eat 2/3 of a pan, then 3/4 of another pan."}, {"text": "You have 2/3 of a pan and add 3/4 of a pan more."}],
+        "answer": 0,
+        "hints": [
+          "(2/3) × (3/4) means 2/3 of 3/4. Which story takes a part of a part?",
+          "Two of the stories put amounts together. Which story takes 2/3 of an amount that is already 3/4?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You multiplied fractions by folding and shading, and found the pattern: multiply the tops, multiply the bottoms.",
+        "offscreen": "Fold a paper napkin or a sheet of paper to show (1/2) × (2/3). Shade it, count the pieces, and check your answer with the pattern."
+      }
+    ]
+  }
+}

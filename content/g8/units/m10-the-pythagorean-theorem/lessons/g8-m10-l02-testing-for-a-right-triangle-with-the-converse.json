@@ -1,0 +1,154 @@
+{
+  "id": "g8-m10-l02",
+  "order": 2,
+  "title": "Testing for a right triangle with the converse",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.G.B.6", "MP7"],
+  "objective": "Your child learns the converse of the Pythagorean theorem: if the squares of a triangle's two shorter sides add up to the square of its longest side, the triangle must have a right angle. They explain why, by building a right triangle with the same legs and using the fact from Grade 7 that three side lengths make only one triangle. They use the converse to test side lengths, to tell acute and obtuse triangles apart, and to check whether a real corner is square, the way builders do.",
+  "objectiveChild": "I can use side lengths to decide whether a triangle has a right angle, and explain why that test works.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Drinking straws or thin cardboard strips",
+    "A ruler marked in centimeters",
+    "Scissors",
+    "Index cards",
+    "A tape measure",
+    "Masking tape",
+    "String, about 1.5 meters",
+    "A marker",
+    "Paper",
+    "A pencil",
+    "A calculator"
+  ],
+  "vocabulary": [
+    {"word": "converse", "meaning": "A statement made by swapping the 'if' part and the 'then' part of another statement. A converse can be true or false, so it needs its own reason."},
+    {"word": "converse of the Pythagorean theorem", "meaning": "If a triangle's sides a, b and c (c the longest) fit a² + b² = c², then the triangle has a right angle across from side c."},
+    {"word": "Pythagorean triple", "meaning": "Three whole numbers that fit a² + b² = c², such as 3, 4 and 5, or 5, 12 and 13."},
+    {"word": "acute triangle", "meaning": "A triangle whose angles are all less than 90 degrees. Its longest side squared is less than the other two squares added."},
+    {"word": "obtuse triangle", "meaning": "A triangle with one angle more than 90 degrees. Its longest side squared is more than the other two squares added."}
+  ],
+  "prerequisites": ["g8-m10-l01"],
+  "checks": [
+    {
+      "id": "g8-m10-l02-c1",
+      "prompt": "Say: 'Is a triangle with sides of 20, 21 and 29 a right triangle? What about one with sides of 6, 7 and 9? If it isn't right, is its biggest angle more or less than 90 degrees?'",
+      "lookFor": "20² + 21² = 400 + 441 = 841 and 29² = 841, so yes, it has a right angle across from the 29. For 6, 7 and 9: 36 + 49 = 85 but 81, so no. 81 is less than 85, so the biggest angle is less than 90 degrees (acute). Your child squares the longest side by itself.",
+      "ifNotYet": "Make a three-line table for each set: 'short squares added', 'long side squared', 'compare'. Build one of the sets with straws to see the corner. Test one set of three lengths a day for a week, then ask again.",
+      "standards": ["8.G.B.6", "MP7"],
+      "milestone": "Both checks right on one day, without hints."
+    },
+    {
+      "id": "g8-m10-l02-c2",
+      "prompt": "Say: 'A triangle has sides of 9, 12 and 15. Convince me it has a right angle, without a protractor.'",
+      "lookFor": "81 + 144 = 225 = 15². Then the reason: a right triangle with legs 9 and 12 has a hypotenuse whose square is 81 + 144 = 225, so its hypotenuse is 15. That triangle and this one have the same three sides, and three sides make only one triangle, so they are copies, and this one has a right angle too.",
+      "ifNotYet": "Build both triangles: one with straws of 9, 12 and 15 cm, and one drawn with a square corner and legs of 9 and 12 cm. Lay the straws on the drawing. Ask 'What do you know about two triangles with the same three sides?' Retell the argument together each day for a few days, then ask again.",
+      "standards": ["8.G.B.6"],
+      "milestone": "Both checks right on one day, without hints."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m10-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Testing for a right triangle with the converse",
+        "instructions_parent": "For each set of sides, your child writes the longest side first as c, then compares a² + b² with c² on the line. Keep a calculator nearby for squaring the bigger numbers.",
+        "items": [
+          {"type": "problem", "text": "Tomás cuts three boards to brace a shelf: 10, 24 and 26 inches. If the boards are joined in a triangle, is it right, acute or obtuse?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Sides of 5, 9 and 11. Right, acute or obtuse?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Sides of 20, 48 and 52. Right, acute or obtuse?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Hana's toy sailboat has a triangular sail with sides of 8, 9 and 12 inches. Is the sail right, acute or obtuse?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Sides of 33, 56 and 65. Right, acute or obtuse?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A triangle of stained glass in a lamp has sides of 1.5, 2 and 2.5 inches. Right, acute or obtuse?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Sides of 41, 9 and 40 (listed in that order). Right, acute or obtuse?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Zainab's grandmother marks 60 cm and 80 cm along two edges of a raised bed from a corner. The marks are 97 cm apart. Is the corner square? If not, is it too narrow or too wide?", "answer": "lines", "lines": 2, "work": 0.6},
+          {"type": "problem", "text": "Make two new Pythagorean triples: one from 3, 4, 5 and one from 5, 12, 13.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Explain why a triangle with sides 6, 8 and 10 must have a right angle, using a second triangle.", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "The converse says: if the two shorter sides squared add up to the longest side squared, the triangle has a right angle. If they add up to more, every angle is acute. If they add up to less, one angle is obtuse.", "show": [{"text": "a² + b² = c²: right"}, {"text": "a² + b² > c²: acute"}, {"text": "a² + b² < c²: obtuse"}]},
+      {
+        "type": "choose",
+        "say": "A triangle has sides of 7, 24 and 25. Is it a right triangle?",
+        "options": [{"text": "No, because 7 + 24 is not 25"}, {"text": "Yes, because 49 + 576 = 625"}, {"text": "Yes, because 25 is the longest side"}],
+        "answer": 1,
+        "hints": [
+          "The test is about squares, not the sides themselves. What is 7 squared? 24 squared?",
+          "Add the squares of the two shorter sides and compare with 25 squared."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each set of side lengths. Does it make a right triangle?",
+        "bins": [{"text": "right triangle"}, {"text": "not a right triangle"}],
+        "items": [
+          {"text": "9, 40, 41", "bin": 0},
+          {"text": "6, 8, 10", "bin": 0},
+          {"text": "12, 16, 20", "bin": 0},
+          {"text": "4, 6, 8", "bin": 1},
+          {"text": "5, 6, 7", "bin": 1},
+          {"text": "10, 24, 25", "bin": 1}
+        ],
+        "hints": [
+          "For each set, square the two shorter sides and add them. Then square the longest side.",
+          "Only the sets where the two numbers match are right triangles. Check 10, 24, 25 carefully: 100 + 576 is not 625."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A triangle has sides of 5, 6 and 8. What kind of angle is across from the side of 8?",
+        "options": [{"text": "Obtuse: more than 90°"}, {"text": "Right: exactly 90°"}, {"text": "Acute: less than 90°"}],
+        "answer": 0,
+        "hints": [
+          "Add 5 squared and 6 squared. Then find 8 squared. Which is bigger?",
+          "When the longest side squared is more than the other two squares added, the longest side is stretched open wider than a square corner."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A builder marks 6 feet along one wall and 8 feet along the other wall from a corner. The two marks are exactly 10 feet apart. What does that tell the builder?",
+        "options": [{"text": "The corner is less than 90°"}, {"text": "The corner is more than 90°"}, {"text": "The corner is a right angle"}],
+        "answer": 2,
+        "hints": [
+          "Compare 6 squared plus 8 squared with 10 squared.",
+          "When they are equal, the converse tells you what kind of angle is across from the 10 foot line."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which reason explains why the converse is true?",
+        "options": [
+          {"text": "Every statement is still true when you turn it around"},
+          {"text": "A right triangle with legs a and b has hypotenuse c, so it has the same three sides, and three sides make only one triangle"},
+          {"text": "A protractor shows that the angle is 90°"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Is every turned-around statement true? Think of 'If it's a dog, it has four legs.'",
+          "A proof works for every triangle without measuring. Which reason builds a second triangle and compares?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which set of side lengths makes a right triangle?",
+        "options": [{"text": "11, 60, 61"}, {"text": "11, 60, 62"}, {"text": "10, 60, 61"}],
+        "answer": 0,
+        "hints": [
+          "61 squared is 3,721 and 62 squared is 3,844. What is 60 squared?",
+          "60 squared is 3,600. Which short side squared adds to 3,600 to make exactly 61 squared?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You used the converse to test for right angles and to tell acute and obtuse triangles apart.",
+        "offscreen": "Check a real corner at home, such as a table or a doorway. Mark 30 cm along one edge and 40 cm along the other from the corner, and measure between the marks. If it is 50 cm, the corner is square."
+      }
+    ]
+  }
+}

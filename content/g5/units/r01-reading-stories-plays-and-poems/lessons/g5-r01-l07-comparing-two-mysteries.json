@@ -1,0 +1,208 @@
+{
+  "id": "g5-r01-l07",
+  "order": 7,
+  "title": "Comparing two mysteries",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.5.9", "RL.5.2"],
+  "objective": "Your child reads two mysteries and compares and contrasts how they approach a similar theme and topic: someone is blamed too quickly, and a careful detective finds the truth. They name the features both stories share as mysteries, explain how each one handles the theme differently, and summarize each story.",
+  "objectiveChild": "I can compare two stories of the same kind and explain how each one handles a similar theme in its own way.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The stories The Case of the Missing Trophy and The Flour Footprints, printed in large type",
+    "A salt shaker or the TV remote",
+    "A pet's toy or a sibling's sock",
+    "Sticky notes in two colors",
+    "A large sheet of paper for a comparison chart",
+    "Index cards",
+    "A baking sheet",
+    "Flour or sugar",
+    "A fork and a toy car",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {
+      "word": "genre",
+      "meaning": "A kind of story, such as a mystery, an adventure story or a fairy tale."
+    },
+    {
+      "word": "mystery",
+      "meaning": "A story about a puzzle or a crime that a detective solves with clues."
+    },
+    {"word": "suspect", "meaning": "A person who might have done it."},
+    {"word": "clue", "meaning": "A piece of evidence that helps solve a mystery."},
+    {
+      "word": "red herring",
+      "meaning": "A clue that points the wrong way and makes readers suspect the wrong person."
+    },
+    {"word": "approach", "meaning": "The way a writer handles a theme or topic."}
+  ],
+  "prerequisites": ["g5-r01-l06", "g5-r01-l03"],
+  "checks": [
+    {
+      "id": "g5-r01-l07-c1",
+      "prompt": "Ask: 'What makes both stories mysteries? Name at least three features they share, with an example from each.'",
+      "lookFor": "Something goes missing (the trophy; a cinnamon roll each day), a wrong suspect (Carlos; Max), a red herring (Carlos staring at the case; crumbs on Max's sweater), a detective who gathers clues (Ines with her notebook; Tess with the flour), and a solution revealed at the end (Coach took it to be engraved; Biscuit the beagle).",
+      "ifNotYet": "Fill a mystery checklist together, one story at a time: What's missing? Who is suspected? What clues are there? Who solves it? What's the answer? Then circle what both have.",
+      "standards": ["RL.5.9"],
+      "milestone": "Names the shared features of two stories in the same genre with examples."
+    },
+    {
+      "id": "g5-r01-l07-c2",
+      "prompt": "Ask: 'Both stories are about someone blamed too quickly. How does each story approach that theme differently?'",
+      "lookFor": "The trophy story is about a new kid blamed because he's new and quiet, and it ends with the class making things right and including him; its theme is about not judging people because they're different. The bakery story is family and funny: Grandpa blames Max because he loves cinnamon rolls, and Tess sets a trap with flour to get proof; its theme is about trusting evidence over guesses. Also: one is told in third person, one in first person.",
+      "ifNotYet": "Ask 'Why is Carlos blamed? Why is Max blamed? How does each detective prove the truth? How does each story end?' Write the answers side by side, then ask what's the same and what's different.",
+      "standards": ["RL.5.9", "RL.5.2"],
+      "milestone": "Compares how two stories in the same genre approach a similar theme."
+    },
+    {
+      "id": "g5-r01-l07-c3",
+      "prompt": "Ask: 'Summarize The Flour Footprints in four or five sentences.'",
+      "lookFor": "A cinnamon roll disappears from Grandpa's bakery every morning, and Grandpa blames Max. Tess believes Max and sprinkles flour around the cooling rack. When a roll vanishes, paw prints lead to Biscuit, Grandpa's beagle, who climbed a stool to reach the rack. Grandpa moves the stool and apologizes to Max. No opinions or small details.",
+      "ifNotYet": "Ask 'What's the problem? What does Tess do? What does she find? How does it end?' Have your child say one sentence for each question.",
+      "standards": ["RL.5.2"],
+      "milestone": "Summarizes a story's key events in order without opinions."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-r01-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Comparing two mysteries",
+        "instructions_parent": "Your child reads The Flour Footprints alone, then writes the answers with the comparison chart from Day 1 in view. Read any task aloud.",
+        "items": [
+          {"type": "info", "text": "**The Case of the Missing Trophy**\nOn Monday morning, the glass case outside the gym held a team photo, a soccer ball signed by last year's players, and an empty space. The championship trophy was gone."},
+          {"type": "info", "text": "By lunch, everyone had a theory, and most of the theories had the same name: Carlos. Carlos was new. He had moved from another state in October, he hardly talked, and two kids said they had seen him standing at the case on Friday afternoon, staring."},
+          {"type": "info", "text": "\"Case closed,\" Tyler announced at the lunch table."},
+          {"type": "info", "text": "Ines didn't think so. She read mystery novels the way other people ate potato chips, and she knew the first suspect is almost never the right one. She took out her notebook."},
+          {"type": "info", "text": "First, she checked the case. The lock wasn't broken. There were no scratches on the glass. In the dust on the shelf she found a clean circle where the trophy had stood, and beside it, a small white card she nearly missed. It said: Ready Thursday."},
+          {"type": "info", "text": "Next, she talked to Mr. Bell, the custodian. \"Only two keys open that case,\" he told her. \"Mine, and Coach Harper's.\""},
+          {"type": "info", "text": "Then she found Carlos, alone on the bleachers. \"I was looking at the photo,\" he said, before she even asked. \"My old team won that same tournament two years ago. I miss them.\" He looked at his shoes. \"I know what everybody's saying.\""},
+          {"type": "info", "text": "Finally, Ines knocked on Coach Harper's door and held up the white card. The coach slapped her forehead. \"The engraving shop! I took the trophy on Friday evening to have this year's names added. That card must have fallen out of my pocket. I meant to put up a sign.\""},
+          {"type": "info", "text": "On Thursday the trophy came back, shining, with a new line of names on its base. Coach Harper explained everything at the morning assembly."},
+          {"type": "info", "text": "But what Ines cared about came later, at lunch, when she pulled out the chair beside Carlos and sat down. After a moment, Tyler came over too. \"Sorry,\" he mumbled. \"I shouldn't have said that.\""},
+          {"type": "info", "text": "Carlos shrugged, but he was smiling. \"Want to see a picture of my old team?\""},
+          {"type": "info", "text": "**The Flour Footprints**\nFor four mornings in a row, a cinnamon roll vanished from Grandpa's bakery."},
+          {"type": "info", "text": "Grandpa bakes them before sunrise and sets them on a tall cooling rack by the back door. Every morning there were twenty-four. Every morning, by the time the shop opened, there were twenty-three."},
+          {"type": "info", "text": "\"It's your brother,\" Grandpa grumbled on Thursday. \"Max has a key, and Max would trade his own shoes for a cinnamon roll.\""},
+          {"type": "info", "text": "It was true that Max loved cinnamon rolls. It was also true that on Wednesday he'd had crumbs on his sweater. But Max swore he was innocent, and I'm his sister, so I know what Max looks like when he's lying. He looks at the ceiling. He wasn't looking at the ceiling."},
+          {"type": "info", "text": "So on Friday I got up at five and went with Grandpa. While he worked, I sprinkled a thin layer of flour on the floor around the cooling rack. Then I sat behind the counter and waited."},
+          {"type": "info", "text": "Grandpa slid the rolls onto the rack and went to the front to count the money. I yawned. My eyes closed for maybe one minute."},
+          {"type": "info", "text": "When I opened them, there were twenty-three rolls."},
+          {"type": "info", "text": "In the flour, leading away from the rack, was a trail of prints. They weren't shoe prints. Each one had four small toes, a round pad and tiny claw marks. They led under the table and straight to a basket in the corner."},
+          {"type": "info", "text": "In the basket, curled up and very pleased with himself, lay Biscuit, Grandpa's old beagle. Under his chin was a cinnamon roll with one bite out of it."},
+          {"type": "info", "text": "\"Grandpa!\" I called. \"Come meet your thief.\""},
+          {"type": "info", "text": "Grandpa stared. Biscuit thumped his tail. \"But the rack is so tall,\" Grandpa said."},
+          {"type": "info", "text": "I pointed at the step stool beside it, the one Grandpa used to reach the top shelf. Floury paw prints showed exactly how Biscuit had climbed it."},
+          {"type": "info", "text": "That afternoon, Grandpa moved the stool, and he gave Max a free cinnamon roll and a very long apology. The crumbs, it turned out, were from a muffin Max had bought at school."},
+          {"type": "info", "text": "Biscuit got a dog biscuit. He didn't seem to think it was a fair trade."},
+          {"type": "problem", "text": "What goes missing in each story?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Who is blamed in each story, and why?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name one red herring in each story.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What clue helps Ines solve her mystery? What clue helps Tess?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Who narrates each story? How does that change what we know?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "How do the two detectives' methods differ?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "How does each story end for the person who was wrongly blamed?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Zainab says both stories have exactly the same theme. Is Zainab right? Write a theme for each story.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write two sentences comparing how the stories approach the topic of blaming someone too fast: one about what they share, one about what's different.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Dmitri joined the book club late. Summarize The Case of the Missing Trophy for him in four or five sentences.", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read both mysteries together before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Stories in the same genre share features. Two mysteries can share a theme and still handle it in different ways.",
+        "show": {"text": "Same genre, similar theme, different approach"}
+      },
+      {
+        "type": "sort",
+        "say": "Which story does each detail belong to?",
+        "bins": [{"text": "The Missing Trophy"}, {"text": "The Flour Footprints"}],
+        "items": [
+          {"text": "A new kid is blamed because he was seen staring.", "bin": 0},
+          {"text": "The detective sets a trap with flour.", "bin": 1},
+          {"text": "The detective interviews the custodian and the coach.", "bin": 0},
+          {"text": "The thief turns out to be a dog.", "bin": 1}
+        ],
+        "hints": [
+          "Which story happens at school? Which happens in a bakery?",
+          "Which detective uses a notebook and questions? Which one sprinkles something on the floor?"
+        ],
+        "praise": "Yes. Each mystery has its own clues and setting."
+      },
+      {
+        "type": "choose",
+        "say": "Which feature do both mysteries share?",
+        "options": [
+          {"text": "The thief is an animal."},
+          {"text": "Someone is blamed before there is real evidence."},
+          {"text": "The story is told by the detective."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Who is blamed in each story, and why?",
+          "In the trophy story, is the thief an animal? Is Ines the narrator there?"
+        ],
+        "praise": "Right. Both stories start with a quick, wrong blame."
+      },
+      {
+        "type": "choose",
+        "say": "In The Flour Footprints, Max had crumbs on his sweater. What is that clue?",
+        "options": [
+          {"text": "A red herring that points to the wrong suspect"},
+          {"text": "Proof that Max is the thief"},
+          {"text": "The clue that solves the mystery"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Where did the crumbs come from, in the end?",
+          "Did the crumbs lead to the real thief?"
+        ],
+        "praise": "Yes. A red herring makes readers suspect the wrong person."
+      },
+      {
+        "type": "choose",
+        "say": "How is the theme of The Missing Trophy different from The Flour Footprints?",
+        "options": [
+          {"text": "It's about how pets can cause trouble."},
+          {"text": "It's about why trophies get engraved."},
+          {"text": "It's about not judging someone because they are new or different."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Why did everyone blame Carlos in the first place?",
+          "How does the story end for Carlos at lunch?"
+        ],
+        "praise": "Right. A similar topic, but each story has its own theme."
+      },
+      {
+        "type": "choose",
+        "say": "How do the two detectives approach solving their mysteries differently?",
+        "options": [
+          {
+            "text": "Ines asks people questions and finds a card; Tess sets a trap to catch the thief."
+          },
+          {"text": "Both wait for the thief to confess."},
+          {"text": "Ines sets a trap; Tess asks the custodian questions."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Who talks to Mr. Bell, Carlos and Coach Harper?",
+          "Who sprinkles flour on the floor and waits?"
+        ],
+        "praise": "Yes. Same goal, different methods."
+      },
+      {
+        "type": "done",
+        "say": "You compared two mysteries and how each one handles its theme!",
+        "offscreen": "Think of another mystery you know from a book, show or game. Tell a grown-up one way it is like these two stories and one way it is different."
+      }
+    ]
+  }
+}

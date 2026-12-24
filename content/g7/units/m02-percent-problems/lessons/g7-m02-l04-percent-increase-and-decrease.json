@@ -1,0 +1,165 @@
+{
+  "id": "g7-m02-l04",
+  "order": 4,
+  "title": "Percent increase and decrease",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.RP.A.3", "MP3"],
+  "objective": "Your child finds the percent increase or decrease between two amounts by comparing the change with the original amount (from 40 to 50 is a 10 ÷ 40 = 25% increase). They find a new amount from a percent change, work backward to the original amount, and explain why going up 25% and coming back down is only a 20% decrease.",
+  "objectiveChild": "I can find a percent increase or decrease by comparing the change with the original amount.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "About 40 building bricks of one size, such as LEGO",
+    "Index cards and a marker",
+    "A deck of playing cards",
+    "Graph paper",
+    "A calculator for checking answers, if you have one",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "original amount", "meaning": "The amount before the change. Percent change is always compared with it."},
+    {"word": "percent increase", "meaning": "How much an amount went up, as a percent of the original. From 40 to 50 is a 25% increase, because 10 is 25% of 40."},
+    {"word": "percent decrease", "meaning": "How much an amount went down, as a percent of the original. From 50 to 40 is a 20% decrease, because 10 is 20% of 50."},
+    {"word": "percent change", "meaning": "The change divided by the original amount, written as a percent."}
+  ],
+  "prerequisites": ["g7-m02-l03"],
+  "checks": [
+    {
+      "id": "g7-m02-l04-c1",
+      "prompt": "Say: 'A puppy weighed 16 pounds and now weighs 28 pounds. What is the percent increase?'",
+      "lookFor": "75%. The change is 28 − 16 = 12 pounds, and 12 ÷ 16 = 0.75. Or 28 ÷ 16 = 1.75, which is 175% of the original, so a 75% increase.",
+      "ifNotYet": "Ask 'How much did the puppy gain? What was the weight before?' Write change over original as a fraction and simplify it. Do one percent increase a day for a week, then ask again.",
+      "standards": ["7.RP.A.3"],
+      "milestone": "All checks right on one day, with the change compared with the original amount."
+    },
+    {
+      "id": "g7-m02-l04-c2",
+      "prompt": "Say: 'A phone's price dropped from $450 to $360. What is the percent decrease?'",
+      "lookFor": "20%. The change is $90, and 90 ÷ 450 = 0.2. Check: 20% off $450 is $360.",
+      "ifNotYet": "Ask 'Which price came first? Is that the one to divide by?' Circle the original amount before dividing. Do one percent decrease a day for a week, then ask again.",
+      "standards": ["7.RP.A.3", "MP3"],
+      "milestone": "All checks right on one day, with the change compared with the original amount."
+    },
+    {
+      "id": "g7-m02-l04-c3",
+      "prompt": "Say: 'Someone says: from 40 to 50 is a 25% increase, so from 50 to 40 must be a 25% decrease. What would you say to them?'",
+      "lookFor": "The change is 10 both times, but the original amount is different. Going up, 10 is compared with 40, which is 25%. Going down, 10 is compared with 50, which is only 20%. So it is a 20% decrease.",
+      "ifNotYet": "Ask 'What is the original amount when the number goes from 50 to 40?' Draw two bars, one for 40 and one for 50, and mark the 10 on each. Ask again on a new day.",
+      "standards": ["7.RP.A.3", "MP3"],
+      "milestone": "All checks right on one day, with the change compared with the original amount."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Percent increase and decrease",
+        "instructions_parent": "Your child writes the change and the original amount in the work space before dividing. Percents are rounded to the nearest tenth of a percent when needed.",
+        "items": [
+          {"type": "problem", "text": "From 20 to 25. What is the percent increase?", "answer": "box", "work": 0.6, "box_width": 1.6},
+          {"type": "problem", "text": "From 80 to 60. What is the percent decrease?", "answer": "box", "work": 0.6, "box_width": 1.6},
+          {"type": "problem", "text": "From 50 to 40. What is the percent decrease?", "answer": "box", "work": 0.6, "box_width": 1.6},
+          {"type": "problem", "text": "From 120 to 150. What is the percent increase?", "answer": "box", "work": 0.6, "box_width": 1.6},
+          {"type": "problem", "text": "A town of 2,400 people grows by 15%. What is the new population?", "answer": "box", "work": 0.6, "box_width": 1.6},
+          {"type": "problem", "text": "Hana's bean plant grew from 12 centimeters to 21 centimeters. What is the percent increase?", "answer": "box", "work": 0.6, "box_width": 1.6},
+          {"type": "problem", "text": "The price of the bike helmet Olu wants fell from $65 to $52. What is the percent decrease?", "answer": "box", "work": 0.6, "box_width": 1.6},
+          {"type": "problem", "text": "After a 30% increase, Siosaia's chess club has 52 members. How many members did it have before?", "answer": "box", "work": 0.6, "box_width": 1.6},
+          {"type": "problem", "text": "From 40 to 100. What is the percent increase?", "answer": "box", "work": 0.6, "box_width": 1.6},
+          {"type": "problem", "text": "A town's population fell from 5,000 to 4,600, then rose back to 5,000. What was the percent decrease? What was the percent increase back? Why are they different?", "answer": "lines", "lines": 2, "work": 0.9}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 10,
+    "screens": [
+      {"type": "show", "say": "Percent change compares the change with the original amount. From 40 to 50, the change is 10, and 10 out of 40 is 25%. So it is a 25% increase.", "show": [{"text": "percent change = change ÷ original"}, {"text": "40 to 50: 10 ÷ 40 = 25% increase"}]},
+      {
+        "type": "equation",
+        "say": "A price went from $40 to $50. How many dollars did it change by?",
+        "a": 50,
+        "b": 40,
+        "op": "-",
+        "options": [10, 90, 25],
+        "answer": 10,
+        "hints": [
+          "The change is the difference between the new price and the old price.",
+          "Subtract the smaller price from the bigger one."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A price went from $40 to $50. What is the percent increase?",
+        "options": [{"text": "25%"}, {"text": "20%"}, {"text": "10%"}],
+        "answer": 0,
+        "hints": [
+          "The change is $10. Which price is the original amount?",
+          "Compare the change with the original: 10 out of 40. What percent is that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A price went from $50 down to $40. What is the percent decrease?",
+        "options": [{"text": "25%"}, {"text": "20%"}, {"text": "10%"}],
+        "answer": 1,
+        "hints": [
+          "The change is $10 again. But which price is the original this time?",
+          "Compare the change with the original: 10 out of 50. What percent is that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A town of 2,400 people grows by 15%. How many people live there now?",
+        "options": [{"text": "360"}, {"text": "2,415"}, {"text": "2,760"}],
+        "answer": 2,
+        "hints": [
+          "First find 15% of 2,400. Is that the new population or just the growth?",
+          "The growth is 360 people. Add it to the original, or multiply 2,400 by 1.15."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "After a 30% increase, a school has 520 students. How many students did it have before?",
+        "options": [{"text": "364"}, {"text": "490"}, {"text": "400"}],
+        "answer": 2,
+        "hints": [
+          "The new number is 130% of the original. Write 520 = 1.3 × n.",
+          "Divide 520 by 1.3. Check by finding 30% of your answer and adding it."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is each change an increase or a decrease?",
+        "bins": [{"text": "Increase"}, {"text": "Decrease"}],
+        "items": [
+          {"text": "From 12 to 15", "bin": 0},
+          {"text": "From 15 to 12", "bin": 1},
+          {"text": "Multiply by 1.08", "bin": 0},
+          {"text": "Multiply by 0.92", "bin": 1},
+          {"text": "Now 80% of the original", "bin": 1},
+          {"text": "Now 120% of the original", "bin": 0}
+        ],
+        "hints": [
+          "Does the amount end up bigger or smaller than it started?",
+          "Multiplying by more than 1, or ending at more than 100%, makes it bigger. Less than 1, or less than 100%, makes it smaller."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these changes in order from the smallest percent increase to the largest.",
+        "items": [
+          {"text": "From 10 to 12"},
+          {"text": "From 20 to 25"},
+          {"text": "From 50 to 65"},
+          {"text": "From 8 to 12"}
+        ],
+        "hints": [
+          "For each one, find the change and divide it by the starting number.",
+          "10 to 12 is 2 out of 10, which is 20%. 50 to 65 is 15 out of 50, which is 30%. Work out the other two."
+        ]
+      },
+      {"type": "done", "say": "You found percent increases and decreases by comparing the change with the original amount, and worked back to an original.", "offscreen": "Measure something that changes over a week, such as the height of a plant or the number of steps you walk, and find the percent change from the first day to the last."}
+    ]
+  }
+}

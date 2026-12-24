@@ -1,0 +1,163 @@
+{
+  "id": "g5-m10-l02",
+  "order": 2,
+  "title": "Points on the axes and the missing corner",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.G.A.1", "MP7"],
+  "objective": "Your child looks for structure in coordinates. They see that a point with an x-coordinate of 0 sits on the y-axis and a point with a y-coordinate of 0 sits on the x-axis, that points sharing a y-coordinate line up across and points sharing an x-coordinate line up and down, and that the distance between two such points is the difference of the coordinates that change. They use this to find the missing vertex of a rectangle.",
+  "objectiveChild": "I can find points on the axes, tell how far apart two points in a line are, and find the missing corner of a rectangle.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Sticky notes",
+    "Graph paper",
+    "A ruler",
+    "Colored pencils",
+    "An index card with square corners",
+    "A coin",
+    "A pencil",
+    "16 index cards or paper slips"
+  ],
+  "vocabulary": [
+    {"word": "horizontal", "meaning": "Going straight across, like the x-axis or the horizon."},
+    {"word": "vertical", "meaning": "Going straight up and down, like the y-axis or a flagpole."},
+    {
+      "word": "vertex",
+      "meaning": "A corner of a shape, where two sides meet. More than one vertex are called vertices."
+    },
+    {
+      "word": "unit",
+      "meaning": "The length of one jump between numbers on an axis. Distances on the plane are counted in units."
+    }
+  ],
+  "prerequisites": ["g5-m10-l01"],
+  "checks": [
+    {
+      "id": "g5-m10-l02-c1",
+      "prompt": "Say: 'Plot (0, 4) and (4, 0). Which axis is each point on? How do you know from the numbers alone?'",
+      "lookFor": "(0, 4) is on the y-axis and (4, 0) is on the x-axis. A 0 means you don't travel that way, so a 0 first keeps the point on the y-axis.",
+      "ifNotYet": "Walk each point from the origin with a finger and say 'a 0 means stay put'. Plot three points with a 0 a day for a week, then ask again.",
+      "standards": ["5.G.A.1"],
+      "milestone": "All checks right on one day, using the coordinates rather than counting squares."
+    },
+    {
+      "id": "g5-m10-l02-c2",
+      "prompt": "Say: 'Plot (2, 6) and (9, 6). How far apart are they? How can you tell without counting?'",
+      "lookFor": "7 units. They share the y-coordinate 6, so they are on the same horizontal line, and 9 - 2 = 7.",
+      "ifNotYet": "Count the units between the points once, then circle the matching coordinates and subtract the others. Do one horizontal pair and one vertical pair a day for a week, then ask again.",
+      "standards": ["5.G.A.1"],
+      "milestone": "All checks right on one day, using the coordinates rather than counting squares."
+    },
+    {
+      "id": "g5-m10-l02-c3",
+      "prompt": "Say: 'A rectangle has vertices at (1, 1), (7, 1) and (7, 4). Where is the fourth vertex? How do you know?'",
+      "lookFor": "(1, 4). It is straight above (1, 1), so it shares that x-coordinate, and level with (7, 4), so it shares that y-coordinate.",
+      "ifNotYet": "Plot the three vertices, lay a ruler along the side that's there and slide it to where the missing side must go. Find one missing corner a day for a week, then ask again.",
+      "standards": ["5.G.A.1"],
+      "milestone": "All checks right on one day, using the coordinates rather than counting squares."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m10-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Points on the axes and the missing corner",
+        "instructions_parent": "Your child plots the points for problems 1 and 2 on the first plane and answers on the lines. Problem 7 has its own plane with the three corners already marked. For problem 9 they can sketch the square on the first plane.",
+        "items": [
+          {"type": "info", "title": "Coordinate plane for problems 1 to 6", "visual": {"kind": "coordinate", "size": 10, "points": []}},
+          {"type": "problem", "text": "Plot (0, 8). Which axis is it on?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Plot (3, 0). Which axis is it on?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write two more points that are on the x-axis.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "On a checkerboard drawing, Amara's piece is at (2, 4) and Tomás's piece is at (7, 4). How many units apart are they?", "answer": "box"},
+          {"type": "problem", "text": "A spider climbs a wall chart straight up from (5, 1) to (5, 10). How many units did it climb?", "answer": "box"},
+          {"type": "problem", "text": "Name a point that is on the same horizontal line as (3, 6) and 4 units to its right.", "answer": "box"},
+          {"type": "problem", "text": "Hana draws a rectangular garden bed on graph paper with corners at (2, 1), (9, 1) and (9, 6). Where is the fourth corner?", "answer": "box", "visual": {"kind": "coordinate", "size": 10, "points": [{"x": 2, "y": 1}, {"x": 9, "y": 1}, {"x": 9, "y": 6}]}},
+          {"type": "problem", "text": "Find the length of each side of the rectangle in problem 7.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A square has vertices at (1, 3), (5, 3) and (5, 7). Where is the fourth vertex? How long is each side?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Dmitri says (6, 2) and (2, 6) are on the same horizontal line, because they both have a 2 and a 6. Is Dmitri right?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "A 0 means don't move that way, so a point with an x-coordinate of 0 sits on the y-axis. Points that share a y-coordinate line up in a horizontal row.",
+        "show": [{"text": "(0, 5)"}, {"text": "(3, 5)"}, {"text": "(8, 5)"}]
+      },
+      {
+        "type": "choose",
+        "say": "Which point is on the x-axis?",
+        "options": [{"text": "(0, 7)"}, {"text": "(7, 0)"}, {"text": "(7, 7)"}],
+        "answer": 1,
+        "hints": [
+          "A point on the x-axis hasn't moved up at all. What is its y-coordinate?",
+          "The y-coordinate is the second number. Which pair has a 0 in second place?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which point is on the y-axis?",
+        "options": [{"text": "(3, 3)"}, {"text": "(3, 0)"}, {"text": "(0, 3)"}],
+        "answer": 2,
+        "hints": [
+          "A point on the y-axis hasn't moved along the x-axis at all. What is its x-coordinate?",
+          "The x-coordinate is the first number. Which pair has a 0 in first place?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The points (2, 6) and (9, 6) are on the same horizontal line. How many units apart are they?",
+        "options": [{"text": "7 units"}, {"text": "4 units"}, {"text": "11 units"}],
+        "answer": 0,
+        "hints": [
+          "Which coordinate is the same for both points, and which one changes?",
+          "How far is it along the x-axis from 2 to 9?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The points (4, 1) and (4, 8) are on the same vertical line. How far apart are they?",
+        "options": [{"text": "4 units"}, {"text": "9 units"}, {"text": "7 units"}],
+        "answer": 2,
+        "hints": [
+          "Which coordinate stays the same, and which one changes?",
+          "Count up the y-axis from 1 to 8. How many units is that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A rectangle has vertices at (1, 2), (6, 2) and (6, 5). Which point is the fourth vertex?",
+        "options": [{"text": "(1, 5)"}, {"text": "(5, 1)"}, {"text": "(6, 6)"}],
+        "answer": 0,
+        "hints": [
+          "The missing vertex is straight above (1, 2). Which coordinate will it share with (1, 2)?",
+          "It is also level with (6, 5). Which coordinate will it share with (6, 5)?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the points: on the x-axis or on the y-axis.",
+        "bins": [{"text": "On the x-axis"}, {"text": "On the y-axis"}],
+        "items": [
+          {"text": "(5, 0)", "bin": 0},
+          {"text": "(0, 2)", "bin": 1},
+          {"text": "(9, 0)", "bin": 0},
+          {"text": "(0, 6)", "bin": 1}
+        ],
+        "hints": [
+          "Look for the 0 in each pair. Is it the first number or the second?",
+          "A 0 in first place means no travel along the x-axis, so the point stays on the y-axis."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found points on the axes, distances in a line and a missing corner.",
+        "offscreen": "Plot (2, 2), (8, 2) and (8, 5) on graph paper. Find the fourth corner of the rectangle, then find how long each side is."
+      }
+    ]
+  }
+}

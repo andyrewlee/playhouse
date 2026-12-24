@@ -1,0 +1,267 @@
+{
+  "id": "k3-m07-l04",
+  "order": 4,
+  "title": "Writing subtraction equations",
+  "strand": "math",
+  "domain": "Math",
+  "week": 23,
+  "standards": ["K.OA.A.1", "K.OA.A.2", "PK.CS"],
+  "objective": "Your child matches a take-from story, a set of objects or a draw-and-cross-out picture to a subtraction equation within 10, builds it with number and symbol cards, and writes it (for example 7 - 3 = 4). They read the minus sign as 'minus' or 'take away' and tell what each number means in the story. They also accept the equation written as 4 = 7 - 3.",
+  "objectiveChild": "I can write a subtraction equation to match a take-away story.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "7 crackers",
+    "A napkin",
+    "Two plates",
+    "Sticky notes and a pencil",
+    "Equation symbol and number cards (-, +, = and 0 to 10)",
+    "Two-color counters",
+    "Paper",
+    "Paper squares to keep score",
+    "A shoebox or cereal box"
+  ],
+  "manipulatives": ["k3-pr-equation-cards", "k3-pr-counters", "k3-pr-ten-frame"],
+  "vocabulary": [
+    {"word": "minus (-)", "meaning": "The sign that means take away."},
+    {"word": "subtract", "meaning": "Take some away to find how many are left."},
+    {"word": "equation", "meaning": "A math sentence with an equals sign."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m07-l04-c1",
+      "prompt": "'5 kites were flying. 2 came down. Write the equation.'",
+      "lookFor": "5 - 2 = 3",
+      "ifNotYet": "Spend one more day building equations with cards next to counters, using the labeled frame 'start - went away = left'.",
+      "standards": ["K.OA.A.1", "K.OA.A.2"],
+      "milestone": "Correct equation in the right order with each number explained, and accepts 3 = 5 - 2."
+    },
+    {
+      "id": "k3-m07-l04-c2",
+      "prompt": "Point to 9 - 6 = 3. 'What could the 6 mean in a story?'",
+      "lookFor": "Any story where 6 went away from 9",
+      "ifNotYet": "Spend one more day building equations with cards next to counters, using the labeled frame 'start - went away = left'.",
+      "standards": ["K.OA.A.1", "K.OA.A.2"],
+      "milestone": "Correct equation in the right order with each number explained, and accepts 3 = 5 - 2."
+    },
+    {
+      "id": "k3-m07-l04-c3",
+      "prompt": "Show 2 = 4 - 2. 'Is this true?'",
+      "lookFor": "Yes, 4 take away 2 is the same amount as 2",
+      "ifNotYet": "Spend one more day building equations with cards next to counters, using the labeled frame 'start - went away = left'.",
+      "standards": ["K.OA.A.1", "K.OA.A.2"],
+      "milestone": "Correct equation in the right order with each number explained, and accepts 3 = 5 - 2."
+    },
+    {
+      "id": "k3-m07-l04-c4",
+      "prompt": "Write 8 - 3 = 4 and say: 'The robot wrote this for 8 crayons with 3 broken. Is it right?'",
+      "lookFor": "No. Your child shows 8 and takes away 3 and fixes it to 8 - 3 = 5.",
+      "ifNotYet": "Spend one more day building equations with cards next to counters, using the labeled frame 'start - went away = left'.",
+      "standards": ["PK.CS", "K.OA.A.1", "K.OA.A.2"],
+      "milestone": "Correct equation in the right order with each number explained, and accepts 3 = 5 - 2."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m07-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Write the Subtraction Equation",
+        "instructions_parent": "Read each line to your child. For the picture items, they count, cross out if asked, and fill the blanks. For the story, they write all three numbers. They can use counters to check.",
+        "items": [
+          {"type": "equation-blanks", "expression": "6 - 2 = __", "picture": "cookie"},
+          {"type": "equation-blanks", "expression": "9 - 4 = __", "picture": "star"},
+          {
+            "type": "free-text",
+            "text": "7 birds sat on a fence. 3 flew away. Write the equation: __ - __ = __"
+          },
+          {"type": "equation-blanks", "expression": "__ = 5 - 1", "picture": "duck"},
+          {
+            "type": "draw-box",
+            "prompt": "Draw and cross out to show 8 - 5 = 3. Tell a story about it.",
+            "lines": 0
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-equation-cards", "k3-pr-counters", "k3-pr-ten-frame"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "sort",
+        "say": "Match each story to its equation.",
+        "bins": [{"text": "7 - 3 = 4"}, {"text": "6 - 2 = 4"}, {"text": "5 - 1 = 4"}],
+        "items": [
+          {"text": "7 bees, 3 fly away", "bin": 0},
+          {"text": "6 cookies, eat 2", "bin": 1},
+          {"text": "5 ducks, 1 swims away", "bin": 2}
+        ],
+        "hints": [
+          "Find the start number in the story. Which equation starts with it?",
+          "How many went away? Does that number come after the minus sign?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Match each story to its equation.",
+        "bins": [{"text": "9 - 5 = 4"}, {"text": "8 - 3 = 5"}, {"text": "4 - 0 = 4"}],
+        "items": [
+          {"text": "9 kids, 5 get off the bus", "bin": 0},
+          {"text": "8 crayons, 3 break", "bin": 1},
+          {"text": "4 fish, none swim away", "bin": 2}
+        ],
+        "hints": [
+          "Find the start number in the story. Which equation starts with it?",
+          "How many went away? Does that number come after the minus sign?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Match each story to its equation.",
+        "bins": [{"text": "10 - 4 = 6"}, {"text": "6 - 1 = 5"}, {"text": "7 - 7 = 0"}],
+        "items": [
+          {"text": "10 balloons, 4 pop", "bin": 0},
+          {"text": "6 frogs, 1 hops away", "bin": 1},
+          {"text": "7 apples, 7 fall", "bin": 2}
+        ],
+        "hints": [
+          "Find the start number in the story. Which equation starts with it?",
+          "How many went away? Does that number come after the minus sign?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Listen to the story. Which number completes the equation? 8 crayons were in a box. 3 broke. How many crayons are not broken?",
+        "a": 8,
+        "b": 3,
+        "op": "-",
+        "options": [4, 5, 6],
+        "answer": 5,
+        "picture": "crayon",
+        "hints": [
+          "Count the pictures. How many were there at the start? Hold up 8 fingers.",
+          "Now fold down 3 fingers. How many are still up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "10 balloons were at the party. 4 popped. How many balloons are left?",
+        "a": 10,
+        "b": 4,
+        "op": "-",
+        "options": [5, 6, 7],
+        "answer": 6,
+        "picture": "balloon",
+        "hints": [
+          "Count the pictures. How many were there at the start? Hold up 10 fingers.",
+          "Now fold down 4 fingers. How many are still up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "6 frogs sat on a log. 1 hopped away. How many frogs are left?",
+        "a": 6,
+        "b": 1,
+        "op": "-",
+        "options": [4, 5, 6],
+        "answer": 5,
+        "picture": "frog",
+        "hints": [
+          "Take away one means the number just before. Count up to the start number. What did you say just before it?",
+          "Hold up 6 fingers and fold down 1. How many are still up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "5 cars were in the lot. 5 drove away. How many cars are left?",
+        "a": 5,
+        "b": 5,
+        "op": "-",
+        "options": [0, 1, 2],
+        "answer": 0,
+        "picture": "car",
+        "hints": [
+          "Start with 5. If all 5 go away, are any left?",
+          "Hold up fingers for the start, then fold them all down. How many are still up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Take away. What number makes it true?",
+        "a": 7,
+        "b": 2,
+        "op": "-",
+        "options": [4, 5, 6],
+        "answer": 5,
+        "picture": "apple",
+        "hints": [
+          "Count the pictures. How many were there at the start? Hold up 7 fingers.",
+          "Now fold down 2 fingers. How many are still up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Take away. What number makes it true?",
+        "a": 9,
+        "b": 3,
+        "op": "-",
+        "options": [5, 6, 7],
+        "answer": 6,
+        "picture": "apple",
+        "hints": [
+          "Count the pictures. How many were there at the start? Hold up 9 fingers.",
+          "Now fold down 3 fingers. How many are still up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Take away. What number makes it true?",
+        "a": 6,
+        "b": 4,
+        "op": "-",
+        "options": [1, 2, 3],
+        "answer": 2,
+        "resultFirst": true,
+        "picture": "apple",
+        "hints": [
+          "Count the pictures. How many were there at the start? Hold up 6 fingers.",
+          "Now fold down 4 fingers. How many are still up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Take away. What number makes it true?",
+        "a": 8,
+        "b": 0,
+        "op": "-",
+        "options": [7, 8, 9],
+        "answer": 8,
+        "picture": "apple",
+        "hints": [
+          "Take away zero means nothing went away. How many were there at the start?",
+          "If none go away, does the number change?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "The robot did a take-away, but one step is wrong. Tap it. 7 bees. 3 fly away. The robot says 5 are left. Which step is wrong?",
+        "steps": [
+          {"dots": 7, "name": "Start with 7"},
+          {"text": "take away 3", "name": "Take away 3"},
+          {"dots": 5, "name": "5 are left"}
+        ],
+        "wrong": 2,
+        "fix": {"dots": 4, "name": "4 are left"},
+        "hints": [
+          "Hold up 7 fingers. Fold down 3. How many are still up?",
+          "Is that the same as the robot's last step?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Equation Match: You set out some toys and take some away while your child watches. They build the subtraction equation with cards. Then swap: you build an equation and they act it out with toys. Mix in one adding story so they have to pick + or -."
+      }
+    ]
+  }
+}

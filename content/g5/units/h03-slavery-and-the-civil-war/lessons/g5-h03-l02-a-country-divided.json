@@ -1,0 +1,300 @@
+{
+  "id": "g5-h03-l02",
+  "order": 2,
+  "title": "A country divided",
+  "strand": "history",
+  "domain": "History",
+  "standards": [
+    "D2.His.14.3-5",
+    "D2.His.17.3-5"
+  ],
+  "objective": "Your child balances free and slave states in the Senate, builds a chain of causes and effects around the Civil War, and reads what the seceding states said about their own reasons. They sum up a writer's central claim and the evidence for it.",
+  "objectiveChild": "I can explain what caused the Civil War and what came of it, and sum up a writer's main claim.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "31 coins or counters",
+    "A ruler and a pencil",
+    "10 slips of paper",
+    "150 centimeters of string or taped paper, with clothespins or tape",
+    "A map of the United States and an outline map",
+    "A sheet with the two quotations",
+    "Paper, a pencil and two colors"
+  ],
+  "vocabulary": [
+    {
+      "word": "secession",
+      "meaning": "When a state leaves the country."
+    },
+    {
+      "word": "territory",
+      "meaning": "Land that belongs to a country but isn't a state yet."
+    },
+    {
+      "word": "cause",
+      "meaning": "What makes something happen."
+    },
+    {
+      "word": "effect",
+      "meaning": "What happens because of something."
+    },
+    {
+      "word": "declaration",
+      "meaning": "A public statement."
+    },
+    {
+      "word": "Confederacy",
+      "meaning": "The 11 states that left the United States in 1860 and 1861."
+    }
+  ],
+  "prerequisites": [
+    "g5-h03-l01"
+  ],
+  "checks": [
+    {
+      "id": "g5-h03-l02-c1",
+      "prompt": "Say: 'Finish this in two different ways: The Civil War happened because... Then tell me one thing that changed because of the war.'",
+      "lookFor": "Gives two causes that connect to slavery, such as the fight over new land and the election of 1860, and a true effect such as the end of slavery.",
+      "ifNotYet": "Use five cards. Take turns joining two of them with 'because' each day.",
+      "standards": [
+        "D2.His.14.3-5"
+      ],
+      "milestone": "Explains causes and effects of a big event in history."
+    },
+    {
+      "id": "g5-h03-l02-c2",
+      "prompt": "Read any short history paragraph with a clear point. Say: 'Tell me the writer's central claim in one sentence. Now tell me the strongest evidence.'",
+      "lookFor": "States the point and not just the topic, and gives a fact from the text that supports it.",
+      "ifNotYet": "Ask first, 'What is it about?' and then, 'What does the writer say about that?' The second answer is the claim.",
+      "standards": [
+        "D2.His.17.3-5"
+      ],
+      "milestone": "Sums up the central claim of a history text."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g5-h03-l02.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "A country divided",
+        "instructions_parent": "Put away the string and the passage. In 6 and 7, look for your child's own words. In 8, any true effect with a reason is right.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "In 1820 Congress agreed to add Maine and Missouri as a pair. Why as a pair?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Why did new land in the West make the argument over slavery worse?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Dred and Harriet Scott went to court. What did they ask for, and what did the Supreme Court say?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "What had Lincoln promised to do about slavery when he was elected, and what had he not promised?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Put these in order: war begins; Lincoln is elected; California becomes a free state; South Carolina leaves the Union.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "A friend says, \"The war was about states' rights, not slavery.\" What evidence would you give your friend?",
+            "answer": "lines",
+            "lines": 4
+          },
+          {
+            "type": "problem",
+            "text": "What was the central claim of *The Reason They Gave*? Say it in one sentence, in your own words.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Name two effects of the Civil War. Say which one you think mattered most, and why.",
+            "answer": "lines",
+            "lines": 3
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "The country split over slavery. Let's put the story back together.",
+        "show": [
+          {
+            "text": "1820"
+          },
+          {
+            "text": "1850"
+          },
+          {
+            "text": "1861"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why did Congress like to add a free state and a slave state together?",
+        "options": [
+          {
+            "text": "To keep votes in the Senate even"
+          },
+          {
+            "text": "So nobody would be lonely"
+          },
+          {
+            "text": "Because maps are drawn in pairs"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "How many senators does each state get?",
+          "Think of the coins on the ruler."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these in order, from first to last.",
+        "items": [
+          {
+            "text": "Congress pairs Missouri with Maine"
+          },
+          {
+            "text": "The Scotts lose in the Supreme Court"
+          },
+          {
+            "text": "Lincoln is elected president"
+          },
+          {
+            "text": "South Carolina leaves the Union"
+          },
+          {
+            "text": "War begins"
+          }
+        ],
+        "hints": [
+          "Which one was in 1820?",
+          "The state left after the election, and before the war."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is it a cause of the war, or an effect?",
+        "bins": [
+          {
+            "text": "Cause"
+          },
+          {
+            "text": "Effect"
+          }
+        ],
+        "items": [
+          {
+            "text": "a fight over slavery in Kansas",
+            "bin": 0
+          },
+          {
+            "text": "the 13th Amendment",
+            "bin": 1
+          },
+          {
+            "text": "Southern states leave the Union",
+            "bin": 0
+          },
+          {
+            "text": "over 600,000 soldiers dead",
+            "bin": 1
+          }
+        ],
+        "hints": [
+          "Did it happen before 1861, or because of the war?",
+          "The amendment came in 1865."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What did Lincoln promise about slavery when he was elected in 1860?",
+        "options": [
+          {
+            "text": "To end it everywhere at once"
+          },
+          {
+            "text": "To stop it from spreading west"
+          },
+          {
+            "text": "To say nothing about it"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "What was the argument about new land?",
+          "He hadn't promised to end it where it was."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the best evidence of why Mississippi's leaders left the Union?",
+        "options": [
+          {
+            "text": "A movie made in 1939"
+          },
+          {
+            "text": "A map of rivers"
+          },
+          {
+            "text": "Their own declaration of reasons from 1861"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Who would know their reasons best?",
+          "What did they publish at the time?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Read this: 'Cotton tied North and South together. Southern fields grew it. Northern mills spun it. Northern banks lent the money.' What is the claim?",
+        "options": [
+          {
+            "text": "Cotton tied North and South together"
+          },
+          {
+            "text": "Mills spin cotton"
+          },
+          {
+            "text": "Banks lend money"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Which sentence do the others support?",
+          "Two of these are the evidence."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You can follow a chain of causes and find a claim.",
+        "offscreen": "Tell the chain to someone at home, with the word 'so' between each event."
+      }
+    ]
+  }
+}

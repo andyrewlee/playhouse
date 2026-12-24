@@ -1,0 +1,126 @@
+{
+  "id": "g7-m03",
+  "number": 3,
+  "title": "Adding and subtracting rational numbers",
+  "theme": "Describe situations where opposite quantities combine to make 0, add rational numbers as moves on the number line, show that a number and its opposite add to 0, explain sums in real situations, subtract by adding the opposite, find the distance between two numbers as the absolute value of their difference, and use properties of operations to add and subtract strategically.",
+  "lessons": ["g7-m03-l01", "g7-m03-l02", "g7-m03-l03", "g7-m03-l04", "g7-m03-l05", "g7-m03-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g7-m03-check-01",
+      "prompt": "Say: 'A hydrogen atom has one proton and one electron. What is its total charge, and why? Then tell me another situation where two opposite amounts combine to make 0.'",
+      "lookFor": "0, because the proton's +1 and the electron's −1 cancel: 1 + (−1) = 0. Any story with two amounts the same size in opposite directions, such as earning 20 dollars and spending 20 dollars.",
+      "ifNotYet": "Revisit g7-m03-l01. Use one + tile and one − tile as the proton and electron and ask 'What are they worth together?' Tell one there-and-back story a day for a week, then ask again.",
+      "standards": ["7.NS.A.1.a", "MP2"],
+      "lessons": ["g7-m03-l01"]
+    },
+    {
+      "id": "g7-m03-check-02",
+      "prompt": "Write −7 + 12, −7 + (−12) and 7 + (−12). Say: 'Find each sum and show me the move on the number line.'",
+      "lookFor": "5, −19 and −5. Your child starts at the first number and moves 12 to the right for +12 or 12 to the left for −12.",
+      "ifNotYet": "Revisit g7-m03-l02. Put a coin on the first number and ask 'Which way does the second number tell you to face? How far?' Do three sums a day for a week.",
+      "standards": ["7.NS.A.1.b"],
+      "lessons": ["g7-m03-l02"]
+    },
+    {
+      "id": "g7-m03-check-03",
+      "prompt": "Write −5 − 8, 6 − (−9) and −3 − (−10). Say: 'Rewrite each one as adding the opposite, then find the answer.'",
+      "lookFor": "−5 + (−8) = −13, 6 + 9 = 15 and −3 + 10 = 7. Only the number being subtracted changes to its opposite.",
+      "ifNotYet": "Revisit g7-m03-l04. Have your child circle the number being subtracted and write its opposite above it before rewriting. Do three a day for a week, checking each with tiles.",
+      "standards": ["7.NS.A.1.c"],
+      "lessons": ["g7-m03-l04"]
+    },
+    {
+      "id": "g7-m03-check-04",
+      "prompt": "Write −23 + 58 + 23 − 8. Say: 'Find the value the easiest way you can, and tell me why each step is allowed.'",
+      "lookFor": "50. Your child rewrites − 8 as + (−8), moves 23 next to −23 (commutative property), makes 0 (additive inverse) and finds 58 + (−8) = 50.",
+      "ifNotYet": "Revisit g7-m03-l06. Circle each number with its sign and hunt for opposites before adding anything. Do one long sum a day for a week.",
+      "standards": ["7.NS.A.1.d", "MP7"],
+      "lessons": ["g7-m03-l06"]
+    },
+    {
+      "id": "g7-m03-check-05",
+      "prompt": "Write −3.6 + 5.2 and −5/6 + (−1/3). Say: 'Tell me the sign of each answer first, then find each sum.'",
+      "lookFor": "−3.6 + 5.2 = 1.6 (positive, 5.2 is farther from 0); −5/6 + (−2/6) = −7/6, or −1 1/6 (negative, both move left).",
+      "ifNotYet": "Revisit g7-m03-l03. Estimate with whole numbers first, and rewrite fractions with a common denominator before adding. Do two sums a day for a week.",
+      "standards": ["7.NS.A.1.b"],
+      "lessons": ["g7-m03-l03"]
+    },
+    {
+      "id": "g7-m03-check-06",
+      "prompt": "Say: 'Find the distance between −8 and 5, and between −4.5 and −1. Write each one as the absolute value of a difference.'",
+      "lookFor": "|−8 − 5| = |−13| = 13 and |−4.5 − (−1)| = |−3.5| = 3.5. Either order of subtraction is fine.",
+      "ifNotYet": "Revisit g7-m03-l05. Stretch string between two coins on the number line, count the steps, then write the subtraction next to the count. Do two pairs a day for a week.",
+      "standards": ["7.NS.A.1.c"],
+      "lessons": ["g7-m03-l05"]
+    },
+    {
+      "id": "g7-m03-check-07",
+      "prompt": "Say: 'A hiker goes down 250 feet from a ridge. What must happen for the hiker's total change to be 0? Write it as a sum. Then: a pile has 4 + tiles and 11 − tiles. What is it worth?'",
+      "lookFor": "The hiker climbs back up 250 feet: −250 + 250 = 0. The pile has 4 zero pairs and 7 − tiles left, so it is worth −7.",
+      "ifNotYet": "Revisit g7-m03-l01. Act out there-and-back stories with a coin on the number line, and push zero pairs off the table one at a time. Do one of each a day for a week.",
+      "standards": ["7.NS.A.1.a"],
+      "lessons": ["g7-m03-l01"]
+    },
+    {
+      "id": "g7-m03-check-08",
+      "prompt": "Say: 'What is 3.7 + (−3.7)? What number do you add to −2/5 to get 0? Why does a number plus its opposite always make 0?'",
+      "lookFor": "0 and 2/5. They are additive inverses: starting at a number and moving its own distance back toward 0 always lands on 0.",
+      "ifNotYet": "Revisit g7-m03-l02. Put a coin on a number, move it the same distance the other way, and ask 'Will that always land on 0? Why?' Try three numbers a day for a week.",
+      "standards": ["7.NS.A.1.b", "MP3"],
+      "lessons": ["g7-m03-l02"]
+    },
+    {
+      "id": "g7-m03-check-09",
+      "prompt": "Give your child the tiles. Say: 'Use tiles to show why 1 − (−4) is the same as 1 + 4. Then: your net worth is 40 dollars, counting a 15 dollar debt. The debt is forgiven. Write a subtraction for your new net worth.'",
+      "lookFor": "Start with 1 + tile, add 4 zero pairs, take away the 4 − tiles, and 5 + tiles are left. 40 − (−15) = 40 + 15 = 55 dollars.",
+      "ifNotYet": "Revisit g7-m03-l04. Do one tile subtraction a day with zero pairs added, and say 'taking away a negative leaves its positive partner'. Ask again after a week.",
+      "standards": ["7.NS.A.1.c", "MP2"],
+      "lessons": ["g7-m03-l04"]
+    },
+    {
+      "id": "g7-m03-check-10",
+      "prompt": "Say: 'Is 15 − 9 equal to 9 − 15? Then find 15 − 9 + 5 − 11 by rewriting it and grouping.'",
+      "lookFor": "No: 6 and −6, because subtraction is not commutative. 15 + (−9) + 5 + (−11) = (15 + 5) + (−9 + (−11)) = 20 + (−20) = 0.",
+      "ifNotYet": "Revisit g7-m03-l06. Work both subtractions on the number line, then make 'rewrite first' a rule before moving any number. Do one problem a day for a week.",
+      "standards": ["7.NS.A.1.d"],
+      "lessons": ["g7-m03-l06"]
+    },
+    {
+      "id": "g7-m03-check-11",
+      "prompt": "Say: 'A submarine is at −60.25 meters and rises 22.5 meters. Write an addition, find where it is, and tell me what the answer means.'",
+      "lookFor": "−60.25 + 22.5 = −37.75, so the submarine is still 37.75 meters below the surface.",
+      "ifNotYet": "Revisit g7-m03-l03. Draw a vertical line with the surface at 0 and ask 'Is the rise big enough to reach the surface?' before computing. Do one depth or money story a day for a week.",
+      "standards": ["7.NS.A.1.b", "MP2"],
+      "lessons": ["g7-m03-l03"]
+    },
+    {
+      "id": "g7-m03-check-12",
+      "prompt": "Say: 'One winter day the low was −17 °F and the high was 26 °F. How many degrees apart are they? Show it as the absolute value of a difference.'",
+      "lookFor": "|26 − (−17)| = 43 degrees. Your child may explain it as 17 degrees up to 0 and 26 more.",
+      "ifNotYet": "Revisit g7-m03-l05. Draw a thermometer and count to 0 first, then the rest, and write the subtraction beside it. Do one temperature pair a day for a week.",
+      "standards": ["7.NS.A.1.c"],
+      "lessons": ["g7-m03-l05"]
+    },
+    {
+      "id": "g7-m03-check-m1",
+      "prompt": "Say: 'Sam's account balance is −15 dollars. Sam deposits 40 dollars and then withdraws 32.50 dollars. Write one expression for the new balance, find it, and tell me what it means.'",
+      "lookFor": "−15 + 40 − 32.50 = 25 + (−32.50) = −7.50 dollars: Sam's account is overdrawn again and owes 7.50 dollars. Does your child treat the withdrawal as adding −32.50 and say what the sign means?",
+      "ifNotYet": "Revisit g7-m03-l03 and g7-m03-l04. For a week, tell one money story a day with a deposit and a withdrawal, and have your child write each step as adding a signed number. Then try the item again.",
+      "standards": ["7.NS.A.1.b", "7.NS.A.1.c", "MP2"],
+      "lessons": ["g7-m03-l03", "g7-m03-l04"]
+    },
+    {
+      "id": "g7-m03-check-m2",
+      "prompt": "Write −4.5 + 7 − (−4.5) − 7. Say: 'Find the value using the properties, then make up a real situation this could describe.'",
+      "lookFor": "−4.5 + 7 + 4.5 + (−7) = (−4.5 + 4.5) + (7 + (−7)) = 0 + 0 = 0. A story with two pairs of opposite amounts, such as a temperature that falls 4.5 degrees, rises 7, rises 4.5 and falls 7, ending where it started. Does your child rewrite the subtractions before regrouping?",
+      "ifNotYet": "Revisit g7-m03-l01, g7-m03-l04 and g7-m03-l06. For a week, give one four-number problem a day: rewrite every subtraction first, then hunt for opposites. Then try the item again.",
+      "standards": ["7.NS.A.1.a", "7.NS.A.1.c", "7.NS.A.1.d", "MP7"],
+      "lessons": ["g7-m03-l01", "g7-m03-l04", "g7-m03-l06"]
+    }
+  ]
+}

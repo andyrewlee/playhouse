@@ -1,0 +1,140 @@
+{
+  "id": "g2-f01-l06",
+  "order": 6,
+  "title": "Open syllables in two-syllable words",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.2.3.c", "RF.2.3.a"],
+  "objective": "Your child decodes two-syllable words with an open first syllable, where the syllable ends with its vowel and the vowel is long: ro | bot, ti | ger, pa | per, mu | sic. When one consonant sits between two vowels, your child tries splitting before it and reading the first vowel long; if that doesn't make a real word, your child splits after it and reads the vowel short (cam | el, rob | in). Your child then reads a short story full of these words.",
+  "objectiveChild": "I can read long words like robot and tiger, and check if the first vowel is long or short.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "Index cards or paper strips for word cards, about 20",
+    "A sticky note for each player to use as a door",
+    "A lemon, if you have one",
+    "The story The Paper Robot in large print",
+    "Child-safe scissors",
+    "A crayon",
+    "Crayons for the robot game",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "open syllable", "meaning": "A syllable that ends with its vowel, so the vowel says its name, like ro in robot."},
+    {"word": "closed syllable", "meaning": "A syllable where a consonant comes after the vowel and shuts it in, so the vowel is short, like cam in camel."},
+    {"word": "flex", "meaning": "To try a word one way, then the other way, until it makes a real word."}
+  ],
+  "prerequisites": ["g2-f01-l05", "g2-f01-l01"],
+  "checks": [
+    {
+      "id": "g2-f01-l06-c1",
+      "prompt": "Write in a column: robot, music, tiger, paper. 'Read these words to me.'",
+      "lookFor": "All four read with a long first vowel: ro-bot, mu-sic, ti-ger, pa-per.",
+      "ifNotYet": "Cut each word after the first vowel. Your child reads the open part, saying the vowel's name, then the closed part, then the whole word. Practice three words a day for about a week.",
+      "standards": ["RF.2.3.c"],
+      "milestone": "Secure: 4 of 4, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "g2-f01-l06-c2",
+      "prompt": "Write: lemon, pilot, seven, tulip. 'Read each word. Is the first vowel long or short? How do you know?'",
+      "lookFor": "Lemon and seven have a short first vowel (lem | on, sev | en); pilot and tulip have a long first vowel (pi | lot, tu | lip). Your child explains that the long way made a real word for pilot and tulip, and the short way for lemon and seven.",
+      "ifNotYet": "Practice flexing with the sticky note door: read the first vowel long with the door open, then move the door to close it in and read it short. Keep the way that makes a real word. Do three words a day.",
+      "standards": ["RF.2.3.a", "RF.2.3.c"],
+      "milestone": "Secure: all four read correctly with a reason, without a hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-f01-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Open syllables in two-syllable words",
+        "instructions_parent": "Your child draws a split line in each word, reads it aloud and writes L or S in the box for the first vowel. For 1, 3, 4 and 6, read the words around it; your child splits and reads the bold word. For 9 and 10, say the word and your child writes it: 9 is robot, 10 is paper. Afterward, reread The Paper Robot together.",
+        "items": [
+          {"type": "problem", "text": "Rosa's new **baby** brother", "big": true, "answer": "box", "box_width": 0.9},
+          {"type": "problem", "text": "zero", "big": true, "answer": "box", "box_width": 0.9},
+          {"type": "problem", "text": "Yusuf's family sleeps at a **hotel**.", "big": true, "answer": "box", "box_width": 0.9},
+          {"type": "problem", "text": "Rosa pulls the red **wagon**.", "big": true, "answer": "box", "box_width": 0.9},
+          {"type": "problem", "text": "begin", "big": true, "answer": "box", "box_width": 0.9},
+          {"type": "problem", "text": "Saturn is Yusuf's favorite **planet**.", "big": true, "answer": "box", "box_width": 0.9},
+          {"type": "problem", "text": "silent", "big": true, "answer": "box", "box_width": 0.9},
+          {"type": "problem", "text": "visit", "big": true, "answer": "box", "box_width": 0.9},
+          {"type": "problem", "text": "What Yusuf built out of a box. Listen to the word. Write it.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What Rosa folds into a plane. Listen to the word. Write it.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "When a syllable ends with its vowel, the door is open and the vowel says its name. Ro, bot. Robot.", "show": [{"text": "ro"}, {"text": "bot"}]},
+      {
+        "type": "read-word",
+        "say": "Read the word one part at a time. Then find its picture.",
+        "word": "tiger",
+        "options": [{"picture": "lion"}, {"picture": "tiger"}],
+        "answer": 1,
+        "hints": ["Split after the i. Read the first part with the name of i.", "The parts are ti and ger. Put them together."]
+      },
+      {
+        "type": "choose",
+        "say": "Where does paper split into syllables?",
+        "options": [{"text": "pap | er"}, {"text": "p | aper"}, {"text": "pa | per"}],
+        "answer": 2,
+        "hints": ["Try the first vowel long. Where must the split go so the a is at the end of a part?", "Split right after the a, before the p. Read pa with the name of a."]
+      },
+      {
+        "type": "choose",
+        "say": "Which word has an open first syllable with a long vowel?",
+        "options": [{"text": "muffin"}, {"text": "music"}, {"text": "mitten"}],
+        "answer": 1,
+        "hints": ["Look between the first two vowels. Is there one consonant or two?", "Two of these words have double letters that close the first vowel in. Which word has only one consonant after its first vowel?"]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word one part at a time. Then find its picture.",
+        "word": "spider",
+        "options": [{"picture": "spider"}, {"picture": "snail"}],
+        "answer": 0,
+        "hints": ["Split after the i. Read the first part, spi, with the name of i.", "The parts are spi and der. Put them together."]
+      },
+      {
+        "type": "sort",
+        "say": "Read each word. Is the first vowel long or short?",
+        "bins": [{"text": "Long first vowel"}, {"text": "Short first vowel"}],
+        "items": [
+          {"text": "pilot", "bin": 0},
+          {"text": "tulip", "bin": 0},
+          {"text": "hotel", "bin": 0},
+          {"text": "cabin", "bin": 1},
+          {"text": "lemon", "bin": 1},
+          {"text": "seven", "bin": 1}
+        ],
+        "hints": ["Try the first vowel long. Is it a real word? If not, try it short.", "Cover everything after the first vowel and say its name. Then read the whole word. Is it a word you know, or does it need a short vowel?"]
+      },
+      {
+        "type": "choose",
+        "say": "Look at robin. Try ro, bin, with a long o. Then try rob, in, with a short o. Which way makes the bird's name?",
+        "options": [{"text": "rob | in, with a short o"}, {"text": "ro | bin, with a long o"}],
+        "answer": 0,
+        "hints": ["Say both ways out loud. Which one sounds like a bird you know?", "The long way sounds like a word you've never heard. Try the short way."]
+      },
+      {
+        "type": "build-word",
+        "say": "Spell music. Spell mu, then spell sic.",
+        "word": "music",
+        "letters": ["m", "u", "s", "i", "c", "k"],
+        "hints": ["The first part is open. Which letters spell mu?", "The second part is /s/ /i/ /k/. At the end of music, the /k/ is spelled with c."]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word one part at a time. Then find its picture.",
+        "word": "tulip",
+        "options": [{"picture": "rose"}, {"picture": "tulip"}],
+        "answer": 1,
+        "hints": ["Split after the u. Read the first part with the name of u.", "The parts are tu and lip. Put them together."]
+      },
+      {"type": "done", "say": "You can read open syllables and flex when you need to! Now let's play away from the screen.", "offscreen": "Flex it: write pilot, camel, zero and wagon on cards. Your child reads each first vowel long, then short if needed, and keeps the way that makes a real word."}
+    ]
+  }
+}

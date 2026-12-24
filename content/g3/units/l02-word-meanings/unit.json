@@ -1,0 +1,174 @@
+{
+  "id": "g3-l02",
+  "number": 51,
+  "title": "Word meanings",
+  "theme": "Clues in the sentence, prefixes and suffixes on known words, root words and word families, glossaries and dictionaries in print and on a screen, literal and nonliteral meanings, words in real life and for time and place, and shades of meaning for thinking and how sure.",
+  "lessons": ["g3-l02-l01", "g3-l02-l02", "g3-l02-l03", "g3-l02-l04", "g3-l02-l05", "g3-l02-l06", "g3-l02-l07"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g3-l02-check-01",
+      "prompt": "Say: 'The old barn was dilapidated: its roof sagged, and boards hung loose from the walls. What does dilapidated mean? Which words helped you?'",
+      "lookFor": "Falling apart or in bad shape, with a clue such as the roof sagged and boards hung loose.",
+      "ifNotYet": "Revisit g3-l02-l01. Play Made-up word riddles with two new sentences a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.3.4.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l02-l01"]
+    },
+    {
+      "id": "g3-l02-check-02",
+      "prompt": "Say: 'You know heal. Grandma eats lots of vegetables to stay healthy. What does healthy mean? Which root word helped you?'",
+      "lookFor": "Well, not sick, strong in your body, with the root heal (to get well) named.",
+      "ifNotYet": "Revisit g3-l02-l03. Play Word family folders for about a week, 5 minutes on most days, then redo this standard's items on a new day.",
+      "standards": ["L.3.4.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l02-l03"]
+    },
+    {
+      "id": "g3-l02-check-03",
+      "prompt": "Say: 'Tell me about a real person you know who is helpful, and what they did that shows it. Then tell me about someone who is patient.'",
+      "lookFor": "Two real people with fitting actions, such as My uncle is helpful because he fixed our fence, and My teacher is patient because she explains things again without getting upset.",
+      "ifNotYet": "Revisit g3-l02-l06. Play People word match for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.3.5.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l02-l06"]
+    },
+    {
+      "id": "g3-l02-check-04",
+      "prompt": "Say: 'You know heat. What does preheat mean? You know agreeable means pleasant and easy to get along with. What does disagreeable mean?'",
+      "lookFor": "Heat before; not pleasant or not easy to get along with. Your child names pre as before and dis as not.",
+      "ifNotYet": "Revisit g3-l02-l02. Play Prefix flip for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.3.4.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l02-l02"]
+    },
+    {
+      "id": "g3-l02-check-05",
+      "prompt": "Say: 'The baby took steps across the rug. Our town took steps to keep the river clean. Which one is literal? What does took steps mean in the other one?'",
+      "lookFor": "The baby sentence is literal. In the town sentence, took steps means did things to keep the river clean, such as picking up trash or making rules.",
+      "ifNotYet": "Revisit g3-l02-l05. Play Literal or not? Charades for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.3.5.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l02-l05"]
+    },
+    {
+      "id": "g3-l02-check-06",
+      "prompt": "Show the sample entry for coat from lesson g3-l02-l04. Say: 'Dad put a fresh coat of paint on the fence. Which meaning of coat fits? Why?'",
+      "lookFor": "Meaning 2, a thin layer that covers something, because the sentence is about paint on a fence, not clothing.",
+      "ifNotYet": "Revisit g3-l02-l04. Play Which meaning? with one word a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.3.4.d"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l02-l04"]
+    },
+    {
+      "id": "g3-l02-check-07",
+      "prompt": "Mix up word cards for knew, wondered and suspected. Say: 'Put these in order from least sure to most sure, and tell me what each one means.'",
+      "lookFor": "wondered, suspected, knew: no answer yet, a clue makes you think so, completely sure.",
+      "ifNotYet": "Revisit g3-l02-l07. Play Know, suspect, wonder on a short walk most days for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.3.5.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l02-l07"]
+    },
+    {
+      "id": "g3-l02-check-08",
+      "prompt": "Say: 'Tell me about last weekend in four sentences. Use at least two time words, such as the next morning or meanwhile, and one place word, such as beneath or in the distance.'",
+      "lookFor": "A clear recount with at least two time words or phrases and one place word or phrase used correctly.",
+      "ifNotYet": "Revisit g3-l02-l06. Play When and where storytelling for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.3.6"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l02-l06"]
+    },
+    {
+      "id": "g3-l02-check-09",
+      "prompt": "Say: 'We worked in the garden all morning. When it got too hot, we called it a day and went inside. What does called it a day mean? How do you know?'",
+      "lookFor": "Stopped working for the day, with a clue such as it got too hot and went inside.",
+      "ifNotYet": "Revisit g3-l02-l01. Say one phrase a day in a sentence with a strong clue (called it a day, in the nick of time, on a roll) for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.3.4.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l02-l01"]
+    },
+    {
+      "id": "g3-l02-check-10",
+      "prompt": "Say: 'We had company for dinner: our friends came over. On the long hike, the dog was my only companion. What does companion mean? What word helped you?'",
+      "lookFor": "Someone who is with you, who keeps you company, with company named as the root word clue.",
+      "ifNotYet": "Revisit g3-l02-l03. Make a word web for one root a day (act, cycle, create, sign) for about a week and use each family word in a sentence, then redo this standard's items on a new day.",
+      "standards": ["L.3.4.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l02-l03"]
+    },
+    {
+      "id": "g3-l02-check-11",
+      "prompt": "Say: 'Grandpa came down with a cold. Look up come in the dictionary, or on the sample page from lesson g3-l02-l04. What does came down with mean? Where did you find it?'",
+      "lookFor": "Started to have an illness; your child finds the phrase in dark print under the main word come.",
+      "ifNotYet": "Revisit g3-l02-l04. Look up one phrase a day together for about a week (come up with, give up, look after), then redo this standard's items on a new day.",
+      "standards": ["L.3.4.d"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l02-l04"]
+    },
+    {
+      "id": "g3-l02-check-12",
+      "prompt": "Say: 'Build a word that means read wrongly. Now build a word that means not able to be broken.'",
+      "lookFor": "misread; unbreakable. Your child says what mis, un and able each add.",
+      "ifNotYet": "Revisit g3-l02-l02. Play Word part riddles and build one word a day from a meaning you say for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.3.4.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l02-l02"]
+    },
+    {
+      "id": "g3-l02-check-13",
+      "prompt": "Say: 'The knife is sharp. Lena has a sharp mind. What does sharp mean in each sentence?'",
+      "lookFor": "Literal: the knife has a thin edge that can cut. Nonliteral: Lena is smart and quick to understand.",
+      "ifNotYet": "Revisit g3-l02-l05. Draw one word or phrase a day on folded paper, literal on one side and nonliteral on the other, for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.3.5.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l02-l05"]
+    },
+    {
+      "id": "g3-l02-check-14",
+      "prompt": "Say: 'Name a crowded place and a peaceful place you have been. What made each one feel that way?'",
+      "lookFor": "Fitting real places with reasons, such as a crowded train with people standing everywhere, and a peaceful lake where it was quiet.",
+      "ifNotYet": "Revisit g3-l02-l06. On outings for about a week, name one describing word that fits the place and say why, then redo this standard's items on a new day.",
+      "standards": ["L.3.5.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l02-l06"]
+    },
+    {
+      "id": "g3-l02-check-15",
+      "prompt": "Say: 'Leo heard that the pool is closed. Mia knew it was closed because she saw the sign on the gate. Who is more sure? Why?'",
+      "lookFor": "Mia, because she saw it herself; Leo only heard it from someone and should check.",
+      "ifNotYet": "Revisit g3-l02-l07. Use the sureness line with a new mystery each day for about a week, asking 'Did you see it, find a clue, or hear it?', then redo this standard's items on a new day.",
+      "standards": ["L.3.5.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l02-l07"]
+    },
+    {
+      "id": "g3-l02-check-16",
+      "prompt": "Read Where Does Rain Come From? from lesson g3-l02-l04 aloud again. Say: 'Explain how a cloud forms, using the words water vapor and condense.'",
+      "lookFor": "Water vapor rises and cools high in the sky, then condenses into tiny drops of water that crowd together to make a cloud.",
+      "ifNotYet": "Revisit g3-l02-l04. Each day for about a week, notice the water cycle at home (a drying towel, a foggy mirror, a cold glass) and explain it with one passage word, then redo this standard's items on a new day.",
+      "standards": ["L.3.6"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g3-l02-l04"]
+    },
+    {
+      "id": "g3-l02-check-m1",
+      "prompt": "Write unhealthy on paper. Say: 'What does unhealthy mean? Show me the prefix and the root word, and tell me how each one helped.'",
+      "lookFor": "Not healthy. Your child points to un (not) and the root heal or health, which is about being well.",
+      "ifNotYet": "Revisit g3-l02-l02 and g3-l02-l03. Each day for about a week, build one word with a prefix and a family word (unhealthy, reactive, recycle, unfriendly) and say what it means. Then try the mixed item again on a new day.",
+      "standards": ["L.3.4.b", "L.3.4.c"],
+      "lessons": ["g3-l02-l02", "g3-l02-l03"]
+    },
+    {
+      "id": "g3-l02-check-m2",
+      "prompt": "Say: 'I suspect Dad is under the weather. He has been yawning and sneezing all morning. What does under the weather mean? And how sure am I: do I know, or do I only think so?'",
+      "lookFor": "Under the weather means feeling a little sick, which is nonliteral. Suspect means I think so because of clues (yawning, sneezing), but I'm not certain.",
+      "ifNotYet": "Revisit g3-l02-l05 and g3-l02-l07. Each day for about a week, say one nonliteral phrase with a sureness word (I wonder if it will rain cats and dogs; I know you lent a hand today) and explain both. Then try the mixed item again on a new day.",
+      "standards": ["L.3.5.a", "L.3.5.c"],
+      "lessons": ["g3-l02-l05", "g3-l02-l07"]
+    }
+  ]
+}

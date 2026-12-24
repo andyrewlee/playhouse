@@ -1,0 +1,124 @@
+{
+  "id": "k3-s03-l02",
+  "order": 2,
+  "title": "What plants and animals need",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["K-LS1-1"],
+  "objective": "Your child compares what a child, a dog and a plant need to stay alive and finds the pattern: all need water and air, animals need to eat, and plants need light. They plant sprouted beans in the light and in the dark to see what light does.",
+  "objectiveChild": "I can tell what animals need and what plants need, and how they are different.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The bean and pebble bags from lesson 1",
+    "A potted plant",
+    "A toy dog",
+    "Two paper cups",
+    "Two saucers",
+    "Potting soil",
+    "A die",
+    "20 beans or buttons",
+    "Paper and crayons"
+  ],
+  "vocabulary": [
+    { "word": "need", "meaning": "Something a living thing must have to stay alive." },
+    { "word": "root", "meaning": "The part of a plant that drinks water, mostly under the ground." },
+    { "word": "leaf", "meaning": "The part of a plant that makes food, using light." },
+    { "word": "food", "meaning": "What living things use to grow and be strong." }
+  ],
+  "prerequisites": ["k3-s03-l01"],
+  "checks": [
+    {
+      "id": "k3-s03-l02-c1",
+      "prompt": "Say: 'Tell me what a cat needs to stay alive. Now tell me what a tomato plant needs. What's the same? What's different?'",
+      "lookFor": "Both need water (and air). The cat has to eat, and the plant needs light.",
+      "ifNotYet": "Make the chart again with one animal and one plant you can see from your window. Fill in one box a day, then ask again.",
+      "standards": ["K-LS1-1"],
+      "milestone": "Says what plants and animals need, and what is different."
+    },
+    {
+      "id": "k3-s03-l02-c2",
+      "prompt": "About a week after planting, set the two bean cups side by side. Say: 'They both had water. What is different? What did this one not get?'",
+      "lookFor": "One is green and sturdy; the other is pale, thin or floppy, because it had no light.",
+      "ifNotYet": "Move the pale plant into the light and look at it every day. Ask, 'What is changing? What is it getting now?'",
+      "standards": ["K-LS1-1"],
+      "milestone": "Says what plants and animals need, and what is different."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-s03-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "What plants and animals need",
+        "instructions_parent": "Read each one aloud. In number 4, ask your child to name each thing they draw, and write the word beside it.",
+        "items": [
+          { "type": "oral", "text": "Tell me something that you, a bird and a tree all need." },
+          { "type": "choice", "text": "Which one makes its own food?", "choices": ["a cow", "a girl", "an apple tree"] },
+          { "type": "problem", "text": "Two plants got the same water. Circle the one that will grow green and strong: A or B.", "answer": "none", "visual": { "kind": "figure", "width": 6, "height": 1.8, "shapes": [
+            { "rect": [0.3, 0.3, 2.3, 1.45], "fill": "sky" }, { "line": [1.45, 0.3, 1.45, 1.75] }, { "line": [0.3, 1.05, 2.6, 1.05] }, { "circle": [0.7, 1.42, 0.2], "fill": "yellow" },
+            { "poly": [1.75, 0.3, 1.7, 0.68, 2.2, 0.68, 2.15, 0.3], "fill": "wood" }, { "line": [1.95, 0.68, 1.95, 1.05], "width": 2.5 }, { "circle": [1.8, 1.1, 0.13], "fill": "grass" }, { "circle": [2.1, 1.1, 0.13], "fill": "grass" },
+            { "text": "A: in a window", "at": [1.45, 0.05], "size": 13, "align": "center" },
+            { "rect": [3.4, 0.3, 2.3, 1.45], "fill": "dark" }, { "poly": [4.35, 0.3, 4.3, 0.68, 4.8, 0.68, 4.75, 0.3], "fill": "wood" }, { "line": [4.55, 0.68, 4.55, 1.05], "width": 2.5, "stroke": "#ffffff" }, { "circle": [4.4, 1.1, 0.13], "fill": "light" }, { "circle": [4.7, 1.1, 0.13], "fill": "light" },
+            { "text": "B: in a dark closet", "at": [4.55, 0.05], "size": 13, "align": "center" } ] } },
+          { "type": "problem", "text": "Draw an animal you like. Draw the things it needs around it.", "answer": "space", "space": 1.7 },
+          { "type": "oral", "text": "Sam put a new plant in a closet, and he waters it every day. What is the plant missing? What should Sam do?" }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Plants and animals are alive. They all need things to stay alive.", "show": [{ "picture": "dog" }, { "picture": "plant" }] },
+      {
+        "type": "choose",
+        "say": "Which one do a dog, a tree and a child all need?",
+        "options": [{ "picture": "ball" }, { "picture": "pizza" }, { "picture": "water" }],
+        "answer": 2,
+        "hints": ["Could a tree use a ball? Could a tree eat a pizza?", "All living things need to drink. What do they drink?"]
+      },
+      {
+        "type": "choose",
+        "say": "This plant has water and air. What else does it need?",
+        "options": [{ "picture": "sun" }, { "picture": "bread" }, { "picture": "sock" }],
+        "answer": 0,
+        "hints": ["Does a plant have a mouth to eat with?", "A plant makes its own food with light. Where does light come from?"]
+      },
+      {
+        "type": "choose",
+        "say": "Who has to find food to eat?",
+        "options": [{ "picture": "sunflower" }, { "picture": "rabbit" }, { "picture": "rock" }],
+        "answer": 1,
+        "hints": ["One makes its own food. One isn't alive. Who is left?", "Animals have to eat. Which one is an animal?"]
+      },
+      {
+        "type": "sort",
+        "say": "Who eats food, and who makes food from sunlight?",
+        "bins": [{ "text": "Eats food" }, { "text": "Makes food from light" }],
+        "items": [
+          { "picture": "horse", "bin": 0 },
+          { "picture": "tree", "bin": 1 },
+          { "picture": "fish", "bin": 0 },
+          { "picture": "tulip", "bin": 1 },
+          { "picture": "boy", "bin": 0 }
+        ],
+        "hints": ["Is it an animal, a person or a plant?", "People and animals eat. Plants with green leaves use light."]
+      },
+      {
+        "type": "choose",
+        "say": "A plant lived in a dark closet for a week. It had water. What does it look like now?",
+        "options": [{ "text": "green and strong" }, { "text": "pale and floppy" }],
+        "answer": 1,
+        "hints": ["What was missing in the closet?", "With no light, it can't make its food. Would it be strong?"]
+      },
+      {
+        "type": "choose",
+        "say": "Your family is going away. What does the cat need from the neighbor?",
+        "options": [{ "text": "food and water" }, { "text": "only sunlight" }, { "text": "only toys" }],
+        "answer": 0,
+        "hints": ["Is a cat a plant or an animal?", "Animals eat and drink. What should be in the bowls?"]
+      },
+      { "type": "done", "say": "You know what living things need!", "offscreen": "Give a drink to something alive: a plant, a pet or a person." }
+    ]
+  }
+}

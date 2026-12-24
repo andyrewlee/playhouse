@@ -1,0 +1,191 @@
+{
+  "id": "g7-w02-l01",
+  "order": 1,
+  "title": "Context, point of view and events that unfold naturally",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.7.3.a", "W.7.5"],
+  "objective": "Your child plans a narrative before drafting it. The plan sets up a context (who, where, when, what is going on and what the main character wants and fears), chooses a point of view and a narrator on purpose, and organizes the events so each one unfolds naturally and logically from a character's choice or from something already set up. Your child then tries a new approach by writing the opening two different ways and choosing one for the reader.",
+  "objectiveChild": "I can plan a narrative that engages and orients my reader, choose a point of view on purpose, organize events that unfold naturally from my characters' choices, and try a new approach to my opening.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The model story Low Tide in this lesson, printed in large type",
+    "An envelope",
+    "8 slips of paper",
+    "A sheet of paper with a story arc drawn on it",
+    "Sticky notes",
+    "Paper clips",
+    "3 colored pencils",
+    "A bowl",
+    "An index card",
+    "Lined paper",
+    "A pencil",
+    "A folder for the unit's writing"
+  ],
+  "vocabulary": [
+    {"word": "context", "meaning": "The situation around the events of a story: the place, the time, the people, what has led up to now and what the main character wants."},
+    {"word": "point of view", "meaning": "The window the reader looks through: whose eyes the story is told through, which decides what the reader can and can't know."},
+    {"word": "first person", "meaning": "A point of view where a character tells the story and says I, so the reader knows only what that character knows."},
+    {"word": "third person limited", "meaning": "A point of view where an outside narrator uses names and he, she or they and follows the thoughts of just one character."},
+    {"word": "third person omniscient", "meaning": "A point of view where an outside narrator can tell what any character thinks, feels and knows."},
+    {"word": "plant", "meaning": "A small detail put in early that turns out to matter later, so a later event feels natural instead of lucky."}
+  ],
+  "prerequisites": ["g6-w02-l01"],
+  "checks": [
+    {
+      "id": "g7-w02-l01-c1",
+      "prompt": "Say: 'Two friends are running a booth at the school's spring fair when the prize box for the ring toss goes missing an hour before closing. Plan a narrative about it on a story arc. Choose a point of view and tell me why, name the characters, say what the main character wants and fears, plant one early detail that matters later, and plan the problem, at least three events that come from the characters' choices and how it turns out.'",
+      "lookFor": "A context (who, where, when, what is going on), a main character's want and fear, a point of view chosen with a reason (such as 'third person limited inside Kenji, so the reader suspects the wrong person along with him'), named characters, a planted detail that pays off, at least three events joined by so, but or because with at least two coming from characters' choices, and an outcome that grows out of them, not out of luck.",
+      "ifNotYet": "Plan out loud first, one question at a time: 'Who is there? What do they want? What are they afraid of? What goes wrong? What do they choose to do first? So what happens? But what gets in the way?' Write each answer on a sticky note on the arc. Then ask 'Whose thoughts should the reader hear? Whose should stay hidden?' Try again the next day.",
+      "standards": ["W.7.3.a", "W.7.5"],
+      "milestone": "Plans a whole narrative with a context, a point of view chosen on purpose, characters, a planted detail and events that unfold naturally from choices, without help."
+    },
+    {
+      "id": "g7-w02-l01-c2",
+      "prompt": "Read aloud: 'Point of view: third person limited, inside Rosa. Rosa watched her brother slide the last cookie into his pocket. She wondered if he would share it. Her brother was thinking that he would save it for their grandmother, who loved oatmeal cookies.' Ask: 'Where does the point of view slip? Fix it so the reader stays inside Rosa, and say why the fix keeps a surprise for later.'",
+      "lookFor": "Your child names the last sentence, explains that a narrator inside Rosa can't know her brother's thoughts, and rewrites it as something Rosa can see or hear (such as 'He patted the pocket and glanced toward Grandma's door.'), explaining that the reader now finds out about the grandmother when Rosa does.",
+      "ifNotYet": "Point to each sentence and ask 'Could Rosa see, hear or think this?' When you reach the brother's thought, ask 'How would Rosa find out? What could she see him do?' Try the fix together, then try another passage the next day.",
+      "standards": ["W.7.3.a"],
+      "milestone": "Finds a slip in point of view, explains it and fixes it so the reader stays in one character's window."
+    },
+    {
+      "id": "g7-w02-l01-c3",
+      "prompt": "Say: 'Write the opening paragraph of your story two different ways. Use a different approach each time: for example, start with dialogue, start in the middle of the action, or start from a different point of view. Read both to me.' Then ask: 'What does each opening tell the reader about the context? Which one will you keep for your reader, and why? What does the other one do better?'",
+      "lookFor": "Two genuinely different openings that each engage the reader and orient them (who, where, when, what is going on), and a choice with a reason that names the effect on the reader, plus one honest strength of the other version, such as 'The dialogue one, because you meet both friends and the missing box in three lines, but the first one plants the broken lock better, so I'll move that into paragraph two.'",
+      "ifNotYet": "Show the real opening of Low Tide and the alternate opening from Step 5 side by side. Your child points to where the reader learns who, where, when and what is going on in each, and what each version loses. Then try just the first sentence of each new approach.",
+      "standards": ["W.7.5", "W.7.3.a"],
+      "milestone": "Writes an opening two different ways and chooses one with a reason about the reader, with only the guidance the standard expects."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-w02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Context, point of view and events that unfold naturally",
+        "instructions_parent": "Your child writes each answer on the page; read the items aloud if that helps. Items 9 and 10 build a new story plan, so give them time.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Name the three points of view in this lesson and say what the reader can know with each one.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Which point of view? \"Ms. Lee smiled at the class, but inside she was worried that the field trip bus would never come. In the back row, Carlos was hoping the same thing for a completely different reason.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which point of view? \"Tomás read the text twice. She can't mean it, he thought. He looked at his sister, but her face told him nothing.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which opening engages and orients the reader better? (a) \"This is a story about my first day at a new school. It was very eventful.\" (b) \"On my first day at Lincoln Middle, the combination lock on locker 214 refused to open, and the bell for first period was already ringing.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Join these events with so, but or because: \"Ari wants to see the meteor shower. The city lights are too bright. Ari convinces his aunt to drive to the lake. Clouds roll in at midnight.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Find the event that doesn't unfold naturally, and fix it: \"Problem: Jada's science fair volcano won't erupt. Event 1: Jada tests the baking soda and finds it is old. Event 2: Jada's favorite singer releases a new song. Event 3: Jada buys fresh baking soda and runs a test in the sink.\"", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "This ending solves the problem with luck: \"Kofi's team is losing the trivia contest by two points with one question left. Suddenly the other team's buzzer breaks.\" Rewrite it so the problem is solved by a choice Kofi makes, or plant something earlier that makes the ending believable.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "The story of a surprise party that goes wrong could be told in first person by the person being surprised, or in third person omniscient. Choose one and explain in two sentences what the reader would know and not know.", "answer": "lines", "lines": 4},
+          {"type": "write", "text": "Plan a story on a new arc from this idea: \"A seventh grader agrees to walk a neighbor's dog for a week.\" Write the point of view and why, what the character wants and fears, three events joined by so, but or because, one planted detail and one fact to check.", "lines": 7},
+          {"type": "write", "text": "Write the opening of your plan from item 9 two different ways. Circle the one you would keep and write one sentence explaining what it does for the reader.", "lines": 7}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Low Tide together before this game. Your child picks an opening that engages and orients the reader, sorts passages by point of view, puts Jonah's events in an order where each one follows, finds the plant that makes the ending believable, spots an event that doesn't unfold naturally and picks a real new approach.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A strong narrative opening sets up a context and a point of view. The reader knows who, where, when and what is going on, and knows whose window they are looking through.",
+        "show": {"text": "Context: who, where, when, what's going on, what they want. Point of view: whose window?"}
+      },
+      {
+        "type": "choose",
+        "say": "Which opening both engages and orients the reader?",
+        "options": [
+          {"text": "At the top of Bear Ridge, two hours from the car, I unzipped my backpack and found my little brother's lunchbox instead of the map."},
+          {"text": "This is a story about a hiking trip. Hiking is good exercise, and I think everyone should try it."},
+          {"text": "Once upon a time there was a kid who went somewhere and something happened."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Orienting means telling who, where, when and what is going on. Which opening tells all of that?",
+          "Which opening drops the reader into a problem with a real person in a real place?"
+        ],
+        "praise": "Yes! We know who (the narrator and a brother), where and when (the top of Bear Ridge, two hours from the car) and what just went wrong, and we want to know what happens next."
+      },
+      {
+        "type": "sort",
+        "say": "Whose window? Sort each passage by its point of view.",
+        "bins": [{"text": "First person"}, {"text": "Third person limited"}, {"text": "Third person omniscient"}],
+        "items": [
+          {"text": "I counted the kids again and got to four.", "bin": 0},
+          {"text": "We waded into the channel, and the cold bit our ankles.", "bin": 0},
+          {"text": "Jonah counted again. Four, he thought. Where is she?", "bin": 1},
+          {"text": "Lucía stared at the spinning wheel and wondered if anyone could hear the silence.", "bin": 1},
+          {"text": "Jonah's heart pounded on the rocks, while up in the parking lot Mae was thinking that he would be fine for five minutes.", "bin": 2},
+          {"text": "Wren was sure she would find an octopus, and Malik secretly hoped she wouldn't, because he wanted to be the one.", "bin": 2}
+        ],
+        "hints": [
+          "First person uses I or we outside of quotation marks. Third person uses names and he, she or they.",
+          "In third person, count the characters whose thoughts or feelings the narrator tells. One character means limited. Two or more means omniscient."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the events of Low Tide in an order where each one leads naturally to the next.",
+        "items": [
+          {"text": "Mae explains that the tide comes back fast and that two whistles mean go to the stairs."},
+          {"text": "Theo cuts his hand, so Mae leaves Jonah in charge of five kids."},
+          {"text": "Jonah counts four kids and sees Wren's red bucket out past the channel."},
+          {"text": "Jonah puts Malik in charge on the stairs and wades out to the ledge."},
+          {"text": "Jonah promises Wren she can draw the octopus, and he carries her back."}
+        ],
+        "hints": [
+          "Which event sets up the rules before anything goes wrong?",
+          "Each event happens because of the one before. What has to happen before Jonah can be in charge?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In Low Tide, which early detail is planted so the octopus at the end feels earned, not lucky?",
+        "options": [
+          {"text": "Mae is sixteen and has led the walk every Saturday since June."},
+          {"text": "Malik counts fourteen purple sea stars."},
+          {"text": "Wren announces she is going to find an octopus, and Mae says octopuses are shy."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which early detail is about the same animal Wren finds at the end?",
+          "Which detail makes a reader think 'So that's why she wandered off!'?"
+        ],
+        "praise": "Right. Wren's octopus wish explains why she wandered off, and Mae's warning makes the find feel special instead of convenient."
+      },
+      {
+        "type": "choose",
+        "say": "Problem: Omar's team has to finish its history podcast by Friday, but their recording keeps picking up a buzzing noise. Which event does NOT unfold naturally?",
+        "options": [
+          {"text": "Omar tests each microphone one at a time and finds the buzz comes from the old one."},
+          {"text": "Omar's cousin wins a free pizza in a contest."},
+          {"text": "So the team borrows the library's microphone, but it's only free on Thursday after school."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Put so, but or because in front of each event. Which one has nothing to do with the buzzing?",
+          "Does the pizza come from anyone's choice about the podcast, or does it help or block the team?"
+        ],
+        "praise": "Yes. The pizza isn't caused by the problem, doesn't come from a choice about it and doesn't get in the way, so it doesn't belong in this chain."
+      },
+      {
+        "type": "choose",
+        "say": "Your writing partner says your opening is slow and they don't care about your character yet. Which choice is trying a new approach?",
+        "options": [
+          {"text": "Fix the commas in the first paragraph."},
+          {"text": "Start the story at the moment the problem hits, from inside your character's head, and slip the background in after."},
+          {"text": "Make the title bigger and bold."}
+        ],
+        "answer": 1,
+        "hints": [
+          "A new approach changes how the writing works for the reader, not just how it looks. Which choice does that?",
+          "Which choice changes what the reader meets first?"
+        ],
+        "praise": "Yes. Starting at the moment of trouble, inside the character's head, is a whole new approach, and it answers your partner's worry about caring for the character."
+      },
+      {
+        "type": "done",
+        "say": "You planned like a real narrative writer!",
+        "offscreen": "Tell a grown-up your story plan using so, but and because, name your point of view and why, and name one detail you will plant early."
+      }
+    ]
+  }
+}

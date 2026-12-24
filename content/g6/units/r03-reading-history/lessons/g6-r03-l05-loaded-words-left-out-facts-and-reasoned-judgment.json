@@ -1,0 +1,165 @@
+{
+  "id": "g6-r03-l05",
+  "order": 5,
+  "title": "Loaded words, left-out facts and reasoned judgment",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RH.6-8.6", "RH.6-8.8"],
+  "objective": "Your child identifies the parts of a text that reveal an author's point of view or purpose, especially loaded language and the inclusion or avoidance of particular facts, in three tellings of the Boston Massacre written in the voices of a Patriot printer, a Loyalist shopkeeper and a present-day historian. They distinguish among fact, opinion and reasoned judgment in the texts.",
+  "objectiveChild": "I can spot loaded words and left-out facts that show a writer's point of view, and tell facts, opinions and reasoned judgments apart.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The three tellings of the night in Boston, each on its own sheet in large type",
+    "Pencils in two colors",
+    "6 paper strips with sentences for sorting",
+    "10 index cards for the game Spin It",
+    "Two pieces of junk mail or store flyers",
+    "Two colored pens",
+    "A timer",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "point of view", "meaning": "How a writer sees a topic, shaped by who they are and which side they are on."},
+    {"word": "purpose", "meaning": "What a writer wants a text to do: inform, persuade, stir up feelings or entertain."},
+    {"word": "loaded language", "meaning": "Words chosen to make readers feel strongly, such as mob instead of crowd."},
+    {"word": "fact", "meaning": "A statement that can be checked and proved true or false."},
+    {"word": "opinion", "meaning": "A statement of what someone thinks or feels, which can't be proved."},
+    {"word": "reasoned judgment", "meaning": "A conclusion a writer draws from evidence, with the reasons shown, which careful readers can weigh."},
+    {"word": "Loyalist", "meaning": "A colonist who stayed loyal to the British king."}
+  ],
+  "prerequisites": ["g6-r03-l04", "g6-r02-l06"],
+  "checks": [
+    {
+      "id": "g6-r03-l05-c1",
+      "prompt": "Ask: 'What are the point of view and purpose of Telling A? Which loaded words and which left-out facts show them?'",
+      "lookFor": "A Patriot who opposed the soldiers, writing to make readers angry and see the dead as innocent victims. Loaded words such as \"bloodthirsty,\" \"murdered,\" \"in cold blood\" and \"hired ruffians.\" It leaves out the snowballs, ice and insults and the disagreement about an order. (The trial came later, so it could not be there.)",
+      "ifNotYet": "Have your child swap each circled word for a plain one and read both versions aloud. Then use the tick chart of Telling C's facts and ask 'Which ones are missing? Why?'",
+      "standards": ["RH.6-8.6"],
+      "milestone": "Identifies loaded language and included or avoided facts that reveal point of view and purpose."
+    },
+    {
+      "id": "g6-r03-l05-c2",
+      "prompt": "Ask: 'Fact, opinion or reasoned judgment? \"The verdicts suggest that the jury believed the soldiers had acted partly in self-defense.\" \"Revere's engraving is the most powerful picture in American history.\" \"Preston and six of the soldiers were found not guilty.\" How do you know?'",
+      "lookFor": "Reasoned judgment (a conclusion drawn from the verdicts), opinion (a view no one can prove), fact (can be checked in trial records).",
+      "ifNotYet": "Ask of each sentence 'Could someone check it?' then 'Does the writer show evidence and a reason?' Sort three new sentences from your child's history book the same way.",
+      "standards": ["RH.6-8.8"],
+      "milestone": "Distinguishes among fact, opinion and reasoned judgment in a text."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-r03-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Loaded words, left-out facts and reasoned judgment",
+        "instructions_parent": "Your child reads Telling C aloud on their own first. Then read each question aloud; your child writes the answers, quoting the tellings where they can.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "List three loaded words or phrases from Telling A and what feeling each is meant to create.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Oluwaseun says Telling B is calm and fair because it's a private letter to a brother. Prove Oluwaseun wrong with three loaded words from Telling B.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which facts from Telling C does Telling A leave out? Why might the writer have left them out?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What fact does Telling B avoid giving? What does it say instead?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What is the point of view and purpose of Telling A? Of Telling B?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Write F (fact), O (opinion) or RJ (reasoned judgment). ___ (a) Five men died. ___ (b) They brought it upon themselves. ___ (c) John Adams defended the soldiers in court. ___ (d) The verdicts suggest the jury believed the soldiers had acted partly in self-defense.", "answer": "none"},
+          {"type": "problem", "text": "Kwame says a historian's account never has opinions in it. Is Kwame right? Find one opinion in Telling C.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Find one reasoned judgment in Telling C and the evidence it is built on.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Ms. Varga is writing a museum sign about the night and wants no slant. Rewrite this sentence from Telling A in neutral words for her sign: \"A party of bloodthirsty soldiers murdered five of our innocent fellow citizens in cold blood.\"", "answer": "lines", "lines": 2},
+          {"type": "write", "text": "Anouk has time to read only one telling before a history quiz tomorrow. Which should Anouk read to learn what happened? Explain, using what you found about loaded words and left-out facts.", "lines": 5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read the three tellings of the night in Boston together before this game. Your child picks out loaded words, finds the facts a telling avoids, names each writer's purpose and sorts sentences into fact, opinion and reasoned judgment.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Writers show their point of view through the words they choose and the facts they put in or leave out.",
+        "show": {"text": "Crowd or mob? Shooting or massacre?"}
+      },
+      {
+        "type": "choose",
+        "say": "Which word in Telling A is loaded, chosen to make you angry at the soldiers?",
+        "options": [
+          {"text": "evening"},
+          {"text": "bloodthirsty"},
+          {"text": "town"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Which word tells you how to feel about someone, not just what happened?",
+          "Swap each word for a plain one. Which swap changes the feeling most?"
+        ],
+        "praise": "Yes. Bloodthirsty makes the soldiers sound cruel before you know any facts."
+      },
+      {
+        "type": "choose",
+        "say": "Which fact from the historian's account does Telling A leave out?",
+        "options": [
+          {"text": "The event happened on March 5."},
+          {"text": "Five people died."},
+          {"text": "People in the crowd threw snowballs, ice and sticks."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Two of these are in Telling A. Check each one.",
+          "Which fact would make the crowd look less peaceful?"
+        ],
+        "praise": "Right. Leaving it out makes the crowd look completely innocent."
+      },
+      {
+        "type": "choose",
+        "say": "What is the purpose of Telling B, the Loyalist's letter?",
+        "options": [
+          {"text": "To convince his brother that the crowd, not the soldiers, was to blame"},
+          {"text": "To give a neutral list of facts"},
+          {"text": "To make readers sad for the people who died"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Who does the letter blame? Look at the words mob and rioters.",
+          "He writes: Do not believe it. Believe what?"
+        ],
+        "praise": "Exactly. His loaded words point the blame at the crowd."
+      },
+      {
+        "type": "sort",
+        "say": "Is each sentence a fact, an opinion or a reasoned judgment?",
+        "bins": [{"text": "Fact"}, {"text": "Opinion"}, {"text": "Reasoned judgment"}],
+        "items": [
+          {"text": "John Adams defended the soldiers in court.", "bin": 0},
+          {"text": "Five men died.", "bin": 0},
+          {"text": "They brought it upon themselves.", "bin": 1},
+          {"text": "Revere's engraving is the most powerful picture in American history.", "bin": 1},
+          {"text": "Because witnesses disagreed, we will probably never know for certain whether Preston ordered his men to fire.", "bin": 2}
+        ],
+        "hints": [
+          "First ask: could someone check it in a record?",
+          "If it can't be checked, ask: does the writer give evidence and a reason for it?"
+        ],
+        "praise": "Great sorting. A reasoned judgment shows its reasons; an opinion doesn't."
+      },
+      {
+        "type": "choose",
+        "say": "Which telling avoids saying how many people died?",
+        "options": [
+          {"text": "Telling A, the handbill"},
+          {"text": "Telling B, the Loyalist's letter"},
+          {"text": "Telling C, the historian's account"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Look for the number five in each telling.",
+          "Which telling says only some of the rioters were killed?"
+        ],
+        "praise": "Yes. Saying some instead of five makes the deaths sound smaller."
+      },
+      {
+        "type": "done",
+        "say": "You caught loaded words and missing facts, and you can tell a fact from an opinion from a reasoned judgment!",
+        "offscreen": "Find one headline or ad with a loaded word. Tell your grown-up the word, and say the headline in plain words."
+      }
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "g1-s04",
+  "number": 63,
+  "title": "Sun, moon and stars",
+  "theme": "What patterns can we find in the sky? Follow the sun with your shadow, put the moon's shapes in order, find out where the stars go in the day, and color in the longest and shortest days of the year.",
+  "lessons": ["g1-s04-l01", "g1-s04-l02", "g1-s04-l03", "g1-s04-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g1-s04-check-01",
+      "prompt": "Say: 'Use your arm to show me the sun's trip from breakfast to supper. What does your shadow do while that happens?'",
+      "lookFor": "The arm goes up from the east side, high, and down on the west side. The shadow is long, then short, then long, and swings to the other side.",
+      "ifNotYet": "Revisit g1-s04-l01. Trace a shadow morning, midday and evening on one more sunny day, with a stone as a guess each time.",
+      "standards": ["1-ESS1-1"],
+      "lessons": ["g1-s04-l01"]
+    },
+    {
+      "id": "g1-s04-check-02",
+      "prompt": "Put out two strips of 24 boxes, one with 14 yellow and one with 10 yellow. Say: 'These are two days in one town. Which was in winter? How do you know?'",
+      "lookFor": "The one with 10, because winter days have less daylight.",
+      "ifNotYet": "Revisit g1-s04-l04. Hang the four strips in order and ask about one of them each day.",
+      "standards": ["1-ESS1-2"],
+      "lessons": ["g1-s04-l04"]
+    },
+    {
+      "id": "g1-s04-check-03",
+      "prompt": "Lay out the moon circles in a mess. Say: 'It was full three nights ago. Which of these could it be now? What will come after that?'",
+      "lookFor": "Picks the nearly full moon that is shrinking (dark curve on the right), then the half that is bright on the left.",
+      "ifNotYet": "Revisit g1-s04-l02. Make the ring once a day from a new starting place, and keep the moon log going.",
+      "standards": ["1-ESS1-1"],
+      "lessons": ["g1-s04-l02"]
+    },
+    {
+      "id": "g1-s04-check-04",
+      "prompt": "Say: 'Last week it was light until eight o'clock. This week it's getting dark a bit sooner. What do you think next month will be like? Why?'",
+      "lookFor": "Dark even sooner, because once the days start to shrink they keep on until winter.",
+      "ifNotYet": "Revisit g1-s04-l04. Keep a sunset log once a week, and ask 'More light than last week, or less?'",
+      "standards": ["1-ESS1-2"],
+      "lessons": ["g1-s04-l04"]
+    },
+    {
+      "id": "g1-s04-check-05",
+      "prompt": "Say: 'My friend says that the stars switch off in the morning. What would you show my friend?'",
+      "lookFor": "The stars are still there, but the sky is too bright. Shows it with a flashlight and foil and a lamp, or with a phone in the sun.",
+      "ifNotYet": "Revisit g1-s04-l03. Run the lamp on and off with the star maker, and ask each time if the stars stopped.",
+      "standards": ["1-ESS1-1"],
+      "lessons": ["g1-s04-l03"]
+    },
+    {
+      "id": "g1-s04-check-06",
+      "prompt": "Say: 'Tell me something in the sky that you could predict for tomorrow, and something that you could predict for next month. How do you know?'",
+      "lookFor": "Such as the sun coming up in the east tomorrow, and a full moon again in about a month, because they follow patterns.",
+      "ifNotYet": "Revisit g1-s04-l01 and g1-s04-l02. Write one sky guess on the calendar each week and check it together.",
+      "standards": ["1-ESS1-1"],
+      "lessons": ["g1-s04-l01", "g1-s04-l02"]
+    },
+    {
+      "id": "g1-s04-check-m1",
+      "prompt": "Say: 'You want to see lots of stars before bed. Would you rather go out at eight o'clock in June or in December? Why?'",
+      "lookFor": "December. It is dark by then, so the faint stars can be seen. In June it is still light, or only just getting dark.",
+      "ifNotYet": "Revisit g1-s04-l03 and g1-s04-l04. Look out at eight o'clock tonight and find that hour on the strips.",
+      "standards": ["1-ESS1-1", "1-ESS1-2"],
+      "lessons": ["g1-s04-l03", "g1-s04-l04"]
+    },
+    {
+      "id": "g1-s04-check-m2",
+      "prompt": "Say: 'Tell me three sky patterns: one that takes a day, one that takes a month and one that takes a year.'",
+      "lookFor": "A day: the sun goes from east to west. A month: the moon grows and shrinks. A year: the days get longer and then shorter.",
+      "ifNotYet": "Revisit all four lessons with one picture for each pattern. Sort them under the words day, month and year.",
+      "standards": ["1-ESS1-1", "1-ESS1-2"],
+      "lessons": ["g1-s04-l01", "g1-s04-l02", "g1-s04-l04"]
+    }
+  ]
+}

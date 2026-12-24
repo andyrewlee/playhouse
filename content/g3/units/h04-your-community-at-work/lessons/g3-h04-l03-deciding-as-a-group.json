@@ -1,0 +1,119 @@
+{
+  "id": "g3-h04-l03",
+  "order": 3,
+  "title": "Deciding as a group",
+  "strand": "history",
+  "domain": "Civics",
+  "standards": ["D2.Civ.9.3-5", "D2.Civ.7.3-5"],
+  "objective": "Your child learns five steps for talking a decision through, guides a real family decision, and shows listening, honesty, fairness and respect while doing it.",
+  "objectiveChild": "I can help a group talk something over fairly and make a decision.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "5 index cards",
+    "A wooden spoon or another talking piece",
+    "10 dry beans or coins for each person",
+    "4 cups",
+    "12 slips of paper",
+    "Paper and a pencil",
+    "A real decision for your family to make"
+  ],
+  "vocabulary": [
+    { "word": "deliberate", "meaning": "To talk and think a decision through together before choosing." },
+    { "word": "budget", "meaning": "A plan for how to spend money." },
+    { "word": "committee", "meaning": "A small group chosen to do a job for a larger group." },
+    { "word": "minutes", "meaning": "The notes of what was said and decided at a meeting." },
+    { "word": "respect", "meaning": "Treating people as if they matter, even when you disagree." }
+  ],
+  "prerequisites": ["g3-h04-l02"],
+  "checks": [
+    {
+      "id": "g3-h04-l03-c1",
+      "prompt": "Pick a small real choice, such as what to cook tomorrow. Say: 'You be the guide. Take us through the steps, from the question to the decision.'",
+      "lookFor": "States the question, hears everyone before choosing, weighs at least two choices with reasons, and picks a way to decide.",
+      "ifNotYet": "Lay the five cards out and do one small decision every other day, with your child turning over each card.",
+      "standards": ["D2.Civ.9.3-5"],
+      "milestone": "Uses fair steps to help a group reach a decision."
+    },
+    {
+      "id": "g3-h04-l03-c2",
+      "prompt": "Watch your child while your family, co-op or club talks something over. Afterward say: 'Where did you show listening, honesty, fairness or respect? Where was it hard?'",
+      "lookFor": "Waits for a turn, says someone's reason back, gives a real reason of their own. Names one moment that was hard.",
+      "ifNotYet": "Pick one habit for the week. At dinner, each person tells where they saw someone else do it.",
+      "standards": ["D2.Civ.7.3-5"],
+      "milestone": "Shows fairness, honesty and respect when working and learning with others."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-h04-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Deciding as a group",
+        "instructions_parent": "Put the step cards and the passage away first. In 5 to 8 there are several good answers. In 6, look for a next step, not only a final choice.",
+        "items": [
+          { "type": "problem", "text": "What does it mean to deliberate?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Put these in a sensible order: weigh the choices, say the question, decide and look back, hear everyone.", "answer": "lines", "lines": 4 },
+          { "type": "problem", "text": "Why is it useful to say someone's reason back to them?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "The Phoenix students made rules before they asked for ideas. Why was that a good idea?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name two habits that help a group to decide well. Tell what each one looks like.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A co-op class has $20 for something everyone will use. Three children want a ball. One child uses a wheelchair and says nothing. What should the group do next?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Two people both say, \"I want the window seat.\" What questions could you ask to find the reasons under the reasons?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Write about a decision your family or group made. What did you do well? Which step would you do differently next time?", "answer": "lines", "lines": 5 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Before a group chooses, it can think together. That is called deliberating.", "show": [{ "text": "say it" }, { "text": "hear everyone" }, { "text": "weigh it" }, { "text": "decide" }] },
+      {
+        "type": "order",
+        "say": "Put the steps in an order that makes sense.",
+        "items": [{ "text": "Say the question" }, { "text": "Hear everyone" }, { "text": "Weigh the choices" }, { "text": "Decide" }, { "text": "Look back later" }],
+        "hints": ["What must everybody know before they can talk?", "You can't weigh the choices until you have heard them."]
+      },
+      {
+        "type": "choose",
+        "say": "Grown-ups built a shade cover where no student ever sat. What was missing?",
+        "options": [{ "text": "a bigger budget" }, { "text": "asking the people who would use it" }, { "text": "a louder meeting" }],
+        "answer": 1,
+        "hints": ["Who knew where the hot seats were?", "Which step hears from everyone?"]
+      },
+      {
+        "type": "choose",
+        "say": "Ana says, I don't want to swim because the water is too cold in the morning. Which one says it back best?",
+        "options": [{ "text": "You don't like us" }, { "text": "You never want to do anything" }, { "text": "Morning water is too cold for you" }],
+        "answer": 2,
+        "hints": ["Which one has her reason in it?", "Would Ana nod and say yes, that's it?"]
+      },
+      {
+        "type": "sort",
+        "say": "Does it help a group decide well, or does it get in the way?",
+        "bins": [{ "text": "Helps" }, { "text": "Gets in the way" }],
+        "items": [
+          { "text": "waiting for your turn", "bin": 0 },
+          { "text": "laughing at an idea", "bin": 1 },
+          { "text": "telling your real reason", "bin": 0 },
+          { "text": "voting before anyone talks", "bin": 1 }
+        ],
+        "hints": ["Would a shy person feel able to speak?", "Does the group learn more, or less?"]
+      },
+      {
+        "type": "choose",
+        "say": "One person hasn't said anything. What should the guide do?",
+        "options": [{ "text": "Ask kindly what they think, and wait" }, { "text": "Count them as a yes" }, { "text": "End the meeting" }],
+        "answer": 0,
+        "hints": ["Does quiet mean yes?", "What might the group find out?"]
+      },
+      {
+        "type": "choose",
+        "say": "Two children want the same orange. One wants to eat it. The other wants the peel for a cake. What is the best plan?",
+        "options": [{ "text": "Cut it in half" }, { "text": "Give one the inside and one the peel" }, { "text": "Nobody gets it" }],
+        "answer": 1,
+        "hints": ["What does each one really need?", "Is there a plan that gives them both all of what they want?"]
+      },
+      { "type": "done", "say": "You can help a group think before it chooses.", "offscreen": "Offer to be the guide for one family decision today. Start by saying the question in one sentence." }
+    ]
+  }
+}

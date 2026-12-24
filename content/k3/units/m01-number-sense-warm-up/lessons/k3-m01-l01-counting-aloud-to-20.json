@@ -1,0 +1,361 @@
+{
+  "id": "k3-m01-l01",
+  "order": 1,
+  "title": "Counting aloud to 20",
+  "strand": "math",
+  "domain": "Math",
+  "week": 1,
+  "standards": [
+    "K.CC.A.1",
+    "PK.CS"
+  ],
+  "objective": "Your child says the number names from 1 to 20 in the right order, including the tricky teen words (eleven, twelve, thirteen, fifteen), and can keep going when you stop partway (\"...8, 9, 10, you go on\").",
+  "objectiveChild": "I can count out loud from 1 to 20 without skipping a number.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "20 sticky notes",
+    "A marker",
+    "A small toy bear or other figure",
+    "A second small toy",
+    "Number line 0 to 20",
+    "Tape",
+    "A die",
+    "Double ten frame mat (to 20)",
+    "20 pieces of dried pasta",
+    "A pencil",
+    "Scrap paper",
+    "The practice page"
+  ],
+  "manipulatives": [
+    "k3-pr-number-line-0-20",
+    "k3-pr-double-ten-frame"
+  ],
+  "vocabulary": [
+    {
+      "word": "count",
+      "meaning": "Say the numbers in order, one after another."
+    },
+    {
+      "word": "next",
+      "meaning": "The one that comes right after."
+    },
+    {
+      "word": "teen numbers",
+      "meaning": "The numbers after ten, from eleven to nineteen."
+    }
+  ],
+  "checks": [
+    {
+      "id": "k3-m01-l01-c1",
+      "prompt": "'Count to 20 for me.'",
+      "lookFor": "1 to 20 in order, no skips",
+      "ifNotYet": "Move on to the next lesson anyway (it counts objects only to 10), and add a daily 2-minute teen counting game until your child reaches 20 on two days in a row. If they already counted to 20 easily on day 1, you can skip the day 2 practice page and go straight on.",
+      "standards": [
+        "K.CC.A.1"
+      ],
+      "milestone": "1 to 20 in order with at most one slip that your child fixes themselves, on both days."
+    },
+    {
+      "id": "k3-m01-l01-c2",
+      "prompt": "'I'll start, you finish: 9, 10...'",
+      "lookFor": "11, 12, 13, 14, 15, 16, 17, 18, 19, 20",
+      "ifNotYet": "Move on to the next lesson anyway (it counts objects only to 10), and add a daily 2-minute teen counting game until your child reaches 20 on two days in a row. If they already counted to 20 easily on day 1, you can skip the day 2 practice page and go straight on.",
+      "standards": [
+        "K.CC.A.1"
+      ],
+      "milestone": "1 to 20 in order with at most one slip that your child fixes themselves, on both days."
+    },
+    {
+      "id": "k3-m01-l01-c3",
+      "prompt": "'What number comes after 14?' (your child may count up to it)",
+      "lookFor": "15",
+      "ifNotYet": "Move on to the next lesson anyway (it counts objects only to 10), and add a daily 2-minute teen counting game until your child reaches 20 on two days in a row. If they already counted to 20 easily on day 1, you can skip the day 2 practice page and go straight on.",
+      "standards": [
+        "K.CC.A.1"
+      ],
+      "milestone": "1 to 20 in order with at most one slip that your child fixes themselves, on both days."
+    },
+    {
+      "id": "k3-m01-l01-c4",
+      "prompt": "'Start at 11 and count to 20.'",
+      "lookFor": "11 to 20 in order without starting at 1",
+      "ifNotYet": "Move on to the next lesson anyway (it counts objects only to 10), and add a daily 2-minute teen counting game until your child reaches 20 on two days in a row. If they already counted to 20 easily on day 1, you can skip the day 2 practice page and go straight on.",
+      "standards": [
+        "K.CC.A.1"
+      ],
+      "milestone": "1 to 20 in order with at most one slip that your child fixes themselves, on both days."
+    },
+    {
+      "id": "k3-m01-l01-c5",
+      "prompt": "Say: 'One, two, buckle my...' and wait. Then ask: 'Can a talking computer get the next word wrong?'",
+      "lookFor": "Your child says 'shoe' and says that a computer can guess wrong, so we check.",
+      "ifNotYet": "Move on to the next lesson anyway (it counts objects only to 10), and add a daily 2-minute teen counting game until your child reaches 20 on two days in a row. If they already counted to 20 easily on day 1, you can skip the day 2 practice page and go straight on.",
+      "standards": [
+        "PK.CS",
+        "K.CC.A.1"
+      ],
+      "milestone": "1 to 20 in order with at most one slip that your child fixes themselves, on both days."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/k3-m01-l01.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Count to 20",
+        "instructions_parent": "Read each line to your child. For the number line, they touch each number as you count together, then color the last one. For the missing numbers, count the row aloud together and they say the missing number; you can write it or they can try. Fill in the bottom box yourself: it is your record for this warm-up week.",
+        "items": [
+          {
+            "type": "number-line",
+            "from": 0,
+            "to": 20,
+            "prompt": "Touch each number as we count to 20. Color the 20."
+          },
+          {
+            "type": "missing-number",
+            "sequence": [
+              1,
+              2,
+              3,
+              null,
+              5
+            ],
+            "prompt": "What number is missing?"
+          },
+          {
+            "type": "missing-number",
+            "sequence": [
+              8,
+              9,
+              null,
+              11
+            ],
+            "prompt": "What number is missing?"
+          },
+          {
+            "type": "missing-number",
+            "sequence": [
+              12,
+              13,
+              null,
+              15
+            ],
+            "prompt": "What number is missing?"
+          },
+          {
+            "type": "missing-number",
+            "sequence": [
+              17,
+              18,
+              19,
+              null
+            ],
+            "prompt": "What number is missing?"
+          },
+          {
+            "type": "free-text",
+            "text": "For the parent: Highest number your child counted to with no help. Day 1: ______  Day 2: ______  Numbers they skipped: ______"
+          }
+        ]
+      }
+    ],
+    "manipulatives": [
+      "k3-pr-number-line-0-20",
+      "k3-pr-double-ten-frame"
+    ]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "say-aloud",
+        "say": "Count out loud for me! Then we can listen back. Count from 1 to 10."
+      },
+      {
+        "type": "say-aloud",
+        "say": "Count from 1 to 20."
+      },
+      {
+        "type": "say-aloud",
+        "say": "Start at 11 and count to 20."
+      },
+      {
+        "type": "number-line",
+        "say": "Count along with me. Which number is missing?",
+        "from": 1,
+        "to": 5,
+        "missing": [
+          4
+        ],
+        "options": [
+          3,
+          4,
+          5
+        ],
+        "hints": [
+          "Point to each number and count along out loud. What do you say in the gap?",
+          "What comes just after 3? Say 3, then the next number."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Count along with me. Which number is missing?",
+        "from": 7,
+        "to": 11,
+        "missing": [
+          9
+        ],
+        "options": [
+          8,
+          9,
+          10
+        ],
+        "hints": [
+          "Point to each number and count along out loud. What do you say in the gap?",
+          "What comes just after 8? Say 8, then the next number."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Count along with me. Which number is missing?",
+        "from": 11,
+        "to": 14,
+        "missing": [
+          13
+        ],
+        "options": [
+          12,
+          13,
+          14
+        ],
+        "hints": [
+          "Point to each number and count along out loud. What do you say in the gap?",
+          "What comes just after 12? Say 12, then the next number."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Count along with me. Which number is missing?",
+        "from": 13,
+        "to": 16,
+        "missing": [
+          15
+        ],
+        "options": [
+          14,
+          15,
+          16
+        ],
+        "hints": [
+          "Point to each number and count along out loud. What do you say in the gap?",
+          "What comes just after 14? Say 14, then the next number."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Count along with me. Which number is missing?",
+        "from": 17,
+        "to": 20,
+        "missing": [
+          20
+        ],
+        "options": [
+          19,
+          20,
+          21
+        ],
+        "hints": [
+          "Point to each number and count along out loud. What do you say in the gap?",
+          "What comes just after 19? Say 19, then the next number."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to the number. What comes next? What comes after twelve?",
+        "options": [
+          {
+            "numeral": 14
+          },
+          {
+            "numeral": 13
+          },
+          {
+            "numeral": 30
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Say the number in the question out loud. Now keep counting. What do you say next?",
+          "Find that number on the number line and put your finger on it. Which number is right after it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What comes after fourteen?",
+        "options": [
+          {
+            "numeral": 15
+          },
+          {
+            "numeral": 16
+          },
+          {
+            "numeral": 40
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Say the number in the question out loud. Now keep counting. What do you say next?",
+          "Find that number on the number line and put your finger on it. Which number is right after it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What comes after nineteen?",
+        "options": [
+          {
+            "numeral": 10
+          },
+          {
+            "numeral": 18
+          },
+          {
+            "numeral": 20
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Say the number in the question out loud. Now keep counting. What do you say next?",
+          "Find that number on the number line and put your finger on it. Which number is right after it?"
+        ]
+      },
+      {
+        "type": "next-word",
+        "say": "Guess the next word, like a talking computer does. One, two, buckle my shoe. Three, four, shut the... what comes next?",
+        "words": "One, two, buckle my shoe. Three, four, shut the",
+        "options": [
+          {
+            "picture": "door"
+          },
+          {
+            "picture": "shoe"
+          },
+          {
+            "picture": "cat"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Say the rhyme with me from the start. What word rhymes with four?",
+          "What do we shut when we go in the house?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Count and Freeze: March around the room counting together. When you say 'Freeze!', stop. Your child says the next number to unfreeze you both. Freeze at a different place each time, especially in the teens."
+      }
+    ]
+  }
+}

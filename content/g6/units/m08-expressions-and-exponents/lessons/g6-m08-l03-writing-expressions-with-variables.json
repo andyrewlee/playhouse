@@ -1,0 +1,150 @@
+{
+  "id": "g6-m08-l03",
+  "order": 3,
+  "title": "Writing expressions with variables",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.EE.A.2.a", "MP2"],
+  "objective": "Your child writes expressions where a letter stands for a number, from words and from real situations: 'subtract y from 5' is 5 − y, 'the product of 4 and m' is 4m, 'twice the sum of x and 7' is 2(x + 7), and the cost of t tickets at $12 each with a $5 fee is 12t + 5. They pay close attention to order in subtraction and division, and they tell a story that matches an expression.",
+  "objectiveChild": "I can write an expression with a variable to match words or a real situation.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Three small paper cups or mugs",
+    "About 40 dry beans",
+    "Index cards and a marker",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "variable", "meaning": "A letter that stands for a number. The number can be unknown, or it can change."},
+    {"word": "expression", "meaning": "Numbers, variables and operation signs that name an amount, such as 12t + 5. It has no equals sign."},
+    {"word": "product", "meaning": "The result of multiplying. 'The product of 4 and m' is written 4m."},
+    {"word": "quotient", "meaning": "The result of dividing. 'The quotient of n and 3' is written n ÷ 3 or n/3."},
+    {"word": "difference", "meaning": "The result of subtracting. 'The difference of 10 and k' is 10 − k."}
+  ],
+  "prerequisites": ["g6-m08-l02", "g5-m01-l03"],
+  "checks": [
+    {
+      "id": "g6-m08-l03-c1",
+      "prompt": "Say: 'Write an expression for: the quotient of n and 6.'",
+      "lookFor": "n ÷ 6 or n/6. The n comes first because it is named first in 'the quotient of n and 6'.",
+      "ifNotYet": "Try it with numbers first: 'The quotient of 12 and 6 is 12 ÷ 6. Now put n where the 12 was.' Do two phrases a day this way for a week, then ask again.",
+      "standards": ["6.EE.A.2.a"],
+      "milestone": "All checks right on one day, without number examples to lean on."
+    },
+    {
+      "id": "g6-m08-l03-c2",
+      "prompt": "Say: 'Write an expression for: subtract 9 from the product of 5 and k.'",
+      "lookFor": "5k − 9. The product 5k is the starting amount, and 9 is taken away from it.",
+      "ifNotYet": "Ask 'What are you starting with? What is being taken away from it?' and have your child write the starting amount first. Practice one 'subtract from' phrase a day for a week, then ask again.",
+      "standards": ["6.EE.A.2.a"],
+      "milestone": "All checks right on one day, without number examples to lean on."
+    },
+    {
+      "id": "g6-m08-l03-c3",
+      "prompt": "Say: 'A phone plan costs $20 a month plus $10 for each gigabyte of data. Write an expression for the cost of a month when you use g gigabytes.'",
+      "lookFor": "20 + 10g (or 10g + 20). Your child can say what each part means: 20 is the fixed charge and 10g is $10 for each of the g gigabytes.",
+      "ifNotYet": "Make a small table first: 1 gigabyte costs 20 + 10, 2 gigabytes cost 20 + 10 × 2, 3 gigabytes cost 20 + 10 × 3. Ask 'What changes each time? Put g there.' Do one situation a day for a week, then ask again.",
+      "standards": ["6.EE.A.2.a", "MP2"],
+      "milestone": "All checks right on one day, without number examples to lean on."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m08-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Writing expressions with variables",
+        "instructions_parent": "Your child writes an expression in each box. For the ones with subtraction or division, have them test the expression with a small number to check the order.",
+        "items": [
+          {"type": "problem", "text": "Yusuf has p trading cards and gets 8 more. Write how many cards Yusuf has now.", "answer": "box"},
+          {"type": "problem", "text": "the product of 6 and k", "answer": "box"},
+          {"type": "problem", "text": "subtract y from 20", "answer": "box"},
+          {"type": "problem", "text": "4 less than z", "answer": "box"},
+          {"type": "problem", "text": "Five friends split a pizza bill of w dollars evenly. Write each person's share.", "answer": "box"},
+          {"type": "problem", "text": "the square of m", "answer": "box"},
+          {"type": "problem", "text": "3 times the sum of a and 2", "answer": "box"},
+          {"type": "problem", "text": "10 less than the product of 4 and n", "answer": "box"},
+          {"type": "problem", "text": "A climbing gym costs $25 to join and $15 for each month. Write the cost of m months.", "answer": "box"},
+          {"type": "problem", "text": "Write a story that matches 2c − 3.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A letter can stand for a number. 5 more than n is written n + 5, and 4 times m is written 4m.", "show": [{"text": "n + 5"}, {"text": "4m"}, {"text": "5 − y"}]},
+      {
+        "type": "choose",
+        "say": "Which expression means subtract y from 5?",
+        "options": [{"text": "y − 5"}, {"text": "5 − y"}, {"text": "5y"}],
+        "answer": 1,
+        "hints": [
+          "What amount do you start with, before anything is taken away?",
+          "Try it with a number: subtract 2 from 5 is 5 − 2. Now put y where the 2 was."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which expression means 4 less than z?",
+        "options": [{"text": "z − 4"}, {"text": "4 − z"}, {"text": "4z"}],
+        "answer": 0,
+        "hints": [
+          "4 less than 10 is 6. Which subtraction gives 6?",
+          "You start with z and end with 4 less. Which number is being taken away?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which expression means 3 times the sum of a and 2?",
+        "options": [{"text": "3a + 2"}, {"text": "3 + a + 2"}, {"text": "3(a + 2)"}],
+        "answer": 2,
+        "hints": [
+          "What is being multiplied by 3: just a, or the whole sum?",
+          "To multiply a whole sum, the sum has to stay together. What keeps it together?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tickets cost $12 each. Which expression is the cost of t tickets?",
+        "options": [{"text": "12 + t"}, {"text": "t ÷ 12"}, {"text": "12t"}],
+        "answer": 2,
+        "hints": [
+          "What would 2 tickets cost? What did you do to get that?",
+          "For 3 tickets you would do 12 × 3. For t tickets, put t where the 3 was."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which phrases mean the same as m + 3? Sort them.",
+        "bins": [{"text": "Means m + 3"}, {"text": "Means something else"}],
+        "items": [
+          {"text": "3 more than m", "bin": 0},
+          {"text": "the sum of m and 3", "bin": 0},
+          {"text": "m increased by 3", "bin": 0},
+          {"text": "3 less than m", "bin": 1},
+          {"text": "the product of m and 3", "bin": 1}
+        ],
+        "hints": [
+          "Look for words that mean adding: more, sum, increased.",
+          "Less means subtracting, and product means multiplying."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which words match the expression 2x + 7?",
+        "options": [{"text": "7 more than twice x"}, {"text": "twice the sum of x and 7"}, {"text": "7 times x, plus 2"}],
+        "answer": 0,
+        "hints": [
+          "What happens to x first in 2x + 7?",
+          "In 2x + 7, x is doubled, and then 7 is added to that. No parentheses means the 7 is not doubled."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You wrote expressions with variables and paid attention to order.",
+        "offscreen": "At the store, pick an item and say its price. Write an expression for the cost of n of them, then for n of them with a $3 coupon."
+      }
+    ]
+  }
+}

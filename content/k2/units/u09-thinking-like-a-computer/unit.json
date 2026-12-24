@@ -1,0 +1,105 @@
+{
+  "id": "k2-u09",
+  "number": 9,
+  "title": "Thinking Like a Computer",
+  "theme": "Robots, plans and guesses: the first ideas of computer science, played off screen",
+  "weeks": [33, 34],
+  "lessons": ["k2-u09-l01", "k2-u09-l02", "k2-u09-l03", "k2-u09-l04", "k2-u09-l05", "k2-u09-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    {"heading": "Unit check for understanding", "file": "check-for-understanding.md"}
+  ],
+  "checks": [
+    {
+      "id": "k2-u09-c01",
+      "prompt": "Beep! I'm a robot. Tell me all the steps to get to the treasure, then I'll do them.\n\nYou need: a floor grid of tape or paper, a small toy, a cushion for a rock",
+      "lookFor": "Gives 3 or more single steps in order that reach the toy, going around the rock.",
+      "ifNotYet": "Play 2-step paths in a straight line, and walk the path together before planning it.",
+      "standards": ["PK.CS", "K.G.A.1"],
+      "milestone": "gives step-by-step directions in order to reach a goal",
+      "skills": ["geo-position-words"],
+      "lessons": ["k2-u09-l01"]
+    },
+    {
+      "id": "k2-u09-c02",
+      "prompt": "My plan has a bug. Run it with the toy. Which step is wrong? Fix it and test it.\n\nYou need: the floor grid and toy, sticky notes with arrows",
+      "lookFor": "Finds the wrong step, shows the fix and runs the plan again to check.",
+      "ifNotYet": "Use silly picture steps before arrows, and 2-step plans; run each plan slowly, one step at a time.",
+      "standards": ["PK.CS", "K.G.A.1"],
+      "milestone": "finds and fixes the wrong step in a plan, then tests it",
+      "skills": ["geo-position-words"],
+      "lessons": ["k2-u09-l02"]
+    },
+    {
+      "id": "k2-u09-c03",
+      "prompt": "Say hop, hop, hop the short way. Now do this loop: clap, repeat 4 times.\n\nYou need: numeral cards 2 to 4, music",
+      "lookFor": "Says hop, repeat 3 times, and does a given loop with the right count, including a two-step loop.",
+      "ifNotYet": "Count claps together slowly each day with fingers; go back to AB patterns (k2-u02-l08).",
+      "standards": ["PK.CS", "MP7", "K.CC.B.5"],
+      "milestone": "says and does a loop with the right count",
+      "skills": ["pat-identify-unit", "cc-how-many"],
+      "lessons": ["k2-u09-l03"]
+    },
+    {
+      "id": "k2-u09-c04",
+      "prompt": "Teach me with 2 examples in each bowl. Now watch my guesses. Is each one right? Why did I guess that? How many are in each bowl?\n\nYou need: two bowls, 4 fruits and 4 toys (one round and red), counters",
+      "lookFor": "Sorts the examples, judges every guess, fixes the wrong one with a reason, counts each group, and says a robot is a machine, not alive.",
+      "ifNotYet": "Sort by one rule together (k2-u01-l08) before playing robot; offer a choice of reasons for the robot's mistake.",
+      "standards": ["PK.CS", "K.MD.B.3", "PK.SCI"],
+      "milestone": "teaches a pretend robot with examples, checks its guesses and counts each group",
+      "skills": ["md-sort-classify", "cc-how-many"],
+      "lessons": ["k2-u09-l04"]
+    },
+    {
+      "id": "k2-u09-c05",
+      "prompt": "Finish it: Baa, baa, black... Now the computer guesses ship. Is it right? If a computer tells you something, what do we do?\n\nYou need: a rhyme book, a paper bag mask (optional)",
+      "lookFor": "Finishes 3 familiar rhymes, says the silly guess is wrong with a reason, and says to check with a grown-up.",
+      "ifNotYet": "Sing nursery rhymes daily and go back to Rhyme Time (k2-u01-l01); end each guessing round with let's check.",
+      "standards": ["PK.CS", "RF.K.2.a"],
+      "milestone": "finishes a rhyme and checks a computer's next-word guess with a grown-up",
+      "skills": ["pa-rhyme-recognize"],
+      "lessons": ["k2-u09-l05"]
+    },
+    {
+      "id": "k2-u09-c06",
+      "prompt": "If I clap, then you jump. If I stomp, then you freeze. Now: if it's food, then basket; if it's a toy, then box. How many in each? Make up a rule for me.\n\nYou need: a basket and a box, 3 fruits and 3 toys",
+      "lookFor": "Follows both rules, sorts by the rule and counts each group, and makes a rule with an if part and a then part.",
+      "ifNotYet": "Play one rule only, slowly, for a few days; say morning weather rules together.",
+      "standards": ["PK.CS", "K.MD.B.3", "PK.EF"],
+      "milestone": "follows and makes if-then rules; sorts by a rule and counts",
+      "skills": ["md-sort-classify", "ef-impulse-control"],
+      "lessons": ["k2-u09-l06"]
+    },
+    {
+      "id": "k2-u09-m1",
+      "prompt": "Put a teddy 3 big steps in front of you. You are the robot. Say: Tell the robot how to get to the teddy. Can you say it shorter, with a repeat?\n\nYou need: a teddy",
+      "lookFor": "Gives steps that reach the teddy (\"step, step, step\") and then says \"repeat step 3 times\" or \"step 3 times\".",
+      "ifNotYet": "Play Robot Walk with arrows on the floor, and clap-stomp loops, for a week.",
+      "standards": ["PK.CS", "K.G.A.1", "MP7"],
+      "milestone": "gives steps to reach a toy and uses a repeat",
+      "skills": ["cs-steps-in-order", "cs-loops", "geo-position-words"],
+      "lessons": ["k2-u09-l01", "k2-u09-l03"]
+    },
+    {
+      "id": "k2-u09-m2",
+      "prompt": "Two baskets labeled with a smile (rhymes) and a cross (doesn't rhyme), and picture cards star, car, cup, moon, spoon, sock. Say: The computer guesses the end of the line: \"Twinkle, twinkle, little...\" It says car. Does car rhyme with the line? Put it in a basket. If it rhymes, it goes here; if not, it goes there. (Then \"Hey diddle diddle, the cow jumped over the...\" with cup and moon.)\n\nYou need: 2 baskets, picture cards star, car, cup, moon",
+      "lookFor": "Puts each guess in the right basket and says the computer was wrong when the word doesn't fit.",
+      "ifNotYet": "Finish rhymes in songs each day, and let a toy robot make one silly guess for your child to catch.",
+      "standards": ["PK.CS", "RF.K.2.a", "K.MD.B.3"],
+      "milestone": "checks the computer's next-word guesses and sorts them into rhymes and not rhymes",
+      "skills": ["cs-next-word", "pa-rhyme-recognize", "md-sort-classify"],
+      "lessons": ["k2-u09-l05", "k2-u09-l06"]
+    }
+  ],
+  "manipulativePdfs": [
+    "manipulatives/position-cards.pdf",
+    "manipulatives/story-cards.pdf",
+    "manipulatives/pattern-tiles.pdf",
+    "manipulatives/counters.pdf",
+    "manipulatives/numeral-cards.pdf",
+    "manipulatives/sort-mats.pdf",
+    "manipulatives/picture-cards.pdf",
+    "manipulatives/rhyme-cards.pdf"
+  ]
+}

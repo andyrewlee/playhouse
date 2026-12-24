@@ -1,0 +1,168 @@
+{
+  "id": "g6-m08-l01",
+  "order": 1,
+  "title": "Exponents as repeated multiplication",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.EE.A.1", "MP7"],
+  "objective": "Your child writes repeated multiplication with an exponent (3 × 3 × 3 × 3 = 3⁴) and evaluates powers of whole numbers, fractions and decimals (2⁵ = 32, (1/2)³ = 1/8, 0.3² = 0.09). They name the base and the exponent, explain why 3⁴ is not 3 × 4, and see squares and cubes as real squares and cubes.",
+  "objectiveChild": "I can write repeated multiplication with an exponent and find the value of a power.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Three sheets of printer paper for folding",
+    "Grid paper",
+    "Colored pencils in two colors",
+    "27 small cubes, such as sugar cubes or building blocks",
+    "Index cards and a marker",
+    "A deck of playing cards",
+    "A paper calendar page",
+    "A calculator for checking",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "exponent", "meaning": "The small raised number in a power. It counts how many times the base is used as a factor. In 3⁴, the exponent is 4."},
+    {"word": "base", "meaning": "The number that is multiplied over and over in a power. In 3⁴, the base is 3."},
+    {"word": "power", "meaning": "A number written with a base and an exponent, such as 3⁴, or the value it stands for, 81."},
+    {"word": "squared", "meaning": "Raised to the exponent 2. 5 squared is 5² = 5 × 5 = 25, the area of a 5 by 5 square."},
+    {"word": "cubed", "meaning": "Raised to the exponent 3. 4 cubed is 4³ = 4 × 4 × 4 = 64, the volume of a 4 by 4 by 4 cube."}
+  ],
+  "prerequisites": ["g5-m02-l02"],
+  "checks": [
+    {
+      "id": "g6-m08-l01-c1",
+      "prompt": "Write 5 × 5 × 5 on paper. Say: 'Write this with an exponent. Then find its value and tell me which number is the base and which is the exponent.'",
+      "lookFor": "5³ = 125. The base is 5 (the number being multiplied) and the exponent is 3 (how many 5s are multiplied).",
+      "ifNotYet": "Count the factors out loud together: 'one 5, two 5s, three 5s', then write the count up high. Write one power a day for a week from a repeated multiplication, then ask again.",
+      "standards": ["6.EE.A.1"],
+      "milestone": "All checks right on one day, with the repeated multiplication written out for each."
+    },
+    {
+      "id": "g6-m08-l01-c2",
+      "prompt": "Say: 'A friend says 2⁴ is 8, because 2 times 4 is 8. Convince me whether your friend is right.'",
+      "lookFor": "Your friend is not right. 2⁴ = 2 × 2 × 2 × 2 = 16. The exponent counts how many 2s are multiplied; it is not a number you multiply by.",
+      "ifNotYet": "Fold a sheet of paper in half 4 times and count the layers (16). Ask 'How many times did we multiply by 2?' Do one power with paper or blocks each day for a week, then ask again.",
+      "standards": ["6.EE.A.1"],
+      "milestone": "All checks right on one day, with the repeated multiplication written out for each."
+    },
+    {
+      "id": "g6-m08-l01-c3",
+      "prompt": "Say: 'What is (2/3)²? Show me the multiplication.'",
+      "lookFor": "(2/3)² = 2/3 × 2/3 = 4/9. Your child multiplies the tops and the bottoms and does not write 4/6 or 2/9.",
+      "ifNotYet": "Write the power out as a multiplication first every time, then multiply the fractions as in grade 5. Do one fraction power a day for a week, then ask again.",
+      "standards": ["6.EE.A.1"],
+      "milestone": "All checks right on one day, with the repeated multiplication written out for each."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m08-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Exponents as repeated multiplication",
+        "instructions_parent": "For every power, your child writes the repeated multiplication in the work space before finding the value, for example 5³ = 5 × 5 × 5 = 125.",
+        "items": [
+          {"type": "problem", "text": "A carton holds 7 bags, each bag holds 7 packs, and each pack holds 7 stickers. Write the number of stickers in the carton as a power.", "answer": "box"},
+          {"type": "problem", "text": "Write 4⁵ as a repeated multiplication.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Keiko folds a sheet of paper in half 6 times. How many layers is it now? Write a power of 2 and its value.", "answer": "box", "work": 0.45},
+          {"type": "problem", "text": "5³", "answer": "box", "big": true, "work": 0.45},
+          {"type": "problem", "text": "10⁴", "answer": "box", "big": true, "work": 0.45},
+          {"type": "problem", "text": "1⁹", "answer": "box", "big": true, "work": 0.45},
+          {"type": "problem", "text": "Tomasz says 3⁴ is 12. Find 3⁴ and explain his mistake.", "answer": "lines", "lines": 2, "work": 0.45},
+          {"type": "problem", "text": "A garden bed is 1/3 yard long and 1/3 yard wide. Write its area as a power, then find it.", "answer": "box", "work": 0.45},
+          {"type": "problem", "text": "0.2³", "answer": "box", "big": true, "work": 0.6},
+          {"type": "problem", "text": "Which is greater, 2⁵ or 5²? By how much?", "answer": "lines", "lines": 1, "work": 0.5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "3⁴ means 3 × 3 × 3 × 3. The base, 3, is the number being multiplied. The exponent, 4, counts how many 3s there are.", "show": [{"text": "3⁴"}, {"text": "3 × 3 × 3 × 3"}, {"text": "81"}]},
+      {
+        "type": "choose",
+        "say": "Which power means 6 × 6 × 6 × 6 × 6?",
+        "options": [{"text": "5⁶"}, {"text": "6⁵"}, {"text": "6 × 5"}],
+        "answer": 1,
+        "hints": [
+          "Which number is being multiplied over and over? That number is the base.",
+          "Count the 6s. That count goes up high as the exponent."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "2⁵ is 2 × 2 × 2 × 2 × 2, and the first part, 2 × 2 × 2 × 2, is 16. What is 16 × 2?",
+        "a": 16,
+        "b": 2,
+        "op": "×",
+        "options": [18, 32, 10],
+        "answer": 32,
+        "hints": [
+          "Multiplying by 2 is the same as doubling. What is 16 + 16?",
+          "16 + 16 is 10 + 10 and 6 + 6. Add those together."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 3⁴?",
+        "options": [{"text": "81"}, {"text": "12"}, {"text": "64"}],
+        "answer": 0,
+        "hints": [
+          "Write it out as 3 × 3 × 3 × 3. What is 3 × 3?",
+          "3 × 3 × 3 is 27. Now multiply 27 by the last 3."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is (1/2)³?",
+        "options": [{"text": "3/2"}, {"text": "1/6"}, {"text": "1/8"}],
+        "answer": 2,
+        "hints": [
+          "Write it out as 1/2 × 1/2 × 1/2. What is half of a half?",
+          "1/2 × 1/2 is 1/4. What is half of 1/4?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 0.3²?",
+        "options": [{"text": "0.6"}, {"text": "0.09"}, {"text": "0.9"}],
+        "answer": 1,
+        "hints": [
+          "0.3² means 0.3 × 0.3, not 0.3 × 2. What is 3 × 3?",
+          "Tenths times tenths make hundredths. How many digits go after the decimal point?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these powers in order from least to greatest.",
+        "items": [{"text": "5²"}, {"text": "3³"}, {"text": "2⁵"}, {"text": "6²"}],
+        "hints": [
+          "Find the value of each power first. What is 5 × 5? What is 3 × 3 × 3?",
+          "2⁵ is 2 × 2 × 2 × 2 × 2 and 6² is 6 × 6. Now compare all four values."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Some of these powers equal 16 and some don't. Sort them.",
+        "bins": [{"text": "Equals 16"}, {"text": "Does not equal 16"}],
+        "items": [
+          {"text": "2⁴", "bin": 0},
+          {"text": "4²", "bin": 0},
+          {"text": "16¹", "bin": 0},
+          {"text": "8²", "bin": 1},
+          {"text": "4 × 2", "bin": 1},
+          {"text": "2⁸", "bin": 1}
+        ],
+        "hints": [
+          "Write each power as a repeated multiplication before you sort it.",
+          "16¹ has just one 16 as a factor. 8² is 8 × 8, which is much more than 16."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You wrote powers with exponents and found their values, even with fractions and decimals.",
+        "offscreen": "Fold a sheet of paper in half as many times as you can. Before each fold, predict the number of layers as a power of 2."
+      }
+    ]
+  }
+}

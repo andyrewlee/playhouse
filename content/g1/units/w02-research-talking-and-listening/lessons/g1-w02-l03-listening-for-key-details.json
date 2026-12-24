@@ -1,0 +1,169 @@
+{
+  "id": "g1-w02-l03",
+  "order": 3,
+  "title": "Listening for key details",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["SL.1.2", "SL.1.3"],
+  "objective": "Your child listens to a text read aloud and to information spoken in other ways, such as a weather report or a voice message, and asks and answers questions about the key details. Your child also asks a speaker questions to gather more information or to check something they didn't understand.",
+  "objectiveChild": "I can listen for the important details and ask and answer questions about them.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The text Busy Honeybees in this lesson, copied or printed",
+    "The question-word cards from lesson 2",
+    "Paper",
+    "Crayons",
+    "A pencil",
+    "A phone or a toy phone",
+    "A hat, a scarf or a sticky-note badge",
+    "6 index cards",
+    "A few dry beans",
+    "A paper flower or a small toy"
+  ],
+  "vocabulary": [
+    {"word": "key detail", "meaning": "An important piece of information, like who, what, where or why."},
+    {"word": "read aloud", "meaning": "When someone reads a text out loud while you listen."},
+    {"word": "hive", "meaning": "The home where a group of bees lives."},
+    {"word": "nectar", "meaning": "A sweet juice inside flowers that bees drink."},
+    {"word": "pollen", "meaning": "A yellow powder in flowers that helps them make seeds."}
+  ],
+  "prerequisites": ["g1-w02-l02", "g1-r02-l02"],
+  "checks": [
+    {
+      "id": "g1-w02-l03-c1",
+      "prompt": "After reading Busy Honeybees aloud, ask: 'Where do honeybees live? What do they make from nectar? Why do they keep honey?'",
+      "lookFor": "Your child answers from the text: in a hive, honey, and to eat in winter when there are no flowers.",
+      "ifNotYet": "Read one paragraph at a time and ask one question after each, then try the three questions again.",
+      "standards": ["SL.1.2"],
+      "milestone": "Answers 3 key detail questions about a text read aloud."
+    },
+    {
+      "id": "g1-w02-l03-c2",
+      "prompt": "Read a pretend voice message: 'Hi, it's Aunt Rosa. I'll visit on Sunday at 3 o'clock, and I'll bring apple pie.' Ask: 'Who called? When is she coming? What will she bring?'",
+      "lookFor": "Aunt Rosa, Sunday at 3 o'clock, and apple pie, after hearing the message once or twice.",
+      "ifNotYet": "Play Phone message with shorter messages of one or two details, then build up.",
+      "standards": ["SL.1.2"],
+      "milestone": "Answers questions about the key details of spoken information."
+    },
+    {
+      "id": "g1-w02-l03-c3",
+      "prompt": "Be the bee expert. Say: 'Bees have some amazing body parts.' Ask your child to ask you questions to find out more.",
+      "lookFor": "At least two questions that gather more information, such as 'How many legs do bees have?' or 'What are the feelers for?', and your child can tell back one new fact.",
+      "ifNotYet": "Hand your child a question-word card and start the question together: 'How many...?'",
+      "standards": ["SL.1.3"],
+      "milestone": "Asks a speaker two questions to gather more information and tells back what was learned."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-w02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Listening for key details",
+        "instructions_parent": "Read Busy Honeybees aloud first while your child listens. Then read each item aloud; your child answers out loud, and you tick Done. For 8 you play the bee expert.",
+        "items": [
+          {"type": "passage"},
+          {"type": "oral", "text": "Where do honeybees live?"},
+          {"type": "oral", "text": "Who lays the eggs in a hive?"},
+          {"type": "oral", "text": "What do worker bees drink at each flower?"},
+          {"type": "oral", "text": "What do bees make from nectar?"},
+          {"type": "oral", "text": "Why do bees keep honey?"},
+          {"type": "oral", "text": "Listen to this message: \"Hi, it's Coach Lupe. Soccer practice is on Tuesday at the big park.\" Who called? When is practice? Where is it?"},
+          {"type": "oral", "text": "Listen to this weather report: \"It will be sunny and hot today. Bring water to the beach.\" What will the weather be? What should you bring?"},
+          {"type": "oral", "text": "I'm a bee expert again. Ask me two questions to find out something the text didn't tell you, then tell me what you learned."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read Busy Honeybees aloud before this game. Your child answers questions about its key details and about spoken information.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Good listeners listen for the key details: who, what, where, when, why and how.",
+        "show": {"picture": "bee"}
+      },
+      {
+        "type": "story",
+        "say": "Listen to some facts about honeybees.",
+        "pages": [
+          {"say": "Honeybees live together in a home called a hive.", "picture": "hive"},
+          {"say": "Worker bees fly from flower to flower and drink nectar, a sweet juice.", "picture": "flower"},
+          {"say": "Back at the hive, the bees make honey from the nectar. The honey is food for winter.", "picture": "bee-honey"}
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Where do honeybees live?",
+        "options": [{"text": "in a hive"}, {"text": "in a pond"}, {"text": "in a shoe"}],
+        "answer": 0,
+        "hints": [
+          "Think about the first fact you heard.",
+          "Their home has a special name that starts with h."
+        ],
+        "praise": "Yes. Honeybees live in a hive."
+      },
+      {
+        "type": "choose",
+        "say": "What do bees make from nectar?",
+        "options": [{"text": "wax crayons"}, {"text": "honey"}, {"text": "milk"}],
+        "answer": 1,
+        "hints": [
+          "Nectar is a sweet juice. What sweet food do bees make?",
+          "It is in the name honeybee."
+        ],
+        "praise": "Right. Bees make honey from nectar."
+      },
+      {
+        "type": "choose",
+        "say": "Pollen rubs off a bee onto the next flower. What does that help the flower make?",
+        "options": [{"text": "rain"}, {"text": "rocks"}, {"text": "seeds"}],
+        "answer": 2,
+        "hints": [
+          "Flowers need to make something so new plants can grow.",
+          "New plants grow from these."
+        ],
+        "praise": "Yes. Pollen helps flowers make seeds."
+      },
+      {
+        "type": "choose",
+        "say": "How does a bee tell the other bees where the flowers are?",
+        "options": [{"text": "It does a special dance."}, {"text": "It draws a map."}, {"text": "It sends a letter."}],
+        "answer": 0,
+        "hints": [
+          "Bees can't write or draw.",
+          "The text said the bee moves in a special way."
+        ],
+        "praise": "Right. The bee's dance shows which way to fly."
+      },
+      {
+        "type": "choose",
+        "say": "The radio says, 'Rain this morning, then sun this afternoon.' When will it rain?",
+        "options": [{"text": "in the afternoon"}, {"text": "in the morning"}, {"text": "at night"}],
+        "answer": 1,
+        "hints": [
+          "Listen again: rain this... when?",
+          "The sun comes in the afternoon. The rain comes first."
+        ],
+        "praise": "Yes. You listened for the when detail."
+      },
+      {
+        "type": "choose",
+        "say": "A bee expert visits. You want to find out more about bees. What do you ask?",
+        "options": [{"text": "What is your favorite food?"}, {"text": "How many legs does a bee have?"}, {"text": "Can I go play now?"}],
+        "answer": 1,
+        "hints": [
+          "Your question should be about bees.",
+          "Which question asks about a bee's body?"
+        ],
+        "praise": "Great question. It gathers more information about bees."
+      },
+      {
+        "type": "done",
+        "say": "You listened for key details and asked good questions!",
+        "offscreen": "Listen to the weather report with a grown-up and tell them one key detail."
+      }
+    ]
+  }
+}

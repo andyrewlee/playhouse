@@ -1,0 +1,155 @@
+{
+  "id": "g4-m07-l04",
+  "order": 4,
+  "title": "Compare with a common denominator",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NF.A.2", "MP7"],
+  "objective": "Your child compares two fractions with different numerators and different denominators by renaming them with a common denominator, then comparing the numerators. For example, 2/3 = 8/12 and 3/4 = 9/12, so 2/3 < 3/4. They pick a denominator both fractions can be renamed to, record the comparison with >, = or <, and explain it.",
+  "objectiveChild": "I can give two fractions the same denominator and then tell which one is greater.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A 12-inch ruler",
+    "A paper strip 12 inches long",
+    "Sticky notes",
+    "A measuring cup",
+    "Index cards",
+    "Paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "common denominator", "meaning": "A denominator that two fractions share, so their pieces are the same size, as 8/12 and 9/12 share twelfths."},
+    {"word": "rename", "meaning": "Write a fraction as an equivalent fraction with a different denominator, such as 2/3 as 8/12."},
+    {"word": "multiple", "meaning": "A number you land on when you count by another number. 12 is a multiple of 3 and of 4."},
+    {"word": "equal to (=)", "meaning": "The sign that shows two amounts are the same, as in 3/10 = 30/100."}
+  ],
+  "prerequisites": ["g4-m07-l03", "g4-m07-l02"],
+  "checks": [
+    {
+      "id": "g4-m07-l04-c1",
+      "prompt": "Write 5/6 and 7/12 on paper. Say: 'Give them the same denominator, then write the comparison with >, = or <.'",
+      "lookFor": "5/6 = 10/12, and 10/12 > 7/12, so 5/6 > 7/12.",
+      "ifNotYet": "Ask 'Can you turn sixths into twelfths? What do you multiply by?' Write × 2 on the top and the bottom. Do one pair a day where one denominator is a multiple of the other, then ask again.",
+      "standards": ["4.NF.A.2"],
+      "milestone": "All checks right on one day, each with the renamed fractions written."
+    },
+    {
+      "id": "g4-m07-l04-c2",
+      "prompt": "Write 2/3 and 3/4 on paper. Say: 'Both are more than 1/2, so that trick doesn't help. Which is greater? Show me.'",
+      "lookFor": "2/3 = 8/12 and 3/4 = 9/12, so 2/3 < 3/4. Your child finds 12 as a number both 3 and 4 go into.",
+      "ifNotYet": "List counting by 3s and by 4s side by side and circle the first number in both lists. Rename each fraction to that denominator together. Ask again with 3/5 and 7/10, then 1/3 and 1/4.",
+      "standards": ["4.NF.A.2"],
+      "milestone": "All checks right on one day, each with the renamed fractions written."
+    },
+    {
+      "id": "g4-m07-l04-c3",
+      "prompt": "Say: 'Rosa says 3/4 > 5/8 because 3/4 = 6/8. Is Rosa's reason right? Finish the explanation.'",
+      "lookFor": "Yes: 3/4 = 6/8 and 6/8 > 5/8, because with the same size pieces, 6 pieces are more than 5.",
+      "ifNotYet": "Draw 6/8 and 5/8 on two same-length strips. 'Which shaded part is longer? Why is comparing easy once the pieces are the same size?' Ask again on a new day.",
+      "standards": ["4.NF.A.2"],
+      "milestone": "All checks right on one day, each with the renamed fractions written."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m07-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Compare with a common denominator",
+        "instructions_parent": "Your child renames the fractions with a common denominator, writing them small under each problem, then writes >, = or < in the box.",
+        "items": [
+          {"type": "equation", "expression": "1/2 ___ 5/8"},
+          {"type": "equation", "expression": "2/3 ___ 5/6", "text": "Ayesha jogged 2/3 of a mile. Bao jogged 5/6 of a mile."},
+          {"type": "equation", "expression": "3/4 ___ 7/8"},
+          {"type": "equation", "expression": "4/5 ___ 7/10", "text": "Nkechi's ribbon is 4/5 of a yard long. Oskar's is 7/10 of a yard."},
+          {"type": "equation", "expression": "1/4 ___ 3/12"},
+          {"type": "equation", "expression": "5/6 ___ 3/4"},
+          {"type": "equation", "expression": "2/3 ___ 7/12"},
+          {"type": "equation", "expression": "1/3 ___ 1/4"},
+          {"type": "equation", "expression": "6/10 ___ 59/100", "text": "Shira has 6 dimes, which is 6/10 of a dollar. Dmitri has 59 pennies, 59/100 of a dollar."},
+          {"type": "problem", "text": "Four cousins ate parts of the same pan of cornbread: 5/6, 2/3, 3/4 and 7/12 of the pan. Put the amounts in order from least to greatest.", "answer": "lines", "lines": 1, "work": 0.5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To compare 3/5 and 7/10, give them the same denominator. 3/5 = 6/10. Now the pieces are the same size: 6/10 < 7/10, so 3/5 < 7/10.", "show": [{"text": "3/5 = 6/10"}, {"text": "<"}, {"text": "7/10"}]},
+      {
+        "type": "choose",
+        "say": "To compare 1/2 and 3/8, rename 1/2 in eighths. Which fraction is it?",
+        "options": [{"text": "2/8"}, {"text": "4/8"}, {"text": "1/8"}],
+        "answer": 1,
+        "hints": [
+          "What do you multiply 2 by to get 8?",
+          "The bottom is multiplied by 4. Multiply the top by 4 too."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sign makes this true? 1/2 ? 3/8",
+        "options": [{"text": "="}, {"text": "<"}, {"text": ">"}],
+        "answer": 2,
+        "hints": [
+          "Rename 1/2 in eighths first.",
+          "Now both are eighths. Which has more eighths?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which denominator could you use for both 2/3 and 3/4?",
+        "options": [{"text": "12"}, {"text": "7"}, {"text": "6"}],
+        "answer": 0,
+        "hints": [
+          "Which number is in the 3 times table and also in the 4 times table?",
+          "Count by 4s. Stop at the first number that 3 also goes into evenly."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "2/3 = 8/12 and 3/4 = 9/12. Which sign makes this true? 2/3 ? 3/4",
+        "options": [{"text": ">"}, {"text": "="}, {"text": "<"}],
+        "answer": 2,
+        "hints": [
+          "Both are twelfths now. Which has more twelfths?",
+          "8 twelfths and 9 twelfths. Is 2/3 the bigger one or the smaller one?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sign makes this true? 5/6 ? 3/4",
+        "options": [{"text": "="}, {"text": ">"}, {"text": "<"}],
+        "answer": 1,
+        "hints": [
+          "Rename both in twelfths. How many twelfths is 5/6?",
+          "5/6 = 10/12. How many twelfths is 3/4? Compare the numerators."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sign makes this true? 30/100 ? 3/10",
+        "options": [{"text": "="}, {"text": ">"}, {"text": "<"}],
+        "answer": 0,
+        "hints": [
+          "Rename 3/10 in hundredths. What do you multiply by?",
+          "Multiply the top and the bottom of 3/10 by 10. Compare it with 30/100."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these in order from least to greatest. Think of them all in twelfths.",
+        "items": [{"text": "1/2"}, {"text": "7/12"}, {"text": "2/3"}, {"text": "3/4"}],
+        "hints": [
+          "Rename each one in twelfths. What is 1/2 in twelfths?",
+          "1/2 = 6/12, 2/3 = 8/12 and 3/4 = 9/12. Order the numerators."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You gave fractions the same denominator so you could compare them.",
+        "offscreen": "Write 5/8 and 3/4 on paper. Ask a grown-up to guess which is greater, then check by renaming 3/4 in eighths."
+      }
+    ]
+  }
+}

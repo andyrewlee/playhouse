@@ -1,0 +1,94 @@
+{
+  "id": "g4-m05",
+  "number": 5,
+  "title": "Multiplying bigger numbers",
+  "theme": "Multiply by tens, hundreds and thousands with place value, multiply numbers up to four digits by one digit and two two-digit numbers with area models and partial products, use the properties of multiplication to find smart ways, and estimate to check that a product makes sense.",
+  "lessons": ["g4-m05-l01", "g4-m05-l02", "g4-m05-l03", "g4-m05-l04", "g4-m05-l05", "g4-m05-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g4-m05-check-01",
+      "prompt": "Say: 'What is 8 × 500? What is 50 × 80? Tell me how you know.'",
+      "lookFor": "4,000 for both. 8 × 5 hundreds is 40 hundreds, which is 4,000. 5 tens × 8 tens is 40 hundreds too. Your child explains where every zero comes from, including the one in 40.",
+      "ifNotYet": "Revisit g4-m05-l01. Play Zero Power from this unit's activities a few times a week for a week, saying each product in units (40 hundreds) before writing it. Then ask again.",
+      "standards": ["4.NBT.B.5", "MP7"],
+      "lessons": ["g4-m05-l01"]
+    },
+    {
+      "id": "g4-m05-check-02",
+      "prompt": "Say: 'Draw an area model for 7 × 64 and find the product. Then write an equation that matches your model.'",
+      "lookFor": "A rectangle split into 60 and 4, with 7 × 60 = 420 and 7 × 4 = 28 inside, and 420 + 28 = 448. The equation is something like 7 × 64 = 7 × 60 + 7 × 4 = 448.",
+      "ifNotYet": "Revisit g4-m05-l02. Draw one area model a day for a week on grid paper, labeling the two parts before multiplying. Then ask again.",
+      "standards": ["4.NBT.B.5", "MP4"],
+      "lessons": ["g4-m05-l02"]
+    },
+    {
+      "id": "g4-m05-check-03",
+      "prompt": "Write 5 × 2,618. Say: 'Find the product and show your partial products.'",
+      "lookFor": "13,090, from 10,000 + 3,000 + 50 + 40. Each partial product is lined up by place before adding.",
+      "ifNotYet": "Revisit g4-m05-l03. For a week, split one four-digit number a day into thousands, hundreds, tens and ones on four lines before multiplying. Then ask again.",
+      "standards": ["4.NBT.B.5"],
+      "lessons": ["g4-m05-l03"]
+    },
+    {
+      "id": "g4-m05-check-04",
+      "prompt": "Say: 'Draw an area model for 37 × 24 and find the product.'",
+      "lookFor": "Four boxes: 30 × 20 = 600, 30 × 4 = 120, 7 × 20 = 140 and 7 × 4 = 28, which add to 888.",
+      "ifNotYet": "Revisit g4-m05-l04. Play Area Model Garden from this unit's activities for a week, saying each box's two numbers before multiplying. Then ask again.",
+      "standards": ["4.NBT.B.5", "MP4"],
+      "lessons": ["g4-m05-l04"]
+    },
+    {
+      "id": "g4-m05-check-05",
+      "prompt": "Write 9 × 4,076. Say: 'Find the product. What happens to the 0?'",
+      "lookFor": "36,684, from 36,000 + 0 + 630 + 54. The 0 hundreds times 9 is 0 hundreds, so that part adds nothing, but the other places stay in their columns.",
+      "ifNotYet": "Revisit g4-m05-l03. Do one four-digit number with a 0 in it each day for a week, writing a 0 partial product on its own line. Then ask again.",
+      "standards": ["4.NBT.B.5"],
+      "lessons": ["g4-m05-l03"]
+    },
+    {
+      "id": "g4-m05-check-06",
+      "prompt": "Say: 'Find 25 × 28 in a smart way. Tell me your way.'",
+      "lookFor": "700. For example 28 is 4 × 7, so 25 × 4 × 7 = 100 × 7 = 700. Any correct way your child can explain counts, such as 25 × 20 + 25 × 8 = 500 + 200.",
+      "ifNotYet": "Revisit g4-m05-l05. Practice one friendly pair a day for a week (25 × 4, 5 × 2, 50 × 2), then look for it inside a bigger product. Then ask again.",
+      "standards": ["4.NBT.B.5", "MP7"],
+      "lessons": ["g4-m05-l05"]
+    },
+    {
+      "id": "g4-m05-check-07",
+      "prompt": "Say: 'Ana started 46 × 53 like this: 46 × 50 + 46 × 3. Finish Ana's way and tell me why it works.'",
+      "lookFor": "2,300 + 138 = 2,438. It works because 53 is 50 + 3, so 46 is multiplied by each part and the parts are added.",
+      "ifNotYet": "Revisit g4-m05-l05. Draw the two-box area model beside each two-part equation for a week, so your child sees the parts. Then ask again.",
+      "standards": ["4.NBT.B.5"],
+      "lessons": ["g4-m05-l05"]
+    },
+    {
+      "id": "g4-m05-check-08",
+      "prompt": "Say: 'Kai says 6 × 4,000 = 2,400. Is Kai right? How do you know?'",
+      "lookFor": "No, it is 24,000. 6 × 4 thousands is 24 thousands. Your child may also say 2,400 is too small, because 6 × 4,000 must be more than 4,000.",
+      "ifNotYet": "Revisit g4-m05-l01. Say products in units for a week (6 × 4 thousands is 24 thousands) and write them on a place-value chart. Then ask again.",
+      "standards": ["4.NBT.B.5"],
+      "lessons": ["g4-m05-l01"]
+    },
+    {
+      "id": "g4-m05-check-m1",
+      "prompt": "Say: 'A theater has 32 rows with 28 seats in each row. Estimate first. Then find the exact number of seats with an area model. Is your answer reasonable?'",
+      "lookFor": "About 30 × 30 = 900. Exactly 896, from 600 + 240 + 40 + 16. 896 is very close to 900, so it is reasonable.",
+      "ifNotYet": "Revisit g4-m05-l04 and g4-m05-l06. For a week, write an estimate in the corner before every two-digit product, then compare it with the exact answer. Then try the item again.",
+      "standards": ["4.NBT.B.5", "MP4", "MP3"],
+      "lessons": ["g4-m05-l04", "g4-m05-l06"]
+    },
+    {
+      "id": "g4-m05-check-m2",
+      "prompt": "Say: 'Theo says 19 × 40 = 760, because 20 × 40 = 800 and 800 - 40 = 760. Is Theo's way right? Check it another way.'",
+      "lookFor": "Yes. 19 forties is one forty less than 20 forties. Another way: 10 × 40 + 9 × 40 = 400 + 360 = 760.",
+      "ifNotYet": "Revisit g4-m05-l01, g4-m05-l05 and g4-m05-l06. Build 19 rows of 4 tens with a drawing, then cross out one row from 20 rows. Do one such product a day for a week, then try the item again.",
+      "standards": ["4.NBT.B.5", "MP7", "MP3"],
+      "lessons": ["g4-m05-l01", "g4-m05-l05", "g4-m05-l06"]
+    }
+  ]
+}

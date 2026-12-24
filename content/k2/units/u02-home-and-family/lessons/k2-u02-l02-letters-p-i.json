@@ -1,0 +1,165 @@
+{
+  "id": "k2-u02-l02",
+  "order": 2,
+  "title": "Meet P and I",
+  "strand": "literacy",
+  "domain": "letters-sounds",
+  "standards": ["RF.K.1.d", "RF.K.3.a", "RF.K.3.b", "RF.K.2.d", "L.K.1.a"],
+  "skills": [
+    "abc-letter-names-upper",
+    "abc-letter-names-lower",
+    "ph-consonant-sounds",
+    "ph-short-vowels"
+  ],
+  "items": [
+    "abc-letter-names-upper.P",
+    "abc-letter-names-upper.I",
+    "abc-letter-names-lower.p",
+    "abc-letter-names-lower.i",
+    "ph-consonant-sounds.p",
+    "ph-short-vowels.i"
+  ],
+  "foundations": ["ELOF P-LIT 3", "CA PLF Reading 3.2"],
+  "objective": "I can name P and I, say their sounds (/p/ and /i/), and find them.",
+  "objectiveChild": "I can name P and I, say their sounds (/p/ and /i/), and find them.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "letter cards P p I i M m S s A a T t",
+    "picture cards pig pie pizza penguin pumpkin iguana insect igloo",
+    "a tissue or thin strip of paper",
+    "a hand mirror",
+    "a paper bag",
+    "play dough or a tray of salt or sugar (Day 2)",
+    "real things that start with /p/ (a pot, a pen, a pillow, a pencil)"
+  ],
+  "manipulatives": ["letter-cards", "picture-cards", "alphabet-chart"],
+  "vocabulary": [
+    "letter",
+    "uppercase (big letter)",
+    "lowercase (little letter)",
+    "sound",
+    "vowel",
+    "starts with",
+    "puff",
+    "tail",
+    "dot"
+  ],
+  "review": ["k2-u02-l01", "k2-u01-l03", "k2-u01-l02"],
+  "checks": [
+    {
+      "id": "k2-u02-l02-check",
+      "prompt": "During the letter bag, the dough game or the app, show each card (P, p, I, i) mixed with two Unit 1 letters, and ask, \"What's this letter? What does it say?\"",
+      "lookFor": "names the letter and gives the sound for P, p and I, i (4 of 5 tries), without the action cue.",
+      "ifNotYet": "Almost: gives the names but needs the tissue or itch cue for one sound, or says \"eye\" for i and fixes it with the cue. Keep playing; check again in a few days.\nNot yet: mixes up the letters or has no sound yet. Go back to 2-choice pointing (\"Which one says /p/?\") and play the dough game every day for a week.",
+      "standards": ["RF.K.1.d", "RF.K.3.a", "RF.K.3.b"],
+      "ifEasy": "Uppercase and lowercase match. Mix P, p, I, i, M, m, S, s face up. Your child matches big and little partners.",
+      "milestone": "Names P p and I i and gives /p/ and /i/ when shown each letter, 4 of 5 tries, on 2 different days, in 2 formats (letter cards and the Day 2 dough or app)."
+    }
+  ],
+  "printablePdfs": ["printables/u02/k2-u02-l02.pdf"],
+  "printableSpec": {
+    "page_title": "P and I",
+    "instructions_for_parent": "Read each line aloud. Say every picture's name first. Say /p/ as a tiny puff with no 'uh', and /i/ as the short sound in 'itch'.",
+    "sections": [
+      {
+        "type": "letter_find",
+        "prompt": "P says /p/. Circle every p.",
+        "target": "p",
+        "letters": "pmpspapt pmsp"
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Circle the pictures that start with /p/.",
+        "pictures": ["pig", "sun", "pie", "pizza"],
+        "answer": ["pig", "pie", "pizza"]
+      },
+      {
+        "type": "letter_find",
+        "prompt": "I says /i/. Circle every i.",
+        "target": "i",
+        "letters": "iaimitis aimi"
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Circle the pictures that start with /i/.",
+        "pictures": ["iguana", "moon", "insect"],
+        "answer": ["iguana", "insect"]
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Make a big P and a little p, then a big I and a little i. Little i gets a dot!",
+        "lines": 0
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "This is P. P says the sound p. Pig starts with p.",
+        "phoneme": "p",
+        "show": {"letter": "P p"}
+      },
+      {"type": "listen", "say": "Say it with me. The sound p. Pig!", "phoneme": "p"},
+      {
+        "type": "choose",
+        "say": "Tap the letter that says p.",
+        "phoneme": "p",
+        "hints": ["Which letter has a tail that hangs down?"],
+        "options": [{"letter": "p"}, {"letter": "m"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Which one starts with p?",
+        "phoneme": "p",
+        "hints": ["Say each picture slowly. Which one makes a puff at the start?"],
+        "options": [{"picture": "sun"}, {"picture": "pig"}],
+        "answer": 1
+      },
+      {
+        "type": "show",
+        "say": "This is I. I says the sound i, like an itch.",
+        "phoneme": "i",
+        "show": {"letter": "I i"}
+      },
+      {"type": "listen", "say": "Scratch your arm and say it. The sound i.", "phoneme": "i"},
+      {
+        "type": "choose",
+        "say": "Which one starts with i?",
+        "phoneme": "i",
+        "hints": ["Scratch an itch: i, i. Which picture starts like itch?"],
+        "options": [{"picture": "iguana"}, {"picture": "moon"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Tap the letter that says i.",
+        "phoneme": "i",
+        "hints": ["Which letter has a dot on top?"],
+        "options": [{"letter": "s"}, {"letter": "i"}, {"letter": "m"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Which one starts with p?",
+        "phoneme": "p",
+        "hints": ["Hold your hand by your mouth. Which word makes a puff at the start?"],
+        "options": [{"picture": "moon"}, {"picture": "sun"}, {"picture": "pie"}],
+        "answer": 2
+      },
+      {
+        "type": "choose",
+        "say": "Tap the letter P.",
+        "options": [{"letter": "P"}, {"letter": "S"}, {"letter": "I"}],
+        "answer": 0
+      },
+      {
+        "type": "done",
+        "say": "You said each letter's name and sound. Now make a p with play dough!"
+      }
+    ]
+  }
+}

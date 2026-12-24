@@ -1,0 +1,144 @@
+{
+  "id": "k1-u03-m4",
+  "order": 4,
+  "title": "Count the Animals",
+  "strand": "math",
+  "domain": "counting",
+  "week": 12,
+  "standards": ["K.CC.B.4.a", "K.CC.B.4.b"],
+  "skills": ["cc-one-to-one", "cc-cardinality"],
+  "foundations": ["P-MATH 3"],
+  "objective": "Counts a line of up to 5 animals, touching each one once.",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "5 toy animals",
+    "bear counters (to print)",
+    "5-circle counting mat (to print)",
+    "Animal Train printable (to print)",
+    "a small box or bowl",
+    "big red and green cards",
+    "4 feelings faces"
+  ],
+  "manipulatives": ["counters", "counting-mats"],
+  "vocabulary": ["count", "touch", "how many", "line"],
+  "review": ["k1-u02-m4", "k1-u01-m4"],
+  "prerequisites": ["k1-u01-m4", "k1-u02-m4"],
+  "checks": [
+    {
+      "id": "k1-u03-m4-check",
+      "prompt": "On a later day, during play, line up 5 toy animals with space between them. Say: Can you count the animals?",
+      "lookFor": "on their own they touch each animal once and say 1 to 5 in order, on 2 of 2 tries. Saying \"five\" when you ask how many is a bonus.",
+      "ifNotYet": "Not yet looks like: your child skips, double-touches, or their numbers race ahead. A week with 3 and 4 animals and the box trick, then try again.",
+      "standards": ["K.CC.B.4.a", "K.CC.B.4.b"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u03-m4.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Animal Train",
+        "skill_ids": ["cc-one-to-one", "cc-cardinality"],
+        "instruction_for_parent": "Your child puts one bear in each car, then touches and counts the riders. Start with 3, then 4, then 5.",
+        "layout": "board",
+        "items": [
+          {
+            "pictures": ["train"],
+            "cars": 5,
+            "circle_per_car": true,
+            "task": "one rider in each car, then count"
+          }
+        ]
+      },
+      {
+        "title": "Count the Line",
+        "skill_ids": ["cc-one-to-one", "cc-cardinality"],
+        "instruction_for_parent": "Your child touches each animal in a row, left to right, and counts. Then say the total together.",
+        "layout": "grid",
+        "items": [
+          {"pictures": ["cow", "cow"], "count": 2, "arrangement": "line", "task": "touch and count"},
+          {
+            "pictures": ["pig", "pig", "pig"],
+            "count": 3,
+            "arrangement": "line",
+            "task": "touch and count"
+          },
+          {
+            "pictures": ["duck", "duck", "duck", "duck"],
+            "count": 4,
+            "arrangement": "line",
+            "task": "touch and count"
+          },
+          {
+            "pictures": ["sheep", "sheep", "sheep", "sheep", "sheep"],
+            "count": 5,
+            "arrangement": "line",
+            "task": "touch and count"
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. Today they count animals one at a time. Count out loud with them.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Watch. One, two, three. Three ducks!",
+        "praise": "Three ducks. The last number tells how many!",
+        "parentCard": "Point to each duck with your child as it glows.",
+        "show": [{"picture": "duck"}, {"picture": "duck"}, {"picture": "duck"}]
+      },
+      {
+        "type": "build",
+        "say": "Put four ducks on the boat, one at a time.",
+        "hints": [
+          "Hmm, let's listen again.",
+          "Pick up one duck. The boat glows.",
+          "Watch one duck slide on. Now you do one."
+        ],
+        "praise": "One, two, three, four ducks on the boat!",
+        "parentCard": "Say each number with your child as a duck lands.",
+        "target": 4,
+        "container": "plate",
+        "item": "duck"
+      },
+      {
+        "type": "count",
+        "say": "How many ducks are on the boat?",
+        "hints": [
+          "Did you touch each duck once?",
+          "Let's count together. One, two... what comes next?",
+          "One, two, three, four. Four ducks! Now you tap 4."
+        ],
+        "praise": "You said four. The last number tells how many.",
+        "parentCard": "Tap thumbs-up when your child says four, even after counting.",
+        "picture": "duck",
+        "count": 4,
+        "arrangement": "line",
+        "options": [3, 4, 5],
+        "answer": 4
+      },
+      {
+        "type": "build",
+        "say": "Five hungry pigs! Give each pig one apple.",
+        "hints": [
+          "Hmm, let's listen again.",
+          "This pig has none. It glows.",
+          "Watch the apple go to this pig. Now you do it."
+        ],
+        "praise": "Every pig got one apple. Five pigs!",
+        "parentCard": "Count the pigs with your child when all have apples.",
+        "target": 5,
+        "container": "plate",
+        "item": "apple"
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's count toy animals in a parade.",
+        "offscreen": "Animal train and bear line"
+      }
+    ]
+  }
+}

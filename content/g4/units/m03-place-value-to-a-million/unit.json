@@ -1,0 +1,94 @@
+{
+  "id": "g4-m03",
+  "number": 3,
+  "title": "Place value to a million",
+  "theme": "Read and write numbers up to a million with digits, number names and expanded form, see that each place is worth ten times the place to its right, compare big numbers with >, = and <, and round them to any place.",
+  "lessons": ["g4-m03-l01", "g4-m03-l02", "g4-m03-l03", "g4-m03-l04", "g4-m03-l05", "g4-m03-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g4-m03-check-01",
+      "prompt": "Write 507,036. Say: 'Read this number aloud.' Then say: 'Write eighty-four thousand, nine hundred two with digits.'",
+      "lookFor": "Five hundred seven thousand, thirty-six, and 84,902, with the comma in the right place and the zero kept in 84,902.",
+      "ifNotYet": "Revisit g4-m03-l01. For a week, read one big number a day by covering the ones period, and write one number name with digits on blanks. Then ask again on a new day.",
+      "standards": ["4.NBT.A.2"],
+      "lessons": ["g4-m03-l01"]
+    },
+    {
+      "id": "g4-m03-check-02",
+      "prompt": "Write 3,300. Point to each 3. Say: 'What is each 3 worth? How many times as much is the left 3 worth as the right 3?'",
+      "lookFor": "3,000 and 300. The left 3 is worth ten times as much, because it is one place to the left and ten 300s make 3,000.",
+      "ifNotYet": "Revisit g4-m03-l02. Play Times Ten Slide from this unit's activities for a week, saying how many times as much each digit is worth after each slide. Then ask again.",
+      "standards": ["4.NBT.A.1"],
+      "lessons": ["g4-m03-l02"]
+    },
+    {
+      "id": "g4-m03-check-03",
+      "prompt": "Say: 'Round 28,513 to the nearest thousand. Round 6,481 to the nearest thousand.'",
+      "lookFor": "29,000, because 28,513 is past 28,500, and 6,000, because 6,481 is before 6,500.",
+      "ifNotYet": "Revisit g4-m03-l05. Round two numbers a day for a week on a paper number line, labeling both ends and halfway first. Then ask again.",
+      "standards": ["4.NBT.A.3"],
+      "lessons": ["g4-m03-l05"]
+    },
+    {
+      "id": "g4-m03-check-04",
+      "prompt": "Write 409,512 ___ 410,000 and 72,350 ___ 72,305. Say: 'Write >, = or < in each blank. How do you know?'",
+      "lookFor": "409,512 < 410,000 (0 ten thousands is less than 1) and 72,350 > 72,305 (5 tens is more than 0 tens). Your child names the place that decides.",
+      "ifNotYet": "Revisit g4-m03-l04. Play Place Value Race from this unit's activities for a week, saying which place decided each round. Then ask again.",
+      "standards": ["4.NBT.A.2"],
+      "lessons": ["g4-m03-l04"]
+    },
+    {
+      "id": "g4-m03-check-05",
+      "prompt": "Write 630,074 and 500,000 + 2,000 + 90 + 1. Say: 'Write the first number in expanded form. Write the second one with digits.'",
+      "lookFor": "600,000 + 30,000 + 70 + 4, and 502,091 with zeros in the ten thousands and hundreds places.",
+      "ifNotYet": "Revisit g4-m03-l03. Build numbers with arrow cards and pull them apart for a week, writing each one both ways. Then ask again.",
+      "standards": ["4.NBT.A.2"],
+      "lessons": ["g4-m03-l03"]
+    },
+    {
+      "id": "g4-m03-check-06",
+      "prompt": "Say: 'What is 400 × 10? What is 9,000 ÷ 10? What is 800 ÷ 80?'",
+      "lookFor": "4,000, 900 and 10. Your child explains with places: times 10 moves each digit one place left, divided by 10 moves it one place right, and 8 hundreds is ten times 8 tens.",
+      "ifNotYet": "Revisit g4-m03-l02. Slide digit cards on the place-value chart for a few problems a day for a week, saying the value before and after. Then ask again.",
+      "standards": ["4.NBT.A.1"],
+      "lessons": ["g4-m03-l02"]
+    },
+    {
+      "id": "g4-m03-check-07",
+      "prompt": "Say: 'Round 374,618 to the nearest hundred thousand, the nearest ten thousand and the nearest hundred.'",
+      "lookFor": "400,000, 370,000 and 374,600, each from the original number, with the two numbers it sits between.",
+      "ifNotYet": "Revisit g4-m03-l06. Play Round It, Win It from this unit's activities for a week, drawing a new place card each round. Then ask again.",
+      "standards": ["4.NBT.A.3"],
+      "lessons": ["g4-m03-l06"]
+    },
+    {
+      "id": "g4-m03-check-08",
+      "prompt": "Say: 'A stadium holds 54,926 people. Round that to the nearest ten thousand, and then to the nearest thousand.'",
+      "lookFor": "50,000 to the nearest ten thousand (before 55,000) and 55,000 to the nearest thousand (past 54,500). Your child is not thrown that one rounds down and the other rounds up.",
+      "ifNotYet": "Revisit g4-m03-l05 and g4-m03-l06. For a week, round one number a day to two places, starting from the original number each time. Then ask again.",
+      "standards": ["4.NBT.A.3"],
+      "lessons": ["g4-m03-l05", "g4-m03-l06"]
+    },
+    {
+      "id": "g4-m03-check-m1",
+      "prompt": "Say: 'Round 46,820 and 45,190 to the nearest thousand, and compare the rounded numbers with > or <. Then compare the exact numbers.'",
+      "lookFor": "47,000 > 45,000, and 46,820 > 45,190, because 6 thousands is more than 5 thousands.",
+      "ifNotYet": "Revisit g4-m03-l04 and g4-m03-l05. For a week, round two numbers a day and compare both the rounded and the exact numbers. Then try the item again.",
+      "standards": ["4.NBT.A.2", "4.NBT.A.3"],
+      "lessons": ["g4-m03-l04", "g4-m03-l05"]
+    },
+    {
+      "id": "g4-m03-check-m2",
+      "prompt": "Say: 'What is 3,700 × 10? Explain how the digits moved. Then round your answer to the nearest ten thousand.'",
+      "lookFor": "37,000, because each digit moves one place to the left and is worth ten times as much. 37,000 rounds to 40,000, because it is past 35,000.",
+      "ifNotYet": "Revisit g4-m03-l02 and g4-m03-l05. For a week, slide one number a day on the place-value chart with × 10, then round the new number on a paper number line. Then try the item again.",
+      "standards": ["4.NBT.A.1", "4.NBT.A.3"],
+      "lessons": ["g4-m03-l02", "g4-m03-l05"]
+    }
+  ]
+}

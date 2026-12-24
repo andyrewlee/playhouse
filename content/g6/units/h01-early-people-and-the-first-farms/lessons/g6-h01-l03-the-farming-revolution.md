@@ -1,0 +1,210 @@
+# The farming revolution
+
+## Purpose
+
+Your child will see how wild plants slowly became crops without anyone planning it, and connect farming to the bigger story around it: the end of the ice age, settled villages, more people and new problems. They will sort what changed and what stayed the same.
+
+## Understand it first
+
+For almost all of human history, people ate what they hunted, fished and gathered. We call them **foragers**. Then, starting about 11,000 years ago in the **Fertile Crescent** (an arc of land in today's Middle East), people began to plant seeds and keep animals. Farming also began separately in other places, including China, New Guinea, Mexico and the Andes. Nobody carried the idea to all of them.
+
+Why then? Historians don't agree on one cause. The ice age had ended, and the climate had become warmer and steadier. Some foragers were already living in villages, where wild foods were rich. A growing village can't easily pack up and leave when food runs short. Growing a little extra may have been a small help at first, not a grand plan.
+
+Picture lending a neighbor a hand on Saturdays. Next year they count on it. Later you can't stop without causing trouble. Farming seems to have worked that way. Fields feed more people, so there are more people, so you need the fields.
+
+**Domestication** is the slow change in a plant or animal that lives with people. Wild wheat drops its seeds when ripe. A few odd plants hold on to theirs. Those are the ones that end up in your basket, and in next year's field. Your child will act this out with pennies and beans.
+
+Was farming a good thing? It fed far more people and made towns possible. But many early farmers were shorter than foragers, had worse teeth, worked hard in new ways and caught more diseases. Both things are true.
+
+**What many adults get wrong:** that somebody clever invented farming and life got better at once. In the Fertile Crescent, the change in wheat and barley took thousands of years. No one alive at the time saw a revolution. We use the word because of how much came after.
+
+## Prep
+
+About 10 minutes.
+
+- 30 pennies, or any coins with two different sides, 50 dry beans, a cup and a large plate for the field.
+- Copy the 8 cards from Day 1, Step 5 onto slips.
+- The world map from the last lesson.
+- A slice of bread or a tortilla for the hook.
+
+## Questions to ask
+
+- **Warm-up:** "If the shops closed for a month, what could you find to eat within a day's walk?"
+- **Ask, don't tell:** "Did anybody choose that?" "What did that lead to?" "Is this new, or was it there before?"
+- **If your child is stuck:** "What did they eat the year before? Where did it come from?"
+- **When they get it right:** "What if the ice age had lasted 5,000 years longer? What might be different today?"
+- **Come back to it:** When you cook: "Is this a wild food or a farmed one? What do you think the wild one looked like?"
+
+## Day 1: Explore
+
+### Step 1. Hook: bread with no farmers (6 min)
+
+**Do:** Put the bread on the table. Tell your child that diggers in Jordan found burned crumbs of flatbread in an old fireplace. The crumbs are about 14,400 years old, and farming there began about 4,000 years *later*.
+
+**Say:** "Then who grew the wheat?"
+
+**Your child:** May decide that the date is wrong. "Good thinking, but it was checked. Is there wheat that nobody grows?" Foragers gathered wild grain, ground it and baked it. "So if they already had bread, why bother with farming?" Leave that open.
+
+### Step 2. Predict: two kinds of wheat (5 min)
+
+**Do:** Put 16 pennies and 2 beans on the plate. Pennies are ordinary wild wheat, whose ripe seeds shake loose. Beans are rare plants that hold on to their seeds.
+
+**Say:** "You'll gather, eat some and sow the rest, year after year. What do you think will happen to the 2 beans?"
+
+**Your child:** Often says they'll be eaten or stay rare. Write the guess down.
+
+### Step 3. Test: four harvests (14 min)
+
+**Do:** Each year has three moves.
+
+1. *Harvest.* Shake all the pennies in the cup and tip them out. Tails fell on the ground before you came, so take them away. Heads are gathered. All the beans are gathered.
+2. *Sow.* For every penny and bean you gathered, put two in the field.
+3. *Record.* Write the year and the number of each.
+
+The beans go 2, 4, 8, 16, 32. The pennies jump about, but usually stay near where they began.
+
+**Say:** "Is the farmer choosing the beans on purpose? Then what is doing the choosing?"
+
+**Your child:** Usually says "No, they just don't fall off." That is the whole idea. Add: "Our wheat changed in four years. The real thing took more like 3,000. What did we leave out?" Real farmers gathered in different ways, and wild plants kept mixing in.
+
+### Step 4. Map: more than one beginning (7 min)
+
+**Do:** On the world map, mark where farming began separately: Fertile Crescent (wheat, barley, lentils, goats and sheep), China (rice, millet), New Guinea (taro, bananas), Mexico (squash, then maize) and the Andes (potatoes, llamas).
+
+**Say:** "These people never met. Why might they all have started within a few thousand years, after a couple of hundred thousand years of not farming?"
+
+**Your child:** "Somebody told them" is common. Point to the oceans. The better link is the one they share: the ice age had ended.
+
+### Step 5. Sort: change or continuity? (13 min)
+
+**Do:** Explain that **continuity** means something that goes on as before. Your child sorts the cards into *change*, *continuity* and *some of each*, and gives a reason for each one.
+
+*People eat plants. People own fields. People tell stories by the fire. Families stay in one place all year. People hunt. Villages store a year of grain. Goats live with people. People bury their dead with care.*
+
+**Say:** "Which card could you argue two ways?"
+
+**Your child:** Puts hunting under *stopped*. Farmers went on hunting for a long time, so it is some of each. Staying put is tricky too, since some foragers already did. Have them write one sentence for a change and one for a continuity.
+
+## Reading passage
+
+### What the Toes Knew
+
+Beside the Euphrates River, in what is now northern Syria, there used to be a low mound of earth called Abu Hureyra. In the early 1970s, archaeologists had to work there fast. A dam was being built, and soon the whole place would be at the bottom of a lake. They dug for two seasons and carried away boxes of seeds, animal bones and human skeletons. Then the water came up.
+
+It took them many years to study what was in those boxes. They had been lucky. Abu Hureyra held two villages, one on top of the other, and between them lay one of the biggest changes in human history.
+
+The people of the lower village were foragers. They gathered wild plants and hunted, and the land was so rich that they seem to have lived there all year round. The people of the upper village, who came later, were farmers. There were many more of them.
+
+You might expect the farmers' bones to look healthier. A scientist named Theya Molleson examined them closely and noticed something odd about the feet. In many skeletons the big toes had been bent up and back so often that the joints had changed shape. The knees showed signs of strain, and so did the lower backs. What could do that to a person?
+
+Try it. Kneel on the floor with your toes tucked under you, lean forward, and push your hands away from you and back again. That was how grain was turned into flour. You knelt at a stone called a saddle quern and rubbed the grain with another stone, over and over. A family needed flour every day, so somebody knelt every day, perhaps for hours. Most of the skeletons with these marks seem to have been women. It looks as if grinding was mainly their job, though scientists can't be certain.
+
+The teeth told a story as well. Bits of grit came off the stones and got into the bread. Year after year, people chewed it, and their teeth wore down.
+
+So why didn't they stop? By then it was probably too late. Wild food within walking distance could feed a small village. It could not feed a large one. Fields could. Every new mouth made the fields more necessary, and every good harvest meant that more children lived. No one had decided to swap one life for another. Their great-great-grandparents had scattered some extra seed, and here they were.
+
+Farming brought things that nobody would want to give back. There was grain in store for the winter. Old people didn't have to walk all day. Later there would be towns, potters, builders and, one day, people who could write all this down. It brought sore toes, too, and more sickness, and somebody to say, "That field is mine."
+
+Next time you tear a piece of bread, you might think of them. They ground the flour for some of the first loaves ever made from fields that people had planted on purpose, and their toes remember it.
+
+## Day 2: Read and explain
+
+### Step 1. Remember: the beans took over (5 min)
+
+**Do:** Set out 2 beans and 16 pennies again, but don't play.
+
+**Say:** "Explain to me what happened, as if I had missed it."
+
+**Your child:** May say "the farmers picked the best ones." Ask, "Did they choose? What did the tails do?"
+
+### Step 2. Read: What the Toes Knew (14 min)
+
+**Do:** Take turns. Stop after "What could do that to a person?" and let your child guess. Then both of you kneel and try the grinding move for one minute.
+
+**Say:** "Now read on. Which clue told them it was a daily job and not a bad accident?"
+
+**Your child:** Groans, which helps. Look for "It was in many skeletons, and in the toes, knees and backs."
+
+### Step 3. Connect: a chain with branches (12 min)
+
+**Do:** Write *Ice age ends* on the left of a page and *Towns* on the right. Your child fills in between them, with arrows, using at least five of these: *wild grain spreads, people settle, seeds are sown, more children live, food is stored, more disease, need more fields*.
+
+**Say:** "Read me each arrow as 'so'. Is there any arrow that goes back round?"
+
+**Your child:** Finds the loop: more fields, more people, more fields. Ask, "Which arrows are we sure about, and which are our best idea?"
+
+### Step 4. Write: revolution or not? (14 min)
+
+**Do:** Your child writes a paragraph: *Is "revolution" a good word for the start of farming?* It needs a claim, one change, one continuity, and evidence from the seed game or Abu Hureyra.
+
+**Say:** "You can say yes, no or partly. I only mind about your reasons."
+
+**Your child:** May write only about good changes. "What would the toes say?"
+
+## Day 3: Show what you know
+
+Clear the table of the chain and the cards. Tell your child that a guess with a reason is better than a blank.
+
+1. What is a forager?
+2. How do wild wheat and farmed wheat differ in what happens to the ripe seeds?
+3. In the seed game, nobody picked out the beans. Why did the beans win anyway?
+4. How do scientists know that farming began in several places and not just one? Give one reason.
+5. Write *change*, *continuity* or *both* for each, as farming began: storing a year of food, hunting, caring for the dead, owning fields.
+6. What did the bones of Abu Hureyra show about farm work? Give two clues.
+7. Draw a loop with at least three arrows that shows why it was hard to stop farming once a village had grown.
+8. In a made-up valley, people fish in a rich river and live there all year. The river moves away. Some families leave, and some plant beans. Link three events to explain how this valley might look 500 years later. Say one thing that probably stays the same.
+
+**Answer key:** 1. Someone who lives by hunting, fishing and gathering wild food. 2. Wild seeds fall from the plant when ripe; farmed wheat holds on to them until people harvest it. 3. All the beans were gathered and sown each year, while about half the pennies fell and were lost, so the beans' share kept growing. 4. Such as different crops in each place, or no contact across oceans. 5. Change; both (it went on, but mattered less over time); continuity; change. 6. Two of: bent toe joints, strained knees, strained lower backs, teeth worn by grit. 7. Such as: more food, more people live, more food is needed, more fields. 8. Three linked events, such as less fish, so more beans are planted, so people store food and the village grows; staying the same: such as telling stories, some fishing, burying the dead.
+
+## If your child needs more support
+
+- Play the seed game with 8 pennies and 1 bean, and stop after each year to ask, "Out of all the plants, are there more beans than last year?"
+- Sort only four cards, two clear changes and two clear continuities.
+- Tell the chain of events aloud before writing it, joining every pair with "so".
+
+## If your child is ready for more
+
+- After each harvest, work out what percentage of the field is beans. Graph it. When does it pass 50%? What shape is the curve?
+- Try to make the beans lose. What if the farmer picks seeds up off the ground? What if new wild plants blow in each year? Change one rule and test it.
+- "Would you rather have been a forager 12,000 years ago or an early farmer?" Build the case for the side you *don't* agree with.
+
+## Common mistakes and fixes
+
+- **"Farming was invented, like the light bulb."** Stories like to have one hero. Ask your child to point to the exact year in the seed game when the wild wheat became a crop. There isn't one.
+- **"Foragers were always starving."** We picture ourselves in a wood with no lunch. Foragers were experts, and some places were so rich that people settled down without farming. Go back to the 14,400-year-old crumbs.
+- **"Everything changed."** New things catch the eye. Pick any card about family, stories or grief and ask, "Did a farmer's child need this too?"
+
+## Quick check
+
+1. "Which came first in the Fertile Crescent, bread or farming? How can that be?" **Answer:** Bread; people gathered and ground wild grain
+2. "Name one thing going on in the world that may help explain why farming began when it did." **Answer:** The ice age had ended and the climate was warmer and steadier
+3. "Tell me one change and one thing that stayed the same when people began to farm." **Answer:** Such as owning fields; still burying the dead with care
+4. "Name a way that farming helped people and a way it hurt them." **Answer:** Such as food for more people; harder work, worse teeth or more disease
+
+**Mastery:** 3 of 4 correct, including question 3. If not yet, sort two household changes (a new phone, a new baby) into what changed and what stayed the same, then go back to the cards.
+
+## Hands-on activities
+
+### Feast or Field (20 min)
+
+**You need:** a die, 40 beans, paper
+
+Both players start with 6 beans of food and a village of 2 people. A turn is one year. First choose *forage* or *farm*. Forage: roll and take that many beans. Farm: sow 2 of your beans, then roll. On a 1 the crop fails and you get nothing. On anything else take 3 times the number of fields you own (sowing makes your first field, and each later year of farming adds another, up to 4). Then every person eats 1 bean. If you can't feed someone, they move away. If you have 6 or more left, a new person joins. After 8 years, the larger village wins. Then talk: when did you stop being able to go back to foraging?
+
+### One-Minute Flour (10 min)
+
+**You need:** two clean, flat-sided stones or a mortar and pestle, a spoon of uncooked rice or wheat, a sieve
+
+Grind for one minute each and sieve the result. How much flour did you make? Estimate how long it would take to make a cupful. Don't eat it, because of the grit.
+
+## Connect to life
+
+Look for the tame and the wild at the store. Nearly everything there has been changed by people saving seeds, from fat strawberries to seedless grapes. Then think of something your family "can't go back from", such as a phone or a car. Who decided that? Was there one day when it happened?
+
+## Sources
+
+- The Eloquent Bones of Abu Hureyra, Theya Molleson, Scientific American, https://www.scientificamerican.com/article/the-eloquent-bones-of-abu-hureyra/
+- Bread predates agriculture by 4,000 years, University College London, https://www.ucl.ac.uk/news/2018/jul/bread-predates-agriculture-4000-years
+- The Development of Agriculture, National Geographic Education, https://education.nationalgeographic.org/resource/development-agriculture/
+- Geographic mosaics and changing rates of cereal domestication, National Library of Medicine, https://pmc.ncbi.nlm.nih.gov/articles/PMC5665816
+- First European farmers' heights did not meet expectations, Penn State University, https://www.psu.edu/news/research/story/first-european-farmers-heights-did-not-meet-expectations

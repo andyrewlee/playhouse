@@ -1,0 +1,133 @@
+{
+  "id": "k1-u06-m5",
+  "order": 5,
+  "title": "One More, One Less",
+  "strand": "math",
+  "domain": "operations",
+  "week": 23,
+  "standards": ["K.OA.A.1", "K.CC.B.4.c"],
+  "skills": ["oa-add-subtract-meaning", "cc-one-more"],
+  "objective": "Adds or takes away one toy from a set of 1 to 3 and says whether there are more or fewer now.",
+  "objectiveChild": "Two cars in the tunnel. Beep! One more drives in. Are there more cars now, or fewer?",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "4 small toy cars or counters (to print)",
+    "a shoebox or towel for a tunnel",
+    "4 feeling faces",
+    "the One More, One Less page (to print)"
+  ],
+  "manipulatives": ["counters"],
+  "vocabulary": ["one more", "one less", "more", "fewer", "all gone"],
+  "review": ["k1-u02-m4", "k1-u03-m3"],
+  "prerequisites": ["k1-u02-m4", "k1-u03-m3", "k1-u04-m2"],
+  "checks": [
+    {
+      "id": "k1-u06-m5-check",
+      "prompt": "In a review session next week, play three tunnel or What Changed? rounds: 2 and one more, 3 and one less, 1 and one more. After each, ask More or fewer now?",
+      "lookFor": "your child says or shows \"more\" or \"fewer\" correctly in at least 2 of the 3 rounds, with no help. Pointing, fingers or matching your line count.",
+      "ifNotYet": "Not yet looks like: your child guesses, or gives the same answer every time. If not yet, play with 1 and 2 cars in full view for a few days. The skill is secure only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.",
+      "standards": ["K.OA.A.1", "K.CC.B.4.c"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u06-m5.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "One More, One Less",
+        "skill_ids": ["oa-add-subtract-meaning", "cc-one-more"],
+        "instruction_for_parent": "Each box shows a few vehicles. Your child adds one counter or takes one away, as you say, then tells you: more or fewer?",
+        "layout": "sequence",
+        "items": [
+          {"pictures": ["car"], "start": 2, "change": "one more", "task": "add one, say more"},
+          {
+            "pictures": ["boat"],
+            "start": 3,
+            "change": "one less",
+            "task": "take one away, say fewer"
+          },
+          {"pictures": ["bus"], "start": 1, "change": "one more", "task": "add one, say more"},
+          {
+            "pictures": ["truck"],
+            "start": 1,
+            "change": "one less",
+            "task": "take one away: all gone!"
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. Today: one more and one less. Drive one more toy car into a tunnel first.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Two cars. Beep! One more came.",
+        "hints": [
+          "Let's watch again.",
+          "Look, one more car drives in.",
+          "One more! Now there are more cars."
+        ],
+        "praise": "One more came. Now there are more!",
+        "parentCard": "Say it with your child: one more!",
+        "show": {"picture": "cars-2-plus-1"}
+      },
+      {
+        "type": "choose",
+        "say": "One more came. Tap the cars now.",
+        "hints": [
+          "Hmm, let's watch again.",
+          "One more came, so there are more.",
+          "These are the cars now. Tap them."
+        ],
+        "praise": "Yes! One more car made more.",
+        "parentCard": "Ask: More or fewer now?",
+        "options": [{"picture": "cars-3"}, {"picture": "cars-2"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "One boat sailed away. Tap the boats now.",
+        "hints": [
+          "Hmm, let's watch again.",
+          "One went away, so there are fewer.",
+          "These are the boats now. Tap them."
+        ],
+        "praise": "One sailed away. Now there are fewer boats.",
+        "parentCard": "Wave bye-bye to the boat together.",
+        "options": [{"picture": "boats-2"}, {"picture": "boats-3"}],
+        "answer": 0
+      },
+      {
+        "type": "show",
+        "say": "More or fewer now? Tell your grown-up.",
+        "hints": ["Let's watch again.", "One more bus came.", "One more makes more. Say more!"],
+        "praise": "More! You saw one more bus come.",
+        "parentCard": "Thumbs-up for more, or for showing it.",
+        "show": {"picture": "bus-1-plus-1"}
+      },
+      {
+        "type": "count",
+        "say": "Two cars, then one more came. How many cars now?",
+        "hints": [
+          "Is that more or fewer than two?",
+          "Let's count them. One, two... what comes next?",
+          "One, two, three. Three cars! Tap 3."
+        ],
+        "praise": "One more than two is three!",
+        "parentCard": "Ask: More or fewer than before?",
+        "picture": "car",
+        "count": 3,
+        "arrangement": "line",
+        "options": [2, 3, 4],
+        "answer": 3
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's play What Changed? with real cars.",
+        "offscreen": "What Changed?"
+      }
+    ]
+  }
+}

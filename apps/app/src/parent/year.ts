@@ -1,0 +1,183 @@
+/**
+ * The family's school year in the app: the shared plan (`@playhouse/curriculum` school.ts) over this
+ * device's course, settings and log, with the words and addresses the pages show. Pure functions.
+ */
+import {
+	childOf,
+	childTracks,
+	doneKeys,
+	doneLessons,
+	schoolDayOf,
+	schoolWeekOf,
+	stepName,
+	SUBJECTS_APART,
+	type Child,
+	type CourseLesson,
+	type CourseLevel,
+	type LevelId,
+	type LogEntry,
+	type SchoolDay,
+	type Step,
+	type SubjectApart,
+	type Track,
+} from "@playhouse/curriculum"
+import { COURSE, courseLesson, courseLevel, courseUnit } from "../course/data"
+import { fillText } from "../course/personalize"
+import { dayOf, type Attempt } from "../engine/mastery"
+import type { Played } from "../engine/played"
+import type { Settings } from "../engine/settings"
+import { setupOf } from "../state/setup"
+
+export type { SchoolDay } from "@playhouse/curriculum"
+
+export interface Family {
+	readonly settings: Settings
+	readonly attempts: readonly Attempt[]
+	readonly played: Played
+	readonly log: readonly LogEntry[]
+}
+
+/** The outline of each subject's own grade, where it isn't the child's. */
+export const subjectsApart = (settings: Settings): Child["apart"] => {
+	const { subjects } = setupOf(settings)
+	if (!subjects) return undefined
+	const out: { -readonly [S in SubjectApart]?: CourseLevel } = {}
+	for (const s of SUBJECTS_APART) {
+		const level = subjects[s] && courseLevel(subjects[s])
+		if (level) out[s] = level
+	}
+	return out
+}
+
+const childFor = ({ settings, attempts, played, log }: Family): Child => ({
+	...childOf(
+		settings.current.level,
+		{ settings: { setup: setupOf(settings) }, attempts, played, log },
+		dayOf,
+	),
+	apart: subjectsApart(settings),
+})
+
+/** The course's level the family is on. */
+const levelFor = (family: Family) => {
+	const level = courseLevel(family.settings.current.level)
+	if (!level) throw new Error(`No level ${family.settings.current.level}`)
+	return level
+}
+
+/** The level's tracks, without the optional extras, from where a placement put each strand. */
+export function levelTracks(level: LevelId, settings?: Settings): Track[] {
+	const found = courseLevel(level)
+	if (!found) return []
+	if (!settings) return childTracks(found, {})
+	return childTracks(found, {
+		strands: setupOf(settings).strands,
+		apart: level === settings.current.level ? subjectsApart(settings) : undefined,
+	})
+}
+
+/** The lessons of the child's year when a subject comes from another grade; undefined when none does. */
+export const yearLessons = (settings: Settings): CourseLesson[] | undefined => {
+	if (!subjectsApart(settings)) return undefined
+	const ids = new Set(
+		levelTracks(settings.current.level, settings).flatMap((t) =>
+			t.steps.flatMap((s) => s.lessonId ?? []),
+		),
+	)
+	return [...ids].flatMap((id) => courseLesson(id) ?? [])
+}
+
+/** Lessons of a level the family marked done on every one of their days. */
+export const markedLessons = (
+	level: LevelId,
+	settings: Settings,
+	log: readonly LogEntry[],
+): ReadonlySet<string> => {
+	const tracks = levelTracks(level, settings)
+	return doneLessons(tracks, doneKeys(tracks, log))
+}
+
+/** Lessons with something played or answered before `day`, outside the Review game. */
+export const touchedBefore = (
+	attempts: readonly Attempt[],
+	played: Played,
+	day: string,
+): ReadonlySet<string> => childOf("k1", { attempts, played }, dayOf).touchedBefore(day)
+
+/** Today's list, what to do now, what could come next and what to read tonight. */
+export const schoolDay = (family: Family, today: string): SchoolDay =>
+	schoolDayOf(levelFor(family), childFor(family), today)
+
+/** What the child's home offers first: today's next lesson with something on screen. */
+export function nextOnScreen(day: SchoolDay): Step | undefined {
+	const steps = [
+		...day.plan.blocks.flatMap((b) => (b.kind === "step" && !b.done ? [b.step] : [])),
+		...day.more,
+	]
+	return steps.find((s) => s.lessonId && hasScreens(s))
+}
+
+/** The app's part of a lesson is on its last day, after the teaching; before Kindergarten, on any of its days. */
+export const hasScreens = (step: Step): boolean =>
+	(step.session === step.sessions || step.track === "lessons") &&
+	(courseLesson(step.lessonId ?? "")?.interactive?.screens.length ?? 0) > 0
+
+/** Where a step is taught: its lesson at that day, or the unit's check. */
+export function stepPath(step: Step): string {
+	if (step.ready) return `check/${step.ready}`
+	if (!step.lessonId) return `unit/${encodeURIComponent(step.unitId)}?at=checks`
+	const lesson = `lesson/${encodeURIComponent(step.lessonId)}`
+	return step.sessions > 1 ? `${lesson}?at=day-${step.session}` : lesson
+}
+
+export const stepTitle = (step: Step, name = ""): string =>
+	fillText(stepName(step, courseLesson(step.lessonId ?? ""), courseUnit(step.unitId)), name)
+
+/** The strand of a lesson or a unit, for the record's subjects. */
+export const strandOfId = (id: string): string | undefined =>
+	courseLesson(id)?.strand ?? COURSE.units.get(id)?.lessons[0]?.strand
+
+export interface PlannedDay {
+	readonly day: string
+	readonly label: string
+	readonly isToday: boolean
+	readonly isPast: boolean
+	/** What was marked done or played that day, by lesson or unit check, once each. */
+	readonly done: ReadonlyArray<{ readonly title: string; readonly path: string }>
+	readonly planned: ReadonlyArray<{ readonly title: string; readonly path: string }>
+}
+
+const LABELS = ["Mon", "Tue", "Wed", "Thu", "Fri"]
+
+/** Monday to Friday of this week (next week on a weekend): what was done, and what is planned from today on. */
+export function schoolWeek(family: Family, today: string, name = ""): PlannedDay[] {
+	const level = levelFor(family)
+	const link = (step: Step) => ({ title: stepTitle(step, name), path: stepPath(step) })
+	return schoolWeekOf(level, childFor(family), today).map((d, i) => {
+		const seen = new Map(d.done.map((s) => [s.lessonId ?? s.key, link(s)] as const))
+		for (const [id, p] of Object.entries(family.played)) {
+			const lesson = p.last === d.day && !seen.has(id) ? courseLesson(id) : undefined
+			if (lesson?.level === level.id)
+				seen.set(id, {
+					title: fillText(lesson.title, name),
+					path: `lesson/${encodeURIComponent(id)}`,
+				})
+		}
+		return {
+			day: d.day,
+			label: LABELS[i] ?? "",
+			isToday: d.isToday,
+			isPast: d.isPast,
+			done: [...seen.values()],
+			planned: d.planned.map(link),
+		}
+	})
+}
+
+/** "2 hours 55 minutes", "45 minutes". */
+export function duration(minutes: number): string {
+	const h = Math.floor(minutes / 60)
+	const m = Math.round(minutes % 60)
+	const part = (n: number, word: string) => (n ? `${n} ${word}${n === 1 ? "" : "s"}` : "")
+	return [part(h, "hour"), part(m, "minute")].filter(Boolean).join(" ") || "0 minutes"
+}

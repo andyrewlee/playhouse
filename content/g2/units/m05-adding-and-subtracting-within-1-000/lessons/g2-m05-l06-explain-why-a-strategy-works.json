@@ -1,0 +1,171 @@
+{
+  "id": "g2-m05-l06",
+  "order": 6,
+  "title": "Explain why a strategy works",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.NBT.B.9", "2.NBT.B.7", "MP3"],
+  "objective": "Your child explains why adding and subtracting strategies work, using hundreds, tens and ones and the rules of adding: you can add in any order, you can move an amount from one number to the other, and adding checks subtracting. They use these ideas to make problems easier, such as 298 + 145 = 300 + 143, and to find and explain other people's mistakes.",
+  "objectiveChild": "I can explain why my way of adding or taking away works.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "Index cards",
+    "The paper place-value pieces",
+    "A ruler",
+    "A strip of paper about as long as your finger",
+    "Sticky notes",
+    "A pencil and paper"
+  ],
+  "vocabulary": [
+    {
+      "word": "strategy",
+      "meaning": "A way of solving a problem. Jumping on a number line is one strategy."
+    },
+    {
+      "word": "explain",
+      "meaning": "To tell why something is true, so someone else understands it too."
+    },
+    {
+      "word": "friendly number",
+      "meaning": "A number that is easy to work with, such as 300 or 500."
+    }
+  ],
+  "prerequisites": ["g2-m05-l05", "g2-m05-l04"],
+  "checks": [
+    {
+      "id": "g2-m05-l06-c1",
+      "prompt": "Write 298 + 145. Say: 'Change this to an easier sum with a friendly number. Then tell me why your new sum has the same answer.'",
+      "lookFor": "300 + 143 = 443, with a reason such as 'I moved 2 from the 145 to the 298, so the total didn't change.'",
+      "ifNotYet": "Show the move with pieces: build both numbers, slide 2 ones from one to the other, and count both piles. Do one a day for a week.",
+      "standards": ["2.NBT.B.9", "2.NBT.B.7"],
+      "milestone": "All checks right on one day, each with a clear reason."
+    },
+    {
+      "id": "g2-m05-l06-c2",
+      "prompt": "Write 561 - 237 = 324. Say: 'Is this right? Check it by adding. Why does adding check taking away?'",
+      "lookFor": "324 + 237 = 561, so it is right. Your child says that the part taken away and the part left make the whole again.",
+      "ifNotYet": "Build a number, take some away, then put it back, for a week. Say: 'What's left and what we took make what we started with.'",
+      "standards": ["2.NBT.B.9"],
+      "milestone": "All checks right on one day, each with a clear reason."
+    },
+    {
+      "id": "g2-m05-l06-c3",
+      "prompt": "Say: 'Max added 375 + 248 and got 513. Tell me what Max forgot, using hundreds, tens and ones.'",
+      "lookFor": "The answer is 623. Max did not add the new ten made from 13 ones, or the new hundred made from 12 tens.",
+      "ifNotYet": "Do Max's sum with pieces beside the written one, and point to each trade as it happens. Then try another of Max's sums.",
+      "standards": ["2.NBT.B.9", "2.NBT.B.7"],
+      "milestone": "All checks right on one day, each with a clear reason."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m05-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Explain why a strategy works",
+        "instructions_parent": "Your child solves each problem using the way named in brackets, then writes a reason or tells it to you. If writing is slow, let them say the reasons aloud and you write a few words.",
+        "items": [
+          {"type": "problem", "text": "Femi has 199 stamps and gets 245 more. How many? 199 + 245 = ___ (make a friendly number first)", "answer": "none", "work": 0.6},
+          {"type": "problem", "text": "398 + 127 = ___ (make a friendly number first)", "answer": "none", "work": 0.6},
+          {"type": "problem", "text": "503 - 298 = ___ (move both numbers)", "answer": "none", "work": 0.6},
+          {"type": "problem", "text": "Noor's school has 612 children. 199 are on a zoo trip. How many are at school? 612 - 199 = ___ (move both numbers)", "answer": "none", "work": 0.6},
+          {"type": "problem", "text": "Is 150 + 430 the same as 430 + 150? Why?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "245 + 130 + 255 = ___. Which two did you add first, and why is that allowed?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Carmen had 732 cents, spent 158 and says 574 are left. Check by adding: is she right?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Check by adding: is 640 - 275 = 475 right? If not, fix it.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Max says 375 + 248 = 513. Explain Max's mistake.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Explain why 400 - 1 = 399, using hundreds, tens and ones.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Move 2 from 145 over to 298, and the sum stays the same. 298 plus 145 is the same as 300 plus 143.",
+        "show": {"text": "298 + 145 = 300 + 143"}
+      },
+      {
+        "type": "choose",
+        "say": "Which sum has the same answer as 298 + 145?",
+        "options": [{"text": "300 + 147"}, {"text": "290 + 145"}, {"text": "300 + 143"}],
+        "answer": 2,
+        "hints": [
+          "Move 2 from 145 over to 298. What does 298 become?",
+          "If 145 gives away 2, how much does it have left?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 298 plus 145?",
+        "a": 298,
+        "b": 145,
+        "op": "+",
+        "options": [433, 443, 453],
+        "answer": 443,
+        "hints": [
+          "Make 298 into a friendly hundred first. How much does it need?",
+          "Take that much from 145. Now add the hundreds, then the tens and ones."
+        ],
+        "praise": "You made a friendly number and kept the total the same."
+      },
+      {
+        "type": "choose",
+        "say": "Ana says 236 + 400 has the same answer as 400 + 236. Is Ana right?",
+        "options": [
+          {"text": "Yes, adding in a different order gives the same total"},
+          {"text": "No, the bigger number has to go first"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Build both sums with pieces. Do you have the same pieces each time?",
+          "Add each one. Do you get the same total both times?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ben did 561 take away 237 and got 324. Which sum checks Ben's answer?",
+        "options": [{"text": "324 + 561"}, {"text": "324 + 237"}, {"text": "561 + 237"}],
+        "answer": 1,
+        "hints": [
+          "Adding undoes taking away. Which two numbers should add up to 561?",
+          "What is left after taking away, and what was taken away? Put those two together."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 503 take away 298?",
+        "a": 503,
+        "b": 298,
+        "op": "-",
+        "options": [205, 215, 305],
+        "answer": 205,
+        "hints": [
+          "Add 2 to both numbers: 505 take away 300. Is that easier?",
+          "Take away 3 hundreds from 505. What is left?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Max added 375 + 248 and wrote 513. What did Max forget?",
+        "options": [
+          {"text": "To add the hundreds"},
+          {"text": "The new ten and the new hundred"},
+          {"text": "Nothing, Max is right"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Add the ones: 5 and 8. What do you do with 13 ones?",
+          "Add the tens: 7 and 4 and the new ten. Did Max write that?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You explained why each way works. That is real math thinking.",
+        "offscreen": "Solve 199 + 245 two different ways and tell a grown-up why both give the same answer."
+      }
+    ]
+  }
+}

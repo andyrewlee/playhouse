@@ -1,0 +1,156 @@
+{
+  "id": "g1-m02-l02",
+  "order": 2,
+  "title": "Add three numbers in any order",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["1.OA.A.2", "MP7"],
+  "objective": "Your child solves three-number story problems with totals up to 20 by choosing which two numbers to add first: a pair that makes 10, or a double. They write an equation with a ? for the total and explain why adding in a different order gives the same answer.",
+  "objectiveChild": "I can add three numbers in a story by finding a ten or a double first.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "20 LEGO bricks or other blocks that stack",
+    "A deck of playing cards",
+    "Crayons",
+    "Paper and a pencil",
+    "A muffin tin",
+    "3 buttons or dried beans"
+  ],
+  "vocabulary": [
+    {"word": "ten partners", "meaning": "Two numbers that make 10, like 7 and 3."},
+    {"word": "double", "meaning": "A number added to itself, like 6 + 6."},
+    {"word": "total", "meaning": "How many there are when you put all the groups together."}
+  ],
+  "prerequisites": ["g1-m02-l01"],
+  "checks": [
+    {
+      "id": "g1-m02-l02-c1",
+      "prompt": "Say: 'Pia has 6 shells, 7 rocks and 4 sticks. How many things does Pia have in all? Which two numbers did you add first?'",
+      "lookFor": "17, adding 6 and 4 first to make 10, then 7 more.",
+      "ifNotYet": "Play Ten Partner Hunt: lay out three number cards and find the two that make 10 before adding. Do five rounds a day for a week.",
+      "standards": ["1.OA.A.2"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g1-m02-l02-c2",
+      "prompt": "Say: 'Ben reads 5 pages, then 6 pages, then 5 pages. How many pages does Ben read? Write an equation.'",
+      "lookFor": "16, with 5 + 6 + 5 = 16 and the double 5 + 5 added first.",
+      "ifNotYet": "Practice doubles to 10 + 10 with fingers and counters for a week, then tell stories with a double hidden in them.",
+      "standards": ["1.OA.A.2"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g1-m02-l02-c3",
+      "prompt": "Write 3 + 8 + 7 and 3 + 7 + 8. Say: 'Do these have the same total? How do you know without adding?'",
+      "lookFor": "Yes, both are 18, because they are the same three numbers in a different order.",
+      "ifNotYet": "Make the three groups with counters, add them in one order, then slide the groups into a new order and count again.",
+      "standards": ["1.OA.A.2"],
+      "milestone": "3 of 3 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-m02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Add three numbers in any order",
+        "instructions_parent": "Read each story aloud. Your child writes an equation with a ? on the line, circles or draws a rainbow over the two numbers they add first, then writes the total in the box. Any pair is fine if the total is right.",
+        "items": [
+          {"type": "problem", "text": "Grandma's pot has 3 red, 7 yellow and 2 white tulips. How many tulips in all?\nEquation: ______________", "answer": "box"},
+          {"type": "problem", "text": "At the dog park there are 4 kids, 4 grown-ups and 5 dogs. How many in all?\nEquation: ______________", "answer": "box"},
+          {"type": "problem", "text": "Fatima has 8 stamps, 5 stickers and 2 postcards. How many things in all?\nEquation: ______________", "answer": "box"},
+          {"type": "problem", "text": "6 cookies, 6 muffins and 3 rolls are in the bakery window. How many in all?\nEquation: ______________", "answer": "box"},
+          {"type": "problem", "text": "Oskar's jar has 1 blue, 7 red and 9 green marbles. How many marbles in all?\nEquation: ______________", "answer": "box"},
+          {"type": "problem", "text": "Nalani walks the dog 5 blocks, then 8, then 5 more. How many blocks?\nEquation: ______________", "answer": "box"},
+          {"type": "problem", "text": "4 boats, 9 ducks and 6 swans are on the lake. How many in all?\nEquation: ______________", "answer": "box"},
+          {"type": "problem", "text": "A basket has 7 apples, 7 pears and 6 plums. How many fruits? Which pair did you add first?\nEquation: ______________", "answer": "box"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "You can add three numbers in any order. Look for a ten or a double first.",
+        "show": {"text": "6 + 7 + 4"}
+      },
+      {
+        "type": "choose",
+        "say": "Pia has 6 shells, 7 rocks and 4 sticks. Which two numbers make 10?",
+        "options": [{"text": "6 + 4"}, {"text": "6 + 7"}, {"text": "7 + 4"}],
+        "answer": 0,
+        "hints": [
+          "Ten partners are two numbers that make 10. Check each pair.",
+          "6 needs how many more to make 10? Is that number in the story?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Pia has 6 shells, 7 rocks and 4 sticks. How many things does Pia have in all?",
+        "options": [{"numeral": 16}, {"numeral": 17}, {"numeral": 18}],
+        "answer": 1,
+        "hints": [
+          "Add the ten partners first. Which two are they?",
+          "6 and 4 make 10. What is 10 and 7 more?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ben reads 5 pages, then 6 pages, then 5 pages. How many pages does Ben read?",
+        "options": [{"numeral": 15}, {"numeral": 17}, {"numeral": 16}],
+        "answer": 2,
+        "hints": [
+          "Two of the numbers are the same. Which ones?",
+          "5 and 5 make 10. Then add the 6 pages."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the same as 3 + 8 + 7?",
+        "options": [{"text": "3 + 8 + 8"}, {"text": "3 + 7 + 8"}, {"text": "10 + 3"}],
+        "answer": 1,
+        "hints": [
+          "Adding in a different order keeps the same three numbers. Which choice keeps all three?",
+          "Check each choice for a 3, an 8 and a 7."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A tower has 2 red cubes, 9 blue cubes and 8 yellow cubes. Which pair would you add first?",
+        "options": [{"text": "2 + 9"}, {"text": "9 + 8"}, {"text": "2 + 8"}],
+        "answer": 2,
+        "hints": [
+          "Look for ten partners. Do any two of these numbers make 10?",
+          "2 needs how many more to make 10? Is that number in the story?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A tower has 2 red cubes, 9 blue cubes and 8 yellow cubes. How many cubes are in the tower?",
+        "options": [{"numeral": 19}, {"numeral": 18}, {"numeral": 17}],
+        "answer": 0,
+        "hints": [
+          "Add the ten partners first. Which two are they?",
+          "2 and 8 make 10. What is 10 and 9 more?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Three friends bring snacks: 4 crackers, 9 crackers and 4 crackers. How many crackers in all?",
+        "options": [{"numeral": 16}, {"numeral": 17}, {"numeral": 18}],
+        "answer": 1,
+        "hints": [
+          "Is there a double here? Which two numbers are the same?",
+          "4 and 4 make 8. Now count on 9 more, or make a ten with the 9."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You picked smart pairs to add first.",
+        "offscreen": "Draw three number cards. Find a ten or a double, add those first, then add the last number."
+      }
+    ]
+  }
+}

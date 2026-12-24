@@ -1,0 +1,184 @@
+{
+  "id": "g1-m02-l06",
+  "order": 6,
+  "title": "Find the missing number in subtraction",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["1.OA.D.8", "MP7"],
+  "objective": "Your child finds the unknown number in a subtraction equation with three numbers, in any spot: 14 - ? = 6, ? - 3 = 5, the difference first, as in 5 = ? - 3, and ? = 12 - 5. They think of the matching addition fact, count up, or put the taken-away part back, and check by reading the finished equation.",
+  "objectiveChild": "I can find the missing number in a subtraction equation by thinking of an addition fact.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "14 small crackers or grapes",
+    "A cup",
+    "Masking tape and a marker",
+    "Teddy or any stuffed animal",
+    "Sticky notes",
+    "Paper and a pencil",
+    "Index cards",
+    "A small toy for each player"
+  ],
+  "vocabulary": [
+    {"word": "take away", "meaning": "Remove some from a group, shown with the minus sign."},
+    {
+      "word": "addition fact",
+      "meaning": "A plus fact you know, like 6 + 8 = 14, that can help with a take-away."
+    },
+    {"word": "whole", "meaning": "The biggest number in a take-away, the amount you start with."}
+  ],
+  "prerequisites": ["g1-m02-l05"],
+  "checks": [
+    {
+      "id": "g1-m02-l06-c1",
+      "prompt": "Write 14 - ? = 6. Say: 'What number makes this true? What addition fact helps?'",
+      "lookFor": "8, because 6 + 8 = 14. Your child reads 14 - 8 = 6 to check.",
+      "ifNotYet": "Put 14 counters out, cover some with the cup until 6 are left showing, and count the hidden ones. Then say the addition fact. Do a few a day for a week.",
+      "standards": ["1.OA.D.8"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g1-m02-l06-c2",
+      "prompt": "Write 5 = ? - 3. Say: 'What number goes in the box?'",
+      "lookFor": "8, because if you put the 3 back, 5 + 3 = 8. Your child reads it as '5 is the same as 8 take away 3'.",
+      "ifNotYet": "Put 5 counters out and 3 more under the cup. Say 'These 3 were taken away. How many were there before?' Lift the cup and count.",
+      "standards": ["1.OA.D.8"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g1-m02-l06-c3",
+      "prompt": "Write ? = 12 - 5 and 11 - ? = 4. Say: 'Find each missing number.'",
+      "lookFor": "7, then 7. Your child explains with 5 + 7 = 12 and 4 + 7 = 11, or by counting up.",
+      "ifNotYet": "Use the number path: put a finger on the smaller number and hop up to the bigger one, counting the hops.",
+      "standards": ["1.OA.D.8"],
+      "milestone": "3 of 3 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-m02-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Find the missing number in subtraction",
+        "instructions_parent": "Your child finds each missing number, writes it in the box, and reads the finished equation aloud to check that it is true. Thinking of the matching addition fact helps.",
+        "items": [
+          {"type": "equation", "expression": "9 - 4 = ___"},
+          {"type": "equation", "expression": "10 - ___ = 7", "text": "Omar had 10 grapes. 7 are left. How many did Omar eat?"},
+          {"type": "equation", "expression": "___ - 2 = 6"},
+          {"type": "equation", "expression": "15 - ___ = 9", "text": "15 kids at the pool. 9 are left. How many went home?"},
+          {"type": "equation", "expression": "___ = 13 - 6"},
+          {"type": "equation", "expression": "4 = ___ - 5"},
+          {"type": "equation", "expression": "17 - ___ = 8"},
+          {"type": "equation", "expression": "___ - 7 = 10", "text": "Ingrid gave away 7 cards and has 10 left. How many before?"},
+          {"type": "equation", "expression": "6 = 14 - ___", "text": "14 balloons. 6 are left. How many popped?"},
+          {"type": "equation", "expression": "___ - 9 = 11"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "In a take-away, the missing number can be anywhere, even before the equal sign.",
+        "show": {"text": "5 = ? - 3"}
+      },
+      {
+        "type": "equation",
+        "say": "14 take away what leaves 6?",
+        "a": 14,
+        "b": 8,
+        "op": "-",
+        "unknown": "b",
+        "options": [7, 8, 9],
+        "answer": 8,
+        "hints": [
+          "Think addition: 6 plus what makes 14?",
+          "6 needs 4 to make 10. How many more from 10 to 14? Put the two jumps together."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What number take away 3 leaves 5?",
+        "a": 8,
+        "b": 3,
+        "op": "-",
+        "unknown": "a",
+        "resultFirst": true,
+        "options": [2, 7, 8],
+        "answer": 8,
+        "hints": [
+          "If you put the 3 back, would you have more than 5 or fewer?",
+          "Start at 5 and count on 3."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "12 take away 5 is what?",
+        "a": 12,
+        "b": 5,
+        "op": "-",
+        "resultFirst": true,
+        "options": [6, 7, 8],
+        "answer": 7,
+        "hints": [
+          "Think addition: 5 plus what makes 12?",
+          "5 needs 5 to make 10. How many more from 10 to 12? Put them together."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "11 take away what leaves 4?",
+        "a": 11,
+        "b": 7,
+        "op": "-",
+        "unknown": "b",
+        "options": [6, 7, 8],
+        "answer": 7,
+        "hints": [
+          "Think addition: 4 plus what makes 11?",
+          "Say 4, then put up a finger for each number up to 11. How many fingers?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What number take away 9 leaves 9?",
+        "a": 18,
+        "b": 9,
+        "op": "-",
+        "unknown": "a",
+        "options": [17, 18, 19],
+        "answer": 18,
+        "hints": [
+          "Put the 9 back. Is the start number bigger or smaller than 9?",
+          "The start is 9 and 9. What is that double?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number makes this true? 13 - ? = 10",
+        "options": [{"numeral": 3}, {"numeral": 4}, {"numeral": 23}],
+        "answer": 0,
+        "hints": [
+          "Think addition: 10 plus what makes 13?",
+          "Say 10, then count up to 13. How many numbers did you say after 10?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mia had some grapes. Mia ate 6 grapes. Now Mia has 7 grapes. Which equation fits the story?",
+        "options": [{"text": "6 - ? = 7"}, {"text": "? - 6 = 7"}, {"text": "7 - 6 = ?"}],
+        "answer": 1,
+        "hints": [
+          "What don't we know: the start, the part eaten or what is left?",
+          "The start is missing. Which equation has the ? at the start?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found missing numbers in take-away equations.",
+        "offscreen": "Put some toys out, then hide some under a cup while your grown-up looks away. Say how many you started with. Can they find how many are hiding?"
+      }
+    ]
+  }
+}

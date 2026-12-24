@@ -1,0 +1,162 @@
+{
+  "id": "k2-u06-l03",
+  "order": 3,
+  "title": "Meet Y and Z",
+  "strand": "literacy",
+  "domain": "letters-sounds",
+  "standards": ["RF.K.1.d", "RF.K.3.a", "L.K.1.a"],
+  "skills": ["abc-letter-names-upper", "abc-letter-names-lower", "ph-consonant-sounds"],
+  "items": [
+    "abc-letter-names-upper.Y",
+    "abc-letter-names-upper.Z",
+    "abc-letter-names-lower.y",
+    "abc-letter-names-lower.z",
+    "ph-consonant-sounds.y",
+    "ph-consonant-sounds.z"
+  ],
+  "foundations": ["ELOF P-LIT 3", "CA PLF Reading 3.2", "CA PLF Reading 3.3"],
+  "objective": "I can name Y and Z, say their sounds, and find them in words.",
+  "objectiveChild": "I can name Y and Z, say their sounds, and find them in words.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "letter cards Y y Z z, plus review cards w v b u g h n c",
+    "picture cards for y and z (yarn, yo-yo, yawn, yellow, zebra, zero, zip) plus web and van",
+    "2 paper bags or bowls",
+    "a small mirror",
+    "a jacket or bag with a zipper",
+    "painter's tape or chalk (Day 2)"
+  ],
+  "manipulatives": ["letter-cards", "picture-cards", "alphabet-chart"],
+  "vocabulary": [
+    "Y",
+    "Z",
+    "why",
+    "zee",
+    "letter",
+    "sound",
+    "first sound",
+    "uppercase (big)",
+    "lowercase (little)",
+    "tail",
+    "zig-zag",
+    "buzz",
+    "hiss",
+    "glide",
+    "yes"
+  ],
+  "review": ["k2-u06-l02", "k2-u05-l02", "k2-u03-l03", "k2-u02-l03"],
+  "checks": [
+    {
+      "id": "k2-u06-l03-check",
+      "prompt": "Mix Y, y, Z and z into a small pile of letters your child knows. Point and ask, \"What's this letter? What does it say?\" Then say \"yarn\" and \"zebra\" and ask which letter each starts with.",
+      "lookFor": "names all 4 cards, gives /y/ and /z/, and picks the right letter for yarn and zebra.",
+      "ifNotYet": "Almost: knows Z but not Y, or needs the key picture. Typical; Y is a harder letter.\nNot yet: does not name either yet. Keep Y and Z in \"letter of the day\" and replay the sort in a few days.",
+      "standards": ["RF.K.1.d", "RF.K.3.a"],
+      "ifEasy": "Add more letters to the sort: 4 bags (y, z, w, v), with review pictures too.",
+      "milestone": "Names Y, y, Z and z and gives the sounds /y/ and /z/ when shown each card in a mixed pile, on 3 different days, in 2 formats (Yes-or-Buzz sort and the app or the Day 2 zig-zag game)."
+    }
+  ],
+  "printablePdfs": ["printables/u06/k2-u06-l03.pdf"],
+  "printableSpec": {
+    "page_title": "Meet Y and Z",
+    "instructions_for_parent": "Read each line aloud. In the letter hunts your child circles every target letter, big or little. Say each picture name slowly and stretch the first sound (yarn starts with /y/; zebra starts with zzz). In the last box your child writes big Y's and Z's freehand; wobbly and backward are fine at this age.",
+    "sections": [
+      {
+        "type": "letter_find",
+        "prompt": "Circle every y. Y says /y/, like yes.",
+        "target": "y",
+        "letters": "yvyzwyayvyny"
+      },
+      {
+        "type": "letter_find",
+        "prompt": "Circle every z. Z says zzz, like a bee.",
+        "target": "z",
+        "letters": "zszyznzszmzz"
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Circle the pictures that start with /y/, like yarn.",
+        "pictures": ["yarn", "yo-yo", "zebra", "yawn"],
+        "answer": ["yarn", "yo-yo", "yawn"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Circle the pictures that start with zzz, like zebra.",
+        "pictures": ["zip", "sun", "zero", "yarn"],
+        "answer": ["zip", "zero"]
+      },
+      {"type": "draw_box", "prompt": "Make big zig-zag Z's and Y's with a crayon.", "lines": 0}
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "This is Z. Z says zzz, like a buzzing bee. Zebra!",
+        "phoneme": "z",
+        "show": {"letter": "Z z"}
+      },
+      {
+        "type": "choose",
+        "say": "Tap the letter that says zzz.",
+        "phoneme": "z",
+        "options": [{"letter": "z"}, {"letter": "s"}],
+        "answer": 0
+      },
+      {
+        "type": "show",
+        "say": "This is Y. Y says the sound y, like yarn. Smile!",
+        "phoneme": "y",
+        "show": {"letter": "Y y"}
+      },
+      {"type": "listen", "say": "Say it with me: y, y, yes!", "phoneme": "y"},
+      {
+        "type": "choose",
+        "say": "Tap the letter that says y.",
+        "phoneme": "y",
+        "options": [{"letter": "w"}, {"letter": "y"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Which one starts with zzz?",
+        "phoneme": "z",
+        "options": [{"picture": "sun"}, {"picture": "zebra"}, {"picture": "yarn"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Which one starts with y?",
+        "phoneme": "y",
+        "options": [{"picture": "yo-yo"}, {"picture": "van"}, {"picture": "zip"}],
+        "answer": 0
+      },
+      {
+        "type": "sort",
+        "say": "Sort the mail. Y bag or Z bag?",
+        "bins": [{"letter": "y"}, {"letter": "z"}],
+        "items": [
+          {"picture": "yawn", "bin": 0},
+          {"picture": "zero", "bin": 1},
+          {"picture": "yellow", "bin": 0},
+          {"picture": "zip", "bin": 1}
+        ]
+      },
+      {
+        "type": "trace",
+        "say": "Trace a zig-zag Z. Across, slant, across!",
+        "glyph": "Z",
+        "case": "upper"
+      },
+      {
+        "type": "choose",
+        "say": "Find the little y with a tail.",
+        "options": [{"letter": "v"}, {"letter": "y"}, {"letter": "w"}],
+        "answer": 1
+      },
+      {"type": "done", "say": "You met Y and Z! Yes! Zzzip!"}
+    ]
+  }
+}

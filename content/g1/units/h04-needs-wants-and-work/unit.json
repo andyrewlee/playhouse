@@ -1,0 +1,70 @@
+{
+  "id": "g1-h04",
+  "number": 73,
+  "title": "Needs, wants and work",
+  "theme": "How do people get what they need? Pack a box that's too small, spend six hours of a Saturday, open a tiny shop, and find out what a 600-year-old clay pig was probably for.",
+  "lessons": ["g1-h04-l01", "g1-h04-l02", "g1-h04-l03", "g1-h04-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g1-h04-check-01",
+      "prompt": "Say: 'A family has a small garden bed. They want to grow pumpkins, corn, beans and flowers, but it won't all fit. What do they have to do? Why?'",
+      "lookFor": "Choose, because there isn't enough room for everything they want.",
+      "ifNotYet": "Revisit g1-h04-l01. Pack the small box for a new trip and say what there isn't enough of.",
+      "standards": ["D2.Eco.1.K-2"],
+      "lessons": ["g1-h04-l01"]
+    },
+    {
+      "id": "g1-h04-check-02",
+      "prompt": "Say: 'You could join a soccer team that plays every Saturday morning. What would be good about it? What would it cost you? I don't only mean money.'",
+      "lookFor": "At least one good thing, and at least one thing given up, such as a slow Saturday or time with a friend.",
+      "ifNotYet": "Revisit g1-h04-l02. Offer a small 'this or that' each day and ask what was given up.",
+      "standards": ["D2.Eco.2.K-2"],
+      "lessons": ["g1-h04-l02"]
+    },
+    {
+      "id": "g1-h04-check-03",
+      "prompt": "Say: 'One person grows apples. One person cuts hair in a shop that someone else owns. How does each of them earn money?'",
+      "lookFor": "The first sells apples, which are goods. The second does a service and is paid for the work.",
+      "ifNotYet": "Revisit g1-h04-l03. Open the tiny shop again: one thing to sell, one job to do.",
+      "standards": ["D2.Eco.6.K-2"],
+      "lessons": ["g1-h04-l03"]
+    },
+    {
+      "id": "g1-h04-check-04",
+      "prompt": "Say: 'What does a bus driver have to know? What do they have to be able to do? How do you think they learned it?'",
+      "lookFor": "Real knowledge and skills, such as the route, the rules of the road and handling a big bus, learned by training or practice.",
+      "ifNotYet": "Revisit g1-h04-l03. Act out one job a day, badly, and let your child correct you.",
+      "standards": ["D2.Eco.3.K-2"],
+      "lessons": ["g1-h04-l03"]
+    },
+    {
+      "id": "g1-h04-check-05",
+      "prompt": "Say: 'A grandmother has put a little money away every month for years. What might be her reasons? Give me two.'",
+      "lookFor": "Two different reasons, such as something that costs a lot, a gift, getting older or an emergency.",
+      "ifNotYet": "Revisit g1-h04-l04. Play the ten days again with a new surprise on day 4.",
+      "standards": ["D2.Eco.10.K-2"],
+      "lessons": ["g1-h04-l04"]
+    },
+    {
+      "id": "g1-h04-check-m1",
+      "prompt": "Say: 'Noor has 5 coins. A puzzle costs 5, and a big ball costs 5. She'd like both. Why does she have to choose? If she picks the ball, what does it cost her?'",
+      "lookFor": "She doesn't have enough coins for both. It costs her the puzzle.",
+      "ifNotYet": "Revisit g1-h04-l01 and g1-h04-l02. Do it with real things and five real coins.",
+      "standards": ["D2.Eco.1.K-2", "D2.Eco.2.K-2"],
+      "lessons": ["g1-h04-l01", "g1-h04-l02"]
+    },
+    {
+      "id": "g1-h04-check-m2",
+      "prompt": "Say: 'Theo wants a drum that costs a lot. He's good at looking after animals. How could he earn some money? What does he need to know to do it well? Why would he have to save?'",
+      "lookFor": "Such as feeding a neighbor's pets for pay; knowing what they eat or how to be gentle; saving because one job won't pay for the drum.",
+      "ifNotYet": "Revisit g1-h04-l03 and g1-h04-l04. Plan one real job and one real jar together.",
+      "standards": ["D2.Eco.6.K-2", "D2.Eco.3.K-2", "D2.Eco.10.K-2"],
+      "lessons": ["g1-h04-l03", "g1-h04-l04"]
+    }
+  ]
+}

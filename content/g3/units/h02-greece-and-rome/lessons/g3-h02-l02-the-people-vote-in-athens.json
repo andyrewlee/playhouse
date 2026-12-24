@@ -1,0 +1,129 @@
+{
+  "id": "g3-h02-l02",
+  "order": 2,
+  "title": "The people vote in Athens",
+  "strand": "history",
+  "domain": "Civics",
+  "standards": ["D2.Civ.11.3-5"],
+  "objective": "Your child tries deciding by one ruler, by vote and by lot, compares how Athens decided with how families, teams and governments decide today, and explains who was left out.",
+  "objectiveChild": "I can compare different ways that groups make decisions, in ancient Athens and today.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "5 stuffed animals or toys",
+    "20 dry beans or coins",
+    "Cardboard from a cereal box",
+    "Scissors, for an adult to cut slits",
+    "12 small slips of paper, and more for the game",
+    "Coins and buttons, and a sock or opaque cup",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "democracy", "meaning": "Rule by the people." },
+    { "word": "citizen", "meaning": "A person who belongs to a city or country and has rights there." },
+    { "word": "representative", "meaning": "A person chosen to speak and vote for others." },
+    { "word": "lot", "meaning": "A way of choosing by chance, such as drawing a name." },
+    { "word": "assembly", "meaning": "A meeting where citizens talk and decide." }
+  ],
+  "prerequisites": ["g3-h02-l01"],
+  "checks": [
+    {
+      "id": "g3-h02-l02-c1",
+      "prompt": "Say: 'Compare how Athens made a law with how the United States makes one. What is alike? What is different? Who had a say?'",
+      "lookFor": "Both let citizens take part and count votes. In Athens citizens voted on laws themselves, but only free men; in the United States people elect representatives, and many more people can vote.",
+      "ifNotYet": "Line up the toys. Let them vote on a rule themselves, then let them choose two toys to decide. Ask what changed and who had a say each time.",
+      "standards": ["D2.Civ.11.3-5"],
+      "milestone": "Compares ways of making decisions in different groups, past and present."
+    },
+    {
+      "id": "g3-h02-l02-c2",
+      "prompt": "Say: 'Tell me a good way for each of these to be decided: who bats first, what a new club should be called, and whether to leave a building when the alarm rings. Why isn't it the same way for all three?'",
+      "lookFor": "Lots or a coin for who bats first, a vote or talk for the name, one person in charge for the alarm. Reasons mention fairness, everyone's wishes or speed.",
+      "ifNotYet": "Decide one small thing at home each day a different way. At dinner ask, 'Was that quick? Was it fair? Who was unhappy?'",
+      "standards": ["D2.Civ.11.3-5"],
+      "milestone": "Compares ways of making decisions in different groups, past and present."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-h02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The people vote in Athens",
+        "instructions_parent": "Put the table, the beans and the passage away first. In 7 and 8 there are several good answers. Look for a reason that fits the decision.",
+        "items": [
+          { "type": "problem", "text": "What does the word **democracy** mean?", "answer": "lines", "lines": 1 },
+          { "type": "choice", "text": "How did citizens in the Athens assembly vote on a law?", "choices": ["by raising their hands", "by sending a letter", "by fighting"] },
+          { "type": "problem", "text": "Name two groups of people in Athens who weren't allowed to vote.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Athens filled many jobs by drawing lots. What is one good thing about that, and one thing that could go wrong?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "In the United States, most people don't vote on each law. How are most laws decided instead?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What was an ostrakon used for? Draw one.", "answer": "space", "space": 1.5 },
+          { "type": "problem", "text": "A soccer team has to choose a captain, choose who kicks first, and decide what to do when lightning starts. Pick a good way to decide each one, and say why.", "answer": "lines", "lines": 5 },
+          { "type": "problem", "text": "Mina says, \"We always vote on the game, and the same two kids always lose.\" Is that fair? What could they do instead?", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "A group can decide in many ways. Each way is good at something, and bad at something.", "show": [{ "text": "one ruler" }, { "text": "a vote" }, { "text": "drawing lots" }] },
+      {
+        "type": "place",
+        "say": "Match each story to its way of deciding.",
+        "items": [{ "text": "The queen says so" }, { "text": "Hands go up and get counted" }, { "text": "A name is pulled from a hat" }],
+        "spots": [{ "text": "drawing lots" }, { "text": "one ruler" }, { "text": "a vote" }],
+        "answer": [1, 2, 0],
+        "hints": ["How many people took part in each decision?", "Which one depends only on luck?"]
+      },
+      {
+        "type": "sort",
+        "say": "In ancient Athens, who could vote and who couldn't?",
+        "bins": [{ "text": "Could vote" }, { "text": "Couldn't vote" }],
+        "items": [
+          { "text": "a free man from an Athenian family", "bin": 0 },
+          { "text": "a woman from an Athenian family", "bin": 1 },
+          { "text": "an enslaved worker", "bin": 1 },
+          { "text": "a trader from another city", "bin": 1 }
+        ],
+        "hints": ["Remember the 20 beans. How many were left at the end?", "Only citizens could vote. Who was counted as a citizen?"]
+      },
+      {
+        "type": "choose",
+        "say": "How do most laws get made in the United States?",
+        "options": [
+          { "text": "Every citizen votes on every law" },
+          { "text": "One person decides" },
+          { "text": "Voters choose people, and those people vote" }
+        ],
+        "answer": 2,
+        "hints": ["Could millions of people meet on one hill?", "What do we call someone we choose to speak for us?"]
+      },
+      {
+        "type": "choose",
+        "say": "Two friends both want the last seat by the window. Neither has a better reason. What is a fair way to decide?",
+        "options": [{ "text": "Flip a coin" }, { "text": "The louder one gets it" }, { "text": "The older one always gets it" }],
+        "answer": 0,
+        "hints": ["Which way gives them both the same chance?", "When nobody has a better claim, luck can be fair."]
+      },
+      {
+        "type": "choose",
+        "say": "A club votes on everything, and the same small group loses every time. What is the problem?",
+        "options": [
+          { "text": "They should stop counting votes" },
+          { "text": "A vote can leave some people out again and again" },
+          { "text": "There is no problem, because most people are happy" }
+        ],
+        "answer": 1,
+        "hints": ["How would you feel in the small group?", "The most votes wins. Does that mean everyone was heard?"]
+      },
+      {
+        "type": "choose",
+        "say": "190 old votes against one man were found in a well. Only 14 people had written them. What does that suggest?",
+        "options": [{ "text": "A group made votes ahead of time" }, { "text": "Only 14 people could vote" }, { "text": "The man wrote them himself" }],
+        "answer": 0,
+        "hints": ["Can one person have written many of them?", "Why would someone write the same name again and again before a vote?"]
+      },
+      { "type": "done", "say": "You can compare the ways people decide together.", "offscreen": "At the next meal, ask: how should we decide what to do on Saturday? Try a way you've never used." }
+    ]
+  }
+}

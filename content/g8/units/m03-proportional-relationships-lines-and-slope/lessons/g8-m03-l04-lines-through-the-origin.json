@@ -1,0 +1,149 @@
+{
+  "id": "g8-m03-l04",
+  "order": 4,
+  "title": "Lines through the origin",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.EE.B.6", "MP8"],
+  "objective": "Your child uses a slope triangle from the origin to any point (x, y) on a line to derive that line's equation: the rise is y and the run is x, so y ÷ x must equal the slope m, which means y = mx. They write the equation of a line through the origin from its graph or from one other point, including lines with negative slopes, test whether points are on the line, and connect m to the unit rate of a proportional relationship.",
+  "objectiveChild": "I can explain why a line through the origin with slope m has the equation y = mx, and use it.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Frozen juice concentrate or drink syrup",
+    "A tablespoon",
+    "A pitcher of cold water",
+    "Four small cups",
+    "Sticky notes",
+    "Grid paper",
+    "A ruler",
+    "Colored pencils",
+    "Index cards",
+    "A marker",
+    "A pencil",
+    "A calculator for checking",
+    "A grocery receipt or price labels for food sold by weight"
+  ],
+  "vocabulary": [
+    {"word": "origin", "meaning": "The point (0, 0), where the x-axis and the y-axis cross."},
+    {"word": "m", "meaning": "The letter used for the slope of a line, as in y = mx."},
+    {"word": "equation of a line", "meaning": "An equation that every point on the line makes true, and no point off the line makes true."},
+    {"word": "derive", "meaning": "Work out a rule step by step from facts you already know, so you can explain why it is true."}
+  ],
+  "prerequisites": ["g8-m03-l03", "g8-m03-l01"],
+  "checks": [
+    {
+      "id": "g8-m03-l04-c1",
+      "prompt": "On grid paper, draw the line through (0, 0) and (5, 3). Say: 'Write the equation of this line. Then use a slope triangle from (0, 0) to a point (x, y) to explain why the equation works for every point on the line.'",
+      "lookFor": "y = (3/5)x, or y = 0.6x. A slope triangle from (0, 0) to (x, y) has a run of x and a rise of y. It is similar to the one from (0, 0) to (5, 3), so y ÷ x = 3/5, and that means y = (3/5)x.",
+      "ifNotYet": "First draw slope triangles from (0, 0) to real points such as (10, 6), saying 'rise 6, run 10, so 6 ÷ 10 = 3/5'. Then label a point (x, y) and say the same sentence with letters. Derive one equation a day for a week, then ask again.",
+      "standards": ["8.EE.B.6", "MP8"],
+      "milestone": "All checks right on one day, with the slope triangle reason said in words."
+    },
+    {
+      "id": "g8-m03-l04-c2",
+      "prompt": "Say: 'Is the point (12, 7) on the line y = (3/5)x? Is (−10, −6)? How do you know?'",
+      "lookFor": "(12, 7) is not on the line: (3/5) × 12 = 7.2, not 7. (−10, −6) is on the line: (3/5) × (−10) = −6. Your child may also say that −6 ÷ (−10) = 3/5, the slope.",
+      "ifNotYet": "Put the x-value into the equation and compare the answer with the point's y-value, one point at a time. Test three points on one line a day for a week, then ask again.",
+      "standards": ["8.EE.B.6"],
+      "milestone": "All checks right on one day, with the slope triangle reason said in words."
+    },
+    {
+      "id": "g8-m03-l04-c3",
+      "prompt": "Draw the line through (0, 0) and (−2, 8). Say: 'Write its equation, and find y when x is 3.'",
+      "lookFor": "The slope is 8 ÷ (−2) = −4, so the equation is y = −4x. When x is 3, y = −12. Your child may check that the line goes down from left to right, so the slope must be negative.",
+      "ifNotYet": "Ask 'Does the line go up or down from left to right?' and write the sign of m first. Then find rise ÷ run from (0, 0). Write one equation for a line that goes down a day for a week, then ask again.",
+      "standards": ["8.EE.B.6"],
+      "milestone": "All checks right on one day, with the slope triangle reason said in words."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m03-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Lines through the origin",
+        "instructions_parent": "Read the problems aloud if that helps. Your child uses the work spaces to find slopes, test points and sketch lines, and writes each equation in the box.",
+        "items": [
+          {"type": "problem", "text": "Write the equation of the line through (0, 0) and (2, 8).", "answer": "box", "box_width": 1.6, "work": 0.5},
+          {"type": "problem", "text": "A fruit punch uses 2 cups of juice for every 5 cups of sparkling water. With sparkling water as x and juice as y, write the equation of the line through (0, 0) and (5, 2).", "answer": "box", "box_width": 1.6, "work": 0.5},
+          {"type": "problem", "text": "Write the equation of the line through (0, 0) and (4, −2).", "answer": "box", "box_width": 1.6, "work": 0.5},
+          {"type": "problem", "text": "Write the equation of the line through (0, 0) and (−3, −9).", "answer": "box", "box_width": 1.6, "work": 0.5},
+          {"type": "problem", "text": "Is (7, 21) on the line y = 3x? Is (−2, 6)?", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "Dried mango costs $0.75 an ounce, so its cost line is y = 0.75x. Hiroshi pays $4.50 for 6 ounces. Is (6, 4.5) on the line?", "answer": "lines", "lines": 1, "work": 0.4},
+          {"type": "problem", "text": "On the line y = −2.5x, what is y when x is 4? What is x when y is 15?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "A paint mix uses 2 cans of blue for every 3 cans of white, so it lies on a line through the origin with slope 2/3 (white across, blue up). Which point on it has an x-value of 9?", "answer": "box", "box_width": 1.3, "work": 0.6},
+          {"type": "problem", "text": "Fill in the blanks: \"A slope triangle from (0, 0) to (x, y) has a rise of ___ and a run of ___, so ___ ÷ ___ = m, and y = ___.\"", "answer": "none"},
+          {"type": "problem", "text": "Dmitri says the line through (0, 0) and (2, 6) is y = 2x + 6. Write the right equation and convince Dmitri.", "answer": "lines", "lines": 2, "work": 0.5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "On a line through the origin with slope m, a slope triangle from (0, 0) to any point (x, y) has a rise of y and a run of x. So y divided by x is m, and y = mx.", "show": [{"text": "rise = y, run = x"}, {"text": "y ÷ x = m"}, {"text": "y = mx"}]},
+      {
+        "type": "choose",
+        "say": "A slope triangle goes from (0, 0) to a point (x, y) on a line with slope m. Which equation says that its slope is m?",
+        "options": [{"text": "x ÷ y = m"}, {"text": "y − x = m"}, {"text": "y ÷ x = m"}],
+        "answer": 2,
+        "hints": [
+          "From (0, 0) to (x, y), what is the rise and what is the run?",
+          "Slope is rise divided by run."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A line goes through (0, 0) and (4, 6). What is its equation?",
+        "options": [{"text": "y = (2/3)x"}, {"text": "y = 1.5x"}, {"text": "y = 6x"}],
+        "answer": 1,
+        "hints": [
+          "Find the slope from (0, 0) to (4, 6).",
+          "Put that slope in place of m in y = mx."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which point is on the line y = −2x?",
+        "options": [{"text": "(3, −6)"}, {"text": "(−6, 3)"}, {"text": "(3, 6)"}],
+        "answer": 0,
+        "hints": [
+          "Take each point's x-value and multiply it by −2.",
+          "Does the answer match the point's y-value?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the points: on the line y = 0.75x, or not on it?",
+        "bins": [{"text": "On the line"}, {"text": "Not on the line"}],
+        "items": [
+          {"text": "(4, 3)", "bin": 0},
+          {"text": "(8, 6)", "bin": 0},
+          {"text": "(−4, −3)", "bin": 0},
+          {"text": "(3, 4)", "bin": 1},
+          {"text": "(10, 7)", "bin": 1},
+          {"text": "(2, 1.5)", "bin": 0}
+        ],
+        "hints": [
+          "For each point, multiply x by 0.75.",
+          "Does the answer equal the point's y-value? Watch for points with x and y swapped."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A line goes through (0, 0) and (−2, 8). What is its equation?",
+        "options": [{"text": "y = 4x"}, {"text": "y = −4x"}, {"text": "y = −(1/4)x"}],
+        "answer": 1,
+        "hints": [
+          "Does the line go up or down from left to right?",
+          "Divide the y-value of (−2, 8) by its x-value."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You derived y = mx from a slope triangle and used it to write equations and test points.",
+        "offscreen": "Pick a steady rate from your day, such as a price per item. Write its equation as y = mx and say what m means."
+      }
+    ]
+  }
+}

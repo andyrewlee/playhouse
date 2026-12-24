@@ -1,0 +1,13 @@
+{
+	"$schema": "./node_modules/oxfmt/configuration_schema.json",
+	"useTabs": true,
+	"semi": false,
+	"ignorePatterns": [
+		"apps/app/public/pose/**",
+		"bun.lock",
+		"**/*.md",
+		"content/**",
+		"**/generated/**",
+		"packages/uicontext/src/**"
+	]
+}

@@ -1,0 +1,139 @@
+{
+  "id": "g4-h03-l04",
+  "order": 4,
+  "title": "Who was left out?",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.His.3.3-5", "D2.His.4.3-5"],
+  "objective": "Your child meets people who weren't counted when leaders wrote 'all men are created equal', from Abigail Adams to the Oneida Nation. They explain why people alive at the same time saw the Revolution differently, and write questions about those who pushed for change.",
+  "objectiveChild": "I can explain why people saw the Revolution differently, and ask questions about people who were left out.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "A strip of paper and tape",
+    "19 slips of paper",
+    "4 index cards",
+    "String or yarn",
+    "Paper, pencils and markers",
+    "A timer"
+  ],
+  "vocabulary": [
+    { "word": "perspective", "meaning": "How a person sees something because of their life and what they know." },
+    { "word": "enslaved", "meaning": "Forced to work without pay and not allowed to leave." },
+    { "word": "loyalist", "meaning": "A colonist who stayed loyal to the king." },
+    { "word": "petition", "meaning": "A written request to people in charge, signed by many people." },
+    { "word": "jury", "meaning": "A group of ordinary people who listen in court and decide a case." }
+  ],
+  "prerequisites": ["g4-h03-l03"],
+  "checks": [
+    {
+      "id": "g4-h03-l04-c1",
+      "prompt": "Say: 'Pick two people or groups from this lesson who saw the Revolution differently. Why did they?'",
+      "lookFor": "Two real people or groups, what each wanted, and a reason from each one's life, such as land, freedom, work or loyalty.",
+      "ifNotYet": "Take two voice cards a day. For each, finish 'They wanted ____ because ____', then say how the two differ.",
+      "standards": ["D2.His.4.3-5"],
+      "milestone": "Explains why people in the same time saw things differently."
+    },
+    {
+      "id": "g4-h03-l04-c2",
+      "prompt": "Say: 'Ask me two good history questions about Elizabeth Freeman or the men who signed the petition.'",
+      "lookFor": "Why or how questions about what they wanted, risked or changed, not only dates or places.",
+      "ifNotYet": "Read one paragraph of the passage again and stop. Ask 'What do you wonder about her now?' Write it down each time.",
+      "standards": ["D2.His.3.3-5"],
+      "milestone": "Asks strong questions about people who shaped a change."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-h03-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Who was left out?",
+        "instructions_parent": "Turn the voice cards face down first. In 5, look for an explanation of both views. Explaining a view is not the same as agreeing with it. In 7, look for a named person or group.",
+        "items": [
+          { "type": "problem", "text": "Name two groups of people who were left out when leaders wrote \"all men are created equal.\"", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "What did Abigail Adams ask her husband to do?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "The petition of 1777 used the word \"unalienable.\" Why was that a clever word to choose?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "How did Elizabeth Freeman use the law to become free?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why did John Ashley and Elizabeth Freeman see the words \"free and equal\" differently?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Draw the strip \"all men are created equal\" with three people around it. Beside each, write what that person might ask the men who wrote it.", "answer": "space", "space": 2.1 },
+          { "type": "problem", "text": "Tess says, \"Everyone in 1776 thought slavery was fine.\" Use someone from this lesson to answer her.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A town is putting up a sign about its founding in 1790. It names only the mayor and a mill owner. Write two questions to ask before the sign is finished.", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "The Declaration said all men are created equal. Many people heard those words and asked, what about us?", "show": [{ "text": "Abigail Adams" }, { "text": "Prince Hall" }, { "text": "Elizabeth Freeman" }] },
+      {
+        "type": "choose",
+        "say": "Who could vote in most colonies in 1776?",
+        "options": [
+          { "text": "Every grown-up" },
+          { "text": "Mostly white men who owned property" },
+          { "text": "Only the king's friends" }
+        ],
+        "answer": 1,
+        "hints": ["Think of the slips under the strip. How many were left?", "Having land or property mattered. Who usually had it?"]
+      },
+      {
+        "type": "sort",
+        "say": "Who did each of these things?",
+        "bins": [{ "text": "Prince Hall" }, { "text": "Oneida Nation" }],
+        "items": [
+          { "text": "Signed a petition to end slavery", "bin": 0 },
+          { "text": "Carried corn to a hungry army", "bin": 1 },
+          { "text": "Used the word unalienable to ask for freedom", "bin": 0 },
+          { "text": "Lost most of its land after the war", "bin": 1 }
+        ],
+        "hints": ["One is a person who wrote to lawmakers. One is a whole nation.", "Who had land that New York wanted? Who used words from the Declaration?"]
+      },
+      {
+        "type": "choose",
+        "say": "Why did the petition of 1777 use the word unalienable?",
+        "options": [
+          { "text": "It was the lawmakers' own idea, used to ask for freedom" },
+          { "text": "It was the longest word they knew" },
+          { "text": "It was the name of the town" }
+        ],
+        "answer": 0,
+        "hints": ["Where had people read that word the year before?", "It's hard to argue with your own words. Whose words were they?"]
+      },
+      {
+        "type": "order",
+        "say": "Put Elizabeth Freeman's story in order.",
+        "items": [
+          { "text": "She hears that all are born free and equal" },
+          { "text": "She asks a lawyer for help" },
+          { "text": "A jury decides she is free" },
+          { "text": "She chooses a new name" }
+        ],
+        "hints": ["What gave her the idea?", "She needed a lawyer before she could go to court. The name came last."]
+      },
+      {
+        "type": "choose",
+        "say": "Someone says, 'Everybody thought slavery was fine back then.' What is the best answer?",
+        "options": [
+          { "text": "That's right, nobody minded" },
+          { "text": "Nobody can know what people thought" },
+          { "text": "Enslaved people knew it was wrong, and many said so" }
+        ],
+        "answer": 2,
+        "hints": ["Did Elizabeth Freeman think it was fine?", "The petition of 1777 tells us what some people thought. What did it ask for?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the strongest history question about a loyalist family?",
+        "options": [
+          { "text": "Did they have a dog?" },
+          { "text": "Why did they stay loyal, and what did it cost them?" },
+          { "text": "What month did they leave?" }
+        ],
+        "answer": 1,
+        "hints": ["Which question asks about reasons?", "A strong question needs more than one word to answer."]
+      },
+      { "type": "done", "say": "You looked for the people the story left out.", "offscreen": "Ask of the next story you hear: who isn't in it?" }
+    ]
+  }
+}

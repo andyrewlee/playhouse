@@ -1,0 +1,4796 @@
+{
+	"level": "g4",
+	"weeks": [
+		{
+			"problems": [
+				{
+					"ask": "Read 45 = 9 × 5 as a times-as-many sentence. Then read it a second way.",
+					"answer": "45 is 9 times as many as 5. 45 is also 5 times as many as 9.",
+					"from": "g4-m01-l01",
+					"check": "9*5 = 45"
+				},
+				{
+					"ask": "Jamal swam 24 laps. That is 4 times as many laps as Bea swam. How many laps did Bea swim?",
+					"answer": "6 laps",
+					"from": "g4-m01-l02",
+					"how": "Draw one box for Bea and 4 of the same box for Jamal. The 4 boxes hold 24, so divide.",
+					"check": "24/4 = 6"
+				},
+				{
+					"ask": "A small tent sleeps 4 people. A big tent sleeps 3 times as many. How many people can sleep in the two tents together?",
+					"answer": "16 people",
+					"from": "g4-m01-l02",
+					"how": "The big tent sleeps 3 × 4 = 12. Then add the 4 in the small tent.",
+					"check": "4+3*4 = 16"
+				},
+				{
+					"ask": "What number is 8 times as many as 6?",
+					"answer": "48",
+					"from": "g4-m01-l01",
+					"check": "8*6 = 48"
+				},
+				{
+					"ask": "Make up your own times-as-many sentence about two animals. Then write the equation that goes with it.",
+					"answer": "Many answers work, such as \"A crab has 10 legs, 5 times as many as a bird's 2 legs. 10 = 5 × 2.\" The equation must match the sentence.",
+					"from": "g4-m01-l01",
+					"how": "The bigger amount stands alone on one side. The times number and the smaller amount are multiplied on the other side.",
+					"check": "5*2 = 10"
+				},
+				{
+					"ask": "Write an equation for this sentence: 42 is 6 times as many as 7.",
+					"answer": "42 = 6 × 7",
+					"from": "g4-m01-l01",
+					"check": "6*7 = 42"
+				},
+				{
+					"ask": "A house cat is 10 inches tall. A Great Dane is 3 times as tall. How tall is the Great Dane?",
+					"answer": "30 inches",
+					"from": "g4-m01-l02",
+					"check": "3*10 = 30"
+				},
+				{
+					"ask": "Solve for the letter: 7 × n = 35.",
+					"answer": "n = 5",
+					"from": "g4-m01-l02",
+					"check": "35/7 = 5"
+				},
+				{
+					"ask": "A baby kangaroo jumps 3 feet. Its mother jumps 8 times as far. How far does the mother jump?",
+					"answer": "24 feet",
+					"from": "g4-m01-l02",
+					"check": "8*3 = 24"
+				},
+				{
+					"ask": "A spider has 8 legs. How many legs do 7 spiders have? Write the answer as a times-as-many sentence.",
+					"answer": "56 legs. 56 is 7 times as many as 8.",
+					"from": "g4-m01-l01",
+					"check": "7*8 = 56"
+				},
+				{
+					"ask": "Solve for the letter: k = 9 × 8.",
+					"answer": "k = 72",
+					"from": "g4-m01-l02",
+					"check": "9*8 = 72"
+				},
+				{
+					"ask": "A short train has 5 cars. A long train has 6 times as many cars. How many more cars does the long train have?",
+					"answer": "25 more cars",
+					"from": "g4-m01-l02",
+					"how": "The long train has 6 × 5 = 30 cars. Subtract the short train's 5.",
+					"check": "6*5-5 = 25"
+				},
+				{
+					"ask": "Priya has 63 seashells. That is 9 times as many as Luca has. How many shells does Luca have?",
+					"answer": "7 shells",
+					"from": "g4-m01-l02",
+					"check": "63/9 = 7"
+				},
+				{
+					"ask": "32 is 4 times as many as what number?",
+					"answer": "8",
+					"from": "g4-m01-l01",
+					"check": "32/4 = 8"
+				},
+				{
+					"ask": "A comic book costs $6. A board game costs $54. How many times as much does the board game cost?",
+					"answer": "9 times as much",
+					"from": "g4-m01-l02",
+					"check": "54/6 = 9"
+				},
+				{
+					"ask": "An octopus has 3 hearts. You have 1. A tank at the aquarium holds 9 octopuses. How many octopus hearts are in the tank?",
+					"answer": "27 hearts",
+					"from": "g4-m01-l01",
+					"check": "9*3 = 27"
+				},
+				{
+					"ask": "56 is how many times as many as 8?",
+					"answer": "7 times as many",
+					"from": "g4-m01-l01",
+					"check": "56/8 = 7"
+				},
+				{
+					"ask": "Draw a strip diagram for this story, then solve it. A pencil is 7 inches long. A baseball bat is 5 times as long. How long is the bat?",
+					"answer": "35 inches. The drawing has one box of 7 for the pencil and five boxes of 7 for the bat.",
+					"from": "g4-m01-l02",
+					"check": "5*7 = 35"
+				},
+				{
+					"ask": "Oskar says 18 = 3 × 6 means 18 is 3 more than 6. What mistake did Oskar make? What does it really mean?",
+					"answer": "18 is 3 times as many as 6. Only 9 is 3 more than 6.",
+					"from": "g4-m01-l01",
+					"how": "The times sign compares by copies: 6 and 6 and 6. \"More than\" compares by adding, and 6 + 3 is only 9.",
+					"check": "3*6 = 18"
+				},
+				{
+					"ask": "Write two times-as-many sentences for 24 = 3 × 8.",
+					"answer": "24 is 3 times as many as 8, and 24 is 8 times as many as 3.",
+					"from": "g4-m01-l01",
+					"check": "3*8 = 24"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "It takes Theo 4 minutes to eat an apple and 5 times as long to walk home. How long is the walk?",
+					"answer": "20 minutes",
+					"from": "g4-m01-l02",
+					"check": "5*4 = 20"
+				},
+				{
+					"ask": "Turn this into an equation with a letter: some number is 9 times as many as 6. What is the number?",
+					"answer": "n = 9 × 6, so n = 54",
+					"from": "g4-m01-l01",
+					"check": "9*6 = 54"
+				},
+				{
+					"ask": "Fill in the blank: 72 is ___ times as many as 9.",
+					"answer": "8",
+					"from": "g4-m01-l01",
+					"check": "72/9 = 8"
+				},
+				{
+					"ask": "A pet store has 36 goldfish in 4 equal tanks. Then 2 more goldfish go into every tank. How many goldfish are in each tank now?",
+					"answer": "11 goldfish",
+					"from": "g4-m01-l04",
+					"how": "First share: 36 ÷ 4 = 9 in each tank. Then add 2.",
+					"check": "36/4+2 = 11"
+				},
+				{
+					"ask": "You have 30 wheels. Each toy car needs 4 wheels. How many toy cars can you build?",
+					"answer": "7 cars",
+					"from": "g4-m01-l05",
+					"how": "30 ÷ 4 = 7 R2. Two wheels are not enough for another car.",
+					"check": "4*7+2 = 30"
+				},
+				{
+					"ask": "Write a story that goes with the equation 3 × 5 - 4 = s. Then solve it.",
+					"answer": "A good story has 3 equal groups of 5, and then 4 are taken away. s = 11.",
+					"from": "g4-m01-l04",
+					"how": "Check that the story has equal groups, not just a 3 and a 5. The 4 has to leave at the end.",
+					"check": "3*5-4 = 11"
+				},
+				{
+					"ask": "A roller coaster car holds 6 riders. 40 friends want to ride at the same time. How many cars do they need?",
+					"answer": "7 cars",
+					"from": "g4-m01-l05",
+					"how": "40 ÷ 6 = 6 R4. The 4 extra friends still need a car, so go up to 7.",
+					"check": "6*6+4 = 40"
+				},
+				{
+					"ask": "Ada scored 8 points. Ben scored 5 more points than Ada. How many points did Ben score?",
+					"answer": "13 points",
+					"from": "g4-m01-l03",
+					"check": "8+5 = 13"
+				},
+				{
+					"ask": "Solve for the letter: m = 6 × 4 + 10.",
+					"answer": "m = 34",
+					"from": "g4-m01-l04",
+					"check": "6*4+10 = 34"
+				},
+				{
+					"ask": "Divide: 50 ÷ 7 = ?",
+					"answer": "7 R1",
+					"from": "g4-m01-l05",
+					"check": "7*7+1 = 50"
+				},
+				{
+					"ask": "Divide: 29 ÷ 4 = ?",
+					"answer": "7 R1",
+					"from": "g4-m01-l05",
+					"check": "4*7+1 = 29"
+				},
+				{
+					"ask": "A pirate captain shares 34 gold coins equally among 8 pirates and keeps the leftovers. How many coins does the captain keep?",
+					"answer": "2 coins",
+					"from": "g4-m01-l05",
+					"check": "34-8*4 = 2"
+				},
+				{
+					"ask": "Ravi has 8 marbles. His cousin has 5 times as many. How many marbles does his cousin have?",
+					"answer": "40 marbles",
+					"from": "g4-m01-l03",
+					"check": "5*8 = 40"
+				},
+				{
+					"ask": "A dog weighs 48 pounds. That is 6 times as much as a rabbit. How much does the rabbit weigh?",
+					"answer": "8 pounds",
+					"from": "g4-m01-l02",
+					"check": "48/6 = 8"
+				},
+				{
+					"ask": "Tickets to a magic show cost $7. A family buys 5 tickets and one $9 poster. How much do they spend? Write one equation with a letter first.",
+					"answer": "c = 5 × 7 + 9, so c = 44. They spend $44.",
+					"from": "g4-m01-l04",
+					"how": "Multiply for the tickets first, 35 dollars, then add the poster.",
+					"check": "5*7+9 = 44"
+				},
+				{
+					"ask": "Hana had $50. She bought 4 hats for $8 each. How much money is left?",
+					"answer": "$18",
+					"from": "g4-m01-l04",
+					"how": "The hats cost 4 × 8 = 32 dollars. Take that from 50.",
+					"check": "50-4*8 = 18"
+				},
+				{
+					"ask": "Solve for the letter: p = (20 - 6) ÷ 2.",
+					"answer": "p = 7",
+					"from": "g4-m01-l04",
+					"check": "(20-6)/2 = 7"
+				},
+				{
+					"ask": "A giraffe at the zoo is 18 feet tall. A zookeeper is 6 feet tall. How many times as tall is the giraffe? How many feet taller is it?",
+					"answer": "3 times as tall, and 12 feet taller",
+					"from": "g4-m01-l03",
+					"how": "\"How many times\" asks for division. \"How many feet taller\" asks for subtraction: 18 - 6 = 12.",
+					"check": "18/6 = 3"
+				},
+				{
+					"ask": "Lena says, \"30 is 5 times as many as 6, so 30 is 5 more than 6.\" Which half of the sentence is right? Fix the other half.",
+					"answer": "The first half is right. 30 is 24 more than 6.",
+					"from": "g4-m01-l03",
+					"how": "Times and more are two different ways to compare. 5 × 6 = 30, but 6 + 5 = 11.",
+					"check": "30-6 = 24"
+				},
+				{
+					"ask": "Write a times sentence and an adding sentence that compare 28 and 4.",
+					"answer": "28 is 7 times as many as 4. 28 is 24 more than 4.",
+					"from": "g4-m01-l03",
+					"check": "28-4 = 24"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "A blue whale can grow to about 100 feet. A dolphin at the aquarium is 10 feet long. How many times as long is the whale?",
+					"answer": "About 10 times as long",
+					"from": "g4-m01-l03",
+					"check": "100/10 = 10"
+				},
+				{
+					"ask": "Divide: 61 ÷ 9 = ?",
+					"answer": "6 R7",
+					"from": "g4-m01-l05",
+					"check": "9*6+7 = 61"
+				},
+				{
+					"ask": "A zoo had 420 visitors on Saturday and 385 on Sunday. 150 of all these visitors were babies who got in free. How many visitors paid? Estimate first.",
+					"answer": "655 visitors paid. A good estimate is about 400 + 400 - 200, or 600.",
+					"from": "g4-m01-l06",
+					"how": "Add the two days to get 805, then take away the 150 babies.",
+					"check": "420+385-150 = 655"
+				},
+				{
+					"ask": "Write all the factor pairs of 27.",
+					"answer": "1 × 27 and 3 × 9",
+					"from": "g4-m02-l01",
+					"check": "3*9 = 27"
+				},
+				{
+					"ask": "Kaya read 40 pages. That is 5 times as many as her brother read. How many pages did her brother read?",
+					"answer": "8 pages",
+					"from": "g4-m01-l02",
+					"check": "40/5 = 8"
+				},
+				{
+					"ask": "Solve for the letter: 5 × 8 - w = 31.",
+					"answer": "w = 9",
+					"from": "g4-m01-l04",
+					"check": "5*8-31 = 9"
+				},
+				{
+					"ask": "Which number is 7 times as many as 9?",
+					"answer": "63",
+					"from": "g4-m01-l01",
+					"check": "7*9 = 63"
+				},
+				{
+					"ask": "Is 5 a factor of 32? Explain how you know.",
+					"answer": "No. Counting by 5s goes 30, 35 and skips 32. Or: 32 ÷ 5 leaves 2 over.",
+					"from": "g4-m02-l01",
+					"how": "A factor divides the number with nothing left over.",
+					"check": "5*6+2 = 32"
+				},
+				{
+					"ask": "43 hikers cross a river in boats that hold 5 people. How many boats are needed if they all cross at the same time?",
+					"answer": "9 boats",
+					"from": "g4-m01-l05",
+					"how": "43 ÷ 5 = 8 R3. The last 3 hikers need a boat too.",
+					"check": "5*8+3 = 43"
+				},
+				{
+					"ask": "A pineapple weighs 5 pounds. A bag of rice weighs 15 pounds more than the pineapple. How much does the rice weigh?",
+					"answer": "20 pounds",
+					"from": "g4-m01-l03",
+					"check": "5+15 = 20"
+				},
+				{
+					"ask": "Milo says 6 × 7 + 208 = 450. Use an estimate to show that this can't be right. Then find the right answer.",
+					"answer": "The right answer is 250. A good estimate is about 40 + 200, or 240, which is far from 450.",
+					"from": "g4-m01-l06",
+					"how": "6 × 7 = 42 is close to 40, and 208 is close to 200. When the estimate and the answer are far apart, look again.",
+					"check": "6*7+208 = 250"
+				},
+				{
+					"ask": "A baker makes 6 trays of 9 cookies. The baker's dog steals 7 cookies. How many cookies are left?",
+					"answer": "47 cookies",
+					"from": "g4-m01-l04",
+					"how": "Find all the cookies first: 6 × 9 = 54. Then take away 7.",
+					"check": "6*9-7 = 47"
+				},
+				{
+					"ask": "A marching band has 32 drummers. They want to stand in equal rows. Write every factor pair they could use.",
+					"answer": "1 × 32, 2 × 16 and 4 × 8",
+					"from": "g4-m02-l01",
+					"check": "4*8 = 32"
+				},
+				{
+					"ask": "Work it out, then check by working backward: 630 - 275.",
+					"answer": "355. Check: 355 + 275 = 630.",
+					"from": "g4-m01-l06",
+					"check": "630-275 = 355"
+				},
+				{
+					"ask": "Round each number to the nearest ten and estimate: 82 - 39.",
+					"answer": "About 40",
+					"from": "g4-m01-l06",
+					"check": "80-40 = 40"
+				},
+				{
+					"ask": "Round each number to the nearest hundred and estimate the sum: 387 + 214.",
+					"answer": "About 600",
+					"from": "g4-m01-l06",
+					"check": "400+200 = 600"
+				},
+				{
+					"ask": "Eggs go into boxes of 6. A farmer has 45 eggs. How many boxes can the farmer fill?",
+					"answer": "7 boxes, with 3 eggs left over",
+					"from": "g4-m01-l05",
+					"how": "Only full boxes count here, so the leftover eggs do not make another box.",
+					"check": "6*7+3 = 45"
+				},
+				{
+					"ask": "Write all the factor pairs of 14.",
+					"answer": "1 × 14 and 2 × 7",
+					"from": "g4-m02-l01",
+					"check": "2*7 = 14"
+				},
+				{
+					"ask": "A plant was 2 inches tall. Now it is 10 inches tall. Ivy says it is 8 inches taller. Jun says it is 5 times as tall. Who is right?",
+					"answer": "They are both right. 10 - 2 = 8, and 10 ÷ 2 = 5.",
+					"from": "g4-m01-l03",
+					"how": "The two children compare in different ways. One subtracts and one divides.",
+					"check": "10-2 = 8"
+				},
+				{
+					"ask": "Sana had $500 for a camping trip. The tent cost $189 and the sleeping bag cost $75. How much is left?",
+					"answer": "$236",
+					"from": "g4-m01-l06",
+					"how": "Subtract one cost and then the other, or add the costs (264) and subtract once.",
+					"check": "500-189-75 = 236"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "Hot dogs come in packs of 8. Can you buy exactly 60 hot dogs? If not, what is the closest number above 60?",
+					"answer": "No. 60 is not a multiple of 8. The next multiple is 64.",
+					"from": "g4-m02-l03",
+					"how": "8 × 7 = 56 and 8 × 8 = 64, so counting by 8s jumps over 60.",
+					"check": "8*8 = 64"
+				},
+				{
+					"ask": "A tricycle has 3 wheels. A big truck has 18 wheels. Finish the sentence: the truck has ___ times as many wheels.",
+					"answer": "6",
+					"from": "g4-m01-l01",
+					"check": "18/3 = 6"
+				},
+				{
+					"ask": "One factor of 54 is 6. What is its partner?",
+					"answer": "9",
+					"from": "g4-m02-l01",
+					"check": "54/6 = 9"
+				},
+				{
+					"ask": "Solve for the letter: 8 × t = 72.",
+					"answer": "t = 9",
+					"from": "g4-m01-l02",
+					"check": "72/8 = 9"
+				},
+				{
+					"ask": "Is 54 a multiple of 4? How do you know?",
+					"answer": "No. 4 × 13 = 52, so 54 leaves 2 over.",
+					"from": "g4-m02-l03",
+					"check": "4*13+2 = 54"
+				},
+				{
+					"ask": "A skate park had 340 skaters in June, 295 in July and 410 in August. How many is that for the whole summer? Check with an estimate.",
+					"answer": "1,045 skaters. The estimate is about 300 + 300 + 400, or 1,000.",
+					"from": "g4-m01-l06",
+					"how": "Add two numbers first: 340 + 295 = 635. Then add 410.",
+					"check": "340+295+410 = 1045"
+				},
+				{
+					"ask": "A juggler has 3 boxes with 8 balls in each and 2 boxes with 6 balls in each. How many balls is that?",
+					"answer": "36 balls",
+					"from": "g4-m01-l04",
+					"how": "Work out each kind of box, 24 and 12, then add.",
+					"check": "3*8+2*6 = 36"
+				},
+				{
+					"ask": "Write the first eight multiples of 6.",
+					"answer": "6, 12, 18, 24, 30, 36, 42, 48",
+					"from": "g4-m02-l03",
+					"check": "6*8 = 48"
+				},
+				{
+					"ask": "Round to the nearest hundred and estimate: 912 - 488.",
+					"answer": "About 400",
+					"from": "g4-m01-l06",
+					"check": "900-500 = 400"
+				},
+				{
+					"ask": "A chessboard is a square with 64 small squares. How many small squares are along each side? How do you know?",
+					"answer": "8, because 8 × 8 = 64",
+					"from": "g4-m02-l02",
+					"check": "64/8 = 8"
+				},
+				{
+					"ask": "Femi saves $9 a week for 5 weeks. Then Femi buys a $30 soccer ball. How much money is left?",
+					"answer": "$15",
+					"from": "g4-m01-l04",
+					"how": "5 weeks of saving is 45 dollars. Take away the 30 for the ball.",
+					"check": "9*5-30 = 15"
+				},
+				{
+					"ask": "Find all the factor pairs of 48. Go in order: 1, 2, 3 and so on.",
+					"answer": "1 × 48, 2 × 24, 3 × 16, 4 × 12, 6 × 8",
+					"from": "g4-m02-l02",
+					"check": "6*8 = 48"
+				},
+				{
+					"ask": "A choir of 28 singers wants to stand in 3 equal rows. Can they? Explain.",
+					"answer": "No. 3 is not a factor of 28. 3 rows of 9 is 27, with 1 singer left over.",
+					"from": "g4-m02-l01",
+					"check": "3*9+1 = 28"
+				},
+				{
+					"ask": "A red kite flies 60 feet high. A yellow kite flies 10 feet high. How many feet higher is the red kite? How many times as high is it?",
+					"answer": "50 feet higher, and 6 times as high",
+					"from": "g4-m01-l03",
+					"check": "60-10 = 50"
+				},
+				{
+					"ask": "Write every multiple of 7 between 30 and 60.",
+					"answer": "35, 42, 49, 56",
+					"from": "g4-m02-l03",
+					"check": "7*8 = 56"
+				},
+				{
+					"ask": "Tess lists the factor pairs of 42 as 1 × 42, 2 × 21 and 6 × 7. Which pair did Tess miss? How could Tess make sure to find them all?",
+					"answer": "Tess missed 3 × 14. Trying 1, 2, 3, 4 and so on in order finds every pair.",
+					"from": "g4-m02-l02",
+					"how": "3 × 14 = 42. Skipping numbers is how pairs get lost.",
+					"check": "3*14 = 42"
+				},
+				{
+					"ask": "Find all the factor pairs of 50.",
+					"answer": "1 × 50, 2 × 25, 5 × 10",
+					"from": "g4-m02-l02",
+					"check": "5*10 = 50"
+				},
+				{
+					"ask": "Make up a story for 26 ÷ 4 where the answer is 7.",
+					"answer": "A good story is one where everybody needs a place, such as 26 people in cars that hold 4. 6 cars are full, and 2 more people need a seventh.",
+					"from": "g4-m01-l05",
+					"how": "26 ÷ 4 = 6 R2. To get 7, the leftovers must need one more group.",
+					"check": "4*6+2 = 26"
+				},
+				{
+					"ask": "9 is a factor of 63. Say the same fact with the word \"multiple\".",
+					"answer": "63 is a multiple of 9.",
+					"from": "g4-m02-l03",
+					"check": "9*7 = 63"
+				},
+				{
+					"ask": "There are 38 days until Zola's birthday. How many full weeks is that, and how many extra days?",
+					"answer": "5 weeks and 3 days",
+					"from": "g4-m01-l05",
+					"check": "7*5+3 = 38"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "Is 23 prime or composite?",
+					"answer": "Prime. Its only factor pair is 1 × 23.",
+					"from": "g4-m02-l04"
+				},
+				{
+					"ask": "Nico has 29 toy cars and wants to park them in equal rows, with more than 1 row and more than 1 car in a row. Can it be done?",
+					"answer": "No. 29 is prime, so the only rows are 1 × 29.",
+					"from": "g4-m02-l04"
+				},
+				{
+					"ask": "A mother elephant eats 90 pounds of hay. Her calf eats 80 pounds less. How much does the calf eat? How many times as much does the mother eat?",
+					"answer": "The calf eats 10 pounds. The mother eats 9 times as much.",
+					"from": "g4-m01-l03",
+					"check": "90/(90-80) = 9"
+				},
+				{
+					"ask": "Look at \"start at 1, add 6\": 1, 7, 13, 19, 25. Kofi says every number in it is prime. Is Kofi right?",
+					"answer": "No. 1 is neither prime nor composite, and 25 = 5 × 5 is composite. They are all odd, though.",
+					"from": "g4-m02-l06",
+					"how": "Check each term for a second factor pair. One example that breaks the rule is enough to show Kofi is wrong.",
+					"check": "5*5 = 25"
+				},
+				{
+					"ask": "Find all the factor pairs of 60.",
+					"answer": "1 × 60, 2 × 30, 3 × 20, 4 × 15, 5 × 12, 6 × 10",
+					"from": "g4-m02-l02",
+					"check": "5*12 = 60"
+				},
+				{
+					"ask": "The rule is \"start at 2, add 4\". Are the terms odd or even? Why?",
+					"answer": "They are all even. An even number plus 4 is always even.",
+					"from": "g4-m02-l06"
+				},
+				{
+					"ask": "Solve for the letter: (4 + 5) × 7 = h.",
+					"answer": "h = 63",
+					"from": "g4-m01-l04",
+					"check": "(4+5)*7 = 63"
+				},
+				{
+					"ask": "Find the rule and the next two terms: 60, 54, 48, 42.",
+					"answer": "Subtract 6. Next come 36 and 30.",
+					"from": "g4-m02-l05",
+					"check": "42-6-6 = 30"
+				},
+				{
+					"ask": "A library cart holds 7 shelves of 9 books. Someone takes 25 books away. About how many are left? Then find the exact number.",
+					"answer": "About 40, and exactly 38",
+					"from": "g4-m01-l06",
+					"how": "7 × 9 = 63 is about 60, and 25 is about 20 or 30. The exact answer is 63 - 25.",
+					"check": "7*9-25 = 38"
+				},
+				{
+					"ask": "Triangles in a row are made with toothpicks. The first triangle takes 3, and each new one adds 2 more. How many toothpicks make 7 triangles in a row?",
+					"answer": "15 toothpicks",
+					"from": "g4-m02-l05",
+					"how": "The first triangle takes 3. The other 6 triangles take 2 each, which is 12.",
+					"check": "3+6*2 = 15"
+				},
+				{
+					"ask": "Is 6 a factor of 44? How do you know?",
+					"answer": "No. 6 × 7 = 42, so 2 are left over.",
+					"from": "g4-m02-l01",
+					"check": "6*7+2 = 44"
+				},
+				{
+					"ask": "Balloons come in bags of 9. Can Mina buy exactly 81 balloons? How many bags is that?",
+					"answer": "Yes, 9 bags",
+					"from": "g4-m02-l03",
+					"check": "81/9 = 9"
+				},
+				{
+					"ask": "Always, sometimes or never: a number that ends in 5 is prime. Explain.",
+					"answer": "Sometimes. 5 is prime, but every bigger number that ends in 5 can be divided by 5, like 15 or 25.",
+					"from": "g4-m02-l04",
+					"how": "Try a few: 5, 15, 25, 35. Only 5 itself has just one factor pair.",
+					"check": "3*5 = 15"
+				},
+				{
+					"ask": "A ribbon is 58 inches long. Each medal needs 7 inches of ribbon. How much ribbon is left after making as many medals as you can?",
+					"answer": "2 inches",
+					"from": "g4-m01-l05",
+					"how": "58 ÷ 7 = 8 R2. The question asks for the leftover, so the answer is the remainder.",
+					"check": "58-7*8 = 2"
+				},
+				{
+					"ask": "A string of lights goes red, green, gold, red, green, gold, over and over. What color is the 20th light?",
+					"answer": "Green",
+					"from": "g4-m02-l06",
+					"how": "Every third light is gold: 3, 6, 9 and so on up to 18. Then 19 is red and 20 is green.",
+					"check": "3*6+2 = 20"
+				},
+				{
+					"ask": "A frog sits on step 3 of a long staircase and jumps up 5 steps at a time. Which steps does it land on in its first four jumps?",
+					"answer": "Steps 8, 13, 18 and 23",
+					"from": "g4-m02-l05",
+					"check": "3+4*5 = 23"
+				},
+				{
+					"ask": "Start at 3 and multiply by 2. Write the first five terms.",
+					"answer": "3, 6, 12, 24, 48",
+					"from": "g4-m02-l05",
+					"check": "3*2*2*2*2 = 48"
+				},
+				{
+					"ask": "Start at 6 and add 8. Write the first five terms.",
+					"answer": "6, 14, 22, 30, 38",
+					"from": "g4-m02-l05",
+					"check": "6+4*8 = 38"
+				},
+				{
+					"ask": "Write all the prime numbers between 10 and 20.",
+					"answer": "11, 13, 17, 19",
+					"from": "g4-m02-l04"
+				},
+				{
+					"ask": "Is 51 prime or composite? Show how you know.",
+					"answer": "Composite, because 3 × 17 = 51.",
+					"from": "g4-m02-l04",
+					"check": "3*17 = 51"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "Divide: 90,000 ÷ 10 = ?",
+					"answer": "9,000",
+					"from": "g4-m03-l02",
+					"check": "90000/10 = 9000"
+				},
+				{
+					"ask": "Write 70,308 in words.",
+					"answer": "seventy thousand, three hundred eight",
+					"from": "g4-m03-l01"
+				},
+				{
+					"ask": "A candle is 40 centimeters tall. It burns down 4 centimeters every hour. How tall is it after each of the first four hours?",
+					"answer": "36, 32, 28 and 24 centimeters",
+					"from": "g4-m02-l05",
+					"check": "40-4*4 = 24"
+				},
+				{
+					"ask": "A photo book holds 4 photos on a page. How many pages do you need for 35 photos?",
+					"answer": "9 pages",
+					"from": "g4-m01-l05",
+					"how": "35 ÷ 4 = 8 R3. The last 3 photos need a page of their own.",
+					"check": "4*8+3 = 35"
+				},
+				{
+					"ask": "Mount Everest is 29,032 feet high. In that number, what place is the 9 in?",
+					"answer": "The thousands place",
+					"from": "g4-m03-l01"
+				},
+				{
+					"ask": "Two friends collect stamps. Aliya has 296 and Ben has 418. Round to the nearest hundred. About how many do they have together?",
+					"answer": "About 700",
+					"from": "g4-m01-l06",
+					"check": "300+400 = 700"
+				},
+				{
+					"ask": "Write this number with digits: four hundred twelve thousand, sixty-five.",
+					"answer": "412,065",
+					"from": "g4-m03-l01",
+					"check": "412*1000+65 = 412065"
+				},
+				{
+					"ask": "Write all the factor pairs of 22.",
+					"answer": "1 × 22 and 2 × 11",
+					"from": "g4-m02-l01",
+					"check": "2*11 = 22"
+				},
+				{
+					"ask": "One building has 9 floors. Another has 4 times as many. How many floors do the two buildings have together?",
+					"answer": "45 floors",
+					"from": "g4-m01-l02",
+					"how": "The tall building has 4 × 9 = 36 floors. Add the 9 floors of the first one.",
+					"check": "9+4*9 = 45"
+				},
+				{
+					"ask": "Omari says the 8 in 80,000 is worth 1,000 times the 8 in 8,000. Is that right? Explain.",
+					"answer": "No. It is worth 10 times as much, because 8,000 × 10 = 80,000.",
+					"from": "g4-m03-l02",
+					"how": "Moving one place to the left makes a digit worth ten times as much.",
+					"check": "80000/8000 = 10"
+				},
+				{
+					"ask": "Write the first five terms of \"start at 9, add 9\". What do you notice about them?",
+					"answer": "9, 18, 27, 36, 45. They are all multiples of 9. They also go odd, even, odd, even.",
+					"from": "g4-m02-l06",
+					"check": "9*5 = 45"
+				},
+				{
+					"ask": "A bus picks up 8 people at each of 6 stops. Then 15 people get off at the museum. How many people are still on the bus?",
+					"answer": "33 people",
+					"from": "g4-m01-l04",
+					"how": "6 stops with 8 people is 48 on the bus. Then 15 leave.",
+					"check": "6*8-15 = 33"
+				},
+				{
+					"ask": "A quilt has 36 square patches. Which factor pairs make a quilt with at least 3 patches on each side?",
+					"answer": "3 × 12, 4 × 9 and 6 × 6",
+					"from": "g4-m02-l02",
+					"check": "4*9 = 36"
+				},
+				{
+					"ask": "In 55,000, how many times as much is the first 5 worth as the second 5?",
+					"answer": "10 times as much",
+					"from": "g4-m03-l02",
+					"check": "50000/5000 = 10"
+				},
+				{
+					"ask": "A stack of 100 sheets of paper is about 1 centimeter thick. How many sheets are in a stack about 10 centimeters thick?",
+					"answer": "About 1,000 sheets",
+					"from": "g4-m03-l02",
+					"check": "100*10 = 1000"
+				},
+				{
+					"ask": "Is 96 a multiple of 8? Show the fact.",
+					"answer": "Yes, 8 × 12 = 96.",
+					"from": "g4-m02-l03",
+					"check": "8*12 = 96"
+				},
+				{
+					"ask": "Multiply: 600 × 10 = ?",
+					"answer": "6,000",
+					"from": "g4-m03-l02",
+					"check": "600*10 = 6000"
+				},
+				{
+					"ask": "Pia wrote \"thirty thousand, six hundred\" as 3,600. What went wrong? Write the number correctly.",
+					"answer": "Pia left out a place. It is 30,600.",
+					"from": "g4-m03-l01",
+					"how": "Thirty thousands need digits up to the ten thousands place. 3,600 is only three thousand, six hundred.",
+					"check": "30*1000+600 = 30600"
+				},
+				{
+					"ask": "Is 39 prime or composite? Show how you know.",
+					"answer": "Composite, because 3 × 13 = 39.",
+					"from": "g4-m02-l04",
+					"check": "3*13 = 39"
+				},
+				{
+					"ask": "Write the number that has 5 hundred thousands, 2 ten thousands, 0 thousands, 7 hundreds, 3 tens and 0 ones.",
+					"answer": "520,730",
+					"from": "g4-m03-l01",
+					"check": "500000+20000+700+30 = 520730"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "Write with digits: 600,000 + 20,000 + 900 + 4.",
+					"answer": "620,904",
+					"from": "g4-m03-l03",
+					"check": "600000+20000+900+4 = 620904"
+				},
+				{
+					"ask": "True or false: 40 is 8 times as many as 5. How do you know?",
+					"answer": "True, because 8 × 5 = 40.",
+					"from": "g4-m01-l01",
+					"check": "5*8 = 40"
+				},
+				{
+					"ask": "A bank packs $1 bills in bundles of 100. It has 63 bundles. How many bills is that?",
+					"answer": "6,300 bills",
+					"from": "g4-m03-l03",
+					"check": "63*100 = 6300"
+				},
+				{
+					"ask": "One factor of 65 is 5. What is its partner?",
+					"answer": "13",
+					"from": "g4-m02-l01",
+					"check": "65/5 = 13"
+				},
+				{
+					"ask": "A snail climbs a wall. Every hour it climbs 5 inches, and it starts 7 inches up. How high is it after 1, 2, 3 and 4 hours?",
+					"answer": "12, 17, 22 and 27 inches",
+					"from": "g4-m02-l05",
+					"check": "7+4*5 = 27"
+				},
+				{
+					"ask": "Write this number with digits: nine hundred thousand, thirty.",
+					"answer": "900,030",
+					"from": "g4-m03-l01",
+					"check": "900*1000+30 = 900030"
+				},
+				{
+					"ask": "Rui says that 49 has only one factor pair besides 1 × 49, and that both factors are the same. Is Rui right?",
+					"answer": "Yes. The only other pair is 7 × 7, because 49 is a square number.",
+					"from": "g4-m02-l02",
+					"how": "Try 2, 3, 4, 5 and 6. None of them divides 49 evenly. Then 7 meets itself.",
+					"check": "7*7 = 49"
+				},
+				{
+					"ask": "Denali is 20,310 feet high. Mount Kilimanjaro is 19,341 feet high. Which mountain is higher? Which digit tells you?",
+					"answer": "Denali. The ten thousands digit tells you: 2 is more than 1.",
+					"from": "g4-m03-l04",
+					"check": "20310-19341 = 969"
+				},
+				{
+					"ask": "50 plates are packed in boxes of 8. How many boxes do you need for all the plates?",
+					"answer": "7 boxes",
+					"from": "g4-m01-l05",
+					"how": "50 ÷ 8 = 6 R2, and the 2 extra plates need a box.",
+					"check": "8*6+2 = 50"
+				},
+				{
+					"ask": "Write the multiples of 8 between 50 and 90.",
+					"answer": "56, 64, 72, 80, 88",
+					"from": "g4-m02-l03",
+					"check": "8*11 = 88"
+				},
+				{
+					"ask": "How many times as much is the 6 in 60,000 worth as the 6 in 600?",
+					"answer": "100 times as much",
+					"from": "g4-m03-l02",
+					"check": "60000/600 = 100"
+				},
+				{
+					"ask": "A cheetah runs 70 miles in an hour. That is 7 times as far as a jogger goes in an hour. How far does the jogger go?",
+					"answer": "10 miles",
+					"from": "g4-m01-l02",
+					"check": "70/7 = 10"
+				},
+				{
+					"ask": "Divide: 4,000 ÷ 10 = ?",
+					"answer": "400",
+					"from": "g4-m03-l02",
+					"check": "4000/10 = 400"
+				},
+				{
+					"ask": "Which is greater, 508,731 or 508,371?",
+					"answer": "508,731, because 7 hundreds is more than 3 hundreds",
+					"from": "g4-m03-l04",
+					"check": "508731-508371 = 360"
+				},
+				{
+					"ask": "A robot kit has 80 pieces. You use 26 pieces for the body and share the rest equally among 6 legs. How many pieces go in each leg?",
+					"answer": "9 pieces",
+					"from": "g4-m01-l04",
+					"how": "Take away the body pieces first: 80 - 26 = 54. Then divide by 6.",
+					"check": "(80-26)/6 = 9"
+				},
+				{
+					"ask": "A clock chimes every 6 minutes, starting 6 minutes after noon. Will it chime at 45 minutes after noon?",
+					"answer": "No. 45 is not a multiple of 6. It chimes at 42 and 48 minutes.",
+					"from": "g4-m02-l03",
+					"check": "6*7+3 = 45"
+				},
+				{
+					"ask": "A lemonade stand made $6 on Friday. On Saturday it made 5 times as much. How many more dollars did it make on Saturday than on Friday?",
+					"answer": "$24 more",
+					"from": "g4-m01-l03",
+					"how": "Saturday was 5 × 6 = 30 dollars. \"How many more\" means subtract the 6.",
+					"check": "5*6-6 = 24"
+				},
+				{
+					"ask": "Write 48,016 in expanded form.",
+					"answer": "40,000 + 8,000 + 10 + 6",
+					"from": "g4-m03-l03",
+					"check": "40000+8000+10+6 = 48016"
+				},
+				{
+					"ask": "A family drives 312 miles on Monday and 198 miles on Tuesday. The trip is 700 miles. How far is left? Estimate first.",
+					"answer": "190 miles. The estimate is 700 - 300 - 200, or 200.",
+					"from": "g4-m01-l06",
+					"how": "Subtract each day from the whole trip, or add the two days and subtract once.",
+					"check": "700-312-198 = 190"
+				},
+				{
+					"ask": "Gus says 99,999 is greater than 100,000 because 9 is the biggest digit. Is Gus right? Explain.",
+					"answer": "No. 100,000 is greater. It has a digit in the hundred thousands place, and 99,999 has none.",
+					"from": "g4-m03-l04",
+					"how": "Line up the places from the right. The number that reaches the bigger place is greater, whatever its digits are.",
+					"check": "100000-99999 = 1"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "5, 10, 20, 40. What rule could make this pattern? What are the next two numbers?",
+					"answer": "Multiply by 2. Next come 80 and 160.",
+					"from": "g4-m02-l05",
+					"check": "40*2*2 = 160"
+				},
+				{
+					"ask": "Write the correct sign, >, = or <: 60,000 + 400 ___ 60,040.",
+					"answer": "60,400 > 60,040",
+					"from": "g4-m03-l04",
+					"check": "60000+400 = 60400"
+				},
+				{
+					"ask": "A theater has 612 seats. 187 are empty tonight. Round to the nearest hundred. About how many people came?",
+					"answer": "About 400 people",
+					"from": "g4-m01-l06",
+					"check": "600-200 = 400"
+				},
+				{
+					"ask": "Mount Kilimanjaro is 19,341 feet high. About how high is that to the nearest thousand feet?",
+					"answer": "About 19,000 feet",
+					"from": "g4-m03-l05"
+				},
+				{
+					"ask": "Asha has 37 stickers. She wants to share them equally among some friends with none left over. Why is that so hard?",
+					"answer": "37 is prime. The only equal shares are 1 friend with 37 or 37 friends with 1 each.",
+					"from": "g4-m02-l04"
+				},
+				{
+					"ask": "Write 215,009 in words.",
+					"answer": "two hundred fifteen thousand, nine",
+					"from": "g4-m03-l01"
+				},
+				{
+					"ask": "A number rounds to 5,000 to the nearest thousand. What is the smallest whole number it could be? What is the largest?",
+					"answer": "The smallest is 4,500 and the largest is 5,499.",
+					"from": "g4-m03-l06",
+					"how": "Halfway between 4,000 and 5,000 is 4,500, and halfway rounds up. 5,500 would already round to 6,000.",
+					"check": "5000-500 = 4500"
+				},
+				{
+					"ask": "Coach Bell has 12 tennis balls and 3 times as many whistles as Coach Kim. Coach Kim has 2 whistles. How many whistles does Coach Bell have?",
+					"answer": "6 whistles",
+					"from": "g4-m01-l03",
+					"how": "The 12 tennis balls are extra. They are not needed for this question.",
+					"check": "3*2 = 6"
+				},
+				{
+					"ask": "Round 384,509 to the nearest hundred thousand.",
+					"answer": "400,000",
+					"from": "g4-m03-l06"
+				},
+				{
+					"ask": "Grass seed mats are laid in a pattern: 1 mat in shape 1, 4 in shape 2, 7 in shape 3. Each shape adds 3 mats. How many mats are in shape 8?",
+					"answer": "22 mats",
+					"from": "g4-m02-l06",
+					"how": "Shape 8 comes after 7 steps of adding 3. That is 21 more than the first shape.",
+					"check": "1+7*3 = 22"
+				},
+				{
+					"ask": "A tailor has 47 buttons. Each shirt needs 6 buttons. How many shirts can be finished, and how many buttons are left?",
+					"answer": "7 shirts, with 5 buttons left",
+					"from": "g4-m01-l05",
+					"check": "6*7+5 = 47"
+				},
+				{
+					"ask": "Round 65,120 to the nearest ten thousand.",
+					"answer": "70,000",
+					"from": "g4-m03-l05"
+				},
+				{
+					"ask": "Round 7,482 to the nearest thousand.",
+					"answer": "7,000",
+					"from": "g4-m03-l05"
+				},
+				{
+					"ask": "Find all the factor pairs of 32.",
+					"answer": "1 × 32, 2 × 16, 4 × 8",
+					"from": "g4-m02-l02",
+					"check": "4*8 = 32"
+				},
+				{
+					"ask": "Put these in order from least to greatest: 31,900; 9,310; 31,090; 39,100.",
+					"answer": "9,310; 31,090; 31,900; 39,100",
+					"from": "g4-m03-l04"
+				},
+				{
+					"ask": "Always, sometimes or never: a multiple of 6 is also a multiple of 3. Explain.",
+					"answer": "Always. Every 6 is made of two 3s, so groups of 6 can be split into groups of 3.",
+					"from": "g4-m02-l03",
+					"how": "Try 6, 12, 18 and 24. Each one can be counted by 3s.",
+					"check": "6*4/3 = 8"
+				},
+				{
+					"ask": "Write 902,070 in expanded form.",
+					"answer": "900,000 + 2,000 + 70",
+					"from": "g4-m03-l03",
+					"check": "900000+2000+70 = 902070"
+				},
+				{
+					"ask": "Is 7 a factor of 56? What is its partner?",
+					"answer": "Yes. Its partner is 8.",
+					"from": "g4-m02-l01",
+					"check": "56/7 = 8"
+				},
+				{
+					"ask": "Nine friends each bring 4 rice balls to a picnic. They eat 28 of them. How many are left?",
+					"answer": "8 rice balls",
+					"from": "g4-m01-l04",
+					"how": "9 groups of 4 is 36. Take away the 28 that were eaten.",
+					"check": "9*4-28 = 8"
+				},
+				{
+					"ask": "Round 29,964 to the nearest hundred.",
+					"answer": "30,000",
+					"from": "g4-m03-l06",
+					"how": "The hundreds are 9, and the 64 rounds up. 9 hundreds and 1 more hundred roll over into the thousands."
+				}
+			]
+		},
+		{
+			"timed": 40,
+			"problems": [
+				{
+					"ask": "An adult ticket costs $12. A child's ticket costs $5 less. How much is a child's ticket?",
+					"answer": "$7",
+					"from": "g4-m01-l03",
+					"check": "12-5 = 7"
+				},
+				{
+					"ask": "Which of these is a multiple of 7: 48, 54 or 91?",
+					"answer": "91, because 7 × 13 = 91",
+					"from": "g4-m02-l03",
+					"check": "7*13 = 91"
+				},
+				{
+					"ask": "A bookshop sold 3,850 comics in spring and 4,675 comics in summer. How many comics did it sell in all?",
+					"answer": "8,525 comics",
+					"from": "g4-m04-l01",
+					"check": "3850+4675 = 8525"
+				},
+				{
+					"ask": "A square garden has 25 plants in equal rows, with the same number in each row as there are rows. One row dies. How many plants are left?",
+					"answer": "20 plants",
+					"from": "g4-m02-l01",
+					"how": "The factor pair with two equal factors is 5 × 5. One row is 5 plants.",
+					"check": "25-5 = 20"
+				},
+				{
+					"ask": "Subtract: 8,524 - 3,761 = ?",
+					"answer": "4,763",
+					"from": "g4-m04-l03",
+					"check": "8524-3761 = 4763"
+				},
+				{
+					"ask": "A taxi holds 4 riders. 27 dancers need to get to a show. How many taxis do they need?",
+					"answer": "7 taxis",
+					"from": "g4-m01-l05",
+					"check": "4*6+3 = 27"
+				},
+				{
+					"ask": "Find all the factor pairs of 80.",
+					"answer": "1 × 80, 2 × 40, 4 × 20, 5 × 16, 8 × 10",
+					"from": "g4-m02-l02",
+					"check": "8*10 = 80"
+				},
+				{
+					"ask": "A space game gives you 148,900 points for landing on Mars and 72,350 points for getting home. How many points is that together?",
+					"answer": "221,250 points",
+					"from": "g4-m04-l02",
+					"check": "148900+72350 = 221250"
+				},
+				{
+					"ask": "A cook has 60 dumplings. 4 tables order 9 dumplings each. How many dumplings are left?",
+					"answer": "24 dumplings",
+					"from": "g4-m01-l04",
+					"how": "The tables take 4 × 9 = 36. Subtract that from 60.",
+					"check": "60-4*9 = 24"
+				},
+				{
+					"ask": "Juno lined up 45,210 + 6,300 so that the 6 was under the 4, and got 108,210. What went wrong? Find the right sum.",
+					"answer": "Juno lined the numbers up on the left. The right sum is 51,510.",
+					"from": "g4-m04-l02",
+					"how": "The 6 in 6,300 is 6 thousands, so it goes under the 5 in 45,210. Line up the ones first.",
+					"check": "45210+6300 = 51510"
+				},
+				{
+					"ask": "Which is greatest: 87,650, 88,065 or 87,999?",
+					"answer": "88,065",
+					"from": "g4-m03-l04"
+				},
+				{
+					"ask": "A tree farm plants 10 trees in week 1 and 15 more trees every week after that. The totals go 10, 25, 40. What are the next two totals?",
+					"answer": "55 and 70",
+					"from": "g4-m02-l05",
+					"check": "40+15+15 = 70"
+				},
+				{
+					"ask": "Add: 356,274 + 189,558 = ?",
+					"answer": "545,832",
+					"from": "g4-m04-l02",
+					"check": "356274+189558 = 545832"
+				},
+				{
+					"ask": "Which number is 500,000 + 6,000 + 80? Choose: 560,080, 506,080 or 506,800.",
+					"answer": "506,080",
+					"from": "g4-m03-l03",
+					"check": "500000+6000+80 = 506080"
+				},
+				{
+					"ask": "A sunflower is 9 feet tall. A sunflower in the garden next door is 3 feet tall. How many times as tall is the first one?",
+					"answer": "3 times as tall",
+					"from": "g4-m01-l02",
+					"check": "9/3 = 3"
+				},
+				{
+					"ask": "The rule is \"start at 1, add 2\". Will 100 ever be in this pattern? Explain.",
+					"answer": "No. The terms start odd and go up by 2, so they are always odd. 100 is even.",
+					"from": "g4-m02-l06",
+					"how": "Adding 2 never changes odd to even. That is a feature the rule does not say out loud."
+				},
+				{
+					"ask": "Round 12,500 to the nearest thousand.",
+					"answer": "13,000",
+					"from": "g4-m03-l05",
+					"how": "12,500 is exactly halfway, and halfway rounds up."
+				},
+				{
+					"ask": "Which of these numbers is prime: 33, 41 or 49?",
+					"answer": "41",
+					"from": "g4-m02-l04",
+					"how": "33 = 3 × 11 and 49 = 7 × 7, so both are composite."
+				},
+				{
+					"ask": "A hiker walks 3 miles each morning and 4 miles each afternoon. How far does the hiker walk in 6 days?",
+					"answer": "42 miles",
+					"from": "g4-m01-l04",
+					"how": "One day is 3 + 4 = 7 miles. Multiply by 6 days.",
+					"check": "(3+4)*6 = 42"
+				},
+				{
+					"ask": "Round 846,275 to the nearest ten thousand.",
+					"answer": "850,000",
+					"from": "g4-m03-l06"
+				},
+				{
+					"ask": "Subtract: 74,382 - 26,915 = ?",
+					"answer": "47,467",
+					"from": "g4-m04-l03",
+					"check": "74382-26915 = 47467"
+				},
+				{
+					"ask": "A radio station gives away a prize to caller number one hundred thousand, seven. Write that number with digits.",
+					"answer": "100,007",
+					"from": "g4-m03-l01",
+					"check": "100*1000+7 = 100007"
+				},
+				{
+					"ask": "Mount Everest is 29,032 feet high. Denali is 20,310 feet high. How much higher is Everest?",
+					"answer": "8,722 feet higher",
+					"from": "g4-m04-l03",
+					"check": "29032-20310 = 8722"
+				},
+				{
+					"ask": "48 is 6 times as many as what number?",
+					"answer": "8",
+					"from": "g4-m01-l01",
+					"check": "48/6 = 8"
+				},
+				{
+					"ask": "Round to the nearest hundred and estimate: 678 + 219 + 94.",
+					"answer": "About 1,000",
+					"from": "g4-m01-l06",
+					"check": "700+200+100 = 1000"
+				},
+				{
+					"ask": "Add: 27,608 + 5,493 = ?",
+					"answer": "33,101",
+					"from": "g4-m04-l01",
+					"check": "27608+5493 = 33101"
+				},
+				{
+					"ask": "Which number is ten times as much as 3,400? Choose: 340, 34,000 or 340,000.",
+					"answer": "34,000",
+					"from": "g4-m03-l02",
+					"check": "3400*10 = 34000"
+				},
+				{
+					"ask": "Add: 4,385 + 2,947 = ?",
+					"answer": "7,332",
+					"from": "g4-m04-l01",
+					"check": "4385+2947 = 7332"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "Subtract: 7,000 - 2,846 = ?",
+					"answer": "4,154",
+					"from": "g4-m04-l04",
+					"check": "7000-2846 = 4154"
+				},
+				{
+					"ask": "Which number from 30 to 40 is a square number? Write its factor pair.",
+					"answer": "36 = 6 × 6",
+					"from": "g4-m02-l02",
+					"check": "6*6 = 36"
+				},
+				{
+					"ask": "Subtract: 415,230 - 182,470 = ?",
+					"answer": "232,760",
+					"from": "g4-m04-l03",
+					"check": "415230-182470 = 232760"
+				},
+				{
+					"ask": "Add: 9,867 + 4,578 = ?",
+					"answer": "14,445",
+					"from": "g4-m04-l01",
+					"check": "9867+4578 = 14445"
+				},
+				{
+					"ask": "Is 74 a multiple of 6? How do you know?",
+					"answer": "No. 6 × 12 = 72, so 2 are left over.",
+					"from": "g4-m02-l03",
+					"check": "6*12+2 = 74"
+				},
+				{
+					"ask": "A penguin colony has 30,000 birds. 12,475 of them are chicks. How many are grown up?",
+					"answer": "17,525 birds",
+					"from": "g4-m04-l04",
+					"check": "30000-12475 = 17525"
+				},
+				{
+					"ask": "A phone battery is at 100. It loses 9 every hour. What does it show after 1, 2, 3 and 4 hours?",
+					"answer": "91, 82, 73 and 64",
+					"from": "g4-m02-l05",
+					"check": "100-4*9 = 64"
+				},
+				{
+					"ask": "Work it out, then check with addition: 6,218 - 2,593.",
+					"answer": "3,625. Check: 3,625 + 2,593 = 6,218.",
+					"from": "g4-m04-l05",
+					"check": "6218-2593 = 3625"
+				},
+				{
+					"ask": "Write in digits: 45 thousands and 8 hundreds.",
+					"answer": "45,800",
+					"from": "g4-m03-l03",
+					"check": "45*1000+8*100 = 45800"
+				},
+				{
+					"ask": "A farmer has 7 crates of 8 melons and 145 loose melons. How many melons is that? Check that your answer makes sense.",
+					"answer": "201 melons. The estimate is about 60 + 150, or 210.",
+					"from": "g4-m01-l06",
+					"how": "7 × 8 = 56, which is close to 60. Then add the loose melons.",
+					"check": "7*8+145 = 201"
+				},
+				{
+					"ask": "One town raised $81,406 for a new pool. Another raised $81,460. Which town raised more, and by how much?",
+					"answer": "The second town, by $54",
+					"from": "g4-m03-l04",
+					"check": "81460-81406 = 54"
+				},
+				{
+					"ask": "Is 87 prime or composite? Show how you know.",
+					"answer": "Composite, because 3 × 29 = 87.",
+					"from": "g4-m02-l04",
+					"check": "3*29 = 87"
+				},
+				{
+					"ask": "In 740,218, what place is the 4 in, and what is it worth?",
+					"answer": "The ten thousands place. It is worth 40,000.",
+					"from": "g4-m03-l01",
+					"check": "4*10000 = 40000"
+				},
+				{
+					"ask": "Lev says 47,820 + 31,455 = 69,275. Use an estimate to show it can't be right. Then fix it.",
+					"answer": "The estimate is about 48,000 + 31,000, or 79,000. The right sum is 79,275.",
+					"from": "g4-m04-l05",
+					"how": "The estimate is 10,000 away from Lev's answer. Lev forgot to add a ten thousand.",
+					"check": "47820+31455 = 79275"
+				},
+				{
+					"ask": "Write six terms of \"start at 3, add 5\". What do you notice about odd and even?",
+					"answer": "3, 8, 13, 18, 23, 28. They go odd, even, odd, even.",
+					"from": "g4-m02-l06",
+					"check": "3+5*5 = 28"
+				},
+				{
+					"ask": "A ferry carried 203,416 people last year and 197,809 this year. How many people is that in the two years?",
+					"answer": "401,225 people",
+					"from": "g4-m04-l02",
+					"check": "203416+197809 = 401225"
+				},
+				{
+					"ask": "A truck carries 10 boxes. Each box has 10 bags, and each bag has 10 rubber ducks. How many rubber ducks are in the truck?",
+					"answer": "1,000 rubber ducks",
+					"from": "g4-m03-l02",
+					"how": "One box has 10 × 10 = 100 ducks. Ten boxes have ten times as many.",
+					"check": "10*10*10 = 1000"
+				},
+				{
+					"ask": "Subtract: 50,302 - 17,658 = ?",
+					"answer": "32,644",
+					"from": "g4-m04-l04",
+					"check": "50302-17658 = 32644"
+				},
+				{
+					"ask": "A city library lent out 463,912 books. The newspaper wants an easy number, to the nearest ten thousand. What should it print?",
+					"answer": "460,000 books",
+					"from": "g4-m03-l06"
+				},
+				{
+					"ask": "Bao subtracted 5,274 - 1,658 and got 4,424. In every place, Bao took the smaller digit from the bigger digit. Find the right answer.",
+					"answer": "3,616",
+					"from": "g4-m04-l03",
+					"how": "You have to take the bottom digit from the top digit. When the top digit is too small, trade 1 from the next place for 10.",
+					"check": "5274-1658 = 3616"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "Write with digits: seventy-three thousand, eight.",
+					"answer": "73,008",
+					"from": "g4-m03-l01",
+					"check": "73*1000+8 = 73008"
+				},
+				{
+					"ask": "An airport had 18,300 suitcases on Friday and 4,750 fewer on Saturday. How many suitcases were there on the two days together?",
+					"answer": "31,850 suitcases",
+					"from": "g4-m04-l06",
+					"how": "Saturday had 18,300 - 4,750 = 13,550. Then add Friday and Saturday.",
+					"check": "18300+18300-4750 = 31850"
+				},
+				{
+					"ask": "Multiply: 7 × 600 = ?",
+					"answer": "4,200",
+					"from": "g4-m05-l01",
+					"check": "7*600 = 4200"
+				},
+				{
+					"ask": "A museum had 24,680 visitors in May and 31,250 in June. Its goal for the two months was 60,000. How many visitors short was it?",
+					"answer": "4,070 visitors short",
+					"from": "g4-m04-l06",
+					"how": "Add the two months to get 55,930. Then subtract from the goal.",
+					"check": "60000-24680-31250 = 4070"
+				},
+				{
+					"ask": "A runner's watch counted 11,756 steps on Monday and 9,488 on Tuesday. How many steps is that?",
+					"answer": "21,244 steps",
+					"from": "g4-m04-l01",
+					"check": "11756+9488 = 21244"
+				},
+				{
+					"ask": "Round 53,749 to the nearest hundred.",
+					"answer": "53,700",
+					"from": "g4-m03-l06"
+				},
+				{
+					"ask": "A drummer hits the drum 90 times a minute. How many hits is that in 6 minutes?",
+					"answer": "540 hits",
+					"from": "g4-m05-l01",
+					"check": "6*90 = 540"
+				},
+				{
+					"ask": "Lila says 2 can't be prime because it is even. Is Lila right?",
+					"answer": "No. 2 has just one factor pair, 1 × 2, so it is prime. It is the only even prime.",
+					"from": "g4-m02-l04",
+					"how": "Prime does not mean odd. It means the number has exactly two factors, 1 and itself.",
+					"check": "1*2 = 2"
+				},
+				{
+					"ask": "Divide: 8,000 ÷ 800 = ?",
+					"answer": "10",
+					"from": "g4-m03-l02",
+					"check": "8000/800 = 10"
+				},
+				{
+					"ask": "Tiles go star, star, moon, star, star, moon, over and over. Is the 24th tile a star or a moon?",
+					"answer": "A moon",
+					"from": "g4-m02-l06",
+					"how": "The pattern is 3 tiles long. Every multiple of 3 is a moon, and 24 is a multiple of 3.",
+					"check": "3*8 = 24"
+				},
+				{
+					"ask": "Write any number that is greater than 709,900 and less than 710,000.",
+					"answer": "Any number from 709,901 to 709,999",
+					"from": "g4-m03-l04"
+				},
+				{
+					"ask": "Subtract: 200,000 - 63,518 = ?",
+					"answer": "136,482",
+					"from": "g4-m04-l04",
+					"check": "200000-63518 = 136482"
+				},
+				{
+					"ask": "Multiply: 60 × 80 = ?",
+					"answer": "4,800",
+					"from": "g4-m05-l01",
+					"check": "60*80 = 4800"
+				},
+				{
+					"ask": "Nadia worked out 9,000 - 4,365 = 5,635. Check it with addition. What is the right answer?",
+					"answer": "5,635 + 4,365 = 10,000, not 9,000. The right answer is 4,635.",
+					"from": "g4-m04-l05",
+					"how": "Add the answer and the number you took away. You should land back on the number you started with.",
+					"check": "9000-4365 = 4635"
+				},
+				{
+					"ask": "A gardener has 26 tomato plants for equal rows. What are all the choices?",
+					"answer": "1 × 26 or 2 × 13, turned either way",
+					"from": "g4-m02-l01",
+					"check": "2*13 = 26"
+				},
+				{
+					"ask": "A charity counts coins in jars of 1,000 and rolls of 100. It has 27 jars and 6 rolls. How many coins is that?",
+					"answer": "27,600 coins",
+					"from": "g4-m03-l03",
+					"check": "27*1000+6*100 = 27600"
+				},
+				{
+					"ask": "Add: 65,408 + 7,925 + 310,264 = ?",
+					"answer": "383,597",
+					"from": "g4-m04-l02",
+					"check": "65408+7925+310264 = 383597"
+				},
+				{
+					"ask": "Round 249,870 to the nearest thousand.",
+					"answer": "250,000",
+					"from": "g4-m03-l05"
+				},
+				{
+					"ask": "Start at 100 and subtract 12. Write the first five terms.",
+					"answer": "100, 88, 76, 64, 52",
+					"from": "g4-m02-l05",
+					"check": "100-4*12 = 52"
+				},
+				{
+					"ask": "The Nile is about 4,130 miles long. The Mississippi is about 2,340 miles long. About how much longer is the Nile?",
+					"answer": "About 1,790 miles longer",
+					"from": "g4-m04-l06",
+					"check": "4130-2340 = 1790"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "Multiply: 6 × 78 = ?",
+					"answer": "468",
+					"from": "g4-m05-l02",
+					"check": "6*78 = 468"
+				},
+				{
+					"ask": "Subtract: 60,040 - 8,275 = ?",
+					"answer": "51,765",
+					"from": "g4-m04-l04",
+					"check": "60040-8275 = 51765"
+				},
+				{
+					"ask": "Multiply: 4 × 2,316 = ?",
+					"answer": "9,264",
+					"from": "g4-m05-l03",
+					"check": "4*2316 = 9264"
+				},
+				{
+					"ask": "Multiply: 9 × 3,000 = ?",
+					"answer": "27,000",
+					"from": "g4-m05-l01",
+					"check": "9*3000 = 27000"
+				},
+				{
+					"ask": "In 6,600, the first 6 is worth how many times as much as the second 6?",
+					"answer": "10 times as much",
+					"from": "g4-m03-l02",
+					"check": "6000/600 = 10"
+				},
+				{
+					"ask": "Multiply: 7 × 508 = ?",
+					"answer": "3,556",
+					"from": "g4-m05-l03",
+					"check": "7*508 = 3556"
+				},
+				{
+					"ask": "Two six-digit numbers start with the same three digits. Is it always, sometimes or never true that the one with the bigger ones digit is greater? Explain.",
+					"answer": "Sometimes. The hundreds and tens digits are compared first, so 400,219 is less than 400,300, even though 9 is more than 0. But 400,219 is greater than 400,213.",
+					"from": "g4-m03-l04",
+					"how": "Go from the left and stop at the first place that differs. The ones only matter when every other place is the same.",
+					"check": "400300-400219 = 81"
+				},
+				{
+					"ask": "A lake holds 500,000 gallons of water. 126,400 gallons flow out in July and 98,750 in August. How much is left?",
+					"answer": "274,850 gallons",
+					"from": "g4-m04-l06",
+					"how": "Subtract July and then August, or add the two months and subtract once.",
+					"check": "500000-126400-98750 = 274850"
+				},
+				{
+					"ask": "A yoga class lasts 55 minutes. Ana goes 3 times a week. How many minutes is that in a week?",
+					"answer": "165 minutes",
+					"from": "g4-m05-l02",
+					"check": "3*55 = 165"
+				},
+				{
+					"ask": "A cat video had 6,790 views on Monday and 8,455 on Tuesday. A dog video had 14,980 views. Which video had more views, and by how many?",
+					"answer": "The cat video, by 265 views",
+					"from": "g4-m04-l01",
+					"how": "Add the cat video's two days first: 15,245. Then compare with 14,980.",
+					"check": "6790+8455-14980 = 265"
+				},
+				{
+					"ask": "Ty multiplied 23 × 14 with an area model and got 200 + 12 = 212. Which two boxes did Ty leave out? Find the right product.",
+					"answer": "Ty left out 20 × 4 = 80 and 3 × 10 = 30. The product is 322.",
+					"from": "g4-m05-l04",
+					"how": "Split both numbers: 20 and 3, 10 and 4. Each part of one number has to meet each part of the other, so there are 4 boxes.",
+					"check": "20*10+20*4+3*10+3*4 = 322"
+				},
+				{
+					"ask": "A car cost $23,150 when it was new. Now it costs $15,890. How much has the price dropped?",
+					"answer": "$7,260",
+					"from": "g4-m04-l03",
+					"check": "23150-15890 = 7260"
+				},
+				{
+					"ask": "Write 118,300 in expanded form.",
+					"answer": "100,000 + 10,000 + 8,000 + 300",
+					"from": "g4-m03-l03",
+					"check": "100000+10000+8000+300 = 118300"
+				},
+				{
+					"ask": "Find all the factor pairs of 96.",
+					"answer": "1 × 96, 2 × 48, 3 × 32, 4 × 24, 6 × 16, 8 × 12",
+					"from": "g4-m02-l02",
+					"check": "8*12 = 96"
+				},
+				{
+					"ask": "A stadium counted 47,500 fans. The announcer rounds to the nearest thousand. What does the announcer say?",
+					"answer": "48,000 fans",
+					"from": "g4-m03-l05"
+				},
+				{
+					"ask": "Multiply: 34 × 27 = ?",
+					"answer": "918",
+					"from": "g4-m05-l04",
+					"check": "34*27 = 918"
+				},
+				{
+					"ask": "Work it out and check with subtraction: 23,408 + 18,795.",
+					"answer": "42,203. Check: 42,203 - 18,795 = 23,408.",
+					"from": "g4-m04-l05",
+					"check": "23408+18795 = 42203"
+				},
+				{
+					"ask": "A plane flies 2,475 miles from one city to another. It flies there and back, and then there again. How many miles does it fly?",
+					"answer": "7,425 miles",
+					"from": "g4-m05-l03",
+					"check": "3*2475 = 7425"
+				},
+				{
+					"ask": "Someone wins a prize of three hundred five thousand, forty dollars. Write the amount with digits.",
+					"answer": "$305,040",
+					"from": "g4-m03-l01",
+					"check": "305*1000+40 = 305040"
+				},
+				{
+					"ask": "Sam says 5 × 800 has only two zeros, because 800 has two zeros. Work it out. Why is there an extra zero?",
+					"answer": "4,000. 5 × 8 = 40 already has a zero, and 40 hundreds is 4,000.",
+					"from": "g4-m05-l01",
+					"how": "Multiply the digits first, then the hundreds. The product 40 brings a zero of its own.",
+					"check": "5*800 = 4000"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "A theater has 36 rows with 24 seats in each row. How many seats does it have?",
+					"answer": "864 seats",
+					"from": "g4-m05-l04",
+					"check": "36*24 = 864"
+				},
+				{
+					"ask": "A dog walker takes 12,480 steps on Monday and 9,975 on Tuesday. The goal is 30,000 steps in three days. How many steps are left for Wednesday?",
+					"answer": "7,545 steps",
+					"from": "g4-m04-l01",
+					"how": "Add the two days, 22,455, and take that from 30,000.",
+					"check": "30000-12480-9975 = 7545"
+				},
+				{
+					"ask": "Round 708,936 to the nearest ten.",
+					"answer": "708,940",
+					"from": "g4-m03-l06"
+				},
+				{
+					"ask": "A zoo feeds its elephants 285 pounds of hay a day. How much hay is that in 6 days? Estimate first.",
+					"answer": "1,710 pounds. The estimate is 6 × 300, or 1,800.",
+					"from": "g4-m05-l06",
+					"check": "6*285 = 1710"
+				},
+				{
+					"ask": "List the numbers from 70 to 100 that are multiples of 10 and also multiples of 4.",
+					"answer": "80 and 100",
+					"from": "g4-m02-l03",
+					"check": "4*25 = 100"
+				},
+				{
+					"ask": "Multiply in a smart way: 39 × 6 = ?",
+					"answer": "234, because 40 × 6 = 240, and one group of 6 less is 234",
+					"from": "g4-m05-l05",
+					"check": "39*6 = 234"
+				},
+				{
+					"ask": "Subtract: 91,246 - 37,580 = ?",
+					"answer": "53,666",
+					"from": "g4-m04-l03",
+					"check": "91246-37580 = 53666"
+				},
+				{
+					"ask": "One lake is 13,008 feet long. Another is 13,080 feet long. Which lake is longer? How much longer?",
+					"answer": "The second lake, by 72 feet",
+					"from": "g4-m03-l04",
+					"check": "13080-13008 = 72"
+				},
+				{
+					"ask": "Multiply: 8 × 67 = ?",
+					"answer": "536",
+					"from": "g4-m05-l02",
+					"check": "8*67 = 536"
+				},
+				{
+					"ask": "Is 52,170 - 18,905 = 33,265 right? Check with addition.",
+					"answer": "Yes. 33,265 + 18,905 = 52,170.",
+					"from": "g4-m04-l05",
+					"check": "33265+18905 = 52170"
+				},
+				{
+					"ask": "Tala says 18 × 35 and 35 × 18 are the same, so you can start with either number. Is Tala right? What is the product?",
+					"answer": "Yes, the order does not change a product. It is 630.",
+					"from": "g4-m05-l05",
+					"how": "Turn the rectangle on its side and it still covers the same area.",
+					"check": "18*35 = 630"
+				},
+				{
+					"ask": "Estimate, then multiply: 7 × 3,905.",
+					"answer": "The estimate is 7 × 4,000, or 28,000. The product is 27,335.",
+					"from": "g4-m05-l06",
+					"check": "7*3905 = 27335"
+				},
+				{
+					"ask": "Anil rounds 34,501 to the nearest ten thousand and gets 40,000, because it rounds to 35,000 first. What went wrong?",
+					"answer": "34,501 is less than 35,000, so it is closer to 30,000. Round just once, from the number itself.",
+					"from": "g4-m03-l05",
+					"how": "The halfway point between 30,000 and 40,000 is 35,000. 34,501 is below it.",
+					"check": "35000-34501 = 499"
+				},
+				{
+					"ask": "Multiply in a smart way: 25 × 28 = ? (28 is 4 × 7.)",
+					"answer": "700, because 25 × 4 = 100 and 100 × 7 = 700",
+					"from": "g4-m05-l05",
+					"check": "25*28 = 700"
+				},
+				{
+					"ask": "Write 76,540 in expanded form.",
+					"answer": "70,000 + 6,000 + 500 + 40",
+					"from": "g4-m03-l03",
+					"check": "70000+6000+500+40 = 76540"
+				},
+				{
+					"ask": "A school orders 5 boxes of paper with 1,250 sheets in each. It uses 2,400 sheets. How many sheets are left?",
+					"answer": "3,850 sheets",
+					"from": "g4-m05-l03",
+					"how": "Find all the paper first: 5 × 1,250 = 6,250. Then take away 2,400.",
+					"check": "5*1250-2400 = 3850"
+				},
+				{
+					"ask": "A rocket model needs 10,000 tiny bricks. Yuna has put on 6,435. How many bricks are left to go?",
+					"answer": "3,565 bricks",
+					"from": "g4-m04-l04",
+					"check": "10000-6435 = 3565"
+				},
+				{
+					"ask": "Multiply: 63 × 48 = ?",
+					"answer": "3,024",
+					"from": "g4-m05-l04",
+					"check": "63*48 = 3024"
+				},
+				{
+					"ask": "A beach clean-up picked up 118,650 bottles one year and 94,875 the next. How many bottles is that?",
+					"answer": "213,525 bottles",
+					"from": "g4-m04-l02",
+					"check": "118650+94875 = 213525"
+				},
+				{
+					"ask": "Kim says 52 × 41 = 252. Use an estimate to show that this is far off. Then find the product.",
+					"answer": "The estimate is 50 × 40, or 2,000. The product is 2,132.",
+					"from": "g4-m05-l06",
+					"how": "252 is much too small. All four parts are needed: 2,000 + 50 + 80 + 2.",
+					"check": "52*41 = 2132"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "Estimate to the nearest thousand, then find the exact sum: 7,892 + 5,140.",
+					"answer": "The estimate is 13,000. The exact sum is 13,032.",
+					"from": "g4-m04-l05",
+					"check": "7892+5140 = 13032"
+				},
+				{
+					"ask": "Multiply: 8 × 4,070 = ?",
+					"answer": "32,560",
+					"from": "g4-m05-l03",
+					"check": "8*4070 = 32560"
+				},
+				{
+					"ask": "Divide: 540 ÷ 9 = ?",
+					"answer": "60",
+					"from": "g4-m06-l01",
+					"check": "540/9 = 60"
+				},
+				{
+					"ask": "Write two different numbers that both round to 300,000 to the nearest hundred thousand. Make one of them smaller than 300,000.",
+					"answer": "Many answers work, such as 260,000 and 341,000. Any number from 250,000 to 349,999 works.",
+					"from": "g4-m03-l06",
+					"how": "Halfway between 200,000 and 300,000 is 250,000. Halfway between 300,000 and 400,000 is 350,000."
+				},
+				{
+					"ask": "A band prints 4,000 posters and shares them equally among 8 towns. How many posters does each town get?",
+					"answer": "500 posters",
+					"from": "g4-m06-l01",
+					"check": "4000/8 = 500"
+				},
+				{
+					"ask": "A box of tangerines weighs 24 pounds. A truck carries 45 boxes of tangerines and one 160-pound ladder. How much is that load?",
+					"answer": "1,240 pounds",
+					"from": "g4-m05-l04",
+					"how": "The boxes weigh 24 × 45 = 1,080 pounds. Then add the ladder.",
+					"check": "24*45+160 = 1240"
+				},
+				{
+					"ask": "Three pirates find 414 gold coins and share them equally. How many coins does each pirate get?",
+					"answer": "138 coins",
+					"from": "g4-m06-l02",
+					"check": "414/3 = 138"
+				},
+				{
+					"ask": "Leah's family drove 1,875 miles to the ocean and took a longer way back, 2,340 miles. How many miles did they drive?",
+					"answer": "4,215 miles",
+					"from": "g4-m04-l01",
+					"check": "1875+2340 = 4215"
+				},
+				{
+					"ask": "Write all the prime numbers between 40 and 50.",
+					"answer": "41, 43, 47",
+					"from": "g4-m02-l04"
+				},
+				{
+					"ask": "Divide: 72 ÷ 3 = ?",
+					"answer": "24",
+					"from": "g4-m06-l02",
+					"check": "72/3 = 24"
+				},
+				{
+					"ask": "A honeybee visits about 70 flowers on one trip. About how many flowers does it visit on 20 trips?",
+					"answer": "About 1,400 flowers",
+					"from": "g4-m05-l01",
+					"check": "70*20 = 1400"
+				},
+				{
+					"ask": "Nils divides 612 ÷ 4 and says, \"6 hundreds shared by 4 is 1 hundred each. The other 2 hundreds are left over, so I drop them.\" What should Nils do with them?",
+					"answer": "Trade the 2 hundreds for 20 tens, and share those too. 612 ÷ 4 = 153.",
+					"from": "g4-m06-l02",
+					"how": "20 tens and 1 ten make 21 tens. Each share gets 5 tens, and the 1 ten left over becomes 10 ones.",
+					"check": "612/4 = 153"
+				},
+				{
+					"ask": "A library has 215,300 books. It buys 6,850 new ones and gives away 9,400 old ones. How many books does it have now?",
+					"answer": "212,750 books",
+					"from": "g4-m04-l06",
+					"how": "Add the new books and take away the old ones. The order doesn't matter.",
+					"check": "215300+6850-9400 = 212750"
+				},
+				{
+					"ask": "Divide: 2,800 ÷ 7 = ?",
+					"answer": "400",
+					"from": "g4-m06-l01",
+					"check": "2800/7 = 400"
+				},
+				{
+					"ask": "Add: 480,937 + 276,485 = ?",
+					"answer": "757,422",
+					"from": "g4-m04-l02",
+					"check": "480937+276485 = 757422"
+				},
+				{
+					"ask": "Round 95,500 to the nearest thousand.",
+					"answer": "96,000",
+					"from": "g4-m03-l05"
+				},
+				{
+					"ask": "A cinema has 18 rows of 32 seats. 95 seats are empty. How many people are there? Estimate first.",
+					"answer": "481 people. The estimate is 20 × 30 - 100, or 500.",
+					"from": "g4-m05-l06",
+					"how": "18 × 32 = 576 seats in all. Take away the empty ones.",
+					"check": "18*32-95 = 481"
+				},
+				{
+					"ask": "Divide: 435 ÷ 5 = ?",
+					"answer": "87",
+					"from": "g4-m06-l02",
+					"check": "435/5 = 87"
+				},
+				{
+					"ask": "Subtract: 100,000 - 45,209 = ?",
+					"answer": "54,791",
+					"from": "g4-m04-l04",
+					"check": "100000-45209 = 54791"
+				},
+				{
+					"ask": "Multiply in a smart way: 98 × 5 = ?",
+					"answer": "490, because 100 × 5 = 500, and two groups of 5 less is 490",
+					"from": "g4-m05-l05",
+					"check": "98*5 = 490"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "Multiply: 40 × 90 = ?",
+					"answer": "3,600",
+					"from": "g4-m05-l01",
+					"check": "40*90 = 3600"
+				},
+				{
+					"ask": "A teacher of juggling has 250 beanbags and packs them in sets of 3. How many full sets are there? How many beanbags are left?",
+					"answer": "83 full sets, with 1 beanbag left",
+					"from": "g4-m06-l03",
+					"check": "3*83+1 = 250"
+				},
+				{
+					"ask": "An accordion player practices 35 minutes every day. How many minutes is that in a week?",
+					"answer": "245 minutes",
+					"from": "g4-m05-l02",
+					"check": "7*35 = 245"
+				},
+				{
+					"ask": "Divide by breaking apart: 648 ÷ 6 = ?",
+					"answer": "108, such as 600 ÷ 6 + 48 ÷ 6",
+					"from": "g4-m06-l05",
+					"check": "648/6 = 108"
+				},
+				{
+					"ask": "Two whales swim to warm water. One swims 5,120 miles. The other swims 875 miles less. How many miles do they swim together?",
+					"answer": "9,365 miles",
+					"from": "g4-m04-l06",
+					"how": "The second whale swims 5,120 - 875 = 4,245 miles. Then add the two trips.",
+					"check": "5120+5120-875 = 9365"
+				},
+				{
+					"ask": "A rectangular dance floor covers 504 square feet. It is 9 feet wide. How long is it?",
+					"answer": "56 feet",
+					"from": "g4-m06-l04",
+					"how": "The area is 9 × the length, so divide.",
+					"check": "504/9 = 56"
+				},
+				{
+					"ask": "Add: 8,059 + 6,974 = ?",
+					"answer": "15,033",
+					"from": "g4-m04-l01",
+					"check": "8059+6974 = 15033"
+				},
+				{
+					"ask": "Divide by breaking apart: 392 ÷ 7 = ?",
+					"answer": "56, such as 350 ÷ 7 + 42 ÷ 7",
+					"from": "g4-m06-l05",
+					"check": "392/7 = 56"
+				},
+				{
+					"ask": "A mountain trail starts at 6,425 feet and ends at 9,310 feet. How many feet does it climb?",
+					"answer": "2,885 feet",
+					"from": "g4-m04-l03",
+					"check": "9310-6425 = 2885"
+				},
+				{
+					"ask": "Multiply: 85 × 36 = ?",
+					"answer": "3,060",
+					"from": "g4-m05-l04",
+					"check": "85*36 = 3060"
+				},
+				{
+					"ask": "Divide with an area model: 256 ÷ 8 = ?",
+					"answer": "32, such as 8 × 30 = 240 and 8 × 2 = 16",
+					"from": "g4-m06-l04",
+					"check": "256/8 = 32"
+				},
+				{
+					"ask": "Divide: 6,300 ÷ 9 = ?",
+					"answer": "700",
+					"from": "g4-m06-l01",
+					"check": "6300/9 = 700"
+				},
+				{
+					"ask": "Hugo works out 5,003 - 1,247 and says you can't trade, because there are no tens and no hundreds. What can Hugo do?",
+					"answer": "Rename 5,003 as 4 thousands, 9 hundreds, 9 tens and 13 ones. The answer is 3,756.",
+					"from": "g4-m04-l04",
+					"how": "Take 1 thousand and break it into 9 hundreds, 9 tens and 10 ones. It is still the same number.",
+					"check": "5003-1247 = 3756"
+				},
+				{
+					"ask": "Divide: 527 ÷ 4 = ?",
+					"answer": "131 R3",
+					"from": "g4-m06-l03",
+					"check": "4*131+3 = 527"
+				},
+				{
+					"ask": "Find two different ways to break 175 into parts that are easy to divide by 5. Do both give the same answer?",
+					"answer": "Two ways are 150 + 25 and 100 + 75. Both give 35.",
+					"from": "g4-m06-l05",
+					"how": "Each part has to be a number you can divide by 5. 100 ÷ 5 + 75 ÷ 5 = 20 + 15, also 35.",
+					"check": "150/5+25/5 = 35"
+				},
+				{
+					"ask": "A pair of ice skates costs $129. A team buys 8 pairs and pays with $1,100. How much change does it get?",
+					"answer": "$68",
+					"from": "g4-m05-l03",
+					"how": "The skates cost 8 × 129 = 1,032 dollars. Subtract that from 1,100.",
+					"check": "1100-8*129 = 68"
+				},
+				{
+					"ask": "A food truck fair sold 109,480 tacos last year and 125,975 this year. How many tacos is that?",
+					"answer": "235,455 tacos",
+					"from": "g4-m04-l02",
+					"check": "109480+125975 = 235455"
+				},
+				{
+					"ask": "A school has 96 fourth graders and 84 fifth graders. They make 5 equal teams for a field day. How many children are on each team?",
+					"answer": "36 children",
+					"from": "g4-m06-l02",
+					"how": "Add the children first: 180. Then divide by 5.",
+					"check": "(96+84)/5 = 36"
+				},
+				{
+					"ask": "Work it out, then check with addition: 31,400 - 12,865.",
+					"answer": "18,535. Check: 18,535 + 12,865 = 31,400.",
+					"from": "g4-m04-l05",
+					"check": "31400-12865 = 18535"
+				},
+				{
+					"ask": "Yara says 145 ÷ 6 = 23 R7, because 6 × 23 + 7 = 145. The check works, but something is still wrong. What?",
+					"answer": "The remainder is bigger than 6, so one more group of 6 fits. The answer is 24 R1.",
+					"from": "g4-m06-l03",
+					"how": "A remainder is always less than the number you divide by.",
+					"check": "6*24+1 = 145"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "A new game gives 5 coins on day 1, and each day it gives twice as many as the day before. How many coins does it give on day 5?",
+					"answer": "80 coins",
+					"from": "g4-m02-l05",
+					"check": "5*2*2*2*2 = 80"
+				},
+				{
+					"ask": "Divide: 389 ÷ 6 = ?",
+					"answer": "64 R5",
+					"from": "g4-m06-l03",
+					"check": "6*64+5 = 389"
+				},
+				{
+					"ask": "Estimate, then divide: 4,872 ÷ 6.",
+					"answer": "The estimate is 4,800 ÷ 6, or 800. The answer is 812.",
+					"from": "g4-m06-l06",
+					"check": "4872/6 = 812"
+				},
+				{
+					"ask": "Alaska covers about 663,000 square miles. Texas covers about 268,000 square miles. About how much bigger is Alaska?",
+					"answer": "About 395,000 square miles",
+					"from": "g4-m04-l06",
+					"check": "663000-268000 = 395000"
+				},
+				{
+					"ask": "Six friends share the cost of a $744 cabin equally. How much does each friend pay?",
+					"answer": "$124",
+					"from": "g4-m06-l02",
+					"check": "744/6 = 124"
+				},
+				{
+					"ask": "Multiply: 9 × 1,462 = ?",
+					"answer": "13,158",
+					"from": "g4-m05-l03",
+					"check": "9*1462 = 13158"
+				},
+				{
+					"ask": "Fill in the blanks: 3/5 = (2 × 3)/(2 × 5) = ?",
+					"answer": "6/10",
+					"from": "g4-m07-l01",
+					"check": "(2*3)/(2*5) = 3/5"
+				},
+				{
+					"ask": "A bike race is 1,528 miles long. The riders finish it in 8 equal days. How far do they ride each day?",
+					"answer": "191 miles",
+					"from": "g4-m06-l06",
+					"check": "1528/8 = 191"
+				},
+				{
+					"ask": "Pam worked out 7 × 58 as 7 × 50 + 8 = 358. What did Pam forget? Find the right product.",
+					"answer": "Pam forgot to multiply the 8 by 7. The product is 406.",
+					"from": "g4-m05-l02",
+					"how": "Both parts of 58 have to be multiplied: 350 and 56.",
+					"check": "7*50+7*8 = 406"
+				},
+				{
+					"ask": "A rectangle has an area of 378 square inches. One side is 7 inches. How long is the other side?",
+					"answer": "54 inches",
+					"from": "g4-m06-l04",
+					"check": "378/7 = 54"
+				},
+				{
+					"ask": "Write the first five terms of \"start at 6, add 6\". Which of them are multiples of 4?",
+					"answer": "6, 12, 18, 24, 30. The multiples of 4 are 12 and 24, every second term.",
+					"from": "g4-m02-l06",
+					"check": "6*4 = 24"
+				},
+				{
+					"ask": "Divide: 7,350 ÷ 7 = ?",
+					"answer": "1,050",
+					"from": "g4-m06-l06",
+					"check": "7350/7 = 1050"
+				},
+				{
+					"ask": "A printer makes 1,940 pages an hour. It runs for 4 hours. Then 350 pages turn out to be blurry. How many good pages are there?",
+					"answer": "7,410 pages",
+					"from": "g4-m05-l06",
+					"how": "4 × 1,940 = 7,760 pages. Take away the 350 bad ones.",
+					"check": "4*1940-350 = 7410"
+				},
+				{
+					"ask": "A pan of brownies is cut in 4 equal strips, and 3 strips have nuts. Then every strip is cut in 3 equal pieces. What fraction of the pieces have nuts? Did the amount with nuts change?",
+					"answer": "9/12. The amount did not change, only the size of the pieces.",
+					"from": "g4-m07-l01",
+					"how": "There are 3 times as many pieces and 3 times as many with nuts. So 3/4 = 9/12.",
+					"check": "(3*3)/(3*4) = 3/4"
+				},
+				{
+					"ask": "Multiply in a smart way: 15 × 24 = ?",
+					"answer": "360. One way is 15 × 2 × 12, which is 30 × 12.",
+					"from": "g4-m05-l05",
+					"check": "15*24 = 360"
+				},
+				{
+					"ask": "A bead shop has 425 red beads and 295 blue beads. Each necklace takes 8 beads. How many necklaces can the shop make?",
+					"answer": "90 necklaces",
+					"from": "g4-m06-l05",
+					"how": "First add the beads: 720. Then find how many 8s are in 720.",
+					"check": "(425+295)/8 = 90"
+				},
+				{
+					"ask": "Multiply: 6 × 9,000 = ?",
+					"answer": "54,000",
+					"from": "g4-m05-l01",
+					"check": "6*9000 = 54000"
+				},
+				{
+					"ask": "Subtract: 803,000 - 294,615 = ?",
+					"answer": "508,385",
+					"from": "g4-m04-l04",
+					"check": "803000-294615 = 508385"
+				},
+				{
+					"ask": "Rana says 3,015 ÷ 5 = 63. Use multiplication to check. What is the right answer?",
+					"answer": "5 × 63 is only 315. The right answer is 603.",
+					"from": "g4-m06-l06",
+					"how": "There are 6 hundreds, 0 tens and 3 ones in each share. The 0 has to be written to hold its place.",
+					"check": "3015/5 = 603"
+				},
+				{
+					"ask": "Popcorn comes in crates of 48 bags. A stadium buys 75 crates. How many bags is that?",
+					"answer": "3,600 bags",
+					"from": "g4-m05-l04",
+					"check": "48*75 = 3600"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "Draw 2/6 as a bar with 6 equal parts. Split each part in 2. What fraction is shaded now?",
+					"answer": "4/12",
+					"from": "g4-m07-l01",
+					"check": "2/6 = 1/3"
+				},
+				{
+					"ask": "A teacher prints 216 math cards. Each game needs 9 cards. How many games is that?",
+					"answer": "24 games",
+					"from": "g4-m06-l05",
+					"check": "216/9 = 24"
+				},
+				{
+					"ask": "Without working them out, which is greater, 42 × 38 or 42 × 40? How much greater?",
+					"answer": "42 × 40, by 84, because it has two more groups of 42",
+					"from": "g4-m05-l04",
+					"how": "Both are groups of 42. 40 groups is 2 groups more than 38 groups.",
+					"check": "42*40-42*38 = 84"
+				},
+				{
+					"ask": "Two same-size buckets are being filled with sand. One is 3/8 full. The other is 7/12 full. Which has more sand?",
+					"answer": "The second. 7/12 is more than 1/2, and 3/8 is less than 1/2.",
+					"from": "g4-m07-l03",
+					"check": "7/12-3/8 = 5/24"
+				},
+				{
+					"ask": "Someone read \"the show had 40,060 viewers\" as \"four thousand sixty\". Read the number correctly.",
+					"answer": "forty thousand, sixty",
+					"from": "g4-m03-l01",
+					"check": "40*1000+60 = 40060"
+				},
+				{
+					"ask": "Write two fractions that are equal to 2/5.",
+					"answer": "Any two such as 4/10, 6/15 or 40/100",
+					"from": "g4-m07-l02",
+					"check": "4/10 = 2/5"
+				},
+				{
+					"ask": "Is 5/8 more than 1/2 or less than 1/2? How do you know?",
+					"answer": "More, because 4/8 is one half",
+					"from": "g4-m07-l03",
+					"check": "5/8-4/8 = 1/8"
+				},
+				{
+					"ask": "5 friends win $1,245 at a robot contest and share it equally. How much does each get?",
+					"answer": "$249",
+					"from": "g4-m06-l06",
+					"check": "1245/5 = 249"
+				},
+				{
+					"ask": "Multiply in a smart way: 50 × 36 = ?",
+					"answer": "1,800. One way is 100 × 18.",
+					"from": "g4-m05-l05",
+					"check": "50*36 = 1800"
+				},
+				{
+					"ask": "Rio says 5/12 is greater than 3/5, because both 5 and 12 are bigger numbers. Is Rio right?",
+					"answer": "No. 5/12 is less than 1/2, and 3/5 is more than 1/2.",
+					"from": "g4-m07-l03",
+					"how": "Compare each fraction with one half. Half of 12 is 6, and half of 5 is 2 and a half.",
+					"check": "3/5-5/12 = 11/60"
+				},
+				{
+					"ask": "Divide: 904 ÷ 5 = ?",
+					"answer": "180 R4",
+					"from": "g4-m06-l03",
+					"check": "5*180+4 = 904"
+				},
+				{
+					"ask": "Multiply: 7,200 × 10 = ?",
+					"answer": "72,000",
+					"from": "g4-m03-l02",
+					"check": "7200*10 = 72000"
+				},
+				{
+					"ask": "A candle shop makes 2,150 candles a week for 4 weeks. It ships 6,900 of them. How many candles are still in the shop?",
+					"answer": "1,700 candles",
+					"from": "g4-m05-l03",
+					"how": "4 weeks of candles is 8,600. Subtract the ones that were shipped.",
+					"check": "4*2150-6900 = 1700"
+				},
+				{
+					"ask": "A pan of cornbread is cut into 10 equal pieces. The family eats 3/5 of it. How many pieces do they eat?",
+					"answer": "6 pieces, because 3/5 = 6/10",
+					"from": "g4-m07-l02",
+					"check": "10/5*3 = 6"
+				},
+				{
+					"ask": "Multiply: 4 × 96 = ?",
+					"answer": "384",
+					"from": "g4-m05-l02",
+					"check": "4*96 = 384"
+				},
+				{
+					"ask": "Fill in the blank: 5/6 = ?/12.",
+					"answer": "10/12",
+					"from": "g4-m07-l02",
+					"check": "5/6 = 5/6"
+				},
+				{
+					"ask": "Divide: 8,100 ÷ 9 = ?",
+					"answer": "900",
+					"from": "g4-m06-l01",
+					"check": "8100/9 = 900"
+				},
+				{
+					"ask": "A camp had $16,000 for new canoes. The canoes cost $9,275. How much is left? Check with addition.",
+					"answer": "$6,725. Check: 6,725 + 9,275 = 16,000.",
+					"from": "g4-m04-l05",
+					"check": "16000-9275 = 6725"
+				},
+				{
+					"ask": "A farm packs 62 crates of 24 peaches and has 17 peaches left over. How many peaches were picked?",
+					"answer": "1,505 peaches",
+					"from": "g4-m05-l06",
+					"how": "The full crates hold 62 × 24 = 1,488. Add the leftovers.",
+					"check": "62*24+17 = 1505"
+				},
+				{
+					"ask": "Divide with an area model: 445 ÷ 5 = ?",
+					"answer": "89",
+					"from": "g4-m06-l04",
+					"check": "445/5 = 89"
+				}
+			]
+		},
+		{
+			"timed": 40,
+			"problems": [
+				{
+					"ask": "Zuri ate 1/2 of a small melon. Ari ate 1/4 of a huge melon. Can you tell who ate more? Why?",
+					"answer": "No. The melons are not the same size, so the fractions can't be compared.",
+					"from": "g4-m07-l06"
+				},
+				{
+					"ask": "A video had 82,415 likes. It lost 3,690 likes when old accounts were removed, then gained 5,275. How many likes does it have now?",
+					"answer": "84,000 likes",
+					"from": "g4-m04-l03",
+					"how": "Subtract the lost likes to get 78,725. Then add the new ones.",
+					"check": "82415-3690+5275 = 84000"
+				},
+				{
+					"ask": "Multiply: 80 × 70 = ?",
+					"answer": "5,600",
+					"from": "g4-m05-l01",
+					"check": "80*70 = 5600"
+				},
+				{
+					"ask": "Write the correct sign, >, = or <: 2/3 ___ 7/12.",
+					"answer": "2/3 > 7/12, because 2/3 = 8/12",
+					"from": "g4-m07-l04",
+					"check": "8/12-7/12 = 1/12"
+				},
+				{
+					"ask": "A train ticket costs $45. That is 5 times as much as a bus ticket. How much is a bus ticket?",
+					"answer": "$9",
+					"from": "g4-m01-l02",
+					"check": "45/5 = 9"
+				},
+				{
+					"ask": "Divide: 8,436 ÷ 4 = ?",
+					"answer": "2,109",
+					"from": "g4-m06-l06",
+					"check": "8436/4 = 2109"
+				},
+				{
+					"ask": "Which is greater, 4/9 or 4/7? How can you tell quickly?",
+					"answer": "4/7. The number of pieces is the same, and sevenths are bigger than ninths.",
+					"from": "g4-m07-l05",
+					"check": "4/7-4/9 = 8/63"
+				},
+				{
+					"ask": "A turtle is 9 years old. An oak tree is 8 times as old. How many years older is the tree than the turtle?",
+					"answer": "63 years older",
+					"from": "g4-m01-l03",
+					"how": "The tree is 8 × 9 = 72 years old. Subtract the turtle's 9 years.",
+					"check": "8*9-9 = 63"
+				},
+				{
+					"ask": "Mina used 3/8 of a roll of tape. Joel used 6/10 of the same kind of roll. Who used more? Try making the numerators the same.",
+					"answer": "Joel. 3/8 = 6/16, and tenths are bigger than sixteenths.",
+					"from": "g4-m07-l05",
+					"check": "6/10-6/16 = 9/40"
+				},
+				{
+					"ask": "Divide: 3,500 ÷ 5 = ?",
+					"answer": "700",
+					"from": "g4-m06-l01",
+					"check": "3500/5 = 700"
+				},
+				{
+					"ask": "Kai buys 3 games for $24 each and pays with a $100 bill. Which equation fits: 100 - 3 × 24 = c or 100 - 3 + 24 = c? How much change is that?",
+					"answer": "The first equation. The change is $28.",
+					"from": "g4-m01-l04",
+					"how": "3 games at 24 dollars is 3 × 24, or 72 dollars. All of that comes off the 100.",
+					"check": "100-3*24 = 28"
+				},
+				{
+					"ask": "A stand sells smoothies that take 4 strawberries each. There are 90 strawberries. How many smoothies can it make?",
+					"answer": "22 smoothies, with 2 strawberries left",
+					"from": "g4-m01-l05",
+					"check": "4*22+2 = 90"
+				},
+				{
+					"ask": "Eli painted 5/8 of a fence. Noa painted 3/8 of the same fence. Eli says, \"I painted 2/8 more of the fence than you did.\" Is that a fair comparison?",
+					"answer": "Yes. Both fractions are parts of the same fence, and 5/8 - 3/8 = 2/8.",
+					"from": "g4-m07-l06",
+					"how": "Comparing fractions only works when they are parts of the same whole. Here they are.",
+					"check": "5/8-3/8 = 2/8"
+				},
+				{
+					"ask": "A tour bus company has 375 passengers. Each van holds 8. How many vans are needed?",
+					"answer": "47 vans",
+					"from": "g4-m06-l03",
+					"how": "375 ÷ 8 = 46 R7. The last 7 passengers need a van too.",
+					"check": "8*46+7 = 375"
+				},
+				{
+					"ask": "Which is the same as 25 × 32: 100 × 8, 50 × 8 or 100 × 16?",
+					"answer": "100 × 8, because 32 = 4 × 8. Both equal 800.",
+					"from": "g4-m05-l05",
+					"check": "25*32 = 800"
+				},
+				{
+					"ask": "Which number does NOT round to 70,000 to the nearest ten thousand: 65,000, 74,900 or 75,200?",
+					"answer": "75,200. It rounds to 80,000.",
+					"from": "g4-m03-l06"
+				},
+				{
+					"ask": "Which is greater, 3/4 or 5/6? Use twelfths.",
+					"answer": "5/6. It is 10/12, and 3/4 is 9/12.",
+					"from": "g4-m07-l04",
+					"check": "10/12-9/12 = 1/12"
+				},
+				{
+					"ask": "Divide: 852 ÷ 3 = ?",
+					"answer": "284",
+					"from": "g4-m06-l02",
+					"check": "852/3 = 284"
+				},
+				{
+					"ask": "Which fraction is equal to 3/4: 6/10, 9/12 or 4/5?",
+					"answer": "9/12",
+					"from": "g4-m07-l02",
+					"check": "3/4 = 3/4"
+				},
+				{
+					"ask": "Find the rule and the next two terms: 7, 19, 31, 43.",
+					"answer": "Add 12. Next come 55 and 67.",
+					"from": "g4-m02-l05",
+					"check": "43+12+12 = 67"
+				},
+				{
+					"ask": "Fill in the blanks: 1/6 = (4 × 1)/(4 × 6) = ?",
+					"answer": "4/24",
+					"from": "g4-m07-l01",
+					"check": "(4*1)/(4*6) = 1/6"
+				},
+				{
+					"ask": "A skateboard is 32 inches long. A toy skateboard is 4 inches long. Finish the sentence: 32 is ___ times as many as 4.",
+					"answer": "8",
+					"from": "g4-m01-l01",
+					"check": "32/4 = 8"
+				},
+				{
+					"ask": "Compare with one half: which is greater, 4/10 or 5/6?",
+					"answer": "5/6",
+					"from": "g4-m07-l03",
+					"check": "5/6-4/10 = 13/30"
+				},
+				{
+					"ask": "Which way of breaking up 468 makes it easy to divide by 9: 450 + 18 or 400 + 68? What is 468 ÷ 9?",
+					"answer": "450 + 18, and the answer is 52",
+					"from": "g4-m06-l05",
+					"check": "450/9+18/9 = 52"
+				},
+				{
+					"ask": "Luz says 6 × 4,985 is a little less than 30,000. How can Luz know without multiplying it all out? What is the product?",
+					"answer": "4,985 is a little less than 5,000, and 6 × 5,000 = 30,000. The product is 29,910.",
+					"from": "g4-m05-l06",
+					"how": "4,985 is 15 less than 5,000, so the product is 6 × 15 = 90 less than 30,000.",
+					"check": "6*4985 = 29910"
+				},
+				{
+					"ask": "A rectangle has an area of 296 square feet and a width of 8 feet. How long is it?",
+					"answer": "37 feet",
+					"from": "g4-m06-l04",
+					"check": "296/8 = 37"
+				},
+				{
+					"ask": "A lighthouse lamp has shone for 41,250 hours. It is made to last 60,000 hours. How many hours are left?",
+					"answer": "18,750 hours",
+					"from": "g4-m04-l06",
+					"check": "60000-41250 = 18750"
+				},
+				{
+					"ask": "Two hamsters race on equal wheels. Pip runs 7/10 of a mile. Dot runs 3/5 of a mile. Who runs farther?",
+					"answer": "Pip. 3/5 = 6/10, and 7/10 is more.",
+					"from": "g4-m07-l04",
+					"check": "7/10-6/10 = 1/10"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "Divide with an area model: 623 ÷ 7 = ?",
+					"answer": "89",
+					"from": "g4-m06-l04",
+					"check": "623/7 = 89"
+				},
+				{
+					"ask": "Fill in the blank: 2/3 = 8/?",
+					"answer": "8/12",
+					"from": "g4-m07-l02",
+					"check": "2/3 = 2/3"
+				},
+				{
+					"ask": "Subtract: 11/12 - 4/12 = ?",
+					"answer": "7/12",
+					"from": "g4-m08-l01",
+					"check": "11/12-4/12 = 7/12"
+				},
+				{
+					"ask": "Put these in order from least to greatest: 3/4, 1/2, 5/8.",
+					"answer": "1/2, 5/8, 3/4",
+					"from": "g4-m07-l04",
+					"check": "3/4-5/8 = 1/8"
+				},
+				{
+					"ask": "Divide: 736 ÷ 4 = ?",
+					"answer": "184",
+					"from": "g4-m06-l02",
+					"check": "736/4 = 184"
+				},
+				{
+					"ask": "Two sisters each get the same kind of sandwich. Lou eats 5/8 of one. May eats 5/6 of the other. Who eats more?",
+					"answer": "May. Both eat 5 pieces, but sixths are bigger than eighths.",
+					"from": "g4-m07-l05",
+					"check": "5/6-5/8 = 5/24"
+				},
+				{
+					"ask": "A class of 28 and a class of 31 go kayaking. Each kayak holds 2 people. How many kayaks do they need?",
+					"answer": "30 kayaks",
+					"from": "g4-m06-l03",
+					"how": "28 + 31 = 59 people. 59 ÷ 2 = 29 R1, and the last person needs a kayak too.",
+					"check": "28+31 = 2*29+1"
+				},
+				{
+					"ask": "Ruby painted 2/6 of a wall before lunch and 3/6 of the same wall after lunch. How much of the wall is painted?",
+					"answer": "5/6 of the wall",
+					"from": "g4-m08-l01",
+					"check": "2/6+3/6 = 5/6"
+				},
+				{
+					"ask": "A coach buys 6 basketballs for $27 each and a pump for $14. How much is that?",
+					"answer": "$176",
+					"from": "g4-m05-l02",
+					"how": "The balls cost 6 × 27 = 162 dollars. Then add the pump.",
+					"check": "6*27+14 = 176"
+				},
+				{
+					"ask": "Write the correct sign, >, = or <: 412,099 ___ 412,900.",
+					"answer": "412,099 < 412,900",
+					"from": "g4-m03-l04",
+					"check": "412900-412099 = 801"
+				},
+				{
+					"ask": "Draw a picture that shows 1/3 = 3/9. What did you do to every third?",
+					"answer": "Each third is split into 3 equal pieces, so there are 9 pieces and 3 of them are shaded.",
+					"from": "g4-m07-l01",
+					"check": "(3*1)/(3*3) = 1/3"
+				},
+				{
+					"ask": "Write 7/8 as a sum of fractions in two different ways.",
+					"answer": "Many ways work, such as 3/8 + 4/8 and 1/8 + 1/8 + 5/8",
+					"from": "g4-m08-l02",
+					"check": "3/8+4/8 = 7/8"
+				},
+				{
+					"ask": "A path around a lake is marked in tenths. Ali has walked 6/10 of it. Jo has walked 2/5 of the same path. Who is farther along?",
+					"answer": "Ali. 2/5 is only 4/10.",
+					"from": "g4-m07-l06",
+					"check": "6/10-4/10 = 2/10"
+				},
+				{
+					"ask": "Divide: 9,045 ÷ 9 = ?",
+					"answer": "1,005",
+					"from": "g4-m06-l06",
+					"check": "9045/9 = 1005"
+				},
+				{
+					"ask": "Dario says 3/10 + 4/10 = 7/20. What mistake did Dario make? What is the right sum?",
+					"answer": "Dario added the denominators too. The pieces are still tenths, so the sum is 7/10.",
+					"from": "g4-m08-l01",
+					"how": "3 tenths and 4 tenths are 7 tenths, just like 3 apples and 4 apples are 7 apples.",
+					"check": "3/10+4/10 = 7/10"
+				},
+				{
+					"ask": "A band plays for 9/10 of an hour. The first song lasts 2/10 of an hour. The rest is one long song. How much of an hour is the long song?",
+					"answer": "7/10 of an hour",
+					"from": "g4-m08-l02",
+					"check": "9/10-2/10 = 7/10"
+				},
+				{
+					"ask": "A farm collects 2,400 eggs and sends the same number to each of 6 shops. How many eggs does each shop get?",
+					"answer": "400 eggs",
+					"from": "g4-m06-l01",
+					"check": "2400/6 = 400"
+				},
+				{
+					"ask": "Write in digits: 300,000 + 40,000 + 50 + 2.",
+					"answer": "340,052",
+					"from": "g4-m03-l03",
+					"check": "300000+40000+50+2 = 340052"
+				},
+				{
+					"ask": "Add: 3/8 + 4/8 = ?",
+					"answer": "7/8",
+					"from": "g4-m08-l01",
+					"check": "3/8+4/8 = 7/8"
+				},
+				{
+					"ask": "Break 276 into two easy parts to divide by 6. Explain why your parts are easy.",
+					"answer": "One good way is 240 + 36, because 24 tens and 36 are both in the 6s table. 276 ÷ 6 = 46.",
+					"from": "g4-m06-l05",
+					"how": "Look for the biggest easy multiple of 6 with tens: 6 × 40 = 240. See what is left.",
+					"check": "240/6+36/6 = 46"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "Which of these are greater than 1/2: 3/8, 4/6, 6/12, 7/10?",
+					"answer": "4/6 and 7/10. 6/12 is exactly 1/2.",
+					"from": "g4-m07-l03",
+					"check": "4/6-1/2 = 1/6"
+				},
+				{
+					"ask": "A cook fills a pot with 11 scoops of soup. Each scoop is 1/4 of a liter. How many liters is that, as a mixed number?",
+					"answer": "2 3/4 liters",
+					"from": "g4-m08-l03",
+					"check": "11/4 = 11/4"
+				},
+				{
+					"ask": "A toy maker has 700 wheels and puts 6 on each toy truck. How many trucks can be finished?",
+					"answer": "116 trucks, with 4 wheels left over",
+					"from": "g4-m06-l03",
+					"check": "6*116+4 = 700"
+				},
+				{
+					"ask": "Always, sometimes or never: a fraction less than 1 can be written as a sum of unit fractions that are all the same. Explain.",
+					"answer": "Always. 5/8, for example, is five 1/8 pieces added together. The denominator names the piece and the numerator counts them.",
+					"from": "g4-m08-l02",
+					"how": "Cut the fraction into its single pieces. Every piece is one unit fraction.",
+					"check": "1/8+1/8+1/8+1/8+1/8 = 5/8"
+				},
+				{
+					"ask": "Write the correct sign, >, = or <: 2/3 ___ 8/12.",
+					"answer": "2/3 = 8/12",
+					"from": "g4-m07-l04",
+					"check": "8/12 = 2/3"
+				},
+				{
+					"ask": "A theme park sells 480 tickets in the morning and 395 in the afternoon. 210 people have left by 5 o'clock. How many are still there?",
+					"answer": "665 people",
+					"from": "g4-m01-l06",
+					"how": "Add the people who came in, 875, and subtract the ones who left.",
+					"check": "480+395-210 = 665"
+				},
+				{
+					"ask": "Divide by breaking apart: 885 ÷ 3 = ?",
+					"answer": "295. One way is 600 + 270 + 15.",
+					"from": "g4-m06-l05",
+					"check": "885/3 = 295"
+				},
+				{
+					"ask": "Write 3 2/5 as a fraction.",
+					"answer": "17/5",
+					"from": "g4-m08-l03",
+					"check": "3+2/5 = 17/5"
+				},
+				{
+					"ask": "Same-size jars are filled with honey. One is 2/3 full and the other is 2/5 full. Which has more?",
+					"answer": "The one that is 2/3 full. Thirds are bigger than fifths.",
+					"from": "g4-m07-l05",
+					"check": "2/3-2/5 = 4/15"
+				},
+				{
+					"ask": "A kitten slept 5 3/4 hours in the morning and 3 2/4 hours in the afternoon. How long did it sleep?",
+					"answer": "9 1/4 hours",
+					"from": "g4-m08-l04",
+					"check": "5+3/4+3+2/4 = 37/4"
+				},
+				{
+					"ask": "A knitted blanket has 64 rows of 52 stitches. How many stitches does it have?",
+					"answer": "3,328 stitches",
+					"from": "g4-m05-l04",
+					"check": "64*52 = 3328"
+				},
+				{
+					"ask": "Write 19/6 as a mixed number.",
+					"answer": "3 1/6",
+					"from": "g4-m08-l03",
+					"check": "19/6 = 19/6"
+				},
+				{
+					"ask": "Fill in the blanks: 4/5 = (2 × 4)/(2 × 5) = ?",
+					"answer": "8/10",
+					"from": "g4-m07-l01",
+					"check": "(2*4)/(2*5) = 4/5"
+				},
+				{
+					"ask": "Quinn adds 2 5/8 + 1 6/8 and writes 3 11/8. Is that wrong? What should Quinn do next?",
+					"answer": "It is not wrong, but it is not finished. 11/8 is 1 3/8, so the answer is 4 3/8.",
+					"from": "g4-m08-l04",
+					"how": "8 eighths make another whole. Move it over to the wholes.",
+					"check": "2+5/8+1+6/8 = 35/8"
+				},
+				{
+					"ask": "A wall is 6 feet high and has an area of 522 square feet. How long is it?",
+					"answer": "87 feet",
+					"from": "g4-m06-l04",
+					"check": "522/6 = 87"
+				},
+				{
+					"ask": "Add: 2 3/8 + 4 2/8 = ?",
+					"answer": "6 5/8",
+					"from": "g4-m08-l04",
+					"check": "2+3/8+4+2/8 = 53/8"
+				},
+				{
+					"ask": "A satellite goes around Earth 5,840 times in 4 years, the same number each year. How many times does it go around in one year?",
+					"answer": "1,460 times",
+					"from": "g4-m06-l06",
+					"check": "5840/4 = 1460"
+				},
+				{
+					"ask": "A garden is cut into 12 equal beds. 1/4 of the garden is beans and 1/3 is corn. How many beds is that together?",
+					"answer": "7 beds. 1/4 is 3 beds, and 1/3 is 4 beds.",
+					"from": "g4-m07-l02",
+					"how": "Rename both as twelfths: 1/4 = 3/12 and 1/3 = 4/12. Then count the beds.",
+					"check": "3/12*12+4/12*12 = 7"
+				},
+				{
+					"ask": "Multiply: 6 × 3,208 = ?",
+					"answer": "19,248",
+					"from": "g4-m05-l03",
+					"check": "6*3208 = 19248"
+				},
+				{
+					"ask": "Add: 3 4/6 + 1 5/6 = ?",
+					"answer": "5 3/6, or 5 1/2",
+					"from": "g4-m08-l04",
+					"check": "3+4/6+1+5/6 = 11/2"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "A guinea pig weighs 2 3/8 pounds. A rabbit weighs 6 1/8 pounds. How much heavier is the rabbit?",
+					"answer": "3 6/8 pounds, or 3 3/4 pounds",
+					"from": "g4-m08-l06",
+					"check": "6+1/8-2-3/8 = 15/4"
+				},
+				{
+					"ask": "A dollar is 100 pennies. How many pennies are in 3/10 of a dollar?",
+					"answer": "30 pennies, because 3/10 = 30/100",
+					"from": "g4-m07-l02",
+					"check": "3/10*100 = 30"
+				},
+				{
+					"ask": "Subtract: 4 - 1 3/8 = ?",
+					"answer": "2 5/8",
+					"from": "g4-m08-l05",
+					"check": "4-1-3/8 = 21/8"
+				},
+				{
+					"ask": "Zane ran 1 3/4 miles on Monday, 2 1/4 miles on Wednesday and 2 2/4 miles on Friday. How far did Zane run that week?",
+					"answer": "6 2/4 miles, or 6 1/2 miles",
+					"from": "g4-m08-l06",
+					"how": "Add the wholes: 5. Add the fourths: 6/4, which is 1 2/4. That makes 6 2/4.",
+					"check": "1+3/4+2+1/4+2+2/4 = 13/2"
+				},
+				{
+					"ask": "Add: 7 9/12 + 2 8/12 = ?",
+					"answer": "10 5/12",
+					"from": "g4-m08-l04",
+					"check": "7+9/12+2+8/12 = 125/12"
+				},
+				{
+					"ask": "Fill in the blank: 3/8 = 6/?",
+					"answer": "6/16",
+					"from": "g4-m07-l01",
+					"check": "3/8 = 3/8"
+				},
+				{
+					"ask": "Tova works out 7 1/5 - 2 4/5 and gets 5 3/5. Tova took 1/5 away from 4/5. What should Tova have done?",
+					"answer": "Trade 1 whole for 5 fifths first: 6 6/5 - 2 4/5 = 4 2/5.",
+					"from": "g4-m08-l05",
+					"how": "You can't take 4 fifths from 1 fifth, so borrow a whole. Check: 4 2/5 + 2 4/5 = 7 1/5.",
+					"check": "7+1/5-2-4/5 = 22/5"
+				},
+				{
+					"ask": "Compare 2/5 and 6/12 by making the numerators the same.",
+					"answer": "6/12 is greater. 2/5 = 6/15, and twelfths are bigger than fifteenths.",
+					"from": "g4-m07-l05",
+					"check": "6/12-6/15 = 1/10"
+				},
+				{
+					"ask": "A guitar lesson takes 5/6 of an hour. The teacher splits it into three parts, all in sixths. Write one way to do it.",
+					"answer": "One way is 1/6 + 2/6 + 2/6. Any three fractions in sixths that add to 5/6 work.",
+					"from": "g4-m08-l02",
+					"check": "1/6+2/6+2/6 = 5/6"
+				},
+				{
+					"ask": "A recipe calls for 5/6 cup of sugar. Nell has 3/4 cup. Does Nell have enough?",
+					"answer": "No. 5/6 = 10/12 and 3/4 = 9/12, so Nell is 1/12 cup short.",
+					"from": "g4-m07-l04",
+					"check": "10/12-9/12 = 1/12"
+				},
+				{
+					"ask": "Subtract: 6 7/10 - 2 3/10 = ?",
+					"answer": "4 4/10, or 4 2/5",
+					"from": "g4-m08-l05",
+					"check": "6+7/10-2-3/10 = 22/5"
+				},
+				{
+					"ask": "Ben ate 2/3 of a mini pizza. Tia ate 1/3 of a giant pizza. Ben says, \"I ate more, because 2/3 is more than 1/3.\" What would you tell Ben?",
+					"answer": "You can't tell. The pizzas are different sizes, so 1/3 of the giant one could be more food.",
+					"from": "g4-m07-l06",
+					"how": "Fractions only compare fairly when they are parts of the same whole."
+				},
+				{
+					"ask": "A mountain bike trail climbs 13,650 feet over three days. How many feet is that, to the nearest thousand?",
+					"answer": "About 14,000 feet",
+					"from": "g4-m03-l05"
+				},
+				{
+					"ask": "Round 195,480 to the nearest ten thousand.",
+					"answer": "200,000",
+					"from": "g4-m03-l06"
+				},
+				{
+					"ask": "Which is greater, 2 5/8 or 20/8? How do you know?",
+					"answer": "2 5/8. It is 21/8.",
+					"from": "g4-m08-l03",
+					"check": "2+5/8-20/8 = 1/8"
+				},
+				{
+					"ask": "Divide: 6,150 ÷ 8 = ?",
+					"answer": "768 R6",
+					"from": "g4-m06-l06",
+					"check": "8*768+6 = 6150"
+				},
+				{
+					"ask": "A beaker holds 5/6 of a liter. A scientist pours out 2/6 of a liter, then 1/6 of a liter more. How much is left?",
+					"answer": "2/6 of a liter, or 1/3",
+					"from": "g4-m08-l06",
+					"how": "Take away one amount and then the other. All the pieces are sixths.",
+					"check": "5/6-2/6-1/6 = 1/3"
+				},
+				{
+					"ask": "Multiply in a smart way: 4 × 17 × 25 = ?",
+					"answer": "1,700, because 4 × 25 = 100",
+					"from": "g4-m05-l05",
+					"check": "4*17*25 = 1700"
+				},
+				{
+					"ask": "Subtract: 5 1/6 - 3 4/6 = ?",
+					"answer": "1 3/6, or 1 1/2",
+					"from": "g4-m08-l05",
+					"check": "5+1/6-3-4/6 = 3/2"
+				},
+				{
+					"ask": "Write a fraction with a denominator of 10 that is greater than 1/2 and less than 1.",
+					"answer": "6/10, 7/10, 8/10 or 9/10",
+					"from": "g4-m07-l03",
+					"check": "6/10-1/2 = 1/10"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "Write 9/4 as a whole number times a unit fraction.",
+					"answer": "9 × 1/4",
+					"from": "g4-m09-l01",
+					"check": "9*(1/4) = 9/4"
+				},
+				{
+					"ask": "A model railway show had 7,685 visitors on Saturday and 9,540 on Sunday. How many visitors came?",
+					"answer": "17,225 visitors",
+					"from": "g4-m04-l01",
+					"check": "7685+9540 = 17225"
+				},
+				{
+					"ask": "Ike says 3 × 2/8 = 6/24. Draw or explain what 3 groups of 2/8 really make.",
+					"answer": "6/8. There are 6 pieces, and each one is still an eighth.",
+					"from": "g4-m09-l03",
+					"how": "Making more groups gives more pieces. It doesn't cut the pieces smaller.",
+					"check": "3*(2/8) = 3/4"
+				},
+				{
+					"ask": "Work it out: 9/12 - 5/12 + 2/12.",
+					"answer": "6/12, or 1/2",
+					"from": "g4-m08-l01",
+					"check": "9/12-5/12+2/12 = 1/2"
+				},
+				{
+					"ask": "How many jumps of 1/5 does it take to get from 0 to 3 on a number line?",
+					"answer": "15 jumps",
+					"from": "g4-m09-l02",
+					"check": "3/(1/5) = 15"
+				},
+				{
+					"ask": "Put these in order from least to greatest: 3/4, 3/10, 3/5.",
+					"answer": "3/10, 3/5, 3/4",
+					"from": "g4-m07-l05",
+					"check": "3/4-3/5 = 3/20"
+				},
+				{
+					"ask": "Rosa's phone is 4/10 charged. Teo's is 5/8 charged. Whose phone is more than half charged?",
+					"answer": "Teo's. Half of 8 is 4, and 5 is more.",
+					"from": "g4-m07-l03",
+					"check": "5/8-1/2 = 1/8"
+				},
+				{
+					"ask": "A baker sets 40 rolls in rows of 5 and 24 buns in rows of 6. How many rows are there in all?",
+					"answer": "12 rows",
+					"from": "g4-m02-l01",
+					"how": "40 rolls make 8 rows and 24 buns make 4 rows.",
+					"check": "40/5+24/6 = 12"
+				},
+				{
+					"ask": "Fill in the blank: 7/8 = ___ × 1/8.",
+					"answer": "7",
+					"from": "g4-m09-l01",
+					"check": "(7/8)/(1/8) = 7"
+				},
+				{
+					"ask": "A bamboo plant was 4 5/10 feet tall. Now it is 7 2/10 feet tall. How much did it grow?",
+					"answer": "2 7/10 feet",
+					"from": "g4-m08-l06",
+					"check": "7+2/10-4-5/10 = 27/10"
+				},
+				{
+					"ask": "A hotel has 28 floors with 35 rooms each. 164 rooms are being painted. How many rooms can guests use? Check with an estimate.",
+					"answer": "816 rooms. The estimate is about 30 × 35 - 150, or 900.",
+					"from": "g4-m05-l06",
+					"how": "28 × 35 = 980 rooms in all. Subtract the ones that are closed.",
+					"check": "28*35-164 = 816"
+				},
+				{
+					"ask": "On the same trail, Omar hiked 7/8 of the way and Lin hiked 3/4 of the way. Who hiked farther? What part of the trail was the difference?",
+					"answer": "Omar, by 1/8 of the trail",
+					"from": "g4-m07-l06",
+					"check": "7/8-6/8 = 1/8"
+				},
+				{
+					"ask": "Fill in the blank: 8/10 = 1/10 + 4/10 + ___.",
+					"answer": "3/10",
+					"from": "g4-m08-l02",
+					"check": "8/10-1/10-4/10 = 3/10"
+				},
+				{
+					"ask": "A grasshopper jumps 1/3 of a yard at a time, starting at 0. Where is it after 8 jumps? Between which two whole numbers is that?",
+					"answer": "8/3 yards, between 2 and 3",
+					"from": "g4-m09-l02",
+					"check": "8*(1/3) = 8/3"
+				},
+				{
+					"ask": "Which is less, 5/12 or 1/3?",
+					"answer": "1/3. It is 4/12.",
+					"from": "g4-m07-l04",
+					"check": "5/12-4/12 = 1/12"
+				},
+				{
+					"ask": "Fill in the blanks: 4 × 3/5 = ___ × 1/5 = ___.",
+					"answer": "12 × 1/5 = 12/5",
+					"from": "g4-m09-l03",
+					"check": "4*(3/5) = 12/5"
+				},
+				{
+					"ask": "Subtract: 8 2/12 - 3 7/12 = ?",
+					"answer": "4 7/12",
+					"from": "g4-m08-l05",
+					"check": "8+2/12-3-7/12 = 55/12"
+				},
+				{
+					"ask": "5 paint cans are each 2/3 full. How much paint is that altogether, in cans?",
+					"answer": "10/3 cans, or 3 1/3 cans",
+					"from": "g4-m09-l03",
+					"check": "5*(2/3) = 10/3"
+				},
+				{
+					"ask": "Are 4/6 and 8/12 equal? How do you know?",
+					"answer": "Yes. Multiply the top and the bottom of 4/6 by 2.",
+					"from": "g4-m07-l02",
+					"check": "(2*4)/(2*6) = 4/6"
+				},
+				{
+					"ask": "How many ways can you break 5/6 into two fractions with a denominator of 6? Count 1/6 + 4/6 and 4/6 + 1/6 as one way. Explain how you know.",
+					"answer": "2 ways: 1/6 + 4/6 and 2/6 + 3/6. After that they repeat.",
+					"from": "g4-m08-l02",
+					"how": "Start with 1/6, then 2/6. The next one, 3/6 + 2/6, is the second way turned around.",
+					"check": "1/6+4/6 = 2/6+3/6"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "A jug was full. 3/12 of it went to one table and 5/12 to another. How much of the jug is left?",
+					"answer": "4/12, or 1/3 of the jug",
+					"from": "g4-m08-l01",
+					"check": "12/12-3/12-5/12 = 1/3"
+				},
+				{
+					"ask": "Fill in the blanks: 2 × 4/10 = ___ × 1/10 = ___.",
+					"answer": "8 × 1/10 = 8/10",
+					"from": "g4-m09-l03",
+					"check": "2*(4/10) = 4/5"
+				},
+				{
+					"ask": "A tablet game gives 125,000 points for level 1 and 187,500 for level 2. You need 400,000 points for level 3. How many more do you need?",
+					"answer": "87,500 points",
+					"from": "g4-m04-l02",
+					"how": "Add the two levels to get 312,500. Subtract that from 400,000.",
+					"check": "400000-125000-187500 = 87500"
+				},
+				{
+					"ask": "A hummingbird feeder needs 1/4 cup of sugar each time it is filled. How much sugar is that for 10 fillings?",
+					"answer": "10/4 cups, or 2 1/2 cups",
+					"from": "g4-m09-l05",
+					"check": "10*(1/4) = 5/2"
+				},
+				{
+					"ask": "A baker uses 2 2/3 cups of flour for bread and 1 2/3 cups for rolls. The bag held 8 cups. How much flour is left?",
+					"answer": "3 2/3 cups",
+					"from": "g4-m08-l04",
+					"how": "The bread and rolls take 4 1/3 cups. Trade a whole: 7 3/3 - 4 1/3 = 3 2/3.",
+					"check": "8-2-2/3-1-2/3 = 11/3"
+				},
+				{
+					"ask": "Two candles started the same size. The red one has 7/12 left and the blue one has 2/3 left. Which candle is longer now?",
+					"answer": "The blue one. 2/3 = 8/12.",
+					"from": "g4-m07-l04",
+					"check": "8/12-7/12 = 1/12"
+				},
+				{
+					"ask": "Divide: 7,200 ÷ 8 = ?",
+					"answer": "900",
+					"from": "g4-m06-l01",
+					"check": "7200/8 = 900"
+				},
+				{
+					"ask": "Tell a story for 4 × 3/10. Then solve it.",
+					"answer": "A good story has 4 equal groups of 3/10, such as 4 walks of 3/10 of a mile. The answer is 12/10, or 1 2/10.",
+					"from": "g4-m09-l05",
+					"check": "4*(3/10) = 6/5"
+				},
+				{
+					"ask": "Write 1 whole as a sum of three fractions with a denominator of 10.",
+					"answer": "Many ways work, such as 2/10 + 3/10 + 5/10",
+					"from": "g4-m08-l02",
+					"check": "2/10+3/10+5/10 = 1"
+				},
+				{
+					"ask": "Multiply: 6 × 2/5 = ?",
+					"answer": "12/5, or 2 2/5",
+					"from": "g4-m09-l04",
+					"check": "6*(2/5) = 12/5"
+				},
+				{
+					"ask": "Sol needs 3 1/4 yards of cloth for a superhero cape and has 1 3/4 yards. How much more cloth does Sol need?",
+					"answer": "1 2/4 yards, or 1 1/2 yards",
+					"from": "g4-m08-l06",
+					"check": "3+1/4-1-3/4 = 3/2"
+				},
+				{
+					"ask": "A painter uses 5/8 of a gallon of paint on each door. How much paint do 3 doors take?",
+					"answer": "15/8 gallons, or 1 7/8 gallons",
+					"from": "g4-m09-l05",
+					"check": "3*(5/8) = 15/8"
+				},
+				{
+					"ask": "Subtract: 653,120 - 248,765 = ?",
+					"answer": "404,355",
+					"from": "g4-m04-l03",
+					"check": "653120-248765 = 404355"
+				},
+				{
+					"ask": "Which unit fraction is 5/12 built from? How many of them does it take?",
+					"answer": "1/12, and it takes 5 of them",
+					"from": "g4-m09-l01",
+					"check": "5*(1/12) = 5/12"
+				},
+				{
+					"ask": "Write a pair of fractions about pie that can be compared fairly, and a pair that can't.",
+					"answer": "A fair pair is about the same pie or same-size pies. An unfair pair uses pies of different sizes.",
+					"from": "g4-m07-l06",
+					"how": "The question to ask is always \"part of what?\""
+				},
+				{
+					"ask": "Subtract: 9 3/10 - 4 6/10 = ?",
+					"answer": "4 7/10",
+					"from": "g4-m08-l05",
+					"check": "9+3/10-4-6/10 = 47/10"
+				},
+				{
+					"ask": "Is 5 × 2/3 more than 3 or less than 3? Explain without drawing.",
+					"answer": "More. 5 × 2/3 = 10/3, and 9/3 is exactly 3.",
+					"from": "g4-m09-l04",
+					"how": "Multiply the numerator: 5 × 2 = 10 thirds. 3 wholes are 9 thirds.",
+					"check": "5*(2/3)-3 = 1/3"
+				},
+				{
+					"ask": "Which is greater, 7/10 or 7/12?",
+					"answer": "7/10, because tenths are bigger than twelfths",
+					"from": "g4-m07-l05",
+					"check": "7/10-7/12 = 7/60"
+				},
+				{
+					"ask": "Multiply: 8 × 3/4 = ?",
+					"answer": "24/4, or 6",
+					"from": "g4-m09-l04",
+					"check": "8*(3/4) = 6"
+				},
+				{
+					"ask": "Write 4 3/4 as a fraction.",
+					"answer": "19/4",
+					"from": "g4-m08-l03",
+					"check": "4+3/4 = 19/4"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "Fill in the blank: 80/100 = ?/10.",
+					"answer": "8/10",
+					"from": "g4-m10-l01",
+					"check": "80/100 = 4/5"
+				},
+				{
+					"ask": "Which two whole numbers is 17/6 between?",
+					"answer": "2 and 3. 12/6 is 2 and 18/6 is 3.",
+					"from": "g4-m09-l02",
+					"check": "18/6-17/6 = 1/6"
+				},
+				{
+					"ask": "Fill in the blank: 5/8 + ___ = 1.",
+					"answer": "3/8",
+					"from": "g4-m08-l01",
+					"check": "1-5/8 = 3/8"
+				},
+				{
+					"ask": "Solve for the letter: 9 × 2/12 = n. Is n more or less than 1?",
+					"answer": "n = 18/12, which is more than 1",
+					"from": "g4-m09-l06",
+					"check": "9*(2/12) = 3/2"
+				},
+				{
+					"ask": "Write 23/10 as a mixed number.",
+					"answer": "2 3/10",
+					"from": "g4-m08-l03",
+					"check": "23/10 = 23/10"
+				},
+				{
+					"ask": "Subtract: 500,000 - 271,836 = ?",
+					"answer": "228,164",
+					"from": "g4-m04-l04",
+					"check": "500000-271836 = 228164"
+				},
+				{
+					"ask": "Fill in the blank: 6/10 = ?/100.",
+					"answer": "60/100",
+					"from": "g4-m10-l01",
+					"check": "6/10 = 3/5"
+				},
+				{
+					"ask": "A bakery makes 7 loaves with 2/3 cup of milk in each. It has 5 cups of milk. How much milk is left?",
+					"answer": "1/3 cup",
+					"from": "g4-m09-l06",
+					"how": "7 × 2/3 = 14/3, or 4 2/3 cups. 5 is 4 3/3, so 1/3 is left.",
+					"check": "5-7*(2/3) = 1/3"
+				},
+				{
+					"ask": "A dance floor is made of 100 square tiles. 3/10 of the tiles light up. How many tiles light up?",
+					"answer": "30 tiles, because 3/10 = 30/100",
+					"from": "g4-m10-l01",
+					"check": "3/10*100 = 30"
+				},
+				{
+					"ask": "Lia splits 7/12 of her garden between herbs and berries. Write two ways she could do it in twelfths.",
+					"answer": "Many ways work, such as 3/12 herbs and 4/12 berries, or 1/12 and 6/12",
+					"from": "g4-m08-l02",
+					"check": "3/12+4/12 = 7/12"
+				},
+				{
+					"ask": "Multiply: 5 × 7/10 = ?",
+					"answer": "35/10, or 3 5/10",
+					"from": "g4-m09-l04",
+					"check": "5*(7/10) = 7/2"
+				},
+				{
+					"ask": "Show two ways to work out 3 2/6 - 1 5/6. Do they give the same answer?",
+					"answer": "One way trades a whole: 2 8/6 - 1 5/6 = 1 3/6. The other renames both: 20/6 - 11/6 = 9/6. They are the same, 1 3/6.",
+					"from": "g4-m08-l05",
+					"how": "9/6 is 6/6 and 3/6, which is 1 3/6, or 1 1/2.",
+					"check": "20/6-11/6 = 1+3/6"
+				},
+				{
+					"ask": "A cat eats 3/8 of a can of food each day. The family leaves for 6 days. Are 2 cans enough? Write an equation with a letter.",
+					"answer": "No. f = 6 × 3/8 = 18/8, or 2 2/8 cans, which is more than 2.",
+					"from": "g4-m09-l06",
+					"how": "18 eighths is 2 wholes and 2 eighths. So they need a third can.",
+					"check": "6*(3/8) = 9/4"
+				},
+				{
+					"ask": "Divide: 641 ÷ 9 = ?",
+					"answer": "71 R2",
+					"from": "g4-m06-l03",
+					"check": "9*71+2 = 641"
+				},
+				{
+					"ask": "A tortoise needs 5 hours to cross a field. It has walked for 2 4/6 hours. How much longer does it need?",
+					"answer": "2 2/6 hours, or 2 1/3 hours",
+					"from": "g4-m08-l06",
+					"check": "5-2-4/6 = 7/3"
+				},
+				{
+					"ask": "Each step of a spiral staircase is 2/3 of a foot high. How high do you climb on 12 steps?",
+					"answer": "8 feet, because 24/3 = 8",
+					"from": "g4-m09-l05",
+					"check": "12*(2/3) = 8"
+				},
+				{
+					"ask": "Find all the factor pairs of 75.",
+					"answer": "1 × 75, 3 × 25, 5 × 15",
+					"from": "g4-m02-l02",
+					"check": "5*15 = 75"
+				},
+				{
+					"ask": "One watermelon weighs 8 5/8 pounds. Another weighs 9 6/8 pounds. How heavy are they together?",
+					"answer": "18 3/8 pounds",
+					"from": "g4-m08-l04",
+					"check": "8+5/8+9+6/8 = 147/8"
+				},
+				{
+					"ask": "A camp has 7 cabins and 154 campers, with the same number in each cabin. Each cabin also has 2 leaders. How many people sleep in each cabin?",
+					"answer": "24 people",
+					"from": "g4-m06-l02",
+					"how": "154 ÷ 7 = 22 campers in each cabin. Add the 2 leaders.",
+					"check": "154/7+2 = 24"
+				},
+				{
+					"ask": "Kit says 40/100 is more than 4/10, because 40 is more than 4. Is Kit right?",
+					"answer": "No, they are equal. Every tenth is 10 hundredths, so 4 tenths are 40 hundredths.",
+					"from": "g4-m10-l01",
+					"how": "Think of coins. 4 dimes and 40 pennies are the same amount of money.",
+					"check": "40/100 = 4/10"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "Write 47/100 as a decimal.",
+					"answer": "0.47",
+					"from": "g4-m10-l03",
+					"check": "47*0.01 = 0.47"
+				},
+				{
+					"ask": "A rectangle covers 432 square inches. One side is 8 inches. How long is the other side?",
+					"answer": "54 inches",
+					"from": "g4-m06-l04",
+					"check": "432/8 = 54"
+				},
+				{
+					"ask": "Remy says 2/10 + 9/100 = 11/100. What did Remy forget? Find the right sum.",
+					"answer": "Remy forgot to rename 2/10 as 20/100. The sum is 29/100.",
+					"from": "g4-m10-l02",
+					"how": "Tenths are bigger pieces than hundredths. Change them into hundredths before you add.",
+					"check": "2/10+9/100 = 29/100"
+				},
+				{
+					"ask": "Dov has 584 marbles. He gives 200 away and packs the rest in bags of 6. How many bags does Dov fill?",
+					"answer": "64 bags",
+					"from": "g4-m06-l05",
+					"how": "584 - 200 = 384. Break it into 360 + 24 to divide by 6.",
+					"check": "(584-200)/6 = 64"
+				},
+				{
+					"ask": "A ladybug is 8 millimeters long, and a bigger beetle is 3/100 of a meter long. Write the beetle's length in meters as a decimal.",
+					"answer": "0.03 meter",
+					"from": "g4-m10-l03",
+					"check": "3*0.01 = 0.03"
+				},
+				{
+					"ask": "Write 7/6 as a sum of unit fractions and as a multiplication.",
+					"answer": "1/6 added 7 times, or 7 × 1/6",
+					"from": "g4-m09-l01",
+					"check": "7*(1/6) = 7/6"
+				},
+				{
+					"ask": "A pitcher holds 3 liters of juice. Two families drink 4/5 of a liter each. How much is left?",
+					"answer": "1 2/5 liters",
+					"from": "g4-m08-l06",
+					"how": "The families drink 8/5, or 1 3/5 liters. 3 is 2 5/5, so 1 2/5 is left.",
+					"check": "3-4/5-4/5 = 7/5"
+				},
+				{
+					"ask": "A robot rolls 1/8 of a meter with each push. How many pushes does it take to roll 2 meters?",
+					"answer": "16 pushes",
+					"from": "g4-m09-l02",
+					"check": "2/(1/8) = 16"
+				},
+				{
+					"ask": "Add: 7/100 + 6/10 = ?",
+					"answer": "67/100",
+					"from": "g4-m10-l02",
+					"check": "7/100+6/10 = 67/100"
+				},
+				{
+					"ask": "Add: 5 7/8 + 6 3/8 = ?",
+					"answer": "12 2/8, or 12 1/4",
+					"from": "g4-m08-l04",
+					"check": "5+7/8+6+3/8 = 49/4"
+				},
+				{
+					"ask": "Add: 3/10 + 25/100 = ?",
+					"answer": "55/100",
+					"from": "g4-m10-l02",
+					"check": "3/10+25/100 = 11/20"
+				},
+				{
+					"ask": "A rope bridge is 9 1/3 yards long. Mal has crossed 5 2/3 yards. How far does Mal have to go?",
+					"answer": "3 2/3 yards",
+					"from": "g4-m08-l05",
+					"check": "9+1/3-5-2/3 = 11/3"
+				},
+				{
+					"ask": "A toy boat drifts 0.7 meter from the edge of a pond, then 5 hundredths of a meter more. How far out is it now?",
+					"answer": "0.75 meter",
+					"from": "g4-m10-l04",
+					"check": "0.7+0.05 = 0.75"
+				},
+				{
+					"ask": "On a number line from 0.3 to 0.4 split into 10 equal parts, what decimal is at the sixth mark after 0.3?",
+					"answer": "0.36",
+					"from": "g4-m10-l04",
+					"check": "0.3+6*0.01 = 0.36"
+				},
+				{
+					"ask": "A drum is hit on every 4th beat and a bell rings on every 6th beat. On which beats up to 30 do they sound together?",
+					"answer": "Beats 12 and 24",
+					"from": "g4-m02-l03",
+					"how": "List the multiples of 4 and the multiples of 6. The numbers in both lists are the answer.",
+					"check": "4*3 = 6*2"
+				},
+				{
+					"ask": "Write 9/10 as hundredths.",
+					"answer": "90/100",
+					"from": "g4-m10-l01",
+					"check": "9/10 = 9/10"
+				},
+				{
+					"ask": "Write 6/8 as a whole number times a fraction in eighths, but not with 1/8.",
+					"answer": "2 × 3/8 or 3 × 2/8 (1 × 6/8 works too)",
+					"from": "g4-m09-l03",
+					"check": "2*(3/8) = 6/8"
+				},
+				{
+					"ask": "Write 2 dollars, 4 dimes and 7 pennies as a decimal number of dollars.",
+					"answer": "2.47",
+					"from": "g4-m10-l03",
+					"check": "2+4*0.1+7*0.01 = 2.47"
+				},
+				{
+					"ask": "Fran says 3 1/4 = 31/4. Is that right? Explain what 3 1/4 is in fourths.",
+					"answer": "No. 3 wholes are 12 fourths, and 1 more fourth makes 13/4.",
+					"from": "g4-m08-l03",
+					"how": "Each whole is 4 fourths. 31/4 would be more than 7 wholes.",
+					"check": "3+1/4 = 13/4"
+				},
+				{
+					"ask": "Write 0.03 as a fraction.",
+					"answer": "3/100",
+					"from": "g4-m10-l03",
+					"check": "0.03 = 0.03"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "In the same race, one snail crawled 0.65 meter and another crawled 0.7 meter. Which snail went farther?",
+					"answer": "The one that crawled 0.7 meter",
+					"from": "g4-m10-l06",
+					"check": "0.70-0.65 = 0.05"
+				},
+				{
+					"ask": "Each bowl of fruit salad has 3/4 of an orange in it. How many oranges go into 5 bowls?",
+					"answer": "15/4 oranges, or 3 3/4 oranges",
+					"from": "g4-m09-l03",
+					"check": "5*(3/4) = 15/4"
+				},
+				{
+					"ask": "Four friends win 5,000 points together in a trivia game. They lose 260 points for a wrong answer and share the rest equally. How many points does each one get?",
+					"answer": "1,185 points",
+					"from": "g4-m06-l06",
+					"how": "5,000 - 260 = 4,740. Then divide by 4.",
+					"check": "(5000-260)/4 = 1185"
+				},
+				{
+					"ask": "Jada has 4 dimes and 13 pennies. What fraction of a dollar is that?",
+					"answer": "53/100 of a dollar",
+					"from": "g4-m10-l02",
+					"check": "4/10+13/100 = 53/100"
+				},
+				{
+					"ask": "Subtract: 10 - 6 5/12 = ?",
+					"answer": "3 7/12",
+					"from": "g4-m08-l05",
+					"check": "10-6-5/12 = 43/12"
+				},
+				{
+					"ask": "A dog walk is 7/10 of a mile. Max does it 2 times every day. How far does Max walk in 3 days?",
+					"answer": "42/10 miles, or 4 2/10 miles",
+					"from": "g4-m09-l05",
+					"how": "2 walks a day for 3 days is 6 walks. 6 × 7/10 = 42/10.",
+					"check": "2*3*(7/10) = 21/5"
+				},
+				{
+					"ask": "A stick is 72 centimeters long. Write that in meters. Is it longer or shorter than 0.8 meter?",
+					"answer": "0.72 meter. It is shorter.",
+					"from": "g4-m10-l06",
+					"check": "72*0.01 = 0.72"
+				},
+				{
+					"ask": "A chocolate bar is 3/6 eaten. You break every piece into 2 smaller pieces. Does the fraction eaten change its size? What does it look like now?",
+					"answer": "The size stays the same. It now looks like 6/12.",
+					"from": "g4-m07-l01",
+					"how": "There are twice as many pieces, and twice as many were eaten. Both numbers grow together.",
+					"check": "(2*3)/(2*6) = 3/6"
+				},
+				{
+					"ask": "Put these in order from least to greatest: 0.4, 0.04, 0.44, 0.14.",
+					"answer": "0.04, 0.14, 0.4, 0.44",
+					"from": "g4-m10-l05",
+					"check": "0.44-0.40 = 0.04"
+				},
+				{
+					"ask": "A number line is marked in sixths. Where do you land after 12 jumps of 1/6?",
+					"answer": "At 2",
+					"from": "g4-m09-l02",
+					"check": "12*(1/6) = 2"
+				},
+				{
+					"ask": "Is 0.5 of a watermelon always more than 0.4 of a watermelon?",
+					"answer": "No, only if the watermelons are the same size. 0.4 of a big one can be more than 0.5 of a small one.",
+					"from": "g4-m10-l06",
+					"how": "Ask \"0.5 of what?\" Decimals, like fractions, are parts of a whole."
+				},
+				{
+					"ask": "Is 11 × 1/10 more or less than 1? Write it as a mixed number.",
+					"answer": "More. It is 1 1/10.",
+					"from": "g4-m09-l01",
+					"check": "11*(1/10) = 11/10"
+				},
+				{
+					"ask": "Write 0.90 in tenths and in hundredths, as fractions.",
+					"answer": "9/10 and 90/100",
+					"from": "g4-m10-l03",
+					"check": "90/100 = 9/10"
+				},
+				{
+					"ask": "An ice rink sold 12,650 tickets in December and 9,875 in January. Noah says that makes 22,525. Check Noah's sum with subtraction.",
+					"answer": "Noah is right. 22,525 - 9,875 = 12,650.",
+					"from": "g4-m04-l05",
+					"check": "22525-9875 = 12650"
+				},
+				{
+					"ask": "The high jump bar is at 3 5/12 feet. Nia clears it with 4/12 of a foot to spare. How high did Nia jump?",
+					"answer": "3 9/12 feet, or 3 3/4 feet",
+					"from": "g4-m08-l06",
+					"check": "3+5/12+4/12 = 15/4"
+				},
+				{
+					"ask": "Vera says 0.25 is greater than 0.3 because 25 is greater than 3. What would you show Vera?",
+					"answer": "0.3 is 30 hundredths, and 30 is more than 25. So 0.3 is greater.",
+					"from": "g4-m10-l05",
+					"how": "Compare the tenths first. 3 tenths is more than 2 tenths, whatever comes next.",
+					"check": "0.30-0.25 = 0.05"
+				},
+				{
+					"ask": "Which is greater, 3 × 5/6 or 4 × 4/6?",
+					"answer": "4 × 4/6. It is 16/6, and 3 × 5/6 is 15/6.",
+					"from": "g4-m09-l04",
+					"check": "4*(4/6)-3*(5/6) = 1/6"
+				},
+				{
+					"ask": "Which is closer to 1 on a number line, 0.89 or 0.98?",
+					"answer": "0.98",
+					"from": "g4-m10-l04",
+					"check": "1-0.98 = 0.02"
+				},
+				{
+					"ask": "Which is greater, 0.6 or 0.58?",
+					"answer": "0.6, because it is 60 hundredths",
+					"from": "g4-m10-l05",
+					"check": "0.60-0.58 = 0.02"
+				},
+				{
+					"ask": "Which are equal to 5/10: 5/100, 50/100, 1/2?",
+					"answer": "50/100 and 1/2",
+					"from": "g4-m10-l01",
+					"check": "50/100 = 5/10"
+				}
+			]
+		},
+		{
+			"timed": 40,
+			"problems": [
+				{
+					"ask": "Four kittens weigh 0.5 kg, 0.45 kg, 0.54 kg and 0.4 kg. Which kitten is the heaviest? Which is the lightest?",
+					"answer": "The 0.54 kg kitten is heaviest, and the 0.4 kg kitten is lightest.",
+					"from": "g4-m10-l05",
+					"check": "0.54-0.40 = 0.14"
+				},
+				{
+					"ask": "How many ounces are in 5 pounds?",
+					"answer": "80 ounces",
+					"from": "g4-m11-l02",
+					"check": "5*16 = 80"
+				},
+				{
+					"ask": "Which of these is less than 1/2: 5/8, 4/10 or 6/12?",
+					"answer": "4/10",
+					"from": "g4-m07-l03",
+					"check": "5/10-4/10 = 1/10"
+				},
+				{
+					"ask": "Two bottles are both 0.75 full. Do they have to hold the same amount of water? Explain.",
+					"answer": "No. If one bottle is bigger, 0.75 of it is more water.",
+					"from": "g4-m10-l06",
+					"how": "A decimal tells what part of the bottle is full. It doesn't tell how big the bottle is."
+				},
+				{
+					"ask": "How many grams are in 6 kilograms? Choose: 60, 600 or 6,000.",
+					"answer": "6,000 grams",
+					"from": "g4-m11-l01",
+					"check": "6*1000 = 6000"
+				},
+				{
+					"ask": "A chef puts 5/12 of a cup of cheese on each pizza. How much cheese goes on 6 pizzas?",
+					"answer": "30/12 cups, or 2 1/2 cups",
+					"from": "g4-m09-l05",
+					"check": "6*(5/12) = 5/2"
+				},
+				{
+					"ask": "A blimp has flown 86,400 miles. A jet has flown 39,750 miles more than the blimp. How many miles have the two flown together?",
+					"answer": "212,550 miles",
+					"from": "g4-m04-l06",
+					"how": "The jet has flown 86,400 + 39,750 = 126,150 miles. Then add both.",
+					"check": "86400+86400+39750 = 212550"
+				},
+				{
+					"ask": "Two friends read the same comic. Yan has read 5/6 of it and Iris has read 7/12. Who has read more, and by how much of the comic?",
+					"answer": "Yan, by 3/12, or 1/4 of the comic",
+					"from": "g4-m07-l04",
+					"check": "10/12-7/12 = 1/4"
+				},
+				{
+					"ask": "Add: 8/10 + 14/100 = ?",
+					"answer": "94/100",
+					"from": "g4-m10-l02",
+					"check": "8/10+14/100 = 47/50"
+				},
+				{
+					"ask": "Multiply: 8 × 7,000 = ?",
+					"answer": "56,000",
+					"from": "g4-m05-l01",
+					"check": "8*7000 = 56000"
+				},
+				{
+					"ask": "Which of these numbers is composite: 53, 57 or 59?",
+					"answer": "57, because 3 × 19 = 57",
+					"from": "g4-m02-l04",
+					"check": "3*19 = 57"
+				},
+				{
+					"ask": "Multiply: 7 × 3/8 = ?",
+					"answer": "21/8, or 2 5/8",
+					"from": "g4-m09-l04",
+					"check": "7*(3/8) = 21/8"
+				},
+				{
+					"ask": "Write the correct sign, >, = or <: 0.7 ___ 0.70.",
+					"answer": "0.7 = 0.70",
+					"from": "g4-m10-l05",
+					"check": "0.7 = 0.70"
+				},
+				{
+					"ask": "Between which two whole numbers is 22/5?",
+					"answer": "4 and 5. 20/5 is 4 and 25/5 is 5.",
+					"from": "g4-m09-l02",
+					"check": "22/5-20/5 = 2/5"
+				},
+				{
+					"ask": "What decimal is halfway between 0.2 and 0.3?",
+					"answer": "0.25",
+					"from": "g4-m10-l04",
+					"check": "(0.2+0.3)/2 = 0.25"
+				},
+				{
+					"ask": "A giant tortoise is 1 meter 20 centimeters long. How many centimeters is that?",
+					"answer": "120 centimeters",
+					"from": "g4-m11-l01",
+					"check": "1*100+20 = 120"
+				},
+				{
+					"ask": "Write 5 and 6/100 as a decimal. Choose: 5.6, 5.06 or 5.60.",
+					"answer": "5.06",
+					"from": "g4-m10-l03",
+					"check": "5+6*0.01 = 5.06"
+				},
+				{
+					"ask": "A sloth sleeps about 15 hours a day at the zoo. About how many hours does it sleep in 9 days?",
+					"answer": "About 135 hours",
+					"from": "g4-m05-l02",
+					"check": "9*15 = 135"
+				},
+				{
+					"ask": "Which shows 5/4: 5 × 1/4, 4 × 1/5 or 5 × 4?",
+					"answer": "5 × 1/4",
+					"from": "g4-m09-l01",
+					"check": "5*(1/4) = 5/4"
+				},
+				{
+					"ask": "A cable car ride up a mountain is 9 kilometers long. How many meters is that?",
+					"answer": "9,000 meters",
+					"from": "g4-m11-l01",
+					"check": "9*1000 = 9000"
+				},
+				{
+					"ask": "A slug crawls 1/10 of a meter, rests, and crawls 38/100 of a meter more. How far does it crawl?",
+					"answer": "48/100 of a meter",
+					"from": "g4-m10-l02",
+					"check": "1/10+38/100 = 12/25"
+				},
+				{
+					"ask": "How many minutes are in 4 hours 25 minutes?",
+					"answer": "265 minutes",
+					"from": "g4-m11-l02",
+					"check": "4*60+25 = 265"
+				},
+				{
+					"ask": "Write 20/100 in tenths.",
+					"answer": "2/10",
+					"from": "g4-m10-l01",
+					"check": "20/100 = 1/5"
+				},
+				{
+					"ask": "A 4-pound bag of clay is used for 5 bowls. Each bowl takes 3/4 of a pound. Is there enough clay? How much is left or missing?",
+					"answer": "There is enough, with 1/4 pound left.",
+					"from": "g4-m09-l06",
+					"how": "5 × 3/4 = 15/4, or 3 3/4 pounds. That is 1/4 less than 4.",
+					"check": "4-5*(3/4) = 1/4"
+				},
+				{
+					"ask": "Abe says 3 hours is 300 minutes. What mistake did Abe make?",
+					"answer": "Abe multiplied by 100. An hour has 60 minutes, so 3 hours is 180 minutes.",
+					"from": "g4-m11-l02",
+					"how": "Meters go by 100s, but hours don't. Always check how many small units make one big one.",
+					"check": "3*60 = 180"
+				},
+				{
+					"ask": "Write a length in meters that is longer than 0.2 m and shorter than 0.25 m.",
+					"answer": "0.21, 0.22, 0.23 or 0.24 m",
+					"from": "g4-m10-l06",
+					"check": "0.25-0.22 = 0.03"
+				},
+				{
+					"ask": "Fill in the blank: 7/10 = ?/100.",
+					"answer": "70/100",
+					"from": "g4-m07-l02",
+					"check": "7/10 = 7/10"
+				},
+				{
+					"ask": "8 runners each carry 2/5 of a liter of water. How much water is that in all?",
+					"answer": "16/5 liters, or 3 1/5 liters",
+					"from": "g4-m09-l03",
+					"check": "8*(2/5) = 16/5"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "A magic show starts at 6:50 and lasts 1 hour 25 minutes. When does it end?",
+					"answer": "8:15",
+					"from": "g4-m11-l03",
+					"how": "One hour later is 7:50. 10 minutes more is 8:00, and then 15 minutes are left.",
+					"check": "50+25 = 60+15"
+				},
+				{
+					"ask": "Add: 45/100 + 5/10 = ?",
+					"answer": "95/100",
+					"from": "g4-m10-l02",
+					"check": "45/100+5/10 = 19/20"
+				},
+				{
+					"ask": "How many milliliters are in 7 liters?",
+					"answer": "7,000 milliliters",
+					"from": "g4-m11-l01",
+					"check": "7*1000 = 7000"
+				},
+				{
+					"ask": "Mona wants to put a string of lights around a window 5 feet by 3 feet. She works out 5 × 3 = 15 feet of lights. Is that right?",
+					"answer": "No. Lights go around the edge, so Mona needs the perimeter, which is 16 feet.",
+					"from": "g4-m11-l05",
+					"how": "Area tells how much glass there is. Perimeter tells how far it is around.",
+					"check": "2*5+2*3 = 16"
+				},
+				{
+					"ask": "Write 3 7/10 as a decimal.",
+					"answer": "3.7",
+					"from": "g4-m10-l03",
+					"check": "3+7*0.1 = 3.7"
+				},
+				{
+					"ask": "A goat pen is a rectangle with an area of 96 square meters. It is 8 meters wide. How long is it?",
+					"answer": "12 meters",
+					"from": "g4-m11-l05",
+					"check": "96/8 = 12"
+				},
+				{
+					"ask": "Start at 4 and add 11. Write the first five terms.",
+					"answer": "4, 15, 26, 37, 48",
+					"from": "g4-m02-l05",
+					"check": "4+4*11 = 48"
+				},
+				{
+					"ask": "A gardener gives each rose bush 7/8 of a gallon of water. How much water do 4 rose bushes get?",
+					"answer": "28/8 gallons, or 3 1/2 gallons",
+					"from": "g4-m09-l05",
+					"check": "4*(7/8) = 7/2"
+				},
+				{
+					"ask": "How many minutes is 3/4 of an hour?",
+					"answer": "45 minutes",
+					"from": "g4-m11-l04",
+					"check": "3/4*60 = 45"
+				},
+				{
+					"ask": "Which is less, 9/10 or 9/12?",
+					"answer": "9/12, because twelfths are smaller pieces",
+					"from": "g4-m07-l05",
+					"check": "9/10-9/12 = 3/20"
+				},
+				{
+					"ask": "Multiply: 10 × 3/5 = ?",
+					"answer": "30/5, or 6",
+					"from": "g4-m09-l04",
+					"check": "10*(3/5) = 6"
+				},
+				{
+					"ask": "A rectangle is 14 cm long and 6 cm wide. Find its area and its perimeter.",
+					"answer": "The area is 84 square cm. The perimeter is 40 cm.",
+					"from": "g4-m11-l05",
+					"check": "14*6 = 84"
+				},
+				{
+					"ask": "A pot holds 5 liters of soup. A cook fills 8 bowls with 400 milliliters each. How many milliliters are left?",
+					"answer": "1,800 milliliters",
+					"from": "g4-m11-l03",
+					"how": "5 liters is 5,000 milliliters. The bowls take 3,200.",
+					"check": "5*1000-8*400 = 1800"
+				},
+				{
+					"ask": "A parade has 100 people. 6/10 of them play instruments. How many people play instruments?",
+					"answer": "60 people",
+					"from": "g4-m10-l01",
+					"check": "6/10*100 = 60"
+				},
+				{
+					"ask": "A newborn panda weighs only about 4 ounces. Its mother weighs 200 pounds. How many ounces does the mother weigh?",
+					"answer": "3,200 ounces",
+					"from": "g4-m11-l02",
+					"check": "200*16 = 3200"
+				},
+				{
+					"ask": "Write a story for 6 × 1/4 with a question about whether something is enough. Then answer it.",
+					"answer": "A good story has 6 equal groups of 1/4, such as 6 cups of tea with 1/4 spoon of honey each, and asks if an amount is enough. 6 × 1/4 = 6/4, or 1 2/4.",
+					"from": "g4-m09-l06",
+					"how": "Compare 1 2/4 with the amount in the story. If the story has 2 spoons of honey, that is enough.",
+					"check": "6*(1/4) = 3/2"
+				},
+				{
+					"ask": "Leo buys a yo-yo for $4.80 and a puzzle for $6.45. He pays with a $20 bill. How much change does he get?",
+					"answer": "$8.75",
+					"from": "g4-m11-l04",
+					"how": "The yo-yo and the puzzle cost $11.25. Count up from there to $20.",
+					"check": "20-4.80-6.45 = 8.75"
+				},
+				{
+					"ask": "Dee and Raj each buy the same size bag of popcorn. Dee has 2/6 of hers left and Raj has 5/12 of his left. Who has more left?",
+					"answer": "Raj. 2/6 is only 4/12.",
+					"from": "g4-m07-l06",
+					"check": "5/12-4/12 = 1/12"
+				},
+				{
+					"ask": "On a number line from 2 to 3 marked in tenths, what number is at the fourth mark after 2?",
+					"answer": "2.4",
+					"from": "g4-m10-l04",
+					"check": "2+4*0.1 = 2.4"
+				},
+				{
+					"ask": "A fruit bar costs $1.35. How much do 4 of them cost?",
+					"answer": "$5.40",
+					"from": "g4-m11-l04",
+					"check": "4*1.35 = 5.4"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "Two plants grow side by side. The bean is 0.38 meter tall and the pea is 40 centimeters tall. Which is taller?",
+					"answer": "The pea. 40 centimeters is 0.40 meter.",
+					"from": "g4-m10-l06",
+					"check": "40*0.01 = 0.4"
+				},
+				{
+					"ask": "A swimmer does 3 kilometers. A diver swims 2,600 meters. Who swims farther, and how much farther?",
+					"answer": "The swimmer, by 400 meters",
+					"from": "g4-m11-l01",
+					"check": "3*1000-2600 = 400"
+				},
+				{
+					"ask": "Multiply: 5 × 6,417 = ?",
+					"answer": "32,085",
+					"from": "g4-m05-l03",
+					"check": "5*6417 = 32085"
+				},
+				{
+					"ask": "Five pencils measure 4 1/8, 4 1/2, 4 3/8, 4 7/8 and 4 1/2 inches. How much longer is the longest than the shortest?",
+					"answer": "6/8 inch, or 3/4 inch",
+					"from": "g4-m11-l06",
+					"check": "4+7/8-4-1/8 = 3/4"
+				},
+				{
+					"ask": "Write the correct sign, >, = or <: 0.09 ___ 0.1.",
+					"answer": "0.09 < 0.1",
+					"from": "g4-m10-l05",
+					"check": "0.10-0.09 = 0.01"
+				},
+				{
+					"ask": "A line plot shows how far 7 paper frogs jumped, in feet. There are 2 Xs at 1/2, 4 Xs at 3/4 and 1 X at 1. What is the total of all the jumps?",
+					"answer": "5 feet",
+					"from": "g4-m11-l06",
+					"how": "2 jumps of 1/2 make 1. 4 jumps of 3/4 make 3. Then there is 1 more.",
+					"check": "2*(1/2)+4*(3/4)+1 = 5"
+				},
+				{
+					"ask": "A cinema sells 46 tickets at $15 each and spends $325 on popcorn. How much money is left?",
+					"answer": "$365",
+					"from": "g4-m05-l04",
+					"how": "The tickets bring in 46 × 15 = 690 dollars. Take away the popcorn money.",
+					"check": "46*15-325 = 365"
+				},
+				{
+					"ask": "Which is greater, 7/10 or 65/100?",
+					"answer": "7/10, because it is 70/100",
+					"from": "g4-m10-l01",
+					"check": "70/100-65/100 = 5/100"
+				},
+				{
+					"ask": "How many seconds are in 8 minutes?",
+					"answer": "480 seconds",
+					"from": "g4-m11-l02",
+					"check": "8*60 = 480"
+				},
+				{
+					"ask": "A sack of birdseed has a mass of 4 kilograms. You fill 6 feeders with 550 grams each. How many grams are left?",
+					"answer": "700 grams",
+					"from": "g4-m11-l03",
+					"how": "4 kilograms is 4,000 grams. The feeders take 3,300.",
+					"check": "4*1000-6*550 = 700"
+				},
+				{
+					"ask": "The rule is \"start at 10, add 10\". Make up a true statement about every term that the rule doesn't say.",
+					"answer": "Good answers include: every term is even, every term ends in 0, every term is a multiple of 5.",
+					"from": "g4-m02-l06",
+					"how": "Write out a few terms: 10, 20, 30, 40. Then look for what they share, and ask why it has to keep happening.",
+					"check": "10*4/5 = 8"
+				},
+				{
+					"ask": "How many grams is 2 1/2 kilograms?",
+					"answer": "2,500 grams",
+					"from": "g4-m11-l04",
+					"check": "(2+1/2)*1000 = 2500"
+				},
+				{
+					"ask": "Hal draws an angle with short rays. Sue draws an angle with the same turn but much longer rays. Sue says hers is a bigger angle. Is it?",
+					"answer": "No. The angles are the same size. An angle measures the turn, not how long the rays are.",
+					"from": "g4-m12-l01",
+					"how": "Put one angle on top of the other. The openings match, even though Sue's rays stick out farther."
+				},
+				{
+					"ask": "Work it out: 3/10 + 4/10 + 2/10.",
+					"answer": "9/10",
+					"from": "g4-m08-l01",
+					"check": "3/10+4/10+2/10 = 9/10"
+				},
+				{
+					"ask": "A caterpillar sits at 0.6 meter on a branch. It crawls back 3 hundredths of a meter. Where is it now?",
+					"answer": "At 0.57 meter",
+					"from": "g4-m10-l04",
+					"check": "0.6-0.03 = 0.57"
+				},
+				{
+					"ask": "Where does 3/4 go on a line plot marked in eighths?",
+					"answer": "At 6/8",
+					"from": "g4-m11-l06",
+					"check": "3/4 = 3/4"
+				},
+				{
+					"ask": "A glass has 5/10 of a liter of water. You pour in 27/100 of a liter more. How much water is in it now?",
+					"answer": "77/100 of a liter",
+					"from": "g4-m10-l02",
+					"check": "5/10+27/100 = 77/100"
+				},
+				{
+					"ask": "A square playground has a perimeter of 64 yards. How long is each side? What is its area?",
+					"answer": "Each side is 16 yards. The area is 256 square yards.",
+					"from": "g4-m11-l05",
+					"check": "64/4*16 = 256"
+				},
+				{
+					"ask": "A skater turns 1/4 of a full turn, then 1/4 more. What fraction of a full turn is that?",
+					"answer": "2/4, or half a turn",
+					"from": "g4-m12-l01",
+					"check": "1/4+1/4 = 1/2"
+				},
+				{
+					"ask": "Write 0.81 as a fraction, and read it aloud.",
+					"answer": "81/100, eighty-one hundredths",
+					"from": "g4-m10-l03",
+					"check": "0.81 = 0.81"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "How many centimeters are in 8 meters?",
+					"answer": "800 centimeters",
+					"from": "g4-m11-l01",
+					"check": "8*100 = 800"
+				},
+				{
+					"ask": "Three strings are 0.9 m, 85 cm and 0.88 m long. Put them in order from shortest to longest.",
+					"answer": "85 cm, 0.88 m, 0.9 m",
+					"from": "g4-m10-l06",
+					"check": "0.88-85*0.01 = 0.03"
+				},
+				{
+					"ask": "A rectangle has a perimeter of 50 inches. Its length is 16 inches. How wide is it?",
+					"answer": "9 inches",
+					"from": "g4-m11-l05",
+					"check": "50/2-16 = 9"
+				},
+				{
+					"ask": "Write 7/12 as a sum of three fractions.",
+					"answer": "Many ways work, such as 1/12 + 2/12 + 4/12",
+					"from": "g4-m08-l02",
+					"check": "1/12+2/12+4/12 = 7/12"
+				},
+				{
+					"ask": "How many degrees are in half of a right angle?",
+					"answer": "45°",
+					"from": "g4-m12-l02",
+					"check": "90/2 = 45"
+				},
+				{
+					"ask": "One batch of play dough takes 2/3 cup of salt. A class makes 4 batches, and 3 cups of salt are on the shelf. How much salt is left?",
+					"answer": "1/3 cup",
+					"from": "g4-m09-l06",
+					"how": "4 × 2/3 = 8/3, or 2 2/3 cups. 3 is 2 3/3.",
+					"check": "3-4*(2/3) = 1/3"
+				},
+				{
+					"ask": "Wes measures the skinny tip of a pizza slice and says it is 150°. What probably went wrong? What is the likely measure?",
+					"answer": "Wes read the wrong scale. A skinny angle is less than 90°, so it is 30°.",
+					"from": "g4-m12-l03",
+					"how": "The two scales on a protractor add up to 180. Compare with a square corner before you read.",
+					"check": "180-150 = 30"
+				},
+				{
+					"ask": "Write a decimal between 0.6 and 0.7.",
+					"answer": "Any decimal from 0.61 to 0.69 works",
+					"from": "g4-m10-l05",
+					"check": "0.7-0.65 = 0.05"
+				},
+				{
+					"ask": "An angle on a protractor could be read as 65° or 115°. The angle is wider than a square corner. Which reading is right?",
+					"answer": "115°",
+					"from": "g4-m12-l03",
+					"check": "180-65 = 115"
+				},
+				{
+					"ask": "Write with digits: eight hundred six thousand, four hundred ten.",
+					"answer": "806,410",
+					"from": "g4-m03-l01",
+					"check": "806*1000+410 = 806410"
+				},
+				{
+					"ask": "Which is easier to add to 13/100: 4/10 or 40/100? Explain, and find the sum.",
+					"answer": "40/100, because the pieces are already hundredths. The sum is 53/100.",
+					"from": "g4-m10-l02",
+					"how": "4/10 and 40/100 are the same amount. You need the hundredths name to add.",
+					"check": "13/100+40/100 = 53/100"
+				},
+				{
+					"ask": "A swim class starts at 4:20 and lasts 3/4 of an hour. When does it end?",
+					"answer": "5:05",
+					"from": "g4-m11-l04",
+					"how": "3/4 of an hour is 45 minutes. 40 minutes takes you to 5:00, and 5 more to 5:05.",
+					"check": "20+45 = 60+5"
+				},
+				{
+					"ask": "A big gear makes 3/8 of a full turn, then 2/8 more. How much of a full turn is that?",
+					"answer": "5/8 of a full turn",
+					"from": "g4-m12-l01",
+					"check": "3/8+2/8 = 5/8"
+				},
+				{
+					"ask": "Raindrops fill 6 tiny cups. 3 cups hold 1/8 of an ounce each, 2 hold 1/4 each and 1 holds 1/2. How much water is in the 1/8 ounce cups all together?",
+					"answer": "3/8 of an ounce",
+					"from": "g4-m11-l06",
+					"check": "3*(1/8) = 3/8"
+				},
+				{
+					"ask": "How many degrees does the minute hand turn from 12 to 4?",
+					"answer": "120°",
+					"from": "g4-m12-l02",
+					"check": "4*30 = 120"
+				},
+				{
+					"ask": "A puppy weighs 7 pounds 6 ounces. How many ounces is that?",
+					"answer": "118 ounces",
+					"from": "g4-m11-l02",
+					"check": "7*16+6 = 118"
+				},
+				{
+					"ask": "What decimal is one hundredth less than 0.5?",
+					"answer": "0.49",
+					"from": "g4-m10-l04",
+					"check": "0.5-0.01 = 0.49"
+				},
+				{
+					"ask": "A road crew paints 850 meters of line a day. The road is 4 kilometers long. How many meters are left after 3 days?",
+					"answer": "1,450 meters",
+					"from": "g4-m11-l03",
+					"how": "4 kilometers is 4,000 meters. 3 days of painting is 2,550.",
+					"check": "4*1000-3*850 = 1450"
+				},
+				{
+					"ask": "A melon weighs 2 kilograms and 9 hundredths of a kilogram. Write its weight as a decimal.",
+					"answer": "2.09 kilograms",
+					"from": "g4-m10-l03",
+					"check": "2+9*0.01 = 2.09"
+				},
+				{
+					"ask": "A Ferris wheel has 10 cabins, spaced evenly around the circle. How many degrees does it turn to move one cabin along?",
+					"answer": "36°",
+					"from": "g4-m12-l02",
+					"check": "360/10 = 36"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "Two slices of pie sit side by side. One has a 35° point and the other has a 48° point. What angle do they make together?",
+					"answer": "83°",
+					"from": "g4-m12-l05",
+					"check": "35+48 = 83"
+				},
+				{
+					"ask": "In 77,000, the first 7 is worth how many times as much as the second 7?",
+					"answer": "10 times as much",
+					"from": "g4-m03-l02",
+					"check": "70000/7000 = 10"
+				},
+				{
+					"ask": "A tailor has 22 strips of cloth, each 1/8 of a yard. How many yards is that, as a mixed number?",
+					"answer": "2 6/8 yards, or 2 3/4 yards",
+					"from": "g4-m08-l03",
+					"check": "22/8 = 11/4"
+				},
+				{
+					"ask": "You draw one ray of an angle along the zero line. Where do you put the dot for a 125° angle?",
+					"answer": "At 125 on the scale that starts at 0 on your ray. The angle should be wider than a square corner.",
+					"from": "g4-m12-l04"
+				},
+				{
+					"ask": "A baby otter drinks 1/4 of a liter of milk at each feeding. How many milliliters is that?",
+					"answer": "250 milliliters",
+					"from": "g4-m11-l04",
+					"check": "1000/4 = 250"
+				},
+				{
+					"ask": "Three angles fill a full turn. Two of them are 140° and 95°. How big is the third?",
+					"answer": "125°",
+					"from": "g4-m12-l06",
+					"how": "A full turn is 360°. Take away both angles you know.",
+					"check": "360-140-95 = 125"
+				},
+				{
+					"ask": "A ferry leaves at 9:35 and gets to the island at 11:10. How long is the trip?",
+					"answer": "1 hour 35 minutes",
+					"from": "g4-m11-l03",
+					"how": "From 9:35 to 10:35 is 1 hour. From 10:35 to 11:10 is 35 minutes.",
+					"check": "(11*60+10)-(9*60+35) = 95"
+				},
+				{
+					"ask": "An angle turns through 72 one-degree angles. How many degrees is it? Is it more or less than a quarter turn?",
+					"answer": "72°. It is less than a quarter turn, which is 90°.",
+					"from": "g4-m12-l02",
+					"check": "90-72 = 18"
+				},
+				{
+					"ask": "A vegetable bed is 12 feet long and 7 feet wide. Each square foot holds 4 carrots. How many carrots fit?",
+					"answer": "336 carrots",
+					"from": "g4-m11-l05",
+					"how": "The area is 12 × 7 = 84 square feet. Multiply by 4 carrots.",
+					"check": "12*7*4 = 336"
+				},
+				{
+					"ask": "What fraction of a full turn is a 1° angle?",
+					"answer": "1/360",
+					"from": "g4-m12-l01",
+					"check": "1/360 = 1/360"
+				},
+				{
+					"ask": "Which is longer, 200 seconds or 3 minutes? How do you know?",
+					"answer": "200 seconds. 3 minutes is only 180 seconds.",
+					"from": "g4-m11-l02",
+					"how": "Change the minutes to seconds, so both times use the same unit.",
+					"check": "200-3*60 = 20"
+				},
+				{
+					"ask": "Ola says a 60° angle and a 50° angle that share a ray and don't overlap make a 110° angle. Kip says they make 10°. Who is right?",
+					"answer": "Ola. Angles side by side add up: 60 + 50 = 110.",
+					"from": "g4-m12-l05",
+					"how": "Kip subtracted. You subtract when you know the whole angle and one part.",
+					"check": "60+50 = 110"
+				},
+				{
+					"ask": "Which is less, 0.3 or 0.29?",
+					"answer": "0.29",
+					"from": "g4-m10-l05",
+					"check": "0.30-0.29 = 0.01"
+				},
+				{
+					"ask": "Seven ribbons measure 2 1/4, 2 1/4, 2 1/2, 2 5/8, 2 5/8, 2 5/8 and 2 3/4 inches. What is the total length of the most common size?",
+					"answer": "7 7/8 inches",
+					"from": "g4-m11-l06",
+					"how": "The most common length is 2 5/8, with 3 ribbons. Add the wholes, 6, and the eighths, 15/8.",
+					"check": "3*(2+5/8) = 63/8"
+				},
+				{
+					"ask": "Sketch an angle of about 60° without a protractor. Is it wider or narrower than half a square corner?",
+					"answer": "The sketch should be narrower than a square corner. It is wider than half of one, because half is 45°.",
+					"from": "g4-m12-l04",
+					"check": "90/2 = 45"
+				},
+				{
+					"ask": "Multiply in a smart way: 25 × 44 = ?",
+					"answer": "1,100. One way is 25 × 4 × 11.",
+					"from": "g4-m05-l05",
+					"check": "25*44 = 1100"
+				},
+				{
+					"ask": "A straight angle is split into 128° and x. Find x.",
+					"answer": "x = 52°",
+					"from": "g4-m12-l06",
+					"check": "180-128 = 52"
+				},
+				{
+					"ask": "A water tank holds 12 liters. A family uses 7 liters 300 milliliters. How many milliliters are left?",
+					"answer": "4,700 milliliters",
+					"from": "g4-m11-l01",
+					"how": "12 liters is 12,000 milliliters. The family used 7,300.",
+					"check": "12*1000-7*1000-300 = 4700"
+				},
+				{
+					"ask": "A crane arm is lifted so that it makes a 52° angle with the ground. The operator reads 128° on the protractor. Which scale did the operator read?",
+					"answer": "The wrong one. 180 - 128 = 52.",
+					"from": "g4-m12-l03",
+					"check": "180-128 = 52"
+				},
+				{
+					"ask": "Two pumpkins weigh 7 3/5 pounds and 4 4/5 pounds. How much do they weigh together?",
+					"answer": "12 2/5 pounds",
+					"from": "g4-m08-l04",
+					"check": "7+3/5+4+4/5 = 62/5"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "How many degrees are in 2/3 of a full turn?",
+					"answer": "240°",
+					"from": "g4-m12-l02",
+					"check": "360/3*2 = 240"
+				},
+				{
+					"ask": "Is ray PQ the same as ray QP? Explain.",
+					"answer": "No. Ray PQ starts at P and goes through Q. Ray QP starts at Q and goes the other way.",
+					"from": "g4-m13-l01",
+					"how": "The first letter is always the endpoint, the place where the ray starts."
+				},
+				{
+					"ask": "How many eighth turns are in half a turn?",
+					"answer": "4",
+					"from": "g4-m12-l01",
+					"check": "(1/2)/(1/8) = 4"
+				},
+				{
+					"ask": "A bag of cement has a mass of 25 kilograms. How many grams is that?",
+					"answer": "25,000 grams",
+					"from": "g4-m11-l01",
+					"check": "25*1000 = 25000"
+				},
+				{
+					"ask": "Kenzo opens a book so that the covers make a 135° angle. Is that angle acute, right or obtuse?",
+					"answer": "Obtuse. It is wider than a square corner.",
+					"from": "g4-m13-l02",
+					"check": "135-90 = 45"
+				},
+				{
+					"ask": "A ray crosses 70 on one scale of a protractor. What number is on the other scale at the same spot?",
+					"answer": "110",
+					"from": "g4-m12-l03",
+					"check": "180-70 = 110"
+				},
+				{
+					"ask": "How many endpoints does a ray have? How many does a line segment have?",
+					"answer": "A ray has 1. A line segment has 2.",
+					"from": "g4-m13-l01"
+				},
+				{
+					"ask": "A right angle is split into 27° and n. Write an equation and find n.",
+					"answer": "27 + n = 90, so n = 63°",
+					"from": "g4-m12-l06",
+					"check": "90-27 = 63"
+				},
+				{
+					"ask": "A tent costs $138 and is shared by 3 friends. Each friend also buys a $17 lamp. How much does each friend spend?",
+					"answer": "$63",
+					"from": "g4-m11-l03",
+					"how": "Share the tent first: 138 ÷ 3 = 46 dollars each. Then add the lamp.",
+					"check": "138/3+17 = 63"
+				},
+				{
+					"ask": "A fishing line is 10 yards long. A knot uses 3/4 of a yard, and 5 2/4 yards are in the water. The rest is on the reel. How much is on the reel?",
+					"answer": "3 3/4 yards",
+					"from": "g4-m08-l06",
+					"how": "The knot and the water use 6 1/4 yards. 10 is 9 4/4, so 3 3/4 is left.",
+					"check": "10-3/4-5-2/4 = 15/4"
+				},
+				{
+					"ask": "Two rectangles both have a perimeter of 24 feet. Must they have the same area? Give an example.",
+					"answer": "No. An 11 by 1 rectangle has an area of 11 square feet, but a 6 by 6 has 36.",
+					"from": "g4-m11-l05",
+					"how": "List pairs of sides that add to 12, half of the perimeter. The closer the sides, the bigger the area.",
+					"check": "2*11+2*1 = 4*6"
+				},
+				{
+					"ask": "Draw a 25° angle. Then draw a 155° angle beside it on the same straight line. What do they make together?",
+					"answer": "A straight angle, 180°",
+					"from": "g4-m12-l04",
+					"check": "25+155 = 180"
+				},
+				{
+					"ask": "How many line segments does it take to draw a pentagon, a shape with 5 sides?",
+					"answer": "5",
+					"from": "g4-m13-l01"
+				},
+				{
+					"ask": "Leaves measure 3 1/8, 3 3/8, 3 3/8 and 3 3/4 inches. What is the total length of the two 3 3/8 inch leaves?",
+					"answer": "6 6/8 inches, or 6 3/4 inches",
+					"from": "g4-m11-l06",
+					"check": "2*(3+3/8) = 27/4"
+				},
+				{
+					"ask": "Subtract: 12 1/8 - 7 5/8 = ?",
+					"answer": "4 4/8, or 4 1/2",
+					"from": "g4-m08-l05",
+					"check": "12+1/8-7-5/8 = 9/2"
+				},
+				{
+					"ask": "A jar of paint costs $2.75. Bea buys 3 jars. How much change does she get from $10?",
+					"answer": "$1.75",
+					"from": "g4-m11-l04",
+					"check": "10-3*2.75 = 1.75"
+				},
+				{
+					"ask": "A paper fan has 9 folds. Each fold opens 15°. Then one fold gets stuck shut. How far does the fan open?",
+					"answer": "120°",
+					"from": "g4-m12-l05",
+					"how": "8 folds still open. 8 × 15 = 120.",
+					"check": "(9-1)*15 = 120"
+				},
+				{
+					"ask": "A river boat can carry 185 people. It makes 7 trips a day. Estimate how many people it can carry in a day. Then find the exact number.",
+					"answer": "1,295 people. The estimate is 7 × 200, or 1,400.",
+					"from": "g4-m05-l06",
+					"check": "7*185 = 1295"
+				},
+				{
+					"ask": "Write 60 centimeters and 6 centimeters as decimals of a meter.",
+					"answer": "0.6 meter (or 0.60) and 0.06 meter",
+					"from": "g4-m10-l06",
+					"check": "60*0.01 = 0.6"
+				},
+				{
+					"ask": "Is an 89° angle acute, right or obtuse?",
+					"answer": "Acute, because it is less than 90°",
+					"from": "g4-m13-l02",
+					"check": "90-89 = 1"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "Write the correct sign, >, = or <: 599,999 ___ 600,000 - 1.",
+					"answer": "599,999 = 600,000 - 1",
+					"from": "g4-m03-l04",
+					"check": "600000-1 = 599999"
+				},
+				{
+					"ask": "A number line is marked in fourths. How many jumps of 1/4 get you from 0 to 5?",
+					"answer": "20 jumps",
+					"from": "g4-m09-l02",
+					"check": "5/(1/4) = 20"
+				},
+				{
+					"ask": "Ines says 3,000 ÷ 5 = 6,000, because 30 ÷ 5 = 6. What is wrong? What is the right answer?",
+					"answer": "Dividing by 5 can't make the number bigger. 30 hundreds ÷ 5 is 6 hundreds, or 600.",
+					"from": "g4-m06-l01",
+					"how": "Name the unit: 30 hundreds shared by 5 gives 6 hundreds.",
+					"check": "3000/5 = 600"
+				},
+				{
+					"ask": "Write 13/8 as a whole number times a unit fraction.",
+					"answer": "13 × 1/8",
+					"from": "g4-m09-l01",
+					"check": "13*(1/8) = 13/8"
+				},
+				{
+					"ask": "Yes or no: two lines that cross are always perpendicular. Explain.",
+					"answer": "No. They are perpendicular only when they cross at right angles.",
+					"from": "g4-m13-l03",
+					"how": "Hold two pencils in a slanted X. They cross, but the corners are not square."
+				},
+				{
+					"ask": "Write 340,601 in expanded form.",
+					"answer": "300,000 + 40,000 + 600 + 1",
+					"from": "g4-m03-l03",
+					"check": "300000+40000+600+1 = 340601"
+				},
+				{
+					"ask": "Name something in your home with perpendicular edges. How can you check?",
+					"answer": "Good answers include a door, a book or a table corner. A square corner of paper should fit the corner exactly.",
+					"from": "g4-m13-l03"
+				},
+				{
+					"ask": "Which is closer to a straight line, a 170° angle or a 15° angle?",
+					"answer": "The 170° angle. A straight line is 180°.",
+					"from": "g4-m12-l04",
+					"check": "180-170 = 10"
+				},
+				{
+					"ask": "A kite maker wants a shape with 4 equal sides and no right angles. What shape would work?",
+					"answer": "A rhombus that leans",
+					"from": "g4-m13-l04"
+				},
+				{
+					"ask": "A robot arm turns 40°, then 65°, then 20°, always the same way. How many more degrees until it has made a half turn?",
+					"answer": "55°",
+					"from": "g4-m12-l05",
+					"how": "The arm has turned 125° so far. A half turn is 180°.",
+					"check": "180-40-65-20 = 55"
+				},
+				{
+					"ask": "Does a rectangle have parallel sides, perpendicular sides or both?",
+					"answer": "Both. It has 2 pairs of parallel sides, and the sides meet at right angles.",
+					"from": "g4-m13-l04"
+				},
+				{
+					"ask": "A pizza is cut into 12 equal slices from the center. You eat 4 slices next to each other. How many degrees is the empty space?",
+					"answer": "120°",
+					"from": "g4-m12-l02",
+					"check": "360/12*4 = 120"
+				},
+				{
+					"ask": "How many ounces are in 9 pounds 2 ounces?",
+					"answer": "146 ounces",
+					"from": "g4-m11-l02",
+					"check": "9*16+2 = 146"
+				},
+				{
+					"ask": "A straight angle is split into 3 equal parts. One of these parts is then cut in half. How big is the smallest angle?",
+					"answer": "30°",
+					"from": "g4-m12-l06",
+					"how": "First 180 ÷ 3 = 60. Half of 60 is 30.",
+					"check": "180/3/2 = 30"
+				},
+				{
+					"ask": "Four friends stand at the corners of a square field. A rope goes straight between every two friends. How many ropes are there?",
+					"answer": "6 ropes: 4 along the sides and 2 across the middle",
+					"from": "g4-m13-l01",
+					"check": "4+2 = 6"
+				},
+				{
+					"ask": "A door knob turns 1/6 of a full turn. How many of these turns make a full turn?",
+					"answer": "6",
+					"from": "g4-m12-l01",
+					"check": "1/(1/6) = 6"
+				},
+				{
+					"ask": "Six earthworms were measured for a line plot, in inches: 2 7/8, 3 1/8, 3 1/8, 3 1/2, 3 3/4 and 4. How much longer is the longest worm than the shortest?",
+					"answer": "1 1/8 inches",
+					"from": "g4-m11-l06",
+					"check": "4-2-7/8 = 9/8"
+				},
+				{
+					"ask": "Is an angle that measures 91° wider or narrower than a corner of this page?",
+					"answer": "Wider, by 1°",
+					"from": "g4-m12-l03",
+					"check": "91-90 = 1"
+				},
+				{
+					"ask": "A play starts at 5:00 sharp. What kind of angle do the clock hands make then? How many degrees is it?",
+					"answer": "Obtuse. It is 150°.",
+					"from": "g4-m13-l02",
+					"check": "5*30 = 150"
+				},
+				{
+					"ask": "What kind of lines never meet and always stay the same distance apart?",
+					"answer": "Parallel lines",
+					"from": "g4-m13-l03"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "A slide meets the ground at a 38° angle. Another slide meets it at a 52° angle. If you put these two angles side by side, what kind of angle do you get?",
+					"answer": "A right angle, 90°",
+					"from": "g4-m13-l02",
+					"check": "38+52 = 90"
+				},
+				{
+					"ask": "How many seconds are in 2 1/2 minutes?",
+					"answer": "150 seconds",
+					"from": "g4-m11-l04",
+					"check": "(2+1/2)*60 = 150"
+				},
+				{
+					"ask": "A triangle has angles of 120°, 35° and 25°. Is it right, acute or obtuse?",
+					"answer": "Obtuse, because one angle is more than 90°",
+					"from": "g4-m13-l05",
+					"check": "120-90 = 30"
+				},
+				{
+					"ask": "A garage door swings up 90° when it is fully open. It is stuck at 34°. How many more degrees does it need to open?",
+					"answer": "56°",
+					"from": "g4-m12-l06",
+					"check": "90-34 = 56"
+				},
+				{
+					"ask": "How many lines of symmetry does a square have?",
+					"answer": "4: 2 through the middles of the sides and 2 through the corners",
+					"from": "g4-m13-l07",
+					"check": "2+2 = 4"
+				},
+				{
+					"ask": "Bix says a rectangle that is not a square has 4 lines of symmetry, like a square. Is Bix right?",
+					"answer": "No, it has 2. If you fold it from corner to corner, the edges do not match.",
+					"from": "g4-m13-l07",
+					"how": "Fold a sheet of paper to test it. The two folds through the middles of the sides work, and the corner folds don't."
+				},
+				{
+					"ask": "Fill in the blanks: 5 × 4/6 = ___ × 1/6 = ___.",
+					"answer": "20 × 1/6 = 20/6",
+					"from": "g4-m09-l03",
+					"check": "5*(4/6) = 10/3"
+				},
+				{
+					"ask": "Can a triangle have two right angles? Try to draw one. What happens?",
+					"answer": "No. Two of the sides would be parallel, so they would never meet to close the shape.",
+					"from": "g4-m13-l05",
+					"how": "Both sides stand straight up from the bottom side, like two walls. Walls like that never touch."
+				},
+				{
+					"ask": "A living room floor is 9 meters by 5 meters. A rug covers 18 square meters of it. How much floor is not covered?",
+					"answer": "27 square meters",
+					"from": "g4-m11-l05",
+					"how": "The whole floor is 9 × 5 = 45 square meters.",
+					"check": "9*5-18 = 27"
+				},
+				{
+					"ask": "A toy train set has 75 straight pieces and 69 curved pieces. 8 children share all the pieces equally. How many does each child get?",
+					"answer": "18 pieces",
+					"from": "g4-m06-l02",
+					"how": "Add the pieces: 144. Then 144 ÷ 8 = 18.",
+					"check": "(75+69)/8 = 18"
+				},
+				{
+					"ask": "A butterfly's wings are mirror images. There are 7 spots on the left wing. How many spots are on both wings together?",
+					"answer": "14 spots",
+					"from": "g4-m13-l06",
+					"check": "2*7 = 14"
+				},
+				{
+					"ask": "Four angles of 22° sit side by side with no overlap. What angle do they make?",
+					"answer": "88°",
+					"from": "g4-m12-l05",
+					"check": "4*22 = 88"
+				},
+				{
+					"ask": "A lion eats 6 kilograms of meat a day. A house cat eats 200 grams of food a day. How many more grams does the lion eat in 2 days than the cat does?",
+					"answer": "11,600 grams",
+					"from": "g4-m11-l03",
+					"how": "In 2 days the lion eats 12,000 grams and the cat eats 400.",
+					"check": "2*6*1000-2*200 = 11600"
+				},
+				{
+					"ask": "An angle looks a bit narrower than a square corner. Which is the best estimate: 20°, 80° or 160°?",
+					"answer": "80°",
+					"from": "g4-m12-l03",
+					"check": "90-10 = 80"
+				},
+				{
+					"ask": "Which of these capital letters have a line of symmetry straight down the middle: M, R, T, Y, Z?",
+					"answer": "M, T and Y",
+					"from": "g4-m13-l06"
+				},
+				{
+					"ask": "A shelf sits on a metal bracket. The bracket is a triangle with angles of 90°, 45° and 45°. What kind of triangle is it?",
+					"answer": "A right triangle",
+					"from": "g4-m13-l05",
+					"check": "90+45+45 = 180"
+				},
+				{
+					"ask": "How many degrees does the minute hand of a clock turn in 5 minutes?",
+					"answer": "30°",
+					"from": "g4-m12-l02",
+					"check": "360/12 = 30"
+				},
+				{
+					"ask": "Name a shape with 4 sides that has exactly 1 pair of parallel sides.",
+					"answer": "A trapezoid",
+					"from": "g4-m13-l04"
+				},
+				{
+					"ask": "Draw a 90° angle and split it with a ray at 30°. What are the sizes of the two parts?",
+					"answer": "30° and 60°",
+					"from": "g4-m12-l04",
+					"check": "90-30 = 60"
+				},
+				{
+					"ask": "How many pairs of parallel sides does a stop sign have? It is a regular octagon, with 8 sides.",
+					"answer": "4 pairs",
+					"from": "g4-m13-l03",
+					"check": "8/2 = 4"
+				}
+			]
+		},
+		{
+			"problems": [
+				{
+					"ask": "On a map, Oak Street and Pine Street never meet and stay the same distance apart. Elm Street crosses Oak Street at a square corner. What kind of angle does Elm make with Pine?",
+					"answer": "A right angle. Elm Street is perpendicular to both.",
+					"from": "g4-m13-l03"
+				},
+				{
+					"ask": "Which is a bigger turn, 3/8 of a full turn or 1/4 of a full turn?",
+					"answer": "3/8. A quarter turn is 2/8.",
+					"from": "g4-m12-l01",
+					"check": "3/8-2/8 = 1/8"
+				},
+				{
+					"ask": "Write a word of three or more letters in which every capital letter has a line of symmetry going across.",
+					"answer": "Many words work, such as HIDE, BOOK, DECK or COD",
+					"from": "g4-m13-l06"
+				},
+				{
+					"ask": "A number divided by 7 has a remainder. Can the remainder be 7? What is the largest it can be?",
+					"answer": "No. With 7 left over, you could make one more group. The largest remainder is 6.",
+					"from": "g4-m06-l03",
+					"how": "The remainder has to be smaller than the number you divide by.",
+					"check": "7-1 = 6"
+				},
+				{
+					"ask": "Round 604,500 to the nearest thousand.",
+					"answer": "605,000",
+					"from": "g4-m03-l05"
+				},
+				{
+					"ask": "A beekeeper gets 7/10 of a pound of honey from each of 8 frames. How much honey is that?",
+					"answer": "56/10 pounds, or 5 6/10 pounds",
+					"from": "g4-m09-l05",
+					"check": "8*(7/10) = 28/5"
+				},
+				{
+					"ask": "How many acute angles does a right triangle have?",
+					"answer": "2",
+					"from": "g4-m13-l02",
+					"check": "3-1 = 2"
+				},
+				{
+					"ask": "A rectangle has an area of 665 square centimeters and a width of 7 centimeters. How long is it?",
+					"answer": "95 centimeters",
+					"from": "g4-m06-l04",
+					"check": "665/7 = 95"
+				},
+				{
+					"ask": "Two rays share an endpoint and point in exactly opposite directions. What do they make together?",
+					"answer": "A line. The angle between them is a straight angle, 180°.",
+					"from": "g4-m13-l01",
+					"check": "90+90 = 180"
+				},
+				{
+					"ask": "Five equal angles fit together to make a full turn. Then one of them is split into 50° and another part. How big is the other part?",
+					"answer": "22°",
+					"from": "g4-m12-l06",
+					"how": "Each equal angle is 360 ÷ 5 = 72°.",
+					"check": "360/5-50 = 22"
+				},
+				{
+					"ask": "A coral reef has 847,210 fish. Round that to the nearest hundred thousand for a poster.",
+					"answer": "800,000 fish",
+					"from": "g4-m03-l06"
+				},
+				{
+					"ask": "Always, sometimes or never: a shape with 4 sides has parallel sides. Give examples.",
+					"answer": "Sometimes. A rectangle has 2 pairs and a trapezoid has 1. You can draw a shape with 4 sides that has none.",
+					"from": "g4-m13-l04",
+					"how": "Try to draw one with four sides that all lean different ways."
+				},
+				{
+					"ask": "A florist has 312 tulips and throws away 24 that have wilted. The rest go into vases of 9. How many vases is that?",
+					"answer": "32 vases",
+					"from": "g4-m06-l05",
+					"how": "312 - 24 = 288. Break 288 into 270 + 18.",
+					"check": "(312-24)/9 = 32"
+				},
+				{
+					"ask": "Sketch an angle of 100° next to a square corner. How much wider is it?",
+					"answer": "10° wider",
+					"from": "g4-m12-l04",
+					"check": "100-90 = 10"
+				},
+				{
+					"ask": "Multiply: 9 × 5/6 = ?",
+					"answer": "45/6, or 7 3/6",
+					"from": "g4-m09-l04",
+					"check": "9*(5/6) = 15/2"
+				},
+				{
+					"ask": "Name 5/8, 1/4 and 1/2 in eighths. Put them in order from least to greatest.",
+					"answer": "2/8, 4/8, 5/8",
+					"from": "g4-m11-l06",
+					"check": "5/8-2/8 = 3/8"
+				},
+				{
+					"ask": "Write 1/2 as tenths and as hundredths.",
+					"answer": "5/10 and 50/100",
+					"from": "g4-m10-l01",
+					"check": "50/100 = 1/2"
+				},
+				{
+					"ask": "A square sheet of paper is cut twice, from corner to corner both ways. How many right triangles do you get?",
+					"answer": "4 right triangles",
+					"from": "g4-m13-l05",
+					"check": "2*2 = 4"
+				},
+				{
+					"ask": "A dollar is spent like this: 3/10 on a pencil and 45/100 on an eraser. What fraction of the dollar is left?",
+					"answer": "25/100",
+					"from": "g4-m10-l02",
+					"how": "3/10 is 30/100. The pencil and eraser take 75/100 together.",
+					"check": "1-3/10-45/100 = 1/4"
+				},
+				{
+					"ask": "How many lines of symmetry does a triangle with 3 equal sides have?",
+					"answer": "3, one through each corner",
+					"from": "g4-m13-l07",
+					"check": "3*1 = 3"
+				}
+			]
+		},
+		{
+			"timed": 40,
+			"problems": [
+				{
+					"ask": "A triangle has three angles of 60°. Is it a right, acute or obtuse triangle?",
+					"answer": "Acute, because every angle is less than 90°",
+					"from": "g4-m13-l05",
+					"check": "60+60+60 = 180"
+				},
+				{
+					"ask": "Two of the four angles around a point are right angles. The third is 65°. How big is the fourth?",
+					"answer": "115°",
+					"from": "g4-m12-l06",
+					"how": "A full turn is 360°. Two right angles use up 180°.",
+					"check": "360-90-90-65 = 115"
+				},
+				{
+					"ask": "It takes 3/5 of an hour to clean one stable. A farm hand has 4 hours. Is there time to clean 6 stables? How much time is left or missing?",
+					"answer": "Yes, with 2/5 of an hour left",
+					"from": "g4-m09-l06",
+					"how": "6 × 3/5 = 18/5, or 3 3/5 hours. That is 2/5 less than 4 hours.",
+					"check": "4-6*(3/5) = 2/5"
+				},
+				{
+					"ask": "Which shape has 2 pairs of parallel sides but no right angles: a rectangle, a leaning parallelogram or a square?",
+					"answer": "A leaning parallelogram",
+					"from": "g4-m13-l04"
+				},
+				{
+					"ask": "Two zoos counted 318,407 and 296,850 visitors. How many visitors did the two zoos have?",
+					"answer": "615,257 visitors",
+					"from": "g4-m04-l02",
+					"check": "318407+296850 = 615257"
+				},
+				{
+					"ask": "Which is the best estimate for 9 × 612: 540, 5,400 or 54,000?",
+					"answer": "5,400",
+					"from": "g4-m01-l06",
+					"check": "9*600 = 5400"
+				},
+				{
+					"ask": "Which has more lines of symmetry, a square or a regular hexagon? How can you find out?",
+					"answer": "The regular hexagon. It has 6 and the square has 4. Fold or draw every possible line to check.",
+					"from": "g4-m13-l07",
+					"how": "For a hexagon, 3 lines go through opposite corners and 3 go through the middles of opposite sides.",
+					"check": "6-4 = 2"
+				},
+				{
+					"ask": "Add: 68,745 + 27,386 = ?",
+					"answer": "96,131",
+					"from": "g4-m04-l01",
+					"check": "68745+27386 = 96131"
+				},
+				{
+					"ask": "A canoe is 16 feet long. A sailboat is 24 feet longer than the canoe. How long is the sailboat?",
+					"answer": "40 feet",
+					"from": "g4-m01-l03",
+					"check": "16+24 = 40"
+				},
+				{
+					"ask": "Compare with one half and write the correct sign, >, = or <: 3/8 ___ 7/12.",
+					"answer": "3/8 < 7/12",
+					"from": "g4-m07-l03",
+					"check": "7/12-3/8 = 5/24"
+				},
+				{
+					"ask": "Divide: 5,436 ÷ 9 = ?",
+					"answer": "604",
+					"from": "g4-m06-l06",
+					"check": "5436/9 = 604"
+				},
+				{
+					"ask": "Three kids shared one long licorice string. Uma ate 1/4, Ezra ate 1/3 and Bo ate 5/12. Who ate the most?",
+					"answer": "Bo. 1/4 is 3/12 and 1/3 is 4/12.",
+					"from": "g4-m07-l04",
+					"check": "3/12+4/12+5/12 = 1"
+				},
+				{
+					"ask": "On a number line, 0.85 is between which two tenths?",
+					"answer": "0.8 and 0.9",
+					"from": "g4-m10-l04",
+					"check": "0.85-0.05 = 0.8"
+				},
+				{
+					"ask": "Subtract: 540,163 - 275,482 = ?",
+					"answer": "264,681",
+					"from": "g4-m04-l03",
+					"check": "540163-275482 = 264681"
+				},
+				{
+					"ask": "Which fraction is NOT equal to 1/2: 5/10, 4/6 or 50/100?",
+					"answer": "4/6",
+					"from": "g4-m07-l02",
+					"check": "4/6-1/2 = 1/6"
+				},
+				{
+					"ask": "A flea is tiny but can jump about 7 inches high. A house cat jumps 6 times as high as that. How high does the cat jump?",
+					"answer": "42 inches",
+					"from": "g4-m01-l02",
+					"check": "6*7 = 42"
+				},
+				{
+					"ask": "Write the correct sign, >, = or <: 0.8 m ___ 80 cm.",
+					"answer": "0.8 m = 80 cm",
+					"from": "g4-m10-l06",
+					"check": "80*0.01 = 0.8"
+				},
+				{
+					"ask": "A club buys 8 pizzas for $13 each. 4 parents split the cost equally. How much does each parent pay?",
+					"answer": "$26",
+					"from": "g4-m01-l04",
+					"how": "The pizzas cost 8 × 13 = 104 dollars. Divide by 4.",
+					"check": "8*13/4 = 26"
+				},
+				{
+					"ask": "Dell says a flashlight beam is like a line, because it goes on and on. What would be a better word?",
+					"answer": "A ray. The beam starts at the flashlight and goes on in only one direction.",
+					"from": "g4-m13-l01",
+					"how": "A line goes on forever both ways. A ray has one endpoint."
+				},
+				{
+					"ask": "How many degrees are in a full turn and a quarter turn together?",
+					"answer": "450°",
+					"from": "g4-m12-l02",
+					"check": "360+90 = 450"
+				},
+				{
+					"ask": "A clown has 85 balloons and gives 6 to each child until there aren't enough for one more child. How many balloons are left over?",
+					"answer": "1 balloon",
+					"from": "g4-m01-l05",
+					"check": "85-6*14 = 1"
+				},
+				{
+					"ask": "Fill in the blanks: 5/8 = (2 × 5)/(2 × 8) = ?",
+					"answer": "10/16",
+					"from": "g4-m07-l01",
+					"check": "(2*5)/(2*8) = 5/8"
+				},
+				{
+					"ask": "A ray crosses 145 on one protractor scale. What does the other scale say?",
+					"answer": "35",
+					"from": "g4-m12-l03",
+					"check": "180-145 = 35"
+				},
+				{
+					"ask": "Three swimmers finish a race in 0.52, 0.5 and 0.57 of a minute. What was the fastest time?",
+					"answer": "0.5 of a minute. In a race, the least time wins.",
+					"from": "g4-m10-l05",
+					"check": "0.52-0.50 = 0.02"
+				},
+				{
+					"ask": "A camera pans 45° to the left, stops, and pans 70° more to the left. How far has it turned?",
+					"answer": "115°",
+					"from": "g4-m12-l05",
+					"check": "45+70 = 115"
+				},
+				{
+					"ask": "Ama paints the left half of a mask with 6 stripes and 3 dots. The mask should be line-symmetric, with nothing on the fold. How many stripes and dots will the whole mask have?",
+					"answer": "12 stripes and 6 dots, 18 marks in all",
+					"from": "g4-m13-l06",
+					"check": "2*(6+3) = 18"
+				},
+				{
+					"ask": "Which is 30/100 as a decimal: 0.03, 0.3 or 3.0?",
+					"answer": "0.3",
+					"from": "g4-m10-l03",
+					"check": "30*0.01 = 0.3"
+				},
+				{
+					"ask": "81 is 9 times as many as what number?",
+					"answer": "9",
+					"from": "g4-m01-l01",
+					"check": "81/9 = 9"
+				}
+			]
+		}
+	]
+}

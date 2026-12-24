@@ -1,0 +1,177 @@
+{
+  "id": "g5-h02",
+  "number": 71,
+  "title": "A nation grows west",
+  "theme": "Who gained and who lost as the country grew? Link a revolution in Haiti to a bargain in Paris, load a wagon from a real guidebook, listen to the Cherokee Nation's fight for its homeland, and find out who built the railroad.",
+  "lessons": [
+    "g5-h02-l01",
+    "g5-h02-l02",
+    "g5-h02-l03",
+    "g5-h02-l04"
+  ],
+  "guide": [
+    {
+      "heading": "Learn it yourself first",
+      "file": "parent-guide.md",
+      "nest": true
+    },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g5-h02-check-01",
+      "prompt": "Say: 'Put these in order, then tell me how they are linked: France sells Louisiana, enslaved people rise up in Saint-Domingue, France sends an army to take the island back.'",
+      "lookFor": "Uprising (1791), army, sale (1803). France lost its army and its sugar island, so it no longer needed Louisiana, and it wanted money.",
+      "ifNotYet": "Revisit g5-h02-l01. Put the cards back on the string, one a day, and say 'so' between them.",
+      "standards": [
+        "D2.His.1.3-5"
+      ],
+      "lessons": [
+        "g5-h02-l01"
+      ]
+    },
+    {
+      "id": "g5-h02-check-02",
+      "prompt": "Say: 'In 1804 about 4,400 people lived in five villages along the Missouri River. Why did so many people live there, and not out on the dry plain?'",
+      "lookFor": "River water, good soil for corn, wood, and a center for trade. A strong answer includes people's skills or customs, such as farming and trading.",
+      "ifNotYet": "Revisit g5-h02-l01. Place beans on a new map each day and give a reason for every bean.",
+      "standards": [
+        "D2.Geo.6.3-5"
+      ],
+      "lessons": [
+        "g5-h02-l01"
+      ]
+    },
+    {
+      "id": "g5-h02-check-03",
+      "prompt": "Say: 'Why did the Oregon Trail follow rivers instead of a straight line? And why did families want to go at all?'",
+      "lookFor": "Oxen and people needed water and grass every day. Families went for land, for a better life, for faith, or because of letters from relatives.",
+      "ifNotYet": "Revisit g5-h02-l02. Play Rivers and Gaps, and ask 'What did your oxen need tonight?'",
+      "standards": [
+        "D2.Geo.7.3-5"
+      ],
+      "lessons": [
+        "g5-h02-l02"
+      ]
+    },
+    {
+      "id": "g5-h02-check-04",
+      "prompt": "Say: 'You are writing about the trail. How could you use a guidebook, a diary, and graves beside the road? What does each explain?'",
+      "lookFor": "Guidebook: what people were told to bring. Diary: what the days were like for one person. Graves: that people died there, and exactly where.",
+      "ifNotYet": "Revisit g5-h02-l02. Sort the four source cards again and ask, 'What do we lose if this one is gone?'",
+      "standards": [
+        "D2.His.9.3-5"
+      ],
+      "lessons": [
+        "g5-h02-l02"
+      ]
+    },
+    {
+      "id": "g5-h02-check-05",
+      "prompt": "Say: 'In the 1830s, President Jackson said removal would be good for everyone. Chief John Ross fought it. What was happening around each man that helps explain what he said?'",
+      "lookFor": "Jackson's voters and states wanted cotton land and gold. Ross's people were about to lose homes, farms and their government.",
+      "ifNotYet": "Revisit g5-h02-l03. Write what each person stood to gain or lose, one person a day.",
+      "standards": [
+        "D2.His.5.3-5"
+      ],
+      "lessons": [
+        "g5-h02-l03"
+      ]
+    },
+    {
+      "id": "g5-h02-check-06",
+      "prompt": "Say: 'Here are two sources: a treaty from 1835 signed by about twenty Cherokee men, and a protest signed by thousands. Ask me two good questions about how these fit together.'",
+      "lookFor": "Questions that connect the two, such as: Were the signers chosen by the nation? Why did they sign when so many objected? What did Congress do with the protest?",
+      "ifNotYet": "Revisit g5-h02-l03. Ask three questions about any pair of things each day, starting with 'Why did...' or 'How does this one fit with...'",
+      "standards": [
+        "D2.His.12.3-5"
+      ],
+      "lessons": [
+        "g5-h02-l03"
+      ]
+    },
+    {
+      "id": "g5-h02-check-07",
+      "prompt": "Say: 'How did gold, and then the railroad, change the kinds of work people did in different places in the West?'",
+      "lookFor": "Ports, stores, farms and mills grew to supply miners. With the railroad, places could send wheat or cattle far away, towns grew along the track, and hunting lands were lost.",
+      "ifNotYet": "Revisit g5-h02-l04. Draw the before and after maps again and label one kind of work a day.",
+      "standards": [
+        "D2.Geo.11.3-5"
+      ],
+      "lessons": [
+        "g5-h02-l04"
+      ]
+    },
+    {
+      "id": "g5-h02-check-08",
+      "prompt": "Read aloud: 'Rivers built this state. The first farms were beside them. The first mills used their water. Even the highways follow their valleys.' Say: 'What is the writer's main claim, in your own words? What holds it up?'",
+      "lookFor": "Claim: rivers shaped how the state grew. Support: farms, mills and highways are all along them.",
+      "ifNotYet": "Revisit g5-h02-l04. Draw the table and its legs for one short article each day.",
+      "standards": [
+        "D2.His.17.3-5"
+      ],
+      "lessons": [
+        "g5-h02-l04"
+      ]
+    },
+    {
+      "id": "g5-h02-check-m1",
+      "prompt": "Say: 'In 1848 gold was found in California. In 1869 the railroad was finished. Put these between, before or after: San Francisco grows to 25,000 people; a trip across the country takes about a week. What was changing in both places at once?'",
+      "lookFor": "San Francisco grew by the end of 1849, between the two; the one-week trip came after 1869. New businesses and towns appeared as people and goods moved faster and farther.",
+      "ifNotYet": "Revisit g5-h02-l01 and g5-h02-l04. Hang the 1848, 1849 and 1869 cards and tell the story with 'so' between them.",
+      "standards": [
+        "D2.His.1.3-5",
+        "D2.Geo.11.3-5"
+      ],
+      "lessons": [
+        "g5-h02-l01",
+        "g5-h02-l04"
+      ]
+    },
+    {
+      "id": "g5-h02-check-m2",
+      "prompt": "Say: 'Why did both the Cherokee and the people of Georgia want the same land? How did what each group had there shape what they thought was fair?'",
+      "lookFor": "Good soil for corn and cotton, and gold. The Cherokee had homes, farms, a capital and a long history there; Georgians wanted new farms and wealth and said the state's laws came first.",
+      "ifNotYet": "Revisit g5-h02-l01 and g5-h02-l03. For one place a day, ask 'What does it offer? Who is already there? Who wants it?'",
+      "standards": [
+        "D2.Geo.6.3-5",
+        "D2.His.5.3-5"
+      ],
+      "lessons": [
+        "g5-h02-l01",
+        "g5-h02-l03"
+      ]
+    },
+    {
+      "id": "g5-h02-check-m3",
+      "prompt": "Say: 'After 1848, people came to California from China, Chile and Europe. What drew them? How did the land, the port and later the railroad shape where they lived and worked?'",
+      "lookFor": "Gold and wages drew them. They landed at San Francisco's port, went to the rivers and hills where gold was found, and many worked in stores, on farms or on the railroad.",
+      "ifNotYet": "Revisit g5-h02-l02 and g5-h02-l04. Trace one newcomer's route on a map each day and say why it goes where it goes.",
+      "standards": [
+        "D2.Geo.7.3-5",
+        "D2.Geo.11.3-5"
+      ],
+      "lessons": [
+        "g5-h02-l02",
+        "g5-h02-l04"
+      ]
+    },
+    {
+      "id": "g5-h02-check-m4",
+      "prompt": "Say: 'A book claims that Chinese workers built the hardest part of the railroad. What two kinds of sources would you want to see, and what question would you ask of each?'",
+      "lookFor": "Such as company pay records (how many, how much?), photographs (who is shown, who isn't?), things dug up at camps, family stories. The questions should help test the claim.",
+      "ifNotYet": "Revisit g5-h02-l02, g5-h02-l03 and g5-h02-l04. Take one claim a day and ask, 'What would prove it? Who might disagree?'",
+      "standards": [
+        "D2.His.9.3-5",
+        "D2.His.12.3-5",
+        "D2.His.17.3-5"
+      ],
+      "lessons": [
+        "g5-h02-l02",
+        "g5-h02-l03",
+        "g5-h02-l04"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "g7-s01-l01",
+  "order": 1,
+  "title": "Living things are made of cells",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-LS1-1"],
+  "objective": "Your child looks closely at onion, leaf, salt and plastic and finds that the things that were once alive are built of cells. They state the three parts of cell theory and say which part their own evidence supports.",
+  "objectiveChild": "I can use evidence to argue that living things are made of cells, and say what my evidence can't prove.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A phone with a camera (and a magnifying glass or microscope if you own one)",
+    "A straw or fork, a cup of water and a dry cloth",
+    "A red onion and a thin green leaf",
+    "A few grains of salt and a scrap of plastic wrap",
+    "A bright lamp, a clear plastic lid and two books of the same thickness",
+    "12 slips of paper",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "cell", "meaning": "The smallest part of a living thing that is itself alive." },
+    { "word": "cell theory", "meaning": "The well-tested explanation that all living things are made of cells, that the cell is the basic unit of life, and that cells come from other cells." },
+    { "word": "theory", "meaning": "In science, an explanation that has been tested many times and has held up." },
+    { "word": "claim, evidence and reasoning", "meaning": "Your answer, what was seen or measured, and why that supports the answer." },
+    { "word": "microscope", "meaning": "A tool that uses lenses to make tiny things look bigger." }
+  ],
+  "prerequisites": ["g6-s01-l01"],
+  "checks": [
+    {
+      "id": "g7-s01-l01-c1",
+      "prompt": "Put a leaf, a pinch of salt and a piece of paper on the table. Say: 'Which of these are made of cells, or were? What evidence would convince someone who doubts you?'",
+      "lookFor": "The leaf is, and paper is made from the walls of dead plant cells. Salt isn't. Your child says to look closely for repeated parts with edges, and to compare with something that was never alive.",
+      "ifNotYet": "Look at the purple film of a red onion and a grain of salt side by side again. Ask 'What does one have that the other doesn't?' and then sort five more kitchen things.",
+      "standards": ["MS-LS1-1"],
+      "milestone": "Uses evidence to support the claim that living things are made of cells."
+    },
+    {
+      "id": "g7-s01-l01-c2",
+      "prompt": "Say: 'A friend looks at one onion and says, \"Now I've proved everything alive is made of cells.\" What would you tell them?'",
+      "lookFor": "One onion supports the idea but can't prove it for everything. They need to look at many kinds of living things: animals, fungi, single-celled life. Scientists have, for over 150 years.",
+      "ifNotYet": "Ask 'If I met one tall person, could I say all people are tall?' Then list five living things you'd want to check and why each would add something new.",
+      "standards": ["MS-LS1-1"],
+      "milestone": "Uses evidence to support the claim that living things are made of cells."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-s01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Living things are made of cells",
+        "instructions_parent": "Put the reading, photos and drawings away first. In 7, look for both halves: what is right about the sentence and what goes too far.",
+        "items": [
+          { "type": "problem", "text": "What is a cell? Say it in one sentence.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name the three parts of cell theory.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Circle the things that are made of cells, or were when they were alive.\n\na mushroom  |  a glass marble  |  a wooden spoon  |  a grain of sand  |  a cotton sock", "answer": "none" },
+          { "type": "problem", "text": "Draw what you saw in the onion skin. Label one cell and the place where two cells meet.", "answer": "space", "space": 1.8 },
+          { "type": "problem", "text": "In our test, why did we look at salt and plastic wrap as well as onion and leaf?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Hooke saw boxes in cork, but he didn't see living cells. Why not?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Ana looks at ten kinds of leaf and sees cells in every one. She writes, \"This proves that all living things are made of cells.\" What is right about her sentence, and what is wrong?", "answer": "lines", "lines": 4 },
+          { "type": "problem", "text": "A probe brings back a crumb from another world. You have a good microscope. What would you look for to help decide if it was ever alive, and what else would you want to test?", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Every living thing anyone has checked is built from the same kind of part. Let's see what you remember.", "show": [{ "text": "onion" }, { "text": "you" }, { "text": "pond life" }] },
+      {
+        "type": "sort",
+        "say": "Is it made of cells, or was it when it was alive?",
+        "bins": [{ "text": "Made of cells" }, { "text": "Never had cells" }],
+        "items": [
+          { "text": "a tomato skin", "bin": 0 },
+          { "text": "a grain of salt", "bin": 1 },
+          { "text": "a wooden chair", "bin": 0 },
+          { "text": "a glass cup", "bin": 1 },
+          { "text": "your thumb", "bin": 0 }
+        ],
+        "hints": ["Which of these grew?", "Wood came from a living tree. Salt and glass were never alive."]
+      },
+      {
+        "type": "choose",
+        "say": "What is a cell?",
+        "options": [
+          { "text": "A tiny animal that lives inside you" },
+          { "text": "The smallest part of a living thing that is itself alive" },
+          { "text": "Any very small piece of something" }
+        ],
+        "answer": 1,
+        "hints": ["Would a tiny chip of glass count as a cell?", "It has to be alive, and it has to be a part that living things are built from."]
+      },
+      {
+        "type": "choose",
+        "say": "You cut your knee and new skin grows. Where do the new skin cells come from?",
+        "options": [
+          { "text": "They form out of dried blood" },
+          { "text": "They form out of the food you eat, with no parent cell" },
+          { "text": "Living cells nearby divide" }
+        ],
+        "answer": 2,
+        "hints": ["What does cell theory say about where cells come from?", "Every cell comes from a cell that was already there. Food gives the building material."]
+      },
+      {
+        "type": "choose",
+        "say": "You want to show that cells have to do with being alive. Which test is best?",
+        "options": [
+          { "text": "Look at five onions" },
+          { "text": "Look at things that lived and things that never did" },
+          { "text": "Look at one onion very carefully" }
+        ],
+        "answer": 1,
+        "hints": ["If salt had the same tiles, what would the onion's tiles tell you?", "You need something to compare with."]
+      },
+      {
+        "type": "choose",
+        "say": "Someone says, 'Cell theory is only a theory, so it's a guess.' What is the best reply?",
+        "options": [
+          { "text": "In science, a theory is an explanation that has passed many tests" },
+          { "text": "Right, nobody has any evidence yet" },
+          { "text": "It stopped being a theory when it was proved, and now it can never change" }
+        ],
+        "answer": 0,
+        "hints": ["How long have people been looking for a living thing with no cells?", "It is much stronger than a guess, but new evidence could still change it."]
+      },
+      {
+        "type": "choose",
+        "say": "An elephant is far bigger than a mouse. What is the main reason?",
+        "options": [
+          { "text": "Its cells are giant" },
+          { "text": "It has cells and the mouse doesn't" },
+          { "text": "It has many more cells" }
+        ],
+        "answer": 2,
+        "hints": ["Think of a small brick house and a huge brick tower.", "Are the bricks bigger, or are there more of them?"]
+      },
+      { "type": "done", "say": "You can argue from evidence that living things are made of cells!", "offscreen": "Next time someone peels an onion, ask for the thin film between two layers. Hold it to the light and guess how many cells you're holding." }
+    ]
+  }
+}

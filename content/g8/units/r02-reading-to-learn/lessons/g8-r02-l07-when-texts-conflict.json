@@ -1,0 +1,164 @@
+{
+  "id": "g8-r02-l07",
+  "order": 7,
+  "title": "When texts conflict",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.8.9", "RI.8.1"],
+  "objective": "Your child reads two passages that give conflicting accounts of the end of the Library of Alexandria. They identify where the texts agree, where they disagree, and whether each disagreement is about a matter of fact or of interpretation, then cite the evidence that most strongly supports each account and judge which is better supported.",
+  "objectiveChild": "I can find where two texts disagree, tell a disagreement of fact from one of interpretation, and cite the strongest evidence to judge which text is better supported.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The two passages about the Library of Alexandria, printed side by side in large type",
+    "Two clocks in the house",
+    "A large sheet of paper with a three-column chart and a timeline",
+    "Highlighters in three colors",
+    "Sticky notes",
+    "Index cards",
+    "A receipt, phone photo or clock for checking facts",
+    "Two short articles or encyclopedia entries on the same event",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "conflicting", "meaning": "Disagreeing, so that both cannot be fully true."},
+    {"word": "matter of fact", "meaning": "A question about what happened that evidence such as records or documents could settle."},
+    {"word": "matter of interpretation", "meaning": "A question about what events mean or why they matter, which people can see differently even with the same facts."},
+    {"word": "source", "meaning": "Where information comes from, such as a person who was there or a document from the time."},
+    {"word": "legend", "meaning": "A story told as history that probably did not happen the way it is told."},
+    {"word": "account", "meaning": "A description of events from one point of view."}
+  ],
+  "prerequisites": ["g8-r02-l06", "g7-r02-l07"],
+  "checks": [
+    {
+      "id": "g8-r02-l07-c1",
+      "prompt": "Ask: 'Where do the two passages disagree? Which disagreements are about facts, and which are about interpretation?'",
+      "lookFor": "Fact: the number of scrolls (700,000 versus 40,000 to 700,000, the big numbers written centuries later); what Caesar's fire burned (the library versus warehouses near the docks); whether scholars scattered or kept working; whether the 642 burning happened or is a legend. Interpretation: a sudden disaster caused by one careless army versus a slow decline from neglect, and the lesson each draws.",
+      "ifNotYet": "Pick one topic, such as the fire, and read the matching sentence from each passage aloud. Ask 'Could a document from the time settle this?' Then move to the next topic.",
+      "standards": ["RI.8.9"],
+      "milestone": "Identifies where two texts disagree on matters of fact and of interpretation."
+    },
+    {
+      "id": "g8-r02-l07-c2",
+      "prompt": "Ask: 'Which account is better supported? Quote the evidence that most strongly supports it.'",
+      "lookFor": "Passage B, because it names sources and dates while A names none. Strongest: Strabo \"lived in Alexandria about twenty years after the fire and described the Museum, the research center that included the library, as a working community of scholars.\" Also Seneca's 40,000 books, linked to warehouses near the docks.",
+      "ifNotYet": "Ask 'Which passage names a person who wrote about the library? When did that person live?' Then ask 'Who was closer to the events?'",
+      "standards": ["RI.8.1", "RI.8.9"],
+      "milestone": "Cites the evidence that most strongly supports an analysis and judges conflicting accounts."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-r02-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "When texts conflict",
+        "instructions_parent": "Reread both passages, with your child reading Passage A aloud this time. Then read each question aloud and let your child answer in writing on the page. For questions marked with a star, quote the text word for word.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Name two facts both passages agree on.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "★ How many scrolls does each passage say the library held? Quote each.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "★ What does each passage say Caesar's fire destroyed? Quote each.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "What do the passages say about the scholars after 48 BCE? Is this a disagreement of fact or interpretation?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Zainab saw a video saying Arab armies burned the last books in 642. How does each passage treat that story?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What is the main disagreement of interpretation between the two passages?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Kofi's teacher asks for the best evidence that the library was not destroyed in 48 BCE. What evidence does Passage B give? Which piece is strongest, and why?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Emeka says Passage A must be wrong because it gives no sources. Is Emeka right? What would you need to know to decide?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "★ Each author ends by naming a lesson. Quote each lesson and explain how it follows from that author's version of the facts.", "answer": "lines", "lines": 5},
+          {"type": "problem", "text": "Astrid's history club is making a sign about the library and has only these two passages. Write Astrid a paragraph explaining where they disagree on matters of fact and of interpretation, and which account is better supported. Cite the strongest evidence.", "answer": "lines", "lines": 5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read both passages about the Library of Alexandria together before this game. Your child finds where they agree and disagree, labels disagreements as fact or interpretation, and picks the strongest evidence.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Two texts, one library, two very different stories. Let's find exactly where they clash.",
+        "show": {"text": "One night, or a slow fade?"}
+      },
+      {
+        "type": "choose",
+        "say": "Which fact do both passages agree on?",
+        "options": [
+          {"text": "The library held 700,000 scrolls."},
+          {"text": "Arab conquerors burned the last books in 642."},
+          {"text": "Julius Caesar's fire happened in 48 BCE and spread from ships in the harbor."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Passage B doubts the scroll number and calls the 642 story a legend.",
+          "What does Passage B admit was real?"
+        ],
+        "praise": "Yes. Both accept the fire. They disagree about what it burned."
+      },
+      {
+        "type": "sort",
+        "say": "Is this a disagreement about facts, or about interpretation?",
+        "bins": [{"text": "Matter of fact"}, {"text": "Matter of interpretation"}],
+        "items": [
+          {"text": "Whether Caesar's fire burned the library or warehouses near the docks", "bin": 0},
+          {"text": "Whether the bathhouse burning in 642 really happened", "bin": 0},
+          {"text": "Whether the library's end was a sudden disaster or a slow decline", "bin": 1},
+          {"text": "What lesson people should learn from the library's loss", "bin": 1}
+        ],
+        "hints": [
+          "Ask of each one: could a document from the time settle it?",
+          "Questions about what happened are facts. Questions about what it means are interpretation."
+        ],
+        "praise": "Good sorting. Facts can be checked; interpretations are about meaning."
+      },
+      {
+        "type": "choose",
+        "say": "Which evidence most strongly supports Passage B's claim that the library survived Caesar's fire?",
+        "options": [
+          {"text": "Estimates of the collection vary wildly."},
+          {"text": "Strabo lived in Alexandria twenty years later and described scholars still working there."},
+          {"text": "Eratosthenes worked out the size of the Earth."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Which choice is about someone who was actually in Alexandria after the fire?",
+          "Eratosthenes worked there before the fire. What happened after it?"
+        ],
+        "praise": "Exactly. An eyewitness after the fire is the strongest evidence."
+      },
+      {
+        "type": "choose",
+        "say": "Why is Passage B better supported than Passage A?",
+        "options": [
+          {"text": "Because it names sources and dates, while Passage A names none."},
+          {"text": "Because it is longer."},
+          {"text": "Because its story is more exciting."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Which passage tells you who wrote about the library, and when?",
+          "Find Seneca and Strabo. Which passage mentions them?"
+        ],
+        "praise": "Right. Showing how you know makes an account stronger."
+      },
+      {
+        "type": "choose",
+        "say": "How does Passage B treat the story that the last books were burned in 642?",
+        "options": [
+          {"text": "As a fact, with the exact number of bathhouses."},
+          {"text": "It does not mention the story at all."},
+          {"text": "As a legend that first appears more than five hundred years later."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Find the paragraph in Passage B that begins As for the story.",
+          "When does Passage B say the story was first written down?"
+        ],
+        "praise": "Yes. A story written down centuries later is weak evidence."
+      },
+      {
+        "type": "done",
+        "say": "You sorted facts from interpretations and weighed two sources like a historian!",
+        "offscreen": "Ask two family members to describe the same event from last week. Find one difference of fact and one of interpretation."
+      }
+    ]
+  }
+}

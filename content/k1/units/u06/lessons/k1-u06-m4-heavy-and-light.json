@@ -1,0 +1,123 @@
+{
+  "id": "k1-u06-m4",
+  "order": 4,
+  "title": "Heavy and Light",
+  "strand": "math",
+  "domain": "measurement",
+  "week": 24,
+  "standards": ["K.MD.A.1", "K.MD.A.2"],
+  "skills": ["md-attributes-describe", "md-compare-direct"],
+  "foundations": ["P-MATH 8"],
+  "objective": "Holds two objects to tell which is heavier and which is lighter.",
+  "objectiveChild": "Our arms are a scale! Which hand goes down? That one is heavy.",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "heavy-light cards (to print)",
+    "4 or 5 pairs of household objects that differ a lot in weight",
+    "2 paper bags",
+    "a toy dump truck or a bag",
+    "4 feeling faces",
+    "the Heavy or Light page (to print)"
+  ],
+  "manipulatives": ["heavy-light-cards"],
+  "vocabulary": ["heavy", "light", "heavier", "lighter"],
+  "review": ["k1-u03-m2", "k1-u05-m4"],
+  "prerequisites": ["k1-u03-m2", "k1-u05-m4"],
+  "checks": [
+    {
+      "id": "k1-u06-m4-check",
+      "prompt": "In a review session next week, hand your child 3 pairs of objects one at a time. For each, ask Which is heavier? and Which is lighter?",
+      "lookFor": "your child holds both, picks the heavier one and shows which is lighter, in at least 2 of the 3 pairs, with no help.",
+      "ifNotYet": "Not yet looks like: your child picks by size without holding them, or mixes up heavier and lighter. If not yet, play Load the Truck with one very clear pair at a time, using just \"heavy\" first. The skill is secure only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.",
+      "standards": ["K.MD.A.1", "K.MD.A.2"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u06-m4.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Heavy or Light?",
+        "skill_ids": ["md-attributes-describe", "md-compare-direct"],
+        "instruction_for_parent": "Point to each pair. Ask: Which one would be heavy to carry? Your child puts a counter on the heavier one. Then ask which one is lighter.",
+        "layout": "pairs",
+        "items": [
+          {
+            "pictures": ["elephant", "feather"],
+            "answer": "elephant",
+            "task": "counter on the heavier one"
+          },
+          {"pictures": ["rock", "leaf"], "answer": "rock", "task": "counter on the heavier one"},
+          {
+            "pictures": ["truck", "feather"],
+            "answer": "truck",
+            "task": "counter on the heavier one"
+          },
+          {"pictures": ["bus", "balloon"], "answer": "bus", "task": "counter on the heavier one"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. Today: heavy and light. Let them hold a can and a tissue first.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "The scale goes down for the heavy one.",
+        "hints": [
+          "Let's watch again.",
+          "Which side goes down?",
+          "The rock side goes down. The rock is heavy."
+        ],
+        "praise": "The rock pulled the scale down. Heavy!",
+        "parentCard": "Make your arms a scale together.",
+        "show": {"picture": "scale-rock-leaf"}
+      },
+      {
+        "type": "choose",
+        "say": "Tap the heavy one.",
+        "hints": [
+          "Hmm, let's look again.",
+          "Which would be hard to carry?",
+          "The elephant is heavy. Tap the elephant."
+        ],
+        "praise": "The elephant is heavier. Too heavy to carry!",
+        "parentCard": "Ask: Could you lift an elephant?",
+        "options": [{"picture": "elephant"}, {"picture": "feather"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Tap the light one.",
+        "hints": [
+          "Hmm, let's look again.",
+          "Which is easy to lift?",
+          "The leaf is light. Tap the leaf."
+        ],
+        "praise": "The leaf is lighter. It floats in the wind!",
+        "parentCard": "Ask: Why is the leaf light?",
+        "options": [{"picture": "truck"}, {"picture": "leaf"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Put the heavy one in the truck.",
+        "hints": [
+          "Hmm, let's look again.",
+          "Which one would pull your arm down?",
+          "The rock is heavy. Drag it to the truck."
+        ],
+        "praise": "You loaded the heavy rock into the truck.",
+        "parentCard": "Find a real heavy thing to load next.",
+        "options": [{"picture": "rock"}, {"picture": "feather"}],
+        "answer": 0
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's load the truck with heavy things.",
+        "offscreen": "Load the Truck"
+      }
+    ]
+  }
+}

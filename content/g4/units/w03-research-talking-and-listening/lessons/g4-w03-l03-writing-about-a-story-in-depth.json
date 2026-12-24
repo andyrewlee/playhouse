@@ -1,0 +1,162 @@
+{
+  "id": "g4-w03-l03",
+  "order": 3,
+  "title": "Writing about a story in depth",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.4.9.a"],
+  "objective": "Your child uses evidence from a story in their own writing: they write a paragraph that describes a character, a setting or an event in depth, drawing on specific details from the text such as a character's words, actions and thoughts, or the sights and sounds of a place. Each detail is explained, so the reader sees how it supports the point.",
+  "objectiveChild": "I can write about a character, setting or event in a story and back up what I say with specific details from the text.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A coat with a pocket",
+    "Three small things that say something about a person, such as a pet treat, a library receipt and a seed packet",
+    "The story The Lantern in this lesson, copied or printed in large type",
+    "Two highlighters in different colors",
+    "Sticky notes",
+    "A sheet of paper for a three-column chart",
+    "Lined paper",
+    "A pencil",
+    "A story or chapter book your child has read recently",
+    "8 index cards"
+  ],
+  "vocabulary": [
+    {"word": "in depth", "meaning": "Fully and carefully, going beyond the first easy answer."},
+    {"word": "character trait", "meaning": "A word that describes what a character is like inside, such as brave, kind or stubborn."},
+    {"word": "setting", "meaning": "Where and when a story happens, including what the place looks, sounds and feels like."},
+    {"word": "evidence", "meaning": "Details from the text that show your idea is true."},
+    {"word": "quotation", "meaning": "The exact words from a text, inside quotation marks."},
+    {"word": "explain", "meaning": "To tell how a detail shows your idea, so the reader sees the connection."}
+  ],
+  "prerequisites": ["g4-w03-l02", "g4-r01-l02"],
+  "checks": [
+    {
+      "id": "g4-w03-l03-c1",
+      "prompt": "Say: 'Write a paragraph that describes Jonah in depth. Name a trait, give two specific details from The Lantern, and explain how each one shows the trait.'",
+      "lookFor": "A topic sentence with a trait, such as 'Jonah is scared but brave'; two specific details from the story, such as 'His fingers shook as he slid the heavy latch' and 'I'll go,' at least one quoted exactly; an explanation after each detail that tells how it shows the trait; and a closing sentence.",
+      "ifNotYet": "Make a three-column chart: Detail, What it shows, How I know. Fill in one row together, then have your child fill the second row and turn both rows into sentences.",
+      "standards": ["W.4.9.a"],
+      "milestone": "Writes a paragraph about a character with a clear point, two specific details from the text and an explanation of each."
+    },
+    {
+      "id": "g4-w03-l03-c2",
+      "prompt": "Give your child a story or chapter they have read recently. Say: 'Pick the setting or one important event. Write a paragraph that describes it in depth, using at least two specific details from the text.'",
+      "lookFor": "A paragraph that names the setting or event and says something about it (not just a list), uses at least two details found in the text, such as sights, sounds, words or actions, with at least one quoted, and explains how the details make the setting or event feel or matter.",
+      "ifNotYet": "Ask 'Where does it happen? What can you see, hear and feel there? Show me the sentence that tells you.' Have your child put a sticky note on each detail before writing.",
+      "standards": ["W.4.9.a"],
+      "milestone": "Describes a setting or event in depth in writing, drawing on specific details from a new text."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-w03-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Writing about a story in depth",
+        "instructions_parent": "Your child uses The Lantern for 1 to 6 and a book they have read for 7 and 8. They write each answer on the lines, copying exact words in quotation marks where asked.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Find a detail that shows Grandma cares about her animals. Write the exact words.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name one trait for Grandma and give a detail that supports it.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Arjun says \"Jonah froze with a card in his hand\" shows Jonah is bored with the game. Is Arjun right? Explain what the detail shows in one sentence.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write two specific details that describe the setting outside. Use exact words from the story.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Nia wrote: \"Rain stung his cheeks. This shows it was raining.\" Fix her weak explanation.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a paragraph that describes the setting in depth: how does the storm make Jonah's walk to the barn harder and scarier? Use at least two details and explain each.", "answer": "lines", "lines": 6},
+          {"type": "problem", "text": "In a book you've read, choose one important event. Write two specific details from the text that show why it matters.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Write a paragraph that describes a character, the setting or an event from that book in depth, with a point, at least two details (one quoted) and an explanation for each.", "answer": "lines", "lines": 6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read The Lantern together before this game. Your child picks details that show a character's feelings and traits, sorts details about the setting and the character, picks the explanation that connects a detail to an idea and orders the parts of a paragraph.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "When you write about a story, make a point, then prove it with specific details from the text, and explain each one.",
+        "show": {"text": "Point. Detail from the text. Explain."}
+      },
+      {
+        "type": "choose",
+        "say": "Which detail from The Lantern shows that Jonah is scared?",
+        "options": [{"text": "He pulled on Grandma's big yellow raincoat."}, {"text": "Grandma's ankle was propped on a pillow."}, {"text": "Jonah counted his steps out loud to keep his voice steady."}],
+        "answer": 2,
+        "hints": [
+          "Which detail is about Jonah's feelings, not just what he wore or about Grandma?",
+          "Why would someone need to keep their voice steady? Which detail says that?"
+        ],
+        "praise": "Yes! Counting out loud to keep his voice steady shows he was trying hard not to be afraid."
+      },
+      {
+        "type": "choose",
+        "say": "Your point is: Jonah is brave. Which detail is the strongest evidence?",
+        "options": [{"text": "Jonah looked at the black window, swallowed hard and said, I'll go."}, {"text": "Jonah was playing a card game after supper."}, {"text": "Jonah set the lantern on the table."}],
+        "answer": 0,
+        "hints": [
+          "Brave means doing something even when you are afraid. Which detail shows fear and action together?",
+          "Playing cards and setting down a lantern don't take courage. Which detail shows him choosing to face the dark?"
+        ],
+        "praise": "Right. He was afraid and offered to go anyway, which is exactly what brave means."
+      },
+      {
+        "type": "sort",
+        "say": "Sort the details. Does each one mostly describe the setting, or Jonah?",
+        "bins": [{"text": "The setting"}, {"text": "Jonah"}],
+        "items": [
+          {"text": "Rain drummed on the roof of the farmhouse.", "bin": 0},
+          {"text": "His fingers shook as he slid the heavy latch into place.", "bin": 1},
+          {"text": "The mud sucked at his boots.", "bin": 0},
+          {"text": "The apple tree's branches waved like long arms.", "bin": 0},
+          {"text": "He swallowed hard.", "bin": 1},
+          {"text": "On the way back, he didn't count.", "bin": 1}
+        ],
+        "hints": [
+          "Is the detail about the place and the storm, or about what Jonah did and felt?",
+          "Rain, mud and the apple tree are part of the place. Shaking fingers, swallowing and counting are Jonah."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A writer quotes: On the way back, Jonah didn't count. Which explanation best shows what this detail means?",
+        "options": [{"text": "This shows that Jonah forgot how to count."}, {"text": "This shows that Jonah was less afraid after he faced the dark."}, {"text": "This shows that the barn was close to the house."}],
+        "answer": 1,
+        "hints": [
+          "Why did Jonah count on the way out?",
+          "He counted to keep his voice steady because he was scared. What does it mean that he stopped?"
+        ],
+        "praise": "Yes. A good explanation tells what the detail reveals, not just what it says."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence describes the setting in depth instead of just naming it?",
+        "options": [{"text": "The story happens at a farm."}, {"text": "There is a barn."}, {"text": "The farm at night is dark and stormy, with rain stinging Jonah's cheeks and mud pulling at his boots."}],
+        "answer": 2,
+        "hints": [
+          "In depth means more than naming the place. Which sentence tells what it looks and feels like?",
+          "Which sentence uses details from the story, such as rain and mud?"
+        ],
+        "praise": "Right. Specific details make the reader feel like they are there."
+      },
+      {
+        "type": "order",
+        "say": "Put the parts of a paragraph about a character in order.",
+        "items": [
+          {"text": "Jonah is scared of the dark, but he is brave."},
+          {"text": "When the barn door bangs, he swallows hard and says, I'll go."},
+          {"text": "This shows he chooses to help even though he is afraid."},
+          {"text": "Jonah learns that being brave means going anyway."}
+        ],
+        "hints": [
+          "What comes first: the point, or the proof?",
+          "Point first, then the detail, then the explanation of the detail. What is left for the end?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You wrote about a story in depth and backed it up with details from the text!",
+        "offscreen": "Tell a grown-up one character trait of someone in a book you're reading, and the detail that proves it."
+      }
+    ]
+  }
+}

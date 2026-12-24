@@ -1,0 +1,156 @@
+{
+  "id": "g6-m06-l03",
+  "order": 3,
+  "title": "Rational numbers on number lines and the coordinate plane",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.NS.C.6.c", "MP6"],
+  "objective": "Your child finds and places integers, fractions and decimals, positive and negative, on horizontal and vertical number lines (−2.5 is halfway between −2 and −3; −3/4 is three quarters of the way from 0 to −1), including lines that count by 2s, 5s or tenths. They also find and plot pairs of these numbers on a coordinate plane with all four quadrants, such as (−3, 2) and (1.5, −4).",
+  "objectiveChild": "I can find and place positive and negative whole numbers, fractions and decimals on number lines and plot points with them on a coordinate plane.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A long strip of paper for a number line",
+    "A ruler",
+    "A marker",
+    "Sticky notes",
+    "A tall clear glass or pitcher of water",
+    "Masking tape",
+    "A paper clip tied to a piece of thread",
+    "Grid paper",
+    "Colored pencils",
+    "Index cards",
+    "Two dice",
+    "Two coins",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "rational number", "meaning": "A number that can be written as a fraction of two integers, such as 3, −5, 1/2, −2.5 (which is −5/2) or 0. All the numbers in this unit are rational."},
+    {"word": "vertical number line", "meaning": "A number line that goes up and down, like a thermometer. Greater numbers are higher and negative numbers are below 0."},
+    {"word": "scale", "meaning": "How much each space on a number line or axis stands for, such as 1, 2, 5 or 0.1."},
+    {"word": "coordinate plane", "meaning": "A flat grid made by a horizontal number line (the x-axis) and a vertical one (the y-axis) that cross at 0, called the origin."},
+    {"word": "ordered pair", "meaning": "Two numbers in brackets, such as (−3, 2). The first says how far left or right of the origin, and the second says how far down or up."}
+  ],
+  "prerequisites": ["g6-m06-l02", "g5-m10-l01"],
+  "checks": [
+    {
+      "id": "g6-m06-l03-c1",
+      "prompt": "Draw a number line from −3 to 3 with only the integers marked. Say: 'Place −2.5, 1 3/4, −0.5 and −1 1/4 on this line. Explain how you knew where each one goes.'",
+      "lookFor": "−2.5 halfway between −2 and −3; 1 3/4 three quarters of the way from 1 to 2; −0.5 halfway between 0 and −1; −1 1/4 one quarter of the way from −1 to −2. Your child splits the spaces into halves or fourths first.",
+      "ifNotYet": "Mark halves between the integers first, then fourths, and count the small spaces out loud from 0. Place two numbers a day on a fresh line for a week, then ask again.",
+      "standards": ["6.NS.C.6.c", "MP6"],
+      "milestone": "All checks right on one day, with the spaces split evenly before each number is placed."
+    },
+    {
+      "id": "g6-m06-l03-c2",
+      "prompt": "Draw a vertical number line marked −20, −10, 0, 10 and 20 with even tick marks every 5. Put a dot halfway between −10 and −20. Say: 'What temperature does the dot show? Where would 7.5 degrees go?'",
+      "lookFor": "−15. 7.5 goes halfway between 5 and 10, above 0. Your child works out that each tick is 5 before reading.",
+      "ifNotYet": "Ask 'How many spaces between 0 and 10? So how much is each space?' and count by 5s down from 0 together. Read one thermometer picture a day for a week.",
+      "standards": ["6.NS.C.6.c"],
+      "milestone": "All checks right on one day, with the spaces split evenly before each number is placed."
+    },
+    {
+      "id": "g6-m06-l03-c3",
+      "prompt": "Give grid paper with axes from −5 to 5. Say: 'Plot (−3, 2), (4, −1), (−2.5, −4) and (0, 3.5). Tell me how you moved for each one.'",
+      "lookFor": "Each point plotted correctly: left 3 and up 2; right 4 and down 1; left 2.5 and down 4; on the y-axis 3.5 up. Your child starts at the origin and moves left or right first.",
+      "ifNotYet": "Say 'first number: left or right; second number: down or up' and trace the moves with a finger from the origin. Plot two points a day for a week, then ask again.",
+      "standards": ["6.NS.C.6.c"],
+      "milestone": "All checks right on one day, with the spaces split evenly before each number is placed."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m06-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Rational numbers on number lines and the coordinate plane",
+        "instructions_parent": "The number lines and the grid are printed for your child: they mark each point with a dot and label it. On the number lines in problems 1 and 2 only the whole numbers are labeled, so your child works out where the halves and quarters go.",
+        "items": [
+          {"type": "problem", "text": "Overnight lows this week were −1.5 °C on Monday and 0.5 °C on Tuesday. Place both temperatures on the number line from −2 to 2.", "answer": "none", "visual": {"kind": "number-line", "from": -2, "to": 2, "denominator": 2, "labels": "wholes"}},
+          {"type": "problem", "text": "Place −1/4 and 1 3/4 on a number line from −2 to 2.", "answer": "none", "visual": {"kind": "number-line", "from": -2, "to": 2, "denominator": 4, "labels": "wholes"}},
+          {"type": "problem", "text": "A board game track counts by 2s from −10 to 10. Nia's piece is halfway between −4 and −6. What number is it on?", "answer": "box", "visual": {"kind": "number-line", "from": -10, "to": 10, "step": 2}},
+          {"type": "problem", "text": "A thermometer is marked every 10 degrees. The liquid stops halfway between −10 and −20. What is the temperature?", "answer": "box", "visual": {"kind": "number-line", "from": -30, "to": 10, "step": 10}},
+          {"type": "problem", "text": "A number line from −1 to 0 is split into tenths. What number is 3 tenths to the left of 0?", "answer": "box", "visual": {"kind": "number-line", "from": -1, "to": 0, "denominator": 10, "labels": "ends"}},
+          {"type": "problem", "text": "On a vertical line showing elevation, a fish is at −4.5 meters. Describe where its point is.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Plot (−4, 3), (2, −2) and (−1.5, −3.5) on a coordinate plane.", "answer": "none", "visual": {"kind": "coordinate", "min": -5, "size": 5}},
+          {"type": "choice", "text": "Which point is on the x-axis?", "choices": ["(0, −2)", "(−2, 0)", "(−2, −2)"]},
+          {"type": "problem", "text": "On a treasure map grid, Dmitri's buried box is 3.5 units right of the origin and 1 unit down. Write its ordered pair.", "answer": "box"},
+          {"type": "problem", "text": "Name a number between −1/2 and −1. Place it on a number line and explain how you know it fits.", "answer": "lines", "lines": 2, "visual": {"kind": "number-line", "from": -1, "to": 0, "denominator": 4, "labels": "ends"}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Fractions and decimals have spots between the integers. Negative 2.5 is halfway between negative 2 and negative 3.", "show": [{"text": "−3"}, {"text": "−2.5"}, {"text": "−2"}]},
+      {
+        "type": "number-line",
+        "say": "This line counts by 5s, like a thermometer. Fill in the missing temperatures.",
+        "from": -20,
+        "to": 20,
+        "step": 5,
+        "missing": [-15, -5, 10],
+        "options": [-25, -15, -5, 10, 15],
+        "hints": [
+          "Read the line from left to right. Each tick is 5 more than the tick before it.",
+          "Count by 5s starting at negative 20, saying each tick out loud. Numbers left of 0 keep their negative sign."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number is halfway between negative 1 and negative 2?",
+        "options": [{"text": "−0.5"}, {"text": "1.5"}, {"text": "−1.5"}],
+        "answer": 2,
+        "hints": [
+          "Both negative 1 and negative 2 are left of 0. Should the answer be negative or positive?",
+          "Halfway between 1 and 2 is one and a half. What is the same spot on the other side of 0?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A point sits three quarters of the way from 0 to negative 1. Which number is it?",
+        "options": [{"text": "−1/4"}, {"text": "−3/4"}, {"text": "3/4"}],
+        "answer": 1,
+        "hints": [
+          "Is the point to the left of 0 or to the right of 0?",
+          "Split the space from 0 to negative 1 into 4 equal parts. How many parts away from 0 is the point?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A vertical number line shows depth in a pool, with 0 at the surface. A coin rests at negative 3.5 feet. Where is the coin's point?",
+        "options": [{"text": "Below 0, halfway between −3 and −4"}, {"text": "Above 0, halfway between 3 and 4"}, {"text": "Below 0, halfway between −2 and −3"}],
+        "answer": 0,
+        "hints": [
+          "On a vertical number line, are negative numbers above 0 or below 0?",
+          "3.5 is halfway between which two whole numbers?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which point is 3 units left of the origin and 2 units up?",
+        "options": [{"text": "(3, −2)"}, {"text": "(2, −3)"}, {"text": "(−3, 2)"}],
+        "answer": 2,
+        "hints": [
+          "The first number tells left or right. Is left the positive or the negative direction?",
+          "The second number tells down or up. Is up the positive or the negative direction?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Where is the point (2.5, negative 4)?",
+        "options": [{"text": "Left of the y-axis and below the x-axis"}, {"text": "Right of the y-axis and below the x-axis"}, {"text": "Right of the y-axis and above the x-axis"}],
+        "answer": 1,
+        "hints": [
+          "Is the first number positive or negative? That tells you right or left.",
+          "Is the second number positive or negative? That tells you up or down."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You placed fractions, decimals and negative numbers on lines and plotted points in every part of the plane.",
+        "offscreen": "Look at a thermometer or a weather app with your grown-up. Find where 2.5 degrees below zero would be between the marks."
+      }
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "g3-h03",
+  "number": 72,
+  "title": "Native nations and newcomers",
+  "theme": "What happened when two worlds met? Find out why people set a hillside on fire on purpose, trace shark teeth to Ohio, read one harvest from two sides, and follow the changes that came next, asking each time who they were for.",
+  "lessons": ["g3-h03-l01", "g3-h03-l02", "g3-h03-l03", "g3-h03-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g3-h03-check-01",
+      "prompt": "Say: 'A visitor sees smoke above the Klamath River and wants to call for help. What would you tell them about what the Karuk and Yurok might be doing, and why it matters to them?'",
+      "lookFor": "They may be lighting a careful fire to clear brush and grow straight hazel shoots, better acorns or grass. Links it to baskets, food or passing on what they know.",
+      "ifNotYet": "Revisit g3-h03-l01. Bend the two twigs again and retell the story from the bush to the basket.",
+      "standards": ["D2.Geo.4.3-5"],
+      "lessons": ["g3-h03-l01"]
+    },
+    {
+      "id": "g3-h03-check-02",
+      "prompt": "Say: 'It's very windy and cold where a certain village stands. Tell me one way the people could change what they do, and one way they could change the place.'",
+      "lookFor": "One of each, such as wearing furs or staying in by day, and planting trees or building earth walls.",
+      "ifNotYet": "Revisit g3-h03-l01. Sort five things in your home or street: did people change the place, or themselves?",
+      "standards": ["D2.Geo.4.3-5"],
+      "lessons": ["g3-h03-l01"]
+    },
+    {
+      "id": "g3-h03-check-03",
+      "prompt": "Say: 'Why did the Mandan and Hidatsa stay in towns, when some of their neighbors moved across the plains?'",
+      "lookFor": "River soil, water and wood let them farm and stay. Their neighbors followed the bison, which move.",
+      "ifNotYet": "Revisit g3-h03-l02. Draw the river and the grassland and put the food in each place.",
+      "standards": ["D2.Geo.8.3-5"],
+      "lessons": ["g3-h03-l02"]
+    },
+    {
+      "id": "g3-h03-check-04",
+      "prompt": "Say: 'Copper from Lake Superior was found in Ohio, in earthworks 2,000 years old. What does that tell you? What doesn't it tell you?'",
+      "lookFor": "Goods moved a long way, by trade or travel. It doesn't tell us who carried them, or which of the two it was.",
+      "ifNotYet": "Revisit g3-h03-l02. Lay the strings on the map again, and make up two different stories for one string.",
+      "standards": ["D2.Geo.7.3-5"],
+      "lessons": ["g3-h03-l02"]
+    },
+    {
+      "id": "g3-h03-check-05",
+      "prompt": "Say: 'What had the Wampanoag been through in the years before the 1621 harvest? How might that explain why they made an agreement with the English?'",
+      "lookFor": "Sicknesses brought by ships had killed most people in many towns. They needed allies in case of attack.",
+      "ifNotYet": "Revisit g3-h03-l03. Read the four slips and ask 'If this were us, what would we need?'",
+      "standards": ["D2.His.5.3-5"],
+      "lessons": ["g3-h03-l03"]
+    },
+    {
+      "id": "g3-h03-check-06",
+      "prompt": "Say: 'A sailor writes home about an island he visited for one day. The people of the island tell their grandchildren about the day the ship came. How will the two stories differ, and why?'",
+      "lookFor": "Each tells what mattered to them. The sailor may praise the trip or get things wrong. The islanders know the place and remember what happened to them.",
+      "ifNotYet": "Revisit g3-h03-l03. Each write about the same meal again, then ask 'Who made it? Who for?'",
+      "standards": ["D2.His.6.3-5"],
+      "lessons": ["g3-h03-l03"]
+    },
+    {
+      "id": "g3-h03-check-07",
+      "prompt": "Say: 'Tell me how horses changed life on the plains. Use the word so at least twice.'",
+      "lookFor": "A linked chain, such as nations traded horses, so hunters could go farther, so families could get and carry more.",
+      "ifNotYet": "Revisit g3-h03-l04. Rebuild the power cut chain with string, then the one about horses.",
+      "standards": ["D2.His.14.3-5"],
+      "lessons": ["g3-h03-l04"]
+    },
+    {
+      "id": "g3-h03-check-08",
+      "prompt": "Say: 'What caused so many Mandan people to die in 1837? What happened afterward? Where is that nation now?'",
+      "lookFor": "Smallpox, a sickness new to them, came up the river by boat. The survivors joined with the Hidatsa and Arikara. The MHA Nation is in North Dakota today.",
+      "ifNotYet": "Revisit g3-h03-l04. Retell the chain down the river, one line each, and always end with today.",
+      "standards": ["D2.His.14.3-5"],
+      "lessons": ["g3-h03-l04"]
+    },
+    {
+      "id": "g3-h03-check-m1",
+      "prompt": "Say: 'Traders brought horses north to the river towns. Why did traders come to those towns at all? And how did horses then change trade?'",
+      "lookFor": "They came for corn and other goods, because the towns grew extra and stood on a river. With horses, people could carry more and travel farther, and horses became something to trade.",
+      "ifNotYet": "Revisit g3-h03-l02 and g3-h03-l04. Draw the town, then add arrows before horses and after horses in two colors.",
+      "standards": ["D2.Geo.8.3-5", "D2.Geo.7.3-5", "D2.His.14.3-5"],
+      "lessons": ["g3-h03-l02", "g3-h03-l04"]
+    },
+    {
+      "id": "g3-h03-check-m2",
+      "prompt": "Say: 'A newcomer's diary says, \"The people here burn the woods. They must be careless.\" What did the writer not know? How did who they were shape what they wrote?'",
+      "lookFor": "The fires were lit with care, for reasons such as baskets and food. The writer came from a place where fire meant danger, and didn't ask. (The diary is made up for this question.)",
+      "ifNotYet": "Revisit g3-h03-l01 and g3-h03-l03. Ask the three questions of the made-up diary: who made it, who for, what had they been through?",
+      "standards": ["D2.Geo.4.3-5", "D2.His.6.3-5", "D2.His.5.3-5"],
+      "lessons": ["g3-h03-l01", "g3-h03-l03"]
+    }
+  ]
+}

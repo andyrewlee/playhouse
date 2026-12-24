@@ -1,0 +1,154 @@
+{
+  "id": "g7-m02-l01",
+  "order": 1,
+  "title": "Writing percent equations",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.RP.A.3", "MP7"],
+  "objective": "Your child writes one equation for every percent problem, part = percent × whole, with the percent as a decimal, and uses it to find a missing part, percent or whole even when the numbers are not friendly (17% of 300, 42 is what percent of 56, 63 is 35% of what). They see that the part is proportional to the whole, with the percent as the constant of proportionality, and check each answer by putting it back into the equation.",
+  "objectiveChild": "I can write and solve an equation to find a part, a percent or a whole.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "80 dried beans in a bowl",
+    "A muffin tin or ten small cups",
+    "Index cards and a marker",
+    "A long strip of paper for a double number line",
+    "Small sticky notes",
+    "Food boxes, cans and clothing tags that show percents",
+    "A calculator for checking answers, if you have one",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "percent equation", "meaning": "The equation part = percent × whole, with the percent written as a decimal or a fraction. 15% of 80 = 12 is 12 = 0.15 × 80."},
+    {"word": "whole", "meaning": "The amount the percent is taken of, which is 100%. In '12 is 15% of 80', the whole is 80."},
+    {"word": "part", "meaning": "The amount that is the given percent of the whole. In '12 is 15% of 80', the part is 12."},
+    {"word": "constant of proportionality", "meaning": "The number you always multiply by. For 15% of any whole, it is 0.15, because the part is always 0.15 times the whole."}
+  ],
+  "prerequisites": ["g6-m02-l03"],
+  "checks": [
+    {
+      "id": "g7-m02-l01-c1",
+      "prompt": "Say: '27 is 18% of what number? Write an equation, solve it and check it.'",
+      "lookFor": "27 = 0.18 × w, so w = 27 ÷ 0.18 = 150. Check: 0.18 × 150 = 27. Or 9% is 13.5, so 1% is 1.5 and 100% is 150.",
+      "ifNotYet": "Ask 'Which number is the part? Which is missing, the percent or the whole?' Write the equation with a box for the missing number, then ask 'What do you do to undo times 0.18?' Do one equation a day for a week, then ask again.",
+      "standards": ["7.RP.A.3", "MP7"],
+      "milestone": "All checks right on one day, each with an equation and a check."
+    },
+    {
+      "id": "g7-m02-l01-c2",
+      "prompt": "Say: '52 is what percent of 80? Show me your equation.'",
+      "lookFor": "65%. 52 = p × 80, so p = 52 ÷ 80 = 0.65, which is 65%. Check: 0.65 × 80 = 52.",
+      "ifNotYet": "Ask 'Is the percent going to be more or less than 50%? How do you know?' Then write 52/80 as a fraction and divide. Do one find-the-percent problem a day for a week, then ask again.",
+      "standards": ["7.RP.A.3"],
+      "milestone": "All checks right on one day, each with an equation and a check."
+    },
+    {
+      "id": "g7-m02-l01-c3",
+      "prompt": "Say: 'Someone finds 6% of 250 by multiplying 250 by 6 and gets 1,500. What would you say to them?'",
+      "lookFor": "6% means 6 per 100, which is 0.06, not 6. So 6% of 250 is 0.06 × 250 = 15. A strong answer adds that 6% is less than 10%, and 10% of 250 is only 25, so 1,500 can't be right.",
+      "ifNotYet": "Ask 'Is 6% of 250 more or less than 250? So can the answer be 1,500?' Write 6% = 6/100 = 0.06 and multiply again. Practice writing five percents as decimals each day for a week, then ask again.",
+      "standards": ["7.RP.A.3", "MP7"],
+      "milestone": "All checks right on one day, each with an equation and a check."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Writing percent equations",
+        "instructions_parent": "Your child writes an equation for each problem in the work space, solves it and checks it. Use the calculator only to check.",
+        "items": [
+          {"type": "problem", "text": "What is 15% of 80?", "answer": "box", "work": 0.6, "box_width": 1.6},
+          {"type": "problem", "text": "Kenji's school library has 300 graphic novels, and 7% of them are checked out. How many are checked out?", "answer": "box", "work": 0.6, "box_width": 1.6},
+          {"type": "problem", "text": "What is 135% of 60?", "answer": "box", "work": 0.6, "box_width": 1.6},
+          {"type": "problem", "text": "What is 0.5% of 400?", "answer": "box", "work": 0.6, "box_width": 1.6},
+          {"type": "problem", "text": "Amara's playlist has 72 songs, and 18 of them are by one band. What percent of the playlist is by that band?", "answer": "box", "work": 0.6, "box_width": 1.6},
+          {"type": "problem", "text": "42 is what percent of 56? Then write a short story problem that this equation answers.", "answer": "box", "work": 0.9, "box_width": 1.6},
+          {"type": "problem", "text": "63 is 35% of what number?", "answer": "box", "work": 0.6, "box_width": 1.6},
+          {"type": "problem", "text": "4.2 is 12% of what number?", "answer": "box", "work": 0.6, "box_width": 1.6},
+          {"type": "problem", "text": "Wiremu's school has 640 students, and 45% of them ride a bus. How many students ride a bus?", "answer": "box", "work": 0.6, "box_width": 1.6},
+          {"type": "problem", "text": "In a survey, 27 of 120 people chose soccer as their favorite sport. What percent chose soccer?", "answer": "box", "work": 0.6, "box_width": 1.6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Every percent problem fits one equation: part = percent × whole. Write the percent as a decimal. 15% of 80 is 0.15 × 80, which is 12. The same equation finds a missing part, a missing percent or a missing whole.", "show": [{"text": "part = percent × whole"}, {"text": "15% of 80 = 0.15 × 80 = 12"}]},
+      {
+        "type": "choose",
+        "say": "Which expression finds 35% of 60?",
+        "options": [{"text": "0.35 × 60"}, {"text": "35 × 60"}, {"text": "60 ÷ 0.35"}],
+        "answer": 0,
+        "hints": [
+          "35% means 35 out of every 100. How do you write that as a decimal?",
+          "35 out of 100 is 0.35. Finding a percent of a number means multiplying the number by that decimal."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 17% of 300?",
+        "options": [{"text": "5.1"}, {"text": "51"}, {"text": "510"}],
+        "answer": 1,
+        "hints": [
+          "1% of 300 is 3. You need 17 of those.",
+          "Multiply 17 by 3. Is your answer less than 300, as it should be?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "42 is what percent of 56?",
+        "options": [{"text": "133%"}, {"text": "14%"}, {"text": "75%"}],
+        "answer": 2,
+        "hints": [
+          "The whole is 56 and the part is 42. Is the part less than the whole? Then the percent is less than 100%.",
+          "Write 42/56 and divide both numbers by 14. What fraction do you get, and what percent is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "63 is 35% of what number?",
+        "options": [{"text": "22.05"}, {"text": "180"}, {"text": "98"}],
+        "answer": 1,
+        "hints": [
+          "Write 63 = 0.35 × w. Is 63 only part of the whole? Then the whole is bigger than 63.",
+          "Find 5% first: 35% is 7 fives, so 5% is 63 ÷ 7 = 9. How many fives make 100%?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "What does each question ask you to find: the part, the percent or the whole?",
+        "bins": [{"text": "Find the part"}, {"text": "Find the percent"}, {"text": "Find the whole"}],
+        "items": [
+          {"text": "What is 40% of 85?", "bin": 0},
+          {"text": "12 is what percent of 48?", "bin": 1},
+          {"text": "30 is 60% of what number?", "bin": 2},
+          {"text": "A bill is $70. How much is a 15% tip?", "bin": 0},
+          {"text": "9 of 36 students walk to school. What percent walk?", "bin": 1},
+          {"text": "A $24 deposit is 20% of the price. What is the price?", "bin": 2}
+        ],
+        "hints": [
+          "Look for the percent sign. If there is no percent given, you are finding the percent.",
+          "If the percent and the whole are given, you find the part. If the percent and the part are given, you find the whole."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps in order to solve: 27 is 18% of what number?",
+        "items": [
+          {"text": "Write 27 = 0.18 × w"},
+          {"text": "Divide both sides by 0.18"},
+          {"text": "Get w = 150"},
+          {"text": "Check: 0.18 × 150 = 27"}
+        ],
+        "hints": [
+          "You can't solve an equation before you write it. What comes first?",
+          "After you write it, undo the times 0.18. The check always comes last."
+        ]
+      },
+      {"type": "done", "say": "You wrote one equation, part = percent × whole, and used it to find the part, the percent and the whole.", "offscreen": "Look at a nutrition label. If a serving gives 15% of the daily value of a vitamin, write an equation to find the full daily value from the amount listed."}
+    ]
+  }
+}

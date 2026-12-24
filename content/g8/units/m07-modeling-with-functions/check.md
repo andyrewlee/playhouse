@@ -1,0 +1,49 @@
+# Unit check: Modeling with functions
+
+## How to run the check
+
+Do the check after lesson 5, on a day when your child is rested. It takes about 40 minutes, one-on-one, and works well split over two days (items 1 to 6, then items 7 to 12).
+
+- Call it a challenge: "Let's see everything you can do with functions and models now."
+- Have on the table: grid paper, plain paper, a ruler, colored pencils, a pencil, an eraser and a calculator. Draw the graphs and tables each item asks for before you read it. Your child may use the calculator for any item, but must show how they set up each problem and label the axes of every sketch.
+- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
+- Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the meaning, units, check or reason the item asks for) or **Not yet**.
+- Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; whether they say what the numbers mean and give reasons tells you more than the answer alone.
+- Play the items in the order below. It mixes the lessons on purpose.
+- **Ready to move on:** 10 or more of 12 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use the "if not yet" idea in that item for about a week, then check just those items again on a new day.
+
+## The check
+
+1. **A function from words (8.F.B.4).** "A taxi charges $3.50 to start plus $2 a mile. Write the function, say what the rate of change and the initial value mean, and find the cost of 12 miles." **Answer:** c = 2m + 3.5; $2 per mile and a $3.50 starting fee; $27.50
+2. **Describe a graph (8.F.B.5).** Museum visitors over hours, joining (0, 0), (2, 60), (5, 90), (7, 90), (9, 0). "Where is it increasing, constant, decreasing? Where is the change fastest?" **Answer:** Increasing 0 to 5 hours (faster 0 to 2), constant 5 to 7, decreasing 7 to 9; fastest is the decrease, 45 people an hour
+3. **A function from two points (8.F.B.4).** "3 months at a gym cost $135 and 7 months cost $255. Write the function." **Answer:** c = 30m + 45 ($30 a month and a $45 joining fee)
+4. **Sketch a story (8.F.B.5).** "A swimmer swims away from the dock steadily for 4 minutes, floats for 2, then swims back faster. Sketch the distance from the dock." **Answer:** Straight rise, flat piece, then a steeper straight fall back to 0
+5. **Use a model (8.F.B.4).** "L = −25t + 1,000 liters. What do −25 and 1,000 mean? How much is left after 12 minutes? When is it empty?" **Answer:** Loses 25 liters a minute; starts with 1,000 liters; 700 liters; 40 minutes
+6. **A table that skips 0 (8.F.B.4, MP4).** x 3, 7, 8 and y 26, 46, 51. "Write the function." **Answer:** y = 5x + 11
+7. **Linear or nonlinear (8.F.B.5, MP7).** Table 1: years 0, 1, 2, 3 and dollars 1,000, 1,100, 1,210, 1,331. Table 2: x 0, 1, 2, 3 and y 50, 46, 42, 38. "Describe each." **Answer:** Table 1 increasing and nonlinear (grows 100, 110, 121); Table 2 decreasing and linear (drops 4 each step)
+8. **A function from a graph (8.F.B.4, MP2).** A line from (0, 300) through (5, 200), minutes and liters. "Write the function. When is the tank empty?" **Answer:** L = −20t + 300; 15 minutes
+9. **Where a model works (8.F.B.4, MP4).** "h = 6a + 50 for ages 2 to 10. What do 6 and 50 mean? Lucas says a 40-year-old is 290 cm tall. What would you tell Lucas?" **Answer:** About 6 cm of growth a year, and about 50 cm at age 0; the model only fits the ages it was made for, because people stop growing
+10. **Convince me (8.F.B.5, MP3).** "Soup at 90 degrees cools in a room at 20 degrees. Mia sketches a straight line down to 0. What is wrong?" **Answer:** It should curve, cooling fast and then slowly, and level off at 20 degrees, not 0
+11. **Mixed: build and sketch (8.F.B.4, 8.F.B.5).** "A bathtub has 10 cm of water and fills 3 cm a minute for 10 minutes; the tap goes off; 5 minutes later the plug is pulled and it drains to empty in 8 minutes. Write the filling function, then sketch and describe the whole graph." **Answer:** d = 3t + 10; straight rise from (0, 10) to (10, 40), flat to 15 minutes, down to 0 at 23 minutes
+12. **Mixed: describe and find a rate (8.F.B.4, 8.F.B.5).** A hiker's elevation joining (0, 400), (2, 1000), (3, 1000), (6, 250). "Describe the graph, write the first piece's function, and say whether the climb or the descent was faster." **Answer:** Up, flat, down; e = 300t + 400; the climb (300 m an hour against 250 m an hour coming down)
+
+## Record sheet
+
+Date: ____________
+
+| Item | Lesson | Answer | Got it, Almost or Not yet | Notes |
+| --- | --- | --- | --- | --- |
+| 1 | g8-m07-l01 | c = 2m + 3.5; $27.50 | | |
+| 2 | g8-m07-l04 | Fastest: the decrease, 7 to 9 hours | | |
+| 3 | g8-m07-l02 | c = 30m + 45 | | |
+| 4 | g8-m07-l05 | Rise, flat, steeper fall | | |
+| 5 | g8-m07-l03 | 700 liters; 40 minutes | | |
+| 6 | g8-m07-l01 | y = 5x + 11 | | |
+| 7 | g8-m07-l04 | Nonlinear; linear | | |
+| 8 | g8-m07-l02 | L = −20t + 300; 15 minutes | | |
+| 9 | g8-m07-l03 | Model only fits ages 2 to 10 | | |
+| 10 | g8-m07-l05 | Curve leveling off at 20 | | |
+| 11 | g8-m07-l01, g8-m07-l05 | d = 3t + 10; rise, flat, fall | | |
+| 12 | g8-m07-l02, g8-m07-l04 | e = 300t + 400; the climb | | |
+
+**Total Got it:** ______ of 12

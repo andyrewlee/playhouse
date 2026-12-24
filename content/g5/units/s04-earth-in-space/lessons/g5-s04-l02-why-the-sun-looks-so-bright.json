@@ -1,0 +1,168 @@
+{
+  "id": "g5-s04-l02",
+  "order": 2,
+  "title": "Why the sun looks so bright",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["5-ESS1-1"],
+  "objective": "Your child compares two matching lights at different distances, measures how light spreads out on graph paper, and argues that the sun looks brighter than other stars because it is so much closer.",
+  "objectiveChild": "I can argue that how bright a star looks depends on how far away it is.",
+  "durationMin": 36,
+  "sessions": 3,
+  "materials": [
+    "2 matching flashlights, or 2 phones of the same kind",
+    "A card with a 2 centimeter square hole",
+    "Graph paper with 1 centimeter squares, taped to a book",
+    "A ruler and 2 coins",
+    "A long hallway or a dark yard",
+    "A ball, a peppercorn and 10 coins for the games",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "star", "meaning": "A huge, hot ball of gas that gives out its own light. The sun is one." },
+    { "word": "brightness", "meaning": "How strong a light looks from where you are." },
+    { "word": "light-year", "meaning": "The distance that light travels in one year." },
+    { "word": "scale model", "meaning": "A model in which everything is made smaller by the same amount." }
+  ],
+  "prerequisites": ["g5-s04-l01"],
+  "checks": [
+    {
+      "id": "g5-s04-l02-c1",
+      "prompt": "Say: 'The sun is a star. So why does it light up our day when the others are only dots? Prove it with something you did.'",
+      "lookFor": "It's far closer than any other star. The two matching flashlights looked different at different distances, or the light spread over more squares.",
+      "ifNotYet": "Do the hallway test again and let your child hold the far light. Ask 'Did I change the flashlight, or how far away it is?'",
+      "standards": ["5-ESS1-1"],
+      "milestone": "Argues that distance affects how bright a star looks."
+    },
+    {
+      "id": "g5-s04-l02-c2",
+      "prompt": "Say: 'Star A looks brighter than Star B. Tell me two different reasons that could explain it.'",
+      "lookFor": "Star A might be closer, or it might give out more light.",
+      "ifNotYet": "Put a dim light close and a strong light far away, so that they look about the same, and ask how that can be.",
+      "standards": ["5-ESS1-1"],
+      "milestone": "Argues that distance affects how bright a star looks."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-s04-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Why the sun looks so bright",
+        "instructions_parent": "Remind your child of the rule: never look at the sun. In question 4, look for a drawing that shows a difference between the two walls.",
+        "items": [
+          { "type": "problem", "text": "What kind of thing is the sun?", "answer": "lines", "lines": 1 },
+          {
+            "type": "problem",
+            "text": "Why does the sun look so much brighter than other stars?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Two campfires are the same size. One is across the lake and the other is right beside you. Which looks brighter? Are they really different?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Draw a light with a wall close to it and a wall far away. Show what happens to the light.",
+            "answer": "space",
+            "space": 2.2
+          },
+          {
+            "type": "problem",
+            "text": "A light covers 4 squares when the paper is close and 36 squares when it's farther away. How many times as many squares is that? What happens to the brightness of each one?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Star A looks brighter than Star B. Can you be sure that Star A is closer? Explain.",
+            "answer": "lines",
+            "lines": 3
+          },
+          { "type": "problem", "text": "What is a light-year?", "answer": "lines", "lines": 1 },
+          {
+            "type": "problem",
+            "text": "You are standing on a planet that goes around Sirius, looking for our sun. What would it look like, and why?",
+            "answer": "lines",
+            "lines": 3
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "One star lights up our whole day. Do you know which?",
+        "show": [{"text": "the sun"}, {"text": "other stars"}]
+      },
+      {
+        "type": "choose",
+        "say": "Why does the sun look brighter than other stars?",
+        "options": [
+          { "text": "It's the biggest star" },
+          { "text": "It's by far the closest star" },
+          { "text": "It's the only star that is always on" }
+        ],
+        "answer": 1,
+        "hints": [
+          "What happened to the flashlight at the end of the hall?",
+          "The sun is about as bright as many stars. It's just much nearer."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two matching lamps are lit. One looks dimmer. What is the best guess?",
+        "options": [{"text": "It is farther away"}, {"text": "It is broken"}, {"text": "It is asleep"}],
+        "answer": 0,
+        "hints": [
+          "They match. So what else could be different?",
+          "Light spreads out on its way to you, so less of it gets to your eye."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What does light do as it travels away from a lamp?",
+        "options": [
+          { "text": "It gets tired" },
+          { "text": "It turns into heat right away" },
+          { "text": "It spreads over a bigger area" }
+        ],
+        "answer": 2,
+        "hints": ["What did you count on the graph paper?", "The same light had to cover more and more squares."]
+      },
+      {
+        "type": "order",
+        "say": "Order these from the closest to us to the farthest.",
+        "items": [{"text": "the Moon"}, {"text": "the sun"}, {"text": "Proxima Centauri"}, {"text": "Betelgeuse"}],
+        "hints": [
+          "Which one did astronauts walk on?",
+          "Light takes 1 second, then 8 minutes, then 4 years, then hundreds of years."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Proxima is the nearest star after the sun, but you can't see it without a telescope. Why?",
+        "options": [{"text": "It gives out very little light"}, {"text": "It hides by day"}, {"text": "It's the biggest"}],
+        "answer": 0,
+        "hints": ["If it isn't the distance, what's the other reason?", "A small, dim star can be near and still look faint."]
+      },
+      {
+        "type": "choose",
+        "say": "What does a light-year measure?",
+        "options": [{"text": "time"}, {"text": "brightness"}, {"text": "distance"}],
+        "answer": 2,
+        "hints": ["Is a mile a time?", "It's how far light goes in a year."]
+      },
+      {
+        "type": "done",
+        "say": "You know why our star shines so brightly!",
+        "offscreen": "Tonight, find the brightest star you can see. What are two reasons it might look so bright?"
+      }
+    ]
+  }
+}

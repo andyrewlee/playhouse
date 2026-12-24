@@ -1,0 +1,120 @@
+{
+  "id": "g2-l01-l04",
+  "order": 4,
+  "title": "Building simple and compound sentences",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.2.1.f"],
+  "objective": "Your child produces complete simple sentences (who or what, plus what they do), expands them with details that tell what kind, where and when, and rearranges their parts. Your child also joins two simple sentences into a compound sentence with and, but, or or so.",
+  "objectiveChild": "I can build a complete sentence, make it longer, move its parts around, and join two sentences with and, but, or or so.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "About 16 strips of paper",
+    "20 index cards or paper squares",
+    "A marker",
+    "Scissors",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "complete sentence", "meaning": "A group of words with a who or what and an action, that makes sense on its own, like The dog barked."},
+    {"word": "simple sentence", "meaning": "A sentence with one main idea, like We went to the park."},
+    {"word": "compound sentence", "meaning": "Two simple sentences joined with and, but, or or so, like We went to the park, and we played tag."},
+    {"word": "expand", "meaning": "To make a sentence longer by adding details, such as what kind, where or when."},
+    {"word": "rearrange", "meaning": "To move the parts of a sentence into a new order."}
+  ],
+  "prerequisites": ["g2-l01-l03", "g1-l01-l02"],
+  "checks": [
+    {
+      "id": "g2-l01-l04-c1",
+      "prompt": "Say: 'Here is a short sentence: The cat slept. Make it longer by telling what kind of cat, where it slept and when.'",
+      "lookFor": "One complete sentence with all three details, such as The orange cat slept on my bed after lunch.",
+      "ifNotYet": "Play Grow a sentence for a few days, adding one detail at a time with the questions What kind? Where? When?",
+      "standards": ["L.2.1.f"],
+      "milestone": "Secure: a complete sentence with all three details."
+    },
+    {
+      "id": "g2-l01-l04-c2",
+      "prompt": "Say: 'Join these two sentences into one with and, but, or or so: It was cold. We wore our hats.' Then: 'Move the when part to the front: We had pizza after the game.'",
+      "lookFor": "It was cold, so we wore our hats. After the game, we had pizza.",
+      "ifNotYet": "Play Sentence glue for a few days with the four joining word cards, and cut real sentences into parts to move around.",
+      "standards": ["L.2.1.f"],
+      "milestone": "Secure: a joining word that fits the meaning, and the rearranged sentence still makes sense."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-l01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Building simple and compound sentences",
+        "instructions_parent": "Read each problem aloud if needed. Your child circles or writes each answer, reading their new sentence aloud to check it sounds complete.",
+        "items": [
+          {"type": "choice", "text": "Is it a complete sentence? The tall tree.", "choices": ["yes", "no"]},
+          {"type": "problem", "text": "Fix it so it is complete: Swam across the pond.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Make it longer with what kind and where: The bird sang.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Join with and, but, or or so: Kofi was hungry. He made a peanut butter sandwich.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Join with and, but, or or so: Mei can walk to the library. She can ride her scooter.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Join with and, but, or or so: Our soccer game was hard. We won 3 to 2.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Move the when part to the front: We went to bed after the movie.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Rearrange the parts into a sentence: the / pond / ducks / swam / in / the", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write a compound sentence about the weather today.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A simple sentence has one main idea. A compound sentence joins two ideas with and, but, or or so.", "show": {"text": "I ran fast, but I missed the bus."}},
+      {
+        "type": "choose",
+        "say": "Which one is a complete sentence?",
+        "options": [{"text": "The big brown dog."}, {"text": "The big brown dog barked."}, {"text": "Barked at the mail carrier."}],
+        "answer": 1,
+        "hints": ["A complete sentence tells who or what, and what they did. Which one has both?", "One choice has no action. One has no one doing it. Which is left?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is a compound sentence?",
+        "options": [{"text": "The sun came out."}, {"text": "The sun came out, so we went to the park."}, {"text": "After lunch at the park."}],
+        "answer": 1,
+        "hints": ["A compound sentence has two ideas joined by a joining word. Which one has two ideas?", "Look for and, but, or or so between two complete sentences."]
+      },
+      {
+        "type": "choose",
+        "say": "Pick the joining word that makes sense. I wanted to swim, ___ the pool was closed.",
+        "options": [{"text": "or"}, {"text": "but"}, {"text": "so"}],
+        "answer": 1,
+        "hints": ["Did the second part go the way I wanted, or did something surprising happen?", "Which joining word do we use when the second part goes against the first?"]
+      },
+      {
+        "type": "choose",
+        "say": "Pick the joining word that makes sense. It was raining, ___ we took an umbrella.",
+        "options": [{"text": "but"}, {"text": "or"}, {"text": "so"}],
+        "answer": 2,
+        "hints": ["Why did we take an umbrella? Is the second part because of the first?", "Which joining word means and because of that?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence tells the most?",
+        "options": [{"text": "The dog ran."}, {"text": "The little dog ran."}, {"text": "The little dog ran to the gate after dinner."}],
+        "answer": 2,
+        "hints": ["Which sentence tells what kind of dog, where it ran and when?", "Count the details. Which sentence has the most?"]
+      },
+      {
+        "type": "order",
+        "say": "Rearrange the parts so the sentence starts with when: After school, we played tag.",
+        "items": [{"text": "After school,"}, {"text": "we"}, {"text": "played"}, {"text": "tag."}],
+        "hints": ["Which part tells when? Put it first.", "Next comes who, then what they did."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence means the same as: We ate dinner after the game?",
+        "options": [{"text": "After the game, we ate dinner."}, {"text": "After dinner, we ate the game."}, {"text": "The game ate our dinner."}],
+        "answer": 0,
+        "hints": ["When you move the parts, the meaning should stay the same. What did we eat?", "Which sentence still says we ate dinner, and the game came first?"]
+      },
+      {"type": "done", "say": "You built, grew, moved and joined sentences! Try one at dinner.", "offscreen": "At dinner, one person says a short sentence, like We went to the store. The next person makes it longer with where or when, and the next joins a new idea to it with and, but, or or so."}
+    ]
+  }
+}

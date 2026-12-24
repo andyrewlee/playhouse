@@ -1,0 +1,165 @@
+{
+  "id": "g8-w04-l02",
+  "order": 2,
+  "title": "Linking, styling and concluding a science argument",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["WHST.6-8.1.c", "WHST.6-8.1.d", "WHST.6-8.1.e"],
+  "objective": "Your child revises a science and technology argument about switching to LED bulbs. They use words, phrases and clauses that create cohesion and clarify how the claim, counterclaim, reasons and evidence relate, establish a formal style and maintain it all the way through, and write a concluding section that follows from and supports the argument.",
+  "objectiveChild": "I can link the parts of a science argument with words, phrases and clauses, keep a formal style from start to finish, and end with a conclusion that follows from my argument.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The fact sheet and Jordan's draft in this lesson, copied or printed",
+    "One incandescent bulb and one LED bulb, or their boxes, unplugged",
+    "10 sticky notes with linking words written on them",
+    "Highlighters or colored pencils in four colors",
+    "Lined paper",
+    "A pencil",
+    "A calculator",
+    "A timer",
+    "A wooden spoon to use as a pretend microphone"
+  ],
+  "vocabulary": [
+    {"word": "cohesion", "meaning": "The way the sentences of a piece hold together, so a reader always knows how each one connects to the last."},
+    {"word": "counterclaim", "meaning": "A claim on the other side that your argument brings in and answers."},
+    {"word": "clause", "meaning": "A group of words with a subject and a verb; a clause such as \"Even though LEDs cost more\" can show how two ideas relate."},
+    {"word": "formal style", "meaning": "Writing that an expert, a judge or a council would take seriously: no slang, no insults, exact words and numbers."},
+    {"word": "concluding section", "meaning": "The ending that follows from what the argument proved and supports it, without starting a new topic."},
+    {"word": "incandescent bulb", "meaning": "A bulb that makes light by heating a thin wire until it glows; most of its energy becomes heat."},
+    {"word": "LED", "meaning": "Light-emitting diode: a small electronic part that makes light while wasting far less energy as heat."},
+    {"word": "kilowatt-hour", "meaning": "A unit of electrical energy: using 1,000 watts for one hour. Electricity bills charge by the kilowatt-hour."}
+  ],
+  "prerequisites": ["g8-w04-l01", "g8-w01-l03", "g8-w01-l07"],
+  "checks": [
+    {
+      "id": "g8-w04-l02-c1",
+      "prompt": "Say: 'Join these three sentences into a short passage that shows how they relate, using linking words or a clause: Some people say LEDs are too expensive. An LED costs $3. Over 15,000 hours, an LED costs $23.25 in all and the incandescent bulbs cost $150.' Then ask: 'Which word shows the counterclaim, and which shows your answer to it?'",
+      "lookFor": "Linking words or clauses that match each relationship, such as 'Some argue that LEDs are too expensive, and admittedly an LED costs $3 at the store. However, over 15,000 hours it costs $23.25 in all, while the incandescent bulbs cost $150.'; and your child names the word that brings in the counterclaim and the word that answers it.",
+      "ifNotYet": "Color each sentence by its job (counterclaim, evidence, answer), then offer only three sticky notes: Admittedly, However, According to. Ask 'Which relationship does each one show?'",
+      "standards": ["WHST.6-8.1.c"],
+      "milestone": "Uses words, phrases and clauses to create cohesion and clarify the relationships among claims, counterclaims, reasons and evidence."
+    },
+    {
+      "id": "g8-w04-l02-c2",
+      "prompt": "Say: 'Rewrite the last paragraph of Jordan's draft as a formal concluding section. Then read me your first and last sentences one after the other.'",
+      "lookFor": "No slang or insults anywhere, the solar panels cut, a conclusion that restates the claim in new words, pulls the reasons together (cost, energy, warm white bulbs) and ends with a thought that follows from them; and first and last sentences in the same formal style.",
+      "ifNotYet": "Read the paragraph in a news anchor's voice and underline what sounds wrong. Then write the conclusion together as three sentences: the claim in new words, the reasons in one sentence, a next step that follows.",
+      "standards": ["WHST.6-8.1.d", "WHST.6-8.1.e"],
+      "milestone": "Establishes and maintains a formal style and provides a concluding section that follows from and supports the argument."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-w04-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Linking, styling and concluding a science argument",
+        "instructions_parent": "Keep the fact sheet beside your child; a calculator is fine for item 4. Your child writes each answer on the page. Items 6 to 8 are about other science questions.",
+        "items": [
+          {"type": "passage", "part": "Fact sheet: two kinds of bulbs (written for this lesson)"},
+          {"type": "problem", "text": "Name the relationship each linking word or phrase shows:\n(a) According to ______________\n(b) Admittedly ______________\n(c) As a result ______________\n(d) However ______________", "answer": "none"},
+          {"type": "problem", "text": "Join these with a clause that shows the relationship: \"An LED costs $3. An incandescent bulb costs $1. The LED is cheaper to own.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Keoni texted a friend: \"LEDs are way better and people who don't get that are clueless.\" Rewrite it formally for a letter to the school's building manager.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Using the fact sheet, how much money does one lamp save over 15,000 hours with an LED? Write one sentence that gives this as evidence, with a linking phrase that introduces it.", "answer": "lines", "lines": 2, "work": 0.5},
+          {"type": "choice", "text": "Which concluding sentence follows from Jordan's argument?", "choices": ["Everyone should also recycle more.", "Because LEDs cost far less to own and can be bought in warm colors, our family should replace its bulbs, starting with the lamps we use most.", "Light bulbs were invented a long time ago."]},
+          {"type": "problem", "text": "Put a linking word or phrase in each blank: \"Plants need light to grow. ___________, a seedling in a dark closet grows tall, thin and pale. ___________ this, it cannot make enough food. ___________, a seedling on a sunny windowsill stays short and green.\"", "answer": "none"},
+          {"type": "problem", "text": "Farah's argument for the school newspaper ends: \"So that's why the cafeteria should ban plastic straws, and also school should start later.\" What is wrong with this conclusion? Write a better last sentence for the straw argument.", "answer": "lines", "lines": 3},
+          {"type": "write", "text": "Write a short argument (one paragraph and a conclusion) on this question: \"Should our family dry clothes on a line instead of in a dryer?\" Use at least three linking words or clauses, a counterclaim and your answer to it, and a formal style all the way through.", "lines": 10}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read the fact sheet and Jordan's draft together before this game. Your child matches linking words to the relationships they show, picks the formal sentence, catches where the style slips, picks the clause that joins a counterclaim to its answer and picks a conclusion that follows.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A science argument holds together when linking words show how each sentence connects, the style stays formal to the end, and the conclusion follows from what you proved.",
+        "show": {"text": "Link it. Keep it formal. End where you proved."}
+      },
+      {
+        "type": "sort",
+        "say": "Does each word or phrase bring in the other side, or answer it?",
+        "bins": [{"text": "Brings in the other side"}, {"text": "Answers the other side"}],
+        "items": [
+          {"text": "Admittedly", "bin": 0},
+          {"text": "However", "bin": 1},
+          {"text": "Some argue that", "bin": 0},
+          {"text": "Even so", "bin": 1},
+          {"text": "It is true that", "bin": 0},
+          {"text": "Over the bulb's whole life, though", "bin": 1}
+        ],
+        "hints": [
+          "Bringing in the other side sounds like admitting something. Answering it sounds like turning back to your claim.",
+          "Admittedly, Some argue that and It is true that admit a point. However, Even so and though turn back."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which clause best joins the counterclaim to its answer?",
+        "options": [
+          {"text": "An LED costs $3, and it costs $23.25 over 15,000 hours."},
+          {"text": "Even though an LED costs three times as much at the store, it costs far less to own over its life."},
+          {"text": "An LED costs $3. Because it is cheaper to own."}
+        ],
+        "answer": 1,
+        "hints": [
+          "The two ideas pull in different directions: more expensive to buy, cheaper to own. Which joining words show that?",
+          "And just adds. One choice leaves a broken sentence. Which one uses a clause that shows a contrast?"
+        ],
+        "praise": "Yes. Even though tells the reader the counterclaim is true but your point outweighs it."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is in a formal style?",
+        "options": [
+          {"text": "LEDs are way better, honestly."},
+          {"text": "LED bulbs use at least 75 percent less energy than incandescent bulbs, according to the U.S. Department of Energy."},
+          {"text": "Anyone who still buys old bulbs is clueless."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Formal style uses exact words and numbers, with no slang and no insults.",
+          "Way better and honestly are slang. Clueless is an insult. Which one would a science fair judge take seriously?"
+        ],
+        "praise": "Right. Exact numbers and a named source, with no slang or insults."
+      },
+      {
+        "type": "choose",
+        "say": "A draft starts formally. Which later sentence breaks the formal style it set up?",
+        "options": [
+          {"text": "Bulbs labeled warm white give a yellowish light."},
+          {"text": "Over 15,000 hours, the incandescent bulbs and their electricity cost $150."},
+          {"text": "And seriously, my grandma's complaint about the light is so dumb."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Maintaining a formal style means every sentence matches the first, all the way to the end.",
+          "Look for slang or an insult. Which one would sound wrong read by a news anchor?"
+        ],
+        "praise": "Good catch. Seriously and so dumb slip back into casual talk and insult the other side."
+      },
+      {
+        "type": "choose",
+        "say": "Which concluding sentence follows from and supports the LED argument?",
+        "options": [
+          {"text": "Because LEDs cost far less to own and come in warm colors, our family should replace its bulbs, starting with the lamps we use most."},
+          {"text": "Also, solar panels are awesome and everyone should get them."},
+          {"text": "Light bulbs have been around for a long time."}
+        ],
+        "answer": 0,
+        "hints": [
+          "A conclusion pulls together what the argument proved. It doesn't start a new topic.",
+          "Solar panels and the history of bulbs were never proved in the argument. Which choice sums up the reasons and gives a next step?"
+        ],
+        "praise": "Exactly. It restates the claim, sums up the reasons and ends with a step that follows from them."
+      },
+      {
+        "type": "done",
+        "say": "You linked a science argument, kept it formal to the end and gave it a conclusion that lands!",
+        "offscreen": "Look at the box of a light bulb at home with a grown-up. Find the watts and the hours and write one formal sentence about them."
+      }
+    ]
+  }
+}

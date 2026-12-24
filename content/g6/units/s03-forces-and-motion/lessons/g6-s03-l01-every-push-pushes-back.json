@@ -1,0 +1,289 @@
+{
+  "id": "g6-s03-l01",
+  "order": 1,
+  "title": "Every push pushes back",
+  "strand": "science",
+  "domain": "Science",
+  "standards": [
+    "MS-PS2-1"
+  ],
+  "objective": "Your child uses rubber bands and coin crashes to show that two things always push or pull on each other equally hard in opposite directions. They use that rule to design and test a landing pad or wrapper that protects a falling egg.",
+  "objectiveChild": "I can explain a crash with two equal and opposite forces, and design something to make it gentler.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A towel and a smooth floor",
+    "Two rubber bands of the same size",
+    "A ruler and a tape measure",
+    "Quarters and pennies",
+    "4 raw eggs and 4 zip bags",
+    "6 sheets of used paper",
+    "4 cotton balls and 2 paper cups",
+    "Tape and scissors",
+    "Balloons, a straw and string"
+  ],
+  "vocabulary": [
+    {
+      "word": "force",
+      "meaning": "A push or a pull."
+    },
+    {
+      "word": "third law",
+      "meaning": "When one thing pushes on another, the other pushes back equally hard in the opposite direction."
+    },
+    {
+      "word": "force pair",
+      "meaning": "The two equal and opposite forces between two things."
+    },
+    {
+      "word": "collision",
+      "meaning": "A crash or bump between two things."
+    },
+    {
+      "word": "newton",
+      "meaning": "The unit for force. It is about the weight of a small apple."
+    }
+  ],
+  "prerequisites": [
+    "g6-s02-l04"
+  ],
+  "checks": [
+    {
+      "id": "g6-s03-l01-c1",
+      "prompt": "Say: 'A tennis ball hits a racket. Name both forces. Which is bigger? Then why does the ball fly off and not the racket?'",
+      "lookFor": "The racket pushes the ball and the ball pushes the racket, equally hard. The ball has much less mass (and the racket is held), so its motion changes more.",
+      "ifNotYet": "Go back to the two linked rubber bands every day for a few days with a new partner: a chair, a grandparent, a door. Measure both bands every time.",
+      "standards": [
+        "MS-PS2-1"
+      ],
+      "milestone": "Uses equal and opposite forces to explain and solve a collision."
+    },
+    {
+      "id": "g6-s03-l01-c2",
+      "prompt": "Say: 'Design a bumper for a shopping cart that bumps into shins. How does it change the forces, on the shin and on the cart?'",
+      "lookFor": "Something soft that squashes, so that the stop takes longer. Both forces get smaller, and they stay equal to each other.",
+      "ifNotYet": "Drop two eggs in bags, one onto a pillow and one onto newspaper. Ask 'Which stop took longer? What did that do to the push?'",
+      "standards": [
+        "MS-PS2-1"
+      ],
+      "milestone": "Uses equal and opposite forces to explain and solve a collision."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g6-s03-l01.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Every push pushes back",
+        "instructions_parent": "Put the reading and the drawings away. In 5, check the length and direction of each arrow, and which car it is on.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "State Newton's third law in your own words.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "A swimmer pushes backward on the pool wall. What is the partner force, and which way does it point?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "You're standing still on the floor. Gravity pulls you down and the floor pushes you up. Your shoes also push on the floor. Which two of these three forces are a third-law pair?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "A bowling ball hits a pin. The ball pushes the pin with a force of 50 newtons. How hard does the pin push on the ball?",
+            "answer": "box",
+            "work": 0.4
+          },
+          {
+            "type": "problem",
+            "text": "Draw two bumper cars at the moment they collide head on, a heavy one and a light one. Add an arrow for the force on each, and write which car's motion will change more.",
+            "answer": "space",
+            "space": 1.8
+          },
+          {
+            "type": "problem",
+            "text": "Omar says, \"A rocket can't work in space because there's no air to push against.\" Explain what he's missing.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Two identical carts crash. One has a stiff metal nose and the other a nose of folded paper. In a second test, both noses are folded paper. In which test are the forces smaller, and why?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "You have to protect a phone that falls off a desk onto a tile floor. Suggest a change to the phone *or* the floor, and explain how it changes the forces on *both*.",
+            "answer": "lines",
+            "lines": 4
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Forces come in pairs. Push something, and it pushes you back just as hard.",
+        "show": [
+          {
+            "text": "push"
+          },
+          {
+            "text": "push back"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You push on a wall with 20 newtons. How hard does the wall push on you?",
+        "options": [
+          {
+            "text": "20 newtons"
+          },
+          {
+            "text": "0 newtons"
+          },
+          {
+            "text": "10 newtons"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Would you fall over if the wall didn't push back?",
+          "The two forces in a pair are always the same size."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A truck hits a parked bicycle. Which one feels the bigger force?",
+        "options": [
+          {
+            "text": "The bicycle"
+          },
+          {
+            "text": "The forces are equal"
+          },
+          {
+            "text": "The truck"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Think about the two rubber bands. Did one ever stretch more?",
+          "The damage is different. The forces are the same."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "So why does the bicycle fly away while the truck hardly slows?",
+        "options": [
+          {
+            "text": "The bicycle was pushed harder"
+          },
+          {
+            "text": "The truck pushed first"
+          },
+          {
+            "text": "The bicycle has much less mass"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "The forces are equal. What isn't equal?",
+          "The same force changes the motion of a small mass more."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What pushes a rocket forward in space?",
+        "options": [
+          {
+            "text": "The air behind it"
+          },
+          {
+            "text": "The gas that it throws out backward"
+          },
+          {
+            "text": "Nothing; it just goes"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "There's no air in space. What does the rocket push on?",
+          "The rocket pushes the gas back, and the gas pushes the rocket forward."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which would make a crash gentler for both sides?",
+        "bins": [
+          {
+            "text": "Gentler"
+          },
+          {
+            "text": "No help"
+          }
+        ],
+        "items": [
+          {
+            "text": "a foam bumper",
+            "bin": 0
+          },
+          {
+            "text": "a steel bar",
+            "bin": 1
+          },
+          {
+            "text": "a nose that crumples",
+            "bin": 0
+          },
+          {
+            "text": "a stiff wooden board",
+            "bin": 1
+          }
+        ],
+        "hints": [
+          "Which ones squash?",
+          "Squashing makes the stop take longer, so the force is smaller."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Your foot pushes backward on the ground. What is the partner force?",
+        "options": [
+          {
+            "text": "The ground pushes your foot forward"
+          },
+          {
+            "text": "Gravity pulls you down"
+          },
+          {
+            "text": "Your other foot pushes too"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Swap the words around: foot pushes ground...",
+          "...ground pushes foot, the other way."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You can find both forces in a pair!",
+        "offscreen": "Push off a wall, a pool or a chair. Say who pushes whom, both ways."
+      }
+    ]
+  }
+}

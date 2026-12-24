@@ -1,0 +1,158 @@
+{
+  "id": "g5-m08-l06",
+  "order": 6,
+  "title": "Line plot problems with more than one step",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.MD.B.2", "MP3"],
+  "objective": "Your child solves line plot problems that take two or more steps and mix fraction operations, such as finding the total rain on the light days and the heavy days and comparing them, or how much more rain would make a monthly total of 3 inches. They plan which Xs they need, choose the operations, show their work, and explain and check other people's reasoning about the data.",
+  "objectiveChild": "I can solve line plot problems with more than one step and explain my thinking.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A paper strip for the line plot",
+    "The leaf line plot from lesson 4, if you kept it",
+    "A sticky note",
+    "Index cards",
+    "Colored pencils",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "step", "meaning": "One calculation in a longer problem. The answer to one step is often used in the next."},
+    {"word": "compare", "meaning": "Find how much more or less one amount is than another, usually by subtracting."},
+    {"word": "group of Xs", "meaning": "All the Xs above one mark, or a set of marks you choose, such as every day with more than 1/4 inch of rain."},
+    {"word": "justify", "meaning": "Explain why your answer is right, with numbers, a drawing or the plot."}
+  ],
+  "prerequisites": ["g5-m08-l05", "g5-m08-l04"],
+  "checks": [
+    {
+      "id": "g5-m08-l06-c1",
+      "prompt": "Draw a line plot of rain in inches: 3 Xs at 1/8, 2 Xs at 1/4, 1 X at 1/2 and 1 X at 3/4. Say: 'What was the total rain? How much more fell on the 1/2 and 3/4 inch days together than on all the 1/8 inch days?'",
+      "lookFor": "Total: 3/8 + 4/8 + 4/8 + 6/8 = 17/8 = 2 1/8 inches. Comparison: 1 1/4 - 3/8 = 10/8 - 3/8 = 7/8 inch more.",
+      "ifNotYet": "Circle each group of Xs in a different color and write its total beside it before doing anything else. Solve one two-step plot question a day for a week, then ask again.",
+      "standards": ["5.MD.B.2"],
+      "milestone": "All checks right on one day, each with a plan and a reason."
+    },
+    {
+      "id": "g5-m08-l06-c2",
+      "prompt": "Say: 'Sam says that on this plot, the total rain on the 1/4 inch days is 1/4 inch, because they are all at 1/4. Is Sam right? Explain.'",
+      "lookFor": "No. There are 2 Xs at 1/4, so the total is 2 × 1/4 = 1/2 inch. Each X is one day, so the total counts every X.",
+      "ifNotYet": "Point to each X and say 'This day, 1/4 inch. This day, 1/4 inch.' Ask 'How much rain is that together?' Ask again on a new day.",
+      "standards": ["5.MD.B.2"],
+      "milestone": "All checks right on one day, each with a plan and a reason."
+    },
+    {
+      "id": "g5-m08-l06-c3",
+      "prompt": "Say: 'A month's rain added up to 2 7/8 inches. How much more rain would make it 3 inches? If next month gets twice as much rain, what will its total be?'",
+      "lookFor": "1/8 inch more (3 = 2 8/8). Twice as much: 2 × 2 7/8 = 4 14/8 = 5 6/8 = 5 3/4 inches.",
+      "ifNotYet": "Draw a number line from 2 to 3 in eighths and count up from 2 7/8. For the double, add 2 7/8 + 2 7/8 and trade 8 eighths for a whole. Ask again on a new day.",
+      "standards": ["5.MD.B.2"],
+      "milestone": "All checks right on one day, each with a plan and a reason."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m08-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Line plot problems with more than one step",
+        "instructions_parent": "All the problems use the bean plant data in the box. Your child makes the line plot with one X for each plant, then answers each question, showing the fraction work in the work space.",
+        "items": [
+          {"type": "info", "text": "1/2,   3/4,   5/8,   1/2,   1,   3/4,   1/2,   7/8,   3/4,   1/4", "title": "How much 10 bean plants in Wei's class garden grew in one week, in inches"},
+          {"type": "problem", "text": "Make a line plot from 0 to 1 inch, marked in eighths.", "answer": "none", "visual": [{"kind": "array", "rows": 3, "cols": 0}, {"kind": "line-plot", "from": 0, "to": 1, "denominator": 8, "xs": []}]},
+          {"type": "problem", "text": "How many plants grew more than 1/2 inch?", "answer": "box"},
+          {"type": "problem", "text": "What was the total growth of the 3/4 inch plants?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "What was the total growth of the 1/2 inch plants?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "How much more did the 3/4 inch plants grow in all than the 1/2 inch plants?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "How much more did the plant that grew most grow than the plant that grew least?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "What was the total growth of all 10 plants?", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "If the 1/2 inch and 3/4 inch plants (6 plants) had shared their total growth evenly, how much would each have grown?", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "Dmitri says the 7/8 inch plant grew 1/2 inch more than the 1/4 inch plant. Is Dmitri right? Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Next week, every plant grows twice as much as this week. What will the total growth of all 10 plants be?", "answer": "box", "work": 0.5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Plan first: which Xs do you need, and what will you do with them? Then work one step at a time. Four days of 1/8 inch rain is 4 × 1/8 inch.", "show": [{"text": "4 × 1/8 = 4/8 = 1/2"}]},
+      {
+        "type": "choose",
+        "say": "Rain fell on 4 days with 1/8 inch each. What was the total on those days?",
+        "options": [{"text": "4/32 inch"}, {"text": "1/2 inch"}, {"text": "1/32 inch"}],
+        "answer": 1,
+        "hints": [
+          "That is 4 groups of 1/8. How many eighths in all?",
+          "4/8 is the same as which simpler fraction?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "It rained 1/4 inch on each of 3 days and 1/8 inch on each of 4 days. What was the total on those 7 days?",
+        "options": [{"text": "1 1/4 inches"}, {"text": "7/12 inch"}, {"text": "1 1/2 inches"}],
+        "answer": 0,
+        "hints": [
+          "Find each group's total first: 3 × 1/4 and 4 × 1/8.",
+          "3/4 is 6/8 and 4 × 1/8 is 4/8. Add the eighths and write the answer as a mixed number."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The month's total rain was 2 7/8 inches. How much more would make 3 inches?",
+        "options": [{"text": "7/8 inch"}, {"text": "1 1/8 inches"}, {"text": "1/8 inch"}],
+        "answer": 2,
+        "hints": [
+          "Count up from 2 7/8 in eighths. How many eighths until you reach 3?",
+          "3 is the same as 2 8/8. Subtract 2 7/8."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The wettest day had 3/4 inch of rain. Another day had 3/8 inch. How much more rain fell on the wettest day?",
+        "options": [{"text": "1/8 inch"}, {"text": "1 1/8 inches"}, {"text": "3/8 inch"}],
+        "answer": 2,
+        "hints": [
+          "Write 3/4 in eighths first.",
+          "Subtract 3/8 from 6/8."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy adds two rain days: 1/4 inch and 3/8 inch. Teddy gets 4/12 inch. What is the right total?",
+        "options": [{"text": "4/12 inch, Teddy is right"}, {"text": "5/8 inch"}, {"text": "4/8 inch"}],
+        "answer": 1,
+        "hints": [
+          "Can you add fourths and eighths without renaming? Write 1/4 in eighths.",
+          "1/4 is 2/8. Add 2 eighths and 3 eighths."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Over 6 days, 18 eighths of an inch of rain fell. If every day had the same amount, how many eighths fell each day?",
+        "a": 18,
+        "b": 6,
+        "op": "÷",
+        "options": [3, 12, 24],
+        "answer": 3,
+        "hints": [
+          "Share 18 eighths among 6 days, one at a time.",
+          "How many groups of 6 are in 18?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these rain amounts in order from least to most.",
+        "items": [{"text": "1/8 inch"}, {"text": "1/4 inch"}, {"text": "3/8 inch"}, {"text": "1/2 inch"}, {"text": "3/4 inch"}],
+        "hints": [
+          "Write every amount in eighths.",
+          "1/4 is 2/8, 1/2 is 4/8 and 3/4 is 6/8. Now order by the number of eighths."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You planned and solved line plot problems with more than one step.",
+        "offscreen": "Look at a weather report with a grown-up and write down the rain for each day of a week. Make a line plot and find the week's total."
+      }
+    ]
+  }
+}

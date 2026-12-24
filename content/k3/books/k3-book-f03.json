@@ -1,0 +1,22 @@
+{
+  "id": "k3-book-f03",
+  "unit": "k3-f03",
+  "title": "The Fat Cat",
+  "decodable_patterns": ["CVC short a (fat, cat, sat, had, nap, rat, hat, tan, tap, ran, bam)", "Names with short a (Pat, Nat)", "single consonants"],
+  "sight_words": ["I", "a", "the", "see"],
+  "pages": [
+    {"text": "I see a fat cat. Pat the cat sat.", "picture_idea": "Pat, a big round orange cat, sitting in the sun and smiling.", "picture": "cat"},
+    {"text": "Pat had a nap. Nap, Pat, nap!", "picture_idea": "Pat curled up asleep on a mat, with Z's floating above.", "picture": "nap"},
+    {"text": "I see a rat. Nat the rat had a hat.", "picture_idea": "Nat, a little gray rat, peeking out from behind a box in a tan hat.", "picture": "rat"},
+    {"text": "Nat had a tan hat. Tap, tap, tap! Nat ran.", "picture_idea": "Nat tiptoeing past sleeping Pat, with little tap marks under the feet.", "picture": "hat"},
+    {"text": "Bam! Nat ran at Pat.", "picture_idea": "Nat bumping right into Pat's round tummy. The tan hat flies up in the air."},
+    {"text": "Pat sat. Pat had the hat!", "picture_idea": "Pat sitting up, surprised, with the tan hat landing on Pat's head."},
+    {"text": "Nat ran. Pat ran. Pat had the hat!", "picture_idea": "Nat chasing Pat around the yard. Pat is still wearing the hat."},
+    {"text": "Pat had the hat. Pat had a nap!", "picture_idea": "Pat asleep again, wearing Nat's tan hat, while Nat laughs. Over the fence, a big pink snout covered in mud peeks up and sniffs.", "picture": "cat"}
+  ],
+  "questions": [
+    "Who had a nap at the start of the story? Who had a hat?",
+    "How did Pat get the hat? Show me the page that tells you.",
+    "Look at the last picture. Who do you think is peeking over the fence? What makes you think so?"
+  ]
+}

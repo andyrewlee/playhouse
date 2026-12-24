@@ -1,0 +1,24 @@
+{
+	"name": "@playhouse/family",
+	"version": "1.0.0",
+	"private": true,
+	"description": "One family's kids and their own versions of the course: the rules for changing it, and the MCP tools a parent's agent uses.",
+	"type": "module",
+	"sideEffects": false,
+	"exports": {
+		"./*": "./src/*.ts"
+	},
+	"scripts": {
+		"test": "bun test",
+		"typecheck": "effect-tsgo tsc --noEmit"
+	},
+	"dependencies": {
+		"@playhouse/content": "workspace:*",
+		"@playhouse/curriculum": "workspace:*",
+		"effect": "catalog:"
+	},
+	"devDependencies": {
+		"@playhouse/printables": "workspace:*",
+		"@types/bun": "catalog:"
+	}
+}

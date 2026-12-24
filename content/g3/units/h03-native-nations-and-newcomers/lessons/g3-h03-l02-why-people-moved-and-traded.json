@@ -1,0 +1,135 @@
+{
+  "id": "g3-h03-l02",
+  "order": 2,
+  "title": "Why people moved and traded",
+  "strand": "history",
+  "domain": "Geography",
+  "standards": ["D2.Geo.8.3-5", "D2.Geo.7.3-5"],
+  "objective": "Your child explains how water, soil, animals and stone shaped where Native nations settled and moved, and why goods traveled across North America long before Europeans came.",
+  "objectiveChild": "I can explain why people settled or moved where they did, and why they traded.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "A map of the United States with rivers and states",
+    "6 small objects: a shell or button, a penny, a black bead, a bit of foil, a dry bean, a scrap of cloth",
+    "About 1 meter of string, and tape",
+    "15 pennies, 15 dry beans and 15 buttons",
+    "4 paper plates",
+    "A die",
+    "Paper, a pencil and crayons"
+  ],
+  "vocabulary": [
+    { "word": "resource", "meaning": "Something from nature that people use, such as water, soil or stone." },
+    { "word": "settle", "meaning": "To make a home in a place and stay there." },
+    { "word": "trade", "meaning": "To swap or sell goods with other people." },
+    { "word": "earth lodge", "meaning": "A large, round house with a wooden frame covered in earth." },
+    { "word": "ancestor", "meaning": "A person in your family who lived long before you." }
+  ],
+  "prerequisites": ["g3-h03-l01"],
+  "checks": [
+    {
+      "id": "g3-h03-l02-c1",
+      "prompt": "Say: 'Some people built towns by a river. Others moved across the grassland. Tell me what was in each place that explains it.'",
+      "lookFor": "River soil and water let people farm, so they stayed. Bison move, so the people who hunted them moved too.",
+      "ifNotYet": "Draw the river and the grassland again and place food on each: corn in the soil, bison on the grass. Ask 'Which food stays still?'",
+      "standards": ["D2.Geo.8.3-5"],
+      "milestone": "Explains how resources shape where people settle and how they move."
+    },
+    {
+      "id": "g3-h03-l02-c2",
+      "prompt": "Put a shell and a dry bean on a map, far apart. Say: 'Tell me how and why the shell might end up where the bean is.'",
+      "lookFor": "People in each place had something the other lacked, so goods were carried or passed from group to group along rivers and paths.",
+      "ifNotYet": "Play Four Towns. After each swap ask 'Why did you want that? Why did I give it up?'",
+      "standards": ["D2.Geo.7.3-5"],
+      "milestone": "Explains why goods, people and ideas move from place to place."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-h03-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Why people moved and traded",
+        "instructions_parent": "Put the map with strings and the passage away first. The map for 3 is on the page and is made up. In 8, check that each place has something different.",
+        "items": [
+          { "type": "problem", "text": "Why do people often settle near a river? Give two reasons.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What did the Mandan and Hidatsa have a lot of, that other nations wanted?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Look at the map. Put an X where you would start a farming village. Give two reasons.", "answer": "lines", "lines": 2, "visual": { "kind": "figure", "width": 6, "height": 2.4, "shapes": [
+            { "rect": [0, 0, 6, 2.4], "fill": "#f1ead2" },
+            { "line": [2.9, 0, 2.7, 0.6], "stroke": "#3b82b5", "width": 9 }, { "line": [2.7, 0.6, 3.1, 1.3], "stroke": "#3b82b5", "width": 9 }, { "line": [3.1, 1.3, 2.9, 2.4], "stroke": "#3b82b5", "width": 9 },
+            { "circle": [2.35, 1.0, 0.1], "fill": "#7da36b" }, { "circle": [2.4, 1.75, 0.1], "fill": "#7da36b" }, { "circle": [2.3, 0.35, 0.1], "fill": "#7da36b" },
+            { "circle": [3.35, 0.6, 0.1], "fill": "#7da36b" }, { "circle": [3.55, 1.25, 0.1], "fill": "#7da36b" }, { "circle": [3.4, 2.0, 0.1], "fill": "#7da36b" },
+            { "poly": [4.7, 1.0, 5.2, 1.8, 5.7, 1.0], "fill": "gray" },
+            { "text": "dry, rocky hill", "at": [5.2, 0.8], "size": 9, "align": "center" },
+            { "text": "wide grassland", "at": [1.0, 1.3], "size": 9, "align": "center" },
+            { "text": "river", "at": [3.22, 0.2], "size": 9 },
+            { "text": "trees", "at": [3.72, 1.55], "size": 9 }
+          ] } },
+          { "type": "problem", "text": "Shells from the Pacific Ocean were found in towns on the Missouri River. Name two ways they could have got there.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why would two villages that both grow corn have little to trade?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Did trade in North America begin when Europeans came? Explain.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "The river near a town dries up, and doesn't come back. What might the people do? What might happen to their market?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Draw a map with three made-up places that trade with each other. Show what each has a lot of, and use arrows to show what moves where.", "answer": "space", "space": 2.2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "People live near what they need, and they trade for what they lack.", "show": [{ "text": "water and soil" }, { "text": "animals" }, { "text": "stone and shells" }] },
+      {
+        "type": "choose",
+        "say": "You want to start a farming village. Which place is best?",
+        "options": [{ "text": "a high, rocky peak" }, { "text": "high ground beside a river with soft soil" }, { "text": "the middle of a dry plain" }],
+        "answer": 1,
+        "hints": ["What do plants need?", "You want water close, but you don't want your house to flood."]
+      },
+      {
+        "type": "place",
+        "say": "Each stone or shell came from one place. Match them.",
+        "items": [{ "text": "ocean shells" }, { "text": "copper" }, { "text": "black volcanic glass" }],
+        "spots": [{ "text": "Lake Superior" }, { "text": "Yellowstone" }, { "text": "the seacoast" }],
+        "answer": [2, 0, 1],
+        "hints": ["Which one was once the home of a sea animal?", "Yellowstone has volcanoes. What do volcanoes make?"]
+      },
+      {
+        "type": "choose",
+        "say": "Bison hunters had meat and hides. Mandan farmers had corn. Why did they trade?",
+        "options": [{ "text": "They both had too much corn" }, { "text": "A king told them to" }, { "text": "Each had something the other wanted" }],
+        "answer": 2,
+        "hints": ["What was missing from each group's dinner?", "Would you swap for something you already have?"]
+      },
+      {
+        "type": "sort",
+        "say": "Is it a reason to stay in one place, or a reason to move?",
+        "bins": [{ "text": "Reason to stay" }, { "text": "Reason to move" }],
+        "items": [
+          { "text": "rich garden soil", "bin": 0 },
+          { "text": "the bison have gone north", "bin": 1 },
+          { "text": "the spring has dried up", "bin": 1 },
+          { "text": "a big store of dried corn", "bin": 0 }
+        ],
+        "hints": ["Does your food stay still, or does it walk?", "Could you carry this with you? Could you live without it?"]
+      },
+      {
+        "type": "choose",
+        "say": "Shark teeth were found in 2,000-year-old earthworks in Ohio. What can we be sure of?",
+        "options": [
+          { "text": "Goods moved a long way" },
+          { "text": "One man walked to the sea and back" },
+          { "text": "Sharks lived in the rivers of Ohio" }
+        ],
+        "answer": 0,
+        "hints": ["Which answer is true whether people traveled or traded?", "We don't know who carried them. What do we know?"]
+      },
+      {
+        "type": "choose",
+        "say": "French traders reached the Mandan towns in the 1700s. What did they find?",
+        "options": [{ "text": "empty land" }, { "text": "a market that was already busy" }, { "text": "people who had never traded" }],
+        "answer": 1,
+        "hints": ["Where did the shells and volcanic glass in the towns come from?", "Other nations had been coming for corn for a long time."]
+      },
+      { "type": "done", "say": "You can explain why people settle, move and trade.", "offscreen": "Find something at home that came from far away. Tell someone how you think it got here." }
+    ]
+  }
+}

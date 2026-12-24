@@ -1,0 +1,141 @@
+{
+  "id": "k3-f08",
+  "number": 18,
+  "title": "Changing Sounds",
+  "theme": "Phonics and Word Reading",
+  "weeks": [23, 24, 25, 26],
+  "lessons": ["k3-f08-l01", "k3-f08-l02", "k3-f08-l03", "k3-f08-l04", "k3-f08-l05", "k3-f08-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "k3-f08-check-01",
+      "prompt": "Show the word cards one at a time. 'Read this word. You can say the sounds and then say it fast.'",
+      "lookFor": "hop, bed, rug, fix, cap.",
+      "ifNotYet": "Revisit k3-f08-l01, k3-f01-l03, k3-f03-l01, k3-f03-l02, k3-f03-l06, k3-f04-l01, k3-f04-l02, k3-f04-l06, k3-f05-l01, k3-f05-l02, k3-f05-l06, k3-f06-l01, k3-f06-l02, k3-f06-l06, k3-f07-l01, k3-f07-l02, k3-f07-l06. Play: Build and read words with letter tiles (k3-pr-letter-tiles), vowels in red; change only the vowel. Read word cards (k3-pr-word-cards) for the vowel that's wobbly, then match them to picture cards. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.3.b"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f08-l01"]
+    },
+    {
+      "id": "k3-f08-check-03",
+      "prompt": "Out loud, no letters: 'Say mat. Now change /m/ to /s/.' Then 'Say pig. Change /p/ to /w/.'",
+      "lookFor": "Sat; wig.",
+      "ifNotYet": "Revisit k3-f08-l02, k3-f08-l03, k3-f08-l04. Play: Word chains out loud: cat, hat, hit, hip, ship. Change one sound each time. Magic sound: 'Say it. Now add /s/ to the front: it, sit.' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.2.e"],
+      "milestone": "Secure (mastered): 5 or more of 6 points, with no item at 0 (about 80%). Developing: 3 to 4 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-f08-l02", "k3-f08-l03", "k3-f08-l04"]
+    },
+    {
+      "id": "k3-f08-check-06",
+      "prompt": "With tiles, make cat. Your child reads it. Change one tile at a time to make cot, cut, hut; they read each.",
+      "lookFor": "cat, cot, cut, hut.",
+      "ifNotYet": "Revisit k3-f08-l03, k3-f04-l02, k3-f05-l02, k3-f06-l02, k3-f07-l02. Play: Word pairs: build cap, then change one tile to make cup; 'What letter changed? What sound?' Sort word cards (k3-pr-word-cards) that differ by one letter (pin, pan, pen). Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.3.d"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f08-l03"]
+    },
+    {
+      "id": "k3-f08-check-08",
+      "prompt": "Show the sight word cards one at a time, quickly. 'Read these snap words as fast as you can!'",
+      "lookFor": "play, little, down, was, come, here, said, you. Note any word your child misses or sounds out slowly; practice those.",
+      "ifNotYet": "Revisit k3-f08-l05, k3-f03-l03, k3-f04-l03, k3-f05-l03, k3-f06-l03, k3-f07-l03. Play: Sight word cards (k3-pr-sight-word-cards): 3 to 5 cards a day, look, say, spell, say again; play sight word bingo. Find the sight word on a book page; your child reads it every time it shows up. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.3.c"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f08-l05"]
+    },
+    {
+      "id": "k3-f08-check-10",
+      "prompt": "Write 'The little dog was in the mud.' 'Read it.' Then: 'Where was the little dog?'",
+      "lookFor": "Reads it; 'in the mud'.",
+      "ifNotYet": "Revisit k3-f08-l06, k3-f03-l05, k3-f04-l05, k3-f05-l05, k3-f06-l05, k3-f07-l05. Play: Reread the decodable mini-books (k3-pr-decodable-books): first to figure out the words, then again smoothly, then talk about the story. Read the same short page three days in a row; your child reads it to someone new each time. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.4"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f08-l06"]
+    },
+    {
+      "id": "k3-f08-check-02",
+      "prompt": "Show the word cards one at a time. 'Read this word. You can say the sounds and then say it fast.'",
+      "lookFor": "jet, sun, pig, mop, van.",
+      "ifNotYet": "Revisit k3-f08-l01, k3-f01-l03, k3-f03-l01, k3-f03-l02, k3-f03-l06, k3-f04-l01, k3-f04-l02, k3-f04-l06, k3-f05-l01, k3-f05-l02, k3-f05-l06, k3-f06-l01, k3-f06-l02, k3-f06-l06, k3-f07-l01, k3-f07-l02, k3-f07-l06. Play: Build and read words with letter tiles (k3-pr-letter-tiles), vowels in red; change only the vowel. Read word cards (k3-pr-word-cards) for the vowel that's wobbly, then match them to picture cards. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.3.b"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f08-l01"]
+    },
+    {
+      "id": "k3-f08-check-04",
+      "prompt": "'Say cat. Change /a/ to /u/.' Then 'Say hop. Change /p/ to /t/.'",
+      "lookFor": "Cut; hot.",
+      "ifNotYet": "Revisit k3-f08-l02, k3-f08-l03, k3-f08-l04. Play: Word chains out loud: cat, hat, hit, hip, ship. Change one sound each time. Magic sound: 'Say it. Now add /s/ to the front: it, sit.' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.2.e"],
+      "milestone": "Secure (mastered): 5 or more of 6 points, with no item at 0 (about 80%). Developing: 3 to 4 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-f08-l02", "k3-f08-l03", "k3-f08-l04"]
+    },
+    {
+      "id": "k3-f08-check-07",
+      "prompt": "Show pen, then pet. 'Read both. Which letter changed? What sound does it make now?'",
+      "lookFor": "pen, pet; n changed to t, /t/.",
+      "ifNotYet": "Revisit k3-f08-l03, k3-f04-l02, k3-f05-l02, k3-f06-l02, k3-f07-l02. Play: Word pairs: build cap, then change one tile to make cup; 'What letter changed? What sound?' Sort word cards (k3-pr-word-cards) that differ by one letter (pin, pan, pen). Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.3.d"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f08-l03"]
+    },
+    {
+      "id": "k3-f08-check-09",
+      "prompt": "Lay out the cards was, play, down. 'Point to the word ... was.'",
+      "lookFor": "was.",
+      "ifNotYet": "Revisit k3-f08-l05, k3-f03-l03, k3-f04-l03, k3-f05-l03, k3-f06-l03, k3-f07-l03. Play: Sight word cards (k3-pr-sight-word-cards): 3 to 5 cards a day, look, say, spell, say again; play sight word bingo. Find the sight word on a book page; your child reads it every time it shows up. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.3.c"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f08-l05"]
+    },
+    {
+      "id": "k3-f08-check-11",
+      "prompt": "Write 'The fox ran up and down. Can the fox get the hen?' 'Read it.' Then: 'What did the fox do? What do you think: can he get the hen?'",
+      "lookFor": "Reads it; 'ran up and down'; any sensible prediction.",
+      "ifNotYet": "Revisit k3-f08-l06, k3-f03-l05, k3-f04-l05, k3-f05-l05, k3-f06-l05, k3-f07-l05. Play: Reread the decodable mini-books (k3-pr-decodable-books): first to figure out the words, then again smoothly, then talk about the story. Read the same short page three days in a row; your child reads it to someone new each time. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.4"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f08-l06"]
+    },
+    {
+      "id": "k3-f08-check-05",
+      "prompt": "'Say an. Add /k/ to the start.' Then 'Say it. Add /s/ to the start.'",
+      "lookFor": "Can; sit.",
+      "ifNotYet": "Revisit k3-f08-l02, k3-f08-l03, k3-f08-l04. Play: Word chains out loud: cat, hat, hit, hip, ship. Change one sound each time. Magic sound: 'Say it. Now add /s/ to the front: it, sit.' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.2.e"],
+      "milestone": "Secure (mastered): 5 or more of 6 points, with no item at 0 (about 80%). Developing: 3 to 4 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-f08-l02", "k3-f08-l03", "k3-f08-l04"]
+    },
+    {
+      "id": "k3-f08-check-m1",
+      "prompt": "'Say hot. Change the /o/ to /i/. What word now?' Then show the card hit. 'Read it. What sound does the i make?'",
+      "lookFor": "hit; reads hit; the short i sound. Does your child hear that only the middle sound changed?",
+      "ifNotYet": "Revisit k3-f08-l01, k3-f08-l02, k3-f08-l03, k3-f08-l04. Play: Change and check: change one sound out loud, then build the new word with tiles and read it. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["RF.K.2.e", "RF.K.3.b"],
+      "lessons": ["k3-f08-l01", "k3-f08-l02", "k3-f08-l03", "k3-f08-l04"]
+    },
+    {
+      "id": "k3-f08-check-m2",
+      "prompt": "Write 'The fox was little. It can play.' 'Read it. What can the fox do?'",
+      "lookFor": "Reads it; play. Does your child read was, little and play at a glance?",
+      "ifNotYet": "Revisit k3-f08-l05, k3-f08-l06. Play: Sight word stories: write two short sentences with this unit's sight words for your child to read at bedtime. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["RF.K.3.c", "RF.K.4"],
+      "lessons": ["k3-f08-l05", "k3-f08-l06"]
+    }
+  ],
+  "manipulativePdfs": [
+    "printables/pdf/k3-pr-letter-tiles.pdf",
+    "printables/pdf/k3-pr-word-cards.pdf",
+    "printables/pdf/k3-pr-alphabet-chart.pdf",
+    "printables/pdf/k3-pr-picture-cards.pdf",
+    "printables/pdf/k3-pr-sound-boxes.pdf",
+    "printables/pdf/k3-pr-sight-word-cards.pdf",
+    "printables/pdf/k3-pr-sentence-builder.pdf",
+    "printables/pdf/k3-pr-decodable-books.pdf",
+    "printables/pdf/k3-pr-story-map.pdf"
+  ]
+}

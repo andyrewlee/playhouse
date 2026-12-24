@@ -1,0 +1,102 @@
+{
+  "id": "g2-f02",
+  "number": 21,
+  "title": "Prefixes, suffixes and tricky words",
+  "theme": "Reading long words by finding the prefix, the base word and the suffix, letters and teams that make two sounds, and second grade tricky words",
+  "lessons": ["g2-f02-l01", "g2-f02-l02", "g2-f02-l03", "g2-f02-l04", "g2-f02-l05", "g2-f02-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g2-f02-check-01",
+      "prompt": "Write in a column: unlock, retell, unsafe, refill. 'Read these words to me. What is the base word in each?'",
+      "lookFor": "Reads all four as smooth words and names lock, tell, safe and fill.",
+      "ifNotYet": "Revisit g2-f02-l01. Play Prefix Pile-Up with the base word cards and the un- and re- cards for about a week, 5 minutes on most days, then redo this standard's items on a new day.",
+      "standards": ["RF.2.3.d"],
+      "milestone": "Secure: at least three of the four RF.2.3.d items right without a hint. Developing: two right, or right after a hint. Not yet: one or none right.",
+      "lessons": ["g2-f02-l01"]
+    },
+    {
+      "id": "g2-f02-check-02",
+      "prompt": "Write in a column: cent, cup, gem, gum, city, giant. 'Read these words to me.'",
+      "lookFor": "Reads all six, with soft c in cent and city, hard c in cup, soft g in gem and giant, and hard g in gum.",
+      "ifNotYet": "Revisit g2-f02-l05. Play Soft or hard with the cat, city, go and gem sheets for about a week, 5 minutes on most days, then redo this standard's items on a new day.",
+      "standards": ["RF.2.3.e"],
+      "milestone": "Secure: both RF.2.3.e items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-f02-l05"]
+    },
+    {
+      "id": "g2-f02-check-03",
+      "prompt": "Write in a column: could, friend, does, because, laugh. 'Read these words to me.'",
+      "lookFor": "Reads 5 of 5 quickly, without sounding out letter by letter.",
+      "ifNotYet": "Revisit g2-f02-l06. Play Heart word hide and seek with the tricky word cards for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.2.3.f"],
+      "milestone": "Secure: both RF.2.3.f items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-f02-l06"]
+    },
+    {
+      "id": "g2-f02-check-04",
+      "prompt": "Write in a column: dislike, misread, preheat, disagree. 'Read these words to me. What does the prefix in each one mean?'",
+      "lookFor": "Reads all four, and says dis- means not, mis- means wrong and pre- means before.",
+      "ifNotYet": "Revisit g2-f02-l02. Play Prefix match with the base word cards and the dis-, mis- and pre- cards for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.2.3.d"],
+      "milestone": "Secure: at least three of the four RF.2.3.d items right without a hint. Developing: two right, or right after a hint. Not yet: one or none right.",
+      "lessons": ["g2-f02-l02"]
+    },
+    {
+      "id": "g2-f02-check-05",
+      "prompt": "Write in a column: helpful, careless, slowly, painter. 'Read these words to me. What is the base word in each?'",
+      "lookFor": "Reads all four and names help, care, slow and paint.",
+      "ifNotYet": "Revisit g2-f02-l03. Play Suffix switch with the base word cards and the -ful, -less, -ly and -er cards for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.2.3.d"],
+      "milestone": "Secure: at least three of the four RF.2.3.d items right without a hint. Developing: two right, or right after a hint. Not yet: one or none right.",
+      "lessons": ["g2-f02-l03"]
+    },
+    {
+      "id": "g2-f02-check-06",
+      "prompt": "Write in a column: seat, bread, my, happy, girl. 'Read these words to me.'",
+      "lookFor": "Reads all five: long e in seat, short e in bread, long i in my, long e for the y in happy, and hard g in girl.",
+      "ifNotYet": "Revisit g2-f02-l05. Play Seat or bread with ea word cards, and sort y words into one-syllable and longer words, for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.2.3.e"],
+      "milestone": "Secure: both RF.2.3.e items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-f02-l05"]
+    },
+    {
+      "id": "g2-f02-check-07",
+      "prompt": "Write in a column: would, should, been, again, once. 'Read these words to me. Point to the heart part of one.'",
+      "lookFor": "Reads all five and points to a heart part, such as the o, u and l in would or the ai in again.",
+      "ifNotYet": "Revisit g2-f02-l06. Make heart cards for the tricky words, drawing a heart over the heart part, and read them each morning for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.2.3.f"],
+      "milestone": "Secure: both RF.2.3.f items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-f02-l06"]
+    },
+    {
+      "id": "g2-f02-check-08",
+      "prompt": "Write in a column: hopping, hoping, baked, cried. 'Read these words to me. What is the base word in each?'",
+      "lookFor": "Reads all four correctly and names hop, hope, bake and cry.",
+      "ifNotYet": "Revisit g2-f02-l04. Play Base word detectives with changed word cards for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.2.3.d"],
+      "milestone": "Secure: at least three of the four RF.2.3.d items right without a hint. Developing: two right, or right after a hint. Not yet: one or none right.",
+      "lessons": ["g2-f02-l04"]
+    },
+    {
+      "id": "g2-f02-check-m1",
+      "prompt": "Write: 'My friend was careful, but he could not unlock the door.' 'Read this sentence to me.'",
+      "lookFor": "Every word read correctly: friend and could read as tricky words, and careful and unlock read by finding the base word.",
+      "ifNotYet": "Revisit g2-f02-l06, g2-f02-l01 and g2-f02-l03. Write a short sentence a day with one tricky word and one prefix or suffix word, such as 'Would you unpack?' or 'My friend is helpful.' Your child finds the tricky word and the base word first, then reads. Play for about a week, then try the mixed item again on a new day.",
+      "standards": ["RF.2.3.f", "RF.2.3.d"],
+      "lessons": ["g2-f02-l06", "g2-f02-l01", "g2-f02-l03"]
+    },
+    {
+      "id": "g2-f02-check-m2",
+      "prompt": "Write: 'The city bus stopped, and the happy baby cried.' 'Read this sentence to me. What is the base word in stopped and in cried?'",
+      "lookFor": "Every word read correctly, with soft c in city and long e for the y in happy and baby, and stop and cry named as the base words.",
+      "ifNotYet": "Revisit g2-f02-l05 and g2-f02-l04. Read The Rainy Day Picnic a little each day, and stop at words like Ginger, rice, hopping and dropped to name the sound or the base word. Play for about a week, then try the mixed item again on a new day.",
+      "standards": ["RF.2.3.e", "RF.2.3.d"],
+      "lessons": ["g2-f02-l05", "g2-f02-l04"]
+    }
+  ]
+}

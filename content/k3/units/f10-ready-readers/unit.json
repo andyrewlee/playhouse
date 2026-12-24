@@ -1,0 +1,168 @@
+{
+  "id": "k3-f10",
+  "number": 20,
+  "title": "Ready Readers",
+  "theme": "Phonics and Word Reading",
+  "weeks": [29, 30, 31, 32, 33],
+  "lessons": [
+    "k3-f10-l01",
+    "k3-f10-l02",
+    "k3-f10-l03",
+    "k3-f10-l04",
+    "k3-f10-l05",
+    "k3-f10-l06",
+    "k3-f10-l07"
+  ],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "k3-f10-check-01",
+      "prompt": "Show tiles sh, ch, th. 'Two letters, one sound. What sound does each make?'",
+      "lookFor": "/sh/, /ch/, /th/.",
+      "ifNotYet": "Revisit k3-f10-l01, k3-f10-l02, k3-f02-l02, k3-f03-l05. Play: Team tiles: slide the s and h tiles apart and say /s/ /h/, then together and say /sh/; do the same with ch and th, then build ship, chip and thin. Voice-print match: write a short sentence, read it while your child points to each word; then they point while you read. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.1.b"],
+      "milestone": "Secure (mastered): 8 or more of 10 points, with no item at 0 (about 80%). Developing: 5 to 7 points, or any item at 0. Not yet: fewer than 5 points.",
+      "lessons": ["k3-f10-l01", "k3-f10-l02"]
+    },
+    {
+      "id": "k3-f10-check-04",
+      "prompt": "'Say shop. How many sounds do you hear? Now build it with tiles. How many letters? Which two letters make one sound?'",
+      "lookFor": "3 sounds, 4 letters; s and h make /sh/.",
+      "ifNotYet": "Revisit k3-f10-l01, k3-f10-l02, k3-f02-l02, k3-f03-l05. Play: Team tiles: slide the s and h tiles apart and say /s/ /h/, then together and say /sh/; do the same with ch and th, then build ship, chip and thin. Voice-print match: write a short sentence, read it while your child points to each word; then they point while you read. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.1.b"],
+      "milestone": "Secure (mastered): 8 or more of 10 points, with no item at 0 (about 80%). Developing: 5 to 7 points, or any item at 0. Not yet: fewer than 5 points.",
+      "lessons": ["k3-f10-l01", "k3-f10-l02"]
+    },
+    {
+      "id": "k3-f10-check-06",
+      "prompt": "Show the sight word cards one at a time, quickly. 'Read these snap words as fast as you can!'",
+      "lookFor": "where, do, one, two, three, with, she, they, are, what. Note any word they miss or sound out slowly; practice those.",
+      "ifNotYet": "Revisit k3-f10-l03, k3-f10-l07, k3-f03-l03, k3-f04-l03, k3-f05-l03, k3-f06-l03, k3-f07-l03, k3-f08-l05, k3-f09-l05. Play: Sight word cards (k3-pr-sight-word-cards): 3 to 5 cards a day, look, say, spell, say again; play sight word bingo. Find the sight word on a book page; your child reads it every time it shows up. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.3.c"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f10-l03", "k3-f10-l07"]
+    },
+    {
+      "id": "k3-f10-check-08",
+      "prompt": "Write 'Where is the fish? The fish is in the dish!' 'Read it.' Then: 'Where is the fish?'",
+      "lookFor": "Reads it; 'in the dish'.",
+      "ifNotYet": "Revisit k3-f10-l04, k3-f10-l06, k3-f10-l07, k3-f03-l05, k3-f04-l05, k3-f05-l05, k3-f06-l05, k3-f07-l05, k3-f08-l06, k3-f09-l06. Play: Reread the decodable mini-books (k3-pr-decodable-books): first to figure out the words, then again smoothly, then talk about the story. Read the same short page three days in a row; your child reads it to someone new each time. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.4"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f10-l04", "k3-f10-l06", "k3-f10-l07"]
+    },
+    {
+      "id": "k3-f10-check-10",
+      "prompt": "'One cat, two...? One box, two...? One bus, two...? One dog, two...?'",
+      "lookFor": "Cats, boxes, buses, dogs.",
+      "ifNotYet": "Revisit k3-f10-l05. Play: One and more: 'One cat, two...?' with toys; include -es words (box, boxes; dish, dishes). Plural I-spy: 'I spy two ___.' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.1.c"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f10-l05"]
+    },
+    {
+      "id": "k3-f10-check-12",
+      "prompt": "Show cat and cats. 'Read both. What does the s tell you?'",
+      "lookFor": "cat, cats; the s means more than one.",
+      "ifNotYet": "Revisit k3-f10-l05. Play: Word part play: happy/unhappy, tie/untie, do/redo, help/helpful, fear/fearless; 'What does the part change?' -s and -ed listening: 'Is it one or more? Now or yesterday?' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.4.b"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f10-l05"]
+    },
+    {
+      "id": "k3-f10-check-02",
+      "prompt": "Show the word cards one at a time. 'Read this word. You can say the sounds and then say it fast.'",
+      "lookFor": "ship, chin, thin, fish, bath.",
+      "ifNotYet": "Revisit k3-f10-l01, k3-f10-l02, k3-f02-l02, k3-f03-l05. Play: Team tiles: slide the s and h tiles apart and say /s/ /h/, then together and say /sh/; do the same with ch and th, then build ship, chip and thin. Voice-print match: write a short sentence, read it while your child points to each word; then they point while you read. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.1.b"],
+      "milestone": "Secure (mastered): 8 or more of 10 points, with no item at 0 (about 80%). Developing: 5 to 7 points, or any item at 0. Not yet: fewer than 5 points.",
+      "lessons": ["k3-f10-l01", "k3-f10-l02"]
+    },
+    {
+      "id": "k3-f10-check-05",
+      "prompt": "'Build chop.' Then: 'Now change it to shop. What did you change?'",
+      "lookFor": "ch-o-p; swaps ch for sh.",
+      "ifNotYet": "Revisit k3-f10-l01, k3-f10-l02, k3-f02-l02, k3-f03-l05. Play: Team tiles: slide the s and h tiles apart and say /s/ /h/, then together and say /sh/; do the same with ch and th, then build ship, chip and thin. Voice-print match: write a short sentence, read it while your child points to each word; then they point while you read. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.1.b"],
+      "milestone": "Secure (mastered): 8 or more of 10 points, with no item at 0 (about 80%). Developing: 5 to 7 points, or any item at 0. Not yet: fewer than 5 points.",
+      "lessons": ["k3-f10-l01", "k3-f10-l02"]
+    },
+    {
+      "id": "k3-f10-check-07",
+      "prompt": "Sight word bingo: call 'do', 'with', 'where', 'two'. Your child covers each one on their bingo board.",
+      "lookFor": "Covers do, with, where, two.",
+      "ifNotYet": "Revisit k3-f10-l03, k3-f10-l07, k3-f03-l03, k3-f04-l03, k3-f05-l03, k3-f06-l03, k3-f07-l03, k3-f08-l05, k3-f09-l05. Play: Sight word cards (k3-pr-sight-word-cards): 3 to 5 cards a day, look, say, spell, say again; play sight word bingo. Find the sight word on a book page; your child reads it every time it shows up. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.3.c"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f10-l03", "k3-f10-l07"]
+    },
+    {
+      "id": "k3-f10-check-09",
+      "prompt": "Write 'I see two red ships. Do you like ships?' Your child reads it once, then again 'like a storyteller'. Ask: 'How many ships?'",
+      "lookFor": "Reads it; second reading smoother with a question voice; 'two'.",
+      "ifNotYet": "Revisit k3-f10-l04, k3-f10-l06, k3-f10-l07, k3-f03-l05, k3-f04-l05, k3-f05-l05, k3-f06-l05, k3-f07-l05, k3-f08-l06, k3-f09-l06. Play: Reread the decodable mini-books (k3-pr-decodable-books): first to figure out the words, then again smoothly, then talk about the story. Read the same short page three days in a row; your child reads it to someone new each time. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.4"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f10-l04", "k3-f10-l06", "k3-f10-l07"]
+    },
+    {
+      "id": "k3-f10-check-11",
+      "prompt": "Show 1 cup, then 3 cups. 'Tell me about these.' Then the boxes.",
+      "lookFor": "'One cup, three cups'; 'one box, two boxes'.",
+      "ifNotYet": "Revisit k3-f10-l05. Play: One and more: 'One cat, two...?' with toys; include -es words (box, boxes; dish, dishes). Plural I-spy: 'I spy two ___.' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.1.c"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f10-l05"]
+    },
+    {
+      "id": "k3-f10-check-13",
+      "prompt": "Write 'I see a pig.' and 'I see pigs.' 'Read both. Which one has more than one pig? How do you know?'",
+      "lookFor": "The second; it says pigs with an s.",
+      "ifNotYet": "Revisit k3-f10-l05. Play: Word part play: happy/unhappy, tie/untie, do/redo, help/helpful, fear/fearless; 'What does the part change?' -s and -ed listening: 'Is it one or more? Now or yesterday?' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.4.b"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f10-l05"]
+    },
+    {
+      "id": "k3-f10-check-03",
+      "prompt": "Show the word cards chip and ship, then thin and tin. 'Read each pair. Which letters are different? What sound do they make?'",
+      "lookFor": "chip and ship: ch and sh, /ch/ and /sh/. thin and tin: the h teams up with t to make /th/.",
+      "ifNotYet": "Revisit k3-f10-l01, k3-f10-l02, k3-f02-l02, k3-f03-l05. Play: Team tiles: slide the s and h tiles apart and say /s/ /h/, then together and say /sh/; do the same with ch and th, then build ship, chip and thin. Voice-print match: write a short sentence, read it while your child points to each word; then they point while you read. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.1.b"],
+      "milestone": "Secure (mastered): 8 or more of 10 points, with no item at 0 (about 80%). Developing: 5 to 7 points, or any item at 0. Not yet: fewer than 5 points.",
+      "lessons": ["k3-f10-l01", "k3-f10-l02"]
+    },
+    {
+      "id": "k3-f10-check-m1",
+      "prompt": "Show the cards ship and ships. 'Read both. Which one means more than one? Say: one ship, two ...'",
+      "lookFor": "ship and ships; ships; two ships. Does your child give sh one sound, not two?",
+      "ifNotYet": "Revisit k3-f10-l01, k3-f10-l02, k3-f10-l05. Play: One or more: write word pairs like dish and dishes or ship and ships; your child reads them and uses each in 'one ..., two ...'. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["RF.K.1.b", "L.K.1.c"],
+      "lessons": ["k3-f10-l01", "k3-f10-l02", "k3-f10-l05"]
+    },
+    {
+      "id": "k3-f10-check-m2",
+      "prompt": "Write 'Where do the two cats go?' 'Point to each word as you read it.'",
+      "lookFor": "Points to six words as your child reads them. Does their finger match their voice, one word at a time?",
+      "ifNotYet": "Revisit k3-f10-l01, k3-f10-l02, k3-f10-l03, k3-f10-l07. Play: Point and read: write a short question with this unit's sight words and your child reads it with their finger. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["RF.K.1.b", "RF.K.3.c"],
+      "lessons": ["k3-f10-l01", "k3-f10-l02", "k3-f10-l03", "k3-f10-l07"]
+    }
+  ],
+  "manipulativePdfs": [
+    "printables/pdf/k3-pr-letter-tiles.pdf",
+    "printables/pdf/k3-pr-sound-boxes.pdf",
+    "printables/pdf/k3-pr-picture-cards.pdf",
+    "printables/pdf/k3-pr-word-cards.pdf",
+    "printables/pdf/k3-pr-sight-word-cards.pdf",
+    "printables/pdf/k3-pr-number-cards-0-20.pdf",
+    "printables/pdf/k3-pr-decodable-books.pdf",
+    "printables/pdf/k3-pr-sentence-builder.pdf",
+    "printables/pdf/k3-pr-story-map.pdf",
+    "printables/pdf/k3-pr-things-i-can-do.pdf"
+  ]
+}

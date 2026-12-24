@@ -1,0 +1,143 @@
+{
+  "id": "k1-u08-m1",
+  "order": 1,
+  "title": "Count and Show",
+  "strand": "math",
+  "domain": "counting",
+  "week": 29,
+  "standards": ["K.CC.A.3", "K.CC.B.4.b", "K.CC.B.5"],
+  "skills": ["cc-how-many", "cc-count-out", "cc-numeral-recognize"],
+  "foundations": ["P-MATH 3", "P-MATH 5"],
+  "objective": "Counts sets to 5, gives sets on request and matches numerals 1 to 5.",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "Counters (to print)",
+    "counting mats with the plate mat (to print)",
+    "numeral cards 1 to 5 (to print)",
+    "dot cards (to print)",
+    "a stuffed animal",
+    "a red card and a green card",
+    "4 feeling faces"
+  ],
+  "manipulatives": ["counters", "counting-mats", "numeral-cards", "dot-cards"],
+  "vocabulary": ["how many", "give me", "count", "number"],
+  "review": [
+    "k1-u02-m4",
+    "k1-u03-m3",
+    "k1-u03-m4",
+    "k1-u04-m4",
+    "k1-u05-m2",
+    "k1-u06-m1",
+    "k1-u07-m4"
+  ],
+  "prerequisites": ["k1-u04-m4", "k1-u06-m1"],
+  "checks": [
+    {
+      "id": "k1-u08-m1-check",
+      "prompt": "On a review day, during Party Helper, do one of each: count a line of 5, give 3, and match a set of 1 to 5 to its numeral card.",
+      "lookFor": "your child counts 5 and says \"five,\" gives exactly 3 and stops, and matches the numeral card.",
+      "ifNotYet": "Not yet looks like: your child recounts for how many, grabs a handful, or guesses the card. Not yet, stay at 1 to 3 with the Scaffold moves; got it, check again a week later.",
+      "standards": ["K.CC.A.3", "K.CC.B.4.b", "K.CC.B.5"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u08-m1.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Count and Color",
+        "skill_ids": ["cc-how-many", "cc-numeral-recognize"],
+        "instruction_for_parent": "Your child touch-counts each group, says how many, and colors the matching number of the two.",
+        "layout": "grid",
+        "items": [
+          {"picture": "apple", "count": 2, "numerals": [2, 5], "task": "count and color the number"},
+          {"picture": "star", "count": 4, "numerals": [1, 4], "task": "count and color the number"},
+          {
+            "picture": "cupcake",
+            "count": 3,
+            "numerals": [3, 5],
+            "task": "count and color the number"
+          },
+          {"picture": "duck", "count": 5, "numerals": [2, 5], "task": "count and color the number"}
+        ]
+      },
+      {
+        "title": "Teddy's Plates",
+        "skill_ids": ["cc-count-out", "cc-numeral-recognize"],
+        "instruction_for_parent": "Read each plate's numeral together. Your child counts that many counters onto it.",
+        "layout": "mat",
+        "items": [
+          {"numeral": 2, "picture": "teddy", "task": "put 2 on the plate"},
+          {"numeral": 3, "picture": "teddy", "task": "put 3 on the plate"},
+          {"numeral": 1, "picture": "teddy", "task": "put 1 on the plate"},
+          {"numeral": 4, "picture": "teddy", "task": "put 4 on the plate"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. They count, give Teddy cupcakes and match numbers. Touch-count with them.",
+    "screens": [
+      {"type": "show", "say": "How many cupcakes?", "show": {"picture": "cupcakes-3"}},
+      {
+        "type": "choose",
+        "say": "Tap the number.",
+        "hints": [
+          "Hmm, let's look again.",
+          "Let's count them. Touch each one. What was the last number?",
+          "Three cupcakes. This is 3. Tap it."
+        ],
+        "praise": "You counted 3 and found the 3.",
+        "parentCard": "Ask: How did you know?",
+        "options": [{"numeral": 3}, {"numeral": 1}],
+        "answer": 0
+      },
+      {
+        "type": "build",
+        "say": "Give Teddy 2 cupcakes. One at a time.",
+        "hints": [
+          "Let's listen again. Teddy wants 2.",
+          "Drag one. Count it. One!",
+          "Drag one more. Two! Stop. Two cupcakes."
+        ],
+        "praise": "You counted 2 onto the plate and stopped.",
+        "parentCard": "Count each drag out loud.",
+        "target": 2,
+        "container": "plate",
+        "item": "cupcake"
+      },
+      {
+        "type": "show",
+        "say": "Count the apples. How many?",
+        "hints": [
+          "Let's touch each one.",
+          "One, two, three, four. So how many?",
+          "Four apples. You say four."
+        ],
+        "praise": "You counted and said four.",
+        "parentCard": "Thumbs-up when your child says the last number.",
+        "show": {"picture": "apples-4-line"}
+      },
+      {"type": "show", "say": "This is 4.", "show": {"numeral": 4}},
+      {
+        "type": "choose",
+        "say": "Tap the plate with 4.",
+        "hints": [
+          "Hmm, let's look again.",
+          "Count each plate. Which has four?",
+          "This plate has 1, 2, 3, 4. Tap it."
+        ],
+        "praise": "You matched 4 apples to the 4.",
+        "parentCard": "Ask: How many on the other plate?",
+        "options": [{"picture": "plate-4-apples"}, {"picture": "plate-1-apple"}],
+        "answer": 0
+      },
+      {
+        "type": "done",
+        "say": "All done! Next time you help at Teddy's party.",
+        "offscreen": "Party Helper with counters"
+      }
+    ]
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "id": "g3-w01-l03",
+  "order": 3,
+  "title": "Linking words and strong conclusions",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.3.1.c", "W.3.1.d"],
+  "objective": "Your child connects an opinion and its reasons with linking words and phrases such as because, therefore, since and for example, choosing each one for the job it does. Your child ends the piece with a concluding statement or a short concluding section that sums up the opinion and the reasons without adding anything new.",
+  "objectiveChild": "I can connect my opinion and reasons with because, since, therefore and for example, and end with a strong conclusion.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The model piece Recess Should Come Before Lunch in this lesson, copied or printed in large type",
+    "A short pizza note you write for the hook",
+    "30 index cards",
+    "A marker",
+    "5 coins",
+    "A highlighter",
+    "Lined paper",
+    "A pencil",
+    "A timer",
+    "Your child's Saturday plan from lesson 1 or Pip paragraph from lesson 2"
+  ],
+  "vocabulary": [
+    {"word": "linking words", "meaning": "Words and phrases that connect ideas and tell the reader how they go together."},
+    {"word": "since", "meaning": "A linking word that means because. It tells the reader a reason is coming."},
+    {"word": "therefore", "meaning": "A linking word that means so, as a result. It comes before what the reasons lead to."},
+    {"word": "for example", "meaning": "A linking phrase that tells the reader an example is coming to show what you mean."},
+    {"word": "conclusion", "meaning": "The ending of a piece. It says the opinion again in new words and sums up the reasons."}
+  ],
+  "prerequisites": ["g3-w01-l02", "g3-w01-l01"],
+  "checks": [
+    {
+      "id": "g3-w01-l03-c1",
+      "prompt": "Write these sentences on paper: 'Kids should help plant a garden. Gardens grow healthy food. You can grow carrots and beans. Kids learn where food comes from. Every family should try it.' Say: 'Rewrite it, connecting the ideas with because, since, therefore and for example.'",
+      "lookFor": "Each linking word does its job: because or since before a reason, for example before the carrots and beans, therefore before the result. For example: 'Kids should help plant a garden because gardens grow healthy food. For example, you can grow carrots and beans. Since kids also learn where food comes from, a garden is a great lesson. Therefore, every family should try it.'",
+      "ifNotYet": "Lay out the four linking word cards and ask for each gap 'Is a reason coming, an example coming, or a result?' Let your child place the card that does that job, then read it aloud.",
+      "standards": ["W.3.1.c"],
+      "milestone": "Uses at least three of the four linking words correctly, each for its own job."
+    },
+    {
+      "id": "g3-w01-l03-c2",
+      "prompt": "Read aloud the opinion piece Every Kid Should Learn to Cook from lesson 1 without its last paragraph. Say: 'Write a new conclusion for Maya. Say her opinion in new words and sum up her reasons. Don't add a new reason.'",
+      "lookFor": "A concluding statement or short section that restates the opinion in new words, names or sums up the three reasons (math, taking care of yourself, family time) and adds no new reason. A closing thought or call to action is a plus.",
+      "ifNotYet": "Make three columns: Opinion, Reasons, Final thought. Your child fills each from the piece, then reads the three across as one conclusion.",
+      "standards": ["W.3.1.d"],
+      "milestone": "Writes a conclusion that restates the opinion and sums up the reasons with nothing new added."
+    },
+    {
+      "id": "g3-w01-l03-c3",
+      "prompt": "Say: 'Write a short opinion piece: should kids have a set bedtime? Use at least three different linking words and end with a concluding section.'",
+      "lookFor": "An introduction, reasons connected with at least three different linking words used correctly (such as because, since, therefore, for example) and a concluding statement or section that sums up.",
+      "ifNotYet": "Plan on a boxes-and-bullets plan first, and write the linking word you'll use beside each bullet. Then write one paragraph at a time.",
+      "standards": ["W.3.1.c", "W.3.1.d"],
+      "milestone": "Writes a whole short piece with three linking words and a conclusion, without help."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-w01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Linking words and strong conclusions",
+        "instructions_parent": "Read each item aloud if that helps. Your child writes a linking word on each blank, circles the stronger conclusion in 6, and writes the rest; the piece in 8 can go on to extra paper.",
+        "items": [
+          {"type": "problem", "text": "Fill in a linking word: \"Farah wants to visit the beach ________ the waves are perfect for swimming.\"", "answer": "none"},
+          {"type": "problem", "text": "Fill in a linking phrase: \"The park near Diego's apartment has lots to do. __________, it has swings, a pond and a trail.\"", "answer": "none"},
+          {"type": "problem", "text": "Fill in a linking word: \"Reading every night helps you learn new words. ________, kids should read every night.\"", "answer": "none"},
+          {"type": "problem", "text": "Fill in a linking word at the start: \"________ it is 20 degrees outside, Coach Ruiz says we should wear our hats.\"", "answer": "none"},
+          {"type": "problem", "text": "What's wrong with this sentence? \"Dogs are loyal. For example, everyone should have a dog.\"", "answer": "lines", "lines": 2},
+          {"type": "choice", "text": "Which is the stronger conclusion for a piece about why kids should play outside?", "choices": ["(a) \"Also, my favorite color is green.\"", "(b) \"Playing outside keeps kids healthy, builds friendships and is just plain fun. That is why every kid should get outside every day.\""]},
+          {"type": "problem", "text": "What's wrong with this conclusion? \"In conclusion, bikes are great. Also, bikes are cheaper than cars.\"", "answer": "lines", "lines": 2},
+          {"type": "write", "text": "Write a short opinion piece on \"Should kids have a set bedtime?\" with at least three different linking words and a concluding section.", "lines": 10}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read Recess Should Come Before Lunch together before this game. Your child picks the linking word that does each job and chooses strong conclusions.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Linking words connect your opinion and your reasons. Because and since bring a reason. For example brings an example. Therefore brings what the reasons lead to.",
+        "show": {"text": "because   since   therefore   for example"}
+      },
+      {
+        "type": "choose",
+        "say": "We should plant a tree in our yard ___ it would give us shade. Which linking word fits?",
+        "options": [{"text": "because"}, {"text": "therefore"}, {"text": "for example"}],
+        "answer": 0,
+        "hints": [
+          "The words after the blank tell why we should plant a tree. Which linking word brings a reason?",
+          "Read the sentence with each word. Which one sounds like it is giving the reason?"
+        ],
+        "praise": "Yes! Because tells the reader that a reason is coming."
+      },
+      {
+        "type": "choose",
+        "say": "Kids need sleep to grow and to think clearly. ___, kids should go to bed on time. Which linking word fits?",
+        "options": [{"text": "For example"}, {"text": "Therefore"}, {"text": "Because"}],
+        "answer": 1,
+        "hints": [
+          "The first sentence gives the reasons. The second tells what they lead to. Which word means so?",
+          "Which linking word brings a result or a conclusion?"
+        ],
+        "praise": "Right. Therefore means so, and it shows what the reasons lead to."
+      },
+      {
+        "type": "choose",
+        "say": "Libraries lend more than books. ___, you can borrow movies and puzzles. Which linking phrase fits?",
+        "options": [{"text": "Therefore"}, {"text": "Since"}, {"text": "For example"}],
+        "answer": 2,
+        "hints": [
+          "Movies and puzzles are things you can borrow. Is the second sentence a reason, a result or an example?",
+          "Which linking phrase tells the reader that an example is coming?"
+        ],
+        "praise": "Yes! For example tells the reader you are about to show what you mean."
+      },
+      {
+        "type": "choose",
+        "say": "___ our dog loves to run, we should take him to the big park. Which linking word fits at the start?",
+        "options": [{"text": "Since"}, {"text": "Therefore"}, {"text": "For example"}],
+        "answer": 0,
+        "hints": [
+          "The dog loving to run is the reason. Which word can start a sentence with a reason?",
+          "Which word means the same as because?"
+        ],
+        "praise": "Right. Since means because, and it can start the sentence with the reason."
+      },
+      {
+        "type": "sort",
+        "say": "Sort the sentences from an opinion piece about a skate park. Which ones are concluding sentences, and which ones give a reason?",
+        "bins": [{"text": "Concluding sentence"}, {"text": "Reason sentence"}],
+        "items": [
+          {"text": "For all these reasons, our town should build a skate park.", "bin": 0},
+          {"text": "That is why I hope you will vote for a skate park.", "bin": 0},
+          {"text": "One reason is that skaters need a safe place to ride.", "bin": 1},
+          {"text": "Since the old rink closed, skaters use the parking lot.", "bin": 1}
+        ],
+        "hints": [
+          "A concluding sentence sums up. Which sentences start with words like For all these reasons or That is why?",
+          "A reason sentence tells one new why. Which sentences give a new reason?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The opinion is: every class should have a class pet. Which is the strongest concluding statement?",
+        "options": [{"text": "Hamsters are small and furry."}, {"text": "Also, a class pet could be a turtle."}, {"text": "A class pet teaches kids to be responsible and makes school more fun, so every class should have one."}],
+        "answer": 2,
+        "hints": [
+          "A conclusion sums up. Which sentence says the opinion again?",
+          "Which sentence names the reasons and the opinion together, with nothing new?"
+        ],
+        "praise": "Yes. It sums up both reasons and says the opinion one more time in new words."
+      },
+      {
+        "type": "done",
+        "say": "You connected reasons with linking words and wrote strong conclusions!",
+        "offscreen": "Tell a grown-up your opinion about the best snack, using because, for example and therefore."
+      }
+    ]
+  }
+}

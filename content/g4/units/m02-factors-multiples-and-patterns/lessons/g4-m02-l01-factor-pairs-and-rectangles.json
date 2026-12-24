@@ -1,0 +1,139 @@
+{
+  "id": "g4-m02-l01",
+  "order": 1,
+  "title": "Factor pairs and rectangles",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.OA.B.4", "MP7"],
+  "objective": "Your child learns that a factor pair of a number is two whole numbers that multiply to make it, and that each factor pair is a rectangle you can build with that many square tiles. They build every rectangle for numbers such as 12, 18 and 24 and write the factor pairs they find.",
+  "objectiveChild": "I can find factor pairs of a number by building rectangles and multiplying.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "An egg carton or a muffin tin",
+    "36 small paper squares, all the same size, or square crackers",
+    "Grid paper",
+    "Colored pencils",
+    "Two dice",
+    "An index card",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "factor", "meaning": "A whole number you multiply to get another number. 3 and 4 are factors of 12 because 3 × 4 = 12."},
+    {"word": "factor pair", "meaning": "Two factors that multiply to make a number. 3 and 4 are a factor pair of 12."},
+    {"word": "product", "meaning": "The answer to a multiplication. In 3 × 4 = 12, the product is 12."},
+    {"word": "array", "meaning": "Things set out in equal rows and columns, like tiles in a rectangle."}
+  ],
+  "prerequisites": ["g3-m02-l04", "g3-m09-l04"],
+  "checks": [
+    {
+      "id": "g4-m02-l01-c1",
+      "prompt": "Give your child 12 paper squares. Say: 'Make every rectangle you can that uses all 12 squares. Write the factor pair for each one.'",
+      "lookFor": "Three rectangles: 1 by 12, 2 by 6 and 3 by 4, written as 1 × 12, 2 × 6 and 3 × 4. Your child may say a 4 by 3 rectangle is the same as 3 by 4, just turned.",
+      "ifNotYet": "Build the 1 by 12 row together, then ask 'Can we make 2 equal rows?' Move squares to try 2 rows, then 3, then 4, writing the multiplication each time it works. Do one number a day for a week (8, 10, 12, 15, 16), then ask again.",
+      "standards": ["4.OA.B.4"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g4-m02-l01-c2",
+      "prompt": "Say: 'Is 6 a factor of 30? How do you know? What number is its partner in the factor pair?'",
+      "lookFor": "Yes, because 6 × 5 = 30, so 6 and 5 are a factor pair of 30.",
+      "ifNotYet": "Count by 6s together and hold up a finger for each number: 6, 12, 18, 24, 30. Ask 'Did we land on 30? How many 6s?' Practice with a new number and factor each day, then ask again.",
+      "standards": ["4.OA.B.4"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Factor pairs and rectangles",
+        "instructions_parent": "Read each problem aloud if it helps. Your child writes factor pairs like 2 × 5 on the lines. Have small squares or grid paper on hand for building rectangles.",
+        "items": [
+          {"type": "problem", "text": "Write a factor pair of 10.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write all the factor pairs of 8.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Ayesha has 15 photos to stick on a page in equal rows. Write every factor pair she could use.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Is 3 a factor of 21? What is its partner?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A box of 18 crayons is packed in 4 equal rows. Can that work? How do you know?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write all the factor pairs of 20.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A bakery tray holds 30 muffins in equal rows. List every factor pair of 30 the baker could use.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Tomás sets out 36 chairs in 4 equal rows for a school play. How many chairs are in each row? Write the factor pair.", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "Ingrid says the factor pairs of 16 are 2 × 8 and 4 × 4. Is Ingrid right? What is missing?", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Twelve tiles can make a rectangle 3 rows by 4. 3 × 4 = 12, so 3 and 4 are a factor pair of 12.",
+        "show": {"text": "3 × 4 = 12"}
+      },
+      {
+        "type": "equation",
+        "say": "A rectangle of 20 tiles has 4 rows. How many tiles are in each row?",
+        "a": 4,
+        "b": 5,
+        "op": "×",
+        "unknown": "b",
+        "options": [4, 5, 6],
+        "answer": 5,
+        "hints": [
+          "Count by 4s and stop when you reach 20.",
+          "Hold up a finger for each 4 you say. How many fingers are up?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is a factor pair of 18?",
+        "options": [{"text": "4 × 5"}, {"text": "2 × 8"}, {"text": "3 × 6"}],
+        "answer": 2,
+        "hints": [
+          "Multiply each pair. Which product is 18?",
+          "4 × 5 is 20 and 2 × 8 is 16. What is 3 × 6?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Is 7 a factor of 28?",
+        "options": [{"text": "No"}, {"text": "Yes"}],
+        "answer": 1,
+        "hints": [
+          "7 times what number makes 28? Is there a whole number that works?",
+          "Count by 7s: 7, 14, 21. Add one more 7. Where do you land?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A rectangle of 42 tiles is 6 tiles wide. How many tiles long is it?",
+        "a": 6,
+        "b": 7,
+        "op": "×",
+        "unknown": "b",
+        "options": [6, 7, 8],
+        "answer": 7,
+        "hints": [
+          "Count by 6s until you reach 42.",
+          "6 × 5 is 30 and 6 × 6 is 36. How many more 6s to reach 42?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number is not a factor of 24?",
+        "options": [{"numeral": 5}, {"numeral": 3}, {"numeral": 6}, {"numeral": 8}],
+        "answer": 0,
+        "hints": [
+          "A factor of 24 lets you count by it and land exactly on 24. Which one skips past 24?",
+          "3 × 8 = 24 and 6 × 4 = 24. Which number is not in those facts?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found factor pairs by thinking about rectangles.",
+        "offscreen": "Pick a number from 10 to 30. Draw every rectangle you can make with that many squares on grid paper, and write the factor pair inside each one."
+      }
+    ]
+  }
+}

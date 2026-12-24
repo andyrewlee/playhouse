@@ -1,0 +1,145 @@
+{
+  "id": "g2-w01-l03",
+  "order": 3,
+  "title": "Telling a true story: actions, thoughts and feelings",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.2.3"],
+  "objective": "Your child writes a true story about one event, or a short sequence of events, and tells it in detail: what people did, what they thought and how they felt. Time words show the order, and the ending gives a sense of closure.",
+  "objectiveChild": "I can write a true story that tells what happened, what I thought and how I felt, in order, with an ending.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The model story The Big Pancake Flip in this lesson, copied or printed in large type",
+    "A small object that holds a memory for your child, and one for you",
+    "A sheet of paper folded into 3 boxes for a story plan",
+    "3 colored pencils",
+    "3 sticky notes",
+    "Lined paper",
+    "A pencil",
+    "A spot on a shelf for a family museum"
+  ],
+  "vocabulary": [
+    {"word": "narrative", "meaning": "Writing that tells a story. A true narrative tells something that really happened to you."},
+    {"word": "event", "meaning": "One thing that happens in a story."},
+    {"word": "time words", "meaning": "Words such as first, then, after that, later and finally that tell the reader the order things happened."},
+    {"word": "detail", "meaning": "A small piece of a story that helps the reader see, hear or feel it, such as what someone did, thought or felt."},
+    {"word": "closure", "meaning": "An ending that makes the story feel finished, often with a feeling or something you learned."}
+  ],
+  "prerequisites": ["g2-w01-l02"],
+  "checks": [
+    {
+      "id": "g2-w01-l03-c1",
+      "prompt": "Say: 'Write a true story about one small thing that happened to you this week. Tell what you did, what you thought and how you felt, in order.'",
+      "lookFor": "One event or a short sequence told in order, at least three time words, at least one action, one thought and one feeling, and an ending that gives a sense of closure (a feeling, a lesson or what happens now).",
+      "ifNotYet": "Plan on the three-box sheet first and, in each box, ask 'What did you do? What did you think? How did you feel?' Let your child tell the story aloud before writing. Try again the next day.",
+      "standards": ["W.2.3"],
+      "milestone": "Writes the story in order with time words, actions, a thought and a feeling, and a real ending, without help."
+    },
+    {
+      "id": "g2-w01-l03-c2",
+      "prompt": "Read aloud: 'I went to the beach. I swam. I went home.' Say: 'Make this story better. Add what I thought, how I felt and time words.'",
+      "lookFor": "The same three events with time words (First, Then, Finally) and at least one thought and one feeling added, such as 'I thought the waves were giants!' and 'I felt sleepy and happy on the ride home.'",
+      "ifNotYet": "Ask about one event at a time: 'When I swam, what might I have thought? How did I feel?' Write each answer on a sticky note and place it in the story.",
+      "standards": ["W.2.3"],
+      "milestone": "Adds time words, a thought and a feeling in sensible places."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-w01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Telling a true story: actions, thoughts and feelings",
+        "instructions_parent": "Read each item aloud. Your child circles or writes an answer, plans a small moment in the three boxes with a thought or feeling in each, then writes the story on the lines.",
+        "items": [
+          {"type": "choice", "text": "Rosa wrote: \"I kicked the ball as hard as I could.\" Action, thought or feeling?", "choices": ["Action", "Thought", "Feeling"]},
+          {"type": "choice", "text": "Rosa also wrote: \"I wondered if anyone would come to my party.\" Action, thought or feeling?", "choices": ["Action", "Thought", "Feeling"]},
+          {"type": "choice", "text": "Action, thought or feeling? \"My hands were shaking.\"", "choices": ["Action", "Thought", "Feeling"]},
+          {"type": "problem", "text": "Tariq's garden story got mixed up. Put these in order and add a time word to each: \"We planted the seeds.\" \"We watered them every day.\" \"We dug small holes.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Ifeoma wrote: \"Our dog barked at the front door.\" Add a thought she might have had.", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Which is the stronger ending?", "choices": ["\"And that was it.\"", "\"I still keep that shell on my shelf to remember the best beach day ever.\""]},
+          {"type": "problem", "text": "Plan a true story about a small moment on the three boxes, with one thought or feeling in each box.", "answer": "none", "visual": [{"kind": "card", "title": "Beginning", "text": " \n "}, {"kind": "card", "title": "Middle", "text": " \n "}, {"kind": "card", "title": "End", "text": " \n "}]},
+          {"type": "problem", "text": "Write the story from your plan, with time words, actions, thoughts and feelings, and an ending with closure.", "answer": "lines", "lines": 7}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read The Big Pancake Flip together before this game. Your child finds actions, thoughts and feelings, time words and a good ending.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A true story tells what happened in order. Details tell what people did, thought and felt.",
+        "show": {"text": "did   thought   felt"}
+      },
+      {
+        "type": "sort",
+        "say": "Sort the story sentences. Does each one tell an action, or a thought or feeling?",
+        "bins": [{"text": "Action"}, {"text": "Thought or feeling"}],
+        "items": [
+          {"text": "I grabbed the pan with both hands.", "bin": 0},
+          {"text": "My stomach felt jumpy.", "bin": 1},
+          {"text": "I wondered if it would land on the floor.", "bin": 1},
+          {"text": "Grandpa poured the batter.", "bin": 0}
+        ],
+        "hints": [
+          "An action is something a person does with their body. Can you act it out?",
+          "Words like felt and wondered tell what is inside a person."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the true story in order.",
+        "items": [
+          {"text": "First, we put on our boots and walked to the pond."},
+          {"text": "Then I saw a frog sitting on a lily pad."},
+          {"text": "After that, it jumped into the water with a splash."},
+          {"text": "Finally, we walked home, and I told everyone about the frog."}
+        ],
+        "hints": [
+          "Look for the time words. Which one means the very beginning?",
+          "Which time word means the very end?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "We got to the top of the hill. ___, we raced down on our sleds. Which time word fits?",
+        "options": [{"text": "Then"}, {"text": "Before"}, {"text": "Yesterday"}],
+        "answer": 0,
+        "hints": [
+          "Racing down came right after getting to the top. Which word means next?",
+          "Read it with Then. Does it tell what happened next?"
+        ],
+        "praise": "Yes! Then tells the reader what happened next."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence tells a thought?",
+        "options": [{"text": "I ran to the door."}, {"text": "I thought, Who could that be?"}, {"text": "The doorbell rang."}],
+        "answer": 1,
+        "hints": [
+          "A thought is what someone says inside their head. Which sentence shows that?",
+          "Look for the word thought."
+        ],
+        "praise": "Right. It tells the reader what was going on inside your head."
+      },
+      {
+        "type": "choose",
+        "say": "Which ending gives the story about learning to swim a sense of closure?",
+        "options": [{"text": "The end."}, {"text": "The pool was blue."}, {"text": "I swam all the way across, and I felt so proud that I could not stop smiling."}],
+        "answer": 2,
+        "hints": [
+          "A good ending makes the story feel finished. Which one tells how it turned out and how you felt?",
+          "Look for the sentence with a feeling in it."
+        ],
+        "praise": "Yes. It tells how it turned out and how the writer felt."
+      },
+      {
+        "type": "done",
+        "say": "You told stories with actions, thoughts and feelings!",
+        "offscreen": "Tell a grown-up about one small moment from today, with what you did, what you thought and how you felt."
+      }
+    ]
+  }
+}

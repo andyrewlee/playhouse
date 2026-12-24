@@ -1,0 +1,160 @@
+{
+  "id": "g7-l02-l05",
+  "order": 5,
+  "title": "Allusions and other figures of speech",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.7.5.a"],
+  "objective": "Your child interprets figures of speech in context, with a focus on allusions: short references to well-known stories that writers expect readers to recognize. They interpret mythological allusions (an Achilles' heel, Pandora's box), biblical allusions (David and Goliath, a Good Samaritan) and literary allusions (a Scrooge, the boy who cried wolf) with three questions, use the sentence to work out an unfamiliar one, and tell allusions apart from similes, metaphors, personification and hyperbole.",
+  "objectiveChild": "I can explain what an allusion to a myth, the Bible or a famous story means in a sentence, and tell it apart from other figures of speech.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A small box with a lid",
+    "Tape",
+    "Index cards",
+    "A marker",
+    "A student dictionary",
+    "Paper folded into three panels",
+    "Colored pencils",
+    "Paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "figure of speech", "meaning": "Words used in a special way, not their plain everyday meaning, to make writing more vivid, such as a simile, a metaphor or an allusion."},
+    {"word": "allusion", "meaning": "A short reference to a well-known story, person or event, which the writer expects the reader to recognize."},
+    {"word": "mythological", "meaning": "Coming from myths, the old stories of gods and heroes, such as the myths of ancient Greece."},
+    {"word": "biblical", "meaning": "Coming from the Bible."},
+    {"word": "literary", "meaning": "Coming from books, stories, plays or fables."},
+    {"word": "interpret", "meaning": "To work out and explain what something means."}
+  ],
+  "prerequisites": ["g7-l02-l01"],
+  "checks": [
+    {
+      "id": "g7-l02-l05-c1",
+      "prompt": "Say: 'Cleaning out the garage after twenty years was a Herculean task. What is the reference to? What happens in that story? What does the allusion mean here?'",
+      "lookFor": "A Greek myth about the hero Hercules, who had to complete twelve nearly impossible labors. Here it means the cleanup took enormous effort. Your child answers all three questions.",
+      "ifNotYet": "Tell the Hercules story in two sentences and ask, 'Were his tasks easy or nearly impossible? So what kind of job was the garage?' Then use the three questions on the Pandora's box card together.",
+      "standards": ["L.7.5.a"],
+      "milestone": "Secure: the source, the story and the meaning in context, with no hint."
+    },
+    {
+      "id": "g7-l02-l05-c2",
+      "prompt": "Say: 'The kids who wanted a skate park faced a David and Goliath fight against a big company that wanted the land for a parking garage. What is the allusion? Who is David and who is Goliath here, and what does the allusion suggest might happen?'",
+      "lookFor": "A biblical allusion to young David defeating the giant Goliath. The kids are David, small and weak; the company is Goliath, big and powerful. Because David won, the allusion hints that the kids could surprise everyone and win.",
+      "ifNotYet": "Ask, 'In the story, who was bigger? Who won?' Then match the two sides of the skate park fight to the two people in the story.",
+      "standards": ["L.7.5.a"],
+      "milestone": "Secure: both sides matched to the story and the hint of an upset explained, with no hint."
+    },
+    {
+      "id": "g7-l02-l05-c3",
+      "prompt": "Say: 'Our cat is Jekyll and Hyde: purring in your lap one minute, scratching your arm the next. What kind of allusion is this? What does it mean? If you didn't know the story, how could the sentence help you?'",
+      "lookFor": "A literary allusion to Robert Louis Stevenson's novel, where kind Dr. Jekyll turns into cruel Mr. Hyde. It means the cat has two very different sides. The rest of the sentence (purring, then scratching) explains the allusion even without knowing the book.",
+      "ifNotYet": "Point to the words after the colon and ask, 'What two ways does the cat act?' Then tell the story in one sentence and compare.",
+      "standards": ["L.7.5.a"],
+      "milestone": "Secure: the source, the meaning and the context clue named, with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-l02-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Allusions and other figures of speech",
+        "instructions_parent": "Your child writes the source, the story in one sentence and the meaning for each allusion in 1 to 8. Read the sentences aloud with them if that helps.",
+        "items": [
+          {"type": "info", "text": "**For 1 to 8,** name the source of the allusion (myth, Bible or literature), tell the story in one sentence and give the meaning in context."},
+          {"type": "problem", "text": "\"Mr. Delgado assigned a Herculean project: a working model of the solar system, a ten-page report and a presentation, all in one week.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "\"When the class voted on one small rule, it opened Pandora's box: by the end of the hour, students were arguing about every rule in the handbook.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "\"The town's volunteer firefighters against the wildfire was a David and Goliath battle.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "\"Everyone praised the new store manager. Within a year, sales had doubled, the store looked brand new, and two more stores asked her to help them too. She had the Midas touch.\" Bonus: why might a writer think this allusion is a little ironic?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "\"When the coach benched three starters for the same mistake, the rest of the team saw the writing on the wall and started practicing harder.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "\"A Good Samaritan found my wallet on the bus and mailed it back with every dollar still inside.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "\"My sister Yuki says she didn't even want the lead in the play. I think it's sour grapes, since she practiced for weeks.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "\"The 'free prize' email was a Trojan horse. When Dad clicked the link, a program slipped onto the computer and began stealing passwords.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Name the figure of speech in each: (a) \"The thunder grumbled all night.\" (b) \"My little brother is a Scrooge with his candy.\" (c) \"I've told you a million times.\" (d) \"The snow was a white blanket over the town.\" (e) \"He ran like a cheetah.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write two sentences about your own life, each using a different allusion from this lesson, and explain each one.", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "An allusion is a short reference to a story the writer expects you to know. Ask three questions.", "show": {"text": "1. What is the reference to: a myth, the Bible or a famous story? 2. What happens in that story? 3. What does it mean here?"}},
+      {
+        "type": "choose",
+        "say": "Our offense was unstoppable, but our slow defense was our Achilles' heel. What does Achilles' heel mean here?",
+        "options": [{"text": "a weak spot in something otherwise strong"}, {"text": "an injured foot"}, {"text": "the fastest player on a team"}],
+        "answer": 0,
+        "hints": ["Is this sentence about anyone's real foot? Read what the team was good at and what it wasn't.", "Achilles could be hurt only in his heel. The team was strong except for one part. Which choice says that?"],
+        "praise": "Yes. One weak spot in a strong team."
+      },
+      {
+        "type": "choose",
+        "say": "When Mr. Lee asked one question about the budget, he opened Pandora's box; soon everyone was arguing about every expense. What does opened Pandora's box mean?",
+        "options": [{"text": "found a surprise gift"}, {"text": "solved a hard problem quickly"}, {"text": "started something that caused many problems no one expected"}],
+        "answer": 2,
+        "hints": ["What happened after Mr. Lee's question?", "In the myth, troubles flew out when the box was opened. Which choice matches the arguing?"],
+        "praise": "Right. One question let out a whole box of trouble."
+      },
+      {
+        "type": "choose",
+        "say": "The tiny school's chess club against the state champions was a real David and Goliath match. What does the allusion tell you?",
+        "options": [{"text": "Both teams are the same size and strength."}, {"text": "The chess club is small and weak against a much stronger opponent."}, {"text": "The champions are sure to lose."}],
+        "answer": 1,
+        "hints": ["In the story, who was small and who was a giant?", "Match the tiny school to David and the champions to Goliath. Which choice describes that contest?"],
+        "praise": "Yes. And since David won, the allusion hints that an upset could happen."
+      },
+      {
+        "type": "sort",
+        "say": "Where does each allusion come from? Sort them.",
+        "bins": [{"text": "Greek myth"}, {"text": "The Bible"}, {"text": "Literature or fables"}],
+        "items": [
+          {"text": "a Trojan horse", "bin": 0},
+          {"text": "a Herculean task", "bin": 0},
+          {"text": "the Midas touch", "bin": 0},
+          {"text": "a Good Samaritan", "bin": 1},
+          {"text": "the writing on the wall", "bin": 1},
+          {"text": "a Scrooge", "bin": 2},
+          {"text": "the boy who cried wolf", "bin": 2},
+          {"text": "Jekyll and Hyde", "bin": 2}
+        ],
+        "hints": ["Gods and heroes of ancient Greece belong in the myth bin. Which allusions name a Greek hero, king or the city of Troy?", "Scrooge is from a story by Charles Dickens, and the boy who cried wolf is a fable from Aesop. Where do they go?"],
+        "praise": "Great sorting. You know where each story comes from."
+      },
+      {
+        "type": "choose",
+        "say": "My uncle is a real Scrooge about the thermostat; he keeps the house at 60 degrees all winter. What does Scrooge mean here?",
+        "options": [{"text": "a stingy person who hates spending money"}, {"text": "a person who loves cold weather"}, {"text": "a person who tells scary stories"}],
+        "answer": 0,
+        "hints": ["Why might someone keep the heat so low?", "Ebenezer Scrooge in A Christmas Carol hated to spend money. Which choice matches that?"],
+        "praise": "Right. A literary allusion to Dickens's famous miser."
+      },
+      {
+        "type": "choose",
+        "say": "The free prize email was a Trojan horse. When Dad clicked the link, a program slipped onto the computer and began stealing passwords. Why is the email called a Trojan horse?",
+        "options": [{"text": "It was about horses."}, {"text": "It looked like a gift but hid something harmful inside."}, {"text": "It came from a country far away."}],
+        "answer": 1,
+        "hints": ["In the myth, what was hidden inside the wooden horse?", "The horse looked like a gift but hid soldiers. What did the email look like, and what did it hide?"],
+        "praise": "Yes. Computer experts use the same allusion for harmful programs in disguise."
+      },
+      {
+        "type": "choose",
+        "say": "When sales dropped for six months in a row, the store owner saw the writing on the wall and started looking for a new job. What does the writing on the wall mean?",
+        "options": [{"text": "a sign painted on the store"}, {"text": "a list of jobs that are open"}, {"text": "a clear sign that failure is coming"}],
+        "answer": 2,
+        "hints": ["What did six months of falling sales tell the owner?", "In the story, words on a wall warned a king that his kingdom would fall. Which choice is a warning?"],
+        "praise": "Right. A biblical allusion for a clear warning sign."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence uses an allusion?",
+        "options": [{"text": "After three fake alarms, Kai was the boy who cried wolf."}, {"text": "The thunder grumbled all night."}, {"text": "I've told you a million times."}, {"text": "He ran like a cheetah."}],
+        "answer": 0,
+        "hints": ["An allusion points to a particular story, person or event. Which sentence names one?", "The other sentences use personification, hyperbole and a simile. Which one refers to a fable?"],
+        "praise": "Yes. You told an allusion apart from its cousins."
+      },
+      {"type": "done", "say": "You interpreted allusions to myths, the Bible and famous stories!", "offscreen": "This week, listen for allusions in sports reports, movies or the news. When you hear one, your child names the story and explains what it means there."}
+    ]
+  }
+}

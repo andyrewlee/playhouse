@@ -1,0 +1,165 @@
+{
+  "id": "g1-m04-l06",
+  "order": 6,
+  "title": "Show and explain how you solved it",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["1.NBT.C.4", "1.NBT.C.6", "MP3"],
+  "objective": "Your child solves a mix of problems within 100: adding tens, adding ones with or without a new ten, and subtracting tens from tens. For each one they choose a way to show it (bundles, a drawing or the 120 chart), write the equation, and explain how their way matches the numbers.",
+  "objectiveChild": "I can show how I added or subtracted and tell why it works.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The bundles of ten and loose sticks",
+    "Rubber bands or hair ties",
+    "A 120 chart on paper: 12 rows of 10 boxes, numbered 1 to 120",
+    "A small toy to hop along the chart",
+    "Index cards",
+    "Sticky notes",
+    "Paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "strategy", "meaning": "A way to solve a problem, such as adding tens first or making the next ten."},
+    {"word": "explain", "meaning": "Tell how you solved it and why it works."},
+    {"word": "check", "meaning": "Solve it again a different way to see if you get the same answer."}
+  ],
+  "prerequisites": ["g1-m04-l05", "g1-m04-l03"],
+  "checks": [
+    {
+      "id": "g1-m04-l06-c1",
+      "prompt": "Write 45 + 30 and 36 + 7. Say: 'Solve each one. Show me how with a drawing, and tell me what you did.'",
+      "lookFor": "75 (4 tens and 3 tens, 5 ones stay) and 43 (6 ones and 7 ones make a new ten, or 36 + 4 = 40 and 3 more). The drawing matches what your child says.",
+      "ifNotYet": "Play Which Way? (in this lesson's hands-on activities) for a week, asking your child to say 'tens or ones?' before every problem.",
+      "standards": ["1.NBT.C.4"],
+      "milestone": "Both checks right on one day, with an explanation that matches the drawing."
+    },
+    {
+      "id": "g1-m04-l06-c2",
+      "prompt": "Say: 'Sam had 70 beads and used 40. How many are left? Write the equation and show how you know.'",
+      "lookFor": "70 - 40 = 30, shown with bundles, crossed-out long lines or jumps back on the chart, and a reason such as '7 tens take away 4 tens is 3 tens'.",
+      "ifNotYet": "Revisit g1-m04-l03 and play Bundle Takeaway for a week, writing the equation for each round. Then ask again.",
+      "standards": ["1.NBT.C.6"],
+      "milestone": "Both checks right on one day, with an explanation that matches the drawing."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-m04-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Show and explain how you solved it",
+        "instructions_parent": "For each problem, your child shows it with bundles or a quick drawing in the space, writes the answer, and tells you how they solved it. Read problem 9 aloud.",
+        "items": [
+          {"type": "equation", "expression": "20 + 60 = ___", "text": "Esme has 20 cents. She earns 60 cents more. How many cents now?"},
+          {"type": "equation", "expression": "34 + 5 = ___"},
+          {"type": "equation", "expression": "70 - 50 = ___"},
+          {"type": "equation", "expression": "52 + 30 = ___"},
+          {"type": "equation", "expression": "27 + 6 = ___"},
+          {"type": "equation", "expression": "90 - 40 = ___"},
+          {"type": "equation", "expression": "4 + 88 = ___"},
+          {"type": "equation", "expression": "60 - 60 = ___", "text": "Tariq had 6 bags of 10 crackers. His soccer team ate all of them. How many crackers are left?"},
+          {"type": "problem", "text": "A fruit stand has 50 apples. It gets 20 more, then sells 30. How many apples does it have now?", "answer": "box", "work": 0.9},
+          {"type": "problem", "text": "Esme is on page 72. Ten pages ago she was on page ___. After 10 more pages she will be on page ___.", "answer": "none"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Tens go with tens. Ones go with ones.", "show": {"text": "45 + 30 = 75"}},
+      {
+        "type": "equation",
+        "say": "45 plus 30 is what number?",
+        "a": 45,
+        "b": 30,
+        "op": "+",
+        "options": [48, 75, 78],
+        "answer": 75,
+        "hints": [
+          "Which number is only tens? Add the tens first.",
+          "4 tens and 3 tens make how many tens? Keep the 5 ones."
+        ],
+        "praise": "Tens with tens, and the ones stayed."
+      },
+      {
+        "type": "equation",
+        "say": "36 plus 7 is what number?",
+        "a": 36,
+        "b": 7,
+        "op": "+",
+        "options": [33, 43, 106],
+        "answer": 43,
+        "hints": [
+          "Do 6 ones and 7 ones make a new ten?",
+          "36 needs 4 to make 40. How many of the 7 are left?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Sam has 70 beads. He uses 40. How many are left?",
+        "a": 70,
+        "b": 40,
+        "op": "-",
+        "options": [3, 30, 110],
+        "answer": 30,
+        "hints": [
+          "70 is 7 tens and 40 is 4 tens.",
+          "Take 4 tens away from 7 tens. How many tens are left?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Zoe adds 52 plus 6. Which way works?",
+        "options": [{"text": "Add the 6 to the 2 ones"}, {"text": "Add the 6 to the 5 tens"}, {"text": "Add 5 and 2 and 6"}],
+        "answer": 0,
+        "hints": [
+          "Is 6 some tens or some ones?",
+          "Ones go with ones. Which digit of 52 shows the ones?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which equation is true?",
+        "options": [{"text": "60 - 20 = 4"}, {"text": "60 - 20 = 40"}, {"text": "60 - 20 = 80"}],
+        "answer": 1,
+        "hints": [
+          "6 tens take away 2 tens is how many tens?",
+          "Is the answer a tens number? Does it end in 0?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 10 more than 58?",
+        "a": 58,
+        "b": 10,
+        "op": "+",
+        "options": [59, 68, 158],
+        "answer": 68,
+        "hints": [
+          "Which digit changes when you add one ten?",
+          "5 tens and one more ten is how many tens? The 8 ones stay."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What number plus 20 makes 63?",
+        "a": 43,
+        "b": 20,
+        "op": "+",
+        "unknown": "a",
+        "options": [43, 61, 83],
+        "answer": 43,
+        "hints": [
+          "Start at 63 and go back 2 tens.",
+          "63 has 6 tens. Take away 2 tens. The 3 ones stay."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You solved it and showed how.",
+        "offscreen": "Make up an adding problem for your grown-up. Ask them to show you how they solved it, and check their way."
+      }
+    ]
+  }
+}

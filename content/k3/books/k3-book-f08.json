@@ -1,0 +1,22 @@
+{
+  "id": "k3-book-f08",
+  "unit": "k3-f08",
+  "title": "The Fox and the Hen",
+  "decodable_patterns": ["CVC words with all five short vowels, mixed: a (sat, ran, sad, bad, pal, tag), e (red, hen, get, Meg), i (dig, big, hid, in), o (fox, log, on, box, got, not, Dot), u (mud, sun, up, fun, run)", "Words that differ by one sound (sad, bad; got, not) for practice noticing the letter that changed"],
+  "sight_words": ["a", "the", "here", "is", "can", "said", "I", "and", "come", "we", "play", "little", "down", "was", "to", "have"],
+  "pages": [
+    {"text": "Here is Meg, a little red hen. Meg can dig in the mud.", "picture_idea": "Meg the little red hen scratching in the mud by the pen.", "picture": "hen"},
+    {"text": "Here is a big fox. The fox sat on a log in the sun.", "picture_idea": "A big orange fox with a bushy tail, sitting on the log at the edge of the woods.", "picture": "fox"},
+    {"text": "The fox ran up to Meg. Meg ran and hid in a box!", "picture_idea": "The fox trotting toward Meg as Meg dives into a box.", "picture": "box"},
+    {"text": "The fox sat down. \"I can not get a pal,\" said the fox.", "picture_idea": "The fox sitting alone with drooping ears, looking lonely."},
+    {"text": "Meg got up on the box. The fox was sad, not bad.", "picture_idea": "Meg climbing on top of the box, looking at the fox kindly.", "picture": "sad"},
+    {"text": "\"Come and play!\" said Meg. \"We can play tag.\"", "picture_idea": "Meg flapping her wings, inviting the fox to play.", "picture": "tag"},
+    {"text": "Dot, Nat and Big Pig ran to play. Can Dot get the fox?", "picture_idea": "Dot, Nat in the tan hat, Big Pig and the fox running in a big game of tag.", "picture": "run"},
+    {"text": "The fox and Meg sat down in the sun. It was fun to have a pal.", "picture_idea": "The fox and Meg resting side by side in the sun. Next to the fox lies a red kite with a long tail.", "picture": "sun"}
+  ],
+  "questions": [
+    "Why did Meg run and hide at first? What did the fox really want?",
+    "How did the fox feel sitting down all alone? What did Meg do then?",
+    "What do you see next to the fox in the last picture? What do you think the fox's name is? We find out in the next book."
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "g2-s04-l03",
+  "order": 3,
+  "title": "Wind and water at work",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["2-ESS2-1"],
+  "objective": "Your child fans and rains on small sand hills, some bare and some protected, and scores how well each kind of protection works. They compare ways to slow wind and water, with a good and a bad point for each.",
+  "objectiveChild": "I can test and compare ways to stop wind and water from carrying land away.",
+  "durationMin": 25,
+  "sessions": 3,
+  "materials": [
+    "About 4 cups of sand",
+    "A big baking tray or tub",
+    "A sheet of stiff cardboard for a fan",
+    "A paper cup with small holes in the bottom",
+    "Pebbles, toothpicks, cloth scraps and grass or twigs",
+    "Swim goggles",
+    "Buttons, a ruler and a towel",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "erosion", "meaning": "The carrying away of soil, sand or rock by wind, water or ice." },
+    { "word": "dune", "meaning": "A hill of sand piled up by the wind." },
+    { "word": "protect", "meaning": "To keep safe." },
+    { "word": "compare", "meaning": "To look at how things are alike and different." }
+  ],
+  "prerequisites": ["g2-s04-l02"],
+  "checks": [
+    {
+      "id": "g2-s04-l03-c1",
+      "prompt": "Say: 'Rain is washing away the soil on a hill behind a school. Tell me two different ways to stop it. What's good and what's bad about each? Which would you pick?'",
+      "lookFor": "Two ways that differ, such as planting grass and laying stones, with a strong and a weak point for each, and a choice with a reason.",
+      "ifNotYet": "Build one hill a day and protect it in one way. Say 'It slows, it holds or it covers', and name one thing that's hard about it.",
+      "standards": ["2-ESS2-1"],
+      "milestone": "Compares ways to keep wind or water from changing the land."
+    },
+    {
+      "id": "g2-s04-l03-c2",
+      "prompt": "Say: 'Hill A lost 8 spoons of sand in the wind. Hill B, with a fence, lost 3. Hill C, with a cloth over it, lost 0. What did we learn? Is C always the best answer?'",
+      "lookFor": "The fence helped and the cloth helped the most. Covering a whole beach or field might be hard, or plants couldn't grow there.",
+      "ifNotYet": "Look at your scoreboard and ask about each row, 'Would this work on a hill as big as a house?'",
+      "standards": ["2-ESS2-1"],
+      "milestone": "Compares ways to keep wind or water from changing the land."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-s04-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Wind and water at work",
+        "instructions_parent": "Put the scoreboard away first. Let your child read the table in 4 without help. In 7, the label should tell how the plan helps, not only what it is.",
+        "items": [
+          { "type": "problem", "text": "How does wind change the shape of a sandy beach?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Name two ways to protect land from wind or water.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "How do plant roots help?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Zoe tested three hills with the same rain. Which way worked best? Did the pebbles help? How do you know?", "answer": "lines", "lines": 2, "visual": { "kind": "table", "rows": [["Hill", "Sand lost"], ["bare", "9 spoons"], ["pebbles", "4 spoons"], ["grass", "1 spoon"]] } },
+          { "type": "problem", "text": "Zoe's brother gave his hill less rain than hers and said that his was the best. What's wrong with his test?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "The people at the lighthouse tried sandbags and walls, and then moved the tower. What was one good thing and one hard thing about moving it?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A farmer's soil blows away every spring. Draw a plan to help. Label how it works.", "answer": "space", "space": 1.7 },
+          { "type": "problem", "text": "A fence on a beach catches lots of sand. The next beach along is getting smaller. What might be happening?", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Wind and water carry land away. How can we slow them down?", "show": [{ "picture": "wind" }, { "picture": "rain" }] },
+      { "type": "choose", "say": "Which hill will lose the most soil in heavy rain?", "options": [{ "text": "a hill covered in grass" }, { "text": "a bare hill" }, { "text": "a hill full of trees" }], "answer": 1, "hints": ["What do roots do for the soil?", "Which hill has nothing to hold it or cover it?"] },
+      { "type": "place", "say": "How does each one help?", "items": [{ "text": "a row of trees in the wind" }, { "text": "grass roots" }, { "text": "stones on top" }], "spots": [{ "text": "cover the soil" }, { "text": "slow the wind" }, { "text": "hold the soil like a net" }], "answer": [1, 2, 0], "hints": ["Which one is under the ground?", "Which one would you like to stand behind on a windy day?"] },
+      { "type": "choose", "say": "Hill A lost 10 spoons of sand. Hill B, with a fence, lost 4. What did the fence do?", "options": [{ "text": "It made things worse" }, { "text": "It did nothing" }, { "text": "It helped, but didn't stop it all" }], "answer": 2, "hints": ["Which hill lost less?", "4 is less than 10, but it isn't 0."] },
+      { "type": "choose", "say": "Wind blows sand off a hill. Where does the sand go?", "options": [{ "text": "It lands where the wind slows down" }, { "text": "It disappears" }, { "text": "It goes back into the hill" }], "answer": 0, "hints": ["Can sand turn into nothing?", "What happens to a leaf when the wind stops?"] },
+      { "type": "sort", "say": "You want to stop erosion on a dune. Is it a good point or a bad point?", "bins": [{ "text": "Good point" }, { "text": "Bad point" }], "items": [{ "text": "grass keeps growing by itself", "bin": 0 }, { "text": "grass takes a long time to grow", "bin": 1 }, { "text": "a fence works the same day", "bin": 0 }, { "text": "a fence can get buried", "bin": 1 }], "hints": ["Would the owner be pleased or worried to hear it?", "Does it help to protect the dune?"] },
+      { "type": "choose", "say": "The sea keeps coming closer to a lighthouse. Which plan gets out of the water's way?", "options": [{ "text": "pile up sandbags" }, { "text": "move the lighthouse" }, { "text": "build a wall" }], "answer": 1, "hints": ["Two of these plans try to stop the sea. Which one doesn't?", "What did the people in North Carolina do in 1999?"] },
+      { "type": "done", "say": "You know how to look after the land!", "offscreen": "Find something near your home that keeps soil in its place." }
+    ]
+  }
+}

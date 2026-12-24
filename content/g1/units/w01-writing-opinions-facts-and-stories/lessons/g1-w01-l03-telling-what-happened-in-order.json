@@ -1,0 +1,145 @@
+{
+  "id": "g1-w01-l03",
+  "order": 3,
+  "title": "Telling what happened, in order",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.1.3"],
+  "objective": "Your child writes a true story that tells two or more events in the order they happened, with time words such as first, next, then and finally, a detail or two, and an ending that wraps it up.",
+  "objectiveChild": "I can write a true story in order, with time words and an ending.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "Three things from your own morning",
+    "The model story My Wobbly Tooth in this lesson, copied or printed in large type",
+    "4 sticky notes",
+    "A sheet of paper folded into 4 boxes",
+    "Lined paper",
+    "A pencil",
+    "Crayons",
+    "8 index cards",
+    "A long strip of paper folded into 4",
+    "A small toy"
+  ],
+  "vocabulary": [
+    {"word": "event", "meaning": "Something that happens in a story."},
+    {"word": "order", "meaning": "Which thing comes first, next and last."},
+    {"word": "time word", "meaning": "A word that tells when something happened, like first, next, then or finally."},
+    {"word": "ending", "meaning": "The last part of a story. It tells how things turned out or how you felt."}
+  ],
+  "prerequisites": ["g1-w01-l02"],
+  "checks": [
+    {
+      "id": "g1-w01-l03-c1",
+      "prompt": "Say: 'Write a true story about one time something happened to you. Tell what happened in order.'",
+      "lookFor": "At least two events in the order they happened, time words such as first, next and finally, and an ending sentence.",
+      "ifNotYet": "Plan in the four boxes first with quick drawings, then write one sentence per box starting with a time word.",
+      "standards": ["W.1.3"],
+      "milestone": "Writes two or more events in order, with time words and an ending, without help."
+    },
+    {
+      "id": "g1-w01-l03-c2",
+      "prompt": "Write these on cards and shuffle them: 'I put on my boots.' 'I jumped in a puddle.' 'I came inside to dry off.' Say: 'Put them in order and add a time word to each.'",
+      "lookFor": "Boots, puddle, inside, with First, Next (or Then) and Finally added.",
+      "ifNotYet": "Act each card out, then ask 'What did you do first?' Play Mixed-up story cards with a routine your child knows well.",
+      "standards": ["W.1.3"],
+      "milestone": "Orders 3 events and adds 3 time words."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-w01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Telling what happened, in order",
+        "instructions_parent": "Read each item aloud. Your child writes 1, 2, 3 (or 4) in the blanks to put sentences in order, circles or fills in the time words, says 5 out loud, and writes on the lines. Help with spelling if they ask.",
+        "items": [
+          {"type": "problem", "text": "Yuki is telling about bath time. Put these in order. Write 1, 2 and 3.\n___ I got in the bath.\n___ I dried off with a towel.\n___ I filled the tub with water.", "answer": "none"},
+          {"type": "choice", "text": "Which word tells when?", "choices": ["next", "dog", "blue"]},
+          {"type": "problem", "text": "Fill in the time words: \"___, I put on my coat. ___, I went outside to play. ___, I came in for a snack.\"", "answer": "none"},
+          {"type": "choice", "text": "Lucia wrote about a day at the beach. Which is the better ending?", "choices": ["(a) \"That was my best day at the beach!\"", "(b) \"First, I went to the beach.\""]},
+          {"type": "oral", "text": "Tell two things that happened yesterday, in order, using two time words."},
+          {"type": "problem", "text": "Kofi planted a bean seed in a cup. Number these from 1 to 4.\n___ Then I covered it with dirt.\n___ First, I dug a little hole.\n___ Finally, I gave it water.\n___ Next, I dropped in a seed.", "answer": "none"},
+          {"type": "problem", "text": "Add a detail to make this sentence more interesting: \"I ate lunch.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a true story about one time something happened. Tell at least three events in order, use time words and write an ending.", "answer": "lines", "lines": 5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read My Wobbly Tooth together before this game. Your child puts events in order and finds time words.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A true story tells what happened, in order. Time words help the reader: first, next, then, finally.",
+        "show": {"text": "First... Next... Then... Finally..."}
+      },
+      {
+        "type": "order",
+        "say": "Put Leo's tooth story in order.",
+        "items": [
+          {"text": "First, I bit an apple."},
+          {"text": "Next, I brushed my teeth."},
+          {"text": "Then I sneezed, and my tooth came out."},
+          {"text": "Finally, I put my tooth in a box."}
+        ],
+        "hints": [
+          "What did Leo do at lunch? That came first.",
+          "Look at the time words: first, next, then, finally."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is a time word?",
+        "options": [{"text": "then"}, {"text": "tooth"}, {"text": "happy"}],
+        "answer": 0,
+        "hints": [
+          "A time word tells when something happened.",
+          "Which word could start the sentence ___ I sneezed?"
+        ],
+        "praise": "Yes! Then tells when. It is a time word."
+      },
+      {
+        "type": "choose",
+        "say": "This happened last. We walked home. Which time word fits best?",
+        "options": [{"text": "First"}, {"text": "Next"}, {"text": "Finally"}],
+        "answer": 2,
+        "hints": [
+          "Which time word means the very last thing?",
+          "First is the start. Which word is the end?"
+        ],
+        "praise": "Right. Finally tells the reader it is the last event."
+      },
+      {
+        "type": "order",
+        "say": "Put the picnic story in order.",
+        "items": [
+          {"text": "First, we packed a picnic."},
+          {"text": "Next, we walked to the park."},
+          {"text": "Then we ate under a tree."},
+          {"text": "Finally, we walked home."}
+        ],
+        "hints": [
+          "You have to pack the food before you can eat it. What comes first?",
+          "Look for First, Next, Then and Finally."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is a good ending for the picnic story?",
+        "options": [{"text": "Next, we walked."}, {"text": "It was the best picnic ever!"}, {"text": "The park has trees."}],
+        "answer": 1,
+        "hints": [
+          "An ending tells how it turned out or how someone felt.",
+          "Which sentence tells how the picnic was?"
+        ],
+        "praise": "Yes. That ending tells how the writer felt about the day."
+      },
+      {
+        "type": "done",
+        "say": "You put stories in order with time words!",
+        "offscreen": "Tell a grown-up three things you did today, using first, next and finally."
+      }
+    ]
+  }
+}

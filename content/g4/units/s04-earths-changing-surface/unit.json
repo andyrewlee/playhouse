@@ -1,0 +1,147 @@
+{
+  "id": "g4-s04",
+  "number": 63,
+  "title": "Earth's changing surface",
+  "theme": "How do we read the story in the land? Watch water carve a hill, read rock layers like pages, find the pattern in earthquakes and volcanoes, and work out how to live safely with them.",
+  "lessons": [
+    "g4-s04-l01",
+    "g4-s04-l02",
+    "g4-s04-l03",
+    "g4-s04-l04"
+  ],
+  "guide": [
+    {
+      "heading": "Learn it yourself first",
+      "file": "parent-guide.md",
+      "nest": true
+    },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g4-s04-check-01",
+      "prompt": "Say: 'A crack in a sidewalk was thin in the fall. By spring it's wide, and there's grit in the gutter below it. What happened over the winter? Use the words weathering and erosion.'",
+      "lookFor": "Water got in, froze and pushed the crack wider: weathering. Rain or melting snow carried the broken bits to the gutter: erosion.",
+      "ifNotYet": "Revisit g4-s04-l01. Freeze another full plastic bottle, then find one crack and one pile of grit outside.",
+      "standards": [
+        "4-ESS2-1"
+      ],
+      "lessons": [
+        "g4-s04-l01"
+      ]
+    },
+    {
+      "id": "g4-s04-check-02",
+      "prompt": "Draw a cliff with three layers. From the top down: sand with lizard tracks, clam shells, tree roots and leaves. Say: 'Tell me the history of this place, and how you know the order.'",
+      "lookFor": "First a forest, then a sea, then dry sand with land animals. The bottom layer is the oldest because it had to be there first.",
+      "ifNotYet": "Revisit g4-s04-l02. Build a new three-layer glass and read it from the bottom.",
+      "standards": [
+        "4-ESS1-1"
+      ],
+      "lessons": [
+        "g4-s04-l02"
+      ]
+    },
+    {
+      "id": "g4-s04-check-03",
+      "prompt": "Say: 'Describe where the world's earthquakes and volcanoes are, to someone who thinks they could be anywhere.'",
+      "lookFor": "Most are in long lines, especially around the edge of the Pacific, along the edges of plates, with a few exceptions.",
+      "ifNotYet": "Revisit g4-s04-l03. Trace the marks on the map with a finger and finish the sentence 'Most of them are...'.",
+      "standards": [
+        "4-ESS2-2"
+      ],
+      "lessons": [
+        "g4-s04-l03"
+      ]
+    },
+    {
+      "id": "g4-s04-check-04",
+      "prompt": "Say: 'A town near the Ring of Fire can afford one thing this year: braces for the school walls, or an alert system for everybody's phones. Compare them, and tell me which you'd choose.'",
+      "lookFor": "Braces keep one building standing at any time. Alerts reach everybody, but only give seconds and can't hold up a wall. A clear choice with a reason.",
+      "ifNotYet": "Revisit g4-s04-l04. Fill in the comparison table for just these two.",
+      "standards": [
+        "4-ESS3-2"
+      ],
+      "lessons": [
+        "g4-s04-l04"
+      ]
+    },
+    {
+      "id": "g4-s04-check-05",
+      "prompt": "Say: 'I want to find out whether a gentle slope loses less soil than a steep one. How should I test it with two trays? What do I measure?'",
+      "lookFor": "Same soil, same depth, same plants (or none), same rain; only the slope is different. Measure the soil washed off or the length of the gullies.",
+      "ifNotYet": "Revisit g4-s04-l01. Run the test together and stop before each step to ask 'Is that the same for both?'",
+      "standards": [
+        "4-ESS2-1"
+      ],
+      "lessons": [
+        "g4-s04-l01"
+      ]
+    },
+    {
+      "id": "g4-s04-check-06",
+      "prompt": "Say: 'A river has cut a deep valley. High on both sides there's the same layer, full of coral. What can you work out?'",
+      "lookFor": "The place was once under a sea. The layer was there first and stretched across, and the river cut through it later. The land is now above the sea.",
+      "ifNotYet": "Revisit g4-s04-l02. Slice through a layered sandwich or towel stack and match up the two sides.",
+      "standards": [
+        "4-ESS1-1"
+      ],
+      "lessons": [
+        "g4-s04-l02"
+      ]
+    },
+    {
+      "id": "g4-s04-check-07",
+      "prompt": "Say: 'Explorers find a deep trench in the ocean near a coast. What else would you expect to find near it, and why?'",
+      "lookFor": "Earthquakes and volcanoes, and perhaps mountains, because these are often found in the same lines, where plates meet.",
+      "ifNotYet": "Revisit g4-s04-l03. Look at the blue lines on the map and name the marks closest to each.",
+      "standards": [
+        "4-ESS2-2"
+      ],
+      "lessons": [
+        "g4-s04-l03"
+      ]
+    },
+    {
+      "id": "g4-s04-check-08",
+      "prompt": "Say: 'Look around this room. Find two dangers in an earthquake, and tell me the best way to fix each. Then show me what you'd do if it started now.'",
+      "lookFor": "Two real hazards with sensible fixes, such as strapping or moving. Drops, covers head and neck under something sturdy, and holds on.",
+      "ifNotYet": "Revisit g4-s04-l04. Do the Hazard Hunt in one room, then practice one drill a day.",
+      "standards": [
+        "4-ESS3-2"
+      ],
+      "lessons": [
+        "g4-s04-l04"
+      ]
+    },
+    {
+      "id": "g4-s04-check-m1",
+      "prompt": "Say: 'High on a mountain there's a rock with seashells in it. Every spring, bits of it end up in the stream below. Tell the whole story of that rock, from the beginning.'",
+      "lookFor": "It formed in layers under a sea and was lifted up. Now ice, water or roots break it (weathering), and gravity and the stream carry it away (erosion).",
+      "ifNotYet": "Revisit g4-s04-l01 and g4-s04-l02. Draw the story as a comic strip with one box for each step.",
+      "standards": [
+        "4-ESS1-1",
+        "4-ESS2-1"
+      ],
+      "lessons": [
+        "g4-s04-l01",
+        "g4-s04-l02"
+      ]
+    },
+    {
+      "id": "g4-s04-check-m2",
+      "prompt": "Say: 'You're choosing between two places for a new hospital: one on the coast of Chile, and one in the middle of Brazil. What does the map tell you about each? If it has to be in Chile, compare two ways to make it safer.'",
+      "lookFor": "Chile is on the line of earthquakes and volcanoes, and Brazil's middle is far from it. Compares two ideas, such as braces, springy pads, fastening equipment or alerts, with what each can and can't do.",
+      "ifNotYet": "Revisit g4-s04-l03 and g4-s04-l04. Find both places on the map, then make a two-row comparison table.",
+      "standards": [
+        "4-ESS2-2",
+        "4-ESS3-2"
+      ],
+      "lessons": [
+        "g4-s04-l03",
+        "g4-s04-l04"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "id": "g4-h01",
+  "number": 70,
+  "title": "Regions of the United States",
+  "theme": "How does where you live shape how you live? Spread 100 beans over the country, follow a load of wheat down the Erie Canal, draw one city at four different times, and build a timeline of your own state.",
+  "lessons": ["g4-h01-l01", "g4-h01-l02", "g4-h01-l03", "g4-h01-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g4-h01-check-01",
+      "prompt": "Say: 'You are planning a trip. You need to choose which state to visit, and then find the hotel. Which kind of map do you need for each job? Why?'",
+      "lookFor": "A map of the country or a large area to compare states, and a town map to find a street. Each scale shows different things.",
+      "ifNotYet": "Revisit g4-h01-l01. Play Where Am I? from that lesson a few times, and ask what each zoom level adds and loses.",
+      "standards": ["D2.Geo.3.3-5"],
+      "lessons": ["g4-h01-l01"]
+    },
+    {
+      "id": "g4-h01-check-02",
+      "prompt": "Say: 'What are the three kinds of resources? Give me one of each that a dentist uses.'",
+      "lookFor": "Natural, such as water; physical capital, such as a drill or chair; human capital, such as the dentist's training.",
+      "ifNotYet": "Revisit g4-h01-l02. Sort the resources in one meal or one job each day.",
+      "standards": ["D2.Eco.3.3-5"],
+      "lessons": ["g4-h01-l02"]
+    },
+    {
+      "id": "g4-h01-check-03",
+      "prompt": "Say: 'Tell me how Pittsburgh changed. Give me one thing about the environment and one thing about how people live.'",
+      "lookFor": "Such as air that was dark with smoke and is now clearer, or fish back in the rivers; and steel jobs giving way to hospitals and universities.",
+      "ifNotYet": "Revisit g4-h01-l03. Lay two of the four sheets side by side each day and find what changed between them.",
+      "standards": ["D2.Geo.5.3-5"],
+      "lessons": ["g4-h01-l03"]
+    },
+    {
+      "id": "g4-h01-check-04",
+      "prompt": "Say: 'A new railroad once came through a town. Ask me two deep questions about the people in that story.'",
+      "lookFor": "Questions about people that need more than one fact, such as who wanted it, who built it, or whose land it crossed.",
+      "ifNotYet": "Revisit g4-h01-l04. Turn one quick question a day into a deep one by putting a person in it.",
+      "standards": ["D2.His.3.3-5"],
+      "lessons": ["g4-h01-l04"]
+    },
+    {
+      "id": "g4-h01-check-05",
+      "prompt": "Say: 'The Northeast is small but crowded. A big part of the West has few people. Why do people end up living where they do?'",
+      "lookFor": "Reasons from the land, such as water, harbors, soil or climate, and from people, such as jobs, family and shared language.",
+      "ifNotYet": "Revisit g4-h01-l01. Look at one city on a map each day. Ask what brought the first people and what made more follow.",
+      "standards": ["D2.Geo.6.3-5"],
+      "lessons": ["g4-h01-l01"]
+    },
+    {
+      "id": "g4-h01-check-06",
+      "prompt": "Say: 'When the Erie Canal opened, farmers in Ohio could send wheat to New York City. How did that change work for farmers in western New York?'",
+      "lookFor": "There was so much cheap western wheat that wheat paid them less, so many changed to fruit, milk, vegetables or nursery plants.",
+      "ifNotYet": "Revisit g4-h01-l02. Tell the canal story again with the slips, and turn over each slip when that person's work changes.",
+      "standards": ["D2.Geo.11.3-5"],
+      "lessons": ["g4-h01-l02"]
+    },
+    {
+      "id": "g4-h01-check-07",
+      "prompt": "Say: 'A mill has just closed in a river town. Make up a likely change in the river, and a likely change in people's lives.'",
+      "lookFor": "Such as cleaner water or more fish; and lost jobs, families moving or new kinds of work. Each is linked to the mill closing.",
+      "ifNotYet": "Revisit g4-h01-l03. Build a chain of five cards joined by 'so', using a change on your own street.",
+      "standards": ["D2.Geo.5.3-5"],
+      "lessons": ["g4-h01-l03"]
+    },
+    {
+      "id": "g4-h01-check-08",
+      "prompt": "Say: 'Which kind of resource is a school bus? Which kind is a driver who knows the roads? Which kind is the metal the bus was made from?'",
+      "lookFor": "The bus is physical capital, the driver's knowledge is human capital, and the metal in the ground is a natural resource.",
+      "ifNotYet": "Revisit g4-h01-l02. Point at things on a walk and call out nature, tool or know-how.",
+      "standards": ["D2.Eco.3.3-5"],
+      "lessons": ["g4-h01-l02"]
+    },
+    {
+      "id": "g4-h01-check-m1",
+      "prompt": "Show a map of your state. Say: 'Where do most people here live? How can you tell from this map? Why do you think they live there?'",
+      "lookFor": "Uses the map, such as large or close-together city dots, and gives a reason from the land or from people.",
+      "ifNotYet": "Revisit g4-h01-l01. Find one city on the state map and then on a closer map, and ask what is around it.",
+      "standards": ["D2.Geo.3.3-5", "D2.Geo.6.3-5"],
+      "lessons": ["g4-h01-l01"]
+    },
+    {
+      "id": "g4-h01-check-m2",
+      "prompt": "Say: 'A highway is built through a quiet farm county. What work might change, and what might change about the land?'",
+      "lookFor": "Work: selling farther away, or new gas stations, stores and warehouses. Land: fields paved over, more noise or dirtier air.",
+      "ifNotYet": "Revisit g4-h01-l02 and g4-h01-l03. Draw a place before and after a new road, and mark each change E or C.",
+      "standards": ["D2.Geo.11.3-5", "D2.Geo.5.3-5"],
+      "lessons": ["g4-h01-l02", "g4-h01-l03"]
+    },
+    {
+      "id": "g4-h01-check-m3",
+      "prompt": "Say: 'Tell me one big change in our state. Then ask a deep question about a person or group who helped cause it.'",
+      "lookFor": "A true change, and a who, why or how question about people that one quick fact won't answer.",
+      "ifNotYet": "Revisit g4-h01-l04. Choose one timeline card a day, tell its story, then ask one question about the people in it.",
+      "standards": ["D2.Geo.5.3-5", "D2.His.3.3-5"],
+      "lessons": ["g4-h01-l04"]
+    }
+  ]
+}

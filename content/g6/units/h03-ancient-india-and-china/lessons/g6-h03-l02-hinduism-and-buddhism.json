@@ -1,0 +1,139 @@
+{
+  "id": "g6-h03-l02",
+  "order": 2,
+  "title": "Hinduism and Buddhism",
+  "strand": "history",
+  "domain": "Geography",
+  "standards": ["D2.Geo.6.6-8", "D2.His.4.6-8"],
+  "objective": "Your child explains fairly what many Hindus and Buddhists believe, shows how places such as the Ganges and Bodh Gaya are tied to identity, and names what shaped Ashoka's view of his own war.",
+  "objectiveChild": "I can explain what Hindus and Buddhists believe, why some places matter to them, and what changed King Ashoka's mind.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "12 slips copied from the lesson",
+    "String or hoops for two overlapping circles",
+    "A map of India",
+    "Paper and colored pencils",
+    "A timer"
+  ],
+  "vocabulary": [
+    { "word": "karma", "meaning": "The belief that what people do has results, in this life or a later one." },
+    { "word": "dharma", "meaning": "For Hindus, a person's duty and the right way to live. Buddhists use it for the Buddha's teaching." },
+    { "word": "moksha", "meaning": "For Hindus, release from being born again and again." },
+    { "word": "nirvana", "meaning": "For Buddhists, a lasting peace when craving and suffering end." },
+    { "word": "pilgrim", "meaning": "A person who travels to a holy place." },
+    { "word": "edict", "meaning": "An official order or message from a ruler." }
+  ],
+  "prerequisites": ["g6-h03-l01"],
+  "checks": [
+    {
+      "id": "g6-h03-l02-c1",
+      "prompt": "Say: 'Choose a holy place from this lesson. What do people do there, what do they believe, and how does it help make them feel that they belong together?'",
+      "lookFor": "Names a place such as Varanasi or Bodh Gaya, says what followers believe or do there in fair words, and links it to a shared identity.",
+      "ifNotYet": "Start with a place that matters to your own family. Say what you do there and why. Then use the same three questions for the Ganges.",
+      "standards": ["D2.Geo.6.6-8"],
+      "milestone": "Explains how a place is part of a people's identity."
+    },
+    {
+      "id": "g6-h03-l02-c2",
+      "prompt": "Say: 'Ashoka won his war and then wrote that he was sorry. What may have shaped how he saw it? How might somebody from Kalinga have seen the same stone?'",
+      "lookFor": "Two factors for Ashoka, such as the deaths, his Buddhist beliefs or his needs as a ruler, and a different view from Kalinga based on what people there had lost.",
+      "ifNotYet": "Make a chart of two people: what happened to them, what they believed, what they needed next. Fill in one box a day.",
+      "standards": ["D2.His.4.6-8"],
+      "milestone": "Names several factors behind a person's view in the past."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-h03-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Hinduism and Buddhism",
+        "instructions_parent": "Put the circles, slips and edict away first. Look for beliefs told fairly, with words like Hindus believe or Buddhists believe.",
+        "items": [
+          { "type": "problem", "text": "Who was Siddhartha Gautama? What do Buddhists call him, and what does the name mean?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name one belief that many Hindus and many Buddhists share, and one way the two religions differ.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Why is the Ganges important to Hindus?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "How did a tree in India come to have \"children\" in other countries? Why did people care?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name two things that may have shaped what Ashoka wrote about Kalinga.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Rewrite this so that it's accurate and respectful: \"Buddhists worship a fat guy who grants wishes.\"", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "The made-up people of Ostrel moved from their island 200 years ago. Each family keeps a jar of its sand on a shelf. A visitor laughs, \"It's just sand.\" Explain what the jar may mean to them, and why the visitor sees it differently.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Sketch a map with the Ganges, Varanasi, Sarnath and Bodh Gaya. Label who each place matters to and why.", "answer": "space", "space": 2.6 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Hinduism and Buddhism both began in India. They share some ideas and differ in others.", "show": [{ "text": "a river" }, { "text": "a tree" }, { "text": "a king's stone" }] },
+      {
+        "type": "sort",
+        "say": "Put each one with the religion it belongs to.",
+        "bins": [{ "text": "Hinduism" }, { "text": "Buddhism" }],
+        "items": [
+          { "text": "the Vedas are its oldest texts", "bin": 0 },
+          { "text": "the Eightfold Path", "bin": 1 },
+          { "text": "moksha", "bin": 0 },
+          { "text": "the teachings of Siddhartha Gautama", "bin": 1 }
+        ],
+        "hints": ["Which one has a single founder?", "Siddhartha Gautama is the Buddha, and he taught the Eightfold Path."]
+      },
+      {
+        "type": "choose",
+        "say": "Which idea do many Hindus and many Buddhists share?",
+        "options": [
+          { "text": "The Ganges is a goddess" },
+          { "text": "The Buddha was the first teacher of all" },
+          { "text": "Actions have results, even in a later life" }
+        ],
+        "answer": 2,
+        "hints": ["Think of what was in the middle of the two circles.", "The word for it is karma."]
+      },
+      {
+        "type": "sort",
+        "say": "Put each fact with its place.",
+        "bins": [{ "text": "Bodh Gaya" }, { "text": "Lumbini" }, { "text": "Varanasi" }],
+        "items": [
+          { "text": "Buddhists believe that the Buddha was born here", "bin": 1 },
+          { "text": "Hindus come here to bathe in the Ganges", "bin": 2 },
+          { "text": "Buddhists believe that the Buddha awoke here", "bin": 0 }
+        ],
+        "hints": ["Which one is a city of steps beside a river?", "The fig tree is at Bodh Gaya. Lumbini is in Nepal."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence explains a belief fairly?",
+        "options": [
+          { "text": "Hindus believe that the river washes away wrongs" },
+          { "text": "Hindus think silly things about a river" },
+          { "text": "Everyone knows that the river washes away wrongs" }
+        ],
+        "answer": 0,
+        "hints": ["Which one would a Hindu friend be glad to hear?", "Say who believes it, and don't mock it or claim it for everybody."]
+      },
+      {
+        "type": "choose",
+        "say": "Ashoka carved that he felt 'deep remorse' after conquering Kalinga. What is remorse?",
+        "options": [
+          { "text": "Pride in winning" },
+          { "text": "Being very sorry for what you did" },
+          { "text": "A plan for a new war" }
+        ],
+        "answer": 1,
+        "hints": ["He wrote about how many people had died.", "It's how you feel when you wish you hadn't done something."]
+      },
+      {
+        "type": "choose",
+        "say": "Ashoka was sorry about the war, but he kept Kalinga. What is the most careful thing to say?",
+        "options": [
+          { "text": "He was a perfect king" },
+          { "text": "His words were all lies" },
+          { "text": "He may have meant it, and he still held on to power" }
+        ],
+        "answer": 2,
+        "hints": ["Can two things be true at once?", "Use both facts: what he said and what he did."]
+      },
+      { "type": "done", "say": "You can explain what other people believe in a way they would recognize!", "offscreen": "Ask someone about a place that matters to them. What do they do there?" }
+    ]
+  }
+}

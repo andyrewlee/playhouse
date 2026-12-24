@@ -1,0 +1,202 @@
+{
+  "id": "k3-r04",
+  "number": 24,
+  "title": "Opinion Writing",
+  "theme": "Reading, Writing, Speaking and Language",
+  "weeks": [13, 14, 15, 16],
+  "lessons": ["k3-r04-l01", "k3-r04-l02", "k3-r04-l03", "k3-r04-l04", "k3-r04-l05"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "k3-r04-check-01",
+      "prompt": "'What's your favorite snack (or animal)? Why?'",
+      "lookFor": "Names the topic and your child's opinion with a reason ('I like apples because they are crunchy').",
+      "ifNotYet": "Revisit k3-r04-l01, k3-r04-l02, k3-r04-l03. Play: Opinion talk at meals: 'Which is better, pancakes or waffles? Why?' Then your child draws and writes 'I like ___ because ___' (k3-pr-writing-frames). Book review: they draw their favorite page and tell you why; you write what they say. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["W.K.1"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r04-l01", "k3-r04-l02", "k3-r04-l03"]
+    },
+    {
+      "id": "k3-r04-check-02",
+      "prompt": "'Let's put it on paper. Draw it and write I like... because...' (Your child writes; they can dictate the 'because' part if writing it is too much.)",
+      "lookFor": "A drawing plus 'I like ___' (sound spelling is fine) that names the topic and opinion.",
+      "ifNotYet": "Revisit k3-r04-l01, k3-r04-l02, k3-r04-l03. Play: Opinion talk at meals: 'Which is better, pancakes or waffles? Why?' Then your child draws and writes 'I like ___ because ___' (k3-pr-writing-frames). Book review: they draw their favorite page and tell you why; you write what they say. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["W.K.1"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r04-l01", "k3-r04-l02", "k3-r04-l03"]
+    },
+    {
+      "id": "k3-r04-check-03",
+      "prompt": "Look at your child's drawing. 'Tell me about your picture.'",
+      "lookFor": "Points out details in their drawing that show more about their topic.",
+      "ifNotYet": "Revisit k3-r04-l01. Play: Show and tell with a drawing: your child draws first, then talks about it, pointing to details. Add labels or arrows to a drawing to show more. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["SL.K.5"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r04-l01"]
+    },
+    {
+      "id": "k3-r04-check-05",
+      "prompt": "Look at your child's sentence: does it start with a capital?",
+      "lookFor": "First letter is a capital.",
+      "ifNotYet": "Revisit k3-r04-l02, k3-f04-l04, k3-f07-l04. Play: Capital detective: find capital letters at the start of sentences in a book. Your child writes one sentence a day starting with a capital, including 'I'. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.2.a"],
+      "milestone": "Secure (mastered): 2 or more of 2 points, with no item at 0 (about 80%). Developing: 1 to 1 points, or any item at 0. Not yet: fewer than 1 points.",
+      "lessons": ["k3-r04-l02"]
+    },
+    {
+      "id": "k3-r04-check-07",
+      "prompt": "Look at the letters in your child's writing.",
+      "lookFor": "Most letters readable, mostly on the line, upper and lowercase used.",
+      "ifNotYet": "Revisit k3-r04-l03, k3-f03-l04, k3-f06-l04. Play: Letter formation practice (k3-pr-handwriting): 3 letters a day, start at the dot, say the strokes. Write in fun materials: shaving cream, chalk, a steamy window. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.1.a"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r04-l03"]
+    },
+    {
+      "id": "k3-r04-check-09",
+      "prompt": "Look at the words your child spelled themselves in their sentence (like 'lik' for like or 'becuz').",
+      "lookFor": "Most words show the main sounds your child hears.",
+      "ifNotYet": "Revisit k3-r04-l03, k3-f03-l04, k3-f04-l04, k3-f05-l04, k3-f06-l04, k3-f07-l04. Play: Daily spelling by sounds: one or two short words; praise every sound your child writes ('You heard /m/ and /p/!'). Write a shopping list together using sound spelling. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.2.d"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r04-l03"]
+    },
+    {
+      "id": "k3-r04-check-06",
+      "prompt": "Look for the word I in your child's sentence: is it a capital?",
+      "lookFor": "I is a capital.",
+      "ifNotYet": "Revisit k3-r04-l02, k3-f04-l04, k3-f07-l04. Play: Capital detective: find capital letters at the start of sentences in a book. Your child writes one sentence a day starting with a capital, including 'I'. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.2.a"],
+      "milestone": "Secure (mastered): 2 or more of 2 points, with no item at 0 (about 80%). Developing: 1 to 1 points, or any item at 0. Not yet: fewer than 1 points.",
+      "lessons": ["k3-r04-l02"]
+    },
+    {
+      "id": "k3-r04-check-04",
+      "prompt": "'Can you add something to your picture to show WHY you like it?'",
+      "lookFor": "Adds something that shows their reason (a crunch mark, a smile).",
+      "ifNotYet": "Revisit k3-r04-l01. Play: Show and tell with a drawing: your child draws first, then talks about it, pointing to details. Add labels or arrows to a drawing to show more. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["SL.K.5"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r04-l01"]
+    },
+    {
+      "id": "k3-r04-check-11",
+      "prompt": "Ask one friendly question about your child's writing: 'What color is it?' or 'When do you eat it?' 'Could you add that?'",
+      "lookFor": "Adds a word, phrase or picture detail.",
+      "ifNotYet": "Revisit k3-r04-l04. Play: Ask one friendly question about your child's drawing or writing ('What was the weather?') and help them add that detail. Add-one-thing game: they choose one word or picture detail to add. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["W.K.5"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r04-l04"]
+    },
+    {
+      "id": "k3-r04-check-13",
+      "prompt": "'Let's make this sentence bigger: I like dogs. Tell me which dogs, or why.'",
+      "lookFor": "A longer complete sentence ('I like big dogs because they are soft').",
+      "ifNotYet": "Revisit k3-r04-l04. Play: Sentence stretch: start with 'The dog runs.' and add who, where, when: 'The big dog runs in the park.' Sentence builder strips (k3-pr-sentence-builder): build a sentence and make it longer. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.1.f"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r04-l04"]
+    },
+    {
+      "id": "k3-r04-check-08",
+      "prompt": "'Write these letters for me: k, f, r, B, E.'",
+      "lookFor": "k, f, r, B, E, readable.",
+      "ifNotYet": "Revisit k3-r04-l03, k3-f03-l04, k3-f06-l04. Play: Letter formation practice (k3-pr-handwriting): 3 letters a day, start at the dot, say the strokes. Write in fun materials: shaving cream, chalk, a steamy window. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.1.a"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r04-l03"]
+    },
+    {
+      "id": "k3-r04-check-10",
+      "prompt": "'Spell the word fun for me.'",
+      "lookFor": "fun (fn earns 1).",
+      "ifNotYet": "Revisit k3-r04-l03, k3-f03-l04, k3-f04-l04, k3-f05-l04, k3-f06-l04, k3-f07-l04. Play: Daily spelling by sounds: one or two short words; praise every sound your child writes ('You heard /m/ and /p/!'). Write a shopping list together using sound spelling. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.2.d"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r04-l03"]
+    },
+    {
+      "id": "k3-r04-check-12",
+      "prompt": "'Writers often add one more reason. Can you think of another reason?'",
+      "lookFor": "Gives and adds (or dictates) a second reason.",
+      "ifNotYet": "Revisit k3-r04-l04. Play: Ask one friendly question about your child's drawing or writing ('What was the weather?') and help them add that detail. Add-one-thing game: they choose one word or picture detail to add. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["W.K.5"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r04-l04"]
+    },
+    {
+      "id": "k3-r04-check-14",
+      "prompt": "'Finish my sentence: My favorite toy...'",
+      "lookFor": "'My favorite toy is my bear.'",
+      "ifNotYet": "Revisit k3-r04-l04. Play: Sentence stretch: start with 'The dog runs.' and add who, where, when: 'The big dog runs in the park.' Sentence builder strips (k3-pr-sentence-builder): build a sentence and make it longer. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.1.f"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r04-l04"]
+    },
+    {
+      "id": "k3-r04-check-15",
+      "prompt": "Open a notes or drawing app with your child. 'Let's type your opinion.' Help them find letters; they type 'I like' and their topic word.",
+      "lookFor": "Types a few words with your guidance.",
+      "ifNotYet": "Revisit k3-r04-l05. Play: With you, your child types their name and a short sentence on a tablet or computer, or records a voice note about their drawing. Take a photo of their writing and send it to a relative together. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["W.K.6"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r04-l05"]
+    },
+    {
+      "id": "k3-r04-check-16",
+      "prompt": "'Let's publish it! Take a photo of your drawing and send it to Grandma (or save it).' Your child presses the buttons with you.",
+      "lookFor": "Takes the photo and sends or saves it with your guidance.",
+      "ifNotYet": "Revisit k3-r04-l05. Play: With you, your child types their name and a short sentence on a tablet or computer, or records a voice note about their drawing. Take a photo of their writing and send it to a relative together. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["W.K.6"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r04-l05"]
+    },
+    {
+      "id": "k3-r04-check-17",
+      "prompt": "Opinion show time! Your child reads or tells their opinion to the stuffed animal audience and you.",
+      "lookFor": "Loud enough to hear across the room, words clear.",
+      "ifNotYet": "Revisit k3-r04-l05. Play: Speaker of the day: your child tells the family about their day standing up, in a big clear voice. Feelings check-in: 'I feel ___ because ___.' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["SL.K.6"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r04-l05"]
+    },
+    {
+      "id": "k3-r04-check-18",
+      "prompt": "'How do you feel about your writing?'",
+      "lookFor": "A clear sentence ('I feel proud because...').",
+      "ifNotYet": "Revisit k3-r04-l05. Play: Speaker of the day: your child tells the family about their day standing up, in a big clear voice. Feelings check-in: 'I feel ___ because ___.' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["SL.K.6"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r04-l05"]
+    },
+    {
+      "id": "k3-r04-check-m1",
+      "prompt": "Read your child's opinion sentence together. 'Let's make it even better. Can you add one more word or reason? And check: does it start with a capital?'",
+      "lookFor": "Adds a detail or reason; the first letter is a capital (your child fixes it if not). do they change their writing, not just say the new idea?",
+      "ifNotYet": "Revisit k3-r04-l02, k3-r04-l04. Play: Fix-up friend: once a week, read one piece of your child writing together, add one thing and check the capitals. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["W.K.5", "L.K.2.a"],
+      "lessons": ["k3-r04-l02", "k3-r04-l04"]
+    },
+    {
+      "id": "k3-r04-check-m2",
+      "prompt": "'Write the first letter of your favorite thing, a big one and a small one. Then tell the stuffed animals about it in a loud, clear voice.'",
+      "lookFor": "Both letters formed correctly; a clear sentence about your child's favorite thing. Can the stuffed animals at the back of the room hear them?",
+      "ifNotYet": "Revisit k3-r04-l03, k3-r04-l05. Play: Letter show and tell: your child writes the first letter of a toy, big and small, then tells the family about the toy. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["SL.K.6", "L.K.1.a"],
+      "lessons": ["k3-r04-l03", "k3-r04-l05"]
+    }
+  ],
+  "manipulativePdfs": [
+    "printables/pdf/k3-pr-writing-paper.pdf",
+    "printables/pdf/k3-pr-writing-frames.pdf",
+    "printables/pdf/k3-pr-letter-cards.pdf",
+    "printables/pdf/k3-pr-sound-boxes.pdf",
+    "printables/pdf/k3-pr-alphabet-chart.pdf",
+    "printables/pdf/k3-pr-sentence-builder.pdf",
+    "printables/pdf/k3-pr-things-i-can-do.pdf"
+  ]
+}

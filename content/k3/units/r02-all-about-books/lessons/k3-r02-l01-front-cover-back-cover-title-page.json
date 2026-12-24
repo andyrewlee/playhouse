@@ -1,0 +1,206 @@
+{
+  "id": "k3-r02-l01",
+  "order": 1,
+  "title": "Front cover, back cover, title page",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 5,
+  "standards": ["RI.K.5"],
+  "objective": "Given any book (storybook or nonfiction), your child holds it the right way up, points to and names the front cover, the back cover and the title page, and tells what each one is for (the front shows the title and author, the title page inside tells the title again, the back tells a little about the book).",
+  "objectiveChild": "I can show the front cover, the back cover and the title page of a book.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "The read-aloud story in this lesson, Poppy Makes a Book",
+    "Parts of a book labels",
+    "4 or 5 real books from your shelf (include at least one nonfiction book, and one your child hasn't seen)",
+    "2 sheets of paper folded in half and stapled (a blank mini-book)",
+    "3 sticky notes",
+    "6 index cards for the Book Part Hunt game",
+    "Crayons",
+    "Sticky tack or tape for the labels"
+  ],
+  "manipulatives": ["k3-pr-book-parts"],
+  "vocabulary": [
+    {"word": "front cover", "meaning": "The outside of the book you see first. It shows the title."},
+    {
+      "word": "back cover",
+      "meaning": "The outside of the book at the end. It often tells what the book is about."
+    },
+    {"word": "title page", "meaning": "A page near the front, inside, that tells the title again."},
+    {"word": "title", "meaning": "The name of a book."}
+  ],
+  "checks": [
+    {
+      "id": "k3-r02-l01-c1",
+      "prompt": "Hand your child a book. 'Show me the front cover.'",
+      "lookFor": "Points to the front cover",
+      "ifNotYet": "Play the book part hunt with labels for two more days, using one book at a time, then check again.",
+      "standards": ["RI.K.5"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-r02-l01-c2",
+      "prompt": "'Now find the title page.'",
+      "lookFor": "Opens to the title page (inside, near the front, with the title)",
+      "ifNotYet": "Play the book part hunt with labels for two more days, using one book at a time, then check again.",
+      "standards": ["RI.K.5"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-r02-l01-c3",
+      "prompt": "'Show me the back cover.'",
+      "lookFor": "Turns the book over to the back cover",
+      "ifNotYet": "Play the book part hunt with labels for two more days, using one book at a time, then check again.",
+      "standards": ["RI.K.5"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-r02-l01-c4",
+      "prompt": "'What can you find on the front cover?'",
+      "lookFor": "The title (and often the author's name and a picture)",
+      "ifNotYet": "Play the book part hunt with labels for two more days, using one book at a time, then check again.",
+      "standards": ["RI.K.5"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Make My Own Book",
+        "instructions_parent": "This page is the plan for their own mini-book. Read each box to them. They draw a front cover, a title page and a back cover. Write the title they tell you lightly so they can trace it, or let them write the first letters themselves. Then copy them three parts onto your stapled mini-book (or cut the boxes out and glue them in).",
+        "items": [
+          {
+            "type": "draw-box",
+            "prompt": "Front cover: Draw a picture and write the title of your book.",
+            "lines": 2
+          },
+          {
+            "type": "trace-write",
+            "glyphs": ["by", "by", "by"],
+            "prompt": "Trace 'by'. Then write your name. You are the author!"
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Title page: Write the title again and your name.",
+            "lines": 2
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Back cover: Draw or tell what your book is about.",
+            "lines": 2
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-book-parts"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Think about the parts of a book. Which part of a book do you see first?",
+        "options": [
+          {"text": "the back cover"},
+          {"text": "the front cover"},
+          {"text": "the last page"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Hold a real book. Which side do you see first?",
+          "Is it on the outside of the book or inside?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which page is inside the book and tells the title again?",
+        "options": [
+          {"text": "the title page"},
+          {"text": "the back cover"},
+          {"text": "the front cover"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Hold a real book. Which side do you see first?",
+          "Is it on the outside of the book or inside?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which part is on the outside at the very end of the book?",
+        "options": [
+          {"text": "the title page"},
+          {"text": "the front cover"},
+          {"text": "the back cover"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Hold a real book. Which side do you see first?",
+          "Is it on the outside of the book or inside?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is a title?",
+        "options": [
+          {"picture": "book", "text": "the name of the book"},
+          {"picture": "carrot", "text": "a picture of a carrot"},
+          {"picture": "pencil", "text": "a kind of pencil"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Hold a real book. Which side do you see first?",
+          "Is it on the outside of the book or inside?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the parts of a book in order, first to last.",
+        "items": [{"text": "front cover"}, {"text": "title page"}, {"text": "back cover"}],
+        "hints": [
+          "What do you see when you pick the book up?",
+          "Which part do you see last, when you close the book?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the parts of a book in order, first to last.",
+        "items": [
+          {"text": "front cover"},
+          {"text": "title page"},
+          {"text": "the story pages"},
+          {"text": "back cover"}
+        ],
+        "hints": [
+          "What do you see when you pick the book up?",
+          "Which part do you see last, when you close the book?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the parts of a book in order, first to last.",
+        "items": [
+          {"picture": "crayon", "text": "Poppy draws pictures of the garden."},
+          {"picture": "book", "text": "Poppy writes the title on the front cover."},
+          {"picture": "grandma", "text": "Grandma reads the back cover and laughs."}
+        ],
+        "hints": [
+          "What do you see when you pick the book up?",
+          "Which part do you see last, when you close the book?"
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Get a real book. Your grown-up will listen. Show the front cover. What is the title? Ask your grown-up to read it with you."
+      },
+      {"type": "say-aloud", "say": "Open to the title page. What does it tell you?"},
+      {"type": "say-aloud", "say": "Turn to the back cover. What do you think the book is about?"},
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Book Part Hunt: Spread out the books. Call out a part ('Find a back cover!'). Your child runs to a book, finds it and sticks on the label. Switch roles so they call out parts for you, and make a silly mistake for them to catch."
+      }
+    ]
+  }
+}

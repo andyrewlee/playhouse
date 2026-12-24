@@ -1,0 +1,175 @@
+{
+  "id": "g7-w02-l04",
+  "order": 4,
+  "title": "Transitions across time and setting, and a conclusion that reflects",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.7.3.c", "W.7.3.e"],
+  "objective": "Your child uses a variety of transition words, phrases and clauses to show the order of events and to signal shifts from one time frame or setting to another: into and out of a flashback, forward in time and across to another place at the same moment. Your child also writes a conclusion that follows from the events and reflects on them, showing what the character understands now in the story's own details instead of preaching a moral.",
+  "objectiveChild": "I can use transition words, phrases and clauses to signal shifts in time and setting, and write a conclusion that follows from my story and reflects on what it meant.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Index cards cut in half to make 30 transition cards",
+    "4 more index cards",
+    "Markers in three colors",
+    "A piece of string about a meter long",
+    "Sticky notes",
+    "The model story Low Tide",
+    "The unit story draft from the writing folder",
+    "A highlighter",
+    "Slips of paper",
+    "Lined paper",
+    "A pencil",
+    "A colored pencil"
+  ],
+  "vocabulary": [
+    {"word": "transition", "meaning": "A word, phrase or clause that shows how events connect in time or place, such as meanwhile, an hour earlier or as soon as the bell rang."},
+    {"word": "transition clause", "meaning": "A transition with its own subject and verb, such as 'When I was eight' or 'While Mae was in the parking lot'."},
+    {"word": "time frame", "meaning": "The time a part of a story happens in, such as now, a memory from years ago, or later that night."},
+    {"word": "flashback", "meaning": "A part of a story that jumps back to an earlier time, then returns to the present."},
+    {"word": "flash-forward", "meaning": "A part of a story that jumps ahead to a later time."},
+    {"word": "reflection", "meaning": "The part of a conclusion that shows what an experience meant to the character, in the story's own details, without preaching a moral."}
+  ],
+  "prerequisites": ["g7-w02-l02", "g7-w02-l01"],
+  "checks": [
+    {
+      "id": "g7-w02-l04-c1",
+      "prompt": "Say: 'Write these events as a short narrative with a different transition for each one. Use at least two transition clauses, and clearly signal the jump back in time, the return to the present, the cut to another setting at the same moment and the jump forward. Kwame is about to perform his first magic trick at the talent show. He remembers his grandfather teaching him the trick at the kitchen table. At the same moment, his sister is sneaking into the back of the auditorium. Kwame performs the trick. A month later, he teaches it to his little cousin.'",
+      "lookFor": "Five or more different, fitting transitions with at least two clauses (such as 'As Kwame stepped into the spotlight' or 'When he was seven'), a clear signal into the memory and back out (such as 'Now'), a cut to another setting that signals it is the same moment (such as 'At that moment, at the back of the auditorium'), and a forward jump (such as 'A month later'), with the order easy to follow.",
+      "ifNotYet": "Draw the events as a timeline first, with the memory as a loop and the sister as a second line beside the first. Give your child the three piles of transition cards and have them choose one card for each move before writing. Try again the next day.",
+      "standards": ["W.7.3.c"],
+      "milestone": "Uses varied transition words, phrases and clauses to show order and signal shifts in time frame and setting."
+    },
+    {
+      "id": "g7-w02-l04-c2",
+      "prompt": "Read aloud: 'Marisol wanted to beat her older brother at chess, and lost to him every week. She studied endgames from a library book for a month. On Saturday she finally beat him. The moral of the story is that hard work pays off.' Say: 'The ending preaches. Rewrite the last part as a conclusion that follows from the events and reflects, using a detail or thought that belongs only to this story.'",
+      "lookFor": "A conclusion where the win comes from the studying (such as an endgame from the library book), and a reflection shown through this story's own details or Marisol's thought (such as her brother asking to borrow the book, or Marisol noticing she cares less about winning than about the game), with no general moral.",
+      "ifNotYet": "Ask the four questions one at a time: 'What did Marisol want? Does she get it because of what she did? What is different now? What does she understand, and which detail could show it?' Write each answer as one sentence, then put them together.",
+      "standards": ["W.7.3.e"],
+      "milestone": "Writes a conclusion that follows from the events and reflects on them in the story's own details."
+    },
+    {
+      "id": "g7-w02-l04-c3",
+      "prompt": "Your child rereads the unit story draft. Say: 'Find every shift in time or setting. Show me the signal in and the signal out for each one. Then read me your conclusion and tell me what your character understands at the end that they didn't at the beginning.'",
+      "lookFor": "Every shift in time frame or setting has a clear signal in and, where needed, out; at least two transition clauses; and a conclusion that ties back to the character's want, grows out of the events and shows what the character understands now through a detail or thought, not a moral.",
+      "ifNotYet": "Run the reader test cases from the computer science twist on each paragraph together. For the conclusion, have your child finish the sentence 'At the start, my character thought... At the end, they know...' and then find a detail that shows it.",
+      "standards": ["W.7.3.c", "W.7.3.e"],
+      "milestone": "Signals every shift in the unit story and ends it with a conclusion that follows and reflects."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-w02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Transitions across time and setting, and a conclusion that reflects",
+        "instructions_parent": "Your child writes each answer on the page; read the items aloud if that helps. For 10, have their unit story draft on the table and tick Done when the revision is finished.",
+        "items": [
+          {"type": "problem", "text": "What are three kinds of shifts a transition can signal in a narrative?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Word, phrase or clause? (a) \"Meanwhile\" (b) \"On the other side of the door\" (c) \"As soon as the bus pulled away\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Order of events, shift in time or shift in setting? \"Three summers later\"", "answer": "box", "box_width": 2.4},
+          {"type": "problem", "text": "Order of events, shift in time or shift in setting? \"Across the hall, in the principal's office\"", "answer": "box", "box_width": 2.4},
+          {"type": "problem", "text": "Add a transition clause that takes the reader into a memory: \"Kara stared at the diving board. ___, she had climbed this same ladder and climbed right back down.\"", "answer": "none"},
+          {"type": "problem", "text": "Add a transition that brings the reader back out of the memory in item 5.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Rewrite with a different transition for each event, including one shift in setting: \"Then Nico finished his speech. Then his sister was waiting in the hallway. Then the judges announced the winners. Then they went out for dinner.\"", "answer": "lines", "lines": 5},
+          {"type": "problem", "text": "This conclusion preaches instead of reflecting: \"Max learned that honesty is the best policy, and that is the lesson of this story.\" Rewrite it as a reflection in the story's own details. (Max found a wallet with sixty dollars in it, almost kept it, then returned it to the owner, an older woman who ran the corner store.)", "answer": "lines", "lines": 5},
+          {"type": "problem", "text": "This conclusion doesn't follow from the events: \"Ella had practiced for weeks for the spelling bee but kept missing words with silent letters. On the day of the bee, the power went out and the bee was canceled, so she won.\" Write a conclusion that follows and reflects.", "answer": "lines", "lines": 5},
+          {"type": "oral", "text": "Revise your unit story: replace at least three more weak transitions, check that every shift in time or place is signaled in and out, and reread your conclusion with the four questions."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Your child sorts transitions by the shift they signal, finds a transition clause, picks the signal that brings a reader out of a flashback, puts Low Tide in the order the events really happened and chooses the conclusion that follows and reflects.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Transitions show the order of events and signal every jump in time or place. A conclusion should follow from the events and reflect on what they meant.",
+        "show": {"text": "Signal in. Signal out. End with what the character understands now."}
+      },
+      {
+        "type": "sort",
+        "say": "What does each transition signal? Sort them.",
+        "bins": [{"text": "Order of events"}, {"text": "Shift in time"}, {"text": "Shift in setting"}],
+        "items": [
+          {"text": "Two minutes later", "bin": 0},
+          {"text": "As soon as the red light blinked on", "bin": 0},
+          {"text": "Last August, when I came out the back door", "bin": 1},
+          {"text": "Three years earlier", "bin": 1},
+          {"text": "Meanwhile, up in the parking lot", "bin": 2},
+          {"text": "Across town, in the hospital waiting room", "bin": 2}
+        ],
+        "hints": [
+          "An order transition moves to the next event in the same time and place. A shift jumps to another time or another place.",
+          "Does it name an earlier or later time, or a different place?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which of these transitions is a clause, with its own subject and verb?",
+        "options": [
+          {"text": "The next morning"},
+          {"text": "Meanwhile"},
+          {"text": "While Mae was opening the first-aid kit"}
+        ],
+        "answer": 2,
+        "hints": [
+          "A clause has someone or something doing an action. Which transition has a person and a verb?",
+          "Find the subject Mae and the verb was opening."
+        ],
+        "praise": "Yes! Mae is the subject and was opening is the verb, so it is a clause. It tells the reader both when and where."
+      },
+      {
+        "type": "choose",
+        "say": "A story jumps back to a memory: 'When she was five, Ana had fallen off this same pier.' Which next sentence brings the reader back to the present most clearly?",
+        "options": [
+          {"text": "Now, seven years later, Ana stood at the edge of the pier and looked down."},
+          {"text": "She had cried for an hour."},
+          {"text": "The water was cold."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Which sentence has a signal that says we are back in the present?",
+          "Look for words like now or years later."
+        ],
+        "praise": "Right. Now and seven years later signal the return, so the reader isn't left stuck in the memory."
+      },
+      {
+        "type": "order",
+        "say": "Low Tide tells some events out of order. Put these in the order they really happened in time.",
+        "items": [
+          {"text": "Jonah leaves the back gate open, and Bean runs six blocks away."},
+          {"text": "Mae tapes the tide chart to the cooler and explains the whistle."},
+          {"text": "Theo cuts his hand on a barnacle."},
+          {"text": "Jonah carries Wren back across the channel."},
+          {"text": "Mae hands Jonah the whistle on a cord the next Saturday."}
+        ],
+        "hints": [
+          "The flashback about Bean comes in the middle of the story, but when did it really happen?",
+          "Last August comes before this Saturday, and this Saturday comes before the next Saturday."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which conclusion for Low Tide follows from the events and reflects, without preaching?",
+        "options": [
+          {"text": "The moral of the story is that responsibility is very important, so always watch little kids."},
+          {"text": "The next Saturday, Mae handed me the whistle on a cord without a word. I counted every two minutes all morning, and between counts, I looked up."},
+          {"text": "Then we went home and had lunch. The end."}
+        ],
+        "answer": 1,
+        "hints": [
+          "One ending preaches a moral, and one just stops. Which shows what Jonah understands, in this story's own details?",
+          "Which ending ties back to Jonah wanting to be trusted?"
+        ],
+        "praise": "Yes. The whistle, the counting and looking up all come from this story, and they show that Jonah has changed without a single word of preaching."
+      },
+      {
+        "type": "done",
+        "say": "Your readers will never get lost in your stories!",
+        "offscreen": "Tell a grown-up a short story about your week that jumps back to a memory and returns, and use a clear signal each way."
+      }
+    ]
+  }
+}

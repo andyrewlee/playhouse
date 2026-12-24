@@ -1,0 +1,207 @@
+{
+  "id": "g2-r01-l05",
+  "order": 5,
+  "title": "Rhythm, rhyme and repeated lines",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.2.4", "RL.2.10"],
+  "objective": "Your child describes how a regular beat, alliteration, rhymes and repeated lines give a poem or song its rhythm and help show its meaning. They read a grade 2 poem aloud with a steady beat, with help on a few words if needed.",
+  "objectiveChild": "I can find beats, rhymes, repeated lines and same-sound words in a poem and tell how they help the poem.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The poems The Night Train and Puddle Day in this lesson",
+    "A copy of each poem to mark on",
+    "Two wooden spoons",
+    "A pot",
+    "Three colored crayons",
+    "Paper",
+    "A pencil",
+    "Tape"
+  ],
+  "vocabulary": [
+    {"word": "rhythm", "meaning": "The steady beat you can clap or tap when you read a poem or sing a song."},
+    {"word": "rhyme", "meaning": "Words that sound the same at the end, like track and back."},
+    {"word": "repeated line", "meaning": "A line that comes back again and again in a poem or song."},
+    {"word": "alliteration", "meaning": "Words close together that start with the same sound, like sleepy, snug."}
+  ],
+  "prerequisites": ["g2-r01-l04", "g1-r01-l04"],
+  "checks": [
+    {
+      "id": "g2-r01-l05-c1",
+      "prompt": "Ask: 'In The Night Train, find a pair of rhyming words, the line that repeats, and two words close together that start with the same sound.'",
+      "lookFor": "A rhyme such as track and back or low and blow; the repeated line Clickety-clack, down the track; an alliteration such as sleepy, snug or slower, sigh.",
+      "ifNotYet": "Mark one feature at a time with a different crayon: first underline the last word of each line and find pairs that sound alike, then circle the line you hear again and again.",
+      "standards": ["RL.2.4"],
+      "milestone": "Finds a rhyme, a repeated line and an alliteration in a new poem without help."
+    },
+    {
+      "id": "g2-r01-l05-c2",
+      "prompt": "Ask: 'How does the line Clickety-clack, down the track help the poem? How do the words in the last verse show the train slowing down?'",
+      "lookFor": "The line sounds like train wheels and comes back like the wheels going round; the steady beat feels like riding a train. 'Slower, slower, hiss and sigh' and 'squeak and stop' make you read slowly, and the last line changes to 'the train is back' because the trip is over.",
+      "ifNotYet": "Tap the beat with spoons as you read verse 1 together, then read the last verse slowly. Ask 'Does the poem feel fast or slow here? Which words make it feel that way?'",
+      "standards": ["RL.2.4"],
+      "milestone": "Explains how a repeated line or sound words add rhythm and meaning."
+    },
+    {
+      "id": "g2-r01-l05-c3",
+      "prompt": "Ask your child to read The Night Train aloud with a steady beat.",
+      "lookFor": "Reads all three verses with your help on no more than a few words, keeping a steady beat and slowing down in the last verse.",
+      "ifNotYet": "Echo read one verse at a time: you read a line, your child reads it back, tapping the beat together.",
+      "standards": ["RL.2.10"],
+      "milestone": "Reads a grade 2 poem aloud with a steady beat and help on only a few words."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-r01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Rhythm, rhyme and repeated lines",
+        "instructions_parent": "Read both poems aloud together, tapping the beat. Then read each task aloud. Your child answers out loud, and can underline or circle words right in the poems and write a few words on the line. Sing The Wheels on the Bus before the last two.",
+        "items": [
+          {"type": "info", "title": "The Night Train", "text": "Clickety-clack, down the track,\nThe night train rolls and won't look back.\nPast the pond where the frogs are croaking,\nPast the farm where the chimney's smoking.\nClickety-clack, down the track.\n\nPast the town where the lights are low,\nPast the hills where the cold winds blow.\nSleepy people, snug and deep,\nRocking, rocking, fall asleep.\nClickety-clack, down the track.\n\nSlower, slower, hiss and sigh,\nUnder the moon so round and high.\nInto the station, squeak and stop.\nOut climb the people, hop, hop, hop.\nClickety-clack... the train is back."},
+          {"type": "info", "title": "Puddle Day", "text": "Splish! Splash! Puddle day!\nBoots on, coats on, out to play!\nBig puddles, small puddles, puddles brown and deep,\nJump in all of them, leap, leap, leap!\nSplish! Splash! Puddle day!\nMuddy, muddy, all the way!"},
+          {"type": "problem", "text": "Which line repeats in The Night Train?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Aroha is writing a train song and needs two words that rhyme with track. Which two can Aroha borrow from the poem?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Find a pair of rhyming words in verse 2.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Find two words close together that start with the same sound.", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Say \"Clickety-clack\" and tap it. What does it sound like?"},
+          {"type": "problem", "text": "Which words in the last verse make you read more slowly?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Why does the very last line change from \"down the track\" to \"the train is back\"?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "In Puddle Day, which line repeats, and which words rhyme with day?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "In The Wheels on the Bus, which words repeat in every verse?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Dmitri's baby sister can only sing the repeated line of her favorite song. Why do you think songs repeat lines so often?", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read The Night Train and Puddle Day aloud together, tapping the beat, before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Poems and songs use a steady beat, rhymes, repeated lines and words that start with the same sound. These make the words fun to say and help show what the poem means.",
+        "show": {"text": "Clickety-clack, down the track."}
+      },
+      {
+        "type": "choose",
+        "say": "Which word rhymes with track?",
+        "options": [{"text": "train"}, {"text": "back"}, {"text": "night"}],
+        "answer": 1,
+        "hints": [
+          "Say each word and listen to the end: track, train. Do they end the same?",
+          "Look at the second line of the poem. Which word at the end sounds like track?"
+        ],
+        "praise": "Yes. You heard the rhyme at the end."
+      },
+      {
+        "type": "choose",
+        "say": "Which line comes back again and again in The Night Train?",
+        "options": [
+          {"text": "Under the moon so round and high."},
+          {"text": "Past the town where the lights are low."},
+          {"text": "Clickety-clack, down the track."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Look at the last line of each verse.",
+          "Which line do you see at the end of verse 1 and at the end of verse 2?"
+        ],
+        "praise": "Right. That is the repeated line."
+      },
+      {
+        "type": "choose",
+        "say": "Why do you think the poet keeps repeating 'Clickety-clack, down the track'?",
+        "options": [
+          {"text": "It sounds like train wheels going round, again and again."},
+          {"text": "The poet forgot what to write."},
+          {"text": "It tells us the train is a bus."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Say clickety-clack out loud. What does it sound like?",
+          "Train wheels make the same sound over and over. What does the repeated line do?"
+        ],
+        "praise": "Yes. The repeated line gives the poem a train's rhythm."
+      },
+      {
+        "type": "choose",
+        "say": "Which pair of words has the same first sound, like alliteration?",
+        "options": [{"text": "sleepy, snug"}, {"text": "moon, high"}, {"text": "town, low"}],
+        "answer": 0,
+        "hints": [
+          "Say just the first sound of each word in a pair.",
+          "Which pair starts with the same /s/ sound?"
+        ],
+        "praise": "Right. Sleepy, snug: that is alliteration."
+      },
+      {
+        "type": "sort",
+        "say": "Do the two words rhyme? Sort each pair.",
+        "bins": [{"text": "They rhyme"}, {"text": "They don't rhyme"}],
+        "items": [
+          {"text": "low, blow", "bin": 0},
+          {"text": "sigh, high", "bin": 0},
+          {"text": "stop, track", "bin": 1},
+          {"text": "pond, farm", "bin": 1}
+        ],
+        "hints": [
+          "Say each pair and listen only to the ending sounds.",
+          "Low and blow both end with the same sound. Do stop and track?"
+        ],
+        "praise": "Good ears. You can hear which endings match."
+      },
+      {
+        "type": "choose",
+        "say": "The last verse begins: 'Slower, slower, hiss and sigh.' What is happening to the train?",
+        "options": [
+          {"text": "It is speeding up."},
+          {"text": "It is slowing down to stop at the station."},
+          {"text": "It is going up a hill."}
+        ],
+        "answer": 1,
+        "hints": [
+          "What does the word slower tell you?",
+          "Read the next lines: 'Into the station, squeak and stop.' What is the train about to do?"
+        ],
+        "praise": "Yes. The words slow down just like the train."
+      },
+      {
+        "type": "choose",
+        "say": "At the very end, the repeated line changes to 'the train is back.' What does that tell you?",
+        "options": [
+          {"text": "The trip is just starting."},
+          {"text": "The train is lost."},
+          {"text": "The trip is over."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Where is the train in the last verse?",
+          "The people climb out at the station. Is the trip starting or finishing?"
+        ],
+        "praise": "Right. Changing the repeated line shows the ending."
+      },
+      {
+        "type": "choose",
+        "say": "In Puddle Day, the poet writes 'leap, leap, leap.' Why say it three times?",
+        "options": [
+          {"text": "To make the poem quieter."},
+          {"text": "To show jumping into one puddle after another."},
+          {"text": "To tell us it is night."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Read the line before it: 'Jump in all of them.'",
+          "If you jump in all the puddles, how many times do you leap?"
+        ],
+        "praise": "Yes. Repeating a word can show an action happening again and again."
+      },
+      {
+        "type": "done",
+        "say": "You found the beat, the rhymes and the repeated lines!",
+        "offscreen": "Sing a song you know with your grown-up and clap the beat. Which line comes back again and again?"
+      }
+    ]
+  }
+}

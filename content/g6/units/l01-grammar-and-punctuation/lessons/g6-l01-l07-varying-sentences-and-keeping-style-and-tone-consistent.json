@@ -1,0 +1,129 @@
+{
+  "id": "g6-l01-l07",
+  "order": 7,
+  "title": "Varying sentences and keeping style and tone consistent",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.6.3.a", "L.6.3.b"],
+  "objective": "Your child varies sentence patterns for meaning, reader interest and style: mixing short and long sentences, opening with a phrase or clause, combining ideas into compound and complex sentences, and using a question or a short punch on purpose. Your child also keeps style and tone consistent, so a formal report doesn't slip into slang and a suspenseful story doesn't suddenly joke, and revises sentences that break the tone.",
+  "objectiveChild": "I can mix up my sentence patterns on purpose and keep the same tone from the start of a piece to the end.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The article The Lens That Lit the Coast from this lesson, copied or printed",
+    "Highlighters in three colors",
+    "Paper strips",
+    "Scissors",
+    "Tape",
+    "A ruler",
+    "Lined paper",
+    "A pencil",
+    "Index cards"
+  ],
+  "vocabulary": [
+    {"word": "sentence pattern", "meaning": "The shape of a sentence: how long it is, how it opens and how its parts are joined."},
+    {"word": "compound sentence", "meaning": "Two complete thoughts joined by a comma and a word such as and, but or so, or by a semicolon."},
+    {"word": "complex sentence", "meaning": "A sentence with a main thought and a part that can't stand alone, often starting with when, because, although or if."},
+    {"word": "style", "meaning": "How a writer uses words and sentences: plain or fancy, short or flowing, formal or casual."},
+    {"word": "tone", "meaning": "The attitude a piece of writing shows toward its topic and reader, such as serious, playful, eerie or excited."},
+    {"word": "formal", "meaning": "Careful, polished language for school reports, speeches and official writing, with no slang."}
+  ],
+  "prerequisites": ["g6-l01-l06", "g6-l01-l05"],
+  "checks": [
+    {
+      "id": "g6-l01-l07-c1",
+      "prompt": "Write: 'The storm hit at night. The wind howled. The power went out. We lit candles. We told stories.' Say: 'Revise this so it uses at least three different sentence patterns. Then tell me why you kept or made one sentence short.'",
+      "lookFor": "A revision with at least three patterns, such as an opener (When the storm hit at night, the wind howled), a compound or complex sentence (We lit candles, and we told stories until midnight) and one short sentence kept for effect (The power went out.), with a reason about meaning or interest.",
+      "ifNotYet": "Play Sentence remix for a few days with one choppy paragraph a day, using a different pattern card each time.",
+      "standards": ["L.6.3.a"],
+      "milestone": "Secure: three patterns used, meaning kept, and a reason given."
+    },
+    {
+      "id": "g6-l01-l07-c2",
+      "prompt": "Write: 'The Fresnel lens changed lighthouses. Before it, many lighthouses were dim, which was a total bummer for sailors. Fresnel's design used rings of glass prisms, and honestly it's genius.' Ask: 'This is for a museum sign. Which words break the tone? Rewrite them.'",
+      "lookFor": "Your child finds a total bummer and honestly it's genius as too casual for a museum sign, and rewrites them formally, such as which put sailors in danger and a design that was both simple and brilliant.",
+      "ifNotYet": "Play Tone switch for a few days, rewriting one casual sentence a day for a formal reader.",
+      "standards": ["L.6.3.b"],
+      "milestone": "Secure: both tone breaks found and rewritten formally."
+    },
+    {
+      "id": "g6-l01-l07-c3",
+      "prompt": "Say: 'Write a four-sentence paragraph for a museum sign about an invention you use every day. Use at least two different sentence patterns and keep a formal tone the whole way through.'",
+      "lookFor": "Four sentences on one invention, with at least two patterns (for example, an opener and a complex sentence) and no slang or jokes that break the formal tone.",
+      "ifNotYet": "For a few days, write one formal sentence a day about an object in your home, and check it with the question: would a museum print this?",
+      "standards": ["L.6.3.a", "L.6.3.b"],
+      "milestone": "Secure: two or more patterns and a steady formal tone."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-l01-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Varying sentences and keeping style and tone consistent",
+        "instructions_parent": "Item 6 uses the article on the page. Read each item aloud with your child; they write the answers.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Combine with an opener: The game ended. The fans ran onto the field.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Combine with because: We stayed inside. It was raining hard.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Combine with although: The trail was steep. Everyone reached the top.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Combine with but: Amara practiced the piano piece for weeks. The recital was still nerve-racking.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Rewrite this paragraph so the most important idea stands out in a short sentence: We searched the attic for an hour and looked under boxes and behind old furniture and inside trunks, and then we found the letter.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Name the tone of the article The Lens That Lit the Coast in two words, and give one sentence from it as evidence.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Find the tone break and rewrite it: The volcano erupted with incredible force, sending ash high into the sky. Nearby villages were evacuated, which was a huge pain for everybody.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Find the tone break and rewrite it: The house was silent. A floorboard creaked somewhere above me. I held my breath. Also, my socks were super comfy.", "answer": "lines", "lines": 2},
+          {"type": "write", "text": "Write the same piece of news twice: once as a formal announcement for a school newsletter and once as a text to a friend.", "lines": 4},
+          {"type": "write", "text": "Write a three-sentence paragraph about a storm that uses three different sentence patterns and a serious tone.", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Good writers mix their sentence patterns and keep one tone from start to finish.", "show": {"text": "Short. Then a longer sentence that builds, adds detail and carries the reader forward. Mix them."}},
+      {
+        "type": "choose",
+        "say": "Which revision varies the sentences best? The bell rang. We grabbed our bags. We ran outside.",
+        "options": [{"text": "The bell rang and we grabbed our bags and we ran outside."}, {"text": "When the bell rang, we grabbed our bags and ran outside."}, {"text": "The bell rang. We grabbed bags. We ran out."}],
+        "answer": 1,
+        "hints": ["Which choice still sounds choppy, and which one strings and after and?", "The best choice opens with a when clause and joins the actions smoothly."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence opens with a phrase that tells where?",
+        "options": [{"text": "A heron waited beneath the old bridge."}, {"text": "The heron waited and waited."}, {"text": "Beneath the old bridge, a heron waited."}],
+        "answer": 2,
+        "hints": ["Look only at the first few words of each sentence.", "Which sentence puts the place before the subject, followed by a comma?"]
+      },
+      {
+        "type": "choose",
+        "say": "This report has a formal tone. Which sentence keeps it?",
+        "options": [{"text": "The lens bent light into a strong, narrow beam."}, {"text": "The lens made the light, like, way brighter."}, {"text": "The lens was honestly so awesome."}],
+        "answer": 0,
+        "hints": ["Which choices sound like a text to a friend?", "Formal writing has no slang or filler words such as like and honestly."]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the sentences by tone.",
+        "bins": [{"text": "Formal"}, {"text": "Casual"}],
+        "items": [{"text": "The results surprised the scientists.", "bin": 0}, {"text": "The results totally blew everyone's minds.", "bin": 1}, {"text": "Sailors could see the light from miles away.", "bin": 0}, {"text": "Sailors were like, whoa, look at that light.", "bin": 1}],
+        "hints": ["Which sentences would fit in a history book?", "Words such as totally, like and whoa are casual."]
+      },
+      {
+        "type": "choose",
+        "say": "A spooky story is building suspense. Which next sentence keeps the tone?",
+        "options": [{"text": "The door creaked open, inch by inch."}, {"text": "The door opened, which was kind of funny, haha."}, {"text": "The door opened. Anyway, dinner was tacos."}],
+        "answer": 0,
+        "hints": ["A spooky story should make the reader feel tense. Which choices break that feeling?", "Look for the choice that slows down and adds a creepy sound."]
+      },
+      {
+        "type": "choose",
+        "say": "Why might a writer put a very short sentence after several long ones?",
+        "options": [{"text": "because short sentences are always better"}, {"text": "to make an important point stand out"}, {"text": "to fill up space"}],
+        "answer": 1,
+        "hints": ["How does a short sentence feel after long ones: rushed, or sudden and strong?", "Think about the reader's attention. What does a sudden short sentence do to it?"]
+      },
+      {"type": "done", "say": "You mixed your sentence patterns and kept your tone steady.", "offscreen": "Read a paragraph you wrote aloud. Change one sentence's pattern, and check that every sentence fits the same tone."}
+    ]
+  }
+}

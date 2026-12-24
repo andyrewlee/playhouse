@@ -1,0 +1,118 @@
+{
+  "id": "g7-h02-l04",
+  "order": 4,
+  "title": "The Atlantic slave trade",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.His.6.6-8", "D2.His.16.6-8"],
+  "objective": "Your child learns what the Atlantic slave trade was and who resisted it, compares five sources by what each maker stood to gain, and joins them into a written argument.",
+  "objectiveChild": "I can explain what the Atlantic slave trade did to people, show how a writer's interests shaped a source, and build an argument from several sources.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "Five sheets of paper with the sources copied out",
+    "A map of the Atlantic Ocean",
+    "A ruler",
+    "Good paper and a pen",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "enslaved person", "meaning": "A person who is held as property by someone else and forced to work." },
+    { "word": "Middle Passage", "meaning": "The forced voyage of captive Africans across the Atlantic Ocean." },
+    { "word": "abolitionist", "meaning": "Someone who works to end slavery or the slave trade." },
+    { "word": "Maroons", "meaning": "People who escaped slavery and formed free communities, and their descendants." },
+    { "word": "testimony", "meaning": "What a person says about something they saw or lived through." }
+  ],
+  "prerequisites": ["g7-h02-l03"],
+  "checks": [
+    {
+      "id": "g7-h02-l04-c1",
+      "prompt": "Say: 'A slave trader told the British government that song and dance were promoted on the ships. A survivor wrote that there was hardly room to turn. How did each one's position shape what they wrote?'",
+      "lookFor": "The trader earned money from the ships and wanted the trade left alone, so he picked pleasant words and left out the force. The survivor had no reason to hide the suffering and wanted it ended.",
+      "ifNotYet": "Take one source at a time and ask 'What could this person lose if everybody knew the truth?'",
+      "standards": ["D2.His.6.6-8"],
+      "milestone": "Analyzes how a person's interests influenced the record they left."
+    },
+    {
+      "id": "g7-h02-l04-c2",
+      "prompt": "Say: 'Somebody tells you that people in the 1780s just didn't know the slave trade was cruel. Answer them. Use at least three sources, and join them together.'",
+      "lookFor": "A clear claim, three named sources (such as Equiano, the surgeons Wilberforce quoted, King Afonso, the ship plan, Norris's mention of chains), and words that show how they support one another.",
+      "ifNotYet": "Lay out the source sheets. Ask 'Which would you say first? Which one makes that one stronger?' Say it aloud before writing.",
+      "standards": ["D2.His.16.6-8"],
+      "milestone": "Organizes evidence into a coherent argument about the past."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-h02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The Atlantic slave trade",
+        "instructions_parent": "Your child may use the five source sheets for number 7. Go slowly, and let them talk an answer through before writing. Stop if they need to, and finish another day.",
+        "items": [
+          { "type": "problem", "text": "What was the Middle Passage?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "About 12.5 million people were forced onto ships, and about 10.7 million survived the crossing. How many died at sea, and about what percent is that?", "answer": "space", "space": 1.0 },
+          { "type": "problem", "text": "On a sketch map of the Atlantic, draw arrows and label what was carried along each: goods to Africa, people to the Americas, sugar to Europe.", "answer": "space", "space": 2.6 },
+          { "type": "problem", "text": "Why did so many ships go to Brazil and the Caribbean?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Robert Norris called the space where captives were chained their \"apartments\". How did his position shape that word?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Name three ways in which enslaved people resisted.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Write an argument of four or five sentences: did people in the 1780s know that the trade was cruel? Use at least three sources.", "answer": "lines", "lines": 8 },
+          { "type": "problem", "text": "A company reports \"a few minor injuries\" at its factory. What two other sources would you want, and how would you put them together?", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "These people all left us words about the Atlantic slave trade. Each stood in a different place.", "show": [{ "text": "a trader" }, { "text": "a king" }, { "text": "a survivor" }] },
+      {
+        "type": "choose",
+        "say": "Where were most captives taken?",
+        "options": [{ "text": "Brazil and the Caribbean" }, { "text": "North America" }, { "text": "England" }],
+        "answer": 0,
+        "hints": ["Where was most of the sugar grown?", "Fewer than four in a hundred were landed in North America."]
+      },
+      {
+        "type": "choose",
+        "say": "Why did the trader Robert Norris use gentle words like \"apartments\"?",
+        "options": [{ "text": "The ships were comfortable" }, { "text": "He had never seen a ship" }, { "text": "He made money from the trade and wanted it to go on" }],
+        "answer": 2,
+        "hints": ["Who was he speaking to, and what might they decide?", "What would he lose if the trade were stopped?"]
+      },
+      {
+        "type": "sort",
+        "say": "Which people wanted the trade stopped, and which profited from it?",
+        "bins": [{ "text": "Wanted it stopped" }, { "text": "Profited from it" }],
+        "items": [
+          { "text": "Olaudah Equiano", "bin": 0 },
+          { "text": "Liverpool ship owners", "bin": 1 },
+          { "text": "abolitionists in Plymouth", "bin": 0 },
+          { "text": "sugar planters", "bin": 1 }
+        ],
+        "hints": ["Who earned money when a ship sailed?", "Equiano wrote a book, and the abolitionists printed a ship plan. What were they hoping for?"]
+      },
+      {
+        "type": "choose",
+        "say": "Even Norris said that people were kept in chains. Why is that strong evidence?",
+        "options": [{ "text": "It hurts his own side, and he still admitted it" }, { "text": "Traders were always honest" }, { "text": "It is the longest source" }],
+        "answer": 0,
+        "hints": ["Did saying it help him or hurt him?", "When would you believe someone: when it helps them, or when it costs them?"]
+      },
+      {
+        "type": "choose",
+        "say": "Who were the Maroons of Jamaica?",
+        "options": [{ "text": "Sailors on the ships" }, { "text": "People who escaped slavery and built free towns" }, { "text": "Members of Parliament" }],
+        "answer": 1,
+        "hints": ["They lived in the mountains. Why there?", "The British signed a treaty with them in 1739, after failing to defeat them."]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is an argument, and not just a list?",
+        "options": [{ "text": "There was a trader, a book and a drawing" }, { "text": "It was very bad" }, { "text": "People knew: Equiano described it, and even a trader admitted the chains" }],
+        "answer": 2,
+        "hints": ["Which one makes a claim and gives reasons?", "Look for a word that joins one source to another."]
+      },
+      { "type": "done", "say": "You listened to people who were there, and weighed what they said.", "offscreen": "Tell someone one thing about Olaudah Equiano that they may not know." }
+    ]
+  }
+}

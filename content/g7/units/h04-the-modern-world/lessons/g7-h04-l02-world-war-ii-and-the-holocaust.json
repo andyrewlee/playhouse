@@ -1,0 +1,120 @@
+{
+  "id": "g7-h04-l02",
+  "order": 2,
+  "title": "World War II and the Holocaust",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.His.9.6-8", "D2.His.13.6-8"],
+  "objective": "Your child learns what the Holocaust was and how we know, classifies the kinds of sources behind a historical account, and judges how useful a source is by its maker, date, place, audience and purpose.",
+  "objectiveChild": "I can explain what the Holocaust was, name the kinds of sources that show it, and say what a source can and can't tell us.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "Six slips with the source cards",
+    "Five ordinary things from this week, such as a receipt or a note",
+    "A map of Europe",
+    "An envelope or a box",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "Holocaust", "meaning": "The planned persecution and murder of six million Jewish people by Nazi Germany and its helpers." },
+    { "word": "antisemitism", "meaning": "Hatred of or prejudice against Jewish people." },
+    { "word": "ghetto", "meaning": "Here, a closed part of a city where the Nazis forced Jewish people to live." },
+    { "word": "primary source", "meaning": "Something made at the time, or by someone who was there." },
+    { "word": "secondary source", "meaning": "An account made later by someone who studied other sources." },
+    { "word": "testimony", "meaning": "What a person tells about something they saw or lived through." }
+  ],
+  "prerequisites": ["g7-h04-l01", "g7-h02-l04"],
+  "checks": [
+    {
+      "id": "g7-h04-l02-c1",
+      "prompt": "Say: 'A new book about the Warsaw ghetto lists these at the back: a teacher's diary, ration cards, a German order, and an interview from 1995. Is the book primary or secondary? What kind of source is each thing in the list?'",
+      "lookFor": "The book is secondary. The diary is a personal record, the ration cards are objects, the order is an official document, and the interview is testimony given later. All four are primary.",
+      "ifNotYet": "Turn to the numbered notes in the passage and name the kind of source for two of them each day.",
+      "standards": ["D2.His.9.6-8"],
+      "milestone": "Classifies the kinds of sources used in a secondary account."
+    },
+    {
+      "id": "g7-h04-l02-c2",
+      "prompt": "Say: 'You have a secret Nazi report from 1941 and a letter that a father hid in 1942. You want to know how families felt. Which is more useful, and what would the other be better for?'",
+      "lookFor": "The letter, because someone who lived it wrote it, there, at the time. The report is better for places, dates and numbers, since officials made it for their own bosses and not for the public.",
+      "ifNotYet": "Practice with a receipt and a diary page of your own. Ask 'Which question can each one answer?'",
+      "standards": ["D2.His.13.6-8"],
+      "milestone": "Judges a source's usefulness by its maker, date, place, audience and purpose."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-h04-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "World War II and the Holocaust",
+        "instructions_parent": "Go gently. Your child may use the passage for 4 and 5, may talk an answer through and not write it, and may finish another day.",
+        "items": [
+          { "type": "problem", "text": "What was the Holocaust?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Name two groups besides Jewish people whom the Nazis persecuted and murdered.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "What is the difference between a primary source and a secondary source? Give one example of each from this lesson.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "The passage is a secondary source. Name three different kinds of sources that it draws on.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a chart with these headings: *source*, *who made it and when*, *for whom and why*, *what it can tell us*. Fill it in for the secret Nazi report of 1941 and for a hidden diary.", "answer": "space", "space": 2.6 },
+          { "type": "problem", "text": "Why can a killer's own report be useful evidence?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A film star posts a photograph, says that it shows a camp in 1943, and gives no source. List three questions you'd ask before you used it.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "You want to know what your town was like during the war. Choose the more useful source for the question \"What did people pay for bread?\": a novel written in 2010, or a store's account book from 1943. Explain why, and name a question for which the store's book would be no help.", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "In Warsaw, a group of people saved papers so that the truth would be known. How do historians use what they saved?", "show": [{ "text": "a diary" }, { "text": "a ticket" }, { "text": "a poster" }] },
+      {
+        "type": "choose",
+        "say": "What was the Holocaust?",
+        "options": [{ "text": "A battle between two armies" }, { "text": "The planned murder of six million Jewish people by Nazi Germany and its helpers" }, { "text": "A treaty that ended the war" }],
+        "answer": 1,
+        "hints": ["Were the people in the Warsaw ghetto soldiers?", "It was planned by a government. Against whom?"]
+      },
+      {
+        "type": "sort",
+        "say": "Primary or secondary?",
+        "bins": [{ "text": "Primary" }, { "text": "Secondary" }],
+        "items": [
+          { "text": "a diary written in the ghetto", "bin": 0 },
+          { "text": "a history book from 2015", "bin": 1 },
+          { "text": "a photograph taken in 1945", "bin": 0 },
+          { "text": "a museum's article today", "bin": 1 }
+        ],
+        "hints": ["Was the maker there, at the time?", "Someone who studies other sources and writes later makes a secondary source."]
+      },
+      {
+        "type": "place",
+        "say": "What kind of source is each one?",
+        "items": [{ "text": "a woman tells her story on film" }, { "text": "a typed order from the police" }, { "text": "a tram ticket" }],
+        "spots": [{ "text": "object" }, { "text": "testimony" }, { "text": "official document" }],
+        "answer": [1, 2, 0],
+        "hints": ["Testimony is what a person tells about their own life.", "Which one was made by an office? Which one is just a thing that someone kept?"]
+      },
+      {
+        "type": "choose",
+        "say": "A secret report was written by the killers for their own bosses. Why can historians use it?",
+        "options": [{ "text": "They weren't trying to fool the public with it, and it matches other sources" }, { "text": "Officials never make mistakes" }, { "text": "It is the only source there is" }],
+        "answer": 0,
+        "hints": ["Who was supposed to read it?", "Would they invent a crime of their own? What else agrees with it?"]
+      },
+      {
+        "type": "choose",
+        "say": "You want to know what children in the ghetto hoped for. Which source is the most useful?",
+        "options": [{ "text": "A train timetable" }, { "text": "A count of the city's people" }, { "text": "Essays that children wrote there" }],
+        "answer": 2,
+        "hints": ["Who could answer that question?", "Which source has a child's own words in it?"]
+      },
+      {
+        "type": "choose",
+        "say": "A survivor speaks on film 45 years later. What is a fair way to use it?",
+        "options": [{ "text": "Ignore it, because it's late" }, { "text": "Listen for what it was like, and check dates in records from the time" }, { "text": "Use it only for numbers" }],
+        "answer": 1,
+        "hints": ["What do people remember well all their lives? What do they mix up?", "Two kinds of sources can help each other."]
+      },
+      { "type": "done", "say": "You know what happened, and you know how we know.", "offscreen": "Choose one thing from this week to save. Write who made it, when, and why it matters." }
+    ]
+  }
+}

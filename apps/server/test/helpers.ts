@@ -1,0 +1,109 @@
+import { Database } from "bun:sqlite"
+import { readFile } from "node:fs/promises"
+import { join } from "node:path"
+import type { LevelId, PrintableSpec } from "@playhouse/curriculum"
+import { renderPages } from "@playhouse/printables/draw-pages"
+import type { OwnPictures } from "@playhouse/printables/own-pictures"
+import { PERSON_HEADER } from "@playhouse/family/api"
+import * as Effect from "effect/Effect"
+import { HttpServerRequest } from "effect/http/HttpServerRequest"
+import * as ServerRequest from "effect/http/HttpServerRequest"
+import * as HttpServerResponse from "effect/http/HttpServerResponse"
+import { makeCourses } from "../src/Courses.ts"
+import { familyFetch } from "../src/FamilyRoom.ts"
+import type { Sql } from "../src/Sql.ts"
+
+const ROOT = join(import.meta.dir, "../../..")
+
+/** The same three calls a Durable Object's storage gives, over a database in memory. */
+export const memorySql = (): Sql => {
+	const db = new Database(":memory:", { strict: true })
+	return {
+		all: (query, ...binds) => {
+			const statement = db.query(query)
+			const rows = statement.all(...(binds as Array<string>)) as Array<Record<string, unknown>>
+			// a Durable Object gives a blob as an ArrayBuffer; bun gives a Uint8Array
+			return rows.map((row) =>
+				Object.fromEntries(
+					Object.entries(row).map(([name, value]) => [
+						name,
+						value instanceof Uint8Array ? value.slice().buffer : value,
+					]),
+				),
+			)
+		},
+		run: (query, ...binds) => {
+			db.query(query).run(
+				...(binds.map((bind) =>
+					bind instanceof ArrayBuffer ? new Uint8Array(bind) : bind,
+				) as Array<string>),
+			)
+		},
+		atomically: (work) => db.transaction(work)(),
+	}
+}
+
+export const courses = makeCourses({
+	json: async (name) =>
+		JSON.parse(await readFile(join(ROOT, "packages/content/generated/app", name), "utf8")),
+})
+
+export const files = {
+	courses,
+	screenTypes: async () => "the screen types",
+	draw: (
+		level: LevelId,
+		id: string,
+		pages: PrintableSpec[],
+		pictures: OwnPictures,
+	): Promise<Uint8Array> => renderPages(level, id, pages, { pictures }),
+	coursePages: async () => ({ worksheets: [] }),
+}
+
+/** One family's object, asked as the server would ask it. */
+export const family = async (person = "ada@example.com") => {
+	let time = Date.parse("2026-12-14T10:00:00Z")
+	let ids = 0
+	const sql = memorySql()
+	const { fetch } = await Effect.runPromise(
+		Effect.scoped(
+			familyFetch(sql, files, { newId: () => `id${++ids}`, now: () => new Date(time) }),
+		),
+	)
+	const ask = (
+		path: string,
+		method = "GET",
+		body?: unknown,
+		headers: Readonly<Record<string, string>> = {},
+	): Promise<Response> =>
+		Effect.runPromise(
+			Effect.scoped(
+				Effect.map(
+					Effect.provideService(
+						fetch,
+						HttpServerRequest,
+						ServerRequest.fromWeb(
+							new Request(`https://playhouse.example${path}`, {
+								method,
+								headers: {
+									[PERSON_HEADER]: person,
+									"content-type": "application/json",
+									...headers,
+								},
+								...(body === undefined ? {} : { body: JSON.stringify(body) }),
+							}),
+						),
+					),
+					(response) => HttpServerResponse.toWeb(response),
+				),
+			),
+		)
+	return {
+		ask,
+		json: async (path: string, method?: string, body?: unknown): Promise<any> =>
+			(await ask(path, method, body)).json(),
+		wait: (ms: number) => {
+			time += ms
+		},
+	}
+}

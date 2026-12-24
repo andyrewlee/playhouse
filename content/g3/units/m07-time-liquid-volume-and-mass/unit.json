@@ -1,0 +1,110 @@
+{
+  "id": "g3-m07",
+  "number": 7,
+  "title": "Time, liquid volume and mass",
+  "theme": "Tell time to the nearest minute, measure time intervals in minutes and solve time story problems on a number line, then estimate and measure mass in grams and kilograms and liquid volume in liters and solve story problems with all four operations.",
+  "lessons": ["g3-m07-l01", "g3-m07-l02", "g3-m07-l03", "g3-m07-l04", "g3-m07-l05", "g3-m07-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g3-m07-check-01",
+      "prompt": "Set the paper clock to 7:43 (short hand a bit past halfway from 7 to 8, long hand 3 marks past the 8). Say: 'What time is it? Write it like a digital clock.'",
+      "lookFor": "7:43, with the hour read as 7 and the minutes counted by 5s to the 8 and on by 1s.",
+      "ifNotYet": "Revisit g3-m07-l01. Play Minute Detective (in this unit's activities) for a week, saying 'fives, then ones' out loud, then ask this item again on a new day.",
+      "standards": ["3.MD.A.1"],
+      "lessons": ["g3-m07-l01"]
+    },
+    {
+      "id": "g3-m07-check-02",
+      "prompt": "Put a full 1-liter bottle of water and a spoon on the table. Say: 'Which has a mass of about 1 kilogram? Would you measure the spoon's mass in grams or kilograms? Why?'",
+      "lookFor": "The bottle is about 1 kilogram; the spoon is measured in grams, because it is much lighter than the bottle.",
+      "ifNotYet": "Revisit g3-m07-l04. Play Kitchen Scale Shop for a week, holding the bottle next to each thing before choosing a unit, then ask again.",
+      "standards": ["3.MD.A.2"],
+      "lessons": ["g3-m07-l04"]
+    },
+    {
+      "id": "g3-m07-check-03",
+      "prompt": "Say: 'How many minutes is it from 9:35 to 10:10? Show it on a number line.'",
+      "lookFor": "35 minutes: a hop of 25 minutes to 10:00 and a hop of 10 minutes to 10:10.",
+      "ifNotYet": "Revisit g3-m07-l02. Play Time Line Relay for a week, stopping at the hour on every hop, then ask again.",
+      "standards": ["3.MD.A.1"],
+      "lessons": ["g3-m07-l02"]
+    },
+    {
+      "id": "g3-m07-check-04",
+      "prompt": "Point to the mixing bowl. Say: 'Estimate how many liters it holds. Then measure it with the 1-liter bottle.'",
+      "lookFor": "A sensible estimate in liters, then full bottles poured and counted, with the answer said with its unit (for example, about 3 liters).",
+      "ifNotYet": "Revisit g3-m07-l05. Play Liter Lab for a week, estimating before every pour, then ask again with a new container.",
+      "standards": ["3.MD.A.2"],
+      "lessons": ["g3-m07-l05"]
+    },
+    {
+      "id": "g3-m07-check-05",
+      "prompt": "Say: 'A movie starts at 6:40 p.m. and lasts 55 minutes. When does it end?'",
+      "lookFor": "7:35 p.m., by hopping 20 minutes to 7:00 and 35 minutes more.",
+      "ifNotYet": "Revisit g3-m07-l03. Do one end-time story a day with the paper clock and a number line for a week, then ask again.",
+      "standards": ["3.MD.A.1"],
+      "lessons": ["g3-m07-l03"]
+    },
+    {
+      "id": "g3-m07-check-06",
+      "prompt": "Say: 'Each jug holds 4 liters. How many liters do 6 full jugs hold? Write an equation.'",
+      "lookFor": "6 × 4 = ? (or 4 + 4 + 4 + 4 + 4 + 4), and 24 liters, with the unit.",
+      "ifNotYet": "Revisit g3-m07-l06. Act out equal-groups stories with the liter jug in Liter Lab for a week, then ask again.",
+      "standards": ["3.MD.A.2"],
+      "lessons": ["g3-m07-l06"]
+    },
+    {
+      "id": "g3-m07-check-07",
+      "prompt": "Say: 'Dinner must be ready at 6:15. It takes 40 minutes to cook. What time should the cooking start?'",
+      "lookFor": "5:35, by hopping back 15 minutes to 6:00 and 25 minutes more, ideally checked by hopping forward.",
+      "ifNotYet": "Revisit g3-m07-l03. Turn the paper clock backward for start-time stories, one a day for a week, then ask again.",
+      "standards": ["3.MD.A.1"],
+      "lessons": ["g3-m07-l03"]
+    },
+    {
+      "id": "g3-m07-check-08",
+      "prompt": "Draw a scale dial marked 0, 100, 200 and on to 1,000 grams, with the needle halfway between 700 and 800. Say: 'What mass does the scale show?'",
+      "lookFor": "750 grams.",
+      "ifNotYet": "Revisit g3-m07-l04. Read one drawn dial a day for a week, first asking 'What does each mark count by?', then ask again.",
+      "standards": ["3.MD.A.2"],
+      "lessons": ["g3-m07-l04"]
+    },
+    {
+      "id": "g3-m07-check-09",
+      "prompt": "Write 11:52 on a card. Say: 'Set the paper clock to this time.'",
+      "lookFor": "The long hand 2 marks past the 10 and the short hand almost at 12, not on 12.",
+      "ifNotYet": "Revisit g3-m07-l01. Play Minute Detective with your child setting the clock instead of reading it, for a week, then ask again.",
+      "standards": ["3.MD.A.1"],
+      "lessons": ["g3-m07-l01"]
+    },
+    {
+      "id": "g3-m07-check-10",
+      "prompt": "Say: 'A box of books has a mass of 850 grams. You take out a book with a mass of 300 grams. What is the mass of the box now?'",
+      "lookFor": "850 - 300 = ?, and 550 grams, with the unit.",
+      "ifNotYet": "Revisit g3-m07-l06. Play Kitchen Scale Shop with take-away stories for a week, drawing a bar for each one, then ask again.",
+      "standards": ["3.MD.A.2"],
+      "lessons": ["g3-m07-l06"]
+    },
+    {
+      "id": "g3-m07-check-m1",
+      "prompt": "Say: 'A hose fills a tub with 30 liters of water. It starts at 3:48 and stops at 4:15. How many minutes did it take? Then 18 liters are used to water the garden. How many liters are left in the tub?'",
+      "lookFor": "27 minutes (12 minutes to 4:00 and 15 more) and 12 liters (30 - 18). Does your child keep the units straight, minutes for the time and liters for the water?",
+      "ifNotYet": "Revisit g3-m07-l02 and g3-m07-l05. Tell one short story a day with a time and an amount of water, and ask for both answers with their units. Try the item again in a week.",
+      "standards": ["3.MD.A.1", "3.MD.A.2"],
+      "lessons": ["g3-m07-l02", "g3-m07-l05"]
+    },
+    {
+      "id": "g3-m07-check-m2",
+      "prompt": "Set the paper clock to 5:27. Say: 'Cookies go in the oven at this time and bake for 12 minutes. What time is it now, and when are they done? The recipe uses 3 bags of chocolate chips with a mass of 200 grams each. How many grams of chips is that?'",
+      "lookFor": "5:27 now; done at 5:39; 3 × 200 = 600 grams of chips.",
+      "ifNotYet": "Revisit g3-m07-l01, g3-m07-l03 and g3-m07-l06. Bake or cook something together and let your child read the clock, work out the finish time and read the package masses. Try the item again in a week.",
+      "standards": ["3.MD.A.1", "3.MD.A.2"],
+      "lessons": ["g3-m07-l01", "g3-m07-l03", "g3-m07-l06"]
+    }
+  ]
+}

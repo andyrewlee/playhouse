@@ -1,0 +1,90 @@
+{
+  "id": "g5-m03",
+  "number": 3,
+  "title": "Multiplying and dividing whole numbers",
+  "theme": "Multiply multi-digit whole numbers fluently with the standard algorithm and check with estimates, then divide numbers up to four digits by two-digit numbers with place value, partial quotients, equations and area models, including remainders.",
+  "lessons": ["g5-m03-l01", "g5-m03-l02", "g5-m03-l03", "g5-m03-l04", "g5-m03-l05", "g5-m03-l06"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g5-m03-check-01",
+      "prompt": "Write 6 × 2,478 in a column. Say: 'Solve it with the standard algorithm. What does each small carried digit stand for?'",
+      "lookFor": "14,868. Your child multiplies from the ones place to the left, writes one digit in each place and adds each carried digit after multiplying: the 4 carried from 6 × 8 = 48 stands for 4 tens.",
+      "ifNotYet": "Revisit g5-m03-l01. For a week, solve one one-digit multiplication a day on grid paper, writing the partial products beside the standard algorithm to see where each carried digit comes from. Then ask again.",
+      "standards": ["5.NBT.B.5"],
+      "lessons": ["g5-m03-l01"]
+    },
+    {
+      "id": "g5-m03-check-02",
+      "prompt": "Say: 'What is 4,800 ÷ 60? Write a multiplication equation that proves it.'",
+      "lookFor": "80, with 60 × 80 = 4,800. Your child uses the basic fact 48 ÷ 6 = 8 and explains why the answer is 80, not 8 or 800.",
+      "ifNotYet": "Revisit g5-m03-l04. For a week, do two divisions by tens a day and prove each one with a multiplication equation. Then ask again.",
+      "standards": ["5.NBT.B.6"],
+      "lessons": ["g5-m03-l04"]
+    },
+    {
+      "id": "g5-m03-check-03",
+      "prompt": "Write 74 × 38. Say: 'Solve it with the standard algorithm. Why does the second row start with a 0?'",
+      "lookFor": "2,812, from the rows 592 and 2,220. Your child explains that the second row is 74 × 3 tens, so it is a number of tens with no ones.",
+      "ifNotYet": "Revisit g5-m03-l02. Play Product Showdown from this unit's activities for a week with two-digit factors, saying what each row stands for. Then ask again.",
+      "standards": ["5.NBT.B.5"],
+      "lessons": ["g5-m03-l02"]
+    },
+    {
+      "id": "g5-m03-check-04",
+      "prompt": "Write 1,428 ÷ 34. Say: 'Solve it with partial quotients, and write each step as an equation.'",
+      "lookFor": "42. For example 34 × 40 = 1,360, then 1,428 - 1,360 = 68, then 34 × 2 = 68, and 40 + 2 = 42.",
+      "ifNotYet": "Revisit g5-m03-l05. For a week, make a helper list for one divisor a day (× 1, × 2, × 5, × 10, × 20) and use it to solve one division. Then ask again.",
+      "standards": ["5.NBT.B.6"],
+      "lessons": ["g5-m03-l05"]
+    },
+    {
+      "id": "g5-m03-check-05",
+      "prompt": "Write 3,089 × 46. Say: 'Estimate first. Then solve it and tell me whether your answer makes sense.'",
+      "lookFor": "An estimate such as 3,000 × 50 = 150,000, and the exact product 142,094, which is close to the estimate.",
+      "ifNotYet": "Revisit g5-m03-l03. Play Estimate, Then Check from this unit's activities for a week, writing the estimate before every exact product. Then ask again.",
+      "standards": ["5.NBT.B.5"],
+      "lessons": ["g5-m03-l03"]
+    },
+    {
+      "id": "g5-m03-check-06",
+      "prompt": "Say: 'Draw an area model for 2,652 ÷ 51 and use it to find the quotient.'",
+      "lookFor": "A rectangle with one side 51 and area 2,652, split into 51 × 50 = 2,550 and 51 × 2 = 102, so the other side is 52.",
+      "ifNotYet": "Revisit g5-m03-l06. For a week, draw one area model a day for a division with no remainder, labeling the known side, each part of the area and the missing side. Then ask again.",
+      "standards": ["5.NBT.B.6"],
+      "lessons": ["g5-m03-l06"]
+    },
+    {
+      "id": "g5-m03-check-07",
+      "prompt": "Say: 'Find 1,000 ÷ 27. Then check your answer by multiplying.'",
+      "lookFor": "37 R1, checked with 27 × 37 = 999 and 999 + 1 = 1,000. The remainder is less than 27.",
+      "ifNotYet": "Revisit g5-m03-l06. Play Remainder Rescue from this unit's activities for a week, checking every answer with multiplication and adding the remainder. Then ask again.",
+      "standards": ["5.NBT.B.6"],
+      "lessons": ["g5-m03-l06"]
+    },
+    {
+      "id": "g5-m03-check-08",
+      "prompt": "Write 406 × 125. Say: 'Solve it with the standard algorithm.'",
+      "lookFor": "50,750, from the rows 2,030, 8,120 and 40,600. Your child keeps the 0 in 406 in its place and writes a placeholder 0 in the second row and two in the third.",
+      "ifNotYet": "Revisit g5-m03-l03. For a week, solve one three-digit by three-digit product a day on grid paper, estimating first. Then ask again.",
+      "standards": ["5.NBT.B.5"],
+      "lessons": ["g5-m03-l03"]
+    },
+    {
+      "id": "g5-m03-check-m1",
+      "prompt": "Say: 'A theater sold 1,872 tickets in equal batches of 24. Find 1,872 ÷ 24. Then check your answer by multiplying it by 24 with the standard algorithm.'",
+      "lookFor": "78 batches, for example 24 × 70 = 1,680, 192 left, 24 × 8 = 192. The check 78 × 24 = 1,872 uses the standard algorithm with rows 312 and 1,560.",
+      "ifNotYet": "Revisit g5-m03-l02 and g5-m03-l05. For a week, solve one division a day with partial quotients and check it with the standard algorithm. Then try the item again.",
+      "standards": ["5.NBT.B.5", "5.NBT.B.6"],
+      "lessons": ["g5-m03-l02", "g5-m03-l05"]
+    },
+    {
+      "id": "g5-m03-check-m2",
+      "prompt": "Say: 'A school orders 36 boxes with 144 pencils in each box. It shares all the pencils equally among 25 classes. How many pencils does each class get, and how many are left over?'",
+      "lookFor": "36 × 144 = 5,184 pencils, then 5,184 ÷ 25 = 207 R9, so each class gets 207 pencils and 9 are left over. Your child checks with 25 × 207 + 9 = 5,184.",
+      "ifNotYet": "Revisit g5-m03-l03 and g5-m03-l06. For a week, solve one two-step story a day that multiplies and then divides, and say what the remainder means. Then try the item again.",
+      "standards": ["5.NBT.B.5", "5.NBT.B.6"],
+      "lessons": ["g5-m03-l03", "g5-m03-l06"]
+    }
+  ]
+}

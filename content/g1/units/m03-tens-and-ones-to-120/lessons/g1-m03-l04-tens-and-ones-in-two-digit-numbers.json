@@ -1,0 +1,153 @@
+{
+  "id": "g1-m03-l04",
+  "order": 4,
+  "title": "Tens and ones in two-digit numbers",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["1.NBT.B.2.a", "1.NBT.A.1"],
+  "objective": "Your child counts a big pile of objects by making groups of ten, then writes the number: 3 tens and 4 ones is 34. They read any two-digit number as tens and ones, so 47 means 4 tens and 7 ones, and show it with bundles, drawings and a tens and ones mat.",
+  "objectiveChild": "I can count a big pile by tens and ones and write the number.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The bundles of ten and loose sticks",
+    "A tens and ones mat: a sheet of paper with two columns labeled Tens and Ones",
+    "A bowl of 40 to 70 pieces of dried pasta",
+    "10 small cups for groups of ten",
+    "Index cards",
+    "Sticky notes",
+    "Paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "two-digit number", "meaning": "A number written with two digits, such as 47. The left digit tells the tens and the right digit tells the ones."},
+    {"word": "tens place", "meaning": "The left digit of a two-digit number. It tells how many tens."},
+    {"word": "group of ten", "meaning": "Ten things kept together, like a bundle or a cup of 10, so you can count them as one ten."}
+  ],
+  "prerequisites": ["g1-m03-l03", "g1-m03-l02"],
+  "checks": [
+    {
+      "id": "g1-m03-l04-c1",
+      "prompt": "Give your child a pile of 34 pieces of pasta. Say: 'How many are there? Write the number.'",
+      "lookFor": "Makes groups of ten (3 groups and 4 left over), counts '10, 20, 30, 31, 32, 33, 34' and writes 34.",
+      "ifNotYet": "Play Grab and Group (in this lesson's hands-on activities) with piles under 50 for a week, filling each cup with exactly 10 before counting.",
+      "standards": ["1.NBT.A.1", "1.NBT.B.2.a"],
+      "milestone": "Both checks right on one day, grouping by tens without being reminded."
+    },
+    {
+      "id": "g1-m03-l04-c2",
+      "prompt": "Write 58. Say: 'Show me 58 with bundles and loose sticks. What does the 5 mean?'",
+      "lookFor": "5 bundles and 8 loose sticks, and says the 5 means 5 tens, or 50.",
+      "ifNotYet": "Use the tens and ones mat every day for a week: write a number above the mat, put bundles under the tens digit and loose sticks under the ones digit.",
+      "standards": ["1.NBT.B.2.a"],
+      "milestone": "Both checks right on one day, grouping by tens without being reminded."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-m03-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Tens and ones in two-digit numbers",
+        "instructions_parent": "Read each problem aloud. Your child writes each answer in the box, on the blanks, or circles it. Bundles, the tens and ones mat or a quick drawing of long lines and dots all help.",
+        "items": [
+          {"type": "problem", "text": "2 tens and 4 ones is ___", "answer": "none"},
+          {"type": "problem", "text": "5 tens and 0 ones is ___", "answer": "none"},
+          {"type": "problem", "text": "Haruto has 7 stacks of 10 pennies and 3 extra pennies. He has ___ pennies.", "answer": "none"},
+          {"type": "problem", "text": "46 is ___ tens and ___ ones.", "answer": "none"},
+          {"type": "problem", "text": "Rania puts 81 crayons into boxes of 10. She fills ___ boxes and has ___ crayon left over.", "answer": "none"},
+          {"type": "problem", "text": "Haruto has 30 stickers in his book and gets 9 more. Now he has ___ stickers.", "answer": "none"},
+          {"type": "problem", "text": "A drawing has 6 long lines (tens) and 5 dots (ones). What number is it?", "answer": "box", "visual": {"kind": "base-ten", "hundreds": 0, "tens": 6, "ones": 5}},
+          {"type": "choice", "text": "Which number has 9 tens and 2 ones?", "choices": ["29", "92"]},
+          {"type": "problem", "text": "Rania puts her marbles in cups of 10. She fills 4 cups and has 7 left over. How many marbles does she have?", "answer": "box"},
+          {"type": "problem", "text": "What number has 8 ones and 6 tens? ___", "answer": "none"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "47 is 4 tens and 7 ones.", "show": {"text": "47 = 40 + 7"}},
+      {
+        "type": "equation",
+        "say": "40 and 7 more makes what number?",
+        "a": 40,
+        "b": 7,
+        "op": "+",
+        "options": [11, 47, 74],
+        "answer": 47,
+        "hints": [
+          "40 is 4 tens. Start at 40 and count on 7.",
+          "The tens are written first, on the left. Which number starts with a 4?"
+        ],
+        "praise": "4 tens and 7 ones. You put the tens first."
+      },
+      {
+        "type": "equation",
+        "say": "60 and 3 more makes what number?",
+        "a": 60,
+        "b": 3,
+        "op": "+",
+        "options": [9, 36, 63],
+        "answer": 63,
+        "hints": [
+          "60 is 6 tens. Start at 60 and count on 3.",
+          "Which number has 6 tens on the left and 3 ones on the right?"
+        ]
+      },
+      {
+        "type": "count",
+        "say": "How many stars? Count the rows of ten first.",
+        "picture": "star",
+        "count": 23,
+        "arrangement": "array",
+        "columns": 10,
+        "options": [5, 23, 32],
+        "answer": 23,
+        "hints": [
+          "How many full rows of ten are there? Count them by tens.",
+          "Now start at the tens you counted and count on the stars in the short row."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number shows 5 tens with 2 ones?",
+        "options": [{"text": "52"}, {"text": "25"}, {"text": "7"}],
+        "answer": 0,
+        "hints": [
+          "5 tens is 50. Start at 50 and count on 2.",
+          "The tens digit is on the left. Which number has 5 on the left?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "38 is how many tens and ones?",
+        "options": [{"text": "3 tens, 8 ones"}, {"text": "8 tens, 3 ones"}, {"text": "3 tens, 0 ones"}],
+        "answer": 0,
+        "hints": [
+          "The left digit of 38 tells the tens. What is the left digit?",
+          "The right digit tells the loose ones. What is the right digit of 38?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What tens number and 5 make 85?",
+        "a": 80,
+        "b": 5,
+        "op": "+",
+        "unknown": "a",
+        "options": [8, 50, 80],
+        "answer": 80,
+        "hints": [
+          "85 has 5 ones. Take them away and how many tens are left?",
+          "The 8 in 85 means 8 tens. Count by tens 8 times. Where do you stop?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You read tens and ones in big numbers.",
+        "offscreen": "Pour out a handful of pasta or coins. Make groups of ten, count the groups by tens, count on the extras, and write the number."
+      }
+    ]
+  }
+}

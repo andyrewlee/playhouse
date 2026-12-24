@@ -1,0 +1,136 @@
+{
+  "id": "k1-u03-m3",
+  "order": 3,
+  "title": "Quick Look 1 to 3",
+  "strand": "math",
+  "domain": "subitizing",
+  "week": 11,
+  "standards": ["K.CC.B.4.b", "K.CC.B.5"],
+  "skills": ["cc-subitize"],
+  "foundations": ["P-MATH 2"],
+  "objective": "Names dot groups of 1, 2 and 3 at a glance without counting.",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "dot cards 1 to 3 (to print)",
+    "bear counters (to print)",
+    "Peekaboo Pond printable (to print)",
+    "a cup",
+    "a dish towel",
+    "3 toy animals",
+    "big red and green cards",
+    "4 feelings faces"
+  ],
+  "manipulatives": ["dot-cards", "counters"],
+  "vocabulary": ["one", "two", "three", "quick look"],
+  "review": ["k1-u01-m3", "k1-u02-m4"],
+  "prerequisites": ["k1-u01-m3"],
+  "checks": [
+    {
+      "id": "k1-u03-m3-check",
+      "prompt": "During play on a later day, flash the 1, 2 and 3 cards for about 2 seconds each, mixed up, twice each. Say: Quick look... how many?",
+      "lookFor": "on their own they name 1, 2 and 3 without counting aloud, on 2 of 2 tries each.",
+      "ifNotYet": "Not yet looks like: your child counts each dot, or mixes up 2 and 3. A week of Bears under the cup with 1 and 2, then add 3.",
+      "standards": ["K.CC.B.4.b", "K.CC.B.5"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u03-m3.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Peekaboo Pond",
+        "skill_ids": ["cc-subitize"],
+        "instruction_for_parent": "Cut out the cards and lay them face down. Flip one for about 2 seconds, then flip it back. Your child says how many. Turn it up to check.",
+        "layout": "cut-out",
+        "items": [
+          {"pictures": ["frog"], "count": 1, "arrangement": "single", "task": "How many frogs?"},
+          {
+            "pictures": ["duck", "duck"],
+            "count": 2,
+            "arrangement": "line",
+            "task": "How many ducks?"
+          },
+          {
+            "pictures": ["fish", "fish", "fish"],
+            "count": 3,
+            "arrangement": "line",
+            "task": "How many fish?"
+          },
+          {
+            "pictures": ["frog", "frog", "frog"],
+            "count": 3,
+            "arrangement": "dice",
+            "task": "How many frogs?"
+          }
+        ]
+      },
+      {
+        "title": "Quick Look Dots",
+        "skill_ids": ["cc-subitize"],
+        "instruction_for_parent": "Cut out the dot cards. Flash each one for about 2 seconds. Use them for the check on later days.",
+        "layout": "cut-out",
+        "items": [
+          {"dots": 1, "arrangement": "dice", "task": "How many dots?"},
+          {"dots": 2, "arrangement": "dice", "task": "How many dots?"},
+          {"dots": 3, "arrangement": "line", "task": "How many dots?"},
+          {"dots": 3, "arrangement": "dice", "task": "How many dots?"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. Each picture shows for a quick look, then hides. They tell you how many.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Quick look! Two ducks!",
+        "praise": "Two ducks, all at once!",
+        "parentCard": "Say two with the app.",
+        "show": [{"picture": "duck"}, {"picture": "duck"}]
+      },
+      {
+        "type": "flash",
+        "say": "Quick look! How many frogs?",
+        "hints": ["Let's look again. Quick!", "Look at the middle. Quick!", "One frog! Say one."],
+        "praise": "You saw one frog in one quick look.",
+        "parentCard": "Tap thumbs-up when your child says one.",
+        "dots": 1,
+        "layout": "dice",
+        "flashMs": 2000,
+        "options": [1, 2, 3],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Tap the card with two.",
+        "hints": [
+          "Hmm, let's look again.",
+          "Look at both cards. Which one has two?",
+          "This one has two. Now you tap it!"
+        ],
+        "praise": "You found two dots!",
+        "parentCard": "These cards stay up. Point to each one.",
+        "options": [{"dots": 2}, {"dots": 3}],
+        "answer": 0
+      },
+      {
+        "type": "flash",
+        "say": "Quick look! How many bees?",
+        "hints": ["Let's look again. Quick!", "They're in a line. Quick!", "Three bees! Say three."],
+        "praise": "You saw three bees in one quick look.",
+        "parentCard": "Tap thumbs-up when your child says three. Ask: How did you see it?",
+        "dots": 3,
+        "layout": "dice",
+        "flashMs": 2000,
+        "options": [2, 3, 4],
+        "answer": 3
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's play peekaboo with bears.",
+        "offscreen": "Bears under the cup and Peekaboo Pond"
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "id": "g2-s01-l04",
+  "order": 4,
+  "title": "Can you change it back?",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["2-PS1-4"],
+  "objective": "Your child warms and cools ice and butter, compares bread with toast and a raw egg with a boiled one, and tries to undo each change. They argue, with what they saw, that some changes from heating or cooling can be undone and some can't.",
+  "objectiveChild": "I can tell which changes from heating or cooling can be undone, and prove it with what I saw.",
+  "durationMin": 25,
+  "sessions": 3,
+  "materials": [
+    "Ice cubes",
+    "Butter, or chocolate",
+    "A slice of bread and a toaster",
+    "One raw egg and one boiled egg",
+    "Three small zip bags",
+    "Two bowls, for warm tap water and icy water",
+    "A clear glass",
+    "Slips of paper, two coins and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "solid", "meaning": "Something that keeps its own shape, such as ice." },
+    { "word": "liquid", "meaning": "Something that pours and takes the shape of its cup, such as water." },
+    { "word": "melt", "meaning": "To change from a solid to a liquid by getting warmer." },
+    { "word": "reversible", "meaning": "Able to be changed back." },
+    { "word": "evidence", "meaning": "What you saw or found out that shows something is true." }
+  ],
+  "prerequisites": ["g2-s01-l03"],
+  "checks": [
+    {
+      "id": "g2-s01-l04-c1",
+      "prompt": "Say: 'My friend says anything that has been heated goes back to how it was when it cools down. Do you agree? Use two things you saw to prove it.'",
+      "lookFor": "No. One example that goes back, such as butter or ice, and one that doesn't, such as an egg or toast, each with something they saw.",
+      "ifNotYet": "Set butter and toast side by side again. Warm, cool, and ask of each, 'Do we have what we started with? What shows you?'",
+      "standards": ["2-PS1-4"],
+      "milestone": "Argues from evidence whether a change from heat or cold can be undone."
+    },
+    {
+      "id": "g2-s01-l04-c2",
+      "prompt": "Show a candle or a picture of one. Say: 'Some wax melted and dripped. Then it cooled. Has that wax changed forever? How would you find out?'",
+      "lookFor": "No, it went back to being hard wax. They could touch it, or melt it again.",
+      "ifNotYet": "Do Crayon Rescue together, and compare the old crayon with the new one: 'What's the same? What's only a new shape?'",
+      "standards": ["2-PS1-4"],
+      "milestone": "Argues from evidence whether a change from heat or cold can be undone."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-s01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Can you change it back?",
+        "instructions_parent": "Put the chart and the reading away first. After each answer, ask what your child would see, and how they know.",
+        "items": [
+          { "type": "problem", "text": "What can you do to ice to make it a liquid? How can you make it solid again?", "answer": "lines", "lines": 2 },
+          { "type": "choice", "text": "Which of these can be changed back by cooling?", "choices": ["melted butter", "a fried egg"] },
+          { "type": "problem", "text": "Why can't toast turn back into bread?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Chocolate melts in Rosa's pocket. She puts it in the fridge. What happens? What might be different about it?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Jon says, \"The juice froze, so it's ruined forever.\" What would you tell him?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Name two clues that show that heating has made something new.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Water inside a popcorn kernel gets very hot. What does it turn into, and what does it do?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A candle burns for an hour. Some wax drips down and gets hard on the plate. Some of the candle is gone. Which part could be made into a candle again? Explain.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Heat and cold can change things. Can we change them back?", "show": [{ "picture": "ice" }, { "picture": "egg-fried" }] },
+      { "type": "choose", "say": "You melt an ice cube and put the water in the freezer. What do you get?", "options": [{ "text": "something new" }, { "text": "ice" }, { "text": "nothing" }], "answer": 1, "hints": ["What does very cold water turn into?", "Ice became water. The freezer can undo that. So what is it now?"] },
+      { "type": "sort", "say": "Can it be changed back?", "bins": [{ "text": "Yes" }, { "text": "No" }], "items": [{ "text": "butter that melted", "bin": 0 }, { "text": "an egg that was fried", "bin": 1 }, { "text": "a puddle that froze", "bin": 0 }, { "text": "paper that burned", "bin": 1 }], "hints": ["Was new stuff made, or is it still the same stuff?", "Think about making the hot ones cold and the cold ones warm. Would you have what you started with?"] },
+      { "type": "choose", "say": "You leave toast in the freezer all night. What is it in the morning?", "options": [{ "text": "soft bread" }, { "text": "dough" }, { "text": "cold toast" }], "answer": 2, "hints": ["Does cooling undo toasting?", "The heat made it brown and crunchy. Is that still true when it's cold?"] },
+      { "type": "choose", "say": "A melted chocolate bar cools into a funny shape. Which is true?", "options": [{ "text": "It is still chocolate" }, { "text": "It is new stuff now" }, { "text": "It can never be solid" }], "answer": 0, "hints": ["Would it still taste like chocolate?", "The shape is new. Is the stuff new?"] },
+      { "type": "order", "say": "What happens when popcorn pops? Put it in order.", "items": [{ "text": "The kernel gets hot" }, { "text": "Water inside turns to steam" }, { "text": "Steam pushes on the hull" }, { "text": "The hull breaks open" }], "hints": ["What has to happen before there can be any steam?", "The steam must push before anything breaks."] },
+      { "type": "choose", "say": "Which one is the best evidence that baking made something new?", "options": [{ "text": "The cake came out of a pan" }, { "text": "The cake is cool now, and it isn't batter again" }, { "text": "The cake is for a party" }], "answer": 1, "hints": ["Evidence is something you saw that shows it's true.", "Which one tells you that cooling didn't undo the change?"] },
+      { "type": "done", "say": "You can tell what can go back and what can't!", "offscreen": "At your next meal, find one food that melted and one that was cooked." }
+    ]
+  }
+}

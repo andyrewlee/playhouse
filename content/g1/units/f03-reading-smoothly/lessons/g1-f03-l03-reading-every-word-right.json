@@ -1,0 +1,109 @@
+{
+  "id": "g1-f03-l03",
+  "order": 3,
+  "title": "Reading every word right",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.1.4.b"],
+  "objective": "Your child learns to read aloud accurately: every word, every ending, no words skipped or added. Your child also learns that a good pace sounds like talking, not like a robot or a race, and practices a short story until it is accurate and smooth.",
+  "objectiveChild": "I can read every word right, at a pace that sounds like talking.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The reading passage in this lesson, copied out in big print",
+    "About 50 dried beans or cereal pieces",
+    "A paper with two sentences written large",
+    "A pencil",
+    "A small toy or stuffed animal to read to",
+    "A picture book you both know",
+    "10 pennies or buttons",
+    "Small sticky notes"
+  ],
+  "vocabulary": [
+    {"word": "accurate", "meaning": "Exactly right. Accurate reading says every word just as it is on the page."},
+    {"word": "pace", "meaning": "How fast or slow you go. A good reading pace sounds like talking."},
+    {"word": "ending", "meaning": "The letters at the end of a word, like -s, -ed or -ing, that change it a little."}
+  ],
+  "prerequisites": ["g1-f03-l02"],
+  "checks": [
+    {
+      "id": "g1-f03-l03-c1",
+      "prompt": "Your child reads the first four paragraphs of Where Is My Sock? aloud. Keep a tally of words skipped, added or read wrong and not fixed.",
+      "lookFor": "No more than 2 uncorrected mistakes, with endings read (looked, asked) and no words skipped.",
+      "ifNotYet": "Slide a card under each line and have your child point under each word for a few days. Then read the same part again and compare the tally.",
+      "standards": ["RF.1.4.b"],
+      "milestone": "Secure: 2 or fewer uncorrected mistakes on a first read of a new part."
+    },
+    {
+      "id": "g1-f03-l03-c2",
+      "prompt": "Write: 'Max looked in the tub and then in his bed.' 'Read this to me at a talking pace.'",
+      "lookFor": "Every word read right, including looked and his, at a steady pace without long stops between words.",
+      "ifNotYet": "Read it to your child first at a talking pace, then together, then your child alone. Do one new sentence like this each day.",
+      "standards": ["RF.1.4.b"],
+      "milestone": "Secure: the sentence read accurately and smoothly on the first or second try."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-f03-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Reading every word right",
+        "instructions_parent": "Your child reads Where Is My Sock? aloud first, pointing only if they need to. Then they read each sentence aloud at a talking pace. For 1 to 6, you make a tally mark in the box for each slip they do not fix themselves.",
+        "items": [
+          {"type": "passage", "part": "Where Is My Sock?"},
+          {"type": "problem", "text": "Max had a red sock.", "answer": "box", "box_width": 1.0},
+          {"type": "problem", "text": "He looked in the tub.", "answer": "box", "box_width": 1.0},
+          {"type": "problem", "text": "Mom asked Max to check the dog bed.", "answer": "box", "box_width": 1.0},
+          {"type": "problem", "text": "Rex wagged his tail and licked Max.", "answer": "box", "box_width": 1.0},
+          {"type": "problem", "text": "Wen did not see his cap, so he checked the shed.", "answer": "box", "box_width": 1.0},
+          {"type": "problem", "text": "Sunil dropped his kite, and his pup jumped on it.", "answer": "box", "box_width": 1.0},
+          {"type": "oral", "text": "The note says: \"Sunil packed his bag.\" Wen reads it: \"Sunil packs his bag.\" What is different?"},
+          {"type": "oral", "text": "The page says: \"There was a bone and a hat.\" Read this: \"There was a bone hat.\" What is missing?"},
+          {"type": "oral", "text": "Read the last paragraph of the story to a toy, at a talking pace, with no tally marks."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Read every word right. Look at all the letters, even the ending. Then read at a pace that sounds like talking.", "show": {"text": "Max looked in his bed."}},
+      {
+        "type": "choose",
+        "say": "The page says: Max looked in his bed. Which sentence matches it, word for word?",
+        "options": [{"text": "Max looks in his bed."}, {"text": "Max looked in his bed."}, {"text": "Max looked in the bed."}],
+        "answer": 1,
+        "hints": ["Look at the end of looked on the page. Is it -s or -ed?", "Now check the word just before bed. Is it his or the?"]
+      },
+      {
+        "type": "choose",
+        "say": "The page says: Rex had a red thing in his teeth. Ana read: Rex had a red thing in teeth. Which word did Ana skip?",
+        "options": [{"text": "red"}, {"text": "had"}, {"text": "his"}],
+        "answer": 2,
+        "hints": ["Point to each word on the page while you say Ana's words. Where does your finger get stuck?", "Look at the words just before teeth."]
+      },
+      {
+        "type": "choose",
+        "say": "The page says: Then Rex woke up and wagged his tail. Sam read: Then Rex woke up and wags his tail. Which word did Sam read wrong?",
+        "options": [{"text": "woke"}, {"text": "wagged"}, {"text": "tail"}],
+        "answer": 1,
+        "hints": ["Look at the end of each word on the page. Which one has -ed?", "Sam read an ending wrong. Which word did Sam change?"]
+      },
+      {
+        "type": "choose",
+        "say": "How should your reading sound?",
+        "options": [{"text": "like talking"}, {"text": "one... word... at... a... time"}, {"text": "as fast as a race car"}],
+        "answer": 0,
+        "hints": ["Would a story be fun to hear if it went one word at a time, with stops?", "Would it be easy to understand if you raced? Which one sounds like you talk?"]
+      },
+      {
+        "type": "order",
+        "say": "Put the words in order to make the sentence from the story: Max ran to the dog bed.",
+        "items": [{"text": "Max"}, {"text": "ran"}, {"text": "to"}, {"text": "the"}, {"text": "dog"}, {"text": "bed."}],
+        "hints": ["Which word has a capital letter? It goes first.", "Which word has the period? It goes last."]
+      },
+      {"type": "say-aloud", "say": "Read this to your grown-up at a talking pace: Rex dropped the sock and licked Max on the cheek.", "hints": ["Point under each word as you read it. Did you read the -ed endings?", "Read it once more, a little smoother, like you are telling a friend."]},
+      {"type": "done", "say": "You read every word right, and it sounded like talking! Now let's read away from the screen.", "offscreen": "Read Where Is My Sock? to a toy or a pet. Point under each word the first time, then read it again without pointing."}
+    ]
+  }
+}

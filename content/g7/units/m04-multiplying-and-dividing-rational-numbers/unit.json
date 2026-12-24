@@ -1,0 +1,118 @@
+{
+  "id": "g7-m04",
+  "number": 4,
+  "title": "Multiplying and dividing rational numbers",
+  "theme": "Multiply and divide positive and negative integers, fractions and decimals, explain the sign rules with equal groups, patterns and the distributive property, use the properties of operations as strategies, write fractions as decimals by long division and explain why they end or repeat, and solve real problems with all four operations.",
+  "lessons": ["g7-m04-l01", "g7-m04-l02", "g7-m04-l03", "g7-m04-l04", "g7-m04-l05", "g7-m04-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g7-m04-check-01",
+      "prompt": "Write 7 × (−6) and (−3) × 2.5. Say: 'Find each product. Then tell me a real story that matches 7 × (−6).'",
+      "lookFor": "−42 and −7.5. A story with 7 equal changes of −6, such as a temperature that falls 6 degrees an hour for 7 hours.",
+      "ifNotYet": "Revisit g7-m04-l01. Make equal piles of 'owed dollar' tokens and jumps on the number line for each product, switching the order first when the negative factor comes first. Do two products a day for a week, then ask again.",
+      "standards": ["7.NS.A.2.a"],
+      "lessons": ["g7-m04-l01"]
+    },
+    {
+      "id": "g7-m04-check-02",
+      "prompt": "Say: 'Use long division to write 3/16 and −5/12 as decimals. Which one ends, and which one repeats? Show me how you know.'",
+      "lookFor": "3/16 = 0.1875, which ends because a remainder of 0 comes up. −5/12 = −0.41666..., with a bar over the 6, which repeats because the remainder 8 keeps coming back.",
+      "ifNotYet": "Revisit g7-m04-l05. Divide on grid paper with one digit per square and circle every remainder in color, asking 'Have we seen this one before?' Convert one fraction a day for a week.",
+      "standards": ["7.NS.A.2.d"],
+      "lessons": ["g7-m04-l05"]
+    },
+    {
+      "id": "g7-m04-check-03",
+      "prompt": "Write −54 ÷ 9, 54 ÷ (−9) and −54 ÷ (−9). Say: 'Find each quotient and check one by multiplying. Then write −(4/7) in two other ways.'",
+      "lookFor": "−6, −6 and 6, with a check such as 9 × (−6) = −54. (−4)/7 and 4/(−7).",
+      "ifNotYet": "Revisit g7-m04-l03. Turn each division into a missing factor ('9 times what is −54?') and build the whole fact family from 9 × 6 = 54. Do one fact family a day for a week.",
+      "standards": ["7.NS.A.2.b"],
+      "lessons": ["g7-m04-l03"]
+    },
+    {
+      "id": "g7-m04-check-04",
+      "prompt": "Write (−2.5)(−17)(4). Say: 'Find the product in your head and tell me which property helped.'",
+      "lookFor": "170. Your child multiplies (−2.5)(4) = −10 first, then (−10)(−17) = 170, and names the commutative or associative property (or says 'I can multiply in any order').",
+      "ifNotYet": "Revisit g7-m04-l04. Write each factor on its own card and have your child slide the friendly pair together before multiplying. Do one regrouping problem a day for a week.",
+      "standards": ["7.NS.A.2.c", "MP7"],
+      "lessons": ["g7-m04-l04"]
+    },
+    {
+      "id": "g7-m04-check-05",
+      "prompt": "Say: 'A freezer is at 6 °C. It cools 2.4 °C every hour for 5 hours. Write one expression for its new temperature, estimate, and then solve.'",
+      "lookFor": "6 + 5(−2.4) = 6 + (−12) = −6 °C. An estimate such as 'about 12 degrees colder, so about −6' and a check that the answer is below 0.",
+      "ifNotYet": "Revisit g7-m04-l06. Draw the story on a vertical number line, then use the plan card: understand, estimate, solve, check. Do one story a day for a week.",
+      "standards": ["7.NS.A.3", "MP4"],
+      "lessons": ["g7-m04-l06"]
+    },
+    {
+      "id": "g7-m04-check-06",
+      "prompt": "Write (−6)(−0.5) and (−3/4)(−8). Say: 'Find each product. Then convince me that (−1)(−1) = 1, using a pattern or the distributive property.'",
+      "lookFor": "3 and 6. A real argument: the pattern (−1)(2) = −2, (−1)(1) = −1, (−1)(0) = 0, so the products go up by 1 and (−1)(−1) = 1; or 0 = (−1)(1 + (−1)) = −1 + (−1)(−1), so (−1)(−1) = 1.",
+      "ifNotYet": "Revisit g7-m04-l02. Build the pattern table from (−1)(3) down to (−1)(−3) and mark each product on the number line. Rebuild it together one day and alone the next.",
+      "standards": ["7.NS.A.2.a", "MP3"],
+      "lessons": ["g7-m04-l02"]
+    },
+    {
+      "id": "g7-m04-check-07",
+      "prompt": "Say: 'Four friends share a debt of 38 dollars equally. Write a division of signed numbers for each friend's share and tell me what it means. Then tell me what 8 ÷ 0 is.'",
+      "lookFor": "−38 ÷ 4 = −9.5: each friend's share is −9.50 dollars, so each owes 9.50 dollars. 8 ÷ 0 is undefined, because no number times 0 is 8.",
+      "ifNotYet": "Revisit g7-m04-l03. Share play money 'debts' equally and write each share as a division with its sign. For dividing by 0, ask 'What times 0 makes 8?' Do one story a day for a week.",
+      "standards": ["7.NS.A.2.b"],
+      "lessons": ["g7-m04-l03"]
+    },
+    {
+      "id": "g7-m04-check-08",
+      "prompt": "Say: 'Without finishing the division, explain why the decimal for 4/7 must either end or repeat. What is the longest its repeating block could be?'",
+      "lookFor": "When dividing by 7, the remainders can only be 0 to 6. A 0 would end it; otherwise one of the 6 other remainders must come back within 6 steps, and then the digits repeat. The block is at most 6 digits long (in fact 4/7 = 0.571428571428...).",
+      "ifNotYet": "Revisit g7-m04-l05. Work 1 ÷ 7 together, listing the remainders in a row, and ask 'Which remainders are possible? What happens when one comes back?' Ask again after a few days.",
+      "standards": ["7.NS.A.2.d", "MP8"],
+      "lessons": ["g7-m04-l05"]
+    },
+    {
+      "id": "g7-m04-check-09",
+      "prompt": "Say: 'Use the distributive property to find (−7)(102). Then find (−4/5) ÷ (2/15) by multiplying by a reciprocal.'",
+      "lookFor": "(−7)(100) + (−7)(2) = −700 + (−14) = −714. (−4/5)(15/2) = −60/10 = −6.",
+      "ifNotYet": "Revisit g7-m04-l04. Draw an area model split into 100 and 2 for the first; for the second, find the reciprocal and check that it multiplies with 2/15 to make 1 before rewriting. Do one of each a day for a week.",
+      "standards": ["7.NS.A.2.c"],
+      "lessons": ["g7-m04-l04"]
+    },
+    {
+      "id": "g7-m04-check-10",
+      "prompt": "Say: 'A hiker's elevation changed by −120.5, 45, −80 and −36.5 meters over four hours. What was the mean change per hour? Tell me why your answer is reasonable.'",
+      "lookFor": "The sum is −192, and −192 ÷ 4 = −48 meters per hour. Reasonable because the hiker went down much more than up, so the mean must be negative, and it is between the smallest and largest changes.",
+      "ifNotYet": "Revisit g7-m04-l06. Add the changes two at a time on a vertical number line, then divide by the count. Before solving, have your child say the sign the answer should have. Do one mean a day for a week.",
+      "standards": ["7.NS.A.3", "MP1"],
+      "lessons": ["g7-m04-l06"]
+    },
+    {
+      "id": "g7-m04-check-11",
+      "prompt": "Write (−1)(−2)(−3)(−4)(−5). Say: 'Is the product positive or negative? Find it. Then tell me how many negative factors a positive product of 6 numbers (none of them 0) could have.'",
+      "lookFor": "Negative, because there are five negative factors: −120. A positive product of 6 nonzero numbers has an even number of negative factors: 0, 2, 4 or 6.",
+      "ifNotYet": "Revisit g7-m04-l02. Multiply two factors at a time and write each partial product with its sign, asking 'What happened to the sign when a negative joined?' Do one long product a day for a week.",
+      "standards": ["7.NS.A.2.a"],
+      "lessons": ["g7-m04-l02"]
+    },
+    {
+      "id": "g7-m04-check-m1",
+      "prompt": "Say: 'Write −(5/8) in two other ways, then write it as a decimal. Then tell me: is −13 ÷ 6 a rational number? Write it as a decimal and say whether it ends or repeats.'",
+      "lookFor": "(−5)/8 and 5/(−8); −0.625. Yes, −13 ÷ 6 = −13/6 is a quotient of integers, so it is rational: −2.1666..., with a bar over the 6, which repeats. Does your child connect the fraction bar to division in both parts?",
+      "ifNotYet": "Revisit g7-m04-l03 and g7-m04-l05. For a week, have your child pick one negative fraction a day, write it three ways, and then divide by hand to find its decimal. Then try the item again.",
+      "standards": ["7.NS.A.2.b", "7.NS.A.2.d"],
+      "lessons": ["g7-m04-l03", "g7-m04-l05"]
+    },
+    {
+      "id": "g7-m04-check-m2",
+      "prompt": "Say: 'Leo's account changed by −12.75 dollars every week. Write a product for the change over 4 weeks and find it in your head with the distributive property. Then tell me how Leo's balance 3 weeks ago compares with today, as a product of two negative numbers.'",
+      "lookFor": "4(−12.75) = 4(−12) + 4(−0.75) = −48 + (−3) = −51 dollars. Three weeks ago is −3 weeks: (−12.75)(−3) = 38.25, so the balance was 38.25 dollars higher then. Does your child explain why the product of two negatives is positive in this story?",
+      "ifNotYet": "Revisit g7-m04-l02, g7-m04-l04 and g7-m04-l06. For a week, tell one 'steady change' story a day and ask for the change in the future and in the past, splitting the decimal with the distributive property. Then try the item again.",
+      "standards": ["7.NS.A.2.a", "7.NS.A.2.c", "7.NS.A.3"],
+      "lessons": ["g7-m04-l02", "g7-m04-l04", "g7-m04-l06"]
+    }
+  ]
+}

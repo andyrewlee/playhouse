@@ -1,0 +1,180 @@
+{
+  "id": "g1-r02-l07",
+  "order": 7,
+  "title": "Reasons and two texts on one topic",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.1.8", "RI.1.9"],
+  "objective": "Your child identifies the reasons an author gives to support a point. Then they find basic ways two texts on the same topic, washing hands, are the same and different: in their pictures, in what they describe and in the steps they give.",
+  "objectiveChild": "I can find an author's reasons and tell how two texts about one topic are the same and different.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The two texts Wash Your Hands! and Clean Hands, Step by Step in this lesson",
+    "The pictures for both texts, drawn on paper",
+    "A paper hand traced from your child's hand",
+    "A pencil",
+    "Scrap paper",
+    "A long piece of yarn or two hula hoops for a same and different chart",
+    "Sticky notes",
+    "Soap, a sink and a clean towel",
+    "A spoon and a fork",
+    "A pinch of glitter or flour",
+    "A little lotion"
+  ],
+  "vocabulary": [
+    {"word": "point", "meaning": "The main idea an author wants you to believe or do."},
+    {"word": "reason", "meaning": "A fact that tells why the point is true or why you should do it."},
+    {"word": "germs", "meaning": "Living things too tiny to see, and some of them can make you sick."},
+    {"word": "same", "meaning": "Alike in some way."},
+    {"word": "different", "meaning": "Not alike in some way."}
+  ],
+  "prerequisites": ["g1-r02-l06", "g1-r02-l02"],
+  "checks": [
+    {
+      "id": "g1-r02-l07-c1",
+      "prompt": "After reading Wash Your Hands!, ask: 'What does the author want you to do? What reasons does the author give?'",
+      "lookFor": "The point, wash your hands before you eat, and at least two reasons: hands touch lots of things and pick up germs; germs are too small to see; some germs can make you sick if they get into your mouth.",
+      "ifNotYet": "Point to the words First, Second and Third and read each one together. Ask 'Is this a reason to wash your hands?' Then ask the question again.",
+      "standards": ["RI.1.8"],
+      "milestone": "Names the author's point and two reasons that support it."
+    },
+    {
+      "id": "g1-r02-l07-c2",
+      "prompt": "Put the two texts side by side. Ask: 'How are these two texts the same? How are they different? Look at the pictures, too.'",
+      "lookFor": "Same: both are about washing hands, and both say to use soap and water. Different: Wash Your Hands! tells why, with reasons, and has one picture; Clean Hands, Step by Step tells how, with numbered steps and a picture for each step.",
+      "ifNotYet": "Ask one narrow question at a time: 'What is each one about?' 'Which one has numbers?' 'How many pictures does each one have?'",
+      "standards": ["RI.1.9"],
+      "milestone": "Names one way the texts are the same and two ways they are different."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-r02-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Reasons and two texts on one topic",
+        "instructions_parent": "Reread both texts together. Then read each item aloud. Your child writes a few words on the line, or tells you and you write it. Items 7 to 10 can be answered out loud.",
+        "items": [
+          {"type": "passage", "part": "Text 1: Wash Your Hands!"},
+          {"type": "info", "title": "Text 2: Clean Hands, Step by Step", "text": "You need: soap, clean water and a clean towel.\n1. Wet your hands with clean water.\n2. Put soap on your hands.\n3. Rub your hands together to make bubbles. Scrub the backs of your hands, between your fingers and under your nails.\n4. Keep scrubbing for 20 seconds. That is about as long as singing \"Happy Birthday\" two times.\n5. Rinse your hands under clean, running water.\n6. Dry your hands with a clean towel."},
+          {"type": "problem", "text": "What is the topic of both texts?", "answer": "box", "box_width": 2.6},
+          {"type": "problem", "text": "What is the author's point in Wash Your Hands!?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What is the first reason?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Chidi's little cousin says, \"My hands look clean, so I don't need to wash.\" Which reason from the author shows the cousin is wrong?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What is the third reason?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Marisol is washing her hands and there's no clock nearby. How can she tell when she has scrubbed long enough?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Name one way the two texts are the same."},
+          {"type": "oral", "text": "Aziz wants to teach his little sister how to wash her hands. Which text should he read to her? Why?"},
+          {"type": "oral", "text": "How are the pictures in the two texts different?"},
+          {"type": "oral", "text": "Your friend Yasmin asks why she should wash before snack. Which of the author's reasons would you tell her, and why that one?"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read both handwashing texts together before this game. Your child finds the author's reasons and compares the two texts.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "An author's point is what they want you to believe or do. Reasons tell why. Two texts about one topic can be the same and different.",
+        "show": {"picture": "soap"}
+      },
+      {
+        "type": "choose",
+        "say": "What is the author's point in Wash Your Hands!?",
+        "options": [
+          {"text": "Wash your hands before you eat."},
+          {"text": "Germs are fun to play with."},
+          {"text": "Towels should be blue."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Look at the title and the first sentence. What does the author want you to do?",
+          "The author says 'Here is why' right after the point. What comes just before it?"
+        ],
+        "praise": "Yes. The author wants you to wash your hands before you eat."
+      },
+      {
+        "type": "choose",
+        "say": "Which one is a reason the author gives?",
+        "options": [
+          {"text": "Soap smells nice."},
+          {"text": "Germs are too small to see."},
+          {"text": "Sinks are shiny."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Read the sentence that starts with Second. What does it say?",
+          "A reason tells why you should wash your hands. Which one is about germs?"
+        ],
+        "praise": "Right. Germs are too small to see, so clean-looking hands can still have germs."
+      },
+      {
+        "type": "choose",
+        "say": "Why do germy hands matter when you eat?",
+        "options": [
+          {"text": "They make food taste sweet."},
+          {"text": "They make you eat faster."},
+          {"text": "Germs can get into your mouth and make you sick."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Read the sentence that starts with Third. What can some germs do?",
+          "When you eat with your hands, where can the germs go?"
+        ],
+        "praise": "Yes. That is the author's third reason."
+      },
+      {
+        "type": "sort",
+        "say": "Which text does each card describe?",
+        "bins": [{"text": "Wash Your Hands!"}, {"text": "Clean Hands, Step by Step"}],
+        "items": [
+          {"text": "Gives reasons why", "bin": 0},
+          {"text": "Has numbered steps", "bin": 1},
+          {"text": "Has one picture", "bin": 0},
+          {"text": "Has a picture for each step", "bin": 1}
+        ],
+        "hints": [
+          "One text tells why and one tells how. Which one does this card fit?",
+          "Look at the numbers 1 to 6 and the pictures beside them. Which text has those?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How are the two texts the same?",
+        "options": [
+          {"text": "Both have numbered steps."},
+          {"text": "Both are about washing hands with soap."},
+          {"text": "Both tell a story about a dog."}
+        ],
+        "answer": 1,
+        "hints": [
+          "What is the topic of each text?",
+          "Only one text has numbered steps. What do both texts talk about?"
+        ],
+        "praise": "Yes. Both are about washing hands, and both say to use soap."
+      },
+      {
+        "type": "order",
+        "say": "Put the handwashing steps in order.",
+        "items": [
+          {"text": "Wet your hands."},
+          {"text": "Put on soap."},
+          {"text": "Scrub for 20 seconds."},
+          {"text": "Rinse."},
+          {"text": "Dry with a clean towel."}
+        ],
+        "hints": [
+          "What do your hands need before the soap goes on?",
+          "You scrub, then wash the bubbles off. What comes last?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found the reasons and compared two texts!",
+        "offscreen": "Wash your hands before your next snack, and tell a grown-up one reason why."
+      }
+    ]
+  }
+}

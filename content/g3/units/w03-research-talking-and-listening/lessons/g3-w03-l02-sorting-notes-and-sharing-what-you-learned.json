@@ -1,0 +1,150 @@
+{
+  "id": "g3-w03-l02",
+  "order": 2,
+  "title": "Sorting notes and sharing what you learned",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.3.8", "W.3.7"],
+  "objective": "Your child recalls information from their own experience and adds it to notes from print and digital sources, then sorts all the notes into categories you give them, such as Body, Home and Food. Your child spots a category that needs more information, finds it, and turns the sorted notes into a short written report that answers the research question, finishing the short research project started in lesson 1.",
+  "objectiveChild": "I can add notes from my own experience, sort my notes into categories and use them to share what I learned.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The source A Visit to the Bee Farm in this lesson, copied or printed in large type",
+    "8 food items from the kitchen",
+    "The honeybee note cards from lesson 1",
+    "Your child's own research note cards from lesson 1",
+    "10 blank index cards",
+    "4 sheets of paper for category mats",
+    "A marker",
+    "An envelope",
+    "Lined paper",
+    "A pencil",
+    "The print source your child used in lesson 1"
+  ],
+  "vocabulary": [
+    {"word": "experience", "meaning": "Something you saw, heard or did yourself. What you remember from it can be a source."},
+    {"word": "category", "meaning": "A group with a name, such as Body or Food, for facts that are about the same thing."},
+    {"word": "sort", "meaning": "To put each note in the category it is about."},
+    {"word": "evidence", "meaning": "The facts and details you found that answer your question."},
+    {"word": "report", "meaning": "A short piece, written or spoken, that shares what you learned about a topic."}
+  ],
+  "prerequisites": ["g3-w03-l01", "g3-w01-l05"],
+  "checks": [
+    {
+      "id": "g3-w03-l02-c1",
+      "prompt": "Write these notes on cards: 'six legs, four wings' 'lives in a hive' 'sips nectar from flowers' 'five eyes' 'wax comb with six-sided cells' 'eats honey in winter' 'saw bees on clover at the park'. Lay out three category mats: Body, Home, Food. Say: 'Sort every note into a category. Is there one that needs more notes?'",
+      "lookFor": "Body: six legs and four wings, five eyes. Home: lives in a hive, wax comb. Food: nectar, honey in winter, and the clover note, because the bees were gathering from flowers. Your child names a category that could use one more note and says where to look.",
+      "ifNotYet": "Hold up one card at a time and ask 'Is this about the bee's body, its home or its food?' Read the category names aloud before each card.",
+      "standards": ["W.3.8"],
+      "milestone": "Sorts every note into the given categories, including a note from experience, and names a category that needs more."
+    },
+    {
+      "id": "g3-w03-l02-c2",
+      "prompt": "Say: 'Use your sorted notes from your own research project to write a short report. Start by telling your research question, write a few sentences for each category, and end by telling what you learned and where you found it.'",
+      "lookFor": "An opening that names the topic and the question, a short section for each category built from the notes in full sentences, at least one detail from your child's own experience, and an ending that answers the question and names the sources.",
+      "ifNotYet": "Write one category together first: read the notes on the mat aloud and turn each one into a sentence. Then your child writes the next category on their own.",
+      "standards": ["W.3.7", "W.3.8"],
+      "milestone": "Writes a short report from sorted notes that answers the research question and names its sources."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-w03-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Sorting notes and sharing what you learned",
+        "instructions_parent": "Your child finishes their research project from lesson 1, using category mats that fit their topic (for an animal: Body, Home, Food and Babies). They write answers for 1 to 5 on the page, sort and add note cards for 6 and 7, and write the report for 8 on the lines or on paper.",
+        "items": [
+          {"type": "problem", "text": "Tariq took these notes about frogs. Sort them into Body or Home: \"has smooth, wet skin\", \"lives in ponds\", \"four legs\", \"rests under rocks\".\nBody: ______________________\nHome: ______________________", "answer": "none"},
+          {"type": "choice", "text": "Which category fits \"eats insects and worms\"?", "choices": ["Food", "Babies"]},
+          {"type": "problem", "text": "Turn Tariq's note into a full sentence for his report: \"tadpoles hatch from eggs in water\".", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Ingrid writes \"I saw a frog jump into our pond\" on a note card. Is that a source? What kind?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write two or three notes from your own experience about your topic, with \"Source: what I saw\" or \"Source: what I did\" on each.", "answer": "lines", "lines": 3},
+          {"type": "oral", "text": "Sort all your project notes onto the category mats. Put any note that doesn't fit in a Maybe later envelope."},
+          {"type": "oral", "text": "Find the category with the fewest notes. Look in your print or digital source for one or two more facts, and add the cards."},
+          {"type": "write", "text": "Write a short report: a first sentence or two that tells your topic and your research question, a short section for each category with its heading, and an ending that answers the question and names your sources.", "lines": 10}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read A Visit to the Bee Farm together before this game. Your child sorts notes into categories, finds a note in the wrong category, places an experience note, turns a note into a sentence and puts the parts of a short report in order.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Researchers sort their notes into categories. Each category becomes part of what they share.",
+        "show": {"text": "Body. Home. Food."}
+      },
+      {
+        "type": "sort",
+        "say": "Sort the honeybee notes into three categories: body, home and food.",
+        "bins": [{"text": "Body"}, {"text": "Home"}, {"text": "Food"}],
+        "items": [
+          {"text": "six legs, four wings", "bin": 0},
+          {"text": "five eyes", "bin": 0},
+          {"text": "lives in a hive", "bin": 1},
+          {"text": "comb made of wax cells", "bin": 1},
+          {"text": "sips nectar from flowers", "bin": 2},
+          {"text": "makes honey from nectar", "bin": 2}
+        ],
+        "hints": [
+          "Is the note about a part of the bee, where the bee lives, or what the bee eats?",
+          "Legs and eyes are body parts. A hive and comb are places. Nectar and honey are food."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which note does not belong in the category Jobs in the Hive?",
+        "options": [{"text": "honey tastes sweet"}, {"text": "queen lays eggs"}, {"text": "young workers feed baby bees"}],
+        "answer": 0,
+        "hints": [
+          "Read each note and ask: is this something a bee does in the hive?",
+          "Two notes tell what a bee does. Which one is about a taste instead?"
+        ],
+        "praise": "Yes! That note is true, but it is not about a job, so it goes in another category."
+      },
+      {
+        "type": "choose",
+        "say": "Rosa wrote this note from her visit to a bee farm: beekeeper uses smoke to calm bees. Which category does it fit?",
+        "options": [{"text": "Bee bodies"}, {"text": "What bees eat"}, {"text": "How beekeepers work"}],
+        "answer": 2,
+        "hints": [
+          "Who is doing something in the note, the bee or the person?",
+          "The note tells what the beekeeper does. Which category is about the person's work?"
+        ],
+        "praise": "Right. A note from your own experience gets sorted just like a note from a book."
+      },
+      {
+        "type": "choose",
+        "say": "The note says: workers guard the hive door. Which sentence turns the note into a sentence for a report?",
+        "options": [{"text": "workers guard hive door"}, {"text": "Some worker bees guard the door of the hive."}, {"text": "I think bees are the best insects."}],
+        "answer": 1,
+        "hints": [
+          "A report uses full sentences. Which one starts with a capital and ends with a period?",
+          "One is still a note, and one is an opinion. Which one tells the fact in a full sentence?"
+        ],
+        "praise": "Yes. Notes are short for you, and the report is in full sentences for your reader."
+      },
+      {
+        "type": "order",
+        "say": "Put the parts of a short research report in order.",
+        "items": [
+          {"text": "Tell the topic and the research question"},
+          {"text": "Share the notes from the first category"},
+          {"text": "Share the notes from the next category"},
+          {"text": "Answer the question and name your sources"}
+        ],
+        "hints": [
+          "What does the reader need to know before any facts?",
+          "When do you tell what you found out and where you found it?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You sorted your notes and shared what you learned!",
+        "offscreen": "Tell a grown-up one fact from each category of your research."
+      }
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "id": "k2-u05-l02",
+  "order": 2,
+  "title": "Meet B and U",
+  "strand": "literacy",
+  "domain": "letters-sounds",
+  "standards": ["RF.K.1.d", "RF.K.3.a", "RF.K.3.b", "L.K.1.a"],
+  "skills": [
+    "abc-letter-names-upper",
+    "abc-letter-names-lower",
+    "ph-consonant-sounds",
+    "ph-short-vowels"
+  ],
+  "items": [
+    "abc-letter-names-upper.B",
+    "abc-letter-names-upper.U",
+    "abc-letter-names-lower.b",
+    "abc-letter-names-lower.u",
+    "ph-consonant-sounds.b",
+    "ph-short-vowels.u"
+  ],
+  "foundations": ["ELOF P-LIT 3", "CA PLF Reading 3.2", "CA PLF Reading 3.3"],
+  "objective": "I can name B and U, say their sounds, and find things that start with them.",
+  "objectiveChild": "I can name B and U, say their sounds, and find things that start with them.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "letter cards B b U u",
+    "picture cards (ball, bear, bed, bee, bus, umbrella, up)",
+    "a real umbrella or a picture of one",
+    "a ball",
+    "a book",
+    "a button",
+    "a small mirror",
+    "a paper bag",
+    "crayons",
+    "a tray of salt, sugar or shaving cream"
+  ],
+  "manipulatives": ["letter-cards", "picture-cards", "handwriting-paper"],
+  "vocabulary": [
+    "letter",
+    "uppercase (big letter)",
+    "lowercase (little letter)",
+    "sound",
+    "starts with",
+    "vowel",
+    "lips",
+    "pop",
+    "start at the top"
+  ],
+  "review": ["k2-u05-l01", "k2-u04-l03", "k2-u03-l02"],
+  "checks": [
+    {
+      "id": "k2-u05-l02-check",
+      "prompt": "During the hunt or the app, notice: when you show B, b, U or u, does your child say the name and the sound? When you say a word, can your child tell if it starts with /b/ or /u/?",
+      "lookFor": "names all four cards and gives /b/ and /u/; sorts 4 of 5 pictures to the right letter.",
+      "ifNotYet": "Almost: knows the names or the sounds but mixes them up sometimes, or knows uppercase but not lowercase. Keep them in the daily \"letter of the day.\"\nNot yet: guesses. Go back to one letter at a time and the mirror game.",
+      "standards": ["RF.K.1.d", "RF.K.3.a", "RF.K.3.b"],
+      "ifEasy": "Sound sort with three letters. Add a known letter (m or s) and sort pictures into three piles: /b/, /u/, /m/.",
+      "milestone": "Names b and u (upper and lower) and gives /b/ and /u/ when shown the letter, and picks /b/ and /u/ pictures, on 2 different days, in 2 formats."
+    }
+  ],
+  "printablePdfs": ["printables/u05/k2-u05-l02.pdf"],
+  "printableSpec": {
+    "page_title": "B and U",
+    "instructions_for_parent": "Say the letter name and sound together each time: B says /b/ (a quick lip pop, no 'uh'); U says /u/ as in up. Your child makes the letters freehand in the box, then circles the pictures. Line first, then the tummy for b.",
+    "sections": [
+      {
+        "type": "draw_box",
+        "prompt": "Make a big B and a little b all by yourself, as big as you like. Then color them in.",
+        "lines": 0
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "B says /b/. Circle the pictures that start with /b/.",
+        "pictures": ["ball", "sun", "bear", "bus"],
+        "answer": ["ball", "bear", "bus"]
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Make a big U and a little u all by yourself, as big as you like. Then color them in.",
+        "lines": 0
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "U says /u/. Circle the pictures that start with /u/.",
+        "pictures": ["umbrella", "map", "up"],
+        "answer": ["umbrella", "up"]
+      },
+      {
+        "type": "letter_find",
+        "prompt": "Find every b. Say /b/ each time you circle one.",
+        "target": "b",
+        "letters": "bmbsabtbpbnbiboe"
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "This is the letter B. B says the sound b. Ball, bear, bus!",
+        "phoneme": "b",
+        "show": {"letter": "B b"}
+      },
+      {
+        "type": "choose",
+        "say": "Which one starts with the sound b?",
+        "phoneme": "b",
+        "options": [{"picture": "ball"}, {"picture": "sun"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Tap the letter that says the sound b.",
+        "phoneme": "b",
+        "options": [{"letter": "b"}, {"letter": "m"}],
+        "answer": 0
+      },
+      {
+        "type": "show",
+        "say": "This is the letter U. U is a vowel. U says the sound u, as in umbrella and up!",
+        "phoneme": "u",
+        "show": {"letter": "U u"}
+      },
+      {
+        "type": "choose",
+        "say": "Which one starts with the sound u?",
+        "phoneme": "u",
+        "options": [{"picture": "bed"}, {"picture": "umbrella"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Tap the letter that says the sound u.",
+        "phoneme": "u",
+        "options": [{"letter": "a"}, {"letter": "u"}, {"letter": "s"}],
+        "answer": 1
+      },
+      {
+        "type": "sort",
+        "say": "Put each picture with its first letter: b or u.",
+        "bins": [{"letter": "b"}, {"letter": "u"}],
+        "items": [
+          {"picture": "bear", "bin": 0},
+          {"picture": "up", "bin": 1},
+          {"picture": "bus", "bin": 0},
+          {"picture": "umbrella", "bin": 1},
+          {"picture": "bee", "bin": 0}
+        ]
+      },
+      {
+        "type": "trace",
+        "say": "Trace little b. From the top: down, bounce up, around.",
+        "glyph": "b",
+        "case": "lower"
+      },
+      {
+        "type": "trace",
+        "say": "Trace little u. Down, around, up, and down.",
+        "glyph": "u",
+        "case": "lower"
+      },
+      {
+        "type": "done",
+        "say": "You said the name and the sound for B and U. Now write a big b on paper for your grown-up."
+      }
+    ]
+  }
+}

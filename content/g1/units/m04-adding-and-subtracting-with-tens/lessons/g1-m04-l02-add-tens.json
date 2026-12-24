@@ -1,0 +1,157 @@
+{
+  "id": "g1-m04-l02",
+  "order": 2,
+  "title": "Add tens",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["1.NBT.C.4", "MP7"],
+  "objective": "Your child adds a multiple of 10 to a tens number or a two-digit number, such as 30 + 40 or 26 + 30, by adding tens to tens and leaving the ones alone. They show it with bundles, a drawing of long lines and dots, and jumps of 10 on the 120 chart, and write the matching equation.",
+  "objectiveChild": "I can add tens to a number by adding tens to tens.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The bundles of ten and loose sticks",
+    "9 dimes",
+    "9 pennies",
+    "A small toy or snack to buy",
+    "Sticky notes",
+    "A 120 chart on paper: 12 rows of 10 boxes, numbered 1 to 120",
+    "A small toy to hop along the chart",
+    "Index cards",
+    "Paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "tens number", "meaning": "A number with 0 ones, such as 30 or 70. It is only tens."},
+    {"word": "add", "meaning": "Put groups together to find how many in all."},
+    {"word": "equation", "meaning": "A number sentence with an equal sign, such as 26 + 30 = 56."}
+  ],
+  "prerequisites": ["g1-m04-l01"],
+  "checks": [
+    {
+      "id": "g1-m04-l02-c1",
+      "prompt": "Write 30 + 50. Say: 'What is 30 plus 50? Show me with bundles or a drawing.'",
+      "lookFor": "80, found by putting 3 tens and 5 tens together to make 8 tens, not by counting on by ones.",
+      "ifNotYet": "Play Bundle Buddies (in this lesson's hands-on activities) with tens numbers only for a week, saying '3 tens and 5 tens is 8 tens' each time.",
+      "standards": ["1.NBT.C.4"],
+      "milestone": "Both checks right on one day, adding the tens without counting by ones."
+    },
+    {
+      "id": "g1-m04-l02-c2",
+      "prompt": "Write 43 + 20. Say: 'Solve it and tell me how you did it.'",
+      "lookFor": "63, with a reason such as '4 tens and 2 tens is 6 tens, and the 3 ones stay' or '43, 53, 63' in jumps of 10.",
+      "ifNotYet": "Build the first number on the mat, add the bundles one at a time while saying 10 more each time, for a week. Then ask again.",
+      "standards": ["1.NBT.C.4"],
+      "milestone": "Both checks right on one day, adding the tens without counting by ones."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-m04-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Add tens",
+        "instructions_parent": "Your child writes each answer in the box. Bundles, the hundred chart or a drawing of tens and ones are all fine. Read problem 9 aloud if needed.",
+        "items": [
+          {"type": "equation", "expression": "20 + 30 = ___", "text": "Chidi has 20 cents and earns 30 more. How many cents now?"},
+          {"type": "equation", "expression": "50 + 40 = ___"},
+          {"type": "equation", "expression": "10 + 80 = ___"},
+          {"type": "equation", "expression": "14 + 20 = ___"},
+          {"type": "equation", "expression": "35 + 40 = ___"},
+          {"type": "equation", "expression": "30 + 62 = ___"},
+          {"type": "equation", "expression": "47 + 50 = ___"},
+          {"type": "equation", "expression": "20 + 20 + 20 = ___", "text": "Three friends each pick 20 strawberries. How many in all?"},
+          {"type": "problem", "text": "Nadia has 23 shells. She finds 30 more on the beach. How many shells does she have now?", "answer": "box", "work": 0.6},
+          {"type": "equation", "expression": "58 + ___ = 88", "text": "Chidi has 58 cents. How many more to make 88 cents?"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "26 plus 30. Add the tens: 2 tens and 3 tens make 5 tens. The 6 ones stay.", "show": {"text": "26 + 30 = 56"}},
+      {
+        "type": "equation",
+        "say": "30 plus 40 is what number?",
+        "a": 30,
+        "b": 40,
+        "op": "+",
+        "options": [7, 34, 70],
+        "answer": 70,
+        "hints": [
+          "30 is 3 tens and 40 is 4 tens. How many tens is that in all?",
+          "Count by tens from 30, four jumps. Where do you stop?"
+        ],
+        "praise": "3 tens and 4 tens make 7 tens."
+      },
+      {
+        "type": "equation",
+        "say": "26 plus 30 is what number?",
+        "a": 26,
+        "b": 30,
+        "op": "+",
+        "options": [29, 56, 86],
+        "answer": 56,
+        "hints": [
+          "Add the tens first: 2 tens and 3 tens. How many tens?",
+          "The 6 ones stay the same. Put the tens and the ones together."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "20 plus 47 is what number?",
+        "a": 20,
+        "b": 47,
+        "op": "+",
+        "options": [49, 67, 77],
+        "answer": 67,
+        "hints": [
+          "Start at 47 and jump 10 more, two times.",
+          "47 has 4 tens. Add 2 more tens. Do the 7 ones change?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Jump by tens from 14. Which numbers are missing?",
+        "from": 14,
+        "to": 74,
+        "step": 10,
+        "missing": [34, 54],
+        "options": [34, 45, 54],
+        "hints": [
+          "Each jump adds one ten. Look at the ones digit: it stays 4.",
+          "After 24 comes 10 more. What is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "52 plus 30. How many tens and ones?",
+        "options": [{"text": "8 tens and 2 ones"}, {"text": "5 tens and 5 ones"}, {"text": "8 tens and 5 ones"}],
+        "answer": 0,
+        "hints": [
+          "52 is 5 tens and 2 ones. 30 is 3 tens and no ones.",
+          "Add the tens together. Did any ones get added?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "36 plus what tens number makes 76?",
+        "a": 36,
+        "b": 40,
+        "op": "+",
+        "unknown": "b",
+        "options": [4, 40, 70],
+        "answer": 40,
+        "hints": [
+          "How many tens does 36 have? How many does 76 have?",
+          "How many tens do you add to get from 36 to 76? Write them as a tens number."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You added tens to tens.",
+        "offscreen": "Count a handful of coins in dimes and pennies. Add two more dimes. How much now?"
+      }
+    ]
+  }
+}

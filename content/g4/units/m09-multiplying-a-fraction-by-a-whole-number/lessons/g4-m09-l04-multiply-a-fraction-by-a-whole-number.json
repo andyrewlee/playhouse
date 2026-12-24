@@ -1,0 +1,158 @@
+{
+  "id": "g4-m09-l04",
+  "order": 4,
+  "title": "Multiply a fraction by a whole number",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NF.B.4.b", "MP8"],
+  "objective": "Your child notices from groups of unit fractions that multiplying a fraction by a whole number multiplies the numerator and keeps the denominator: n × (a/b) = (n × a)/b, as in 4 × 2/3 = (4 × 2)/3 = 8/3. They use it to multiply, tell when a product is a whole number (4 × 3/4 = 12/4 = 3), say which two whole numbers a product lies between, and explain why multiplying the denominator too is a mistake.",
+  "objectiveChild": "I can multiply a fraction by a whole number and explain why the denominator stays the same.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A stuffed animal",
+    "The paper fraction pieces from lesson 3",
+    "Three small plates",
+    "Index cards",
+    "A die",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "numerator", "meaning": "The top number of a fraction. It counts the pieces, so it is the number that gets multiplied."},
+    {"word": "denominator", "meaning": "The bottom number of a fraction. It names the size of the pieces, so it stays the same when you multiply by a whole number."},
+    {"word": "product", "meaning": "The answer to a multiplication. The product of 4 × 2/3 is 8/3."},
+    {"word": "whole number", "meaning": "A counting number or zero: 0, 1, 2, 3 and so on."}
+  ],
+  "prerequisites": ["g4-m09-l03"],
+  "checks": [
+    {
+      "id": "g4-m09-l04-c1",
+      "prompt": "Write 6 × 2/3 on paper. Say: 'Find the product. Is it a whole number? How do you know?'",
+      "lookFor": "6 × 2/3 = 12/3, which is 4, because every 3 thirds make 1 whole and 12 is 4 groups of 3.",
+      "ifNotYet": "Draw 6 groups of 2 thirds and circle every 3 thirds to make wholes. Write (6 × 2)/3 beside the drawing. Ask again on a new day with 4 × 3/4.",
+      "standards": ["4.NF.B.4.b"],
+      "milestone": "All checks right on one day, each with a reason."
+    },
+    {
+      "id": "g4-m09-l04-c2",
+      "prompt": "Write 3 × 5/8 on paper. Say: 'Find the product, and tell me which two whole numbers it is between.'",
+      "lookFor": "3 × 5/8 = 15/8, between 1 and 2, because 8/8 = 1 and 16/8 = 2.",
+      "ifNotYet": "List the whole numbers in eighths together (8/8, 16/8, 24/8) and find where 15/8 fits. Ask again with 3 × 3/4.",
+      "standards": ["4.NF.B.4.b"],
+      "milestone": "All checks right on one day, each with a reason."
+    },
+    {
+      "id": "g4-m09-l04-c3",
+      "prompt": "Say: 'Teddy says 4 × 1/6 = 4/24. Is Teddy right? Explain.'",
+      "lookFor": "No. 4 × 1/6 is 4 sixths, 4/6. Teddy multiplied the denominator too, which makes the pieces smaller: 4/24 is the same amount as 1/6, so Teddy's answer is no bigger than the 1/6 Teddy started with.",
+      "ifNotYet": "Lay out four 1/6 pieces and ask 'Are these sixths or twenty-fourths?' Write 4 × 1/6 = (4 × 1)/6 = 4/6. Ask again on a new day with 3 × 1/5.",
+      "standards": ["4.NF.B.4.b"],
+      "milestone": "All checks right on one day, each with a reason."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m09-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Multiply a fraction by a whole number",
+        "instructions_parent": "Your child writes the multiplying step and the product, like (2 × 3)/5 = 6/5. For 7 to 9, they also tell you which two whole numbers the product lies between.",
+        "items": [
+          {"type": "equation", "expression": "2 × 3/5 = ___"},
+          {"type": "equation", "expression": "4 × 2/10 = ___"},
+          {"type": "equation", "expression": "3 × 4/6 = ___"},
+          {"type": "equation", "text": "Each of 5 cousins eats 3/8 of a pan of lasagna.", "expression": "5 × 3/8 = ___"},
+          {"type": "problem", "text": "Rosa uses 3/4 cup of oats in each of 6 batches. 6 × 3/4. Whole number?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Hamid runs 4/5 of a mile a day for 5 days. 5 × 4/5. Whole number?", "answer": "lines", "lines": 1},
+          {"type": "equation", "expression": "3 × 5/6 = ___"},
+          {"type": "equation", "text": "A bird feeder gets 2/3 cup of sugar water a day for 7 days.", "expression": "7 × 2/3 = ___"},
+          {"type": "equation", "expression": "4 × 7/12 = ___"},
+          {"type": "problem", "text": "Teddy says 2 × 3/4 = 6/8. Is Teddy right? Explain with a picture or with equivalent fractions.", "answer": "lines", "lines": 1, "work": 0.7}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To find 4 × 2/3, multiply the numerator by 4 and keep the size of the pieces. 4 × 2/3 = (4 × 2)/3 = 8/3.", "show": [{"text": "4 × 2/3 = (4 × 2)/3"}, {"text": "8/3"}]},
+      {
+        "type": "choose",
+        "say": "5 × 2/6 = ?",
+        "options": [{"text": "10/30"}, {"text": "7/6"}, {"text": "10/6"}],
+        "answer": 2,
+        "hints": [
+          "Which number do you multiply by 5, the numerator or the denominator?",
+          "The pieces stay sixths. How many sixths are in 5 groups of 2 sixths?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "3 × 3/8 = ?",
+        "options": [{"text": "9/24"}, {"text": "9/8"}, {"text": "6/8"}],
+        "answer": 1,
+        "hints": [
+          "Multiply only the numerator by 3. What happens to the eighths?",
+          "3 groups of 3 eighths. Count the eighths by 3s."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "4 groups of 3 fourths. How many fourths is that?",
+        "a": 4,
+        "b": 3,
+        "op": "×",
+        "options": [7, 12, 16],
+        "answer": 12,
+        "hints": [
+          "How many fourths are in one group?",
+          "Count by 3s, once for each group."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "4 × 3/4 = 12/4. How many wholes is that?",
+        "options": [{"text": "3"}, {"text": "4"}, {"text": "12"}],
+        "answer": 0,
+        "hints": [
+          "How many fourths make 1 whole?",
+          "Count by 4s up to 12. How many 4s did you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "5 × 3/4 = 15/4. Which two whole numbers is it between?",
+        "options": [{"text": "4 and 5"}, {"text": "3 and 4"}, {"text": "15 and 16"}],
+        "answer": 1,
+        "hints": [
+          "Which fourths are whole numbers? 4/4 is 1, 8/4 is 2...",
+          "12/4 is the whole number 3 and 16/4 is the whole number 4. Where does 15/4 fit?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy says 3 × 2/5 = 6/15. Is Teddy right?",
+        "options": [{"text": "Yes, multiply the top and bottom"}, {"text": "No, it is 5/5"}, {"text": "No, it is 6/5"}],
+        "answer": 2,
+        "hints": [
+          "3 groups of 2 fifths. Are the pieces still fifths?",
+          "Multiplying the top and the bottom by 3 makes an equivalent fraction, the same amount. Should 3 groups be the same amount as 1 group?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which product is a whole number?",
+        "options": [{"text": "6 × 2/3"}, {"text": "5 × 2/3"}, {"text": "4 × 2/3"}],
+        "answer": 0,
+        "hints": [
+          "Find each product in thirds. Which numerators can be split into groups of 3?",
+          "3 thirds make 1 whole. Which product has a number of thirds you reach when counting by 3s?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You multiplied fractions by whole numbers and kept the size of the pieces.",
+        "offscreen": "Roll a die and multiply the number by 3/4. Tell a grown-up the product and which two whole numbers it is between."
+      }
+    ]
+  }
+}

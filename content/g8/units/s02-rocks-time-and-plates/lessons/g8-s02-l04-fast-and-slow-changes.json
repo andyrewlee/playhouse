@@ -1,0 +1,118 @@
+{
+  "id": "g8-s02-l04",
+  "order": 4,
+  "title": "Fast and slow changes",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-ESS2-2"],
+  "objective": "Your child runs the same amount of water over sand slowly and all at once, and compares what each leaves behind. They work out rates for real changes, from a canyon's 0.3 millimeters a year to a volcano's 400 meters in a morning, and use evidence to say how a landscape was made.",
+  "objectiveChild": "I can use evidence to explain whether a change to Earth's surface was fast or slow, small or huge.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "Two baking trays or shallow boxes",
+    "Damp sand or garden soil",
+    "Two books or bricks of the same size",
+    "Two paper cups, a pin and a measuring cup",
+    "Pebbles of different sizes",
+    "A ruler, a timer and a calculator",
+    "Slips of paper and a die"
+  ],
+  "vocabulary": [
+    { "word": "rate", "meaning": "How much something changes in a certain time, such as millimeters in a year." },
+    { "word": "erosion", "meaning": "The carrying away of rock and soil by water, wind, ice or gravity." },
+    { "word": "deposition", "meaning": "The dropping of sand, mud or rock in a new place." },
+    { "word": "landslide", "meaning": "Rock and soil that move down a slope suddenly." }
+  ],
+  "prerequisites": ["g8-s02-l03"],
+  "checks": [
+    {
+      "id": "g8-s02-l04-c1",
+      "prompt": "Say: 'You find a wide, straight channel of bare rock, with boulders in it bigger than you, and no river. Was it made fast or slowly? What is your evidence?'",
+      "lookFor": "Fast. Only a very strong flow could move the boulders and strip the soil. A slow river leaves a narrow, winding channel with fine sand.",
+      "ifNotYet": "Run the two trays again with bigger pebbles. Each time, cover the cup and ask your child to work out from the sand alone how the water came.",
+      "standards": ["MS-ESS2-2"],
+      "milestone": "Explains with evidence how fast and slow processes have changed Earth's surface."
+    },
+    {
+      "id": "g8-s02-l04-c2",
+      "prompt": "Say: 'A river cuts down half a millimeter a year. How deep will its canyon be in 2 million years? Would anyone living there notice?'",
+      "lookFor": "1,000 meters (0.5 mm × 2,000,000 = 1,000,000 mm). No one would notice, since it's only about 4 centimeters in a lifetime of 80 years.",
+      "ifNotYet": "Work out the change after 1, 100 and 10,000 years on one page, and mark each on a wall or a strip of paper.",
+      "standards": ["MS-ESS2-2"],
+      "milestone": "Explains with evidence how fast and slow processes have changed Earth's surface."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-s02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Fast and slow changes",
+        "instructions_parent": "A calculator is fine. In 6 and 8 the reasoning matters more than the verdict. Reminder if asked: 1 meter is 1,000 millimeters.",
+        "items": [
+          { "type": "problem", "text": "Give one example of a slow change to Earth's surface and one example of a fast change.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "The same amount of water ran through two trays. In one, the pebbles moved a long way. What was different about the water?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "A sea cliff has worn back 30 meters in 100 years. How many centimeters is that each year, on average?", "answer": "box" },
+          { "type": "problem", "text": "A limestone step wears down 0.05 millimeters a year. How long will it take to wear down 1 centimeter?", "answer": "box" },
+          { "type": "problem", "text": "Draw two valleys from above, one made by a small river over a long time and one made by a sudden giant flood. Label two differences.", "answer": "space", "space": 1.8 },
+          { "type": "problem", "text": "Mount St. Helens lost about 400 meters in a morning. The Colorado River cuts about 0.3 millimeters a year. How long would the river take to cut 400 meters? Which has changed Earth's surface more over all?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Why did other geologists doubt Bretz, and what kind of evidence helped to change their minds?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A fault moves 3 meters in one earthquake, and then nothing happens for 300 years. Aisha says, \"It moves 1 centimeter a year.\" Sam says, \"It moves 3 meters in a minute.\" Who is right? Explain.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Some changes take a minute. Some take a million years. Which is which?", "show": [{ "text": "a minute" }, { "text": "a million years" }] },
+      {
+        "type": "sort",
+        "say": "Fast or slow?",
+        "bins": [{ "text": "Fast" }, { "text": "Slow" }],
+        "items": [
+          { "text": "a landslide", "bin": 0 },
+          { "text": "an ocean getting wider", "bin": 1 },
+          { "text": "a volcano exploding", "bin": 0 },
+          { "text": "a river cutting a canyon", "bin": 1 }
+        ],
+        "hints": ["Could you watch it happen in a day?", "Plates and rivers work by millimeters and centimeters a year."]
+      },
+      {
+        "type": "choose",
+        "say": "You pour a cup of water on sand all at once. What will the channel look like?",
+        "options": [{ "text": "narrow and winding" }, { "text": "wide and straight" }, { "text": "there won't be one" }],
+        "answer": 1,
+        "hints": ["Think of the tray where the pebbles rolled.", "The slow drip made the narrow, winding one."]
+      },
+      {
+        "type": "choose",
+        "say": "A mountain rises 2 millimeters a year. How much is that in a million years?",
+        "options": [{ "text": "2 meters" }, { "text": "20 meters" }, { "text": "2,000 meters" }],
+        "answer": 2,
+        "hints": ["2 times 1,000,000 is how many millimeters?", "There are 1,000 millimeters in a meter. Divide 2,000,000 by 1,000."]
+      },
+      {
+        "type": "order",
+        "say": "Order these from slowest to fastest.",
+        "items": [{ "text": "the Grand Canyon getting deeper" }, { "text": "the Atlantic getting wider" }, { "text": "a river moving sand" }, { "text": "a landslide" }],
+        "hints": ["Which one is thinner than a fingernail each year?", "The canyon is under a millimeter a year and the Atlantic is about 25."]
+      },
+      {
+        "type": "choose",
+        "say": "Which clue best shows that a flood was huge?",
+        "options": [{ "text": "boulders carried far from home" }, { "text": "fine mud on the bottom" }, { "text": "a small river in the valley" }],
+        "answer": 0,
+        "hints": ["What can slow water carry?", "Only very fast water can roll something enormous."]
+      },
+      {
+        "type": "choose",
+        "say": "A fault jumps 2 meters every 200 years. What is its average rate?",
+        "options": [{ "text": "10 centimeters a year" }, { "text": "1 centimeter a year" }, { "text": "2 meters a year" }],
+        "answer": 1,
+        "hints": ["How many centimeters are in 2 meters?", "Share 200 centimeters over 200 years."]
+      },
+      { "type": "done", "say": "You can tell a flood from a trickle by what it left behind.", "offscreen": "After the next rain, look for a tiny canyon. What did the water move?" }
+    ]
+  }
+}

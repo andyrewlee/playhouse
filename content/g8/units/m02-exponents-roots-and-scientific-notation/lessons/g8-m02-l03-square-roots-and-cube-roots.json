@@ -1,0 +1,163 @@
+{
+  "id": "g8-m02-l03",
+  "order": 3,
+  "title": "Square roots and cube roots",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.EE.A.2", "MP3"],
+  "objective": "Your child undoes squaring and cubing: they solve equations such as x² = 196 (x = 14 or x = −14) and x³ = 343 (x = 7), write the solutions with the square root and cube root symbols, and find roots of perfect squares, perfect cubes and simple fractions and decimals, such as √(25/49) = 5/7 and ∛0.001 = 0.1. They also squeeze √2 between decimals and give a reason why no fraction can equal it, so √2 is irrational.",
+  "objectiveChild": "I can solve x² = p and x³ = p with square roots and cube roots, and explain why √2 is irrational.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Grid paper",
+    "About 30 small cubes that stack, such as sugar cubes, dice or square building bricks",
+    "Index cards",
+    "A ruler",
+    "Paper and a pencil",
+    "A calculator for checking"
+  ],
+  "vocabulary": [
+    {"word": "square root", "meaning": "A number that multiplies by itself to make a given number. The square roots of 49 are 7 and −7. The symbol √49 means the positive one, 7."},
+    {"word": "cube root", "meaning": "The number that is used as a factor three times to make a given number. The cube root of 64 is 4, written ∛64 = 4, because 4 × 4 × 4 = 64."},
+    {"word": "perfect square", "meaning": "A number that is a whole number times itself, such as 1, 4, 9, 16, 25 and 144."},
+    {"word": "perfect cube", "meaning": "A number that is a whole number used as a factor three times, such as 1, 8, 27, 64, 125 and 1,000."},
+    {"word": "irrational number", "meaning": "A number that can't be written as a fraction of two integers. Its decimal goes on forever without repeating, like √2 = 1.41421356..."}
+  ],
+  "prerequisites": ["g8-m02-l01"],
+  "checks": [
+    {
+      "id": "g8-m02-l03-c1",
+      "prompt": "Write x² = 81 and x³ = 125. Say: 'Solve each equation. How many solutions does each one have, and why?'",
+      "lookFor": "x = 9 or x = −9, because both 9 × 9 and (−9)(−9) are 81. x = 5 only, because (−5)³ is −125, not 125. Your child writes x = ±√81 and x = ∛125 or says it in words.",
+      "ifNotYet": "Have your child check each candidate by multiplying it out: 'Is (−9)(−9) equal to 81? Is (−5)(−5)(−5) equal to 125?' Do one square and one cube equation a day for a week.",
+      "standards": ["8.EE.A.2"],
+      "milestone": "All checks right on one day, with a reason given for at least one."
+    },
+    {
+      "id": "g8-m02-l03-c2",
+      "prompt": "Write √(36/49), √0.64 and ∛(8/27). Say: 'Find each root and check one by multiplying.'",
+      "lookFor": "6/7, 0.8 and 2/3, with a check such as 0.8 × 0.8 = 0.64 or (2/3)(2/3)(2/3) = 8/27.",
+      "ifNotYet": "Take the root of the top and the bottom separately for fractions. For decimals, write them as fractions first (0.64 = 64/100). Do two a day for a week, checking each by multiplying.",
+      "standards": ["8.EE.A.2"],
+      "milestone": "All checks right on one day, with a reason given for at least one."
+    },
+    {
+      "id": "g8-m02-l03-c3",
+      "prompt": "Say: 'Between which two decimals with one decimal place is √2? Then convince me that √2 can never be written exactly as a fraction.'",
+      "lookFor": "Between 1.4 and 1.5, because 1.4² = 1.96 and 1.5² = 2.25. An argument such as: no whole number squares to 2 (1² = 1, 2² = 4), and a fraction in lowest terms with a bottom bigger than 1 still has a bottom bigger than 1 when you square it, so its square can't be the whole number 2.",
+      "ifNotYet": "Square 1.41 and 1.42 together, then 1.414 and 1.415, and ask 'Did we ever hit 2 exactly?' Then square 3/2, 7/5 and 17/12 and look at the bottoms. Come back to the argument in a few days.",
+      "standards": ["8.EE.A.2", "MP3"],
+      "milestone": "All checks right on one day, with a reason given for at least one."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Square roots and cube roots",
+        "instructions_parent": "Your child solves or finds each one and checks at least three by multiplying in the work spaces. Remember that x² = a number has two solutions.",
+        "items": [
+          {"type": "problem", "text": "Solve x² = 81.", "answer": "box", "box_width": 2.0},
+          {"type": "problem", "text": "Solve x³ = 125.", "answer": "box", "box_width": 1.5},
+          {"type": "problem", "text": "Joon-ho's square patio is made of 144 square tiles. How many tiles are along each side? (Find √144.)", "answer": "box", "box_width": 1.5},
+          {"type": "problem", "text": "∛1,000", "answer": "box", "box_width": 1.5},
+          {"type": "problem", "text": "Solve x² = 49/100.", "answer": "box", "box_width": 2.0, "work": 0.5},
+          {"type": "problem", "text": "Solve x³ = 0.008.", "answer": "box", "box_width": 1.5, "work": 0.6},
+          {"type": "problem", "text": "A square tile has an area of 2.25 square feet. How long is each side?", "answer": "box", "box_width": 1.5, "work": 0.7},
+          {"type": "problem", "text": "A cube storage box has a volume of 27/64 cubic meters. How long is each edge?", "answer": "box", "box_width": 1.5, "work": 0.7},
+          {"type": "problem", "text": "Fatima wants a square garden bed with an area of 50 square feet. Between which two whole numbers of feet is its side? Which one is it closer to?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Sort into rational and irrational: √16, √20, ∛27, √(1/4), √2.", "answer": "none", "visual": {"kind": "table", "rows": [["Rational", "Irrational"], ["", ""], ["", ""], ["", ""]], "min_cell": 2.2}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "x² = 36 has two solutions, 6 and −6, because both square to 36. x³ = 27 has just one: 3.", "show": [{"text": "x² = 36"}, {"text": "x = 6 or x = −6"}, {"text": "x³ = 27"}, {"text": "x = 3"}]},
+      {
+        "type": "choose",
+        "say": "Solve x² = 121.",
+        "options": [{"text": "x = 11 only"}, {"text": "x = 11 or x = −11"}, {"text": "x = 60.5 or x = −60.5"}],
+        "answer": 1,
+        "hints": [
+          "Which number times itself is 121? Squaring is not doubling.",
+          "Now try that number's opposite. A negative times a negative is positive."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solve x³ = 64.",
+        "options": [{"text": "x = 4"}, {"text": "x = 8"}, {"text": "x = 4 or x = −4"}],
+        "answer": 0,
+        "hints": [
+          "Which number used as a factor three times makes 64? Try 4 × 4 × 4.",
+          "Now check (−4)(−4)(−4). Three negative factors give a negative product. Is that 64?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is √(16/81)?",
+        "options": [{"text": "8/81"}, {"text": "16/9"}, {"text": "4/9"}, {"text": "2/3"}],
+        "answer": 2,
+        "hints": [
+          "Take the square root of the top and of the bottom. Which number squares to 16? Which squares to 81?",
+          "Check your answer by squaring it. Does it give 16/81?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is ∛0.125?",
+        "options": [{"text": "0.05"}, {"text": "0.5"}, {"text": "0.25"}],
+        "answer": 1,
+        "hints": [
+          "0.125 is 125/1,000. What is the cube root of 125? Of 1,000?",
+          "Check each option by cubing it: multiply it by itself, then by itself again."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Between which two whole numbers is √40?",
+        "options": [{"text": "6 and 7"}, {"text": "4 and 5"}, {"text": "20 and 21"}, {"text": "39 and 41"}],
+        "answer": 0,
+        "hints": [
+          "List perfect squares near 40: 25, 36, 49, 64.",
+          "40 is between two of those squares. Take the square root of each."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is each number rational or irrational?",
+        "bins": [{"text": "Rational"}, {"text": "Irrational"}],
+        "items": [
+          {"text": "√25", "bin": 0},
+          {"text": "∛8", "bin": 0},
+          {"text": "√0.36", "bin": 0},
+          {"text": "√(4/9)", "bin": 0},
+          {"text": "√2", "bin": 1},
+          {"text": "√10", "bin": 1},
+          {"text": "∛5", "bin": 1}
+        ],
+        "hints": [
+          "Find each root if you can. If it comes out to a whole number, a fraction or a decimal that ends, it is rational.",
+          "0.6 × 0.6 is 0.36. But no whole number or fraction squares to exactly 2 or 10, or cubes to exactly 5."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these in order from least to greatest.",
+        "items": [{"text": "√2"}, {"text": "1.5"}, {"text": "√5"}, {"text": "∛27"}, {"text": "√10"}],
+        "hints": [
+          "Estimate each root: √2 is a bit more than 1.4, and 1.5² is 2.25.",
+          "√5 is between 2 and 3, ∛27 is exactly 3, and √10 is a bit more than 3 because 3² is 9."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You solved square and cube equations and explained why √2 is irrational.",
+        "offscreen": "Find a square tile or a box at home. Measure its area or volume, then use a square root or cube root to work back to its side length."
+      }
+    ]
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "id": "g3-m01-l03",
+  "order": 3,
+  "title": "Telling multiplication stories",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.OA.A.1", "MP4"],
+  "objective": "Your child connects times facts to real situations. Given a product such as 4 × 6, they tell a story it could describe and say what each factor stands for. Given a story about equal groups or an array, they write the times equation and find the product, and they can tell a times story from one that is not about equal groups.",
+  "objectiveChild": "I can tell a story for a times fact and write a times fact for a story.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "12 index cards",
+    "A marker",
+    "8 paper cups",
+    "About 40 dried beans",
+    "Two dice",
+    "A stuffed animal to be Teddy",
+    "Paper and a pencil",
+    "Crayons"
+  ],
+  "vocabulary": [
+    {"word": "story problem", "meaning": "A short story with a math question in it."},
+    {"word": "each", "meaning": "Every one of them. 'Each bag has 6' means every bag has 6."},
+    {"word": "equation", "meaning": "A number sentence with an equal sign, like 4 × 6 = 24."}
+  ],
+  "prerequisites": ["g3-m01-l02", "g3-m01-l01"],
+  "checks": [
+    {
+      "id": "g3-m01-l03-c1",
+      "prompt": "Say: 'Tell me a story that 5 × 3 could be about. Then tell me the answer to your story.'",
+      "lookFor": "A story with 5 equal groups of 3, such as '5 kids each have 3 pencils. How many pencils?', and 15. Your child can say which number is the groups and which is in each group.",
+      "ifNotYet": "Start the story for your child: '5 bags, and each bag has...' Your child finishes it. Do one story starter a day for a week, then ask again.",
+      "standards": ["3.OA.A.1"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g3-m01-l03-c2",
+      "prompt": "Say: 'A bookshelf has 4 shelves. Each shelf holds 8 books. Write a times equation and find how many books.'",
+      "lookFor": "4 × 8 = 32, with 'The shelves are the groups, 8 books in each.'",
+      "ifNotYet": "Act it out with 4 cups as shelves and 8 beans as books in each. Ask 'What is the group? How many in each?' before writing. Do one acted-out story a day for a week.",
+      "standards": ["3.OA.A.1"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g3-m01-l03-c3",
+      "prompt": "Say: 'Lin has 3 red marbles and 6 blue marbles. Is that a times story? Why or why not?'",
+      "lookFor": "'No, it isn't equal groups. It's 3 + 6 = 9.'",
+      "ifNotYet": "Build it with beans: a pile of 3 and a pile of 6. 'Are these equal groups?' Then build 3 groups of 6 next to it and compare. Sort five stories into times and not times each day for a week.",
+      "standards": ["3.OA.A.1"],
+      "milestone": "3 of 3 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Telling multiplication stories",
+        "instructions_parent": "Read each story aloud. For 1 to 6, your child writes the times equation and answers in a sentence. For 7 and 8 they tell a story out loud, and for 9 and 10 they write their answer.",
+        "items": [
+          {"type": "problem", "text": "There are 3 cars in the driveway. Each car has 4 wheels. How many wheels?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Kwame's garden has 5 rows of tomato plants with 6 plants in each row. How many plants?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Ximena buys 4 packs of juice boxes. Each pack has 3 juice boxes. How many juice boxes?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A ladybug has 6 legs. How many legs do 5 ladybugs have?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Hana's teacher puts 7 desks in each row. There are 4 rows. How many desks?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Dev puts 2 flowers in each of 8 vases for a party. How many flowers?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Tell a story for 3 × 9 and solve it."},
+          {"type": "oral", "text": "Tell a story for 6 × 4 about an array."},
+          {"type": "problem", "text": "Is this a times story? \"Dev has 6 blue pens and 2 red pens.\" Why or why not?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Fix this story so it matches 5 × 4: \"5 kids have 4 apples.\"", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A times fact can tell a story. 4 × 6 could be 4 boxes with 6 crayons in each box.", "show": [{"text": "4 × 6"}, {"text": "4 boxes, 6 crayons in each box"}]},
+      {
+        "type": "choose",
+        "say": "Which story matches 3 × 8?",
+        "options": [{"text": "3 apples and 8 more apples"}, {"text": "3 bags with 8 apples in each bag"}, {"text": "8 bags with 8 apples in each bag"}],
+        "answer": 1,
+        "hints": [
+          "3 × 8 means 3 groups of 8. How many groups should the story have?",
+          "Which story has 3 groups, with 8 in each group?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which story is about equal groups?",
+        "options": [{"text": "One plate has 4 cookies and one has 5"}, {"text": "Sam ate 4 cookies, then 5 more"}, {"text": "5 plates with 4 cookies on each plate"}],
+        "answer": 2,
+        "hints": [
+          "Equal groups all have the same number. Which story has groups that match?",
+          "Look for the word each. Which story has it?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Mia has 5 packs of cards with 6 cards in each pack. How many cards does Mia have?",
+        "a": 5,
+        "b": 6,
+        "op": "×",
+        "options": [11, 30, 36],
+        "answer": 30,
+        "hints": [
+          "What are the groups in this story? How many in each group?",
+          "Count by 6s, one count for each pack."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ben has 4 vases with 7 flowers in each vase. Which equation fits the story?",
+        "options": [{"text": "4 + 7 = 11"}, {"text": "7 × 7 = 49"}, {"text": "4 × 7 = 28"}],
+        "answer": 2,
+        "hints": [
+          "Is this story about equal groups? How many groups are there?",
+          "Find the equation that starts with the number of vases and uses the times sign."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "6 × 2 tells about 6 bikes. What does the 2 stand for?",
+        "options": [{"text": "the number of bikes"}, {"text": "the number of wheels on each bike"}, {"text": "the total number of wheels"}],
+        "answer": 1,
+        "hints": [
+          "The 6 is the number of bikes. So is the 2 the groups, or how many in each group?",
+          "What does every bike have 2 of?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A bus has 9 rows with 4 seats in each row. How many seats are on the bus?",
+        "a": 9,
+        "b": 4,
+        "op": "×",
+        "options": [13, 32, 36],
+        "answer": 36,
+        "hints": [
+          "How many rows? How many seats in each row?",
+          "Count by 4s, one count for each row, until you have counted 9 rows."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "There are 7 dogs. Each dog has 4 legs. How many legs are there?",
+        "a": 7,
+        "b": 4,
+        "op": "×",
+        "options": [11, 24, 28],
+        "answer": 28,
+        "hints": [
+          "What is one group in this story? How many legs in each group?",
+          "Count by 4s, one count for each dog."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You matched stories and times facts. Every times fact can tell a story.",
+        "offscreen": "Pick a times fact, like 3 × 5, and tell your grown-up a story about it."
+      }
+    ]
+  }
+}

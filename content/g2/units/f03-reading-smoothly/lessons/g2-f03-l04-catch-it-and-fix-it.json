@@ -1,0 +1,119 @@
+{
+  "id": "g2-f03-l04",
+  "order": 4,
+  "title": "Catch it and fix it",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.2.4.c"],
+  "objective": "Your child learns to check their own reading with three questions: Does it make sense? Does it sound right? Does it look right? When the answer is no, your child stops, rereads the sentence and fixes the word, using the rest of the sentence and the letters together. Your child also learns to read to the end of a sentence and come back to a hard word.",
+  "objectiveChild": "I can notice when my reading doesn't make sense, go back and fix it.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The reading passage in this lesson, copied out in big print",
+    "An index card with the three checks written on it",
+    "A pencil",
+    "Small sticky notes or paper squares",
+    "A stuffed animal",
+    "Paper strips",
+    "A book your child is reading"
+  ],
+  "vocabulary": [
+    {"word": "self-correct", "meaning": "To notice your own mistake and fix it, without anyone telling you."},
+    {"word": "context", "meaning": "The other words and sentences around a word. They are clues to what the word is and what it means."},
+    {"word": "reread", "meaning": "To go back and read a part again."}
+  ],
+  "prerequisites": ["g2-f03-l03", "g2-f03-l01"],
+  "checks": [
+    {
+      "id": "g2-f03-l04-c1",
+      "prompt": "Write: 'A crab hid under a rock in the sand.' Read it aloud wrong on purpose: 'A crab hid under a rock in the sound.' 'Did I read it right? How do you know? Fix it.'",
+      "lookFor": "Your child says sound doesn't make sense (a crab hides in sand, not a sound), points out the letters a, n, d, and reads the sentence right.",
+      "ifNotYet": "Read the sentence again and ask only, 'Does it make sense?' Then point to the word and ask, 'Does it look right? What letters do you see?' Play Silly sentence switch for a few days.",
+      "standards": ["RF.2.4.c"],
+      "milestone": "Secure: catches and fixes the wrong word and gives a reason from meaning or letters."
+    },
+    {
+      "id": "g2-f03-l04-c2",
+      "prompt": "Your child reads The Amazing Octopus aloud. Each time your child misreads a word, wait until the end of the sentence and make a mark for whether they fixed it on their own.",
+      "lookFor": "Most misread words that change the meaning are fixed by the end of the sentence with no prompt, often by rereading.",
+      "ifNotYet": "Lay the three-checks card beside the page. At the end of a sentence with a mistake, ask only, 'Did that make sense?' and let your child find and fix the word.",
+      "standards": ["RF.2.4.c"],
+      "milestone": "Secure: fixes more than half of meaning-changing mistakes without a prompt."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-f03-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Catch it and fix it",
+        "instructions_parent": "First your child rereads The Amazing Octopus from the lesson. In most sentences one word is wrong (sentence 1 has none). Your child reads each aloud, says which check caught it (makes sense, sounds right or looks right) and writes the right word in the box. For 4, read the sentence aloud wrongly as \"collar\" for your child to catch.",
+        "items": [
+          {"type": "problem", "text": "An octopus lives in the ocean. It has eight long arms.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "An octopus has eight long arms and a soft, round bed.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "The octopus hide in a crack between rocks.", "answer": "box", "box_width": 1.8},
+          {"type": "oral", "text": "Follow the words while your grown-up reads this sentence aloud. Fix any mistake you hear.\n\"It can change the color of its skin in a flash.\""},
+          {"type": "problem", "text": "When Lena blew out the candles on her birthday cake, everyone cleaned.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Hamid fed the fish, then washed his hands with soap and wafer.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Every Saturday, Nina and her dad walks the dog to the park.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Read to the end, then fill in the blank with a word that makes sense: \"The octopus pulls the clam ___ open with its suckers.\"", "answer": "none"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Good readers check as they go. Does it make sense? Does it sound right? Does it look right? If not, go back and fix it.", "show": {"text": "Does it make sense? Does it sound right? Does it look right?"}},
+      {
+        "type": "choose",
+        "say": "The page says: An octopus has eight arms. Mia read: An octopus has eight ants. Why should Mia go back?",
+        "options": [{"text": "It doesn't make sense."}, {"text": "She read it too slowly."}, {"text": "She read every word right."}],
+        "answer": 0,
+        "hints": ["Think about an octopus. What does it really have?", "Does an octopus having eight ants make sense?"]
+      },
+      {
+        "type": "choose",
+        "say": "The page says: The suckers help it grab food. Which reading looks right and makes sense?",
+        "options": [{"text": "The sockets help it grab food."}, {"text": "The stickers help it grab food."}, {"text": "The suckers help it grab food."}],
+        "answer": 2,
+        "hints": ["Look at the first letters of the word on the page: s, u. Which readings start that way?", "Now check the rest of the letters, c, k, e, r, s."]
+      },
+      {
+        "type": "choose",
+        "say": "Read: An octopus can blank through a very small gap. Which word fits the blank?",
+        "options": [{"text": "sneeze"}, {"text": "squeeze"}, {"text": "squeak"}],
+        "answer": 1,
+        "hints": ["Try each word in the sentence. Which one tells how an octopus gets through a gap?", "An octopus has no bones, so it can press its soft body small. Which word means that?"]
+      },
+      {
+        "type": "choose",
+        "say": "Ben read: The octopus swim away fast. It does not sound right. What should Ben fix?",
+        "options": [{"text": "Change fast to slow."}, {"text": "Change swim to swims."}, {"text": "Change octopus to fish."}],
+        "answer": 1,
+        "hints": ["Say it out loud. Which word sounds wrong?", "Which word tells what the octopus does? Does it need an ending, like jumps or runs?"]
+      },
+      {
+        "type": "sort",
+        "say": "Read each sentence. Does it make sense, or does it need a fix?",
+        "bins": [{"text": "Makes sense"}, {"text": "Needs a fix"}],
+        "items": [
+          {"text": "The octopus squirts dark ink.", "bin": 0},
+          {"text": "It eats crabs and clouds.", "bin": 1},
+          {"text": "It hides by changing its color.", "bin": 0},
+          {"text": "The octopus lives in the oven.", "bin": 1}
+        ],
+        "hints": ["Picture each sentence in your head. Could it really happen?", "Look for a word that doesn't fit the ocean."]
+      },
+      {
+        "type": "choose",
+        "say": "You come to a word you can't read. What is a good first step?",
+        "options": [{"text": "Skip the whole page."}, {"text": "Make up any word and keep going."}, {"text": "Read to the end of the sentence, then come back and try a word that fits."}],
+        "answer": 2,
+        "hints": ["If you skip the page, will you know what it said?", "What can the other words in the sentence tell you?"]
+      },
+      {"type": "say-aloud", "say": "Read this to your grown-up. If something sounds wrong, go back and fix it: When danger comes near, the octopus squirts a cloud of ink and swims away.", "hints": ["Read it once, pointing under each word. Did every word make sense?", "Read it again and check the endings on squirts and swims."]},
+      {"type": "done", "say": "You caught your mistakes and fixed them, just like a strong reader! Now let's read away from the screen.", "offscreen": "Silly sentence switch: a grown-up reads a sentence with one wrong word, and you catch it and fix it."}
+    ]
+  }
+}

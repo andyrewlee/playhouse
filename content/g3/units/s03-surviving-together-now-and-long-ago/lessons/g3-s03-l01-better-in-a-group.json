@@ -1,0 +1,123 @@
+{
+  "id": "g3-s03-l01",
+  "order": 1,
+  "title": "Better in a group?",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["3-LS2-1"],
+  "objective": "Your child tests how a huddle of warm cups keeps its heat, sorts evidence for and against living in a group, and argues whether it helps an animal survive. The argument has a claim, evidence and an answer to the other side.",
+  "objectiveChild": "I can argue, with evidence, how living in a group helps some animals survive.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "8 identical paper cups",
+    "8 squares of foil",
+    "Hot water from the tap (adult only)",
+    "A rubber band or string, and a towel",
+    "A kitchen thermometer, if you have one",
+    "Slips of paper and a pencil",
+    "8 dried beans, buttons or cereal, and a die"
+  ],
+  "vocabulary": [
+    { "word": "predator", "meaning": "An animal that hunts and eats other animals." },
+    { "word": "prey", "meaning": "An animal that is hunted and eaten." },
+    { "word": "argument", "meaning": "In science, a claim with evidence to back it up and an answer to the other side." },
+    { "word": "claim", "meaning": "What you say is true, before you prove it." }
+  ],
+  "prerequisites": ["g3-s02-l04"],
+  "checks": [
+    {
+      "id": "g3-s03-l01-c1",
+      "prompt": "Say: 'Make me an argument: does living in a group help meerkats survive? Give me two pieces of evidence, and tell me what someone who disagrees might say.'",
+      "lookFor": "A clear claim, two true facts such as a lookout, babysitting or teaching, and one cost such as sharing food or being easy to notice.",
+      "ifNotYet": "Take one fact slip a day and ask 'Does this help or hurt? How do you know?' until there are three on each side, then try the argument again.",
+      "standards": ["3-LS2-1"],
+      "milestone": "Argues with evidence that living in groups helps some animals survive."
+    },
+    {
+      "id": "g3-s03-l01-c2",
+      "prompt": "Say: 'On a very cold night some birds sleep pressed together in a hole in a tree. How could that help them? How could we test it with cups of warm water?'",
+      "lookFor": "Each bird loses less heat with warm neighbors. A test compares a lone cup with a huddled one, with the same water, cups and time.",
+      "ifNotYet": "Run the huddle again with your child in charge of setting it up, and ask 'What has to be the same for every cup?'",
+      "standards": ["3-LS2-1"],
+      "milestone": "Argues with evidence that living in groups helps some animals survive."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-s03-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Better in a group?",
+        "instructions_parent": "Put the slips, the cups and the passage away first. Your child works from memory; read a question aloud if that helps. In 7 and 8, mark the reason more than the answer.",
+        "items": [
+          { "type": "problem", "text": "Name two ways that living in a group can help an animal survive.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name two ways that living in a group can hurt.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why did the cup in the middle stay warmer than the cup that stood alone?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A lookout meerkat isn't eating. What does the group gain? What does the lookout lose?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "3 fish swim alone and 200 swim together. A big fish catches one from each place. Which fish had the better chance of not being caught, one of the 3 or one of the 200? Why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a group of animals facing a danger. Show with labels how being together helps them.", "answer": "space", "space": 2 },
+          { "type": "problem", "text": "A leopard hunts by hiding and creeping close. Would it help a leopard to live in a group of twenty? Give a reason.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A kind of bird eats seeds that are spread thin, a few here and a few there, and few animals hunt it. Would you expect it to live in big flocks or alone? Make an argument.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Some animals live in crowds, and some live alone. Each way has a good side and a hard side.", "show": [{ "text": "alone" }, { "text": "together" }] },
+      {
+        "type": "sort",
+        "say": "Does this make living in a group easier or harder?",
+        "bins": [{ "text": "Easier" }, { "text": "Harder" }],
+        "items": [
+          { "text": "many eyes watch for danger", "bin": 0 },
+          { "text": "everyone wants the same grass", "bin": 1 },
+          { "text": "bodies keep each other warm", "bin": 0 },
+          { "text": "sickness spreads", "bin": 1 }
+        ],
+        "hints": ["Would an animal be glad about this, or not?", "Watching and warming help. Sharing food and catching colds don't."]
+      },
+      {
+        "type": "choose",
+        "say": "Cups of warm water stand in a huddle, and one stands alone. Which cools down first?",
+        "options": [{ "text": "the one in the middle" }, { "text": "the one that is alone" }, { "text": "they all cool the same" }],
+        "answer": 1,
+        "hints": ["Which cup has cool air on every side?", "Warm neighbors slow down the loss of heat."]
+      },
+      {
+        "type": "choose",
+        "say": "One meerkat stands guard while the others dig. Why does that help the group?",
+        "options": [{ "text": "The guard finds all the food" }, { "text": "The guard keeps the burrow warm" }, { "text": "The others can eat while someone watches" }],
+        "answer": 2,
+        "hints": ["Where are the heads of the ones that dig?", "They can't see a hawk with their heads in a hole."]
+      },
+      {
+        "type": "choose",
+        "say": "A hawk will catch one mouse. Where is a mouse safest?",
+        "options": [{ "text": "in a group of 50" }, { "text": "in a group of 5" }, { "text": "all alone" }],
+        "answer": 0,
+        "hints": ["If only one is caught, how likely is it to be you?", "One in 50 is a much smaller chance than one in 5."]
+      },
+      {
+        "type": "choose",
+        "say": "Which animal would a big group help the least?",
+        "options": [{ "text": "a zebra watching for lions" }, { "text": "a cat that sneaks up on its prey" }, { "text": "a penguin in a cold wind" }],
+        "answer": 1,
+        "hints": ["Which one needs to stay quiet and hidden?", "A crowd is noisy and easy to see."]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the best evidence that groups help musk oxen survive?",
+        "options": [
+          { "text": "Musk oxen are my favorite animal" },
+          { "text": "Musk oxen have long hair" },
+          { "text": "They make a ring with their young in the middle when wolves come" }
+        ],
+        "answer": 2,
+        "hints": ["Which one tells about a group doing something?", "Look for a fact that shows how being together keeps them safe."]
+      },
+      { "type": "done", "say": "You can argue both sides, and that is how scientists think!", "offscreen": "Watch some ants, birds or squirrels. Are they together or alone? What might they gain and lose?" }
+    ]
+  }
+}

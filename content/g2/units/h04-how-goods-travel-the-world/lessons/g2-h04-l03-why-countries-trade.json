@@ -1,0 +1,85 @@
+{
+  "id": "g2-h04-l03",
+  "order": 3,
+  "title": "Why countries trade",
+  "strand": "history",
+  "domain": "Economics",
+  "standards": ["D2.Eco.14.K-2", "D2.Geo.7.K-2", "D2.Geo.11.K-2"],
+  "objective": "Your child trades snacks and races to load a ship by the spoonful and by the box. They tell why people in different countries trade, how goods move, and how eating a banana joins them to people far away.",
+  "objectiveChild": "I can tell why people in different countries trade and how goods get to me.",
+  "durationMin": 25,
+  "sessions": 3,
+  "materials": [
+    "A banana",
+    "40 dried beans, a spoon and 2 bowls",
+    "4 small cups with lids or foil",
+    "A tray",
+    "6 crackers and 6 grape halves",
+    "A timer and a world map"
+  ],
+  "vocabulary": [
+    { "word": "trade", "meaning": "To give one thing and get another." },
+    { "word": "port", "meaning": "A place where ships load and unload." },
+    { "word": "container", "meaning": "A big metal box that rides on ships, trains and trucks." },
+    { "word": "ripen", "meaning": "To get soft, sweet and ready to eat." }
+  ],
+  "prerequisites": ["g2-h04-l01"],
+  "checks": [
+    {
+      "id": "g2-h04-l03-c1",
+      "prompt": "Say: 'People in Guatemala sell bananas to people here. Why do they want to? Why do we want to?'",
+      "lookFor": "It is warm there, so they can grow many and earn money. It is too cold in most places here, and we want bananas.",
+      "ifNotYet": "Trade crackers and grapes again. After each trade, both of you finish 'I said yes because...'",
+      "standards": ["D2.Eco.14.K-2"],
+      "milestone": "Explains why people in one country trade with people in another."
+    },
+    {
+      "id": "g2-h04-l03-c2",
+      "prompt": "Say: 'Tell me how a banana gets from the farm to our kitchen. Why does it travel in a big box?'",
+      "lookFor": "A path with a truck, a ship and a store. The box makes loading fast and keeps the fruit cold and safe.",
+      "ifNotYet": "Move a toy banana across the room from truck to ship to truck. Ask at each stop 'How does it get to the next one?'",
+      "standards": ["D2.Geo.7.K-2"],
+      "milestone": "Tells how and why goods move from place to place."
+    },
+    {
+      "id": "g2-h04-l03-c3",
+      "prompt": "Hold up something from another country. Say: 'Who are we joined to when we use this? How?'",
+      "lookFor": "Names people who grew, made or carried it, and says that using it here matters to them.",
+      "ifNotYet": "Pick one food at dinner each night. Take turns adding a person who helped it get to the table.",
+      "standards": ["D2.Geo.11.K-2"],
+      "milestone": "Connects something they use to people in a distant place."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-h04-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Why countries trade",
+        "instructions_parent": "Put the map, cups and passage away first. In 6 and 7, look for what happens to both sides.",
+        "items": [
+          { "type": "problem", "text": "Why do most Americans buy bananas that were grown in other countries?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What do people in the other country get from the trade?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "How did the big metal box make trade easier?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Put the banana's trip in order: ship, store, farm, truck to the store.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Name one person far away whose work helped to make your breakfast or lunch. What did they do?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Town A has a lot of apples and no fish. Town B has a lot of fish and no apples. What should they do? Why would both be happy?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A storm closes the port for two weeks. Name one thing that might happen at your store, and one thing that might happen at the banana farm.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a thing you use that came from far away. Draw a line to two people who helped it get to you.", "answer": "space", "space": 2.0 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "How does a banana from a warm place get to a cold one?", "show": [{ "picture": "banana" }, { "picture": "ship" }, { "picture": "snowflake" }] },
+      { "type": "choose", "say": "Why don't most American farms grow bananas?", "options": [{ "text": "It gets too cold" }, { "text": "Nobody likes them" }, { "text": "There are no farms" }], "answer": 0, "hints": ["What would a frost do to a banana plant?", "Bananas need warm weather all year."] },
+      { "type": "choose", "say": "Kim has 5 pears and no nuts. Lou has 5 bags of nuts and no pears. They trade. Who gets something new?", "options": [{ "text": "only Kim" }, { "text": "only Lou" }, { "text": "both of them" }], "answer": 2, "hints": ["What does Kim have now? What does Lou have now?", "They both said yes. Why would they?"] },
+      { "type": "order", "say": "Put the banana's trip in order.", "items": [{ "picture": "tree", "text": "farm" }, { "picture": "ship", "text": "ship" }, { "picture": "truck", "text": "truck to the store" }, { "picture": "home", "text": "your home" }], "hints": ["Where does it grow?", "It has to cross the sea before a truck here can carry it."] },
+      { "type": "choose", "say": "Why did big metal boxes help?", "options": [{ "text": "They look nice" }, { "text": "They are quick to load" }, { "text": "They can swim" }], "answer": 1, "hints": ["Think of the spoon and the cups. Which won?", "You move many things at once, and you don't have to unpack them."] },
+      { "type": "sort", "say": "Which country's people might sell it: a warm one or a snowy one?", "bins": [{ "text": "Warm all year" }, { "text": "Snowy winters" }], "items": [{ "text": "bananas", "bin": 0 }, { "text": "maple syrup", "bin": 1 }, { "text": "pineapples", "bin": 0 }], "hints": ["What does each plant need?", "Sap runs when nights are freezing."] },
+      { "type": "choose", "say": "You eat a banana from Guatemala. Who are you joined to?", "options": [{ "text": "nobody" }, { "text": "only the store" }, { "text": "the people who grew, packed and carried it" }], "answer": 2, "hints": ["Who touched it before you did?", "Start at the farm and count the people."] },
+      { "type": "done", "say": "You can follow goods around the world!", "offscreen": "Make a trade with someone at home. Did you both say yes?" }
+    ]
+  }
+}

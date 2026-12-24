@@ -1,0 +1,141 @@
+{
+  "id": "g7-m01-l04",
+  "order": 4,
+  "title": "Equations for proportional relationships",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.RP.A.2.c", "MP4"],
+  "objective": "Your child writes an equation of the form y = kx for a proportional relationship given in words, a table or a graph, such as t = pn for the total cost t of n items at a price p. They choose clear letters for the quantities, use the equation to find y from x and x from y, and recognize which equations are proportional (y = 6x, y = x/3) and which are not (y = x + 6, y = 2x + 1).",
+  "objectiveChild": "I can write an equation like y = kx for a proportional relationship and use it to solve problems.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A granola bar, a juice box and a pack of gum",
+    "Sticky notes and a marker",
+    "Index cards",
+    "Paper and a pencil",
+    "A calculator for checking"
+  ],
+  "vocabulary": [
+    {"word": "equation", "meaning": "A math sentence with an equal sign that says two things have the same value, such as t = 1.25n."},
+    {"word": "variable", "meaning": "A letter that stands for a quantity that can change, such as n for the number of pens."},
+    {"word": "y = kx", "meaning": "The equation of every proportional relationship: y equals the constant of proportionality k times x."},
+    {"word": "substitute", "meaning": "To put a number in place of a letter in an equation, such as putting 8 in for n."}
+  ],
+  "prerequisites": ["g7-m01-l03", "g6-m10-l02"],
+  "checks": [
+    {
+      "id": "g7-m01-l04-c1",
+      "prompt": "Say: 'Notebooks cost $2.75 each. Write an equation for the total cost t of n notebooks. Use it to find the cost of 8 notebooks, and how many notebooks $33 buys.'",
+      "lookFor": "t = 2.75n. 8 notebooks cost 2.75 × 8 = $22. $33 buys 12 notebooks, because 33 ÷ 2.75 = 12. Your child says what t and n stand for.",
+      "ifNotYet": "Make a table for 1, 2 and 3 notebooks first and ask 'What do you always multiply by?' Then write that rule with letters. Write one price equation a day for a week, then ask again.",
+      "standards": ["7.RP.A.2.c"],
+      "milestone": "All checks right on one day, with the letters explained."
+    },
+    {
+      "id": "g7-m01-l04-c2",
+      "prompt": "Write a table: x 3, 5, 8 and y 10.5, 17.5, 28. Say: 'Write an equation for this table. Then find y when x is 12.'",
+      "lookFor": "y = 3.5x, because each y ÷ x is 3.5. When x is 12, y = 3.5 × 12 = 42.",
+      "ifNotYet": "Find y ÷ x in each row first, then write 'y = (that number) × x' in words before using letters. Write one equation from a table a day for a week, then ask again.",
+      "standards": ["7.RP.A.2.c"],
+      "milestone": "All checks right on one day, with the letters explained."
+    },
+    {
+      "id": "g7-m01-l04-c3",
+      "prompt": "Draw a line on grid paper from (0, 0) through (5, 3), with hours on the x-axis and gallons of water used on the y-axis. Say: 'Write an equation for this line. Is y = x - 2 another equation for it? Why or why not?'",
+      "lookFor": "g = 0.6h (or y = 3/5 x), because 3 ÷ 5 = 0.6. y = x - 2 is not right: it gives y = 3 when x = 5 but y = -2 when x = 0, so it misses (0, 0) and is not proportional.",
+      "ifNotYet": "Find the constant from the point (5, 3) first, then write y = kx with it. Test any equation by putting in x = 0: a proportional equation must give y = 0. Do one graph a day for a week, then ask again.",
+      "standards": ["7.RP.A.2.c", "MP4"],
+      "milestone": "All checks right on one day, with the letters explained."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Equations for proportional relationships",
+        "instructions_parent": "Your child writes each equation with letters that are explained, such as \"c is the total cost and t is the number of tickets.\" They can check an equation by putting a pair of numbers from the problem into it.",
+        "items": [
+          {"type": "problem", "text": "Movie tickets cost $9 each. Write an equation for the total cost c of t tickets.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "A table has x 2, 5, 9 and y 7, 17.5, 31.5. Write its equation.", "answer": "box", "box_width": 1.8, "work": 0.5, "visual": {"kind": "table", "rows": [["x", "2", "5", "9"], ["y", "7", "17.5", "31.5"]], "header": false, "min_cell": 0.6}},
+          {"type": "problem", "text": "A proportional graph goes through (0, 0) and (4, 10). Write its equation.", "answer": "box", "box_width": 1.8, "visual": {"kind": "coordinate", "size": 10, "segments": [{"x1": 0, "y1": 0, "x2": 4, "y2": 10}], "points": [{"x": 0, "y": 0}, {"x": 4, "y": 10}]}},
+          {"type": "problem", "text": "Yuki types 45 words per minute. Write an equation, then find how many words Yuki types in 6 minutes.", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "Kofi bikes with d = 12h. How far does Kofi go in 3.5 hours?", "answer": "box", "work": 0.5, "box_width": 1.8},
+          {"type": "problem", "text": "Using d = 12h, how many hours does it take Kofi to go 54 miles?", "answer": "box", "work": 0.5, "box_width": 1.8},
+          {"type": "problem", "text": "A recipe uses f = 1.5m, where f is cups of flour and m is cups of milk. How much flour goes with 3 cups of milk? How much milk goes with 6 cups of flour?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "choice", "text": "Which of these are proportional: y = 6x, y = x + 6, y = x/3, y = 6?", "choices": ["y = 6x", "y = x + 6", "y = x/3", "y = 6"]},
+          {"type": "problem", "text": "Gas costs $3.40 a gallon. Write an equation for the cost c of g gallons, and find the cost of 12 gallons.", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "Write a second equation for d = 12h that gives the hours h from the distance d.", "answer": "box", "box_width": 1.8}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "If the total cost t is proportional to the number n of items at a price p, then t = pn. Pens at $2 each give t = 2n.", "show": [{"text": "y = kx"}, {"text": "t = pn"}, {"text": "t = 2n"}]},
+      {
+        "type": "choose",
+        "say": "Pens cost $1.25 each. Which equation shows the total cost t of n pens?",
+        "options": [{"text": "n = 1.25t"}, {"text": "t = n + 1.25"}, {"text": "t = 1.25n"}],
+        "answer": 2,
+        "hints": [
+          "Make a tiny table: what do 1, 2 and 3 pens cost?",
+          "What do you always multiply the number of pens by to get the cost?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A table has x 2, 4, 6 and y 9, 18, 27. Which equation fits every row?",
+        "options": [{"text": "y = x + 7"}, {"text": "y = 4.5x"}, {"text": "y = 9x"}],
+        "answer": 1,
+        "hints": [
+          "Find y divided by x in each row.",
+          "Test each equation on the second row, not just the first."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A proportional graph goes through (0, 0) and (5, 3). Which equation is it?",
+        "options": [{"text": "y = 0.6x"}, {"text": "y = (5/3)x"}, {"text": "y = 3x"}],
+        "answer": 0,
+        "hints": [
+          "Find the constant: y divided by x for the point (5, 3).",
+          "Write 3/5 as a decimal."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the equations: proportional, with the form y = kx, or not proportional?",
+        "bins": [{"text": "Proportional"}, {"text": "Not proportional"}],
+        "items": [
+          {"text": "y = 6x", "bin": 0},
+          {"text": "y = x + 6", "bin": 1},
+          {"text": "y = x/3", "bin": 0},
+          {"text": "y = 2x + 1", "bin": 1},
+          {"text": "d = 55t", "bin": 0},
+          {"text": "c = 10", "bin": 1}
+        ],
+        "hints": [
+          "Put x = 0 into each equation. A proportional one must give 0.",
+          "Is y just a number times x, with nothing added?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mo bikes at a steady 12 miles per hour, so d = 12h. How many hours does it take to ride 30 miles?",
+        "options": [{"text": "360 hours"}, {"text": "2.5 hours"}, {"text": "18 hours"}],
+        "answer": 1,
+        "hints": [
+          "Is 30 the distance d or the time h?",
+          "Put 30 in for d: 30 = 12h. What number times 12 makes 30?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You wrote equations for proportional relationships and used them both ways.",
+        "offscreen": "Find a price per pound or per item on a receipt. Write its equation, then use it to find the cost of 10."
+      }
+    ]
+  }
+}

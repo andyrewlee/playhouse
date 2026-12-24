@@ -1,0 +1,175 @@
+{
+  "id": "g8-h03",
+  "number": 72,
+  "title": "Building modern America",
+  "theme": "Who gets to share the promise? Run a job market, graph the Great Depression, question a photograph the army locked away, and plan how to move a city without its buses.",
+  "lessons": [
+    "g8-h03-l01",
+    "g8-h03-l02",
+    "g8-h03-l03",
+    "g8-h03-l04"
+  ],
+  "guide": [
+    {
+      "heading": "Learn it yourself first",
+      "file": "parent-guide.md",
+      "nest": true
+    },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g8-h03-check-01",
+      "prompt": "Say: 'In one town a new warehouse needs 200 workers and few people are looking. In another, a mill closes and 500 people lose their jobs. What happens to wages in each, and why?'",
+      "lookFor": "Wages rise in the first town, where employers compete for workers, and fall in the second, where workers compete for jobs. Names who competes with whom.",
+      "ifNotYet": "Revisit g8-h03-l01. Play two rounds with the worker cards, one with extra jobs and one with extra workers.",
+      "standards": [
+        "D2.Eco.4.6-8"
+      ],
+      "lessons": [
+        "g8-h03-l01"
+      ]
+    },
+    {
+      "id": "g8-h03-check-02",
+      "prompt": "Say: 'Explain what a corporation, a labor union and a nonprofit each did, or could do, for a garment worker in 1909.'",
+      "lookFor": "The company gave jobs and sold cheap goods, the union bargained for everyone together, and a nonprofit such as a settlement house offered help. May add a limit of each.",
+      "ifNotYet": "Revisit g8-h03-l01. Sort three groups from your own town by who they answer to.",
+      "standards": [
+        "D2.Eco.9.6-8"
+      ],
+      "lessons": [
+        "g8-h03-l01"
+      ]
+    },
+    {
+      "id": "g8-h03-check-03",
+      "prompt": "Say: 'In one country, unemployment goes 4, 9, 15, 12 percent over four years. Prices change by 2, minus 1, minus 4 and plus 1 percent. Tell me the story.'",
+      "lookFor": "Describes a slump that is worst in year three, with deflation in years two and three, and the start of recovery in year four, with joblessness still high.",
+      "ifNotYet": "Revisit g8-h03-l02. Read three years from the 1929 to 1941 table each day as a story.",
+      "standards": [
+        "D2.Eco.11.6-8"
+      ],
+      "lessons": [
+        "g8-h03-l02"
+      ]
+    },
+    {
+      "id": "g8-h03-check-04",
+      "prompt": "Say: 'Who is hurt most by falling prices, by rising prices and by unemployment? Give one person for each, with a reason.'",
+      "lookFor": "Three fitting people with reasons, such as debts getting heavier, savings buying less and income stopping.",
+      "ifNotYet": "Revisit g8-h03-l02. Tell the story of one of the six people from Day 2, first in one price world and then in the other.",
+      "standards": [
+        "D2.Eco.12.6-8"
+      ],
+      "lessons": [
+        "g8-h03-l02"
+      ]
+    },
+    {
+      "id": "g8-h03-check-05",
+      "prompt": "Say: 'You have the order that removed Japanese Americans and one photo of a family with tags. What do you still want to know, and what would you look for?'",
+      "lookFor": "At least two real questions that the sources raise, each matched with a source that could answer it.",
+      "ifNotYet": "Revisit g8-h03-l03. Make a new question web around one object from home.",
+      "standards": [
+        "D2.His.12.6-8"
+      ],
+      "lessons": [
+        "g8-h03-l03"
+      ]
+    },
+    {
+      "id": "g8-h03-check-06",
+      "prompt": "Say: 'What did Chafe and Goldin each argue about women and the Second World War? Can both be partly right?'",
+      "lookFor": "States both arguments fairly and suggests how they could fit together, using evidence such as who was already working in 1940.",
+      "ifNotYet": "Revisit g8-h03-l03. Write each argument as a headline and find one fact for each.",
+      "standards": [
+        "D2.His.17.6-8"
+      ],
+      "lessons": [
+        "g8-h03-l03"
+      ]
+    },
+    {
+      "id": "g8-h03-check-07",
+      "prompt": "Say: 'Choose a cause people are working on today. Which methods are like Montgomery's, and which are new?'",
+      "lookFor": "A real cause, one method in common, such as marches, boycotts or court cases, and one new method, with a thought on what each costs or gains.",
+      "ifNotYet": "Revisit g8-h03-l04. Match one tool from the who-did-what chart with today's version each day.",
+      "standards": [
+        "D2.Civ.14.6-8"
+      ],
+      "lessons": [
+        "g8-h03-l04"
+      ]
+    },
+    {
+      "id": "g8-h03-check-08",
+      "prompt": "Say: 'A taxpayer, a juror, a protester, a soldier and an office-holder walk into a room. What does each do for the country? Which of these were Black southerners kept from in 1950?'",
+      "lookFor": "Says what each role does, and that Black southerners paid taxes and served as soldiers but were mostly shut out of voting, juries and office.",
+      "ifNotYet": "Revisit g8-h03-l04. Go through the roles one a day and ask who was allowed in, and who wasn't.",
+      "standards": [
+        "D2.Civ.2.6-8"
+      ],
+      "lessons": [
+        "g8-h03-l04"
+      ]
+    },
+    {
+      "id": "g8-h03-check-m1",
+      "prompt": "Say: 'Unemployment is 25 percent. What do you expect to happen to wages? What happened when war factories needed millions of workers?'",
+      "lookFor": "Connects high unemployment with many workers per job and weak wages, and wartime demand with rising pay and falling joblessness.",
+      "ifNotYet": "Revisit g8-h03-l01 and g8-h03-l02. Put the worker cards beside the graph, and find the year that matches each round.",
+      "standards": [
+        "D2.Eco.4.6-8",
+        "D2.Eco.11.6-8"
+      ],
+      "lessons": [
+        "g8-h03-l01",
+        "g8-h03-l02"
+      ]
+    },
+    {
+      "id": "g8-h03-check-m2",
+      "prompt": "Say: 'New Deal laws protected unions and gave pensions, but left out farm and household workers. How would hard times feel different to a factory worker with a union and a cook in someone's house?'",
+      "lookFor": "Compares the two in job security, pay and pension, and explains why being left out makes unemployment or price changes hit harder.",
+      "ifNotYet": "Revisit g8-h03-l01 and g8-h03-l02. Add two workers to the six people from Day 2 and ask who stands behind each.",
+      "standards": [
+        "D2.Eco.9.6-8",
+        "D2.Eco.12.6-8"
+      ],
+      "lessons": [
+        "g8-h03-l01",
+        "g8-h03-l02"
+      ]
+    },
+    {
+      "id": "g8-h03-check-m3",
+      "prompt": "Say: 'In 1941 an order banned discrimination in defense jobs, after Black leaders planned a march. What role were those leaders playing, and how would you find out whether the order worked?'",
+      "lookFor": "Names a citizen role, sees that pressure brought the order, and picks sources that show what really happened, not only what was promised.",
+      "ifNotYet": "Revisit g8-h03-l03 and g8-h03-l04. Take any promise made in public and ask who pushed for it and what record would show it was kept.",
+      "standards": [
+        "D2.His.12.6-8",
+        "D2.Civ.2.6-8"
+      ],
+      "lessons": [
+        "g8-h03-l03",
+        "g8-h03-l04"
+      ]
+    },
+    {
+      "id": "g8-h03-check-m4",
+      "prompt": "Say: 'One film says Rosa Parks started the civil rights movement. One book says years of organizing by local women did. What is each one's argument? Which has the better evidence, and why does it matter to someone who wants change now?'",
+      "lookFor": "States both arguments, uses the 1954 letter, Colvin's arrest or the overnight leaflets, and draws a lesson for today.",
+      "ifNotYet": "Revisit g8-h03-l03 and g8-h03-l04. Make two posters for the boycott, one for each argument, and list the evidence under each.",
+      "standards": [
+        "D2.His.17.6-8",
+        "D2.Civ.14.6-8"
+      ],
+      "lessons": [
+        "g8-h03-l03",
+        "g8-h03-l04"
+      ]
+    }
+  ]
+}

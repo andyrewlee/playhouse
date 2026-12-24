@@ -1,0 +1,237 @@
+{
+  "id": "k3-m07-l02",
+  "order": 2,
+  "title": "Take-from story problems",
+  "strand": "math",
+  "domain": "Math",
+  "week": 22,
+  "standards": ["K.OA.A.2"],
+  "objective": "Your child listens to take-from stories within 10 ('8 birds are on a fence, 3 fly away; how many are left?'), acts them out with toys on a story mat, and answers with a full sentence. They retell the story's three parts: how many at the start, how many went away, and how many are left.",
+  "objectiveChild": "I can act out a take-away story to find how many are left.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "8 small paper squares or real stickers",
+    "5 small toys",
+    "Story problem mats (tree, pond, bus, parking lot)",
+    "Two-color counters",
+    "A cup to be the 'away' place",
+    "Three cards numbered 1, 2 and 3",
+    "Six feathers or paper strips",
+    "Bubble mix and a wand",
+    "Paper and a pencil"
+  ],
+  "manipulatives": ["k3-pr-story-mats", "k3-pr-counters"],
+  "vocabulary": [
+    {"word": "start", "meaning": "How many there were at the beginning."},
+    {"word": "went away", "meaning": "Left the group: flew, ran, swam, got eaten or got used up."},
+    {"word": "left", "meaning": "The ones still there at the end."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m07-l02-c1",
+      "prompt": "'5 monkeys were on a tree. 2 climbed down. How many are left in the tree?'",
+      "lookFor": "3",
+      "ifNotYet": "Spend another day acting out take-from stories with start numbers to 6, asking 'Did some come or go?' before each one.",
+      "standards": ["K.OA.A.2"],
+      "milestone": "3 of 4 correct, including the last item (your child must tell adding from taking away)."
+    },
+    {
+      "id": "k3-m07-l02-c2",
+      "prompt": "'You had 8 stickers. You gave 3 to a friend. How many do you have left?'",
+      "lookFor": "5",
+      "ifNotYet": "Spend another day acting out take-from stories with start numbers to 6, asking 'Did some come or go?' before each one.",
+      "standards": ["K.OA.A.2"],
+      "milestone": "3 of 4 correct, including the last item (your child must tell adding from taking away)."
+    },
+    {
+      "id": "k3-m07-l02-c3",
+      "prompt": "'There were 4 cookies. Nobody ate any. How many are left?'",
+      "lookFor": "4",
+      "ifNotYet": "Spend another day acting out take-from stories with start numbers to 6, asking 'Did some come or go?' before each one.",
+      "standards": ["K.OA.A.2"],
+      "milestone": "3 of 4 correct, including the last item (your child must tell adding from taking away)."
+    },
+    {
+      "id": "k3-m07-l02-c4",
+      "prompt": "'There were 3 cats. 2 more came. How many now?' (Listen for whether your child adds.)",
+      "lookFor": "5",
+      "ifNotYet": "Spend another day acting out take-from stories with start numbers to 6, asking 'Did some come or go?' before each one.",
+      "standards": ["K.OA.A.2"],
+      "milestone": "3 of 4 correct, including the last item (your child must tell adding from taking away)."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m07-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How Many Are Left?",
+        "instructions_parent": "Read each story to your child twice. They act it out with counters first. Then they color the start number on the frame, put an X on the ones that went away, and write how many are left.",
+        "items": [
+          {"type": "free-text", "text": "1. 7 bees were on a flower. 3 flew away."},
+          {
+            "type": "fill-frame",
+            "number": 7,
+            "frame": "ten",
+            "prompt": "Color 7. X the 3 that flew away. How many are left? __"
+          },
+          {
+            "type": "free-text",
+            "text": "2. 5 fish were in the bowl. 1 fish was moved to a new tank."
+          },
+          {
+            "type": "fill-frame",
+            "number": 5,
+            "frame": "five",
+            "prompt": "Color 5. X the 1 that moved. How many are left? __"
+          },
+          {
+            "type": "draw-box",
+            "prompt": "3. There were 6 cupcakes. We ate 4. Show it with circles and Xs. How many are left? __",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-story-mats", "k3-pr-counters"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "equation",
+        "say": "Listen to the story. How many are left? 8 birds sat in a tree. 3 birds flew away. How many birds are left in the tree?",
+        "a": 8,
+        "b": 3,
+        "op": "-",
+        "options": [4, 5, 6],
+        "answer": 5,
+        "picture": "bird",
+        "hints": [
+          "Count the pictures. How many were there at the start? Hold up 8 fingers.",
+          "Now fold down 3 fingers. How many are still up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "6 frogs sat on a log. 2 frogs jumped into the water. How many frogs are left on the log?",
+        "a": 6,
+        "b": 2,
+        "op": "-",
+        "options": [3, 4, 5],
+        "answer": 4,
+        "picture": "frog",
+        "hints": [
+          "Count the pictures. How many were there at the start? Hold up 6 fingers.",
+          "Now fold down 2 fingers. How many are still up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "9 kids were on the bus. 4 kids got off. How many kids are left on the bus?",
+        "a": 9,
+        "b": 4,
+        "op": "-",
+        "options": [4, 5, 6],
+        "answer": 5,
+        "picture": "bus",
+        "hints": [
+          "Count the pictures. How many were there at the start? Hold up 9 fingers.",
+          "Now fold down 4 fingers. How many are still up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "There were 7 balloons. 2 balloons popped. How many balloons are left?",
+        "a": 7,
+        "b": 2,
+        "op": "-",
+        "options": [4, 5, 6],
+        "answer": 5,
+        "picture": "balloon",
+        "hints": [
+          "Count the pictures. How many were there at the start? Hold up 7 fingers.",
+          "Now fold down 2 fingers. How many are still up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "3 cars were in the parking lot. All 3 drove away. How many cars are left?",
+        "a": 3,
+        "b": 3,
+        "op": "-",
+        "options": [0, 1, 2],
+        "answer": 0,
+        "picture": "car",
+        "hints": [
+          "Start with 3. If all 3 go away, are any left?",
+          "Hold up fingers for the start, then fold them all down. How many are still up?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Did more come or did some go away? Sort each story.",
+        "bins": [{"text": "more came"}, {"text": "some went away"}],
+        "items": [
+          {"text": "2 birds flew away", "bin": 1},
+          {"text": "3 more kids got on the bus", "bin": 0},
+          {"text": "Mom ate 1 cookie", "bin": 1},
+          {"text": "4 more ducks swam over", "bin": 0},
+          {"text": "1 balloon popped", "bin": 1}
+        ],
+        "hints": [
+          "Listen for the action. Did more come, or did some go away?",
+          "Is the group getting bigger or smaller? Which group does that go in?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Did more come or did some go away? Sort each story.",
+        "bins": [{"text": "more came"}, {"text": "some went away"}],
+        "items": [
+          {"text": "5 fish swam off", "bin": 1},
+          {"text": "Dad brought 2 more apples", "bin": 0},
+          {"text": "3 kids got off the bus", "bin": 1},
+          {"text": "1 more frog hopped on", "bin": 0},
+          {"text": "The snowman melted", "bin": 1}
+        ],
+        "hints": [
+          "Listen for the action. Did more come, or did some go away?",
+          "Is the group getting bigger or smaller? Which group does that go in?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Did more come or did some go away? Sort each story.",
+        "bins": [{"text": "more came"}, {"text": "some went away"}],
+        "items": [
+          {"text": "2 more cars drove in", "bin": 0},
+          {"text": "I gave 1 sticker to a friend", "bin": 1},
+          {"text": "4 birds flew away", "bin": 1},
+          {"text": "Grandma came to visit", "bin": 0},
+          {"text": "3 more bees flew over", "bin": 0}
+        ],
+        "hints": [
+          "Listen for the action. Did more come, or did some go away?",
+          "Is the group getting bigger or smaller? Which group does that go in?"
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Tell a take-away story. Make up a story where some animals go away. Ask how many are left."
+      },
+      {
+        "type": "say-aloud",
+        "say": "Retell this story in your own words: 5 bees were on a flower and 2 flew away."
+      },
+      {
+        "type": "say-aloud",
+        "say": "Tell a story where some things pop, melt or get eaten. How many are left?"
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Story Mat Theater: Take turns: one person tells a take-away story, the other acts it out and says how many are left. Every third story, the storyteller sneaks in an 'adding to' story to see if the listener catches it."
+      }
+    ]
+  }
+}

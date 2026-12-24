@@ -1,0 +1,157 @@
+{
+  "id": "g8-l02-l03",
+  "order": 3,
+  "title": "Print and digital references",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.8.4.c"],
+  "objective": "Your child chooses the right reference for the job, in print or online: a general dictionary, a textbook glossary or specialized dictionary, or a thesaurus. They read a full dictionary entry to find a word's pronunciation, part of speech and precise meaning, decide a word's job in the sentence before choosing between respellings such as AT-ruh-byoot and uh-TRIB-yoot, use subject labels such as Biology or Law, and judge which online results to trust.",
+  "objectiveChild": "I can choose a dictionary, glossary or thesaurus, in print or online, and use it to find how to say a word, its part of speech and its exact meaning.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Index cards",
+    "A student dictionary",
+    "A thesaurus, if you have one",
+    "A science or history textbook with a glossary",
+    "A tablet or computer with an online dictionary, used together with you, if you have one",
+    "A timer",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "entry", "meaning": "Everything a dictionary says about one word: its spelling, how to say it, its part of speech, its meanings and often its history."},
+    {"word": "respelling", "meaning": "A way of writing a word to show how to say it, with the stressed syllable in capital letters or marked with an accent, such as uh-TRIB-yoot."},
+    {"word": "subject label", "meaning": "A word such as Biology, Law or Music before a meaning in a dictionary, showing that the meaning is used in that subject."},
+    {"word": "specialized reference", "meaning": "A dictionary or glossary for one subject, such as a science glossary or a medical dictionary."},
+    {"word": "etymology", "meaning": "The history of a word: what language it came from and what its parts first meant."},
+    {"word": "precise", "meaning": "Exact and correct in every detail."}
+  ],
+  "prerequisites": ["g8-l02-l01", "g8-l02-l02"],
+  "checks": [
+    {
+      "id": "g8-l02-l03-c1",
+      "prompt": "Show the attribute entry from Prep. Say: 'The coach attributes the win to hard practice. How do you say attributes, what part of speech is it, and what does it mean? Then: Patience is my sister's best attribute. Same three questions.'",
+      "lookFor": "uh-TRIB-yoots, a verb, meaning says the win was caused by hard practice. AT-ruh-byoot, a noun, meaning a quality or feature a person has. Your child decides the job from the sentence first, then chooses the respelling.",
+      "ifNotYet": "Cover the entry and ask, 'Is attributes something the coach does, or a thing the coach has?' Then uncover only the part of the entry for that part of speech. Practice with the entrance pair the same way.",
+      "standards": ["L.8.4.c"],
+      "milestone": "Secure: both pronunciations, parts of speech and meanings, with no hint."
+    },
+    {
+      "id": "g8-l02-l03-c2",
+      "prompt": "Show the culture entry from Prep. Say: 'The lab grew a culture from the sample to find out which germ was causing the infection. Which meaning of culture fits, and how did the entry help you choose?'",
+      "lookFor": "Meaning 2, labeled Biology: bacteria or cells grown in a lab for study. Your child points to the subject label and explains that a lab, a sample and a germ are biology, not customs or art.",
+      "ifNotYet": "Ask, 'Where does this sentence happen? What subject is that?' Then point to each label in the entry and ask which one matches. Try one more labeled entry, such as brief, the same way.",
+      "standards": ["L.8.4.c"],
+      "milestone": "Secure: the right meaning chosen with the label as evidence, with no hint."
+    },
+    {
+      "id": "g8-l02-l03-c3",
+      "prompt": "Say: 'You need three things: what mitosis means as your science chapter uses it, how to say epitome, and a more exact word than walked for someone walking slowly and tiredly. Which reference would you open for each, and why?'",
+      "lookFor": "The science textbook's glossary for mitosis, because it gives the meaning used in that chapter. A general dictionary for epitome (ih-PIT-uh-mee), because it gives the respelling. A thesaurus for walked (trudged, plodded), then a quick dictionary check to make sure the new word means what they want.",
+      "ifNotYet": "Lay out the three references and ask about one job at a time: 'Which book is about your science chapter? Which one shows how to say words? Which one gives you a list of similar words?' Then play Reference race from the hands-on activities.",
+      "standards": ["L.8.4.c"],
+      "milestone": "Secure: the right reference for each job, with a reason, with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-l02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Print and digital references",
+        "instructions_parent": "The dictionary entries and the thesaurus card from Prep are printed on the page. For each item, your child writes the answer and points to the part of the entry that proves it; for item 9, set out the textbook glossary, a dictionary and a thesaurus.",
+        "items": [
+          {"type": "info", "text": "", "visual": [{"kind": "card", "title": "Dictionary entries", "text": "**attribute** (noun) AT-ruh-byoot: 1. a quality or feature that someone or something has. (verb) uh-TRIB-yoot; attributed, attributing: 1. to say that something is caused by a certain thing or person. 2. to say that someone wrote or made something. Word history: from Latin ad- (to) and tribuere (to give).\n**entrance** (noun) EN-truhns: 1. a door, gate or other way in. 2. the act of coming in. (verb) en-TRANS; entranced, entrancing: to fill someone with wonder and delight, so they can't look away.\n**culture** (noun) KUHL-cher: 1. the arts, customs, beliefs and ways of life of a group of people. 2. Biology: bacteria or cells grown in a lab for study. 3. interest in and knowledge of art, music and books.\n**brief** (adjective) BREEF: 1. lasting a short time. 2. using few words. (noun) Law: a written document that gives a lawyer's argument to a court. (verb) to give someone the important information they need, especially before a task.\n**invalid** (adjective) in-VAL-id: not acceptable, not legally or officially correct. **invalid** (noun) IN-vuh-lid: a person made weak by long illness (an older word)."}]},
+          {"type": "problem", "text": "The museum's grand entrance has two stone lions beside it. How do you say entrance, and what part of speech is it?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The singer's voice will entrance the crowd. How do you say entrance, and what does it mean here?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The ticket was invalid because the date had passed. How do you say invalid, what part of speech is it, and what does it mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Historians attribute the city's growth to its busy harbor. How do you say attribute, and what does it mean here?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Grandma loves learning about the culture of the village where her parents grew up. Which meaning of culture fits?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The captain will brief the crew before takeoff. What part of speech is brief, and what does it mean here?", "answer": "lines", "lines": 1},
+          {"type": "info", "text": "", "visual": [{"kind": "card", "title": "Thesaurus card", "text": "**look** (verb): glance, look quickly; gaze, look steadily for a long time, often with wonder; peer, look closely at something hard to see; glare, look angrily; scrutinize, examine very closely and carefully."}]},
+          {"type": "problem", "text": "Use the thesaurus card. The cat ___ at the bird outside for ten minutes without moving. Which word is most precise?", "answer": "none"},
+          {"type": "problem", "text": "Use the thesaurus card. Before signing, Grandpa ___ every line of the contract. Which word is most precise?", "answer": "none"},
+          {"type": "problem", "text": "Which reference would you open first for each job?\n(a) ____________________ what igneous means in your Earth science chapter\n(b) ____________________ how to say hyperbole\n(c) ____________________ a more exact word than big for a story about a huge storm", "answer": "none"},
+          {"type": "problem", "text": "You search for the meaning of tariff. Result 1 says Sponsored and sells travel insurance. Result 2 is a page where anyone can post definitions. Result 3 is a dictionary from a known publisher with a respelling and examples. Which do you use, and why?", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "First decide the word's job in the sentence. Then read the matching part of the entry: how to say it, any subject label, and the exact meaning.", "show": {"text": "attribute (noun) AT-ruh-byoot: a quality. attribute (verb) uh-TRIB-yoot: to say something is caused by something."}},
+      {
+        "type": "choose",
+        "say": "The scientists could attribute the crop failure to a fungus. The dictionary respells attribute as AT-ruh-byoot for the noun and uh-TRIB-yoot for the verb. How do you say it here?",
+        "options": [{"text": "uh-TRIB-yoot, because it is a verb after could"}, {"text": "AT-ruh-byoot, because it is a noun"}, {"text": "Either one, because the meaning is the same"}],
+        "answer": 0,
+        "hints": ["What comes right before attribute? Is it naming a thing or showing an action?", "After could, it is an action. Which respelling goes with the verb?"],
+        "praise": "Yes. You found the job first, then chose the respelling."
+      },
+      {
+        "type": "choose",
+        "say": "The magician's tricks will entrance the audience. Which entry for entrance fits this sentence?",
+        "options": [{"text": "EN-truhns, noun: a door or other way in"}, {"text": "en-TRANS, verb: to fill with wonder and delight"}, {"text": "EN-truhns, noun: the act of coming into a room"}],
+        "answer": 1,
+        "hints": ["Entrance comes after will. Is it a thing or an action here?", "Two choices are nouns. Which choice is something tricks can do to an audience?"],
+        "praise": "Right. As a verb, entrance means to fill with wonder, and the stress moves to the end."
+      },
+      {
+        "type": "choose",
+        "say": "The entry for culture says: 1. the customs and beliefs of a group of people. 2. Biology: bacteria or cells grown in a lab for study. 3. interest in art and music. The nurse sent a throat culture to the lab to test for strep. Which meaning fits?",
+        "options": [{"text": "Meaning 1: customs and beliefs"}, {"text": "Meaning 3: interest in art and music"}, {"text": "Meaning 2, labeled Biology: cells grown in a lab"}],
+        "answer": 2,
+        "hints": ["Where is the culture going, and what will they test for?", "A lab and strep belong to biology. Which meaning has that label?"],
+        "praise": "Yes. The subject label matched the sentence."
+      },
+      {
+        "type": "sort",
+        "say": "Which reference would you open first? Sort each job.",
+        "bins": [{"text": "General dictionary"}, {"text": "Textbook glossary"}, {"text": "Thesaurus"}],
+        "items": [
+          {"text": "How to say epitome", "bin": 0},
+          {"text": "Whether resent is a verb or a noun", "bin": 0},
+          {"text": "What photosynthesis means in your science chapter", "bin": 1},
+          {"text": "What a tariff is in your history unit on trade", "bin": 1},
+          {"text": "A stronger word than tired for your story", "bin": 2},
+          {"text": "Another word for said that shows anger", "bin": 2}
+        ],
+        "hints": ["Which book shows pronunciation and part of speech? Which one belongs to one subject book? Which one lists similar words?", "Jobs about a chapter or unit go to the glossary. Jobs asking for a different word go to the thesaurus."],
+        "praise": "Great choices. You matched each job to the best reference."
+      },
+      {
+        "type": "choose",
+        "say": "Before the launch, the flight director will brief the crew. The dictionary lists brief as an adjective, a noun with the label Law, and a verb. Which meaning fits?",
+        "options": [{"text": "verb: to give someone the important information they need"}, {"text": "adjective: lasting only a short time"}, {"text": "noun, Law: a lawyer's written argument for a court"}],
+        "answer": 0,
+        "hints": ["Brief comes after will and before the crew. What job is it doing?", "The flight director will do something to the crew before the launch. Which choice is an action?"],
+        "praise": "Right. Its job, a verb, told you which meaning to read."
+      },
+      {
+        "type": "choose",
+        "say": "Use the thesaurus. Glance: look quickly. Peer: look closely at something hard to see. Glare: look angrily. Lena ___ through the foggy window, trying to make out who was at the door. Which word is most exact?",
+        "options": [{"text": "glanced"}, {"text": "glared"}, {"text": "peered"}],
+        "answer": 2,
+        "hints": ["Is the window easy or hard to see through?", "Lena is trying hard to see through fog. Which word means looking closely at something hard to see?"],
+        "praise": "Yes. Peered is the precise word, and you checked its meaning first."
+      },
+      {
+        "type": "choose",
+        "say": "You search online for the meaning of rescind. Which result should you trust most?",
+        "options": [{"text": "A site where anyone can post a meaning, with a joke meaning at the top"}, {"text": "A dictionary from a known publisher, with a respelling, the part of speech and example sentences"}, {"text": "A comment under a video that says it means to remind again"}],
+        "answer": 1,
+        "hints": ["Who wrote each result? Which one was checked by experts?", "A dictionary from a known publisher gives the pronunciation, the part of speech and examples. Which choice is that?"],
+        "praise": "Right. Rescind means to cancel officially, and a trusted dictionary will tell you so."
+      },
+      {
+        "type": "choose",
+        "say": "Every Sunday the newspaper prints a digest of the week's news. How do you say digest here, and what does it mean?",
+        "options": [{"text": "DY-jest, a noun: a short summary"}, {"text": "dy-JEST, a verb: to break down food in the body"}, {"text": "dy-JEST, a verb: to think something over"}],
+        "answer": 0,
+        "hints": ["A digest of the news. Is digest naming a thing or an action here?", "After a, it names a thing. Nouns in these pairs usually stress the first syllable."],
+        "praise": "Yes. A digest is a summary, and the noun stresses the first syllable."
+      },
+      {"type": "done", "say": "You chose the right reference and found how to say each word, its job and its exact meaning!", "offscreen": "Look up one word together this week in both a print dictionary and an online one. Compare what each one gives you."}
+    ]
+  }
+}

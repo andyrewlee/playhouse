@@ -1,0 +1,122 @@
+{
+  "id": "k1-u04-m4",
+  "order": 4,
+  "title": "Give Me 3",
+  "strand": "math",
+  "domain": "counting",
+  "week": 16,
+  "standards": ["K.CC.B.5"],
+  "skills": ["cc-count-out"],
+  "foundations": ["P-MATH 3"],
+  "objective": "Counts out a set of 3, then 4, from a larger pile when asked.",
+  "objectiveChild": "Today you are the snack helper. Teddy asks for 3, and you give exactly 3!",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "Counters (to print)",
+    "the plate mat (to print)",
+    "a teddy bear and 2 more stuffed animals",
+    "small paper plates",
+    "a toy or real snack (optional)",
+    "red and green paper circles",
+    "4 feeling faces",
+    "printable page (to print)"
+  ],
+  "manipulatives": ["counters", "counting-mats"],
+  "vocabulary": ["three", "four", "how many", "stop", "pile"],
+  "review": ["k1-u02-m4", "k1-u03-m4", "k1-u01-m4"],
+  "prerequisites": ["k1-u02-m4", "k1-u03-m4"],
+  "checks": [
+    {
+      "id": "k1-u04-m4-check",
+      "prompt": "On Friday or in a second sitting, put about 8 counters in a pile. Say: \"Can you put 3 on the plate for Teddy?\" Then put them back and ask for 4.",
+      "lookFor": "On their own, they put exactly 3 on the plate, stop, and say \"3\" when you ask how many. Getting 4 is a bonus at K1.",
+      "ifNotYet": "Your child grabs a handful or keeps going. Play Just-Right Diner with 2s in the next review sessions, and model the stop.",
+      "standards": ["K.CC.B.5"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u04-m4.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Snack Restaurant",
+        "skill_ids": ["cc-count-out"],
+        "instruction_for_parent": "Say how many snacks each animal ordered: 3 for Teddy, 2 for the bunny, 3 for the mouse, 4 for the bear. Your child puts that many counters on each plate. Count together to check. No writing needed.",
+        "layout": "board",
+        "items": [
+          {"pictures": ["teddy", "plate"], "order": 3, "task": "put 3 counters on the plate"},
+          {"pictures": ["bunny", "plate"], "order": 2, "task": "put 2 counters on the plate"},
+          {"pictures": ["mouse", "plate"], "order": 3, "task": "put 3 counters on the plate"},
+          {"pictures": ["bear", "plate"], "order": 4, "task": "put 4 counters on the plate"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. Today: give exactly 3, then 4. Count out loud together and say stop!",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Watch. One, two, three. Stop!",
+        "hints": [
+          "Watch again.",
+          "Watch the apples go one at a time.",
+          "One, two, three. Stop at 3."
+        ],
+        "praise": "You watched 3 apples go on the plate.",
+        "parentCard": "Hold up a hand to say stop with your child.",
+        "show": [{"picture": "apple"}, {"picture": "plate"}]
+      },
+      {
+        "type": "build",
+        "say": "Give Teddy 3 apples.",
+        "hints": [
+          "Hmm, let's try again. Teddy wants 3.",
+          "One at a time. Let's count.",
+          "One, two, three. Stop! Drag them with me."
+        ],
+        "praise": "You gave Teddy 3 apples and stopped at 3!",
+        "parentCard": "Count each apple out loud with your child.",
+        "target": 3,
+        "container": "plate",
+        "item": "apple"
+      },
+      {
+        "type": "count",
+        "say": "How many apples did Teddy get?",
+        "hints": [
+          "Did you touch each apple once?",
+          "Let's count. One, two... what comes next?",
+          "One, two, three. Teddy got 3. Now you tap 3."
+        ],
+        "praise": "Three! The last number tells how many.",
+        "parentCard": "Tap thumbs up when your child says 3.",
+        "picture": "apple",
+        "count": 3,
+        "arrangement": "line",
+        "options": [2, 3, 4],
+        "answer": 3
+      },
+      {
+        "type": "build",
+        "say": "Give Bunny 4 apples.",
+        "hints": [
+          "Hmm, let's try again. Bunny wants 4.",
+          "One at a time. Let's count to 4.",
+          "One, two, three, four. Stop! Drag them with me."
+        ],
+        "praise": "You gave Bunny 4 apples. You stopped at 4!",
+        "parentCard": "Four is a stretch. Count with your child.",
+        "target": 4,
+        "container": "plate",
+        "item": "apple"
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's open the snack restaurant.",
+        "offscreen": "Snack restaurant"
+      }
+    ]
+  }
+}

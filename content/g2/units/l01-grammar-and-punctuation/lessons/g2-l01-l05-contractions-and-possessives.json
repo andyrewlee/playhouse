@@ -1,0 +1,126 @@
+{
+  "id": "g2-l01-l05",
+  "order": 5,
+  "title": "Apostrophes in contractions and possessives",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.2.2.c"],
+  "objective": "Your child uses an apostrophe in two ways: to form contractions, where it stands in for missing letters (do not becomes don't, I am becomes I'm), and to form common possessives that show who owns something (the dog's bone, Mom's car). Your child tells the two uses apart and puts the apostrophe in the right place.",
+  "objectiveChild": "I can use an apostrophe to squeeze two words together and to show who owns something.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "About 30 small paper squares",
+    "A marker",
+    "A raisin or a bean",
+    "One shoe from each person in the family",
+    "A cereal box or a picture book",
+    "Sticky notes",
+    "12 strips of paper",
+    "Scissors",
+    "Tape",
+    "A pillowcase",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "apostrophe", "meaning": "A little mark that sits up high, like a comma floating in the air: '."},
+    {"word": "contraction", "meaning": "Two words squeezed into one shorter word, with an apostrophe where letters were left out, like can't for can not."},
+    {"word": "possessive", "meaning": "A word with 's that shows who owns something, like Ana's kite."}
+  ],
+  "prerequisites": ["g2-l01-l04", "g1-l01-l03"],
+  "checks": [
+    {
+      "id": "g2-l01-l05-c1",
+      "prompt": "Say: 'Write the short way for each: do not, I am, it is, we are, will not.'",
+      "lookFor": "don't, I'm, it's, we're, won't, each with the apostrophe where the letters were left out.",
+      "ifNotYet": "Play Squeeze and snip for a few days: write the two words, cut out the letters that leave, and tape the apostrophe in their place.",
+      "standards": ["L.2.2.c"],
+      "milestone": "Secure: 4 or 5 of 5 right, with the apostrophe in the right place."
+    },
+    {
+      "id": "g2-l01-l05-c2",
+      "prompt": "Hold up something that belongs to a family member. Say: 'Write whose it is in two words.' Then say: 'Write this: The cat's bowl is empty, so don't forget to fill it.'",
+      "lookFor": "A possessive such as Dad's shoe, then The cat's bowl is empty, so don't forget to fill it, with both apostrophes right.",
+      "ifNotYet": "Play Whose is it? labels around the house for a few days, and say 'missing letters or owner?' every time you see an apostrophe in a book.",
+      "standards": ["L.2.2.c"],
+      "milestone": "Secure: both possessives and the contraction right."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-l01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Apostrophes in contractions and possessives",
+        "instructions_parent": "Read each problem aloud if needed. Your child writes each answer, putting each apostrophe where letters are missing or where it shows an owner.",
+        "items": [
+          {"type": "problem", "text": "Write the contraction for **is not**: ______", "answer": "none"},
+          {"type": "problem", "text": "Write the contraction for **you are**: ______", "answer": "none"},
+          {"type": "problem", "text": "Write the contraction for **it is**: ______", "answer": "none"},
+          {"type": "problem", "text": "Write the two words that make **didn't**: ______", "answer": "none"},
+          {"type": "problem", "text": "Write two words to show the leash belongs to the dog: ______", "answer": "none"},
+          {"type": "problem", "text": "Write two words to show the book belongs to Aiyana: ______", "answer": "none"},
+          {"type": "choice", "text": "Missing letters or owner? Omar's coat.", "choices": ["missing letters", "owner"]},
+          {"type": "problem", "text": "Fix the sentence: Im sure Ravis cat is sleeping.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fix the sentence: We wont be late for Dads birthday party.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write a sentence with one contraction and one possessive.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "An apostrophe can stand for missing letters: do not becomes don't. It can also show who owns something: the dog's bone.", "show": {"text": "do not = don't"}},
+      {
+        "type": "choose",
+        "say": "Which is the short way to write do not?",
+        "options": [{"text": "dont"}, {"text": "don't"}, {"text": "do'nt"}],
+        "answer": 1,
+        "hints": ["Which letter leaves when do not gets squeezed together?", "The apostrophe goes right where the o of not used to be. Which choice has it there?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the short way to write I am?",
+        "options": [{"text": "Im"}, {"text": "I'am"}, {"text": "I'm"}],
+        "answer": 2,
+        "hints": ["Which letter leaves when I am is squeezed?", "The a leaves, and the apostrophe takes its place. Which choice has no a and has the mark?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the short way to write will not? This one is a little tricky.",
+        "options": [{"text": "won't"}, {"text": "willn't"}, {"text": "wo'nt"}],
+        "answer": 0,
+        "hints": ["Will not changes its sound when it gets short. Say it fast. What do you hear?", "The apostrophe goes between the n and the t, just like don't. Which choice has it there?"]
+      },
+      {
+        "type": "sort",
+        "say": "Does the apostrophe stand for missing letters, or show who owns something?",
+        "bins": [{"text": "Missing letters"}, {"text": "Who owns it"}],
+        "items": [{"text": "can't", "bin": 0}, {"text": "Mom's car", "bin": 1}, {"text": "we're", "bin": 0}, {"text": "the cat's tail", "bin": 1}, {"text": "didn't", "bin": 0}, {"text": "Ben's bike", "bin": 1}],
+        "hints": ["Can you stretch the word back into two words, like can not? Then letters are missing.", "If the word with 's is a person or animal and the next word is a thing they have, it shows who owns it."]
+      },
+      {
+        "type": "choose",
+        "say": "The bone belongs to the dog. Which words show that?",
+        "options": [{"text": "the dogs bone"}, {"text": "the dog's bone"}, {"text": "the dog bone's"}],
+        "answer": 1,
+        "hints": ["Who owns the bone? That word gets the apostrophe and s.", "The mark goes on dog, before the s. Which choice has it there?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is written the right way?",
+        "options": [{"text": "Theyre going to the zoo."}, {"text": "They'are going to the zoo."}, {"text": "They're going to the zoo."}],
+        "answer": 2,
+        "hints": ["They're is short for they are. Which letter leaves?", "The a leaves and the mark takes its place. Which choice has the mark and no a?"]
+      },
+      {
+        "type": "choose",
+        "say": "The hat belongs to Lily. Which sentence shows that?",
+        "options": [{"text": "Lily's hat is red."}, {"text": "Lilys hat is red."}, {"text": "Lily hat's is red."}],
+        "answer": 0,
+        "hints": ["Who owns the hat? Put the mark on that name.", "The owner's name gets an apostrophe and then an s. Which choice does that?"]
+      },
+      {"type": "done", "say": "You used apostrophes for missing letters and for owners! Look for them in a book.", "offscreen": "Hunt for apostrophes on a page of a favorite book. For each one, your child says missing letters or owner, and stretches each contraction back into two words."}
+    ]
+  }
+}

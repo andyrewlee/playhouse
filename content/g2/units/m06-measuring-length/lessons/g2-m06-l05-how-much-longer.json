@@ -1,0 +1,164 @@
+{
+  "id": "g2-m06-l05",
+  "order": 5,
+  "title": "How much longer?",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.MD.A.4", "MP6"],
+  "objective": "Your child measures two objects in the same unit and finds how much longer one is than the other, giving the difference with its unit (the pencil is 4 inches longer than the crayon). They line both up at 0 to see the extra piece, find the difference by counting up or subtracting, and know that both lengths must be in the same unit before they can be compared.",
+  "objectiveChild": "I can measure two things and tell how much longer one is, with the unit.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A new pencil",
+    "A short, well-used pencil",
+    "A 12-inch ruler with inches and centimeters",
+    "A measuring tape",
+    "Scrap paper for strips",
+    "Scissors",
+    "A grown-up's shoe and one of your child's",
+    "Sticky notes",
+    "A die",
+    "Two spoons, a crayon and about 10 other small things to measure",
+    "Painter's tape",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "difference", "meaning": "How much longer one length is than another."},
+    {"word": "longer than", "meaning": "Reaching farther. 7 inches is 4 inches longer than 3 inches."},
+    {"word": "shorter than", "meaning": "Not reaching as far. 3 inches is 4 inches shorter than 7 inches."},
+    {"word": "same unit", "meaning": "Both lengths measured in inches, or both in centimeters, so they can be compared."}
+  ],
+  "prerequisites": ["g2-m06-l04", "g2-m01-l05"],
+  "checks": [
+    {
+      "id": "g2-m06-l05-c1",
+      "prompt": "Hand your child a pencil, a crayon and a ruler. Say: 'Measure both in inches. How much longer is the pencil than the crayon?'",
+      "lookFor": "Both measured from 0 in inches, and the difference said with its unit, such as '4 inches longer', found by counting up or subtracting.",
+      "ifNotYet": "Lay the pencil and the crayon side by side on the ruler, both starting at 0, and count the inch spaces in the extra piece. Do one pair a day this way for a week.",
+      "standards": ["2.MD.A.4"],
+      "milestone": "All checks right on one day, with the difference said in a unit."
+    },
+    {
+      "id": "g2-m06-l05-c2",
+      "prompt": "Say: 'A shoe is 8 inches long. A slipper is 20 centimeters long. Can we take 8 from 20 to find how much longer the slipper is? What should we do?'",
+      "lookFor": "No, the units are different. Measure both in inches, or both in centimeters, then compare.",
+      "ifNotYet": "Measure the two shoes in different units, then line them up. 'The numbers said one thing, the shoes show another. Why?' Then measure both in the same unit.",
+      "standards": ["2.MD.A.4"],
+      "milestone": "All checks right on one day, with the difference said in a unit."
+    },
+    {
+      "id": "g2-m06-l05-c3",
+      "prompt": "Cut one paper strip 14 centimeters long and one 9 centimeters long. Hand them to your child. Say: 'Measure both in centimeters. How much shorter is the short strip?'",
+      "lookFor": "14 centimeters and 9 centimeters, and the short strip is 5 centimeters shorter.",
+      "ifNotYet": "Lay the short strip on top of the long one, lined up at one end, and measure only the part that sticks out. Then connect it to 14 - 9.",
+      "standards": ["2.MD.A.4"],
+      "milestone": "All checks right on one day, with the difference said in a unit."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m06-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How much longer?",
+        "instructions_parent": "Read each problem aloud if needed. Your child may draw two bars lined up at 0 in the work space, then writes the answer with its unit. Have a centimeter ruler and two spoons ready for problems 9 and 10.",
+        "items": [
+          {"type": "problem", "text": "A new pencil is 8 inches long. A crayon from the box is 3 inches long. How much longer is the pencil?", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "Rosa's library book is 11 inches long. Rosa's notebook is 9 inches long. How much longer is the book?", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "Two sticks start at 0 on a centimeter ruler. One ends at the 4 and one ends at the 10. How much longer is the long stick?", "answer": "box", "box_width": 2.2, "visual": [{"kind": "ruler", "length": 4, "unit": "cm"}, {"kind": "ruler", "length": 10, "unit": "cm"}]},
+          {"type": "problem", "text": "A jump rope is 50 inches long. A dog leash is 35 inches long. How much shorter is the leash?", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "Amara wraps a gift with a red ribbon 62 centimeters long. A blue ribbon is 40 centimeters long. How much longer is the red ribbon?", "answer": "box", "box_width": 2.2, "work": 0.55},
+          {"type": "problem", "text": "A sunflower was 24 inches tall last week. Now it is 31 inches tall. How much taller is it now?", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "Chen's shoe is 7 inches long. Bilal's shoe is 18 centimeters long. Chen says Bilal's shoe is 11 longer. What's wrong?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The picnic table is 72 inches long. The bench beside it is 45 inches long. How much longer is the table?", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "Measure two spoons in centimeters.\nShort spoon: ___ cm     Long spoon: ___ cm\nHow much longer? ___", "answer": "none"},
+          {"type": "problem", "text": "Measure your hand and a grown-up's hand in centimeters.\nYour hand: ___ cm     Grown-up's hand: ___ cm\nHow much longer? ___", "answer": "none"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Line up two things at 0. The extra piece is how much longer one is than the other.", "show": [{"text": "pencil: 7 inches"}, {"text": "crayon: 3 inches"}]},
+      {
+        "type": "equation",
+        "say": "A pencil is 7 inches long. A crayon is 3 inches long. How much longer is the pencil?",
+        "a": 3,
+        "b": 4,
+        "op": "+",
+        "unknown": "b",
+        "options": [3, 4, 10],
+        "answer": 4,
+        "hints": [
+          "Line them up at 0. Which one sticks out past the other?",
+          "3 plus what makes 7? Count up from 3."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A toy worm is 9 centimeters long. A toy snake is 25 centimeters long. How much longer is the toy snake?",
+        "a": 25,
+        "b": 9,
+        "op": "-",
+        "options": [14, 16, 34],
+        "answer": 16,
+        "hints": [
+          "Which toy is longer? Start from that one.",
+          "Count up from 9 to 10, then from 10 to 25."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ben's shoe is 8 inches long. Ava's shoe is 20 centimeters long. Ben says Ava's shoe is 12 longer. What went wrong?",
+        "options": [{"text": "Nothing. Ben is right."}, {"text": "Ben took away wrong."}, {"text": "The lengths are in different units."}],
+        "answer": 2,
+        "hints": [
+          "Look at the unit after each number. Are they the same?",
+          "Can you compare inches and centimeters by just taking away the numbers?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A ribbon is 48 inches long. A rope is 30 inches long. How many inches shorter is the rope?",
+        "a": 48,
+        "b": 30,
+        "op": "-",
+        "options": [18, 22, 78],
+        "answer": 18,
+        "hints": [
+          "Which is longer, the ribbon or the rope?",
+          "Take 3 tens away from 48."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two sticks start together at 0 on an inch ruler. One ends at the 6. The other ends at the 11. How much longer is the long stick?",
+        "options": [{"text": "5 inches"}, {"text": "6 inches"}, {"text": "17 inches"}],
+        "answer": 0,
+        "hints": [
+          "Where does the short stick end? Where does the long stick end?",
+          "Count the inch spaces from the 6 to the 11."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A green crayon is 9 centimeters long. A blue crayon is 6 centimeters long. How much shorter is the blue crayon?",
+        "a": 9,
+        "b": 6,
+        "op": "-",
+        "options": [3, 6, 15],
+        "answer": 3,
+        "hints": [
+          "Which crayon is longer?",
+          "Count up from 6 to 9."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found how much longer, with the unit every time.",
+        "offscreen": "Measure your shoe and a grown-up's shoe in inches. How much longer is the grown-up's shoe?"
+      }
+    ]
+  }
+}

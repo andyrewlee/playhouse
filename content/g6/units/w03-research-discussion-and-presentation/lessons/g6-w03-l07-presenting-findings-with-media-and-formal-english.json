@@ -1,0 +1,180 @@
+{
+  "id": "g6-w03-l07",
+  "order": 7,
+  "title": "Presenting findings with media and formal English",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["SL.6.4", "SL.6.5", "SL.6.6"],
+  "objective": "Your child presents the findings of their research: a claim and its facts in a logical order, with pertinent descriptions and details, good eye contact, enough volume and clear pronunciation. They add images, diagrams, maps or sounds that make the information clearer rather than decorate it, and adapt their speech to the situation, using formal English to present and relaxed speech when it fits.",
+  "objectiveChild": "I can present my findings in a clear order with visuals that make them clearer, speaking to my audience with good eye contact, volume and formal English.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The model presentation Saving Winter for Summer in this lesson, for you to perform",
+    "Five paper slides you make for the model",
+    "A cardboard ice card with 25, 50, 75 and 100 on its edges",
+    "A phone with a short sound of horses' hooves, or two cups to clap together",
+    "Index cards for speaking cards",
+    "Sticky notes",
+    "Markers",
+    "Your child's research folder from lessons 1 and 2",
+    "A small audience for day 2"
+  ],
+  "vocabulary": [
+    {"word": "findings", "meaning": "What your research found out, which you present as a claim backed by facts."},
+    {"word": "logical order", "meaning": "An order that makes sense to the audience, such as time order, steps in a process, or cause and effect."},
+    {"word": "multimedia", "meaning": "Different kinds of media used together, such as pictures, diagrams, maps, sound and video."},
+    {"word": "visual display", "meaning": "Something the audience looks at, such as a map, diagram, chart or poster."},
+    {"word": "formal English", "meaning": "Careful English with complete sentences, precise words and no slang or fillers, used with an audience or people you don't know well."},
+    {"word": "register", "meaning": "How formal or relaxed your speech is, chosen to fit who is listening."}
+  ],
+  "prerequisites": ["g6-w03-l06", "g6-w03-l02", "g5-w03-l07"],
+  "checks": [
+    {
+      "id": "g6-w03-l07-c1",
+      "prompt": "Say: 'Give us your research presentation, using only your speaking cards and your visuals.' Watch without coaching.",
+      "lookFor": "A hook, a claim with a preview, sections in a logical order with relevant facts and details, at least one source named aloud, and a conclusion; eye contact with the audience for most of the talk, volume the whole room can hear, clear pronunciation and a steady pace.",
+      "ifNotYet": "Rehearse one card at a time with you as the audience, looking up at the end of every sentence. Then present again, first to one person, then to the family.",
+      "standards": ["SL.6.4"],
+      "milestone": "Presents claims and findings in a logical order with relevant facts and details, with eye contact, volume and clear pronunciation."
+    },
+    {
+      "id": "g6-w03-l07-c2",
+      "prompt": "Before the presentation, ask: 'Which visuals and sounds are you using? What does each make clearer, and when will you use it?' After it, ask: 'Say one fact from your talk to a 6-year-old, then to a friend at lunch. Which version did you use in the presentation, and why?'",
+      "lookFor": "Two or more visuals or sounds, each tied to a main idea with a clear reason ('The map shows the routes faster than I could say them'), used at the right moment; formal English throughout the presentation (complete sentences, no fillers or slang); a simpler, still true version for the young child and a relaxed one for the friend, with an explanation of why the presentation was formal.",
+      "ifNotYet": "Play Show it or say it? and Who's listening? this week, then rehearse the presentation once more with the media marked on the cards.",
+      "standards": ["SL.6.5", "SL.6.6"],
+      "milestone": "Uses multimedia and visual displays to clarify information, and adapts speech to the situation, using formal English when it fits."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-w03-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Presenting findings with media and formal English",
+        "instructions_parent": "Rehearse once more, then present to your audience. Afterward, work through these items together; your child writes the answers.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Put these in a logical order for a presentation: conclusion, hook, section 2, claim and preview, sources and questions, section 1, section 3.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Which visual would best clarify each? (a) how the ice trade's ships reached faraway ports (b) how an icehouse protected ice (c) how a family ordered 50 pounds of ice", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Yuki's speaking card says: \"So, um, the ice guys basically cut, like, huge chunks out of lakes and stuff.\" Rewrite it in formal English.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "You're explaining your topic to a 6-year-old. Say your claim in a way they would understand, without saying anything false.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name two things a presenter can do to keep eye contact without forgetting what to say.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Abebe's slide has 80 words on it in small print. What's wrong with it, and how would Abebe fix it?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "After your presentation: which visual helped the audience most? How do you know?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Ask your audience for one thing that was clear and one thing to improve. Write down what they say and one change you would make.", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Perform Saving Winter for Summer for your child before this game. Your child puts the parts of a presentation in order, chooses a visual that clarifies, times a sound, sorts situations into formal and relaxed, picks the formal version of a sentence and picks good delivery.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A strong presentation has a clear order, visuals that make things clearer and a voice that fits the audience.",
+        "show": {"text": "Order. Visuals that clarify. Formal English. Eyes up."}
+      },
+      {
+        "type": "order",
+        "say": "Put the parts of the ice trade presentation in order.",
+        "items": [
+          {"text": "A hook that makes the audience imagine a summer without fridges"},
+          {"text": "The claim and a preview of the three steps"},
+          {"text": "Harvesting the ice"},
+          {"text": "Shipping the ice"},
+          {"text": "Using ice at home"},
+          {"text": "A conclusion that connects to today"},
+          {"text": "Sources, thank you and questions"}
+        ],
+        "hints": [
+          "The hook comes first and the sources come last. The middle follows the ice on its journey.",
+          "Where does ice start? Where does it go next? Where does it end up?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which visual best clarifies how far the ice trade reached?",
+        "options": [
+          {"text": "A slide with the whole speech typed on it in small print"},
+          {"text": "A map with arrows from Boston to the southern United States, the Caribbean, South America and India"},
+          {"text": "A funny picture of a penguin"}
+        ],
+        "answer": 1,
+        "hints": [
+          "A visual should show something that is hard to say in words. What is hard about describing faraway places?",
+          "One choice is just words, and one is decoration. Which one shows routes and places?"
+        ],
+        "praise": "Yes. The map shows in one look what would take a long time to say."
+      },
+      {
+        "type": "choose",
+        "say": "When should the presenter play the sound of horses' hooves?",
+        "options": [
+          {"text": "Quietly under every word of the whole presentation"},
+          {"text": "After saying thank you, when everyone is leaving"},
+          {"text": "Right before saying that the sound once meant the iceman was coming"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Media helps most at the moment it connects to what you're saying.",
+          "Which choice puts the sound right next to the words that explain it?"
+        ],
+        "praise": "Right. The sound and the words work together at that moment."
+      },
+      {
+        "type": "sort",
+        "say": "Which situations call for formal English, and which are fine for relaxed talk?",
+        "bins": [{"text": "Formal English"}, {"text": "Relaxed talk"}],
+        "items": [
+          {"text": "Presenting your research to a group of parents", "bin": 0},
+          {"text": "Asking a librarian you don't know for help", "bin": 0},
+          {"text": "Texting a friend about a game", "bin": 1},
+          {"text": "Joking with your cousin at a picnic", "bin": 1},
+          {"text": "Answering questions after your presentation", "bin": 0},
+          {"text": "Chatting with your brother at breakfast", "bin": 1}
+        ],
+        "hints": [
+          "Formal English fits an audience, or adults you don't know well. Relaxed talk fits friends and family in everyday moments.",
+          "Presenting, answering audience questions and asking a librarian are formal. Texting, joking and chatting with family are relaxed."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the formal English version of: so, like, the ice thing was super huge back then?",
+        "options": [
+          {"text": "The ice trade was a major business in the 1800s."},
+          {"text": "The ice thing was super huge back then, you know?"},
+          {"text": "Ice. Huge. Back then."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Formal English uses a complete sentence, precise words and no fillers or slang.",
+          "One choice still says thing and super huge, and one isn't a sentence. Which one is left?"
+        ],
+        "praise": "Yes. A complete sentence with precise words: the ice trade, a major business, the 1800s."
+      },
+      {
+        "type": "choose",
+        "say": "Which shows the best presentation delivery?",
+        "options": [
+          {"text": "Reading the slides out loud with your back to the audience"},
+          {"text": "Looking up at the audience, speaking loudly enough for the back row and saying each word clearly"},
+          {"text": "Speaking as fast as possible to finish sooner"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Think about eye contact, volume and clear words.",
+          "Which choice lets the audience see your face, hear you and understand every word?"
+        ],
+        "praise": "Right. Eye contact, volume and clear pronunciation, all three."
+      },
+      {
+        "type": "done",
+        "say": "You're ready to present your findings like a pro!",
+        "offscreen": "Explain one fact from your research to two different people today, once formally and once in relaxed talk."
+      }
+    ]
+  }
+}

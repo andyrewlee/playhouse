@@ -1,0 +1,225 @@
+{
+  "id": "k3-m03-l02",
+  "order": 2,
+  "title": "Count to compare groups",
+  "strand": "math",
+  "domain": "Math",
+  "week": 8,
+  "standards": ["K.CC.C.6"],
+  "objective": "Your child compares two groups of up to 10 objects by counting each group and comparing the numbers: the number that comes later in counting is more. They are not fooled when the group with fewer objects has bigger objects or take up more space, and they check by matching when they're unsure.",
+  "objectiveChild": "I can count two groups to find which has more, fewer, or the same.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "4 big stuffed animals or pillows",
+    "7 small blocks",
+    "Number cards 0 to 20 (use 0 to 10)",
+    "Number line 0 to 10",
+    "A picture book with two kinds of things on a page",
+    "Sticky notes",
+    "Pencil",
+    "A basket of big things such as shoes",
+    "A bowl of small things such as buttons",
+    "10 pennies or snack pieces for points"
+  ],
+  "manipulatives": ["k3-pr-number-cards-0-20", "k3-pr-number-line-0-10", "k3-pr-dot-cards"],
+  "vocabulary": [
+    {"word": "greater than", "meaning": "More than. The number that comes later when we count."},
+    {"word": "less than", "meaning": "Fewer than. The number that comes first when we count."},
+    {"word": "compare", "meaning": "Look at two things to see how they are different or the same."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m03-l02-c1",
+      "prompt": "Show 2 big pillows and 5 small spoons. 'Which has more?'",
+      "lookFor": "The spoons; 5 is more than 2",
+      "ifNotYet": "Spend 2 more days on Trick Pile, counting and then checking by matching, with groups up to 6.",
+      "standards": ["K.CC.C.6"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m03-l02-c2",
+      "prompt": "Show 8 blocks and 6 blocks. 'Which has fewer?'",
+      "lookFor": "The 6 blocks",
+      "ifNotYet": "Spend 2 more days on Trick Pile, counting and then checking by matching, with groups up to 6.",
+      "standards": ["K.CC.C.6"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m03-l02-c3",
+      "prompt": "'Which is greater, 4 or 9? How do you know?'",
+      "lookFor": "9; it comes later when we count",
+      "ifNotYet": "Spend 2 more days on Trick Pile, counting and then checking by matching, with groups up to 6.",
+      "standards": ["K.CC.C.6"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-m03-l02-c4",
+      "prompt": "Show 7 and 7 in different arrangements. 'More, fewer or the same?'",
+      "lookFor": "The same",
+      "ifNotYet": "Spend 2 more days on Trick Pile, counting and then checking by matching, with groups up to 6.",
+      "standards": ["K.CC.C.6"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m03-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Count and Compare",
+        "instructions_parent": "Read each line to your child. Rows come in pairs. They count each group (crossing off as they go) and write how many. Then ask which group in the pair has more, and they circle the bigger number. Remind them: big pictures don't mean more; count!",
+        "items": [
+          {"type": "count-write", "picture": "elephant", "count": 3},
+          {"type": "count-write", "picture": "mouse", "count": 7},
+          {"type": "count-write", "picture": "truck", "count": 8},
+          {"type": "count-write", "picture": "car", "count": 5},
+          {
+            "type": "free-text",
+            "text": "Circle the group with more: elephants or mice?   trucks or cars?"
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw 2 big balls and 5 little balls. Which has more?",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-number-cards-0-20", "k3-pr-number-line-0-10", "k3-pr-dot-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Count both. Tap the one with more. Big pictures can trick you!",
+        "options": [{"picture": "elephant", "dots": 3}, {"picture": "mouse", "dots": 6}],
+        "answer": 1,
+        "hints": [
+          "Match them up in your head: one from this side, one from that side. Which side has some left over?",
+          "Count each group. Which number comes later when you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Count both. Tap the one with more. Big pictures can trick you!",
+        "options": [{"picture": "truck", "dots": 5}, {"picture": "ball", "dots": 8}],
+        "answer": 1,
+        "hints": [
+          "Match them up in your head: one from this side, one from that side. Which side has some left over?",
+          "Count each group. Which number comes later when you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Count both. Tap the one with more. Big pictures can trick you!",
+        "options": [{"picture": "ant", "dots": 9}, {"picture": "whale", "dots": 4}],
+        "answer": 0,
+        "hints": [
+          "Match them up in your head: one from this side, one from that side. Which side has some left over?",
+          "Count each group. Which number comes later when you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Count both. Tap the one with more. Big pictures can trick you!",
+        "options": [{"picture": "giraffe", "dots": 7}, {"picture": "bee", "dots": 10}],
+        "answer": 1,
+        "hints": [
+          "Match them up in your head: one from this side, one from that side. Which side has some left over?",
+          "Count each group. Which number comes later when you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Count both groups. Tap the one with fewer, or 'same'.",
+        "options": [
+          {"picture": "apple", "dots": 8},
+          {"picture": "apple", "dots": 5},
+          {"text": "the same"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Match them up in your head: one from this side, one from that side. Which side runs out first?",
+          "Count each group. Which number comes first when you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Count both groups. Tap the one with fewer, or 'same'.",
+        "options": [
+          {"picture": "horse", "dots": 4},
+          {"picture": "ladybug", "dots": 7},
+          {"text": "the same"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Match them up in your head: one from this side, one from that side. Which side runs out first?",
+          "Count each group. Which number comes first when you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Count both groups. Tap the one with fewer, or 'same'.",
+        "options": [
+          {"picture": "star", "dots": 6},
+          {"picture": "moon", "dots": 6},
+          {"text": "the same"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Count each group. Did you get the same number both times?",
+          "Match them up, one from each side. Are any left over? Where?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Count both groups. Tap the one with fewer, or 'same'.",
+        "options": [
+          {"picture": "fish", "dots": 9},
+          {"picture": "fish", "dots": 10},
+          {"text": "the same"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Match them up in your head: one from this side, one from that side. Which side runs out first?",
+          "Count each group. Which number comes first when you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen and think. Which number is more? Sam has 6 shells. Mia has 9 shells. Who has more?",
+        "options": [{"text": "Sam"}, {"text": "Mia"}],
+        "answer": 1,
+        "hints": [
+          "Count up from 1 out loud. Which number do you say later?",
+          "The number we say later means more. Which one is that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "There are 4 big dogs and 7 little cats. Which are there more of?",
+        "options": [{"text": "The big dogs"}, {"text": "The little cats"}],
+        "answer": 1,
+        "hints": [
+          "Count up from 1 out loud. Which number do you say later?",
+          "The number we say later means more. Which one is that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "When we count, which number do we say later, 5 or 8?",
+        "options": [{"numeral": 5}, {"numeral": 8}],
+        "answer": 1,
+        "hints": [
+          "Count up from 1 out loud. Which number do you say later?",
+          "The number we say later means more. Which one is that?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Who Has More?: Each of you turns over a card. Your child counts both and says who has more. The person with more takes both cards. If they're equal, flip again."
+      }
+    ]
+  }
+}

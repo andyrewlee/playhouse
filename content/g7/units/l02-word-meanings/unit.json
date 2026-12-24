@@ -1,0 +1,174 @@
+{
+  "id": "g7-l02",
+  "number": 51,
+  "title": "Word meanings",
+  "theme": "Context clues across a whole paragraph, turn words, idioms and a word's job in the sentence, Greek and Latin roots and affixes such as bell (war) and vert (turn), general and specialized references in print and online, testing a first guess, academic words from a history and science passage about the Dust Bowl, allusions to Greek myths, the Bible and famous stories, synonyms, antonyms and analogies, and the connotations of words such as refined, respectful, polite, diplomatic and condescending.",
+  "lessons": ["g7-l02-l01", "g7-l02-l02", "g7-l02-l03", "g7-l02-l04", "g7-l02-l05", "g7-l02-l06", "g7-l02-l07"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g7-l02-check-01",
+      "prompt": "Say: 'The leftovers in the back of the fridge had become putrid. Green fuzz covered the bread, the milk had turned into lumps, and the smell made Dad gag when he opened the door. What does putrid mean? Which sentence gave you the clue?'",
+      "lookFor": "Rotten and disgusting to smell. The clue is in the second sentence, after the word: the moldy bread, the lumpy milk and the smell that made Dad gag. Your child explains that the details together show the overall meaning.",
+      "ifNotYet": "Revisit g7-l02-l01. Play Turn word detective from that lesson with one paragraph a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.7.4.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g7-l02-l01"]
+    },
+    {
+      "id": "g7-l02-check-02",
+      "prompt": "Say: 'Mom said that giving my little brother one cookie before dinner would be opening Pandora's box. Where does the allusion come from, what happens in the story, and what did Mom mean?'",
+      "lookFor": "A Greek myth: Pandora opened a jar, or box, she was told to leave closed, and troubles flew out into the world. Mom meant that one cookie would start a lot of problems no one wanted, such as begging for cookies every night and arguments at dinner.",
+      "ifNotYet": "Revisit g7-l02-l05. Use the three questions from that lesson (What is the reference to? What happens in that story? What does it mean here?) with one allusion a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.7.5.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g7-l02-l05"]
+    },
+    {
+      "id": "g7-l02-check-03",
+      "prompt": "Say: 'Bell means war, -ose means full of, and ante- means before. What does a bellicose person act like? What is an antebellum house? Why would it be a mistake to read antebellum as against war?'",
+      "lookFor": "A bellicose person is eager to fight, full of fight. An antebellum house was built before a war, in American history usually before the Civil War. Ante- means before; the look-alike prefix anti- means against, so the two must not be mixed up.",
+      "ifNotYet": "Revisit g7-l02-l02. Play Root relay from that lesson for about a week, 5 minutes on most days, then redo this standard's items on a new day.",
+      "standards": ["L.7.4.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g7-l02-l02"]
+    },
+    {
+      "id": "g7-l02-check-04",
+      "prompt": "Say: 'Self-assured, confident, cocky and arrogant all describe someone who is sure of themselves. Which would you use in a speech praising a friend? Which would hurt your friend's feelings? Why?'",
+      "lookFor": "Self-assured or confident to praise, because they mean sure of yourself in a calm, positive way. Cocky or arrogant would hurt, because they mean too sure of yourself or thinking you are better than others. Your child explains that the words share a denotation but have different connotations.",
+      "ifNotYet": "Revisit g7-l02-l07. Play Spin doctor from that lesson for about a week, naming the plain word under each chosen word, then redo this standard's items on a new day.",
+      "standards": ["L.7.5.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g7-l02-l07"]
+    },
+    {
+      "id": "g7-l02-check-05",
+      "prompt": "Show the refuse and incense entries from lesson g7-l02-l03. Say: 'The protesters refuse to leave until the mayor speaks. How do you say refuse here, what part of speech is it, and what does it mean? Then: The burning incense smelled like pine. How do you say incense, and what part of speech is it?'",
+      "lookFor": "ri-FYOOZ, a verb, meaning to say they will not do something. IN-sens, a noun, a substance that smells sweet when burned. Your child decides the job from the sentence before choosing the respelling.",
+      "ifNotYet": "Revisit g7-l02-l03. Each day for about a week, look up one noun and verb pair that changes stress (record, present, object, permit, contract), decide its job in a sentence and read the matching respelling, then redo this standard's items on a new day.",
+      "standards": ["L.7.4.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g7-l02-l03"]
+    },
+    {
+      "id": "g7-l02-check-06",
+      "prompt": "Say: 'Finish the analogy and give your bridge sentence: Damp is to drenched as warm is to ___. Then tell me: is meager a synonym or an antonym of abundant? Of scarce?'",
+      "lookFor": "Scorching (or sweltering): drenched is a much stronger damp, so the answer is a much stronger warm, a relationship of degree. Meager is an antonym of abundant and close to a synonym of scarce, since both mean not enough.",
+      "ifNotYet": "Revisit g7-l02-l06. Play Analogy chains from that lesson for about a week, always saying the bridge sentence aloud, then redo this standard's items on a new day.",
+      "standards": ["L.7.5.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g7-l02-l06"]
+    },
+    {
+      "id": "g7-l02-check-07",
+      "prompt": "Show the passage When the Sky Turned Black from lesson g7-l02-l04. Say: 'Ultimately, the Dust Bowl taught a hard lesson. Suppose your first guess for ultimately is at the very beginning. How would you test it? What is a better meaning?'",
+      "lookFor": "Your child puts at the very beginning in the sentence and notices it doesn't fit: the sentence comes at the end of the passage, after the rains returned, and sums up what everything added up to. A better meaning is in the end, after everything has happened. A dictionary check confirms it.",
+      "ifNotYet": "Revisit g7-l02-l04. Use the guess-and-test chart from that lesson with two new words a week from your child's reading, then redo this standard's items on a new day.",
+      "standards": ["L.7.4.d"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g7-l02-l04"]
+    },
+    {
+      "id": "g7-l02-check-08",
+      "prompt": "Say: 'Explain what caused the Dust Bowl and why its lesson still matters today. Use the words factor, erosion and sustainable.'",
+      "lookFor": "One factor was plowing up the grasses whose roots held the soil; another was a long drought with strong winds. Wind erosion then carried away the bare topsoil. The lesson still matters because farmers today use conservation methods so that farming is sustainable and can go on for years without ruining the soil. All three words are used correctly.",
+      "ifNotYet": "Revisit g7-l02-l04. Play Dust Bowl radio interview from that lesson for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.7.6"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g7-l02-l04"]
+    },
+    {
+      "id": "g7-l02-check-09",
+      "prompt": "Say: 'The coach will object if we skip our warm-ups. That strange object in the garage is Grandpa's old radio. What job does object do in each sentence, how do you know, and what does it mean each time?'",
+      "lookFor": "In the first sentence it is a verb, because it comes after will and tells what the coach will do; it means to say you disagree or are against something. In the second it is a noun, because it comes after that strange and names a thing; it means a thing you can see and touch.",
+      "ifNotYet": "Revisit g7-l02-l01. Play the sentence type checker from that lesson, or Phrase charades, for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.7.4.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g7-l02-l01"]
+    },
+    {
+      "id": "g7-l02-check-10",
+      "prompt": "Say: 'When the factory lost its two biggest customers, the workers saw the writing on the wall. What is the source of this allusion, what happens in the story, and what does it mean here?'",
+      "lookFor": "The Bible: at a king's feast, a mysterious hand wrote on the wall, and the words were read as a warning that his kingdom would fall, which happened that night. Here the workers saw clear signs that the factory might close and their jobs were at risk.",
+      "ifNotYet": "Revisit g7-l02-l05. Play Allusion match-up from that lesson for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.7.5.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g7-l02-l05"]
+    },
+    {
+      "id": "g7-l02-check-11",
+      "prompt": "Say: 'Path means feeling, sym- means together or with, and a- means without. What is the difference between sympathy and apathy? Use each one in a sentence.'",
+      "lookFor": "Sympathy is feeling with someone, sharing their sadness or trouble. Apathy is having no feeling or interest, not caring. Sentences use each correctly, such as: I felt sympathy for my friend when her dog was sick. The town's apathy meant almost no one voted.",
+      "ifNotYet": "Revisit g7-l02-l02. Make one root family tree a day (path, vert, ject, voc, gress) for about a week, checking that each word's meaning fits, then redo this standard's items on a new day.",
+      "standards": ["L.7.4.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g7-l02-l02"]
+    },
+    {
+      "id": "g7-l02-check-12",
+      "prompt": "Say: 'Two ads describe the same house. A: a quaint, historic cottage. B: a dated, rickety shack. Which writer wants you to buy the house? Name the words that tell you and the plain idea under each pair.'",
+      "lookFor": "Writer A. Quaint and dated both mean old-fashioned; historic and rickety both mean old (historic sounds important, rickety sounds ready to fall apart); cottage and shack both mean a small house. A's words are positive and B's are negative, though the facts are the same.",
+      "ifNotYet": "Revisit g7-l02-l07. Play Connotation scavenger hunt from that lesson for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.7.5.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g7-l02-l07"]
+    },
+    {
+      "id": "g7-l02-check-13",
+      "prompt": "Show the thesaurus entry for angry from lesson g7-l02-l03. Say: 'Choose the most exact word: After the vending machine swallowed her coins for the third time, Jada was ___. Then find that word in the dictionary and tell me its part of speech and how to say it.'",
+      "lookFor": "Exasperated, because it means angry and frustrated after being bothered again and again. Your child finds it, names it as an adjective and reads the respelling with the stress on the second syllable (ig-ZAS-puh-ray-tid).",
+      "ifNotYet": "Revisit g7-l02-l03. Play Dictionary detectives from that lesson for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.7.4.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g7-l02-l03"]
+    },
+    {
+      "id": "g7-l02-check-14",
+      "prompt": "Say: 'Finish each analogy and name the relationship: Scalpel is to surgeon as hammer is to ___. Baker is to bread as potter is to ___.'",
+      "lookFor": "Carpenter (or builder), because a scalpel is a tool a surgeon uses and a hammer is a tool a carpenter uses: tool and user. Pottery (or a bowl, vase or pot), because a baker makes bread and a potter makes pottery: worker and product.",
+      "ifNotYet": "Revisit g7-l02-l06. Play Analogy chains from that lesson for about a week, writing the bridge sentence before every answer, then redo this standard's items on a new day.",
+      "standards": ["L.7.5.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g7-l02-l06"]
+    },
+    {
+      "id": "g7-l02-check-15",
+      "prompt": "Say: 'The last page of the mystery left me perplexed: I read it three times and still couldn't work out who took the necklace. Your first guess for perplexed is excited. Test it, and give a better meaning.'",
+      "lookFor": "Put excited in the sentence: reading the page three times and still not understanding doesn't sound like excitement, so the guess fails. Perplexed means confused or puzzled. A dictionary confirms it.",
+      "ifNotYet": "Revisit g7-l02-l04. Each day for about a week, choose one word from your child's reading, write a first guess with a number for how sure they are, and test it in the sentence and in the dictionary, then redo this standard's items on a new day.",
+      "standards": ["L.7.4.d"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g7-l02-l04"]
+    },
+    {
+      "id": "g7-l02-check-16",
+      "prompt": "Say: 'Show me your word log. Choose one word marked G and one marked S that you added on your own. Tell me a word in each one's family, and use each word in a sentence about a different subject from the one where you found it.'",
+      "lookFor": "Two self-chosen words, one general and one subject-specific, each with a correct family member and a new sentence that uses the word correctly on a different topic.",
+      "ifNotYet": "Revisit g7-l02-l04. Play Word log challenge from that lesson for about two weeks, then redo this standard's items on a new day.",
+      "standards": ["L.7.6"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g7-l02-l04"]
+    },
+    {
+      "id": "g7-l02-check-m1",
+      "prompt": "Say: 'Dorm means sleep, and -ant means being. In winter, the bear becomes dormant: it barely moves, its heartbeat slows, and it doesn't eat for months. What does dormant mean? Which clues helped you: the word parts, the sentence, or both? What would a dormant volcano be?'",
+      "lookFor": "Inactive, as if asleep, for a long time. Your child uses both clues: dorm means sleep, and the sentence lists the bear barely moving, a slow heartbeat and not eating. A dormant volcano is one that isn't erupting now but could become active again.",
+      "ifNotYet": "Revisit g7-l02-l01 and g7-l02-l02. Each day for about a week, find one long word in reading and use both a word part and a sentence clue to explain it. Then try the mixed item again on a new day.",
+      "standards": ["L.7.4.a", "L.7.4.b"],
+      "lessons": ["g7-l02-l01", "g7-l02-l02"]
+    },
+    {
+      "id": "g7-l02-check-m2",
+      "prompt": "Say: 'One article calls the new mayor a Good Samaritan for paying a struggling family's rent herself. Another article calls her a Scrooge for cutting the city's holiday decorations budget. Explain each allusion, and what feeling about the mayor each writer wants readers to have.'",
+      "lookFor": "A Good Samaritan, from the Bible, is a stranger who helps someone in need: a positive allusion that makes readers admire the mayor. A Scrooge, from Dickens's A Christmas Carol, is a stingy, mean person: a negative allusion that makes readers dislike her. Both writers chose an allusion for its connotation.",
+      "ifNotYet": "Revisit g7-l02-l05 and g7-l02-l07. Each day for about a week, find or make one sentence with an allusion and name the feeling it gives about the person or thing it describes. Then try the mixed item again on a new day.",
+      "standards": ["L.7.5.a", "L.7.5.c"],
+      "lessons": ["g7-l02-l05", "g7-l02-l07"]
+    }
+  ]
+}

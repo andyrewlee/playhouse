@@ -1,0 +1,148 @@
+{
+  "id": "g4-m11-l06",
+  "order": 6,
+  "title": "Line plots with halves, fourths and eighths",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.MD.B.4", "MP4"],
+  "objective": "Your child measures objects to the nearest 1/8 inch, makes a line plot of the measurements marked in halves, fourths and eighths, and uses the plot to solve adding and subtracting problems with fractions: the difference between the longest and shortest crayon (3 − 2 1/8 = 7/8 inch) or the total length of all the crayons of one size. They rename halves and fourths as eighths to place them on the plot.",
+  "objectiveChild": "I can make a line plot of measurements in eighths and use it to add and subtract fractions.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A ruler with eighth-inch marks",
+    "4 crayons of different lengths",
+    "A long strip of paper for the line plot",
+    "Sticky notes or small paper squares for X marks",
+    "A stuffed animal",
+    "One shoe from each family member",
+    "A tape measure",
+    "8 to 10 leaves from outside",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "line plot", "meaning": "A number line with an X above it for each measurement, so you can see how many of each there are."},
+    {"word": "data", "meaning": "Facts or measurements you collect, like the lengths of 10 crayons."},
+    {"word": "eighth", "meaning": "One of 8 equal parts of a whole. On a ruler, each inch can be split into 8 eighths."},
+    {"word": "difference", "meaning": "How much more one amount is than another. You find it by subtracting."}
+  ],
+  "prerequisites": ["g4-m11-l04", "g3-m08-l06", "g4-m07-l02"],
+  "checks": [
+    {
+      "id": "g4-m11-l06-c1",
+      "prompt": "Give your child these lengths in inches: 1 1/4, 1 1/2, 1 1/2, 1 3/8, 1 7/8, 2, 1 1/2, 1 3/4. Say: 'Make a line plot from 1 to 2 inches marked in eighths.'",
+      "lookFor": "A number line from 1 to 2 with all 9 eighth marks, 1 1/4 placed at 1 2/8, 1 1/2 at 1 4/8 with 3 Xs, 1 3/4 at 1 6/8, and one X each at 1 3/8, 1 7/8 and 2: 8 Xs in all.",
+      "ifNotYet": "Lay the ruler under the paper strip and copy its eighth marks onto the line. Rename each half and fourth as eighths before placing it. Make a small plot with 5 measurements a day for a week.",
+      "standards": ["4.MD.B.4"],
+      "milestone": "All checks right on one day."
+    },
+    {
+      "id": "g4-m11-l06-c2",
+      "prompt": "Using the same plot, say: 'How much longer is the longest object than the shortest one?'",
+      "lookFor": "3/4 inch (or 6/8 inch): 2 − 1 1/4 = 3/4.",
+      "ifNotYet": "Count the eighth jumps on the plot from the shortest X to the longest X: 6 jumps of 1/8 is 6/8. Practice one difference a day for a week.",
+      "standards": ["4.MD.B.4"],
+      "milestone": "All checks right on one day."
+    },
+    {
+      "id": "g4-m11-l06-c3",
+      "prompt": "Using the same plot, say: 'If you lined up all the objects that are 1 1/2 inches long end to end, how long would the line be?'",
+      "lookFor": "4 1/2 inches: three of them, 1 1/2 + 1 1/2 + 1 1/2 = 3 + 3/2 = 4 1/2.",
+      "ifNotYet": "Add the whole inches first, then the halves: 3 whole inches and 3 halves. 'How many wholes do 2 halves make?' Practice adding two or three lengths from a plot each day for a week.",
+      "standards": ["4.MD.B.4", "MP4"],
+      "milestone": "All checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m11-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Line plots with halves, fourths and eighths",
+        "instructions_parent": "Your child uses the list at the top for every problem. For problem 3 they write an X above the number line for each bottle, stacking Xs that land on the same amount.",
+        "items": [
+          {"type": "info", "title": "Water bottles after a hike", "text": "Liters of water left in 8 bottles: 1/8, 1/4, 1/4, 3/8, 1/2, 1/2, 1/2, 3/4"},
+          {"type": "problem", "text": "Write 1/4 in eighths.", "answer": "box"},
+          {"type": "problem", "text": "Write 3/4 in eighths.", "answer": "box"},
+          {"type": "problem", "text": "Make a line plot from 0 to 1 liter marked in eighths and place all 8 bottles.", "answer": "none", "visual": {"kind": "number-line", "from": 0, "to": 1, "denominator": 8, "marks_above": true}},
+          {"type": "problem", "text": "How many bottles have 1/2 liter left?", "answer": "box"},
+          {"type": "problem", "text": "How much more water is in the fullest bottle than the emptiest one?", "answer": "box"},
+          {"type": "problem", "text": "How much water is in the 1/2 liter bottles all together?", "answer": "box"},
+          {"type": "problem", "text": "How much water is in the two 1/4 liter bottles together?", "answer": "box"},
+          {"type": "problem", "text": "If all the water is poured into one big jug, how many liters is that?", "answer": "box"},
+          {"type": "problem", "text": "How much more water does a 1/2 liter bottle have than the 3/8 liter bottle?", "answer": "box"},
+          {"type": "problem", "text": "Teddy says 1/4 + 1/4 = 2/8. Fix Teddy's work.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "A line plot in eighths has 8 spaces in each inch. Halves and fourths sit on eighth marks too.", "show": [{"text": "2 1/4 = 2 2/8"}, {"text": "2 1/2 = 2 4/8"}, {"text": "2 3/4 = 2 6/8"}]},
+      {
+        "type": "choose",
+        "say": "On a line plot marked in eighths, where does 2 1/4 go?",
+        "options": [{"text": "2 1/8"}, {"text": "2 2/8"}, {"text": "2 4/8"}],
+        "answer": 1,
+        "hints": [
+          "Rename 1/4 in eighths. How many eighths make a fourth?",
+          "Multiply the top and bottom of 1/4 by 2."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Crayon lengths in inches: 2 1/8, 2 1/4, 2 1/4, 2 1/2, 2 1/2, 2 1/2, 2 5/8, 2 3/4, 2 3/4, 3. How many Xs go above 2 1/2?",
+        "options": [{"text": "1"}, {"text": "2"}, {"text": "3"}],
+        "answer": 2,
+        "hints": [
+          "Each crayon gets one X. Find every crayon that is exactly 2 1/2 inches.",
+          "Touch each length in the list and count only the ones that say 2 1/2."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The longest crayon is 3 inches and the shortest is 2 1/8 inches. What is the difference?",
+        "options": [{"text": "1/8 inch"}, {"text": "7/8 inch"}, {"text": "1 1/8 inches"}],
+        "answer": 1,
+        "hints": [
+          "How far is it from 2 1/8 up to 3? Count the eighth jumps.",
+          "From 2 1/8 to 2 8/8, which is 3, how many eighths do you jump?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two crayons are each 2 3/4 inches long. Laid end to end, how long are they?",
+        "options": [{"text": "4 6/8 inches"}, {"text": "5 inches"}, {"text": "5 1/2 inches"}],
+        "answer": 2,
+        "hints": [
+          "Add the whole inches first, then add the fourths. 2 + 2 is 4. What is 3/4 + 3/4?",
+          "6/4 is more than a whole. 4/4 makes 1 whole, and how much is left?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How much longer is a crayon that is 2 5/8 inches than one that is 2 1/4 inches?",
+        "options": [{"text": "3/8 inch"}, {"text": "1/4 inch"}, {"text": "4/8 inch"}],
+        "answer": 0,
+        "hints": [
+          "Rename 2 1/4 in eighths first. How many eighths is 1/4?",
+          "Now subtract: 2 5/8 minus 2 2/8. The wholes are the same, so look at the eighths."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these lengths in order from shortest to longest, as they sit on the line plot.",
+        "items": [{"text": "2 1/4"}, {"text": "2 3/8"}, {"text": "2 1/2"}, {"text": "2 5/8"}],
+        "hints": [
+          "Rename each one in eighths so they are easy to compare.",
+          "2 1/4 is 2 2/8 and 2 1/2 is 2 4/8. Where do 2 3/8 and 2 5/8 fit?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You placed fractions on a line plot and used it to add and subtract.",
+        "offscreen": "Measure 5 pencils or crayons at home to the nearest 1/8 inch. Which two are closest in length?"
+      }
+    ]
+  }
+}

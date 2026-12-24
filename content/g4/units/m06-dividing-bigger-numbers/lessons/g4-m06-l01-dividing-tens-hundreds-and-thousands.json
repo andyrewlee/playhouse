@@ -1,0 +1,156 @@
+{
+  "id": "g4-m06-l01",
+  "order": 1,
+  "title": "Dividing tens, hundreds and thousands",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NBT.B.6", "MP7"],
+  "objective": "Your child divides multiples of 10, 100 and 1,000 by a one-digit number by thinking in units of place value: 80 ÷ 4 is 8 tens ÷ 4, which is 2 tens, or 20. They use a basic fact they know, name the unit (tens, hundreds or thousands) and check the answer with multiplication.",
+  "objectiveChild": "I can use a basic fact and place value to divide numbers like 2,400 ÷ 6.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Paper play money made from index cards: 4 bills of $1,000, 30 of $100 and 30 of $10",
+    "6 envelopes or cups",
+    "Index cards and a marker",
+    "Paper and a pencil",
+    "A long strip of paper",
+    "Tape"
+  ],
+  "vocabulary": [
+    {"word": "dividend", "meaning": "The number you divide up. In 80 ÷ 4, the dividend is 80."},
+    {"word": "divisor", "meaning": "The number you divide by. In 80 ÷ 4, the divisor is 4."},
+    {"word": "quotient", "meaning": "The answer to a division problem. In 80 ÷ 4 = 20, the quotient is 20."},
+    {"word": "basic fact", "meaning": "A small multiplication or division fact you know by heart, such as 24 ÷ 6 = 4."},
+    {"word": "unit", "meaning": "What you are counting. 24 hundreds counts hundreds, so the unit is hundreds."}
+  ],
+  "prerequisites": ["g4-m03-l02", "g4-m01-l05"],
+  "checks": [
+    {
+      "id": "g4-m06-l01-c1",
+      "prompt": "Say: 'What is 2,800 ÷ 7? Tell me the basic fact you used and what unit you were counting.'",
+      "lookFor": "400. Your child says 2,800 is 28 hundreds, 28 ÷ 7 = 4, so the answer is 4 hundreds.",
+      "ifNotYet": "Lay out 28 hundred disks and share them into 7 cups. Ask 'How many hundreds in each cup? What number is that?' Do one hundreds problem with disks a day for a week, then ask again.",
+      "standards": ["4.NBT.B.6"],
+      "milestone": "All checks right on one day, with the unit named."
+    },
+    {
+      "id": "g4-m06-l01-c2",
+      "prompt": "Say: 'Find 450 ÷ 5. Then tell me a multiplication that checks your answer.'",
+      "lookFor": "90, because 450 is 45 tens and 45 ÷ 5 = 9, so 9 tens. Check: 5 × 90 = 450.",
+      "ifNotYet": "Share 45 ten disks into 5 cups. Ask 'How many tens in each cup?' Then turn it around: '5 cups of 9 tens is how much?' Do one tens problem a day for a week.",
+      "standards": ["4.NBT.B.6"],
+      "milestone": "All checks right on one day, with the unit named."
+    },
+    {
+      "id": "g4-m06-l01-c3",
+      "prompt": "Write 1,800 ÷ 3 = 60. Say: 'Teddy wrote this. Is Teddy right? How do you know?'",
+      "lookFor": "No. 1,800 is 18 hundreds, and 18 ÷ 3 = 6, so the answer is 6 hundreds, 600. Or: 3 × 60 = 180, not 1,800.",
+      "ifNotYet": "Have your child check Teddy's answer by multiplying: 3 × 60. Ask 'Is that 1,800?' Then find the right unit with disks. Check one Teddy answer a day for a week.",
+      "standards": ["4.NBT.B.6"],
+      "milestone": "All checks right on one day, with the unit named."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m06-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Dividing tens, hundreds and thousands",
+        "instructions_parent": "Read each problem aloud if it helps. Your child may use the paper play money, says the unit before writing each quotient (56 tens ÷ 7), and writes the checking multiplication for 7 and 8.",
+        "items": [
+          {"type": "equation", "expression": "90 ÷ 3 = ___"},
+          {"type": "equation", "expression": "400 ÷ 2 = ___"},
+          {"type": "equation", "expression": "120 ÷ 4 = ___"},
+          {"type": "equation", "expression": "560 ÷ 7 = ___"},
+          {"type": "equation", "expression": "3,000 ÷ 6 = ___"},
+          {"type": "equation", "expression": "4,200 ÷ 7 = ___"},
+          {"type": "problem", "text": "A summer camp orders 6,400 craft sticks and splits them evenly among 8 cabins. How many sticks does each cabin get? Check it with multiplication.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A stadium has 2,700 seats in 9 equal sections. How many seats are in each section? Check it with multiplication.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A farm packs 3,600 eggs into 9 big crates with the same number in each. How many eggs go in each crate?", "answer": "box", "work": 0.4},
+          {"type": "problem", "text": "Kenji says 4,000 ÷ 5 = 8,000 because 40 ÷ 5 = 8. Is Kenji right? Explain.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "8 tens shared into 4 groups is 2 tens in each group. So 80 ÷ 4 = 20. Name the unit, then use a basic fact.", "show": [{"text": "8 tens ÷ 4 = 2 tens"}, {"text": "80 ÷ 4 = 20"}]},
+      {
+        "type": "equation",
+        "say": "Share 60 equally into 3 groups. How many in each group?",
+        "a": 60,
+        "b": 3,
+        "op": "÷",
+        "options": [2, 20, 200],
+        "answer": 20,
+        "hints": [
+          "How many tens is 60?",
+          "Share those tens into 3 groups. How many tens is in each group? What number is that?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 2400 ÷ 6?",
+        "a": 2400,
+        "b": 6,
+        "op": "÷",
+        "options": [40, 400, 4000],
+        "answer": 400,
+        "hints": [
+          "2400 is 24 hundreds. What is 24 ÷ 6?",
+          "So 24 hundreds shared by 6 is how many hundreds? Write that as a number."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which basic fact helps you find 3500 ÷ 7?",
+        "options": [{"text": "30 ÷ 5 = 6"}, {"text": "35 ÷ 7 = 5"}, {"text": "7 × 7 = 49"}],
+        "answer": 1,
+        "hints": [
+          "3500 is how many hundreds?",
+          "Look for the fact that uses that number of hundreds and the divisor 7."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 450 ÷ 5?",
+        "options": [{"text": "9"}, {"text": "900"}, {"text": "90"}],
+        "answer": 2,
+        "hints": [
+          "How many tens is 450?",
+          "Share those tens into 5 groups. How many tens in each group? Write that as a number."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Multiplying checks dividing. 3200 ÷ 4 is the missing number. What is it?",
+        "a": 4,
+        "b": 800,
+        "op": "×",
+        "unknown": "b",
+        "options": [8, 80, 800],
+        "answer": 800,
+        "hints": [
+          "3200 is how many hundreds?",
+          "What is 32 ÷ 4? Is the missing number that many ones, tens or hundreds?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy says 1800 ÷ 3 = 60. Is Teddy right?",
+        "options": [{"text": "No, it is 600"}, {"text": "Yes"}, {"text": "No, it is 6000"}],
+        "answer": 0,
+        "hints": [
+          "Check Teddy with multiplication. What is 3 × 60? Is it 1800?",
+          "1800 is 18 hundreds. 18 ÷ 3 is how many hundreds?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You named the unit, used a basic fact and checked with multiplication. That works for tens, hundreds and thousands.",
+        "offscreen": "Ask your grown-up to say a number like 3,600 and a divisor like 9, and find the quotient in your head."
+      }
+    ]
+  }
+}

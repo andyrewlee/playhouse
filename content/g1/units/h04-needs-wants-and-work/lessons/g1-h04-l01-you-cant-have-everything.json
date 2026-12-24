@@ -1,0 +1,117 @@
+{
+  "id": "g1-h04-l01",
+  "order": 1,
+  "title": "You can't have everything",
+  "strand": "history",
+  "domain": "Economics",
+  "standards": ["D2.Eco.1.K-2"],
+  "objective": "Your child packs for a trip in a box that is too small and has to leave things out. They tell needs from wants and explain that people must choose because there isn't enough room, time or money for everything.",
+  "objectiveChild": "I can tell why people have to choose, and tell a need from a want.",
+  "durationMin": 22,
+  "sessions": 3,
+  "materials": [
+    "A shoebox with a lid",
+    "About 14 things for a night away",
+    "Two cans of food, about a pound each",
+    "2 sheets of paper marked Need and Want",
+    "20 slips of paper",
+    "Paper, a pencil and crayons"
+  ],
+  "vocabulary": [
+    { "word": "need", "meaning": "Something you must have to live and be well." },
+    { "word": "want", "meaning": "Something you would like to have." },
+    { "word": "scarce", "meaning": "Not enough for everything people would like to do with it." },
+    { "word": "choose", "meaning": "To pick one thing and leave another." }
+  ],
+  "prerequisites": ["g1-h02-l04"],
+  "checks": [
+    {
+      "id": "g1-h04-l01-c1",
+      "prompt": "Say: 'There is one empty seat in the car, and two friends would like to come. What has to happen? Why?'",
+      "lookFor": "Someone has to choose or make a plan, because there isn't enough room for both.",
+      "ifNotYet": "Pack the box again for a new trip. Each time something won't fit, say together, 'Not enough room, so I choose.'",
+      "standards": ["D2.Eco.1.K-2"],
+      "milestone": "Explains that people must choose because there isn't enough for everything."
+    },
+    {
+      "id": "g1-h04-l01-c2",
+      "prompt": "Say: 'Tell me about a time when you couldn't do two things that you wanted. What was there not enough of? How did you decide?'",
+      "lookFor": "A real choice, what was scarce (time, money, room), and a reason for the choice.",
+      "ifNotYet": "Once a day, name a choice of your own aloud, and ask, 'What wasn't there enough of?'",
+      "standards": ["D2.Eco.1.K-2"],
+      "milestone": "Explains that people must choose because there isn't enough for everything."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-h04-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "You can't have everything",
+        "instructions_parent": "Read each question aloud. In 5 and 7, listen for a reason, not only a yes or no. Some things in 6 can be argued both ways, so ask why.",
+        "items": [
+          { "type": "problem", "text": "What is the difference between a need and a want?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name two needs and two wants.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why did the men on the ice have to choose what to keep?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Why did Shackleton let the banjo come?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "You have one hour before supper. You want to swim, bake and see a friend. Why do you have to choose?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Draw a small boat. Draw four things that you'd take to an island, and label each one need or want.", "answer": "space", "space": 1.9 },
+          { "type": "problem", "text": "Kofi says, \"Rich people never have to choose.\" Is he right? Why?", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "One small box, and so many things! You can't have everything, so you choose.", "show": [{ "text": "need" }, { "text": "want" }] },
+      {
+        "type": "sort",
+        "say": "Is it a need or a want?",
+        "bins": [{ "text": "Need" }, { "text": "Want" }],
+        "items": [
+          { "text": "clean water", "bin": 0 },
+          { "text": "a new toy car", "bin": 1 },
+          { "text": "food", "bin": 0 },
+          { "text": "a balloon", "bin": 1 }
+        ],
+        "hints": ["Could you stay alive and well without it?", "Would you be all right tomorrow if you didn't get it?"]
+      },
+      {
+        "type": "choose",
+        "say": "You have time for one game. You want to play three. What do you have to do?",
+        "options": [{ "text": "Play all three." }, { "text": "Choose one." }, { "text": "Play none, ever." }],
+        "answer": 1,
+        "hints": ["How many games fit in the time?", "What is there not enough of?"]
+      },
+      {
+        "type": "choose",
+        "say": "Why do people have to choose?",
+        "options": [{ "text": "There isn't enough for everything they want." }, { "text": "Wanting things is bad." }, { "text": "Someone always makes them." }],
+        "answer": 0,
+        "hints": ["Why didn't it all go into the shoebox?", "Think of room, time and money. Do they ever run out?"]
+      },
+      {
+        "type": "choose",
+        "say": "When is a thick coat a need?",
+        "options": [{ "text": "at a hot beach" }, { "text": "in bed in July" }, { "text": "in a snowstorm" }],
+        "answer": 2,
+        "hints": ["Where would you be in trouble without it?", "A need can change with the place."]
+      },
+      {
+        "type": "choose",
+        "say": "A king has piles of gold. What might he still not have enough of?",
+        "options": [{ "text": "gold" }, { "text": "time" }, { "text": "nothing at all" }],
+        "answer": 1,
+        "hints": ["How many hours are there in a king's day?", "Can you buy a longer day?"]
+      },
+      {
+        "type": "choose",
+        "say": "Each man on the ice could keep just a few of his own things. Why did the boss want the banjo to come, too?",
+        "options": [{ "text": "to burn it" }, { "text": "to use it as a boat" }, { "text": "to keep the men cheerful" }],
+        "answer": 2,
+        "hints": ["What does a banjo make?", "How do people feel after waiting a long, long time in the cold?"]
+      },
+      { "type": "done", "say": "You know why everybody has to choose!", "offscreen": "Ask a grown-up: what did you have to choose today? What wasn't there enough of?" }
+    ]
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "id": "g8-m09-l05",
+  "order": 5,
+  "title": "The angle-angle test for similar triangles",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.G.A.5", "MP4"],
+  "objective": "Your child learns the angle-angle test: if two angles of one triangle are equal to two angles of another, the triangles are similar. They explain why with the 180 degree angle sum and a dilation, see why the test works for triangles but not for rectangles, and use it to find lengths nobody can measure directly, such as the height of a tree from its shadow and the length of a segment drawn parallel to one side of a triangle.",
+  "objectiveChild": "I can use the angle-angle test to show two triangles are similar and use similar triangles to find a length I can't measure.",
+  "durationMin": 45,
+  "sessions": 2,
+  "materials": [
+    "A meter stick or yardstick",
+    "A tape measure",
+    "A sunny day, or the small mirror on a cloudy one",
+    "A calculator",
+    "A ruler",
+    "A protractor",
+    "Grid paper",
+    "Scissors",
+    "Index cards",
+    "A small mirror",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "angle-angle test", "meaning": "If two angles of one triangle are equal to two angles of another triangle, the triangles are similar."},
+    {"word": "indirect measurement", "meaning": "Finding a length you can't reach by measuring other things and using similar figures."},
+    {"word": "proportion", "meaning": "An equation that says two ratios are equal, such as 2/3 = h/12."},
+    {"word": "corresponding sides", "meaning": "Sides in the same position in two similar figures, opposite equal angles."}
+  ],
+  "prerequisites": ["g8-m09-l04", "g8-m09-l02"],
+  "checks": [
+    {
+      "id": "g8-m09-l05-c1",
+      "prompt": "Say: 'A person 1.6 meters tall casts a shadow 2.4 meters long. At the same moment, a building casts a shadow 30 meters long. How tall is the building? Convince me the two triangles are similar.'",
+      "lookFor": "20 meters, from 1.6/2.4 = h/30 or from the scale factor 30 ÷ 2.4 = 12.5 and 1.6 × 12.5 = 20. The triangles are similar by the angle-angle test: both have a right angle where the person or building meets the ground, and the sun's rays make the same angle with the ground at the same moment.",
+      "ifNotYet": "Sketch both triangles side by side, mark the right angles and the sun angles with the same symbols, and label height and shadow in each. Write height over shadow for both and set them equal. Do one shadow problem a day for a week, then ask again.",
+      "standards": ["8.G.A.5", "MP4"],
+      "milestone": "Both checks right on one day, with the two matching angles named."
+    },
+    {
+      "id": "g8-m09-l05-c2",
+      "prompt": "Say: 'Triangle 1 has angles of 35 degrees and 75 degrees. Triangle 2 has angles of 70 degrees and 75 degrees. Are they similar? What about a triangle with angles of 35 degrees and 80 degrees?'",
+      "lookFor": "Triangle 1's third angle is 70 degrees and Triangle 2's third angle is 35 degrees, so both have 35, 70 and 75 degrees and they are similar. The last triangle has angles of 35, 80 and 65 degrees, which don't match, so it is not similar to them.",
+      "ifNotYet": "Find all three angles of every triangle first and write them in order from smallest to largest, then compare the lists. Compare one pair of triangles a day for a week, then ask again.",
+      "standards": ["8.G.A.5"],
+      "milestone": "Both checks right on one day, with the two matching angles named."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m09-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The angle-angle test for similar triangles",
+        "instructions_parent": "Your child sketches both triangles in the work space, marks the equal angles, and names them before calculating.",
+        "items": [
+          {"type": "problem", "text": "One triangle has angles of 62° and 48°. Another has angles of 48° and 70°. Are they similar? Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "One triangle has angles of 90° and 35°. Another has angles of 90° and 65°. Are they similar? Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A post 3 m tall casts a shadow 4.5 m long. At the same time, a tree casts a shadow 18 m long. How tall is the tree?", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "A person 1.5 m tall casts a shadow 2 m long. How long is the shadow of a 24 m building at the same time?", "answer": "box", "work": 0.6},
+          {"type": "info", "title": "The picture for problems 5 and 6", "text": "DE is parallel to BC. The picture shows the shape, not the sizes.", "visual": {"kind": "coordinate", "size": 7, "segments": [{"x1": 2.45, "y1": 6.65, "x2": 0.35, "y2": 0.35}, {"x1": 0.35, "y1": 0.35, "x2": 6.65, "y2": 0.35}, {"x1": 6.65, "y1": 0.35, "x2": 2.45, "y2": 6.65}, {"x1": 1.61, "y1": 4.13, "x2": 4.13, "y2": 4.13}], "points": [{"x": 2.45, "y": 6.65, "label": "A"}, {"x": 0.35, "y": 0.35, "label": "B"}, {"x": 6.65, "y": 0.35, "label": "C"}, {"x": 1.61, "y": 4.13, "label": "D"}, {"x": 4.13, "y": 4.13, "label": "E"}], "label_every": 100}},
+          {"type": "problem", "text": "A backyard A-frame has legs AB and AC that meet at the top, A, and a crossbar DE parallel to the ground BC. AD = 5 ft, AB = 15 ft and BC = 21 ft. How long is the crossbar DE?", "answer": "box", "work": 0.4},
+          {"type": "problem", "text": "In triangle ABC, DE is parallel to BC. AD = 6, DB = 4 and DE = 9. Find BC.", "answer": "box", "work": 0.4},
+          {"type": "problem", "text": "A mirror lies flat on the ground. Yusuf stands 2 m from the mirror, with eyes 1.5 m above the ground, and sees the top of a tree in the mirror. The tree is 10 m from the mirror. Light bounces off a mirror at the same angle it arrives. How tall is the tree?", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "Are two right triangles that each have two equal sides always similar? Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Two four-sided shapes have all their angles equal to 90°. Must they be similar? Why does the angle-angle test work for triangles but not for these?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Triangle 1 has angles of 40° and (3x + 10)°. Triangle 2 has angles of 40° and 85°. The triangles are similar, with the (3x + 10)° angle matching the 85° angle. Find x.", "answer": "box", "work": 0.5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "If two angles of one triangle equal two angles of another triangle, the third angles are equal too, and the triangles are similar.", "show": [{"text": "two pairs of equal angles"}, {"text": "the third angles match (180°)"}, {"text": "similar triangles: sides in one ratio"}]},
+      {
+        "type": "choose",
+        "say": "Triangle 1 has angles of 50 degrees and 60 degrees. Triangle 2 has angles of 60 degrees and 70 degrees. Are they similar?",
+        "options": [{"text": "Yes: both have 50°, 60° and 70° angles"}, {"text": "No: the angles given don't match"}, {"text": "You can't tell without the sides"}],
+        "answer": 0,
+        "hints": [
+          "Find the third angle of each triangle first. What do the angles of a triangle add to?",
+          "Triangle 1's third angle is 180 minus 110. Now list all three angles of each triangle and compare."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Triangle 1 has angles of 40 degrees and 80 degrees. Triangle 2 has angles of 40 degrees and 70 degrees. Are they similar?",
+        "options": [{"text": "Yes: they both have a 40° angle"}, {"text": "No: their third angles are 60° and 70°"}, {"text": "Yes: all triangles are similar"}],
+        "answer": 1,
+        "hints": [
+          "One matching angle isn't enough. Find each third angle.",
+          "Write out all three angles of each triangle. Do the lists match?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A pole 2 meters tall casts a shadow 3 meters long. At the same time, a flagpole casts a shadow 12 meters long. How tall is the flagpole?",
+        "options": [{"text": "18 m"}, {"text": "11 m"}, {"text": "8 m"}],
+        "answer": 2,
+        "hints": [
+          "The pole and its shadow make a right triangle, and so do the flagpole and its shadow. The sun makes the same angle with the ground for both. Why does that make them similar?",
+          "The flagpole's shadow is 4 times as long as the pole's shadow. What does that tell you about the flagpole's height?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In triangle ABC, segment DE is parallel to side BC, with D on side AB and E on side AC. AD is 3, AB is 9 and BC is 12. How long is DE?",
+        "options": [{"text": "DE = 4"}, {"text": "DE = 6"}, {"text": "DE = 36"}],
+        "answer": 0,
+        "hints": [
+          "Triangle ADE and triangle ABC share angle A, and DE is parallel to BC. Which angles are corresponding angles?",
+          "The triangles are similar. AD is one third of AB, so DE is what fraction of BC?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each pair: similar for sure, or not necessarily similar?",
+        "bins": [{"text": "similar for sure"}, {"text": "not necessarily similar"}],
+        "items": [
+          {"text": "two triangles that each have a 30° angle and a 90° angle", "bin": 0},
+          {"text": "two right triangles that each have a 25° angle", "bin": 0},
+          {"text": "two equilateral triangles", "bin": 0},
+          {"text": "two rectangles", "bin": 1},
+          {"text": "two triangles that each have one 50° angle", "bin": 1},
+          {"text": "two isosceles triangles", "bin": 1}
+        ],
+        "hints": [
+          "For triangles, how many pairs of equal angles do you need to be sure?",
+          "Two pairs of equal angles is enough for triangles, but not for four-sided shapes. Do two isosceles triangles always share two angles?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why do two pairs of equal angles make two triangles similar?",
+        "options": [{"text": "Equal angles always mean equal sides"}, {"text": "Any two triangles are similar"}, {"text": "The third angles match too, so a dilation and rigid motions fit one onto the other"}],
+        "answer": 2,
+        "hints": [
+          "If you know two angles of a triangle, what can you work out about the third?",
+          "Dilate the small triangle until one side matches its partner in the big one. With all the angles equal, will the other sides fit?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You used the angle-angle test to show triangles are similar and to find lengths you couldn't measure.",
+        "offscreen": "On a sunny day, measure your own shadow and the shadow of a tree or a lamppost at the same time. Use your height to work out how tall the tree or post is."
+      }
+    ]
+  }
+}

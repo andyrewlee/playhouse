@@ -1,0 +1,94 @@
+{
+  "id": "g3-m08",
+  "number": 8,
+  "title": "Picture graphs, bar graphs and line plots",
+  "theme": "Read and draw picture graphs and bar graphs where each picture or step stands for more than one, solve one- and two-step how many more and how many fewer problems with them, measure to the nearest half and quarter inch, and show the lengths on line plots.",
+  "lessons": ["g3-m08-l01", "g3-m08-l02", "g3-m08-l03", "g3-m08-l04", "g3-m08-l05", "g3-m08-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g3-m08-check-01",
+      "prompt": "Draw a picture graph titled 'Books we read' with the key 'each star = 10 books'. Give Ana 4 stars, Ben 2 and a half stars and Kim 5 stars. Say: 'How many books did Ben read? How many more books did Kim read than Ana?'",
+      "lookFor": "Ben read 25 books (20 for the 2 whole stars and 5 for the half). Kim read 50 and Ana read 40, so Kim read 10 more.",
+      "ifNotYet": "Revisit g3-m08-l01. Play Key Swap from that lesson for a week, a few minutes most days, saying the key out loud before reading each row, then ask this item again on a new day.",
+      "standards": ["3.MD.B.3"],
+      "lessons": ["g3-m08-l01"]
+    },
+    {
+      "id": "g3-m08-check-02",
+      "prompt": "Draw a line exactly 3 3/4 inches long. Give your child a ruler. Say: 'Measure this line to the nearest quarter inch.'",
+      "lookFor": "3 3/4 inches, with the end of the line lined up at 0 on the ruler.",
+      "ifNotYet": "Revisit g3-m08-l05. Use the colored paper ruler and play Draw It, Measure It for a week, then ask again on a new day with a real ruler.",
+      "standards": ["3.MD.B.4"],
+      "lessons": ["g3-m08-l05"]
+    },
+    {
+      "id": "g3-m08-check-03",
+      "prompt": "Give your child this table: Robins 6, Sparrows 11, Blue jays 8. Say: 'Draw a picture graph where each picture stands for 2 birds. Give it a title, labels and a key.'",
+      "lookFor": "A title, three labels, the key 'each picture = 2 birds', and rows of 3 pictures, 5 and a half pictures, and 4 pictures.",
+      "ifNotYet": "Revisit g3-m08-l02. Skip count by 2s to each number and put down a sticker on each count. Make one small sticker graph a day for a week, then ask again.",
+      "standards": ["3.MD.B.3"],
+      "lessons": ["g3-m08-l02"]
+    },
+    {
+      "id": "g3-m08-check-04",
+      "prompt": "Give your child these crayon lengths, measured to the nearest quarter inch: 2 1/2, 2 3/4, 2 3/4, 3, 3 1/4, 3 1/4, 3 1/4, 3 3/4. Say: 'Make a line plot marked in quarter inches.'",
+      "lookFor": "A line from 2 1/2 (or lower) to 3 3/4 (or higher) with every quarter inch mark in equal steps, including 3 1/2 with no X, and Xs: 1 at 2 1/2, 2 at 2 3/4, 1 at 3, 3 at 3 1/4 and 1 at 3 3/4. 8 Xs in all.",
+      "ifNotYet": "Revisit g3-m08-l06. Draw the scale by copying the marks from the paper ruler first, then cross off each length as its X goes on. Make one small line plot a day for a week.",
+      "standards": ["3.MD.B.4"],
+      "lessons": ["g3-m08-l06"]
+    },
+    {
+      "id": "g3-m08-check-05",
+      "prompt": "Give your child graph paper and this table: Monday 15, Tuesday 40, Wednesday 25, Thursday 30 minutes of reading. Say: 'Draw a bar graph with a scale that counts by 5s or 10s. Then tell me how many more minutes were read on Tuesday than on Monday.'",
+      "lookFor": "A scale from 0 in equal steps, a title, labels and bars at the right heights, and 25 more minutes on Tuesday (40 - 15).",
+      "ifNotYet": "Revisit g3-m08-l03. Play Guess My Bar for a week, using scales that count by 5s and 10s, then ask again on a new day.",
+      "standards": ["3.MD.B.3"],
+      "lessons": ["g3-m08-l03"]
+    },
+    {
+      "id": "g3-m08-check-06",
+      "prompt": "Give your child a crayon or spoon and a ruler. Say: 'Measure this to the nearest half inch. Then measure it to the nearest quarter inch.'",
+      "lookFor": "Two lengths read from 0 that match the closest half inch mark and the closest quarter inch mark. They may be the same or different.",
+      "ifNotYet": "Revisit g3-m08-l05. Play the Measuring Scavenger Hunt for a week, hopping a finger along the quarter marks and saying each one, then ask again.",
+      "standards": ["3.MD.B.4"],
+      "lessons": ["g3-m08-l05"]
+    },
+    {
+      "id": "g3-m08-check-07",
+      "prompt": "Show a bar graph of cans collected: Week 1 40, Week 2 25, Week 3 55, Week 4 30. Say: 'The goal was 180 cans. How many more cans did the class need? Tell me your steps.'",
+      "lookFor": "30. First the total: 40 + 25 + 55 + 30 = 150. Then 180 - 150 = 30. Your child names both steps.",
+      "ifNotYet": "Revisit g3-m08-l04. Use plan cards for every two-step problem and play Graph Question Swap for a week, then ask again on a new day.",
+      "standards": ["3.MD.B.3"],
+      "lessons": ["g3-m08-l04"]
+    },
+    {
+      "id": "g3-m08-check-08",
+      "prompt": "Show a line plot of shell lengths marked in quarter inches: 1 X at 1, 2 at 1 1/4, 4 at 1 1/2, 2 at 1 3/4 and 1 at 2. Say: 'How many shells were measured? Which length is most common? How many shells are longer than 1 1/2 inches?'",
+      "lookFor": "10 shells. 1 1/2 inches is most common. 3 shells are longer than 1 1/2 inches (2 at 1 3/4 and 1 at 2).",
+      "ifNotYet": "Revisit g3-m08-l06. Make a Leaf Line Plot with sticky notes and ask three questions about it each day for a week, then ask again.",
+      "standards": ["3.MD.B.4"],
+      "lessons": ["g3-m08-l06"]
+    },
+    {
+      "id": "g3-m08-check-m1",
+      "prompt": "Show a line plot of leaf lengths marked in half inches: 1 X at 2, 2 at 2 1/2, 3 at 3, 1 at 3 1/2 and 1 at 4. Say: 'Draw a bar graph with three bars: shorter than 3 inches, exactly 3 inches, and longer than 3 inches. Use a scale that counts by 2s. How many more leaves are 3 inches or longer than shorter than 3 inches?'",
+      "lookFor": "Bars at 3, 3 and 2, with the 3s ending halfway between 2 and 4, and 2 more leaves (5 - 3).",
+      "ifNotYet": "Revisit g3-m08-l03 and g3-m08-l06. Read a line plot and write how many are in each group first, then draw the bars. Try one plot a day for a week, then ask the item again.",
+      "standards": ["3.MD.B.3", "3.MD.B.4"],
+      "lessons": ["g3-m08-l03", "g3-m08-l06"]
+    },
+    {
+      "id": "g3-m08-check-m2",
+      "prompt": "Show a line plot of 12 worm lengths: 2 Xs at 1 1/2 inches, 4 at 2, 4 at 2 1/2 and 2 at 3. Say: 'Draw a picture graph of how many worms are each length, with the key each picture = 2 worms. How many more worms are 2 or 2 1/2 inches long than 1 1/2 or 3 inches long?'",
+      "lookFor": "Rows of 1, 2, 2 and 1 pictures with a title, labels and the key, and 4 more worms (8 - 4).",
+      "ifNotYet": "Revisit g3-m08-l02 and g3-m08-l06. Count the Xs on each mark and write the counts, then divide by the key to get the pictures. Try one plot a day for a week, then ask the item again.",
+      "standards": ["3.MD.B.3", "3.MD.B.4"],
+      "lessons": ["g3-m08-l02", "g3-m08-l06"]
+    }
+  ]
+}

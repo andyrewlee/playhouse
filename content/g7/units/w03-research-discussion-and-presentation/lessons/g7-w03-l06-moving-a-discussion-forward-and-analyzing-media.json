@@ -1,0 +1,184 @@
+{
+  "id": "g7-w03-l06",
+  "order": 6,
+  "title": "Moving a discussion forward and analyzing media",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["SL.7.1.c", "SL.7.1.d", "SL.7.2"],
+  "objective": "Your child analyzes the main ideas and supporting details in a radio interview, a data table and a diagram, and explains how each format makes the issue clearer, including what the numbers do and do not prove. In discussion, they ask questions that draw out elaboration, respond with relevant observations, and bring the talk back on topic. When someone shares new information, they acknowledge it and, when the evidence warrants, change their own view and say why.",
+  "objectiveChild": "I can explain how a talk, a table and a diagram each make an issue clearer, ask questions that get people to say more, keep a discussion on topic, and change my view when new evidence is strong enough.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A cutting board or baking sheet propped on a book at the sink",
+    "A kitchen sponge",
+    "A 1-cup measure",
+    "A phone stopwatch",
+    "The radio transcript Leave It to Beavers? in this lesson, for you to read aloud",
+    "The table Mill Creek in August, copied onto paper",
+    "Sticky notes",
+    "The Pond Leveler diagram, printed or drawn on paper",
+    "Four talk move cards made from index cards",
+    "A sealed envelope with a new information card",
+    "Paper",
+    "A pencil",
+    "Colored pencils",
+    "A timer",
+    "A short news video, a news article with a chart or map, or a museum display"
+  ],
+  "vocabulary": [
+    {"word": "format", "meaning": "The form information comes in, such as spoken words, a table of numbers, a diagram, a map or a video."},
+    {"word": "main idea", "meaning": "The most important point a piece of information makes."},
+    {"word": "supporting detail", "meaning": "A fact, number or example that backs up a main idea."},
+    {"word": "elaboration", "meaning": "More detail, reasons or examples that someone adds when asked a good question."},
+    {"word": "relevant observation", "meaning": "A comment that connects directly to what was just said and adds something useful."},
+    {"word": "warrant", "meaning": "To give a good enough reason for something; strong new evidence can warrant changing your view."}
+  ],
+  "prerequisites": ["g7-w03-l05", "g6-w03-l06"],
+  "checks": [
+    {
+      "id": "g7-w03-l06-c1",
+      "prompt": "Read Leave It to Beavers? aloud, then show the table and the diagram. Ask: 'What is the main idea of each format, and what supporting details back it up? How does each one make the beaver issue clearer? What does the table prove, and what can't it prove?'",
+      "lookFor": "The interview's main idea (beaver ponds keep water in the creek and help wildlife, but can flood land) with details such as Dr. Ferrante's points about slowing water and Mr. Hutchins's flooded hayfield; the table's main idea (after the beavers came, the creek stopped running dry and more bird species were counted) with the key detail that 2023 was nearly as dry as 2021 yet had 0 dry days, so rain alone doesn't explain it; its limits (one stretch of creek, three years, volunteer counts); and the diagram's main idea (a pipe through the dam lets people set the pond level) and how it clarifies the answer to the flooding worry.",
+      "ifNotYet": "Cover all but one format at a time and ask 'What's the one main idea here? Which detail proves it?' Then compare 2021 and 2023 in the table row by row. Play Three formats, one topic this week.",
+      "standards": ["SL.7.2"],
+      "milestone": "Analyzes main ideas and supporting details in different media and formats and explains how they clarify an issue."
+    },
+    {
+      "id": "g7-w03-l06-c2",
+      "prompt": "Discuss for 8 minutes: 'Should the county let the beavers stay on Mill Creek?' Take Mr. Hutchins's side at first. Once, wander off topic. Around minute 5, open the envelope and share the new information card. At the end ask: 'Did your view change at all? Why or why not?'",
+      "lookFor": "At least two questions that draw out elaboration (such as 'What would you need to see before you'd trust a pond leveler?'); responses that connect to what was just said and add a relevant observation; the talk brought back on topic politely; the new information acknowledged out loud ('I didn't know that') and weighed; and a view that changes, or stays, for a stated reason tied to the evidence, rather than giving in or ignoring it.",
+      "ifNotYet": "Play Paraphrase relay this week, then use one talk move card at a time in short discussions at meals. Practice the frame: 'That's new to me. Because ___, I now think ___' or 'That's new to me, but I still think ___ because ___.'",
+      "standards": ["SL.7.1.c", "SL.7.1.d"],
+      "milestone": "Poses questions that elicit elaboration, responds with relevant observations, brings talk back on topic, and acknowledges new information, changing views when the evidence warrants."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-w03-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Moving a discussion forward and analyzing media",
+        "instructions_parent": "Your child writes each answer on the page; read the items aloud if that helps. Before item 1, your child draws the Pond Leveler from its description in the grid (help if needed); the Mill Creek table is repeated larger at item 2. For item 8, use the video, article or display you found.",
+        "items": [
+          {"type": "passage", "numbered": true, "figures": {"The Pond Leveler": {"kind": "figure", "width": 6, "height": 2.8, "shapes": [{"rect": [0.1, 0.5, 2.85, 0.95], "fill": "water", "stroke": "none"}, {"rect": [3.5, 0.5, 1.15, 0.14], "fill": "water", "stroke": "none"}, {"poly": [0, 0.3, 6, 0.3, 6, 1.0, 4.6, 1.0, 4.6, 0.5, 0.1, 0.5, 0.1, 1.6, 0, 1.6], "fill": "ground", "stroke": "none"}, {"rect": [4.6, 1.0, 1.4, 0.07], "fill": "#7fb36a", "stroke": "none"}, {"line": [0.1, 1.6, 0.1, 0.5, 4.6, 0.5, 4.6, 1.0, 6, 1.0], "width": 1.2}, {"poly": [2.8, 0.5, 3.08, 1.62, 3.32, 1.62, 3.62, 0.5], "fill": "wood", "stroke": "dark"}, {"line": [2.912, 0.75, 3.503, 0.7], "stroke": "#6d4c2c", "width": 0.8}, {"line": [2.975, 1.0, 3.436, 0.95], "stroke": "#6d4c2c", "width": 0.8}, {"line": [3.037, 1.25, 3.369, 1.2], "stroke": "#6d4c2c", "width": 0.8}, {"line": [3.1, 1.5, 3.302, 1.45], "stroke": "#6d4c2c", "width": 0.8}, {"line": [0.1, 1.45, 2.95, 1.45], "dash": true, "stroke": "color", "width": 1.3}, {"text": "The pipe's height sets the\nhighest the pond can rise", "at": [1.55, 2.08], "align": "center", "size": 9}, {"line": [1.55, 1.8, 1.7, 1.5], "arrow": "end", "width": 0.9, "stroke": "soft"}, {"line": [1.0, 0.78, 2.55, 0.78, 2.85, 1.38, 3.65, 1.38, 4.0, 0.62], "width": 5, "stroke": "#8a8a8a"}, {"circle": [0.85, 0.78, 0.2], "stroke": "dark", "width": 1.1}, {"line": [0.71, 0.64, 0.99, 0.92], "stroke": "dark", "width": 0.6}, {"line": [0.71, 0.92, 0.99, 0.64], "stroke": "dark", "width": 0.6}, {"line": [0.65, 0.78, 1.05, 0.78], "stroke": "dark", "width": 0.6}, {"line": [0.85, 0.58, 0.85, 0.98], "stroke": "dark", "width": 0.6}, {"text": "Beavers can't hear or feel the\nwater flowing in here", "at": [0.2, 2.5], "size": 9}, {"line": [0.6, 2.22, 0.8, 1.02], "arrow": "end", "width": 0.9, "stroke": "soft"}, {"text": "Pond", "at": [0.35, 1.15], "bold": true, "size": 9.5}, {"text": "Beaver dam", "at": [3.2, 1.75], "align": "center", "bold": true, "size": 9.5}, {"text": "Pipe", "at": [3.98, 1.05], "size": 8.5}, {"text": "Hayfield stays dry", "at": [5.3, 1.25], "align": "center", "bold": true, "size": 9.5}, {"text": "The creek flows this way", "at": [0.2, 0.08], "size": 9}, {"line": [1.75, 0.12, 2.5, 0.12], "arrow": "end", "width": 1.2}]}}},
+          {"type": "problem", "text": "Write the main idea of the radio interview and two supporting details.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Owen is writing the Mill Creek volunteers' newsletter. How many more bird species were counted in 2023 than in 2021? How many fewer dry days were there?", "answer": "lines", "lines": 2, "visual": {"kind": "table", "rows": [["Year", "Beaver dams", "August rain (inches)", "Dry days in August", "Bird species"], ["2021", "0", "0.8", "18", "11"], ["2022", "1", "1.9", "6", "17"], ["2023", "3", "0.9", "0", "24"]]}},
+          {"type": "problem", "text": "Why is comparing 2021 with 2023 more convincing than comparing 2021 with 2022?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Kiri, who leads the volunteers, wants to ask the county for money to keep studying the creek. Name two things the table can't prove, and say what more data would help.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Explain how the diagram makes Mr. Hutchins's problem and its possible solution clearer than words alone.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "At the county meeting, Farah asks, \"Do beavers help?\" and Oskar asks, \"Is the pipe good?\" Turn each into a question that draws out elaboration.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Mr. Hutchins said, \"I didn't know about those pipes. If one could keep my field dry, I'd be willing to try it.\" How does this show acknowledging new information and changing a view when the evidence warrants? What part of his view did he keep?", "answer": "lines", "lines": 4},
+          {"type": "write", "text": "Watch or read the media you found. Write the main idea of each format in it (words, numbers, pictures, sound) with one supporting detail each, and say how each one makes the topic clearer. Then discuss a question about it for 5 minutes. Partway through, your grown-up will share one new fact; acknowledge it and say whether it changes your view and why.", "lines": 8}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "parentIntro": "Read the radio transcript aloud and look at the table and diagram together before this game. Your child picks a question that draws out elaboration, sorts details by format, explains what the table shows, picks a response that brings the talk back on topic, picks a relevant observation and picks the response that changes a view for a good reason.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A talk, a table and a diagram each make an issue clearer in a different way. In discussion, ask questions that draw people out, stay on topic, and change your view when the evidence is strong enough.",
+        "show": {"text": "Main idea. Supporting details. Questions that draw out. Change your view when warranted."}
+      },
+      {
+        "type": "choose",
+        "say": "Which question would draw out the most elaboration from Mr. Hutchins?",
+        "options": [
+          {"text": "Do you like beavers?"},
+          {"text": "Is your farm big?"},
+          {"text": "What happened to your hayfield, and what would you need to see before you'd trust a pond leveler?"}
+        ],
+        "answer": 2,
+        "hints": [
+          "A question that draws out elaboration can't be answered with yes or no, and it asks for reasons or details.",
+          "Two choices can be answered in one word. Which one asks what happened and what he would need?"
+        ],
+        "praise": "Yes. He'd have to explain his story and his reasons, which is exactly what you want."
+      },
+      {
+        "type": "sort",
+        "say": "Which format does each detail come from?",
+        "bins": [{"text": "Interview"}, {"text": "Table"}, {"text": "Diagram"}],
+        "items": [
+          {"text": "0 days dry in August 2023", "bin": 1},
+          {"text": "An ecologist explaining how ponds soak water into the ground", "bin": 0},
+          {"text": "A pipe through the dam with a cage at the upstream end", "bin": 2},
+          {"text": "11 bird species counted in 2021", "bin": 1},
+          {"text": "A farmer describing his flooded hayfield", "bin": 0},
+          {"text": "A label showing that the pipe's height sets the pond level", "bin": 2}
+        ],
+        "hints": [
+          "The interview is people talking, the table is numbers by year, and the diagram is a labeled picture.",
+          "Days and species counts are in the table. A pipe, a cage and a label are in the diagram. Explaining and describing are in the interview."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What does comparing 2021 and 2023 in the table show?",
+        "options": [
+          {"text": "It rained much more in 2023, so of course the creek kept flowing."},
+          {"text": "Both Augusts were almost equally dry, yet the creek ran dry for 18 days in 2021 and 0 days in 2023, so rain alone doesn't explain the change."},
+          {"text": "Beavers count birds."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Look at the rain column first. Were 2021 and 2023 wet or dry?",
+          "0.8 inches and 0.9 inches are almost the same. So what else changed between those two years?"
+        ],
+        "praise": "Exactly. Comparing two dry years rules out rain as the reason. That's careful analysis."
+      },
+      {
+        "type": "choose",
+        "say": "In the discussion, someone starts talking about a beaver cartoon. Which response brings the talk back on topic?",
+        "options": [
+          {"text": "Ha, I love that one. Getting back to our question, what should the county do about the flooding?"},
+          {"text": "That cartoon is dumb."},
+          {"text": "Say nothing and let the talk drift."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Bringing a talk back on topic should be kind and should name the question again.",
+          "Calling it dumb breaks a rule, and silence lets the talk drift. Which choice is friendly and steers back?"
+        ],
+        "praise": "Right. Friendly, quick, and the question is back on the table."
+      },
+      {
+        "type": "choose",
+        "say": "Mr. Hutchins says the pond flooded his hayfield. Which response is a relevant observation?",
+        "options": [
+          {"text": "I went to a farm once."},
+          {"text": "Building on that, the diagram shows the pipe's height sets the pond level, so the county could set it low enough to keep his field dry."},
+          {"text": "Beavers have orange teeth."}
+        ],
+        "answer": 1,
+        "hints": [
+          "A relevant observation connects to what was just said and adds something useful.",
+          "Which choice is about the flooding, and adds a fact that could help?"
+        ],
+        "praise": "Yes. You connected to his worry and added evidence that answers it."
+      },
+      {
+        "type": "choose",
+        "say": "New information: last week, beavers plugged the road culvert and the road flooded. You wanted the beavers to stay. Which response acknowledges it and changes your view for a good reason?",
+        "options": [
+          {"text": "That's new to me. I still want them to stay, but now I think the county must protect the culvert first, so I'm changing my position to keep them with protections."},
+          {"text": "That doesn't matter. I'm still right."},
+          {"text": "Okay, then I agree with whatever you say."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Acknowledging means saying out loud that you heard the new information. Changing a view should be based on the evidence, not on giving in.",
+          "One choice ignores the news, and one gives up completely. Which one weighs it and changes just as much as the evidence warrants?"
+        ],
+        "praise": "Yes. You took the evidence seriously and changed your view exactly as much as it warranted."
+      },
+      {
+        "type": "done",
+        "say": "You analyzed three formats and moved a discussion forward like a pro!",
+        "offscreen": "Watch a short news story with a chart or map with a grown-up. Tell them the main idea of the chart and one thing it can't prove."
+      }
+    ]
+  }
+}

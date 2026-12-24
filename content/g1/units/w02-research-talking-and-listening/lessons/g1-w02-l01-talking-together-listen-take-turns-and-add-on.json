@@ -1,0 +1,153 @@
+{
+  "id": "g1-w02-l01",
+  "order": 1,
+  "title": "Talking together: listen, take turns and add on",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["SL.1.1.a", "SL.1.1.b"],
+  "objective": "Your child agrees on rules for a good talk with you and follows them: listening with care and speaking one at a time. Then your child keeps a conversation going by answering what you just said, adding on and asking back, for several turns on the same topic.",
+  "objectiveChild": "I can listen, take turns and add on to what someone says.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A talking object, such as a wooden spoon or a small toy",
+    "About 20 building bricks or plastic cups",
+    "A sheet of paper for your talk rules",
+    "A marker",
+    "4 index cards",
+    "A kitchen timer or a phone timer",
+    "Paper",
+    "Crayons",
+    "Strips of paper for a paper chain",
+    "Tape",
+    "A pencil",
+    "Dry beans or buttons",
+    "A cup for each player"
+  ],
+  "vocabulary": [
+    {"word": "conversation", "meaning": "When two or more people talk and listen to each other, taking turns."},
+    {"word": "take turns", "meaning": "One person talks, then the next person talks, so nobody talks at the same time."},
+    {"word": "listen with care", "meaning": "Look at the talker, keep your body still and think about what they say."},
+    {"word": "add on", "meaning": "Say something that goes with what the last person said, so the talk keeps going."},
+    {"word": "topic", "meaning": "What the talk is all about."}
+  ],
+  "prerequisites": ["g1-w01-l05", "g1-r01-l01"],
+  "checks": [
+    {
+      "id": "g1-w02-l01-c1",
+      "prompt": "Pass the talking object and talk for about 3 minutes about a weekend plan. Watch without reminding.",
+      "lookFor": "Your child talks only when holding the object or when you have finished, looks at you while you talk, and does not talk over you.",
+      "ifNotYet": "Read your talk rules poster together before the next talk and play Talking object at one meal a day this week.",
+      "standards": ["SL.1.1.a"],
+      "milestone": "Follows the talk rules for a 3-minute conversation without reminders."
+    },
+    {
+      "id": "g1-w02-l01-c2",
+      "prompt": "Say: 'I saw a squirrel run up a tree today.' Then answer whatever your child says with one more comment, and keep going.",
+      "lookFor": "Your child answers what you just said, not a new topic, for at least 4 back-and-forth turns, using an add-on such as 'Me too...', 'Why did...?' or 'That makes me think of...'.",
+      "ifNotYet": "Lay out the add-on cards and let your child pick one before each turn. Count the turns with paper chain links.",
+      "standards": ["SL.1.1.b"],
+      "milestone": "Keeps a conversation on one topic for 4 or more turns."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-w02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Talking together: listen, take turns and add on",
+        "instructions_parent": "Do these out loud, and tick Done as you go. You play the other talker, including Kofi, Grandma Hana and Aliyu. Read your talk rules together first, and have a talking object (a spoon or a toy) ready for 7.",
+        "items": [
+          {"type": "oral", "text": "Show me how a good listener sits while someone talks."},
+          {"type": "oral", "text": "Say one of our talk rules in your own words."},
+          {"type": "oral", "text": "Your cousin Kofi says: \"I like snow days.\" Say one thing that adds on."},
+          {"type": "oral", "text": "Grandma Hana says: \"My favorite animal is the owl.\" Ask her a question about it."},
+          {"type": "choice", "text": "Which one adds on to \"I built a tall tower\"?", "choices": ["(a) \"What did you build it with?\"", "(b) \"I have a red shirt.\""]},
+          {"type": "oral", "text": "Your neighbor Aliyu says: \"I went to the library.\" Add on with \"That makes me think of...\"."},
+          {"type": "oral", "text": "Have a talk with me about your favorite food, passing the talking object, for 4 turns each."},
+          {"type": "oral", "text": "Start a talk yourself about something you did this week, and keep it going with me for 6 turns, using at least two different add-on starters."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "parentIntro": "A short game about talk rules and adding on. The real practice is talking together off the screen, so keep it brief.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "In a good talk, we listen with care, take turns and add on to what the last person said.",
+        "show": {"text": "Listen. Take turns. Add on."}
+      },
+      {
+        "type": "choose",
+        "say": "Dad is telling about his day. What does a good listener do?",
+        "options": [{"text": "Look at Dad and wait for him to finish."}, {"text": "Talk about something else at the same time."}, {"text": "Play with a toy and hum."}],
+        "answer": 0,
+        "hints": [
+          "A good listener shows they care about what the talker says.",
+          "Which one looks at the talker and waits?"
+        ],
+        "praise": "Yes. Looking at the talker and waiting shows you are listening with care."
+      },
+      {
+        "type": "choose",
+        "say": "Two people start talking at the same time. Which rule helps?",
+        "options": [{"text": "Talk louder."}, {"text": "One person talks at a time."}, {"text": "Stop talking forever."}],
+        "answer": 1,
+        "hints": [
+          "Can you hear two people when they talk at once?",
+          "Which rule lets each person have a turn?"
+        ],
+        "praise": "Right. One at a time, so everyone can hear."
+      },
+      {
+        "type": "choose",
+        "say": "Sam says, 'I like rainy days because I can jump in puddles.' Which answer adds on to what Sam said?",
+        "options": [{"text": "I have a new toy car."}, {"text": "What is for lunch?"}, {"text": "Me too! I like the big splash. Do you wear boots?"}],
+        "answer": 2,
+        "hints": [
+          "What is Sam talking about?",
+          "Which answer is still about rain and puddles?"
+        ],
+        "praise": "Yes. You stayed on puddles and asked Sam a question back."
+      },
+      {
+        "type": "order",
+        "say": "Put this talk in order, so each person answers the one before.",
+        "items": [{"text": "Ana: I saw a big dog at the park."}, {"text": "Ben: What color was it?"}, {"text": "Ana: It was brown with white spots."}, {"text": "Ben: I wish I could pet it!"}],
+        "hints": [
+          "Who tells about the dog first?",
+          "Ben asks about the color. What comes right after a question?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort them. Listening with care, or not listening?",
+        "bins": [{"text": "Listening with care"}, {"text": "Not listening"}],
+        "items": [
+          {"text": "Look at the talker", "bin": 0},
+          {"text": "Talk over the talker", "bin": 1},
+          {"text": "Wait until they finish", "bin": 0},
+          {"text": "Walk away while they talk", "bin": 1}
+        ],
+        "hints": [
+          "Does it help the talker feel heard?",
+          "Looking and waiting help. Talking over and walking away do not."
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Your grown-up says, 'My favorite fruit is a peach.' Add on to what they said.",
+        "hints": [
+          "What could you ask about the peach?",
+          "Try starting with: 'Why do you like...?'"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You know how to listen, take turns and add on!",
+        "offscreen": "At dinner, see how long a talk can go on one topic. Count the turns."
+      }
+    ]
+  }
+}

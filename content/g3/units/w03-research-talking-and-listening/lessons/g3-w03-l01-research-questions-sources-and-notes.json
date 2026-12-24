@@ -1,0 +1,163 @@
+{
+  "id": "g3-w03-l01",
+  "order": 1,
+  "title": "Research questions, sources and notes",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.3.7", "W.3.8"],
+  "objective": "Your child starts a short research project: they choose a research question about a topic, gather information from their own experience and from print and digital sources (with you beside them online), and take brief notes in their own words, one fact per card, with the source written on each card. This lesson and the next make one short project from question to sharing.",
+  "objectiveChild": "I can ask a research question, find information in my own experience, books and safe websites, and take short notes in my own words.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The source Honeybees at Work in this lesson, copied or printed in large type",
+    "A jar of honey",
+    "A spoon",
+    "20 index cards",
+    "3 sticky notes",
+    "A pencil",
+    "A highlighter",
+    "A library book or magazine about an animal your child is curious about",
+    "A computer or tablet for a search you do together",
+    "A folder for the note cards"
+  ],
+  "vocabulary": [
+    {"word": "research", "meaning": "Looking for information to answer a question and learn about a topic."},
+    {"word": "research question", "meaning": "The question your research is trying to answer, such as 'How do honeybees make honey?'"},
+    {"word": "source", "meaning": "Where information comes from: a book, a website, a video, a person or something you saw yourself."},
+    {"word": "print source", "meaning": "Information on paper, such as a book, a magazine or a poster."},
+    {"word": "digital source", "meaning": "Information on a screen, such as a website, an online encyclopedia or a video."},
+    {"word": "notes", "meaning": "A few key words that help you remember a fact, written in your own words."},
+    {"word": "key words", "meaning": "The few most important words in a sentence, the ones that carry the fact."}
+  ],
+  "prerequisites": ["g3-w01-l04", "g3-r02-l06"],
+  "checks": [
+    {
+      "id": "g3-w03-l01-c1",
+      "prompt": "Read aloud this paragraph: 'Honeybees carry pollen on their back legs. Each back leg has a pollen basket, a little space ringed with stiff hairs. When a basket is full, the bee flies home to the hive.' Say: 'Take brief notes on cards, one fact per card, in your own words. Write the source on each card.'",
+      "lookFor": "Two or three cards, each with a few key words rather than whole copied sentences (for example 'pollen on back legs', 'pollen basket = space with stiff hairs', 'full, flies to hive') and a source line such as 'Honeybees at Work, read aloud'.",
+      "ifNotYet": "Read one sentence at a time. Ask 'What are the three most important words?' and have your child write only those. Then add the source together.",
+      "standards": ["W.3.8"],
+      "milestone": "Takes brief notes in their own words, one fact per card, with the source on each card."
+    },
+    {
+      "id": "g3-w03-l01-c2",
+      "prompt": "Say: 'You want to learn about a new animal. Tell me a good research question, three places you could look for answers, and what you would do if a website asked for your name or address.'",
+      "lookFor": "A question that is not yes or no and not too big, such as 'How do owls hunt at night?'; three sources of different kinds, such as something they have seen, a library book and a website found with a grown-up; and a plan to stop and ask a grown-up before typing any personal information.",
+      "ifNotYet": "Give two questions to compare, such as 'Do owls hunt?' and 'How do owls hunt at night?', and ask which one needs research to answer. Then list sources together on three cards labeled Seen it, Paper and Screen.",
+      "standards": ["W.3.7", "W.3.8"],
+      "milestone": "Asks a research question, names an experience, a print and a digital source, and keeps personal information private."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-w03-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Research questions, sources and notes",
+        "instructions_parent": "Read each item aloud if that helps. Your child circles or writes the answers for 1 to 7. Item 8 starts their own short research project (finished in lesson 2): they need you beside them, a print source, a digital source and index cards for notes.",
+        "items": [
+          {"type": "choice", "text": "Kofi is curious about whales. Which is a research question he could use?", "choices": ["(a) \"Is a whale big?\"", "(b) \"How do whales breathe under the sea?\""]},
+          {"type": "problem", "text": "Mei wants to learn about sharks. Is each one an experience, a print source or a digital source?\n(a) a shark magazine from the library ________\n(b) what she saw at the aquarium ________\n(c) a library's online encyclopedia ________", "answer": "none"},
+          {"type": "problem", "text": "Write a brief note for this sentence: \"The queen is the largest bee in the hive, and her job is to lay eggs.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write a brief note for this sentence: \"As bees fly from flower to flower, they carry pollen with them, and this helps plants make seeds and fruit.\"", "answer": "lines", "lines": 2},
+          {"type": "choice", "text": "Your question is \"How do bees find flowers?\" Which note helps answer it?", "choices": ["(a) \"waggle dance tells which way to fly\"", "(b) \"comb cells have six sides\""]},
+          {"type": "problem", "text": "Kofi is looking up whales with his aunt when a pop-up says \"Type your name and school to win a prize!\" What should he do, and why?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Choose a topic for your own short research project, such as an animal, a place or how something works. Write a just-right research question about it.", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "With a grown-up beside you, find two sources for your question: one print source and one digital source. Add one thing you already know from your own experience. Take at least eight brief notes on cards, one fact per card, with the source on each."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read Honeybees at Work together before this game. Your child picks a good research question, sorts sources, chooses brief notes, makes a safe choice online and puts the research steps in order.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Research starts with a question. Then you find sources and take short notes in your own words.",
+        "show": {"text": "Question. Sources. Notes."}
+      },
+      {
+        "type": "choose",
+        "say": "Which is the best research question for a short project about honeybees?",
+        "options": [{"text": "Do I like honey?"}, {"text": "How do honeybees make honey?"}, {"text": "What is everything about every insect?"}],
+        "answer": 1,
+        "hints": [
+          "A research question is answered by finding information, not by asking yourself. Which one needs sources?",
+          "One is about you, and one is far too big for a short project. Which one is about bees and just the right size?"
+        ],
+        "praise": "Yes! It is about the topic, it can't be answered with yes or no, and it fits a short project."
+      },
+      {
+        "type": "sort",
+        "say": "Sort the sources. Did the information come from your own experience, from paper or from a screen?",
+        "bins": [{"text": "My own experience"}, {"text": "Print source"}, {"text": "Digital source"}],
+        "items": [
+          {"text": "Watching bees on the flowers in our yard", "bin": 0},
+          {"text": "A library book about bees", "bin": 1},
+          {"text": "A science website a grown-up helped you find", "bin": 2},
+          {"text": "A magazine article about hives", "bin": 1},
+          {"text": "Tasting honey at a farm stand", "bin": 0},
+          {"text": "A video about beekeepers, watched with a grown-up", "bin": 2}
+        ],
+        "hints": [
+          "Did you see or do it yourself, read it on paper, or read or watch it on a screen?",
+          "Books and magazines are paper. Websites and videos are on a screen. Things you saw or tasted are your experience."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The source says: Honeybees make honey from nectar, a sweet liquid they sip from flowers. Which is the best brief note?",
+        "options": [{"text": "honey made from nectar = sweet liquid from flowers"}, {"text": "Honeybees make honey from nectar, a sweet liquid they sip from flowers."}, {"text": "bees are cool"}],
+        "answer": 0,
+        "hints": [
+          "Brief notes are short and keep only the key words. Which one is shorter than the sentence but keeps the fact?",
+          "One copies every word, and one loses the fact. Which one keeps the fact in a few words?"
+        ],
+        "praise": "Right. A few key words in your own words is all a note needs."
+      },
+      {
+        "type": "choose",
+        "say": "A website asks for your full name and home address before you can read about bees. What should you do?",
+        "options": [{"text": "Type them in so you can keep reading."}, {"text": "Type a made-up name and keep going without telling anyone."}, {"text": "Stop and ask a grown-up."}],
+        "answer": 2,
+        "hints": [
+          "Your name and address are private information. Who should decide whether a website gets them?",
+          "When a website asks for private information, who do you go to first?"
+        ],
+        "praise": "Yes. Private information stays private, and a grown-up helps you find a safer source."
+      },
+      {
+        "type": "choose",
+        "say": "Your research question is: What jobs do worker bees do? Which note answers it?",
+        "options": [{"text": "bees have six legs"}, {"text": "workers collect nectar and pollen"}, {"text": "honey tastes sweet"}],
+        "answer": 1,
+        "hints": [
+          "Read the question again. It asks about jobs. Which note tells something a worker bee does?",
+          "Legs are a body part, and sweet is a taste. Which note is about work?"
+        ],
+        "praise": "Right. Good notes answer your research question."
+      },
+      {
+        "type": "order",
+        "say": "Put the steps of a short research project in order.",
+        "items": [
+          {"text": "Ask a research question"},
+          {"text": "Find sources"},
+          {"text": "Take brief notes"},
+          {"text": "Sort the notes into groups"},
+          {"text": "Share what you learned"}
+        ],
+        "hints": [
+          "What do you need before you know where to look?",
+          "You can't sort notes you haven't taken yet. What comes last, when you know the answer?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You asked a research question, found sources and took notes like a real researcher!",
+        "offscreen": "Tell a grown-up one thing you wonder about, then name one place you could look for the answer."
+      }
+    ]
+  }
+}

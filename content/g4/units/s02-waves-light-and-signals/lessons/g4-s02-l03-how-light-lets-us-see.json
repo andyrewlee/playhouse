@@ -1,0 +1,122 @@
+{
+  "id": "g4-s02-l03",
+  "order": 3,
+  "title": "How light lets us see",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["4-PS4-2"],
+  "objective": "Your child tests a dark box and a mirror, and makes a model showing that we see an object when light from a source bounces off it and enters the eye.",
+  "objectiveChild": "I can draw the path light takes so that I can see something.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "A shoebox with a lid",
+    "A small bright toy, and a second toy",
+    "A flashlight",
+    "A small mirror with safe edges (2 or 3 for the game)",
+    "A piece of card",
+    "2 meters of yarn or string",
+    "A few books",
+    "A sheet or two of bright colored paper",
+    "Scissors, tape, paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "source", "meaning": "Where something starts. A light source makes its own light." },
+    { "word": "reflect", "meaning": "To bounce off. Light reflects from everything you can see." },
+    { "word": "pupil", "meaning": "The dark opening in the middle of the eye that lets light in." },
+    { "word": "ray", "meaning": "A straight path of light." },
+    { "word": "model", "meaning": "A drawing or object that shows how something works." }
+  ],
+  "prerequisites": ["g4-s02-l02", "g4-s01-l02"],
+  "checks": [
+    {
+      "id": "g4-s02-l03-c1",
+      "prompt": "Put a cup on the table in a lit room. Say: 'Draw how you see this cup. Use arrows for the light.'",
+      "lookFor": "An arrow from a light source to the cup and another from the cup to the eye. The arrow does not go from the eye to the cup.",
+      "ifNotYet": "Stretch yarn from the lamp to the cup to your child's cheek, and walk a finger along it the way the light goes. Then draw it again.",
+      "standards": ["4-PS4-2"],
+      "milestone": "Models the path of light from source to object to eye."
+    },
+    {
+      "id": "g4-s02-l03-c2",
+      "prompt": "Say: 'The toy in the box is lit up, but there's a card between it and the peephole. Why can't I see it? Name two other ways to make it disappear.'",
+      "lookFor": "The light bouncing off the toy can't get to the eye. Other ways: turn off the light, stop light from reaching the toy, or close the eyes.",
+      "ifNotYet": "Do the three breaks with the box again. After each, ask 'Where did the light stop?' and have your child point to the spot.",
+      "standards": ["4-PS4-2"],
+      "milestone": "Models the path of light from source to object to eye."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-s02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How light lets us see",
+        "instructions_parent": "Look at the arrows, not the art. In 3 and 7, check which way each arrow points, and that the path has no gaps.",
+        "items": [
+          { "type": "problem", "text": "Name the three things that light must connect, in order, for you to see a toy.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What does **reflect** mean?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Draw a lamp, an apple and an eye. Add arrows to show how the light travels so that the eye can see the apple.", "answer": "space", "space": 1.6 },
+          { "type": "problem", "text": "A toy is brightly lit, but a card stands between the toy and your eye. Why can't you see it?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Sort these into things that make light and things that only reflect it: the sun, the moon, a mirror, a candle flame, a red shoe.", "answer": "none", "visual": { "kind": "table", "header": true, "rows": [["Makes light", "Only reflects light"], ["", ""], ["", ""], ["", ""]] } },
+          { "type": "problem", "text": "Ruby says, \"In a cave with no light at all, your eyes get used to it after a while and you can see.\" Is she right? Explain.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "You are hiding behind a tall fence and want to see over it without putting your head up. Draw where you could put two mirrors, and show the path of the light.", "answer": "space", "space": 2 },
+          { "type": "problem", "text": "Two people are looking at the same painting from different sides of a room. How can light from one painting get to both of them?", "answer": "lines", "lines": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "To see something, light has to make a trip. Let's trace it.", "show": [{ "text": "source" }, { "text": "object" }, { "text": "eye" }] },
+      {
+        "type": "order",
+        "say": "You are reading by a lamp. Put the light's trip in order.",
+        "items": [{ "text": "Light leaves the lamp" }, { "text": "Light hits the page" }, { "text": "Light bounces off the page" }, { "text": "Light enters your eye" }],
+        "hints": ["Where does the light start?", "It must reach the page before it can bounce off it."]
+      },
+      {
+        "type": "choose",
+        "say": "A ball is in a box with no light at all. You look in and wait an hour. What will you see?",
+        "options": [{ "text": "The ball, once your eyes get used to it" }, { "text": "Nothing" }, { "text": "The ball, but only in gray" }],
+        "answer": 1,
+        "hints": ["Is there any light to bounce off the ball?", "Your eyes catch light. What can they catch here?"]
+      },
+      {
+        "type": "sort",
+        "say": "Does it make light, or only reflect it?",
+        "bins": [{ "text": "Makes light" }, { "text": "Only reflects" }],
+        "items": [
+          { "text": "the sun", "bin": 0 },
+          { "text": "the moon", "bin": 1 },
+          { "text": "a campfire", "bin": 0 },
+          { "text": "a mirror", "bin": 1 },
+          { "text": "a white wall", "bin": 1 }
+        ],
+        "hints": ["Would you see it if there were no other light anywhere?", "The moon and a mirror both send back light that came from somewhere else."]
+      },
+      {
+        "type": "choose",
+        "say": "A toy is lit up, but a card is between it and your eye. Why can't you see the toy?",
+        "options": [{ "text": "Light from the toy can't reach your eye" }, { "text": "The toy stopped reflecting" }, { "text": "The lamp is too weak" }],
+        "answer": 0,
+        "hints": ["Is light still hitting the toy?", "The toy still bounces light. Where does that light get stopped?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which arrow belongs in a drawing of how you see a tree?",
+        "options": [{ "text": "From your eye to the tree" }, { "text": "From your eye to the sun" }, { "text": "From the tree to your eye" }],
+        "answer": 2,
+        "hints": ["Do eyes send something out, or take something in?", "Light bounces off the tree. Where does it have to go so that you see it?"]
+      },
+      {
+        "type": "choose",
+        "say": "You see a toy in a mirror. What path did the light take after the toy?",
+        "options": [{ "text": "Toy, to your eye, to the mirror" }, { "text": "Toy, to the mirror, to your eye" }, { "text": "It stayed inside the mirror" }],
+        "answer": 1,
+        "hints": ["What does a mirror do to the light that hits it?", "The light's last stop is always your eye."]
+      },
+      { "type": "done", "say": "You can trace the path of light!", "offscreen": "Choose something in the room. Tell its light story, from the source to your eye." }
+    ]
+  }
+}

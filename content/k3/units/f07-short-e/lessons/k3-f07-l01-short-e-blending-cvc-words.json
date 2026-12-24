@@ -1,0 +1,319 @@
+{
+  "id": "k3-f07-l01",
+  "order": 1,
+  "title": "Short e: blending CVC words",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 20,
+  "standards": ["RF.K.3.b", "RF.K.2.d"],
+  "objective": "Your child links the letter e to its short sound /e/ (as in egg), hears /e/ in the middle of spoken words, and blends three-letter short e words (hen, bed, net, jet, leg) by saying each sound and sliding them together.",
+  "objectiveChild": "I can read words with the short e sound, like hen and bed.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Letter tiles (vowels in red)",
+    "Sound boxes mat (three boxes)",
+    "An egg, real or plastic",
+    "A sock to hide the egg in",
+    "Word cards: leg, web, pen, ten, red",
+    "Picture cards for the same five words",
+    "Paper and a marker",
+    "10 plastic eggs or small paper cups",
+    "Word cards for Egg Hunt: hen, bed, net, jet, leg, pen, pig, cup, hat, pot",
+    "Sticky notes"
+  ],
+  "manipulatives": [
+    "k3-pr-letter-tiles",
+    "k3-pr-sound-boxes",
+    "k3-pr-picture-cards",
+    "k3-pr-word-cards",
+    "k3-pr-alphabet-chart"
+  ],
+  "vocabulary": [
+    {
+      "word": "vowel",
+      "meaning": "A special letter (a, e, i, o, u) that opens your mouth and is in almost every word."
+    },
+    {"word": "short e", "meaning": "The sound e makes in egg: /e/."},
+    {"word": "blend", "meaning": "Slide the sounds together to make a word."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f07-l01-c1",
+      "prompt": "Point to the e tile. 'What sound does this letter make?'",
+      "lookFor": "/e/ (as in egg), not the letter name",
+      "ifNotYet": "Spend one more day on 'Is it /e/ or /i/?' listening games and blending only continuous-sound e words (hen, net, leg, red) before moving to the next lesson.",
+      "standards": ["RF.K.3.b", "RF.K.2.d"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction. Pass on two different days before relying on it."
+    },
+    {
+      "id": "k3-f07-l01-c2",
+      "prompt": "Show the word card wet. 'Read this word.'",
+      "lookFor": "wet, blended from /w/ /e/ /t/",
+      "ifNotYet": "Spend one more day on 'Is it /e/ or /i/?' listening games and blending only continuous-sound e words (hen, net, leg, red) before moving to the next lesson.",
+      "standards": ["RF.K.3.b", "RF.K.2.d"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction. Pass on two different days before relying on it."
+    },
+    {
+      "id": "k3-f07-l01-c3",
+      "prompt": "Show the word card beg. 'Read this word.'",
+      "lookFor": "beg",
+      "ifNotYet": "Spend one more day on 'Is it /e/ or /i/?' listening games and blending only continuous-sound e words (hen, net, leg, red) before moving to the next lesson.",
+      "standards": ["RF.K.3.b", "RF.K.2.d"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction. Pass on two different days before relying on it."
+    },
+    {
+      "id": "k3-f07-l01-c4",
+      "prompt": "'Listen: ten, tin. Which one has /e/ in the middle?'",
+      "lookFor": "ten",
+      "ifNotYet": "Spend one more day on 'Is it /e/ or /i/?' listening games and blending only continuous-sound e words (hen, net, leg, red) before moving to the next lesson.",
+      "standards": ["RF.K.3.b", "RF.K.2.d"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction. Pass on two different days before relying on it."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f07-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Short e: Egg Words",
+        "instructions_parent": "Read each line to your child. For the trace row, they say /e/ each time they write e. For the sound boxes, say the picture's name slowly; they write one letter in each box. For the circle row, name each picture and they circle the ones with /e/ in the middle. For the last item, they read the sentence themselves, then draw it.",
+        "items": [
+          {
+            "type": "trace-write",
+            "glyphs": ["e", "e", "e", "e"],
+            "prompt": "Trace and write e. Say /e/ each time."
+          },
+          {"type": "word-boxes", "picture": "hen", "boxes": 3},
+          {"type": "word-boxes", "picture": "bed", "boxes": 3},
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the pictures with /e/ in the middle.",
+            "pictures": ["net", "pig", "jet", "cup", "leg"]
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Read the word. Draw a line to its picture.",
+            "left": ["pen", "web", "ten"],
+            "right": ["pic:ten", "pic:pen", "pic:web"]
+          },
+          {
+            "type": "read-sentence",
+            "sentence": "The hen is in a red bed.",
+            "prompt": "Read it. Draw it."
+          }
+        ]
+      }
+    ],
+    "manipulatives": [
+      "k3-pr-letter-tiles",
+      "k3-pr-sound-boxes",
+      "k3-pr-picture-cards",
+      "k3-pr-word-cards",
+      "k3-pr-alphabet-chart"
+    ]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Look at the middle letter. Read the word and tap its picture.",
+        "word": "hut",
+        "options": [{"picture": "hat"}, {"picture": "hot"}, {"picture": "hut"}],
+        "answer": 2,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Look at the middle letter. Read the word and tap its picture.",
+        "word": "cup",
+        "options": [{"picture": "cap"}, {"picture": "cup"}, {"picture": "cat"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to the middle sound. Tap the picture with /e/. Which one has /e/ in the middle? Tap the picture with /e/ in the middle.",
+        "options": [{"picture": "hen"}, {"picture": "hat"}, {"picture": "pig"}],
+        "answer": 0,
+        "phoneme": "e",
+        "hints": [
+          "Say each picture name like a stretchy snake. What sound is in the middle?",
+          "Which picture has the same middle sound as the one you heard?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one has /e/ in the middle? Tap the picture with /e/ in the middle.",
+        "options": [{"picture": "pot"}, {"picture": "bed"}, {"picture": "bug"}],
+        "answer": 1,
+        "phoneme": "e",
+        "hints": [
+          "Say each picture name like a stretchy snake. What sound is in the middle?",
+          "Which picture has the same middle sound as the one you heard?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one has /e/ in the middle? Tap the picture with /e/ in the middle.",
+        "options": [{"picture": "pin"}, {"picture": "cup"}, {"picture": "net"}],
+        "answer": 2,
+        "phoneme": "e",
+        "hints": [
+          "Say each picture name like a stretchy snake. What sound is in the middle?",
+          "Which picture has the same middle sound as the one you heard?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one has /e/ in the middle? Tap the picture with /e/ in the middle.",
+        "options": [{"picture": "leg"}, {"picture": "log"}, {"picture": "lid"}],
+        "answer": 0,
+        "phoneme": "e",
+        "hints": [
+          "Say each picture name like a stretchy snake. What sound is in the middle?",
+          "Which picture has the same middle sound as the one you heard?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the sounds. Slide them together. Tap the picture.",
+        "parts": ["h", "e", "n"],
+        "options": [{"picture": "hen"}, {"picture": "hat"}, {"picture": "pen"}],
+        "answer": 0,
+        "hints": [
+          "Listen again. What sound do you hear first? Which pictures start that way?",
+          "Now say the sounds faster and faster, with no stops. Which word do they make?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the sounds. Slide them together. Tap the picture.",
+        "parts": ["j", "e", "t"],
+        "options": [{"picture": "net"}, {"picture": "jet"}, {"picture": "jam"}],
+        "answer": 1,
+        "hints": [
+          "Listen again. What sound do you hear first? Which pictures start that way?",
+          "Now say the sounds faster and faster, with no stops. Which word do they make?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the sounds. Slide them together. Tap the picture.",
+        "parts": ["w", "e", "b"],
+        "options": [{"picture": "web"}, {"picture": "bed"}, {"picture": "wig"}],
+        "answer": 0,
+        "hints": [
+          "Listen again. What sound do you hear first? Which pictures start that way?",
+          "Now say the sounds faster and faster, with no stops. Which word do they make?"
+        ]
+      },
+      {
+        "type": "blend",
+        "say": "Listen to the sounds. Slide them together. Tap the picture.",
+        "parts": ["t", "e", "n"],
+        "options": [{"picture": "pen"}, {"picture": "tub"}, {"picture": "ten"}],
+        "answer": 2,
+        "hints": [
+          "Listen again. What sound do you hear first? Which pictures start that way?",
+          "Now say the sounds faster and faster, with no stops. Which word do they make?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Say the word. Put a letter for each sound. Make the word hen.",
+        "word": "hen",
+        "letters": ["h", "e", "n", "i"],
+        "hints": [
+          "Say hen slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of hen? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word red.",
+        "word": "red",
+        "letters": ["r", "e", "d", "a"],
+        "hints": [
+          "Say red slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of red? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word jet.",
+        "word": "jet",
+        "letters": ["j", "e", "t", "u", "g"],
+        "hints": [
+          "Say jet slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of jet? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Then tap its picture.",
+        "word": "bed",
+        "options": [{"picture": "bed"}, {"picture": "bat"}, {"picture": "bug"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Then tap its picture.",
+        "word": "pen",
+        "options": [{"picture": "pin"}, {"picture": "pen"}, {"picture": "pan"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Then tap its picture.",
+        "word": "net",
+        "options": [{"picture": "nut"}, {"picture": "net"}, {"picture": "ten"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Quick check: read the word. Tap its picture.",
+        "word": "leg",
+        "options": [{"picture": "leg"}, {"picture": "log"}, {"picture": "egg"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Quick check: read the word. Tap its picture.",
+        "word": "vet",
+        "options": [{"picture": "van"}, {"picture": "web"}, {"picture": "vet"}],
+        "answer": 2,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Egg Hunt: Hide a word card in each egg around the room. Your child finds an egg, opens it, reads the word, and acts it out or points to the real thing (point to their leg, lie on the bed). Then they hide them for you, and you read them, making one mistake on purpose for them to catch."
+      }
+    ]
+  }
+}

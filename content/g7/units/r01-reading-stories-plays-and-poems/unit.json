@@ -1,0 +1,290 @@
+{
+  "id": "g7-r01",
+  "number": 30,
+  "title": "Reading stories, plays and poems",
+  "theme": "Citing several pieces of evidence for an analysis of what a story says outright and what it suggests, how a theme develops from beginning to end and objective summaries, how setting, characters and plot shape each other, figurative and connotative meanings and the effect of rhyme, alliteration and other repeated sounds, how a soliloquy and a sonnet's form add to meaning, how an author contrasts two narrators' points of view, comparing a written story with its film version, and comparing historical fiction with a historical account of the same event.",
+  "lessons": [
+    "g7-r01-l01",
+    "g7-r01-l02",
+    "g7-r01-l03",
+    "g7-r01-l04",
+    "g7-r01-l05",
+    "g7-r01-l06",
+    "g7-r01-l07"
+  ],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g7-r01-check-01",
+      "prompt": "Read The Warm Wednesday together. Ask: 'Rosa never says outright that she is afraid of the tank. What is your inference? Cite at least three pieces of evidence from different parts of the story.'",
+      "lookFor": "She is afraid the tank will break. At least three cited pieces, quoted or closely paraphrased, such as: she walks past it \"the way you walk past a dog that might bite\"; \"Things that leak are broken\"; \"They painted it brown so nobody would notice\"; she hears it groan \"like an old ship\" at night; she brings up Mr. Caruso's complaint.",
+      "ifNotYet": "Revisit g7-r01-l01. After each chapter you read together this week, ask for one inference and three pieces of evidence from the beginning, the middle and the end, and have your child say what each piece adds. Then redo this standard's items on a new day.",
+      "standards": [
+        "RL.7.1"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g7-r01-l01",
+        "g7-r01-l03"
+      ]
+    },
+    {
+      "id": "g7-r01-check-02",
+      "prompt": "Ask: 'How does the setting shape what happens in The Warm Wednesday? Name at least two parts of the setting and what they cause.'",
+      "lookFor": "Any two parts of the setting with their effects: the tank stands in a crowded neighborhood, so the wave hits homes, a wagon, a horse and the elevated railway; the unusually warm day brings people outdoors; it bursts at lunchtime when people are in the streets; the leaks and groaning give Rosa her warning; in a working neighborhood Papa believes it isn't the business of \"people like them\" to question the company, so the warnings are ignored.",
+      "ifNotYet": "Revisit g7-r01-l03. Draw a story web for a book or movie this week and ask 'Would this event happen anywhere else? What about the place caused it?' Then redo this standard's items on a new day.",
+      "standards": [
+        "RL.7.3"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g7-r01-l03"
+      ]
+    },
+    {
+      "id": "g7-r01-check-03",
+      "prompt": "Ask: 'In Part 2, the bursting rivets sound like a machine gun, and the tank split open like a paper bag. What do these comparisons mean, and how do the sounds in paragraphs 12 and 13 affect the scene?'",
+      "lookFor": "The rivets pop fast and loud like gunfire, which feels violent and terrifying; a steel tank tearing like a paper bag shows how suddenly and easily it failed. The sounds build from the sharp tat-tat-tat-tat to \"a groan\" to \"a roar,\" so the reader hears the disaster grow.",
+      "ifNotYet": "Revisit g7-r01-l04. Read a short poem or song aloud each day this week, find one comparison and one repeated sound, and ask 'What does it mean? What does it sound like? How does it make this part feel?' Then redo this standard's items on a new day.",
+      "standards": [
+        "RL.7.4"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g7-r01-l04"
+      ]
+    },
+    {
+      "id": "g7-r01-check-04",
+      "prompt": "Ask: 'What is a theme of The Warm Wednesday? Say it as a full sentence and show how it develops from the beginning to the end.'",
+      "lookFor": "A full-sentence theme, such as \"Warning signs should be taken seriously, even when people in charge say everything is fine.\" Development: at the beginning Rosa notices the leaks and the groaning but Papa says \"Then it's fine\" and Mr. Caruso is ignored; in the middle the tank bursts; at the end Rosa writes to the newspaper, Papa joins her (\"I heard it too\") and Aldo always \"went and looked for himself.\"",
+      "ifNotYet": "Revisit g7-r01-l02. After each story or show this week, fill a beginning, middle and end tracker for its theme together. Then redo this standard's items on a new day.",
+      "standards": [
+        "RL.7.2"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g7-r01-l02",
+        "g7-r01-l07"
+      ]
+    },
+    {
+      "id": "g7-r01-check-05",
+      "prompt": "Ask: 'How does the author contrast Aldo's and Rosa's points of view about the tank? Use their words.'",
+      "lookFor": "Aldo thinks it is \"the most wonderful thing\" in the neighborhood and that it is \"sweating\"; the drips are candy. Rosa walks past it like a dog \"that might bite,\" says \"Things that leak are broken\" and hears it groan \"like an old ship.\" The author gives them the same facts (the leaks, the brown paint) and has them read the facts in opposite ways, even in the same exchange (\"So nobody would see the drips.\" \"That's what I said.\").",
+      "ifNotYet": "Revisit g7-r01-l06. Tell a small family moment from two people's points of view this week and chart what each one notices and believes. Then redo this standard's items on a new day.",
+      "standards": [
+        "RL.7.6"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g7-r01-l06"
+      ]
+    },
+    {
+      "id": "g7-r01-check-06",
+      "prompt": "Have your child read the sonnet January Thaw, 1919 aloud. Ask: 'How is this sonnet built, and where does it turn? How does the structure add to its meaning?'",
+      "lookFor": "Fourteen lines: three quatrains and a couplet, rhyming ABAB CDCD EFEF GG. Lines 1 to 8 show a warm, happy day and the leaking sweetness; line 9 turns with \"Then came the crack\"; lines 9 to 12 show the disaster; the couplet gives the lesson, \"some leaks are paid for later, not in money.\" The calm opening makes the turn more shocking, and the couplet states what the poem means.",
+      "ifNotYet": "Revisit g7-r01-l05. Cut a sonnet into its lines and rebuild it by its rhymes, then ask 'Where does it turn? What does the couplet decide?' Then redo this standard's items on a new day.",
+      "standards": [
+        "RL.7.5"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g7-r01-l05"
+      ]
+    },
+    {
+      "id": "g7-r01-check-07",
+      "prompt": "Ask your child to read Part 1 of The Warm Wednesday aloud.",
+      "lookFor": "Reads Part 1 on their own with help on no more than three words, pauses at the ends of sentences and sets apart Aldo's eager voice, Rosa's flat warnings and Papa's dismissive lines.",
+      "ifNotYet": "Revisit g7-r01-l01 and g7-r01-l04. Take turns reading paragraphs of a chapter book every day this week, then let your child read a whole page alone. Then redo this standard's items on a new day.",
+      "standards": [
+        "RL.7.10"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g7-r01-l01",
+        "g7-r01-l04"
+      ]
+    },
+    {
+      "id": "g7-r01-check-08",
+      "prompt": "Ask: 'What does the story say outright about the weather on January 15, and what can you infer about why the author included it? Cite evidence for both.'",
+      "lookFor": "Said outright, with evidence: last week the harbor \"froze at the edges\"; today the air was \"soft and damp, almost like spring\"; people had their coats open; it was \"forty-three degrees\" by noon. An inference backed by evidence, such as: the warmth is part of what goes wrong with the tank, or it shows how normal and happy the day seemed (\"laughing at the weather\") right before the disaster.",
+      "ifNotYet": "Revisit g7-r01-l01. With a chapter you read together this week, ask one question the text answers outright and one it only suggests, and have your child cite two pieces of evidence for each. Then redo this standard's items on a new day.",
+      "standards": [
+        "RL.7.1"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g7-r01-l01",
+        "g7-r01-l03"
+      ]
+    },
+    {
+      "id": "g7-r01-check-09",
+      "prompt": "Ask: 'How do the events of The Warm Wednesday change Aldo and Papa? Cite evidence from before and after.'",
+      "lookFor": "Aldo: before, he loves the tank and licks the drips; after, he \"never ate molasses again\" and \"went and looked for himself\" whenever someone said a thing was fine. Papa: before, \"Then it's fine\" and it isn't the business of \"people like them\"; after, he sits beside Rosa and says \"Tell them about the sound it made at night. I heard it too.\"",
+      "ifNotYet": "Revisit g7-r01-l03. Fill a before and after chart for two characters in a book this week, with one quote in each box, and ask 'Which event caused the change?' Then redo this standard's items on a new day.",
+      "standards": [
+        "RL.7.3"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g7-r01-l03"
+      ]
+    },
+    {
+      "id": "g7-r01-check-10",
+      "prompt": "Ask: 'In lines 9 to 11 of January Thaw, 1919, which sounds repeat, and what effect do they have?'",
+      "lookFor": "The r sounds in \"rivets' rattling roar,\" the b sounds in \"black that buried\" and the s sounds in \"sweetness swallowed stable, shop and shore.\" The hard r and b sounds feel loud and violent like the crash; the s sounds hiss and slide like the thick wave swallowing everything.",
+      "ifNotYet": "Revisit g7-r01-l04. Read a stanza of a poem aloud slowly each day this week, mark the repeated sounds and ask 'What does that sound remind you of?' Then redo this standard's items on a new day.",
+      "standards": [
+        "RL.7.4"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g7-r01-l04"
+      ]
+    },
+    {
+      "id": "g7-r01-check-11",
+      "prompt": "Ask: 'Summarize The Warm Wednesday in five or six sentences, with no opinions.'",
+      "lookFor": "The key events in order: Aldo loves the leaking molasses tank but Rosa fears it and Papa trusts the company; on a warm January day in 1919 the tank bursts and a wave floods the streets; Rosa pulls Aldo up a stairway; twenty-one people die and sailors help rescue people; Rosa writes to the newspaper and Papa joins her. No opinion words such as foolish, brave or terrible.",
+      "ifNotYet": "Revisit g7-r01-l02. Summarize a chapter each day this week in five sentences and circle any opinion words together. Then redo this standard's items on a new day.",
+      "standards": [
+        "RL.7.2"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g7-r01-l02",
+        "g7-r01-l07"
+      ]
+    },
+    {
+      "id": "g7-r01-check-12",
+      "prompt": "Have your child read Part 2 of The Warm Wednesday silently. Then perform the radio reading as described in How to run the check. Ask: 'What did the radio version do with sound and timing that the page left to you? What did the page give you that the radio version couldn't?'",
+      "lookFor": "Specific comparisons, such as the spoon on the pot making the rivets frightening, the long hum and the crumpled bag, the rush of the fast reading in paragraph 14, the slow steps in paragraph 16 and the long silence; and that the page lets a reader picture details like the \"black and shining\" wave at their own pace and reread. Your child notices that whoever makes an audio version makes choices about sound and timing.",
+      "ifNotYet": "Revisit g7-r01-l06. Listen to a few minutes of an audiobook or radio drama of a story you've read together this week and ask 'What did the sound add? What did it decide for you?' Then redo this standard's items on a new day.",
+      "standards": [
+        "RL.7.7"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g7-r01-l06"
+      ]
+    },
+    {
+      "id": "g7-r01-check-13",
+      "prompt": "Read the scene Rosa Alone together, with your child reading Rosa. Ask: 'Why does the playwright show Rosa's worry as a soliloquy? What does it add to the story?'",
+      "lookFor": "Alone, Rosa says what she can't say to anyone: nobody listens, the tank sounds like \"a ship\" before it sinks, and she feels powerless (\"A girl from Commercial Street?\"). Only the audience hears her, and the audience knows the tank bursts the next day, so her repeated \"Tomorrow\" is painful (dramatic irony). The creak that goes on in the dark after she leaves shows the danger she can't stop.",
+      "ifNotYet": "Revisit g7-r01-l05. Perform a soliloquy from this unit, then the same lines as a conversation, and ask 'What does the audience know when the character is alone?' Then redo this standard's items on a new day.",
+      "standards": [
+        "RL.7.5"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g7-r01-l05"
+      ]
+    },
+    {
+      "id": "g7-r01-check-14",
+      "prompt": "Ask: 'How does the author develop Papa's point of view, and how does it contrast with Rosa's?'",
+      "lookFor": "Papa trusts the company and believes people like them shouldn't question it (\"the company men knew their business,\" \"Then it's fine\"). Rosa trusts her own eyes and ears: the leaks, the brown paint, the groaning. At the end the author shows Papa's view shifting: he starts \"People like us don't...\" and stops, looks at her stained hands and admits \"I heard it too.\"",
+      "ifNotYet": "Revisit g7-r01-l06. When two characters disagree in a book this week, ask 'What does each one believe? Which words show it? Does either one change?' Then redo this standard's items on a new day.",
+      "standards": [
+        "RL.7.6"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g7-r01-l06"
+      ]
+    },
+    {
+      "id": "g7-r01-check-15",
+      "prompt": "Have your child read the historical account The Great Molasses Flood aloud. Ask: 'Which parts of The Warm Wednesday did the author take from history? Cite both texts.'",
+      "lookFor": "At least three details matched in both texts, such as: the date and place; the warm day after bitter cold; the tank's size and contents; the sound \"like a machine gun\" from the rivets; the wave and the damage to the elevated railway, people and horses; twenty-one killed and about 150 hurt; sailors helping rescue people; the leaks, the brown paint and neighbors collecting the molasses.",
+      "ifNotYet": "Revisit g7-r01-l07. Pair a historical fiction book or movie with an encyclopedia article on the same event this week and fill the Kept column together. Then redo this standard's items on a new day.",
+      "standards": [
+        "RL.7.9"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g7-r01-l07"
+      ]
+    },
+    {
+      "id": "g7-r01-check-16",
+      "prompt": "Read the film shot list together. Ask: 'How do the camera, sound and lighting choices in the film version create effects, and how is that different from the written story?'",
+      "lookFor": "Specific techniques with effects, such as: the cheerful music and sunny wide shot make the start feel safe, so the sudden silence in shot 2 is frightening; the loud rivets and quick cuts make the burst feel fast and chaotic; the low angle makes the wave tower and block the sun; slow motion and silence focus on Rosa running toward danger. The written story gives thoughts and background (Rosa's warnings, Papa's beliefs, what Aldo learned later) that the film shows only through pictures and sound.",
+      "ifNotYet": "Revisit g7-r01-l06. Watch a scene from a movie made from a book you know this week and name one camera angle, one sound and one lighting choice, with the feeling each creates. Then redo this standard's items on a new day.",
+      "standards": [
+        "RL.7.7"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g7-r01-l06"
+      ]
+    },
+    {
+      "id": "g7-r01-check-17",
+      "prompt": "Ask: 'What did the author of The Warm Wednesday change or invent, and why?'",
+      "lookFor": "Invented: Aldo, Rosa, Papa, Mr. Caruso, the escape up the stairs and Rosa's letter. Changed: in the story the warning comes from a neighbor, Mr. Caruso, and from Rosa, while the account says a worker complained; the story ends with a family writing to a newspaper, while the account says change came through a court case. Why: to show the disaster through one family's eyes and to build the theme that warnings should be heard.",
+      "ifNotYet": "Revisit g7-r01-l07. Fill the Changed and Invented columns for a historical fiction book or movie this week and ask 'Why might the author have done that?' Then redo this standard's items on a new day.",
+      "standards": [
+        "RL.7.9"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g7-r01-l07"
+      ]
+    },
+    {
+      "id": "g7-r01-check-18",
+      "prompt": "Ask your child to read the sonnet January Thaw, 1919 aloud.",
+      "lookFor": "Reads all fourteen lines on their own with help on no more than two words, keeps a steady beat, changes tone at line 9 and gives the couplet weight.",
+      "ifNotYet": "Revisit g7-r01-l01 and g7-r01-l04. Echo read a short poem each day this week: you read a few lines, your child reads them back, then your child reads the whole poem alone. Then redo this standard's items on a new day.",
+      "standards": [
+        "RL.7.10"
+      ],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": [
+        "g7-r01-l01",
+        "g7-r01-l04"
+      ]
+    },
+    {
+      "id": "g7-r01-check-m1",
+      "prompt": "Ask: 'How do the sounds of January Thaw, 1919 work together with its sonnet structure, especially at the turn and in the couplet?'",
+      "lookFor": "The first eight lines use soft, gentle sounds and images (\"soft as early spring,\" \"weeping sweetness,\" \"laughing, one by one\"), so the turn at line 9 hits hard with harsh, repeated sounds (\"crack,\" \"rivets' rattling roar,\" \"black that buried\"), and the s sounds of line 11 hiss like the wave. The couplet's rhyme (honey, money) snaps shut on the lesson, and honey brings back the opening's sweetness as a warning. Sound and structure turn together.",
+      "ifNotYet": "Revisit g7-r01-l04 and g7-r01-l05. With a sonnet or a song this week, find where it turns and ask 'How do the sounds change there?' Play this for about a week, then try the mixed item again on a new day.",
+      "standards": [
+        "RL.7.4",
+        "RL.7.5"
+      ],
+      "lessons": [
+        "g7-r01-l04",
+        "g7-r01-l05"
+      ]
+    },
+    {
+      "id": "g7-r01-check-m2",
+      "prompt": "Ask: 'How does the setting of The Warm Wednesday shape the different points of view of Aldo, Rosa and Papa?'",
+      "lookFor": "The tank looms over the neighborhood, so each character has a view of it shaped by their place in that setting: to Aldo, a kid in a poor neighborhood, its leaks are free candy; Rosa hears its groaning from her bedroom window and sees the brown paint as a cover-up; Papa, a dock worker, believes it isn't the place of \"people like them\" to question the company. The warm day makes the tank leak more, which delights Aldo and alarms Rosa. After the disaster wrecks the street, Papa's view changes to match Rosa's.",
+      "ifNotYet": "Revisit g7-r01-l03 and g7-r01-l06. When characters in a book disagree this week, ask 'How does where each one lives or works shape what they see?' Play this for about a week, then try the mixed item again on a new day.",
+      "standards": [
+        "RL.7.3",
+        "RL.7.6"
+      ],
+      "lessons": [
+        "g7-r01-l03",
+        "g7-r01-l06"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "g8-m03",
+  "number": 3,
+  "title": "Proportional relationships, lines and slope",
+  "theme": "Graph proportional relationships and read the unit rate as the slope, compare two proportional relationships shown in different ways, use similar slope triangles to explain why a line has the same slope everywhere, and derive the equations y = mx and y = mx + b, with grid paper, a ruler, paper triangles, a timer and real rates such as drones, pumps, rain gauges and runners.",
+  "lessons": ["g8-m03-l01", "g8-m03-l02", "g8-m03-l03", "g8-m03-l04", "g8-m03-l05"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g8-m03-check-01",
+      "prompt": "Say: 'A leaky tap drips 0.4 liters of water every hour. Graph the liters against the hours, from 0 to 10 hours. What is the slope of your line, and where can you see it on the graph?'",
+      "lookFor": "A straight line from (0, 0) through (5, 2) and (10, 4). The slope is 0.4: the line rises 0.4 for every 1 it runs, or 2 for every 5. It means 0.4 liters per hour, the unit rate. Your child names the units.",
+      "ifNotYet": "Revisit g8-m03-l01. Make a table with rows for 0, 1, 5 and 10 hours, plot it, and draw a run-and-rise staircase under the line. Graph one rate a day for a week, then ask again.",
+      "standards": ["8.EE.B.5"],
+      "lessons": ["g8-m03-l01"]
+    },
+    {
+      "id": "g8-m03-check-02",
+      "prompt": "On grid paper with all four quadrants, draw the line through (−1, 4) and (3, −4). Say: 'Draw two different slope triangles on this line and find the slope from each. Why do they agree?'",
+      "lookFor": "The slope is −2 from every triangle: for example (−1, 4) to (1, 0) has a run of 2 and a rise of −4, and (−1, 4) to (3, −4) has a run of 4 and a rise of −8. The triangles are similar (a right angle and the same angle where they meet the line), so the rise ÷ run is the same.",
+      "ifNotYet": "Revisit g8-m03-l03. Trace the run with one colored pencil and the rise with another, saying 'down' for a negative rise. Cut out the two triangles and stack them. Find one slope from two triangles a day for a week, then ask again.",
+      "standards": ["8.EE.B.6"],
+      "lessons": ["g8-m03-l03"]
+    },
+    {
+      "id": "g8-m03-check-03",
+      "prompt": "Draw a line from (0, 0) through (2, 150), with hours on the x-axis and miles on the y-axis. Say: 'This graph shows Train A. Train B travels d = 80t, with d in miles and t in hours. Which train is faster, and by how many miles per hour?'",
+      "lookFor": "Train A's slope is 150 ÷ 2 = 75 miles per hour. Train B's is 80 miles per hour. Train B is faster by 5 miles per hour.",
+      "ifNotYet": "Revisit g8-m03-l02. Write 'miles per hour' under each train before finding its rate, and find the graph's rate from the point at x = 1. Compare one graph and one equation a day for a week, then ask again.",
+      "standards": ["8.EE.B.5"],
+      "lessons": ["g8-m03-l02"]
+    },
+    {
+      "id": "g8-m03-check-04",
+      "prompt": "Draw a line through (0, 0) and (6, 4). Say: 'Write the equation of this line. Is the point (15, 10) on it? Use a slope triangle from (0, 0) to explain.'",
+      "lookFor": "y = (2/3)x. Yes: (2/3) × 15 = 10. The slope triangle from (0, 0) to (15, 10) has a rise of 10 and a run of 15, and 10 ÷ 15 = 2/3, the same slope as the triangle to (6, 4).",
+      "ifNotYet": "Revisit g8-m03-l04. Use the frame 'rise y, run x, so y ÷ x = m' for every point, then test points by multiplying x by m. Write one equation from a graph a day for a week, then ask again.",
+      "standards": ["8.EE.B.6"],
+      "lessons": ["g8-m03-l04"]
+    },
+    {
+      "id": "g8-m03-check-05",
+      "prompt": "Draw the line through (0, 4) and (2, 1). Say: 'What is its slope, where does it cross the y-axis, and what is its equation?'",
+      "lookFor": "The slope is (1 − 4) ÷ 2 = −3/2, or −1.5. It crosses the y-axis at (0, 4), so b = 4. The equation is y = −1.5x + 4.",
+      "ifNotYet": "Revisit g8-m03-l05. Circle the point where the line crosses the y-axis first, then draw one slope triangle from it. Write one equation from a graph a day for a week, then ask again.",
+      "standards": ["8.EE.B.6"],
+      "lessons": ["g8-m03-l05"]
+    },
+    {
+      "id": "g8-m03-check-06",
+      "prompt": "Write a table: x 3, 6 and y 9, 18. Say: 'Graph this table and the equation y = 4x on the same grid. Which line is steeper? Which has the greater unit rate? How do you know before you draw?'",
+      "lookFor": "Both lines go through (0, 0). The table's slope is 9 ÷ 3 = 3 and the equation's is 4, so y = 4x is steeper and has the greater unit rate. Your child explains that on the same grid the greater slope makes the steeper line.",
+      "ifNotYet": "Revisit g8-m03-l01. Find the rise for a run of 1 on each line and mark it with a colored staircase. Compare two lines a day for a week, then ask again.",
+      "standards": ["8.EE.B.5", "MP4"],
+      "lessons": ["g8-m03-l01"]
+    },
+    {
+      "id": "g8-m03-check-07",
+      "prompt": "Say: 'Drone A climbs 90 meters every minute. Drone B's height is shown by a line from (0, 0) through (10, 18), with seconds on the x-axis and meters on the y-axis. Which drone climbs faster? Convince me.'",
+      "lookFor": "Drone B. Its slope is 18 ÷ 10 = 1.8 meters per second, which is 1.8 × 60 = 108 meters per minute, more than 90. Or Drone A climbs 90 ÷ 60 = 1.5 meters per second, less than 1.8. Your child changes to the same units before comparing.",
+      "ifNotYet": "Revisit g8-m03-l02. Write both rates with their units side by side and ask 'Are these the same units?' before comparing. Compare one pair with mixed units a day for a week, then ask again.",
+      "standards": ["8.EE.B.5", "MP3"],
+      "lessons": ["g8-m03-l02"]
+    },
+    {
+      "id": "g8-m03-check-08",
+      "prompt": "Draw the line through (0, 1) and (2, 4). Draw a slope triangle from (0, 1) to (2, 4) and another from (2, 4) to (6, 10). Say: 'Find the slope from each triangle. Why must they agree? Use the word similar.'",
+      "lookFor": "Both give 3/2: a rise of 3 for a run of 2, and a rise of 6 for a run of 4. The triangles are similar: each has a right angle, and each meets the line at the same angle because their horizontal sides are parallel. The big one is a scaled copy of the small one (scale factor 2), so rise ÷ run is the same.",
+      "ifNotYet": "Revisit g8-m03-l03. Cut both triangles out of grid paper and lay the small one on the big one, matching the corners where the line meets the flat side. Explain one pair of triangles a day for a week, then ask again.",
+      "standards": ["8.EE.B.6", "MP3"],
+      "lessons": ["g8-m03-l03"]
+    },
+    {
+      "id": "g8-m03-check-09",
+      "prompt": "Say: 'A line goes through (0, 0) and has a slope of 5. Explain why every point (x, y) on it makes y = 5x true. Is (−3, −15) on the line?'",
+      "lookFor": "A slope triangle from (0, 0) to any point (x, y) on the line has a rise of y and a run of x, so y ÷ x = 5, which means y = 5x. Yes, (−3, −15) is on it, because 5 × (−3) = −15.",
+      "ifNotYet": "Revisit g8-m03-l04. Draw the slope triangle to a point with real numbers, such as (2, 10), then to a point labeled (x, y), and say the same sentence for both. Do one line a day for a week, then ask again.",
+      "standards": ["8.EE.B.6", "MP8"],
+      "lessons": ["g8-m03-l04"]
+    },
+    {
+      "id": "g8-m03-check-10",
+      "prompt": "Draw the line through (0, −2) and (4, 6). Say: 'Leah says this line is y = 2x + 2. Is Leah right? Convince her.'",
+      "lookFor": "No. The slope is (6 − (−2)) ÷ 4 = 8 ÷ 4 = 2, but the line crosses the y-axis at (0, −2), so it is y = 2x − 2. Your child may test a point: y = 2x + 2 gives 10 at x = 4, not 6.",
+      "ifNotYet": "Revisit g8-m03-l05. Read b straight off the graph where x is 0, with its sign, before finding the slope. Test every equation on one more point. Check one equation a day for a week, then ask again.",
+      "standards": ["8.EE.B.6", "MP3"],
+      "lessons": ["g8-m03-l05"]
+    },
+    {
+      "id": "g8-m03-check-m1",
+      "prompt": "Say: 'A scooter travels 3 kilometers every 10 minutes at a steady speed. Graph distance against minutes. Find the slope, write the equation of the line, and explain the equation with a slope triangle from (0, 0). How far does the scooter go in 45 minutes?'",
+      "lookFor": "A line from (0, 0) through (10, 3) and (20, 6). The slope is 3 ÷ 10 = 0.3 kilometers per minute. The equation is y = 0.3x, because a slope triangle from (0, 0) to (x, y) has y ÷ x = 0.3. In 45 minutes it goes 0.3 × 45 = 13.5 kilometers.",
+      "ifNotYet": "Revisit g8-m03-l01 and g8-m03-l04. For a week, graph one steady rate a day, read its slope as the unit rate, then write its y = mx equation and use it for a new time. Then try the item again.",
+      "standards": ["8.EE.B.5", "8.EE.B.6", "MP4"],
+      "lessons": ["g8-m03-l01", "g8-m03-l04"]
+    },
+    {
+      "id": "g8-m03-check-m2",
+      "prompt": "Draw a line from (0, 0) through (4, 30), with minutes on the x-axis and liters on the y-axis. Say: 'This shows Hose A filling a barrel. Hose B fills a barrel by y = 6x. Which hose is faster? Now Hose B's barrel already has 9 liters in it when it starts. Write the new equation for Hose B and explain why its slope stays the same. After 6 minutes, which barrel has more water?'",
+      "lookFor": "Hose A is faster: 30 ÷ 4 = 7.5 liters per minute against 6. Hose B's new line is y = 6x + 9: it crosses the y-axis at (0, 9), and a slope triangle from (0, 9) still rises 6 for every 1 minute. After 6 minutes Hose A has 7.5 × 6 = 45 liters and Hose B has 6 × 6 + 9 = 45 liters: the same.",
+      "ifNotYet": "Revisit g8-m03-l02 and g8-m03-l05. For a week, compare one pair of rates a day, then give the slower one a head start and write its y = mx + b equation. Then try the item again.",
+      "standards": ["8.EE.B.5", "8.EE.B.6", "MP2"],
+      "lessons": ["g8-m03-l02", "g8-m03-l05"]
+    }
+  ]
+}

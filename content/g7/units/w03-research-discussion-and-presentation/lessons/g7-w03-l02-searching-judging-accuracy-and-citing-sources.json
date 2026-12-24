@@ -1,0 +1,178 @@
+{
+  "id": "g7-w03-l02",
+  "order": 2,
+  "title": "Searching, judging accuracy and citing sources",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.7.8"],
+  "objective": "Your child gathers information from print and digital sources using search terms that are specific and effective, then judges each source twice: its credibility (who wrote it, why and when) and its accuracy (whether its facts hold up against other good sources). They quote and paraphrase others' data and conclusions without plagiarizing, and cite every source in a standard format, with in-text citations and a Works Cited list.",
+  "objectiveChild": "I can search with strong terms, judge whether a source is credible and accurate, use other people's words and data honestly, and cite my sources in a standard format.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The four sources about the Great Stink in this lesson, copied or printed and cut apart",
+    "Sticky notes",
+    "Index cards",
+    "Scissors",
+    "A card with the citation patterns",
+    "Lined paper",
+    "A pencil",
+    "Your child's question log from lesson 1",
+    "A computer or tablet for searches you do together"
+  ],
+  "vocabulary": [
+    {"word": "search terms", "meaning": "The words you type into a search engine or library catalog; specific names, places, dates and key nouns work best."},
+    {"word": "credible", "meaning": "Worth trusting because of who wrote it, why and when: an expert or careful publisher with no reason to mislead."},
+    {"word": "accurate", "meaning": "Correct in its facts, which you check against other good sources."},
+    {"word": "patchwriting", "meaning": "Keeping someone else's sentence and swapping a few words; it is plagiarism even with a citation."},
+    {"word": "in-text citation", "meaning": "A short note in your sentence or in parentheses, such as (Adeyemi 112), that tells the reader which source a fact came from."},
+    {"word": "Works Cited", "meaning": "The list at the end of your writing that gives full information for every source, in a standard format and in alphabetical order."},
+    {"word": "MLA format", "meaning": "A standard way of writing citations used in many English and history classes."}
+  ],
+  "prerequisites": ["g7-w03-l01", "g6-w03-l02"],
+  "checks": [
+    {
+      "id": "g7-w03-l02-c1",
+      "prompt": "Say: 'You want to find out whether Bazalgette's sewers helped end cholera. Write two strong searches.' Then show the trivia page (Source C) and the Daily Courier article (Source D) and say: 'Judge each one for credibility and for accuracy. Which facts in each would you check, and against what?'",
+      "lookFor": "Searches built from specific names, places, dates and key nouns, such as Bazalgette sewers cholera 1866 or \"Great Stink\" cholera London, with no filler words; Source C judged not credible (no author, written to get clicks) and not accurate (Parliament did not move to Oxford, and Bazalgette did not know germs caused cholera, as Sources A and B show); Source D judged credible (a named reporter, a newspaper, an expert quoted) but with one inaccurate detail (the system opened in 1865 but was not finished until about 1875), caught by checking it against Source A.",
+      "ifNotYet": "Play Search term surgery with two vague searches, then fact-check one claim at a time with the Two-source check activity: find the claim, find it in a second credible source, mark it Confirmed, Contradicted or Can't find.",
+      "standards": ["W.7.8"],
+      "milestone": "Uses effective search terms and judges the credibility and accuracy of each source."
+    },
+    {
+      "id": "g7-w03-l02-c2",
+      "prompt": "Give your child this sentence from page 113 of Thomas Adeyemi's book: 'The sewers were the product of a mistaken theory that happened to produce the right result.' Say: 'Write one honest paraphrase and one honest quotation of this conclusion, each with an in-text citation. Then write the Works Cited entry for the book.'",
+      "lookFor": "A paraphrase in new words and a new sentence (no string of four or more words copied), such as 'Historian Thomas Adeyemi argues that the sewers worked against disease even though their builders were wrong about what caused it (113)'; a quotation of an exact phrase in quotation marks with (Adeyemi 113), or (113) when his name is in the sentence; and the entry: Adeyemi, Thomas. The River and the City: London's Water, 1800 to 1900. Northgate University Press, 2018.",
+      "ifNotYet": "Do the paraphrase move together: read, cover, say it aloud, write what you said, check it word by word. Then fill in the citation card's blanks for the book one part at a time. Play Paraphrase pass twice this week.",
+      "standards": ["W.7.8"],
+      "milestone": "Quotes and paraphrases others' data and conclusions without plagiarizing and follows a standard citation format."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-w03-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Searching, judging accuracy and citing sources",
+        "instructions_parent": "Your child writes each answer on the page; read the items aloud if that helps. Items 7 and 8 use your child's own project from lesson 1; sit beside them for any online search.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Oyelaran typed these searches for a history report and got pages of plumbers and shops. Rewrite each search with stronger terms: (a) \"what happened with the stinky river in england\" (b) \"doctor who found out about cholera\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Source C says Parliament moved to Oxford in 1858. Is that accurate? How do you know?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Is the Daily Courier article credible? Is it completely accurate? Explain the difference.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Ilse put this sentence in a class report. Patchwriting or honest paraphrase? Original: \"Their builders wanted fresher air; what they achieved was cleaner water.\" Version: \"Their creators wanted cleaner air; what they got was fresher water (Adeyemi 113).\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write an honest paraphrase of the sentence in item 4, with an in-text citation.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Rahul is making a poster about cholera for history class. Using Source B, how many fewer Londoners died of cholera in 1866 than in 1848 and 1849? Write the sentence Rahul could use on the poster, with an in-text citation.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "With a grown-up beside you, search for one of your further questions from lesson 1 using two different sets of search terms. Which search found better sources? Why?", "answer": "lines", "lines": 3},
+          {"type": "write", "text": "Judge each source from your own project for credibility and check at least two of its facts for accuracy. Then write a Works Cited list for your project in MLA format, and add in-text citations to your answer from lesson 1.", "lines": 8}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read the four Great Stink sources together before this game. Your child sorts strong and weak search terms, finds the credible source with an inaccurate detail, explains why the trivia page is inaccurate, spots patchwriting that hides behind a citation, puts a Works Cited entry in order and picks the right in-text citation.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Search with strong terms. Judge every source twice: is it credible, and are its facts accurate? Then give credit in a standard format, every time.",
+        "show": {"text": "Search. Credible? Accurate? Quote or paraphrase. Cite."}
+      },
+      {
+        "type": "sort",
+        "say": "Sort each search: strong search terms, or weak?",
+        "bins": [{"text": "Strong"}, {"text": "Weak"}],
+        "items": [
+          {"text": "Bazalgette sewers cholera 1866", "bin": 0},
+          {"text": "\"Great Stink\" 1858 Parliament", "bin": 0},
+          {"text": "John Snow Broad Street pump map", "bin": 0},
+          {"text": "why was london smelly a long time ago", "bin": 1},
+          {"text": "sewers", "bin": 1},
+          {"text": "what is the answer to my history homework", "bin": 1}
+        ],
+        "hints": [
+          "Strong searches use specific names, places, dates and key nouns. Weak ones are vague or full of filler words.",
+          "Look for a person's name, a year or an exact phrase in quotation marks. One-word searches and whole chatty sentences are weak."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which source is credible but has one inaccurate fact?",
+        "options": [
+          {"text": "The trivia page, 10 GROSS Facts About Victorian London"},
+          {"text": "The Daily Courier article, which says the system was completed in 1865"},
+          {"text": "Thomas Adeyemi's book from a university press"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Credible means we can trust who wrote it and why. Accurate means its facts check out. Which source has a named reporter but one date that other sources disagree with?",
+          "The museum page says the system opened in 1865 but work went on for about ten more years. Which source says it was completed in 1865?"
+        ],
+        "praise": "Yes. A credible source can still slip. Checking facts against other good sources catches it."
+      },
+      {
+        "type": "choose",
+        "say": "Why is the trivia page inaccurate, not just weak-looking?",
+        "options": [
+          {"text": "Because it is on the internet."},
+          {"text": "Because it says Parliament moved to Oxford and that Bazalgette knew germs caused cholera, and the museum page and the book show both are false."},
+          {"text": "Because it uses capital letters."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Accuracy is about the facts. Which choice names facts and checks them against other sources?",
+          "Being online or shouting in capitals doesn't make a fact false. What did the credible sources say about germs and about Parliament?"
+        ],
+        "praise": "Exactly. You checked its claims against credible sources, and they failed."
+      },
+      {
+        "type": "choose",
+        "say": "Original from Adeyemi, page 113: The problem had not disappeared; it had moved downstream. Which version is plagiarism, even with a citation?",
+        "options": [
+          {"text": "The problem had not vanished; it had moved down the river (Adeyemi 113)."},
+          {"text": "Adeyemi points out that the sewage was still in the Thames, just farther from the city (113)."},
+          {"text": "As Adeyemi puts it, the problem \"had moved downstream\" (113)."}
+        ],
+        "answer": 0,
+        "hints": [
+          "A citation says where an idea came from, but copied wording still needs quotation marks. Compare each choice with the original, word by word.",
+          "One choice keeps Adeyemi's sentence and swaps two words. Which one?"
+        ],
+        "praise": "Right. Swapping vanished for disappeared is patchwriting. The citation doesn't make copied wording your own."
+      },
+      {
+        "type": "order",
+        "say": "Put this Works Cited entry in MLA order.",
+        "items": [
+          {"text": "Adeyemi, Thomas."},
+          {"text": "The River and the City: London's Water, 1800 to 1900."},
+          {"text": "Northgate University Press,"},
+          {"text": "2018."}
+        ],
+        "hints": [
+          "An MLA entry goes author, title, publisher, date.",
+          "The author comes first, last name then first name. The year comes last."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You used a number from page 112 of Adeyemi's book. Which in-text citation follows MLA format?",
+        "options": [
+          {"text": "(Adeyemi 112)"},
+          {"text": "(Thomas, page one hundred twelve)"},
+          {"text": "(The River and the City, a book)"}
+        ],
+        "answer": 0,
+        "hints": [
+          "An MLA in-text citation gives the author's last name and the page number, with no comma between them.",
+          "Thomas is his first name, and a title alone doesn't give the page. Which choice has a last name and a page?"
+        ],
+        "praise": "Yes. Last name and page number, short enough to fit in a sentence."
+      },
+      {
+        "type": "done",
+        "say": "You searched, fact-checked and cited like a real researcher!",
+        "offscreen": "With a grown-up, search for one question you have using two different sets of search terms, and compare which search found better sources."
+      }
+    ]
+  }
+}

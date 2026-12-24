@@ -1,0 +1,120 @@
+{
+  "id": "g8-s03-l02",
+  "order": 2,
+  "title": "Air masses and fronts",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-ESS2-5"],
+  "objective": "Your child models a cold front with blue ice water and warm red water, and finds the moment a front passed in a table of readings. They collect several days of temperature, pressure, wind and sky for your own town, and use them to write a forecast with reasons.",
+  "objectiveChild": "I can collect weather data and use it to show how moving air masses change the weather.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A clear glass baking dish or plastic shoebox",
+    "Blue ice cubes, made the night before",
+    "Red food coloring and a mug of hot tap water",
+    "White paper",
+    "An outdoor thermometer, or a weather site with past readings",
+    "A notebook and a pencil",
+    "20 coins or chips",
+    "A balloon and string"
+  ],
+  "vocabulary": [
+    { "word": "air mass", "meaning": "A huge body of air with about the same temperature and dampness all through it." },
+    { "word": "front", "meaning": "The boundary where two air masses meet." },
+    { "word": "density", "meaning": "How much matter is packed into a space. Cold air is denser than warm air." },
+    { "word": "air pressure", "meaning": "The push of the air above and around you, measured with a barometer." },
+    { "word": "forecast", "meaning": "A statement of what the weather will probably do, based on data." }
+  ],
+  "prerequisites": ["g8-s03-l01"],
+  "checks": [
+    {
+      "id": "g8-s03-l02-c1",
+      "prompt": "Show your child your own weather notebook. Say: 'Find a time when the air over us changed, or prove that it didn't. Use at least two columns.'",
+      "lookFor": "Points to a time when the temperature, wind or pressure changed together and names the front, or shows that only the daily warming and cooling happened.",
+      "ifNotYet": "Color the rows by temperature and mark each change of wind with a star. Look for rows with both. Add two more days and try again.",
+      "standards": ["MS-ESS2-5"],
+      "milestone": "Collects and reads data to show how moving air masses change the weather."
+    },
+    {
+      "id": "g8-s03-l02-c2",
+      "prompt": "Say: 'Warm, damp air is over us and cold, dry air is coming from the northwest. Tell me the weather for the next 12 hours, and why it will happen.'",
+      "lookFor": "Falling pressure and clouds, heavy rain along the front as the warm air is pushed up, then a wind from the northwest, colder, clearing, with rising pressure.",
+      "ifNotYet": "Make the front in the dish again and stop it halfway. Have your child point to where a house would be before, during and after.",
+      "standards": ["MS-ESS2-5"],
+      "milestone": "Collects and reads data to show how moving air masses change the weather."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-s03-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Air masses and fronts",
+        "instructions_parent": "Check yesterday's forecast first, then put the notebook away. In 5 and 8, ask for evidence from more than one kind of reading.",
+        "items": [
+          { "type": "problem", "text": "What is an air mass? Give two words that describe one that formed over northern Canada in winter.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Which is denser, cold air or warm air? What happens when they meet?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a cold front from the side. Show the cold air, the warm air, the direction it is moving, and where it rains.", "answer": "space", "space": 1.7 },
+          { "type": "problem", "text": "Before a cold front the wind was from the south. Afterward, which direction would you expect it to come from, and what happens to the temperature and the pressure?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Here are readings from one town. What kind of front passed, and how do you know?", "answer": "lines", "lines": 3, "visual": { "kind": "table", "rows": [["Time", "Temperature", "Pressure", "Sky"], ["6 a.m.", "41 degrees", "1019", "clear"], ["Noon", "44 degrees", "1013", "thin high clouds"], ["6 p.m.", "46 degrees", "1008", "steady rain"], ["Midnight", "58 degrees", "1007", "warm and damp"]] } },
+          { "type": "problem", "text": "Why do clouds and rain form along a front?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "It has been the same for four days: sunny, 85 degrees, light wind, pressure hardly changing. What does this tell you about air masses and fronts?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "The pressure where you are has been falling since breakfast, and the wind is from the south. A town 200 miles to your northwest was 70 degrees this morning and is now 45, with a northwest wind. Write a forecast for tonight, with your evidence.", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Two huge bodies of air are about to meet. What happens at the line?", "show": [{ "text": "cold, dry air" }, { "text": "warm, damp air" }] },
+      {
+        "type": "choose",
+        "say": "Cold air meets warm air. Which one goes underneath?",
+        "options": [{ "text": "the warm air" }, { "text": "they mix evenly" }, { "text": "the cold air" }],
+        "answer": 2,
+        "hints": ["Which one is denser?", "Think of the blue water creeping along the bottom of the dish."]
+      },
+      {
+        "type": "sort",
+        "say": "A cold front is passing. What comes before it, and what comes after?",
+        "bins": [{ "text": "Before" }, { "text": "After" }],
+        "items": [
+          { "text": "wind from the south", "bin": 0 },
+          { "text": "wind from the northwest", "bin": 1 },
+          { "text": "pressure falling", "bin": 0 },
+          { "text": "clear and cold", "bin": 1 }
+        ],
+        "hints": ["Which wind brings warm air?", "The pressure drops as the front comes near and rises once it has gone."]
+      },
+      {
+        "type": "choose",
+        "say": "Why does it rain along a front?",
+        "options": [{ "text": "Warm, damp air is pushed up and cools" }, { "text": "Cold air is full of water" }, { "text": "The two airs squeeze the clouds" }],
+        "answer": 0,
+        "hints": ["Which air mass came from over warm water?", "Rising air cools. What does its vapor do then?"]
+      },
+      {
+        "type": "order",
+        "say": "A warm front is coming. Put the signs in order.",
+        "items": [{ "text": "thin, high clouds" }, { "text": "low gray clouds" }, { "text": "long, steady rain" }, { "text": "warmer, damp air" }],
+        "hints": ["The highest part of the slope reaches you first.", "The warm air at the ground arrives last."]
+      },
+      {
+        "type": "choose",
+        "say": "It was 70 at 2 p.m. and 48 at 4 p.m., and the wind turned from south to northwest. What happened?",
+        "options": [{ "text": "The sun went down" }, { "text": "A cold front passed" }, { "text": "A warm front passed" }],
+        "answer": 1,
+        "hints": ["Is the sun usually down at 4 p.m.?", "Two things changed at once: the temperature and the wind."]
+      },
+      {
+        "type": "choose",
+        "say": "Which air mass would form over the Gulf of Mexico in summer?",
+        "options": [{ "text": "cold and dry" }, { "text": "warm and dry" }, { "text": "warm and damp" }],
+        "answer": 2,
+        "hints": ["Air becomes like the place it sits on.", "What is the Gulf full of, and how warm is it?"]
+      },
+      { "type": "done", "say": "You can read a front in the numbers.", "offscreen": "Check the wind direction now and again tonight. Did the air change?" }
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "id": "g2-m06",
+  "number": 6,
+  "title": "Measuring length",
+  "theme": "Measure with rulers, yardsticks, meter sticks and tapes, measure one thing in two units, estimate in inches, feet, centimeters and meters, find how much longer, solve length story problems and show sums and differences as lengths on a number line.",
+  "lessons": ["g2-m06-l01", "g2-m06-l02", "g2-m06-l03", "g2-m06-l04", "g2-m06-l05", "g2-m06-l06", "g2-m06-l07"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g2-m06-check-01",
+      "prompt": "Hand your child a crayon and a ruler. Say: 'How long is this crayon in inches? Show me how you measured.'",
+      "lookFor": "One end of the crayon on the 0 mark, the number read at the other end, and the length said with the unit, such as 'about 4 inches'.",
+      "ifNotYet": "Revisit g2-m06-l01. Play Ruler Detective from that lesson a few times a week, saying 'start at 0, read the end, say the unit' each time, then ask this item again on a new day.",
+      "standards": ["2.MD.A.1"],
+      "lessons": ["g2-m06-l01"]
+    },
+    {
+      "id": "g2-m06-check-02",
+      "prompt": "Point to a door. Say: 'Without measuring, about how tall is this door in meters? How did you decide?'",
+      "lookFor": "About 2 meters, with a reason that uses a benchmark, such as a meter stick or their own height.",
+      "ifNotYet": "Revisit g2-m06-l04. Play Closest Guess Wins from that lesson for a week, using meters and feet for big things, then ask again.",
+      "standards": ["2.MD.A.3"],
+      "lessons": ["g2-m06-l04"]
+    },
+    {
+      "id": "g2-m06-check-03",
+      "prompt": "Say: 'A ribbon is 45 centimeters long. Mia cuts off 18 centimeters. How long is the ribbon now? Draw it and write an equation with a ?.'",
+      "lookFor": "A bar or ruler drawing, the equation 45 - 18 = ?, and the answer 27 centimeters.",
+      "ifNotYet": "Revisit g2-m06-l06. Play String Stories from that lesson for a week, writing the equation before cutting, then ask again.",
+      "standards": ["2.MD.B.5"],
+      "lessons": ["g2-m06-l06"]
+    },
+    {
+      "id": "g2-m06-check-04",
+      "prompt": "Hand your child a book and a ruler. Say: 'Measure this book in inches and then in centimeters. Which number is bigger? Why?'",
+      "lookFor": "Two measurements with units, the centimeter number bigger, because a centimeter is a smaller unit, so it takes more of them.",
+      "ifNotYet": "Revisit g2-m06-l03. Play Giant Steps, Baby Steps from that lesson and measure with small and large paper clips for a week, then ask again.",
+      "standards": ["2.MD.A.2"],
+      "lessons": ["g2-m06-l03"]
+    },
+    {
+      "id": "g2-m06-check-05",
+      "prompt": "Draw a number line from 0 to 20 with equally spaced marks. Say: 'Show me 13 as a length on this number line. Then show 13 + 5. Where do you land?'",
+      "lookFor": "A length colored or traced from 0 to 13, then a jump of 5 forward landing on 18.",
+      "ifNotYet": "Revisit g2-m06-l07. Lay a ruler beside the number line and play Floor Number Line from that lesson for a week, then ask again.",
+      "standards": ["2.MD.B.6"],
+      "lessons": ["g2-m06-l07"]
+    },
+    {
+      "id": "g2-m06-check-06",
+      "prompt": "Hand your child a pencil, a crayon and a ruler. Say: 'Measure both in inches. How much longer is the pencil than the crayon?'",
+      "lookFor": "Both measured from 0 in inches, and the difference said with the unit, such as '3 inches longer'.",
+      "ifNotYet": "Revisit g2-m06-l05. Play Longer By How Much? from that lesson for a week, lining things up at 0 to see the extra piece, then ask again.",
+      "standards": ["2.MD.A.4"],
+      "lessons": ["g2-m06-l05"]
+    },
+    {
+      "id": "g2-m06-check-07",
+      "prompt": "Put out a ruler, a yardstick or meter stick, and a measuring tape. Say: 'Which tool would you use to measure a spoon? The width of a doorway? All the way around a ball? Why?'",
+      "lookFor": "The ruler for the spoon, the yardstick, meter stick or tape for the doorway, and the tape for the ball, with a reason about size or bending.",
+      "ifNotYet": "Revisit g2-m06-l02. Play Tool Match Hunt from that lesson for a week, saying why each tool fits, then ask again.",
+      "standards": ["2.MD.A.1"],
+      "lessons": ["g2-m06-l02"]
+    },
+    {
+      "id": "g2-m06-check-08",
+      "prompt": "Say: 'Which unit would you use to estimate a ladybug: centimeters or meters? A swimming pool? Now estimate how long this pencil is in centimeters, then measure it.'",
+      "lookFor": "Centimeters for the ladybug, meters for the pool, and a pencil estimate within a few centimeters of the measured length.",
+      "ifNotYet": "Revisit g2-m06-l04. Play Benchmark Hunt from that lesson, then make 2 estimates a day for a week, checking each, then ask again.",
+      "standards": ["2.MD.A.3"],
+      "lessons": ["g2-m06-l04"]
+    },
+    {
+      "id": "g2-m06-check-09",
+      "prompt": "Say: 'A red ribbon is 14 inches longer than a blue ribbon. The red ribbon is 50 inches long. How long is the blue ribbon?'",
+      "lookFor": "36 inches, with two bars where the red one is longer, and an equation such as 50 - 14 = ? or ? + 14 = 50.",
+      "ifNotYet": "Revisit g2-m06-l06. Ask 'Which ribbon is longer?' and draw that bar first. Do two compare length stories a day for a week, then ask again.",
+      "standards": ["2.MD.B.5"],
+      "lessons": ["g2-m06-l06"]
+    },
+    {
+      "id": "g2-m06-check-10",
+      "prompt": "Say: 'A rope is 3 yards long. If we measured it in feet, would the number be more than 3 or less than 3? Why?'",
+      "lookFor": "More than 3, because a foot is shorter than a yard, so more feet fit along the rope.",
+      "ifNotYet": "Revisit g2-m06-l03. Lay 3 rulers along a yardstick or a 36-inch tape, and play Unit Table Challenge from that lesson for a week, then ask again.",
+      "standards": ["2.MD.A.2"],
+      "lessons": ["g2-m06-l03"]
+    },
+    {
+      "id": "g2-m06-check-11",
+      "prompt": "Say: 'Show 62 - 27 on a number line. Where do you land?'",
+      "lookFor": "A start at 62, jumps back of 2 tens and then 7 ones (or another way that works), landing on 35.",
+      "ifNotYet": "Revisit g2-m06-l07. Practice jumping back by tens first, then ones, writing each landing point, with one problem a day for a week, then ask again.",
+      "standards": ["2.MD.B.6"],
+      "lessons": ["g2-m06-l07"]
+    },
+    {
+      "id": "g2-m06-check-12",
+      "prompt": "Say: 'One shoe is 8 inches long. Another shoe is 20 centimeters long. Can we take 8 away from 20 to find how much longer one is? What should we do?'",
+      "lookFor": "No, because the units are different. Measure both shoes in the same unit, then compare.",
+      "ifNotYet": "Revisit g2-m06-l05. Measure two shoes in different units, line them up and compare, then measure both in one unit. Ask 'What unit is each number?' before every comparison for a week.",
+      "standards": ["2.MD.A.4"],
+      "lessons": ["g2-m06-l05"]
+    },
+    {
+      "id": "g2-m06-check-m1",
+      "prompt": "Give your child two spoons of different sizes and a ruler. Say: 'Choose the edge you'll use, measure both spoons, and tell me how much longer the big spoon is.'",
+      "lookFor": "Both spoons measured from the 0 mark on the same edge, the lengths said with one unit, and the difference given in that unit. Does your child use the same unit for both?",
+      "ifNotYet": "Revisit g2-m06-l01 and g2-m06-l05. For a week, measure pairs of things, saying 'start at 0, read the end, say the unit' for each, then find the extra piece. Then try the item again.",
+      "standards": ["2.MD.A.1", "2.MD.A.4"],
+      "lessons": ["g2-m06-l01", "g2-m06-l05"]
+    },
+    {
+      "id": "g2-m06-check-m2",
+      "prompt": "Say: 'A rope is 64 inches long. Sam cuts off 27 inches. Write an equation with a ?, then show it on a number line. How long is the rope now?'",
+      "lookFor": "64 - 27 = ?, a start at 64 with jumps back of 2 tens and 7 ones (or another way that works), and the answer 37 inches. Does your child connect the jumps to the piece cut off?",
+      "ifNotYet": "Revisit g2-m06-l06 and g2-m06-l07. For a week, solve one length story a day by drawing it as a bar and then as jumps on a number line. Then try the item again.",
+      "standards": ["2.MD.B.5", "2.MD.B.6"],
+      "lessons": ["g2-m06-l06", "g2-m06-l07"]
+    }
+  ]
+}

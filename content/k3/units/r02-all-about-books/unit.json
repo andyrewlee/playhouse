@@ -1,0 +1,181 @@
+{
+  "id": "k3-r02",
+  "number": 22,
+  "title": "All About Books",
+  "theme": "Reading, Writing, Speaking and Language",
+  "weeks": [5, 6, 7, 8],
+  "lessons": ["k3-r02-l01", "k3-r02-l02", "k3-r02-l03", "k3-r02-l04", "k3-r02-l05"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "k3-r02-check-01",
+      "prompt": "Hand your child the nonfiction book. 'Detective, show me the front cover.'",
+      "lookFor": "Points to the front cover.",
+      "ifNotYet": "Revisit k3-r02-l01. Play: Book parts labels (k3-pr-book-parts): put sticky labels on the front cover, back cover and title page of three books. 'Show me the title page!' race when you start a new book. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RI.K.5"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r02-l01"]
+    },
+    {
+      "id": "k3-r02-check-03",
+      "prompt": "With the storybook: 'Who is the author? What does the author do?' (Read the name for your child.)",
+      "lookFor": "Points to the author's name; the author writes the words/story.",
+      "ifNotYet": "Revisit k3-r02-l02. Play: Before every read-aloud, read the cover: 'The author wrote the words. The illustrator made the pictures.' Make a book together: your child is the illustrator, you are the author, then swap. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RL.K.6"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r02-l02"]
+    },
+    {
+      "id": "k3-r02-check-05",
+      "prompt": "With the nonfiction book: 'Point to the author's name. What did the author do in this book?'",
+      "lookFor": "Points to the name; wrote the words/facts.",
+      "ifNotYet": "Revisit k3-r02-l02. Play: Point to the author and illustrator or photographer names on nonfiction books; talk about who made words and who made pictures. Your child makes a fact page and writes 'by' and their name. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RI.K.6"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r02-l02"]
+    },
+    {
+      "id": "k3-r02-check-02",
+      "prompt": "'Now show me the back cover. And the title page.'",
+      "lookFor": "Points to both.",
+      "ifNotYet": "Revisit k3-r02-l01. Play: Book parts labels (k3-pr-book-parts): put sticky labels on the front cover, back cover and title page of three books. 'Show me the title page!' race when you start a new book. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RI.K.5"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r02-l01"]
+    },
+    {
+      "id": "k3-r02-check-04",
+      "prompt": "'Who is the illustrator? What does the illustrator do?'",
+      "lookFor": "The illustrator draws/makes the pictures.",
+      "ifNotYet": "Revisit k3-r02-l02. Play: Before every read-aloud, read the cover: 'The author wrote the words. The illustrator made the pictures.' Make a book together: your child is the illustrator, you are the author, then swap. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RL.K.6"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r02-l02"]
+    },
+    {
+      "id": "k3-r02-check-06",
+      "prompt": "'Who made the pictures (or photos) in this book? What do the pictures do?'",
+      "lookFor": "The illustrator or photographer; the pictures show what the words tell.",
+      "ifNotYet": "Revisit k3-r02-l02. Play: Point to the author and illustrator or photographer names on nonfiction books; talk about who made words and who made pictures. Your child makes a fact page and writes 'by' and their name. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RI.K.6"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r02-l02"]
+    },
+    {
+      "id": "k3-r02-check-07",
+      "prompt": "Read the poem Puddle Jumping. 'Is this a story or a poem? How do you know?'",
+      "lookFor": "A poem: it rhymes, has short lines, has a bouncy beat.",
+      "ifNotYet": "Revisit k3-r02-l03. Play: Read a poem and a storybook back to back; 'Which one rhymed? Which one had a problem to solve?' Clap the rhythm of a nursery rhyme; notice short lines and rhymes. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RL.K.5"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r02-l03"]
+    },
+    {
+      "id": "k3-r02-check-09",
+      "prompt": "Read Max and the Enormous Hill. Stop at 'enormous'. 'Enormous... what do you think enormous means? What clues help?'",
+      "lookFor": "Very, very big ('the biggest hill Max had ever seen').",
+      "ifNotYet": "Revisit k3-r02-l04. Play: Word catcher: pick one interesting word per book; talk about what it might mean using the pictures and the sentence. Model it: 'Hmm, I don't know that word. Let's look at the picture for a clue.' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RL.K.4"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r02-l04"]
+    },
+    {
+      "id": "k3-r02-check-11",
+      "prompt": "Read Busy Bees. 'The book says bees live in a hive. What is a hive?'",
+      "lookFor": "The bees' home.",
+      "ifNotYet": "Revisit k3-r02-l04. Play: Ask about one new word per nonfiction book and look for clues in the photo or the sentence. Make a 'new words' page and draw each word. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RI.K.4"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r02-l04"]
+    },
+    {
+      "id": "k3-r02-check-13",
+      "prompt": "'A duck is a bird. What else can duck mean? Show me!'",
+      "lookFor": "To bend down quickly (your child ducks).",
+      "ifNotYet": "Revisit k3-r02-l04. Play: Double-meaning words: duck, bat, bark, ring; act out or draw both meanings (k3-pr-word-meaning-cards). Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.4.a"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r02-l04"]
+    },
+    {
+      "id": "k3-r02-check-08",
+      "prompt": "Hold up the storybook. 'Is this a storybook or a poem? How do you know?'",
+      "lookFor": "A storybook: it has characters and things happen, a problem and an ending.",
+      "ifNotYet": "Revisit k3-r02-l03. Play: Read a poem and a storybook back to back; 'Which one rhymed? Which one had a problem to solve?' Clap the rhythm of a nursery rhyme; notice short lines and rhymes. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RL.K.5"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r02-l03"]
+    },
+    {
+      "id": "k3-r02-check-10",
+      "prompt": "'Max felt grumpy. If you didn't know the word grumpy, what could you do?' Then: 'What does it mean?'",
+      "lookFor": "Ask someone or look at the picture/sentence; grumpy means cross, in a bad mood.",
+      "ifNotYet": "Revisit k3-r02-l04. Play: Word catcher: pick one interesting word per book; talk about what it might mean using the pictures and the sentence. Model it: 'Hmm, I don't know that word. Let's look at the picture for a clue.' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RL.K.4"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r02-l04"]
+    },
+    {
+      "id": "k3-r02-check-12",
+      "prompt": "'What is pollen? How did the book tell us?'",
+      "lookFor": "A yellow dust inside flowers; the book told us right after the word.",
+      "ifNotYet": "Revisit k3-r02-l04. Play: Ask about one new word per nonfiction book and look for clues in the photo or the sentence. Make a 'new words' page and draw each word. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RI.K.4"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r02-l04"]
+    },
+    {
+      "id": "k3-r02-check-14",
+      "prompt": "'A bat is an animal that flies at night. What else is a bat?'",
+      "lookFor": "A baseball bat (to hit a ball).",
+      "ifNotYet": "Revisit k3-r02-l04. Play: Double-meaning words: duck, bat, bark, ring; act out or draw both meanings (k3-pr-word-meaning-cards). Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["L.K.4.a"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r02-l04"]
+    },
+    {
+      "id": "k3-r02-check-15",
+      "prompt": "Read Lily's First Swim (you've already read Max). 'How were Lily's and Max's adventures the same?'",
+      "lookFor": "Both were scared at first, both tried, both said 'I did it!' and felt happy or proud.",
+      "ifNotYet": "Revisit k3-r02-l05. Play: After two stories with a similar character (two brave animals, two first days), ask 'How are their adventures the same? Different?' Compare with two hula hoops or circles on paper: what's only in one story, what's in both. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RL.K.9"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r02-l05"]
+    },
+    {
+      "id": "k3-r02-check-16",
+      "prompt": "'How were their adventures different?'",
+      "lookFor": "Lily swam, Max rode a bike; Lily's mom helped her, Max practiced and fell and got up on his own.",
+      "ifNotYet": "Revisit k3-r02-l05. Play: After two stories with a similar character (two brave animals, two first days), ask 'How are their adventures the same? Different?' Compare with two hula hoops or circles on paper: what's only in one story, what's in both. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RL.K.9"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r02-l05"]
+    },
+    {
+      "id": "k3-r02-check-m1",
+      "prompt": "Hand your child the nonfiction book. 'Show me the title page. Now find the author's name on it. What did the author do?'",
+      "lookFor": "Points to the title page and the name; the author wrote the words. Does your child know the author's name is on the title page?",
+      "ifNotYet": "Revisit k3-r02-l01, k3-r02-l02. Play: Book tour: with each new library book, your child shows you the covers, the title page and the author's name. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["RI.K.5", "RI.K.6"],
+      "lessons": ["k3-r02-l01", "k3-r02-l02"]
+    },
+    {
+      "id": "k3-r02-check-m2",
+      "prompt": "Read the start of Lily's First Swim again. 'Is this a story or a poem? How do you know?' Then: 'Lily's tummy felt wobbly. What does wobbly mean? What helped you know?'",
+      "lookFor": "A story (a character, things happen, no rhyme); wobbly means shaky or nervous, because the water looked deep. Does your child use the story around the word as a clue?",
+      "ifNotYet": "Revisit k3-r02-l03, k3-r02-l04. Play: Story or poem, and one word: after each read-aloud, ask which kind of text it is and talk about one new word. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["RL.K.5", "RL.K.4"],
+      "lessons": ["k3-r02-l03", "k3-r02-l04"]
+    }
+  ],
+  "manipulativePdfs": [
+    "printables/pdf/k3-pr-book-parts.pdf",
+    "printables/pdf/k3-pr-picture-cards.pdf",
+    "printables/pdf/k3-pr-word-meaning-cards.pdf",
+    "printables/pdf/k3-pr-sorting-mats.pdf"
+  ]
+}

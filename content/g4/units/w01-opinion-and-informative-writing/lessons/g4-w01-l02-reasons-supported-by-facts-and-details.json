@@ -1,0 +1,163 @@
+{
+  "id": "g4-w01-l02",
+  "order": 2,
+  "title": "Reasons supported by facts and details",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.4.1.b"],
+  "objective": "Your child backs up each reason in an opinion piece with facts that can be checked and specific details such as numbers, examples and small true stories. Your child learns to spot support that only repeats the reason or tells a feeling, replaces it with real evidence, and uses details from a text in an opinion about that text.",
+  "objectiveChild": "I can support each of my reasons with facts and details, not just feelings.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The two model pieces in this lesson, Priya's first try and Kids Need an Hour of Active Play Every Day, copied or printed in large type",
+    "Two highlighters or colored pencils",
+    "A cereal box or snack bag with a nutrition label",
+    "4 index cards",
+    "A marker",
+    "Your child's opinion outline from lesson 1",
+    "Lined paper",
+    "A pencil",
+    "A book your child has read recently",
+    "A nonfiction book about your child's topic, if you have one"
+  ],
+  "vocabulary": [
+    {"word": "reason", "meaning": "Why you hold your opinion. Each reason gets its own paragraph."},
+    {"word": "fact", "meaning": "Something that is true and can be checked, for example in a trusted book or by measuring."},
+    {"word": "detail", "meaning": "A specific piece of information, such as a number, a name, an example or a small true story."},
+    {"word": "evidence", "meaning": "The facts and details that prove a reason is true."},
+    {"word": "source", "meaning": "Where a fact comes from, such as a book, an expert or something you saw and measured yourself."}
+  ],
+  "prerequisites": ["g4-w01-l01"],
+  "checks": [
+    {
+      "id": "g4-w01-l02-c1",
+      "prompt": "Say: 'Here is an opinion and a reason: Our family should eat dinner together most nights, because it gives us time to talk. Write the body paragraph for this reason. Use at least one fact or detail that could be checked and one specific example from our family.'",
+      "lookFor": "A paragraph that starts with the reason and backs it up with at least one checkable fact or specific detail (for example 'Last Tuesday we talked about my science project for twenty minutes') and a specific example, with no sentence that just repeats the reason or tells a feeling.",
+      "ifNotYet": "Ask three narrowing questions and write the answers: 'When did that happen? What exactly did we talk about? How long?' Your child turns the answers into the paragraph.",
+      "standards": ["W.4.1.b"],
+      "milestone": "Supports a reason with a specific fact or detail and an example, without help."
+    },
+    {
+      "id": "g4-w01-l02-c2",
+      "prompt": "Read aloud the opinion 'Every kid should learn to swim,' the reason 'because it keeps kids safe near water,' and these sentences: 'Swimming is awesome.' 'A swimmer who gets tired can float on their back and rest.' 'Last summer I learned to swim the whole length of the town pool.' 'Swimming keeps you safe because it is safe.' Ask: 'Which two sentences support the reason? Which is a fact and which is a detail? What's wrong with the other two?'",
+      "lookFor": "Picks the floating sentence (a fact) and the town pool sentence (a detail from life). Explains that 'Swimming is awesome' is a feeling and 'Swimming keeps you safe because it is safe' only repeats the reason.",
+      "ifNotYet": "For each sentence, ask 'Could we check it? Does it tell me anything new?' Mark each one Check, New, Both or Neither, and keep the sentences marked Both.",
+      "standards": ["W.4.1.b"],
+      "milestone": "Tells real support from feelings and repeats, and names facts and details."
+    },
+    {
+      "id": "g4-w01-l02-c3",
+      "prompt": "Hand your child a book they have read. Say: 'Give one reason you like or don't like this book, and support it with two details from the book. You may quote a sentence if you copy it exactly and use quotation marks.'",
+      "lookFor": "A reason that supports an opinion about the book and two details that really come from the book (an event, a character's action or an exact quotation with quotation marks), not just 'it was good.'",
+      "ifNotYet": "Your child flips through the book and puts a sticky note on two pages that prove the reason. Your child tells you what happens on each page, then writes it as a detail.",
+      "standards": ["W.4.1.b"],
+      "milestone": "Supports a reason about a text with details from the text."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-w01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Reasons supported by facts and details",
+        "instructions_parent": "Read each item aloud if it helps. Your child circles an answer or writes on the lines, as the item says. Problem 8 needs a book your child has read.",
+        "items": [
+          {"type": "choice", "text": "Fact, detail, feeling or repeat? \"Dogs are the best pets because they are the best.\"", "choices": ["fact", "detail", "feeling", "repeat"]},
+          {"type": "choice", "text": "Fact, detail, feeling or repeat? \"A dog's nose can pick up smells that a person can't.\"", "choices": ["fact", "detail", "feeling", "repeat"]},
+          {"type": "choice", "text": "Fact, detail, feeling or repeat? \"When I came home from my trip, our dog Biscuit jumped up and wagged his tail for five whole minutes.\"", "choices": ["fact", "detail", "feeling", "repeat"]},
+          {"type": "choice", "text": "Tomás gives this reason: \"Our class should keep a pet fish, because it would teach us to take care of animals.\" Which sentence supports it?", "choices": ["(a) \"Fish are cool.\"", "(b) \"Someone would have to feed the fish every day and clean the tank every week.\""]},
+          {"type": "choice", "text": "Yuki is asking the library for a summer reading prize. Which detail is more specific?", "choices": ["(a) \"We read lots of books.\"", "(b) \"This summer I read 14 books from the library.\""]},
+          {"type": "problem", "text": "Farah wrote: \"Recess should be longer because recess is great.\" Make the support stronger. Rewrite it with a fact or a detail.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Priya says 20 minutes before school, 20 at recess and 20 after dinner make an hour. Ikaika plays 15 minutes before school, 25 at recess and 15 after dinner. Is that an hour? How many more minutes are needed?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "Write one reason you like or don't like a book you have read, and support it with two details from the book.", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read both model pieces together before this game. Your child picks facts and details that support a reason, sorts real support from weak support and checks a number in Priya's piece.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A reason tells why. Facts and details prove it. A fact can be checked. A detail is a specific number, example or small true story.",
+        "show": {"text": "Reason + facts + details"}
+      },
+      {
+        "type": "choose",
+        "say": "Priya's reason is: active play makes your body stronger. Which sentence is a fact that supports it?",
+        "options": [{"text": "Running is the most fun thing ever."}, {"text": "Your heart is a muscle, and it gets stronger when it works."}, {"text": "My sneakers are blue."}],
+        "answer": 1,
+        "hints": [
+          "A fact can be checked in a trusted book. Which sentence could you check?",
+          "Which sentence is about the body getting stronger?"
+        ],
+        "praise": "Yes! You could check it in a science book, and it proves the body gets stronger."
+      },
+      {
+        "type": "sort",
+        "say": "The reason is: active play helps kids make friends. Sort each sentence.",
+        "bins": [{"text": "Supports the reason"}, {"text": "Doesn't support it"}],
+        "items": [
+          {"text": "Tag needs more than one player, so kids talk and take turns.", "bin": 0},
+          {"text": "At Cedar Park, Priya met Lucy in a game of tag.", "bin": 0},
+          {"text": "Active play is really, really good.", "bin": 1},
+          {"text": "Tablets have bright screens.", "bin": 1}
+        ],
+        "hints": [
+          "Does the sentence tell me something new about making friends?",
+          "One weak sentence only says it's good. The other is about a different topic."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which detail is the most specific?",
+        "options": [{"text": "We played kickball for 40 minutes after school."}, {"text": "We played a lot."}, {"text": "Playing is good."}],
+        "answer": 0,
+        "hints": [
+          "A specific detail tells exactly what, when or how much. Which one could you picture?",
+          "Which sentence has a game, a time and a number?"
+        ],
+        "praise": "Right. It names the game, the time and how long, so the reader can picture it."
+      },
+      {
+        "type": "choose",
+        "say": "Priya's first try said: Active play is good for your body. Everybody knows that. What is the problem with this support?",
+        "options": [{"text": "It has too many numbers."}, {"text": "It is about the wrong topic."}, {"text": "It repeats the reason and gives no facts or details."}],
+        "answer": 2,
+        "hints": [
+          "Does the second sentence prove anything, or just say it again?",
+          "Can you find a fact or a number in Priya's first try?"
+        ],
+        "praise": "Yes. Saying everybody knows it isn't proof. Priya's final piece adds facts about the heart and muscles."
+      },
+      {
+        "type": "choose",
+        "say": "Priya says 20 minutes before school, 20 at recess and 20 after dinner add up to an hour. How many minutes is that?",
+        "options": [{"text": "40 minutes"}, {"text": "60 minutes"}, {"text": "80 minutes"}],
+        "answer": 1,
+        "hints": [
+          "Add the first two times. Then add the last one.",
+          "How many minutes are in one hour? Does the total match?"
+        ],
+        "praise": "Right. Three groups of 20 make 60 minutes, one hour. Priya's numbers check out."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is a fact you could check with a doctor or a trusted health book?",
+        "options": [{"text": "Soccer is better than basketball."}, {"text": "Rainy days are the worst days."}, {"text": "Doctors say kids should be active for at least an hour every day."}],
+        "answer": 2,
+        "hints": [
+          "Two of these are opinions. Could someone disagree with them?",
+          "Which sentence tells what doctors say, so you could look it up?"
+        ],
+        "praise": "Yes. It names a source, doctors, and you can check it. The other two are opinions."
+      },
+      {
+        "type": "done",
+        "say": "You backed up reasons with facts and details!",
+        "offscreen": "Tell a grown-up one reason you like a game, then prove it with one fact and one detail from a time you played it."
+      }
+    ]
+  }
+}

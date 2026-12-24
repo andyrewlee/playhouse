@@ -1,0 +1,144 @@
+{
+  "id": "g8-m02-l06",
+  "order": 6,
+  "title": "Adding, subtracting and reading scientific notation",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.EE.A.4", "MP6"],
+  "objective": "Your child adds and subtracts numbers in scientific notation by first rewriting them with the same power of 10 ((3.2 × 10⁵) + (4.5 × 10⁴) = 32 × 10⁴ + 4.5 × 10⁴ = 3.65 × 10⁵), including problems that mix decimal form and scientific notation. They read scientific notation the way calculators and spreadsheets show it (5.2E−6 means 5.2 × 10⁻⁶), and choose units of a sensible size, such as millimeters per year for how fast the seafloor spreads.",
+  "objectiveChild": "I can add and subtract in scientific notation, read it on a calculator, and pick a sensible unit for a measurement.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "At least 5 dimes",
+    "At least 10 pennies",
+    "2 one-dollar bills or coins",
+    "A calculator, or a phone calculator turned sideways for more keys",
+    "Index cards",
+    "A ruler marked in millimeters",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "like powers", "meaning": "Numbers written with the same power of 10, such as 32 × 10⁴ and 4.5 × 10⁴. Only these can be added by adding the front parts."},
+    {"word": "E notation", "meaning": "The way calculators and computers show scientific notation: 4.8E7 means 4.8 × 10⁷, and 2.1E−5 means 2.1 × 10⁻⁵."},
+    {"word": "unit", "meaning": "The amount a measurement counts in, such as millimeters, kilometers, bytes or gigabytes. A sensible unit makes the number easy to picture."},
+    {"word": "precision", "meaning": "How exact a number is: how many digits are worth keeping. A sum is only as precise as its least precise part."}
+  ],
+  "prerequisites": ["g8-m02-l05"],
+  "checks": [
+    {
+      "id": "g8-m02-l06-c1",
+      "prompt": "Write (6.2 × 10⁵) + (3.5 × 10⁵) and (4 × 10⁶) − (5 × 10⁵). Say: 'Find each answer in scientific notation. What did you have to do first in the second one?'",
+      "lookFor": "9.7 × 10⁵ and 3.5 × 10⁶. For the second, your child rewrote 4 × 10⁶ as 40 × 10⁵ (or 5 × 10⁵ as 0.5 × 10⁶) so both had the same power of 10.",
+      "ifNotYet": "Write both numbers in standard form and line them up by place value, then add or subtract and convert back. Then show the shortcut beside it. Do one sum and one difference a day for a week.",
+      "standards": ["8.EE.A.4", "MP6"],
+      "milestone": "All checks right on one day, with the answers in true scientific notation."
+    },
+    {
+      "id": "g8-m02-l06-c2",
+      "prompt": "Say: 'A calculator shows 9.1E−4. Write that as a decimal. Then: the seafloor at one ridge spreads about 2.5 × 10⁻⁵ kilometers a year. Write that in millimeters a year, and tell me which unit is better.'",
+      "lookFor": "0.00091. Since 1 kilometer is 10⁶ millimeters, 2.5 × 10⁻⁵ × 10⁶ = 2.5 × 10¹ = 25 millimeters a year. Millimeters a year is better because 25 is easy to picture on a ruler.",
+      "ifNotYet": "Have your child enter 0.0003 × 0.003 on a calculator and translate what it shows, then multiply by powers of 10 to change units one step at a time (kilometers to meters, meters to millimeters). Do one of each a day for a week.",
+      "standards": ["8.EE.A.4"],
+      "milestone": "All checks right on one day, with the answers in true scientific notation."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m02-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Adding, subtracting and reading scientific notation",
+        "instructions_parent": "Your child gives answers in scientific notation unless the problem asks for something else, shows the steps in the work spaces, and checks two answers with the calculator.",
+        "items": [
+          {"type": "problem", "text": "(2.4 × 10⁶) + (5.1 × 10⁶)", "answer": "box", "box_width": 1.8, "work": 0.5},
+          {"type": "problem", "text": "(8.3 × 10⁻⁴) − (2.1 × 10⁻⁴)", "answer": "box", "box_width": 1.8, "work": 0.5},
+          {"type": "problem", "text": "(5 × 10⁵) + (3 × 10⁴)", "answer": "box", "box_width": 1.8, "work": 0.7},
+          {"type": "problem", "text": "A movie earned 7.2 × 10⁸ dollars around the world, and 9 × 10⁷ dollars of that came from one country. How much came from everywhere else?", "answer": "box", "box_width": 1.8, "work": 0.7},
+          {"type": "problem", "text": "4,500,000 + (2.5 × 10⁷)", "answer": "box", "box_width": 1.8, "work": 0.7},
+          {"type": "problem", "text": "Ayşe multiplies two big numbers and the calculator shows 3.6E11. Write it in scientific notation and in standard form.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A calculator shows 7.05E−6. Write it in scientific notation and as a decimal.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The seafloor at a ridge spreads about 2.5 × 10⁻⁵ kilometers a year. Write this in millimeters a year. Which unit is better?", "answer": "lines", "lines": 2, "work": 0.5},
+          {"type": "problem", "text": "A phone holds 1.28 × 10¹¹ bytes. How many gigabytes is that (1 gigabyte is 10⁹ bytes)? If each photo uses 4 × 10⁶ bytes, how many photos fit?", "answer": "lines", "lines": 2, "work": 0.7},
+          {"type": "problem", "text": "Earth's mass is about 5.97 × 10²⁴ kilograms and the Moon's is about 7.35 × 10²² kilograms. About what is their total mass?", "answer": "box", "box_width": 2.0, "work": 0.7}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "To add in scientific notation, make the powers of 10 match first. Then add the front parts and tidy up.", "show": [{"text": "3 × 10⁵ + 4 × 10⁴"}, {"text": "= 30 × 10⁴ + 4 × 10⁴"}, {"text": "= 34 × 10⁴"}, {"text": "= 3.4 × 10⁵"}]},
+      {
+        "type": "choose",
+        "say": "Find (2.6 × 10⁷) + (4.1 × 10⁷).",
+        "options": [{"text": "6.7 × 10⁷"}, {"text": "6.7 × 10¹⁴"}, {"text": "1.07 × 10⁸"}],
+        "answer": 0,
+        "hints": [
+          "Both numbers count in the same unit, 10⁷, like 2.6 million plus 4.1 million. Does the power of 10 change?",
+          "Add only the front parts: 2.6 + 4.1. The power of 10 stays the same."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Find (8 × 10⁵) − (6 × 10⁴) in scientific notation.",
+        "options": [{"text": "2 × 10¹"}, {"text": "7.4 × 10⁵"}, {"text": "2 × 10⁵"}, {"text": "7.4 × 10⁴"}],
+        "answer": 1,
+        "hints": [
+          "The powers of 10 don't match. Rewrite 8 × 10⁵ with 10⁴: it is 80 × 10⁴.",
+          "Now subtract the front parts: 80 − 6. Then put the answer back in scientific notation."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A calculator shows 5.2E−6. What number is that?",
+        "options": [{"text": "0.00000052"}, {"text": "5,200,000"}, {"text": "0.0000052"}, {"text": "−0.8"}],
+        "answer": 2,
+        "hints": [
+          "The E means times 10 to the power that follows. So it is 5.2 × 10⁻⁶.",
+          "A negative exponent makes a small number. Move the decimal point 6 places to the left of where it is in 5.2."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which unit fits best for each measurement: millimeters or kilometers?",
+        "bins": [{"text": "Millimeters"}, {"text": "Kilometers"}],
+        "items": [
+          {"text": "The thickness of a coin", "bin": 0},
+          {"text": "How far the seafloor spreads in a year", "bin": 0},
+          {"text": "The width of a grain of rice", "bin": 0},
+          {"text": "The distance from Paris to Rome", "bin": 1},
+          {"text": "The length of a long river", "bin": 1},
+          {"text": "How far a plane flies in an hour", "bin": 1}
+        ],
+        "hints": [
+          "A millimeter is about the thickness of a coin's edge. A kilometer is about a ten-minute walk.",
+          "Pick the unit that gives a number you can picture, not a number with lots of zeros."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Earth's mass is about 5.97 × 10²⁴ kilograms and the Moon's is about 7.35 × 10²² kilograms. About what is their total mass?",
+        "options": [{"text": "about 6.04 × 10²⁴ kg"}, {"text": "about 1.33 × 10²⁵ kg"}, {"text": "about 1.33 × 10⁴⁷ kg"}],
+        "answer": 0,
+        "hints": [
+          "The powers of 10 don't match. Rewrite Earth's mass with 10²²: 5.97 × 10²⁴ is 597 × 10²².",
+          "Add 597 + 7.35, keep 10²², and then put the answer back in scientific notation."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these in order from least to greatest.",
+        "items": [{"text": "3.1 × 10⁻³"}, {"text": "0.0062"}, {"text": "6.2 × 10⁻²"}, {"text": "0.5"}, {"text": "4E2"}],
+        "hints": [
+          "Write each one as a decimal. 3.1 × 10⁻³ is 0.0031, and 6.2 × 10⁻² is 0.062.",
+          "4E2 is how a calculator shows 4 × 10². Is that more or less than 1?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You added and subtracted in scientific notation, read a calculator's E notation and chose sensible units.",
+        "offscreen": "Multiply 0.0004 × 0.0003 on a calculator. What does it show, and what does it mean?"
+      }
+    ]
+  }
+}

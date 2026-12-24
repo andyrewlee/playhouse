@@ -1,0 +1,152 @@
+{
+  "id": "k1-u05-m4",
+  "order": 4,
+  "title": "Long and Short",
+  "strand": "math",
+  "domain": "measurement",
+  "week": 20,
+  "standards": ["K.MD.A.1", "K.MD.A.2"],
+  "skills": ["md-compare-direct"],
+  "foundations": ["P-MATH 8"],
+  "objective": "Lines up two objects to tell which is longer and which is shorter.",
+  "objectiveChild": "Line them up at the snow line. Which one goes farther? That one is longer!",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "long and short strips (to print)",
+    "2 scarves of very different lengths",
+    "painter's tape or a ribbon for a start line",
+    "a teddy or doll",
+    "2 or 3 other toys",
+    "pairs of household things like spoons and pencils",
+    "Long and Short page (to print)",
+    "crayons",
+    "a 4-face feelings card (happy, sad, mad, scared)"
+  ],
+  "manipulatives": ["long-short-strips"],
+  "vocabulary": ["long", "longer", "short", "shorter", "line up", "start line"],
+  "review": ["k1-u03-m2"],
+  "prerequisites": ["k1-u03-m2"],
+  "checks": [
+    {
+      "id": "k1-u05-m4-check",
+      "prompt": "During scarf shop on another day, put two strips on the table, not lined up, with the shorter one pushed ahead. Say: Which one is longer? Show me how you know.",
+      "lookFor": "your child lines them up at one end (on their own or after \"Is that fair?\") and then picks the longer one.",
+      "ifNotYet": "Not yet looks like: your child picks the one that sticks out farther without lining them up. If not yet, play scarf shop with the snow line for a few days, then check again.",
+      "standards": ["K.MD.A.1", "K.MD.A.2"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u05-m4.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Long and Short",
+        "skill_ids": ["md-compare-direct"],
+        "instruction_for_parent": "Each pair starts at the same snow line on the left. Your child runs their finger from the line to the end of each picture. Ask: Which one is longer? They color the longer one.",
+        "layout": "pairs",
+        "items": [
+          {
+            "pictures": ["snake", "snake"],
+            "lengths": ["long", "short"],
+            "aligned": true,
+            "task": "color the long one"
+          },
+          {
+            "pictures": ["train", "train"],
+            "lengths": ["short", "long"],
+            "aligned": true,
+            "task": "color the long one"
+          },
+          {
+            "pictures": ["pencil", "pencil"],
+            "lengths": ["long", "short"],
+            "aligned": true,
+            "task": "color the long one"
+          },
+          {
+            "pictures": ["worm", "worm"],
+            "lengths": ["short", "long"],
+            "aligned": true,
+            "task": "color the long one"
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child with two scarves or strips. Today: line them up, then find the longer one.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Watch! Both scarves start at the snow line.",
+        "hints": [
+          "Watch the ends slide to the line.",
+          "Now look at the other ends.",
+          "This one goes farther. It's longer."
+        ],
+        "praise": "You watched them line up. Now it's fair!",
+        "parentCard": "Line up your two real scarves at the same time.",
+        "show": [{"picture": "scarf", "size": 1}, {"picture": "scarf", "size": 0.5}]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the longer snake.",
+        "hints": [
+          "Hmm, let's look again.",
+          "Both start at the line. Which goes farther?",
+          "This snake goes farther. Tap the long one!"
+        ],
+        "praise": "You found the longer snake. It goes farther!",
+        "parentCard": "Ask: How do you know?",
+        "options": [{"picture": "snake", "size": 1}, {"picture": "snake", "size": 0.5}],
+        "answer": 0
+      },
+      {
+        "type": "place",
+        "say": "Slide the train to the snow line.",
+        "hints": [
+          "Hmm, let's look again.",
+          "The train needs to start at the line.",
+          "Watch me. Now drag it here, to the snow line!"
+        ],
+        "praise": "You lined up the train. Now we can compare fairly!",
+        "parentCard": "Say: Now both trains start at the same line.",
+        "items": [{"picture": "train", "size": 0.5, "name": "the short train"}],
+        "spots": [{"empty": true, "name": "the start line"}],
+        "answer": [0]
+      },
+      {
+        "type": "choose",
+        "say": "Which train is longer now?",
+        "hints": [
+          "Hmm, let's look again.",
+          "Look at the ends. Which goes farther?",
+          "This train is longer. Tap it!"
+        ],
+        "praise": "You found the longer train after lining them up!",
+        "parentCard": "Ask: Was it tricky before we lined them up?",
+        "options": [{"picture": "train", "size": 0.5}, {"picture": "train", "size": 1}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Tap the shorter pencil.",
+        "hints": [
+          "Hmm, let's look again.",
+          "Shorter stops sooner. Which one?",
+          "This pencil stops sooner. Tap the short one!"
+        ],
+        "praise": "You found the shorter pencil. It stops sooner!",
+        "parentCard": "Find a short pencil and a long pencil at home to compare.",
+        "options": [{"picture": "pencil", "size": 1}, {"picture": "pencil", "size": 0.5}],
+        "answer": 1
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's open the scarf shop for teddy.",
+        "offscreen": "Scarf shop length game"
+      }
+    ]
+  }
+}

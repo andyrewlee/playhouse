@@ -1,0 +1,116 @@
+{
+  "id": "g8-s04-l01",
+  "order": 1,
+  "title": "Why resources are where they are",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-ESS3-1"],
+  "objective": "Your child races water through gravel, sand and clay, traps oil under a glass, and works out the 'recipe' that copper, oil, salt and groundwater each need. They use that evidence to explain why some places have plenty of a resource and others have none.",
+  "objectiveChild": "I can explain why minerals, oil and groundwater are found in some places and not in others.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "Six paper or plastic cups and a pin",
+    "Gravel, dry sand and clay",
+    "A measuring cup or kitchen scale and a timer",
+    "A large clear bowl and a small clear glass",
+    "Cooking oil and a dropper or straw",
+    "A world map",
+    "Salt",
+    "Squared paper and 40 coins or counters"
+  ],
+  "vocabulary": [
+    { "word": "natural resource", "meaning": "Something from Earth that people use, such as water, metal, wood or oil." },
+    { "word": "nonrenewable", "meaning": "Formed so slowly that we can't replace it as fast as we use it." },
+    { "word": "aquifer", "meaning": "A layer of rock, sand or gravel that holds groundwater in its spaces." },
+    { "word": "deposit", "meaning": "A place where a mineral is packed together enough to be worth digging." },
+    { "word": "permeable", "meaning": "Letting water or other liquids pass through." }
+  ],
+  "prerequisites": ["g8-s02-l03", "g8-s03-l04"],
+  "checks": [
+    {
+      "id": "g8-s04-l01-c1",
+      "prompt": "Say: 'One island has volcanoes. Another country is flat, with old layers of sea mud and salt under it. Which would you search for copper? Which for oil? Tell me why.'",
+      "lookFor": "Copper near the volcanoes, because hot water around melted rock gathers it. Oil in the old sea mud, because it forms from buried sea life and needs a trap.",
+      "ifNotYet": "Go back to the recipe table. Cover one column at a time and have your child tell it again, one resource a day.",
+      "standards": ["MS-ESS3-1"],
+      "milestone": "Explains with evidence why resources are unevenly spread around the Earth."
+    },
+    {
+      "id": "g8-s04-l01-c2",
+      "prompt": "Say: 'Two farms are 10 miles apart. One well gives plenty of water, and the other gives almost none. What might be different under the ground?'",
+      "lookFor": "One is over gravel, sand or cracked rock, which holds water and lets it flow. The other is over clay or solid rock. Or one gets more rain soaking in.",
+      "ifNotYet": "Pour water through the gravel and clay cups again and ask, 'Which one is under each farm?'",
+      "standards": ["MS-ESS3-1"],
+      "milestone": "Explains with evidence why resources are unevenly spread around the Earth."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-s04-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Why resources are where they are",
+        "instructions_parent": "Keep the recipe table out of sight. A calculator is fine for 7. In 8, look for a story with at least two steps.",
+        "items": [
+          { "type": "problem", "text": "What is a natural resource? What does it mean to say that one is nonrenewable?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Water runs quickly through gravel but hardly at all through clay. Which would you look for if you wanted to dig a well? Which one makes a lid that keeps oil in?", "answer": "lines", "lines": 1 },
+          { "type": "choice", "text": "Where is most groundwater found?", "choices": ["in underground lakes", "in the spaces between grains and in cracks in rock"] },
+          { "type": "problem", "text": "Put these steps for oil in order: it is trapped under a layer it can't pass through; tiny sea life sinks into mud; the mud is buried and heated for millions of years; oil rises through the rock.", "answer": "lines", "lines": 4 },
+          { "type": "problem", "text": "Draw a trap for oil under the ground. Show wet sandstone, a lid of clay or shale bent into a dome, and the place where the oil gathers.", "answer": "space", "space": 1.8 },
+          { "type": "problem", "text": "Why is so much of the world's copper found along the Andes and other volcano belts?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A town pumps 9 million gallons a day from an aquifer. Rain puts back 5 million gallons a day. What will happen? The aquifer holds 7,300 million gallons that can be pumped. About how many years will it last?", "answer": "lines", "lines": 2, "work": 0.8 },
+          { "type": "problem", "text": "A geologist finds a thick layer of salt under a green, rainy country far from the sea. What can they conclude about its past? Name two things that must have happened.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Every resource has a recipe. Do you remember them?", "show": [{ "text": "copper" }, { "text": "oil" }, { "text": "salt" }] },
+      {
+        "type": "place",
+        "say": "Match each resource to how it formed.",
+        "items": [{ "text": "copper" }, { "text": "oil" }, { "text": "rock salt" }],
+        "spots": [{ "text": "a sea dried up again and again" }, { "text": "hot water moved around melted rock" }, { "text": "tiny sea life was buried and heated" }],
+        "answer": [1, 2, 0],
+        "hints": ["Which one is left when seawater dries?", "Copper goes with volcanoes. Oil starts with living things."]
+      },
+      {
+        "type": "choose",
+        "say": "Which layer would keep oil from leaking up to the surface?",
+        "options": [{ "text": "gravel" }, { "text": "clay" }, { "text": "loose sand" }],
+        "answer": 1,
+        "hints": ["Which cup hardly let any water through?", "The lid must have no way through it."]
+      },
+      {
+        "type": "choose",
+        "say": "Where is most groundwater?",
+        "options": [{ "text": "in tiny spaces in rock and sand" }, { "text": "in dark underground lakes" }, { "text": "in pipes" }],
+        "answer": 0,
+        "hints": ["Where did the water stay in the cup of sand?", "Think of a sponge, not a cave."]
+      },
+      {
+        "type": "order",
+        "say": "How does an oil field form? Put the steps in order.",
+        "items": [{ "text": "sea life sinks into mud" }, { "text": "mud is buried and heated" }, { "text": "oil creeps upward" }, { "text": "a hard layer traps it" }],
+        "hints": ["It starts with something alive.", "Oil has to form before it can rise, and it rises before it is trapped."]
+      },
+      {
+        "type": "choose",
+        "say": "There is thick salt under Michigan. What does it tell you?",
+        "options": [{ "text": "It snows a lot there" }, { "text": "There are volcanoes nearby" }, { "text": "A shallow sea once dried up there" }],
+        "answer": 2,
+        "hints": ["Where does salt come from?", "Seawater evaporates, and the salt stays."]
+      },
+      {
+        "type": "choose",
+        "say": "A town pumps groundwater faster than rain refills it. What happens?",
+        "options": [{ "text": "Nothing, because water always comes back" }, { "text": "The water level drops, year after year" }, { "text": "It rains more to make up for it" }],
+        "answer": 1,
+        "hints": ["What happens to a bank account if you take out more than you put in?", "Groundwater refills slowly."]
+      },
+      { "type": "done", "say": "You know why things are where they are.", "offscreen": "Pick one metal thing at home. What kind of place did it come from?" }
+    ]
+  }
+}

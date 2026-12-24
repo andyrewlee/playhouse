@@ -1,0 +1,150 @@
+{
+  "id": "g6-l02-l05",
+  "order": 5,
+  "title": "Personification and other figures of speech",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.6.5.a"],
+  "objective": "Your child interprets figures of speech in context, with a focus on personification: giving human actions or feelings to something that is not human. They ask what is being described, what human action it is given, and what that really means here, and they notice how the choice of human action sets the mood. They also tell personification apart from similes, metaphors and hyperbole, and follow one figure of speech across a paragraph.",
+  "objectiveChild": "I can explain what a figure of speech, such as personification, really means in the place where it is used.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Index cards or paper strips",
+    "A marker",
+    "Paper folded in half for drawing",
+    "Colored pencils or crayons",
+    "Sticky notes",
+    "Paper and a pencil",
+    "A novel or poetry book your child is reading",
+    "A creaky door, squeaky chair or kettle"
+  ],
+  "vocabulary": [
+    {"word": "figure of speech", "meaning": "Words used in a special, non-literal way to create a picture or feeling, such as a simile, metaphor, personification or hyperbole."},
+    {"word": "personification", "meaning": "Giving human actions, feelings or qualities to something that is not human, such as the wind whispered."},
+    {"word": "literal", "meaning": "Meaning exactly what the words say."},
+    {"word": "hyperbole", "meaning": "A huge exaggeration that isn't meant to be taken literally, such as my backpack weighs a ton."},
+    {"word": "mood", "meaning": "The feeling a piece of writing gives the reader, such as cheerful, peaceful or scary."},
+    {"word": "interpret", "meaning": "To work out and explain what something means."}
+  ],
+  "prerequisites": ["g6-l02-l01"],
+  "checks": [
+    {
+      "id": "g6-l02-l05-c1",
+      "prompt": "Say: 'The old car coughed and sputtered, then died at the bottom of the hill. What is being personified? What human actions is it given? What really happened?'",
+      "lookFor": "The car is personified. It is given coughing, sputtering and dying, things a sick person might do. Really, the engine made rough, choking noises, ran unevenly, and then stopped running.",
+      "ifNotYet": "Ask the three questions one at a time: 'What is the sentence about? What does it do that a person does? What would a car really be doing when it sounds like that?' Then try two more sentences about machines or weather.",
+      "standards": ["L.6.5.a"],
+      "milestone": "Secure: all three questions answered, with the literal meaning explained, with no hint."
+    },
+    {
+      "id": "g6-l02-l05-c2",
+      "prompt": "Say: 'Compare these: The thunder grumbled in the distance. The thunder roared right over our heads. How does the human action change what is happening and how it feels?'",
+      "lookFor": "Grumbled shows thunder that is low, quieter and far away, so the storm is still coming and the mood is uneasy. Roared shows thunder that is very loud and close, so the storm has arrived and the mood is frightening.",
+      "ifNotYet": "Have your child say grumble and roar the way a person would. Ask, 'Which one is louder? Which one is closer?' Then compare two more pairs, such as the wind sighed and the wind shrieked.",
+      "standards": ["L.6.5.a"],
+      "milestone": "Secure: both the meaning and the mood compared, with no hint."
+    },
+    {
+      "id": "g6-l02-l05-c3",
+      "prompt": "Say: 'A travel guide says: New York is the city that never sleeps. What kind of figure of speech is this, and what does it mean here?'",
+      "lookFor": "Personification: a city can't sleep, but the phrase means the city is busy at every hour, with people, lights, stores and traffic going all night.",
+      "ifNotYet": "Ask, 'Can a city really sleep? What would a city look like if it were awake all night?' Then sort a few figures of speech with the cards from Day 1.",
+      "standards": ["L.6.5.a"],
+      "milestone": "Secure: the figure named and its meaning explained in context, with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-l02-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Personification and other figures of speech",
+        "instructions_parent": "Read each item aloud with your child. For items 1 to 6, your child writes what is personified, the human action and what it really means.",
+        "items": [
+          {"type": "problem", "text": "The computer refused to start after the storm.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The kettle sang on the stove while Dev made tea.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The tired old house leaned against the hill as if it needed a rest.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Opportunity knocked, and Noor opened the door by signing up for the science camp.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The fire swallowed the dry grass in seconds.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The waves clawed at Rania's sandcastle until nothing was left.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Compare: \"The brook giggled over the stones\" and \"The brook moaned over the stones.\" How is each brook different, and what mood does each create?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Name the figure of speech in each, and say what it means: a. The test was a breeze. b. The test took forever. c. The test was as easy as pie. d. The test questions stared back at me.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Rewrite this plain sentence two ways with personification, once to make it cheerful and once to make it scary: \"The door opened.\"", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Find one example of personification in a book you are reading. Copy it, and answer the three questions.", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Personification gives human actions or feelings to something that isn't human. Ask three questions: what is it about, what human action is it given, and what does it really mean here?", "show": {"text": "The wind whispered through the pines. What? the wind. Human action? whispered. Really? The wind made a soft, quiet rustling sound."}},
+      {
+        "type": "choose",
+        "say": "The old floorboards groaned under Grandpa's heavy boots. What does groaned really mean here?",
+        "options": [{"text": "made a low creaking sound"}, {"text": "complained out loud in words"}, {"text": "broke into pieces"}],
+        "answer": 0,
+        "hints": ["Floorboards can't talk. What sound do old boards make when someone steps on them?", "A groan is a low, long sound. Which choice is a sound old wood could really make?"],
+        "praise": "Yes. You turned the human action back into what really happened."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence uses personification?",
+        "options": [{"text": "The wind was as cold as ice."}, {"text": "The wind blew at forty miles an hour."}, {"text": "The wind tugged at my scarf and tried to steal it."}],
+        "answer": 2,
+        "hints": ["Look for a non-human thing doing something only a person usually does.", "Being cold and blowing are things wind really does. Which sentence gives the wind a human action?"],
+        "praise": "Right. Trying to steal is a human action, given to the wind."
+      },
+      {
+        "type": "choose",
+        "say": "After two weeks of rain, the sun smiled down on our picnic. What does the personification show?",
+        "options": [{"text": "The sunshine felt warm and welcome."}, {"text": "The sun was dangerously hot."}, {"text": "The picnic was canceled."}],
+        "answer": 0,
+        "hints": ["When does a person smile at you? How does it make you feel?", "Think about the context: two weeks of rain, then sunshine. How would that feel?"],
+        "praise": "Yes. A smile makes the sunshine feel friendly and welcome."
+      },
+      {
+        "type": "choose",
+        "say": "The sun glared down on the road crew, who had no shade all afternoon. What does glared show here?",
+        "options": [{"text": "The sun felt gentle and friendly."}, {"text": "The sun felt harsh and punishing."}, {"text": "Clouds covered the sun."}],
+        "answer": 1,
+        "hints": ["How does a person look at you when they glare? Is it friendly?", "The crew had no shade all afternoon. How would the heat feel to them?"],
+        "praise": "Right. Same sun, different human action, a very different meaning and mood."
+      },
+      {
+        "type": "sort",
+        "say": "What kind of figure of speech is each one? Sort them.",
+        "bins": [{"text": "Personification"}, {"text": "Simile"}, {"text": "Metaphor"}, {"text": "Hyperbole"}],
+        "items": [
+          {"text": "The alarm clock screamed at six in the morning.", "bin": 0},
+          {"text": "The stars winked at us from the dark sky.", "bin": 0},
+          {"text": "The lake was as smooth as glass.", "bin": 1},
+          {"text": "Our dog ran like a racehorse across the yard.", "bin": 1},
+          {"text": "After the fire drill, the classroom was a zoo.", "bin": 2},
+          {"text": "My little brother is a night owl.", "bin": 2},
+          {"text": "My backpack weighs a ton.", "bin": 3},
+          {"text": "I've told you a million times.", "bin": 3}
+        ],
+        "hints": ["A simile uses like or as. Personification gives a thing a human action. Find those first.", "Of the rest: is it saying one thing is another thing (metaphor), or is it a huge exaggeration (hyperbole)?"],
+        "praise": "Great sorting. You can name each figure of speech, not just spot it."
+      },
+      {
+        "type": "choose",
+        "say": "Read: Winter crept into the valley on silent feet. It breathed frost onto every window. What does crept on silent feet tell you about how winter arrived?",
+        "options": [{"text": "slowly and quietly, without anyone noticing"}, {"text": "all at once, with a loud blizzard"}, {"text": "for just one day"}],
+        "answer": 0,
+        "hints": ["How does a person move when they creep on silent feet?", "If winter moves like that, would people hear it coming?"],
+        "praise": "Yes. Winter came slowly and quietly, like someone sneaking in."
+      },
+      {
+        "type": "choose",
+        "say": "By morning the river had stopped talking; it lay frozen and still under the gray sky. What does stopped talking mean here?",
+        "options": [{"text": "People stopped talking about the river."}, {"text": "The river froze, so its rushing water made no more sound."}, {"text": "The river dried up because of summer heat."}],
+        "answer": 1,
+        "hints": ["A river can't talk. What sound does a river really make?", "The next words say it lay frozen and still. What happens to the sound of the water?"],
+        "praise": "Right. You used the rest of the sentence to interpret the figure."
+      },
+      {"type": "done", "say": "You interpreted personification and other figures of speech in context!", "offscreen": "Look out the window together. Your child describes the weather with personification, then says what it really means."}
+    ]
+  }
+}

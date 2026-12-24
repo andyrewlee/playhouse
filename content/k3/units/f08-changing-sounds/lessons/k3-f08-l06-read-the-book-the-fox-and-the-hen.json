@@ -1,0 +1,265 @@
+{
+  "id": "k3-f08-l06",
+  "order": 6,
+  "title": "Read the book: The Fox and the Hen",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 25,
+  "standards": ["RF.K.4"],
+  "objective": "Your child reads the decodable book The Fox and the Hen themselves, pointing under each word, decoding CVC words with all five short vowels and reading their sight words (including play, little, down, was) by heart. They reread it more smoothly, answer questions about it, and explain how the fox and the hen felt and why their feelings changed.",
+  "objectiveChild": "I can read the book The Fox and the Hen and tell how the characters felt.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Decodable mini-book: The Fox and the Hen (print, fold and staple)",
+    "Sight word cards: here, said, come, play, little, down, was, have",
+    "Word cards for the story words: Meg, fox, hen, log, mud, box, sad, bad, pal, tag, sun",
+    "A paper lunch bag with a fox face drawn on it",
+    "Letter tiles",
+    "Crayons for illustrating the book",
+    "A paper track of 10 squares and two buttons",
+    "Two stuffed animals or puppets to be the fox and the hen"
+  ],
+  "manipulatives": ["k3-pr-decodable-books", "k3-pr-sight-word-cards", "k3-pr-story-map"],
+  "vocabulary": [
+    {"word": "character", "meaning": "A person or animal in a story."},
+    {"word": "pal", "meaning": "A friend."},
+    {"word": "feel", "meaning": "What is going on inside you, like happy, sad or scared."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f08-l06-c1",
+      "prompt": "Point to 'The fox sat down.' in the book. 'Read this.'",
+      "lookFor": "The fox sat down.",
+      "ifNotYet": "Reread the book once a day for three more days, echo reading first if needed, and practice any missed words on cards. Before the unit check, reread Meg the Red Hen too for extra fluency practice.",
+      "standards": ["RF.K.4"],
+      "milestone": "4 of 4 correct, or 3 of 4 with the reading item correct."
+    },
+    {
+      "id": "k3-f08-l06-c2",
+      "prompt": "'Why did the hen run and hide?'",
+      "lookFor": "She was scared of the fox (any reasonable answer from the story)",
+      "ifNotYet": "Reread the book once a day for three more days, echo reading first if needed, and practice any missed words on cards. Before the unit check, reread Meg the Red Hen too for extra fluency practice.",
+      "standards": ["RF.K.4"],
+      "milestone": "4 of 4 correct, or 3 of 4 with the reading item correct."
+    },
+    {
+      "id": "k3-f08-l06-c3",
+      "prompt": "'Why was the fox sad?'",
+      "lookFor": "The fox did not have a pal / wanted a friend",
+      "ifNotYet": "Reread the book once a day for three more days, echo reading first if needed, and practice any missed words on cards. Before the unit check, reread Meg the Red Hen too for extra fluency practice.",
+      "standards": ["RF.K.4"],
+      "milestone": "4 of 4 correct, or 3 of 4 with the reading item correct."
+    },
+    {
+      "id": "k3-f08-l06-c4",
+      "prompt": "'What happened at the end?'",
+      "lookFor": "They played tag, sat in the sun and were pals",
+      "ifNotYet": "Reread the book once a day for three more days, echo reading first if needed, and practice any missed words on cards. Before the unit check, reread Meg the Red Hen too for extra fluency practice.",
+      "standards": ["RF.K.4"],
+      "milestone": "4 of 4 correct, or 3 of 4 with the reading item correct."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f08-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The Fox and the Hen: After Reading",
+        "instructions_parent": "Your child reads the sentences themselves. Read the drawing prompts to them. For the matching, they read each word from the book and draw a line to the picture. For the feelings box, ask them how the fox felt at the start and at the end, and they draw both faces.",
+        "items": [
+          {
+            "type": "read-sentence",
+            "sentence": "The hen hid in a box.",
+            "prompt": "Read it. Draw it."
+          },
+          {
+            "type": "read-sentence",
+            "sentence": "The fox was sad, not bad.",
+            "prompt": "Read it. Draw the fox."
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Read the word. Draw a line to the picture.",
+            "left": ["fox", "log", "sun", "box"],
+            "right": ["pic:sun", "pic:box", "pic:fox", "pic:log"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "How did the fox feel at the start? At the end? Draw two faces.",
+            "lines": 0
+          },
+          {
+            "type": "draw-box",
+            "prompt": "What game could they play next? Write: We can play ___.",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-decodable-books", "k3-pr-sight-word-cards", "k3-pr-story-map"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Warm up with your snap words. Listen. Tap the word I say. Tap the word: play.",
+        "word": "play",
+        "options": [{"text": "play"}, {"text": "look"}, {"text": "like"}, {"text": "said"}],
+        "answer": 0,
+        "hints": [
+          "Look at the first letter of each word. play starts with p. Which words start with p?",
+          "Now look at the last letter. play ends with y. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: little.",
+        "word": "little",
+        "options": [{"text": "like"}, {"text": "here"}, {"text": "little"}, {"text": "have"}],
+        "answer": 2,
+        "hints": [
+          "Look at the first letter of each word. little starts with l. Which words start with l?",
+          "Now check every letter, one at a time: l, i, t, t, l, e. Which word has all of them?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word from the book. Tap its picture.",
+        "word": "fox",
+        "options": [{"picture": "box"}, {"picture": "fox"}, {"picture": "dog"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word from the book. Tap its picture.",
+        "word": "log",
+        "options": [{"picture": "log"}, {"picture": "dog"}, {"picture": "leg"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word from the book. Tap its picture.",
+        "word": "sun",
+        "options": [{"picture": "bun"}, {"picture": "sun"}, {"picture": "bus"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word from the book. Tap its picture.",
+        "word": "hen",
+        "options": [{"picture": "hen"}, {"picture": "pen"}, {"picture": "ten"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "story",
+        "say": "Read your book, The Fox and the Hen. Point to each word. The Fox and the Hen",
+        "pages": [
+          {
+            "say": "Here is Meg, a little red hen. Meg can dig in the mud.",
+            "text": "Here is Meg, a little red hen. Meg can dig in the mud.",
+            "picture": "hen"
+          },
+          {
+            "say": "Here is a big fox. The fox sat on a log in the sun.",
+            "text": "Here is a big fox. The fox sat on a log in the sun.",
+            "picture": "fox"
+          },
+          {
+            "say": "The fox ran up to Meg. Meg ran and hid in a box!",
+            "text": "The fox ran up to Meg. Meg ran and hid in a box!",
+            "picture": "box"
+          },
+          {
+            "say": "The fox sat down. \"I can not get a pal,\" said the fox.",
+            "text": "The fox sat down. \"I can not get a pal,\" said the fox."
+          },
+          {
+            "say": "Meg got up on the box. The fox was sad, not bad.",
+            "text": "Meg got up on the box. The fox was sad, not bad.",
+            "picture": "sad"
+          },
+          {
+            "say": "\"Come and play!\" said Meg. \"We can play tag.\"",
+            "text": "\"Come and play!\" said Meg. \"We can play tag.\"",
+            "picture": "tag"
+          },
+          {
+            "say": "Dot, Nat and Big Pig ran to play. Can Dot get the fox?",
+            "text": "Dot, Nat and Big Pig ran to play. Can Dot get the fox?",
+            "picture": "run"
+          },
+          {
+            "say": "The fox and Meg sat down in the sun. It was fun to have a pal.",
+            "text": "The fox and Meg sat down in the sun. It was fun to have a pal.",
+            "picture": "sun"
+          }
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Read the cards. Put them in story order.",
+        "items": [
+          {"picture": "log", "text": "The fox sat on a log."},
+          {"picture": "box", "text": "The hen hid in a box."},
+          {"picture": "sad", "text": "The fox was sad."},
+          {"picture": "tag", "text": "We can play tag."}
+        ],
+        "hints": [
+          "What happened at the very start?",
+          "What happened at the very end? Put that last, then fill in the middle."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to the question about the story. Tap the answer. Where did the hen hide?",
+        "options": [{"picture": "box"}, {"picture": "log"}, {"picture": "bed"}],
+        "answer": 0,
+        "hints": [
+          "Think back to the book. What happened in that part?",
+          "Find that page and read it again. What does it say?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How did the fox feel when it sat down alone?",
+        "options": [{"picture": "happy"}, {"picture": "sad"}, {"picture": "angry"}],
+        "answer": 1,
+        "hints": [
+          "Think back to the book. What happened in that part?",
+          "Find that page and read it again. What does it say?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What game did the fox and the hen play?",
+        "options": [{"text": "hop"}, {"text": "dig"}, {"text": "tag"}],
+        "answer": 2,
+        "hints": [
+          "Think back to the book. What happened in that part?",
+          "Find that page and read it again. Which answer does it give?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Puppet Show: Your child reads the book while you move the puppets, or you read while they do the puppets. On the fox's and hen's talking lines, the puppet 'says' the words. Then swap jobs."
+      }
+    ]
+  }
+}

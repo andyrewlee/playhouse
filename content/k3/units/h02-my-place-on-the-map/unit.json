@@ -1,0 +1,78 @@
+{
+  "id": "k3-h02",
+  "number": 71,
+  "title": "My place on the map",
+  "theme": "Where am I in the world? Look down like a bird to map a room, walk your street, find out what makes a place special, and toss a globe to see how much of the Earth is water.",
+  "lessons": ["k3-h02-l01", "k3-h02-l02", "k3-h02-l03", "k3-h02-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "k3-h02-check-01",
+      "prompt": "Put a tray on the floor with a plate, a cup and a small toy on it. Say: 'You're a bird. Draw a map of this tray.'",
+      "lookFor": "Shapes seen from above, placed the way the things sit on the tray.",
+      "ifNotYet": "Revisit k3-h02-l01. Stand over a tray, trace around each thing and lift it away. Do a new tray each day.",
+      "standards": ["D2.Geo.1.K-2"],
+      "lessons": ["k3-h02-l01"]
+    },
+    {
+      "id": "k3-h02-check-02",
+      "prompt": "Hand over the globe. Say: 'Show me the ocean, some land and an island. How do you know?'",
+      "lookFor": "Blue is water, and an island has water all around it.",
+      "ifNotYet": "Revisit k3-h02-l04. Let one finger swim and another walk on the globe, and find one new island a day.",
+      "standards": ["D2.Geo.3.K-2"],
+      "lessons": ["k3-h02-l04"]
+    },
+    {
+      "id": "k3-h02-check-03",
+      "prompt": "Say: 'What's it like where we live? Tell me one thing that nature made and one thing that people do or make.'",
+      "lookFor": "One true nature fact and one true people fact about your own place.",
+      "ifNotYet": "Revisit k3-h02-l03. Step outside, notice four things, and sort them into nature and people.",
+      "standards": ["D2.Geo.6.K-2"],
+      "lessons": ["k3-h02-l03"]
+    },
+    {
+      "id": "k3-h02-check-04",
+      "prompt": "Say: 'Make a map of the way from our door to the corner, or to another place we walk to. Show me two things that we pass.'",
+      "lookFor": "A path with home and two landmarks in the right order.",
+      "ifNotYet": "Revisit k3-h02-l02. Say three things in order each time you go out, then build the street on the floor again.",
+      "standards": ["D2.Geo.1.K-2"],
+      "lessons": ["k3-h02-l02"]
+    },
+    {
+      "id": "k3-h02-check-05",
+      "prompt": "Say: 'Think of a place with lots of snow. Tell me one nature clue. What do people there do or have because of it?'",
+      "lookFor": "Such as cold, ice or mountains, and sleds, warm coats or snow shovels.",
+      "ifNotYet": "Revisit k3-h02-l03. Play Place Detective, and after each card ask 'What would people there need?'",
+      "standards": ["D2.Geo.6.K-2"],
+      "lessons": ["k3-h02-l03"]
+    },
+    {
+      "id": "k3-h02-check-06",
+      "prompt": "Say: 'Is there more land or more water on the Earth? Show me on the globe how you can tell.'",
+      "lookFor": "More water, and shows that there is more blue.",
+      "ifNotYet": "Revisit k3-h02-l04. Toss the globe ten times on two different days and compare the marks.",
+      "standards": ["D2.Geo.3.K-2"],
+      "lessons": ["k3-h02-l04"]
+    },
+    {
+      "id": "k3-h02-check-m1",
+      "prompt": "Give your child three blocks and paper. Say: 'Make a map of a park with a pond, a tree and a playground. Which of them did nature make? Which did people make?'",
+      "lookFor": "Three things shown from above. People made the playground and nature made the tree. The pond could be either, with a reason.",
+      "ifNotYet": "Revisit k3-h02-l01 and k3-h02-l03. Map a real park or yard, then mark each thing with a leaf or a person.",
+      "standards": ["D2.Geo.1.K-2", "D2.Geo.6.K-2"],
+      "lessons": ["k3-h02-l01", "k3-h02-l03"]
+    },
+    {
+      "id": "k3-h02-check-m2",
+      "prompt": "Say: 'Find an island on the globe. What does the globe tell you about it? What might the people who live there do?'",
+      "lookFor": "Water all around it, and something that fits, such as fishing, swimming or going by boat.",
+      "ifNotYet": "Revisit k3-h02-l03 and k3-h02-l04. Read 'A Map Made of Sticks' again, and ask what the sailors needed to know, and why.",
+      "standards": ["D2.Geo.3.K-2", "D2.Geo.6.K-2"],
+      "lessons": ["k3-h02-l03", "k3-h02-l04"]
+    }
+  ]
+}

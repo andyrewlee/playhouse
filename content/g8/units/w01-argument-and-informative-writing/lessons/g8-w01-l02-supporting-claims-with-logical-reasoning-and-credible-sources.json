@@ -1,0 +1,192 @@
+{
+  "id": "g8-w01-l02",
+  "order": 2,
+  "title": "Supporting claims with logical reasoning and credible sources",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.8.1.b"],
+  "objective": "Your child supports each reason with relevant evidence from accurate, credible sources, judging each source by its author, purpose, date, evidence and agreement with other sources. Your child explains in logical steps how the evidence proves the reason, showing understanding of the topic, and catches and fixes faulty reasoning such as hasty generalizations, false causes and false choices.",
+  "objectiveChild": "I can back up my claim with evidence from sources I have tested, explain how the evidence proves my point and spot reasoning that doesn't hold up.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The model piece Our School Should Compost Its Cafeteria Food Scraps and Keisha's source log in this lesson, printed in large type",
+    "A bowl of food scraps saved from one meal",
+    "A kitchen scale",
+    "A calculator",
+    "Five paper cups",
+    "Twenty dried beans or buttons",
+    "Four paper strips",
+    "Tape",
+    "Index cards",
+    "A marker",
+    "A phone timer",
+    "Lined paper",
+    "A pencil",
+    "One or two credible sources on your child's argument topic",
+    "Your child's introduction and outline from lesson 1",
+    "Four sources on one topic for Source court, such as a library book, a news article, a product website and a blog post"
+  ],
+  "vocabulary": [
+    {"word": "evidence", "meaning": "Facts, data, examples or expert statements that show a reason is true."},
+    {"word": "credible source", "meaning": "A source a careful reader can trust: written by someone who knows the topic, for the purpose of informing, recent enough, showing its evidence, and agreeing with other good sources."},
+    {"word": "relevant", "meaning": "Directly connected to the reason it is meant to support."},
+    {"word": "reasoning", "meaning": "The explanation that connects evidence to a reason and a claim, showing why the evidence proves the point."},
+    {"word": "corroborate", "meaning": "To confirm a fact by finding it in a second, independent credible source."},
+    {"word": "fallacy", "meaning": "A trap in reasoning that makes an argument seem stronger than it is, such as a hasty generalization, a false cause or a false choice."},
+    {"word": "primary source", "meaning": "Information from someone who gathered it firsthand, such as your own careful count or an interview with an expert."}
+  ],
+  "prerequisites": ["g8-w01-l01"],
+  "checks": [
+    {
+      "id": "g8-w01-l02-c1",
+      "prompt": "Say: 'The claim is: Our town should add a crosswalk signal at Pine and Fifth. Which source would you trust most for the reason that the corner is dangerous, and what is wrong with each of the others?' Read: (a) 'The town police department's records list 9 crashes at Pine and Fifth in the past two years.' (b) 'A neighbor posted online that the corner is the worst in the state.' (c) 'A company that sells crosswalk signals says every busy corner needs one.' (d) 'A news article from 1998 says the corner had heavy traffic.'",
+      "lookFor": "(a): an official record with specific numbers, kept by people whose job is to track crashes. (b) is one person's opinion with no evidence and an exaggeration, (c) is a seller with a reason to say so, and (d) is too old to show the corner is dangerous now.",
+      "ifNotYet": "Hand your child the card of five source tests and run each source through them one at a time, asking each question aloud.",
+      "standards": ["W.8.1.b"],
+      "milestone": "Chooses credible, relevant evidence and explains what is wrong with weaker sources."
+    },
+    {
+      "id": "g8-w01-l02-c2",
+      "prompt": "Say each argument and ask your child to name what is wrong with the reasoning and fix it: 'I ate an orange and then my cold went away, so oranges cure colds.' 'Either the school bans all phones or students will never learn anything.' 'My cousin and her friend both hate the new library, so the whole town hates it.'",
+      "lookFor": "False cause (the cold might have ended on its own), false choice (there are other options, such as phone-free classrooms) and hasty generalization (two people are not the whole town), each with a fix that uses better evidence or a narrower claim.",
+      "ifNotYet": "Lay out the five trap cards and read each argument again. Ask 'Is this about two things happening in a row, only two choices or too few examples?'",
+      "standards": ["W.8.1.b"],
+      "milestone": "Names and fixes faulty reasoning in arguments they did not write."
+    },
+    {
+      "id": "g8-w01-l02-c3",
+      "prompt": "Say: 'Read me two body paragraphs from your argument and your source log. For each piece of evidence, tell me why the source is credible and how the evidence proves your reason.'",
+      "lookFor": "Each paragraph has one reason, relevant evidence from a named, credible source (with a second source for any important number, where possible) and at least two sentences of logical explanation that show your child understands the topic. The source log shows the tests applied.",
+      "ifNotYet": "Write the chain on a card: Evidence, This shows that, This matters because, back to the reason. Your child says each link aloud before writing it.",
+      "standards": ["W.8.1.b"],
+      "milestone": "Supports reasons with credible evidence and logical explanation, without help."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-w01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Supporting claims with logical reasoning and credible sources",
+        "instructions_parent": "Your child works through the page and writes each answer on the lines. Read any item aloud if it helps. Item 9 is done on your child's own argument and source log; tick Done when it is finished.",
+        "items": [
+          {"type": "problem", "text": "Name the five tests for a source.", "answer": "lines", "lines": 3},
+          {"type": "choice", "text": "Which source is most credible for the fact \"Lightning strikes the United States millions of times a year\"?", "choices": ["(a) a video by someone who chases storms for fun", "(b) the National Weather Service website", "(c) a store that sells lightning rods"]},
+          {"type": "choice", "text": "Lindiwe is writing to the town council about the potholes on Oak Street. Which evidence is relevant?", "choices": ["(a) \"Oak Street was named after a tree that once stood there.\"", "(b) \"The town's records show 31 complaints about Oak Street potholes in the past year.\"", "(c) \"Potholes are annoying.\""]},
+          {"type": "info", "text": "hasty generalization, false cause, false choice, bandwagon, wrong expert", "title": "The traps"},
+          {"type": "problem", "text": "Name the trap in what Yusuf's teammate said: \"We got a new coach, and then we lost three games, so the new coach is bad.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Name the trap: \"Either we cancel recess completely or students will keep getting hurt.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Name the trap: \"Everyone in my math class uses this study app, so it must work.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write two sentences that explain how this evidence proves Mei's reason. Reason: \"Our school should add water bottle filling stations because students would drink more water.\" Evidence: \"After the high school added two filling stations, its counter showed they refilled the equivalent of more than 9,000 plastic bottles in one semester.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "A source says \"Studies show that students learn better with music,\" but names no study, no author and no date. What should a writer do?", "answer": "lines", "lines": 3},
+          {"type": "oral", "text": "Finish your source log and one more body paragraph for your own argument, with evidence, its source named and an explanation of at least two sentences."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Our School Should Compost Its Cafeteria Food Scraps and Keisha's source log together before this game. Your child picks the most credible source, sorts sources Keisha should and shouldn't use, names faulty reasoning, orders a chain of reasoning and picks the best explanation of evidence.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Strong evidence comes from a source you have tested, and strong reasoning explains how the evidence proves your point.",
+        "show": {"text": "Evidence   ->   This shows that   ->   This matters because   ->   Reason"}
+      },
+      {
+        "type": "choose",
+        "say": "Keisha needs a fact about how much food goes to landfills in the United States. Which source is most credible?",
+        "options": [
+          {"text": "A website that sells compost bins, with no date"},
+          {"text": "A web page from the U.S. Environmental Protection Agency"},
+          {"text": "A post from a student at another school"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Ask who wrote each one and why. Which one has a reason to exaggerate?",
+          "Which source is a science agency whose job is to study waste and inform the public?"
+        ],
+        "praise": "Yes! An expert agency that informs, and Keisha checked its facts in a second source."
+      },
+      {
+        "type": "sort",
+        "say": "Should Keisha use each source, or leave it out?",
+        "bins": [{"text": "Use it"}, {"text": "Leave it out"}],
+        "items": [
+          {"text": "Keisha's own five-day scale count with the lunch manager", "bin": 0},
+          {"text": "A bin seller's page that says composting erases your carbon footprint", "bin": 1},
+          {"text": "A university extension page about methane from landfills", "bin": 0},
+          {"text": "An undated post that says schools waste a billion pounds a day", "bin": 1}
+        ],
+        "hints": [
+          "Run the tests: who wrote it, why, when, is the evidence shown, and do others agree?",
+          "A seller with a reason to exaggerate and a post with no date and a wild number both fail several tests."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is wrong with this reasoning? 'The school started recycling paper last year, and test scores went up, so recycling raised test scores.'",
+        "options": [
+          {"text": "It is a false cause: one thing came first, but that does not prove it caused the other."},
+          {"text": "It is a hasty generalization: it uses only one student."},
+          {"text": "Nothing is wrong with it."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Does the argument talk about too few people, or about one thing causing another?",
+          "Could test scores have gone up for some other reason, like new books or teachers?"
+        ],
+        "praise": "Right. Two things happening in a row is not proof that one caused the other."
+      },
+      {
+        "type": "choose",
+        "say": "What is wrong with this reasoning? 'Either we compost every scrap, or we might as well not care about the planet at all.'",
+        "options": [
+          {"text": "It quotes the wrong expert."},
+          {"text": "It is a false choice: it pretends there are only two options."},
+          {"text": "It uses too many statistics."}
+        ],
+        "answer": 1,
+        "hints": [
+          "How many choices does the sentence offer? Are there really only that many?",
+          "Could a school compost some scraps, or care about the planet in other ways too?"
+        ],
+        "praise": "Yes. Real problems usually have more than two choices, so a false choice is unfair."
+      },
+      {
+        "type": "order",
+        "say": "Put Keisha's reasoning about methane in order, from the evidence to the reason it proves.",
+        "items": [
+          {"text": "Evidence: the EPA says landfills are a top source of methane."},
+          {"text": "This shows: buried food breaks down without oxygen and makes methane."},
+          {"text": "This matters: methane traps far more heat than carbon dioxide."},
+          {"text": "Reason: food in a landfill harms the environment."}
+        ],
+        "hints": [
+          "The chain starts with the fact from the source. What does it end with?",
+          "After the fact, Keisha explains what happens in a landfill, then why that matters, then returns to the reason."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Keisha weighed an average of 41 pounds of scraps a day. Which sentence best explains why that matters?",
+        "options": [
+          {"text": "That is a lot of pounds."},
+          {"text": "Our cafeteria has a very good scale."},
+          {"text": "Over a 180-day year, that is more than three and a half tons from one school, so our share of the problem is large enough to act on."}
+        ],
+        "answer": 2,
+        "hints": [
+          "A good explanation connects the number to the reason. Which sentences just repeat or wander off?",
+          "Which sentence turns the daily number into something a reader can weigh, and ties it to the reason?"
+        ],
+        "praise": "Right. The explanation does the math and links the number back to the reason."
+      },
+      {
+        "type": "done",
+        "say": "You tested sources, caught faulty reasoning and explained how evidence proves a reason!",
+        "offscreen": "Find a surprising claim in an ad or a headline. Tell a grown-up who made it, why, and how you could check it."
+      }
+    ]
+  }
+}

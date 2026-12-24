@@ -1,0 +1,78 @@
+{
+  "id": "g1-h01",
+  "number": 70,
+  "title": "Being a citizen",
+  "theme": "What do we owe each other? Put out a pretend fire in a bucket line, make a contest fair, see a six turn into a nine, and find out who gave the Statue of Liberty a place to stand.",
+  "lessons": ["g1-h01-l01", "g1-h01-l02", "g1-h01-l03", "g1-h01-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g1-h01-check-01",
+      "prompt": "Say: 'A big storm knocks branches all over our street. The mayor can't pick them all up. Who could help, and what could each one do?'",
+      "lookFor": "At least three different people doing three different things, with a child among them or added when asked.",
+      "ifNotYet": "Revisit g1-h01-l01. Take one helper a day out of your town and ask what would go wrong.",
+      "standards": ["D2.Civ.2.K-2"],
+      "lessons": ["g1-h01-l01"]
+    },
+    {
+      "id": "g1-h01-check-02",
+      "prompt": "Say: 'Three kids want to look into a pond over a wall. One is tall and can see. Two are small and can't. There are two boxes to stand on. What is fair? Why?'",
+      "lookFor": "The two small children get the boxes, because the tall one can see already and now all three can see.",
+      "ifNotYet": "Revisit g1-h01-l02. Stick the note on the wall again and test what helps each person.",
+      "standards": ["D2.Civ.8.K-2"],
+      "lessons": ["g1-h01-l02"]
+    },
+    {
+      "id": "g1-h01-check-03",
+      "prompt": "Say: 'A new ice cream truck plays its song on our street every evening. Tell me what a kid thinks and why. Tell me what the parent of a sleeping baby thinks and why. What do you think?'",
+      "lookFor": "Two different views, each with a fitting reason, and their own view beside them.",
+      "ifNotYet": "Revisit g1-h01-l03. Change chairs and tell one small story a day from the other side.",
+      "standards": ["D2.Civ.10.K-2"],
+      "lessons": ["g1-h01-l03"]
+    },
+    {
+      "id": "g1-h01-check-04",
+      "prompt": "Say: 'Tell me about the flag. What do the 13 stripes stand for? What about the 50 stars? What does it tell us that all the stars are the same size?'",
+      "lookFor": "13 colonies that became the first states, 50 states, and each state counts the same.",
+      "ifNotYet": "Revisit g1-h01-l04. Draw the flag together, stripes for the start and stars for the states.",
+      "standards": ["D2.Civ.8.K-2"],
+      "lessons": ["g1-h01-l04"]
+    },
+    {
+      "id": "g1-h01-check-05",
+      "prompt": "Say: 'Someone tells you, The Statue of Liberty stands there because one important man paid for everything. What would you tell them?'",
+      "lookFor": "The base was paid for by a great many people, most of whom gave a dollar or less.",
+      "ifNotYet": "Revisit g1-h01-l04. Fill a jar with everyone's coins and ask who filled it.",
+      "standards": ["D2.Civ.2.K-2"],
+      "lessons": ["g1-h01-l04"]
+    },
+    {
+      "id": "g1-h01-check-06",
+      "prompt": "Say: 'You and I both want to choose the music in the car. Tell me my side first, and then yours. What do we both want?'",
+      "lookFor": "Your side told fairly with a reason, then their own, and something shared, such as a nice ride.",
+      "ifNotYet": "Revisit g1-h01-l03. Play I Bet I Know You, which rewards thinking like the other person.",
+      "standards": ["D2.Civ.10.K-2"],
+      "lessons": ["g1-h01-l03"]
+    },
+    {
+      "id": "g1-h01-check-m1",
+      "prompt": "Say: 'A club has a rule: the leader decides, and nobody else may talk. Is that fair? What would the other kids in the club say? What good ideas might the leader miss?'",
+      "lookFor": "Not fair, because everyone counts. The others would have reasons of their own, and their parts and ideas matter too.",
+      "ifNotYet": "Revisit g1-h01-l01 and g1-h01-l02. Hold a family vote on something small, where each person gives one reason first.",
+      "standards": ["D2.Civ.8.K-2", "D2.Civ.2.K-2"],
+      "lessons": ["g1-h01-l01", "g1-h01-l02"]
+    },
+    {
+      "id": "g1-h01-check-m2",
+      "prompt": "Say: 'A park has one bench. Old Mr. Lee wants to rest on it. Some kids want to jump off it. Tell me both sides. What would be a fair rule for the bench?'",
+      "lookFor": "A reason for each side, and a rule that gives both something or says what the bench is for.",
+      "ifNotYet": "Revisit g1-h01-l02 and g1-h01-l03. Ask two questions about small quarrels: 'What does each one want?' and 'What would be fair?'",
+      "standards": ["D2.Civ.10.K-2", "D2.Civ.8.K-2"],
+      "lessons": ["g1-h01-l02", "g1-h01-l03"]
+    }
+  ]
+}

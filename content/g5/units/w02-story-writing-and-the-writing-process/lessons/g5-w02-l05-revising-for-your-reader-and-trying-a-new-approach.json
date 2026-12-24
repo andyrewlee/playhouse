@@ -1,0 +1,188 @@
+{
+  "id": "g5-w02-l05",
+  "order": 5,
+  "title": "Revising for your reader and trying a new approach",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.5.4", "W.5.5"],
+  "objective": "Your child names the task, audience and purpose for a piece of writing and shapes its development and organization to fit, so the writing is clear and coherent for that reader. With feedback from you and a writing partner, they strengthen the unit story by revising, rewriting one scene with a new approach, and editing one pass at a time.",
+  "objectiveChild": "I can make my writing fit its task, purpose and audience, and make it stronger by revising, rewriting, trying a new approach and editing with help.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A cereal box",
+    "Your child's finished unit story draft from lesson 4",
+    "3 index cards labeled Task, Audience and Purpose",
+    "Sticky notes labeled Praise, Question and Polish",
+    "An editing checklist written on an index card",
+    "A jar and slips of paper for a writing job jar",
+    "5 audience cards",
+    "2 colored pencils in different colors",
+    "A ruler",
+    "A writing partner, such as a brother or sister, a cousin, a friend or you",
+    "Lined paper"
+  ],
+  "vocabulary": [
+    {"word": "task", "meaning": "The kind of writing you're doing: a story, a letter, instructions, a review."},
+    {"word": "audience", "meaning": "The reader the writing is for, such as a younger cousin, a classmate or a grown-up you don't know."},
+    {"word": "purpose", "meaning": "Why you're writing: to entertain, to explain, to persuade or to thank."},
+    {"word": "coherent", "meaning": "When every part connects and makes sense together, with nothing that wanders off."},
+    {"word": "revise", "meaning": "To make the ideas stronger by adding, cutting, moving or rewriting parts."},
+    {"word": "edit", "meaning": "To fix capitals, punctuation, spelling and sentences so the writing is easy to read."}
+  ],
+  "prerequisites": ["g5-w02-l04"],
+  "checks": [
+    {
+      "id": "g5-w02-l05-c1",
+      "prompt": "Say: 'Here are two writing jobs: directions for a neighbor who will water our plants while we're away, and a spooky campfire story for your friends. For each one, tell me the task, the audience and the purpose. Then write the first three or four sentences of each.'",
+      "lookFor": "Directions: task instructions, audience the neighbor, purpose to explain exactly what to do; clear steps in order with exact places and amounts. Story: task a story, audience friends, purpose to give them chills; a suspenseful opening with a dark setting or a strange sound. Each piece's development and organization fit its reader and purpose.",
+      "ifNotYet": "Fill in the three TAP cards for one job at a time before writing. Ask 'What does this reader need from you? What would bore them or confuse them?'",
+      "standards": ["W.5.4"],
+      "milestone": "Names the task, audience and purpose and writes openings whose development and organization fit each one, with only the guidance the standard expects."
+    },
+    {
+      "id": "g5-w02-l05-c2",
+      "prompt": "Your child reads you the unit story. Give a praise, a question and a polish. Say: 'Revise your story to answer my question and my polish. Then pick one scene that isn't working as well as it could and rewrite it with a new approach, such as a different starting point or more dialogue. Then edit the whole story with the checklist, one pass at a time.'",
+      "lookFor": "At least two revisions in one color that answer your question and polish, one scene rewritten in a new way (not just recopied), and capitals, punctuation (including dialogue), spelling of known words and complete sentences fixed in a second color.",
+      "ifNotYet": "Work on one sticky note at a time over several days. For the rewrite, offer two possible new approaches and let your child choose one. Edit one checklist item per day.",
+      "standards": ["W.5.5"],
+      "milestone": "Strengthens a story by revising, rewriting with a new approach and editing, with only the guidance the standard expects."
+    },
+    {
+      "id": "g5-w02-l05-c3",
+      "prompt": "Say: 'Your unit story's reader is changing. Rewrite your first paragraph for a 6-year-old who will hear it at bedtime. Then tell me what you changed and why.'",
+      "lookFor": "A rewritten opening with shorter sentences, simpler words and anything scary softened, still clear and coherent, and an explanation that names the new reader, such as 'I took out the part about the snapped bone because a little kid might get scared.'",
+      "ifNotYet": "Read a page of a picture book together first. Ask 'What do you notice about the sentences and words?' Then rewrite one sentence at a time together.",
+      "standards": ["W.5.4", "W.5.5"],
+      "milestone": "Rewrites for a new audience and explains the changes."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-w02-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Revising for your reader and trying a new approach",
+        "instructions_parent": "Read each item aloud with your child. They circle or write the answers. Have the writing job jar from the lesson ready for problem 7. Problem 9 finishes the unit story; tick Done when they have read it to someone new.",
+        "items": [
+          {"type": "problem", "text": "What do the letters TAP stand for?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Name the task, audience and purpose: \"a note asking your neighbor if you can borrow their ladder.\"", "answer": "lines", "lines": 2},
+          {"type": "choice", "text": "Revising or editing? \"Moving the best scene closer to the beginning.\"", "choices": ["revising", "editing"]},
+          {"type": "choice", "text": "Revising or editing? \"Adding a comma inside a line of dialogue.\"", "choices": ["revising", "editing"]},
+          {"type": "choice", "text": "Which sentence doesn't connect to the purpose of a story about a lost dog, and should be cut?", "choices": ["(a) I called her name until my throat hurt.", "(b) My favorite color has always been green.", "(c) Her leash was still hanging on the hook."]},
+          {"type": "problem", "text": "Edit: \"we cant go yet said Dad. the car wont start\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Pull a job from the writing job jar. Write its TAP, then write the first three sentences so they fit that reader.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Rewrite this opening for a 6-year-old: \"The thunder detonated overhead, and the ancient oak splintered with a deafening crack.\"", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "Finish the editing passes on the unit story. Then read it to someone new and ask for one praise."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Do this game after the lesson. Your child matches writing to its audience and purpose, sorts revising from editing, picks helpful feedback, orders the writing process and spots correctly punctuated dialogue.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Before writing, name the task, audience and purpose. Then make the writing stronger by revising, rewriting and editing, with help from others.",
+        "show": {"text": "Task · Audience · Purpose"}
+      },
+      {
+        "type": "choose",
+        "say": "You're telling your story to your 6-year-old cousin at bedtime. Which sentence fits that audience?",
+        "options": [
+          {"text": "The wheel shuddered violently and detached, propelling me into the gravel."},
+          {"text": "Bump, bump, bump! Off came the wheel, and down I went into the soft grass."},
+          {"text": "The mechanical failure resulted in a minor accident."}
+        ],
+        "answer": 1,
+        "hints": [
+          "A 6-year-old needs short sentences, easy words and nothing too scary. Which sentence has those?",
+          "Which sentence would you read in a bedtime voice?"
+        ],
+        "praise": "Yes! Short, fun and gentle, just right for a little listener."
+      },
+      {
+        "type": "sort",
+        "say": "Sort each change: revising the ideas, or editing the details?",
+        "bins": [{"text": "Revising"}, {"text": "Editing"}],
+        "items": [
+          {"text": "Add dialogue to the big moment", "bin": 0},
+          {"text": "Fix a misspelled word", "bin": 1},
+          {"text": "Cut a scene that wanders off", "bin": 0},
+          {"text": "Add a missing period", "bin": 1},
+          {"text": "Retell a scene from a new starting point", "bin": 0},
+          {"text": "Capitalize a name", "bin": 1}
+        ],
+        "hints": [
+          "Revising changes what the story says. Editing fixes how it looks.",
+          "Would a reader understand the story better, or just read it more easily? Better understanding means revising."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Your partner reads your story. Which feedback helps you most?",
+        "options": [
+          {"text": "It's good."},
+          {"text": "I loved when the wheel bounced into the weeds. Why did your sister want to race so much? Maybe slow down the last hill."},
+          {"text": "Make it better."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Helpful feedback has a praise, a question and a polish. Which choice has all three?",
+          "Which feedback tells you exactly what to try next?"
+        ],
+        "praise": "Right. A praise, a question and a polish give you three clear things to work with."
+      },
+      {
+        "type": "choose",
+        "say": "Your purpose is to make readers laugh. Which revision fits that purpose?",
+        "options": [
+          {"text": "Add a funny line where the dog steals the last pancake."},
+          {"text": "Add a list of facts about pancakes."},
+          {"text": "Add a sad paragraph about a rainy day."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Every change should help your purpose. Which one would make a reader laugh?",
+          "Facts explain and sad parts make readers feel down. Which one is funny?"
+        ],
+        "praise": "Yes. A funny moment fits the purpose. The other changes would pull the story off course."
+      },
+      {
+        "type": "order",
+        "say": "Put the steps of the writing process in order.",
+        "items": [
+          {"text": "Plan the story on an arc."},
+          {"text": "Write the draft."},
+          {"text": "Get a praise, a question and a polish."},
+          {"text": "Revise and try a new approach."},
+          {"text": "Edit one pass at a time."}
+        ],
+        "hints": [
+          "You need a plan before a draft, and a draft before feedback.",
+          "Fix the ideas before you fix the commas. Which comes last?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which line of dialogue is edited correctly?",
+        "options": [
+          {"text": "\"Watch out for the gravel!\" yelled my sister."},
+          {"text": "watch out for the gravel yelled my sister."},
+          {"text": "\"Watch out for the gravel! yelled my sister.\""}
+        ],
+        "answer": 0,
+        "hints": [
+          "The quotation marks go around only the words someone says. Which choice does that?",
+          "Look for a capital at the start and the end mark inside the quotation marks."
+        ],
+        "praise": "Right. Capital letter, quotation marks around only the spoken words and the end mark inside."
+      },
+      {
+        "type": "done",
+        "say": "You revised, rewrote and edited like a real writer!",
+        "offscreen": "Pull a job from the writing job jar and tell a grown-up its task, audience and purpose."
+      }
+    ]
+  }
+}

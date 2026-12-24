@@ -1,0 +1,257 @@
+{
+  "id": "k3-f06-l03",
+  "order": 3,
+  "title": "Sight words: you, said, look, have",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 17,
+  "standards": ["RF.K.3.c"],
+  "objective": "Your child reads you, said, look and have within about 3 seconds each, mixed with the 12 earlier snap words, and reads them in sentences such as 'Look at the bug.' and '\"I can hop,\" said the dog.' They learn each by matching letters to sounds and marking the heart part.",
+  "objectiveChild": "I can read you, said, look and have in a snap.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Sight word cards: the 16 snap words so far",
+    "4 index cards",
+    "A red crayon",
+    "A picture book where the characters talk",
+    "Letter tiles",
+    "Sentence builder strips",
+    "Word cards: bug, cup, pup, hop",
+    "A long strip of paper for the game path",
+    "A button for each player",
+    "Coins or dried beans for tokens",
+    "Sticky notes"
+  ],
+  "manipulatives": ["k3-pr-sight-word-cards", "k3-pr-sentence-builder", "k3-pr-word-cards"],
+  "vocabulary": [
+    {"word": "heart word", "meaning": "A word with a tricky part we learn by heart."},
+    {"word": "said", "meaning": "Told someone in words. 'Mom said hi.'"},
+    {"word": "silent", "meaning": "Quiet; it makes no sound."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f06-l03-c1",
+      "prompt": "Show 'said'. 'Read it.'",
+      "lookFor": "said",
+      "ifNotYet": "Keep missed words in the daily 1-minute flash pile and recheck in 2 to 3 days. Continue to the next lesson.",
+      "standards": ["RF.K.3.c"],
+      "milestone": "Each word read within about 3 seconds; 4 of 5 items correct on two different days."
+    },
+    {
+      "id": "k3-f06-l03-c2",
+      "prompt": "Show 'you'. 'Read it.'",
+      "lookFor": "you",
+      "ifNotYet": "Keep missed words in the daily 1-minute flash pile and recheck in 2 to 3 days. Continue to the next lesson.",
+      "standards": ["RF.K.3.c"],
+      "milestone": "Each word read within about 3 seconds; 4 of 5 items correct on two different days."
+    },
+    {
+      "id": "k3-f06-l03-c3",
+      "prompt": "Show 'look'. 'Read it.'",
+      "lookFor": "look",
+      "ifNotYet": "Keep missed words in the daily 1-minute flash pile and recheck in 2 to 3 days. Continue to the next lesson.",
+      "standards": ["RF.K.3.c"],
+      "milestone": "Each word read within about 3 seconds; 4 of 5 items correct on two different days."
+    },
+    {
+      "id": "k3-f06-l03-c4",
+      "prompt": "Show 'have'. 'Read it.'",
+      "lookFor": "have",
+      "ifNotYet": "Keep missed words in the daily 1-minute flash pile and recheck in 2 to 3 days. Continue to the next lesson.",
+      "standards": ["RF.K.3.c"],
+      "milestone": "Each word read within about 3 seconds; 4 of 5 items correct on two different days."
+    },
+    {
+      "id": "k3-f06-l03-c5",
+      "prompt": "Show '\"Look at the sun,\" said Mom.' 'Read it.'",
+      "lookFor": "\"Look at the sun,\" said Mom.",
+      "ifNotYet": "Keep missed words in the daily 1-minute flash pile and recheck in 2 to 3 days. Continue to the next lesson.",
+      "standards": ["RF.K.3.c"],
+      "milestone": "Each word read within about 3 seconds; 4 of 5 items correct on two different days."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f06-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Snap Words: you, said, look, have",
+        "instructions_parent": "Read each direction to your child. They trace and write each snap word, saying it as they write. For the sentences, they read with their finger under each word, then draw. If they stop, ask 'Snap word or blend?'",
+        "items": [
+          {
+            "type": "trace-write",
+            "glyphs": ["you", "you", "said", "said"],
+            "prompt": "Trace and write you and said."
+          },
+          {
+            "type": "trace-write",
+            "glyphs": ["look", "look", "have", "have"],
+            "prompt": "Trace and write look and have."
+          },
+          {"type": "read-sentence", "sentence": "Look at the bug.", "prompt": "Read it. Draw it."},
+          {
+            "type": "read-sentence",
+            "sentence": "\"I have a pup,\" said Mom.",
+            "prompt": "Read it. Draw it."
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Draw a line between the words that are the same.",
+            "left": ["said", "look", "you", "have"],
+            "right": ["you", "have", "said", "look"]
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-sight-word-cards", "k3-pr-sentence-builder", "k3-pr-word-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Listen. Tap the word I say. Tap the word: go.",
+        "word": "go",
+        "options": [{"text": "to"}, {"text": "go"}, {"text": "dog"}],
+        "answer": 1,
+        "hints": [
+          "Look at the first letter of each word. go starts with g. Which words start with g?",
+          "Now look at the last letter. go ends with o. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: can.",
+        "word": "can",
+        "options": [{"text": "can"}, {"text": "cat"}, {"text": "and"}],
+        "answer": 0,
+        "hints": [
+          "Look at the first letter of each word. can starts with c. Which words start with c?",
+          "Now look at the last letter. can ends with n. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Listen. Tap the word I say. Tap the word: you.",
+        "word": "you",
+        "options": [{"text": "my"}, {"text": "you"}, {"text": "to"}],
+        "answer": 1,
+        "hints": [
+          "Look at the first letter of each word. you starts with y. Which words start with y?",
+          "Now look at the last letter. you ends with u. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: said.",
+        "word": "said",
+        "options": [{"text": "said"}, {"text": "sad"}, {"text": "see"}],
+        "answer": 0,
+        "hints": [
+          "Look at the first letter of each word. said starts with s. Which words start with s?",
+          "Now check every letter, one at a time: s, a, i, d. Which word has all of them?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: look.",
+        "word": "look",
+        "options": [{"text": "like"}, {"text": "log"}, {"text": "look"}],
+        "answer": 2,
+        "hints": [
+          "Look at the first letter of each word. look starts with l. Which words start with l?",
+          "Now look at the last letter. look ends with k. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Match the words that are the same.",
+        "bins": [{"text": "you"}, {"text": "said"}, {"text": "look"}, {"text": "have"}],
+        "items": [
+          {"text": "you", "bin": 0},
+          {"text": "said", "bin": 1},
+          {"text": "look", "bin": 2},
+          {"text": "have", "bin": 3}
+        ],
+        "hints": [
+          "What is the first letter of the word?",
+          "Which word starts the same way? Do all the other letters match too?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the words in order: Look at the sun.",
+        "items": [{"text": "Look"}, {"text": "at"}, {"text": "the"}, {"text": "sun."}],
+        "hints": [
+          "Which word starts with a capital letter? That one goes first.",
+          "Which word has the end mark? That one goes last. Read it to check."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the words in order: Look at the sun.",
+        "items": [{"text": "You"}, {"text": "have"}, {"letter": "a"}, {"text": "pup."}],
+        "hints": [
+          "Which word starts with a capital letter? That one goes first.",
+          "Which word has the end mark? That one goes last. Read it to check."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Read the sentence. Tap the picture that matches. Look at the bug.",
+        "options": [{"picture": "bag"}, {"picture": "bug"}, {"picture": "bus"}],
+        "answer": 1,
+        "hints": [
+          "Point to each word and read it. Which word names an animal or a thing?",
+          "Read that word again, sound by sound. Which picture shows it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You have a cup.",
+        "options": [{"picture": "cup"}, {"picture": "cap"}, {"picture": "cat"}],
+        "answer": 0,
+        "hints": [
+          "Point to each word and read it. Which word names an animal or a thing?",
+          "Read that word again, sound by sound. Which picture shows it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "\"I can hop,\" said the dog.",
+        "options": [{"picture": "pig"}, {"picture": "cat"}, {"picture": "dog"}],
+        "answer": 2,
+        "hints": [
+          "Point to each word and read it. Which word names an animal or a thing?",
+          "Read that word again, sound by sound. Which picture shows it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Quick check: listen. Tap the word I say. Tap the word: have.",
+        "word": "have",
+        "options": [{"text": "have"}, {"text": "hat"}, {"text": "is"}],
+        "answer": 0,
+        "hints": [
+          "Look at the first letter of each word. have starts with h. Which words start with h?",
+          "Now look at the last letter. have ends with e. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: like.",
+        "word": "like",
+        "options": [{"text": "look"}, {"text": "like"}, {"text": "is"}],
+        "answer": 1,
+        "hints": [
+          "Look at the first letter of each word. like starts with l. Which words start with l?",
+          "Now look at the last letter. like ends with e. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Snap Word Go Fish: Deal 5 cards each. Ask: 'Do you have said?' Read every card you ask for and every card you get. Pairs go down. The player with the most pairs wins."
+      }
+    ]
+  }
+}

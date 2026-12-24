@@ -1,0 +1,140 @@
+{
+  "id": "g4-h04-l01",
+  "order": 1,
+  "title": "Why have a constitution?",
+  "strand": "history",
+  "domain": "Civics",
+  "standards": ["D2.Civ.3.3-5", "D2.Civ.5.3-5"],
+  "objective": "Your child tries to run a made-up club under a plan like the Articles of Confederation, and sees why it fails. They match the old plan's problems to the Constitution's fixes, read the Preamble in plain words, and compare it with their state's constitution.",
+  "objectiveChild": "I can explain what a constitution is for, and how the new plan fixed problems in the old one.",
+  "durationMin": 36,
+  "sessions": 3,
+  "materials": [
+    "A ball and a cup",
+    "20 dried beans or coins",
+    "4 index cards",
+    "12 slips of paper",
+    "Paper and pencils",
+    "The first sentence of your state's constitution"
+  ],
+  "vocabulary": [
+    { "word": "constitution", "meaning": "The main plan for a government: who decides, how, and what they can't do." },
+    { "word": "Congress", "meaning": "The part of the national government that makes laws." },
+    { "word": "delegate", "meaning": "A person sent to speak and vote for others at a meeting." },
+    { "word": "compromise", "meaning": "A deal in which each side gives up something." },
+    { "word": "preamble", "meaning": "The opening words that say what a document is for." }
+  ],
+  "prerequisites": ["g4-h03-l03"],
+  "checks": [
+    {
+      "id": "g4-h04-l01-c1",
+      "prompt": "Say: 'The country already had a plan of government. Why did they write a new one? Give me one problem and how the Constitution fixed it.'",
+      "lookFor": "A real problem, such as no power to tax or needing all states to agree to a change, matched with its fix.",
+      "ifNotYet": "Run the treehouse club again with one trouble a day. Ask 'Which rule in the plan is stopping them?'",
+      "standards": ["D2.Civ.3.3-5"],
+      "milestone": "Explains why key parts of the Constitution were written."
+    },
+    {
+      "id": "g4-h04-l01-c2",
+      "prompt": "Say: 'What does a constitution do? Who has one besides the whole country?'",
+      "lookFor": "It sets up a government: who decides, how, and limits. Each state has its own constitution.",
+      "ifNotYet": "Look at the rules of a club or a sport together. Sort them into everyday rules and rules about who decides.",
+      "standards": ["D2.Civ.5.3-5"],
+      "milestone": "Explains what the U.S. and state constitutions set up."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-h04-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Why have a constitution?",
+        "instructions_parent": "Turn the problem and fix chart over first. In 1, any clear wording is fine; compare it with the answer key. In 8, look for a rule about changing the rules.",
+        "items": [
+          { "type": "problem", "text": "What is a constitution? Say it in your own words.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name two things Congress couldn't do under the Articles of Confederation.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why had the states made their first government so weak?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "How did the deal about Congress give something to both large and small states?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Look at the words \"We the People.\" Who do they say the government's power comes from?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Draw a cartoon with two pictures: the country under the old plan, and under the new one. Add a caption to each.", "answer": "space", "space": 2.1 },
+          { "type": "problem", "text": "Was the three-fifths deal fair? Give a reason, and say whom it helped and whom it hurt.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Two schools share one gym. Write three rules for sharing it. At least one should say how the rules can be changed.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "The country's first plan of government was too weak to pay its bills. What did they do next?", "show": [{ "text": "old plan" }, { "text": "secret meeting" }, { "text": "new plan" }] },
+      {
+        "type": "sort",
+        "say": "Which rules belong in a constitution, and which are everyday laws?",
+        "bins": [{ "text": "Constitution" }, { "text": "Everyday law" }],
+        "items": [
+          { "text": "How leaders are chosen", "bin": 0 },
+          { "text": "How fast cars may go", "bin": 1 },
+          { "text": "Who makes the laws", "bin": 0 },
+          { "text": "When the park closes", "bin": 1 }
+        ],
+        "hints": ["A constitution is rules about making rules.", "Does it tell you who decides, or what was decided?"]
+      },
+      {
+        "type": "choose",
+        "say": "What could Congress not do under the first plan?",
+        "options": [
+          { "text": "Hold a meeting" },
+          { "text": "Ask states for money" },
+          { "text": "Make states pay taxes" }
+        ],
+        "answer": 2,
+        "hints": ["In the treehouse club, what happened when the roof leaked?", "Asking and making are different. Which one could it do?"]
+      },
+      {
+        "type": "choose",
+        "say": "Why did the states make their first government so weak?",
+        "options": [
+          { "text": "They feared a ruler as strong as the king" },
+          { "text": "They ran out of paper" },
+          { "text": "They wanted the king to come back" }
+        ],
+        "answer": 0,
+        "hints": ["What had they just fought a war against?", "If a boss had bullied you, what kind of boss would you want next?"]
+      },
+      {
+        "type": "sort",
+        "say": "Big states and small states made a deal. Which part of Congress is it?",
+        "bins": [{ "text": "House" }, { "text": "Senate" }],
+        "items": [
+          { "text": "More people, more members", "bin": 0 },
+          { "text": "Every state gets two", "bin": 1 },
+          { "text": "Pleased the large states", "bin": 0 },
+          { "text": "Pleased the small states", "bin": 1 }
+        ],
+        "hints": ["Which one treats every state the same?", "The House is based on how many people live in a state."]
+      },
+      {
+        "type": "order",
+        "say": "Put the story in order.",
+        "items": [
+          { "text": "Independence is declared" },
+          { "text": "The weak first plan causes trouble" },
+          { "text": "Delegates meet in secret" },
+          { "text": "Nine states say yes to the new plan" }
+        ],
+        "hints": ["Which one happened in 1776?", "A plan has to be written before states can vote on it."]
+      },
+      {
+        "type": "choose",
+        "say": "Which government has a constitution?",
+        "options": [
+          { "text": "Only the national government" },
+          { "text": "The national government and every state" },
+          { "text": "Only the oldest states" }
+        ],
+        "answer": 1,
+        "hints": ["You read the first sentence of another one. Whose was it?", "States run governments too. What would they need?"]
+      },
+      { "type": "done", "say": "You know what a constitution is for: rules about who makes the rules.", "offscreen": "Pick a game. Who gets to change its rules, and how?" }
+    ]
+  }
+}

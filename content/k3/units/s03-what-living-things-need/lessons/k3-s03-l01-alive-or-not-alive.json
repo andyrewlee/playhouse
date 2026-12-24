@@ -1,0 +1,123 @@
+{
+  "id": "k3-s03-l01",
+  "order": 1,
+  "title": "Alive or not alive?",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["K-LS1-1"],
+  "objective": "Your child uses three questions to decide if something is alive: does it grow, does it need food or water, and did it come from another one like it? They give the same water to beans and pebbles and watch for a week to see which ones change.",
+  "objectiveChild": "I can tell if something is alive and say how I know.",
+  "durationMin": 19,
+  "sessions": 2,
+  "materials": [
+    "A wind-up toy or toy car",
+    "A living plant",
+    "About 10 dried beans",
+    "About 5 pebbles",
+    "Two clear plastic bags that zip shut",
+    "Two paper towels",
+    "Tape",
+    "15 beans or buttons for points",
+    "Paper and crayons"
+  ],
+  "vocabulary": [
+    { "word": "alive", "meaning": "Living. It grows, and it needs things like water." },
+    { "word": "living thing", "meaning": "A plant, an animal or a person." },
+    { "word": "seed", "meaning": "A small thing that a new plant can grow from." },
+    { "word": "grow", "meaning": "To get bigger and change." }
+  ],
+  "prerequisites": ["k3-s02-l02"],
+  "checks": [
+    {
+      "id": "k3-s03-l01-c1",
+      "prompt": "Point to a houseplant or a tree, then to a car. Say: 'Which one is alive? How do you know?'",
+      "lookFor": "The plant, because it grows, needs water or came from a seed, and not because it moves.",
+      "ifNotYet": "Ask the three questions about one plant and one machine each day. Measure a growing plant with a strip of paper and check it again a week later.",
+      "standards": ["K-LS1-1"],
+      "milestone": "Tells living things from things that aren't alive, with a reason."
+    },
+    {
+      "id": "k3-s03-l01-c2",
+      "prompt": "About a week after Day 1, look at the bean bag and the pebble bag. Say: 'We gave them both water. What happened? What does that tell you?'",
+      "lookFor": "The beans grew roots or swelled and split, and the pebbles stayed the same, so the beans were alive.",
+      "ifNotYet": "Lay a bean and a pebble next to the Day 0 drawings and find what changed. If no bean has sprouted, start again with beans from another bag.",
+      "standards": ["K-LS1-1"],
+      "milestone": "Tells living things from things that aren't alive, with a reason."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-s03-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Alive or not alive?",
+        "instructions_parent": "Read each one aloud. Name the four pictures in number 2 together before your child circles. The reason matters more than the answer in number 3, so write it down.",
+        "items": [
+          { "type": "oral", "text": "Tell me one question you can ask to find out if something is alive." },
+          { "type": "problem", "text": "Circle the things that are alive.", "answer": "none", "visual": { "kind": "figure", "width": 6, "height": 1.5, "shapes": [
+            { "rect": [0.62, 0.3, 0.2, 0.55], "fill": "wood" }, { "circle": [0.45, 0.95, 0.3], "fill": "grass" }, { "circle": [1.0, 0.95, 0.3], "fill": "grass" }, { "circle": [0.72, 1.17, 0.3], "fill": "grass" }, { "text": "tree", "at": [0.72, 0.05], "size": 13, "align": "center" },
+            { "rect": [1.8, 0.5, 1.1, 0.3], "fill": "yellow" }, { "poly": [2.0, 0.8, 2.15, 1.08, 2.6, 1.08, 2.75, 0.8], "fill": "sky" }, { "circle": [2.05, 0.48, 0.14], "fill": "dark" }, { "circle": [2.65, 0.48, 0.14], "fill": "dark" }, { "text": "car", "at": [2.35, 0.05], "size": 13, "align": "center" },
+            { "poly": [3.4, 0.38, 3.3, 0.65, 3.55, 0.95, 3.95, 1.02, 4.25, 0.75, 4.3, 0.38], "fill": "stone" }, { "text": "rock", "at": [3.8, 0.05], "size": 13, "align": "center" },
+            { "poly": [4.8, 0.7, 5.05, 0.95, 5.35, 0.98, 5.6, 0.75, 5.85, 0.98, 5.85, 0.42, 5.6, 0.65, 5.35, 0.42, 5.05, 0.45], "fill": "water" }, { "circle": [5.03, 0.76, 0.03], "fill": "dark" }, { "text": "fish", "at": [5.3, 0.05], "size": 13, "align": "center" } ] } },
+          { "type": "choice", "text": "A toy robot can walk and talk. Is it alive? How do you know?", "choices": ["alive", "not alive"] },
+          { "type": "problem", "text": "Draw something alive that doesn't walk, swim or fly.", "answer": "space", "space": 1.7 },
+          { "type": "oral", "text": "Nora has a bean and a button. They look the same. How can she find out which one is alive?" }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 5,
+    "screens": [
+      { "type": "show", "say": "Living things grow, and they need things like water.", "show": [{ "picture": "tree" }, { "picture": "cat" }, { "picture": "baby" }] },
+      {
+        "type": "choose",
+        "say": "Which one is alive?",
+        "options": [{ "picture": "car" }, { "picture": "flower" }, { "picture": "ball" }],
+        "answer": 1,
+        "hints": ["Which one can grow?", "Which one needs a drink of water?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is not alive?",
+        "options": [{ "picture": "bird" }, { "picture": "tree" }, { "picture": "robot" }],
+        "answer": 2,
+        "hints": ["Which one was never a baby and never grows?", "It can move, but somebody built it."]
+      },
+      {
+        "type": "sort",
+        "say": "Alive or not alive?",
+        "bins": [{ "text": "Alive" }, { "text": "Not alive" }],
+        "items": [
+          { "picture": "frog", "bin": 0 },
+          { "picture": "rock", "bin": 1 },
+          { "picture": "sunflower", "bin": 0 },
+          { "picture": "train", "bin": 1 },
+          { "picture": "ant", "bin": 0 },
+          { "picture": "cloud", "bin": 1 }
+        ],
+        "hints": ["Does it grow? Does it need food or water?", "Lots of things move. Ask if it was ever a baby or a seed."]
+      },
+      {
+        "type": "choose",
+        "say": "You put a bean and a pebble on a wet towel for a week. Which one will change and grow?",
+        "options": [{ "text": "the bean" }, { "text": "the pebble" }],
+        "answer": 0,
+        "hints": ["Which one is a seed?", "A living seed wakes up when it gets water."]
+      },
+      {
+        "type": "choose",
+        "say": "Ben says the tree isn't alive because it doesn't walk. What could you tell him?",
+        "options": [{ "text": "You're right" }, { "text": "It grows and it needs water" }],
+        "answer": 1,
+        "hints": ["Do all living things walk?", "Was the tree ever small? Does it need a drink?"]
+      },
+      {
+        "type": "order",
+        "say": "How does a sunflower grow? What comes first, next and last?",
+        "items": [{ "picture": "seed" }, { "picture": "sprout" }, { "picture": "sunflower" }],
+        "hints": ["What does a plant start out as?", "Seed first. Then a tiny green plant. Then what?"]
+      },
+      { "type": "done", "say": "You can tell what's alive!", "offscreen": "Find three living things without going far. Is one of them a plant?" }
+    ]
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "id": "k2-u04-l04",
+  "order": 4,
+  "title": "Retell It: Beginning, Middle, End",
+  "strand": "literacy",
+  "domain": "books-print",
+  "standards": ["RL.K.2", "SL.K.2", "PK.CS"],
+  "skills": ["rc-retell", "rc-ask-answer-details"],
+  "foundations": [
+    "ELOF P-LIT 4",
+    "ELOF P-LIT 5",
+    "CA PLF Reading 4.1",
+    "CA PLF Listening and Speaking 1.4"
+  ],
+  "objective": "I can tell a story back in order: beginning, middle and end.",
+  "objectiveChild": "I can tell a story back in order: beginning, middle and end.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "the story \"Pip Plants a Pumpkin\" (printed in this lesson)",
+    "simple props (a toy rabbit or any stuffed animal, a dried bean or seed, a cup or small bucket, an orange ball or an orange)",
+    "crayons",
+    "3 sheets of paper or the story cards",
+    "a familiar picture book with letters on the cover"
+  ],
+  "manipulatives": ["story-cards", "letter-cards"],
+  "vocabulary": [
+    "story",
+    "retell",
+    "beginning",
+    "middle",
+    "end",
+    "first",
+    "then",
+    "at the end",
+    "character (who)",
+    "setting (where)",
+    "problem",
+    "title",
+    "author"
+  ],
+  "review": ["k2-u03-l04", "k2-u04-l03", "k2-u02-l04", "k2-u01-l04"],
+  "checks": [
+    {
+      "id": "k2-u04-l04-check",
+      "prompt": "On Day 2 or during a Day 3 activity, after a story your child has heard at least twice, lay out the three cards. \"Tell me the story. What happened at the beginning? In the middle? At the end?\" Then ask: \"Who is it about? Where does it happen? What was the problem?\"",
+      "lookFor": "Tells all three parts in order with at least one key detail each, using the cards or props. Answers the who, where and problem questions.",
+      "ifNotYet": "Almost: Tells two parts in order, or needs a prompt for each part; answers who and where but not the problem.\nNot yet: Names a character or one event only, even with prompts.",
+      "standards": ["RL.K.2", "SL.K.2"],
+      "ifEasy": "Why questions: \"Why did the leaves droop?\" \"Why did Pip need Duck and Mouse?\" (cause and effect)",
+      "milestone": "Retells a familiar story with a clear beginning, middle and end, using story cards or props, on 2 different days with 2 different stories, and answers who, where and what-happened questions about it."
+    }
+  ],
+  "printablePdfs": ["printables/u04/k2-u04-l04.pdf"],
+  "printableSpec": {
+    "page_title": "Pip Plants a Pumpkin",
+    "instructions_for_parent": "Read Pip's story aloud first (it is in the lesson). Read each line here and let your child answer by circling, drawing and gluing. On the cut-and-glue part, your child tells the story while putting the cards in order: beginning, middle, end.",
+    "sections": [
+      {"type": "text", "text": "Pip the rabbit planted a seed. Let's tell Pip's story!"},
+      {
+        "type": "picture_choice_row",
+        "prompt": "Who is the story about? Circle Pip.",
+        "pictures": ["dog", "rabbit", "cat"],
+        "answer": ["rabbit"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "What did Pip carry to the thirsty plant? Circle it.",
+        "pictures": ["ball", "bucket", "hat"],
+        "answer": ["bucket"]
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Draw your favorite part of the story. Tell a grown-up about it.",
+        "lines": 0
+      },
+      {
+        "type": "sequence_cards",
+        "prompt": "Cut out the cards. Glue them in order: beginning, middle, end. Tell the story as you go.",
+        "steps": [
+          {"picture": "seed", "caption": "Pip plants a seed."},
+          {"picture": "bucket", "caption": "Pip brings water."},
+          {"picture": "pumpkin", "caption": "A big pumpkin grows!"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Let's hear a story about Pip the rabbit. Listen, then you'll tell it back!",
+        "show": {"picture": "rabbit"}
+      },
+      {
+        "type": "story",
+        "say": "",
+        "pages": [
+          {
+            "say": "Pip the rabbit lived next to a big garden. One morning, Pip found a seed. Pip dug a hole, planted the seed and said, grow, little seed, grow!",
+            "picture": "seed"
+          },
+          {
+            "say": "Every day Pip gave the seed water. The sun shone. A tiny green sprout came up!",
+            "picture": "sun"
+          },
+          {
+            "say": "Then it did not rain for a week. The leaves drooped. Oh no! Pip carried a big bucket of water. Slosh, slosh. The plant grew tall again.",
+            "picture": "bucket"
+          },
+          {
+            "say": "A yellow flower opened. It turned into a tiny pumpkin. The pumpkin grew bigger and bigger and bigger!",
+            "picture": "flower"
+          },
+          {
+            "say": "Pip and friends rolled the big orange pumpkin home. They made a pumpkin pie and shared it. The end.",
+            "picture": "pie"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Who is the story about?",
+        "hints": ["Pip has long ears and hops. Which picture is Pip?"],
+        "options": [{"picture": "rabbit"}, {"picture": "dog"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "At the beginning, what did Pip plant?",
+        "hints": ["What do you put in the ground to grow a plant?"],
+        "options": [{"picture": "seed"}, {"picture": "pie"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "In the middle, what did the plant need?",
+        "hints": ["The plant was thirsty. What does a thirsty plant need?"],
+        "options": [{"picture": "cake"}, {"picture": "drop"}, {"picture": "ball"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "What grew at the end?",
+        "hints": ["What did Pip make a pie from at the end?"],
+        "options": [{"picture": "fish"}, {"picture": "car"}, {"picture": "pumpkin"}],
+        "answer": 2
+      },
+      {
+        "type": "order",
+        "say": "Put Pip's story in order. Beginning, middle, end.",
+        "items": [
+          {"picture": "seed", "text": "Pip plants a seed."},
+          {"picture": "bucket", "text": "Pip brings water."},
+          {"picture": "pumpkin", "text": "A big pumpkin grows!"}
+        ]
+      },
+      {
+        "type": "listen",
+        "say": "Now tell a grown-up the story. Start with: First, Pip found a seed.",
+        "word": "first"
+      },
+      {
+        "type": "debug",
+        "say": "The robot told the pumpkin story. One step is wrong. Tap it.",
+        "hints": ["What does a seed need in the middle so it can grow?"],
+        "steps": [
+          {"picture": "seed", "name": "plant a seed"},
+          {"picture": "fire", "name": "light a fire"},
+          {"picture": "pumpkin", "name": "pick a pumpkin"}
+        ],
+        "wrong": 1,
+        "fix": {"picture": "drop", "name": "give it water"}
+      },
+      {"type": "done", "say": "You told the story in order: beginning, middle and end!"}
+    ]
+  }
+}

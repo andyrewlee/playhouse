@@ -1,0 +1,37 @@
+{
+	"name": "@playhouse/app",
+	"version": "1.0.0",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"dev": "vite",
+		"build": "vite build",
+		"build:single": "vite build --mode single",
+		"preview": "vite preview",
+		"test": "bun ../../tools/test-files.ts",
+		"typecheck": "effect-tsgo tsc --noEmit"
+	},
+	"dependencies": {
+		"@playhouse/art": "workspace:*",
+		"@playhouse/content": "workspace:*",
+		"@playhouse/curriculum": "workspace:*",
+		"@playhouse/door": "workspace:*",
+		"@playhouse/family": "workspace:*",
+		"@playhouse/infra": "workspace:*",
+		"@playhouse/ui": "workspace:*",
+		"@playhouse/uicontext": "workspace:*",
+		"@stylexjs/stylex": "0.19.2",
+		"@tensorflow/tfjs-backend-webgl": "4.22.0",
+		"@tensorflow/tfjs-converter": "4.22.0",
+		"@tensorflow/tfjs-core": "4.22.0",
+		"effect": "4.2.1"
+	},
+	"devDependencies": {
+		"@happy-dom/global-registrator": "^20",
+		"@stylexjs/unplugin": "0.19.2",
+		"happy-dom": "^20",
+		"typescript": "catalog:",
+		"vite": "8.3.8",
+		"vite-plugin-singlefile": "2.3.4"
+	}
+}

@@ -1,0 +1,200 @@
+{
+  "id": "g3-r01",
+  "number": 30,
+  "title": "Reading stories, plays and poems",
+  "theme": "Asking and answering questions with proof, characters and what the pictures add, fables, folktales and myths from around the world, literal and nonliteral language, chapters, scenes and stanzas, the narrator's point of view and our own, and comparing two stories in a series.",
+  "lessons": [
+    "g3-r01-l01",
+    "g3-r01-l02",
+    "g3-r01-l03",
+    "g3-r01-l04",
+    "g3-r01-l05",
+    "g3-r01-l06",
+    "g3-r01-l07"
+  ],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g3-r01-check-01",
+      "prompt": "Read The Lemonade Plan together. Then ask: 'Why did almost nobody buy lemonade at first? Show me the words that tell you.'",
+      "lookFor": "The stand was on a quiet street: one car drove by and did not stop, and Omar says 'Nobody comes down our street.' Your child points to those sentences.",
+      "ifNotYet": "Revisit g3-r01-l01. After each chapter you read together this week, ask one why question and find the proof in the words together. Then redo this standard's items on a new day.",
+      "standards": ["RL.3.1"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r01-l01", "g3-r01-l03"]
+    },
+    {
+      "id": "g3-r01-check-02",
+      "prompt": "Ask: 'Tell me one of Talia's traits, what she wants, and how she feels when nobody comes. Prove each one.'",
+      "lookFor": "A trait such as organized, bossy or determined (the clipboard and the lists); her motivation, to raise money for the animal shelter's dog food; and a feeling such as worried or stuck (she stared at her clipboard for a long time), then excited (her eyes lit up).",
+      "ifNotYet": "Revisit g3-r01-l02. With each new character in a read-aloud, fill three cards together: Trait, Wants, Feels. Then redo this standard's items on a new day.",
+      "standards": ["RL.3.3"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r01-l02", "g3-r01-l06"]
+    },
+    {
+      "id": "g3-r01-check-03",
+      "prompt": "Ask: 'Omar says, Our lemonade sold like hotcakes. Is that literal or nonliteral? What does it mean?'",
+      "lookFor": "Nonliteral. It sold very fast and lots of people bought it; the next sentence says the jug was empty in twenty minutes.",
+      "ifNotYet": "Revisit g3-r01-l04. Play Saying charades for a few minutes each day this week. Then redo this standard's items on a new day.",
+      "standards": ["RL.3.4"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r01-l04"]
+    },
+    {
+      "id": "g3-r01-check-04",
+      "prompt": "Ask: 'What does Chapter 1 do in this story? How does Chapter 2 build on it?'",
+      "lookFor": "Chapter 1 introduces Omar and Talia and her plan, and they make the lemonade and the sign. Chapter 2 builds on that plan: nobody comes, so Talia changes the plan and they sell out at the park and give the money to the shelter.",
+      "ifNotYet": "Revisit g3-r01-l05. In the chapter book you are reading, ask at the start of each chapter 'What from the last chapter does this one need?' Then redo this standard's items on a new day.",
+      "standards": ["RL.3.5"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r01-l05"]
+    },
+    {
+      "id": "g3-r01-check-05",
+      "prompt": "Ask: 'Who is the narrator? How does he see Talia? Now, what do you think of Talia, and why?'",
+      "lookFor": "Omar is the narrator, and he thinks Talia is the bossiest person in the world. Your child then gives a view of their own in their own words with a reason, such as 'I think she's a good leader, because her plan raised twelve dollars for the shelter.'",
+      "ifNotYet": "Revisit g3-r01-l06. Use three cards with a read-aloud: The narrator thinks, A character thinks, I think. Then redo this standard's items on a new day.",
+      "standards": ["RL.3.6"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r01-l06"]
+    },
+    {
+      "id": "g3-r01-check-06",
+      "prompt": "Show the check picture. Ask: 'What does the picture add that the words don't say? How does it show how hot the day is?'",
+      "lookFor": "At least one detail only the picture shows: the long line at the table, the dog staring at the jug, the players fanning their red faces, Talia pointing with her clipboard. The heat lines and the huge sun make the day feel blazing hot.",
+      "ifNotYet": "Revisit g3-r01-l02. Play Picture first with a picture book: look at the picture for 30 seconds before reading, then check what only the picture showed. Then redo this standard's items on a new day.",
+      "standards": ["RL.3.7"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r01-l02"]
+    },
+    {
+      "id": "g3-r01-check-07",
+      "prompt": "Read The Crow and the Pitcher together. Ask: 'Recount the fable in a few sentences. What is its lesson, and which details show it?'",
+      "lookFor": "The thirsty crow can't reach the low water or tip the pitcher; she drops in pebbles one at a time until the water rises and she drinks. Lesson: little by little you can solve a problem, or when one way doesn't work, think of a new one. Details: she tried two ways that failed, then dropped pebble after pebble.",
+      "ifNotYet": "Revisit g3-r01-l03. Retell a short fable each day this week with three or four paper strips, then ask 'What does it teach? What happened that shows it?' Then redo this standard's items on a new day.",
+      "standards": ["RL.3.2"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r01-l03", "g3-r01-l07"]
+    },
+    {
+      "id": "g3-r01-check-08",
+      "prompt": "Ask: 'Think about the two Badger and Wren stories, The Long Nap and The Deep Water. How are their settings different? How are their plots alike?'",
+      "lookFor": "Settings: winter at Badger's burrow in the snow, and summer at the river. Plots: in both, the friends want different things, Wren puts Badger first, and it ends well.",
+      "ifNotYet": "Revisit g3-r01-l07. Read two books from a series and fill a Setting, Plot and Theme chart together. Then redo this standard's items on a new day.",
+      "standards": ["RL.3.9"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r01-l07"]
+    },
+    {
+      "id": "g3-r01-check-09",
+      "prompt": "Ask your child to read the poem Summer Storm aloud.",
+      "lookFor": "Reads all three stanzas on their own with help on no more than two words, pausing between stanzas and reading with expression.",
+      "ifNotYet": "Revisit g3-r01-l05. Echo read a short poem each day: you read a stanza, your child reads it back, then your child reads it alone. Then redo this standard's items on a new day.",
+      "standards": ["RL.3.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r01-l01", "g3-r01-l05"]
+    },
+    {
+      "id": "g3-r01-check-10",
+      "prompt": "Ask: 'How did Talia and Omar fix their problem? Point to the sentences.'",
+      "lookFor": "They carried everything three blocks to the park and set up the table beside the soccer field, where hot, thirsty players and parents came. Your child points to those sentences.",
+      "ifNotYet": "Revisit g3-r01-l01. Ask one how question after each read-aloud this week and find the steps in the words together. Then redo this standard's items on a new day.",
+      "standards": ["RL.3.1"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r01-l01", "g3-r01-l03"]
+    },
+    {
+      "id": "g3-r01-check-11",
+      "prompt": "Ask: 'Talia moved the stand to the park. How did that action change what happened next?'",
+      "lookFor": "The soccer crowd came, the lemonade sold out in twenty minutes, they raised twelve dollars, gave it to the shelter and met Pickle, and Omar wanted to help with the next plan.",
+      "ifNotYet": "Revisit g3-r01-l02. Lay out the events of a story on strips and say 'because' between each one. Then redo this standard's items on a new day.",
+      "standards": ["RL.3.3"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r01-l02", "g3-r01-l06"]
+    },
+    {
+      "id": "g3-r01-check-12",
+      "prompt": "Ask: 'In Summer Storm, the wind began to moan and the clouds rolled off to sleep. Can wind moan or clouds sleep? What do those words mean?'",
+      "lookFor": "Nonliteral. The wind made a low, sad, howling sound; the clouds moved away and the storm ended.",
+      "ifNotYet": "Revisit g3-r01-l04. Draw the literal picture and the real meaning of a poem phrase side by side. Then redo this standard's items on a new day.",
+      "standards": ["RL.3.4"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r01-l04"]
+    },
+    {
+      "id": "g3-r01-check-13",
+      "prompt": "Ask: 'How many stanzas does Summer Storm have? What does each one tell, and how does each build on the one before?'",
+      "lookFor": "Three stanzas: the storm arrives (gray sky, wind, thunder); the rain pours and lightning flashes; the storm ends with sun and a rainbow. Each one moves the storm forward.",
+      "ifNotYet": "Revisit g3-r01-l05. Color each stanza of a poem a different color and say what each one adds. Then redo this standard's items on a new day.",
+      "standards": ["RL.3.5"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r01-l05"]
+    },
+    {
+      "id": "g3-r01-check-14",
+      "prompt": "Ask: 'How does Omar feel about Talia at the very end? Is that the same as what you think about her?'",
+      "lookFor": "Omar still says she is the bossiest person in the world, but he asks to help with the next plan, so he is starting to like her plans. Your child says whether their own view is the same or different, in their own words, with a reason.",
+      "ifNotYet": "Revisit g3-r01-l06. Reread the last paragraph of Ben Ruins Everything and this story's ending side by side, and look for the word that shows each narrator softening. Then redo this standard's items on a new day.",
+      "standards": ["RL.3.6"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r01-l06"]
+    },
+    {
+      "id": "g3-r01-check-15",
+      "prompt": "Point to Omar in the check picture. Ask: 'What does the picture show about Omar that the words in Chapter 2 don't say?'",
+      "lookFor": "He is grinning while he pours, so he is having fun and is happy with the plan, even though he complained in Chapter 1. The words never say he smiled.",
+      "ifNotYet": "Revisit g3-r01-l02. Before reading a page of a picture book, ask 'How does this character feel? What in the picture shows it?' Then read the words to check. Then redo this standard's items on a new day.",
+      "standards": ["RL.3.7"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r01-l02"]
+    },
+    {
+      "id": "g3-r01-check-16",
+      "prompt": "Ask: 'What is the central message of The Lemonade Plan? Which key details show it?'",
+      "lookFor": "When a plan doesn't work, don't give up: change it and try again (or working hard to help others pays off). Details: nobody came to the driveway; Talia thought and decided to go where the people are; they sold out at the park and gave the money to the shelter.",
+      "ifNotYet": "Revisit g3-r01-l07. After each read-aloud this week, ask 'What does this story teach? What happened that shows it?' Then redo this standard's items on a new day.",
+      "standards": ["RL.3.2"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r01-l03", "g3-r01-l07"]
+    },
+    {
+      "id": "g3-r01-check-17",
+      "prompt": "Ask: 'What do both Badger and Wren stories teach about friendship? How are the two themes different?'",
+      "lookFor": "Both: a good friend thinks about what the other friend needs. Different: in The Long Nap, Wren gives up sledding so Badger can sleep; in The Deep Water, Wren is patient while Badger learns to swim step by step.",
+      "ifNotYet": "Revisit g3-r01-l07. Fill only the Theme row of the comparison chart, one story at a time, then ask 'Same or different?' Then redo this standard's items on a new day.",
+      "standards": ["RL.3.9"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r01-l07"]
+    },
+    {
+      "id": "g3-r01-check-18",
+      "prompt": "Ask your child to read The Lemonade Plan aloud from 'Talia stared at her clipboard' to the end.",
+      "lookFor": "Reads the part on their own with help on no more than a few words, and the reading sounds like talking and makes sense.",
+      "ifNotYet": "Revisit g3-r01-l01. Take turns reading paragraphs of a chapter book every day this week, then let your child read a whole page alone. Then redo this standard's items on a new day.",
+      "standards": ["RL.3.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g3-r01-l01", "g3-r01-l05"]
+    },
+    {
+      "id": "g3-r01-check-m1",
+      "prompt": "Ask: 'Retell The Lemonade Plan the way Talia would tell it. Start with I. Then tell me: does Talia see the day the same way Omar does? What do you think?'",
+      "lookFor": "A recount in order told as Talia, such as 'I wanted to help the shelter, so I planned a lemonade stand. Nobody came, so I thought hard and moved us to the park, and we sold it all.' Then your child notes that Talia sees herself as a planner, not bossy, and gives a view of their own. Watch for: does your child keep the key events and keep the three points of view apart?",
+      "ifNotYet": "Revisit g3-r01-l07 and g3-r01-l06. Retell a story you know, then retell it again as a different character, starting with I, and finish with 'I think...'. Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["RL.3.2", "RL.3.6"],
+      "lessons": ["g3-r01-l06", "g3-r01-l07"]
+    },
+    {
+      "id": "g3-r01-check-m2",
+      "prompt": "Ask: 'In Chapter 2, Omar says My heart sank. What does that mean? How does that moment build on the plan from Chapter 1?'",
+      "lookFor": "Nonliteral: he suddenly felt disappointed. It builds on Chapter 1 because all the work there (the list, the twenty lemons, the sign) seemed wasted when only one person bought a cup.",
+      "ifNotYet": "Revisit g3-r01-l04 and g3-r01-l05. When a character's feelings change in a chapter book, find the phrase that shows it and ask what happened in the chapter before to cause it. Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["RL.3.4", "RL.3.5"],
+      "lessons": ["g3-r01-l04", "g3-r01-l05"]
+    }
+  ]
+}

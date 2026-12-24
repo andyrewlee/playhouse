@@ -1,0 +1,122 @@
+{
+  "id": "g7-s04-l03",
+  "order": 3,
+  "title": "Genes and the environment",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-LS1-5"],
+  "objective": "Your child grows two kinds of seed in light and in the dark, compares the averages, and explains with evidence how genes and the environment both affect how living things grow.",
+  "objectiveChild": "I can use evidence to explain how both genes and the environment change the way a living thing grows.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "24 radish seeds and 24 lentils, started 7 days before",
+    "Four clear cups, and cotton or paper towel",
+    "A bright windowsill and a dark closet with a box",
+    "A ruler in millimeters and graph paper",
+    "15 cards and a die"
+  ],
+  "vocabulary": [
+    { "word": "trait", "meaning": "Something about a living thing that you can see or measure, such as height or color." },
+    { "word": "environment", "meaning": "Everything around a living thing that affects it: food, light, warmth, water, space." },
+    { "word": "pigment", "meaning": "A substance that gives color to fur, skin, leaves or petals." },
+    { "word": "average", "meaning": "All the measurements added up and shared out equally." }
+  ],
+  "prerequisites": ["g7-s04-l02", "g7-s03-l01"],
+  "checks": [
+    {
+      "id": "g7-s04-l03-c1",
+      "prompt": "Say: 'I have two kinds of bean and two garden beds, one sunny and one shady. How would you find out how much is the bean and how much is the bed?'",
+      "lookFor": "Plants both kinds in both beds, several of each. Compares the same kind across beds for the environment, and different kinds in the same bed for genes.",
+      "ifNotYet": "Bring back the four cups or a sketch of them. Cover two at a time and ask 'What's the same? What's different? So what can this pair tell us?'",
+      "standards": ["MS-LS1-5"],
+      "milestone": "Explains with evidence how genes and environment affect growth."
+    },
+    {
+      "id": "g7-s04-l03-c2",
+      "prompt": "Say: 'One flowering bush gives cuttings to two neighbors. In one garden the flowers are blue, and in the other they're pink. What's going on?'",
+      "lookFor": "Cuttings have the same genes, so the difference comes from the place, such as the soil. The genes still matter, because most bushes can't do this at all.",
+      "ifNotYet": "Go back to the cat: 'Same genes on the ear and the belly. So what was different?' Then ask about the bush again.",
+      "standards": ["MS-LS1-5"],
+      "milestone": "Explains with evidence how genes and environment affect growth."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-s04-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Genes and the environment",
+        "instructions_parent": "Put the cups and the graph away. In 3 and 4, the reason matters most. In 8, look for a fair test.",
+        "items": [
+          { "type": "problem", "text": "Name three things in the environment that can change how an animal grows.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Sort these into mostly genes, mostly environment and clearly both: a person's blood type, a scar on a knee, the height of a sunflower, the language you speak.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "You have 20 cuttings from one plant, all with the same genes. You put 10 in shade and 10 in sun. The sun plants grow taller. Was it genes or the environment? How do you know?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Two kinds of tomato grow in the same bed, with the same water. One has fruit twice as big. What's the most likely cause? What would you check?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Here are the heights of two kinds of corn. Which kind is changed more by the soil? Show the sums.", "visual": { "kind": "table", "rows": [["", "Rich soil", "Poor soil"], ["Kind A", "240 cm", "150 cm"], ["Kind B", "160 cm", "130 cm"]] }, "answer": "space", "space": 1.0 },
+          { "type": "problem", "text": "A Siamese cat moves to a very cold house. Predict what may happen to its fur as new hair grows, and explain with the protein.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "In one country the average height of adults rose by 10 centimeters in 80 years. Tara says, \"Their genes must have improved.\" What's a better explanation, and why?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Plan a test to find out whether a goldfish stays small because of its genes or because of its tank. Say what you'd change, keep the same and measure.", "answer": "lines", "lines": 5 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Genes say what is possible. The place helps decide what happens.", "show": [{ "text": "same genes, two places" }, { "text": "two kinds, same place" }] },
+      {
+        "type": "choose",
+        "say": "Which two cups show what light does?",
+        "options": [
+          { "text": "Radish in light, lentil in the dark" },
+          { "text": "Radish in light, radish in the dark" },
+          { "text": "Radish in light, lentil in light" }
+        ],
+        "answer": 1,
+        "hints": ["Only one thing should be different.", "Keep the kind of seed the same."]
+      },
+      {
+        "type": "choose",
+        "say": "Seedlings from the dark closet are long and pale. What happens when they get light?",
+        "options": [
+          { "text": "Their genes change to green genes" },
+          { "text": "Nothing. They're a pale kind" },
+          { "text": "They start to turn green, because they always had the genes for it" }
+        ],
+        "answer": 2,
+        "hints": ["Did the closet change what's in their cells' instructions?", "They could make green all along. What was missing?"]
+      },
+      {
+        "type": "sort",
+        "say": "What was kept the same in each test?",
+        "bins": [{ "text": "Genes the same" }, { "text": "Place the same" }],
+        "items": [
+          { "text": "cuttings of one plant in three gardens", "bin": 0 },
+          { "text": "five breeds of hen in one yard", "bin": 1 },
+          { "text": "identical twins in two towns", "bin": 0 },
+          { "text": "two kinds of corn in one field", "bin": 1 }
+        ],
+        "hints": ["Cuttings and identical twins are copies.", "Different breeds or kinds have different genes."]
+      },
+      {
+        "type": "choose",
+        "say": "Why is a Siamese cat's tail darker than its back?",
+        "options": [
+          { "text": "The tail is cooler, so the pigment protein works there" },
+          { "text": "The tail has different genes" },
+          { "text": "The tail gets dirty" }
+        ],
+        "answer": 0,
+        "hints": ["Every cell in the cat has the same genes.", "Which parts of a cat lose the most heat?"]
+      },
+      {
+        "type": "choose",
+        "say": "Corn A is 240 cm in rich soil and 150 cm in poor soil. How much did the soil change it?",
+        "options": [{ "text": "390 cm" }, { "text": "150 cm" }, { "text": "90 cm" }],
+        "answer": 2,
+        "hints": ["Same kind, two places. How far apart are they?", "Take 150 away from 240."]
+      },
+      { "type": "done", "say": "You can untangle genes and environment with a fair test!", "offscreen": "Find two trees of the same kind with different shapes. What about the place could have done it?" }
+    ]
+  }
+}

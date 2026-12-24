@@ -1,0 +1,151 @@
+{
+  "id": "g6-m04-l04",
+  "order": 4,
+  "title": "Multiplying multi-digit decimals",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.NS.B.3", "MP2"],
+  "objective": "Your child multiplies multi-digit decimals with the standard algorithm: they multiply as if the numbers were whole, then place the decimal point so the product has as many decimal places as the two factors together (3.6 × 2.4 = 8.64, 0.06 × 0.4 = 0.024). They explain why the places add (a tenth of a tenth is a hundredth) and check every product with an estimate.",
+  "objectiveChild": "I can multiply decimals, put the decimal point in the right place, and explain why it goes there.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Grid paper",
+    "A pencil",
+    "Colored pencils",
+    "A ruler",
+    "A grocery receipt or produce label with a price per pound",
+    "An index card",
+    "A deck of cards",
+    "A family recipe",
+    "Measuring cups"
+  ],
+  "vocabulary": [
+    {"word": "factor", "meaning": "A number being multiplied. In 3.6 × 2.4, the factors are 3.6 and 2.4."},
+    {"word": "product", "meaning": "The answer to a multiplication."},
+    {"word": "decimal places", "meaning": "The digits to the right of the decimal point. 12.75 has 2 decimal places."},
+    {"word": "estimate", "meaning": "A close guess made with friendly numbers, used to check where the decimal point goes."}
+  ],
+  "prerequisites": ["g6-m04-l03"],
+  "checks": [
+    {
+      "id": "g6-m04-l04-c1",
+      "prompt": "Say: 'Multiply 7.25 × 4.8. Estimate first, and use your estimate to check where the decimal point goes.'",
+      "lookFor": "34.8 (or 34.800). 725 × 48 = 34,800, and 2 + 1 = 3 decimal places gives 34.800. The estimate 7 × 5 = 35 agrees.",
+      "ifNotYet": "Have your child write the estimate in a box before multiplying, then place the decimal point two ways: by counting places and by the estimate. If the two disagree, look for the slip together. Do one product a day for a week, then ask again.",
+      "standards": ["6.NS.B.3", "MP2"],
+      "milestone": "All checks right on one day, each with an estimate."
+    },
+    {
+      "id": "g6-m04-l04-c2",
+      "prompt": "Say: 'What is 0.03 × 0.7? Why does the answer have three decimal places?'",
+      "lookFor": "0.021. 3 × 7 = 21, and hundredths times tenths makes thousandths, so the product needs 3 decimal places, with a 0 written in front of the 21.",
+      "ifNotYet": "Shade a 10 by 10 grid: a tenth of a tenth is one small square, a hundredth. Then ask 'What is a tenth of a hundredth?' (a thousandth). Practice one tiny product a day for a week.",
+      "standards": ["6.NS.B.3"],
+      "milestone": "All checks right on one day, each with an estimate."
+    },
+    {
+      "id": "g6-m04-l04-c3",
+      "prompt": "Write 4.5 × 1.2 = 54. Say: 'Taylor got this answer. Is Taylor right? Convince me.'",
+      "lookFor": "No. 4.5 × 1.2 is a little more than 4.5, about 5, not 54. 45 × 12 = 540, and 2 decimal places makes 5.40, so the product is 5.4.",
+      "ifNotYet": "Ask 'Is 1.2 more or less than 1? So is the answer more or less than 4.5? By a lot or a little?' Practice placing the decimal point in products by estimating, one a day for a week.",
+      "standards": ["6.NS.B.3", "MP2"],
+      "milestone": "All checks right on one day, each with an estimate."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m04-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Multiplying multi-digit decimals",
+        "instructions_parent": "Your child estimates first, multiplies on the grid as if there were no decimal points, places the point by counting decimal places, and checks it against the estimate. Problems get harder as they go.",
+        "items": [
+          {"type": "problem", "text": "0.7 × 0.8", "answer": "box", "big": true, "box_width": 1.6, "visual": {"kind": "grid", "rows": 3, "cols": 10, "cell": 0.2}},
+          {"type": "problem", "text": "Each of 4 suitcases weighs 5.3 kg. How much do they weigh together?", "answer": "box", "box_width": 1.6, "visual": {"kind": "grid", "rows": 3, "cols": 10, "cell": 0.2}},
+          {"type": "problem", "text": "A garden bed is 2.6 m long and 1.5 m wide. What is its area?", "answer": "box", "box_width": 1.6, "visual": {"kind": "grid", "rows": 5, "cols": 10, "cell": 0.2}},
+          {"type": "problem", "text": "0.09 × 0.3", "answer": "box", "big": true, "box_width": 1.6, "visual": {"kind": "grid", "rows": 3, "cols": 10, "cell": 0.2}},
+          {"type": "problem", "text": "Gas costs $3.75 a gallon. What do 14.2 gallons cost?", "answer": "box", "box_width": 1.6, "visual": {"kind": "grid", "rows": 7, "cols": 10, "cell": 0.2}},
+          {"type": "problem", "text": "6.08 × 2.5", "answer": "box", "big": true, "box_width": 1.6, "visual": {"kind": "grid", "rows": 5, "cols": 10, "cell": 0.2}},
+          {"type": "problem", "text": "31.4 × 0.06", "answer": "box", "big": true, "box_width": 1.6, "visual": {"kind": "grid", "rows": 3, "cols": 10, "cell": 0.2}},
+          {"type": "problem", "text": "125.5 × 0.24", "answer": "box", "big": true, "box_width": 1.6, "visual": {"kind": "grid", "rows": 6, "cols": 10, "cell": 0.2}},
+          {"type": "problem", "text": "Amara buys 3.4 meters of fabric at $8.95 a meter. How much does it cost?", "answer": "box", "box_width": 1.6, "visual": {"kind": "grid", "rows": 6, "cols": 10, "cell": 0.2}},
+          {"type": "problem", "text": "Bao says 0.5 × 0.5 = 2.5. Is Bao right? Fix it and explain.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Multiply as if the numbers were whole. Then count the decimal places in both factors: the product gets that many.", "show": [{"text": "3.6 × 2.4"}, {"text": "36 × 24 = 864"}, {"text": "8.64"}]},
+      {
+        "type": "equation",
+        "say": "First multiply as if the decimals were whole numbers.",
+        "a": 36,
+        "b": 24,
+        "op": "×",
+        "options": [744, 854, 864],
+        "answer": 864,
+        "hints": [
+          "Break it up: what is 36 × 20? What is 36 × 4?",
+          "Add the two parts together."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "So what is 3.6 × 2.4?",
+        "options": [{"text": "86.4"}, {"text": "8.64"}, {"text": "0.864"}],
+        "answer": 1,
+        "hints": [
+          "How many decimal places does each factor have? Add them up.",
+          "Estimate: 3.6 is about 4 and 2.4 is about 2. Which answer is close to their product?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 12.75 × 3.2?",
+        "options": [{"text": "408"}, {"text": "4.08"}, {"text": "40.8"}],
+        "answer": 2,
+        "hints": [
+          "Estimate: 12.75 is about 13 and 3.2 is about 3. About how much is the product?",
+          "1275 × 32 is 40,800. How many decimal places do the factors have together?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 0.06 × 0.4?",
+        "options": [{"text": "0.024"}, {"text": "0.24"}, {"text": "2.4"}],
+        "answer": 0,
+        "hints": [
+          "0.4 is less than 1. Is the product more or less than 0.06?",
+          "6 × 4 is 24. The factors have 3 decimal places together. What do you write in front of the 24 to make 3 places?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the best estimate for 24.15 × 1.08?",
+        "options": [{"text": "about 2.4"}, {"text": "about 24"}, {"text": "about 240"}],
+        "answer": 1,
+        "hints": [
+          "Is 1.08 close to 1, to 10 or to 0.1?",
+          "What happens to a number when you multiply it by about 1?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Taylor says 4.5 × 1.2 = 54. What is the right product?",
+        "options": [{"text": "54"}, {"text": "0.54"}, {"text": "5.4"}],
+        "answer": 2,
+        "hints": [
+          "1.2 is a little more than 1. So is the product a little more or a lot more than 4.5?",
+          "45 × 12 is 540. How many decimal places do the factors have together?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You multiplied decimals, placed the decimal point by counting places, and checked it with an estimate.",
+        "offscreen": "At the grocery store, find something sold by weight. Multiply its price per pound by the weight of what you buy, then check the label."
+      }
+    ]
+  }
+}

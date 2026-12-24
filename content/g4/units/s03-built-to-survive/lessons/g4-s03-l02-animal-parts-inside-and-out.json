@@ -1,0 +1,123 @@
+{
+  "id": "g4-s03-l02",
+  "order": 2,
+  "title": "Animal parts, inside and out",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["4-LS1-1"],
+  "objective": "Your child tests how a layer of fat protects a hand in ice water, and argues from evidence that an animal's outside and inside parts work together to help it survive.",
+  "objectiveChild": "I can argue how an animal's inside and outside parts help it survive.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "4 zip bags, big enough for a hand",
+    "About 2 cups of solid shortening or lard",
+    "A big bowl, cold water and two trays of ice",
+    "A timer and a towel",
+    "Tape",
+    "Tweezers or a clothespin, a spoon, a straw and chopsticks",
+    "Dry rice, marbles, rubber bands, bits of cork, and paper cups",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "blubber", "meaning": "A thick layer of fat under the skin of seals, whales and walruses." },
+    { "word": "insulator", "meaning": "Something that slows heat down." },
+    { "word": "blood pressure", "meaning": "How hard blood pushes on the tubes that carry it." },
+    { "word": "valve", "meaning": "A flap that lets something flow one way and not the other." },
+    { "word": "survive", "meaning": "To stay alive." }
+  ],
+  "prerequisites": ["g4-s03-l01"],
+  "checks": [
+    {
+      "id": "g4-s03-l02-c1",
+      "prompt": "Say: 'Choose an animal. Tell me one outside part and one inside part. Convince me that each helps it survive, grow, behave or have babies.'",
+      "lookFor": "One external and one internal structure, the job of each, and evidence or a clear reason, such as what would go wrong without it.",
+      "ifNotYet": "Start from the animal's biggest problem: food, cold, danger or finding a mate. Ask which part helps, and then what has to happen inside the body.",
+      "standards": ["4-LS1-1"],
+      "milestone": "Argues from evidence that parts of plants and animals help them survive."
+    },
+    {
+      "id": "g4-s03-l02-c2",
+      "prompt": "Say: 'We put one hand in a glove with fat and one in a glove without. Use what happened to argue that blubber helps a whale.'",
+      "lookFor": "The hand with fat stayed comfortable longer in the same ice water, so a layer of fat slows heat leaving the body, and that helps a whale in cold seas.",
+      "ifNotYet": "Do a 30-second version again, with your child describing both hands aloud. Then ask 'What was the only difference between the gloves?'",
+      "standards": ["4-LS1-1"],
+      "milestone": "Argues from evidence that parts of plants and animals help them survive."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-s03-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Animal parts, inside and out",
+        "instructions_parent": "Your child works from memory. In 5, check for one outside part and two inside parts. In 7 and 8, the parts should be used as reasons.",
+        "items": [
+          { "type": "problem", "text": "What is the difference between an internal and an external structure?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "How does blubber help a seal? Give two ways.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "In our test, why did one glove have no fat in it?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "How many bones are in a giraffe's neck? How does it get to be so long?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a giraffe with its head down to drink. Show and label one outside part and two inside parts that help it do this safely.", "answer": "space", "space": 2.2 },
+          { "type": "problem", "text": "Asha says, \"The giraffe's neck got long because giraffes kept stretching.\" What would you tell her?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A bird has long thin legs, a long pointed beak and strong wings. Where do you think it finds food? Use its parts as evidence.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Invent an animal that lives in a dark, cold cave and eats insects. Give it one external and one internal structure, and argue that each helps it survive.", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Every animal's body solves problems. Some of the parts are hidden inside.", "show": [{ "text": "outside" }, { "text": "inside" }] },
+      {
+        "type": "sort",
+        "say": "Is this part of an animal external or internal?",
+        "bins": [{ "text": "External" }, { "text": "Internal" }],
+        "items": [
+          { "text": "heart", "bin": 1 },
+          { "text": "beak", "bin": 0 },
+          { "text": "bones", "bin": 1 },
+          { "text": "claws", "bin": 0 },
+          { "text": "lungs", "bin": 1 }
+        ],
+        "hints": ["Could you see it on a living animal without an X-ray?", "External parts are on the outside, where you could touch them."]
+      },
+      {
+        "type": "choose",
+        "say": "How does blubber keep a seal warm?",
+        "options": [{ "text": "It makes its own heat, like a heater" }, { "text": "It keeps the water away" }, { "text": "It slows the heat leaving the body" }],
+        "answer": 2,
+        "hints": ["If you left blubber alone in ice water, would it stay warm?", "The seal's body makes the warmth. What does the fat do to it?"]
+      },
+      {
+        "type": "choose",
+        "say": "You test a glove with fat in ice water. Why also test a glove without fat?",
+        "options": [{ "text": "To see if the fat made the difference" }, { "text": "To use up the bags" }, { "text": "To make the water colder" }],
+        "answer": 0,
+        "hints": ["What if the plastic bag kept your hand warm all by itself?", "The two gloves are the same except for one thing."]
+      },
+      {
+        "type": "choose",
+        "say": "A giraffe's neck is about six feet long. How many bones are in it?",
+        "options": [{ "text": "About fifty" }, { "text": "Seven, the same as yours" }, { "text": "One very long bone" }],
+        "answer": 1,
+        "hints": ["Nearly all mammals have the same number, even a mouse.", "The bones are not more in number. They are longer."]
+      },
+      {
+        "type": "place",
+        "say": "Which part solves each problem?",
+        "items": [{ "text": "Blood must reach a brain far above" }, { "text": "Leaves are between thorns" }, { "text": "Blood could rush back to the head" }],
+        "spots": [{ "text": "a long, curling tongue" }, { "text": "valves in the neck" }, { "text": "a big, strong heart" }],
+        "answer": [2, 0, 1],
+        "hints": ["Which part pumps? Which part grabs?", "A valve is a one-way door. Which problem needs a door?"]
+      },
+      {
+        "type": "choose",
+        "say": "Why do giraffes have long necks today?",
+        "options": [{ "text": "They stretched to reach leaves, and it stuck" }, { "text": "They decided to be tall" }, { "text": "Long-necked ones did better and had more young" }],
+        "answer": 2,
+        "hints": ["If you hang from a bar every day, will your children have long arms?", "Animals are born a little different. Which ones had more babies?"]
+      },
+      { "type": "done", "say": "You can explain a body from the inside out!", "offscreen": "Watch an animal for two minutes. Name a part you saw it use and a hidden part that helped." }
+    ]
+  }
+}

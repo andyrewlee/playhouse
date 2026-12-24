@@ -1,0 +1,4 @@
+MoveNet MultiPose Lightning, by Google, under the Apache License 2.0.
+https://www.kaggle.com/models/google/movenet/tfJs/multipose-lightning
+https://www.apache.org/licenses/LICENSE-2.0
+Unchanged. It runs in the browser (src/play/camera.ts); no picture leaves the device.

@@ -1,0 +1,138 @@
+{
+  "id": "k2-u06-l06",
+  "order": 6,
+  "title": "Add-To Stories",
+  "strand": "math",
+  "domain": "operations",
+  "standards": ["K.OA.A.1", "K.OA.A.2"],
+  "skills": ["oa-word-problems", "oa-add-subtract-meaning", "mp-model"],
+  "foundations": ["ELOF P-MATH 6", "CA PLF Number Sense 2.2", "CA PLF Number Sense 2.4"],
+  "objective": "I can act out a story where more come, and tell how many now.",
+  "objectiveChild": "I can act out a story where more come, and tell how many now.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "10 counters or small toys (toy people, blocks, buttons)",
+    "the five-frame mat (the fire truck's 5 seats)",
+    "a sheet of paper with a simple barn or fire truck drawn on it (the story mat)",
+    "a shoebox with a slot cut in the lid (a mailbox) and 5 paper 'letters' (Day 2)",
+    "dot cards 1 to 4"
+  ],
+  "manipulatives": ["five-frame", "counters", "part-whole-mat", "dot-cards"],
+  "vocabulary": [
+    "at the start",
+    "and then",
+    "how many now",
+    "more",
+    "join",
+    "came",
+    "add",
+    "all together",
+    "in all",
+    "make (2 and 1 make 3)",
+    "count them all",
+    "bigger"
+  ],
+  "review": ["k2-u05-l06", "k2-u05-l05", "k2-u03-l05", "k2-u01-l06"],
+  "checks": [
+    {
+      "id": "k2-u06-l06-check",
+      "prompt": "During play this week, tell 5 add-to stories with totals of 5 or less (for example 2 and 1, 1 and 3, 3 and 2, 4 and 1, 2 and 2). Let your child use counters or fingers.",
+      "lookFor": "acts out 4 of 5 stories, counts all, and answers \"How many now?\" correctly, without help.",
+      "ifNotYet": "Almost: gets the total when you prompt each step (\"Put 2. Now 1 more. Count them all.\"), or gets 2 or 3 of 5.\nNot yet: puts out counters but can't give the total, or gives a number from the story. Go back to \"one more\" stories with real toys and totals to 3.",
+      "standards": ["K.OA.A.1", "K.OA.A.2"],
+      "ifEasy": "Hide the start: put 2 counters under a cup, say \"2 are hiding,\" then add 1 more in sight. \"How many now?\" Your child can count on from 2: \"2... 3!\" (Counting on is just beginning at this age; keep it playful.)",
+      "milestone": "Acts out 4 of 5 add-to stories with totals up to 5 using counters or fingers and answers 'How many now?' correctly, on 3 different days, in 2 formats (story mat and fingers, the Day 2 mailbox or the app)."
+    }
+  ],
+  "printablePdfs": ["printables/u06/k2-u06-l06.pdf"],
+  "printableSpec": {
+    "page_title": "And Then More Came!",
+    "instructions_for_parent": "Read each story aloud. Your child acts it out first with counters or fingers. Then your child counts the pictures to check and circles how many now. In the last box your child draws the story; help with the words.",
+    "sections": [
+      {
+        "type": "count_and_circle",
+        "prompt": "2 ducks swim. And then 2 more ducks come. Act it out. How many now?",
+        "items": [{"picture": "duck", "count": 4, "choices": [2, 3, 4]}]
+      },
+      {
+        "type": "count_and_circle",
+        "prompt": "3 eggs in the farmer's basket. And then the hen lays 1 more. How many now?",
+        "items": [{"picture": "egg", "count": 4, "choices": [3, 4, 5]}]
+      },
+      {
+        "type": "count_and_circle",
+        "prompt": "1 fire truck is at the fire station. And then 4 more drive in. How many now?",
+        "items": [{"picture": "firetruck", "count": 5, "choices": [1, 4, 5]}]
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Draw 2 apples. And then draw 1 more. How many now?",
+        "lines": 0
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "story",
+        "say": "",
+        "pages": [
+          {"say": "At the start, the farmer has 2 eggs.", "picture": "farmer"},
+          {"say": "And then the hen lays 1 more egg.", "picture": "hen"},
+          {"say": "How many now? 1, 2, 3. Three eggs! 2 and 1 make 3.", "picture": "egg"}
+        ]
+      },
+      {
+        "type": "build",
+        "say": "Put 2 eggs in. And then 1 more!",
+        "target": 3,
+        "container": "five-frame",
+        "item": "egg"
+      },
+      {
+        "type": "count",
+        "say": "Count them all. How many eggs now?",
+        "picture": "egg",
+        "count": 3,
+        "arrangement": "line",
+        "options": [2, 3],
+        "answer": 3
+      },
+      {"type": "show", "say": "2 ducks swim. And then 2 more come!", "show": {"picture": "duck"}},
+      {
+        "type": "choose",
+        "say": "2 ducks and then 2 more. How many now?",
+        "options": [{"dots": 3}, {"dots": 4}],
+        "answer": 1
+      },
+      {
+        "type": "build",
+        "say": "3 kids sit with the teacher. And then 2 more!",
+        "target": 5,
+        "container": "five-frame",
+        "item": "kid"
+      },
+      {
+        "type": "choose",
+        "say": "3 and then 2 more. How many now?",
+        "options": [{"numeral": 4}, {"numeral": 5}, {"numeral": 3}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "1 cookie, and then 3 more. How many now?",
+        "options": [{"dots": 2}, {"dots": 3}, {"dots": 4}],
+        "answer": 2
+      },
+      {
+        "type": "choose",
+        "say": "0 cookies, and then 2 more. How many now?",
+        "options": [{"numeral": 0}, {"numeral": 2}],
+        "answer": 1
+      },
+      {"type": "done", "say": "You acted out every story! More came, so there were more."}
+    ]
+  }
+}

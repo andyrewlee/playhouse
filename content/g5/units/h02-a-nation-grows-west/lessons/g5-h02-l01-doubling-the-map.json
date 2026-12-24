@@ -1,0 +1,294 @@
+{
+  "id": "g5-h02-l01",
+  "order": 1,
+  "title": "Doubling the map",
+  "strand": "history",
+  "domain": "History",
+  "standards": [
+    "D2.His.1.3-5",
+    "D2.Geo.6.3-5"
+  ],
+  "objective": "Your child works out the price of the Louisiana Purchase, links it on a timeline to the revolution in Haiti, and places people on a map to explain why villages stood where they did. They see that France sold a claim to land where many nations already lived.",
+  "objectiveChild": "I can link events in different places on a timeline, and explain why people lived where they did.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "A large sheet of paper with a rough map",
+    "A calculator",
+    "10 dry beans",
+    "About 160 centimeters of string or taped paper, with clothespins or tape",
+    "8 slips for the timeline",
+    "Colored pencils",
+    "Paper and a pencil",
+    "A book to hide behind"
+  ],
+  "vocabulary": [
+    {
+      "word": "claim",
+      "meaning": "A statement that something belongs to you, or that something is true."
+    },
+    {
+      "word": "territory",
+      "meaning": "A large area of land that a government controls or says it controls."
+    },
+    {
+      "word": "revolution",
+      "meaning": "When people overthrow those who rule them."
+    },
+    {
+      "word": "port",
+      "meaning": "A place where ships load and unload."
+    },
+    {
+      "word": "expedition",
+      "meaning": "A long trip made to find something out."
+    }
+  ],
+  "prerequisites": [
+    "g5-h01-l04"
+  ],
+  "checks": [
+    {
+      "id": "g5-h02-l01-c1",
+      "prompt": "Hand your child three slips: 'Haiti becomes independent', 'France sells Louisiana', 'Lewis and Clark reach the Mandan villages'. Say: 'Which of these happened within about two years of each other? How is one connected to another?'",
+      "lookFor": "Says that all three happened in 1803 and 1804, and explains that losing its army and its sugar island in Haiti made France willing to sell.",
+      "ifNotYet": "Hang the cards again with a thread between Haiti and the Purchase. Tell the story aloud each day, letting your child add one more 'so'.",
+      "standards": [
+        "D2.His.1.3-5"
+      ],
+      "milestone": "Uses a timeline to connect events that happened in different places."
+    },
+    {
+      "id": "g5-h02-l01-c2",
+      "prompt": "Show a map with rivers and no towns. Say: 'It is 1803. Where would you expect the most people? Where fewer? Why?'",
+      "lookFor": "Chooses river valleys, forks and the river's mouth, and gives reasons to do with water, soil, wood, travel or trade.",
+      "ifNotYet": "Use the beans on a sketch of your own area. Ask for a reason for each bean, then try the Missouri again.",
+      "standards": [
+        "D2.Geo.6.3-5"
+      ],
+      "milestone": "Explains how land and ways of life affect where people live."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g5-h02-l01.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Doubling the map",
+        "instructions_parent": "Put the timeline and map away first. In 2, the order matters, not the exact years. In 7, any true fact about the people living there is fine.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "What did the United States buy in 1803, and from whom?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Put these in order: Haiti declares independence, enslaved people rise up in Saint-Domingue, the Louisiana Purchase, Louisiana becomes a state.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "How did events in Haiti help cause the Louisiana Purchase?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Why did Jefferson want New Orleans so much?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Name two reasons the Mandan and Hidatsa villages stood where they did.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Draw a simple map of a river with a mouth at the sea. Mark two places where you would expect many people to live and one where you would expect few. Write why.",
+            "answer": "space",
+            "space": 1.8
+          },
+          {
+            "type": "problem",
+            "text": "Rosa's book says, \"In 1803 the United States bought an empty wilderness.\" Correct the sentence and give one fact to prove it.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "A country buys an island from another country. A thousand people live there. What questions should be asked before the sale? Write two.",
+            "answer": "lines",
+            "lines": 3
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "In 1803 the United States doubled its size on paper. Let's think about why, and who was already there.",
+        "show": [
+          {
+            "text": "Paris"
+          },
+          {
+            "text": "Haiti"
+          },
+          {
+            "text": "Missouri River"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why did France suddenly want to sell Louisiana?",
+        "options": [
+          {
+            "text": "It had lost its army and its sugar island in Haiti"
+          },
+          {
+            "text": "It thought the land was cursed"
+          },
+          {
+            "text": "The people living there had asked it to"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "What had Napoleon wanted Louisiana for?",
+          "Louisiana was meant to feed the sugar island. What happened there?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these in order, from first to last.",
+        "items": [
+          {
+            "text": "Enslaved people rise up in Saint-Domingue"
+          },
+          {
+            "text": "Napoleon sends an army there"
+          },
+          {
+            "text": "France sells Louisiana"
+          },
+          {
+            "text": "Louisiana becomes a state"
+          }
+        ],
+        "hints": [
+          "Which event started the story in 1791?",
+          "Napoleon sold only after his army was lost."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What did the United States really buy in 1803?",
+        "options": [
+          {
+            "text": "Empty land that nobody had seen"
+          },
+          {
+            "text": "France's claim to land where many nations lived"
+          },
+          {
+            "text": "Only the city of New Orleans"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Who met Lewis and Clark along the river?",
+          "France could sell its own claim. Could it sell other people's homes?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Would you expect many people or few to live here in 1803?",
+        "bins": [
+          {
+            "text": "Many"
+          },
+          {
+            "text": "Few"
+          }
+        ],
+        "items": [
+          {
+            "text": "where two rivers meet",
+            "bin": 0
+          },
+          {
+            "text": "a dry plain far from water",
+            "bin": 1
+          },
+          {
+            "text": "the mouth of a big river",
+            "bin": 0
+          },
+          {
+            "text": "a snowy mountaintop",
+            "bin": 1
+          }
+        ],
+        "hints": [
+          "Where could you grow corn and tie up a boat?",
+          "Think about water, food and trade."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why did farmers in Ohio care who owned New Orleans?",
+        "options": [
+          {
+            "text": "They wanted to go there for the winter"
+          },
+          {
+            "text": "Their goods went down the river and through its port"
+          },
+          {
+            "text": "It was the nation's capital"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "How could heavy flour travel before trucks and trains?",
+          "The Mississippi was their road. Where does it end?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The Mandan and Hidatsa villages were bigger than St. Louis. Why had traders from many nations been coming there for years?",
+        "options": [
+          {
+            "text": "The villagers grew extra corn and lived on a river route"
+          },
+          {
+            "text": "It was the only place with snow"
+          },
+          {
+            "text": "Lewis and Clark had told them to"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Were the traders there before or after Lewis and Clark?",
+          "What could the villagers sell to people who hunted buffalo?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You linked an island, a city and a river!",
+        "offscreen": "Find the oldest part of a town near you on a map. What is it close to?"
+      }
+    ]
+  }
+}

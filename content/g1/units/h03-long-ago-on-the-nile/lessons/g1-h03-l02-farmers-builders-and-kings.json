@@ -1,0 +1,118 @@
+{
+  "id": "g1-h03-l02",
+  "order": 2,
+  "title": "Farmers, builders and kings",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.His.2.K-2", "D2.His.14.K-2"],
+  "objective": "Your child follows one harvest from the farmer to the king and the builders, and compares work in ancient Egypt with work today. They give possible reasons for things that people did long ago, and use a clue to choose the best one.",
+  "objectiveChild": "I can tell who did what in ancient Egypt, and give possible reasons for what people did.",
+  "durationMin": 22,
+  "sessions": 3,
+  "materials": [
+    "A crumpled paper with the list from the lesson",
+    "10 slips of paper",
+    "50 pieces of dry pasta",
+    "5 small plates or napkins",
+    "A bowl",
+    "A die",
+    "Paper, a pencil and crayons"
+  ],
+  "vocabulary": [
+    { "word": "pharaoh", "meaning": "The king of ancient Egypt." },
+    { "word": "scribe", "meaning": "A person whose job was to read, write and keep lists." },
+    { "word": "tomb", "meaning": "A place where a dead person is laid to rest." },
+    { "word": "tax", "meaning": "What people pay to the king or the government." },
+    { "word": "harvest", "meaning": "The food that farmers bring in from the fields." }
+  ],
+  "prerequisites": ["g1-h03-l01"],
+  "checks": [
+    {
+      "id": "g1-h03-l02-c1",
+      "prompt": "Say: 'How was work in ancient Egypt like work today? How was it different? Think about who did it, how they were paid and what happened if they were sick.'",
+      "lookFor": "One likeness, such as sick days or a list of who came, and one difference, such as being paid in grain.",
+      "ifNotYet": "Make the two columns again, and add one row a day.",
+      "standards": ["D2.His.2.K-2"],
+      "milestone": "Compares life long ago with life today."
+    },
+    {
+      "id": "g1-h03-l02-c2",
+      "prompt": "Say: 'The men who built the king's tombs put down their tools and went to sit behind a temple. What are three possible reasons? What clue would tell us which one is right?'",
+      "lookFor": "Two or three reasons that fit ancient Egypt, and a clue such as something that was written down.",
+      "ifNotYet": "Play 'two possible reasons' about small things at home, and always ask what clue would help.",
+      "standards": ["D2.His.14.K-2"],
+      "milestone": "Gives possible reasons for something that happened in the past."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-h03-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Farmers, builders and kings",
+        "instructions_parent": "Read each question aloud. For possible reasons, take any that would fit ancient Egypt. In 7, let your child explain each arrow to you.",
+        "items": [
+          { "type": "problem", "text": "What was the king of Egypt called?", "answer": "lines", "lines": 1 },
+          { "type": "choice", "text": "What work did most people in Egypt do?", "choices": ["farming", "building tombs", "writing lists"] },
+          { "type": "problem", "text": "How were builders paid, when there were no coins?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Why did someone write that Seba was stung by a scorpion?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Name one way that work in Egypt was like work today, and one way it was different.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "The tomb builders once stopped work and sat down behind a temple. Give two possible reasons. Which clue helps us know the real one?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Draw a farmer, a king and a builder. Use arrows to show how the grain moved.", "answer": "space", "space": 1.8 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "In ancient Egypt there was one king, and very many farmers. Who needed whom?", "show": [{ "text": "king" }, { "text": "builder" }, { "text": "farmer" }] },
+      {
+        "type": "choose",
+        "say": "Most people in ancient Egypt did which kind of work?",
+        "options": [{ "text": "They were kings." }, { "text": "They were scribes." }, { "text": "They were farmers." }],
+        "answer": 2,
+        "hints": ["Think of the wide bottom of the triangle.", "What does everybody need every day?"]
+      },
+      {
+        "type": "order",
+        "say": "How did a builder get his bread? Put it in order.",
+        "items": [{ "text": "Farmers grow the grain." }, { "text": "The king takes a part as tax." }, { "text": "The king pays the builder with grain." }, { "text": "The builder's family bakes bread." }],
+        "hints": ["Where does the grain begin?", "The king can't pay with it until he has it."]
+      },
+      {
+        "type": "sort",
+        "say": "Could it be a real reason to miss work in ancient Egypt?",
+        "bins": [{ "text": "Could be" }, { "text": "No way" }],
+        "items": [
+          { "text": "stung by a scorpion", "bin": 0 },
+          { "text": "the bus was late", "bin": 1 },
+          { "text": "sick in bed", "bin": 0 },
+          { "text": "the phone was dead", "bin": 1 }
+        ],
+        "hints": ["Did they have that thing 3,000 years ago?", "What has always happened to people?"]
+      },
+      {
+        "type": "choose",
+        "say": "The builders stopped work and shouted, 'We are hungry!' What is the most likely reason they stopped?",
+        "options": [{ "text": "They hadn't been paid their grain." }, { "text": "They wanted to be kings." }, { "text": "They had finished the job." }],
+        "answer": 0,
+        "hints": ["What did they shout? That's your clue.", "Their pay was food. What if it came late?"]
+      },
+      {
+        "type": "choose",
+        "say": "What is a good way to think about why something happened long ago?",
+        "options": [{ "text": "Say the first thing you think of." }, { "text": "Think of a few reasons and look for clues." }, { "text": "Nobody can ever know anything." }],
+        "answer": 1,
+        "hints": ["Could there be more than one reason?", "What helps you choose between reasons?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is the same for a worker in Egypt long ago and a worker today?",
+        "options": [{ "text": "They are paid in sacks of grain." }, { "text": "They work for a pharaoh." }, { "text": "Sometimes they are too sick to work." }],
+        "answer": 2,
+        "hints": ["Which of these could happen this week?", "Does anyone you know work for a pharaoh?"]
+      },
+      { "type": "done", "say": "You think like a historian: a few reasons, then a clue!", "offscreen": "Ask someone who works: what is a funny reason somebody missed a day?" }
+    ]
+  }
+}

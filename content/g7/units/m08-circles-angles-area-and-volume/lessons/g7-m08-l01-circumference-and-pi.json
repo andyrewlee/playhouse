@@ -1,0 +1,145 @@
+{
+  "id": "g7-m08-l01",
+  "order": 1,
+  "title": "Circumference and pi",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.G.B.4", "MP8"],
+  "objective": "Your child measures the distance around and across real round objects, finds that the circumference divided by the diameter is always a little more than 3, and names that number pi (π, about 3.14). They use C = πd and C = 2πr to find a circumference from a diameter or a radius, and work backward from a circumference to the diameter and radius, giving answers both exactly (with π) and as decimals.",
+  "objectiveChild": "I can explain what pi is and use C = πd to find the distance around a circle, or work backward to find its diameter.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A tall drinking glass",
+    "4 round things of different sizes, such as a can, a mug, a dinner plate and a roll of tape",
+    "A piece of string about 1 meter long",
+    "A ruler marked in centimeters",
+    "A cloth tape measure, if you have one",
+    "A marker",
+    "Paper and a pencil",
+    "A calculator"
+  ],
+  "vocabulary": [
+    {"word": "circle", "meaning": "All the points on a flat surface that are the same distance from one point, the center."},
+    {"word": "radius", "meaning": "The distance from the center of a circle to any point on it. The plural is radii."},
+    {"word": "diameter", "meaning": "The distance straight across a circle through its center. It is twice the radius."},
+    {"word": "circumference", "meaning": "The distance all the way around a circle: a circle's perimeter."},
+    {"word": "pi (π)", "meaning": "The number you get when you divide any circle's circumference by its diameter. It is about 3.14, or about 22/7, and its decimal digits never end or repeat."}
+  ],
+  "prerequisites": ["g6-m04-l04", "g7-m01-l03"],
+  "checks": [
+    {
+      "id": "g7-m08-l01-c1",
+      "prompt": "Say: 'A round pool has a diameter of 12 meters. How far is it around the edge? Give the exact answer with π and an approximate answer.'",
+      "lookFor": "12π meters, about 37.68 meters (3.14 × 12). Your child multiplies the diameter, not the radius, by π, and gives the unit.",
+      "ifNotYet": "Wrap a string around a mug, then lay it along the mug's diameter: it goes across 3 times and a little more. Say 'around is about 3 and a bit times across.' Find one circumference a day for a week with real objects, then ask again.",
+      "standards": ["7.G.B.4", "MP8"],
+      "milestone": "Both checks right on one day, with an exact answer and an approximate answer for at least one."
+    },
+    {
+      "id": "g7-m08-l01-c2",
+      "prompt": "Say: 'A circle has a circumference of 50.24 centimeters. Find its diameter and its radius. How do you know?'",
+      "lookFor": "Diameter 16 cm and radius 8 cm. Your child divides 50.24 by 3.14 because C = π × d, then halves the diameter, and checks by multiplying 3.14 × 16.",
+      "ifNotYet": "Write C = π × d as a fact family: if 3.14 × d = 50.24, then d = 50.24 ÷ 3.14. Start with easy ones (C = 31.4, then C = 62.8) before 50.24. Do one a day for a week, then ask again.",
+      "standards": ["7.G.B.4"],
+      "milestone": "Both checks right on one day, with an exact answer and an approximate answer for at least one."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m08-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Circumference and pi",
+        "instructions_parent": "Use 3.14 for π unless the problem says 22/7. Your child works in the work space and writes an exact answer with π and an approximate answer in the box where they can.",
+        "items": [
+          {"type": "problem", "text": "Amara wants to glue ribbon once around a jar lid with a diameter of 6 cm. How long a ribbon is needed?", "answer": "box", "work": 0.5, "box_width": 2.4},
+          {"type": "problem", "text": "A circle has a radius of 5 inches. What is its circumference?", "answer": "box", "work": 0.5, "box_width": 2.4},
+          {"type": "problem", "text": "A round trampoline has a diameter of 14 feet. Use 22/7 for π. How long is the safety padding that goes all the way around its edge?", "answer": "box", "work": 0.5, "box_width": 2.4},
+          {"type": "problem", "text": "A circle has a radius of 2.5 meters. What is its circumference?", "answer": "box", "work": 0.5, "box_width": 2.4},
+          {"type": "problem", "text": "Kenji's bike wheel has a diameter of 26 inches. How far does Kenji ride in one turn of the wheel? In 100 turns?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "A circle has a circumference of 47.1 cm. What is its diameter?", "answer": "box", "work": 0.5, "box_width": 2.4},
+          {"type": "problem", "text": "Tariq walks once around a round fountain and finds the edge is 12.56 meters long. What is the fountain's radius?", "answer": "box", "work": 0.5, "box_width": 2.4},
+          {"type": "problem", "text": "A circular cycling loop in a park has a radius of 35 meters. Use 22/7 for π. How long is one lap?", "answer": "box", "work": 0.5, "box_width": 2.4},
+          {"type": "problem", "text": "Lucía says a circle with a radius of 3 cm has a circumference of 9.42 cm. Find and fix Lucía's mistake.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Ngozi wraps a tape measure around an old oak tree and gets 94.2 inches. How wide is the trunk?", "answer": "box", "work": 0.5, "box_width": 2.4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "For every circle, the distance around divided by the distance across is the same number, pi. It is about 3.14.", "show": [{"text": "circumference ÷ diameter = π ≈ 3.14"}, {"text": "C = π × d = 2 × π × r"}]},
+      {
+        "type": "choose",
+        "say": "A circle has a radius of 9 centimeters. What is its diameter?",
+        "options": [{"text": "18 centimeters"}, {"text": "4.5 centimeters"}, {"text": "81 centimeters"}],
+        "answer": 0,
+        "hints": [
+          "The diameter goes all the way across the circle, through the center. Is it longer or shorter than the radius?",
+          "A diameter is two radii end to end. Double the radius."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Jo measured a plate. Its circumference is 78.5 centimeters and its diameter is 25 centimeters. What is the circumference divided by the diameter?",
+        "options": [{"text": "53.5"}, {"text": "2.5"}, {"text": "3.14"}],
+        "answer": 2,
+        "hints": [
+          "Should the answer be close to 3 or close to 50? What do we know about around and across?",
+          "Divide 78.5 by 25. Try 25 × 3 first, then see what is left."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A circle has a diameter of 10 centimeters. About how long is its circumference?",
+        "options": [{"text": "about 15.7 centimeters"}, {"text": "about 31.4 centimeters"}, {"text": "about 78.5 centimeters"}],
+        "answer": 1,
+        "hints": [
+          "The circumference is a little more than 3 times the diameter. About how big should it be?",
+          "Multiply the diameter by 3.14."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A circle has a radius of 5 inches. Which expression gives its circumference?",
+        "options": [{"text": "π × 5"}, {"text": "π × 5 × 5"}, {"text": "2 × π × 5"}],
+        "answer": 2,
+        "hints": [
+          "C = π × d uses the diameter. What is the diameter when the radius is 5?",
+          "The diameter is 2 radii, so the circumference is π times 2 radii."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these circles in order from the shortest circumference to the longest.",
+        "items": [
+          {"text": "radius 2 cm"},
+          {"text": "diameter 5 cm"},
+          {"text": "circumference 16 cm"},
+          {"text": "radius 3 cm"},
+          {"text": "diameter 7 cm"}
+        ],
+        "hints": [
+          "Find each circumference first. Which ones give you a radius instead of a diameter?",
+          "Double each radius to get a diameter, then multiply each diameter by 3.14 and compare with 16."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A tree trunk has a circumference of 94.2 inches. About how wide is the trunk, straight across?",
+        "options": [{"text": "30 inches"}, {"text": "15 inches"}, {"text": "about 296 inches"}],
+        "answer": 0,
+        "hints": [
+          "Is the distance across longer or shorter than the distance around?",
+          "Circumference = π × diameter. Divide the circumference by 3.14 to undo the multiplying."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found pi by dividing around by across, and used it to go from diameter to circumference and back.",
+        "offscreen": "Find a round thing at home you haven't measured yet. Measure its diameter, predict its circumference with 3.14, then wrap a string around it to check."
+      }
+    ]
+  }
+}

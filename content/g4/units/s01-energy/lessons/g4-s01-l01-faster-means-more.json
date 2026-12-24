@@ -1,0 +1,121 @@
+{
+  "id": "g4-s01-l01",
+  "order": 1,
+  "title": "Faster means more",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["4-PS3-1"],
+  "objective": "Your child rolls one marble from three heights into a paper cup, measures how far the cup slides, and uses the numbers as evidence that a faster object has more energy.",
+  "objectiveChild": "I can use my own measurements to show that a faster thing has more energy.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "A 30 cm ruler with a groove down the middle",
+    "2 or 3 books of the same size",
+    "A marble",
+    "A light paper cup",
+    "A second ruler or a tape measure",
+    "Sticky tape and scissors",
+    "A rolled pair of socks",
+    "Paper and a pencil",
+    "Flour and a deep baking pan (for the craters)"
+  ],
+  "vocabulary": [
+    { "word": "energy", "meaning": "What lets something make a change, such as moving, heating or lighting a thing." },
+    { "word": "motion energy", "meaning": "The energy a thing has because it is moving. Scientists also call it kinetic energy." },
+    { "word": "stored energy", "meaning": "Energy that is waiting to be used, as in a lifted marble or a stretched rubber band." },
+    { "word": "evidence", "meaning": "What you saw or measured that shows an idea is right." },
+    { "word": "meteorite", "meaning": "A rock from space that has landed on a planet or moon." }
+  ],
+  "prerequisites": ["g3-s01-l01"],
+  "checks": [
+    {
+      "id": "g4-s01-l01-c1",
+      "prompt": "Set up the ramp and cup. Say: 'Show me a roll with a little energy and a roll with a lot. How can you prove which one had more?'",
+      "lookFor": "Starts the marble low, then high. The faster marble pushes the cup farther, and the distance is the proof.",
+      "ifNotYet": "Mark where the cup stops on a strip of paper after a low roll and a high roll. Ask 'Which marble was faster? Which mark is farther?' Do two rolls a day for a few days, then ask again.",
+      "standards": ["4-PS3-1"],
+      "milestone": "Uses measurements to explain that a faster object has more energy."
+    },
+    {
+      "id": "g4-s01-l01-c2",
+      "prompt": "Say: 'A ball rolled into a box three times. The box slid 3 cm, then 8 cm, then 15 cm. It was the same ball and the same box. Tell me about the ball's speed each time, and how you know.'",
+      "lookFor": "It was slowest the first time and fastest the third. A faster ball has more energy, so it pushes the box farther.",
+      "ifNotYet": "Act out the three rolls with your own marble and cup, trying to match each distance. Ask 'What did you have to do to get 15?'",
+      "standards": ["4-PS3-1"],
+      "milestone": "Uses measurements to explain that a faster object has more energy."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-s01-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Faster means more",
+        "instructions_parent": "Put the table and passage away first. Your child answers from memory. In 4, 5 and 8, look for a reason, not only an answer.",
+        "items": [
+          { "type": "problem", "text": "What does a moving thing have more of when it goes faster?", "answer": "lines", "lines": 1 },
+          { "type": "choice", "text": "The same marble is let go from three places on a ramp. Which start will push a cup the farthest?", "choices": ["low", "middle", "top"] },
+          { "type": "problem", "text": "In our test we used the same marble and the same cup every time. Why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Here are Omar's results. What do his numbers tell you about speed and energy?", "answer": "lines", "lines": 2, "visual": { "kind": "table", "header": true, "rows": [["Marble starts at", "Cup slides"], ["10 mark", "4 cm"], ["20 mark", "9 cm"], ["30 mark", "14 cm"]] } },
+          { "type": "problem", "text": "About how far might Omar's cup slide from the 25 mark? How did you decide?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a slow marble and a fast marble, each hitting a cup. Show where each cup ends up.", "answer": "space", "space": 1.5 },
+          { "type": "problem", "text": "Tess rolls a marble from the top and the cup slides only 1 cm. Her other two rolls from the top slid it 13 cm and 14 cm. What might have happened? What should she do?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A skateboard with nobody on it rolls slowly into a trash can, and the can wobbles. Later the same skateboard comes down a steep hill into the same can. Predict what will be different, and explain using the word **energy**.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Things that move have energy. Let's see what you remember about speed.", "show": [{ "text": "slow" }, { "text": "fast" }] },
+      {
+        "type": "choose",
+        "say": "The same ball hits the same box twice. The second time, the box slides much farther. What was different?",
+        "options": [{ "text": "The ball got heavier" }, { "text": "The ball was going faster" }, { "text": "The box had more energy first" }],
+        "answer": 1,
+        "hints": ["It is the same ball. What can change about it?", "Think about how the ball was moving when it reached the box."]
+      },
+      {
+        "type": "order",
+        "say": "One marble rolls down the same ramp from four marks. Put them in order, from least energy at the bottom to most.",
+        "items": [{ "text": "5 cm mark" }, { "text": "12 cm mark" }, { "text": "20 cm mark" }, { "text": "30 cm mark" }],
+        "hints": ["Which marble will be slowest at the bottom?", "A higher start makes a faster marble. Start with the lowest mark."]
+      },
+      {
+        "type": "choose",
+        "say": "A marble is held still at the top of a ramp. What is true about it?",
+        "options": [{ "text": "It has stored energy" }, { "text": "It has no energy until it moves" }, { "text": "It has the most motion energy" }],
+        "answer": 0,
+        "hints": ["What will happen when you let go?", "It isn't moving yet, but it could push a cup. That energy is waiting."]
+      },
+      {
+        "type": "choose",
+        "say": "You want to know if a faster marble has more energy. What should you change?",
+        "options": [{ "text": "The marble and the cup" }, { "text": "The table and the start" }, { "text": "Only where the marble starts" }],
+        "answer": 2,
+        "hints": ["What makes the marble faster or slower?", "In a fair test you change one thing. Pick the choice that has just one."]
+      },
+      {
+        "type": "sort",
+        "say": "Same thing, different speeds. Which has more motion energy?",
+        "bins": [{ "text": "More energy" }, { "text": "Less energy" }],
+        "items": [
+          { "text": "a dog sprinting", "bin": 0 },
+          { "text": "the same dog strolling", "bin": 1 },
+          { "text": "a bike racing downhill", "bin": 0 },
+          { "text": "the same bike coasting to a stop", "bin": 1 }
+        ],
+        "hints": ["Which of the two would be harder to stop?", "Find the faster one in each pair. Faster means more."]
+      },
+      {
+        "type": "choose",
+        "say": "Kai's cup slid 6 cm from the 10 mark and 18 cm from the 30 mark. Which is the best guess for the 20 mark?",
+        "options": [{ "text": "about 3 cm" }, { "text": "about 12 cm" }, { "text": "about 25 cm" }],
+        "answer": 1,
+        "hints": ["Is 20 lower than 10, higher than 30, or between them?", "The slide should be between 6 and 18."]
+      },
+      { "type": "done", "say": "You know how speed and energy go together!", "offscreen": "Find a rule at home or on the road that is there because fast things have more energy." }
+    ]
+  }
+}

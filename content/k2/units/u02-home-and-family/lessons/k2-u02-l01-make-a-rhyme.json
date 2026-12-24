@@ -1,0 +1,145 @@
+{
+  "id": "k2-u02-l01",
+  "order": 1,
+  "title": "Make a Rhyme",
+  "strand": "literacy",
+  "domain": "phonological-awareness",
+  "standards": ["RF.K.2.a", "PK.CS", "RF.K.2.c"],
+  "skills": ["pa-rhyme-produce"],
+  "foundations": ["ELOF P-LIT 1"],
+  "objective": "I can say a word that rhymes with your word. It can be a real word or a silly one.",
+  "objectiveChild": "I can say a word that rhymes with your word. It can be a real word or a silly one.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "rhyme cards (cat/hat, can/fan, dish/fish, mouse/house, sock/clock, bee/tree)",
+    "a pillowcase or paper bag",
+    "a stuffed animal to be Rhyme Bear",
+    "a real sock and a real cup or spoon (Day 2)"
+  ],
+  "manipulatives": ["rhyme-cards", "letter-cards"],
+  "vocabulary": [
+    "rhyme",
+    "rhyming words",
+    "the end of the word",
+    "the beginning",
+    "sound the same",
+    "change",
+    "silly word",
+    "real word"
+  ],
+  "review": ["k2-u01-l01", "k2-u01-l02", "k2-u01-l03"],
+  "checks": [
+    {
+      "id": "k2-u02-l01-check",
+      "prompt": "During Rhyme Bear, laundry rhymes or the app, say a simple word (cat, sock, bee, pig, can) and ask, \"What rhymes with ___?\"",
+      "lookFor": "says a rhyming word (real or silly) for 4 of 5 words without a first-sound hint.",
+      "ifNotYet": "Almost: makes rhymes when you give the first sound (\"cat ... mmm\"), or gets 2 to 3 of 5 alone. Keep playing with hints and fade them.\nNot yet: says words that start the same or mean something close. Go back to \"Do they rhyme?\" choices for a few days, then try again.",
+      "standards": ["RF.K.2.a"],
+      "ifEasy": "Rhyme chains. \"How many rhymes for 'pig' can we make?\" (big, dig, wig, fig, zig). Take turns until someone gets stuck, then start a new chain.",
+      "milestone": "Says a rhyming word (real or silly) for 4 of 5 simple words, on 2 different days, in 2 formats (Rhyme Bear and the Day 2 laundry game or the app)."
+    }
+  ],
+  "printablePdfs": ["printables/u02/k2-u02-l01.pdf"],
+  "printableSpec": {
+    "page_title": "Make a Rhyme",
+    "instructions_for_parent": "Read each line aloud. Say every picture's name with your child first. Rhymes can be real or silly words.",
+    "sections": [
+      {
+        "type": "picture_match",
+        "prompt": "Draw a line between the pictures that rhyme.",
+        "left": ["cat", "fan", "mouse", "dish"],
+        "right": ["hat", "can", "house", "fish"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Circle the one that rhymes with sock.",
+        "pictures": ["clock", "pig", "bed"],
+        "answer": ["clock"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Circle the one that rhymes with bee.",
+        "pictures": ["sun", "tree", "cup"],
+        "answer": ["tree"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Circle the one that rhymes with goat.",
+        "pictures": ["boat", "dog", "cake"],
+        "answer": ["boat"]
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Draw something that rhymes with moon. Then make a silly rhyme for moon.",
+        "lines": 0
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Cat and hat rhyme. They sound the same at the end.",
+        "show": {"picture": "cat"}
+      },
+      {
+        "type": "choose",
+        "say": "Which one rhymes with cat?",
+        "hints": ["Say cat. Now say each picture. Which one ends the same?"],
+        "options": [{"picture": "hat"}, {"picture": "sun"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Which one rhymes with house?",
+        "hints": ["Listen to the end of house. Which picture ends like that?"],
+        "options": [{"picture": "dog"}, {"picture": "mouse"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Which one rhymes with can?",
+        "hints": ["Say can slowly. Which picture has the same end?"],
+        "options": [{"picture": "fan"}, {"picture": "cup"}, {"picture": "bed"}],
+        "answer": 0
+      },
+      {"type": "listen", "say": "Your turn. Say a word that rhymes with hat.", "word": "hat"},
+      {
+        "type": "choose",
+        "say": "Which one rhymes with fish?",
+        "hints": ["Listen to the end of fish. Which one ends the same way?"],
+        "options": [{"picture": "pig"}, {"picture": "dish"}, {"picture": "sock"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Which one rhymes with sock?",
+        "hints": ["Say sock, then each picture. Which end sounds the same?"],
+        "options": [{"picture": "clock"}, {"picture": "sun"}, {"picture": "cat"}],
+        "answer": 0
+      },
+      {"type": "listen", "say": "Make a silly rhyme for pig. Pig, zig!", "word": "pig"},
+      {
+        "type": "choose",
+        "say": "Which one rhymes with bee?",
+        "hints": ["Bee ends with ee. Which picture ends with ee too?"],
+        "options": [{"picture": "tree"}, {"picture": "cup"}, {"picture": "pig"}],
+        "answer": 0
+      },
+      {
+        "type": "next-word",
+        "say": "Jack and Jill went up the... what comes next?",
+        "hints": ["Where do you walk up? Which word rhymes with Jill?"],
+        "words": "Jack and Jill went up the",
+        "options": [{"picture": "boat"}, {"picture": "hill"}],
+        "answer": 1
+      },
+      {
+        "type": "done",
+        "say": "You kept the end and changed the start. Now go make rhymes with your grown-up."
+      }
+    ]
+  }
+}

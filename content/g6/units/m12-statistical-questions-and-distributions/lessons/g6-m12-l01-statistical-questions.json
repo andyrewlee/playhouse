@@ -1,0 +1,134 @@
+{
+  "id": "g6-m12-l01",
+  "order": 1,
+  "title": "Statistical questions",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.SP.A.1", "MP6"],
+  "objective": "Your child tells a statistical question from a question with one answer. \"How old am I?\" has one answer, but \"How old are the people at our library's story hour?\" expects many different answers, so answering it takes data. Your child explains where the variety comes from, says what data would answer the question and in what units, and rewrites a one-answer question as a statistical one.",
+  "objectiveChild": "I can tell whether a question is a statistical question, explain why, and turn a one-answer question into a statistical one.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A kitchen scale",
+    "A bag of 5 to 8 apples, potatoes or onions",
+    "About 16 index cards and a marker",
+    "Two sticky notes for sorting labels",
+    "A tape measure",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "statistical question", "meaning": "A question you answer by collecting data that you expect to vary, such as \"How tall are the players on my team?\""},
+    {"word": "data", "meaning": "Facts or numbers collected to answer a question, such as a list of heights."},
+    {"word": "variability", "meaning": "How much the values in a set of data differ from each other. A statistical question expects variability."},
+    {"word": "survey", "meaning": "A way to collect data by asking many people the same question and writing down each answer."}
+  ],
+  "prerequisites": ["g5-m08-l04"],
+  "checks": [
+    {
+      "id": "g6-m12-l01-c1",
+      "prompt": "Write four questions on cards: 'How many pages are in this book?', 'How many pages are in the books on our shelf?', 'How many minutes did I read each day last month?' and 'What time does the library open on Saturday?' Say: 'Sort these into statistical questions and not statistical questions. Tell me why for each one.'",
+      "lookFor": "Statistical: the pages in the books on our shelf and the minutes read each day last month (both expect many different values). Not statistical: the pages in this one book and the library's opening time (each has one answer). Your child says the second one is statistical even though it is about one person, because the minutes change from day to day.",
+      "ifNotYet": "Ask about each card: 'If we went to find the answer, would we write down one number or a whole list of numbers? Would the numbers in the list be different?' Sort four new cards a day for a week, always saying the reason out loud.",
+      "standards": ["6.SP.A.1"],
+      "milestone": "All four sorted right on one day, with a reason that talks about variety in the answers."
+    },
+    {
+      "id": "g6-m12-l01-c2",
+      "prompt": "Say: 'How tall is our front door? That question has one answer. Change it into a statistical question. Then tell me what data you would collect, how you would measure it and in what units.'",
+      "lookFor": "Any question that expects varied answers, such as 'How tall are the doors in our home?' Your child names the data (the height of each door), how to measure it (a tape measure from floor to top) and the units (inches or centimeters).",
+      "ifNotYet": "Ask 'What could we measure many of instead of just one?' and list three ideas together before your child picks one. Rewrite one question a day for a week.",
+      "standards": ["6.SP.A.1", "MP6"],
+      "milestone": "A correct rewrite with the data, the way to measure it and the units, without help."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m12-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Statistical questions",
+        "instructions_parent": "For problems 1 to 6, your child circles statistical or not statistical, then says the reason aloud: will the answers vary? For problems 7 to 10 they write their answers.",
+        "items": [
+          {"type": "choice", "text": "How many pages are in the book Keiko is reading?", "choices": ["Statistical", "Not statistical"]},
+          {"type": "choice", "text": "How many pages are in the books on Keiko's shelf?", "choices": ["Statistical", "Not statistical"]},
+          {"type": "choice", "text": "How many cups are in a gallon?", "choices": ["Statistical", "Not statistical"]},
+          {"type": "choice", "text": "How many minutes did the Okafor family spend outside each day last week?", "choices": ["Statistical", "Not statistical"]},
+          {"type": "choice", "text": "How much did a gallon of milk cost at the corner store this morning?", "choices": ["Statistical", "Not statistical"]},
+          {"type": "choice", "text": "How much did a gallon of milk cost at the corner store on the first day of each month last year?", "choices": ["Statistical", "Not statistical"]},
+          {"type": "problem", "text": "Rewrite \"How many cousins does Tomás have?\" as a statistical question.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Rewrite \"How long did Amara's bus ride take this morning?\" as a statistical question.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "For the question \"How long do the people in our family brush their teeth?\", say what data you would collect, how you would collect it, and in what units.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Rafi says \"What is the most popular pizza topping in our class?\" is not a statistical question because the answer is just one topping. Is Rafi right? Explain.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A statistical question expects many different answers, so you need data to answer it.", "show": [{"text": "How old am I? One answer."}, {"text": "How old are the kids in my art class? Many answers that vary."}]},
+      {
+        "type": "sort",
+        "say": "Sort each question: statistical, or not statistical.",
+        "bins": [{"text": "Statistical question"}, {"text": "Not a statistical question"}],
+        "items": [
+          {"text": "How many pets do the families on our street have?", "bin": 0},
+          {"text": "How many pets does our neighbor have?", "bin": 1},
+          {"text": "How long were the songs on my playlist?", "bin": 0},
+          {"text": "How many days are in a week?", "bin": 1},
+          {"text": "What were the high temperatures in our town each day last July?", "bin": 0},
+          {"text": "At what temperature does water freeze?", "bin": 1}
+        ],
+        "hints": [
+          "For each question, ask: would the answer be one number, or a list of numbers that are different?",
+          "A question about many families, many songs or many days usually needs a list. A question about one thing has one answer."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which of these is a statistical question?",
+        "options": [{"text": "How many hours did I sleep last night?"}, {"text": "How many hours do the students in my class sleep on a school night?"}, {"text": "How many hours are in a day?"}],
+        "answer": 1,
+        "hints": [
+          "Which question would get a different answer from different people?",
+          "Two of these questions have exactly one answer. Which one needs a list of answers from many people?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Jo asks: How many minutes did I practice piano each day last month? Is it a statistical question?",
+        "options": [{"text": "No, because it is only about one person."}, {"text": "No, because a month has an exact number of days."}, {"text": "Yes, because the minutes change from day to day, so the answer is a set of data that varies."}],
+        "answer": 2,
+        "hints": [
+          "Would Jo practice the very same number of minutes every single day?",
+          "A statistical question needs data that varies. Here the data is one number for each day. Does it vary?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How tall is Sam? Which rewrites it as a statistical question?",
+        "options": [{"text": "How tall are the players on Sam's soccer team?"}, {"text": "How tall was Sam on Sam's last birthday?"}, {"text": "Is Sam taller than the kitchen counter?"}],
+        "answer": 0,
+        "hints": [
+          "Which question asks about many people instead of one?",
+          "A statistical question expects different answers. Which question would give you a list of different heights?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What data would answer this question: How long are the songs on my playlist?",
+        "options": [{"text": "The name of my favorite song"}, {"text": "How many songs are on the playlist"}, {"text": "The length of each song, in minutes and seconds"}],
+        "answer": 2,
+        "hints": [
+          "The question asks how long. What would you measure for every song?",
+          "You need one value for each song, and the value is a length of time. Which choice gives that?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You can tell a statistical question by the variety it expects in the answers.",
+        "offscreen": "Think of a statistical question about your family or your street that you could collect data for this week."
+      }
+    ]
+  }
+}

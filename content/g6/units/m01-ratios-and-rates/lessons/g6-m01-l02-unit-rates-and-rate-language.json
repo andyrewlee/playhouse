@@ -1,0 +1,152 @@
+{
+  "id": "g6-m01-l02",
+  "order": 2,
+  "title": "Unit rates and rate language",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.RP.A.2", "MP6"],
+  "objective": "Your child learns that a ratio a:b has a unit rate a/b: how much of the first quantity goes with 1 of the second. They use rate language with 'per' and 'for each' ($75 for 15 hamburgers is $5 per hamburger), find both unit rates of a ratio (3 cups of flour to 4 cups of sugar is 3/4 cup of flour per cup of sugar and 4/3 cups of sugar per cup of flour), and always say which unit goes with which number.",
+  "objectiveChild": "I can find a unit rate and describe it with rate language such as per and for each.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A 1-cup liquid measuring cup",
+    "A pitcher of water",
+    "4 drinking glasses of the same size",
+    "Masking tape",
+    "A phone stopwatch",
+    "Index cards",
+    "A marker",
+    "A grocery receipt or flyer with prices",
+    "A calculator for checking",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "rate", "meaning": "A ratio that compares two different kinds of amounts, such as miles and hours or dollars and hamburgers."},
+    {"word": "unit rate", "meaning": "How much of one amount goes with exactly 1 of the other. $5 per hamburger is a unit rate."},
+    {"word": "per", "meaning": "For each one. 60 miles per hour means 60 miles in each 1 hour."},
+    {"word": "for each", "meaning": "Rate words that mean the same as per: $5 for each hamburger."}
+  ],
+  "prerequisites": ["g6-m01-l01", "g5-m06-l01"],
+  "checks": [
+    {
+      "id": "g6-m01-l02-c1",
+      "prompt": "Say: '$48 buys 6 movie passes. What is the price per pass? Tell me in a full sentence that uses the word per.'",
+      "lookFor": "'The price is $8 per pass.' 48 ÷ 6 = 8. Your child names the unit (dollars per pass), not just the number.",
+      "ifNotYet": "Ask 'Per pass means for how many passes? So how do you share $48 among 6 passes?' Do one price story a day for a week, always finishing with a 'per' sentence, then ask again.",
+      "standards": ["6.RP.A.2"],
+      "milestone": "All checks right on one day, each with its units said."
+    },
+    {
+      "id": "g6-m01-l02-c2",
+      "prompt": "Say: 'A paint mix uses 2 cans of white for every 5 cans of blue. Find both unit rates and tell me what each one means.'",
+      "lookFor": "2/5 can of white per can of blue, and 5/2 = 2 1/2 cans of blue per can of white. Your child says which paint is the 'per 1'.",
+      "ifNotYet": "Draw 2 white cans and 5 blue cans. Ask 'If we share the white paint across the 5 blue cans, how much white goes with each blue can?' Then switch. Do one pair of unit rates a day for a week.",
+      "standards": ["6.RP.A.2"],
+      "milestone": "All checks right on one day, each with its units said."
+    },
+    {
+      "id": "g6-m01-l02-c3",
+      "prompt": "Say: 'Leo reads 90 pages in 3 hours at a steady pace. Tell me both unit rates, and say each one with per.'",
+      "lookFor": "30 pages per hour (90 ÷ 3), and 1/30 hour per page (3 ÷ 90 = 3/90 = 1/30), which is 2 minutes per page.",
+      "ifNotYet": "Ask 'What do you want to know for 1 hour? What do you want to know for 1 page?' and write 'pages ÷ hours' and 'hours ÷ pages' above each division. Do one story a day for a week.",
+      "standards": ["6.RP.A.2"],
+      "milestone": "All checks right on one day, each with its units said."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Unit rates and rate language",
+        "instructions_parent": "Your child writes every answer with its units, as a \"per\" or \"for each\" sentence. Problems that ask two questions need two rates, one for each order.",
+        "items": [
+          {"type": "problem", "text": "At Nkechi's party, 24 cookies are shared equally by 8 friends. How many cookies per friend?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "5 sketchbooks cost $35. What is the price per sketchbook?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A bus travels 150 miles in 3 hours at a steady speed. How many miles per hour?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A pot uses 6 cups of water for 2 cups of rice. How much water per cup of rice? How much rice per cup of water?", "answer": "lines", "lines": 2, "work": 0.5},
+          {"type": "problem", "text": "A recipe uses 3 cups of flour to 4 cups of sugar. How much flour per cup of sugar? How much sugar per cup of flour?", "answer": "lines", "lines": 2, "work": 0.5},
+          {"type": "problem", "text": "Yusuf swims 5 laps in 2 minutes. How many laps per minute? How many minutes per lap?", "answer": "lines", "lines": 2, "work": 0.5},
+          {"type": "problem", "text": "Grandma Rosa uses 18 inches of ribbon to make 4 bows. How many inches of ribbon per bow?", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "Which is a unit rate: \"40 words in 2 minutes\" or \"20 words per minute\"? Write the other unit rate for the same typist.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Nadia says 12 apples for $3 means $4 per apple. What did Nadia mix up? What is the right price per apple?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Lakeview soccer camp has 4 coaches for every 60 players. Write a \"for each\" sentence for this ratio, then the other unit rate.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A unit rate tells how much of one amount goes with 1 of the other. $75 for 15 hamburgers is $5 per hamburger, because 75 ÷ 15 = 5.", "show": [{"text": "$75 for 15 hamburgers"}, {"text": "75 ÷ 15 = 5"}, {"text": "$5 per hamburger"}]},
+      {
+        "type": "equation",
+        "say": "A car goes 180 miles on 6 gallons of gas. How many miles does it go per gallon?",
+        "a": 180,
+        "b": 6,
+        "op": "÷",
+        "options": [30, 36, 174],
+        "answer": 30,
+        "hints": [
+          "Per gallon means for 1 gallon. Do you multiply or divide to share 180 miles across 6 gallons?",
+          "What number times 6 makes 180?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A recipe uses 3 cups of flour for every 4 cups of sugar. How much flour is there for each cup of sugar?",
+        "options": [{"text": "3/4 cup"}, {"text": "4/3 cups"}, {"text": "1 cup"}],
+        "answer": 0,
+        "hints": [
+          "The flour for 1 cup of sugar is flour ÷ sugar. Which number goes on top?",
+          "Share 3 cups of flour equally across 4 cups of sugar. Is each share more or less than 1 cup?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Same recipe: 3 cups of flour for every 4 cups of sugar. How much sugar is there for each cup of flour?",
+        "options": [{"text": "3/4 cup"}, {"text": "4/3 cups"}, {"text": "7 cups"}],
+        "answer": 1,
+        "hints": [
+          "Now flour is the 1. Which amount do you divide by?",
+          "Share 4 cups of sugar equally across 3 cups of flour. Is each share more or less than 1 cup?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which of these is a unit rate?",
+        "options": [{"text": "36 pages in 3 hours"}, {"text": "3 hours for 36 pages"}, {"text": "12 pages per hour"}],
+        "answer": 2,
+        "hints": [
+          "A unit rate tells how much goes with exactly 1 of something. Which choice is about just 1 hour or just 1 page?",
+          "Per hour means in 1 hour. Which choice uses the word per?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ana types 210 words in 5 minutes. Which sentence uses rate language correctly?",
+        "options": [{"text": "Ana types 42 minutes per word."}, {"text": "Ana types 42 words per minute."}, {"text": "Ana types 205 words per minute."}],
+        "answer": 1,
+        "hints": [
+          "Per minute means in 1 minute. How do you get from 5 minutes to 1 minute?",
+          "What is 210 ÷ 5? Then check which unit comes before per."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Dev says 12 apples for $3 means $4 per apple. What is the right price per apple?",
+        "options": [{"text": "$0.25 per apple"}, {"text": "$4 per apple"}, {"text": "$36 per apple"}],
+        "answer": 0,
+        "hints": [
+          "12 ÷ 3 tells how many apples for each dollar. Is that apples per dollar, or dollars per apple?",
+          "For dollars per apple, divide the dollars by the apples. What is 3 ÷ 12?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found unit rates and said them with per and for each.",
+        "offscreen": "At the store, find a shelf tag that shows a unit price, such as cents per ounce. Check it by dividing the price by the amount."
+      }
+    ]
+  }
+}

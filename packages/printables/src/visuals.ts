@@ -1,0 +1,133 @@
+/**
+ * Draws a screen's visual (a picture, a letter, a shape, dots, a math tool...) on paper. Apart from
+ * computing.ts, which reads the course from disk: the server draws families' pages with this, and a
+ * Worker has no disk.
+ */
+import { PALETTE, shapeArt, type Paint, type ShapeName } from "@playhouse/art"
+import { modelLabel, type Direction, type Visual } from "@playhouse/curriculum"
+import { ACCENT, arrow, dotPattern, drawModel, drawPrims, tenFrame, type Doc } from "./draw"
+import { drawOwnPicture, ownPictureName } from "./own-pictures"
+import { label } from "./renderers/common"
+import { pictureByKey, pictureWord } from "./util"
+
+export const DX: Record<Direction, [number, number]> = {
+	up: [0, -1],
+	down: [0, 1],
+	left: [-1, 0],
+	right: [1, 0],
+}
+
+const SHAPES = new Set([
+	"circle",
+	"square",
+	"triangle",
+	"rectangle",
+	"oval",
+	"star",
+	"heart",
+	"diamond",
+	"hexagon",
+	"sphere",
+	"cube",
+	"cylinder",
+	"cone",
+])
+const isPaint = (c: string): c is Paint => c in PALETTE
+
+/** The word for a visual or step, for answer keys: its name, picture word, arrow or shape. */
+export function visualWord(v: Visual & { arrow?: Direction; name?: string }): string {
+	if (v.name) return v.name
+	if (v.arrow) return v.arrow
+	if (v.picture) return pictureWord(v.picture)
+	if (v.text) return v.text
+	if (v.shape) return v.shape
+	if (v.token) return v.token.replace(/-/g, " ")
+	if (v.numeral !== undefined) return String(v.numeral)
+	if (v.letter) return v.letter
+	if (v.model) return modelLabel(v.model)
+	if (v.dots !== undefined) return `${v.dots} dots`
+	return ""
+}
+
+/** Draw a screen's visual centered at (cx, cy) in a square of `size`. Returns false when there was nothing to draw. */
+export function drawVisual(
+	doc: Doc,
+	v: Omit<Visual, "text"> & { text?: string | undefined; arrow?: Direction },
+	cx: number,
+	cy: number,
+	size: number,
+): boolean {
+	const s = size * Math.min(1, Math.max(0.4, v.size ?? 1))
+	const turned = (draw: () => void) => {
+		if (!v.rotate) return draw()
+		doc.save().rotate(v.rotate, { origin: [cx, cy] })
+		draw()
+		doc.restore()
+	}
+	if (v.arrow) {
+		arrow(doc, cx, cy, DX[v.arrow][0], DX[v.arrow][1], s * 0.75, ACCENT)
+		return true
+	}
+	if (v.picture) {
+		if (ownPictureName(v.picture) !== undefined) {
+			turned(() => drawOwnPicture(doc, v.picture!, cx, cy, s))
+			return true
+		}
+		const prims = pictureByKey(v.picture)
+		if (prims) {
+			turned(() => drawPrims(doc, prims, cx, cy, s))
+			return true
+		}
+	}
+	if (v.model) {
+		turned(() => drawModel(doc, v.model!, cx, cy, s, s))
+		return true
+	}
+	const shapeOf = (name: string, color: Paint) =>
+		SHAPES.has(name) ? shapeArt(name as ShapeName, color) : null
+	if (v.shape) {
+		const prims = shapeOf(v.shape, "blue")
+		if (prims) {
+			turned(() => drawPrims(doc, prims, cx, cy, s))
+			return true
+		}
+	}
+	if (v.token) {
+		const [shape = "circle", color = "blue"] = v.token.split("-")
+		const prims = shapeOf(shape, isPaint(color) ? color : "blue")
+		if (prims) {
+			turned(() => drawPrims(doc, prims, cx, cy, s * 0.8))
+			return true
+		}
+	}
+	if (v.dots !== undefined) {
+		if (v.dots <= 6) dotPattern(doc, cx, cy, s, v.dots)
+		else {
+			// 7 to 20 as ten frames, one above the other.
+			const frames = Math.ceil(v.dots / 10)
+			const cell = Math.min(s / 5, s / (frames * 2 + (frames - 1) * 0.4)) * 0.95
+			const h = frames * cell * 2 + (frames - 1) * cell * 0.4
+			for (let f = 0; f < frames; f++) {
+				tenFrame(
+					doc,
+					cx - cell * 2.5,
+					cy - h / 2 + f * cell * 2.4,
+					cell,
+					Math.min(10, v.dots - f * 10),
+					{ dot: PALETTE.blue },
+				)
+			}
+		}
+		return true
+	}
+	const text = v.numeral !== undefined ? String(v.numeral) : (v.letter ?? v.text)
+	if (text) {
+		// Words wrap inside the visual's square; single numbers and letters are drawn big.
+		const short = text.length <= 3
+		const big = short ? Math.min(60, s * 0.6) : Math.min(32, s * 0.3)
+		const lines = short ? 1 : Math.min(2, text.split(/\s+/).length)
+		label(doc, text, cx - s / 2, cy - (big * 1.2 * lines) / 2, big, { width: s, align: "center" })
+		return true
+	}
+	return false
+}

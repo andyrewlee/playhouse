@@ -1,0 +1,143 @@
+{
+  "id": "g8-m07-l01",
+  "order": 1,
+  "title": "Initial value and rate of change from words and tables",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.F.B.4", "MP4"],
+  "objective": "Your child builds a linear function y = mx + b to model a situation described in words or shown in a table. They find the rate of change m (how much y changes each time x goes up by 1) and the initial value b (the value of y when x is 0), including tables that skip x = 0 and situations where the amount goes down, and they say what each number means in the situation, with units.",
+  "objectiveChild": "I can find the initial value and the rate of change from words or a table, write the function, and say what each number means.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A kitchen scale",
+    "A coffee mug",
+    "A second mug or small bowl of a different size",
+    "40 pennies",
+    "Paper and a pencil",
+    "A calculator for checking",
+    "Index cards and a marker",
+    "Real bills, menus or price boards with a fixed fee"
+  ],
+  "vocabulary": [
+    {"word": "linear function", "meaning": "A rule y = mx + b that gives exactly one y for each x and whose graph is a straight line."},
+    {"word": "rate of change", "meaning": "How much y changes each time x goes up by 1. It is m in y = mx + b, and it has units, such as dollars per hour."},
+    {"word": "initial value", "meaning": "The value of y when x is 0: the starting amount. It is b in y = mx + b."},
+    {"word": "model", "meaning": "A function that describes a real situation, so you can use it to answer questions about that situation."}
+  ],
+  "prerequisites": ["g7-m01-l05", "g7-m06-l04"],
+  "checks": [
+    {
+      "id": "g8-m07-l01-c1",
+      "prompt": "Say: 'A bike rental charges a $9 fee for a helmet and lock, plus $6 for each hour. Write a function for the cost c of renting a bike for h hours. What are the rate of change and the initial value, and what do they mean?'",
+      "lookFor": "c = 6h + 9. The rate of change is 6 dollars per hour: each extra hour adds $6. The initial value is $9: the cost for 0 hours, the fee paid before riding at all. Your child names the units for both.",
+      "ifNotYet": "Ask 'Which amount is paid once? Which amount is paid again every hour?' Make a table for 0, 1, 2 and 3 hours, then find the numbers in the table. Do one fee story a day for a week, then ask again.",
+      "standards": ["8.F.B.4"],
+      "milestone": "All checks right on one day, with the meaning of both numbers said in words."
+    },
+    {
+      "id": "g8-m07-l01-c2",
+      "prompt": "Write a table: days 3, 5, 9 and dollars left on a lunch card 37, 29, 13. Say: 'Find the rate of change and the initial value, and write a function for the money m left after d days.'",
+      "lookFor": "From day 3 to day 5 the money drops by 8 in 2 days, so the rate of change is −4 dollars per day. Working back 3 days from 37 gives 37 + 12 = 49, so the initial value is $49. m = −4d + 49. Check day 9: −36 + 49 = 13.",
+      "ifNotYet": "Write the change in days and the change in dollars under each pair of rows, then divide. Count back to day 0 one day at a time. Do one table that skips 0 each day for a week, then ask again.",
+      "standards": ["8.F.B.4", "MP4"],
+      "milestone": "All checks right on one day, with the meaning of both numbers said in words."
+    },
+    {
+      "id": "g8-m07-l01-c3",
+      "prompt": "Write a table: x 1, 2, 3 and y 7, 10, 13. Say: 'Your friend says the initial value is 7, because 7 is the first y in the table. Is your friend right? Convince me.'",
+      "lookFor": "No. The initial value is y when x is 0, and this table starts at x = 1. y goes up 3 for each 1 in x, so at x = 0, y is 7 − 3 = 4. The function is y = 3x + 4.",
+      "ifNotYet": "Add an empty row for x = 0 at the top of the table and ask 'What is y here, one step before 7?' Do one table a day that starts after 0, for a week, then ask again.",
+      "standards": ["8.F.B.4"],
+      "milestone": "All checks right on one day, with the meaning of both numbers said in words."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m07-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Initial value and rate of change from words and tables",
+        "instructions_parent": "Your child writes each function with clear letters, and says what the rate of change and the initial value mean, with units. For the tables that skip 0, they work back to 0 in the space under the table.",
+        "items": [
+          {"type": "problem", "text": "A climbing gym charges a $15 entry fee plus $4 for each hour. Write a function for the cost c of h hours.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Name the rate of change and the initial value in problem 1, with units.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A tank holds 50 liters and drains 3 liters each minute. Write a function for the liters L left after t minutes.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "A table shows weeks 0, 1, 2, 3 and dollars saved 40, 55, 70, 85. Find the rate of change and the initial value, and write the function.", "answer": "lines", "lines": 2, "work": 0.6, "visual": {"kind": "table", "rows": [["Weeks", "0", "1", "2", "3"], ["Dollars saved", "40", "55", "70", "85"]], "header": false}},
+          {"type": "problem", "text": "A table shows pizzas 2, 4, 6 and total cost in dollars 31, 55, 79, with one delivery fee. Write the function.", "answer": "box", "box_width": 1.8, "work": 0.7, "visual": {"kind": "table", "rows": [["Pizzas", "2", "4", "6"], ["Total cost ($)", "31", "55", "79"]], "header": false}},
+          {"type": "problem", "text": "A table shows hours 1, 3, 4 and kilometers from home 70, 150, 190. Write the function and say what the initial value means.", "answer": "lines", "lines": 2, "work": 0.7, "visual": {"kind": "table", "rows": [["Hours", "1", "3", "4"], ["Kilometers from home", "70", "150", "190"]], "header": false}},
+          {"type": "problem", "text": "A table shows minutes 2, 6, 10 and phone battery percent 88, 76, 64. Write the function.", "answer": "box", "box_width": 1.8, "work": 0.8, "visual": {"kind": "table", "rows": [["Minutes", "2", "6", "10"], ["Battery (percent)", "88", "76", "64"]], "header": false}},
+          {"type": "problem", "text": "Is this table linear: x 0, 1, 2, 3 and y 2, 4, 8, 16? Explain.", "answer": "lines", "lines": 2, "visual": {"kind": "table", "rows": [["x", "0", "1", "2", "3"], ["y", "2", "4", "8", "16"]], "header": false}},
+          {"type": "problem", "text": "Noor says the initial value in problem 6 is 70, because 70 is the first y in the table. Convince Noor she is wrong.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A linear function y = mx + b has two numbers that tell its story. The initial value b is where y starts when x is 0. The rate of change m is how much y changes each time x goes up by 1.", "show": [{"text": "y = mx + b"}, {"text": "b: initial value"}, {"text": "m: rate of change"}]},
+      {
+        "type": "choose",
+        "say": "A climbing gym charges a $15 entry fee plus $4 for each hour you climb. Which function gives the cost c for h hours?",
+        "options": [{"text": "c = 4h + 15"}, {"text": "c = 15h + 4"}, {"text": "c = 19h"}],
+        "answer": 0,
+        "hints": [
+          "Which amount is paid only once, no matter how long you climb?",
+          "Which amount is paid again for every hour? That one gets multiplied by h."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Water drains from a tank. After 0, 1, 2 and 3 minutes, the tank holds 50, 47, 44 and 41 liters. What is the rate of change?",
+        "options": [{"text": "3 liters per minute"}, {"text": "−3 liters per minute"}, {"text": "50 liters per minute"}],
+        "answer": 1,
+        "hints": [
+          "How much does the water change from one minute to the next?",
+          "Is the water going up or going down? A loss gets a minus sign."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Same tank: after 0, 1, 2 and 3 minutes, it holds 50, 47, 44 and 41 liters. What is the initial value?",
+        "options": [{"text": "41 liters"}, {"text": "−3 liters"}, {"text": "50 liters"}],
+        "answer": 2,
+        "hints": [
+          "The initial value is the amount when x is 0. Which minute is that?",
+          "Find the row for 0 minutes. How much water is in the tank then?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A pizza shop's table shows 2 pizzas cost $31, 4 pizzas cost $55 and 6 pizzas cost $79, including one delivery fee. Which function fits?",
+        "options": [{"text": "c = 12p + 31"}, {"text": "c = 24p + 7"}, {"text": "c = 12p + 7"}],
+        "answer": 2,
+        "hints": [
+          "When 2 more pizzas are added, how much more does it cost? So how much is one pizza?",
+          "Take the cost of 2 pizzas away from $31. What is left is the delivery fee."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "The pizza function is c = 12p + 7. Sort each phrase: does it describe the rate of change or the initial value?",
+        "bins": [{"text": "Rate of change"}, {"text": "Initial value"}],
+        "items": [
+          {"text": "12 dollars per pizza", "bin": 0},
+          {"text": "the $7 delivery fee", "bin": 1},
+          {"text": "the cost of 0 pizzas", "bin": 1},
+          {"text": "how much more each extra pizza costs", "bin": 0},
+          {"text": "how steep the graph is", "bin": 0},
+          {"text": "where the graph crosses the y-axis", "bin": 1}
+        ],
+        "hints": [
+          "Does the phrase happen once, at the start, or again for every pizza?",
+          "Starting amounts belong with x = 0. Amounts for each pizza belong with the rate."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found initial values and rates of change from words and tables, and wrote functions that model real situations.",
+        "offscreen": "Find a bill or price list at home with a fixed fee plus a cost for each item or hour. Write its function and say what each number means."
+      }
+    ]
+  }
+}

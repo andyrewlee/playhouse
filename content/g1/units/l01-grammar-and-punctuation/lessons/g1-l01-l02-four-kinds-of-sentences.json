@@ -1,0 +1,130 @@
+{
+  "id": "g1-l01-l02",
+  "order": 2,
+  "title": "Four kinds of sentences",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.1.1.j", "L.1.2.b"],
+  "objective": "Your child says and writes four kinds of complete sentences: telling sentences, asking sentences, sentences that tell someone what to do, and sentences that show a strong feeling. Your child ends each with the right mark (a period, a question mark or an exclamation mark) and makes a short sentence longer by adding who, where or when, or by joining two sentences with and.",
+  "objectiveChild": "I can write telling, asking, doing and feeling sentences with the right end marks.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "3 index cards",
+    "A marker",
+    "A scrap of paper for a pretend note",
+    "Paper and a pencil",
+    "Sticky notes",
+    "A small toy or stuffed animal"
+  ],
+  "vocabulary": [
+    {"word": "sentence", "meaning": "A group of words that tells a whole idea. It starts with a capital letter and ends with an end mark."},
+    {"word": "period", "meaning": "The dot at the end of a telling sentence or a sentence that tells someone what to do."},
+    {"word": "question mark", "meaning": "The mark at the end of an asking sentence."},
+    {"word": "exclamation mark", "meaning": "The mark at the end of a sentence said with a strong feeling, like surprise or joy."},
+    {"word": "command", "meaning": "A sentence that tells someone what to do, like Please sit down."}
+  ],
+  "prerequisites": ["g1-l01-l01"],
+  "checks": [
+    {
+      "id": "g1-l01-l02-c1",
+      "prompt": "Write these with no end marks and ask your child to add them: 'Where is my hat' 'I like grapes' 'Wow, a rainbow'",
+      "lookFor": "A question mark, a period and an exclamation mark, in that order.",
+      "ifNotYet": "Play Mark Hop for a few days: say a sentence, and your child hops to the card with the right mark before writing it.",
+      "standards": ["L.1.2.b"],
+      "milestone": "Secure: all three marks right, and your child can say why each one fits."
+    },
+    {
+      "id": "g1-l01-l02-c2",
+      "prompt": "Give your child the toy. Say: 'Tell me one telling sentence, one asking sentence and one sentence that tells the toy what to do.'",
+      "lookFor": "Three complete sentences of the right kinds, such as 'The bear is brown.' 'Are you hungry?' 'Sit on the chair.'",
+      "ifNotYet": "Take turns with the toy for a few days, one kind of sentence at a time. Start each one for your child: 'Ask the bear something. Start with Do you...'",
+      "standards": ["L.1.1.j"],
+      "milestone": "Secure: all three kinds said as complete sentences without a sentence starter."
+    },
+    {
+      "id": "g1-l01-l02-c3",
+      "prompt": "Say: 'Here is a short sentence: The cat sleeps. Make it longer. Tell me where and when.'",
+      "lookFor": "A complete longer sentence, such as 'The cat sleeps on my bed at night.'",
+      "ifNotYet": "Ask one question at a time: 'Where does the cat sleep?' Your child adds that part. Then: 'When?' Then say the whole sentence together.",
+      "standards": ["L.1.1.j"],
+      "milestone": "Secure: adds two details in one complete sentence."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-l01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Four kinds of sentences",
+        "instructions_parent": "Read sentences 1 to 5 aloud. Your child says what kind each one is (telling, asking, strong feeling or command) and writes its end mark on the line. For 6 to 10, they write their own sentences.",
+        "items": [
+          {"type": "problem", "text": "Our cat naps in the laundry basket ___", "answer": "none"},
+          {"type": "problem", "text": "Where did I leave my soccer shoes ___", "answer": "none"},
+          {"type": "problem", "text": "Wow, Aunt Fatima made a huge cake ___", "answer": "none"},
+          {"type": "problem", "text": "Please pass the salt ___", "answer": "none"},
+          {"type": "problem", "text": "Can we go to the pool after lunch ___", "answer": "none"},
+          {"type": "problem", "text": "Write a complete sentence that starts with: The little bird...", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Make this sentence longer by telling where and when: We play.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Join these with and: Ravi rode his bike. Lina walked the dog.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a question you could ask a friend about their weekend.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write a command for a pet.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "A telling sentence ends with a period. An asking sentence ends with a question mark. A strong feeling gets an exclamation mark.", "show": [{"text": "."}, {"text": "?"}, {"text": "!"}]},
+      {
+        "type": "choose",
+        "say": "Listen: Can you see the moon. What end mark does this sentence need?",
+        "options": [{"text": "?"}, {"text": "."}, {"text": "!"}],
+        "answer": 0,
+        "hints": ["Is this sentence telling something or asking something?", "What mark goes after an asking sentence?"]
+      },
+      {
+        "type": "choose",
+        "say": "Listen: Hooray, we won the race. What end mark shows the strong feeling?",
+        "options": [{"text": "."}, {"text": "?"}, {"text": "!"}],
+        "answer": 2,
+        "hints": ["Is this said in a calm voice or an excited voice?", "What mark do we use when we say something with a big feeling?"]
+      },
+      {
+        "type": "sort",
+        "say": "Is it a telling sentence or an asking sentence? Sort them.",
+        "bins": [{"text": "Telling sentence"}, {"text": "Asking sentence"}],
+        "items": [{"text": "The dog is wet", "bin": 0}, {"text": "Where is my hat", "bin": 1}, {"text": "Do you like pie", "bin": 1}, {"text": "I have a red bike", "bin": 0}],
+        "hints": ["Does the sentence ask you something you could answer?", "Asking sentences often start with words like where, do or can. Which ones start that way?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which group of words is a complete sentence?",
+        "options": [{"text": "The big dog."}, {"text": "The big dog barks."}, {"text": "Barks at the cat."}],
+        "answer": 1,
+        "hints": ["A sentence says who and what they do. Which choice tells both?", "The big dog... does what? Which choice finishes the idea?"]
+      },
+      {
+        "type": "order",
+        "say": "Put the words in order to make a sentence that tells someone what to do.",
+        "items": [{"text": "Please"}, {"text": "shut"}, {"text": "the"}, {"text": "door."}],
+        "hints": ["Which word has the capital letter, so it goes first?", "Which word has the period, so it goes last?"]
+      },
+      {
+        "type": "choose",
+        "say": "Here is a short sentence: Ben ran. Which sentence adds where Ben ran and when?",
+        "options": [{"text": "Ben ran."}, {"text": "Ben ran fast."}, {"text": "Ben ran to the park after lunch."}],
+        "answer": 2,
+        "hints": ["Which choice tells a place?", "Which choice tells a place and a time, like after lunch?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence shows a strong feeling?",
+        "options": [{"text": "I see a bug."}, {"text": "Eek, a giant bug!"}, {"text": "Is that a bug?"}],
+        "answer": 1,
+        "hints": ["Which sentence would you say in a big, surprised voice?", "Which sentence has the exclamation mark at the end?"]
+      },
+      {"type": "done", "say": "You know all four kinds of sentences! Let's make some out loud.", "offscreen": "Toy talk: your child holds a toy and says a telling sentence about it, asks it a question, tells it what to do and says something excited to it."}
+    ]
+  }
+}

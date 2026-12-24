@@ -1,0 +1,102 @@
+{
+  "id": "g1-f03",
+  "number": 22,
+  "title": "Reading smoothly",
+  "theme": "Reading with a purpose, checking that it makes sense, reading every word right at a talking pace, reading with expression, rereading to get smooth and going back to fix understanding",
+  "lessons": ["g1-f03-l01", "g1-f03-l02", "g1-f03-l03", "g1-f03-l04", "g1-f03-l05", "g1-f03-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g1-f03-check-01",
+      "prompt": "Write: 'Ben has a red kite. The wind is strong. The kite goes up and up!' Say: 'Read this to find out what Ben has and why it goes up.' Then cover it and ask both questions.",
+      "lookFor": "Reads the sentences and answers: a red kite, because the wind is strong.",
+      "ifNotYet": "Revisit g1-f03-l01. Play Question first with a sticky note and something to read from home for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.1.4.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-f03-l01"]
+    },
+    {
+      "id": "g1-f03-check-02",
+      "prompt": "Write: 'The frog sat on a log by the pond.' Your child reads it. Then point to log and ask: 'If someone read this word as leg, how would they know it was wrong?'",
+      "lookFor": "Reads the sentence right, and says a frog sitting on a leg doesn't make sense, and the word has an o, not an e.",
+      "ifNotYet": "Revisit g1-f03-l02. Play Silly sentence switch and Peek-a-word for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.1.4.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-f03-l02"]
+    },
+    {
+      "id": "g1-f03-check-03",
+      "prompt": "Write: 'Max looked in the tub. Then he checked the dog bed and lifted the rug.' 'Read this to me.' Count words skipped, added or read wrong and not fixed.",
+      "lookFor": "No more than 1 uncorrected mistake, every ending read (looked, checked, lifted), at a steady talking pace.",
+      "ifNotYet": "Revisit g1-f03-l03. Play Read to a buddy, pointing under each word on the first read, for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.1.4.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-f03-l03"]
+    },
+    {
+      "id": "g1-f03-check-04",
+      "prompt": "Write: '\"Is it a fox?\" asked Meg. \"Help!\" yelled Meg.' 'Read these to me the way Meg would say them.'",
+      "lookFor": "Every word right, the voice going up at the question, and a loud, scared voice for Help!",
+      "ifNotYet": "Revisit g1-f03-l04. Play End mark flip with the three end mark cards for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.1.4.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-f03-l04"]
+    },
+    {
+      "id": "g1-f03-check-05",
+      "prompt": "Write: 'Kim made a sail for the boat. She cut a red rag and taped it to a pole. Then the boat went fast on the pond.' Your child reads it. Cover it and ask: 'What did Kim make the sail from?'",
+      "lookFor": "Reads the sentences and answers: a red rag.",
+      "ifNotYet": "Revisit g1-f03-l05. Read a short page three times a day with a tell-back after each reading for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.1.4.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-f03-l05", "g1-f03-l01"]
+    },
+    {
+      "id": "g1-f03-check-06",
+      "prompt": "Write: 'The drips will lead us to the cake.' 'Read this to me. How did you know how to say lead? What does it mean here?'",
+      "lookFor": "Reads lead with a long e and explains from the sentence that the drips show the way.",
+      "ifNotYet": "Revisit g1-f03-l06. Play Two-way words with sentence pairs for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.1.4.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-f03-l06"]
+    },
+    {
+      "id": "g1-f03-check-07",
+      "prompt": "Write: 'A bee zipped past the snail. \"Zip, zip! I am quick!\" said the bee.' Your child reads it three times. Listen to the first and third readings.",
+      "lookFor": "The third reading is smoother than the first: no more than 1 stumble, a talking pace and a proud, fast voice for the bee.",
+      "ifNotYet": "Revisit g1-f03-l05. Play Three-star reading with a short page for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.1.4.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-f03-l05"]
+    },
+    {
+      "id": "g1-f03-check-08",
+      "prompt": "Write: 'Jade looked on the steps. She spotted a drip of jam. Then she spotted a drip on the path.' Your child reads it. Ask: 'Where were the drips? What does spotted mean here?' If your child is not sure, ask only: 'Where could you find out?'",
+      "lookFor": "Goes back to the sentences, rereads and answers: on the steps and on the path; spotted means saw.",
+      "ifNotYet": "Revisit g1-f03-l06. Play Clue hunt with The Missing Cake for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.1.4.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-f03-l06"]
+    },
+    {
+      "id": "g1-f03-check-m1",
+      "prompt": "Write: '\"Can we sail the boat?\" asked Bess.' Read it aloud wrong on purpose, in a flat voice: 'Can we sell the bat, asked Bess.' 'Did I read it right? Fix it, then read it the way Bess would.'",
+      "lookFor": "Your child catches both wrong words (sell and bat) because they don't make sense and don't match the letters, then reads the line with every word right and the voice going up at the question.",
+      "ifNotYet": "Revisit g1-f03-l02 and g1-f03-l04. Each day, read one line from Rain Day or Who Is in the Tent? with a wrong word and a flat voice. Your child fixes the word first, then the voice. Play for about a week, then try the mixed item again on a new day.",
+      "standards": ["RF.1.4.b", "RF.1.4.c"],
+      "lessons": ["g1-f03-l02", "g1-f03-l04"]
+    },
+    {
+      "id": "g1-f03-check-m2",
+      "prompt": "Write: 'Pip the pup ran up the path with a red sock in his teeth. \"Is it my sock?\" said Max. \"Yes, it is!\"' Say: 'Read to find out whose sock it is.' Your child reads it aloud. Then ask: 'Whose sock is it? How do you know?'",
+      "lookFor": "Reads every word right with expression (asking voice for the question, strong voice for Yes, it is!), fixes any misread word by rereading, and answers: Max's sock, because Max asked and the answer was yes.",
+      "ifNotYet": "Revisit g1-f03-l01, g1-f03-l03 and g1-f03-l06. Read one short page a day: set a purpose question first, read it twice, then go back to find the answer. Play for about a week, then try the mixed item again on a new day.",
+      "standards": ["RF.1.4.a", "RF.1.4.b", "RF.1.4.c"],
+      "lessons": ["g1-f03-l01", "g1-f03-l03", "g1-f03-l06"]
+    }
+  ]
+}

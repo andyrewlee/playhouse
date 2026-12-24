@@ -1,0 +1,157 @@
+{
+  "id": "g4-m11-l03",
+  "order": 3,
+  "title": "Measurement word problems with diagrams",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.MD.A.2", "4.MD.A.1", "MP4"],
+  "objective": "Your child solves word problems about distance, time, liquid volume, mass and money with all four operations, converting units when the problem mixes them (3 km and 1,800 m). They show the amounts on a number line or a bar diagram before computing, and they answer with the right unit. Elapsed time problems are solved by jumping along a time number line.",
+  "objectiveChild": "I can draw a diagram to solve measurement word problems and change units when I need to.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A big pot",
+    "A soup bowl or mug",
+    "A measuring cup with milliliter marks",
+    "A 1-liter bottle of water",
+    "A long strip of paper for a time line",
+    "The unit reference cards from lessons 1 and 2",
+    "Play money or a few dollar bills",
+    "Three or four different cups and mugs",
+    "Sticky notes",
+    "Index cards",
+    "A coin or button for each player",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "elapsed time", "meaning": "How much time passes from the start of something to the end."},
+    {"word": "liquid volume", "meaning": "How much liquid something holds, measured in liters or milliliters."},
+    {"word": "mass", "meaning": "How heavy something is, measured in grams or kilograms."},
+    {"word": "bar diagram", "meaning": "A drawing of bars that shows the parts and the whole in a problem."}
+  ],
+  "prerequisites": ["g4-m11-l02"],
+  "checks": [
+    {
+      "id": "g4-m11-l03-c1",
+      "prompt": "Say: 'A trail is 2 km long. Jo has walked 750 m. How many meters are left? Draw a diagram first.'",
+      "lookFor": "A number line or bar from 0 to 2,000 m with 750 m marked, and 1,250 m left, because 2 km is 2,000 m.",
+      "ifNotYet": "Convert first and write the new number above the old one (2 km becomes 2,000 m). Then draw the bar. Do one problem a day for a week where the units must be changed first.",
+      "standards": ["4.MD.A.2", "4.MD.A.1"],
+      "milestone": "All checks right on one day, each with a diagram."
+    },
+    {
+      "id": "g4-m11-l03-c2",
+      "prompt": "Say: 'A jug holds 3 liters of juice. Each cup holds 250 milliliters. How many cups can you fill?'",
+      "lookFor": "12 cups, because 3 L is 3,000 mL and 3,000 ÷ 250 = 12 (or 4 cups for each liter, times 3).",
+      "ifNotYet": "Fill a liter bottle with 250 mL cups of water and count: 4 cups. 'So how many cups for 3 bottles?' Practice one sharing problem a day for a week.",
+      "standards": ["4.MD.A.2"],
+      "milestone": "All checks right on one day, each with a diagram."
+    },
+    {
+      "id": "g4-m11-l03-c3",
+      "prompt": "Say: 'Swim class starts at 4:20 and lasts 1 hour 15 minutes. When does it end? Show me on a number line.'",
+      "lookFor": "5:35, with a jump of 1 hour to 5:20 and a jump of 15 minutes to 5:35.",
+      "ifNotYet": "Draw a time line with only the hours marked. Jump the hours first, then the minutes. Practice with one real event from your week each day.",
+      "standards": ["4.MD.A.2"],
+      "milestone": "All checks right on one day, each with a diagram."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m11-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Measurement word problems with diagrams",
+        "instructions_parent": "Read each problem aloud. Your child draws a diagram in the work space, such as a bar model or a number line, and writes the answer with its unit in the box.",
+        "items": [
+          {"type": "problem", "text": "A ribbon is 5 m long. How many centimeters is that?", "answer": "box", "work": 0.7, "box_width": 1.6},
+          {"type": "problem", "text": "Amara rode a bike 2 km in the morning and 3 km in the afternoon. How many meters did Amara ride in all?", "answer": "box", "work": 0.7, "box_width": 1.6},
+          {"type": "problem", "text": "A movie starts at 2:30 and lasts 1 hour 40 minutes. When does it end?", "answer": "box", "work": 0.7, "box_width": 1.6},
+          {"type": "problem", "text": "A bottle holds 2 L of water. Diego drinks 600 mL. How many milliliters are left?", "answer": "box", "work": 0.7, "box_width": 1.6},
+          {"type": "problem", "text": "A box of 6 books has a mass of 3 kg. Each book has the same mass. What is the mass of one book in grams?", "answer": "box", "work": 0.7, "box_width": 1.6},
+          {"type": "problem", "text": "A bike costs $95. Yuki has saved $58. How much more does Yuki need?", "answer": "box", "work": 0.7, "box_width": 1.6},
+          {"type": "problem", "text": "A runner runs 400 m around a track 6 times. Is that more or less than 2 km? How much more or less?", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "A family drives 3 hours and 20 minutes. How many minutes is that?", "answer": "box", "work": 0.7, "box_width": 1.6},
+          {"type": "problem", "text": "Juice comes in 250 mL boxes. How many boxes make 3 L?", "answer": "box", "work": 0.7, "box_width": 1.6},
+          {"type": "problem", "text": "Three friends share the cost of a $27 pizza equally. Each friend also buys a $2 drink. How much does each friend spend in all?", "answer": "box", "work": 0.7, "box_width": 1.6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "When a problem mixes units, change them to the same unit first. Then draw it and solve.", "show": [{"text": "3 km = 3,000 m"}, {"text": "3,000 m − 1,800 m = 1,200 m"}]},
+      {
+        "type": "choose",
+        "say": "A trail is 3 km long. Sam has walked 1,800 m. How many meters are left?",
+        "options": [{"text": "1,800 m"}, {"text": "1,200 m"}, {"text": "4,800 m"}],
+        "answer": 1,
+        "hints": [
+          "Change 3 km into meters first. How many meters is 3 km?",
+          "Now take the 1,800 m Sam walked away from 3,000 m."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A pot holds 4000 milliliters of soup. Each bowl holds 250 milliliters. How many bowls can you fill?",
+        "a": 4000,
+        "b": 250,
+        "op": "÷",
+        "options": [16, 25, 160],
+        "answer": 16,
+        "hints": [
+          "How many 250 milliliter bowls make 1000 milliliters?",
+          "Each 1000 milliliters fills 4 bowls. How many 1000s are in the pot?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Soccer practice starts at 3:45 and lasts 1 hour 30 minutes. When does it end?",
+        "options": [{"text": "4:15"}, {"text": "5:30"}, {"text": "5:15"}],
+        "answer": 2,
+        "hints": [
+          "Jump 1 hour on the time line first. Where do you land?",
+          "From 4:45, jump 30 more minutes. The first 15 minutes take you to 5:00."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Four movie tickets cost 12 dollars each. How much do the tickets cost?",
+        "a": 4,
+        "b": 12,
+        "op": "×",
+        "options": [16, 48, 412],
+        "answer": 48,
+        "hints": [
+          "Each ticket costs the same. Is this adding equal groups or something else?",
+          "4 × 10 is 40 and 4 × 2 is 8. Put them together."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A bag has 2 kg of flour. Each loaf of bread uses 350 g. After 4 loaves, how much flour is left?",
+        "options": [{"text": "600 g"}, {"text": "1,400 g"}, {"text": "1,650 g"}],
+        "answer": 0,
+        "hints": [
+          "How many grams do 4 loaves use? Multiply first.",
+          "4 loaves use 1,400 g. The bag has 2,000 g. What is left?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ana ran 800 m, then 700 m more. Did Ana run more or less than 1 km?",
+        "options": [{"text": "Less than 1 km"}, {"text": "More than 1 km"}, {"text": "Exactly 1 km"}],
+        "answer": 1,
+        "hints": [
+          "How many meters did Ana run in all?",
+          "1 km is 1,000 m. Compare that with 1,500 m."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You changed the units, drew the problem and solved it.",
+        "offscreen": "Ask a grown-up how long a trip or errand will take today. When will it end?"
+      }
+    ]
+  }
+}

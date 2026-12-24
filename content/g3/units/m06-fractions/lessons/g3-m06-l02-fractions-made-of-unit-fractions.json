@@ -1,0 +1,144 @@
+{
+  "id": "g3-m06-l02",
+  "order": 2,
+  "title": "Fractions made of unit fractions",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.NF.A.1", "MP7"],
+  "objective": "Your child learns that a fraction a/b is a parts of size 1/b: 3/4 is 3 parts of size 1/4, and 5/6 is 5 parts of size 1/6. They count by unit fractions (1/4, 2/4, 3/4, 4/4), say what the top and bottom numbers mean, and write the fraction for a shaded part of a strip, a shape or a set of equal slices.",
+  "objectiveChild": "I can explain that 3/4 means 3 parts of size 1/4 and write a fraction for shaded parts.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The fraction strips from lesson 1",
+    "3 more paper strips the same length, folded into fourths, eighths and thirds",
+    "A sandwich, tortilla or slice of toast",
+    "Crayons",
+    "Index cards",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "numerator", "meaning": "The top number of a fraction. It tells how many equal parts you are counting."},
+    {"word": "denominator", "meaning": "The bottom number of a fraction. It tells how many equal parts make the whole."},
+    {"word": "unit fraction", "meaning": "One equal part of a whole, such as 1/4. Every other fraction is made of unit fractions."},
+    {"word": "shaded", "meaning": "Colored in, to show which parts we are counting."}
+  ],
+  "prerequisites": ["g3-m06-l01"],
+  "checks": [
+    {
+      "id": "g3-m06-l02-c1",
+      "prompt": "Draw a rectangle split into 6 equal parts and shade 5. Say: 'What fraction is shaded? What does each number in your fraction mean?'",
+      "lookFor": "5/6: the 6 means the whole has 6 equal parts, and the 5 means 5 of those parts are shaded.",
+      "ifNotYet": "Point to one part: 'What is one part?' (1/6). Then count the shaded parts out loud by sixths: 1/6, 2/6, 3/6, 4/6, 5/6. Shade and name one strip a day for a week, then ask again.",
+      "standards": ["3.NF.A.1"],
+      "milestone": "All checks right on one day, with the numerator and denominator explained."
+    },
+    {
+      "id": "g3-m06-l02-c2",
+      "prompt": "Say: 'How many parts of size 1/8 make 3/8? Show me on your eighths strip.'",
+      "lookFor": "3 parts, counted 1/8, 2/8, 3/8 on the strip.",
+      "ifNotYet": "Lay out cut eighth pieces one at a time, counting by eighths each time. Then ask about 2/8 and 5/8. Practice counting by fourths and eighths for a week, then ask again.",
+      "standards": ["3.NF.A.1"],
+      "milestone": "All checks right on one day, with the numerator and denominator explained."
+    },
+    {
+      "id": "g3-m06-l02-c3",
+      "prompt": "Say: 'Show me 2/3 with your strips. Now tell me: what is the unit fraction in 2/3?'",
+      "lookFor": "Two parts of the thirds strip covered or colored, and 'one third' or 1/3 as the unit fraction.",
+      "ifNotYet": "Cover one part of the thirds strip: 'This is 1/3.' Then two parts: 'How many thirds now?' Build one fraction a day from unit pieces for a week, then ask again.",
+      "standards": ["3.NF.A.1"],
+      "milestone": "All checks right on one day, with the numerator and denominator explained."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m06-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Fractions made of unit fractions",
+        "instructions_parent": "Read the problems aloud if that helps. Your child writes each fraction in the box, draws in the space for problem 5 and can use fraction strips for any problem.",
+        "items": [
+          {"type": "problem", "text": "A sandwich is cut into 4 equal pieces. 3 pieces are left. What fraction is left?", "answer": "box", "visual": {"kind": "fraction", "shape": "bar", "parts": 4, "shaded": 3}},
+          {"type": "problem", "text": "A chocolate bar has 8 equal squares, and Mateo eats 5 of them. What fraction of the bar did Mateo eat?", "answer": "box", "visual": {"kind": "fraction", "shape": "bar", "parts": 8, "shaded": 5}},
+          {"type": "equation", "expression": "1/3 ,  ___ ,  ___", "text": "Count by thirds from 1/3 to 3/3."},
+          {"type": "problem", "text": "How many pieces of size 1/6 make 4/6?", "answer": "box"},
+          {"type": "problem", "text": "Draw a rectangle, split it into 6 equal parts, and shade 2/6.", "answer": "space", "space": 1.2},
+          {"type": "problem", "text": "What is the unit fraction in 7/8?", "answer": "box"},
+          {"type": "problem", "text": "Fill in: 5/6 is ___ pieces of size ___.", "answer": "none"},
+          {"type": "problem", "text": "A box holds 8 crayons, and 3 of them are broken. What fraction of the crayons are broken?", "answer": "box"},
+          {"type": "problem", "text": "A muffin tin has 6 cups. Priya fills 4 of them with batter. What fraction of the tin is filled?", "answer": "box"},
+          {"type": "problem", "text": "Jordan says 3/4 means 4 pieces of size 1/3. What would you tell Jordan? Fix it.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "3/4 means 3 parts, and each part is 1/4 of the whole.", "show": [{"text": "3/4"}, {"text": "3 parts of size 1/4"}]},
+      {
+        "type": "choose",
+        "say": "A strip has 6 equal parts, and 5 of them are shaded. What fraction is shaded?",
+        "options": [{"text": "6/5"}, {"text": "1/5"}, {"text": "5/6"}],
+        "answer": 2,
+        "hints": [
+          "How many equal parts make the whole strip? That is the bottom number.",
+          "How many parts are shaded? That is the top number."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many parts of size 1/8 make 3/8?",
+        "options": [{"text": "3"}, {"text": "8"}, {"text": "11"}],
+        "answer": 0,
+        "hints": [
+          "Count by eighths on your strip: 1/8, 2/8, and keep going until you reach 3/8.",
+          "In 3/8, which number tells how many parts you are counting?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Count by fourths. Put them in counting order.",
+        "items": [{"text": "1/4"}, {"text": "2/4"}, {"text": "3/4"}, {"text": "4/4"}],
+        "hints": [
+          "Start with just one part of size 1/4.",
+          "Each time you count, add one more fourth. Which top number comes next?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A pie is cut into 3 equal slices. Maya eats 2 slices. What fraction of the pie did Maya eat?",
+        "options": [{"text": "3/2"}, {"text": "2/3"}, {"text": "1/3"}],
+        "answer": 1,
+        "hints": [
+          "How many equal slices make the whole pie?",
+          "How many slices did Maya eat? Which number goes on top?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which says the same as 4/6?",
+        "options": [{"text": "6 parts of size 1/4"}, {"text": "4 parts of size 1/4"}, {"text": "4 parts of size 1/6"}],
+        "answer": 2,
+        "hints": [
+          "In 4/6, how many equal parts make the whole? So how big is each part?",
+          "How many of those parts are you counting?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy says 2/8 means 2 parts of size 1/2. Is Teddy right?",
+        "options": [{"text": "Yes"}, {"text": "No, it is 2 parts of size 1/8"}],
+        "answer": 1,
+        "hints": [
+          "In 2/8, how many equal parts make the whole?",
+          "If the whole has 8 equal parts, how big is each part?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You built fractions out of unit fractions.",
+        "offscreen": "Cut a sandwich into 4 equal parts. Count the parts by fourths as you eat them."
+      }
+    ]
+  }
+}

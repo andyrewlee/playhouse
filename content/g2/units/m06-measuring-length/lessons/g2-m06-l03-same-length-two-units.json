@@ -1,0 +1,132 @@
+{
+  "id": "g2-m06-l03",
+  "order": 3,
+  "title": "Same length, two units",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.MD.A.2", "MP6"],
+  "objective": "Your child measures the same object twice with two different units, such as inches and centimeters or feet and inches, and explains how the two measurements relate to the size of the unit: the smaller the unit, the more of them it takes, so the bigger the number. The object's length doesn't change; only the unit and the count do.",
+  "objectiveChild": "I can measure one thing in two units and tell why the smaller unit gives the bigger number.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A 12-inch ruler with inches and centimeters",
+    "A measuring tape",
+    "A cutting board, tray or placemat",
+    "Sticky notes",
+    "10 large paper clips",
+    "20 small paper clips",
+    "A book",
+    "A pencil",
+    "Painter's tape",
+    "Index cards for numbers 4 to 12",
+    "Paper"
+  ],
+  "vocabulary": [
+    {"word": "unit", "meaning": "The amount you count with when you measure, such as 1 inch or 1 centimeter."},
+    {"word": "measurement", "meaning": "A number and a unit together that tell how long something is, such as 6 inches."},
+    {"word": "smaller unit", "meaning": "A shorter unit. It takes more of them to cover the same thing."},
+    {"word": "bigger unit", "meaning": "A longer unit. It takes fewer of them to cover the same thing."}
+  ],
+  "prerequisites": ["g2-m06-l02"],
+  "checks": [
+    {
+      "id": "g2-m06-l03-c1",
+      "prompt": "Hand your child a book and a ruler. Say: 'Measure this book in inches, then in centimeters. Which number is bigger? Why?'",
+      "lookFor": "Two measurements with units, such as 10 inches and 25 centimeters, and the reason: centimeters are smaller, so it takes more of them to go the same length.",
+      "ifNotYet": "Measure the same pencil with small paper clips and with large paper clips. 'Which clips did you need more of? Why?' Then go back to inches and centimeters.",
+      "standards": ["2.MD.A.2"],
+      "milestone": "Both checks right on one day, with a reason about the size of the unit."
+    },
+    {
+      "id": "g2-m06-l03-c2",
+      "prompt": "Say: 'A rope is 3 yards long. If we measured it in feet, would the number be more than 3 or less than 3? Why?'",
+      "lookFor": "More than 3, because a foot is shorter than a yard, so more feet fit along the rope. (It is 9 feet.)",
+      "ifNotYet": "Lay 3 rulers along a yardstick or a 36-inch strip of tape. 'How many feet fit in 1 yard?' Then ask the question again with 2 yards.",
+      "standards": ["2.MD.A.2"],
+      "milestone": "Both checks right on one day, with a reason about the size of the unit."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m06-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Same length, two units",
+        "instructions_parent": "Read each problem aloud if needed. Your child circles or writes each answer. Keep the ruler, measuring tape and paper clips nearby to check, and have them measure their shoe for problem 6. Before each one, ask \"Which unit is smaller?\"",
+        "items": [
+          {"type": "choice", "text": "A pencil is 7 inches long. In centimeters, will the number be more than 7 or less than 7?", "choices": ["more than 7", "less than 7"]},
+          {"type": "choice", "text": "A hallway is 4 meters long. In centimeters, will the number be bigger or smaller than 4?", "choices": ["bigger than 4", "smaller than 4"]},
+          {"type": "choice", "text": "Femi measures a bed in feet and in yards. Which number will be smaller?", "choices": ["the number of feet", "the number of yards"]},
+          {"type": "choice", "text": "A kite tail is 6 large paper clips long. If you measured it with small paper clips, would it be more than 6 or fewer?", "choices": ["more than 6", "fewer than 6"]},
+          {"type": "problem", "text": "Ines measured a desk two ways and wrote 30 and 76, but forgot the units. One is inches and one is centimeters. Which is which?\n30 ____________     76 ____________", "answer": "none"},
+          {"type": "problem", "text": "Measure your shoe in inches and in centimeters.\n___ inches     ___ centimeters\nWhich number is bigger? ___", "answer": "none"},
+          {"type": "problem", "text": "Teddy says, \"My arm is 20 inches long, and it's 20 centimeters long too.\" Can Teddy be right? Why?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A ruler is 12 inches, which is 1 foot. A bookshelf is 2 rulers long. How many feet is that? How many inches?\n___ feet     ___ inches", "answer": "none"},
+          {"type": "problem", "text": "A yard is 3 feet. A jump rope is 2 yards long. How many feet long is it?", "answer": "box"},
+          {"type": "problem", "text": "Explain why a doorway measured in centimeters has a bigger number than the same doorway measured in meters.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Same pencil, measured twice. About 6 inches. About 15 centimeters. The pencil didn't change. The unit did.", "show": [{"text": "about 6 inches"}, {"text": "about 15 centimeters"}]},
+      {
+        "type": "choose",
+        "say": "A book is 10 inches long. Sam measures it again in centimeters. Will the number of centimeters be bigger or smaller than 10?",
+        "options": [{"text": "smaller"}, {"text": "bigger"}, {"text": "the same"}],
+        "answer": 1,
+        "hints": [
+          "Which is the smaller unit, an inch or a centimeter?",
+          "Smaller units: do you need more of them or fewer to cover the same book?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Lia measures a rug in feet. Then she measures it in yards. Which count will be smaller?",
+        "options": [{"text": "the count of yards"}, {"text": "the count of feet"}],
+        "answer": 0,
+        "hints": [
+          "Which unit is longer, a foot or a yard?",
+          "With a longer unit, do you need more of them or fewer to cover the rug?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ken measured a ribbon in inches and in centimeters. He wrote 20 and 8 but forgot the units. Which one is right?",
+        "options": [{"text": "8 centimeters and 20 inches"}, {"text": "20 centimeters and 8 inches"}],
+        "answer": 1,
+        "hints": [
+          "Which unit is smaller, an inch or a centimeter?",
+          "The smaller unit fits more times, so it goes with the bigger count. Which count is bigger?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy measures a table and gets 4 feet. Then Teddy measures it in inches and says 4 inches. Is Teddy right?",
+        "options": [{"text": "No. Inches are smaller, so it takes more of them."}, {"text": "Yes. Same table, same number."}],
+        "answer": 0,
+        "hints": [
+          "Is an inch longer or shorter than a foot?",
+          "If each unit is shorter, will 4 of them reach all the way across the table?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A rope measures fewer yards than feet. Why?",
+        "options": [{"text": "The rope got shorter."}, {"text": "A yard is shorter than a foot."}, {"text": "A yard is longer than a foot, so fewer fit."}],
+        "answer": 2,
+        "hints": [
+          "Did the rope change between the two measurements?",
+          "How many feet make 1 yard? So which unit is longer?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You measured one thing two ways. Smaller unit, bigger number.",
+        "offscreen": "Measure your shoe in inches and in centimeters. Which number is bigger?"
+      }
+    ]
+  }
+}

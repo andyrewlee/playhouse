@@ -1,0 +1,171 @@
+{
+  "id": "g6-r02-l06",
+  "order": 6,
+  "title": "Point of view, purpose and argument",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.6.6", "RI.6.8"],
+  "objective": "Your child determines the point of view and purpose of a children's doctor writing an opinion piece about later school start times, and explains how the text conveys them through the author's position, word choice, examples and call to action. They trace the argument from claim to reasons to evidence and tell apart claims supported by reasons and evidence from claims that are not.",
+  "objectiveChild": "I can explain an author's point of view and purpose, trace an argument and tell which claims are backed by reasons and evidence and which are not.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The opinion piece Let Them Sleep, printed in large type",
+    "A large sheet of paper with an argument tree drawn on it",
+    "About 15 index cards",
+    "Highlighters in two colors",
+    "A red pencil",
+    "A letter to the editor, an ad or a product box",
+    "Markers",
+    "Two pencils"
+  ],
+  "vocabulary": [
+    {"word": "point of view", "meaning": "Where an author stands when looking at a topic: who they are and what they care about."},
+    {"word": "purpose", "meaning": "The reason an author writes, such as to inform, to explain or to persuade."},
+    {"word": "argument", "meaning": "A claim with the reasons and evidence an author gives to convince readers."},
+    {"word": "claim", "meaning": "A statement an author says is true and wants readers to accept."},
+    {"word": "evidence", "meaning": "Facts, numbers, studies or examples that support a reason and that someone could check."},
+    {"word": "unsupported claim", "meaning": "A claim with no reasons or evidence behind it."}
+  ],
+  "prerequisites": ["g6-r02-l05", "g5-r02-l07"],
+  "checks": [
+    {
+      "id": "g6-r02-l06-c1",
+      "prompt": "Ask: 'What is Dr. Alvarez's purpose, and what is her point of view? Show me words in the text that convey them.'",
+      "lookFor": "Purpose: to persuade the school board and the town to start the middle school no earlier than 8:30 (\"I urge the school board to vote for that change\"). Point of view: a children's doctor focused on students' health (the line under the title, \"In my office,\" \"This is biology, not laziness,\" \"Sleep is not a luxury\").",
+      "ifNotYet": "Ask 'What is her job? What does she want the school board to do?' Then reread the last paragraph and ask 'How does she feel about sleep? Which words tell you?'",
+      "standards": ["RI.6.6"],
+      "milestone": "Determines an author's point of view and purpose and explains how they are conveyed."
+    },
+    {
+      "id": "g6-r02-l06-c2",
+      "prompt": "Ask: 'Trace the argument: what is the claim, what are the reasons, and what evidence supports each one?'",
+      "lookFor": "Claim: start no earlier than 8:30. Reasons: teen bodies are built to sleep later (melatonin is released later in puberty); students don't get the sleep they need (9 to 12 hours recommended, just over 7 hours from 11 to 6:15, what she sees in her office); later starts work (the pediatricians' recommendation, the Seattle study, the California law).",
+      "ifNotYet": "Find 'My first reason,' 'My second reason' and 'My third reason' together, then for each ask 'What facts or numbers come right after it?'",
+      "standards": ["RI.6.8"],
+      "milestone": "Traces an argument and its specific claims."
+    },
+    {
+      "id": "g6-r02-l06-c3",
+      "prompt": "Ask: 'Find two claims in the piece that are not supported by reasons or evidence. Why aren't they supported?'",
+      "lookFor": "Any two of: every student would be happier, healthier and more successful; everyone knows early mornings are the main reason teenagers are grumpy; no one can learn while feeling like a zombie; our teams will adjust just fine. Each has no facts, numbers or reasons, and some use words like every or everyone that no one could prove.",
+      "ifNotYet": "Read the fifth paragraph one sentence at a time and ask 'How could she know that? Could someone check it?'",
+      "standards": ["RI.6.8"],
+      "milestone": "Distinguishes claims supported by reasons and evidence from claims that are not."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-r02-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Point of view, purpose and argument",
+        "instructions_parent": "Reread the piece, with your child reading it all aloud on their own. Then read each question aloud; your child writes the answers on the lines.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "What is the author's purpose? Quote the sentence that states what she wants.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Describe the author's point of view. What about her shapes how she sees the issue?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Find two words or phrases that show how the author feels, and explain what each one shows.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What is the author's main claim?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "List her three reasons in order.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Bilal's older cousin says teenagers are just lazy in the morning. What evidence does the author give that teenagers' bodies are built to sleep later?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Tavita is 12. If Tavita falls asleep at 11 at night and wakes at 6:15 in the morning, how much sleep is that? How does it compare with the hours the American Academy of Sleep Medicine reports for children ages 6 to 12?", "answer": "lines", "lines": 2, "work": 0.8},
+          {"type": "problem", "text": "Find two claims that are not supported by reasons or evidence, and explain why each is unsupported.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Sofia's mom drives a school bus, and Kenji plays on the middle school soccer team. The author answers three worries: buses, parents and sports. Which answers are supported with a reason, and which is not?", "answer": "lines", "lines": 2},
+          {"type": "write", "text": "Mr. Okafor, a neighbor, sits on the school board. Which piece of evidence in the piece should convince him most, and which least? Explain your choices in a short paragraph.", "lines": 5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Let Them Sleep together before this game. Your child names the author's purpose and point of view, picks the phrase that conveys it, sorts claims into supported and unsupported and chooses the strongest evidence.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Ask two things about any argument: who wrote it and why, and which claims are backed by reasons and evidence.",
+        "show": {"text": "Who, why, and where's the evidence?"}
+      },
+      {
+        "type": "choose",
+        "say": "What is the author's purpose in Let Them Sleep?",
+        "options": [
+          {"text": "To explain how melatonin works in the brain"},
+          {"text": "To persuade the school board to start the middle school later"},
+          {"text": "To tell a funny story about her office"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Find the sentence that begins I believe. What does it ask for?",
+          "Is the author mainly teaching facts, or trying to get readers to do something?"
+        ],
+        "praise": "Yes. She says outright what she wants the school board to do."
+      },
+      {
+        "type": "choose",
+        "say": "Which phrase best shows that the author is defending teenagers against being called lazy?",
+        "options": [
+          {"text": "Bus schedules would need to change."},
+          {"text": "This is biology, not laziness."},
+          {"text": "In 2019, California passed a law."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Which choice uses the word lazy, or a word like it?",
+          "Which sentence argues that sleeping late is not the teenager's fault?"
+        ],
+        "praise": "Right. That short sentence shows her point of view as a doctor on the teenagers' side."
+      },
+      {
+        "type": "sort",
+        "say": "Is each claim supported by reasons or evidence in the piece?",
+        "bins": [{"text": "Supported"}, {"text": "Not supported"}],
+        "items": [
+          {"text": "Many 12- and 13-year-olds cannot fall asleep before about 11 at night.", "bin": 0},
+          {"text": "Later start times work where they have been tried.", "bin": 0},
+          {"text": "Everyone knows early mornings are the main reason teenagers are grumpy.", "bin": 1},
+          {"text": "Our sports teams will adjust just fine.", "bin": 1}
+        ],
+        "hints": [
+          "After each claim, ask: does the piece give a fact, a number or a study for it?",
+          "Melatonin and the Seattle study are evidence. Which claims have nothing like that behind them?"
+        ],
+        "praise": "Well judged. You separated claims with support from claims that only sound convincing."
+      },
+      {
+        "type": "choose",
+        "say": "Which evidence best supports the reason that later start times work?",
+        "options": [
+          {"text": "Seattle students slept about 34 more minutes, and their grades went up."},
+          {"text": "California passed a law about start times."},
+          {"text": "Tired kids are miserable kids."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Which choice shows what actually happened after a school changed its start time?",
+          "A law shows people agreed. Which choice measured results?"
+        ],
+        "praise": "Exactly. Researchers measured the change, so it is the strongest evidence that it works."
+      },
+      {
+        "type": "choose",
+        "say": "Which worry does the author answer without any reason or evidence?",
+        "options": [
+          {"text": "Bus schedules would need to change."},
+          {"text": "Parents leave for work early."},
+          {"text": "After-school sports would end later."}
+        ],
+        "answer": 2,
+        "hints": [
+          "For each worry, what solution does the author offer?",
+          "Look for the answer that only says things will be fine, without saying how."
+        ],
+        "praise": "Yes. The bus and parent worries get real answers, but the sports worry does not."
+      },
+      {
+        "type": "done",
+        "say": "You found the author's point of view and purpose and judged which claims hold up!",
+        "offscreen": "Find an ad at home or in a store. Tell your grown-up who wrote it, what they want and one claim that has no evidence."
+      }
+    ]
+  }
+}

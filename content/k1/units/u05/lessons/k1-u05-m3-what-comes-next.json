@@ -1,0 +1,176 @@
+{
+  "id": "k1-u05-m3",
+  "order": 3,
+  "title": "What Comes Next?",
+  "strand": "math",
+  "domain": "patterns",
+  "week": 19,
+  "standards": ["MP7", "PK.CS"],
+  "skills": ["pat-extend", "pat-recognize-copy", "cs-debug-steps"],
+  "foundations": ["P-MATH 7"],
+  "objective": "Extends an AB pattern and fixes a missing piece.",
+  "objectiveChild": "Sun, cloud, sun, cloud. What comes next? Oh no, the wind blew one away! Can you fix it?",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "pattern strips and loose pieces (to print)",
+    "counters in 2 colors (to print)",
+    "mittens or gloves in 2 colors",
+    "What Comes Next pages (to print)",
+    "scissors for you",
+    "crayons",
+    "a 4-face feelings card (happy, sad, mad, scared)"
+  ],
+  "manipulatives": ["pattern-strips", "counters"],
+  "vocabulary": ["pattern", "next", "again", "missing", "fix"],
+  "review": ["k1-u04-m3"],
+  "prerequisites": ["k1-u04-m3"],
+  "checks": [
+    {
+      "id": "k1-u05-m3-check",
+      "prompt": "During the wind game on another day, lay out sun, cloud, sun, cloud, sun, then an empty space. Give your child a sun and a cloud. Say: What comes next? Then lay out a strip with one middle piece missing. Say: Can you fix it?",
+      "lookFor": "your child adds 2 correct pieces to keep the pattern going, and fills the missing middle piece.",
+      "ifNotYet": "Not yet looks like: your child adds random pieces, or fills the end but not the middle. If not yet, do the weather dance and the wind game with gaps at the end only for a few days, then try again.",
+      "standards": ["MP7", "PK.CS"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u05-m3.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "What Comes Next?",
+        "skill_ids": ["pat-extend", "pat-recognize-copy"],
+        "instruction_for_parent": "Point and chant each row together. Your child puts a loose piece on the empty box, then colors it. Rows 1 and 2 need the next piece. Rows 3 and 4 have a missing piece in the middle.",
+        "layout": "sequence",
+        "items": [
+          {
+            "pattern": ["sun", "cloud", "sun", "cloud", "?"],
+            "answer": "sun",
+            "task": "what comes next"
+          },
+          {
+            "pattern": ["umbrella", "boot", "umbrella", "boot", "?"],
+            "answer": "umbrella",
+            "task": "what comes next"
+          },
+          {
+            "pattern": ["sun", "cloud", "?", "cloud", "sun"],
+            "answer": "sun",
+            "task": "fix the missing piece"
+          },
+          {
+            "pattern": ["umbrella", "?", "umbrella", "boot", "umbrella"],
+            "answer": "boot",
+            "task": "fix the missing piece"
+          }
+        ]
+      },
+      {
+        "title": "Loose Pieces",
+        "skill_ids": ["pat-extend"],
+        "instruction_for_parent": "Cut these out ahead of time. Keep them in a cup for the wind game.",
+        "layout": "cut-out",
+        "items": [
+          {"pictures": ["sun"], "copies": 3},
+          {"pictures": ["cloud"], "copies": 3},
+          {"pictures": ["umbrella"], "copies": 3},
+          {"pictures": ["boot"], "copies": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. Chant each pattern out loud together. Today: what comes next, and fix the missing piece.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Watch and listen. Sun, cloud, sun, cloud.",
+        "hints": ["Watch it again.", "Say it with me. Sun, cloud.", "It goes again and again."],
+        "praise": "You watched the pattern go again and again.",
+        "parentCard": "Chant along and tap each picture on the screen.",
+        "show": [{"picture": "sun"}, {"picture": "cloud"}, {"picture": "sun"}, {"picture": "cloud"}]
+      },
+      {
+        "type": "choose",
+        "say": "Sun, cloud, sun, cloud. What comes next?",
+        "hints": [
+          "Hmm, let's say it again.",
+          "Sun, cloud, sun, cloud... after cloud comes?",
+          "Sun! Tap the sun."
+        ],
+        "praise": "You found sun. You kept the pattern going!",
+        "parentCard": "Ask: How did you know?",
+        "options": [{"picture": "sun"}, {"picture": "cloud"}],
+        "answer": 0
+      },
+      {
+        "type": "place",
+        "say": "The wind blew one away! Fix it.",
+        "hints": [
+          "Hmm, let's say it again.",
+          "Sun, cloud, sun... what goes in the hole?",
+          "Cloud goes here. Watch, then drag the cloud!"
+        ],
+        "praise": "You fixed the pattern. The cloud is back!",
+        "parentCard": "Chant the whole row together after your child fixes it.",
+        "items": [{"picture": "cloud", "name": "the cloud"}],
+        "spots": [
+          {"picture": "sun", "name": "the sun"},
+          {"picture": "cloud", "name": "the cloud"},
+          {"picture": "sun", "name": "the sun"},
+          {"empty": true, "name": "the gap"}
+        ],
+        "answer": [3]
+      },
+      {
+        "type": "choose",
+        "say": "Umbrella, boot, umbrella, boot. What comes next?",
+        "hints": [
+          "Hmm, let's say it again.",
+          "Umbrella, boot, umbrella, boot... after boot comes?",
+          "Umbrella! Tap the umbrella."
+        ],
+        "praise": "You found umbrella. You know this pattern!",
+        "parentCard": "Ask: What would come after the umbrella?",
+        "options": [{"picture": "boot"}, {"picture": "umbrella"}],
+        "answer": 1
+      },
+      {
+        "type": "say-aloud",
+        "say": "Say the pattern with your grown-up!",
+        "hints": [
+          "Look at the pictures. Umbrella...",
+          "Umbrella, boot... keep going!",
+          "Umbrella, boot, umbrella, boot. Your turn."
+        ],
+        "praise": "You said the pattern. Again and again!",
+        "parentCard": "Chant it together with claps. Tap thumbs-up when you finish."
+      },
+      {
+        "type": "debug",
+        "say": "Sun, cloud, sun, sun. One piece is silly. Which one?",
+        "hints": [
+          "Chant it with me: sun, cloud, sun...",
+          "What comes after a sun in this pattern?",
+          "This sun should be a cloud. Tap it to fix it."
+        ],
+        "praise": "You found the silly piece and fixed the pattern.",
+        "parentCard": "Ask: How did you know that one was silly?",
+        "steps": [
+          {"picture": "sun", "name": "sun"},
+          {"picture": "cloud", "name": "cloud"},
+          {"picture": "sun", "name": "sun"},
+          {"picture": "sun", "name": "sun"}
+        ],
+        "wrong": 3,
+        "fix": {"picture": "cloud", "name": "cloud"}
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's make a mitten pattern.",
+        "offscreen": "Mitten line pattern"
+      }
+    ]
+  }
+}

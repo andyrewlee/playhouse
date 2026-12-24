@@ -1,0 +1,218 @@
+{
+  "id": "g2-r02",
+  "number": 31,
+  "title": "Reading to learn",
+  "theme": "Asking questions about facts, main topics and paragraph focus, the author's purpose, how events, ideas and steps connect, science words, text features, diagrams, an author's reasons, and comparing two texts on one topic.",
+  "lessons": [
+    "g2-r02-l01",
+    "g2-r02-l02",
+    "g2-r02-l03",
+    "g2-r02-l04",
+    "g2-r02-l05",
+    "g2-r02-l06",
+    "g2-r02-l07"
+  ],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g2-r02-check-01",
+      "prompt": "Read All About Sea Turtles together. Then ask: 'What is this whole text mostly about? What is the part From Nest to Sea mostly about?'",
+      "lookFor": "The whole text: sea turtles, how they live and grow. From Nest to Sea: how baby sea turtles hatch on the beach and get to the ocean. Your child names the focus of the part, not just one detail.",
+      "ifNotYet": "Revisit g2-r02-l02. After each information book this week, ask 'What was it mostly about?' and name one paragraph's focus together. Then redo this standard's items on a new day.",
+      "standards": ["RI.2.2"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r02-l02"]
+    },
+    {
+      "id": "g2-r02-check-02",
+      "prompt": "Ask: 'Use the index. Which page tells about jellyfish? Turn to it and show me the fact.'",
+      "lookFor": "Page 2; your child goes to the index at the back, finds jellyfish under J, turns to page 2 and points to the sentence about leatherbacks eating jellyfish.",
+      "ifNotYet": "Revisit g2-r02-l05. Play Index race with a few information books. Then redo this standard's items on a new day.",
+      "standards": ["RI.2.5"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r02-l05"]
+    },
+    {
+      "id": "g2-r02-check-03",
+      "prompt": "Ask: 'Why does a sea turtle have to swim up to the top of the water? Show me the words that tell you.'",
+      "lookFor": "It breathes air, so it must come up to take a breath. Your child points to that sentence.",
+      "ifNotYet": "Revisit g2-r02-l01. After each information text this week, ask one why and one how question and look back for the answer together. Then redo this standard's items on a new day.",
+      "standards": ["RI.2.1"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r02-l01"]
+    },
+    {
+      "id": "g2-r02-check-04",
+      "prompt": "Show the check diagram. Ask: 'How does this diagram help you understand how hatchlings find the sea?'",
+      "lookFor": "The arrows show the hatchlings crawling from the nest toward the water, and the drawing shows the moonlight shining on the sea, the brightest light; your child uses the labels, arrows or caption.",
+      "ifNotYet": "Revisit g2-r02-l06. With any book diagram, cover the words, then ask what the labels and arrows show before reading. Then redo this standard's items on a new day.",
+      "standards": ["RI.2.7"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r02-l06"]
+    },
+    {
+      "id": "g2-r02-check-05",
+      "prompt": "Point to the word hatchlings. Ask: 'What are hatchlings? How did you figure it out?'",
+      "lookFor": "Baby turtles that have just come out of their eggs, with a clue such as 'baby turtles called hatchlings dig their way out' or the glossary.",
+      "ifNotYet": "Revisit g2-r02-l04. Play Clue sandwich, then look for meaning clues near new words in real books. Then redo this standard's items on a new day.",
+      "standards": ["RI.2.4"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r02-l04"]
+    },
+    {
+      "id": "g2-r02-check-06",
+      "prompt": "Ask: 'How can a plastic bag in the ocean make a sea turtle sick? Tell me how the ideas connect.'",
+      "lookFor": "A floating plastic bag can look like a jellyfish, so a hungry turtle may try to eat it, and that can make it very sick. Your child links the ideas with so or because.",
+      "ifNotYet": "Revisit g2-r02-l03. Make a three-card chain (plastic bag, looks like a jellyfish, turtle eats it) and say the link between each pair. Then redo this standard's items on a new day.",
+      "standards": ["RI.2.3"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r02-l03", "g2-r02-l06"]
+    },
+    {
+      "id": "g2-r02-check-07",
+      "prompt": "Read Lights Out for Sea Turtles! together. Ask: 'The author says people near beaches should turn off bright lights at night. What reasons does the author give? How do they support that point?'",
+      "lookFor": "Hatchlings find the sea by crawling toward the brightest light; bright lights from houses, hotels and streets can be brighter than the moonlight, so hatchlings crawl the wrong way and get lost or hurt; dark beaches help them find the sea. Your child explains that each reason shows why the lights should be off.",
+      "ifNotYet": "Revisit g2-r02-l07. Read a short sign or note together and ask 'What does the author want? What reasons do they give?' Then redo this standard's items on a new day.",
+      "standards": ["RI.2.8"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r02-l07"]
+    },
+    {
+      "id": "g2-r02-check-08",
+      "prompt": "Ask: 'Why did the author write All About Sea Turtles? Did the author want to answer a question, explain how to do something, or describe something? How do you know?'",
+      "lookFor": "To describe sea turtles: where they live, what they eat and how babies get to the sea, with a clue such as the title All About or each part telling what sea turtles are like.",
+      "ifNotYet": "Revisit g2-r02-l02. Play Purpose detective with books from home. Then redo this standard's items on a new day.",
+      "standards": ["RI.2.6"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r02-l02"]
+    },
+    {
+      "id": "g2-r02-check-09",
+      "prompt": "Ask: 'What is the most important point of each sea turtle text? How are the two texts the same? How are they different?'",
+      "lookFor": "Same: both are about sea turtles and how hatchlings find the sea by the brightest light. Different: All About Sea Turtles mostly describes how sea turtles live, eat and hatch; Lights Out for Sea Turtles! mostly tells how people can help them, with reasons.",
+      "ifNotYet": "Revisit g2-r02-l07. Compare two books on one topic with the overlapping circles, most important points first. Then redo this standard's items on a new day.",
+      "standards": ["RI.2.9"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r02-l07"]
+    },
+    {
+      "id": "g2-r02-check-10",
+      "prompt": "Ask your child to read the part From Nest to Sea aloud.",
+      "lookFor": "Reads the part with your help on no more than a few words, and can tell you what it says.",
+      "ifNotYet": "Revisit g2-r02-l01 and g2-r02-l04. Take turns reading paragraphs of a short science or history text every day this week. Then redo this standard's items on a new day.",
+      "standards": ["RI.2.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r02-l01", "g2-r02-l04"]
+    },
+    {
+      "id": "g2-r02-check-11",
+      "prompt": "Ask: 'Who digs the nest, and when does she usually come onto the beach?'",
+      "lookFor": "The mother sea turtle, usually at night.",
+      "ifNotYet": "Revisit g2-r02-l01. Use the question word cards with an information book and look back for each answer. Then redo this standard's items on a new day.",
+      "standards": ["RI.2.1"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r02-l01"]
+    },
+    {
+      "id": "g2-r02-check-12",
+      "prompt": "Point to the part What Sea Turtles Eat. Ask: 'What is this part mostly about? Which sentence would NOT fit in it: Green sea turtles eat sea grass, or a mother turtle digs a nest?'",
+      "lookFor": "What different sea turtles eat (and how plastic can be mistaken for food); the sentence about digging a nest does not fit.",
+      "ifNotYet": "Revisit g2-r02-l02. Play Topic umbrella sort with detail sentences from any information text. Then redo this standard's items on a new day.",
+      "standards": ["RI.2.2"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r02-l02"]
+    },
+    {
+      "id": "g2-r02-check-13",
+      "prompt": "Point to the bold word flippers, then to the caption under the diagram. Ask: 'Where can you find what flippers means? What does the caption tell you?'",
+      "lookFor": "The glossary: wide, flat arms or legs that help an animal swim. The caption tells what the diagram shows: hatchlings crawl from the nest toward the brightest light, the moonlight on the sea.",
+      "ifNotYet": "Revisit g2-r02-l05. Find bold words and captions in an information book and use the glossary together. Then redo this standard's items on a new day.",
+      "standards": ["RI.2.5"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r02-l05"]
+    },
+    {
+      "id": "g2-r02-check-14",
+      "prompt": "Say: 'Tell me how a baby sea turtle gets from an egg to the ocean, step by step. Use words like first, then and so.'",
+      "lookFor": "The mother digs a nest and lays eggs, then goes back to the ocean; about two months later the hatchlings dig out; then they crawl toward the brightest light, the moonlight on the water, so they reach the sea.",
+      "ifNotYet": "Revisit g2-r02-l03. Lay out step cards and connect them with yarn, saying then or so at each link. Then redo this standard's items on a new day.",
+      "standards": ["RI.2.3"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r02-l03", "g2-r02-l06"]
+    },
+    {
+      "id": "g2-r02-check-15",
+      "prompt": "Point to 'They head for the water right away.' Ask: 'What does head for mean here? What clue helped you?'",
+      "lookFor": "Go toward or move to, with a clue such as the next sentence (they crawl toward the brightest light) or the diagram's arrows.",
+      "ifNotYet": "Revisit g2-r02-l04. When you meet a new phrase in any book, ask 'What do the sentences around it tell us?' Then redo this standard's items on a new day.",
+      "standards": ["RI.2.4"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r02-l04"]
+    },
+    {
+      "id": "g2-r02-check-16",
+      "prompt": "Ask: 'Why did the author write Lights Out for Sea Turtles!? Is it the same purpose as All About Sea Turtles?'",
+      "lookFor": "To explain how people can help sea turtles, and why; not the same, because All About Sea Turtles describes what sea turtles are like.",
+      "ifNotYet": "Revisit g2-r02-l02. Sort the purpose cards from that lesson again, then try the question. Then redo this standard's items on a new day.",
+      "standards": ["RI.2.6"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r02-l02"]
+    },
+    {
+      "id": "g2-r02-check-17",
+      "prompt": "Ask: 'Use the diagram and the words. Where are the eggs while they wait to hatch? What does the diagram show that the words don't say?'",
+      "lookFor": "In a nest under the sand on the beach. The diagram shows things such as how deep the eggs are, where the nest is compared to the water, or the moon above the sea.",
+      "ifNotYet": "Revisit g2-r02-l06. Play Diagram detectives with diagrams from books or boxes. Then redo this standard's items on a new day.",
+      "standards": ["RI.2.7"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r02-l06"]
+    },
+    {
+      "id": "g2-r02-check-18",
+      "prompt": "Ask: 'In Lights Out for Sea Turtles!, the author says to pick up trash on the beach. What reason does the author give?'",
+      "lookFor": "Turtles might eat the trash, especially plastic bags.",
+      "ifNotYet": "Revisit g2-r02-l07. Build a point and reasons table for a family rule, then reread the last paragraph and find its reason. Then redo this standard's items on a new day.",
+      "standards": ["RI.2.8"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r02-l07"]
+    },
+    {
+      "id": "g2-r02-check-19",
+      "prompt": "Ask: 'Both texts talk about light and about plastic bags. What does each text say about them?'",
+      "lookFor": "All About Sea Turtles: hatchlings crawl toward the brightest light, usually the moonlight on the water; a plastic bag can look like a jellyfish and make a turtle sick. Lights Out for Sea Turtles!: bright lights on land can lead hatchlings the wrong way, so turn them off; pick up plastic bags so turtles don't eat them.",
+      "ifNotYet": "Revisit g2-r02-l07. Put two texts side by side, find the same word in each, and say what each one says about it. Then redo this standard's items on a new day.",
+      "standards": ["RI.2.9"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r02-l07"]
+    },
+    {
+      "id": "g2-r02-check-20",
+      "prompt": "Ask your child to read Lights Out for Sea Turtles! aloud.",
+      "lookFor": "Reads the text with your help on no more than a few words, and the reading makes sense.",
+      "ifNotYet": "Revisit g2-r02-l01 and g2-r02-l04. Read a short how-to or science text together each day this week, taking turns. Then redo this standard's items on a new day.",
+      "standards": ["RI.2.10"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-r02-l01", "g2-r02-l04"]
+    },
+    {
+      "id": "g2-r02-check-m1",
+      "prompt": "Ask: 'Use the index to find every page about flippers. Then use the words on those pages and the glossary to tell me what flippers are and two ways a sea turtle uses them.'",
+      "lookFor": "Pages 1 and 3; flippers are wide, flat arms or legs; a sea turtle swims with them, and a mother uses her back flippers to dig a nest. Watch for: does your child use the index first and then the clues in the words?",
+      "ifNotYet": "Revisit g2-r02-l04 and g2-r02-l05. In any information book, look up a word in the index, read its pages and work out what it means from the clues. Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["RI.2.5", "RI.2.4"],
+      "lessons": ["g2-r02-l04", "g2-r02-l05"]
+    },
+    {
+      "id": "g2-r02-check-m2",
+      "prompt": "Point to the diagram. Ask: 'Use the diagram to explain the reason the author of Lights Out for Sea Turtles! gives for turning off beach lights. What would happen if a bright light were on the land side of the beach?'",
+      "lookFor": "The diagram shows hatchlings crawling toward the brightest light, the moonlight on the sea; a bright light on land would be brighter, so they would crawl away from the water, which is why the author says to turn lights off. Watch for: does your child connect the picture to the author's reason?",
+      "ifNotYet": "Revisit g2-r02-l06 and g2-r02-l07. When a book has a diagram, ask 'Which point or reason does this picture help explain?' Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["RI.2.7", "RI.2.8"],
+      "lessons": ["g2-r02-l06", "g2-r02-l07"]
+    }
+  ]
+}

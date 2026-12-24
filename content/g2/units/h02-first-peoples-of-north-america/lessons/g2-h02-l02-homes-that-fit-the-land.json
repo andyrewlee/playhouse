@@ -1,0 +1,78 @@
+{
+  "id": "g2-h02-l02",
+  "order": 2,
+  "title": "Homes that fit the land",
+  "strand": "history",
+  "domain": "Geography",
+  "standards": ["D2.Geo.5.K-2", "D2.Geo.6.K-2"],
+  "objective": "Your child builds a shelter that can be packed and moved, tests thick and thin walls with ice, and matches a tipi, a longhouse and adobe homes to their places. They explain how land shapes homes and how people change the land.",
+  "objectiveChild": "I can say why a home fits its place, and how people changed the land around it.",
+  "durationMin": 25,
+  "sessions": 3,
+  "materials": [
+    "8 straws or thin sticks, rubber bands or tape",
+    "A dish towel and a thick towel",
+    "Two paper cups and two ice cubes",
+    "A small toy",
+    "A fan",
+    "Paper, crayons and 15 cards",
+    "A die"
+  ],
+  "vocabulary": [
+    { "word": "tipi", "meaning": "A home made of poles and a cover that can be moved, used by Lakota and other Plains nations." },
+    { "word": "longhouse", "meaning": "A long home of poles and bark where many related families lived together." },
+    { "word": "adobe", "meaning": "Earth mixed with water and straw, dried hard in the sun." },
+    { "word": "shelter", "meaning": "A place that keeps you safe from the weather." }
+  ],
+  "prerequisites": ["g2-h02-l01"],
+  "checks": [
+    {
+      "id": "g2-h02-l02-c1",
+      "prompt": "Say: 'Tell me about the place where Taos Pueblo is, or where the Lakota followed the buffalo. What was the land like, and what was special about the homes people made there?'",
+      "lookFor": "One true thing about the land, such as dry and sunny or open and windy, and one about the homes, such as thick adobe walls or a tipi that could be moved.",
+      "ifNotYet": "Lay out the three place slips and the three homes. Match one pair a day, and say 'Here the land is..., so the home is...'",
+      "standards": ["D2.Geo.6.K-2"],
+      "milestone": "Describes the land and the homes of a particular place."
+    },
+    {
+      "id": "g2-h02-l02-c2",
+      "prompt": "Draw a forest with ten trees. Say: 'A Haudenosaunee village is going to be built here. Show me how this place will look different, and tell me why.'",
+      "lookFor": "Trees cut down for fields, homes or firewood, with a longhouse and crops in their place.",
+      "ifNotYet": "Build the scene with blocks for trees. Take some away for a field and a house, and ask each time 'What did people use that for?'",
+      "standards": ["D2.Geo.5.K-2"],
+      "milestone": "Tells how people change the land where they live."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-h02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Homes that fit the land",
+        "instructions_parent": "Put the slips and sticks away first. In 7, look for a material that the place really has. In 8, the job matters more than the drawing.",
+        "items": [
+          { "type": "problem", "text": "Why was a tipi a good home for people who followed buffalo?", "answer": "lines", "lines": 2 },
+          { "type": "choice", "text": "What did the Haudenosaunee use to cover a longhouse?", "choices": ["elm bark", "mud", "snow"] },
+          { "type": "problem", "text": "What is adobe made of?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Why do thick walls help in a place with hot days?", "answer": "lines", "lines": 2 },
+          { "type": "match", "text": "Draw a line from each nation to its home.", "left": ["Lakota", "Haudenosaunee", "Taos Pueblo"], "right": ["longhouse", "adobe homes", "tipi"] },
+          { "type": "problem", "text": "Tell one way that the Haudenosaunee changed the forest where they lived.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "A family lives on a rainy coast with giant cedar trees, near good fishing. What would you use to build their home, and why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw one of the three homes. Label two parts and write what each part does.", "answer": "space", "space": 2.0 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "People build with what their place gives them. Which home fits where?", "show": [{ "text": "tipi" }, { "text": "longhouse" }, { "text": "adobe" }] },
+      { "type": "choose", "say": "Your food is a buffalo herd that keeps walking. What must your home be able to do?", "options": [{ "text": "hold a hundred people" }, { "text": "move with you" }, { "text": "last a thousand years" }], "answer": 1, "hints": ["Where will the herd be next week?", "You need a home you can take down and carry."] },
+      { "type": "place", "say": "Put each home where it fits.", "items": [{ "text": "tipi" }, { "text": "longhouse" }, { "text": "adobe home" }], "spots": [{ "text": "forest with cornfields" }, { "text": "dry, sunny valley" }, { "text": "open grassland" }], "answer": [2, 0, 1], "hints": ["Which home is made of bark? Where does bark come from?", "Mud dries hard in the sun. A tipi goes where there are few trees."] },
+      { "type": "choose", "say": "It is very hot outside. Which wall keeps the room coolest?", "options": [{ "text": "a thick wall of dried mud" }, { "text": "a wall of thin paper" }, { "text": "no wall at all" }], "answer": 0, "hints": ["Think of your ice cube. Which wrapping kept it longer?", "Heat takes a long time to get through something thick."] },
+      { "type": "sort", "say": "Did the place shape the people, or did people change the place?", "bins": [{ "text": "Place shaped people" }, { "text": "People changed place" }], "items": [{ "text": "cutting trees for a field", "bin": 1 }, { "text": "wind made them build low", "bin": 0 }, { "text": "digging a ditch for water", "bin": 1 }, { "text": "cold made them build thick", "bin": 0 }], "hints": ["Does the land look different afterward?", "If people did something to the land, they changed it."] },
+      { "type": "choose", "say": "Rain slowly wears down adobe walls. What do people at Taos Pueblo do?", "options": [{ "text": "leave and never come back" }, { "text": "cover them with bark" }, { "text": "put on fresh mud" }], "answer": 2, "hints": ["What are the walls made of?", "They fix them with more of the same thing."] },
+      { "type": "choose", "say": "Sam says all Native people lived in tipis. What is true?", "options": [{ "text": "Sam is right" }, { "text": "Different nations had different homes" }, { "text": "Nobody lived in tipis" }], "answer": 1, "hints": ["Who lived in bark houses? Who lived in adobe?", "You know three nations with three kinds of homes."] },
+      { "type": "done", "say": "You can read a home like a clue!", "offscreen": "Find two parts of your own home that are there because of the weather." }
+    ]
+  }
+}

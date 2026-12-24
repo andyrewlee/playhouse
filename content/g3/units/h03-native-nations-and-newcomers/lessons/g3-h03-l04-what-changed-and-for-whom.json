@@ -1,0 +1,121 @@
+{
+  "id": "g3-h03-l04",
+  "order": 4,
+  "title": "What changed, and for whom?",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.His.14.3-5"],
+  "objective": "Your child explains causes and effects of the meeting of Native nations and newcomers, including horses, sickness and the loss of land, and asks whom each change helped or harmed.",
+  "objectiveChild": "I can explain what caused a change, what came of it, and who it was good or bad for.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "12 dominoes or small boxes that stand on end",
+    "About 22 slips of paper",
+    "About 1 meter of string, and tape",
+    "A map of North America",
+    "A die",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "cause", "meaning": "What makes something happen." },
+    { "word": "effect", "meaning": "What happens because of something else." },
+    { "word": "treaty", "meaning": "A written agreement between nations." },
+    { "word": "smallpox", "meaning": "A deadly sickness that no longer exists." }
+  ],
+  "prerequisites": ["g3-h03-l03"],
+  "checks": [
+    {
+      "id": "g3-h03-l04-c1",
+      "prompt": "Say: 'Ships brought horses to America. Tell me the chain of what happened next, using the word so.'",
+      "lookFor": "At least three linked steps, such as horses were traded from nation to nation, so hunters could go farther, so some nations grew powerful.",
+      "ifNotYet": "Go back to the power cut chain. Point at any slip and ask 'What happened because of this one?' Then try the horses again.",
+      "standards": ["D2.His.14.3-5"],
+      "milestone": "Explains causes and effects of events, and who was affected."
+    },
+    {
+      "id": "g3-h03-l04-c2",
+      "prompt": "Say: 'Tell me one effect of the newcomers' coming that some people welcomed, and one that was terrible. Who was each one for?'",
+      "lookFor": "A welcome effect such as horses or metal pots, and a terrible one such as smallpox or lost land, each with the people it happened to.",
+      "ifNotYet": "Take out the six slips from Day 1. Read one a day and ask 'Better for whom? Harder for whom?'",
+      "standards": ["D2.His.14.3-5"],
+      "milestone": "Explains causes and effects of events, and who was affected."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-h03-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "What changed, and for whom?",
+        "instructions_parent": "Put the slips and the passage away first. Take a break after 4 if it feels heavy. In 6, each step should follow from the one before.",
+        "items": [
+          { "type": "problem", "text": "What is a cause? What is an effect?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "How did horses first come back to America, and how did they spread across the plains?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Name two effects that horses had on life on the plains.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What did smallpox do to the Mandan towns, and where had it come from?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What two kinds of evidence showed that Native nations had horses before 1680?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Finish the chain with two more steps: A town's only bridge washes away. So...", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A big lake is made by a dam. Name one person who might be glad and one who might not, and say why.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Someone says, \"When the newcomers came, life got better.\" What question would you ask? What would you tell them?", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "One event can cause many others. Always ask what changed, and for whom.", "show": [{ "text": "cause" }, { "text": "effect" }, { "text": "for whom?" }] },
+      {
+        "type": "order",
+        "say": "Put the chain in order, from the first cause to the last effect.",
+        "items": [{ "text": "Spanish ships bring horses" }, { "text": "Horses are traded from nation to nation" }, { "text": "Hunters on the plains learn to ride" }, { "text": "Hunters follow bison farther" }],
+        "hints": ["What had to happen before anybody could trade horses?", "Try saying it with the word so between each step."]
+      },
+      {
+        "type": "choose",
+        "say": "Scientists tested old horse bones. What did they find?",
+        "options": [{ "text": "Horses came by train" }, { "text": "Nobody on the plains ever had horses" }, { "text": "Native nations had horses earlier than the books said" }],
+        "answer": 2,
+        "hints": ["What had Lakota, Comanche and Pawnee people been saying?", "The bones agreed with the families."]
+      },
+      {
+        "type": "sort",
+        "say": "Is it a cause of the change, or an effect? The change: many Mandan people died in 1837.",
+        "bins": [{ "text": "Cause" }, { "text": "Effect" }],
+        "items": [
+          { "text": "a boat carried smallpox up the river", "bin": 0 },
+          { "text": "the sickness was new to them", "bin": 0 },
+          { "text": "three nations joined together", "bin": 1 },
+          { "text": "some towns stood empty", "bin": 1 }
+        ],
+        "hints": ["Did it come before, or after?", "Which ones helped to make it happen?"]
+      },
+      {
+        "type": "choose",
+        "say": "A dam gives electricity to a city and floods a valley of farms. Which sentence is the most complete?",
+        "options": [
+          { "text": "It helped some people and harmed others" },
+          { "text": "It was good for everyone" },
+          { "text": "It changed nothing" }
+        ],
+        "answer": 0,
+        "hints": ["Think of someone in the city. Then think of someone in the valley.", "Ask: for whom?"]
+      },
+      {
+        "type": "choose",
+        "say": "The rooster crows, and then the sun comes up. Did the rooster cause the sunrise?",
+        "options": [{ "text": "Yes, because it came first" }, { "text": "No, because coming first isn't enough to be a cause" }, { "text": "Yes, but only in summer" }],
+        "answer": 1,
+        "hints": ["What if the rooster slept late?", "A cause has to make the thing happen."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence about the Mandan, Hidatsa and Arikara is true?",
+        "options": [{ "text": "They are a nation with its own government today" }, { "text": "They disappeared in 1837" }, { "text": "They moved to Spain" }],
+        "answer": 0,
+        "hints": ["What do the letters MHA stand for?", "They joined together, and their story goes on."]
+      },
+      { "type": "done", "say": "You can follow a chain of causes and effects, and ask who it mattered to.", "offscreen": "Tell someone about one thing that changed your week. What caused it? Who was glad, and who wasn't?" }
+    ]
+  }
+}

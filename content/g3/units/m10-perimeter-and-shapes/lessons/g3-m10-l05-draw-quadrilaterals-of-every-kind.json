@@ -1,0 +1,136 @@
+{
+  "id": "g3-m10-l05",
+  "order": 5,
+  "title": "Draw quadrilaterals of every kind",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.G.A.1", "MP3"],
+  "objective": "Your child draws quadrilaterals on dot paper that are not rhombuses, rectangles or squares, and explains why each one doesn't fit those names: its sides are not all equal and its corners are not all square corners. They place shapes in a diagram of the groups, and decide whether statements such as 'every square is a rhombus' and 'every rhombus is a square' are always true.",
+  "objectiveChild": "I can draw a quadrilateral that is not a rhombus, a rectangle or a square, and explain why.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "4 unsharpened pencils, craft sticks or straws of the same length",
+    "Dot paper, or plain paper with a grid of dots 1 centimeter apart",
+    "A ruler with centimeters",
+    "An index card to use as a square-corner tester",
+    "The paper shapes, rule cards and two yarn loops from lesson 4",
+    "Scissors",
+    "Colored pencils",
+    "Index cards",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "quadrilateral", "meaning": "Any flat, closed shape with exactly 4 straight sides."},
+    {"word": "category", "meaning": "A group of things that all follow the same rule, such as all shapes with 4 equal sides."},
+    {"word": "always, sometimes, never", "meaning": "Words that tell whether a statement is true for every example, for some examples, or for none."},
+    {"word": "example", "meaning": "One case that shows a rule or an idea."}
+  ],
+  "prerequisites": ["g3-m10-l04"],
+  "checks": [
+    {
+      "id": "g3-m10-l05-c1",
+      "prompt": "Hand your child dot paper and a ruler. Say: 'Draw a quadrilateral that is not a rhombus, not a rectangle and not a square. Tell me why it isn't any of them.'",
+      "lookFor": "A closed shape with 4 straight sides, with sides of different lengths (so not a rhombus) and at least one corner that is not square (so not a rectangle or square), and a reason that names both.",
+      "ifNotYet": "Start from a rectangle on dot paper and move just one corner dot. Test the new shape with the ruler and the corner tester: 'Are the sides still equal? Are the corners still square?' Draw one rule-breaking quadrilateral a day for a week, then ask again.",
+      "standards": ["3.G.A.1"],
+      "milestone": "Both checks right on one day, with a reason about sides and corners."
+    },
+    {
+      "id": "g3-m10-l05-c2",
+      "prompt": "Say: 'Always, sometimes or never? A rhombus is a square.' Then: 'A square is a rhombus.'",
+      "lookFor": "Sometimes (only when its corners are square) and always (a square always has 4 equal sides), with a drawing or a shape as proof.",
+      "ifNotYet": "Lay out the two yarn loops from lesson 4. Place a leaning rhombus and a square. Ask 'Is every shape in the rhombus loop also in the middle?' Play Always, Sometimes, Never from this lesson for a week, then ask again.",
+      "standards": ["3.G.A.1"],
+      "milestone": "Both checks right on one day, with a reason about sides and corners."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m10-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Draw quadrilaterals of every kind",
+        "instructions_parent": "Your child draws in the boxes with a ruler and checks corners with a corner tester (any square corner, like a card). For 5 to 7 they circle always, sometimes or never.",
+        "items": [
+          {"type": "problem", "text": "Draw a quadrilateral with no square corners and no two sides the same length.", "answer": "space", "space": 1.25},
+          {"type": "problem", "text": "A dustpan's outline has exactly 2 square corners. Draw a quadrilateral with exactly 2 square corners.", "answer": "space", "space": 1.25},
+          {"type": "problem", "text": "Elif's bathroom floor has tiles shaped like a rhombus that is not a square. Draw one.", "answer": "space", "space": 1.25},
+          {"type": "problem", "text": "Draw a rectangle that is not a square.", "answer": "space", "space": 1.25},
+          {"type": "choice", "text": "A square is a rectangle.", "choices": ["always", "sometimes", "never"]},
+          {"type": "choice", "text": "A rectangle is a rhombus.", "choices": ["always", "sometimes", "never"]},
+          {"type": "choice", "text": "A rhombus has 4 square corners.", "choices": ["always", "sometimes", "never"]},
+          {"type": "problem", "text": "Joaquin cut a paper shape with sides of 2 cm, 4 cm, 2 cm and 5 cm. Can it be a rhombus? Why?", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Nia says, \"A shape with 4 square corners and 4 sides of 6 cm is a square, a rhombus and a rectangle.\" Is Nia right?", "choices": ["yes", "no"]},
+          {"type": "problem", "text": "Draw a quadrilateral that is not a rhombus, rectangle or square, and write two sentences that explain why.", "answer": "space", "space": 2.0}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Some quadrilaterals are not rhombuses, rectangles or squares. They have 4 sides, but their sides are not all equal and their corners are not all square.", "show": [{"text": "4 sides: 3 cm, 5 cm, 4 cm, 6 cm"}, {"text": "No square corners"}]},
+      {
+        "type": "choose",
+        "say": "Which quadrilateral is not a rhombus, a rectangle or a square?",
+        "options": [{"text": "4 sides of 5 cm each"}, {"text": "4 square corners"}, {"text": "Sides of 3, 5, 4 and 6 cm, no square corners"}],
+        "answer": 2,
+        "hints": [
+          "Which one has 4 equal sides? That makes it a rhombus.",
+          "Which one has 4 square corners? That makes it a rectangle. What is left?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the quadrilaterals.",
+        "bins": [{"text": "Rhombus, rectangle or square"}, {"text": "None of those"}],
+        "items": [
+          {"text": "4 equal sides", "bin": 0},
+          {"text": "4 square corners", "bin": 0},
+          {"text": "Sides of 2, 3, 4 and 5 cm, no square corners", "bin": 1},
+          {"text": "Sides of different lengths, only 2 square corners", "bin": 1},
+          {"text": "4 equal sides and 4 square corners", "bin": 0}
+        ],
+        "hints": [
+          "Check each one: does it have 4 equal sides?",
+          "If it doesn't have 4 equal sides, does it have 4 square corners?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy drew a shape with 4 sides that are all 6 cm, and leaning corners. Teddy says it is not a rhombus. Is Teddy right?",
+        "options": [{"text": "Yes, it is not a rhombus"}, {"text": "No, 4 equal sides make it a rhombus"}],
+        "answer": 1,
+        "hints": [
+          "What is the rule for a rhombus?",
+          "Does a rhombus need square corners, or only equal sides?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A shape has 4 sides of different lengths and exactly 2 square corners. What is the best name for it?",
+        "options": [{"text": "a quadrilateral"}, {"text": "a rectangle"}, {"text": "a square"}],
+        "answer": 0,
+        "hints": [
+          "How many square corners does a rectangle need?",
+          "Which name needs nothing but 4 sides?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is always true?",
+        "options": [{"text": "Every rhombus is a square"}, {"text": "Every quadrilateral is a rectangle"}, {"text": "Every square is a rhombus"}],
+        "answer": 2,
+        "hints": [
+          "Think of a leaning rhombus. Is it a square?",
+          "Does a square always have 4 equal sides?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found quadrilaterals that break every rule but one: 4 sides.",
+        "offscreen": "Draw a quadrilateral on dot paper that is not a rhombus, rectangle or square."
+      }
+    ]
+  }
+}

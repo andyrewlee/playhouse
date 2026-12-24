@@ -1,0 +1,153 @@
+{
+  "id": "g3-m02-l02",
+  "order": 2,
+  "title": "How many groups?",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.OA.A.2", "MP7"],
+  "objective": "Your child learns the second meaning of division: a total is put into groups of a given size, and the quotient tells how many groups there are. They find 15 ÷ 5 by making groups of 5, by taking away 5 again and again, and by counting by 5s, and say what each number means.",
+  "objectiveChild": "I can divide to find how many equal groups I can make.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "40 counters or pieces of dried pasta",
+    "8 paper cups or small zip bags",
+    "A sticky note",
+    "A number line from 0 to 40 drawn on a long strip of paper",
+    "A small toy to hop along the number line",
+    "27 index cards for the Packing Points game",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "group size", "meaning": "How many things go in each group."},
+    {"word": "number of groups", "meaning": "How many equal groups you can make."},
+    {"word": "skip count", "meaning": "Count by the same number each time, like 5, 10, 15."},
+    {"word": "quotient", "meaning": "The answer to a division. Here it is how many groups you made."}
+  ],
+  "prerequisites": ["g3-m02-l01"],
+  "checks": [
+    {
+      "id": "g3-m02-l02-c1",
+      "prompt": "Put out 24 counters. Say: 'Put these in groups of 6. How many groups can you make? Write the division.'",
+      "lookFor": "Your child counts out 6 at a time, makes 4 groups and writes 24 ÷ 6 = 4, saying the 4 is the number of groups.",
+      "ifNotYet": "Make the first group of 6 together and set it aside in a cup, then ask 'Can we make another one?' Keep going until the pile is empty and count the cups. Do two of these a day for a week.",
+      "standards": ["3.OA.A.2"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g3-m02-l02-c2",
+      "prompt": "Say: '35 eggs are packed in boxes of 5. How many boxes? Write the division and tell me what each number means.'",
+      "lookFor": "35 ÷ 5 = 7: 35 is all the eggs, 5 is how many go in a box, 7 is the number of boxes. Your child may count by 5s to 35 and count the 5s.",
+      "ifNotYet": "Draw a number line from 0 to 35 and make jumps of 5, counting the jumps. Practice with one jumping problem a day for a week.",
+      "standards": ["3.OA.A.2"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How many groups?",
+        "instructions_parent": "Read each problem aloud if that helps. Your child writes the division and the answer on the line, using counters, cups or the number line in problem 6 as needed.",
+        "items": [
+          {"type": "problem", "text": "Amara pulls 10 socks out of the dryer. How many pairs is that?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "12 counters in groups of 3. How many groups?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Diego picks 20 apples and packs them in bags of 5 for the neighbors. How many bags?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "24 eggs in cartons of 6. How many cartons?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Summer camp starts in 28 days. How many weeks of 7 days is that?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "How many jumps of 4 from 0 to 36?", "answer": "lines", "lines": 1, "visual": {"kind": "number-line", "from": 0, "to": 36, "step": 4, "labels": "all"}},
+          {"type": "problem", "text": "40 children make teams of 8. How many teams?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Wen has 45 cents, all in nickels (5 cents each). How many nickels?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Is 18 ÷ 3 a \"how many in each group\" or a \"how many groups\" question, when 18 grapes go in snack bags of 3? Solve it.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Division can also ask how many groups. 15 eggs in boxes of 5 fill 3 boxes: 15 ÷ 5 = 3.",
+        "show": {"text": "15 ÷ 5 = 3"}
+      },
+      {
+        "type": "equation",
+        "say": "20 apples are packed in bags of 5. How many bags?",
+        "a": 20,
+        "b": 5,
+        "op": "÷",
+        "options": [4, 5, 15],
+        "answer": 4,
+        "hints": [
+          "Take away one bag of 5. How many apples are still not in a bag?",
+          "Count by 5s up to 20. How many 5s did you say?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "24 chairs are set out in rows of 6. Which question does 24 ÷ 6 answer?",
+        "options": [{"text": "How many rows are there?"}, {"text": "How many chairs are in each row?"}],
+        "answer": 0,
+        "hints": [
+          "The story already tells how many chairs go in each row. What is that number?",
+          "What does the story not tell you yet?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Jump by 3s from 0 to 18. Which numbers are missing?",
+        "from": 0,
+        "to": 18,
+        "step": 3,
+        "missing": [6, 12],
+        "options": [6, 8, 12, 14],
+        "hints": [
+          "Start at 0 and add 3 each time: 3, then 3 more.",
+          "After 9, add 3 more. What comes next?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "How many jumps of 3 does it take to reach 18?",
+        "a": 18,
+        "b": 3,
+        "op": "÷",
+        "options": [5, 6, 15],
+        "answer": 6,
+        "hints": [
+          "Count by 3s and hold up a finger for each number you say.",
+          "Stop when you say 18. How many fingers are up?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "40 children make teams of 8. Which equation finds the number of teams?",
+        "options": [{"text": "40 ÷ 8 = ?"}, {"text": "40 × 8 = ?"}, {"text": "40 - 8 = ?"}],
+        "answer": 0,
+        "hints": [
+          "Are we putting groups together or splitting a total into groups?",
+          "We start with all 40 children and make groups of 8. Which sign splits a total into equal groups?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "30 eggs fill cartons of 6. How many cartons?",
+        "a": 30,
+        "b": 6,
+        "op": "÷",
+        "options": [5, 6, 24],
+        "answer": 5,
+        "hints": [
+          "Take away 6 eggs for one carton. How many eggs are still not in a carton?",
+          "Keep taking away 6 until no eggs are left. Count the cartons."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found how many groups by making groups, taking away and skip counting.",
+        "offscreen": "Put a pile of socks, spoons or toy cars into groups of 2, 3 or 4. Say the division: how many groups did you make?"
+      }
+    ]
+  }
+}

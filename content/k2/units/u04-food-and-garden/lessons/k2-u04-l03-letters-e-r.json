@@ -1,0 +1,183 @@
+{
+  "id": "k2-u04-l03",
+  "order": 3,
+  "title": "Meet E and R",
+  "strand": "literacy",
+  "domain": "letters-sounds",
+  "standards": ["RF.K.1.d", "RF.K.3.a", "RF.K.3.b", "L.K.1.a", "RF.K.2.d"],
+  "skills": [
+    "abc-letter-names-upper",
+    "abc-letter-names-lower",
+    "ph-consonant-sounds",
+    "ph-short-vowels"
+  ],
+  "items": [
+    "abc-letter-names-upper.E",
+    "abc-letter-names-upper.R",
+    "abc-letter-names-lower.e",
+    "abc-letter-names-lower.r",
+    "ph-short-vowels.e",
+    "ph-consonant-sounds.r"
+  ],
+  "foundations": ["ELOF P-LIT 3", "CA PLF Reading 3.2", "CA PLF Reading 3.3"],
+  "objective": "I can name E and R, say their sounds, and find them.",
+  "objectiveChild": "I can name E and R, say their sounds, and find them.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "letter cards E e R r plus f l g h i a t",
+    "picture cards for e and r",
+    "small hand mirror",
+    "an egg (raw in its carton or hard-boiled) or a plastic egg",
+    "a toy rabbit or the rabbit card",
+    "playdough or a shallow tray of rice",
+    "a pot or bowl of dry rice or beans and craft sticks for Day 2"
+  ],
+  "manipulatives": ["letter-cards", "picture-cards", "handwriting-paper"],
+  "vocabulary": [
+    "letter",
+    "name",
+    "sound",
+    "vowel",
+    "red letter",
+    "uppercase (big)",
+    "lowercase (little)",
+    "first sound",
+    "jaw down",
+    "lips round",
+    "tall line",
+    "bump",
+    "line across"
+  ],
+  "review": ["k2-u04-l02", "k2-u04-l01", "k2-u03-l03", "k2-u02-l02", "k2-u01-l03"],
+  "checks": [
+    {
+      "id": "k2-u04-l03-check",
+      "prompt": "During the Letter Garden or any later game, point to E, e, R and r (mixed with i, a and n). \"What's this letter? What does it say?\" Then: \"Which one starts with /e/: egg or ring?\" \"Which one starts with /r/: rocket or elephant?\" Then the vowel listen: \"Say *egg*.\" \"Say *it*. Which one starts with /e/?\"",
+      "lookFor": "Names all four and says /e/ and /r/. Picks the right pictures. Tells /e/ from /i/ most of the time.",
+      "ifNotYet": "Almost: Names the letters but gives \"ee\" for e's sound, or needs the key picture, or mixes /e/ and /i/.\nNot yet: Names one or neither, even with a choice of two.",
+      "standards": ["RF.K.1.d", "RF.K.3.a", "RF.K.3.b", "RF.K.2.d"],
+      "ifEasy": "Sound in the middle: \"Listen: *hen*. Hhh-eh-nnn. Where is the /e/?\" Try *red*, *ten*, *bed*, *net*, *web*. (Middle sounds are just a listening peek in K2, not a goal.)",
+      "milestone": "Names E, e, R and r and gives /e/ (as in egg) and /r/ on 2 different days, in 2 formats (Rabbit Hop or Egg Hunt and the Letter Garden or app), and picks /e/ from /i/ in 4 of 5 tries."
+    }
+  ],
+  "printablePdfs": ["printables/u04/k2-u04-l03.pdf"],
+  "printableSpec": {
+    "page_title": "E and R",
+    "instructions_for_parent": "Read each line aloud. Say the name and the sound together: E says /e/ as in egg (jaw down, eh), R says /r/ (short rrr, no er). Name each picture before your child circles. Stop while it is still fun.",
+    "sections": [
+      {
+        "type": "picture_choice_row",
+        "prompt": "Circle the pictures that start with /e/, like egg.",
+        "pictures": ["egg", "sun", "elephant", "robot"],
+        "answer": ["egg", "elephant"]
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Circle the pictures that start with /r/, like rrrabbit.",
+        "pictures": ["rabbit", "fish", "ring", "rocket"],
+        "answer": ["rabbit", "ring", "rocket"]
+      },
+      {
+        "type": "letter_find",
+        "prompt": "Find every little e. Circle it. Say /e/ each time.",
+        "target": "e",
+        "letters": "eaecoeiereca"
+      },
+      {
+        "type": "letter_find",
+        "prompt": "Find every little r. Circle it. Say /r/ each time.",
+        "target": "r",
+        "letters": "rnrhrmrtnrlr"
+      },
+      {
+        "type": "picture_match",
+        "prompt": "Draw a line from each letter to a picture that starts with its sound.",
+        "left": ["letter:e", "letter:r", "letter:f"],
+        "right": ["egg", "rose", "fork"]
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Draw an egg or a rabbit. Next to it, make a big E or R all by yourself.",
+        "lines": 0
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "This is the letter E. In egg, E says the sound eh.",
+        "phoneme": "e",
+        "show": {"letter": "E e"}
+      },
+      {"type": "listen", "say": "Open your mouth a little. Say eh, eh, egg.", "phoneme": "e"},
+      {
+        "type": "choose",
+        "say": "Which one starts with eh?",
+        "phoneme": "e",
+        "hints": ["Say each picture. Which one starts like eh?"],
+        "options": [{"picture": "egg"}, {"picture": "sun"}],
+        "answer": 0
+      },
+      {
+        "type": "show",
+        "say": "This is the letter R. R says the sound rrr, like rabbit.",
+        "phoneme": "r",
+        "show": {"letter": "R r"}
+      },
+      {"type": "listen", "say": "Make a little engine sound. Say rrr, rrrabbit.", "phoneme": "r"},
+      {
+        "type": "choose",
+        "say": "Which one starts with rrr?",
+        "phoneme": "r",
+        "hints": ["Say each picture like a little engine. Which one starts with that sound?"],
+        "options": [{"picture": "moon"}, {"picture": "rocket"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Tap the letter that says rrr.",
+        "phoneme": "r",
+        "hints": ["Which letter has one leg and a little bump?"],
+        "options": [{"letter": "r"}, {"letter": "n"}, {"letter": "e"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Tap the letter that says eh.",
+        "phoneme": "e",
+        "hints": ["Which letter starts egg?"],
+        "options": [{"letter": "i"}, {"letter": "e"}, {"letter": "a"}],
+        "answer": 1
+      },
+      {
+        "type": "sort",
+        "say": "Put each picture with the letter for its first sound.",
+        "bins": [{"letter": "e"}, {"letter": "r"}],
+        "items": [
+          {"picture": "elephant", "bin": 0},
+          {"picture": "rose", "bin": 1},
+          {"picture": "envelope", "bin": 0},
+          {"picture": "ring", "bin": 1}
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Elf, rabbit, lion. Which starts with eh?",
+        "phoneme": "e",
+        "hints": ["Say each one slowly. Which starts like egg?"],
+        "options": [{"picture": "rabbit"}, {"picture": "elf"}, {"picture": "lion"}],
+        "answer": 1
+      },
+      {
+        "type": "trace",
+        "say": "Make a little e. Across, then curve around.",
+        "glyph": "e",
+        "case": "lower"
+      },
+      {"type": "done", "say": "E says eh and R says rrr. You listened so carefully!"}
+    ]
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "id": "k2-u07",
+  "number": 7,
+  "title": "Bugs & Ocean",
+  "theme": "Creatures that crawl, fly and swim: ants, bees, ladybugs, spiders, fish, crabs, whales and jellyfish",
+  "weeks": [25, 26, 27, 28],
+  "lessons": [
+    "k2-u07-l01",
+    "k2-u07-l02",
+    "k2-u07-l03",
+    "k2-u07-l04",
+    "k2-u07-l05",
+    "k2-u07-l06",
+    "k2-u07-l07",
+    "k2-u07-l08",
+    "k2-u07-l09"
+  ],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    {"heading": "Unit check for understanding", "file": "check-for-understanding.md"}
+  ],
+  "checks": [
+    {
+      "id": "k2-u07-c01",
+      "prompt": "Robot Bug says: m... aaa... p. Which one is it? (Words: map, nut, fan, dog, van; 3 pictures each.)\n\nYou need: puppet, picture cards map nut fan dog van plus distractors",
+      "lookFor": "Blends 4 or 5 of 5 into the right word without the sounds being repeated more than once.",
+      "ifNotYet": "Go back to onset-rime blending (/m/... ap) with 2 pictures for a week, then split the rime.",
+      "standards": ["RF.K.2.d"],
+      "milestone": "blends 3 spoken sounds into a word with picture choices",
+      "skills": ["pa-phoneme-blend"],
+      "lessons": ["k2-u07-l01"]
+    },
+    {
+      "id": "k2-u07-c06",
+      "prompt": "Write how many bugs are in this jar (jars of 0, 2, 3, 4, 5). Then: write a 1.\n\nYou need: small cups, toy bugs or beans, sticky notes, crayon",
+      "lookFor": "Writes 5 or 6 of 6 recognizably (reversals fine), matched to each count, mostly starting at the top.",
+      "ifNotYet": "Return to sky writing and the sand tray with the chants; let your child choose the numeral card to label a count.",
+      "standards": ["K.CC.A.3"],
+      "milestone": "writes numerals 0 to 5 and labels a counted group",
+      "skills": ["cc-numeral-write"],
+      "lessons": ["k2-u07-l05"]
+    },
+    {
+      "id": "k2-u07-c02",
+      "prompt": "What's this letter? What does it say? (Q, q, X, x.) Which one ends with ksss: fox, cup or bed?\n\nYou need: letter cards Q q U u X x, picture cards fox cup bed, a box",
+      "lookFor": "Names all 4 cards, says /kw/ for qu and /ks/ for x, and picks fox.",
+      "ifNotYet": "Teach one letter at a time with its picture: Queen Says Quick for q one week, Fox in a Box for x the next.",
+      "standards": ["RF.K.1.d", "RF.K.3.a"],
+      "milestone": "names Q q X x; says /kw/ for qu and /ks/ for x at the end of a word",
+      "skills": ["abc-letter-names-upper", "abc-letter-names-lower", "ph-consonant-sounds"],
+      "lessons": ["k2-u07-l02"]
+    },
+    {
+      "id": "k2-u07-c07",
+      "prompt": "Which is more? How do you know? (3 and 8, 9 and 6, 5 and 5, 2 and 10, 7 and 4.)\n\nYou need: numeral cards 1-10, counters, ten frames, number path",
+      "lookFor": "4 or 5 of 5 right, and shows how with counters, the number path or counting.",
+      "ifNotYet": "Compare 1 to 5 with dot cards beside the numerals, and build both numbers every time.",
+      "standards": ["K.CC.C.7", "K.CC.C.6"],
+      "milestone": "compares two written numerals from 1 to 10",
+      "skills": ["cc-compare-numerals"],
+      "lessons": ["k2-u07-l06"]
+    },
+    {
+      "id": "k2-u07-c03",
+      "prompt": "What's this one? (8 cards: b d p q, two of each, mixed; bed hands allowed.)\n\nYou need: 8 letter slips or cards b d p q",
+      "lookFor": "Names 7 or 8 of 8, often checking with a cue such as bed hands.",
+      "ifNotYet": "Practice only b and d with the bed trick and the ball and dog pictures, a minute a day; check again in Unit 8.",
+      "standards": ["RF.K.1.d"],
+      "milestone": "tells lowercase b d p q apart",
+      "skills": ["abc-letter-names-lower"],
+      "lessons": ["k2-u07-l03"]
+    },
+    {
+      "id": "k2-u07-c08",
+      "prompt": "Which group has more? Show me how you know. (8 buttons spread in a long row, 9 bunched together.)\n\nYou need: 17 buttons or snack pieces",
+      "lookFor": "Counts or matches one to one and picks the 9, not the longer row.",
+      "ifNotYet": "Compare groups to 5 by lining them up one to one and finding the extras.",
+      "standards": ["K.CC.C.6"],
+      "milestone": "compares two groups of up to 10 by matching or counting",
+      "skills": ["cc-compare-groups"],
+      "lessons": ["k2-u07-l06"]
+    },
+    {
+      "id": "k2-u07-c04",
+      "prompt": "Little fish, little fish, swimming in the sea, wiggle your tail and swim back to... (pause). Tell me a word that rhymes with bee.\n\nYou need: the poem Little Ant, Little Fish",
+      "lookFor": "Joins in with actions, fills in me, and gives a real or silly rhyme for bee.",
+      "ifNotYet": "Say the same short rhyme daily for 2 weeks and pause only at the last word.",
+      "standards": ["RL.K.10", "RF.K.2.a"],
+      "milestone": "joins in a poem and fills in or makes a rhyme",
+      "skills": ["rc-engage-read-aloud", "pa-rhyme-produce"],
+      "lessons": ["k2-u07-l04"]
+    },
+    {
+      "id": "k2-u07-c09",
+      "prompt": "What shape is it? Does it roll, stack or slide? (orange, can, die, cone or funnel, tube.) Which one is flat, the circle card or the ball?\n\nYou need: household solids, circle shape card",
+      "lookFor": "Names 4 or 5 of 5 solids, says which roll or stack, and picks the flat card.",
+      "ifNotYet": "Mystery bag with only a ball and a block, next to the circle and square cards.",
+      "standards": ["K.G.A.2", "K.G.A.3", "K.G.B.4"],
+      "milestone": "names sphere cube cylinder cone; tells flat from solid; roll stack slide",
+      "skills": ["geo-shapes-3d-name", "geo-flat-solid", "geo-shape-attributes"],
+      "lessons": ["k2-u07-l07"]
+    },
+    {
+      "id": "k2-u07-c05",
+      "prompt": "One step (or counter) for each word: The crab is red. Ants dig. I see a fish. Bugs can fly.\n\nYou need: 5 cushions or a five frame and counters",
+      "lookFor": "Counts 3 or 4 of 4 sentences correctly.",
+      "ifNotYet": "Use 2-word sentences only, stomping once per word together, then add a third word.",
+      "standards": ["RF.K.1.c"],
+      "milestone": "counts the words in a spoken sentence",
+      "skills": ["pa-word-awareness"],
+      "lessons": ["k2-u07-l04"]
+    },
+    {
+      "id": "k2-u07-c10",
+      "prompt": "Make a square with these two triangles. Then build a sea creature with at least 3 shapes and tell me which shapes you used.\n\nYou need: two triangles cut from one paper square, paper squares, triangles and rectangles",
+      "lookFor": "Makes the square with full sides touching and builds a creature from 3 or more named shapes.",
+      "ifNotYet": "Copy simple shape pictures you build, one piece at a time; then shadow puzzles with inside lines drawn.",
+      "standards": ["K.G.B.6"],
+      "milestone": "puts shapes together to make a new shape or picture",
+      "skills": ["geo-compose-shapes"],
+      "lessons": ["k2-u07-l08"]
+    },
+    {
+      "id": "k2-u07-c11",
+      "prompt": "What did our team want to find out? What did we find in the book? What did we find when we looked outside? So, what do bugs eat?\n\nYou need: the Bug Research Team page, or a picture book with real bug photos",
+      "lookFor": "Says the question, recalls at least 2 facts from 2 sources, uses them to answer, and points to the part of the page they drew.",
+      "ifNotYet": "Do a very short project with one question and one source, then ask the question again right away; look back at the team page each day.",
+      "standards": ["W.K.7", "W.K.8"],
+      "milestone": "takes part in shared research: finds facts in a book and by looking, then recalls them to answer the question",
+      "skills": ["wr-shared-research", "wr-recall-gather"],
+      "lessons": ["k2-u07-l09"]
+    },
+    {
+      "id": "k2-u07-m1",
+      "prompt": "Paper and a crayon. Say: Listen: \"Fish swim fast.\" Jump once for each word. How many words? Write that number.\n\nYou need: paper and a crayon",
+      "lookFor": "Jumps 3 times, says 3 and writes a 3 that you can read (reversed is fine).",
+      "ifNotYet": "Clap the words in poem lines this week and write the count on sticky notes.",
+      "standards": ["RF.K.1.c", "K.CC.A.3"],
+      "milestone": "counts the words in a spoken line and writes the numeral",
+      "skills": ["pa-word-awareness", "cc-numeral-write"],
+      "lessons": ["k2-u07-l04", "k2-u07-l05"]
+    },
+    {
+      "id": "k2-u07-m2",
+      "prompt": "7 lowercase cards, mixed: b, d, b, b, d, b, d. Say: Sort the twins: b here, d there. Which pile has more? How do you know?\n\nYou need: lowercase letter cards b (4) and d (3)",
+      "lookFor": "Sorts all 7, names b and d, and says the b pile has more because 4 is more than 3 (or by matching).",
+      "ifNotYet": "Play Tricky Twins with the hand trick, and compare snack piles by lining them up.",
+      "standards": ["RF.K.1.d", "K.CC.C.6"],
+      "milestone": "sorts b and d cards and tells which pile has more",
+      "skills": ["abc-letter-names-lower", "cc-compare-groups"],
+      "lessons": ["k2-u07-l03", "k2-u07-l06"]
+    }
+  ],
+  "manipulativePdfs": [
+    "manipulatives/picture-cards.pdf",
+    "manipulatives/sound-boxes.pdf",
+    "manipulatives/letter-cards.pdf",
+    "manipulatives/alphabet-chart.pdf",
+    "manipulatives/handwriting-paper.pdf",
+    "manipulatives/rhyme-cards.pdf",
+    "manipulatives/five-frame.pdf",
+    "manipulatives/counters.pdf",
+    "manipulatives/numeral-cards.pdf",
+    "manipulatives/dot-cards.pdf",
+    "manipulatives/ten-frame.pdf",
+    "manipulatives/number-path.pdf",
+    "manipulatives/solid-shape-nets.pdf",
+    "manipulatives/shape-cards.pdf",
+    "manipulatives/sort-mats.pdf",
+    "manipulatives/pattern-tiles.pdf"
+  ]
+}

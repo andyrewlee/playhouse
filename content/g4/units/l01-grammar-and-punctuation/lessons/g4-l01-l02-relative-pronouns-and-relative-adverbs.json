@@ -1,0 +1,142 @@
+{
+  "id": "g4-l01-l02",
+  "order": 2,
+  "title": "Who, which, where and when: relative pronouns and adverbs",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.4.1.a"],
+  "objective": "Your child uses the relative pronouns who, whose, whom, which and that, and the relative adverbs where, when and why, to add information about a noun and to combine two short sentences into one. Your child picks who or whom for people, which for things and animals, that for either, whose for belonging, and where, when and why for a place, a time and a reason.",
+  "objectiveChild": "I can use who, whose, whom, which, that, where, when and why to tell more about a person, thing, place, time or reason.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A sheet of paper",
+    "A marker",
+    "2 paper strips",
+    "16 index cards",
+    "A family photo with people and a place in it",
+    "Scissors",
+    "Tape",
+    "A pencil",
+    "Lined paper",
+    "Sticky notes"
+  ],
+  "vocabulary": [
+    {"word": "relative pronoun", "meaning": "A word such as who, whose, whom, which or that which starts a part of a sentence telling more about a noun."},
+    {"word": "relative adverb", "meaning": "The word where, when or why starting a part of a sentence that tells more about a place, a time or a reason."},
+    {"word": "relative clause", "meaning": "The part of the sentence that starts with a relative word and describes a noun: the girl who won the race."},
+    {"word": "whom", "meaning": "The form of who used when the person receives the action or comes after a word like to or with: the friend whom I called, the coach to whom we wrote."},
+    {"word": "whose", "meaning": "A relative word that shows something belongs to someone: the boy whose bike is red."}
+  ],
+  "prerequisites": ["g4-l01-l01"],
+  "checks": [
+    {
+      "id": "g4-l01-l02-c1",
+      "prompt": "Say: 'Fill in who, whose, which or where. This is the girl ___ won the spelling bee. That is the store ___ we buy bread. I lost the hat ___ Grandma knitted. He is the neighbor ___ cat sleeps on our porch.'",
+      "lookFor": "who; where; which (that is also fine); whose.",
+      "ifNotYet": "Play Relative word match for a few days, asking 'Person, thing, place, time, reason or belonging?' before picking a card.",
+      "standards": ["L.4.1.a"],
+      "milestone": "Secure: all four right, with a reason for at least one."
+    },
+    {
+      "id": "g4-l01-l02-c2",
+      "prompt": "Say: 'Combine each pair into one sentence: I have a friend. She speaks three languages. And: Saturday is the day. We clean the garage.'",
+      "lookFor": "I have a friend who speaks three languages. Saturday is the day when we clean the garage (or the day that we clean).",
+      "ifNotYet": "Each day for a few days, say two short sentences about the same person or place and combine them together, crossing out the repeated word and putting in who, which, where or when.",
+      "standards": ["L.4.1.a"],
+      "milestone": "Secure: both combined into one correct sentence."
+    },
+    {
+      "id": "g4-l01-l02-c3",
+      "prompt": "Say: 'Pick who or whom. The coach ___ chose me is kind. The coach to ___ I gave the card smiled.' Then: 'Finish this sentence with why: Nobody knows the reason...'",
+      "lookFor": "who; whom; and a sentence such as Nobody knows the reason why the lights went out.",
+      "ifNotYet": "Practice the he or him test for a few days: if him fits the spot, use whom; if he fits, use who.",
+      "standards": ["L.4.1.a"],
+      "milestone": "Secure: who and whom right and a correct sentence with why."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-l01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Who, which, where and when: relative pronouns and adverbs",
+        "instructions_parent": "Read the directions aloud if it helps. Your child writes each answer in the blank, on the line or by circling.",
+        "items": [
+          {"type": "problem", "text": "Fill in who or which: The banana bread ___ Mei baked is gone.", "answer": "none"},
+          {"type": "problem", "text": "Fill in who or which: The plumber ___ fixed our sink came in ten minutes.", "answer": "none"},
+          {"type": "problem", "text": "Fill in where or when: I remember the summer ___ Tariq learned to swim.", "answer": "none"},
+          {"type": "problem", "text": "Fill in where or when: That is the closet ___ we keep the board games.", "answer": "none"},
+          {"type": "problem", "text": "Fill in whose or who: Rafael is the friend ___ sister plays the cello.", "answer": "none"},
+          {"type": "problem", "text": "Fill in who or whom: The neighbor ___ we visited gave us six tomatoes.", "answer": "none"},
+          {"type": "problem", "text": "Fill in why: Can you tell me the reason ___ the bus was late?", "answer": "none"},
+          {"type": "problem", "text": "Combine with that: Mei has a jacket. It has six pockets.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Combine with where: We visited the museum. Dinosaur bones are on display there.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write one sentence about a person with who and one about a place with where.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Who, whose, whom, which and that tell more about a person or a thing. Where, when and why tell more about a place, a time or a reason.", "show": {"text": "This is the park where we flew the kite that Grandpa made."}},
+      {
+        "type": "choose",
+        "say": "Which word fits? My aunt is the person ___ taught me to knit.",
+        "options": [{"text": "which"}, {"text": "who"}, {"text": "where"}],
+        "answer": 1,
+        "hints": ["Is the sentence telling more about a person, a thing or a place?", "Which word do we use for a person?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word fits? This is the beach ___ we found the shells.",
+        "options": [{"text": "where"}, {"text": "when"}, {"text": "who"}],
+        "answer": 0,
+        "hints": ["Is the beach a person, a place or a time?", "Which word tells more about a place?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word fits? That is the boy ___ dog chased the ball.",
+        "options": [{"text": "who"}, {"text": "which"}, {"text": "whose"}],
+        "answer": 2,
+        "hints": ["Who does the dog belong to?", "Which word shows that something belongs to someone?"]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the words: relative pronoun or relative adverb?",
+        "bins": [{"text": "Relative pronoun"}, {"text": "Relative adverb"}],
+        "items": [{"text": "who", "bin": 0}, {"text": "where", "bin": 1}, {"text": "which", "bin": 0}, {"text": "when", "bin": 1}, {"text": "whose", "bin": 0}, {"text": "why", "bin": 1}, {"text": "that", "bin": 0}],
+        "hints": ["The adverbs tell about a place, a time or a reason. Which words do that?", "There are only three relative adverbs, and they all start with wh. Which three tell where, when and why?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word fits? I still remember the day ___ we got our puppy.",
+        "options": [{"text": "where"}, {"text": "when"}, {"text": "who"}],
+        "answer": 1,
+        "hints": ["Is a day a place, a time or a person?", "Which word tells more about a time?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word fits? The coach, to ___ we gave the card, smiled.",
+        "options": [{"text": "who"}, {"text": "whom"}],
+        "answer": 1,
+        "hints": ["Try the he or him test: we gave the card to he, or to him?", "When him fits, which form do we use?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one combines these sentences correctly? I read a book. It was about volcanoes.",
+        "options": [{"text": "I read a book who was about volcanoes."}, {"text": "I read a book that was about volcanoes."}, {"text": "I read a book where was about volcanoes."}],
+        "answer": 1,
+        "hints": ["A book is a thing. Which words can we use for things?", "Who is for people and where is for places. Which choice is left?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word fits? Nobody knows the reason ___ the cat hid under the bed.",
+        "options": [{"text": "why"}, {"text": "where"}, {"text": "whose"}],
+        "answer": 0,
+        "hints": ["The sentence talks about a reason. Which word goes with a reason?", "Where is for a place and whose is for belonging. What is left?"]
+      },
+      {"type": "done", "say": "You used relative words to pack more information into one sentence.", "offscreen": "Describe someone in your family in one sentence with who and one sentence with whose."}
+    ]
+  }
+}

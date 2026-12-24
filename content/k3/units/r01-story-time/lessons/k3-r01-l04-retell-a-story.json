@@ -1,0 +1,211 @@
+{
+  "id": "k3-r01-l04",
+  "order": 4,
+  "title": "Retell a story",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 3,
+  "standards": ["RL.K.2", "SL.K.2"],
+  "objective": "With prompting and support, your child retells a familiar story in order, including key details (the characters, the setting, the problem and how it was solved), using the retell finger cues. When they are unsure of a part, they ask a question to check, such as 'Can you read that part again?'",
+  "objectiveChild": "I can retell a story in order with the important parts.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "The read-aloud story in this lesson, Poppy and the Lost Teddy",
+    "Story map and retell finger-cue cards",
+    "A bag or pillowcase",
+    "A teddy bear to play Buttons",
+    "A spoon",
+    "A cracker in a napkin",
+    "A sock rolled into a ball",
+    "A small toy to hide for Lost and Found Path",
+    "A handful of buttons or dry beans",
+    "A phone or video call with a grandparent or friend",
+    "Optional: one of the suggested picture books from the library"
+  ],
+  "manipulatives": ["k3-pr-story-map"],
+  "vocabulary": [
+    {"word": "retell", "meaning": "Tell a story again in your own words."},
+    {"word": "important", "meaning": "It matters a lot. The story needs it."},
+    {"word": "search", "meaning": "Look very carefully to find something."}
+  ],
+  "checks": [
+    {
+      "id": "k3-r01-l04-c1",
+      "prompt": "'Who are the characters in the story?'",
+      "lookFor": "Poppy, Grandma, the puppy (Pepper), and the girl; Buttons the teddy is okay too",
+      "ifNotYet": "Retell the same story on two more days (retelling a familiar story is easier each time), then try a very familiar tale such as The Three Little Pigs.",
+      "standards": ["RL.K.2", "SL.K.2"],
+      "milestone": "4 of 5 correct, with events told in the right order."
+    },
+    {
+      "id": "k3-r01-l04-c2",
+      "prompt": "'Where did the story happen?'",
+      "lookFor": "At the park (and at home)",
+      "ifNotYet": "Retell the same story on two more days (retelling a familiar story is easier each time), then try a very familiar tale such as The Three Little Pigs.",
+      "standards": ["RL.K.2", "SL.K.2"],
+      "milestone": "4 of 5 correct, with events told in the right order."
+    },
+    {
+      "id": "k3-r01-l04-c3",
+      "prompt": "'What was the problem?'",
+      "lookFor": "Poppy lost her teddy, Buttons",
+      "ifNotYet": "Retell the same story on two more days (retelling a familiar story is easier each time), then try a very familiar tale such as The Three Little Pigs.",
+      "standards": ["RL.K.2", "SL.K.2"],
+      "milestone": "4 of 5 correct, with events told in the right order."
+    },
+    {
+      "id": "k3-r01-l04-c4",
+      "prompt": "'How did the problem get solved?'",
+      "lookFor": "They went back and searched, and found Buttons under the bench with a puppy",
+      "ifNotYet": "Retell the same story on two more days (retelling a familiar story is easier each time), then try a very familiar tale such as The Three Little Pigs.",
+      "standards": ["RL.K.2", "SL.K.2"],
+      "milestone": "4 of 5 correct, with events told in the right order."
+    },
+    {
+      "id": "k3-r01-l04-c5",
+      "prompt": "'If you forget part of a story, what can you ask?'",
+      "lookFor": "'Can you read that part again?' or another question to check",
+      "ifNotYet": "Retell the same story on two more days (retelling a familiar story is easier each time), then try a very familiar tale such as The Three Little Pigs.",
+      "standards": ["RL.K.2", "SL.K.2"],
+      "milestone": "4 of 5 correct, with events told in the right order."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Retell Poppy and the Lost Teddy",
+        "instructions_parent": "Read each line to your child. They circle or draw. For the cut-and-sort, cut out the three cards and they glue them under First, Next and Last, telling you about each one as they glue.",
+        "items": [
+          {
+            "type": "circle-picture",
+            "prompt": "Who are the characters? Circle them.",
+            "pictures": ["rabbit", "grandma", "pup", "lion"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Where did the story happen?",
+            "pictures": ["beach", "park", "school"]
+          },
+          {
+            "type": "cut-sort",
+            "prompt": "Cut out the cards. Glue them in order: First, Next, Last.",
+            "categories": ["First", "Next", "Last"],
+            "cards": [
+              {"text": "They find Buttons under the bench.", "picture": "bench"},
+              {"text": "Poppy plays at the park with Buttons.", "picture": "slide"},
+              {"text": "Buttons is lost!", "picture": "sad"}
+            ]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Where did Poppy find Buttons?",
+            "pictures": ["slide", "bench", "car"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw the end of the story. Retell the whole story to a grown-up.",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-story-map"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "order",
+        "say": "Put Poppy's story in order: first, next, last.",
+        "items": [
+          {"picture": "slide", "text": "Poppy goes down the slide with Buttons."},
+          {"picture": "home", "text": "At home, Buttons is missing!"},
+          {"picture": "bench", "text": "Poppy finds Buttons under the bench."}
+        ],
+        "hints": [
+          "Which card happened first? Touch it.",
+          "What happened right after that? Which card comes next?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put Poppy's story in order: first, next, last.",
+        "items": [
+          {"picture": "slide", "text": "Poppy climbs the slide."},
+          {"picture": "shovel", "text": "Poppy digs in the sandbox."},
+          {"picture": "bench", "text": "They eat sandwiches on a bench."},
+          {"picture": "walk", "text": "Poppy walks home."}
+        ],
+        "hints": [
+          "Which card happened first? Touch it.",
+          "What happened right after that? Which card comes next?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put Poppy's story in order: first, next, last.",
+        "items": [
+          {"picture": "slide", "text": "They search the slide. No Buttons."},
+          {"picture": "bucket", "text": "They search the sandbox. Only the bucket!"},
+          {"picture": "pup", "text": "A puppy is keeping Buttons warm."}
+        ],
+        "hints": [
+          "Which card happened first? Touch it.",
+          "What happened right after that? Which card comes next?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which part is important to tell when you retell the story? Which is more important to tell?",
+        "options": [
+          {"picture": "teddy", "text": "Poppy lost her teddy, Buttons"},
+          {"picture": "shovel", "text": "The shovel was red"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Would the story make sense without that part?",
+          "Which one is about the problem in the story?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is more important to tell?",
+        "options": [
+          {"picture": "bread", "text": "They ate carrot sandwiches"},
+          {"picture": "park", "text": "They went back to the park to search"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Would the story make sense without that part?",
+          "Which one is about the problem in the story?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is more important to tell?",
+        "options": [
+          {"picture": "pup", "text": "They found Buttons under the bench with a puppy"},
+          {"picture": "dog", "text": "The puppy had spots"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Would the story make sense without that part?",
+          "Which one is about the problem in the story?"
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Retell the story. Use your fingers: who, where, beginning, middle, end. Who were the characters, and where did the story happen?"
+      },
+      {"type": "say-aloud", "say": "What happened at the beginning and in the middle?"},
+      {"type": "say-aloud", "say": "How did the story end?"},
+      {"type": "say-aloud", "say": "Now tell the whole story from the beginning to the end."},
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Hide-and-Retell: Act out the story: your child 'plays' in three spots in the house with the teddy, and you secretly hide it in the third spot. They search all three places, find it, then retell what happened in order: 'First I..., then I..., at the end I found him under the...'"
+      }
+    ]
+  }
+}

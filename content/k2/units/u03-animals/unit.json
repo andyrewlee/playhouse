@@ -1,0 +1,174 @@
+{
+  "id": "k2-u03",
+  "number": 3,
+  "title": "Animals",
+  "theme": "Animals: on the farm, in the woods, at the zoo and in the water",
+  "weeks": [9, 10, 11, 12],
+  "lessons": [
+    "k2-u03-l01",
+    "k2-u03-l02",
+    "k2-u03-l03",
+    "k2-u03-l04",
+    "k2-u03-l05",
+    "k2-u03-l06",
+    "k2-u03-l07",
+    "k2-u03-l08",
+    "k2-u03-l09"
+  ],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    {"heading": "Unit check for understanding", "file": "check-for-understanding.md"}
+  ],
+  "checks": [
+    {
+      "id": "k2-u03-c01",
+      "prompt": "I'll say an animal, and you catch its first sound. Monkey. (Then seal, turtle, pig, cow, duck.)\n\nYou need: none (no pictures)",
+      "lookFor": "Says the first sound alone for 5 of 6 words, including at least two quick sounds (/t/, /p/, /k/, /d/).",
+      "ifNotYet": "Go back to syllable clapping and rhyme games for a week, then ask yes-or-no first-sound questions (Does moon start with /m/?).",
+      "standards": ["RF.K.2.d"],
+      "milestone": "says the first sound of a spoken word",
+      "skills": ["pa-initial-sound"],
+      "lessons": ["k2-u03-l01"]
+    },
+    {
+      "id": "k2-u03-c06",
+      "prompt": "How many animals? How many empty stalls? Now you build 4 in the barn.\n\nYou need: five-frame mat or egg-carton row of 5, 5 counters, a cover",
+      "lookFor": "Says how many for 3 of 4 two-second looks without counting one by one, knows full is 5, builds 4 from the left with no gaps.",
+      "ifNotYet": "Practice one-in-each-box with big things (stuffed animals on 5 cushions) and go back to give-me-N games with 1 to 5.",
+      "standards": ["K.CC.B.4.a", "K.CC.B.4.b", "K.CC.B.5"],
+      "milestone": "builds and reads 0-5 on a five frame",
+      "skills": ["nbt-ten-frame", "cc-subitize"],
+      "lessons": ["k2-u03-l05"]
+    },
+    {
+      "id": "k2-u03-c02",
+      "prompt": "Catch a fish and tell me the letter's name.\n\nYou need: letter cards or paper fish O o D d G g H h plus c and a",
+      "lookFor": "Names all 8 new letter cards (and c and a).",
+      "ifNotYet": "Teach one letter at a time for 2 days each with its key picture (octopus, dog, goat, hat), then mix two.",
+      "standards": ["RF.K.1.d"],
+      "milestone": "names letters O o D d G g H h",
+      "skills": ["abc-letter-names-upper", "abc-letter-names-lower"],
+      "lessons": ["k2-u03-l02", "k2-u03-l03"]
+    },
+    {
+      "id": "k2-u03-c07",
+      "prompt": "Quick look! How many? (After 5 and 6: How did you see it?)\n\nYou need: dice dot cards 2, 3, 4, 5, 6",
+      "lookFor": "4 of 5 correct; 1 to 4 instantly and 5 and 6 by the pattern (4 and 1, 3 and 3), not by counting each dot.",
+      "ifNotYet": "Go back to quick looks with 1 to 3 and match-the-card games with dot cards 1 to 4 face up.",
+      "standards": ["K.CC.B.4.b", "K.CC.B.5"],
+      "milestone": "reads dice patterns 1-6 at a glance",
+      "skills": ["cc-subitize"],
+      "lessons": ["k2-u03-l06"]
+    },
+    {
+      "id": "k2-u03-c03",
+      "prompt": "What sound does this letter make? Then: Which picture starts with /h/?\n\nYou need: lowercase letter cards o d g h; picture cards goat, hen, dog, octopus",
+      "lookFor": "Gives all 4 sounds without the picture cue (/o/ as in octopus, /h/ as a breath) and picks the right pictures.",
+      "ifNotYet": "Do one sound a day with a body cue (hand on throat for /g/, fog for /h/, mirror for /o/) and play Animal Parade with only those letters.",
+      "standards": ["RF.K.3.a", "RF.K.3.b"],
+      "milestone": "says the sounds /o/ /d/ /g/ /h/",
+      "skills": ["ph-consonant-sounds", "ph-short-vowels"],
+      "lessons": ["k2-u03-l02", "k2-u03-l03"]
+    },
+    {
+      "id": "k2-u03-c08",
+      "prompt": "Are there more animals or more food? How do you know? (Then 4 and 4: More, fewer or the same? Then 4 spread out vs 5 bunched.)\n\nYou need: toy animals and small food pieces or two kinds of counters",
+      "lookFor": "Answers all three correctly, matches or counts on their own, uses more and same, and is not fooled by the spread-out line.",
+      "ifNotYet": "Use a two-row box mat so each animal and food has its own box, and compare very different groups (1 and 4) first.",
+      "standards": ["K.CC.C.6"],
+      "milestone": "compares two groups: more, fewer, same",
+      "skills": ["cc-compare-groups"],
+      "lessons": ["k2-u03-l07"]
+    },
+    {
+      "id": "k2-u03-c04",
+      "prompt": "Who was in the story? Where did the story happen?\n\nYou need: a new read-aloud book or toy story; story cards Who? and Where?",
+      "lookFor": "Names 2 or more characters and the setting with only the Who?/Where? prompt.",
+      "ifNotYet": "Act out a very short toy story (2 characters, 1 place) and ask Who is this? for each toy; then retry with Hen's Big Hat.",
+      "standards": ["RL.K.3"],
+      "milestone": "names the characters and setting of a story",
+      "skills": ["rc-story-elements"],
+      "lessons": ["k2-u03-l04"]
+    },
+    {
+      "id": "k2-u03-c09",
+      "prompt": "Put Bear under the box. (Then next to, behind, in front of, between the cups.) Where is Bear?\n\nYou need: a stuffed animal, a box, 2 cups",
+      "lookFor": "Places the toy correctly for 5 of 6 words and says at least 3 different where-words.",
+      "ifNotYet": "Move your child's own body first (stand next to, crawl under, hide behind) and add one new word every few days.",
+      "standards": ["K.G.A.1", "L.K.1.e"],
+      "milestone": "uses position words on, under, next to, behind, in front of, between",
+      "skills": ["geo-position-words"],
+      "lessons": ["k2-u03-l08"]
+    },
+    {
+      "id": "k2-u03-c05",
+      "prompt": "Draw a character and where it is. Tell me about it and I'll write your words.\n\nYou need: paper and crayons",
+      "lookFor": "Draws a character and tells at least one sentence about who, where or what happened; signs with name or first letter.",
+      "ifNotYet": "Draw together: you draw the setting, your child adds or names a character; praise any marks and words and try again in a few days.",
+      "standards": ["W.K.3"],
+      "milestone": "draws and tells about a character in a setting",
+      "skills": ["wr-narrative"],
+      "lessons": ["k2-u03-l04"]
+    },
+    {
+      "id": "k2-u03-c11",
+      "prompt": "Who is first? Who is last? (Turn the line around and ask again. Then: Show me what goes on first and what goes on last.)\n\nYou need: 4 toy animals, a box for the barn; a sock, a shoe and a hat",
+      "lookFor": "Names the first and last animal both ways, and puts the sock first and the hat or shoe last, using the words first and last.",
+      "ifNotYet": "Walk in a line of 2 with your child (You are first, I am last), then swap; name first and last in daily routines like getting dressed.",
+      "standards": ["K.G.A.1"],
+      "milestone": "says who is first and who is last in a line or an order",
+      "skills": ["cc-ordinal", "geo-position-words"],
+      "lessons": ["k2-u03-l09"]
+    },
+    {
+      "id": "k2-u03-c10",
+      "prompt": "What's this letter's name? What does it say?\n\nYou need: letter cards m s a t p i n c",
+      "lookFor": "Names 7 or 8 letters and gives 7 or 8 sounds.",
+      "ifNotYet": "Pick 2 letters a week, starting with the letters in your child's name, and play a short game with them daily; add them to next unit's warm-ups.",
+      "standards": ["RF.K.1.d", "RF.K.3.a"],
+      "milestone": "review: names and sounds of m s a t p i n c",
+      "skills": [
+        "abc-letter-names-upper",
+        "abc-letter-names-lower",
+        "ph-consonant-sounds",
+        "ph-short-vowels"
+      ],
+      "lessons": ["k2-u01-l02", "k2-u01-l03", "k2-u02-l02", "k2-u02-l03"]
+    },
+    {
+      "id": "k2-u03-m1",
+      "prompt": "Line up 4 toy animals facing the same way: monkey, dog, cow, pig. Say: Who is first in the parade? Who is last? What's the first sound in the first animal's name?\n\nYou need: 4 toy animals",
+      "lookFor": "Names the first and last animals and says /m/ for monkey (saying the letter name m also shows they heard it).",
+      "ifNotYet": "Play Animal Parade one day and Sound Catcher the next. Join them again in a week.",
+      "standards": ["K.G.A.1", "RF.K.2.d"],
+      "milestone": "says who is first and last in a parade and the first sound of the first animal",
+      "skills": ["cc-ordinal", "geo-position-words", "pa-initial-sound"],
+      "lessons": ["k2-u03-l09", "k2-u03-l01"]
+    },
+    {
+      "id": "k2-u03-m2",
+      "prompt": "After a read-aloud, put a five frame and counters on the table. Say: Who was in the story? Put a counter in the frame for each one. So how many characters?\n\nYou need: a five frame, 5 counters, a read-aloud book",
+      "lookFor": "Names 2 or more characters, one counter each, and says how many without counting again.",
+      "ifNotYet": "Ask \"Who was in it?\" after bedtime stories and count fingers for each one.",
+      "standards": ["RL.K.3", "K.CC.B.4.b", "K.CC.B.5"],
+      "milestone": "names the characters in a story and counts them on a five frame",
+      "skills": ["rc-story-elements", "cc-cardinality", "cc-how-many"],
+      "lessons": ["k2-u03-l04", "k2-u03-l05"]
+    }
+  ],
+  "manipulativePdfs": [
+    "manipulatives/picture-cards.pdf",
+    "manipulatives/letter-cards.pdf",
+    "manipulatives/handwriting-paper.pdf",
+    "manipulatives/story-cards.pdf",
+    "manipulatives/five-frame.pdf",
+    "manipulatives/counters.pdf",
+    "manipulatives/numeral-cards.pdf",
+    "manipulatives/dot-cards.pdf",
+    "manipulatives/race-board.pdf",
+    "manipulatives/position-cards.pdf",
+    "manipulatives/shape-cards.pdf",
+    "manipulatives/pattern-tiles.pdf"
+  ]
+}

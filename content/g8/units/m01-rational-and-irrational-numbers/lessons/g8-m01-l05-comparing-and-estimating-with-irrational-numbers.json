@@ -1,0 +1,172 @@
+{
+  "id": "g8-m01-l05",
+  "order": 5,
+  "title": "Comparing and estimating with irrational numbers",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.NS.A.2", "MP2"],
+  "objective": "Your child uses rational approximations to compare irrational numbers with each other and with fractions and decimals, to place them on a number line, and to estimate the value of expressions. They order lists such as 3.1, π, 22/7, 3.15 and √10, compare √20 and 4.5 by squaring, place √3, −√2 and π on one number line, and estimate expressions such as π² (between 3.14² and 3.15², so about 9.9) and √2 + √3 (about 3.1), choosing enough decimal places to be sure.",
+  "objectiveChild": "I can compare irrational numbers, place them on a number line and estimate expressions like π² using rational approximations.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A string or yarn about 2 meters long",
+    "Two chairs",
+    "Clothespins or tape",
+    "Index cards",
+    "A long strip of paper for a zoomed-in number line",
+    "A marker",
+    "Paper and a pencil",
+    "A calculator for squaring and checking"
+  ],
+  "vocabulary": [
+    {"word": "rational approximation", "meaning": "A fraction or ending decimal close to an irrational number, used to compare or calculate with it, such as 3.14 for π."},
+    {"word": "bounds", "meaning": "Two numbers that a value is trapped between. 3.14 and 3.15 are bounds for π, because 3.14 < π < 3.15."},
+    {"word": "expression", "meaning": "A combination of numbers and operations, such as π² or √2 + √3, that stands for a single value."},
+    {"word": "precision", "meaning": "How many decimal places you work with. More precision is needed to tell apart two numbers that are very close."}
+  ],
+  "prerequisites": ["g8-m01-l04"],
+  "checks": [
+    {
+      "id": "g8-m01-l05-c1",
+      "prompt": "Write √7, 2.6, 8/3 and 2.65. Say: 'Put these in order from least to greatest, and show me how you decided.'",
+      "lookFor": "2.6, √7, 2.65, 8/3. √7 is between 2.64 and 2.65 (2.64² = 6.9696 and 2.65² = 7.0225), and 8/3 = 2.666.... Your child writes each number as a decimal to the same number of places before comparing.",
+      "ifNotYet": "Write every number as a decimal to the hundredths, one under the other with the decimal points lined up, and compare digit by digit. Order one list of four numbers a day for a week.",
+      "standards": ["8.NS.A.2"],
+      "milestone": "All checks right on one day, with the rational approximations written for at least one."
+    },
+    {
+      "id": "g8-m01-l05-c2",
+      "prompt": "Say: 'Estimate π² to one decimal place. Is π² more or less than 10? Convince me using bounds for π.'",
+      "lookFor": "3.14 < π < 3.15, so 3.14² < π² < 3.15², which is 9.8596 < π² < 9.9225. So π² is about 9.9, and it is less than 10. (π² = 9.8696....)",
+      "ifNotYet": "First estimate 3² and 4² to see that π² is between 9 and 16. Then square 3.1 and 3.2, and then 3.14 and 3.15, writing each pair of bounds. Try a new expression, such as (√3)² or 2π, in a few days.",
+      "standards": ["8.NS.A.2", "MP2"],
+      "milestone": "All checks right on one day, with the rational approximations written for at least one."
+    },
+    {
+      "id": "g8-m01-l05-c3",
+      "prompt": "Say: 'On a number line from −2 to 4, place √3, −√2, π and 3/2. Tell me how you chose each spot.'",
+      "lookFor": "−√2 at about −1.4, just under halfway from −1 to −2; 3/2 at 1.5; √3 at about 1.7, just to the right of 3/2; π at about 3.1, just past 3. Your child explains √3 > 3/2 because 1.5² = 2.25 < 3.",
+      "ifNotYet": "Write the decimal for each number to the tenths on an index card, then place the cards on the paper number line. For −√2, first place √2 and then flip it across 0. Place three new numbers a day for a week.",
+      "standards": ["8.NS.A.2", "MP2"],
+      "milestone": "All checks right on one day, with the rational approximations written for at least one."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Comparing and estimating with irrational numbers",
+        "instructions_parent": "Your child writes the rational approximations used for each problem in the work spaces and may use the calculator only to square or to check at the end. For problem 5 they mark and label each number on the number line.",
+        "items": [
+          {"type": "problem", "text": "Order from least to greatest: √26, 5.1, 46/9, 5.05.", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "Arjun wants a square rug with an area of 50 square feet to fit in a space 7.1 feet wide. Which is greater, √50 or 7.1? Will the rug fit?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "Which is greater, π or √9.8? Show how you know.", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "Order from least to greatest: −√10, −3.1, −π, −3.2.", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "Place √6, −√8, π/2 and −0.5 on a number line from −4 to 4.", "answer": "none", "visual": {"kind": "number-line", "from": -4, "to": 4, "denominator": 10, "labels": "wholes", "label_every": 10}},
+          {"type": "problem", "text": "Lucía's round pizza pan has a radius of 1 foot, so its edge is 2π feet around. Estimate 2π to the tenths, using bounds.", "answer": "box", "box_width": 1.3, "work": 0.6},
+          {"type": "problem", "text": "A square sticker has sides π centimeters long. Estimate its area, π² square centimeters, to the tenths, using bounds.", "answer": "box", "box_width": 1.3, "work": 0.6},
+          {"type": "problem", "text": "Estimate √2 + √3. Is it more or less than π?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "Ingrid has two square tiles with areas of 50 and 2 square inches. Estimate how much longer the big tile's side is, √50 − √2, to the tenths.", "answer": "box", "box_width": 1.3, "work": 0.6},
+          {"type": "problem", "text": "Estimate π − √5 to the tenths.", "answer": "box", "box_width": 1.3, "work": 0.6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "π is between 3.14 and 3.15. So π squared is between 3.14 squared and 3.15 squared, which makes it about 9.9.", "show": [{"text": "3.14² = 9.8596"}, {"text": "π² ≈ 9.9"}, {"text": "3.15² = 9.9225"}]},
+      {
+        "type": "order",
+        "say": "Put these numbers in order from least to greatest.",
+        "items": [{"text": "3.1"}, {"text": "π"}, {"text": "22/7"}, {"text": "3.15"}, {"text": "√10"}],
+        "hints": [
+          "Write each one as a decimal to the thousandths, line up the decimal points and compare the hundredths, then the thousandths.",
+          "π is 3.141..., 22/7 is 3.142... and √10 is 3.162.... Where do 3.1 and 3.15 fit among them?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is greater, √20 or 4.5?",
+        "options": [
+          {"text": "√20, because 20 is more than 4.5."},
+          {"text": "4.5, because 4.5² = 20.25, which is more than 20."},
+          {"text": "They are equal."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Both numbers are positive, so you can compare their squares instead. What is the square of √20?",
+          "Now square 4.5. Which square is bigger?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the best estimate of π squared?",
+        "options": [{"text": "9.9"}, {"text": "6.28"}, {"text": "9.42"}, {"text": "9"}],
+        "answer": 0,
+        "hints": [
+          "π squared means π × π, not π × 2 or π × 3.",
+          "Square the bounds: 3.14 × 3.14 and 3.15 × 3.15. What number is between them?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these negative numbers in order from least to greatest.",
+        "items": [{"text": "−9/4"}, {"text": "−√5"}, {"text": "−2.2"}, {"text": "−2"}],
+        "hints": [
+          "Write each as a decimal: −9/4 is −2.25 and −√5 is about −2.236.",
+          "For negative numbers, the one farther from 0 is less. Which is farthest from 0?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "About what is √2 + √3?",
+        "options": [{"text": "About 2.2, the same as √5"}, {"text": "About 2.5"}, {"text": "About 3.1"}, {"text": "About 4.2"}],
+        "answer": 2,
+        "hints": [
+          "Estimate each part first: √2 is about 1.41 and √3 is about 1.73.",
+          "Add the two estimates. Notice that √2 + √3 is not √5: square roots don't add like that."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "On a number line, where does √11 go?",
+        "options": [
+          {"text": "About a third of the way from 3 to 4"},
+          {"text": "About halfway between 3 and 4"},
+          {"text": "Between 5 and 6"},
+          {"text": "Just to the right of 1"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Which perfect squares is 11 between? So which whole numbers is √11 between?",
+          "Square 3.3 and 3.5. Which one is closer to 11?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is each number less than 3 or more than 3?",
+        "bins": [{"text": "Less than 3"}, {"text": "More than 3"}],
+        "items": [
+          {"text": "√8", "bin": 0},
+          {"text": "π", "bin": 1},
+          {"text": "√10", "bin": 1},
+          {"text": "17/6", "bin": 0},
+          {"text": "√3 + 1", "bin": 0},
+          {"text": "π − 0.1", "bin": 1},
+          {"text": "28/9", "bin": 1}
+        ],
+        "hints": [
+          "3 is √9. So a square root of a number less than 9 is less than 3.",
+          "17/6 is 2.83..., 28/9 is 3.11..., √3 + 1 is about 2.73 and π − 0.1 is about 3.04."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You compared irrational numbers, placed them on a number line and estimated expressions like π squared.",
+        "offscreen": "Measure across a round plate and estimate the distance around it as π times the width, using 3.14 for π. Then check with a string."
+      }
+    ]
+  }
+}

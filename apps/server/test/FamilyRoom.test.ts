@@ -1,0 +1,322 @@
+import { describe, expect, test } from "bun:test"
+import {
+	AGENT_HEADER,
+	APP_URL_HEADER,
+	CODE_PATH,
+	CONNECT_PATH,
+	PROVE_PATH,
+	SIGNED_OUT_HEADER,
+} from "@playhouse/family/api"
+import { courses, family } from "./helpers.ts"
+
+const AGENT = `agent_${"a".repeat(32)}`
+const course = await courses.withLevelsOf(["k2"])
+const LESSON = course.levels.find((level) => level.id === "k2")!.units[0]!.lessons[0]!
+
+/** A family with an agent connected, and the agent's calls. */
+const withAgent = async (mayWrite = true) => {
+	const home = await family()
+	const connected = await home.ask(CONNECT_PATH, "POST", {
+		agent: AGENT,
+		client: "Claude",
+		mayWrite,
+	})
+	expect(connected.status).toBe(200)
+	const rpc = (method: string, params: unknown = {}) =>
+		home.ask(
+			"/mcp",
+			"POST",
+			{ jsonrpc: "2.0", id: 1, method, params },
+			{
+				[AGENT_HEADER]: AGENT,
+				[APP_URL_HEADER]: "https://playhouse.example",
+				accept: "application/json, text/event-stream",
+				"mcp-protocol-version": "2025-06-18",
+			},
+		)
+	const tool = async (name: string, args: unknown = {}) => {
+		const reply = (await (await rpc("tools/call", { name, arguments: args })).json()) as any
+		return {
+			text: (reply.result?.content[0].text ?? JSON.stringify(reply.error)) as string,
+			failed: reply.result?.isError !== false,
+		}
+	}
+	return { ...home, rpc, tool }
+}
+const mia = { name: "Mia", level: "k2", interests: ["dinosaurs"] }
+const leo = { name: "Leo", level: "g3" }
+
+describe("a family", () => {
+	test("keeps its kids, and forgets everything about one who is removed", async () => {
+		const { json, ask } = await family()
+		const added = await json("/api/kids", "POST", mia)
+		expect(added.kids).toMatchObject([
+			{ name: "Mia", level: "k2", interests: ["dinosaurs"], changes: 0 },
+		])
+		const { id } = added.kids[0]
+		const changed = await json(`/api/kids/${id}`, "PATCH", { level: "k3", notes: "Shy at first." })
+		expect(changed.kids).toMatchObject([{ name: "Mia", level: "k3", notes: "Shy at first." }])
+		await ask(`/api/kids/${id}/state/settings`, "PUT", { value: { rate: 1 } })
+		expect((await json(`/api/kids/${id}`, "DELETE")).kids).toEqual([])
+		expect((await ask(`/api/kids/${id}/state`)).status).toBe(400)
+	})
+
+	test("an agent puts one subject in another grade, the plan follows, and it goes back", async () => {
+		const { json, tool, ask } = await withAgent()
+		const { id } = (await json("/api/kids", "POST", leo)).kids[0]
+		await ask(`/api/kids/${id}/state/settings`, "PUT", { value: { rate: 0.8 } })
+		const maths = async () =>
+			JSON.parse((await tool("get_plan", { day: "2026-09-07" })).text).today.flatMap(
+				(b: { subject?: string; lesson?: string }) => (b.subject === "math" ? [b.lesson] : []),
+			) as string[]
+		expect((await maths())[0]).toStartWith("g3-m")
+		expect((await tool("update_kid", { subjects: { math: "g4" } })).failed).toBe(false)
+		expect((await maths())[0]).toStartWith("g4-m")
+		const state = await json(`/api/kids/${id}/state`)
+		expect(JSON.stringify(state)).toContain('"rate":0.8')
+		expect((await tool("update_kid", { subjects: { math: "k1" } })).failed).toBe(true)
+		await tool("update_kid", { subjects: { math: "g3" } })
+		expect((await maths())[0]).toStartWith("g3-m")
+	})
+
+	test("refuses a kid with no name or a level that isn't one", async () => {
+		const { ask } = await family()
+		expect((await ask("/api/kids", "POST", { name: "  ", level: "k2" })).status).toBe(400)
+		expect((await ask("/api/kids", "POST", { name: "Mia", level: "g12" })).status).toBe(400)
+	})
+
+	test("adds up answers from two devices, and keeps the last of the rest", async () => {
+		const { json, ask } = await family()
+		const { id } = (await json("/api/kids", "POST", mia)).kids[0]
+		const answer = (attempt_id: string, result = "correct", hint_level = 0) => ({
+			attempt_id,
+			skill_id: LESSON.id,
+			timestamp: `2026-12-14T10:00:0${attempt_id.at(-1)}Z`,
+			result,
+			hint_level,
+		})
+		const state = `/api/kids/${id}/state`
+		await ask(`${state}/attempts`, "PUT", { value: [answer("a1"), answer("a2", "incorrect", 3)] })
+		await ask(`${state}/attempts`, "PUT", {
+			value: [answer("a2"), answer("a3", "correct", 1), { junk: 1 }],
+		})
+		await ask(`${state}/played`, "PUT", { value: { x: 1 } })
+		await ask(`${state}/played`, "PUT", { value: { x: 2 } })
+		const kept = await json(state)
+		expect(kept.attempts.map((each: any) => each.attempt_id)).toEqual(["a1", "a2", "a3"])
+		expect(kept.attempts[1].result).toBe("incorrect")
+		expect(kept.played).toEqual({ x: 2 })
+		expect((await ask(`${state}/nonsense`, "PUT", { value: 1 })).status).toBe(400)
+	})
+})
+
+describe("sign-in codes", () => {
+	test("work once, for ten minutes, for five tries, and five an hour", async () => {
+		const { ask, wait } = await family()
+		const prove = async (digest: string) => (await ask(PROVE_PATH, "POST", { digest })).status
+		const send = async (digest: string) => (await ask(CODE_PATH, "POST", { digest })).status
+		expect(await prove("")).toBe(403)
+		expect(await send("one")).toBe(200)
+		expect(await prove("other")).toBe(403)
+		expect(await prove("one")).toBe(200)
+		expect(await prove("one")).toBe(403)
+
+		await send("two")
+		for (let i = 0; i < 5; i++) await prove("guess")
+		expect(await prove("two")).toBe(403)
+
+		await send("three")
+		wait(10 * 60_000 + 1)
+		expect(await prove("three")).toBe(403)
+
+		await send("four")
+		await send("five")
+		expect(await send("six")).toBe(429)
+		wait(61 * 60_000)
+		expect(await send("seven")).toBe(200)
+	})
+})
+
+describe("an agent", () => {
+	test("changes one kid's version and not the other's, and the parent can undo it", async () => {
+		const { json, tool } = await withAgent()
+		await json("/api/kids", "POST", mia)
+		const [first, second] = (await json("/api/kids", "POST", leo)).kids
+		expect((await tool("edit_lesson", { id: LESSON.id, title: "Dino Rhymes" })).text).toContain(
+			"Say which kid",
+		)
+		const saved = await tool("edit_lesson", { kid: "mia", id: LESSON.id, title: "Dino Rhymes" })
+		expect(saved).toMatchObject({ failed: false })
+		expect(saved.text).toContain(`https://playhouse.example/#/lesson/${LESSON.id}`)
+		const before = await json(`/api/kids/${first.id}/version`)
+		expect(before.edits.lessons[LESSON.id].title).toBe("Dino Rhymes")
+		expect((await json(`/api/kids/${second.id}/version`)).edits.lessons).toEqual({})
+		expect(await json(`/api/kids/${first.id}/changes`)).toMatchObject([
+			{ id: LESSON.id, title: LESSON.title, by: "Claude", kind: "lesson" },
+		])
+		expect(await json(`/api/kids/${first.id}/undo`, "POST")).toEqual([])
+		const after = await json(`/api/kids/${first.id}/version`)
+		expect(after.edits.lessons).toEqual({})
+		expect(after.mark).not.toBe(before.mark)
+	})
+
+	test("reads every kind of thing, for a family with two kids too", async () => {
+		const { json, tool } = await withAgent()
+		await json("/api/kids", "POST", mia)
+		await json("/api/kids", "POST", leo)
+		const on = { kid: "Mia" }
+		for (const [name, args] of [
+			["list_kids", {}],
+			["get_progress", on],
+			["list_levels", on],
+			["list_units", { ...on, level: "k2" }],
+			["list_lessons", { ...on, search: "K.CC" }],
+			["get_lesson", { ...on, id: LESSON.id }],
+			["get_unit", { ...on, id: LESSON.unitId }],
+			["get_level", { ...on, level: "k2" }],
+			["get_material_kinds", on],
+			["get_material_kinds", {}],
+			["get_screen_types", {}],
+			["preview_lesson", { ...on, id: LESSON.id }],
+			["list_changes", on],
+		] as const) {
+			const answer = await tool(name, args)
+			expect({ name, failed: answer.failed, text: answer.text.slice(0, 80) }).toMatchObject({
+				failed: false,
+			})
+		}
+	})
+
+	test("reads a lesson whole, though the server holds only an outline of the rest", async () => {
+		const { json, tool } = await withAgent()
+		await json("/api/kids", "POST", mia)
+		const lesson = JSON.parse((await tool("get_lesson", { id: LESSON.id })).text)
+		expect(lesson.interactive.screens).toHaveLength(LESSON.interactive!.screens.length)
+		expect(lesson.teacherEdition.length).toBeGreaterThan(0)
+	})
+
+	test("keeps the family's pictures: checked, inert, and not taken away while shown", async () => {
+		const { json, ask, tool } = await withAgent()
+		await json("/api/kids", "POST", mia)
+		const svg =
+			'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1 1"><path d="M0 0h1v1z"/></svg>'
+		const add = (given: object) =>
+			tool("add_picture", { name: "rex", label: "Rex the dog", ...given })
+		expect((await add({ svg: "<p>hi</p>" })).failed).toBe(true)
+		expect((await add({ base64: btoa("not a picture") })).failed).toBe(true)
+		expect((await add({ svg, base64: "AAAA" })).failed).toBe(true)
+		expect((await add({ name: "../rex", svg })).failed).toBe(true)
+		expect((await add({ svg: svg.replace("M0", "M".repeat(300_000)) })).text).toContain("KB")
+		expect((await add({ svg })).failed).toBe(false)
+		const served = await ask("/api/pictures/rex")
+		expect(await served.text()).toBe(svg)
+		expect(served.headers.get("content-type")).toContain("image/svg+xml")
+		expect(served.headers.get("content-security-policy")).toContain("sandbox")
+		await tool("set_lesson_screens", {
+			id: LESSON.id,
+			screens: [
+				{ type: "show", say: "Look, Rex!", show: { picture: "my:rex" } },
+				{ type: "done", say: "Bye!" },
+			],
+		})
+		expect((await tool("remove_picture", { name: "rex" })).text).toContain("still shows it")
+		await tool("undo")
+		expect((await tool("remove_picture", { name: "my:rex" })).failed).toBe(false)
+		expect((await ask("/api/pictures/rex")).status).toBe(404)
+	})
+
+	test("draws the family's worksheets as a PDF", async () => {
+		const { json, ask, tool } = await withAgent()
+		const { id } = (await json("/api/kids", "POST", mia)).kids[0]
+		const pages = `/api/kids/${id}/pages/${LESSON.id}.pdf`
+		expect((await ask(pages)).status).toBe(404)
+		await tool("set_worksheets", {
+			id: LESSON.id,
+			pages: [{ kind: "count-circle", max: 5, picture: "dog" }],
+		})
+		const pdf = await ask(pages)
+		expect(pdf.headers.get("content-type")).toBe("application/pdf")
+		expect((await pdf.text()).slice(0, 5)).toBe("%PDF-")
+	})
+
+	test("prints the family's own picture, and keeps it while a page shows it", async () => {
+		const { json, ask, tool } = await withAgent()
+		const { id } = (await json("/api/kids", "POST", mia)).kids[0]
+		const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 9 9"><circle cx="4" cy="4" r="3"/></svg>`
+		await tool("add_picture", { name: "rex", label: "Rex", svg })
+		const pages = [
+			{
+				kind: "questions",
+				title: "Rex",
+				items: [{ type: "problem", text: "How many legs?", show: { picture: "my:rex" } }],
+			},
+		]
+		expect((await tool("set_worksheets", { id: LESSON.id, pages })).failed).toBe(false)
+		expect((await ask(`/api/kids/${id}/pages/${LESSON.id}.pdf`)).status).toBe(200)
+		expect((await tool("remove_picture", { name: "rex" })).text).toContain("still shows it")
+		expect((await tool("get_lesson", { id: LESSON.id })).text).toContain("coursePages")
+	})
+
+	test("learns what a kid missed, and what they chose first", async () => {
+		const { json, ask, tool } = await withAgent()
+		const { id } = (await json("/api/kids", "POST", mia)).kids[0]
+		const row = (attempt_id: string, more: object) => ({
+			attempt_id,
+			skill_id: LESSON.id,
+			timestamp: "2026-12-14T10:00:00Z",
+			result: "correct",
+			hint_level: 0,
+			...more,
+		})
+		await ask(`/api/kids/${id}/state/attempts`, "PUT", {
+			value: [row("a1", {}), row("a2", { hint_level: 1, asked: "Find the cat.", chose: ["dog"] })],
+		})
+		const { missedLately } = JSON.parse((await tool("get_progress")).text)
+		expect(missedLately).toEqual([
+			{
+				lesson: LESSON.id,
+				asked: "Find the cat.",
+				choseFirst: ["dog"],
+				gotThere: "yes",
+				when: "2026-12-14T10:00:00Z",
+			},
+		])
+	})
+
+	test("allowed only to read changes nothing, by any tool", async () => {
+		const { json, tool } = await withAgent(false)
+		const { id } = (await json("/api/kids", "POST", mia)).kids[0]
+		for (const [name, args] of [
+			["edit_lesson", { id: LESSON.id, title: "No" }],
+			["update_kid", { notes: "No" }],
+			["add_picture", { name: "x", label: "x", svg: "<svg></svg>" }],
+			["remove_picture", { name: "x" }],
+			["undo", {}],
+			["revert", { id: LESSON.id }],
+		] as const)
+			expect((await tool(name, args)).text).toContain("read, not change")
+		expect((await tool("get_lesson", { id: LESSON.id })).failed).toBe(false)
+		expect(await json(`/api/kids/${id}/changes`)).toEqual([])
+	})
+
+	test("is turned away once disconnected, in a way the door understands", async () => {
+		const { json, rpc } = await withAgent()
+		expect((await rpc("tools/list")).status).toBe(200)
+		expect((await json(`/api/agents/${AGENT}`, "DELETE")).agents).toEqual([])
+		const refused = await rpc("tools/list")
+		expect(refused.status).toBe(401)
+		expect(refused.headers.get(SIGNED_OUT_HEADER)).toBe("agent")
+	})
+
+	test("keeps what it learns about a kid, within reason", async () => {
+		const { json, tool } = await withAgent()
+		await json("/api/kids", "POST", mia)
+		await tool("update_kid", { interests: ["trains"], level: "Kindergarten" })
+		expect((await json("/api/family")).kids[0]).toMatchObject({
+			interests: ["trains"],
+			level: "k3",
+		})
+		expect((await tool("update_kid", { notes: "x".repeat(2001) })).failed).toBe(true)
+		expect((await tool("update_kid", { level: "college" })).text).toContain("There is no level")
+	})
+})

@@ -1,0 +1,150 @@
+{
+  "id": "g5-m09-l04",
+  "order": 4,
+  "title": "From packing to multiplying",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.MD.C.5.a", "MP8"],
+  "objective": "Your child packs right rectangular prisms (boxes) with unit cubes and finds that counting by layers is the same as multiplying. The bottom layer of a box 4 cubes long and 3 cubes wide holds 4 × 3 = 12 cubes, and 2 layers hold 12 × 2 = 24, so the volume is length × width × height, or the area of the base times the height. They see that multiplying the three edges in any order gives the same volume.",
+  "objectiveChild": "I can show that the cubes in a box match length × width × height and base area × height.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "About 30 same-size cubes such as dice, sugar cubes or square building blocks",
+    "Grid paper",
+    "A stuffed animal to be Teddy",
+    "A deck of playing cards",
+    "Index cards",
+    "Colored pencils",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "rectangular prism", "meaning": "A solid shaped like a box: six rectangle faces, with every corner square."},
+    {"word": "base", "meaning": "The face a prism stands on. The base layer of cubes covers it."},
+    {"word": "base area", "meaning": "The area of the base: how many unit cubes fit in one layer on it."},
+    {"word": "height", "meaning": "How tall the prism is, which is how many layers of cubes it has."}
+  ],
+  "prerequisites": ["g5-m09-l03", "g5-m09-l02"],
+  "checks": [
+    {
+      "id": "g5-m09-l04-c1",
+      "prompt": "Build a box 3 cubes long, 2 cubes wide and 4 cubes high. Say: 'Count the cubes by layers. Then show me a multiplication that gives the same number.'",
+      "lookFor": "6 cubes in each layer and 4 layers: 24 cubic units, matched by 3 × 2 × 4 = 24 or 6 × 4 = 24. Your child points to the layer for 3 × 2 and to the stack for × 4.",
+      "ifNotYet": "Take the box apart layer by layer and write the count for each layer in a column, then add. Write 6 × 4 beside the sum. Ask again on a new day with a 2 by 2 by 5 box.",
+      "standards": ["5.MD.C.5.a"],
+      "milestone": "All three checks right on one day, each linked to the cubes."
+    },
+    {
+      "id": "g5-m09-l04-c2",
+      "prompt": "Say: 'A box has a base area of 10 square units and is 3 units high. How many unit cubes fill it? How do you know without building it?'",
+      "lookFor": "30 cubic units. Your child explains that 10 cubes cover the base in one layer, and there are 3 layers, so 10 × 3 = 30.",
+      "ifNotYet": "Build one layer of 10 cubes (2 by 5), then stack two more layers on it while counting 10, 20, 30. Ask again in two days with a base of 8 and a height of 4.",
+      "standards": ["5.MD.C.5.a"],
+      "milestone": "All three checks right on one day, each linked to the cubes."
+    },
+    {
+      "id": "g5-m09-l04-c3",
+      "prompt": "Write (3 × 4) × 5 and 3 × (4 × 5). Say: 'Do these give the same volume for a box 3 by 4 by 5? Explain with layers.'",
+      "lookFor": "Yes, both are 60. (3 × 4) × 5 counts layers of 12 standing on the 3 by 4 face, 5 layers high. 3 × (4 × 5) counts slices of 20 from a 4 by 5 face, 3 slices. The same cubes are counted either way.",
+      "ifNotYet": "Build a small box such as 2 by 3 by 2 and count it two ways: by bottom layers, then by side slices. Ask again with that box drawn on paper.",
+      "standards": ["5.MD.C.5.a"],
+      "milestone": "All three checks right on one day, each linked to the cubes."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m09-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "From packing to multiplying",
+        "instructions_parent": "For each problem your child writes a multiplication and the volume with its unit. They may build any box with small cubes to check.",
+        "items": [
+          {"type": "problem", "text": "A base layer is 3 cubes by 3 cubes. How many cubes are in it?", "answer": "box", "box_width": 2.0, "visual": {"kind": "grid", "rows": 3, "cols": 3, "cell": 0.3}},
+          {"type": "problem", "text": "Ingrid packs 3 layers of 8 sugar cubes into a box. Each sugar cube is a unit cube. What is the volume of the box?", "answer": "box", "box_width": 2.4},
+          {"type": "problem", "text": "A box is 5 cubes long, 2 cubes wide and 2 cubes high. What is its volume?", "answer": "box", "box_width": 2.4},
+          {"type": "problem", "text": "A box has a base area of 6 square units and a height of 4 units. What is its volume?", "answer": "box", "box_width": 2.4},
+          {"type": "problem", "text": "Write two multiplications for the volume of a box 4 by 2 by 3. Find the volume.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Lina builds a box 2 by 5 by 3. Find its volume by multiplying 2 × 5 first. Then find it by multiplying 5 × 3 first. Are they the same?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Yusuf's toy crate has a base area of 12 square units and is 5 units tall. How many unit cubes fill it?", "answer": "box", "box_width": 2.4},
+          {"type": "problem", "text": "Teddy says a 3 by 3 by 3 cube has a volume of 9 cubic units. What did Teddy forget?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A box 4 cubes long and 3 cubes wide has 12 cubes in its bottom layer. With 2 layers, it holds 24 cubes. Volume = length × width × height.", "show": [{"text": "4 × 3 = 12"}, {"text": "12 × 2 = 24"}, {"text": "4 × 3 × 2 = 24"}]},
+      {
+        "type": "equation",
+        "say": "The bottom layer of a box is 5 cubes long and 2 cubes wide. How many cubes are in that layer?",
+        "a": 5,
+        "b": 2,
+        "op": "×",
+        "options": [7, 10, 12],
+        "answer": 10,
+        "hints": [
+          "Picture 5 cubes in a row. How many rows are there?",
+          "Count the rows of 5 cubes."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A box is 3 layers high with 10 cubes in each layer. What is its volume in cubic units?",
+        "a": 3,
+        "b": 10,
+        "op": "×",
+        "options": [13, 30, 40],
+        "answer": 30,
+        "hints": [
+          "How many cubes are in one layer?",
+          "Count by 10s, once for each layer."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A box is 6 cubes long, 2 cubes wide and 4 cubes high. Which expression gives its volume?",
+        "options": [{"text": "6 × 2 × 4"}, {"text": "6 + 2 + 4"}, {"text": "6 × 2"}],
+        "answer": 0,
+        "hints": [
+          "Which part finds the cubes in the base layer?",
+          "Then you need to count the layers too. Which expression does both?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "(3 × 4) × 5 and 3 × (4 × 5) both count the cubes in a 3 by 4 by 5 box. What is the volume?",
+        "options": [{"text": "12 cubic units"}, {"text": "20 cubic units"}, {"text": "60 cubic units"}],
+        "answer": 2,
+        "hints": [
+          "Find 3 × 4 first. That is one layer.",
+          "Now multiply that layer by the 5 layers."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A box has a base area of 8 square units and a height of 6 units. What is its volume?",
+        "options": [{"text": "14 cubic units"}, {"text": "48 cubic units"}, {"text": "48 square units"}],
+        "answer": 1,
+        "hints": [
+          "How many cubes fit in one layer on the base?",
+          "How many layers are there? Multiply, and use a cubic unit."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy found the volume of a 2 by 3 by 4 box by adding 2 + 3 + 4. Is Teddy right?",
+        "options": [{"text": "Yes, add the edges"}, {"text": "No, it should be 2 × 3 × 4"}],
+        "answer": 1,
+        "hints": [
+          "How many cubes are in the bottom layer of that box?",
+          "Does adding the edges count the cubes in every layer?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You showed that counting cubes in layers is the same as multiplying.",
+        "offscreen": "Build a box with cubes. Tell a grown-up its length, width and height, and multiply to check your count."
+      }
+    ]
+  }
+}

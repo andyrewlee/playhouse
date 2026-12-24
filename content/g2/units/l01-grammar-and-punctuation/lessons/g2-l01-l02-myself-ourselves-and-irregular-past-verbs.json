@@ -1,0 +1,134 @@
+{
+  "id": "g2-l01-l02",
+  "order": 2,
+  "title": "Myself, ourselves and irregular past verbs",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.2.1.c", "L.2.1.d"],
+  "objective": "Your child uses reflexive pronouns, the -self and -selves words that point back to who did something: myself, yourself, himself, herself, itself, ourselves, themselves. Your child also forms and uses the past tense of common verbs that don't add -ed, such as sat, hid, told, ran, ate, went, saw and wrote.",
+  "objectiveChild": "I can use myself and ourselves, and tell about the past with words like sat, hid and told.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A cracker or small cookie",
+    "A plate",
+    "A stuffed animal",
+    "14 index cards or paper squares",
+    "A marker",
+    "Three books",
+    "6 slips of paper",
+    "A bowl",
+    "A timer",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "pronoun", "meaning": "A word that takes the place of a noun, like I, we, she, they or it."},
+    {"word": "reflexive pronoun", "meaning": "A pronoun ending in -self or -selves that points back to who did the action, like myself or ourselves."},
+    {"word": "past tense", "meaning": "The form of a verb that tells something already happened, like jumped or ran."},
+    {"word": "irregular verb", "meaning": "A verb that doesn't add -ed for the past. It changes instead, like sit to sat or tell to told."}
+  ],
+  "prerequisites": ["g2-l01-l01", "g1-l01-l05"],
+  "checks": [
+    {
+      "id": "g2-l01-l02-c1",
+      "prompt": "Say: 'Fill in the gaps. I made this sandwich all by ___. We cleaned the whole kitchen by ___. The twins dressed ___.'",
+      "lookFor": "myself; ourselves; themselves.",
+      "ifNotYet": "Play By myself for a few days: each time your child does something alone, they say 'I did it myself,' and when you do a job together, you both say 'We did it ourselves.'",
+      "standards": ["L.2.1.c"],
+      "milestone": "Secure: all three right without help."
+    },
+    {
+      "id": "g2-l01-l02-c2",
+      "prompt": "Say: 'Tell me about yesterday with these verbs: sit, hide, tell.' If needed, give a start: 'Yesterday I ___ on the couch.'",
+      "lookFor": "sat, hid and told, used in sentences about the past, such as I sat on the couch. The cat hid. Grandpa told a joke.",
+      "ifNotYet": "Play Yesterday cards with four verbs a day for a few days. Say the present and past together in a chant: sit, sat; hide, hid; tell, told.",
+      "standards": ["L.2.1.d"],
+      "milestone": "Secure: all three past forms right, with no -ed added."
+    },
+    {
+      "id": "g2-l01-l02-c3",
+      "prompt": "Say this sentence twice and your child writes it: 'I ran home and ate lunch by myself.'",
+      "lookFor": "I ran home and ate lunch by myself. ran, ate and myself are all right.",
+      "ifNotYet": "Write one sentence each day about something your child did that day, using one irregular past verb and myself or ourselves.",
+      "standards": ["L.2.1.d", "L.2.1.c"],
+      "milestone": "Secure: both verbs and the pronoun right in writing."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-l01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Myself, ourselves and irregular past verbs",
+        "instructions_parent": "Read each problem aloud if needed. Your child writes the missing word or rewrites the sentence, saying it aloud first. Have the verb cards from day 1 out for problem 10.",
+        "items": [
+          {"type": "problem", "text": "Fill in the gap: Amara says, \"I braided my hair by ______.\"", "answer": "none"},
+          {"type": "problem", "text": "Fill in the gap: Tariq says, \"Dad and I made the pancakes ______.\"", "answer": "none"},
+          {"type": "problem", "text": "Fill in the gap: My brothers built the tower by ______.", "answer": "none"},
+          {"type": "problem", "text": "Write the past of **sit**: Yesterday the dog ______ by the door.", "answer": "none"},
+          {"type": "problem", "text": "Write the past of **tell**: Last week Grandma ______ me a secret.", "answer": "none"},
+          {"type": "problem", "text": "Write the past of **hide**: The bunny ______ in the bushes.", "answer": "none"},
+          {"type": "problem", "text": "Write the past of **see**: This morning Lin ______ a red cardinal at the bird feeder.", "answer": "none"},
+          {"type": "problem", "text": "Fix the sentence: Esi drawed the picture herself.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fix the sentence: The kids runned to the bus by theirselves.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write two sentences about last weekend with two different verbs from the cards.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Myself and ourselves point back to who did it. I made it myself. We did it ourselves. Some verbs change for the past: sit becomes sat.", "show": {"text": "I made the card myself."}},
+      {
+        "type": "choose",
+        "say": "Which word fits? We cleaned up the room all by ___.",
+        "options": [{"text": "ourselves"}, {"text": "myself"}, {"text": "themselves"}],
+        "answer": 0,
+        "hints": ["Who cleaned up? Look at the first word of the sentence.", "We goes with a word that means us. Which word has our in it?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which word fits? I can tie my shoes by ___.",
+        "options": [{"text": "ourselves"}, {"text": "myself"}, {"text": "himself"}],
+        "answer": 1,
+        "hints": ["Who is tying the shoes? Look at the first word.", "I goes with a word that has my in it. Which one?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is written the right way?",
+        "options": [{"text": "He made the kite hisself."}, {"text": "He made the kite himself."}],
+        "answer": 1,
+        "hints": ["We say him, not his, before self. Which sentence does that?", "Say both sentences out loud. Which one sounds like a book?"]
+      },
+      {
+        "type": "choose",
+        "say": "Yesterday I ___ on the bench. Use the past of sit.",
+        "options": [{"text": "sitted"}, {"text": "sat"}, {"text": "sit"}],
+        "answer": 1,
+        "hints": ["Sit is a word that changes instead of adding -ed. Which choice changed its vowel?", "Sit, ___. It rhymes with cat. Which word is it?"]
+      },
+      {
+        "type": "choose",
+        "say": "The cat ___ under the bed last night. Use the past of hide.",
+        "options": [{"text": "hid"}, {"text": "hided"}, {"text": "hide"}],
+        "answer": 0,
+        "hints": ["Does hide add -ed, or does it get shorter?", "Hide, ___. It rhymes with did. Which word is it?"]
+      },
+      {
+        "type": "choose",
+        "say": "Last night Dad ___ us a story. Use the past of tell.",
+        "options": [{"text": "telled"}, {"text": "tells"}, {"text": "told"}],
+        "answer": 2,
+        "hints": ["Is the story happening now or last night? Which words are for now?", "Tell changes its vowel for the past. It rhymes with old. Which word is it?"]
+      },
+      {
+        "type": "sort",
+        "say": "Is it happening now, or did it already happen? Sort the verbs.",
+        "bins": [{"text": "Now"}, {"text": "In the past"}],
+        "items": [{"text": "run", "bin": 0}, {"text": "ran", "bin": 1}, {"text": "eat", "bin": 0}, {"text": "ate", "bin": 1}, {"text": "write", "bin": 0}, {"text": "wrote", "bin": 1}],
+        "hints": ["Put each word after Today I... or Yesterday I... Which fits?", "Each pair has one word for now and one for the past. Which of run and ran is for yesterday?"]
+      },
+      {"type": "done", "say": "You used myself and ourselves, and the tricky past verbs! Tell someone about your day.", "offscreen": "At bedtime, your child tells you three things they did today with tricky past verbs, like I ate, I ran, I saw, and one thing they did by themselves."}
+    ]
+  }
+}

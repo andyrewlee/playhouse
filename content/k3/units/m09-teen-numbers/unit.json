@@ -1,0 +1,122 @@
+{
+  "id": "k3-m09",
+  "number": 9,
+  "title": "Teen Numbers",
+  "theme": "Math",
+  "weeks": [28, 29, 30, 31],
+  "lessons": ["k3-m09-l01", "k3-m09-l02", "k3-m09-l03", "k3-m09-l04", "k3-m09-l05"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "k3-m09-check-01",
+      "prompt": "Show 14 on the double ten frame (one full ten, 4 on the second). 'How many? How many in the full ten? How many more?'",
+      "lookFor": "14: 10 and 4.",
+      "ifNotYet": "Revisit k3-m09-l01, k3-m09-l02, k3-m09-l03, k3-m09-l05. Play: Ten and some more: fill a ten frame, put extras on a second (k3-pr-double-ten-frame), say '10 and 4 is 14'. Hide-zero cards (k3-pr-teen-cards): lay the 4 on the 10 to make 14 and slide it off to see the parts. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.NBT.A.1"],
+      "milestone": "Secure (mastered): 5 or more of 6 points, with no item at 0 (about 80%). Developing: 3 to 4 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-m09-l01", "k3-m09-l02", "k3-m09-l03", "k3-m09-l05"]
+    },
+    {
+      "id": "k3-m09-check-04",
+      "prompt": "Line up 16 objects. 'How many?'",
+      "lookFor": "16.",
+      "ifNotYet": "Revisit k3-m09-l04, k3-m01-l03, k3-m01-l04, k3-m02-l05, k3-m02-l06, k3-m05-l01. Play: Quick looks with dot cards (k3-pr-dot-cards): flash for 2 seconds, 'How many? How did you see it?' Snack counting: 'Count out 8 crackers for your plate.' Then line them up, make a circle, and count again. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.B.5"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m09-l04"]
+    },
+    {
+      "id": "k3-m09-check-06",
+      "prompt": "'Write 19. Now write 11.'",
+      "lookFor": "19 and 11.",
+      "ifNotYet": "Revisit k3-m09-l04, k3-m02-l01, k3-m02-l02, k3-m02-l03, k3-m08-l06. Play: Numeral writing with a finger in salt, sand or shaving cream, then on paper (k3-pr-number-writing). Say the start dot and the stroke out loud. Count-and-label: count a handful of pasta, write the number on a sticky note, check together. Include an empty bowl for 0. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.A.3"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m09-l04"]
+    },
+    {
+      "id": "k3-m09-check-08",
+      "prompt": "Show two double ten frames: 13 and 16. 'Which has more? How do you know?'",
+      "lookFor": "16, it has more ones after the ten.",
+      "ifNotYet": "Revisit k3-m09-l05, k3-m01-l05, k3-m03-l01, k3-m03-l02, k3-m03-l03. Play: Match-up: line two groups up one-to-one (forks and spoons, cars and people) and look for leftovers. Snack share: 'Who has more grapes?' Count and check by matching. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.C.6"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m09-l05"]
+    },
+    {
+      "id": "k3-m09-check-02",
+      "prompt": "'Build 17 with a ten stick and ones.'",
+      "lookFor": "1 ten stick and 7 ones.",
+      "ifNotYet": "Revisit k3-m09-l01, k3-m09-l02, k3-m09-l03, k3-m09-l05. Play: Ten and some more: fill a ten frame, put extras on a second (k3-pr-double-ten-frame), say '10 and 4 is 14'. Hide-zero cards (k3-pr-teen-cards): lay the 4 on the 10 to make 14 and slide it off to see the parts. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.NBT.A.1"],
+      "milestone": "Secure (mastered): 5 or more of 6 points, with no item at 0 (about 80%). Developing: 3 to 4 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-m09-l01", "k3-m09-l02", "k3-m09-l03", "k3-m09-l05"]
+    },
+    {
+      "id": "k3-m09-check-05",
+      "prompt": "Put 20 counters in a pile. 'Count out 13 for me.'",
+      "lookFor": "Exactly 13.",
+      "ifNotYet": "Revisit k3-m09-l04, k3-m01-l03, k3-m01-l04, k3-m02-l05, k3-m02-l06, k3-m05-l01. Play: Quick looks with dot cards (k3-pr-dot-cards): flash for 2 seconds, 'How many? How did you see it?' Snack counting: 'Count out 8 crackers for your plate.' Then line them up, make a circle, and count again. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.B.5"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m09-l04"]
+    },
+    {
+      "id": "k3-m09-check-07",
+      "prompt": "Put 15 counters on the double ten frame. 'Count and write how many.'",
+      "lookFor": "15.",
+      "ifNotYet": "Revisit k3-m09-l04, k3-m02-l01, k3-m02-l02, k3-m02-l03, k3-m08-l06. Play: Numeral writing with a finger in salt, sand or shaving cream, then on paper (k3-pr-number-writing). Say the start dot and the stroke out loud. Count-and-label: count a handful of pasta, write the number on a sticky note, check together. Include an empty bowl for 0. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.A.3"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m09-l04"]
+    },
+    {
+      "id": "k3-m09-check-09",
+      "prompt": "Show two groups of 12 arranged differently (one on a frame, one in a pile). 'More, fewer or the same?'",
+      "lookFor": "The same.",
+      "ifNotYet": "Revisit k3-m09-l05, k3-m01-l05, k3-m03-l01, k3-m03-l02, k3-m03-l03. Play: Match-up: line two groups up one-to-one (forks and spoons, cars and people) and look for leftovers. Snack share: 'Who has more grapes?' Count and check by matching. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.C.6"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m09-l05"]
+    },
+    {
+      "id": "k3-m09-check-03",
+      "prompt": "Write 10 + 6 = __ and then 18 = 10 + __. 'What goes in each blank?'",
+      "lookFor": "16 and 8.",
+      "ifNotYet": "Revisit k3-m09-l01, k3-m09-l02, k3-m09-l03, k3-m09-l05. Play: Ten and some more: fill a ten frame, put extras on a second (k3-pr-double-ten-frame), say '10 and 4 is 14'. Hide-zero cards (k3-pr-teen-cards): lay the 4 on the 10 to make 14 and slide it off to see the parts. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.NBT.A.1"],
+      "milestone": "Secure (mastered): 5 or more of 6 points, with no item at 0 (about 80%). Developing: 3 to 4 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-m09-l01", "k3-m09-l02", "k3-m09-l03", "k3-m09-l05"]
+    },
+    {
+      "id": "k3-m09-check-m1",
+      "prompt": "Show 15 on the double ten frame. 'How many tens and ones? Now write the number.'",
+      "lookFor": "Ten and 5; 15. Does your child see the full ten without counting it?",
+      "ifNotYet": "Revisit k3-m09-l01, k3-m09-l02, k3-m09-l03, k3-m09-l04, k3-m09-l05. Play: Build and write teens: build a teen number with a ten stick and ones, write it, then say 'ten and ...'. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["K.NBT.A.1", "K.CC.A.3"],
+      "lessons": ["k3-m09-l01", "k3-m09-l02", "k3-m09-l03", "k3-m09-l04", "k3-m09-l05"]
+    },
+    {
+      "id": "k3-m09-check-m2",
+      "prompt": "Put 30 counters in a pile. 'Count out 12 for you and 14 for me. Who has more?'",
+      "lookFor": "12 and 14; you have more (14). Does your child line the groups up or use the numbers to compare?",
+      "ifNotYet": "Revisit k3-m09-l04, k3-m09-l05. Play: Teen trade: each of you counts out a teen number of beans, then compare by lining them up. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["K.CC.B.5", "K.CC.C.6"],
+      "lessons": ["k3-m09-l04", "k3-m09-l05"]
+    }
+  ],
+  "manipulativePdfs": [
+    "printables/pdf/k3-pr-ten-frame.pdf",
+    "printables/pdf/k3-pr-counters.pdf",
+    "printables/pdf/k3-pr-number-cards-0-20.pdf",
+    "printables/pdf/k3-pr-double-ten-frame.pdf",
+    "printables/pdf/k3-pr-dot-cards.pdf",
+    "printables/pdf/k3-pr-teen-cards.pdf",
+    "printables/pdf/k3-pr-equation-cards.pdf",
+    "printables/pdf/k3-pr-number-line-0-20.pdf"
+  ]
+}

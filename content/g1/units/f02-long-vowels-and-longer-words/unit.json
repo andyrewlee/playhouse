@@ -1,0 +1,120 @@
+{
+  "id": "g1-f02",
+  "number": 21,
+  "title": "Long vowels and longer words",
+  "theme": "Silent e and vowel teams for long vowels, counting syllables, reading two-syllable words, the endings -s, -ed and -ing, and tricky words",
+  "lessons": ["g1-f02-l01", "g1-f02-l02", "g1-f02-l03", "g1-f02-l04", "g1-f02-l05", "g1-f02-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g1-f02-check-01",
+      "prompt": "Write in a column: cap, cape, kit, kite, hop, hope. 'Read these words to me.'",
+      "lookFor": "Reads all six, with a short vowel in cap, kit and hop and a long vowel in cape, kite and hope.",
+      "ifNotYet": "Revisit g1-f02-l01. Play Silent e flip with a paper e card on short words (cap, pin, tub, hop) for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.1.3.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-f02-l01"]
+    },
+    {
+      "id": "g1-f02-check-02",
+      "prompt": "Write in a column: cat, rabbit, sunset, fish. 'How many syllables does each word have? How do you know?'",
+      "lookFor": "1, 2, 2, 1. Your child points to the vowel sounds to explain: 'Rabbit has a and i, so two.'",
+      "ifNotYet": "Revisit g1-f02-l03. Play Vowel sound hunt for about a week: your child circles each vowel sound in a written word, then counts the circles, then redo this standard's items on a new day.",
+      "standards": ["RF.1.3.d"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-f02-l03"]
+    },
+    {
+      "id": "g1-f02-check-03",
+      "prompt": "Write in a column: jumps, jumped, jumping, rested. 'Read these words to me.'",
+      "lookFor": "Reads all four, with -ed as /t/ in jumped and as its own syllable /ed/ in rested.",
+      "ifNotYet": "Revisit g1-f02-l05. Play Ending switch with the base word cards and the -s, -ed and -ing cards for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.1.3.f"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-f02-l05"]
+    },
+    {
+      "id": "g1-f02-check-04",
+      "prompt": "Write in a column: said, was, of, they, one. 'Read these words to me.'",
+      "lookFor": "Reads 4 or 5 of 5 quickly, without sounding out letter by letter.",
+      "ifNotYet": "Revisit g1-f02-l06. Play Heart word hide and seek with the tricky word cards for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.1.3.g"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-f02-l06"]
+    },
+    {
+      "id": "g1-f02-check-05",
+      "prompt": "Write in a column: napkin, basket, muffin. 'Read these words to me.'",
+      "lookFor": "Reads all three, breaking each into two parts if needed (nap, kin) and putting them together.",
+      "ifNotYet": "Revisit g1-f02-l04. Play Split and read with two-syllable word cards and scissors for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.1.3.e"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-f02-l04"]
+    },
+    {
+      "id": "g1-f02-check-06",
+      "prompt": "Write in a column: rain, feet, boat, play, seat. 'Read these words to me.'",
+      "lookFor": "Reads 4 or 5 of 5, each with its long vowel sound.",
+      "ifNotYet": "Revisit g1-f02-l02. Play Team up with the vowel team cards (ai, ay, ee, ea, oa) for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.1.3.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-f02-l02"]
+    },
+    {
+      "id": "g1-f02-check-07",
+      "prompt": "Write: boat. 'How many vowel letters do you see? How many syllables does boat have? Why?'",
+      "lookFor": "Two vowel letters (o and a), one syllable, because the o and a make one vowel sound together.",
+      "ifNotYet": "Revisit g1-f02-l03. Sort word cards into one-syllable and two-syllable piles, putting vowel team words (rain, feet, boat) in the mix, for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.1.3.d"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-f02-l03"]
+    },
+    {
+      "id": "g1-f02-check-08",
+      "prompt": "Write: 'Mom picked a plum. Then Jen was eating it.' 'Read these sentences to me. Which words have an ending?'",
+      "lookFor": "Reads both sentences and names picked (-ed) and eating (-ing).",
+      "ifNotYet": "Revisit g1-f02-l05. Read two short sentences a day with an ending in each, covering the ending with a finger first to find the base word, for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.1.3.f"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-f02-l05"]
+    },
+    {
+      "id": "g1-f02-check-09",
+      "prompt": "Write in a column: have, come, there. 'Read these words to me. Point to the tricky part of one.'",
+      "lookFor": "Reads all three and points to a tricky part, such as the e in have that does not make the a long, or the o in come that says /u/.",
+      "ifNotYet": "Revisit g1-f02-l06. Make heart cards for the tricky words, drawing a heart over the tricky part, and read them each morning for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.1.3.g"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-f02-l06"]
+    },
+    {
+      "id": "g1-f02-check-10",
+      "prompt": "Write in a column: picnic, cupcake, insect. 'Draw a line where each word splits, then read it.'",
+      "lookFor": "pic | nic, cup | cake, in | sect, and each word read as a whole.",
+      "ifNotYet": "Revisit g1-f02-l04. Play Split and read, cutting word cards between the two middle consonants, for about a week, then redo this standard's items on a new day.",
+      "standards": ["RF.1.3.e"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g1-f02-l04"]
+    },
+    {
+      "id": "g1-f02-check-m1",
+      "prompt": "Write: 'The goat is eating, and the cat jumped.' 'Read this sentence to me.'",
+      "lookFor": "Every word read correctly: goat and eating with long vowels from their vowel teams, and the endings -ing and -ed read.",
+      "ifNotYet": "Revisit g1-f02-l02 and g1-f02-l05. Write a short sentence a day with a vowel team word and an ending, such as The seal rested or The toad jumps. Your child finds the team and the ending first, then reads. Play for about a week, then try the mixed item again on a new day.",
+      "standards": ["RF.1.3.c", "RF.1.3.f"],
+      "lessons": ["g1-f02-l02", "g1-f02-l05"]
+    },
+    {
+      "id": "g1-f02-check-m2",
+      "prompt": "Write: 'One rabbit was in the basket.' 'Read this sentence to me. Then tell me how many syllables are in basket.'",
+      "lookFor": "Reads the sentence, with one and was read as tricky words and rabbit and basket read in parts, and says basket has two syllables.",
+      "ifNotYet": "Revisit g1-f02-l04 and g1-f02-l06. Read the story The Red Kite a little each day, and stop at each two-syllable word to split it and count its vowel sounds. Play for about a week, then try the mixed item again on a new day.",
+      "standards": ["RF.1.3.g", "RF.1.3.e", "RF.1.3.d"],
+      "lessons": ["g1-f02-l06", "g1-f02-l04", "g1-f02-l03"]
+    }
+  ]
+}

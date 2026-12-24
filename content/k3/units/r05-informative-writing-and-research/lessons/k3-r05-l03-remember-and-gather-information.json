@@ -1,0 +1,204 @@
+{
+  "id": "k3-r05-l03",
+  "order": 3,
+  "title": "Remember and gather information",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 18,
+  "standards": ["W.K.8"],
+  "objective": "Your child answers a research question two ways: by recalling what they have seen themselves (birds at the window, a nest in a tree) and by gathering facts from a second short nonfiction text. With your support they sort the facts onto the research organizer by drawing, saying and writing first letters, and note where each fact came from ('our eyes' or 'the book'). Then they retell the facts from the organizer without the book.",
+  "objectiveChild": "I can remember what I saw and find facts in a book to answer a question.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Shared research organizer (2 new copies, plus the 2 from lesson 2)",
+    "The Bird Wonder Chart",
+    "Two shoebox lids or trays",
+    "Two cards, one with a tree and one with an egg drawn on it",
+    "Sticky notes",
+    "Crayons and a pencil",
+    "10 index cards or paper slips for the question cards",
+    "Two paper cups",
+    "20 dried beans",
+    "For the nest: twigs, dry grass, leaves and yarn bits",
+    "A clothespin",
+    "A small bowl",
+    "A few beads or small pebbles",
+    "Optional: Mama Built a Little Nest by Jennifer Ward or An Egg Is Quiet by Dianna Hutts Aston (library)"
+  ],
+  "manipulatives": ["k3-pr-research-organizer", "k3-pr-question-word-cards"],
+  "vocabulary": [
+    {"word": "nest", "meaning": "A home a bird builds for its eggs and babies."},
+    {"word": "hatch", "meaning": "To come out of an egg."},
+    {"word": "gather", "meaning": "To collect things and put them together."},
+    {"word": "remember", "meaning": "To bring back something you learned or saw before."}
+  ],
+  "checks": [
+    {
+      "id": "k3-r05-l03-c1",
+      "prompt": "'Tell me one thing you saw a bird do with your own eyes.'",
+      "lookFor": "Any real observation (flying, eating, sitting on a fence).",
+      "ifNotYet": "Reread the nest part only and gather again tomorrow, with two notes at a time. Lesson 4 lets your child use the organizer while they write, so they do not need to remember everything.",
+      "standards": ["W.K.8"],
+      "milestone": "3 of 4 correct, including one fact from their own experience."
+    },
+    {
+      "id": "k3-r05-l03-c2",
+      "prompt": "'Where does a robin build its nest? What is it made of?'",
+      "lookFor": "In a tree or bush; grass and mud (twigs also accepted).",
+      "ifNotYet": "Reread the nest part only and gather again tomorrow, with two notes at a time. Lesson 4 lets your child use the organizer while they write, so they do not need to remember everything.",
+      "standards": ["W.K.8"],
+      "milestone": "3 of 4 correct, including one fact from their own experience."
+    },
+    {
+      "id": "k3-r05-l03-c3",
+      "prompt": "'What happens after the egg cracks?'",
+      "lookFor": "The baby bird comes out (hatches) and the parents feed it.",
+      "ifNotYet": "Reread the nest part only and gather again tomorrow, with two notes at a time. Lesson 4 lets your child use the organizer while they write, so they do not need to remember everything.",
+      "standards": ["W.K.8"],
+      "milestone": "3 of 4 correct, including one fact from their own experience."
+    },
+    {
+      "id": "k3-r05-l03-c4",
+      "prompt": "Point to the organizer. 'Which box tells how baby birds grow?'",
+      "lookFor": "Points to the right box.",
+      "ifNotYet": "Reread the nest part only and gather again tomorrow, with two notes at a time. Lesson 4 lets your child use the organizer while they write, so they do not need to remember everything.",
+      "standards": ["W.K.8"],
+      "milestone": "3 of 4 correct, including one fact from their own experience."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r05-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Nests and Baby Birds: What We Found",
+        "instructions_parent": "Read each item aloud. Your child circles or draws. For the boxes, write the words they tell you on the lines, and let them write any first letters they can. Point out the eye (we saw it) and book (we read it) boxes.",
+        "items": [
+          {
+            "type": "free-text",
+            "text": "Our questions: Where do birds live? How do baby birds grow?"
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "What can a bird use to build a nest? Circle all that it can use.",
+            "pictures": ["leaf", "pizza", "feather", "shoe"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "What comes out of a bird's egg?",
+            "pictures": ["chick", "pup", "cub"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "We saw it: draw a bird or nest you saw with your own eyes.",
+            "lines": 1
+          },
+          {"type": "draw-box", "prompt": "We read it: draw a nest with eggs in a tree.", "lines": 1},
+          {
+            "type": "draw-box",
+            "prompt": "We read it: draw a baby bird. Tell what it needs.",
+            "lines": 2
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-research-organizer", "k3-pr-question-word-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "order",
+        "say": "Put the pictures in order. What happens first?",
+        "items": [
+          {"picture": "egg", "text": "The mother lays eggs in the nest."},
+          {"picture": "chick", "text": "The baby pecks out of the egg."},
+          {"picture": "worm", "text": "The parents bring worms."},
+          {"picture": "bird", "text": "The young bird flies away."}
+        ],
+        "hints": [
+          "What has to happen before there is a baby?",
+          "Which picture shows the very start?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the pictures in order. What happens first?",
+        "items": [
+          {"picture": "leaf", "text": "The bird carries leaves and twigs."},
+          {"picture": "nest", "text": "It makes a cozy cup."},
+          {"picture": "egg", "text": "It lays eggs in the nest."}
+        ],
+        "hints": [
+          "What has to happen before there is a baby?",
+          "Which picture shows the very start?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the pictures in order. What happens first?",
+        "items": [
+          {"picture": "ear", "text": "We ask a question."},
+          {"picture": "book", "text": "We read a book to find out."},
+          {"picture": "pencil", "text": "We write what we found."}
+        ],
+        "hints": [
+          "What has to happen before there is a baby?",
+          "Which picture shows the very start?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Can a bird use it to build a nest? Sort the pictures.",
+        "bins": [{"text": "Birds use it for nests"}, {"text": "Birds do not use it"}],
+        "items": [
+          {"picture": "leaf", "bin": 0},
+          {"picture": "feather", "bin": 0},
+          {"picture": "yarn", "bin": 0},
+          {"picture": "pizza", "bin": 1},
+          {"picture": "phone", "bin": 1},
+          {"picture": "shoe", "bin": 1}
+        ],
+        "hints": [
+          "Could a bird carry it in its beak?",
+          "Is it soft or small, like grass and twigs?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Remember Nests, Eggs and Baby Birds. Tap the answer. Where does a woodpecker make its nest?",
+        "options": [{"picture": "tree"}, {"picture": "lake"}, {"picture": "house"}],
+        "answer": 0,
+        "hints": ["Think about the nest book. What did it say?", "Which picture shows that place?"]
+      },
+      {
+        "type": "choose",
+        "say": "What is a baby bird called?",
+        "options": [{"picture": "pup"}, {"picture": "chick"}, {"picture": "cub"}],
+        "answer": 1,
+        "hints": ["Think about the nest book. What did it say?", "Which picture shows that place?"]
+      },
+      {
+        "type": "choose",
+        "say": "What do the parents bring to the babies?",
+        "options": [{"picture": "cake"}, {"picture": "apple"}, {"picture": "worm"}],
+        "answer": 2,
+        "hints": ["Think about the nest book. What did it say?", "Which picture shows that place?"]
+      },
+      {
+        "type": "choose",
+        "say": "What color are robin eggs?",
+        "options": [{"text": "sky blue"}, {"text": "red"}, {"text": "black"}],
+        "answer": 0,
+        "hints": ["Think about the nest book. What did it say?", "Which picture shows that place?"]
+      },
+      {"type": "say-aloud", "say": "Remember and tell! Tell how a bird builds a nest."},
+      {"type": "say-aloud", "say": "Tell how a baby bird grows. Start with the egg."},
+      {"type": "say-aloud", "say": "Tell about a bird you saw with your own eyes."},
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Build a nest: Outside or on a tray, your child tries to build a nest using only the clothespin as a 'beak' (no hands!). Then they may use their hands to finish it in the bowl. Talk: 'Was it hard with just a beak? Birds are amazing builders.' Put a few small round stones or beads in as eggs."
+      }
+    ]
+  }
+}

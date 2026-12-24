@@ -1,0 +1,137 @@
+{
+  "id": "k2-u08-l09",
+  "order": 9,
+  "title": "Tell Me More: Make Something and Add to It",
+  "strand": "literacy",
+  "domain": "writing",
+  "standards": ["W.K.5", "SL.K.5", "SL.K.4"],
+  "skills": ["wr-add-details", "wr-dictate", "sl-describe", "sl-add-visuals"],
+  "foundations": ["ELOF P-LIT 6", "ELOF P-LC 5", "CA PLF Writing 1.2"],
+  "objective": "I can make something to show what I think about a story or something I did: a picture, a play or a rhyme. When someone asks me a question about it, I can add more to make it better.",
+  "durationMin": 20,
+  "sessions": 3,
+  "materials": [
+    "a picture book your child knows well (the book of the week)",
+    "a simple drawing of your own (a house or a tree)",
+    "paper and crayons",
+    "a pencil for you",
+    "your child's book from k2-u08-l04 or any earlier drawing with dictated words",
+    "2 or 3 small sticky notes"
+  ],
+  "manipulatives": ["handwriting-paper", "story-cards"],
+  "vocabulary": [
+    "add / add more",
+    "detail",
+    "question",
+    "tell me more",
+    "act it out",
+    "rhyme",
+    "better",
+    "author / illustrator"
+  ],
+  "review": ["k2-u08-l04", "k2-u04-l09", "k2-u06-l04"],
+  "checks": [
+    {
+      "id": "k2-u08-l09-check",
+      "prompt": "After a book read aloud or an outing, say: \"Make something about it. You can draw it, act it out or make up a rhyme.\" Then: \"Tell me about it.\" Ask one question about it. Say: \"Can you add that?\" Then: \"What did you add?\"",
+      "lookFor": "Makes a picture, an act-out or a rhyme that fits the book or the outing and tells about it, then adds a detail that answers your question and can say what was added.",
+      "ifNotYet": "Almost: Makes something that fits but needs a choice of two to start or to decide what to add, or adds something that doesn't quite answer the question.\nNot yet: Makes something that doesn't connect to the book or the outing, or doesn't add anything, even with a choice of two.",
+      "standards": ["W.K.5", "SL.K.5"],
+      "ifEasy": "Two questions, two details. Ask two questions in a row and your child adds both.",
+      "milestone": "Makes a response to a book or something they did (a drawing, acting it out or a made-up rhyme), then after one friendly question adds a matching detail and can say what was added, on 2 different days with 2 different pieces of work."
+    }
+  ],
+  "printablePdfs": ["printables/u08/k2-u08-l09.pdf"],
+  "printableSpec": {
+    "page_title": "Tell Me More",
+    "instructions_for_parent": "Read each line aloud. For each box, your child draws a picture first. Then you ask the question on the line, your child adds the answer to the picture, and you write your child's words.",
+    "sections": [
+      {"type": "text", "text": "Questions help me add more."},
+      {
+        "type": "draw_box",
+        "prompt": "Draw a house. Then: Who lives in the house? Add them!",
+        "lines": 1
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Draw a tree. Then: What lives in the tree? Add it!",
+        "lines": 1
+      },
+      {
+        "type": "picture_choice_row",
+        "prompt": "Pip drew a tree. A friend asked: What lives in the tree? Circle the things Pip could add.",
+        "pictures": ["bird", "fish", "nest"],
+        "answer": ["bird", "nest"]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "After a story, you can make something about it: a picture, a play or a rhyme. Then you can add more to make it even better.",
+        "show": {"picture": "crayon"}
+      },
+      {
+        "type": "story",
+        "say": "",
+        "pages": [
+          {"say": "Pip's grown-up read a story about a cat in a little house.", "picture": "cat"},
+          {"say": "Pip drew the house from the story.", "picture": "house"},
+          {"say": "Pip's friend asked, Who lives in the house?", "picture": "kid"},
+          {"say": "Pip added a cat in the window!", "picture": "cat"},
+          {"say": "Pip's friend asked, What is in the sky?", "picture": "kid"},
+          {"say": "Pip added a big sun. Now the picture tells more!", "picture": "sun"}
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Pip's friend asked who lives in the house. What did Pip add?",
+        "hints": ["Which pet says meow?"],
+        "options": [{"picture": "cat"}, {"picture": "dog"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Then the friend asked what is in the sky. What did Pip add?",
+        "options": [{"picture": "tree"}, {"picture": "sun"}, {"picture": "car"}],
+        "answer": 1
+      },
+      {
+        "type": "order",
+        "say": "Show how Pip's picture grew. First the house, then the cat, then the sun.",
+        "items": [
+          {"picture": "house", "text": "a house"},
+          {"picture": "cat", "text": "a cat"},
+          {"picture": "sun", "text": "a sun"}
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Pip drew a tree. A friend asked, What lives in the tree? What could Pip add?",
+        "options": [{"picture": "bird"}, {"picture": "fish"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Pip drew the sea. A friend asked, What swims in the sea? What could Pip add?",
+        "options": [{"picture": "bed"}, {"picture": "cow"}, {"picture": "fish"}],
+        "answer": 2
+      },
+      {
+        "type": "choose",
+        "say": "Pip made up a rhyme about the story. The cat sat on a ... Which word rhymes with cat?",
+        "hints": ["Say them: cat, hat. Cat, dog. Which two sound the same at the end?"],
+        "options": [{"picture": "hat"}, {"picture": "dog"}],
+        "answer": 0
+      },
+      {
+        "type": "say-aloud",
+        "say": "Think of a story you love. Draw it, act it out, or make up a rhyme about it. Then ask your grown-up to ask you a question, and add one more thing!",
+        "parentCard": "Ask one friendly question: Who is there? What is it doing? Then let your child add the answer to the picture, the play or the rhyme."
+      },
+      {"type": "done", "say": "You added more to make your work better. That's what writers do!"}
+    ]
+  }
+}

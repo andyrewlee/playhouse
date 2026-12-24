@@ -1,0 +1,78 @@
+{
+  "id": "g7-s01",
+  "number": 60,
+  "title": "Cells",
+  "theme": "What is life made of? Look for cells with a drop of water and a phone, prove that yeast is alive, build a cell you can take apart, and find out what happens when one part stops.",
+  "lessons": ["g7-s01-l01", "g7-s01-l02", "g7-s01-l03", "g7-s01-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g7-s01-check-01",
+      "prompt": "Put a lettuce leaf, a coin and a wooden pencil on the table. Say: 'Which are made of cells, or were? What would you do to convince someone who doesn't believe you?'",
+      "lookFor": "The leaf is, and the pencil's wood was. The coin isn't. Look closely for repeated parts with edges, compare with something never alive, and check more than one example.",
+      "ifNotYet": "Revisit g7-s01-l01. Look at one new kitchen thing a day with the drop lens or a magnifying glass, and ask 'Cells or no cells? What's your evidence?'",
+      "standards": ["MS-LS1-1"],
+      "lessons": ["g7-s01-l01"]
+    },
+    {
+      "id": "g7-s01-check-02",
+      "prompt": "Say: 'Cup A has yeast, warm water and sugar. Cup B has yeast and warm water. After 30 minutes A has 6 cm of foam and B has none. What does this tell you? What doesn't it tell you?'",
+      "lookFor": "Yeast uses sugar as food and gives off gas, which fits with its being alive. It doesn't show whether it needs warmth, or whether other foods would work, because those weren't tested.",
+      "ifNotYet": "Revisit g7-s01-l02. Run two bottles again, changing something new, such as temperature, and have your child say what is different and what is the same.",
+      "standards": ["MS-LS1-1"],
+      "lessons": ["g7-s01-l02"]
+    },
+    {
+      "id": "g7-s01-check-03",
+      "prompt": "Say: 'Draw a plant cell and an animal cell. Label the nucleus, membrane, mitochondria, chloroplasts and wall where they belong, and tell me what each does.'",
+      "lookFor": "Nucleus, membrane and mitochondria in both. Chloroplasts and wall only in the plant. All five jobs right.",
+      "ifNotYet": "Revisit g7-s01-l03. Build the bag model from memory, then take out what an animal cell doesn't have.",
+      "standards": ["MS-LS1-2"],
+      "lessons": ["g7-s01-l03"]
+    },
+    {
+      "id": "g7-s01-check-04",
+      "prompt": "Say: 'The mitochondria in a cell stop working. The rest of the cell is fine. Tell me the chain of what happens.'",
+      "lookFor": "No energy, so the ribosomes can't link pieces, so no new proteins, so the cell can't do its job or repair itself.",
+      "ifNotYet": "Revisit g7-s01-l04. Run one breakdown of the paper cell a day and explain it backward, from the missing protein to the broken part.",
+      "standards": ["MS-LS1-2"],
+      "lessons": ["g7-s01-l04"]
+    },
+    {
+      "id": "g7-s01-check-05",
+      "prompt": "Say: 'One bacterium can live alone. One of your blood cells can't. Are they both alive? Why can only one manage alone?'",
+      "lookFor": "Both are alive. The bacterium does every job itself. The blood cell is specialized and depends on the rest of the body.",
+      "ifNotYet": "Revisit g7-s01-l02. Play Hermits and Cities, and name the body job behind each roll.",
+      "standards": ["MS-LS1-1"],
+      "lessons": ["g7-s01-l02"]
+    },
+    {
+      "id": "g7-s01-check-06",
+      "prompt": "Say: 'A carrot goes rubbery in the fridge. I put it in cold water and by evening it snaps again. Explain what happened inside its cells.'",
+      "lookFor": "It had lost water. Water moved in through the membranes and filled the vacuoles, which press on the walls and make the cells firm.",
+      "ifNotYet": "Revisit g7-s01-l03. Do it with a real carrot, and draw one cell before and after with arrows for the water.",
+      "standards": ["MS-LS1-2"],
+      "lessons": ["g7-s01-l03"]
+    },
+    {
+      "id": "g7-s01-check-m1",
+      "prompt": "Say: 'You find a green smear on a wet wall. Under a microscope it's thousands of separate round green dots, each with an edge. Make a claim about what it is, and tell me what one dot can do by itself and which parts it must have.'",
+      "lookFor": "Probably single-celled living things that make their own food. Each dot is a whole living thing, with a membrane, instructions (DNA), something green that catches light, and a way to get energy from sugar.",
+      "ifNotYet": "Revisit g7-s01-l02 and g7-s01-l03. Ask 'What must every living thing do?' and then 'Which part does that job?' for a yeast cell and a leaf cell.",
+      "standards": ["MS-LS1-1", "MS-LS1-2"],
+      "lessons": ["g7-s01-l02", "g7-s01-l03"]
+    },
+    {
+      "id": "g7-s01-check-m2",
+      "prompt": "Say: 'Someone tells you, \"A cell is just a tiny bag of water.\" Use evidence from this unit to change their mind.'",
+      "lookFor": "Uses at least two pieces of evidence: yeast feeding and giving off gas, the membrane controlling water in the potato, parts with different jobs that depend on each other, or proteins built from a recipe.",
+      "ifNotYet": "Go back to your child's written paragraphs from the four lessons. Have them pick the strongest piece of evidence from each and say why it's strong.",
+      "standards": ["MS-LS1-1", "MS-LS1-2"],
+      "lessons": ["g7-s01-l01", "g7-s01-l04"]
+    }
+  ]
+}

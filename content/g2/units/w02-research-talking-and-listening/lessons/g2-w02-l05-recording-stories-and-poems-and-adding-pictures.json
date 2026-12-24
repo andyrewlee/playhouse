@@ -1,0 +1,155 @@
+{
+  "id": "g2-w02-l05",
+  "order": 5,
+  "title": "Recording stories and poems, and adding pictures",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["SL.2.5", "SL.2.4"],
+  "objective": "With you running the device, your child makes an audio recording of a poem and a short story: practicing first, reading in a clear, audible voice, listening back and recording again to make it better. Your child also adds drawings to a story or a recount of an experience when a picture helps show an idea, a thought or a feeling, and keeps recordings private by sharing them only through a grown-up.",
+  "objectiveChild": "I can record a poem or story in a clear voice, listen and make it better, and add drawings that show my ideas and feelings.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The poem Puddle Day and the story Nora and the Night Sounds in this lesson, copied or printed",
+    "A phone or tablet with a voice recorder, held by you",
+    "Your child's recount plan from lesson 4",
+    "Paper folded into a 4-page booklet",
+    "Crayons or colored pencils",
+    "A pencil",
+    "A stuffed animal",
+    "6 paper slips for the mood game"
+  ],
+  "vocabulary": [
+    {"word": "audio recording", "meaning": "Sounds saved on a phone, tablet or computer so you can play them again."},
+    {"word": "expression", "meaning": "Changing your voice to show feelings, like excited, quiet or scared."},
+    {"word": "rehearse", "meaning": "To practice before the real thing."},
+    {"word": "visual", "meaning": "Something you look at, like a drawing, a photo or a map."},
+    {"word": "private", "meaning": "Kept to yourself and the people you trust, not shared with strangers."}
+  ],
+  "prerequisites": ["g2-w02-l04"],
+  "checks": [
+    {
+      "id": "g2-w02-l05-c1",
+      "prompt": "Say: 'Let's make a recording of Puddle Day for Grandma. Practice it, then I'll start the recorder. After, we'll listen and decide if we want to record it again.'",
+      "lookFor": "Your child rehearses, reads the poem in a clear voice everyone can hear, with a pause at the end of each line and some expression, listens back and names one thing to improve, then records a better version.",
+      "ifNotYet": "Record only one verse at a time. Before recording, practice the verse twice, once to a stuffed animal across the room.",
+      "standards": ["SL.2.5"],
+      "milestone": "Makes an audio recording of a poem, listens back and improves it."
+    },
+    {
+      "id": "g2-w02-l05-c2",
+      "prompt": "Take your child's recount from lesson 4. Say: 'Add drawings to your recount where a picture would help show what happened or how you felt. Then tell it to me with the pictures.'",
+      "lookFor": "One to three drawings placed where they help, at least one that shows a feeling or a thought (a laughing face, a thought bubble), and your child points to the drawings while telling and explains how one helps.",
+      "ifNotYet": "Ask about one moment: 'How did you feel right then? How could a drawing show that?' Draw one picture together first.",
+      "standards": ["SL.2.5"],
+      "milestone": "Adds drawings to a recount where they help show ideas, thoughts and feelings."
+    },
+    {
+      "id": "g2-w02-l05-c3",
+      "prompt": "Say: 'Tell me a short story for a recording, such as Nora and the Night Sounds in your own words, or a story you know well.'",
+      "lookFor": "A beginning, a middle and an end in order, describing details, and sentences that connect, in a voice that is clear on the recording.",
+      "ifNotYet": "Plan on the recount hand from lesson 4 first, then record one part at a time.",
+      "standards": ["SL.2.4"],
+      "milestone": "Tells a story audibly in coherent sentences with describing details."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-w02-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Recording stories and poems, and adding pictures",
+        "instructions_parent": "Do items 1 to 5 out loud, with the poem and story printed here. Items 6 to 8 use the recorder and the drawing box at the end.",
+        "items": [
+          {"type": "info", "title": "Puddle Day", "text": "Gray clouds rumble, rain comes down,\nDrip and drop all over town.\nBoots go on, the door swings wide,\nPuddle day! I run outside.\n\nSplash! A puddle, big and brown,\nI jump up high and land back down.\nMud on my boots and on my knees,\nRain on my nose and in the trees.\n\nThen the sun peeks through the gray,\nThe puddles start to shrink away.\nI hang my boots up by the door.\nTomorrow, please, rain just once more!"},
+          {"type": "passage", "part": "Nora and the Night Sounds"},
+          {"type": "oral", "text": "Say the four recording steps in order."},
+          {"type": "oral", "text": "What does rehearse mean? Why do performers do it?"},
+          {"type": "oral", "text": "In Puddle Day, which words would you read in a big, excited voice?"},
+          {"type": "oral", "text": "Listen to yesterday's recording. Name one thing that went well and one thing to fix."},
+          {"type": "oral", "text": "Your cousin Amara wants a recording of your poem. Is it OK to say your home address in it? Why or why not?"},
+          {"type": "oral", "text": "Rehearse Nora and the Night Sounds, then record it. Use a whisper for \"What is that?\" and a happy voice for \"Goodnight, tree.\""},
+          {"type": "problem", "text": "Draw a picture for the story that shows how Nora felt when she heard the tapping, and one that shows how she felt at the end.", "answer": "space", "space": 2.0},
+          {"type": "oral", "text": "Tell the story to someone in your family, showing your pictures."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "parentIntro": "Play after recording the poem together. Your child practices the recording steps, fixes a recording, chooses pictures that help a story and keeps private things private.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "To make a great recording: practice, record, listen and fix.",
+        "show": {"text": "Practice. Record. Listen. Fix."}
+      },
+      {
+        "type": "order",
+        "say": "Put the recording steps in order.",
+        "items": [
+          {"text": "Practice reading the poem out loud."},
+          {"text": "Ask a grown-up to start the recorder."},
+          {"text": "Read the poem in a clear voice."},
+          {"text": "Listen back and decide what to fix."}
+        ],
+        "hints": [
+          "What do you do before the recorder is on?",
+          "You can only listen back after you record. What comes last?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You listen to your recording. You read the last line so fast it was hard to hear. What should you do?",
+        "options": [{"text": "Post it online for everyone right away."}, {"text": "Record it again, a little slower."}, {"text": "Delete the poem and never read it again."}],
+        "answer": 1,
+        "hints": [
+          "The problem was that it was too fast. How can you fix that?",
+          "Which choice makes the recording better?"
+        ],
+        "praise": "Yes. Listening back and trying again makes your recording better."
+      },
+      {
+        "type": "choose",
+        "say": "The poem says, 'Splash! A puddle, big and brown.' How should you read the word Splash?",
+        "options": [{"text": "In a big, excited voice"}, {"text": "In a tiny, sleepy whisper"}, {"text": "Skip it."}],
+        "answer": 0,
+        "hints": [
+          "How does jumping in a puddle feel?",
+          "The word has an exclamation mark. What kind of voice goes with it?"
+        ],
+        "praise": "Yes. Your voice shows the fun of the splash."
+      },
+      {
+        "type": "choose",
+        "say": "Leo's recount says a goat nibbled his sleeve and he laughed so hard he snorted. Which drawing would help listeners most?",
+        "options": [{"text": "A car in a parking lot"}, {"text": "A blank page"}, {"text": "Leo laughing while a goat nibbles his sleeve"}],
+        "answer": 2,
+        "hints": [
+          "The best drawing shows the most important moment and the feeling.",
+          "Which drawing shows the goat and how Leo felt?"
+        ],
+        "praise": "Right. That drawing shows what happened and how it felt."
+      },
+      {
+        "type": "sort",
+        "say": "You are making a recording for Grandma. Sort them. What is OK to say, and what stays private?",
+        "bins": [{"text": "OK to say"}, {"text": "Keep private"}],
+        "items": [
+          {"text": "Your first name", "bin": 0},
+          {"text": "Your home address", "bin": 1},
+          {"text": "The title of the poem", "bin": 0},
+          {"text": "The name of your school", "bin": 1}
+        ],
+        "hints": [
+          "Private things could help a stranger find you.",
+          "Where you live and where you go to school stay private."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You recorded a poem and added pictures that show your ideas!",
+        "offscreen": "With a grown-up, record a goodnight story for someone in your family."
+      }
+    ]
+  }
+}

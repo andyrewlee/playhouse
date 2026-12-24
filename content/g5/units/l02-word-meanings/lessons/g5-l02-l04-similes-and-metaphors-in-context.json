@@ -1,0 +1,154 @@
+{
+  "id": "g5-l02-l04",
+  "order": 4,
+  "title": "Similes and metaphors in context",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.5.5.a"],
+  "objective": "Your child interprets figurative language in context. For a simile or a metaphor they ask three questions: what two things are compared, what they share, and what the comparison means in this sentence. They see that the same comparison can mean different things in different places (Dad was a rock; the bread was a rock), follow an extended metaphor across several sentences, and explain personification as another kind of figurative language.",
+  "objectiveChild": "I can explain what a simile or a metaphor means in the sentence where I find it.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Index cards",
+    "A marker",
+    "A bag",
+    "A rock",
+    "A dry sponge",
+    "An ice cube in a cup",
+    "A spoon or small mirror",
+    "A feather",
+    "Sticky notes",
+    "Two highlighters in different colors",
+    "Paper folded in half for drawing",
+    "Crayons or colored pencils",
+    "A jar",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "figurative language", "meaning": "Words that mean something more than or different from what they say, to create a picture or a feeling."},
+    {"word": "simile", "meaning": "A comparison of two different things using like or as: as quiet as a mouse."},
+    {"word": "metaphor", "meaning": "A comparison that says one thing is another, without like or as: the snow was a white blanket."},
+    {"word": "extended metaphor", "meaning": "A metaphor that keeps going for several sentences or lines, adding more ways the two things are alike."},
+    {"word": "personification", "meaning": "Giving human actions or feelings to something that isn't human: the floorboards groaned."},
+    {"word": "interpret", "meaning": "To explain what something means."}
+  ],
+  "prerequisites": ["g5-l02-l03", "g5-r01-l04"],
+  "checks": [
+    {
+      "id": "g5-l02-l04-c1",
+      "prompt": "Say: 'When Grandpa was in the hospital, Mom was a rock for all of us. What two things are compared? What do they share? What does it mean here?'",
+      "lookFor": "Mom and a rock; both are strong and steady, so Mom stayed strong and dependable and the family could count on her.",
+      "ifNotYet": "Ask the three questions one at a time and wait after each. Then ask, 'What is a rock like? Which of those things would help a family when someone is sick?'",
+      "standards": ["L.5.5.a"],
+      "milestone": "Secure: all three questions answered with a meaning that fits the context, with no hint."
+    },
+    {
+      "id": "g5-l02-l04-c2",
+      "prompt": "Say: 'The cookies were left in the oven too long, and now they were rocks. What does rocks mean here? Why is it different from Mom was a rock?'",
+      "lookFor": "The cookies were very hard. The comparison picks a different shared quality, hardness instead of steadiness, because the context is about food, not a person.",
+      "ifNotYet": "List three things a rock is (hard, strong, heavy, steady) and ask, 'Which of these would be true about burnt cookies?' Then compare with the Mom sentence.",
+      "standards": ["L.5.5.a"],
+      "milestone": "Secure: the meaning and why the context changes it, with no hint."
+    },
+    {
+      "id": "g5-l02-l04-c3",
+      "prompt": "Say: 'The wind howled all night and rattled the windows, trying to get in. What kind of figurative language is this? What is really happening?'",
+      "lookFor": "Personification: the wind is given actions of a person or animal. Really, a strong wind made a loud, high sound and shook the windows.",
+      "ifNotYet": "Ask, 'Can wind really try to do something? Who usually howls or tries to get in?' Then have your child say what the wind is really doing in plain words.",
+      "standards": ["L.5.5.a"],
+      "milestone": "Secure: personification named and the real meaning explained, with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-l02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Similes and metaphors in context",
+        "instructions_parent": "Read each sentence aloud with your child. On the line they write simile, metaphor or personification and what it means in that sentence. For problem 10 they write their own.",
+        "items": [
+          {"type": "problem", "text": "The lake was a mirror at sunrise, and we could see every tree on the far shore in it.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Nia's little cousin is a sponge when it comes to dinosaur facts.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The sprinter shot out of the blocks like a rocket.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The old car coughed and sputtered before it finally started.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The ice on the sidewalk was glass, and two people slipped on the way to the bus.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "After the storm passed, the bay was glass, and the sailboats barely moved.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Ines's year has been a roller coaster: up one week, down the next.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The library was Kai's treasure chest. Every shelf hid gold, and he filled his backpack with jewels to take home.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Sofia's words were as sharp as a knife, and Arjun looked hurt.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a simile that shows a room is cold and a metaphor that shows a friend is helpful.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To interpret a simile or a metaphor, ask three questions. What two things are compared? What do they share? What does that mean here?", "show": {"text": "1. What is compared? 2. What do they share? 3. What does it mean here?"}},
+      {
+        "type": "choose",
+        "say": "After the argument, Jada's voice was ice when she said hello. What does the metaphor mean?",
+        "options": [{"text": "she was shivering"}, {"text": "her voice was cold and unfriendly"}, {"text": "she had a sore throat"}],
+        "answer": 1,
+        "hints": ["What is compared to ice?", "There was just an argument. How might Jada sound when she says hello?"],
+        "praise": "Yes. Ice is cold, and after an argument her voice felt cold and unfriendly."
+      },
+      {
+        "type": "choose",
+        "say": "When Grandpa got sick, Dad was a rock for the whole family. What does a rock mean here?",
+        "options": [{"text": "strong and dependable"}, {"text": "hard to talk to"}, {"text": "heavy and slow"}],
+        "answer": 0,
+        "hints": ["What does a family need when someone is sick?", "A rock stays steady and doesn't break. How would that help the family?"],
+        "praise": "Right. In this context, a rock means someone strong you can count on."
+      },
+      {
+        "type": "choose",
+        "say": "The bread had been left out on the counter for a week, and it was a rock. What does a rock mean here?",
+        "options": [{"text": "strong and dependable"}, {"text": "gray and round"}, {"text": "very hard"}],
+        "answer": 2,
+        "hints": ["What happens to bread that is left out for a week?", "Old bread dries out. Which thing about a rock fits dry, old bread?"],
+        "praise": "Yes. Same metaphor, new context, new meaning. The bread was very hard."
+      },
+      {
+        "type": "sort",
+        "say": "Is it a simile, a metaphor, or not figurative at all? Sort each sentence.",
+        "bins": [{"text": "Simile"}, {"text": "Metaphor"}, {"text": "Not figurative"}],
+        "items": [
+          {"text": "The runners poured out of the gate like water from a broken dam.", "bin": 0},
+          {"text": "He was as quiet as a mouse during the movie.", "bin": 0},
+          {"text": "The snow was a white blanket over the sleeping town.", "bin": 1},
+          {"text": "The math test was a mountain I had to climb.", "bin": 1},
+          {"text": "My cat looks like my neighbor's cat.", "bin": 2},
+          {"text": "I like pancakes with syrup.", "bin": 2}
+        ],
+        "hints": ["A simile uses like or as to compare two different things. A metaphor says one thing is another.", "Two cats are the same kind of thing, and like in pancakes means enjoy. Are those real comparisons of different things?"],
+        "praise": "Great sorting. Like doesn't always make a simile. You checked the meaning."
+      },
+      {
+        "type": "choose",
+        "say": "Read: Our classroom was a beehive before the science fair. Students buzzed from table to table, and every desk hummed with work. What does this extended metaphor show?",
+        "options": [{"text": "there were bugs in the room"}, {"text": "the room was busy and full of activity"}, {"text": "the room was quiet and calm"}],
+        "answer": 1,
+        "hints": ["The classroom is a beehive, students buzzed, desks hummed. What are bees in a hive like?", "Bees in a hive are always moving and working. What does that say about the classroom?"],
+        "praise": "Right. The metaphor kept going for three ideas, all showing a busy room."
+      },
+      {
+        "type": "choose",
+        "say": "The old floorboards groaned as we tiptoed up the stairs. What do the floorboards really do?",
+        "options": [{"text": "make a creaking sound under our weight"}, {"text": "feel tired and sore"}, {"text": "break apart"}],
+        "answer": 0,
+        "hints": ["Can floorboards really feel or groan like a person?", "When you step on old wood, what sound does it make?"],
+        "praise": "Yes. That's personification. The boards creaked, like a person groaning."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence uses a simile to show that someone is nervous?",
+        "options": [{"text": "Ava played the drum in the school band."}, {"text": "Ava was as tall as her older brother."}, {"text": "Ava's heart pounded like a drum before her solo."}],
+        "answer": 2,
+        "hints": ["Which sentence compares two different things with like or as?", "Ava being as tall as her brother compares two people. Which sentence compares a heart to something different, and why would a heart pound?"],
+        "praise": "Right. A heart pounding like a drum shows how nervous Ava felt."
+      },
+      {"type": "done", "say": "You interpreted similes and metaphors by thinking about where they appear!", "offscreen": "Find one simile or metaphor in a book, a song or a show today. Your child asks the three questions and explains what it means there."}
+    ]
+  }
+}

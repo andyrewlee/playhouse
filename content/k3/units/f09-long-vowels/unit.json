@@ -1,0 +1,124 @@
+{
+  "id": "k3-f09",
+  "number": 19,
+  "title": "Long Vowels",
+  "theme": "Phonics and Word Reading",
+  "weeks": [26, 27, 28, 29],
+  "lessons": ["k3-f09-l01", "k3-f09-l02", "k3-f09-l03", "k3-f09-l04", "k3-f09-l05", "k3-f09-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "k3-f09-check-01",
+      "prompt": "Show the word cards one at a time. 'Read this word. You can say the sounds and then say it fast.'",
+      "lookFor": "cake, kite, bone, cube.",
+      "ifNotYet": "Revisit k3-f09-l01, k3-f09-l02, k3-f09-l03, k3-f09-l04, k3-f01-l03, k3-f03-l01, k3-f03-l02, k3-f03-l06, k3-f04-l01, k3-f04-l02, k3-f04-l06, k3-f05-l01, k3-f05-l02, k3-f05-l06, k3-f06-l01, k3-f06-l02, k3-f06-l06, k3-f07-l01, k3-f07-l02, k3-f07-l06, k3-f08-l01. Play: Build and read words with letter tiles (k3-pr-letter-tiles), vowels in red; change only the vowel. Read word cards (k3-pr-word-cards) for the vowel that's wobbly, then match them to picture cards. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.3.b"],
+      "milestone": "Secure (mastered): 5 or more of 6 points, with no item at 0 (about 80%). Developing: 3 to 4 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-f09-l01", "k3-f09-l02", "k3-f09-l03", "k3-f09-l04"]
+    },
+    {
+      "id": "k3-f09-check-04",
+      "prompt": "Show pairs: cap / cape, kit / kite, hop / hope. 'Read each pair. What changed?'",
+      "lookFor": "cap, cape; kit, kite; hop, hope; the e makes the vowel say its name.",
+      "ifNotYet": "Revisit k3-f09-l02, k3-f09-l03, k3-f09-l04, k3-f04-l02, k3-f05-l02, k3-f06-l02, k3-f07-l02, k3-f08-l03. Play: Word pairs: build cap, then change one tile to make cup; 'What letter changed? What sound?' Sort word cards (k3-pr-word-cards) that differ by one letter (pin, pan, pen). Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.3.d"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f09-l02", "k3-f09-l03", "k3-f09-l04"]
+    },
+    {
+      "id": "k3-f09-check-06",
+      "prompt": "Show the sight word cards one at a time, quickly. 'Read these snap words as fast as you can!'",
+      "lookFor": "she, they, are, what, play, little, down, was. Note any word they miss or sound out slowly; practice those.",
+      "ifNotYet": "Revisit k3-f09-l05, k3-f03-l03, k3-f04-l03, k3-f05-l03, k3-f06-l03, k3-f07-l03, k3-f08-l05. Play: Sight word cards (k3-pr-sight-word-cards): 3 to 5 cards a day, look, say, spell, say again; play sight word bingo. Find the sight word on a book page; your child reads it every time it shows up. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.3.c"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f09-l05"]
+    },
+    {
+      "id": "k3-f09-check-08",
+      "prompt": "Write 'Jake and Kate ride a bike.' 'Read it.' Then: 'What do they ride?'",
+      "lookFor": "Reads it; 'a bike'.",
+      "ifNotYet": "Revisit k3-f09-l06, k3-f03-l05, k3-f04-l05, k3-f05-l05, k3-f06-l05, k3-f07-l05, k3-f08-l06. Play: Reread the decodable mini-books (k3-pr-decodable-books): first to figure out the words, then again smoothly, then talk about the story. Read the same short page three days in a row; your child reads it to someone new each time. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.4"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f09-l06"]
+    },
+    {
+      "id": "k3-f09-check-02",
+      "prompt": "Show he, be, so, hi, no. 'These vowels say their names. Read them.'",
+      "lookFor": "he, be, so, hi, no.",
+      "ifNotYet": "Revisit k3-f09-l01, k3-f09-l02, k3-f09-l03, k3-f09-l04, k3-f01-l03, k3-f03-l01, k3-f03-l02, k3-f03-l06, k3-f04-l01, k3-f04-l02, k3-f04-l06, k3-f05-l01, k3-f05-l02, k3-f05-l06, k3-f06-l01, k3-f06-l02, k3-f06-l06, k3-f07-l01, k3-f07-l02, k3-f07-l06, k3-f08-l01. Play: Build and read words with letter tiles (k3-pr-letter-tiles), vowels in red; change only the vowel. Read word cards (k3-pr-word-cards) for the vowel that's wobbly, then match them to picture cards. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.3.b"],
+      "milestone": "Secure (mastered): 5 or more of 6 points, with no item at 0 (about 80%). Developing: 3 to 4 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-f09-l01", "k3-f09-l02", "k3-f09-l03", "k3-f09-l04"]
+    },
+    {
+      "id": "k3-f09-check-05",
+      "prompt": "Show tub, tube, pin, pine. 'Read each one and sort them: long vowel or short vowel?'",
+      "lookFor": "Short: tub, pin. Long: tube, pine.",
+      "ifNotYet": "Revisit k3-f09-l02, k3-f09-l03, k3-f09-l04, k3-f04-l02, k3-f05-l02, k3-f06-l02, k3-f07-l02, k3-f08-l03. Play: Word pairs: build cap, then change one tile to make cup; 'What letter changed? What sound?' Sort word cards (k3-pr-word-cards) that differ by one letter (pin, pan, pen). Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.3.d"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f09-l02", "k3-f09-l03", "k3-f09-l04"]
+    },
+    {
+      "id": "k3-f09-check-07",
+      "prompt": "Lay out the cards they, what, are. 'Point to the word ... they.'",
+      "lookFor": "they.",
+      "ifNotYet": "Revisit k3-f09-l05, k3-f03-l03, k3-f04-l03, k3-f05-l03, k3-f06-l03, k3-f07-l03, k3-f08-l05. Play: Sight word cards (k3-pr-sight-word-cards): 3 to 5 cards a day, look, say, spell, say again; play sight word bingo. Find the sight word on a book page; your child reads it every time it shows up. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.3.c"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f09-l05"]
+    },
+    {
+      "id": "k3-f09-check-09",
+      "prompt": "Write 'She made a kite. What is on the kite? A red fox!' 'Read it.' Then: 'What did she make? What is on it?'",
+      "lookFor": "Reads it; 'a kite', 'a red fox'.",
+      "ifNotYet": "Revisit k3-f09-l06, k3-f03-l05, k3-f04-l05, k3-f05-l05, k3-f06-l05, k3-f07-l05, k3-f08-l06. Play: Reread the decodable mini-books (k3-pr-decodable-books): first to figure out the words, then again smoothly, then talk about the story. Read the same short page three days in a row; your child reads it to someone new each time. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.4"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-f09-l06"]
+    },
+    {
+      "id": "k3-f09-check-03",
+      "prompt": "Show cap and cake. 'What sound does the a make in cap? In cake? Why is it different?'",
+      "lookFor": "/a/ in cap; /ā/ (its name) in cake, because of the silent e.",
+      "ifNotYet": "Revisit k3-f09-l01, k3-f09-l02, k3-f09-l03, k3-f09-l04, k3-f01-l03, k3-f03-l01, k3-f03-l02, k3-f03-l06, k3-f04-l01, k3-f04-l02, k3-f04-l06, k3-f05-l01, k3-f05-l02, k3-f05-l06, k3-f06-l01, k3-f06-l02, k3-f06-l06, k3-f07-l01, k3-f07-l02, k3-f07-l06, k3-f08-l01. Play: Build and read words with letter tiles (k3-pr-letter-tiles), vowels in red; change only the vowel. Read word cards (k3-pr-word-cards) for the vowel that's wobbly, then match them to picture cards. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RF.K.3.b"],
+      "milestone": "Secure (mastered): 5 or more of 6 points, with no item at 0 (about 80%). Developing: 3 to 4 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-f09-l01", "k3-f09-l02", "k3-f09-l03", "k3-f09-l04"]
+    },
+    {
+      "id": "k3-f09-check-m1",
+      "prompt": "Write 'She can ride a bike.' 'Read it. Which words have a vowel that says its name?'",
+      "lookFor": "Reads it; ride and bike. Does your child read they by sight and use the silent e in ride and bike?",
+      "ifNotYet": "Revisit k3-f09-l01, k3-f09-l02, k3-f09-l03, k3-f09-l04, k3-f09-l05. Play: Long or short hunt: read a short sentence together and sort its words into long and short vowels. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["RF.K.3.c", "RF.K.3.b"],
+      "lessons": ["k3-f09-l01", "k3-f09-l02", "k3-f09-l03", "k3-f09-l04", "k3-f09-l05"]
+    },
+    {
+      "id": "k3-f09-check-m2",
+      "prompt": "Write 'They hop to the kite.' 'Read it.' Then show the cards kit and kite. 'Which one was in the sentence?'",
+      "lookFor": "Reads it; kite. Can your child say why: the e makes the i say its name?",
+      "ifNotYet": "Revisit k3-f09-l02, k3-f09-l03, k3-f09-l04, k3-f09-l06. Play: Silent e pairs: write pairs like kit and kite in short sentences and let your child read which one fits. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["RF.K.4", "RF.K.3.d"],
+      "lessons": ["k3-f09-l02", "k3-f09-l03", "k3-f09-l04", "k3-f09-l06"]
+    }
+  ],
+  "manipulativePdfs": [
+    "printables/pdf/k3-pr-letter-tiles.pdf",
+    "printables/pdf/k3-pr-word-cards.pdf",
+    "printables/pdf/k3-pr-alphabet-chart.pdf",
+    "printables/pdf/k3-pr-sound-boxes.pdf",
+    "printables/pdf/k3-pr-picture-cards.pdf",
+    "printables/pdf/k3-pr-sorting-mats.pdf",
+    "printables/pdf/k3-pr-sight-word-cards.pdf",
+    "printables/pdf/k3-pr-sentence-builder.pdf",
+    "printables/pdf/k3-pr-decodable-books.pdf",
+    "printables/pdf/k3-pr-story-map.pdf"
+  ]
+}

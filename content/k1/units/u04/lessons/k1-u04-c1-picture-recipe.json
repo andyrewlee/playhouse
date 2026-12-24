@@ -1,0 +1,127 @@
+{
+  "id": "k1-u04-c1",
+  "order": 1,
+  "title": "Picture Recipe",
+  "strand": "world",
+  "domain": "computing",
+  "week": 16,
+  "standards": ["PK.CS"],
+  "skills": ["cs-steps-in-order", "cs-debug-steps"],
+  "foundations": ["P-ATL 6"],
+  "objective": "Follows and puts in order a 3-step picture recipe, and spots a silly step.",
+  "objectiveChild": "A recipe is steps in order. Let's be cooks and robots!",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "sandwich sequence cards (to print)",
+    "a slice of bread",
+    "a spread your child can eat",
+    "a plate",
+    "a sock for the silly step",
+    "Picture Recipe page (to print)",
+    "crayons"
+  ],
+  "manipulatives": ["sequence-cards"],
+  "vocabulary": ["first", "next", "last", "step", "recipe", "silly"],
+  "review": ["k1-u04-l3"],
+  "prerequisites": ["k1-u04-l3"],
+  "checks": [
+    {
+      "id": "k1-u04-c1-check",
+      "prompt": "in play, mix up 3 recipe cards your child has used. Say: Help the robot. Put the steps in order. Then swap one card for a silly one. Say: Which step is silly?",
+      "lookFor": "puts the 3 cards in order and points to the silly step, on their own.",
+      "ifNotYet": "Not yet looks like: puts the cards in any order, or does not notice the silly card, even after you ask about it. If they got it, try a 3-card set they have not seen, like bath time. If not yet, make the snack for real again and match each card as you go.",
+      "standards": ["PK.CS"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u04-c1.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Picture Recipe",
+        "skill_ids": ["cs-steps-in-order"],
+        "instruction_for_parent": "Cut the 3 cards apart on the dashed lines. Mix them up. Your child puts the recipe in order on the strip and tells you first, next and last. Then swap one card for a silly picture and ask which step is silly.",
+        "layout": "sequence",
+        "items": [
+          {"pictures": ["bread"], "step": 1, "caption_for_parent": "First: bread on the plate."},
+          {
+            "pictures": ["jar"],
+            "step": 2,
+            "caption_for_parent": "Next: spread the jam from the jar."
+          },
+          {"pictures": ["sandwich"], "step": 3, "caption_for_parent": "Last: eat your jam bread!"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child with the sandwich cards. Today: steps in order, and a silly step to fix.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A recipe is steps in order. Bread, jam, eat!",
+        "hints": ["Watch the steps.", "First bread, next jam.", "Last, eat!"],
+        "praise": "Three steps, in order.",
+        "parentCard": "Touch each card on the table as the app says the step.",
+        "show": [{"picture": "bread"}, {"picture": "jam"}, {"picture": "eat"}]
+      },
+      {
+        "type": "choose",
+        "say": "Jam bread. What do we do first?",
+        "hints": [
+          "Can we eat it before we make it?",
+          "What do we need before the jam?",
+          "Bread comes first. Tap the bread."
+        ],
+        "praise": "Bread first! You need bread before jam.",
+        "parentCard": "Ask: How do you know bread is first?",
+        "options": [{"picture": "eat"}, {"picture": "bread"}],
+        "answer": 1
+      },
+      {
+        "type": "order",
+        "say": "Put the jam bread steps in order. First, next, last.",
+        "hints": [
+          "Which step comes first?",
+          "After the bread, what goes on it?",
+          "Bread, jam, eat. Now you put them in order."
+        ],
+        "praise": "First bread, next jam, last eat. A recipe in order!",
+        "parentCard": "Ask your child to say the steps as they move them.",
+        "items": [{"picture": "bread"}, {"picture": "jam"}, {"picture": "eat"}]
+      },
+      {
+        "type": "order",
+        "say": "A fruit snack: bowl, berries, spoon. Put it in order.",
+        "hints": [
+          "What do we need to hold the berries?",
+          "Bowl first. What goes in the bowl?",
+          "Bowl, berries, spoon. Now you try."
+        ],
+        "praise": "You put the fruit snack steps in order.",
+        "parentCard": "Ask: What would happen without the bowl?",
+        "items": [{"picture": "bowl"}, {"picture": "strawberry"}, {"picture": "spoon"}]
+      },
+      {
+        "type": "debug",
+        "say": "The robot's recipe: bread, sock, eat. One step is silly. Which one?",
+        "hints": [
+          "Would you eat a sock on bread?",
+          "Which step is not food?",
+          "The sock is silly. Tap it, and we fix it with jam."
+        ],
+        "praise": "You found the silly step and fixed the robot's recipe!",
+        "parentCard": "Ask: Why is the sock silly? Robots only do the steps we give them.",
+        "steps": [
+          {"picture": "bread", "name": "bread"},
+          {"picture": "sock", "name": "a sock"},
+          {"picture": "eat", "name": "eat"}
+        ],
+        "wrong": 1,
+        "fix": {"picture": "jam", "name": "jam"}
+      },
+      {"type": "done", "say": "All done! Let's be robot cooks for real.", "offscreen": "Robot cook"}
+    ]
+  }
+}

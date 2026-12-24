@@ -1,0 +1,139 @@
+{
+  "id": "g4-h01-l04",
+  "order": 4,
+  "title": "My state's story",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.Geo.5.3-5", "D2.His.3.3-5"],
+  "objective": "Your child makes a five-card timeline of their own state, from the first peoples to now, and says how the land and people's lives changed. They write strong questions about the people and groups who caused the changes, using a California lake as a model.",
+  "objectiveChild": "I can tell how my state changed, and ask deep questions about the people who changed it.",
+  "durationMin": 36,
+  "sessions": 3,
+  "materials": [
+    "A state license plate, flag, seal or quarter, or a picture of one",
+    "One good source about your state",
+    "15 index cards",
+    "12 slips of paper",
+    "Tape",
+    "Pencil and markers",
+    "A timer"
+  ],
+  "vocabulary": [
+    { "word": "timeline", "meaning": "A line that shows events in the order they happened." },
+    { "word": "statehood", "meaning": "When a place becomes one of the states of the country." },
+    { "word": "homeland", "meaning": "The land a people belongs to and comes from." },
+    { "word": "deep question", "meaning": "A question you can't answer with one quick fact. You have to read and think." }
+  ],
+  "prerequisites": ["g4-h01-l03"],
+  "checks": [
+    {
+      "id": "g4-h01-l04-c1",
+      "prompt": "Say: 'Tell me how our state changed over time. Give me one change in the land and one in people's lives.'",
+      "lookFor": "Two true changes, one of each kind, in the right order, with a cause for at least one.",
+      "ifNotYet": "Put the five cards back up. Each day tell the story of two cards that sit side by side, and say what led from one to the other.",
+      "standards": ["D2.Geo.5.3-5"],
+      "milestone": "Explains how a place's environment and culture change over time."
+    },
+    {
+      "id": "g4-h01-l04-c2",
+      "prompt": "Say: 'Long ago some people in a valley built a dam. Ask me two history questions about the people. Make them deep, not quick.'",
+      "lookFor": "Two questions about people or groups that ask who, why or how, such as who wanted it, who built it or who had to move.",
+      "ifNotYet": "Play Quick or Deep? for five minutes a day. When a question is quick, ask 'Who is in this story?' and try again.",
+      "standards": ["D2.His.3.3-5"],
+      "milestone": "Asks strong questions about people who shaped a change."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-h01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "My state's story",
+        "instructions_parent": "Turn the timeline cards around first. Check 1 to 3 against your cards afterward. In 5 and 8, look for questions about people that need more than one fact to answer.",
+        "items": [
+          { "type": "problem", "text": "Name a Native nation whose homeland is in your state.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Name one group of newcomers to your state, and say why they came.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name one way the land in your state changed, and one way people's lives changed.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Which of these is a deep history question: \"What year was the dam finished?\" or \"Why did some families fight against the dam?\" How can you tell?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Turn this into a deep question about people: \"When did the railroad reach our town?\"", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Make a timeline of Tulare Lake with four drawings: before the 1850s, 1898, the 1900s, and 2023.", "answer": "space", "space": 1.8 },
+          { "type": "problem", "text": "In 2023, why might a farmworker and a Tachi Yokut elder have felt differently about the lake coming back? Could one person feel both ways?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A town museum is planning a display about a factory that closed. Write three questions they should ask, each about a different person or group.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Every state has a story, and people made it happen. What do you remember about asking good questions?", "show": [{ "text": "who" }, { "text": "why" }, { "text": "how" }] },
+      {
+        "type": "sort",
+        "say": "Is it a quick question, or a deep one?",
+        "bins": [{ "text": "Quick" }, { "text": "Deep" }],
+        "items": [
+          { "text": "What year did it open?", "bin": 0 },
+          { "text": "Why did workers leave?", "bin": 1 },
+          { "text": "How tall is the dam?", "bin": 0 },
+          { "text": "Who lost their homes, and how?", "bin": 1 }
+        ],
+        "hints": ["Could you answer it with one number?", "Deep questions are about people and reasons. Quick ones have one short answer."]
+      },
+      {
+        "type": "choose",
+        "say": "Which question would a historian most want to dig into?",
+        "options": [
+          { "text": "What is the state bird?" },
+          { "text": "Who wanted the canal, and who fought it?" },
+          { "text": "How many miles long is the canal?" }
+        ],
+        "answer": 1,
+        "hints": ["Which one is about people and what they wanted?", "Two of these you could look up in a few seconds."]
+      },
+      {
+        "type": "choose",
+        "say": "Where does the story of a state begin?",
+        "options": [
+          { "text": "On the day it became a state" },
+          { "text": "When the first highway was built" },
+          { "text": "With the Native nations who lived there first" }
+        ],
+        "answer": 2,
+        "hints": ["Who was there before anyone drew the border?", "Statehood is only one card on the timeline. Which card is the oldest?"]
+      },
+      {
+        "type": "order",
+        "say": "Put the story of Tulare Lake in order.",
+        "items": [
+          { "text": "Yokut people live by a huge lake" },
+          { "text": "Settlers drain it for farms" },
+          { "text": "The lake bed is dry mud" },
+          { "text": "Big storms bring the lake back" }
+        ],
+        "hints": ["Who lived there for thousands of years?", "It has to be drained before it can be dry."]
+      },
+      {
+        "type": "choose",
+        "say": "The lake came back over farm fields. Why did people feel differently about it?",
+        "options": [
+          { "text": "Some lost homes, and some regained a special place" },
+          { "text": "Some people don't know what a lake is" },
+          { "text": "Only one side was telling the truth" }
+        ],
+        "answer": 0,
+        "hints": ["What did the water do to farmworkers' houses?", "What had the lake meant to Tachi Yokut families?"]
+      },
+      {
+        "type": "choose",
+        "say": "Someone says, 'The town changed.' What is the best next question?",
+        "options": [
+          { "text": "Is it a big town?" },
+          { "text": "Who changed it, and why?" },
+          { "text": "Do you like towns?" }
+        ],
+        "answer": 1,
+        "hints": ["Towns don't change by themselves.", "Which question would lead you to people and reasons?"]
+      },
+      { "type": "done", "say": "You ask questions like a historian.", "offscreen": "Ask someone at home a deep question about when they were your age." }
+    ]
+  }
+}

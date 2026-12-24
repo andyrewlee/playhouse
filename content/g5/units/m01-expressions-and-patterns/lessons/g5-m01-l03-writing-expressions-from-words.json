@@ -1,0 +1,139 @@
+{
+  "id": "g5-m01-l03",
+  "order": 3,
+  "title": "Writing expressions from words",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.OA.A.2", "MP2"],
+  "objective": "Your child writes a simple expression that records a calculation said in words, such as writing \"add 8 and 7, then multiply by 2\" as 2 × (8 + 7), with parentheses around the step that comes first. They also say an expression back in words and tell an expression from an equation.",
+  "objectiveChild": "I can write an expression for a calculation said in words, and say an expression in words.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "About 40 pieces of dry cereal or dried pasta",
+    "A small cup",
+    "Crayons in two colors",
+    "12 index cards",
+    "A marker",
+    "Sticky notes",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "sum", "meaning": "The answer when you add. The sum of 4 and 5 is 4 + 5."},
+    {"word": "difference", "meaning": "The answer when you subtract. The difference of 15 and 6 is 15 - 6."},
+    {"word": "product", "meaning": "The answer when you multiply. The product of 3 and 7 is 3 × 7."},
+    {"word": "quotient", "meaning": "The answer when you divide. The quotient of 24 and 6 is 24 ÷ 6."},
+    {"word": "equation", "meaning": "A number sentence with an equal sign that says two things have the same value, like 3 + 4 = 7."}
+  ],
+  "prerequisites": ["g5-m01-l02"],
+  "checks": [
+    {
+      "id": "g5-m01-l03-c1",
+      "prompt": "Say: 'Write an expression for this, but don't work it out: subtract 2 from 11, then multiply by 7.'",
+      "lookFor": "7 × (11 - 2) or (11 - 2) × 7. Your child writes 11 - 2, not 2 - 11, and puts it in parentheses because it comes first.",
+      "ifNotYet": "Say the steps one at a time and have your child write each on its own line (11 - 2, then times 7), then wrap the first line in parentheses. Do two a day for a week, then ask again.",
+      "standards": ["5.OA.A.2"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g5-m01-l03-c2",
+      "prompt": "Write 60 ÷ (7 + 5) on paper. Say: 'Say this expression in words. Then work it out.'",
+      "lookFor": "Something like 'divide 60 by the sum of 7 and 5' or 'add 7 and 5, then divide 60 by that'. The value is 5.",
+      "ifNotYet": "Point to the parentheses and ask 'What happens first?', then 'What happens to that answer?' Have your child say each part as you point. Practice one a day for a week, then ask again.",
+      "standards": ["5.OA.A.2"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Writing expressions from words",
+        "instructions_parent": "Read each calculation aloud if your child wants. They write an expression for it in the box and work it out, for example 3 × (6 + 4) = 30. For problems 9 and 10 they write the expression in words.",
+        "items": [
+          {"type": "problem", "text": "Add 5 and 9.", "answer": "box", "box_width": 3.0},
+          {"type": "problem", "text": "Kwame had 20 trading cards and gave 7 to his little brother. Write an expression for the cards Kwame has left.", "answer": "box", "box_width": 3.0},
+          {"type": "problem", "text": "Ingrid makes 3 fruit cups, each with 6 strawberries and 4 blueberries. Write an expression for all the fruit.", "answer": "box", "box_width": 3.0},
+          {"type": "problem", "text": "A team van carries 8 boxes of 5 water bottles, and the team drinks 12 bottles. Write an expression for the bottles left.", "answer": "box", "box_width": 3.0},
+          {"type": "problem", "text": "Divide 45 by 9, then add 6.", "answer": "box", "box_width": 3.0},
+          {"type": "problem", "text": "Subtract 2 from 11, then multiply by 7.", "answer": "box", "box_width": 3.0},
+          {"type": "problem", "text": "A family of 7 and a family of 5 share 60 dumplings equally among everyone. Write an expression for each person's share.", "answer": "box", "box_width": 3.0},
+          {"type": "problem", "text": "Multiply the difference of 15 and 6 by the sum of 2 and 3.", "answer": "box", "box_width": 3.0},
+          {"type": "problem", "text": "Write 5 × (12 - 4) in words, then evaluate it.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write 2 × [5 + (6 ÷ 3)] in words, then evaluate it.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "An expression can record a calculation in words. Add 8 and 7, then multiply by 2, is written 2 × (8 + 7).", "show": {"text": "2 × (8 + 7)"}},
+      {
+        "type": "choose",
+        "say": "Which expression means: add 8 and 7, then multiply by 2?",
+        "options": [{"text": "2 × 8 + 7"}, {"text": "2 × (8 + 7)"}, {"text": "8 + 7 × 2"}],
+        "answer": 1,
+        "hints": [
+          "Which step comes first in the words?",
+          "Parentheses make a step come first. Which expression keeps 8 + 7 together?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which expression means: subtract 3 from 10?",
+        "options": [{"text": "3 - 10"}, {"text": "10 - 3"}],
+        "answer": 1,
+        "hints": [
+          "Which number do you start with before you take some away?",
+          "You start with 10 and take 3 away from it. Which expression starts with the 10?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which expression means: multiply 6 by the sum of 4 and 5?",
+        "options": [{"text": "6 × 4 + 5"}, {"text": "6 + 4 × 5"}, {"text": "6 × (4 + 5)"}],
+        "answer": 2,
+        "hints": [
+          "The sum of 4 and 5 is one number. How do you show it must be found first?",
+          "Which expression keeps 4 + 5 together in parentheses?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which words match 24 ÷ 6 + 1?",
+        "options": [{"text": "divide 24 by 6, then add 1"}, {"text": "add 6 and 1, then divide 24 by the sum"}, {"text": "divide 6 by 24, then add 1"}],
+        "answer": 0,
+        "hints": [
+          "With no parentheses, which comes first, the divide or the add?",
+          "Dividing comes first. Which words start with the 24 and divide it by 6?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Write the expression for: add 9 and 3, then multiply by 4. What is its value?",
+        "options": [{"numeral": 21}, {"numeral": 16}, {"numeral": 48}],
+        "answer": 2,
+        "hints": [
+          "Write the expression first. Where do the parentheses go?",
+          "Find 9 + 3 first. Then multiply by 4."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is an expression, not an equation?",
+        "options": [{"text": "5 × 5 = 25"}, {"text": "5 × (3 + 2)"}],
+        "answer": 1,
+        "hints": [
+          "An equation has an equal sign. Which one has an equal sign?",
+          "An expression is the calculation by itself. Which one has no equal sign?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You turned words into expressions and expressions into words. The parentheses show what happens first.",
+        "offscreen": "Say a calculation in words for your grown-up, like add 4 and 6, then multiply by 3, and have them write the expression."
+      }
+    ]
+  }
+}

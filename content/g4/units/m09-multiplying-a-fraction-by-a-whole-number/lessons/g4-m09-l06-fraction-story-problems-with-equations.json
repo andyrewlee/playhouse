@@ -1,0 +1,158 @@
+{
+  "id": "g4-m09-l06",
+  "order": 6,
+  "title": "Fraction story problems with equations",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NF.B.4.c", "MP1"],
+  "objective": "Your child solves story problems that multiply a fraction by a whole number by writing an equation with a letter for the unknown, such as 5 × 3/8 = p. They answer with the unit, say which two whole numbers the answer lies between, decide whether an amount is enough, and check that the answer makes sense.",
+  "objectiveChild": "I can write an equation for a fraction story, solve it and tell whether my answer makes sense.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A piece of yarn or string 2 feet long",
+    "A 12 inch ruler",
+    "Scissors",
+    "A marker",
+    "Index cards",
+    "Dried beans",
+    "Measuring cups",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "unknown", "meaning": "The amount a story asks you to find. We can write a letter for it, such as p for pounds."},
+    {"word": "equation", "meaning": "A number sentence with an equal sign, such as 5 × 3/8 = p."},
+    {"word": "estimate", "meaning": "A close guess you can make quickly, to check that an answer makes sense."},
+    {"word": "enough", "meaning": "As much as you need, or more. 15/8 pounds is enough if you have 2 pounds, because 2 pounds is 16/8."}
+  ],
+  "prerequisites": ["g4-m09-l05"],
+  "checks": [
+    {
+      "id": "g4-m09-l06-c1",
+      "prompt": "Say: 'At a picnic, each of 5 people eats 3/8 of a pound of potato salad. How many pounds of potato salad are needed? Write an equation with a letter, and tell me which two whole numbers the answer is between.'",
+      "lookFor": "5 × 3/8 = p, p = 15/8 pounds, between 1 and 2 pounds (8/8 = 1 and 16/8 = 2).",
+      "ifNotYet": "Ask 'What repeats? How many times?' Write the equation together with a box for the unknown, then a letter. List the whole numbers in eighths. Ask again on a new day with 4 people and 3/8 pound each.",
+      "standards": ["4.NF.B.4.c"],
+      "milestone": "All checks right on one day, each with an equation and the unit."
+    },
+    {
+      "id": "g4-m09-l06-c2",
+      "prompt": "Say: 'A water bottle holds 3/4 of a liter. Nina fills it 6 times. Is a 5 liter jug of water enough? Write an equation and explain.'",
+      "lookFor": "6 × 3/4 = w, w = 18/4 liters, which is between 4 and 5 liters. 5 liters is 20/4, so yes, the jug is enough, with 2/4 of a liter left over.",
+      "ifNotYet": "Draw 6 bottles split into fourths, shade 3 fourths in each and circle groups of 4 fourths to make liters. Ask again on a new day with 4 fillings and a 3 liter jug.",
+      "standards": ["4.NF.B.4.c"],
+      "milestone": "All checks right on one day, each with an equation and the unit."
+    },
+    {
+      "id": "g4-m09-l06-c3",
+      "prompt": "Say: 'Leo makes 3 batches of pancakes. Each batch uses 2/3 cup of milk. Leo says that is 6/9 cup of milk in all. Does that make sense? What is the real amount?'",
+      "lookFor": "No. One batch alone is 2/3 cup, so 3 batches must be more, but 6/9 is the same amount as 2/3. 3 × 2/3 = 6/3 = 2 cups.",
+      "ifNotYet": "Ask 'Is 3 batches more or less milk than 1 batch?' Then draw 3 cups split into thirds with 2 thirds shaded in each. Ask again with 4 batches of 3/4 cup.",
+      "standards": ["4.NF.B.4.c"],
+      "milestone": "All checks right on one day, each with an equation and the unit."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m09-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Fraction story problems with equations",
+        "instructions_parent": "Read each story aloud. Your child writes an equation with a letter in the work space, solves it, and answers with the unit on the lines.",
+        "items": [
+          {"type": "problem", "text": "Each of 4 friends drinks 2/3 of a cup of lemonade. How many cups do they drink? Between which two whole numbers is the answer?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "A turtle walks 3/10 of a meter each minute. How far does it walk in 9 minutes?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "Each of 6 people at a picnic eats 3/8 of a pound of grapes. How many pounds of grapes are needed? Is a 2 pound bag enough?", "answer": "lines", "lines": 2, "work": 0.6},
+          {"type": "problem", "text": "Joon-ho puts 5/6 of a liter of water on each of 5 tomato plants. How much water is that? Between which two whole numbers?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "A recipe uses 3/8 cup of oats. Is 2 cups enough to make it 5 times?", "answer": "lines", "lines": 2, "work": 0.6},
+          {"type": "problem", "text": "Each lap of a running track is 1/4 of a mile. How far are 12 laps? Is it a whole number of miles?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "Aisha says 5 bags of 2/5 kilogram each weigh 10/25 kilograms. Does that make sense? Find the real weight.", "answer": "lines", "lines": 2, "work": 0.6},
+          {"type": "problem", "text": "Write your own story for 3 × 5/8, with a question about whether something is enough. Solve it.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Each of 5 people eats 3/8 of a pound of cheese. 5 × 3/8 = c, so c = 15/8 pounds. 16/8 would be 2 pounds, so 15/8 pounds is just under 2 pounds.", "show": [{"text": "5 × 3/8 = c"}, {"text": "c = 15/8 pounds"}]},
+      {
+        "type": "choose",
+        "say": "Each bag holds 2/5 of a kilogram of rice. How much do 7 bags hold? Which equation fits?",
+        "options": [{"text": "7 + 2/5 = r"}, {"text": "7 × 2/5 = r"}, {"text": "7 × 5/2 = r"}],
+        "answer": 1,
+        "hints": [
+          "What amount repeats, and how many times?",
+          "7 equal groups of 2/5 kilogram. Which equation multiplies 2/5 by the number of bags?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "7 × 2/5 = r. What is r?",
+        "options": [{"text": "14/5"}, {"text": "14/35"}, {"text": "9/5"}],
+        "answer": 0,
+        "hints": [
+          "Multiply the numerator by 7. What happens to the fifths?",
+          "7 groups of 2 fifths. Count the fifths by 2s."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Is 14/5 kilograms more or less than 3 kilograms?",
+        "options": [{"text": "More than 3 kilograms"}, {"text": "Exactly 3 kilograms"}, {"text": "Less than 3 kilograms"}],
+        "answer": 2,
+        "hints": [
+          "How many fifths make 3 wholes?",
+          "3 wholes is 15/5. Compare 14/5 with 15/5."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Kai needs 4 pieces of ribbon, each 5/6 of a meter long. Kai has 3 meters of ribbon. Is that enough?",
+        "options": [{"text": "Yes, Kai needs 9/6 meters"}, {"text": "No, Kai needs 20/6 meters"}, {"text": "Yes, Kai needs 20/24 meters"}],
+        "answer": 1,
+        "hints": [
+          "Find 4 × 5/6 first. Does the denominator change?",
+          "How many sixths make 3 meters? Compare that with what Kai needs."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A puppy eats 3 fourths of a cup of food each day. How many fourths of a cup does it eat in 8 days?",
+        "a": 8,
+        "b": 3,
+        "op": "×",
+        "options": [11, 24, 32],
+        "answer": 24,
+        "hints": [
+          "How many fourths does the puppy eat each day? For how many days?",
+          "Count by 3s, once for each day."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "24/4 cups of food. How many whole cups is that?",
+        "options": [{"text": "4"}, {"text": "24"}, {"text": "6"}],
+        "answer": 2,
+        "hints": [
+          "How many fourths make 1 cup?",
+          "Count by 4s up to 24. How many 4s did you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Leo says 3 batches of 2/3 cup of milk is 6/9 cup. Why can't that be right?",
+        "options": [{"text": "3 batches must be more than 1 batch of 2/3 cup"}, {"text": "6/9 cup is more than 3 cups"}, {"text": "You can't multiply a fraction"}],
+        "answer": 0,
+        "hints": [
+          "Is 6/9 more than 2/3, less, or the same amount?",
+          "6/9 is the same amount as 2/3. How much milk does just 1 batch use?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You wrote equations for fraction stories and checked that your answers make sense.",
+        "offscreen": "Find a recipe at home. Pick one ingredient measured in a fraction of a cup and work out how much you would need to make it 3 times."
+      }
+    ]
+  }
+}

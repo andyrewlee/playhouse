@@ -1,0 +1,116 @@
+{
+  "id": "g7-h02-l02",
+  "order": 2,
+  "title": "The Reformation",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.His.5.6-8", "D2.His.4.6-8"],
+  "objective": "Your child weighs what pulled six different people toward or away from the Reformation, and follows how Luther's views, and then the two churches' views, changed over time and why.",
+  "objectiveChild": "I can give several reasons why people saw the Reformation differently, and explain how and why views changed.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "12 slips of paper",
+    "24 coins or beans",
+    "A sheet of paper with four labeled corners",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "indulgence", "meaning": "A pardon from the Catholic Church that shortens the time a soul spends in purgatory." },
+    { "word": "Reformation", "meaning": "The split in western Christianity in the 1500s that led to new churches." },
+    { "word": "Protestant", "meaning": "A member of one of the churches that broke away from the Catholic Church in the 1500s or grew from them." },
+    { "word": "recant", "meaning": "To take back in public what you have said or written." },
+    { "word": "perspective", "meaning": "How someone sees an event, shaped by who they are and what they have lived through." }
+  ],
+  "prerequisites": ["g7-h02-l01"],
+  "checks": [
+    {
+      "id": "g7-h02-l02-c1",
+      "prompt": "Say: 'In 1517 Luther expected the pope to agree with him. By 1521 he had been put out of the Church. Catholics and Lutherans signed a shared statement in 1999. Choose one of these changes and tell me what caused it.'",
+      "lookFor": "Gives causes, not only dates: being ordered to take back his writings, printing that made it public, each side digging in; or centuries of time, exhaustion from war, and talks between the churches.",
+      "ifNotYet": "Draw the line from 1517 to 1999 again and write 'because' under each change, one a day.",
+      "standards": ["D2.His.5.6-8"],
+      "milestone": "Explains how and why people's views changed over time."
+    },
+    {
+      "id": "g7-h02-l02-c2",
+      "prompt": "Say: 'A prince and a farmer both liked what Luther wrote. Did they like it for the same reasons? What pulled on each of them?'",
+      "lookFor": "Names more than one kind of pull. Prince: belief, church property, power over his land's church, fear of the emperor. Farmer: belief that Christ freed everyone, hope of an end to serfdom.",
+      "ifNotYet": "Put the four-corner sheet out with one person card and four coins. Ask 'What would they say out loud? What else is pulling?'",
+      "standards": ["D2.His.4.6-8"],
+      "milestone": "Analyzes several factors that shaped people's perspectives."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-h02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The Reformation",
+        "instructions_parent": "Set the corner sheet and the passage aside first. In 4, look for two different kinds of reason. In 6, look for one thing kept and one thing changed.",
+        "items": [
+          { "type": "problem", "text": "What was an indulgence, and why did its sale upset Luther?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "In 1517, did Luther want to start a new church? How do you know?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a timeline with 1517, 1521, 1563 and 1999. Write what changed at each date.", "answer": "space", "space": 2.0 },
+          { "type": "problem", "text": "Name two different kinds of reason a prince might have had for joining the Reformation.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "How did the farmers of 1525 use Luther's way of thinking, and what did he do?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "What did the Council of Trent keep, and what did it change?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why could the printing press make it harder for two sides to make peace?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Two friends stop speaking over a post online. A year later both feel different. Use what you've learned to name two things that can change how people see an old quarrel.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "A monk writes ninety-five points for debate in 1517. What do you remember about what happened next?", "show": [{ "text": "a complaint" }, { "text": "a printer" }, { "text": "a split" }] },
+      {
+        "type": "choose",
+        "say": "What did Luther want in 1517?",
+        "options": [{ "text": "To start his own church" }, { "text": "To become pope" }, { "text": "To debate and stop the sale of indulgences" }],
+        "answer": 2,
+        "hints": ["Did he think the pope was for or against the abuses?", "He sent his points to an archbishop. What do you do with points for debate?"]
+      },
+      {
+        "type": "order",
+        "say": "Put these in order, from first to last.",
+        "items": [{ "text": "Luther writes to an archbishop" }, { "text": "The pope puts Luther out of the Church" }, { "text": "The Council of Trent ends abuses in indulgences" }, { "text": "Catholics and Lutherans sign a shared statement" }],
+        "hints": ["Which one started it?", "Trent came decades after Luther. The shared statement was signed in 1999."]
+      },
+      {
+        "type": "sort",
+        "say": "What kind of pull is it?",
+        "bins": [{ "text": "Belief" }, { "text": "Power or money" }],
+        "items": [
+          { "text": "trust in God's forgiveness", "bin": 0 },
+          { "text": "taking over monastery land", "bin": 1 },
+          { "text": "love of the old prayers for the dead", "bin": 0 },
+          { "text": "a chance to rule the local church", "bin": 1 }
+        ],
+        "hints": ["Would it matter to someone alone in the dark, or to someone counting coins?", "Land and control belong together. Faith and prayer belong together."]
+      },
+      {
+        "type": "choose",
+        "say": "Farmers in 1525 said Christ had made everyone free, so serfdom was wrong. Where did they get that way of arguing?",
+        "options": [{ "text": "From the reformers, who argued from the Bible" }, { "text": "From the lords" }, { "text": "From a law of the emperor" }],
+        "answer": 0,
+        "hints": ["What book did they point to?", "Luther had said, 'Show me from the Bible.' What did the farmers say?"]
+      },
+      {
+        "type": "choose",
+        "say": "After the peace of 1555, who chose the religion of a land in Germany?",
+        "options": [{ "text": "Each family" }, { "text": "The ruler" }, { "text": "The pope" }],
+        "answer": 1,
+        "hints": ["Who signed the agreement?", "People who disagreed had to follow or move. Whose choice was it?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence explains a change of view best?",
+        "options": [{ "text": "He changed because it was 1521" }, { "text": "He was just stubborn" }, { "text": "Ordered to take it back, he began to question the pope's authority" }],
+        "answer": 2,
+        "hints": ["Which one tells what happened to him and what it did?", "A date isn't a cause."]
+      },
+      { "type": "done", "say": "You can explain why people saw the same quarrel so differently.", "offscreen": "Ask someone older about a view they changed. What did it: a fact, a person or an event?" }
+    ]
+  }
+}

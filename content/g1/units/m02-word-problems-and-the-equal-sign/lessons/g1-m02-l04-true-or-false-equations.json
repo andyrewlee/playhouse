@@ -1,0 +1,161 @@
+{
+  "id": "g1-m02-l04",
+  "order": 4,
+  "title": "True or false equations",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["1.OA.D.7", "MP3"],
+  "objective": "Your child decides whether addition and subtraction equations are true or false by working out both sides of the equal sign and comparing them, as in 7 = 8 - 1 (true), 5 + 2 = 2 + 5 (true) and 4 + 1 = 5 + 2 (false). They explain their decision and fix a false equation so it becomes true.",
+  "objectiveChild": "I can tell if an equation is true or false and explain how I know.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "Teddy or any stuffed animal",
+    "24 counters or pieces of dry cereal",
+    "Two paper plates",
+    "Two sheets of paper labeled True and False",
+    "Index cards and a marker",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "true", "meaning": "Right: both sides of the equal sign are the same amount."},
+    {"word": "false", "meaning": "Not right: the two sides are different amounts."},
+    {
+      "word": "side",
+      "meaning": "The part of an equation on the left or the right of the equal sign."
+    }
+  ],
+  "prerequisites": ["g1-m02-l03"],
+  "checks": [
+    {
+      "id": "g1-m02-l04-c1",
+      "prompt": "Write 5 + 2 = 2 + 5, then 4 + 1 = 5 + 2. For each, say: 'True or false? How do you know?'",
+      "lookFor": "True (both sides are 7, or 'same numbers turned around'), then false (4 + 1 is 5 and 5 + 2 is 7).",
+      "ifNotYet": "Build each side on its own plate with counters and count both plates. Do three equations a day this way for a week.",
+      "standards": ["1.OA.D.7"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g1-m02-l04-c2",
+      "prompt": "Write 7 = 8 - 1 and 8 = 10 - 3. Say: 'Which one is true?'",
+      "lookFor": "7 = 8 - 1 is true; 8 = 10 - 3 is false because 10 - 3 is 7.",
+      "ifNotYet": "Act out the minus side with counters (take 1 away from 8) and compare with the other plate. Start with the minus on the left (8 - 1 = 7) before moving it to the right.",
+      "standards": ["1.OA.D.7"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g1-m02-l04-c3",
+      "prompt": "Write 2 + 5 = 7 + 1. Say: 'Is this true? If not, change one number to make it true.'",
+      "lookFor": "False, because 2 + 5 is 7 and 7 + 1 is 8. A fix such as 2 + 6 = 7 + 1 or 2 + 5 = 7 + 0.",
+      "ifNotYet": "Cover the right side and work out the left side. Then cover the left and work out the right. Say both numbers out loud before deciding.",
+      "standards": ["1.OA.D.7"],
+      "milestone": "3 of 3 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-m02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "True or false equations",
+        "instructions_parent": "Your child circles true or false and tells you why. For each false one, they cross out one number and write a new one above it so both sides match. Any fix is right if it makes the equation true.",
+        "items": [
+          {"type": "choice", "text": "**3 + 4 = 7**", "choices": ["true", "false"]},
+          {"type": "choice", "text": "**9 = 9**", "choices": ["true", "false"]},
+          {"type": "choice", "text": "Ravi sees 3 kids on the swings and 2 on the slide. Ravi says **6 = 3 + 2**", "choices": ["true", "false"]},
+          {"type": "choice", "text": "**4 + 4 = 5 + 3**", "choices": ["true", "false"]},
+          {"type": "choice", "text": "Elena had 10 stickers and gave 2 away. **10 - 2 = 7**", "choices": ["true", "false"]},
+          {"type": "choice", "text": "**6 + 3 = 3 + 6**", "choices": ["true", "false"]},
+          {"type": "choice", "text": "**5 = 9 - 4**", "choices": ["true", "false"]},
+          {"type": "choice", "text": "Bao has 8 + 2 toy cars. Lina has 6 + 5. **8 + 2 = 6 + 5**", "choices": ["true", "false"]},
+          {"type": "choice", "text": "Of 12 eggs, 2 crack. Are two rows of 5 left? **12 - 2 = 5 + 5**", "choices": ["true", "false"]},
+          {"type": "choice", "text": "**3 + 6 = 9 + 1**", "choices": ["true", "false"]}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "An equation is true when both sides are the same amount. It is false when they are not.",
+        "show": {"text": "7 = 8 - 1"}
+      },
+      {
+        "type": "choose",
+        "say": "Is this equation true or false? 5 + 2 = 2 + 5",
+        "options": [{"text": "True"}, {"text": "False"}],
+        "answer": 0,
+        "hints": ["Work out 5 + 2. Then work out 2 + 5.", "Are both sides the same amount?"]
+      },
+      {
+        "type": "choose",
+        "say": "Is this equation true or false? 4 + 1 = 5 + 2",
+        "options": [{"text": "True"}, {"text": "False"}],
+        "answer": 1,
+        "hints": [
+          "Work out the left side. Then work out the right side.",
+          "4 + 1 makes one number and 5 + 2 makes another. Are they the same?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Is this equation true or false? 8 = 10 - 3",
+        "options": [{"text": "True"}, {"text": "False"}],
+        "answer": 1,
+        "hints": ["Work out 10 - 3 first. Count back 3 from 10.", "Is your answer the same as 8?"]
+      },
+      {
+        "type": "choose",
+        "say": "Is this equation true or false? 9 - 3 = 3 + 3",
+        "options": [{"text": "True"}, {"text": "False"}],
+        "answer": 0,
+        "hints": [
+          "Work out the minus side. Then work out the plus side.",
+          "Do both sides make the same number?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Is this equation true or false? 2 + 5 = 7 + 1",
+        "options": [{"text": "True"}, {"text": "False"}],
+        "answer": 1,
+        "hints": [
+          "Look at the whole right side, not just the first number. What is 7 + 1?",
+          "Now compare it with 2 + 5. Same or different?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the equations. True ones go in the first box. False ones go in the second box.",
+        "bins": [{"text": "True"}, {"text": "False"}],
+        "items": [
+          {"text": "6 + 4 = 10", "bin": 0},
+          {"text": "10 = 6 + 3", "bin": 1},
+          {"text": "3 + 3 = 6 + 0", "bin": 0},
+          {"text": "12 - 2 = 9", "bin": 1},
+          {"text": "5 + 5 = 4 + 6", "bin": 0}
+        ],
+        "hints": [
+          "For each one, work out both sides before you decide.",
+          "Same amount on both sides means true. Different amounts means false."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which equation is false?",
+        "options": [{"text": "7 = 7 + 1"}, {"text": "6 + 1 = 7"}, {"text": "7 = 8 - 1"}],
+        "answer": 0,
+        "hints": [
+          "Work out the plus or minus side of each one.",
+          "Find the one where the two sides are different amounts."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You checked both sides every time. That is how to tell true from false.",
+        "offscreen": "Write an equation that is false on purpose. Can your grown-up find what is wrong and fix it?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "id": "g5-w01-l03",
+  "order": 3,
+  "title": "Linking clauses and concluding an opinion piece",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.5.1.c", "W.5.1.d"],
+  "objective": "Your child links the opinion and the reasons with words (consequently, specifically), phrases (for this reason, as a result) and clauses that start with words such as because, since, although, which and so that. Your child ends the piece with a concluding statement or section related to the opinion, and finishes a whole opinion piece.",
+  "objectiveChild": "I can link my opinion and reasons with words, phrases and clauses like consequently, specifically and although, and end with a conclusion that goes back to my opinion.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The model piece A Screen-Free Night for Our Family in this lesson, copied or printed in large type",
+    "About 15 index cards",
+    "A sheet of paper cut into six strips",
+    "A marker",
+    "Sticky notes",
+    "Highlighters in three colors",
+    "Lined paper",
+    "A pencil",
+    "Your child's introduction and body paragraphs from lessons 1 and 2",
+    "The model piece Every Kid Should Learn to Cook from lesson 2",
+    "A timer"
+  ],
+  "vocabulary": [
+    {"word": "linking words", "meaning": "Words, phrases and clauses that show how one idea connects to the next."},
+    {"word": "consequently", "meaning": "A word that means because of that, so."},
+    {"word": "specifically", "meaning": "A word that brings in the exact details of an idea you just named."},
+    {"word": "clause", "meaning": "A group of words with its own subject and verb, such as because the light keeps us awake."},
+    {"word": "linking clause", "meaning": "A clause that starts with a word like because, since, although, which, if or so that and joins two ideas."},
+    {"word": "concluding section", "meaning": "The last part of a piece. In an opinion piece it goes back to the opinion and wraps up the reasons."}
+  ],
+  "prerequisites": ["g5-w01-l02"],
+  "checks": [
+    {
+      "id": "g5-w01-l03-c1",
+      "prompt": "Say these sentences and ask your child to fill each blank with consequently, specifically, although or because: 'Our class should take a trip to the science museum. ___, we could see the dinosaur hall and the planetarium.' '___ the bus ride is long, the trip would be worth it.' 'We have been studying fossils all month. ___, the dinosaur hall would help us learn more.' 'We should go in spring ___ the museum is less crowded then.'",
+      "lookFor": "Specifically, Although, Consequently, because, in that order. Your child can say the job of each: exact details, a doubt answered, a result, a reason.",
+      "ifNotYet": "Write each linking word on a card with its job underneath: exact details, a result, a doubt answered, a reason. For each pair, ask 'What is the second idea doing?' and let your child choose the card.",
+      "standards": ["W.5.1.c"],
+      "milestone": "Links opinion and reasons with words, phrases and clauses chosen for their job."
+    },
+    {
+      "id": "g5-w01-l03-c2",
+      "prompt": "Read aloud Every Kid Should Learn to Cook from lesson 2 without its last paragraph. Say: 'Write a new concluding section for Mateo's piece.'",
+      "lookFor": "A concluding section related to Mateo's opinion: the opinion in new words, all three reasons wrapped up (math, new foods, taking care of your family) and no new reason. A final thought or call to action is a plus.",
+      "ifNotYet": "Your child counts the three reasons on fingers first, then says Mateo's opinion in new words. Write those down, and your child adds one last sentence telling the reader what to do or think.",
+      "standards": ["W.5.1.d"],
+      "milestone": "Writes a concluding section that goes back to the opinion and wraps up every reason with nothing new."
+    },
+    {
+      "id": "g5-w01-l03-c3",
+      "prompt": "Say: 'Finish your opinion piece from lessons 1 and 2. Link your opinion and reasons with at least one linking word, one linking phrase and one linking clause, and end with a concluding section.'",
+      "lookFor": "A complete opinion piece: the introduction, the ordered reason paragraphs with evidence, at least one linking word, phrase and clause each used for its job, and a concluding section that goes back to the opinion and wraps up the reasons.",
+      "ifNotYet": "Before revising, your child marks a spot in each paragraph where two ideas connect and writes the linking word, phrase or clause they'll use there. Write the conclusion last, on a separate day if needed.",
+      "standards": ["W.5.1.c", "W.5.1.d"],
+      "milestone": "Completes an opinion piece with linked reasons and a concluding section, without help."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-w01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Linking clauses and concluding an opinion piece",
+        "instructions_parent": "Read each item aloud with your child. They circle or write the answers. Problem 9 finishes the opinion piece in their writing folder; tick Done when they have reread it.",
+        "items": [
+          {"type": "choice", "text": "Is \"for this reason\" a word, a phrase or a clause?", "choices": ["word", "phrase", "clause"]},
+          {"type": "problem", "text": "Omar wrote, \"We can't stay late because our dog needs a walk.\" Is \"because our dog needs a walk\" a phrase or a clause? How do you know?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Hana's letter to the parks department says: \"Our park needs more benches. ___, it needs one by the playground and two by the pond.\" Fill the blank with consequently or specifically.", "answer": "none"},
+          {"type": "problem", "text": "Fill the blank with consequently or specifically: \"The swings were broken all summer. ___, fewer families came to the park.\"", "answer": "none"},
+          {"type": "problem", "text": "Join with although: \"Homework can be boring. It helps you remember what you learned.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Join with since: \"Ingrid's family should leave for the soccer game at 9:00. The roads will be busy.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "This conclusion has a problem: \"That's why we need a class garden. Also, gardens can attract butterflies.\" What's wrong, and how would you fix it?", "answer": "lines", "lines": 2},
+          {"type": "choice", "text": "Which is the stronger concluding statement for a piece arguing that kids should help plan family meals?", "choices": ["(a) Dinner is at six.", "(b) Since planning meals teaches kids about healthy food, saves grown-ups time and gets everyone to try new dishes, every family should let kids help."]},
+          {"type": "oral", "text": "Finish your opinion piece and reread it, making sure it has at least one linking word, one phrase and one clause."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read A Screen-Free Night for Our Family together before this game. Your child picks linking words for Ava's ideas, tells linking words and phrases from linking clauses and chooses the best concluding section.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Writers link ideas with words like consequently, phrases like for this reason, and clauses like because the light keeps us awake.",
+        "show": {"text": "consequently   for this reason   because the light keeps us awake"}
+      },
+      {
+        "type": "choose",
+        "say": "Ava says her family would have time for hobbies. ___, Mom has a half-finished puzzle and Dad has a guitar. Which word fits?",
+        "options": [{"text": "Consequently"}, {"text": "Specifically"}, {"text": "Although"}],
+        "answer": 1,
+        "hints": [
+          "The second sentence names the exact hobbies. Is it a result, or the exact details?",
+          "Which word brings in the exact details of an idea you just named?"
+        ],
+        "praise": "Yes! Specifically brings in the exact hobbies Ava means."
+      },
+      {
+        "type": "choose",
+        "say": "Without screens, we would sit at the table longer. ___, we might hear things we usually miss. Which word fits?",
+        "options": [{"text": "Consequently"}, {"text": "Specifically"}, {"text": "Although"}],
+        "answer": 0,
+        "hints": [
+          "Hearing more news happens because the family sits longer. Is it an exact detail, or a result?",
+          "Which word means because of that?"
+        ],
+        "praise": "Right. Consequently shows a result: sitting longer leads to hearing more."
+      },
+      {
+        "type": "sort",
+        "say": "Is each one a linking word or phrase, or a linking clause with its own subject and verb?",
+        "bins": [{"text": "Word or phrase"}, {"text": "Clause"}],
+        "items": [
+          {"text": "consequently", "bin": 0},
+          {"text": "for this reason", "bin": 0},
+          {"text": "because the bright light keeps us awake", "bin": 1},
+          {"text": "although some of us might miss our shows", "bin": 1}
+        ],
+        "hints": [
+          "Look for a who or what and a doing word. Does the group of words have both?",
+          "Light keeps and some of us might miss each have a subject and a verb. Those are clauses."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence uses a linking clause to join a reason and its evidence?",
+        "options": [{"text": "We should turn off screens early. Bright light. Sleep."}, {"text": "We should turn off screens early, and also games and stuff."}, {"text": "We should turn off screens early, since bright light can make it harder to fall asleep."}],
+        "answer": 2,
+        "hints": [
+          "A linking clause starts with a word like because, since or although and has its own subject and verb. Which sentence has one?",
+          "Find the sentence where the second part explains why."
+        ],
+        "praise": "Yes. Since bright light can make it harder to fall asleep is a clause that gives the reason."
+      },
+      {
+        "type": "choose",
+        "say": "What does an although clause do in an opinion piece?",
+        "options": [{"text": "It gives an example."}, {"text": "It starts the conclusion."}, {"text": "It names a doubt the reader might have, then answers it."}],
+        "answer": 2,
+        "hints": [
+          "Ava wrote: Although some of us might miss our shows at first, one night a week is not very much. What is she answering?",
+          "Is she giving an example, or answering a worry?"
+        ],
+        "praise": "Right. Although lets the writer admit a doubt and then answer it."
+      },
+      {
+        "type": "choose",
+        "say": "Which is the best concluding section for Ava's piece?",
+        "options": [{"text": "Screens were invented a long time ago."}, {"text": "For all these reasons, our family should try screen-free Wednesdays. We would talk more, pick up our hobbies and sleep better. Let's try it for one month."}, {"text": "Also, screen-free nights would save electricity, which is another reason."}],
+        "answer": 1,
+        "hints": [
+          "A conclusion goes back to the opinion. Which choice mentions screen-free Wednesdays?",
+          "Which one wraps up all the reasons without adding a new one?"
+        ],
+        "praise": "Yes. It goes back to the opinion, wraps up every reason and ends with a call to action."
+      },
+      {
+        "type": "done",
+        "say": "You linked ideas with words, phrases and clauses, and chose a strong conclusion!",
+        "offscreen": "Tell a grown-up your opinion about the best day of the week, with one reason joined by because or since, and a one-sentence conclusion."
+      }
+    ]
+  }
+}

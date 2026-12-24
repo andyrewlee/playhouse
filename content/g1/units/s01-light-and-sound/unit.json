@@ -1,0 +1,78 @@
+{
+  "id": "g1-s01",
+  "number": 60,
+  "title": "Light and sound",
+  "theme": "How do we see and hear? Find the shaking behind every sound, make rice hop with noise, look into a dark box, and test what light does when something gets in its way.",
+  "lessons": ["g1-s01-l01", "g1-s01-l02", "g1-s01-l03", "g1-s01-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g1-s01-check-01",
+      "prompt": "Stretch a rubber band over a box and pluck it. Say: 'What makes the sound? How can you stop it?'",
+      "lookFor": "The band is shaking. Touching it stops the shaking and the sound.",
+      "ifNotYet": "Revisit g1-s01-l01. Play Hush the Band from that lesson and name what shakes each time, then ask again with a pot lid.",
+      "standards": ["1-PS4-1"],
+      "lessons": ["g1-s01-l01"]
+    },
+    {
+      "id": "g1-s01-check-02",
+      "prompt": "Say: 'A cat sits in a room with no light at all. Can you see the cat? What do you need?'",
+      "lookFor": "No. You need light to land on the cat.",
+      "ifNotYet": "Revisit g1-s01-l03. Put a new thing in the dark box each morning for a few days, and let your child say what is needed before the door is opened.",
+      "standards": ["1-PS4-2"],
+      "lessons": ["g1-s01-l03"]
+    },
+    {
+      "id": "g1-s01-check-03",
+      "prompt": "Put out a flashlight, a clear bag, a sheet of tissue paper and a cereal box. Say: 'Guess what the light will do with each one. Then test it.'",
+      "lookFor": "Most goes through the bag, a little goes through the tissue paper, and none goes through the box. Your child checks the wall to see.",
+      "ifNotYet": "Revisit g1-s01-l04. Test two kitchen things each evening, with a guess first.",
+      "standards": ["1-PS4-3"],
+      "lessons": ["g1-s01-l04"]
+    },
+    {
+      "id": "g1-s01-check-04",
+      "prompt": "Put sugar or rice on plastic wrap over a bowl. Say: 'Make it jump with no touching and no blowing. Then make it jump higher.'",
+      "lookFor": "Makes a sound near the bowl, then a louder or closer one, and says the sound shakes the wrap.",
+      "ifNotYet": "Revisit g1-s01-l02. Play Rice Rocket and ask before each bang, 'What will the sound do?'",
+      "standards": ["1-PS4-1"],
+      "lessons": ["g1-s01-l02"]
+    },
+    {
+      "id": "g1-s01-check-05",
+      "prompt": "Say: 'I'm in a dark cave. I can see a glowing watch, but not the rock next to it. Why?'",
+      "lookFor": "The watch makes its own light. The rock has no light on it.",
+      "ifNotYet": "Revisit g1-s01-l03. Put a flashlight that is on, and then a spoon, in the closed box and compare them.",
+      "standards": ["1-PS4-2"],
+      "lessons": ["g1-s01-l03"]
+    },
+    {
+      "id": "g1-s01-check-06",
+      "prompt": "Dim the room. Give your child a flashlight and a mirror. Say: 'Point the flashlight at me, at my knees. Now get the light onto the door.'",
+      "lookFor": "Uses the mirror to bounce the beam, and can say that the light bounced.",
+      "ifNotYet": "Revisit g1-s01-l04. Play Around the Corner with just the easiest note.",
+      "standards": ["1-PS4-3"],
+      "lessons": ["g1-s01-l04"]
+    },
+    {
+      "id": "g1-s01-check-m1",
+      "prompt": "Say: 'You are in your room at night with the door shut and the lamp off. Someone rings a bell in the hall. Can you hear it? Can you see it? Why?'",
+      "lookFor": "You can hear it, because the shaking comes through the air and the door. You can't see it, because the door blocks the light.",
+      "ifNotYet": "Revisit g1-s01-l01 and g1-s01-l04. Ring a pot lid behind a shut door and ask 'What got to you? What didn't?'",
+      "standards": ["1-PS4-1", "1-PS4-3"],
+      "lessons": ["g1-s01-l01", "g1-s01-l04"]
+    },
+    {
+      "id": "g1-s01-check-m2",
+      "prompt": "Say: 'A toy is in a shut box. I can make the box out of clear plastic or cardboard. Which one lets me see the toy? Tell me what the light does.'",
+      "lookFor": "Clear plastic. Light goes in through it, lands on the toy and comes back out to our eyes. Cardboard blocks it.",
+      "ifNotYet": "Revisit g1-s01-l03 and g1-s01-l04. Tape clear plastic over the little door of the dark box, then cardboard, and look each time.",
+      "standards": ["1-PS4-2", "1-PS4-3"],
+      "lessons": ["g1-s01-l03", "g1-s01-l04"]
+    }
+  ]
+}

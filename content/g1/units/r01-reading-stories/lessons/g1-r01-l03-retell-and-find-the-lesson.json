@@ -1,0 +1,175 @@
+{
+  "id": "g1-r01-l03",
+  "order": 3,
+  "title": "Retell a story and find its lesson",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.1.2", "RL.1.1"],
+  "objective": "Your child retells a story in order, beginning, middle and end, including the key details: the characters, the setting, the problem and how it is solved. They tell the story's central message or lesson in their own words and answer questions that show how they know.",
+  "objectiveChild": "I can retell a story with the important parts and tell what lesson it teaches.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The story Sam's Tall Tower in this lesson",
+    "15 to 20 building blocks, plastic cups or small boxes",
+    "A sheet of paper folded into three parts",
+    "Crayons",
+    "A phone that records"
+  ],
+  "vocabulary": [
+    {"word": "retell", "meaning": "Tell a story again in your own words, in order."},
+    {"word": "problem", "meaning": "What goes wrong or what a character needs to fix in a story."},
+    {"word": "solution", "meaning": "How the problem gets fixed."},
+    {
+      "word": "lesson",
+      "meaning": "The big idea a story teaches you about life, also called the central message."
+    }
+  ],
+  "prerequisites": ["g1-r01-l02", "k3-r01-l04"],
+  "checks": [
+    {
+      "id": "g1-r01-l03-c1",
+      "prompt": "Say: 'Retell Sam's Tall Tower to me, from the beginning to the end.'",
+      "lookFor": "The events in order, with the characters (Sam and June), the problem (the tower kept falling and Sam wanted to give up) and the solution (a wider bottom, building slowly and carefully).",
+      "ifNotYet": "Use the folded paper: draw one picture for the beginning, middle and end together, then retell by touching each part.",
+      "standards": ["RL.1.2"],
+      "milestone": "Retells in order with the characters, the problem and the solution, without your prompting."
+    },
+    {
+      "id": "g1-r01-l03-c2",
+      "prompt": "Ask: 'What lesson does this story teach? What happened in the story that shows it?'",
+      "lookFor": "A lesson such as 'Don't give up' or 'If it doesn't work, try a new way', with a detail such as Sam tried again with four blocks on the bottom.",
+      "ifNotYet": "Ask: 'What did Sam want to do after the crash? What did he do instead? What happened when he tried again?' Then ask for the lesson again.",
+      "standards": ["RL.1.2", "RL.1.1"],
+      "milestone": "Tells the lesson in their own words and backs it up with one detail."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-r01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Retell a story and find its lesson",
+        "instructions_parent": "Reread Sam's Tall Tower together, taking turns by paragraph. Then read each task aloud. Your child answers out loud, and you tick Done.",
+        "items": [
+          {"type": "passage", "part": "Sam's Tall Tower"},
+          {"type": "oral", "text": "Who are the characters?"},
+          {"type": "oral", "text": "Where does the story happen?"},
+          {"type": "oral", "text": "Bilal walks in late. Tell Bilal what happens at the beginning."},
+          {"type": "oral", "text": "What is Sam's problem?"},
+          {"type": "oral", "text": "Malik's block tower keeps falling down too. What did June notice that could help Malik?"},
+          {"type": "oral", "text": "How does Sam solve the problem?"},
+          {"type": "oral", "text": "How does the story end?"},
+          {"type": "oral", "text": "Hana says the lesson is \"Build fast.\" Is Hana right? What lesson does the story teach?"},
+          {"type": "oral", "text": "Diego missed story time. Retell the whole story to Diego in three or four sentences."},
+          {"type": "oral", "text": "Tell about a time you kept trying until something worked. Is it the same lesson?"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read Sam's Tall Tower together before this game.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "When you retell a story, you tell the beginning, the middle and the end, with the important parts.",
+        "show": {"text": "Beginning. Middle. End."}
+      },
+      {
+        "type": "order",
+        "say": "Put Sam's story in order, first to last.",
+        "items": [
+          {"text": "Sam stacks blocks fast and the tower crashes."},
+          {"text": "Sam says, 'I give up!'"},
+          {"text": "June shows him the bottom was too small."},
+          {"text": "Sam builds slowly with a wide bottom."},
+          {"text": "The tower is taller than Sam!"}
+        ],
+        "hints": [
+          "What happened at the very beginning, when Sam built fast?",
+          "What did June do right after Sam wanted to quit?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What was Sam's problem?",
+        "options": [
+          {"text": "His tower kept falling down."},
+          {"text": "He had no blocks."},
+          {"text": "June took his blocks."}
+        ],
+        "answer": 0,
+        "hints": [
+          "What went CRASH at the start of the story?",
+          "Sam said, 'But it always falls.' What always fell?"
+        ],
+        "praise": "Yes, the tower kept falling. You found the problem."
+      },
+      {
+        "type": "choose",
+        "say": "How did Sam solve the problem?",
+        "options": [
+          {"text": "He stopped building."},
+          {"text": "He built slowly with a wide bottom."},
+          {"text": "He used glue."}
+        ],
+        "answer": 1,
+        "hints": [
+          "How many big blocks did Sam put on the bottom the second time?",
+          "Did Sam build fast or slowly the second time?"
+        ],
+        "praise": "Right. A wide bottom and careful building. That is the solution."
+      },
+      {
+        "type": "choose",
+        "say": "Lily retold the story. Her retell has a big part missing. What did she leave out? Her retell: Sam built a tower. Then it was taller than Sam.",
+        "options": [
+          {"text": "The tower fell and Sam tried a new way."},
+          {"text": "Sam has a cousin."},
+          {"text": "The blocks were on a rug."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Did Lily tell the problem?",
+          "What happened in the middle, before the tower got tall?"
+        ],
+        "praise": "Yes! She left out the problem and the solution, the most important parts."
+      },
+      {
+        "type": "choose",
+        "say": "What lesson does Sam's Tall Tower teach?",
+        "options": [
+          {"text": "Always build as fast as you can."},
+          {"text": "Blocks are not fun."},
+          {"text": "Don't give up. Try a new way."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Sam wanted to give up. Did he?",
+          "June said, 'You didn't give up, and you tried it a new way.' What does that teach us?"
+        ],
+        "praise": "Yes. Don't give up, try a new way. You found the big idea."
+      },
+      {
+        "type": "choose",
+        "say": "Here is a new story. Mia's kite fell three times. She asked Dad to help, and they found a windier spot. Then it flew high! What is the lesson?",
+        "options": [
+          {"text": "Kites are bad."},
+          {"text": "Keep trying, and ask for help."},
+          {"text": "Stay inside."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Did Mia quit after the kite fell?",
+          "Who helped Mia? What happened after she got help?"
+        ],
+        "praise": "Right! Keep trying and ask for help. You found the lesson in a new story."
+      },
+      {
+        "type": "done",
+        "say": "You retold the story and found its lesson!",
+        "offscreen": "Retell a story you know to a grown-up, beginning, middle and end, and tell its lesson."
+      }
+    ]
+  }
+}

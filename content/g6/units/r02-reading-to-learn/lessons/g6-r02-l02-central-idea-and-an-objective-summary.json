@@ -1,0 +1,167 @@
+{
+  "id": "g6-r02-l02",
+  "order": 2,
+  "title": "Central idea and an objective summary",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.6.2", "RI.6.1"],
+  "objective": "Your child works out the central idea of an article about the Dust Bowl and explains how particular details from different sections convey it, citing the text. Then they write an objective summary in their own words, leaving out personal opinions and judgments.",
+  "objectiveChild": "I can find the central idea of a text, show how details build it, and summarize the text without my own opinions.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The article The Dust Bowl: When the Soil Blew Away, printed in large type",
+    "Two pie pans or plates",
+    "Dry, loose dirt or sand",
+    "A clump of grass with its roots, or a small potted plant",
+    "Two drinking straws",
+    "About 20 sticky notes",
+    "Index cards",
+    "A red pencil",
+    "A large sheet of paper",
+    "A marker",
+    "Two pencils"
+  ],
+  "vocabulary": [
+    {"word": "central idea", "meaning": "The most important point a whole text is built to explain."},
+    {"word": "convey", "meaning": "To carry or communicate an idea to the reader."},
+    {"word": "objective", "meaning": "Reporting facts without adding personal feelings or judgments."},
+    {"word": "summary", "meaning": "A short retelling of a text's most important ideas in your own words."},
+    {"word": "judgment", "meaning": "An opinion about whether something is good, bad, right or wrong."},
+    {"word": "conservation", "meaning": "Protecting something, such as soil or water, so it is not wasted or destroyed."}
+  ],
+  "prerequisites": ["g6-r02-l01", "g5-r02-l02"],
+  "checks": [
+    {
+      "id": "g6-r02-l02-c1",
+      "prompt": "Ask: 'What is the central idea of The Dust Bowl: When the Soil Blew Away? Show me two details from different sections that convey it.'",
+      "lookFor": "The Dust Bowl was caused by drought together with farming that removed the grass that held the soil, and it led to farming methods that protect the soil. Details such as the roots that held soil \"even through dry years,\" the millions of acres plowed up, or the contour plowing and shelterbelts, each with a sentence on how it builds the idea.",
+      "ifNotYet": "Have your child write a headline for each section, then ask 'What one sentence covers all of these?' Then ask 'Which detail proves the first half of your sentence? Which proves the second half?'",
+      "standards": ["RI.6.2", "RI.6.1"],
+      "milestone": "Determines a central idea and explains how details convey it."
+    },
+    {
+      "id": "g6-r02-l02-c2",
+      "prompt": "Ask your child to write a summary of the article in four or five sentences, then read it to you.",
+      "lookFor": "The central idea first, one key point from each section, in your child's own words, with no opinion words such as sad, foolish, greedy, amazing or best.",
+      "ifNotYet": "Read the summary aloud one sentence at a time and ask 'Is this the text, or is this you?' Cross out the opinions together, then use the section headlines to fill any gap.",
+      "standards": ["RI.6.2"],
+      "milestone": "Writes an objective summary without personal opinions or judgments."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-r02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Central idea and an objective summary",
+        "instructions_parent": "Reread the article, with your child reading Drought and dust aloud on their own. Then read each question aloud; your child writes the answers on the lines.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Ingrid's grandmother grew up in Oklahoma and heard about Black Sunday as a girl. What happened that day? Quote one detail.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What held the soil of the plains in place for thousands of years?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Kwame's great-grandfather grew wheat in Kansas in the 1920s. Give two reasons the text gives for why farmers like him plowed up so much grassland.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What is the central idea of the section Drought and dust?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What is the central idea of the whole article? Write it in one sentence.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Choose two details from different sections and explain how each one helps convey the central idea.", "answer": "lines", "lines": 4},
+          {"type": "choice", "text": "Fatima wrote these sentences for her summary. Which belong in an objective summary?", "choices": ["(a) Workers planted long rows of trees to slow the wind.", "(b) It is sad that so many families had to leave.", "(c) A drought in the 1930s left plowed fields bare.", "(d) Contour plowing is the smartest invention in farming history."]},
+          {"type": "problem", "text": "Help Fatima fix the sentences from question 7 that don't belong: rewrite them so they are objective, or explain why they should be left out.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Find one sentence in the article where the author makes a judgment, and explain how you would report it in a summary.", "answer": "lines", "lines": 3},
+          {"type": "write", "text": "Write an objective summary of the whole article in four to six sentences.", "lines": 6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read The Dust Bowl: When the Soil Blew Away together before this game. Your child picks the central idea, finds supporting details, sorts what belongs in an objective summary and orders the article's chain of events.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "The central idea is what the whole text is built to explain. An objective summary reports it, without your opinions.",
+        "show": {"text": "Central idea + key details, no opinions"}
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence best states the central idea of the whole article?",
+        "options": [
+          {"text": "Black Sunday was a huge dust storm on April 14, 1935."},
+          {"text": "Drought plus farming that stripped away the grass caused the Dust Bowl, and people learned to protect the soil."},
+          {"text": "The farmers of the plains should have known better than to plow."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Does the sentence cover every section, or only the opening?",
+          "Is the sentence reporting what the article explains, or judging people?"
+        ],
+        "praise": "Yes. That sentence covers the causes and the response, with no judgment."
+      },
+      {
+        "type": "choose",
+        "say": "Which detail best shows that drought alone does not explain the dust storms?",
+        "options": [
+          {"text": "One storm carried dust to cities on the East Coast."},
+          {"text": "Families hung wet sheets over windows."},
+          {"text": "Grass roots held the soil in place, even through dry years."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which detail tells what kept the soil from blowing away before the farms came?",
+          "Look for the detail that mentions dry years from long before the 1930s."
+        ],
+        "praise": "Right. The land had survived dry years before, while the grass was still there."
+      },
+      {
+        "type": "sort",
+        "say": "Which sentences belong in an objective summary?",
+        "bins": [{"text": "Belongs in an objective summary"}, {"text": "Leave it out"}],
+        "items": [
+          {"text": "Farmers plowed up millions of acres of prairie grass to grow wheat.", "bin": 0},
+          {"text": "A long drought left the bare fields to blow away in dust storms.", "bin": 0},
+          {"text": "The farmers were greedy and foolish.", "bin": 1},
+          {"text": "I think the shelterbelts were the best idea of all.", "bin": 1}
+        ],
+        "hints": [
+          "For each sentence, ask: does it report what the article says, or what someone thinks?",
+          "Look for judging words such as greedy, foolish, best and I think."
+        ],
+        "praise": "Well sorted. You kept the facts and left out the opinions."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is the objective way to report the author's judgment?",
+        "options": [
+          {"text": "The author concludes that human choices made the natural disaster worse."},
+          {"text": "Human choices were the worst thing about the Dust Bowl."},
+          {"text": "Everyone agrees the farmers caused the Dust Bowl."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Which sentence tells whose idea it is?",
+          "Which sentence matches what the last paragraph says, without adding to it?"
+        ],
+        "praise": "Exactly. You reported the author's view without adding your own."
+      },
+      {
+        "type": "order",
+        "say": "Put the chain of events in the order the article explains it.",
+        "items": [
+          {"text": "Prairie grasses hold the soil for thousands of years."},
+          {"text": "Farmers plow up millions of acres to plant wheat."},
+          {"text": "A long drought leaves the fields bare."},
+          {"text": "Black blizzards blow the dry soil away."},
+          {"text": "Farmers learn contour plowing and plant shelterbelts."}
+        ],
+        "hints": [
+          "What was on the plains before the settlers came?",
+          "Which had to happen first: the fields being plowed, or the soil blowing away?"
+        ],
+        "praise": "Nice work. That chain is the backbone of a good summary."
+      },
+      {
+        "type": "done",
+        "say": "You found the central idea, traced the details that build it and kept your summary objective!",
+        "offscreen": "Tell your grown-up about a show or game you like in three sentences, with no opinions at all."
+      }
+    ]
+  }
+}

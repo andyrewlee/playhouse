@@ -1,0 +1,180 @@
+{
+  "id": "g5-m10-l04",
+  "order": 4,
+  "title": "Graphing data and what the points mean",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.G.A.2", "MP2"],
+  "objective": "Your child graphs real data from a table in the first quadrant: they label each axis with what it measures and its unit, choose a scale that fits the numbers, and plot each row of the table as an ordered pair. Then they explain what single points mean in the situation, such as (3, 11) meaning a plant was 11 centimeters tall after 3 weeks, and use the graph to answer questions, such as when hikers stopped to rest.",
+  "objectiveChild": "I can graph data from a table and tell what each point means in the real situation.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": ["8 matching cups that nest inside each other", "A ruler with centimeters", "Graph paper", "Sticky notes", "Colored pencils", "A pencil", "Two dice"],
+  "vocabulary": [
+    {
+      "word": "data",
+      "meaning": "Facts and numbers collected about something, such as a plant's height each week."
+    },
+    {
+      "word": "axis label",
+      "meaning": "Words beside an axis that say what it measures and in what unit, such as 'height in centimeters'."
+    },
+    {
+      "word": "scale",
+      "meaning": "How much each grid line on an axis counts by, such as by 1s, 2s or 5s. It stays the same all along the axis."
+    },
+    {
+      "word": "trend",
+      "meaning": "The way the points move as you read the graph from left to right: going up, going down or staying level."
+    }
+  ],
+  "prerequisites": ["g5-m10-l03"],
+  "checks": [
+    {
+      "id": "g5-m10-l04-c1",
+      "prompt": "Write this table: Week 0, 1, 2, 3, 4 and Height in centimeters 2, 5, 8, 11, 14. Say: 'Make a graph of this data. Label both axes and choose a scale.'",
+      "lookFor": "The x-axis labeled weeks and the y-axis labeled height in centimeters, an even scale (for example counting by 1s or 2s) that reaches at least 14, and the points (0, 2), (1, 5), (2, 8), (3, 11) and (4, 14) plotted.",
+      "ifNotYet": "Write each column of the table as an ordered pair first. Look at the biggest number together and ask 'What can each line count by so we reach it?' Graph one small table a day for a week, then ask again.",
+      "standards": ["5.G.A.2"],
+      "milestone": "All checks right on one day, with labeled axes and each point explained in a sentence."
+    },
+    {
+      "id": "g5-m10-l04-c2",
+      "prompt": "Point to (3, 11) and (0, 2) on the plant graph. Say: 'What does each of these points mean about the plant?'",
+      "lookFor": "(3, 11): after 3 weeks the plant was 11 centimeters tall. (0, 2): at the start it was already 2 centimeters tall.",
+      "ifNotYet": "Use a sentence frame: 'After ___ weeks, the plant was ___ centimeters tall.' Read the axis labels aloud before every point. Explain two points a day for a week, then ask again.",
+      "standards": ["5.G.A.2"],
+      "milestone": "All checks right on one day, with labeled axes and each point explained in a sentence."
+    },
+    {
+      "id": "g5-m10-l04-c3",
+      "prompt": "Show a hike graph with the points (0, 0), (1, 3), (2, 6), (3, 8) and (4, 8). The x-axis is hours and the y-axis is miles walked. Say: 'What happened between hour 3 and hour 4? How do you know from the points?'",
+      "lookFor": "The hikers stopped, because the miles walked stayed at 8 from hour 3 to hour 4, so the points are level.",
+      "ifNotYet": "Read each point as a sentence ('after 3 hours, 8 miles') and ask 'Did the miles change?' Read one graph with a level part a day for a week, then ask again.",
+      "standards": ["5.G.A.2"],
+      "milestone": "All checks right on one day, with labeled axes and each point explained in a sentence."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m10-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Graphing data and what the points mean",
+        "instructions_parent": "Your child draws each graph on the grid printed with it: they draw and label both axes, choose a scale, and plot the points. A ruler helps with the axes.",
+        "items": [
+          {"type": "problem", "text": "Ayesha weighed the family puppy each month: Month 0, 1, 2, 3, 4 and Weight in pounds 3, 6, 9, 12, 15. Write each column as an ordered pair.", "answer": "lines", "lines": 1, "visual": {"kind": "table", "rows": [["Month", "0", "1", "2", "3", "4"], ["Weight in pounds", "3", "6", "9", "12", "15"]], "header": false}},
+          {"type": "problem", "text": "Graph the puppy data. Label both axes and choose a scale.", "answer": "none", "visual": {"kind": "grid", "rows": 10, "cols": 14, "cell": 0.25}},
+          {"type": "problem", "text": "What does the point (2, 9) mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What does the point (0, 3) mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "If the puppy keeps gaining the same amount each month, what point comes next? What does it mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Tickets to the school play cost $7 each. Make a table for 1, 2, 3 and 4 tickets, then graph it with x as the number of tickets and y as the total cost in dollars.", "answer": "none", "visual": [{"kind": "table", "rows": [["Number of tickets", "1", "2", "3", "4"], ["Total cost in dollars", "", "", "", ""]], "header": false}, {"kind": "grid", "rows": 10, "cols": 14, "cell": 0.25}]},
+          {"type": "problem", "text": "On the ticket graph, what does the point (3, 21) mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Haruto's bike ride graph has the points (0, 0), (1, 10), (2, 10) and (3, 18). The x-axis is hours and the y-axis is miles. What happened in the second hour?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "In problem 8, how many miles did Haruto ride in the third hour?", "answer": "box"},
+          {"type": "problem", "text": "Obi's jumping jack data goes up to 60, and the graph has 12 grid lines going up from 0. What should each grid line count by?", "answer": "box"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {
+        "type": "show",
+        "say": "When you graph a real situation, each axis gets a label and a unit. On a plant graph, the point (3, 11) means after 3 weeks the plant was 11 centimeters tall.",
+        "show": [{"text": "x-axis: weeks"}, {"text": "y-axis: height in cm"}, {"text": "(3, 11)"}]
+      },
+      {
+        "type": "choose",
+        "say": "A graph shows a plant's height. The x-axis is weeks and the y-axis is height in centimeters. What does the point (4, 14) mean?",
+        "options": [
+          {"text": "After 14 weeks, the plant was 4 centimeters tall"},
+          {"text": "After 4 weeks, the plant was 14 centimeters tall"},
+          {"text": "The plant grew 18 centimeters"}
+        ],
+        "answer": 1,
+        "hints": [
+          "What does the x-axis measure on this graph? Which number goes with it?",
+          "Read the first number with the x-axis label and the second number with the y-axis label."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "On the same plant graph, what does the point (0, 2) mean?",
+        "options": [
+          {"text": "The plant was 2 centimeters tall at the start"},
+          {"text": "The plant did not grow at all"},
+          {"text": "After 2 weeks, the plant was 0 centimeters tall"}
+        ],
+        "answer": 0,
+        "hints": [
+          "The x-coordinate is 0. How many weeks have passed at week 0?",
+          "The y-coordinate is the height. How tall was the plant when no weeks had passed?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Your data goes up to 40 and your graph paper has 10 grid lines going up from 0. What should each grid line count by so the y-axis reaches 40?",
+        "options": [{"text": "2"}, {"text": "4"}, {"text": "10"}],
+        "answer": 1,
+        "hints": [
+          "If each line counted by 2, how high would 10 lines reach? Is that enough?",
+          "What number times 10 makes 40?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A hike graph has the points (2, 6) and (3, 8). The x-axis is hours and the y-axis is miles walked. How many miles did the hikers walk during the third hour?",
+        "options": [{"text": "2 miles"}, {"text": "3 miles"}, {"text": "14 miles"}],
+        "answer": 0,
+        "hints": [
+          "Which coordinate tells the miles walked?",
+          "How many miles had they walked after hour 2, and how many after hour 3? Find the difference."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The hike graph also has the points (3, 8) and (4, 8). What happened between hour 3 and hour 4?",
+        "options": [
+          {"text": "The hikers walked 8 more miles"},
+          {"text": "The hikers stopped: their miles stayed at 8"},
+          {"text": "The hikers walked back to the start"}
+        ],
+        "answer": 1,
+        "hints": [
+          "What is the y-coordinate at hour 3? What is it at hour 4?",
+          "If the miles walked did not change, were the hikers moving?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tickets cost $6 each. On a graph, x is the number of tickets and y is the total cost in dollars. Which point belongs on the graph?",
+        "options": [{"text": "(30, 5)"}, {"text": "(5, 11)"}, {"text": "(5, 30)"}],
+        "answer": 2,
+        "hints": [
+          "Which number goes first: the number of tickets or the cost?",
+          "How much do five tickets cost at $6 each?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps for graphing a table of data in order.",
+        "items": [
+          {"text": "Look at the table to see how big the numbers get"},
+          {"text": "Draw and label the axes with a scale that fits"},
+          {"text": "Plot each column of the table as a point"},
+          {"text": "Say what the points mean"}
+        ],
+        "hints": [
+          "You need to know how big the numbers get before you can number the axes. What comes first?",
+          "You can't plot a point until there are axes to plot it on. What comes right before plotting?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You graphed real data and told what the points mean.",
+        "offscreen": "Count your jumping jacks so far after 10, 20 and 30 seconds while a grown-up times you. Graph the data and tell the grown-up what one point means."
+      }
+    ]
+  }
+}

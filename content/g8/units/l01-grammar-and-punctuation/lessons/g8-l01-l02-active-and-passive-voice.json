@@ -1,0 +1,135 @@
+{
+  "id": "g8-l01-l02",
+  "order": 2,
+  "title": "Active and passive voice",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.8.1.b"],
+  "objective": "Your child forms and uses verbs in the active voice, where the subject does the action (The storm knocked down three trees), and the passive voice, where the subject receives the action (Three trees were knocked down by the storm). They build the passive with a form of be plus a past participle in several tenses, change sentences from one voice to the other, and tell a passive verb apart from a look-alike such as was tired or was chasing.",
+  "objectiveChild": "I can tell active voice from passive voice and change a sentence from one to the other.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "An empty cookie package or plate",
+    "A toy car or a ball",
+    "Six blocks, plastic cups or paperback books",
+    "Index cards",
+    "A marker",
+    "Two colored pencils",
+    "Lined paper",
+    "A pencil",
+    "A newspaper or news website article",
+    "A timer"
+  ],
+  "vocabulary": [
+    {"word": "voice", "meaning": "Whether the subject of a sentence does the action or receives it."},
+    {"word": "active voice", "meaning": "The subject does the action: The chef burned the toast."},
+    {"word": "passive voice", "meaning": "The subject receives the action. The verb is a form of be plus a past participle: The toast was burned (by the chef)."},
+    {"word": "past participle", "meaning": "The verb form that follows has or was, often ending in -ed or -en: cleaned, chosen, written, broken."},
+    {"word": "agent", "meaning": "In a passive sentence, the one who does the action, often in a by phrase. It can be left out: The window was broken (by whom?)."}
+  ],
+  "prerequisites": ["g8-l01-l01"],
+  "checks": [
+    {
+      "id": "g8-l01-l02-c1",
+      "prompt": "Write: 'The committee will choose the winner on Friday.' Ask your child to rewrite it in the passive voice and say which words changed.",
+      "lookFor": "The winner will be chosen by the committee on Friday (by the committee may be left out). The receiver, the winner, moved to the front; will choose became will be chosen (a form of be plus the past participle, same future tense); the committee moved into a by phrase.",
+      "ifNotYet": "For a few days, your child flips one active sentence a day into the passive, first circling the doer and the receiver, then writing the be verb in the same tense.",
+      "standards": ["L.8.1.b"],
+      "milestone": "Secure: correct passive in the same tense, with the changes named."
+    },
+    {
+      "id": "g8-l01-l02-c2",
+      "prompt": "Write: 'The bread was baked this morning.' 'The baker was tired.' 'The baker was slicing bread.' Ask: 'Which of these is passive? Prove it.'",
+      "lookFor": "Only The bread was baked this morning is passive: the bread receives the action, and the verb is was plus the past participle baked (you can add by the baker). The baker was tired uses was with an adjective; The baker was slicing bread is active, because the baker does the slicing.",
+      "ifNotYet": "Play Voice flip for a few days with three look-alike cards a day, asking 'Does the subject do it or get it done to it?' for each.",
+      "standards": ["L.8.1.b"],
+      "milestone": "Secure: only the first chosen, with the be plus participle reason."
+    },
+    {
+      "id": "g8-l01-l02-c3",
+      "prompt": "Write: 'The trophy was finally lifted by the exhausted captain.' and 'The cookies have been eaten.' Ask your child to rewrite both in the active voice. For the second, ask: 'What did you have to add, and why?'",
+      "lookFor": "The exhausted captain finally lifted the trophy. For the second, your child must supply a doer, such as Someone has eaten the cookies or My brother has eaten the cookies, because the passive sentence left the agent out.",
+      "ifNotYet": "For a few days, your child finds one passive sentence in a news article and rewrites it in the active voice, naming a doer if the article left one out.",
+      "standards": ["L.8.1.b"],
+      "milestone": "Secure: both rewritten correctly, with the missing doer explained."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-l01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Active and passive voice",
+        "instructions_parent": "Your child works through the page and writes each answer on the lines. For 1 to 3, your child circles Active or Passive. Ask them to name the subject and say whether it does the action or receives it.",
+        "items": [
+          {"type": "choice", "text": "Active or passive: Your package was delivered to the porch at 12:40.", "choices": ["Active", "Passive"]},
+          {"type": "choice", "text": "Active or passive: Ms. Okafor delivered the package to the porch at 12:40.", "choices": ["Active", "Passive"]},
+          {"type": "choice", "text": "Active or passive: Ms. Okafor was delivering packages all afternoon.", "choices": ["Active", "Passive"]},
+          {"type": "problem", "text": "Rewrite in the passive: The seventh graders planted six maple trees.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Rewrite in the passive, keeping the tense: The city will repair the bridge by June.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Rewrite in the passive, keeping the tense: Someone has stolen my bike.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Rewrite in the active: The song was written by my cousin Haruto.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Rewrite in the active: The winners are being announced by the principal.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Explain why \"The lake was frozen solid\" might not be passive, and write a version that clearly is.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Explain why \"The baby cried\" can't be put in the passive voice.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "In the active voice, the subject does the action. In the passive voice, the subject receives it, and the verb is a form of be plus a past participle.", "show": {"text": "Active: Maya painted the mural. Passive: The mural was painted by Maya."}},
+      {
+        "type": "choose",
+        "say": "Which sentence is in the passive voice?",
+        "options": [{"text": "The workers built the bridge in 1932."}, {"text": "The bridge stood for ninety years."}, {"text": "The bridge was built in 1932."}],
+        "answer": 2,
+        "hints": ["In which sentence does the subject receive the action instead of doing it?", "Look for a form of be, such as was, followed by a past participle like built."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is the passive version of 'The storm knocked down three trees'?",
+        "options": [{"text": "Three trees were knocked down by the storm."}, {"text": "Three trees knocked down the storm."}, {"text": "The storm was knocking down three trees."}],
+        "answer": 0,
+        "hints": ["In the passive version, the receiver of the action comes first. What received the action?", "The verb needs a form of be plus knocked, and the storm moves into a by phrase."]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the sentences. Is the verb passive, or not?",
+        "bins": [{"text": "Passive: a form of be plus a past participle"}, {"text": "Not passive"}],
+        "items": [
+          {"text": "Our car was towed.", "bin": 0},
+          {"text": "The players are being called.", "bin": 0},
+          {"text": "The prize will be awarded tonight.", "bin": 0},
+          {"text": "The coach is calling the players.", "bin": 1},
+          {"text": "The dog was sleepy.", "bin": 1},
+          {"text": "Lena was writing a letter.", "bin": 1}
+        ],
+        "hints": ["Ask about each subject: does it do the action, or is the action done to it?", "Sleepy is an adjective, and writing and calling are -ing forms, so those subjects are not receiving an action."]
+      },
+      {
+        "type": "choose",
+        "say": "Which passive sentence leaves out who did the action?",
+        "options": [{"text": "The lights were left on by Theo."}, {"text": "The lights were left on."}, {"text": "Theo left the lights on."}],
+        "answer": 1,
+        "hints": ["A passive sentence can name the doer in a by phrase, or skip it. Which sentences are passive?", "Of the two passive sentences, which one has no by phrase?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is the active version of 'The cake was eaten by the twins'?",
+        "options": [{"text": "The cake ate the twins."}, {"text": "The twins were eating by the cake."}, {"text": "The twins ate the cake."}],
+        "answer": 2,
+        "hints": ["Who did the eating? That doer becomes the subject in the active voice.", "Keep the same past tense: the verb becomes ate, and the cake goes after it."]
+      },
+      {
+        "type": "choose",
+        "say": "Which verb makes this sentence passive? The results ___ tomorrow.",
+        "options": [{"text": "will be posted"}, {"text": "will post"}, {"text": "will be posting"}],
+        "answer": 0,
+        "hints": ["Results can't post anything themselves. Someone posts them. So the results receive the action.", "The passive needs be plus a past participle, the form that usually ends in -ed or -en."]
+      },
+      {"type": "done", "say": "You told active from passive and changed sentences from one voice to the other.", "offscreen": "Find a passive sentence in a news story. Who did the action? Rewrite it in the active voice."}
+    ]
+  }
+}

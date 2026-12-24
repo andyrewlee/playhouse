@@ -1,0 +1,152 @@
+{
+  "id": "g7-r03-l03",
+  "order": 3,
+  "title": "Symbols, units and key terms",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RST.6-8.4"],
+  "objective": "Your child determines the meaning of symbols (+, −, V, A, W, ~), units and prefixes (mA, mAh, Wh, Hz) and domain-specific words (terminal, circuit, voltage, current, cell, capacity) as they are used in a technical article about batteries and chargers. They use clues in the text and the math of the units to check each meaning, and decode real labels from around the house.",
+  "objectiveChild": "I can work out what science symbols, units and key terms mean in the text I'm reading, and use them to read real labels.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The article What the Numbers on a Battery Mean, printed in large type",
+    "An AA or AAA battery (never a button battery)",
+    "A phone charger or wall plug with a printed label",
+    "A power bank, if you have one",
+    "A light bulb box or other labeled package",
+    "A sheet of paper for a decoder chart",
+    "Index cards and sticky notes",
+    "Pencils",
+    "A timer"
+  ],
+  "vocabulary": [
+    {"word": "symbol", "meaning": "A mark or short set of letters that stands for a word or idea, such as V for volts."},
+    {"word": "unit", "meaning": "The standard amount a measurement is counted in, such as volts, amps or meters."},
+    {"word": "prefix", "meaning": "A word part at the start that changes the meaning, such as milli-, one thousandth."},
+    {"word": "domain-specific word", "meaning": "A word with an exact meaning in one subject, such as current in electricity."},
+    {"word": "circuit", "meaning": "A complete loop that electric current can flow around."},
+    {"word": "voltage", "meaning": "The push that drives electric current around a circuit, measured in volts."}
+  ],
+  "prerequisites": ["g7-r03-l02", "g7-r02-l04"],
+  "checks": [
+    {
+      "id": "g7-r03-l03-c1",
+      "prompt": "Point to mAh and Wh on the power bank paragraph. Ask: 'What does each mean, and how are they different? Which clues in the article told you?'",
+      "lookFor": "mAh is milliamp-hours, capacity: how much current a battery can supply over time (10,000 mAh could supply 1,000 mA for 10 hours in theory). Wh is watt-hours, energy: power used over time, found by multiplying amp-hours by volts. Names clues such as the definitions in the same sentence and the prefix milli-.",
+      "ifNotYet": "Reread the mAh and the W and Wh sections with your child, and fill in one decoder chart row for each symbol before asking again.",
+      "standards": ["RST.6-8.4"],
+      "milestone": "Determines the meaning of symbols and units as used in a technical text."
+    },
+    {
+      "id": "g7-r03-l03-c2",
+      "prompt": "Ask: 'What does current mean in this article? What does cell mean here, and in a biology book?'",
+      "lookFor": "Current: the amount of electric charge flowing through a circuit each second, measured in amps (not now, or a river's flow). Cell: one unit that makes electricity, like a single AA, as opposed to a battery of several cells; in biology, the smallest living unit.",
+      "ifNotYet": "Write the word in the middle of a card, the everyday meaning on the left and the science meaning on the right, with the article's sentence copied under the science meaning.",
+      "standards": ["RST.6-8.4"],
+      "milestone": "Determines the meaning of domain-specific words in a specific scientific context."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-r03-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Symbols, units and key terms",
+        "instructions_parent": "Your child rereads the article on their own, with the decoder chart from day 1 nearby, then answers. Questions 5, 6 and 9 need multiplication or division; a calculator is fine for question 9.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "What does V stand for on a battery, and what does it measure?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What does + mark on a battery? According to the article, how do many flashlights and remotes show you which way a battery goes?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Why does a rectangular 9-volt battery have a voltage of 9 volts?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What does the prefix milli- mean in milliamp? Name two other words from the article that use it.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Tevita's tablet charger says 5 V and 3 A. How many watts does it deliver? Show the multiplication.", "answer": "lines", "lines": 1, "work": 0.8},
+          {"type": "problem", "text": "Power bank A is 5,000 mAh and power bank B is 20,000 mAh. In theory, how long could each run a reading light that uses 500 mA?", "answer": "lines", "lines": 2, "work": 1},
+          {"type": "problem", "text": "Write what cell means in this article, then what it means in a biology book. Which clue in the article told you the first meaning?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Malik's laptop charger says INPUT: 100 to 240 V ~ 50/60 Hz. What do the ~ and Hz tell him?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Ingrid is packing for a flight in the United States. Her power bank says 26,800 mAh and has 3.7-volt cells. Find its watt-hours. May she carry it on the plane without special permission?", "answer": "lines", "lines": 2, "work": 1},
+          {"type": "problem", "text": "A friend says, \"My D battery is stronger than my AA, so it has more volts.\" Use two terms from the article to correct the friend.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read What the Numbers on a Battery Mean together first. Your child decodes symbols and units, picks the science meaning of everyday words, multiplies volts by amps and works with the prefix milli-.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Science texts speak in symbols. The meaning is usually hiding near the symbol. Let's decode.",
+        "show": {"text": "V  A  W  mAh  Wh  Hz  ~"}
+      },
+      {
+        "type": "choose",
+        "say": "In the article, what does V on a battery stand for and measure?",
+        "options": [
+          {"text": "Volts: the push that drives current around a circuit"},
+          {"text": "Volume: how big the battery is"},
+          {"text": "Value: how much the battery costs"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Find the section called V is for volts. What is voltage?",
+          "The article says voltage is the push. Which choice says that?"
+        ],
+        "praise": "Yes. You found the definition right after the symbol."
+      },
+      {
+        "type": "sort",
+        "say": "Is each sentence using the word's science meaning from the article, or an everyday meaning?",
+        "bins": [{"text": "Science meaning, as in the article"}, {"text": "Everyday meaning"}],
+        "items": [
+          {"text": "The current through the flashlight bulb is 0.5 amps.", "bin": 0},
+          {"text": "A 9-volt battery holds six cells.", "bin": 0},
+          {"text": "We read about current events at breakfast.", "bin": 1},
+          {"text": "The concert hall was filled to capacity.", "bin": 1}
+        ],
+        "hints": [
+          "Does the sentence talk about electricity, circuits or batteries?",
+          "Current events and a full concert hall aren't about electric charge. Which sentences are?"
+        ],
+        "praise": "Good sorting. The same word can have an exact job in a science text."
+      },
+      {
+        "type": "choose",
+        "say": "A charger supplies 5 V at 2 A. Using the article, how much power does it deliver?",
+        "options": [{"text": "7 W"}, {"text": "10 W"}, {"text": "10 Wh"}],
+        "answer": 1,
+        "hints": [
+          "The article says to multiply volts by amps to get watts.",
+          "5 × 2 = 10. Is power measured in W or Wh?"
+        ],
+        "praise": "Right. 5 V × 2 A = 10 W, and W is the unit for power."
+      },
+      {
+        "type": "choose",
+        "say": "The prefix milli- means one thousandth. How many milliamps make 1 amp?",
+        "options": [{"text": "100 mA"}, {"text": "1,000,000 mA"}, {"text": "1,000 mA"}],
+        "answer": 2,
+        "hints": [
+          "How many millimeters make 1 meter?",
+          "If each milliamp is one thousandth of an amp, how many do you need for a whole amp?"
+        ],
+        "praise": "Exactly. 1,000 mA = 1 A, just like 1,000 mm = 1 m."
+      },
+      {
+        "type": "choose",
+        "say": "A power bank is rated 10,000 mAh. In theory, how long could it supply 2,000 mA?",
+        "options": [{"text": "2 hours"}, {"text": "5 hours"}, {"text": "20 hours"}],
+        "answer": 1,
+        "hints": [
+          "Milliamp-hours means milliamps times hours.",
+          "10,000 ÷ 2,000 = ?"
+        ],
+        "praise": "Yes. The article uses the same example: 2,000 mA for 5 hours."
+      },
+      {
+        "type": "done",
+        "say": "You cracked the code on batteries and chargers!",
+        "offscreen": "Find three labels at home with symbols or units on them. Decode each one for your grown-up, and say which clue helped you."
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "id": "g2-s04-l01",
+  "order": 1,
+  "title": "Fast changes",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["2-ESS1-1"],
+  "objective": "Your child tilts a tray until a layer of rice slides, and shakes a block town, to see how land can sit still and then change in seconds. They collect facts from a model, a passage and a second source about fast changes to land.",
+  "objectiveChild": "I can use more than one source to show that some changes to the land happen fast.",
+  "durationMin": 25,
+  "sessions": 3,
+  "materials": [
+    "A baking tray with a rim",
+    "A cup of dry rice or sand",
+    "6 or 7 books of the same thickness",
+    "Blocks or sugar cubes",
+    "A ruler and a towel",
+    "A library book or web page about volcanoes or earthquakes",
+    "Toothpicks and modeling clay",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "earthquake", "meaning": "A shaking of the ground when huge pieces of rock slip." },
+    { "word": "landslide", "meaning": "Rock and soil sliding down a slope." },
+    { "word": "volcano", "meaning": "An opening in the ground where hot melted rock comes out." },
+    { "word": "lava", "meaning": "Hot melted rock that has come out of the ground." },
+    { "word": "source", "meaning": "Where a fact comes from, such as a book, a person or a test." }
+  ],
+  "prerequisites": ["g2-s03-l04"],
+  "checks": [
+    {
+      "id": "g2-s04-l01-c1",
+      "prompt": "Say: 'Tell me about two things that can change land fast. How long does each take? Where did you find that out?'",
+      "lookFor": "Two true events, each with a rough time and a source, such as 'A volcano grew in a cornfield in a day. We read it.'",
+      "ifNotYet": "Look at your three-column table again, and add one new event from a book each week: what, how long, who says so.",
+      "standards": ["2-ESS1-1"],
+      "milestone": "Uses sources to show that some changes to land are fast and some are slow."
+    },
+    {
+      "id": "g2-s04-l01-c2",
+      "prompt": "Put a few books under the empty tray. Say: 'The hill has been still for a hundred years. My friend says that means it can never slide. What would you tell them? Use our test.'",
+      "lookFor": "It could still slide. The rice was still for several books and then went all at once.",
+      "ifNotYet": "Tilt the rice again and have your child count how many books it stayed still for. Ask, 'Was it safe at book three?'",
+      "standards": ["2-ESS1-1"],
+      "milestone": "Uses sources to show that some changes to land are fast and some are slow."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-s04-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Fast changes",
+        "instructions_parent": "Put the tray and the reading away first. When an answer has no time in it, ask, 'How long would that take?'",
+        "items": [
+          { "type": "problem", "text": "Name two events that can change land quickly.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "What is lava?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "In our test, the rice sat still for a long time and then slid. Draw the tray just before and just after.", "answer": "space", "space": 1.4 },
+          { "type": "choice", "text": "Which would change a hillside faster?", "choices": ["a landslide", "a slowly flowing stream"] },
+          { "type": "choice", "text": "How long does the shaking in most earthquakes last?", "choices": ["a few minutes or less", "a week", "a year"] },
+          { "type": "problem", "text": "The Parícutin volcano erupted for nine years. Why do scientists still call it a fast change?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Ravi read in one book that a landslide took less than a minute. Where else could he look to check it?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "A town is near a steep, bare hill. It has rained for five days. What might happen? What would you tell the people there?", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 5,
+    "screens": [
+      { "type": "show", "say": "Some changes to the land happen while you watch. Which ones?", "show": [{ "picture": "volcano" }, { "picture": "hill" }] },
+      { "type": "choose", "say": "What is a landslide?", "options": [{ "text": "a slow river" }, { "text": "melted rock" }, { "text": "rock and soil rushing down a slope" }], "answer": 2, "hints": ["What did the rice do when the tray got too steep?", "Split the word in two: land, slide."] },
+      { "type": "choose", "say": "A hill has been still for years. After days of heavy rain, it slides. How long does the slide itself often take?", "options": [{ "text": "seconds or minutes" }, { "text": "a hundred years" }, { "text": "a whole winter" }], "answer": 0, "hints": ["Think about the rice. Did it creep or did it rush?", "The waiting was long. Was the slide long too?"] },
+      { "type": "place", "say": "What happens in each one?", "items": [{ "text": "earthquake" }, { "text": "volcano" }, { "text": "landslide" }], "spots": [{ "text": "hot melted rock comes out" }, { "text": "a slope slips down" }, { "text": "the ground shakes" }], "answer": [2, 0, 1], "hints": ["Which one has lava?", "In a quake, things rattle. Which one is that?"] },
+      { "type": "order", "say": "A volcano grew in a cornfield. Put it in order.", "items": [{ "text": "The ground rumbled" }, { "text": "A crack opened" }, { "text": "Ash and stones made a hill" }, { "text": "Lava covered two villages" }], "hints": ["What did people feel before they saw anything?", "The hill grew before the lava reached the villages."] },
+      { "type": "choose", "say": "You read a surprising fact about a volcano. What's the best way to check it?", "options": [{ "text": "Decide if you like it" }, { "text": "Look in another good source" }, { "text": "Read the same page again" }], "answer": 1, "hints": ["Could one book be wrong?", "If two places agree, you can be more sure."] },
+      { "type": "choose", "say": "The ground starts to shake and you are indoors. What should you do?", "options": [{ "text": "Run for the stairs" }, { "text": "Stand by a window" }, { "text": "Get under a sturdy table and hold on" }], "answer": 2, "hints": ["What could fall on you?", "Drop, cover and hold on. Where could you do that?"] },
+      { "type": "done", "say": "You know the land's fast changes!", "offscreen": "Make a small, steep pile of sand or sugar. How high can it go before it slides?" }
+    ]
+  }
+}

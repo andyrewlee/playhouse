@@ -1,0 +1,156 @@
+{
+  "id": "g1-f01-l05",
+  "order": 5,
+  "title": "Letter teams: sh, ch, th, wh",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.1.3.a", "RF.1.3.b"],
+  "objective": "Your child knows the sound each common letter team makes: sh as in ship, ch as in chin, th as in thin and this, and wh as in when. Your child reads and spells short words with these teams, such as shop, chin, bath and whip, treating each team as one sound.",
+  "objectiveChild": "I can read words with sh, ch, th and wh.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "4 index cards or paper squares, one each for sh, ch, th and wh",
+    "4 more index cards for the words ship, chin, bath and when",
+    "About 15 paper letter tiles: a, e, i, o, u, p, t, n, m, s, b, d, g, l, c",
+    "The sound boxes from the last lesson",
+    "Teddy or any stuffed animal",
+    "A cereal box, picture book or junk-mail flyer for each player",
+    "Sticky notes",
+    "A timer",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "letter team", "meaning": "Two letters that stick together to make one new sound, like s and h making /sh/."},
+    {"word": "digraph", "meaning": "The grown-up name for a letter team that makes one sound."},
+    {"word": "decode", "meaning": "To read a word by turning each letter or letter team into its sound and blending them."}
+  ],
+  "prerequisites": ["g1-f01-l04", "k3-f10-l02"],
+  "checks": [
+    {
+      "id": "g1-f01-l05-c1",
+      "prompt": "Show the four team cards one at a time, mixed up: ch, wh, sh, th. 'What sound does this team make?'",
+      "lookFor": "/ch/, /w/ (or /hw/, as your family says it), /sh/, /th/.",
+      "ifNotYet": "Give each team an action for a few days: shh with a finger on the lips, chugging arms for ch, a tongue peek for th and a wave for wh. Say the sound and do the action together.",
+      "standards": ["RF.1.3.a"],
+      "milestone": "Secure: all four sounds right and quick, on two different days."
+    },
+    {
+      "id": "g1-f01-l05-c2",
+      "prompt": "Write these words in a column: chop, shed, moth, when, chip, bath. 'Read these words to me.'",
+      "lookFor": "Reads 5 or 6 of 6 by blending, with each letter team read as one sound.",
+      "ifNotYet": "Have your child underline the letter team first, say its sound, then blend the rest. Practice with 3 words a day until it is quick.",
+      "standards": ["RF.1.3.a", "RF.1.3.b"],
+      "milestone": "Secure: 5 of 6 words read correctly."
+    },
+    {
+      "id": "g1-f01-l05-c3",
+      "prompt": "Say: 'Spell ship. Spell much.' Your child writes them.",
+      "lookFor": "ship and much, with sh and ch written as teams.",
+      "ifNotYet": "Spell with the team cards and letter tiles first, so the team is one tile and one box. Then go back to writing.",
+      "standards": ["RF.1.3.a"],
+      "milestone": "Secure: both words spelled correctly."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-f01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Letter teams: sh, ch, th, wh",
+        "instructions_parent": "For 1 to 8, you read the small words and your child reads the bold or big word aloud, then you tick Done. For 9 and 10, say the word (chip, then shell) and your child writes it on the line.",
+        "items": [
+          {"type": "oral", "text": "Zainab's mom runs a bike **shop**."},
+          {"type": "oral", "text": "chin", "big": true},
+          {"type": "oral", "text": "Oskar's little brother needs a **bath**."},
+          {"type": "oral", "text": "when", "big": true},
+          {"type": "oral", "text": "Zainab's grandma knits a **thick** scarf."},
+          {"type": "oral", "text": "much", "big": true},
+          {"type": "oral", "text": "Oskar wins the **dash** at field day."},
+          {"type": "oral", "text": "which", "big": true},
+          {"type": "problem", "text": "Spell the word you hear.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Spell the word you hear.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Two letters can team up to make one new sound. s and h make /sh/. c and h make /ch/. t and h make /th/. w and h make /w/.", "show": [{"text": "sh"}, {"text": "ch"}, {"text": "th"}, {"text": "wh"}]},
+      {
+        "type": "choose",
+        "say": "Which letter team says /ch/, like chin?",
+        "options": [{"text": "sh"}, {"text": "ch"}, {"text": "th"}],
+        "answer": 1,
+        "hints": ["Say chin. Does it start like a train, a quiet shh or a tongue peek?", "The train sound starts with the letter c. Which team starts with c?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which letter team says /th/, like thumb?",
+        "options": [{"text": "wh"}, {"text": "ch"}, {"text": "th"}],
+        "answer": 2,
+        "hints": ["Say thumb. Feel your tongue peek out between your teeth.", "That tongue-peek sound starts with the letter t. Which team starts with t?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which letter team starts the words when and which?",
+        "options": [{"text": "wh"}, {"text": "sh"}, {"text": "th"}],
+        "answer": 0,
+        "hints": ["Say when. It starts like wet. Which team has a w?", "Look for the team that starts with the letter w."]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Tap its picture.",
+        "word": "ship",
+        "options": [{"picture": "ship"}, {"picture": "sheep"}, {"picture": "chin"}],
+        "answer": 0,
+        "hints": ["Find the letter team first. What sound does it make?", "Now look at the vowel. Is it the short i from itch? Which picture is it?"]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Tap its picture.",
+        "word": "chin",
+        "options": [{"picture": "chick"}, {"picture": "chin"}, {"picture": "fin"}],
+        "answer": 1,
+        "hints": ["Find the letter team first. What sound does it make?", "Now look at the last letter. What sound does it make? Which picture ends that way?"]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Tap its picture.",
+        "word": "moth",
+        "options": [{"picture": "mop"}, {"picture": "math"}, {"picture": "moth"}],
+        "answer": 2,
+        "hints": ["Where is the letter team, at the start or the end? What sound does it make?", "Now look at the vowel. Is it /o/ or /a/? Which picture is it?"]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the word: when.",
+        "options": [{"text": "hen"}, {"text": "then"}, {"text": "when"}],
+        "answer": 2,
+        "hints": ["When starts with the /w/ sound. Which team makes it?", "Look at the first two letters of each word. Which one starts with a w?"]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the word: shop.",
+        "options": [{"text": "chop"}, {"text": "shop"}, {"text": "stop"}],
+        "answer": 1,
+        "hints": ["These all end the same. Look at the start of each word.", "Which team makes the quiet shh sound? Find the word that starts with it."]
+      },
+      {
+        "type": "build-word",
+        "say": "Spell chop. A letter team goes on one tile.",
+        "word": "chop",
+        "letters": ["ch", "o", "p", "sh"],
+        "hints": ["Say chop slowly. What is the first sound? Which team makes it?", "Now say the vowel and the last sound. Which tiles make them?"]
+      },
+      {
+        "type": "build-word",
+        "say": "Spell whip. A letter team goes on one tile.",
+        "word": "whip",
+        "letters": ["wh", "i", "p", "th"],
+        "hints": ["Whip starts with /w/, like when. Which team starts when?", "Now the short i from itch, and the last sound. Which tiles?"]
+      },
+      {"type": "done", "say": "You read and spelled letter teams! Now let's play away from the screen.", "offscreen": "Team flip: lay the sh, ch, th and wh cards face down. Your child flips one, says its sound and thinks of a word with it (shop, chin, bath, when). Then you take a turn."}
+    ]
+  }
+}

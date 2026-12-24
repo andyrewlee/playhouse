@@ -1,0 +1,183 @@
+{
+  "id": "g5-s03-l03",
+  "order": 3,
+  "title": "Clean the water",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["5-ESS3-1", "3-5-ETS1-2"],
+  "objective": "Your child sets goals and limits, designs two different filters for muddy water, tests both the same way, and uses the results to recommend one. They read how a city and its oysters are cleaning up a harbor.",
+  "objectiveChild": "I can compare two designs and choose the one that best meets the goals and limits.",
+  "durationMin": 36,
+  "sessions": 3,
+  "materials": [
+    "Garden soil, crumbled leaves and water in a jar",
+    "2 empty plastic bottles, cut in half by an adult and taped",
+    "Paper towels or coffee filters",
+    "Cotton balls or a clean sock",
+    "A cup of rinsed sand and a cup of small gravel",
+    "A measuring cup and a clock",
+    "A card with a word written in pencil",
+    "Paper cups and 24 coins for the game",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "filter", "meaning": "Something with small gaps that lets water through and catches bits." },
+    { "word": "goal", "meaning": "What a good design has to do. Engineers say 'criteria'." },
+    {
+      "word": "limit",
+      "meaning": "What you can't go over, such as time, cost or materials. Engineers say 'constraint'."
+    },
+    { "word": "reef", "meaning": "A ridge under the water, sometimes built up of shells." },
+    { "word": "sewage", "meaning": "Dirty water from sinks and toilets." }
+  ],
+  "prerequisites": ["g5-s03-l02"],
+  "checks": [
+    {
+      "id": "g5-s03-l03-c1",
+      "prompt": "Say: 'Two plans to keep a pond clean: catch the mud with a filter, or plant grass on the bare bank. Compare them. Use one goal and one limit.'",
+      "lookFor": "A fair comparison, such as how much mud each stops and what it costs or how long it takes, and a choice with a reason.",
+      "ifNotYet": "Write the goal and the limit on a card first. Then go through plan A and plan B, one question at a time.",
+      "standards": ["3-5-ETS1-2"],
+      "milestone": "Compares solutions against goals and limits."
+    },
+    {
+      "id": "g5-s03-l03-c2",
+      "prompt": "Say: 'Tell me how one community is using science to help its water. What did they do, and what can't it fix?'",
+      "lookFor": "For example, New Yorkers put oysters back in the harbor because they filter water, but oysters can't keep up with sewage in heavy rain.",
+      "ifNotYet": "Read the second half of the passage again. Stop after each paragraph and ask 'What did they do? How would they know if it helped?'",
+      "standards": ["5-ESS3-1"],
+      "milestone": "Explains how a community uses science to protect water."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-s03-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Clean the water",
+        "instructions_parent": "Take the filters apart first. Questions 6 and 8 have more than one good answer. Look for a goal, a limit and a reason.",
+        "items": [
+          { "type": "problem", "text": "How does a filter clean water?", "answer": "lines", "lines": 2 },
+          {
+            "type": "problem",
+            "text": "What is the difference between a goal and a limit in a design?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Gina's filter made the water perfectly clear. Why shouldn't she drink it?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Draw a filter with three layers. Label each layer and say what it catches.",
+            "answer": "space",
+            "space": 2.2
+          },
+          {
+            "type": "problem",
+            "text": "You test two filters. What has to be the same for both, to make it fair?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Filter A lets through 1 cup in 5 minutes, and the water is a bit cloudy. Filter B lets through 1/4 cup in 5 minutes, and the water is clear. Which would you pick for watering a big garden? Which for washing a scraped knee before you get to a doctor? Explain.",
+            "answer": "lines",
+            "lines": 4
+          },
+          {
+            "type": "problem",
+            "text": "Why does the Billion Oyster Project collect old shells from restaurants?",
+            "answer": "lines",
+            "lines": 1
+          },
+          {
+            "type": "problem",
+            "text": "A pond is full of mud because rain washes soil off a bare hill. Give two different solutions, and tell which you'd try first and why.",
+            "answer": "lines",
+            "lines": 4
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Engineers don't stop at the first idea. They compare. Ready to judge some designs?",
+        "show": [{"text": "goal"}, {"text": "limit"}]
+      },
+      {
+        "type": "sort",
+        "say": "Is it a goal or a limit?",
+        "bins": [{"text": "Goal: what it must do"}, {"text": "Limit: what we can't go over"}],
+        "items": [
+          { "text": "The water must be clear", "bin": 0 },
+          { "text": "We have only 10 dollars", "bin": 1 },
+          { "text": "It must fill a cup in 5 minutes", "bin": 0 },
+          { "text": "Use no more than 3 materials", "bin": 1 }
+        ],
+        "hints": ["Does it say what a good answer does?", "Money and materials that can run out are limits."]
+      },
+      {
+        "type": "choose",
+        "say": "Which filter would catch the smallest bits?",
+        "options": [{"text": "pebbles"}, {"text": "sand"}, {"text": "a net with big holes"}],
+        "answer": 1,
+        "hints": ["Which one has the smallest gaps?", "Tiny gaps stop tiny bits."]
+      },
+      {
+        "type": "choose",
+        "say": "The water from your filter looks perfectly clear. Is it safe to drink?",
+        "options": [
+          { "text": "Yes, clear means clean" },
+          { "text": "Yes, if you wait an hour" },
+          { "text": "No, germs can be too small to see" }
+        ],
+        "answer": 2,
+        "hints": ["Could something be in there that you can't see?", "A sand filter doesn't stop germs or salt."]
+      },
+      {
+        "type": "choose",
+        "say": "How do you test two filters fairly?",
+        "options": [
+          { "text": "Use the same dirty water and time for both" },
+          { "text": "Give the better one more time" },
+          { "text": "Test each on a different day with new mud" }
+        ],
+        "answer": 0,
+        "hints": ["What if one got muddier water?", "Change only the filter, and keep the rest the same."]
+      },
+      {
+        "type": "choose",
+        "say": "Filter A is fast and a bit cloudy. Filter B is slow and clear. Which is better?",
+        "options": [{"text": "A, always"}, {"text": "B, always"}, {"text": "It depends on the goal"}],
+        "answer": 2,
+        "hints": ["What is the water for?", "A garden needs a lot of water. Another job may need it clearer."]
+      },
+      {
+        "type": "choose",
+        "say": "Why do people put old oyster shells in New York Harbor?",
+        "options": [
+          { "text": "To make the water salty" },
+          { "text": "So baby oysters have something hard to settle on" },
+          { "text": "To hide them" }
+        ],
+        "answer": 1,
+        "hints": [
+          "What does a baby oyster need before it can grow?",
+          "New oysters grow on old shells, and then they filter water."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You can compare designs like an engineer!",
+        "offscreen": "Find a filter at home. What does it catch, and what gets through?"
+      }
+    ]
+  }
+}

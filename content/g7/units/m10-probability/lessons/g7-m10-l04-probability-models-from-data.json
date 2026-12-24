@@ -1,0 +1,157 @@
+{
+  "id": "g7-m10-l04",
+  "order": 4,
+  "title": "Probability models from data",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.SP.C.7.b", "MP3"],
+  "objective": "Your child builds a probability model that is not necessarily uniform from the frequencies observed in a chance process, such as a paper cup that landed on its side 31 times, open end up 7 times and open end down 12 times in 50 tosses (a model of 0.62, 0.14 and 0.24). They check that a model's probabilities add to 1, use the model to predict, and judge from the data whether the outcomes seem equally likely, saying when there are too few trials to tell.",
+  "objectiveChild": "I can build a probability model from data and decide whether the outcomes seem equally likely.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Two paper plates",
+    "Crayons or colored pencils",
+    "A paper clip",
+    "A coin",
+    "A number cube",
+    "A paper cup",
+    "A plastic bottle cap",
+    "A spoon",
+    "A LEGO brick",
+    "A calculator",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "probability model", "meaning": "A list of every outcome of a chance process with the probability of each one. The probabilities add to 1."},
+    {"word": "observed frequency", "meaning": "How many times an outcome actually happened in an experiment."},
+    {"word": "uniform model", "meaning": "A probability model where every outcome has the same probability."},
+    {"word": "estimate", "meaning": "A careful guess based on information. A model built from data is an estimate of the true probabilities."},
+    {"word": "variability", "meaning": "How much results change from one experiment to the next just by chance."}
+  ],
+  "prerequisites": ["g7-m10-l03", "g7-m10-l02"],
+  "checks": [
+    {
+      "id": "g7-m10-l04-c1",
+      "prompt": "Say: 'A paper cup was tossed 50 times. It landed on its side 31 times, open end up 7 times and open end down 12 times. Make a probability model from the data. Do the three outcomes seem equally likely?'",
+      "lookFor": "Side 31/50 = 0.62, up 7/50 = 0.14, down 12/50 = 0.24, which add to 1. They don't seem equally likely: each would be about 1/3 if they were, and side is far more common.",
+      "ifNotYet": "Write each count over 50 before turning it into a decimal, and add the three decimals to check for 1. Ask 'If the three were equally likely, about how many of the 50 tosses would each get?' Build one model from data a day for a week.",
+      "standards": ["7.SP.C.7.b"],
+      "milestone": "All checks right on one day, with each judgment backed by the data."
+    },
+    {
+      "id": "g7-m10-l04-c2",
+      "prompt": "Say: 'A spinner with four colors was spun 200 times: red 52, blue 47, green 49, yellow 52. Do the colors seem equally likely? What model would you use for this spinner?'",
+      "lookFor": "Yes, they seem equally likely: each count is close to 50, a quarter of 200. A uniform model, with each color 1/4, fits the data well. The model straight from the data (0.26, 0.235, 0.245, 0.26) is fine too, and is close to it.",
+      "ifNotYet": "Ask 'If each color had a 1/4 chance, about how many spins would each get?' Then compare each count with that number. Spin a paper-plate spinner 40 times together to see how much counts wobble. Ask again in a few days.",
+      "standards": ["7.SP.C.7.b"],
+      "milestone": "All checks right on one day, with each judgment backed by the data."
+    },
+    {
+      "id": "g7-m10-l04-c3",
+      "prompt": "Say: 'Someone made a probability model for a spinner: A is 0.5, B is 0.3 and C is 0.3. What's wrong with it? Eli spun a different spinner 12 times and got red 7 times and blue 5 times, and says red is more likely. What do you think?'",
+      "lookFor": "The first model's probabilities add to 1.1, more than 1, so it can't be right. For Eli: 12 spins is too few to tell; 7 and 5 are close, and a fair spinner often gives counts like that. Eli should spin many more times.",
+      "ifNotYet": "Always add the probabilities of a model and ask 'Is it exactly 1?' For small experiments, flip a coin 12 times a few times over and look at how uneven the counts can be. Ask again in a few days.",
+      "standards": ["7.SP.C.7.b", "MP3"],
+      "milestone": "All checks right on one day, with each judgment backed by the data."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m10-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Probability models from data",
+        "instructions_parent": "Your child writes each model as a list of outcomes with probabilities (the tables in problems 1 and 7 are for this) and checks that the probabilities add to 1.",
+        "items": [
+          {"type": "problem", "text": "A paper cup was tossed 50 times: on its side 31 times, open end up 7 times, open end down 12 times. Make a probability model from the data.", "answer": "none", "visual": {"kind": "table", "rows": [["outcome", "count", "probability"], ["on its side", "31", ""], ["open end up", "7", ""], ["open end down", "12", ""], ["total", "50", ""]], "min_cell": 1.3}},
+          {"type": "problem", "text": "Do the cup outcomes in problem 1 seem equally likely? Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Use your model from problem 1 to predict about how many side landings there would be in 300 tosses.", "answer": "box", "work": 0.3},
+          {"type": "problem", "text": "A board game spinner with three colors was spun 90 times: red 31, blue 29, green 30. Do the colors seem equally likely? What model would you use?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Someone wrote this model: A is 0.4, B is 0.4, C is 0.3. What is wrong with it?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A model has three outcomes. A is 0.25 and B is 0.5. What is the probability of C?", "answer": "box"},
+          {"type": "problem", "text": "A thumbtack landed point up 39 times in 60 drops. Make a model for point up and point down.", "answer": "none", "visual": {"kind": "table", "rows": [["outcome", "count", "probability"], ["point up", "39", ""], ["point down", "", ""]], "min_cell": 1.3}},
+          {"type": "problem", "text": "A coin was spun on its edge on a table (not flipped) 100 times: heads up 38 times, tails up 62 times. Make a model. Does spinning this coin seem to give equally likely outcomes?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Haruto rolled a number cube 30 times and got a 1 eight times. Haruto says the cube favors 1. What would you tell Haruto?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Which data would give you a more trustworthy model for a bottle cap: 20 tosses or 200 tosses? Why?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A probability model from data gives each outcome its relative frequency. The probabilities add to 1. If the outcomes were equally likely, the counts would be close to equal.", "show": [{"text": "Cup in 50 tosses: side 31, up 7, down 12"}, {"text": "Model: side 0.62, up 0.14, down 0.24"}, {"text": "Total: 1"}]},
+      {
+        "type": "choose",
+        "say": "A thumbtack was dropped 80 times and landed point up 52 times. What probability does the model from this data give to point up?",
+        "options": [{"text": "0.65"}, {"text": "0.52"}, {"text": "0.35"}],
+        "answer": 0,
+        "hints": [
+          "The model uses the relative frequency. How many drops were there in all?",
+          "What is 52 divided by 80 as a decimal?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which of these could be a probability model for tossing a paper cup?",
+        "options": [{"text": "Side 0.6, up 0.3, down 0.3"}, {"text": "Side 0.5, up 0.2, down 0.2"}, {"text": "Side 0.6, up 0.1, down 0.3"}],
+        "answer": 2,
+        "hints": [
+          "What must the probabilities in a model add up to?",
+          "Add the three numbers in each choice. Which total is exactly 1?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Do the outcomes in each set of data seem equally likely?",
+        "bins": [{"text": "Seem equally likely"}, {"text": "Not equally likely"}],
+        "items": [
+          {"text": "Coin: 251 heads, 249 tails", "bin": 0},
+          {"text": "Spinner: red 98, blue 102, green 100", "bin": 0},
+          {"text": "Cup: side 70, up 10, down 20", "bin": 1},
+          {"text": "Bottle flip: upright 12 times, not upright 88 times", "bin": 1},
+          {"text": "Number cube in 600 rolls: each face between 95 and 105 times", "bin": 0}
+        ],
+        "hints": [
+          "If the outcomes were equally likely, would their counts be close to each other or far apart?",
+          "Compare the biggest count with the smallest. Is the difference small next to the number of trials?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A spinner landed on blue 30 times in 200 spins. Using a model from this data, about how many blues do you predict in 1,000 spins?",
+        "options": [{"text": "About 30"}, {"text": "About 150"}, {"text": "About 300"}],
+        "answer": 1,
+        "hints": [
+          "What is the relative frequency of blue as a decimal?",
+          "1,000 spins is how many times as many as 200 spins?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Eli spun a spinner 12 times: red came up 7 times and blue 5 times. Eli says red is more likely than blue. What's the best answer?",
+        "options": [{"text": "12 spins is too few to tell. Spin many more times."}, {"text": "Eli is right, because 7 is more than 5."}, {"text": "Red is certain, because it came up first."}],
+        "answer": 0,
+        "hints": [
+          "Do counts from a small number of trials jump around a lot or a little?",
+          "If red and blue were equally likely, would 7 and 5 in 12 spins be surprising?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A probability model has three outcomes. A has probability 0.45 and B has probability 0.35. What is the probability of C?",
+        "options": [{"text": "0.3"}, {"text": "0.2"}, {"text": "0.8"}],
+        "answer": 1,
+        "hints": [
+          "What do all the probabilities in a model add up to?",
+          "What is 0.45 + 0.35? How much more is needed to make 1?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You built probability models from data and judged whether outcomes seem equally likely.",
+        "offscreen": "Toss a spoon onto a soft surface 30 times. Does it land face up and face down equally often? Make a model from your data."
+      }
+    ]
+  }
+}

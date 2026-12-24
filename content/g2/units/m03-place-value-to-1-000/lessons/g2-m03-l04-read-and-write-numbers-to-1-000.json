@@ -1,0 +1,146 @@
+{
+  "id": "g2-m03-l04",
+  "order": 4,
+  "title": "Read and write numbers to 1,000",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.NBT.A.3"],
+  "objective": "Your child reads any number to 1,000 aloud and writes it with digits when they hear it, including numbers with a 0 in the middle such as 608. They also write numbers in words, such as four hundred seventy-three, spelling the number words correctly.",
+  "objectiveChild": "I can read and write numbers to 1,000 with digits and with words.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A number word list on one sheet: one to nineteen, the tens twenty to ninety, hundred and thousand",
+    "Two scraps of paper for pretend pizza receipts",
+    "20 index cards with three-digit numbers",
+    "The paper place-value pieces",
+    "The place-value mat",
+    "A pencil and paper"
+  ],
+  "vocabulary": [
+    {"word": "numeral", "meaning": "A number written with digits, such as 473."},
+    {"word": "number name", "meaning": "A number written in words, such as four hundred seventy-three."},
+    {"word": "hyphen", "meaning": "A short line that joins two number words, as in seventy-three."}
+  ],
+  "prerequisites": ["g2-m03-l03", "g1-m03-l05"],
+  "checks": [
+    {
+      "id": "g2-m03-l04-c1",
+      "prompt": "Say: 'Write the number six hundred eight.'",
+      "lookFor": "608, with a 0 in the tens place. Not 6008 or 68.",
+      "ifNotYet": "Play Say It, Write It (in this lesson's hands-on activities) with numbers that have a 0 in the middle for a week, writing each one on the place-value mat first.",
+      "standards": ["2.NBT.A.3"],
+      "milestone": "All checks right on one day, including a number with a 0 inside it."
+    },
+    {
+      "id": "g2-m03-l04-c2",
+      "prompt": "Write 473. Say: 'Read this number to me. Now write it in words.'",
+      "lookFor": "Reads 'four hundred seventy-three' with no 'and', and writes four hundred seventy-three, using the word list if needed.",
+      "ifNotYet": "Write one number name a day for a week, reading the hundreds first, then the tens and ones, with the word list beside your child.",
+      "standards": ["2.NBT.A.3"],
+      "milestone": "All checks right on one day, including a number with a 0 inside it."
+    },
+    {
+      "id": "g2-m03-l04-c3",
+      "prompt": "Say: 'Write nine hundred fifty. Now write five hundred nineteen.'",
+      "lookFor": "950 and 519.",
+      "ifNotYet": "Build each number with pieces before writing it, for a week. Pay extra attention to teen numbers after a hundred, like 519 and 715.",
+      "standards": ["2.NBT.A.3"],
+      "milestone": "All checks right on one day, including a number with a 0 inside it."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m03-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Read and write numbers to 1,000",
+        "instructions_parent": "Read numbers 1 to 5 aloud; your child writes each one in digits on the line. For 6 to 9 your child writes the number in words, using the word list on the page. Forty has no u.",
+        "items": [
+          {"type": "problem", "text": "two hundred sixty-one:  ______", "answer": "none"},
+          {"type": "problem", "text": "Bus number seven hundred nine:  ______", "answer": "none"},
+          {"type": "problem", "text": "Our street number, four hundred ninety:  ______", "answer": "none"},
+          {"type": "problem", "text": "six hundred thirteen:  ______", "answer": "none"},
+          {"type": "problem", "text": "one thousand:  ______", "answer": "none"},
+          {"type": "info", "text": "**Word list:** one  two  three  four  five  six  seven  eight  nine  ten  eleven  twelve  thirteen  fourteen  fifteen  sixteen  seventeen  eighteen  nineteen\ntwenty  thirty  **forty**  fifty  sixty  seventy  eighty  ninety  hundred  thousand"},
+          {"type": "problem", "text": "158 steps to the top of the tower", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "340", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "907", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "625", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Bilal wrote \"five hundred and fourty\" for 540. Fix Bilal's number name.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Four hundred seven is written 407. The 0 holds the tens place.", "show": {"text": "four hundred seven = 407"}},
+      {
+        "type": "choose",
+        "say": "Tap the numeral for six hundred fifteen.",
+        "options": [{"text": "650"}, {"text": "615"}, {"text": "6015"}],
+        "answer": 1,
+        "hints": [
+          "Six hundred means 6 hundreds, so the first digit is 6. What are the tens and ones in fifteen?",
+          "Fifteen is 1 ten and 5 ones. A number to 999 has only three digits."
+        ],
+        "praise": "6 hundreds, 1 ten, 5 ones. You heard the teen number."
+      },
+      {
+        "type": "choose",
+        "say": "Tap the number name for 342.",
+        "options": [{"text": "three hundred forty-two"}, {"text": "three hundred twenty-four"}, {"text": "thirty-four two"}],
+        "answer": 0,
+        "hints": [
+          "Read the hundreds first. What does the 3 in 342 mean?",
+          "The 4 is in the tens place, so it is forty, not four. Which name says forty?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the numeral for eight hundred four.",
+        "options": [{"text": "84"}, {"text": "840"}, {"text": "804"}],
+        "answer": 2,
+        "hints": [
+          "Eight hundred four has hundreds, so it needs three digits. Which options have three digits?",
+          "There are no tens in eight hundred four. What digit goes in the tens place?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the numeral for five hundred thirty.",
+        "options": [{"text": "503"}, {"text": "530"}, {"text": "5030"}],
+        "answer": 1,
+        "hints": [
+          "Thirty is 3 tens. Which place does the 3 go in?",
+          "There are no ones in five hundred thirty. What digit goes in the ones place?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Spell forty, as in four hundred forty.",
+        "word": "forty",
+        "letters": ["f", "o", "r", "t", "y", "u"],
+        "hints": [
+          "Say it slowly: for-ty. The first part sounds like the word for.",
+          "Forty is a tricky word. It has no u, even though four does."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the numeral for nine hundred ninety-nine.",
+        "options": [{"text": "999"}, {"text": "990"}, {"text": "9099"}],
+        "answer": 0,
+        "hints": [
+          "Nine hundred is 9 hundreds. Ninety-nine is 9 tens and 9 ones. How many digits does it need?",
+          "Every place has a 9. Which numeral has three digits, all the same?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You read and wrote big numbers three digits long.",
+        "offscreen": "Make a pretend price tag for a toy: write a price up to 1,000 cents in numerals and in words."
+      }
+    ]
+  }
+}

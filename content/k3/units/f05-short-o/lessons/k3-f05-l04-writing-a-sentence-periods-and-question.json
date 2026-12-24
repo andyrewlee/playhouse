@@ -1,0 +1,219 @@
+{
+  "id": "k3-f05-l04",
+  "order": 4,
+  "title": "Writing a sentence: periods and question marks",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 15,
+  "standards": ["L.K.2.b", "L.K.2.d"],
+  "objective": "Your child recognizes and names the period, question mark and exclamation point, tells whether a sentence tells or asks, writes a telling sentence ending in a period and an asking sentence ending in a question mark, and spells the CVC words in them by sound.",
+  "objectiveChild": "I can end a telling sentence with a period and an asking sentence with a question mark.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Sentence builder strips with . ? ! cards",
+    "Primary writing paper",
+    "Sound boxes",
+    "A paper 'stop sign' and a paper 'question hook' on craft sticks",
+    "Pencil and crayons",
+    "A sticky note for the front door",
+    "Three paper plates",
+    "A rolled-up sock",
+    "Three small things to hide in your hand"
+  ],
+  "manipulatives": ["k3-pr-sentence-builder", "k3-pr-writing-paper", "k3-pr-sound-boxes"],
+  "vocabulary": [
+    {
+      "word": "period",
+      "meaning": "A dot at the end of a telling sentence. It means 'stop, I'm done.'"
+    },
+    {"word": "question mark", "meaning": "A hook with a dot at the end of an asking sentence."},
+    {
+      "word": "exclamation point",
+      "meaning": "A line with a dot that means say it with big feeling!"
+    }
+  ],
+  "checks": [
+    {
+      "id": "k3-f05-l04-c1",
+      "prompt": "Point to a period. 'What is this called? When do we use it?'",
+      "lookFor": "A period; at the end of a telling sentence.",
+      "ifNotYet": "Keep playing tell or ask with the stop sign and hook during read-alouds this week; recheck in a few days.",
+      "standards": ["L.K.2.b", "L.K.2.d"],
+      "milestone": "4 of 4, or 3 of 4 with self-correction."
+    },
+    {
+      "id": "k3-f05-l04-c2",
+      "prompt": "Point to a question mark. 'What is this called?'",
+      "lookFor": "A question mark (for asking).",
+      "ifNotYet": "Keep playing tell or ask with the stop sign and hook during read-alouds this week; recheck in a few days.",
+      "standards": ["L.K.2.b", "L.K.2.d"],
+      "milestone": "4 of 4, or 3 of 4 with self-correction."
+    },
+    {
+      "id": "k3-f05-l04-c3",
+      "prompt": "Show 'Can we hop' with no mark. 'Which mark goes here?'",
+      "lookFor": "A question mark.",
+      "ifNotYet": "Keep playing tell or ask with the stop sign and hook during read-alouds this week; recheck in a few days.",
+      "standards": ["L.K.2.b", "L.K.2.d"],
+      "milestone": "4 of 4, or 3 of 4 with self-correction."
+    },
+    {
+      "id": "k3-f05-l04-c4",
+      "prompt": "Say: 'Write: The pig can dig.'",
+      "lookFor": "The pig can dig. with a capital T, spaces, a period, and pig/dig spelled with all three sounds",
+      "ifNotYet": "Keep playing tell or ask with the stop sign and hook during read-alouds this week; recheck in a few days.",
+      "standards": ["L.K.2.b", "L.K.2.d"],
+      "milestone": "4 of 4, or 3 of 4 with self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f05-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Tell or Ask?",
+        "instructions_parent": "Read each direction to your child. For the end-mark lines, they read the sentence themselves and write a period or a question mark in the blank. For the last box, say a telling sentence and its asking twin together; they write both and draw a picture. Accept sound spellings and praise every sound they write.",
+        "items": [
+          {
+            "type": "trace-write",
+            "glyphs": [".", "?", ".", "?"],
+            "prompt": "Trace and write a period and a question mark."
+          },
+          {
+            "type": "free-text",
+            "text": "Write . or ? at the end:   The cat is big ___     Is the cat big ___"
+          },
+          {
+            "type": "free-text",
+            "text": "Write . or ? at the end:   Can we go ___     We can go ___"
+          },
+          {
+            "type": "read-sentence",
+            "sentence": "Can the dog hop?",
+            "prompt": "Read it. Draw the answer."
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Write a telling sentence and an asking sentence. Draw them.",
+            "lines": 2
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-sentence-builder", "k3-pr-writing-paper", "k3-pr-sound-boxes"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Listen. Tap the word I say. Tap the word: we.",
+        "word": "we",
+        "options": [{"text": "see"}, {"text": "we"}, {"text": "my"}],
+        "answer": 1,
+        "hints": [
+          "Look at the first letter of each word. we starts with w. Which words start with w?",
+          "Now look at the last letter. we ends with e. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Tap the word: my.",
+        "word": "my",
+        "options": [{"text": "I"}, {"text": "we"}, {"text": "my"}],
+        "answer": 2,
+        "hints": [
+          "Look at the first letter of each word. my starts with m. Which words start with m?",
+          "Now look at the last letter. my ends with y. Which word ends that way too?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Read each sentence. Is it telling or asking?",
+        "bins": [{"text": "telling"}, {"text": "asking"}],
+        "items": [
+          {"text": "The pot is hot.", "bin": 0},
+          {"text": "Is the pot hot?", "bin": 1},
+          {"text": "Can we go?", "bin": 1},
+          {"text": "We can go.", "bin": 0},
+          {"text": "Is it my hat?", "bin": 1},
+          {"text": "My dog can hop.", "bin": 0}
+        ],
+        "hints": [
+          "Read the sentence. What mark is at the very end?",
+          "Does it end with a question mark? Then it's asking."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the words in order to ask a question: Can we go?",
+        "items": [{"text": "Can"}, {"text": "we"}, {"text": "go?"}],
+        "hints": [
+          "Which word starts with a capital letter? That one goes first.",
+          "Which word has the end mark? That one goes last. Read it to check."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the words in order to ask a question: Can we go?",
+        "items": [{"text": "Is"}, {"text": "the"}, {"text": "pot"}, {"text": "hot?"}],
+        "hints": [
+          "Which word starts with a capital letter? That one goes first.",
+          "Which word has the end mark? That one goes last. Read it to check."
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Now you talk! Ask a question about a dog. Make your voice go up at the end."
+      },
+      {
+        "type": "say-aloud",
+        "say": "Now tell a sentence about a dog. Make your voice go down at the end."
+      },
+      {
+        "type": "choose",
+        "say": "Which mark goes at the end of the sentence? Can the dog hop __",
+        "options": [{"text": "."}, {"text": "?"}],
+        "answer": 1,
+        "hints": [
+          "Read it with your voice. Does it tell or ask?",
+          "Asking sentences end with a mark that has a hook. Which mark has a hook?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "I see a big pig __",
+        "options": [{"text": "."}, {"text": "?"}],
+        "answer": 0,
+        "hints": [
+          "Read it with your voice. Does it tell or ask?",
+          "Asking sentences end with a mark that has a hook. Which mark has a hook?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Quick check: which mark goes at the end of the sentence? Is it hot __",
+        "options": [{"text": "."}, {"text": "?"}],
+        "answer": 1,
+        "hints": [
+          "Read it with your voice. Does it tell or ask?",
+          "Asking sentences end with a mark that has a hook. Which mark has a hook?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is a question mark?",
+        "options": [{"text": "!"}, {"text": "."}, {"text": "?"}],
+        "answer": 2,
+        "hints": [
+          "Look at each mark. Which one has a hook?",
+          "A question mark is a hook with a dot under it. Which one is that?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Mark It: Lay the three mark cards in front of your child. Show a sentence strip; they read it and slap the right mark. Read the sentence together with the matching voice."
+      }
+    ]
+  }
+}

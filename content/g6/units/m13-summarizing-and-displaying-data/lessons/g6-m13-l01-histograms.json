@@ -1,0 +1,161 @@
+{
+  "id": "g6-m13-l01",
+  "order": 1,
+  "title": "Histograms",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.SP.B.4", "MP4"],
+  "objective": "Your child groups numerical data into equal intervals, counts the values in each interval in a frequency table, and draws a histogram on a number line: touching bars whose heights show how many values fall in each interval. They read a histogram to find the number of observations, how many values are above or below a cutoff and which interval holds the median, and they explain what a histogram hides that a dot plot shows.",
+  "objectiveChild": "I can group data into equal intervals, draw a histogram and read what it tells me and what it hides.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "20 or more coins with a year stamped on them",
+    "Small sticky notes",
+    "A long paper strip for a timeline",
+    "Index cards and a marker",
+    "Grid paper",
+    "A ruler",
+    "Colored pencils",
+    "Paper and a pencil",
+    "A magnifying glass for worn dates",
+    "A deck of playing cards",
+    "20 books from around the house"
+  ],
+  "vocabulary": [
+    {"word": "histogram", "meaning": "A graph on a number line where each bar stands for an interval of values, and the bar's height shows how many values fall in that interval. The bars touch."},
+    {"word": "interval", "meaning": "A stretch of numbers on the number line, such as 20 to 29. In a histogram every interval has the same width."},
+    {"word": "frequency", "meaning": "How many times something happens, or how many values fall in an interval."},
+    {"word": "frequency table", "meaning": "A table that lists each interval and how many values fall in it."},
+    {"word": "observation", "meaning": "One value in a data set: one measurement, count or answer."}
+  ],
+  "prerequisites": ["g6-m12-l02", "g5-m08-l04"],
+  "checks": [
+    {
+      "id": "g6-m13-l01-c1",
+      "prompt": "Write these 12 times, in minutes, that kids spent on a puzzle: 14, 27, 9, 22, 18, 31, 25, 16, 20, 12, 28, 23. Say: 'Make a frequency table with the intervals 0 to 9, 10 to 19, 20 to 29 and 30 to 39. Then draw a histogram.'",
+      "lookFor": "Counts of 1, 4, 6 and 1 (0 to 9: 9; 10 to 19: 14, 18, 16, 12; 20 to 29: 27, 22, 25, 20, 28, 23; 30 to 39: 31). The counts add to 12. The histogram has a number line from 0 to 40 marked every 10, bars of equal width that touch, and a vertical scale for the counts.",
+      "ifNotYet": "Have your child cross off each value as they tally it, then check that the tallies add to 12. Build the bars from sticky notes stacked over each interval before drawing them. Do one small data set a day for a week.",
+      "standards": ["6.SP.B.4", "MP4"],
+      "milestone": "Table and histogram right on one day, with counts that add to the number of values."
+    },
+    {
+      "id": "g6-m13-l01-c2",
+      "prompt": "Draw a histogram of 25 students' quiz scores with bars 60 to 69: 3, 70 to 79: 8, 80 to 89: 10 and 90 to 99: 4. Say: 'How many students took the quiz? How many scored 80 or more? Which interval holds the median?'",
+      "lookFor": "25 students (3 + 8 + 10 + 4). 14 scored 80 or more (10 + 4). The median is the 13th score; 3 + 8 = 11 scores are below 80, so the 13th is in 80 to 89.",
+      "ifNotYet": "Point to each bar and ask 'How many students does this bar stand for?' For the median, count up the bars from the left out loud: '3, then 11, then 21.' Read one histogram a day for a week.",
+      "standards": ["6.SP.B.4"],
+      "milestone": "All three answers right, with the median found by counting up the bars."
+    },
+    {
+      "id": "g6-m13-l01-c3",
+      "prompt": "Say: 'From the quiz histogram, can you tell the highest score exactly? Can you tell how many students scored 85? What would a dot plot show that this histogram doesn't?'",
+      "lookFor": "No and no: the histogram only shows that 4 scores are somewhere from 90 to 99 and 10 are from 80 to 89. A dot plot shows every single value, so you could read the highest score and every score of 85.",
+      "ifNotYet": "Make a dot plot and a histogram of the same small data set side by side. Ask 'Where is the score 85 in the dot plot? Can you point to it in the histogram?' Compare one pair a day for a week.",
+      "standards": ["6.SP.B.4", "MP4"],
+      "milestone": "Explains that a histogram shows counts of intervals, not single values."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m13-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Histograms",
+        "instructions_parent": "Problems 1 to 8 use the push-up data in the box; your child can cross off each value as they tally it into the table for problem 2. They draw the histogram for problem 3 on the empty axes, with touching bars, a title and both scales labeled.",
+        "items": [
+          {"type": "info", "text": "", "visual": {"kind": "card", "text": "Coach Adebayo's after-school fitness club counted the push-ups 18 kids did in one minute: 14, 22, 9, 31, 17, 25, 12, 28, 19, 35, 21, 16, 24, 7, 26, 18, 30, 23.", "title": "Use this data for problems 1 to 8."}},
+          {"type": "problem", "text": "How many observations are in the data?", "answer": "box"},
+          {"type": "problem", "text": "Make a frequency table with the intervals 0 to 9, 10 to 19, 20 to 29 and 30 to 39.", "answer": "none", "visual": {"kind": "table", "rows": [["Push-ups", "0 to 9", "10 to 19", "20 to 29", "30 to 39"], ["Number of kids", "", "", "", ""]], "min_cell": 1.0}},
+          {"type": "problem", "text": "Draw a histogram from your table. Label both scales and give it a title.", "answer": "none", "visual": {"kind": "bar-graph", "labels": ["0 to 9", "10 to 19", "20 to 29", "30 to 39"], "values": [0, 0, 0, 0], "max": 8, "step": 1, "blank": true, "touching": true}},
+          {"type": "problem", "text": "Which interval has the most kids?", "answer": "box"},
+          {"type": "problem", "text": "How many kids did fewer than 20 push-ups?", "answer": "box"},
+          {"type": "problem", "text": "What fraction of the kids did 30 or more push-ups?", "answer": "box"},
+          {"type": "problem", "text": "Can you tell from your histogram the most push-ups anyone did? Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Which interval holds the median? Explain how you know from the histogram.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Twenty kids at a soccer camp counted how many times they could bounce a ball on their knees before it dropped. The histogram has intervals 0 to 4, 5 to 9, 10 to 14, 15 to 19 and 20 to 24, with bars of 3, 8, 6, 2 and 1. How many observations are there? Describe its shape.", "answer": "lines", "lines": 2, "visual": {"kind": "bar-graph", "labels": ["0 to 4", "5 to 9", "10 to 14", "15 to 19", "20 to 24"], "values": [3, 8, 6, 2, 1], "max": 8, "step": 1, "touching": true}},
+          {"type": "problem", "text": "Rory measured bean plants in centimeters and made a histogram with the intervals 0 to 9, 10 to 14 and 15 to 29. What is wrong, and how would you fix it?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A histogram groups data into equal intervals. Each bar covers one interval, and its height shows how many values fall there. The bars touch.", "show": [{"text": "0 to 9: 1"}, {"text": "10 to 19: 5"}, {"text": "20 to 29: 7"}, {"text": "30 to 39: 5"}, {"text": "40 to 49: 2"}]},
+      {
+        "type": "sort",
+        "say": "Put each reading time, in minutes, in its interval.",
+        "bins": [{"text": "10 to 19 minutes"}, {"text": "20 to 29 minutes"}, {"text": "30 to 39 minutes"}],
+        "items": [
+          {"text": "12", "bin": 0},
+          {"text": "25", "bin": 1},
+          {"text": "31", "bin": 2},
+          {"text": "19", "bin": 0},
+          {"text": "29", "bin": 1},
+          {"text": "30", "bin": 2},
+          {"text": "20", "bin": 1},
+          {"text": "38", "bin": 2}
+        ],
+        "hints": [
+          "Look at the tens digit of each time. Which interval starts with that many tens?",
+          "Each interval runs from a number ending in 0 up to a number ending in 9. A time that ends in 0 starts a new interval."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A histogram of reading times has bars of 1, 5, 7, 5 and 2 students. How many students are in the data?",
+        "options": [{"text": "7 students"}, {"text": "20 students"}, {"text": "5 students"}],
+        "answer": 1,
+        "hints": [
+          "Each bar stands for a group of students. Does the tallest bar show everyone?",
+          "Every student is in exactly one bar. Add up the heights of all the bars."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In the reading histogram, 5 students read 30 to 39 minutes and 2 students read 40 to 49 minutes. How many students read at least 30 minutes?",
+        "options": [{"text": "2 students"}, {"text": "5 students"}, {"text": "7 students"}],
+        "answer": 2,
+        "hints": [
+          "At least 30 means 30 or more. Which bars are at 30 or higher?",
+          "Put the students in those two bars together."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The 20 reading times make bars of 1, 5, 7, 5 and 2 for 0 to 9, 10 to 19, 20 to 29, 30 to 39 and 40 to 49 minutes. Which interval holds the median?",
+        "options": [{"text": "10 to 19 minutes"}, {"text": "20 to 29 minutes"}, {"text": "30 to 39 minutes"}],
+        "answer": 1,
+        "hints": [
+          "With 20 values in order, the median is between the 10th and the 11th values. Count up the bars from the left.",
+          "The first two bars hold 1 + 5 values. Is that enough to reach the 10th value, or do you need the next bar?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What can this histogram of reading times NOT tell you?",
+        "options": [{"text": "The exact longest reading time"}, {"text": "How many students read 20 to 29 minutes"}, {"text": "How many students are in the data"}],
+        "answer": 0,
+        "hints": [
+          "A bar tells how many values are in its interval. Does it tell which values they are?",
+          "The last bar says 2 students read somewhere from 40 to 49 minutes. Can you tell exactly how long?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which set of intervals could you use for a histogram?",
+        "options": [{"text": "0 to 9, 10 to 19, 20 to 29, 30 to 39"}, {"text": "0 to 9, 10 to 14, 15 to 29, 30 to 39"}, {"text": "0 to 9, 20 to 29, 40 to 49, 60 to 69"}],
+        "answer": 0,
+        "hints": [
+          "In a histogram every interval is the same width, and there are no gaps between them. How wide is each interval in each set?",
+          "One set has intervals of different widths, and one set skips numbers. Which set has neither problem?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You sorted data into intervals and read a histogram: its total, its counts and where its median is.",
+        "offscreen": "Ask everyone you live with how many minutes they spent getting ready this morning. Make a frequency table with intervals of 10 minutes."
+      }
+    ]
+  }
+}

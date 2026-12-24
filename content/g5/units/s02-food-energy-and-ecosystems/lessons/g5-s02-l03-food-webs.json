@@ -1,0 +1,176 @@
+{
+  "id": "g5-s02-l03",
+  "order": 3,
+  "title": "Food webs",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["5-LS2-1"],
+  "objective": "Your child builds a food web from cards and string that shows how matter moves among air, water, soil, plants, animals and decomposers, and uses it to predict what happens when one living thing is removed.",
+  "objectiveChild": "I can build a food web and use it to predict what happens when something changes.",
+  "durationMin": 37,
+  "sessions": 3,
+  "materials": [
+    "10 index cards",
+    "String or yarn, scissors and tape",
+    "A big sheet of paper or floor space",
+    "Paper, a pencil and a marker",
+    "A coin"
+  ],
+  "vocabulary": [
+    { "word": "food web", "meaning": "A model that shows how many food chains in one place connect." },
+    { "word": "producer", "meaning": "A living thing, such as a plant, that makes its own food." },
+    { "word": "consumer", "meaning": "A living thing that eats other living things." },
+    {
+      "word": "decomposer",
+      "meaning": "A living thing, such as a fungus or bacteria, that breaks down dead things and waste."
+    },
+    { "word": "kelp", "meaning": "A giant seaweed that can grow in underwater forests." }
+  ],
+  "prerequisites": ["g5-s02-l02"],
+  "checks": [
+    {
+      "id": "g5-s02-l03-c1",
+      "prompt": "Say: 'Draw a food web for a pond with algae, tadpoles, small fish, a heron and bacteria. Where does the matter in the heron come from, all the way back?'",
+      "lookFor": "At least five arrows from eaten to eater, bacteria linked to dead things, and matter traced through fish and algae to air and water.",
+      "ifNotYet": "Build it with cards and string first, adding one living thing at a time. Ask 'Who gets the matter?' for every arrow.",
+      "standards": ["5-LS2-1"],
+      "milestone": "Models how matter moves in a food web and predicts changes."
+    },
+    {
+      "id": "g5-s02-l03-c2",
+      "prompt": "Say: 'In that pond, somebody catches nearly all the small fish. Tell me what might happen to two other living things, link by link.'",
+      "lookFor": "For example, more tadpoles and so less algae, or hungrier herons that go somewhere else, each with a because.",
+      "ifNotYet": "Use beans on the cards and change one card at a time. Say 'fewer of these, so more or fewer of those' out loud.",
+      "standards": ["5-LS2-1"],
+      "milestone": "Models how matter moves in a food web and predicts changes."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-s02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Food webs",
+        "instructions_parent": "Put the cards and string away. In questions 6 and 8 there can be more than one good answer. Look for links that make sense, one at a time.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "What is the difference between a food chain and a food web?",
+            "answer": "lines",
+            "lines": 2
+          },
+          { "type": "problem", "text": "What does an arrow in a food web show?", "answer": "lines", "lines": 1 },
+          {
+            "type": "problem",
+            "text": "Where do producers get the matter to build their bodies?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Sea otters are taken away from a kelp forest. What happens to the urchins, and then to the kelp?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Draw a food web with grass, rabbits, mice, owls and foxes. Use at least five arrows.",
+            "answer": "space",
+            "space": 2.4
+          },
+          {
+            "type": "problem",
+            "text": "In your web from number 5, a sickness kills most of the rabbits. Say one thing that might happen to the mice, and why.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Ellie says, \"Hawks don't eat oak trees, so hawks can't matter to oak trees.\" Use a food web to answer her.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "A lake has algae, tiny animals that eat the algae, and small fish that eat the tiny animals. People add big fish that eat the small fish. What might happen to the algae? Explain each link.",
+            "answer": "lines",
+            "lines": 3
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Everything alive is connected to something else. Think about who eats whom.",
+        "show": [{"text": "plants"}, {"text": "animals"}, {"text": "decomposers"}]
+      },
+      {
+        "type": "choose",
+        "say": "What does an arrow from grass to rabbit mean?",
+        "options": [
+          { "text": "The rabbit's matter goes to the grass" },
+          { "text": "The grass's matter goes to the rabbit" },
+          { "text": "The rabbit lives in the grass" }
+        ],
+        "answer": 1,
+        "hints": ["Who gets something from whom?", "The rabbit eats the grass, so the stuff moves that way."]
+      },
+      {
+        "type": "choose",
+        "say": "Hunters take nearly all the sea otters. What happens to the urchins they eat?",
+        "options": [{"text": "There are more urchins"}, {"text": "There are fewer urchins"}, {"text": "Nothing changes"}],
+        "answer": 0,
+        "hints": ["What were the otters doing to the urchins?", "With fewer enemies, more urchins live."]
+      },
+      {
+        "type": "choose",
+        "say": "And then what happens to the kelp that urchins eat?",
+        "options": [{"text": "It grows better"}, {"text": "Nothing changes"}, {"text": "There is less of it"}],
+        "answer": 2,
+        "hints": ["Are there more or fewer mouths eating it?", "More urchins means more chewing."]
+      },
+      {
+        "type": "sort",
+        "say": "Producer or consumer?",
+        "bins": [{"text": "Makes its own food"}, {"text": "Eats others"}],
+        "items": [
+          { "text": "oak tree", "bin": 0 },
+          { "text": "spider", "bin": 1 },
+          { "text": "seaweed", "bin": 0 },
+          { "text": "hawk", "bin": 1 }
+        ],
+        "hints": ["Does it need to catch or bite something?", "Things that live on light, air and water make their own food."]
+      },
+      {
+        "type": "order",
+        "say": "Put this news in order, starting with what happens first.",
+        "items": [
+          { "text": "Owls move away" },
+          { "text": "More mice live" },
+          { "text": "More seeds get eaten" },
+          { "text": "Fewer new plants grow" }
+        ],
+        "hints": ["Who do owls eat?", "Go one link at a time: owls, mice, seeds, plants."]
+      },
+      {
+        "type": "choose",
+        "say": "The caterpillars disappear. What will most likely happen to the robins, which also eat worms and berries?",
+        "options": [
+          { "text": "They'll all die at once" },
+          { "text": "They'll eat more of the other things" },
+          { "text": "They'll start making their own food" }
+        ],
+        "answer": 1,
+        "hints": ["Is that the only food they have?", "A web has more than one string to each animal."]
+      },
+      {
+        "type": "done",
+        "say": "You can read a web!",
+        "offscreen": "Look outside for one living thing. Name one thing it eats and one thing that might eat it."
+      }
+    ]
+  }
+}

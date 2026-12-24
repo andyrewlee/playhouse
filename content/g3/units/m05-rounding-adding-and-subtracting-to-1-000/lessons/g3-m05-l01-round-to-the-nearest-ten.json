@@ -1,0 +1,185 @@
+{
+  "id": "g3-m05-l01",
+  "order": 1,
+  "title": "Round to the nearest ten",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.NBT.A.1"],
+  "objective": "Your child rounds whole numbers up to 1,000 to the nearest ten. They find the two tens a number sits between, use the halfway point (the 5) to decide which ten is closer, and round a number with 5 ones up. They use place value to explain it, including numbers that round across a hundred, such as 196 to 200.",
+  "objectiveChild": "I can round a number to the nearest ten and show on a number line why.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "5 dimes",
+    "10 pennies",
+    "A small toy",
+    "Masking tape",
+    "A marker",
+    "A sticky note",
+    "Index cards",
+    "Digit cards 0 to 9",
+    "8 buttons in two colors",
+    "A timer",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {
+      "word": "round",
+      "meaning": "To change a number to a nearby friendly number that is easy to think about, like 47 to 50."
+    },
+    {
+      "word": "nearest ten",
+      "meaning": "The number ending in 0 that is closest to your number. The nearest ten to 347 is 350."
+    },
+    {
+      "word": "halfway",
+      "meaning": "Right in the middle, the same distance from both ends. Halfway between 340 and 350 is 345."
+    }
+  ],
+  "prerequisites": ["g2-m05-l05", "g2-m03-l06"],
+  "checks": [
+    {
+      "id": "g3-m05-l01-c1",
+      "prompt": "Say: 'Round 274 to the nearest ten. Show me on a number line how you know.'",
+      "lookFor": "270. Your child marks 270 and 280 as the two tens, puts 274 between them, and says it is 4 steps from 270 and 6 steps from 280, so 270 is closer.",
+      "ifNotYet": "Draw a line from 270 to 280 with all 11 marks. Walk a toy from 274 to each end and count the steps. Do one number a day this way for a week, then ask again.",
+      "standards": ["3.NBT.A.1"],
+      "milestone": "All checks right on one day, with a reason for each."
+    },
+    {
+      "id": "g3-m05-l01-c2",
+      "prompt": "Say: 'Round 465 to the nearest ten. Now round 598 to the nearest ten.' Ask one at a time.",
+      "lookFor": "470, because 465 is exactly halfway and halfway rounds up. 600, because 598 is between 590 and 600 and only 2 away from 600.",
+      "ifNotYet": "Practice the halfway rule with numbers that end in 5 (125, 345, 685), then numbers in the 90s (197, 594, 896), drawing the two tens each time.",
+      "standards": ["3.NBT.A.1"],
+      "milestone": "All checks right on one day, with a reason for each."
+    },
+    {
+      "id": "g3-m05-l01-c3",
+      "prompt": "Say: 'Tell me three different numbers that round to 80 when you round to the nearest ten.'",
+      "lookFor": "Any three of 75, 76, 77, 78, 79, 80, 81, 82, 83 and 84. A strong answer explains that 75 is the smallest because it is halfway, and 84 the biggest because 85 rounds to 90.",
+      "ifNotYet": "Draw a number line from 70 to 90. Color every number that is closer to 80 than to 70 or 90, then ask again.",
+      "standards": ["3.NBT.A.1"],
+      "milestone": "All checks right on one day, with a reason for each."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m05-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Round to the nearest ten",
+        "instructions_parent": "Your child rounds each number to the nearest ten and writes it in the box. They can sketch a quick number line in the margin when a number is tricky.",
+        "items": [
+          {"type": "equation", "expression": "32 rounds to ___"},
+          {"type": "equation", "expression": "58 rounds to ___"},
+          {"type": "equation", "expression": "143 rounds to ___", "text": "A chapter book has 143 pages. Round 143 to the nearest ten."},
+          {"type": "equation", "expression": "267 rounds to ___"},
+          {"type": "equation", "expression": "455 rounds to ___", "text": "455 runners signed up for a fun run. Round 455 to the nearest ten."},
+          {"type": "equation", "expression": "709 rounds to ___"},
+          {"type": "equation", "expression": "384 rounds to ___", "text": "Mei's class collected 384 bottle caps for an art project. Round 384 to the nearest ten."},
+          {"type": "equation", "expression": "597 rounds to ___"},
+          {"type": "equation", "expression": "996 rounds to ___", "text": "The town theater has 996 seats. Round 996 to the nearest ten."},
+          {"type": "problem", "text": "Write every whole number from 120 to 130 that rounds to 130.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "To round to the nearest ten, find the two tens your number sits between. Then pick the ten that is closer.",
+        "show": [{"text": "340"}, {"text": "347"}, {"text": "350"}]
+      },
+      {
+        "type": "choose",
+        "say": "347 sits between which two tens?",
+        "options": [{"text": "340 and 350"}, {"text": "300 and 400"}, {"text": "347 and 357"}],
+        "answer": 0,
+        "hints": [
+          "Tens end in 0. Which number ending in 0 comes just before 347?",
+          "347 is 34 tens and 7 ones. What is 34 tens? What is one more ten?"
+        ],
+        "praise": "You found the ten below and the ten above."
+      },
+      {
+        "type": "number-line",
+        "say": "Which number is halfway between 340 and 350?",
+        "from": 340,
+        "to": 350,
+        "step": 1,
+        "missing": [345],
+        "options": [344, 345, 346],
+        "hints": [
+          "Count the steps from 340 to 350. How many steps is that?",
+          "Halfway means the same number of steps from each end. Take 5 steps from 340."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Round 347 to the nearest ten.",
+        "options": [{"text": "340"}, {"text": "350"}, {"text": "300"}],
+        "answer": 1,
+        "hints": [
+          "347 is between 340 and 350. Is it past the halfway point, 345?",
+          "Count the steps from 347 to 340, then from 347 to 350. Which is fewer?"
+        ],
+        "praise": "347 is past halfway, so it rounds up."
+      },
+      {
+        "type": "choose",
+        "say": "Round 683 to the nearest ten.",
+        "options": [{"text": "690"}, {"text": "700"}, {"text": "680"}],
+        "answer": 2,
+        "hints": [
+          "683 is between 680 and 690. Where is the halfway point?",
+          "The ones digit is 3. Is 3 ones before or past the halfway point of 5?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Round 345 to the nearest ten.",
+        "options": [{"text": "340"}, {"text": "350"}],
+        "answer": 1,
+        "hints": [
+          "345 is exactly halfway between 340 and 350. What is our rule for halfway?",
+          "When the ones digit is 5, we round up to the next ten."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Round 196 to the nearest ten.",
+        "options": [{"text": "190"}, {"text": "100"}, {"text": "200"}],
+        "answer": 2,
+        "hints": [
+          "196 is between 190 and the next ten. What ten comes after 190?",
+          "The ones digit is 6, past halfway. So round up to the next ten."
+        ],
+        "praise": "You rounded across a hundred. 19 tens and 1 more ten is 20 tens."
+      },
+      {
+        "type": "sort",
+        "say": "Round each number to the nearest ten. Put it in the right box.",
+        "bins": [{"text": "Rounds to 340"}, {"text": "Rounds to 350"}],
+        "items": [
+          {"numeral": 342, "bin": 0},
+          {"numeral": 348, "bin": 1},
+          {"numeral": 336, "bin": 0},
+          {"numeral": 345, "bin": 1},
+          {"numeral": 344, "bin": 0},
+          {"numeral": 353, "bin": 1}
+        ],
+        "hints": [
+          "For each number, find its two tens. Is it closer to 340 or 350?",
+          "Look at the ones digit of the numbers in the 340s: 0 to 4 round down, 5 to 9 round up."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You rounded to the nearest ten and found the halfway point.",
+        "offscreen": "Find a price or a page number today and round it to the nearest ten for your grown-up."
+      }
+    ]
+  }
+}

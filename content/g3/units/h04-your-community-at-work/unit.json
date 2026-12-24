@@ -1,0 +1,94 @@
+{
+  "id": "g3-h04",
+  "number": 73,
+  "title": "Your community at work",
+  "theme": "How do people solve problems together? Meet a mayor who was three, move a cup that no one can move alone, guide your family through a real decision, and turn something that bothers you into a plan.",
+  "lessons": ["g3-h04-l01", "g3-h04-l02", "g3-h04-l03", "g3-h04-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g3-h04-check-01",
+      "prompt": "Say: 'Who takes care of each of these: town, state or country? A bent street sign on our block. The mail. A driver's license. A leaking hydrant.'",
+      "lookFor": "Town or county for the sign and the hydrant, country for the mail, state for the license.",
+      "ifNotYet": "Revisit g3-h04-l01. Spot two government jobs a day and ask 'How far does this reach?'",
+      "standards": ["D2.Civ.1.3-5"],
+      "lessons": ["g3-h04-l01"]
+    },
+    {
+      "id": "g3-h04-check-02",
+      "prompt": "Say: 'Tell me what Congress, the president and the courts each do. Then tell me how one of them can say no to another.'",
+      "lookFor": "Congress makes laws, the president carries them out, courts judge what they mean. Gives one check, such as a veto, or a court deciding a law breaks the Constitution.",
+      "ifNotYet": "Revisit g3-h04-l01. Play the three cookie jobs with a new rule, and swap roles.",
+      "standards": ["D2.Civ.1.3-5"],
+      "lessons": ["g3-h04-l01"]
+    },
+    {
+      "id": "g3-h04-check-03",
+      "prompt": "Say: 'A group of neighbors starts a garden together. Tell me two good things about doing it as a group, and two things that will be hard.'",
+      "lookFor": "Two gains, such as sharing work and tools, and two difficulties, such as deciding what to plant and people who don't do their part.",
+      "ifNotYet": "Revisit g3-h04-l02. After one shared chore a day, name a gain and a cost.",
+      "standards": ["D2.Civ.6.3-5"],
+      "lessons": ["g3-h04-l02"]
+    },
+    {
+      "id": "g3-h04-check-04",
+      "prompt": "Say: 'In a shop, one worker always comes late. On a volunteer team, one person always comes late. Is it the same problem? Can it be fixed the same way?'",
+      "lookFor": "Both leave others with more work. A shop has pay and a boss. Volunteers must talk, agree or find another way, since nobody is paid.",
+      "ifNotYet": "Revisit g3-h04-l02. Go through the table of four groups again with people your child knows.",
+      "standards": ["D2.Civ.6.3-5"],
+      "lessons": ["g3-h04-l02"]
+    },
+    {
+      "id": "g3-h04-check-05",
+      "prompt": "Say: 'Your co-op has to choose one trip for everybody. You're the guide. Tell me what you'd do first, next and last.'",
+      "lookFor": "Say the question and the limits, hear everyone, weigh the choices, choose a way to decide, and look back later. Voting isn't the first step.",
+      "ifNotYet": "Revisit g3-h04-l03. Guide one small family decision with the five cards face up.",
+      "standards": ["D2.Civ.9.3-5"],
+      "lessons": ["g3-h04-l03"]
+    },
+    {
+      "id": "g3-h04-check-06",
+      "prompt": "Say something you disagree about, with a reason, such as 'I think we should go to bed earlier, because we're all cross in the morning.' Then say: 'Before you answer, say back what I said. Now tell me what you think.'",
+      "lookFor": "Says back both the idea and the reason, fairly. Then gives an honest view of their own without mocking yours.",
+      "ifNotYet": "Revisit g3-h04-l03. Use the spoon at one meal a day, and nod only when the whole reason has been said.",
+      "standards": ["D2.Civ.7.3-5"],
+      "lessons": ["g3-h04-l03"]
+    },
+    {
+      "id": "g3-h04-check-07",
+      "prompt": "Say: 'Tell me how the snowball rule in Severance got changed. What were the steps?'",
+      "lookFor": "Dane learned about the rule, found out that the town board could change it, wrote letters with classmates, spoke and answered questions, and the board voted.",
+      "ifNotYet": "Revisit g3-h04-l04. Retell the story with the six cards, one card for each part.",
+      "standards": ["D2.Civ.13.3-5"],
+      "lessons": ["g3-h04-l04"]
+    },
+    {
+      "id": "g3-h04-check-08",
+      "prompt": "Say: 'Too many ducks are being fed bread at the pond, and the water is getting dirty. Give me two possible fixes. Which would you propose, and what might people say against it?'",
+      "lookFor": "Two different fixes, such as a sign and a feeder with proper food. Chooses one, with a reason, and names a real objection.",
+      "ifNotYet": "Revisit g3-h04-l04. Play Pass It! with problems from your own town.",
+      "standards": ["D2.Civ.13.3-5"],
+      "lessons": ["g3-h04-l04"]
+    },
+    {
+      "id": "g3-h04-check-m1",
+      "prompt": "Say: 'You want a crosswalk by the library. Who would you talk to? How would you turn it from an idea into a real crosswalk?'",
+      "lookFor": "The town or county, such as the council or streets office. Gathers evidence, proposes a place, they decide, and someone checks if it's safer.",
+      "ifNotYet": "Revisit g3-h04-l01 and g3-h04-l04. Look up who runs your streets, then go through the six cards.",
+      "standards": ["D2.Civ.1.3-5", "D2.Civ.13.3-5"],
+      "lessons": ["g3-h04-l01", "g3-h04-l04"]
+    },
+    {
+      "id": "g3-h04-check-m2",
+      "prompt": "Say: 'Six friends run a lemonade stand. Two want to give the money away, and four want to buy a game. They're starting to shout. What makes this hard? What should they do, and how should they treat each other?'",
+      "lookFor": "Different wants, and the smaller group may be ignored. Calm down, hear everyone's reasons, look for a plan that meets both, then decide. Mentions listening, fairness or respect.",
+      "ifNotYet": "Revisit g3-h04-l02 and g3-h04-l03. Use the five cards on a small disagreement at home while it's still small.",
+      "standards": ["D2.Civ.6.3-5", "D2.Civ.9.3-5", "D2.Civ.7.3-5"],
+      "lessons": ["g3-h04-l02", "g3-h04-l03"]
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "id": "g2-w01-l02",
+  "order": 2,
+  "title": "Informative pieces: facts and definitions",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.2.2"],
+  "objective": "Your child writes an informative piece that introduces a topic, develops two or three points with facts and definitions of key words, and ends with a concluding statement or a short concluding section. Opinions stay out; every sentence teaches.",
+  "objectiveChild": "I can teach about a topic with an introduction, points with facts and definitions, and a conclusion.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A food box or package with facts on the side, such as a cereal box or a seed packet",
+    "The model piece Honeybees: Busy Helpers in this lesson, copied or printed in large type",
+    "A sheet of paper folded into 4 boxes for planning",
+    "8 sticky notes",
+    "Two colored pencils",
+    "An index card",
+    "Lined paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "informative", "meaning": "Writing that teaches the reader facts about a topic."},
+    {"word": "point", "meaning": "One main thing you want to teach about your topic. Each point gets its own facts."},
+    {"word": "fact", "meaning": "Something true that can be checked."},
+    {"word": "definition", "meaning": "A sentence that tells what a word means, so the reader understands it."},
+    {"word": "conclusion", "meaning": "The ending sentence or section that wraps up what the reader learned."}
+  ],
+  "prerequisites": ["g2-w01-l01"],
+  "checks": [
+    {
+      "id": "g2-w01-l02-c1",
+      "prompt": "Say: 'Write an informative piece that teaches me about a place you know well, such as a park, a store or your kitchen. Introduce it, teach two points with facts, and end with a conclusion.'",
+      "lookFor": "An introduction that names the topic, two points each with at least one fact, no opinions, and a concluding statement that wraps up.",
+      "ifNotYet": "Plan together on the four-box sheet: Introduction, Point 1, Point 2, Conclusion. Let your child say each box aloud before writing. Try again the next day.",
+      "standards": ["W.2.2"],
+      "milestone": "Writes all the parts without help, with two points that each have facts."
+    },
+    {
+      "id": "g2-w01-l02-c2",
+      "prompt": "Point to the word 'hive' in the model piece. Ask: 'How does Maya help the reader know what this word means?' Then say: 'Write a definition sentence for one special word in your own piece.'",
+      "lookFor": "Your child finds the definition ('a hive is the home where...') and writes a sentence that tells what a word in their own piece means, such as 'A burrow is a hole an animal digs to live in.'",
+      "ifNotYet": "Give the frame 'A ___ is a ___ that ___.' and practice with words your child knows, such as kitchen and swing, before trying a topic word.",
+      "standards": ["W.2.2"],
+      "milestone": "Writes a clear definition for a key word in their own piece."
+    },
+    {
+      "id": "g2-w01-l02-c3",
+      "prompt": "Read aloud: 'Frogs can jump far. Frogs are the best animals. Frogs eat insects.' Ask: 'Which sentence doesn't belong in an informative piece? Why?'",
+      "lookFor": "'Frogs are the best animals' doesn't belong, because it is an opinion, and an informative piece teaches facts.",
+      "ifNotYet": "Ask after each sentence: 'Could you check this in a book? Could someone think something different?' Play Fact detective and try again another day.",
+      "standards": ["W.2.2"],
+      "milestone": "Finds the opinion and explains why it doesn't belong."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-w01-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Informative pieces: facts and definitions",
+        "instructions_parent": "Read each item aloud. Your child circles an answer or finishes the sentence, then plans in the four boxes and writes the piece on the lines. Spelling the best they can is fine.",
+        "items": [
+          {"type": "choice", "text": "Amara's whale report says: \"Whales live in the ocean.\" Fact or opinion?", "choices": ["Fact", "Opinion"]},
+          {"type": "choice", "text": "Amara's report also says: \"Whales are the most beautiful animals.\" Fact or opinion?", "choices": ["Fact", "Opinion"]},
+          {"type": "problem", "text": "Kenji is writing about birds. Finish his definition: \"A nest is a ______________________________.\"", "answer": "none"},
+          {"type": "choice", "text": "Nalani is sorting penguin facts. Which point does this fact belong to? \"Penguins catch fish in the sea.\"", "choices": ["What penguins eat", "Where penguins live"]},
+          {"type": "choice", "text": "Which point does this fact belong to? \"Many penguins live where it is very cold.\"", "choices": ["What penguins eat", "Where penguins live"]},
+          {"type": "choice", "text": "Which is the better conclusion for a piece about rain?", "choices": ["\"I got wet.\"", "\"Rain gives plants, animals and people the water they need.\""]},
+          {"type": "problem", "text": "Plan a teaching card about your favorite food for a cousin visiting for dinner, on the four boxes, with one definition.", "answer": "none", "visual": [{"kind": "card", "title": "Introduction", "text": " \n "}, {"kind": "card", "title": "Point 1", "text": " \n "}, {"kind": "card", "title": "Point 2", "text": " \n "}, {"kind": "card", "title": "Conclusion", "text": " \n "}]},
+          {"type": "problem", "text": "Write the piece from your plan, with an introduction, two points with facts, a definition and a conclusion.", "answer": "lines", "lines": 6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Read Honeybees: Busy Helpers together before this game. Your child finds introductions, facts, definitions and conclusions.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "An informative piece teaches. It has an introduction, points with facts and definitions, and a conclusion.",
+        "show": {"text": "A hive is the home where honeybees live."}
+      },
+      {
+        "type": "sort",
+        "say": "Sort the sentences for a piece about the moon. Fact or opinion?",
+        "bins": [{"text": "Fact"}, {"text": "Opinion"}],
+        "items": [
+          {"text": "The moon goes around the Earth.", "bin": 0},
+          {"text": "The moon is the prettiest thing in the sky.", "bin": 1},
+          {"text": "People have walked on the moon.", "bin": 0},
+          {"text": "Looking at the moon is the best thing to do at night.", "bin": 1}
+        ],
+        "hints": [
+          "Could you check it in a book about space? Then it is a fact.",
+          "Look for words like prettiest and best. They tell what someone thinks."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is a definition?",
+        "options": [{"text": "Bees are busy."}, {"text": "I saw a bee yesterday."}, {"text": "Nectar is a sweet juice inside flowers."}],
+        "answer": 2,
+        "hints": [
+          "A definition tells what a word means. Which sentence explains a word?",
+          "Look for a sentence shaped like this: a word, then is, then what it means."
+        ],
+        "praise": "Yes! It tells the reader what the word nectar means."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence would make the best introduction for a piece about penguins?",
+        "options": [{"text": "Penguins eat fish."}, {"text": "Penguins are birds that cannot fly, but they are amazing swimmers. Here is what makes them special."}, {"text": "I like penguins the best."}],
+        "answer": 1,
+        "hints": [
+          "An introduction names the topic and gets the reader ready to learn. Which one does that?",
+          "Which one tells the reader what the piece will teach?"
+        ],
+        "praise": "Right. It names the topic and tells the reader that more facts are coming."
+      },
+      {
+        "type": "sort",
+        "say": "This piece about dogs has two points: what dogs eat, and how dogs use their senses. Put each fact under its point.",
+        "bins": [{"text": "What dogs eat"}, {"text": "How dogs use their senses"}],
+        "items": [
+          {"text": "Pet dogs eat dog food from a bag or a can.", "bin": 0},
+          {"text": "Dogs need fresh water every day.", "bin": 0},
+          {"text": "Dogs use their noses to find smells.", "bin": 1},
+          {"text": "Dogs can hear sounds people cannot hear.", "bin": 1}
+        ],
+        "hints": [
+          "Is this sentence about food and drink, or about smelling and hearing?",
+          "Water is something a dog drinks. Which point is about what dogs eat and drink?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence makes the best conclusion for a piece about honeybees?",
+        "options": [{"text": "Honeybees make honey and help flowers grow, so they are important helpers."}, {"text": "Bees have wings."}, {"text": "What do bees eat?"}],
+        "answer": 0,
+        "hints": [
+          "A conclusion wraps up what the reader learned. Which one sums up the points?",
+          "Look for the sentence that talks about more than one fact."
+        ],
+        "praise": "Yes. It sums up the big points for the reader."
+      },
+      {
+        "type": "done",
+        "say": "You taught with facts and definitions!",
+        "offscreen": "Teach a grown-up three facts about your favorite animal, and tell what one special word means."
+      }
+    ]
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "id": "g2-m05-l02",
+  "order": 2,
+  "title": "Add hundreds, tens and ones",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.NBT.B.7", "2.NBT.B.9"],
+  "objective": "Your child adds two three-digit numbers by building them with place-value pieces and putting hundreds with hundreds, tens with tens and ones with ones. They record each place as a part, 342 + 215 = 500 + 50 + 7 = 557, and explain why only like pieces can be put together. Every sum in this lesson stays at 9 or fewer in each place, so no trading is needed yet.",
+  "objectiveChild": "I can add big numbers place by place and tell why it works.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": ["The paper place-value pieces", "The place-value mat", "A stuffed animal to play Teddy", "Index cards", "A die", "A shelf of chapter books", "A pencil and paper"],
+  "vocabulary": [
+    {"word": "sum", "meaning": "The answer when you add. The sum of 342 and 215 is 557."},
+    {
+      "word": "place value",
+      "meaning": "What a digit is worth because of where it sits: hundreds, tens or ones."
+    },
+    {
+      "word": "quick drawing",
+      "meaning": "A fast way to draw a number: a square for each hundred, a line for each ten and a dot for each one."
+    }
+  ],
+  "prerequisites": ["g2-m05-l01", "g2-m03-l05"],
+  "checks": [
+    {
+      "id": "g2-m05-l02-c1",
+      "prompt": "Write 342 + 215. Say: 'Build both numbers with the pieces and add them. Then write down how you did it.'",
+      "lookFor": "557, with the pieces pushed together by place and a record such as 500 + 50 + 7 = 557.",
+      "ifNotYet": "Build two numbers each day for a week, sort the pieces into three piles (hundreds, tens, ones) and write what each pile is worth before adding.",
+      "standards": ["2.NBT.B.7"],
+      "milestone": "Both checks right on one day, with a reason for item 2."
+    },
+    {
+      "id": "g2-m05-l02-c2",
+      "prompt": "Say: 'Teddy says 523 + 64 = 1,163. What did Teddy do wrong? What is the right sum?'",
+      "lookFor": "Teddy treated the 6 in 64 as 6 hundreds instead of 6 tens. The right sum is 587, because 6 tens go with the 2 tens and 4 ones go with the 3 ones.",
+      "ifNotYet": "Build 64 with pieces and ask what the 6 is worth. Then add it to 523 with pieces and compare with Teddy. Practice one Teddy mistake a day for a week.",
+      "standards": ["2.NBT.B.9", "2.NBT.B.7"],
+      "milestone": "Both checks right on one day, with a reason for item 2."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m05-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Add hundreds, tens and ones",
+        "instructions_parent": "Read the story problems aloud. Your child writes each answer, adding hundreds with hundreds, tens with tens and ones with ones. They may use the paper pieces or quick drawings in the margin.",
+        "items": [
+          {"type": "equation", "expression": "200 + 300 = ___"},
+          {"type": "equation", "expression": "40 + 50 = ___"},
+          {"type": "equation", "text": "Amara picked 231 blueberries on Saturday and 145 on Sunday. How many did she pick?", "expression": "231 + 145 = ___"},
+          {"type": "equation", "expression": "402 + 365 = ___"},
+          {"type": "equation", "text": "A bakery sold 520 rolls in the morning and 136 in the afternoon. How many rolls?", "expression": "520 + 136 = ___"},
+          {"type": "equation", "expression": "614 + 283 = ___"},
+          {"type": "equation", "expression": "350 + 400 = ___"},
+          {"type": "equation", "text": "A train has 711 people on it. 66 more get on. How many people now?", "expression": "711 + 66 = ___"},
+          {"type": "equation", "text": "Yusuf had some marbles. His aunt gave him 213 more, and now he has 568. How many did he start with?", "expression": "___ + 213 = 568"},
+          {"type": "problem", "text": "Teddy says 312 + 45 = 762. Is Teddy right? Fix it and say why.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Add hundreds to hundreds, tens to tens and ones to ones. 342 plus 215 is 500 and 50 and 7.",
+        "show": {"text": "342 + 215 = 500 + 50 + 7 = 557"}
+      },
+      {
+        "type": "equation",
+        "say": "What is 342 plus 215?",
+        "a": 342,
+        "b": 215,
+        "op": "+",
+        "options": [547, 557, 567],
+        "answer": 557,
+        "hints": [
+          "Add the hundreds first: 3 hundreds and 2 hundreds. How many hundreds?",
+          "Now the tens: 4 tens and 1 ten. Then the ones: 2 and 5. Put the three parts together."
+        ],
+        "praise": "You added each place to the same place."
+      },
+      {
+        "type": "choose",
+        "say": "Add 423 and 154 place by place. Tap the parts you get.",
+        "options": [{"text": "500 + 70 + 7"}, {"text": "5 + 7 + 7"}, {"text": "400 + 70 + 7"}],
+        "answer": 0,
+        "hints": [
+          "Add the hundreds first: 400 and 100. How much is that?",
+          "Now the tens: 2 tens and 5 tens. How many tens? Write them as a tens number."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 610 plus 270?",
+        "a": 610,
+        "b": 270,
+        "op": "+",
+        "options": [870, 880, 890],
+        "answer": 880,
+        "hints": [
+          "6 hundreds and 2 hundreds make how many hundreds?",
+          "1 ten and 7 tens make how many tens? There are no ones to add."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "254 plus what number makes 698?",
+        "a": 254,
+        "b": 444,
+        "op": "+",
+        "unknown": "b",
+        "options": [434, 444, 454],
+        "answer": 444,
+        "hints": [
+          "Start with the hundreds. 2 hundreds and how many more make 6 hundreds?",
+          "Do the same for the tens (5 tens and how many make 9 tens?) and the ones (4 and how many make 8?)."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 705 plus 182?",
+        "a": 705,
+        "b": 182,
+        "op": "+",
+        "options": [877, 887, 897],
+        "answer": 887,
+        "hints": [
+          "705 has no tens. So how many tens are there in all?",
+          "Add the hundreds: 7 and 1. Add the ones: 5 and 2. The tens come only from 182."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy added 312 and 45 and got 762. What went wrong?",
+        "options": [
+          {"text": "Teddy added 4 hundreds, not 4 tens"},
+          {"text": "Teddy added the ones wrong"},
+          {"text": "Teddy is right"}
+        ],
+        "answer": 0,
+        "hints": [
+          "What is the 4 in 45 worth?",
+          "Teddy's answer has 7 hundreds. Where did the extra hundreds come from?"
+        ],
+        "praise": "You found the mistake by thinking about what the 4 is worth."
+      },
+      {
+        "type": "done",
+        "say": "You added big numbers place by place.",
+        "offscreen": "Make a quick drawing of 231 and 145 with squares, lines and dots, and add them."
+      }
+    ]
+  }
+}

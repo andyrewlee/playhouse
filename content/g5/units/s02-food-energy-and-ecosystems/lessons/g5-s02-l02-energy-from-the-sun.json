@@ -1,0 +1,177 @@
+{
+  "id": "g5-s02-l02",
+  "order": 2,
+  "title": "Energy from the sun",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["5-PS3-1"],
+  "objective": "Your child compares onions grown in light and dark, traces four foods back to the sun, and makes a model of how energy moves from sunlight to plants to animals, where it is used to grow, repair, move and stay warm.",
+  "objectiveChild": "I can use a model to show that the energy in my food once came from the sun.",
+  "durationMin": 36,
+  "sessions": 3,
+  "materials": [
+    "The two onion jars from lesson 1",
+    "4 foods or food wrappers",
+    "20 slips of paper and tape",
+    "40 dried beans and 4 cups",
+    "A ruler, paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "energy", "meaning": "What makes things happen: moving, warming, growing and mending all use it." },
+    { "word": "food chain", "meaning": "A line that shows who gets matter and energy from whom." },
+    { "word": "phytoplankton", "meaning": "Tiny living things that drift in water and make food from sunlight." },
+    { "word": "krill", "meaning": "Small animals like shrimp that drift and swim in the sea in huge numbers." }
+  ],
+  "prerequisites": ["g5-s02-l01"],
+  "checks": [
+    {
+      "id": "g5-s02-l02-c1",
+      "prompt": "Hold up a slice of cheese. Say: 'Draw me how the energy in this got here from the sun. Then tell me what your body will use it for.'",
+      "lookFor": "Sun to grass to cow to milk and cheese, with arrows from the eaten to the eater, and uses such as moving, growing, repairing or keeping warm.",
+      "ifNotYet": "Write each step on a slip of paper and put the slips in order together. Do a new food every night for a few days.",
+      "standards": ["5-PS3-1"],
+      "milestone": "Traces the energy in food back to the sun with a model."
+    },
+    {
+      "id": "g5-s02-l02-c2",
+      "prompt": "Say: 'A frog eats a fly. Does the frog get all the energy the fly ever ate? Where did the rest go?'",
+      "lookFor": "No. The fly used most of it to move, grow and live, and it went off as heat.",
+      "ifNotYet": "Run the bean model again, slowly, and stop at each cup to say what the beans on the table were used for.",
+      "standards": ["5-PS3-1"],
+      "milestone": "Traces the energy in food back to the sun with a model."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-s02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Energy from the sun",
+        "instructions_parent": "Put the chains and the passage away. In question 4, look for every link in the chain, and check which way the arrows point.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "Name four things an animal uses the energy in its food for.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Put these in order, starting with where the energy comes from: hawk, sun, mouse, seeds.",
+            "answer": "lines",
+            "lines": 1
+          },
+          {
+            "type": "problem",
+            "text": "In a food chain, which way do the arrows point, and what do they show?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Draw a model that shows how energy from the sun ends up moving your legs. Include a plant and an animal.",
+            "answer": "space",
+            "space": 2.4
+          },
+          {
+            "type": "problem",
+            "text": "An onion grew for a week in a dark cupboard. Where did it get the energy?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Why can a grassy field feed many more rabbits than foxes?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Raj says, \"I ate a burger, so my energy came from a cow, not from the sun.\" How is he right, and what has he left out?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "A big volcano fills the sky with ash, and for months the sunlight is dim. Lions don't eat plants. Would the lions be all right? Explain.",
+            "answer": "lines",
+            "lines": 3
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Food has energy in it. Let's follow it back to where it began.",
+        "show": [{"text": "sun"}, {"text": "plant"}, {"text": "animal"}]
+      },
+      {
+        "type": "order",
+        "say": "Follow the energy in a glass of milk. What comes first?",
+        "items": [{"text": "sun"}, {"text": "grass"}, {"text": "cow"}, {"text": "milk"}],
+        "hints": [
+          "Which one gives energy without eating anything?",
+          "Grass catches the light, and then somebody eats the grass."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one makes its own food from sunlight?",
+        "options": [{"text": "a mushroom"}, {"text": "a cow"}, {"text": "a corn plant"}],
+        "answer": 2,
+        "hints": [
+          "Which one is green?",
+          "Cows eat, and mushrooms feed on dead things. One of these needs only light, air and water."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is this using energy from food?",
+        "bins": [{"text": "Uses energy"}, {"text": "Doesn't"}],
+        "items": [
+          { "text": "a cut healing", "bin": 0 },
+          { "text": "staying warm in bed", "bin": 0 },
+          { "text": "a rock sitting still", "bin": 1 },
+          { "text": "a puppy growing", "bin": 0 }
+        ],
+        "hints": ["Is a living thing doing work there?", "Healing, growing and staying warm are all work for a body."]
+      },
+      {
+        "type": "choose",
+        "say": "Why can a field feed more mice than owls?",
+        "options": [
+          { "text": "Owls don't like fields" },
+          { "text": "Mice use up most of the energy before owls get any" },
+          { "text": "Owls need less energy" }
+        ],
+        "answer": 1,
+        "hints": [
+          "What were the mice doing with the energy in the seeds?",
+          "Mice run, grow and keep warm. Only a little is left to pass on."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Where does the energy go after a rabbit uses it to hop?",
+        "options": [{"text": "back to the sun"}, {"text": "off into the air as heat"}, {"text": "back into the grass"}],
+        "answer": 1,
+        "hints": ["How do you feel after you run?", "Bodies warm up, and the warmth drifts away."]
+      },
+      {
+        "type": "choose",
+        "say": "The sky is dark for a year. What runs out of energy first?",
+        "options": [{"text": "plants"}, {"text": "lions"}, {"text": "zebras"}],
+        "answer": 0,
+        "hints": ["Who gets energy straight from the light?", "Plants lose their supply at once. The others follow later."]
+      },
+      {
+        "type": "done",
+        "say": "You can trace your food to the sun!",
+        "offscreen": "Pick one food at dinner. How many steps is it from the sun?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "g8-s04",
+  "number": 63,
+  "title": "Resources and hazards",
+  "theme": "How do we live safely on a restless planet? Work out the recipe for copper, oil, salt and groundwater, try to forecast an earthquake, choose a design that stands up to shaking, and find out what happens when more people use more.",
+  "lessons": ["g8-s04-l01", "g8-s04-l02", "g8-s04-l03", "g8-s04-l04"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g8-s04-check-01",
+      "prompt": "Say: 'Why can one country have plenty of copper and its neighbor have hardly any?'",
+      "lookFor": "Copper is gathered by hot water around melted rock, mostly where one plate dives under another. If a place never had that history, the copper isn't there.",
+      "ifNotYet": "Revisit g8-s04-l01. Tell one recipe a day, with the map open, and ask what didn't happen in the place next door.",
+      "standards": ["MS-ESS3-1"],
+      "lessons": ["g8-s04-l01"]
+    },
+    {
+      "id": "g8-s04-check-02",
+      "prompt": "Say: 'Big landslides closed a road in 1958, 1970, 1991, 2003 and 2018. A family wants to build there. What can you tell them, and what can't you?'",
+      "lookFor": "Gaps of 12, 21, 12 and 15 years, 15 on average, so another is likely while they live there. Nobody can say which year. It should shape where and how they build.",
+      "ifNotYet": "Revisit g8-s04-l02. Pull the box for five slips, write down the gaps, and give a range before each pull.",
+      "standards": ["MS-ESS3-2"],
+      "lessons": ["g8-s04-l02"]
+    },
+    {
+      "id": "g8-s04-check-03",
+      "prompt": "Copy this out: storm shelter A: safety 5, cost 2; shelter B: safety 3, cost 5. Weights: safety 3, cost 1. Say: 'Which one wins? What if there's a rule that it must score at least 4 for safety?'",
+      "lookFor": "A has 17 and B has 14, so A wins. With the rule, B is out whatever its total, because a constraint can't be traded away.",
+      "ifNotYet": "Revisit g8-s04-l03. Score two real things from the house with two criteria, multiply together, then add one rule that can't be broken.",
+      "standards": ["MS-ETS1-2"],
+      "lessons": ["g8-s04-l03"]
+    },
+    {
+      "id": "g8-s04-check-04",
+      "prompt": "Say: 'A town has 1,000 people who use 100 gallons a day each. In 20 years it will have 2,000 people. The river can't give any more. Make an argument for what the town should do.'",
+      "lookFor": "The total is 100,000 gallons now and would be 200,000. To stay the same, each person must use 50. Suggests a real way to do that, and says what happens to the river if they don't.",
+      "ifNotYet": "Revisit g8-s04-l04. Run futures 1 and 2 with the beans and write one sentence of argument after each.",
+      "standards": ["MS-ESS3-4"],
+      "lessons": ["g8-s04-l04"]
+    },
+    {
+      "id": "g8-s04-check-05",
+      "prompt": "Say: 'A company drills into a dome of rock. It finds sandstone full of water, with no lid of clay or shale above it. Will there be oil? Explain.'",
+      "lookFor": "Probably not. Oil rises through the water in the rock, and without a layer it can't pass through, it would have leaked away.",
+      "ifNotYet": "Revisit g8-s04-l01. Do the glass in the bowl again, with and without the glass, and have your child say what the glass stands for.",
+      "standards": ["MS-ESS3-1"],
+      "lessons": ["g8-s04-l01"]
+    },
+    {
+      "id": "g8-s04-check-06",
+      "prompt": "Say: 'Your cousin tested two kite-string knots. She pulled the first with a 2 pound weight and the second with a 5 pound weight. The second one slipped, so she chose the first. What would you tell her?'",
+      "lookFor": "The test wasn't fair, since both need the same pull. Test again in the same way, agree on what matters, then compare.",
+      "ifNotYet": "Revisit g8-s04-l03. Before the next test of any kind, have your child list what must stay the same.",
+      "standards": ["MS-ETS1-2"],
+      "lessons": ["g8-s04-l03"]
+    },
+    {
+      "id": "g8-s04-check-07",
+      "prompt": "Say: 'What does this show? In 50 years a country's population grew from 10 to 15 million, and its use of wood went from 20 to 60 million tons. What might be happening to its forests, and what else might change because of it?'",
+      "lookFor": "Use per person doubled, from 2 to 4 tons, so both numbers grew. Forests may shrink if trees are cut faster than they grow. Effects such as soil washing away, less habitat or changes to water.",
+      "ifNotYet": "Revisit g8-s04-l04. Divide the total by the people for each year, and draw the chain of effects as you did for the Aral Sea.",
+      "standards": ["MS-ESS3-4"],
+      "lessons": ["g8-s04-l04"]
+    },
+    {
+      "id": "g8-s04-check-m1",
+      "prompt": "Say: 'A chain of volcanoes brings a country rich soil, copper and danger. Explain how the same cause gives all three. Then say what the country should measure, and why.'",
+      "lookFor": "One plate dives under another, and rock melts and rises. Hot water leaves copper, and ash breaks down into good soil. Measure small quakes, swelling ground and gases, because volcanoes often give signs before they erupt.",
+      "ifNotYet": "Revisit g8-s04-l01 and g8-s04-l02. Draw the diving plate and label where the copper forms and where the danger is.",
+      "standards": ["MS-ESS3-1", "MS-ESS3-2"],
+      "lessons": ["g8-s04-l01", "g8-s04-l02"]
+    },
+    {
+      "id": "g8-s04-check-m2",
+      "prompt": "Say: 'A growing city is running short of groundwater. It could fix its leaky pipes or drill deeper wells. Set up a fair way to decide, and tell me which one you expect to win.'",
+      "lookFor": "Names criteria (water gained, cost, how long it lasts) and at least one constraint, gives weights first, and scores both. Notices that deeper wells still take water faster than it refills.",
+      "ifNotYet": "Revisit g8-s04-l03 and g8-s04-l04. Make the matrix together and add a row for 'Still works in 50 years'.",
+      "standards": ["MS-ETS1-2", "MS-ESS3-4"],
+      "lessons": ["g8-s04-l03", "g8-s04-l04"]
+    }
+  ]
+}

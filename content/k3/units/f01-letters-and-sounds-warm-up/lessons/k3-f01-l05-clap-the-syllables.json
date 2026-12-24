@@ -1,0 +1,319 @@
+{
+  "id": "k3-f01-l05",
+  "order": 5,
+  "title": "Clap the syllables",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 3,
+  "standards": ["RF.K.2.b"],
+  "objective": "Your child claps and counts the syllables in spoken words of 1 to 4 syllables (cat = 1, ti-ger = 2, ba-na-na = 3), says a word in its parts (segmenting), and puts spoken parts back together into a word (blending: 'pen...cil' is pencil).",
+  "objectiveChild": "I can clap the parts of a word, count them, and put parts back together.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Syllable picture cards (1, 2, 3 and 4 parts)",
+    "4 small cups or bowls, and a handful of buttons or beans",
+    "A pot and a wooden spoon for a drum",
+    "A picture book with big pictures",
+    "A pillow or sock for a finish line"
+  ],
+  "manipulatives": ["k3-pr-syllable-rhyme-cards"],
+  "vocabulary": [
+    {"word": "syllable", "meaning": "A beat or part of a word. Ba-na-na has three."},
+    {"word": "clap", "meaning": "We clap once for every part of the word."},
+    {"word": "blend", "meaning": "Put the parts back together to make the word."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f01-l05-c1",
+      "prompt": "'Clap the word monkey. How many claps?'",
+      "lookFor": "2",
+      "ifNotYet": "Needs more time: if your child gets 3 or fewer counts right, keep clapping names and snack words for a few minutes daily in F02's first week, and use the chin trick. Syllables are the largest sound parts; they can keep practicing them while starting F02. This is also the time to look back at all five F01 checks: if letter names, consonant sounds and short a are secure, they are ready for F02; if not, keep 5 minutes of letter and sound games each day alongside F02.",
+      "standards": ["RF.K.2.b"],
+      "milestone": "4 of 5 correct. Then review the F01 notes: if letter names, consonant sounds and short a sound were also secure, start F02 on schedule."
+    },
+    {
+      "id": "k3-f01-l05-c2",
+      "prompt": "'Clap the word dog. How many claps?'",
+      "lookFor": "1",
+      "ifNotYet": "Needs more time: if your child gets 3 or fewer counts right, keep clapping names and snack words for a few minutes daily in F02's first week, and use the chin trick. Syllables are the largest sound parts; they can keep practicing them while starting F02. This is also the time to look back at all five F01 checks: if letter names, consonant sounds and short a are secure, they are ready for F02; if not, keep 5 minutes of letter and sound games each day alongside F02.",
+      "standards": ["RF.K.2.b"],
+      "milestone": "4 of 5 correct. Then review the F01 notes: if letter names, consonant sounds and short a sound were also secure, start F02 on schedule."
+    },
+    {
+      "id": "k3-f01-l05-c3",
+      "prompt": "'Clap the word elephant. How many claps?'",
+      "lookFor": "3",
+      "ifNotYet": "Needs more time: if your child gets 3 or fewer counts right, keep clapping names and snack words for a few minutes daily in F02's first week, and use the chin trick. Syllables are the largest sound parts; they can keep practicing them while starting F02. This is also the time to look back at all five F01 checks: if letter names, consonant sounds and short a are secure, they are ready for F02; if not, keep 5 minutes of letter and sound games each day alongside F02.",
+      "standards": ["RF.K.2.b"],
+      "milestone": "4 of 5 correct. Then review the F01 notes: if letter names, consonant sounds and short a sound were also secure, start F02 on schedule."
+    },
+    {
+      "id": "k3-f01-l05-c4",
+      "prompt": "Say 'cup ... cake'. 'What word is that?'",
+      "lookFor": "cupcake",
+      "ifNotYet": "Needs more time: if your child gets 3 or fewer counts right, keep clapping names and snack words for a few minutes daily in F02's first week, and use the chin trick. Syllables are the largest sound parts; they can keep practicing them while starting F02. This is also the time to look back at all five F01 checks: if letter names, consonant sounds and short a are secure, they are ready for F02; if not, keep 5 minutes of letter and sound games each day alongside F02.",
+      "standards": ["RF.K.2.b"],
+      "milestone": "4 of 5 correct. Then review the F01 notes: if letter names, consonant sounds and short a sound were also secure, start F02 on schedule."
+    },
+    {
+      "id": "k3-f01-l05-c5",
+      "prompt": "Say 'ham ... mer'. 'What word is that?'",
+      "lookFor": "hammer",
+      "ifNotYet": "Needs more time: if your child gets 3 or fewer counts right, keep clapping names and snack words for a few minutes daily in F02's first week, and use the chin trick. Syllables are the largest sound parts; they can keep practicing them while starting F02. This is also the time to look back at all five F01 checks: if letter names, consonant sounds and short a are secure, they are ready for F02; if not, keep 5 minutes of letter and sound games each day alongside F02.",
+      "standards": ["RF.K.2.b"],
+      "milestone": "4 of 5 correct. Then review the F01 notes: if letter names, consonant sounds and short a sound were also secure, start F02 on schedule."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Clap the Parts",
+        "instructions_parent": "Name each picture for your child's first. They say the word, clap it, and then do the task. For the matching row, read the dots as 'one clap, two claps, three claps'. For the cut and sort, read each heading to them.",
+        "items": [
+          {
+            "type": "match-lines",
+            "prompt": "Clap each picture's name. Draw a line to the dots that show how many claps.",
+            "left": ["pic:sun", "pic:carrot", "pic:butterfly"],
+            "right": ["● ● ●", "●", "● ●"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the pictures with 2 claps.",
+            "pictures": ["zebra", "cat", "pizza", "dinosaur", "cookie"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the pictures with 3 claps.",
+            "pictures": ["elephant", "dog", "kangaroo", "spider", "volcano"]
+          },
+          {
+            "type": "cut-sort",
+            "prompt": "Cut out the pictures. Clap each one. Glue it under 1 clap, 2 claps or 3 claps.",
+            "categories": ["1 clap ●", "2 claps ● ●", "3 claps ● ● ●"],
+            "cards": [
+              {"picture": "fish"},
+              {"picture": "tiger"},
+              {"picture": "banana"},
+              {"picture": "bee"},
+              {"picture": "rocket"},
+              {"picture": "octopus"}
+            ]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Draw something with 3 claps. Clap it for a grown-up.",
+            "lines": 0
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-syllable-rhyme-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Listen to the word. Tap the picture that rhymes with it. cat Which one rhymes with cat?",
+        "options": [{"picture": "hat"}, {"picture": "dog"}, {"picture": "sun"}],
+        "answer": 0,
+        "hints": [
+          "Say cat. Now say each picture name. Which one sounds like cat at the end?",
+          "Listen to the end of cat: -at. Which picture ends with -at too?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "log Which one rhymes with log?",
+        "options": [{"picture": "fish"}, {"picture": "frog"}, {"picture": "bee"}],
+        "answer": 1,
+        "hints": [
+          "Say log. Now say each picture name. Which one sounds like log at the end?",
+          "Listen to the end of log: -og. Which picture ends with -og too?"
+        ]
+      },
+      {
+        "type": "show",
+        "say": "Listen to the word and clap it. How many claps?",
+        "show": {"picture": "tiger"}
+      },
+      {
+        "type": "choose",
+        "say": "How many claps in 'tiger'?",
+        "options": [{"numeral": 1}, {"numeral": 2}, {"numeral": 3}],
+        "answer": 1,
+        "hints": [
+          "Put your hand under your chin and say the word. How many times does your chin drop?",
+          "Clap it slowly with me, one clap for each part. How many?"
+        ]
+      },
+      {
+        "type": "show",
+        "say": "Listen to the word and clap it. How many claps?",
+        "show": {"picture": "sun"}
+      },
+      {
+        "type": "choose",
+        "say": "How many claps in 'sun'?",
+        "options": [{"numeral": 1}, {"numeral": 2}, {"numeral": 3}],
+        "answer": 0,
+        "hints": [
+          "Put your hand under your chin and say the word. How many times does your chin drop?",
+          "Clap it slowly with me, one clap for each part. How many?"
+        ]
+      },
+      {
+        "type": "show",
+        "say": "Listen to the word and clap it. How many claps?",
+        "show": {"picture": "banana"}
+      },
+      {
+        "type": "choose",
+        "say": "How many claps in 'banana'?",
+        "options": [{"numeral": 1}, {"numeral": 2}, {"numeral": 3}],
+        "answer": 2,
+        "hints": [
+          "Put your hand under your chin and say the word. How many times does your chin drop?",
+          "Clap it slowly with me, one clap for each part. How many?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The robot says a word in parts. Tap the picture. rab ... bit What word did the robot say?",
+        "options": [{"picture": "robot"}, {"picture": "rabbit"}, {"picture": "rocket"}],
+        "answer": 1,
+        "hints": [
+          "Say the parts again, closer together. What do you hear?",
+          "Now say them fast, with no stops. Which picture is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "pen ... cil What word did the robot say?",
+        "options": [{"picture": "penguin"}, {"picture": "pencil"}, {"picture": "pizza"}],
+        "answer": 1,
+        "hints": [
+          "Say the parts again, closer together. What do you hear?",
+          "Now say them fast, with no stops. Which picture is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "ba ... na ... na What word did the robot say?",
+        "options": [{"picture": "banana"}, {"picture": "basket"}, {"picture": "balloon"}],
+        "answer": 0,
+        "hints": [
+          "Say the parts again, closer together. What do you hear?",
+          "Now say them fast, with no stops. Which picture is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "um ... brel ... la What word did the robot say?",
+        "options": [{"picture": "unicorn"}, {"picture": "umbrella"}, {"picture": "octopus"}],
+        "answer": 1,
+        "hints": [
+          "Say the parts again, closer together. What do you hear?",
+          "Now say them fast, with no stops. Which picture is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "wa ... ter ... mel ... on What word did the robot say?",
+        "options": [{"picture": "window"}, {"picture": "watermelon"}, {"picture": "worm"}],
+        "answer": 1,
+        "hints": [
+          "Say the parts again, closer together. What do you hear?",
+          "Now say them fast, with no stops. Which picture is it?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Say each picture's name and clap it. How many claps?",
+        "bins": [{"text": "1 clap"}, {"text": "2 claps"}, {"text": "3 claps"}],
+        "items": [
+          {"picture": "cat", "bin": 0},
+          {"picture": "monkey", "bin": 1},
+          {"picture": "elephant", "bin": 2},
+          {"picture": "dog", "bin": 0},
+          {"picture": "pencil", "bin": 1},
+          {"picture": "butterfly", "bin": 2}
+        ],
+        "hints": [
+          "Say the picture name and clap it. How many claps?",
+          "Put your hand under your chin and say it again. How many times does your chin drop?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Say each picture's name and clap it. How many claps?",
+        "bins": [{"text": "1 clap"}, {"text": "2 claps"}, {"text": "3 claps"}],
+        "items": [
+          {"picture": "ball", "bin": 0},
+          {"picture": "zebra", "bin": 1},
+          {"picture": "tomato", "bin": 2},
+          {"picture": "fish", "bin": 0},
+          {"picture": "turtle", "bin": 1},
+          {"picture": "kangaroo", "bin": 2}
+        ],
+        "hints": [
+          "Say the picture name and clap it. How many claps?",
+          "Put your hand under your chin and say it again. How many times does your chin drop?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Say each picture's name and clap it. How many claps?",
+        "bins": [{"text": "1 clap"}, {"text": "2 claps"}, {"text": "3 claps"}],
+        "items": [
+          {"picture": "bee", "bin": 0},
+          {"picture": "rocket", "bin": 1},
+          {"picture": "octopus", "bin": 2},
+          {"picture": "sock", "bin": 0},
+          {"picture": "spider", "bin": 1},
+          {"picture": "strawberry", "bin": 2}
+        ],
+        "hints": [
+          "Say the picture name and clap it. How many claps?",
+          "Put your hand under your chin and say it again. How many times does your chin drop?"
+        ]
+      },
+      {
+        "type": "show",
+        "say": "Quick check: say the word and clap it. How many claps?",
+        "show": {"picture": "rabbit"}
+      },
+      {
+        "type": "choose",
+        "say": "How many claps in 'rabbit'?",
+        "options": [{"numeral": 1}, {"numeral": 2}, {"numeral": 3}],
+        "answer": 1,
+        "hints": [
+          "Put your hand under your chin and say the word. How many times does your chin drop?",
+          "Clap it slowly with me, one clap for each part. How many?"
+        ]
+      },
+      {
+        "type": "show",
+        "say": "Quick check: say the word and clap it. How many claps?",
+        "show": {"picture": "dinosaur"}
+      },
+      {
+        "type": "choose",
+        "say": "How many claps in 'dinosaur'?",
+        "options": [{"numeral": 1}, {"numeral": 2}, {"numeral": 3}],
+        "answer": 2,
+        "hints": [
+          "Put your hand under your chin and say the word. How many times does your chin drop?",
+          "Clap it slowly with me, one clap for each part. How many?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Syllable steps: Stand side by side. Name a word; you each take one step per syllable. Who gets across the room first? Long words (hip-po-pot-a-mus) win big."
+      }
+    ]
+  }
+}

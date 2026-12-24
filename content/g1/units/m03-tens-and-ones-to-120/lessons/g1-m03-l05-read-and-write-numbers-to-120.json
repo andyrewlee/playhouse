@@ -1,0 +1,165 @@
+{
+  "id": "g1-m03-l05",
+  "order": 5,
+  "title": "Read and write numbers to 120",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["1.NBT.A.1"],
+  "objective": "Your child reads and writes numbers up to 120, including the three-digit numbers 100 to 120, without the common slip of writing 1005 for 105. They count a group of more than 100 things by tens and ones and write the number for it.",
+  "objectiveChild": "I can read and write numbers up to 120.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "The 120 chart",
+    "12 bundles of ten and 9 loose sticks",
+    "A big rubber band for 10 bundles",
+    "A teddy bear or other stuffed toy",
+    "A thick book with more than 120 pages",
+    "Sticky notes",
+    "Index cards",
+    "Paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "one hundred", "meaning": "Ten tens. We write it 100."},
+    {"word": "three-digit number", "meaning": "A number written with three digits, such as 105 or 117."},
+    {"word": "numeral", "meaning": "A number written with digits, like 112."}
+  ],
+  "prerequisites": ["g1-m03-l04", "g1-m03-l01"],
+  "checks": [
+    {
+      "id": "g1-m03-l05-c1",
+      "prompt": "Say: 'Write one hundred eight.' Then: 'Write one hundred eighteen.'",
+      "lookFor": "108 and 118, each with three digits, not 1008 or 10018.",
+      "ifNotYet": "Find each number on the 120 chart first, then copy it. After a week, write it first and check on the chart.",
+      "standards": ["1.NBT.A.1"],
+      "milestone": "All checks right on one day, with every number past 100 written with three digits."
+    },
+    {
+      "id": "g1-m03-l05-c2",
+      "prompt": "Show 11 bundles of ten and 3 loose sticks. Say: 'How many sticks? Write the number.'",
+      "lookFor": "Counts the bundles by tens to 110, counts on 111, 112, 113, and writes 113.",
+      "ifNotYet": "Count bundles by tens past 100 every day for a week (90, 100, 110, 120), then add loose sticks one at a time.",
+      "standards": ["1.NBT.A.1"],
+      "milestone": "All checks right on one day, with every number past 100 written with three digits."
+    },
+    {
+      "id": "g1-m03-l05-c3",
+      "prompt": "Point to 117, then 107, on the 120 chart. Say: 'Read these numbers.'",
+      "lookFor": "'One hundred seventeen' and 'one hundred seven', without mixing them up.",
+      "ifNotYet": "Play Chart Call (in this lesson's hands-on activities) for a week, then try again.",
+      "standards": ["1.NBT.A.1"],
+      "milestone": "All checks right on one day, with every number past 100 written with three digits."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-m03-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Read and write numbers to 120",
+        "instructions_parent": "Your child reads problems 1 and 2 aloud to you, then writes each number in the box. For 8 and 9, the pictures show the bundles of ten and loose sticks.",
+        "items": [
+          {"type": "oral", "text": "Yusuf's book ends on page **104**. Read it aloud."},
+          {"type": "oral", "text": "Lena rides bus number **118**. Read it aloud."},
+          {"type": "problem", "text": "Write the number one hundred: ___", "answer": "none"},
+          {"type": "problem", "text": "Write the number one hundred six: ___", "answer": "none"},
+          {"type": "problem", "text": "Grandma lives at number one hundred fifteen. ___", "answer": "none"},
+          {"type": "problem", "text": "Write the number one hundred twenty: ___", "answer": "none"},
+          {"type": "problem", "text": "Yusuf has 100 stickers and gets 3 more. He has ___ stickers.", "answer": "none"},
+          {"type": "problem", "text": "10 bundles of ten and 9 loose sticks. How many sticks? Write the number.", "answer": "box", "visual": {"kind": "base-ten", "hundreds": 0, "tens": 10, "ones": 9}},
+          {"type": "problem", "text": "11 bundles of ten and 2 loose sticks. How many sticks? Write the number.", "answer": "box", "visual": {"kind": "base-ten", "hundreds": 0, "tens": 11, "ones": 2}},
+          {"type": "problem", "text": "Teddy wrote one hundred eleven as 10011. Write it the right way.", "answer": "box"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "This number says one hundred five.", "show": {"text": "105"}},
+      {
+        "type": "choose",
+        "say": "Which number says one hundred seven?",
+        "options": [{"text": "107"}, {"text": "170"}, {"text": "1007"}],
+        "answer": 0,
+        "hints": [
+          "Numbers from 100 to 120 have 3 digits. Which ones have only 3 digits?",
+          "After the hundred, there are no tens, just 7 ones. Which number has a 0 in the middle?"
+        ],
+        "praise": "Three digits, with the 0 holding the tens place."
+      },
+      {
+        "type": "choose",
+        "say": "Which number says one hundred twelve?",
+        "options": [{"text": "1012"}, {"text": "120"}, {"text": "112"}],
+        "answer": 2,
+        "hints": [
+          "Numbers from 100 to 120 have 3 digits. Which ones have only 3 digits?",
+          "Twelve is a ten and 2 ones. Which 3-digit number has a 1 for the ten and a 2 for the ones?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Look at 119. Which words say it?",
+        "options": [{"text": "one hundred ninety"}, {"text": "one hundred nineteen"}, {"text": "eleven nine"}],
+        "answer": 1,
+        "hints": [
+          "The first digit is 1 hundred. What do the last two digits, 19, say?",
+          "19 is a teen number. Which words end in a teen number?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "100 and 4 more makes what number?",
+        "a": 100,
+        "b": 4,
+        "op": "+",
+        "options": [14, 104, 140],
+        "answer": 104,
+        "hints": [
+          "Start at 100 and count on 4, a finger for each.",
+          "There are 0 tens after the hundred and 4 ones. Which number has a 0 in the middle?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "100 and 20 more makes what number?",
+        "a": 100,
+        "b": 20,
+        "op": "+",
+        "options": [102, 120, 1020],
+        "answer": 120,
+        "hints": [
+          "20 is 2 tens. Count by tens from 100: what comes after 100, and then after that?",
+          "The hundred, then 2 tens and 0 ones. Which number has 3 digits and a 2 in the middle?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Count from 100. Which numbers are missing?",
+        "from": 100,
+        "to": 110,
+        "missing": [103, 107],
+        "options": [103, 107, 130],
+        "hints": [
+          "Say the numbers from 100. What comes after 102?",
+          "Keep going by ones. What comes after 106?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these numbers in counting order.",
+        "items": [{"numeral": 98}, {"numeral": 102}, {"numeral": 111}, {"numeral": 117}],
+        "hints": [
+          "Which number has only 2 digits? You say it first.",
+          "The others start with 1 hundred. Which has fewer tens after the hundred?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You read and wrote numbers all the way to 120.",
+        "offscreen": "Hunt for three-digit numbers at home or outside, on a book's last pages, a receipt or a house number, and read them aloud."
+      }
+    ]
+  }
+}

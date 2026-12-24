@@ -1,0 +1,152 @@
+{
+  "id": "g4-m04-l02",
+  "order": 2,
+  "title": "Regroup in any place",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NBT.B.4", "MP7"],
+  "objective": "Your child adds six-digit numbers with the standard algorithm, regrouping in any place and in several places in a row, with sums up to 1,000,000. They explain that the same rule works in every place (10 of one place make 1 of the next), and they add three numbers in one column problem.",
+  "objectiveChild": "I can add numbers up to a million and regroup in any place, even many places in a row.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "An empty egg carton",
+    "Masking tape or sticky notes",
+    "About 60 dried beans",
+    "A jar or bowl",
+    "A scrap of paper",
+    "Grid paper",
+    "A pencil",
+    "A colored pencil",
+    "A die",
+    "An index card"
+  ],
+  "vocabulary": [
+    {"word": "regroup", "meaning": "Trade 10 of one place for 1 of the next place to the left, such as 10 thousands for 1 ten thousand."},
+    {"word": "carry", "meaning": "Write the regrouped 1 at the top of the next place so you remember to add it."},
+    {"word": "period", "meaning": "A group of three places, such as the thousands period: hundred thousands, ten thousands and thousands."}
+  ],
+  "prerequisites": ["g4-m04-l01"],
+  "checks": [
+    {
+      "id": "g4-m04-l02-c1",
+      "prompt": "Say: 'Add 348,592 + 276,849 in columns. Which places did you regroup?'",
+      "lookFor": "625,441, with a regrouping in the ones, tens, hundreds, thousands and ten thousands, and each carried 1 written above the next place.",
+      "ifNotYet": "Go back to four-digit problems with two regroupings for a few days, saying the place of each carry out loud ('1 hundred'). Then add one more place at a time until your child is adding six digits again.",
+      "standards": ["4.NBT.B.4", "MP7"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g4-m04-l02-c2",
+      "prompt": "Say: 'Add 45,708 + 309,486 + 7,215 in one column problem.'",
+      "lookFor": "362,409, with all three numbers lined up on the right and the carries added in. The ones make 19 and the tens make 10 with the carry, so 1 is carried each time; the hundreds make 14, so 1 thousand is carried; the thousands make 22 with the carry, so 2 ten thousands are carried.",
+      "ifNotYet": "Add the first two numbers, then add the third to that sum. Once that is easy, go back to one column, and have your child say the total for each place before writing it.",
+      "standards": ["4.NBT.B.4", "MP7"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m04-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Regroup in any place",
+        "instructions_parent": "Your child adds each problem in columns, writing every carry above the next place. For the story problems they write the columns in the work space and the answer, with its label, on the line.",
+        "items": [
+          {"type": "vertical", "numbers": ["132,546", "215,321"], "op": "+"},
+          {"type": "vertical", "numbers": ["246,815", "137,462"], "op": "+"},
+          {"type": "problem", "text": "Kenji's video game score was 409,357 after the first level. He scored 286,948 more points on the second level. What is his score now?", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "vertical", "numbers": ["85,476", "617,835"], "op": "+"},
+          {"type": "problem", "text": "A state fair had 237,568 visitors in its first week and 168,954 visitors in its second week. How many visitors came in the two weeks?", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "vertical", "numbers": ["56,789", "43,211"], "op": "+"},
+          {"type": "vertical", "numbers": ["674,529", "325,471"], "op": "+"},
+          {"type": "problem", "text": "A food bank collected 214,385 pounds of food in the spring, 96,472 pounds in the summer and 8,659 pounds at one fall food drive. How many pounds did it collect in all?", "answer": "lines", "lines": 1, "work": 1.1},
+          {"type": "problem", "text": "Dmitri says 63,894 + 7,528 = 139,174. Is Dmitri right? Fix it.", "answer": "lines", "lines": 2, "work": 0.9}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Every place follows the same rule. 10 ones make 1 ten, 10 hundreds make 1 thousand, and 10 hundred thousands make 1 million.",
+        "show": [{"text": "10 thousands"}, {"text": "="}, {"text": "1 ten thousand"}]
+      },
+      {
+        "type": "equation",
+        "say": "Add. Regroup in every place that needs it.",
+        "a": 274965,
+        "b": 318487,
+        "op": "+",
+        "options": [593452, 582342, 592452],
+        "answer": 593452,
+        "hints": [
+          "Start with the ones: 5 and 7. What do you write and what do you carry?",
+          "Keep going left. Add the carried 1 in every place before you write the digit."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many places need to regroup in 157,684 + 236,529?",
+        "options": [{"text": "4"}, {"text": "2"}, {"text": "3"}],
+        "answer": 0,
+        "hints": [
+          "Go place by place from the ones. Does each place make 10 or more? Count any carried 1 too.",
+          "Check the thousands: 7, 6 and a carried 1. Then check the ten thousands and the hundred thousands."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Add. Watch how a regrouping can lead to the next.",
+        "a": 459876,
+        "b": 240138,
+        "op": "+",
+        "options": [700014, 699914, 600014],
+        "answer": 700014,
+        "hints": [
+          "The tens make 7, 3 and a carried 1. That is 11 tens. What do you write in the tens?",
+          "The hundreds, thousands and ten thousands each make 10 with a carry. What digit is written in each of them?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Add three numbers in one column problem: 128,406 + 65,397 + 9,250.",
+        "options": [{"text": "193,053"}, {"text": "202,953"}, {"text": "203,053"}],
+        "answer": 2,
+        "hints": [
+          "Line up all three numbers on the right. Add the ones column: 6, 7 and 0.",
+          "The thousands make 8, 5, 9 and a carried 1. How many ten thousands do you carry?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Add. What happens when every single place regroups?",
+        "a": 381947,
+        "b": 618053,
+        "op": "+",
+        "options": [1000000, 999990, 900000],
+        "answer": 1000000,
+        "hints": [
+          "Each place makes exactly 10 once you add the carry. What digit is written in each place?",
+          "The hundred thousands make 10 hundred thousands. What is that number called?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Nia says 52,718 + 4,365 = 96,368. What went wrong?",
+        "options": [{"text": "Nia forgot to regroup"}, {"text": "Nia lined the numbers up on the left"}, {"text": "Nothing, Nia is right"}],
+        "answer": 1,
+        "hints": [
+          "Is 96,368 a sensible answer? 52,718 plus about 4,000 should be close to what?",
+          "Look at the 4 of 4,365. What place is it in, and what place did Nia add it to?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You regrouped in every place, all the way to a million.",
+        "offscreen": "Make up two six-digit numbers whose sum is exactly 1,000,000. Check them by adding in columns with your grown-up."
+      }
+    ]
+  }
+}

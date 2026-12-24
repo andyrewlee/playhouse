@@ -1,0 +1,133 @@
+{
+  "id": "g7-s05-l04",
+  "order": 4,
+  "title": "Counting change",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-LS4-6", "MS-ETS1-4"],
+  "objective": "Your child uses averages, percentages and graphs to explain how selection makes traits more or less common over generations. They use a model fishery to test a rule, change one thing and test it again.",
+  "objectiveChild": "I can use numbers to show how a population changes, and use a model to test and improve a design.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "About 80 small paper fish or squares",
+    "A die and a calculator",
+    "Graph paper and colored pencils",
+    "About 40 coins"
+  ],
+  "vocabulary": [
+    { "word": "average", "meaning": "All the measurements added up and shared out equally." },
+    { "word": "selection", "meaning": "When some are more likely than others to survive and have young, because of a trait." },
+    { "word": "model", "meaning": "A simple version of something real that you can test and change." },
+    { "word": "iteration", "meaning": "One round of testing a design, changing it and testing again." },
+    { "word": "drought", "meaning": "A long time with too little rain." }
+  ],
+  "prerequisites": ["g7-s05-l03", "g7-m02-l04"],
+  "checks": [
+    {
+      "id": "g7-s05-l04-c1",
+      "prompt": "Show: year 1, 10 of 50 beetles are striped; year 5, 25 of 50; year 9, 40 of 50. Say: 'Tell me what's happening, in percent. Then give me an explanation, and tell me how you'd check that it isn't luck.'",
+      "lookFor": "20%, 50%, 80%, rising steadily. Striped ones may be surviving better and passing on stripes. Checks by counting more, for longer, or in another place.",
+      "ifNotYet": "Work out each year as a fraction, then a percent, and graph the three points. Ask 'What would luck look like on this graph?'",
+      "standards": ["MS-LS4-6"],
+      "milestone": "Uses numbers to explain how traits become more or less common."
+    },
+    {
+      "id": "g7-s05-l04-c2",
+      "prompt": "Say: 'Your fishing rule kept the average size up, but the catch was too small to live on. What do you do next with the model?'",
+      "lookFor": "Changes one part of the rule, starts from the same fish, runs it again and compares both numbers with the criteria. Expects to do it more than once.",
+      "ifNotYet": "Go back to the graph of the rules. Pick one number in the rule to change, predict, and run two years.",
+      "standards": ["MS-ETS1-4"],
+      "milestone": "Uses a model to get data for testing and improving a design."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-s05-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Counting change",
+        "instructions_parent": "A calculator is fine. In 6, 7 and 8 the reasons matter most.",
+        "items": [
+          { "type": "problem", "text": "The sizes of ten fish are 3, 4, 4, 5, 5, 5, 6, 6, 6 and 6. What is the average?", "answer": "space", "space": 0.8 },
+          { "type": "problem", "text": "All those of size 6 are caught. What's the average of those that are left? Who will be the parents of the next generation?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Here are counts of dark frogs in a pond. Give each as a percent. Describe the change.", "visual": { "kind": "table", "rows": [["Year", "1", "4", "8"], ["Dark frogs", "12 of 60", "24 of 60", "42 of 60"]] }, "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Sketch a graph of the frogs. What might year 12 look like? What could make you wrong?", "answer": "space", "space": 2.0 },
+          { "type": "problem", "text": "The average beak in a group of birds goes from 8.0 mm to 8.4 mm. What percent change is that?", "answer": "space", "space": 0.8 },
+          { "type": "problem", "text": "Marcus counted 5 snails last year and 5 this year. The share of striped ones went from 1 in 5 to 2 in 5. He says, \"Striped snails are being selected!\" What would you tell him?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "In a lab, fish were bred in tanks for four generations. In some tanks 90% of the fish, always the largest, were removed in each generation. In others, always the smallest. In others, at random. Predict the average size in each kind of tank at the end. Why was the third kind needed?", "answer": "lines", "lines": 4 },
+          { "type": "problem", "text": "A lake has a rule: keep any fish over 40 cm. After 20 years the average has dropped from 45 cm to 38 cm. Suggest a new rule, say how you'd test it with a model, what you'd measure, and what you'd do if it didn't work at first.", "answer": "lines", "lines": 6 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "To see a population change, count and measure. Then do it again.", "show": [{ "text": "average" }, { "text": "percent" }, { "text": "spread" }] },
+      {
+        "type": "choose",
+        "say": "The average beak went from 9.2 mm to 9.7 mm in one generation. How big is the change?",
+        "options": [{ "text": "5 mm" }, { "text": "0.5 mm" }, { "text": "0.05 mm" }],
+        "answer": 1,
+        "hints": ["Take 9.2 away from 9.7.", "It's half a millimeter."]
+      },
+      {
+        "type": "choose",
+        "say": "The biggest fish are caught every year. After ten years, why are the fish smaller on average?",
+        "options": [
+          { "text": "Each fish shrank" },
+          { "text": "Fish learned to stay small" },
+          { "text": "Smaller fish were left to have young" }
+        ],
+        "answer": 2,
+        "hints": ["Did you ever change the number on a fish?", "Who were the parents each year?"]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps for improving a design with a model in order.",
+        "items": [
+          { "text": "Say what a good result must be" },
+          { "text": "Run the model with your first rule" },
+          { "text": "Compare the numbers with your goal" },
+          { "text": "Change one thing and run it again" }
+        ],
+        "hints": ["You need a goal before you can tell if it worked.", "Change comes after you've looked at the numbers."]
+      },
+      {
+        "type": "choose",
+        "say": "Dark moths went from 15 of 75 to 45 of 75. What are the percents?",
+        "options": [
+          { "text": "20% to 60%" },
+          { "text": "15% to 45%" },
+          { "text": "25% to 75%" }
+        ],
+        "answer": 0,
+        "hints": ["15 of 75 is the same as 1 of 5.", "45 of 75 is the same as 3 of 5."]
+      },
+      {
+        "type": "sort",
+        "say": "Is it good evidence of selection, or could it easily be luck?",
+        "bins": [{ "text": "Good evidence" }, { "text": "Could be luck" }],
+        "items": [
+          { "text": "4 snails in one year, 4 in the next", "bin": 1 },
+          { "text": "500 birds measured every year for ten years", "bin": 0 },
+          { "text": "the same change in three lakes out of three", "bin": 0 },
+          { "text": "one very large fish", "bin": 1 }
+        ],
+        "hints": ["Small numbers wobble.", "Many animals, many years, more than one place: that's stronger."]
+      },
+      {
+        "type": "choose",
+        "say": "In 1977 deep beaks did better in the drought. In 2004 smaller ones did. What was different in 2004?",
+        "options": [
+          { "text": "It rained all year" },
+          { "text": "Another finch, better at big seeds, had arrived" },
+          { "text": "Finches no longer passed on their beaks" }
+        ],
+        "answer": 1,
+        "hints": ["Both years were dry.", "Who else on the island wanted the big seeds?"]
+      },
+      { "type": "done", "say": "You can catch evolution with a ruler and a pencil!", "offscreen": "Pick something alive that you can count each month. Write down the first number today." }
+    ]
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "id": "g6-m07-l05",
+  "order": 5,
+  "title": "Routes and perimeters on the plane",
+  "strand": "math",
+  "domain": "Math",
+  "standards": [
+    "6.NS.C.8",
+    "MP1"
+  ],
+  "objective": "Your child solves real-world problems by graphing points in all four quadrants and finding horizontal and vertical distances. They find the perimeter of a rectangle from its corners (fence for a garden, trim for a frame), the length of a walk along a street grid, and who walks farther, and they work backward from a perimeter to a missing corner. Every answer is checked against the graph.",
+  "objectiveChild": "I can graph points and use distances to solve route and perimeter problems.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Masking tape",
+    "A marker",
+    "Index cards",
+    "Four cups or shoes",
+    "Graph paper",
+    "A ruler",
+    "Colored pencils",
+    "A toy car or a coin",
+    "Sticky notes",
+    "A die",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {
+      "word": "perimeter",
+      "meaning": "The distance all the way around the outside of a shape. Add the lengths of all its sides."
+    },
+    {
+      "word": "route",
+      "meaning": "The path you take to get from one place to another."
+    },
+    {
+      "word": "street grid",
+      "meaning": "Streets that run only east-west and north-south, so every walk goes straight across or straight up and down."
+    },
+    {
+      "word": "rectangle",
+      "meaning": "A four-sided shape with four square corners. Its opposite sides are the same length."
+    }
+  ],
+  "prerequisites": [
+    "g6-m07-l04"
+  ],
+  "checks": [
+    {
+      "id": "g6-m07-l05-c1",
+      "prompt": "Say: 'A garden has corners at (−3, 4), (5, 4), (5, −2) and (−3, −2), and each unit is 1 meter. How much fence goes all the way around it?'",
+      "lookFor": "28 meters. The width is |−3| + |5| = 8 and the height is |4| + |−2| = 6, so 8 + 6 + 8 + 6 = 28.",
+      "ifNotYet": "Plot the corners and draw the garden. Find one side at a time with the add-or-subtract rule from the last lesson, writing each length on its side, then add all four. Do one rectangle a day for a week, then ask again.",
+      "standards": [
+        "6.NS.C.8"
+      ],
+      "milestone": "All checks right on one day, with a graph and the steps shown."
+    },
+    {
+      "id": "g6-m07-l05-c2",
+      "prompt": "Say: 'Streets run only east-west and north-south. How many blocks is the shortest walk along the streets from (−4, 3) to (2, −1)?'",
+      "lookFor": "10 blocks: 6 blocks east (from −4 to 2) and 4 blocks south (from 3 to −1). Your child may draw an L-shaped path and add its two legs.",
+      "ifNotYet": "Plot the two points and walk the toy along the grid lines, first east, then south, counting blocks. Ask 'How far east? How far south? Does the order matter?' Do one walk a day for a week.",
+      "standards": [
+        "6.NS.C.8"
+      ],
+      "milestone": "All checks right on one day, with a graph and the steps shown."
+    },
+    {
+      "id": "g6-m07-l05-c3",
+      "prompt": "Say: 'The top side of a rectangle goes from (−2, 3) to (6, 3). The rectangle's perimeter is 28 units, and it hangs down below its top side. Where are its two bottom corners?'",
+      "lookFor": "(−2, −3) and (6, −3). The top is 8 long, so two widths make 16 and the two heights make 28 − 16 = 12, so each height is 6. Down 6 from y = 3 is y = −3.",
+      "ifNotYet": "Plot the top side and find its length first. Ask 'If the perimeter is 24 and the top and bottom together are 14, how much is left for the two sides?' Try a few heights on the graph until the perimeter is 24. Do one a day for a week.",
+      "standards": [
+        "6.NS.C.8"
+      ],
+      "milestone": "All checks right on one day, with a graph and the steps shown."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m07-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Routes and perimeters on the plane",
+        "instructions_parent": "Your child finds each side length from the coordinates and writes it on the drawing or in the work space. Grids are printed for the problems where plotting matters most; use graph paper for the others if your child wants to plot them too.",
+        "items": [
+          {"type": "problem", "text": "Dmitri's vegetable bed has corners (−2, 3), (4, 3), (4, −1) and (−2, −1), in meters. How much edging goes around it?", "answer": "box", "work": 0.45},
+          {"type": "problem", "text": "Find the perimeter of the rectangle with corners (−5, −1), (−1, −1), (−1, −6) and (−5, −6).", "answer": "box", "work": 0.45},
+          {"type": "problem", "text": "Find the perimeter of the square with corners (−3, 3), (3, 3), (3, −3) and (−3, −3).", "answer": "box", "work": 0.45},
+          {"type": "problem", "text": "Freya walks along the street from (−5, 2) to (3, 2). How many blocks is that?", "answer": "box", "work": 0.45},
+          {"type": "problem", "text": "How many blocks is the shortest walk along the streets from (−3, 4) to (2, −2)?", "answer": "box", "work": 0.45},
+          {"type": "problem", "text": "A delivery bike goes from the shop at (0, 0) to (−4, 0), then (−4, −3), then (2, −3), and back to the shop along the streets. How long is the route?", "answer": "box", "visual": {"kind": "coordinate", "min": -4, "size": 4, "points": [{"x": 0, "y": 0, "label": "Shop"}]}},
+          {"type": "problem", "text": "Zainab walks from (−5, −3) to the park at (2, −3). Emeka walks from (2, 5) to the park. Who walks farther, and by how much?", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "The top side of a rectangle goes from (−1, 2) to (6, 2). Its perimeter is 24 and it hangs below its top side. Find its bottom corners.", "answer": "box", "box_width": 1.9, "visual": {"kind": "coordinate", "min": -4, "size": 6, "points": [{"x": -1, "y": 2}, {"x": 6, "y": 2}], "segments": [{"x1": -1, "y1": 2, "x2": 6, "y2": 2}]}},
+          {"type": "problem", "text": "A rectangular pen has corners (−4, 5), (2, 5), (2, −3) and (−4, −3), in meters. Fence costs 3 dollars a meter. How much does the fence cost?", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Draw a rectangle with a perimeter of 20 that has one corner in each quadrant. Write its corners.", "answer": "lines", "lines": 1, "visual": {"kind": "coordinate", "min": -4, "size": 4}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {
+        "type": "show",
+        "say": "To find a perimeter on the plane, find the width and the height from the corners, then go all the way around.",
+        "show": [
+          {
+            "text": "Corners (−3, 4), (5, 4), (5, −2), (−3, −2)"
+          },
+          {
+            "text": "Width: 3 + 5 = 8"
+          },
+          {
+            "text": "Height: 4 + 2 = 6"
+          },
+          {
+            "text": "Perimeter: 8 + 6 + 8 + 6 = 28"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A rectangle has corners (−2, 5), (3, 5), (3, −3) and (−2, −3). How wide is it?",
+        "options": [
+          {
+            "text": "1 unit"
+          },
+          {
+            "text": "5 units"
+          },
+          {
+            "text": "6 units"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "The width runs from x = −2 to x = 3. Are those on the same side of the y-axis or opposite sides?",
+          "How far is each one from the y-axis? Opposite sides means you add."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How tall is that same rectangle, with corners (−2, 5), (3, 5), (3, −3) and (−2, −3)?",
+        "options": [
+          {
+            "text": "8 units"
+          },
+          {
+            "text": "2 units"
+          },
+          {
+            "text": "5 units"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "The height runs from y = 5 down to y = −3. Does it cross the x-axis?",
+          "Add how far 5 is above the x-axis and how far −3 is below it."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "For that rectangle, the width plus the height makes 13 units. The perimeter goes around 2 widths and 2 heights, so it is 2 times 13. What is the perimeter?",
+        "a": 2,
+        "b": 13,
+        "op": "×",
+        "options": [
+          13,
+          26,
+          40
+        ],
+        "answer": 26,
+        "hints": [
+          "Going all the way around, you pass each width once and each height once. How many of each are there?",
+          "Two groups of 13: add 13 and 13."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Streets run only east-west and north-south. How many blocks is the shortest walk along the streets from (−4, 3) to (2, −1)?",
+        "options": [
+          {
+            "text": "4 blocks"
+          },
+          {
+            "text": "6 blocks"
+          },
+          {
+            "text": "10 blocks"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Split the walk into two parts. How many blocks east from x = −4 to x = 2?",
+          "Now how many blocks south from y = 3 to y = −1? Put the two parts together."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ari walks from (−6, −2) to the park at (1, −2). Bo walks from (1, 6) to the same park. Who walks farther?",
+        "options": [
+          {
+            "text": "Bo, by 1 block"
+          },
+          {
+            "text": "Ari, by 1 block"
+          },
+          {
+            "text": "They walk the same distance"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Ari's walk is straight across. How many blocks from x = −6 to x = 1?",
+          "Bo's walk is straight down. How many blocks from y = 6 to y = −2? Compare the two walks."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A pen has corners (−6, 2), (−1, 2), (−1, −2) and (−6, −2), in meters. How much fence goes all the way around it?",
+        "options": [
+          {
+            "text": "20 meters"
+          },
+          {
+            "text": "18 meters"
+          },
+          {
+            "text": "9 meters"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "The width runs from x = −6 to x = −1, both left of the y-axis. Add or subtract? How wide is the pen?",
+          "The height runs from y = 2 to y = −2. How tall is it? Then add all four sides, not just two."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You graphed corners and routes, found their lengths with absolute value, and solved real problems with them.",
+        "offscreen": "Pick a rectangle at home, like a rug or a table. Put the origin in its middle, measure to give its corners coordinates, and find its perimeter from the coordinates. Then measure around it with a string to check."
+      }
+    ]
+  }
+}

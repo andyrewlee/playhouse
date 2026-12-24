@@ -1,0 +1,160 @@
+{
+  "id": "g8-r01-l03",
+  "order": 3,
+  "title": "Lines and moments that move a story forward",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.8.3", "RL.8.1"],
+  "objective": "Your child analyzes how particular lines of dialogue and particular events in a story move the action forward, reveal something about a character or push a character to a decision. They trace a chain of cause and effect from line to line and support each claim with the strongest evidence from the text.",
+  "objectiveChild": "I can explain how a line of dialogue or an event moves a story forward, shows what a character is like or leads to a decision.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The story Found Money, printed in large type with numbered paragraphs",
+    "Dominoes, paperback books or empty cereal boxes to stand in a row",
+    "Sticky notes in two colors",
+    "Index cards",
+    "Paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "dialogue", "meaning": "The words characters say to each other in a story or play."},
+    {"word": "incident", "meaning": "A single event or moment in a story."},
+    {"word": "reveal", "meaning": "To show something that was hidden, such as what a character is really like."},
+    {"word": "provoke", "meaning": "To cause or push someone to act or decide."},
+    {"word": "cause and effect", "meaning": "How one event makes another event happen."},
+    {"word": "stakes", "meaning": "What a character could win or lose, which makes a decision matter."}
+  ],
+  "prerequisites": ["g8-r01-l02", "g8-r01-l01"],
+  "checks": [
+    {
+      "id": "g8-r01-l03-c1",
+      "prompt": "Ask: 'Pick two lines of dialogue from Found Money. For each one, explain what job it does: moving the action forward, revealing a character or forcing a decision. Cite the words.'",
+      "lookFor": "Two lines with clear jobs, such as \"No, ma'am\" (paragraph 13) moving the action, because the lie means they can't return the money openly; \"Anybody could have found it\" (paragraph 6) or \"She'll never even notice\" (paragraph 24) revealing Javi's excuses; Mrs. Petrova's \"The landlord said one more time late, and then...\" (paragraph 14) forcing Ana's decision. Your child explains what each line does, not just what it says.",
+      "ifNotYet": "Hold up the three sticky notes. Read paragraph 13 aloud and ask 'What happens because Javi says this?' Then read paragraph 24 and ask 'What does this show about Javi?'",
+      "standards": ["RL.8.3"],
+      "milestone": "Analyzes how lines of dialogue move the action, reveal character or provoke a decision."
+    },
+    {
+      "id": "g8-r01-l03-c2",
+      "prompt": "Ask: 'What does Ana's counting of the money reveal, and what does it set in motion? Cite the strongest evidence.'",
+      "lookFor": "It reveals that forty dollars is missing, so Javi kept some, and that Ana is careful like her mother (\"her mother counted everything twice,\" paragraph 22). It sets in motion her second decision: she faces Javi, he says \"It's forty dollars\" and she answers \"She notices,\" and he drops the twenties on the table.",
+      "ifNotYet": "Read paragraphs 22 to 26 together. Ask 'What does she find out by counting? Then what happens? Then what?' and write each step in the chain.",
+      "standards": ["RL.8.3", "RL.8.1"],
+      "milestone": "Explains how an incident moves the plot and supports the analysis with strong evidence."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-r01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Lines and moments that move a story forward",
+        "instructions_parent": "Reread the story together, this time with your child reading Javi's and Mrs. Petrova's lines and you reading Ana's. Then read each task aloud and let your child answer in writing, citing words and a paragraph number each time.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "What does the first thing Javi says about the money (paragraph 3) reveal about him?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Why does the author tell us about Ana's cracked phone (paragraph 4)? What does it add to her decision?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Ana says, \"She yells at us for bouncing the ball in the hall\" (paragraph 7). What does this line reveal about how Ana is feeling at that moment?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "How does Javi's \"No, ma'am\" (paragraph 13) move the action forward? Name two things that happen because of it.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Which detail in Mrs. Petrova's speech (paragraph 14) most strongly shows what will happen to her if the money is lost? Cite it.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What decision does Ana make in paragraph 21, and which earlier moment most strongly provokes it? Cite the evidence.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Why does the author have Ana count the money before sealing it? Explain what the counting reveals and what it sets in motion.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "The story ends with Mrs. Petrova's note. Write a paragraph explaining what the note reveals about her and how it connects to a line of dialogue earlier in the story.", "answer": "lines", "lines": 5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Found Money together before this game, and keep it nearby.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "An important line or moment does at least one of three jobs: it moves the action forward, it shows what a character is like, or it forces a decision.",
+        "show": {"text": "Moves the action + reveals character + forces a decision"}
+      },
+      {
+        "type": "choose",
+        "say": "Which line moves the action forward the most, by trapping Ana and Javi so they can't just hand the money back?",
+        "options": [
+          {"text": "No, ma'am. Sorry."},
+          {"text": "Whoa."},
+          {"text": "That's Mrs. Petrova."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Which line turns finding the money into lying about it?",
+          "Why does Javi later say they can't knock on her door?"
+        ],
+        "praise": "Yes. Once they lie, returning the money openly would make them look like thieves."
+      },
+      {
+        "type": "sort",
+        "say": "What job does each line or moment do most?",
+        "bins": [{"text": "Reveals character"}, {"text": "Forces a decision"}],
+        "items": [
+          {"text": "Javi: Anybody could have left it. Anybody could have found it.", "bin": 0},
+          {"text": "Javi: She'll never even notice.", "bin": 0},
+          {"text": "Mrs. Petrova: The landlord said one more time late, and then...", "bin": 1},
+          {"text": "Mrs. Petrova asks if they saw a white envelope with her rent in it.", "bin": 1}
+        ],
+        "hints": [
+          "Does the line mostly show what the speaker is like, or does it put a choice in front of Ana?",
+          "After which ones does Ana have to choose what to do next?"
+        ],
+        "praise": "Right. Some lines show who people are, and some put a choice in front of a character."
+      },
+      {
+        "type": "order",
+        "say": "Put the chain of cause and effect in order.",
+        "items": [
+          {"text": "Javi tells Mrs. Petrova they didn't see an envelope."},
+          {"text": "Javi says they can't knock now, or she'll think they stole it."},
+          {"text": "Ana writes Found in the laundry room on the envelope."},
+          {"text": "Ana counts the money and finds forty dollars missing."},
+          {"text": "Javi drops two twenties on the folding table."}
+        ],
+        "hints": [
+          "Which event starts the whole problem of returning the money?",
+          "What does Ana have to do before she seals the envelope?"
+        ],
+        "praise": "Yes. Each line or moment makes the next one happen."
+      },
+      {
+        "type": "choose",
+        "say": "Which moment most strongly provokes Ana's decision to return the envelope?",
+        "options": [
+          {"text": "Javi says the money could pay for pizza until Christmas."},
+          {"text": "They hear the elevator groan and stop."},
+          {"text": "Ana remembers Mrs. Petrova running her hand along the dryer like checking a sleeping baby's forehead."}
+        ],
+        "answer": 2,
+        "hints": [
+          "What does Ana think about right before she says, Then we don't knock?",
+          "Which moment shows how much the money means to Mrs. Petrova?"
+        ],
+        "praise": "Right. That memory comes right before her choice and shows exactly why she makes it."
+      },
+      {
+        "type": "choose",
+        "say": "Mrs. Petrova's note says the kids may bounce the ball in the hall. Which earlier line does this connect to?",
+        "options": [
+          {"text": "Twelve hundred."},
+          {"text": "She yells at us for bouncing the ball in the hall."},
+          {"text": "We have to give it back."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Which line also talks about the ball in the hall?",
+          "What excuse did Ana use for keeping the money?"
+        ],
+        "praise": "Yes. Ana's excuse for keeping the money turns into her reward for returning it."
+      },
+      {
+        "type": "done",
+        "say": "You found the lines that did the most work, and you showed how one line makes the next thing happen!",
+        "offscreen": "While watching a show, pause after a big line and tell a grown-up what job it did and what will happen because of it."
+      }
+    ]
+  }
+}

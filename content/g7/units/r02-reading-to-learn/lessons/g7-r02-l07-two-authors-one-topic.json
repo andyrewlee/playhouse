@@ -1,0 +1,173 @@
+{
+  "id": "g7-r02-l07",
+  "order": 7,
+  "title": "Two authors, one topic",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.7.9", "RI.7.1"],
+  "objective": "Your child analyzes how two authors writing about the Apollo Moon program shape their presentations of key information, by stressing different evidence and by reading the same facts differently, to reach opposite conclusions. They cite several pieces of evidence from both texts to support the analysis.",
+  "objectiveChild": "I can show how two authors writing about the same topic stress different evidence and read the same facts differently, using quotes from both texts.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The two texts Giant Leaps and The Price of the Moon, printed in large type",
+    "100 dried beans or pennies",
+    "A bowl",
+    "Three strips of paper for lane labels",
+    "Index cards",
+    "Sticky notes in two colors",
+    "Paper",
+    "A pencil",
+    "A timer"
+  ],
+  "vocabulary": [
+    {"word": "frame", "meaning": "To present a fact in a way that shapes how readers see it, such as calling a number only 4 cents or more than 4 percent."},
+    {"word": "emphasize", "meaning": "To stress something, giving it more space or importance than other things."},
+    {"word": "interpret", "meaning": "To decide what a fact means. Two people can interpret the same fact differently."},
+    {"word": "conclusion", "meaning": "What an author wants readers to believe at the end, based on the evidence they chose."},
+    {"word": "integrated circuit", "meaning": "A tiny computer chip that holds many electronic parts on one small piece."},
+    {"word": "federal budget", "meaning": "All the money the national government plans to spend in a year."}
+  ],
+  "prerequisites": ["g7-r02-l06", "g6-r02-l07"],
+  "checks": [
+    {
+      "id": "g7-r02-l07-c1",
+      "prompt": "Ask: 'Name one fact both authors use. How does each author present it differently? Quote both.'",
+      "lookFor": "For example the 4 percent: Reyes, \"only about 4 cents of every dollar\" (small); Marsh, \"more than 4 percent of all federal spending, a larger share than the agency has received in any year since\" (large). Or the robot probes or computer chips, read in opposite ways.",
+      "ifNotYet": "Have your child find the 4 percent in each text and read the two sentences aloud, one after the other. Ask 'Which words make it sound small? Which make it sound big?'",
+      "standards": ["RI.7.9", "RI.7.1"],
+      "milestone": "Analyzes how two authors interpret the same facts differently, citing both texts."
+    },
+    {
+      "id": "g7-r02-l07-c2",
+      "prompt": "Ask: 'What evidence does each author stress that the other leaves out? How does that evidence lead to each author's conclusion?'",
+      "lookFor": "Reyes stresses benefits such as 842 pounds of samples, the Earthrise photo and Earth Day, and inspired children, leading to \"a bargain.\" Marsh stresses costs and problems such as the canceled landings, Abernathy's protest, the polls and Velcro and Tang, leading to \"every choice has a price.\"",
+      "ifNotYet": "Sort the evidence cards into Only Reyes and Only Marsh together, then ask 'What do the cards in each pile have in common?'",
+      "standards": ["RI.7.9"],
+      "milestone": "Analyzes how authors shape a presentation by emphasizing different evidence."
+    },
+    {
+      "id": "g7-r02-l07-c3",
+      "prompt": "Ask: 'Is either author lying? Prove your answer with several pieces of evidence from both texts.'",
+      "lookFor": "No. Both use the same accurate facts, such as about $25 billion, about 4 percent in 1966 and about 400,000 workers, quoted from each text, but frame them with different words and add different evidence.",
+      "ifNotYet": "Ask 'Do both texts say $25 billion? Do both say about 400,000 workers?' Find each in both texts, then ask 'So where does the difference come from?'",
+      "standards": ["RI.7.1"],
+      "milestone": "Cites several pieces of evidence from two texts to support an analysis."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-r02-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Two authors, one topic",
+        "instructions_parent": "Reread both texts, with your child reading Text 2 aloud. Then read each question aloud and let your child answer in writing, quoting both texts where they can.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "What is each author's conclusion about Apollo? Quote the last sentence of each.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Name three facts that both authors use.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "How does each author present the fact that NASA got about 4 percent of federal spending in 1966? Quote both.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "How does each author use the Soviet robot probes? What does each want you to conclude from them?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Your friend Kiri says both authors agree about computer chips. Is Kiri right? How does each author present computer chips?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Name two pieces of evidence that only Reyes uses. How do they support his conclusion?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Name two pieces of evidence that only Marsh uses. How do they support her conclusion?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Why might Reyes leave out Ralph Abernathy's protest? Why might Marsh leave out the Earthrise photo?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "After reading both texts, Teodoro says one of the authors must be lying. Is Teodoro right? Explain how two writers can use the same facts and reach different conclusions.", "answer": "lines", "lines": 4},
+          {"type": "write", "text": "Write a paragraph for a class debate handout analyzing how the two authors shape their presentations of the Apollo program. Include one fact they read differently, one piece of evidence each one stresses, and a quote from each text.", "lines": 6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Giant Leaps and The Price of the Moon together before this game. Your child finds a fact both authors use, matches framing words to each author, sorts evidence by which author stresses it and explains how the authors read the robot probes differently.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Two honest authors can use the same facts and still tell different stories. Let's find out how.",
+        "show": {"text": "Same facts, different evidence, different framing"}
+      },
+      {
+        "type": "choose",
+        "say": "Which fact do both authors use?",
+        "options": [
+          {"text": "About 400,000 people worked on Apollo."},
+          {"text": "The Earthrise photo helped inspire Earth Day."},
+          {"text": "Ralph Abernathy led a protest near the launch site."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Which of these appears only in Giant Leaps? Which appears only in The Price of the Moon?",
+          "Look for a number that shows up in both texts."
+        ],
+        "praise": "Yes. Both authors use that number, but they use it to make different points."
+      },
+      {
+        "type": "sort",
+        "say": "Which author framed the fact this way?",
+        "bins": [{"text": "Daniel Reyes"}, {"text": "Helen Marsh"}],
+        "items": [
+          {"text": "only about 4 cents of every dollar", "bin": 0},
+          {"text": "returned less than a pound", "bin": 0},
+          {"text": "a larger share than the agency has received in any year since", "bin": 1},
+          {"text": "without risking a single human life", "bin": 1}
+        ],
+        "hints": [
+          "Reyes thinks Apollo was a bargain. Which framing makes Apollo look good?",
+          "Marsh asks whether Apollo was worth the cost. Which framing makes the cost look big or the robots look smart?"
+        ],
+        "praise": "Nice sorting. You matched each author's framing words to the conclusion they support."
+      },
+      {
+        "type": "sort",
+        "say": "Which author stresses this evidence?",
+        "bins": [{"text": "Only Reyes"}, {"text": "Only Marsh"}],
+        "items": [
+          {"text": "842 pounds of Moon rock and soil", "bin": 0},
+          {"text": "The Earthrise photograph", "bin": 0},
+          {"text": "The last three planned Moon landings were canceled", "bin": 1},
+          {"text": "Tang was sold in stores before any astronaut drank it", "bin": 1}
+        ],
+        "hints": [
+          "Which evidence shows benefits? Which shows costs or problems?",
+          "Reyes stresses what Apollo gave. Marsh stresses what it cost or didn't give."
+        ],
+        "praise": "Well done. Each author chose evidence that pushes toward a conclusion."
+      },
+      {
+        "type": "choose",
+        "say": "How does Helen Marsh read the fact that Soviet robot probes brought back Moon samples?",
+        "options": [
+          {"text": "As proof that Apollo brought back far more for science."},
+          {"text": "As proof that the science could have been done more cheaply and safely."},
+          {"text": "As proof that the Soviet Union won the space race."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Find the paragraph that begins Even the science in Marsh's essay.",
+          "What does she say robots cost, and what do they not risk?"
+        ],
+        "praise": "Right. Reyes uses the same probes to praise Apollo; Marsh uses them to question its cost."
+      },
+      {
+        "type": "choose",
+        "say": "Which statement best explains why the two texts reach different conclusions?",
+        "options": [
+          {"text": "One author uses true facts and the other makes facts up."},
+          {"text": "They write about two different space programs."},
+          {"text": "They stress different evidence and frame the same facts with different words."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Do both texts give the same cost and the same number of workers?",
+          "If the facts match, where does the difference come from?"
+        ],
+        "praise": "Exactly. Neither author has to lie; choosing and framing evidence is enough."
+      },
+      {
+        "type": "done",
+        "say": "You showed how two authors shaped the same topic by choosing and framing evidence!",
+        "offscreen": "Describe your day to your grown-up twice, once as the best day ever and once as a tough day, using only true facts."
+      }
+    ]
+  }
+}

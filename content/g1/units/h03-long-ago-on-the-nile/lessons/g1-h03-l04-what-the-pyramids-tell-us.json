@@ -1,0 +1,119 @@
+{
+  "id": "g1-h03-l04",
+  "order": 4,
+  "title": "What the pyramids tell us",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.His.10.K-2", "D2.His.12.K-2"],
+  "objective": "Your child works out facts about a home from its trash and about the pyramid builders from what they left behind. They tell what we know from what we guess, explain how sources help us study the past, and ask their own questions of a source.",
+  "objectiveChild": "I can use clues from old things, and ask good questions about them.",
+  "durationMin": 22,
+  "sessions": 3,
+  "materials": [
+    "A bag of 6 to 8 clean things from the trash",
+    "30 blocks, sugar cubes or square crackers",
+    "A photo of the Great Pyramid",
+    "24 slips of paper",
+    "3 sheets of paper for sorting",
+    "A towel and a box of books",
+    "Paper, a pencil and crayons"
+  ],
+  "vocabulary": [
+    { "word": "pyramid", "meaning": "A huge stone building with a square bottom and four sides that meet in a point." },
+    { "word": "clue", "meaning": "Something that helps you find out an answer." },
+    { "word": "logbook", "meaning": "A book that tells what happened each day." },
+    { "word": "archaeologist", "meaning": "A person who digs up old things to learn how people lived." },
+    { "word": "tomb", "meaning": "A place where a dead person is laid to rest." }
+  ],
+  "prerequisites": ["g1-h03-l02", "g1-h03-l03"],
+  "checks": [
+    {
+      "id": "g1-h03-l04-c1",
+      "prompt": "Say: 'No one alive ever met a pyramid builder. So how can we know anything about them? Tell me two clues, and what each one tells us.'",
+      "lookFor": "Two sources, such as bread pots, bones, graves or Merer's logbook, each with something we learn from it.",
+      "ifNotYet": "Look at three things from your own trash, and say of each one, 'I see..., so I think...'",
+      "standards": ["D2.His.10.K-2"],
+      "milestone": "Explains how things from the past help us learn about it."
+    },
+    {
+      "id": "g1-h03-l04-c2",
+      "prompt": "Say: 'Here is Merer's logbook from the time of the pyramid. Ask it three questions. Which ones could it answer?'",
+      "lookFor": "Real questions about the building of the pyramid or the crew, and at least one sorted as 'it couldn't tell us'.",
+      "ifNotYet": "Give a question word each day, such as who, how or why, and have your child ask an old photo.",
+      "standards": ["D2.His.12.K-2"],
+      "milestone": "Asks questions about a source and the time it comes from."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-h03-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "What the pyramids tell us",
+        "instructions_parent": "Read each question aloud. In 5, ask, \"How do you know?\" about each thing your child tells you.",
+        "items": [
+          { "type": "problem", "text": "What was the Great Pyramid built for?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Diggers found bread pots and a great many animal bones near the pyramid. What does that tell us about the builders?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "What can we learn from a skeleton with a broken arm that healed?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "What did Merer's crew carry? Where did they take it?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "You dig up a doll, a tiny shoe and a bowl. Write one thing you know and one thing you're guessing.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Write a question about the pyramid that Merer's book can't answer. What could help us to answer it?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw three things from your home that would tell people about your family in 1,000 years. Label what each one says.", "answer": "space", "space": 1.7 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "The pyramid builders left clues behind. Let's see what they tell us.", "show": [{ "text": "pots" }, { "text": "bones" }, { "text": "a logbook" }] },
+      {
+        "type": "choose",
+        "say": "What was the Great Pyramid?",
+        "options": [{ "text": "a house for farmers" }, { "text": "a tomb for a king" }, { "text": "a hill made by the wind" }],
+        "answer": 1,
+        "hints": ["It was made for one very important person.", "It was a place for him after he died."]
+      },
+      {
+        "type": "sort",
+        "say": "You dig up a bowl and a toy boat. Do we know it, or is it a guess?",
+        "bins": [{ "text": "We know it" }, { "text": "It is a guess" }],
+        "items": [
+          { "text": "Someone had a bowl.", "bin": 0 },
+          { "text": "The child was happy.", "bin": 1 },
+          { "text": "Someone made a toy boat.", "bin": 0 },
+          { "text": "They were eating soup that day.", "bin": 1 }
+        ],
+        "hints": ["Can you see it and touch it?", "Did the bowl tell you, or did you think it up?"]
+      },
+      {
+        "type": "choose",
+        "say": "Diggers found giant bread pots and very many animal bones by the pyramids. What do they show?",
+        "options": [{ "text": "The builders were given lots of food." }, { "text": "The builders had no food." }, { "text": "The king loved pots." }],
+        "answer": 0,
+        "hints": ["What were the pots for?", "Would you bake that much bread for a few people?"]
+      },
+      {
+        "type": "choose",
+        "say": "A boat man wrote each day in a logbook. What could his book tell us?",
+        "options": [{ "text": "how the king's baby slept" }, { "text": "what the stars are made of" }, { "text": "where he took the stone" }],
+        "answer": 2,
+        "hints": ["What was his job?", "People write down what they see and do."]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the best question to ask about an old pot?",
+        "options": [{ "text": "Is it a pot?" }, { "text": "Who used it, and what for?" }, { "text": "Do I like it?" }],
+        "answer": 1,
+        "hints": ["Which one would teach you about people long ago?", "Skip the one that you can answer just by looking."]
+      },
+      {
+        "type": "choose",
+        "say": "We don't know just how the top stones were lifted. What should a historian do?",
+        "options": [{ "text": "Say 'We don't know yet' and look for clues." }, { "text": "Make something up." }, { "text": "Stop asking." }],
+        "answer": 0,
+        "hints": ["Is it all right not to know something?", "A logbook turned up after 4,000 years. What might turn up next?"]
+      },
+      { "type": "done", "say": "You dig like a real archaeologist!", "offscreen": "Look at one thing in the recycling. What would it tell someone in 1,000 years?" }
+    ]
+  }
+}

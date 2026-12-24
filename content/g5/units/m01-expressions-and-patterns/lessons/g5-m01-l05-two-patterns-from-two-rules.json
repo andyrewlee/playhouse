@@ -1,0 +1,149 @@
+{
+  "id": "g5-m01-l05",
+  "order": 5,
+  "title": "Two patterns from two rules",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.OA.B.3", "MP7"],
+  "objective": "Your child makes two number patterns from two given rules, such as \"start at 0, add 3\" and \"start at 0, add 6\", and lines up the matching terms. They notice how the matching terms compare (each term of the second is twice the matching term of the first) and explain why, using the rules.",
+  "objectiveChild": "I can make two patterns from two rules, compare the matching terms and explain why they compare that way.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "About 60 building bricks or coins",
+    "Crayons in two colors",
+    "Sticky notes",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "pattern", "meaning": "A list of numbers made by following a rule over and over."},
+    {"word": "rule", "meaning": "The step that makes each number from the one before, like add 3."},
+    {"word": "term", "meaning": "One number in a pattern. In 0, 3, 6, 9, the third term is 6."},
+    {"word": "matching terms", "meaning": "Terms in the same place in two patterns, like the third term of each."}
+  ],
+  "prerequisites": ["g5-m01-l04", "g4-m02-l05"],
+  "checks": [
+    {
+      "id": "g5-m01-l05-c1",
+      "prompt": "Say: 'Make two patterns that start at 0. Rule A is add 2. Rule B is add 8. Write five terms of each. How do the matching terms compare?'",
+      "lookFor": "A: 0, 2, 4, 6, 8. B: 0, 8, 16, 24, 32. Each B term is 4 times its A term (or each A term is one fourth of its B term).",
+      "ifNotYet": "Build the first four terms of both patterns as stacks of beans in two rows and compare each pair of stacks. Do one pair of rules a day for a week, then ask again.",
+      "standards": ["5.OA.B.3"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g5-m01-l05-c2",
+      "prompt": "Say: 'Rule A is add 3 and Rule B is add 9, both starting at 0. Why is every B term 3 times its A term?'",
+      "lookFor": "Your child explains with the rules: each step adds 9 to B and 3 to A, and 9 is 3 times 3, so after any number of steps B has 3 times as much.",
+      "ifNotYet": "Make a step-by-step table with a column for 'steps so far', and write each term as a product, such as 3 steps: A = 3 × 3, B = 3 × 9. Do one a day for a week, then ask again.",
+      "standards": ["5.OA.B.3"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m01-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Two patterns from two rules",
+        "instructions_parent": "Every pattern starts at 0, so the first term is filled in. Your child fills in the rest of each table, then writes how the matching terms compare.",
+        "items": [
+          {"type": "problem", "text": "Rule A: add 4. Rule B: add 8. Write five terms of each. How do the matching terms compare?", "answer": "lines", "lines": 1, "visual": {"kind": "table", "rows": [["", "term 1", "term 2", "term 3", "term 4", "term 5"], ["A: add 4", "0", "", "", "", ""], ["B: add 8", "0", "", "", "", ""]], "min_cell": 0.7}},
+          {"type": "problem", "text": "Olu reads 1 chapter a night and Sofia reads 3. Rule A: add 1. Rule B: add 3. Write five terms of each. How do the matching terms compare?", "answer": "lines", "lines": 1, "visual": {"kind": "table", "rows": [["", "term 1", "term 2", "term 3", "term 4", "term 5"], ["A: add 1", "0", "", "", "", ""], ["B: add 3", "0", "", "", "", ""]], "min_cell": 0.7}},
+          {"type": "problem", "text": "Arjun saves $5 a week and Arjun's sister saves $10. Rule A: add 5. Rule B: add 10. Write six terms of each. How do the matching terms compare?", "answer": "lines", "lines": 1, "visual": {"kind": "table", "rows": [["", "term 1", "term 2", "term 3", "term 4", "term 5", "term 6"], ["A: add 5", "0", "", "", "", "", ""], ["B: add 10", "0", "", "", "", "", ""]], "min_cell": 0.7}},
+          {"type": "problem", "text": "Rule A: add 6. Rule B: add 3. Write five terms of each. How do the A terms compare with the B terms?", "answer": "lines", "lines": 1, "visual": {"kind": "table", "rows": [["", "term 1", "term 2", "term 3", "term 4", "term 5"], ["A: add 6", "0", "", "", "", ""], ["B: add 3", "0", "", "", "", ""]], "min_cell": 0.7}},
+          {"type": "problem", "text": "Each child at a party gets 2 balloons and 10 stickers. Rule A: add 2. Rule B: add 10. When 14 balloons are handed out, how many stickers are?", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Rule A: add 3. Rule B: add 12. The tenth term of A is 27. What is the tenth term of B?", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Rule A: add 3. Rule B: add 9. Explain why every B term is 3 times its A term.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Olu and Sofia each read 4 pages a day, but Sofia read 5 pages first. Rule A: add 4, starting at 0. Rule B: add 4, starting at 5. How do the matching terms compare now?", "answer": "lines", "lines": 2, "visual": {"kind": "table", "rows": [["", "term 1", "term 2", "term 3", "term 4"], ["A: add 4", "0", "", "", ""], ["B: add 4", "5", "", "", ""]], "min_cell": 0.7}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Two rules make two patterns. Rule A, add 3: 0, 3, 6, 9, 12. Rule B, add 6: 0, 6, 12, 18, 24. Each B term is twice its A term.", "show": [{"text": "A: 0, 3, 6, 9, 12"}, {"text": "B: 0, 6, 12, 18, 24"}]},
+      {
+        "type": "number-line",
+        "say": "Rule A: start at 0 and add 3. Which numbers are missing?",
+        "from": 0,
+        "to": 15,
+        "step": 3,
+        "missing": [9, 12],
+        "options": [9, 10, 12],
+        "hints": [
+          "Each number is 3 more than the one before. What comes after 6?",
+          "Count by 3s from 0: 0, 3, 6. Keep going."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "Rule B: start at 0 and add 6. Which numbers are missing?",
+        "from": 0,
+        "to": 30,
+        "step": 6,
+        "missing": [12, 24],
+        "options": [12, 16, 24],
+        "hints": [
+          "Count by 6s from 0. What comes after 6?",
+          "Each number is 6 more than the one before. What is 18 + 6?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Pattern A adds 3: 0, 3, 6, 9. Pattern B adds 6: 0, 6, 12, 18. How do the matching terms compare?",
+        "options": [{"text": "Each B term is 3 more than its A term"}, {"text": "Each B term is twice its A term"}, {"text": "Each B term is half its A term"}],
+        "answer": 1,
+        "hints": [
+          "Look at 3 and 6, then 6 and 12. What do you multiply each A term by to get its B term?",
+          "Is 3 more always right? Try 9 and 18."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why is each B term twice its A term?",
+        "options": [{"text": "B starts at a bigger number"}, {"text": "B has more terms"}, {"text": "B adds twice as much at every step"}],
+        "answer": 2,
+        "hints": [
+          "Both patterns start at 0. What is different about the rules?",
+          "Adding 6 is how many times as much as adding 3, at every step?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Pattern A: start at 0, add 4. Pattern B: start at 0, add 2. How do the A terms compare with the B terms?",
+        "options": [{"text": "Each A term is half its B term"}, {"text": "Each A term is twice its B term"}, {"text": "Each A term is 2 more than its B term"}],
+        "answer": 1,
+        "hints": [
+          "Write the first few terms: A is 0, 4, 8. B is 0, 2, 4. Compare 4 with 2, and 8 with 4.",
+          "This time A adds more. Adding 4 is how many times as much as adding 2?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Pattern A is 0, 2, 4, 6, 8. Pattern B starts at 0 and adds 8. What is the B term that matches the 8 in A?",
+        "options": [{"numeral": 16}, {"numeral": 14}, {"numeral": 32}],
+        "answer": 2,
+        "hints": [
+          "Adding 8 is how many times as much as adding 2?",
+          "Each B term is 4 times its A term. What is 4 times 8?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Pattern A adds 5 from 0. Pattern B adds 10 from 0. One A term is 35. What is the matching B term?",
+        "options": [{"numeral": 70}, {"numeral": 40}, {"numeral": 45}],
+        "answer": 0,
+        "hints": [
+          "Adding 10 is how many times as much as adding 5?",
+          "Each B term is twice its A term. Double 35."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You made two patterns, lined up the matching terms and explained the link with the rules.",
+        "offscreen": "Pick two rules, like add 2 and add 10. Make both patterns with coins and tell your grown-up how the terms compare."
+      }
+    ]
+  }
+}

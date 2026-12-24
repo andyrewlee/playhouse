@@ -1,0 +1,117 @@
+{
+  "id": "g3-h01-l04",
+  "order": 4,
+  "title": "Why places are so different",
+  "strand": "history",
+  "domain": "Geography",
+  "standards": ["D2.Geo.10.3-5"],
+  "objective": "Your child finds out why one place is icy, another steamy and another dry, and explains real places by how far they are from the equator, how high they are, and what mountains or sea are near.",
+  "objectiveChild": "I can explain why places in the world have such different weather and land.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "A sponge, a bowl of water and a towel",
+    "A baking tray",
+    "4 or 5 thick books and a plastic bag to cover them",
+    "Paper, a pencil and crayons",
+    "A globe or world map",
+    "Small slips of paper and a die"
+  ],
+  "vocabulary": [
+    { "word": "climate", "meaning": "The weather a place usually has, over many years." },
+    { "word": "elevation", "meaning": "How high a place is above the sea." },
+    { "word": "rain shadow", "meaning": "The dry land behind a mountain range, where little rain is left to fall." },
+    { "word": "glacier", "meaning": "A thick sheet of ice on land that moves slowly downhill." }
+  ],
+  "prerequisites": ["g3-h01-l03"],
+  "checks": [
+    {
+      "id": "g3-h01-l04-c1",
+      "prompt": "Say: 'One town is on the equator by the sea. Another is on the equator, 15,000 feet up a mountain. What is each one like? Why?'",
+      "lookFor": "The low town is hot. The high one is cold, perhaps with ice, because air gets colder higher up, even on the equator.",
+      "ifNotYet": "Redraw the mountain and take away 18 degrees for each 5,000 feet. Ask 'What would you pack for here? And here?'",
+      "standards": ["D2.Geo.10.3-5"],
+      "milestone": "Explains why the environments of world regions differ, using more than one cause."
+    },
+    {
+      "id": "g3-h01-l04-c2",
+      "prompt": "Draw a coast, a mountain range and land behind it, with an arrow for wind from the sea. Say: 'Where would you find a forest, and where a desert? How do you know?'",
+      "lookFor": "Forest on the side facing the sea and desert behind the mountains, because the air rises, cools and drops its rain on the first side.",
+      "ifNotYet": "Do the sponge mountain again and stop at the top. Ask 'What's left in it now?' before you let it down the other side.",
+      "standards": ["D2.Geo.10.3-5"],
+      "milestone": "Explains why the environments of world regions differ, using more than one cause."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-h01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Why places are so different",
+        "instructions_parent": "Put the drawings and the passage away first. Look for a cause in every \"why\". In 8, any country is fine if its weather fits what your child says about it.",
+        "items": [
+          { "type": "problem", "text": "Why is it usually hotter near the equator than near the poles?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What happens to the air's temperature as you climb a mountain?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "How can there be ice all year on the equator?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a sea, a mountain and a wind blowing in from the sea. Label the wet side and the dry side.", "answer": "space", "space": 1.9 },
+          { "type": "problem", "text": "Why is the far side of the mountain dry?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Two towns are the same distance from the equator. Lowell is at sea level. Topping is 10,000 feet up. Which is colder? Why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Priya says, \"Mountaintops should be hot, because they are closer to the sun.\" What would you tell her?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Make up a country. Say where it is, how high it is and what is next to it. Then explain what its weather is usually like and why.", "answer": "lines", "lines": 5 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "Why is one place icy and another steamy? Ask three questions about any place.", "show": [{ "text": "How far from the equator?" }, { "text": "How high?" }, { "text": "What is near it?" }] },
+      {
+        "type": "choose",
+        "say": "A mountain sits right on the equator, and its top is covered in ice. Why?",
+        "options": [{ "text": "The sun never shines there" }, { "text": "The air is colder high up" }, { "text": "It is close to the North Pole" }],
+        "answer": 1,
+        "hints": ["What happens to the air as you climb?", "The bottom of the mountain is hot. What is different about the top?"]
+      },
+      {
+        "type": "order",
+        "say": "You climb a very high mountain on the equator. Put what you wear in order, from the bottom to the top.",
+        "items": [{ "text": "sandals" }, { "text": "a sweater" }, { "text": "a snowsuit" }],
+        "hints": ["Where is it warmest, at the bottom or the top?", "It gets colder with every step up."]
+      },
+      {
+        "type": "choose",
+        "say": "Wet wind blows from the sea and crosses a high mountain range. Where does most of the rain fall?",
+        "options": [{ "text": "on the side facing the sea" }, { "text": "on the far side" }, { "text": "the same on both sides" }],
+        "answer": 0,
+        "hints": ["What happens to the air when the mountain pushes it up?", "Think of the sponge being squeezed on its way up."]
+      },
+      {
+        "type": "sort",
+        "say": "Would this place most likely be warm or cold all year?",
+        "bins": [{ "text": "Warm" }, { "text": "Cold" }],
+        "items": [
+          { "text": "low land on the equator", "bin": 0 },
+          { "text": "land beside the South Pole", "bin": 1 },
+          { "text": "the top of a huge mountain", "bin": 1 },
+          { "text": "a beach near the equator", "bin": 0 }
+        ],
+        "hints": ["Is it near the equator? Is it low or high?", "A place needs to be close to the equator and also low to be warm all year."]
+      },
+      {
+        "type": "choose",
+        "say": "Two cities are the same distance from the equator, but one is wet and one is dry. What could be the reason?",
+        "options": [{ "text": "One gets longer years" }, { "text": "One is farther from the moon" }, { "text": "One is behind a mountain range" }],
+        "answer": 2,
+        "hints": ["What could stop the rain from getting to a city?", "Air loses its water when it climbs. Which city gets the leftover air?"]
+      },
+      {
+        "type": "choose",
+        "say": "Why are the poles so cold?",
+        "options": [{ "text": "Sunlight reaches them at a slant and is spread out" }, { "text": "The ice there makes the sun weaker" }, { "text": "They are much closer to space" }],
+        "answer": 0,
+        "hints": ["When you tip a flashlight, what happens to its spot of light?", "The same light covers more ground, so each bit of ground gets less."]
+      },
+      { "type": "done", "say": "You can explain why the world has so many kinds of places.", "offscreen": "Find the highest place in your home and the lowest. Does the air feel any different? What might be the reason?" }
+    ]
+  }
+}

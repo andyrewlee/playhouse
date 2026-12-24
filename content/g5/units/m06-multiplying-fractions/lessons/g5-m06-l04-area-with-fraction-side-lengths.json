@@ -1,0 +1,156 @@
+{
+  "id": "g5-m06-l04",
+  "order": 4,
+  "title": "Area with fraction side lengths",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.NF.B.4.b", "MP4"],
+  "objective": "Your child finds the area of a rectangle with fraction side lengths by tiling it with small squares whose sides are unit fractions. A rectangle 4/3 units long and 2/3 unit wide holds 8 squares that are 1/3 unit on each side, and 9 of those squares fill a unit square, so the area is 8/9 square unit. They show the tiling gives the same answer as multiplying the side lengths (4/3 × 2/3 = 8/9), including with mixed numbers.",
+  "objectiveChild": "I can find the area of a rectangle with fraction sides by tiling it, and show it matches multiplying the sides.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "About 20 sticky notes 3 inches on a side",
+    "Painter's tape or masking tape",
+    "A ruler",
+    "Grid paper with large squares",
+    "Colored pencils",
+    "3 dice",
+    "Index cards and a marker",
+    "Scissors",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "unit square", "meaning": "A square that is 1 unit long on each side. Its area is 1 square unit."},
+    {"word": "square unit", "meaning": "The unit for area: how many unit squares cover a shape."},
+    {"word": "tile", "meaning": "To cover a shape with same-size pieces with no gaps and no overlaps."},
+    {"word": "side length", "meaning": "How long one side of a shape is."}
+  ],
+  "prerequisites": ["g5-m06-l03"],
+  "checks": [
+    {
+      "id": "g5-m06-l04-c1",
+      "prompt": "Draw a unit square split into 3 rows of 3 small squares. Say: 'A rectangle is 4/3 units long and 2/3 unit wide. Tile it with these small squares. What is its area? Show that multiplying the sides gives the same answer.'",
+      "lookFor": "8/9 square unit. The rectangle is 4 small squares long and 2 wide, 8 tiles, and each tile is 1/9 of a unit square. 4/3 × 2/3 = 8/9.",
+      "ifNotYet": "Before tiling, ask 'How many small squares fill the unit square? So what fraction of a square unit is one small square?' Tile one rectangle a day for a week, then ask again.",
+      "standards": ["5.NF.B.4.b"],
+      "milestone": "All checks right on one day, with the tiles drawn and the multiplication written."
+    },
+    {
+      "id": "g5-m06-l04-c2",
+      "prompt": "Say: 'A rug is 2 1/2 meters long and 1 1/2 meters wide. Tile it with squares that are half a meter on each side. What is its area?'",
+      "lookFor": "15/4 = 3 3/4 square meters. The rug is 5 half-meter squares long and 3 wide, 15 tiles, and 4 tiles make 1 square meter. 5/2 × 3/2 = 15/4.",
+      "ifNotYet": "Draw 1 square meter as 2 by 2 half-meter squares first. Ask 'How many half meters long is the rug? How wide?' Tile one rectangle with mixed number sides a day for a week.",
+      "standards": ["5.NF.B.4.b"],
+      "milestone": "All checks right on one day, with the tiles drawn and the multiplication written."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m06-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Area with fraction side lengths",
+        "instructions_parent": "Your child outlines and shades the rectangle on the tile grid, counts the tiles, and writes the area in the box. Then they check by multiplying the side lengths. For problem 7 they draw their own unit square in the space.",
+        "items": [
+          {"type": "problem", "text": "A rectangle 2/3 unit by 2/3 unit (use squares 1/3 on a side)", "answer": "box", "box_width": 1.6, "visual": {"kind": "grid", "rows": 3, "cols": 3, "cell": 0.22, "label": "3 by 3 small squares make 1 square unit."}},
+          {"type": "problem", "text": "A rectangle 1/3 unit by 5/3 units", "answer": "box", "box_width": 1.6, "visual": {"kind": "grid", "rows": 3, "cols": 6, "cell": 0.22, "label": "Each small square is 1/3 unit on a side."}},
+          {"type": "problem", "text": "A rectangle 5/3 units by 2/3 unit", "answer": "box", "box_width": 1.6, "visual": {"kind": "grid", "rows": 3, "cols": 6, "cell": 0.22, "label": "Each small square is 1/3 unit on a side."}},
+          {"type": "problem", "text": "A rectangle 1/2 unit by 3/2 units (use squares 1/2 on a side)", "answer": "box", "box_width": 1.6, "visual": {"kind": "grid", "rows": 2, "cols": 4, "cell": 0.22}},
+          {"type": "problem", "text": "Tomás's bedroom rug is 2 1/2 meters by 2 meters (use half-meter squares)", "answer": "box", "box_width": 1.6, "visual": {"kind": "grid", "rows": 4, "cols": 6, "cell": 0.22}},
+          {"type": "problem", "text": "Aiyana's square picnic napkin is 3/4 foot on each side (use squares 1/4 foot on a side)", "answer": "box", "box_width": 1.6, "visual": {"kind": "grid", "rows": 4, "cols": 4, "cell": 0.22}},
+          {"type": "problem", "text": "A serving tray is 3/4 foot by 2/3 foot", "answer": "box", "box_width": 1.6, "work": 1.1},
+          {"type": "problem", "text": "Chen's garden bed is 1 1/2 meters by 3/4 meter (use quarter-meter squares)", "answer": "box", "box_width": 1.6, "visual": {"kind": "grid", "rows": 4, "cols": 8, "cell": 0.22}},
+          {"type": "problem", "text": "A window is 3 1/2 feet by 2 feet (use half-foot squares)", "answer": "box", "box_width": 1.6, "visual": {"kind": "grid", "rows": 5, "cols": 8, "cell": 0.22}},
+          {"type": "problem", "text": "Find two different rectangles with an area of 1/2 square unit.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A unit square cut into 3 rows of 3 has 9 small squares. Each small square is 1/3 unit on a side, and its area is 1/9 of a square unit.", "show": [{"text": "1/3 × 1/3 = 1/9"}]},
+      {
+        "type": "equation",
+        "say": "A unit square is cut into 3 rows of 3 small squares. How many small squares fill it?",
+        "a": 3,
+        "b": 3,
+        "op": "×",
+        "options": [6, 9, 33],
+        "answer": 9,
+        "hints": [
+          "How many small squares are in each row? How many rows are there?",
+          "Multiply the rows by the squares in each row."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Each small square is 1/3 unit on each side. What is its area?",
+        "options": [{"text": "1/3 square unit"}, {"text": "1/6 square unit"}, {"text": "1/9 square unit"}],
+        "answer": 2,
+        "hints": [
+          "How many small squares fill the whole unit square?",
+          "One small square is one of those equal pieces. What fraction of the unit square is one piece?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A rectangle is 4 small squares long and 2 small squares wide. How many small squares cover it?",
+        "a": 4,
+        "b": 2,
+        "op": "×",
+        "options": [6, 8, 10],
+        "answer": 8,
+        "hints": [
+          "How many small squares are in each row? How many rows are there?",
+          "Count the squares in one row, then keep counting the next row."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "That rectangle is 4/3 units long and 2/3 unit wide, and each small square is 1/9 of a square unit. What is its area?",
+        "options": [{"text": "6/9 square unit"}, {"text": "8/9 square unit"}, {"text": "8/3 square units"}],
+        "answer": 1,
+        "hints": [
+          "How many small squares cover the rectangle?",
+          "Each small square is one ninth. How many ninths cover the rectangle?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A rug is 2 1/2 meters by 1 1/2 meters. Tiled with half-meter squares, it is 5 squares by 3 squares. What is its area?",
+        "options": [{"text": "3 3/4 square meters"}, {"text": "7 1/2 square meters"}, {"text": "4 square meters"}],
+        "answer": 0,
+        "hints": [
+          "How many half-meter squares cover the rug? How many of them make 1 square meter?",
+          "4 half-meter squares make 1 square meter. How many whole square meters can 15 squares make, and how many squares are left?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which multiplication gives the area of a rectangle 3/4 foot long and 2/3 foot wide?",
+        "options": [{"text": "3/4 × 2/3 = 6/12 square foot"}, {"text": "3/4 + 2/3 square foot"}, {"text": "3 × 2 = 6 square feet"}],
+        "answer": 0,
+        "hints": [
+          "Area is length times width. Does that change when the sides are fractions?",
+          "Both sides are less than 1 foot. Can the area be 6 whole square feet?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ava says a rectangle 5/4 units by 4/5 unit must have an area less than 1, because both sides are fractions. Is Ava right?",
+        "options": [{"text": "Yes. Fraction sides always make an area less than 1."}, {"text": "No. 5/4 × 4/5 = 20/20, which is exactly 1 square unit."}, {"text": "No. The area is 9/20 square unit."}],
+        "answer": 1,
+        "hints": [
+          "Is 5/4 less than 1 or more than 1?",
+          "Multiply the tops and multiply the bottoms. What do you notice about the answer?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You tiled rectangles with small squares and showed that the area is the side lengths multiplied.",
+        "offscreen": "Measure a book or a placemat to the nearest half foot or half meter. Draw it tiled with half-unit squares and find its area two ways."
+      }
+    ]
+  }
+}

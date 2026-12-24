@@ -1,0 +1,157 @@
+{
+  "id": "g7-m06-l04",
+  "order": 4,
+  "title": "Writing equations for word problems",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.EE.B.4.a", "7.EE.B.3", "MP4"],
+  "objective": "Your child turns word problems into equations of the form px + q = r or p(x + q) = r: they define a variable with its units, decide which form the story leads to, solve the equation fluently, and check the answer in the story. They also solve the same problem with arithmetic only, working backward, and compare the two solutions, and they estimate to make sure the answer is reasonable.",
+  "objectiveChild": "I can write and solve an equation for a word problem, solve it with arithmetic too, and check that my answer makes sense.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Index cards and a marker",
+    "Sticky notes",
+    "Paper and a pencil",
+    "A calculator for checking at the end"
+  ],
+  "vocabulary": [
+    {"word": "variable", "meaning": "A letter that stands for an unknown number in a problem, such as m for the number of months."},
+    {"word": "define a variable", "meaning": "Say exactly what the letter stands for, with its units: 'Let m be the number of months.'"},
+    {"word": "algebraic solution", "meaning": "Solving a problem by writing an equation for the whole situation and then solving the equation."},
+    {"word": "arithmetic solution", "meaning": "Solving a problem by working backward with numbers only, one operation at a time, without writing an equation."},
+    {"word": "rate", "meaning": "An amount for each one of something, such as $12.50 per month or −4.5 meters per minute."}
+  ],
+  "prerequisites": ["g7-m06-l03", "g7-m06-l02"],
+  "checks": [
+    {
+      "id": "g7-m06-l04-c1",
+      "prompt": "Say: 'A gym charges a $30 sign-up fee plus $17.50 a month. Kai has paid $187.50 in all. Define a variable, write an equation and solve it. Then solve it again with arithmetic only.'",
+      "lookFor": "Let m be the number of months. 17.5m + 30 = 187.5, so 17.5m = 157.5 and m = 9 months. Arithmetic: 187.50 − 30 = 157.50, and 157.50 ÷ 17.50 = 9. Your child says both ways use the same operations in the same order.",
+      "ifNotYet": "Start with the sentence 'Let ___ be the number of ___.' Then build the total for 1, 2 and 3 months in a table to see the pattern 17.5m + 30. Do one fee-plus-rate story a day for a week.",
+      "standards": ["7.EE.B.4.a", "MP4"],
+      "milestone": "All checks right on one day, each with a variable defined and the answer checked in the story."
+    },
+    {
+      "id": "g7-m06-l04-c2",
+      "prompt": "Say: 'Five shirts, each with a $2.25 printing charge, cost $96.25 in all. Write and solve an equation for the price of one shirt before printing.'",
+      "lookFor": "Let s be the price of one shirt in dollars. 5(s + 2.25) = 96.25, so s + 2.25 = 19.25 and s = $17. Check: 5 × 19.25 = 96.25.",
+      "ifNotYet": "Ask 'What does one printed shirt cost, in words?' (the shirt plus $2.25). Draw a tape diagram with 5 equal parts, each labeled s + 2.25. Do one group story a day for a week.",
+      "standards": ["7.EE.B.4.a"],
+      "milestone": "All checks right on one day, each with a variable defined and the answer checked in the story."
+    },
+    {
+      "id": "g7-m06-l04-c3",
+      "prompt": "Say: 'The temperature was −3.5 °C and rose at a steady rate for 6 hours, ending at 5.5 °C. Write and solve an equation for the change each hour. Is your answer reasonable?'",
+      "lookFor": "Let r be the change each hour in °C. 6r − 3.5 = 5.5, so 6r = 9 and r = 1.5 °C per hour. Reasonable: it rose 9 degrees in 6 hours, a bit more than 1 degree an hour, and the change is positive because it got warmer.",
+      "ifNotYet": "Mark −3.5 and 5.5 on the paper number line and count the whole change first. Then write the equation. Do one temperature or depth story a day for a week.",
+      "standards": ["7.EE.B.4.a", "7.EE.B.3"],
+      "milestone": "All checks right on one day, each with a variable defined and the answer checked in the story."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m06-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Writing equations for word problems",
+        "instructions_parent": "For each story, your child says what the variable stands for, writes an equation, estimates, solves, and checks the answer in the story. The equation and steps go in the work space and the answer, with its unit, in the box.",
+        "items": [
+          {"type": "problem", "text": "A plumber charges a $45 visit fee plus $62.50 an hour. A bill is $232.50. How many hours did the plumber work?", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "Aiyana has $18.40 and saves $6.20 a week. After how many weeks will Aiyana have $55.60?", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "A submarine at −15 meters dives at a steady rate and reaches −63 meters after 8 minutes. What is the change each minute?", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "Four bracelets, each with a $1.25 charm added, cost $31 in all. What does one bracelet cost without its charm?", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "A rectangle has a perimeter of 65 inches and a length of 20 1/2 inches. What is its width?", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "The temperature was 5 °F and fell 2.5 °F each hour. After how many hours was it −12.5 °F?", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "A phone was on sale for 3/4 of its regular price, and Ravi also used a $20 coupon, paying $205. What was the regular price?", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "A bike rental costs $3.25 to start plus $1.75 a mile. Ingrid paid $22.50. How many miles did Ingrid ride?", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "Solve problem 1 again with arithmetic only. Which steps are the same as in your equation?", "answer": "lines", "lines": 2, "work": 0.6},
+          {"type": "problem", "text": "Write a story for 2(x + 3.5) = 19, then solve it.", "answer": "lines", "lines": 3, "work": 0.6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "A gym charges a 25 dollar fee plus 12 dollars 50 a month. Pat paid 112 dollars 50. Let m be the number of months.", "show": [{"text": "12.5m + 25 = 112.5"}, {"text": "12.5m = 87.5"}, {"text": "m = 7 months"}]},
+      {
+        "type": "choose",
+        "say": "A plumber charges a $45 visit fee plus $62.50 an hour. The bill is $232.50. If h is the number of hours, which equation fits?",
+        "options": [{"text": "45h + 62.5 = 232.5"}, {"text": "62.5(h + 45) = 232.5"}, {"text": "62.5h − 45 = 232.5"}, {"text": "62.5h + 45 = 232.5"}],
+        "answer": 3,
+        "hints": [
+          "Which amount is charged once, and which is charged for every hour?",
+          "The hourly price is multiplied by the hours, and the visit fee is added once. Which equation says that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solve 62.5h + 45 = 232.5 to find the number of hours.",
+        "options": [{"text": "h = 4.44"}, {"text": "h = 3.72"}, {"text": "h = 3"}, {"text": "h = 187.5"}],
+        "answer": 2,
+        "hints": [
+          "Take away the visit fee first. What is 232.5 minus 45?",
+          "62.5h = 187.5. How many groups of 62.5 make 187.5?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which form of equation does each story lead to?",
+        "bins": [{"text": "px + q = r"}, {"text": "p(x + q) = r"}],
+        "items": [
+          {"text": "A $25 fee plus $12.50 a month", "bin": 0},
+          {"text": "5 notebooks, each $0.40 off the regular price", "bin": 1},
+          {"text": "Start at −4 meters and sink 4.5 meters a minute", "bin": 0},
+          {"text": "A rectangle with a length of 6 cm and an unknown width", "bin": 1}
+        ],
+        "hints": [
+          "In which stories does the same change happen to every item in a group?",
+          "A fee paid once is added after multiplying. A change to each item is added before multiplying, inside parentheses."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Jo buys 5 notebooks, each $0.40 off the regular price, and pays $13.50. If n is the regular price, which equation and answer fit?",
+        "options": [
+          {"text": "5n − 0.4 = 13.5, so n = $2.78"},
+          {"text": "5(n − 0.4) = 13.5, so n = $3.10"},
+          {"text": "5(n + 0.4) = 13.5, so n = $2.30"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Is the $0.40 taken off once, or off every notebook?",
+          "Each notebook costs n − 0.4, and there are 5 of them. Which answer makes $13.50 when you check it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The temperature is −6.5 °C and rises 1.5 °C each hour. After how many hours will it be 4 °C?",
+        "options": [{"text": "7 hours"}, {"text": "10.5 hours"}, {"text": "−1 2/3 hours"}, {"text": "3 hours"}],
+        "answer": 0,
+        "hints": [
+          "Write the equation 1.5h − 6.5 = 4. What do you do first?",
+          "1.5h = 10.5. How many groups of 1.5 make 10.5?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "A class trip costs $150 for the bus plus $8.75 for each student, and the total is $447.50. Put the steps of the arithmetic solution in order.",
+        "items": [
+          {"text": "Start with the total: $447.50"},
+          {"text": "Take away the bus: 447.50 − 150 = 297.50"},
+          {"text": "Divide by the price per student: 297.50 ÷ 8.75 = 34"},
+          {"text": "Check: 150 + 8.75 × 34 = 447.50, so 34 students"}
+        ],
+        "hints": [
+          "Working backward, which amount do you undo first: the bus, paid once, or the price per student?",
+          "Once the bus is taken away, what is left is shared by the price per student. The check comes last."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You wrote equations for real stories, solved them two ways, and checked the answers in the stories.",
+        "offscreen": "Find a price list with a fixed fee and a rate, such as a taxi, a phone plan or a bowling alley. Make up a total and have a grown-up write and solve the equation, then check their work."
+      }
+    ]
+  }
+}

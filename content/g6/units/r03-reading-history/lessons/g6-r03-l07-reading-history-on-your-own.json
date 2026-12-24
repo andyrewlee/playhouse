@@ -1,0 +1,233 @@
+{
+  "id": "g6-r03-l07",
+  "order": 7,
+  "title": "Reading history on your own",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RH.6-8.10", "RH.6-8.9"],
+  "objective": "Your child reads a full history article of grade 6 to 8 difficulty independently, about the campaign for women's right to vote, using a read-alone routine (preview, read a section, stop and say, reread, mark confusion), and shows they understood it without help. They analyze how the article relates to two real primary sources on the same topic, a line from the Declaration of Sentiments and the Nineteenth Amendment, and review their History reading log to set a goal for reading history on their own.",
+  "objectiveChild": "I can read a history article on my own and understand it, fix the parts that confuse me, and explain how it relates to the primary sources it tells about.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The article Votes for Women and the two primary sources, printed in large type",
+    "Sticky notes",
+    "An index card for the read-alone routine",
+    "Your child's History reading log",
+    "A book for you to read during Step 3",
+    "8 index cards for the game Question Duel",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "independently", "meaning": "On your own, without someone helping as you go."},
+    {
+      "word": "suffragist",
+      "meaning": "A person who worked to win the right to vote, especially for women."
+    },
+    {"word": "amendment", "meaning": "A change or addition to the Constitution."},
+    {
+      "word": "ratify",
+      "meaning": "To approve formally. Three-fourths of the states must ratify an amendment."
+    },
+    {"word": "abridge", "meaning": "To cut down or limit."},
+    {"word": "convention", "meaning": "A large meeting of people who gather for a shared purpose."}
+  ],
+  "prerequisites": ["g6-r03-l06", "g6-r03-l02"],
+  "checks": [
+    {
+      "id": "g6-r03-l07-c1",
+      "prompt": "After your child reads the article alone, ask: 'Retell it in four or five sentences. Then show me one place you got stuck and how you fixed it.'",
+      "lookFor": "An accurate retelling that covers Seneca Falls, the long campaign and its splits, the western states, Tennessee and those still kept from voting, given without looking back much. A ? note or a reread your child can describe.",
+      "ifNotYet": "Have your child reread one section at a time with the routine card, saying each section's idea aloud before the next. Keep the reading log going three days a week with shorter sections.",
+      "standards": ["RH.6-8.10"],
+      "milestone": "Reads and understands a grade 6 to 8 history text independently."
+    },
+    {
+      "id": "g6-r03-l07-c2",
+      "prompt": "Ask: 'How does the article relate to the Nineteenth Amendment? What does the article tell you that the amendment's words don't?'",
+      "lookFor": "The amendment is the primary source, the law itself; the article, written later, tells how it was won and explains that many Black and Native American women were still kept from voting after 1920, even though the words say the vote can't be denied \"on account of sex.\"",
+      "ifNotYet": "Lay the amendment beside the section Not every woman. Ask 'What do the amendment's words promise? What does the article say actually happened?'",
+      "standards": ["RH.6-8.9"],
+      "milestone": "Analyzes the relationship between a primary and a secondary source on the same topic."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-r03-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Reading history on your own",
+        "instructions_parent": "Your child rereads Not every woman and both primary sources aloud on their own first. Then read each question aloud; your child writes the answers. For item 10, have the History reading log on the table.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {
+            "type": "problem",
+            "text": "What did the convention at Seneca Falls demand that was \"most daring\"?",
+            "answer": "lines",
+            "lines": 1
+          },
+          {
+            "type": "problem",
+            "text": "Why did Susan B. Anthony vote in 1872, and what happened to her?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "What split did the Fifteenth Amendment cause among suffragists?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Teodoro's great-grandmother used to say \"Tennessee decided it.\" Using the article, how many states had to ratify the amendment in 1920, and why did one state matter so much?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Yuki says all three texts in this lesson are primary sources because they are all about 1848 to 1920. Is Yuki right? Which two texts are primary sources, and how do you know?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Compare the Declaration of Sentiments with the famous words of the Declaration of Independence. What did its writers change, and why does the article call it \"bold\"?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "What does \"on account of sex\" mean in the amendment? What does abridged mean, and which part of the article helped you?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "The amendment says the right to vote cannot be denied \"on account of sex.\" According to the article, why couldn't every woman vote after 1920?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "write",
+            "text": "Aunt Mariam asks why you need the article when you already have the real texts from 1848 and 1920. Explain how the article relates to the two primary sources: what does it use them for, and what does it add that they cannot tell you?",
+            "lines": 5
+          },
+          {
+            "type": "problem",
+            "text": "Look at your History reading log and fill in the table. Then write one goal for your reading in the next month.",
+            "answer": "lines",
+            "lines": 2,
+            "visual": {
+              "kind": "table",
+              "size": 13,
+              "min_cell": 2,
+              "rows": [
+                ["Minutes in all", "Tough lines", "Just right lines", "Easy lines"],
+                ["", "", "", ""]
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "parentIntro": "Your child reads Votes for Women and the two primary sources on their own before this game. The game checks understanding section by section, asks what to do when a passage is confusing, and has your child tell the primary sources from the article and decide what the article adds.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Reading alone: preview, read a section, stop and say, and reread when it doesn't make sense.",
+        "show": {"text": "Read. Stop. Say. Reread."}
+      },
+      {
+        "type": "choose",
+        "say": "You finish a paragraph and can't say what it was about. What should a strong reader do first?",
+        "options": [
+          {"text": "Skip to the next section."},
+          {"text": "Reread the paragraph once, slowly."},
+          {"text": "Close the book."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Look at step 4 on your routine card.",
+          "Most confusion clears on a second, slower read."
+        ],
+        "praise": "Yes. Rereading first is what independent readers do."
+      },
+      {
+        "type": "order",
+        "say": "Put these events in time order, from earliest to latest.",
+        "items": [
+          {"text": "The convention at Seneca Falls"},
+          {"text": "Wyoming Territory gives women the vote."},
+          {"text": "Susan B. Anthony is arrested for voting."},
+          {"text": "Ida B. Wells refuses to march at the back."},
+          {"text": "Tennessee approves the Nineteenth Amendment."}
+        ],
+        "hints": ["Find the year for each event.", "1848, 1869, 1872, 1913, 1920."],
+        "praise": "Well done. You kept seventy years of events straight."
+      },
+      {
+        "type": "choose",
+        "say": "The article says an amendment must be ratified by three-fourths of the states. What does ratified mean?",
+        "options": [{"text": "Written"}, {"text": "Rejected"}, {"text": "Approved"}],
+        "answer": 2,
+        "hints": [
+          "Read the words right after ratified in Victory in Tennessee.",
+          "The author gives the meaning after a comma and the word or."
+        ],
+        "praise": "Right. Ratified, or approved: the text told you."
+      },
+      {
+        "type": "sort",
+        "say": "Primary source or secondary source?",
+        "bins": [{"text": "Primary"}, {"text": "Secondary"}],
+        "items": [
+          {"text": "The Declaration of Sentiments, 1848", "bin": 0},
+          {"text": "The Nineteenth Amendment, 1920", "bin": 0},
+          {"text": "The article Votes for Women", "bin": 1},
+          {"text": "A museum exhibit about the vote, made in 2020", "bin": 1}
+        ],
+        "hints": [
+          "Ask: was it made at the time, by the people involved?",
+          "A text that tells the whole story later is secondary."
+        ],
+        "praise": "Nice sorting. You checked who made each one, and when."
+      },
+      {
+        "type": "choose",
+        "say": "What does the article tell you that the amendment's words cannot?",
+        "options": [
+          {
+            "text": "That many Black and Native American women were still kept from voting after 1920"
+          },
+          {"text": "That the vote cannot be denied on account of sex"},
+          {"text": "That Congress can enforce the amendment"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Two of these are in the amendment itself.",
+          "Look at the last section of the article, Not every woman."
+        ],
+        "praise": "Exactly. The secondary source shows what happened after the words were written."
+      },
+      {
+        "type": "choose",
+        "say": "How many states had to ratify the amendment in 1920?",
+        "options": [{"text": "24 of 48"}, {"text": "48 of 48"}, {"text": "36 of 48"}],
+        "answer": 2,
+        "hints": [
+          "The article says three-fourths of the states.",
+          "Three-fourths of 48 is 48 divided by 4, times 3."
+        ],
+        "praise": "Yes. 36 states, and Tennessee was the 36th."
+      },
+      {
+        "type": "done",
+        "say": "You read a whole history article on your own and understood it. That's the goal!",
+        "offscreen": "Read your history book on your own for 20 minutes, then add a line to your History reading log."
+      }
+    ]
+  }
+}

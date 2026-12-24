@@ -1,0 +1,136 @@
+{
+  "id": "g4-h02-l04",
+  "order": 4,
+  "title": "Reading a colonial source",
+  "strand": "history",
+  "domain": "History",
+  "standards": ["D2.His.9.3-5", "D2.His.11.3-5"],
+  "objective": "Your child reads parts of a real 1623 letter from an indentured servant and uses its own words to work out who it was for and what the writer wanted. They compare it with a booklet made to sell the colony, and explain what different kinds of sources are good for.",
+  "objectiveChild": "I can use clues in an old source to tell who it was for and why it was made.",
+  "durationMin": 35,
+  "sessions": 3,
+  "materials": [
+    "2 slips of paper",
+    "Paper and a pencil",
+    "2 colored pencils",
+    "A receipt, a photo, a note or card, and an old shoe",
+    "A timer",
+    "A clean wastepaper basket"
+  ],
+  "vocabulary": [
+    { "word": "primary source", "meaning": "Something made at the time by someone who was there, such as a letter, a law or a tool." },
+    { "word": "secondary source", "meaning": "Something made later by someone who studied what happened, such as a textbook." },
+    { "word": "audience", "meaning": "The people a writer wants to reach." },
+    { "word": "purpose", "meaning": "What the writer wants to happen." },
+    { "word": "evidence", "meaning": "Words or things that help to show whether something is true." }
+  ],
+  "prerequisites": ["g4-h02-l03"],
+  "checks": [
+    {
+      "id": "g4-h02-l04-c1",
+      "prompt": "Read aloud: 'Good neighbor, the river has taken my fence and the cows are out. Lend me your two sons till Sunday, and I will send them home with butter.' Say: 'I made this up. Who is it for? What does the writer want? Which words tell you?'",
+      "lookFor": "It is for a neighbor with sons; the writer wants help mending a fence or catching cows. Points to words such as 'Good neighbor' and 'Lend me your two sons'.",
+      "ifNotYet": "Take one real note, ad or label a day. Underline the word that shows who it is for and the word that shows what it wants. Then try a new made-up letter.",
+      "standards": ["D2.His.11.3-5"],
+      "milestone": "Works out the audience and purpose of a source from its own words."
+    },
+    {
+      "id": "g4-h02-l04-c2",
+      "prompt": "Say: 'You want to find out what life was like in a colony. You have a letter, a list of names, and some broken dishes from the ground. How could each one help?'",
+      "lookFor": "The letter shows thoughts and daily life, the list shows who and how many, and the dishes show what people used or ate. They work best together.",
+      "ifNotYet": "Lay out a receipt, a photo and a shoe. Ask 'What can this one prove?' about each, then go back to the letter, the list and the dishes.",
+      "standards": ["D2.His.9.3-5"],
+      "milestone": "Explains how different kinds of sources help us learn about the past."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-h02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Reading a colonial source",
+        "instructions_parent": "Put the letter, card and passage away first. The note in 5 and the sign in 6 are made up for practice. Look for words copied from the source as proof, and for more than one side in 8.",
+        "items": [
+          { "type": "problem", "text": "What is a primary source? Give one example.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Who was Richard Frethorne writing to, and what two things did he ask for?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why did the Virginia Company's booklet and Richard's letter describe Virginia so differently?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "What could you find out from each of these: a letter, a list of passengers, and a dish dug out of the ground?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Read this made-up note: \"Dear Cousin, the baker here needs a helper by May. Bring your warm coat, and tell nobody till you have left.\" Who is it for? What does the writer want? Which words tell you?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Read this made-up sign from a ship's office: \"Fine rich land! Fair weather! Only a few places left!\" Who is it for? What does it want them to do? What might it leave out?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Draw something from your own home that could tell a historian about your life in a hundred years. Label two things they could learn from it.", "answer": "space", "space": 1.7 },
+          { "type": "problem", "text": "Theo says, \"Richard wanted something, so we can't believe his letter.\" Do you agree? Explain.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "Old letters, lists and objects are clues. Let's ask who made them, and what they wanted.", "show": [{ "text": "Who made it?" }, { "text": "For whom?" }, { "text": "Why?" }] },
+      {
+        "type": "choose",
+        "say": "A made-up letter begins, 'Loving mother, send my thick socks before the snow.' Who was it for?",
+        "options": [
+          { "text": "a shopkeeper" },
+          { "text": "the writer's mother" },
+          { "text": "people today" }
+        ],
+        "answer": 1,
+        "hints": ["Look at the very first words.", "We can read it, but did the writer know about us?"]
+      },
+      {
+        "type": "choose",
+        "say": "'Rich soil! Easy work! Sail with us!' What is this sign for?",
+        "options": [
+          { "text": "to get people to sign up" },
+          { "text": "to warn people about danger" },
+          { "text": "to record who sailed" }
+        ],
+        "answer": 0,
+        "hints": ["What does the writer want the reader to do next?", "Does it mention a single problem? Why not?"]
+      },
+      {
+        "type": "place",
+        "say": "Which source fits each question best?",
+        "items": [{ "text": "How many people came?" }, { "text": "How did one servant feel?" }, { "text": "What did they eat from?" }],
+        "spots": [{ "text": "a letter" }, { "text": "a dug-up dish" }, { "text": "a ship's list" }],
+        "answer": [2, 0, 1],
+        "hints": ["Which one would a clerk use for counting?", "Which one is written by a person about their own life?"]
+      },
+      {
+        "type": "sort",
+        "say": "Is it a primary source or a secondary source about the year 1623?",
+        "bins": [{ "text": "Primary" }, { "text": "Secondary" }],
+        "items": [
+          { "text": "a letter from 1623", "bin": 0 },
+          { "text": "your history book", "bin": 1 },
+          { "text": "a shoe worn in 1623", "bin": 0 },
+          { "text": "a film made last year", "bin": 1 }
+        ],
+        "hints": ["Was it made then, or made later?", "It doesn't need words. A thing from that time counts too."]
+      },
+      {
+        "type": "choose",
+        "say": "One source says Virginia is full of deer. A servant says he never saw one. What should a historian do first?",
+        "options": [
+          { "text": "Throw both away" },
+          { "text": "Believe the older one" },
+          { "text": "Ask who made each one, and why" }
+        ],
+        "answer": 2,
+        "hints": ["Could each writer have a reason for what they said?", "Does being older make a source more honest?"]
+      },
+      {
+        "type": "choose",
+        "say": "A servant's letter begs for help. Is it still useful to a historian?",
+        "options": [
+          { "text": "Yes, if you check it against other sources" },
+          { "text": "No, because he wanted something" },
+          { "text": "Yes, because every old letter is true" }
+        ],
+        "answer": 0,
+        "hints": ["Does wanting something make every word false?", "What could you look for to see if other people were hungry too?"]
+      },
+      { "type": "done", "say": "You can question a source and make it talk.", "offscreen": "Pick up any box in the kitchen. Who is it talking to? What does it want them to do?" }
+    ]
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "id": "k3-m10-l03",
+  "order": 3,
+  "title": "Heavier or lighter? Holds more or less?",
+  "strand": "math",
+  "domain": "Math",
+  "week": 32,
+  "standards": ["K.MD.A.1", "K.MD.A.2"],
+  "objective": "Your child compares the weight of two objects by holding one in each hand (and with a simple hanger balance), and compares how much two containers hold by filling one and pouring into the other, using the words heavier, lighter, holds more, holds less and the same.",
+  "objectiveChild": "I can find out which thing is heavier or lighter, and which container holds more or less.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Measure and compare cards (heavier/lighter and holds more/less picture pairs)",
+    "A coat hanger",
+    "Two plastic grocery bags",
+    "A balloon",
+    "An apple",
+    "A block",
+    "A sock",
+    "A book",
+    "A spoon",
+    "A toy car",
+    "A crayon",
+    "A mug",
+    "A tall thin glass",
+    "A short wide bowl",
+    "A jar or yogurt cup",
+    "A big bowl of dry rice",
+    "A tray or towel",
+    "Sticky notes",
+    "10 dried beans",
+    "An empty cereal box",
+    "A can of soup"
+  ],
+  "manipulatives": ["k3-pr-measure-cards"],
+  "vocabulary": [
+    {"word": "heavier", "meaning": "Pulls down more when you hold it."},
+    {"word": "lighter", "meaning": "Pulls down less. Easier to lift."},
+    {"word": "holds more", "meaning": "More can fit inside."},
+    {"word": "balance", "meaning": "A tool that tips down on the heavier side."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m10-l03-c1",
+      "prompt": "Hand your child a book and a crayon. 'Which is heavier?'",
+      "lookFor": "The book (your child tests by holding)",
+      "ifNotYet": "Do more pouring and weighing during bath time or cooking this week before moving on.",
+      "standards": ["K.MD.A.1", "K.MD.A.2"],
+      "milestone": "3 of 3 correct, or 2 of 3 with a quick self-correction. Your child should test, not guess by size."
+    },
+    {
+      "id": "k3-m10-l03-c2",
+      "prompt": "Put two things on the balance. 'Which is lighter?'",
+      "lookFor": "The one on the side that goes up",
+      "ifNotYet": "Do more pouring and weighing during bath time or cooking this week before moving on.",
+      "standards": ["K.MD.A.1", "K.MD.A.2"],
+      "milestone": "3 of 3 correct, or 2 of 3 with a quick self-correction. Your child should test, not guess by size."
+    },
+    {
+      "id": "k3-m10-l03-c3",
+      "prompt": "Give a cup and a bowl. 'Which holds more? Show me how you know.'",
+      "lookFor": "Your child pours from one into the other and decides",
+      "ifNotYet": "Do more pouring and weighing during bath time or cooking this week before moving on.",
+      "standards": ["K.MD.A.1", "K.MD.A.2"],
+      "milestone": "3 of 3 correct, or 2 of 3 with a quick self-correction. Your child should test, not guess by size."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m10-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Heavier, Lighter, Holds More",
+        "instructions_parent": "Read each line to your child and name the pictures. They think about the real things and circle their answer. For the last box, help them test two real things at home first.",
+        "items": [
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the heavier one.",
+            "pictures": ["elephant", "cat"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the lighter one.",
+            "pictures": ["feather", "rock"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the one that holds more.",
+            "pictures": ["bucket", "cup"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Circle the one that holds less.",
+            "pictures": ["spoon", "bowl"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Test two things on your balance. Draw the heavier one.",
+            "lines": 1
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-measure-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "choose",
+        "say": "Listen. Think about the real things. Tap your answer. Which one is heavier, a rock or a feather? Tap the heavier one.",
+        "options": [{"picture": "feather"}, {"picture": "rock"}],
+        "answer": 1,
+        "hints": [
+          "Picture holding each thing in your hands. Which one pulls your hand down?",
+          "Which would be harder to lift or carry?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is lighter, an elephant or a mouse? Tap the lighter one.",
+        "options": [{"picture": "elephant"}, {"picture": "mouse"}],
+        "answer": 1,
+        "hints": [
+          "Picture holding each thing in your hands. Which one pulls your hand down?",
+          "Which would be harder to lift or carry?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one holds more water, a bathtub or a cup? Tap the one that holds more.",
+        "options": [{"picture": "cup"}, {"picture": "tub"}],
+        "answer": 1,
+        "hints": [
+          "Picture holding each thing in your hands. Which one pulls your hand down?",
+          "Which would be harder to lift or carry?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one holds less, a bucket or a spoon? Tap the one that holds less.",
+        "options": [{"picture": "spoon"}, {"picture": "bucket"}],
+        "answer": 0,
+        "hints": [
+          "Picture holding each thing in your hands. Which one pulls your hand down?",
+          "Which would be harder to lift or carry?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is heavier, a balloon or a watermelon? Tap the heavier one.",
+        "options": [{"picture": "balloon"}, {"picture": "watermelon"}],
+        "answer": 1,
+        "hints": [
+          "Picture holding each thing in your hands. Which one pulls your hand down?",
+          "Which would be harder to lift or carry?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Think like a scientist. On a balance, one side goes down. Which side has the heavier thing?",
+        "options": [{"text": "The side that goes down"}, {"text": "The side that goes up"}],
+        "answer": 0,
+        "hints": [
+          "On a balance, which way does the heavy side move? For pouring, is the second thing full yet?",
+          "Can you tell how heavy something is just by looking? What could you do instead?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You fill a small cup and pour it into a big jar. The jar is not full. Which holds more?",
+        "options": [
+          {"text": "The small cup"},
+          {"text": "The big jar"},
+          {"text": "They are the same"}
+        ],
+        "answer": 1,
+        "hints": [
+          "On a balance, which way does the heavy side move? For pouring, is the second thing full yet?",
+          "Can you tell how heavy something is just by looking? What could you do instead?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A big balloon and a small rock. How can we know which is heavier?",
+        "options": [
+          {"text": "Bigger is always heavier"},
+          {"text": "Just guess"},
+          {"text": "Hold them or use a balance"}
+        ],
+        "answer": 2,
+        "hints": [
+          "On a balance, which way does the heavy side move? For pouring, is the second thing full yet?",
+          "Can you tell how heavy something is just by looking? What could you do instead?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Heavier or lighter than a shoe? Sort the pictures.",
+        "bins": [{"text": "Heavier than a shoe"}, {"text": "Lighter than a shoe"}],
+        "items": [
+          {"picture": "car", "bin": 0},
+          {"picture": "feather", "bin": 1},
+          {"picture": "horse", "bin": 0},
+          {"picture": "leaf", "bin": 1}
+        ],
+        "hints": [
+          "Picture holding a shoe in one hand and the thing in the other. Which pulls down more?",
+          "Could you lift the thing as easily as a shoe?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Heavier or lighter than a shoe? Sort the pictures.",
+        "bins": [{"text": "Heavier than a shoe"}, {"text": "Lighter than a shoe"}],
+        "items": [
+          {"picture": "tiger", "bin": 0},
+          {"picture": "butterfly", "bin": 1},
+          {"picture": "cow", "bin": 0},
+          {"picture": "coin", "bin": 1}
+        ],
+        "hints": [
+          "Picture holding a shoe in one hand and the thing in the other. Which pulls down more?",
+          "Could you lift the thing as easily as a shoe?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Heavier or lighter than a shoe? Sort the pictures.",
+        "bins": [{"text": "Heavier than a shoe"}, {"text": "Lighter than a shoe"}],
+        "items": [
+          {"picture": "bear", "bin": 0},
+          {"picture": "balloon", "bin": 1},
+          {"picture": "truck", "bin": 0},
+          {"picture": "key", "bin": 1}
+        ],
+        "hints": [
+          "Picture holding a shoe in one hand and the thing in the other. Which pulls down more?",
+          "Could you lift the thing as easily as a shoe?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Hanger Balance Lab: Your child picks pairs, guesses which is heavier, then tests on the balance. Keep a 'heavier' pile and a 'lighter' pile. Can they find two things that balance (weigh about the same)?"
+      }
+    ]
+  }
+}

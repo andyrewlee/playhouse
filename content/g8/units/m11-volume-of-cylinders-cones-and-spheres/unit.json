@@ -1,0 +1,106 @@
+{
+  "id": "g8-m11",
+  "number": 11,
+  "title": "Volume of cylinders, cones and spheres",
+  "theme": "See a cylinder as a stack of circles and use V = πr²h, pour rice to discover that a cone holds one third of its cylinder, use Archimedes' ball in a can to explain V = 4/3 × πr³ for a sphere, work backward from a volume to a missing radius or height with square and cube roots, and model real silos, capsules, tanks, ice cream cones and containers with these solids to solve problems about filling, pouring and buying.",
+  "lessons": ["g8-m11-l01", "g8-m11-l02", "g8-m11-l03", "g8-m11-l04", "g8-m11-l05"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "checks": [
+    {
+      "id": "g8-m11-check-01",
+      "prompt": "Say: 'A round cake pan has a diameter of 9 inches and is 2 inches deep. How much batter fills it? Then explain why the volume of a cylinder is π × r × r × h.'",
+      "lookFor": "r = 4.5, so B = 20.25π and V = 40.5π, about 127.17 cubic inches. Your child explains that a cylinder is a stack of circle layers, so its volume is the area of the circle base times the height, just like a prism.",
+      "ifNotYet": "Revisit g8-m11-l01. Stack coins and say 'area of one coin, times how many coins.' Write r = ___, B = ___, h = ___ on three lines for one cylinder a day for a week, then ask again.",
+      "standards": ["8.G.C.9", "MP7"],
+      "lessons": ["g8-m11-l01"]
+    },
+    {
+      "id": "g8-m11-check-02",
+      "prompt": "Say: 'A cone has a radius of 4 cm and a height of 6 cm. What is its volume? What is the volume of a cylinder with the same base and height, and how do the two compare?'",
+      "lookFor": "Cone: 1/3 × 16π × 6 = 32π, about 100.48 cubic cm. Cylinder: 96π, about 301.44 cubic cm. The cylinder holds 3 times as much, which is why the cone formula has the one third.",
+      "ifNotYet": "Revisit g8-m11-l02. Pour rice from the paper cone into the paper cylinder again and count. Find the matching cylinder first and then take a third, one cone a day for a week, then ask again.",
+      "standards": ["8.G.C.9", "MP3"],
+      "lessons": ["g8-m11-l02"]
+    },
+    {
+      "id": "g8-m11-check-03",
+      "prompt": "Say: 'A soccer ball has a diameter of 22 cm. About how much air is inside it?'",
+      "lookFor": "r = 11, r³ = 1,331, and 4/3 × 1,331π is about 1,774.67π, about 5,572.45 cubic cm. Your child halves the diameter and cubes the radius.",
+      "ifNotYet": "Revisit g8-m11-l03. Draw the ball in its snug can and say 'the ball is two thirds of the can.' Write r = ___ and r³ = ___ on their own lines for one sphere a day for a week, then ask again.",
+      "standards": ["8.G.C.9", "MP8"],
+      "lessons": ["g8-m11-l03"]
+    },
+    {
+      "id": "g8-m11-check-04",
+      "prompt": "Say: 'A cone-shaped cup holds 27π cubic cm and has a radius of 3 cm. How tall is it? Show the equation you solved.'",
+      "lookFor": "1/3 × 9π × h = 27π, so 3h = 27 and h = 9 cm. Check: 1/3 × 9π × 9 = 27π.",
+      "ifNotYet": "Revisit g8-m11-l04. Cover the h in the formula and fill in every other number first, then undo the third and the base area one step at a time. Do one missing height a day for a week, then ask again.",
+      "standards": ["8.G.C.9", "MP2"],
+      "lessons": ["g8-m11-l04"]
+    },
+    {
+      "id": "g8-m11-check-05",
+      "prompt": "Say: 'A propane tank is a cylinder with a radius of 1 ft and a length of 4 ft, with a hemisphere on each end. How much gas does it hold?'",
+      "lookFor": "The cylinder is π × 1 × 1 × 4 = 4π. The two hemispheres make one sphere, 4/3 × π, about 1.33π. Total about 5.33π, about 16.75 cubic feet.",
+      "ifNotYet": "Revisit g8-m11-l05. Sketch the tank, color the cylinder and the two ends, and notice that the ends make one whole ball. Do one composite solid a day for a week, then ask again.",
+      "standards": ["8.G.C.9", "MP4"],
+      "lessons": ["g8-m11-l05"]
+    },
+    {
+      "id": "g8-m11-check-06",
+      "prompt": "Say: 'Can A has a radius of 4 cm and a height of 10 cm. Can B has a radius of 5 cm and a height of 6 cm. Which holds more, and by how much?'",
+      "lookFor": "A is 16π × 10 = 160π and B is 25π × 6 = 150π. Can A holds 10π more, about 31.4 cubic cm.",
+      "ifNotYet": "Revisit g8-m11-l01. Find the number in front of π for each can on its own line before comparing. Compare two cans from the kitchen each day for a week, then ask again.",
+      "standards": ["8.G.C.9"],
+      "lessons": ["g8-m11-l01"]
+    },
+    {
+      "id": "g8-m11-check-07",
+      "prompt": "Say: 'A dome-shaped greenhouse is a hemisphere with a radius of 12 m. How much air is inside it?'",
+      "lookFor": "The whole sphere would be 4/3 × 1,728π = 2,304π, so the dome is 1,152π, about 3,617.28 cubic meters.",
+      "ifNotYet": "Revisit g8-m11-l03. Say 'whole ball first, then half.' Do one dome or bowl a day for a week, then ask again.",
+      "standards": ["8.G.C.9"],
+      "lessons": ["g8-m11-l03"]
+    },
+    {
+      "id": "g8-m11-check-08",
+      "prompt": "Say: 'A pile of gravel is a cone with a diameter of 4 m and a height of 1.5 m. A truck carries 5 cubic meters a trip. Can it move the whole pile in one trip?'",
+      "lookFor": "r = 2, so V = 1/3 × 4π × 1.5 = 2π, about 6.28 cubic meters. That is more than 5, so it needs 2 trips.",
+      "ifNotYet": "Revisit g8-m11-l02. Find the cylinder around the pile first (6π), then take a third. Do one pile or cup a day for a week, then ask again.",
+      "standards": ["8.G.C.9", "MP3"],
+      "lessons": ["g8-m11-l02"]
+    },
+    {
+      "id": "g8-m11-check-09",
+      "prompt": "Say: 'A sphere holds 2,304π cubic cm. What is its radius? How many times as big is it as a sphere with one third of that radius?'",
+      "lookFor": "4/3 × r³ = 2,304, so r³ = 1,728 and r = 12 cm. A sphere with a radius of 4 holds about 85.33π, and 3 × 3 × 3 = 27, so the big sphere is 27 times as big.",
+      "ifNotYet": "Revisit g8-m11-l04. Keep a card of cubes up to 12 × 12 × 12 = 1,728. Undo the 4/3 first, then find the cube. Do one sphere a day for a week, then ask again.",
+      "standards": ["8.G.C.9", "MP2"],
+      "lessons": ["g8-m11-l04"]
+    },
+    {
+      "id": "g8-m11-check-10",
+      "prompt": "Say: 'A cylindrical rain barrel has a radius of 1.5 m and a height of 2 m. A pump fills it at 30 liters a minute. How long does it take to fill?'",
+      "lookFor": "V = 2.25π × 2 = 4.5π, about 14.13 cubic meters, which is 14,130 liters. 14,130 ÷ 30 = 471 minutes, about 7 hours and 51 minutes.",
+      "ifNotYet": "Revisit g8-m11-l05. Split the problem in two: 'First the volume in liters, then the time.' Do one filling problem a day for a week, then ask again.",
+      "standards": ["8.G.C.9", "MP4"],
+      "lessons": ["g8-m11-l05"]
+    },
+    {
+      "id": "g8-m11-check-m1",
+      "prompt": "Say: 'A silo is a cylinder with a radius of 4 m and a height of 9 m, with a cone-shaped roof 3 m tall on top. How much grain fills the whole silo? How much of that is in the roof?'",
+      "lookFor": "Cylinder: 16π × 9 = 144π. Roof: 1/3 × 16π × 3 = 16π. Total 160π, about 502.4 cubic meters, of which 16π, about 50.24 cubic meters, is in the roof. Does your child use the same radius for both parts, take a third only for the cone, and keep π until the end?",
+      "ifNotYet": "Revisit g8-m11-l01 and g8-m11-l02. For a week, sketch one silo, rocket or pencil a day, color the cylinder and the cone, and find each part on its own line before adding. Then try the item again.",
+      "standards": ["8.G.C.9", "MP7", "MP3"],
+      "lessons": ["g8-m11-l01", "g8-m11-l02"]
+    },
+    {
+      "id": "g8-m11-check-m2",
+      "prompt": "Say: 'A cylinder glass with a radius of 4 cm is 10 cm tall and has water 8 cm deep. You drop in a metal ball with a radius of 3 cm, and it sinks. How far does the water rise? Does it spill over?'",
+      "lookFor": "The ball is 4/3 × 27π = 36π. The water rises by h where 16π × h = 36π, so h = 2.25 cm. The water would reach 10.25 cm, so it spills over the 10 cm rim. Does your child find the ball's volume first and then work backward to the rise?",
+      "ifNotYet": "Revisit g8-m11-l03 and g8-m11-l04. For a week, drop a different object into a glass of water each day, mark the rise, and match the rise with the object's volume divided by the glass's base area. Then try the item again.",
+      "standards": ["8.G.C.9", "MP8", "MP2"],
+      "lessons": ["g8-m11-l03", "g8-m11-l04"]
+    }
+  ]
+}

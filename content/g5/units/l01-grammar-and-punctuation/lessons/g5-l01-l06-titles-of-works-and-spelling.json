@@ -1,0 +1,136 @@
+{
+  "id": "g5-l01-l06",
+  "order": 6,
+  "title": "Titles of works and spelling with references",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.5.2.d", "L.5.2.e"],
+  "objective": "Your child shows titles of works correctly: italics when typing, or underlining when handwriting, for long, whole works such as books, movies, magazines and plays, and quotation marks for short works or parts of works such as poems, songs, short stories, articles and chapters. Your child spells grade 5 words correctly, using suffix rules and memory tricks, and checks spellings in a print or online dictionary, knowing that a spell checker can miss mistakes.",
+  "objectiveChild": "I can show titles with italics, underlining or quotation marks, and check my spelling in a dictionary.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A chapter book with a table of contents",
+    "A magazine or newspaper",
+    "A song your child knows",
+    "30 index cards",
+    "A marker",
+    "Sticky notes",
+    "A children's dictionary",
+    "A notebook for spelling",
+    "Lined paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "title", "meaning": "The name of a work, such as a book, movie, song or poem."},
+    {"word": "italics", "meaning": "Slanted letters used in typing to show the title of a long work, like a book or a movie."},
+    {"word": "underlining", "meaning": "A line under words. In handwriting, it does the same job as italics for the title of a long work."},
+    {"word": "quotation marks", "meaning": "The marks used around the title of a short work or part of a work, such as a poem, song, short story, article or chapter."},
+    {"word": "suffix", "meaning": "A word part added to the end of a word, such as -ing, -ed, -ness or -ful. Adding one can change the spelling."},
+    {"word": "reference", "meaning": "A book or tool you check for facts about words, such as a dictionary or a glossary."}
+  ],
+  "prerequisites": ["g5-l01-l05", "g4-l01-l06"],
+  "checks": [
+    {
+      "id": "g5-l01-l06-c1",
+      "prompt": "Say: 'Write each title the way it should look by hand: the book Charlotte's Web, a poem called My Muddy Boots, a movie called Space Pups, and a chapter called The Big Storm.'",
+      "lookFor": "Charlotte's Web and Space Pups underlined (whole works); \"My Muddy Boots\" and \"The Big Storm\" in quotation marks (short works or parts). Capitals on the first, last and important words.",
+      "ifNotYet": "Play Long or short for a few days, sorting four real titles from around the house a day and writing each one correctly.",
+      "standards": ["L.5.2.d"],
+      "milestone": "Secure: all four shown correctly."
+    },
+    {
+      "id": "g5-l01-l06-c2",
+      "prompt": "Say each word and a sentence with it, and your child writes it: beginning, necessary, separate, happiness, February.",
+      "lookFor": "beginning, necessary, separate, happiness, February: 4 or 5 of 5.",
+      "ifNotYet": "Add the missed words to the spelling notebook with a memory trick for each, practice two a day for about a week, then try them again.",
+      "standards": ["L.5.2.e"],
+      "milestone": "Secure: 4 of 5 spelled correctly."
+    },
+    {
+      "id": "g5-l01-l06-c3",
+      "prompt": "Write: 'We definately need a resturant reservation.' Say: 'Check both tricky words in the dictionary and fix them. Then tell me why a spell checker might not catch the mistake in: I herd the news.'",
+      "lookFor": "definitely and restaurant, found in the dictionary. Herd is a real word, so a spell checker may not flag it even though heard is right here.",
+      "ifNotYet": "For about a week, look up one word a day that your child isn't sure of, saying the guide words aloud before finding it.",
+      "standards": ["L.5.2.e"],
+      "milestone": "Secure: both fixed with the dictionary, and the spell checker problem explained."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-l01-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Titles of works and spelling with references",
+        "instructions_parent": "Your child writes each answer by hand, underlining the titles of whole works and putting quotation marks around the titles of short ones. Have a dictionary on hand for problem 9.",
+        "items": [
+          {"type": "problem", "text": "Yusuf is reading a book called The Lost Lighthouse. Write its title.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Ingrid's favorite song is called Rainy Day Blues. Write its title.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write the title of a magazine called Young Explorer and an article in it called How Bees Make Honey.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fix the sentence: My favorite chapter in \"The Lost Lighthouse\" is called The Storm, and I also love the poem The Owl at Midnight.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Add -ing: make, swim, cry.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Add -ful or -ness: beauty + ful, lazy + ness.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fix the spelling: Yusuf's job is to seperate the recycling.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fix the spelling: It is neccessary to bring a jacket in Febuary.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Look up one word in the dictionary that you aren't sure how to spell, and write the guide words of its page.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write a sentence that names a movie and a song you like, with both titles shown correctly.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Long, whole works like books get italics when typed or underlining by hand. Short works like poems and songs get quotation marks.", "show": {"text": "Book: Charlotte's Web. Poem: \"My Muddy Boots\""}},
+      {
+        "type": "choose",
+        "say": "How do you show the title of a whole book when you type it?",
+        "options": [{"text": "quotation marks"}, {"text": "italics"}],
+        "answer": 1,
+        "hints": ["Is a book a long, whole work or a short piece?", "Long, whole works get slanted letters when typed."]
+      },
+      {
+        "type": "choose",
+        "say": "How do you show the title of a poem?",
+        "options": [{"text": "underlining"}, {"text": "italics"}, {"text": "quotation marks"}],
+        "answer": 2,
+        "hints": ["Is a poem usually a long, whole book or a short piece?", "Short works go inside marks that look like little speech bubbles."]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each work by how its title is shown.",
+        "bins": [{"text": "Italics or underline"}, {"text": "Quotation marks"}],
+        "items": [{"text": "a novel", "bin": 0}, {"text": "a song", "bin": 1}, {"text": "a movie", "bin": 0}, {"text": "a short story", "bin": 1}, {"text": "a magazine", "bin": 0}, {"text": "an article in a magazine", "bin": 1}],
+        "hints": ["Is it a whole thing on its own, or a short piece or part of something bigger?", "Novels, movies and magazines are whole works. Songs, short stories and articles are short pieces."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence shows the song title correctly?",
+        "options": [{"text": "We sang \"The Star-Spangled Banner\" at the game."}, {"text": "We sang The Star-Spangled Banner at the game."}, {"text": "We sang the star-spangled banner at the game."}],
+        "answer": 0,
+        "hints": ["A song is a short work. What marks does it need?", "Which choice has quotation marks and capital letters?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which spelling is correct?",
+        "options": [{"text": "seperate"}, {"text": "separete"}, {"text": "separate"}],
+        "answer": 2,
+        "hints": ["A memory trick: there is a rat in this word.", "Look for the word with p, a, r, a, t in the middle."]
+      },
+      {
+        "type": "choose",
+        "say": "Add -ing to begin. Which spelling is correct?",
+        "options": [{"text": "beginning"}, {"text": "begining"}, {"text": "beginnning"}],
+        "answer": 0,
+        "hints": ["Begin ends with one vowel and one consonant, and you say the last part strongly: be-GIN.", "When that happens, double the last consonant once before -ing."]
+      },
+      {
+        "type": "choose",
+        "say": "Add -ness to happy. Which spelling is correct?",
+        "options": [{"text": "happyness"}, {"text": "happiness"}, {"text": "happness"}],
+        "answer": 1,
+        "hints": ["Happy ends in a consonant and then y. What happens to that y before most suffixes?", "Change the y to i, then add -ness."]
+      },
+      {"type": "done", "say": "You showed titles the right way and checked tricky spellings.", "offscreen": "Write the titles of your three favorite books and one favorite song, showing each one correctly."}
+    ]
+  }
+}

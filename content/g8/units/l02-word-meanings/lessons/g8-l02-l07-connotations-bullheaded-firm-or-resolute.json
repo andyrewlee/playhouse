@@ -1,0 +1,155 @@
+{
+  "id": "g8-l02-l07",
+  "order": 7,
+  "title": "Connotations: bullheaded, firm or resolute?",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.8.5.c"],
+  "objective": "Your child tells apart the connotations of words with similar denotations, such as bullheaded, willful, firm, persistent and resolute. They place similar words on a line from negative to positive, notice how context can change a word's feeling (a persistent scientist, a persistent salesman), spot loaded words and euphemisms in headlines and ads, and choose words on purpose for a reader and a goal.",
+  "objectiveChild": "I can tell the feelings of words that mean almost the same thing and choose the word that says exactly what I mean.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "An old, worn object from around the house",
+    "Index cards",
+    "A marker",
+    "A long strip of paper for a word line",
+    "Sticky notes",
+    "A few headlines, ads or online reviews",
+    "A student dictionary",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "denotation", "meaning": "A word's dictionary meaning, without any feeling attached."},
+    {"word": "connotation", "meaning": "The feelings and ideas a word brings to mind, which can be positive, negative or neutral."},
+    {"word": "loaded word", "meaning": "A word chosen for its strong connotation, to push a reader to feel a certain way."},
+    {"word": "euphemism", "meaning": "A gentler word or phrase used in place of one that sounds harsh or unpleasant, such as passed away for died."},
+    {"word": "resolute", "meaning": "Firmly determined to do something, in an admirable way."},
+    {"word": "bullheaded", "meaning": "Stubborn in a foolish way, refusing to listen to anyone."}
+  ],
+  "prerequisites": ["g8-l02-l05", "g8-l02-l06"],
+  "checks": [
+    {
+      "id": "g8-l02-l07-c1",
+      "prompt": "Say: 'Bullheaded, willful, firm, persistent and resolute all describe someone who sticks to what they want or have decided. A friend kept training for a whole year after an injury until they made the team again. Which two words would praise your friend? Which two would insult them? Why?'",
+      "lookFor": "Resolute and persistent praise, because they suggest admirable determination and not giving up. Bullheaded and willful insult, because they suggest foolish stubbornness and ignoring everyone else. Firm is closer to neutral. Your child explains that the words share a denotation but carry different connotations.",
+      "ifNotYet": "Lay out the word line from Day 1 and ask your child to place each word, then ask, 'Which end would your friend want to be on?' Then play Compliment or complaint from the hands-on activities.",
+      "standards": ["L.8.5.c"],
+      "milestone": "Secure: two praising and two insulting words chosen with reasons, with no hint."
+    },
+    {
+      "id": "g8-l02-l07-c2",
+      "prompt": "Say: 'Two headlines report the same event. A: Council member stands by her decision. B: Council member clings to her decision. How does each headline want you to feel about the council member? Which words do it?'",
+      "lookFor": "Headline A is approving: stands by suggests loyal and principled. Headline B is disapproving: clings suggests holding on desperately or foolishly, refusing to let go. The facts are the same; only the connotation of the verb changes.",
+      "ifNotYet": "Ask, 'Picture someone standing by a friend. Now picture someone clinging to a rope. Which one sounds strong, and which one sounds desperate?' Then compare two more headline pairs from the Day 2 practice.",
+      "standards": ["L.8.5.c"],
+      "milestone": "Secure: the feeling of each headline and the words that create it, with no hint."
+    },
+    {
+      "id": "g8-l02-l07-c3",
+      "prompt": "Say: 'A car lot calls its used cars pre-owned. A company says it is rightsizing when it fires fifty workers. What do these euphemisms do, and why might a careful reader be suspicious of them?'",
+      "lookFor": "They make something unpleasant sound better: pre-owned sounds nicer than used, and rightsizing sounds sensible instead of painful. A careful reader notices that the euphemism can hide the plain truth (the car is used; people lost their jobs) and asks what the plain word would be.",
+      "ifNotYet": "Ask, 'What is the plain word for pre-owned? For rightsizing? Why would a seller or a company choose the fancier word?' Then make a list of three euphemisms together with their plain words.",
+      "standards": ["L.8.5.c"],
+      "milestone": "Secure: what each euphemism hides and why a reader should notice, with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-l02-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Connotations: bullheaded, firm or resolute?",
+        "instructions_parent": "Your child works through the page and writes each answer on the lines. For each one, your child explains the feeling of the words and why. Item 10 uses an ad you collected.",
+        "items": [
+          {"type": "problem", "text": "Put these on a line from most negative to most positive: frugal, cheap, economical. (All mean spending little.)", "answer": "none", "visual": {"kind": "table", "rows": [["Most negative", "", "Most positive"], ["", "", ""]], "size": 15, "min_cell": 1.9}},
+          {"type": "problem", "text": "Which would you rather be called by a coach: aggressive or assertive? Why?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The persistent rain ruined three weekends in a row. Is persistent positive or negative here? What changed it?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Headline A: Students demand later start time. Headline B: Students ask for later start time. How do the headlines make the students seem different?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What is the plain meaning of each euphemism?\ncorrectional facility ______________\nsenior citizen ______________\nlet go (from a job) ______________", "answer": "none"},
+          {"type": "choice", "text": "Choose the most positive word for a person who asks lots of questions: nosy, curious, prying.", "choices": ["nosy", "curious", "prying"]},
+          {"type": "problem", "text": "Choose the most negative word for a crowd of people at a game: fans, horde, spectators. Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Rewrite this sentence so it is neutral: The greedy developers bulldozed the beloved old park.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write two sentences about a younger sibling who argues every rule, one that makes them sound clever and one that makes them sound difficult.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Look at an ad you collected. Find one word chosen for its positive feeling and write the plain word underneath.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Words can share a denotation, a dictionary meaning, and still carry very different connotations, or feelings. Context can change the feeling too.", "show": {"text": "bullheaded, willful, firm, persistent, resolute: same idea, from insult to praise."}},
+      {
+        "type": "choose",
+        "say": "All of these mean sticking to what you have decided. Which word is a compliment in a speech honoring a firefighter who kept searching a burning building until everyone was out?",
+        "options": [{"text": "bullheaded"}, {"text": "resolute"}, {"text": "pigheaded"}],
+        "answer": 1,
+        "hints": ["Two choices compare the firefighter to an animal that won't listen. Would that honor someone?", "Which word means admirably determined?"],
+        "praise": "Yes. Resolute praises determination."
+      },
+      {
+        "type": "order",
+        "say": "These words all mean not changing your mind. Put them in order from most negative to most positive.",
+        "items": [{"text": "bullheaded"}, {"text": "firm"}, {"text": "resolute"}],
+        "hints": ["Which word is an insult? Which is a compliment?", "Firm sits in the middle: it just means not changing, with little feeling either way."],
+        "praise": "Great. You lined them up by feeling."
+      },
+      {
+        "type": "sort",
+        "say": "Each pair has a similar meaning. Sort each word by its usual feeling when it describes a person.",
+        "bins": [{"text": "Positive"}, {"text": "Negative"}],
+        "items": [
+          {"text": "renowned", "bin": 0},
+          {"text": "steadfast", "bin": 0},
+          {"text": "spirited", "bin": 0},
+          {"text": "notorious", "bin": 1},
+          {"text": "obstinate", "bin": 1},
+          {"text": "unruly", "bin": 1}
+        ],
+        "hints": ["The pairs are renowned and notorious (famous), steadfast and obstinate (not giving up), spirited and unruly (full of energy).", "Notorious means famous for something bad. Unruly means full of energy and out of control."],
+        "praise": "Great sorting. Same idea, different feelings."
+      },
+      {
+        "type": "choose",
+        "say": "The persistent salesman called six times during dinner, even after we said no. Is persistent positive or negative here?",
+        "options": [{"text": "Positive: here it means admirably determined."}, {"text": "Negative: here it means annoyingly refusing to stop."}, {"text": "Neither: here it means quiet."}],
+        "answer": 1,
+        "hints": ["How would the family feel about six calls during dinner?", "The context makes the word annoying, even though persistent is often a compliment."],
+        "praise": "Right. The context changed the word's feeling."
+      },
+      {
+        "type": "choose",
+        "say": "Headline A: Mayor stands firm on park plan. Headline B: Mayor refuses to budge on park plan. Which headline is friendlier to the mayor?",
+        "options": [{"text": "Headline A, because stands firm sounds steady and principled."}, {"text": "Headline B, because refuses to budge sounds strong and wise."}, {"text": "Both are equally friendly, because the facts are the same."}],
+        "answer": 0,
+        "hints": ["The facts are the same. Which words carry the feeling?", "Refuses to budge sounds like a stuck mule. Stands firm sounds like a person with strong values."],
+        "praise": "Yes. Same facts, different feeling."
+      },
+      {
+        "type": "choose",
+        "say": "A company announces that it is rightsizing and 200 workers will lose their jobs. Why would it choose rightsizing instead of firing?",
+        "options": [{"text": "It means hiring more workers."}, {"text": "It is the only legal word for losing a job."}, {"text": "It makes cutting jobs sound sensible and less painful."}],
+        "answer": 2,
+        "hints": ["What actually happens to the 200 workers?", "Right sounds correct and reasonable. Is that how the workers would describe losing their jobs?"],
+        "praise": "Right. That's a euphemism, and you saw what it was hiding."
+      },
+      {
+        "type": "choose",
+        "say": "You are writing a reference for Omar, who practiced the violin every day for two years until he made the youth orchestra. Which word fits best?",
+        "options": [{"text": "persistent"}, {"text": "bullheaded"}, {"text": "willful"}],
+        "answer": 0,
+        "hints": ["A reference is meant to praise. Which word sounds admiring?", "Bullheaded and willful suggest foolish or selfish stubbornness."],
+        "praise": "Yes. Persistent praises Omar's steady effort."
+      },
+      {
+        "type": "choose",
+        "say": "Which word describes someone who insists on doing what they want, even when told not to, and sounds disapproving?",
+        "options": [{"text": "resolute"}, {"text": "persistent"}, {"text": "willful"}],
+        "answer": 2,
+        "hints": ["Which word suggests ignoring other people to get your own way?", "Resolute and persistent usually praise. The disapproving one is about getting your own will."],
+        "praise": "Right. Willful carries a disapproving connotation."
+      },
+      {"type": "done", "say": "You heard the feelings inside words and chose the exact word you meant!", "offscreen": "Find one headline or ad today and point out the word chosen for its feeling. What would the plain word be?"}
+    ]
+  }
+}

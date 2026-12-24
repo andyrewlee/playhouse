@@ -1,0 +1,178 @@
+{
+  "id": "g5-s03-l01",
+  "order": 1,
+  "title": "Four systems, one planet",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["5-ESS2-1"],
+  "objective": "Your child builds a small model of land, water, air and life in a bowl, watches one system change another, and draws a model of a real place with arrows that say what each system does to the others.",
+  "objectiveChild": "I can use a model to show how land, water, air and living things change each other.",
+  "durationMin": 36,
+  "sessions": 3,
+  "materials": [
+    "A muddy shoe or a clod of damp soil",
+    "A big clear glass bowl",
+    "Clean sand or gravel and a small stone",
+    "Hot tap water, poured by an adult",
+    "Plastic wrap and a small zip bag of ice",
+    "A few sprigs of moss or grass",
+    "A flashlight",
+    "Paper and four colored pencils",
+    "4 slips of paper and a coin"
+  ],
+  "vocabulary": [
+    { "word": "geosphere", "meaning": "Earth's rock, sand, soil and land." },
+    { "word": "hydrosphere", "meaning": "All of Earth's water, including ice and water underground." },
+    { "word": "atmosphere", "meaning": "The air around the Earth." },
+    { "word": "biosphere", "meaning": "Everything that is alive." },
+    { "word": "system", "meaning": "A group of parts that work on each other." }
+  ],
+  "prerequisites": ["g5-s02-l04"],
+  "checks": [
+    {
+      "id": "g5-s03-l01-c1",
+      "prompt": "Say: 'Think of a place you know well. Draw it, find all four systems in it, and tell me two things that one system does to another there.'",
+      "lookFor": "All four systems shown, and two arrows with real actions, such as 'the river wears away the bank' or 'the trees shade the water'.",
+      "ifNotYet": "Take one photo of a place and hunt for the four systems together. Then ask only 'What is the water doing to the land here?' and add one arrow a day.",
+      "standards": ["5-ESS2-1"],
+      "milestone": "Models how Earth's systems affect each other."
+    },
+    {
+      "id": "g5-s03-l01-c2",
+      "prompt": "Say: 'It hasn't rained for a year in a grassy place. Tell me how that changes the land, the living things and the air.'",
+      "lookFor": "For example, plants die, bare soil dries and cracks, and wind lifts it as dust into the air.",
+      "ifNotYet": "Start with one link: 'No rain. What happens to the grass?' Then ask 'And what was the grass doing for the soil?'",
+      "standards": ["5-ESS2-1"],
+      "milestone": "Models how Earth's systems affect each other."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-s03-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Four systems, one planet",
+        "instructions_parent": "Wipe the bowl dry before you start. In question 6, every arrow needs a word that says what one thing does to the other.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "Name Earth's four systems and give an example of something in each one.",
+            "answer": "lines",
+            "lines": 4
+          },
+          {
+            "type": "problem",
+            "text": "Which system does each belong to: a glacier, a worm, a cliff, the wind?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "In your bowl, how did water get from the low side to the top of the hill?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Name two of the systems and explain one thing that the first does to the second.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "How does dust from Africa help trees in South America? Use at least three systems.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Draw a model of a beach. Label something from each system, and add at least three arrows with action words.",
+            "answer": "space",
+            "space": 2.4
+          },
+          {
+            "type": "problem",
+            "text": "A forest on a hillside is cut down. Then a heavy rain comes. What might happen to the soil, and to the stream below?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "A volcano erupts and fills the sky with ash. Explain how that one event could change all four systems.",
+            "answer": "lines",
+            "lines": 4
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Land, water, air and life. Earth has four systems, and they never leave each other alone.",
+        "show": [{"text": "land"}, {"text": "water"}, {"text": "air"}, {"text": "life"}]
+      },
+      {
+        "type": "place",
+        "say": "Match each thing to its system.",
+        "items": [{"text": "a glacier"}, {"text": "a worm"}, {"text": "a cliff"}, {"text": "the wind"}],
+        "spots": [{"text": "land"}, {"text": "water"}, {"text": "air"}, {"text": "life"}],
+        "answer": [1, 3, 0, 2],
+        "hints": ["Which one is made of frozen water?", "The worm is alive, the cliff is rock, and the wind is moving air."]
+      },
+      {
+        "type": "choose",
+        "say": "Waves cut a cave in a cliff. What is happening?",
+        "options": [
+          { "text": "The land is changing the water" },
+          { "text": "The water is changing the land" },
+          { "text": "The air is changing the living things" }
+        ],
+        "answer": 1,
+        "hints": ["Which one is losing pieces?", "The waves do the work, and the rock wears away."]
+      },
+      {
+        "type": "choose",
+        "say": "A tree's roots hold a riverbank together. Which system is helping which?",
+        "options": [
+          { "text": "Life is helping the land" },
+          { "text": "The land is helping the air" },
+          { "text": "The air is helping life" }
+        ],
+        "answer": 0,
+        "hints": ["Is a tree land, water, air or life?", "The roots are alive, and they keep the soil in place."]
+      },
+      {
+        "type": "order",
+        "say": "Put the drop's trip in order, starting in the sea.",
+        "items": [
+          { "text": "warm sea water" },
+          { "text": "water vapor in the air" },
+          { "text": "drops in a cloud" },
+          { "text": "rain on a hill" }
+        ],
+        "hints": ["What has to happen before there's a cloud?", "Water goes up as a gas, cools into drops, and falls."]
+      },
+      {
+        "type": "choose",
+        "say": "How does desert dust get to a forest across the ocean?",
+        "options": [{"text": "Rivers carry it"}, {"text": "Animals carry it"}, {"text": "Wind lifts it and carries it"}],
+        "answer": 2,
+        "hints": ["What can cross an ocean without a boat?", "The air picks it up, and rain brings it down."]
+      },
+      {
+        "type": "choose",
+        "say": "All the trees on a hill are cut down. What is likely to happen in a big rain?",
+        "options": [{"text": "Soil washes into the stream"}, {"text": "The hill gets taller"}, {"text": "The air disappears"}],
+        "answer": 0,
+        "hints": ["What were the roots doing?", "With nothing to hold it, the soil goes where the water goes."]
+      },
+      {
+        "type": "done",
+        "say": "You can see four systems at once!",
+        "offscreen": "Look out of the window. Find one thing that is changing another, and say it with a strong verb."
+      }
+    ]
+  }
+}

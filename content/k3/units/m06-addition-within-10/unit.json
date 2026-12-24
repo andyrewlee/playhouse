@@ -1,0 +1,148 @@
+{
+  "id": "k3-m06",
+  "number": 6,
+  "title": "Addition Within 10",
+  "theme": "Math",
+  "weeks": [17, 18, 19, 20, 21],
+  "lessons": [
+    "k3-m06-l01",
+    "k3-m06-l02",
+    "k3-m06-l03",
+    "k3-m06-l04",
+    "k3-m06-l05",
+    "k3-m06-l06",
+    "k3-m06-l07"
+  ],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "k3-m06-check-01",
+      "prompt": "'Show me 3 + 2 with your fingers. How many?'",
+      "lookFor": "3 fingers and 2 fingers, 5 in all.",
+      "ifNotYet": "Revisit k3-m06-l01, k3-m06-l02, k3-m06-l04, k3-m06-l05. Play: Act it out: toys on a story mat (k3-pr-story-mats) join or leave; your child tells what happened with fingers, a drawing and then an equation card (k3-pr-equation-cards). Draw and cross out: draw 6 balloons, cross out 2 that pop, say 'six take away two is four'. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.OA.A.1"],
+      "milestone": "Secure (mastered): 5 or more of 6 points, with no item at 0 (about 80%). Developing: 3 to 4 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-m06-l01", "k3-m06-l02", "k3-m06-l04", "k3-m06-l05"]
+    },
+    {
+      "id": "k3-m06-check-04",
+      "prompt": "Use the pond mat. '3 frogs are on a log. 4 more frogs hop on. How many frogs are on the log now?'",
+      "lookFor": "7.",
+      "ifNotYet": "Revisit k3-m06-l02, k3-m06-l03, k3-m06-l04, k3-m06-l05, k3-m06-l07. Play: Story problem time at snack or bath: 'You have 4 ducks, 2 more swim over. How many now?' Your child solves with toys or a drawing. Story mats (k3-pr-story-mats) with counters: you tell, they act out, then you swap roles and they tell one. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.OA.A.2"],
+      "milestone": "Secure (mastered): 5 or more of 6 points, with no item at 0 (about 80%). Developing: 3 to 4 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-m06-l02", "k3-m06-l03", "k3-m06-l04", "k3-m06-l05", "k3-m06-l07"]
+    },
+    {
+      "id": "k3-m06-check-07",
+      "prompt": "Quick facts, said out loud one at a time: '2 + 2? 3 + 1? 1 + 4? 2 + 3?'",
+      "lookFor": "4, 4, 5, 5.",
+      "ifNotYet": "Revisit k3-m06-l06. Play: Two-minute fact games in the car: 'What's 2 + 3? 4 - 1?' Use fingers at first, then try without. Spinner facts (k3-pr-spinners, 1-3 and +/-): spin, say the fact, keep the counter if right. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.OA.A.5"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m06-l06"]
+    },
+    {
+      "id": "k3-m06-check-09",
+      "prompt": "Number line 0 to 10. 'Put your finger on 6. Hop forward 3. Where do you land?'",
+      "lookFor": "9 (7, 8, 9).",
+      "ifNotYet": "Revisit k3-m06-l07, k3-m03-l05. Play: Start-anywhere count: you say a number ('Start at 14!'), your child counts on until you say 'Freeze!' Number path race (k3-pr-number-path-game): they count on from their pawn's square, never from 1. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.A.2"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m06-l07"]
+    },
+    {
+      "id": "k3-m06-check-02",
+      "prompt": "'Draw a picture that shows 4 + 1.'",
+      "lookFor": "4 things and 1 more thing (5 in all).",
+      "ifNotYet": "Revisit k3-m06-l01, k3-m06-l02, k3-m06-l04, k3-m06-l05. Play: Act it out: toys on a story mat (k3-pr-story-mats) join or leave; your child tells what happened with fingers, a drawing and then an equation card (k3-pr-equation-cards). Draw and cross out: draw 6 balloons, cross out 2 that pop, say 'six take away two is four'. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.OA.A.1"],
+      "milestone": "Secure (mastered): 5 or more of 6 points, with no item at 0 (about 80%). Developing: 3 to 4 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-m06-l01", "k3-m06-l02", "k3-m06-l04", "k3-m06-l05"]
+    },
+    {
+      "id": "k3-m06-check-05",
+      "prompt": "'Sam has 5 red balloons and 2 blue balloons. How many balloons does Sam have?'",
+      "lookFor": "7.",
+      "ifNotYet": "Revisit k3-m06-l02, k3-m06-l03, k3-m06-l04, k3-m06-l05, k3-m06-l07. Play: Story problem time at snack or bath: 'You have 4 ducks, 2 more swim over. How many now?' Your child solves with toys or a drawing. Story mats (k3-pr-story-mats) with counters: you tell, they act out, then you swap roles and they tell one. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.OA.A.2"],
+      "milestone": "Secure (mastered): 5 or more of 6 points, with no item at 0 (about 80%). Developing: 3 to 4 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-m06-l02", "k3-m06-l03", "k3-m06-l04", "k3-m06-l05", "k3-m06-l07"]
+    },
+    {
+      "id": "k3-m06-check-08",
+      "prompt": "'4 + 1? 0 + 5? 3 + 2? 1 + 1?'",
+      "lookFor": "5, 5, 5, 2.",
+      "ifNotYet": "Revisit k3-m06-l06. Play: Two-minute fact games in the car: 'What's 2 + 3? 4 - 1?' Use fingers at first, then try without. Spinner facts (k3-pr-spinners, 1-3 and +/-): spin, say the fact, keep the counter if right. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.OA.A.5"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m06-l06"]
+    },
+    {
+      "id": "k3-m06-check-10",
+      "prompt": "'Put 5 in your head. Now count on 2 more. What number?'",
+      "lookFor": "7 ('5... 6, 7').",
+      "ifNotYet": "Revisit k3-m06-l07, k3-m03-l05. Play: Start-anywhere count: you say a number ('Start at 14!'), your child counts on until you say 'Freeze!' Number path race (k3-pr-number-path-game): they count on from their pawn's square, never from 1. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.CC.A.2"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-m06-l07"]
+    },
+    {
+      "id": "k3-m06-check-03",
+      "prompt": "'2 dogs and 3 cats are playing. Use the cards to make an equation for it.'",
+      "lookFor": "2 + 3 = 5.",
+      "ifNotYet": "Revisit k3-m06-l01, k3-m06-l02, k3-m06-l04, k3-m06-l05. Play: Act it out: toys on a story mat (k3-pr-story-mats) join or leave; your child tells what happened with fingers, a drawing and then an equation card (k3-pr-equation-cards). Draw and cross out: draw 6 balloons, cross out 2 that pop, say 'six take away two is four'. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.OA.A.1"],
+      "milestone": "Secure (mastered): 5 or more of 6 points, with no item at 0 (about 80%). Developing: 3 to 4 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-m06-l01", "k3-m06-l02", "k3-m06-l04", "k3-m06-l05"]
+    },
+    {
+      "id": "k3-m06-check-06",
+      "prompt": "'6 ducks are in the pond. 3 more ducks come. How many ducks now? Draw it.'",
+      "lookFor": "9.",
+      "ifNotYet": "Revisit k3-m06-l02, k3-m06-l03, k3-m06-l04, k3-m06-l05, k3-m06-l07. Play: Story problem time at snack or bath: 'You have 4 ducks, 2 more swim over. How many now?' Your child solves with toys or a drawing. Story mats (k3-pr-story-mats) with counters: you tell, they act out, then you swap roles and they tell one. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["K.OA.A.2"],
+      "milestone": "Secure (mastered): 5 or more of 6 points, with no item at 0 (about 80%). Developing: 3 to 4 points, or any item at 0. Not yet: fewer than 3 points.",
+      "lessons": ["k3-m06-l02", "k3-m06-l03", "k3-m06-l04", "k3-m06-l05", "k3-m06-l07"]
+    },
+    {
+      "id": "k3-m06-check-m1",
+      "prompt": "'4 frogs sit on a log. 2 more hop on. How many frogs?' Then, quick: 'What's 3 + 2?'",
+      "lookFor": "6; 5. Does your child switch from acting out the story to just knowing the fact?",
+      "ifNotYet": "Revisit k3-m06-l02, k3-m06-l03, k3-m06-l04, k3-m06-l05, k3-m06-l06, k3-m06-l07. Play: Story and snap: tell one tiny story problem, then flash one fact within 5. Take turns being the storyteller. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["K.OA.A.2", "K.OA.A.5"],
+      "lessons": [
+        "k3-m06-l02",
+        "k3-m06-l03",
+        "k3-m06-l04",
+        "k3-m06-l05",
+        "k3-m06-l06",
+        "k3-m06-l07"
+      ]
+    },
+    {
+      "id": "k3-m06-check-m2",
+      "prompt": "'Show me 5 + 3 on the number line. Start at 5 and count on.'",
+      "lookFor": "8. Does your child start counting at 5 (wrong) or at 6 (right) on the first hop?",
+      "ifNotYet": "Revisit k3-m06-l01, k3-m06-l02, k3-m06-l04, k3-m06-l05, k3-m06-l07. Play: Number line hops: roll a die for the start and a 1 to 3 card for the hops, and say each number as your child hops. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["K.OA.A.1", "K.CC.A.2"],
+      "lessons": ["k3-m06-l01", "k3-m06-l02", "k3-m06-l04", "k3-m06-l05", "k3-m06-l07"]
+    }
+  ],
+  "manipulativePdfs": [
+    "printables/pdf/k3-pr-number-bond-mat.pdf",
+    "printables/pdf/k3-pr-ten-frame.pdf",
+    "printables/pdf/k3-pr-counters.pdf",
+    "printables/pdf/k3-pr-story-mats.pdf",
+    "printables/pdf/k3-pr-equation-cards.pdf",
+    "printables/pdf/k3-pr-number-cards-0-20.pdf",
+    "printables/pdf/k3-pr-dot-cards.pdf",
+    "printables/pdf/k3-pr-spinners.pdf",
+    "printables/pdf/k3-pr-number-line-0-10.pdf",
+    "printables/pdf/k3-pr-number-path-game.pdf"
+  ]
+}

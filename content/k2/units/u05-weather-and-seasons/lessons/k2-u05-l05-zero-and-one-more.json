@@ -1,0 +1,158 @@
+{
+  "id": "k2-u05-l05",
+  "order": 5,
+  "title": "Zero and One More",
+  "strand": "math",
+  "domain": "counting-cardinality",
+  "standards": ["K.CC.A.3", "K.CC.B.4.c"],
+  "skills": ["cc-zero", "cc-one-more"],
+  "foundations": [
+    "ELOF P-MATH 3",
+    "ELOF P-MATH 5",
+    "CA PLF Number Sense 1.2",
+    "CA PLF Number Sense 2.2"
+  ],
+  "objective": "I know zero means none. When I add one more, I say the next number.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "a cup or small bucket",
+    "10 small 'raindrops' (dried beans, buttons, blue pom-poms or counters)",
+    "numeral cards 0-10",
+    "ten frame",
+    "a sock or mitten",
+    "a towel or tray"
+  ],
+  "manipulatives": ["ten-frame", "five-frame", "numeral-cards", "counters", "number-path"],
+  "vocabulary": [
+    "zero",
+    "none",
+    "not any",
+    "empty",
+    "one more",
+    "next",
+    "how many now",
+    "the next number",
+    "add"
+  ],
+  "review": ["k2-u04-l07", "k2-u02-l06", "k2-u01-l07"],
+  "checks": [
+    {
+      "id": "k2-u05-l05-check",
+      "prompt": "During the mitten game or snowflake hop, notice: does your child show you zero with an empty set and the 0 card? After one more, do they say the new number without recounting?",
+      "lookFor": "names zero for an empty cup or frame and finds the 0 card; says \"one more than 6 is 7\" (or similar) right away for 4 of 5 tries.",
+      "ifNotYet": "Almost: gets one more right but recounts every time, or knows zero as \"none\" but not the numeral. Keep playing with covered sets.\nNot yet: says a random number after one more. Go back to 0 to 3 with objects in sight, and count together after each one.",
+      "standards": ["K.CC.A.3", "K.CC.B.4.c"],
+      "ifEasy": "Bigger numbers: one more than 9, 12, 15 (use the number path).",
+      "milestone": "Shows and names zero (an empty cup, the numeral 0) and, for a set of 1 to 9, says how many there will be after one more without recounting, for 4 of 5 tries, on 2 different days, in 2 formats."
+    }
+  ],
+  "printablePdfs": ["printables/u05/k2-u05-l05.pdf"],
+  "printableSpec": {
+    "page_title": "Zero and One More",
+    "instructions_for_parent": "Read each line aloud. Zero means none: an empty frame or group is zero. For the frames, your child counts the dots, draws one more dot in the next box, and says the new number without counting again if they can.",
+    "sections": [
+      {
+        "type": "count_and_circle",
+        "prompt": "How many snowflakes? Circle the number. One group has zero!",
+        "items": [
+          {"picture": "snowflake", "count": 2, "choices": [1, 2, 3]},
+          {"picture": "snowflake", "count": 0, "choices": [0, 1, 2]},
+          {"picture": "raindrop", "count": 4, "choices": [3, 4, 5]}
+        ]
+      },
+      {
+        "type": "trace_numeral",
+        "numeral": "0",
+        "count": 5,
+        "prompt": "Trace zero. Start at the top and go around, like an empty bucket."
+      },
+      {
+        "type": "ten_frame",
+        "prompt": "Count the dots. Draw ONE MORE dot. Say how many now.",
+        "frames": [
+          {"filled": 0, "size": 5},
+          {"filled": 2, "size": 5},
+          {"filled": 3, "size": 5},
+          {"filled": 6, "size": 10}
+        ]
+      },
+      {
+        "type": "number_line",
+        "prompt": "Each step is one more. Fill in the missing numbers.",
+        "from": 0,
+        "to": 10,
+        "blanks": [3, 6, 9]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Bear's bucket is empty. No raindrops at all. When there are none, we say zero. This is zero.",
+        "show": {"numeral": "0"}
+      },
+      {
+        "type": "choose",
+        "say": "Which card shows zero dots?",
+        "options": [{"dots": 3}, {"dots": 0}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "Tap the number zero.",
+        "options": [{"numeral": "0"}, {"numeral": "6"}],
+        "answer": 0
+      },
+      {
+        "type": "build",
+        "say": "Make it rain! Put 3 raindrops in the ten frame.",
+        "target": 3,
+        "container": "ten-frame",
+        "item": "raindrop"
+      },
+      {
+        "type": "choose",
+        "say": "3 raindrops. Here comes one more. How many now?",
+        "options": [{"numeral": "4"}, {"numeral": "2"}],
+        "answer": 0
+      },
+      {
+        "type": "count",
+        "say": "Tap each snowflake as you count. How many?",
+        "picture": "snowflake",
+        "count": 5,
+        "arrangement": "ten-frame",
+        "options": [4, 5, 6],
+        "answer": 5
+      },
+      {
+        "type": "choose",
+        "say": "There are 5 snowflakes. One more falls. How many now?",
+        "options": [{"numeral": "5"}, {"numeral": "6"}, {"numeral": "7"}],
+        "answer": 1
+      },
+      {
+        "type": "choose",
+        "say": "One more than 7? Tap the next number.",
+        "options": [{"numeral": "9"}, {"numeral": "6"}, {"numeral": "8"}],
+        "answer": 2
+      },
+      {
+        "type": "flash",
+        "say": "Quick look! How many dots?",
+        "dots": 4,
+        "layout": "dice",
+        "flashMs": 2000,
+        "options": [3, 4, 5],
+        "answer": 4
+      },
+      {
+        "type": "done",
+        "say": "You said the next number for one more. Now play the mitten game with your grown-up."
+      }
+    ]
+  }
+}

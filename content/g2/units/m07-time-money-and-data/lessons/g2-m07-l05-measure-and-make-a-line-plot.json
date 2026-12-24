@@ -1,0 +1,159 @@
+{
+  "id": "g2-m07-l05",
+  "order": 5,
+  "title": "Measure and make a line plot",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["2.MD.D.9", "MP5"],
+  "objective": "Your child measures several things of the same kind (crayons, pencils, leaves) to the nearest whole inch or centimeter, or measures one thing several times, and shows the measurements on a line plot: a number line marked in whole units with an X above the number for each measurement. They read the line plot to say how many were measured, which length came up most, and how much longer the longest is than the shortest.",
+  "objectiveChild": "I can measure things and show the lengths on a line plot.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A ruler with inches and centimeters",
+    "8 to 10 crayons or pencils of different lengths",
+    "6 to 8 leaves, sticks or spoons to measure on day 2",
+    "A long strip of paper",
+    "About 10 pennies",
+    "Paper and a pencil",
+    "Sticky notes"
+  ],
+  "vocabulary": [
+    {"word": "data", "meaning": "Facts or numbers we collect, like a list of lengths."},
+    {"word": "line plot", "meaning": "A number line with an X above a number for each thing that measured that much."},
+    {"word": "nearest inch", "meaning": "The whole inch mark that the end of the thing is closest to."},
+    {"word": "scale", "meaning": "The numbers marked on the line, evenly spaced, one for each unit."}
+  ],
+  "prerequisites": ["g2-m06-l01", "g2-m06-l07"],
+  "checks": [
+    {
+      "id": "g2-m07-l05-c1",
+      "prompt": "Hand over 6 crayons or pencils and a ruler. Say: 'Measure each one to the nearest inch, write the lengths, and make a line plot.'",
+      "lookFor": "Each measured from 0 and rounded to the closest inch; a line with evenly spaced whole numbers from at least the shortest to the longest length, labeled 'inches'; one X for each thing, 6 X's in all.",
+      "ifNotYet": "Play Line Plot Builder (in this lesson's hands-on activities) with sticky notes for X's, so mistakes are easy to move, a few times over a week.",
+      "standards": ["2.MD.D.9"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g2-m07-l05-c2",
+      "prompt": "Draw a line plot of spoon lengths in inches: 1 X above 5, 3 X's above 6, 2 X's above 7 and 1 X above 9. Say: 'How many spoons were measured? Which length came up most? How much longer is the longest spoon than the shortest?'",
+      "lookFor": "7 spoons; 6 inches; 4 inches longer (9 - 5).",
+      "ifNotYet": "Read line plots together for a week, touching each X as you count and saying '1 spoon was 5 inches long'.",
+      "standards": ["2.MD.D.9"],
+      "milestone": "3 of 3 checks right on one day."
+    },
+    {
+      "id": "g2-m07-l05-c3",
+      "prompt": "Say: 'Measure this book in centimeters three times, starting fresh each time. Show your three measurements on a line plot.'",
+      "lookFor": "Three measurements that are the same or close (such as 24, 24 and 25), shown as X's above the right numbers on a centimeter line.",
+      "ifNotYet": "Measure one thing together three times and talk about why the numbers might differ a little (where the ruler started, how the end was read). Try again on a new day.",
+      "standards": ["2.MD.D.9"],
+      "milestone": "3 of 3 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-m07-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Measure and make a line plot",
+        "instructions_parent": "Before this page, have your child measure 6 to 8 leaves, sticks or spoons to the nearest centimeter and make a line plot on paper. Then read the questions about the ribbon line plot aloud; your child writes each answer with its unit where there is one.",
+        "items": [
+          {"type": "info", "text": "Marisol measured the ribbons she cut for a craft. Each X is one ribbon.", "visual": {"kind": "line-plot", "from": 8, "to": 13, "xs": [8, 9, 9, 10, 10, 10, 10, 11, 11, 13], "title": "Ribbon Lengths (inches)"}},
+          {"type": "problem", "text": "How many ribbons are 10 inches long?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "How many ribbons are 12 inches long?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "How many ribbons did Marisol cut in all?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Which length came up most?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "How long is the longest ribbon? ___\nHow long is the shortest? ___", "answer": "none"},
+          {"type": "problem", "text": "How much longer is the longest ribbon than the shortest?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Marisol needs ribbons longer than 10 inches for bows. How many does she have?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Marisol cuts one more ribbon, 9 inches long. Where does its X go? ___\nHow many X's are above 9 now? ___", "answer": "none"},
+          {"type": "problem", "text": "Kofi's family measured their pencils in centimeters: 15, 17, 15, 16, 18, 15, 17. Make a line plot with a title and a unit.", "answer": "space", "space": 1.4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A line plot shows measurements. Each X stands for one crayon. One crayon is 3 inches, three crayons are 4 inches, and two crayons are 5 inches.", "show": [{"text": "3 in: X"}, {"text": "4 in: X X X"}, {"text": "5 in: X X"}]},
+      {
+        "type": "order",
+        "say": "These crayons measured 3, 4, 5, 6 and 7 inches. Put the numbers for the line in order, from smallest to largest.",
+        "items": [{"numeral": 3}, {"numeral": 4}, {"numeral": 5}, {"numeral": 6}, {"numeral": 7}],
+        "hints": [
+          "A line plot's numbers go in order, like a ruler. Which number is smallest?",
+          "Count up by 1 from the smallest number. What comes next each time?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Pencil lengths in inches: 5, 6, 6, 7, 6, 5. How many X's go above 6?",
+        "options": [{"numeral": 2}, {"numeral": 6}, {"numeral": 3}],
+        "answer": 2,
+        "hints": [
+          "Put your finger on each number in the list. Is it a 6?",
+          "Only count the 6s, not the 5s or the 7."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Leaf lengths in centimeters: 4, 7, 5, 4, 6. Which number line fits the line plot?",
+        "options": [{"text": "4 to 7"}, {"text": "0 to 3"}, {"text": "5 to 6"}],
+        "answer": 0,
+        "hints": [
+          "Find the shortest leaf and the longest leaf in the list.",
+          "Every leaf needs a number to sit above, so the line must reach from the shortest to the longest."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A line plot of leaf lengths has 1 X above 2 centimeters, 4 X's above 3 centimeters and 2 X's above 4 centimeters. How many leaves were measured?",
+        "options": [{"numeral": 6}, {"numeral": 7}, {"numeral": 9}],
+        "answer": 1,
+        "hints": [
+          "Each X is one leaf. So count all the X's, not the numbers on the line.",
+          "Start with the biggest pile of X's and count on the others."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A line plot of leaf lengths has 1 X above 2 centimeters, 4 X's above 3 centimeters and 2 X's above 4 centimeters. What length were the most leaves?",
+        "options": [{"text": "3 centimeters"}, {"text": "2 centimeters"}, {"text": "4 centimeters"}],
+        "answer": 0,
+        "hints": [
+          "Look for the tallest stack of X's.",
+          "Which number on the line has the most X's above it?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "On a line plot of shoe lengths, the longest shoe is 11 inches and the shortest shoe is 6 inches. How many inches longer is the longest shoe?",
+        "a": 11,
+        "b": 6,
+        "op": "-",
+        "options": [5, 6, 17],
+        "answer": 5,
+        "hints": [
+          "How much longer means compare the two lengths. Do you add or subtract?",
+          "Count up on the line from 6 to 11. How many jumps?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Four people measured the same table: 30, 31, 30 and 30 inches. Where do the X's go?",
+        "options": [{"text": "1 above 30 and 3 above 31"}, {"text": "4 above 30"}, {"text": "3 above 30 and 1 above 31"}],
+        "answer": 2,
+        "hints": [
+          "Each measurement gets one X. How many times does 30 come up in the list?",
+          "Now how many times does 31 come up?"
+        ],
+        "praise": "One thing measured four times still gets four X's. You put each one in its place."
+      },
+      {
+        "type": "done",
+        "say": "You made and read line plots. Each X told a measurement.",
+        "offscreen": "Measure the shoes by the door to the nearest inch with your grown-up, and make a line plot of them."
+      }
+    ]
+  }
+}

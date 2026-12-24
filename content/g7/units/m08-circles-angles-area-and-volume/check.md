@@ -1,0 +1,53 @@
+# Unit check: Circles, angles, area and volume
+
+## How to run the check
+
+Do the check after lesson 7, on a day when your child is rested. It takes about 50 minutes, one-on-one, and works well split over two days (items 1 to 7, then items 8 to 14).
+
+- Call it a challenge: "Let's see every circle, angle and solid you can measure now."
+- Have on the table: paper, a pencil, a ruler, a protractor, two pencils to cross, a paper plate, scissors, about 30 blocks and a calculator. Your child may sketch, fold, build or use the calculator for any item unless the item says otherwise. Use 3.14 for π.
+- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
+- Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the equation, sketch, check or reason the item asks for) or **Not yet**.
+- Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; how they name relationships, label radii and choose between square and cubic units tells you more than the answer alone.
+- Play the items in the order below. It mixes the lessons on purpose.
+- **Ready to move on:** 12 or more of 14 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use the "if not yet" idea in that item for about a week, then check just those items again on a new day.
+
+## The check
+
+1. **Circumference (7.G.B.4).** "A round clock has a diameter of 30 cm. How far is it around the edge? Why is that a little more than 3 times the diameter?" **Answer:** 30π, about 94.2 cm; circumference ÷ diameter is π for every circle
+2. **Crossing lines (7.G.B.5).** "Two lines cross and one angle is 57°. Find the other three and name each relationship." **Answer:** 123° and 123° (supplementary), 57° (vertical)
+3. **Triangular prism (7.G.B.6).** "Right triangle bases with sides of 6, 8 and 10 cm, 15 cm long. Find the surface area." **Answer:** 408 square cm
+4. **Circle area (7.G.B.4).** "A circle has a radius of 9 cm. Find its area and show why A = π × r × r with wedges." **Answer:** 81π, about 254.34 square cm; wedges make a parallelogram with base πr and height r
+5. **Supplementary equation (7.G.B.5).** "Angles of (2x + 14)° and 96° make a straight line. Find the unknown angle." **Answer:** x = 35, the angle is 84°
+6. **Trough (7.G.B.6).** "Trapezoid ends with parallel sides of 20 cm and 30 cm and a depth of 12 cm, 100 cm long. How many liters?" **Answer:** 30,000 cubic cm = 30 liters
+7. **Semicircle garden (7.G.B.4).** "A semicircle with a straight side of 8 m. How much fence around it, and how much soil?" **Answer:** About 20.56 m of fence; about 25.12 square m of soil
+8. **Split right angle (7.G.B.5).** "A right angle is split into (x + 12)° and (3x − 2)°. Find both angles." **Answer:** x = 20; 32° and 58°
+9. **Open box (7.G.B.6).** "A box with no lid is 12 in by 8 in by 5 in. How much cardboard?" **Answer:** 296 square in
+10. **Circumference to area (7.G.B.4).** "A circle's circumference is 25.12 cm. Find its radius and area, and check with 1/2 × C × r." **Answer:** Radius 4 cm; about 50.24 square cm
+11. **Straight line (7.G.B.5).** "Angles of 48°, 90° and x sit side by side along a straight line. Find x and a pair of complementary angles." **Answer:** x = 42°; 48° and 42° are complementary
+12. **Tent volume (7.G.B.6).** "Triangle ends with a base of 8 ft and a height of 6 ft, 10 ft long. How much space inside? How long is a tent with the same ends that holds 360 cubic feet?" **Answer:** 240 cubic ft; 15 ft long
+13. **Mixed: an arched window (7.G.B.4, 7.G.B.6, MP4).** "A 6 ft by 4 ft rectangle with a semicircle on the 6 ft top edge. How much glass, and how long is the frame around the outside?" **Answer:** About 38.13 square ft of glass; about 23.42 ft of frame
+14. **Mixed: a round table (7.G.B.5, 7.G.B.4, MP2).** "Two lines cross at the center of a table with a radius of 3 ft. Neighboring sections have angles of x° and 2x°. Find all four angles and the area of the smallest section." **Answer:** x = 60; 60°, 120°, 60°, 120°; about 4.71 square ft
+
+## Record sheet
+
+Date: ____________
+
+| Item | Lesson | Answer | Got it, Almost or Not yet | Notes |
+| --- | --- | --- | --- | --- |
+| 1 | g7-m08-l01 | about 94.2 cm | | |
+| 2 | g7-m08-l04 | 123°, 57°, 123° | | |
+| 3 | g7-m08-l06 | 408 square cm | | |
+| 4 | g7-m08-l02 | about 254.34 square cm | | |
+| 5 | g7-m08-l05 | x = 35, 84° | | |
+| 6 | g7-m08-l07 | 30 liters | | |
+| 7 | g7-m08-l03 | about 20.56 m, about 25.12 square m | | |
+| 8 | g7-m08-l05 | 32° and 58° | | |
+| 9 | g7-m08-l06 | 296 square in | | |
+| 10 | g7-m08-l02 | radius 4 cm, about 50.24 square cm | | |
+| 11 | g7-m08-l04 | x = 42° | | |
+| 12 | g7-m08-l07 | 240 cubic ft, 15 ft | | |
+| 13 | g7-m08-l03, g7-m08-l06 | about 38.13 square ft, about 23.42 ft | | |
+| 14 | g7-m08-l05, g7-m08-l03 | 60° and 120°, about 4.71 square ft | | |
+
+**Total Got it:** ______ of 14

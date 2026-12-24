@@ -1,0 +1,148 @@
+{
+  "id": "g3-m10-l03",
+  "order": 3,
+  "title": "Same perimeter, different area",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.MD.D.8", "MP7"],
+  "objective": "Your child learns that perimeter and area measure different things. They build rectangles with the same perimeter and find that they can cover different amounts of space (a 1 by 5 and a 3 by 3 rectangle both have a perimeter of 12 units, but cover 5 and 9 square units). Then they build rectangles with the same area and find different perimeters (2 by 6 and 3 by 4 both cover 12 square units, with perimeters of 16 and 14 units).",
+  "objectiveChild": "I can show rectangles with the same perimeter and different areas, and rectangles with the same area and different perimeters.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "32 toothpicks or cotton swabs, all the same length",
+    "36 square crackers, or paper squares about one toothpick long on each side",
+    "Teddy or another stuffed animal",
+    "A small toy animal",
+    "Grid paper",
+    "Crayons in two colors",
+    "Paper and a pencil",
+    "A die"
+  ],
+  "vocabulary": [
+    {"word": "perimeter", "meaning": "The distance all the way around the outside of a flat shape. It is a length."},
+    {"word": "area", "meaning": "How much flat space a shape covers, counted in squares."},
+    {"word": "square unit", "meaning": "A square that is 1 unit on each side, used to measure area."},
+    {"word": "dimensions", "meaning": "The length and width of a rectangle, such as 3 by 4."}
+  ],
+  "prerequisites": ["g3-m10-l02", "g3-m09-l04"],
+  "checks": [
+    {
+      "id": "g3-m10-l03-c1",
+      "prompt": "Say: 'Draw two different rectangles on grid paper that both have a perimeter of 12 units. Find the area of each one.'",
+      "lookFor": "Two of 1 by 5 (area 5 square units), 2 by 4 (area 8) and 3 by 3 (area 9), each with its perimeter checked as 12 and its area counted or multiplied.",
+      "ifNotYet": "Use 12 toothpicks to make the rectangles, so the perimeter can't change, then lay tiles inside to count the area. Build one toothpick rectangle a day for a week, then ask again.",
+      "standards": ["3.MD.D.8"],
+      "milestone": "Both checks right on one day, with each perimeter and area found and labeled."
+    },
+    {
+      "id": "g3-m10-l03-c2",
+      "prompt": "Hand your child 12 tiles. Say: 'Make two different rectangles that each use all 12 tiles. Do they have the same perimeter? Show me.'",
+      "lookFor": "Two of 1 by 12 (perimeter 26), 2 by 6 (perimeter 16) and 3 by 4 (perimeter 14), with the perimeters found by counting tile edges or adding sides, and the answer that the perimeters are different.",
+      "ifNotYet": "Build 2 by 6 and 3 by 4 side by side. Trace around each with a finger, counting the outside edges. Ask 'Same tiles inside. Same distance around?' Repeat with 8 and 16 tiles for a week, then ask again.",
+      "standards": ["3.MD.D.8"],
+      "milestone": "Both checks right on one day, with each perimeter and area found and labeled."
+    },
+    {
+      "id": "g3-m10-l03-c3",
+      "prompt": "Say: 'A 1 by 5 rectangle and a 3 by 3 rectangle have the same perimeter. Do they have the same area? Explain.'",
+      "lookFor": "No: both have a perimeter of 12, but the 1 by 5 covers 5 square units and the 3 by 3 covers 9. The distance around is the same, but the space inside is not.",
+      "ifNotYet": "Make both with 12 toothpicks and fill them with tiles. Ask 'Which one holds more tiles?' Talk about a fence (perimeter) and a lawn (area) for a few days, then ask again.",
+      "standards": ["3.MD.D.8"],
+      "milestone": "Both checks right on one day, with each perimeter and area found and labeled."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m10-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Same perimeter, different area",
+        "instructions_parent": "Your child draws on the grids for 2, 3, 6 and 7 (each square is one unit) and writes both measures with their units. Toothpicks or square tiles are handy for building too.",
+        "items": [
+          {"type": "problem", "text": "A rectangle is 4 units by 2 units. What is its perimeter? What is its area?", "answer": "lines", "lines": 1, "visual": {"kind": "grid", "rows": 2, "cols": 4, "cell": 0.25, "shaded": 8}},
+          {"type": "problem", "text": "Draw two different rectangles that both have a perimeter of 10 units. Find the area of each.", "answer": "lines", "lines": 1, "visual": {"kind": "grid", "rows": 4, "cols": 14, "cell": 0.22}},
+          {"type": "problem", "text": "Draw two different rectangles that both have an area of 8 square units. Find the perimeter of each.", "answer": "lines", "lines": 1, "visual": {"kind": "grid", "rows": 4, "cols": 14, "cell": 0.22}},
+          {"type": "choice", "text": "Two guinea pig pens both use 16 feet of fence: one is 1 by 7 feet and one is 4 by 4 feet. Which pen has the bigger area?", "choices": ["the 1 by 7", "the 4 by 4"]},
+          {"type": "choice", "text": "Two rugs both cover 18 square feet: one is 2 by 9 feet and one is 3 by 6 feet. Which rug has the shorter perimeter?", "choices": ["the 2 by 9", "the 3 by 6"]},
+          {"type": "problem", "text": "Find every rectangle with whole-number sides that has a perimeter of 14 units. Which one has the biggest area?", "answer": "lines", "lines": 2, "visual": {"kind": "grid", "rows": 4, "cols": 24, "cell": 0.22}},
+          {"type": "problem", "text": "Tariq has 24 square tiles to make a rectangle patio. Find two rectangles Tariq could make and the perimeter of each.", "answer": "lines", "lines": 2, "work": 0.8},
+          {"type": "problem", "text": "A garden bed has 20 feet of edging around it and covers 24 square feet. What are its length and width?", "answer": "box", "work": 0.6, "box_width": 1.9}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "These two rectangles both have a perimeter of 12 units. But the 3 by 3 rectangle covers more squares than the 1 by 5.", "show": [{"text": "1 by 5: perimeter 12, area 5"}, {"text": "3 by 3: perimeter 12, area 9"}]},
+      {
+        "type": "choose",
+        "say": "One rectangle is 2 cm by 4 cm. Another is 3 cm by 3 cm. What is true about them?",
+        "options": [{"text": "Same perimeter, different area"}, {"text": "Same area, different perimeter"}, {"text": "Same perimeter and same area"}],
+        "answer": 0,
+        "hints": [
+          "Find the perimeter of each one. Add all four sides.",
+          "Now find the area of each one: rows times squares in each row. Are the areas equal?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "All three rectangles have a perimeter of 16 cm. Which one covers the most space?",
+        "options": [{"text": "1 cm by 7 cm"}, {"text": "2 cm by 6 cm"}, {"text": "4 cm by 4 cm"}],
+        "answer": 2,
+        "hints": [
+          "Find the area of each rectangle by multiplying its length and width.",
+          "Compare 1 × 7, 2 × 6 and 4 × 4. Which product is biggest?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two rectangles both cover 12 squares. One is 2 by 6 and one is 3 by 4. Which one has the shorter perimeter?",
+        "options": [{"text": "2 by 6"}, {"text": "3 by 4"}, {"text": "They are the same"}],
+        "answer": 1,
+        "hints": [
+          "Find the perimeter of the 2 by 6 rectangle: add all four sides.",
+          "Now add all four sides of the 3 by 4 rectangle. Which total is smaller?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A rectangle's long sides add up to 12 cm and its short sides add up to 8 cm. What is its perimeter?",
+        "a": 12,
+        "b": 8,
+        "op": "+",
+        "options": [4, 20, 96],
+        "answer": 20,
+        "hints": [
+          "The perimeter is all four sides together.",
+          "Put the long sides and the short sides together. Add 12 and 8."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which rectangle has an area of 12 square units and a perimeter of 14 units?",
+        "options": [{"text": "2 by 6"}, {"text": "3 by 4"}, {"text": "1 by 12"}],
+        "answer": 1,
+        "hints": [
+          "All three cover 12 squares. So check the perimeter of each one.",
+          "Add the four sides of each rectangle. Which one makes 14?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Jo has 20 meters of fence to make a rectangle pen. Which pen gives the bunny the most room inside?",
+        "options": [{"text": "1 m by 9 m"}, {"text": "3 m by 7 m"}, {"text": "5 m by 5 m"}],
+        "answer": 2,
+        "hints": [
+          "Every pen uses 20 meters of fence. Room inside is the area. Find each area.",
+          "Compare 1 × 9, 3 × 7 and 5 × 5. Which is the biggest?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found that the same perimeter can hold different areas.",
+        "offscreen": "Make rectangles with 16 toothpicks. Which one holds the most crackers inside?"
+      }
+    ]
+  }
+}

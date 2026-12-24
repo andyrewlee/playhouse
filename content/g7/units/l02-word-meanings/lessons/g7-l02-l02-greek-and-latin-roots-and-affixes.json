@@ -1,0 +1,159 @@
+{
+  "id": "g7-l02-l02",
+  "order": 2,
+  "title": "Greek and Latin roots and affixes",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.7.4.b"],
+  "objective": "Your child uses common Greek and Latin roots, prefixes and suffixes as clues to the meaning of harder words. They learn root families such as belligerent, bellicose and rebel, tell apart look-alike prefixes (ante- and anti-), notice how suffixes change a word's job, build the meaning of long words from several parts, and check each meaning against the sentence, because letters can look like a root without being one.",
+  "objectiveChild": "I can use Greek and Latin roots, prefixes and suffixes to work out a hard word's meaning, and check that meaning in the sentence.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Index cards",
+    "Scissors",
+    "Three markers in different colors",
+    "Paper",
+    "A pencil",
+    "A student dictionary",
+    "A large sheet of paper",
+    "A science or history book",
+    "A timer"
+  ],
+  "vocabulary": [
+    {"word": "root", "meaning": "The main part of a word that carries its core meaning, often from Greek or Latin, such as bell (war) or vert (turn)."},
+    {"word": "prefix", "meaning": "A word part added to the front of a root that changes its meaning, such as ante- (before) or anti- (against)."},
+    {"word": "suffix", "meaning": "A word part added to the end that often changes the word's job, such as -ify (to make) or -ist (one who)."},
+    {"word": "affix", "meaning": "A prefix or a suffix: any part fixed to the front or end of a root."},
+    {"word": "belligerent", "meaning": "Hostile and eager to fight or argue."},
+    {"word": "versatile", "meaning": "Able to do many different things well, or to be used in many ways."}
+  ],
+  "prerequisites": ["g7-l02-l01"],
+  "checks": [
+    {
+      "id": "g7-l02-l02-c1",
+      "prompt": "Say: 'Belligerent, bellicose, rebel and rebellion all share one Latin root. What is the root, and what does it mean? Now tell me what each word means.'",
+      "lookFor": "Bell, meaning war. Belligerent and bellicose both describe someone hostile and eager to fight; a rebel is a person who fights against the people in power; a rebellion is that fight, an uprising.",
+      "ifNotYet": "Write the four words in a column and have your child circle the same letters in each. Ask, 'What do all four have to do with fighting?' Then make one word web for vert or vers (turn) together.",
+      "standards": ["L.7.4.b"],
+      "milestone": "Secure: the root and its meaning, and at least three of the four words explained, with no hint."
+    },
+    {
+      "id": "g7-l02-l02-c2",
+      "prompt": "Say: 'Loqu means speak, e- means out, and -acious means full of. What does an eloquent speaker do? Is a loquacious person quiet or talkative?'",
+      "lookFor": "An eloquent speaker speaks out clearly and powerfully, in a way that moves or persuades people. A loquacious person is talkative, full of talk. Your child uses each part's meaning.",
+      "ifNotYet": "Split loquacious on paper and ask, 'Speak, full of. Put them together.' Then do the same with eloquent and with ventriloquist.",
+      "standards": ["L.7.4.b"],
+      "milestone": "Secure: both words explained from their parts, with no hint."
+    },
+    {
+      "id": "g7-l02-l02-c3",
+      "prompt": "Say: 'Vers means turn. Read this: The versatile actor played a villain, a hero and a talking tree in the same season. Does able to turn tell the whole meaning of versatile? What does the sentence add?'",
+      "lookFor": "Not quite. The parts give the core idea of turning; the sentence shows the actor turning from one very different role to another, so versatile means able to do many different things well. Your child explains that word parts give a guess that the sentence makes exact.",
+      "ifNotYet": "Ask, 'How many different kinds of roles did the actor play? What does that show about the actor?' Then look up versatile together and compare the dictionary meaning with the parts.",
+      "standards": ["L.7.4.b"],
+      "milestone": "Secure: a meaning that goes beyond the parts, with the sentence used as the check, with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-l02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Greek and Latin roots and affixes",
+        "instructions_parent": "Your child splits each word, names the meaning of each part, then writes the meaning of the whole word. For 10, have them check the meaning they built against the sentence.",
+        "items": [
+          {"type": "problem", "text": "In the myth, the gods were immortal, but the heroes who fought beside them were not. Mort means death and im- means not. What does immortal mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Gress means step. Pro- means forward and di- means aside. What does it mean to make progress? What does a speaker do when they digress?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Nadia won't ride the tiny elevator in her grandmother's building because of her claustrophobia. Phob means fear, and claustr means a closed-in place. What is claustrophobia?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Omni- means all, carn means meat and vor means eat. Is a lion an omnivore or a carnivore? Why?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Dem means people and -cracy means rule by. Auto- means self. What is a democracy? What is an autocracy?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "The new library wing is named for a philanthropist who paid for the whole building. Phil means love, anthrop means human and -ist means one who. What does a philanthropist do?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The night before tryouts, Ikenna confided in his older cousin that he was scared of missing every shot. Fid means trust and con- means with. What did Ikenna do when he confided in his cousin?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Sequ means follow. What is a consequence of skipping breakfast? What is a sequel?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Nym means name. Pseudo- means false and an- means without. What is a pseudonym? What is an anonymous letter?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Read: \"After the hike, Dad was so dejected that he barely spoke at dinner; he had dropped his new camera off the cliff.\" Ject means throw and de- means down. Build a meaning from the parts, then check it in the sentence. What does dejected really mean?", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Greek and Latin parts give a strong first guess. Find the root, add the prefix and suffix, then test the meaning in the sentence.", "show": {"text": "bell = war. vert or vers = turn. ject = throw. path = feeling. ante- = before. anti- = against. -cracy = rule by."}},
+      {
+        "type": "choose",
+        "say": "Bell means war. The belligerent customer shouted at the cashier and threatened to throw a chair. What does belligerent mean?",
+        "options": [{"text": "hostile and eager to fight"}, {"text": "loud and cheerful"}, {"text": "confused and lost"}],
+        "answer": 0,
+        "hints": ["What does the root bell mean?", "Shouting and threatening to throw a chair. Which meaning has war or fighting in it?"],
+        "praise": "Yes. The root bell, war, is inside belligerent."
+      },
+      {
+        "type": "choose",
+        "say": "Rebel comes from re-, meaning again, and bell, meaning war. In history books, what does a rebel do?",
+        "options": [{"text": "rings a bell to call people together"}, {"text": "fights against the people in power"}, {"text": "writes the laws for a country"}],
+        "answer": 1,
+        "hints": ["Is bell here the thing that rings, or the Latin root?", "Making war again against those in charge. Which choice is a kind of fighting?"],
+        "praise": "Right. A rebel rises up and fights against those in power."
+      },
+      {
+        "type": "sort",
+        "say": "Sort each word by its root: turn, throw or call.",
+        "bins": [{"text": "vert or vers (turn)"}, {"text": "ject (throw)"}, {"text": "voc or vok (call, voice)"}],
+        "items": [
+          {"text": "reverse", "bin": 0},
+          {"text": "divert", "bin": 0},
+          {"text": "introvert", "bin": 0},
+          {"text": "reject", "bin": 1},
+          {"text": "projectile", "bin": 1},
+          {"text": "interject", "bin": 1},
+          {"text": "provoke", "bin": 2},
+          {"text": "advocate", "bin": 2}
+        ],
+        "hints": ["Look for the root letters in each word: vert, vers, ject, voc or vok.", "Provoke has vok and advocate has voc. Which bin do they go in?"],
+        "praise": "Great sorting. You found the root inside each long word."
+      },
+      {
+        "type": "choose",
+        "say": "Ante- means before and anti- means against. The antebellum mansion was built in 1850, eleven years before the Civil War began. What does antebellum mean?",
+        "options": [{"text": "against war"}, {"text": "before the war"}, {"text": "after the war"}],
+        "answer": 1,
+        "hints": ["Look closely at the prefix. Is it ante- or anti-?", "Ante- means before. The house was built in 1850, and the war began in 1861. Which choice fits?"],
+        "praise": "Yes. You told apart two prefixes that look like twins."
+      },
+      {
+        "type": "choose",
+        "say": "A- means without and path means feeling. The club's apathy was clear: only 12 of its 300 members came to vote. What does apathy mean?",
+        "options": [{"text": "great excitement"}, {"text": "lack of interest or caring"}, {"text": "deep sadness"}],
+        "answer": 1,
+        "hints": ["Without feeling. What did most members feel about the vote?", "Only 12 of 300 came. Did most members care?"],
+        "praise": "Right. The parts and the sentence agree."
+      },
+      {
+        "type": "choose",
+        "say": "Which word does NOT contain the Greek root path, meaning feeling?",
+        "options": [{"text": "sympathy"}, {"text": "empathy"}, {"text": "pathway"}],
+        "answer": 2,
+        "hints": ["Try the meaning feeling in each word. Where does it make sense?", "Sympathy and empathy are about sharing feelings. What is a pathway?"],
+        "praise": "Yes. Pathway just means a trail. Letters can look like a root without being one."
+      },
+      {
+        "type": "choose",
+        "say": "Dem means people and -cracy means rule by. What is a democracy?",
+        "options": [{"text": "a government ruled by the people"}, {"text": "a government ruled by one king"}, {"text": "a group of people who study history"}],
+        "answer": 0,
+        "hints": ["Start with the suffix. -cracy means rule by whom?", "Rule by plus people. Which choice puts them together?"],
+        "praise": "Right. You built the meaning from the suffix and the root."
+      },
+      {
+        "type": "choose",
+        "say": "Omni- means all and vor means eat. A bear eats berries, fish, roots and insects. Why is a bear called an omnivore?",
+        "options": [{"text": "It eats only meat."}, {"text": "It eats only plants."}, {"text": "It eats all kinds of food, plants and animals."}],
+        "answer": 2,
+        "hints": ["What does omni- mean?", "Berries and roots are plants; fish and insects are animals. Which choice includes both?"],
+        "praise": "Yes. Eats all: an omnivore."
+      },
+      {"type": "done", "say": "You split long words into Greek and Latin parts and checked every meaning!", "offscreen": "Hunt for a word with anti- or ante- on a label or in a book. Your child splits it and explains what it means."}
+    ]
+  }
+}

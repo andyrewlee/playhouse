@@ -1,0 +1,140 @@
+{
+  "id": "g4-f01-l06",
+  "order": 6,
+  "title": "Reading aloud: prose and poetry",
+  "strand": "literacy",
+  "domain": "Foundations",
+  "standards": ["RF.4.4.b", "RF.4.4.a"],
+  "objective": "Your child reads a story and a poem aloud with accuracy, a good pace and expression, and gets smoother on each new reading. Your child reads in phrases, uses punctuation and line breaks to know when to pause and when to keep going, gives each character a voice that fits what they feel, and lets the poem's rhythm and mood come through. Your child times three readings of the story, charts the words read correctly in a minute, and tells what each text is about, so understanding grows along with smoothness.",
+  "objectiveChild": "I can read a story or a poem aloud so it sounds smooth and full of feeling, and get better each time I read it.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Copies of The Last Lap and The Thunderstorm, below",
+    "A timer or a phone set to timer mode",
+    "A pencil",
+    "Graph paper or plain paper for a reading chart",
+    "About 20 LEGO bricks, blocks or coins for stacking",
+    "Slips of paper and a cup",
+    "A recording app or voice recorder, if you have one",
+    "A wooden spoon for a pretend microphone"
+  ],
+  "vocabulary": [
+    {"word": "expression", "meaning": "Reading with feeling, so your voice shows what the words mean and how a character feels."},
+    {"word": "pace", "meaning": "How fast you read aloud. A good pace sounds like talking, not racing and not crawling."},
+    {"word": "phrasing", "meaning": "Reading groups of words that go together, like on the final curve, instead of one word at a time."},
+    {"word": "stanza", "meaning": "A group of lines in a poem, like a paragraph in a story."}
+  ],
+  "prerequisites": ["g4-f01-l05", "g3-f01-l07"],
+  "checks": [
+    {
+      "id": "g4-f01-l06-c1",
+      "prompt": "After two practice readings, your child reads The Last Lap aloud to you a third time. Listen for accuracy, pace and expression, and time the first minute.",
+      "lookFor": "Almost every word right, at a talking pace, in phrases. Dev's lines sound excited, Coach Dale's line sounds quiet and proud, and the race builds to the finish. The words correct in one minute are higher than on the first reading.",
+      "ifNotYet": "Use I read, we read, you read: read one paragraph aloud while your child follows, read it together, then your child reads it alone. Do one paragraph a day for about a week, and record the last reading so your child can hear the change.",
+      "standards": ["RF.4.4.b"],
+      "milestone": "Secure: smooth, accurate and expressive on the third reading, without a hint."
+    },
+    {
+      "id": "g4-f01-l06-c2",
+      "prompt": "Your child reads The Thunderstorm silently once, then aloud twice. Then ask: 'How does the feeling of the poem change from the first stanza to the last? How did your voice show that?'",
+      "lookFor": "Your child reads with the poem's rhythm, carries on where a sentence runs to the next line, makes CRACK sudden and loud, and slows down for the last lines. Your child says the poem goes from quiet and waiting, to loud and wild, to calm again as the storm moves away.",
+      "ifNotYet": "Read one stanza a day for a week: clap its rhythm together, draw an arrow at the end of each line where the sentence keeps going, then read it with the arrows. Afterward, ask how that stanza feels.",
+      "standards": ["RF.4.4.b", "RF.4.4.a"],
+      "milestone": "Secure: read with rhythm and expression, and the change in feeling explained with words from the poem."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-f01-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Reading aloud: prose and poetry",
+        "instructions_parent": "Have a timer and a pencil ready. Your child marks pauses and arrows right on the poem, reads aloud to you, and writes the words correct per minute for each timed reading.",
+        "items": [
+          {"type": "passage", "part": "The Last Lap"},
+          {"type": "info", "title": "The Thunderstorm", "text": "First comes a hush. The birds go still.\nThe sky turns gray, then green.\nA hot wind races down the hill\nand rattles every screen.\n\nThen CRACK! The thunder splits the air,\nand lightning draws a line\nof silver light from here to there\nacross the tallest pine.\n\nThe rain comes drumming on the roof,\nit hammers on the shed;\nthe dog, who claims he's thunder-proof,\nhides underneath my bed.\n\n\"When will it stop?\" I ask the night.\nThe clouds just grumble low,\nthen slowly, slowly, out of sight,\nthey mumble off and go."},
+          {"type": "oral", "text": "Read the first stanza of The Thunderstorm aloud. Draw a slash wherever you pause."},
+          {"type": "oral", "text": "Read the second stanza. Draw an arrow at the end of each line where the sentence keeps going."},
+          {"type": "oral", "text": "Read Dev's lines as he would say them."},
+          {"type": "oral", "text": "Ingrid is reading The Last Lap to her grandpa on a video call. Read Coach Dale's line the way she should."},
+          {"type": "oral", "text": "Tariq is five and scared of storms. Read the line \"When will it stop?\" I ask the night so it sounds like a real question."},
+          {"type": "problem", "text": "Read The Last Lap aloud while a grown-up times one minute. Write the words correct on the chart (Reading 4).", "answer": "box"},
+          {"type": "problem", "answer": "box", "text": "Reread The Last Lap, timed (Reading 5). Write the words correct."},
+          {"type": "problem", "text": "Reread it once more, timed (Reading 6). Which reading was best? Why?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What is The Last Lap mostly about? Tell it in two sentences.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "How does the feeling of The Thunderstorm change from the first stanza to the last?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A smooth reader reads the words right, at a good pace, with feeling. Every time you read a text again, it gets smoother.", "show": [{"text": "accuracy"}, {"text": "pace"}, {"text": "expression"}]},
+      {
+        "type": "choose",
+        "say": "Dev is standing on a bench, waving both arms. How should you read his line: Keep going, Priya! You can do it!",
+        "options": [{"text": "slow and sleepy"}, {"text": "loud and excited"}, {"text": "flat, like reading a list"}],
+        "answer": 1,
+        "hints": ["How would you feel if your sister was in a race and almost at the end?", "Look at the end marks. What do exclamation points tell your voice to do?"]
+      },
+      {
+        "type": "choose",
+        "say": "Coach Dale says: That last lap was the best running I've seen all year. The story says he said it quietly. How should your voice sound?",
+        "options": [{"text": "soft and proud"}, {"text": "a loud shout"}],
+        "answer": 0,
+        "hints": ["Which word in the story tells how Coach Dale said it?", "Quietly means not loud. Is he happy or upset about the race?"]
+      },
+      {
+        "type": "choose",
+        "say": "In The Thunderstorm, one line ends with the word line, with no comma or period, and the next line goes on: of silver light. What should you do at the end of that line?",
+        "options": [{"text": "Keep going, because the sentence continues."}, {"text": "Take a long stop at the end of every line."}],
+        "answer": 0,
+        "hints": ["Does the idea finish at line, or does it keep going?", "Read the two lines together: a line of silver light. Where does the sentence really end?"]
+      },
+      {
+        "type": "choose",
+        "say": "What is a good pace for reading aloud?",
+        "options": [{"text": "one word at a time, very slowly"}, {"text": "as fast as you can"}, {"text": "about as fast as you talk"}],
+        "answer": 2,
+        "hints": ["When you talk to a friend, do you stop after every word?", "When you talk, you don't race either. Which choice is not too slow and not too fast?"]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the reading habits.",
+        "bins": [{"text": "Helps reading aloud"}, {"text": "Gets in the way"}],
+        "items": [
+          {"text": "reading in phrases", "bin": 0},
+          {"text": "pausing at periods", "bin": 0},
+          {"text": "a voice for each character", "bin": 0},
+          {"text": "racing past commas", "bin": 1},
+          {"text": "the same voice for everything", "bin": 1},
+          {"text": "ignoring question marks", "bin": 1}
+        ],
+        "hints": ["For each habit, imagine a reader doing it. Would it sound like talking?", "Punctuation and phrases help your voice. Ignoring them makes reading bumpy or flat."]
+      },
+      {
+        "type": "choose",
+        "say": "Jordan read the same story three times. Jordan read 98 words right in one minute, then 112, then 121. What does that show?",
+        "options": [{"text": "The reading got slower each time."}, {"text": "The reading got smoother each time."}],
+        "answer": 1,
+        "hints": ["Are the numbers getting bigger or smaller?", "More words right in the same minute means the reading is faster and more accurate. Which choice says that?"]
+      },
+      {
+        "type": "choose",
+        "say": "In The Last Lap, why did Priya almost laugh in the middle of the race?",
+        "options": [{"text": "She tripped and fell on the track."}, {"text": "Her little brother was standing on a bench, yelling."}, {"text": "The race was already over."}],
+        "answer": 1,
+        "hints": ["Find the part where someone shouts from the bleachers.", "The story says Dev was supposed to be sitting down. What was he doing instead?"]
+      },
+      {
+        "type": "choose",
+        "say": "How should the words Then CRACK! sound in The Thunderstorm?",
+        "options": [{"text": "sudden and loud, like thunder"}, {"text": "soft and slow, like a lullaby"}],
+        "answer": 0,
+        "hints": ["What makes a crack sound in a storm?", "The word is in capital letters with an exclamation point. What do those tell your voice?"]
+      },
+      {"type": "done", "say": "You can read stories and poems aloud smoothly, with feeling! Now let's play away from the screen.", "offscreen": "Encore: choose a favorite page from any book. Practice it three times, then perform it for someone at home."}
+    ]
+  }
+}

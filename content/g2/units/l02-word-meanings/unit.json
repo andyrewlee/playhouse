@@ -1,0 +1,174 @@
+{
+  "id": "g2-l02",
+  "number": 51,
+  "title": "Word meanings",
+  "theme": "Clues in the sentence, prefixes, root words and word families, compound words, glossaries and dictionaries, words in real life, and shades of meaning.",
+  "lessons": ["g2-l02-l01", "g2-l02-l02", "g2-l02-l03", "g2-l02-l04", "g2-l02-l05", "g2-l02-l06", "g2-l02-l07"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g2-l02-check-01",
+      "prompt": "Say: 'The hallway was dim, so we turned on a lamp to see. What does dim mean? Which words helped you?'",
+      "lookFor": "Not bright, a little dark, with a clue from the sentence such as turned on a lamp to see.",
+      "ifNotYet": "Revisit g2-l02-l01. Play Made-up word riddles with two new sentences a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.2.4.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l02-l01"]
+    },
+    {
+      "id": "g2-l02-check-02",
+      "prompt": "Write teacher, painter and helpless on paper. Say: 'Circle the root word in each one. Then tell me what helpless means.'",
+      "lookFor": "teach, paint and help circled; helpless means without help.",
+      "ifNotYet": "Revisit g2-l02-l03. Play Word family folders for about a week, 5 minutes on most days, then redo this standard's items on a new day.",
+      "standards": ["L.2.4.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l02-l03"]
+    },
+    {
+      "id": "g2-l02-check-03",
+      "prompt": "Say: 'Name two foods that are crunchy and one food that is juicy.'",
+      "lookFor": "Two crunchy foods, such as carrots and crackers, and a juicy one, such as an orange or watermelon.",
+      "ifNotYet": "Revisit g2-l02-l06. Play Mystery taste at snack time for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.2.5.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l02-l06"]
+    },
+    {
+      "id": "g2-l02-check-04",
+      "prompt": "Say: 'What does unlock mean? What does repaint mean?'",
+      "lookFor": "Open a lock, the opposite of lock; paint again.",
+      "ifNotYet": "Revisit g2-l02-l02. Play Prefix Grab Bag for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.2.4.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l02-l02"]
+    },
+    {
+      "id": "g2-l02-check-05",
+      "prompt": "Say: 'What two words make up bookshelf? What is a bookshelf?'",
+      "lookFor": "book and shelf; a shelf for books.",
+      "ifNotYet": "Revisit g2-l02-l04. Play Compound match for about a week, saying the frame A ___ for ___ each time, then redo this standard's items on a new day.",
+      "standards": ["L.2.4.d"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l02-l04"]
+    },
+    {
+      "id": "g2-l02-check-06",
+      "prompt": "Mix up word cards for hurl, toss and throw. Say: 'Put these in order from the gentlest to the hardest, and show me each one with a soft ball.'",
+      "lookFor": "toss, throw, hurl, acted out from a gentle toss to a hard, far hurl.",
+      "ifNotYet": "Revisit g2-l02-l07. Play Act the word with one set a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.2.5.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l02-l07"]
+    },
+    {
+      "id": "g2-l02-check-07",
+      "prompt": "Open Busy Bees from lesson g2-l02-l05 to its glossary. Say: 'Find the word pollen and read me what it means.'",
+      "lookFor": "Your child finds pollen using ABC order and reads that it is a fine powder made by flowers, often yellow.",
+      "ifNotYet": "Revisit g2-l02-l05. Each day for about a week, look up one bold word in a nonfiction book's glossary together, then redo this standard's items on a new day.",
+      "standards": ["L.2.4.e"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l02-l05"]
+    },
+    {
+      "id": "g2-l02-check-08",
+      "prompt": "Say: 'Tell me about your breakfast in two sentences. Use a describing word and a word that tells how.'",
+      "lookFor": "A fitting describing word and an adverb, such as My toast was warm and crunchy. I ate it quickly.",
+      "ifNotYet": "Revisit g2-l02-l06 and g2-l02-l07. At one meal a day for about a week, each person describes their food with one describing word and one -ly word, then redo this standard's items on a new day.",
+      "standards": ["L.2.6"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l02-l06", "g2-l02-l07"]
+    },
+    {
+      "id": "g2-l02-check-09",
+      "prompt": "Say: 'After the long soccer game, I was ready to hit the hay. What does hit the hay mean? How do you know?'",
+      "lookFor": "Go to bed or go to sleep, with a clue such as after the long soccer game. Your child knows nobody really hits hay.",
+      "ifNotYet": "Revisit g2-l02-l01. Say one phrase a day in a sentence with a strong clue (a piece of cake, hit the hay, in hot water) for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.2.4.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l02-l01"]
+    },
+    {
+      "id": "g2-l02-check-10",
+      "prompt": "Say: 'We need additional chairs because more friends are coming. What does additional mean? What root word helped you?'",
+      "lookFor": "Extra or more, with the root add.",
+      "ifNotYet": "Revisit g2-l02-l03. Make a word web for one root a day (add, act, play) for about a week and use each family word in a sentence, then redo this standard's items on a new day.",
+      "standards": ["L.2.4.c"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l02-l03"]
+    },
+    {
+      "id": "g2-l02-check-11",
+      "prompt": "Say: 'The guide words on a dictionary page are fall and fish. Would farm be on that page? Would fly? How do you know?'",
+      "lookFor": "farm yes, because it comes between fall and fish; fly no, because fl comes after fi.",
+      "ifNotYet": "Revisit g2-l02-l05. Play Stopwatch word hunt with words that share a first letter for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.2.4.e"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l02-l05"]
+    },
+    {
+      "id": "g2-l02-check-12",
+      "prompt": "Say: 'Make a word that means not honest. Now make a word that means heat before.'",
+      "lookFor": "dishonest; preheat.",
+      "ifNotYet": "Revisit g2-l02-l02. Play Do it, undo it, redo it and build one prefix word a day from a meaning you say for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.2.4.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l02-l02"]
+    },
+    {
+      "id": "g2-l02-check-13",
+      "prompt": "Say: 'Join two words to make a word for a coat you wear in the rain. Now make a word for a ball made of snow.'",
+      "lookFor": "raincoat; snowball.",
+      "ifNotYet": "Revisit g2-l02-l04. Go on a compound word hunt around the house for about a week, splitting each word you find, then redo this standard's items on a new day.",
+      "standards": ["L.2.4.d"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l02-l04"]
+    },
+    {
+      "id": "g2-l02-check-14",
+      "prompt": "Say: 'Tell me something in our home that is smooth, and something outside that is prickly.'",
+      "lookFor": "Fitting answers, such as a mirror or a plate, and a pinecone, a cactus or a thorny bush.",
+      "ifNotYet": "Revisit g2-l02-l06. Do the Word walk with one word card a day for about a week, then redo this standard's items on a new day.",
+      "standards": ["L.2.5.a"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l02-l06"]
+    },
+    {
+      "id": "g2-l02-check-15",
+      "prompt": "Say: 'A tulip has a long, graceful stem. A stray puppy hasn't eaten in days. Which one is slender and which one is scrawny? How are the words different?'",
+      "lookFor": "The tulip stem is slender and the puppy is scrawny; slender sounds graceful and nice, scrawny means too thin and weak.",
+      "ifNotYet": "Revisit g2-l02-l07. Use the Word line on the wall with a new set each day for about a week, talking about how each word feels, then redo this standard's items on a new day.",
+      "standards": ["L.2.5.b"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l02-l07"]
+    },
+    {
+      "id": "g2-l02-check-16",
+      "prompt": "Read Saturday at the Market from lesson g2-l02-l06 aloud again. Say: 'Tell me about a food you love, using a describing word from the story.'",
+      "lookFor": "A story word (juicy, sticky, crunchy, tangy, chewy, spicy, fuzzy) used with its right meaning, such as Watermelon is so juicy that it drips on my shirt.",
+      "ifNotYet": "Revisit g2-l02-l06. After each read-aloud for about a week, pick one describing word and both use it the next day, then redo this standard's items on a new day.",
+      "standards": ["L.2.6"],
+      "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
+      "lessons": ["g2-l02-l06"]
+    },
+    {
+      "id": "g2-l02-check-m1",
+      "prompt": "Write unhelpful on paper. Say: 'What does unhelpful mean? Show me the prefix and the root word, and tell me how each one helped.'",
+      "lookFor": "Not helpful. Your child points to un (not) and the root help, and may name the ending ful.",
+      "ifNotYet": "Revisit g2-l02-l02 and g2-l02-l03. Each day for about a week, build one word with a prefix and a family word (unkind, replayed, unhelpful, repainted) and say what it means. Then try the mixed item again on a new day.",
+      "standards": ["L.2.4.b", "L.2.4.c"],
+      "lessons": ["g2-l02-l02", "g2-l02-l03"]
+    },
+    {
+      "id": "g2-l02-check-m2",
+      "prompt": "Say: 'Name a food that is chewy and a food that is crunchy. Then put these words in order, from a little wet to the wettest: soaking, damp, wet.'",
+      "lookFor": "A chewy food, such as a bagel or raisins, a crunchy food, such as popcorn, and damp, wet, soaking.",
+      "ifNotYet": "Revisit g2-l02-l06 and g2-l02-l07. Each day for about a week, describe one food with a real-life word and then line up three words for how it tastes or feels (cool, cold, freezing; warm, hot, scalding). Then try the mixed item again on a new day.",
+      "standards": ["L.2.5.a", "L.2.5.b"],
+      "lessons": ["g2-l02-l06", "g2-l02-l07"]
+    }
+  ]
+}

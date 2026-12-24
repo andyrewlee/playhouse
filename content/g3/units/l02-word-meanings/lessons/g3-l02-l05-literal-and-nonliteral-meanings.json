@@ -1,0 +1,146 @@
+{
+  "id": "g3-l02-l05",
+  "order": 5,
+  "title": "Literal and nonliteral meanings",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.3.5.a"],
+  "objective": "Your child tells the literal meaning of a word or phrase (exactly what the words say) from its nonliteral meaning (what it means as people use it), such as took steps to cross the room and took steps to stop the leak. They use the sentence around a word or phrase to decide which meaning is meant and explain both meanings in their own words.",
+  "objectiveChild": "I can tell when words mean exactly what they say and when they mean something else, and use the sentence to decide.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Index cards",
+    "A marker",
+    "A sticky note",
+    "A slice of bread or a cookie",
+    "Paper folded in half for drawing",
+    "Crayons or colored pencils",
+    "Two highlighters in different colors",
+    "A timer"
+  ],
+  "vocabulary": [
+    {"word": "literal", "meaning": "Meaning exactly what the words say."},
+    {"word": "nonliteral", "meaning": "Meaning something different from what the words say, the way people use them."},
+    {"word": "take steps", "meaning": "Literal: to walk by moving your feet. Nonliteral: to do things to make something happen or to fix a problem."},
+    {"word": "under the weather", "meaning": "Feeling a little sick."},
+    {"word": "context", "meaning": "The words and sentences around a word or phrase that help you know what it means."}
+  ],
+  "prerequisites": ["g3-l02-l04", "g3-r01-l04"],
+  "checks": [
+    {
+      "id": "g3-l02-l05-c1",
+      "prompt": "Say: 'The baby took three steps and sat down. The town took steps to make the park safer. In which sentence is took steps literal? What does it mean in the other one?'",
+      "lookFor": "Literal in the baby sentence (real steps with feet). In the town sentence it is nonliteral: the town did things to make the park safer, such as adding lights or a fence.",
+      "ifNotYet": "Act out the literal meaning with real steps, then ask, 'Did the town walk? So what did the town really do?' Draw both meanings on a folded paper for a few phrases.",
+      "standards": ["L.3.5.a"],
+      "milestone": "Secure: tells which is literal and explains the nonliteral meaning, with no hint."
+    },
+    {
+      "id": "g3-l02-l05-c2",
+      "prompt": "Say: 'Mom felt under the weather, so she stayed in bed with a cup of tea. What does under the weather mean? How do you know it's not literal?'",
+      "lookFor": "Feeling a little sick, with a clue such as stayed in bed with tea; everyone is always under the weather in the literal sense, so that can't be the meaning.",
+      "ifNotYet": "Ask, 'Why would someone stay in bed with tea? So how is Mom feeling?' Practice one phrase a day in a sentence with a strong clue.",
+      "standards": ["L.3.5.a"],
+      "milestone": "Secure: the meaning and a clue from the sentence, with no hint."
+    },
+    {
+      "id": "g3-l02-l05-c3",
+      "prompt": "Say: 'The knife is sharp. Lena has a sharp mind. What does sharp mean in each sentence?'",
+      "lookFor": "Literal: the knife has a thin edge that can cut. Nonliteral: Lena is smart and quick to understand.",
+      "ifNotYet": "Show something with a sharp edge or point (carefully) and talk about the literal meaning. Then ask, 'Can a mind cut things? What could sharp mean about thinking?'",
+      "standards": ["L.3.5.a"],
+      "milestone": "Secure: both meanings explained, with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-l02-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Literal and nonliteral meanings",
+        "instructions_parent": "Read each sentence aloud if that helps. For 1 to 8, your child circles literal or nonliteral and tells you what the phrase means. For 9 and 10 they write on the lines.",
+        "items": [
+          {"type": "choice", "text": "The cat took small steps across the icy porch.", "choices": ["literal", "nonliteral"]},
+          {"type": "choice", "text": "Yusuf's family took steps to save money, like cooking at home more.", "choices": ["literal", "nonliteral"]},
+          {"type": "choice", "text": "The sun is so bright that I need sunglasses.", "choices": ["literal", "nonliteral"]},
+          {"type": "choice", "text": "Freya had a bright idea: we could use a laundry basket as a boat.", "choices": ["literal", "nonliteral"]},
+          {"type": "choice", "text": "Hold your horses! Let me tie my shoes first.", "choices": ["literal", "nonliteral"]},
+          {"type": "choice", "text": "At the farm, Arjun's uncle holds the horses while the vet checks their teeth.", "choices": ["literal", "nonliteral"]},
+          {"type": "choice", "text": "I'm feeling under the weather, so I'll skip soccer today.", "choices": ["literal", "nonliteral"]},
+          {"type": "choice", "text": "Please keep an eye on the cookies so they don't burn.", "choices": ["literal", "nonliteral"]},
+          {"type": "problem", "text": "Write a sentence that uses heavy in a literal way and a sentence that uses it in a nonliteral way.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Choose one phrase from this lesson and explain why people might say it instead of saying the meaning plainly.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Literal means exactly what the words say. Nonliteral means something else, the way people use the words. The sentence tells you which one.", "show": {"text": "Literal: The baby took steps. Nonliteral: The town took steps to fix the road."}},
+      {
+        "type": "choose",
+        "say": "Our school took steps to save water, like fixing the drippy faucets. What does took steps mean here?",
+        "options": [{"text": "walked across the room"}, {"text": "did things to make something happen"}, {"text": "climbed the stairs"}],
+        "answer": 1,
+        "hints": ["Can a school walk?", "Fixing drippy faucets is something the school did. What did the school do to save water?"],
+        "praise": "Yes. Here took steps is nonliteral. It means the school did things to save water."
+      },
+      {
+        "type": "sort",
+        "say": "Is the phrase literal or nonliteral in each sentence? Sort them.",
+        "bins": [{"text": "Literal"}, {"text": "Nonliteral"}],
+        "items": [
+          {"text": "Please lend a hand with the groceries.", "bin": 1},
+          {"text": "I washed my hands before dinner.", "bin": 0},
+          {"text": "Keep an eye on your little brother.", "bin": 1},
+          {"text": "The cat has one green eye and one blue eye.", "bin": 0},
+          {"text": "I have to hit the books tonight for my test.", "bin": 1}
+        ],
+        "hints": ["For each sentence ask: could this happen exactly as the words say?", "Can you really put your eye on your brother, or hit books to study?"],
+        "praise": "Nice sorting. You can tell what is exact and what people really mean."
+      },
+      {
+        "type": "choose",
+        "say": "Lena is a bright student who always has good ideas. What does bright mean here?",
+        "options": [{"text": "giving off a lot of light"}, {"text": "wearing shiny clothes"}, {"text": "smart"}],
+        "answer": 2,
+        "hints": ["Does Lena glow like a lamp?", "The sentence says she always has good ideas. What kind of student has good ideas?"],
+        "praise": "Right. Bright can mean full of light, or, about a person's thinking, smart."
+      },
+      {
+        "type": "choose",
+        "say": "My neighbor gave me a cold look when my ball landed in her garden. What does cold mean here?",
+        "options": [{"text": "unfriendly"}, {"text": "freezing"}, {"text": "wet"}],
+        "answer": 0,
+        "hints": ["Can a look have a temperature?", "The ball landed in her garden. Was the neighbor happy or upset?"],
+        "praise": "Yes. A cold look is an unfriendly look."
+      },
+      {
+        "type": "choose",
+        "say": "Dad was under the weather, so he stayed home and rested. What does under the weather mean?",
+        "options": [{"text": "feeling a little sick"}, {"text": "standing in the rain"}, {"text": "feeling very happy"}],
+        "answer": 0,
+        "hints": ["Why would someone stay home and rest?", "We are all under the sky and the weather every day. So the phrase must mean something else. What?"],
+        "praise": "Right. The context told you Dad felt sick."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence uses sharp in its literal way?",
+        "options": [{"text": "Owls have sharp eyesight."}, {"text": "The pencil has a sharp point."}, {"text": "Grandma has a sharp memory."}],
+        "answer": 1,
+        "hints": ["Literal sharp means having a thin edge or point that can cut or poke.", "Which one has a real point?"],
+        "praise": "Yes. A pencil point is really sharp. The others mean very good or quick."
+      },
+      {
+        "type": "choose",
+        "say": "Sam got cold feet and didn't jump off the high diving board. What does got cold feet mean?",
+        "options": [{"text": "his feet were chilly"}, {"text": "he forgot his socks"}, {"text": "he got scared and changed his mind"}],
+        "answer": 2,
+        "hints": ["What didn't Sam do?", "If you decide not to jump at the last minute, how are you feeling?"],
+        "praise": "Right. Cold feet means feeling too nervous to do something you planned."
+      },
+      {"type": "done", "say": "You told literal and nonliteral meanings apart!", "offscreen": "Fold a paper in half. Draw the literal meaning of a phrase like lend a hand on one side and what it really means on the other."}
+    ]
+  }
+}

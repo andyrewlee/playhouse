@@ -1,0 +1,176 @@
+{
+  "id": "g8-w03-l03",
+  "order": 3,
+  "title": "How modern stories make old myths new",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.8.9.a"],
+  "objective": "Your child reads a Greek myth and a modern story that draws on it, and writes an analysis that uses evidence from both. They identify the themes, the pattern of events and the character types the modern story borrows, then explain how the author makes the old material new by changing the setting, the characters, the ending or what the story seems to say.",
+  "objectiveChild": "I can write an analysis, with evidence from both texts, of how a modern story borrows from a myth and makes it new.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The myth Arachne and Athena and the story Threads in this lesson, copied or printed in large type",
+    "A sheet of paper cut into eight strips",
+    "A sheet of paper for a borrowed and new chart",
+    "Highlighters in two colors",
+    "Index cards",
+    "Lined paper",
+    "A pencil",
+    "A timer",
+    "A book of myths, fairy tales or folktales from the library or your shelves"
+  ],
+  "vocabulary": [
+    {"word": "myth", "meaning": "A traditional story, often about gods or heroes, that a culture told to explain the world or teach a lesson."},
+    {"word": "theme", "meaning": "A big idea about life that a story explores, such as the danger of pride or the cost of telling the truth."},
+    {"word": "pattern of events", "meaning": "The shape of a plot that can be reused, such as a boast, a warning ignored, a contest and a punishment."},
+    {"word": "character type", "meaning": "A kind of character that shows up again and again in stories, such as the proud and gifted young person or the wise figure in disguise."},
+    {"word": "allusion", "meaning": "A short reference to a well-known story, person or event that the reader is expected to recognize."},
+    {"word": "render new", "meaning": "To retell old material in a fresh way, by changing its setting, characters, ending or meaning."},
+    {"word": "hubris", "meaning": "Extreme pride that leads someone to challenge a power far greater than they are."}
+  ],
+  "prerequisites": ["g8-w03-l02", "g7-w03-l03"],
+  "checks": [
+    {
+      "id": "g8-w03-l03-c1",
+      "prompt": "Say: 'Tell me three things the story Threads borrows from the myth: one theme, one part of the pattern of events and one character type. Give a quotation or detail from each text for every one.'",
+      "lookFor": "A theme such as the danger of pride, or the cost of telling the truth to someone powerful, with evidence from both (Arachne's boast and Mira saying she could beat Helen Varga with her eyes closed); an event such as the warning from someone in disguise (the old woman with a staff, and the woman with paint on her jacket at the hardware store) or the contest between an ordinary person and a powerful judge; and a character type such as the proud, gifted young artist or the powerful figure in disguise, each with a detail from both texts.",
+      "ifNotYet": "Use the borrowed and new chart. Read one paragraph of the myth, then ask 'Does anything like this happen in Threads? Show me where.' Fill one row at a time.",
+      "standards": ["W.8.9.a"],
+      "milestone": "Identifies themes, patterns of events and character types a modern work draws from a myth, with evidence from both texts."
+    },
+    {
+      "id": "g8-w03-l03-c2",
+      "prompt": "Say: 'Write a paragraph that analyzes how Threads makes the myth of Arachne new. Start with a claim, use evidence from both texts, and explain why the author might have made at least one change.'",
+      "lookFor": "A claim about how the story renders the myth new, such as 'Threads keeps the myth's warning about pride but turns Arachne's punishment into Mira's choice'; evidence from both texts, quoted or closely described; at least two changes (a modern city and a mural contest, a human judge instead of a goddess, no magic, the spider as a symbol Mira paints rather than a punishment, a web of people sharing the mural, a judge who quietly admits there was no flaw); and a reason for a change, such as showing that speaking the truth can connect a community, or that powerful people can be wrong.",
+      "ifNotYet": "Give the paragraph frame: 'Threads borrows ___ from the myth of Arachne. In the myth, ___. In Threads, ___. The biggest change is ___. The author may have changed this because ___.' Fill it in together, one sentence at a time, finding the evidence first.",
+      "standards": ["W.8.9.a"],
+      "milestone": "Writes an analysis, supported by evidence from both texts, of how a modern work renders traditional material new."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-w03-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How modern stories make old myths new",
+        "instructions_parent": "Reread the myth and the story together. Then your child answers each item in writing on the page. For item 7, have the book of myths, fairy tales or folktales you found at hand.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Name the character type that Arachne and Mira share, and give one detail from each text that shows it.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What does the old woman's advice in the myth have in common with \"Talent is a gift. Pride is a bill that comes later\"? How are they different?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Athena weaves scenes of punished mortals in the corners of her tapestry. What does Varga put in the corners of her design? Why might the author include this echo?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Oluwaseun says Threads just copies the myth into a city. Name two things the author of Threads changed about the setting, and explain what each change adds.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Lucía says Mira's boast at the hardware store and her mural are both just pride. Is Lucía right? Explain the difference between pride and courage using evidence from Threads.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Here is the start of a modern scene: \"Every morning, Jaden checked how many people had liked his photos. One night he spent three hours editing a single selfie, staring at the face on the screen until it went dark.\" Which Greek myth does it borrow from? (Hint: a young man who falls in love with a reflection of himself in a pool.) What is borrowed, and what is new?", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Choose a myth, fairy tale or folktale from the book you found. Write three sentences describing how a modern story could borrow its pattern of events but change the ending.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Think of a movie or book you know that borrows from an old story. Write a paragraph that analyzes what it borrowed and how it made the material new, with at least one specific detail from each.", "answer": "lines", "lines": 5}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read the myth Arachne and Athena and the story Threads together before this game. Your child picks the event the story borrows, sorts details into borrowed and new, picks a theme both texts share, orders the story's events, explains why the author changed the ending and picks the strongest claim for an analysis.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Modern stories often borrow from myths: a theme, a pattern of events or a type of character. Then they make it new. Your job is to show both, with evidence.",
+        "show": {"text": "What did it borrow? What did it make new? Why?"}
+      },
+      {
+        "type": "choose",
+        "say": "Which event from the myth does Threads borrow?",
+        "options": [
+          {"text": "A goddess turns a young woman into a spider."},
+          {"text": "A powerful figure in disguise warns the proud young artist to be humble, and the warning is ignored."},
+          {"text": "The young artist wins a gold medal and a trip to Olympus."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Think about the woman Mira meets at the hardware store. Who is she really, and what does she tell Mira?",
+          "No one turns into a spider in Threads, and no one goes to Olympus. Which event happens in both texts?"
+        ],
+        "praise": "Yes. In both texts the warning comes from someone in disguise, and the young artist laughs it off."
+      },
+      {
+        "type": "sort",
+        "say": "Sort each detail of Threads: borrowed from the myth, or made new?",
+        "bins": [{"text": "Borrowed from the myth"}, {"text": "Made new"}],
+        "items": [
+          {"text": "A gifted young artist boasts that she is better than a famous master.", "bin": 0},
+          {"text": "The contest is for a mural on a wall in a modern city.", "bin": 1},
+          {"text": "The artist's design shows the powerful in an unflattering light.", "bin": 0},
+          {"text": "No one can find a flaw in the artist's work.", "bin": 0},
+          {"text": "Mira chooses to paint a spider and her design spreads from person to person.", "bin": 1},
+          {"text": "The judge leaves a note admitting there was no flaw.", "bin": 1}
+        ],
+        "hints": [
+          "Check each detail against the myth. Does something like it happen to Arachne?",
+          "The boast, the work that shows the powerful badly and the flawless work all come from the myth. A mural in a city, a spider Mira chooses and a note from the judge are new."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which theme do the myth and the story share?",
+        "options": [
+          {"text": "Spiders are dangerous."},
+          {"text": "Showing a hard truth to someone powerful takes courage and can cost you."},
+          {"text": "Art contests are always fair."}
+        ],
+        "answer": 1,
+        "hints": [
+          "A theme is a big idea about life, not a fact about animals or contests.",
+          "Both Arachne and Mira make work that shows a truth the powerful don't want shown. What happens to each of them?"
+        ],
+        "praise": "Right. Both texts explore the courage and the cost of telling the truth to power."
+      },
+      {
+        "type": "order",
+        "say": "Put the events of Threads in order. Notice how closely they follow the myth.",
+        "items": [
+          {"text": "Mira boasts that she could beat Helen Varga with her eyes closed."},
+          {"text": "A woman in a paint-spattered jacket warns her to be careful."},
+          {"text": "The woman turns out to be the judge, Helen Varga."},
+          {"text": "Mira's design shows the city's broken promises, and Varga sets it aside."},
+          {"text": "Mira paints the design on her uncle's laundromat with a spider in the corner."},
+          {"text": "Varga leaves a note that says she found no flaw."}
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In the myth, Arachne is punished. In Threads, Mira's spider spreads into a web of people sharing the mural. Why might the author have made that change?",
+        "options": [
+          {"text": "To show that, today, speaking a hard truth can connect a whole community instead of only bringing punishment."},
+          {"text": "Because the author forgot how the myth ends."},
+          {"text": "Because spiders are popular."}
+        ],
+        "answer": 0,
+        "hints": [
+          "An author changes an ending on purpose, to say something new. What does the new ending suggest about truth-telling?",
+          "Look at the last paragraph of Threads. Who is sharing the mural, and what does the web stand for?"
+        ],
+        "praise": "Yes. The change turns a warning about pride into a story about courage and community."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is the strongest claim for an analysis of the two texts?",
+        "options": [
+          {"text": "Threads is a story about a girl named Mira who likes art."},
+          {"text": "The myth of Arachne is very old."},
+          {"text": "Threads borrows the myth's pattern of a boast, a disguised warning and a contest, but it turns Arachne's punishment into Mira's choice to keep telling the truth."}
+        ],
+        "answer": 2,
+        "hints": [
+          "A claim for an analysis says what the modern text borrows and how it makes it new.",
+          "Two choices are facts about one text. Which one connects both texts and makes an argument?"
+        ],
+        "praise": "Exactly. It names what was borrowed, what changed, and it can be proved with evidence."
+      },
+      {
+        "type": "done",
+        "say": "You traced a myth into a modern story and showed how it was made new!",
+        "offscreen": "Next time you watch a movie or read a book, ask a grown-up which old story it might be borrowing from."
+      }
+    ]
+  }
+}

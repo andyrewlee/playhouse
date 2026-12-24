@@ -1,0 +1,209 @@
+{
+  "id": "k3-r06-l01",
+  "order": 1,
+  "title": "Telling a story in order",
+  "strand": "literacy",
+  "domain": "Reading, Writing, Speaking and Language",
+  "week": 20,
+  "standards": ["W.K.3", "SL.K.4", "PK.CS"],
+  "objective": "Your child chooses one small, true moment from their own life (a sled ride, losing a tooth, baking with Grandpa) and tells it out loud in order using a 'story hand': first, next, then, last, and how they felt. When you prompt, they add a detail (what they saw, heard or said). This oral story is the one they will draw, write and revise through the rest of the unit.",
+  "objectiveChild": "I can tell a true story about me in order and say how I felt.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "A paper bag with three objects from a small moment of your own week",
+    "3 or 4 phone photos of your child's recent small moments",
+    "Plain paper for tracing your child's hand",
+    "Crayons and a pencil",
+    "Sticky notes",
+    "A folder to keep your child's story work in for the whole unit",
+    "Story map and retelling finger-cue cards",
+    "9 index cards for the Mixed-Up Morning game",
+    "Optional: The Snowy Day by Ezra Jack Keats or Ralph Tells a Story by Abby Hanlon (library)"
+  ],
+  "manipulatives": ["k3-pr-story-map", "k3-pr-writing-frames"],
+  "vocabulary": [
+    {"word": "story", "meaning": "Telling what happened, in order."},
+    {"word": "small moment", "meaning": "One short time in your life, like one ride down a hill."},
+    {"word": "order", "meaning": "What comes first, next and last."},
+    {"word": "feeling", "meaning": "How you felt inside: happy, scared, proud, silly."}
+  ],
+  "checks": [
+    {
+      "id": "k3-r06-l01-c1",
+      "prompt": "'What happened first in The Big Snow Hill?'",
+      "lookFor": "The storyteller put on snow clothes (got dressed).",
+      "ifNotYet": "Retell short, familiar events each day for a few days (getting ready for bed, making a sandwich) using the story hand. Then try your child's story again.",
+      "standards": ["W.K.3", "SL.K.4", "PK.CS"],
+      "milestone": "3 of 4 correct, including telling their own story in order."
+    },
+    {
+      "id": "k3-r06-l01-c2",
+      "prompt": "'What happened last?'",
+      "lookFor": "They walked home and had hot cocoa.",
+      "ifNotYet": "Retell short, familiar events each day for a few days (getting ready for bed, making a sandwich) using the story hand. Then try your child's story again.",
+      "standards": ["W.K.3", "SL.K.4", "PK.CS"],
+      "milestone": "3 of 4 correct, including telling their own story in order."
+    },
+    {
+      "id": "k3-r06-l01-c3",
+      "prompt": "'Tell me your story on your fingers.'",
+      "lookFor": "At least 3 events of their own small moment, in order.",
+      "ifNotYet": "Retell short, familiar events each day for a few days (getting ready for bed, making a sandwich) using the story hand. Then try your child's story again.",
+      "standards": ["W.K.3", "SL.K.4", "PK.CS"],
+      "milestone": "3 of 4 correct, including telling their own story in order."
+    },
+    {
+      "id": "k3-r06-l01-c4",
+      "prompt": "'How did you feel?'",
+      "lookFor": "Names a feeling that fits your child's story.",
+      "ifNotYet": "Retell short, familiar events each day for a few days (getting ready for bed, making a sandwich) using the story hand. Then try your child's story again.",
+      "standards": ["W.K.3", "SL.K.4", "PK.CS"],
+      "milestone": "3 of 4 correct, including telling their own story in order."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-r06-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Stories Only I Can Tell",
+        "instructions_parent": "Read each item aloud. For the first three, your child circles a picture. For the idea boxes, they draw two small moments from their life; write a word or two under each as they tell you. Keep this page in their story folder.",
+        "items": [
+          {
+            "type": "circle-picture",
+            "prompt": "In The Big Snow Hill, what happened FIRST? Circle it.",
+            "pictures": ["jacket", "sled", "mug"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "What happened LAST? Circle it.",
+            "pictures": ["sled", "jacket", "mug"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "How did the storyteller feel at the end?",
+            "pictures": ["happy", "sad", "angry"]
+          },
+          {
+            "type": "draw-box",
+            "prompt": "Story idea 1: draw a small moment from your life.",
+            "lines": 1
+          },
+          {"type": "draw-box", "prompt": "Story idea 2: draw another small moment.", "lines": 1}
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-story-map", "k3-pr-writing-frames"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "order",
+        "say": "Put the story in order. What happened first?",
+        "items": [
+          {"picture": "jacket", "text": "Put on snow clothes."},
+          {"picture": "sled", "text": "Ride the sled down the hill."},
+          {"picture": "mug", "text": "Drink hot cocoa."}
+        ],
+        "hints": [
+          "What do you do before you go outside in the snow?",
+          "What do you do last, when you come back in?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the story in order. What happened first?",
+        "items": [
+          {"picture": "toothbrush", "text": "Put toothpaste on the brush."},
+          {"picture": "teeth", "text": "Brush your teeth."},
+          {"picture": "happy", "text": "Smile at the mirror."}
+        ],
+        "hints": [
+          "What do you do before you go outside in the snow?",
+          "What do you do last, when you come back in?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the story in order. What happened first?",
+        "items": [
+          {"picture": "seed", "text": "Plant a seed."},
+          {"picture": "water", "text": "Water it every day."},
+          {"picture": "plant", "text": "A little plant grows."},
+          {"picture": "flower", "text": "A flower blooms."}
+        ],
+        "hints": [
+          "What do you do before you go outside in the snow?",
+          "What do you do last, when you come back in?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen. How did they feel? Tap the face. At the end of The Big Snow Hill, how did the storyteller feel?",
+        "options": [{"picture": "happy"}, {"picture": "sad"}, {"picture": "angry"}],
+        "answer": 0,
+        "hints": [
+          "Think about the end of the story. What were they doing?",
+          "Show me that face. Does it match?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mia's ice cream fell on the ground. How did Mia feel?",
+        "options": [{"picture": "happy"}, {"picture": "sad"}, {"picture": "sleepy"}],
+        "answer": 1,
+        "hints": [
+          "Think about the end of the story. What were they doing?",
+          "Show me that face. Does it match?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Jack stayed up very late. How did Jack feel in the morning?",
+        "options": [{"picture": "sleepy"}, {"picture": "angry"}, {"picture": "happy"}],
+        "answer": 0,
+        "hints": [
+          "Think about the end of the story. What were they doing?",
+          "Show me that face. Does it match?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Someone knocked over Ava's block tower on purpose. How did Ava feel?",
+        "options": [{"picture": "happy"}, {"picture": "angry"}, {"picture": "sleepy"}],
+        "answer": 1,
+        "hints": [
+          "Think about the end of the story. What were they doing?",
+          "Show me that face. Does it match?"
+        ]
+      },
+      {
+        "type": "say-aloud",
+        "say": "Tell a true story: first, next, last, and how you felt. Tell a story about a time you played outside."
+      },
+      {"type": "say-aloud", "say": "Tell a story about a time you were brave."},
+      {"type": "say-aloud", "say": "Tell a story about a time something made you laugh."},
+      {
+        "type": "debug",
+        "say": "Teddy told his snow day story, step by step. One step does not belong. Tap it.",
+        "steps": [
+          {"picture": "sock", "name": "First, I put on warm socks."},
+          {"picture": "boot", "name": "Next, I put on my boots."},
+          {"picture": "swim", "name": "Then, I jumped in the pool."},
+          {"picture": "sled", "name": "Last, I rode my sled down the hill."}
+        ],
+        "wrong": 2,
+        "fix": {"picture": "jacket", "name": "Then, I put on my puffy coat."},
+        "hints": [
+          "Is there a pool on a snowy day?",
+          "What else do you put on before you go out in the snow?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Story hand: Trace your child's hand. Write 'first' on the thumb, 'next' on the pointer, 'then' on the middle finger, 'last' on the ring finger, and draw a heart on the palm for 'how I felt'. They use it to tell stories all unit."
+      }
+    ]
+  }
+}

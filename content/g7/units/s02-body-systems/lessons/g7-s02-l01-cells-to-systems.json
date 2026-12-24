@@ -1,0 +1,135 @@
+{
+  "id": "g7-s02-l01",
+  "order": 1,
+  "title": "Cells to systems",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-LS1-3"],
+  "objective": "Your child takes apart a chicken wing, finds several tissues and tests what muscle and tendon do. They explain the levels of cell, tissue, organ and system, and argue from evidence that a simple movement takes several systems.",
+  "objectiveChild": "I can explain how cells make tissues, organs and systems, and show with evidence that systems work together.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "One raw whole chicken wing (or card, string and a paper fastener for the no-meat version)",
+    "A cutting board, small sharp scissors for the grown-up and two toothpicks",
+    "Paper towels, gloves if you have them, and hot soapy water",
+    "16 cards or slips of paper",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "tissue", "meaning": "A group of the same kind of cells doing one job." },
+    { "word": "organ", "meaning": "Several tissues that work together at a bigger job, such as the heart." },
+    { "word": "organ system", "meaning": "Organs that share a job, such as the heart and blood vessels." },
+    { "word": "organism", "meaning": "One whole living thing." },
+    { "word": "tendon", "meaning": "A tough cord that ties muscle to bone." },
+    { "word": "cartilage", "meaning": "Smooth, bendy tissue that covers the ends of bones and shapes the ears and nose." }
+  ],
+  "prerequisites": ["g7-s01-l04"],
+  "checks": [
+    {
+      "id": "g7-s02-l01-c1",
+      "prompt": "Say: 'Go from one cell to a whole person in five steps, using your heart as the example.'",
+      "lookFor": "A muscle cell; muscle tissue; the heart, made of muscle, nerves and other tissues; the heart and blood vessels as a system; the whole person.",
+      "ifNotYet": "Draw the five-rung ladder and fill it in for the elbow from the wing. The next day do it for the eye or the stomach.",
+      "standards": ["MS-LS1-3"],
+      "milestone": "Argues with evidence that the body is a system of smaller systems."
+    },
+    {
+      "id": "g7-s02-l01-c2",
+      "prompt": "Say: 'I say your arm moves because of your muscles, and nothing else is needed. Argue with me. Use what you saw in the wing.'",
+      "lookFor": "The tendon has to pass the pull to the bone (cutting it stopped the movement), the bone and joint have to be there, nerves send the signal, and blood brings food and oxygen.",
+      "ifNotYet": "Bend and straighten an arm slowly together. For each thing your child names, ask 'What if that part were missing?'",
+      "standards": ["MS-LS1-3"],
+      "milestone": "Argues with evidence that the body is a system of smaller systems."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-s02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Cells to systems",
+        "instructions_parent": "Clear away the ladder and the table first. In 7 and 8, look for what one system gives another.",
+        "items": [
+          { "type": "problem", "text": "Put these in order from smallest to largest: organ, cell, organism, tissue, organ system.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "What is the difference between a tissue and an organ?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "In the wing, what did the tendon do? What evidence did you see?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Muscles can only pull. So how can you both bend and straighten your elbow? Draw it.", "answer": "space", "space": 1.9 },
+          { "type": "problem", "text": "Is the stomach a cell, a tissue, an organ or a system? It has muscle, a lining that makes acid, nerves and blood vessels. Explain your choice.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Ravi says, \"Bones are dead, so they aren't made of cells.\" Give him one piece of evidence that he's wrong.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name three organ systems you use when you eat an apple, and say how one of them helps another.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A person's muscles are healthy, but a disease stops the signals from their nerves. What will happen to the muscles, and why does this show that the body is a system of systems?", "answer": "lines", "lines": 4 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Your body is built in levels. Each one is made from the one below.", "show": [{ "text": "cell" }, { "text": "tissue" }, { "text": "organ" }, { "text": "system" }] },
+      {
+        "type": "order",
+        "say": "Put these in order, smallest first.",
+        "items": [{ "text": "a muscle cell" }, { "text": "muscle tissue" }, { "text": "the heart" }, { "text": "heart and blood vessels" }, { "text": "a whole person" }],
+        "hints": ["Which one is made of all the others?", "Many cells make a tissue. Several tissues make an organ."]
+      },
+      {
+        "type": "choose",
+        "say": "Why is skin called an organ?",
+        "options": [
+          { "text": "Because it is on the outside" },
+          { "text": "Because it is made of one kind of cell" },
+          { "text": "Because several tissues in it work together" }
+        ],
+        "answer": 2,
+        "hints": ["What did you find in and under the skin of the wing?", "One kind of cell would make it a tissue. How many kinds of job does skin do?"]
+      },
+      {
+        "type": "sort",
+        "say": "Is it a tissue or an organ?",
+        "bins": [{ "text": "Tissue" }, { "text": "Organ" }],
+        "items": [
+          { "text": "fat", "bin": 0 },
+          { "text": "the stomach", "bin": 1 },
+          { "text": "cartilage", "bin": 0 },
+          { "text": "an eye", "bin": 1 },
+          { "text": "a lung", "bin": 1 }
+        ],
+        "hints": ["Is it one kind of material, or several working together?", "An eye has a lens, nerves, muscle and more. Fat is mostly one kind of cell."]
+      },
+      {
+        "type": "choose",
+        "say": "You cut the tendon in a wing, then pull the muscle. What happens?",
+        "options": [
+          { "text": "The bone doesn't move, because nothing passes on the pull" },
+          { "text": "The bone moves farther than before" },
+          { "text": "The muscle can't be pulled any more" }
+        ],
+        "answer": 0,
+        "hints": ["What was the tendon tied to at each end?", "Think of a bike with the chain taken off."]
+      },
+      {
+        "type": "choose",
+        "say": "One muscle bends your elbow. How does it get straight again?",
+        "options": [
+          { "text": "The same muscle pushes" },
+          { "text": "A muscle on the other side pulls" },
+          { "text": "The bone springs back" }
+        ],
+        "answer": 1,
+        "hints": ["Can a muscle push?", "Press down on a table and feel the back of your upper arm."]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the best evidence that bone is alive?",
+        "options": [
+          { "text": "It is white" },
+          { "text": "It is hard" },
+          { "text": "A broken one can heal" }
+        ],
+        "answer": 2,
+        "hints": ["Which of these could a rock never do?", "Healing takes cells that grow and build."]
+      },
+      { "type": "done", "say": "You can climb from a cell to a whole body!", "offscreen": "Sit down and stand up again, slowly. Name every system that helped, and what it gave another one." }
+    ]
+  }
+}

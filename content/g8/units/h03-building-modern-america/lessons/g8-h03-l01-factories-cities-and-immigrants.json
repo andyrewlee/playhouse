@@ -1,0 +1,293 @@
+{
+  "id": "g8-h03-l01",
+  "order": 1,
+  "title": "Factories, cities and immigrants",
+  "strand": "history",
+  "domain": "Economics",
+  "standards": [
+    "D2.Eco.9.6-8",
+    "D2.Eco.4.6-8"
+  ],
+  "objective": "Your child runs a job market in four rounds and explains how competition among workers and among employers moves wages, and how sellers' competition moves prices. They compare what corporations, unions and nonprofits do, using the 1909 shirtwaist strike and the Triangle fire.",
+  "objectiveChild": "I can explain why wages and prices go up or down, and what companies, unions and charities each do.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "8 worker cards and 8 price slips",
+    "40 coins or counters",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {
+      "word": "competition",
+      "meaning": "Trying to win workers, jobs or customers that others want too."
+    },
+    {
+      "word": "wage",
+      "meaning": "The pay for a set time of work."
+    },
+    {
+      "word": "corporation",
+      "meaning": "A business owned by people who hold shares in it."
+    },
+    {
+      "word": "labor union",
+      "meaning": "A group of workers who bargain together over pay and conditions."
+    },
+    {
+      "word": "nonprofit",
+      "meaning": "An organization that spends what it raises on a purpose, not on owners."
+    },
+    {
+      "word": "strike",
+      "meaning": "When workers stop work together until their demands are met."
+    }
+  ],
+  "prerequisites": [
+    "g8-h02-l04"
+  ],
+  "checks": [
+    {
+      "id": "g8-h03-l01-c1",
+      "prompt": "Say: 'Two pizza shops in a town both need drivers, and hardly anyone is looking for a job. What happens to drivers' pay? What happens if fifty new people start looking?'",
+      "lookFor": "Pay rises while the shops compete for few drivers, and falls when many people compete for few jobs. Says who is competing with whom.",
+      "ifNotYet": "Play one round of the worker cards a day. Ask each time, 'Who has the choice here?'",
+      "standards": [
+        "D2.Eco.4.6-8"
+      ],
+      "milestone": "Explains wages and prices through competition and compares the groups that shape them."
+    },
+    {
+      "id": "g8-h03-l01-c2",
+      "prompt": "Say: 'A hospital's nurses form a union. A shoe company sells shares. A food bank collects donations. What is each one for, and who does it answer to?'",
+      "lookFor": "The union bargains for its members, the company earns profit for shareholders, the food bank serves people in need and answers to its board and donors.",
+      "ifNotYet": "Sort two real groups from your own town each day into the three kinds.",
+      "standards": [
+        "D2.Eco.9.6-8"
+      ],
+      "milestone": "Explains wages and prices through competition and compares the groups that shape them."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g8-h03-l01.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Factories, cities and immigrants",
+        "instructions_parent": "Cards and passage away. In 3, ask who says yes at the wage your child chose. In 8, look for a reason for each part.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "What happens to wages when there are many more workers than jobs? Why?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Name two things that can push wages up, besides a boss being kind.",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Six workers will work for at least $4, $5, $7, $7, $9 and $11 a day. A shop needs four, and pays everyone the same. What is the lowest wage that fills the jobs? What if two of the six leave town, the ones at $4 and $5?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "In your own words, what are a corporation, a union and a nonprofit for?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Draw a picture or diagram that shows why one worker alone has less power than fifty together.",
+            "answer": "space",
+            "space": 1.5
+          },
+          {
+            "type": "problem",
+            "text": "How did competition between shirtwaist shops affect the price of a blouse, and the people who made it?",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "After the fire, why did a law work better than asking each owner to unlock the doors?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "A town has one bakery. Then two more open. What will probably happen to the price of bread, and to the wages of bakers? Explain each.",
+            "answer": "lines",
+            "lines": 4
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "One job, many workers. One worker, many jobs. Who decides the pay?",
+        "show": [
+          {
+            "text": "jobs"
+          },
+          {
+            "text": "workers"
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "One factory has three jobs. Eight people want them. What happens to the wage?",
+        "options": [
+          {
+            "text": "It goes up"
+          },
+          {
+            "text": "It goes down"
+          },
+          {
+            "text": "Nothing can change it"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Who is competing: the factory or the workers?",
+          "Somebody will take a little less to get the job."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A second factory opens and needs workers too. What happens to the wage?",
+        "options": [
+          {
+            "text": "It goes up"
+          },
+          {
+            "text": "It goes down"
+          },
+          {
+            "text": "It drops to zero"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Now the factories want the same people.",
+          "To win a worker, a factory has to offer more."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which kind of group is it?",
+        "bins": [
+          {
+            "text": "Corporation"
+          },
+          {
+            "text": "Union"
+          },
+          {
+            "text": "Nonprofit"
+          }
+        ],
+        "items": [
+          {
+            "text": "sells shares and pays profits",
+            "bin": 0
+          },
+          {
+            "text": "bargains over hours for its members",
+            "bin": 1
+          },
+          {
+            "text": "runs a free kindergarten on donations",
+            "bin": 2
+          },
+          {
+            "text": "votes on a strike",
+            "bin": 1
+          }
+        ],
+        "hints": [
+          "Who does each one work for: owners, members or people in need?",
+          "Only workers who bargain together would vote on a strike."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A shop needs three workers and pays everyone the same. They will work for 5, 6, 8 and 9 dollars at least. What is the lowest wage that fills all three jobs?",
+        "options": [
+          {
+            "text": "5 dollars"
+          },
+          {
+            "text": "9 dollars"
+          },
+          {
+            "text": "8 dollars"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Count up from the cheapest worker until three have said yes.",
+          "The third worker in line sets the wage."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "One town has three shoe shops selling the same shoes. Another has only one. Where are shoes probably cheaper?",
+        "options": [
+          {
+            "text": "The town with three"
+          },
+          {
+            "text": "The town with one"
+          },
+          {
+            "text": "Exactly the same"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "What can a buyer do if one shop is expensive?",
+          "Shops that compete for customers cut their prices."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these in order, first to last.",
+        "items": [
+          {
+            "text": "Garment workers strike"
+          },
+          {
+            "text": "Fire at the Triangle factory"
+          },
+          {
+            "text": "The state investigates"
+          },
+          {
+            "text": "New safety laws pass"
+          }
+        ],
+        "hints": [
+          "The strike was in 1909.",
+          "The investigation came because of the fire."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You can read a wage like an economist.",
+        "offscreen": "Find a help-wanted sign. Who is competing with whom?"
+      }
+    ]
+  }
+}

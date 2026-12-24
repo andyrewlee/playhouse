@@ -1,0 +1,1274 @@
+{
+  "id": "g3",
+  "name": "Grade 3",
+  "ages": "8 to 9",
+  "summary": "Every Common Core Grade 3 math and English language arts standard: multiplying and dividing within 100, fractions, area and perimeter, reading chapter-length texts, and opinion, informative and story writing. Science and history: magnets, life cycles, fossils, weather, maps, Greece and Rome, and Native nations and newcomers.",
+  "guide": [
+    "README.md",
+    {
+      "heading": "Scope and sequence",
+      "file": "scope-and-sequence.md",
+      "nest": true
+    },
+    {
+      "heading": "Readiness check",
+      "file": "readiness-check.md",
+      "nest": true
+    },
+    { "heading": "When reading is slow to come", "file": "when-reading-is-slow.md", "nest": true },
+    { "heading": "Handwriting and typing", "file": "handwriting-and-typing.md", "nest": true }
+  ],
+  "readiness": [
+    {
+      "id": "g3-ready-01",
+      "prompt": "Put out 4 small plates with 6 counters on each. 'How many counters are there? Write a multiplication that matches, and tell me what each number means.' Then: 'Tell me a story that 3 × 7 could be about.'",
+      "lookFor": "24, and 4 × 6 = 24: the 4 is the number of groups (plates) and the 6 is how many are in each group. A story with 3 equal groups of 7, such as 3 bags with 7 apples in each, and the answer 21.",
+      "ifNotYet": "Go back to Grade 3 unit M01, lessons 1 and 3 (Equal groups and the times sign; Telling multiplication stories). Make equal groups with snacks or toys and say them both ways: '4 groups of 6 is 4 times 6.' Then take turns telling a story for a fact and acting it out.",
+      "standards": [
+        "3.OA.A.1"
+      ]
+    },
+    {
+      "id": "g3-ready-02",
+      "prompt": "Put out 24 counters. 'Share these equally onto 4 plates. How many are on each plate? Write a division sentence.' Then: 'Now there are 24 cookies, and we put 6 in each bag. How many bags do we need? What did you find this time: how many are in each group, or how many groups there are?'",
+      "lookFor": "6 on each plate, and 24 ÷ 4 = 6. Then 4 bags, and 24 ÷ 6 = 4. In the first problem your child found how many are in each group; in the second, how many groups.",
+      "ifNotYet": "Go back to unit M02, lessons 1 to 3 (Sharing into equal groups; How many groups?; Two kinds of division stories). Act out both kinds with real things: deal them out one at a time to share, or scoop out groups of the same size, and ask 'What do we know, and what are we finding?'",
+      "standards": [
+        "3.OA.A.2"
+      ]
+    },
+    {
+      "id": "g3-ready-03",
+      "prompt": "'A garden has 7 rows of carrots with 8 carrots in each row. How many carrots are there? Draw a picture and write an equation with a box for the number you don't know.'",
+      "lookFor": "7 × 8 = □ (or 8 × 7 = □), so 56 carrots, with a drawing of rows or equal groups that matches.",
+      "ifNotYet": "Go back to unit M03, lesson 6 (Solve word problems with drawings and equations). Read one story problem a day, sketch it as rows or groups, and write the equation with a box before solving.",
+      "standards": [
+        "3.OA.A.3"
+      ]
+    },
+    {
+      "id": "g3-ready-04",
+      "prompt": "'A gardener has 45 seeds and plants 5 in each pot. How many pots can the gardener fill?' Then: 'A ribbon 32 inches long is cut into 4 equal pieces. How long is each piece?' 'Write an equation for each one.'",
+      "lookFor": "45 ÷ 5 = 9 pots (or 5 × □ = 45). 32 ÷ 4 = 8 inches (or 4 × □ = 32), with the unit named.",
+      "ifNotYet": "Go back to unit M02, lesson 6 (Write and solve division stories) and unit M03, lesson 6. Act out a measuring problem with a real piece of string: measure it, fold it into equal parts and measure one part.",
+      "standards": [
+        "3.OA.A.3"
+      ]
+    },
+    {
+      "id": "g3-ready-05",
+      "prompt": "Write: 8 × ? = 48, ? ÷ 3 = 5, 6 × 6 = ?, 63 ÷ ? = 9, 4 = 28 ÷ ?. 'Find each missing number.'",
+      "lookFor": "6, 15, 36, 7 and 7.",
+      "ifNotYet": "Go back to unit M03, lesson 4 (Find the unknown number). Cover one number of a fact family with a sticky note and ask 'What's hiding?' Say the matching multiplication out loud to find it.",
+      "standards": [
+        "3.OA.A.4"
+      ]
+    },
+    {
+      "id": "g3-ready-06",
+      "prompt": "'You know 3 × 8 = 24. What is 8 × 3? How do you know without working it out?' Then: 'Find 2 × 7 × 5. Which two numbers would you multiply first to make it easy?' Then: 'Find 8 × 7 by breaking the 7 into 5 and 2.'",
+      "lookFor": "24, because changing the order of the factors doesn't change the product (an array turned on its side). 70, by doing 2 × 5 = 10 first, then 10 × 7. 8 × 5 = 40 and 8 × 2 = 16, and 40 + 16 = 56.",
+      "ifNotYet": "Go back to unit M01, lessons 4 to 6 (Turn it around: the order of factors; Three factors: group them your way; Break apart to multiply). Build an array of counters, give it a quarter turn, then split it with a pencil into two smaller arrays.",
+      "standards": [
+        "3.OA.B.5"
+      ]
+    },
+    {
+      "id": "g3-ready-07",
+      "prompt": "'Find 32 ÷ 8 by thinking of a multiplication fact. Now 54 ÷ 6.'",
+      "lookFor": "8 × 4 = 32, so 32 ÷ 8 = 4. 6 × 9 = 54, so 54 ÷ 6 = 9. Your child says the multiplication fact instead of counting up by 8s from 0.",
+      "ifNotYet": "Go back to unit M02, lessons 4 and 5 (Division is a missing factor; Fact families: multiply and divide). Make fact-family triangles with three numbers, cover one corner and ask 'What times 8 makes 32?'",
+      "standards": [
+        "3.OA.B.6"
+      ]
+    },
+    {
+      "id": "g3-ready-08",
+      "prompt": "'Answer as fast as you can: 6 × 7, 8 × 4, 9 × 6, 7 × 7, 8 × 8, 3 × 9, 6 × 8, 7 × 8.'",
+      "lookFor": "42, 32, 54, 49, 64, 27, 48, 56, each in about 3 seconds. By the end of Grade 3, every product of two one-digit numbers should be known by heart.",
+      "ifNotYet": "Go back to unit M03, lessons 1 to 3 (Fast facts with 0, 1, 2, 5 and 10; Double and add on: 3s, 4s, 6s and 8s; Nines, sevens and square facts). Play a fact card game for 5 minutes a day, keep a short list of the facts your child still works out, and check them again in 2 weeks.",
+      "standards": [
+        "3.OA.C.7"
+      ]
+    },
+    {
+      "id": "g3-ready-09",
+      "prompt": "'Now divide as fast as you can: 56 ÷ 7, 72 ÷ 9, 36 ÷ 4, 42 ÷ 6, 81 ÷ 9, 48 ÷ 8, 35 ÷ 5, 63 ÷ 7.'",
+      "lookFor": "8, 8, 9, 7, 9, 6, 7, 9, each in a few seconds, by thinking of the times fact.",
+      "ifNotYet": "Go back to unit M03, lessons 2 and 3, and unit M02, lesson 5 (Fact families: multiply and divide). Practice each times fact together with its two division facts: 7 × 8 = 56, 56 ÷ 7 = 8, 56 ÷ 8 = 7.",
+      "standards": [
+        "3.OA.C.7"
+      ]
+    },
+    {
+      "id": "g3-ready-10",
+      "prompt": "'Sam buys 3 boxes with 8 markers in each and gives 9 markers away. How many markers are left? Write one equation with a letter for the number you don't know, then solve it.'",
+      "lookFor": "3 × 8 - 9 = m (any letter is fine), so m = 15. Two equations in a row (3 × 8 = 24, then 24 - 9 = m) also show it.",
+      "ifNotYet": "Go back to unit M04, lessons 1 to 3 (Two steps to the answer; Two steps with all four operations; A letter for the unknown). Ask 'What do you need to find first?' and draw a bar model for each step.",
+      "standards": [
+        "3.OA.D.8"
+      ]
+    },
+    {
+      "id": "g3-ready-11",
+      "prompt": "'A school collected 287 cans on Monday and 412 on Tuesday. Their goal is 900 cans. About how many more cans do they need? Round to the nearest hundred to estimate first. Then find the exact answer and tell me whether it makes sense.'",
+      "lookFor": "Estimate: 300 + 400 = 700, so about 200 more. Exact: 287 + 412 = 699, and 900 - 699 = 201. It makes sense because 201 is close to the estimate of 200.",
+      "ifNotYet": "Go back to unit M04, lesson 4 (Does the answer make sense?). Before each story problem, say a quick estimate out loud, and after solving, compare the answer with it.",
+      "standards": [
+        "3.OA.D.8"
+      ]
+    },
+    {
+      "id": "g3-ready-12",
+      "prompt": "Write the 4s row of the times table: 4, 8, 12, 16, 20, 24, 28, 32, 36, 40. 'What patterns do you notice? Is 4 × 37 even or odd? How do you know without multiplying?' Then: 'In the addition table, what kind of number do you always get when you add two odd numbers?'",
+      "lookFor": "The numbers go up by 4, they are all even, and the ones digits repeat 4, 8, 2, 6, 0. 4 × 37 is even, because 4 times a number is 2 groups of 2 times the number, which can always be split into two equal halves. Odd + odd is always even.",
+      "ifNotYet": "Go back to unit M04, lessons 5 to 7 (Patterns in the addition table; Patterns in the multiplication table; Why 4 times a number is always even). Color one times-table row on a hundred chart and talk about what repeats and why.",
+      "standards": [
+        "3.OA.D.9"
+      ]
+    },
+    {
+      "id": "g3-ready-13",
+      "prompt": "'Round to the nearest ten: 47, 283, 655. Now round to the nearest hundred: 349, 650, 718.'",
+      "lookFor": "50, 280, 660. 300, 700, 700. For 349, says it is closer to 300 than to 400, using place value or a number line.",
+      "ifNotYet": "Go back to unit M05, lessons 1 and 2 (Round to the nearest ten; Round to the nearest hundred). Draw a number line between the two tens or hundreds, mark the halfway point, and ask 'Which one is it closer to?'",
+      "standards": [
+        "3.NBT.A.1"
+      ]
+    },
+    {
+      "id": "g3-ready-14",
+      "prompt": "'Add these and show me how: 368 + 457, and 509 + 296.'",
+      "lookFor": "825 and 805, by a written method based on place value or a smart strategy (for example 509 + 300 = 809, then take away 4 to get 805).",
+      "ifNotYet": "Go back to unit M05, lessons 3 and 5 (Add fluently within 1,000; Choose a smart strategy and check). Do 2 additions a day, one with the written method and one with a strategy, and talk about which was easier.",
+      "standards": [
+        "3.NBT.A.2"
+      ]
+    },
+    {
+      "id": "g3-ready-15",
+      "prompt": "'Subtract and show me how: 803 - 457, and 640 - 285.' Then: 'Check one of them with addition.'",
+      "lookFor": "346 and 355, regrouping across the zero in 803 correctly. Checks with addition, such as 457 + 346 = 803.",
+      "ifNotYet": "Go back to unit M05, lessons 4 and 5 (Subtract fluently within 1,000; Choose a smart strategy and check). Practice regrouping across a zero with a drawing of hundreds, tens and ones, and always check with addition.",
+      "standards": [
+        "3.NBT.A.2"
+      ]
+    },
+    {
+      "id": "g3-ready-16",
+      "prompt": "'Find 9 × 80, 5 × 60, 4 × 70 and 6 × 90. Tell me how you found 9 × 80.'",
+      "lookFor": "720, 300, 280, 540. 9 × 80 is 9 groups of 8 tens, which is 72 tens, or 720.",
+      "ifNotYet": "Go back to unit M03, lesson 5 (Multiply by multiples of 10). Use bundles of 10 straws or sticks: build 4 groups of 7 tens and count the tens.",
+      "standards": [
+        "3.NBT.A.3"
+      ]
+    },
+    {
+      "id": "g3-ready-17",
+      "prompt": "Fold a paper strip into 4 equal parts and color 3 of them. 'What fraction is colored? What is one part called?' Then write 5/8: 'What do the 5 and the 8 tell you?'",
+      "lookFor": "3/4. One part is 1/4 (one fourth), and 3/4 is 3 parts that are each 1/4. In 5/8, the 8 says the whole is split into 8 equal parts and the 5 says how many of those parts there are.",
+      "ifNotYet": "Go back to unit M06, lessons 1 and 2 (Unit fractions: one equal part; Fractions made of unit fractions). Fold strips into 2, 3, 4, 6 and 8 equal parts, label each part, and count them: one fourth, two fourths, three fourths.",
+      "standards": [
+        "3.NF.A.1"
+      ]
+    },
+    {
+      "id": "g3-ready-18",
+      "prompt": "Draw a number line from 0 to 1. 'Show me where 1/3 goes. How did you know where to put it?'",
+      "lookFor": "Splits the space from 0 to 1 into 3 equal parts and marks 1/3 at the end of the first part.",
+      "ifNotYet": "Go back to unit M06, lesson 3 (Fractions on a number line). Lay a paper strip folded into equal parts along the line to mark equal jumps.",
+      "standards": [
+        "3.NF.A.2.a"
+      ]
+    },
+    {
+      "id": "g3-ready-19",
+      "prompt": "Draw a number line from 0 to 2 with 0, 1 and 2 labeled, and three small marks between each pair of whole numbers. 'Mark 3/4 and 6/4. How did you find 6/4?'",
+      "lookFor": "3/4 is 3 jumps of 1/4 from 0. 6/4 is 6 jumps of 1/4 from 0, halfway between 1 and 2.",
+      "ifNotYet": "Go back to unit M06, lessons 3 and 5 (Fractions on a number line; Whole numbers as fractions). Hop a small toy along the line while counting 'one fourth, two fourths, three fourths', and write each fraction under its mark.",
+      "standards": [
+        "3.NF.A.2.b"
+      ]
+    },
+    {
+      "id": "g3-ready-20",
+      "prompt": "Draw two number lines from 0 to 1 of the same length, one above the other: the top one split into halves, the bottom one into fourths. 'Which fraction on the bottom line is equal to 1/2? How do you know?'",
+      "lookFor": "2/4, because it is at the same point on the number line as 1/2, so the two fractions are the same size.",
+      "ifNotYet": "Go back to unit M06, lesson 4 (Equivalent fractions). Lay fraction strips of halves and fourths side by side and find the pieces that end at the same place.",
+      "standards": [
+        "3.NF.A.3.a"
+      ]
+    },
+    {
+      "id": "g3-ready-21",
+      "prompt": "Write: 1/2 = ?/4, 2/3 = ?/6, 3/4 = ?/8, 1/3 = 2/?. 'Fill in the missing numbers. Then draw a picture that shows one of them is right.'",
+      "lookFor": "2, 4, 6 and 6, with a fraction model (strips, a shape or a number line) that shows the two fractions are the same size.",
+      "ifNotYet": "Go back to unit M06, lesson 4 (Equivalent fractions). Fold a strip into thirds, color 2, then fold it in half again to see that 2/3 and 4/6 cover the same amount.",
+      "standards": [
+        "3.NF.A.3.b"
+      ]
+    },
+    {
+      "id": "g3-ready-22",
+      "prompt": "'Write 3 as a fraction with 1 on the bottom. What is 6/1 equal to? What is 4/4 equal to? Where does 4/4 go on a number line from 0 to 2?'",
+      "lookFor": "3/1. 6. 1 whole. At the same point as 1.",
+      "ifNotYet": "Go back to unit M06, lesson 5 (Whole numbers as fractions). Count fourths along a number line out loud and stop at 4/4 to see that it lands on 1; do the same with thirds and sixths.",
+      "standards": [
+        "3.NF.A.3.c"
+      ]
+    },
+    {
+      "id": "g3-ready-23",
+      "prompt": "Write: 3/8 __ 5/8, 1/3 __ 1/6, 2/4 __ 2/3, 5/6 __ 5/6. 'Write >, < or = in each blank, and tell me how you know.' Then: 'Is half of a small pizza the same amount as half of a big pizza?'",
+      "lookFor": "<, >, <, =. Reasons with the size of the parts: with the same bottom number, more parts is more; with the same top number, the fraction with fewer parts in the whole has bigger parts (thirds are bigger than sixths). No: comparing fractions only works when the wholes are the same size.",
+      "ifNotYet": "Go back to unit M06, lesson 6 (Comparing fractions). Cut same-size paper strips into thirds and sixths, and ask 'Which piece is bigger? Why?' before comparing two fractions.",
+      "standards": [
+        "3.NF.A.3.d"
+      ]
+    },
+    {
+      "id": "g3-ready-24",
+      "prompt": "Set a clock with hands to 3:47, then to 10:12. 'What time is it? Write it the way a digital clock shows it.'",
+      "lookFor": "3:47 and 10:12, counting by 5s and then by 1s from the last 5.",
+      "ifNotYet": "Go back to unit M07, lesson 1 (Tell time to the nearest minute). Ask the time on a clock with hands a few times a day and count the minutes out loud: 5, 10, 15, then 16, 17.",
+      "standards": [
+        "3.MD.A.1"
+      ]
+    },
+    {
+      "id": "g3-ready-25",
+      "prompt": "'Soccer practice starts at 4:35 and ends at 5:20. How many minutes is that? Show me on a number line.' Then: 'Bread goes in the oven at 2:50 and bakes for 35 minutes. When is it done?'",
+      "lookFor": "45 minutes, for example a jump of 25 minutes to 5:00 and 20 more. 3:25.",
+      "ifNotYet": "Go back to unit M07, lessons 2 and 3 (How many minutes passed?; Time story problems). Draw an open number line with the hour in the middle, and jump to the hour first.",
+      "standards": [
+        "3.MD.A.1"
+      ]
+    },
+    {
+      "id": "g3-ready-26",
+      "prompt": "Put a kitchen scale and an apple on the table. 'Does this apple have a mass of about 200 grams or about 2 kilograms? Now weigh it.' Then: 'Which has a mass of about 1 gram: a paper clip or a book? Which holds about 1 liter: a teaspoon, a big water bottle or a bathtub?'",
+      "lookFor": "About 200 grams, and reads the scale correctly to within 10 grams. A paper clip. A big water bottle.",
+      "ifNotYet": "Go back to unit M07, lessons 4 and 5 (Grams and kilograms; Liters). Hold two things, one in each hand, guess which is heavier and about how many grams each is, then weigh them; fill a 1-liter bottle with cups of water.",
+      "standards": [
+        "3.MD.A.2"
+      ]
+    },
+    {
+      "id": "g3-ready-27",
+      "prompt": "'Three bags of soil each have a mass of 8 kilograms. What is their total mass?' Then: 'A water tank holds 36 liters. How many 4-liter buckets of water fill it?' Then: 'A melon has a mass of 950 grams and an apple has 180 grams. How much more mass does the melon have?'",
+      "lookFor": "24 kilograms. 9 buckets. 770 grams. Each answer has its unit.",
+      "ifNotYet": "Go back to unit M07, lesson 6 (Mass and volume story problems). Make up problems with the food in your kitchen, reading the grams and liters on the packages.",
+      "standards": [
+        "3.MD.A.2"
+      ]
+    },
+    {
+      "id": "g3-ready-28",
+      "prompt": "'We asked 40 people their favorite vegetable: carrots 12, beans 8, corn 16, peas 4. Make a picture graph where each picture stands for 4 people.' Then: 'How many more people chose corn than peas?'",
+      "lookFor": "3 pictures for carrots, 2 for beans, 4 for corn and 1 for peas, with a title and a key that says each picture stands for 4 people. 12 more.",
+      "ifNotYet": "Go back to unit M08, lessons 1 and 2 (Read scaled picture graphs; Draw scaled picture graphs). Make a picture graph of something at home, such as books on a shelf, and ask 'What does one picture stand for?'",
+      "standards": [
+        "3.MD.B.3"
+      ]
+    },
+    {
+      "id": "g3-ready-29",
+      "prompt": "Draw a bar graph titled Garden Harvest, with a scale that counts by 5s: tomatoes 35, beans 20, peppers 15, squash 25. 'How many more tomatoes than peppers did the garden grow? How many fewer beans than tomatoes and peppers together?' Keep this graph for English day 4.",
+      "lookFor": "20 more. Tomatoes and peppers together are 50, and 50 - 20 = 30 fewer.",
+      "ifNotYet": "Go back to unit M08, lessons 3 and 4 (Scaled bar graphs; How many more and how many fewer). Read one bar at a time, write its number at the top, then ask one how many more question a day.",
+      "standards": [
+        "3.MD.B.3"
+      ]
+    },
+    {
+      "id": "g3-ready-30",
+      "prompt": "Cut six paper strips ahead of time: 2 1/2, 3, 3 1/4, 3 1/4, 3 3/4 and 4 1/2 inches long. 'Measure each strip to the nearest quarter inch.' Then give your child a line marked from 2 to 5 inches in quarter inches: 'Make a line plot of your measurements.'",
+      "lookFor": "Measures 2 1/2, 3, 3 1/4, 3 1/4, 3 3/4 and 4 1/2 inches, lining the end of each strip up with 0. The line plot has one X at 2 1/2, one at 3, two at 3 1/4, one at 3 3/4 and one at 4 1/2.",
+      "ifNotYet": "Go back to unit M08, lessons 5 and 6 (Measure to the nearest half and quarter inch; Line plots in halves and quarters). Color the half-inch and quarter-inch marks on a paper ruler, and measure pencils and crayons around the house.",
+      "standards": [
+        "3.MD.B.4"
+      ]
+    },
+    {
+      "id": "g3-ready-31",
+      "prompt": "Cut a rectangle 3 inches by 5 inches and at least 15 paper squares 1 inch on each side. 'What is the area of one small square? Cover the rectangle with the squares, with no gaps or overlaps. What is the area of the rectangle?'",
+      "lookFor": "One square inch. Covers it with 15 squares, no gaps or overlaps, so the area is 15 square inches.",
+      "ifNotYet": "Go back to unit M09, lesson 1 (What area is: covering with unit squares). Cover books and placemats with sticky notes or paper squares and count them, checking for gaps and overlaps.",
+      "standards": [
+        "3.MD.C.5.a",
+        "3.MD.C.5.b"
+      ]
+    },
+    {
+      "id": "g3-ready-32",
+      "prompt": "On centimeter grid paper, draw a shape made of a rectangle 4 squares long and 2 squares tall, with a rectangle 2 squares wide and 3 squares tall standing on its left end. 'What is the area of this shape? Say the unit too.' Then: 'Would you measure the floor of a room in square inches or square feet?'",
+      "lookFor": "14 square centimeters (8 + 6). Square feet.",
+      "ifNotYet": "Go back to unit M09, lesson 2 (Square inches, square centimeters and more). Draw shapes on grid paper and count the squares, naming the unit each time.",
+      "standards": [
+        "3.MD.C.6"
+      ]
+    },
+    {
+      "id": "g3-ready-33",
+      "prompt": "Give your child 24 paper squares. 'Make a rectangle with 4 rows of 6 squares. Count the squares. Now multiply the side lengths. Why do you get the same answer?'",
+      "lookFor": "24 both ways. There are 4 rows with 6 squares in each, so counting all the squares is the same as 4 × 6.",
+      "ifNotYet": "Go back to unit M09, lesson 3 (Tile it, then multiply). Tile small rectangles, count by rows (6, 12, 18, 24), then write the multiplication.",
+      "standards": [
+        "3.MD.C.7.a"
+      ]
+    },
+    {
+      "id": "g3-ready-34",
+      "prompt": "'A rug is 7 feet long and 9 feet wide. What is its area?' Then: 'Draw a rectangle with an area of 24 square units. Now draw a different one.'",
+      "lookFor": "63 square feet. Two of these rectangles: 1 by 24, 2 by 12, 3 by 8 or 4 by 6.",
+      "ifNotYet": "Go back to unit M09, lesson 4 (Multiply the sides: area problems). Measure a table or a bed in feet, then multiply to find its area.",
+      "standards": [
+        "3.MD.C.7.b"
+      ]
+    },
+    {
+      "id": "g3-ready-35",
+      "prompt": "Draw a rectangle 6 squares by 8 squares on grid paper. 'Split it into two smaller rectangles, one 6 by 5 and one 6 by 3. Find the area of each, and of the whole rectangle. Write an equation that shows what you did.'",
+      "lookFor": "30 and 18, and 48 in all. 6 × 8 = 6 × 5 + 6 × 3 (or 6 × 8 = 30 + 18).",
+      "ifNotYet": "Go back to unit M09, lesson 5 (Split a rectangle to find its area). Use a pencil to split arrays into a 5 part and the rest, and link it to breaking apart facts (unit M01, lesson 6).",
+      "standards": [
+        "3.MD.C.7.c"
+      ]
+    },
+    {
+      "id": "g3-ready-36",
+      "prompt": "Draw an L-shaped garden: a rectangle 10 feet long and 4 feet wide along the bottom, with a rectangle 3 feet wide and 5 feet tall standing on its left end. Label the sides. 'What is the area of the whole garden?'",
+      "lookFor": "40 + 15 = 55 square feet, by splitting it into the two rectangles and adding their areas.",
+      "ifNotYet": "Go back to unit M09, lesson 6 (Area of shapes made of rectangles). Draw L shapes on grid paper, split them with a colored pencil, and find each part's area first.",
+      "standards": [
+        "3.MD.C.7.d"
+      ]
+    },
+    {
+      "id": "g3-ready-37",
+      "prompt": "Draw a five-sided shape and label its sides 6, 4, 5, 7 and 3 feet. 'What is the perimeter?' Then: 'A rectangle has a perimeter of 30 feet. One side is 9 feet long. How long is the side next to it?'",
+      "lookFor": "25 feet. 6 feet: the two 9-foot sides make 18 feet, 30 - 18 = 12, and the other two sides share the 12 feet, 6 each.",
+      "ifNotYet": "Go back to unit M10, lessons 1 and 2 (Perimeter: the distance around; Find the unknown side). Walk around a rug or a table and add the sides; then cover one label and work out what it must be.",
+      "standards": [
+        "3.MD.D.8"
+      ]
+    },
+    {
+      "id": "g3-ready-38",
+      "prompt": "'Draw two different rectangles that each have a perimeter of 16 units, on grid paper. Find the area of each one. Which has more area?'",
+      "lookFor": "Any two of 1 by 7 (area 7), 2 by 6 (area 12), 3 by 5 (area 15) and 4 by 4 (area 16), with the right areas. The one that is closer to a square has more area.",
+      "ifNotYet": "Go back to unit M10, lesson 3 (Same perimeter, different area). Make rectangles from a 16-inch loop of string around pins or with toothpicks, and count the squares inside each one.",
+      "standards": [
+        "3.MD.D.8"
+      ]
+    },
+    {
+      "id": "g3-ready-39",
+      "prompt": "Draw a square, a rectangle that is not a square and a rhombus that is not a square. 'What do these shapes all have in common? What are they all called?' Then: 'Is a square a rectangle? Is a square a rhombus?' Then: 'Draw a quadrilateral that is not a square, a rectangle or a rhombus.'",
+      "lookFor": "They all have 4 sides (and 4 angles), so they are all quadrilaterals. Yes and yes: a square has 4 square corners like a rectangle and 4 equal sides like a rhombus. Draws a 4-sided shape with no 4 square corners and no 4 equal sides, such as a trapezoid, a kite or an uneven quadrilateral.",
+      "ifNotYet": "Go back to unit M10, lessons 4 and 5 (Quadrilaterals and what they share; Draw quadrilaterals of every kind). Sort paper shapes into groups by sides and corners, and ask 'Can this one belong to two groups?'",
+      "standards": [
+        "3.G.A.1"
+      ]
+    },
+    {
+      "id": "g3-ready-40",
+      "prompt": "Give your child two paper squares of the same size. 'Fold one into 4 equal parts one way, and the other into 4 equal parts a different way. What fraction of the whole area is each part? Are the parts of the two squares the same size, even if they are different shapes?'",
+      "lookFor": "For example 4 strips in one square, and 4 small squares or 4 triangles in the other. Each part is 1/4 of the area. Yes: each part is 1/4 of the same whole, so all the parts have the same area.",
+      "ifNotYet": "Go back to unit M10, lesson 6 (Equal parts, equal areas). Cut a square into 4 triangles and lay them over the 4 strips cut from a second square to see that each part covers the same amount.",
+      "standards": [
+        "3.G.A.2"
+      ]
+    },
+    {
+      "id": "g3-ready-41",
+      "prompt": "'A garden bed is 6 feet long and 4 feet wide. What is its area? What is its perimeter? Which one tells how much soil covers the top, and which one tells how much fence goes around it?'",
+      "lookFor": "24 square feet and 20 feet. The area tells the soil on top; the perimeter tells the fence.",
+      "ifNotYet": "If the area was hard, go back to unit M09, lesson 4; if the perimeter was, unit M10, lesson 1. Run a finger around the edge of a table for perimeter, and cover its top with paper for area.",
+      "standards": [
+        "3.MD.C.7.b",
+        "3.MD.D.8"
+      ]
+    },
+    {
+      "id": "g3-ready-42",
+      "prompt": "'The garden sold 386 tomatoes in July and 247 in August. Round each number to the nearest ten and add to estimate. Then find the exact total. Is it close to your estimate?'",
+      "lookFor": "390 + 250 = 640. The exact total is 633, which is close to 640.",
+      "ifNotYet": "Go back to unit M05, lessons 1, 3 and 6 (Round to the nearest ten; Add fluently within 1,000; Round to estimate and check). Make estimating a habit: estimate first, solve, then compare.",
+      "standards": [
+        "3.NBT.A.1",
+        "3.NBT.A.2"
+      ]
+    },
+    {
+      "id": "g3-ready-43",
+      "prompt": "'You water the garden for 6 minutes every day. How many minutes is that in a week? On Sunday you start at 6:45. What time do you finish?'",
+      "lookFor": "7 × 6 = 42 minutes in a week. 6:51.",
+      "ifNotYet": "If the multiplying was hard, go back to unit M03, lesson 6; if the clock was, unit M07, lesson 2. Time one everyday job with a clock for a week and add up the minutes.",
+      "standards": [
+        "3.MD.A.1",
+        "3.OA.A.3"
+      ]
+    },
+    {
+      "id": "g3-ready-44",
+      "prompt": "Draw a rectangle. 'Split it into 8 equal parts and color 3 of them. What fraction of the area is colored? What fraction is not colored?'",
+      "lookFor": "Parts that are the same size; 3/8 colored and 5/8 not colored.",
+      "ifNotYet": "Go back to unit M10, lesson 6 (Equal parts, equal areas) and unit M06, lesson 2 (Fractions made of unit fractions). Fold paper in half three times to get eighths, color some, and name both fractions.",
+      "standards": [
+        "3.NF.A.1",
+        "3.G.A.2"
+      ]
+    },
+    {
+      "id": "g3-ready-45",
+      "prompt": "'A rectangle has an area of 42 square feet. One side is 6 feet long. How long is the other side? Write an equation with a symbol for the number you don't know.'",
+      "lookFor": "6 × ? = 42 (or 42 ÷ 6 = ?), so the other side is 7 feet.",
+      "ifNotYet": "Go back to unit M03, lesson 4 (Find the unknown number) and unit M09, lesson 4. Draw the rectangle with one side labeled and ask 'What times 6 makes 42?'",
+      "standards": [
+        "3.OA.A.4",
+        "3.MD.C.7.b"
+      ]
+    },
+    {
+      "id": "g3-ready-46",
+      "prompt": "'One bag of apples has a mass of 3 kilograms. What is the mass of 8 bags?' Then: 'A box holds 6 bags of rice that all have the same mass. Together they are 54 kilograms. What is the mass of each bag?'",
+      "lookFor": "24 kilograms. 9 kilograms, because 6 × 9 = 54. Both with the unit.",
+      "ifNotYet": "If the facts were slow, go back to unit M03, lessons 2 and 3; if the units were, unit M07, lesson 6. Read the mass on food packages and multiply for 2, 3 or more.",
+      "standards": [
+        "3.MD.A.2",
+        "3.OA.C.7"
+      ]
+    },
+    {
+      "id": "g3-ready-47",
+      "prompt": "Look at the line plot your child made in item 30. 'Which is longer, a strip that is 3 3/4 inches or one that is 3 1/4 inches? Write it with > or <. How many strips are longer than 3 inches?'",
+      "lookFor": "3 3/4 > 3 1/4 (or 3 1/4 < 3 3/4), because 3 fourths is more than 1 fourth. 4 strips are longer than 3 inches.",
+      "ifNotYet": "Go back to unit M08, lesson 6 (Line plots in halves and quarters) and unit M06, lesson 6 (Comparing fractions). Ask comparing questions about every line plot you make together.",
+      "standards": [
+        "3.MD.B.4",
+        "3.NF.A.3.d"
+      ]
+    },
+    {
+      "id": "g3-ready-48",
+      "prompt": "Write: unhappy, rewrite, preview, misread, disagree, careful, careless, teacher, quickly. 'Read these words to me. Then tell me what each prefix or suffix means.'",
+      "lookFor": "Reads each word. un- means not, re- means again, pre- means before, mis- means wrongly, dis- means not or the opposite of, -ful means full of, -less means without, -er means a person who, -ly means in a way.",
+      "ifNotYet": "Go back to Grade 3 unit F01, lessons 1 and 2 (Prefixes that change meaning; Suffixes that change meaning). Cover the prefix or suffix, read the base word, then uncover it and say how the meaning changed.",
+      "standards": [
+        "RF.3.3.a"
+      ]
+    },
+    {
+      "id": "g3-ready-49",
+      "prompt": "Write: action, invention, explosion, movement, enjoyment, comfortable, washable, visible, terrible, famous, dangerous. 'Read these words to me.'",
+      "lookFor": "Reads each word, reading -tion, -sion, -ment, -able, -ible and -ous as one chunk at the end (for example -tion sounds like shun).",
+      "ifNotYet": "Go back to unit F01, lesson 3 (Latin suffixes: -tion, -sion, -ment, -able, -ible and -ous). Make suffix cards and base word cards, put them together and read the new words.",
+      "standards": [
+        "RF.3.3.b"
+      ]
+    },
+    {
+      "id": "g3-ready-50",
+      "prompt": "Write: fantastic, remember, butterfly, wonderful, hospital, celebration, unbelievable, transportation, independent, calculator. 'Read these words to me.' Then: 'How did you work out celebration?'",
+      "lookFor": "Reads each word, breaking long words into syllables or word parts, such as cel-e-bra-tion (4 parts).",
+      "ifNotYet": "Go back to unit F01, lesson 4 (Reading long words part by part). Draw a line between the parts of a long word, read each part, then read the whole word quickly.",
+      "standards": [
+        "RF.3.3.c"
+      ]
+    },
+    {
+      "id": "g3-ready-51",
+      "prompt": "Write: although, answer, beautiful, believe, bought, busy, caught, enough, laugh, ocean, people, thought, through, touch, women, island. 'Read these words as fast as you can.'",
+      "lookFor": "Reads at least 14 of the 16 right, each in about 2 seconds, without sounding them out letter by letter.",
+      "ifNotYet": "Go back to unit F01, lesson 5 (Tricky words for third grade). Put the missed words on cards, look at the tricky part of each together, and play a quick flash game for a few minutes a day.",
+      "standards": [
+        "RF.3.3.d"
+      ]
+    },
+    {
+      "id": "g3-ready-52",
+      "prompt": "Give your child The Corner Garden (in the readiness check guide). 'Read chapter 1 to yourself. Then tell me what Jonah thought of the empty lot at first, and what Ms. Reyes decided to do when the ground was too hard.'",
+      "lookFor": "Reads it alone and says Jonah thought the lot was a lost cause where nothing would grow, and Ms. Reyes decided to build boxes and fill them with good soil.",
+      "ifNotYet": "Go back to unit F01, lesson 6 (Read with a purpose, check and reread). Before each read, give your child a question to read for, and talk about the answer afterward.",
+      "standards": [
+        "RF.3.4.a"
+      ]
+    },
+    {
+      "id": "g3-ready-53",
+      "prompt": "'Now read chapter 2 out loud to me, the way a storyteller would.' Keep count of the words your child misses.",
+      "lookFor": "No more than 12 words missed out of 242 (about 95 in 100 right), in smooth phrases at a talking pace (around 110 words a minute is typical at the end of 3rd grade), with a voice that shows feeling, such as worry in the dry spell and pride at the end.",
+      "ifNotYet": "Go back to unit F01, lesson 7 (Reading aloud smoothly: stories and poems). Reread one short passage 3 times over a week, timing a minute each time, and chart how it gets smoother.",
+      "standards": [
+        "RF.3.4.b"
+      ]
+    },
+    {
+      "id": "g3-ready-54",
+      "prompt": "While your child reads, if a word comes out that doesn't make sense (like drop for droop, or compass for compost), wait. If your child keeps going, ask 'Does that make sense?'",
+      "lookFor": "Notices on their own, or after your question, goes back, rereads the sentence and fixes the word.",
+      "ifNotYet": "Go back to unit F01, lessons 5 and 6. When your child reads to you, wait at the end of a sentence that didn't make sense, then ask 'Does that sound right? Does it make sense?'",
+      "standards": [
+        "RF.3.4.c"
+      ]
+    },
+    {
+      "id": "g3-ready-55",
+      "prompt": "'Why did Jonah's heart sink? Point to the sentences in the story that tell you.' Then: 'Why did Jonah carry buckets of water every evening? Show me where it says.'",
+      "lookFor": "The shovel hit soil as hard as a brick, so all their work seemed wasted; points to the paragraph about the shovel. It didn't rain for three weeks and the squash leaves drooped, and Jonah wasn't going to let the plants die; points to the paragraph that starts In July.",
+      "ifNotYet": "Go back to unit R01, lesson 1 (Asking and answering questions with proof). After each chapter you read together, ask one why question and have your child put a finger on the words that answer it.",
+      "standards": [
+        "RL.3.1"
+      ]
+    },
+    {
+      "id": "g3-ready-56",
+      "prompt": "'What kind of person is Jonah at the start of the story? How does Jonah change? What did Jonah do that helped the garden, and what happened because of it?'",
+      "lookFor": "At first doubtful and grumpy (he calls the lot a lost cause and doesn't want to help); then hard-working and caring; proud at the end. He carried water in the dry spell, so the plants lived, flowered and grew squash and pumpkins, and neighbors came to help.",
+      "ifNotYet": "Go back to unit R01, lessons 2 and 6 (Characters and what the pictures show; My point of view and the narrator's). Make a character chart: what the character does, says and feels, and what happens because of it.",
+      "standards": [
+        "RL.3.3"
+      ]
+    },
+    {
+      "id": "g3-ready-57",
+      "prompt": "'Jonah says My heart sank. Did his heart really move? What does he mean?' Then: 'The sunflowers were reaching for the sky. What does the author mean? What does lost cause mean?'",
+      "lookFor": "No: it means he suddenly felt disappointed and sad. The sunflowers grew very tall. A lost cause is something that can't succeed. Says these phrases don't mean exactly what the words say (they are nonliteral).",
+      "ifNotYet": "Go back to unit R01, lesson 4 (Literal and nonliteral language). Collect sayings you hear at home, draw what the words say and what they really mean, side by side.",
+      "standards": [
+        "RL.3.4"
+      ]
+    },
+    {
+      "id": "g3-ready-58",
+      "prompt": "'Jonah, who tells this story, says pulling weeds sounded like the most boring job in the world. What do you think about pulling weeds and making a garden? Is your view the same as Jonah's or different?'",
+      "lookFor": "Gives their own view with a reason and says clearly how it is the same as or different from Jonah's view at the start (a strong answer notices that Jonah's own view changes by the end).",
+      "ifNotYet": "Go back to unit R01, lesson 6 (My point of view and the narrator's). When you read a story told by I, ask 'What does the narrator think? What do you think?'",
+      "standards": [
+        "RL.3.6"
+      ]
+    },
+    {
+      "id": "g3-ready-59",
+      "prompt": "Open any picture storybook your child knows and point to one picture. 'How does this picture make the story feel? What does it show about the character or the place that the words don't say?'",
+      "lookFor": "Names a mood (cozy, scary, exciting, lonely) and points to the colors, faces, light or details that create it, and names one thing the picture adds beyond the words.",
+      "ifNotYet": "Go back to unit R01, lesson 2 (Characters and what the pictures show). Cover the words on a page, talk about only the picture, then read the words and compare.",
+      "standards": [
+        "RL.3.7"
+      ]
+    },
+    {
+      "id": "g3-ready-60",
+      "prompt": "Give your child the poem Rain on the Garden (in the readiness check guide). 'This poem has three stanzas. What happens in each one? How does the last stanza build on the ones before it?' Then: 'The Corner Garden has two chapters. What does chapter 2 add to chapter 1?'",
+      "lookFor": "Stanza 1: the rain starts. Stanza 2: the plants drink and seem thankful. Stanza 3: the rain stops and the garden is happy, finishing what the first stanza began. Chapter 1 sets up the problem (the lot and the hard ground), and chapter 2 shows the garden growing and how it turned out. Uses the words stanza and chapter.",
+      "ifNotYet": "Go back to unit R01, lesson 5 (Chapters, scenes and stanzas). Give each stanza or chapter of a text you read together a short title, then read the titles in order and talk about how each part leads to the next.",
+      "standards": [
+        "RL.3.5"
+      ]
+    },
+    {
+      "id": "g3-ready-61",
+      "prompt": "Give your child Stone Soup (in the readiness check guide). 'Read this folktale to yourself. Then tell it back to me in order. What is the lesson of the story? Which details show it?'",
+      "lookFor": "Retells in order: the hungry traveler, no one will share, the stone in the pot, the traveler asks for one more food at a time, each villager brings something, there is enough for everyone and they eat together. The lesson: when everyone shares a little, there is enough for all (or sharing brings people together). Details: each person gave one thing, and together it made a meal for the whole village.",
+      "ifNotYet": "Go back to unit R01, lesson 3 (Fables, folktales and myths: the central message). After a folktale, retell it with 5 fingers (beginning, 3 events, end), then ask 'What did the characters learn?'",
+      "standards": [
+        "RL.3.2"
+      ]
+    },
+    {
+      "id": "g3-ready-62",
+      "prompt": "Give your child the play The Missing Pumpkin (in the readiness check guide). 'Read this play to yourself.' Then: 'What did Jonah think happened to the pumpkin? What really happened?'",
+      "lookFor": "Reads it alone, asking for help with no more than a few words. Jonah thought the big kids stole it; really Pip pulled it home in her wagon to draw a face on it for the fair.",
+      "ifNotYet": "Go back to unit R01, lessons 1 and 5 (Asking and answering questions with proof; Chapters, scenes and stanzas). Read a short chapter book together, taking turns by page, and let your child read more of each page week by week.",
+      "standards": [
+        "RL.3.10"
+      ]
+    },
+    {
+      "id": "g3-ready-63",
+      "prompt": "'What is a scene? How does scene 2 build on scene 1? What do the words in parentheses tell you?'",
+      "lookFor": "A scene is a part of a play that happens in one place at one time. Scene 1 sets up the mystery of the missing pumpkin and scene 2 solves it. The words in parentheses (stage directions) tell how the characters move or speak.",
+      "ifNotYet": "Go back to unit R01, lesson 5 (Chapters, scenes and stanzas). Act out a short play with stuffed animals, reading the stage directions as you go.",
+      "standards": [
+        "RL.3.5"
+      ]
+    },
+    {
+      "id": "g3-ready-64",
+      "prompt": "'The Corner Garden and The Missing Pumpkin are by the same author, about the same characters. How are their settings alike and different? How are their plots different? What lesson does each one teach?'",
+      "lookFor": "Settings: both happen at the Corner Garden (the play also on the back porch); the story happens in summer, the play in October. Plots: the story is about turning a weedy lot into a garden in spite of hard ground and a dry spell; the play is about finding a missing pumpkin. Lessons: hard work and helping each other can make something grow; find out the facts before you blame someone. A strong answer notices that in both, Jonah starts with a wrong idea and changes his mind.",
+      "ifNotYet": "Go back to unit R01, lesson 7 (Two stories in a series). Read two books from a series your child likes and fill in a chart: setting, problem, how it was solved, lesson.",
+      "standards": [
+        "RL.3.9"
+      ]
+    },
+    {
+      "id": "g3-ready-65",
+      "prompt": "Give your child Honeybees at Work (in the readiness check guide). 'Read this web page to yourself.'",
+      "lookFor": "Reads the whole page alone, asking for help with no more than a few words, and can say in a sentence what it is mostly about (how honeybees live, make honey and help plants).",
+      "ifNotYet": "Go back to unit R02, lessons 1 and 5 (Asking and answering questions about facts; Working out science words). Read a short fact article together each week, taking turns by paragraph.",
+      "standards": [
+        "RI.3.10"
+      ]
+    },
+    {
+      "id": "g3-ready-66",
+      "prompt": "'What is the queen's job? How long does a worker bee live in summer? Why does the queen have to keep laying eggs? Point to where the text tells you.'",
+      "lookFor": "Laying eggs (up to about 1,500 a day). About six weeks. Because workers live only about six weeks, new bees are needed to keep the colony strong. Points to the sentences in A Hive Is a Busy Home.",
+      "ifNotYet": "Go back to unit R02, lesson 1 (Asking and answering questions about facts). Ask who, what, when and why questions about a fact text, and have your child find and read the sentence that answers each one.",
+      "standards": [
+        "RI.3.1"
+      ]
+    },
+    {
+      "id": "g3-ready-67",
+      "prompt": "'What is the section From Flower to Honey mostly about? Tell me three key details, and how they show that main idea.'",
+      "lookFor": "Main idea: how bees turn nectar from flowers into honey. Key details such as sipping nectar, storing it in the honey stomach, passing it to a young bee, drying it by fanning and sealing the cells with wax; each one is a step in making honey.",
+      "ifNotYet": "Go back to unit R02, lesson 2 (Main idea and key details). Draw a table: the main idea on the tabletop and a key detail on each leg.",
+      "standards": [
+        "RI.3.2"
+      ]
+    },
+    {
+      "id": "g3-ready-68",
+      "prompt": "'Tell me the steps from flower to honey in order, using words like first, next, then and finally. Why do the bees fan their wings? What happens because of it?'",
+      "lookFor": "The steps in order, with time words. Fanning moves air that dries some of the water out, so the nectar gets thick and sticky.",
+      "ifNotYet": "Go back to unit R02, lesson 3 (How events, ideas and steps connect). Number the steps of a process in a text, and ask 'What happens because of that?' after a step.",
+      "standards": [
+        "RI.3.3"
+      ]
+    },
+    {
+      "id": "g3-ready-69",
+      "prompt": "'What does colony mean in this text? What does nectar mean? Pollination? How did you work each one out?'",
+      "lookFor": "Colony: a big family of bees that live and work together. Nectar: a sweet juice inside flowers. Pollination: pollen from one flower rubbing off on another flower of the same kind, so it can make seeds. Uses the sentences around each bold word, or the glossary.",
+      "ifNotYet": "Go back to unit R02, lesson 5 (Working out science words). When a bold word comes up, read the sentence before and after it and say the meaning in your own words before checking the glossary.",
+      "standards": [
+        "RI.3.4"
+      ]
+    },
+    {
+      "id": "g3-ready-70",
+      "prompt": "'Where would you look to find out quickly how much honey one bee makes? Which hyperlink would you click to learn about the bee dance? Which part of the menu would take you to the map? What key words would you type in the search box to find out how bees make wax?'",
+      "lookFor": "The Fast Facts sidebar (1/12 of a teaspoon). Watch a bee dance. Maps. Two or three important words, such as honeybees make wax, not a whole sentence.",
+      "ifNotYet": "Go back to unit R02, lesson 6 (Text features, search tools, maps and photos). Play a feature hunt: ask a question and have your child name the feature that will answer it fastest before looking.",
+      "standards": [
+        "RI.3.5"
+      ]
+    },
+    {
+      "id": "g3-ready-71",
+      "prompt": "Show your child the map and the photo with Honeybees at Work. 'Which flowers are closest to the hive? Which way do the bees fly to reach the apple orchard? Use the photo and the words: how do bees carry pollen home?'",
+      "lookFor": "The clover field, 1 square to the east. North. On their back legs, packed into round yellow balls (pollen baskets), and stuck to the tiny hairs on their bodies.",
+      "ifNotYet": "Go back to unit R02, lesson 6 (Text features, search tools, maps and photos). With every map, photo or diagram in a fact book, ask 'What does this show that the words don't?'",
+      "standards": [
+        "RI.3.7"
+      ]
+    },
+    {
+      "id": "g3-ready-72",
+      "prompt": "'Look at the section Why Plants Need Bees. How are its sentences connected: do they compare, tell steps in order, or tell a cause and its effect?' Then: 'How are the sentences in From Flower to Honey connected?'",
+      "lookFor": "Why Plants Need Bees tells causes and effects (pollen rubs off, so the flower can make seeds; words like because and without). From Flower to Honey tells steps in order (first, next, then, after that, finally).",
+      "ifNotYet": "Go back to unit R02, lesson 4 (How sentences and paragraphs connect). Highlight signal words (because, so, first, then, both, but) in a fact text, and sort them into cause and effect, order and compare.",
+      "standards": [
+        "RI.3.8"
+      ]
+    },
+    {
+      "id": "g3-ready-73",
+      "prompt": "Give your child Busy Bumblebees (in the readiness check guide) to read. 'What does the author think about bumblebees? What do you think? Is your view the same as the author's?'",
+      "lookFor": "The author thinks bumblebees are the most important visitors a garden can have, and leaves a wild corner for them. Gives their own view with a reason and says whether it is the same as the author's or different.",
+      "ifNotYet": "Go back to unit R02, lesson 7 (Points of view and two texts on one topic). Find the sentences in a fact text where the author says I think or should, and ask 'Do you agree? Why?'",
+      "standards": [
+        "RI.3.6"
+      ]
+    },
+    {
+      "id": "g3-ready-74",
+      "prompt": "'Compare Honeybees at Work and Busy Bumblebees. What important points are the same in both? What is different about how honeybees and bumblebees live?'",
+      "lookFor": "Same: both kinds of bee drink nectar, carry pollen and help plants. Different: a honeybee colony is huge (up to about 50,000 bees) and lives through the winter; a bumblebee colony is a few hundred bees and lasts one summer, with only new queens sleeping through winter in the ground. Bumblebees can shake pollen out of tomato flowers and fly on cool days.",
+      "ifNotYet": "Go back to unit R02, lesson 7 (Points of view and two texts on one topic). Read two short texts on one topic and fill in a two-circle diagram together: only in the first, in both, only in the second.",
+      "standards": [
+        "RI.3.9"
+      ]
+    },
+    {
+      "id": "g3-ready-75",
+      "prompt": "'In The Corner Garden, tiny squash and pumpkins grew where the flowers had been, after the bees came. Use Honeybees at Work to explain why the bees mattered. Point to the sentences in both texts.'",
+      "lookFor": "The bees carried pollen from flower to flower (pollination), and pumpkins need pollinated flowers to grow, so the bees helped the squash and pumpkins grow. Points to the bee paragraph in chapter 2 and the section Why Plants Need Bees.",
+      "ifNotYet": "Go back to unit R01, lesson 1 and unit R02, lesson 3. When a story mentions something from nature, look it up in a fact book together and explain the story with the facts.",
+      "standards": [
+        "RL.3.1",
+        "RI.3.3"
+      ]
+    },
+    {
+      "id": "g3-ready-76",
+      "prompt": "'Read Rain on the Garden aloud to me with expression.' Then: 'Which lines say something that couldn't really happen? What do they really mean?'",
+      "lookFor": "Reads accurately at a steady pace, with rhythm and feeling. Names at least two nonliteral lines, such as the pumpkins grin, the sunflowers bow their heads to thank the rain, or the garden sighs and waves its arms, and says they mean the plants look happy and healthy after the rain.",
+      "ifNotYet": "Go back to unit F01, lesson 7 (Reading aloud smoothly: stories and poems) and unit R01, lesson 4 (Literal and nonliteral language). Read a poem a day aloud together, and act out one line that can't really happen.",
+      "standards": [
+        "RF.3.4.b",
+        "RL.3.4"
+      ]
+    },
+    {
+      "id": "g3-ready-77",
+      "prompt": "'Find the word pollination in Honeybees at Work. Read it part by part. What smaller word is inside it? What does pollination mean?'",
+      "lookFor": "pol-li-na-tion (4 parts). Pollen. Moving pollen from one flower to another of the same kind so the flower can make seeds.",
+      "ifNotYet": "Go back to unit F01, lesson 4 (Reading long words part by part) and unit R02, lesson 5 (Working out science words). Look for a smaller word you know inside each new long word.",
+      "standards": [
+        "RF.3.3.c",
+        "RI.3.4"
+      ]
+    },
+    {
+      "id": "g3-ready-78",
+      "prompt": "'In scene 1 of The Missing Pumpkin, Jonah is sure the big kids stole the pumpkin. What did you think had happened? In Busy Bumblebees, the author says every garden should have a wild corner. Do you agree?'",
+      "lookFor": "Gives their own view each time and tells it apart from Jonah's and from the author's, for example 'Jonah thought it was stolen, but I thought someone might have moved it.'",
+      "ifNotYet": "Go back to unit R01, lesson 6 and unit R02, lesson 7. Use two sentence starters when you talk about any book: 'The character (or author) thinks...' and 'I think...'",
+      "standards": [
+        "RL.3.6",
+        "RI.3.6"
+      ]
+    },
+    {
+      "id": "g3-ready-79",
+      "prompt": "'In Stone Soup, why did the traveler put a stone in the pot? How did that change what the villagers did, and how does it show the lesson of the story?'",
+      "lookFor": "The villagers wouldn't share food, so the traveler made them curious about stone soup. Each villager added one food, so together they made a soup big enough for everyone, which shows that when everyone shares a little, there is enough for all.",
+      "ifNotYet": "Go back to unit R01, lesson 3 (Fables, folktales and myths: the central message) and lesson 6. After a folktale, ask 'Why did the character do that? What happened because of it? What does that teach us?'",
+      "standards": [
+        "RL.3.2",
+        "RL.3.3"
+      ]
+    },
+    {
+      "id": "g3-ready-80",
+      "prompt": "'The Fast Facts sidebar says a worker bee makes about 1/12 of a teaspoon of honey in its whole life. How many bees does it take to make 1 whole teaspoon? Write it as a fraction that equals 1.'",
+      "lookFor": "12 bees, and 12/12 = 1.",
+      "ifNotYet": "Go back to unit R02, lesson 6 and unit M06, lesson 5 (Whole numbers as fractions). Count twelfths up to 12/12 on a paper strip folded into 12 parts, or on an egg carton.",
+      "standards": [
+        "RI.3.5",
+        "3.NF.A.3.c"
+      ]
+    },
+    {
+      "id": "g3-ready-81",
+      "prompt": "'On the map, each square is half a mile. How far is the sunflower farm from the hive? Show it on a number line by counting halves.'",
+      "lookFor": "4 squares is 4 halves, 4/2, which is 2 miles. On the number line: 1/2, 2/2, 3/2, 4/2, landing on 2.",
+      "ifNotYet": "Go back to unit R02, lesson 6 and unit M06, lesson 3 (Fractions on a number line). Draw a map of your street with a scale and work out distances together.",
+      "standards": [
+        "RI.3.7",
+        "3.NF.A.2.b"
+      ]
+    },
+    {
+      "id": "g3-ready-82",
+      "prompt": "'Which would you rather grow: a vegetable garden or a flower garden for bees? Write an opinion piece. Start by telling what it is about and what you think, then give your reasons.' Your child plans and writes on their own.",
+      "lookFor": "Introduces the topic, states an opinion clearly, and gives at least two reasons (three is strong) that support it, each with a detail.",
+      "ifNotYet": "Go back to Grade 3 unit W01, lessons 1 and 2 (Introducing an opinion and planning the reasons; Reasons that support an opinion). Plan with a hamburger organizer: the top bun is the opinion, each filling is a reason, and the bottom bun is the ending.",
+      "standards": [
+        "W.3.1.a",
+        "W.3.1.b"
+      ]
+    },
+    {
+      "id": "g3-ready-83",
+      "prompt": "Read the opinion piece back together. 'Point to the words that link your reasons to your opinion. Read me your ending.'",
+      "lookFor": "Linking words such as because, therefore, since, for example and also. A concluding statement or section that sums up the opinion.",
+      "ifNotYet": "Go back to unit W01, lesson 3 (Linking words and strong conclusions). Keep a list of linking words where your child writes, and practice ending a piece by saying the opinion again in new words.",
+      "standards": [
+        "W.3.1.c",
+        "W.3.1.d"
+      ]
+    },
+    {
+      "id": "g3-ready-84",
+      "prompt": "'Write to teach a reader about bees, using what you learned from Honeybees at Work and Busy Bumblebees. Group your facts into at least two parts, each with a heading, and add a drawing with labels.' This piece can be written over two days.",
+      "lookFor": "An opening that introduces the topic; facts grouped into parts with headings (for example Honeybees and Bumblebees, or Homes and Food); a labeled drawing that helps a reader.",
+      "ifNotYet": "Go back to unit W01, lesson 4 (Introducing a topic and grouping information). Sort fact cards into piles before writing, and give each pile a heading.",
+      "standards": [
+        "W.3.2.a"
+      ]
+    },
+    {
+      "id": "g3-ready-85",
+      "prompt": "Read the informative piece together. 'Which sentences tell facts? Where did you explain what a word means? Where did you add a detail?'",
+      "lookFor": "Several facts, at least one definition (for example 'Nectar is a sweet juice inside flowers'), and details that explain the facts.",
+      "ifNotYet": "Go back to unit W01, lesson 5 (Developing a topic with facts, definitions and details). For each fact, ask 'Can you tell me more?' and add that detail as a sentence.",
+      "standards": [
+        "W.3.2.b"
+      ]
+    },
+    {
+      "id": "g3-ready-86",
+      "prompt": "'Point to the words that link your ideas. Read me your ending.'",
+      "lookFor": "Linking words such as also, another, and, more and but inside each part, and a concluding statement or section.",
+      "ifNotYet": "Go back to unit W01, lesson 6 (Linking ideas and concluding an informative piece). Add one linking word to each paragraph together, and end with a sentence that tells the reader why the topic matters.",
+      "standards": [
+        "W.3.2.c",
+        "W.3.2.d"
+      ]
+    },
+    {
+      "id": "g3-ready-87",
+      "prompt": "'Write a story about a mystery in a garden, or any story you like. Plan it first: who tells it, who is in it, and what happens.'",
+      "lookFor": "An opening that sets up the situation and introduces the narrator or characters, and events that happen in an order that makes sense.",
+      "ifNotYet": "Go back to unit W02, lesson 1 (Planning a story: situation, narrator and characters). Plan stories on a story map (characters, setting, problem, events, ending) and tell the story out loud before writing.",
+      "standards": [
+        "W.3.3.a"
+      ]
+    },
+    {
+      "id": "g3-ready-88",
+      "prompt": "Read the story together. 'Where do your characters talk? Where do you show what they did, thought or felt?'",
+      "lookFor": "At least two lines of dialogue and some descriptions of actions, thoughts or feelings that show how the characters react to what happens.",
+      "ifNotYet": "Go back to unit W02, lesson 2 (Bringing characters to life: dialogue, actions, thoughts and feelings). Act out a scene, then write down what the characters said and did.",
+      "standards": [
+        "W.3.3.b"
+      ]
+    },
+    {
+      "id": "g3-ready-89",
+      "prompt": "'Which words tell when things happen? Read me your ending. Does it feel finished?'",
+      "lookFor": "Time words and phrases such as first, later, that night, after that or the next morning, and an ending that solves the problem or wraps up the story.",
+      "ifNotYet": "Go back to unit W02, lesson 3 (Time words and endings that feel finished). Circle the time words in a picture book, and try two different endings for one story.",
+      "standards": [
+        "W.3.3.c",
+        "W.3.3.d"
+      ]
+    },
+    {
+      "id": "g3-ready-90",
+      "prompt": "Look at your child's story plan. Then ask one question about the story, such as 'How did the character feel when that happened?' 'Add that to your story.' Then: 'Check your capitals, punctuation and spelling.'",
+      "lookFor": "Has a plan. Adds or changes at least one part to answer your question and make the story stronger. Finds and fixes at least two of their own capital, punctuation or spelling mistakes.",
+      "ifNotYet": "Go back to unit W02, lessons 1 and 4 (Planning a story; Revising and editing with a writing partner). After each piece, ask one question, add one change, then edit with a short checklist.",
+      "standards": [
+        "W.3.5"
+      ]
+    },
+    {
+      "id": "g3-ready-91",
+      "prompt": "'Write two short pieces about a garden: a sign for the gate with three rules for visitors, and a note inviting a friend to come see it.' Then: 'How did you write them differently, and why?'",
+      "lookFor": "The sign is short and clear, with rules such as 'Please close the gate.' The note is friendly, with a greeting, the invitation and a closing. Explains that the two pieces have different readers and purposes.",
+      "ifNotYet": "Go back to unit W02, lesson 5 (Writing for a task, a purpose and a reader). Before writing anything, ask 'Who will read this, and what is it for?'",
+      "standards": [
+        "W.3.4"
+      ]
+    },
+    {
+      "id": "g3-ready-92",
+      "prompt": "Sit beside your child at a computer or tablet, in a writing app that doesn't need the internet. 'Type the first paragraph of your opinion piece.' Then suggest one sentence to add: 'Let's work on it together. Add my sentence where it fits.'",
+      "lookFor": "Types the paragraph with both hands, using the shift key for capitals and the space bar between words, fixes mistakes with the backspace key, adds your sentence in a sensible place and saves the file.",
+      "ifNotYet": "Go back to unit W02, lesson 6 (Typing, publishing and writing together). Practice typing for 10 minutes a few times a week, copying a favorite short poem or a family note.",
+      "standards": [
+        "W.3.6"
+      ]
+    },
+    {
+      "id": "g3-ready-93",
+      "prompt": "'Take notes from Honeybees at Work and Busy Bumblebees in two columns: How honeybees live and How bumblebees live. Write just a few words for each note.'",
+      "lookFor": "Short notes of a few words, not whole copied sentences, at least 3 in each column, each in the right column.",
+      "ifNotYet": "Go back to unit W03, lessons 1 and 2 (Research questions, sources and notes; Sorting notes and sharing what you learned). Practice turning a sentence into a 3-word note, then sort notes onto sticky notes under two headings.",
+      "standards": [
+        "W.3.8"
+      ]
+    },
+    {
+      "id": "g3-ready-94",
+      "prompt": "'Let's do a short research project. Our question is How do bees help a garden? Use your notes and both bee texts to write 4 or 5 sentences that answer it.'",
+      "lookFor": "Answers the question with facts from both texts, in their own words, and can say which text each fact came from.",
+      "ifNotYet": "Go back to unit W03, lessons 1 and 2. Pick a question your child wonders about, find two short sources together, take notes and write a short answer.",
+      "standards": [
+        "W.3.7"
+      ]
+    },
+    {
+      "id": "g3-ready-95",
+      "prompt": "Look over the writing from this check. Did your child finish the longer piece about bees over two days, and the sign and note in one sitting?",
+      "lookFor": "Finishes both: a longer piece with time to revise, and short pieces in a single sitting, for different readers and purposes.",
+      "ifNotYet": "Go back to unit W02, lessons 5 and 6. Keep a writing notebook and write for 10 to 15 minutes most days, mixing quick pieces with a longer project each month.",
+      "standards": [
+        "W.3.10"
+      ]
+    },
+    {
+      "id": "g3-ready-96",
+      "prompt": "'Before we talk about Stone Soup, look back at it and pick one part you want to talk about.' Then talk about it together.",
+      "lookFor": "Looks back at the text, chooses a part or a question, and uses it in the talk (for example 'The girl brought an onion first, and I think that's why the others helped').",
+      "ifNotYet": "Go back to unit W03, lesson 3 (Coming prepared and discussion rules). Before a book talk, have your child mark one part with a sticky note and say why it matters.",
+      "standards": [
+        "SL.3.1.a"
+      ]
+    },
+    {
+      "id": "g3-ready-97",
+      "prompt": "Watch during the whole check: does your child listen with care, wait for a turn, speak one at a time and stay on the topic?",
+      "lookFor": "Listens, waits and stays on topic most of the time, with no more than one or two interruptions in a sitting.",
+      "ifNotYet": "Go back to unit W03, lesson 3 (Coming prepared and discussion rules). Use a talking object at meals: only the person holding it talks, then it is passed on.",
+      "standards": [
+        "SL.3.1.b"
+      ]
+    },
+    {
+      "id": "g3-ready-98",
+      "prompt": "Talk about Stone Soup. Start with: 'I think the traveler tricked the villagers, and that wasn't fair.' Keep going for at least four turns each.",
+      "lookFor": "Asks a question to check what you mean ('Do you mean...?'), stays on topic, links comments to yours ('I agree because...', 'But...'), and explains their own idea, saying whether the talk changed their thinking.",
+      "ifNotYet": "Go back to unit W03, lesson 4 (Asking questions and building on ideas). Practice sentence starters in a talk: 'Can you explain...?', 'I agree, and...', 'Now I think...'",
+      "standards": [
+        "SL.3.1.c",
+        "SL.3.1.d"
+      ]
+    },
+    {
+      "id": "g3-ready-99",
+      "prompt": "Read this aloud once while your child just listens: 'Ladybugs are a gardener's best friend. A ladybug eats tiny insects called aphids, which suck the juice out of plant leaves. One ladybug can eat about 50 aphids in a day. Some gardeners even buy ladybugs and let them go in their gardens. If you see a ladybug on your plants, leave it alone. It is hard at work.' 'What is the main idea? Tell me two details that support it.'",
+      "lookFor": "Main idea: ladybugs help gardens by eating aphids that hurt plants. Details such as aphids suck juice out of leaves, one ladybug eats about 50 aphids a day, and gardeners buy ladybugs for their gardens.",
+      "ifNotYet": "Go back to unit W03, lesson 5 (Listening for main ideas and asking the speaker). Read a short fact paragraph aloud and ask 'What was that mostly about?' before any details.",
+      "standards": [
+        "SL.3.2"
+      ]
+    },
+    {
+      "id": "g3-ready-100",
+      "prompt": "Tell your child about a trip or a job you once had, in 4 or 5 sentences, leaving out some details. 'Ask me questions to find out more.' Then ask: 'What was the most interesting part of what I told you? Tell me more about why.'",
+      "lookFor": "Asks at least two questions that get more information (who, why, how). Answers your question with a reason and a detail.",
+      "ifNotYet": "Go back to unit W03, lesson 5. At dinner, take turns telling one thing about your day, and each listener asks one question to learn more.",
+      "standards": [
+        "SL.3.3"
+      ]
+    },
+    {
+      "id": "g3-ready-101",
+      "prompt": "'Give me a short report about honeybees, as if I were your class. Speak for about a minute.'",
+      "lookFor": "Facts and details that stay on topic, in an order that makes sense, spoken clearly at a pace that is easy to follow.",
+      "ifNotYet": "Go back to unit W03, lesson 6 (Giving a report in complete sentences). Practice short reports on note cards with 3 facts, first to a mirror, then to the family.",
+      "standards": [
+        "SL.3.4"
+      ]
+    },
+    {
+      "id": "g3-ready-102",
+      "prompt": "Use a voice recorder on a phone or tablet that works without the internet. 'Record yourself reading Rain on the Garden. Then make a drawing to hold up while we listen.'",
+      "lookFor": "A smooth recording at an easy-to-follow pace, with expression. The drawing shows a detail from the poem, such as sunflowers bowing in the rain.",
+      "ifNotYet": "Go back to unit W03, lesson 7 (Recording a reading with pictures). Record a poem, listen together, and record it again a little smoother.",
+      "standards": [
+        "SL.3.5"
+      ]
+    },
+    {
+      "id": "g3-ready-103",
+      "prompt": "'Tell me in whole sentences: What did the traveler put in the pot first? Why did the bees fan their wings?' Then: 'Can you tell me more about that?'",
+      "lookFor": "Answers in complete sentences ('The traveler put a smooth gray stone in the pot.') and adds a detail when asked.",
+      "ifNotYet": "Go back to unit W03, lesson 6 (Giving a report in complete sentences). When your child answers with one word, say 'Tell me in a whole sentence' and model one.",
+      "standards": [
+        "SL.3.6"
+      ]
+    },
+    {
+      "id": "g3-ready-104",
+      "prompt": "Write: The tiny bee quickly flew to a bright flower. 'Find the nouns, the verb, the adjectives and the adverb, and tell me what each one does. Now say the sentence with a pronoun instead of the bee.'",
+      "lookFor": "Nouns: bee, flower (name things). Verb: flew (the action). Adjectives: tiny, bright (describe nouns). Adverb: quickly (tells how it flew). 'It quickly flew to a bright flower.'",
+      "ifNotYet": "Go back to unit L01, lesson 1 (Parts of speech and abstract nouns). Color-code the words in sentences from a favorite book: nouns one color, verbs another, and so on.",
+      "standards": [
+        "L.3.1.a"
+      ]
+    },
+    {
+      "id": "g3-ready-105",
+      "prompt": "'Make each word mean more than one, and spell it: leaf, child, mouse, box, tooth, berry, sheep, knife, wish, foot.'",
+      "lookFor": "leaves, children, mice, boxes, teeth, berries, sheep, knives, wishes, feet.",
+      "ifNotYet": "Go back to unit L01, lesson 2 (Plural nouns and possessives). Sort plural words into groups (add s, add es, change y to i, change f to v, a new word, no change) on a poster.",
+      "standards": [
+        "L.3.1.b"
+      ]
+    },
+    {
+      "id": "g3-ready-106",
+      "prompt": "'Which of these can you touch, and which can't you touch: shovel, friendship, kindness, seed, courage, garden, childhood?' Then: 'Use kindness in a sentence.'",
+      "lookFor": "Can touch: shovel, seed, garden. Can't touch: friendship, kindness, courage, childhood (abstract nouns, names of ideas and feelings). A sentence that uses kindness as a noun, such as 'Her kindness made me smile.'",
+      "ifNotYet": "Go back to unit L01, lesson 1 (Parts of speech and abstract nouns). Play 'Can you put it in a box?': things go in the box, ideas and feelings don't.",
+      "standards": [
+        "L.3.1.c"
+      ]
+    },
+    {
+      "id": "g3-ready-107",
+      "prompt": "'Finish each one. Today I dig; yesterday I ___. Today I grow; yesterday I ___.' Go on with bring, plant, catch, find, carry and write.",
+      "lookFor": "dug, grew, brought, planted, caught, found, carried, wrote.",
+      "ifNotYet": "Go back to unit L01, lesson 3 (Verb tenses and agreement). Make a list of irregular verbs your child mixes up and play a quick 'Today I..., yesterday I...' game in the car.",
+      "standards": [
+        "L.3.1.d"
+      ]
+    },
+    {
+      "id": "g3-ready-108",
+      "prompt": "'Say this sentence three ways, for yesterday, today and tomorrow: The bees buzz in the garden.'",
+      "lookFor": "Yesterday: The bees buzzed in the garden. Today: The bees buzz in the garden. Tomorrow: The bees will buzz in the garden.",
+      "ifNotYet": "Go back to unit L01, lesson 3. Draw a timeline with yesterday, today and tomorrow, and move a counter along it while changing one sentence.",
+      "standards": [
+        "L.3.1.e"
+      ]
+    },
+    {
+      "id": "g3-ready-109",
+      "prompt": "'Pick the right word: Pip (has or have) a shovel. The tomatoes (is or are) red. The dog wagged (its or their) tail. The bees flew back to (its or their) hive. My friends and I (was or were) late.'",
+      "lookFor": "has, are, its, their, were.",
+      "ifNotYet": "Go back to unit L01, lesson 3 (Verb tenses and agreement). Ask 'Is it one or more than one?' before choosing the verb or the pronoun.",
+      "standards": [
+        "L.3.1.f"
+      ]
+    },
+    {
+      "id": "g3-ready-110",
+      "prompt": "'Finish these: tall, taller, ___. Good, better, ___. Bad, ___, worst. Carefully, more carefully, ___.' Then: 'Pick one: Of the three sunflowers, this one is the (taller or tallest). Pip ran (faster or fastest) than Jonah.'",
+      "lookFor": "tallest, best, worse, most carefully. Tallest (three things compared). Faster (two people compared).",
+      "ifNotYet": "Go back to unit L01, lesson 4 (Comparing words and choosing words for effect). Line up three toys and compare them out loud: big, bigger, biggest; then compare two.",
+      "standards": [
+        "L.3.1.g"
+      ]
+    },
+    {
+      "id": "g3-ready-111",
+      "prompt": "'Join each pair into one sentence with and, but, so, because or when. It rained. We stayed inside. Pip was tired. She kept digging. The bell rang. We ran outside.'",
+      "lookFor": "It rained, so we stayed inside (or We stayed inside because it rained). Pip was tired, but she kept digging. When the bell rang, we ran outside.",
+      "ifNotYet": "Go back to unit L01, lesson 5 (Conjunctions and simple, compound and complex sentences). Write two short sentences on strips and choose a joining word card to put between them.",
+      "standards": [
+        "L.3.1.h"
+      ]
+    },
+    {
+      "id": "g3-ready-112",
+      "prompt": "'Write three sentences about a garden: a simple sentence, a compound sentence and a complex sentence.'",
+      "lookFor": "Simple: one subject and one verb ('The beans grew.'). Compound: two complete sentences joined with a comma and and, but or so. Complex: a sentence with a part that starts with because, when, after, if or although.",
+      "ifNotYet": "Go back to unit L01, lesson 5. Start with a simple sentence and grow it together: add and, but or so for a compound sentence, then because or when for a complex one.",
+      "standards": [
+        "L.3.1.i"
+      ]
+    },
+    {
+      "id": "g3-ready-113",
+      "prompt": "Write: a day at the corner garden, how bees make honey, the mystery in the bean patch. 'Write these as titles, with capitals in the right places.'",
+      "lookFor": "A Day at the Corner Garden. How Bees Make Honey. The Mystery in the Bean Patch. Capitals on the first word and the important words; small words like a, at, the and in stay lowercase in the middle.",
+      "ifNotYet": "Go back to unit L01, lesson 6 (Capitals in titles and commas in addresses and dialogue). Look at book covers on your shelf and sort the words in each title into capital and small.",
+      "standards": [
+        "L.3.2.a"
+      ]
+    },
+    {
+      "id": "g3-ready-114",
+      "prompt": "Write: Mr. Leo Park / 18 Garden Road / Pine Valley Ohio 43001. 'This is a made-up address for an envelope. Add the comma it needs.' Then: 'Add the commas: We drove from Pine Valley Ohio to Hill Town Iowa.'",
+      "lookFor": "Pine Valley, Ohio 43001. We drove from Pine Valley, Ohio, to Hill Town, Iowa. Commas go between the city and the state, and after the state when the sentence keeps going.",
+      "ifNotYet": "Go back to unit L01, lesson 6. Address envelopes for cards to family members you know together, checking the comma between the city and the state.",
+      "standards": [
+        "L.3.2.b"
+      ]
+    },
+    {
+      "id": "g3-ready-115",
+      "prompt": "Write: Can I help asked Pip. Jonah said sure grab a shovel. 'Add the punctuation that is missing.'",
+      "lookFor": "\"Can I help?\" asked Pip. Jonah said, \"Sure, grab a shovel.\"",
+      "ifNotYet": "Go back to unit L01, lesson 6. Copy a few lines of dialogue from a favorite book, then cover the punctuation and have your child put it back.",
+      "standards": [
+        "L.3.2.c"
+      ]
+    },
+    {
+      "id": "g3-ready-116",
+      "prompt": "'Write these the short way: the shovel that belongs to Jonah; the hive of the bees; the toys that belong to the children; the hat of the gardener.'",
+      "lookFor": "Jonah's shovel; the bees' hive; the children's toys; the gardener's hat.",
+      "ifNotYet": "Go back to unit L01, lesson 2 (Plural nouns and possessives). Ask 'Is the owner one or more than one? Does the word already end in s?' before placing the apostrophe.",
+      "standards": [
+        "L.3.2.d"
+      ]
+    },
+    {
+      "id": "g3-ready-117",
+      "prompt": "'Spell these words: sitting, smiled, cries, happiness, hoping, planned, carried, useful.'",
+      "lookFor": "All right, or at least 7 of 8: doubles the last letter (sitting, planned), drops the silent e (smiled, hoping), changes y to i (cries, happiness, carried) and keeps the e before -ful (useful).",
+      "ifNotYet": "Go back to unit L01, lesson 7 (Spelling with suffixes, patterns and the dictionary). Sort words by the ending rule they use, then spell a few new words with each rule.",
+      "standards": [
+        "L.3.2.e"
+      ]
+    },
+    {
+      "id": "g3-ready-118",
+      "prompt": "'Spell these words. You haven't practiced them, so use patterns you know: flight, toast, growl, burning, pumpkin, sunflower, rebuild, painless.'",
+      "lookFor": "Spells at least 6 of 8 right, using patterns such as igh, oa, ow, ur, two words in a compound word, the prefix re- and the suffix -less. Misspellings still follow a sensible pattern.",
+      "ifNotYet": "Go back to unit L01, lesson 7. Build word families on a list (night, light, flight, bright) and spell long words one syllable at a time.",
+      "standards": [
+        "L.3.2.f"
+      ]
+    },
+    {
+      "id": "g3-ready-119",
+      "prompt": "'Choose two words from your writing that you aren't sure you spelled right. Check them in the dictionary.'",
+      "lookFor": "Uses alphabetical order and the guide words at the top of the page to find each word, and corrects any misspelling.",
+      "ifNotYet": "Go back to unit L01, lesson 7. Play a dictionary race: say a word, and see how fast your child can find its page using the guide words.",
+      "standards": [
+        "L.3.2.g"
+      ]
+    },
+    {
+      "id": "g3-ready-120",
+      "prompt": "Write: The bee went to the flower. The wind was strong. 'Change some words to make these sentences more exciting or clearer.'",
+      "lookFor": "Swaps plain words for exact or lively ones (for example zoomed or darted for went, howled or roared for was strong) and can say why the new word is better.",
+      "ifNotYet": "Go back to unit L01, lesson 4 (Comparing words and choosing words for effect). Make a list of stronger words for went and said, and use one in each new piece of writing.",
+      "standards": [
+        "L.3.3.a"
+      ]
+    },
+    {
+      "id": "g3-ready-121",
+      "prompt": "'How might you say this to a friend: Do you want to come over?' Then write: So, like, bees are super cool 'cause they make honey and stuff. 'Write this the way it should look in a report.'",
+      "lookFor": "Says a casual version, such as 'Wanna come over?' Writes something like 'Bees are interesting because they make honey.', without like, so, 'cause and stuff. Says that written English for school uses full words and complete sentences.",
+      "ifNotYet": "Go back to unit L01, lesson 4. Play 'Say it, write it': say a sentence the way you'd talk, then write it the way a report would.",
+      "standards": [
+        "L.3.3.b"
+      ]
+    },
+    {
+      "id": "g3-ready-122",
+      "prompt": "'Listen: The soil was so parched that the plants drooped until we watered them. What does parched mean? Which words helped you?'",
+      "lookFor": "Very dry. Clues: the plants drooped, and they needed watering.",
+      "ifNotYet": "Go back to unit L02, lesson 1 (Clues in the sentence). When you read together, stop at a new word and ask 'What else in the sentence helps?' before saying what it means.",
+      "standards": [
+        "L.3.4.a"
+      ]
+    },
+    {
+      "id": "g3-ready-123",
+      "prompt": "'What does each word mean: agreeable and disagreeable; heat and preheat; comfortable and uncomfortable; care and careless?'",
+      "lookFor": "Agreeable: pleasant or easy to get along with; disagreeable: not pleasant. Heat: make hot; preheat: heat before (like an oven before baking). Uncomfortable: not comfortable. Careless: without care.",
+      "ifNotYet": "Go back to unit L02, lesson 2 (Prefixes and suffixes on words you know). Add prefixes and suffixes to known words with cards, and say the new meaning each time.",
+      "standards": [
+        "L.3.4.b"
+      ]
+    },
+    {
+      "id": "g3-ready-124",
+      "prompt": "'You know the word company, a group of people who are together. What do you think a companion is?' Then: 'You know telephone and microphone. What do you think phone has to do with? What might a headphone do?'",
+      "lookFor": "A companion is someone who goes along with you or keeps you company. Phone has to do with sound, so a headphone brings sound to your ears.",
+      "ifNotYet": "Go back to unit L02, lesson 3 (Root words and word families). Make word-family webs with a root in the middle (graph, port, phone) and talk about what all the words share.",
+      "standards": [
+        "L.3.4.c"
+      ]
+    },
+    {
+      "id": "g3-ready-125",
+      "prompt": "'Use the glossary of Honeybees at Work: what is a colony?' Then: 'Look up bloom in the dictionary. Which meaning fits this sentence: The sunflowers bloomed in August?'",
+      "lookFor": "Colony: a big family of bees that live and work together. Bloom: to make flowers, the action meaning, not the meaning a flower.",
+      "ifNotYet": "Go back to unit L02, lesson 4 (Glossaries and dictionaries, print and digital). Look up one word a day and read all its meanings, then choose the one that fits the sentence.",
+      "standards": [
+        "L.3.4.d"
+      ]
+    },
+    {
+      "id": "g3-ready-126",
+      "prompt": "'What does take steps mean in each sentence: The baby took her first steps. The town took steps to keep the bees safe.' Then: 'If I say I'm all ears, what do I mean?'",
+      "lookFor": "Literal: the baby walked. Nonliteral: the town did things to make it happen. I'm all ears means I'm listening carefully.",
+      "ifNotYet": "Go back to unit L02, lesson 5 (Literal and nonliteral meanings). Draw a saying two ways: what the words say and what they mean.",
+      "standards": [
+        "L.3.5.a"
+      ]
+    },
+    {
+      "id": "g3-ready-127",
+      "prompt": "'Tell me about someone you know who is helpful. Describe a place that is noisy. When have you felt proud?'",
+      "lookFor": "A real example for each word that fits its meaning, with a detail.",
+      "ifNotYet": "Go back to unit L02, lesson 6 (Words in real life, and words for time and place). Each day, pick a describing word and find an example of it in your day.",
+      "standards": [
+        "L.3.5.b"
+      ]
+    },
+    {
+      "id": "g3-ready-128",
+      "prompt": "'Put these in order, from least sure to most sure: knew, wondered, believed, suspected.' Then: 'From least scared to most scared: terrified, nervous, scared.'",
+      "lookFor": "wondered, suspected, believed, knew. nervous, scared, terrified.",
+      "ifNotYet": "Go back to unit L02, lesson 7 (Shades of meaning: thinking words and how sure). Line word cards up on a paint-strip scale from light to strong.",
+      "standards": [
+        "L.3.5.c"
+      ]
+    },
+    {
+      "id": "g3-ready-129",
+      "prompt": "'Tell me about something you did yesterday, using at least three of these words: after, before, meanwhile, finally, beneath, above.'",
+      "lookFor": "Uses at least three of the words correctly (for example 'After lunch we went to the park. Meanwhile, the dog slept beneath the table.').",
+      "ifNotYet": "Go back to unit L02, lessons 4 and 6. Retell your day at bedtime using one time word and one place word from a list on the fridge.",
+      "standards": [
+        "L.3.6"
+      ]
+    },
+    {
+      "id": "g3-ready-130",
+      "prompt": "Look back at the dialogue in your child's story. 'Check the dialogue: are the quotation marks and commas in the right places?'",
+      "lookFor": "Quotation marks around the exact spoken words, a comma (or question mark or exclamation point) between the spoken words and the speaker tag, and fixes any that are missing.",
+      "ifNotYet": "Go back to unit W02, lesson 2 and unit L01, lesson 6. Write a short conversation together, one line each, and punctuate it as you go.",
+      "standards": [
+        "W.3.3.b",
+        "L.3.2.c"
+      ]
+    },
+    {
+      "id": "g3-ready-131",
+      "prompt": "'Is your story told in the past tense all the way through? Find two time words and two past tense verbs.'",
+      "lookFor": "Keeps the same tense through the story (or fixes a slip), names two time words and two past tense verbs.",
+      "ifNotYet": "Go back to unit W02, lesson 3 and unit L01, lesson 3. Read a story aloud and listen for a verb that sounds out of time.",
+      "standards": [
+        "W.3.3.c",
+        "L.3.1.e"
+      ]
+    },
+    {
+      "id": "g3-ready-132",
+      "prompt": "'Pick two plain words in your story, like went or said, and swap them for stronger words. Read me the new sentences.'",
+      "lookFor": "Finds two plain words and replaces them with exact or lively words that fit (for example whispered for said, raced for went).",
+      "ifNotYet": "Go back to unit W02, lesson 4 and unit L01, lesson 4. During each revision, choose one word to make stronger.",
+      "standards": [
+        "W.3.5",
+        "L.3.3.a"
+      ]
+    },
+    {
+      "id": "g3-ready-133",
+      "prompt": "Use the Garden Harvest bar graph from the math days. 'Give me a short report on the harvest: what did the garden grow most and least of, and how many more?'",
+      "lookFor": "Speaks clearly in complete sentences: the garden grew the most tomatoes (35) and the fewest peppers (15), 20 more tomatoes than peppers.",
+      "ifNotYet": "Go back to unit W03, lesson 6 and unit M08, lesson 4. Make a bar graph about your family and give a 30-second report on it.",
+      "standards": [
+        "SL.3.4",
+        "3.MD.B.3"
+      ]
+    },
+    {
+      "id": "g3-ready-134",
+      "prompt": "Read this aloud once while your child listens: 'The garden club has 4 rows of tomato plants with 6 plants in each row. Then they plant 9 more.' 'What numbers did you hear? How many tomato plants are there now?'",
+      "lookFor": "Remembers 4 rows, 6 in each and 9 more. 4 × 6 = 24 and 24 + 9 = 33 plants.",
+      "ifNotYet": "Go back to unit W03, lesson 5 and unit M04, lesson 1. Read story problems aloud and have your child retell them before solving.",
+      "standards": [
+        "SL.3.2",
+        "3.OA.D.8"
+      ]
+    },
+    {
+      "id": "g3-ready-135",
+      "prompt": "Write: replant, unhelpful, rewind, thankful. 'Read each word. What does it mean?'",
+      "lookFor": "Reads each word. Replant: plant again. Unhelpful: not helpful. Rewind: wind back again. Thankful: full of thanks.",
+      "ifNotYet": "Go back to unit F01, lesson 1 and unit L02, lesson 2. Take a known word, add a prefix or suffix card, read it and say the new meaning.",
+      "standards": [
+        "RF.3.3.a",
+        "L.3.4.b"
+      ]
+    },
+    {
+      "id": "g3-ready-136",
+      "prompt": "At the computer, with the typed opinion piece open: 'Type a title at the top, with capitals in the right places.'",
+      "lookFor": "A title with the first word and the important words capitalized, typed with the shift key.",
+      "ifNotYet": "Go back to unit L01, lesson 6 and unit W02, lesson 6. Each time your child types a piece, add a title and check its capitals together.",
+      "standards": [
+        "L.3.2.a",
+        "W.3.6"
+      ]
+    }
+  ]
+}

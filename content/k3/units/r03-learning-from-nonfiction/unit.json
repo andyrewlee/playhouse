@@ -1,0 +1,183 @@
+{
+  "id": "k3-r03",
+  "number": 23,
+  "title": "Learning from Nonfiction",
+  "theme": "Reading, Writing, Speaking and Language",
+  "weeks": [9, 10, 11, 12, 13],
+  "lessons": ["k3-r03-l01", "k3-r03-l02", "k3-r03-l03", "k3-r03-l04", "k3-r03-l05", "k3-r03-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "k3-r03-check-04",
+      "prompt": "While you read, notice: does your child listen, look, point, or ask questions?",
+      "lookFor": "Listens through most of the reading and reacts or asks.",
+      "ifNotYet": "Revisit k3-r03-l01. Play: One nonfiction book a week from the library on a topic your child picks; read it with a question in mind. Invite them to point to photos and ask questions while you read. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RI.K.10"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r03-l01"]
+    },
+    {
+      "id": "k3-r03-check-01",
+      "prompt": "After reading: 'What was this book mostly about?'",
+      "lookFor": "Frogs.",
+      "ifNotYet": "Revisit k3-r03-l01, k3-r03-l02. Play: 'What is this book mostly about?' after each nonfiction read, then 'Tell me one fact.' Hold up fingers for each key detail your child remembers. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RI.K.2"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r03-l01", "k3-r03-l02"]
+    },
+    {
+      "id": "k3-r03-check-03",
+      "prompt": "Remind your child of the purpose: 'We wanted to find out how a frog catches its food. Did we find out?'",
+      "lookFor": "Yes: with its long, sticky tongue.",
+      "ifNotYet": "Revisit k3-r03-l01. Play: One nonfiction book a week from the library on a topic your child picks; read it with a question in mind. Invite them to point to photos and ask questions while you read. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RI.K.10"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r03-l01"]
+    },
+    {
+      "id": "k3-r03-check-05",
+      "prompt": "'Where does a mother frog lay her eggs?'",
+      "lookFor": "In a pond (in the water).",
+      "ifNotYet": "Revisit k3-r03-l02. Play: Fact hunt: before reading a nonfiction book, ask one question; listen for the answer together. Your child asks you one question about the book; you find the answer together. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RI.K.1"],
+      "milestone": "Secure (mastered): 2 or more of 2 points, with no item at 0 (about 80%). Developing: 1 to 1 points, or any item at 0. Not yet: fewer than 1 points.",
+      "lessons": ["k3-r03-l02"]
+    },
+    {
+      "id": "k3-r03-check-07",
+      "prompt": "Show the frog picture. Reread: 'Frogs have strong back legs for jumping far.' 'Point to the part of the picture the words are talking about.'",
+      "lookFor": "Points to the back legs.",
+      "ifNotYet": "Revisit k3-r03-l03. Play: Picture and words match: read a sentence, your child points to the part of the photo it talks about. Cover the words and ask what they can learn from the picture alone. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RI.K.7"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r03-l03"]
+    },
+    {
+      "id": "k3-r03-check-09",
+      "prompt": "'What happens to a tadpole as it grows?'",
+      "lookFor": "It grows back legs, then front legs, its tail gets shorter, and it becomes a frog.",
+      "ifNotYet": "Revisit k3-r03-l04. Play: Talk about how two things connect: 'What happened first? Then what happened because of it?' (egg, tadpole, frog). Draw a simple life cycle or before/after picture together. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RI.K.3"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r03-l04"]
+    },
+    {
+      "id": "k3-r03-check-11",
+      "prompt": "'The author says frogs are good neighbors for people. What reason does the author give?'",
+      "lookFor": "They eat mosquitoes and other bugs that bother us and harm gardens.",
+      "ifNotYet": "Revisit k3-r03-l05. Play: 'The author says ___. How does the author know? What reasons does the book give?' on one page per book. Play 'Because': you make a claim, your child gives a reason (dogs are good pets because...). Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RI.K.8"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r03-l05"]
+    },
+    {
+      "id": "k3-r03-check-02",
+      "prompt": "'Tell me two things you learned about frogs.'",
+      "lookFor": "Any two true details: start as eggs, tadpoles, sticky tongue, strong legs, eat bugs, wet skin.",
+      "ifNotYet": "Revisit k3-r03-l01, k3-r03-l02. Play: 'What is this book mostly about?' after each nonfiction read, then 'Tell me one fact.' Hold up fingers for each key detail your child remembers. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RI.K.2"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r03-l01", "k3-r03-l02"]
+    },
+    {
+      "id": "k3-r03-check-06",
+      "prompt": "'What do frogs use their strong back legs for?'",
+      "lookFor": "Jumping far.",
+      "ifNotYet": "Revisit k3-r03-l02. Play: Fact hunt: before reading a nonfiction book, ask one question; listen for the answer together. Your child asks you one question about the book; you find the answer together. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RI.K.1"],
+      "milestone": "Secure (mastered): 2 or more of 2 points, with no item at 0 (about 80%). Developing: 1 to 1 points, or any item at 0. Not yet: fewer than 1 points.",
+      "lessons": ["k3-r03-l02"]
+    },
+    {
+      "id": "k3-r03-check-08",
+      "prompt": "'What can you learn from this picture that the words didn't tell us?'",
+      "lookFor": "Any picture detail: its color, bumpy skin, big eyes, webbed feet, where it sits.",
+      "ifNotYet": "Revisit k3-r03-l03. Play: Picture and words match: read a sentence, your child points to the part of the photo it talks about. Cover the words and ask what they can learn from the picture alone. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RI.K.7"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r03-l03"]
+    },
+    {
+      "id": "k3-r03-check-10",
+      "prompt": "'How are frog eggs and tadpoles connected?'",
+      "lookFor": "The eggs hatch into tadpoles.",
+      "ifNotYet": "Revisit k3-r03-l04. Play: Talk about how two things connect: 'What happened first? Then what happened because of it?' (egg, tadpole, frog). Draw a simple life cycle or before/after picture together. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RI.K.3"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r03-l04"]
+    },
+    {
+      "id": "k3-r03-check-12",
+      "prompt": "'The author says a frog's skin must stay wet. Why?'",
+      "lookFor": "Because frogs drink water and take in air through their skin.",
+      "ifNotYet": "Revisit k3-r03-l05. Play: 'The author says ___. How does the author know? What reasons does the book give?' on one page per book. Play 'Because': you make a claim, your child gives a reason (dogs are good pets because...). Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RI.K.8"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r03-l05"]
+    },
+    {
+      "id": "k3-r03-check-13",
+      "prompt": "Read Frog Facts. 'What did both books tell us?'",
+      "lookFor": "Frogs start as eggs and become tadpoles; frogs take in water through their skin.",
+      "ifNotYet": "Revisit k3-r03-l06. Play: Read two books (or two pages) on the same topic and sort facts: in both, only in book 1, only in book 2. Compare a photo book and a drawing book about the same animal. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RI.K.9"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r03-l06"]
+    },
+    {
+      "id": "k3-r03-check-15",
+      "prompt": "Say a wrong fact on purpose: 'So frogs catch bugs with their feet, right?'",
+      "lookFor": "'No, with their tongue!'",
+      "ifNotYet": "Revisit k3-r03-l06, k3-r01-l04. Play: 'Did I get it right?': retell a story with a mistake; your child catches and fixes it. After reading, they ask you one question about the book. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["SL.K.2"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r03-l06"]
+    },
+    {
+      "id": "k3-r03-check-14",
+      "prompt": "'What did only the second book tell us?'",
+      "lookFor": "Frogs don't live in Antarctica; some are tiny as a fingernail; some rest in the mud in winter.",
+      "ifNotYet": "Revisit k3-r03-l06. Play: Read two books (or two pages) on the same topic and sort facts: in both, only in book 1, only in book 2. Compare a photo book and a drawing book about the same animal. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["RI.K.9"],
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r03-l06"]
+    },
+    {
+      "id": "k3-r03-check-16",
+      "prompt": "'Is there anything about frogs you want me to explain or read again? Or ask me a question.'",
+      "lookFor": "Any real question or request ('What's Antarctica?', 'Read the tadpole part again').",
+      "ifNotYet": "Revisit k3-r03-l06, k3-r01-l04. Play: 'Did I get it right?': retell a story with a mistake; your child catches and fixes it. After reading, they ask you one question about the book. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "standards": ["SL.K.2"],
+      "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "lessons": ["k3-r03-l06"]
+    },
+    {
+      "id": "k3-r03-check-m1",
+      "prompt": "Show the frog picture. 'Point to something in the picture that the book told us about. What did the book say about it?'",
+      "lookFor": "For example, the back legs: 'strong back legs for jumping far'. Does the fact your child tells match what they point to?",
+      "ifNotYet": "Revisit k3-r03-l02, k3-r03-l03. Play: Picture and fact: with any nonfiction book, your child points to a picture and you find the sentence about it together. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["RI.K.7", "RI.K.1"],
+      "lessons": ["k3-r03-l02", "k3-r03-l03"]
+    },
+    {
+      "id": "k3-r03-check-m2",
+      "prompt": "'The author says frogs are amazing. What does the book tell us that shows it?' Then: 'Tell me how a tadpole turns into a frog, in order.'",
+      "lookFor": "A reason such as strong legs for jumping far or a sticky tongue for bugs; back legs, front legs, tail gets shorter, frog. Does your child use the book, not only what they already knew?",
+      "ifNotYet": "Revisit k3-r03-l04, k3-r03-l05. Play: Why and how: after a nonfiction read-aloud, ask 'How does the book show that?' and 'What happens first, next, last?'. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
+      "standards": ["RI.K.8", "RI.K.3"],
+      "lessons": ["k3-r03-l04", "k3-r03-l05"]
+    }
+  ],
+  "manipulativePdfs": [
+    "printables/pdf/k3-pr-picture-cards.pdf",
+    "printables/pdf/k3-pr-sorting-mats.pdf",
+    "printables/pdf/k3-pr-question-word-cards.pdf",
+    "printables/pdf/k3-pr-story-map.pdf",
+    "printables/pdf/k3-pr-writing-paper.pdf",
+    "printables/pdf/k3-pr-writing-frames.pdf"
+  ]
+}

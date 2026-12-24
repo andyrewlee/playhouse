@@ -1,0 +1,134 @@
+{
+  "id": "k2-u01-l05",
+  "order": 5,
+  "title": "Counting Song to 20; Touch and Count to 10",
+  "strand": "math",
+  "domain": "counting-cardinality",
+  "standards": ["K.CC.A.1", "K.CC.B.4.a", "K.CC.B.5"],
+  "skills": ["cc-rote-count", "cc-one-to-one"],
+  "foundations": [
+    "ELOF P-MATH 1",
+    "ELOF P-MATH 3",
+    "CA PLF Number Sense 1.1",
+    "CA PLF Number Sense 1.4"
+  ],
+  "objective": "I can say the numbers from 1 to 20, and I can touch and count up to 10 things, one number for each thing.",
+  "objectiveChild": "I can say the numbers from 1 to 20, and I can touch and count up to 10 things, one number for each thing.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "10 to 12 small things to count (crackers, blocks, toy cars, buttons)",
+    "2 plates or bowls",
+    "a stuffed animal or puppet",
+    "the 1-20 number path",
+    "counters or coins for Day 2"
+  ],
+  "manipulatives": ["number-path", "counters"],
+  "vocabulary": ["count", "one number for each", "touch, move", "number path", "teen numbers"],
+  "checks": [
+    {
+      "id": "k2-u01-l05-check",
+      "prompt": "During snack or play, Say: \"Can you count to 20 for me? Let's stomp it.\" Then put out 10 objects in a line. Say: \"Count these for me.\"",
+      "lookFor": "says 1 to 20 in order with no skips or repeats; counts 10 objects in a line touching and moving each once; on 2 different days.",
+      "ifNotYet": "Almost: counts to 20 with help on 1 or 2 teen numbers; counts up to 7 or 8 correctly but loses track with 10.\nNot yet: counts to 10 but not past it; or says numbers without matching them to objects.",
+      "standards": ["K.CC.A.1", "K.CC.B.4.a"],
+      "ifEasy": "Count a pile, not a line. Mix up 8 objects in a pile. Your child must find a way to keep track (moving them works best).",
+      "milestone": "Counts aloud from 1 to 20 with no skipped or repeated numbers, and counts a line of up to 10 objects by touching and moving each one once, on 2 different days, in 2 formats (moving objects plate to plate, and counters on the number path)."
+    }
+  ],
+  "printablePdfs": ["printables/u01/k2-u01-l05.pdf"],
+  "printableSpec": {
+    "page_title": "Count With Me",
+    "instructions_for_parent": "Read each line aloud. For counting pictures, have your child touch each one with a finger as they say one number. Your child may not know numerals past 5 yet; read the numbers to them. If your child doesn't write numbers yet, you write the number they tell you, or they draw that many dots.",
+    "sections": [
+      {
+        "type": "number_line",
+        "prompt": "Touch each box and count to 20 with your grown-up. Jump at 10 and at 20!",
+        "from": 1,
+        "to": 20,
+        "blanks": []
+      },
+      {
+        "type": "count_and_circle",
+        "prompt": "Touch and count. Circle how many.",
+        "items": [
+          {"picture": "apple", "count": 3, "choices": [2, 3, 4]},
+          {"picture": "star", "count": 5, "choices": [4, 5, 6]},
+          {"picture": "fish", "count": 4, "choices": [3, 4, 5]}
+        ]
+      },
+      {
+        "type": "count_and_write",
+        "prompt": "Touch and count each one. Tell your grown-up how many. Write the number or draw that many dots.",
+        "items": [{"picture": "ball", "count": 7}, {"picture": "car", "count": 10}]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Let's count to 20! One, two, three, four, five, six, seven, eight, nine, ten. Jump!",
+        "show": {"numeral": "10"}
+      },
+      {
+        "type": "listen",
+        "say": "Now the teen numbers. Say them with me: eleven, twelve, thirteen, fourteen, fifteen.",
+        "word": "eleven twelve thirteen fourteen fifteen"
+      },
+      {
+        "type": "listen",
+        "say": "Keep going: sixteen, seventeen, eighteen, nineteen, twenty! Big jump!",
+        "word": "sixteen seventeen eighteen nineteen twenty"
+      },
+      {
+        "type": "count",
+        "say": "Tap each apple as you count. How many?",
+        "picture": "apple",
+        "count": 4,
+        "arrangement": "line",
+        "options": [3, 4],
+        "answer": 4
+      },
+      {
+        "type": "count",
+        "say": "Tap each star as you count. How many?",
+        "picture": "star",
+        "count": 5,
+        "arrangement": "line",
+        "options": [5, 6, 4],
+        "answer": 5
+      },
+      {
+        "type": "build",
+        "say": "Put 6 strawberries on the plate. Count as you go.",
+        "target": 6,
+        "container": "plate",
+        "item": "strawberry"
+      },
+      {
+        "type": "count",
+        "say": "Tap each fish as you count. How many?",
+        "picture": "fish",
+        "count": 4,
+        "arrangement": "scatter",
+        "options": [3, 5, 4],
+        "answer": 4
+      },
+      {
+        "type": "build",
+        "say": "Put 10 cookies on the plate. One number for each.",
+        "target": 10,
+        "container": "plate",
+        "item": "cookie"
+      },
+      {
+        "type": "show",
+        "say": "Now count real things with your grown-up. Touch each one and move it.",
+        "show": {"picture": "blocks"}
+      },
+      {"type": "done", "say": "You counted carefully, one number for each thing!"}
+    ]
+  }
+}

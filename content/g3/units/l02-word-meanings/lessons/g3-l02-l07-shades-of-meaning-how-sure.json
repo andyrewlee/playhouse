@@ -1,0 +1,140 @@
+{
+  "id": "g3-l02-l07",
+  "order": 7,
+  "title": "Shades of meaning: thinking words and how sure",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.3.5.c"],
+  "objective": "Your child tells apart related words that describe a state of mind or how sure someone is, such as knew, believed, suspected, heard and wondered, and maybe, probably and definitely. They line the words up from least sure to most sure, explain what evidence each word suggests (seeing it yourself, a clue, someone telling you, no idea yet) and choose the exact word for a situation.",
+  "objectiveChild": "I can tell how sure someone is from the word they use, and choose the word that shows exactly what I know.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Index cards",
+    "A marker",
+    "Masking tape or a long piece of string",
+    "Sticky notes",
+    "A cracker or cookie jar with crackers",
+    "A stuffed animal",
+    "An empty snack wrapper",
+    "A paper bag",
+    "10 small objects in two colors, such as 8 red and 2 blue crayons or blocks",
+    "Pebbles, pennies or dried beans",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "shades of meaning", "meaning": "Small differences between words that mean almost the same thing."},
+    {"word": "certain", "meaning": "Completely sure, with no doubt."},
+    {"word": "suspect", "meaning": "To think something is probably true because of a clue, without being sure."},
+    {"word": "believe", "meaning": "To think something is true and feel fairly sure about it."},
+    {"word": "wonder", "meaning": "To want to know something and not know the answer yet."},
+    {"word": "evidence", "meaning": "Facts or things you see that show whether something is true."}
+  ],
+  "prerequisites": ["g3-l02-l06"],
+  "checks": [
+    {
+      "id": "g3-l02-l07-c1",
+      "prompt": "Mix up cards for knew, wondered and suspected. Say: 'Put these in order from least sure to most sure, and tell me how you know.'",
+      "lookFor": "wondered, suspected, knew. Wondered means no answer yet, suspected means a clue makes you think so, knew means you are certain.",
+      "ifNotYet": "Use the sureness line with one set a day for a few days, and make up a mystery for each word: the missing cookies, the noise in the night.",
+      "standards": ["L.3.5.c"],
+      "milestone": "Secure: the right order and a reason for each word, with no hint."
+    },
+    {
+      "id": "g3-l02-l07-c2",
+      "prompt": "Say: 'Leo heard that the pool is closed. Mia knew that the pool is closed because she saw the sign on the gate. Who is more sure? Why?'",
+      "lookFor": "Mia, because she saw it herself. Leo only heard it from someone else, so it might not be true.",
+      "ifNotYet": "Act it out: whisper a message to your child, then show them a note that says the same thing. Ask, 'Which time did you hear it, and which time did you see it?'",
+      "standards": ["L.3.5.c"],
+      "milestone": "Secure: picks Mia and explains heard versus knew, with no hint."
+    },
+    {
+      "id": "g3-l02-l07-c3",
+      "prompt": "Say: 'Dark clouds are rolling in, but it isn't raining yet. Finish the sentence with maybe, probably or definitely: It will ___ rain soon. Why that word?'",
+      "lookFor": "Probably, because dark clouds are a strong clue but it hasn't started, so you can't be certain.",
+      "ifNotYet": "Put maybe, probably and definitely on the sureness line and talk about what you would need to see for each one. Try a new weather sentence each morning for a few days.",
+      "standards": ["L.3.5.c"],
+      "milestone": "Secure: probably, with a reason about the evidence."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-l02-l07.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Shades of meaning: thinking words and how sure",
+        "instructions_parent": "Read each item aloud if that helps. Your child circles the word that fits in 3 to 6 and writes the other answers on the lines.",
+        "items": [
+          {"type": "problem", "text": "Put in order from least sure to most sure: knew, wondered, suspected.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Put in order from least sure to most sure: definitely, maybe, probably.", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Which word fits: Siddharth ___ the back door was locked, because he tried the handle himself.", "choices": ["knew", "wondered"]},
+          {"type": "choice", "text": "Which word fits: I ___ my sister hid my book, because she was giggling.", "choices": ["knew", "suspected"]},
+          {"type": "choice", "text": "Which word fits: I ___ from a classmate that we have a new teacher.", "choices": ["heard", "knew"]},
+          {"type": "choice", "text": "Which word fits: Diego looked up at the stars from his tent and ___ how far away they were.", "choices": ["knew", "wondered"]},
+          {"type": "problem", "text": "The ground is wet and there are puddles everywhere. Did it maybe, probably or definitely rain? Why?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Hana says, \"I know the ice cream shop is open.\" Hana's friend told her this. Which word should Hana use instead?", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Write one sentence about something you know and one about something you wonder.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A scientist says, \"We believe this dinosaur had feathers.\" Why might the scientist say believe instead of know?", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Some words tell how sure someone is. Wondered means not sure at all. Suspected means a clue makes you think so. Knew means you are certain.", "show": {"text": "wondered, suspected, believed, knew"}},
+      {
+        "type": "order",
+        "say": "Put the words in order, from least sure to most sure.",
+        "items": [{"text": "wondered"}, {"text": "suspected"}, {"text": "knew"}],
+        "hints": ["Which word means you don't know the answer yet?", "Knew means you are certain. Where does it go?"]
+      },
+      {
+        "type": "choose",
+        "say": "I saw the empty cookie jar with my own eyes. I ___ the cookies were gone. Which word fits best?",
+        "options": [{"text": "knew"}, {"text": "wondered"}, {"text": "suspected"}],
+        "answer": 0,
+        "hints": ["Did you see it yourself, or just guess?", "If you saw it with your own eyes, how sure are you?"],
+        "praise": "Yes. You saw it, so you knew."
+      },
+      {
+        "type": "choose",
+        "say": "My brother had crumbs on his shirt and a guilty smile. I ___ he ate the last cookie. Which word fits best?",
+        "options": [{"text": "knew"}, {"text": "suspected"}, {"text": "wondered"}],
+        "answer": 1,
+        "hints": ["Did you see him eat it, or do you have clues?", "Crumbs are a clue but not proof. Which word means you think so because of a clue?"],
+        "praise": "Right. Clues make you suspect, but you aren't certain."
+      },
+      {
+        "type": "choose",
+        "say": "My friend told me that school might start late tomorrow. I ___ it from my friend. Which word fits best?",
+        "options": [{"text": "knew"}, {"text": "wondered"}, {"text": "heard"}],
+        "answer": 2,
+        "hints": ["Where did the news come from?", "When someone tells you something, you didn't see it yourself. Which word fits?"],
+        "praise": "Yes. You heard it, so it is worth checking."
+      },
+      {
+        "type": "order",
+        "say": "Put these in order, from least sure to most sure.",
+        "items": [{"text": "maybe"}, {"text": "probably"}, {"text": "definitely"}],
+        "hints": ["Which word means it might happen, or might not?", "Definitely means for sure. Where does it go?"]
+      },
+      {
+        "type": "choose",
+        "say": "Dark clouds are rolling in, but it isn't raining yet. It will ___ rain soon. Which word fits best?",
+        "options": [{"text": "definitely"}, {"text": "never"}, {"text": "probably"}],
+        "answer": 2,
+        "hints": ["Dark clouds are a strong clue. Is it raining yet?", "You have a good clue but you can't be certain. Which word fits?"],
+        "praise": "Right. A good clue means probably, not definitely."
+      },
+      {
+        "type": "choose",
+        "say": "Ella looked at the strange box on the porch. She ___ what could be inside. Which word fits best?",
+        "options": [{"text": "knew"}, {"text": "wondered"}, {"text": "suspected"}],
+        "answer": 1,
+        "hints": ["Does Ella have any clue about what is inside?", "Which word means wanting to know without having an answer yet?"],
+        "praise": "Yes. With no clue yet, she wondered."
+      },
+      {"type": "done", "say": "You chose words that show exactly how sure you are!", "offscreen": "At dinner, each person tells one thing they know, one thing they suspect and one thing they wonder about."}
+    ]
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "id": "g5-l01-l03",
+  "order": 3,
+  "title": "The perfect tenses: had walked, have walked, will have walked",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.5.1.b"],
+  "objective": "Your child forms and uses the three perfect tenses: past perfect (I had walked) for an action finished before another past action, present perfect (I have walked) for an action that happened at an unstated time before now or is still going on, and future perfect (I will have walked) for an action that will be finished by a time in the future. Your child uses the past participle, including irregular ones such as eaten, written, gone and swum.",
+  "objectiveChild": "I can use had walked, have walked and will have walked to show when an action is finished.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A long strip of paper for a timeline",
+    "Tape",
+    "Sticky notes",
+    "A marker",
+    "8 index cards",
+    "A stuffed animal",
+    "A cracker",
+    "Scissors",
+    "Lined paper",
+    "A pencil",
+    "An envelope"
+  ],
+  "vocabulary": [
+    {"word": "perfect tense", "meaning": "A verb form made with had, has, have or will have and a past participle. It shows that an action is finished by a certain time."},
+    {"word": "past participle", "meaning": "The verb form used after had, has and have: walked, eaten, written, gone."},
+    {"word": "past perfect", "meaning": "had plus a past participle, for an action finished before another past action: I had eaten when Dad got home."},
+    {"word": "present perfect", "meaning": "has or have plus a past participle, for something that happened before now or is still going on: I have read that book. We have lived here for six years."},
+    {"word": "future perfect", "meaning": "will have plus a past participle, for an action that will be finished by a future time: By June I will have read ten books."},
+    {"word": "irregular verb", "meaning": "A verb that doesn't add -ed to make its past forms: eat, ate, eaten; go, went, gone."}
+  ],
+  "prerequisites": ["g5-l01-l02", "g4-l01-l03"],
+  "checks": [
+    {
+      "id": "g5-l01-l03-c1",
+      "prompt": "Say: 'Use finish in each sentence. When the bell rang yesterday, I ___ my test. So far this week, I ___ two tests. By Friday afternoon, I ___ all my tests.'",
+      "lookFor": "had finished; have finished; will have finished.",
+      "ifNotYet": "For a few days, place two events on the paper timeline, ask 'Which one was done first?' and say the sentence with had, have or will have.",
+      "standards": ["L.5.1.b"],
+      "milestone": "Secure: all three forms right."
+    },
+    {
+      "id": "g5-l01-l03-c2",
+      "prompt": "Say: 'Fix the verb in each sentence. She has wrote three letters. We had ate before the movie. By noon they will have went home.'",
+      "lookFor": "has written; had eaten; will have gone.",
+      "ifNotYet": "Play Participle match for a few days with four irregular verbs a day, saying each one as I eat, I ate, I have eaten.",
+      "standards": ["L.5.1.b"],
+      "milestone": "Secure: all three participles right."
+    },
+    {
+      "id": "g5-l01-l03-c3",
+      "prompt": "Write: 'When we got to the station, the train had left.' Ask: 'Which happened first, and how does the verb tell you?'",
+      "lookFor": "The train left first. Had left is past perfect, which shows an action finished before another past action (we got to the station).",
+      "ifNotYet": "For a few days, act out two quick actions in a row (clap, then sit) and say, 'When I sat down, I had clapped.'",
+      "standards": ["L.5.1.b"],
+      "milestone": "Secure: the right event named, with had as the reason."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-l01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "The perfect tenses: had walked, have walked, will have walked",
+        "instructions_parent": "Your child writes the verb in each blank or the fixed sentence on the line. Read the sentences aloud with them if that helps.",
+        "items": [
+          {"type": "problem", "text": "Present perfect of play: Dmitri and I ___ this card game twice already.", "answer": "none"},
+          {"type": "problem", "text": "Past perfect of finish: The marathon ___ by the time our bus got downtown.", "answer": "none"},
+          {"type": "problem", "text": "Future perfect of plant: By April, Grandpa ___ all the seeds.", "answer": "none"},
+          {"type": "problem", "text": "Fix the verb: I have saw that movie twice.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fix the verb: By the time the guests came, Mom had took the cake out of the oven.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which happened first? When I opened the door, the cat had run outside.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Present perfect of go: Wanjiru ___ to soccer camp every summer since she was eight.", "answer": "none"},
+          {"type": "problem", "text": "Finish with the past perfect: Before the storm hit, we ___.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Finish with the future perfect: By the end of this school year, I ___.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write one sentence with each perfect tense about a pet or an animal you like.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Perfect tenses show an action that is finished by a certain time. Had walked, have walked, will have walked.", "show": {"text": "By the time we arrived, the movie had started."}},
+      {
+        "type": "choose",
+        "say": "Which one fits? By the time we arrived, the movie ___.",
+        "options": [{"text": "had started"}, {"text": "has started"}, {"text": "will have started"}],
+        "answer": 0,
+        "hints": ["Arrived is in the past. Did the movie start before or after we arrived?", "Finished before another past action uses which helping verb?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one fits? So far this month, I ___ three books.",
+        "options": [{"text": "had read"}, {"text": "have read"}, {"text": "will have read"}],
+        "answer": 1,
+        "hints": ["So far means up to right now. Past, now, or future?", "Which helping verb connects the past to now: had, have or will have?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one fits? By next June, we ___ in this house for ten years.",
+        "options": [{"text": "had lived"}, {"text": "have lived"}, {"text": "will have lived"}],
+        "answer": 2,
+        "hints": ["By next June is in the future. Which helping verbs look ahead?", "Finished by a future time uses will have."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is written correctly?",
+        "options": [{"text": "She has wrote a letter."}, {"text": "She has written a letter."}, {"text": "She has writed a letter."}],
+        "answer": 1,
+        "hints": ["After has, we need the past participle. Say it: I write, I wrote, I have...", "Write is irregular. It doesn't add -ed."]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each verb: past perfect, present perfect or future perfect?",
+        "bins": [{"text": "Past perfect"}, {"text": "Present perfect"}, {"text": "Future perfect"}],
+        "items": [{"text": "had eaten", "bin": 0}, {"text": "has gone", "bin": 1}, {"text": "will have finished", "bin": 2}, {"text": "had flown", "bin": 0}, {"text": "have seen", "bin": 1}, {"text": "will have grown", "bin": 2}],
+        "hints": ["Look only at the helping verbs. Which ones use had?", "Has and have are present perfect. Will have is future perfect."]
+      },
+      {
+        "type": "choose",
+        "say": "Which action happened first? When Mom got home, I had cleaned my room.",
+        "options": [{"text": "I cleaned my room."}, {"text": "Mom got home."}],
+        "answer": 0,
+        "hints": ["Which verb uses had?", "Had shows the action that was already finished. Which one is that?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which participle fits? The swimmers have ___ ten laps.",
+        "options": [{"text": "swam"}, {"text": "swum"}, {"text": "swimmed"}],
+        "answer": 1,
+        "hints": ["Say all three forms: I swim, I swam, I have...", "Swim is like sing: sing, sang, sung. So swim, swam, ..."]
+      },
+      {"type": "done", "say": "You used had, have and will have to show when actions were finished.", "offscreen": "Tell someone one thing you have done this week and one thing you will have done by Saturday."}
+    ]
+  }
+}

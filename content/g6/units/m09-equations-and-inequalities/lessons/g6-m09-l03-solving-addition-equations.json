@@ -1,0 +1,156 @@
+{
+  "id": "g6-m09-l03",
+  "order": 3,
+  "title": "Solving addition equations",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.EE.B.7", "MP4"],
+  "objective": "Your child solves equations of the form x + p = q, such as x + 2.75 = 6.1 or y + 3/8 = 5/4, by subtracting the same amount from both sides to keep the equation balanced. They model each one with a balance or a tape diagram, solve with whole numbers, decimals, fractions and mixed numbers, write equations for simple stories, and check every answer by substitution.",
+  "objectiveChild": "I can solve equations like x + p = q by subtracting the same amount from both sides, and check my answer.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A kitchen scale that shows grams (or a bathroom scale)",
+    "A mug",
+    "Water",
+    "A bowl",
+    "Paper strips for fraction strips",
+    "Index cards",
+    "A marker",
+    "Paper",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "solve", "meaning": "Find the value of the variable that makes the equation true."},
+    {"word": "balance", "meaning": "When both sides of an equation have the same value, like a scale that is level."},
+    {"word": "inverse operations", "meaning": "Operations that undo each other. Subtracting 3 undoes adding 3."},
+    {"word": "tape diagram", "meaning": "A bar drawing split into parts that shows how amounts in a problem fit together."}
+  ],
+  "prerequisites": ["g6-m09-l02", "g6-m09-l01"],
+  "checks": [
+    {
+      "id": "g6-m09-l03-c1",
+      "prompt": "Say: 'Solve x + 4.25 = 11. Then check your answer.'",
+      "lookFor": "x = 6.75. Your child subtracts 4.25 from both sides (11 - 4.25 = 6.75) and checks that 6.75 + 4.25 = 11.",
+      "ifNotYet": "Draw a bar labeled 11 split into 4.25 and x, and ask 'What is the missing part?' Do one decimal equation a day for a week, lining up the decimal points, then ask again.",
+      "standards": ["6.EE.B.7"],
+      "milestone": "All checks right on one day, each checked by substitution."
+    },
+    {
+      "id": "g6-m09-l03-c2",
+      "prompt": "Say: 'Solve 2 1/2 = y + 5/6.'",
+      "lookFor": "y = 1 2/3. Your child renames 2 1/2 as 15/6, subtracts 5/6 to get 10/6, and simplifies to 1 4/6 = 1 2/3. They check that 1 2/3 + 5/6 = 1 4/6 + 5/6 = 2 3/6 = 2 1/2.",
+      "ifNotYet": "Lay out fraction strips for 2 1/2 in sixths and take away 5 sixths. Do one fraction equation a day for a week, then ask again.",
+      "standards": ["6.EE.B.7"],
+      "milestone": "All checks right on one day, each checked by substitution."
+    },
+    {
+      "id": "g6-m09-l03-c3",
+      "prompt": "Say: 'A trip takes 5 hours in all. The family has driven for 1.75 hours. Write an equation for the time left, t, and solve it.'",
+      "lookFor": "t + 1.75 = 5, so t = 3.25 hours (3 hours 15 minutes). Your child defines t and checks that 3.25 + 1.75 = 5.",
+      "ifNotYet": "Draw a 5-hour bar and mark off 1.75 hours. Ask 'What part of the bar is still left?' Do one story a day for a week, then ask again.",
+      "standards": ["6.EE.B.7"],
+      "milestone": "All checks right on one day, each checked by substitution."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m09-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Solving addition equations",
+        "instructions_parent": "Your child solves each equation in the work space, writing the step done to both sides, puts the solution in the box and checks it by substitution. A tape diagram on scrap paper helps when a problem feels stuck.",
+        "items": [
+          {"type": "problem", "text": "x + 9 = 23", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "31 = n + 18", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "a + 4.6 = 10", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "Solve m + 0.75 = 3.2: after Chen adds $0.75 to a bus card, it holds $3.20. How much was on the card before?", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "y + 2/5 = 1", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "Solve k + 1 1/3 = 4: Lucía has poured 1 1/3 cups of juice into a 4-cup pitcher. How much more fills it?", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "p + 5/6 = 2 1/4", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "A plant grew 3.8 centimeters this week and is now 21.5 centimeters tall. Write and solve an equation for its height last week.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Oskar solved x + 12 = 30 and got 42. What did Oskar do wrong? What is the right answer?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write your own story for an equation x + p = q whose solution is x = 6.25.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "An equation is like a balanced scale. To solve x + 3 = 10, take 3 off both sides. Then x = 7, and 7 + 3 = 10 checks.", "show": [{"text": "x + 3 = 10"}, {"text": "x + 3 - 3 = 10 - 3"}, {"text": "x = 7"}]},
+      {
+        "type": "equation",
+        "say": "Solve x + 9 = 23. What number is x?",
+        "a": 14,
+        "b": 9,
+        "op": "+",
+        "unknown": "a",
+        "options": [12, 14, 32],
+        "answer": 14,
+        "hints": [
+          "What can you take off both sides to leave x alone?",
+          "Take 9 off both sides. What is 23 minus 9?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solve n + 4.6 = 10.",
+        "options": [{"text": "n = 14.6"}, {"text": "n = 5.4"}, {"text": "n = 6.4"}],
+        "answer": 1,
+        "hints": [
+          "Subtract 4.6 from both sides. What is 10 minus 4.6?",
+          "Write 10 as 10.0 and line up the decimal points. Then check: which choice plus 4.6 makes 10?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solve y + 3/8 = 5/4.",
+        "options": [{"text": "y = 2/4"}, {"text": "y = 13/8"}, {"text": "y = 7/8"}],
+        "answer": 2,
+        "hints": [
+          "Rename 5/4 in eighths. How many eighths is it?",
+          "5/4 is 10/8. Take 3/8 away from both sides. How many eighths are left?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which step solves m + 0.75 = 3.2?",
+        "options": [{"text": "Add 0.75 to both sides"}, {"text": "Subtract 0.75 from both sides"}, {"text": "Subtract 3.2 from both sides"}],
+        "answer": 1,
+        "hints": [
+          "What is being done to m? What undoes it?",
+          "Adding 0.75 is undone by taking 0.75 away. Do it to both sides to keep the balance."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A plant grew 3.8 centimeters this week. Now it is 21.5 centimeters tall. Which equation finds h, its height last week?",
+        "options": [{"text": "3.8h = 21.5"}, {"text": "h = 21.5 + 3.8"}, {"text": "h + 3.8 = 21.5"}],
+        "answer": 2,
+        "hints": [
+          "Last week's height plus the growth makes this week's height. Which equation says that?",
+          "Read each one aloud. Which says 'h plus 3.8 is 21.5'?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps in order to solve k + 1 1/3 = 4.",
+        "items": [
+          {"text": "k + 1 1/3 = 4"},
+          {"text": "k + 1 1/3 - 1 1/3 = 4 - 1 1/3"},
+          {"text": "k = 2 2/3"},
+          {"text": "Check: 2 2/3 + 1 1/3 = 4"}
+        ],
+        "hints": [
+          "Which line is the equation before anything is done to it?",
+          "You subtract from both sides, then write what k is, and you check last."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You kept equations balanced by subtracting the same amount from both sides, and checked each answer.",
+        "offscreen": "Hide some paper clips in an envelope. Put the envelope and 5 clips on one side of the table and 12 clips on the other. Write the equation and solve it, then open the envelope to check."
+      }
+    ]
+  }
+}

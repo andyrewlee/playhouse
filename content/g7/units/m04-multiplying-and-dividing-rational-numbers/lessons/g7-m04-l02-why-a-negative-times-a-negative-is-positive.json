@@ -1,0 +1,171 @@
+{
+  "id": "g7-m04-l02",
+  "order": 2,
+  "title": "Why a negative times a negative is positive",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.NS.A.2.a", "MP3"],
+  "objective": "Your child learns why a negative number times a negative number is positive, with three arguments: a pattern ((−3) × 1 = −3, (−3) × 0 = 0, so (−3) × (−1) = 3), a story about running time backward, and the distributive property, which shows that (−1)(−1) must be 1. They then use the sign rules for products of several factors by counting the negative factors.",
+  "objectiveChild": "I can multiply two negative numbers, explain why the product is positive, and find the sign of a product with many factors.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Masking tape",
+    "Sticky notes",
+    "A marker",
+    "Index cards",
+    "Colored pencils in two colors",
+    "Paper and a pencil",
+    "A deck of playing cards"
+  ],
+  "vocabulary": [
+    {"word": "distributive property", "meaning": "Multiplying a number by a sum gives the same answer as multiplying it by each part and adding: a(b + c) = ab + ac."},
+    {"word": "additive inverses", "meaning": "Two numbers that add to 0, such as 7 and −7. A number and its opposite are additive inverses."},
+    {"word": "sign rules", "meaning": "The rules for the sign of a product: same signs give a positive product, different signs give a negative product."},
+    {"word": "argument", "meaning": "A chain of reasons that shows something must be true, so that someone who doubts it can be convinced."}
+  ],
+  "prerequisites": ["g7-m04-l01"],
+  "checks": [
+    {
+      "id": "g7-m04-l02-c1",
+      "prompt": "Write (−6)(−4), (−2.5)(−2) and (−3/4)(8). Say: 'Find each product and tell me how you knew the sign.'",
+      "lookFor": "24, 5 and −6. Your child says two negative factors give a positive product, and one negative factor gives a negative product.",
+      "ifNotYet": "Before each product, have your child circle the negative factors in color and count them, then say the sign, then the size. Do three products a day for a week, then ask again.",
+      "standards": ["7.NS.A.2.a"],
+      "milestone": "All checks right on one day, with at least one reason given in your child's own words."
+    },
+    {
+      "id": "g7-m04-l02-c2",
+      "prompt": "Say: 'A friend says (−1)(−1) should be −1, because two negatives make a bigger negative. Convince your friend that (−1)(−1) = 1.'",
+      "lookFor": "A real argument: the pattern (−1)(1) = −1, (−1)(0) = 0, so (−1)(−1) = 1; or the distributive property: (−1)(1 + (−1)) = (−1)(0) = 0, and (−1)(1) + (−1)(−1) must add to 0, so (−1)(−1) is the opposite of −1, which is 1.",
+      "ifNotYet": "Write the pattern (−1)(3), (−1)(2), (−1)(1), (−1)(0) in a column with the products, and ask 'How much do the products go up each time? What comes next?' Rebuild the pattern together one day and alone the next.",
+      "standards": ["7.NS.A.2.a", "MP3"],
+      "milestone": "All checks right on one day, with at least one reason given in your child's own words."
+    },
+    {
+      "id": "g7-m04-l02-c3",
+      "prompt": "Write (−2)(−1)(3)(−5) and (−1)(−1)(−1)(−1)(−1)(−1). Say: 'Is each product positive or negative? Find the first one.'",
+      "lookFor": "The first has three negative factors, so it is negative: −30. The second has six negative factors, an even number, so it is positive: 1.",
+      "ifNotYet": "Multiply two factors at a time, writing each partial product with its sign, then ask 'What happened to the sign each time a negative factor joined?' Do one long product a day for a week.",
+      "standards": ["7.NS.A.2.a"],
+      "milestone": "All checks right on one day, with at least one reason given in your child's own words."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m04-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Why a negative times a negative is positive",
+        "instructions_parent": "Your child says the sign first for each one, then finds the product.",
+        "items": [
+          {"type": "equation", "expression": "(−4)(−9) = ___"},
+          {"type": "equation", "expression": "(−12)(3) = ___"},
+          {"type": "equation", "text": "A freezer cools 0.6 °C every minute. How much warmer was it 5 minutes ago?", "expression": "(−0.6)(−5) = ___"},
+          {"type": "equation", "text": "A candle burns down 2/3 cm every hour. How much taller was it 9 hours ago?", "expression": "(−2/3)(−9) = ___"},
+          {"type": "equation", "text": "Nia's bike tire loses 1.2 psi of pressure a day. How much more pressure did it have 1.5 days ago?", "expression": "(−1.2)(−1.5) = ___"},
+          {"type": "equation", "expression": "(−2)(−2)(−2) = ___"},
+          {"type": "equation", "expression": "(−1)(4)(−5)(−0.5) = ___"},
+          {"type": "equation", "expression": "(−3/4)(−2/5) = ___"},
+          {"type": "problem", "text": "Tomasz multiplies fifteen factors of −1. Without multiplying, is the product positive or negative? Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A tank drains 3.5 liters a minute. How did the amount of water 4 minutes ago compare with now? Write a product.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Negative 3 times negative 4 is positive 12. When two factors have the same sign, the product is positive.", "show": [{"text": "(−3) × (−4)"}, {"text": "= 12"}]},
+      {
+        "type": "choose",
+        "say": "(−3) × 2 = −6, (−3) × 1 = −3 and (−3) × 0 = 0. Keep the pattern going. What is (−3) × (−1)?",
+        "options": [{"text": "−3"}, {"text": "−4"}, {"text": "3"}, {"text": "0"}],
+        "answer": 2,
+        "hints": [
+          "The products go negative 6, negative 3, 0. Are they going up or down, and by how much?",
+          "Each product is 3 more than the one before. What is 0 plus 3?"
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "These are the products of negative 2 and the numbers 3, 2, 1, 0, negative 1, negative 2 and negative 3. The line counts by 2s. Which products are missing?",
+        "from": -6,
+        "to": 6,
+        "step": 2,
+        "missing": [2, 6],
+        "options": [-2, 2, 5, 6],
+        "hints": [
+          "Negative 2 times 0 is 0. Each time the second factor goes down by 1, the product goes up by 2.",
+          "Negative 2 times negative 1 is positive 2. Keep adding 2 for negative 2 times negative 2 and negative 2 times negative 3."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is (−7) × (−8)?",
+        "options": [{"text": "56"}, {"text": "−56"}, {"text": "−15"}],
+        "answer": 0,
+        "hints": [
+          "How many of the factors are negative?",
+          "Two negative factors make a positive product. What is 7 × 8?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is each product positive or negative?",
+        "bins": [{"text": "Positive"}, {"text": "Negative"}],
+        "items": [
+          {"text": "(−5)(−9)", "bin": 0},
+          {"text": "(−1.5)(4)", "bin": 1},
+          {"text": "(−2)(−3)(−1)", "bin": 1},
+          {"text": "(−1/2)(−1/2)", "bin": 0},
+          {"text": "(6)(−2)(−10)", "bin": 0},
+          {"text": "(−1)(−1)(−1)(−1)(−1)", "bin": 1}
+        ],
+        "hints": [
+          "Count the negative factors in each product.",
+          "An even number of negative factors makes the product positive. An odd number makes it negative."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A tank drains 5 liters every minute. 3 minutes ago, how did the amount of water compare with now? Which product fits?",
+        "options": [{"text": "(−5)(−3) = −15, so there were 15 fewer liters"}, {"text": "(−5)(−3) = 15, so there were 15 more liters"}, {"text": "(5)(3) = 15, so the tank was filling up"}],
+        "answer": 1,
+        "hints": [
+          "The change each minute is negative 5. Time in the past is negative, so 3 minutes ago is negative 3.",
+          "Before the water drained out, was there more water or less?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Kai shows that (−1)(−1) = 1 with the distributive property. Put the steps in order.",
+        "items": [
+          {"text": "Start with a fact: 1 + (−1) = 0."},
+          {"text": "Multiply both sides by −1: (−1)(1 + (−1)) = (−1)(0) = 0."},
+          {"text": "Use the distributive property: (−1)(1) + (−1)(−1) = 0."},
+          {"text": "That means −1 + (−1)(−1) = 0."},
+          {"text": "So (−1)(−1) is the opposite of −1, which is 1."}
+        ],
+        "hints": [
+          "Each step uses the step just before it. Which step uses no other step?",
+          "After multiplying by −1, the distributive property splits the product into two parts that must add to 0."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is (−0.5)(−6)(−2)?",
+        "options": [{"text": "6"}, {"text": "−3"}, {"text": "3"}, {"text": "−6"}],
+        "answer": 3,
+        "hints": [
+          "Count the negative factors first. Is the count even or odd?",
+          "0.5 × 6 is 3, and 3 × 2 is 6. Now give it the sign from your count."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You explained why a negative times a negative is positive, and found signs of long products.",
+        "offscreen": "Ask someone at home whether a negative times a negative is positive or negative, and then convince them with the pattern."
+      }
+    ]
+  }
+}

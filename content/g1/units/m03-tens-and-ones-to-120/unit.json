@@ -1,0 +1,110 @@
+{
+  "id": "g1-m03",
+  "number": 3,
+  "title": "Tens and ones to 120",
+  "theme": "Count to 120 from any number, bundle ones into tens, read every two-digit number as tens and ones, and compare with >, = and <.",
+  "lessons": ["g1-m03-l01", "g1-m03-l02", "g1-m03-l03", "g1-m03-l04", "g1-m03-l05", "g1-m03-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g1-m03-check-01",
+      "prompt": "Say: 'Start at 97 and count to 104.'",
+      "lookFor": "97, 98, 99, 100, 101, 102, 103, 104, with no number skipped or made up after 99.",
+      "ifNotYet": "Revisit g1-m03-l01. Play Race to 120 a few times a week, saying every number out loud, then ask this item again on a new day.",
+      "standards": ["1.NBT.A.1"],
+      "lessons": ["g1-m03-l01"]
+    },
+    {
+      "id": "g1-m03-check-02",
+      "prompt": "Give your child a pile of loose sticks. Say: 'How many ones make one ten? Show me by making a ten.'",
+      "lookFor": "Counts exactly 10 sticks into a bundle and says '10 ones make one ten'.",
+      "ifNotYet": "Revisit g1-m03-l02. Fill the ten frame and band the sticks each day for a week, then ask again.",
+      "standards": ["1.NBT.B.2.a"],
+      "lessons": ["g1-m03-l02"]
+    },
+    {
+      "id": "g1-m03-check-03",
+      "prompt": "Write 16. Say: 'Show me 16 with a bundle and loose sticks. What does the 1 mean?'",
+      "lookFor": "1 bundle and 6 loose sticks, and says the 1 means one ten.",
+      "ifNotYet": "Revisit g1-m03-l03. Play Bundle Bank for a week, saying each teen number as 'a ten and some ones', then ask again.",
+      "standards": ["1.NBT.B.2.b"],
+      "lessons": ["g1-m03-l03"]
+    },
+    {
+      "id": "g1-m03-check-04",
+      "prompt": "Write 74 ___ 47. Say: 'Which sign goes in the blank? How do you know?'",
+      "lookFor": ">, because 74 has 7 tens and 47 has only 4 tens. Your child reads it as '74 is greater than 47'.",
+      "ifNotYet": "Revisit g1-m03-l06. Play Greater Grab, building each number with bundles first, for a week. Then ask again.",
+      "standards": ["1.NBT.B.3"],
+      "lessons": ["g1-m03-l06"]
+    },
+    {
+      "id": "g1-m03-check-05",
+      "prompt": "Show 8 bundles of ten and no loose sticks. Say: 'How many sticks? How many tens and how many ones?'",
+      "lookFor": "80, counted by tens, and 8 tens and 0 ones.",
+      "ifNotYet": "Revisit g1-m03-l02. Play Bundle Count Up from that lesson for a week, then ask again.",
+      "standards": ["1.NBT.B.2.c"],
+      "lessons": ["g1-m03-l02"]
+    },
+    {
+      "id": "g1-m03-check-06",
+      "prompt": "Say: 'Write one hundred six.' Then: 'Write one hundred sixteen.'",
+      "lookFor": "106 and 116, each written with three digits.",
+      "ifNotYet": "Revisit g1-m03-l05. Play Write It, Check It from that lesson for a week, then ask again.",
+      "standards": ["1.NBT.A.1"],
+      "lessons": ["g1-m03-l05"]
+    },
+    {
+      "id": "g1-m03-check-07",
+      "prompt": "Write 63. Say: 'How many tens and how many ones? Show me with bundles and loose sticks.'",
+      "lookFor": "6 tens and 3 ones, shown as 6 bundles and 3 loose sticks.",
+      "ifNotYet": "Revisit g1-m03-l04. Play Mat Match from that lesson for a week, then ask again.",
+      "standards": ["1.NBT.B.2.a"],
+      "lessons": ["g1-m03-l04"]
+    },
+    {
+      "id": "g1-m03-check-08",
+      "prompt": "Say: '10 and 8 more is what number?' Then: '12 is a ten and how many ones?'",
+      "lookFor": "18, and 2, said quickly or found by building with a bundle and loose sticks.",
+      "ifNotYet": "Revisit g1-m03-l03. Play Teen Flash from that lesson for a week, then ask again.",
+      "standards": ["1.NBT.B.2.b"],
+      "lessons": ["g1-m03-l03"]
+    },
+    {
+      "id": "g1-m03-check-09",
+      "prompt": "Say: 'Show me 30 with bundles.' Then: 'How many tens are in 90?'",
+      "lookFor": "3 bundles with no loose sticks, and 9 tens.",
+      "ifNotYet": "Revisit g1-m03-l02. Play the Ten-Stick Store from that lesson for a week, then ask again.",
+      "standards": ["1.NBT.B.2.c"],
+      "lessons": ["g1-m03-l02"]
+    },
+    {
+      "id": "g1-m03-check-10",
+      "prompt": "Write 56 ___ 59 and 41 ___ 41. Say: 'Fill in the signs and read each one to me.'",
+      "lookFor": "56 < 59, read as '56 is less than 59' (same tens, fewer ones), and 41 = 41, read as '41 is equal to 41'.",
+      "ifNotYet": "Revisit g1-m03-l06. Play Sign Flip from that lesson with pairs that have the same tens, for a week. Then ask again.",
+      "standards": ["1.NBT.B.3"],
+      "lessons": ["g1-m03-l06"]
+    },
+    {
+      "id": "g1-m03-check-m1",
+      "prompt": "Write 17 and 71. Say: 'How many tens and ones does each number have? Which is greater? Write it with a sign.'",
+      "lookFor": "17 is 1 ten and 7 ones and 71 is 7 tens and 1 one, so 71 > 17 (or 17 < 71). Does your child use the tens to decide?",
+      "ifNotYet": "Revisit g1-m03-l03 and g1-m03-l06. Build pairs with the same digits (17 and 71, 13 and 31) with bundles each day for a week and compare the bundles. Then try the item again.",
+      "standards": ["1.NBT.B.2.b", "1.NBT.B.3"],
+      "lessons": ["g1-m03-l03", "g1-m03-l06"]
+    },
+    {
+      "id": "g1-m03-check-m2",
+      "prompt": "Show 6 bundles of ten. Say: 'How many sticks?' Then add 5 loose sticks one at a time while your child counts on. Say: 'How many now? Write the number.'",
+      "lookFor": "60, counted by tens, then 61, 62, 63, 64, 65, and writes 65. Does your child count on from 60 instead of starting over?",
+      "ifNotYet": "Revisit g1-m03-l02 and g1-m03-l04. Play Grab and Group from g1-m03-l04 for a week, counting the tens first and then counting on the ones. Then try the item again.",
+      "standards": ["1.NBT.A.1", "1.NBT.B.2.c"],
+      "lessons": ["g1-m03-l02", "g1-m03-l04"]
+    }
+  ]
+}

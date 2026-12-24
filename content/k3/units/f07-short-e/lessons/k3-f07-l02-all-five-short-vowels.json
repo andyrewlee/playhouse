@@ -1,0 +1,312 @@
+{
+  "id": "k3-f07-l02",
+  "order": 2,
+  "title": "All five short vowels",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 20,
+  "standards": ["RF.K.3.d", "RF.K.3.b"],
+  "objective": "Your child gives the short sound for all five vowels (a, e, i, o, u), and reads and tells apart words that are spelled the same except for the vowel (pan, pen, pin; hat, hit, hot, hut), naming the letter that is different and the sound it makes.",
+  "objectiveChild": "I can tell pan, pen and pin apart by looking at the vowel.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Letter tiles (vowels in red)",
+    "Picture cards: apple, egg, igloo, octopus, umbrella (vowel keywords)",
+    "5 paper plates",
+    "A paper strip and a sticky note",
+    "A small toy car",
+    "Word cards: pan, pen, pin, bag, bed, big, mop, bug, hot, cup",
+    "5 sheets of paper and a marker",
+    "About 15 mixed short vowel word cards for Vowel Hop",
+    "5 small cups",
+    "A snack like cereal or crackers"
+  ],
+  "manipulatives": [
+    "k3-pr-letter-tiles",
+    "k3-pr-picture-cards",
+    "k3-pr-word-cards",
+    "k3-pr-sorting-mats"
+  ],
+  "vocabulary": [
+    {
+      "word": "vowel",
+      "meaning": "One of the five special letters a, e, i, o, u. Every word needs one."
+    },
+    {"word": "middle", "meaning": "The part in between the start and the end."},
+    {"word": "different", "meaning": "Not the same."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f07-l02-c1",
+      "prompt": "Point to each vowel tile in mixed order: o, e, a, u, i. 'What sound?'",
+      "lookFor": "/o/ /e/ /a/ /u/ /i/",
+      "ifNotYet": "Repeat the vowel sort with only two vowels at a time for one more day, then try the mixed sort again.",
+      "standards": ["RF.K.3.d", "RF.K.3.b"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-f07-l02-c2",
+      "prompt": "Show pan and pin. 'Which one says pin? What letter is different?'",
+      "lookFor": "pin; the i, which says /i/",
+      "ifNotYet": "Repeat the vowel sort with only two vowels at a time for one more day, then try the mixed sort again.",
+      "standards": ["RF.K.3.d", "RF.K.3.b"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-f07-l02-c3",
+      "prompt": "Show the word card bug. 'Read it.'",
+      "lookFor": "bug",
+      "ifNotYet": "Repeat the vowel sort with only two vowels at a time for one more day, then try the mixed sort again.",
+      "standards": ["RF.K.3.d", "RF.K.3.b"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    },
+    {
+      "id": "k3-f07-l02-c4",
+      "prompt": "Show hat, hot and hut. 'Point to hot.'",
+      "lookFor": "Your child points to hot.",
+      "ifNotYet": "Repeat the vowel sort with only two vowels at a time for one more day, then try the mixed sort again.",
+      "standards": ["RF.K.3.d", "RF.K.3.b"],
+      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f07-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Which Vowel?",
+        "instructions_parent": "Read each line to your child. For the matching, they read each word themselves and draw a line to the picture; remind them to check the middle letter. For the sound boxes, say the picture name slowly and they write one letter per box. For the sort, they cut out the word cards, read each, and glue it under the right vowel.",
+        "items": [
+          {
+            "type": "match-lines",
+            "prompt": "Read the word. Check the vowel. Draw a line to the picture.",
+            "left": ["pan", "pen", "pin"],
+            "right": ["pic:pin", "pic:pan", "pic:pen"]
+          },
+          {
+            "type": "match-lines",
+            "prompt": "Read the word. Draw a line to the picture.",
+            "left": ["hat", "hot", "hut"],
+            "right": ["pic:hut", "pic:hat", "pic:hot"]
+          },
+          {"type": "word-boxes", "picture": "bug", "boxes": 3},
+          {"type": "word-boxes", "picture": "map", "boxes": 3},
+          {
+            "type": "cut-sort",
+            "prompt": "Cut, read and sort by the vowel in the middle.",
+            "categories": ["a", "e", "i", "o", "u"],
+            "cards": [
+              {"text": "bag"},
+              {"text": "bed"},
+              {"text": "big"},
+              {"text": "box"},
+              {"text": "bus"}
+            ]
+          }
+        ]
+      }
+    ],
+    "manipulatives": [
+      "k3-pr-letter-tiles",
+      "k3-pr-picture-cards",
+      "k3-pr-word-cards",
+      "k3-pr-sorting-mats"
+    ]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Read the word. Then tap its picture.",
+        "word": "bed",
+        "options": [{"picture": "bed"}, {"picture": "bat"}, {"picture": "bug"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Then tap its picture.",
+        "word": "pen",
+        "options": [{"picture": "pin"}, {"picture": "pen"}, {"picture": "pan"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to the middle sound. Tap the picture with that vowel sound. /a/. Which one has /a/ in the middle? Tap the one with /a/ in the middle.",
+        "options": [{"picture": "hen"}, {"picture": "cat"}, {"picture": "pig"}],
+        "answer": 1,
+        "phoneme": "a",
+        "hints": [
+          "Say each picture name like a stretchy snake. What sound is in the middle?",
+          "Which picture has the same middle sound as the one you heard?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/o/. Which one has /o/ in the middle? Tap the one with /o/ in the middle.",
+        "options": [{"picture": "dog"}, {"picture": "bug"}, {"picture": "net"}],
+        "answer": 0,
+        "phoneme": "o",
+        "hints": [
+          "Say each picture name like a stretchy snake. What sound is in the middle?",
+          "Which picture has the same middle sound as the one you heard?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/u/. Which one has /u/ in the middle? Tap the one with /u/ in the middle.",
+        "options": [{"picture": "map"}, {"picture": "sun"}, {"picture": "pin"}],
+        "answer": 1,
+        "phoneme": "u",
+        "hints": [
+          "Say each picture name like a stretchy snake. What sound is in the middle?",
+          "Which picture has the same middle sound as the one you heard?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/i/. Which one has /i/ in the middle? Tap the one with /i/ in the middle.",
+        "options": [{"picture": "wig"}, {"picture": "web"}, {"picture": "hot"}],
+        "answer": 0,
+        "phoneme": "i",
+        "hints": [
+          "Say each picture name like a stretchy snake. What sound is in the middle?",
+          "Which picture has the same middle sound as the one you heard?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "/e/. Which one has /e/ in the middle? Tap the one with /e/ in the middle.",
+        "options": [{"picture": "bus"}, {"picture": "bed"}, {"picture": "box"}],
+        "answer": 1,
+        "phoneme": "e",
+        "hints": [
+          "Say each picture name like a stretchy snake. What sound is in the middle?",
+          "Which picture has the same middle sound as the one you heard?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Read each word. Sort it by its middle vowel.",
+        "bins": [
+          {"letter": "a"},
+          {"letter": "e"},
+          {"letter": "i"},
+          {"letter": "o"},
+          {"letter": "u"}
+        ],
+        "items": [
+          {"text": "map", "bin": 0},
+          {"text": "jet", "bin": 1},
+          {"text": "kid", "bin": 2},
+          {"text": "mop", "bin": 3},
+          {"text": "rug", "bin": 4},
+          {"text": "fan", "bin": 0},
+          {"text": "leg", "bin": 1},
+          {"text": "fox", "bin": 3}
+        ],
+        "hints": [
+          "Find the vowel in the word. Which letter is it?",
+          "Say the word. Does its middle sound match that vowel?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Look at the middle letter. Read the word. Tap its picture.",
+        "word": "pen",
+        "options": [{"picture": "pan"}, {"picture": "pen"}, {"picture": "pin"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Look at the middle letter. Read the word. Tap its picture.",
+        "word": "pin",
+        "options": [{"picture": "pin"}, {"picture": "pen"}, {"picture": "pan"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Look at the middle letter. Read the word. Tap its picture.",
+        "word": "hut",
+        "options": [{"picture": "hat"}, {"picture": "hot"}, {"picture": "hut"}],
+        "answer": 2,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Listen to the word. Tap the word you hear. Tap the word: bag.",
+        "options": [{"text": "big"}, {"text": "bag"}, {"text": "bug"}],
+        "answer": 1,
+        "hints": [
+          "Listen to the word again. What sound does it start with?",
+          "Now listen to the middle sound. Which word has the right letter there?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the word: pet.",
+        "options": [{"text": "pet"}, {"text": "pot"}, {"text": "pit"}],
+        "answer": 0,
+        "hints": [
+          "Listen to the word again. What sound does it start with?",
+          "Now listen to the middle sound. Which word has the right letter there?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap the word: cup.",
+        "options": [{"text": "cap"}, {"text": "cop"}, {"text": "cup"}],
+        "answer": 2,
+        "hints": [
+          "Listen to the word again. What sound does it start with?",
+          "Now listen to the middle sound. Which word has the right letter there?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Quick check: look at the middle letter. Read the word and tap its picture.",
+        "word": "bug",
+        "options": [{"picture": "bag"}, {"picture": "bug"}, {"picture": "pig"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Quick check: look at the middle letter. Read the word and tap its picture.",
+        "word": "hot",
+        "options": [{"picture": "hut"}, {"picture": "hat"}, {"picture": "hot"}],
+        "answer": 2,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Vowel Hop: Lay the vowel sheets on the floor. Say a word (or show a word card for your child to read). They hop onto the vowel they hear in the middle and say its sound. Then let them call a word for you to hop to."
+      }
+    ]
+  }
+}

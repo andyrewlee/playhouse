@@ -1,0 +1,138 @@
+{
+  "id": "g7-s04-l04",
+  "order": 4,
+  "title": "People choosing traits",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-LS4-5", "MS-ETS1-1"],
+  "objective": "Your child models selective breeding over five generations, gathers information about three ways people change traits, and defines a breeding problem with criteria that can be measured and constraints.",
+  "objectiveChild": "I can explain how people change the traits of living things, and set out what a good solution must do.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "Two dice and a coin",
+    "Ruled paper and graph paper",
+    "Two or three of kale, broccoli, cabbage and Brussels sprouts, or pictures",
+    "Two articles about genetically modified food from different sources"
+  ],
+  "vocabulary": [
+    { "word": "selective breeding", "meaning": "Choosing which plants or animals become parents, to get more of a trait." },
+    { "word": "generation", "meaning": "One step from parents to their young." },
+    { "word": "genetic modification", "meaning": "Changing a living thing by putting a gene into its DNA." },
+    { "word": "gene editing", "meaning": "Changing letters of DNA at a chosen spot." },
+    { "word": "criteria", "meaning": "What a good solution must do, said so that it can be measured." },
+    { "word": "constraint", "meaning": "A limit on a solution, such as money, time or safety." }
+  ],
+  "prerequisites": ["g7-s04-l03", "g7-m02-l04"],
+  "checks": [
+    {
+      "id": "g7-s04-l04-c1",
+      "prompt": "Say: 'Explain to me how people got from a wolf to a small, calm dog. Then tell me two newer ways to change a trait, and one good thing and one worry about each.'",
+      "lookFor": "Choosing calm, small parents over many generations, with no gene changed directly. Adding a gene and editing a gene, each with a real strength and a real worry.",
+      "ifNotYet": "Run three generations with the dice again, saying 'Who are the parents? What did we choose? What did we leave behind?'",
+      "standards": ["MS-LS4-5"],
+      "milestone": "Gathers and explains information on how people influence inherited traits."
+    },
+    {
+      "id": "g7-s04-l04-c2",
+      "prompt": "Say: 'A farmer asks for better chickens. You're the scientist. Turn that into a problem somebody could solve.'",
+      "lookFor": "Asks what better means, then gives at least two criteria with numbers, such as 250 eggs a year or healthy at 35 degrees, and a constraint such as cost, time or the hens' wellbeing.",
+      "ifNotYet": "Go through three adverts and ask of each promise 'How would we measure that?' Then return to the hens.",
+      "standards": ["MS-ETS1-1"],
+      "milestone": "Defines a design problem with clear criteria and constraints."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-s04-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "People choosing traits",
+        "instructions_parent": "Clear away the dice, the graph and the pages. In 7, every criterion needs something to measure.",
+        "items": [
+          { "type": "problem", "text": "What is selective breeding? What do people choose, and what do they not do?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A farmer has 200 sheep with wool from 4 to 12 centimeters long. Describe how to breed for longer wool over 10 years.", "answer": "lines", "lines": 4 },
+          { "type": "problem", "text": "Why does selective breeding fail if every animal is exactly alike?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Berries had an average sweetness of 7.0. After three generations of choosing it was 10.5. By how many percent did it go up?", "answer": "space", "space": 1.0 },
+          { "type": "problem", "text": "How are selective breeding and genetic modification different? Name one thing they have in common.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Dogs with very flat faces often have trouble breathing. Explain how that could have come about when nobody wanted it.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A town needs a street tree. \"It should be nice and not too much trouble.\" Rewrite this as three criteria that can be measured and one constraint.", "answer": "lines", "lines": 5 },
+          { "type": "problem", "text": "A company says its new corn is \"totally safe and will end hunger\". List three questions you'd ask, and where you might look for answers.", "answer": "lines", "lines": 5 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      { "type": "show", "say": "People have been changing plants and animals for thousands of years. There's more than one way.", "show": [{ "text": "choose the parents" }, { "text": "add a gene" }, { "text": "edit a gene" }] },
+      {
+        "type": "order",
+        "say": "Put selective breeding in order.",
+        "items": [
+          { "text": "Look at how the plants differ" },
+          { "text": "Choose the best ones as parents" },
+          { "text": "Grow their young" },
+          { "text": "Choose again from the young" }
+        ],
+        "hints": ["You can't choose until you've seen some differences.", "The last step sends you round again."]
+      },
+      {
+        "type": "sort",
+        "say": "Which way of changing a trait is it?",
+        "bins": [{ "text": "Choosing parents" }, { "text": "Adding a gene" }, { "text": "Editing a gene" }],
+        "items": [
+          { "text": "keeping seed from the sweetest melon", "bin": 0 },
+          { "text": "a virus gene put into papaya cells", "bin": 1 },
+          { "text": "one letter changed at a chosen spot", "bin": 2 },
+          { "text": "breeding the two calmest dogs", "bin": 0 }
+        ],
+        "hints": ["Did anyone touch the DNA? If not, it's choosing parents.", "Did something new go in, or was something already there changed?"]
+      },
+      {
+        "type": "choose",
+        "say": "You breed only from the two sweetest plants, year after year. What is a danger?",
+        "options": [
+          { "text": "The plants will run out of sugar" },
+          { "text": "Useful variety, such as fighting off a mold, may be lost" },
+          { "text": "The genes will wear out" }
+        ],
+        "answer": 1,
+        "hints": ["What happened to the other eight plants' genes?", "What did you forget to check besides sweetness?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is a criterion that can be measured?",
+        "options": [
+          { "text": "The trees look healthy" },
+          { "text": "The fruit is nice" },
+          { "text": "At least 9 of 10 trees are alive after two years" }
+        ],
+        "answer": 2,
+        "hints": ["Could two strangers check it and agree?", "Look for a number."]
+      },
+      {
+        "type": "choose",
+        "say": "Why couldn't breeders just choose papaya trees that fought off the virus?",
+        "options": [
+          { "text": "No good papaya had strong resistance to choose" },
+          { "text": "Papayas don't have parents" },
+          { "text": "Choosing parents never works" }
+        ],
+        "answer": 0,
+        "hints": ["What does choosing need, to work at all?", "If none of the trees has the trait, there's nothing to choose."]
+      },
+      {
+        "type": "choose",
+        "say": "Two pages disagree about modified food. What is the best next step?",
+        "options": [
+          { "text": "Believe the one with the nicer pictures" },
+          { "text": "Check who wrote each one and what evidence it gives" },
+          { "text": "Decide that nobody can know" }
+        ],
+        "answer": 1,
+        "hints": ["What would a detective ask first?", "Look for tests, numbers and who paid for them."]
+      },
+      { "type": "done", "say": "You can explain how people shape living things, and set a problem clearly!", "offscreen": "Find a fruit or vegetable in the kitchen. Decide what people chose for, and what its wild cousin might have been like." }
+    ]
+  }
+}

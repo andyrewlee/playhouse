@@ -1,0 +1,141 @@
+{
+  "id": "k1-u06-l2",
+  "order": 2,
+  "title": "Meet P and I",
+  "strand": "literacy",
+  "domain": "letters",
+  "week": 22,
+  "standards": ["RF.K.1.d"],
+  "skills": ["abc-letter-names-upper", "ph-letter-sound-concept"],
+  "foundations": ["P-LIT 3"],
+  "objective": "Names the uppercase letters P and I and hears their sounds as play.",
+  "objectiveChild": "Two new letters! P, /p/, pig. I, /i/, itch!",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "letter cards P, I, M and S (to print)",
+    "4 feeling faces",
+    "2 index cards and a marker",
+    "2 toy cars",
+    "a box or chair for a parking spot",
+    "a toy pig or pig picture (optional)",
+    "the Letter Road page (to print)"
+  ],
+  "manipulatives": ["letter-cards"],
+  "vocabulary": ["letter", "P", "I", "pig", "itch", "park"],
+  "review": ["k1-u04-l2", "k1-u05-l2"],
+  "prerequisites": ["k1-u04-l2", "k1-u05-l2"],
+  "checks": [
+    {
+      "id": "k1-u06-l2-check",
+      "prompt": "In a review session next week, lay out P, I and S. Point to P and ask, What letter is this? Then I.",
+      "lookFor": "your child names P and I with no help. Ignore the sound.",
+      "ifNotYet": "Not yet looks like: your child points to the right letter when you name it but can't name it themselves, or mixes them up. If not yet, play Letter Road with two cards and \"point to\" for a few days. The skill is secure only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.",
+      "standards": ["RF.K.1.d"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u06-l2.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Letter Road",
+        "skill_ids": ["abc-letter-names-upper"],
+        "instruction_for_parent": "Your child drives a toy car along the road and stops at each letter. Ask: What letter? Tell them if they don't know.",
+        "layout": "board",
+        "items": [
+          {
+            "letters": ["P", "I", "M", "S"],
+            "pictures": ["car"],
+            "task": "drive, stop at each letter, say its name"
+          }
+        ]
+      },
+      {
+        "title": "Park at P and I",
+        "skill_ids": ["abc-letter-names-upper", "ph-letter-sound-concept"],
+        "instruction_for_parent": "Say: Park at the P. Your child puts a counter on it. Say the routine together.",
+        "layout": "grid",
+        "items": [
+          {"letters": ["P", "S"], "pictures": ["pig"], "task": "park at the P"},
+          {"letters": ["M", "I"], "pictures": ["car"], "task": "park at the I"},
+          {"letters": ["I", "P"], "pictures": ["bus"], "task": "park at the P"},
+          {"letters": ["S", "I"], "pictures": ["truck"], "task": "park at the I"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. Today: the letters P and I. Park a toy car at a P first.",
+    "screens": [
+      {
+        "type": "choose",
+        "say": "P. {sound:p}. Pig!",
+        "hints": [
+          "Let's watch again.",
+          "P has a tall line and a bump.",
+          "P, {sound:p}, pig. Say it with me!"
+        ],
+        "praise": "P, {sound:p}, pig!",
+        "parentCard": "Say the routine with your child: P, /p/, pig.",
+        "options": [{"letter": "P"}, {"picture": "pig"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Tap the P.",
+        "hints": [
+          "Hmm, let's look again. Tap the P.",
+          "P has a little bump at the top.",
+          "This one is P. Tap the P."
+        ],
+        "praise": "You found P. Tall line, little bump.",
+        "parentCard": "Ask: What else has a bump like P?",
+        "options": [{"letter": "P"}, {"letter": "I"}],
+        "answer": 0
+      },
+      {
+        "type": "show",
+        "say": "I. {sound:i}. Itch, itch!",
+        "hints": [
+          "Let's watch again.",
+          "I is a tall line with a hat.",
+          "I, {sound:i}, itch. Scratch your arm!"
+        ],
+        "praise": "I, {sound:i}, itch!",
+        "parentCard": "Scratch your arms together for /i/.",
+        "show": {"letter": "I"}
+      },
+      {
+        "type": "choose",
+        "say": "Tap the I.",
+        "hints": [
+          "Hmm, let's look again. Tap the I.",
+          "I is straight, with a hat and shoes.",
+          "This one is I. Tap the I."
+        ],
+        "praise": "You found I, the tall straight letter.",
+        "parentCard": "Ask: Is I straight or curvy?",
+        "options": [{"letter": "S"}, {"letter": "I"}],
+        "answer": 1
+      },
+      {
+        "type": "show",
+        "say": "What letter is this? Tell your grown-up.",
+        "hints": [
+          "Look again. Tall line, little bump.",
+          "It's in pig. P, {sound:p}, pig.",
+          "It's P. Say P!"
+        ],
+        "praise": "P! You named the letter.",
+        "parentCard": "Thumbs-up for the name P. Sound is just for fun.",
+        "show": {"letter": "P"}
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's drive on the Letter Road.",
+        "offscreen": "Letter Road"
+      }
+    ]
+  }
+}

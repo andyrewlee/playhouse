@@ -1,0 +1,153 @@
+{
+  "id": "g6-m06-l05",
+  "order": 5,
+  "title": "Absolute value as distance from zero",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.NS.C.7.c", "MP2"],
+  "objective": "Your child learns that the absolute value of a number is its distance from 0 on the number line, written with bars: |−6| = 6, |6| = 6 and |0| = 0, so an absolute value is never negative. They use absolute value to talk about size in real situations: a balance of −30 dollars is a debt of |−30| = 30 dollars, and an elevation of −282 feet is 282 feet below sea level.",
+  "objectiveChild": "I can find the absolute value of a number as its distance from 0 and use it to describe how big an amount is in a real situation.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Masking tape",
+    "A marker",
+    "A piece of string",
+    "A clothespin",
+    "Index cards",
+    "An atlas, a map app or a book of world records",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "absolute value", "meaning": "How far a number is from 0 on the number line, no matter which side. The absolute value of −6 is 6."},
+    {"word": "absolute value bars", "meaning": "The two straight lines around a number, as in |−6|. Read it 'the absolute value of negative 6'."},
+    {"word": "magnitude", "meaning": "The size of an amount without its direction. A debt of 30 dollars and a credit of 30 dollars have the same magnitude."},
+    {"word": "debt", "meaning": "Money that is owed. A bank balance of −30 dollars means a debt of 30 dollars."}
+  ],
+  "prerequisites": ["g6-m06-l02", "g6-m06-l04"],
+  "checks": [
+    {
+      "id": "g6-m06-l05-c1",
+      "prompt": "Write |−14|, |9|, |0| and |−2.5|. Say: 'Find each absolute value and show me on the number line what it means.'",
+      "lookFor": "14, 9, 0 and 2.5. Your child shows each as a distance from 0, counting the steps or measuring with string.",
+      "ifNotYet": "Lay the string from 0 to the number on the paper number line and ask 'How long is the string, in steps?' Do three absolute values a day with the string for a week.",
+      "standards": ["6.NS.C.7.c"],
+      "milestone": "All checks right on one day, each explained as a distance from 0."
+    },
+    {
+      "id": "g6-m06-l05-c2",
+      "prompt": "Say: 'Ty's bank balance is −45 dollars. How much does Ty owe? Write it with absolute value bars and explain.'",
+      "lookFor": "Ty owes 45 dollars, because |−45| = 45. The negative sign says it is a debt; the absolute value says how big the debt is.",
+      "ifNotYet": "Act it out with paper money: Ty borrowed 45 dollars and has nothing yet. Ask 'How far is the balance from 0, from owing nothing?' Do one money story a day for a week.",
+      "standards": ["6.NS.C.7.c", "MP2"],
+      "milestone": "All checks right on one day, each explained as a distance from 0."
+    },
+    {
+      "id": "g6-m06-l05-c3",
+      "prompt": "Say: 'Name two numbers whose absolute value is 3.5. Is there a number whose absolute value is −3.5? Why or why not?'",
+      "lookFor": "3.5 and −3.5. No number has an absolute value of −3.5, because a distance can't be negative.",
+      "ifNotYet": "Ask 'Which numbers are 3.5 steps from 0?' and find them both with coins. Then ask 'Can you walk −3 steps across a room?' Talk it through again in a few days.",
+      "standards": ["6.NS.C.7.c"],
+      "milestone": "All checks right on one day, each explained as a distance from 0."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m06-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Absolute value as distance from zero",
+        "instructions_parent": "Your child writes each absolute value, and for the story problems writes what the absolute value means. In problem 10 they can mark the numbers on the number line first.",
+        "items": [
+          {"type": "equation", "expression": "|−23| = ___"},
+          {"type": "equation", "expression": "|17| = ___"},
+          {"type": "equation", "expression": "|−0.6| = ___"},
+          {"type": "equation", "expression": "|−(−4)| = ___"},
+          {"type": "problem", "text": "Which numbers have an absolute value of 12?", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "Kwame's bank balance is −65 dollars. How large is the debt?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Ingrid's dive watch reads −18.5 meters. How far below the surface is Ingrid?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The coldest temperature ever recorded on Earth is about −89 °C. How many degrees below zero is that?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A gull flies 6 meters above a lake and a fish swims at −7.5 meters. Which is farther from the surface? Show with absolute values.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write the numbers 3, −4, −1.5, 2.5 and −3.5 in order from smallest absolute value to largest.", "answer": "lines", "lines": 1, "visual": {"kind": "number-line", "from": -5, "to": 5, "denominator": 2, "labels": "wholes"}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Absolute value is distance from 0. Negative 6 is 6 steps from 0, so the absolute value of negative 6 is 6.", "show": [{"text": "|−6| = 6"}, {"text": "|6| = 6"}]},
+      {
+        "type": "choose",
+        "say": "What is the absolute value of negative 15?",
+        "options": [{"text": "15"}, {"text": "−15"}, {"text": "0"}],
+        "answer": 0,
+        "hints": [
+          "Absolute value is a distance. Can a distance be negative?",
+          "How many steps is it from negative 15 back to 0?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which two numbers both have an absolute value of 8?",
+        "options": [{"text": "8 and 0"}, {"text": "−8 and 1/8"}, {"text": "8 and −8"}],
+        "answer": 2,
+        "hints": [
+          "Which numbers are exactly 8 steps from 0?",
+          "Count 8 steps right of 0, then 8 steps left of 0. Where do you land?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the numbers by their absolute value.",
+        "bins": [{"text": "Distance 5 from 0"}, {"text": "Distance 2.5 from 0"}],
+        "items": [
+          {"text": "−5", "bin": 0},
+          {"text": "5", "bin": 0},
+          {"text": "−2.5", "bin": 1},
+          {"text": "2 1/2", "bin": 1},
+          {"text": "−(−5)", "bin": 0},
+          {"text": "−5/2", "bin": 1}
+        ],
+        "hints": [
+          "Ignore the sign and ask how far each number is from 0.",
+          "Write the fractions and brackets as plain numbers first: 2 1/2 and 5/2 are both 2.5."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Kai's bank balance is negative 40 dollars. How much does Kai owe?",
+        "options": [{"text": "−40 dollars"}, {"text": "40 dollars"}, {"text": "Nothing, because the balance is below 0"}],
+        "answer": 1,
+        "hints": [
+          "A negative balance means Kai owes money. How far is the balance from 0?",
+          "The size of a debt is the absolute value of the balance. What is that here?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is true about absolute value?",
+        "options": [{"text": "It is always the opposite of the number"}, {"text": "It is always less than the number"}, {"text": "It is never negative"}],
+        "answer": 2,
+        "hints": [
+          "Absolute value is a distance. Try the absolute value of 4: is it the opposite of 4? Is it less than 4?",
+          "Can you ever be a negative distance away from something?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A submarine is at negative 250 meters and a hilltop is at 180 meters. Which is farther from sea level?",
+        "options": [{"text": "The hilltop, because 180 > −250"}, {"text": "The submarine, because |−250| = 250 and 250 > 180"}, {"text": "They are the same distance from sea level"}],
+        "answer": 1,
+        "hints": [
+          "Farther from sea level is about distance from 0, not about which is higher. Which tool measures distance from 0?",
+          "Find the absolute value of each elevation, then compare those."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found absolute values as distances from 0 and used them to say how big a debt or a depth is.",
+        "offscreen": "Next time you see a negative number in a story, a bank app or a weather report, say its absolute value and what that size means."
+      }
+    ]
+  }
+}

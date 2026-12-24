@@ -1,0 +1,154 @@
+{
+  "id": "g6-m11-l02",
+  "order": 2,
+  "title": "Area of triangles",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.G.A.1", "MP3"],
+  "objective": "Your child finds the area of right triangles and of any other triangle by seeing each one as half of a rectangle or half of a parallelogram, so the area is 1/2 × base × height. They find the height of a tall, acute or obtuse triangle, including a height that falls outside the triangle, and they argue why the formula works using two copies of the same triangle.",
+  "objectiveChild": "I can find the area of any triangle as half of a rectangle or parallelogram, and explain why the area is one half times base times height.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Grid paper with large squares, or plain paper with a grid drawn on it",
+    "Plain paper",
+    "Scissors",
+    "A ruler",
+    "An index card to check square corners",
+    "Colored pencils",
+    "A deck of playing cards",
+    "12 index cards",
+    "String",
+    "Tape",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "right triangle", "meaning": "A triangle with one square corner. The two sides that make the square corner are its legs."},
+    {"word": "base of a triangle", "meaning": "The side you choose to measure from. Any side can be the base."},
+    {"word": "height of a triangle", "meaning": "The straight-up distance from the base, or the line the base sits on, to the opposite corner, at a right angle to the base."},
+    {"word": "obtuse triangle", "meaning": "A triangle with one angle wider than a square corner. Its height can fall outside the triangle."},
+    {"word": "formula", "meaning": "A rule written with letters, such as A = 1/2 × b × h, that works for every shape of one kind."}
+  ],
+  "prerequisites": ["g6-m11-l01"],
+  "checks": [
+    {
+      "id": "g6-m11-l02-c1",
+      "prompt": "Say: 'A triangle has a base of 14 inches and a height of 9 inches. What is its area? Then tell me why you took half.'",
+      "lookFor": "63 square inches: 14 × 9 = 126, and half of 126 is 63. Your child explains that two copies of the triangle fit together into a parallelogram (or a rectangle) with that base and height, so one triangle is half of it.",
+      "ifNotYet": "Cut out two copies of a paper triangle and fit them into a parallelogram. Find the parallelogram's area, then take half. Do one pair of paper triangles a day for a week, then ask again.",
+      "standards": ["6.G.A.1", "MP3"],
+      "milestone": "Both checks right on one day, with the height drawn and a reason for the one half."
+    },
+    {
+      "id": "g6-m11-l02-c2",
+      "prompt": "Draw an obtuse triangle with a base of 6 cm and its top corner leaning far past one end of the base. Extend the base line with a dotted line and draw the height outside the triangle: 5 cm. Say: 'What is the area? Is the height allowed to be outside the triangle?'",
+      "lookFor": "15 square centimeters. Your child says yes: the height is the distance from the top corner straight down to the line the base sits on, and two copies still make a parallelogram with base 6 and height 5.",
+      "ifNotYet": "Lay the card's square corner on the dotted line and slide it until its edge touches the top corner, then trace the height. Draw one leaning triangle a day for a week and find its height first, then ask again.",
+      "standards": ["6.G.A.1"],
+      "milestone": "Both checks right on one day, with the height drawn and a reason for the one half."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m11-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Area of triangles",
+        "instructions_parent": "In each work space your child sketches the triangle, marks the base and the height with a small square corner where they meet, and shows their work. For problem 10, the triangle is drawn on the grid so they can count the legs.",
+        "items": [
+          {"type": "problem", "text": "A right triangle with legs of 6 cm and 4 cm. Find the area.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Emeka cuts a triangle flag for a blanket fort, with a base of 10 in and a height of 9 in. Find its area.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "A triangle with a base of 7 m and a height of 6 m. Find the area.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "An obtuse triangle with a base of 8 ft and a height of 5 ft, measured outside the triangle. Find the area.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "A corner garden bed is a right triangle with legs of 5 yd and 3 yd. Find its area.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "A triangle with a base of 3/4 ft and a height of 2/3 ft. Find the area.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "A triangular sail has a base of 4.5 m and a height of 6 m. Find the area.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "A triangle has an area of 24 square cm and a base of 8 cm. Find the height.", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "Tomasz has 18 square inches of gold paper for a triangle badge that is 4 in tall. How long is the badge's base?", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "A right triangle has legs of 6 and 8 and a long side of 10. Yuki says the area is 1/2 × 8 × 10. What would you say to Yuki?", "answer": "lines", "lines": 2, "visual": {"kind": "coordinate", "size": 9, "segments": [{"x1": 1, "y1": 1, "x2": 9, "y2": 1}, {"x1": 1, "y1": 1, "x2": 1, "y2": 7}, {"x1": 1, "y1": 7, "x2": 9, "y2": 1}]}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Two copies of any triangle fit together into a parallelogram with the same base and height. So one triangle is half of it.", "show": [{"text": "Area = 1/2 × base × height"}]},
+      {
+        "type": "equation",
+        "say": "A rectangle with an area of 48 square units is cut along a diagonal into 2 equal right triangles. What is the area of each triangle?",
+        "a": 48,
+        "b": 2,
+        "op": "÷",
+        "options": [12, 24, 46],
+        "answer": 24,
+        "hints": [
+          "Do the two triangles together cover the whole rectangle?",
+          "Share the rectangle's area equally between the 2 triangles."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A triangle has a base of 10 centimeters and a height of 7 centimeters. What is its area?",
+        "options": [{"text": "35 square centimeters"}, {"text": "70 square centimeters"}, {"text": "17 square centimeters"}],
+        "answer": 0,
+        "hints": [
+          "What is the area of the parallelogram you get from two copies of this triangle?",
+          "Multiply the base by the height, then take half."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Maya says a right triangle with legs of 9 meters and 4 meters has an area of 36 square meters. Is Maya right?",
+        "options": [{"text": "Yes. 9 × 4 = 36, so the area is 36 square meters."}, {"text": "No. The triangle is half of a 9 by 4 rectangle, so it is 18 square meters."}, {"text": "No. The area is 9 + 4 = 13 square meters."}],
+        "answer": 1,
+        "hints": [
+          "Draw the 9 by 4 rectangle around the triangle. How much of the rectangle does the triangle cover?",
+          "The diagonal cuts the rectangle into two equal triangles. What is half of 36?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "An obtuse triangle has a base of 6 inches. Its height, measured from the top corner straight down to the base line extended outside the triangle, is 5 inches. What is its area?",
+        "options": [{"text": "30 square inches"}, {"text": "11 square inches"}, {"text": "15 square inches"}],
+        "answer": 2,
+        "hints": [
+          "Does the formula still use base times height when the height is outside the triangle?",
+          "Find 6 × 5, then take half of it."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A triangle and a copy of it make a parallelogram with an area of 40 square feet. The height is 5 feet. What is the base in feet?",
+        "a": 5,
+        "b": 8,
+        "op": "×",
+        "unknown": "b",
+        "options": [4, 8, 35],
+        "answer": 8,
+        "hints": [
+          "The parallelogram's area is base times height. What times 5 makes 40?",
+          "Count by 5s until you reach 40. How many 5s did you count?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the triangles in order from the smallest area to the largest.",
+        "items": [
+          {"text": "base 4, height 3"},
+          {"text": "base 5, height 4"},
+          {"text": "base 8, height 3"},
+          {"text": "base 6, height 6"}
+        ],
+        "hints": [
+          "Find base times height for each triangle first.",
+          "Take half of each product, then compare the areas."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found triangle areas as half of a rectangle or a parallelogram, even when the height was outside the triangle.",
+        "offscreen": "Draw a line from corner to corner across a sheet of paper to make two right triangles. Measure the sides of the sheet, find one triangle's area, and check that the two triangles together make the whole sheet."
+      }
+    ]
+  }
+}

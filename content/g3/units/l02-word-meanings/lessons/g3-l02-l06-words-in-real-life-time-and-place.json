@@ -1,0 +1,151 @@
+{
+  "id": "g3-l02-l06",
+  "order": 6,
+  "title": "Words in real life, and words for time and place",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.3.5.b", "L.3.6"],
+  "objective": "Your child connects words to real people, places and actions in their own life, such as describing people who are friendly, helpful, patient or generous and saying what they did that fits the word. They also learn and use words and phrases for time and place (after dinner that night, meanwhile, until, beneath, in the distance) to tell what happened, when and where.",
+  "objectiveChild": "I can connect words to real people and things I know, and use time and place words to tell when and where things happen.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Family photos, if you have them",
+    "Index cards",
+    "A marker",
+    "Sticky notes",
+    "Bread or crackers",
+    "Jam or another spread",
+    "Fruit to slice",
+    "A plate",
+    "A butter knife",
+    "A small toy to hide",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "generous", "meaning": "Happy to share or give to others."},
+    {"word": "patient", "meaning": "Able to wait or keep trying without getting upset."},
+    {"word": "curious", "meaning": "Wanting to know or learn about things."},
+    {"word": "meanwhile", "meaning": "At the same time, while something else is happening."},
+    {"word": "beneath", "meaning": "Under or below something."},
+    {"word": "in the distance", "meaning": "Far away, but still where you can see or hear it."}
+  ],
+  "prerequisites": ["g3-l02-l05"],
+  "checks": [
+    {
+      "id": "g3-l02-l06-c1",
+      "prompt": "Say: 'Tell me about a real person you know who is helpful, and one who is patient. What did each one do that shows it?'",
+      "lookFor": "Two real people with actions that fit, such as My coach is helpful because she showed me how to kick, and Grandma is patient because she waited while I tied my shoes.",
+      "ifNotYet": "Give examples from your family first ('When I waited for you to finish your drawing, I was being patient'). Play People word match for a few days.",
+      "standards": ["L.3.5.b"],
+      "milestone": "Secure: two real people with fitting actions, with no hint."
+    },
+    {
+      "id": "g3-l02-l06-c2",
+      "prompt": "Say: 'Tell me about something we did yesterday in three or four sentences. Use at least two time words and one place word.'",
+      "lookFor": "Time words and phrases such as first, after lunch, later that afternoon or meanwhile, and a place word such as beside, beneath, nearby or across, used correctly.",
+      "ifNotYet": "Put the time and place cards on the table and tell your own short story using them. Then your child tells theirs, picking cards as they go.",
+      "standards": ["L.3.6"],
+      "milestone": "Secure: at least two time words and one place word used correctly."
+    },
+    {
+      "id": "g3-l02-l06-c3",
+      "prompt": "Say: 'Which word fits better: A girl shared her snack with a friend who forgot lunch. Is she generous or curious? Now tell me about a time you were curious.'",
+      "lookFor": "Generous, with a reason (she shared), and a real time your child wanted to know or learn about something.",
+      "ifNotYet": "Act out generous (share something) and curious (look closely at something and ask questions). Then try new situations together.",
+      "standards": ["L.3.5.b"],
+      "milestone": "Secure: the right word and a real example, with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-l02-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Words in real life, and words for time and place",
+        "instructions_parent": "Read each item aloud if that helps. Your child circles the word that fits in 2, 4 to 7 and writes the rest on the lines.",
+        "items": [
+          {"type": "problem", "text": "Name a real person who is friendly and say one thing they do.", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Kofi picked up all the papers his classmate dropped. Is Kofi helpful or curious?", "choices": ["helpful", "curious"]},
+          {"type": "problem", "text": "Name a crowded place and a peaceful place you have been.", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Which word tells where?", "choices": ["during", "beneath", "until"]},
+          {"type": "choice", "text": "Which word tells when?", "choices": ["beside", "across", "earlier"]},
+          {"type": "choice", "text": "Choose a time word to finish: ___ the movie ended, Nadia and her dad walked home.", "choices": ["After", "Beneath", "Beside"]},
+          {"type": "choice", "text": "Choose a place phrase to finish: From Elif's balcony, we could see the mountains ___.", "choices": ["in the distance", "until", "meanwhile"]},
+          {"type": "problem", "text": "Finish the sentence with meanwhile: Dad washed the dishes. ___", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write two sentences about a real person you know who is generous or patient. Say what they did.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write three sentences about your morning, with two time words and one place word.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Words connect to real life. When you know a word well, you can name real people, places and things it fits.", "show": {"text": "friendly, helpful, patient, generous, curious"}},
+      {
+        "type": "choose",
+        "say": "Which person is being helpful?",
+        "options": [{"text": "Jon carries the heavy bag for his neighbor."}, {"text": "Jon watches TV all afternoon."}, {"text": "Jon eats an apple."}],
+        "answer": 0,
+        "hints": ["Helpful means doing something that makes things easier for someone else.", "Which one makes life easier for another person?"],
+        "praise": "Yes. Carrying the bag for someone is helpful."
+      },
+      {
+        "type": "choose",
+        "say": "Ava waited a long time for her little brother to finish his turn, and she didn't complain once. Which word describes Ava?",
+        "options": [{"text": "curious"}, {"text": "patient"}, {"text": "generous"}],
+        "answer": 1,
+        "hints": ["Ava waited without getting upset.", "Which word means able to wait without getting upset?"],
+        "praise": "Right. Waiting calmly is being patient."
+      },
+      {
+        "type": "choose",
+        "say": "Which place would you call crowded?",
+        "options": [{"text": "a library with one reader"}, {"text": "a bus so full that people have to stand"}, {"text": "an empty park"}],
+        "answer": 1,
+        "hints": ["Crowded means full of people, with little room.", "Where would there be lots of people and not much space?"],
+        "praise": "Yes. A full bus is crowded."
+      },
+      {
+        "type": "sort",
+        "say": "Is it a time word or a place word? Sort them.",
+        "bins": [{"text": "Time"}, {"text": "Place"}],
+        "items": [
+          {"text": "meanwhile", "bin": 0},
+          {"text": "beneath", "bin": 1},
+          {"text": "after dinner that night", "bin": 0},
+          {"text": "in the distance", "bin": 1},
+          {"text": "until", "bin": 0},
+          {"text": "beside", "bin": 1}
+        ],
+        "hints": ["Ask: does it tell when, or does it tell where?", "Beneath means under. Meanwhile means at the same time. Which tells when?"],
+        "praise": "Nice sorting. Time words tell when, and place words tell where."
+      },
+      {
+        "type": "choose",
+        "say": "___ we finished dinner that night, we went looking for the lost cat. Which words fit best?",
+        "options": [{"text": "Beneath"}, {"text": "After"}, {"text": "Beside"}],
+        "answer": 1,
+        "hints": ["The sentence needs a word that tells when.", "Beneath and beside tell where. Which word tells when?"],
+        "praise": "Right. After tells when we went looking."
+      },
+      {
+        "type": "choose",
+        "say": "Mom cooked the pasta. ___, Dad set the table. Which word shows these happened at the same time?",
+        "options": [{"text": "Meanwhile"}, {"text": "Last year"}, {"text": "Nearby"}],
+        "answer": 0,
+        "hints": ["Which word means at the same time?", "Nearby tells where. Last year was long ago. Which one is at the same time?"],
+        "praise": "Yes. Meanwhile means at the same time."
+      },
+      {
+        "type": "choose",
+        "say": "We heard thunder far away, but the sky above us was still blue. Which phrase means far away?",
+        "options": [{"text": "in the distance"}, {"text": "right beside us"}, {"text": "beneath us"}],
+        "answer": 0,
+        "hints": ["The thunder was far away. Which phrase tells about something far?", "Beside and beneath are close. Which one is far?"],
+        "praise": "Right. In the distance means far away."
+      },
+      {"type": "done", "say": "You connected words to real life and told when and where!", "offscreen": "At dinner, each person tells about one person who was kind or helpful today, and says when and where it happened."}
+    ]
+  }
+}

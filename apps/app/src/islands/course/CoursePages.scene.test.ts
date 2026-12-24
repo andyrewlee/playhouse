@@ -1,0 +1,184 @@
+/**
+ * What the grown-up sees and presses on the course pages (a level, a unit, a lesson), through the
+ * real views with Effect UI's HtmlScene: elements found by role and accessible name, as a screen
+ * reader finds them. The shared atoms are given straight to the scene. No DOM.
+ */
+import { describe, test } from "bun:test"
+import { Effect, type Scope } from "effect"
+import { Component } from "effect/ui"
+import { HtmlLocator, HtmlScene } from "effect/ui/html/testing"
+import { Locator } from "effect/ui/testing"
+import { courseLevel, courseUnit } from "../../course/data"
+import { parentAttempt, type Attempt } from "../../engine/mastery"
+import type { Played as PlayedLog } from "../../engine/played"
+import { DEFAULT_SETTINGS } from "../../engine/settings"
+import { Attempts, Played, Settings, Warmups } from "../atoms"
+import { LessonPageNoDeps, LogOffScreen } from "./LessonPage"
+import { CoursePageEvents, LevelPage } from "./LevelPage"
+import { UnitPage } from "./UnitPage"
+
+const run = <A>(effect: Effect.Effect<A, never, Scope.Scope>) =>
+	Effect.runPromise(Effect.scoped(effect))
+const button = (name: string | RegExp) => HtmlLocator.role("button", { name })
+const asked = (path: string) => CoursePageEvents.RequestedPage({ path })
+
+describe("Level page view (HtmlScene)", () => {
+	const scene = Effect.fnUntraced(function* (id: string, attempts: Attempt[] = []) {
+		const s = yield* HtmlScene.make(LevelPage, { id })
+		return s.shared(Settings, DEFAULT_SETTINGS).shared(Attempts, attempts)
+	})
+
+	test("K1: the heading, the crumbs, a button for every unit and the readiness checks", () =>
+		run(
+			Effect.gen(function* () {
+				const level = courseLevel("k1")!
+				const first = level.units[0]!
+				const s = yield* scene("k1")
+				s.expect(HtmlLocator.role("heading", { name: /^Pre-K 3/, level: 1 }))
+					.toExist()
+					.expect(HtmlLocator.role("navigation"))
+					.toExist()
+					.expect(HtmlLocator.role("link", { name: "Library" }))
+					.toHaveAttribute("href", "#/library")
+					.expect(HtmlLocator.role("heading", { name: "Units", level: 2 }))
+					.toExist()
+					.expect(button(new RegExp(`^${first.number}\\s*${first.title}`)))
+					.toExist()
+					.expect(HtmlLocator.role("heading", { name: "Ready for the next level?" }))
+					.toExist()
+					.click(button(new RegExp(`^${first.number}\\s*${first.title}`)))
+					.emitted(asked(`unit/${first.id}`))
+			}),
+		))
+
+	test("a started lesson shows on its unit's button", () =>
+		run(
+			Effect.gen(function* () {
+				const unit = courseLevel("k1")!.units[0]!
+				const lesson = unit.lessons[0]!
+				const s = yield* scene("k1", [
+					parentAttempt({
+						skill: lesson.id,
+						standard: null,
+						mark: "own",
+						everyday: false,
+						boxBefore: 0,
+					}),
+				])
+				s.expect(button(new RegExp(`${unit.lessons.length} lessons · 1 started`))).toExist()
+			}),
+		))
+
+	test("a level that isn't in the course says so and goes back to the lessons", () =>
+		run(
+			Effect.gen(function* () {
+				const s = yield* scene("nope")
+				s.expect(HtmlLocator.role("heading", { name: "Not found" }))
+					.toExist()
+					.expect(Locator.text("That level isn't in this course."))
+					.toExist()
+					.click(button("Back to the library"))
+					.emitted(asked("library"))
+			}),
+		))
+})
+
+describe("Unit page view (HtmlScene)", () => {
+	const scene = Effect.fnUntraced(function* (id: string, played: PlayedLog = {}) {
+		const s = yield* HtmlScene.make(UnitPage, { id })
+		return s
+			.shared(Settings, DEFAULT_SETTINGS)
+			.shared(Attempts, [])
+			.shared(Played, played)
+			.shared(Warmups, {})
+	})
+
+	test("K1 unit 1: the warm-up, a link for every lesson and the guide", () =>
+		run(
+			Effect.gen(function* () {
+				const unit = courseUnit("k1-u01")!
+				const first = unit.lessons[0]!
+				const s = yield* scene(unit.id, { [first.id]: { times: 1, last: "2026-12-10" } })
+				s.expect(
+					HtmlLocator.role("heading", { name: `Unit ${unit.number}: ${unit.title}`, level: 1 }),
+				)
+					.toExist()
+					.expect(HtmlLocator.role("region", { name: "Warm-up check" }))
+					.toExist()
+					.expect(Locator.className("lesson-link"))
+					.toHaveCount(unit.lessons.length)
+					.expect(
+						// The guide below names lessons too.
+						Locator.inside(
+							Locator.className("lesson-link"),
+							HtmlLocator.role("link", { name: new RegExp(`${first.title}$`) }),
+						),
+					)
+					.toHaveAttribute("href", `#/lesson/${first.id}`)
+					.expect(Locator.text("Played · "))
+					.toHaveCount(1)
+					.click(button("Warm-up check"))
+					.emitted(asked(`warmup/${unit.id}`))
+			}),
+		))
+
+	test("a unit that isn't in the course says so", () =>
+		run(
+			Effect.gen(function* () {
+				const s = yield* scene("nope")
+				s.expect(Locator.text("That unit isn't in this course.")).toExist()
+			}),
+		))
+})
+
+describe("Lesson page view (HtmlScene)", () => {
+	const id = "k1-u01-l1"
+	const scene = Effect.fnUntraced(function* () {
+		const s = yield* HtmlScene.make(LessonPageNoDeps, { id, today: "2026-12-16" })
+		return s.shared(Settings, DEFAULT_SETTINGS).shared(Attempts, [])
+	})
+
+	test("the header, the questions, the screen part and the teacher's edition", () =>
+		run(
+			Effect.gen(function* () {
+				const s = yield* scene()
+				s.expect(HtmlLocator.role("heading", { name: "Book Buddies", level: 1 }))
+					.toExist()
+					.expect(HtmlLocator.role("region", { name: "Questions to ask" }))
+					.toExist()
+					.expect(HtmlLocator.role("list", { name: "Standards" }))
+					.toExist()
+					.expect(HtmlLocator.role("heading", { name: "Teacher's edition" }))
+					.toExist()
+					.expect(HtmlLocator.role("link", { name: "See where this lesson sits on the skill map" }))
+					.toExist()
+					.click(button("Start the screen part"))
+					.emitted(asked(`lesson/${id}/play`))
+			}),
+		))
+
+	test("a mark is saved through the attempt log and named in the live note", () =>
+		run(
+			Effect.gen(function* () {
+				const s = yield* scene()
+				s.expect(HtmlLocator.role("region", { name: "Log off-screen work" }))
+					.toExist()
+					.expect(HtmlLocator.role("checkbox", { name: /everyday life/ }))
+					.toBeChecked(false)
+					.change(HtmlLocator.role("checkbox", { name: /everyday life/ }), { checked: true })
+					.expect(HtmlLocator.role("checkbox", { name: /everyday life/ }))
+					.toBeChecked(true)
+					.click(button("With a little help"))
+				const logged = LogOffScreen.make({
+					skill: id,
+					standard: "RF.K.1.a",
+					level: "k1",
+					mark: "help",
+					everyday: true,
+					boxBefore: 0,
+				})
+				s.expectExact(logged).resolve(logged, Component.noop)
+				s.expect(Locator.text('Saved "With a little help". ')).toExist()
+			}),
+		))
+})

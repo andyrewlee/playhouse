@@ -1,0 +1,127 @@
+{
+  "id": "g2-w01",
+  "number": 40,
+  "title": "Writing opinions, facts and stories",
+  "theme": "Opinion pieces with several reasons and linking words, informative pieces with facts and definitions, well-told true stories, revising and editing with a reader's help, and publishing with digital tools and a writing partner.",
+  "lessons": [
+    "g2-w01-l01",
+    "g2-w01-l02",
+    "g2-w01-l03",
+    "g2-w01-l04",
+    "g2-w01-l05",
+    "g2-w01-l06"
+  ],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g2-w01-check-01",
+      "prompt": "Say: 'Should every family have a pet? Write an opinion piece. Introduce the topic, tell what you think, give at least two reasons and end with a conclusion.'",
+      "lookFor": "An introduction that names the topic, a clear opinion, two or more reasons that fit, joined with at least two linking words (because, and, also), and a concluding statement.",
+      "ifNotYet": "Revisit g2-w01-l01. Play Linking word bridges on most days this week, then write one opinion with the five cards. Then redo this standard's items on a new day.",
+      "standards": ["W.2.1"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-w01-l01", "g2-w01-l06"]
+    },
+    {
+      "id": "g2-w01-check-02",
+      "prompt": "Say: 'Write an informative piece that teaches me about a sport or game you know well. Introduce it, teach two points with facts, define one special word and end with a conclusion.'",
+      "lookFor": "An introduction, two points that each have facts, at least one definition of a key word, no opinions, and a concluding statement or short section.",
+      "ifNotYet": "Revisit g2-w01-l02. Play Fact detective and make a Word of the day card each day this week, then plan a piece on the four boxes. Then redo this standard's items on a new day.",
+      "standards": ["W.2.2"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-w01-l02", "g2-w01-l05"]
+    },
+    {
+      "id": "g2-w01-check-03",
+      "prompt": "Say: 'Write a true story about one small moment from this week. Tell what you did, what you thought and how you felt, in order, and give it a real ending.'",
+      "lookFor": "One event or a short sequence told in order with at least three time words, actions, at least one thought and one feeling, and an ending with a sense of closure.",
+      "ifNotYet": "Revisit g2-w01-l03. Play Freeze frame and pull a moment from the Story jar on most days, telling it aloud with a thought and a feeling. Then redo this standard's items on a new day.",
+      "standards": ["W.2.3"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-w01-l03", "g2-w01-l04"]
+    },
+    {
+      "id": "g2-w01-check-04",
+      "prompt": "Your child reads you the story from item 3. Ask one question and make one suggestion, such as 'What did it sound like? Maybe add that.' Say: 'Revise your story to make it stronger.'",
+      "lookFor": "At least two revisions in colored pencil (for example a detail that answers your question and a swapped time word or a sentence taken out), and the story stays on its one moment.",
+      "ifNotYet": "Revisit g2-w01-l04. Play Reader's chair and Topic train on most days this week. Then redo this standard's items on a new day.",
+      "standards": ["W.2.5"],
+      "milestone": "Secure: 2 of 2 items done with only the guidance and support the standard expects. Developing: 1 of 2, or both with a lot of help. Not yet: 0 of 2.",
+      "lessons": ["g2-w01-l04", "g2-w01-l05"]
+    },
+    {
+      "id": "g2-w01-check-05",
+      "prompt": "Sit beside your child at the computer or tablet. Say: 'Type your informative piece from item 2 in two paragraphs, add a picture and check it on the screen.'",
+      "lookFor": "Typed text with spaces, capitals and end marks, a new paragraph made with Enter, a picture added, and each spell checker underline checked before changing it.",
+      "ifNotYet": "Revisit g2-w01-l06. Type one short piece together a little at a time this week, naming each tool you use. Then redo this standard's items on a new day.",
+      "standards": ["W.2.6"],
+      "milestone": "Secure: 2 of 2 items done with only the guidance and support the standard expects. Developing: 1 of 2, or both with a lot of help. Not yet: 0 of 2.",
+      "lessons": ["g2-w01-l06"]
+    },
+    {
+      "id": "g2-w01-check-06",
+      "prompt": "Hand your child a book they have read. Say: 'Write an opinion piece about this book. Name it in your introduction, give two reasons from the book with linking words, and end with a conclusion.'",
+      "lookFor": "The book is named in the introduction, an opinion is stated, two reasons tell about the book and are joined with linking words, and there is a conclusion.",
+      "ifNotYet": "Revisit g2-w01-l01. Play Convince the judge with books from your shelf this week. Then redo this standard's items on a new day.",
+      "standards": ["W.2.1"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-w01-l01", "g2-w01-l06"]
+    },
+    {
+      "id": "g2-w01-check-07",
+      "prompt": "Read aloud: 'Most owls hunt at night. Owls are the coolest birds. An owl can turn its head far around. My grandma has a garden.' Ask: 'Which sentences belong in an informative piece about owls? Write a definition sentence for the word hunt, and a conclusion for the piece.'",
+      "lookFor": "Keeps the two owl facts, takes out the opinion and the garden sentence, writes a definition such as 'To hunt means to look for and catch animals to eat,' and a conclusion that wraps up the owl facts.",
+      "ifNotYet": "Revisit g2-w01-l02. Play Fact detective with a new topic, and practice the definition frame 'A ___ is ___' with words from your reading. Then redo this standard's items on a new day.",
+      "standards": ["W.2.2"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-w01-l02", "g2-w01-l05"]
+    },
+    {
+      "id": "g2-w01-check-08",
+      "prompt": "Read aloud: 'I went to the library. I got a book. I went home.' Say: 'Make this a well-told story. Add time words, what I did, what I thought and how I felt, and an ending that makes it feel finished.'",
+      "lookFor": "Time words for each event, added actions, at least one thought and one feeling, and a closing such as 'I read it under my blanket until I fell asleep.'",
+      "ifNotYet": "Revisit g2-w01-l03. Play Freeze frame with this library story, then write the best answers into it. Then redo this standard's items on a new day.",
+      "standards": ["W.2.3"],
+      "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
+      "lessons": ["g2-w01-l03", "g2-w01-l04"]
+    },
+    {
+      "id": "g2-w01-check-09",
+      "prompt": "Write this on paper and hand it over: 'on sunday we went to the lake. did you know ducks live there. thay swam right up to us' Say: 'Edit it with your checklist.'",
+      "lookFor": "Capitals on On, Sunday and Did; a question mark after 'Did you know ducks live there'; 'thay' fixed to They; a period at the end. Your child checks one thing at a time.",
+      "ifNotYet": "Revisit g2-w01-l05. Play Mistake hide and seek and wear the Editor's badge for family notes this week. Then redo this standard's items on a new day.",
+      "standards": ["W.2.5"],
+      "milestone": "Secure: 2 of 2 items done with only the guidance and support the standard expects. Developing: 1 of 2, or both with a lot of help. Not yet: 0 of 2.",
+      "lessons": ["g2-w01-l04", "g2-w01-l05"]
+    },
+    {
+      "id": "g2-w01-check-10",
+      "prompt": "Ask: 'You and your cousin want to write a book review together and send it to Grandpa. Which digital tools could you use? How do you share the work? What do you check before it is sent, who sends it, and what do you do when you finish?'",
+      "lookFor": "Names tools (a writing program, spell checker, camera or printer), taking turns or each writing a reason, a check for private information, a grown-up sending it, and logging off.",
+      "ifNotYet": "Revisit g2-w01-l06. Publish one more short piece with a partner, naming each step out loud, and play The password gate. Then redo this standard's items on a new day.",
+      "standards": ["W.2.6"],
+      "milestone": "Secure: 2 of 2 items done with only the guidance and support the standard expects. Developing: 1 of 2, or both with a lot of help. Not yet: 0 of 2.",
+      "lessons": ["g2-w01-l06"]
+    },
+    {
+      "id": "g2-w01-check-m1",
+      "prompt": "Your child reads you the opinion piece from item 1. Say: 'A reader wants a stronger reason. Revise to add a better reason with a linking word, then edit the whole piece with your checklist.'",
+      "lookFor": "A new or better reason joined with also, and or because, the piece still has its introduction, opinion and conclusion, and capitals, end marks and known spellings are fixed. Watch for: does your child keep every reason about the opinion while revising?",
+      "ifNotYet": "Revisit g2-w01-l01 and g2-w01-l04. Play Convince the judge, then use Reader's chair on the winning piece and edit it with the checklist. Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["W.2.1", "W.2.5"],
+      "lessons": ["g2-w01-l01", "g2-w01-l04", "g2-w01-l05"]
+    },
+    {
+      "id": "g2-w01-check-m2",
+      "prompt": "Sit beside your child at the computer or tablet. Say: 'Type a short informative piece about our home or our street with two facts and one definition. Then check it and get it ready to send to a relative.' Do not send it until your child has checked the page.",
+      "lookFor": "A typed piece with an introduction, two facts, a definition and a conclusion, checked on the screen, and no private information such as the street name, house number or a last name. Watch for: does your child notice that a facts piece about home could hold private details, and leave them out?",
+      "ifNotYet": "Revisit g2-w01-l02 and g2-w01-l06. Plan the piece on the four boxes first and sort its facts into OK to share and Keep private, then type it together. Play this for about a week, then try the mixed item again on a new day.",
+      "standards": ["W.2.2", "W.2.6"],
+      "lessons": ["g2-w01-l02", "g2-w01-l06"]
+    }
+  ]
+}

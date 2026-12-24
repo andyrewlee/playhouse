@@ -1,0 +1,123 @@
+{
+  "id": "g8-s02-l01",
+  "order": 1,
+  "title": "Reading rock layers",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["MS-ESS1-4"],
+  "objective": "Your child builds, bends and cuts layers of dough, then works out the order of events. They match fossils in three separate cliffs to make one long record, use dated ash beds to bracket an age, and explain how Earth's 4.6-billion-year history was put in order.",
+  "objectiveChild": "I can read rock layers to work out what happened first, and explain how scientists put dates on them.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "Modeling dough in 4 colors",
+    "A table knife and a small pebble",
+    "A laundry basket or a pile of mail",
+    "Paper strips and scissors",
+    "5 meters of string, a tape measure and tape",
+    "A timer",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    { "word": "sediment", "meaning": "Sand, mud and bits of shell that settle in layers and can harden into rock." },
+    { "word": "relative age", "meaning": "Whether something is older or younger than something else, without a number of years." },
+    { "word": "absolute age", "meaning": "An age in years, measured from atoms that change at a steady rate." },
+    { "word": "index fossil", "meaning": "A fossil of something that was common and widespread but lived for only a short time, so it marks an age." },
+    { "word": "meteorite", "meaning": "A rock from space that has landed on Earth." }
+  ],
+  "prerequisites": ["g8-s01-l04"],
+  "checks": [
+    {
+      "id": "g8-s02-l01-c1",
+      "prompt": "Draw four layers with a slanted crack through the lower three. Say: 'Tell me the story of this cliff from the beginning.'",
+      "lookFor": "The three lower layers settle one at a time, from the bottom up, then the crack forms, then the top layer settles over it.",
+      "ifNotYet": "Build the same cliff in dough one event at a time, saying 'first, then, then'. Next day, start with a finished cliff and work back.",
+      "standards": ["MS-ESS1-4"],
+      "milestone": "Uses rock layers and fossils to put events in Earth's history in order."
+    },
+    {
+      "id": "g8-s02-l01-c2",
+      "prompt": "Say: 'An ash bed below a fossil is 150 million years old and one above it is 145 million. How old is the fossil? Why can't you just date the fossil's layer?'",
+      "lookFor": "Between 145 and 150 million years. The mud around it is made of bits of older rock, so scientists date ash or once-melted rock instead.",
+      "ifNotYet": "Play it with birthdays: older than one person, younger than another. Then go back to the three cliffs and bracket the fern again.",
+      "standards": ["MS-ESS1-4"],
+      "milestone": "Uses rock layers and fossils to put events in Earth's history in order."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-s02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Reading rock layers",
+        "instructions_parent": "Put notes away. Dough or scrap paper to think with is fine. In 6, ask how sure your child can be, and why.",
+        "items": [
+          { "type": "problem", "text": "In a stack of rock layers that hasn't been turned over, where is the oldest layer?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "A crack runs through layers 1, 2 and 3, but not through layer 4. Which is older, the crack or layer 4? How do you know?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "What makes a good index fossil? Name two things.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Cliff X shows, from the top down: clam, snail, coral. Cliff Y shows, from the top down: coral, sponge, trilobite. List all five living things from oldest to youngest.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Draw a cliff with three layers. Add a stripe of once-melted rock that is younger than the lower two layers but older than the top one. Label the order in which things happened.", "answer": "space", "space": 1.8 },
+          { "type": "problem", "text": "A footprint is in a layer between two ash beds. The lower ash is 70 million years old and the upper is 66 million. What can you say about the age of the footprint?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Lena says, \"We can use carbon dating to find the age of a trilobite.\" Trilobites died out about 250 million years ago. What would you tell her?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Earth is about 4.54 billion years old, but no rock that old has ever been found on Earth. How can both be true, and what did scientists date instead?", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "A cliff is a stack of pages. Can you still read it?", "show": [{ "text": "top" }, { "text": "middle" }, { "text": "bottom" }] },
+      {
+        "type": "order",
+        "say": "Mud settled, then sand, then shells, and then a crack broke through them all. Put the events in order, oldest first.",
+        "items": [{ "text": "mud layer" }, { "text": "sand layer" }, { "text": "shell layer" }, { "text": "crack" }],
+        "hints": ["Which one is at the bottom of the pile?", "A crack has to come after everything it cuts through."]
+      },
+      {
+        "type": "choose",
+        "say": "Which would make the best index fossil?",
+        "options": [
+          { "text": "one that lived for 400 million years" },
+          { "text": "one found on a single island" },
+          { "text": "one found worldwide that lived for only 2 million years" }
+        ],
+        "answer": 2,
+        "hints": ["It should narrow the age down a lot.", "You want it in many places, for a short time."]
+      },
+      {
+        "type": "sort",
+        "say": "What does each clue give you?",
+        "bins": [{ "text": "Only the order" }, { "text": "A number of years" }],
+        "items": [
+          { "text": "which layer is lower", "bin": 0 },
+          { "text": "uranium in an ash bed", "bin": 1 },
+          { "text": "a crack through a layer", "bin": 0 },
+          { "text": "uranium in a zircon crystal", "bin": 1 }
+        ],
+        "hints": ["Which clues have a clock in them?", "Atoms that change at a steady rate can be counted. Position only tells before and after."]
+      },
+      {
+        "type": "choose",
+        "say": "A fossil lies above ash that is 100 million years old and below ash that is 90 million. How old is it?",
+        "options": [{ "text": "exactly 95 million years" }, { "text": "between 90 and 100 million years" }, { "text": "more than 100 million years" }],
+        "answer": 1,
+        "hints": ["Is the fossil older or younger than the ash below it?", "It came after the lower ash and before the upper ash."]
+      },
+      {
+        "type": "choose",
+        "say": "Why can't carbon dating tell the age of a dinosaur bone?",
+        "options": [{ "text": "The carbon clock runs out long before that" }, { "text": "Dinosaurs had no carbon" }, { "text": "Bones can't be tested" }],
+        "answer": 0,
+        "hints": ["How far back does carbon work: thousands of years, or millions?", "Carbon works to about 50,000 years. The last big dinosaurs lived 66 million years ago."]
+      },
+      {
+        "type": "choose",
+        "say": "Earth's age comes mostly from dating what?",
+        "options": [{ "text": "the bottom of the Grand Canyon" }, { "text": "meteorites" }, { "text": "the oldest fossils" }],
+        "answer": 1,
+        "hints": ["Earth's own first rocks have been destroyed.", "They formed when the planets did, and they fall from the sky."]
+      },
+      { "type": "done", "say": "You read the rocks like a geologist.", "offscreen": "Find something with layers and tell its story from the bottom up." }
+    ]
+  }
+}

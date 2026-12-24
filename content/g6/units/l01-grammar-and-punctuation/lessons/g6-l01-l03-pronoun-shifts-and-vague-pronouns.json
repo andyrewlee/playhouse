@@ -1,0 +1,130 @@
+{
+  "id": "g6-l01-l03",
+  "order": 3,
+  "title": "Pronoun shifts and vague pronouns",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.6.1.c", "L.6.1.d"],
+  "objective": "Your child finds and fixes inappropriate shifts in pronoun person (switching from we to you, or from people to you) and number (switching from plural sneakers to singular it). Your child also finds and fixes vague pronouns: pronouns with two possible antecedents, as in Marco told Eli that his bike was flat, and pronouns with no antecedent at all, as in They say the bridge will close, by naming the noun or rearranging the sentence.",
+  "objectiveChild": "I can keep my pronouns steady and make sure every pronoun points to one clear noun.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A mug",
+    "A drinking glass",
+    "A spoon",
+    "Sticky notes",
+    "A book",
+    "A shoebox",
+    "A sock",
+    "A cereal box",
+    "Lined paper",
+    "A pencil",
+    "Colored pencils in two colors",
+    "Index cards",
+    "A timer"
+  ],
+  "vocabulary": [
+    {"word": "person", "meaning": "Who a pronoun refers to: first person is the speaker (I, we), second person is the listener (you), and third person is someone or something else (he, she, it, they, one)."},
+    {"word": "number", "meaning": "Whether a word means one (singular) or more than one (plural)."},
+    {"word": "pronoun shift", "meaning": "A switch in person or number partway through a sentence or paragraph that doesn't match the antecedent, such as starting with we and switching to you."},
+    {"word": "antecedent", "meaning": "The noun a pronoun stands for."},
+    {"word": "vague pronoun", "meaning": "A pronoun whose antecedent is unclear: it could point to two different nouns, or to none at all."}
+  ],
+  "prerequisites": ["g6-l01-l02", "g6-l01-l01"],
+  "checks": [
+    {
+      "id": "g6-l01-l03-c1",
+      "prompt": "Write: 'When we hiked the canyon, you could see for miles. The trail markers were faded, so it was hard to follow.' Ask your child to find and fix the pronoun shifts.",
+      "lookFor": "you becomes we (the paragraph starts in first person plural); it becomes they, because the antecedent markers is plural: they were hard to follow.",
+      "ifNotYet": "For a few days, read one short paragraph a day, circle every pronoun, and draw an arrow to its antecedent before checking person and number.",
+      "standards": ["L.6.1.c"],
+      "milestone": "Secure: both shifts found and fixed without a hint."
+    },
+    {
+      "id": "g6-l01-l03-c2",
+      "prompt": "Write: 'Marco told Eli that his bike had a flat tire.' and 'They said on the news that schools will close early.' Ask: 'Why is the pronoun vague in each one? Rewrite both so they are clear.'",
+      "lookFor": "his could mean Marco or Eli, so name the owner (Marco told Eli, 'Your bike has a flat tire.' or Marco told Eli that Eli's bike had a flat tire). They has no antecedent, so name the source (The news anchor said that schools will close early, or The school district announced that schools will close early).",
+      "ifNotYet": "Play Antecedent arrows for a few days with three sentences a day, and for each pronoun ask, 'Could this arrow point anywhere else?'",
+      "standards": ["L.6.1.d"],
+      "milestone": "Secure: both explained and rewritten clearly."
+    },
+    {
+      "id": "g6-l01-l03-c3",
+      "prompt": "Write: 'If a student wants to join the robotics club, you have to sign up by Friday. Ms. Ruiz asked Talia to bring her laptop.' Ask your child to fix both sentences.",
+      "lookFor": "A fix for the shift, such as If students want to join the robotics club, they have to sign up by Friday (or If you want to join..., you have to...). A fix for the vague her, such as Ms. Ruiz asked Talia to bring Talia's laptop, or Ms. Ruiz said, 'Talia, please bring your laptop.'",
+      "ifNotYet": "For a few days, edit one sentence a day from your child's own writing, checking first for shifts and then for vague pronouns.",
+      "standards": ["L.6.1.c", "L.6.1.d"],
+      "milestone": "Secure: both problems named and fixed."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-l01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Pronoun shifts and vague pronouns",
+        "instructions_parent": "Read each sentence aloud with your child. They rewrite it so every pronoun is clear and consistent.",
+        "items": [
+          {"type": "problem", "text": "Fix the shift: When I opened the oven at Grandma's, you could smell the cardamom bread.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Fix the shift: The tomatoes were ripe, so I picked it.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fix the shift: If campers forget sunscreen, you will get a sunburn.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Explain why the pronoun is vague, then fix it: Farah called Noemi while she was eating dinner.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Fix the vague pronoun: In the museum guide, it says photos are not allowed.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Fix the vague pronoun: The dog chased the cat until it got tired.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Fix the vague pronoun: We missed the bus and forgot our lunches. That ruined the morning.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Find and fix both problems: When we played the new board game, you had to roll doubles to start. Tariq told Yusuf that he would go first.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Write two sentences about two friends with the same pronoun (both he, both she or both they) where every pronoun is still clear.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "Keep your pronouns steady, and give each one a clear noun to point to.", "show": {"text": "Start with we, stay with we. One pronoun, one clear antecedent."}},
+      {
+        "type": "choose",
+        "say": "Which sentence keeps the same person all the way through?",
+        "options": [{"text": "When we reached the top, you could see the lake."}, {"text": "When we reached the top, we could see the lake."}, {"text": "When we reached the top, one could see the lake."}],
+        "answer": 1,
+        "hints": ["The sentence starts with we. Which choices switch to a different pronoun?", "First person plural is we. Keep it all the way through."]
+      },
+      {
+        "type": "choose",
+        "say": "Pick the pronoun for the blank. My old sneakers are worn out, but ___ still fit.",
+        "options": [{"text": "they"}, {"text": "it"}, {"text": "you"}],
+        "answer": 0,
+        "hints": ["What is the antecedent of the blank?", "Sneakers is plural, so the pronoun must be plural and third person."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is clear about who dropped the bowl?",
+        "options": [{"text": "When Ana handed Grace the bowl, she dropped it."}, {"text": "Ana and Grace had the bowl, and she dropped it."}, {"text": "Grace dropped the bowl when Ana handed it to her."}],
+        "answer": 2,
+        "hints": ["In each sentence, find she. Could it mean Ana or Grace?", "The clear sentence names the person who dropped the bowl."]
+      },
+      {
+        "type": "sort",
+        "say": "Sort the sentences. Is it clear who is speaking, or vague?",
+        "bins": [{"text": "Clear"}, {"text": "Vague"}],
+        "items": [{"text": "The article says the bridge will close.", "bin": 0}, {"text": "It says in the article that the bridge will close.", "bin": 1}, {"text": "They say the bridge will close.", "bin": 1}, {"text": "The mayor announced that the bridge will close.", "bin": 0}],
+        "hints": ["Look for it and they. What noun does each one point back to?", "If a pronoun has no noun to point back to, it is vague."]
+      },
+      {
+        "type": "choose",
+        "say": "Which revision fixes the shift? If students practice every day, you will improve.",
+        "options": [{"text": "If students practice every day, he will improve."}, {"text": "If you practice every day, students will improve."}, {"text": "If students practice every day, they will improve."}],
+        "answer": 2,
+        "hints": ["Who is practicing? Who should improve?", "Students is plural and third person, so the pronoun should match it."]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence has a vague pronoun?",
+        "options": [{"text": "Mom put the vase on the shelf and dusted it."}, {"text": "Mom dusted the shelf after she moved the vase."}, {"text": "Mom dusted the vase and then put it on the shelf."}],
+        "answer": 0,
+        "hints": ["Find each it and each she. What could each one point to?", "In one sentence, it could mean the vase or the shelf."]
+      },
+      {"type": "done", "say": "You kept your pronouns steady and gave each one a clear antecedent.", "offscreen": "Read a paragraph of something you wrote and draw an arrow from each pronoun to its antecedent."}
+    ]
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "id": "g3-m04-l05",
+  "order": 5,
+  "title": "Patterns in the addition table",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.OA.D.9", "MP7"],
+  "objective": "Your child makes an addition table from 0 + 0 to 10 + 10 and finds patterns in it: each row and column goes up by 1, the sums on a slanting line are all the same, the table matches on both sides of the doubles line, and the even and odd sums make a checkerboard. They explain each pattern with what they know about adding, such as 'you can add in any order' and 'one more here, one less there.'",
+  "objectiveChild": "I can find patterns in the addition table and explain why they happen.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Grid paper or a ruler to draw a 12 by 12 grid",
+    "Colored pencils or crayons",
+    "20 counters, such as buttons or dried beans",
+    "Index cards",
+    "2 dice",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "addition table", "meaning": "A chart that shows the sum of every pair of numbers along its top and side."},
+    {"word": "pattern", "meaning": "Something that repeats or changes in the same way again and again."},
+    {"word": "even and odd", "meaning": "An even number of things can be put in pairs with none left over; an odd number has one left over."}
+  ],
+  "prerequisites": ["g3-m04-l04", "g3-m01-l04"],
+  "checks": [
+    {
+      "id": "g3-m04-l05-c1",
+      "prompt": "Point to 7 + 5 = 12 in the addition table. Say: 'Find two other places where the sum is 12. Why do they all make 12?'",
+      "lookFor": "Two facts such as 6 + 6, 8 + 4, 5 + 7 or 9 + 3, on the same slanting line. A reason such as 'one number goes up 1 and the other goes down 1, so the total stays the same.'",
+      "ifNotYet": "Make 7 + 5 with two piles of counters. Move one counter from the 5 pile to the 7 pile and ask 'What are the piles now? Did the total change?' Repeat a few times, then find the facts in the table.",
+      "standards": ["3.OA.D.9"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g3-m04-l05-c2",
+      "prompt": "Say: 'Without adding, tell me: is 15 + 27 even or odd? How do you know?'",
+      "lookFor": "Even. Your child says odd plus odd makes even, because the two leftover ones make a pair.",
+      "ifNotYet": "Build 5 and 7 with counters in pairs. Each has one counter left over. Push the two leftovers together. Do they make a pair? Try a few odd plus odd sums with counters this week.",
+      "standards": ["3.OA.D.9"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m04-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Patterns in the addition table",
+        "instructions_parent": "Your child uses the addition table on the page for 1 to 5 (they need a crayon for problem 5). For 6 to 8 they answer without adding, using what they know about even and odd.",
+        "items": [
+          {"type": "info", "title": "Addition table", "text": "", "visual": {"kind": "table", "rows": [["+", "0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10"], ["0", "0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10"], ["1", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11"], ["2", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12"], ["3", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13"], ["4", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14"], ["5", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15"], ["6", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16"], ["7", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17"], ["8", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18"], ["9", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19"], ["10", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20"]], "min_cell": 0.42, "size": 11}},
+          {"type": "problem", "text": "Write row 6 of the table, from 6 + 0 to 6 + 10.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Elif has 9 grapes to put into two bowls. Find three different ways to split them, and find each one in the table.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Kwame has 7 red cars and 2 blue cars. His brother has 2 red cars and 7 blue cars. Who has more cars? Why?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Even or odd: 8 + 6, 5 + 9, 4 + 7.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Color the doubles line. What do you notice about all the sums on it?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Sofia's class has 25 kids and Amaru's class has 37. Can the two classes walk to the library together in pairs with nobody left over? How do you know without adding?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A bookcase has 48 books on the top shelf and 23 on the bottom. Can Nour stack them all in piles of 2 with none left over? How do you know without adding?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Explain why the sum of two odd numbers is always even.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "An addition table is full of patterns. Look for them, then ask: why does that happen?",
+        "show": {"text": "4 + 6 = 10, 5 + 5 = 10, 6 + 4 = 10"}
+      },
+      {
+        "type": "choose",
+        "say": "Across the 5 row the sums are 8, 9 and 10 for 5 + 3, 5 + 4 and 5 + 5. What is the next sum, for 5 + 6?",
+        "options": [{"numeral": 12}, {"numeral": 15}, {"numeral": 11}],
+        "answer": 2,
+        "hints": [
+          "Each sum in the row is 1 more than the one before. What is 1 more than 10?",
+          "5 + 6 is one more than 5 + 5. What is 10 and 1 more?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "6 + 4 is 10. Which other fact has the same sum?",
+        "options": [{"text": "7 + 4"}, {"text": "7 + 3"}, {"text": "6 + 5"}],
+        "answer": 1,
+        "hints": [
+          "Find the sum of each fact. Which one makes 10?",
+          "One more on the 6 and one less on the 4: 7 and what?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In the table, 3 + 8 and 8 + 3 both show 11. Why are they the same?",
+        "options": [{"text": "You can add in any order and get the same sum."}, {"text": "Because 8 is bigger than 3."}],
+        "answer": 0,
+        "hints": [
+          "Put 3 counters and 8 counters side by side. Turn the row around. Did the total change?",
+          "Does the order of the two numbers change how many there are in all?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "4 + ? = 11. Which number is missing?",
+        "a": 4,
+        "b": 7,
+        "op": "+",
+        "unknown": "b",
+        "options": [7, 6, 15],
+        "answer": 7,
+        "hints": [
+          "Count up from 4 to 11. How many steps?",
+          "5 + 6 is 11. If the first number goes down by 1, what happens to the second?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is each sum even or odd? Sort them.",
+        "bins": [{"text": "Even"}, {"text": "Odd"}],
+        "items": [
+          {"text": "4 + 6", "bin": 0},
+          {"text": "3 + 5", "bin": 0},
+          {"text": "2 + 7", "bin": 1},
+          {"text": "8 + 1", "bin": 1},
+          {"text": "7 + 7", "bin": 0},
+          {"text": "6 + 3", "bin": 1}
+        ],
+        "hints": [
+          "Find each sum first. Can that many things go into pairs with none left over?",
+          "Even plus even is even, odd plus odd is even, and even plus odd is odd."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Odd plus odd: is the sum even or odd?",
+        "options": [{"text": "Always odd"}, {"text": "Always even"}],
+        "answer": 1,
+        "hints": [
+          "Try 3 + 5 and 7 + 9. Are the sums even or odd?",
+          "Each odd number has one left over. What do the two leftovers make together?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy says every sum in the addition table is even. Is Teddy right?",
+        "options": [{"text": "No. 3 + 4 is 7, and 7 is odd."}, {"text": "Yes. Every sum is even."}],
+        "answer": 0,
+        "hints": [
+          "Can you find one sum in the table that is odd?",
+          "Try an even number plus an odd number, like 3 + 4. Is the sum even?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found patterns in the addition table and explained why they happen.",
+        "offscreen": "Color all the even sums in your addition table one color. Show a grown-up the pattern and explain it."
+      }
+    ]
+  }
+}

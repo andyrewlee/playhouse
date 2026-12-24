@@ -1,0 +1,145 @@
+{
+  "id": "g7-m08-l06",
+  "order": 6,
+  "title": "Area and surface area of prisms",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.G.B.6", "MP1"],
+  "objective": "Your child finds the area of composite shapes made of rectangles, triangles and trapezoids, then finds the surface area of right prisms whose bases are rectangles, triangles, trapezoids and other polygons. They learn the shortcut surface area = 2 × base area + perimeter of the base × height of the prism, and use surface area to solve real problems such as boxes with no lid, tents and painting a shed.",
+  "objectiveChild": "I can find the surface area of a prism by adding the areas of its two bases and its rectangle sides, and use it to solve real problems.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "An empty cereal box or other thin cardboard box",
+    "A sticky note",
+    "A few sheets of printer paper",
+    "Scissors that can cut cardboard",
+    "Grid paper with large squares, or plain paper with a grid drawn on it",
+    "A ruler",
+    "Tape",
+    "Colored pencils",
+    "Paper and a pencil",
+    "A calculator"
+  ],
+  "vocabulary": [
+    {"word": "right prism", "meaning": "A solid with two matching polygon ends, called bases, joined by rectangles that stand straight up from the bases."},
+    {"word": "base of a prism", "meaning": "One of the two matching ends of a prism. The prism is named for its base: a triangular prism has triangle bases."},
+    {"word": "lateral faces", "meaning": "The rectangles around the sides of a prism, joining the two bases."},
+    {"word": "surface area", "meaning": "The total area of all the faces of a solid, in square units."},
+    {"word": "composite shape", "meaning": "A shape made by putting simpler shapes together, or by taking one shape away from another."}
+  ],
+  "prerequisites": ["g7-m08-l03", "g6-m11-l05"],
+  "checks": [
+    {
+      "id": "g7-m08-l06-c1",
+      "prompt": "Say: 'A triangular prism has right triangle bases with sides of 9 cm, 12 cm and 15 cm, and it is 10 cm long. Sketch it and find its surface area.'",
+      "lookFor": "468 square cm. Each triangle is 1/2 × 9 × 12 = 54, so the two bases are 108. The three rectangles are 9 by 10, 12 by 10 and 15 by 10: 90 + 120 + 150 = 360. 108 + 360 = 468.",
+      "ifNotYet": "List the faces in a table (face, size, area) before adding, and count them: a triangular prism has 5. Do one prism a day for a week, then ask again.",
+      "standards": ["7.G.B.6", "MP1"],
+      "milestone": "Both checks right on one day, with every face accounted for."
+    },
+    {
+      "id": "g7-m08-l06-c2",
+      "prompt": "Say: 'A prism has trapezoid bases. Each trapezoid has parallel sides of 3 cm and 9 cm, a height of 4 cm and slanted sides of 5 cm. The prism is 8 cm long. Find its surface area.'",
+      "lookFor": "224 square cm. Each base is (3 + 9) ÷ 2 × 4 = 24, so 2 × 24 = 48. The perimeter of the base is 3 + 9 + 5 + 5 = 22, and the lateral faces are 22 × 8 = 176. 48 + 176 = 224.",
+      "ifNotYet": "Draw the net with the four lateral rectangles in a row and the trapezoids above and below. Label each rectangle's width with a side of the trapezoid, and see that the row is as long as the perimeter. Do one prism a day for a week, then ask again.",
+      "standards": ["7.G.B.6"],
+      "milestone": "Both checks right on one day, with every face accounted for."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m08-l06.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Area and surface area of prisms",
+        "instructions_parent": "Your child sketches each shape or solid in the work space, labels every length, and shows the area of each piece or face before adding. Answers go in the box with square units.",
+        "items": [
+          {"type": "problem", "text": "A shape is a 12 by 6 rectangle with a triangle on top whose base is 12 and whose height is 4. Find its area.", "answer": "box", "work": 0.8, "box_width": 2.0},
+          {"type": "problem", "text": "Kofi's family is paving an L-shaped patio: a 10 m by 8 m rectangle with a 4 m by 3 m corner cut out. How much ground does it cover?", "answer": "box", "work": 0.8, "box_width": 2.0},
+          {"type": "problem", "text": "Anouk wants to cover a gift box exactly, with no overlap. The box is 5 in long, 4 in wide and 3 in tall. How much paper is needed?", "answer": "box", "work": 0.8, "box_width": 2.0},
+          {"type": "problem", "text": "A triangular prism has right triangle bases with sides of 3, 4 and 5 cm, and it is 9 cm long. Find its surface area.", "answer": "box", "work": 0.8, "box_width": 2.0},
+          {"type": "problem", "text": "A prism has trapezoid bases with parallel sides of 4 cm and 10 cm, a height of 4 cm and slanted sides of 5 cm. The prism is 10 cm long. Find its surface area.", "answer": "box", "work": 0.8, "box_width": 2.0},
+          {"type": "problem", "text": "A cube has edges of 7 inches. Find its surface area.", "answer": "box", "work": 0.5, "box_width": 2.0},
+          {"type": "problem", "text": "A prism has a regular hexagon base with sides of 4 cm and an area of 41.6 square cm. The prism is 10 cm long. Find its surface area.", "answer": "box", "work": 0.8, "box_width": 2.0},
+          {"type": "problem", "text": "A box with no lid is 12 in long, 8 in wide and 5 in tall. How much cardboard does it take?", "answer": "box", "work": 0.8, "box_width": 2.0},
+          {"type": "problem", "text": "Aiyana's camping tent is a triangular prism with no floor. Its ends are triangles with a base of 6 ft, a height of 4 ft and slanted sides of 5 ft, and the tent is 10 ft long. How much fabric does it use?", "answer": "box", "work": 0.8, "box_width": 2.0},
+          {"type": "problem", "text": "The Lindqvists are painting their shed, which is 12 ft long, 10 ft wide and 8 ft tall with a flat roof. Paint covers the four outside walls and the roof, but not a 3 ft by 7 ft door. A can of paint covers 100 square feet. How many cans are needed?", "answer": "box", "work": 1.0, "box_width": 2.0}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "A right prism has two matching bases and rectangle sides. Its surface area is the two bases plus the rectangles, and the rectangles together are the perimeter of the base times the height of the prism.", "show": [{"text": "surface area = 2 × B + P × h"}, {"text": "B = area of a base, P = perimeter of a base"}]},
+      {
+        "type": "choose",
+        "say": "A shape is a 10 by 6 rectangle with a triangle on top. The triangle has a base of 10 and a height of 5. What is the area of the whole shape?",
+        "options": [{"text": "85 square units"}, {"text": "110 square units"}, {"text": "75 square units"}],
+        "answer": 0,
+        "hints": [
+          "Find the rectangle and the triangle separately. What is the rectangle's area?",
+          "The triangle is half of base times height. Add it to the rectangle."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A prism has a pentagon for its base. How many lateral faces, the rectangles around its sides, does it have?",
+        "options": [{"text": "7"}, {"text": "10"}, {"text": "5"}],
+        "answer": 2,
+        "hints": [
+          "Each side of the base has one rectangle standing on it. How many sides does a pentagon have?",
+          "Count the sides of the base. The two bases themselves are not lateral faces."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A cube has 6 faces, and each face has an area of 49 square centimeters. What is its surface area in square centimeters?",
+        "a": 6,
+        "b": 49,
+        "op": "×",
+        "options": [84, 294, 343],
+        "answer": 294,
+        "hints": [
+          "Are all 6 faces the same size?",
+          "Multiply the number of faces by the area of one face."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A triangular prism has right triangle bases with sides of 3, 4 and 5 inches, and it is 9 inches long. What is its surface area?",
+        "options": [{"text": "114 square inches"}, {"text": "120 square inches"}, {"text": "54 square inches"}],
+        "answer": 1,
+        "hints": [
+          "Each triangle base is half of a 3 by 4 rectangle. How many triangle bases are there?",
+          "The perimeter of the triangle is 3 + 4 + 5. Multiply it by the length of 9, then add both triangles."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A box with no lid is 10 centimeters long, 6 centimeters wide and 4 centimeters tall. How much cardboard does it take?",
+        "options": [{"text": "248 square centimeters"}, {"text": "240 square centimeters"}, {"text": "188 square centimeters"}],
+        "answer": 2,
+        "hints": [
+          "How many faces does a box with no lid have? Which face is missing?",
+          "Find the surface area of a closed box, then take away the lid, which is 10 by 6."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A prism's base has an area of 24 square centimeters and a perimeter of 22 centimeters. The prism is 8 centimeters long. What is its surface area?",
+        "options": [{"text": "200 square centimeters"}, {"text": "224 square centimeters"}, {"text": "192 square centimeters"}],
+        "answer": 1,
+        "hints": [
+          "Use 2 × B + P × h. What is 2 × B?",
+          "The rectangles together are 22 × 8. Add the two bases to that."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found areas of composite shapes and surface areas of prisms, using the shortcut of two bases plus perimeter times height.",
+        "offscreen": "Find a box at home, measure it, and work out how much cardboard it would take to make it with no lid. Then work out how much it takes with a lid."
+      }
+    ]
+  }
+}

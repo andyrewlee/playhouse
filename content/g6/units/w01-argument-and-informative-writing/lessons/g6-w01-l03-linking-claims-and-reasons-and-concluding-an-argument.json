@@ -1,0 +1,166 @@
+{
+  "id": "g6-w01-l03",
+  "order": 3,
+  "title": "Linking claims and reasons and concluding an argument",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.6.1.c", "W.6.1.e"],
+  "objective": "Your child uses words, phrases and clauses to show exactly how the claim, reasons and evidence connect: as a result for a result, for example for an example, in addition for another reason, although and however for a doubt or a contrast, and this shows that to explain. Your child ends the argument with a concluding section that follows from it: the claim in new words, the reasons wrapped up and a final thought or call to action, with nothing new.",
+  "objectiveChild": "I can link my claim, reasons and evidence with words that show how they connect, and end with a conclusion that follows from my argument.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The model piece Our School Should Plant a Pollinator Garden in this lesson, printed in large type",
+    "Index cards",
+    "A marker",
+    "Scissors",
+    "Highlighters in three colors",
+    "Lined paper",
+    "A pencil",
+    "Your child's introduction and body paragraphs from lessons 1 and 2"
+  ],
+  "vocabulary": [
+    {"word": "transition", "meaning": "A word, phrase or clause that shows how one idea connects to the next, such as as a result or for example."},
+    {"word": "clause", "meaning": "A group of words with its own subject and verb, such as although bees can sting."},
+    {"word": "relationship", "meaning": "How two ideas are connected: one causes the other, one is an example of the other, one adds to the other or one contrasts with the other."},
+    {"word": "consequently", "meaning": "As a result; because of that."},
+    {"word": "furthermore", "meaning": "In addition; here is one more point."},
+    {"word": "concluding section", "meaning": "The last paragraph of an argument. It restates the claim in new words, wraps up the reasons and leaves the reader with a final thought or a request."},
+    {"word": "call to action", "meaning": "A sentence that asks the reader to do something specific, such as vote, sign or try it."}
+  ],
+  "prerequisites": ["g6-w01-l02"],
+  "checks": [
+    {
+      "id": "g6-w01-l03-c1",
+      "prompt": "Say these sentences and ask your child to fill each blank with because, as a result, for instance or although, and to name the job of each: 'Our library should stay open until 9 p.m. on weeknights ___ many students have practice or jobs until 6.' 'Right now the library closes at 6. ___, students with practice can never use the study rooms.' 'Later hours would help many people. ___, parents who work all day could pick up books for their children.' '___ staying open later would cost more, the library could close for a few morning hours when few people visit.'",
+      "lookFor": "because (a reason), As a result (a result), For instance (an example), Although (a doubt answered), in that order. Your child can tell that because and although start clauses with their own subject and verb.",
+      "ifNotYet": "Lay out the linking chart cards by job. For each sentence, ask 'What is the second idea doing: giving a reason, showing a result, giving an example or answering a doubt?' Your child picks the job first, then the word.",
+      "standards": ["W.6.1.c"],
+      "milestone": "Chooses linking words, phrases and clauses for the relationship between claim, reasons and evidence."
+    },
+    {
+      "id": "g6-w01-l03-c2",
+      "prompt": "Read aloud Our Library Should Lend More Than Books from lesson 1 without its last paragraph. Say: 'Write a new concluding section for Jordan's argument.'",
+      "lookFor": "A concluding section that follows from Jordan's argument: the claim in new words, all three reasons wrapped up (money, waste, learning), a final thought or call to action, and no new reason or evidence.",
+      "ifNotYet": "Your child counts Jordan's reasons on three fingers first, then says the claim without using the words Library of Things. Write those down, and your child adds one sentence telling the library board what to do.",
+      "standards": ["W.6.1.e"],
+      "milestone": "Writes a concluding section that restates the claim, wraps up every reason and adds nothing new."
+    },
+    {
+      "id": "g6-w01-l03-c3",
+      "prompt": "Say: 'Finish your argument from lessons 1 and 2. Link your claim, reasons and evidence with at least four different transitions, including one clause, and end with a concluding section.'",
+      "lookFor": "A complete argument: the introduction, body paragraphs with evidence, at least four transitions that each fit the relationship (one a clause starting with because, since, although or which), and a concluding section that follows from the argument with nothing new.",
+      "ifNotYet": "Before revising, your child marks a star at each spot where two ideas meet and writes the job (result, example, another reason, doubt) above it. Then they choose a transition for that job. Write the conclusion on a separate day if needed.",
+      "standards": ["W.6.1.c", "W.6.1.e"],
+      "milestone": "Completes an argument with linked ideas and a concluding section, without help."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-w01-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Linking claims and reasons and concluding an argument",
+        "instructions_parent": "Read each item aloud with your child; they fill the blanks and write the answers. Item 10 is done on their own argument draft, read aloud to you.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "What job does for instance do?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What job does consequently do?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fill the blank with for example or as a result: \"The bus was 20 minutes late. ___, half the class missed the start of the test.\"", "answer": "none"},
+          {"type": "problem", "text": "Fill the blank with for example or in addition. Farah wrote: \"Our town should build a skate park. Skating keeps kids active. ___, a skate park would give teens a safe place to meet.\"", "answer": "none"},
+          {"type": "problem", "text": "Join with although: \"A four-day school week would save money on buses. Some families would need child care on the fifth day.\" Then decide which idea the writer supports.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Join with since: \"The library should add more graphic novels. They are the most borrowed books in the children's room.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Ximena's conclusion has a problem: \"In conclusion, that is why we should have a longer lunch. Also, the cafeteria should serve tacos.\" What's wrong, and how would you fix it?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "This conclusion has a different problem: \"A later start time would make every student in the country get straight A's.\" What's wrong?", "answer": "lines", "lines": 2},
+          {"type": "write", "text": "Tomasz's argument claims \"Our school should start a chess club\" because chess builds thinking skills, helps students make friends and costs very little. Write a concluding section for it.", "lines": 5},
+          {"type": "oral", "text": "Finish your own argument and read it aloud. Point to each transition and name its job."}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Our School Should Plant a Pollinator Garden together before this game. Your child picks transitions for Theo's ideas, sorts transitions by their job, finds a clause that answers a doubt and chooses and judges conclusions.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Transitions show how ideas connect: a result, an example, another reason or a contrast.",
+        "show": {"text": "as a result   for example   in addition   although"}
+      },
+      {
+        "type": "choose",
+        "say": "Pollinators carry pollen so plants can make fruit and seeds. Blank, pollinators matter to everyone who eats. Which transition fits the blank?",
+        "options": [{"text": "For example"}, {"text": "As a result"}, {"text": "Although"}],
+        "answer": 1,
+        "hints": [
+          "Does the second sentence give an example, answer a doubt, or say what happens because of the first?",
+          "Which transition means because of that?"
+        ],
+        "praise": "Yes. As a result shows that pollinators matter because of the job they do."
+      },
+      {
+        "type": "choose",
+        "say": "Many pollinators are losing the places where they feed. Blank, monarch caterpillars can eat only milkweed. Which transition fits the blank?",
+        "options": [{"text": "For example"}, {"text": "Therefore"}, {"text": "In conclusion"}],
+        "answer": 0,
+        "hints": [
+          "Is the monarch a result of the first sentence, or one case of it?",
+          "Which transition brings in one specific case of a bigger idea?"
+        ],
+        "praise": "Right. The monarch is one example of a pollinator that needs special plants."
+      },
+      {
+        "type": "sort",
+        "say": "Does each transition add another reason, or show a result?",
+        "bins": [{"text": "Adds another reason"}, {"text": "Shows a result"}],
+        "items": [
+          {"text": "in addition", "bin": 0},
+          {"text": "furthermore", "bin": 0},
+          {"text": "consequently", "bin": 1},
+          {"text": "therefore", "bin": 1}
+        ],
+        "hints": [
+          "Theo uses in addition to start his second reason. What job is that?",
+          "Consequently and therefore both mean so, or because of that."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence uses a clause to answer a doubt the reader might have?",
+        "options": [{"text": "Bees can sting. Bees are busy."}, {"text": "Bees, flowers and gardens are part of nature."}, {"text": "Although some bees can sting, bees at flowers are usually busy gathering food."}],
+        "answer": 2,
+        "hints": [
+          "A clause has its own subject and verb. Which sentence starts with although?",
+          "Which sentence admits a worry and then answers it?"
+        ],
+        "praise": "Yes. The although clause admits the worry and the rest of the sentence answers it."
+      },
+      {
+        "type": "choose",
+        "say": "Which is the best concluding section for Theo's argument?",
+        "options": [{"text": "Gardens have existed for thousands of years."}, {"text": "A pollinator garden would feed the animals that help grow our food, give students a living science lab and cost almost nothing. The principal should approve it this spring."}, {"text": "Also, the school could build a pond for frogs, which would be another good project."}],
+        "answer": 1,
+        "hints": [
+          "A conclusion goes back to the claim. Which choice is about the pollinator garden at Oak Hill?",
+          "Which choice wraps up all three reasons and adds nothing new?"
+        ],
+        "praise": "Yes. It restates the claim, wraps up every reason and ends with a call to action."
+      },
+      {
+        "type": "choose",
+        "say": "What is wrong with this conclusion? For all these reasons, we need a garden. Also, it could have a fish pond.",
+        "options": [{"text": "It adds a new idea the argument never proved."}, {"text": "It is two sentences long."}, {"text": "It uses the word garden."}],
+        "answer": 0,
+        "hints": [
+          "Did Theo give any reasons or evidence about a fish pond?",
+          "A conclusion should follow from what came before. What sneaked in at the end?"
+        ],
+        "praise": "Right. A new idea at the end has no proof, so it weakens the argument."
+      },
+      {
+        "type": "done",
+        "say": "You linked claims and reasons and picked a conclusion that follows from the argument!",
+        "offscreen": "Make a claim to a grown-up about a family plan. Give one reason with because, one example with for example, and end with a one-sentence call to action."
+      }
+    ]
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "id": "g7-m02-l05",
+  "order": 5,
+  "title": "Simple interest and percent error",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["7.RP.A.3", "MP6"],
+  "objective": "Your child finds simple interest with interest = principal × rate × time ($500 at 4% a year for 3 years earns 500 × 0.04 × 3 = $60), finds the balance, and works backward to a rate or a time. They also find the percent error of an estimate or a measurement by comparing the error with the actual value (guessing 60 when the answer is 50 is a 10 ÷ 50 = 20% error).",
+  "objectiveChild": "I can find simple interest and the percent error of an estimate or a measurement.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "A $5 bill or a slip of paper marked $5",
+    "10 dimes",
+    "A small cup or bowl",
+    "A tape measure",
+    "A clear jar and about 100 small objects such as dried beans or paper clips",
+    "A hardcover book",
+    "A kitchen scale",
+    "A stopwatch or a phone timer",
+    "Index cards and a marker",
+    "A calculator for checking answers, if you have one",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "principal", "meaning": "The amount of money saved or borrowed at the start."},
+    {"word": "interest", "meaning": "Money paid for using money. A bank pays you interest on savings, and you pay interest on a loan."},
+    {"word": "simple interest", "meaning": "Interest paid only on the principal, the same amount each year: interest = principal × rate × time."},
+    {"word": "balance", "meaning": "The total in an account or owed on a loan: the principal plus the interest."},
+    {"word": "percent error", "meaning": "How far an estimate or measurement is from the actual value, as a percent of the actual value."}
+  ],
+  "prerequisites": ["g7-m02-l01", "g7-m02-l04"],
+  "checks": [
+    {
+      "id": "g7-m02-l05-c1",
+      "prompt": "Say: 'You put $750 in an account that pays 2% simple interest a year. How much interest do you earn in 4 years, and what is the balance?'",
+      "lookFor": "$60 in interest and a balance of $810. Each year earns 0.02 × 750 = $15, and 4 years earn 4 × 15 = $60. Or 750 × 0.02 × 4 = 60.",
+      "ifNotYet": "Ask 'How much interest does the account earn in one year? Does it earn the same each year?' Make a table with one row per year. Do one interest problem a day for a week, then ask again.",
+      "standards": ["7.RP.A.3", "MP6"],
+      "milestone": "All checks right on one day, with units and the right base for each percent."
+    },
+    {
+      "id": "g7-m02-l05-c2",
+      "prompt": "Say: 'Ana guessed there were 80 marbles in a jar. There were 64. What is the percent error of the guess?'",
+      "lookFor": "25%. The error is 80 − 64 = 16, and 16 ÷ 64 = 0.25. The error is compared with the actual value, 64, not the guess.",
+      "ifNotYet": "Ask 'How far off was the guess? Which number is the real one?' Write error over actual value as a fraction. Play the jar game from the lesson each day for a week, then ask again.",
+      "standards": ["7.RP.A.3", "MP6"],
+      "milestone": "All checks right on one day, with units and the right base for each percent."
+    },
+    {
+      "id": "g7-m02-l05-c3",
+      "prompt": "Say: 'Someone says $1,000 at 5% simple interest a year for 2 years earns $50. What would you say to them?'",
+      "lookFor": "$50 is the interest for only 1 year. Simple interest is principal × rate × time, so 1,000 × 0.05 × 2 = $100.",
+      "ifNotYet": "Ask 'How much is earned in the first year? In the second year?' Add a year column to the table. Ask again on a new day.",
+      "standards": ["7.RP.A.3"],
+      "milestone": "All checks right on one day, with units and the right base for each percent."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-m02-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Simple interest and percent error",
+        "instructions_parent": "Your child writes the formula, or the error and the actual value, in the work space before solving. Percents are rounded to the nearest tenth.",
+        "items": [
+          {"type": "problem", "text": "$500 is saved at 4% simple interest a year. How much interest does it earn in 1 year?", "answer": "box", "work": 0.6, "box_width": 1.6},
+          {"type": "problem", "text": "Kofi saves $500 at 4% simple interest a year for 3 years. What are the interest and the balance?", "answer": "box", "work": 0.7, "box_width": 2.4},
+          {"type": "problem", "text": "$1,200 is saved at 3.5% simple interest a year for 2 years. What are the interest and the balance?", "answer": "box", "work": 0.7, "box_width": 2.4},
+          {"type": "problem", "text": "Yusuf's older sister borrows $800 for a used laptop at 6% simple interest a year for 18 months. How much does she pay back in all?", "answer": "box", "work": 0.8, "box_width": 1.6},
+          {"type": "problem", "text": "How many years does $2,000 at 5% simple interest take to earn $300?", "answer": "box", "work": 0.6, "box_width": 1.6},
+          {"type": "problem", "text": "$400 earns $48 of simple interest in 2 years. What is the yearly rate?", "answer": "box", "work": 0.6, "box_width": 1.6},
+          {"type": "problem", "text": "Malia guessed 50 jelly beans in a jar. There were 40. What is the percent error? Explain why you divide by 40 and not by 50.", "answer": "box", "work": 1.0, "box_width": 1.6},
+          {"type": "problem", "text": "A pencil is measured as 9.5 centimeters long. It is really 10 centimeters. What is the percent error?", "answer": "box", "work": 0.6, "box_width": 1.6},
+          {"type": "problem", "text": "Ingrid guessed the living room was 12 feet long. It is really 15 feet. What is the percent error?", "answer": "box", "work": 0.6, "box_width": 1.6},
+          {"type": "problem", "text": "A kitchen scale shows 52 grams for a weight that is really 50 grams. What is the percent error?", "answer": "box", "work": 0.6, "box_width": 1.6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 10,
+    "screens": [
+      {"type": "show", "say": "Simple interest is principal times rate times time. $500 at 4% a year for 3 years earns 500 × 0.04 × 3, which is $60. Percent error compares the error with the actual value.", "show": [{"text": "interest = principal × rate × time"}, {"text": "percent error = error ÷ actual value"}]},
+      {
+        "type": "equation",
+        "say": "An account earns $20 of interest each year. How many dollars of interest does it earn in 3 years?",
+        "a": 20,
+        "b": 3,
+        "op": "×",
+        "options": [60, 23, 80],
+        "answer": 60,
+        "hints": [
+          "Simple interest is the same amount every year.",
+          "You need 3 groups of $20."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You borrow $800 at 6% simple interest a year for 2 years. How much interest do you pay?",
+        "options": [{"text": "$48"}, {"text": "$96"}, {"text": "$9,600"}],
+        "answer": 1,
+        "hints": [
+          "First find one year of interest: 6% of $800.",
+          "One year is $48. How much is 2 years?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "$1,200 is saved at 3% simple interest a year. What is the balance after 5 years?",
+        "options": [{"text": "$180"}, {"text": "$1,236"}, {"text": "$1,380"}],
+        "answer": 2,
+        "hints": [
+          "One year of interest is 3% of $1,200, which is $36. How much in 5 years?",
+          "The balance is the principal plus all the interest. Add the interest to $1,200."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Lee guessed there were 60 beans in a jar. There were 50. What is the percent error?",
+        "options": [{"text": "20%"}, {"text": "10%"}, {"text": "16.7%"}],
+        "answer": 0,
+        "hints": [
+          "The guess was off by 10 beans. Which number is the actual value?",
+          "Compare the error with the actual value: 10 out of 50. What percent is that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A board is measured as 98 centimeters long. It is really 100 centimeters. What is the percent error?",
+        "options": [{"text": "98%"}, {"text": "0.02%"}, {"text": "2%"}],
+        "answer": 2,
+        "hints": [
+          "How many centimeters off was the measurement?",
+          "The error is 2 out of the actual 100. Write that as a percent."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "The real number of beans is 40. Put these guesses in order from the smallest percent error to the largest.",
+        "items": [
+          {"text": "Guess 41"},
+          {"text": "Guess 38"},
+          {"text": "Guess 34"},
+          {"text": "Guess 50"}
+        ],
+        "hints": [
+          "Find how far each guess is from 40. It doesn't matter if the guess is too high or too low.",
+          "The errors are 1, 2, 6 and 10 beans. All of them are compared with 40, so the smallest error has the smallest percent error."
+        ]
+      },
+      {"type": "done", "say": "You found simple interest and balances, and measured how close estimates are with percent error.", "offscreen": "Guess the length of a room in feet, then measure it and find the percent error of your guess."}
+    ]
+  }
+}

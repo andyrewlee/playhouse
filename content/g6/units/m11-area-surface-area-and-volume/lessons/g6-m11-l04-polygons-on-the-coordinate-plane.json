@@ -1,0 +1,153 @@
+{
+  "id": "g6-m11-l04",
+  "order": 4,
+  "title": "Polygons on the coordinate plane",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.G.A.3", "MP2"],
+  "objective": "Your child draws polygons in all four quadrants of the coordinate plane from the coordinates of their corners. They find the length of a side whose two ends share an x-coordinate or a y-coordinate, including sides that cross an axis, and use those lengths to find perimeters and areas, missing corners and real distances on a map or a design.",
+  "objectiveChild": "I can draw a polygon from its corners on the coordinate plane and use the coordinates to find side lengths, perimeter and area.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Painter's tape or masking tape",
+    "Sticky notes",
+    "4 plastic cups",
+    "Grid paper with large squares, or plain paper with a grid drawn on it",
+    "A ruler",
+    "Colored pencils",
+    "Index cards and a marker",
+    "A coin or a small counter",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "coordinate plane", "meaning": "A flat grid made by two number lines, the x-axis and the y-axis, that cross at zero."},
+    {"word": "ordered pair", "meaning": "Two numbers in parentheses, such as (−3, 2), that give a point's place: first across, then up or down."},
+    {"word": "quadrant", "meaning": "One of the four parts the axes split the plane into."},
+    {"word": "vertex", "meaning": "A corner of a polygon, where two sides meet. More than one are called vertices."},
+    {"word": "perimeter", "meaning": "The distance all the way around a shape: the sum of its side lengths."}
+  ],
+  "prerequisites": ["g6-m11-l03", "g5-m10-l01"],
+  "checks": [
+    {
+      "id": "g6-m11-l04-c1",
+      "prompt": "Say: 'Plot (−2, 4), (6, 4), (6, −1) and (−2, −1) and connect them in order. What shape is it? Find its side lengths, perimeter and area from the coordinates, without counting squares.'",
+      "lookFor": "A rectangle 8 units wide (from −2 to 6) and 5 units tall (from 4 down to −1). Perimeter 26 units, area 40 square units. Your child explains that a side crossing an axis adds the two distances from 0: 2 + 6 = 8 and 4 + 1 = 5.",
+      "ifNotYet": "Have your child count the squares for one side, then ask 'How far is −2 from 0? How far is 6 from 0?' Do one rectangle a day for a week, counting first and then using the coordinates, and then ask again.",
+      "standards": ["6.G.A.3", "MP2"],
+      "milestone": "Both checks right on one day, with the side lengths found from the coordinates."
+    },
+    {
+      "id": "g6-m11-l04-c2",
+      "prompt": "Say: 'Three corners of a rectangle are (−3, −2), (−3, 4) and (5, 4). Where is the fourth corner? How long are the sides, and what is the area?'",
+      "lookFor": "(5, −2). The sides are 6 units (from −2 to 4) and 8 units (from −3 to 5), and the area is 48 square units. Your child reasons that the missing corner shares an x-coordinate with (5, 4) and a y-coordinate with (−3, −2).",
+      "ifNotYet": "Plot the three points and trace the two sides you have with a finger. Ask 'Which way does the next side go from (5, 4)? Where does it have to stop?' Do one missing-corner puzzle a day for a week, then ask again.",
+      "standards": ["6.G.A.3"],
+      "milestone": "Both checks right on one day, with the side lengths found from the coordinates."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m11-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Polygons on the coordinate plane",
+        "instructions_parent": "Your child plots each shape on the grid under the problem and finds side lengths from the coordinates, counting squares only to check.",
+        "items": [
+          {"type": "problem", "text": "Find the length of the side from (4, 2) to (4, 9).", "answer": "box"},
+          {"type": "problem", "text": "In Ingrid's video game, a castle wall runs from (−6, 3) to (2, 3). How many units long is the wall?", "answer": "box"},
+          {"type": "problem", "text": "Find the length of the side from (−1, −7) to (−1, −2).", "answer": "box"},
+          {"type": "problem", "text": "Dev draws a soccer field on a grid with corners at (−4, 5), (2, 5), (2, −3) and (−4, −3). Find its perimeter and area.", "answer": "box", "box_width": 1.8, "visual": {"kind": "coordinate", "min": -4, "size": 5}},
+          {"type": "problem", "text": "Three corner posts of a rectangular dog run are at (−6, 1), (−6, −4) and (3, −4). Where does the fourth post go, and what is the area inside?", "answer": "box", "box_width": 1.8, "visual": {"kind": "coordinate", "min": -6, "size": 3}},
+          {"type": "problem", "text": "Plot the triangle (−3, −2), (5, −2) and (5, 4). Find its area.", "answer": "box", "visual": {"kind": "coordinate", "min": -4, "size": 5}},
+          {"type": "problem", "text": "A square has corners at (−2, 3) and (4, 3), and its other two corners are below them. Find them and the area.", "answer": "box", "box_width": 1.8, "visual": {"kind": "coordinate", "min": -4, "size": 4}},
+          {"type": "problem", "text": "Plot the trapezoid (−4, 0), (6, 0), (3, 4) and (−1, 4). Find its area.", "answer": "box", "visual": {"kind": "coordinate", "min": -5, "size": 6}},
+          {"type": "problem", "text": "On a city map each unit is 1 block. The library is at (−4, 3) and the school is at (5, 3). How many blocks apart are they?", "answer": "box"},
+          {"type": "problem", "text": "A garden is shaped like an L with corners (0, 0), (8, 0), (8, 3), (3, 3), (3, 6) and (0, 6). Find its area.", "answer": "box", "visual": {"kind": "coordinate", "size": 8}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "When two corners share an x-coordinate or a y-coordinate, the side between them is straight across or straight up and down. Find its length from the other coordinate.", "show": [{"text": "(−3, 2) to (5, 2): 3 + 5 = 8 units"}]},
+      {
+        "type": "choose",
+        "say": "How long is the side from (2, 7) to (2, 1)?",
+        "options": [{"text": "8 units"}, {"text": "6 units"}, {"text": "4 units"}],
+        "answer": 1,
+        "hints": [
+          "Both points have x-coordinate 2, so the side goes straight up and down. Which coordinates change?",
+          "Count from y = 1 up to y = 7, or subtract the smaller y from the larger y."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How long is the side from (−3, 2) to (5, 2)?",
+        "options": [{"text": "8 units"}, {"text": "2 units"}, {"text": "5 units"}],
+        "answer": 0,
+        "hints": [
+          "This side crosses the y-axis. How far is −3 from 0? How far is 0 from 5?",
+          "Add the distance on the left of the axis to the distance on the right."
+        ]
+      },
+      {
+        "type": "number-line",
+        "say": "A fence starts at the point (−3, 0) and runs 5 units to the right along the x-axis. At which x-coordinate does it end?",
+        "from": -5,
+        "to": 5,
+        "missing": [2],
+        "options": [-2, 2, 8],
+        "hints": [
+          "Count 3 units to the right from −3. Where are you now?",
+          "You are at 0. How many units of the fence are still left to count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A rectangle has corners at (−4, 3), (2, 3), (2, −1) and (−4, −1). What is its area?",
+        "options": [{"text": "20 square units"}, {"text": "12 square units"}, {"text": "24 square units"}],
+        "answer": 2,
+        "hints": [
+          "How long is the top side, from (−4, 3) to (2, 3)? How tall is the right side, from (2, 3) to (2, −1)?",
+          "Each side crosses an axis, so add the two distances from 0. Then multiply the length by the height."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Three corners of a rectangle are (1, 1), (1, 5) and (7, 5). Where is the fourth corner?",
+        "options": [{"text": "(5, 7)"}, {"text": "(1, 7)"}, {"text": "(7, 1)"}],
+        "answer": 2,
+        "hints": [
+          "Sketch the three points. Which corner of the rectangle has no point yet?",
+          "The missing corner is straight below (7, 5) and straight across from (1, 1). Which coordinate does it share with each?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A right triangle has corners at (0, 0), (6, 0) and (0, 5). What is its area?",
+        "options": [{"text": "15 square units"}, {"text": "30 square units"}, {"text": "11 square units"}],
+        "answer": 0,
+        "hints": [
+          "Find the base along the x-axis and the height along the y-axis from the coordinates.",
+          "The legs meet at a square corner at the origin. Multiply them, then take half."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A rectangular park has corners at (−5, 2), (3, 2), (3, −4) and (−5, −4), and each unit is 10 meters. How far is it around the park?",
+        "options": [{"text": "28 meters"}, {"text": "280 meters"}, {"text": "480 meters"}],
+        "answer": 1,
+        "hints": [
+          "Find the length and width in units first. Then add all four sides to get the perimeter in units.",
+          "Each unit stands for 10 meters. Multiply the perimeter in units by 10."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You drew polygons from their corners and used coordinates to find side lengths, perimeters and areas.",
+        "offscreen": "Draw a map of your street or a room on grid paper with the origin at your front door. Write the coordinates of three places and find the distance between two that line up."
+      }
+    ]
+  }
+}

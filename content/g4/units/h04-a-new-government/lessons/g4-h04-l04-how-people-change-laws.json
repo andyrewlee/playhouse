@@ -1,0 +1,148 @@
+{
+  "id": "g4-h04-l04",
+  "order": 4,
+  "title": "How people change laws",
+  "strand": "history",
+  "domain": "Civics",
+  "standards": ["D2.Civ.12.3-5", "D2.Civ.14.3-5", "D2.Civ.10.3-5"],
+  "objective": "Your child puts the road from a problem to a law in order and sees why amendments are harder. They read how people won the Americans with Disabilities Act, explain why neighbors want different things, and write a real letter about a local rule.",
+  "objectiveChild": "I can explain how people change laws, and why people who disagree see things the way they do.",
+  "durationMin": 36,
+  "sessions": 3,
+  "materials": [
+    "7 slips of paper",
+    "4 index cards",
+    "50 dried beans, buttons or paper squares",
+    "A die",
+    "Paper and pencils",
+    "An envelope and stamp, or an email address",
+    "The name of someone on your town council or school board"
+  ],
+  "vocabulary": [
+    { "word": "bill", "meaning": "An idea for a law that has not passed yet." },
+    { "word": "amendment", "meaning": "A change or addition to the Constitution." },
+    { "word": "protest", "meaning": "To show in public that you are against something." },
+    { "word": "disability", "meaning": "A difference in body or mind that can make some things harder to do." },
+    { "word": "point of view", "meaning": "How someone sees a question because of what they believe and have lived through." }
+  ],
+  "prerequisites": ["g4-h04-l03"],
+  "checks": [
+    {
+      "id": "g4-h04-l04-c1",
+      "prompt": "Say: 'Tell me how people got the Americans with Disabilities Act passed. What did that law change?'",
+      "lookFor": "Several steps, such as protest, talking with lawmakers, votes and signing. It opened jobs, buses and buildings to people with disabilities.",
+      "ifNotYet": "Lay out the road slips and tell the ADA story along them, one slip a day.",
+      "standards": ["D2.Civ.12.3-5"],
+      "milestone": "Explains how people change laws and how laws change society."
+    },
+    {
+      "id": "g4-h04-l04-c2",
+      "prompt": "Say: 'Name two tools people used long ago to change things and one people use now. What is each one good for?'",
+      "lookFor": "Real tools, such as petitions, boycotts, court cases, marches, letters or votes, each with what it can do.",
+      "ifNotYet": "Keep a list on the refrigerator. Add a tool each time you see or read about one, and say what it's good for.",
+      "standards": ["D2.Civ.14.3-5"],
+      "milestone": "Describes ways people have changed society, then and now."
+    },
+    {
+      "id": "g4-h04-l04-c3",
+      "prompt": "Say: 'A town wants to turn a parking lot into a garden. A shop owner says no. A family with no yard says yes. What might each believe, and why?'",
+      "lookFor": "A belief and an experience for each, such as customers needing to park, and children needing a place to play.",
+      "ifNotYet": "Use the park cards again. For each person finish 'They want ____ because in their life ____.'",
+      "standards": ["D2.Civ.10.3-5"],
+      "milestone": "Explains the experiences behind different points of view."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-h04-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "How people change laws",
+        "instructions_parent": "Turn the slips and park cards over first. In 5 and 7, look for two sides, each with a fair reason. Your child doesn't need to choose one.",
+        "items": [
+          { "type": "problem", "text": "Put these in order: the president signs it; people notice a problem; both houses vote yes; a member of Congress writes a bill.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "What did the Americans with Disabilities Act change? Give two examples.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name three tools people used to get that law passed.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why were some business owners worried? What did lawmakers do about it?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "An amendment needs a yes from 38 of the 50 states. Why might it be a good thing that it's so hard? Why might it be a bad thing?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Draw a road with four signs that show how a problem in your town could become a new town rule.", "answer": "space", "space": 1.7 },
+          { "type": "problem", "text": "A town may close its library on Sundays to save money. A nurse who works all week and a man who pays high taxes disagree. What might each believe, and why?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Ben sent one letter about a crosswalk and heard nothing. He says, \"People can't change laws.\" Use the passage to answer him, and suggest his next step.", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "People write laws, and people can change them. What tools do they use?", "show": [{ "text": "letters" }, { "text": "marches" }, { "text": "votes" }, { "text": "courts" }] },
+      {
+        "type": "order",
+        "say": "Put the road to a national law in order.",
+        "items": [
+          { "text": "People notice a problem" },
+          { "text": "A bill is written" },
+          { "text": "Both houses vote yes" },
+          { "text": "The president signs" }
+        ],
+        "hints": ["Why would anyone write a bill in the first place?", "Congress acts before the bill reaches the president."]
+      },
+      {
+        "type": "choose",
+        "say": "What did the Americans with Disabilities Act do?",
+        "options": [
+          { "text": "Gave every child a bicycle" },
+          { "text": "Made it against the law to refuse a job because of a disability" },
+          { "text": "Lowered the voting age" }
+        ],
+        "answer": 1,
+        "hints": ["What did the people climbing the Capitol steps want?", "It was about jobs, buses and buildings. Who had been shut out?"]
+      },
+      {
+        "type": "sort",
+        "say": "Was this mainly for getting noticed, or for working out the details?",
+        "bins": [{ "text": "Getting noticed" }, { "text": "Working out details" }],
+        "items": [
+          { "text": "Climbing the Capitol steps", "bin": 0 },
+          { "text": "Going over the bill line by line", "bin": 1 },
+          { "text": "Holding signs outdoors", "bin": 0 },
+          { "text": "Meeting with lawmakers about the wording", "bin": 1 }
+        ],
+        "hints": ["Would a news camera show it?", "Exact wording gets worked out around a table."]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the hardest to change?",
+        "options": [
+          { "text": "The Constitution" },
+          { "text": "A town rule about dogs" },
+          { "text": "A library's opening hours" }
+        ],
+        "answer": 0,
+        "hints": ["How many beans did you have to slide over?", "One of these needs a yes from 38 states."]
+      },
+      {
+        "type": "choose",
+        "say": "Mr. Ortiz wants dogs kept on a leash. Dee wants them to run free. What best explains it?",
+        "options": [
+          { "text": "Mr. Ortiz doesn't like fun" },
+          { "text": "Dee doesn't care about people" },
+          { "text": "They have had different experiences with dogs" }
+        ],
+        "answer": 2,
+        "hints": ["What happened to Mr. Ortiz last year?", "Where does Dee live? What does her dog need?"]
+      },
+      {
+        "type": "choose",
+        "say": "You write to the town and nobody answers. What is a good next step?",
+        "options": [
+          { "text": "Decide laws can't be changed" },
+          { "text": "Get neighbors to sign a petition" },
+          { "text": "Take the sign down yourself" }
+        ],
+        "answer": 1,
+        "hints": ["How long did people work on the disabilities law?", "Which step is peaceful and brings in more people?"]
+      },
+      { "type": "done", "say": "Laws can change, and you know how people do it.", "offscreen": "Find a ramp, a crosswalk or a sign. Who might have asked for it?" }
+    ]
+  }
+}

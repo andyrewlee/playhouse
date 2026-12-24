@@ -1,0 +1,191 @@
+{
+  "id": "k3-m07-l03",
+  "order": 3,
+  "title": "Draw and cross out",
+  "strand": "math",
+  "domain": "Math",
+  "week": 22,
+  "standards": ["K.OA.A.1", "K.OA.A.2"],
+  "objective": "Your child solves take-from stories within 10 by drawing a quick math drawing of the start amount (circles or lines), crossing out the ones that go away with an X, and counting the ones that are not crossed out. They write how many are left.",
+  "objectiveChild": "I can draw a picture and cross some out to solve a take-away story.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Paper or a small whiteboard and marker",
+    "Pencil and a red crayon for the Xs",
+    "7 crackers on a plate",
+    "A stuffed animal to be Teddy",
+    "Ten frame mat",
+    "Counters, for checking",
+    "8 paper squares numbered 1 to 4, two of each",
+    "Sidewalk chalk"
+  ],
+  "manipulatives": ["k3-pr-ten-frame", "k3-pr-counters"],
+  "vocabulary": [
+    {"word": "cross out", "meaning": "Draw an X on one to show it's gone."},
+    {"word": "math drawing", "meaning": "A fast picture with circles or lines."},
+    {"word": "left", "meaning": "The ones without an X."}
+  ],
+  "checks": [
+    {
+      "id": "k3-m07-l03-c1",
+      "prompt": "'7 frogs, 4 hop away. Draw it. How many are left?'",
+      "lookFor": "3 (drawing with 7 circles, 4 crossed out)",
+      "ifNotYet": "Spend one more day drawing in a printed ten frame with start numbers to 6, and check each drawing with counters.",
+      "standards": ["K.OA.A.1", "K.OA.A.2"],
+      "milestone": "3 of 3 correct, or 2 of 3 with quick self-correction."
+    },
+    {
+      "id": "k3-m07-l03-c2",
+      "prompt": "'5 shells, you give 1 to a friend. Draw it. How many are left?'",
+      "lookFor": "4",
+      "ifNotYet": "Spend one more day drawing in a printed ten frame with start numbers to 6, and check each drawing with counters.",
+      "standards": ["K.OA.A.1", "K.OA.A.2"],
+      "milestone": "3 of 3 correct, or 2 of 3 with quick self-correction."
+    },
+    {
+      "id": "k3-m07-l03-c3",
+      "prompt": "Show a drawing with 6 circles and 2 Xs. 'Tell me a story for this drawing.'",
+      "lookFor": "Any take-away story where 6 were there, 2 went away, 4 left",
+      "ifNotYet": "Spend one more day drawing in a printed ten frame with start numbers to 6, and check each drawing with counters.",
+      "standards": ["K.OA.A.1", "K.OA.A.2"],
+      "milestone": "3 of 3 correct, or 2 of 3 with quick self-correction."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-m07-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Draw and Cross Out",
+        "instructions_parent": "Read each story to your child. They draw quick circles for the start number in the box, cross out the ones that go away with an X, and write how many are left.",
+        "items": [
+          {
+            "type": "draw-box",
+            "prompt": "6 fish are in a tank. 2 swim behind a rock and hide. How many fish can you see? __",
+            "lines": 1
+          },
+          {"type": "draw-box", "prompt": "8 balloons. 3 pop. How many are left? __", "lines": 1},
+          {
+            "type": "draw-box",
+            "prompt": "5 bugs on a leaf. 5 crawl away. How many are left? __",
+            "lines": 1
+          },
+          {
+            "type": "draw-box",
+            "prompt": "10 cookies in a jar. Dad takes 4. How many are left? __",
+            "lines": 1
+          },
+          {"type": "count-circle", "picture": "balloon", "count": 4, "choices": [3, 4, 5]}
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-ten-frame", "k3-pr-counters"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "draw",
+        "say": "Draw the start. Cross out the ones that go. Count what's left. 7 cupcakes are on a plate. We eat 3. Draw 7 circles and cross out 3. How many are left?"
+      },
+      {
+        "type": "draw",
+        "say": "5 kites are in the sky. 2 fly away. Draw and cross out. How many kites are left?"
+      },
+      {
+        "type": "draw",
+        "say": "9 grapes are in a bowl. She eats 4. Draw and cross out. How many grapes are left?"
+      },
+      {
+        "type": "equation",
+        "say": "Picture a drawing in your head. How many are left? 8 kids were on the swings. 5 kids went home. How many kids are left on the swings?",
+        "a": 8,
+        "b": 5,
+        "op": "-",
+        "options": [2, 3, 4],
+        "answer": 3,
+        "picture": "kid",
+        "hints": [
+          "Count the pictures. How many were there at the start? Hold up 8 fingers.",
+          "Now fold down 5 fingers. How many are still up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "6 ducks were in the pond. All 6 swam away. How many ducks are left?",
+        "a": 6,
+        "b": 6,
+        "op": "-",
+        "options": [0, 1, 2],
+        "answer": 0,
+        "picture": "duck",
+        "hints": [
+          "Start with 6. If all 6 go away, are any left?",
+          "Hold up fingers for the start, then fold them all down. How many are still up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "10 apples were on a tree. 3 fell off. How many apples are still on the tree?",
+        "a": 10,
+        "b": 3,
+        "op": "-",
+        "options": [6, 7, 8],
+        "answer": 7,
+        "picture": "apple",
+        "hints": [
+          "Count the pictures. How many were there at the start? Hold up 10 fingers.",
+          "Now fold down 3 fingers. How many are still up?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "4 crayons were in the box. 1 rolled away. How many crayons are left in the box?",
+        "a": 4,
+        "b": 1,
+        "op": "-",
+        "options": [2, 3, 4],
+        "answer": 3,
+        "picture": "crayon",
+        "hints": [
+          "Take away one means the number just before. Count up to the start number. What did you say just before it?",
+          "Hold up 4 fingers and fold down 1. How many are still up?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which drawing matches the story? 5 bees, 2 fly away. Which drawing is right?",
+        "options": [{"text": "O O O X X"}, {"text": "O O O O O O O"}, {"text": "O O X X X"}],
+        "answer": 0,
+        "hints": [
+          "How many circles should there be at the start? Count the circles and Xs together.",
+          "How many should have an X? Which drawing has that many Xs?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "6 cookies, eat 1. Which drawing is right?",
+        "options": [{"text": "O O O O O O O"}, {"text": "O O O O O X"}, {"text": "O X X X X X"}],
+        "answer": 1,
+        "hints": [
+          "How many circles should there be at the start? Count the circles and Xs together.",
+          "How many should have an X? Which drawing has that many Xs?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "4 cars, 4 drive away. Which drawing is right?",
+        "options": [{"text": "O O O O"}, {"text": "O O X X"}, {"text": "X X X X"}],
+        "answer": 2,
+        "hints": [
+          "How many circles should there be at the start? Count the circles and Xs together.",
+          "How many should have an X? Which drawing has that many Xs?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Erase It: Your child draws the start number of circles. You tell what happened ('3 floated away!') and they erase or cross them out, then tell how many are left. Swap roles."
+      }
+    ]
+  }
+}

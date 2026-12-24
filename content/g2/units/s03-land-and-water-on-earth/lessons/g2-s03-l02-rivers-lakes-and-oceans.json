@@ -1,0 +1,79 @@
+{
+  "id": "g2-s03-l02",
+  "order": 2,
+  "title": "Rivers, lakes and oceans",
+  "strand": "science",
+  "domain": "Science",
+  "standards": ["2-ESS2-2", "2-ESS2-3"],
+  "objective": "Your child samples a globe to find that most of Earth is covered by water, then shares out a jug to see how little is fresh and how little of that is in rivers and lakes. They draw a map of a river from high land to the ocean.",
+  "objectiveChild": "I can tell where Earth's water is and map how a river gets to the ocean.",
+  "durationMin": 25,
+  "sessions": 3,
+  "materials": [
+    "A globe that spins, or a world map",
+    "A clear jug with 4 cups of water",
+    "Salt and blue food coloring",
+    "A tablespoon, a teaspoon and a straw",
+    "Three small clear glasses",
+    "A die and two buttons",
+    "Colored pencils and paper"
+  ],
+  "vocabulary": [
+    { "word": "ocean", "meaning": "A huge body of salt water." },
+    { "word": "river", "meaning": "Fresh water that flows along a path to lower land." },
+    { "word": "lake", "meaning": "Water with land all around it." },
+    { "word": "fresh water", "meaning": "Water that isn't salty." },
+    { "word": "stream", "meaning": "A small river." }
+  ],
+  "prerequisites": ["g2-s03-l01"],
+  "checks": [
+    {
+      "id": "g2-s03-l02-c1",
+      "prompt": "Say: 'Where on Earth would I find water? Name as many kinds of places as you can. Which has the most? Which could I drink?'",
+      "lookFor": "Oceans (the most, and salty), and fresh water in rivers, lakes, ice and under the ground.",
+      "ifNotYet": "Share out the jug again, and let your child do the pouring and the naming. Then find one real example of each on a map.",
+      "standards": ["2-ESS2-3"],
+      "milestone": "Tells where water is found on Earth and which of it is fresh."
+    },
+    {
+      "id": "g2-s03-l02-c2",
+      "prompt": "Say: 'Draw me a map of a place with a mountain, a river and an ocean. Put an arrow on the river. Why does it go that way?'",
+      "lookFor": "The river runs from the mountain to the ocean, with the arrow pointing that way, because water flows to lower land.",
+      "ifNotYet": "Play Rain on a Tray, and have your child draw a map of what the water did, with arrows.",
+      "standards": ["2-ESS2-2"],
+      "milestone": "Maps the land and water in a place."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-s03-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Rivers, lakes and oceans",
+        "instructions_parent": "Put the glasses and the map away first. Have a blue and a brown pencil ready for 8, and ask your child why the arrow points that way.",
+        "items": [
+          { "type": "choice", "text": "Is there more land or more water on the surface of Earth?", "choices": ["more land", "more water"] },
+          { "type": "problem", "text": "How is ocean water different from the water in most rivers?", "answer": "lines", "lines": 1 },
+          { "type": "choice", "text": "Where is most of the fresh water on Earth?", "choices": ["in rivers", "in lakes", "in ice"] },
+          { "type": "problem", "text": "How is a lake different from a river?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A river starts in the mountains. Which way will it flow? How do you know?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A map shows blue all around a bit of green. What is the green part? What is the blue part if it's salty?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Sailors on the ocean carry drinking water with them. Why?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Draw a map with a mountain, a river, a lake and an ocean. Show with an arrow which way the river flows.", "answer": "space", "space": 2 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Our planet looks blue from far away. Where is all that water?", "show": [{ "picture": "globe" }, { "picture": "wave" }] },
+      { "type": "choose", "say": "Where is most of the water on Earth?", "options": [{ "text": "in rivers" }, { "text": "in the oceans" }, { "text": "in lakes" }], "answer": 1, "hints": ["When you stop a spinning globe, where does your finger mostly land?", "It's salty, and it covers most of the planet."] },
+      { "type": "sort", "say": "Is the water salty or fresh?", "bins": [{ "text": "Salty" }, { "text": "Fresh" }], "items": [{ "text": "the Pacific Ocean", "bin": 0 }, { "text": "a mountain stream", "bin": 1 }, { "text": "rain", "bin": 1 }, { "text": "ice on a mountain", "bin": 1 }], "hints": ["Which one would sting your eyes?", "Rain and snow feed streams. Does rain taste salty?"] },
+      { "type": "choose", "say": "Which way does a river always flow?", "options": [{ "text": "south" }, { "text": "toward the mountains" }, { "text": "toward lower land" }], "answer": 2, "hints": ["What does a ball do on a slope?", "Water runs downhill, whatever way that is on the map."] },
+      { "type": "order", "say": "Follow a drop of rain to the sea.", "items": [{ "text": "It falls on a mountain" }, { "text": "It runs into a small stream" }, { "text": "The stream joins a big river" }, { "text": "The river meets the ocean" }], "hints": ["Where is the land the highest?", "Small streams come before big rivers."] },
+      { "type": "choose", "say": "What makes a lake a lake?", "options": [{ "text": "It has land all around it" }, { "text": "It is always small" }, { "text": "It is always frozen" }], "answer": 0, "hints": ["Some lakes are bigger than a whole state. So is it about size?", "If you walked all the way around the edge, where would you be walking?"] },
+      { "type": "choose", "say": "Where is most of Earth's fresh water?", "options": [{ "text": "in rivers and lakes" }, { "text": "in clouds" }, { "text": "frozen in ice" }], "answer": 2, "hints": ["Rivers and lakes were just one drop in our glass.", "It's solid, white and very cold."] },
+      { "type": "done", "say": "You know where Earth keeps its water!", "offscreen": "Ask where your tap water comes from: a river, a lake or a well?" }
+    ]
+  }
+}

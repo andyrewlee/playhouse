@@ -1,0 +1,157 @@
+{
+  "id": "g1-m06-l05",
+  "order": 5,
+  "title": "Halves: two equal shares",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["1.G.A.3", "MP6"],
+  "objective": "Your child splits circles and rectangles into 2 equal shares and names each share a half, using the words half of. They tell equal shares from unequal ones, and say that 2 halves make the whole shape.",
+  "objectiveChild": "I can cut a circle or a rectangle into 2 equal shares and call each one a half.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A granola bar or a long cracker",
+    "Paper circles traced from a plate",
+    "Paper rectangles, such as half sheets of paper",
+    "Scissors",
+    "Crayons",
+    "A pencil",
+    "A slice of bread or a tortilla",
+    "A butter knife for the grown-up",
+    "10 dried beans",
+    "2 stuffed animals"
+  ],
+  "vocabulary": [
+    {"word": "equal shares", "meaning": "Parts of a whole that are exactly the same size."},
+    {"word": "half", "meaning": "One of 2 equal shares of a whole."},
+    {"word": "halves", "meaning": "The word for 2 halves together. 2 halves make one whole."},
+    {"word": "whole", "meaning": "The full shape before it is split, or all the shares put back together."}
+  ],
+  "prerequisites": ["g1-m06-l04", "g1-m06-l03"],
+  "checks": [
+    {
+      "id": "g1-m06-l05-c1",
+      "prompt": "Give your child a paper rectangle and a crayon. Say: 'Draw a line to split this into 2 equal shares. What is each share called?'",
+      "lookFor": "A line that splits the rectangle into 2 matching parts, and your child says each part is a half (half of the rectangle).",
+      "ifNotYet": "Fold paper rectangles in half and check that the edges match before drawing on the fold. Do this a few times a day for a few days.",
+      "standards": ["1.G.A.3"],
+      "milestone": "All checks right on one day, naming the shares halves without a prompt."
+    },
+    {
+      "id": "g1-m06-l05-c2",
+      "prompt": "Draw a circle with a line that splits it into a big part and a small part. Say: 'Is this circle cut into halves? How do you know?'",
+      "lookFor": "No, because the 2 parts are not the same size. Halves have to be equal.",
+      "ifNotYet": "Cut a paper circle unevenly and lay one piece on the other. 'Do they match? Would sharing these be fair?' Then fold a new circle so the pieces match.",
+      "standards": ["1.G.A.3"],
+      "milestone": "All checks right on one day, naming the shares halves without a prompt."
+    },
+    {
+      "id": "g1-m06-l05-c3",
+      "prompt": "Say: 'How many halves make one whole pizza?'",
+      "lookFor": "2.",
+      "ifNotYet": "Cut a paper circle into halves and put them back together. 'How many halves did it take to make the whole circle again?'",
+      "standards": ["1.G.A.3"],
+      "milestone": "All checks right on one day, naming the shares halves without a prompt."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-m06-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Halves: two equal shares",
+        "instructions_parent": "Have paper circles and rectangles and scissors nearby. Read each problem aloud; your child folds for 3, draws a line on the rectangles for 4 and 5, and writes or circles the other answers.",
+        "items": [
+          {"type": "problem", "text": "A shape is cut into 2 equal shares. What is each share called?", "answer": "box"},
+          {"type": "problem", "text": "How many halves make one whole?", "answer": "box"},
+          {"type": "oral", "text": "Fold a paper circle into halves. Color one half."},
+          {"type": "problem", "text": "Draw a line that splits the rectangle into halves.", "answer": "none", "visual": {"kind": "shapes", "shapes": ["rectangle"], "size": 1.8}},
+          {"type": "problem", "text": "Draw a different line that splits this rectangle into halves.", "answer": "none", "visual": {"kind": "shapes", "shapes": ["rectangle"], "size": 1.8}},
+          {"type": "problem", "text": "Farah's cookie breaks into a big piece and a small piece. Are they halves? Why?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Diego's pizza is cut into 3 equal shares. Is it cut into halves? Why?", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Farah cuts a square sandwich from corner to corner into 2 same-size triangles. Is each triangle half of the sandwich?", "choices": ["yes", "no"]},
+          {"type": "problem", "text": "Diego cuts a pancake into halves and eats 1 half. How many halves are left?", "answer": "box"},
+          {"type": "problem", "text": "You and your cousin each eat half of a pizza. How much of the pizza do you eat together?", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Cut a shape into 2 equal shares. Each share is a half. 2 halves make the whole.", "show": {"text": "2 equal shares = 2 halves"}},
+      {
+        "type": "choose",
+        "say": "A pizza is cut into 2 equal shares. What is each share called?",
+        "options": [{"text": "a half"}, {"text": "a whole"}, {"text": "a fourth"}],
+        "answer": 0,
+        "hints": [
+          "There are 2 shares, and they are the same size.",
+          "When something is split into 2 equal shares, each share is called a ... what?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A cracker breaks into 2 pieces. One piece is big and one piece is small. Are the pieces halves?",
+        "options": [{"text": "Yes, there are 2 pieces."}, {"text": "No, they are not equal."}],
+        "answer": 1,
+        "hints": [
+          "Halves have to be the same size. Are these the same size?",
+          "If you got the small piece, would that be a fair share?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many halves make one whole?",
+        "options": [{"numeral": 1}, {"numeral": 2}, {"numeral": 4}],
+        "answer": 1,
+        "hints": [
+          "A whole is split into halves. How many shares does that make?",
+          "Put the shares back together. You need this half and that half. How many is that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sam cuts a square sandwich from corner to corner. The 2 triangles are the same size. Is each triangle half of the sandwich?",
+        "options": [{"text": "Yes, they are equal shares."}, {"text": "No, halves can't be triangles."}],
+        "answer": 0,
+        "hints": [
+          "Are there 2 shares? Are they the same size?",
+          "Halves can be any shape. They only have to be 2 equal shares of the whole."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is the shape cut into halves or not?",
+        "bins": [{"text": "Halves"}, {"text": "Not halves"}],
+        "items": [
+          {"text": "2 shares, same size", "bin": 0},
+          {"text": "2 shares, one big and one small", "bin": 1},
+          {"text": "3 shares, same size", "bin": 1},
+          {"text": "a circle cut straight through the middle", "bin": 0}
+        ],
+        "hints": [
+          "Halves means 2 shares, and they must be the same size. Check both things.",
+          "3 shares are too many for halves. A big share and a small share are not equal."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Mia has a round pancake. She cuts it into halves and eats 1 half. How many halves are left?",
+        "a": 2,
+        "b": 1,
+        "op": "-",
+        "options": [0, 1, 2],
+        "answer": 1,
+        "hints": [
+          "A whole is 2 halves. Mia ate 1 of them.",
+          "2 take away 1. How many?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You found halves: 2 equal shares.",
+        "offscreen": "At snack time, help cut a slice of bread or a tortilla into halves. Check that the halves match before you share them."
+      }
+    ]
+  }
+}

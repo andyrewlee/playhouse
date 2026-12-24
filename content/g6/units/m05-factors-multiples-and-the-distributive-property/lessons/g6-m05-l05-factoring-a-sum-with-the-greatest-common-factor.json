@@ -1,0 +1,165 @@
+{
+  "id": "g6-m05-l05",
+  "order": 5,
+  "title": "Factoring a sum with the greatest common factor",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["6.NS.B.4", "MP3"],
+  "objective": "Your child uses the greatest common factor and the distributive property to rewrite a sum of two whole numbers as a product, for example 36 + 8 = 4 × (9 + 2) and 24 + 36 = 12 × (2 + 3). They check that the numbers left inside the parentheses share no factor but 1, critique factorings that use a smaller common factor, and explain what each part means in a story about identical teams or baskets.",
+  "objectiveChild": "I can pull the greatest common factor out of a sum and explain what each part means.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "About 40 dry beans",
+    "About 40 pieces of dry pasta",
+    "6 small cups",
+    "Index cards and a marker",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "factor a sum", "meaning": "Rewrite a sum as a product, such as 36 + 8 = 4 × (9 + 2)."},
+    {"word": "greatest common factor (GCF)", "meaning": "The biggest number that is a factor of both numbers. It is the best number to pull out when you factor a sum."},
+    {"word": "distributive property", "meaning": "a × (b + c) = a × b + a × c. Factoring a sum uses it backward."},
+    {"word": "equivalent", "meaning": "Worth the same amount. 36 + 8 and 4 × (9 + 2) are equivalent because both equal 44."}
+  ],
+  "prerequisites": ["g6-m05-l04", "g6-m05-l02"],
+  "checks": [
+    {
+      "id": "g6-m05-l05-c1",
+      "prompt": "Say: 'Use the greatest common factor to write 42 + 56 as a product. Then check it.'",
+      "lookFor": "14 × (3 + 4). The GCF of 42 and 56 is 14, 42 = 14 × 3 and 56 = 14 × 4. Check: 14 × 7 = 98 and 42 + 56 = 98. 3 and 4 share no factor but 1.",
+      "ifNotYet": "Do it in three written steps: find the GCF, divide each number by it, write GCF × (first + second). Factor one sum a day for a week, checking each by multiplying, then ask again.",
+      "standards": ["6.NS.B.4"],
+      "milestone": "All checks right on one day, with a check by multiplying for each."
+    },
+    {
+      "id": "g6-m05-l05-c2",
+      "prompt": "Write 24 + 36 = 6 × (4 + 6). Say: 'Mia factored this sum. Is it true? Did Mia use the greatest common factor? What would you tell Mia?'",
+      "lookFor": "It is true (6 × 10 = 60 = 24 + 36), but 6 is not the GCF. 4 and 6 still share a factor of 2, so Mia can pull out more: 24 + 36 = 12 × (2 + 3).",
+      "ifNotYet": "Ask 'Do the numbers inside the parentheses share a factor? If they do, you can pull out more.' Check one factoring a day for a week, then ask again.",
+      "standards": ["6.NS.B.4", "MP3"],
+      "milestone": "All checks right on one day, with a check by multiplying for each."
+    },
+    {
+      "id": "g6-m05-l05-c3",
+      "prompt": "Say: '24 sixth graders and 36 fifth graders split into the greatest number of identical teams. Write the total number of students as GCF × (a sum), and tell me what each number means.'",
+      "lookFor": "24 + 36 = 12 × (2 + 3). There are 12 teams, each with 2 sixth graders and 3 fifth graders, and 12 teams of 5 is 60 students.",
+      "ifNotYet": "Act it out with beans for sixth graders and pasta for fifth graders, using smaller numbers (8 and 12) first. Ask 'How many teams? What is in each team?' Do one story a day for a week, then ask again.",
+      "standards": ["6.NS.B.4", "MP3"],
+      "milestone": "All checks right on one day, with a check by multiplying for each."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-m05-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Factoring a sum with the greatest common factor",
+        "instructions_parent": "Problems 1 to 7 are bake sale orders: cookies + brownies, packed into the greatest number of identical boxes. Your child finds the GCF, writes the sum as the GCF times a sum, and checks by multiplying. The GCF (the number of boxes) goes in the first box.",
+        "items": [
+          {"type": "equation", "expression": "16 + 40 = ___ × ( ___ + ___ )"},
+          {"type": "equation", "expression": "27 + 63 = ___ × ( ___ + ___ )"},
+          {"type": "equation", "expression": "35 + 14 = ___ × ( ___ + ___ )"},
+          {"type": "equation", "expression": "30 + 75 = ___ × ( ___ + ___ )"},
+          {"type": "equation", "expression": "48 + 72 = ___ × ( ___ + ___ )"},
+          {"type": "equation", "expression": "32 + 80 = ___ × ( ___ + ___ )"},
+          {"type": "equation", "expression": "14 + 15 = ___ × ( ___ + ___ )"},
+          {"type": "problem", "text": "Zainab wrote 60 + 84 = 6 × (10 + 14). Tariq wrote 60 + 84 = 12 × (5 + 7). Which one factored with the GCF? How do you know?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A farm stand has 54 peaches and 90 plums for identical gift baskets. Fill in the blanks: 54 + 90 = 18 × (___ + ___).", "answer": "none"},
+          {"type": "problem", "text": "40 apples and 56 oranges go into the greatest number of identical baskets. Write the total as GCF × (a sum) and say what each number means.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "36 and 8 are both multiples of 4. So 36 + 8 is 4 × 9 plus 4 × 2, which is 4 × (9 + 2).", "show": [{"text": "36 + 8"}, {"text": "4 × 9 + 4 × 2"}, {"text": "4 × (9 + 2)"}]},
+      {
+        "type": "choose",
+        "say": "What is the greatest common factor of 18 and 45?",
+        "options": [{"text": "3"}, {"text": "90"}, {"text": "5"}, {"text": "9"}],
+        "answer": 3,
+        "hints": [
+          "List the factors of 18. Which of them also divide 45?",
+          "18 = 2 × 3 × 3 and 45 = 3 × 3 × 5. Multiply the primes they share."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which shows 18 + 45 factored with the greatest common factor?",
+        "options": [{"text": "9 × (2 + 5)"}, {"text": "3 × (6 + 15)"}, {"text": "9 × (2 + 45)"}],
+        "answer": 0,
+        "hints": [
+          "The number in front should be the greatest common factor of 18 and 45. Which choices start with it?",
+          "Divide each number by the GCF. What is 18 ÷ 9? What is 45 ÷ 9?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "To pull 12 out of 36, find 12 times what number makes 36.",
+        "a": 12,
+        "b": 3,
+        "op": "×",
+        "unknown": "b",
+        "options": [3, 4, 24],
+        "answer": 3,
+        "hints": [
+          "Count by 12s until you reach 36. How many 12s?",
+          "12 + 12 = 24, and one more 12 makes 36. How many 12s is that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mia wrote 24 + 36 = 6 × (4 + 6). What is wrong with it?",
+        "options": [{"text": "Nothing: 6 is the GCF of 24 and 36"}, {"text": "4 and 6 still share a factor of 2, so 6 is not the GCF"}, {"text": "6 × (4 + 6) does not equal 24 + 36"}],
+        "answer": 1,
+        "hints": [
+          "Check the sum first: what is 6 × 10? What is 24 + 36?",
+          "Look inside the parentheses. Do 4 and 6 have a common factor bigger than 1?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Can you pull a factor bigger than 1 out of this sum?",
+        "bins": [{"text": "Yes, GCF is more than 1"}, {"text": "No, GCF is 1"}],
+        "items": [
+          {"text": "35 + 14", "bin": 0},
+          {"text": "20 + 21", "bin": 1},
+          {"text": "27 + 63", "bin": 0},
+          {"text": "16 + 9", "bin": 1},
+          {"text": "50 + 75", "bin": 0},
+          {"text": "13 + 22", "bin": 1}
+        ],
+        "hints": [
+          "For each sum, look for a prime that divides both numbers: 2, 3, 5 or 7.",
+          "35 and 14 both divide by 7. Test the other pairs the same way."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sum is equal to 7 × (5 + 2)?",
+        "options": [{"text": "35 + 2"}, {"text": "12 + 9"}, {"text": "35 + 14"}],
+        "answer": 2,
+        "hints": [
+          "The 7 multiplies both numbers inside the parentheses. What is 7 × 5?",
+          "Now what is 7 × 2? Which choice has both products?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "24 sixth graders and 36 fifth graders split into the greatest number of identical teams. Which shows the teams?",
+        "options": [{"text": "12 × (2 + 3)"}, {"text": "6 × (4 + 6)"}, {"text": "60 × (24 + 36)"}],
+        "answer": 0,
+        "hints": [
+          "The number in front is the number of teams. For the most teams, which common factor of 24 and 36 do you need?",
+          "The numbers inside show one team. How many sixth graders and fifth graders are on each of the teams?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You pulled the greatest common factor out of sums and checked that nothing more could come out.",
+        "offscreen": "Find two numbers on a sign or a receipt and write their sum as GCF × (a sum). Check it by multiplying."
+      }
+    ]
+  }
+}

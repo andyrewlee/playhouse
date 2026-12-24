@@ -1,0 +1,114 @@
+{
+  "id": "g6-h02",
+  "number": 71,
+  "title": "Mesopotamia and Egypt",
+  "theme": "What makes a civilization? Share out one canal, judge six cases from Babylon, live through ten years of Nile floods, and meet Kush, the African kingdom that traded with Egypt and then ruled it.",
+  "lessons": ["g6-h02-l01", "g6-h02-l02", "g6-h02-l03", "g6-h02-l04"],
+  "guide": [
+    {
+      "heading": "Learn it yourself first",
+      "file": "parent-guide.md",
+      "nest": true
+    },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g6-h02-check-01",
+      "prompt": "Say: 'Sumer and Egypt both grew up beside rivers in dry places. Tell me one more way the two were alike, and one way they were different in the land or the river.'",
+      "lookFor": "Alike: such as rich mud, stored grain, scribes, kings or temples. Different: such as the Nile flooding at a regular time while Sumer's rivers were harder to predict, or one long valley against many city-states.",
+      "ifNotYet": "Revisit g6-h02-l01. Fold a page in four boxes, land alike, land different, life alike, life different, and fill one a day.",
+      "standards": ["D2.Geo.5.6-8"],
+      "lessons": ["g6-h02-l01"]
+    },
+    {
+      "id": "g6-h02-check-02",
+      "prompt": "Say: 'Give me two reasons why cities or kingdoms grew beside rivers, and two things that happened because they did.'",
+      "lookFor": "Causes such as rich silt, irrigation, extra grain or easy travel by boat. Effects such as special jobs, rulers, writing, big buildings, taxes or wars.",
+      "ifNotYet": "Revisit g6-h02-l01 and g6-h02-l03. Redraw the web from lesson 1, and add the Nile's effects in another color.",
+      "standards": ["D2.His.14.6-8"],
+      "lessons": ["g6-h02-l01", "g6-h02-l03"]
+    },
+    {
+      "id": "g6-h02-check-03",
+      "prompt": "Say: 'Two villages used to share a pasture by custom. Now they carve the agreement on a stone. What might have gone wrong first? What does the stone change?'",
+      "lookFor": "Perhaps they disagreed about what the custom was, or somebody cheated. Now both can point to the same words, strangers can learn the rule, and nobody can quietly change it.",
+      "ifNotYet": "Revisit g6-h02-l02. Pick one unwritten rule at home, have two people write it down apart, and compare.",
+      "standards": ["D2.Civ.3.6-8"],
+      "lessons": ["g6-h02-l02"]
+    },
+    {
+      "id": "g6-h02-check-04",
+      "prompt": "Say: 'A poem by a palace poet says that every worker loved the king. For which question is it a good source? For which is it a poor one?'",
+      "lookFor": "Good for how the king or palace wanted to be seen. Poor for how workers really felt, because it was made at the palace to praise him.",
+      "ifNotYet": "Revisit g6-h02-l02. Mark one ad a day from 1 to 5 for two different questions.",
+      "standards": ["D2.His.13.6-8"],
+      "lessons": ["g6-h02-l02"]
+    },
+    {
+      "id": "g6-h02-check-05",
+      "prompt": "Say: 'The Egyptians called their country the black land and had a god of the flood. What do those two facts tell you about how people and place were tied together there?'",
+      "lookFor": "The dark mud and the flood fed them, so they built them into their name for themselves and their beliefs. The land mattered to who they felt they were.",
+      "ifNotYet": "Revisit g6-h02-l03. Match the four land slips again, one a day, and say 'so' each time.",
+      "standards": ["D2.Geo.6.6-8"],
+      "lessons": ["g6-h02-l03"]
+    },
+    {
+      "id": "g6-h02-check-06",
+      "prompt": "Say: 'Egypt had river mud, papyrus and few trees. Lebanon had mountains covered with cedar. Kush had gold in its desert. Who would trade what with whom, and why?'",
+      "lookFor": "Egypt sends grain, linen or papyrus; Lebanon sends timber; Kush sends gold. Each has something from its land that the others lack.",
+      "ifNotYet": "Revisit g6-h02-l04. Lay out three name cards and draw one arrow a day, saying what the land has to do with it.",
+      "standards": ["D2.Geo.11.6-8"],
+      "lessons": ["g6-h02-l04"]
+    },
+    {
+      "id": "g6-h02-check-07",
+      "prompt": "Say: 'When Kush conquered Egypt, a priest of Amun in Thebes might have been glad and a king in the north furious. What could make them see it so differently?'",
+      "lookFor": "More than one factor, such as shared worship of Amun, who lost power, where they lived, or what each stood to gain.",
+      "ifNotYet": "Revisit g6-h02-l04. Draw the three circles from lesson 4 again for the priest, the king and a farmer.",
+      "standards": ["D2.His.4.6-8"],
+      "lessons": ["g6-h02-l04"]
+    },
+    {
+      "id": "g6-h02-check-08",
+      "prompt": "Say: 'In Hammurabi's laws, the price for hurting someone depended on that person's rank. What good did having written laws do, and what harm could laws like that do?'",
+      "lookFor": "Good: a known, limited penalty in place of endless revenge. Harm: they wrote down that some people, above all enslaved people, counted for less.",
+      "ifNotYet": "Revisit g6-h02-l02. Go over the eye case and the storm case, and ask of each, 'Who is safer because of this? Who isn't?'",
+      "standards": ["D2.Civ.3.6-8"],
+      "lessons": ["g6-h02-l02"]
+    },
+    {
+      "id": "g6-h02-check-m1",
+      "prompt": "Say: 'Two valleys have the same poor soil and the same droughts. In one there is hunger every few years. In the other there isn't. What could explain that? What might you find in the second valley?'",
+      "lookFor": "Something people did, such as storing grain, digging canals or trading, since the land is the same. You might find granaries, channels or records.",
+      "ifNotYet": "Revisit g6-h02-l01 and g6-h02-l03. Run the flood cards once more without and with a storehouse, and ask what stayed the same.",
+      "standards": ["D2.Geo.5.6-8", "D2.His.14.6-8"],
+      "lessons": ["g6-h02-l01", "g6-h02-l03"]
+    },
+    {
+      "id": "g6-h02-check-m2",
+      "prompt": "Say: 'Merer wrote a logbook for his officials. A pharaoh carved a wall about his own greatness. What would each leave out? Which would you use to find out how stone was moved, and why?'",
+      "lookFor": "Merer leaves out feelings and praise; the king leaves out failures and ordinary workers. The logbook is better for moving stone, since it was made to keep track of the work.",
+      "ifNotYet": "Revisit g6-h02-l02 and g6-h02-l03 and g6-h02-l04. Put a shopping list beside a birthday card and ask what each was made for and what it leaves out.",
+      "standards": ["D2.His.13.6-8", "D2.His.4.6-8"],
+      "lessons": ["g6-h02-l02", "g6-h02-l03", "g6-h02-l04"]
+    },
+    {
+      "id": "g6-h02-check-m3",
+      "prompt": "Say: 'Egypt burned the capital of Kush around 1500 BCE. Why did Egypt want that land? How might a trader in Egypt and a family in Kerma each have told the story?'",
+      "lookFor": "Egypt wanted gold and the road to southern goods. The trader might speak of safe, cheap goods; the family of a burned home and lost freedom. Each view fits what they gained or lost.",
+      "ifNotYet": "Revisit g6-h02-l04. Cover Kush on the trade map and ask what Egypt was afraid of losing. Then tell it from Kerma.",
+      "standards": ["D2.His.4.6-8", "D2.Geo.11.6-8"],
+      "lessons": ["g6-h02-l04"]
+    },
+    {
+      "id": "g6-h02-check-m4",
+      "prompt": "Say: 'In an invented land, the Tarn people live on a cold lake that freezes. They call winter 'the open road' because they can walk across. The Sand people live beside a warm river and call the flood 'the visitor'. How has each place shaped its people? How are the two alike?'",
+      "lookFor": "Each people names a season after what it lets them do or brings them. Both live by water that changes through the year and have made it part of how they think.",
+      "ifNotYet": "Revisit g6-h02-l01 and g6-h02-l03. List three words or sayings that come from your own weather or land, and say what each shows about people here.",
+      "standards": ["D2.Geo.6.6-8", "D2.Geo.5.6-8"],
+      "lessons": ["g6-h02-l01", "g6-h02-l03"]
+    }
+  ]
+}

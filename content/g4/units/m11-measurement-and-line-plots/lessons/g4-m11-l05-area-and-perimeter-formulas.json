@@ -1,0 +1,155 @@
+{
+  "id": "g4-m11-l05",
+  "order": 5,
+  "title": "Area and perimeter formulas",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.MD.A.3", "MP2"],
+  "objective": "Your child uses the formulas for rectangles, area = length × width and perimeter = 2 × length + 2 × width, to solve real-world and math problems. They work backward to find a missing side: a rectangle with an area of 48 square centimeters and a side of 8 cm has another side of 6 cm, and one with a perimeter of 30 cm and a length of 9 cm has a width of 6 cm. They decide from the story whether a problem asks for area (covering) or perimeter (around).",
+  "objectiveChild": "I can use formulas to find the area, the perimeter or a missing side of a rectangle.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "24 square sticky notes or paper squares of one size",
+    "String about 1 meter long",
+    "Grid paper",
+    "Crayons in two colors",
+    "A ruler",
+    "Index cards",
+    "A marker",
+    "A tape measure",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "area", "meaning": "How many unit squares cover a flat shape, like square centimeters or square meters."},
+    {"word": "perimeter", "meaning": "The distance all the way around a shape."},
+    {"word": "formula", "meaning": "A rule written with words or letters that works every time, like area = length × width."},
+    {"word": "square unit", "meaning": "A square that is 1 unit on each side, used to measure area, like 1 square meter."}
+  ],
+  "prerequisites": ["g4-m11-l04", "g3-m10-l02", "g3-m09-l04"],
+  "checks": [
+    {
+      "id": "g4-m11-l05-c1",
+      "prompt": "Say: 'A rug is 6 feet long and 4 feet wide. What is its area? What is its perimeter? Which one tells how much floor it covers?'",
+      "lookFor": "Area 24 square feet (6 × 4), perimeter 20 feet (6 + 4 + 6 + 4), and area tells how much floor it covers.",
+      "ifNotYet": "Draw the rug on grid paper. Color the inside squares in one color and trace the edge in another. 'Which color is the area? Which is the perimeter?' Do one rectangle a day for a week.",
+      "standards": ["4.MD.A.3"],
+      "milestone": "All checks right on one day."
+    },
+    {
+      "id": "g4-m11-l05-c2",
+      "prompt": "Say: 'A rectangle has an area of 56 square meters. One side is 7 meters. How long is the other side? How do you know?'",
+      "lookFor": "8 meters, because 7 × 8 = 56, or 56 ÷ 7 = 8.",
+      "ifNotYet": "Write the formula with a box for the missing side: 56 = 7 × ☐. 'What times 7 makes 56?' Practice one missing-side problem a day for a week.",
+      "standards": ["4.MD.A.3", "MP2"],
+      "milestone": "All checks right on one day."
+    },
+    {
+      "id": "g4-m11-l05-c3",
+      "prompt": "Say: 'A garden has a perimeter of 26 meters. It is 8 meters long. How wide is it?'",
+      "lookFor": "5 meters: half the perimeter is 13 m, which is one length and one width, and 13 − 8 = 5. Or 26 − 16 = 10 for both widths, and 10 ÷ 2 = 5.",
+      "ifNotYet": "Make the rectangle with string and label both long sides 8 m. 'How much string is left for the two short sides? How much for each?' Practice with one perimeter a day for a week.",
+      "standards": ["4.MD.A.3"],
+      "milestone": "All checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m11-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Area and perimeter formulas",
+        "instructions_parent": "Your child writes the formula in the work space, then the answer with its unit. For problem 10 they draw two rectangles on the grid, counting each square as 1 cm.",
+        "items": [
+          {"type": "problem", "text": "Find the area of a rectangle 7 cm by 5 cm.", "answer": "box", "work": 0.45, "box_width": 1.8},
+          {"type": "problem", "text": "Find the perimeter of the same rectangle.", "answer": "box", "work": 0.45, "box_width": 1.8},
+          {"type": "problem", "text": "A poster is 60 cm long and 40 cm wide. What is its perimeter?", "answer": "box", "work": 0.45, "box_width": 1.8},
+          {"type": "problem", "text": "A room is 8 m long and 6 m wide. How much carpet covers the floor?", "answer": "box", "work": 0.45, "box_width": 1.8},
+          {"type": "problem", "text": "A rectangle has an area of 72 square meters and a length of 9 m. What is its width?", "answer": "box", "work": 0.45, "box_width": 1.8},
+          {"type": "problem", "text": "A rectangle has a perimeter of 40 cm and a length of 12 cm. What is its width?", "answer": "box", "work": 0.45, "box_width": 1.8},
+          {"type": "problem", "text": "A square has a perimeter of 28 m. How long is each side? What is its area?", "answer": "lines", "lines": 1, "work": 0.45},
+          {"type": "problem", "text": "A garden is 15 m long and 4 m wide. How much fence goes around it? How many square meters can be planted?", "answer": "lines", "lines": 1, "work": 0.45},
+          {"type": "problem", "text": "Nadia says a 10 m by 3 m patio has an area of 26 square meters. Fix Nadia's work.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Draw two different rectangles that each have a perimeter of 20 cm. Find the area of each.", "answer": "lines", "lines": 1, "visual": {"kind": "grid", "rows": 6, "cols": 21, "cell": 0.3}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "Area covers the inside: length times width. Perimeter goes around: add all four sides.", "show": [{"text": "Area = length × width"}, {"text": "Perimeter = 2 × length + 2 × width"}]},
+      {
+        "type": "equation",
+        "say": "A garden is 9 meters long and 6 meters wide. What is its area in square meters?",
+        "a": 9,
+        "b": 6,
+        "op": "×",
+        "options": [15, 30, 54],
+        "answer": 54,
+        "hints": [
+          "Area is length times width. Which two numbers do you multiply?",
+          "What is 9 × 5? Then add one more 9."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is the perimeter of the same garden, 9 meters long and 6 meters wide?",
+        "options": [{"text": "15 m"}, {"text": "30 m"}, {"text": "54 m"}],
+        "answer": 1,
+        "hints": [
+          "Perimeter is the distance around. Add all four sides: 9 + 6 + 9 + 6.",
+          "One length and one width make 15 m. The other two sides are the same. Double it."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A rectangle has an area of 48 square centimeters and a side of 8 centimeters. How long is the other side?",
+        "a": 8,
+        "b": 6,
+        "op": "×",
+        "unknown": "b",
+        "options": [6, 40, 56],
+        "answer": 6,
+        "hints": [
+          "Area is one side times the other. 8 times what number makes 48?",
+          "Count by 8s until you reach 48. How many 8s did you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A rectangle has a perimeter of 30 cm. Its length is 9 cm. What is its width?",
+        "options": [{"text": "6 cm"}, {"text": "12 cm"}, {"text": "21 cm"}],
+        "answer": 0,
+        "hints": [
+          "Half the perimeter is one length plus one width. What is half of 30?",
+          "One length and one width make 15 cm. The length is 9 cm. What is left for the width?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A fence goes around a yard that is 12 m long and 10 m wide. How much fence is needed?",
+        "options": [{"text": "22 m"}, {"text": "44 m"}, {"text": "120 m"}],
+        "answer": 1,
+        "hints": [
+          "Does a fence cover the inside or go around the edge? So is it area or perimeter?",
+          "Add one length and one width, 12 + 10, then double it."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which rectangle has an area of 36 square meters and a perimeter of 26 meters?",
+        "options": [{"text": "4 m by 9 m"}, {"text": "6 m by 6 m"}, {"text": "3 m by 12 m"}],
+        "answer": 0,
+        "hints": [
+          "All three have an area of 36. Find the perimeter of each one.",
+          "Add the two sides and double: 4 + 9, 6 + 6 and 3 + 12. Which doubles to 26?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You used the formulas and worked backward to find missing sides.",
+        "offscreen": "Measure a table or a book in centimeters. Find its area and its perimeter."
+      }
+    ]
+  }
+}

@@ -1,0 +1,297 @@
+{
+  "id": "g8-h04-l01",
+  "order": 1,
+  "title": "Voters, parties and the news",
+  "strand": "history",
+  "domain": "Civics",
+  "standards": [
+    "D2.Civ.1.6-8",
+    "D2.Civ.2.6-8"
+  ],
+  "objective": "Your child tells apart the powers and responsibilities of citizens, parties, interest groups and the news media, and names several roles that citizens play. They check a real claim by lateral reading, the way fact checkers do.",
+  "objectiveChild": "I can explain who does what in a democracy, and check who is behind a claim.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A device with internet access",
+    "About 20 slips of paper",
+    "A timer",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {
+      "word": "political party",
+      "meaning": "A group that runs candidates in elections in order to govern."
+    },
+    {
+      "word": "interest group",
+      "meaning": "A group that tries to influence the government about one concern."
+    },
+    {
+      "word": "news media",
+      "meaning": "The people and companies that report what is happening."
+    },
+    {
+      "word": "juror",
+      "meaning": "A citizen who helps decide a court case."
+    },
+    {
+      "word": "lateral reading",
+      "meaning": "Leaving a page to find out what others say about its source."
+    },
+    {
+      "word": "ballot",
+      "meaning": "The list of choices a voter marks."
+    }
+  ],
+  "prerequisites": [
+    "g8-h03-l04"
+  ],
+  "checks": [
+    {
+      "id": "g8-h04-l01-c1",
+      "prompt": "Say: 'A party, an interest group, a newspaper and a voter all care about a new highway. What can each one do about it, and what should each be careful about?'",
+      "lookFor": "The party runs candidates, the group presses officials, the paper reports, the voter chooses. Gives a responsibility for at least two, such as accuracy or saying who pays.",
+      "ifNotYet": "Draw the power map again with one new issue, and label one arrow a day.",
+      "standards": [
+        "D2.Civ.1.6-8"
+      ],
+      "milestone": "Explains the roles of citizens and groups in a democracy and checks a source."
+    },
+    {
+      "id": "g8-h04-l01-c2",
+      "prompt": "Say: 'Name five ways a citizen can take part, and which ones you could do now.'",
+      "lookFor": "Five roles, such as voter, juror, taxpayer, petitioner, protester, soldier or office-holder, and at least two open to a 14-year-old.",
+      "ifNotYet": "Choose one role each day and find a person nearby who has done it.",
+      "standards": [
+        "D2.Civ.2.6-8"
+      ],
+      "milestone": "Explains the roles of citizens and groups in a democracy and checks a source."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g8-h04-l01.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Voters, parties and the news",
+        "instructions_parent": "No internet for this page. In 5, look for three different checks, each with a place to look.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "Name four roles a citizen can have, and one responsibility that goes with each.",
+            "answer": "lines",
+            "lines": 4
+          },
+          {
+            "type": "problem",
+            "text": "What is the difference between a political party and an interest group?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "What is one power that the news media have? What is one responsibility?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Explain lateral reading to a grandparent in two or three sentences.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "A site called the National Council for Healthy Drinks says that soda is good for teeth. List three things you would check, and where.",
+            "answer": "lines",
+            "lines": 3
+          },
+          {
+            "type": "problem",
+            "text": "Draw a map that shows citizens, a party, an interest group, the news and the city council. Label at least four arrows with what passes along them.",
+            "answer": "space",
+            "space": 1.8
+          },
+          {
+            "type": "problem",
+            "text": "In 2024, nearly 75 of every 100 citizens aged 65 and over voted, and fewer than 50 of every 100 aged 18 to 24. How might that affect what candidates talk about?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "A friend says, \"All news is fake, so I ignore it.\" Write a reply that is fair and that uses evidence.",
+            "answer": "lines",
+            "lines": 4
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Everyone wants your vote or your attention. Who's talking?",
+        "show": [
+          {
+            "text": "party"
+          },
+          {
+            "text": "interest group"
+          },
+          {
+            "text": "news"
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is this a party, an interest group or the news?",
+        "bins": [
+          {
+            "text": "Party"
+          },
+          {
+            "text": "Interest group"
+          },
+          {
+            "text": "News"
+          }
+        ],
+        "items": [
+          {
+            "text": "runs candidates for the town council",
+            "bin": 0
+          },
+          {
+            "text": "asks members to call officials about bike lanes",
+            "bin": 1
+          },
+          {
+            "text": "reports how the council voted",
+            "bin": 2
+          },
+          {
+            "text": "wants to win enough seats to govern",
+            "bin": 0
+          }
+        ],
+        "hints": [
+          "Who puts names on the ballot?",
+          "An interest group pushes one concern. It doesn't run the town."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You land on a website you don't know. What do fact checkers do first?",
+        "options": [
+          {
+            "text": "Read the whole page slowly"
+          },
+          {
+            "text": "Leave it and look up who made it"
+          },
+          {
+            "text": "Check whether it looks modern"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "A page can say anything about itself.",
+          "They open a new tab."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A web address ends in .org. What does that prove?",
+        "options": [
+          {
+            "text": "Very little"
+          },
+          {
+            "text": "That it is true"
+          },
+          {
+            "text": "That the government runs it"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Who is allowed to get a .org address?",
+          "Almost anyone can."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which of these can a 14-year-old in the United States do?",
+        "options": [
+          {
+            "text": "Vote for president"
+          },
+          {
+            "text": "Serve on a jury"
+          },
+          {
+            "text": "Speak at a town meeting"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Two of these have an age limit of 18 or more.",
+          "You can talk to your town council at any age."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In November 2024, which group of citizens was most likely to vote?",
+        "options": [
+          {
+            "text": "People aged 18 to 24"
+          },
+          {
+            "text": "People aged 65 and over"
+          },
+          {
+            "text": "Both the same"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Think back to the guess you made.",
+          "Nearly 75 of every 100 of them voted."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these steps for checking a claim in order.",
+        "items": [
+          {
+            "text": "Notice the claim"
+          },
+          {
+            "text": "Look up who is behind it"
+          },
+          {
+            "text": "See what other sources say"
+          },
+          {
+            "text": "Decide, or say you can't tell yet"
+          }
+        ],
+        "hints": [
+          "You can't decide first.",
+          "Find out who is talking before you compare."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You read like a fact checker.",
+        "offscreen": "Pick one thing you both saw online today. Who made it?"
+      }
+    ]
+  }
+}

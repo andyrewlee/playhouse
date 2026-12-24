@@ -1,0 +1,160 @@
+{
+  "id": "g8-m04-l01",
+  "order": 1,
+  "title": "Equations with variables on both sides",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.EE.C.7.b"],
+  "objective": "Your child solves linear equations with the variable on both sides, such as 4x + 3 = 2x + 11, 7n − 4 = 3n + 20 and −2y + 9 = 4y − 15. They move the variable terms to one side by subtracting or adding the same term on both sides, finish the two-step equation that is left, and check the solution by substituting it into both sides.",
+  "objectiveChild": "I can solve an equation with the variable on both sides and check that both sides come out equal.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Six envelopes",
+    "About 40 paper clips or dry beans",
+    "A ruler",
+    "A dish towel",
+    "Index cards and a marker",
+    "One die",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "variable term", "meaning": "A part of an expression that has the variable in it, such as 4x or −2y."},
+    {"word": "constant term", "meaning": "A number on its own with no variable, such as 3 in 4x + 3."},
+    {"word": "both sides", "meaning": "The expression to the left of the equal sign and the expression to the right of it. Whatever you do to one side, you do to the other."},
+    {"word": "solution", "meaning": "The value of the variable that makes both sides of the equation equal."},
+    {"word": "substitution", "meaning": "Putting a number in place of the variable to see whether it makes the equation true."}
+  ],
+  "prerequisites": ["g7-m06-l02"],
+  "checks": [
+    {
+      "id": "g8-m04-l01-c1",
+      "prompt": "Say: 'Solve 7x − 5 = 3x + 15. Then check your answer in both sides.'",
+      "lookFor": "x = 5. Your child subtracts 3x from both sides (4x − 5 = 15), adds 5 (4x = 20) and divides by 4. Check: 7 × 5 − 5 = 30 and 3 × 5 + 15 = 30.",
+      "ifNotYet": "Act it out with envelopes and clips: 7 envelopes and 5 clips owed against 3 envelopes and 15 clips is hard, so start with 4x + 3 = 2x + 11 and take 2 envelopes off each side. Do one equation with the variable on both sides a day for a week.",
+      "standards": ["8.EE.C.7.b"],
+      "milestone": "All checks right on one day, each checked in both sides."
+    },
+    {
+      "id": "g8-m04-l01-c2",
+      "prompt": "Say: 'Solve −3m + 4 = 2m + 29 and check it.'",
+      "lookFor": "m = −5. Adding 3m to both sides gives 4 = 5m + 29, so 5m = −25 and m = −5. Check: −3 × (−5) + 4 = 19 and 2 × (−5) + 29 = 19.",
+      "ifNotYet": "Ask 'Which variable term is smaller, −3m or 2m?' and add 3m to both sides so the m term stays positive. Predict the sign of the answer before dividing. Do one equation with a negative coefficient a day for a week.",
+      "standards": ["8.EE.C.7.b"],
+      "milestone": "All checks right on one day, each checked in both sides."
+    },
+    {
+      "id": "g8-m04-l01-c3",
+      "prompt": "Say: 'Solve 4x + 9 = 7x − 3 two ways: once by subtracting 4x from both sides and once by subtracting 7x. Do you get the same answer? Why?'",
+      "lookFor": "x = 4 both ways. Subtracting 4x gives 9 = 3x − 3, so 12 = 3x. Subtracting 7x gives −3x + 9 = −3, so −3x = −12. Your child explains that doing the same thing to both sides keeps them equal, so any fair first step leads to the same solution, and the first way avoids negatives.",
+      "ifNotYet": "Do the two ways side by side in two columns, one line at a time, and compare after each line. Try one equation both ways each day for a week.",
+      "standards": ["8.EE.C.7.b"],
+      "milestone": "All checks right on one day, each checked in both sides."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m04-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Equations with variables on both sides",
+        "instructions_parent": "Your child writes an equation for each story, solves every problem in its work space, writes the solution in the box and checks it in both sides. Read the stories aloud if that helps.",
+        "items": [
+          {"type": "problem", "text": "Wanjiru has 5 packs of stickers and 2 loose stickers. Tomás has 3 packs and 14 loose stickers. All the packs hold the same number, and the two friends have the same total. How many stickers are in a pack?", "answer": "box", "box_width": 1.3, "work": 0.75},
+          {"type": "problem", "text": "Hiroshi buys 8 bags of apples and throws out 3 bruised ones. Fatima buys 5 bags of the same apples plus 9 loose ones. They end up with the same number of good apples. How many apples come in a bag?", "answer": "box", "box_width": 1.3, "work": 0.75},
+          {"type": "problem", "text": "9y + 4 = 4y − 21", "answer": "box", "box_width": 1.3, "work": 0.75},
+          {"type": "problem", "text": "Rahel has 2 boxes of pencils and 17 loose pencils. Bo had 7 boxes of the same pencils and gave away 8 pencils. Now they have the same number. How many pencils are in a box?", "answer": "box", "box_width": 1.3, "work": 0.75},
+          {"type": "problem", "text": "−3p + 10 = p − 6", "answer": "box", "box_width": 1.3, "work": 0.75},
+          {"type": "problem", "text": "4w − 7 = 6w + 5", "answer": "box", "box_width": 1.3, "work": 0.75},
+          {"type": "problem", "text": "At 6 a.m. it is 11 degrees in one town and falling 2 degrees an hour. In a mountain town it is 24 degrees below zero and warming 5 degrees an hour. Solve 11 − 2t = 5t − 24 to find when the towns are the same temperature.", "answer": "box", "box_width": 1.3, "work": 0.75},
+          {"type": "problem", "text": "−6a − 4 = −2a + 12", "answer": "box", "box_width": 1.3, "work": 0.75},
+          {"type": "problem", "text": "x + 13 = −4x − 2", "answer": "box", "box_width": 1.3, "work": 0.75},
+          {"type": "problem", "text": "Write an equation with x on both sides whose solution is −2. Swap with your grown-up and solve each other's.", "answer": "lines", "lines": 1, "work": 0.75}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "To solve 4x + 3 = 2x + 11, take 2x off both sides first. Then solve the two-step equation that is left.", "show": [{"text": "4x + 3 = 2x + 11"}, {"text": "2x + 3 = 11"}, {"text": "2x = 8"}, {"text": "x = 4"}]},
+      {
+        "type": "equation",
+        "say": "After moving the variable terms, you have 3x = 21. What is x?",
+        "a": 3,
+        "b": 7,
+        "op": "×",
+        "unknown": "b",
+        "options": [6, 7, 18],
+        "answer": 7,
+        "hints": [
+          "3 times what number makes 21?",
+          "Count by 3s until you reach 21. How many 3s did you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solve 6x − 4 = 2x + 16.",
+        "options": [{"text": "x = 3"}, {"text": "x = −5"}, {"text": "x = 1.5"}, {"text": "x = 5"}],
+        "answer": 3,
+        "hints": [
+          "Subtract 2x from both sides. What is left on the left side?",
+          "4x − 4 = 16. What do you add to both sides next, and then what do you divide by?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solve 2n + 9 = 5n − 12.",
+        "options": [{"text": "n = 7"}, {"text": "n = −7"}, {"text": "n = −1"}, {"text": "n = 3"}],
+        "answer": 0,
+        "hints": [
+          "2n is smaller than 5n. Subtract 2n from both sides. What do you get?",
+          "9 = 3n − 12. Add 12 to both sides. 3 times what is 21?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solve −3y + 5 = y + 21.",
+        "options": [{"text": "y = 4"}, {"text": "y = −4"}, {"text": "y = −8"}, {"text": "y = 6.5"}],
+        "answer": 1,
+        "hints": [
+          "Add 3y to both sides so the y term is positive. What do you get?",
+          "5 = 4y + 21. Subtract 21 from both sides. Is 5 minus 21 positive or negative?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps for solving 7k + 2 = 3k − 10 in order.",
+        "items": [
+          {"text": "7k + 2 = 3k − 10"},
+          {"text": "Subtract 3k from both sides: 4k + 2 = −10"},
+          {"text": "Subtract 2 from both sides: 4k = −12"},
+          {"text": "Divide both sides by 4: k = −3"},
+          {"text": "Check: 7 × (−3) + 2 = −19 and 3 × (−3) − 10 = −19"}
+        ],
+        "hints": [
+          "First get all the k terms on one side. Which step does that?",
+          "The check always comes last, once you have a value for k."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy solved 6x + 5 = 2x + 21. The first line Teddy wrote was 8x + 5 = 21. What went wrong?",
+        "options": [
+          {"text": "Nothing. Teddy's first line is right."},
+          {"text": "Teddy should have subtracted 5 first. You must always move the numbers before the variable terms."},
+          {"text": "Teddy added 2x on the left but took it away on the right. Subtracting 2x from both sides gives 4x + 5 = 21, so x = 4."}
+        ],
+        "answer": 2,
+        "hints": [
+          "To get rid of 2x on the right, do you add 2x or subtract 2x?",
+          "Whatever you do to one side, you do to the other. What does subtracting 2x do to 6x?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You moved the variable terms to one side, solved, and checked both sides.",
+        "offscreen": "Build an envelope balance for a grown-up: some envelopes and loose clips on each side, with the same secret number of clips in every envelope. Have them write the equation and solve it."
+      }
+    ]
+  }
+}

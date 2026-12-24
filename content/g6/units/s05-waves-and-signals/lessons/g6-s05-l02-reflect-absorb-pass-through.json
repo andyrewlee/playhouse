@@ -1,0 +1,327 @@
+{
+  "id": "g6-s05-l02",
+  "order": 2,
+  "title": "Reflect, absorb, pass through",
+  "strand": "science",
+  "domain": "Science",
+  "standards": [
+    "MS-PS4-2"
+  ],
+  "objective": "Your child shines light on, and plays sound through, different materials. They draw models with arrows that show how much of a wave is reflected, absorbed or passed through, and explain that it depends on the material and on the kind of wave.",
+  "objectiveChild": "I can draw what happens when light or sound meets a material.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "A flashlight and a small mirror",
+    "White paper, black paper, foil and wax paper",
+    "A clear plastic bag and a thick book",
+    "A shoebox with a lid",
+    "A phone or small clock that plays a steady sound",
+    "A dish towel, bubble wrap and cardboard",
+    "Two matching jars and a kitchen thermometer",
+    "A sunny window or a lamp"
+  ],
+  "vocabulary": [
+    {
+      "word": "reflect",
+      "meaning": "To bounce off."
+    },
+    {
+      "word": "absorb",
+      "meaning": "To take in. The wave's energy turns into a little warmth."
+    },
+    {
+      "word": "transmit",
+      "meaning": "To let a wave pass through."
+    },
+    {
+      "word": "model",
+      "meaning": "A drawing or an object that shows how something works."
+    },
+    {
+      "word": "echo",
+      "meaning": "A sound that bounces back to you."
+    },
+    {
+      "word": "material",
+      "meaning": "What something is made of."
+    }
+  ],
+  "prerequisites": [
+    "g6-s05-l01"
+  ],
+  "checks": [
+    {
+      "id": "g6-s05-l02-c1",
+      "prompt": "Say: 'Light shines on a green leaf. Draw what happens to it. Use arrows, and tell me why the leaf looks green.'",
+      "lookFor": "Some light is reflected (mostly green), much is absorbed and a little passes through. The green light reaches your eye.",
+      "ifNotYet": "Use 10 coins for the light, and share them among bounced, stayed and went through. Do a new object each day.",
+      "standards": [
+        "MS-PS4-2"
+      ],
+      "milestone": "Models how waves are reflected, absorbed or passed through by different materials."
+    },
+    {
+      "id": "g6-s05-l02-c2",
+      "prompt": "Say: 'A cafeteria is so loud that nobody can hear. What is happening to the sound? What would you add, and what would it do?'",
+      "lookFor": "Hard walls and floors reflect the sound over and over. Soft material, such as panels or curtains, would absorb some of it.",
+      "ifNotYet": "Clap in the bathroom and then in a closet full of clothes. Ask what the wave did in each one.",
+      "standards": [
+        "MS-PS4-2"
+      ],
+      "milestone": "Models how waves are reflected, absorbed or passed through by different materials."
+    }
+  ],
+  "printablePdfs": [
+    "printables/lessons/g6-s05-l02.pdf"
+  ],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Reflect, absorb, pass through",
+        "instructions_parent": "In 2 and in 5, ask whether all the light has been counted. Arrows are as good as words.",
+        "items": [
+          {
+            "type": "problem",
+            "text": "What three things can happen when a wave meets a material?",
+            "answer": "lines",
+            "lines": 1
+          },
+          {
+            "type": "problem",
+            "text": "Foil reflects 85 out of every 100 units of light, and none gets through. How many are absorbed?",
+            "answer": "box",
+            "work": 0.4
+          },
+          {
+            "type": "problem",
+            "text": "Why does a black car get hotter in the sun than a white one?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "A room echoes. Would you add mirrors, curtains or tiles? Why?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "Draw a model of light meeting wax paper. Use arrows of different thicknesses, and label each one.",
+            "answer": "space",
+            "space": 1.9
+          },
+          {
+            "type": "problem",
+            "text": "Lea says, \"The wall blocks waves.\" You can't see through the wall, but your radio plays behind it. How would you correct her sentence?",
+            "answer": "lines",
+            "lines": 2
+          },
+          {
+            "type": "problem",
+            "text": "The same sound is played behind four materials. Which one works best? What two things might be happening to the sound?",
+            "answer": "lines",
+            "lines": 3,
+            "visual": {
+              "kind": "table",
+              "rows": [
+                [
+                  "Material",
+                  "Loudness on the other side"
+                ],
+                [
+                  "Nothing",
+                  "70"
+                ],
+                [
+                  "Cardboard",
+                  "62"
+                ],
+                [
+                  "Foam",
+                  "48"
+                ],
+                [
+                  "Foam and cardboard",
+                  "41"
+                ]
+              ]
+            }
+          },
+          {
+            "type": "problem",
+            "text": "A greenhouse should let in sunlight but stay warm at night. A recording studio should be silent and still have a window. Choose one, and say what each part should do to light, sound or heat.",
+            "answer": "lines",
+            "lines": 4
+          }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {
+        "type": "show",
+        "say": "When a wave meets a material, it can do three things.",
+        "show": [
+          {
+            "text": "reflect"
+          },
+          {
+            "text": "absorb"
+          },
+          {
+            "text": "pass through"
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "What happens to most of the light?",
+        "bins": [
+          {
+            "text": "Bounces"
+          },
+          {
+            "text": "Stays in"
+          },
+          {
+            "text": "Goes through"
+          }
+        ],
+        "items": [
+          {
+            "text": "a mirror",
+            "bin": 0
+          },
+          {
+            "text": "black velvet",
+            "bin": 1
+          },
+          {
+            "text": "a clean window",
+            "bin": 2
+          },
+          {
+            "text": "shiny foil",
+            "bin": 0
+          },
+          {
+            "text": "a black road",
+            "bin": 1
+          }
+        ],
+        "hints": [
+          "Where would you look to find the light again?",
+          "Black things keep it. Clear things let it by."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A window gets 100 units of light. 10 bounce and 82 go through. How many are absorbed?",
+        "options": [
+          {
+            "text": "18"
+          },
+          {
+            "text": "8"
+          },
+          {
+            "text": "92"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "All three have to add up to 100.",
+          "Take 10 and 82 away from 100."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why is a black shirt hotter in the sun?",
+        "options": [
+          {
+            "text": "It absorbs more light, and that becomes warmth"
+          },
+          {
+            "text": "It reflects more light"
+          },
+          {
+            "text": "Black is a warm color"
+          }
+        ],
+        "answer": 0,
+        "hints": [
+          "Where does the light's energy go?",
+          "White sends most of the light back. Black keeps it."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You want to stop an echo. What do you add?",
+        "options": [
+          {
+            "text": "Mirrors"
+          },
+          {
+            "text": "Metal sheets"
+          },
+          {
+            "text": "Thick curtains"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Which one is soft?",
+          "Soft, thick things absorb sound."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A wall stops light, but the radio still plays behind it. What does that show?",
+        "options": [
+          {
+            "text": "The wall has holes in it"
+          },
+          {
+            "text": "Radio waves can pass through the wall"
+          },
+          {
+            "text": "Radio isn't a wave"
+          }
+        ],
+        "answer": 1,
+        "hints": [
+          "Are light and radio the same kind of wave?",
+          "What a material does depends on the kind of wave."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How do some moths hide from a bat's squeaks?",
+        "options": [
+          {
+            "text": "They glow in the dark"
+          },
+          {
+            "text": "They squeak back like a bird"
+          },
+          {
+            "text": "Their fur and scales absorb some of the sound"
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "What does the bat need to hear?",
+          "If the sound is absorbed, there is less of an echo."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You know a wave's three choices!",
+        "offscreen": "Shine a flashlight on five things. Which one does all three?"
+      }
+    ]
+  }
+}

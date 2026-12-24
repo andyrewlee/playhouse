@@ -1,0 +1,176 @@
+{
+  "id": "g7-w03-l03",
+  "order": 3,
+  "title": "Comparing historical fiction with history",
+  "strand": "literacy",
+  "domain": "Writing",
+  "standards": ["W.7.9.a"],
+  "objective": "Your child reads a short story set on Black Sunday, the worst storm of the Dust Bowl, and a historical account of the same period, then writes an analysis comparing the two. They show what the story gets right, what it invents and where it changes history, explain why an author of fiction might make those choices, and support every point with exact evidence from both texts.",
+  "objectiveChild": "I can compare a story set in the past with a history of the same time, using evidence from both to show how the author used or changed history.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The story Black Sunday and the account The Dust Bowl and Black Sunday in this lesson, copied or printed in large type",
+    "Index cards for the hook cards and detail cards",
+    "Four sheets of paper for a sorting mat",
+    "Lined paper",
+    "A pencil",
+    "A historical novel, story or film your child knows",
+    "An encyclopedia entry or museum page about the same period, found together"
+  ],
+  "vocabulary": [
+    {"word": "historical fiction", "meaning": "A made-up story set in a real time and place in the past, often with real events and invented characters."},
+    {"word": "historical account", "meaning": "Nonfiction that explains what really happened in the past, based on evidence."},
+    {"word": "portrayal", "meaning": "How a text shows a time, a place, a person or an event."},
+    {"word": "alter", "meaning": "To change something; authors of fiction sometimes alter history on purpose."},
+    {"word": "anachronism", "meaning": "Something put in the wrong time, such as a word or object that did not exist yet."},
+    {"word": "analysis", "meaning": "Writing that explains how and why texts work, with evidence."}
+  ],
+  "prerequisites": ["g7-w03-l02", "g6-w03-l03"],
+  "checks": [
+    {
+      "id": "g7-w03-l03-c1",
+      "prompt": "Say: 'Write a paragraph that compares how the story Black Sunday and the history account portray the Dust Bowl. Make a claim, use at least one exact quotation from each text and explain it, and show at least one place where the author used history faithfully and one place where the author changed it or invented something, with a reason why.'",
+      "lookFor": "A claim about both texts (for example, the story makes one family's terror on Black Sunday feel real, while the account explains the causes, the size and the aftermath); an exact quotation from each, explained; a faithful detail named (the clear morning, the sudden darkness, the cold, the wet sheets); an alteration named (the radio uses the name Dust Bowl the same night, though the account traces it to a report written the next day) or an invention (Della's family and their words); and a reason, such as making the scene feel connected to the name readers know.",
+      "ifNotYet": "Fill the three-column chart together one row at a time (Matches history, Invented, Changed), then write the paragraph from the chart with the frame from day 1, step 5.",
+      "standards": ["W.7.9.a"],
+      "milestone": "Writes an analysis that compares a fictional portrayal of a time and place with a historical account, using evidence from both."
+    },
+    {
+      "id": "g7-w03-l03-c2",
+      "prompt": "With a historical novel, story or film your child knows and an encyclopedia entry or museum page about the same period, say: 'Compare how the fiction portrays this time with what the history says. Write a paragraph with evidence from each, and name one thing the author kept true and one thing the author invented or changed.'",
+      "lookFor": "A claim about both; specific evidence from the fiction (a quotation or a described scene) and from the history (an exact fact or quotation); one detail kept true and one invented or changed, each explained; and an idea about why the author made that choice.",
+      "ifNotYet": "Play Fact or fiction? with the book or film first, sorting six details onto the chart, then write the paragraph together one sentence at a time.",
+      "standards": ["W.7.9.a"],
+      "milestone": "Compares a fictional portrayal of a period with a historical account in writing, explaining how the author used or altered history."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g7-w03-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Comparing historical fiction with history",
+        "instructions_parent": "Your child writes each answer on the page; read the items aloud if that helps. For 7, help them choose a historical novel, story or film they know and find an encyclopedia entry or museum page about the same period.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "Name three details from the story that the history account confirms.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Dev's little sister thinks Della was a real girl who lived through Black Sunday. Name two things in the story that the author invented. How do you know?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Where does the story change history? What does the history say instead?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Ama says the author made a mistake about the radio. Why might the author have made that change on purpose?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What does the history account explain that the story never mentions? Give two examples.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "At book club, Rosa says most Dust Bowl families packed up and left for California, just like Papa wanted. Which choice was more common, according to the history? Quote the sentence that tells you.", "answer": "lines", "lines": 3},
+          {"type": "write", "text": "Write a comparison paragraph about a historical novel, story or film you know and an encyclopedia entry or museum page about the same period: a claim, evidence from each with explanations, one thing the author kept true and one thing invented or changed, and why.", "lines": 9}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Black Sunday and The Dust Bowl and Black Sunday together before this game. Your child sorts details by text, picks what the story adds, picks what the history adds, finds where the story changes history, chooses a reason for the change and orders the parts of a comparison paragraph.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A story set in the past and a history of the same time can share real events. Your job is to compare them: what the story keeps true, what it invents and what it changes.",
+        "show": {"text": "Kept true. Invented. Changed. Why?"}
+      },
+      {
+        "type": "sort",
+        "say": "Where does each detail appear: the story, the history account, or both?",
+        "bins": [{"text": "Story only"}, {"text": "History only"}, {"text": "Both"}],
+        "items": [
+          {"text": "A blue spark jumps from Papa's fingers to the truck door", "bin": 0},
+          {"text": "Farmers plowed up the grassland when wheat prices were high", "bin": 1},
+          {"text": "A clear, calm morning before the storm", "bin": 2},
+          {"text": "Mama wipes the dust off the window with a wet rag", "bin": 0},
+          {"text": "The government created the Soil Conservation Service", "bin": 1},
+          {"text": "Day turns into night", "bin": 2}
+        ],
+        "hints": [
+          "The story follows one family. The history explains causes and what the government did. A few details are in both.",
+          "Papa's spark and Mama's rag belong to the invented family. Plowing and the Soil Conservation Service are only in the history. The clear morning and the darkness are in both."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What does the story show that the history account does not?",
+        "options": [
+          {"text": "How it felt for one family to be caught in the storm, like Della holding up a hand she cannot see"},
+          {"text": "Which states were hit hardest by the dust storms"},
+          {"text": "Why the soil began to blow away in the first place"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Fiction can put you inside one person's experience. Which choice is about what a character saw and felt?",
+          "States and causes are facts the history account gives. Which choice is left?"
+        ],
+        "praise": "Yes. The story makes the event personal. A history account rarely tells you what one girl saw in the dark."
+      },
+      {
+        "type": "choose",
+        "say": "What does the history account show that the story does not?",
+        "options": [
+          {"text": "That Della's family went to see a neighbor's calf"},
+          {"text": "The causes of the Dust Bowl, how big it was and what happened in the years after"},
+          {"text": "What the radio sounded like that night"}
+        ],
+        "answer": 1,
+        "hints": [
+          "A historical account explains the big picture. Which choice is about causes and years, not one afternoon?",
+          "The calf and the radio are parts of the story. Which choice is left?"
+        ],
+        "praise": "Right. The account gives the plowing, the drought, the area hit and the years of recovery."
+      },
+      {
+        "type": "choose",
+        "say": "Where does the story change history?",
+        "options": [
+          {"text": "The storm comes on a Sunday in April."},
+          {"text": "Birds fly ahead of the storm."},
+          {"text": "A man on the radio calls it the Dust Bowl that same night, but the history traces the name to a report written the next day."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Look for a detail where the two texts disagree, not one where they match.",
+          "The history says the name Dust Bowl is usually traced to a news report written the day after Black Sunday. What does the story's radio do?"
+        ],
+        "praise": "Yes. The story borrows the name a day early. Catching that takes careful reading of both texts."
+      },
+      {
+        "type": "choose",
+        "say": "Why might the author have the radio use the name Dust Bowl that night?",
+        "options": [
+          {"text": "Because authors of fiction are not allowed to use real dates"},
+          {"text": "To give Della a moment where the famous name matches what she just lived through"},
+          {"text": "Because the history account must be wrong"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Think about what the change does in the story. What does Della think when she hears the name?",
+          "Authors can use real dates, and a small change in a story doesn't make the history wrong. Which reason is about the story's effect?"
+        ],
+        "praise": "Right. Authors sometimes bend a fact to make a scene hit harder. A careful reader notices and asks why."
+      },
+      {
+        "type": "order",
+        "say": "Put the parts of a comparison paragraph in order.",
+        "items": [
+          {"text": "A claim about how the story and the history portray the period"},
+          {"text": "Evidence from the story"},
+          {"text": "What the story evidence shows"},
+          {"text": "Evidence from the history account"},
+          {"text": "What the history evidence shows"},
+          {"text": "Where the author kept or changed history, and why"}
+        ],
+        "hints": [
+          "Start with the claim. Each piece of evidence is followed by its explanation.",
+          "The story comes first, then the history, and the paragraph ends with the author's choices."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You compared fiction with history like a real literary historian!",
+        "offscreen": "Next time you read or watch a story set in the past, find one detail and check with a grown-up whether it really happened."
+      }
+    ]
+  }
+}

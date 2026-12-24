@@ -1,0 +1,176 @@
+{
+  "id": "g8-r02-l02",
+  "order": 2,
+  "title": "A central idea and how it develops",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RI.8.2", "RI.8.1"],
+  "objective": "Your child reads an article about the ozone hole and the Montreal Protocol, states its central idea in one sentence and traces how the author develops it section by section. They explain how each supporting idea relates to the central idea, as a cause, evidence, a complication or a result, and write an objective summary with no opinions.",
+  "objectiveChild": "I can state a central idea, show how it develops and how the supporting ideas connect to it, and write an objective summary.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The article Mending the Sky's Shield, printed in large type",
+    "Two pennies",
+    "Masking tape",
+    "Index cards",
+    "Sticky notes",
+    "A long strip of paper",
+    "A red pencil",
+    "A pencil",
+    "A timer",
+    "A paper plate",
+    "Five paper cups",
+    "A chapter of a science or history book"
+  ],
+  "vocabulary": [
+    {"word": "central idea", "meaning": "The most important point a whole text makes about its topic, said as a full sentence."},
+    {"word": "supporting idea", "meaning": "A smaller idea that helps build the central idea, such as a cause, a piece of evidence, a complication or a result."},
+    {"word": "develop", "meaning": "To build an idea step by step over a text, adding to it in each part."},
+    {"word": "objective summary", "meaning": "A short retelling of a text's most important ideas in your own words, with none of your own opinions."},
+    {"word": "ozone layer", "meaning": "A thin layer of ozone gas high in the sky that absorbs most of the sun's harmful ultraviolet rays."},
+    {"word": "treaty", "meaning": "A written agreement between countries."}
+  ],
+  "prerequisites": ["g8-r02-l01", "g7-r02-l02"],
+  "checks": [
+    {
+      "id": "g8-r02-l02-c1",
+      "prompt": "Ask: 'What is the central idea of Mending the Sky's Shield, and how does each section develop it?'",
+      "lookFor": "A full-sentence idea, such as: when scientists showed that CFCs were destroying the ozone layer, nations worked together to stop using them, and the layer is slowly healing. Each section adds a part: the cause (CFCs everywhere), the warning, the proof (the hole and the chlorine), the solution (the Montreal Protocol) and the result (slow healing, with HFCs as a new problem).",
+      "ifNotYet": "Write a headline for each section together, read the headlines in order and ask 'What story do they tell from start to finish?'",
+      "standards": ["RI.8.2"],
+      "milestone": "Determines a central idea and analyzes how it develops over the whole text."
+    },
+    {
+      "id": "g8-r02-l02-c2",
+      "prompt": "Ask: 'How does the HFC problem relate to the central idea? And which sentence most strongly supports the idea that nations worked together?'",
+      "lookFor": "The HFC problem is a complication: the fix brought a new problem, which supports the last part of the central idea, that the job is not finished. The strongest sentence for cooperation is that the Montreal Protocol \"became the first treaty in the history of the United Nations to be approved by every member country.\"",
+      "ifNotYet": "Lay out the cards Cause, Evidence, Complication and Result and ask 'Did the HFCs help solve the problem, or make it harder?' Then ask 'Which sentence shows every country agreed?'",
+      "standards": ["RI.8.2", "RI.8.1"],
+      "milestone": "Explains how a supporting idea relates to the central idea and cites the strongest evidence for a point."
+    },
+    {
+      "id": "g8-r02-l02-c3",
+      "prompt": "Ask your child to summarize the article in four or five sentences, without opinions.",
+      "lookFor": "Starts with the central idea; covers the invention and spread of CFCs, the 1974 warning, the 1985 discovery and the chlorine evidence, the Montreal Protocol and slow recovery with the HFC complication; own words, no opinion words.",
+      "ifNotYet": "Use the section headlines as a skeleton, then read the summary aloud one sentence at a time, asking 'Is this the article, or is this you?'",
+      "standards": ["RI.8.2"],
+      "milestone": "Writes an objective summary that keeps the central idea."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-r02-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "A central idea and how it develops",
+        "instructions_parent": "Reread the article, with your child reading all of it aloud. Then read each question aloud and let your child answer in writing on the page.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "problem", "text": "What is the topic of the article? How is a topic different from a central idea?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "State the central idea in one full sentence.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Quote two places where the author states or previews the central idea.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "How does the section A miracle chemical help develop the central idea?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What evidence finally convinced scientists that CFCs were to blame? Quote it.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Farah thinks the companies that dismissed the theory are just a side detail. Is Farah right? Explain how this complication relates to the central idea.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Why does the article say the ozone layer is healing \"slowly\"? Quote the reason.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Tobias is making a school poster and needs the one sentence in The world agrees that best proves nations worked together. Which sentence should Tobias use? Explain.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Mei wrote this for a club newsletter: \"Greedy chemical companies foolishly tried to stop scientists from saving the planet.\" Rewrite it so it is objective.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Your grandfather remembers spray cans with CFCs and asks what the article says. Write him an objective summary in five sentences or fewer, starting with the central idea.", "answer": "lines", "lines": 6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read Mending the Sky's Shield together before this game. Your child picks the central idea, puts the article's sections in order, matches supporting ideas to their jobs and chooses the objective summary sentence.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "A central idea is like a roof, and supporting ideas are the pillars that hold it up. Let's find both.",
+        "show": {"text": "Central idea and supporting ideas"}
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence states the central idea of the whole article?",
+        "options": [
+          {"text": "CFCs were invented in 1928 to cool refrigerators."},
+          {"text": "When scientists showed CFCs were destroying ozone, nations worked together to stop them, and the ozone layer is slowly healing."},
+          {"text": "Scientists found a hole in the ozone layer over Antarctica in 1985."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Which choice covers the whole article, from beginning to end, and not just one section?",
+          "Two choices are single details. Which one is a full idea about the whole story?"
+        ],
+        "praise": "Yes. It covers the cause, the solution and the result."
+      },
+      {
+        "type": "order",
+        "say": "Put the steps of the central idea in the order the article develops them.",
+        "items": [
+          {"text": "A useful chemical spreads into everyday products."},
+          {"text": "Two chemists warn that it could destroy ozone."},
+          {"text": "Scientists find the ozone hole and the chlorine that caused it."},
+          {"text": "Countries sign an agreement to stop making the chemical."},
+          {"text": "The ozone layer slowly heals, but a new problem appears."}
+        ],
+        "hints": [
+          "Use the section headings: chemical, warning, hole, agreement, healing.",
+          "Something has to be invented and used before anyone can warn about it."
+        ],
+        "praise": "Right. Cause, warning, proof, solution, result."
+      },
+      {
+        "type": "sort",
+        "say": "Does this supporting idea help explain the problem, or make solving it harder?",
+        "bins": [{"text": "Explains the problem"}, {"text": "Makes solving it harder"}],
+        "items": [
+          {"text": "CFCs lasted for decades once released.", "bin": 0},
+          {"text": "Chlorine from CFCs can destroy many thousands of ozone molecules.", "bin": 0},
+          {"text": "Some chemical companies dismissed the theory as unproven.", "bin": 1},
+          {"text": "The chemicals that replaced CFCs add to climate change.", "bin": 1}
+        ],
+        "hints": [
+          "Ask of each one: does it tell why the ozone was being destroyed?",
+          "Which ones slowed the fix down or created a new problem?"
+        ],
+        "praise": "Good sorting. Causes explain the problem; complications make it harder to solve."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence most strongly supports the idea that the whole world worked together?",
+        "options": [
+          {"text": "In 1978 the United States banned CFCs in most spray cans."},
+          {"text": "Molina and Rowland received the 1995 Nobel Prize in Chemistry."},
+          {"text": "The Montreal Protocol became the first United Nations treaty approved by every member country."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which choice is about one country, and which is about every country?",
+          "A prize honors scientists. Which choice shows nations agreeing?"
+        ],
+        "praise": "Exactly. Every member country approving it is the strongest proof of cooperation."
+      },
+      {
+        "type": "choose",
+        "say": "Which summary sentence is objective?",
+        "options": [
+          {"text": "In 1987 countries signed the Montreal Protocol to cut the production of CFCs."},
+          {"text": "Sadly, careless companies poisoned the sky for fifty years."},
+          {"text": "The Montreal Protocol was the best idea in history."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Look for words that show feelings or judgments, like sadly, careless or best.",
+          "Which sentence only reports what happened?"
+        ],
+        "praise": "Yes. It reports the facts without telling us how to feel."
+      },
+      {
+        "type": "done",
+        "say": "You found the roof and every pillar, and you summarized like a reporter!",
+        "offscreen": "Tell your grown-up the central idea of a show you watched this week in one sentence, with no opinion words."
+      }
+    ]
+  }
+}

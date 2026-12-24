@@ -1,0 +1,123 @@
+{
+  "id": "g2-l02-l04",
+  "order": 4,
+  "title": "Compound words",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.2.4.d"],
+  "objective": "Your child uses the meanings of the two small words in a compound word to predict what the whole word means: a birdhouse is a house for birds, a bookshelf is a shelf for books, a notebook is a book for notes. Your child learns that the second word usually names the thing and the first word tells what kind, and checks the prediction against the sentence, because a few compound words (butterfly, hotdog) don't follow the pattern.",
+  "objectiveChild": "I can use the two small words in a compound word to figure out what it means.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "A stuffed animal",
+    "14 index cards",
+    "A marker",
+    "Scissors",
+    "Paper",
+    "Crayons",
+    "A pad of sticky notes",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "compound word", "meaning": "One word made by joining two smaller words, like bird and house in birdhouse."},
+    {"word": "predict", "meaning": "Make a smart guess about something before you know for sure."},
+    {"word": "lighthouse", "meaning": "A tall tower by the sea with a bright light that warns ships."},
+    {"word": "bookshelf", "meaning": "A shelf for keeping books."}
+  ],
+  "prerequisites": ["g2-l02-l03"],
+  "checks": [
+    {
+      "id": "g2-l02-l04-c1",
+      "prompt": "Say: 'What two words make up lighthouse? What do you think a lighthouse is?'",
+      "lookFor": "light and house; a building or tower with a light, for example one that shines for ships.",
+      "ifNotYet": "Play Compound match for a few days. For each word, your child says 'A ___ for ___' or 'A ___ that ___' out loud.",
+      "standards": ["L.2.4.d"],
+      "milestone": "Secure: splits the word and predicts a sensible meaning, with no hint."
+    },
+    {
+      "id": "g2-l02-l04-c2",
+      "prompt": "Say: 'Join two words to make a word that means a brush for your hair. Now a word for a print a foot leaves.'",
+      "lookFor": "hairbrush; footprint.",
+      "ifNotYet": "Lay out cards for both parts (hair, brush, foot, print, tooth, rain, coat) and build one compound a day from a meaning you say.",
+      "standards": ["L.2.4.d"],
+      "milestone": "Secure: both compound words built with no hint."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g2-l02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Compound words",
+        "instructions_parent": "Read each question aloud, or let your child read it. Your child writes or circles each answer, using the frame \"A ___ for ___\" to explain a compound word.",
+        "items": [
+          {"type": "problem", "text": "Ravi built a doghouse for his new puppy. What two words make up **doghouse**? What is a doghouse?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What two words make up **rainbow**? ______ and ______", "answer": "none"},
+          {"type": "problem", "text": "On a cold night, Ingrid's family sat by the fireplace. What is a **fireplace**?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Join two words to make a word that means a ball made of snow: ____________", "answer": "none"},
+          {"type": "problem", "text": "What is a **bedroom**?", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Which is a kind of boat?", "choices": ["a sailboat", "a boathouse"]},
+          {"type": "problem", "text": "Olu put on his sunglasses at the beach. What are **sunglasses** for?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What do you think a **goldfish** is? Is it really made of gold?", "answer": "lines", "lines": 1},
+          {"type": "choice", "text": "Which word is not a compound word? Circle it.", "choices": ["cupcake", "playground", "happy", "sidewalk"]},
+          {"type": "problem", "text": "Make up a compound word of your own and tell what it would mean.", "answer": "lines", "lines": 1}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A compound word is two small words joined together. A birdhouse is a house for birds.", "show": {"text": "bird + house = birdhouse"}},
+      {
+        "type": "choose",
+        "say": "What is a bookshelf?",
+        "options": [{"text": "a book about shelves"}, {"text": "a shelf for books"}, {"text": "a shelf made of books"}],
+        "answer": 1,
+        "hints": ["What are the two small words in bookshelf?", "The second word names the thing. Is a bookshelf a kind of book or a kind of shelf?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which two words make lighthouse?",
+        "options": [{"text": "lig + hthouse"}, {"text": "lighth + ouse"}, {"text": "light + house"}],
+        "answer": 2,
+        "hints": ["Look for two real words.", "Which choice splits it into two words you can read?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which compound word means a brush for your teeth?",
+        "options": [{"text": "toothbrush"}, {"text": "hairbrush"}, {"text": "toothpaste"}],
+        "answer": 0,
+        "hints": ["You need the words tooth and brush.", "Which word has both tooth and brush in it?"]
+      },
+      {
+        "type": "choose",
+        "say": "Jo wrote spelling words in a notebook. What is a notebook?",
+        "options": [{"text": "a book with music notes"}, {"text": "a book for writing notes in"}, {"text": "a note that says book"}],
+        "answer": 1,
+        "hints": ["The second word names the thing. A notebook is a kind of...", "What did Jo do with the notebook?"]
+      },
+      {
+        "type": "order",
+        "say": "Put the two words in order to make sunflower.",
+        "items": [{"text": "sun"}, {"text": "flower"}],
+        "hints": ["Say sunflower slowly. What do you hear first?", "Sun comes first, then flower."]
+      },
+      {
+        "type": "choose",
+        "say": "We saw footprints in the wet sand. What are footprints?",
+        "options": [{"text": "marks that feet leave"}, {"text": "shoes for the beach"}, {"text": "pictures of toes"}],
+        "answer": 0,
+        "hints": ["What are the two small words in footprints?", "What do your feet leave behind when you walk on wet sand?"]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is a compound word?",
+        "options": [{"text": "raincoat"}, {"text": "rainy"}, {"text": "running"}],
+        "answer": 0,
+        "hints": ["Which word is two whole words joined together?", "Can you find rain and coat inside one of the words?"]
+      },
+      {"type": "done", "say": "You put words together and took them apart like a builder!", "offscreen": "Compound word hunt: look around the house for things with compound names, such as a toothbrush, a bedroom, a doorbell or a cupcake."}
+    ]
+  }
+}

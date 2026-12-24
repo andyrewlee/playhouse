@@ -1,0 +1,150 @@
+{
+  "id": "g5-m02-l05",
+  "order": 5,
+  "title": "Comparing decimals to thousandths",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.NBT.A.3.b", "MP3"],
+  "objective": "Your child compares two decimals to thousandths by lining up the decimal points and comparing the digits place by place from the left, and records the result with >, = or <. They learn that the number with more digits is not always greater (0.45 > 0.405), and that zeros at the end don't change a decimal's value (0.6 = 0.600).",
+  "objectiveChild": "I can compare decimals to thousandths using place value and write the result with >, = or <.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A ruler with millimeters",
+    "Five small things to measure, such as a key, a crayon, a spoon, a pencil and a fork",
+    "Sticky notes",
+    "Index cards with >, = and <",
+    "A deck of playing cards with the face cards removed",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "greater than (>)", "meaning": "Worth more. 0.5 > 0.45 means 0.5 is greater than 0.45. The open side faces the greater number."},
+    {"word": "less than (<)", "meaning": "Worth less. 0.405 < 0.45 means 0.405 is less than 0.45."},
+    {"word": "equal (=)", "meaning": "Worth exactly the same. 0.6 = 0.600."},
+    {"word": "line up", "meaning": "Write numbers one above the other so the decimal points and the places are in the same columns."}
+  ],
+  "prerequisites": ["g5-m02-l04"],
+  "checks": [
+    {
+      "id": "g5-m02-l05-c1",
+      "prompt": "Write 4.307 and 4.37. Say: 'Compare these with >, = or <. Explain how you know.'",
+      "lookFor": "4.307 < 4.37. Both have 4 ones and 3 tenths. In the hundredths, 4.307 has 0 and 4.37 has 7, so 4.37 is greater. Your child does not say 4.307 is greater because 307 is more than 37.",
+      "ifNotYet": "Write the two numbers one above the other with the decimal points lined up, and add a 0 to make 4.370. Compare one place at a time from the left, saying each digit's value. Do one pair a day for a week, then ask again.",
+      "standards": ["5.NBT.A.3.b"],
+      "milestone": "Right sign with a place value reason."
+    },
+    {
+      "id": "g5-m02-l05-c2",
+      "prompt": "Say: 'Put 0.5, 0.505, 0.45 and 0.55 in order from least to greatest.'",
+      "lookFor": "0.45, 0.5, 0.505, 0.55. Your child may write each with three digits (0.450, 0.500, 0.505, 0.550) to compare.",
+      "ifNotYet": "Write each number with three digits after the point, one above the other. Compare the tenths first, then the hundredths. Practice ordering four decimals a day for a week, then ask again.",
+      "standards": ["5.NBT.A.3.b"],
+      "milestone": "All four in order without help."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m02-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Comparing decimals to thousandths",
+        "instructions_parent": "For problems 1 to 7 your child writes >, = or < in each box. Then they order, find a number between, and explain Aroha's mistake on the lines.",
+        "items": [
+          {"type": "equation", "expression": "0.8 ___ 0.79", "text": "Two scarves are 0.8 m and 0.79 m long."},
+          {"type": "equation", "expression": "1.25 ___ 1.250"},
+          {"type": "equation", "expression": "0.304 ___ 0.34"},
+          {"type": "equation", "expression": "6.019 ___ 6.091"},
+          {"type": "equation", "expression": "12.5 ___ 12.499", "text": "Two race times, in seconds."},
+          {"type": "equation", "expression": "0.009 ___ 0.01"},
+          {"type": "equation", "expression": "7.06 ___ 7.006"},
+          {"type": "problem", "text": "Four bags of flour weigh 3.4, 3.04, 3.404 and 3.044 pounds. Put the weights in order from least to greatest.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Ngozi hiked between 2.15 and 2.16 kilometers. Write a decimal that could be the distance.", "answer": "box"},
+          {"type": "problem", "text": "Aroha says 0.125 > 0.2 because 125 is more than 2. Is Aroha right? Explain.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "To compare 0.45 and 0.405, line up the decimal points and start on the left. Both have 4 tenths. 0.45 has 5 hundredths and 0.405 has 0 hundredths, so 0.45 > 0.405.",
+        "show": [{"text": "0.45"}, {"text": ">"}, {"text": "0.405"}]
+      },
+      {
+        "type": "choose",
+        "say": "Which sign makes this true? 3.271 _ 3.217",
+        "options": [{"text": "<"}, {"text": ">"}, {"text": "="}],
+        "answer": 1,
+        "hints": [
+          "Line up the places. Which is the first place where the digits are different?",
+          "Compare the hundredths. Which number has more hundredths?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sign makes this true? 0.6 _ 0.600",
+        "options": [{"text": "="}, {"text": ">"}, {"text": "<"}],
+        "answer": 0,
+        "hints": [
+          "How many tenths does each number have?",
+          "Do zeros in the hundredths and thousandths places add anything?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number is the greatest?",
+        "options": [{"numeral": "0.39"}, {"numeral": "0.389"}, {"numeral": "0.4"}],
+        "answer": 2,
+        "hints": [
+          "Compare the tenths first. How many tenths does each number have?",
+          "Write each one with three digits after the decimal point, then compare."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Pick the true sentence.",
+        "options": [{"text": "5.08 > 5.1"}, {"text": "5.08 < 5.1"}, {"text": "5.08 = 5.1"}],
+        "answer": 1,
+        "hints": [
+          "Both have 5 ones. How many tenths does each have?",
+          "Write 5.1 as 5.10. Now compare the two numbers place by place."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these in order from least to greatest.",
+        "items": [{"numeral": "0.07"}, {"numeral": "0.071"}, {"numeral": "0.7"}, {"numeral": "0.701"}],
+        "hints": [
+          "Which numbers have no tenths at all?",
+          "Write every number with three digits after the decimal point, then compare."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Kai says 2.09 > 2.1 because 9 is more than 1. Is Kai right?",
+        "options": [{"text": "Yes"}, {"text": "No, they are equal"}, {"text": "No, 2.09 < 2.1"}],
+        "answer": 2,
+        "hints": [
+          "Is the 9 in 2.09 nine tenths or nine hundredths?",
+          "Compare the tenths first. Which number has more tenths?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Lina ran a race in 14.53 seconds. Max ran it in 14.508 seconds. Who was faster?",
+        "options": [{"text": "Max"}, {"text": "Lina"}, {"text": "They tied"}],
+        "answer": 0,
+        "hints": [
+          "A faster runner takes less time. Which time is less?",
+          "Both times have 14 seconds and 5 tenths. Compare the hundredths."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You compared decimals place by place and wrote the result with >, = or <.",
+        "offscreen": "Compare two prices or two weights on food labels at home. Write a sentence with > or < about them."
+      }
+    ]
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "id": "g3-m05-l04",
+  "order": 4,
+  "title": "Subtract fluently within 1,000",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.NBT.A.2"],
+  "objective": "Your child subtracts three-digit numbers within 1,000 accurately and with growing speed, using the column method based on place value. At each place they ask 'Is there enough?', break a ten or a hundred apart when there isn't, and subtract across zeros, as in 503 - 268 and 1,000 - 365. They check each answer by adding.",
+  "objectiveChild": "I can subtract three-digit numbers, even across zeros, and check by adding.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "Grid paper",
+    "Scissors",
+    "A sheet of paper for the place-value columns",
+    "A stuffed animal",
+    "Sticky notes",
+    "Two dice",
+    "A few household things to price",
+    "A pencil and paper"
+  ],
+  "vocabulary": [
+    {
+      "word": "difference",
+      "meaning": "The answer when you subtract. It tells how much is left, or how far apart two numbers are."
+    },
+    {
+      "word": "decompose",
+      "meaning": "To break a bigger piece into smaller ones worth the same, like 1 hundred into 10 tens."
+    },
+    {
+      "word": "check",
+      "meaning": "To test an answer another way. Add the difference to the number you took away to get back the first number."
+    }
+  ],
+  "prerequisites": ["g3-m05-l03", "g2-m05-l04"],
+  "checks": [
+    {
+      "id": "g3-m05-l04-c1",
+      "prompt": "Write 742 - 386 in columns. Say: 'Solve this the written way, then check by adding.'",
+      "lookFor": "356, breaking a ten (12 - 6) and a hundred (13 - 8), then the check 356 + 386 = 742.",
+      "ifNotYet": "Build 742 with pieces and take away 386, saying 'Is there enough?' at each place. Write each break as you make it. Do one a day for a week.",
+      "standards": ["3.NBT.A.2"],
+      "milestone": "All checks right on one day, each checked by adding."
+    },
+    {
+      "id": "g3-m05-l04-c2",
+      "prompt": "Write 604 - 278. Say: 'There are no tens in 604. Show me how you get enough ones.'",
+      "lookFor": "326. Your child breaks 1 hundred into 10 tens, then 1 ten into 10 ones, making 5 hundreds, 9 tens and 14 ones, and subtracts each place.",
+      "ifNotYet": "Build 604 with pieces. Trade a hundred square for 10 tens strips, then a tens strip for 10 ones, and count what you have before subtracting. Repeat with 503, 702 and 801.",
+      "standards": ["3.NBT.A.2"],
+      "milestone": "All checks right on one day, each checked by adding."
+    },
+    {
+      "id": "g3-m05-l04-c3",
+      "prompt": "Say: 'Teddy says 531 - 249 = 318. Is Teddy right? What did Teddy do?'",
+      "lookFor": "No, it is 282. Teddy took the smaller digit from the bigger one in each place (9 - 1, 4 - 3) instead of breaking a ten and a hundred. Adding 318 + 249 doesn't give 531, which shows it is wrong.",
+      "ifNotYet": "Play Is There Enough? (in this lesson's hands-on activities) for a week, saying the question out loud at each place.",
+      "standards": ["3.NBT.A.2"],
+      "milestone": "All checks right on one day, each checked by adding."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m05-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Subtract fluently within 1,000",
+        "instructions_parent": "Your child subtracts in columns under each line, then checks at least four answers by adding (in the margin is fine). Read problems 7 to 10 aloud if that helps.",
+        "items": [
+          {"type": "vertical", "numbers": ["586", "243"], "op": "−"},
+          {"type": "vertical", "numbers": ["472", "158"], "op": "−"},
+          {"type": "vertical", "numbers": ["635", "291"], "op": "−"},
+          {"type": "vertical", "numbers": ["823", "467"], "op": "−"},
+          {"type": "vertical", "numbers": ["700", "254"], "op": "−"},
+          {"type": "vertical", "numbers": ["605", "138"], "op": "−"},
+          {"type": "problem", "text": "A box holds 1,000 craft sticks. Nkechi's class used 482 of them. How many are left?", "answer": "box", "work": 0.9},
+          {"type": "problem", "text": "A farm stand had 910 ears of corn. By Sunday night, 76 were left. How many were sold?", "answer": "box", "work": 0.9},
+          {"type": "problem", "text": "Tavita's school has 512 children. 278 of them are at recess. How many are not at recess?", "answer": "box", "work": 0.9},
+          {"type": "problem", "text": "Teddy had 503 stickers and gave 167 to a friend. Teddy says 464 are left. Is Teddy right? Fix it and check by adding.", "answer": "lines", "lines": 2, "work": 0.8}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Before you take away in each place, ask: is there enough? If not, break a ten or a hundred apart.",
+        "show": [{"text": "724 - 358"}, {"text": "Is there enough?"}]
+      },
+      {
+        "type": "equation",
+        "say": "What is 645 take away 283?",
+        "a": 645,
+        "b": 283,
+        "op": "-",
+        "options": [342, 362, 442],
+        "answer": 362,
+        "hints": [
+          "Ones: 5 take away 3. Then tens: 4 tens take away 8 tens. Is there enough?",
+          "Break 1 hundred into 10 tens. Now there are 14 tens. Take away 8 tens."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 724 take away 358?",
+        "a": 724,
+        "b": 358,
+        "op": "-",
+        "options": [366, 434, 476],
+        "answer": 366,
+        "hints": [
+          "Ones: 4 take away 8. Is there enough? Break a ten into 10 ones.",
+          "Now the tens: only 1 ten is left, and you need to take 5. Break a hundred into 10 tens."
+        ],
+        "praise": "You broke a ten and a hundred. Two breaks!"
+      },
+      {
+        "type": "choose",
+        "say": "In 503 - 268 you need more ones, but there are no tens. What do you do?",
+        "options": [
+          {"text": "Break a hundred into 10 tens, then a ten into 10 ones"},
+          {"text": "Take 3 away from 8 instead"},
+          {"text": "Write 0 and go on"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Where can you get more pieces? Which place has some?",
+          "The hundreds have some. A hundred can become 10 tens, and a ten can become 10 ones."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 503 take away 268?",
+        "a": 503,
+        "b": 268,
+        "op": "-",
+        "options": [235, 245, 365],
+        "answer": 235,
+        "hints": [
+          "Break 1 hundred into 10 tens, then 1 ten into 10 ones. Now you have 4 hundreds, 9 tens and 13 ones.",
+          "13 ones take away 8. 9 tens take away 6. 4 hundreds take away 2."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 800 take away 347?",
+        "a": 800,
+        "b": 347,
+        "op": "-",
+        "options": [453, 547, 553],
+        "answer": 453,
+        "hints": [
+          "800 has no tens and no ones. Break a hundred into 10 tens, then a ten into 10 ones.",
+          "Now there are 7 hundreds, 9 tens and 10 ones. Take away 3 hundreds, 4 tens and 7 ones."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Jo found 912 - 487 = 425. Which adding fact checks it?",
+        "options": [{"text": "425 + 487"}, {"text": "425 + 912"}, {"text": "912 + 487"}],
+        "answer": 0,
+        "hints": [
+          "The part left and the part taken away make the whole again. Which number is the whole?",
+          "Add the two parts, the difference and the number taken away. Do they make 912?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 1000 take away 365?",
+        "a": 1000,
+        "b": 365,
+        "op": "-",
+        "options": [635, 645, 735],
+        "answer": 635,
+        "hints": [
+          "1,000 is 10 hundreds. Break one hundred into 9 tens and 10 ones. How many hundreds are left?",
+          "Now take away: 10 ones take away 5, 9 tens take away 6, 9 hundreds take away 3."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You asked 'Is there enough?' and broke tens and hundreds apart.",
+        "offscreen": "Ask your grown-up for a subtraction with a 0 in it, solve it, and check it by adding."
+      }
+    ]
+  }
+}

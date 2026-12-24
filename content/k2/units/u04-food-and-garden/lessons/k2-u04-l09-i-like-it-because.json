@@ -1,0 +1,125 @@
+{
+  "id": "k2-u04-l09",
+  "order": 9,
+  "title": "I Like It Because: My Favorite Food",
+  "strand": "literacy",
+  "domain": "writing",
+  "standards": ["W.K.1"],
+  "skills": ["wr-opinion", "wr-dictate", "wr-marks-with-meaning"],
+  "foundations": ["ELOF P-LIT 6", "ELOF P-LC 5", "CA PLF Writing 1.2"],
+  "objective": "I can draw something I like and tell why I like it.",
+  "objectiveChild": "I can draw something I like and tell why I like it.",
+  "durationMin": 18,
+  "sessions": 3,
+  "materials": [
+    "3 snacks to taste (for example a carrot stick, an apple slice and a few peas or crackers)",
+    "paper and crayons",
+    "a pencil for you",
+    "the book of the week",
+    "a sticky note or two"
+  ],
+  "manipulatives": ["handwriting-paper", "story-cards"],
+  "vocabulary": [
+    "opinion",
+    "favorite",
+    "because",
+    "reason",
+    "crunchy, sweet, juicy, salty, soft",
+    "judge"
+  ],
+  "review": ["k2-u04-l04", "k2-u03-l04", "k2-u01-l04"],
+  "checks": [
+    {
+      "id": "k2-u04-l09-check",
+      "prompt": "At a meal or with a book, Say: \"Which one do you like best? Why?\" Then: \"Draw it and tell me your words.\" Write what your child says.",
+      "lookFor": "Names a favorite, gives a reason with \"because\" (or a clear why), draws it, and dictates a full \"I like ___ because ___\" sentence.",
+      "ifNotYet": "Almost: Names a favorite and draws it, but needs a choice of two reasons, or gives the reason only after you start the sentence.\nNot yet: Names a favorite but gives no reason, even with two reasons to choose from.",
+      "standards": ["W.K.1"],
+      "ifEasy": "Two reasons. \"Can you tell me another reason?\" Write \"and\" between them.",
+      "milestone": "Names a favorite (a food, a book page or a toy) and gives a reason with 'because', draws it, and dictates 'I like ___ because ___' for you to write, on 2 different days with 2 different topics."
+    }
+  ],
+  "printablePdfs": ["printables/u04/k2-u04-l09.pdf"],
+  "printableSpec": {
+    "page_title": "I Like It Because",
+    "instructions_for_parent": "Read each line aloud. Your child draws the favorite food, then tells you the words. Write them on the line under the drawing, just as your child says them. On the second box, do the same for a favorite page in a book.",
+    "sections": [
+      {"type": "text", "text": "An opinion tells what I like, and why."},
+      {
+        "type": "picture_choice_row",
+        "prompt": "Rabbit likes carrots best, because they go crunch. Circle the food Rabbit likes best.",
+        "pictures": ["apple", "carrot", "cheese"],
+        "answer": ["carrot"]
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Draw the food you like best. I like ... because ...",
+        "lines": 1
+      },
+      {
+        "type": "draw_box",
+        "prompt": "Draw your favorite page in a book. My favorite page is ... because ...",
+        "lines": 1
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Today we tell what we like, and why. That's an opinion.",
+        "show": {"picture": "apple"}
+      },
+      {
+        "type": "story",
+        "say": "",
+        "pages": [
+          {"say": "Rabbit and Goat had a snack in the garden.", "picture": "rabbit"},
+          {"say": "They tried a carrot. Crunch, crunch!", "picture": "carrot"},
+          {"say": "They tried an apple. Sweet and juicy!", "picture": "apple"},
+          {"say": "They tried some cheese. Soft and yummy!", "picture": "cheese"},
+          {"say": "Rabbit said, I like carrots best, because they go crunch!", "picture": "carrot"},
+          {"say": "Goat said, I like the apple best, because it is sweet!", "picture": "goat"}
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which snack did Rabbit like best?",
+        "hints": ["Rabbit liked the crunchy one. Which snack goes crunch?"],
+        "options": [{"picture": "carrot"}, {"picture": "cheese"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "Which snack did Goat like best?",
+        "hints": ["Goat liked the sweet one. Which snack is sweet?"],
+        "options": [{"picture": "cheese"}, {"picture": "apple"}, {"picture": "carrot"}],
+        "answer": 1
+      },
+      {
+        "type": "sort",
+        "say": "Give each friend the snack they like best.",
+        "bins": [{"picture": "rabbit"}, {"picture": "goat"}],
+        "items": [{"picture": "carrot", "bin": 0}, {"picture": "apple", "bin": 1}]
+      },
+      {
+        "type": "listen",
+        "say": "Because tells why. Say it with me: I like carrots because they go crunch.",
+        "word": "I like carrots because they go crunch"
+      },
+      {
+        "type": "choose",
+        "say": "Listen. I like the sun because it is warm. What does this person like?",
+        "options": [{"picture": "sun"}, {"picture": "snowman"}],
+        "answer": 0
+      },
+      {
+        "type": "say-aloud",
+        "say": "Now you! What food do you like best? Tell your grown-up why.",
+        "parentCard": "Listen for a food and a reason. Write their words: I like ___ because ___."
+      },
+      {"type": "done", "say": "You told what you like and why. That's an opinion!"}
+    ]
+  }
+}

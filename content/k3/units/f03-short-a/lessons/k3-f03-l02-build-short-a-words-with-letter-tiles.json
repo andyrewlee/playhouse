@@ -1,0 +1,330 @@
+{
+  "id": "k3-f03-l02",
+  "order": 2,
+  "title": "Build short a words with letter tiles",
+  "strand": "literacy",
+  "domain": "Phonics and Word Reading",
+  "week": 7,
+  "standards": ["RF.K.3.a", "RF.K.3.b", "PK.CS"],
+  "objective": "Your child hears a short a word, segments it into its sounds, and picks the letter tile for each sound to build it (consonant sounds RF.K.3a, short a RF.K.3b). Then they change one tile to make a new word in a 'word chain' (sat to mat to map) and read each new word.",
+  "objectiveChild": "I can build words like cat and map with letter tiles and change one letter to make a new word.",
+  "durationMin": 15,
+  "sessions": 2,
+  "materials": [
+    "Letter tiles: a (red), m, s, t, c, p, n, f, h, r, b, g, d",
+    "Sound boxes mat (3 boxes)",
+    "Picture cards (short a)",
+    "A small tray or plate to keep the tiles in",
+    "An envelope",
+    "10 buttons or other counters",
+    "Strips of paper and a marker",
+    "A bowl",
+    "A cup to cover a word"
+  ],
+  "manipulatives": ["k3-pr-letter-tiles", "k3-pr-sound-boxes", "k3-pr-picture-cards"],
+  "vocabulary": [
+    {"word": "build", "meaning": "Put letters together to make a word."},
+    {"word": "tile", "meaning": "A little card with one letter on it."},
+    {"word": "change", "meaning": "Swap one letter for a different letter."}
+  ],
+  "checks": [
+    {
+      "id": "k3-f03-l02-c1",
+      "prompt": "'Build the word map.' (no picture)",
+      "lookFor": "m-a-p",
+      "ifNotYet": "Keep word building for 5 minutes a day this week with only 4 to 6 tiles and first-letter changes only. Go on to lesson 3 (sight words) at the same time, and recheck building before lesson 4, where your child writes these words.",
+      "standards": ["RF.K.3.a", "RF.K.3.b", "PK.CS"],
+      "milestone": "4 of 5 correct, and your child reads each word after building it."
+    },
+    {
+      "id": "k3-f03-l02-c2",
+      "prompt": "'Build the word hat.'",
+      "lookFor": "h-a-t",
+      "ifNotYet": "Keep word building for 5 minutes a day this week with only 4 to 6 tiles and first-letter changes only. Go on to lesson 3 (sight words) at the same time, and recheck building before lesson 4, where your child writes these words.",
+      "standards": ["RF.K.3.a", "RF.K.3.b", "PK.CS"],
+      "milestone": "4 of 5 correct, and your child reads each word after building it."
+    },
+    {
+      "id": "k3-f03-l02-c3",
+      "prompt": "'Build the word can.'",
+      "lookFor": "c-a-n",
+      "ifNotYet": "Keep word building for 5 minutes a day this week with only 4 to 6 tiles and first-letter changes only. Go on to lesson 3 (sight words) at the same time, and recheck building before lesson 4, where your child writes these words.",
+      "standards": ["RF.K.3.a", "RF.K.3.b", "PK.CS"],
+      "milestone": "4 of 5 correct, and your child reads each word after building it."
+    },
+    {
+      "id": "k3-f03-l02-c4",
+      "prompt": "'Build bat.'",
+      "lookFor": "b-a-t",
+      "ifNotYet": "Keep word building for 5 minutes a day this week with only 4 to 6 tiles and first-letter changes only. Go on to lesson 3 (sight words) at the same time, and recheck building before lesson 4, where your child writes these words.",
+      "standards": ["RF.K.3.a", "RF.K.3.b", "PK.CS"],
+      "milestone": "4 of 5 correct, and your child reads each word after building it."
+    },
+    {
+      "id": "k3-f03-l02-c5",
+      "prompt": "'Now change one letter to make bat say bag.'",
+      "lookFor": "Your child swaps t for g.",
+      "ifNotYet": "Keep word building for 5 minutes a day this week with only 4 to 6 tiles and first-letter changes only. Go on to lesson 3 (sight words) at the same time, and recheck building before lesson 4, where your child writes these words.",
+      "standards": ["RF.K.3.a", "RF.K.3.b", "PK.CS"],
+      "milestone": "4 of 5 correct, and your child reads each word after building it."
+    },
+    {
+      "id": "k3-f03-l02-c6",
+      "prompt": "Bonus, not counted in the mastery rule: build m, a, t and say 'Robot built map.' Which letter is wrong? What should it be?",
+      "lookFor": "t is wrong. It should be p: m, a, p.",
+      "ifNotYet": "Keep word building for 5 minutes a day this week with only 4 to 6 tiles and first-letter changes only. Go on to lesson 3 (sight words) at the same time, and recheck building before lesson 4, where your child writes these words.",
+      "standards": ["PK.CS", "RF.K.3.a"],
+      "milestone": "4 of 5 correct, and your child reads each word after building it."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/k3-f03-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Build It, Write It",
+        "instructions_parent": "Cut out the letter tiles from the tile sheet first, or let your child write. For each set of boxes, they say the picture's name, say each sound, and put (or write) one letter in each box. Then they read what they made. For the word chain (the row with arrows), they read each word in order; only one letter changes each time. For matching, they read each word and draw a line to its picture.",
+        "items": [
+          {"type": "word-boxes", "picture": "cat", "boxes": 3},
+          {"type": "word-boxes", "picture": "map", "boxes": 3},
+          {"type": "word-boxes", "picture": "fan", "boxes": 3},
+          {"type": "free-text", "text": "sat  →  mat  →  map  →  cap  →  can"},
+          {
+            "type": "match-lines",
+            "prompt": "Read the word. Draw a line to its picture.",
+            "left": ["bag", "rat", "cap"],
+            "right": ["pic:cap", "pic:bag", "pic:rat"]
+          }
+        ]
+      }
+    ],
+    "manipulatives": ["k3-pr-letter-tiles", "k3-pr-sound-boxes", "k3-pr-picture-cards"]
+  },
+  "interactive": {
+    "screens": [
+      {
+        "type": "read-word",
+        "say": "Read the word. Say each sound, then slide. Tap its picture.",
+        "word": "cat",
+        "options": [{"picture": "cat"}, {"picture": "bat"}, {"picture": "hat"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the word. Say each sound, then slide. Tap its picture.",
+        "word": "van",
+        "options": [{"picture": "fan"}, {"picture": "van"}, {"picture": "man"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Say the picture name. Drag a letter for each sound. Make the word cat.",
+        "word": "cat",
+        "letters": ["c", "a", "t", "m"],
+        "hints": [
+          "Say cat slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of cat? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word map.",
+        "word": "map",
+        "letters": ["m", "a", "p", "s"],
+        "hints": [
+          "Say map slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of map? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word fan.",
+        "word": "fan",
+        "letters": ["f", "a", "n", "t"],
+        "hints": [
+          "Say fan slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of fan? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word hat.",
+        "word": "hat",
+        "letters": ["h", "a", "t", "p", "n"],
+        "hints": [
+          "Say hat slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of hat? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word bag.",
+        "word": "bag",
+        "letters": ["b", "a", "g", "d"],
+        "hints": [
+          "Say bag slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of bag? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Make the word van.",
+        "word": "van",
+        "letters": ["v", "a", "n", "f", "m"],
+        "hints": [
+          "Say van slowly. What sound do you hear first? Find that letter.",
+          "Now what sound is in the middle of van? Which vowel makes it? Then find the last sound."
+        ]
+      },
+      {
+        "type": "show",
+        "say": "One letter is missing. Which letter goes in the blank?",
+        "show": {"picture": "rat"}
+      },
+      {
+        "type": "choose",
+        "say": "_at: Which letter makes it say rat?",
+        "options": [{"letter": "r"}, {"letter": "s"}, {"letter": "b"}],
+        "answer": 0,
+        "hints": [
+          "Say rat slowly. Which sound is missing: the first, the middle or the last?",
+          "What is the first sound in rat? Which letter makes it?"
+        ]
+      },
+      {
+        "type": "show",
+        "say": "One letter is missing. Which letter goes in the blank?",
+        "show": {"picture": "map"}
+      },
+      {
+        "type": "choose",
+        "say": "ma_: Which letter makes it say map?",
+        "options": [{"letter": "t"}, {"letter": "p"}, {"letter": "n"}],
+        "answer": 1,
+        "hints": [
+          "Say map slowly. Which sound is missing: the first, the middle or the last?",
+          "What is the last sound in map? Which letter makes it?"
+        ]
+      },
+      {
+        "type": "show",
+        "say": "One letter is missing. Which letter goes in the blank?",
+        "show": {"picture": "cap"}
+      },
+      {
+        "type": "choose",
+        "say": "c_p: Which letter makes it say cap?",
+        "options": [{"letter": "a"}, {"letter": "u"}, {"letter": "o"}],
+        "answer": 0,
+        "hints": [
+          "Say cap slowly. Which sound is missing: the first, the middle or the last?",
+          "What is the middle sound in cap? Which letter makes it?"
+        ]
+      },
+      {
+        "type": "show",
+        "say": "One letter is missing. Which letter goes in the blank?",
+        "show": {"picture": "pan"}
+      },
+      {
+        "type": "choose",
+        "say": "pa_: Which letter makes it say pan?",
+        "options": [{"letter": "t"}, {"letter": "m"}, {"letter": "n"}],
+        "answer": 2,
+        "hints": [
+          "Say pan slowly. Which sound is missing: the first, the middle or the last?",
+          "What is the last sound in pan? Which letter makes it?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "The robot built a word, but one letter is wrong. Find it and fix it. The robot wanted to build cat. Which letter is wrong?",
+        "steps": [{"letter": "c"}, {"letter": "o"}, {"letter": "t"}],
+        "wrong": 1,
+        "fix": {"letter": "a"},
+        "hints": [
+          "Say cat slowly. What sound is in the middle?",
+          "Which letter makes the middle sound in cat? Is that the one the robot used?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "The robot wanted to build map. Which letter is wrong?",
+        "steps": [{"letter": "m"}, {"letter": "a"}, {"letter": "t"}],
+        "wrong": 2,
+        "fix": {"letter": "p"},
+        "hints": [
+          "Say map slowly. What sound is at the very end?",
+          "Which letter makes the last sound in map? Is that the one the robot used?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the new word. Tap its picture.",
+        "word": "can",
+        "options": [{"picture": "can"}, {"picture": "cap"}, {"picture": "cat"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the new word. Tap its picture.",
+        "word": "cap",
+        "options": [{"picture": "map"}, {"picture": "cap"}, {"picture": "can"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Read the new word. Tap its picture.",
+        "word": "ram",
+        "options": [{"picture": "rat"}, {"picture": "ham"}, {"picture": "ram"}],
+        "answer": 2,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Quick check: read the word. Tap its picture.",
+        "word": "ham",
+        "options": [{"picture": "ham"}, {"picture": "hat"}, {"picture": "jam"}],
+        "answer": 0,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "read-word",
+        "say": "Quick check: read the word. Tap its picture.",
+        "word": "rat",
+        "options": [{"picture": "hat"}, {"picture": "rat"}, {"picture": "bat"}],
+        "answer": 1,
+        "hints": [
+          "Find the vowel in the word. What sound does it make?",
+          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You did it! Now let's play away from the screen.",
+        "offscreen": "Mystery word: Build a word secretly and cover it. Give a clue: 'It's an animal that flies at night.' Your child uncovers and reads it (bat). Then they build a mystery word for you."
+      }
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "g3-m02",
+  "number": 2,
+  "title": "What division means",
+  "theme": "Share a total into equal groups, find how many groups of a size, tell stories for a division, and find every quotient as a missing factor in a multiplication.",
+  "lessons": ["g3-m02-l01", "g3-m02-l02", "g3-m02-l03", "g3-m02-l04", "g3-m02-l05", "g3-m02-l06"],
+  "guide": [
+    { "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true },
+    "unit-overview.md",
+    "check.md"
+  ],
+  "checks": [
+    {
+      "id": "g3-m02-check-01",
+      "prompt": "Put out 24 counters and 6 bowls. Say: 'Share these equally into the 6 bowls. How many are in each bowl? Write the division.'",
+      "lookFor": "Your child deals so every bowl gets the same, finds 4 in each bowl and writes 24 ÷ 6 = 4.",
+      "ifNotYet": "Revisit g3-m02-l01. Play Deal the Deck for a week, a few minutes most days, then ask this item again on a new day.",
+      "standards": ["3.OA.A.2"],
+      "lessons": ["g3-m02-l01"]
+    },
+    {
+      "id": "g3-m02-check-02",
+      "prompt": "Write 32 ÷ 8 = ?. Say: 'Write a multiplication with a missing factor that asks the same question. What is the answer?'",
+      "lookFor": "8 × ? = 32 (or ? × 8 = 32), and 32 ÷ 8 = 4 because 8 × 4 = 32.",
+      "ifNotYet": "Revisit g3-m02-l04. Play Hidden Rows for a week, writing the division and the multiplication under every array, then ask again on a new day.",
+      "standards": ["3.OA.B.6"],
+      "lessons": ["g3-m02-l04"]
+    },
+    {
+      "id": "g3-m02-check-03",
+      "prompt": "Say: '35 eggs are packed in boxes of 5. How many boxes? Write the division and tell me what each number means.'",
+      "lookFor": "35 ÷ 5 = 7: 35 is all the eggs, 5 is how many go in a box, 7 is the number of boxes.",
+      "ifNotYet": "Revisit g3-m02-l02. Play Pack the Boxes for a week, saying what the answer counts each time, then ask again.",
+      "standards": ["3.OA.A.2"],
+      "lessons": ["g3-m02-l02"]
+    },
+    {
+      "id": "g3-m02-check-04",
+      "prompt": "Write 6, 9 and 54 on a triangle card. Say: 'Write all four facts in this family.'",
+      "lookFor": "6 × 9 = 54, 9 × 6 = 54, 54 ÷ 6 = 9 and 54 ÷ 9 = 6.",
+      "ifNotYet": "Revisit g3-m02-l05. Play Triangle Cover-Up for a week with a few new triangles each day, then ask again on a new day.",
+      "standards": ["3.OA.B.6"],
+      "lessons": ["g3-m02-l05"]
+    },
+    {
+      "id": "g3-m02-check-05",
+      "prompt": "Write 21 ÷ 7 = 3. Say: 'Tell me a sharing story and a grouping story for this division. What does the 3 mean in each?'",
+      "lookFor": "A sharing story (21 things shared among 7, 3 each) and a grouping story (21 things in groups of 7, making 3 groups), with the 3 named correctly in each.",
+      "ifNotYet": "Revisit g3-m02-l03. Play Story Swap for a week, acting each story out with counters, then ask again.",
+      "standards": ["3.OA.A.2"],
+      "lessons": ["g3-m02-l03"]
+    },
+    {
+      "id": "g3-m02-check-06",
+      "prompt": "Say: 'Tom says 56 ÷ 7 = 9. Check it with multiplication. Is Tom right? If not, fix it.'",
+      "lookFor": "No: 7 × 9 = 63, not 56. Because 7 × 8 = 56, 56 ÷ 7 = 8.",
+      "ifNotYet": "Revisit g3-m02-l05 and g3-m02-l04. Each day for a week, check two divisions by multiplying, one of them wrong on purpose, then ask again.",
+      "standards": ["3.OA.B.6"],
+      "lessons": ["g3-m02-l05", "g3-m02-l04"]
+    },
+    {
+      "id": "g3-m02-check-m1",
+      "prompt": "Say: '40 children make teams of 8. How many teams? Is this a sharing story or a grouping story? Which times fact did you use?'",
+      "lookFor": "40 ÷ 8 = 5 teams. It is a grouping story because it gives the size of each team. The times fact is 8 × 5 = 40.",
+      "ifNotYet": "Revisit g3-m02-l03 and g3-m02-l04. Act out one grouping story a day with counters in cups, then write the missing factor sentence under it. Try the item again in a week.",
+      "standards": ["3.OA.A.2", "3.OA.B.6"],
+      "lessons": ["g3-m02-l03", "g3-m02-l04"]
+    },
+    {
+      "id": "g3-m02-check-m2",
+      "prompt": "Write 63 ÷ 9 = ?. Say: 'Write a story for this division, solve it and check your answer by multiplying.'",
+      "lookFor": "A story with 63 things in 9 equal groups or in groups of 9, the answer 7 named in a sentence, and the check 9 × 7 = 63.",
+      "ifNotYet": "Revisit g3-m02-l06 and g3-m02-l05. Write one story a day for a week with a story frame, solving it with a fact triangle. Try the item again in a week.",
+      "standards": ["3.OA.A.2", "3.OA.B.6"],
+      "lessons": ["g3-m02-l06", "g3-m02-l05"]
+    }
+  ]
+}

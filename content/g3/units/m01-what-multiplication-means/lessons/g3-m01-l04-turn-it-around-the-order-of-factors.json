@@ -1,0 +1,147 @@
+{
+  "id": "g3-m01-l04",
+  "order": 4,
+  "title": "Turn it around: the order of factors",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["3.OA.B.5", "MP3"],
+  "objective": "Your child discovers that the order of the factors doesn't change the product: turning an array of 3 rows of 6 on its side makes 6 rows of 3, still 18. They use this as a strategy, so knowing 2 × 9 = 18 means they also know 9 × 2 = 18, and they choose the order that is easier to skip count. The formal name, the commutative property, is not needed.",
+  "objectiveChild": "I can turn a times fact around to make it easier, because 3 × 6 and 6 × 3 have the same product.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "10 paper cups",
+    "About 50 dried beans",
+    "Grid paper, or paper with a grid of squares drawn on it",
+    "Scissors",
+    "30 index cards",
+    "A marker",
+    "Crayons",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "turn-around fact", "meaning": "The same two factors in the other order, like 3 × 6 and 6 × 3."},
+    {"word": "strategy", "meaning": "A smart way to work something out without counting by ones."},
+    {"word": "same product", "meaning": "The same answer when you multiply."}
+  ],
+  "prerequisites": ["g3-m01-l02", "g3-m01-l03"],
+  "checks": [
+    {
+      "id": "g3-m01-l04-c1",
+      "prompt": "Say: '4 × 7 is 28. What is 7 × 4? How do you know without counting?'",
+      "lookFor": "28, with a reason such as 'It's the same array turned on its side' or 'You can swap the factors and the product stays the same.'",
+      "ifNotYet": "Build 4 rows of 7 on grid paper, cut it out and turn it. 'How many rows now? How many in each? Did any squares go away?' Do one cut-and-turn array a day for a week, then ask again.",
+      "standards": ["3.OA.B.5"],
+      "milestone": "2 of 2 checks right on one day."
+    },
+    {
+      "id": "g3-m01-l04-c2",
+      "prompt": "Say: 'What is 9 × 2? Tell me the quickest way you can find it.'",
+      "lookFor": "18, by turning it into 2 × 9 (9, 18) or doubling 9, instead of counting by 2s nine times.",
+      "ifNotYet": "Ask 'Would you rather count by 2s nine times or by 9s two times?' Try both and compare. Practice with 8 × 2, 7 × 5 and 6 × 10 for a week.",
+      "standards": ["3.OA.B.5"],
+      "milestone": "2 of 2 checks right on one day."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g3-m01-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Turn it around: the order of factors",
+        "instructions_parent": "Your child fills in each blank and writes short answers on the lines. Read the problems aloud if that helps, and let them draw arrays in the box for problem 6.",
+        "items": [
+          {"type": "equation", "expression": "5 × 3 = ___", "text": "3 × 5 = 15. What is 5 × 3?"},
+          {"type": "equation", "expression": "___ × ___ = ___", "text": "Write the turn-around fact for 2 × 7 = 14."},
+          {"type": "equation", "expression": "8 × 2 = ___", "text": "Ingrid buys 8 packs of gum with 2 pieces in each pack. How many pieces? Turn it around if it helps."},
+          {"type": "equation", "expression": "4 × 6 = ___", "text": "6 × 4 = 24. What is 4 × 6?"},
+          {"type": "problem", "text": "Rafael has 9 dimes. Each dime is worth 10 cents. How many cents? Which order did you count by?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Draw an array for 2 × 5. Draw its turn-around. What is the product of each?", "answer": "space", "space": 1.5},
+          {"type": "problem", "text": "Is 4 × 9 equal to 9 × 4? How do you know?", "answer": "lines", "lines": 1},
+          {"type": "equation", "expression": "7 × 3 = 3 × ___", "text": "Fill in the blank."},
+          {"type": "problem", "text": "Rafael's family buys 3 bags of oranges with 8 oranges in each bag. Would you count by 8s or by 3s? Find the total.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "8 × 6 = 48. Write the turn-around fact and tell a story for each.", "answer": "lines", "lines": 3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "Turn an array on its side and the product stays the same. 3 × 6 and 6 × 3 are both 18.", "show": [{"text": "3 × 6 = 18"}, {"text": "6 × 3 = 18"}]},
+      {
+        "type": "equation",
+        "say": "4 × 7 = 28. So what is 7 × 4?",
+        "a": 7,
+        "b": 4,
+        "op": "×",
+        "options": [11, 28, 47],
+        "answer": 28,
+        "hints": [
+          "If you turn an array of 4 rows of 7 on its side, do any squares go away?",
+          "Turning the array swaps the factors. Does the product change?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which fact has the same product as 5 × 8?",
+        "options": [{"text": "5 + 8"}, {"text": "8 × 8"}, {"text": "8 × 5"}],
+        "answer": 2,
+        "hints": [
+          "Which card uses the same two factors with a times sign?",
+          "A turn-around fact keeps both factors and swaps their order. Which one does that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "2 × 9 = 18. Which other fact do you know now?",
+        "options": [{"text": "9 × 2 = 18"}, {"text": "9 × 9 = 18"}, {"text": "2 × 18 = 9"}],
+        "answer": 0,
+        "hints": [
+          "Which card swaps the 2 and the 9 and keeps the product?",
+          "2 rows of 9 turned on its side is 9 rows of 2. Which card shows that?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 9 × 5? Turn it around if counting by 9s is hard.",
+        "a": 9,
+        "b": 5,
+        "op": "×",
+        "options": [14, 40, 45],
+        "answer": 45,
+        "hints": [
+          "Turn it around to 5 × 9, or count by 5s. Which is easier for you?",
+          "Count by 5s, once for each of the 9 groups."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ana finds 7 × 2 by counting 2s seven times. Leo counts 7s two times. Who gets the right product?",
+        "options": [{"text": "Only Ana"}, {"text": "Only Leo"}, {"text": "Both of them"}],
+        "answer": 2,
+        "hints": [
+          "Ana uses 7 groups of 2. Leo uses 2 groups of 7. Do those arrays have the same number of squares?",
+          "Turning an array doesn't change the product. So what about their answers?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 6 × 8? Think 8 × 6 if that helps.",
+        "a": 6,
+        "b": 8,
+        "op": "×",
+        "options": [14, 42, 48],
+        "answer": 48,
+        "hints": [
+          "Count by 8s six times, or by 6s eight times. Which do you know better?",
+          "5 groups of 8 is 40. How much is one more group of 8?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You turned facts around and the product stayed the same. Now every fact you know counts twice.",
+        "offscreen": "Tell your grown-up a fact you know, like 2 × 7, and then its turn-around fact."
+      }
+    ]
+  }
+}

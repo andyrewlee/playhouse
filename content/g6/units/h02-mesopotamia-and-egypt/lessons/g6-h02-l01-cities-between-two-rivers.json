@@ -1,0 +1,139 @@
+{
+  "id": "g6-h02-l01",
+  "order": 1,
+  "title": "Cities between two rivers",
+  "strand": "history",
+  "domain": "Geography",
+  "standards": ["D2.Geo.5.6-8", "D2.His.14.6-8"],
+  "objective": "Your child models how one canal links two villages, explains several causes and effects of the first cities in Sumer, and compares the land and ways of life of Uruk with other places.",
+  "objectiveChild": "I can give more than one reason why cities grew in Sumer, and say what cities led to.",
+  "durationMin": 45,
+  "sessions": 3,
+  "materials": [
+    "Kitchen foil",
+    "Two equal cups, two taller glasses or some books, and a bowl",
+    "A measuring cup, water and a towel",
+    "A sharp pencil and a little modeling clay",
+    "Paper and two colored pencils",
+    "40 dry beans and a die"
+  ],
+  "vocabulary": [
+    { "word": "Mesopotamia", "meaning": "The land between the Tigris and Euphrates rivers, mostly in today's Iraq." },
+    { "word": "silt", "meaning": "Fine, rich soil that a river carries and leaves behind." },
+    { "word": "city-state", "meaning": "A city with its own ruler that also controls the farmland around it." },
+    { "word": "scribe", "meaning": "A person whose job was to write and keep records." },
+    { "word": "civilization", "meaning": "A society with cities, government, special jobs, shared beliefs and, usually, writing." }
+  ],
+  "prerequisites": ["g6-h01-l04"],
+  "checks": [
+    {
+      "id": "g6-h02-l01-c1",
+      "prompt": "Say: 'Take Uruk and one other place you know well. Tell me one way they are alike and one way they differ in the land, and the same for how people live.'",
+      "lookFor": "Compares both the land (water, soil, stone, climate) and the way of life (jobs, beliefs, buildings, rules), with something true on each side.",
+      "ifNotYet": "Fold a page in four: land alike, land different, life alike, life different. Fill one box a day with a picture or a sentence.",
+      "standards": ["D2.Geo.5.6-8"],
+      "milestone": "Compares two places by their land and their way of life."
+    },
+    {
+      "id": "g6-h02-l01-c2",
+      "prompt": "Say: 'Why did cities grow in Sumer, and what happened because they did? I want at least two causes and two effects.'",
+      "lookFor": "Two real causes, such as rich silt, irrigation, extra grain or trade, and two effects, such as special jobs, writing, rulers or wars over fields.",
+      "ifNotYet": "Go back to the web. Point to one arrow at a time and have your child say the whole sentence with 'because' or 'as a result'.",
+      "standards": ["D2.His.14.6-8"],
+      "milestone": "Gives several causes and several effects of one development."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-h02-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Cities between two rivers",
+        "instructions_parent": "Put the notes and passage away first. In 6 and 8 there are many good answers. Look for a reason that uses the facts given.",
+        "items": [
+          { "type": "problem", "text": "What does the name Mesopotamia mean, and which two rivers does it refer to?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Name two things southern Mesopotamia lacked and one important thing it had.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Why did irrigation make people work together? Give two jobs that no family could do alone.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Give two causes and two effects of the growth of cities in Sumer.", "answer": "none", "visual": { "kind": "table", "rows": [["Causes", "Effects"], ["1.", "1."], ["2.", "2."]] } },
+          { "type": "problem", "text": "Why should we be careful with the story of the war between Lagash and Umma?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "The people of Saltmarsh Island live where it rains a lot. They fish, build with timber and have no canals. Each village has its own chief, and they meet once a year at a shrine. Compare Saltmarsh with Uruk: one likeness and two differences, at least one about the land.", "answer": "lines", "lines": 4 },
+          { "type": "problem", "text": "Draw a diagram with a river, a canal, two villages and arrows for the water. Mark the place where a quarrel is most likely, and say why there.", "answer": "space", "space": 2.4 },
+          { "type": "problem", "text": "Priya says, \"They had writing, so they were civilized and better than people without it.\" What would you answer?", "answer": "lines", "lines": 3 }
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 6,
+    "screens": [
+      { "type": "show", "say": "Some of the first cities grew in a hot, dry land with no stone and no metal. Why there?", "show": [{ "text": "river" }, { "text": "silt" }, { "text": "barley" }] },
+      {
+        "type": "choose",
+        "say": "What made southern Mesopotamia good for farming, once people brought water to it?",
+        "options": [
+          { "text": "Steady rain all summer" },
+          { "text": "Deep, rich silt left by the rivers" },
+          { "text": "Thick forests to shade the crops" }
+        ],
+        "answer": 1,
+        "hints": ["What does a flooding river leave behind?", "It hardly rained and there were few trees, so look for something in the soil."]
+      },
+      {
+        "type": "sort",
+        "say": "Did this help cause cities in Sumer, or was it more a result of them?",
+        "bins": [{ "text": "Helped cause cities" }, { "text": "Came from having cities" }],
+        "items": [
+          { "text": "rich soil by the rivers", "bin": 0 },
+          { "text": "more grain than farmers ate", "bin": 0 },
+          { "text": "full-time scribes", "bin": 1 },
+          { "text": "city armies", "bin": 1 }
+        ],
+        "hints": ["Which had to be there before thousands of people could live together?", "Scribes and armies need somebody else to grow their food first."]
+      },
+      {
+        "type": "choose",
+        "say": "Two villages share one canal. The upper village opens its gate wide. What is the most likely result?",
+        "options": [
+          { "text": "The lower village gets less water" },
+          { "text": "Both villages get more water" },
+          { "text": "The river gets fuller" }
+        ],
+        "answer": 0,
+        "hints": ["Who does the water reach first?", "What the first gate takes can't flow on to the second."]
+      },
+      {
+        "type": "choose",
+        "say": "What do most of the oldest tablets from Uruk record?",
+        "options": [
+          { "text": "Love songs" },
+          { "text": "Stories about heroes" },
+          { "text": "Amounts of grain, animals and workers" }
+        ],
+        "answer": 2,
+        "hints": ["What would a busy storehouse need to remember?", "The first writers were keeping accounts."]
+      },
+      {
+        "type": "choose",
+        "say": "We know about a war between two cities almost only from the winner's monuments. What follows?",
+        "options": [
+          { "text": "The war never happened" },
+          { "text": "We should be careful about who was to blame" },
+          { "text": "The winner must have been right" }
+        ],
+        "answer": 1,
+        "hints": ["Whose side of the story is missing?", "One side can be right about where and when, and still leave out its own part."]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the best explanation of why cities grew in Sumer?",
+        "options": [
+          { "text": "One king ordered it" },
+          { "text": "Writing was invented there" },
+          { "text": "Soil, canals, extra grain and trade worked together" }
+        ],
+        "answer": 2,
+        "hints": ["Is one thing enough to make a city?", "Look for the answer in which several causes help each other."]
+      },
+      { "type": "done", "say": "You can untangle causes and effects from a city's first days!", "offscreen": "Name something in your town that many people share. Who looks after it, and what are the rules?" }
+    ]
+  }
+}

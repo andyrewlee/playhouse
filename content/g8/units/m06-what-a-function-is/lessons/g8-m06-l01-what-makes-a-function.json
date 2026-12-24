@@ -1,0 +1,159 @@
+{
+  "id": "g8-m06-l01",
+  "order": 1,
+  "title": "What makes a function",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["8.F.A.1", "MP6"],
+  "objective": "Your child learns that a function is a rule that gives exactly one output for each input. They decide whether a table, a list of ordered pairs, a mapping diagram or an everyday rule is a function by checking whether any input is paired with two different outputs, and they find outputs from rules such as y = 3x − 2.",
+  "objectiveChild": "I can tell whether a rule, a table or a list of ordered pairs is a function, and explain why.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "Uncooked spaghetti or string",
+    "12 sticky notes",
+    "Index cards",
+    "A marker",
+    "Paper",
+    "A pencil",
+    "Colored pencils in two colors",
+    "Two dice",
+    "A calculator for checking"
+  ],
+  "vocabulary": [
+    {"word": "function", "meaning": "A rule that gives exactly one output for each input."},
+    {"word": "input", "meaning": "The number or thing you put into a rule. In a table it is usually x."},
+    {"word": "output", "meaning": "What the rule gives back for an input. In a table it is usually y."},
+    {"word": "ordered pair", "meaning": "An input and its output written together as (input, output), such as (2, 7)."},
+    {"word": "mapping diagram", "meaning": "Two lists, inputs on the left and outputs on the right, with an arrow from each input to its output."}
+  ],
+  "prerequisites": ["g7-m01-l04", "g7-m01-l05"],
+  "checks": [
+    {
+      "id": "g8-m06-l01-c1",
+      "prompt": "Write three tables. Table A: x 1, 2, 3, 4 and y 5, 5, 5, 5. Table B: x 2, 4, 2, 6 and y 1, 3, 5, 7. Table C: x −1, 0, 1, 2 and y 1, 0, 1, 4. Say: 'Which tables show y as a function of x? Prove it.'",
+      "lookFor": "A and C are functions; B is not, because the input 2 goes to 1 and also to 5. Your child explains that A and C repeat outputs (5 in A, 1 in C) and that repeated outputs are allowed; only an input with two outputs breaks the rule.",
+      "ifNotYet": "Draw each table as a mapping diagram, inputs on the left and outputs on the right, and ask 'Does any input have two arrows leaving it?' Test one table a day for a week, then ask again.",
+      "standards": ["8.F.A.1"],
+      "milestone": "All checks right on one day, with a reason for each answer."
+    },
+    {
+      "id": "g8-m06-l01-c2",
+      "prompt": "Say: 'Is each of these a function? Each student in a class to their birthday. Each birthday to the students born on it. Each number to its square. Each positive number to the numbers whose square it is.'",
+      "lookFor": "Student to birthday: yes, each student has one birthday. Birthday to students: no, two students can share a birthday, so one input could have two outputs. Number to its square: yes. Positive number to the numbers whose square it is: no, 9 goes to both 3 and −3.",
+      "ifNotYet": "For each rule, ask 'Pick one input. Could it ever have two different outputs?' and find a real example together. Try one everyday rule a day for a week, then ask again.",
+      "standards": ["8.F.A.1", "MP6"],
+      "milestone": "All checks right on one day, with a reason for each answer."
+    },
+    {
+      "id": "g8-m06-l01-c3",
+      "prompt": "Say: 'The rule is: multiply the input by 3, then subtract 2. Find the outputs for the inputs 0, 4 and −5. Which input gives an output of 19?'",
+      "lookFor": "The outputs are −2, 10 and −17, since 3 × (−5) − 2 = −15 − 2 = −17. The input 7 gives 19, because 3 × 7 − 2 = 19. Your child may undo the steps: 19 + 2 = 21 and 21 ÷ 3 = 7.",
+      "ifNotYet": "Make an input-output table with a middle column for 'times 3' so each step is written down. Do one rule a day for a week, then ask again.",
+      "standards": ["8.F.A.1"],
+      "milestone": "All checks right on one day, with a reason for each answer."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g8-m06-l01.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "What makes a function",
+        "instructions_parent": "For problems 1 to 7, your child answers \"function\" or \"not a function\" and gives a reason; a quick mapping diagram counts. For 8 and 9 they fill in the outputs in the table.",
+        "items": [
+          {"type": "problem", "text": "x 1, 2, 3, 4 and y 3, 6, 9, 12", "answer": "lines", "lines": 1, "visual": {"kind": "table", "rows": [["x", "1", "2", "3", "4"], ["y", "3", "6", "9", "12"]], "min_cell": 0.6}},
+          {"type": "problem", "text": "x 0, 1, 1, 2 and y 5, 6, 7, 8", "answer": "lines", "lines": 1, "visual": {"kind": "table", "rows": [["x", "0", "1", "1", "2"], ["y", "5", "6", "7", "8"]], "min_cell": 0.6}},
+          {"type": "problem", "text": "x −2, −1, 1, 2 and y 4, 1, 1, 4", "answer": "lines", "lines": 1, "visual": {"kind": "table", "rows": [["x", "−2", "−1", "1", "2"], ["y", "4", "1", "1", "4"]], "min_cell": 0.6}},
+          {"type": "problem", "text": "The pairs (3, 1), (3, 2), (3, 3)", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The pairs (1, 0), (2, 0), (3, 0)", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Each player on Ximena's soccer team to their jersey number", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Each jersey size (small, medium, large) to the players on the team who wear it", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Kofi rents a bike for $5 an hour plus a $1 helmet fee, so the cost is y = 5x + 1 dollars for x hours. Find the cost for 0, 2 and 3 hours.", "answer": "none", "visual": {"kind": "table", "rows": [["Hours x", "0", "2", "3"], ["Cost y ($)", "", "", ""]], "min_cell": 0.8}},
+          {"type": "problem", "text": "The rule is y = x² − 1. Find the outputs for −3, 0 and 3. Is it a function?", "answer": "lines", "lines": 1, "visual": {"kind": "table", "rows": [["Input x", "−3", "0", "3"], ["Output y", "", "", ""]], "min_cell": 0.8}},
+          {"type": "problem", "text": "In Aiyana's video game, a level scores y = 4x − 5 points when you collect x coins. How many coins give 23 points?", "answer": "box", "box_width": 1.3, "work": 0.6}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {"type": "show", "say": "A function is a rule that gives exactly one output for each input. Outputs may repeat, but an input never gets two different outputs.", "show": [{"text": "input 1 → output 4"}, {"text": "input 2 → output 7"}, {"text": "input 3 → output 4"}]},
+      {
+        "type": "choose",
+        "say": "Which table shows y as a function of x?",
+        "options": [{"text": "x: 1, 2, 3, 4 and y: 6, 6, 8, 8"}, {"text": "x: 1, 2, 2, 4 and y: 3, 5, 7, 9"}, {"text": "x: 5, 5, 5, 5 and y: 1, 2, 3, 4"}],
+        "answer": 0,
+        "hints": [
+          "Look for an input, an x, that appears more than once.",
+          "When an x appears twice, does it get the same y both times?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each rule: is it a function or not?",
+        "bins": [{"text": "Function"}, {"text": "Not a function"}],
+        "items": [
+          {"text": "Each person to their height today", "bin": 0},
+          {"text": "Each height to the people who are that tall", "bin": 1},
+          {"text": "Each number to the number 5 more than it", "bin": 0},
+          {"text": "Each positive number to the numbers whose square it is", "bin": 1},
+          {"text": "Each word to its first letter", "bin": 0},
+          {"text": "Each letter to the words that start with it", "bin": 1}
+        ],
+        "hints": [
+          "For each rule, pick one input. How many outputs could it have?",
+          "If one input could ever have two different outputs, the rule is not a function."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which set of ordered pairs is not a function?",
+        "options": [{"text": "(1, 2), (2, 4), (3, 6), (4, 8)"}, {"text": "(0, 3), (1, 3), (2, 3), (3, 3)"}, {"text": "(4, 1), (4, −1), (9, 3), (9, −3)"}],
+        "answer": 2,
+        "hints": [
+          "In an ordered pair, the first number is the input. Look at the first numbers.",
+          "Does any first number appear with two different second numbers?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "The rule multiplies each input by 6. What is the output for an input of 7?",
+        "a": 7,
+        "b": 6,
+        "op": "×",
+        "options": [13, 42, 48],
+        "answer": 42,
+        "hints": [
+          "The rule multiplies. It does not add.",
+          "Work out 7 groups of 6."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The rule is y = 3x − 2. What is the output when the input is −4?",
+        "options": [{"text": "−10"}, {"text": "−14"}, {"text": "10"}],
+        "answer": 1,
+        "hints": [
+          "First multiply the input by 3. A negative times a positive is negative.",
+          "Now subtract 2 from that product. Subtracting makes it more negative."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mia says the pairs (−3, 9), (3, 9) and (0, 0) are not a function, because two inputs share the output 9. Is Mia right?",
+        "options": [{"text": "Yes. Each output can be used only once."}, {"text": "No. Each input has one output, and outputs may repeat."}, {"text": "Yes. Negative inputs are not allowed."}],
+        "answer": 1,
+        "hints": [
+          "What does a function forbid: an input with two outputs, or an output with two inputs?",
+          "Check each input, −3, 3 and 0. Does any of them have two outputs?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You decided which rules, tables and pairs are functions, and found outputs from rules.",
+        "offscreen": "Find a rule at home that is a function, like each family member to their age, and one that is not, like each age to the people that age."
+      }
+    ]
+  }
+}

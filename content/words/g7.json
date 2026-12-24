@@ -1,0 +1,3101 @@
+{
+	"level": "g7",
+	"weeks": [
+		{
+			"focus": "Latin: cis and cid",
+			"say": "*Cis* and *cid* come from words for cut and kill. A *concise* answer has the extra words cut away. A *pesticide* kills pests. The c is soft because an i or an e comes after it.",
+			"read": [
+				"concise",
+				"precise",
+				"precision",
+				"incision",
+				"incisive",
+				"excise",
+				"decisive",
+				"indecisive",
+				"pesticide",
+				"insecticide",
+				"herbicide",
+				"fungicide"
+			],
+			"means": [
+				{
+					"word": "concise",
+					"means": "short, with nothing wasted"
+				},
+				{
+					"word": "precise",
+					"means": "exact"
+				},
+				{
+					"word": "precision",
+					"means": "being exact"
+				},
+				{
+					"word": "incision",
+					"means": "a cut made by a surgeon"
+				},
+				{
+					"word": "incisive",
+					"means": "sharp and clear in thinking or speaking"
+				},
+				{
+					"word": "excise",
+					"means": "to cut out and remove"
+				},
+				{
+					"word": "decisive",
+					"means": "quick and firm in deciding, or settling the matter"
+				},
+				{
+					"word": "indecisive",
+					"means": "unable to make up your mind"
+				},
+				{
+					"word": "pesticide",
+					"means": "a chemical that kills pests"
+				},
+				{
+					"word": "insecticide",
+					"means": "a chemical that kills insects"
+				},
+				{
+					"word": "herbicide",
+					"means": "a chemical that kills unwanted plants"
+				},
+				{
+					"word": "fungicide",
+					"means": "a chemical that kills mold and other fungi"
+				}
+			],
+			"spell": [
+				"concise",
+				"precise",
+				"precision",
+				"incision",
+				"decisive",
+				"indecisive",
+				"pesticide",
+				"insecticide"
+			],
+			"tricky": [
+				"scissors",
+				"excite"
+			],
+			"sentences": [
+				"The surgeon made a precise incision.",
+				"Be concise and decisive, not indecisive."
+			]
+		},
+		{
+			"focus": "War and peace: bell, mil, pac",
+			"say": "Latin *bellum* is war, *miles* is a soldier and *pax* is peace. The *Pacific* Ocean was named by the sailor Magellan because it looked calm. Someone *belligerent* arrives looking for a fight.",
+			"read": [
+				"belligerent",
+				"bellicose",
+				"rebellion",
+				"rebellious",
+				"antebellum",
+				"military",
+				"militant",
+				"militarize",
+				"pacify",
+				"pacifist",
+				"Pacific",
+				"appease"
+			],
+			"means": [
+				{
+					"word": "belligerent",
+					"means": "ready and eager to fight"
+				},
+				{
+					"word": "bellicose",
+					"means": "liking war or quarrels"
+				},
+				{
+					"word": "rebellion",
+					"means": "a fight against the people in charge"
+				},
+				{
+					"word": "rebellious",
+					"means": "refusing to obey"
+				},
+				{
+					"word": "antebellum",
+					"means": "from before a war, above all the American Civil War"
+				},
+				{
+					"word": "military",
+					"means": "to do with soldiers and armies"
+				},
+				{
+					"word": "militant",
+					"means": "ready to use strong action for a cause"
+				},
+				{
+					"word": "militarize",
+					"means": "to fill a place or group with soldiers and weapons"
+				},
+				{
+					"word": "pacify",
+					"means": "to make calm"
+				},
+				{
+					"word": "pacifist",
+					"means": "a person who believes war is always wrong"
+				},
+				{
+					"word": "Pacific",
+					"means": "the largest ocean on Earth"
+				},
+				{
+					"word": "appease",
+					"means": "to give someone what they want to keep them calm"
+				}
+			],
+			"spell": [
+				"belligerent",
+				"rebellion",
+				"rebellious",
+				"military",
+				"militarize",
+				"pacify",
+				"Pacific",
+				"appease"
+			],
+			"tricky": [
+				"soldier",
+				"peace"
+			],
+			"sentences": [
+				"Nobody could pacify the belligerent rooster.",
+				"The rebellion crossed the Pacific coast."
+			]
+		},
+		{
+			"focus": "Words for arguing both sides",
+			"say": "A strong argument lets the other side speak. A *counterclaim* is their point. You *acknowledge* it, then you *refute* it with evidence. A *concession* admits that they are partly right.",
+			"read": [
+				"claim",
+				"counterclaim",
+				"refute",
+				"rebuttal",
+				"concession",
+				"acknowledge",
+				"bias",
+				"valid",
+				"plausible",
+				"compelling",
+				"assertion",
+				"undeniable"
+			],
+			"means": [
+				{
+					"word": "claim",
+					"means": "a statement that you say is true"
+				},
+				{
+					"word": "counterclaim",
+					"means": "a claim made against another claim"
+				},
+				{
+					"word": "refute",
+					"means": "to prove that something is wrong"
+				},
+				{
+					"word": "rebuttal",
+					"means": "an answer that argues against what was said"
+				},
+				{
+					"word": "concession",
+					"means": "something you admit or give up in an argument"
+				},
+				{
+					"word": "acknowledge",
+					"means": "to admit that something is true"
+				},
+				{
+					"word": "bias",
+					"means": "a leaning to one side that isn't fair"
+				},
+				{
+					"word": "valid",
+					"means": "based on good reasons"
+				},
+				{
+					"word": "plausible",
+					"means": "seeming likely to be true"
+				},
+				{
+					"word": "compelling",
+					"means": "so strong that it holds you or convinces you"
+				},
+				{
+					"word": "assertion",
+					"means": "a strong statement"
+				},
+				{
+					"word": "undeniable",
+					"means": "clearly true"
+				}
+			],
+			"spell": [
+				"claim",
+				"counterclaim",
+				"refute",
+				"rebuttal",
+				"concession",
+				"acknowledge",
+				"bias",
+				"plausible"
+			],
+			"tricky": [
+				"argument",
+				"course"
+			],
+			"sentences": [
+				"Acknowledge the counterclaim before you refute it.",
+				"Her claim was plausible and had no bias."
+			]
+		},
+		{
+			"focus": "Latin: spir",
+			"say": "*Spir* means breathe. When you *inspire* people, you breathe life into them. When milk *expires*, it has breathed its last. People who *conspire* breathe together, whispering a secret plan.",
+			"read": [
+				"inspire",
+				"inspiration",
+				"respiration",
+				"respiratory",
+				"perspire",
+				"perspiration",
+				"aspire",
+				"aspiration",
+				"conspire",
+				"conspiracy",
+				"expire",
+				"expiration"
+			],
+			"means": [
+				{
+					"word": "inspire",
+					"means": "to fill someone with the wish to do something"
+				},
+				{
+					"word": "inspiration",
+					"means": "a person or thing that gives you ideas"
+				},
+				{
+					"word": "respiration",
+					"means": "breathing"
+				},
+				{
+					"word": "respiratory",
+					"means": "to do with breathing"
+				},
+				{
+					"word": "perspire",
+					"means": "to sweat"
+				},
+				{
+					"word": "perspiration",
+					"means": "sweat"
+				},
+				{
+					"word": "aspire",
+					"means": "to hope and work for something great"
+				},
+				{
+					"word": "aspiration",
+					"means": "a great hope for the future"
+				},
+				{
+					"word": "conspire",
+					"means": "to make a secret plan together"
+				},
+				{
+					"word": "conspiracy",
+					"means": "a secret plan by a group"
+				},
+				{
+					"word": "expire",
+					"means": "to come to an end"
+				},
+				{
+					"word": "expiration",
+					"means": "the end of the time when something can be used"
+				}
+			],
+			"spell": [
+				"inspire",
+				"inspiration",
+				"respiration",
+				"respiratory",
+				"perspire",
+				"aspire",
+				"conspiracy",
+				"expire"
+			],
+			"tricky": [
+				"breath",
+				"breathe"
+			],
+			"sentences": [
+				"Great players inspire us to aspire.",
+				"My library card will expire after the conspiracy is solved."
+			]
+		},
+		{
+			"focus": "Greek words for the body",
+			"say": "Doctors speak in Greek. *Card* is heart, *derm* is skin, *neur* is nerve, *arthr* is joint and *gastr* is stomach. An *arthropod* has jointed feet, like a crab. What would a *neurologist* look after?",
+			"read": [
+				"cardiac",
+				"cardiologist",
+				"cardiovascular",
+				"dermatologist",
+				"epidermis",
+				"hypodermic",
+				"neuron",
+				"neurologist",
+				"arthritis",
+				"arthropod",
+				"gastric",
+				"osteoporosis"
+			],
+			"means": [
+				{
+					"word": "cardiac",
+					"means": "to do with the heart"
+				},
+				{
+					"word": "cardiologist",
+					"means": "a heart doctor"
+				},
+				{
+					"word": "cardiovascular",
+					"means": "to do with the heart and blood vessels"
+				},
+				{
+					"word": "dermatologist",
+					"means": "a skin doctor"
+				},
+				{
+					"word": "epidermis",
+					"means": "the outer layer of skin"
+				},
+				{
+					"word": "hypodermic",
+					"means": "going under the skin, as some needles do"
+				},
+				{
+					"word": "neuron",
+					"means": "a nerve cell"
+				},
+				{
+					"word": "neurologist",
+					"means": "a doctor for the brain and nerves"
+				},
+				{
+					"word": "arthritis",
+					"means": "painful swelling in the joints"
+				},
+				{
+					"word": "arthropod",
+					"means": "an animal with jointed legs and a hard outside, like a crab"
+				},
+				{
+					"word": "gastric",
+					"means": "to do with the stomach"
+				},
+				{
+					"word": "osteoporosis",
+					"means": "an illness that makes bones thin and weak"
+				}
+			],
+			"spell": [
+				"cardiac",
+				"cardiologist",
+				"dermatologist",
+				"epidermis",
+				"neuron",
+				"neurologist",
+				"arthritis",
+				"arthropod"
+			],
+			"tricky": [
+				"stomach",
+				"muscle"
+			],
+			"sentences": [
+				"The cardiologist and the neurologist had lunch.",
+				"The arthropod bit me on the epidermis."
+			]
+		},
+		{
+			"focus": "Look back: cut, breathe, fight, heal",
+			"say": "New words from this year's first families. Find *cis*, *spir*, *pac*, *mil* or a body root inside each one, then guess. An *incisor* is a tooth that cuts, and a *pacifier* brings peace to a noisy room. A *pacemaker* is not in this family, because its *pace* means step.",
+			"read": [
+				"incisor",
+				"excision",
+				"precisely",
+				"germicide",
+				"inspirational",
+				"uninspired",
+				"respirator",
+				"rebel",
+				"demilitarize",
+				"pacifier",
+				"electrocardiogram",
+				"taxidermist"
+			],
+			"means": [
+				{
+					"word": "incisor",
+					"means": "a sharp front tooth for cutting"
+				},
+				{
+					"word": "excision",
+					"means": "the cutting out of something"
+				},
+				{
+					"word": "precisely",
+					"means": "exactly"
+				},
+				{
+					"word": "germicide",
+					"means": "something that kills germs"
+				},
+				{
+					"word": "inspirational",
+					"means": "giving people ideas and hope"
+				},
+				{
+					"word": "uninspired",
+					"means": "dull, with no new ideas"
+				},
+				{
+					"word": "respirator",
+					"means": "a mask or machine that helps a person breathe safely"
+				},
+				{
+					"word": "rebel",
+					"means": "to refuse to obey the people in charge"
+				},
+				{
+					"word": "demilitarize",
+					"means": "to take the armies away from a place"
+				},
+				{
+					"word": "pacifier",
+					"means": "a rubber toy that calms a baby"
+				},
+				{
+					"word": "electrocardiogram",
+					"means": "a test that draws the beat of the heart"
+				},
+				{
+					"word": "taxidermist",
+					"means": "a person who prepares and stuffs dead animals for display"
+				}
+			],
+			"spell": [
+				"incisor",
+				"precisely",
+				"germicide",
+				"inspirational",
+				"uninspired",
+				"respirator",
+				"pacifier",
+				"taxidermist"
+			],
+			"tricky": [
+				"dentist",
+				"surgeon"
+			],
+			"sentences": [
+				"The baby bit the pacifier with one incisor.",
+				"The speech was uninspired, not inspirational."
+			]
+		},
+		{
+			"focus": "Words for change",
+			"say": "Historians and biologists both study change. To *emerge* is to come out, and to *evolve* is to change slowly over a long time. To *persist* is to keep going. Which word would you use for a glacier, and which for a fashion?",
+			"read": [
+				"evolve",
+				"emerge",
+				"decline",
+				"persist",
+				"accumulate",
+				"diminish",
+				"expand",
+				"innovation",
+				"stability",
+				"shift",
+				"fluctuate",
+				"transform"
+			],
+			"means": [
+				{
+					"word": "evolve",
+					"means": "to change slowly over a long time"
+				},
+				{
+					"word": "emerge",
+					"means": "to come out and be seen"
+				},
+				{
+					"word": "decline",
+					"means": "to go down or grow weaker"
+				},
+				{
+					"word": "persist",
+					"means": "to keep going"
+				},
+				{
+					"word": "accumulate",
+					"means": "to pile up little by little"
+				},
+				{
+					"word": "diminish",
+					"means": "to make or become smaller"
+				},
+				{
+					"word": "expand",
+					"means": "to grow larger"
+				},
+				{
+					"word": "innovation",
+					"means": "a new idea or a new way of doing something"
+				},
+				{
+					"word": "stability",
+					"means": "staying steady and not changing suddenly"
+				},
+				{
+					"word": "shift",
+					"means": "to move or change a little"
+				},
+				{
+					"word": "fluctuate",
+					"means": "to keep going up and down"
+				},
+				{
+					"word": "transform",
+					"means": "to change completely"
+				}
+			],
+			"spell": [
+				"evolve",
+				"emerge",
+				"decline",
+				"persist",
+				"accumulate",
+				"diminish",
+				"expand",
+				"innovation"
+			],
+			"tricky": [
+				"develop",
+				"environment"
+			],
+			"sentences": [
+				"Dust will accumulate if you persist in ignoring it.",
+				"Did interest in the innovation decline or expand?"
+			]
+		},
+		{
+			"focus": "Latin and Greek: loqu and log",
+			"say": "Latin *loqu* means speak and Greek *log* means word, speech or reason. An *eloquent* speaker chooses words beautifully. A *prologue* comes before the story and an *epilogue* comes after it.",
+			"read": [
+				"eloquent",
+				"eloquence",
+				"colloquial",
+				"soliloquy",
+				"loquacious",
+				"ventriloquist",
+				"prologue",
+				"epilogue",
+				"analogy",
+				"analogous",
+				"eulogy",
+				"logical"
+			],
+			"means": [
+				{
+					"word": "eloquent",
+					"means": "speaking in a clear and beautiful way"
+				},
+				{
+					"word": "eloquence",
+					"means": "skill in speaking beautifully"
+				},
+				{
+					"word": "colloquial",
+					"means": "used in everyday talk, not formal writing"
+				},
+				{
+					"word": "soliloquy",
+					"means": "a speech an actor says alone, thinking aloud"
+				},
+				{
+					"word": "loquacious",
+					"means": "very talkative"
+				},
+				{
+					"word": "ventriloquist",
+					"means": "a performer who seems to make a puppet speak"
+				},
+				{
+					"word": "prologue",
+					"means": "the part before the main story"
+				},
+				{
+					"word": "epilogue",
+					"means": "the part after the main story"
+				},
+				{
+					"word": "analogy",
+					"means": "a comparison that explains one thing by another"
+				},
+				{
+					"word": "analogous",
+					"means": "alike in a way that helps you explain"
+				},
+				{
+					"word": "eulogy",
+					"means": "a speech praising someone who has died"
+				},
+				{
+					"word": "logical",
+					"means": "making good sense"
+				}
+			],
+			"spell": [
+				"eloquent",
+				"colloquial",
+				"soliloquy",
+				"ventriloquist",
+				"prologue",
+				"epilogue",
+				"analogy",
+				"logical"
+			],
+			"tricky": [
+				"dialogue",
+				"language"
+			],
+			"sentences": [
+				"The ventriloquist gave an eloquent prologue.",
+				"His analogy about soup was logical."
+			]
+		},
+		{
+			"focus": "Latin: sequ and secu",
+			"say": "*Sequ* and *secu* mean follow. A *sequel* follows the first movie. *Consecutive* days follow each other with no gap. To *pursue* is the same root after a long trip through French.",
+			"read": [
+				"sequel",
+				"consecutive",
+				"sequential",
+				"persecute",
+				"prosecute",
+				"prosecutor",
+				"pursue",
+				"pursuit",
+				"execute",
+				"executive",
+				"ensue",
+				"segue"
+			],
+			"means": [
+				{
+					"word": "sequel",
+					"means": "a book or movie that carries on an earlier story"
+				},
+				{
+					"word": "consecutive",
+					"means": "one after another with no gap"
+				},
+				{
+					"word": "sequential",
+					"means": "in order"
+				},
+				{
+					"word": "persecute",
+					"means": "to treat a group cruelly because of who they are"
+				},
+				{
+					"word": "prosecute",
+					"means": "to bring a person to court for a crime"
+				},
+				{
+					"word": "prosecutor",
+					"means": "the lawyer who argues that a person is guilty"
+				},
+				{
+					"word": "pursue",
+					"means": "to chase, or to work toward"
+				},
+				{
+					"word": "pursuit",
+					"means": "the act of chasing or working toward"
+				},
+				{
+					"word": "execute",
+					"means": "to carry out a plan"
+				},
+				{
+					"word": "executive",
+					"means": "a person who makes the big decisions and sees them done"
+				},
+				{
+					"word": "ensue",
+					"means": "to happen afterward as a result"
+				},
+				{
+					"word": "segue",
+					"means": "to move smoothly from one thing into the next"
+				}
+			],
+			"spell": [
+				"sequel",
+				"consecutive",
+				"sequential",
+				"persecute",
+				"prosecute",
+				"prosecutor",
+				"pursue",
+				"pursuit"
+			],
+			"tricky": [
+				"persuade",
+				"consequently"
+			],
+			"sentences": [
+				"The pursuit lasted for three consecutive days.",
+				"The prosecutor starred in the sequel."
+			]
+		},
+		{
+			"focus": "Words for living things",
+			"say": "These come up again and again in life science. *Homeo* is similar and *stasis* is standing still, so *homeostasis* is how a body keeps itself steady. You sweat when you're hot because of it.",
+			"read": [
+				"membrane",
+				"organelle",
+				"chromosome",
+				"heredity",
+				"inherit",
+				"mutation",
+				"adaptation",
+				"variation",
+				"parasite",
+				"homeostasis",
+				"metabolism",
+				"photosynthetic"
+			],
+			"means": [
+				{
+					"word": "membrane",
+					"means": "a thin layer around a cell that controls what goes in and out"
+				},
+				{
+					"word": "organelle",
+					"means": "a tiny part inside a cell with its own job"
+				},
+				{
+					"word": "chromosome",
+					"means": "a tightly packed thread of DNA in a cell"
+				},
+				{
+					"word": "heredity",
+					"means": "the passing of features from parents to children"
+				},
+				{
+					"word": "inherit",
+					"means": "to get something from your parents or ancestors"
+				},
+				{
+					"word": "mutation",
+					"means": "a change in a gene"
+				},
+				{
+					"word": "adaptation",
+					"means": "a feature that helps a living thing survive where it lives"
+				},
+				{
+					"word": "variation",
+					"means": "differences between living things of the same kind"
+				},
+				{
+					"word": "parasite",
+					"means": "a living thing that lives on another and harms it"
+				},
+				{
+					"word": "homeostasis",
+					"means": "how a body keeps its inside steady"
+				},
+				{
+					"word": "metabolism",
+					"means": "all the chemical changes that keep a body running"
+				},
+				{
+					"word": "photosynthetic",
+					"means": "able to make food using light"
+				}
+			],
+			"spell": [
+				"membrane",
+				"organelle",
+				"chromosome",
+				"heredity",
+				"inherit",
+				"mutation",
+				"adaptation",
+				"parasite"
+			],
+			"tricky": [
+				"protein",
+				"species"
+			],
+			"sentences": [
+				"The mutation was on one chromosome.",
+				"A parasite may inherit a useful adaptation."
+			]
+		},
+		{
+			"focus": "Latin and Greek: gen",
+			"say": "*Gen* means birth, kind or making. A *generation* is all the people born around the same time. *Ingenious* and *genuine* look like each other, but only one of them means clever.",
+			"read": [
+				"generate",
+				"generation",
+				"generator",
+				"regenerate",
+				"genetic",
+				"genealogy",
+				"genre",
+				"genuine",
+				"ingenious",
+				"ingenuity",
+				"indigenous",
+				"congenital"
+			],
+			"means": [
+				{
+					"word": "generate",
+					"means": "to make or produce"
+				},
+				{
+					"word": "generation",
+					"means": "all the people born around the same time"
+				},
+				{
+					"word": "generator",
+					"means": "a machine that makes electricity"
+				},
+				{
+					"word": "regenerate",
+					"means": "to grow back, as a lizard's tail does"
+				},
+				{
+					"word": "genetic",
+					"means": "to do with genes and what is passed on by parents"
+				},
+				{
+					"word": "genealogy",
+					"means": "the study of a family's history"
+				},
+				{
+					"word": "genre",
+					"means": "a kind of story, music or art"
+				},
+				{
+					"word": "genuine",
+					"means": "real and not fake"
+				},
+				{
+					"word": "ingenious",
+					"means": "very clever"
+				},
+				{
+					"word": "ingenuity",
+					"means": "cleverness at inventing things"
+				},
+				{
+					"word": "indigenous",
+					"means": "living in a place from the earliest times"
+				},
+				{
+					"word": "congenital",
+					"means": "present from birth"
+				}
+			],
+			"spell": [
+				"generate",
+				"generation",
+				"generator",
+				"regenerate",
+				"genetic",
+				"genre",
+				"genuine",
+				"ingenious"
+			],
+			"tricky": [
+				"gentle",
+				"genius"
+			],
+			"sentences": [
+				"This ingenious generator runs on bananas.",
+				"A starfish can regenerate a genuine new arm."
+			]
+		},
+		{
+			"focus": "Look back: speak, follow, begin",
+			"say": "Here are *loqu*, *log*, *sequ* and *gen* again, wearing new coats. An *obsequious* person follows you about, agreeing with everything. *Progeny* are the ones born from you.",
+			"read": [
+				"eloquently",
+				"interlocutor",
+				"logician",
+				"logic",
+				"inconsequential",
+				"obsequious",
+				"subsequently",
+				"progeny",
+				"degenerate",
+				"genesis",
+				"homogeneous",
+				"genetically"
+			],
+			"means": [
+				{
+					"word": "eloquently",
+					"means": "in a clear and beautiful way"
+				},
+				{
+					"word": "interlocutor",
+					"means": "a person taking part in a conversation"
+				},
+				{
+					"word": "logician",
+					"means": "an expert in clear reasoning"
+				},
+				{
+					"word": "logic",
+					"means": "clear and careful reasoning"
+				},
+				{
+					"word": "inconsequential",
+					"means": "not important"
+				},
+				{
+					"word": "obsequious",
+					"means": "much too eager to please"
+				},
+				{
+					"word": "subsequently",
+					"means": "afterward"
+				},
+				{
+					"word": "progeny",
+					"means": "children, or the young of an animal"
+				},
+				{
+					"word": "degenerate",
+					"means": "to get worse and worse"
+				},
+				{
+					"word": "genesis",
+					"means": "the beginning of something"
+				},
+				{
+					"word": "homogeneous",
+					"means": "all of the same kind"
+				},
+				{
+					"word": "genetically",
+					"means": "by way of genes"
+				}
+			],
+			"spell": [
+				"eloquently",
+				"logic",
+				"inconsequential",
+				"subsequently",
+				"degenerate",
+				"genesis",
+				"homogeneous",
+				"genetically"
+			],
+			"tricky": [
+				"foreign",
+				"scene"
+			],
+			"sentences": [
+				"She spoke eloquently about genesis and logic.",
+				"The game will degenerate into an inconsequential quarrel."
+			]
+		},
+		{
+			"focus": "Latin: plic, plex and ply",
+			"say": "All of these mean fold. A *complicated* problem has many folds. An *explicit* instruction is unfolded so you can see all of it, and an *implicit* one is still folded in.",
+			"read": [
+				"complicate",
+				"complicated",
+				"complexity",
+				"duplicate",
+				"replicate",
+				"explicit",
+				"implicit",
+				"implicate",
+				"perplexed",
+				"duplex",
+				"pliable",
+				"inexplicable"
+			],
+			"means": [
+				{
+					"word": "complicate",
+					"means": "to make harder"
+				},
+				{
+					"word": "complicated",
+					"means": "having many parts, and hard to understand"
+				},
+				{
+					"word": "complexity",
+					"means": "having many connected parts"
+				},
+				{
+					"word": "duplicate",
+					"means": "to make an exact copy"
+				},
+				{
+					"word": "replicate",
+					"means": "to do or make again in just the same way"
+				},
+				{
+					"word": "explicit",
+					"means": "said clearly and fully"
+				},
+				{
+					"word": "implicit",
+					"means": "meant but not said"
+				},
+				{
+					"word": "implicate",
+					"means": "to show that someone had a part in a crime"
+				},
+				{
+					"word": "perplexed",
+					"means": "very puzzled"
+				},
+				{
+					"word": "duplex",
+					"means": "a house divided into two homes"
+				},
+				{
+					"word": "pliable",
+					"means": "easy to bend"
+				},
+				{
+					"word": "inexplicable",
+					"means": "impossible to explain"
+				}
+			],
+			"spell": [
+				"complicate",
+				"complicated",
+				"complexity",
+				"duplicate",
+				"replicate",
+				"explicit",
+				"implicit",
+				"perplexed"
+			],
+			"tricky": [
+				"simple",
+				"multiple"
+			],
+			"sentences": [
+				"The perplexed chef could not duplicate the cake.",
+				"Explicit steps make a complicated job easy."
+			]
+		},
+		{
+			"focus": "Latin: pos and pon",
+			"say": "*Pos* and *pon* mean put or place. An *opponent* is placed against you. A *deposit* is put down. To *juxtapose* two things is to put them side by side so that people see the difference.",
+			"read": [
+				"opponent",
+				"deposit",
+				"impose",
+				"imposing",
+				"opposition",
+				"proposition",
+				"disposition",
+				"transpose",
+				"juxtapose",
+				"composure",
+				"posture",
+				"proponent"
+			],
+			"means": [
+				{
+					"word": "opponent",
+					"means": "a person on the other side in a game or argument"
+				},
+				{
+					"word": "deposit",
+					"means": "to put down, or to put money in a bank"
+				},
+				{
+					"word": "impose",
+					"means": "to force something on people"
+				},
+				{
+					"word": "imposing",
+					"means": "large and grand enough to impress people"
+				},
+				{
+					"word": "opposition",
+					"means": "the people or forces against you"
+				},
+				{
+					"word": "proposition",
+					"means": "an idea offered for people to consider"
+				},
+				{
+					"word": "disposition",
+					"means": "the mood or nature a person usually has"
+				},
+				{
+					"word": "transpose",
+					"means": "to swap the places of two things"
+				},
+				{
+					"word": "juxtapose",
+					"means": "to place side by side to show a difference"
+				},
+				{
+					"word": "composure",
+					"means": "calm control of yourself"
+				},
+				{
+					"word": "posture",
+					"means": "the way you hold your body"
+				},
+				{
+					"word": "proponent",
+					"means": "a person who argues for an idea"
+				}
+			],
+			"spell": [
+				"opponent",
+				"deposit",
+				"impose",
+				"opposition",
+				"proposition",
+				"transpose",
+				"composure",
+				"posture"
+			],
+			"tricky": [
+				"purpose",
+				"suppose"
+			],
+			"sentences": [
+				"Good posture may worry your opponent.",
+				"She kept her composure in the face of opposition."
+			]
+		},
+		{
+			"focus": "Words for the world from 500 to 1900",
+			"say": "This year's history runs from castles to steam engines. *Feudal* lords held land for a king. *Renaissance* is French for rebirth. *Isms* are systems or beliefs: *nationalism, imperialism*.",
+			"read": [
+				"feudal",
+				"medieval",
+				"monastery",
+				"Renaissance",
+				"merchant",
+				"commerce",
+				"colonize",
+				"industrial",
+				"imperialism",
+				"nationalism",
+				"pilgrimage",
+				"caravan"
+			],
+			"means": [
+				{
+					"word": "feudal",
+					"means": "to do with a system where lords gave land in return for service"
+				},
+				{
+					"word": "medieval",
+					"means": "from the Middle Ages"
+				},
+				{
+					"word": "monastery",
+					"means": "a place where monks live and pray"
+				},
+				{
+					"word": "Renaissance",
+					"means": "a time of new art and learning that began in Italy"
+				},
+				{
+					"word": "merchant",
+					"means": "a person who buys and sells goods"
+				},
+				{
+					"word": "commerce",
+					"means": "buying and selling on a large scale"
+				},
+				{
+					"word": "colonize",
+					"means": "to take control of another land and settle there"
+				},
+				{
+					"word": "industrial",
+					"means": "to do with factories and machines"
+				},
+				{
+					"word": "imperialism",
+					"means": "one country building power over others"
+				},
+				{
+					"word": "nationalism",
+					"means": "strong loyalty to one's own nation, sometimes against others"
+				},
+				{
+					"word": "pilgrimage",
+					"means": "a journey to a holy place"
+				},
+				{
+					"word": "caravan",
+					"means": "a group of people traveling together, often across a desert"
+				}
+			],
+			"spell": [
+				"feudal",
+				"medieval",
+				"monastery",
+				"Renaissance",
+				"merchant",
+				"commerce",
+				"colonize",
+				"industrial"
+			],
+			"tricky": [
+				"castle",
+				"journey"
+			],
+			"sentences": [
+				"A medieval merchant sold salt to the monastery.",
+				"The Renaissance made commerce grow."
+			]
+		},
+		{
+			"focus": "Latin: leg, jur and jus",
+			"say": "These are the words of the court. *Leg* is law and *jur* and *jus* are law and right. A *jury* swears to judge fairly, and *perjury* is lying after you have sworn not to.",
+			"read": [
+				"legal",
+				"legitimate",
+				"legislate",
+				"legislator",
+				"legislature",
+				"jury",
+				"juror",
+				"injustice",
+				"justification",
+				"jurisdiction",
+				"perjury",
+				"unjust"
+			],
+			"means": [
+				{
+					"word": "legal",
+					"means": "allowed by law"
+				},
+				{
+					"word": "legitimate",
+					"means": "allowed by law, or fair and real"
+				},
+				{
+					"word": "legislate",
+					"means": "to make laws"
+				},
+				{
+					"word": "legislator",
+					"means": "a person who makes laws"
+				},
+				{
+					"word": "legislature",
+					"means": "the group that makes laws"
+				},
+				{
+					"word": "jury",
+					"means": "the people who decide a case in court"
+				},
+				{
+					"word": "juror",
+					"means": "one member of a jury"
+				},
+				{
+					"word": "injustice",
+					"means": "unfair treatment"
+				},
+				{
+					"word": "justification",
+					"means": "a good reason for something"
+				},
+				{
+					"word": "jurisdiction",
+					"means": "the area or the matters where a court has power"
+				},
+				{
+					"word": "perjury",
+					"means": "the crime of lying in court after swearing to tell the truth"
+				},
+				{
+					"word": "unjust",
+					"means": "not fair"
+				}
+			],
+			"spell": [
+				"legal",
+				"legitimate",
+				"legislator",
+				"legislature",
+				"jury",
+				"juror",
+				"injustice",
+				"perjury"
+			],
+			"tricky": [
+				"lawyer",
+				"judge"
+			],
+			"sentences": [
+				"One juror fell asleep, and the jury laughed.",
+				"The legislature made it legal to keep hens."
+			]
+		},
+		{
+			"focus": "Latin: lect and lig",
+			"say": "*Lect* means choose, gather or read, and *lig* is the same root in disguise. In an *election* we choose. An *eligible* player may be chosen. If your handwriting is *legible*, it can be read.",
+			"read": [
+				"elect",
+				"election",
+				"select",
+				"selective",
+				"neglect",
+				"negligent",
+				"intellect",
+				"intellectual",
+				"eligible",
+				"legible",
+				"lecture",
+				"recollection"
+			],
+			"means": [
+				{
+					"word": "elect",
+					"means": "to choose by voting"
+				},
+				{
+					"word": "election",
+					"means": "a vote to choose someone"
+				},
+				{
+					"word": "select",
+					"means": "to choose carefully"
+				},
+				{
+					"word": "selective",
+					"means": "choosing carefully"
+				},
+				{
+					"word": "neglect",
+					"means": "to fail to take care of"
+				},
+				{
+					"word": "negligent",
+					"means": "not taking proper care"
+				},
+				{
+					"word": "intellect",
+					"means": "the power to think and understand"
+				},
+				{
+					"word": "intellectual",
+					"means": "to do with thinking and learning"
+				},
+				{
+					"word": "eligible",
+					"means": "allowed to be chosen or take part"
+				},
+				{
+					"word": "legible",
+					"means": "clear enough to read"
+				},
+				{
+					"word": "lecture",
+					"means": "a talk that teaches people something"
+				},
+				{
+					"word": "recollection",
+					"means": "the remembering of something"
+				}
+			],
+			"spell": [
+				"elect",
+				"election",
+				"selective",
+				"neglect",
+				"intellectual",
+				"eligible",
+				"legible",
+				"lecture"
+			],
+			"tricky": [
+				"college",
+				"knowledge"
+			],
+			"sentences": [
+				"Only legible votes count in the election.",
+				"Do not neglect the lecture on eligible voters."
+			]
+		},
+		{
+			"focus": "Halfway: look back",
+			"say": "Every word here is new, and every root is one you have met this year or before. Say what each part adds. An *unequivocal* yes is a yes with one voice, and nobody can take it two ways.",
+			"read": [
+				"decisively",
+				"unequivocal",
+				"preposterous",
+				"rejuvenate",
+				"opposable",
+				"uncomplicated",
+				"illegitimate",
+				"reelection",
+				"disrespectful",
+				"transportation",
+				"retrospective",
+				"unemotional"
+			],
+			"means": [
+				{
+					"word": "decisively",
+					"means": "quickly and firmly"
+				},
+				{
+					"word": "unequivocal",
+					"means": "meaning only one thing, with no doubt left"
+				},
+				{
+					"word": "preposterous",
+					"means": "so silly that nobody could believe it"
+				},
+				{
+					"word": "rejuvenate",
+					"means": "to make young or fresh again"
+				},
+				{
+					"word": "opposable",
+					"means": "able to press against the fingers, as a thumb is"
+				},
+				{
+					"word": "uncomplicated",
+					"means": "simple"
+				},
+				{
+					"word": "illegitimate",
+					"means": "not allowed by law or by the rules"
+				},
+				{
+					"word": "reelection",
+					"means": "being voted in again"
+				},
+				{
+					"word": "disrespectful",
+					"means": "rude"
+				},
+				{
+					"word": "transportation",
+					"means": "ways of moving people and goods"
+				},
+				{
+					"word": "retrospective",
+					"means": "looking back at the past"
+				},
+				{
+					"word": "unemotional",
+					"means": "not showing feelings"
+				}
+			],
+			"spell": [
+				"decisively",
+				"opposable",
+				"uncomplicated",
+				"illegitimate",
+				"reelection",
+				"disrespectful",
+				"transportation",
+				"unemotional"
+			],
+			"tricky": [
+				"psychology",
+				"ceiling"
+			],
+			"sentences": [
+				"An opposable thumb is uncomplicated but useful.",
+				"The reelection was called illegitimate."
+			]
+		},
+		{
+			"focus": "Words for data and chance",
+			"say": "A *correlation* means that two things rise and fall together. It doesn't prove that one causes the other: ice cream and sunburn go up together, and the sun is behind both. An *anomaly* is the odd one out.",
+			"read": [
+				"correlation",
+				"variable",
+				"constant",
+				"randomly",
+				"sample",
+				"population",
+				"probability",
+				"distribution",
+				"estimation",
+				"trend",
+				"anomaly",
+				"fluctuation"
+			],
+			"means": [
+				{
+					"word": "correlation",
+					"means": "two things changing together"
+				},
+				{
+					"word": "variable",
+					"means": "something that can change or be changed"
+				},
+				{
+					"word": "constant",
+					"means": "staying the same"
+				},
+				{
+					"word": "randomly",
+					"means": "by chance, with no pattern"
+				},
+				{
+					"word": "sample",
+					"means": "a small part used to learn about the whole"
+				},
+				{
+					"word": "population",
+					"means": "all the people or things in a group"
+				},
+				{
+					"word": "probability",
+					"means": "how likely something is"
+				},
+				{
+					"word": "distribution",
+					"means": "how things are spread out"
+				},
+				{
+					"word": "estimation",
+					"means": "a careful guess at an amount"
+				},
+				{
+					"word": "trend",
+					"means": "the general direction in which something is moving"
+				},
+				{
+					"word": "anomaly",
+					"means": "something that doesn't fit the pattern"
+				},
+				{
+					"word": "fluctuation",
+					"means": "an up and down change"
+				}
+			],
+			"spell": [
+				"correlation",
+				"variable",
+				"constant",
+				"randomly",
+				"sample",
+				"population",
+				"probability",
+				"estimation"
+			],
+			"tricky": [
+				"average",
+				"unusual"
+			],
+			"sentences": [
+				"A sample chosen randomly tells us about the whole population.",
+				"There is a correlation, but the probability of rain is low."
+			]
+		},
+		{
+			"focus": "Latin: sens and sent",
+			"say": "*Sens* and *sent* mean feel. When people *consent*, they feel together. To *resent* something is to feel it again and again, which is just what a grudge is like.",
+			"read": [
+				"sensitive",
+				"sensation",
+				"sensational",
+				"sensory",
+				"sentiment",
+				"sentimental",
+				"consent",
+				"consensus",
+				"dissent",
+				"resentment",
+				"sentient",
+				"nonsensical"
+			],
+			"means": [
+				{
+					"word": "sensitive",
+					"means": "quick to feel or notice"
+				},
+				{
+					"word": "sensation",
+					"means": "a feeling, or something that causes great excitement"
+				},
+				{
+					"word": "sensational",
+					"means": "causing great excitement"
+				},
+				{
+					"word": "sensory",
+					"means": "to do with the five senses"
+				},
+				{
+					"word": "sentiment",
+					"means": "a feeling or opinion"
+				},
+				{
+					"word": "sentimental",
+					"means": "full of tender feelings, sometimes too full"
+				},
+				{
+					"word": "consent",
+					"means": "to agree to something"
+				},
+				{
+					"word": "consensus",
+					"means": "agreement by nearly everyone"
+				},
+				{
+					"word": "dissent",
+					"means": "to disagree openly"
+				},
+				{
+					"word": "resentment",
+					"means": "bitter feelings about being treated unfairly"
+				},
+				{
+					"word": "sentient",
+					"means": "able to feel things"
+				},
+				{
+					"word": "nonsensical",
+					"means": "making no sense at all"
+				}
+			],
+			"spell": [
+				"sensitive",
+				"sensation",
+				"sensational",
+				"sensory",
+				"sentiment",
+				"sentimental",
+				"consent",
+				"consensus"
+			],
+			"tricky": [
+				"conscience",
+				"sentence"
+			],
+			"sentences": [
+				"We reached a consensus to give our consent.",
+				"She was sentimental about her sensational old boots."
+			]
+		},
+		{
+			"focus": "Latin: press",
+			"say": "*Press* means squeeze or push. A *compressed* file is squeezed small. To *suppress* a giggle is to press it down, and an *irrepressible* person can't be pressed down at all.",
+			"read": [
+				"compress",
+				"compression",
+				"depression",
+				"expressive",
+				"impressive",
+				"impression",
+				"oppress",
+				"oppression",
+				"suppress",
+				"repressive",
+				"irrepressible",
+				"pressurize"
+			],
+			"means": [
+				{
+					"word": "compress",
+					"means": "to squeeze into a smaller space"
+				},
+				{
+					"word": "compression",
+					"means": "the squeezing of something"
+				},
+				{
+					"word": "depression",
+					"means": "a low place, or a long time of deep sadness"
+				},
+				{
+					"word": "expressive",
+					"means": "showing feelings clearly"
+				},
+				{
+					"word": "impressive",
+					"means": "making people admire it"
+				},
+				{
+					"word": "impression",
+					"means": "an idea or feeling you get about something"
+				},
+				{
+					"word": "oppress",
+					"means": "to rule over people cruelly"
+				},
+				{
+					"word": "oppression",
+					"means": "cruel and unfair rule"
+				},
+				{
+					"word": "suppress",
+					"means": "to hold down or keep hidden"
+				},
+				{
+					"word": "repressive",
+					"means": "using force to limit people's freedom"
+				},
+				{
+					"word": "irrepressible",
+					"means": "full of energy that can't be held back"
+				},
+				{
+					"word": "pressurize",
+					"means": "to raise the force of a gas or liquid inside something"
+				}
+			],
+			"spell": [
+				"compress",
+				"compression",
+				"depression",
+				"expressive",
+				"impressive",
+				"impression",
+				"oppress",
+				"oppression"
+			],
+			"tricky": [
+				"pleasure",
+				"measure"
+			],
+			"sentences": [
+				"Her expressive face made a strong impression.",
+				"They rose up against oppression in impressive numbers."
+			]
+		},
+		{
+			"focus": "Latin: flu",
+			"say": "*Flu* means flow. *Fluent* reading flows. An *affluent* person has money flowing toward them. *Influenza* is Italian for influence: people once thought that the stars flowed into us and made us ill.",
+			"read": [
+				"fluent",
+				"fluency",
+				"fluid",
+				"influential",
+				"influenza",
+				"influx",
+				"affluent",
+				"affluence",
+				"superfluous",
+				"confluence",
+				"effluent",
+				"mellifluous"
+			],
+			"means": [
+				{
+					"word": "fluent",
+					"means": "able to speak or read easily and smoothly"
+				},
+				{
+					"word": "fluency",
+					"means": "the skill of speaking or reading smoothly"
+				},
+				{
+					"word": "fluid",
+					"means": "something that flows, such as a liquid or a gas"
+				},
+				{
+					"word": "influential",
+					"means": "having the power to change what others think or do"
+				},
+				{
+					"word": "influenza",
+					"means": "an illness with fever and aches that spreads easily"
+				},
+				{
+					"word": "influx",
+					"means": "a large number arriving at once"
+				},
+				{
+					"word": "affluent",
+					"means": "rich"
+				},
+				{
+					"word": "affluence",
+					"means": "having plenty of money"
+				},
+				{
+					"word": "superfluous",
+					"means": "more than is needed"
+				},
+				{
+					"word": "confluence",
+					"means": "the place where two rivers join"
+				},
+				{
+					"word": "effluent",
+					"means": "waste water that flows out of a factory or drain"
+				},
+				{
+					"word": "mellifluous",
+					"means": "sweet and smooth to listen to"
+				}
+			],
+			"spell": [
+				"fluent",
+				"fluency",
+				"fluid",
+				"influential",
+				"influenza",
+				"affluent",
+				"affluence",
+				"superfluous"
+			],
+			"tricky": [
+				"recipe",
+				"chlorine"
+			],
+			"sentences": [
+				"The influential singer was fluent in Korean.",
+				"A second umbrella is superfluous, even for the affluent."
+			]
+		},
+		{
+			"focus": "Words for a writer's tools",
+			"say": "*Irony* is when what happens or what is meant is the opposite of what you'd expect: a fire station burns down. *Connotation* is the feeling around a word. *Thrifty* and *stingy* both mean spending little, but only one is kind.",
+			"read": [
+				"ambiguous",
+				"ambiguity",
+				"connotation",
+				"denotation",
+				"allusion",
+				"irony",
+				"protagonist",
+				"antagonist",
+				"foreshadow",
+				"satire",
+				"motif",
+				"stanza"
+			],
+			"means": [
+				{
+					"word": "ambiguous",
+					"means": "having more than one possible meaning"
+				},
+				{
+					"word": "ambiguity",
+					"means": "something that could mean more than one thing"
+				},
+				{
+					"word": "connotation",
+					"means": "the feeling that a word carries"
+				},
+				{
+					"word": "denotation",
+					"means": "the dictionary meaning of a word"
+				},
+				{
+					"word": "allusion",
+					"means": "a quick mention of a famous story, person or event"
+				},
+				{
+					"word": "irony",
+					"means": "when what happens or is meant is the opposite of what you'd expect"
+				},
+				{
+					"word": "protagonist",
+					"means": "the main character"
+				},
+				{
+					"word": "antagonist",
+					"means": "the character or force against the hero"
+				},
+				{
+					"word": "foreshadow",
+					"means": "to hint at what will happen later"
+				},
+				{
+					"word": "satire",
+					"means": "writing that makes fun of people to show their faults"
+				},
+				{
+					"word": "motif",
+					"means": "an image or idea that keeps coming back in a story"
+				},
+				{
+					"word": "stanza",
+					"means": "a group of lines in a poem"
+				}
+			],
+			"spell": [
+				"ambiguous",
+				"ambiguity",
+				"connotation",
+				"denotation",
+				"allusion",
+				"irony",
+				"protagonist",
+				"antagonist"
+			],
+			"tricky": [
+				"illusion",
+				"rhyme"
+			],
+			"sentences": [
+				"The irony is that the antagonist was right.",
+				"An allusion can be ambiguous."
+			]
+		},
+		{
+			"focus": "Look back: feel, press, flow and fold",
+			"say": "Sort these into their families before you do anything else. Four roots are hiding: *sens*, *press*, *flu* and *plic* or *plex*. *Desensitize* has a beginning, a root and an ending, so take it slowly.",
+			"read": [
+				"desensitize",
+				"insensitive",
+				"sensibility",
+				"unimpressed",
+				"decompress",
+				"expressionless",
+				"fluidity",
+				"influencer",
+				"complexion",
+				"replica",
+				"application",
+				"superimpose"
+			],
+			"means": [
+				{
+					"word": "desensitize",
+					"means": "to make someone feel something less"
+				},
+				{
+					"word": "insensitive",
+					"means": "not caring about other people's feelings"
+				},
+				{
+					"word": "sensibility",
+					"means": "the ability to feel and judge things finely"
+				},
+				{
+					"word": "unimpressed",
+					"means": "not thinking that something is special"
+				},
+				{
+					"word": "decompress",
+					"means": "to let the pressure out, or to relax"
+				},
+				{
+					"word": "expressionless",
+					"means": "showing no feeling in the face"
+				},
+				{
+					"word": "fluidity",
+					"means": "the quality of moving smoothly"
+				},
+				{
+					"word": "influencer",
+					"means": "a person who changes what others think or buy"
+				},
+				{
+					"word": "complexion",
+					"means": "the color and look of a person's skin"
+				},
+				{
+					"word": "replica",
+					"means": "an exact copy"
+				},
+				{
+					"word": "application",
+					"means": "a form asking for something, or a use for something"
+				},
+				{
+					"word": "superimpose",
+					"means": "to lay one thing on top of another"
+				}
+			],
+			"spell": [
+				"insensitive",
+				"unimpressed",
+				"decompress",
+				"expressionless",
+				"fluidity",
+				"influencer",
+				"replica",
+				"application"
+			],
+			"tricky": [
+				"probably",
+				"especially"
+			],
+			"sentences": [
+				"The cat was unimpressed by the replica mouse.",
+				"The influencer sat expressionless with her application."
+			]
+		},
+		{
+			"focus": "Latin: tact, tang, ting and tag",
+			"say": "All of these mean touch. *Contact* is touching together, and a *contagious* illness spreads by touch. A *tangible* prize is one you can hold. *Tact* is a light touch with people's feelings.",
+			"read": [
+				"contact",
+				"contagious",
+				"tactful",
+				"tactless",
+				"tactile",
+				"intact",
+				"tangible",
+				"intangible",
+				"tangent",
+				"contaminate",
+				"contingent",
+				"contiguous"
+			],
+			"means": [
+				{
+					"word": "contact",
+					"means": "touch, or to get in touch with"
+				},
+				{
+					"word": "contagious",
+					"means": "spreading easily from person to person"
+				},
+				{
+					"word": "tactful",
+					"means": "careful not to hurt anyone's feelings"
+				},
+				{
+					"word": "tactless",
+					"means": "saying hurtful things without thinking"
+				},
+				{
+					"word": "tactile",
+					"means": "to do with the sense of touch"
+				},
+				{
+					"word": "intact",
+					"means": "whole and not damaged"
+				},
+				{
+					"word": "tangible",
+					"means": "real enough to touch"
+				},
+				{
+					"word": "intangible",
+					"means": "real but not able to be touched, like luck"
+				},
+				{
+					"word": "tangent",
+					"means": "a line that just touches a curve, or a sudden change of subject"
+				},
+				{
+					"word": "contaminate",
+					"means": "to make dirty or poisonous"
+				},
+				{
+					"word": "contingent",
+					"means": "depending on something else happening"
+				},
+				{
+					"word": "contiguous",
+					"means": "touching, or side by side, like states that share a border"
+				}
+			],
+			"spell": [
+				"contact",
+				"contagious",
+				"tactful",
+				"tactless",
+				"intact",
+				"tangible",
+				"tangent",
+				"contaminate"
+			],
+			"tricky": [
+				"dangerous",
+				"courageous"
+			],
+			"sentences": [
+				"The vase was intact after contact with the floor.",
+				"A tactful friend ignores a tactless remark."
+			]
+		},
+		{
+			"focus": "Latin: solv and solu",
+			"say": "*Solv* and *solu* mean loosen. Sugar *dissolves* because the water loosens it. A knot of a problem is loosened when you *solve* it. In the other direction, a *resolute* person won't be loosened from the plan.",
+			"read": [
+				"solvent",
+				"dissolve",
+				"dissolution",
+				"soluble",
+				"insoluble",
+				"absolve",
+				"absolute",
+				"absolutely",
+				"resolve",
+				"resolute",
+				"unresolved",
+				"irresolute"
+			],
+			"means": [
+				{
+					"word": "solvent",
+					"means": "a liquid that can take in other things, as water takes in sugar"
+				},
+				{
+					"word": "dissolve",
+					"means": "to mix into a liquid until you can't see it"
+				},
+				{
+					"word": "dissolution",
+					"means": "the breaking up or ending of something"
+				},
+				{
+					"word": "soluble",
+					"means": "able to mix completely into a liquid"
+				},
+				{
+					"word": "insoluble",
+					"means": "not able to mix into a liquid, or impossible to work out"
+				},
+				{
+					"word": "absolve",
+					"means": "to say that someone is free from blame"
+				},
+				{
+					"word": "absolute",
+					"means": "total and complete"
+				},
+				{
+					"word": "absolutely",
+					"means": "completely"
+				},
+				{
+					"word": "resolve",
+					"means": "to settle a problem, or to decide firmly"
+				},
+				{
+					"word": "resolute",
+					"means": "firm and determined"
+				},
+				{
+					"word": "unresolved",
+					"means": "not settled"
+				},
+				{
+					"word": "irresolute",
+					"means": "unable to decide"
+				}
+			],
+			"spell": [
+				"solvent",
+				"dissolve",
+				"soluble",
+				"insoluble",
+				"absolute",
+				"absolutely",
+				"resolve",
+				"resolute"
+			],
+			"tricky": [
+				"column",
+				"solemn"
+			],
+			"sentences": [
+				"Salt is soluble, but sand is insoluble.",
+				"Water is a solvent that can dissolve sugar."
+			]
+		},
+		{
+			"focus": "Words for how sure you are",
+			"say": "Good scientists and good writers don't claim more than they know. *Presumably* means you think so but haven't checked. *Inevitable* means that nothing can stop it. Which is the stronger, *arguably* or *undoubtedly*?",
+			"read": [
+				"apparently",
+				"presumably",
+				"undoubtedly",
+				"inevitable",
+				"tentative",
+				"potentially",
+				"primarily",
+				"merely",
+				"scarcely",
+				"virtually",
+				"predominantly",
+				"arguably"
+			],
+			"means": [
+				{
+					"word": "apparently",
+					"means": "as far as anyone can tell"
+				},
+				{
+					"word": "presumably",
+					"means": "probably, though it hasn't been checked"
+				},
+				{
+					"word": "undoubtedly",
+					"means": "without any question"
+				},
+				{
+					"word": "inevitable",
+					"means": "certain to happen"
+				},
+				{
+					"word": "tentative",
+					"means": "not certain or final"
+				},
+				{
+					"word": "potentially",
+					"means": "possibly, in the future"
+				},
+				{
+					"word": "primarily",
+					"means": "mainly"
+				},
+				{
+					"word": "merely",
+					"means": "only"
+				},
+				{
+					"word": "scarcely",
+					"means": "almost not"
+				},
+				{
+					"word": "virtually",
+					"means": "almost completely"
+				},
+				{
+					"word": "predominantly",
+					"means": "for the most part"
+				},
+				{
+					"word": "arguably",
+					"means": "as you could claim with good reasons"
+				}
+			],
+			"spell": [
+				"apparently",
+				"presumably",
+				"undoubtedly",
+				"inevitable",
+				"tentative",
+				"potentially",
+				"primarily",
+				"merely"
+			],
+			"tricky": [
+				"definitely",
+				"usually"
+			],
+			"sentences": [
+				"Apparently the goat is undoubtedly in charge.",
+				"It was merely a tentative plan, but rain was inevitable."
+			]
+		},
+		{
+			"focus": "Beginnings: ante and pre",
+			"say": "*Ante* and *pre* both mean before. *Ante* is easy to mix up with *anti*, against. An *antechamber* comes before the big room. *Antifreeze* is against ice. Think of the e in *before* and *ante*.",
+			"read": [
+				"antecedent",
+				"antechamber",
+				"anterior",
+				"anticipate",
+				"anticipation",
+				"precaution",
+				"predecessor",
+				"prejudice",
+				"preliminary",
+				"premature",
+				"premonition",
+				"prerequisite"
+			],
+			"means": [
+				{
+					"word": "antecedent",
+					"means": "the noun that a pronoun points back to"
+				},
+				{
+					"word": "antechamber",
+					"means": "a small room before a larger one"
+				},
+				{
+					"word": "anterior",
+					"means": "toward the front"
+				},
+				{
+					"word": "anticipate",
+					"means": "to expect something and get ready for it"
+				},
+				{
+					"word": "anticipation",
+					"means": "the excited feeling of waiting for something"
+				},
+				{
+					"word": "precaution",
+					"means": "something done early to prevent harm"
+				},
+				{
+					"word": "predecessor",
+					"means": "the person who had the job before"
+				},
+				{
+					"word": "prejudice",
+					"means": "an unfair opinion formed before knowing the facts"
+				},
+				{
+					"word": "preliminary",
+					"means": "coming before the main event"
+				},
+				{
+					"word": "premature",
+					"means": "happening too soon"
+				},
+				{
+					"word": "premonition",
+					"means": "a feeling that something bad is about to happen"
+				},
+				{
+					"word": "prerequisite",
+					"means": "something you must have or do first"
+				}
+			],
+			"spell": [
+				"anticipate",
+				"anticipation",
+				"precaution",
+				"predecessor",
+				"prejudice",
+				"preliminary",
+				"premature",
+				"prerequisite"
+			],
+			"tricky": [
+				"prefer",
+				"prescription"
+			],
+			"sentences": [
+				"She took every precaution in anticipation of the storm.",
+				"My predecessor made a premature decision."
+			]
+		},
+		{
+			"focus": "Greek: hyper, hypo and epi",
+			"say": "*Hyper* is over, *hypo* is under and *epi* is on or upon. If you are too hot, you have *hyperthermia*. If you are too cold, you have *hypothermia*. One letter pair matters a great deal to a doctor.",
+			"read": [
+				"hyperactive",
+				"hyperbole",
+				"hypersensitive",
+				"hyperventilate",
+				"hyperthermia",
+				"hypothermia",
+				"hypocrite",
+				"hypocrisy",
+				"hypothesize",
+				"epidemic",
+				"epicenter",
+				"epitome"
+			],
+			"means": [
+				{
+					"word": "hyperactive",
+					"means": "far more busy than usual"
+				},
+				{
+					"word": "hyperbole",
+					"means": "huge exaggeration, used for effect"
+				},
+				{
+					"word": "hypersensitive",
+					"means": "far too easily upset or affected"
+				},
+				{
+					"word": "hyperventilate",
+					"means": "to breathe much too fast"
+				},
+				{
+					"word": "hyperthermia",
+					"means": "having a body that is dangerously hot"
+				},
+				{
+					"word": "hypothermia",
+					"means": "having a body that is dangerously cold"
+				},
+				{
+					"word": "hypocrite",
+					"means": "a person who says one thing and does another"
+				},
+				{
+					"word": "hypocrisy",
+					"means": "saying one thing and doing another"
+				},
+				{
+					"word": "hypothesize",
+					"means": "to suggest an explanation that can be tested"
+				},
+				{
+					"word": "epidemic",
+					"means": "an illness spreading fast through many people"
+				},
+				{
+					"word": "epicenter",
+					"means": "the place on the surface right above the start of an earthquake"
+				},
+				{
+					"word": "epitome",
+					"means": "the perfect example of something"
+				}
+			],
+			"spell": [
+				"hyperactive",
+				"hyperbole",
+				"hyperventilate",
+				"hypothermia",
+				"hypocrite",
+				"hypocrisy",
+				"epidemic",
+				"epicenter"
+			],
+			"tricky": [
+				"hypothesis",
+				"typical"
+			],
+			"sentences": [
+				"\"I could eat a horse\" is hyperbole, not hypocrisy.",
+				"The hyperactive puppy was the epicenter of the noise."
+			]
+		},
+		{
+			"focus": "Look back: before, over, under, touch, loosen",
+			"say": "Twelve new words from the last few weeks' families. Some have changed shape: in *integer* the root *tag* means touch, and a whole number is one that is \"untouched\". Guess first, then check.",
+			"read": [
+				"antedate",
+				"precursory",
+				"predetermined",
+				"preoccupied",
+				"preposition",
+				"hypercritical",
+				"epigraph",
+				"integer",
+				"integrity",
+				"solvable",
+				"integrate",
+				"contagion"
+			],
+			"means": [
+				{
+					"word": "antedate",
+					"means": "to come earlier than something else"
+				},
+				{
+					"word": "precursory",
+					"means": "coming before something larger"
+				},
+				{
+					"word": "predetermined",
+					"means": "decided ahead of time"
+				},
+				{
+					"word": "preoccupied",
+					"means": "so busy thinking that you notice nothing else"
+				},
+				{
+					"word": "preposition",
+					"means": "a short word such as in, on or under that shows place or time"
+				},
+				{
+					"word": "hypercritical",
+					"means": "finding fault with everything"
+				},
+				{
+					"word": "epigraph",
+					"means": "a short quotation at the start of a book"
+				},
+				{
+					"word": "integer",
+					"means": "a whole number, which may be above or below zero"
+				},
+				{
+					"word": "integrity",
+					"means": "being honest and doing right even when nobody sees"
+				},
+				{
+					"word": "solvable",
+					"means": "able to be worked out"
+				},
+				{
+					"word": "integrate",
+					"means": "to bring parts together into one whole"
+				},
+				{
+					"word": "contagion",
+					"means": "the spreading of illness from person to person"
+				}
+			],
+			"spell": [
+				"predetermined",
+				"preoccupied",
+				"preposition",
+				"integer",
+				"integrity",
+				"solvable",
+				"integrate",
+				"contagion"
+			],
+			"tricky": [
+				"opposite",
+				"definite"
+			],
+			"sentences": [
+				"A preoccupied poet walked into a preposition.",
+				"The puzzle is solvable with one negative integer."
+			]
+		},
+		{
+			"focus": "Words for people and places",
+			"say": "*Urban* is city and *rural* is country. An *emigrant* exits one country and an *immigrant* comes in to another: one m for *emigrant*, two for *immigrant*. It is the same person on two ends of one trip.",
+			"read": [
+				"urban",
+				"suburban",
+				"rural",
+				"migrate",
+				"immigrant",
+				"emigrant",
+				"demographic",
+				"institution",
+				"authority",
+				"economy",
+				"policy",
+				"infrastructural"
+			],
+			"means": [
+				{
+					"word": "urban",
+					"means": "to do with cities"
+				},
+				{
+					"word": "suburban",
+					"means": "to do with the areas around a city"
+				},
+				{
+					"word": "rural",
+					"means": "to do with the countryside"
+				},
+				{
+					"word": "migrate",
+					"means": "to move from one region to another"
+				},
+				{
+					"word": "immigrant",
+					"means": "a person who comes to live in a new country"
+				},
+				{
+					"word": "emigrant",
+					"means": "a person who leaves their own country to live in another"
+				},
+				{
+					"word": "demographic",
+					"means": "to do with the facts about a group of people"
+				},
+				{
+					"word": "institution",
+					"means": "a large and lasting organization, such as a university"
+				},
+				{
+					"word": "authority",
+					"means": "the power to give orders or make decisions"
+				},
+				{
+					"word": "economy",
+					"means": "the way a place makes, sells and uses goods and money"
+				},
+				{
+					"word": "policy",
+					"means": "a plan or rule that a group agrees to follow"
+				},
+				{
+					"word": "infrastructural",
+					"means": "to do with roads, pipes, power lines and bridges"
+				}
+			],
+			"spell": [
+				"urban",
+				"suburban",
+				"rural",
+				"migrate",
+				"immigrant",
+				"emigrant",
+				"institution",
+				"authority"
+			],
+			"tricky": [
+				"neighbor",
+				"island"
+			],
+			"sentences": [
+				"An emigrant from Ghana became an immigrant in Canada.",
+				"Foxes migrate from rural fields to suburban gardens."
+			]
+		},
+		{
+			"focus": "New, old and young: nov, neo, sen, juven",
+			"say": "Latin *nov* and Greek *neo* are new. *Sen* is old and *juven* is young. A *novice* is new at something. The *Neolithic* is the New Stone Age. *Senators* were once the elders.",
+			"read": [
+				"novel",
+				"novelty",
+				"novice",
+				"renovate",
+				"renovation",
+				"innovative",
+				"innovator",
+				"Neolithic",
+				"neonatal",
+				"senior",
+				"senator",
+				"juvenile"
+			],
+			"means": [
+				{
+					"word": "novel",
+					"means": "new and different, or a long made-up story"
+				},
+				{
+					"word": "novelty",
+					"means": "something new and unusual"
+				},
+				{
+					"word": "novice",
+					"means": "a beginner"
+				},
+				{
+					"word": "renovate",
+					"means": "to make an old building like new"
+				},
+				{
+					"word": "renovation",
+					"means": "the work of making a building like new"
+				},
+				{
+					"word": "innovative",
+					"means": "using new ideas"
+				},
+				{
+					"word": "innovator",
+					"means": "a person who brings in new ideas"
+				},
+				{
+					"word": "Neolithic",
+					"means": "from the last part of the Stone Age, when farming began"
+				},
+				{
+					"word": "neonatal",
+					"means": "to do with newborn babies"
+				},
+				{
+					"word": "senior",
+					"means": "older or higher in rank"
+				},
+				{
+					"word": "senator",
+					"means": "a member of the senate"
+				},
+				{
+					"word": "juvenile",
+					"means": "young, or childish"
+				}
+			],
+			"spell": [
+				"novel",
+				"novelty",
+				"novice",
+				"renovate",
+				"renovation",
+				"senior",
+				"senator",
+				"juvenile"
+			],
+			"tricky": [
+				"ancient",
+				"modern"
+			],
+			"sentences": [
+				"The novice cook made a novel soup.",
+				"The senator paid for the renovation."
+			]
+		},
+		{
+			"focus": "Latin: val and equ",
+			"say": "*Val* means strong or worth. *Equ*, also spelled *equi*, means even. A *valiant* knight is strong in heart. At an *equinox*, night and day are nearly even in length.",
+			"read": [
+				"valiant",
+				"valor",
+				"validity",
+				"invalidate",
+				"devalue",
+				"invaluable",
+				"prevalent",
+				"ambivalent",
+				"equitable",
+				"equator",
+				"equilibrium",
+				"equinox"
+			],
+			"means": [
+				{
+					"word": "valiant",
+					"means": "very brave"
+				},
+				{
+					"word": "valor",
+					"means": "great courage in danger"
+				},
+				{
+					"word": "validity",
+					"means": "how sound or true something is"
+				},
+				{
+					"word": "invalidate",
+					"means": "to show that something is wrong or no longer counts"
+				},
+				{
+					"word": "devalue",
+					"means": "to make something worth less"
+				},
+				{
+					"word": "invaluable",
+					"means": "so useful that no price is high enough"
+				},
+				{
+					"word": "prevalent",
+					"means": "common in a place or at a time"
+				},
+				{
+					"word": "ambivalent",
+					"means": "having two opposite feelings at once"
+				},
+				{
+					"word": "equitable",
+					"means": "fair to everyone"
+				},
+				{
+					"word": "equator",
+					"means": "the imaginary line around the middle of the Earth"
+				},
+				{
+					"word": "equilibrium",
+					"means": "a state of balance"
+				},
+				{
+					"word": "equinox",
+					"means": "a time when day and night are nearly the same length"
+				}
+			],
+			"spell": [
+				"valiant",
+				"devalue",
+				"invaluable",
+				"prevalent",
+				"equitable",
+				"equator",
+				"equilibrium",
+				"equinox"
+			],
+			"tricky": [
+				"equipped",
+				"equally"
+			],
+			"sentences": [
+				"A valiant penguin swam across the equator.",
+				"The seesaw came to rest in equilibrium at the equinox."
+			]
+		},
+		{
+			"focus": "Words that traveled from Arabic and Persian",
+			"say": "In the Middle Ages, scholars in cities such as Baghdad were far ahead in math and the stars. *Al* is Arabic for the, and it hides in *algorithm* and *alcove*. *Checkmate* comes from words meaning the king is beaten.",
+			"read": [
+				"algorithm",
+				"alcove",
+				"admiral",
+				"zenith",
+				"nadir",
+				"cipher",
+				"checkmate",
+				"tariff",
+				"magazine",
+				"sherbet",
+				"saffron",
+				"alchemy"
+			],
+			"means": [
+				{
+					"word": "algorithm",
+					"means": "a set of steps for solving a problem"
+				},
+				{
+					"word": "alcove",
+					"means": "a small space set back in the wall of a room"
+				},
+				{
+					"word": "admiral",
+					"means": "an officer of the highest rank in a navy"
+				},
+				{
+					"word": "zenith",
+					"means": "the highest point"
+				},
+				{
+					"word": "nadir",
+					"means": "the lowest point"
+				},
+				{
+					"word": "cipher",
+					"means": "a secret code"
+				},
+				{
+					"word": "checkmate",
+					"means": "the winning move in chess"
+				},
+				{
+					"word": "tariff",
+					"means": "a tax on goods coming into a country"
+				},
+				{
+					"word": "magazine",
+					"means": "a thin book of stories and pictures that comes out regularly"
+				},
+				{
+					"word": "sherbet",
+					"means": "a cold sweet made with fruit"
+				},
+				{
+					"word": "saffron",
+					"means": "a costly yellow spice from a flower"
+				},
+				{
+					"word": "alchemy",
+					"means": "the old search for a way to turn metals into gold"
+				}
+			],
+			"spell": [
+				"algorithm",
+				"alcove",
+				"zenith",
+				"cipher",
+				"checkmate",
+				"tariff",
+				"magazine",
+				"alchemy"
+			],
+			"tricky": [
+				"sugar",
+				"lemon"
+			],
+			"sentences": [
+				"The cipher was hidden in a magazine.",
+				"Her algorithm found checkmate in six moves."
+			]
+		},
+		{
+			"focus": "The words people miss most",
+			"say": "Each of these has one spot where people slip. Mark the spot, say it in a silly way, and write the word from memory. *Bureaucracy* begins like *bureau*. *Acquaintance* needs the c before the q.",
+			"read": [
+				"acquaintance",
+				"bureaucracy",
+				"colleague",
+				"inoculate",
+				"catastrophe",
+				"entrepreneur",
+				"fiery",
+				"millionaire",
+				"parliament",
+				"playwright",
+				"silhouette",
+				"temperamental"
+			],
+			"means": [
+				{
+					"word": "acquaintance",
+					"means": "a person you know a little"
+				},
+				{
+					"word": "bureaucracy",
+					"means": "a system with many offices, forms and rules"
+				},
+				{
+					"word": "colleague",
+					"means": "a person you work with"
+				},
+				{
+					"word": "inoculate",
+					"means": "to give a vaccine to"
+				},
+				{
+					"word": "catastrophe",
+					"means": "a terrible disaster"
+				},
+				{
+					"word": "entrepreneur",
+					"means": "a person who starts a business"
+				},
+				{
+					"word": "fiery",
+					"means": "burning, or full of strong feeling"
+				},
+				{
+					"word": "millionaire",
+					"means": "a person with a very large amount of money"
+				},
+				{
+					"word": "parliament",
+					"means": "the group that makes the laws in some countries"
+				},
+				{
+					"word": "playwright",
+					"means": "a person who writes plays"
+				},
+				{
+					"word": "silhouette",
+					"means": "a dark shape against a light background"
+				},
+				{
+					"word": "temperamental",
+					"means": "with moods that change quickly"
+				}
+			],
+			"spell": [
+				"acquaintance",
+				"colleague",
+				"catastrophe",
+				"fiery",
+				"millionaire",
+				"parliament",
+				"playwright",
+				"silhouette"
+			],
+			"tricky": [
+				"weird",
+				"necessary"
+			],
+			"sentences": [
+				"The playwright was a fiery colleague.",
+				"A silhouette in parliament caused a catastrophe."
+			]
+		},
+		{
+			"focus": "A year of roots",
+			"say": "One new word for each of this year's big families. If you can take ten of the twelve apart without help, your root box is full. *Flux* is the shortest, and *antediluvian* has water in it as well as *ante*.",
+			"read": [
+				"imprecise",
+				"transpire",
+				"elocution",
+				"multiplex",
+				"engender",
+				"interpose",
+				"sensitivity",
+				"flux",
+				"insolvent",
+				"antediluvian",
+				"equivalence",
+				"novella"
+			],
+			"means": [
+				{
+					"word": "imprecise",
+					"means": "not exact"
+				},
+				{
+					"word": "transpire",
+					"means": "to happen, or to turn out to be true"
+				},
+				{
+					"word": "elocution",
+					"means": "the art of speaking clearly to an audience"
+				},
+				{
+					"word": "multiplex",
+					"means": "a movie theater with many screens"
+				},
+				{
+					"word": "engender",
+					"means": "to cause a feeling or a situation"
+				},
+				{
+					"word": "interpose",
+					"means": "to put something between two others"
+				},
+				{
+					"word": "sensitivity",
+					"means": "how quickly something feels or reacts"
+				},
+				{
+					"word": "flux",
+					"means": "constant change"
+				},
+				{
+					"word": "insolvent",
+					"means": "unable to pay what you owe"
+				},
+				{
+					"word": "antediluvian",
+					"means": "so old it seems to come from before the Flood"
+				},
+				{
+					"word": "equivalence",
+					"means": "being equal in amount or meaning"
+				},
+				{
+					"word": "novella",
+					"means": "a story longer than a short story and shorter than a full book"
+				}
+			],
+			"spell": [
+				"transpire",
+				"elocution",
+				"multiplex",
+				"interpose",
+				"sensitivity",
+				"insolvent",
+				"equivalence",
+				"novella"
+			],
+			"tricky": [
+				"truly",
+				"ninth"
+			],
+			"sentences": [
+				"His elocution was perfect at the multiplex.",
+				"She read a novella with great sensitivity."
+			]
+		}
+	]
+}

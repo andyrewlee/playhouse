@@ -1,0 +1,122 @@
+{
+  "id": "k1-u04-m3",
+  "order": 3,
+  "title": "Snack Patterns",
+  "strand": "math",
+  "domain": "patterns",
+  "week": 15,
+  "standards": ["MP7"],
+  "skills": ["pat-recognize-copy"],
+  "foundations": ["P-MATH 7"],
+  "objective": "Copies an AB pattern with the model next to it.",
+  "objectiveChild": "Today we make a snack train that goes apple, star, apple, star, just like mine!",
+  "sessions": 2,
+  "durationMin": 12,
+  "materials": [
+    "AB pattern strips and loose pieces (to print)",
+    "apple and star counters (to print)",
+    "2 kinds of safe snack such as O-shaped cereal and small square crackers (optional)",
+    "a plate",
+    "6 small paper or plastic cups",
+    "a cereal box",
+    "a striped sock or shirt",
+    "red and green paper circles",
+    "4 feeling faces",
+    "printable page (to print)",
+    "glue stick",
+    "safety scissors for you"
+  ],
+  "manipulatives": ["pattern-strips", "counters"],
+  "vocabulary": ["pattern", "again", "repeat", "copy", "same"],
+  "review": ["k1-u01-m1", "k1-u01-m2"],
+  "prerequisites": ["k1-u01-m1"],
+  "checks": [
+    {
+      "id": "k1-u04-m3-check",
+      "prompt": "On Friday or in a second sitting, build a 4-piece AB model with counters: red, blue, red, blue. Give your child a small pile of both colors. Say: \"Can you make one just like mine, right here?\" Point under the model.",
+      "lookFor": "On their own, they make a matching 4-piece copy in the right order, with no help beyond the model.",
+      "ifNotYet": "Your child mixes the order or needs you to hand them each piece. Play Peekaboo Train with 2 cups, then 4, in the next review sessions.",
+      "standards": ["MP7"]
+    }
+  ],
+  "printablePdfs": ["printables/pdf/k1-u04-m3.pdf"],
+  "printableSpec": {
+    "pages": [
+      {
+        "title": "Copy the Snack Train",
+        "skill_ids": ["pat-recognize-copy"],
+        "instruction_for_parent": "Cut out the snack pieces. Point to the top train and say it: apple, banana, apple, banana. Your child glues each piece in the empty car right under its match.",
+        "layout": "cut-out",
+        "items": [
+          {"pictures": ["apple"], "position": 1, "task": "glue apple under apple"},
+          {"pictures": ["banana"], "position": 2, "task": "glue banana under banana"},
+          {"pictures": ["apple"], "position": 3, "task": "glue apple under apple"},
+          {"pictures": ["banana"], "position": 4, "task": "glue banana under banana"}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 4,
+    "parentIntro": "Sit beside your child. Today: copy a pattern. Clap, pat, clap, pat together first.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Apple, star, apple, star. A pattern!",
+        "hints": ["Watch again.", "Watch the train.", "Apple, star, apple, star."],
+        "praise": "You watched the pattern. Apple, star, again and again!",
+        "parentCard": "Say the pattern with your child as it plays.",
+        "show": [{"picture": "apple"}, {"shape": "star"}]
+      },
+      {
+        "type": "place",
+        "say": "Put an apple under the apple.",
+        "hints": [
+          "Hmm, let's try again.",
+          "Find the spot under the apple.",
+          "Right here, under the apple. Drop it."
+        ],
+        "praise": "Apple under apple. You copied it!",
+        "parentCard": "Point to the model apple.",
+        "items": [{"picture": "apple", "name": "the apple"}],
+        "spots": [
+          {"picture": "apple", "name": "the apple"},
+          {"empty": true, "name": "the spot under the other apple"}
+        ],
+        "answer": [1],
+        "layout": "column"
+      },
+      {
+        "type": "choose",
+        "say": "What goes under the star?",
+        "hints": [
+          "Hmm, let's look again.",
+          "Look at the top. What is it?",
+          "It's a star. Drag the star."
+        ],
+        "praise": "Star under star. Your train matches!",
+        "parentCard": "Say: apple, star.",
+        "options": [{"shape": "star"}, {"picture": "apple"}],
+        "answer": 0
+      },
+      {
+        "type": "choose",
+        "say": "What goes under this apple?",
+        "hints": [
+          "Hmm, let's look again.",
+          "Look at the top. What is it?",
+          "It's an apple. Drag the apple."
+        ],
+        "praise": "Apple, star, apple. Your train matches so far!",
+        "parentCard": "Say: apple, star, apple. What finishes it? Star!",
+        "options": [{"shape": "star"}, {"picture": "apple"}],
+        "answer": 1
+      },
+      {
+        "type": "done",
+        "say": "All done! Let's make snack trains at the table.",
+        "offscreen": "Snack trains"
+      }
+    ]
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "id": "g5-m02-l03",
+  "order": 3,
+  "title": "Moving the decimal point",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["5.NBT.A.2", "MP7"],
+  "objective": "Your child multiplies and divides whole numbers and decimals by 10, 100, 1,000 and powers of 10 written with exponents. They explain the pattern: multiplying moves every digit one place left for each factor of 10, dividing moves every digit one place right, so the decimal point ends up that many places to the right or the left (3.6 × 10 = 36, 47 ÷ 100 = 0.47).",
+  "objectiveChild": "I can multiply and divide by powers of 10 and explain where the decimal point ends up.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "A tape measure that shows centimeters",
+    "The place value chart from lesson 1",
+    "Index cards with the digits 0 to 9 and three extra 0 cards",
+    "A small coin or button to stand for the decimal point",
+    "18 blank index cards",
+    "A grocery flyer or a receipt",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "decimal point", "meaning": "The dot that separates the ones place from the tenths place."},
+    {"word": "power of 10", "meaning": "10, 100, 1,000 and so on: 10 multiplied by itself some number of times."},
+    {"word": "exponent", "meaning": "The small raised number that tells how many 10s are multiplied. 10² is 10 × 10."},
+    {"word": "shift", "meaning": "To move every digit the same number of places left or right."}
+  ],
+  "prerequisites": ["g5-m02-l02"],
+  "checks": [
+    {
+      "id": "g5-m02-l03-c1",
+      "prompt": "Say: 'What is 0.36 × 100? What is 0.36 × 1,000? Explain how the digits move.'",
+      "lookFor": "36 and 360. Multiplying by 100 moves every digit two places left, so the 3 moves from the tenths to the tens and the 6 from the hundredths to the ones, giving 36. Multiplying by 1,000 moves them three places, giving 360, with a 0 holding the ones place.",
+      "ifNotYet": "Put 0.36 on the chart with cards and a coin for the decimal point. Slide the digit cards left one step at a time while the coin stays still. Do one problem a day for a week, then ask again.",
+      "standards": ["5.NBT.A.2"],
+      "milestone": "Right answers with the digits-move explanation."
+    },
+    {
+      "id": "g5-m02-l03-c2",
+      "prompt": "Say: 'What is 75 ÷ 10? What is 75 ÷ 10²? What is 75 ÷ 10³?'",
+      "lookFor": "7.5, 0.75 and 0.075. Each extra factor of 10 moves the digits one more place right, and a 0 holds the tenths place in 0.075.",
+      "ifNotYet": "Write the powers 10, 100 and 1,000 beside 10¹, 10² and 10³. Slide 7 and 5 cards right on the chart, one step for each 10. Practice one dividing problem a day for a week, then ask again.",
+      "standards": ["5.NBT.A.2"],
+      "milestone": "Reads the exponent as the number of places."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-m02-l03.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Moving the decimal point",
+        "instructions_parent": "Your child writes each answer in the box, thinking about which way the digits move. For problem 10 they explain on the lines.",
+        "items": [
+          {"type": "equation", "expression": "5.3 × 10 = ___"},
+          {"type": "equation", "expression": "5.3 × 100 = ___"},
+          {"type": "equation", "expression": "0.48 × 1,000 = ___", "text": "The school buys 1,000 pencils at $0.48 each. What is the total?"},
+          {"type": "equation", "expression": "74 ÷ 10 = ___", "text": "Ten friends split a $74 bill evenly. What does each one pay?"},
+          {"type": "equation", "expression": "74 ÷ 100 = ___"},
+          {"type": "equation", "expression": "6 ÷ 1,000 = ___"},
+          {"type": "equation", "expression": "1.25 × 10² = ___", "text": "Ingrid jumped 1.25 meters. How many centimeters is that?"},
+          {"type": "equation", "expression": "380 ÷ 10³ = ___"},
+          {"type": "equation", "expression": "0.9 × ___ = 900", "text": "Fill in the missing power of 10."},
+          {"type": "problem", "text": "Kofi says 3.4 ÷ 10 = 34, because the decimal point moves one place. Is Kofi right? Explain.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "screens": [
+      {
+        "type": "show",
+        "say": "3.6 × 10 = 36. Every digit moves one place to the left, so the decimal point ends up one place further right.",
+        "show": [{"text": "3.6"}, {"text": "× 10"}, {"text": "36"}]
+      },
+      {
+        "type": "choose",
+        "say": "What is 4.25 × 100?",
+        "options": [{"text": "42.5"}, {"text": "425"}, {"text": "4,250"}],
+        "answer": 1,
+        "hints": [
+          "How many places do the digits move when you multiply by 100?",
+          "The 4 starts in the ones place. Move it two places left. Which place is it in now?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 52 ÷ 10?",
+        "options": [{"text": "5.2"}, {"text": "520"}, {"text": "0.52"}],
+        "answer": 0,
+        "hints": [
+          "Dividing by 10 makes every digit worth 1/10 as much. Do the digits move left or right?",
+          "The 5 starts in the tens place. Where is it after one step to the right?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 0.7 × 1,000?",
+        "options": [{"text": "0.7000"}, {"text": "70"}, {"text": "700"}],
+        "answer": 2,
+        "hints": [
+          "Is 0.7000 any bigger than 0.7? What should multiplying by 1,000 do?",
+          "Move the 7 three places left, starting from the tenths place. Which place does it land in?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 3.9 ÷ 100?",
+        "options": [{"text": "0.039"}, {"text": "0.39"}, {"text": "390"}],
+        "answer": 0,
+        "hints": [
+          "Dividing by 100 moves every digit how many places, and which way?",
+          "The 3 starts in the ones place. Two places right is which place?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number is the same as 2.5 × 10²?",
+        "options": [{"text": "25"}, {"text": "250"}, {"text": "2,500"}],
+        "answer": 1,
+        "hints": [
+          "The exponent is 2. How many places do the digits move?",
+          "The 2 starts in the ones place. Two places left is which place?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap every problem whose answer is 0.6.",
+        "options": [{"text": "6 ÷ 10"}, {"text": "60 ÷ 100"}, {"text": "0.06 × 10"}, {"text": "6 × 10"}],
+        "answer": [0, 1, 2],
+        "hints": [
+          "Work out each one. Do the digits move left or right?",
+          "Look for the problems where the 6 ends up in the tenths place."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sam says 4.8 × 10 = 4.80, because you add a zero when you multiply by 10. Is Sam right?",
+        "options": [{"text": "Yes"}, {"text": "No, it is 48"}, {"text": "No, it is 0.48"}],
+        "answer": 1,
+        "hints": [
+          "Is 4.80 worth more than 4.8, or the same?",
+          "Times 10 makes every digit worth 10 times as much. Where does the 4 go?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You moved digits left to multiply and right to divide, and put the decimal point in the right place.",
+        "offscreen": "A pack of 10 pencils costs $2.40. Work out the price of one pencil, then the price of 100 pencils."
+      }
+    ]
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "id": "g6-l02-l04",
+  "order": 4,
+  "title": "Checking a first guess and learning academic words",
+  "strand": "literacy",
+  "domain": "Language",
+  "standards": ["L.6.4.d", "L.6.6"],
+  "objective": "Your child makes a first guess at a word's meaning and then checks it: in context, by rereading every place the word is used, and in a dictionary or glossary, changing the guess when it doesn't hold up. Through a history and science passage about cholera and London's sewers, they learn and use general academic words (evidence, hypothesis, theory, conclusion) and subject words (epidemic, contaminated, sanitation, infrastructure), and start a word log to gather words on their own.",
+  "objectiveChild": "I can check my first guess at a word's meaning, and I can learn and use academic words in my own talk and writing.",
+  "durationMin": 40,
+  "sessions": 2,
+  "materials": [
+    "The reading passage from this lesson, printed or copied",
+    "A student dictionary",
+    "A small notebook for a word log",
+    "Index cards",
+    "A marker",
+    "A spoon",
+    "Two highlighters in different colors",
+    "Paper and a pencil",
+    "A ruler"
+  ],
+  "vocabulary": [
+    {"word": "first guess", "meaning": "The meaning you work out from clues before you are sure; it still needs checking."},
+    {"word": "evidence", "meaning": "Facts or information that show whether something is true."},
+    {"word": "hypothesis", "meaning": "An idea that explains something and can be tested."},
+    {"word": "epidemic", "meaning": "An outbreak of a disease that spreads quickly to many people in an area at the same time."},
+    {"word": "contaminated", "meaning": "Made dirty or unsafe by something harmful mixed in."},
+    {"word": "academic word", "meaning": "A word used often in school subjects and books, such as evidence or conclusion; some are used in many subjects and some mostly in one."}
+  ],
+  "prerequisites": ["g6-l02-l01", "g6-l02-l03"],
+  "checks": [
+    {
+      "id": "g6-l02-l04-c1",
+      "prompt": "Say: 'From the passage: The deaths clustered around one public water pump on Broad Street. Suppose your first guess for clustered is spread out. How would you check that guess? What is a better meaning?'",
+      "lookFor": "Your child puts spread out in the sentence and rereads, notices that Snow's map showed the deaths near one pump, so spread out doesn't fit, and revises: gathered close together in a group. A strong answer also checks the dictionary or another use, such as a cluster of grapes.",
+      "ifNotYet": "Ask, 'Where were the deaths on Snow's map: all over London, or near one pump?' Then walk through the checking steps on the chart from Day 1 with one more word, such as intercepted.",
+      "standards": ["L.6.4.d"],
+      "milestone": "Secure: the guess tested in the sentence, rejected for a reason and revised, with no hint."
+    },
+    {
+      "id": "g6-l02-l04-c2",
+      "prompt": "Say: 'In your own words, tell me what John Snow did in 1854 and why it mattered. Use the words hypothesis, evidence and contaminated.'",
+      "lookFor": "Snow's hypothesis was that cholera spread through contaminated water, water made dirty with waste. He gathered evidence by asking where families got their water and mapping the deaths, which were near the Broad Street pump. All three words are used correctly and naturally.",
+      "ifNotYet": "Reread the paragraph about Snow together. Have your child say one sentence for each word, then put the three sentences together.",
+      "standards": ["L.6.6"],
+      "milestone": "Secure: all three words used correctly in a clear explanation, with no hint."
+    },
+    {
+      "id": "g6-l02-l04-c3",
+      "prompt": "Say: 'Show me your word log. Pick one word you added this week from your own reading. How did you find its meaning, and how did you check it? Now use it in a sentence about something different.'",
+      "lookFor": "A word your child chose without being told, with a first guess, a check in context or a reference, and a new sentence that uses the word correctly in a different topic.",
+      "ifNotYet": "Read together for ten minutes and have your child stop at the first word they aren't sure of. Fill in one log row with them, then ask them to add one more on their own tomorrow.",
+      "standards": ["L.6.6"],
+      "milestone": "Secure: a self-chosen word, checked and used correctly in a new sentence."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g6-l02-l04.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Checking a first guess and learning academic words",
+        "instructions_parent": "Keep the passage on the table so your child can look back. Do items 1 to 5 aloud and tick each Done box; your child writes items 6 to 10.",
+        "items": [
+          {"type": "passage", "numbered": true},
+          {"type": "oral", "text": "Oluwaseun's first guess is that intercepted means sped up. Read the sentence with intercepted in the passage. Does the guess fit? What is a better meaning?"},
+          {"type": "oral", "text": "Your first guess for exceptions is \"rules.\" Check it in the sentence about the brewery workers. What does exceptions mean there?"},
+          {"type": "oral", "text": "Find the word miasma. Is there a built-in explanation? What does it mean?"},
+          {"type": "oral", "text": "Which words in the passage are explained right in the sentence where they appear? Name three."},
+          {"type": "oral", "text": "Sort these into \"many subjects\" or \"mostly science and health\": evidence, epidemic, conclusion, sanitation, theory, contaminated."},
+          {"type": "problem", "text": "Write two sentences about the Great Stink using infrastructure and sanitation.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a sentence about something in your own life that uses evidence correctly, such as a mystery at home or a sports result.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a hypothesis you could test at home, such as about plants, paper airplanes or ice, and say what evidence would show whether it is right.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Explain why Bazalgette made the tunnels wider than the city needed at the time. Use the word infrastructure.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Choose one new word from a book you are reading. Fill in a word log row: the word and where you found it, your first guess, how you checked it, and a sentence of your own.", "answer": "none", "visual": {"kind": "table", "rows": [["Word log", ""], ["The word, and where I found it", ""], ["My first guess", ""], ["How I checked it", ""], ["My own sentence", ""]], "size": 14, "min_cell": 3.3}}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {"type": "show", "say": "A first guess is a smart start, not the finish line. Check it in the sentence, check it everywhere the word is used, then check a reference.", "show": {"text": "1. Guess from clues. 2. Put the guess in the sentence and reread. 3. Try it in other places the word is used. 4. Look it up. 5. Keep it or change it."}},
+      {
+        "type": "order",
+        "say": "Put the steps for checking a first guess in order.",
+        "items": [{"text": "Make a first guess from clues."}, {"text": "Put the guess in the sentence and reread."}, {"text": "Try the guess where the word is used again."}, {"text": "Look the word up and compare."}, {"text": "Keep your meaning, or change it."}],
+        "hints": ["You can't check a guess until you have one. What comes first?", "Check in the text before you go to a reference. The last step is deciding."],
+        "praise": "Right. Guess, test it in the text, look it up, then decide."
+      },
+      {
+        "type": "choose",
+        "say": "Ty guessed that epidemic means any illness. Then Ty read on: Thousands of Londoners died in the outbreaks of 1832, 1849 and 1854. Which meaning fits better?",
+        "options": [{"text": "a disease that spreads quickly to many people at the same time"}, {"text": "a cold that one person catches"}, {"text": "a medicine for a disease"}],
+        "answer": 0,
+        "hints": ["How many people died in each outbreak: one, or thousands?", "Any illness is too small a meaning. Which choice includes many people at once?"],
+        "praise": "Yes. You checked the guess against the text and made it more exact."
+      },
+      {
+        "type": "choose",
+        "say": "Nia guessed that contaminated means cleaned. Check it: Snow suspected that cholera spread through water contaminated with waste from people who were already sick. Does the guess fit?",
+        "options": [{"text": "Yes. Cleaned water makes sense here."}, {"text": "No. Water with waste in it has been made dirty, not cleaned."}],
+        "answer": 1,
+        "hints": ["Put cleaned in the sentence and read it again. What is in the water?", "Would waste from sick people make water cleaner or dirtier?"],
+        "praise": "Right. The guess failed the test, so you changed it."
+      },
+      {
+        "type": "choose",
+        "say": "Snow went door to door and marked every death on a map. The deaths clustered around one water pump. What does clustered mean?",
+        "options": [{"text": "spread out evenly over the city"}, {"text": "gathered close together in a group"}, {"text": "stopped completely"}],
+        "answer": 1,
+        "hints": ["Where were the deaths on the map: everywhere, or near one place?", "Think of a cluster of grapes. How are grapes in a bunch arranged?"],
+        "praise": "Yes. And a cluster of grapes is a second use that checks it."
+      },
+      {
+        "type": "sort",
+        "say": "Some academic words are useful in many subjects. Others belong mostly to one subject. Sort them.",
+        "bins": [{"text": "Useful in many subjects"}, {"text": "Mostly science and health"}],
+        "items": [
+          {"text": "evidence", "bin": 0},
+          {"text": "conclusion", "bin": 0},
+          {"text": "persuade", "bin": 0},
+          {"text": "cholera", "bin": 1},
+          {"text": "sanitation", "bin": 1},
+          {"text": "bacterium", "bin": 1}
+        ],
+        "hints": ["Could you use the word in a history report, a book review and a science lab?", "Cholera is a disease. Which other words are about germs, waste and health?"],
+        "praise": "Great sorting. Both kinds of words are worth collecting."
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence uses hypothesis correctly?",
+        "options": [{"text": "My hypothesis is that bean plants grow taller in sunlight, so I will test it with two pots."}, {"text": "The hypothesis of the book is the town where the story takes place."}, {"text": "We swept the hypothesis before the guests arrived."}],
+        "answer": 0,
+        "hints": ["A hypothesis is an idea. Which sentence treats it as an idea?", "Snow's hypothesis was something he could test. Which sentence has a test?"],
+        "praise": "Right. A hypothesis is an idea that can be tested."
+      },
+      {
+        "type": "choose",
+        "say": "Infrastructure means the basic systems a city depends on, often hidden. Which is part of a city's infrastructure?",
+        "options": [{"text": "a painting in the art museum"}, {"text": "a favorite song on the radio"}, {"text": "the water pipes under the streets"}],
+        "answer": 2,
+        "hints": ["Which one is a system the whole city needs to work every day?", "Bazalgette's sewers were infrastructure. Which choice is most like sewers?"],
+        "praise": "Yes. Pipes, tunnels, roads and power lines are infrastructure."
+      },
+      {"type": "done", "say": "You checked your guesses and learned new academic words!", "offscreen": "Add two words to your word log this week from your own reading: your first guess, how you checked it, and a sentence of your own."}
+    ]
+  }
+}

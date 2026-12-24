@@ -1,0 +1,181 @@
+{
+  "id": "g4-m05-l05",
+  "order": 5,
+  "title": "Partial products and smart ways to multiply",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["4.NBT.B.5", "MP7"],
+  "objective": "Your child moves from drawing area models to writing partial products as equations: 43 × 26 = 40 × 26 + 3 × 26 = 1,040 + 78 = 1,118. They use the properties of multiplication to choose a smart way for special numbers: any order (23 × 47 = 47 × 23), regrouping factors (25 × 16 = 25 × 4 × 4 = 400) and one group fewer (19 × 6 = 20 × 6 - 6 = 114). They explain why each way gives the same product.",
+  "objectiveChild": "I can multiply with partial products and choose a smart way when the numbers are friendly.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "16 quarters, or paper circles marked 25¢",
+    "Grid paper",
+    "Index cards",
+    "A kitchen timer",
+    "A coin for tossing",
+    "Paper and a pencil"
+  ],
+  "vocabulary": [
+    {"word": "commutative property", "meaning": "You can multiply in any order and get the same product: 23 × 47 = 47 × 23."},
+    {"word": "associative property", "meaning": "When you multiply three numbers, you can choose which two to multiply first: 25 × 4 × 4 = 100 × 4."},
+    {"word": "friendly number", "meaning": "A number that is easy to work with, like 10, 20, 25, 50 or 100."}
+  ],
+  "prerequisites": ["g4-m05-l04"],
+  "checks": [
+    {
+      "id": "g4-m05-l05-c1",
+      "prompt": "Say: 'Find 34 × 26 by splitting one factor. Write the equation.'",
+      "lookFor": "34 × 26 = 30 × 26 + 4 × 26 = 780 + 104 = 884, or 34 × 20 + 34 × 6 = 680 + 204 = 884.",
+      "ifNotYet": "Draw the two-box area model beside the equation, so your child sees the two parts. Do one product a day like this for a week, then ask again.",
+      "standards": ["4.NBT.B.5"],
+      "milestone": "All checks right on one day, each explained."
+    },
+    {
+      "id": "g4-m05-l05-c2",
+      "prompt": "Say: 'Find 25 × 24 in a smart way and explain why it works.'",
+      "lookFor": "600. For example 24 = 4 × 6, so 25 × 4 × 6 = 100 × 6 = 600. Your child says you may multiply in any grouping and get the same product.",
+      "ifNotYet": "Practice the friendly pair 25 × 4 = 100 with coins (4 quarters make a dollar). Then try 25 × 8 and 25 × 12 as groups of 4 quarters.",
+      "standards": ["4.NBT.B.5", "MP7"],
+      "milestone": "All checks right on one day, each explained."
+    },
+    {
+      "id": "g4-m05-l05-c3",
+      "prompt": "Say: 'What is 29 × 7? Find it a fast way.'",
+      "lookFor": "203. For example 30 × 7 = 210, and 29 sevens is one 7 less, so 210 - 7 = 203.",
+      "ifNotYet": "Draw 30 rows of 7 as a rectangle and cross out one row. Practice with 19 × 4, 49 × 3 and 99 × 6 for a week.",
+      "standards": ["4.NBT.B.5", "MP7"],
+      "milestone": "All checks right on one day, each explained."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g4-m05-l05.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Partial products and smart ways to multiply",
+        "instructions_parent": "For 1 to 4, your child splits one factor and writes the equation on the line. For 5 to 8, they find a smart way and write which property they used.",
+        "items": [
+          {"type": "problem", "answer": "lines", "text": "Wen's class has 23 students, and each needs 14 index cards. 23 × 14 = ___", "lines": 1},
+          {"type": "problem", "answer": "lines", "text": "36 × 21 = ___", "lines": 1},
+          {"type": "problem", "answer": "lines", "text": "An art camp orders 45 boxes of 32 crayons. 45 × 32 = ___", "lines": 1},
+          {"type": "problem", "answer": "lines", "text": "67 × 43 = ___", "lines": 1},
+          {"type": "problem", "answer": "lines", "text": "Each of 12 friends brings 25 cents for the class party fund. 25 × 12 = ___", "lines": 1},
+          {"type": "problem", "answer": "lines", "text": "Kwame walks 49 minutes on each of 5 school days. 49 × 5 = ___", "lines": 1},
+          {"type": "problem", "answer": "lines", "text": "15 × 18 = ___", "lines": 1},
+          {"type": "problem", "answer": "lines", "text": "A box holds 50 paper clips, and Odile has 46 boxes. 50 × 46 = ___", "lines": 1},
+          {"type": "problem", "text": "Stickers cost 25 cents a pack. Ayaan buys 24 packs. How much does Ayaan spend, in cents?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "Rosa says 47 × 23 and 23 × 47 have different products because the order changed. Is Rosa right? Explain.", "answer": "lines", "lines": 2}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 9,
+    "screens": [
+      {
+        "type": "show",
+        "say": "Split one factor. Multiply the other factor by each part, then add.",
+        "show": [{"text": "34 × 26"}, {"text": "34 × 20 = 680"}, {"text": "34 × 6 = 204"}, {"text": "680 + 204 = 884"}]
+      },
+      {
+        "type": "equation",
+        "say": "What is 43 times 26?",
+        "a": 43,
+        "b": 26,
+        "op": "×",
+        "options": [1018, 1118, 1128],
+        "answer": 1118,
+        "hints": [
+          "Split 43 into 40 and 3. What is 40 × 26?",
+          "40 × 26 is 1,040 and 3 × 26 is 78. Add them."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the same as 25 × 16?",
+        "options": [
+          {"text": "25 × 4 × 4"},
+          {"text": "25 × 4 + 4"},
+          {"text": "25 + 16"}
+        ],
+        "answer": 0,
+        "hints": [
+          "16 is 4 times 4. Can you write 16 that way?",
+          "Multiplying by 4 and then by 4 again is the same as multiplying by 16. Which one does that?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 25 times 16?",
+        "a": 25,
+        "b": 16,
+        "op": "×",
+        "options": [300, 400, 4000],
+        "answer": 400,
+        "hints": [
+          "25 × 4 is 100. How many 4s are in 16?",
+          "So you need 100 × 4. How much is 4 hundreds?"
+        ],
+        "praise": "You found a friendly pair inside a hard product."
+      },
+      {
+        "type": "equation",
+        "say": "What is 19 times 6?",
+        "a": 19,
+        "b": 6,
+        "op": "×",
+        "options": [114, 120, 126],
+        "answer": 114,
+        "hints": [
+          "19 is 1 less than 20. What is 20 times 6?",
+          "20 sixes is 120. 19 sixes is one 6 less. Take away 6."
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 18 times 35?",
+        "a": 18,
+        "b": 35,
+        "op": "×",
+        "options": [530, 630, 640],
+        "answer": 630,
+        "hints": [
+          "18 is 9 × 2. What is 2 × 35?",
+          "Now find 9 × 70."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Kim says 47 × 23 and 23 × 47 have different products, because the order changed. Is Kim right?",
+        "options": [
+          {"text": "No, you can multiply in any order and get the same product"},
+          {"text": "Yes, the order changes the product"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Turn an area model on its side. Does its area change?",
+          "Think of 2 × 3 and 3 × 2. Are they the same?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "What is 52 times 37?",
+        "a": 52,
+        "b": 37,
+        "op": "×",
+        "options": [1824, 1924, 1934],
+        "answer": 1924,
+        "hints": [
+          "Split 52 into 50 and 2. What is 50 × 37?",
+          "50 × 37 is 1,850 and 2 × 37 is 74. Add them."
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You wrote partial products and found smart ways to multiply.",
+        "offscreen": "Find 25 × 12 with quarters: how many dollars is 12 quarters? Then say it as cents."
+      }
+    ]
+  }
+}

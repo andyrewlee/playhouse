@@ -1,0 +1,171 @@
+{
+  "id": "g5-r02-l08",
+  "order": 8,
+  "title": "Reading at the top of grade 5 and a writing schedule",
+  "strand": "literacy",
+  "domain": "Reading",
+  "standards": ["RL.5.10", "RI.5.10", "W.5.10"],
+  "objective": "Your child reads a poem and a history article about the Pony Express at the high end of the grades 4 and 5 range on their own, rates what makes each one hard, uses a fix-up menu and proves they understood with exact quotes. They plan a year of reading across stories, plays, poems, history, science and technical texts and keep a log with a quote in each line. They set up a writing schedule with pieces done in one sitting and a two-week piece built through research, reflection and revision for a real reader.",
+  "objectiveChild": "I can read hard poems, stories and true texts on my own, tell what makes them hard and fix it, prove I understood with quotes, and write both quick pieces and long ones I research and revise.",
+  "durationMin": 30,
+  "sessions": 2,
+  "materials": [
+    "The texts The Relay and The Pony Express in this lesson, printed or copied",
+    "An index card with the four hook sentences",
+    "An index card for the fix-up menu",
+    "A reading log sheet",
+    "A two-week calendar page for the writing schedule",
+    "A timer",
+    "A pencil"
+  ],
+  "vocabulary": [
+    {"word": "text complexity", "meaning": "How hard a text is to read, because of its words, its sentences, how hidden its meaning is and what you need to know already."},
+    {"word": "fix-up strategy", "meaning": "Something a reader does to get back on track when the meaning stops making sense, such as rereading or reading ahead."},
+    {"word": "paraphrase", "meaning": "To say what a sentence means in your own words."},
+    {"word": "relay", "meaning": "A system where each person or animal carries something one part of the way and then hands it to the next."},
+    {"word": "technical text", "meaning": "A true text that explains how to make, use or fix something, such as a manual or a recipe."},
+    {"word": "extended", "meaning": "Spread over a longer time, such as a piece of writing worked on over two weeks."}
+  ],
+  "prerequisites": ["g5-r02-l07", "g5-r01-l05"],
+  "checks": [
+    {
+      "id": "g5-r02-l08-c1",
+      "prompt": "Your child picks a story, play or poem from home that they haven't read and rates one page on the text-o-meter. If it scores 7 to 9, they read for 20 minutes alone, then explain what happened and quote one line that shows something the text never says outright.",
+      "lookFor": "A rating with a reason for each part, independent reading using the fix-up menu at least once, an accurate explanation, and an exact quote that supports an inference.",
+      "ifNotYet": "Read the first few pages together, stopping to paraphrase hard sentences, then hand the reading over a page at a time. Keep the log every day this week.",
+      "standards": ["RL.5.10"],
+      "milestone": "Reads literature at the high end of the grades 4 and 5 range on their own and proves they understood it."
+    },
+    {
+      "id": "g5-r02-l08-c2",
+      "prompt": "Your child reads a section of a science, history or technical text alone, then explains it and quotes the sentence that best states its main idea.",
+      "lookFor": "An accurate explanation in their own words, an exact quote, and a fix-up they can name for any hard part.",
+      "ifNotYet": "Have your child paraphrase each paragraph aloud before reading the next, then try the whole section again the next day.",
+      "standards": ["RI.5.10"],
+      "milestone": "Reads grade 5 science, history and technical texts on their own and explains them with quotes."
+    },
+    {
+      "id": "g5-r02-l08-c3",
+      "prompt": "Ask: 'Show me your writing schedule. Which pieces took one sitting or a day or two, and which took two weeks? What did you do in the research, reflection and revision sessions? Who was each piece for?'",
+      "lookFor": "Several short pieces of different kinds and one extended piece, a reader and a reason for each, a source used for research, and a real change made in revision.",
+      "ifNotYet": "Plan the next extended piece together with one short job per session, and sit with your child for the revision session.",
+      "standards": ["W.5.10"],
+      "milestone": "Writes routinely in one sitting and over longer times, for different tasks, purposes and readers."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g5-r02-l08.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Reading at the top of grade 5 and a writing schedule",
+        "instructions_parent": "Your child rereads both texts on their own first, with the fix-up menu beside them. Quotes must be word for word, in quotation marks. Your child writes the answers on the lines.",
+        "items": [
+          {"type": "passage"},
+          {"type": "problem", "text": "Rate The Pony Express on the text-o-meter (Words, Sentences, Meaning, Knowledge, 1 to 3 each). Give the total and say whether it is a read-alone text for you.", "answer": "none", "visual": {"kind": "table", "rows": [["Words", "Sentences", "Meaning", "Knowledge", "Total", "Read alone?"], ["", "", "", "", "", ""]]}},
+          {"type": "problem", "text": "In The Relay, why is the lantern \"small as a falling star\"?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What does \"I only ride my part\" mean? Use a quote from the article to explain it.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "What does the last stanza of The Relay show about how the rider feels about the mail?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why did the Pony Express start? Quote one sentence that tells you.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Why did the Pony Express stop? Quote one sentence that tells you.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Explain \"The Pony Express failed as a business but succeeded as a legend,\" using two details from the article.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Say this sentence in your own words: \"At each one, a rider jumped onto a fresh horse, so no horse had to run until it was worn out.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write S for one sitting or a day or two, or E for extended, beside each: a rider's journal entry ___; a report comparing mail in 1860 and today, with sources, checked and revised ___; a thank-you email ___; a poem you revise over a week after reading it aloud to friends ___.", "answer": "none"},
+          {"type": "problem", "text": "Plan your Then and Now piece: who it is for, why you are writing it, and what you will do in your research, reflection and revision sessions.", "answer": "lines", "lines": 4}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 8,
+    "parentIntro": "Read The Relay and The Pony Express together before this game. Your child names what makes a text hard, chooses fix-ups, infers from the poem, finds the article's reasons and sorts writing jobs by how long they take.",
+    "screens": [
+      {
+        "type": "show",
+        "say": "Texts get hard in four ways: the words, the sentences, the meaning and what you need to know already. Strong readers name the kind of hard, then pick a fix.",
+        "show": {"text": "Words. Sentences. Meaning. Knowledge."}
+      },
+      {
+        "type": "choose",
+        "say": "This sentence is short: The Pony Express failed as a business but succeeded as a legend. What makes it hard?",
+        "options": [
+          {"text": "It is very long."},
+          {"text": "It has no hard parts at all."},
+          {"text": "Its meaning: it packs two big ideas into a few words."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Count the words. Is length the problem?",
+          "Can you explain how something can fail and succeed at the same time?"
+        ],
+        "praise": "Yes. Short sentences can still be hard because of their meaning."
+      },
+      {
+        "type": "choose",
+        "say": "You lose track in this sentence: At each one, a rider jumped onto a fresh horse, so no horse had to run until it was worn out. Which fix-up fits best?",
+        "options": [
+          {"text": "Skip the paragraph."},
+          {"text": "Say it in your own words: riders switched to rested horses at every station."},
+          {"text": "Look up every word in a dictionary."}
+        ],
+        "answer": 1,
+        "hints": [
+          "The words are easy. The trouble is holding the whole idea.",
+          "Which choice puts the sentence into your own words?"
+        ],
+        "praise": "Right. A paraphrase shows you have the meaning, not just the words."
+      },
+      {
+        "type": "choose",
+        "say": "In The Relay, the rider says, I only ride my part. What does that mean?",
+        "options": [
+          {"text": "He carries the mail one stretch, then hands it to the next rider."},
+          {"text": "He rides slowly."},
+          {"text": "He only rides on part of the horse."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Look at the poem's title. What is a relay?",
+          "The article says the rider handed the mail to a new rider. How does that connect?"
+        ],
+        "praise": "Yes. You used the article to unlock a line in the poem."
+      },
+      {
+        "type": "sort",
+        "say": "Did each fact help start the Pony Express or help end it?",
+        "bins": [{"text": "Helped start it"}, {"text": "Helped end it"}],
+        "items": [
+          {"text": "Letters from the East took three weeks or more.", "bin": 0},
+          {"text": "California had no telegraph line or railroad.", "bin": 0},
+          {"text": "A telegraph line across the country was finished in October 1861.", "bin": 1},
+          {"text": "The Pony Express never made money.", "bin": 1}
+        ],
+        "hints": [
+          "Which facts describe the problem in 1860?",
+          "Which facts describe what happened in 1861?"
+        ],
+        "praise": "Good thinking. You can explain why it began and why it stopped."
+      },
+      {
+        "type": "sort",
+        "say": "Is each writing job done in one sitting or a day or two, or is it extended?",
+        "bins": [{"text": "One sitting or a day or two"}, {"text": "Extended"}],
+        "items": [
+          {"text": "A rider's journal entry", "bin": 0},
+          {"text": "A thank-you email", "bin": 0},
+          {"text": "A report comparing mail in 1860 and today, with sources, checked and revised", "bin": 1},
+          {"text": "A poem you revise over a week after reading it aloud to friends", "bin": 1}
+        ],
+        "hints": [
+          "Does the job need research, or time to think and revise?",
+          "Revising over a week and finding sources both take more than one sitting."
+        ],
+        "praise": "Yes. A good writing schedule has both kinds every week."
+      },
+      {
+        "type": "done",
+        "say": "You named what makes texts hard and planned your reading and writing!",
+        "offscreen": "Rate a page of a book you haven't read on the text-o-meter. If it scores 7 to 9, start it today and write your first log line."
+      }
+    ]
+  }
+}

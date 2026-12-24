@@ -1,0 +1,141 @@
+{
+  "id": "g1-m06-l02",
+  "order": 2,
+  "title": "Build and draw shapes",
+  "strand": "math",
+  "domain": "Math",
+  "standards": ["1.G.A.1", "MP5"],
+  "objective": "Your child builds triangles, rectangles, squares and hexagons from sticks and draws them on dot paper, choosing the number of sides and corners on purpose. They check each shape against its rule and explain why a shape they built is, or is not, the shape they meant to make.",
+  "objectiveChild": "I can build and draw a shape that follows the shape's rule.",
+  "durationMin": 20,
+  "sessions": 2,
+  "materials": [
+    "12 straws or craft sticks, some cut shorter",
+    "Small balls of play dough or bits of sticky tack for corners",
+    "Dot paper: rows of dots drawn on paper",
+    "An index card for a straight edge and a corner tester",
+    "A die",
+    "A paper bag",
+    "Crayons and a pencil",
+    "The paper shapes from lesson 1"
+  ],
+  "vocabulary": [
+    {"word": "side", "meaning": "A straight line on the edge of a flat shape."},
+    {"word": "corner", "meaning": "A point where two sides meet. Each corner of your stick shape is a ball of dough."},
+    {"word": "hexagon", "meaning": "A closed flat shape with 6 straight sides."},
+    {"word": "square corner", "meaning": "A corner that fits exactly into the corner of a sheet of paper."}
+  ],
+  "prerequisites": ["g1-m06-l01", "k3-m04-l07"],
+  "checks": [
+    {
+      "id": "g1-m06-l02-c1",
+      "prompt": "Put out straws and play dough. Say: 'Build a triangle. Then build a different triangle that looks nothing like it.'",
+      "lookFor": "Two closed shapes with 3 straight sides each, different in size or shape, and your child says why both are triangles.",
+      "ifNotYet": "Build one triangle together, counting 'side, corner, side, corner, side, corner'. Then cut a straw shorter and ask your child to build a new one with it.",
+      "standards": ["1.G.A.1"],
+      "milestone": "Both checks right on one day, without counting aloud on the second shape."
+    },
+    {
+      "id": "g1-m06-l02-c2",
+      "prompt": "Give your child dot paper. Say: 'Draw a rectangle. Show me how you know it is a rectangle.'",
+      "lookFor": "A closed shape with 4 straight sides and 4 square corners, and your child checks the corners with the corner of a card.",
+      "ifNotYet": "Play Dot-to-Dot Shapes (in this lesson's hands-on activities) with only rectangles and squares for a few days, checking each corner with a card.",
+      "standards": ["1.G.A.1"],
+      "milestone": "Both checks right on one day, without counting aloud on the second shape."
+    }
+  ],
+  "printablePdfs": ["printables/lessons/g1-m06-l02.pdf"],
+  "printableSpec": {
+    "worksheets": [
+      {
+        "title": "Build and draw shapes",
+        "instructions_parent": "Read each problem aloud and keep the sticks and dough nearby. Your child builds with the sticks, writes answers in the boxes, and draws on the dot paper by joining dots with straight lines.",
+        "items": [
+          {"type": "problem", "text": "Emeka is building a triangle fence for his toy horses. How many sticks does he need?", "answer": "box"},
+          {"type": "problem", "text": "Yuna is making a rectangle picture frame from craft sticks. How many sticks does she need?", "answer": "box"},
+          {"type": "problem", "text": "Build a square. How many sides are the same length?", "answer": "box"},
+          {"type": "problem", "text": "How many corners does a hexagon have?", "answer": "box"},
+          {"type": "problem", "text": "Draw a triangle on the dot paper. Count its corners.", "answer": "box", "visual": {"kind": "array", "rows": 5, "cols": 16}},
+          {"type": "problem", "text": "Draw a rectangle on the dot paper that is long and thin.", "answer": "none", "visual": {"kind": "array", "rows": 5, "cols": 16}},
+          {"type": "problem", "text": "Yuna drew 4 straight lines but left a gap. Is it a rectangle? What should Yuna fix?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Emeka builds 2 triangle roofs for two birdhouses. How many sticks does he use?", "answer": "box"},
+          {"type": "problem", "text": "You have 6 sticks. Build one shape that uses all of them. What is it?", "answer": "box", "box_width": 2.2},
+          {"type": "problem", "text": "Draw two triangles that look very different. Tell why both are triangles.", "answer": "space", "space": 1.3}
+        ]
+      }
+    ]
+  },
+  "interactive": {
+    "screenMin": 7,
+    "screens": [
+      {"type": "show", "say": "To build a shape, choose the right number of sides. A triangle needs 3. A rectangle needs 4. A hexagon needs 6.", "show": [{"shape": "triangle"}, {"shape": "rectangle"}, {"shape": "hexagon"}]},
+      {
+        "type": "choose",
+        "say": "How many sticks do I need to build a triangle?",
+        "options": [{"numeral": 2}, {"numeral": 4}, {"numeral": 3}],
+        "answer": 2,
+        "hints": [
+          "Each straight side is one stick. How many sides does a triangle have?",
+          "Touch the sides of a triangle and count them: 1, 2 and what comes next?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "I have 4 sticks, all the same length. Tap the shape I can build.",
+        "options": [{"shape": "square"}, {"shape": "triangle"}, {"shape": "hexagon"}],
+        "answer": 0,
+        "hints": [
+          "One stick makes one side. Which shape has 4 sides?",
+          "All 4 sticks are the same length. Which shape has 4 sides that are all the same?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many corners does a hexagon have?",
+        "options": [{"numeral": 4}, {"numeral": 6}, {"numeral": 5}],
+        "answer": 1,
+        "hints": [
+          "Every place two sides meet is a corner. A hexagon has as many corners as it has sides.",
+          "Count the corners on the hexagon, touching each one once. Where did you start?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Lee drew 3 straight lines, but they don't touch at one corner. Is it a triangle?",
+        "options": [{"text": "Yes, it has 3 lines."}, {"text": "No, it is not closed."}],
+        "answer": 1,
+        "hints": [
+          "A triangle has to be closed. Do all the lines join?",
+          "If there is a gap, would water leak out? What does Lee need to fix?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the shapes in order from fewest sides to most sides.",
+        "items": [{"shape": "circle"}, {"shape": "triangle"}, {"shape": "rectangle"}, {"shape": "hexagon"}],
+        "hints": [
+          "Which shape has no straight sides at all? Put it first.",
+          "Count the sides: a triangle has 3, a rectangle 4, a hexagon 6. Which comes after the triangle?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Max builds a triangle with 3 sticks. Then Max builds another triangle just like it. How many sticks does Max use?",
+        "a": 3,
+        "b": 3,
+        "op": "+",
+        "options": [5, 6, 9],
+        "answer": 6,
+        "hints": [
+          "One triangle is 3 sticks. The second triangle is 3 more sticks.",
+          "Start at 3 and count on 3 more: 4, 5 and what?"
+        ]
+      },
+      {
+        "type": "done",
+        "say": "You built and drew shapes that follow their rules.",
+        "offscreen": "Build a shape with spoons, pencils or crayons for sides. Ask a grown-up to guess the shape, then count the sides together to check."
+      }
+    ]
+  }
+}
